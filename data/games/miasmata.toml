@@ -1,0 +1,16 @@
+name = "Miasmata"
+tab = "Saves"
+accent = [70, 120, 80]
+kind = "Miasmata save"
+markers = ["/Saves"]
+subtitle = '''The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.'''
+
+[[tables]]
+title = "Saves"
+path = "/Saves"
+cols = [["Saved at", "/Saved at"], ["Day", "/Day"], ["Thirst", "/Thirst"], ["Sickness", "/Sickness"], ["Tiredness", "/Tiredness"], ["Canteen", "/Canteen"]]
+
+[[tables]]
+title = "Medicine"
+path = "/Saves"
+cols = [["Basic Medicine", "/Basic Medicine"], ["Extra Strength Medicine", "/Extra Strength Medicine"], ["Mental Stimulant", "/Mental Stimulant"], ["Adrenaline Stimulant", "/Adrenaline Stimulant"], ["Clarity Tonic", "/Clarity Tonic"], ["Herculean Tonic", "/Herculean Tonic"], ["Agent X", "/Agent X"], ["Agent Y", "/Agent Y"], ["Agent Z", "/Agent Z"]]

@@ -1,5 +1,5 @@
 name = "Sea Dogs: To Each His Own"
-tab = "Captain"
+tab = "Ship's captain"
 accent = [170, 70, 60]
 kind = "Sea Dogs: To Each His Own save"
 markers = ["/Captain/Money"]
@@ -11,7 +11,7 @@ tiles = [
 ]
 
 [[sections]]
-title = "Captain"
+title = "Ship's captain"
 rows = [
     ["Money", "/Captain/Money"],
     ["Doubloons", "/Captain/Doubloons"],
@@ -38,7 +38,7 @@ rows = [
     ["Accuracy", "/Skills/Accuracy"],
     ["Cannons", "/Skills/Cannons"],
     ["Sailing", "/Skills/Sailing"],
-    ["Repair", "/Skills/Repair"],
+    ["Repairs", "/Skills/Repair"],
     ["Grappling", "/Skills/Grappling"],
     ["Defense", "/Skills/Defense"],
     ["Stealth", "/Skills/Stealth"],

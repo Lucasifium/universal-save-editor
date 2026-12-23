@@ -184,7 +184,7 @@ fn fill(items: &[Item], ptr: &str, map: &mut Map<String, Value>, editable: &mut 
 mod tests {
     use super::*;
 
-    const SAMPLE: &str = "GAME\r\n{\r\n\tversion = 1.12.5\r\n\tSCENARIO\r\n\t{\r\n\t\tname = Funding\r\n\t\tfunds = 100352.04\r\n\t}\r\n\tSCENARIO\r\n\t{\r\n\t\tname = Reputation\r\n\t\trep = 8.9\r\n\t\tlinkURL =\r\n\t}\r\n}\r\n";
+    pub(super) const SAMPLE: &str = "GAME\r\n{\r\n\tversion = 1.12.5\r\n\tSCENARIO\r\n\t{\r\n\t\tname = Funding\r\n\t\tfunds = 100352.04\r\n\t}\r\n\tSCENARIO\r\n\t{\r\n\t\tname = Reputation\r\n\t\trep = 8.9\r\n\t\tlinkURL =\r\n\t}\r\n}\r\n";
 
     #[test]
     fn edit_keeps_the_rest() {
@@ -211,5 +211,11 @@ mod sample_tests {
             assert_eq!(doc.to_bytes().unwrap(), raw, "{p:?}");
             assert!(doc.view.pointer("/GAME/SCENARIO: Funding/funds").is_some() || doc.view.pointer("/GAME/SCENARIO: ResearchAndDevelopment/sci").is_some(), "{p:?}");
         }
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("SAMPLE", super::tests::SAMPLE.as_bytes(), 30);
     }
 }

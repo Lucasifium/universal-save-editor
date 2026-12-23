@@ -20,6 +20,17 @@ impl App {
         self.settings.hidden_notes.contains(&Settings::note_key(&self.doc_note))
     }
 
+    /// The note only says to close the game, and the header of the game screen on view says that
+    /// too. A narrow window may cut the header's text short, so the note stays there.
+    pub(super) fn note_repeats_header(&self, ctx: &egui::Context) -> bool {
+        if self.tab != Tab::Game || ctx.screen_rect().width() < 640.0 {
+            return false;
+        }
+        const CLOSE: &str = "Close the game first.";
+        let Some(Doc { game: Some(crate::game_ui::Game::Simple(i)), .. }) = &self.doc else { return false };
+        (self.doc_note == CLOSE || self.doc_note == tr("Close the game first.")) && crate::game_ui::simple::subtitle(*i).contains(CLOSE)
+    }
+
     /// The note about the opened file, on one line with More to read it all. Dismissing it
     /// hides it for every file with the same note, until View \u{203A} Show the note about this file.
     pub(super) fn note_bar(&mut self, ui: &mut egui::Ui) {

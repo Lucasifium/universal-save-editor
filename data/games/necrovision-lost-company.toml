@@ -1,0 +1,46 @@
+name = "NecroVision: Lost Company"
+tab = "Player"
+accent = [130, 50, 60]
+kind = "NecroVision: Lost Company save"
+markers = ["/Player/Health"]
+subtitle = '''Save.dat from the numbered folder of a save. Health, armor and ammo. Close the game first.'''
+tiles = [
+    ["Health", "/Player/Health"],
+    ["Armor", "/Player/Armor"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Armor", "/Player/Armor"],
+]
+
+[[sections]]
+title = "Ammunition"
+rows = [
+    ["Colt", "/Ammunition/Colt"],
+    ["Luger", "/Ammunition/Luger"],
+    ["MP 18", "/Ammunition/MP 18"],
+    ["BAR 1918", "/Ammunition/BAR 1918"],
+    ["MG 08-15", "/Ammunition/MG 08-15"],
+    ["Gewehr 98", "/Ammunition/Gewehr 98"],
+    ["Gewehr 98 grenades", "/Ammunition/Gewehr 98 grenades"],
+    ["SMLE", "/Ammunition/SMLE"],
+    ["SMLE grenades", "/Ammunition/SMLE grenades"],
+    ["Shotgun", "/Ammunition/Shotgun"],
+    ["Flamethrower", "/Ammunition/Flamethrower"],
+    ["Flare gun", "/Ammunition/Flare gun"],
+    ["Vampire gun", "/Ammunition/Vampire gun"],
+    ["Vampire gun shells", "/Ammunition/Vampire gun shells"],
+    ["Vampire gun rockets", "/Ammunition/Vampire gun rockets"],
+    ["Vampire gun fire", "/Ammunition/Vampire gun fire"],
+    ["Bayonets", "/Ammunition/Bayonets"],
+    ["Stick grenades", "/Ammunition/Stick grenades"],
+    ["Stick grenade bundles", "/Ammunition/Stick grenade bundles"],
+    ["Mills bombs", "/Ammunition/Mills bombs"],
+    ["Gas grenades", "/Ammunition/Gas grenades"],
+    ["Smoke grenades", "/Ammunition/Smoke grenades"],
+    ["Dynamite", "/Ammunition/Dynamite"],
+    ["Gas lamps", "/Ammunition/Gas lamps"],
+]

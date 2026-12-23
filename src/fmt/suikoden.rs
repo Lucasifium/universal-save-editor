@@ -171,7 +171,7 @@ fn second(mut b: Builder) -> Option<TreeDoc> {
     for &(id, name) in CHARACTERS_2 {
         let (at, own) = (format!("/chara_data/c_varia_dat/{id}"), format!("/chara_data/c_kotei_dat/{id}"));
         let Some(level) = b.num(&format!("{at}/level")).filter(|l| *l > 0) else { continue };
-        let (wears, locked) = (b.num(&format!("{own}/soubi_kanou"))?, b.num(&format!("{own}/soubi_henkou"))?);
+        let (Some(wears), Some(locked)) = (b.num(&format!("{own}/soubi_kanou")), b.num(&format!("{own}/soubi_henkou"))) else { continue };
         let row = |k| ["Characters", name, k];
         b.int(&row("Level"), &format!("{at}/level"), 1, 99);
         b.int(&row("EXP"), &format!("{at}/exp"), 0, 999);
@@ -224,6 +224,8 @@ fn second(mut b: Builder) -> Option<TreeDoc> {
             let runes = list(std::iter::once((0, NONE)).chain(RUNES_2.iter().filter(fits).map(|r| (r.0, r.1))));
             if runes.1.contains(&now) && level >= opens {
                 b.pick(&["Equipment", name, key], &p, &runes);
+            } else if now == 0 && opens <= 99 {
+                b.info(&["Equipment", name, key], NONE);
             } else if now != 0 {
                 b.info(&["Equipment", name, key], RUNES_2.iter().find(|r| r.0 == now).map_or_else(|| now.to_string(), |r| r.1.to_string()));
             }
@@ -239,7 +241,8 @@ fn second(mut b: Builder) -> Option<TreeDoc> {
             place(&mut b, [group, &format!("{:02}", i + 1)], ["Item", "Count"], &format!("{at}/{i}"), false, false);
         }
     }
-    b.rest(REST, |p| p.contains("/item_no") || p.contains("/use_cnt") || p.starts_with("/game_data/bozu_name"));
+    // What the game fixes for each fighter decides which places are shown, so it stays as it is.
+    b.rest(REST, |p| p.starts_with("/chara_data/c_kotei_dat/") || p.contains("/item_no") || p.contains("/use_cnt") || p.starts_with("/game_data/bozu_name"));
     Some(b.finish(KIND_2, Some(write_places), Some(Arc::new(Links))).with_advanced(vec![REST.into()]))
 }
 
@@ -351,6 +354,11 @@ mod tests {
         format!("{{\"version\":100,{}", &v.to_string()[1..])
     }
 
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("two()", two().as_bytes(), 60);
+    }
+
     /// Items are written back by name, so no two may share one.
     #[test]
     fn item_names_are_unique() {
@@ -369,7 +377,7 @@ mod tests {
         assert_eq!(t.to_bytes().unwrap(), text.as_bytes());
         // Riou: medium armor and light headgear, no shield, the head rune slot opens at 40.
         assert_eq!(t.view.pointer("/Equipment/Riou/Helmet"), Some(&json!("Wind Hat")));
-        assert!(t.view.pointer("/Equipment/Riou/Shield").is_none() && t.view.pointer("/Equipment/Riou/Head rune").is_none());
+        assert!(t.view.pointer("/Equipment/Riou/Shield").is_none() && !t.editable.contains_key("/Equipment/Riou/Head rune"));
         assert!(!t.editable.contains_key("/Equipment/Riou/Right hand rune"));
         assert!(t.set("/Equipment/Riou/Helmet", "Horned Helmet".into()).is_err());
         t.set("/Equipment/Riou/Left hand rune", "Fire Rune".into()).unwrap();

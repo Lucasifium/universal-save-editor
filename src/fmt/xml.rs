@@ -582,6 +582,10 @@ struct Twin {
 }
 
 impl Backend for XmlBackend {
+    fn offered(&self) -> Vec<String> {
+        vec!["New items".into()]
+    }
+
     fn normalize(&self, _leaf: usize, v: Value) -> Value {
         plain_decimal(v)
     }
@@ -949,5 +953,11 @@ mod tests {
         let r = crate::memory::with_most_values(3, || parse(SAMPLE));
         assert_eq!(r.err().as_deref(), Some(TOO_BIG));
         assert!(parse(SAMPLE).is_ok());
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("SAMPLE", SAMPLE.as_bytes(), 30);
     }
 }

@@ -1,5 +1,5 @@
 name = "Age of Pirates: Caribbean Tales"
-tab = "Captain"
+tab = "Ship's captain"
 accent = [70, 130, 190]
 kind = "Age of Pirates: Caribbean Tales save"
 markers = ["/Captain/Money"]
@@ -11,7 +11,7 @@ tiles = [
 ]
 
 [[sections]]
-title = "Captain"
+title = "Ship's captain"
 rows = [
     ["Money", "/Captain/Money"],
     ["Level", "/Captain/Level"],
@@ -32,7 +32,7 @@ rows = [
     ["Accuracy", "/Skills/Accuracy"],
     ["Cannons", "/Skills/Cannons"],
     ["Grappling", "/Skills/Grappling"],
-    ["Repair", "/Skills/Repair"],
+    ["Repairs", "/Skills/Repair"],
     ["Defense", "/Skills/Defense"],
     ["Commerce", "/Skills/Commerce"],
     ["Luck", "/Skills/Luck"],

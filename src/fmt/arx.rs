@@ -200,11 +200,58 @@ fn item(save: &Save, id: &str, worn: bool) -> Option<Item> {
         _ => plain.to_string(),
     }
     .replace('_', " ");
+    if let Some(better) = NAMES.iter().find(|n| n.0 == name) {
+        name = better.1.to_string();
+    }
     if let Some(first) = name.get_mut(..1) {
         first.make_ascii_uppercase();
     }
     Some(Item { file, name, worn, stack, data })
 }
+
+/// Better names for items whose file names read backwards ("food_apple") or are run together.
+const NAMES: [(&str, &str); 40] = [
+    ("amulet troll", "Troll amulet"),
+    ("bottle blood", "Bottle of blood"),
+    ("bottle empty", "Empty bottle"),
+    ("bottle water", "Bottle of water"),
+    ("bottle wine", "Bottle of wine"),
+    ("bread half", "Half a loaf"),
+    ("chest leather ac", "Leather armor"),
+    ("food apple", "Apple"),
+    ("food chicken", "Chicken"),
+    ("food fish", "Raw fish"),
+    ("food fish cooked", "Cooked fish"),
+    ("food leek", "Leek"),
+    ("food mushroom", "Mushroom"),
+    ("helmet chain", "Chain helmet"),
+    ("key base", "Key"),
+    ("keyring full", "Keyring"),
+    ("legging chain", "Chain leggings"),
+    ("legging leather", "Leather leggings"),
+    ("long sword ciprian", "Long sword (Ciprian)"),
+    ("long sword jeweld", "Jeweled long sword"),
+    ("pick axe", "Pickaxe"),
+    ("pie uncooked", "Uncooked pie"),
+    ("piece wood", "Piece of wood"),
+    ("potion green", "Green potion"),
+    ("potion invisible", "Invisibility potion"),
+    ("potion life", "Life potion"),
+    ("potion mana", "Mana potion"),
+    ("potion purple", "Purple potion"),
+    ("potion2begreen", "Green potion, unfinished"),
+    ("potion2bepurple", "Purple potion, unfinished"),
+    ("ribs mini", "Small ribs"),
+    ("ring casting", "Ring of casting"),
+    ("ring daarka", "Daarka ring"),
+    ("ring regeneration", "Ring of regeneration"),
+    ("rock akbaa", "Akbaa stone"),
+    ("rock amikar", "Amikar stone"),
+    ("scroll: dispell field", "Scroll: dispel field"),
+    ("shield metal", "Metal shield"),
+    ("snow drop", "Snowdrop"),
+    ("waterlily", "Water lily"),
+];
 
 struct Hero {
     file: usize,

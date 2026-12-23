@@ -3,6 +3,7 @@
 
 use super::{columns, fmt_num, grid_head, hero, panel, quick_action, row_columns, words, GameCtx};
 use crate::i18n::{tr, trf, tx};
+use crate::widgets::ListBox;
 use crate::tree::esc;
 use eframe::egui::{Checkbox, Color32, Grid, Ui};
 use serde_json::Value;
@@ -227,7 +228,12 @@ fn amounts(ui: &mut Ui, cx: &mut GameCtx, title: &str, rows: &[(String, String)]
     panel(ui, title, |ui| {
         ui.weak(note); // i18n-ok: already translated
         ui.add_space(4.0);
-        columns(ui, 340.0, rows.len(), |ui, i| cx.row_fixed(ui, &rows[i].0, &rows[i].1, 200.0, 90.0));
+        let q = super::simple::filter(ui, title, rows.len());
+        let rows: Vec<(String, String)> = rows.iter().filter(|r| q.is_empty() || r.0.to_lowercase().contains(&q)).cloned().collect();
+        let width = cx.box_width(ui, rows.iter().map(|r| r.1.as_str())).max(90.0);
+        eframe::egui::ScrollArea::vertical().show_list(ui, ("farm_amounts", title), 520.0, |ui| {
+            super::fit_rows(ui, cx, title, &rows, width, 0.0);
+        });
     });
 }
 

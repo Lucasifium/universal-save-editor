@@ -1,0 +1,41 @@
+name = "PAYDAY: The Heist"
+tab = "Crew"
+accent = [70, 120, 190]
+kind = "PAYDAY: The Heist save"
+markers = ["/Crew/Total earned"]
+subtitle = '''save099.sav from the remote folder. Levels, kills and heists. Close the game first.'''
+tiles = [
+    ["Assault", "/Levels/Assault"],
+    ["Sharpshooter", "/Levels/Sharpshooter"],
+    ["Support", "/Levels/Support"],
+    ["Technician", "/Levels/Technician"],
+]
+
+[[sections]]
+title = "Levels"
+rows = [
+    ["Assault", "/Levels/Assault"],
+    ["Sharpshooter", "/Levels/Sharpshooter"],
+    ["Support", "/Levels/Support"],
+    ["Technician", "/Levels/Technician"],
+]
+
+[[sections]]
+title = "Crew"
+rows = [
+    ["Total earned", "/Crew/Total earned"],
+    ["Earned towards the next level", "/Crew/Earned towards the next level"],
+    ["Needed for the next level", "/Crew/Needed for the next level"],
+    ["Times downed", "/Crew/Times downed"],
+    ["Times in custody", "/Crew/Times in custody"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Kills", "/Kills"], ["Headshots", "/Headshots"]]
+
+[[tables]]
+title = "Heists"
+path = "/Heists"
+cols = [["Started", "/Started"], ["Completed", "/Completed"]]

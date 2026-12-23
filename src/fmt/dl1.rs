@@ -41,7 +41,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         // The summaries' 32-bit copies have zero top halves, so one 16-bit value covers all.
         let all: Vec<usize> = summary.chain(player).collect();
         let Some(&first) = all.first() else { continue };
-        b.ranged(&["Skill trees", label], first, Kind::U16, 0, 99);
+        let most = match label {
+            "Legend" => 250,
+            "Reputation" => 99,
+            _ => 25,
+        };
+        b.ranged(&["Skill trees", label], first, Kind::U16, 0, most);
         for &at in &all[1..] {
             b.mirror(&["Skill trees", label], at);
         }

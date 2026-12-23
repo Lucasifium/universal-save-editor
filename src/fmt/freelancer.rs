@@ -236,4 +236,10 @@ mod tests {
         assert!(!looks(b"[Player]\r\nname = Bob\r\nmoney = 5\r\nthis is a config for something else entirely, no factions\r\n"));
         assert!(!looks(b"FLS1"));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("TEXT", TEXT.as_bytes(), 30);
+    }
 }
