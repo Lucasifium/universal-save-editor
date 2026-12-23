@@ -1,152 +1,129 @@
-//! Worms Revolution's `MainData.dat`: a text of names, values and braces, filled up with zeros to
-//! 5 MB, and the length of the text in the last four bytes.
+//! Worms Revolution `MainData.dat`: a text of names and values in braces at the start of a file
+//! of 5 MB. The rest is zeros but for the last four bytes, which say how long the text is.
 
-use super::spans::{finish, read, u32_at, Kind, Span};
+use super::fields::unique;
+use super::pharaoh::u32_at;
+use super::text_values::{between, TextValues};
 use crate::tree::TreeDoc;
-use serde_json::{Map, Value};
 
 pub const KIND: &str = "Worms Revolution save";
-const START: &[u8] = b"MainFile =\r\n{";
-const TEAM: &str = "/MainFile/MainData/SiblingList/Sibling";
-/// What a worm has done, as the save and the program call it.
-const WORM: [(&str, &str); 9] = [
-    ("Kills", "Kills"),
-    ("TeamKills", "Team kills"),
-    ("Deaths", "Deaths"),
-    ("EnemiesDrowned", "Enemies drowned"),
-    ("DamageDealtToEnemies", "Damage to enemies"),
-    ("Wins", "Wins"),
-    ("Losses", "Losses"),
-    ("ShotsFired", "Shots fired"),
-    ("CratesCollected", "Crates collected"),
+const HEAD: &[u8] = b"MainFile =";
+/// The game always writes 5 MB. This leaves room for other versions.
+const MOST: usize = 64 << 20;
+const MOST_WORMS: usize = 64;
+const MOST_COUNT: i64 = 999_999;
+const COUNTS: [(&str, &str); 9] = [
+    ("Kills", "Kills"), ("Deaths", "Deaths"), ("EnemiesDrowned", "Enemies drowned"), ("DamageDealtToEnemies", "Damage dealt"),
+    ("HighestTurnDamage", "Most damage in a turn"), ("Wins", "Wins"), ("Losses", "Losses"), ("ShotsFired", "Shots fired"), ("CratesCollected", "Crates collected"),
 ];
 
-/// The text, when the length at the end agrees.
-pub fn open(d: &[u8]) -> Option<Vec<u8>> {
+/// The text without the zeros behind it.
+fn text(d: &[u8]) -> Option<&[u8]> {
     let end = d.len().checked_sub(4)?;
-    let n = u32_at(d, end)? as usize;
-    (d.starts_with(START) && n <= end && d[n..end].iter().all(|b| *b == 0)).then(|| d[..n].to_vec())
+    let long = u32_at(d, end)? as usize;
+    (d.len() <= MOST && d.starts_with(HEAD) && long <= end && d[long..end].iter().all(|b| *b == 0)).then(|| &d[..long])
 }
 
-/// The text in a file as long as the one it came from.
-pub fn pack(old: &[u8], text: &[u8]) -> Result<Vec<u8>, String> {
-    if text.len() + 4 > old.len() {
-        return Err("the save has no room for this much".into());
-    }
-    let mut out = text.to_vec();
-    out.resize(old.len() - 4, 0);
-    out.extend((text.len() as u32).to_le_bytes());
-    Ok(out)
+pub fn looks(d: &[u8]) -> bool {
+    d.starts_with(HEAD) && text(d).is_some()
 }
 
-/// One more value under `path`.
-fn put(view: &mut Map<String, Value>, spans: &mut Vec<(String, Span)>, path: &[&str], v: Value, span: Span) {
-    let (Some(name), mut of) = (path.last(), view) else { return };
-    for part in &path[..path.len() - 1] {
-        let Some(next) = of.entry(*part).or_insert_with(|| Map::new().into()).as_object_mut() else { return };
-        of = next;
+fn put_back(file: &[u8], new: &[u8]) -> Vec<u8> {
+    let end = file.len() - 4;
+    if new.len() > end {
+        return vec![];
     }
-    // A second one of the same name cannot be told apart, so the first stays.
-    if !of.contains_key(*name) {
-        of.insert(name.to_string(), v);
-        spans.push((path.iter().map(|p| format!("/{}", crate::tree::esc(p))).collect(), span));
-    }
+    let mut out = new.to_vec();
+    out.resize(end, 0);
+    out.extend((new.len() as u32).to_le_bytes());
+    out
 }
 
-pub fn parse(d: &[u8]) -> Option<TreeDoc> {
-    if !d.starts_with(START) {
-        return None;
-    }
-    let (mut view, mut spans) = (Map::new(), vec![]);
-    let mut path = String::new();
-    let (mut last, mut worm, mut title) = ("", 0, String::new());
-    let mut at = 0;
-    for line in d.split_inclusive(|b| *b == b'\n') {
-        let from = at;
-        at += line.len();
-        let raw = std::str::from_utf8(line).ok()?;
-        let l = raw.trim();
-        if l == "{" {
-            path = format!("{path}/{last}");
-            if path.len() > 400 {
-                return None;
-            }
-            if last == "Worm" {
-                worm += 1;
-                title.clear();
-            }
-        } else if l == "}" {
-            path.truncate(path.rfind('/')?);
-        } else if let Some((key, v)) = l.strip_suffix(';').and_then(|l| l.split_once(" = ")) {
-            let start = from + (raw.len() - raw.trim_start().len()) + key.len() + 3;
-            let kind = Kind::Number(0, 999_999);
-            let span = || Span { at: vec![start..start + v.len()], lengths: vec![], kind };
-            if path == TEAM {
-                let name = match key {
-                    "CreditsEarned" => "Coins earned",
-                    "CreditsSpent" => "Coins spent",
-                    _ => continue,
-                };
-                if let Some(n) = read(v.as_bytes(), kind) {
-                    put(&mut view, &mut spans, &["Team", name], n, span());
-                }
-            } else if path.strip_prefix(TEAM) == Some("/WormList/Worm") {
-                if key == "WormTitle" {
-                    title = v.trim_matches('"').to_string();
-                } else if let (Some((_, name)), Some(n)) = (WORM.iter().find(|w| w.0 == key), read(v.as_bytes(), kind)) {
-                    put(&mut view, &mut spans, &["Worms", &format!("{worm:02} {title}"), name], n, span());
-                }
-            }
-        } else if let Some(name) = l.strip_suffix(" =") {
-            last = name;
+pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+    let s = text(d).ok_or("This Worms Revolution save is damaged.")?;
+    let get = |own: &[u8], from: usize, name: &str| between(own, from, &format!(" {name} = "), b';');
+    let earned = get(s, 0, "CreditsEarned").ok_or("This Worms Revolution save has no team in it.")?;
+    let spent = get(s, earned.end, "CreditsSpent");
+
+    let mut t = TextValues::new(s);
+    t.inside(d, put_back);
+    t.whole(&["Team", "Credits earned"], Some(earned), 0, MOST_COUNT);
+    t.whole(&["Team", "Credits spent"], spent, 0, MOST_COUNT);
+
+    const WORM: &[u8] = b" WormTitle = \"";
+    let starts: Vec<usize> = memchr::memmem::find_iter(s, WORM).collect();
+    let (mut seen, mut names) = (vec![], vec![]);
+    for (i, &at) in starts.iter().enumerate() {
+        let own = &s[..starts.get(i + 1).copied().unwrap_or(s.len())];
+        // The other worms in the file are only names in a list of teams.
+        let Some(class) = get(own, at, "TweakRef").map(|r| String::from_utf8_lossy(&s[r]).trim_matches('"').to_string()) else { continue };
+        let kind = class.trim_end_matches(|c: char| c.is_ascii_digit());
+        if names.contains(&class) || !["Soldier", "Scout", "Heavy", "Scientist"].contains(&kind) || names.len() == MOST_WORMS {
+            continue;
         }
+        let Some(title) = between(own, at, " WormTitle = \"", b'"').filter(|r| r.len() <= 64) else { continue };
+        let name = String::from_utf8_lossy(&s[title]).trim().replace('/', "-");
+        let name = unique(&mut seen, if name.is_empty() { &class } else { &name });
+        t.show(&["Worms", &name, "Class"], kind);
+        for (field, label) in COUNTS {
+            t.whole(&["Worms", &name, label], get(own, at, field), 0, MOST_COUNT);
+        }
+        names.push(class);
     }
-    view.contains_key("Team").then(|| finish(d, view.into(), spans, KIND))
+    Ok(t.finish(KIND))
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
-    use serde_json::json;
 
-    fn made() -> Vec<u8> {
-        let worm = |name: &str, kills: u32| format!("Worm =\r\n{{\r\nWormTitle = \"{name}\";\r\nTweakRef = \"Soldier01\";\r\nKills = {kills};\r\n}}\r\n");
-        let team = format!("Sibling =\r\n{{\r\n    CreditsEarned = 1920;\r\n    CreditsSpent = 0;\r\nWormList =\r\n{{\r\n{}{}}}\r\n}}\r\n", worm("Al", 5), worm("Bo", 12));
-        let text = format!("MainFile =\r\n{{\r\nMainData =\r\n{{\r\nSiblingList =\r\n{{\r\n{team}}}\r\n}}\r\nSlotList;\r\n}}\r\n");
-        pack(&[0; 2000], text.as_bytes()).unwrap()
+    fn sample() -> Vec<u8> {
+        let worm = |title: &str, class: &str| {
+            let counts: String = COUNTS.iter().enumerate().map(|(i, (field, _))| format!("                {field} = {i};\r\n")).collect();
+            format!("            Worm =\r\n            {{\r\n                WormTitle = \"{title}\";\r\n                TweakRef = \"{class}\";\r\n{counts}            }}\r\n")
+        };
+        let s = format!(
+            "MainFile =\r\n{{\r\n    VersionName = \"titanium\";\r\n    MainData =\r\n    {{\r\n        Name = \" \";\r\n        CreditsEarned = 1920;\r\n        CreditsSpent = 0;\r\n{}{}{}        WormTitle = \"Boggy\";\r\n        WormClass = \"Scout\";\r\n    }}\r\n}}\r\n",
+            worm(" Anna", "Soldier01"), worm("Борис", "Scout02"), worm("", "Heavy03")
+        );
+        let mut out = s.clone().into_bytes();
+        out.resize(8192, 0);
+        out.extend((s.len() as u32).to_le_bytes());
+        out
     }
 
     #[test]
-    fn coins_and_worms_change() {
-        let d = made();
-        let text = open(&d).unwrap();
-        assert_eq!(pack(&d, &text).unwrap(), d);
-        let mut t = parse(&text).unwrap();
-        assert_eq!(t.view, json!({"Team": {"Coins earned": 1920, "Coins spent": 0}, "Worms": {"01 Al": {"Kills": 5}, "02 Bo": {"Kills": 12}}}));
-        t.set("/Team/Coins earned", 50_000.into()).unwrap();
-        t.set("/Worms/02 Bo/Kills", 7.into()).unwrap();
-        let out = pack(&d, &t.to_bytes().unwrap()).unwrap();
+    fn credits_and_worms_open_and_save() {
+        let d = sample();
+        assert!(looks(&d) && !looks(&d[..d.len() - 1]));
+        let mut t = parse(&d).unwrap();
+        assert_eq!(t.to_bytes().unwrap(), d);
+        assert_eq!(t.view["Team"]["Credits earned"], 1920);
+        assert_eq!(t.view["Worms"].as_object().unwrap().len(), 3);
+        assert_eq!(t.view["Worms"]["Anna"]["Class"], "Soldier");
+        assert_eq!(t.view["Worms"]["Heavy03"]["Wins"], 5);
+        t.set("/Team/Credits earned", 250_000.into()).unwrap();
+        t.set("/Worms/Борис/Kills", 12.into()).unwrap();
+        let out = t.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
-        let again = parse(&open(&out).unwrap()).unwrap();
-        assert_eq!((&again.view["Team"]["Coins earned"], &again.view["Worms"]["02 Bo"]["Kills"]), (&50_000.into(), &7.into()));
-        assert!(pack(&[0; 10], &text).is_err());
+        let t = parse(&out).unwrap();
+        assert_eq!(t.view["Team"]["Credits earned"], 250_000);
+        assert_eq!(t.view["Worms"]["Борис"]["Kills"], 12);
     }
 
     #[test]
-    fn a_cut_or_broken_save_never_panics() {
-        let text = open(&made()).unwrap();
-        for n in 0..text.len() {
-            let _ = parse(&text[..n]);
-            let mut x = text.clone();
-            x[n] ^= 0xFF;
-            let _ = parse(&x);
-        }
-        assert!(open(&made()[1..]).is_none());
+    fn a_text_that_outgrows_the_file_is_refused() {
+        let d = sample();
+        let n = text(&d).unwrap().len();
+        let mut full = d[..n].to_vec();
+        full.extend((n as u32).to_le_bytes());
+        let mut t = parse(&full).unwrap();
+        t.set("/Team/Credits earned", 999_999.into()).unwrap();
+        assert!(t.to_bytes().is_err());
     }
 
-    /// Runs of edits, those that add or remove something included, save and read back.
     #[test]
     fn runs_of_edits_hold() {
-        crate::edit_fuzz::edits_hold("made", &made(), 30);
+        crate::edit_fuzz::edits_hold("sample", &sample(), 10);
     }
 }

@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Worms Revolution: a new screen for credits and the record of every worm.
+- Anno 1602: a new screen for money, the goods in your cities' warehouses, and peace and trade treaties.
+- Of Orcs and Men: a new screen for favor points and both heroes' experience, attributes and skill points.
 - Gods Will Fall: new screen for vigour, strength and speed of every warrior.
 - Ori and the Will of the Wisps: new screen for Spirit Light, ore, health, energy, difficulty, abilities and shards.
 - Muse Dash: new screen for experience and the pieces of every character and elfin.
@@ -765,7 +768,6 @@
 - Memory cards and save archives with several saves now start on the first one that has a screen.
 - Tekken, Rayman, Dead or Alive 2, Luigi's Mansion, The Wind Waker and Silent Hill: more regions and more kinds of saves open on their screens.
 - Lost Soul Aside: new screen for skill points, health and the count of every consumable you carry.
-- Of Orcs and Men: new screen for experience, spent skill points and extra attributes of Arkail and Styx.
 - Orcs Must Die! Deathtrap: new screen for skulls, gold skulls and rift points kept for the next mission.
 - Solitairica: new screen for Wildstones, which buy new decks and upgrades.
 - Star Wars: The Force Unleashed II: new screen for Force points and Force Fury of every slot, and the costumes and saber crystals of the slot being played.
@@ -792,7 +794,6 @@
 - The Pathless: new screen for crystals, spirit and statistics.
 - A Short Hike: new screen for coins, golden feathers, sticks and shells.
 - RoboCop: Rogue City: new screen for free skill points, all eight skills, OCP batteries, pipe bombs and ammo, in the game and Unfinished Business.
-- Worms Revolution: new screen for coins, and the kills, wins and other numbers of every worm.
 - Hotel Transylvania 3: Monsters Overboard: new screen for impas, nights played, wolf pups, compass pieces and defeated bosses.
 - Haven Park: new screen for level, experience, skill points, and the energy, fullness and happiness of every visitor.
 - Murder by Numbers: new screen for the score of the case.

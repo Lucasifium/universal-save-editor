@@ -71,7 +71,6 @@ pub enum Frame {
     ForceUnleashed2(Arc<Vec<u8>>),
     Constance,
     /// The whole file.
-    WormsRevolution(Arc<Vec<u8>>),
     /// The whole file.
     SizeLz4(Arc<Vec<u8>>),
     /// The whole file.
@@ -104,7 +103,6 @@ impl Frame {
             Frame::LostCastle(_) => "Lost Castle save (JSON and more)",
             Frame::ForceUnleashed2(_) => "The Force Unleashed II save (XOR)",
             Frame::Constance => "Constance save (XOR)",
-            Frame::WormsRevolution(_) => "padded text",
             Frame::SizeLz4(_) => "LZ4",
             Frame::Pathless(_) => "The Pathless save (SHA-1, zlib)",
             Frame::Plague(_) => "Base64 LZF",
@@ -133,7 +131,6 @@ pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
         [0xD0, 0xE4, 0xF0, 0xF0, ..] => super::force_unleashed::open(d).map(|x| (Frame::ForceUnleashed2(Arc::new(d.to_vec())), x)),
         [0x10, 0x53, 0x67, 0x08, 0x02, 0x89, 0x26, 0xB0, ..] => pathless(d).map(|x| (Frame::Pathless(Arc::new(d.to_vec())), x)),
         [_, _, b'Z', b'l', ..] if super::plague::looks(d) => super::plague::open(d).map(|x| (Frame::Plague(Arc::new(d.to_vec())), x)),
-        [b'M', b'a', b'i', b'n', b'F', b'i', b'l', b'e', ..] => super::worms_revolution::open(d).map(|x| (Frame::WormsRevolution(Arc::new(d.to_vec())), x)),
         [b'X', b'o', b'r', b'n', ..] => super::constance::open(d).map(|x| (Frame::Constance, x)),
         [b'S', b'D', b'S', b'D', ..] => super::deep_sky::open(d).map(|x| (Frame::DeepSky(Arc::new(d.to_vec())), x)),
         _ if d.len() == super::lenjson::LOST_CASTLE => super::lenjson::open_first(d).map(|x| (Frame::LostCastle(Arc::new(d.to_vec())), x)),
@@ -206,7 +203,6 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
         Frame::DeepSky(old) => super::deep_sky::pack(old, d),
         Frame::LostCastle(old) => super::lenjson::pack_first(old, d),
         Frame::ForceUnleashed2(old) => super::force_unleashed::pack(old, d),
-        Frame::WormsRevolution(old) => super::worms_revolution::pack(old, d),
         Frame::Constance => Ok(super::constance::pack(d)),
         Frame::Pathless(old) => pack_pathless(old, d),
         // A file that was not changed stays as the game packed it.

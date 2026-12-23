@@ -64465,6 +64465,45 @@ Ice made
 Bottles (ml)
 = Botellas (ml)
 
+A .fsav file from Documents\\Of Orcs and Men. Extra points add to the attributes a hero gets by levelling up: each point of endurance is 20 health. Close the game first.
+= Un archivo .fsav de Documentos\Of Orcs and Men. Los puntos extra se suman a los atributos que un héroe gana al subir de nivel: cada punto de resistencia da 20 de salud. Cierra antes el juego.
+
+Game screen: favor points, and for Arkail and Styx the experience, extra attribute points and skill points
+= Pantalla del juego: puntos de favor y, para Arkail y Styx, la experiencia, los puntos de atributo extra y los puntos de habilidad
+
+Favor points
+= Puntos de favor
+
+Extra strength
+= Fuerza extra
+
+Extra endurance
+= Resistencia extra
+
+Extra agility
+= Agilidad extra
+
+Extra mind
+= Mente extra
+
+A gameNN.gam file, from the SAVEGAME folder of the game or Documents\\Anno 1602 History Edition. Also for 1602 A.D. Stocks are in tons. A city's warehouses take nothing more in while a stock is above what they hold. Close the game first.
+= Un archivo gameNN.gam de la carpeta SAVEGAME del juego o de Documentos\Anno 1602 History Edition. También sirve para 1602 A.D. Las existencias están en toneladas. Si superan lo que cabe en los almacenes de la ciudad, no entra más de esa mercancía. Cierra antes el juego.
+
+Game screen: money, the goods in every city's warehouse, and the rivals' money and treaties
+= Pantalla del juego: dinero, las mercancías del almacén de cada ciudad y el dinero y los tratados de los rivales
+
+Wool
+= Lana
+
+Sugar cane
+= Caña de azúcar
+
+Cattle
+= Ganado
+
+Tobacco products
+= Productos de tabaco
+
 Spices
 = Especias
 
@@ -64606,9 +64645,6 @@ Rack
 
 Immune
 = Inmune
-
-Fists
-= Puños
 
 Thrown
 = Arrojadizas
@@ -65022,6 +65058,39 @@ This save fits more than one game:
 
 These games keep their saves the same way. Pick the one you play.
 = Estos juegos guardan las partidas de la misma forma. Elige el que juegas.
+
+Cocoa
+= Cacao
+
+Peace with you
+= Paz contigo
+
+Trade with you
+= Comercio contigo
+
+Inhabitants
+= Habitantes
+
+Raw materials and weapons
+= Materias primas y armas
+
+MainData.dat, from Steam\\userdata\\<account>\\200170\\remote. The credits left for the shop are the ones earned less the ones spent. Close the game first, and turn off Steam Cloud for it before you copy an edited save back.
+= MainData.dat, de Steam\userdata\<account>\200170\remote. Los créditos que quedan para la tienda son los ganados menos los gastados. Cierra antes el juego y desactiva Steam Cloud para él antes de volver a copiar una partida editada.
+
+Game screen: credits earned and spent, and the record of every worm
+= Pantalla del juego: créditos ganados y gastados, y el historial de cada gusano
+
+Credits earned
+= Créditos ganados
+
+Enemies drowned
+= Enemigos ahogados
+
+Most damage in a turn
+= Mayor daño en un turno
+
+Crates collected
+= Cajas recogidas
 
 # DuckTales: Remastered
 

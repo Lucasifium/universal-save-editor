@@ -64443,9 +64443,6 @@ Necromancer
 Diggers' souls
 = Kazıcı ruhları
 
-Minions
-= Uşaklar
-
 Health (1 = full)
 = Sağlık (1 = dolu)
 
@@ -64457,9 +64454,6 @@ Ice made
 
 Bottles (ml)
 = Şişeler (ml)
-
-Spices
-= Baharatlar
 
 Storage room limits
 = Depo odası sınırları
@@ -64599,9 +64593,6 @@ Rack
 
 Immune
 = Bağışık
-
-Fists
-= Yumruklar
 
 Thrown
 = Fırlatılanlar
@@ -65015,6 +65006,81 @@ This save fits more than one game:
 
 These games keep their saves the same way. Pick the one you play.
 = Bu oyunlar kayıtlarını aynı şekilde tutuyor. Oynadığınızı seçin.
+
+A .fsav file from Documents\\Of Orcs and Men. Extra points add to the attributes a hero gets by levelling up: each point of endurance is 20 health. Close the game first.
+= Belgeler\Of Orcs and Men klasöründeki bir .fsav dosyası. Ek puanlar, kahramanın seviye atlayarak kazandığı niteliklere eklenir: her dayanıklılık puanı 20 can verir. Önce oyunu kapatın.
+
+Game screen: favor points, and for Arkail and Styx the experience, extra attribute points and skill points
+= Oyun ekranı: iyilik puanları ile Arkail ve Styx için deneyim, ek nitelik puanları ve yetenek puanları
+
+Favor points
+= İyilik puanları
+
+Extra strength
+= Ek güç
+
+Extra endurance
+= Ek dayanıklılık
+
+Extra agility
+= Ek çeviklik
+
+Extra mind
+= Ek zihin
+
+A gameNN.gam file, from the SAVEGAME folder of the game or Documents\\Anno 1602 History Edition. Also for 1602 A.D. Stocks are in tons. A city's warehouses take nothing more in while a stock is above what they hold. Close the game first.
+= Oyunun SAVEGAME klasöründen ya da Belgeler\Anno 1602 History Edition klasöründen bir gameNN.gam dosyası. 1602 A.D. için de geçerlidir. Stoklar ton cinsindendir. Bir stok şehir depolarının kapasitesini aştığı sürece o maldan daha fazlası alınmaz. Önce oyunu kapatın.
+
+Game screen: money, the goods in every city's warehouse, and the rivals' money and treaties
+= Oyun ekranı: para, her şehrin deposundaki mallar, rakiplerin parası ve antlaşmaları
+
+Wool
+= Yün
+
+Sugar cane
+= Şeker kamışı
+
+Cattle
+= Sığır
+
+Tobacco products
+= Tütün ürünleri
+
+Spices
+= Baharat
+
+Cocoa
+= Kakao
+
+Peace with you
+= Sizinle barış
+
+Trade with you
+= Sizinle ticaret
+
+Inhabitants
+= Nüfus
+
+Raw materials and weapons
+= Ham maddeler ve silahlar
+
+MainData.dat, from Steam\\userdata\\<account>\\200170\\remote. The credits left for the shop are the ones earned less the ones spent. Close the game first, and turn off Steam Cloud for it before you copy an edited save back.
+= Steam\userdata\<account>\200170\remote klasöründeki MainData.dat. Mağaza için kalan kredi, kazanılandan harcananın çıkarılmış hâlidir. Önce oyunu kapatın ve düzenlenmiş kaydı geri kopyalamadan önce bu oyun için Steam Cloud'u kapatın.
+
+Game screen: credits earned and spent, and the record of every worm
+= Oyun ekranı: kazanılan ve harcanan krediler ile her solucanın kayıtları
+
+Credits earned
+= Kazanılan kredi
+
+Enemies drowned
+= Boğulan düşmanlar
+
+Most damage in a turn
+= Bir turda en çok hasar
+
+Crates collected
+= Toplanan sandıklar
 
 # DuckTales: Remastered
 
