@@ -1,0 +1,11 @@
+name = "Steel Seed"
+tab = "Zoe"
+accent = [80, 150, 190]
+kind = "Unreal Engine save (PKSaveGame)"
+markers = ["/Junk", "/UpgradesNumericProgressions"]
+subtitle = '''SteelSeed_Manual_1.sav from %LOCALAPPDATA%\SteelSeed\Saved\SaveGames. Glitch, gadget ammo and energy. Close the game first.'''
+tiles = [["Glitch", "/Junk"], ["Gadget ammo", "/GadgetAmmos"], ["Energy", "/EnergyBarValue"]]
+
+[[sections]]
+title = "Zoe"
+rows = [["Glitch", "/Junk"], ["Gadget ammo", "/GadgetAmmos"], ["Energy", "/EnergyBarValue"]]

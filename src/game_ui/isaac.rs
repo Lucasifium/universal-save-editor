@@ -52,8 +52,8 @@ fn ticks(ui: &mut Ui, cx: &mut GameCtx, title: &str, base: &str, name: fn(usize)
             }
         }
         ui.label(trf("{0} of {1}", &[&done, &keys.len()]));
-        egui::ScrollArea::vertical().show_list(ui, ("isaac", base), 460.0, |ui| {
-            for k in &keys {
+        egui::ScrollArea::vertical().show_list(ui, ("isaac", base), 460.0, |ui| super::row_columns(ui, 260.0, keys.len(), |ui, range, _| {
+            for k in &keys[range] {
                 let p = format!("{base}/{k}");
                 let mut b = cx.int(&p) == Some(1);
                 let n = k.parse().unwrap_or(0);
@@ -70,7 +70,7 @@ fn ticks(ui: &mut Ui, cx: &mut GameCtx, title: &str, base: &str, name: fn(usize)
                     }
                 });
             }
-        });
+        }));
     });
 }
 

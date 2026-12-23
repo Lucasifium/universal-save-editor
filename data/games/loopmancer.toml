@@ -1,0 +1,39 @@
+name = "Loopmancer"
+tab = "Xiang Zixu"
+accent = [220, 60, 90]
+kind = "Unreal Engine save (BSaveGame)"
+markers = ["/SaveGameData/PlayerData/OwnCash", "/SaveGameData/PlayerData/OwnCore"]
+subtitle = '''LM_SaveGame_V1.0_0.sav from %LOCALAPPDATA%\Loopmancer\Saved\SaveGames. Cash, cores, element bottles, and the upgrade levels of weapons, guns, skill chips and gadgets. Close the game first.'''
+tiles = [["Cash", "/SaveGameData/PlayerData/OwnCash"], ["Cores", "/SaveGameData/PlayerData/OwnCore"], ["Element bottles", "/SaveGameData/PlayerData/OwnElementBottle"]]
+
+[[sections]]
+title = "Xiang Zixu"
+rows = [["Cash", "/SaveGameData/PlayerData/OwnCash"], ["Cores", "/SaveGameData/PlayerData/OwnCore"], ["Element bottles", "/SaveGameData/PlayerData/OwnElementBottle"]]
+
+[[tables]]
+title = "Weapon upgrades"
+path = "/SaveGameData/EquipmentUpgradeInfo"
+name = []
+cols = [["Attack", "/AttributeLevelInfo/EBEquipmentUpgradeType::Weapon_AttackPower"], ["Combo hits", "/AttributeLevelInfo/EBEquipmentUpgradeType::Weapon_MaxHitCharge"]]
+only = ["!1020*", "!1030*", "!1040*"]
+
+[[tables]]
+title = "Gun upgrades"
+path = "/SaveGameData/EquipmentUpgradeInfo"
+name = []
+cols = [["Magazine", "/AttributeLevelInfo/EBEquipmentUpgradeType::Gun_MaxMagAmmoCount"], ["Ammo", "/AttributeLevelInfo/EBEquipmentUpgradeType::Gun_MaxAmmoCount"]]
+only = ["!1010*", "!1030*", "!1040*"]
+
+[[tables]]
+title = "Skill chip upgrades"
+path = "/SaveGameData/EquipmentUpgradeInfo"
+name = []
+cols = [["Damage", "/AttributeLevelInfo/EBEquipmentUpgradeType::SkillChip_Damage"], ["Cooldown", "/AttributeLevelInfo/EBEquipmentUpgradeType::SkillChip_CDTime"], ["Duration", "/AttributeLevelInfo/EBEquipmentUpgradeType::SkillChip_TimeOfAction"]]
+only = ["!1010*", "!1020*", "!1040*"]
+
+[[tables]]
+title = "Gadget upgrades"
+path = "/SaveGameData/EquipmentUpgradeInfo"
+name = []
+cols = [["Damage", "/AttributeLevelInfo/EBEquipmentUpgradeType::TechGear_Damage"], ["Count", "/AttributeLevelInfo/EBEquipmentUpgradeType::TechGear_MaxNumber"]]
+only = ["!1010*", "!1020*", "!1030*"]

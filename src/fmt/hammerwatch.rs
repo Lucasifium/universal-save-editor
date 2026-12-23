@@ -200,4 +200,10 @@ mod tests {
         deep.extend([1, 1, 0, 0, 0].repeat(100_000));
         assert!(!looks(&deep));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("save", &save(), 30);
+    }
 }

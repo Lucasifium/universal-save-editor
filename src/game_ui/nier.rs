@@ -56,7 +56,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("None in this save."));
             return;
         }
-        value_rows(ui, cx, &format!("nier_{t}"), &r);
+        egui::ScrollArea::vertical().show_list(ui, ("nier", t), 560.0, |ui| value_rows(ui, cx, &format!("nier_{t}"), &r));
         ui.weak(match lists[t] {
             "Weapons" => tr("Set a weapon you don't have to 1 to get it. The highest level is 4. Weapons the story hands out are listed once you have them."),
             "Materials" => tr("Upgrade and selling materials; 99 is the most of one the game holds."),

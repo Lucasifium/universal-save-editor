@@ -1,0 +1,26 @@
+name = "System Shock (2023)"
+tab = "Hacker"
+accent = [40, 170, 150]
+kind = "System Shock (2023) save"
+markers = ["/Items"]
+subtitle = '''*.sav from %USERPROFILE%\Saved Games\Nightdive Studios\SystemShock\Saved\SaveGames. Health, energy, and how many of each item, patch and kind of ammunition you carry. Close the game first.'''
+tiles = [["Health", "/Hacker/Health"], ["Energy", "/Hacker/Energy"]]
+
+[[sections]]
+title = "Hacker"
+rows = [["Health", "/Hacker/Health"], ["Energy", "/Hacker/Energy"]]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
+
+[[lists]]
+title = "Patches"
+path = "/Patches"
+shape = "map"
+
+[[lists]]
+title = "Ammunition"
+path = "/Ammunition"
+shape = "map"

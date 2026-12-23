@@ -1,0 +1,14 @@
+name = "Dune II: The Building of a Dynasty"
+tab = "Player"
+accent = [190, 130, 60]
+kind = "Dune II save"
+markers = ["/Player/Credits"]
+subtitle = '''A _SAVE000.DAT file from the Dune II folder. Credits. Close the game first.'''
+tiles = [
+    ["Credits", "/Player/Credits"],
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"
