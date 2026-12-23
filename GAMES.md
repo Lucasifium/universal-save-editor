@@ -1026,7 +1026,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>R</strong> (71)</summary>
+<summary><strong>R</strong> (72)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1048,6 +1048,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Redeemer | *Upgrades*: tablets, manuscripts and the level of every weapon and style. |
 | Redneck Rampage | *Leonard*: health, ammo, weapons and items, with the episode and level shown |
 | Reigns | *Reign*: the four powers of your kingdom and the year. |
+| Remember Me | *Nilin*: PMP and health, with the episode and what you have found shown. |
 | Remnant: From the Ashes | *Traits* you have learnt up to 20, with the trait rank kept in step. *Materials*: scrap, iron, lumenite crystals, simulacrums and glowing fragments. *Consumables*, and *Gear* levels up to 20, or 10 for boss weapons. Reads every character in the profile. `profile.sav` |
 | Ren'Py visual novels | *Story*: the game's numbers, flags, text variables and lists with a filter, money and the like up front. *Shared file (`persistent`)*: gallery, ending and achievement flags one by one or all at once. |
 | Rescue 2013: Everyday Heroes | *Crew*: funds, and the fitness, skill, missions and morale of every crew member. |
@@ -1261,7 +1262,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (152)</summary>
+<summary><strong>T</strong> (153)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1274,6 +1275,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Teardown | *Crew*: cash, the hub score, which tools you own with their ammunition and upgrades, every mission's score, characters and valuables (`savegame.xml`). |
 | Teenage Mutant Ninja Turtles: Mutants Unleashed | *Turtles*: wisdom, tokens, combat shards, the day and the level of every ally. |
 | Teeto | *Progress*: points, the open acts, costumes, and what was found in every level. |
+| Tempest Rising | *Campaign*: which missions are open and finished, and how many resets of doctrines and equipment each has used. |
 | Terminator 2D: NO FATE | *Story*: the modes you have opened, and the score and continues of your story run. |
 | Terminator Salvation | *Checkpoints*: the ammo of every weapon you carry at each checkpoint |
 | Terminator: Resistance | *Rivers*: scrip, skill points, and the ammunition, equipment and crafting resources in the backpack |
