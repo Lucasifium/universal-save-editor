@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Star Wars: Knights of the Old Republic I and II: feats and Force powers for every party member, and items by name.
 - World War Z: max every class and weapon, set prestige, and unlock outfits, charms and rewards.
 - Wreckfest: open cars5.ccrs to paint each car, or all of them at once.
 - Medieval Dynasty: item names for the bag and village storage, your villagers' mood, affection and skills, every recipe in one click, and the world rules. Saves of the co-op versions open too.
