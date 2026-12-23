@@ -7,7 +7,7 @@ pub(super) const LUIGI: Spec = Spec {
     tab: "Luigi",
     accent: (60, 170, 90),
     kind: Some(crate::fmt::luigi::KIND),
-    markers: &["/Slot 3/General/Treasures/Gold Bars"],
+    markers: &[],
     subtitle: "An emulator's or Dolphin's .gci save. Per slot: health, money, the treasures you hold, the medals and Mario's items, the boos and portrait ghosts, the gallery and every mansion room's flags (visited, cleared, chests and keys). Plus the options.",
     tiles: &[],
     sections: &[
