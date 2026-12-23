@@ -382,7 +382,7 @@ pub fn save(kind: Kind, original: &[u8], name: &str, data: &[u8]) -> Result<Vec<
             let mut out = original[..start].to_vec();
             put32(&mut out, 0x0C, raw.len() as u32);
             // Some of these count the header in the length, and stay that way.
-            let with_header = le32(original, 0x10).is_some_and(|n| n as usize == original.len());
+            let with_header = u32_at(original, 0x10).is_some_and(|n| n as usize == original.len());
             put32(&mut out, 0x10, (z.len() + if with_header { start } else { 0 }) as u32);
             out.extend(z);
             out
@@ -602,7 +602,7 @@ mod tests {
             let length = (c.len() - CBS_HEADER + header) as u32;
             put32(&mut c, 0x10, length);
             let out = save(k, &c, &f[1].name, &[6; 700]).unwrap();
-            assert_eq!(le32(&out, 0x10), Some((out.len() - CBS_HEADER + header) as u32));
+            assert_eq!(u32_at(&out, 0x10), Some((out.len() - CBS_HEADER + header) as u32));
         }
     }
 
