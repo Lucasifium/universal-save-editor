@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Worms Revolution: a new screen for credits and the record of every worm.
+- Anno 1602: a new screen for money, the goods in your cities' warehouses, and peace and trade treaties.
+- Of Orcs and Men: a new screen for favor points and both heroes' experience, attributes and skill points.
 - Gods Will Fall: new screen for vigour, strength and speed of every warrior.
 - Ori and the Will of the Wisps: new screen for Spirit Light, ore, health, energy, difficulty, abilities and shards.
 - Muse Dash: new screen for experience and the pieces of every character and elfin.

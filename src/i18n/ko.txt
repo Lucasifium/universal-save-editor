@@ -64758,6 +64758,45 @@ Ice made
 Bottles (ml)
 = 술병 (ml)
 
+A .fsav file from Documents\\Of Orcs and Men. Extra points add to the attributes a hero gets by levelling up: each point of endurance is 20 health. Close the game first.
+= 문서\Of Orcs and Men의 .fsav 파일입니다. 추가 포인트는 레벨 업으로 얻은 능력치에 더해지며, 지구력 1포인트는 체력 20입니다. 먼저 게임을 종료하세요.
+
+Game screen: favor points, and for Arkail and Styx the experience, extra attribute points and skill points
+= 게임 화면: 호의 포인트, Arkail과 Styx의 경험치, 추가 능력치 포인트, 스킬 포인트
+
+Favor points
+= 호의 포인트
+
+Extra strength
+= 추가 힘
+
+Extra endurance
+= 추가 지구력
+
+Extra agility
+= 추가 민첩
+
+Extra mind
+= 추가 정신
+
+A gameNN.gam file, from the SAVEGAME folder of the game or Documents\\Anno 1602 History Edition. Also for 1602 A.D. Stocks are in tons. A city's warehouses take nothing more in while a stock is above what they hold. Close the game first.
+= 게임의 SAVEGAME 폴더나 문서\Anno 1602 History Edition에 있는 gameNN.gam 파일입니다. 1602 A.D.에도 사용할 수 있습니다. 재고 단위는 톤입니다. 재고가 도시 창고 용량을 넘으면 그 상품은 더 들어오지 않습니다. 먼저 게임을 종료하세요.
+
+Game screen: money, the goods in every city's warehouse, and the rivals' money and treaties
+= 게임 화면: 돈, 각 도시 창고의 상품, 경쟁자의 돈과 조약
+
+Wool
+= 양모
+
+Sugar cane
+= 사탕수수
+
+Cattle
+= 가축
+
+Tobacco products
+= 담배 제품
+
 Spices
 = 향신료
 
@@ -64890,9 +64929,6 @@ Rack
 
 Immune
 = 면역
-
-Fists
-= 맨손
 
 Thrown
 = 투척 무기
@@ -65306,6 +65342,39 @@ This save fits more than one game:
 
 These games keep their saves the same way. Pick the one you play.
 = 이 게임들은 같은 방식으로 저장합니다. 플레이하는 게임을 고르세요.
+
+Cocoa
+= 카카오
+
+Peace with you
+= 나와의 평화
+
+Trade with you
+= 나와의 교역
+
+Inhabitants
+= 주민
+
+Raw materials and weapons
+= 원자재와 무기
+
+MainData.dat, from Steam\\userdata\\<account>\\200170\\remote. The credits left for the shop are the ones earned less the ones spent. Close the game first, and turn off Steam Cloud for it before you copy an edited save back.
+= Steam\userdata\<account>\200170\remote에 있는 MainData.dat입니다. 상점에서 쓸 수 있는 크레딧은 획득한 크레딧에서 사용한 크레딧을 뺀 값입니다. 먼저 게임을 종료하고, 편집한 세이브를 되돌리기 전에 이 게임의 Steam 클라우드를 끄세요.
+
+Game screen: credits earned and spent, and the record of every worm
+= 게임 화면: 획득·사용한 크레딧과 각 지렁이의 기록
+
+Credits earned
+= 획득한 크레딧
+
+Enemies drowned
+= 익사시킨 적
+
+Most damage in a turn
+= 한 턴 최대 피해
+
+Crates collected
+= 획득한 상자
 
 # DuckTales: Remastered
 
