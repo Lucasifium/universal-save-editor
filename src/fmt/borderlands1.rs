@@ -188,7 +188,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for _ in 0..n {
         let (_, q) = string(d, p).ok_or_else(bad)?;
         let (pool, q) = string(d, q).ok_or_else(bad)?;
-        let pool = pool.rsplit('.').next().unwrap_or(&pool).to_string();
+        let pool = pool.rsplit('.').next().unwrap_or(&pool);
+        // "Ammo_Combat_Rifle_Pool" is the combat rifle's.
+        let pool = pool.trim_start_matches("Ammo_").trim_end_matches("_Pool").replace('_', " ");
         b.ranged(&["Ammunition", &pool, "Quantity"], q, Kind::F32Int, 0, 9_999);
         b.ranged(&["Ammunition", &pool, "Upgrade level"], q + 4, Kind::I32, 0, 9);
         p = q + 8;

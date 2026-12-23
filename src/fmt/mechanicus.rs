@@ -232,4 +232,10 @@ mod tests {
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
         assert_eq!(out, S.replace("\"data\": 96", "\"data\": 5000").replace("\"skillTreePoints\": 7", "\"skillTreePoints\": 99"));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("S", S.as_bytes(), 30);
+    }
 }

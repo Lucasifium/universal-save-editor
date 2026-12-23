@@ -213,7 +213,8 @@ fn option_name(id: &str) -> String {
     match OPTIONS.iter().chain(&OTHER).find(|o| o.0 == id) {
         Some(o) => o.1.to_string(),
         None => {
-            let w = id.trim_start_matches("GAMEOPTION_").replace('_', " ").to_lowercase();
+            let w: Vec<String> = id.trim_start_matches("GAMEOPTION_").split('_').map(|w| if w == "AI" { w.into() } else { w.to_lowercase() }).collect();
+            let w = w.join(" ");
             let mut c = w.chars();
             c.next().map(|f| f.to_uppercase().collect::<String>() + c.as_str()).unwrap_or_default()
         }

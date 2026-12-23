@@ -7262,7 +7262,7 @@ Clones used
 = Kullanılan klonlar
 
 Coffee
-= Coffee
+= Kahve
 
 Components and modules
 = Bileşenler ve modüller
@@ -12744,10 +12744,10 @@ A dwarf reaches level 25 at 315,000 XP; each level before that takes a bit more 
 = Bir cüce 315.000 XP'de 25. seviyeye ulaşır; ondan önceki her seviye bir öncekinden biraz daha fazla gerektirir.
 
 A full clear
-= Tam tamamlama
+= A tam tamamlama
 
 A heart
-= Bir kalp
+= A kalbi
 
 A level change is copied to the character's progression too; the load screen keeps showing the old level until the game saves again.
 = Seviye değişikliği karakterin ilerlemesine de kopyalanır; yükleme ekranı, oyun yeniden kaydedene kadar eski seviyeyi göstermeye devam eder.
@@ -12826,9 +12826,6 @@ Ability scores
 
 Ability tree
 = Yetenek ağacı
-
-About the numbers
-= Sayılar hakkında
 
 Above Clanker using his bolt
 = Clanker'ın üstü, cıvatasını kullanarak
@@ -12934,9 +12931,6 @@ Akçe
 
 Alchemy
 = Simya
-
-Alchimie
-= Alchimie
 
 Alertness
 = Dikkat
@@ -13319,9 +13313,6 @@ Area
 Ark
 = Ark
 
-Armbrust
-= Armbrust
-
 Armies
 = Ordular
 
@@ -13464,7 +13455,7 @@ B done
 = B tamamlandı
 
 B full clear
-= B tam temizlik
+= B tam tamamlama
 
 B heart
 = B kalbi
@@ -13622,9 +13613,6 @@ Best win streak
 Beta gauge
 = Beta göstergesi
 
-Betoeren
-= Betoeren
-
 Big Guns
 = Ağır Silahlar
 
@@ -13702,12 +13690,6 @@ Boats exploded
 
 Body parts at full health (100) aren't written in the save, so they can't be changed here.
 = Sağlığı tam (100) olan vücut parçaları kayda yazılmaz, bu yüzden burada değiştirilemez.
-
-Bogen
-= Bogen
-
-Bogenbau
-= Bogenbau
 
 Bolero of Fire
 = Bolero of Fire
@@ -13865,8 +13847,6 @@ Buffs
 Bug spray
 = Böcek spreyi
 
-= Bowser im Himmel (rote Münzen)
-
 Bug-catching net
 = Böcek kepçesi
 
@@ -13895,7 +13875,7 @@ C full clear
 = C tam tamamlama
 
 C heart
-= C kalp
+= C kalbi
 
 C-Down
 = C-Aşağı
@@ -14557,12 +14537,6 @@ Dash (84)
 Dash cooldown
 = Atılma bekleme süresi
 
-DashAssist
-= DashAssist
-
-DashMode
-= DashMode
-
 Dashes
 = Atılmalar
 
@@ -14757,9 +14731,6 @@ Diamond
 Difficulty (0 beginner, 1 experienced, 2 veteran, 3 genius, 4 superhuman)
 = Zorluk (0 çaylak, 1 deneyimli, 2 gazi, 3 deha, 4 insanüstü)
 
-Difficulty (EDifficulty::Easy, …)
-= Zorluk (EDifficulty::Easy, …)
-
 Difficulty (diffNormal, …)
 = Zorluk (diffNormal, …)
 
@@ -14828,9 +14799,6 @@ Dodge
 
 Dodging
 = Kaçınma
-
-Dolche
-= Dolche
 
 Donald HP
 = Donald HP
@@ -14954,9 +14922,6 @@ Eggs
 
 Eggs max
 = En fazla yumurta
-
-Einschuechtern
-= Einschuechtern
 
 Electric railcannon
 = Elektrikli ray topu
@@ -15123,9 +15088,6 @@ Ether cylinders
 Ether medallion
 = Eter madalyonu
 
-Etikette
-= Etikette
-
 Etiquette
 = Görgü kuralları
 
@@ -15288,12 +15250,6 @@ Faith
 Fake Peppino
 = Sahte Peppino
 
-Fallen Entschaerfen
-= Fallen Entschaerfen
-
-Fallenstellen
-= Fallenstellen
-
 Falls
 = Düşüşler
 
@@ -15324,17 +15280,11 @@ Favorite
 Feathery Flap
 = Feathery Flap
 
-Fechtwaffen
-= Fechtwaffen
-
 Feed the Croctus
 = Croctus'u Besle
 
 Feeding Juju
 = Juju'yu Besleme
-
-Feilschen
-= Feilschen
 
 Fertilizer
 = Gübre
@@ -15435,23 +15385,17 @@ File A
 File A courses
 = Dosya A parkurları
 
-= Datei A: Kurse
-
 File B
 = Dosya B
 
 File B courses
 = Dosya B parkurları
 
-= Datei B: Kurse
-
 File C
 = Dosya C
 
 File C courses
 = Dosya C parkurları
-
-= Datei C: Kurse
 
 File D
 = Dosya D
@@ -15729,9 +15673,6 @@ Game.json
 GameSave_NN_GD.sav, decrypted for you and encrypted again on save. Gold is the sushi bar's money; Bei buys gear from Duff and Cobra.
 = GameSave_NN_GD.sav, sizin için çözülür ve kaydederken yeniden şifrelenir. Altın suşi barın parasıdır; Bei, Duff ve Cobra'dan teçhizat satın alır.
 
-GameSpeed
-= GameSpeed
-
 GameStateSaveData.json. The in-game clock the save shows in its slot.
 = GameStateSaveData.json. Kaydın yuvasında gösterdiği oyun içi saat.
 
@@ -15755,9 +15696,6 @@ Gardening Glove
 
 Gas Cloud
 = Gaz Bulutu
-
-Gassenwissen
-= Gassenwissen
 
 Gatling Pea
 = Gatling Pea
@@ -15827,8 +15765,6 @@ Gloom earned in total
 
 Gloom-shroom
 = Gloom-shroom
-
-= Datei D: Kurse
 
 Gloves
 = Eldivenler
@@ -16121,12 +16057,6 @@ Heavy shell points
 Hegemony credits
 = Hegemonya kredileri
 
-Heilkunde Gift
-= Heilkunde Gift
-
-Heilkunde Wunden
-= Heilkunde Wunden
-
 Heirlooms
 = Yadigârlar
 
@@ -16162,9 +16092,6 @@ Hidden packages collected
 
 Hidden packages in the game
 = Oyundaki gizli paketler
-
-Hiebwaffen
-= Hiebwaffen
 
 High Jump
 = Yüksek Zıplama
@@ -16352,9 +16279,6 @@ Industry
 Infinite Ammo
 = Sonsuz Cephane
 
-InfiniteStamina
-= InfiniteStamina
-
 Infinities
 = Sonsuzluklar
 
@@ -16460,9 +16384,6 @@ Inventory and storage
 Invincible
 = Yenilmez
 
-InvisibleMotion
-= InvisibleMotion
-
 Iron Boots
 = Demir Botlar
 
@@ -16498,9 +16419,6 @@ Item stacks
 
 Items (ids)
 = Eşyalar (kimlikler)
-
-Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them — change one and check it in the game.
-= HQ'nun tuttuğu eşyalar, oyunun eşya numarasına göre (yalnızca sahip olduklarınız listelenir). Elerium, alaşımlar ve Meld bunların arasındadır; birini değiştirin ve oyunda kontrol edin.
 
 Items HQ holds, by the game's template name.
 = HQ'nun tuttuğu eşyalar, oyunun şablon adına göre.
@@ -16835,9 +16753,6 @@ Loss streak
 Lovers
 = Âşıklar
 
-LowFriction
-= LowFriction
-
 Luigi
 = Luigi
 
@@ -16876,9 +16791,6 @@ Magical weapons
 
 Magicka
 = Magicka
-
-Magiekunde
-= Magiekunde
 
 Magnet
 = Mıknatıs
@@ -17024,8 +16936,6 @@ Max focus +
 Max gold
 = Azami altın
 
-= Magischer Hammer
-
 Max health (8 per heart)
 = Azami sağlık (kalp başına 8)
 
@@ -17131,9 +17041,6 @@ Melee Weapons
 Members
 = Üyeler
 
-Menschenkenntnis
-= Menschenkenntnis
-
 Mercantile
 = Ticaret
 
@@ -17199,9 +17106,6 @@ Mirage
 
 Mirror Shield
 = Ayna Kalkanı
-
-MirrorMode
-= MirrorMode
 
 Misconduct
 = Suistimal
@@ -17560,9 +17464,6 @@ No wood, stone, ores, bars or other crafting materials in the backpack.
 No worlds found in this save.
 = Bu kayıtta dünya bulunamadı.
 
-NoGrabbing
-= NoGrabbing
-
 Nobility
 = Asalet
 
@@ -17875,9 +17776,6 @@ Personality
 Pet carriers
 = Evcil hayvan taşıyıcıları
 
-Pflanzenkunde
-= Pflanzenkunde
-
 Phone
 = Telefon
 
@@ -17952,9 +17850,6 @@ Play time (ticks)
 
 Play time counts frames (30 a second). The story flags are under Other lines (Advanced).
 = Oynama süresi kareleri sayar (saniyede 30). Hikâye bayrakları Diğer satırlar (Gelişmiş) altında bulunur.
-
-PlayAsBadeline
-= PlayAsBadeline
 
 Played
 = Oynandı
@@ -18202,9 +18097,6 @@ Quota fulfilled
 Quotas passed
 = Geçilen kotalar
 
-Quote
-= Alıntı
-
 RNG
 = RNG
 
@@ -18315,9 +18207,6 @@ Rare shards
 
 Rat-a-tat Rap
 = Rat-a-tat Rap
-
-Raufen
-= Raufen
 
 Raw Whalebone
 = Ham balina kemiği
@@ -18631,9 +18520,6 @@ STR
 Sacrifices
 = Kurbanlar
 
-Saebel
-= Saebel
-
 Saejima
 = Saejima
 
@@ -18739,20 +18625,8 @@ Sawed-On
 Scale
 = Ölçek
 
-Schleichen
-= Schleichen
-
-Schloesser
-= Schloesser
-
-Schmieden
-= Schmieden
-
 Scholars
 = Bilginler
-
-Schwerter
-= Schwerter
 
 Science
 = Bilim
@@ -18835,9 +18709,6 @@ Security
 Seed slot upgrades
 = Tohum slotu yükseltmeleri
 
-Selbstbeherrschung
-= Selbstbeherrschung
-
 Selected character
 = Seçili karakter
 
@@ -18914,7 +18785,7 @@ Shell game plays
 = Oynanan deniz kabuğu oyunları
 
 Shells
-= Kabuklar
+= Av tüfeği fişekleri
 
 Shield
 = Kalkan
@@ -19026,9 +18897,6 @@ Silver PP7
 
 Silver stacks
 = Gümüş yığınları
-
-Sinnenschaerfe
-= Sinnenschaerfe
 
 Skill
 = Yetenek
@@ -19429,9 +19297,6 @@ Speed booster
 Speedrun challenge available
 = Hız koşusu meydan okuması mevcut
 
-Speere
-= Speere
-
 Spell levels: 0 not learned, 1 the first form, 2 the upgraded one. Set Mode back to 0 to open a dead Steel Soul save as a normal one.
 = Büyü seviyeleri: 0 öğrenilmedi, 1 ilk biçim, 2 yükseltilmiş biçim. Ölmüş bir Steel Soul kaydını normal olarak açmak için Mod'u tekrar 0 yapın.
 
@@ -19527,9 +19392,6 @@ Stack
 
 Stack sizes of the party's backpack. Items are shown by their internal resource name; items can't be added here.
 = Ekibin sırt çantasındaki yığın boyutları. Eşyalar dahili kaynak adlarıyla gösterilir; buraya eşya eklenemez.
-
-Staebe
-= Staebe
 
 Day of the month
 = Ayın günü
@@ -19812,9 +19674,6 @@ Super missiles
 Super missiles (max)
 = Süper füzeler (azami)
 
-SuperDashing
-= SuperDashing
-
 Supplies (count + 1000)
 = Malzemeler (sayı + 1000)
 
@@ -19917,9 +19776,6 @@ Tar lost on death
 Targets killed this loop
 = Bu döngüde öldürülen hedefler
 
-Taschendiebstahl
-= Taschendiebstahl
-
 Task and contest payouts
 = Görev ve yarışma ödemeleri
 
@@ -19974,12 +19830,6 @@ The 18/xx bonus only counts for warriors with Strength 18.
 The Ark
 = Ark
 
-The Estate — its coffers and heirlooms
-= Malikâne — kasaları ve yadigârları
-
-The Expedition — this run
-= Sefer — bu oyun turu
-
 The Heroes of this run
 = Bu turun kahramanları
 
@@ -19994,9 +19844,6 @@ The Noise
 
 The Planet Crafter
 = The Planet Crafter
-
-The Roster — heroes of the Hamlet
-= Kadro — Köy'ün kahramanları
 
 The Secret Aquarium
 = The Secret Aquarium
@@ -20136,9 +19983,6 @@ The save keeps the player's credits in {0} places; these are the values as the g
 The save lists 35 platform slots in order: Mother Base, then FOB 1 to 4, each Command, Combat, R&D, Base Development, Support, Intel, Medical (matches the in-game base screens). Not every FOB platform exists until built in the game.
 = Kayıt, 35 platform slotunu sırayla listeler: Mother Base, sonra FOB 1 ile 4; her biri Komuta, Muharebe, Ar-Ge, Üs Geliştirme, Destek, İstihbarat, Tıp (oyundaki üs ekranlarıyla eşleşir). Her FOB platformu, oyunda inşa edilene kadar mevcut değildir.
 
-The save's MD5 is written again when you save.
-= Kaydın MD5'i kaydettiğinizde yeniden yazılır.
-
 The save's checksum is updated when you save.
 = Kaydın sağlama toplamı kaydettiğinizde güncellenir.
 
@@ -20196,9 +20040,6 @@ This save has no households.
 This save has no ship upgrades.
 = Bu kayıtta gemi yükseltmesi yok.
 
-This save has no unspent skill points: the game doesn't store a 0, so there's nothing here to raise — earn one in the game first.
-= Bu kayıtta harcanmamış yetenek puanı yok: oyun 0 saklamaz, bu yüzden burada artırılacak bir şey yok — önce oyunda bir tane kazanın.
-
 This save keeps no vitals.
 = Bu kayıt hayati değerleri tutmuyor.
 
@@ -20211,9 +20052,6 @@ This world has no chests.
 This world has no signs.
 = Bu dünyada tabela yok.
 
-ThreeSixtyDashing
-= ThreeSixtyDashing
-
 Throwing
 = Fırlatma
 
@@ -20225,9 +20063,6 @@ Tickets
 
 Tier
 = Kademe
-
-Tierkunde
-= Tierkunde
 
 Time
 = Süre
@@ -20492,9 +20327,6 @@ Twin Sunflower
 
 Two-handed
 = İki elli
-
-Ueberreden
-= Ueberreden
 
 Ultra Candy
 = Ultra Candy
@@ -20778,9 +20610,6 @@ Whole value
 Wild Dancer
 = Wild Dancer
 
-Wildnisleben
-= Wildnisleben
-
 Will and the shop
 = Will ve dükkân
 
@@ -20901,9 +20730,6 @@ Worn
 Writes the game's own unlock code into every achievement, mystery ending, enemy, event and pantheon entry whose code is known. Characters, outfits and the other rewards that follow from achievements unlock with them.
 = Oyunun kendi kilit açma kodunu, kodu bilinen her başarıma, gizemli sona, düşmana, olaya ve panteon girdisine yazar. Başarımlarla gelen karakterler, kıyafetler ve diğer ödüller onlarla birlikte açılır.
 
-Wurfwaffen
-= Wurfwaffen
-
 X-ray scope
 = X-ray dürbünü
 
@@ -20973,15 +20799,6 @@ Zora's Sapphire
 Zora's flippers
 = Zora's flippers
 
-Zw Hiebwaffen
-= Zw Hiebwaffen
-
-Zw Schwerter
-= Zw Schwerter
-
-Zwergennase
-= Zwergennase
-
 carried
 = taşınan
 
@@ -21024,12 +20841,6 @@ pg (money)
 quality
 = kalite
 
-rget Entity Id
-= rget Entity Id
-
-rget Size
-= rget Size
-
 saveData.ini (the file is a GameMaker ini; values are written as text like 1.000000). Scores are points, ranks are the letters d, c, b, a, s and p, treasure is 1 when found and secrets found are 0 to 3.
 = saveData.ini (dosya bir GameMaker ini dosyasıdır; değerler 1.000000 gibi metin olarak yazılır). Skorlar puandır, rütbeler d, c, b, a, s ve p harfleridir, hazine bulunduğunda 1'dir ve bulunan sırlar 0 ile 3 arasındadır.
 
@@ -21038,9 +20849,6 @@ saveFile<n>.sav: level, ability points, life and energy cells, keystones, mapsto
 
 save_auto.bin and the other .bin saves in the game's save folder (each is a zip; the text inside is opened for you). Weapons and upgrades are in the Tree tab under PlayerTemplate.
 = Oyunun kayıt klasöründeki save_auto.bin ve diğer .bin kayıtlar (her biri bir zip dosyasıdır; içindeki metin sizin için otomatik açılır). Silahlar ve yükseltmeler Ağaç sekmesinde PlayerTemplate altındadır.
-
-savegame.dsa in a savegame_N folder (a SQLite database; the screenshot and .nfo beside it are not needed). Heroes with a party slot of 0 or more are in your party; the other rows are the characters in cutscenes and other places. Adventure points to spend are in "Spendable AP". Items and money are in the Tree.
-= savegame_N klasöründeki savegame.dsa (bir SQLite veritabanı; yanındaki ekran görüntüsü ve .nfo gerekmez). Grup slotu 0 veya daha büyük olan kahramanlar grubunuzdadır; diğer satırlar ara sahnelerdeki ve başka yerlerdeki karakterlerdir. Harcanacak macera puanları "Spendable AP" içindedir. Eşyalar ve para Ağaç'tadır.
 
 savegameN.sav in the Steam remote folder. Each of the four playable characters keeps their own money, experience and skill orbs. The save has no checksum; close the game first.
 = Steam remote klasöründeki savegameN.sav. Dört oynanabilir karakterin her biri kendi parasını, deneyimini ve yetenek kürelerini tutar. Kayıtta sağlama toplamı yoktur; önce oyunu kapatın.
@@ -21440,8 +21248,6 @@ Whole Dog key
 
 GameUnlocks.dat in Documents\\Streets of Rogue\\CloudData. Nuggets buy unlocks; every agent, item, trait and floor is listed with whether it is unlocked and what it costs. Close the game first.
 = Documents\Streets of Rogue\CloudData içindeki GameUnlocks.dat. Külçelerle kilitli içerikler açılır; her ajan, eşya, özellik ve kat, açık olup olmadığı ve fiyatıyla birlikte listelenir. Önce oyunu kapatın.
-
-= Flügel-Mario über dem Regenbogen
 
 # src/game_ui/simple/specs.rs (Final Fantasy VI SNES)
 
@@ -25680,9 +25486,6 @@ Charm {0}
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = Döngü {0}  ·  {1} duplicant  ·  Oxygen Not Included
 
-Each save slot is edited separately; the game keeps the slot you load. Item and equipment names aren't known yet — the Values tab lists everything.
-= Her kayıt slotu ayrı ayrı düzenlenir; oyun yüklediğiniz slotu korur. Eşya ve ekipman adları henüz bilinmiyor — Değerler sekmesi her şeyi listeler.
-
 Floor {0}
 = Kat {0}
 
@@ -25718,9 +25521,6 @@ Round {0}
 
 Skills learned: {0}
 = Öğrenilen yetenekler: {0}
-
-Slot {0} — {1}
-= Slot {0} — {1}
 
 Staff ({0})
 = Personel ({0})
@@ -25934,9 +25734,6 @@ Painting changes what fills each cell: its element, mass, temperature and germs.
 
 Pocket {0}
 = Cep {0}
-
-Profile — {0}
-= Profil — {0}
 
 Rocket {0}
 = Roket {0}
@@ -26429,9 +26226,6 @@ Characters are numbered in the order the save keeps them (Cloud is usually first
 
 Items and materials go up to 99. Removing frees the slot when you save. Key items, currencies, outfits, folios and trophies are shown but can't be removed. Armor and accessories someone is wearing can't be removed (in Rebirth they can't be removed at all, only changed in number).
 = Eşyalar ve malzemeler 99'a kadar çıkar. Çıkarmak, kaydettiğinizde slotu boşaltır. Anahtar eşyalar, para birimleri, kıyafetler, folyolar ve kupalar gösterilir ama çıkarılamaz. Birinin giydiği zırhlar ve aksesuarlar çıkarılamaz (Rebirth'te hiç çıkarılamaz, yalnızca sayıları değiştirilebilir).
-
-Hand a civilisation to a human or the AI, or change whose turn it is — for hotseat or play-by-cloud games when someone drops out. Gold, faith, cities and units are in the packed part of the save, which isn't mapped yet.
-= Bir medeniyeti bir insana veya yapay zekâya devredin ya da sıranın kimde olduğunu değiştirin — biri ayrıldığında hotseat veya play-by-cloud oyunları için. Altın, inanç, şehirler ve birimler kaydın henüz eşlenmemiş paketli bölümündedir.
 
 Pieces this save doesn't have at any level. They're added at their base level when you save; upgrade them at a shop in the game. Up to 32 at a time. Keep a copy of game.sav until you've loaded the save in the game.
 = Bu kaydın hiçbir seviyede sahip olmadığı parçalar. Kaydettiğinizde temel seviyelerinde eklenirler; oyunda bir dükkânda yükseltin. Bir seferde en fazla 32. Kaydı oyunda yükleyene kadar game.sav'ın bir kopyasını saklayın.
@@ -46612,9 +46406,6 @@ A ticked entry is discovered, so it shows in the collection instead of as a ques
 A ticked entry has had its "new" badge seen, so the badge is gone.
 = İşaretli bir girişin "yeni" rozeti görülmüştür; rozet kaybolur.
 
-Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables, tag_ tags). Only entries already in the file are listed; the game adds the rest when it saves.
-= Girişler oyunun kendi kimlikleridir (j_ jokerler, v_ kuponlar, b_ desteler, c_ sarf malzemeleri, tag_ etiketler). Yalnızca dosyada zaten bulunan girişler listelenir; kalanını oyun kaydederken ekler.
-
 # Lua table kind name
 
 Lua table
@@ -55179,6 +54970,227 @@ Chaingun rounds
 Shurikens
 = Şurikenler
 
+# Classic PC games
+
+A .SC2 file from the CITIES folder. Money, taxes, demand, department funding and ordinances. Close the game first.
+= CITIES klasöründeki bir .SC2 dosyası. Para, vergiler, talep, birim ödenekleri ve yönetmelikler. Önce oyunu kapatın.
+
+A .TFR pilot file from the game's folder. Rank, secret order, score, battles, simulator missions and kills. Close the game first.
+= Oyun klasöründeki bir .TFR pilot dosyası. Rütbe, gizli tarikat, puan, muharebeler, simülatör görevleri ve vuruşlar. Önce oyunu kapatın.
+
+A .plt pilot file from the Pilots folder (Windows version). Credits, combat rating, upgrades, licenses and ammunition. Plug-ins can give outfits other names. Close the game first.
+= Pilots klasöründeki bir .plt pilot dosyası (Windows sürümü). Kredi, savaş derecesi, yükseltmeler, lisanslar ve cephane. Eklentiler donanımlara başka adlar verebilir. Önce oyunu kapatın.
+
+A COLONY00.SAV to COLONY09.SAV file from the game's folder. Gold, the tax rate, the king's army, boycotts, and the goods and buildings of your colonies. Close the game first.
+= Oyun klasöründeki COLONY00.SAV ile COLONY09.SAV arasındaki bir dosya. Altın, vergi oranı, kralın ordusu, boykotlar ve kolonilerinizin malları ile binaları. Önce oyunu kapatın.
+
+A DARK or XEEN .SAV file from the game's folder, from Clouds of Xeen, Darkside of Xeen or both as World of Xeen. Gold, gems, food, and each character's level, attributes and things. Close the game first.
+= Oyun klasöründeki bir DARK veya XEEN .SAV dosyası; Clouds of Xeen, Darkside of Xeen veya ikisi birlikte World of Xeen. Altın, mücevher, yiyecek ve her karakterin seviyesi, nitelikleri ve eşyaları. Önce oyunu kapatın.
+
+A SAVE1.GAM to SAVE9.GAM file from the game's folder. Your wizard's gold, mana, fame, retorts and spells, and the people of your cities. Close the game first.
+= Oyun klasöründeki SAVE1.GAM ile SAVE9.GAM arasındaki bir dosya. Büyücünüzün altını, manası, şöhreti, yetenekleri ve büyüleri ile şehirlerinizin nüfusu. Önce oyunu kapatın.
+
+A slot0.imp file from the game's folder. Your treasury and warehouse, and the money of the other great powers. Close the game first.
+= Oyun klasöründeki bir slot0.imp dosyası. Hazineniz ve deponuz ile diğer büyük güçlerin parası. Önce oyunu kapatın.
+
+Arcane spells
+= Gizem büyüleri
+
+Armory
+= Silahhane
+
+Boycotted
+= Boykotlu
+
+Boycotts
+= Boykotlar
+
+Bridges
+= Köprüler
+
+Captures
+= Ele geçirmeler
+
+Casting skill points
+= Büyü yapma becerisi puanı
+
+Cavalry
+= Süvari
+
+Chaos spells
+= Kaos büyüleri
+
+Church
+= Kilise
+
+Cigars
+= Purolar
+
+Coats
+= Paltolar
+
+Colleges
+= Üniversiteler
+
+Combat rating
+= Savaş derecesi
+
+Combat simulator
+= Savaş simülatörü
+
+Commercial
+= Ticari
+
+Conditions
+= Durumlar
+
+Craft lost
+= Kaybedilen gemiler
+
+Crosses
+= Haçlar
+
+Crosses for the next immigrant
+= Sonraki göçmen için haçlar
+
+Cursed
+= Lanetli
+
+Custom House
+= Gümrük
+
+Death spells
+= Ölüm büyüleri
+
+Demand
+= Talep
+
+Devices
+= Aygıtlar
+
+Diseased
+= Hasta
+
+Docks
+= Rıhtım
+
+Eradicated
+= Yok edildi
+
+Finished goods
+= Mamul mallar
+
+Flight record
+= Uçuş kaydı
+
+Funding (%)
+= Ödenek (%)
+
+Furs
+= Kürkler
+
+Game screen: credits, combat rating, ship upgrades, licenses and ammunition
+= Oyun ekranı: kredi, savaş derecesi, gemi yükseltmeleri, lisanslar ve cephane
+
+Game screen: gold, gems, food, the bank, and each character's level, experience, attributes, conditions and items
+= Oyun ekranı: altın, mücevher, yiyecek, banka ve her karakterin seviyesi, deneyimi, nitelikleri, durumları ve eşyaları
+
+Game screen: gold, mana, fame, casting skill, retorts, every spell by name and the population of your cities
+= Oyun ekranı: altın, mana, şöhret, büyü yapma becerisi, yetenekler, adıyla her büyü ve şehirlerinizin nüfusu
+
+Game screen: gold, tax rate, the king's army, boycotts, and the goods and buildings of every colony
+= Oyun ekranı: altın, vergi oranı, kralın ordusu, boykotlar ve her koloninin malları ile binaları
+
+Game screen: money, every good in the warehouse and the money of the other great powers
+= Oyun ekranı: para, depodaki tüm mallar ve diğer büyük güçlerin parası
+
+Game screen: money, tax rates, demand, department funding, ordinances and difficulty
+= Oyun ekranı: para, vergi oranları, talep, birim ödenekleri, yönetmelikler ve zorluk
+
+Game screen: rank, secret order, status, score, battle progress, combat simulator missions and kills
+= Oyun ekranı: rütbe, gizli tarikat, durum, puan, muharebe ilerlemesi, savaş simülatörü görevleri ve vuruşlar
+
+Gems in the bank
+= Bankadaki mücevherler
+
+Highways
+= Otoyollar
+
+In force
+= Yürürlükte
+
+Insane
+= Deli
+
+Kills by craft
+= Gemi türüne göre vuruşlar
+
+King's army
+= Kralın ordusu
+
+Lasers fired
+= Ateşlenen lazerler
+
+Lasers hit
+= İsabet eden lazerler
+
+Life spells
+= Yaşam büyüleri
+
+Lumber
+= Kereste
+
+Men-O-War
+= Savaş gemileri
+
+Missions flown
+= Uçulan görevler
+
+Money of the other powers
+= Diğer güçlerin parası
+
+Muskets
+= Tüfekler
+
+Nature spells
+= Doğa büyüleri
+
+No disasters
+= Felaket yok
+
+Ordinances
+= Yönetmelikler
+
+Paralyzed
+= Felçli
+
+Picked
+= Seçildi
+
+Poisoned
+= Zehirli
+
+Police
+= Polis
+
+Rail
+= Demiryolu
+
+Raw goods
+= Ham maddeler
+
+Regulars
+= Düzenli birlikler
+
+Residential
+= Konut
+
+Retorts
+= Yetenekler
+
+Roads
+= Yollar
+
 BOF4-<NN>.DAT (one file per slot) from the game's folder. Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag. Close the game first.
 = Oyun klasöründeki BOF4-<NN>.DAT (her yuva için bir dosya). Zenny, her karakterin seviyesi, deneyimi, HP, AP ve özellikleri ile çantadaki eşyalar, silahlar, zırhlar ve aksesuarlar. Önce oyunu kapat.
 
@@ -55262,6 +55274,51 @@ Mind Magic
 
 Schools
 = Okullar
+
+Secret Order
+= Gizli Tarikat
+
+Sex
+= Cinsiyet
+
+Sorcery spells
+= Sihir büyüleri
+
+Stables
+= Ahırlar
+
+Stoned
+= Taşlaşmış
+
+Subway
+= Metro
+
+Tax per citizen
+= Vatandaş başına vergi
+
+Tax rates
+= Vergi oranları
+
+Tour of duty
+= Görev dönemi
+
+Town buildings
+= Şehir binaları
+
+Tunnels
+= Tüneller
+
+Unconscious
+= Baygın
+
+Warheads fired
+= Ateşlenen savaş başlıkları
+
+Warheads hit
+= İsabet eden savaş başlıkları
+
+Workshops
+= Atölyeler
 
 Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4
 = Documents\My Games\Ghostlight Ltd\Way of the Samurai 4
@@ -55776,6 +55833,228 @@ WayneTech Chips
 = WayneTech Çipleri
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = Oyun ekranı: studlar, WayneTech çipleri ve oyun süresi; şifreleme sizin için halledilir, geri kalan her şey Ağaç'ta.
+
+Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them; change one and check it in the game.
+= HQ'nun tuttuğu eşyalar, oyunun eşya numarasına göre (yalnızca sahip olduklarınız listelenir). Elerium, alaşımlar ve Meld bunların arasındadır; birini değiştirin ve oyunda kontrol edin.
+
+The Estate: its coffers and heirlooms
+= Malikâne: kasaları ve yadigârları
+
+The Expedition: this run
+= Sefer: bu oyun turu
+
+The Roster: heroes of the Hamlet
+= Kadro: Köy'ün kahramanları
+
+This save has no unspent skill points: the game doesn't store a 0, so there's nothing here to raise; earn one in the game first.
+= Bu kayıtta harcanmamış yetenek puanı yok: oyun 0 saklamaz, bu yüzden burada artırılacak bir şey yok; önce oyunda bir tane kazanın.
+
+savegame.dsa in a savegame_N folder (a SQLite database; the screenshot and .nfo beside it are not needed). Heroes with a party slot of 0 or more are in your party; the other rows are the characters in cutscenes and other places. Adventure points to spend are in "Spendable AP"; a talent at -500 hasn't been learned. Items and money are in the Tree.
+= savegame_N klasöründeki savegame.dsa (bir SQLite veritabanı; yanındaki ekran görüntüsü ve .nfo gerekmez). Grup slotu 0 veya daha büyük olan kahramanlar grubunuzdadır; diğer satırlar ara sahnelerdeki ve başka yerlerdeki karakterlerdir. Harcanacak macera puanları "Spendable AP" içindedir. Eşyalar ve para Ağaç'tadır. -500 olan bir yetenek henüz öğrenilmemiştir.
+
+Each save slot is edited separately; the game keeps the slot you load. Item and equipment names aren't known yet; the Values tab lists everything.
+= Her kayıt slotu ayrı ayrı düzenlenir; oyun yüklediğiniz slotu korur. Eşya ve ekipman adları henüz bilinmiyor; Değerler sekmesi her şeyi listeler.
+
+Profile: {0}
+= Profil: {0}
+
+Hand a civilisation to a human or the AI, or change whose turn it is, for hotseat or play-by-cloud games when someone drops out. Gold, faith, cities and units are in the packed part of the save, which isn't mapped yet.
+= Bir medeniyeti bir insana veya yapay zekâya devredin ya da sıranın kimde olduğunu değiştirin, biri ayrıldığında hotseat veya play-by-cloud oyunları için. Altın, inanç, şehirler ve birimler kaydın henüz eşlenmemiş paketli bölümündedir.
+
+Only entries already in the file are listed. The game adds the rest when it saves.
+= Yalnızca dosyada zaten bulunan girdiler listelenir. Oyun kalanları kaydederken ekler.
+
+Vouchers
+= Kuponlar
+
+Tags
+= Etiketler
+
+Blinds
+= Kör bahisler
+
+Editions
+= Sürümler
+
+Enhancements
+= Geliştirmeler
+
+Booster packs
+= Destek paketleri
+
+Game speed
+= Oyun hızı
+
+Dash mode
+= Atılma modu
+
+Dash assist
+= Atılma yardımı
+
+Infinite stamina
+= Sonsuz dayanıklılık
+
+Mirror mode
+= Ayna modu
+
+360° dashing
+= 360° atılma
+
+Invisible motion
+= Görünmez hareket
+
+No grabbing
+= Tutunma yok
+
+Low friction
+= Düşük sürtünme
+
+Super dashing
+= Süper atılma
+
+Play as Badeline
+= Badeline olarak oyna
+
+Sabers
+= Eğri kılıçlar
+
+Self-control
+= Öz denetim
+
+Dwarfnose
+= Cüce burnu
+
+Set traps
+= Tuzak kurma
+
+Plant lore
+= Bitki bilgisi
+
+Arcane lore
+= Büyü bilgisi
+
+Treat poison
+= Zehir tedavisi
+
+Bowmaking
+= Yay yapımı
+
+Disarm traps
+= Tuzak bozma
+
+Pick locks
+= Kilit açma
+
+Intimidate
+= Gözdağı
+
+Seduce
+= Baştan çıkarma
+
+Fast talk
+= Laf cambazlığı
+
+Human nature
+= İnsan sarraflığı
+
+No
+= Hayır
+
+None trained.
+= Eğitilen yok.
+
+Apples
+= Elma
+
+Oranges
+= Portakal
+
+Pears
+= Armut
+
+Peaches
+= Şeftali
+
+Cherries
+= Kiraz
+
+Northern
+= Kuzey
+
+Southern
+= Güney
+
+Windflowers
+= Anemon
+
+Hyacinths
+= Sümbül
+
+Tulips
+= Lale
+
+Roses
+= Gül
+
+Cosmos
+= Kozmos çiçeği
+
+Lilies
+= Zambak
+
+Mums
+= Kasımpatı
+
+Pansies
+= Hercai menekşe
+
+Monday
+= Pazartesi
+
+Tuesday
+= Salı
+
+Wednesday
+= Çarşamba
+
+Thursday
+= Perşembe
+
+Friday
+= Cuma
+
+Saturday
+= Cumartesi
+
+Interest cap
+= Faiz sınırı
+
+Bus drivers
+= Otobüs şoförleri
+
+Shirt number
+= Forma numarası
+
+Ship's captain
+= Gemi kaptanı
+
+Charm skill
+= Cazibe
+
+Movement Speed
+= Hareket hızı
+
+Crafting Skill
+= Zanaat becerisi
+
+Playable shells
+= Oynanabilir kabuklar
+
+Wooden boards
+= Tahtalar
+
+Twine cord
+= Sicim
 
 Lara
 = Lara

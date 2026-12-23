@@ -775,7 +775,7 @@ pub fn same_layers(a: &[Layer], b: &[Layer]) -> bool {
 /// and after a count is set to 0, everything but the entry that is now empty.
 pub fn verified(check: &Content, edited: &Content) -> bool {
     same_data(check, edited)
-        || matches!((check, edited), (Content::Tree(c), Content::Tree(e)) if e.compared_by_values() && e.agrees_with(c) || e.emptied_in(c))
+        || matches!((check, edited), (Content::Tree(c), Content::Tree(e)) if e.compared_by_values() && e.agrees_with(c) || e.emptied_in(c) || e.differs_in_offers(c))
 }
 
 /// Do two decoded contents carry the same data? Used to verify a save before writing it.
@@ -795,7 +795,7 @@ pub fn same_data(a: &Content, b: &Content) -> bool {
 
 /// Is it the same JSON when a whole number may be kept as a decimal one (`1e18` for
 /// 1000000000000000000), as the saves of web games do?
-fn same_json(a: &Value, b: &Value) -> bool {
+pub fn same_json(a: &Value, b: &Value) -> bool {
     match (a, b) {
         (Value::Object(x), Value::Object(y)) => x.len() == y.len() && x.iter().all(|(k, v)| y.get(k).is_some_and(|w| same_json(v, w))),
         (Value::Array(x), Value::Array(y)) => x.len() == y.len() && x.iter().zip(y).all(|(v, w)| same_json(v, w)),
@@ -2202,7 +2202,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
                 None
             } else if info.r2 {
                 Some(tx("Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.").into())
-            } else if info.header.len() < 16 {
+            } else if fmt::satisfactory::header(&info.header).is_none_or(|h| h.map.is_empty()) {
                 Some(tx("Unreal save: unpacked for you and packed again on save.").into())
             } else {
                 Some(tx("Satisfactory save: unpacked for you and packed again on save. Use Value search to find a number you know, then change it.").into())

@@ -7262,7 +7262,7 @@ Clones used
 = 已用克隆体
 
 Coffee
-= Coffee
+= 咖啡
 
 Components and modules
 = 组件和模块
@@ -9585,7 +9585,7 @@ Stamina drain rate
 = 体力消耗速度
 
 Carried items
-= 携带物品
+= 携带的物品
 
 world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
 = %LOCALAPPDATA%\VoidTrain\Saved\SaveGames 下 SaveSlot 或 Autosave 文件夹中的 world.sav。可编辑研究点数、弹药和背包中的物品。请先关闭游戏。
@@ -12742,10 +12742,10 @@ A dwarf reaches level 25 at 315,000 XP; each level before that takes a bit more 
 = 矮人在 315,000 XP 时达到 25 级；之前的每一级所需经验都比上一级略多。
 
 A full clear
-= 完全通关
+= A 全清
 
 A heart
-= 一颗心
+= A 面之心
 
 A level change is copied to the character's progression too; the load screen keeps showing the old level until the game saves again.
 = 等级的更改也会复制到角色的进度中；在游戏再次存档之前，读取画面仍会显示旧等级。
@@ -12824,9 +12824,6 @@ Ability scores
 
 Ability tree
 = 能力树
-
-About the numbers
-= 关于数值
 
 Above Clanker using his bolt
 = 在使用螺栓的 Clanker 上方
@@ -12932,9 +12929,6 @@ Akçe
 
 Alchemy
 = 炼金术
-
-Alchimie
-= Alchimie
 
 Alertness
 = 警觉
@@ -13317,9 +13311,6 @@ Area
 Ark
 = 方舟
 
-Armbrust
-= 弩
-
 Armies
 = 军队
 
@@ -13467,7 +13458,7 @@ B full clear
 = B 全清
 
 B heart
-= B 之心
+= B 面之心
 
 BC reserve
 = BC 储备
@@ -13622,9 +13613,6 @@ Best win streak
 Beta gauge
 = β 计量条
 
-Betoeren
-= Betoeren
-
 Big Guns
 = Big Guns
 
@@ -13703,12 +13691,6 @@ Boats exploded
 Body parts at full health (100) aren't written in the save, so they can't be changed here.
 = 生命值满(100)的身体部位不会写入存档，因此无法在此修改。
 
-Bogen
-= Bogen
-
-Bogenbau
-= Bogenbau
-
 Bolero of Fire
 = Bolero of Fire
 
@@ -13732,8 +13714,6 @@ Bombchu
 
 Bombos medallion
 = Bombos 勋章
-
-= 地下室钥匙门已开
 
 Bombs
 = 炸弹
@@ -13895,7 +13875,7 @@ C full clear
 = C 全清
 
 C heart
-= C 之心
+= C 面之心
 
 C-Down
 = C 下
@@ -14557,12 +14537,6 @@ Dash (84)
 Dash cooldown
 = 冲刺冷却
 
-DashAssist
-= DashAssist
-
-DashMode
-= DashMode
-
 Dashes
 = 冲刺次数
 
@@ -14725,9 +14699,6 @@ Diamond
 Difficulty (0 beginner, 1 experienced, 2 veteran, 3 genius, 4 superhuman)
 = 难度(0 新手,1 老手,2 老兵,3 天才,4 超人)
 
-Difficulty (EDifficulty::Easy, …)
-= 难度 (EDifficulty::Easy, …)
-
 Difficulty (diffNormal, …)
 = 难度 (diffNormal, …)
 
@@ -14796,9 +14767,6 @@ Dodge
 
 Dodging
 = 闪避中
-
-Dolche
-= Dolche
 
 Donald HP
 = 唐老鸭生命值
@@ -14922,9 +14890,6 @@ Eggs
 
 Eggs max
 = 蛋上限
-
-Einschuechtern
-= Einschuechtern
 
 Electric railcannon
 = 电磁轨道炮
@@ -15091,9 +15056,6 @@ Ether cylinders
 Ether medallion
 = 以太徽章
 
-Etikette
-= Etikette
-
 Etiquette
 = 礼仪
 
@@ -15256,12 +15218,6 @@ Faith
 Fake Peppino
 = Fake Peppino
 
-Fallen Entschaerfen
-= 解除陷阱
-
-Fallenstellen
-= 设置陷阱
-
 Falls
 = 坠落
 
@@ -15292,17 +15248,11 @@ Favorite
 Feathery Flap
 = Feathery Flap
 
-Fechtwaffen
-= 剑术武器
-
 Feed the Croctus
 = Feed the Croctus
 
 Feeding Juju
 = Feeding Juju
-
-Feilschen
-= 讨价还价
 
 Fertilizer
 = 肥料
@@ -15691,9 +15641,6 @@ Game.json
 GameSave_NN_GD.sav, decrypted for you and encrypted again on save. Gold is the sushi bar's money; Bei buys gear from Duff and Cobra.
 = GameSave_NN_GD.sav,会自动解密并在保存时重新加密。Gold 是寿司吧的资金;Bei 用于向 Duff 和 Cobra 购买装备。
 
-GameSpeed
-= GameSpeed
-
 GameStateSaveData.json. The in-game clock the save shows in its slot.
 = GameStateSaveData.json。存档在槽位中显示的游戏内时钟。
 
@@ -15717,9 +15664,6 @@ Gardening Glove
 
 Gas Cloud
 = Gas Cloud
-
-Gassenwissen
-= 街头知识
 
 Gatling Pea
 = 机枪射手
@@ -15789,8 +15733,6 @@ Gloom earned in total
 
 Gloom-shroom
 = 忧郁菇
-
-= 画廊钥匙门已开
 
 Gloves
 = 手套
@@ -16083,12 +16025,6 @@ Heavy shell points
 Hegemony credits
 = Hegemony 信用点
 
-Heilkunde Gift
-= Heilkunde Gift
-
-Heilkunde Wunden
-= Heilkunde Wunden
-
 Heirlooms
 = 传家宝
 
@@ -16124,9 +16060,6 @@ Hidden packages collected
 
 Hidden packages in the game
 = 游戏中的隐藏包裹
-
-Hiebwaffen
-= Hiebwaffen
 
 High Jump
 = 高跳
@@ -16334,9 +16267,6 @@ Industry
 Infinite Ammo
 = 无限弹药
 
-InfiniteStamina
-= InfiniteStamina
-
 Infinities
 = 无限
 
@@ -16442,9 +16372,6 @@ Inventory and storage
 Invincible
 = 无敌
 
-InvisibleMotion
-= InvisibleMotion
-
 Iron Boots
 = 铁靴
 
@@ -16480,9 +16407,6 @@ Item stacks
 
 Items (ids)
 = 物品(ID)
-
-Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them — change one and check it in the game.
-= 总部持有的物品(按游戏物品编号，仅列出已有的)。其中包括 Elerium、合金和 Meld,修改后请在游戏中确认。
 
 Items HQ holds, by the game's template name.
 = 总部持有的物品(按游戏模板名称)。
@@ -16817,9 +16741,6 @@ Loss streak
 Lovers
 = 恋人
 
-LowFriction
-= LowFriction
-
 Luigi
 = 路易吉
 
@@ -16858,9 +16779,6 @@ Magical weapons
 
 Magicka
 = Magicka
-
-Magiekunde
-= Magiekunde
 
 Magnet
 = 磁铁
@@ -17111,9 +17029,6 @@ Melee Weapons
 Members
 = 成员
 
-Menschenkenntnis
-= Menschenkenntnis
-
 Mercantile
 = 交易
 
@@ -17128,8 +17043,6 @@ Merman Statue
 
 Meta.sav of a save slot. Blackstone is the Ark's research currency; SaveState.sav (the game's checksum of this file) is updated when you save.
 = 存档槽的 Meta.sav。Blackstone 是方舟的研究货币;SaveState.sav(游戏对此文件的校验和)会在保存时更新。
-
-= 魔法镜
 
 Metal Cap switch
 = 金属帽开关
@@ -17181,9 +17094,6 @@ Mirage
 
 Mirror Shield
 = Mirror Shield
-
-MirrorMode
-= MirrorMode
 
 Misconduct
 = 不当行为
@@ -17542,9 +17452,6 @@ No wood, stone, ores, bars or other crafting materials in the backpack.
 No worlds found in this save.
 = 此存档中未找到世界。
 
-NoGrabbing
-= NoGrabbing
-
 Nobility
 = 贵族
 
@@ -17857,9 +17764,6 @@ Personality
 Pet carriers
 = 宠物笼
 
-Pflanzenkunde
-= Pflanzenkunde
-
 Phone
 = 电话
 
@@ -17934,9 +17838,6 @@ Play time (ticks)
 
 Play time counts frames (30 a second). The story flags are under Other lines (Advanced).
 = 游戏时间以帧计（每秒 30 帧）。剧情标记在“其他行（高级）”下。
-
-PlayAsBadeline
-= PlayAsBadeline
 
 Played
 = 已游玩
@@ -18184,9 +18085,6 @@ Quota fulfilled
 Quotas passed
 = 已通过配额
 
-Quote
-= 语录
-
 RNG
 = RNG
 
@@ -18297,9 +18195,6 @@ Rare shards
 
 Rat-a-tat Rap
 = Rat-a-tat Rap
-
-Raufen
-= Raufen
 
 Raw Whalebone
 = Raw Whalebone
@@ -18613,9 +18508,6 @@ STR
 Sacrifices
 = 祭品
 
-Saebel
-= Saebel
-
 Saejima
 = Saejima
 
@@ -18721,20 +18613,8 @@ Sawed-On
 Scale
 = 缩放
 
-Schleichen
-= Schleichen
-
-Schloesser
-= Schloesser
-
-Schmieden
-= Schmieden
-
 Scholars
 = 学者
-
-Schwerter
-= Schwerter
 
 Science
 = 科学
@@ -18776,7 +18656,7 @@ Season
 = 季节
 
 Second
-= 第二
+= 秒
 
 Second sled race against Boggy
 = 第二场对战 Boggy 的雪橇赛
@@ -18816,9 +18696,6 @@ Security
 
 Seed slot upgrades
 = 种子槽升级
-
-Selbstbeherrschung
-= Selbstbeherrschung
 
 Selected character
 = 所选角色
@@ -18896,7 +18773,7 @@ Shell game plays
 = 猜壳游戏次数
 
 Shells
-= 躯壳
+= 霰弹
 
 Shield
 = 护盾
@@ -19008,9 +18885,6 @@ Silver PP7
 
 Silver stacks
 = 银堆叠
-
-Sinnenschaerfe
-= Sinnenschaerfe
 
 Skill
 = 技能
@@ -19414,9 +19288,6 @@ Speed booster
 Speedrun challenge available
 = 速通挑战可用
 
-Speere
-= Speere
-
 Spell levels: 0 not learned, 1 the first form, 2 the upgraded one. Set Mode back to 0 to open a dead Steel Soul save as a normal one.
 = 法术等级：0＝未学会，1＝初始形态，2＝升级形态。将“模式”改回0，即可把已死亡的Steel Soul存档当作普通存档打开。
 
@@ -19512,9 +19383,6 @@ Stack
 
 Stack sizes of the party's backpack. Items are shown by their internal resource name; items can't be added here.
 = 队伍背包的堆叠数量。物品以内部资源名显示；无法在此添加物品。
-
-Staebe
-= Staebe
 
 Cooking
 = 烹饪
@@ -19803,16 +19671,11 @@ Super Stache Bean
 Super Syrup Jar
 = Super Syrup Jar
 
-= 已获得的星星
-
 Super missiles
 = 超级导弹
 
 Super missiles (max)
 = 超级导弹(上限)
-
-SuperDashing
-= SuperDashing
 
 Supplies (count + 1000)
 = 物资(数量 + 1000)
@@ -19834,8 +19697,6 @@ Suspension damage
 
 Swimming
 = 游泳
-
-= 超级导弹(最大)
 
 Sword
 = 剑
@@ -19918,9 +19779,6 @@ Tar lost on death
 Targets killed this loop
 = 本循环击杀的目标
 
-Taschendiebstahl
-= 扒窃
-
 Task and contest payouts
 = 任务和竞赛奖金
 
@@ -19975,12 +19833,6 @@ The 18/xx bonus only counts for warriors with Strength 18.
 The Ark
 = 方舟
 
-The Estate — its coffers and heirlooms
-= 庄园——金库与传家宝
-
-The Expedition — this run
-= 远征——本轮
-
 The Heroes of this run
 = 本轮的英雄
 
@@ -19995,9 +19847,6 @@ The Noise
 
 The Planet Crafter
 = The Planet Crafter
-
-The Roster — heroes of the Hamlet
-= 名册——村庄英雄
 
 The Secret Aquarium
 = The Secret Aquarium
@@ -20137,9 +19986,6 @@ The save keeps the player's credits in {0} places; these are the values as the g
 The save lists 35 platform slots in order: Mother Base, then FOB 1 to 4, each Command, Combat, R&D, Base Development, Support, Intel, Medical (matches the in-game base screens). Not every FOB platform exists until built in the game.
 = 存档按顺序列出 35 个平台栏位：母基地，然后是 FOB 1 至 4，每个都包含指挥、战斗、研发、基地开发、支援、情报、医疗（与游戏内基地界面一致）。FOB 平台需在游戏中建造后才会存在。
 
-The save's MD5 is written again when you save.
-= 存档的 MD5 会在保存时重新写入。
-
 The save's checksum is updated when you save.
 = 存档的校验和会在保存时更新。
 
@@ -20197,9 +20043,6 @@ This save has no households.
 This save has no ship upgrades.
 = 此存档没有飞船升级。
 
-This save has no unspent skill points: the game doesn't store a 0, so there's nothing here to raise — earn one in the game first.
-= 此存档没有未使用的技能点：游戏不保存 0，因此这里无可提升的内容——请先在游戏中获得一点。
-
 This save keeps no vitals.
 = 此存档不含生命体征。
 
@@ -20212,9 +20055,6 @@ This world has no chests.
 This world has no signs.
 = 此世界没有告示牌。
 
-ThreeSixtyDashing
-= ThreeSixtyDashing
-
 Throwing
 = 投掷
 
@@ -20226,9 +20066,6 @@ Tickets
 
 Tier
 = 阶级
-
-Tierkunde
-= Tierkunde
 
 Time
 = 时间
@@ -20493,9 +20330,6 @@ Twin Sunflower
 
 Two-handed
 = 双手
-
-Ueberreden
-= Ueberreden
 
 Ultra Candy
 = 超级糖果
@@ -20779,9 +20613,6 @@ Whole value
 Wild Dancer
 = 狂野舞者
 
-Wildnisleben
-= Wildnisleben
-
 Will and the shop
 = Will 与商店
 
@@ -20902,9 +20733,6 @@ Worn
 Writes the game's own unlock code into every achievement, mystery ending, enemy, event and pantheon entry whose code is known. Characters, outfits and the other rewards that follow from achievements unlock with them.
 = 将游戏自身的解锁代码写入每个已知代码的成就、神秘结局、敌人、事件和万神殿条目。随成就而来的角色、服装及其他奖励也会一并解锁。
 
-Wurfwaffen
-= Wurfwaffen
-
 X-ray scope
 = X光瞄准镜
 
@@ -20974,15 +20802,6 @@ Zora's Sapphire
 Zora's flippers
 = Zora的脚蹼
 
-Zw Hiebwaffen
-= Zw Hiebwaffen
-
-Zw Schwerter
-= Zw Schwerter
-
-Zwergennase
-= Zwergennase
-
 carried
 = 携带中
 
@@ -21025,12 +20844,6 @@ pg (money)
 quality
 = 品质
 
-rget Entity Id
-= rget Entity Id
-
-rget Size
-= rget Size
-
 saveData.ini (the file is a GameMaker ini; values are written as text like 1.000000). Scores are points, ranks are the letters d, c, b, a, s and p, treasure is 1 when found and secrets found are 0 to 3.
 = saveData.ini（该文件是 GameMaker 的 ini；值以 1.000000 这样的文本写入）。分数为点数，评级为字母 d、c、b、a、s 和 p，宝物找到时为 1，已找到的秘密为 0 至 3。
 
@@ -21039,9 +20852,6 @@ saveFile<n>.sav: level, ability points, life and energy cells, keystones, mapsto
 
 save_auto.bin and the other .bin saves in the game's save folder (each is a zip; the text inside is opened for you). Weapons and upgrades are in the Tree tab under PlayerTemplate.
 = 游戏存档文件夹中的 save_auto.bin 及其他 .bin 存档（均为 zip，其中的文本会自动打开）。武器和升级位于“树”选项卡的 PlayerTemplate 下。
-
-savegame.dsa in a savegame_N folder (a SQLite database; the screenshot and .nfo beside it are not needed). Heroes with a party slot of 0 or more are in your party; the other rows are the characters in cutscenes and other places. Adventure points to spend are in "Spendable AP". Items and money are in the Tree.
-= savegame_N 文件夹中的 savegame.dsa（SQLite 数据库；旁边的截图和 .nfo 不需要）。队伍位为 0 或更大的英雄在您的队伍中；其余行是过场动画及其他地点的角色。可花费的冒险点数在“Spendable AP”中。物品和金钱位于树视图中。
 
 savegameN.sav in the Steam remote folder. Each of the four playable characters keeps their own money, experience and skill orbs. The save has no checksum; close the game first.
 = Steam remote 文件夹中的 savegameN.sav。四名可玩角色各自拥有独立的金钱、经验和技能宝珠。存档没有校验和；请先关闭游戏。
@@ -21444,8 +21254,6 @@ Whole Dog key
 
 GameUnlocks.dat in Documents\\Streets of Rogue\\CloudData. Nuggets buy unlocks; every agent, item, trait and floor is listed with whether it is unlocked and what it costs. Close the game first.
 = 位于 Documents\Streets of Rogue\CloudData 的 GameUnlocks.dat。Nuggets 用于购买解锁项；每个角色、道具、特质和楼层都会列出解锁状态和价格。请先关闭游戏。
-
-= 彩虹上的飞翼马里奥
 
 # src/game_ui/simple/specs.rs (Final Fantasy VI SNES)
 
@@ -25684,9 +25492,6 @@ Charm {0}
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = 第 {0} 周期  ·  {1} 名复制人  ·  Oxygen Not Included
 
-Each save slot is edited separately; the game keeps the slot you load. Item and equipment names aren't known yet — the Values tab lists everything.
-= 每个存档槽需单独编辑；游戏会保留你加载的存档槽。物品和装备名称暂时未知——“数值”标签页列出了全部内容。
-
 Floor {0}
 = 第 {0} 层
 
@@ -25722,9 +25527,6 @@ Round {0}
 
 Skills learned: {0}
 = 已学技能：{0}
-
-Slot {0} — {1}
-= 存档位 {0} — {1}
 
 Staff ({0})
 = 人员（{0}）
@@ -25938,9 +25740,6 @@ Painting changes what fills each cell: its element, mass, temperature and germs.
 
 Pocket {0}
 = 口袋 {0}
-
-Profile — {0}
-= 档案 — {0}
 
 Rocket {0}
 = 火箭 {0}
@@ -26430,9 +26229,6 @@ Characters are numbered in the order the save keeps them (Cloud is usually first
 
 Items and materials go up to 99. Removing frees the slot when you save. Key items, currencies, outfits, folios and trophies are shown but can't be removed. Armor and accessories someone is wearing can't be removed (in Rebirth they can't be removed at all, only changed in number).
 = 物品和材料最多 99 个。移除后，保存时会释放该栏位。关键物品、货币、服装、图鉴册和奖杯会显示，但无法移除。有人正在穿戴的护甲和饰品无法移除（在《重生》中完全无法移除，只能修改数量）。
-
-Hand a civilisation to a human or the AI, or change whose turn it is — for hotseat or play-by-cloud games when someone drops out. Gold, faith, cities and units are in the packed part of the save, which isn't mapped yet.
-= 可以把某个文明交给人类玩家或 AI，或更改轮到谁行动——适用于热座或云端对战中有人退出的情况。黄金、信仰、城市和单位位于存档的压缩部分，目前尚未解析。
 
 Pieces this save doesn't have at any level. They're added at their base level when you save; upgrade them at a shop in the game. Up to 32 at a time. Keep a copy of game.sav until you've loaded the save in the game.
 = 此存档中任何等级都没有的装备。保存时会以基础等级添加，请在游戏内商店中升级。一次最多 32 件。在游戏中成功读取存档之前，请保留一份 game.sav 的副本。
@@ -46606,9 +46402,6 @@ A ticked entry is discovered, so it shows in the collection instead of as a ques
 A ticked entry has had its "new" badge seen, so the badge is gone.
 = 勾选的条目已看过“新”提示，提示会消失。
 
-Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables, tag_ tags). Only entries already in the file are listed; the game adds the rest when it saves.
-= 条目是游戏自己的 ID(j_ 小丑牌、v_ 优惠券、b_ 牌组、c_ 消耗牌、tag_ 标签)。只列出文件中已有的条目；其余的由游戏在保存时添加。
-
 # Lua table kind name
 
 Lua table
@@ -55135,6 +54928,272 @@ Chaingun rounds
 Shurikens
 = 手里剑
 
+# Classic PC games
+
+A .SC2 file from the CITIES folder. Money, taxes, demand, department funding and ordinances. Close the game first.
+= CITIES 文件夹中的 .SC2 文件。金钱、税收、需求、部门拨款和法令。请先关闭游戏。
+
+A .TFR pilot file from the game's folder. Rank, secret order, score, battles, simulator missions and kills. Close the game first.
+= 游戏文件夹中的 .TFR 飞行员文件。军衔、秘密教团、得分、战役、模拟器任务和击落数。请先关闭游戏。
+
+A .plt pilot file from the Pilots folder (Windows version). Credits, combat rating, upgrades, licenses and ammunition. Plug-ins can give outfits other names. Close the game first.
+= Pilots 文件夹中的 .plt 飞行员文件（Windows 版）。信用点、战斗评级、升级、许可证和弹药。插件可能会给装备换用其他名称。请先关闭游戏。
+
+A COLONY00.SAV to COLONY09.SAV file from the game's folder. Gold, the tax rate, the king's army, boycotts, and the goods and buildings of your colonies. Close the game first.
+= 游戏文件夹中的 COLONY00.SAV 至 COLONY09.SAV 文件。金币、税率、国王的军队、抵制，以及各殖民地的货物和建筑。请先关闭游戏。
+
+A DARK or XEEN .SAV file from the game's folder, from Clouds of Xeen, Darkside of Xeen or both as World of Xeen. Gold, gems, food, and each character's level, attributes and things. Close the game first.
+= 游戏文件夹中的 DARK 或 XEEN .SAV 文件，来自 Clouds of Xeen、Darkside of Xeen 或两者合并的 World of Xeen。金币、宝石、食物，以及每个角色的等级、属性和物品。请先关闭游戏。
+
+A SAVE1.GAM to SAVE9.GAM file from the game's folder. Your wizard's gold, mana, fame, retorts and spells, and the people of your cities. Close the game first.
+= 游戏文件夹中的 SAVE1.GAM 至 SAVE9.GAM 文件。巫师的金币、法力、名望、专长和法术，以及城市的人口。请先关闭游戏。
+
+A slot0.imp file from the game's folder. Your treasury and warehouse, and the money of the other great powers. Close the game first.
+= 游戏文件夹中的 slot0.imp 文件。你的国库和仓库，以及其他列强的资金。请先关闭游戏。
+
+Arcane spells
+= 奥术法术
+
+Armory
+= 军械库
+
+Boycotted
+= 已抵制
+
+Boycotts
+= 抵制
+
+Bridges
+= 桥梁
+
+Captures
+= 俘获数
+
+Casting skill points
+= 施法技能点数
+
+Cavalry
+= 骑兵
+
+Chaos spells
+= 混沌法术
+
+Church
+= 教堂
+
+Cigars
+= 雪茄
+
+Coats
+= 大衣
+
+Colleges
+= 大学
+
+Combat rating
+= 战斗评级
+
+Combat simulator
+= 战斗模拟器
+
+Commercial
+= 商业
+
+Conditions
+= 状态
+
+Craft lost
+= 损失战机
+
+Crosses
+= 十字架
+
+Crosses for the next immigrant
+= 下一位移民所需十字架
+
+Cursed
+= 被诅咒
+
+Custom House
+= 海关
+
+Death spells
+= 死亡法术
+
+Demand
+= 需求
+
+Devices
+= 装置
+
+Diseased
+= 患病
+
+Docks
+= 码头
+
+Eradicated
+= 湮灭
+
+Finished goods
+= 制成品
+
+Flight record
+= 飞行记录
+
+Funding (%)
+= 拨款 (%)
+
+Furs
+= 毛皮
+
+Game screen: credits, combat rating, ship upgrades, licenses and ammunition
+= 游戏界面：信用点、战斗评级、飞船升级、许可证和弹药
+
+Game screen: gold, gems, food, the bank, and each character's level, experience, attributes, conditions and items
+= 游戏界面：金币、宝石、食物、银行，以及每个角色的等级、经验、属性、状态和物品
+
+Game screen: gold, mana, fame, casting skill, retorts, every spell by name and the population of your cities
+= 游戏界面：金币、法力、名望、施法技能、专长、所有带名称的法术和城市人口
+
+Game screen: gold, tax rate, the king's army, boycotts, and the goods and buildings of every colony
+= 游戏界面：金币、税率、国王的军队、抵制，以及每个殖民地的货物和建筑
+
+Game screen: money, every good in the warehouse and the money of the other great powers
+= 游戏界面：金钱、仓库中的所有货物和其他列强的资金
+
+Game screen: money, tax rates, demand, department funding, ordinances and difficulty
+= 游戏界面：金钱、税率、需求、部门拨款、法令和难度
+
+Game screen: rank, secret order, status, score, battle progress, combat simulator missions and kills
+= 游戏界面：军衔、秘密教团、状态、得分、战役进度、战斗模拟器任务和击落数
+
+Gems in the bank
+= 银行中的宝石
+
+Highways
+= 高速公路
+
+In force
+= 生效中
+
+Insane
+= 疯狂
+
+Kills by craft
+= 各机型击落数
+
+King's army
+= 国王的军队
+
+Lasers fired
+= 激光发射数
+
+Lasers hit
+= 激光命中数
+
+Life spells
+= 生命法术
+
+Lumber
+= 木材
+
+Men-O-War
+= 战舰
+
+Missions flown
+= 已飞任务
+
+Money of the other powers
+= 其他列强的资金
+
+Muskets
+= 火枪
+
+Nature spells
+= 自然法术
+
+No disasters
+= 无灾害
+
+Ordinances
+= 法令
+
+Paralyzed
+= 麻痹
+
+Picked
+= 已选
+
+Poisoned
+= 中毒
+
+Police
+= 警察
+
+Rail
+= 铁路
+
+Raw goods
+= 原料
+
+Regulars
+= 正规军
+
+Residential
+= 住宅
+
+Retorts
+= 专长
+
+Roads
+= 道路
+
+Secret Order
+= 秘密教团
+
+Sex
+= 性别
+
+Sorcery spells
+= 巫术法术
+
+Stables
+= 马厩
+
+Stoned
+= 石化
+
+Subway
+= 地铁
+
+Tax per citizen
+= 每位市民税额
+
+Tax rates
+= 税率
+
+Tour of duty
+= 服役战役
+
+Town buildings
+= 城镇建筑
+
+Tunnels
+= 隧道
+
+Unconscious
+= 昏迷
+
+Warheads fired
+= 弹头发射数
+
+Warheads hit
+= 弹头命中数
+
+Workshops
+= 作坊
+
 BOF4-<NN>.DAT (one file per slot) from the game's folder. Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag. Close the game first.
 = 游戏文件夹中的 BOF4-<NN>.DAT（每个存档位一个文件）。Zenny，每个角色的等级、经验、HP、AP 和属性，以及包里的物品、武器、防具和饰品。请先关闭游戏。
 
@@ -55758,6 +55817,228 @@ WayneTech Chips
 = 韦恩科技芯片
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = 游戏界面：积木币、韦恩科技芯片和游戏时间；加密会自动处理，其余内容都在树状视图中。
+
+Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them; change one and check it in the game.
+= 总部持有的物品(按游戏物品编号，仅列出已有的)。其中包括 Elerium、合金和 Meld,修改后请在游戏中确认。
+
+The Estate: its coffers and heirlooms
+= 庄园：金库与传家宝
+
+The Expedition: this run
+= 远征：本轮
+
+The Roster: heroes of the Hamlet
+= 名册：村庄英雄
+
+This save has no unspent skill points: the game doesn't store a 0, so there's nothing here to raise; earn one in the game first.
+= 此存档没有未使用的技能点：游戏不保存 0，因此这里无可提升的内容；请先在游戏中获得一点。
+
+savegame.dsa in a savegame_N folder (a SQLite database; the screenshot and .nfo beside it are not needed). Heroes with a party slot of 0 or more are in your party; the other rows are the characters in cutscenes and other places. Adventure points to spend are in "Spendable AP"; a talent at -500 hasn't been learned. Items and money are in the Tree.
+= savegame_N 文件夹中的 savegame.dsa（SQLite 数据库；旁边的截图和 .nfo 不需要）。队伍位为 0 或更大的英雄在您的队伍中；其余行是过场动画及其他地点的角色。可花费的冒险点数在“Spendable AP”中。物品和金钱位于树视图中。数值为 -500 的才能尚未学会。
+
+Each save slot is edited separately; the game keeps the slot you load. Item and equipment names aren't known yet; the Values tab lists everything.
+= 每个存档槽需单独编辑；游戏会保留你加载的存档槽。物品和装备名称暂时未知；“数值”标签页列出了全部内容。
+
+Profile: {0}
+= 档案：{0}
+
+Hand a civilisation to a human or the AI, or change whose turn it is, for hotseat or play-by-cloud games when someone drops out. Gold, faith, cities and units are in the packed part of the save, which isn't mapped yet.
+= 可以把某个文明交给人类玩家或 AI，或更改轮到谁行动，适用于热座或云端对战中有人退出的情况。黄金、信仰、城市和单位位于存档的压缩部分，目前尚未解析。
+
+Only entries already in the file are listed. The game adds the rest when it saves.
+= 只列出文件中已有的条目。其余条目由游戏在存档时添加。
+
+Vouchers
+= 优惠券
+
+Tags
+= 标签
+
+Blinds
+= 盲注
+
+Editions
+= 版本
+
+Enhancements
+= 增强
+
+Booster packs
+= 补充包
+
+Game speed
+= 游戏速度
+
+Dash mode
+= 冲刺模式
+
+Dash assist
+= 冲刺辅助
+
+Infinite stamina
+= 无限体力
+
+Mirror mode
+= 镜像模式
+
+360° dashing
+= 360°冲刺
+
+Invisible motion
+= 隐形移动
+
+No grabbing
+= 禁止攀爬
+
+Low friction
+= 低摩擦力
+
+Super dashing
+= 超级冲刺
+
+Play as Badeline
+= 扮演 Badeline
+
+Sabers
+= 军刀
+
+Self-control
+= 自制
+
+Dwarfnose
+= 矮人之鼻
+
+Set traps
+= 布置陷阱
+
+Plant lore
+= 植物学识
+
+Arcane lore
+= 奥术学识
+
+Treat poison
+= 治疗中毒
+
+Bowmaking
+= 制弓
+
+Disarm traps
+= 解除陷阱
+
+Pick locks
+= 撬锁
+
+Intimidate
+= 威吓
+
+Seduce
+= 魅惑
+
+Fast talk
+= 巧言
+
+Human nature
+= 识人
+
+No
+= 否
+
+None trained.
+= 没有已训练的技能。
+
+Apples
+= 苹果
+
+Oranges
+= 橙子
+
+Pears
+= 梨
+
+Peaches
+= 桃子
+
+Cherries
+= 樱桃
+
+Northern
+= 北半球
+
+Southern
+= 南半球
+
+Windflowers
+= 银莲花
+
+Hyacinths
+= 风信子
+
+Tulips
+= 郁金香
+
+Roses
+= 玫瑰
+
+Cosmos
+= 秋英
+
+Lilies
+= 百合
+
+Mums
+= 菊花
+
+Pansies
+= 三色堇
+
+Monday
+= 星期一
+
+Tuesday
+= 星期二
+
+Wednesday
+= 星期三
+
+Thursday
+= 星期四
+
+Friday
+= 星期五
+
+Saturday
+= 星期六
+
+Interest cap
+= 利息上限
+
+Bus drivers
+= 公交司机
+
+Shirt number
+= 球衣号码
+
+Ship's captain
+= 船长
+
+Charm skill
+= 魅力
+
+Movement Speed
+= 移动速度
+
+Crafting Skill
+= 制作技能
+
+Playable shells
+= 可用躯壳
+
+Wooden boards
+= 木板
+
+Twine cord
+= 细绳
 
 Lara
 = 劳拉

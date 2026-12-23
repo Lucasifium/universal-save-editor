@@ -1,5 +1,5 @@
 name = "Advance Wars"
-tab = "Save"
+tab = "Saved game"
 accent = [200, 90, 40]
 kind = "Advance Wars save"
 markers = ["/Save/Coins", "/COs"]
@@ -10,7 +10,7 @@ tiles = [
 ]
 
 [[sections]]
-title = "Save"
+title = "Saved game"
 rows = [
     ["Name", "/Save/Name"],
     ["Coins", "/Save/Coins"],
