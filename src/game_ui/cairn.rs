@@ -51,7 +51,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             egui::ScrollArea::vertical().show_list(ui, "cairn_save_list", 220.0, |ui| {
                 for (entry, label) in &saves {
                     let shown = *entry == cur;
-                    let resume = if newest.as_deref() == Some(entry.as_str()) { format!("  \u{2014} {}", tr("the game continues from this one")) } else { String::new() };
+                    let resume = if newest.as_deref() == Some(entry.as_str()) { format!("  \u{b7}  {}", tr("the game continues from this one")) } else { String::new() };
                     let text = if shown { RichText::new(format!("{label}  {}{resume}", tr("(open)"))).strong() } else { RichText::new(format!("{label}{resume}")) }; // i18n-ok
                     if ui.selectable_label(shown, text).on_hover_text(entry).clicked() && !shown {
                         open = Some(entry.clone());

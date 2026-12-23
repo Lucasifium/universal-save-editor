@@ -9,6 +9,19 @@
 - Single Player Tarkov: hideout stations, and a button to max every skill.
 - Ready or Not: a screen for your profile, to add completed missions and grades and open their rewards.
 - Gas Station Simulator: fuel, garage and warehouse levels, what you carry, and decorations. Saves where the station has no money open their screen again.
+- Kena: Bridge of Spirits: new screen for crystals, Rot, health upgrades, abilities and hats.
+- Lords of the Fallen (2023): new screen for vigor, attributes, items, upgrade materials, weapon levels and the storage.
+- Saints Row (2022): new screen for cash, experience, perks and weapon skins.
+- Caribbean Legend: new screen for money, doubloons, reputation, skills, attributes, the ship, its crew and cargo.
+- Sniper Ghost Warrior Contracts 2: new screens for money, tokens, skills, and the ammo and gadgets you carry in a mission.
+- Sniper Ghost Warrior Contracts: new screens for money, tokens, skills, and the ammo and gadgets you carry in a mission.
+- Sniper Ghost Warrior 3: new screen for money, crafting parts, skill points, skills and the stash.
+- Sniper: Ghost Warrior 2: new screen for health, ammo, grenades and medkits.
+- Prey (2017): new screen for health, psi points, oxygen, items, crafting materials and weapons, Mooncrash included.
+- Master of Magic, Might and Magic: World of Xeen, Sid Meier's Colonization, SimCity 2000, Imperialism II, Escape Velocity Nova and Star Wars: TIE Fighter: new screens.
+- Suikoden I & II HD Remaster: changes to characters, gear and bags can be saved again instead of being refused.
+- OpenXcom: bases can be renamed and soldiers moved from one base to another.
+- Depth Hunter 2: the profile's checksum is written again after a change.
 - Hammerwatch: new screen for each player's class, money, lives, health, mana and potion, the difficulty and the modifiers.
 - Jagged Alliance: new screen for money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in.
 - The Elder Scrolls Adventures: Redguard: new screen for gold, potions and other supplies, and which items Cyrus carries.
@@ -81,6 +94,12 @@
 - Slime Rancher: learn any gadget blueprint.
 - Minecraft: choose which potion a bottle or tipped arrow is, add items in Java 1.8 to 1.12 worlds, and change the player of a Bedrock world straight from its folder.
 - Pokémon Sword, Shield, Scarlet and Violet: mark Pokémon as seen or caught in the Pokédex.
+- Game screens are easier to read: long lists use the full width of the window, long decimals are rounded (hover to see them in full), and the Balatro collection is sorted by kind.
+- Final Fantasy Pixel Remaster: items and key items are listed by name.
+- Dying Light: the Legend level can be raised up to 250.
+- Farming Simulator 22 and 25: the economic difficulty shows and changes correctly.
+- Drakensang: talents are named in English.
+- Numbers in summaries follow the chosen language (1.234 in German, 1 234 in Russian), and more labels are translated.
 - Painkiller, Weird West, Lionheart, Dark Sector and Forgive Me Father: new screens.
 - Might and Magic VI and VIII, Little Big Adventure 2, The Sinking City, Terminator: Resistance, Gun and Tony Hawk's American Wasteland: new screens.
 - AMID EVIL, Sacred 2: Fallen Angel and Space Siege: new screens.
