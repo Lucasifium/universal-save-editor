@@ -61713,3 +61713,55 @@ Lisa
 
 Lumber
 = 木材
+
+# Disney Epic Mickey: Rebrushed
+
+Slot<n>_AutoSave<n>.sav, one set of files per slot. E-tickets, health, paint, thinner, guardians and sketches. Close the game first.
+= Slot<n>_AutoSave<n>.sav。スロットごとに一組のファイルがあります。Eチケット、体力、ペイント、うすめ液、ガーディアン、スケッチ。先にゲームを閉じてください。
+Game screen: e-tickets, health, paint, thinner, guardians and sketches
+= ゲーム画面: Eチケット、体力、ペイント、うすめ液、ガーディアン、スケッチ
+E-tickets
+= Eチケット
+Thinner
+= うすめ液
+Guardians
+= ガーディアン
+Anvil sketches
+= 金床のスケッチ
+TV sketches
+= テレビのスケッチ
+Watch sketches
+= 時計のスケッチ
+What Mickey can hold
+= ミッキーが持てる上限
+
+# Carnivores 2
+
+trophy00.sav to trophy05.sav in the game's folder, one file per hunter. Points. Close the game first.
+= ゲームフォルダーの trophy00.sav から trophy05.sav。ハンターごとに 1 ファイルです。ポイント。先にゲームを閉じてください。
+Game screen: points
+= ゲーム画面: ポイント
+Shots
+= 発射数
+
+# Thief (2014)
+
+Thief<slot>C.sav, the last checkpoint of the slot, or another Thief<slot> file next to it. Only supplies you have already found are listed. Gold, focus points, arrows, food and poppies. Close the game first.
+= スロットの最後のチェックポイント Thief<slot>C.sav、または同じ場所にある別の Thief<slot> ファイル。すでに見つけた補給品だけが表示されます。ゴールド、フォーカスポイント、矢、食料、ケシの花。先にゲームを閉じてください。
+Game screen: gold, focus points, arrows, food and poppies
+= ゲーム画面: ゴールド、フォーカスポイント、矢、食料、ケシの花
+Focus points
+= フォーカスポイント
+Sawtooth arrows
+= ノコギリ刃の矢
+Blunt arrows
+= 鈍い矢
+Blast arrows
+= 爆発の矢
+Choke arrows
+= 窒息の矢
+Poppies
+= ケシの花
+
+Mickey
+= ミッキー

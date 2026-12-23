@@ -61791,3 +61791,55 @@ Lisa
 
 Lumber
 = 木材
+
+# Disney Epic Mickey: Rebrushed
+
+Slot<n>_AutoSave<n>.sav, one set of files per slot. E-tickets, health, paint, thinner, guardians and sketches. Close the game first.
+= Slot<n>_AutoSave<n>.sav，每個存檔位一組檔案。電子券、生命值、顏料、稀釋劑、守護者和草圖。請先關閉遊戲。
+Game screen: e-tickets, health, paint, thinner, guardians and sketches
+= 遊戲畫面：電子券、生命值、顏料、稀釋劑、守護者和草圖
+E-tickets
+= 電子券
+Thinner
+= 稀釋劑
+Guardians
+= 守護者
+Anvil sketches
+= 鐵砧草圖
+TV sketches
+= 電視草圖
+Watch sketches
+= 手錶草圖
+What Mickey can hold
+= 米奇的持有上限
+
+# Carnivores 2
+
+trophy00.sav to trophy05.sav in the game's folder, one file per hunter. Points. Close the game first.
+= 遊戲資料夾中的 trophy00.sav 到 trophy05.sav，每個獵人一個檔案。點數。請先關閉遊戲。
+Game screen: points
+= 遊戲畫面：點數
+Shots
+= 射擊次數
+
+# Thief (2014)
+
+Thief<slot>C.sav, the last checkpoint of the slot, or another Thief<slot> file next to it. Only supplies you have already found are listed. Gold, focus points, arrows, food and poppies. Close the game first.
+= Thief<slot>C.sav（該存檔位的最後檢查點）或旁邊的其他 Thief<slot> 檔案。只列出已經找到過的補給品。金幣、專注點數、箭、食物和罌粟花。請先關閉遊戲。
+Game screen: gold, focus points, arrows, food and poppies
+= 遊戲畫面：金幣、專注點數、箭、食物和罌粟花
+Focus points
+= 專注點數
+Sawtooth arrows
+= 鋸齒箭
+Blunt arrows
+= 鈍頭箭
+Blast arrows
+= 爆破箭
+Choke arrows
+= 窒息箭
+Poppies
+= 罌粟花
+
+Mickey
+= 米奇

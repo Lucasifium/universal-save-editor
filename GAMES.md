@@ -148,7 +148,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (52)</summary>
+<summary><strong>C</strong> (53)</summary>
 
 | Game | Screen |
 |---|---|
@@ -163,6 +163,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Caravan | *Caravan*: money, and the main character's rank, experience, health, offense, defense and guile. |
 | Caribbean Legend | *Captain*: money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo. |
 | Carmageddon | *Career*: credits, rank and the armor, power and offensive upgrades, also in Splat Pack saves |
+| Carnivores 2 | *Hunter*: the points that pay for weapons, areas and dinosaurs, next to the hunter's shots, hits and trophies |
 | Castle Flipper | Money, stone, wood, skill points and the current mission. |
 | Castle on the Coast | *Giraffe*: flower points and the spiky, moon and orb star keys. |
 | Castlevania Advance Collection | Circle of the Moon, Harmony of Dissonance and Aria of Sorrow in one file, with every slot you have used in each region. Level, stats, gold and equipment, the inventory by name, DSS cards, souls, spell books, relics, abilities, warp rooms and the unlocked modes. |
@@ -208,7 +209,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (98)</summary>
+<summary><strong>D</strong> (99)</summary>
 
 | Game | Screen |
 |---|---|
@@ -270,6 +271,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Disgaea PC | *Characters*: each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana. |
 | Dishonored | *Corvo*: coins. Runes, rewire tools and elixirs aren't editable yet. |
 | Dishonored 2 | *Bonecharms*: Raw Whalebone, runes, and crossbow bolts, pistol bullets, grenades, spring razors and stun mines up to what the player can carry, from `checkpoint.dat`. |
+| Disney Epic Mickey: Rebrushed | *Mickey*: e-tickets, health, paint, thinner, guardians and sketches, each up to what Mickey can hold |
 | Disney Infinity | *Collection*: sparks, and the money of each play set. |
 | Divine Divinity | *Hero*: experience and attributes in `data.000`, and the gold you carry in `inv.b0`. |
 | Divinity II: Developer's Cut | *Hero*: gold, experience, unspent attribute, skill and dragon skill points, and the five attributes. |
@@ -1085,7 +1087,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (137)</summary>
+<summary><strong>T</strong> (138)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1170,6 +1172,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Witcher: Enhanced Edition | *Geralt*: orens, experience, the bronze, silver and gold talents left to spend, and toxicity. *Ingredients*: how many of each you carry, up to a stack of 50, with a Max crafting materials button. *Food*: up to 10. *Potions* and *Other items* are shown only. From `<save name>.TheWitcherSave`. |
 | theHunter: Call of the Wild | *Hunter*: cash, level, XP and the skill and perk points of the profile (`thp_player_profile_adf`). The game has no crafting materials. |
 | Theme Hospital | *Hospital*: money, with the loan and its limit shown |
+| Thief (2014) | *Garrett*: gold and focus points. *Supplies*: every kind of arrow, flash bombs, food and poppies, up to what Garrett can carry |
 | Thief Gold | *Garrett*: health, arrows, potions, bombs and mines, also for Thief: The Dark Project |
 | Thief II: The Metal Age | *Garrett*: health, arrows, potions, bombs, mines, flares and scouting orbs |
 | Thief Simulator | *Thief*: cash, level, experience, skill points, hard mode and New Game Plus, from the `playerdata_…` file. Learn skills, and fill in the tips and routines of every house. |

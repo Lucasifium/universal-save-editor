@@ -61717,3 +61717,55 @@ Emblems
 
 Lisa
 = Lisa
+
+# Disney Epic Mickey: Rebrushed
+
+Slot<n>_AutoSave<n>.sav, one set of files per slot. E-tickets, health, paint, thinner, guardians and sketches. Close the game first.
+= Slot<n>_AutoSave<n>.sav, un jeu de fichiers par emplacement. E-tickets, santé, peinture, dissolvant, gardiens et croquis. Fermez d'abord le jeu.
+Game screen: e-tickets, health, paint, thinner, guardians and sketches
+= Écran de jeu : e-tickets, santé, peinture, dissolvant, gardiens et croquis
+E-tickets
+= E-tickets
+Thinner
+= Dissolvant
+Guardians
+= Gardiens
+Anvil sketches
+= Croquis d'enclume
+TV sketches
+= Croquis de télé
+Watch sketches
+= Croquis de montre
+What Mickey can hold
+= Ce que Mickey peut porter
+
+# Carnivores 2
+
+trophy00.sav to trophy05.sav in the game's folder, one file per hunter. Points. Close the game first.
+= trophy00.sav à trophy05.sav dans le dossier du jeu, un fichier par chasseur. Points. Fermez d'abord le jeu.
+Game screen: points
+= Écran de jeu : points
+Shots
+= Tirs
+
+# Thief (2014)
+
+Thief<slot>C.sav, the last checkpoint of the slot, or another Thief<slot> file next to it. Only supplies you have already found are listed. Gold, focus points, arrows, food and poppies. Close the game first.
+= Thief<slot>C.sav, le dernier point de contrôle de l'emplacement, ou un autre fichier Thief<slot> du même dossier. Seules les provisions déjà trouvées apparaissent. Or, points de concentration, flèches, nourriture et coquelicots. Fermez d'abord le jeu.
+Game screen: gold, focus points, arrows, food and poppies
+= Écran de jeu : or, points de concentration, flèches, nourriture et coquelicots
+Focus points
+= Points de concentration
+Sawtooth arrows
+= Flèches dentelées
+Blunt arrows
+= Flèches émoussées
+Blast arrows
+= Flèches explosives
+Choke arrows
+= Flèches suffocantes
+Poppies
+= Coquelicots
+
+Mickey
+= Mickey

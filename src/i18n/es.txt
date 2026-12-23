@@ -61716,3 +61716,55 @@ Lisa
 
 Lumber
 = Madera
+
+# Disney Epic Mickey: Rebrushed
+
+Slot<n>_AutoSave<n>.sav, one set of files per slot. E-tickets, health, paint, thinner, guardians and sketches. Close the game first.
+= Slot<n>_AutoSave<n>.sav, un grupo de archivos por ranura. E-tickets, salud, pintura, disolvente, guardianes y bocetos. Cierra el juego antes.
+Game screen: e-tickets, health, paint, thinner, guardians and sketches
+= Pantalla del juego: e-tickets, salud, pintura, disolvente, guardianes y bocetos
+E-tickets
+= E-tickets
+Thinner
+= Disolvente
+Guardians
+= Guardianes
+Anvil sketches
+= Bocetos de yunque
+TV sketches
+= Bocetos de televisor
+Watch sketches
+= Bocetos de reloj
+What Mickey can hold
+= Lo que Mickey puede llevar
+
+# Carnivores 2
+
+trophy00.sav to trophy05.sav in the game's folder, one file per hunter. Points. Close the game first.
+= De trophy00.sav a trophy05.sav en la carpeta del juego, un archivo por cazador. Puntos. Cierra el juego antes.
+Game screen: points
+= Pantalla del juego: puntos
+Shots
+= Disparos
+
+# Thief (2014)
+
+Thief<slot>C.sav, the last checkpoint of the slot, or another Thief<slot> file next to it. Only supplies you have already found are listed. Gold, focus points, arrows, food and poppies. Close the game first.
+= Thief<slot>C.sav, el último punto de control de la ranura, u otro archivo Thief<slot> de la misma carpeta. Solo aparecen los suministros que ya has encontrado. Oro, puntos de concentración, flechas, comida y amapolas. Cierra el juego antes.
+Game screen: gold, focus points, arrows, food and poppies
+= Pantalla del juego: oro, puntos de concentración, flechas, comida y amapolas
+Focus points
+= Puntos de concentración
+Sawtooth arrows
+= Flechas dentadas
+Blunt arrows
+= Flechas romas
+Blast arrows
+= Flechas explosivas
+Choke arrows
+= Flechas asfixiantes
+Poppies
+= Amapolas
+
+Mickey
+= Mickey

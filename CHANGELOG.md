@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Thief (2014): new screen for gold, focus points, arrows, food and poppies.
+- Carnivores 2: new screen for the points that pay for weapons, areas and dinosaurs.
+- Disney Epic Mickey: Rebrushed: new screen for e-tickets, health, paint, thinner, guardians and sketches.
 - Baldur's Gate, Baldur's Gate II and Icewind Dale: the original releases now have their own places in the games list.
 - Crash Bandicoot N. Sane Trilogy: new screen for lives in all three games, and for gems, relics and super powers in Crash 3.
 - The Evil Within 2: new screen for gel, weapon parts, crafting materials and ammo.

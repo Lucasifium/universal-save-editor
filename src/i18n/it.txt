@@ -61720,3 +61720,55 @@ Lisa
 
 Lumber
 = Legname
+
+# Disney Epic Mickey: Rebrushed
+
+Slot<n>_AutoSave<n>.sav, one set of files per slot. E-tickets, health, paint, thinner, guardians and sketches. Close the game first.
+= Slot<n>_AutoSave<n>.sav, un gruppo di file per slot. E-ticket, salute, vernice, solvente, guardiani e schizzi. Chiudi prima il gioco.
+Game screen: e-tickets, health, paint, thinner, guardians and sketches
+= Schermata di gioco: e-ticket, salute, vernice, solvente, guardiani e schizzi
+E-tickets
+= E-ticket
+Thinner
+= Solvente
+Guardians
+= Guardiani
+Anvil sketches
+= Schizzi dell'incudine
+TV sketches
+= Schizzi della TV
+Watch sketches
+= Schizzi dell'orologio
+What Mickey can hold
+= Quanto può portare Topolino
+
+# Carnivores 2
+
+trophy00.sav to trophy05.sav in the game's folder, one file per hunter. Points. Close the game first.
+= Da trophy00.sav a trophy05.sav nella cartella del gioco, un file per cacciatore. Punti. Chiudi prima il gioco.
+Game screen: points
+= Schermata di gioco: punti
+Shots
+= Colpi sparati
+
+# Thief (2014)
+
+Thief<slot>C.sav, the last checkpoint of the slot, or another Thief<slot> file next to it. Only supplies you have already found are listed. Gold, focus points, arrows, food and poppies. Close the game first.
+= Thief<slot>C.sav, l'ultimo checkpoint dello slot, o un altro file Thief<slot> accanto. Sono elencati solo i rifornimenti già trovati. Oro, punti concentrazione, frecce, cibo e papaveri. Chiudi prima il gioco.
+Game screen: gold, focus points, arrows, food and poppies
+= Schermata di gioco: oro, punti concentrazione, frecce, cibo e papaveri
+Focus points
+= Punti concentrazione
+Sawtooth arrows
+= Frecce seghettate
+Blunt arrows
+= Frecce smussate
+Blast arrows
+= Frecce esplosive
+Choke arrows
+= Frecce soffocanti
+Poppies
+= Papaveri
+
+Mickey
+= Topolino

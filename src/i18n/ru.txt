@@ -61795,3 +61795,55 @@ Emblems
 
 Lisa
 = Лиза
+
+# Disney Epic Mickey: Rebrushed
+
+Slot<n>_AutoSave<n>.sav, one set of files per slot. E-tickets, health, paint, thinner, guardians and sketches. Close the game first.
+= Slot<n>_AutoSave<n>.sav, отдельный набор файлов на каждый слот. E-билеты, здоровье, краска, растворитель, хранители и эскизы. Сначала закройте игру.
+Game screen: e-tickets, health, paint, thinner, guardians and sketches
+= Экран игры: e-билеты, здоровье, краска, растворитель, хранители и эскизы
+E-tickets
+= E-билеты
+Thinner
+= Растворитель
+Guardians
+= Хранители
+Anvil sketches
+= Эскизы наковальни
+TV sketches
+= Эскизы телевизора
+Watch sketches
+= Эскизы часов
+What Mickey can hold
+= Сколько может нести Микки
+
+# Carnivores 2
+
+trophy00.sav to trophy05.sav in the game's folder, one file per hunter. Points. Close the game first.
+= Файлы от trophy00.sav до trophy05.sav в папке игры, по одному на охотника. Очки. Сначала закройте игру.
+Game screen: points
+= Экран игры: очки
+Shots
+= Выстрелы
+
+# Thief (2014)
+
+Thief<slot>C.sav, the last checkpoint of the slot, or another Thief<slot> file next to it. Only supplies you have already found are listed. Gold, focus points, arrows, food and poppies. Close the game first.
+= Thief<slot>C.sav, последняя контрольная точка слота, или другой файл Thief<slot> рядом. Показаны только уже найденные припасы. Золото, очки концентрации, стрелы, еда и маки. Сначала закройте игру.
+Game screen: gold, focus points, arrows, food and poppies
+= Экран игры: золото, очки концентрации, стрелы, еда и маки
+Focus points
+= Очки концентрации
+Sawtooth arrows
+= Зазубренные стрелы
+Blunt arrows
+= Тупые стрелы
+Blast arrows
+= Взрывные стрелы
+Choke arrows
+= Удушающие стрелы
+Poppies
+= Маки
+
+Mickey
+= Микки

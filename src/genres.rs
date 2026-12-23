@@ -1206,4 +1206,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Baldur's Gate (1998)", "rpg"),
     ("Baldur's Gate II: Shadows of Amn (2000)", "rpg"),
     ("Icewind Dale (2000)", "rpg"),
+    ("Disney Epic Mickey: Rebrushed", "action"),
+    ("Carnivores 2", "shooter"),
+    ("Thief (2014)", "action"),
 ];

@@ -61713,3 +61713,55 @@ Lisa
 
 Lumber
 = Kereste
+
+# Disney Epic Mickey: Rebrushed
+
+Slot<n>_AutoSave<n>.sav, one set of files per slot. E-tickets, health, paint, thinner, guardians and sketches. Close the game first.
+= Slot<n>_AutoSave<n>.sav, her yuva için bir dosya takımı. E-biletler, sağlık, boya, tiner, koruyucular ve eskizler. Önce oyunu kapat.
+Game screen: e-tickets, health, paint, thinner, guardians and sketches
+= Oyun ekranı: e-biletler, sağlık, boya, tiner, koruyucular ve eskizler
+E-tickets
+= E-biletler
+Thinner
+= Tiner
+Guardians
+= Koruyucular
+Anvil sketches
+= Örs eskizleri
+TV sketches
+= Televizyon eskizleri
+Watch sketches
+= Saat eskizleri
+What Mickey can hold
+= Mickey'nin taşıyabildiği miktar
+
+# Carnivores 2
+
+trophy00.sav to trophy05.sav in the game's folder, one file per hunter. Points. Close the game first.
+= Oyun klasöründeki trophy00.sav ile trophy05.sav arası, avcı başına bir dosya. Puan. Önce oyunu kapat.
+Game screen: points
+= Oyun ekranı: puan
+Shots
+= Atışlar
+
+# Thief (2014)
+
+Thief<slot>C.sav, the last checkpoint of the slot, or another Thief<slot> file next to it. Only supplies you have already found are listed. Gold, focus points, arrows, food and poppies. Close the game first.
+= Yuvanın son kontrol noktası Thief<slot>C.sav ya da yanındaki başka bir Thief<slot> dosyası. Yalnızca daha önce bulduğun erzak listelenir. Altın, odak puanları, oklar, yiyecek ve gelincikler. Önce oyunu kapat.
+Game screen: gold, focus points, arrows, food and poppies
+= Oyun ekranı: altın, odak puanları, oklar, yiyecek ve gelincikler
+Focus points
+= Odak puanları
+Sawtooth arrows
+= Testere dişli oklar
+Blunt arrows
+= Küt oklar
+Blast arrows
+= Patlayıcı oklar
+Choke arrows
+= Boğucu oklar
+Poppies
+= Gelincikler
+
+Mickey
+= Mickey

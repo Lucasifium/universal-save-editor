@@ -61718,3 +61718,55 @@ Emblems
 
 Lisa
 = Lisa
+
+# Disney Epic Mickey: Rebrushed
+
+Slot<n>_AutoSave<n>.sav, one set of files per slot. E-tickets, health, paint, thinner, guardians and sketches. Close the game first.
+= Slot<n>_AutoSave<n>.sav, ein Satz Dateien je Speicherplatz. E-Tickets, Gesundheit, Farbe, Verdünner, Wächter und Skizzen. Spiel vorher schließen.
+Game screen: e-tickets, health, paint, thinner, guardians and sketches
+= Spielansicht: E-Tickets, Gesundheit, Farbe, Verdünner, Wächter und Skizzen
+E-tickets
+= E-Tickets
+Thinner
+= Verdünner
+Guardians
+= Wächter
+Anvil sketches
+= Amboss-Skizzen
+TV sketches
+= Fernseher-Skizzen
+Watch sketches
+= Uhr-Skizzen
+What Mickey can hold
+= So viel kann Micky tragen
+
+# Carnivores 2
+
+trophy00.sav to trophy05.sav in the game's folder, one file per hunter. Points. Close the game first.
+= trophy00.sav bis trophy05.sav im Spielordner, eine Datei je Jäger. Punkte. Spiel vorher schließen.
+Game screen: points
+= Spielansicht: Punkte
+Shots
+= Schüsse
+
+# Thief (2014)
+
+Thief<slot>C.sav, the last checkpoint of the slot, or another Thief<slot> file next to it. Only supplies you have already found are listed. Gold, focus points, arrows, food and poppies. Close the game first.
+= Thief<slot>C.sav, der letzte Kontrollpunkt des Speicherplatzes, oder eine andere Thief<slot>-Datei daneben. Aufgeführt sind nur Vorräte, die du schon gefunden hast. Gold, Fokuspunkte, Pfeile, Nahrung und Mohnblumen. Spiel vorher schließen.
+Game screen: gold, focus points, arrows, food and poppies
+= Spielansicht: Gold, Fokuspunkte, Pfeile, Nahrung und Mohnblumen
+Focus points
+= Fokuspunkte
+Sawtooth arrows
+= Sägezahnpfeile
+Blunt arrows
+= Stumpfe Pfeile
+Blast arrows
+= Sprengpfeile
+Choke arrows
+= Würgepfeile
+Poppies
+= Mohnblumen
+
+Mickey
+= Micky
