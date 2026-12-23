@@ -1,0 +1,31 @@
+name = "Frostpunk 2"
+tab = "City"
+accent = [90, 140, 180]
+kind = "Frostpunk 2 save"
+markers = ["/Stockpile"]
+subtitle = '''*.sav from %LOCALAPPDATA%\11bitstudios\Frostpunk2\Steam\Saved\SaveGames. Heatstamps, food, coal, oil, materials, prefabs, goods and steam cores in the city and in each colony, and the size of every community. Close the game first.'''
+tiles = [["Heatstamps", "/Stockpile/Heatstamps"], ["Food", "/Stockpile/Food"], ["Coal", "/Stockpile/Coal"], ["Oil", "/Stockpile/Oil"]]
+
+[[sections]]
+title = "City stockpile"
+rows = [
+    ["Heatstamps", "/Stockpile/Heatstamps"],
+    ["Food", "/Stockpile/Food"],
+    ["Materials", "/Stockpile/Materials"],
+    ["Prefabs", "/Stockpile/Prefabs"],
+    ["Goods", "/Stockpile/Goods"],
+    ["Coal", "/Stockpile/Coal"],
+    ["Oil", "/Stockpile/Oil"],
+    ["Steam cores", "/Stockpile/Steam cores"],
+    ["Relics", "/Stockpile/Relics"],
+]
+
+[[tables]]
+title = "Colony stockpiles"
+path = "/Colonies"
+cols = [["Food", "/Food"], ["Materials", "/Materials"], ["Prefabs", "/Prefabs"], ["Goods", "/Goods"], ["Coal", "/Coal"], ["Oil", "/Oil"], ["Steam cores", "/Steam cores"]]
+
+[[lists]]
+title = "People in each community"
+path = "/Communities"
+shape = "map"

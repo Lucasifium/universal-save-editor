@@ -244,6 +244,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [tqrespec (Titan Quest attribute order)](https://github.com/epinter/tqrespec) | epinter | facts only (file layouts, ids and names), credited |
 | [tl2-save-edit (Torchlight II save scrambling, checksum, hero and item layout)](https://github.com/Scepheo/tl2-save-edit) | Scepheo | facts only (file layouts, ids and names), credited |
 | [fallout-se (Fallout and Fallout 2 save layout; stat, skill, perk, trait, kill and item name tables)](https://github.com/ali-raheem/fallout-se) | Ali Raheem | MIT OR Apache-2.0 (used under MIT) |
+| [fallout2-save-editor (Fallout and Fallout 2 item numbers and names)](https://github.com/efossvold/fallout2-save-editor) | efossvold | GPL-3.0 |
+| [fallout-2-editor (Fallout 2 item numbers and names)](https://github.com/freesalu/fallout-2-editor) | freesalu | MIT |
 | [UELib (Unreal Engine 1 package layout for Deus Ex saves; facts only, no code)](https://github.com/EliotVU/Unreal-Library) | EliotVU | facts only (file layouts), credited |
 | [VolvoWrench (Half-Life / Source save container and map-state layout)](https://github.com/Traderain/VolvoWrench) | Traderain | WTFPL (layout only, no code copied) |
 | [Half-Life SDK and Source SDK 2013 (save field names, weapon ammo types)](https://github.com/ValveSoftware/source-sdk-2013) | Valve | facts only (file layouts, ids and names), credited |
@@ -352,7 +354,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [The Long Dark Save Editor (save layering: LZF, base64 and JSON in strings; facts, no code)](https://github.com/FINDarkside/TLD-Save-Editor) | FINDarkside | MIT |
 | [wasteland-3-savegame-decoder (Wasteland 3 save header and LZF body; facts, no code)](https://github.com/nharrer/wasteland-3-savegame-decoder) | nharrer | MIT |
 | [wl3 (Wasteland 3 save re-packing: header sizes; facts, no code)](https://github.com/xeus2001/wl3) | xeus2001 | MIT |
-| [w3se (Wasteland 3 save paths for money, attributes and items)](https://github.com/stolinator/w3se) | stolinator | facts only (file layouts, ids and names), credited |
+| [w3se (Wasteland 3 save paths for money, attributes and items; names of perks and items)](https://github.com/stolinator/w3se) | stolinator | facts only (file layouts, ids and names), credited |
 | [wasteland-3-save-editor (Wasteland 3 skill numbers)](https://github.com/consolelogreece/wasteland-3-save-editor) | R | MIT |
 | [CO-E33 Save Editor (Clair Obscur: Expedition 33 attribute order, ids and names)](https://github.com/Infarctus/CO-E33_Save_editor) | Infarctus | GPL-3.0 |
 | [LibLZF (the LZF stream format; the editor has its own implementation)](http://software.schmorp.de/pkg/liblzf.html) | Marc Alexander Lehmann | facts only (format), credited |
@@ -521,6 +523,7 @@ Copyright notices of the projects above whose code or tables were used:
 - ttwl-cli-saveedit (Tiny Tina's Wonderlands profile layout, Myth Rank formula, profile SDU limits, hero stats, chaos level and cosmetics list): Copyright (c) 2020-2022 CJ Kucera (cj@apocalyptech.com), Abram Hindle (web@softwareprocess.es). Licensed under Zlib. Altered: rewritten in Rust; the list was trimmed to object paths.
 - Gibbed.Borderlands2 (Borderlands 2 item serial encryption, check and gear codes): Copyright (c) 2019 Rick (rick 'at' gibbed 'dot' us). Licensed under Zlib. Altered: rewritten in Rust.
 - fallout-se (Fallout and Fallout 2 save layout and name tables): Copyright (c) 2026 Ali Raheem. Licensed under MIT OR Apache-2.0.
+- fallout-2-editor (Fallout 2 item numbers and names): Copyright (c) 2020 freesalu. Licensed under MIT.
 - dragon-age-save-editor (Dragon Age: Origins stat ids, approval and campaign ids): Copyright (c) 2026 Aleksei Tovkachev. Licensed under MIT.
 - vampire-survivors-save-editor (Vampire Survivors checksum and number styles): Copyright (c) 2026 chrisdfennell. Licensed under MIT.
 - hxbit (the data format of Dead Cells saves, ported): Copyright (C) 2015-2016 Nicolas Cannasse. Licensed under MIT.

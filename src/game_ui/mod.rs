@@ -24,6 +24,7 @@ mod worldbox;
 mod ready_or_not;
 mod wreckfest;
 mod wwz;
+mod jedi;
 mod spire;
 mod spire2;
 mod tarkov;
@@ -1412,7 +1413,7 @@ impl GameCtx<'_> {
     }
 
     /// `row_fixed` for a name that is never translated.
-    fn row_fixed_as_is(&mut self, ui: &mut Ui, label: &str, p: &str, label_w: f32, width: f32) {
+    pub fn row_fixed_as_is(&mut self, ui: &mut Ui, label: &str, p: &str, label_w: f32, width: f32) {
         if self.get(p).is_none() {
             return;
         }
