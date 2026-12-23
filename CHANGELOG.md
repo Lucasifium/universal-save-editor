@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Suikoden I & II HD Remaster: changes to characters, gear and bags can be saved again instead of being refused.
+- OpenXcom: bases can be renamed and soldiers moved from one base to another.
+- Depth Hunter 2: the profile's checksum is written again after a change.
 - Pokémon Colosseum and Pokémon XD: Gale of Darkness: new screens for money, the bag and every Pokémon in the party and the PC, with levels, moves, IVs, EVs and a Shadow Pokémon's heart gauge.
 - Animal Crossing: New Leaf: new screen for each resident's Bells, medals and items, turnip prices, native fruit and the villagers.
 - LEGO Batman: Legacy of the Dark Knight: current saves open on the game screen, with studs and WayneTech Chips.
