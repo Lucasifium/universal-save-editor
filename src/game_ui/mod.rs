@@ -509,7 +509,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "Sekiro character" => Game::Sekiro,
         "Terraria player" => Game::Terraria,
         "Terraria world" => Game::TerrariaWorld,
-        k if k.starts_with("Pok\u{00E9}mon") && k != crate::fmt::classics::PTCG => Game::Pokemon,
+        k if k.starts_with("Pok\u{00E9}mon") && ![crate::fmt::classics::PTCG, crate::fmt::pokemon_gc::COLOSSEUM, crate::fmt::pokemon_gc::XD].contains(&k) => Game::Pokemon,
         crate::fmt::essentials::KIND if crate::fmt::essentials::is_infinite_fusion(root) => Game::InfiniteFusion,
         crate::fmt::essentials::KIND | crate::fmt::essentials_classic::KIND => Game::Essentials,
         "Fallout 1 save" | "Fallout 2 save" => Game::Fallout12,
@@ -2228,6 +2228,7 @@ mod tests {
         assert_eq!(detect("Elden Ring character", &json!({})), Some(Game::EldenRing));
         assert_eq!(detect("Pok\u{00E9}mon Crystal", &json!({})), Some(Game::Pokemon));
         assert_ne!(detect(crate::fmt::classics::PTCG, &json!({"Medals": {}})), Some(Game::Pokemon));
+        assert_ne!(detect(crate::fmt::pokemon_gc::XD, &json!({"Trainer": {"Pok\u{00E9} Coupons": 0}})), Some(Game::Pokemon));
         assert_eq!(detect("Lua table", &json!({"GAME": {"dollars": 4}, "cardAreas": {}})), Some(Game::Balatro));
         assert_eq!(detect("Lua table", &json!({"unlocked": {"j_joker": true}, "discovered": {}, "alerted": {}})), Some(Game::BalatroMeta));
         assert_eq!(detect("JSON", &json!({"playerData": {"geo": 1}})), Some(Game::HollowKnight));
@@ -2261,6 +2262,8 @@ mod tests {
         assert_eq!(detect("Divinity: Original Sin 2 save", &json!({})), Some(Game::Dos2));
         assert_eq!(detect("Baldur's Gate 3 save", &json!({})), Some(Game::Bg3));
         assert_eq!(detect("JSON", &json!({"player": {"Money": 1}, "party": {"m_EntityData": []}})), Some(Game::Pathfinder));
+        let trader = json!({"player": {"Money": 0, "Scrap": {"m_Value": 5}, "ProfitFactor": {"InitialValue": 10}}, "party": {"m_EntityData": []}});
+        assert!(matches!(detect("JSON", &trader), Some(Game::Simple(i)) if simple::game_name(i) == "Warhammer 40,000: Rogue Trader"));
         assert_eq!(detect("Borderlands: The Pre-Sequel character", &json!({})), Some(Game::Borderlands));
         assert_eq!(detect("Borderlands 3 character", &json!({})), Some(Game::Borderlands3));
         assert_eq!(detect("Tiny Tina's Wonderlands character", &json!({})), Some(Game::Wonderlands));

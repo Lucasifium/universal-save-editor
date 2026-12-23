@@ -11654,8 +11654,8 @@ SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 coppe
 gameN.sav is a list of 1,000 values, one per line (stored as base64 text); the screen names the lines worked out by the Luna Nights save editor. Abilities and keys are owned when the value equals their line number (80 to 84, 90 to 94) and 0 when not.
 = gameN.sav 是包含 1000 個值的清單，每行一個（以 base64 文字儲存）；介面會標出 Luna Nights 存檔編輯器所推斷的行。當數值等於其行號（80 至 84、90 至 94）時表示擁有該能力或鑰匙，否則為 0。
 
-r_profile<id>.json in the QuickSave folder. Stardust is the meta currency; the unlocked items live in r_items.json, which the game encrypts (not opened). Mastery and records are in the r_stats file.
-= r_profile<id>.json，位於 QuickSave 資料夾。星塵是元貨幣；已解鎖物品在 r_items.json 中，遊戲對其加密（未開啟）。精通和記錄在 r_stats 檔案中。
+r_profile<id>.json in the QuickSave folder: Stardust, reveries and preferences. Mastery and records are in the r_stats file.
+= QuickSave 資料夾中的 r_profile<id>.json：星塵、幻想和偏好設定。精通和紀錄在 r_stats 檔案中。
 
 r_stats<id>.json in the QuickSave folder: mastery and the record of every traveler.
 = r_stats<id>.json，位於 QuickSave 資料夾：每位旅行者的精通和記錄。
@@ -13588,9 +13588,6 @@ Coins, player 2
 Cold
 = 寒冷
 
-Collectible counters (gold bricks, chips, tokens) count entries in the save, not their state, so they are in the Tree. Save slot files come with a BackupCopy file; edit both.
-= 收集品計數器（金磚、籌碼、代幣）統計的是存檔中的條目而非其狀態，因此位於「樹」中。存檔位檔案附帶BackupCopy檔案，請同時編輯兩者。
-
 Collectibles
 = 收集品
 
@@ -13686,9 +13683,6 @@ Cop XP
 
 Coppers
 = 銅幣
-
-Copy the first value to every wallet field
-= 將第一個值複製到所有錢包欄位
 
 Core Eject
 = Core Eject
@@ -17452,8 +17446,8 @@ Profile.dat next to CaveStory+.exe: up to three save slots. Equipment, items and
 Profile.dat of the freeware release: one save.
 = 免費版的 Profile.dat：一個存檔。
 
-Profit Factor
-= 利潤係數
+Base Profit Factor
+= Profit Factor 基礎值
 
 Profit quota
 = 利潤配額
@@ -19089,9 +19083,6 @@ Studs
 Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
 = LEGO Star Wars(2005)、The Complete Saga、Batman 和 Indiana Jones 中的 Studs。
 
-Studs now: {1}. The game keeps the wallet in {0} places; the buttons write all of them.
-= 目前 Studs：{1}。遊戲在 {0} 處儲存錢包；按鈕會全部寫入。
-
 Stuns
 = 眩暈次數
 
@@ -20044,9 +20035,6 @@ Wall:
 Wallet
 = 錢包
 
-Wallet fields
-= 錢包欄位
-
 Wanderers beaten
 = 已擊敗的流浪者
 
@@ -20356,8 +20344,8 @@ count
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt（items.txt 儲存商店物品）。金錢單位為馬克。需求值範圍 0（良好）到 100（昏厥）；飢餓、口渴等建議設得低一些。
 
-drgs.dat. Plain JSON; close the game before editing.
-= drgs.dat。純 JSON；編輯前請關閉遊戲。
+The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one. Close the game first.
+= 遊戲為每個存檔位輪流使用四個檔案（drg_save_slot<n>_0 到 _3）：請編輯最新的那個。請先關閉遊戲。
 
 e.g. Smithing
 = 例如 Smithing
@@ -35896,17 +35884,14 @@ Game screen: souls, coins, keys, health potions, the horsemen's powers, and the 
 Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you
 = 遊戲畫面：可用現金、離岸帳戶、等級、infamy 等級和點數、技能點、未使用的天賦點和 Continental coins。存檔的 XOR 加密、區塊總和檢查碼以及最終雜湊都會為你處理
 
-Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file. The unlocked items are in an encrypted file that is not opened
-= 遊戲畫面：來自個人資料檔案的 stardust、已花費的 stardust、已完成的 reverie、偏好的 traveler 和難度，以及來自統計檔案的每位 traveler 的精通等級、精通點數和戰績。已解鎖的物品位於一個加密檔案中，不會被開啟
+Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file
+= 遊戲畫面：來自個人資料檔案的 stardust、已花費的 stardust、已完成的 reverie、偏好的 traveler 和難度，以及來自統計檔案的每位 traveler 的精通等級、精通點數和戰績
 
 Game screen: stats, gold, EXP, items, phone and equipment (by name), and the route record (kills per area, Genocide and Pacifist flags, boss outcomes); every line of the file can be edited.
 = 遊戲畫面：屬性、金幣、EXP、物品、手機和裝備（按名稱），以及路線記錄（各區域擊殺數、Genocide 和 Pacifist 標誌、Boss 戰結果）；檔案的每一行都可以編輯。
 
 Game screen: strawberries, deaths and other totals, chapters unlocked, the assist options, and each chapter's cassette, completion, full clear and heart for the A, B and C sides
 = 遊戲畫面：草莓、死亡次數和其他總計、已解鎖的章節、輔助選項，以及每個章節 A、B、C 面的磁帶、完成度、完美通關和水晶之心
-
-Game screen: studs (every wallet field written together) and play time; the encryption is handled for you and everything else is in the Tree.
-= 遊戲畫面：studs（錢包的每個欄位會一併寫入）和遊戲時間；加密會為你處理，其他所有內容都在樹狀檢視中。
 
 Game screen: supplies, flowers, Ghost Flowers, bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides with a Max crafting materials button, and technique points to spend; the legend earned on Tsushima and Iki Island is shown
 = 遊戲畫面：補給、花、Ghost Flowers、竹子、紫杉木、蠟木、鐵、鋼、金、亞麻、皮革、絲綢和掠食者獸皮（帶有「製作材料拉滿」按鈕），以及可用的技藝點；會顯示在對馬島和壹岐島上獲得的傳說
@@ -48510,9 +48495,6 @@ Mastery points: {0}
 {0}:{1} played
 = 已玩 {0}:{1}
 
-{0} in this save
-= 此存檔中有 {0}
-
 1 item
 = 1 件物品
 
@@ -55573,3 +55555,118 @@ A .ugd file from the NFS Underground folder. Money. Close the game first.
 
 A player001.sav file from the Savegame folder. Money. Close the game first.
 = Savegame 資料夾中的 player001.sav 檔案。金錢。請先關閉遊戲。
+# Starfield
+A Starfield .sfs save: credits, digipicks and the carried resources, ammo, aid, food and other items. Resources, ammo, aid and food can be added.
+= Starfield 的 .sfs 存檔：信用點、數位撬鎖器，以及攜帶的資源、彈藥、藥品、食物和其他物品。可以新增資源、彈藥、藥品和食物。
+
+How many of each item the character carries. Weapons, apparel, books, keys, quest items and items from mods are shown but can't be changed.
+= 角色攜帶的每種物品的數量。武器、服裝、書籍、鑰匙、任務物品和模組物品只顯示，不能更改。
+
+Digipicks
+= 數位撬鎖器
+
+Game screen: credits, digipicks and the count of every carried resource, ammo, aid, food and junk item by name. Resources, ammo, aid and food can be added
+= 遊戲畫面：信用點、數位撬鎖器，以及按名稱列出的每種資源、彈藥、藥品、食物和雜物的數量。可以新增資源、彈藥、藥品和食物
+
+# Monster Hunter Stories 3
+Monsties
+= 隨從獸
+
+Growth items
+= 成長道具
+
+Bronze Points
+= 銅點數
+
+Silver Points
+= 銀點數
+
+Gold Points
+= 金點數
+
+data001Slot.bin from Steam\\userdata\\<account>\\2852190\\remote\\win64_save (opened with your Steam account and encrypted again on save). The rider's experience, trade points, items, and every Monstie's experience and friendship. Close the game first.
+= Steam\\userdata\\<account>\\2852190\\remote\\win64_save 中的 data001Slot.bin（用你的 Steam 帳號開啟，儲存時重新加密）。騎士的經驗值、交換點數、道具，以及每隻隨從獸的經驗值和友好度。請先關閉遊戲。
+
+Raises every material to 999, the most the game stores. Recipes, trade goods and story items are left alone.
+= 把所有素材提高到 999，即遊戲儲存的上限。配方、交換品和劇情道具保持不變。
+
+Game screen: the rider's experience, Bronze, Silver and Gold Points, battle items, materials and trade goods by name, and every Monstie's experience and friendship
+= 遊戲畫面：騎士的經驗值，銅、銀、金點數，按名稱列出的戰鬥道具、素材和交換品，以及每隻隨從獸的經驗值和友好度
+
+MEOW Coupons
+= MEOW 券
+
+Island box
+= 島嶼收納箱
+
+Dressers
+= 衣櫃
+
+Secret storage
+= 秘密倉庫
+
+garden.dat, or garden_plus.dat after the Welcome amiibo update. Each resident's Bells, medals and items, turnip prices and the villagers.
+= garden.dat，Welcome amiibo 更新後為 garden_plus.dat。每位玩家的鈴錢、獎牌和物品，大頭菜價格以及動物居民。
+
+Close the game first. Wrapped presents and event items are shown but not changed.
+= 請先關閉遊戲。包裝好的禮物和活動物品只會顯示，無法修改。
+
+Game screen: each resident's Bells, medals, MEOW Coupons, pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers
+= 遊戲畫面：每位玩家的鈴錢、獎牌、MEOW 券、口袋、島嶼收納箱、衣櫃和秘密倉庫，大頭菜價格，當地水果和動物居民
+
+Poké Coupons
+= 寶可夢禮券
+
+Heart gauge
+= 心靈槽
+
+Scents
+= 香水
+
+Battle CDs
+= 對戰光碟
+
+Shadow move
+= 黑暗招式
+
+IVs
+= 個體值
+
+EVs
+= 努力值
+
+Move 1
+= 招式 1
+
+Move 2
+= 招式 2
+
+Move 3
+= 招式 3
+
+Move 4
+= 招式 4
+
+{0}: this pocket has room for {1} different items
+= {0}：這個口袋最多放 {1} 種道具
+
+{0}: all EVs together can be at most 510
+= {0}：所有努力值合計最多 510
+
+A .gci file from Dolphin or a memory card. Money, the bag and every Pokémon in the party and the PC, from the newest save in the file.
+= 來自 Dolphin 或記憶卡的 .gci 檔案。金錢、包包以及同行和電腦裡的每隻寶可夢，取自檔案中最新的存檔。
+
+A .gci file from Dolphin or a memory card. Money, the bag, Battle CDs and every Pokémon in the party and the PC, from the newest save in the file.
+= 來自 Dolphin 或記憶卡的 .gci 檔案。金錢、包包、對戰光碟以及同行和電腦裡的每隻寶可夢，取自檔案中最新的存檔。
+
+Game screen: money, Poké Coupons, the bag, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge
+= 遊戲畫面：金錢、寶可夢禮券、包包，以及同行和電腦裡的每隻寶可夢：等級、招式、攜帶物品、親密度、個體值、努力值和黑暗寶可夢的心靈槽
+
+Pokémon
+= 寶可夢
+
+WayneTech Chips
+= 韋恩科技晶片
+
+Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
+= 遊戲畫面：積木幣、韋恩科技晶片和遊戲時間；加密會自動處理，其餘內容都在樹狀檢視中。

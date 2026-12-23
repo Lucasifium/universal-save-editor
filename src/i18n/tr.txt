@@ -11654,8 +11654,8 @@ SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 coppe
 gameN.sav is a list of 1,000 values, one per line (stored as base64 text); the screen names the lines worked out by the Luna Nights save editor. Abilities and keys are owned when the value equals their line number (80 to 84, 90 to 94) and 0 when not.
 = gameN.sav, her satırda bir tane olmak üzere 1.000 değerden oluşan bir listedir (base64 metin olarak saklanır); ekran, Luna Nights kayıt düzenleyicisinin bulduğu satır adlarını kullanır. Yetenekler ve anahtarlar, değer satır numaralarına eşit olduğunda (80 ila 84, 90 ila 94) sahiptir, aksi halde 0'dır.
 
-r_profile<id>.json in the QuickSave folder. Stardust is the meta currency; the unlocked items live in r_items.json, which the game encrypts (not opened). Mastery and records are in the r_stats file.
-= QuickSave klasöründeki r_profile<id>.json. Yıldız tozu meta para birimidir; açılan eşyalar, oyunun şifrelediği r_items.json içinde durur (açılmaz). Ustalık ve rekorlar r_stats dosyasındadır.
+r_profile<id>.json in the QuickSave folder: Stardust, reveries and preferences. Mastery and records are in the r_stats file.
+= QuickSave klasöründeki r_profile<id>.json: yıldız tozu, hayaller ve tercihler. Ustalık ve rekorlar r_stats dosyasındadır.
 
 r_stats<id>.json in the QuickSave folder: mastery and the record of every traveler.
 = QuickSave klasöründeki r_stats<id>.json: her gezginin ustalığı ve rekoru.
@@ -13588,9 +13588,6 @@ Coins, player 2
 Cold
 = Soğuk
 
-Collectible counters (gold bricks, chips, tokens) count entries in the save, not their state, so they are in the Tree. Save slot files come with a BackupCopy file; edit both.
-= Koleksiyon sayaçları (altın tuğlalar, fişler, jetonlar) kayıttaki girdileri sayar, durumlarını değil; bu yüzden Ağaç'tadır. Kayıt yuvası dosyalarına bir BackupCopy dosyası eşlik eder; ikisini de düzenleyin.
-
 Collectibles
 = Koleksiyon eşyaları
 
@@ -13686,9 +13683,6 @@ Cop XP
 
 Coppers
 = Bakır paralar
-
-Copy the first value to every wallet field
-= İlk değeri tüm cüzdan alanlarına kopyala
 
 Core Eject
 = Çekirdek Fırlatma
@@ -17470,8 +17464,8 @@ Profile.dat next to CaveStory+.exe: up to three save slots. Equipment, items and
 Profile.dat of the freeware release: one save.
 = Ücretsiz sürümün Profile.dat dosyası: tek kayıt.
 
-Profit Factor
-= Profit Factor
+Base Profit Factor
+= Temel Profit Factor
 
 Profit quota
 = Kâr kotası
@@ -19095,9 +19089,6 @@ Studs
 Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
 = LEGO Star Wars (2005), The Complete Saga, Batman ve Indiana Jones'taki studs.
 
-Studs now: {1}. The game keeps the wallet in {0} places; the buttons write all of them.
-= Şimdiki studs: {1}. Oyun cüzdanı {0} yerde tutar; düğmeler hepsine yazar.
-
 Stuns
 = Sersemletmeler
 
@@ -20046,9 +20037,6 @@ Wall:
 Wallet
 = Cüzdan
 
-Wallet fields
-= Cüzdan alanları
-
 Wanderers beaten
 = Yenilen gezginler
 
@@ -20358,8 +20346,8 @@ count
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt (items.txt mağaza eşyalarını içerir). Para mark cinsindendir. İhtiyaçlar 0 (iyi) ile 100 (bayılma) arasındadır; açlık, susuzluk ve diğerlerini düşük ayarlamak en iyisidir.
 
-drgs.dat. Plain JSON; close the game before editing.
-= drgs.dat. Düz JSON; düzenlemeden önce oyunu kapatın.
+The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one. Close the game first.
+= Oyun her yuva için dönüşümlü dört dosya tutar (drg_save_slot<n>_0 - _3): en yenisini düzenleyin. Önce oyunu kapatın.
 
 e.g. Smithing
 = örn. Smithing
@@ -35898,17 +35886,14 @@ Game screen: souls, coins, keys, health potions, the horsemen's powers, and the 
 Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you
 = Oyun ekranı: harcanabilir nakit, offshore hesap, seviye, kötü şöhret rütbesi ve puanları, yetenek puanları, harcanmamış perk puanları ve Continental madeni paraları. Kaydın XOR şifrelemesi, blok sağlama toplamları ve son özet sizin için işlenir
 
-Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file. The unlocked items are in an encrypted file that is not opened
-= Oyun ekranı: yıldız tozu, harcanan yıldız tozu, tamamlanan hayaller ile profil dosyasından tercih edilen yolcu ve zorluk, ayrıca istatistik dosyasından her yolcunun ustalık seviyesi, ustalık puanları ve rekoru. Açılan eşyalar, açılmayan şifreli bir dosyadadır
+Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file
+= Oyun ekranı: yıldız tozu, harcanan yıldız tozu, tamamlanan hayaller ile profil dosyasından tercih edilen yolcu ve zorluk, ayrıca istatistik dosyasından her yolcunun ustalık seviyesi, ustalık puanları ve rekoru
 
 Game screen: stats, gold, EXP, items, phone and equipment (by name), and the route record (kills per area, Genocide and Pacifist flags, boss outcomes); every line of the file can be edited.
 = Oyun ekranı: istatistikler, altın, EXP, eşyalar, telefon ve teçhizat (adıyla) ile rota kaydı (bölge başına öldürmeler, Genocide ve Pacifist bayrakları, patron sonuçları); dosyanın her satırı düzenlenebilir.
 
 Game screen: strawberries, deaths and other totals, chapters unlocked, the assist options, and each chapter's cassette, completion, full clear and heart for the A, B and C sides
 = Oyun ekranı: çilekler, ölümler ve diğer toplamlar, açılan bölümler, yardım seçenekleri ile A, B ve C tarafları için her bölümün kaseti, tamamlanması, tam temizlemesi ve kalbi
-
-Game screen: studs (every wallet field written together) and play time; the encryption is handled for you and everything else is in the Tree.
-= Oyun ekranı: studlar (her cüzdan alanı birlikte yazılır) ve oynama süresi; şifreleme sizin için işlenir ve geri kalan her şey Ağaç'ta.
 
 Game screen: supplies, flowers, Ghost Flowers, bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides with a Max crafting materials button, and technique points to spend; the legend earned on Tsushima and Iki Island is shown
 = Oyun ekranı: erzak, çiçekler, Ghost Flowers, bambu, porsuk odunu, mum odunu, demir, çelik, altın, keten, deri, ipek ve yırtıcı postları; Üretim malzemelerini en üste çıkar düğmesiyle, ayrıca harcanacak teknik puanları; Tsushima ve Iki Adası'nda kazanılan efsane gösterilir
@@ -48515,9 +48500,6 @@ Mastery points: {0}
 {0}:{1} played
 = {0}:{1} oynandı
 
-{0} in this save
-= Bu kayıtta {0}
-
 1 item
 = 1 eşya
 
@@ -52216,6 +52198,44 @@ Dealer
 Office name
 = Ofis adı
 
+# Starfield
+A Starfield .sfs save: credits, digipicks and the carried resources, ammo, aid, food and other items. Resources, ammo, aid and food can be added.
+= Bir Starfield .sfs kaydı: kredi, digipick ve taşınan kaynaklar, mühimmat, ilaçlar, yiyecekler ve diğer eşyalar. Kaynak, mühimmat, ilaç ve yiyecek eklenebilir.
+
+How many of each item the character carries. Weapons, apparel, books, keys, quest items and items from mods are shown but can't be changed.
+= Karakterin her eşyadan kaç tane taşıdığı. Silahlar, giysiler, kitaplar, anahtarlar, görev eşyaları ve modlardan gelen eşyalar gösterilir ama değiştirilemez.
+
+Digipicks
+= Digipick
+
+Game screen: credits, digipicks and the count of every carried resource, ammo, aid, food and junk item by name. Resources, ammo, aid and food can be added
+= Oyun ekranı: kredi, digipick ve taşınan her kaynağın, mühimmatın, ilacın, yiyeceğin ve hurdanın adıyla sayısı. Kaynak, mühimmat, ilaç ve yiyecek eklenebilir
+
+# Monster Hunter Stories 3
+Monsties
+= Monstie'ler
+
+Growth items
+= Gelişim eşyaları
+
+Bronze Points
+= Bronz Puan
+
+Silver Points
+= Gümüş Puan
+
+Gold Points
+= Altın Puan
+
+data001Slot.bin from Steam\\userdata\\<account>\\2852190\\remote\\win64_save (opened with your Steam account and encrypted again on save). The rider's experience, trade points, items, and every Monstie's experience and friendship. Close the game first.
+= Steam\\userdata\\<account>\\2852190\\remote\\win64_save içindeki data001Slot.bin (Steam hesabınla açılır ve kaydederken yeniden şifrelenir). Binicinin deneyimi, takas puanları, eşyalar ve her Monstie'nin deneyimi ile dostluğu. Önce oyunu kapat.
+
+Raises every material to 999, the most the game stores. Recipes, trade goods and story items are left alone.
+= Her malzemeyi oyunun kaydettiği en yüksek sayı olan 999'a çıkarır. Tarifler, takas malları ve hikâye eşyaları olduğu gibi kalır.
+
+Game screen: the rider's experience, Bronze, Silver and Gold Points, battle items, materials and trade goods by name, and every Monstie's experience and friendship
+= Oyun ekranı: binicinin deneyimi, Bronz, Gümüş ve Altın Puan, adlarıyla savaş eşyaları, malzemeler ve takas malları, her Monstie'nin deneyimi ve dostluğu
+
 Days played
 = Oynanan gün
 
@@ -55578,3 +55598,80 @@ A .ugd file from the NFS Underground folder. Money. Close the game first.
 
 A player001.sav file from the Savegame folder. Money. Close the game first.
 = Savegame klasöründeki bir player001.sav dosyası. Para. Önce oyunu kapat.
+MEOW Coupons
+= MEOW kuponları
+
+Island box
+= Ada kutusu
+
+Dressers
+= Dolaplar
+
+Secret storage
+= Gizli depo
+
+garden.dat, or garden_plus.dat after the Welcome amiibo update. Each resident's Bells, medals and items, turnip prices and the villagers.
+= garden.dat ya da Welcome amiibo güncellemesinden sonra garden_plus.dat. Her oyuncunun Bells parası, madalyaları ve eşyaları, şalgam fiyatları ve köylüler.
+
+Close the game first. Wrapped presents and event items are shown but not changed.
+= Önce oyunu kapat. Paketli hediyeler ve etkinlik eşyaları gösterilir ama değiştirilmez.
+
+Game screen: each resident's Bells, medals, MEOW Coupons, pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers
+= Oyun ekranı: her oyuncunun Bells parası, madalyaları, MEOW kuponları, cepleri, ada kutusu, dolapları ve gizli deposu, şalgam fiyatları, yerel meyve ve köylüler
+
+Poké Coupons
+= Poké Kuponları
+
+Heart gauge
+= Kalp göstergesi
+
+Scents
+= Kokular
+
+Battle CDs
+= Savaş CD'leri
+
+Shadow move
+= Gölge hamlesi
+
+IVs
+= IV'ler
+
+EVs
+= EV'ler
+
+Move 1
+= Hamle 1
+
+Move 2
+= Hamle 2
+
+Move 3
+= Hamle 3
+
+Move 4
+= Hamle 4
+
+{0}: this pocket has room for {1} different items
+= {0}: bu cepte {1} farklı eşyalık yer var
+
+{0}: all EVs together can be at most 510
+= {0}: tüm EV'lerin toplamı en fazla 510 olabilir
+
+A .gci file from Dolphin or a memory card. Money, the bag and every Pokémon in the party and the PC, from the newest save in the file.
+= Dolphin'den ya da bir hafıza kartından .gci dosyası. Para, çanta, ekipteki ve PC'deki her Pokémon, dosyadaki en yeni kayıttan alınır.
+
+A .gci file from Dolphin or a memory card. Money, the bag, Battle CDs and every Pokémon in the party and the PC, from the newest save in the file.
+= Dolphin'den ya da bir hafıza kartından .gci dosyası. Para, çanta, Savaş CD'leri, ekipteki ve PC'deki her Pokémon, dosyadaki en yeni kayıttan alınır.
+
+Game screen: money, Poké Coupons, the bag, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge
+= Oyun ekranı: para, Poké Kuponları, çanta, ekipteki ve PC'deki her Pokémon: seviye, hamleler, taşınan eşya, dostluk, IV'ler, EV'ler ve Gölge Pokémon'ların kalp göstergesi
+
+Pokémon
+= Pokémon
+
+WayneTech Chips
+= WayneTech Çipleri
+
+Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
+= Oyun ekranı: studlar, WayneTech çipleri ve oyun süresi; şifreleme sizin için halledilir, geri kalan her şey Ağaç'ta.
