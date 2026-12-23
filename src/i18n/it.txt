@@ -26160,8 +26160,11 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = Scegli (vuoto) per rimuovere ciò che hai aggiunto qui. Ciò che è equipaggiato o in uno slot rapido non può essere scambiato, e il livello di un'arma resta entro i limiti consentiti.
 
-Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
-= Scegli (vuoto) per rimuovere un oggetto. Ciò che è equipaggiato o in uno slot rapido resta al suo posto, gli oggetti chiave non si possono rimuovere e il livello di un'arma resta entro i limiti consentiti.
+Pick (empty) to remove an item. What's in a quick slot stays put, equipped gear can go once its equipment slot holds something else, key items can't be removed, and a weapon's level stays within what it can have.
+= Scegli (vuoto) per rimuovere un oggetto. Ciò che è in uno slot rapido resta al suo posto, un pezzo equipaggiato si può togliere quando il suo slot contiene altro, gli oggetti chiave non si possono rimuovere e il livello di un'arma resta entro i limiti consentiti.
+
+Pick from what the character carries. Something you just added can be equipped after you save, and gear in storage has to be taken out in the game first.
+= Scegli tra ciò che il personaggio porta con sé. Quello che hai appena aggiunto si può equipaggiare dopo il salvataggio, e l'equipaggiamento nel deposito va prima ritirato nel gioco.
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = Scegli chi tiene ogni Djinni, in squadra o in attesa, oppure nessuno. Il gioco calcola classe e Psynergy dai Djinn in squadra alla prossima modifica dei Djinn nel suo menu, quindi dopo il caricamento apri il menu Djinn e impostane di nuovo uno. I Djinn che la storia consegna non sono segnati come raccolti nel mondo: il gioco potrebbe offrirli di nuovo.
@@ -47191,8 +47194,8 @@ Bedrock Edition
 Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on stops achievements in this world for good.
 = Il tempo conta i tick di gioco: 24.000 fanno un giorno e 0 è l'alba. Attivare i trucchi disattiva per sempre gli obiettivi in questo mondo.
 
-A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first.
-= Un mondo Bedrock tiene i giocatori e i loro inventari nel database del mondo (la cartella db): esporta il mondo come .mcworld e aprilo per cambiare le pile del giocatore. Chiudi prima il mondo nel gioco.
+A Bedrock world keeps its players and their inventories in the world's database (the db folder). To change them, close the world in the game and open the newest .log file in that folder, or export the world as a .mcworld and open that.
+= Un mondo Bedrock tiene i giocatori e i loro inventari nel database del mondo (la cartella db). Per cambiarli, chiudi il mondo nel gioco e apri il file .log più recente di quella cartella, oppure esporta il mondo come .mcworld e aprilo.
 
 Minecraft (Bedrock)
 = Minecraft (Bedrock)
@@ -49294,6 +49297,30 @@ Pick from the spells you carry. Your Attunement decides how many slots you have.
 A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
 = Un falò spuntato è acceso, così puoi raggiungerlo con il viaggio rapido. Le aree contrassegnate con (DLC) richiedono il DLC.
 
+Bonfire warps
+= Viaggi tra falò
+
+A ticked bonfire is in the list you can warp to. Warping itself starts once you have the Lordvessel. Areas marked (DLC) need the DLC.
+= Un falò spuntato è nell'elenco delle destinazioni. Il viaggio diventa possibile solo quando hai il Calice dei Lord. Le aree contrassegnate con (DLC) richiedono il DLC.
+
+A ticked bonfire is lit, so you can warp to it. The one last rested at stays lit. Areas marked (DLC) need the DLC.
+= Un falò spuntato è acceso, così puoi raggiungerlo con il viaggio rapido. L'ultimo in cui hai riposato resta acceso. Le aree contrassegnate con (DLC) richiedono il DLC.
+
+A newly attuned spell has no uses until you rest at a bonfire. Spells that fill two slots have to be attuned in the game.
+= Un incantesimo appena messo in sintonia non ha usi finché non riposi a un falò. Gli incantesimi che occupano due slot vanno messi in sintonia nel gioco.
+
+Back to the character
+= Torna al personaggio
+
+Show this character's bonfires
+= Mostra i falò di questo personaggio
+
+The bonfires of one character. Close the game before saving.
+= I falò di un personaggio. Chiudi il gioco prima di salvare.
+
+The save keeps them apart from the character, so save or revert your changes first.
+= Il salvataggio li tiene separati dal personaggio, quindi prima salva o annulla le modifiche.
+
 A ticked gesture is unlocked, so you can pick it in the gesture menu.
 = Un gesto spuntato è sbloccato e puoi sceglierlo nel menu dei gesti.
 
@@ -49632,8 +49659,11 @@ Each Talisman Pouch opens one more talisman slot, up to three.
 Bell bearings
 = Sfere campana
 
-Hand in every bell bearing
-= Consegna tutte le sfere campana
+Hand in base game bell bearings
+= Consegna le sfere campana del gioco base
+
+Hand in Shadow of the Erdtree bell bearings
+= Consegna le sfere campana di Shadow of the Erdtree
 
 A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
 = Una sfera campana spuntata conta come consegnata alle Vergini gemelle della Rocca della Tavola rotonda, che ne vendono gli articoli. Se la porti ancora, resta tra i tuoi oggetti.
@@ -49805,14 +49835,14 @@ Game mode for new players
 Hotbar {0}
 = Barra rapida {0}
 
-Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
-= Importa nel gioco il .mcworld modificato dopo il salvataggio. Su Bedrock non si possono aggiungere blocchi da costruzione, ma attrezzi, armature, cibo, materiali e altri oggetti sì.
+If you opened an exported .mcworld, import it into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= Se hai aperto un .mcworld esportato, importalo nel gioco dopo il salvataggio. Su Bedrock non si possono aggiungere blocchi da costruzione, ma attrezzi, armature, cibo, materiali e altri oggetti sì.
 
 Inside it
 = Contenuto
 
-Items can only be added to saves from Java 1.13 or later.
-= Gli oggetti si possono aggiungere solo ai salvataggi di Java 1.13 o successivi.
+Items can only be added to saves from Java 1.8 or later. An old save with nothing in its inventory doesn't say which version it is from.
+= Gli oggetti si possono aggiungere solo ai salvataggi di Java 1.8 o successivi. Un vecchio salvataggio con l'inventario vuoto non dice di quale versione è.
 
 Lava sources form
 = Si formano sorgenti di lava
@@ -49916,8 +49946,8 @@ Water sources form
 XP progress
 = Progresso XP
 
-Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
-= Schermata di gioco: salute, cibo, XP, modalità di gioco, posizione, impostazioni del mondo e regole di gioco, più ogni slot dell'inventario, dell'armatura e dell'ender chest. Riempi gli slot vuoti, cambia o rimuovi oggetti, imposta le quantità, ripara gli attrezzi e aggiungi o rimuovi incantesimi. Apre level.dat, i file dei giocatori di un mondo e game_rules.dat, con un pulsante Materiali di creazione al massimo che porta a 64 lingotti, minerali grezzi, gemme, filo, cuoio e altri materiali già posseduti, senza toccare perle di ender, occhi di ender e altri oggetti di progressione. Si apre anche la Bedrock Edition: il level.dat di un mondo (modalità di gioco, difficoltà, trucchi, regole di gioco) e un .mcworld esportato (oggetti, salute, XP e posizione del giocatore)
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, choose potions, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld or the newest .log in the world's db folder (the player's items, health, XP and position)
+= Schermata di gioco: salute, cibo, XP, modalità di gioco, posizione, impostazioni del mondo e regole di gioco, più ogni slot dell'inventario, dell'armatura e dell'ender chest. Riempi gli slot vuoti, cambia o rimuovi oggetti, imposta le quantità, ripara gli attrezzi, scegli le pozioni e aggiungi o rimuovi incantesimi. Apre level.dat, i file dei giocatori di un mondo e game_rules.dat, con un pulsante Materiali di creazione al massimo che porta a 64 lingotti, minerali grezzi, gemme, filo, cuoio e altri materiali già posseduti, senza toccare perle di ender, occhi di ender e altri oggetti di progressione. Si apre anche la Bedrock Edition: il level.dat di un mondo (modalità di gioco, difficoltà, trucchi, regole di gioco) e un .mcworld esportato o il .log più recente nella cartella db del mondo (oggetti, salute, XP e posizione del giocatore)
 
 Chapter 2 or later
 = Capitolo 2 o successivo
@@ -52667,6 +52697,51 @@ Large young fish
 Realistic driving
 = Guida realistica
 
+Layered armour
+= Armatura stratificata
+
+Add all layered armour
+= Aggiungi tutte le armature stratificate
+
+Buddy layered armour
+= Armatura stratificata dei compagni
+
+Add all buddy layered armour
+= Aggiungi tutte le armature stratificate dei compagni
+
+Adds every piece the smithy can make, without spending zenny or materials.
+= Aggiunge ogni pezzo che la fucina può creare, senza spendere zenny o materiali.
+
+Every piece is already there.
+= Ci sono già tutti i pezzi.
+
+Piece to add
+= Pezzo da aggiungere
+
+Adds this piece to the ones you own.
+= Aggiunge questo pezzo a quelli che possiedi.
+
+Only pieces the smithy can make are offered, not paid extras or event rewards. Sunbreak pieces need a Master Rank.
+= Sono offerti solo i pezzi che la fucina può creare, non gli extra a pagamento o le ricompense degli eventi. I pezzi di Sunbreak richiedono un Grado Maestro.
+
+Item sets ({0})
+= Set di oggetti ({0})
+
+Item set
+= Set di oggetti
+
+What the set puts in your pouch when you pick it at the item box.
+= Ciò che il set mette nella sacca quando lo scegli alla cassa degli oggetti.
+
+Extractors
+= Estrattori
+
+Utilities
+= Utilità
+
+Warp tech
+= Tecnologia di teletrasporto
+
 Raises each material you have to one full stack: 250 Ridge-Wood, 100 Wire and Sparker, 50 Chillwater, Metalburn and Metal Vessels, 25 of each root and Processed Metal Blocks, and 5 machine hearts, lenses, animal bones and skins. Blaze, Echo Shells, ammunition, treasure boxes, trade goods and collectibles are left alone.
 = Porta ogni materiale che hai a una pila completa: 250 Ridge-Wood, 100 Wire e Sparker, 50 Chillwater, Metalburn e Metal Vessel, 25 di ogni radice (Root) e Processed Metal Block, e 5 cuori (Heart) e lenti (Lens) di macchina, ossa (Bone) e pelli (Skin) di animale. Blaze, Echo Shell, munizioni, scrigni, merci di scambio e oggetti da collezione restano invariati.
 
@@ -54151,6 +54226,15 @@ Time pieces and tasks
 Decorations
 = Decorazioni
 
+Learn every blueprint
+= Impara tutti i progetti
+
+Ticks every gadget. The ones you know already stay as they are.
+= Spunta ogni gadget. Quelli che conosci già restano come sono.
+
+A ticked gadget can be built in the Lab. It still costs its newbucks and resources.
+= Un gadget spuntato si può costruire nel laboratorio. Costa comunque newbuck e risorse.
+
 Game screen: gold, glory and the five talents
 = Schermata di gioco: oro, gloria e i cinque talenti
 
@@ -55098,6 +55182,18 @@ Chaingun rounds
 
 Shurikens
 = Shuriken
+
+The player of this Minecraft Bedrock world. Close the world in the game before you save. After you have played, open the newest .log file instead: the game starts a new one.
+= Il giocatore di questo mondo di Minecraft Bedrock. Chiudi il mondo nel gioco prima di salvare e, dopo aver giocato, apri il .log più recente: il gioco ne crea uno nuovo.
+
+Potion
+= Pozione
+
+Potion {0}
+= Pozione {0}
+
+{0} (longer)
+= {0} (prolungata)
 
 Air jump
 = Salto in aria

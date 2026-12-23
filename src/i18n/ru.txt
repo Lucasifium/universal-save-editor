@@ -26160,8 +26160,11 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = Выберите (пусто), чтобы убрать добавленное здесь. Надетое и находящееся в быстром слоте заменить нельзя, а уровень оружия остаётся в допустимых пределах.
 
-Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
-= Выберите (пусто), чтобы убрать предмет. Надетое и находящееся в быстром слоте остаётся на месте, ключевые предметы убрать нельзя, а уровень оружия остаётся в допустимых пределах.
+Pick (empty) to remove an item. What's in a quick slot stays put, equipped gear can go once its equipment slot holds something else, key items can't be removed, and a weapon's level stays within what it can have.
+= Выберите (пусто), чтобы убрать предмет. Находящееся в быстром слоте остаётся на месте, надетое можно убрать, когда в его ячейке снаряжения лежит что-то другое, ключевые предметы убрать нельзя, а уровень оружия остаётся в допустимых пределах.
+
+Pick from what the character carries. Something you just added can be equipped after you save, and gear in storage has to be taken out in the game first.
+= Выбирайте из того, что персонаж несёт с собой. Только что добавленное можно надеть после сохранения, а снаряжение из сундука сначала нужно достать в игре.
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = Выберите, у кого находится каждый Djinni — в наборе, в запасе или ни у кого. Игра вычисляет класс и Psynergy по Djinn в наборе при следующей смене Djinn в её собственном меню, поэтому после загрузки откройте меню Djinn и снова назначьте одного. Djinn, которых выдаёт сюжет, не помечены в мире как собранные: игра может предложить их снова.
@@ -47188,8 +47191,8 @@ Bedrock Edition
 Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on stops achievements in this world for good.
 = Время считается в игровых тиках: 24 000 — один день, 0 — рассвет. Если включить читы, достижения в этом мире будут отключены навсегда.
 
-A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first.
-= Мир Bedrock хранит игроков и их инвентарь в базе данных мира (папка db): экспортируйте мир в .mcworld и откройте его, чтобы изменить стопки игрока. Сначала закройте мир в игре.
+A Bedrock world keeps its players and their inventories in the world's database (the db folder). To change them, close the world in the game and open the newest .log file in that folder, or export the world as a .mcworld and open that.
+= Мир Bedrock хранит игроков и их инвентари в базе данных мира (папка db). Чтобы изменить их, закройте мир в игре и откройте самый новый файл .log в этой папке или экспортируйте мир в .mcworld и откройте его.
 
 Minecraft (Bedrock)
 = Minecraft (Bedrock)
@@ -49291,6 +49294,30 @@ Pick from the spells you carry. Your Attunement decides how many slots you have.
 A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
 = Отмеченный костёр зажжён, так что к нему можно переместиться. Области с пометкой (DLC) требуют DLC.
 
+Bonfire warps
+= Перемещение между кострами
+
+A ticked bonfire is in the list you can warp to. Warping itself starts once you have the Lordvessel. Areas marked (DLC) need the DLC.
+= Отмеченный костёр есть в списке для перемещения. Само перемещение доступно, когда у вас есть Великая Чаша. Области с пометкой (DLC) требуют DLC.
+
+A ticked bonfire is lit, so you can warp to it. The one last rested at stays lit. Areas marked (DLC) need the DLC.
+= Отмеченный костёр зажжён, так что к нему можно переместиться. Костёр последнего отдыха остаётся зажжённым. Области с пометкой (DLC) требуют DLC.
+
+A newly attuned spell has no uses until you rest at a bonfire. Spells that fill two slots have to be attuned in the game.
+= У только что настроенного заклинания нет использований, пока вы не отдохнёте у костра. Заклинания, занимающие две ячейки, нужно настраивать в игре.
+
+Back to the character
+= Назад к персонажу
+
+Show this character's bonfires
+= Показать костры этого персонажа
+
+The bonfires of one character. Close the game before saving.
+= Костры одного персонажа. Закройте игру перед сохранением.
+
+The save keeps them apart from the character, so save or revert your changes first.
+= Они хранятся отдельно от персонажа, поэтому сначала сохраните или отмените изменения.
+
 A ticked gesture is unlocked, so you can pick it in the gesture menu.
 = Отмеченный жест открыт, и его можно выбрать в меню жестов.
 
@@ -49629,8 +49656,11 @@ Each Talisman Pouch opens one more talisman slot, up to three.
 Bell bearings
 = Шары-колокольчики
 
-Hand in every bell bearing
-= Сдать все шары-колокольчики
+Hand in base game bell bearings
+= Сдать шары-колокольчики основной игры
+
+Hand in Shadow of the Erdtree bell bearings
+= Сдать шары-колокольчики из Shadow of the Erdtree
 
 A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
 = Отмеченный шар-колокольчик считается отданным двум девам-близнецам в Крепости Круглого стола, и они продают его товары. Если он ещё у вас, он останется среди предметов.
@@ -49802,14 +49832,14 @@ Game mode for new players
 Hotbar {0}
 = Панель быстрого доступа {0}
 
-Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
-= После сохранения импортируйте изменённый .mcworld в игру. Строительные блоки в Bedrock добавить нельзя, а инструменты, броню, еду, материалы и другие предметы можно.
+If you opened an exported .mcworld, import it into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= Если вы открыли экспортированный .mcworld, импортируйте его в игру после сохранения. В Bedrock нельзя добавлять строительные блоки, но инструменты, броню, еду, материалы и другие предметы можно.
 
 Inside it
 = Содержимое
 
-Items can only be added to saves from Java 1.13 or later.
-= Предметы можно добавлять только в сохранения Java 1.13 и новее.
+Items can only be added to saves from Java 1.8 or later. An old save with nothing in its inventory doesn't say which version it is from.
+= Предметы можно добавлять только в сохранения Java 1.8 и новее. Старое сохранение с пустым инвентарём не говорит, из какой оно версии.
 
 Lava sources form
 = Образуются источники лавы
@@ -49913,8 +49943,8 @@ Water sources form
 XP progress
 = Прогресс опыта
 
-Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
-= Игровой экран: здоровье, еда, опыт, режим игры, позиция, настройки мира и правила игры, а также каждая ячейка инвентаря, брони и сундука Предела. Заполняйте пустые ячейки, меняйте и убирайте предметы, задавайте количество, чините инструменты, добавляйте и снимайте чары. Открывает level.dat, файлы игроков мира и game_rules.dat, с кнопкой «Максимум материалов для крафта», которая доводит до 64 слитки, необработанную руду, самоцветы, нити, кожу и другие имеющиеся материалы, не трогая жемчуг Края, око Края и другие предметы прогресса. Bedrock Edition тоже открывается: level.dat мира (режим игры, сложность, читы, правила игры) и экспортированный .mcworld (предметы, здоровье, опыт и позиция игрока)
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, choose potions, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld or the newest .log in the world's db folder (the player's items, health, XP and position)
+= Игровой экран: здоровье, еда, опыт, режим игры, позиция, настройки мира и правила игры, а также каждая ячейка инвентаря, брони и сундука Предела. Заполняйте пустые ячейки, меняйте и убирайте предметы, задавайте количество, чините инструменты, выбирайте зелья, добавляйте и снимайте чары. Открывает level.dat, файлы игроков мира и game_rules.dat, с кнопкой «Максимум материалов для крафта», которая доводит до 64 слитки, необработанную руду, самоцветы, нити, кожу и другие имеющиеся материалы, не трогая жемчуг Края, око Края и другие предметы прогресса. Bedrock Edition тоже открывается: level.dat мира (режим игры, сложность, читы, правила игры) и экспортированный .mcworld или самый новый .log в папке db мира (предметы, здоровье, опыт и позиция игрока)
 
 Chapter 2 or later
 = Глава 2 или позже
@@ -52660,6 +52690,51 @@ Large young fish
 Realistic driving
 = Реалистичное вождение
 
+Layered armour
+= Многослойная броня
+
+Add all layered armour
+= Добавить всю многослойную броню
+
+Buddy layered armour
+= Многослойная броня напарников
+
+Add all buddy layered armour
+= Добавить всю многослойную броню напарников
+
+Adds every piece the smithy can make, without spending zenny or materials.
+= Добавляет все части, которые можно сделать в кузнице, не тратя зенни и материалы.
+
+Every piece is already there.
+= Все части уже есть.
+
+Piece to add
+= Добавляемая часть
+
+Adds this piece to the ones you own.
+= Добавляет эту часть к имеющимся.
+
+Only pieces the smithy can make are offered, not paid extras or event rewards. Sunbreak pieces need a Master Rank.
+= Предлагаются только части, которые можно сделать в кузнице, без платных дополнений и наград за события. Для частей из Sunbreak нужен мастер-ранг.
+
+Item sets ({0})
+= Наборы предметов ({0})
+
+Item set
+= Набор предметов
+
+What the set puts in your pouch when you pick it at the item box.
+= То, что набор кладёт в сумку, когда вы выбираете его у ящика с предметами.
+
+Extractors
+= Экстракторы
+
+Utilities
+= Полезные устройства
+
+Warp tech
+= Телепортация
+
 Raises each material you have to one full stack: 250 Ridge-Wood, 100 Wire and Sparker, 50 Chillwater, Metalburn and Metal Vessels, 25 of each root and Processed Metal Blocks, and 5 machine hearts, lenses, animal bones and skins. Blaze, Echo Shells, ammunition, treasure boxes, trade goods and collectibles are left alone.
 = Доводит каждый имеющийся материал до полной стопки: 250 Ridge-Wood, по 100 Wire и Sparker, по 50 Chillwater, Metalburn и Metal Vessel, по 25 каждого корня (Root) и Processed Metal Block и по 5 сердец (Heart) и линз (Lens) машин, костей (Bone) и шкур (Skin) животных. Blaze, Echo Shell, боеприпасы, ящики с сокровищами, товары для обмена и коллекционные предметы не меняются.
 
@@ -54106,6 +54181,15 @@ Time pieces and tasks
 Decorations
 = Украшения
 
+Learn every blueprint
+= Изучить все чертежи
+
+Ticks every gadget. The ones you know already stay as they are.
+= Отмечает все устройства. Уже известные остаются как есть.
+
+A ticked gadget can be built in the Lab. It still costs its newbucks and resources.
+= Отмеченное устройство можно построить в лаборатории. Оно по-прежнему стоит ньюбаксов и ресурсов.
+
 Game screen: gold, glory and the five talents
 = Экран игры: золото, слава и пять талантов
 
@@ -55053,6 +55137,18 @@ Chaingun rounds
 
 Shurikens
 = Сюрикены
+
+The player of this Minecraft Bedrock world. Close the world in the game before you save. After you have played, open the newest .log file instead: the game starts a new one.
+= Игрок этого мира Minecraft Bedrock. Закройте мир в игре перед сохранением, а после игры откройте самый новый .log: игра создаёт новый файл.
+
+Potion
+= Зелье
+
+Potion {0}
+= Зелье {0}
+
+{0} (longer)
+= {0} (дольше)
 
 Air jump
 = Прыжок в воздухе

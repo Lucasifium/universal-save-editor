@@ -26160,8 +26160,11 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = Burada eklediğiniz bir şeyi çıkarmak için (boş) seçin. Kuşanılanlar veya hızlı slottakiler değiştirilemez ve bir silahın seviyesi sahip olabileceği sınırlar içinde kalır.
 
-Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
-= Bir eşyayı çıkarmak için (boş) seçin. Kuşanılanlar veya hızlı slottakiler yerinde kalır, anahtar eşyalar çıkarılamaz ve bir silahın seviyesi sahip olabileceği sınırlar içinde kalır.
+Pick (empty) to remove an item. What's in a quick slot stays put, equipped gear can go once its equipment slot holds something else, key items can't be removed, and a weapon's level stays within what it can have.
+= Bir eşyayı çıkarmak için (boş) seçin. Hızlı slottakiler yerinde kalır, kuşanılan ekipman, ekipman slotuna başka bir şey konduktan sonra çıkarılabilir, anahtar eşyalar çıkarılamaz ve bir silahın seviyesi sahip olabileceği sınırlar içinde kalır.
+
+Pick from what the character carries. Something you just added can be equipped after you save, and gear in storage has to be taken out in the game first.
+= Karakterin taşıdıkları arasından seçin. Yeni eklediğiniz bir şey kaydettikten sonra kuşanılabilir, sandıktaki ekipmanı ise önce oyunda çıkarmanız gerekir.
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = Her Djinni'yi kimin tuttuğunu seçin: ayarlı, beklemede veya kimse. Oyun sınıfı ve Psynergy'yi, kendi menüsünde Djinn'i bir sonraki değiştirişinizde ayarlı Djinn'den hesaplar; bu yüzden yükledikten sonra Djinn menüsünü açın ve birini yeniden ayarlayın. Hikâyenin verdiği Djinn dünyada toplanmış olarak işaretlenmez: oyun onları yeniden sunabilir.
@@ -47188,8 +47191,8 @@ Bedrock Edition
 Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on stops achievements in this world for good.
 = Zaman oyun tiklerini sayar: 24.000 tik bir gündür, 0 gün doğumudur. Hileleri açmak bu dünyada başarımları kalıcı olarak kapatır.
 
-A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first.
-= Bir Bedrock dünyası oyuncularını ve envanterlerini dünyanın veritabanında (db klasörü) tutar: oyuncunun yığınlarını değiştirmek için dünyayı .mcworld olarak dışa aktarın ve onu açın. Önce dünyayı oyunda kapatın.
+A Bedrock world keeps its players and their inventories in the world's database (the db folder). To change them, close the world in the game and open the newest .log file in that folder, or export the world as a .mcworld and open that.
+= Bedrock dünyası oyuncularını ve envanterlerini dünyanın veritabanında (db klasörü) tutar. Değiştirmek için oyunda dünyayı kapat ve o klasördeki en yeni .log dosyasını aç, ya da dünyayı .mcworld olarak dışa aktarıp onu aç.
 
 Minecraft (Bedrock)
 = Minecraft (Bedrock)
@@ -49291,6 +49294,30 @@ Pick from the spells you carry. Your Attunement decides how many slots you have.
 A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
 = İşaretli bir ateş yanar, böylece oraya ışınlanabilirsiniz. (DLC) ile işaretli bölgeler için DLC gerekir.
 
+Bonfire warps
+= Ateşler arası ışınlanma
+
+A ticked bonfire is in the list you can warp to. Warping itself starts once you have the Lordvessel. Areas marked (DLC) need the DLC.
+= İşaretli bir ateş, ışınlanabileceğiniz yerler listesindedir. Işınlanma, Lordvessel'i aldıktan sonra başlar. (DLC) ile işaretli bölgeler için DLC gerekir.
+
+A ticked bonfire is lit, so you can warp to it. The one last rested at stays lit. Areas marked (DLC) need the DLC.
+= İşaretli bir ateş yanar, böylece oraya ışınlanabilirsiniz. Son dinlendiğiniz ateş yanık kalır. (DLC) ile işaretli bölgeler için DLC gerekir.
+
+A newly attuned spell has no uses until you rest at a bonfire. Spells that fill two slots have to be attuned in the game.
+= Yeni uyumlanan bir büyünün, bir ateşte dinlenene kadar kullanımı yoktur. İki slot kaplayan büyüler oyunda uyumlanmalıdır.
+
+Back to the character
+= Karaktere dön
+
+Show this character's bonfires
+= Bu karakterin ateşlerini göster
+
+The bonfires of one character. Close the game before saving.
+= Bir karakterin ateşleri. Kaydetmeden önce oyunu kapatın.
+
+The save keeps them apart from the character, so save or revert your changes first.
+= Kayıt dosyası bunları karakterden ayrı tutar, bu yüzden önce değişikliklerinizi kaydedin veya geri alın.
+
 A ticked gesture is unlocked, so you can pick it in the gesture menu.
 = İşaretli bir jestin kilidi açıktır, jest menüsünden seçebilirsiniz.
 
@@ -49629,8 +49656,11 @@ Each Talisman Pouch opens one more talisman slot, up to three.
 Bell bearings
 = Çan bilyeleri
 
-Hand in every bell bearing
-= Tüm çan bilyelerini teslim et
+Hand in base game bell bearings
+= Ana oyunun çan bilyelerini teslim et
+
+Hand in Shadow of the Erdtree bell bearings
+= Shadow of the Erdtree çan bilyelerini teslim et
 
 A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
 = İşaretli bir çan bilyesi, Yuvarlak Masa Kalesi'ndeki İkiz Bakirelere verilmiş sayılır, böylece onun mallarını satarlar. Hâlâ taşıdığınız bir bilye eşyalarınızda kalır.
@@ -49802,14 +49832,14 @@ Game mode for new players
 Hotbar {0}
 = Hızlı çubuk {0}
 
-Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
-= Kaydettikten sonra düzenlenen .mcworld dosyasını oyuna aktar. Bedrock'ta yapı blokları eklenemez, ama aletler, zırh, yemek, malzemeler ve diğer eşyalar eklenebilir.
+If you opened an exported .mcworld, import it into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= Dışa aktarılmış bir .mcworld açtıysan, kaydettikten sonra oyuna içe aktar. Bedrock'ta yapı blokları eklenemez, ama aletler, zırhlar, yiyecekler, malzemeler ve diğer eşyalar eklenebilir.
 
 Inside it
 = İçindekiler
 
-Items can only be added to saves from Java 1.13 or later.
-= Eşyalar yalnızca Java 1.13 veya sonrasının kayıtlarına eklenebilir.
+Items can only be added to saves from Java 1.8 or later. An old save with nothing in its inventory doesn't say which version it is from.
+= Eşyalar yalnızca Java 1.8 veya sonrasının kayıtlarına eklenebilir. Envanteri boş olan eski bir kayıt hangi sürümden olduğunu söylemez.
 
 Lava sources form
 = Lav kaynakları oluşur
@@ -49913,8 +49943,8 @@ Water sources form
 XP progress
 = XP ilerlemesi
 
-Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
-= Oyun ekranı: sağlık, yemek, XP, oyun modu, konum, dünya ayarları ve oyun kuralları, ayrıca envanterin, zırhın ve ender sandığının her yuvası. Boş yuvaları doldur, eşyaları değiştir veya kaldır, sayıları ayarla, aletleri onar, büyü ekle veya kaldır. level.dat dosyasını, bir dünyanın oyuncu dosyalarını ve game_rules.dat dosyasını açar. Üretim malzemelerini en üste çıkar düğmesi, taşınan külçeleri, ham cevherleri, değerli taşları, ipi, deriyi ve diğer malzemeleri 64'e tamamlar; ender incilerine, ender gözlerine ve diğer ilerleme eşyalarına dokunmaz. Bedrock Edition da açılır: bir dünyanın level.dat dosyası (oyun modu, zorluk, hileler, oyun kuralları) ve dışa aktarılmış bir .mcworld (oyuncunun eşyaları, sağlığı, XP'si ve konumu)
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, choose potions, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld or the newest .log in the world's db folder (the player's items, health, XP and position)
+= Oyun ekranı: sağlık, yemek, XP, oyun modu, konum, dünya ayarları ve oyun kuralları, ayrıca envanterin, zırhın ve ender sandığının her yuvası. Boş yuvaları doldur, eşyaları değiştir veya kaldır, sayıları ayarla, aletleri onar, iksir seç, büyü ekle veya kaldır. level.dat dosyasını, bir dünyanın oyuncu dosyalarını ve game_rules.dat dosyasını açar. Üretim malzemelerini en üste çıkar düğmesi, taşınan külçeleri, ham cevherleri, değerli taşları, ipi, deriyi ve diğer malzemeleri 64'e tamamlar; ender incilerine, ender gözlerine ve diğer ilerleme eşyalarına dokunmaz. Bedrock Edition da açılır: bir dünyanın level.dat dosyası (oyun modu, zorluk, hileler, oyun kuralları) ve dışa aktarılmış bir .mcworld ya da dünyanın db klasöründeki en yeni .log (oyuncunun eşyaları, sağlığı, XP'si ve konumu)
 
 Chapter 2 or later
 = 2. Bölüm veya sonrası
@@ -52660,6 +52690,60 @@ Large young fish
 Realistic driving
 = Gerçekçi sürüş
 
+Layered armour
+= Katmanlı zırh
+
+Add all layered armour
+= Tüm katmanlı zırhları ekle
+
+Buddy layered armour
+= Yoldaşların katmanlı zırhı
+
+Add all buddy layered armour
+= Yoldaşların tüm katmanlı zırhlarını ekle
+
+Adds every piece the smithy can make, without spending zenny or materials.
+= Demircinin yapabildiği her parçayı zenny veya malzeme harcamadan ekler.
+
+Every piece is already there.
+= Tüm parçalar zaten var.
+
+Piece to add
+= Eklenecek parça
+
+Adds this piece to the ones you own.
+= Bu parçayı sahip olduklarına ekler.
+
+Only pieces the smithy can make are offered, not paid extras or event rewards. Sunbreak pieces need a Master Rank.
+= Yalnızca demircinin yapabildiği parçalar sunulur, ücretli ekler ve etkinlik ödülleri sunulmaz. Sunbreak parçaları için Usta Rütbesi gerekir.
+
+Item sets ({0})
+= Eşya setleri ({0})
+
+Item set
+= Eşya seti
+
+What the set puts in your pouch when you pick it at the item box.
+= Eşya kutusunda bu seti seçtiğinde kesene konanlar.
+
+Extractors
+= Çıkarıcılar
+
+Utilities
+= Yardımcı araçlar
+
+Warp tech
+= Işınlanma teknolojisi
+
+Learn every blueprint
+= Tüm şemaları öğren
+
+Ticks every gadget. The ones you know already stay as they are.
+= Her aygıtı işaretler. Zaten bildiklerin olduğu gibi kalır.
+
+A ticked gadget can be built in the Lab. It still costs its newbucks and resources.
+= İşaretli bir aygıt laboratuvarda yapılabilir. Yine de newbuck ve kaynak harcar.
+
 Raises each material you have to one full stack: 250 Ridge-Wood, 100 Wire and Sparker, 50 Chillwater, Metalburn and Metal Vessels, 25 of each root and Processed Metal Blocks, and 5 machine hearts, lenses, animal bones and skins. Blaze, Echo Shells, ammunition, treasure boxes, trade goods and collectibles are left alone.
 = Sahip olduğun her malzemeyi tam bir yığına çıkarır: 250 Ridge-Wood, 100'er Wire ve Sparker, 50'şer Chillwater, Metalburn ve Metal Vessel, her kökten (Root) ve Processed Metal Block'tan 25, makine kalbi (Heart) ve merceği (Lens), hayvan kemiği (Bone) ve derisinden (Skin) 5. Blaze, Echo Shell, mühimmat, hazine kutuları, takas malları ve koleksiyon eşyaları değişmez.
 
@@ -55091,6 +55175,18 @@ Chaingun rounds
 
 Shurikens
 = Şurikenler
+
+The player of this Minecraft Bedrock world. Close the world in the game before you save. After you have played, open the newest .log file instead: the game starts a new one.
+= Bu Minecraft Bedrock dünyasının oyuncusu. Kaydetmeden önce oyunda dünyayı kapat; oynadıktan sonra en yeni .log dosyasını aç, çünkü oyun yeni bir tane oluşturur.
+
+Potion
+= İksir
+
+Potion {0}
+= İksir {0}
+
+{0} (longer)
+= {0} (daha uzun)
 
 Air jump
 = Havada zıplama
