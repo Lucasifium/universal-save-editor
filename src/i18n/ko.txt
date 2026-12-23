@@ -1,5 +1,164 @@
 # src/app.rs
 
+A saved park (.SV6) from the game's Saved Games folder. Close the game first.
+= 게임의 Saved Games 폴더에 있는 저장된 공원(.SV6). 먼저 게임을 종료하세요.
+
+Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths).
+= 먼저 게임을 종료하세요. 현금, 대출, 요금은 소수점 한 자리의 통화 단위입니다(게임은 10분의 1 단위로 저장).
+
+Interest rate
+= 이자율
+
+Land price
+= 토지 가격
+
+Construction rights price
+= 건설권 가격
+
+Goal and research
+= 목표와 연구
+
+By the end of year
+= 기한 연도(연말까지)
+
+Guests needed
+= 필요한 손님 수
+
+Park value needed
+= 필요한 공원 가치
+
+Research funding
+= 연구 자금
+
+Rating penalty for accidents
+= 사고로 인한 평가 감점
+
+Minimum funding
+= 최소 자금
+
+Normal funding
+= 보통 자금
+
+Maximum funding
+= 최대 자금
+
+Guests by the end of a year
+= 연말까지 손님 수
+
+Park value by the end of a year
+= 연말까지 공원 가치
+
+Just have fun
+= 그냥 즐기기
+
+Park rules
+= 공원 규칙
+
+No landscape changes
+= 지형 변경 금지
+
+No tree removal
+= 나무 제거 금지
+
+No building above the trees
+= 나무보다 높은 건설 금지
+
+No marketing campaigns
+= 광고 캠페인 금지
+
+Play without money
+= 돈 없이 플레이
+
+Free park entry
+= 공원 무료 입장
+
+Guests are harder to attract
+= 손님 유치가 더 어려움
+
+Park rating is harder to keep up
+= 공원 평가 유지가 더 어려움
+
+Guests prefer gentle rides
+= 손님이 순한 놀이기구를 선호
+
+Guests prefer intense rides
+= 손님이 격렬한 놀이기구를 선호
+
+New guests
+= 새 손님
+
+Cash in pocket
+= 소지금(손님)
+
+Thirst quenched
+= 갈증 해소
+
+Nausea
+= 메스꺼움
+
+Need for a toilet
+= 화장실 욕구
+
+Rides and stalls
+= 놀이기구와 매점
+
+Reliability
+= 신뢰도
+
+Customers so far
+= 지금까지 고객 수
+
+Guests in the park
+= 공원 안의 손님
+
+Make every guest happy
+= 모든 손님을 행복하게
+
+Everyone in the park is happy, fed, not thirsty, not sick and needs no toilet.
+= 공원의 모든 손님이 행복하고 배부르며 목마르거나 메스껍지 않고 화장실도 필요 없습니다.
+
+Make every ride reliable
+= 모든 놀이기구 신뢰도 회복
+
+Sets the reliability of every ride and stall to 100.
+= 모든 놀이기구와 매점의 신뢰도를 100으로 설정합니다.
+
+Game screen: a saved park's cash, loan, prices, rules, goal and research, how every guest feels, and the price and reliability of every ride
+= 게임 화면: 저장된 공원의 현금, 대출, 가격, 규칙, 목표, 연구, 각 손님의 상태, 각 놀이기구의 가격과 신뢰도
+
+Own engine
+= 순정 엔진
+
+Intake
+= 흡기
+
+Exhaust
+= 배기
+
+Car body
+= 차체
+
+Front tires
+= 앞 타이어
+
+Rear tires
+= 뒤 타이어
+
+Differential
+= 디퍼렌셜
+
+Car tuning
+= 차량 튜닝
+
+Max tuning
+= 튜닝 최대로
+
+Raises every part of every car to the best level the shop sells.
+= 모든 차량의 모든 부품을 상점에서 파는 최고 레벨로 올립니다.
+
+Game screen: CP (money) and its limit, PP, garage size, every car's model, engine, distance and tuning, and the race records
+= 게임 화면: CP(돈)와 한도, PP, 차고 크기, 각 차량의 모델, 엔진, 주행 거리, 튜닝, 레이스 기록
+
 Ballista
 = 발리스타
 
@@ -1781,7 +1940,6 @@ Crates collected
 DODO_SAVE.sav from %LOCALAPPDATA%\\DodoPeak\\Saved\\SaveGames. Coins, the highest level unlocked, and the stars and best time of every level. Close the game first.
 = %LOCALAPPDATA%\DodoPeak\Saved\SaveGames의 DODO_SAVE.sav. 코인, 해금한 최고 레벨, 그리고 모든 레벨의 별과 최고 기록. 먼저 게임을 종료하세요.
 
-
 Deduction
 = 추리
 
@@ -1793,7 +1951,6 @@ Enemies drowned
 
 Fullness
 = 포만감
-
 
 Game screen: coins, the highest level unlocked, and the stars and best time of every level
 = 게임 화면: 코인, 해금한 최고 레벨, 그리고 모든 레벨의 별과 최고 기록
@@ -1873,7 +2030,6 @@ Level 6 unlocked
 Level 7 unlocked
 = 레벨 7 해금
 
-
 Minigun rounds
 = 미니건 탄약
 
@@ -1895,7 +2051,6 @@ SaveData<number>.save from %USERPROFILE%\\AppData\\LocalLow\\Outright Games Ltd\
 Scanning
 = 스캔
 
-
 Visitors
 = 방문객
 
@@ -1912,7 +2067,6 @@ save<number>.txt from %USERPROFILE%\\AppData\\LocalLow\\Mediatonic\\Murder by Nu
 = %USERPROFILE%\AppData\LocalLow\Mediatonic\Murder by Numbers의 save<number>.txt. 사건 점수. 먼저 게임을 종료하세요.
 
 # data/games, indies 23
-
 
 *.sav from Saved Games\\Avowed. The six attributes, health, essence, the count of every stack in the bag and the quality of weapons and armor. Close the game first.
 = Saved Games\Avowed의 *.sav. 여섯 가지 능력치, 체력, 정수, 가방 속 각 묶음의 개수, 무기와 방어구의 품질. 먼저 게임을 종료하세요.
@@ -1940,7 +2094,6 @@ Anti-cubes
 
 April
 = 에이프릴
-
 
 Asphalt paved
 = 포장한 아스팔트
@@ -2164,7 +2317,6 @@ Game screen: company name, money, company experience, recovery coins of every ma
 Game screen: crystals, spirit and statistics
 = 게임 화면: 수정, 영혼, 통계
 
-
 Game screen: glimmer, lightstones, erasers and health
 = 게임 화면: 글리머, 빛의 돌, 지우개, 체력
 
@@ -2212,7 +2364,6 @@ Game screen: wisdom, tokens, combat shards, the day and the level of every ally
 
 GameSaveNew.mountain from %USERPROFILE%\\AppData\\LocalLow\\adamgryu\\A Short Hike. Coins, golden feathers, sticks and shells. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\adamgryu\A Short Hike의 GameSaveNew.mountain. 동전, 황금 깃털, 막대기, 조개껍데기. 먼저 게임을 종료하세요.
-
 
 Glimmer
 = 글리머
@@ -2436,7 +2587,6 @@ Stack overflow
 Starting credits
 = 시작 크레딧
 
-
 Supply crate module
 = 보급 상자 모듈
 
@@ -2488,10 +2638,8 @@ XRP
 glSoloSave<number>.spook from %USERPROFILE%\\AppData\\LocalLow\\MrPink\\GoldenLight. Gold, golden keys, heart containers, golden amber, royal meat, lobotomizers, Halloween tickets, new game plus, kills and deaths. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\MrPink\GoldenLight의 glSoloSave<number>.spook. 골드, 황금 열쇠, 하트 그릇, 황금 호박, 왕실 고기, 로보토마이저, 할로윈 티켓, 새 게임 플러스, 처치 수, 사망 수. 먼저 게임을 종료하세요.
 
-
 minit_v1.sav from %LOCALAPPDATA%\\minitGMS2\\minitSaves. Coins, extra hearts, tentacles, runs and new game plus of all three slots, and Mary's mode. Close the game first.
 = %LOCALAPPDATA%\minitGMS2\minitSaves의 minit_v1.sav. 세 슬롯의 동전, 추가 하트, 촉수, 플레이 횟수, 새 게임 플러스와 메리 모드. 먼저 게임을 종료하세요.
-
 
 save-data.save from %USERPROFILE%\\AppData\\LocalLow\\<developer>\\ICS2. Money, tip box, cash registers, café rating, ability points, abilities, needs and coins. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\<developer>\ICS2의 save-data.save. 돈, 팁 상자, 계산대, 카페 평점, 능력 포인트, 능력, 욕구, 코인. 먼저 게임을 종료하세요.
@@ -16012,9 +16160,6 @@ A rocket's habitat: its name is the rocket's name.
 
 A save (.gz or the JSON inside it). Every faction's stockpile is listed, yours and the AI's. Saves from an ironman campaign aren't covered.
 = 세이브(.gz 또는 그 안의 JSON). 모든 세력의 비축량이 표시되며, 내 것과 AI의 것이 모두 포함됩니다. 아이언맨 캠페인의 세이브는 지원하지 않습니다.
-
-A saved park (.SV6) from the game's Saved Games folder. Cash, loan, maximum loan and the entrance fee; the park's chunk is unpacked and packed again, with the file sum written right.
-= 게임의 Saved Games 폴더에 있는 저장된 공원(.SV6). 현금, 대출, 최대 대출금과 입장료를 다루며, 공원 청크를 풀었다가 다시 압축하고 파일 합계를 올바르게 기록합니다.
 
 A stack holds up to 500 in the base game.
 = 기본 게임에서 한 스택은 최대 500개입니다.
@@ -38670,9 +38815,6 @@ Game screen: Beli and the quantity of every coin you own. The encrypted save is 
 Game screen: Blackstone, the Ark's bonus points and slots, and each Techpriest's level, XP, skill points, slot points and augment capacity. Values are patched in place and the checksum in SaveState.sav is written again
 = 게임 화면: Blackstone, 방주의 보너스 포인트와 슬롯, 각 Techpriest의 레벨, XP, 스킬 포인트, 슬롯 포인트, 증강 용량. 값은 그 자리에서 수정하며 SaveState.sav의 체크섬은 다시 기록됩니다
 
-Game screen: CP (money) and its limit, PP, garage size and the race records
-= 게임 화면: CP(돈)와 한도, PP, 차고 크기, 레이스 기록
-
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json)
 = 게임 화면: Candles of Hope(프로필), Relics, 횃불, 인벤토리(run.json), 영웅의 HP와 스트레스(actors.json)
 
@@ -39263,9 +39405,6 @@ Game screen: the level you have reached, every gem, both keys and the volumes; t
 
 Game screen: the options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity; the checksums are written again
 = 게임 화면: 옵션과 해금한 엔딩, 파일에 있는 모든 세이브 슬롯의 난이도, 체력, 저장 및 이어하기 횟수, 사격 통계, 아이템과 수량이 포함된 전체 인벤토리. 체크섬이 다시 기록됩니다
-
-Game screen: the park's cash, bank loan, maximum loan and entrance fee from a saved park (.SV6); the park's chunk is unpacked and packed again with the file's sum written right, and the scrambled cash is handled for you
-= 게임 화면: 저장된 공원(.SV6)의 공원 현금, 은행 대출, 최대 대출, 입장료. 공원 청크는 압축을 풀었다가 파일 합계를 올바르게 기록하며 다시 압축하고, 스크램블된 현금은 자동으로 처리됩니다
 
 Game screen: the party's coppers; the Nameless One's and each companion's experience, level, hit points, abilities, alignment and item stacks (BALDUR.gam, same layout as the other Enhanced Editions); every global variable by name (quest stages, story choices)
 = 게임 화면: 파티의 동전, 이름 없는 자와 각 동료의 경험치, 레벨, 체력, 능력, 성향, 아이템 스택(BALDUR.gam, 다른 Enhanced Edition과 같은 구조), 모든 전역 변수의 이름(퀘스트 단계, 스토리 선택)
@@ -52444,9 +52583,6 @@ Close OpenXcom first. Saving rewrites the data part of the file, so its comments
 Close the game (and DOSBox) first. The game's money is a signed 32-bit number: keep it well under 2,000,000,000, because monthly income is added to it and a total past the limit wraps around.
 = 먼저 게임(과 DOSBox)을 종료하세요. 게임의 자금은 부호 있는 32비트 숫자입니다. 매달 수입이 더해지고 한도를 넘으면 값이 뒤집히므로 2,000,000,000보다 훨씬 낮게 유지하세요.
 
-Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). The park's chunk is unpacked and packed again on save, with the file's sum written right.
-= 먼저 게임을 종료하세요. 현금, 대출, 요금은 화폐 단위에 소수점 한 자리로 표시됩니다(게임은 10분의 1 단위로 저장합니다). 공원 청크는 저장할 때 압축을 풀었다가 다시 압축하며, 파일의 합계값도 올바르게 기록됩니다.
-
 Close the game first. Level only changes the number the game shows; the stat points a level gives are not added.
 = 먼저 게임을 종료하세요. 레벨은 게임에 표시되는 숫자만 바꾸며, 레벨업으로 얻는 능력치 포인트는 추가되지 않습니다.
 
@@ -53960,7 +54096,7 @@ Game screen: the dynasty's Swiss bank account, with the treasury, population and
 Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
 = 먼저 게임이나 에뮬레이터를 종료하세요. 체크한 문은 오디세이호에 넣어야 합니다. 왕국의 스토리를 진행시키는 문은 게임에서 직접 모아야 합니다. 이름은 영어로 표시됩니다.
 
-File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.
+File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, hats, souvenirs and stickers.
 = Switch 게임의 File1.bin~File5.bin: 코인, 왕국별 파워 문, 의상, 모자, 기념품, 스티커.
 
 Moons collected
@@ -53990,7 +54126,7 @@ Souvenirs
 there is no free slot left
 = 남은 빈 칸이 없습니다
 
-Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, caps, souvenirs and stickers Mario owns
+Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, hats, souvenirs and stickers Mario owns
 = 게임 화면: 코인, 라이프 업 하트, 도우미 모드, 미니게임 기록 두 가지, 왕국별 모든 파워 문, 마리오가 가진 의상, 모자, 기념품, 스티커
 
 File1.bin to File5.bin (title id 0100000000010000)
@@ -66173,7 +66309,7 @@ Omnitrix
 save0.ini to save2.ini from %LOCALAPPDATA%\\GatoRoboto_patch_1_1\\default. Maximum health and palettes. Close the game first.
 = %LOCALAPPDATA%\GatoRoboto_patch_1_1\default의 save0.ini~save2.ini. 최대 체력, 팔레트. 먼저 게임을 종료하세요.
 Game screen: maximum health and palettes
-= L최대 체력, 팔레트
+= 게임 화면: 최대 체력, 팔레트
 Palette 2
 = 팔레트 2
 Palette 3
@@ -66293,7 +66429,7 @@ Dark Shrine weapons
 Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
 = %APPDATA%\Disney Interactive Studios\Disney Bolt\storage의 Saved Game 파일. 체력 강화, 파워 강화, 미니게임. 먼저 게임을 종료하세요.
 Game screen: health upgrades, power upgrades and mini-games
-= A체력 강화, 파워 강화, 미니게임
+= 게임 화면: 체력 강화, 파워 강화, 미니게임
 Power upgrades (Bolt)
 = 파워 강화(볼트)
 Power upgrades (Penny)
@@ -66304,7 +66440,7 @@ Power upgrades (Penny)
 SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
 = Documents\Activision\Spider-Man FoF\Saved Games의 SavedGame 파일. 기술 토큰, 동료 강화. 먼저 게임을 종료하세요.
 Game screen: tech tokens and sidekick upgrades
-= e기술 토큰, 동료 강화
+= 게임 화면: 기술 토큰, 동료 강화
 Tech tokens
 = 기술 토큰
 Sidekicks

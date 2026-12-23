@@ -396,7 +396,7 @@ pub fn eu5(ui: &mut Ui, cx: &mut GameCtx) {
             row_columns(ui, 300.0, people.len(), |ui, range, _| {
                 for (label, p) in &people[range] {
                     let name = cx.text(&format!("{p}/first_name")).map(|n| words(n.trim_start_matches("name_"))).unwrap_or_default();
-                    ui.label(RichText::new(format!("{}: {name}", tr_any(label))).strong()); // i18n-ok: a translated label and a name from the save
+                    ui.label(RichText::new(crate::i18n::labelled(tr_any(label), &name)).strong()); // i18n-ok: a translated label and a name from the save
                     cx.open_attributes(ui, &[("Administrative", format!("{p}/adm")), ("Diplomatic", format!("{p}/dip")), ("Military", format!("{p}/mil"))]);
                     ui.add_space(6.0);
                 }
@@ -709,7 +709,7 @@ pub fn eu4_realm(ui: &mut Ui, cx: &mut GameCtx, c: &str) {
             row_columns(ui, 300.0, people.len(), |ui, range, _| {
                 for (label, p) in &people[range] {
                     let name = cx.text(&format!("{p}/name")).unwrap_or_default();
-                    ui.label(RichText::new(format!("{}: {name}", tr_any(label))).strong()); // i18n-ok: a translated label and a name from the save
+                    ui.label(RichText::new(crate::i18n::labelled(tr_any(label), &name)).strong()); // i18n-ok: a translated label and a name from the save
                     cx.open_attributes(ui, &[("Administrative", format!("{p}/ADM")), ("Diplomatic", format!("{p}/DIP")), ("Military", format!("{p}/MIL"))]);
                     ui.add_space(6.0);
                 }
