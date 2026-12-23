@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Spider-Man: Friend or Foe: new screen for tech tokens and the upgrades of six sidekicks.
+- Disney Bolt: new screen for health and power upgrades and the mini-games.
 - Worms Revolution: a new screen for credits and the record of every worm.
 - Anno 1602: a new screen for money, the goods in your cities' warehouses, and peace and trade treaties.
 - Of Orcs and Men: a new screen for favor points and both heroes' experience, attributes and skill points.
@@ -767,6 +769,38 @@
 - Saves exported from cheat cartridges for the Game Boy Advance and GameCube (.sps, .xps, .gsv, .gcs, .sav) and PSP and Vita memory cards for PlayStation games (.vmp) now open and are written back in the same format.
 - Memory cards and save archives with several saves now start on the first one that has a screen.
 - Tekken, Rayman, Dead or Alive 2, Luigi's Mansion, The Wind Waker and Silent Hill: more regions and more kinds of saves open on their screens.
+- Lost Soul Aside: new screen for skill points, health and the count of every consumable you carry.
+- Orcs Must Die! Deathtrap: new screen for skulls, gold skulls and rift points kept for the next mission.
+- Solitairica: new screen for Wildstones, which buy new decks and upgrades.
+- Star Wars: The Force Unleashed II: new screen for Force points and Force Fury of every slot, and the costumes and saber crystals of the slot being played.
+- Tiny Tina's Assault on Dragon Keep: new screen for level, experience, skill points, money, ammo, upgrades, weapon slots and the gear you carry, with gear codes to copy and add.
+- Teenage Mutant Ninja Turtles: Mutants Unleashed: new screen for wisdom, tokens, combat shards, the day and the level of every ally.
+- VOID/BREAKER: new screen for Void coins, Voidium, Decryptors, health, ammo and every permanent upgrade.
+- Chicken Assassin: Reloaded: new screen for souls, level, experience, combat stats and the level of every upgrade.
+- A Game About Digging A Hole: new screen for money, dynamite, lamps, battery, health and the levels of drill, jetpack, battery and inventory.
+- Avowed: new screen for the six attributes, health, essence, the count of every stack in the bag and the quality of weapons and armor.
+- Constance: new screen for glimmer, lightstones, erasers and health.
+- Deadlink: new screen for Electrum, blueprints and the permanent upgrades you bought.
+- Dandara: Trials of Fear Edition: new screen for Pleas of the Salt, health, energy and flasks.
+- FEZ: new screen for keys, cubes, anti-cubes, cube bits, owls, heart cubes, first-person view and 3D glasses.
+- Golden Light: new screen for gold, golden keys, heart containers, golden amber, royal meat, lobotomizers, Halloween tickets, new game plus, kills and deaths.
+- Internet Cafe Simulator 2: new screen for money, tip box, cash registers, café rating, ability points, abilities, needs and coins.
+- Intravenous: new screen for health, saves left, damage, enemy sight, noise and other difficulty settings, and statistics.
+- Minit: new screen for coins, extra hearts, tentacles, runs and new game plus of all three slots, and Mary's mode.
+- Plague Inc: Evolved: new screen for DNA points, cure progress and the extra costs of transmissions, symptoms and abilities.
+- RoadCraft: new screen for company name, money, company experience, recovery coins of every map and statistics.
+- Sundered: Eldritch Edition: new screen for shards, elder fragments and play time of all three slots.
+- Tormented Souls 2: new screen for health, item counts, loaded ammo and statistics.
+- Wildcat Gun Machine: new screen for money, lives, health, armor, ammo, speed and unlocked dash, grenades and special weapons.
+- Trepang2: new screen for armor, ammo, grenades and dual wielding.
+- The Pathless: new screen for crystals, spirit and statistics.
+- A Short Hike: new screen for coins, golden feathers, sticks and shells.
+- RoboCop: Rogue City: new screen for free skill points, all eight skills, OCP batteries, pipe bombs and ammo, in the game and Unfinished Business.
+- Hotel Transylvania 3: Monsters Overboard: new screen for impas, nights played, wolf pups, compass pieces and defeated bosses.
+- Haven Park: new screen for level, experience, skill points, and the energy, fullness and happiness of every visitor.
+- Murder by Numbers: new screen for the score of the case.
+- Dodo Peak: new screen for coins, the highest level unlocked, and the stars and best time of every level.
+- DARQ: new screen for unlocked levels and found journals.
 
 ## 0.9.16
 

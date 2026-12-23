@@ -1,0 +1,37 @@
+name = "Sundered: Eldritch Edition"
+tab = "Eshe"
+accent = [150, 60, 160]
+kind = ".NET BinaryFormatter (0, Culture=neutral, PublicKeyToken=null]])"
+markers = ["/0/shards", "/0/elderFragments"]
+subtitle = '''SAVE_GAME.sav from %USERPROFILE%\AppData\LocalLow\Thunder Lotus Games\Sundered. Shards, elder fragments and play time of all three slots. Close the game first.'''
+tiles = [
+    ["Shards", "/0/shards"],
+    ["Elder fragments", "/0/elderFragments"],
+]
+
+[[sections]]
+title = "Save slot 1"
+rows = [
+    ["Shards", "/0/shards"],
+    ["Elder fragments", "/0/elderFragments"],
+    ["Shards gathered in total", "/0/totalShardsGathered"],
+    ["Play time (seconds)", "/0/gameplayTime"],
+]
+
+[[sections]]
+title = "Save slot 2"
+rows = [
+    ["Shards", "/1/shards"],
+    ["Elder fragments", "/1/elderFragments"],
+    ["Shards gathered in total", "/1/totalShardsGathered"],
+    ["Play time (seconds)", "/1/gameplayTime"],
+]
+
+[[sections]]
+title = "Save slot 3"
+rows = [
+    ["Shards", "/2/shards"],
+    ["Elder fragments", "/2/elderFragments"],
+    ["Shards gathered in total", "/2/totalShardsGathered"],
+    ["Play time (seconds)", "/2/gameplayTime"],
+]

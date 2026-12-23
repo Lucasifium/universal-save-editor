@@ -1,0 +1,36 @@
+name = "Avowed"
+tab = "Envoy"
+accent = [190, 90, 130]
+kind = "Avowed save"
+markers = ["/Attributes/Might", "/Bag"]
+subtitle = '''*.sav from Saved Games\Avowed. The six attributes, health, essence, the count of every stack in the bag and the quality of weapons and armor. Close the game first.'''
+tiles = [
+    ["Health", "/Attributes/Health"],
+    ["Essence", "/Attributes/Essence"],
+    ["Might", "/Attributes/Might"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Might", "/Attributes/Might"],
+    ["Constitution", "/Attributes/Constitution"],
+    ["Dexterity", "/Attributes/Dexterity"],
+    ["Perception", "/Attributes/Perception"],
+    ["Intellect", "/Attributes/Intellect"],
+    ["Resolve", "/Attributes/Resolve"],
+]
+
+[[sections]]
+title = "Condition"
+rows = [
+    ["Health", "/Attributes/Health"],
+    ["Essence", "/Attributes/Essence"],
+]
+
+[[tables]]
+title = "Bag"
+path = "/Bag"
+name = ["/Item"]
+names = [["*", "words"]]
+cols = [["Count", "/Count"], ["Quality", "/Quality"]]

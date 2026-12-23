@@ -1,0 +1,42 @@
+name = "Tormented Souls 2"
+tab = "Caroline"
+accent = [150, 40, 50]
+kind = "Unreal Engine save (SaveSystemTempData)"
+markers = ["/CarolineDataSlot/TempInventory", "/SlotInfo/MedkitsUsed"]
+subtitle = '''Slot<number>.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Health, item counts, loaded ammo and statistics. Close the game first.'''
+tiles = [
+    ["Health", "/selectedCharacter/Health"],
+    ["Saves made", "/SlotInfo/SaveCount"],
+    ["Enemies defeated", "/SlotInfo/DefeteadEnemies"],
+]
+
+[[sections]]
+title = "Caroline"
+rows = [
+    ["Health", "/selectedCharacter/Health"],
+]
+
+[[sections]]
+title = "Statistics"
+rows = [
+    ["Saves made", "/SlotInfo/SaveCount"],
+    ["Enemies defeated", "/SlotInfo/DefeteadEnemies"],
+    ["Medkits used", "/SlotInfo/MedkitsUsed"],
+    ["Healing items used", "/SlotInfo/HealingItemUsed"],
+    ["Damage taken", "/SlotInfo/DamageTaken"],
+    ["Play time (seconds)", "/SlotInfo/TotalSecondsInGame"],
+]
+
+[[tables]]
+title = "Inventory"
+path = "/CarolineDataSlot/TempInventory"
+name = ["/ItemId"]
+names = [["*", "words"]]
+cols = [["Count", "/ItemCount"]]
+
+[[tables]]
+title = "Loaded ammo"
+path = "/CarolineDataSlot/TempGuns"
+name = ["/ID"]
+names = [["*", "words"]]
+cols = [["Ammo", "/AmmoIn"]]
