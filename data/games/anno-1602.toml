@@ -1,0 +1,59 @@
+name = "Anno 1602"
+tab = "Colony"
+accent = [70, 130, 170]
+kind = "Anno 1602 save"
+markers = ["/Player/Money"]
+subtitle = '''A gameNN.gam file, from the SAVEGAME folder of the game or Documents\Anno 1602 History Edition. Also for 1602 A.D. Stocks are in tons. A city's warehouses take nothing more in while a stock is above what they hold. Close the game first.'''
+tiles = [
+    ["Money", "/Player/Money"],
+    ["Inhabitants", "/Player/Inhabitants"],
+    ["Cities", "/Player/Cities"],
+    ["Name", "/Player/Name"],
+]
+
+[[tables]]
+title = "Goods"
+path = "/Cities"
+cols = [
+    ["Inhabitants", "/Inhabitants"],
+    ["Tools", "/Tools"],
+    ["Wood", "/Wood"],
+    ["Bricks", "/Bricks"],
+    ["Food", "/Food"],
+    ["Cloth", "/Cloth"],
+    ["Alcohol", "/Alcohol"],
+    ["Tobacco products", "/Tobacco products"],
+    ["Spices", "/Spices"],
+    ["Cocoa", "/Cocoa"],
+    ["Clothes", "/Clothes"],
+    ["Jewelry", "/Jewelry"],
+]
+
+[[tables]]
+title = "Raw materials and weapons"
+path = "/Cities"
+cols = [
+    ["Iron ore", "/Iron ore"],
+    ["Gold ore", "/Gold ore"],
+    ["Iron", "/Iron"],
+    ["Wool", "/Wool"],
+    ["Sugar cane", "/Sugar cane"],
+    ["Tobacco", "/Tobacco"],
+    ["Cattle", "/Cattle"],
+    ["Grain", "/Grain"],
+    ["Flour", "/Flour"],
+    ["Swords", "/Swords"],
+    ["Muskets", "/Muskets"],
+    ["Cannons", "/Cannons"],
+]
+
+[[tables]]
+title = "Rivals"
+path = "/Rivals"
+cols = [
+    ["Color", "/Color"],
+    ["Played by", "/Played by"],
+    ["Money", "/Money"],
+    ["Peace with you", "/Peace with you"],
+    ["Trade with you", "/Trade with you"],
+]
