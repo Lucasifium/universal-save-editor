@@ -2923,6 +2923,414 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 체크하고 저장하면 루나이스가 그것을 갖게 됩니다. 아직 없는 것만 표시되며, 주문과 반지는 해당 오브가 먼저 있어야 합니다. 아이템과 장비는 1개로 시작합니다. 키카드와 스토리 아이템은 제외됩니다.
 
+# src/game_ui/kotor.rs
+
+Game screen: the player and party members (attributes, skills, feats, Force powers, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
+= 게임 화면: SAVEGAME.sav의 플레이어와 파티원(능력치, 스킬, 재주, 포스 능력, HP, 포스 포인트, XP) 및 파티가 가진 아이템별 개수, GLOBALVARS.res의 모든 스토리 변수(전역 플래그와 숫자: 선택과 퀘스트 단계, 게임 고유의 이름 기준), PARTYTABLE.res의 크레딧, 파티 XP, (KOTOR II) 영향력, 부품, 화학약품.
+
+How many of each item is in the stack. The game may cut a stack back to what the item allows; items can't be added or removed here.
+= 스택에 들어 있는 각 아이템의 수량입니다. 게임이 스택을 아이템이 허용하는 수량으로 줄일 수 있으며, 여기서는 아이템을 추가하거나 제거할 수 없습니다.
+
+Feats meant for another class or for droids can be ticked too, but may do nothing.
+= 다른 클래스나 드로이드용 재주도 선택할 수 있지만 효과가 없을 수 있습니다.
+
+Learn every Force power
+= 모든 포스 능력 배우기
+
+Lightsaber forms and powers that belong to certain characters stay as they are.
+= 라이트세이버 자세와 특정 캐릭터 전용 능력은 그대로 둡니다.
+
+# src/game_ui/wwz.rs
+
+Brings every class to level 30 with all of its skills.
+= 모든 클래스를 레벨 30으로 올리고 스킬을 전부 배웁니다.
+
+Brings every weapon to its highest level and buys all of its upgrades. Skins stay as they are.
+= 모든 무기를 최고 레벨로 올리고 강화를 전부 구매합니다. 스킨은 그대로 둡니다.
+
+Class {0}
+= 클래스 {0}
+
+Dronemaster
+= 드론마스터
+
+Exterminator
+= 처단자
+
+Hellraiser
+= 헬레이저
+
+Medic
+= 의무병
+
+Slasher
+= 슬래셔
+
+Vanguard
+= 뱅가드
+
+Game screen: currency, coins, account level, classes with their skills and prestige, weapons, outfits and rewards
+= 게임 화면: 재화, 코인, 계정 레벨, 클래스별 스킬과 프레스티지, 무기, 의상, 보상
+
+Icon frames
+= 아이콘 테두리
+
+Jerusalem
+= 예루살렘
+
+Marseille
+= 마르세유
+
+Moscow
+= 모스크바
+
+New York
+= 뉴욕
+
+Tokyo
+= 도쿄
+
+Max every class
+= 모든 클래스 최대로
+
+Max every weapon
+= 모든 무기 최대로
+
+Pump-action shotgun
+= 펌프 액션 샷건
+
+Sawed-off Benelli shotgun
+= 소드오프 베넬리 샷건
+
+Sawed-off double-barreled shotgun
+= 소드오프 더블 배럴 샷건
+
+M79 grenade launcher
+= M79 유탄 발사기
+
+AR-10 sniper rifle
+= AR-10 저격 소총
+
+Tier (0 to 4)
+= 등급(0~4)
+
+Unlock every outfit and reward
+= 모든 의상과 보상 해금
+
+Unlocks everything in the Unlocks list.
+= 해금 목록에 있는 것을 전부 해금합니다.
+
+Upgrades bought
+= 구매한 강화
+
+AK rifle
+= AK 소총
+
+AR-15 rifle
+= AR-15 소총
+
+ASh-12 rifle
+= ASh-12 소총
+
+FAL rifle
+= FAL 소총
+
+FAMAS rifle
+= FAMAS 소총
+
+M16 rifle
+= M16 소총
+
+Mini-14 rifle
+= Mini-14 소총
+
+SCAR rifle
+= SCAR 소총
+
+Tavor rifle
+= Tavor 소총
+
+Glock pistol
+= Glock 권총
+
+M1911 pistol
+= M1911 권총
+
+Benelli shotgun
+= Benelli 샷건
+
+Saiga shotgun
+= Saiga 샷건
+
+CPW submachine gun
+= CPW 기관단총
+
+UMP submachine gun
+= UMP 기관단총
+
+Uzi submachine gun
+= Uzi 기관단총
+
+Vector submachine gun
+= Vector 기관단총
+
+user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots. Currency, classes, weapons, outfits and rewards. Keep the file's name, since the game reads it with that. In later versions the weapons are in user_firearms.dat beside it. Close the game first.
+= user_progression.dat (%LOCALAPPDATA%\Saber\WWZ\client\storage\slots). 재화, 클래스, 무기, 의상, 보상. 게임이 파일 이름을 이용해 읽으므로 이름을 바꾸지 마세요. 이후 버전에서는 무기가 같은 폴더의 user_firearms.dat에 있습니다. 먼저 게임을 종료하세요.
+
+user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots: the level and experience of every weapon. Keep the file's name, since the game reads it with that. Close the game first.
+= %LOCALAPPDATA%\Saber\WWZ\client\storage\slots에 user_progression.dat와 함께 있는 user_firearms.dat. 각 무기의 레벨과 경험치입니다. 게임이 파일 이름을 이용해 읽으므로 이름을 바꾸지 마세요. 먼저 게임을 종료하세요.
+
+# src/game_ui/wreckfest.rs and more
+
+A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Close the game first.
+= Quicksave 또는 Autosave 파일: 욕구, 기술, 가방, 마을 창고, 주민, 제작법, 세계 규칙. 돈은 가방 속 Coin 아이템입니다. 먼저 게임을 종료하세요.
+
+A save from %LOCALAPPDATA%\\Medieval_Dynasty\\Saved\\SaveGames, from version 2 of the game on. Every player's needs, skills and bag, the village storage, your villagers and the world rules. Coins are in the bag. Close the game first.
+= 게임 버전 2부터의 %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames 세이브. 각 플레이어의 욕구, 기술, 가방과 마을 창고, 주민, 세계 규칙. 동전은 가방에 있습니다. 먼저 게임을 종료하세요.
+
+Add missions and grades
+= 임무와 등급 추가
+
+Air filtering unit
+= 공기 정화 장치
+
+An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health, hideout and the stacks of roubles, dollars and euros in your stash.
+= SPT 프로필(user/profiles/<id>.json)로, 일반 JSON 파일입니다. PMC의 레벨과 경험치, 스킬, 상인 평판, 체력, 은신처, 보관함의 루블·달러·유로 묶음.
+
+Animal damage (times)
+= 동물 피해 (배)
+
+Animal health (times)
+= 동물 체력 (배)
+
+Armor wear (times)
+= 방어구 마모 (배)
+
+Bandit damage (times)
+= 도적 피해 (배)
+
+Bitcoin farm
+= 비트코인 농장
+
+Booze generator
+= 양조기
+
+Brings every skill of your PMC to the elite level.
+= PMC의 모든 스킬을 엘리트 레벨로 올립니다.
+
+Build the whole hideout
+= 은신처 전부 짓기
+
+Building limit (times)
+= 건물 한도 (배)
+
+Choose a color
+= 색상 선택
+
+Counts every mission as completed with the best grade, which opens the gear and clothing it gives.
+= 모든 임무를 최고 등급으로 완료한 것으로 처리해 보상 장비와 의상을 엽니다.
+
+Days per season
+= 계절당 일수
+
+Dropped items don't spoil
+= 떨어뜨린 아이템은 상하지 않음
+
+Dynasty reputation
+= 왕조 평판
+
+Factory paint
+= 기본 도색
+
+Fast building
+= 빠른 건설
+
+Fast crafting
+= 빠른 제작
+
+Food storage
+= 식량 창고
+
+Food villagers need (times)
+= 주민의 식량 필요량 (배)
+
+Fuel in the tank
+= 탱크의 연료
+
+Fuel tank size
+= 연료 탱크 크기
+
+Game screen: credits, experience and tournament fame from career.cres, and the paint of every car from cars5.ccrs
+= 게임 화면: career.cres의 크레딧, 경험치, 토너먼트 명성과 cars5.ccrs의 모든 차량 도색
+
+Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels, the bag and the village storage by name (money is the Coin item), your villagers, recipes and the world rules
+= 게임 화면: 체력, 지구력, 음식과 물, 평판, 세금, 기술 포인트, 스킬 레벨, 이름으로 보는 가방과 마을 창고(돈은 Coin 아이템), 주민, 제작법, 세계 규칙
+
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). The roster opens for Tree editing
+= 게임 화면: 각 임무의 최고 점수, 최고 기록, 완료 횟수(LevelStats.sav)와 보상을 여는 임무와 등급(MetaGameProfile.sav). 대원 명단은 트리에서 편집합니다
+
+Game screen: the player's and the station's money, popularity, fuel, the station's levels, stock and decorations
+= 게임 화면: 플레이어와 주유소의 돈, 인기도, 연료, 주유소 레벨, 재고, 장식
+
+Game screen: your PMC's level, experience, skills, trader standing, health, hideout and the roubles, dollars and euros stacks in the stash
+= 게임 화면: PMC의 레벨, 경험치, 스킬, 상인 평판, 체력, 은신처와 보관함의 루블·달러·유로 묶음
+
+GameSave_N.sav or AutoSaveN.sav from %LOCALAPPDATA%\\GSS2\\Saved\\SaveGames. Money, popularity, fuel, stock, decorations and the station's level. Close the game first.
+= %LOCALAPPDATA%\GSS2\Saved\SaveGames의 GameSave_N.sav 또는 AutoSaveN.sav. 돈, 인기도, 연료, 재고, 장식, 주유소 레벨. 먼저 게임을 종료하세요.
+
+Garage income
+= 정비소 수입
+
+Garage level
+= 정비소 레벨
+
+Generator
+= 발전기
+
+Grades
+= 등급
+
+Hall of fame
+= 명예의 전당
+
+Heating
+= 난방
+
+Hideout
+= 은신처
+
+Illumination
+= 조명
+
+Intelligence center
+= 정보 센터
+
+Lavatory
+= 화장실
+
+Library
+= 도서관
+
+Lime
+= 라임
+
+Magenta
+= 마젠타
+
+Medstation
+= 의무실
+
+MetaGameProfile.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames: the missions you have completed and the grades you earned on them, which open the gear and clothing rewards. Close the game first.
+= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames의 MetaGameProfile.sav: 완료한 임무와 받은 등급으로, 장비와 의상 보상을 엽니다. 먼저 게임을 종료하세요.
+
+Nutrition unit
+= 영양 시설
+
+Opens every building and crafting recipe, whatever technology you have.
+= 기술 수준과 상관없이 모든 건설 및 제작법을 엽니다.
+
+Own color
+= 직접 만든 색
+
+Paint
+= 도색
+
+Paint every car
+= 모든 차량 도색
+
+Please every villager
+= 모든 주민 만족시키기
+
+Reputation gain (times)
+= 평판 획득량 (배)
+
+Rest space
+= 휴식 공간
+
+Scav case
+= 스캐브 상자
+
+Sets every station except the stash to its highest level.
+= 보관함을 제외한 모든 시설을 최고 레벨로 설정합니다.
+
+Sets the affection and mood of everyone in your village to 100.
+= 마을 주민 모두의 호감도와 기분을 100으로 설정합니다.
+
+Shooting range
+= 사격장
+
+Skill experience (times)
+= 스킬 경험치 (배)
+
+Sky blue
+= 하늘색
+
+Solar power
+= 태양광 발전
+
+Teal
+= 청록색
+
+Technology gain (times)
+= 기술 획득량 (배)
+
+Tick a mission or a grade and save. Only what you don't have yet is listed, and the missions of the add-ons are left out.
+= 임무나 등급을 선택하고 저장하세요. 아직 없는 것만 표시되며 추가 콘텐츠의 임무는 제외됩니다.
+
+Tutorial completed
+= 튜토리얼 완료
+
+Unlimited carry weight
+= 무제한 소지 무게
+
+Unlimited food
+= 무제한 음식
+
+Unlimited health
+= 무제한 체력
+
+Unlimited stamina
+= 무제한 지구력
+
+Unlimited water
+= 무제한 물
+
+Unlock every recipe
+= 모든 제작법 잠금 해제
+
+Unlock every reward
+= 모든 보상 잠금 해제
+
+Vents
+= 환기구
+
+Village
+= 마을
+
+Warehouse level
+= 창고 레벨
+
+Water collector
+= 집수기
+
+Water villagers need (times)
+= 주민의 물 필요량 (배)
+
+Weapon wear (times)
+= 무기 마모 (배)
+
+Wood villagers need (times)
+= 주민의 목재 필요량 (배)
+
+Workbench
+= 작업대
+
+career.cres from Steam\\userdata\\<account>\\228380\\local\\wreckfest, Documents\\My Games\\wreckfest or the GOG profile folder: credits, experience and tournament fame. Open cars5.ccrs beside it to paint your cars.
+= Steam\userdata\<account>\228380\local\wreckfest, Documents\My Games\wreckfest 또는 GOG 프로필 폴더의 career.cres: 크레딧, 경험치, 토너먼트 명성. 차량을 도색하려면 옆에 있는 cars5.ccrs를 여세요.
+
+cars5.ccrs, beside career.cres in the game's profile folder. Give each car a color, or paint them all at once. Pick Factory paint to take a color off again. Close the game first.
+= 게임 프로필 폴더에서 career.cres 옆에 있는 cars5.ccrs. 차마다 색을 정하거나 한 번에 모두 칠하세요. 색을 없애려면 기본 도색을 고르세요. 먼저 게임을 종료하세요.
+
 # src/game_ui/src/game_ui/worldbox.rs, ftl.rs
 
 Age of Ash
@@ -12482,9 +12890,6 @@ Wrenches spent
 Yellow orbs
 = 노란 오브
 
-career.cres from Steam\\userdata\\<account>\\228380\\local\\wreckfest, Documents\\My Games\\wreckfest or the GOG profile folder: credits, experience and tournament fame. The cars file opens as hex.
-= Steam\userdata\<account>\228380\local\wreckfest, Documents\My Games\wreckfest 또는 GOG 프로필 폴더의 career.cres: 크레딧, 경험치, 토너먼트 명성. 자동차 파일은 16진수로 열립니다.
-
 dmc1.sav from Steam\\userdata\\<account>\\631510\\remote: orbs and play time of each used slot.
 = Steam\userdata\<account>\631510\remote의 dmc1.sav: 사용한 각 슬롯의 오브와 플레이 시간입니다.
 
@@ -12496,9 +12901,6 @@ savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>: sk
 
 steamcampaign01.sav from %APPDATA%\\Glaiel Games\\Mewgenics\\<Steam id>\\saves (a SQLite database). The cats' own data is kept as it is.
 = %APPDATA%\Glaiel Games\Mewgenics\<Steam id>\saves의 steamcampaign01.sav(SQLite 데이터베이스). 고양이들의 자체 데이터는 그대로 유지됩니다.
-
-user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots (unpacked with the key derived from the file name, and packed again).
-= %LOCALAPPDATA%\Saber\WWZ\client\storage\slots의 user_progression.dat(파일 이름에서 만든 키로 압축을 풀고 다시 압축합니다).
 
 Days
 = 일수
@@ -12718,9 +13120,6 @@ A .prison save. The bank balance, the top-level settings and the bureaucracy res
 
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = 2005년 프로필(PC 또는 PlayStation 2). 저장할 때 파일의 MD5가 다시 만들어집니다
-
-A Quicksave or Autosave file. Money is the Coin item in the bag; skill levels and the four technology point pools are below.
-= Quicksave 또는 Autosave 파일입니다. 돈은 가방에 있는 Coin 아이템이며, 스킬 레벨과 네 가지 기술 포인트 풀은 아래에 있습니다.
 
 A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for you). Name, gold, experience, play time, party members, and the item, weapon and armor ids. Layout from BenjaminUrquhart's DeltatravelerSaveEditor.
 = SAVEn.sav(.NET BinaryFormatter 파일이며, 자동으로 압축이 풀리고 다시 기록됩니다). 이름, 골드, 경험치, 플레이 시간, 파티원, 아이템, 무기, 방어구 ID를 편집합니다. 구조는 BenjaminUrquhart의 DeltatravelerSaveEditor를 따랐습니다.
@@ -13102,9 +13501,6 @@ Expenses
 
 Station
 = 주유소
-
-GameSave_N.sav or AutoSaveN.sav from %LOCALAPPDATA%\\GSS2\\Saved\\SaveGames. Money, popularity and the station's level. Close the game first.
-= %LOCALAPPDATA%\GSS2\Saved\SaveGames의 GameSave_N.sav 또는 AutoSaveN.sav. 돈, 인기도, 주유소 레벨. 먼저 게임을 종료하세요.
 
 Player's money
 = 플레이어의 돈
@@ -25507,9 +25903,6 @@ Max consumables ({0} each)
 Objective: {0}
 = 목표: {0}
 
-Party inventory ({0} kinds)
-= 파티 인벤토리({0}종)
-
 Rank 0 means not taken; most perks have one rank, a few two or three. A perk that gives a one-off gain when picked (Gain Strength, Lifegiver, the skill-point perks) doesn't give it when set here, so raise that number yourself.
 = 랭크 0은 선택하지 않았다는 뜻이며, 대부분의 퍽은 랭크가 하나이고 일부는 둘 또는 셋입니다. 선택 시 일회성 이득을 주는 퍽(Gain Strength, Lifegiver, 스킬 포인트 퍽)은 여기서 설정해도 이득을 주지 않으므로 해당 수치를 직접 올리십시오.
 
@@ -31554,9 +31947,6 @@ Times cheated
 Times wasted
 = 사망 횟수
 
-An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health and the stacks of roubles, dollars and euros in your stash.
-= SPT 프로필(user/profiles/<id>.json)로, 일반 JSON 파일입니다. PMC의 레벨과 경험치, 스킬, 상인 평판, 체력, 보관함에 있는 루블, 달러, 유로 묶음을 편집합니다.
-
 Currency stacks
 = 화폐 묶음
 
@@ -35794,9 +36184,6 @@ Game screen: credits, Praxis kits, crafting parts and ammo stacks; experience is
 Game screen: credits, days, every licence test medal and the result of every league, special event and spot race. Garage cars: colour and dirtiness can be changed. Tuning parts are not edited yet
 = 게임 화면: 크레딧, 일수, 모든 면허 시험 메달, 모든 리그, 특별 이벤트, 스팟 레이스의 결과. 차고의 자동차: 색상과 오염도를 바꿀 수 있습니다. 튜닝 부품은 아직 편집하지 않습니다
 
-Game screen: credits, experience and tournament fame from career.cres (the block-compressed file is unpacked, edited and packed again with fresh checksums). The garage and parts files open as hex
-= 게임 화면: career.cres의 크레딧, 경험치, 토너먼트 명성(블록 압축 파일을 압축 해제해 편집하고 새 체크섬과 함께 다시 압축). 차고와 부품 파일은 16진수로 열립니다
-
 Game screen: credits, level, experience and device upgrade tokens, and the crafting resources by name. The packed save is unpacked and packed again for you; ships and items are in the Tree
 = 게임 화면: 크레딧, 레벨, 경험치, 장치 업그레이드 토큰, 그리고 이름별 제작 자원. 압축된 세이브는 자동으로 압축 해제 후 다시 압축하며 함선과 아이템은 트리에 있습니다
 
@@ -35808,9 +36195,6 @@ Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP 
 
 Game screen: credits, the profit quota and what is paid towards it, quotas passed, the deadline, the current moon, ship upgrades in storage and the run's statistics (LCSaveFile1 to 3); your experience and rank (LCGeneralSaveData). Decrypted and encrypted again on save
 = 게임 화면: 크레딧, 수익 할당량과 그에 낸 금액, 통과한 할당량, 마감일, 현재 달, 보관 중인 함선 업그레이드, 런 통계(LCSaveFile1~3), 경험치와 계급(LCGeneralSaveData). 복호화하고 저장할 때 다시 암호화합니다
-
-Game screen: currency, coins, account level and the class perk levels. The progression file is unpacked (its key comes from the file name) and packed again on save
-= 게임 화면: 재화, 코인, 계정 레벨, 클래스 퍽 레벨. 진행 파일은 압축 해제(키는 파일 이름에서 가져옴)하고 저장할 때 다시 압축합니다
 
 Game screen: difficulty, experience, player level and the upgrades bought for Batman and Catwoman; the LZO-packed save is unpacked and packed again. Saves of a brand-new game have no experience yet and are not opened
 = 게임 화면: 난이도, 경험치, 플레이어 레벨, Batman과 Catwoman을 위해 구매한 업그레이드. LZO로 압축된 세이브는 압축 해제 후 다시 압축합니다. 새 게임의 세이브는 아직 경험치가 없어 열리지 않습니다
@@ -36042,9 +36426,6 @@ Game screen: health, oxygen, food and water with their maximums, the player inve
 
 Game screen: health, resin, and pistol, shotgun and rapidfire ammo in the backpack, changed in place; the weapons Alyx has are listed. The Load menu keeps showing the old numbers until the game saves again.
 = 게임 화면: 체력, 수지, 배낭의 권총, 샷건, 속사총 탄약을 그 자리에서 변경하며 Alyx가 가진 무기가 나열됩니다. 불러오기 메뉴는 게임이 다시 저장할 때까지 예전 숫자를 계속 표시합니다.
-
-Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels and every stack in the bag (money is the Coin item)
-= 게임 화면: 체력, 스태미나, 음식과 물, 평판, 세금, 기술 포인트, 스킬 레벨, 가방의 모든 스택(돈은 Coin 아이템)
 
 Game screen: hearts, hearts offered to Palutena and Viridi, and the play statistics
 = 게임 화면: 하트, Palutena와 Viridi에게 바친 하트, 플레이 통계
@@ -36298,9 +36679,6 @@ Game screen: the account balance, total money earned and orders finished. Large 
 Game screen: the bank balance, play time, the main prison settings and every bureaucracy research item (with a Finish all research button), changed in place in the (often very large) text save
 = 게임 화면: 은행 잔액, 플레이 시간, 주요 교도소 설정, 모든 관료 연구 항목('모든 연구 완료' 버튼 포함). (종종 매우 큰) 텍스트 세이브에서 제자리에서 변경됩니다
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav). Plain Unreal GVAS; the other files (roster, unlock tags) open for Tree editing
-= 게임 화면: 모든 임무의 최고 평점, 최고 시간, 클리어 횟수(LevelStats.sav). 일반 Unreal GVAS이며, 다른 파일(로스터, 해금 태그)은 트리 편집용으로 열립니다
-
 Game screen: the budget, ingredient points, restaurant level, rating, seats and city map points
 = 게임 화면: 예산, 재료 포인트, 레스토랑 레벨, 평점, 좌석, 도시 지도 포인트
 
@@ -36342,12 +36720,6 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you
 = 게임 화면: 파티의 레벨과 경험치, 골드, 사망 횟수. 길이 접두 JSON은 자동으로 압축을 풀었다가 다시 압축합니다
-
-Game screen: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
-= 게임 화면: SAVEGAME.sav의 플레이어와 파티원(능력치, 스킬, HP, 포스 포인트, XP) 및 파티가 가진 아이템별 개수, GLOBALVARS.res의 모든 스토리 변수(전역 플래그와 숫자: 선택과 퀘스트 단계, 게임 고유의 이름 기준), PARTYTABLE.res의 크레딧, 파티 XP, (KOTOR II) 영향력, 부품, 화학약품.
-
-Game screen: the player's and the station's money, popularity and station level. Plain Unreal GVAS
-= 게임 화면: 플레이어와 스테이션의 돈, 인기도, 스테이션 레벨. 일반 Unreal GVAS입니다
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
 = 게임 화면: 플레이어의 크레딧. 세이브가 크레딧을 보관하는 세 곳(정보 줄, 플레이어 진영 계정, 통계) 모두에 기록됩니다. 그 외 모든 것은 XML 트리에 있습니다. .xml.gz를 직접 열고 다시 압축합니다.
@@ -36405,9 +36777,6 @@ Game screen: which campaign missions are marked complete
 
 Game screen: wrenches, wrenches spent, difficulty, class, player level and the run statistics. Plain Unreal GVAS
 = 게임 화면: 렌치, 사용한 렌치, 난이도, 클래스, 플레이어 레벨, 플레이 통계. 일반 Unreal GVAS입니다
-
-Game screen: your PMC's level, experience, skills, trader standing, health and the roubles, dollars and euros stacks in the stash. The profile is a plain JSON file
-= 게임 화면: PMC의 레벨, 경험치, 스킬, 상인 신뢰도, 체력, 보관함에 있는 루블, 달러, 유로 스택. 프로필은 일반 JSON 파일입니다
 
 Game screen: your company's coins (the load screen's total is kept equal) and the rest of its storage by GUID; the save archive and its game data are unpacked and packed again
 = 게임 화면: 회사의 코인(로드 화면의 합계도 동일하게 유지됨)과 GUID 기준의 나머지 보관 항목. 세이브 아카이브와 게임 데이터는 압축을 풀었다가 다시 압축합니다

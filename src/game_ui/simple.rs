@@ -643,7 +643,9 @@ fn set_count(cx: &mut GameCtx, l: &List, count_path: &str, v: Value) {
 /// for as "Item <id>": its name text is the id, once empty fields (`0`, `-1`) are left out, so
 /// Resident Evil 2's "15 -1" (an item) and "0 21" (a weapon) give "Item 15" and "Item 21".
 fn table_row_name(t: &Table, name: String) -> String {
-    if let Some((_, n)) = t.names.iter().find(|(id, _)| *id == name) {
+    // An Unreal class path is found by its last part too.
+    let short = short_item_name(&name);
+    if let Some((_, n)) = t.names.iter().find(|(id, _)| *id == name || *id == short) {
         return n.to_string();
     }
     if t.names.is_empty() {
@@ -1319,6 +1321,11 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
         "Thief Simulator" => super::workshop::thief_simulator(ui, cx),
         "Space Haven" => super::space::space_haven(ui, cx),
         "WorldBox - God Simulator" => super::worldbox::show(ui, cx),
+        "World War Z (and Aftermath)" | "World War Z weapons" => super::wwz::show(ui, cx),
+        "Wreckfest garage" => super::wreckfest::show(ui, cx),
+        "Medieval Dynasty" | "Medieval Dynasty (co-op versions)" => super::medieval_dynasty::show(ui, cx),
+        "Single Player Tarkov (SPT)" => super::tarkov::show(ui, cx),
+        "Ready or Not profile" => super::ready_or_not::show(ui, cx),
         "Kerbal Space Program" => super::space::kerbal(ui, cx),
         _ => {}
     }

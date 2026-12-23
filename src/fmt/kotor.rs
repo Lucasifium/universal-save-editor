@@ -9,19 +9,21 @@
 //! - `PARTYTABLE.res`: credits, the party XP pool and (KOTOR 2) components, chemicals and
 //!   each companion's influence.
 //!
-//! Each file opens on its own; the screen says which file holds what. Every value is a
-//! number edited in place, so nothing in the archives moves. Player edits are written to
-//! every copy of the player in `SAVEGAME.sav`, so the game finds them whichever it reads.
+//! Each file opens on its own; the screen says which file holds what. Numbers are edited in
+//! place. Feats and Force powers are lists of numbers (rows of `feat.2da` and `spells.2da`);
+//! learning one makes its list longer. Player edits are written to every copy of the player in
+//! `SAVEGAME.sav`, so the game finds them whichever it reads.
 //!
 //! Field labels and the party layout were checked on sample KOTOR 1 and 2 saves; the save
 //! layout matches the public BioWare GFF/ERF descriptions, xoreos, KotOR Savegame Editor and
 //! sotor (all GPL; facts only).
 
 use super::fields::{Builder, Checksum, Kind};
-use super::gff::{entry_gff, erf_entries, is_erf, At, Gff, T_IFO, T_SAV, T_UTC};
+use super::gff::{entry_gff, erf_entries, is_erf, replace_entry, At, Gff, Rebuild, T_IFO, T_SAV, T_UTC};
 use crate::tree::TreeDoc;
 use serde_json::{Map, Value};
 use std::path::Path;
+use std::sync::{Arc, OnceLock};
 
 /// skills.2da order (the same in both games).
 pub const SKILLS: [&str; 8] = ["Computer Use", "Demolitions", "Stealth", "Awareness", "Persuade", "Repair", "Security", "Treat Injury"];
@@ -42,6 +44,167 @@ const NPCS2: [&str; 12] = ["Atton", "Bao-Dur", "Mandalore", "G0-T0", "Handmaiden
 
 fn class_name(c: i64) -> String {
     usize::try_from(c).ok().and_then(|i| CLASSES.get(i)).map_or_else(|| format!("Class {c}"), |s| s.to_string())
+}
+
+/// A feat or a Force power.
+struct Ability {
+    power: bool,
+    /// Only in the second game.
+    second: bool,
+    id: i64,
+    name: &'static str,
+}
+
+/// The feats and Force powers of both games.
+fn abilities() -> &'static [Ability] {
+    static V: OnceLock<Vec<Ability>> = OnceLock::new();
+    V.get_or_init(|| {
+        let mut all: Vec<Ability> = include_str!("data/kotor_abilities.tsv")
+            .lines()
+            .filter(|l| !l.starts_with('#'))
+            .filter_map(|l| {
+                let mut c = l.split('\t');
+                let (kind, game, id, name) = (c.next()?, c.next()?, c.next()?, c.next()?);
+                Some(Ability { power: kind == "power", second: game == "2", id: id.parse().ok()?, name })
+            })
+            .collect();
+        all.sort_by_key(|a| a.name);
+        all
+    })
+}
+
+/// Whether the Force power `name` suits any Jedi: not a lightsaber form or one that belongs to
+/// certain characters (Crush Opposition, Precognition, Wookiee Rage).
+pub fn for_any_jedi(name: &str) -> bool {
+    let common = |id: i64| id <= 50 || (133..=140).contains(&id) || (150..=161).contains(&id) || (164..=166).contains(&id) || (173..=177).contains(&id);
+    abilities().iter().any(|a| a.power && a.name == name && common(a.id))
+}
+
+/// The name of the item with the game's code `tag`.
+pub fn item_name(tag: &str, second: bool) -> Option<&'static str> {
+    static V: OnceLock<std::collections::HashMap<&str, (&str, &str)>> = OnceLock::new();
+    let all = V.get_or_init(|| {
+        let rows = include_str!("data/kotor_items.tsv").lines().filter(|l| !l.starts_with('#'));
+        rows.filter_map(|l| {
+            let (games, rest) = l.split_once('\t')?;
+            let (code, name) = rest.split_once('\t')?;
+            Some((code, (games, name)))
+        })
+        .collect()
+    });
+    all.get(tag.to_ascii_lowercase().as_str()).filter(|x| x.0.contains(if second { '2' } else { '1' })).map(|x| x.1)
+}
+
+/// The lists of a creature that hold its feats, or its Force powers (one list per class).
+fn learned<'a>(c: &At<'a>, power: bool) -> Vec<(At<'a>, &'static str)> {
+    if power {
+        c.list("ClassList").into_iter().filter(|k| k.has("KnownList0")).map(|k| (k, "KnownList0")).collect()
+    } else if c.has("FeatList") {
+        vec![(*c, "FeatList")]
+    } else {
+        vec![]
+    }
+}
+
+/// The name of the number in each struct of those lists, and the struct's type.
+fn entry(power: bool) -> (&'static str, u32) {
+    if power { ("Spell", 3) } else { ("Feat", 1) }
+}
+
+/// The tick boxes of one creature's feats and Force powers. `who` names it to `learn`.
+fn learnable(b: &mut Builder, base: &[&str], c: &At, who: &str, second: bool) {
+    for (power, group) in [(false, "Feats"), (true, "Force powers")] {
+        let lists = learned(c, power);
+        if lists.is_empty() {
+            continue;
+        }
+        let known: Vec<i64> = lists.iter().flat_map(|(at, l)| at.list(l)).filter_map(|x| x.int(entry(power).0)).collect();
+        for a in abilities().iter().filter(|a| a.power == power && (second || !a.second)) {
+            let path: Vec<&str> = base.iter().copied().chain([group, a.name]).collect();
+            b.choose_at(&path, known.contains(&a.id), format!("{who}\t{}\t{}", u8::from(power), a.id));
+        }
+    }
+}
+
+/// The creature a `Post` step changes, in one GFF: the player of a module, or the file's root.
+fn creature_in(g: Gff) -> At {
+    player_of(g).unwrap_or(At::root(g))
+}
+
+/// The GFF `d` with the feats and powers of its creature changed: (power, id, wanted).
+fn taught(d: &[u8], changes: &[(bool, i64, bool)]) -> Option<Vec<u8>> {
+    let g = Gff::open(d, 0, d.len())?;
+    let c = creature_in(g);
+    let mut new = Rebuild::new(d)?;
+    let mut touched = false;
+    for power in [false, true] {
+        let (label, ty) = entry(power);
+        let mine: Vec<(i64, bool)> = changes.iter().filter(|x| x.0 == power).map(|x| (x.1, x.2)).collect();
+        let lists = learned(&c, power);
+        let known: Vec<i64> = lists.iter().flat_map(|(at, l)| at.list(l)).filter_map(|x| x.int(label)).collect();
+        for (n, (at, l)) in lists.iter().enumerate() {
+            let old = at.list(l);
+            let mut keep: Vec<u32> = old.iter().filter(|x| !x.int(label).is_some_and(|id| mine.contains(&(id, false)))).map(|x| x.s).collect();
+            let mut changed = keep.len() != old.len();
+            // New ones go to the first class that knows any.
+            for (id, _) in mine.iter().filter(|x| n == 0 && x.1 && !known.contains(&x.0)) {
+                keep.push(new.add_word(ty, label, u16::try_from(*id).ok()?));
+                changed = true;
+            }
+            if changed {
+                new.set_list(&g, &g.get(at.s, l)?, &keep);
+                touched = true;
+            }
+        }
+    }
+    Some(if touched { new.bytes() } else { d.to_vec() })
+}
+
+/// Writes the ticked and unticked feats and Force powers into the file.
+fn learn(out: &mut Vec<u8>, picked: &[(Arc<str>, String)]) -> Result<(), String> {
+    let mut people: Vec<(&str, Vec<(bool, i64, bool)>)> = vec![];
+    for (tag, v) in picked {
+        let mut p = tag.split('\t');
+        let (Some(who), Some(power), Some(id)) = (p.next(), p.next(), p.next().and_then(|x| x.parse().ok())) else { continue };
+        let change = (power == "1", id, v == "true");
+        match people.iter_mut().find(|x| x.0 == who) {
+            Some(x) => x.1.push(change),
+            None => people.push((who, vec![change])),
+        }
+    }
+    let broken = || "the save's archive isn't laid out as expected, so feats and powers can't be changed".to_string();
+    for (who, changes) in people {
+        if !is_erf(out, 0) {
+            *out = taught(out, &changes).ok_or_else(broken)?;
+            continue;
+        }
+        let entries = erf_entries(out, 0, out.len()).ok_or_else(broken)?;
+        for (i, e) in entries.iter().enumerate() {
+            let is_npc = e.ty == T_UTC && e.name.eq_ignore_ascii_case(who);
+            let is_module = who == "PC" && e.ty == T_SAV;
+            if !is_npc && !is_module {
+                continue;
+            }
+            // Files before this one may have grown by now.
+            let now = erf_entries(out, 0, out.len()).ok_or_else(broken)?;
+            let old = &out[now[i].at..now[i].at + now[i].size];
+            let new = if is_npc {
+                taught(old, &changes).ok_or_else(broken)?
+            } else {
+                let Some(inner) = erf_entries(old, 0, old.len()) else { continue };
+                let Some(k) = inner.iter().position(|x| x.ty == T_IFO && x.name.eq_ignore_ascii_case("Module")) else { continue };
+                let ifo = &old[inner[k].at..inner[k].at + inner[k].size];
+                if Gff::open(ifo, 0, ifo.len()).and_then(player_of).is_none() {
+                    continue;
+                }
+                replace_entry(old, k, &taught(ifo, &changes).ok_or_else(broken)?).ok_or_else(broken)?
+            };
+            if new != old {
+                *out = replace_entry(out, i, &new).ok_or_else(broken)?;
+            }
+        }
+    }
+    Ok(())
 }
 
 /// A file next to `path`, found whatever its case.
@@ -203,6 +366,7 @@ fn parse_save(d: &[u8], path: Option<&Path>) -> Result<TreeDoc, String> {
         let name = main.text("FirstName").unwrap_or_default();
         b.info(&["Player", "Name"], name.trim());
         creature(&mut b, &["Player"], main, &copies);
+        learnable(&mut b, &["Player"], &main, "PC", k2);
     }
 
     let names: &[&str] = if k2 { &NPCS2 } else { &NPCS1 };
@@ -214,6 +378,7 @@ fn parse_save(d: &[u8], path: Option<&Path>) -> Result<TreeDoc, String> {
         }
         used.push(name.clone());
         creature(&mut b, &["Party", &name], *c, &[]);
+        learnable(&mut b, &["Party", &name], c, &format!("AVAILNPC{n}"), k2);
     }
     let mut doc_items = vec![];
     if let Some(inv) = top.iter().find(|e| e.name.eq_ignore_ascii_case("INVENTORY")).and_then(|e| entry_gff(d, e)) {
@@ -236,7 +401,7 @@ fn parse_save(d: &[u8], path: Option<&Path>) -> Result<TreeDoc, String> {
     }
     b.info(&["Inventory"], doc_items);
     b.agree_by(agrees);
-    let doc = b.finish(if k2 { "Star Wars: KOTOR II save" } else { "Star Wars: KOTOR save" }, Checksum::None);
+    let doc = b.finish_with(if k2 { "Star Wars: KOTOR II save" } else { "Star Wars: KOTOR save" }, Checksum::None, Some(learn));
     if live.is_none() && old_pc.is_none() && !pifo {
         return Err("no player found in this save".into());
     }
@@ -335,7 +500,8 @@ fn parse_player(d: &[u8]) -> Result<TreeDoc, String> {
     b.info(&["Save", "Player file"], "pifo.ifo");
     b.info(&["Player", "Name"], pc.text("FirstName").unwrap_or_default().trim());
     creature(&mut b, &["Player"], pc, &[]);
-    Ok(b.finish(if k2 { "Star Wars: KOTOR II save" } else { "Star Wars: KOTOR save" }, Checksum::None)
+    learnable(&mut b, &["Player"], &pc, "PC", k2);
+    Ok(b.finish_with(if k2 { "Star Wars: KOTOR II save" } else { "Star Wars: KOTOR save" }, Checksum::None, Some(learn))
         .with_note(crate::i18n::tx("pifo.ifo: the player as this auto-save keeps it (the game loads the player from here).")))
 }
 
@@ -444,6 +610,62 @@ mod tests {
         assert_eq!(old.int("Experience"), Some(5000));
         // Untouched values are unchanged.
         assert_eq!(again.view.pointer("/Player/Skills/Stealth"), Some(&Value::from(2)));
+    }
+
+    #[test]
+    fn feats_and_powers_are_learned_and_forgotten() {
+        let one = |label: &'static str, ids: &[u16]| V::List(ids.iter().map(|&i| (1, vec![(label, V::Word(i))])).collect());
+        let person = |xp: u32| {
+            let mut f = pc_fields(xp, 12);
+            f.push(("FeatList", one("Feat", &[39, 28])));
+            f.push(("ClassList", V::List(vec![(2, vec![("Class", V::Int(0)), ("ClassLevel", V::Short(8))]), (2, vec![("Class", V::Int(4)), ("ClassLevel", V::Short(3)), ("KnownList0", one("Spell", &[23]))])])));
+            f
+        };
+        let d = erf(&[
+            ("AVAILNPC0", T_UTC, gff("UTC ", person(5))),
+            ("PC", T_UTC, gff("UTC ", person(100))),
+            ("old_mod", T_SAV, erf(&[("Module", T_IFO, ifo(person(500))), ("area", T_UTC, gff("UTC ", vec![("Tag", V::Str("x"))]))])),
+            ("new_mod", T_SAV, erf(&[("Module", T_IFO, ifo(person(800)))])),
+        ]);
+        let mut doc = parse(&d, None).unwrap();
+        let at = |doc: &TreeDoc, p: &str| doc.view.pointer(p).cloned();
+        assert_eq!(at(&doc, "/Player/Feats/Power Attack"), Some(true.into()));
+        assert_eq!(at(&doc, "/Player/Feats/Dueling"), Some(false.into()));
+        assert_eq!(at(&doc, "/Player/Force powers/Force Push"), Some(true.into()));
+        assert_eq!(at(&doc, "/Player/Force powers/Force Scream"), None);
+        for (p, v) in [("/Player/Feats/Dueling", true), ("/Player/Feats/Power Attack", false), ("/Player/Force powers/Heal", true), ("/Party/Bastila/Force powers/Force Push", false)] {
+            doc.set(p, v.into()).unwrap();
+        }
+        doc.set("/Player/Experience", Value::from(900)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        let again = parse(&out, None).unwrap();
+        for part in ["Player", "Party"] {
+            assert_eq!(again.view[part], doc.view[part]);
+        }
+        // Every copy of the player learned it, and what sits beside them is untouched.
+        let top = erf_entries(&out, 0, out.len()).unwrap();
+        let ids = |c: &At, power: bool| learned(c, power).iter().flat_map(|(at, l)| at.list(l)).filter_map(|x| x.int(entry(power).0)).collect::<Vec<_>>();
+        for e in top.iter().filter(|e| e.ty == T_SAV) {
+            let inner = erf_entries(&out, e.at, e.at + e.size).unwrap();
+            let pc = player_of(entry_gff(&out, &inner[0]).unwrap()).unwrap();
+            assert_eq!((ids(&pc, false), ids(&pc, true)), (vec![39, 113], vec![23, 28]));
+            if let Some(x) = inner.get(1) {
+                assert_eq!(At::root(entry_gff(&out, x).unwrap()).text("Tag").as_deref(), Some("x"));
+            }
+        }
+        let npc = At::root(entry_gff(&out, &top[0]).unwrap());
+        assert_eq!((ids(&npc, false), ids(&npc, true)), (vec![39, 28], vec![]));
+        crate::edit_fuzz::edits_hold("save", &d, 30);
+    }
+
+    #[test]
+    fn tables_hold_every_name_once() {
+        let mut seen = std::collections::HashSet::new();
+        assert!(abilities().iter().all(|a| seen.insert((a.power, a.name)) && a.id > 0));
+        assert!(abilities().len() > 300);
+        assert_eq!(item_name("G_I_MEDEQPMNT01", false), Some("Medpac"));
+        assert_eq!(item_name("w_blaste_17", false), None);
+        assert_eq!(item_name("w_blaste_17", true), Some("Heavy Sonic Blaster"));
     }
 
     #[test]

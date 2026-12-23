@@ -1,0 +1,1236 @@
+# item names by the game's own item codes: 1, 2 or both games, code, name
+2	100_belt01	Safety Harness
+2	100_fore01	Telos Mining Shield
+2	100_mask01	Survey Gear
+2	a_band_x01	Nomi's Armband
+2	a_band_x02	Vao Armband
+2	a_band_x03	Ludo Kressh's Armband
+2	a_belt_01	Adrenaline Amplifier
+2	a_belt_02	Cardio-Regulator
+2	a_belt_03	Stealth Field Generator
+2	a_belt_04	Czerka Utility Belt
+2	a_belt_05	Advanced Adrenaline Amplifier
+2	a_belt_06	Aratech SD Belt
+2	a_belt_07	Strength Enhancer
+2	a_belt_08	Systech Cardio-Regulator
+2	a_belt_09	Hyper Adrenaline Amplifier
+2	a_belt_10	Exchange Shadow Caster
+2	a_belt_11	Inertial Inhibitor
+2	a_belt_12	Electrical Capacitance Shield
+2	a_belt_13	Thermal Shield Generator
+2	a_belt_14	Eriadu Stealth Unit
+2	a_belt_15	CNS Strength Enhancer
+2	a_belt_16	Exchange Utility Belt
+2	a_belt_17	Immunity Belt
+2	a_belt_18	Adrenaline Stimulator
+2	a_belt_19	Nerve Amplifier Belt
+2	a_belt_20	Jal Shey Belt
+2	a_belt_21	Multishield Generator
+2	a_belt_22	Defel Mimicker
+2	a_belt_23	Frozian Scout Belt
+2	a_belt_24	Tech Specialist Belt
+2	a_belt_25	Aratech Cardio-Regulator
+2	a_belt_26	GNS Strength Enhancer
+2	a_belt_27	Qel-Droma Belt
+2	a_belt_28	Immortality Belt
+2	a_belt_29	Aratech Echo Belt
+2	a_belt_30	Jal Shey Mentor Belt
+2	a_gloves_01	Insulated Gloves
+2	a_gloves_02	Exchange Casual Gloves
+2	a_gloves_04	Taris Survival Gloves
+2	a_gloves_05	Accuracy Gloves
+2	a_gloves_06	Gamorrean Gauntlets
+2	a_gloves_07	Exchange Work Gloves
+2	a_gloves_08	Czerka Defensive Gauntlets
+2	a_gloves_09	Detonator Gloves
+2	a_gloves_10	Unarmed Accuracy Gloves
+2	a_gloves_11	Infiltrator Gloves
+2	a_gloves_12	Jal Shey Perception Gloves
+2	a_gloves_13	Gamorrean Wargloves
+2	a_gloves_14	Eriadu Strength Amplifier
+2	a_gloves_15	Karakan Gauntlets
+2	a_gloves_16	Bothan Precision Gloves
+2	a_gloves_17	Sith Power Gauntlets
+2	a_gloves_18	Gamorrean Power Gauntlets
+2	a_gloves_19	Nagai Combat Gloves
+2	a_gloves_20	Kubaz Scoundrel Gloves
+2	a_gloves_21	Automation Gloves
+2	a_gloves_22	Jal Shey Meditation Gloves
+2	a_gloves_23	Echani Accuracy Gloves
+2	a_gloves_24	Zeison Sha Gloves
+2	a_gloves_25	Dominator Gauntlets
+2	a_gloves_26	Nikto Soldier Gloves
+2	a_gloves_27	Ossluk's Gloves
+2	a_gloves_28	Disruption Gloves
+2	a_gloves_29	Improved Automation Gloves
+2	a_gloves_30	Lightning Gloves
+2	a_heavy_01	Battle Armor
+2	a_heavy_02	Heavy Battle Armor
+2	a_heavy_03	Echani Heavy Armor
+2	a_heavy_04	Durasteel Heavy Armor
+2	a_heavy_05	Powered Battle Armor
+2	a_heavy_06	Flex Heavy Armor
+2	a_heavy_07	Mandalorian Battle Armor
+2	a_heavy_08	Mandalorian Heavy Armor
+2	a_heavy_09	Verpine Zal Alloy Mesh
+2	a_heavy_10	Mandalorian Assault Armor
+2	a_heavy_11	Corellian Powersuit
+2	a_heavy_12	M'uhk'gfa
+2	a_heavy_13	Iotran Braceman Armor
+2	a_heavy_14	Felenar Armor
+2	a_heavy_15	Matrix Armor
+2	a_heavy_x01	Mandalore's Armor
+2	a_helmet_01	Neural Band
+2	a_helmet_02	Breath Mask
+2	a_helmet_03	Rakatan Band
+2	a_helmet_04	Stealth Field Enhancer
+2	a_helmet_05	Bothan Perception Visor
+2	a_helmet_06	Sonic Nullifiers
+2	a_helmet_07	Interface Band
+2	a_helmet_08	Targeting Visor
+2	a_helmet_09	Shielding Visor
+2	a_helmet_10	Spacer's Sensor
+2	a_helmet_11	Regal Visor
+2	a_helmet_12	Meditation Band
+2	a_helmet_13	Bothan Sensory Visor
+2	a_helmet_14	Arkanian Blinders
+2	a_helmet_15	Combat Sensor
+2	a_helmet_16	Multi-spectral Target Assessor
+2	a_helmet_17	Consciousness Helm
+2	a_helmet_18	Rebreather Mask
+2	a_helmet_19	Das'skar Hunting Mask
+2	a_helmet_20	Force Mask
+2	a_helmet_21	Sith Mask
+2	a_helmet_22	Stabilizer Mask
+2	a_helmet_23	Matukai Meditation Band
+2	a_helmet_24	Target Assessor
+2	a_helmet_25	Circlet of Saresh
+2	a_helmet_26	Bindo's Band
+2	a_helmet_27	Enhanced Shielding Visor
+2	a_helmet_28	Force Shield
+2	a_helmet_29	Absorption Visor
+2	a_helmet_30	Force Focusing Visor
+2	a_khoonda	Khoonda Militia Armor
+2	a_light_01	Light Combat Suit
+2	a_light_02	Combat Suit
+2	a_light_03	Heavy Combat Suit
+2	a_light_04	Mandalorian Combat Suit
+2	a_light_05	Zabrak Combat Suit
+2	a_light_06	Bonadan Alloy Heavy Suit
+2	a_light_07	Echani Light Armor
+2	a_light_08	Massassi Ceremonial Armor
+2	a_light_09	Mandalorian Heavy Suit
+2	a_light_10	Zabrak Battle Armor
+2	a_light_11	Ubese Environmental Suit
+2	a_light_12	Echani Shield Suit
+2	a_light_13	Reinforced Fiber Armor
+2	a_light_14	Zabrak Field Armor
+2	a_light_15	Ulic Qel Droma's Mesh Suit
+2	a_light_x02	Atton's Ribbed Jacket
+2	a_light_x08	Electromesh Suit
+2	a_light_x09	Mira's Ballistic Mesh Jacket
+2	a_medium_01	Military Suit
+2	a_medium_02	Light Battle Armor
+2	a_medium_03	Echani Battle Armor
+2	a_medium_04	Cinnagar War Suit
+2	a_medium_05	Sith Battle Suit
+2	a_medium_06	Bronzium Light Battle Armor
+2	a_medium_07	Verpine Fiber Mesh
+2	a_medium_08	Krath Heavy Armor
+2	a_medium_09	Powered Light Battle Armor
+2	a_medium_10	Krath Holy Battle Suit
+2	a_medium_11	Exar Kun's Light Battle Suit
+2	a_medium_12	Heavy Cinnagar War Suit
+2	a_medium_13	Verpine Fiber Ultramesh
+2	a_medium_14	Electromesh Armor
+2	a_medium_15	Jamoh Hogra's Battle Armor
+2	a_robe_01	Clothing
+2	a_robe_02	Padawan Robe
+2	a_robe_03	Dark Padawan Robe
+2	a_robe_04	Baran Do Novice Robe
+2	a_robe_05	Matukai Apprentice Robe
+2	a_robe_06	Zeison Sha Initiate Armor
+2	a_robe_07	Jal Shey Neophyte Armor
+2	a_robe_08	Jedi Robe
+2	a_robe_09	Dark Jedi Robe
+2	a_robe_10	Norris Robe
+2	a_robe_11	Jal Shey Advisor Armor
+2	a_robe_12	Gray Jedi Robe
+2	a_robe_13	Jedi Knight Robe
+2	a_robe_14	Dark Jedi Knight Robe
+2	a_robe_15	Matukai Adept Robe
+2	a_robe_16	Zeison Sha Warrior Armor
+2	a_robe_17	Jedi Master Robe
+2	a_robe_18	Dark Jedi Master Robe
+2	a_robe_19	Baran Do Sage Robe
+2	a_robe_20	Jal Shey Mentor Armor
+2	a_robe_21	Ossus Keeper Robe
+2	a_robe_22	Natth Cowling
+2	a_robe_23	Arca Jeth's Robe
+2	a_robe_24	Aleema Keto's Robe
+2	a_robe_25	Sylvar's Robe
+2	a_robe_26	Darth Malak's Armor
+2	a_robe_27	Jolee's Robe
+2	a_robe_28	Thon's Robe
+2	a_robe_29	Crado's Robe
+2	a_robe_30	Nomi's Robe
+2	a_robe_x01	Handmaiden's Robe
+2	a_shield_01	Energy Shield
+2	a_shield_02	Mandalorian Melee Shield
+2	a_shield_03	Arkanian Energy Shield
+2	a_shield_04	Echani Shield
+2	a_shield_05	Mandalorian Power Shield
+2	a_shield_06	Echani Dueling Shield
+2	a_shield_07	Verpine Prototype Shield
+2	brokenitem	Broken Item
+2	chem_00001	Chemicals
+2	comlink	Comlink
+2	compont_00001	Components
+2	d_armor_01	Droid Impact Armor Mark I
+2	d_armor_02	Droid Modular Plating Mark I
+2	d_armor_03	Droid Impact Armor Mark II
+2	d_armor_04	Droid Desh Plating
+2	d_armor_05	Droid Impact Armor Mark III
+2	d_armor_06	Droid Modular Plating Mark II
+2	d_armor_07	Droid Modular Plating Mark III
+2	d_armor_08	Droid Agrinium Armor
+2	d_armor_09	Droid Dura Plating Mark I
+2	d_armor_10	Droid Quadranium Armor
+2	d_armor_11	Droid Dura Plating Mark II
+2	d_armor_12	Droid Diatium Plating
+2	d_armor_13	Droid Energized Armor Mark I
+2	d_armor_14	Droid Energized Armor Mark II
+2	d_armor_15	Droid Energized Armor Mark III
+2	d_device_01	Droid Neural Pacifier
+2	d_device_02	Droid Repulsor
+2	d_device_03	Droid Flame Thrower
+2	d_device_04	Droid Toxin Emitter
+2	d_device_05	Droid Neural Scrambler
+2	d_device_06	Droid Ion Striker
+2	d_device_07	Droid Molten Cannon
+2	d_device_08	Droid Carbonite Projector
+2	d_device_09	Droid Plasma Thrower
+2	d_device_10	Droid Bio-Assault Spray
+2	d_device_11	Droid Carbonite Emitter
+2	d_device_12	Droid Ion Blast Mark I
+2	d_device_13	Droid Ion Blast Mark II
+2	d_device_14	Droid Ion Blast Mark III
+2	d_device_15	Droid Multi-spectral Emitter
+2	d_g0t0_01	Droid Stealth Booster
+2	d_g0t0_02	Droid Omniscience Unit
+2	d_g0t0_03	Droid Singulararity Projector
+2	d_g0t0_04	Goto Targeting Module
+2	d_hk47_01	Droid Assasin's Rifle
+2	d_hk47_02	Droid Capacitor Armor
+2	d_hk47_03	Droid Assassination Module
+2	d_interface_01	Droid Optimized Interface
+2	d_interface_02	Droid Stabilization Subroutine
+2	d_interface_03	Droid Machine Interface
+2	d_interface_04	Droid Lockout Bypass
+2	d_interface_05	Droid Parabolic Guides
+2	d_interface_06	Droid Motivator Booster
+2	d_interface_07	Droid Durability Upgrade
+2	d_interface_08	Droid Agility Upgrade
+2	d_interface_09	Droid Wisdom Upgrade
+2	d_interface_10	Droid Exchange Interface
+2	d_interface_11	Droid Remote Interface
+2	d_interface_12	Droid Anatomy Library
+2	d_interface_13	Droid Scavenger Upgrade
+2	d_interface_14	Droid Source Ripper
+2	d_interface_15	Droid Systems Upgrade
+2	d_shield_01	Droid Deflector Mark I
+2	d_shield_02	Droid Deflector Mark II
+2	d_shield_03	Droid Defense Barrier
+2	d_shield_04	Droid Energy Collector
+2	d_shield_05	Droid Deflector Mark III
+2	d_shield_06	Droid Unity Grid
+2	d_t3m4_01	Droid Shock Arm
+2	d_t3m4_02	Droid Self-Sustaining Unit
+2	d_t3m4_03	Droid Renewable Shield
+2	d_tool_01	Droid Motion Tracker
+2	d_tool_02	Droid Upgrade Slot
+2	d_tool_03	Droid Surveillance Upgrade
+2	d_tool_04	Droid Advanced Upgrade Slot
+2	d_tool_05	Droid Reference Database
+2	d_tool_06	Droid System Fortification
+2	d_tool_07	Droid Fighting Upgrade
+2	d_tool_08	Droid Perception Sensors
+2	d_tool_09	Droid Memory Upgrade
+2	d_tool_10	Droid Warfare Upgrade
+2	d_tool_11	Droid Battle Upgrade
+2	d_tool_12	Droid CERS
+2	d_tool_13	Droid CESS
+2	d_tool_14	Droid CEPB
+2	d_tool_15	Droid Micro-Optics
+2	e_imp1_01	Reflex Package
+2	e_imp1_02	Pheromone Package
+2	e_imp1_03	Cardio Package
+2	e_imp1_04	Strength Package
+2	e_imp1_05	Response Package
+2	e_imp1_06	Fitness Package
+2	e_imp1_07	Skills Package
+2	e_imp1_08	Health Package
+2	e_imp1_09	Physical Boost Package
+2	e_imp1_10	Mental Boost Package
+2	e_imp2_01	Retinal Combat Implant
+2	e_imp2_02	Lornan Implant
+2	e_imp2_03	Biotech Implant
+2	e_imp2_04	Power Implant
+2	e_imp2_05	Alacrity Implant
+2	e_imp2_06	Insight Implant
+2	e_imp2_07	Skills Implant
+2	e_imp2_08	Durability Implant
+2	e_imp2_09	Physical Boost Implant
+2	e_imp2_10	Mental Boost Implant
+2	e_imp3_01	Bio-Antidote System
+2	e_imp3_02	Nerve Enhancement System
+2	e_imp3_03	Reaction System
+2	e_imp3_04	Advanced Combat System
+2	e_imp3_05	Bavakar Strength System
+2	e_imp3_06	Cardio Power System
+2	e_imp3_07	Skills System
+2	e_imp3_08	Numbness System
+2	e_imp3_09	Physical Boost System
+2	e_imp3_10	Mental Boost System
+2	e_imp4_01	Strength D-Package
+2	e_imp4_02	Immunity D-Package
+2	e_imp4_03	Perception D-Package
+2	e_imp4_04	Enhancement D-Package
+2	e_imp4_05	Immortality D-Package
+2	e_imp4_06	Quickness D-Package
+2	e_imp4_07	Skills D-Package
+2	e_imp4_08	Universal D-Package
+2	e_imp4_09	Physical Boost D-Package
+2	e_imp4_10	Mental Boost D-Package
+1	g1_a_class5001	Light Exoskeleton
+1	g1_a_class5002	Baragwin Shadow Armor
+1	g1_a_class6001	Environmental Bastion Armor
+1	g1_a_class8001	Heavy Exoskeleton
+1	g1_i_belt001	Baragwin Stealth Unit
+1	g1_i_drdcomspk01	Advanced Droid Interface
+1	g1_i_drdhvplat01	Composite Heavy Plating
+1	g1_i_drdshld001	Baragwin Droid Shield
+1	g1_i_drdutldev01	Baragwin Flame Thrower
+1	g1_i_drdutldev02	Baragwin Stun Ray
+1	g1_i_drdutldev03	Baragwin Shield Disruptor
+1	g1_i_gauntlet01	Advanced Stabilizer Gloves
+1	g1_i_implant301	Advanced Senseory Implant
+1	g1_i_implant302	Advanced Bio-Stabilizer Implant
+1	g1_i_implant303	Advanced Combat Implant
+1	g1_i_implant304	Advanced Alacrity
+1	g1_i_mask01	Advanced Bio-Stabilizer Mask
+1	g1_i_mask02	Medical Interface Visor
+1	g1_i_mask03	Advanced Agent Interface
+12	g1_w_dblsbr001	Double-Bladed Lightsaber
+12	g1_w_dblsbr002	Double-Bladed Lightsaber
+1	g1_w_dsrptrfl001	Baragwin Disruptor-X Weapon
+1	g1_w_hvrptbltr01	Baragwin Heavy Repeating Blaster
+1	g1_w_ionrfl01	Baragwin Ion-X Weapon
+12	g1_w_lghtsbr01	Guardian of the Force
+12	g1_w_lghtsbr02	Mantle of the Force
+1	g1_w_rptnblstr01	Baragwin ASsault Gun
+1	g1_w_sbrcrstl20	Heart of the Gaurdian
+12	g1_w_sbrcrstl21	Mantle of the Force
+12	g1_w_shortsbr01	Guardian of the Force
+12	g1_w_shortsbr02	Mantle of the Force
+1	g1_w_vbroswrd01	Baragwin Assault Blade
+2	g_a_armrdfsuit	Armored Flight Suit
+1	g_a_class4001	Combat Suit
+1	g_a_class4002	Zabrak Combat Suit
+1	g_a_class4003	Echani Light Armor
+1	g_a_class4004	Cinnagar Weave Armor
+1	g_a_class4005	Massassi Ceremonial Armor
+1	g_a_class4006	Darth Bandon's Fiber Armor
+1	g_a_class4007	Darth Bandon's Fiber Armor (Defense 7)
+1	g_a_class4008	Darth Bandon's Fiber Armor (Defense 7, Immunity: Mind-Affecting)
+1	g_a_class4009	Echani Fiber Armor
+1	g_a_class5001	Heavy Combat Suit
+1	g_a_class5002	Bonadan Alloy Heavy Suit
+1	g_a_class5003	Zabrak Battle Armor
+1	g_a_class5004	Zabrak Field Armor
+1	g_a_class5005	Reinforced Fiber Armor
+1	g_a_class5006	Ulic Qel Droma's Mesh Suit
+1	g_a_class5007	Eriadu Prototype Armor (Defense 6)
+1	g_a_class5008	Eriadu Prototype Armor (Defense 9)
+1	g_a_class5009	Eriadu Prototype Armor (Defense 9, 30 sv Cold, Immunity: Mind-Affecting)
+1	g_a_class5010	Republic Mod Armor
+1	g_a_class6001	Military Suit
+1	g_a_class6002	Echani Battle Armor
+1	g_a_class6003	Cinnagar War Suit
+1	g_a_class6004	Verpine Fiber Mesh
+1	g_a_class6005	Arkanian Bond Armor
+1	g_a_class6006	Exar Kun's Light Battle Suit
+1	g_a_class6007	Davik's War Suit (Defense
+1	g_a_class6008	Davik's War Suit (Defense 10)
+1	g_a_class6009	Davik's War Suit (Defense 10, 20 vs Cold/Fire, Immunity: Mind-Affecting)
+1	g_a_class7001	Light Battle Armor
+1	g_a_class7002	Bronzium Light Battle Armor
+1	g_a_class7003	Powered Light Battle Armor
+1	g_a_class7004	Krath Heavy Armor
+1	g_a_class7005	Krath Holy Battle Suit
+1	g_a_class7006	Jamoh Hogra's Battle Armor
+1	g_a_class8001	Battle Armor
+1	g_a_class8002	Powered Battle Armor
+1	g_a_class8003	Cinnagar Plate Armor
+1	g_a_class8004	Mandalorian Armor
+1	g_a_class8005	Calo Nord's Armor (Defense 9, 10 sv vs all)
+1	g_a_class8006	Calo Nord's Armor (Defense 12, 25 sv all, Immunity: Critical hits)
+1	g_a_class8007	Calo Nord's Armor (Defense 12, 25 sv all, Immunity: Critical hits & Mind Affecting)
+1	g_a_class8008	blank
+1	g_a_class8009	Verpine Zal Alloy Mesh
+1	g_a_class9001	Heavy Battle Armor
+1	g_a_class9002	Durasteel Heavy Armor
+1	g_a_class9003	Mandalorian Battle Armor
+1	g_a_class9004	Mandalorian Heavy Armor
+1	g_a_class9005	Jurgan Kalta's Power Suit
+1	g_a_class9006	Jurgan Kalta's Power Suit (Defense 13)
+1	g_a_class9007	Jurgan Kalta's Power Suit (Defense 13, 30 vs Cold/Fire, Immunity: Mind-affecting)
+1	g_a_class9009	Cassus Fett's Armor
+1	g_a_class9010	Mandalorian Assault Armor
+1	g_a_class9011	Cassus Fett's Amor (special)
+12	g_a_clothes01	Clothing
+2	g_a_clothes010	Clothing (9)
+2	g_a_clothes011	Clothing
+2	g_a_clothes012	Clothing (11)
+12	g_a_clothes02	Clothing (2)
+12	g_a_clothes03	Clothing (3)
+12	g_a_clothes04	Clothing (4)
+12	g_a_clothes05	Clothing (5)
+12	g_a_clothes06	Clothing (6)
+12	g_a_clothes07	Clothing (1)
+12	g_a_clothes08	Clothing (7)
+12	g_a_clothes09	Clothing (8)
+1	g_a_jedirobe01	Jedi Robe (Brown)
+1	g_a_jedirobe02	Dark Jedi Robe (Grey)
+1	g_a_jedirobe03	Jedi Robe (Red)
+1	g_a_jedirobe04	Jedi Robe (Blue)
+1	g_a_jedirobe05	Dark Jedi Robe (Blue)
+1	g_a_jedirobe06	Qel-Droma Robes
+1	g_a_kghtrobe01	Jedi Knight Robe (Brown)
+1	g_a_kghtrobe02	Dark Jedi Knight Robe (Grey)
+1	g_a_kghtrobe03	Jedi Knight Robe (Red)
+1	g_a_kghtrobe04	Jedi Knight Robe (Blue)
+1	g_a_kghtrobe05	Dark Jedi Knight Robe (Blue)
+1	g_a_mstrrobe01	Jedi Master Robe #1 (Brown)
+1	g_a_mstrrobe02	Dark Jedi Master Robe (Black)
+1	g_a_mstrrobe03	Jedi Master Robe (Red)
+1	g_a_mstrrobe04	Jedi Master Robe (Blue)
+1	g_a_mstrrobe05	Dark Jedi Master Robe (Blue)
+1	g_a_mstrrobe06	Darth Revan's Robes (Dark side only)
+1	g_a_mstrrobe07	Star Forge Robes (Light Side Only)
+2	g_d_blowtrch01	Blowtorch
+2	g_d_blowtrch02	Advanced Blowtorch
+2	g_d_firesupres01	Fire Suppression System
+2	g_danceroutfit	Dancer's Outfit
+12	g_i_adrnaline001	Adrenal Strength
+12	g_i_adrnaline002	Adrenal Alacrity
+12	g_i_adrnaline003	Adrenal Stamina
+12	g_i_adrnaline004	Hyper-Adrenal Strength
+12	g_i_adrnaline005	Hyper-Adrenal Alacrity
+12	g_i_adrnaline006	Hyper-Adrenal Stamina
+2	g_i_asthitem001	Aesthetic Item
+1	g_i_belt001	Cardio Regulator
+1	g_i_belt002	Verpine Cardio Regulator
+1	g_i_belt003	Adrenaline Amplifier
+1	g_i_belt004	Advanced Adrenaline Amplifier
+1	g_i_belt005	Nerve Amplifying Belt
+1	g_i_belt006	Sound Dampening Stealth Unit
+1	g_i_belt007	Advanced Stealth Unit
+1	g_i_belt008	Eriadu Stealth Unit
+1	g_i_belt009	Calrissian's Utility Belt
+1	g_i_belt010	Stealth Field Generator
+1	g_i_belt011	Adrenaline Stimulator
+1	g_i_belt012	CNS Strength Enhancer
+1	g_i_belt013	Electrical Capacitance Charge
+1	g_i_belt014	Thermal Shield Generator
+2	g_i_bithitem001	Bith Guitar
+2	g_i_bithitem002	Bith Clarinet
+2	g_i_bithitem003	Bith Trombone
+2	g_i_bithitem004	Bith Accordian
+12	g_i_cmbtshot001	Battle Stimulant
+12	g_i_cmbtshot002	Hyper-battle Stimulant
+12	g_i_cmbtshot003	Echani Battle Stimulant
+12	g_i_credits001	5 credit stack
+12	g_i_credits002	10 credit stack
+12	g_i_credits003	25 credit stack
+12	g_i_credits004	50 credit stack
+12	g_i_credits005	100 credit stack
+12	g_i_credits006	200 credit stack
+12	g_i_credits007	300 credit stack
+12	g_i_credits008	400 credit stack
+12	g_i_credits009	500 credit stack
+12	g_i_credits010	1000 credit stack
+12	g_i_credits011	2000 credit stack
+12	g_i_credits012	3000 credit stack
+12	g_i_credits013	4000 credit stack
+12	g_i_credits014	5000 credit stack
+2	g_i_credits015	Credits
+2	g_i_datapad001	Datapad
+1	g_i_drdcomspk001	Computer Probe
+1	g_i_drdcomspk002	Universal Computer Interface
+1	g_i_drdcomspk003	Advanced Computer Tool
+1	g_i_drdhvplat001	Droid Heavy Plating Type 1
+1	g_i_drdhvplat002	Droid Heavy Plating Type 2
+1	g_i_drdhvplat003	Droid Heavy Plating Type 3
+1	g_i_drdltplat001	Droid Light Plating Type 1
+1	g_i_drdltplat002	Droid Light Plating Type 2
+1	g_i_drdltplat003	Droid Light Plating Type 3
+1	g_i_drdmdplat001	Droid Medium Plating Type 1
+1	g_i_drdmdplat002	Droid Medium Plating Type 2
+1	g_i_drdmdplat003	Droid Medium Plating Type 3
+1	g_i_drdmtnsen001	Droid Motion Sensors Type 1
+1	g_i_drdmtnsen002	Droid Motion Sensors Type 2
+1	g_i_drdmtnsen003	Droid Motion Sensors Type 3
+12	g_i_drdrepeqp001	Repair Kit
+12	g_i_drdrepeqp002	Advanced Repair Kit
+12	g_i_drdrepeqp003	Construction Kit
+1	g_i_drdsecspk001	Security Interface Tool
+1	g_i_drdsecspk002	Security Domination Interface
+1	g_i_drdsecspk003	Security Decryption Interface
+1	g_i_drdshld001	Energy Shield Level 1
+1	g_i_drdshld002	Energy Shield Level 2
+1	g_i_drdshld003	Energy Shield Level 3
+1	g_i_drdshld005	Environment Shield Level 1
+1	g_i_drdshld006	Environment Shield Level 2
+1	g_i_drdshld007	Environment Shield Level 3
+1	g_i_drdsncsen001	Droid Sonic Sensors Type 1
+1	g_i_drdsncsen002	Droid Sonic Sensors Type 2
+1	g_i_drdsncsen003	Droid Sonic Sensors Type 3
+1	g_i_drdsrcscp001	Droid Search Scope Type 1
+1	g_i_drdsrcscp002	Droid Search Scope Type 2
+1	g_i_drdsrcscp003	Droid Search Scope Type 3
+1	g_i_drdtrgcom001	Basic Targeting Computer
+1	g_i_drdtrgcom002	Advanced Targeting Computer
+1	g_i_drdtrgcom003	Superior Targeting Computer
+1	g_i_drdtrgcom004	Sensor Probe
+1	g_i_drdtrgcom005	Verpine Demolitions Probe
+1	g_i_drdtrgcom006	Bothan Demolitions Probe
+1	g_i_drdutldev001	Stun Ray
+1	g_i_drdutldev002	Advanced Stun Ray
+1	g_i_drdutldev003	Shield Disruptor
+1	g_i_drdutldev004	Advanced Shield Disruptor
+1	g_i_drdutldev005	Oil Slick
+1	g_i_drdutldev006	Flame Thrower
+1	g_i_drdutldev007	Advanced Flame Thrower
+1	g_i_drdutldev008	Carbonite Projector
+1	g_i_drdutldev009	Carbonite Projector Mark II
+1	g_i_drdutldev010	Gravity Generator
+1	g_i_drdutldev011	Advanced Gravity Generator
+1	g_i_frarmbnds01	Energy Shield
+1	g_i_frarmbnds02	Sith Energy Shield
+1	g_i_frarmbnds03	Arkanian Energy Shield
+1	g_i_frarmbnds04	Echani Shield
+1	g_i_frarmbnds05	Mandalorian Melee Shield
+1	g_i_frarmbnds06	Mandalorian Power Shield
+1	g_i_frarmbnds07	Echani Dueling Shield
+1	g_i_frarmbnds08	Yusanis' Dueling Shield
+1	g_i_frarmbnds09	Verpine Prototype Shield
+1	g_i_gauntlet01	Strength Gauntlet
+1	g_i_gauntlet02	Eriadu Strength Gauntlets
+1	g_i_gauntlet03	Sith Power Gauntlets
+1	g_i_gauntlet04	Stabilizer Gauntlets
+1	g_i_gauntlet05	Bothan Machinist Gloves
+1	g_i_gauntlet06	Verpine Bond Gauntlets
+1	g_i_gauntlet07	Dominator Gauntlets
+1	g_i_gauntlet08	Karaken Gauntlets
+1	g_i_gauntlet09	Infilitrator Gloves
+1	g_i_gizkapois001	Gizka Poison
+1	g_i_implant101	Cardio Package
+1	g_i_implant102	Response Package
+1	g_i_implant103	Memory Package
+1	g_i_implant201	Biotech Package
+1	g_i_implant202	Retinal Combat Implant
+1	g_i_implant203	Nerve Enhancement Package
+1	g_i_implant204	The Party Selection Screen Available
+1	g_i_implant301	Bavakar Cardio Package
+1	g_i_implant302	Bavakar Reflex Enhancement Package
+1	g_i_implant303	Bavakar Memory Chip
+1	g_i_implant304	Bio-Antidote Package
+1	g_i_implant305	Cardio Power System
+1	g_i_implant306	Gordulan Reaction System
+1	g_i_implant307	Navaradon Regenerator
+1	g_i_implant308	Sith Regenerator
+1	g_i_implant309	Beemon Package
+1	g_i_implant310	Cyber Reaction System
+1	g_i_mask01	Light-scan Visor
+1	g_i_mask02	Motion Detection Goggles
+1	g_i_mask03	Bothan Perception Visor
+1	g_i_mask04	Verpine Ocular Enhancer
+1	g_i_mask05	Bothan Sensory Visor
+1	g_i_mask06	Vacuum Mask
+1	g_i_mask07	Sonic Nullifiers
+1	g_i_mask08	Aural Amplifier
+1	g_i_mask09	Advanced Aural Amplifier
+1	g_i_mask10	Neural Band
+1	g_i_mask11	verpine Headband
+1	g_i_mask12	Breath Mask
+1	g_i_mask13	Teta's Royal Band
+1	g_i_mask14	Sith Mask
+1	g_i_mask15	Stabilizer Mask
+1	g_i_mask16	Interface Band
+1	g_i_mask17	Demolitions Sensor
+1	g_i_mask18	Combat Sensor
+1	g_i_mask19	Stealth Field Enhancer
+1	g_i_mask20	Stealth Field Reinforcement
+1	g_i_mask21	Interface Visor
+1	g_i_mask22	Circlet of Saresh
+1	g_i_mask23	Pistol Targeting Optics
+1	g_i_mask24	Heavy Targeting Optics
+12	g_i_medeqpmnt01	Medpac
+12	g_i_medeqpmnt02	Advanced Medpac
+12	g_i_medeqpmnt03	Life Support Pack
+12	g_i_medeqpmnt04	Antidote Kit
+1	g_i_medeqpmnt05	Antibiotic Kit
+1	g_i_medeqpmnt06	Advanced Medpac
+1	g_i_medeqpmnt07	Life Support Pack
+12	g_i_medeqpmnt08	Squad Recovery Stim
+12	g_i_parts01	Parts
+12	g_i_pazcard_001	Pazaak Card +1
+12	g_i_pazcard_002	Pazaak Card +2
+12	g_i_pazcard_003	Pazaak Card +3
+12	g_i_pazcard_004	Pazaak Card +4
+12	g_i_pazcard_005	Pazaak Card +5
+12	g_i_pazcard_006	Pazaak Card +6
+12	g_i_pazcard_007	Pazaak Card -1
+12	g_i_pazcard_008	Pazaak Card -2
+12	g_i_pazcard_009	Pazaak Card -3
+12	g_i_pazcard_010	Pazaak Card -4
+12	g_i_pazcard_011	Pazaak Card -5
+12	g_i_pazcard_012	Pazaak Card -6
+12	g_i_pazcard_013	Pazaak Card +/-1
+12	g_i_pazcard_014	Pazaak Card +/-2
+12	g_i_pazcard_015	Pazaak Card +/-3
+12	g_i_pazcard_016	Pazaak Card +/-4
+12	g_i_pazcard_017	Pazaak Card +/-5
+12	g_i_pazcard_018	Pazaak Card +/-6
+2	g_i_pazcard_019	Pazaak Card +/- 1/2
+2	g_i_pazcard_020	Pazaak Card Double
+2	g_i_pazcard_021	Pazaak Card Tie Breaker
+2	g_i_pazcard_022	Pazaak Card Flip 2&4
+2	g_i_pazcard_023	Pazaak Card Flip 3&6
+12	g_i_pazdeck	Pazaak Deck
+12	g_i_pazsidebd001	Pazaak Side Deck
+2	g_i_pltuseitm01	Keycard
+12	g_i_progspike01	Computer Spike
+12	g_i_secspike01	Security Tunneler
+12	g_i_secspike02	Security Spike Tunneler
+12	g_i_trapkit001	Minor Flash Mine
+12	g_i_trapkit002	Average Flash Mine
+12	g_i_trapkit003	Blinding Flash Mine
+12	g_i_trapkit004	Minor Frag Mine
+12	g_i_trapkit005	Average Frag Mine
+12	g_i_trapkit006	Deadly Frag Mine
+12	g_i_trapkit007	Minor Plasma Mine
+12	g_i_trapkit008	Average Plasma Mine
+12	g_i_trapkit009	Deadly Plasma Mine
+12	g_i_trapkit010	Minor Gas Mine
+12	g_i_trapkit011	Average Gas Mine
+12	g_i_trapkit012	Deadly Gas Mine
+2	g_i_trapkit013	Minor Sonic Mine
+2	g_i_trapkit014	Average Sonic Mine
+2	g_i_trapkit015	Deadly Sonic Mine
+2	g_i_trapkit016	Strong Flash Mine
+2	g_i_trapkit017	Devastating Flash Mine
+2	g_i_trapkit018	Strong Frag Mine
+2	g_i_trapkit019	Devastating Frag Mine
+2	g_i_trapkit020	Strong Plasma Mine
+2	g_i_trapkit021	Devastating Plasma Mine
+2	g_i_trapkit022	Strong Gas Mine
+2	g_i_trapkit023	Devastating Gas Mine
+2	g_i_trapkit024	Strong Sonic Mine
+2	g_i_trapkit025	Devastating Sonic Mine
+12	g_i_upgrade001	Scope
+12	g_i_upgrade002	Improved Energy Cell
+12	g_i_upgrade003	Beam splitter
+12	g_i_upgrade004	Hair Trigger
+12	g_i_upgrade005	Armour Reinforcement
+12	g_i_upgrade006	Mesh Underlay
+12	g_i_upgrade007	Vibration Cell
+12	g_i_upgrade008	Durasteel Bonding Alloy
+12	g_i_upgrade009	Energy Projector
+2	g_i_wristlaunch	Wrist Launcher
+12	g_w_adhsvgren001	Adhesive Grenade
+1	g_w_blstrcrbn001	Blaster Carbine
+1	g_w_blstrcrbn002	Sith Assault Gun
+1	g_w_blstrcrbn003	Cinnagar Carbine
+1	g_w_blstrcrbn004	Jurgan Kalta's Carbine
+1	g_w_blstrcrbn005	Jamoh Hogra's Carbine
+1	g_w_blstrcrbn006	Jamoh Hogra's Carbine
+1	g_w_blstrcrbn007	Jamoh Hogra's Carbine
+1	g_w_blstrcrbn008	Jamoh Hogra's Carbine
+1	g_w_blstrcrbn009	Jamoh Hogra's Carbine
+1	g_w_blstrpstl001	Blaster Pistol
+1	g_w_blstrpstl002	Mandalorian Blaster
+1	g_w_blstrpstl003	Arkanian Pistol
+1	g_w_blstrpstl004	Zabrak Blaster Pistol
+1	g_w_blstrpstl005	Bendak's Blaster
+1	g_w_blstrpstl006	Bendak's Blaster
+1	g_w_blstrpstl007	Bendak's Blaster
+1	g_w_blstrpstl008	Bendak's Blaster
+1	g_w_blstrpstl009	Bendak's Blaster
+1	g_w_blstrpstl010	Carth's Blaster
+1	g_w_blstrpstl020	Insta-Kill Pistol
+1	g_w_blstrrfl001	Blaster Rifle
+1	g_w_blstrrfl002	Sith Sniper Rifle
+1	g_w_blstrrfl003	Mandalorian Assault Rifle
+1	g_w_blstrrfl004	Zabrak Battle Cannon
+1	g_w_blstrrfl005	Jurgan Kalta's Assault Rifle
+1	g_w_blstrrfl006	Jurgan Kalta's Assault Rifle
+1	g_w_blstrrfl007	Jurgan Kalta's Assault Rifle
+1	g_w_blstrrfl008	Jurgan Kalta's Assault Rifle
+1	g_w_blstrrfl009	Jurgan Kalta's Assault Rifle
+1	g_w_bowcstr001	Bowcaster
+1	g_w_bowcstr002	Chuundar's Bowcaster
+1	g_w_bowcstr003	Zaalbar's Bowcaster
+12	g_w_cryobgren001	CryoBan Grenade
+12	g_w_dblsbr001	Double-Bladed Lightsaber (Blue)
+12	g_w_dblsbr002	Double-Bladed Lightsaber (Red)
+12	g_w_dblsbr003	Double-Bladed Lightsaber (Green)
+12	g_w_dblsbr004	Double-Bladed Lightsaber (Yellow)
+12	g_w_dblsbr005	Double-Bladed Lightsaber (Purple)
+1	g_w_dblsbr006	Bastila's Lightsaber
+2	g_w_dblsbr007	Double-Bladed Lightsaber (Bronze)
+2	g_w_dblsbr008	Double-Bladed Lightsaber (Orange)
+2	g_w_dblsbr009	Double-Bladed Lightsaber (Silver)
+2	g_w_dblsbr010	Double-Bladed Lightsaber (White)
+2	g_w_dblsbr011	Double-Bladed Lightsaber (Viridian)
+1	g_w_dblswrd001	Double-Bladed Sword
+1	g_w_dblswrd002	Echani Ritual Brand
+1	g_w_dblswrd003	Krath Double Sword
+1	g_w_dblswrd005	Ajunta Pall's Blade
+2	g_w_drkjdisbr001	Dark Jedi Lightsaber
+2	g_w_drkjdisbr002	Double-Bladed Lightsaber
+1	g_w_dsrptpstl001	Disruptor Pistol
+1	g_w_dsrptpstl002	Mandalorian Ripper
+1	g_w_dsrptrfl001	Disruptor Rifle
+1	g_w_dsrptrfl002	Zabrak Disruptor Rifle
+12	g_w_firegren001	Plasma Grenade
+12	g_w_fraggren01	Frag Grenade
+1	g_w_hldoblstr01	Hold Out Blaster
+1	g_w_hldoblstr02	Bothan Quick Draw
+1	g_w_hldoblstr03	Sith Assassin Pistol
+1	g_w_hldoblstr04	Bothan Needler
+1	g_w_hvrptbltr002	Ordo's Repeating Blaster
+1	g_w_hvrptbltr01	Heavy Repeating Blaster
+1	g_w_hvrptbltr02	Mandalorian Heavy Repeater
+1	g_w_hvyblstr01	Heavy blaster
+1	g_w_hvyblstr02	Arkainian heavy pistol
+1	g_w_hvyblstr03	Zabrak Testal Mark 3
+1	g_w_hvyblstr04	Mandalorian Heavy pistol
+1	g_w_hvyblstr05	Cassus Fetts Heavy pistol
+1	g_w_hvyblstr06	Cassus Fetts Heavy pistol
+1	g_w_hvyblstr07	Cassus Fetts Heavy pistol
+1	g_w_hvyblstr08	Cassus Fetts Heavy pistol
+1	g_w_hvyblstr09	Cassus Fetts Heavy pistol
+1	g_w_ionblstr01	Ion Blaster
+1	g_w_ionblstr02	Verpine Prototype Ion Blaster
+12	g_w_iongren01	Ion Grenade
+1	g_w_ionrfl01	Ion Rifle
+1	g_w_ionrfl02	Bothan Droid Disruptor
+1	g_w_ionrfl03	Verpine Droid Disruptor
+12	g_w_lghtsbr01	Lightsaber (Blue)
+12	g_w_lghtsbr02	Lightsaber (Red)
+12	g_w_lghtsbr03	Lightsaber (Green)
+12	g_w_lghtsbr04	Lightsaber (Yellow)
+12	g_w_lghtsbr05	Lightsaber (Purple)
+1	g_w_lghtsbr06	DARTH MALAK's LIGHT SABER
+2	g_w_lghtsbr07	Lightsaber (Bronze)
+2	g_w_lghtsbr08	Lightsaber (Orange)
+2	g_w_lghtsbr09	Lightsaber (Silver)
+2	g_w_lghtsbr10	Lightsaber (White)
+2	g_w_lghtsbr11	Lightsaber (Viridian)
+1	g_w_lngswrd01	Long Sword
+1	g_w_lngswrd02	Krath War Blade
+1	g_w_lngswrd03	Naga Sadow's Poison Blade
+12	g_w_poisngren01	Poison Grenade
+1	g_w_qtrstaff01	Quarterstaff
+1	g_w_qtrstaff02	Massassi Battle Staff
+1	g_w_qtrstaff03	Raito's Gaderffii
+1	g_w_rptnblstr01	Light Repeating Blaster
+1	g_w_rptnblstr02	Medium Repeating Blaster
+1	g_w_rptnblstr03	Blaster Cannon
+1	g_w_sbrcrstl01	Rubat Crystal
+1	g_w_sbrcrstl02	Damind Crystal
+1	g_w_sbrcrstl03	Eralam Crystal
+1	g_w_sbrcrstl04	Sapith Crystal
+1	g_w_sbrcrstl05	Nextor Crystal
+1	g_w_sbrcrstl06	Opila Crystal
+1	g_w_sbrcrstl07	Jenruax Crystal
+1	g_w_sbrcrstl08	Phond Crystal
+1	g_w_sbrcrstl09	Luxum Crystal
+1	g_w_sbrcrstl10	Firkrann Crystal
+1	g_w_sbrcrstl11	Bondar Crystal
+1	g_w_sbrcrstl12	Sigil Crystal
+1	g_w_sbrcrstl13	Upari Crystal
+1	g_w_sbrcrstl14	Blue Crystal
+1	g_w_sbrcrstl15	Yellow Crystal
+1	g_w_sbrcrstl16	Green Crystal
+1	g_w_sbrcrstl17	Violet Crystal
+1	g_w_sbrcrstl18	Red Crystal
+1	g_w_sbrcrstl19	Solari Crystal
+12	g_w_shortsbr01	Short Lightsaber (Blue)
+12	g_w_shortsbr02	Short Lightsaber (Red)
+12	g_w_shortsbr03	Short Lightsaber (Green)
+12	g_w_shortsbr04	Short Lightsaber (Yellow)
+12	g_w_shortsbr05	Short Lightsaber (Purple)
+2	g_w_shortsbr07	Short Lightsaber (Bronze)
+2	g_w_shortsbr08	Short Lightsaber (Orange)
+2	g_w_shortsbr09	Short Lightsaber (Silver)
+2	g_w_shortsbr10	Short Lightsaber (White)
+2	g_w_shortsbr11	Short Lightsaber (Viridian)
+1	g_w_shortswrd01	Short Sword
+1	g_w_shortswrd02	Massassi Brand
+1	g_w_shortswrd03	Teta's Blade
+2	g_w_sonicdet01	Minor Sonic Detonator
+2	g_w_sonicdet02	Sonic Detonator
+12	g_w_sonicgren01	Sonic Grenade
+1	g_w_sonicpstl01	Sonic Pistol
+1	g_w_sonicpstl02	Bothan Shrieker
+1	g_w_sonicrfl01	Sonic Rifle
+1	g_w_sonicrfl02	Bothan Discord Gun
+1	g_w_sonicrfl03	Arkanian Sonic Rifle
+1	g_w_stunbaton01	Stun Baton
+1	g_w_stunbaton02	Botahn Stun Stick
+1	g_w_stunbaton03	Bothan Chuka
+1	g_w_stunbaton04	Rakatan Battle Wand
+1	g_w_stunbaton05	Rakatan Battle Wand
+1	g_w_stunbaton06	Rakatan Battle Wand
+1	g_w_stunbaton07	Rakatan Battle Wand
+12	g_w_stungren01	Concussion Grenade
+12	g_w_thermldet01	Thermal Detonator
+1	g_w_vbrdblswd01	Vibro Double-Blade
+1	g_w_vbrdblswd02	Sith War Sword
+1	g_w_vbrdblswd03	Echani Double-Brand
+1	g_w_vbrdblswd04	Yusanis' Brand
+1	g_w_vbrdblswd05	Yusanis' Brand
+1	g_w_vbrdblswd06	Yusanis' Brand
+1	g_w_vbrdblswd07	Yusanis' Brand
+1	g_w_vbroshort01	Vibroblade
+1	g_w_vbroshort02	Krath Blood Blade
+1	g_w_vbroshort03	Echani Vibroblade
+1	g_w_vbroshort04	Sanasiki's Blade
+1	g_w_vbroshort05	Sanasiki's Blade
+1	g_w_vbroshort06	Sanasiki's Blade
+1	g_w_vbroshort07	Sanasiki's Blade
+1	g_w_vbroshort08	Mission's Vibroblade
+1	g_w_vbroshort09	Prototype Vibroblade
+1	g_w_vbroswrd01	Vibrosword
+1	g_w_vbroswrd02	Krath Dire Sword
+1	g_w_vbroswrd03	Sith Tremor Sword
+1	g_w_vbroswrd04	Echani Foil
+1	g_w_vbroswrd05	Bacca's Ceremonial Blade
+1	g_w_vbroswrd06	Bacca's Ceremonial Blade (Requires: Melee, Critical Strike, Flurry) Attack Mod +5, +1-6 Electric
+1	g_w_vbroswrd07	Bacca's Ceremonial Blade (Requires: Melee, Critical Strike, Flurry) Attack Mod +5, +1-8 Electric
+1	g_w_vbroswrd08	Bacca's Ceremonial Blade (Requires: Melee, Critical Strike, Flurry) Attack Mod +5, +2-12 Electric
+1	g_w_waraxe001	Gamorrean BattleAxe
+1	g_w_warblade001	Wookie Warblade
+1	geno_armor	GenoHaradan Mesh Armor
+1	geno_blade	GenoHaradan Poison Blade
+1	geno_blaster	GenoHaradan Blaster
+1	geno_gloves	GenoHaradan Power Gloves
+1	geno_stealth	GenoHaradan Stealth Unit
+1	geno_visor	GenoHaradan Visor
+2	hkpart01	HK Droid Processor
+2	hkpart02	HK Chassis
+2	hkpart03	HK Control Cluster
+2	hkpart04	HK Vocabulator
+2	hkpart05	HK Protocol Pacifist Package
+1	kas25_wookcrysta	Rough-cut Upari Amulet
+2	killblaster	KillBlaster
+1	kor38a_gauntlet	Marko Ragnos' Gauntlets
+1	kor38b_mask	Tulak Hord's Mask
+2	lspart01	Lightsaber Energy Cell Fixture
+2	lspart02	Lightsaber Emitter Fixture
+2	lspart03	Lightsaber Focusing Lens Fixture
+2	mineruniform	Miner Uniform
+2	mininglaser	Mining Laser
+1	ptar_sitharmor	Sith Armor
+2	qcrystal_1_0	Crystal
+2	qcrystal_1_1	Crystal
+2	qcrystal_1_2	Crystal
+2	qcrystal_1_3	Crystal
+2	qcrystal_1_4	Crystal
+2	qcrystal_2_0	Crystal
+2	qcrystal_2_1	Crystal
+2	qcrystal_2_2	Crystal
+2	qcrystal_2_3	Crystal
+2	qcrystal_2_4	Crystal
+2	qcrystal_3_0	Crystal
+2	qcrystal_3_1	Crystal
+2	qcrystal_3_2	Crystal
+2	qcrystal_3_3	Crystal
+2	qcrystal_3_4	Crystal
+2	qcrystal_4_0	Crystal
+2	qcrystal_4_1	Crystal
+2	qcrystal_4_2	Crystal
+2	qcrystal_4_3	Crystal
+2	qcrystal_4_4	Crystal
+2	qcrystal_5_0	Crystal
+2	qcrystal_5_1	Crystal
+2	qcrystal_5_2	Crystal
+2	qcrystal_5_3	Crystal
+2	qcrystal_5_4	Crystal
+2	qcrystal_6_0	Crystal
+2	qcrystal_6_1	Crystal
+2	qcrystal_6_2	Crystal
+2	qcrystal_6_3	Crystal
+2	qcrystal_6_4	Crystal
+2	qcrystal_7_0	Crystal
+2	qcrystal_7_1	Crystal
+2	qcrystal_7_2	Crystal
+2	qcrystal_7_3	Crystal
+2	qcrystal_7_4	Crystal
+2	qcrystal_8_0	Crystal
+2	qcrystal_8_1	Crystal
+2	qcrystal_8_2	Crystal
+2	qcrystal_8_3	Crystal
+2	qcrystal_8_4	Crystal
+2	qcrystal_9_0	Crystal
+2	qcrystal_9_1	Crystal
+2	qcrystal_9_2	Crystal
+2	qcrystal_9_3	Crystal
+2	qcrystal_9_4	Crystal
+1	tar03_brejikband	Brejik's Arm Band
+1	tar03_brejikbelt	Brejik's Belt
+1	tar03_brejikglove	Brejik's Gloves
+1	tat17_sandperdis	Sand People Clothing
+1	tat18_dragonprl	Krayt Dragon Pearl
+2	u_a_over_01	Heat Shielding Mark I
+2	u_a_over_02	Armorply Plating Mark I
+2	u_a_over_03	Sound Dampening Overlay Mark I
+2	u_a_over_04	Ablative Plating Mark I
+2	u_a_over_05	Energy Shielding Mark I
+2	u_a_over_06	Ballistic Shielding Mark I
+2	u_a_over_07	Bonded Plates Mark I
+2	u_a_over_08	Heavy Bonded Plates Mark I
+2	u_a_over_09	Heat Shielding Mark II
+2	u_a_over_10	Armorply Plating Mark II
+2	u_a_over_11	Sound Dampening Overlay Mark II
+2	u_a_over_12	Ablative Plating Mark II
+2	u_a_over_13	Energy Shielding Mark II
+2	u_a_over_14	Ballistic Shielding Mark II
+2	u_a_over_15	Bonded Plates Mark II
+2	u_a_over_16	Heavy Bonded Plates Mark II
+2	u_a_over_17	Heat Shielding Mark III
+2	u_a_over_18	Armorply Plating Mark III
+2	u_a_over_19	Sound Dampening Overlay Mark III
+2	u_a_over_20	Ablative Plating Mark III
+2	u_a_over_21	Energy Shielding Mark III
+2	u_a_over_22	Ballistic Shielding Mark III
+2	u_a_over_23	Bonded Plates Mark III
+2	u_a_over_24	Heavy Bonded Plates Mark III
+2	u_a_over_25	Heat Shielding Mark IV
+2	u_a_over_26	Armorply Plating Mark IV
+2	u_a_over_27	Sound Dampening Overlay Mark IV
+2	u_a_over_28	Ablative Plating Mark IV
+2	u_a_over_29	Energy Shielding Mark IV
+2	u_a_over_30	Bonded Plates Mark IV
+2	u_a_unde_01	Environment Underlay Mark I
+2	u_a_unde_02	Biorestorative Underlay Mark I
+2	u_a_unde_03	Armorweave Underlay Mark I
+2	u_a_unde_04	Strengthening Underlay Mark I
+2	u_a_unde_05	Flexible Underlay Mark I
+2	u_a_unde_06	Durasteel Underlay Mark I
+2	u_a_unde_07	Environment Underlay Mark II
+2	u_a_unde_08	Biorestorative Underlay Mark II
+2	u_a_unde_09	Armorweave Underlay Mark II
+2	u_a_unde_10	Strengthening Underlay Mark II
+2	u_a_unde_11	Flexible Underlay Mark II
+2	u_a_unde_12	Durasteel Underlay Mark II
+2	u_a_unde_13	Environment Underlay Mark III
+2	u_a_unde_14	Biorestorative Underlay Mark III
+2	u_a_unde_15	Armorweave Underlay Mark III
+2	u_a_unde_16	Strengthening Underlay Mark III
+2	u_a_unde_17	Flexible Underlay Mark III
+2	u_a_unde_18	Durasteel Underlay Mark III
+2	u_a_unde_19	Environment Underlay Mark IV
+2	u_a_unde_20	Biorestorative Underlay Mark IV
+2	u_a_unde_21	Armorweave Underlay Mark IV
+2	u_a_unde_22	Strengthening Underlay Mark IV
+2	u_a_unde_23	Flexible Underlay Mark IV
+2	u_a_unde_24	Durasteel Underlay Mark IV
+2	u_a_unde_25	Environment Underlay Mark V
+2	u_a_unde_26	Biorestorative Underlay Mark V
+2	u_a_unde_27	Armorweave Underlay Mark V
+2	u_a_unde_28	Strengthening Underlay Mark V
+2	u_a_unde_29	Flexible Underlay Mark V
+2	u_a_unde_30	Durasteel Underlay Mark V
+2	u_l_cell_01	Discharge Energy Cell
+2	u_l_cell_02	Diatium Energy Cell
+2	u_l_cell_03	Ion Energy Cell
+2	u_l_cell_04	Telgorn Jolt Cell Mark I
+2	u_l_cell_05	Improved Discharge Energy Cell
+2	u_l_cell_06	Improved Diatium Energy Cell
+2	u_l_cell_07	Improved Ion Energy Cell
+2	u_l_cell_08	Telgorn Jolt Cell Mark II
+2	u_l_cell_09	Superior Discharge Energy Cell
+2	u_l_cell_10	Superior Diatium Energy Cell
+2	u_l_cell_11	Superior Ion Energy Cell
+2	u_l_cell_12	Telgorn Jolt Cell Mark III
+2	u_l_cell_13	Ultimate Diatium Energy Cell
+2	u_l_colo_01	Crystal, Blue
+2	u_l_colo_02	Crystal, Green
+2	u_l_colo_03	Crystal, Yellow
+2	u_l_colo_04	Crystal, Red
+2	u_l_colo_05	Crystal, Violet
+2	u_l_colo_06	Crystal, Cyan
+2	u_l_colo_07	Crystal, Silver
+2	u_l_colo_08	Crystal, Orange
+2	u_l_colo_09	Crystal, Viridian
+2	u_l_colo_10	Crystal, Bronze
+2	u_l_crys_01	Crystal, Adegan
+2	u_l_crys_02	Crystal, Rubat
+2	u_l_crys_03	Crystal, Ruusan
+2	u_l_crys_04	Crystal, Nextor
+2	u_l_crys_05	Crystal, Dragite
+2	u_l_crys_06	Crystal, Firkrann
+2	u_l_crys_07	Crystal, Phond
+2	u_l_crys_08	Crystal, Bondar
+2	u_l_crys_09	Crystal, Velmorite
+2	u_l_crys_10	Crystal, Sigil
+2	u_l_crys_11	Crystal, Jenruax
+2	u_l_crys_12	Crystal, Kasha
+2	u_l_crys_13	Crystal, Opila
+2	u_l_crys_14	Crystal, Eralam
+2	u_l_crys_15	Crystal, Stygium
+2	u_l_crys_16	Crystal, Damind
+2	u_l_crys_17	Crystal, Sapith
+2	u_l_crys_18	Crystal, Pontite
+2	u_l_crys_19	Crystal, Upari
+2	u_l_crys_20	Ultima-pearl
+2	u_l_crys_21	Crystal, Solari
+2	u_l_crys_21x	Crystal, Qixoni
+2	u_l_crys_22	Lorrdian Gemstone
+2	u_l_crys_23	Barab Ore Ingot
+2	u_l_crys_24	Ankarres Sapphire
+2	u_l_crys_25	Crystal, Kaiburr
+2	u_l_crys_x23	Crystal, Hurrikaine
+2	u_l_emit_01	Deflection Emitter
+2	u_l_emit_02	Disrupting Emitter
+2	u_l_emit_03	Crude Phobium Emitter
+2	u_l_emit_04	Fencing Emitter
+2	u_l_emit_05	Improved Deflection Emitter
+2	u_l_emit_06	Advanced Disrupting Emitter
+2	u_l_emit_07	Synthesized Phobium Emitter
+2	u_l_emit_08	Improved Fencing Emitter
+2	u_l_emit_09	Expert Deflection Emitter
+2	u_l_emit_10	Superior Disrupting Emitter
+2	u_l_emit_11	Phobium Alloy Emitter
+2	u_l_emit_12	Expert Fencing Emitter
+2	u_l_emit_13	Refined Phobium Emitter
+2	u_l_lens_01	Synthesized Kunda Lens
+2	u_l_lens_02	Dragite Lens
+2	u_l_lens_03	Synthesized Byrothsis Lens
+2	u_l_lens_04	Beam Gem Lens
+2	u_l_lens_05	Vibration Lens
+2	u_l_lens_06	Pure Kunda Lens
+2	u_l_lens_07	Adegan Lens
+2	u_l_lens_08	Pure Byrothsis Lens
+2	u_l_lens_09	Improved Beam Gem Lens
+2	u_l_lens_10	Improved Vibration Lens
+2	u_l_lens_11	Ossus Dueling Lens
+2	u_l_lens_12	Pontite Lens
+2	u_l_lens_13	Enhanced Byrothsis Lens
+2	u_m_cell_01	Ion Cell
+2	u_m_cell_02	Vibration Cell
+2	u_m_cell_03	Enhanced Energy Cell
+2	u_m_cell_04	Sonic Discharge Cell
+2	u_m_cell_05	Ion Cell Mark II
+2	u_m_cell_06	Vibration Cell Mark II
+2	u_m_cell_07	Enhanced Energy Cell Mark II
+2	u_m_cell_08	Sonic Discharge Cell Mark II
+2	u_m_cell_09	Ion Cell Mark III
+2	u_m_cell_10	Vibration Cell Mark III
+2	u_m_cell_11	Enhanced Energy Cell Mark III
+2	u_m_cell_12	Sonic Discharge Cell Mark III
+2	u_m_cell_13	Ion Cell Mark IV
+2	u_m_cell_14	Vibration Cell Mark IV
+2	u_m_cell_15	Enhanced Energy Cell Mark IV
+2	u_m_edge_01	Mild Devaronian Edge
+2	u_m_edge_02	Basic Ionite Edge
+2	u_m_edge_03	Basic Mullinine Edge
+2	u_m_edge_04	Basic Neutronium Edge
+2	u_m_edge_05	Moderate Devaronian Edge
+2	u_m_edge_06	Improved Ionite Edge
+2	u_m_edge_07	Improved Mullinine Edge
+2	u_m_edge_08	Improved Neutronium Edge
+2	u_m_edge_09	Severe Devaronian Edge
+2	u_m_edge_10	Superior Ionite Edge
+2	u_m_edge_11	Superior Mullinine Edge
+2	u_m_edge_12	Superior Neutronium Edge
+2	u_m_edge_13	Deadly Devaronian Edge
+2	u_m_edge_14	Quadranium Edge
+2	u_m_edge_15	Ostrine Edge
+2	u_m_grip_01	Agrinium Grip
+2	u_m_grip_02	Contoured Grip
+2	u_m_grip_03	Zabrak Grip
+2	u_m_grip_04	Basket Hilt
+2	u_m_grip_05	Nagai Grip
+2	u_m_grip_06	Advanced Agrinium Grip
+2	u_m_grip_07	Advanced Contoured Grip
+2	u_m_grip_08	Advanced Zabrak Grip
+2	u_m_grip_09	Advanced Basket Hilt
+2	u_m_grip_10	Advanced Nagai Grip
+2	u_m_grip_11	Superior Agrinium Grip
+2	u_m_grip_12	Superior Contoured Grip
+2	u_m_grip_13	Superior Zabrak Grip
+2	u_m_grip_14	Superior Basket Hilt
+2	u_m_grip_15	Superior Nagai Grip
+2	u_r_firi_01	Broadening Chamber Mark I
+2	u_r_firi_02	Amplifying Chamber Mark I
+2	u_r_firi_03	Precision Chamber Mark I
+2	u_r_firi_04	Beam Splitter Mark I
+2	u_r_firi_05	Mandalorian Chamber Mark I
+2	u_r_firi_06	Broadened Chamber Mark II
+2	u_r_firi_07	Amplifying Chamber Mark II
+2	u_r_firi_08	Precision Chamber Mark II
+2	u_r_firi_09	Beam Splitter Mark II
+2	u_r_firi_10	Mandalorian Chamber Mark II
+2	u_r_firi_11	Broadened Chamber Mark III
+2	u_r_firi_12	Amplifying Chamber Mark III
+2	u_r_firi_13	Precision Chamber Mark III
+2	u_r_firi_14	Beam Splitter Mark III
+2	u_r_firi_15	Mandalorian Chamber Mark III
+2	u_r_powe_01	Ion Charger Mark I
+2	u_r_powe_02	Power Pulsator Mark I
+2	u_r_powe_03	Basic Rylith Power Cell
+2	u_r_powe_04	Ion Charger Mark II
+2	u_r_powe_05	Power Pulsator Mark II
+2	u_r_powe_06	Standard Rylith Power Cell
+2	u_r_powe_07	Ion Charger Mark III
+2	u_r_powe_08	Power Pulsator Mark III
+2	u_r_powe_09	Advanced Rylith Power Cell
+2	u_r_powe_10	Ion Charger Mark IV
+2	u_r_powe_11	Power Pulsator Mark IV
+2	u_r_powe_12	Superior Rylith Power Cell
+2	u_r_powe_13	Ion Charger Mark V
+2	u_r_powe_14	Power Pulsator Mark V
+2	u_r_powe_15	Pure Rylith Power Cell
+2	u_r_targ_01	Pinpoint Scope Mark I
+2	u_r_targ_02	Accuracy Scope Mark I
+2	u_r_targ_03	Targeting Scope Mark I
+2	u_r_targ_04	Crippling Scope Mark I
+2	u_r_targ_05	Pinpoint Scope Mark II
+2	u_r_targ_06	Accuracy Scope Mark II
+2	u_r_targ_07	Targeting Scope Mark II
+2	u_r_targ_08	Crippling Scope Mark II
+2	u_r_targ_09	Pinpoint Scope Mark III
+2	u_r_targ_10	Accuracy Scope Mark III
+2	u_r_targ_11	Targeting Scope Mark III
+2	u_r_targ_12	Crippling Scope Mark III
+2	u_r_targ_13	Pinpoint Scope Mark IV
+2	u_r_targ_14	Accuracy Scope Mark IV
+2	u_r_targ_15	Targeting Scope Mark IV
+2	vibrocutter	Vibrocutter
+2	w_blaste_01	Blaster Pistol
+2	w_blaste_02	Ion Blaster
+2	w_blaste_03	Field Survival Pistol
+2	w_blaste_04	Sonic Pistol
+2	w_blaste_05	Disruptor Pistol
+2	w_blaste_06	Heavy Blaster
+2	w_blaste_07	Scout Enforcer
+2	w_blaste_08	Systech Aural Blaster
+2	w_blaste_09	Republic Blaster
+2	w_blaste_10	Aratech Droid Oxidizer
+2	w_blaste_11	Arkanian Heavy Pistol
+2	w_blaste_12	Mandalorian Blaster
+2	w_blaste_13	Systech Static Blaster
+2	w_blaste_14	Arkanian Sonic Blaster
+2	w_blaste_15	Sith Disruptor
+2	w_blaste_16	Mandalorian Heavy Blaster
+2	w_blaste_17	Heavy Sonic Blaster
+2	w_blaste_18	Watchman Blaster
+2	w_blaste_19	Zabrak Blaster Pistol
+2	w_blaste_20	Mandalorian Ripper
+2	w_blaste_21	Aratech Ionmaster
+2	w_blaste_22	Onasi Blaster
+2	w_blaste_23	Dashade Sonic Blaster
+2	w_blaste_24	Zabrak Heavy Blaster
+2	w_blaste_25	Systech Electric Blaster
+2	w_blaste_26	Micro-Pulse Blaster
+2	w_blaste_27	Elite Watchman Blaster
+2	w_blaste_28	Mandalorian Disintegrator
+2	w_blaste_29	Dashade Sonic Disruptor
+2	w_blaste_30	Freedon Nadd's Blaster
+2	w_blaste_x05	Luxa's Disruptor
+2	w_blaste_x20	Remote's Blaster
+2	w_brifle_01	Blaster Carbine
+2	w_brifle_02	Ion Carbine
+2	w_brifle_03	Sonic Carbine
+2	w_brifle_04	Blaster Rifle
+2	w_brifle_05	Bowcaster
+2	w_brifle_06	Repeating Blaster Carbine
+2	w_brifle_07	Ion Rifle
+2	w_brifle_08	Disruptor Carbine
+2	w_brifle_09	Sonic Rifle
+2	w_brifle_10	Repeating Blaster Rifle
+2	w_brifle_11	War Bowcaster
+2	w_brifle_12	Arkanian Blaster Rifle
+2	w_brifle_13	Disruptor Rifle
+2	w_brifle_14	Argazdan Riot Buster
+2	w_brifle_15	Bothan Droid Disruptor
+2	w_brifle_16	Combat Enforcer
+2	w_brifle_17	Heavy Repeating Carbine
+2	w_brifle_18	Plasma Projector
+2	w_brifle_19	Mandalorian Assault Rifle
+2	w_brifle_20	Verpine Droid Disruptor
+2	w_brifle_21	Ceremonial Bowcaster
+2	w_brifle_22	Heavy Repeating Rifle
+2	w_brifle_23	Charric
+2	w_brifle_24	Zabrak Blaster Carbine
+2	w_brifle_25	Slavemaster Stun Carbine
+2	w_brifle_26	Onderon Repeating Carbine
+2	w_brifle_27	Sonic Disruptor
+2	w_brifle_28	Mandalorian Heavy Repeater
+2	w_brifle_29	Verpine Droid Disintegrator
+2	w_brifle_30	Zersium Rifle
+2	w_drink_01	Drink In Hand
+2	w_emptyhnd_01	Empty Hand
+2	w_ls_x01	Visas Marr's Lightsaber
+2	w_melee_01	Short Sword
+2	w_melee_02	Long Sword
+2	w_melee_03	Energy Baton
+2	w_melee_04	Quarterstaff
+2	w_melee_05	Vibroblade
+2	w_melee_06	Vibrosword
+2	w_melee_07	Double-Bladed Sword
+2	w_melee_08	Exchange Negotiator
+2	w_melee_09	Gamorrean War Axe
+2	w_melee_10	Zabrak Vibroblade
+2	w_melee_11	Rodian Blade
+2	w_melee_12	Sith War Sword
+2	w_melee_13	Trandoshan Sword
+2	w_melee_14	Force Pike
+2	w_melee_15	Vibro Double-Blade
+2	w_melee_16	Gamorrean Cleaver
+2	w_melee_17	Rodian Death Blade
+2	w_melee_18	Gand Silencer
+2	w_melee_19	Ryyk Blade
+2	w_melee_20	Trandoshan Double-Blade
+2	w_melee_21	Echani Vibrosword
+2	w_melee_22	Sith Tremor Sword
+2	w_melee_23	Gand Shockstaff
+2	w_melee_24	Shyarn
+2	w_melee_25	Arg'garok
+2	w_melee_26	Geonosian Electro-Staff
+2	w_melee_27	Tehk'la Blade
+2	w_melee_28	Zhaboka
+2	w_melee_29	Gand Discharger
+2	w_melee_30	Freyyr's Warblade
+2	w_melee_x01	Handmaiden's Staff
+2	w_melee_x02	Twi'lek Spinning Blade
+2	w_melee_x03	Twi'lek Spinning Blade
+2	w_melee_x12	Ludo Kressh's War Sword
+2	w_pazaak_01	Pazaak Cards In Hand
+2	w_rocket_01	Explosive Rocket
+2	w_rocket_02	Tranquilizer Dart
+2	w_rocket_03	Buster Rocket
+2	w_rocket_04	Kyber Dart
+2	w_rocket_05	Plasma Rocket
+2	w_rocket_06	Poison Rocket
+2	w_rocket_07	Poison Dart
+2	w_rocket_08	Piercing Dart
+2	w_rocket_09	Paralysis Dart
+2	w_rocket_10	Ion Rocket
+2	w_rocket_11	Concussion Rocket
+2	w_sls_x02	Freedon Nadd's Short Lightsaber
