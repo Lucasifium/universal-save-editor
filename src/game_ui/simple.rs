@@ -906,6 +906,12 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     Some(Value::Object(o)) if !o.keys().any(|k| k.starts_with('@')) && o.values().any(Value::is_object) => {
                         o.iter().filter(|(_, v)| v.is_object()).map(|(k, _)| (k.replace('~', "~0").replace('/', "~1"), k.clone())).collect()
                     }
+                    // Records that are plain lists, each with a number and a known name (Dark Deity).
+                    Some(Value::Object(o)) if !t.names.is_empty() && !o.is_empty() && o.values().all(Value::is_array) => {
+                        let mut keys: Vec<&String> = o.keys().collect();
+                        keys.sort_by_key(|k| k.parse::<u32>().unwrap_or(u32::MAX));
+                        keys.into_iter().map(|k| (k.replace('~', "~0").replace('/', "~1"), k.clone())).collect()
+                    }
                     // A lone XML element (one hired crew member) is a single row.
                     Some(Value::Object(o)) if o.keys().any(|k| k.starts_with('@')) => vec![(String::new(), String::new())],
                     _ => Vec::new(),

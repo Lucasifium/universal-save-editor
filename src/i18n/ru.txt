@@ -747,6 +747,260 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# data/games, indies 21
+
+<name>.bin from Documents\\Endless Space\\Save. The Dust in the treasury. Close the game first.
+= <name>.bin из Documents\Endless Space\Save. Запас Dust в казне. Сначала закройте игру.
+
+<name>.json (one file per save) from AppData\\LocalLow\\Play2ChillSA\\RallyMechanicSimulator\\Saves. Money, level, experience and fame. Close the game first.
+= <name>.json (one file per save) из AppData\LocalLow\Play2ChillSA\RallyMechanicSimulator\Saves. Деньги, уровень, опыт и слава. Сначала закройте игру.
+
+<name>.lua (one file per save, named after it) from AppData\\LocalLow\\MASSDMG\\Halcyon6LSE. Crew, materials, fuel, dark matter and drones, and the experience and skill points of officers and ships. Close the game first.
+= <name>.lua (один файл на каждое сохранение с его именем) из AppData\LocalLow\MASSDMG\Halcyon6LSE. Экипаж, материалы, топливо, тёмная материя и дроны, а также опыт и очки навыков офицеров и кораблей. Сначала закройте игру.
+
+<name>.sav (one file per save, named after it) from %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards 2\\<number>\\Save. The money of the party. Close the game first.
+= <name>.sav (один файл на каждое сохранение с его именем) из %LOCALAPPDATA%\Daedalic Entertainment GmbH\Blackguards 2\<number>\Save. Деньги отряда. Сначала закройте игру.
+
+AKQ Save 1.sav (one file per slot) from %LOCALAPPDATA%\\AKnightsQuest\\Saved\\SaveGames. Gold, health and keys. Close the game first.
+= AKQ Save 1.sav (по файлу на слот) из %LOCALAPPDATA%\AKnightsQuest\Saved\SaveGames. Золото, здоровье и ключи. Сначала закройте игру.
+
+AppData\\LocalLow\\Duke of alpha centauri\\Duke of alpha centauri
+= AppData\\LocalLow\\Duke of alpha centauri\\Duke of alpha centauri
+
+Best time (seconds)
+= Лучшее время (секунды)
+
+Commandos
+= Отряды
+
+Corruption points
+= Очки коррупции
+
+Dark matter
+= Тёмная материя
+
+Darkness unlocked
+= Открытая тьма
+
+Drones
+= Дроны
+
+Drug points
+= Очки наркотиков
+
+Dungeon runs
+= Походы в подземелья
+
+Earthlock_Save_<time>.efom from AppData\\LocalLow\\Snowcastle Games\\Earthlock. Money and the level of everyone in the party. Close the game first.
+= Earthlock_Save_<time>.efom из AppData\LocalLow\Snowcastle Games\Earthlock. Деньги и уровень каждого в отряде. Сначала закройте игру.
+
+Experience multiplier
+= Множитель опыта
+
+Fights won
+= Выигранные бои
+
+Fists
+= Кулаки
+
+Game screen: Hegemony credits, wins, deaths, chests opened and play time
+= Экран игры: кредиты Гегемонии, победы, смерти, открытые сундуки и время игры
+
+Game screen: coins, the turn, and the upgrades of each commander
+= Экран игры: монеты, ход и улучшения каждого командира
+
+Game screen: credits, energy, and the experience, health and ability points of the crew
+= Экран игры: кредиты, энергия, а также опыт, здоровье и очки способностей экипажа
+
+Game screen: crew, materials, fuel, dark matter and drones, and the experience and skill points of officers and ships
+= Экран игры: экипаж, материалы, топливо, тёмная материя и дроны, а также опыт и очки навыков офицеров и кораблей
+
+Game screen: diamonds
+= Экран игры: алмазы
+
+Game screen: experience, hull, shield and weapon damage
+= Экран игры: опыт, корпус, щит и урон оружия
+
+Game screen: experience, level and kilometres driven
+= Экран игры: опыт, уровень и пройденные километры
+
+Game screen: glory, and what each hero has done
+= Экран игры: слава и достижения каждого героя
+
+Game screen: gold, and the level, experience and health of every character
+= Экран игры: золото, а также уровень, опыт и здоровье каждого персонажа
+
+Game screen: gold, health and keys
+= Экран игры: золото, здоровье и ключи
+
+Game screen: level, experience, and how fast you get hungry, thirsty and tired
+= Экран игры: уровень, опыт и скорость, с которой растут голод, жажда и усталость
+
+Game screen: money and the level of everyone in the party
+= Экран игры: деньги и уровень каждого в отряде
+
+Game screen: money, day, level and experience
+= Экран игры: деньги, день, уровень и опыт
+
+Game screen: money, level and experience
+= Экран игры: деньги, уровень и опыт
+
+Game screen: money, level, experience and fame
+= Экран игры: деньги, уровень, опыт и слава
+
+Game screen: scrap, Neo-N and commandos of the current run
+= Экран игры: лом, Neo-N и отряды текущего забега
+
+Game screen: souls and the darkness level unlocked
+= Экран игры: души и открытый уровень тьмы
+
+Game screen: souls, level and runs of every save slot
+= Экран игры: души, уровень и число забегов в каждой ячейке
+
+Game screen: tablets, manuscripts and the level of every weapon and style
+= Экран игры: таблички, рукописи и уровень каждого оружия и стиля
+
+Game screen: the Dust in the treasury
+= Экран игры: запас Dust в казне
+
+Game screen: the medals of the adventure and of the space adventure
+= Экран игры: медали приключения и космического приключения
+
+Game screen: the money of the party
+= Экран игры: деньги отряда
+
+Game screen: upgrade points, and which levels are completed
+= Экран игры: очки улучшений и пройденные уровни
+
+Game screen: water, the fire, the day and everything in the inventory
+= Экран игры: вода, огонь, день и весь инвентарь
+
+Game screen: which levels are open and completed, and the best time of each
+= Экран игры: какие уровни открыты и пройдены, и лучшее время каждого
+
+Glory earned
+= Заработанная слава
+
+Hats bought
+= Куплено шляп
+
+Hull repair rate
+= Скорость ремонта корпуса
+
+Kao_Save.sav from %LOCALAPPDATA%\\KaoDRMFree\\Saved\\SaveGames. Diamonds. Close the game first.
+= Kao_Save.sav из %LOCALAPPDATA%\KaoDRMFree\Saved\SaveGames. Алмазы. Сначала закройте игру.
+
+Kicks
+= Удары ногами
+
+Kilometres driven
+= Пройдено километров
+
+Laser bolt damage
+= Урон лазерных зарядов
+
+Laser damage
+= Урон лазера
+
+Manuscripts
+= Рукописи
+
+Maximum hull
+= Максимум корпуса
+
+Maximum shield
+= Максимум щита
+
+Monk
+= Монах
+
+Mothership
+= Базовый корабль
+
+Mystic points
+= Очки мистики
+
+Neo-N
+= Neo-N
+
+Plane uses left
+= Осталось использований самолёта
+
+Plasma damage
+= Урон плазмы
+
+Plasma weapons
+= Плазменное оружие
+
+Player.sav from %LOCALAPPDATA%\\ofAshAndSteel\\Saved\\SaveGames\\Slot_<N>. Level, experience, and how fast you get hungry, thirsty and tired. Close the game first.
+= Player.sav из %LOCALAPPDATA%\ofAshAndSteel\Saved\SaveGames\Slot_<N>. Уровень, опыт и скорость, с которой растут голод, жажда и усталость. Сначала закройте игру.
+
+PlayerUpgrades.json from AppData\\LocalLow\\Duke of alpha centauri\\Duke of alpha centauri. Experience, hull, shield and weapon damage. Close the game first.
+= PlayerUpgrades.json из AppData\LocalLow\Duke of alpha centauri\Duke of alpha centauri. Опыт, корпус, щит и урон оружия. Сначала закройте игру.
+
+Save<N>.ini (one file per slot) from %LOCALAPPDATA%\\Dark_Deity. Gold, and the level, experience and health of every character. Close the game first.
+= Save<N>.ini (по файлу на слот) из %LOCALAPPDATA%\Dark_Deity. Золото, а также уровень, опыт и здоровье каждого персонажа. Сначала закройте игру.
+
+SaveFile.save from AppData\\LocalLow\\Silly Sloth Studios\\Alien Market Simulator. Money, day, level and experience. Close the game first.
+= SaveFile.save из AppData\LocalLow\Silly Sloth Studios\Alien Market Simulator. Деньги, день, уровень и опыт. Сначала закройте игру.
+
+SaveGame<N>.sav (one file per slot) from %LOCALAPPDATA%\\BusFlipperGame\\Saved\\SaveGames. Money, level and experience. Close the game first.
+= SaveGame<N>.sav (по файлу на слот) из %LOCALAPPDATA%\BusFlipperGame\Saved\SaveGames. Деньги, уровень и опыт. Сначала закройте игру.
+
+SaveInBermuda.sib (one file per profile) from AppData\\LocalLow\\CCCP\\Dead In Bermuda\\Profile<N>. Water, the fire, the day and everything in the inventory. Close the game first.
+= SaveInBermuda.sib (один файл на профиль) из AppData\LocalLow\CCCP\Dead In Bermuda\Profile<N>. Вода, огонь, день и весь инвентарь. Сначала закройте игру.
+
+Save_<N>.json (one file per slot) from AppData\\LocalLow\\Mopeful Games\\Fashion Police Squad. Which levels are open and completed, and the best time of each. Close the game first.
+= Save_<N>.json (по файлу на слот) из AppData\LocalLow\Mopeful Games\Fashion Police Squad. Какие уровни открыты и пройдены, и лучшее время каждого. Сначала закройте игру.
+
+SavedGame_<N>.sav (one file per slot) from AppData\\LocalLow\\Snowhound\\Deep Sky Derelicts. Credits, energy, and the experience, health and ability points of the crew. Close the game first.
+= SavedGame_<N>.sav (по файлу на слот) из AppData\LocalLow\Snowhound\Deep Sky Derelicts. Кредиты, энергия, а также опыт, здоровье и очки способностей экипажа. Сначала закройте игру.
+
+Shield recharge rate
+= Скорость зарядки щита
+
+Slot<A to D>.save from AppData\\LocalLow\\Dodge Roll\\Exit the Gungeon\\<Steam id>. Hegemony credits, wins, deaths, chests opened and play time. Close the game first.
+= Slot<A to D>.save из AppData\LocalLow\Dodge Roll\Exit the Gungeon\<Steam id>. Кредиты Гегемонии, победы, смерти, открытые сундуки и время игры. Сначала закройте игру.
+
+Space medals
+= Космические медали
+
+Stealth points
+= Очки скрытности
+
+Tiredness rate
+= Скорость усталости
+
+Upgrade tablets
+= Таблички улучшений
+
+UpgradesSaveFile.sav from %LOCALAPPDATA%\\Redeemer\\Saved\\SaveGames\\<number>. Tablets, manuscripts and the level of every weapon and style. Close the game first.
+= UpgradesSaveFile.sav из %LOCALAPPDATA%\Redeemer\Saved\SaveGames\<number>. Таблички, рукописи и уровень каждого оружия и стиля. Сначала закройте игру.
+
+campaign - 0 (one file per slot) from AppData\\LocalLow\\Plausible Concept\\Bad North\\Saves. Coins, the turn, and the upgrades of each commander. Close the game first.
+= campaign - 0 (по файлу на слот) из AppData\LocalLow\Plausible Concept\Bad North\Saves. Монеты, ход и улучшения каждого командира. Сначала закройте игру.
+
+game_save.sav from AppData\\LocalLow\\Hunter Studio\\Lost_Castle\\<number>. Souls, level and runs of every save slot. Close the game first.
+= game_save.sav из AppData\LocalLow\Hunter Studio\Lost_Castle\<number>. Души, уровень и число забегов в каждой ячейке. Сначала закройте игру.
+
+gamedata.json from AppData\\LocalLow\\Flanne\\MinutesTillDawn. Souls and the darkness level unlocked. Close the game first.
+= gamedata.json из AppData\LocalLow\Flanne\MinutesTillDawn. Души и открытый уровень тьмы. Сначала закройте игру.
+
+profiles.bin from Steam\\userdata\\<account>\\348510\\remote. Experience, level and kilometres driven. Close the game first.
+= profiles.bin из Steam\userdata\<account>\348510\remote. Опыт, уровень и пройденные километры. Сначала закройте игру.
+
+runb.bow from AppData\\LocalLow\\13AM Games\\RUNBOW. The medals of the adventure and of the space adventure. Close the game first.
+= runb.bow из AppData\LocalLow\13AM Games\RUNBOW. Медали приключения и космического приключения. Сначала закройте игру.
+
+runstate_data (one folder per slot) from AppData\\LocalLow\\Alt Shift\\Crying Suns\\saves\\save<N>. Scrap, Neo-N and commandos of the current run. Close the game first.
+= runstate_data (одна папка на сохранение) из AppData\LocalLow\Alt Shift\Crying Suns\saves\save<N>. Лом, Neo-N и отряды текущего забега. Сначала закройте игру.
+
+savegameSlot<N>.data (one file per slot) from AppData\\LocalLow\\PinoklGames\\PartyHard2\\savegame. Upgrade points, and which levels are completed. Close the game first.
+= savegameSlot<N>.data (one file per slot) из AppData\LocalLow\PinoklGames\PartyHard2\savegame. Очки улучшений и пройденные уровни. Сначала закройте игру.
+
+slot<N>.sav from %APPDATA%\\dungeoneering\\Local Store. Glory, and what each hero has done. Close the game first.
+= slot<N>.sav из %APPDATA%\dungeoneering\Local Store. Слава и достижения каждого героя. Сначала закройте игру.
+
 # data/games, indies 20
 
 <date>.sav (one file per save, named after it) from <game folder>. Money, experience, health, attributes and weapon skills. Close the game first.

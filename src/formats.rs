@@ -1558,8 +1558,17 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             out.extend(STANDARD.encode(zipped).into_bytes());
             out
         }
-        Layer::Header { head, key, .. } => {
+        Layer::Header { head, key, label } => {
             let mut out = head.to_vec();
+            let data = if *label == EXIT_GUNGEON {
+                let bare = unquote_refs(&data);
+                if !refs_hold(&bare) || quote_refs(&bare) != data {
+                    return Err("a value that holds $iref: must be the reference alone and name an object of this save".into());
+                }
+                bare
+            } else {
+                data
+            };
             out.extend(if key.is_empty() { data } else { xor_key(&data, key.as_bytes()) });
             out
         }
@@ -3424,7 +3433,7 @@ const CLICKER_KEY: &str = "7e8bb5a89f2842ac4af01b3b7e228592";
 /// Enter the Gungeon: the text the game itself uses as the key (without its last line feed).
 const GUNGEON_KEY: &str = "Putting in a super basic encryption pass so our saves are a little harder to edit than just opening a text or hex editor.  Need a secret key or some such... so here's some nonsense.";
 
-/// Saves with a plain header and a JSON body: Last Epoch (`EPOCH`) and Enter the Gungeon.
+/// Saves with a plain header and a JSON body: Last Epoch (`EPOCH`), Enter and Exit the Gungeon.
 fn peel_header(data: &[u8]) -> Option<(Vec<u8>, &'static str, &'static str, Vec<u8>)> {
     if let Some(body) = data.strip_prefix(b"EPOCH") {
         if std::str::from_utf8(body).is_ok_and(|t| parse_json(t.trim()).is_some()) {
@@ -3437,8 +3446,66 @@ fn peel_header(data: &[u8]) -> Option<(Vec<u8>, &'static str, &'static str, Vec<
         if std::str::from_utf8(&plain).is_ok_and(|t| parse_json(t.trim()).is_some()) {
             return Some((data[..at].to_vec(), GUNGEON_KEY, "Enter the Gungeon save (XOR with the game's key)", plain));
         }
+        // Exit the Gungeon points at an earlier object with a bare `$iref:9`.
+        let quoted = quote_refs(&plain);
+        if quoted.len() > plain.len()
+            && unquote_refs(&quoted) == plain
+            && std::str::from_utf8(&quoted).is_ok_and(|t| parse_json(t.trim()).is_some())
+        {
+            return Some((data[..at].to_vec(), GUNGEON_KEY, EXIT_GUNGEON, quoted));
+        }
     }
     None
+}
+
+const EXIT_GUNGEON: &str = "Exit the Gungeon save (XOR with the game's key)";
+
+/// Puts quotes around every bare `$iref:9`, so the text is plain JSON.
+fn quote_refs(data: &[u8]) -> Vec<u8> {
+    const REF: &[u8] = b" $iref:";
+    let mut out = Vec::with_capacity(data.len() + 256);
+    let mut rest = data;
+    while let Some(at) = memchr::memmem::find(rest, REF) {
+        let digits = rest[at + REF.len()..].iter().take_while(|b| b.is_ascii_digit()).count();
+        let end = at + REF.len() + digits;
+        out.extend_from_slice(&rest[..=at]);
+        out.push(b'"');
+        out.extend_from_slice(&rest[at + 1..end]);
+        out.push(b'"');
+        rest = &rest[end..];
+    }
+    out.extend_from_slice(rest);
+    out
+}
+
+/// Whether every bare `$iref:9` names an object of the save.
+fn refs_hold(data: &[u8]) -> bool {
+    let ids: std::collections::HashSet<&[u8]> = numbers_after(data, b"\"$id\": ").collect();
+    numbers_after(data, b"$iref:").all(|n| ids.contains(n))
+}
+
+fn numbers_after<'a>(data: &'a [u8], name: &'static [u8]) -> impl Iterator<Item = &'a [u8]> {
+    memchr::memmem::find_iter(data, name).map(move |at| {
+        let rest = &data[at + name.len()..];
+        &rest[..rest.iter().take_while(|b| b.is_ascii_digit()).count()]
+    })
+}
+
+/// Takes the quotes of [`quote_refs`] away again.
+fn unquote_refs(data: &[u8]) -> Vec<u8> {
+    const REF: &[u8] = b"\"$iref:";
+    let mut out = Vec::with_capacity(data.len());
+    let mut rest = data;
+    while let Some(at) = memchr::memmem::find(rest, REF) {
+        let digits = rest[at + REF.len()..].iter().take_while(|b| b.is_ascii_digit()).count();
+        let end = at + REF.len() + digits;
+        out.extend_from_slice(&rest[..at]);
+        let quoted = digits > 0 && rest.get(end) == Some(&b'"');
+        out.extend_from_slice(&rest[at + usize::from(quoted)..end]);
+        rest = &rest[end + usize::from(quoted)..];
+    }
+    out.extend_from_slice(rest);
+    out
 }
 
 fn xor_key(data: &[u8], key: &[u8]) -> Vec<u8> {
@@ -5310,6 +5377,26 @@ mod second_look_tests {
         let json = format!("{{\"gold\":250,\"note\":\"{}\"}}", "x".repeat(90));
         let d = unchanged(format!("v2|{}", b64(json.as_bytes())).as_bytes());
         assert!(matches!((&d.layers[..], &d.content), ([Layer::Base64Text { .. }], Content::Json { .. })));
+    }
+
+    #[test]
+    fn exit_the_gungeon_keeps_its_bare_references() {
+        let json = "{\r\n\"$id\": 9,\r\n\"m_metaCurrency\": 12,\r\n\"comparer\": $iref:9\r\n}";
+        let make = |s: &str| [b"version: 0\n".to_vec(), xor_key(s.as_bytes(), GUNGEON_KEY.as_bytes())].concat();
+        let d = unchanged(&make(json));
+        let Content::Json { value, .. } = &d.content else { panic!("not JSON") };
+        assert_eq!(value["comparer"], "$iref:9");
+        let mut wrong = value.clone();
+        wrong["comparer"] = "$iref:8".into();
+        let mut inside = value.clone();
+        inside["m_metaCurrency"] = "about $iref:9".into();
+        let Content::Json { layout, .. } = &d.content else { panic!("not JSON") };
+        for value in [wrong, inside] {
+            assert!(encode(&d.layers, &Content::Json { value, layout: layout.clone() }).is_err());
+        }
+        // A text that already looks like a quoted reference can't be told apart afterwards.
+        let odd = json.replace("12", "\"$iref:4\"");
+        assert!(!matches!(decode(&make(&odd)).content, Content::Json { .. }));
     }
 
     #[test]

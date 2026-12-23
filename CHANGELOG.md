@@ -421,6 +421,32 @@
 - Mars: War Logs: new screen for serum, experience, ammunition, potions and crafting parts.
 - Bound by Flame: new screen for gold, experience, potions, ammunition and crafting parts.
 - The Technomancer: new screen for serum, experience of the hero and the companions, potions and crafting parts.
+- 20 Minutes Till Dawn: new screen for souls and the darkness level unlocked.
+- A Knight's Quest: new screen for gold, health and keys.
+- Alien Market Simulator: new screen for money, day, level and experience.
+- Autobahn Police Simulator: new screen for experience, level and kilometres driven.
+- Bad North: new screen for coins, the turn, and the upgrades of each commander.
+- Blackguards 2: new screen for the money of the party.
+- Bus Flipper: Renovator Simulator: new screen for money, level and experience.
+- Crying Suns: new screen for scrap, Neo-N and commandos of the current run.
+- Dark Deity: new screen for gold, and the level, experience and health of every character.
+- Dead in Bermuda: new screen for water, the fire, the day and everything in the inventory.
+- Deep Sky Derelicts: new screen for credits, energy, and the experience, health and ability points of the crew.
+- Duke of Alpha Centauri: new screen for experience, hull, shield and weapon damage.
+- Endless Space: new screen for the Dust in the treasury.
+- Earthlock: new screen for money and the level of everyone in the party.
+- Exit the Gungeon: new screen for Hegemony credits, wins, deaths, chests opened and play time.
+- Fashion Police Squad: new screen to open and complete levels, with the best time of each.
+- Guild of Dungeoneering: new screen for glory and the record of every hero.
+- Halcyon 6: Starbase Commander: new screen for crew, materials, fuel, dark matter and drones, and the experience and skill points of officers and ships.
+- Kao the Kangaroo: new screen for diamonds.
+- LEGO Marvel's Avengers: the stud wallet.
+- Lost Castle: new screen for souls, level and runs of every save slot.
+- Of Ash and Steel: new screen for level, experience, and how fast you get hungry, thirsty and tired.
+- Party Hard 2: new screen for upgrade points, and which levels are completed.
+- Rally Mechanic Simulator: new screen for money, level, experience and fame.
+- Redeemer: new screen for tablets, manuscripts and the level of every weapon and style.
+- Runbow: new screen for the medals of the adventure and of the space adventure.
 
 ## 0.9.16
 

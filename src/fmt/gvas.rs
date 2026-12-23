@@ -1727,6 +1727,48 @@ pub fn parse_bare(d: &[u8]) -> Result<TreeDoc, String> {
     Ok(document(p, props, name.to_string(), Arc::new(d.to_vec()), None, None))
 }
 
+/// `Player.sav` of the Easy Multi Save plugin (Of Ash and Steel): the size of all that follows,
+/// where the player stands and looks, the player's property list behind its size, then the
+/// character's components (a name with every letter moved down by one, a transform, the size and
+/// the property list) and the name of the level.
+pub fn parse_multi_save(d: &[u8]) -> Result<TreeDoc, String> {
+    const PLACE: usize = 44;
+    const TRANSFORM: usize = 40;
+    let bad = || "not an Easy Multi Save player".to_string();
+    if d.len() < 128 || d.len() > 1 << 26 || u32::from_le_bytes([d[0], d[1], d[2], d[3]]) as usize != d.len() - 4 {
+        return Err(bad());
+    }
+    let stopped = std::cell::Cell::new(None);
+    let mut p = P::new(d, 4 + PLACE, &stopped);
+    fn part(p: &mut P, ptr: &str) -> Result<Map<String, Value>, String> {
+        let at = p.pos;
+        let end = usize::try_from(p.i32()?).ok().and_then(|n| p.pos.checked_add(n)).filter(|&e| e <= p.d.len());
+        let end = end.ok_or("a part runs past the end")?;
+        let props = p.props(ptr, &[0, at], Some(end))?;
+        // Four zeros can follow the list.
+        if end < p.pos || end - p.pos > 4 || p.d[p.pos..end].iter().any(|&b| b != 0) {
+            return Err("unexpected data after properties".into());
+        }
+        p.pos = end;
+        Ok(props)
+    }
+    let mut view = part(&mut p, "")?;
+    for _ in 0..p.count()? {
+        let n = p.count()?;
+        let name: String = p.take(n)?.iter().map(|&b| char::from(b.wrapping_add(1))).collect();
+        if name.is_empty() || name.len() > 256 || view.contains_key(&name) {
+            return Err(bad());
+        }
+        p.take(TRANSFORM)?;
+        let props = part(&mut p, &child("", &name))?;
+        view.insert(name, Value::Object(props));
+    }
+    if p.take(8)? != [0; 8] || !p.fstring()?.starts_with('/') || p.pos != d.len() {
+        return Err(bad());
+    }
+    Ok(document(p, view, "Easy Multi Save player".to_string(), Arc::new(d.to_vec()), None, None))
+}
+
 /// `tail_ok`: bytes after the properties (Maneater's world actors) are kept as they are.
 fn parse_as_magic(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: bool, own: Option<&Arc<Vec<u8>>>) -> Result<TreeDoc, String> {
     let stopped = std::cell::Cell::new(None);
@@ -1868,6 +1910,41 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
 pub(crate) mod tests {
     use super::*;
     use crate::fmt::gvas_items::{LIES_OF_P, LIES_OF_P_ADD};
+
+    #[test]
+    fn easy_multi_save_player() {
+        let ints = |list: &[(&str, i32)]| {
+            let mut v: Vec<u8> = list.iter().flat_map(|(n, x)| prop(n, "IntProperty", &[], &x.to_le_bytes(), false)).collect();
+            v.extend(prop("Title", "StrProperty", &[], &fs("Ada"), false));
+            v.extend(fs("None"));
+            v
+        };
+        let sized = |v: Vec<u8>| [&(v.len() as u32).to_le_bytes()[..], &v].concat();
+        let me = sized([ints(&[("CrimeRate", 7)]), vec![0; 4]].concat());
+        let part = |name: &str, v: Vec<u8>| [sized(name.as_bytes().to_vec()), vec![9; 40], sized(v)].concat();
+        let body = [
+            vec![5; 44], me, 2u32.to_le_bytes().to_vec(),
+            part("Kdudk", ints(&[("Current Level", 3)])), part("Rs`sr", ints(&[("Rank", 1)])),
+            vec![0; 8], fs("/Game/Maps/World"),
+        ]
+        .concat();
+        let d = sized(body);
+        let mut t = parse_multi_save(&d).unwrap();
+        assert_eq!((&t.view["CrimeRate"], &t.view["Level"]["Current Level"], &t.view["Stats"]["Rank"]), (&json!(7), &json!(3), &json!(1)));
+        assert_eq!(t.to_bytes().unwrap(), d);
+        t.set("/Level/Current Level", json!(50)).unwrap();
+        t.set("/Level/Title", json!("Ada Lovelace")).unwrap();
+        let out = t.to_bytes().unwrap();
+        let back = parse_multi_save(&out).unwrap();
+        assert_eq!((out.len(), &back.view["Level"]["Current Level"], &back.view["Level"]["Title"]), (d.len() + 9, &json!(50), &json!("Ada Lovelace")));
+        assert_eq!(back.view["Stats"], t.view["Stats"]);
+        for i in 0..d.len() {
+            assert!(parse_multi_save(&d[..i]).is_err());
+            let mut bad = d.clone();
+            bad[i] ^= 0x41;
+            let _ = parse_multi_save(&bad);
+        }
+    }
 
     /// Doubling this length wraps to nothing where a size has 32 bits, as it does in a browser.
     #[test]
