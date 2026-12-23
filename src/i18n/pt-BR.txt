@@ -55778,3 +55778,42 @@ WayneTech Chips
 = Chips WayneTech
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = Tela do jogo: studs, chips WayneTech e tempo de jogo; a criptografia é resolvida para você e todo o resto está na Árvore.
+
+Lara
+= Lara
+
+Unspent dragon skill points
+= Pontos de habilidade de dragão não gastos
+
+inv.b0 from the save's folder. The gold your hero carries, up to 32,767. Carry some gold before you save. Experience and attributes are in data.000, in the same folder. Close the game first.
+= inv.b0 da pasta do save. O ouro que seu herói carrega, até 32.767. Carregue um pouco de ouro antes de salvar. A experiência e os atributos ficam em data.000, na mesma pasta. Feche o jogo antes.
+
+data.000 from the save's folder. Experience and attributes. Gold is in inv.b0, in the same folder. Close the game first.
+= data.000 da pasta do save. Experiência e atributos. O ouro fica em inv.b0, na mesma pasta. Feche o jogo antes.
+
+savegame<NN>.dxg from the Savegames folder. Gold, experience, unspent points and attributes. Close the game first.
+= savegame<NN>.dxg da pasta Savegames. Ouro, experiência, pontos não gastos e atributos. Feche o jogo antes.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, salvage and the ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= save<n>.dat, lastcamp.dat ou lastauto.dat da pasta do jogo no Steam. Experiência, pontos de habilidade, sucata e a munição que Lara carrega. Desative o Steam Cloud para o jogo e feche-o antes.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, Byzantine coins, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= save<n>.dat, lastcamp.dat ou lastauto.dat da pasta do jogo no Steam. Experiência, pontos de habilidade, moedas bizantinas e os materiais e a munição que Lara carrega. Desative o Steam Cloud para o jogo e feche-o antes.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, gold pieces, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= save<n>.dat, lastcamp.dat ou lastauto.dat da pasta do jogo no Steam. Experiência, pontos de habilidade, peças de ouro e os materiais e a munição que Lara carrega. Desative o Steam Cloud para o jogo e feche-o antes.
+
+Game screen: gold, experience, unspent attribute and skill points, and the five attributes
+= Tela do jogo: ouro, experiência, pontos de atributo e de habilidade não gastos e os cinco atributos
+
+Game screen: experience and attributes, and the gold your hero carries
+= Tela do jogo: experiência e atributos, e o ouro que seu herói carrega
+
+Game screen: experience, skill points, salvage and ammo
+= Tela do jogo: experiência, pontos de habilidade, sucata e munição
+
+Game screen: experience, skill points, Byzantine coins, materials and ammo
+= Tela do jogo: experiência, pontos de habilidade, moedas bizantinas, materiais e munição
+
+Game screen: experience, skill points, gold pieces, materials and ammo
+= Tela do jogo: experiência, pontos de habilidade, peças de ouro, materiais e munição

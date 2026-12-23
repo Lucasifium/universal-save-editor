@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Rise of the Tomb Raider: new screen for experience, skill points, Byzantine coins, materials and ammo.
+- Shadow of the Tomb Raider: new screen for experience, skill points, gold pieces, materials and ammo.
+- Tomb Raider (2013): new screen for experience, skill points, salvage and ammo.
+- Divinity II: Developer's Cut: new screen for gold, experience, unspent points and attributes.
+- Divine Divinity: new screens for experience and attributes, and for the gold you carry.
 - Hammerwatch: new screen for each player's class, money, lives, health, mana and potion, the difficulty and the modifiers.
 - Jagged Alliance: new screen for money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in.
 - The Elder Scrolls Adventures: Redguard: new screen for gold, potions and other supplies, and which items Cyrus carries.

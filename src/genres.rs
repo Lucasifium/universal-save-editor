@@ -181,6 +181,8 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Disgaea PC", "strategy"),
     ("Dishonored", "action"),
     ("Dishonored 2 / Death of the Outsider", "action"),
+    ("Divine Divinity", "rpg"),
+    ("Divinity II: Developer's Cut", "rpg"),
     ("Divinity: Original Sin 2 Definitive Edition", "rpg"),
     ("Divinity: Original Sin Enhanced Edition", "rpg"),
     ("Don't Starve", "survival"),

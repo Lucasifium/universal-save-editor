@@ -55759,3 +55759,42 @@ WayneTech Chips
 = 韋恩科技晶片
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = 遊戲畫面：積木幣、韋恩科技晶片和遊戲時間；加密會自動處理，其餘內容都在樹狀檢視中。
+
+Lara
+= 蘿拉
+
+Unspent dragon skill points
+= 未使用的龍技能點
+
+inv.b0 from the save's folder. The gold your hero carries, up to 32,767. Carry some gold before you save. Experience and attributes are in data.000, in the same folder. Close the game first.
+= 存檔資料夾中的 inv.b0。主角攜帶的金幣，最多 32,767。存檔前請先帶上一些金幣。經驗和屬性在同一資料夾的 data.000 中。請先關閉遊戲。
+
+data.000 from the save's folder. Experience and attributes. Gold is in inv.b0, in the same folder. Close the game first.
+= 存檔資料夾中的 data.000。經驗和屬性。金幣在同一資料夾的 inv.b0 中。請先關閉遊戲。
+
+savegame<NN>.dxg from the Savegames folder. Gold, experience, unspent points and attributes. Close the game first.
+= Savegames 資料夾中的 savegame<NN>.dxg。金幣、經驗、未使用的點數和屬性。請先關閉遊戲。
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, salvage and the ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= 遊戲 Steam 資料夾中的 save<n>.dat、lastcamp.dat 或 lastauto.dat。經驗、技能點、廢料以及蘿拉攜帶的彈藥。請關閉該遊戲的 Steam 雲端，並先結束遊戲。
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, Byzantine coins, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= 遊戲 Steam 資料夾中的 save<n>.dat、lastcamp.dat 或 lastauto.dat。經驗、技能點、拜占庭硬幣以及蘿拉攜帶的材料和彈藥。請關閉該遊戲的 Steam 雲端，並先結束遊戲。
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, gold pieces, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= 遊戲 Steam 資料夾中的 save<n>.dat、lastcamp.dat 或 lastauto.dat。經驗、技能點、金幣以及蘿拉攜帶的材料和彈藥。請關閉該遊戲的 Steam 雲端，並先結束遊戲。
+
+Game screen: gold, experience, unspent attribute and skill points, and the five attributes
+= 遊戲畫面：金幣、經驗、未使用的屬性點和技能點，以及五項屬性
+
+Game screen: experience and attributes, and the gold your hero carries
+= 遊戲畫面：經驗和屬性，以及主角攜帶的金幣
+
+Game screen: experience, skill points, salvage and ammo
+= 遊戲畫面：經驗、技能點、廢料和彈藥
+
+Game screen: experience, skill points, Byzantine coins, materials and ammo
+= 遊戲畫面：經驗、技能點、拜占庭硬幣、材料和彈藥
+
+Game screen: experience, skill points, gold pieces, materials and ammo
+= 遊戲畫面：經驗、技能點、金幣、材料和彈藥

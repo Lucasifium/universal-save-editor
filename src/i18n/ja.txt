@@ -55770,3 +55770,42 @@ WayneTech Chips
 = ウェインテックチップ
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = ゲーム画面: スタッド、ウェインテックチップ、プレイ時間。暗号化は自動で処理され、その他はすべてツリーにあります。
+
+Lara
+= ララ
+
+Unspent dragon skill points
+= 未使用のドラゴンスキルポイント
+
+inv.b0 from the save's folder. The gold your hero carries, up to 32,767. Carry some gold before you save. Experience and attributes are in data.000, in the same folder. Close the game first.
+= セーブのフォルダーにある inv.b0。主人公が持っているゴールド（最大 32,767）。セーブする前にゴールドをいくらか持っておいてください。経験値と能力値は同じフォルダーの data.000 にあります。先にゲームを終了してください。
+
+data.000 from the save's folder. Experience and attributes. Gold is in inv.b0, in the same folder. Close the game first.
+= セーブのフォルダーにある data.000。経験値と能力値。ゴールドは同じフォルダーの inv.b0 にあります。先にゲームを終了してください。
+
+savegame<NN>.dxg from the Savegames folder. Gold, experience, unspent points and attributes. Close the game first.
+= Savegames フォルダーの savegame<NN>.dxg。ゴールド、経験値、未使用のポイント、能力値。先にゲームを終了してください。
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, salvage and the ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= ゲームの Steam フォルダーにある save<n>.dat、lastcamp.dat、lastauto.dat。経験値、スキルポイント、スクラップ、ララが持つ弾薬。このゲームの Steam クラウドをオフにし、先にゲームを終了してください。
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, Byzantine coins, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= ゲームの Steam フォルダーにある save<n>.dat、lastcamp.dat、lastauto.dat。経験値、スキルポイント、ビザンティン硬貨、ララが持つ素材と弾薬。このゲームの Steam クラウドをオフにし、先にゲームを終了してください。
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, gold pieces, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= ゲームの Steam フォルダーにある save<n>.dat、lastcamp.dat、lastauto.dat。経験値、スキルポイント、金貨、ララが持つ素材と弾薬。このゲームの Steam クラウドをオフにし、先にゲームを終了してください。
+
+Game screen: gold, experience, unspent attribute and skill points, and the five attributes
+= ゲーム画面：ゴールド、経験値、未使用の能力値ポイントとスキルポイント、5つの能力値
+
+Game screen: experience and attributes, and the gold your hero carries
+= ゲーム画面：経験値と能力値、主人公が持っているゴールド
+
+Game screen: experience, skill points, salvage and ammo
+= ゲーム画面：経験値、スキルポイント、スクラップ、弾薬
+
+Game screen: experience, skill points, Byzantine coins, materials and ammo
+= ゲーム画面：経験値、スキルポイント、ビザンティン硬貨、素材、弾薬
+
+Game screen: experience, skill points, gold pieces, materials and ammo
+= ゲーム画面：経験値、スキルポイント、金貨、素材、弾薬

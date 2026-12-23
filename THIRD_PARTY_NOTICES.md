@@ -442,6 +442,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [dlse (Dungeon Lords save layout and skill names)](https://github.com/stolenlan/dlse) | Tyler Anderson | MIT |
 | [shining-editor (Shining Resonance Refrain save layout, item and character names)](https://github.com/type0dev/shining-editor) | CriminalMuppet | GPL-3.0 |
 | [zzio (Zanzarah save layout and item ids)](https://github.com/Helco/zzio) | Helco | MIT |
+| [TrRebootModTools (item codes of the Tomb Raider games from 2013 on)](https://github.com/arcusmaximus/TrRebootModTools) | arcusmaximus | MIT |
+| [cheat-tables (the most of each resource in Shadow of the Tomb Raider)](https://github.com/neurone/cheat-tables) | Giuseppe Bertone | MIT |
 | [HWSEdit (Hammerwatch's save values, class, potion and difficulty names)](https://github.com/joedf/HWSEdit) | Joe DF, Drew Burden | MIT |
 
 Copyright notices of the projects above whose code or tables were used:
