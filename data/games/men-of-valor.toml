@@ -1,0 +1,34 @@
+name = "Men of Valor"
+tab = "Dean"
+accent = [120, 140, 70]
+kind = "Men of Valor save"
+markers = ["/Dean/Health"]
+subtitle = '''A .usa file from the Save folder. Health, ammo and mission stats. Close the game first.'''
+tiles = [
+    ["Health", "/Dean/Health"],
+    ["Map", "/Dean/Map"],
+]
+
+[[sections]]
+title = "Ammo"
+rows = [
+    ["5.56 mm ammo", "/Ammo/5.56 mm ammo"],
+    ["7.62 mm NATO ammo", "/Ammo/7.62 mm NATO ammo"],
+    ["7.62 mm belt ammo", "/Ammo/7.62 mm belt ammo"],
+    ["7.62 mm Warsaw Pact ammo", "/Ammo/7.62 mm Warsaw Pact ammo"],
+    [".45 ammo", "/Ammo/.45 ammo"],
+    ["Fragmentation grenades", "/Ammo/Fragmentation grenades"],
+    ["M79 grenades", "/Ammo/M79 grenades"],
+    ["M79 buckshot", "/Ammo/M79 buckshot"],
+    ["RPG-7 rockets", "/Ammo/RPG-7 rockets"],
+]
+
+[[sections]]
+title = "Mission"
+rows = [
+    ["Enemies killed", "/Mission/Enemies killed"],
+    ["Headshots", "/Mission/Headshots"],
+    ["Shots fired", "/Mission/Shots fired"],
+    ["Shots hit", "/Mission/Shots hit"],
+    ["Hits taken", "/Mission/Hits taken"],
+]

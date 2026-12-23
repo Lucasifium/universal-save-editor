@@ -2006,6 +2006,10 @@ impl<'a> JsonOnce<'a> {
 }
 
 fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)> {
+    // The reader unpacks the file and packs it again on its own.
+    if fmt::dark_envoy::looks(data) {
+        return None;
+    }
     if let Some((s, p)) = fmt::cotl::unseal(data) {
         return Some((Layer::CotlSeal(s), p));
     }
@@ -2680,7 +2684,8 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if let Some((w, p)) = fmt::rgg::decrypt(data) {
         return Some((Layer::Rgg(w), p));
     }
-    if fmt::rgmh::looks(data) {
+    // The level the player is in has a reader of its own; anything else is unpacked in place.
+    if fmt::rgmh::looks(data) && !fmt::bioshock_player::opens(data) {
         if let Some((blocks, p)) = fmt::rgmh::unpack(data) {
             return Some((Layer::Rgmh { original: Arc::new(data.to_vec()), blocks: Arc::new(blocks) }, p));
         }
