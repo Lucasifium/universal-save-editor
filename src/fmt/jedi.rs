@@ -66,12 +66,15 @@ pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
         return None;
     }
     let mut inner = Vec::new();
-    flate2::read::ZlibDecoder::new(&d[start..end]).read_to_end(&mut inner).ok()?;
-    if !looks(&inner) {
+    flate2::read::ZlibDecoder::new(&d[start..end]).take(LARGEST).read_to_end(&mut inner).ok()?;
+    if inner.len() as u64 == LARGEST || !looks(&inner) {
         return None;
     }
     Some((Packed { original: Arc::new(d.to_vec()), size_at, count_at, start, end }, inner))
 }
+
+/// Whole journeys unpack to about 60 MB; anything past this isn't one.
+const LARGEST: u64 = 0x2000_0000;
 
 pub fn close(p: &Packed, inner: &[u8]) -> Result<Vec<u8>, String> {
     let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::new(6));

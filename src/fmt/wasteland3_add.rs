@@ -354,7 +354,8 @@ impl Additions for Adds {
                     append(&d, &mut p, pc.kid(tag).ok_or(GONE)?, tag, xml)?;
                 }
             }
-            if let Some(list) = pc.kid("abilities") {
+            if !abilities.is_empty() {
+                let list = pc.kid("abilities").ok_or(GONE)?;
                 let mut known: HashSet<Vec<u8>> = list.all("ability").map(|a| text(&d, a).to_vec()).collect();
                 let xml: String = abilities.into_iter().filter(|a| known.insert(a.as_bytes().to_vec())).map(|a| format!("<ability>{a}</ability>")).collect();
                 if !xml.is_empty() {
