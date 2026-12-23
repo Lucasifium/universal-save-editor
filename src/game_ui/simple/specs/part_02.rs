@@ -266,10 +266,10 @@ pub(super) const MYZ: Spec = Spec {
         name: &["/UniqueCharacterName"],
         only: &[],
         cols: &[
-            ("Level", "/Level"), ("XP", "/Experience"), ("Max health", "/MaxHitpoints"), ("Health", "/Hitpoints"),
+            ("Level", "/Level"), ("Max health", "/MaxHitpoints"), ("Health", "/Hitpoints"),
             ("Max sanity", "/MaxSanity"), ("Sanity", "/Sanity"), ("Mutation points", "/MutationPoints"),
         ],
-        names: &[],
+        names: &[("bormin", "Bormin"), ("dux", "Dux"), ("selma", "Selma"), ("farrow", "Farrow"), ("magnus", "Magnus")],
     }],
 };
 

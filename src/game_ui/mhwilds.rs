@@ -17,6 +17,16 @@ use std::sync::OnceLock;
 /// `app.EquipDef.ACCESSORY_ID.INVALID`, in every unused decoration slot.
 const NO_DECORATION: i64 = -1;
 
+/// A slot nothing was ever put in: marked as unused, or still all zeros as in a new hunter's box
+/// (0 is also the first decoration's id, so a count set to 0 here stays on screen).
+fn unused(cx: &GameCtx, id_p: &str, num_p: &str) -> bool {
+    match cx.int(id_p) {
+        Some(NO_DECORATION) => true,
+        Some(0) => cx.int(num_p) == Some(0) && !cx.modified(num_p),
+        _ => false,
+    }
+}
+
 /// Item ids 0 and 1 (`INVALID`, `NONE`) mark a slot with nothing in it.
 fn is_item(id: i64) -> bool {
     id > 1
@@ -92,12 +102,12 @@ fn decoration_box(ui: &mut Ui, cx: &mut GameCtx, hunter: usize, many: bool) {
     if slots.is_empty() {
         return;
     }
-    let held: Vec<(i64, &String)> = slots.iter().filter_map(|(i, n)| cx.int(i).filter(|&id| id != NO_DECORATION).map(|id| (id, n))).collect();
+    let held: Vec<(i64, &String)> = slots.iter().filter(|(i, n)| !unused(cx, i, n)).filter_map(|(i, n)| Some((cx.int(i)?, n))).collect();
     let name = |id: i64| decorations().iter().find(|d| d.0 == id).map_or_else(|| trf("Decoration {0}", &[&id]), |d| d.1.to_string());
     let title = if many { trf("Decorations of hunter {0} ({1})", &[&(hunter + 1), &held.len()]) } else { trf("Decorations ({0})", &[&held.len()]) };
     panel(ui, &title, |ui| {
         let missing: Vec<(String, i64)> = decorations().iter().filter(|d| !held.iter().any(|h| h.0 == d.0)).map(|d| (d.1.to_string(), d.0)).collect();
-        let free = slots.iter().find(|(i, n)| cx.int(i) == Some(NO_DECORATION) && cx.int(n) == Some(0) && cx.can_edit(i) && cx.can_edit(n));
+        let free = slots.iter().find(|(i, n)| unused(cx, i, n) && cx.int(n) == Some(0) && cx.can_edit(i) && cx.can_edit(n));
         if let Some((id_p, num_p)) = free.filter(|_| !missing.is_empty()) {
             if let Some(id) = add_row(ui, &format!("mhwilds_deco_add{hunter}"), missing, tr("Decoration to add")) {
                 cx.set(id_p, Value::from(id));

@@ -1,0 +1,27 @@
+name = "Biomutant"
+tab = "Character"
+accent = [90, 140, 70]
+kind = "Biomutant save"
+markers = ["/Character"]
+subtitle = '''BIOMUTANT_SaveGame<number>.sav from %LOCALAPPDATA%\Biomutant\Saved\SaveGames. Green leaves, level, experience, attributes, upgrade, Bio and Psi points, crafting resources and healing supplies. Close the game first.'''
+tiles = [["Green leaves", "/Character/Green leaves"], ["Level", "/Character/Level"]]
+
+[[sections]]
+title = "Character"
+rows = [["Green leaves", "/Character/Green leaves"], ["Level", "/Character/Level"], ["Experience", "/Character/Experience"], ["Upgrade points", "/Character/Upgrade points"], ["Bio points", "/Character/Bio points"], ["Psi points", "/Character/Psi points"]]
+
+[[sections]]
+title = "Attributes"
+rows = [["Strength", "/Attributes/Strength"], ["Vitality", "/Attributes/Vitality"], ["Charisma", "/Attributes/Charisma"], ["Intellect", "/Attributes/Intellect"], ["Agility", "/Attributes/Agility"], ["Luck", "/Attributes/Luck"]]
+
+[[tables]]
+title = "Resources"
+path = "/Resources"
+name = []
+cols = [["Count", "/Count"]]
+
+[[tables]]
+title = "Supplies"
+path = "/Supplies"
+name = []
+cols = [["Count", "/Count"]]

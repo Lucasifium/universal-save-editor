@@ -226,7 +226,7 @@ const POINTS: [(&str, &str); 3] = [
 ];
 
 /// FNV-1a 64 of a stat name (how `StatsSystem` names its stat modifiers).
-fn fnv1a64(s: &str) -> u64 {
+pub fn fnv1a64(s: &str) -> u64 {
     s.bytes().fold(0xcbf2_9ce4_8422_2325, |h, b| (h ^ u64::from(b)).wrapping_mul(0x100_0000_01b3))
 }
 

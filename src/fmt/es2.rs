@@ -79,6 +79,9 @@ fn bolts(b: &[u8]) -> Option<Vec<i64>> {
         return None;
     }
     let count = u32::from_le_bytes(b.get(7..11)?.try_into().ok()?);
+    if count > 100 {
+        return None; // no part has that many, and the leaf ids have to stay small
+    }
     let mut p = 11;
     let mut out = vec![];
     for _ in 0..count {
@@ -249,7 +252,7 @@ impl Backend for B {
 
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let entries = entries(d)?;
-    entries.iter().any(|e| e.ty.is_some()).then_some(())?;
+    (entries.len() < BOLT && entries.iter().any(|e| e.ty.is_some())).then_some(())?;
     let mut root = Map::new();
     let mut edit = HashMap::new();
     for (i, e) in entries.iter().enumerate() {

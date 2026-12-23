@@ -14937,7 +14937,7 @@ Charisma
 = Karizma
 
 Charm
-= Tılsım
+= Çekicilik
 
 Charms
 = Tılsımlar
@@ -18420,9 +18420,6 @@ Obtained: Yellow Mystery Egg
 
 Ocarina
 = Okarina
-
-Octopath Traveler (2018): these values are read from the save as it is.
-= Octopath Traveler (2018): bu değerler kayıttan olduğu gibi okunur.
 
 Officers
 = Subaylar
@@ -49578,9 +49575,6 @@ savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange poi
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = Oyun ekranı: para, takas puanları ve satın alınan bonus içerikler (kostümler, ekran filtreleri, sınırsız cephane, kütüphane dosyaları) (Steam sürümü); kayıt çözülür ve sağlama toplamı yeniden hesaplanır. Eski Games for Windows Live kaydı desteklenmez
 
-Research (0 not started, 1 done)
-= Araştırma (0 başlanmadı, 1 tamamlandı)
-
 Finish all research
 = Tüm araştırmaları bitir
 
@@ -58764,3 +58758,711 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Oyun ekranı: kristaller, Rot, sağlık geliştirmeleri, yetenekler ve şapkalar
+
+Two-handed melee
+= Çift elli yakın dövüş
+
+One-handed melee
+= Tek elli yakın dövüş
+
+Find traps and secret doors
+= Tuzak ve gizli kapı bulma
+
+Lockpick and disarm traps
+= Kilit açma ve tuzak bozma
+
+Divine Favor
+= İlahi lütuf
+
+Smite
+= Ceza
+
+Wounding
+= Yaralama
+
+Equipped charm
+= Takılı tılsım
+
+Ready to use
+= Kullanıma hazır
+
+Four pieces of a crafting material make one.
+= Bir üretim malzemesinin dört parçası bir tane eder.
+
+USR-DATA from %USERPROFILE%\Saved Games\The Last of Us Part I\users\<id>\savedata\SAVEFILE<slot>. Health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon. Close the game first.
+= %USERPROFILE%\Saved Games\The Last of Us Part I\users\<id>\savedata\SAVEFILE<slot> içindeki USR-DATA. Sağlık, takviyeler, parçalar, üretim malzemeleri, hazır eşyalar, mühimmat ve her silahtaki mermiler. Önce oyunu kapat.
+
+Game screen: health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon
+= Oyun ekranı: sağlık, takviyeler, parçalar, üretim malzemeleri, hazır eşyalar, mühimmat ve her silahtaki mermiler
+
+USR-DATA from Documents\The Last of Us Part II\<id>\savedata\SAVEFILE<slot>. Health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon. Close the game first.
+= Documents\The Last of Us Part II\<id>\savedata\SAVEFILE<slot> içindeki USR-DATA. Sağlık, takviyeler, parçalar, üretim malzemeleri, hazır eşyalar, mühimmat ve her silahtaki mermiler. Önce oyunu kapat.
+
+Between cycles
+= Döngüler arasında
+
+Suspended cycle
+= Askıya alınan döngü
+
+Ether
+= Eter
+
+Obolites
+= Obolitler
+
+Door keys
+= Kapı anahtarları
+
+Weapon traits
+= Silah özellikleri
+
+SaveProfile.sav, SaveProfile.susres.sav from %LOCALAPPDATA%\Returnal\Steam\Saved\SaveGames. Ether and weapon trait levels in the first, and the obolites, keys, proficiency and weapon level of a suspended cycle in the second. Close the game first.
+= %LOCALAPPDATA%\Returnal\Steam\Saved\SaveGames içindeki SaveProfile.sav, SaveProfile.susres.sav. İlkinde eter ve silah özelliği seviyeleri, ikincisinde askıya alınan döngünün obolitleri, anahtarları, yeterliliği ve silah seviyesi. Önce oyunu kapat.
+
+Game screen: ether and weapon trait levels in the first, and the obolites, keys, proficiency and weapon level of a suspended cycle in the second
+= Oyun ekranı: ilkinde eter ve silah özelliği seviyeleri, ikincisinde askıya alınan döngünün obolitleri, anahtarları, yeterliliği ve silah seviyesi
+
+Green leaves
+= Yeşil yapraklar
+
+Bio points
+= Biyo puanlar
+
+Syringes
+= Şırıngalar
+
+BIOMUTANT_SaveGame<number>.sav from %LOCALAPPDATA%\Biomutant\Saved\SaveGames. Green leaves, level, experience, attributes, upgrade, Bio and Psi points, crafting resources and healing supplies. Close the game first.
+= %LOCALAPPDATA%\Biomutant\Saved\SaveGames içindeki BIOMUTANT_SaveGame<number>.sav. Yeşil yapraklar, seviye, deneyim, nitelikler, yükseltme, biyo ve psi puanları, üretim malzemeleri ve iyileştirme eşyaları. Önce oyunu kapat.
+
+Game screen: green leaves, level, experience, attributes, upgrade, Bio and Psi points, crafting resources and healing supplies
+= Oyun ekranı: yeşil yapraklar, seviye, deneyim, nitelikler, yükseltme, biyo ve psi puanları, üretim malzemeleri ve iyileştirme eşyaları
+
+Xeno samples
+= Kseno örnekleri
+
+Physicians
+= Doktorlar
+
+Sentry guns
+= Nöbetçi silahları
+
+Ammo clips
+= Şarjörler
+
+Lost health
+= Kaybedilen can
+
+The Otago or a mission from %LOCALAPPDATA%\ASF\Saved\SaveGames. Materials, xeno samples, engineers, physicians, tools, medikits, sentry guns, and each marine's experience and lost health. Close the game first.
+= %LOCALAPPDATA%\ASF\Saved\SaveGames içindeki The Otago or a mission. Malzemeler, kseno örnekleri, mühendisler, doktorlar, aletler, sağlık kitleri, nöbetçi silahları ve her denizcinin deneyimi ile kaybedilen canı. Önce oyunu kapat.
+
+Game screen: materials, xeno samples, engineers, physicians, tools, medikits, sentry guns, and each marine's experience and lost health
+= Oyun ekranı: malzemeler, kseno örnekleri, mühendisler, doktorlar, aletler, sağlık kitleri, nöbetçi silahları ve her denizcinin deneyimi ile kaybedilen canı
+
+Otago and mission saves (.sav)
+= Otago ve görev kayıtları (.sav)
+
+sable_data_* from AppData\LocalLow\Shedworks\Sable\SaveData. Cuts and everything you carry, with how many. Close the game first.
+= AppData\LocalLow\Shedworks\Sable\SaveData içindeki sable_data_*. Cut paraları ve taşıdığın her şey, adetleriyle. Önce oyunu kapat.
+
+Game screen: Cuts and everything you carry, with how many
+= Oyun ekranı: cut paraları ve taşıdığın her şey, adetleriyle
+
+Slot1.es3 from CrimeCleaner_Data\Saves\. Money, perk points, hazard money and points, and the score, time and pay of every finished mission. Close the game first.
+= CrimeCleaner_Data\Saves\ içindeki Slot1.es3. Para, yetenek puanları, tehlike parası ve puanları ile biten her görevin puanı, süresi ve ücreti. Önce oyunu kapat.
+
+Game screen: money, perk points, hazard money and points, and the score, time and pay of every finished mission
+= Oyun ekranı: para, yetenek puanları, tehlike parası ve puanları ile biten her görevin puanı, süresi ve ücreti
+
+Career0.sav from %LOCALAPPDATA%\TaxiLife\Saved\SaveGames. Money (in cents), experience, skill points and skill levels of every autosave and save in the career file. The first autosave is the newest. Close the game first.
+= %LOCALAPPDATA%\TaxiLife\Saved\SaveGames içindeki Career0.sav. Kariyer dosyasındaki her otomatik ve elle kaydın parası (sent olarak), deneyimi, beceri puanları ve beceri seviyeleri. İlk otomatik kayıt en yenisidir. Önce oyunu kapat.
+
+Game screen: money (in cents), experience, skill points and skill levels of every autosave and save in the career file. The first autosave is the newest
+= Oyun ekranı: kariyer dosyasındaki her otomatik ve elle kaydın parası (sent olarak), deneyimi, beceri puanları ve beceri seviyeleri. İlk otomatik kayıt en yenisidir
+
+Save0.sav from %LOCALAPPDATA%\TrailOut\Saved\SaveGames. Money, fans, the cars you own and your records. Close the game first.
+= %LOCALAPPDATA%\TrailOut\Saved\SaveGames içindeki Save0.sav. Para, hayranlar, sahip olduğun arabalar ve rekorların. Önce oyunu kapat.
+
+Game screen: money, fans, the cars you own and your records
+= Oyun ekranı: para, hayranlar, sahip olduğun arabalar ve rekorların
+
+GameProgression.sav from %LOCALAPPDATA%\3DClouds\KOS\Saved\SaveGames. Gold, supplies, hull, crew and sails, level, experience, talent points, the bank and the save slots. The slot you play keeps its own copy: give it the same values. Close the game first.
+= %LOCALAPPDATA%\3DClouds\KOS\Saved\SaveGames içindeki GameProgression.sav. Altın, erzak, gövde, mürettebat ve yelkenler, seviye, deneyim, yetenek puanları, banka ve kayıt yuvaları. Oynadığın yuvanın kendi kopyası vardır: ona da aynı değerleri ver. Önce oyunu kapat.
+
+Game screen: gold, supplies, hull, crew and sails, level, experience, talent points, the bank and the save slots. The slot you play keeps its own copy: give it the same values
+= Oyun ekranı: altın, erzak, gövde, mürettebat ve yelkenler, seviye, deneyim, yetenek puanları, banka ve kayıt yuvaları. Oynadığın yuvanın kendi kopyası vardır: ona da aynı değerleri ver
+
+Campaign_*.dat from AppData\LocalLow\FlamingFowlStudios\Gloomhaven\GloomSaves. Each mercenary's gold, experience, level and perk points, the prosperity, reputation (from -20 to 20) and party gold. Close the game first.
+= AppData\LocalLow\FlamingFowlStudios\Gloomhaven\GloomSaves içindeki Campaign_*.dat. Her paralı askerin altını, deneyimi, seviyesi ve avantaj puanları, refah, itibar (-20 ile 20 arası) ve grup altını. Önce oyunu kapat.
+
+Game screen: each mercenary's gold, experience, level and perk points, the prosperity, reputation (from -20 to 20) and party gold
+= Oyun ekranı: her paralı askerin altını, deneyimi, seviyesi ve avantaj puanları, refah, itibar (-20 ile 20 arası) ve grup altını
+
+SaveData 0.sav from ZingangGame\Saved\SaveGames. Money, data disks, health and stamina. Close the game first.
+= ZingangGame\Saved\SaveGames içindeki SaveData 0.sav. Para, veri diskleri, sağlık ve dayanıklılık. Önce oyunu kapat.
+
+Game screen: money, data disks, health and stamina
+= Oyun ekranı: para, veri diskleri, sağlık ve dayanıklılık
+
+CristalesSaveData.csd from AppData\LocalLow\Dreams Uncorpored LLC\Cristales. The gold of every save slot, and the level, experience, HP and MP of everyone in the party. Close the game first.
+= AppData\LocalLow\Dreams Uncorpored LLC\Cristales içindeki CristalesSaveData.csd. Her kayıt yuvasının altını ve gruptaki herkesin seviyesi, deneyimi, HP ve MP değerleri. Önce oyunu kapat.
+
+Game screen: the gold of every save slot, and the level, experience, HP and MP of everyone in the party
+= Oyun ekranı: her kayıt yuvasının altını ve gruptaki herkesin seviyesi, deneyimi, HP ve MP değerleri
+
+SaveData_1.sav from AppData\LocalLow\Zoink Games\Lost In Random. The coins you carry. Close the game first.
+= AppData\LocalLow\Zoink Games\Lost In Random içindeki SaveData_1.sav. Üzerindeki paralar. Önce oyunu kapat.
+
+Game screen: the coins you carry
+= Oyun ekranı: üzerindeki paralar
+
+CareerSlot_SaveName.sav from %USERPROFILE%\Saved Games\CrimeBoss. Cash, soldiers, police investigation and heat, and the level, injuries, cut, jobs per day and upkeep of every heister. Close the game first.
+= %USERPROFILE%\Saved Games\CrimeBoss içindeki CareerSlot_SaveName.sav. Nakit, askerler, polis soruşturması ve baskısı ile her soyguncunun seviyesi, yaraları, payı, günlük iş sayısı ve bakım gideri. Önce oyunu kapat.
+
+Game screen: cash, soldiers, police investigation and heat, and the level, injuries, cut, jobs per day and upkeep of every heister
+= Oyun ekranı: nakit, askerler, polis soruşturması ve baskısı ile her soyguncunun seviyesi, yaraları, payı, günlük iş sayısı ve bakım gideri
+
+*.sav from AppData\LocalLow\Ocean Drive Studio\Lost Eidolons\Saves. Money, the level and experience of everyone in the company, weapon and magic masteries, and friendships. Close the game first.
+= AppData\LocalLow\Ocean Drive Studio\Lost Eidolons\Saves içindeki *.sav. Para, birlikteki herkesin seviyesi ve deneyimi, silah ve büyü ustalıkları ile dostluklar. Önce oyunu kapat.
+
+Game screen: money, the level and experience of everyone in the company, weapon and magic masteries, and friendships
+= Oyun ekranı: para, birlikteki herkesin seviyesi ve deneyimi, silah ve büyü ustalıkları ile dostluklar
+
+*.sav from %USERPROFILE%\Saved Games\Nightdive Studios\SystemShock\Saved\SaveGames. Health, energy, and how many of each item, patch and kind of ammunition you carry. Close the game first.
+= %USERPROFILE%\Saved Games\Nightdive Studios\SystemShock\Saved\SaveGames içindeki *.sav. Sağlık, enerji ve taşıdığın her eşya, bant ve cephane türünden kaç tane olduğu. Önce oyunu kapat.
+
+Game screen: health, energy, and how many of each item, patch and kind of ammunition you carry
+= Oyun ekranı: sağlık, enerji ve taşıdığın her eşya, bant ve cephane türünden kaç tane olduğu
+
+*.CRAB from AppData\LocalLow\Aggro Crab\AnotherCrabsTreasure. Microplastics, umami crystals, upgrades and stats, and how many of each item, stowaway, technique, shell and costume you have. Close the game first.
+= AppData\LocalLow\Aggro Crab\AnotherCrabsTreasure içindeki *.CRAB. Mikroplastikler, umami kristalleri, yükseltmeler ve özellikler ile her eşya, kaçak yolcu, teknik, kabuk ve kostümden kaç tane olduğu. Önce oyunu kapat.
+
+Game screen: microplastics, umami crystals, upgrades and stats, and how many of each item, stowaway, technique, shell and costume you have
+= Oyun ekranı: mikroplastikler, umami kristalleri, yükseltmeler ve özellikler ile her eşya, kaçak yolcu, teknik, kabuk ve kostümden kaç tane olduğu
+
+savefile from AppData\LocalLow\Morteshka\Black Book\Saves. Money, experience, sins and the day of both autosaves, and how many of each item you carry. Close the game first.
+= AppData\LocalLow\Morteshka\Black Book\Saves içindeki savefile. Her iki otomatik kaydın parası, deneyimi, günahları ve günü ile taşıdığın her eşyanın sayısı. Önce oyunu kapat.
+
+Game screen: money, experience, sins and the day of both autosaves, and how many of each item you carry
+= Oyun ekranı: her iki otomatik kaydın parası, deneyimi, günahları ve günü ile taşıdığın her eşyanın sayısı
+
+LM_SaveGame_V1.0_0.sav from %LOCALAPPDATA%\Loopmancer\Saved\SaveGames. Cash, cores, element bottles, and the upgrade levels of weapons, guns, skill chips and gadgets. Close the game first.
+= %LOCALAPPDATA%\Loopmancer\Saved\SaveGames içindeki LM_SaveGame_V1.0_0.sav. Nakit, çekirdekler, element şişeleri ile silahların, ateşli silahların, yetenek çiplerinin ve cihazların yükseltme seviyeleri. Önce oyunu kapat.
+
+Game screen: cash, cores, element bottles, and the upgrade levels of weapons, guns, skill chips and gadgets
+= Oyun ekranı: nakit, çekirdekler, element şişeleri ile silahların, ateşli silahların, yetenek çiplerinin ve cihazların yükseltme seviyeleri
+
+AccountDataSlot.sav from %LOCALAPPDATA%\GunGraveGore\Saved\SaveGames. DNA points, the upgrades, skills and outfits you bought, and your records. Close the game first.
+= %LOCALAPPDATA%\GunGraveGore\Saved\SaveGames içindeki AccountDataSlot.sav. DNA puanları, satın aldığın yükseltmeler, yetenekler ve kıyafetler ile rekorların. Önce oyunu kapat.
+
+Game screen: DNA points, the upgrades, skills and outfits you bought, and your records
+= Oyun ekranı: DNA puanları, satın aldığın yükseltmeler, yetenekler ve kıyafetler ile rekorların
+
+PlayerProfile.sav from %LOCALAPPDATA%\hotwheels2\Saved\SaveGames. Coins, upgrade kits, skill points, spin tokens and totals. Close the game first.
+= %LOCALAPPDATA%\hotwheels2\Saved\SaveGames içindeki PlayerProfile.sav. Jetonlar, yükseltme kitleri, yetenek puanları, çevirme jetonları ve toplamlar. Önce oyunu kapat.
+
+Game screen: coins, upgrade kits, skill points, spin tokens and totals
+= Oyun ekranı: jetonlar, yükseltme kitleri, yetenek puanları, çevirme jetonları ve toplamlar
+
+Slot1.sav from %LOCALAPPDATA%\DXM\Saved\SaveGames. Money, ice cream tokens, mercenary rank, and how many of each attachment you own. Close the game first.
+= %LOCALAPPDATA%\DXM\Saved\SaveGames içindeki Slot1.sav. Para, dondurma jetonları, paralı asker rütbesi ve her eklentiden kaç tane olduğu. Önce oyunu kapat.
+
+Game screen: money, ice cream tokens, mercenary rank, and how many of each attachment you own
+= Oyun ekranı: para, dondurma jetonları, paralı asker rütbesi ve her eklentiden kaç tane olduğu
+
+*.sav from %APPDATA%\RiseOfIndustry. Money, and unlimited money on or off. Close the game first.
+= %APPDATA%\RiseOfIndustry içindeki *.sav. Para ve sınırsız paranın açık ya da kapalı olması. Önce oyunu kapat.
+
+Game screen: money, and unlimited money on or off
+= Oyun ekranı: para ve sınırsız paranın açık ya da kapalı olması
+
+JDMSlot_S_b_*.sav from %LOCALAPPDATA%\JDM\Saved\SaveGames. Money, reputation and your driving records. Close the game first.
+= %LOCALAPPDATA%\JDM\Saved\SaveGames içindeki JDMSlot_S_b_*.sav. Para, itibar ve sürüş rekorların. Önce oyunu kapat.
+
+Game screen: money, reputation and your driving records
+= Oyun ekranı: para, itibar ve sürüş rekorların
+
+User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health, focus and action points of the party, and the gold, experience and items everyone carries. Close the game first.
+= AppData\LocalLow\IronOak Games\For The King II içindeki User.ftk2. Bilgi, grubun sağlığı, odağı ve eylem puanları ile herkesin taşıdığı altın, deneyim ve eşyalar. Önce oyunu kapat.
+
+Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
+= Oyun ekranı: bilgi, grubun sağlığı, odağı ve eylem puanları ile herkesin taşıdığı altın, deneyim ve eşyalar
+
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
+= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save içindeki Macro. Krediler, açılmış karakterler ve silahlar, donanımlar, prestij ve jetonlar. Önce oyunu kapat.
+
+Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
+= Oyun ekranı: krediler, açılmış karakterler ve silahlar, donanımlar, prestij ve jetonlar
+
+AllManagers.dat.bson from AppData\LocalLow\Fallen Tree Games Ltd\The Precinct. Upgrade points and the ammunition for every weapon. Close the game first.
+= AppData\LocalLow\Fallen Tree Games Ltd\The Precinct içindeki AllManagers.dat.bson. Yükseltme puanları ve her silahın cephanesi. Önce oyunu kapat.
+
+Game screen: upgrade points and the ammunition for every weapon
+= Oyun ekranı: yükseltme puanları ve her silahın cephanesi
+
+SteelSeed_Manual_1.sav from %LOCALAPPDATA%\SteelSeed\Saved\SaveGames. Glitch, gadget ammo and energy. Close the game first.
+= %LOCALAPPDATA%\SteelSeed\Saved\SaveGames içindeki SteelSeed_Manual_1.sav. Glitch, cihaz cephanesi ve enerji. Önce oyunu kapat.
+
+Game screen: Glitch, gadget ammo and energy
+= Oyun ekranı: Glitch, cihaz cephanesi ve enerji
+
+SaveGame00_Player.sav from %LOCALAPPDATA%\The First Berserker Khazan\Saved\SaveGames. Gold, Lacrima, skill points and attributes. Close the game first.
+= %LOCALAPPDATA%\The First Berserker Khazan\Saved\SaveGames içindeki SaveGame00_Player.sav. Altın, Lacrima, yetenek puanları ve nitelikler. Önce oyunu kapat.
+
+Game screen: gold, Lacrima, skill points and attributes
+= Oyun ekranı: altın, Lacrima, yetenek puanları ve nitelikler
+
+maingame0.sav from %LOCALAPPDATA%\Project_Plague\Saved\<user ID>\GameSlots. Red Mercury, Red Mercury Essence, and every consumable and material carried or in storage. Close the game first.
+= %LOCALAPPDATA%\Project_Plague\Saved\<user ID>\GameSlots içindeki maingame0.sav. Kızıl Cıva, Kızıl Cıva Özü ve taşınan ya da depodaki tüm sarf malzemeleri ile malzemeler. Önce oyunu kapat.
+
+Game screen: Red Mercury, Red Mercury Essence, and every consumable and material carried or in storage
+= Oyun ekranı: Kızıl Cıva, Kızıl Cıva Özü ve taşınan ya da depodaki tüm sarf malzemeleri ile malzemeler
+
+Save0 from %LOCALAPPDATA%\QZSim\Saved\SaveGames\<Steam ID>. Money, syringes, military and science points, and the food, fuel, medicine and ammunition of the base. Close the game first.
+= %LOCALAPPDATA%\QZSim\Saved\SaveGames\<Steam ID> içindeki Save0. Para, şırıngalar, askeri ve bilim puanları ile üssün yiyeceği, yakıtı, ilaçları ve cephanesi. Önce oyunu kapat.
+
+Game screen: money, syringes, military and science points, and the food, fuel, medicine and ammunition of the base
+= Oyun ekranı: para, şırıngalar, askeri ve bilim puanları ile üssün yiyeceği, yakıtı, ilaçları ve cephanesi
+
+Microplastics
+= Mikroplastikler
+
+Umami crystals
+= Umami kristalleri
+
+Umami
+= Umami
+
+Shell health
+= Kabuk sağlığı
+
+Fork
+= Çatal
+
+Heartkelp strength
+= Kalp yosunu gücü
+
+Heartkelp pods
+= Kalp yosunu kesesi
+
+Umami charges
+= Umami yükleri
+
+Barbed hooks carried
+= Taşınabilen kancalar
+
+Stowaways
+= Kaçak yolcular
+
+Umami techniques
+= Umami teknikleri
+
+Home autosave
+= Ev otomatik kaydı
+
+Soldiers ready to fight
+= Savaşa hazır askerler
+
+Police investigation
+= Polis soruşturması
+
+Cut (%)
+= Pay (%)
+
+Jobs per day
+= Günlük iş
+
+Upkeep
+= Bakım gideri
+
+Hired heisters
+= Kiralanan soyguncular
+
+Hazard money
+= Tehlike parası
+
+Hazard points
+= Tehlike puanları
+
+Finished missions
+= Tamamlanan görevler
+
+Cleaning score
+= Temizlik puanı
+
+Time (s)
+= Süre (sn)
+
+Pay
+= Ücret
+
+Gold, first slot
+= Altın, ilk yuva
+
+Waiting
+= Bekleyenler
+
+Ice cream tokens
+= Dondurma jetonları
+
+Mercenary rank
+= Paralı asker rütbesi
+
+Attachments
+= Eklentiler
+
+Data disks
+= Veri diskleri
+
+Belongings
+= Eşyalar
+
+Belongings 1
+= Eşyalar 1
+
+Belongings 2
+= Eşyalar 2
+
+Belongings 3
+= Eşyalar 3
+
+Belongings 4
+= Eşyalar 4
+
+Gold donated to the temple
+= Tapınağa bağışlanan altın
+
+Perk checks
+= Avantaj işaretleri
+
+Donations
+= Bağışlar
+
+DNA points
+= DNA puanları
+
+Laboratory
+= Laboratuvar
+
+DNA points spent
+= Harcanan DNA puanları
+
+Fury kills
+= Öfke öldürmeleri
+
+Executions
+= İnfazlar
+
+Objects destroyed
+= Yok edilen nesneler
+
+Bursts
+= Seri atışlar
+
+Upgrades and skills bought
+= Satın alınan yükseltme ve yetenekler
+
+Upgrade kits
+= Yükseltme kitleri
+
+Spin tokens
+= Çevirme jetonları
+
+Upgrade kits collected
+= Toplanan yükseltme kitleri
+
+Skill points collected
+= Toplanan yetenek puanları
+
+Spin tokens collected
+= Toplanan çevirme jetonları
+
+Money won
+= Kazanılan para
+
+Drift points
+= Drift puanları
+
+Best drift (points)
+= En iyi drift (puan)
+
+Longest drift (distance)
+= En uzun drift (mesafe)
+
+Longest drift (time)
+= En uzun drift (süre)
+
+Hold
+= Ambar
+
+Cores
+= Çekirdekler
+
+Element bottles
+= Element şişeleri
+
+Combo hits
+= Kombo vuruşları
+
+Gun upgrades
+= Ateşli silah yükseltmeleri
+
+Skill chip upgrades
+= Yetenek çipi yükseltmeleri
+
+Gadget upgrades
+= Cihaz yükseltmeleri
+
+Retreats
+= Geri çekilmeler
+
+Weapons and armor
+= Silahlar ve zırhlar
+
+Cloth armor
+= Kumaş zırh
+
+Leather armor
+= Deri zırh
+
+Plate armor
+= Plaka zırh
+
+Riding and magic
+= Binicilik ve büyü
+
+Elemental magic
+= Element büyüsü
+
+Dark magic
+= Kara büyü
+
+Light magic
+= Işık büyüsü
+
+Loadouts unlocked
+= Açılan donanımlar
+
+Checkpoint
+= Kontrol noktası
+
+Military points
+= Askeri puanlar
+
+Quarantine medicine
+= Karantina ilaçları
+
+Unlimited money
+= Sınırsız para
+
+Cuts
+= Cuts
+
+Glitch
+= Glitch
+
+Gadget ammo
+= Cihaz cephanesi
+
+Newest autosave
+= En yeni otomatik kayıt
+
+Autosaves
+= Otomatik kayıtlar
+
+Your own saves
+= Kendi kayıtların
+
+Skill levels, autosaves
+= Yetenek seviyeleri, otomatik kayıtlar
+
+Ride hailing
+= Yolculuk çağırma
+
+Law obedience
+= Yasalara uyma
+
+Lacrima
+= Lacrima
+
+Weapon mastery
+= Silah ustalığı
+
+Attributes (names as in the save)
+= Nitelikler (kayıttaki adlar)
+
+Metal detector allowed
+= Metal dedektörü izinli
+
+Partner does the paperwork
+= Evrak işini ortak yapar
+
+Special handgun
+= Özel tabanca
+
+9 mm submachine gun
+= 9 mm hafif makineli
+
+V80 MP
+= V80 MP
+
+ARM-16
+= ARM-16
+
+SV-47
+= SV-47
+
+Semi-automatic rifle
+= Yarı otomatik tüfek
+
+Pump shotgun
+= Pompalı tüfek
+
+Automatic shotgun
+= Otomatik av tüfeği
+
+Sawed-off shotgun
+= Kısa namlulu av tüfeği
+
+Stun gun
+= Şok tabancası
+
+Fire extinguisher
+= Yangın söndürücü
+
+Top speed (km/h)
+= Azami hız (km/s)
+
+Red Mercury
+= Kızıl Cıva
+
+Red Mercury Essence
+= Kızıl Cıva Özü
+
+Madness
+= Delilik
+
+Red Mercury left where you fell
+= Düştüğün yerdeki Kızıl Cıva
+
+Consumables in storage
+= Depodaki sarf malzemeleri
+
+*_SaveSlot.hrs from %LOCALAPPDATA%\CarDealerSimulator\Saved. Money, reputation, bills, and the mileage and condition of every car. Close the game first.
+= %LOCALAPPDATA%\CarDealerSimulator\Saved içindeki *_SaveSlot.hrs. Para, itibar, faturalar ve her arabanın kilometresi ile durumu. Önce oyunu kapat.
+
+Game screen: money, reputation, bills, and the mileage and condition of every car
+= Oyun ekranı: para, itibar, faturalar ve her arabanın kilometresi ile durumu
+
+*.gd from AppData\LocalLow\Clover Bite\GRIME\Save Files. Mass, Ardor, hunt points and Breath. Close the game first.
+= AppData\LocalLow\Clover Bite\GRIME\Save Files içindeki *.gd. Kütle, Ardor, av puanları ve Nefes. Önce oyunu kapat.
+
+Game screen: Mass, Ardor, hunt points and Breath
+= Oyun ekranı: Kütle, Ardor, av puanları ve Nefes
+
+Second repair machine
+= İkinci tamir makinesi
+
+Electric tools
+= Elektrikli aletler
+
+Yours
+= Senin
+
+Cleaned (0 to 1)
+= Temizlik (0 ile 1)
+
+Rust removed (0 to 1)
+= Giderilen pas (0 ile 1)
+
+Engine condition (0 to 1)
+= Motor durumu (0 ile 1)
+
+Ardor
+= Ardor
+
+Hunt points
+= Av puanları
+
+Ardor on your last vessel
+= Son kabındaki Ardor
+
+Dealership
+= Galeri
+
+CrimeCleaner_Data\Saves in the game folder
+= oyun klasöründeki CrimeCleaner_Data\Saves
+
+ZingangGame\Saved\SaveGames in the game folder or %LOCALAPPDATA%
+= oyun klasöründe veya %LOCALAPPDATA% içinde ZingangGame\Saved\SaveGames
+
+%USERPROFILE%\Saved Games\CrimeBoss\Steam\Saved\SaveGames (Epic instead of Steam for that version)
+= %USERPROFILE%\Saved Games\CrimeBoss\Steam\Saved\SaveGames (o sürümde Steam yerine Epic)
+
+%LOCALAPPDATA%\DXM\Saved\SaveGames (Saved_EOS for the Epic version)
+= %LOCALAPPDATA%\DXM\Saved\SaveGames (Epic sürümünde Saved_EOS)
+
+Officer
+= Memur
+
+Hacker
+= Hacker
+
+Kril
+= Kril
+
+Outer
+= Outer
+
+Rayton
+= Rayton
+
+Xiang Zixu
+= Xiang Zixu
+
+Zoe
+= Zoe
+
+Khazan
+= Khazan
+
+Wuchang
+= Wuchang
+
+DeadIsland2SaveGame.sav from %LOCALAPPDATA%\DeadIsland\Saved\SaveGames. Money, experience, medkits, fuses, crafting materials, zombie parts, ammunition, and the level of every weapon. Close the game first.
+= %LOCALAPPDATA%\DeadIsland\Saved\SaveGames içindeki DeadIsland2SaveGame.sav. Para, deneyim, sağlık kitleri, sigortalar, üretim malzemeleri, zombi parçaları, cephane ve her silahın seviyesi. Önce oyunu kapat.
+
+Game screen: money, experience, medkits, fuses, crafting materials, zombie parts, ammunition, and the level of every weapon
+= Oyun ekranı: para, deneyim, sağlık kitleri, sigortalar, üretim malzemeleri, zombi parçaları, cephane ve her silahın seviyesi
+
+Zombie parts
+= Zombi parçaları
+
+Fuses
+= Sigortalar
+
+The .dat file named after the campaign
+= Seferin adını taşıyan .dat dosyası
+
+The file with SaveData and the slot number
+= SaveData ve yuva numarasını taşıyan dosya
+
+a .sav file named after the save
+= kaydın adını taşıyan .sav dosyası
+
+a .sav file with a number and a code in its name
+= adında bir numara ve kod bulunan .sav dosyası
+
+sable_data_ and eight letters
+= sable_data_ ve sekiz harf
+
+savefile (no extension)
+= savefile (uzantısız)
+
+Sets every material in this tab to 99, the most one character can carry.
+= Bu sekmedeki her malzemeyi 99 yapar; bir karakter en fazla bu kadar taşıyabilir.
+
+Ellie
+= Ellie
+
+Abby
+= Abby

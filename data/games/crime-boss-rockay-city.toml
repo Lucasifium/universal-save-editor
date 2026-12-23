@@ -1,0 +1,31 @@
+name = "Crime Boss: Rockay City"
+tab = "Empire"
+accent = [230, 60, 110]
+markers = ["/financeManagerData/balance", "/stashManagerData/army"]
+subtitle = '''CareerSlot_SaveName.sav from %USERPROFILE%\Saved Games\CrimeBoss. Cash, soldiers, police investigation and heat, and the level, injuries, cut, jobs per day and upkeep of every heister. Close the game first.'''
+tiles = [["Cash", "/financeManagerData/balance"], ["Soldiers", "/stashManagerData/army"], ["Day", "/dailyManagerData/currentDay"]]
+
+[[sections]]
+title = "Empire"
+rows = [["Cash", "/financeManagerData/balance"], ["Soldiers", "/stashManagerData/army"], ["Soldiers ready to fight", "/stashManagerData/availableArmy"], ["Police investigation", "/heatManagerData/policeInvestigationValue"], ["Heat", "/heatManagerData/heatValue"]]
+
+[[tables]]
+title = "Crew"
+path = "/crewManagerData/uniqueCrewHeisters"
+name = ["/tagId/tagName"]
+cols = [["Level", "/level"], ["Injuries", "/injuries"], ["Cut (%)", "/missionCutPercent"], ["Jobs per day", "/jobsCanBeCompletedPerDay"], ["Upkeep", "/upkeepCost"]]
+names = [
+    ["ID.Characters.Runaway", "Runaway"],
+    ["ID.Characters.Baker", "Baker"],
+    ["ID.Characters.Forehand", "Forehand"],
+    ["ID.Characters.Stinger", "Stinger"],
+    ["ID.Characters.Wiz", "Wiz"],
+    ["ID.Characters.Volk", "Volk"],
+]
+
+[[tables]]
+title = "Hired heisters"
+path = "/crewManagerData/genericCrewHeisters"
+name = ["/tagId/tagName"]
+cols = [["Level", "/level"], ["Injuries", "/injuries"], ["Cut (%)", "/missionCutPercent"], ["Jobs per day", "/jobsCanBeCompletedPerDay"], ["Upkeep", "/upkeepCost"]]
+names = [["ID.Characters.Thief", "Thief"]]

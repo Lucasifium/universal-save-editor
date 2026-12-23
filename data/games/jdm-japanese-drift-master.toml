@@ -1,0 +1,15 @@
+name = "JDM: Japanese Drift Master"
+tab = "Garage"
+accent = [230, 70, 110]
+kind = "Unreal Engine save (TGSaveGame)"
+markers = ["/PlayerCurrency", "/PlayerGeneralStats/StatReputationPoints"]
+subtitle = '''JDMSlot_S_b_*.sav from %LOCALAPPDATA%\JDM\Saved\SaveGames. Money, reputation and your driving records. Close the game first.'''
+tiles = [["Money", "/PlayerCurrency"], ["Reputation level", "/PlayerGeneralStats/StatReputationLevel"]]
+
+[[sections]]
+title = "Driver"
+rows = [["Money", "/PlayerCurrency"], ["Reputation level", "/PlayerGeneralStats/StatReputationLevel"], ["Reputation points", "/PlayerGeneralStats/StatReputationPoints"]]
+
+[[sections]]
+title = "Records"
+rows = [["Money won", "/PlayerGeneralStats/StatCashWon"], ["Money spent", "/PlayerGeneralStats/StatCashSpent"], ["Top speed", "/PlayerGeneralStats/StatMaxSpeed"], ["Drift points", "/PlayerGeneralStats/StatDriftPoints"], ["Best drift (points)", "/PlayerGeneralStats/StatMaxDriftPoints"], ["Longest drift (distance)", "/PlayerGeneralStats/StatDriftMaxDist"], ["Longest drift (time)", "/PlayerGeneralStats/StatDriftMaxTime"]]

@@ -55,8 +55,21 @@ fn limited(d: &[u8], at: Range<usize>) -> Option<(Range<usize>, i64, i64)> {
     parts.next().is_none().then_some((at.start..at.start + value.len(), low, high))
 }
 
+/// Skill names read from the save, listed so the translation catalogs track them.
+#[allow(dead_code)]
+fn skill_texts() -> [&'static str; 7] {
+    use crate::i18n::tr;
+    [tr("One-handed melee"), tr("Two-handed melee"), tr("Find traps and secret doors"), tr("Lockpick and disarm traps"), tr("Divine Favor"), tr("Smite"), tr("Wounding")]
+}
+
 /// "OneHandedMelee" in words.
 fn words(name: &str) -> String {
+    // The four the game writes differently on its character sheet.
+    for (id, shown) in [("OneHandedMelee", "One-handed melee"), ("TwoHandedMelee", "Two-handed melee"), ("Find Traps Secret Doors", "Find traps and secret doors"), ("Lockpick Disarm Traps", "Lockpick and disarm traps")] {
+        if name == id {
+            return shown.into();
+        }
+    }
     let mut out = String::new();
     for c in name.chars() {
         let inside = out.ends_with(|c: char| c.is_ascii_lowercase());
@@ -78,7 +91,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (label, name) in [("Name", "User Assigned Name"), ("Race", "Race"), ("Spirit", "Spirit")] {
         if let Some(at) = line(name) {
             // The game writes names in the code page of the player's Windows.
-            let value: String = text[at].iter().map(|b| *b as char).collect();
+            let value = super::bethesda_legacy_text(&text[at]);
             t.show(&["Character", label], value.rsplit('/').next().unwrap_or_default());
         }
     }
@@ -130,7 +143,7 @@ mod tests {
         assert_eq!(t.view["Skills"]["Thought magic"], serde_json::json!({ "Fire": 65 }));
         t.set("/Attributes/Agility", 10.into()).unwrap();
         assert!(t.set("/Attributes/Agility", 11.into()).is_err());
-        t.set("/Skills/Fighting/One-handed-melee", 300.into()).unwrap();
+        t.set("/Skills/Fighting/One-handed melee", 300.into()).unwrap();
         t.set("/Character/Unspent skill points", 40.into()).unwrap();
         let want = TEXT.replace("=4,3", "=10,3").replace("=137,", "=300,").replace("Skill Points=0", "Skill Points=40");
         assert_eq!(unpack(&t.to_bytes().unwrap()).unwrap(), want.as_bytes());
