@@ -1194,7 +1194,7 @@ impl<'a> P<'a> {
                     return Ok(Value::String(format!("<{n} values>")));
                 }
                 (0..n).try_for_each(|i| self.scalar(k, &item(i), sizes).map(|v| out.push(v)))?;
-                if other == "IntProperty" {
+                if matches!(other, "IntProperty" | "StrProperty") {
                     self.spot(ptr, count_at, sizes, vec![]);
                 }
             }
@@ -2218,6 +2218,27 @@ pub(crate) mod tests {
         let mut other = save.clone();
         other[at] = b'x';
         assert!(parse(&other).unwrap().view.get("Add items").is_none());
+    }
+
+    /// A Goat Simulator 3 save that owns this gear.
+    pub(crate) fn goat(gear: &[&str]) -> Vec<u8> {
+        let mut save = header("/Script/Goat2.GGSaveGame");
+        let mut v = (gear.len() as i32).to_le_bytes().to_vec();
+        v.extend(gear.iter().flat_map(|g| fs(g)));
+        save.extend(prop("UnlockedGoatGear", "ArrayProperty", &fs("StrProperty"), &v, false));
+        save.extend(fs("None"));
+        save.extend(0i32.to_le_bytes());
+        save
+    }
+
+    #[test]
+    fn goat_gear_joins_its_list() {
+        let save = goat(&["gear_back_batwings"]);
+        let mut t = parse(&save).unwrap();
+        assert!(t.view.pointer("/Add items/Gear/Back: bat wings").is_none());
+        t.set("/Add items/Gear/Back: bindle", Value::Bool(true)).unwrap();
+        let back = parse(&t.to_bytes().unwrap()).unwrap();
+        assert_eq!(back.view.pointer("/UnlockedGoatGear"), Some(&serde_json::json!(["gear_back_batwings", "gear_back_bindle"])));
     }
 
     /// One world character's map entry: `player` or a Pal, with the parts a real one carries that

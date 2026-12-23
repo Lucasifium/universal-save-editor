@@ -15,15 +15,15 @@ const B1: usize = 0x30;
 const B1_LEN: usize = 0x8C;
 const B2: usize = 0xBC;
 
-fn le32(d: &[u8], at: usize) -> u32 {
+pub(super) fn le32(d: &[u8], at: usize) -> u32 {
     u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
 }
 
-fn put32(d: &mut [u8], at: usize, v: u32) {
+pub(super) fn put32(d: &mut [u8], at: usize, v: u32) {
     d[at..at + 4].copy_from_slice(&v.to_le_bytes());
 }
 
-fn crc32(d: &[u8]) -> u32 {
+pub(super) fn crc32(d: &[u8]) -> u32 {
     let mut c = !0u32;
     for &b in d {
         c ^= u32::from(b);
@@ -35,7 +35,7 @@ fn crc32(d: &[u8]) -> u32 {
 }
 
 /// Takes the keystream off (`sign` = -1) or puts it back on (`sign` = 1).
-fn nacci(buf: &mut [u8], seed: u32, add: bool) {
+pub(super) fn nacci(buf: &mut [u8], seed: u32, add: bool) {
     let mut n = seed;
     for b in buf {
         n = n.wrapping_mul(0x3D09);
@@ -134,7 +134,7 @@ fn post(p: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     Ok(())
 }
 
-fn text(d: &[u8], at: usize, n: usize) -> String {
+pub(super) fn text(d: &[u8], at: usize, n: usize) -> String {
     let s = &d[at..at + n];
     let end = s.iter().position(|&c| c == 0).unwrap_or(n);
     String::from_utf8_lossy(&s[..end]).into_owned()

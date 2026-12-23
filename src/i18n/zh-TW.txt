@@ -66507,3 +66507,93 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, expe
 
 Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
 = 遊戲畫面：盧克，以及主角、同伴和寵物的等級、經驗、HP和能力值
+
+0000.bin and the other numbered saves, from the PC version (the encryption is handled) or the Switch. Yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods you own, for both stories.
+= PC 版（加密會自動處理）或 Switch 版的 0000.bin 及其他編號存檔。兩個故事的日圓、隊伍記憶體、隊伍中數碼寶貝的 ABI、CAM 和性格，以及你擁有的消耗品、裝備和農場用品。
+
+A ys6_NN.nacci save (the cipher and both checksums are handled). Gold and HP.
+= ys6_NN.nacci 存檔（加密和兩個總和檢查碼會自動處理）。金幣和 HP。
+
+A yso_NN.bin save from the PC or Switch version (the cipher and both checksums are handled). The SP you spend on blessings.
+= PC 版或 Switch 版的 yso_NN.bin 存檔（加密和兩個總和檢查碼會自動處理）。用於祝福的 SP。
+
+ABI
+= ABI
+
+CAM (%)
+= CAM（%）
+
+Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten.
+= 請先關閉遊戲並關閉 Steam 雲存檔。遊戲的兩個總和檢查碼會被重新寫入。
+
+Close the game and turn off Steam cloud saves first. The save's encryption and checksum are handled.
+= 請先關閉遊戲並關閉 Steam 雲存檔。存檔的加密和總和檢查碼會自動處理。
+
+Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= 請先關閉遊戲並關閉 Steam 雲存檔。存檔的加密會自動處理。
+
+Closet Key
+= 衣櫃鑰匙
+
+Game screen: Adol's gold, HP and maximum HP; the save's two cipher layers and checksums are handled
+= 遊戲畫面：亞特魯的金幣、HP 和最大 HP；存檔的兩層加密和總和檢查碼會自動處理
+
+Game screen: difficulty, unlocked rewards, and what Rebecca and Billy carry, for every save in the file; the encryption and checksum are handled
+= 遊戲畫面：檔案中每個存檔的難度、已解鎖的獎勵，以及瑞貝卡和比利攜帶的物品；加密和總和檢查碼會自動處理
+
+Game screen: karma tokens and all the gear your goat can own; the save's encryption is handled
+= 遊戲畫面：業力代幣和山羊可以擁有的所有裝備；存檔的加密會自動處理
+
+Game screen: the SP you spend on blessings; the save's two cipher layers and checksums are handled
+= 遊戲畫面：用於祝福的 SP；存檔的兩層加密和總和檢查碼會自動處理
+
+Game screen: the ammo, herbs, sprays, ink ribbons and defense items carried or kept in the item box, for every save in the file; the encryption and checksum are handled
+= 遊戲畫面：檔案中每個存檔攜帶或存放在物品箱中的彈藥、草藥、噴霧、墨帶和防身道具；加密和總和檢查碼會自動處理
+
+Game screen: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods, for both stories; the PC version's encryption is handled, and Switch saves open too
+= 遊戲畫面：兩個故事的日圓、隊伍記憶體、隊伍中數碼寶貝的 ABI、CAM 和性格，以及消耗品、裝備和農場用品；PC 版的加密會自動處理，Switch 存檔也能開啟
+
+Hacker rank
+= 駭客等級
+
+Infinite Handgun ammo
+= 無限手槍彈藥
+
+Infinite Hunting Gun ammo
+= 無限獵槍彈藥
+
+Items (Cyber Sleuth)
+= 物品（Cyber Sleuth）
+
+Items (Hacker's Memory)
+= 物品（Hacker's Memory）
+
+Leech Hunter
+= 水蛭獵人
+
+Magnum Revolver
+= 麥格農左輪手槍
+
+Party memory
+= 隊伍記憶體
+
+PlayerGoatSave.sav from AppData\\Local\\Goat2\\Saved\\SaveGames (the encryption is handled). Karma tokens and the gear your goat owns.
+= AppData\\Local\\Goat2\\Saved\\SaveGames 中的 PlayerGoatSave.sav（加密會自動處理）。業力代幣和山羊擁有的裝備。
+
+Stories
+= 故事
+
+Sub-Machinegun
+= 衝鋒槍
+
+Sub-Machinegun ammo
+= 衝鋒槍彈藥
+
+This save can take new entries here, but not lose any.
+= 此存檔可以在這裡加入新項目，但不能移除項目。
+
+biodata.bin from Steam\\userdata\\<account>\\304240\\remote (the encryption and checksum are handled). The ammo, herbs, sprays, ink ribbons and defense items you carry or keep in the item box, for every save in the file.
+= Steam\\userdata\\<account>\\304240\\remote 中的 biodata.bin（加密和總和檢查碼會自動處理）。檔案中每個存檔攜帶或存放在物品箱中的彈藥、草藥、噴霧、墨帶和防身道具。
+
+data0.bin from Steam\\userdata\\<account>\\339340\\remote (the encryption and checksum are handled). For every save in the file: the difficulty, the rewards, and what Rebecca and Billy carry.
+= Steam\\userdata\\<account>\\339340\\remote 中的 data0.bin（加密和總和檢查碼會自動處理）。檔案中每個存檔的難度、獎勵，以及瑞貝卡和比利攜帶的物品。

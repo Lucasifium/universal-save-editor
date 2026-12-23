@@ -1,0 +1,11 @@
+name = "Ys Origin"
+tab = "Tower"
+accent = [170, 120, 60]
+kind = "Ys Origin save"
+markers = ["/Save/SP"]
+subtitle = '''A yso_NN.bin save from the PC or Switch version (the cipher and both checksums are handled). The SP you spend on blessings.'''
+tiles = [["SP", "/Save/SP"]]
+
+[[sections]]
+title = "Saved game"
+rows = [["SP", "/Save/SP"], ["Place", "/Save/Place"], ["Time played", "/Save/Time played"], ["Date", "/Save/Date"], ["Time", "/Save/Time"]]

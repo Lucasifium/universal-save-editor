@@ -133,6 +133,8 @@ pub enum Layer {
     Snappy,
     /// gzip in a file kept at one size, filled up with zeros (Windbound); the number is that size.
     PaddedGzip(usize),
+    /// Goat Simulator 3: AES over a zlib stream, behind a small header.
+    Goat3,
     /// Bloons TD 5: `DGDATA`, a checksum and JSON text with a small number added to each byte.
     Bloons,
     /// A 12-byte header (12, unpacked size, packed size) and one zlib stream (Wandering Sword).
@@ -546,6 +548,7 @@ impl Layer {
             }
             Layer::Gzip => "gzip".into(),
             Layer::PaddedGzip(_) => "gzip, filled up with zeros".into(),
+            Layer::Goat3 => "Goat Simulator 3 encryption and zlib".into(),
             Layer::Bloons => "Bloons TD 5 checksum and byte shift".into(),
             Layer::Zlib => "zlib".into(),
             Layer::Deflate => "deflate".into(),
@@ -1489,6 +1492,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             }
             out
         }
+        Layer::Goat3 => fmt::goat3::close(&data)?,
         Layer::Bloons => fmt::bloons::close(&data),
         Layer::PaddedGzip(size) => {
             let mut out = compress(GzEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?;
@@ -2689,6 +2693,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
                 return Some((Layer::Scsc, text.unwrap_or(v)));
             }
         }
+    }
+    if let Some(v) = fmt::goat3::open(data) {
+        return Some((Layer::Goat3, v));
     }
     if let Some(v) = fmt::bloons::open(data) {
         return Some((Layer::Bloons, v));
@@ -4501,6 +4508,8 @@ mod tests {
     fn gzip() { roundtrip(&[Layer::Gzip]); }
     #[test]
     fn bloons() { roundtrip(&[Layer::Bloons]); }
+    #[test]
+    fn goat3() { roundtrip(&[Layer::Goat3]); }
     #[test]
     fn padded_gzip() {
         roundtrip(&[Layer::PaddedGzip(4096)]);

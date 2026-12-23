@@ -66442,3 +66442,93 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, expe
 
 Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
 = Spielansicht: Lucre, dazu Stufe, Erfahrung, HP und Werte des Helden, des Begleiters und des Haustiers
+
+0000.bin and the other numbered saves, from the PC version (the encryption is handled) or the Switch. Yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods you own, for both stories.
+= 0000.bin und die anderen nummerierten Spielstände, von der PC-Version (die Verschlüsselung wird erledigt) oder der Switch. Yen, Gruppenspeicher, ABI, CAM und Persönlichkeit der Digimon in der Gruppe sowie Vorräte, Ausrüstung und Farmwaren, die du besitzt, für beide Geschichten.
+
+A ys6_NN.nacci save (the cipher and both checksums are handled). Gold and HP.
+= Ein Spielstand ys6_NN.nacci (die Verschlüsselung und beide Prüfsummen werden erledigt). Gold und HP.
+
+A yso_NN.bin save from the PC or Switch version (the cipher and both checksums are handled). The SP you spend on blessings.
+= Ein Spielstand yso_NN.bin von der PC- oder Switch-Version (die Verschlüsselung und beide Prüfsummen werden erledigt). Die SP, die du für Segen ausgibst.
+
+ABI
+= ABI
+
+CAM (%)
+= CAM (%)
+
+Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten.
+= Schließe zuerst das Spiel und schalte die Steam-Cloud-Speicherung aus. Die beiden Prüfsummen des Spiels werden neu geschrieben.
+
+Close the game and turn off Steam cloud saves first. The save's encryption and checksum are handled.
+= Schließe zuerst das Spiel und schalte die Steam-Cloud-Speicherung aus. Verschlüsselung und Prüfsumme des Spielstands werden erledigt.
+
+Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= Schließe zuerst das Spiel und schalte die Steam-Cloud-Speicherung aus. Die Verschlüsselung des Spielstands wird erledigt.
+
+Closet Key
+= Schrankschlüssel
+
+Game screen: Adol's gold, HP and maximum HP; the save's two cipher layers and checksums are handled
+= Spielansicht: Adols Gold, HP und maximale HP; die beiden Verschlüsselungsebenen und Prüfsummen des Spielstands werden erledigt
+
+Game screen: difficulty, unlocked rewards, and what Rebecca and Billy carry, for every save in the file; the encryption and checksum are handled
+= Spielansicht: Schwierigkeit, freigeschaltete Belohnungen und was Rebecca und Billy tragen, für jeden Spielstand in der Datei; Verschlüsselung und Prüfsumme werden erledigt
+
+Game screen: karma tokens and all the gear your goat can own; the save's encryption is handled
+= Spielansicht: Karma-Marken und die gesamte Ausrüstung, die deine Ziege besitzen kann; die Verschlüsselung des Spielstands wird erledigt
+
+Game screen: the SP you spend on blessings; the save's two cipher layers and checksums are handled
+= Spielansicht: die SP, die du für Segen ausgibst; die beiden Verschlüsselungsebenen und Prüfsummen des Spielstands werden erledigt
+
+Game screen: the ammo, herbs, sprays, ink ribbons and defense items carried or kept in the item box, for every save in the file; the encryption and checksum are handled
+= Spielansicht: Munition, Kräuter, Sprays, Farbbänder und Verteidigungsgegenstände, getragen oder in der Itemkiste, für jeden Spielstand in der Datei; Verschlüsselung und Prüfsumme werden erledigt
+
+Game screen: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods, for both stories; the PC version's encryption is handled, and Switch saves open too
+= Spielansicht: Yen, Gruppenspeicher, ABI, CAM und Persönlichkeit der Digimon in der Gruppe sowie Vorräte, Ausrüstung und Farmwaren, für beide Geschichten; die Verschlüsselung der PC-Version wird erledigt, und Switch-Spielstände öffnen sich ebenfalls
+
+Hacker rank
+= Hackerrang
+
+Infinite Handgun ammo
+= Unendlich Pistolenmunition
+
+Infinite Hunting Gun ammo
+= Unendlich Jagdgewehrmunition
+
+Items (Cyber Sleuth)
+= Gegenstände (Cyber Sleuth)
+
+Items (Hacker's Memory)
+= Gegenstände (Hacker's Memory)
+
+Leech Hunter
+= Leech Hunter
+
+Magnum Revolver
+= Magnum-Revolver
+
+Party memory
+= Gruppenspeicher
+
+PlayerGoatSave.sav from AppData\\Local\\Goat2\\Saved\\SaveGames (the encryption is handled). Karma tokens and the gear your goat owns.
+= PlayerGoatSave.sav aus AppData\\Local\\Goat2\\Saved\\SaveGames (die Verschlüsselung wird erledigt). Karma-Marken und die Ausrüstung, die deine Ziege besitzt.
+
+Stories
+= Geschichten
+
+Sub-Machinegun
+= Maschinenpistole
+
+Sub-Machinegun ammo
+= Maschinenpistolenmunition
+
+This save can take new entries here, but not lose any.
+= Dieser Spielstand kann hier neue Einträge aufnehmen, aber keine verlieren.
+
+biodata.bin from Steam\\userdata\\<account>\\304240\\remote (the encryption and checksum are handled). The ammo, herbs, sprays, ink ribbons and defense items you carry or keep in the item box, for every save in the file.
+= biodata.bin aus Steam\\userdata\\<account>\\304240\\remote (Verschlüsselung und Prüfsumme werden erledigt). Munition, Kräuter, Sprays, Farbbänder und Verteidigungsgegenstände, die du trägst oder in der Itemkiste aufbewahrst, für jeden Spielstand in der Datei.
+
+data0.bin from Steam\\userdata\\<account>\\339340\\remote (the encryption and checksum are handled). For every save in the file: the difficulty, the rewards, and what Rebecca and Billy carry.
+= data0.bin aus Steam\\userdata\\<account>\\339340\\remote (Verschlüsselung und Prüfsumme werden erledigt). Für jeden Spielstand in der Datei: die Schwierigkeit, die Belohnungen und was Rebecca und Billy tragen.

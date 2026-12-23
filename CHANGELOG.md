@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Digimon Story Cyber Sleuth: Complete Edition: new screen for yen, party memory, the party's ABI, CAM and personality, and the items, in both stories. PC and Switch saves open.
+- Goat Simulator 3: new screen for karma tokens and the gear your goat owns. The save's encryption is handled.
+- Resident Evil 0 HD Remaster: new screen for the difficulty, the unlocked rewards, and the items and ammo Rebecca and Billy carry.
+- Resident Evil HD Remaster: new screen for the ammo, herbs, sprays, ink ribbons and defense items you carry or keep in the item box.
+- Ys Origin: new screen for SP. PC and Switch saves open.
+- Ys VI: The Ark of Napishtim: new screen for gold, HP and maximum HP.
 - Legend of Mana (PlayStation): new screen for Lucre, and the level, experience, HP and stats of the hero, the companion and the pet.
 - Gran Turismo 2 (PlayStation): new screen for credits and the medal of every licence test.
 - Digimon World 3 (PlayStation): new screen for bits, and the level, experience, HP, MP, stats and resistances of all eight partners.
