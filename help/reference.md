@@ -29,7 +29,7 @@ binary and stays an ironman save. It isn't converted to a normal one.
 
 ## Find my game's saves
 
-*Find my game's saves* (the big button on the start page, *Find saves* in the toolbar and the File menu) lists every one of the 680+ PC games the editor knows, with where it usually keeps its saves and what the files are called, and finds them on your computer: every Steam library (old and new `libraryfolders.vdf`) and `userdata`, Documents wherever Windows has it (moved to another drive, in OneDrive, or left in the user folder), AppData, LocalLow, Saved Games, Ubisoft Connect, Game Pass, and the install folders of Epic, GOG and other launchers. On Linux, macOS and the Steam Deck it also looks inside Proton, Wine, Heroic, Lutris, Bottles, CrossOver and Whisky prefixes, the native `~/.config`, `~/.local/share` and `Application Support` folders, and the folders of emulators such as DuckStation, PCSX2, Dolphin and Citra. Every search looks at all the usual places again, so a game or profile added since the last search is found without waiting.
+*Find my game's saves* (the big button on the start page, *Find saves* in the toolbar and the File menu) lists every PC game the editor knows, with where it usually keeps its saves and what the files are called, and finds them on your computer: every Steam library (old and new `libraryfolders.vdf`) and `userdata`, Documents wherever Windows has it (moved to another drive, in OneDrive, or left in the user folder), AppData, LocalLow, Saved Games, Ubisoft Connect, Game Pass, and the install folders of Epic, GOG and other launchers. On Linux, macOS and the Steam Deck it also looks inside Proton, Wine, Heroic, Lutris, Bottles, CrossOver and Whisky prefixes, the native `~/.config`, `~/.local/share` and `Application Support` folders, and the folders of emulators such as DuckStation, PCSX2, Dolphin and Citra. Every search looks at all the usual places again, so a game or profile added since the last search is found without waiting.
 
 The start page lists **Your games**, newest first, each one click away from its newest save. Games found on this computer come first (*Only games found here* hides the rest), then a short *Popular* list of well-known games, then every game under its first letter; a genre drop-down (RPG, Soulslike, Shooter, Strategy and so on) narrows the list, and typing a name opens the letters that hold it. Until a game is picked, the right-hand side says how the window works. Each game has a badge for how far the editor goes with it: *Screen* (a screen of its own), *Values* (every value by name) or *Hex* (hex view and value search). Found folders are remembered and checked first; the whole computer (every fixed drive; USB and network drives only if turned on in Settings) is searched on the first start, about once a week, and whenever you press *Search again*.
 
@@ -206,13 +206,13 @@ aren't supported. A patch meant for another region or version of the game can da
 keep the backup.
 </details>
 
-Big files open on a worker thread, and unpacking and decryption use every core.
+Big files open on a worker thread, and unpacking and decryption use every core. A save too big for the memory free on the computer opens in the hex view instead, where value search still works.
 
 ## File formats it opens
 
 Wrappers are peeled off automatically and re-applied in the same order when you save. Wherever
 possible only the values you edit are rewritten, and everything else stays byte-for-byte identical.
-The games with a screen of their own are listed under *Game screens* above.
+The games with a screen of their own are listed in [GAMES.md](../GAMES.md).
 
 **Game engines**
 
@@ -230,7 +230,7 @@ The games with a screen of their own are listed under *Game screens* above.
 | KiriKiri / KAG | `.ksd`, `.kdt` (`saveStruct` text: plain, scrambled, packed or after a load-screen picture) |
 | Adventure Creator (Unity) | save files in JSON, XML or binary form; global and scene variables one by one |
 | Unity (Odin Serializer) | binary data of any game; dictionaries by key |
-| WOLF RPG Editor | `SaveData<nn>.sav` (scrambled or plain, with its byte-sum check; the game's own database and its plain variables, up to version 3.279), for viewing |
+| WOLF RPG Editor | `SaveData<nn>.sav` (scrambled or plain, with its byte-sum check; the game's own database and its plain variables, up to version 3.279) |
 | Kagero: Deception II (PlayStation) | *Traps* (PlayStation memory card, `.mcs`, `.psx` or `.psv` save, USA and Europe): the Ark you hold and the total earned, clear count, slain enemies, endings seen, every trap unlocked and how often each was used, and the options; the check bytes are written again |
 | LÖVE / Lua games | `return { ... }` table saves (plain or deflated) |
 | TyranoScript / TyranoBuilder | *Story* (`.sav`, URL-escaped JSON): the variables of every save slot, and those all slots share |

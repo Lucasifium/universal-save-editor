@@ -1,0 +1,36 @@
+name = "Sniper Ghost Warrior 3"
+tab = "Sniper"
+accent = [90, 150, 110]
+kind = "Sniper Ghost Warrior 3 progress"
+markers = ["/Resources", "/Paths"]
+subtitle = '''default_main_GlobalData.CSF from %USERPROFILE%\Saved Games\Sniper Ghost Warrior 3\SaveGames. Money, crafting parts, skill points, skills, and the ammo and gadgets in your stash. Close the game first.'''
+tiles = [["Money", "/Resources/Money"]]
+
+[[sections]]
+title = "Resources"
+rows = [
+    ["Money", "/Resources/Money"],
+    ["Bullet heads", "/Resources/Bullet heads"],
+    ["Mechanical parts", "/Resources/Mechanical parts"],
+    ["Electronic parts", "/Resources/Electronic parts"],
+    ["Chemicals", "/Resources/Chemicals"],
+    ["Plants", "/Resources/Plants"],
+]
+
+[[tables]]
+title = "Skill points"
+path = "/Paths"
+name = ["/Path"]
+cols = [["Skill points", "/Skill points"], ["Tier", "/Tier"]]
+
+[[tables]]
+title = "Stash"
+path = "/Stash"
+name = ["/Item"]
+cols = [["In the stash", "/In the stash"], ["Carried", "/Carried"]]
+
+[[tables]]
+title = "Skills"
+path = "/Skills"
+name = ["/Skill"]
+cols = [["Unlocked", "/Unlocked"]]

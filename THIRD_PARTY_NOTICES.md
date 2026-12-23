@@ -224,6 +224,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Trilogy Save Editor (Mass Effect save layouts, item and talent names; the Mass Effect 2 and 3 story flag tables in `src/fmt/data/me2_plot.tsv` and `me3_plot.tsv` are converted from its plot databases)](https://github.com/KarlitosVII/trilogy-save-editor) | Karlitos | CeCILL-2.1 (compatible with the GNU GPL, article 5.3.4) |
 | [xoreos (KOTOR and Neverwinter Nights save layout)](https://github.com/xoreos/xoreos) | the xoreos team | facts only (file layouts, ids and names), credited |
 | [KotOR Savegame Editor (KOTOR save fields, party table, NPC numbers)](https://github.com/Fair-Strides/KotOR-Save-Editor) | tk102, Fair-Strides and contributors | facts only (file layouts, ids and names), credited |
+| [KotOR.js (KOTOR feat numbers, read for facts)](https://github.com/KobaltBlu/KotOR.js) | KobaltBlu | GPL-3.0 |
+| [PyKotor (KOTOR script constants, read for facts)](https://github.com/OpenKotOR/PyKotor) | the PyKotor contributors | LGPL-3.0-or-later |
 | [sotor (KOTOR save layout)](https://github.com/StarfishXeno/sotor) | StarfishXeno | facts only (file layouts, ids and names), credited |
 | [rakata-save docs (KOTOR save layout)](https://github.com/ivy/nwscript) | Ivy Evans | facts only (no code used), credited |
 | [neverwinter.nim (GFF and ERF formats)](https://github.com/niv/neverwinter.nim) | Bernhard Stöckner (niv) and contributors | facts only (no code used), credited |
@@ -278,6 +280,13 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [game-tools-collection (Persona 3 and Persona 3 FES save layouts and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Advance Wars save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (save layouts, names and sums of The Legend of Zelda: Link's Awakening, Donkey Kong Country 1 to 3, Wario Land 1 to 4, Sonic Advance 1 to 3, Kirby's Adventure, Skies of Arcadia Legends, Resident Evil Zero, Super Smash Bros. Brawl, Mario Party 1 and 2, Shining Force, Diddy Kong Racing and Pokémon Trading Card Game)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [game-tools-collection (save layouts, names and sums of Final Fantasy, Phantasy Star, Super Mario Kart, Super Punch-Out!!, Yoshi's Story, Pokémon Snap and Sonic Rush)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [game-tools-collection (save layouts, names and sums of Solatorobo, Muramasa and Sonic Adventure 2)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [game-tools-collection (save layouts, names and sums of Shining Force III, Shining the Holy Ark, ActRaiser and Golden Axe Warrior)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [game-tools-collection (save layouts, names and sums of Castlevania (Nintendo 64), Quest 64, Sonic 3 & Knuckles, Soleil and Tales of Phantasia)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [sky-save (Pokémon Mystery Dungeon: Explorers of Sky save layout)](https://github.com/AregevDev/sky-save) | AregevDev | Apache-2.0 |
+| [SkyTemple Randomizer (Pokémon Mystery Dungeon species list)](https://github.com/SkyTemple/skytemple-randomizer) | Capypara and the SkyTemple Contributors | GPL-3.0-or-later |
+| [game-tools-collection (save layouts, names and sums of 3D Dot Game Heroes and Theatrhythm Final Fantasy: Curtain Call)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Castlevania: Circle of the Moon, Harmony of Dissonance, Aria of Sorrow, Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia save layouts, names and sums; the Castlevania collections)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Paper Mario: The Thousand-Year Door save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Super Mario RPG save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
@@ -399,7 +408,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Universal Koei Tecmo Save Editor (Warriors Orochi 1, 3 Ultimate and 4, Samurai Warriors 2, 4-II and 5, Dynasty Warriors 7 XL and Warriors All-Stars envelopes, key derivation and field offsets, and the Atelier Sophie/Firis layouts, ported)](https://github.com/Sanrenan/Universal-Koei-Tecmo-Save-Editor) | Sanrenan | MIT |
 | [nier_replicant (save layout)](https://github.com/dskrypa/nier_replicant) | dskrypa | MIT |
 | [GenZ-Save-File-Editor (Generation Zero item hashes and names)](https://github.com/GrimChan/GenZ-Save-File-Editor) | GrimChan | MIT |
-| [RSWreckGarage (Wreckfest profile container and career layout)](https://github.com/RootSwitch/RSWreckGarage) | RootSwitch | Unlicense |
+| [RSWreckGarage (Wreckfest profile container, career and car paint layout)](https://github.com/RootSwitch/RSWreckGarage) | RootSwitch | Unlicense |
 | [The-Evil-Within-Checksum-Scripts (inventory.zwei checksum and layout)](https://github.com/xymox12/The-Evil-Within-Checksum-Scripts) | xymox12 | MIT |
 | [Gibbed.Borderlands (Borderlands character save layout)](https://github.com/gibbed/Gibbed.Borderlands) | Rick (gibbed) | zlib |
 | [Odin Serializer (binary entry layout used by Spiritfarer, Big Ambitions and BALL x PIT saves)](https://github.com/TeamSirenix/odin-serializer) | Sirenix | Apache-2.0; format facts only, no code copied |
@@ -444,6 +453,11 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Penumbra: Overture source (limits of health and battery, read for facts)](https://github.com/FrictionalGames/PenumbraOverture) | Frictional Games | GPL-3.0 |
 | [GenomeSDK-R (Risen skill order and stack kinds, read for facts)](https://github.com/AdanosGotoman/GenomeSDK-R) | AdanosGotoman | no licence, facts only |
 | [ScummVM (save layouts and item names of Might and Magic: World of Xeen, Might and Magic I, Ultima IV, Ultima VIII and Eye of the Beholder)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
+| [Medieval-Dynasty-Save-Editor (Medieval Dynasty item names and save layout)](https://github.com/sopleb/Medieval-Dynasty-Save-Editor) | sopleb | MIT |
+| [SPT-AKI-Profile-Editor (Single Player Tarkov hideout stations and their levels)](https://github.com/SkiTles55/SPT-AKI-Profile-Editor) | Dmitry Khudyakov (SkiTles55) | MIT |
+| [TR-SaveMaster (save layout of the first five Tomb Raider games, read for facts)](https://github.com/JulianOzelRose/TR-SaveMaster) | JulianOzelRose | no licence, facts only |
+| [dethrace (layout and checksum of the Carmageddon save, read for facts)](https://github.com/dethrace-labs/dethrace) | dethrace-labs | GPL-3.0 |
+| [Descent 3 (save file layout)](https://github.com/DescentDevelopers/Descent3) | Parallax Software and the Descent 3 contributors | GPL-3.0 |
 | [ReMoM (Master of Magic save layout, retort and spell names)](https://github.com/jbalcomb/ReMoM) | jbalcomb | GPL-3.0 |
 | [TIE Fighter Pilot Editor (Star Wars: TIE Fighter pilot layout and craft names)](https://github.com/j-mathes/TIE-Fighter-Pilot-Editor) | j-mathes | GPL-3.0 |
 | [imp (Imperialism II save layout)](https://github.com/chriswilding/imp) | Chris Wilding | Apache-2.0 |
@@ -535,6 +549,13 @@ Copyright notices of the projects above whose code or tables were used:
 - game-tools-collection (Persona 3 and Persona 3 FES save layouts and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Advance Wars save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (save layouts, names and sums of The Legend of Zelda: Link's Awakening, Donkey Kong Country 1 to 3, Wario Land 1 to 4, Sonic Advance 1 to 3, Kirby's Adventure, Skies of Arcadia Legends, Resident Evil Zero, Super Smash Bros. Brawl, Mario Party 1 and 2, Shining Force, Diddy Kong Racing and Pokémon Trading Card Game): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- game-tools-collection (save layouts, names and sums of Final Fantasy, Phantasy Star, Super Mario Kart, Super Punch-Out!!, Yoshi's Story, Pokémon Snap and Sonic Rush): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- game-tools-collection (save layouts, names and sums of Solatorobo, Muramasa and Sonic Adventure 2): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- game-tools-collection (save layouts, names and sums of Shining Force III, Shining the Holy Ark, ActRaiser and Golden Axe Warrior): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- game-tools-collection (save layouts, names and sums of Castlevania (Nintendo 64), Quest 64, Sonic 3 & Knuckles, Soleil and Tales of Phantasia): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- sky-save (Pokémon Mystery Dungeon: Explorers of Sky save layout): Copyright AregevDev. Licensed under Apache-2.0.
+- SkyTemple Randomizer (Pokémon Mystery Dungeon species list): Copyright (c) 2020-2024 Capypara and the SkyTemple Contributors. Licensed under GPL-3.0-or-later.
+- game-tools-collection (save layouts, names and sums of 3D Dot Game Heroes and Theatrhythm Final Fantasy: Curtain Call): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Castlevania: Circle of the Moon, Harmony of Dissonance, Aria of Sorrow, Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia save layouts, names and sums; the Castlevania collections): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Paper Mario: The Thousand-Year Door save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Super Mario RPG save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
@@ -571,6 +592,8 @@ Copyright notices of the projects above whose code or tables were used:
 - JadeForge (Jade Empire save layout, limits and names): Copyright (c) 2026 Nils Feierabend. Licensed under MIT.
 - ark-savegame-toolkit (ARK: Survival Evolved world and character file layout): Copyright (c) 2016 Roland Firmont. Licensed under MIT.
 - Core-Keeper-Save-Editor (Core Keeper level curve and world session): Copyright (c) 2026 YuYueSama. Licensed under MIT.
+- Medieval-Dynasty-Save-Editor (Medieval Dynasty item names and save layout): Copyright (c) 2026 sopleb. Licensed under MIT.
+- SPT-AKI-Profile-Editor (Single Player Tarkov hideout stations and their levels): Copyright (c) 2022 Дмитрий Худяков. Licensed under MIT.
 - Drydock (Escape Velocity Nova pilot layout and encryption): Copyright (c) 2026 geuis. Licensed under MIT.
 - OpenSC2K (SimCity 2000 city layout): Copyright (c) 2026 Nicholas Ochoa. Licensed under MIT.
 - WhereAreWe (Might and Magic I and II roster layout, item names): Copyright (c) 2023 ericvanheest. Licensed under MIT.

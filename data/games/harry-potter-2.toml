@@ -1,0 +1,30 @@
+name = "Harry Potter and the Chamber of Secrets"
+tab = "Player"
+accent = [40, 100, 70]
+kind = "Harry Potter and the Chamber of Secrets save"
+markers = ["/Save/Level"]
+subtitle = '''A .usa file from the Save folder. Health, beans, potions and house points. Close the game first.'''
+tiles = [
+    ["Map", "/Save/Level"],
+    ["Bertie Bott's Beans", "/Player/Bertie Bott's Beans"],
+    ["Gryffindor", "/House points/Gryffindor"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Bertie Bott's Beans", "/Player/Bertie Bott's Beans"],
+    ["Wiggenweld potions", "/Player/Wiggenweld potions"],
+    ["Wiggentree bark", "/Player/Wiggentree bark"],
+    ["Flobberworm mucus", "/Player/Flobberworm mucus"],
+]
+
+[[sections]]
+title = "House points"
+rows = [
+    ["Gryffindor", "/House points/Gryffindor"],
+    ["Slytherin", "/House points/Slytherin"],
+    ["Hufflepuff", "/House points/Hufflepuff"],
+    ["Ravenclaw", "/House points/Ravenclaw"],
+]

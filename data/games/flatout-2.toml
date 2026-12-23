@@ -1,0 +1,15 @@
+name = "FlatOut 2"
+tab = "Player"
+accent = [190, 110, 30]
+kind = "FlatOut 2 save"
+markers = ["/Player/Money"]
+subtitle = '''A player001.sav file from the Savegame folder. Money. Close the game first.'''
+tiles = [
+    ["Name", "/Player/Name"],
+    ["Money", "/Player/Money"],
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"

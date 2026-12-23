@@ -1,0 +1,23 @@
+name = "Kena: Bridge of Spirits"
+tab = "Kena"
+accent = [70, 140, 150]
+kind = "Kena: Bridge of Spirits save"
+markers = ["/Kena/Crystals"]
+subtitle = '''SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, health upgrades, abilities and hats. Close the game first.'''
+tiles = [["Crystals", "/Kena/Crystals"], ["Rot", "/Kena/Rot"]]
+
+[[sections]]
+title = "Kena"
+rows = [["Crystals", "/Kena/Crystals"], ["Rot", "/Kena/Rot"], ["Health upgrades", "/Kena/Health upgrades"]]
+
+[[tables]]
+title = "Abilities"
+path = "/Abilities"
+name = []
+cols = [["Learned", "/Learned"]]
+
+[[tables]]
+title = "Hats"
+path = "/Hats"
+name = []
+cols = [["Count", "/Count"]]

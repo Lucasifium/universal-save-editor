@@ -1,0 +1,9 @@
+name = "Epistory - Typing Chronicles"
+tab = "Skills"
+accent = [210, 150, 90]
+kind = "Easy Save 2 file"
+markers = ["/UnassignedSkillPointCount", "/SkillLevelArray"]
+subtitle = '''skill_manager.bin from the Epistory folder. Skill points. Close the game first.'''
+tiles = [
+    ["Skill points", "/UnassignedSkillPointCount"],
+]

@@ -1,0 +1,6 @@
+name = "Wreckfest garage"
+tab = "Paint"
+accent = [230, 120, 40]
+kind = "Wreckfest garage"
+markers = ["/Cars"]
+subtitle = '''cars5.ccrs, beside career.cres in the game's profile folder. Give each car a color, or paint them all at once. Pick Factory paint to take a color off again. Close the game first.'''
