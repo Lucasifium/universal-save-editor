@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Lost Planet 3: new screen for T-Energy and ammo.
+- Codename: Panzers, Phase Two: new screen for prestige and the experience of your units.
+- Codename: Panzers, Phase One: new screen for prestige and the experience of your units.
 - The Lord of the Rings: The Battle for Middle-earth: new screen for the level, experience and kills of your campaign armies.
 - Ghost Master: new screen for gold plasm, open hauntings and scores.
 - The Bureau: XCOM Declassified: new screen for the experience and kills of every agent.

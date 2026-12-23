@@ -14,7 +14,6 @@ title = "Agents"
 path = "/Agents"
 name = ["/Name"]
 cols = [
-    ["Class", "/Class"],
     ["Level", "/Level"],
     ["Experience", "/Experience"],
     ["Kills", "/Kills"],

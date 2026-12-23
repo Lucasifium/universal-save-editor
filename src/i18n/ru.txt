@@ -57513,7 +57513,7 @@ Game screen: the last opponent beaten, wins, losses, circuit scores and best tim
 = Экран игры: последний побеждённый соперник, победы, поражения, очки лиг и лучшее время всех восьми слотов
 
 Heal
-= Heal
+= Лечение
 
 Herb
 = Herb
@@ -59686,3 +59686,25 @@ Ellie
 
 Abby
 = Эбби
+
+# Codename: Panzers, Phase One
+
+Any .save file from the SaveGames folder of a campaign. The experience of the units can be changed before a mission and after you win it, but not during one. Prestige, units and experience. Close the game first.
+= Любой файл .save кампании из папки SaveGames. Опыт отрядов можно менять перед заданием и после победы, но не во время задания. Престиж, единицы и опыт. Сначала закройте игру.
+Game screen: prestige, units and experience
+= Экран игры: престиж, единицы и опыт
+
+# Lost Planet 3
+
+SPCheckpoint0.sav from the SaveSlot folder you play. Ammo can be changed for the weapons you carry. T-Energy and ammo. Close the game first.
+= SPCheckpoint0.sav из папки SaveSlot вашей игры. Боезапас можно менять у оружия, которое при вас. Термоэнергия и боеприпасы. Сначала закройте игру.
+Game screen: T-Energy and ammo
+= Экран игры: термоэнергия и боеприпасы
+T-Energy
+= Термоэнергия
+Halberd rifle
+= Винтовка «Халберд»
+Disc grenades
+= Дисковые гранаты
+Pulse rifle
+= Импульсная винтовка

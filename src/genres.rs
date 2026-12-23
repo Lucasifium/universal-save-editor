@@ -1149,4 +1149,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("The Lord of the Rings: The Battle for Middle-earth", "strategy"),
     ("System Shock (2023)", "shooter"),
     ("Gungrave G.O.R.E", "action"),
+    ("Codename: Panzers, Phase One", "strategy"),
+    ("Codename: Panzers, Phase Two", "strategy"),
+    ("Lost Planet 3", "shooter"),
 ];
