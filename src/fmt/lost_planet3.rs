@@ -12,8 +12,8 @@ const VERSION: u32 = 14;
 const PLAYER: &[u8] = b"LostPlanetGameContent.LPPlayerPawnContent\0";
 const WEAPON: &[u8] = b"LostPlanetGameContent.LPWeapon";
 const AMMO: &[u8] = b"LPTuneDataAmmo";
-/// The T-Energy, another number and four more bytes for each of four that are 0.
-const BEFORE_LIST: usize = 24;
+/// The T-Energy, another number and nineteen bytes that are 0.
+const BEFORE_LIST: usize = 27;
 /// The most the game lets you hold; it is written next to the T-Energy in the player's pockets.
 const MOST_ENERGY: i64 = 1_000_000;
 const MOST_AMMO: i64 = 999;
@@ -67,7 +67,7 @@ fn reserve(d: &[u8], at: usize) -> Option<(&[u8], usize)> {
 fn is_list(d: &[u8], at: usize) -> bool {
     let entry = |p: usize| ammo(d, p).map(|(_, p)| p + 4).filter(|&p| matches!(d.get(p), Some(0 | 1))).map(|p| p + 1);
     let full = u32_at(d, at).filter(|n| (1..=64).contains(n)).and_then(|n| (0..n).try_fold(at + 4, |p, _| entry(p)));
-    full.is_some() && at >= BEFORE_LIST && d[at - 16..at].iter().all(|&b| b == 0)
+    full.is_some() && at >= BEFORE_LIST && d[at - 19..at].iter().all(|&b| b == 0)
 }
 
 struct Save<'a> {
@@ -80,7 +80,7 @@ fn walk(d: &[u8]) -> Option<Save<'_>> {
     if u32_at(d, 0)? != VERSION {
         return None;
     }
-    let (_, p) = text(d, 8)?;
+    let (_, p) = text(d, 4)?;
     text(d, p)?;
     let player = find(d, p, PLAYER)?;
     let mut from = player;
@@ -142,7 +142,7 @@ mod tests {
 
     fn sample() -> Vec<u8> {
         let mut d = Vec::new();
-        put(&mut d, &[VERSION, 7]);
+        put(&mut d, &[VERSION]);
         put_text(&mut d, "HUB_02");
         put_text(&mut d, "hub_a1_p");
         d.extend([0; 40]);
@@ -164,7 +164,8 @@ mod tests {
             put_text(&mut d, "tunedata_quests.LPObjectiveBool_30");
             d.push(1);
             d.extend(energy.to_le_bytes());
-            put(&mut d, &[0, 0, 0, 0, 0, 2]);
+            d.extend([0; 23]);
+            put(&mut d, &[2]);
             for (kind, n) in [("Pistol_Default", 0), ("Shotgun_Default", 45)] {
                 put_text(&mut d, &format!("LPTuneDataAmmo{kind}"));
                 put(&mut d, &[n]);
