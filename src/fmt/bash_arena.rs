@@ -116,4 +116,10 @@ mod tests {
         assert!(parse(format!("{SAVE}{{Vehicles.Krazy8S.locked}} = {{true}}\r\n").as_bytes()).is_none());
         assert!(parse(&SAVE.as_bytes()[..40]).is_none());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("SAVE", SAVE.as_bytes(), 30);
+    }
 }
