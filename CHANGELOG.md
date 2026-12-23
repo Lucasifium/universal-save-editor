@@ -2,6 +2,28 @@
 
 ## Unreleased
 
+- Command & Conquer: Renegade: new screen for health, armor and ammo.
+- Vampire: The Masquerade - Redemption: new screen for money and each party member's experience, health, blood, humanity, strength, dexterity and stamina.
+- Beyond Good & Evil (2003): new screen for units.
+- Blade Runner (1997): new screen for chinyen, difficulty and special ammunition.
+- Oddworld: Abe's Oddysee and Abe's Exoddus: new screens for the Mudokons you rescued.
+- Blood (1997): new screen for health, armor, ammo, weapons and items.
+- Thief Gold, Thief: The Dark Project and Thief II: new screens for health, arrows, potions and bombs.
+- Halo: Combat Evolved (2003): new screen for health, shield, grenades and ammo.
+- Medal of Honor: Allied Assault and Spearhead: new screen for health, ammo and grenades.
+- American McGee's Alice: new screen for health and willpower.
+- Star Trek: Elite Force II: new screen for health and ammo.
+- Mafia (2002): new screen for health and ammo.
+- Heavy Metal: F.A.K.K. 2: new screen for health and ammo.
+- Wizardry: Bane of the Cosmic Forge: new screen for the party's experience, gold, hit points, attributes and spell points.
+- Shade: Wrath of Angels: new screen for health, daemon time, tears, sword level and ammo.
+- Dune II: new screen for credits.
+- Alpha Prime: new screen for health, oxygen, bullet time and spare ammo.
+- The Wheel of Time: new screen for health and the charges of your ter'angreal.
+- Star Trek: Deep Space Nine: The Fallen: new screen for health, ammo and hyposprays.
+- Silent Hill: Homecoming: new screen for health, healing items and spare ammo in every slot.
+- Silent Hill 4: The Room: new screen for health in every slot, and the ammo and supplies in the chest.
+- SiN and Wages of Sin: new screen for health, armor and ammo.
 - FlatOut 2: new screen for money.
 - Need for Speed: Underground: new screen for money.
 - The Godfather: The Game: new screen for money.

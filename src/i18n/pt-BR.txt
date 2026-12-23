@@ -55677,3 +55677,361 @@ WayneTech Chips
 
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = Tela do jogo: studs, chips WayneTech e tempo de jogo; a criptografia é resolvida para você e todo o resto está na Árvore.
+
+# SiN
+
+The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
+= O arquivo .sav com o nome da fase, da pasta de um save. Vida, armadura e munição. Feche o jogo antes.
+10mm bullets
+= Balas 10 mm
+50mm bullets
+= Balas 50 mm
+Pulse ammo
+= Munição de pulso
+Flame fuel
+= Combustível de lança-chamas
+Spider mines
+= Minas aranha
+Concussion batteries
+= Baterias de concussão
+
+# Silent Hill 4: The Room
+
+The sh4.sav file from the game's save folder. Health, ammo and supplies. Close the game first.
+= O arquivo sh4.sav da pasta save do jogo. Vida, munição e suprimentos. Feche o jogo antes.
+Game screen: health, ammo and supplies
+= Tela do jogo: vida, munição e suprimentos
+Eileen
+= Eileen
+Pistol bullets
+= Balas de pistola
+Revolver bullets
+= Balas de revólver
+Holy candles
+= Velas sagradas
+Nutrition drinks
+= Bebidas nutritivas
+Ampoules
+= Ampolas
+Portable medical kits
+= Kits médicos portáteis
+
+# Silent Hill: Homecoming
+
+A shv_save.bin file from the Silent Hill Homecoming folder. Health, items and ammo. Close the game first.
+= Um arquivo shv_save.bin da pasta Silent Hill Homecoming. Vida, itens e munição. Feche o jogo antes.
+Game screen: health, items and ammo
+= Tela do jogo: vida, itens e munição
+Health drinks
+= Bebidas de saúde
+Serums
+= Soros
+
+# Star Trek: Deep Space Nine: The Fallen
+
+A .dsa file from the Save folder. Health, ammo and items. Close the game first.
+= Um arquivo .dsa da pasta Save. Vida, munição e itens. Feche o jogo antes.
+Phaser rifle
+= Rifle phaser
+Cardassian disruptor
+= Disruptor cardassiano
+EM pulse rifle
+= Rifle de pulso EM
+Plasma thrower
+= Lança-plasma
+Photon grenades
+= Granadas de fótons
+Phaser mines
+= Minas phaser
+Red hyposprays
+= Hiposprays vermelhos
+Yellow hyposprays
+= Hiposprays amarelos
+Bajoran hyposprays
+= Hiposprays bajoranos
+Cardassian hyposprays
+= Hiposprays cardassianos
+Jem'Hadar hyposprays
+= Hiposprays jem'hadar
+
+# The Wheel of Time
+
+A .usa file from the Save folder. Health and items. Close the game first.
+= Um arquivo .usa da pasta Save. Vida e itens. Feche o jogo antes.
+Game screen: health and items
+= Tela do jogo: vida e itens
+Dart
+= Dardo
+Seeker
+= Rastreador
+Lightning
+= Relâmpago
+Balefire
+= Fogo devastador
+Explosive ward
+= Proteção explosiva
+Earth tremor
+= Tremor de terra
+Whirlwind
+= Redemoinho
+Ice
+= Gelo
+Heal
+= Cura
+Fire shield
+= Escudo de fogo
+Remove curse
+= Remover maldição
+Swap places
+= Trocar de lugar
+Levitate
+= Levitar
+
+# Alpha Prime
+
+A level start save such as l020004.sav from the save folder. Quick saves can't be opened. Health, oxygen and ammo. Close the game first.
+= Um save de início de fase, como l020004.sav, da pasta save. Saves rápidos não podem ser abertos. Vida, oxigênio e munição. Feche o jogo antes.
+Game screen: health, oxygen and ammo
+= Tela do jogo: vida, oxigênio e munição
+Bullet time
+= Câmera lenta
+
+# Dune II
+
+A _SAVE000.DAT file from the Dune II folder. Credits. Close the game first.
+= Um arquivo _SAVE000.DAT da pasta Dune II. Créditos. Feche o jogo antes.
+
+# Shade: Wrath of Angels
+
+A level start save such as l020004.sav from the save folder. Quick saves can't be opened. Health and ammo. Close the game first.
+= Um save de início de fase, como l020004.sav, da pasta save. Saves rápidos não podem ser abertos. Vida e munição. Feche o jogo antes.
+Crossbow bolts
+= Virotes de besta
+Tears
+= Lágrimas
+Daemon time
+= Tempo de demônio
+
+# Wizardry: Bane of the Cosmic Forge
+
+The SAVEGAME.DBS file from the game folder. Gold, experience, attributes and spell points. Close the game first.
+= O arquivo SAVEGAME.DBS da pasta do jogo. Ouro, experiência, atributos e pontos de magia. Feche o jogo antes.
+Game screen: gold, experience, attributes and spell points
+= Tela do jogo: ouro, experiência, atributos e pontos de magia
+Monster kills
+= Monstros mortos
+
+# Heavy Metal: F.A.K.K. 2
+
+The .sav file named after the level, from the game's fakk\save folder. Health and ammo. Close the game first.
+= O arquivo .sav com o nome da fase, na pasta fakk\save do jogo. Vida e munição. Feche o jogo antes.
+Sling rocks
+= Pedras de estilingue
+Asteroids
+= Asteroides
+Gas pods
+= Cápsulas de gás
+
+# Mafia: The City of Lost Heaven
+
+A file such as mafia000.010 from the savegame folder in the game folder. Health and ammo. Close the game first.
+= Um arquivo como mafia000.010 da pasta savegame, na pasta do jogo. Vida e munição. Feche o jogo antes.
+Colt 1911
+= Colt 1911
+Thompson 1928
+= Thompson 1928
+Sawed-off shotgun
+= Espingarda de cano serrado
+
+# Star Trek: Elite Force II
+
+The .sav file from the game's base\save folder, inside the folder named after the save. Health and ammo. Close the game first.
+= O arquivo .sav da pasta base\save do jogo, dentro da pasta com o nome do save. Vida e munição. Feche o jogo antes.
+Federation ammo
+= Munição da Federação
+Idryll ammo
+= Munição Idryll
+Phaser ammo
+= Munição de phaser
+Disruptor ammo
+= Munição de disruptor
+
+# American McGee's Alice
+
+A .sav file from the game's base\save folder. Health and willpower. Close the game first.
+= Um arquivo .sav da pasta base\save do jogo. Vida e força de vontade. Feche o jogo antes.
+Game screen: health and willpower
+= Tela do jogo: vida e força de vontade
+
+# Medal of Honor: Allied Assault
+
+The .sav file from the game's main\save folder. Spearhead saves are in mainta\save. Health and ammo. Close the game first.
+= O arquivo .sav da pasta main\save do jogo. Os saves de Spearhead ficam em mainta\save. Vida e munição. Feche o jogo antes.
+Machine gun ammo
+= Munição de metralhadora
+Submachine gun ammo
+= Munição de submetralhadora
+Rifle grenades
+= Granadas de fuzil
+German grenades
+= Granadas alemãs
+German smoke grenades
+= Granadas de fumaça alemãs
+
+# Halo: Combat Evolved
+
+savegame.bin from Documents\My Games\Halo\savegames, in the folder of your profile. This is the PC version from 2003. Health, shield, ammo and grenades. Close the game first.
+= savegame.bin em Documentos\My Games\Halo\savegames, na pasta do seu perfil. É a versão de PC de 2003. Vida, escudo, munição e granadas. Feche o jogo antes.
+Game screen: health, shield, ammo and grenades
+= Tela do jogo: vida, escudo, munição e granadas
+Shield (%)
+= Escudo (%)
+Battery used (%)
+= Bateria gasta (%)
+Heroic
+= Heroico
+
+# Thief Gold
+
+A file such as game0001.sav from the SAVES folder of the game. Health is listed once you've been hurt. Health, arrows, potions and bombs. Close the game first.
+= Um arquivo como game0001.sav da pasta SAVES do jogo. A saúde aparece depois que você se feriu. Vida, flechas, poções e bombas. Feche o jogo antes.
+Game screen: health, arrows, potions and bombs
+= Tela do jogo: vida, flechas, poções e bombas
+Broadhead arrows
+= Flechas de ponta larga
+Water arrows
+= Flechas de água
+Fire arrows
+= Flechas de fogo
+Moss arrows
+= Flechas de musgo
+Gas arrows
+= Flechas de gás
+Rope arrows
+= Flechas de corda
+Vine arrows
+= Flechas de cipó
+Noisemaker arrows
+= Flechas de barulho
+Speed potions
+= Poções de velocidade
+Breath potions
+= Poções de respiração
+Invisibility potions
+= Poções de invisibilidade
+Slow-fall potions
+= Poções de queda lenta
+Holy water
+= Água benta
+Flash bombs
+= Bombas de luz
+Flash mines
+= Minas de luz
+Explosive mines
+= Minas explosivas
+Gas mines
+= Minas de gás
+Scouting orbs
+= Orbes de reconhecimento
+Frogbeast eggs
+= Ovos de fera-sapo
+Loot from finished missions
+= Saque das missões concluídas
+Kills in finished missions
+= Mortes nas missões concluídas
+
+Garrett
+= Garrett
+
+# Blood
+
+GAME0000.SAV or the like, from the game folder. Saves made by newer ports of the game can't be opened. Health, armor, ammo, weapons and items. Close the game first.
+= GAME0000.SAV ou similar, da pasta do jogo. Saves de ports mais novos não podem ser abertos. Vida, armadura, munição, armas e itens. Feche o jogo antes.
+Pitchfork
+= Forcado
+Dynamite bundles
+= Feixes de dinamite
+Spray can
+= Lata de spray
+Tesla cannon
+= Canhão Tesla
+Life leech
+= Sanguessuga vital
+Voodoo doll
+= Boneco vodu
+Proximity dynamite
+= Dinamite de proximidade
+Remote dynamite
+= Dinamite remota
+Napalm cans
+= Latas de napalm
+Spray can fuel
+= Carga do spray
+Tesla charges
+= Cargas Tesla
+Trapped souls
+= Almas presas
+Voodoo doll pins
+= Alfinetes do boneco vodu
+Doctor's bag (%)
+= Maleta médica (%)
+Diving suit (%)
+= Traje de mergulho (%)
+Crystal ball (%)
+= Bola de cristal (%)
+Beast vision (%)
+= Visão da besta (%)
+Jump boots (%)
+= Botas de salto (%)
+Spirit armor
+= Armadura espiritual
+
+# Oddworld: Abe's Oddysee
+
+A .sav file from the game folder. Rescued and killed together can't pass 99. Rescued Mudokons. Close the game first.
+= Um arquivo .sav da pasta do jogo. Resgatados e mortos juntos não podem passar de 99. Mudokons resgatados. Feche o jogo antes.
+Game screen: rescued Mudokons
+= Tela do jogo: mudokons resgatados
+Rescued
+= Resgatados
+Mudokons
+= Mudokons
+
+# Oddworld: Abe's Exoddus
+
+A .sav file from the game folder. Rescued and killed together can't pass 300. Rescued Mudokons. Close the game first.
+= Um arquivo .sav da pasta do jogo. Resgatados e mortos juntos não podem passar de 300. Mudokons resgatados. Feche o jogo antes.
+
+# Blade Runner
+
+A .SAV file from the SAVE folder in the game folder. Saves made by ScummVM can't be opened. Chinyen, difficulty and special ammo. Close the game first.
+= Um arquivo .SAV da pasta SAVE, dentro da pasta do jogo. Saves feitos no ScummVM não podem ser abertos. Chinyen, dificuldade e munição especial. Feche o jogo antes.
+Game screen: chinyen, difficulty and special ammo
+= Tela do jogo: chinyen, dificuldade e munição especial
+McCoy
+= McCoy
+Chinyen
+= Chinyen
+Bullet Bob's rounds
+= Balas do Bullet Bob
+Izo's rounds
+= Balas do Izo
+
+# Beyond Good & Evil
+
+slot0.sav to slot4.sav, in the game folder. Units. Close the game first.
+= De slot0.sav a slot4.sav, na pasta do jogo. Unidades. Feche o jogo antes.
+Game screen: units
+= Tela do jogo: unidades
+
+# Vampire: The Masquerade - Redemption
+
+The file !main.nsg in the folder of a save, such as SaveGames\SP0 in the game folder. Money, experience, health, blood, humanity, strength, dexterity and stamina. Close the game first.
+= O arquivo !main.nsg na pasta de um save, como SaveGames\SP0 na pasta do jogo. Dinheiro, experiência, vida, sangue, humanidade, força, destreza e vigor. Feche o jogo antes.
+Game screen: money, experience, health, blood, humanity, strength, dexterity and stamina
+= Tela do jogo: dinheiro, experiência, vida, sangue, humanidade, força, destreza e vigor
+
+# Command & Conquer: Renegade
+
+A .sav file from the Data\save folder in the game folder. Health, armor and ammo. Close the game first.
+= Um arquivo .sav da pasta Data\save, dentro da pasta do jogo. Vida, armadura e munição. Feche o jogo antes.

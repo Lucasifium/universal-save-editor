@@ -1,0 +1,19 @@
+name = "Blade Runner"
+tab = "McCoy"
+accent = [214, 120, 60]
+kind = "Blade Runner save"
+markers = ["/McCoy/Chinyen"]
+subtitle = '''A .SAV file from the SAVE folder in the game folder. Saves made by ScummVM can't be opened. Chinyen, difficulty and special ammo. Close the game first.'''
+tiles = [
+    ["Chinyen", "/McCoy/Chinyen"],
+]
+
+[[lists]]
+title = "McCoy"
+path = "/McCoy"
+shape = "map"
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"

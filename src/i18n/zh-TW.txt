@@ -55670,3 +55670,361 @@ WayneTech Chips
 
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = 遊戲畫面：積木幣、韋恩科技晶片和遊戲時間；加密會自動處理，其餘內容都在樹狀檢視中。
+
+# SiN
+
+The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
+= 存檔資料夾中以關卡命名的 .sav 檔案。生命值、護甲和彈藥。請先關閉遊戲。
+10mm bullets
+= 10公釐子彈
+50mm bullets
+= 50公釐子彈
+Pulse ammo
+= 脈衝彈藥
+Flame fuel
+= 火焰噴射器燃料
+Spider mines
+= 蜘蛛地雷
+Concussion batteries
+= 震盪槍電池
+
+# Silent Hill 4: The Room
+
+The sh4.sav file from the game's save folder. Health, ammo and supplies. Close the game first.
+= 遊戲 save 資料夾中的 sh4.sav 檔案。生命值、彈藥和補給。請先關閉遊戲。
+Game screen: health, ammo and supplies
+= 遊戲畫面：生命值、彈藥和補給
+Eileen
+= 艾琳
+Pistol bullets
+= 手槍子彈
+Revolver bullets
+= 左輪手槍子彈
+Holy candles
+= 聖燭
+Nutrition drinks
+= 營養飲料
+Ampoules
+= 安瓿
+Portable medical kits
+= 攜帶式醫療包
+
+# Silent Hill: Homecoming
+
+A shv_save.bin file from the Silent Hill Homecoming folder. Health, items and ammo. Close the game first.
+= Silent Hill Homecoming 資料夾中的 shv_save.bin 檔案。生命值、物品和彈藥。請先關閉遊戲。
+Game screen: health, items and ammo
+= 遊戲畫面：生命值、物品和彈藥
+Health drinks
+= 健康飲料
+Serums
+= 血清
+
+# Star Trek: Deep Space Nine: The Fallen
+
+A .dsa file from the Save folder. Health, ammo and items. Close the game first.
+= Save 資料夾中的 .dsa 檔案。生命值、彈藥和物品。請先關閉遊戲。
+Phaser rifle
+= 相位步槍
+Cardassian disruptor
+= 卡達西裂解槍
+EM pulse rifle
+= 電磁脈衝步槍
+Plasma thrower
+= 電漿噴射器
+Photon grenades
+= 光子手榴彈
+Phaser mines
+= 相位地雷
+Red hyposprays
+= 紅色無針注射器
+Yellow hyposprays
+= 黃色無針注射器
+Bajoran hyposprays
+= 貝久無針注射器
+Cardassian hyposprays
+= 卡達西無針注射器
+Jem'Hadar hyposprays
+= 詹哈達無針注射器
+
+# The Wheel of Time
+
+A .usa file from the Save folder. Health and items. Close the game first.
+= Save 資料夾中的 .usa 檔案。生命值和物品。請先關閉遊戲。
+Game screen: health and items
+= 遊戲畫面：生命值和物品
+Dart
+= 飛鏢
+Seeker
+= 追蹤彈
+Lightning
+= 閃電
+Balefire
+= 烈火
+Explosive ward
+= 爆炸結界
+Earth tremor
+= 大地震顫
+Whirlwind
+= 旋風
+Ice
+= 冰
+Heal
+= 治療
+Fire shield
+= 火焰護盾
+Remove curse
+= 解除詛咒
+Swap places
+= 交換位置
+Levitate
+= 懸浮
+
+# Alpha Prime
+
+A level start save such as l020004.sav from the save folder. Quick saves can't be opened. Health, oxygen and ammo. Close the game first.
+= save 資料夾中的關卡開始存檔，例如 l020004.sav。無法開啟快速存檔。生命值、氧氣和彈藥。請先關閉遊戲。
+Game screen: health, oxygen and ammo
+= 遊戲畫面：生命值、氧氣和彈藥
+Bullet time
+= 子彈時間
+
+# Dune II
+
+A _SAVE000.DAT file from the Dune II folder. Credits. Close the game first.
+= Dune II 資料夾中的 _SAVE000.DAT 檔案。信用點。請先關閉遊戲。
+
+# Shade: Wrath of Angels
+
+A level start save such as l020004.sav from the save folder. Quick saves can't be opened. Health and ammo. Close the game first.
+= save 資料夾中的關卡開始存檔，例如 l020004.sav。無法開啟快速存檔。生命值和彈藥。請先關閉遊戲。
+Crossbow bolts
+= 弩箭
+Tears
+= 眼淚
+Daemon time
+= 惡魔時間
+
+# Wizardry: Bane of the Cosmic Forge
+
+The SAVEGAME.DBS file from the game folder. Gold, experience, attributes and spell points. Close the game first.
+= 遊戲資料夾中的 SAVEGAME.DBS 檔案。金幣、經驗、屬性和法術點數。請先關閉遊戲。
+Game screen: gold, experience, attributes and spell points
+= 遊戲畫面：金幣、經驗、屬性和法術點數
+Monster kills
+= 擊殺怪物數
+
+# Heavy Metal: F.A.K.K. 2
+
+The .sav file named after the level, from the game's fakk\save folder. Health and ammo. Close the game first.
+= 遊戲 fakk\save 資料夾中以關卡命名的 .sav 檔案。生命值和彈藥。請先關閉遊戲。
+Sling rocks
+= 投石
+Asteroids
+= 小行星
+Gas pods
+= 毒氣囊
+
+# Mafia: The City of Lost Heaven
+
+A file such as mafia000.010 from the savegame folder in the game folder. Health and ammo. Close the game first.
+= 遊戲資料夾中 savegame 資料夾裡的 mafia000.010 之類的檔案。生命值和彈藥。請先關閉遊戲。
+Colt 1911
+= Colt 1911
+Thompson 1928
+= Thompson 1928
+Sawed-off shotgun
+= 短管霰彈槍
+
+# Star Trek: Elite Force II
+
+The .sav file from the game's base\save folder, inside the folder named after the save. Health and ammo. Close the game first.
+= 遊戲 base\save 資料夾中，以存檔命名的資料夾內的 .sav 檔案。生命值和彈藥。請先關閉遊戲。
+Federation ammo
+= 聯邦彈藥
+Idryll ammo
+= 伊德里爾彈藥
+Phaser ammo
+= 相位槍彈藥
+Disruptor ammo
+= 裂解槍彈藥
+
+# American McGee's Alice
+
+A .sav file from the game's base\save folder. Health and willpower. Close the game first.
+= 遊戲 base\save 資料夾中的 .sav 檔案。生命值和意志力。請先關閉遊戲。
+Game screen: health and willpower
+= 遊戲畫面：生命值和意志力
+
+# Medal of Honor: Allied Assault
+
+The .sav file from the game's main\save folder. Spearhead saves are in mainta\save. Health and ammo. Close the game first.
+= 遊戲 main\save 資料夾中的 .sav 檔案。Spearhead 的存檔在 mainta\save 中。生命值和彈藥。請先關閉遊戲。
+Machine gun ammo
+= 機槍彈藥
+Submachine gun ammo
+= 衝鋒槍彈藥
+Rifle grenades
+= 槍榴彈
+German grenades
+= 德軍手榴彈
+German smoke grenades
+= 德軍煙霧彈
+
+# Halo: Combat Evolved
+
+savegame.bin from Documents\My Games\Halo\savegames, in the folder of your profile. This is the PC version from 2003. Health, shield, ammo and grenades. Close the game first.
+= Documents\My Games\Halo\savegames 中個人檔案資料夾裡的 savegame.bin。適用於 2003 年的 PC 版。生命值、護盾、彈藥和手榴彈。請先關閉遊戲。
+Game screen: health, shield, ammo and grenades
+= 遊戲畫面：生命值、護盾、彈藥和手榴彈
+Shield (%)
+= 護盾 （%）
+Battery used (%)
+= 已用電量 （%）
+Heroic
+= 英雄
+
+# Thief Gold
+
+A file such as game0001.sav from the SAVES folder of the game. Health is listed once you've been hurt. Health, arrows, potions and bombs. Close the game first.
+= 遊戲 SAVES 資料夾中如 game0001.sav 的檔案。受過傷後才會顯示生命值。生命值、箭、藥水和炸彈。請先關閉遊戲。
+Game screen: health, arrows, potions and bombs
+= 遊戲畫面：生命值、箭、藥水和炸彈
+Broadhead arrows
+= 寬頭箭
+Water arrows
+= 水箭
+Fire arrows
+= 火箭矢
+Moss arrows
+= 苔蘚箭
+Gas arrows
+= 毒氣箭
+Rope arrows
+= 繩索箭
+Vine arrows
+= 藤蔓箭
+Noisemaker arrows
+= 噪音箭
+Speed potions
+= 速度藥水
+Breath potions
+= 呼吸藥水
+Invisibility potions
+= 隱身藥水
+Slow-fall potions
+= 緩降藥水
+Holy water
+= 聖水
+Flash bombs
+= 閃光彈
+Flash mines
+= 閃光地雷
+Explosive mines
+= 爆炸地雷
+Gas mines
+= 毒氣地雷
+Scouting orbs
+= 偵察球
+Frogbeast eggs
+= 蛙獸蛋
+Loot from finished missions
+= 已完成任務的戰利品
+Kills in finished missions
+= 已完成任務的擊殺數
+
+Garrett
+= Garrett
+
+# Blood
+
+GAME0000.SAV or the like, from the game folder. Saves made by newer ports of the game can't be opened. Health, armor, ammo, weapons and items. Close the game first.
+= 遊戲資料夾中的 GAME0000.SAV 等檔案。較新移植版的存檔無法開啟。生命值、護甲、彈藥、武器和物品。請先關閉遊戲。
+Pitchfork
+= 草叉
+Dynamite bundles
+= 炸藥束
+Spray can
+= 噴霧罐
+Tesla cannon
+= 特斯拉炮
+Life leech
+= 生命吸取者
+Voodoo doll
+= 巫毒娃娃
+Proximity dynamite
+= 感應炸藥
+Remote dynamite
+= 遙控炸藥
+Napalm cans
+= 凝固汽油罐
+Spray can fuel
+= 噴霧罐燃料
+Tesla charges
+= 特斯拉充能
+Trapped souls
+= 被困的靈魂
+Voodoo doll pins
+= 巫毒娃娃的針
+Doctor's bag (%)
+= 醫生包 （%）
+Diving suit (%)
+= 潛水服 （%）
+Crystal ball (%)
+= 水晶球 （%）
+Beast vision (%)
+= 野獸視覺 （%）
+Jump boots (%)
+= 跳躍靴 （%）
+Spirit armor
+= 靈魂護甲
+
+# Oddworld: Abe's Oddysee
+
+A .sav file from the game folder. Rescued and killed together can't pass 99. Rescued Mudokons. Close the game first.
+= 遊戲資料夾中的 .sav 檔案。獲救與死亡的總數不能超過 99。獲救的穆多肯人。請先關閉遊戲。
+Game screen: rescued Mudokons
+= 遊戲畫面：獲救的穆多肯人
+Rescued
+= 獲救
+Mudokons
+= 穆多肯人
+
+# Oddworld: Abe's Exoddus
+
+A .sav file from the game folder. Rescued and killed together can't pass 300. Rescued Mudokons. Close the game first.
+= 遊戲資料夾中的 .sav 檔案。獲救與死亡的總數不能超過 300。獲救的穆多肯人。請先關閉遊戲。
+
+# Blade Runner
+
+A .SAV file from the SAVE folder in the game folder. Saves made by ScummVM can't be opened. Chinyen, difficulty and special ammo. Close the game first.
+= 遊戲資料夾裡 SAVE 資料夾中的 .SAV 檔案。無法開啟 ScummVM 的存檔。欽元、難度和特殊彈藥。請先關閉遊戲。
+Game screen: chinyen, difficulty and special ammo
+= 遊戲畫面：欽元、難度和特殊彈藥
+McCoy
+= 麥考伊
+Chinyen
+= 欽元
+Bullet Bob's rounds
+= 子彈鮑勃的彈藥
+Izo's rounds
+= 伊佐的彈藥
+
+# Beyond Good & Evil
+
+slot0.sav to slot4.sav, in the game folder. Units. Close the game first.
+= 遊戲資料夾裡的 slot0.sav 到 slot4.sav。貨幣。請先關閉遊戲。
+Game screen: units
+= 遊戲畫面：貨幣
+
+# Vampire: The Masquerade - Redemption
+
+The file !main.nsg in the folder of a save, such as SaveGames\SP0 in the game folder. Money, experience, health, blood, humanity, strength, dexterity and stamina. Close the game first.
+= 存檔資料夾裡的 !main.nsg 檔案，例如遊戲資料夾中的 SaveGames\SP0。金錢、經驗、生命值、血、人性、力量、敏捷和耐力。請先關閉遊戲。
+Game screen: money, experience, health, blood, humanity, strength, dexterity and stamina
+= 遊戲畫面：金錢、經驗、生命值、血、人性、力量、敏捷和耐力
+
+# Command & Conquer: Renegade
+
+A .sav file from the Data\save folder in the game folder. Health, armor and ammo. Close the game first.
+= 遊戲資料夾裡 Data\save 資料夾中的 .sav 檔案。生命值、護甲和彈藥。請先關閉遊戲。

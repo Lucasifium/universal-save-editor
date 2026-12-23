@@ -1,0 +1,24 @@
+name = "Halo: Combat Evolved"
+tab = "Player"
+accent = [60, 110, 72]
+kind = "Halo: Combat Evolved save"
+markers = ["/Player/Shield (%)"]
+subtitle = '''savegame.bin from Documents\My Games\Halo\savegames, in the folder of your profile. This is the PC version from 2003. Health, shield, ammo and grenades. Close the game first.'''
+tiles = [
+    ["Health (%)", "/Player/Health (%)"],
+    ["Shield (%)", "/Player/Shield (%)"],
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [
+    ["Loaded", "/Loaded"],
+    ["Spare ammo", "/Spare ammo"],
+    ["Battery used (%)", "/Battery used (%)"],
+]
