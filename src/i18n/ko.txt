@@ -56951,9 +56951,6 @@ Glock
 
 
 
-The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= 세이브 폴더에서 지금 있는 월드의 파일(예: WORLD.SAV). 능력치, 학습 포인트, 아이템. 먼저 게임을 종료하세요.
-
 Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
 = 게임 화면: 월드 파일의 능력치, 경험치, 학습 포인트, 아이템과 SAVEDAT.SAV의 스크립트 변수
 
@@ -56962,9 +56959,6 @@ the world file and SAVEDAT.SAV in the folder of each save
 
 Torches
 = 횃불
-
-The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= 세이브 폴더에서 지금 있는 월드의 파일(예: NEWWORLD.SAV). 능력치, 학습 포인트, 아이템. 먼저 게임을 종료하세요.
 
 
 

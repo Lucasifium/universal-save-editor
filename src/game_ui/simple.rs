@@ -691,7 +691,8 @@ fn name_path(root: &Value, table: &str, key: &str, name: &str) -> String {
 fn table_row_name(t: &Table, name: String) -> String {
     // An Unreal class path is found by its last part too.
     let short = short_item_name(&name);
-    if let Some((_, n)) = t.names.iter().find(|(id, _)| *id == name || *id == short) {
+    let class = name.rsplit('/').next().and_then(|last| last.split('.').next()).unwrap_or(&name);
+    if let Some((_, n)) = t.names.iter().find(|(id, _)| *id == name || *id == short || (name.starts_with("/Game/") && *id == class)) {
         return n.to_string();
     }
     // One without a name reads by that part: `/Game/Items/IronOre.IronOre_C` is "Iron ore".
@@ -1678,6 +1679,12 @@ pub(crate) mod tests {
         assert_eq!(short_item_name("R.O.B."), "R.O.B.");
         assert_eq!(short_item_name("Battle Scene / Final Boss"), "Battle Scene / Final Boss");
         assert_eq!(short_item_name("/Game/x/BP_Item.BP_Item_C"), "Item");
+    }
+
+    #[test]
+    fn a_class_path_is_named_by_its_last_part() {
+        let t = Table { title: "Bag", path: "/Bag", name: &[], only: &[], names: &[("Fuel_CoalSlug", "Coal slug")], cols: &[] };
+        assert_eq!(table_row_name(&t, "/Game/Core/Fuel/Fuel_CoalSlug.Fuel_CoalSlug_C".into()), "Coal slug");
     }
 
     #[test]
