@@ -1,0 +1,26 @@
+name = "The Last Hero of Nostalgaia"
+tab = "Hero"
+accent = [150, 90, 160]
+kind = "The Last Hero of Nostalgaia save"
+markers = ["/Hero/Memory", "/Stats/Vitality"]
+subtitle = '''SaveData.txt from AppData\LocalLow\OverTheMoon\TLHON. Memory, stats, and the count of each item you carry. Close the game first.'''
+tiles = [
+    ["Memory", "/Hero/Memory"],
+]
+
+[[sections]]
+title = "Stats"
+rows = [
+    ["Vitality", "/Stats/Vitality"],
+    ["Stamina", "/Stats/Stamina"],
+    ["Equip load", "/Stats/Equip load"],
+    ["Strength", "/Stats/Strength"],
+    ["Dexterity", "/Stats/Dexterity"],
+    ["Attunement", "/Stats/Attunement"],
+    ["Luck", "/Stats/Luck"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

@@ -1,0 +1,18 @@
+name = "Warhammer 40,000: Dawn of War II"
+tab = "Squads"
+accent = [70, 110, 170]
+kind = "Dawn of War II save"
+markers = ["/Squads"]
+subtitle = '''The .sav files from Documents\My Games\Dawn of War 2\Saved Games. The experience and the four traits (stamina, strength, ranged and will) of the Force Commander and every squad. Close the game first.'''
+
+[[tables]]
+title = "Squads"
+path = "/Squads"
+name = []
+cols = [
+    ["Experience", "/Experience"],
+    ["Stamina", "/Stamina"],
+    ["Strength", "/Strength"],
+    ["Ranged", "/Ranged"],
+    ["Will", "/Will"],
+]
