@@ -219,7 +219,6 @@ mod tests {
 
     #[test]
     fn a_json_save_too_big_for_the_free_memory_is_shown_as_hex_and_says_why() {
-        let _lang = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         let json = br#"{"a": [1, 2, 3, 4, 5], "b": {"c": 1}}"#;
         let d = super::with_most_values(3, || decode_with(json, &Options::default()));
@@ -247,7 +246,6 @@ mod tests {
 
     #[test]
     fn an_xml_save_too_big_for_the_free_memory_is_shown_as_hex_and_says_why() {
-        let _lang = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         let xml = b"<save><a x=\"1\" y=\"2\" z=\"3\"/><b x=\"1\" y=\"2\" z=\"3\"/></save>\n";
         let d = super::with_most_values(3, || decode_with(xml, &Options::default()));

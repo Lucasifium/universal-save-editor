@@ -109,7 +109,7 @@ impl SiiBackend {
             let Some(n) = v.as_f64() else { return Err("expected a number".into()) };
             // Only money is kept in 64 bits.
             let line = self.raw[..l.start].iter().rposition(|&b| b == b'\n').map_or(0, |i| i + 1);
-            let money = self.raw[line..l.start].windows(5).any(|w| w == b"money");
+            let money = crate::fmt::find_bytes(&self.raw[line..l.start], b"money").is_some();
             let most = f64::from(u32::MAX);
             if !money && n.abs() > most && was.as_f64().is_none_or(|w| w.abs() <= most) {
                 return Err("this number is too large".into());
@@ -470,5 +470,11 @@ mod tests {
         let packed = encrypt(SAMPLE.as_bytes(), [9; 16]).unwrap();
         assert!(looks_encrypted(&packed));
         assert_eq!(decrypt(&packed).unwrap(), SAMPLE.as_bytes());
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("SAMPLE", SAMPLE.as_bytes(), 30);
     }
 }

@@ -164,8 +164,10 @@ impl App {
             }
         }
         let paged = crate::game_ui::page_tabs(ui.ctx()).is_some();
+        // "Harmony of Dissonance: " on every tab says nothing and pushes them onto a second row.
+        let shared = shared_start(list.iter().map(|s| s.title.as_str()));
         for s in list.iter().filter(|_| !paged) {
-            if tab(ui, &s.title, on_game && s.title == open, s.edited, "") {
+            if tab(ui, &s.title[shared..], on_game && s.title == open, s.edited, "") {
                 pick = Some(Some(s.title.clone()));
             }
         }
@@ -203,10 +205,14 @@ impl App {
         // Testing aid, with SAVE_EDITOR_SHOT: SAVE_EDITOR_SHOT_TAB=n opens the nth tab (counting from 0; one past the last is Advanced).
         #[cfg(not(target_os = "android"))]
         if pick.is_none() && (!list.is_empty() || crate::game_ui::page_tabs(ui.ctx()).is_some()) {
-            static DONE: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(false);
-            if let Some(n) = std::env::var("SAVE_EDITOR_SHOT_TAB").ok().and_then(|s| s.parse::<usize>().ok()) {
-                if !DONE.swap(true, std::sync::atomic::Ordering::SeqCst) {
-                    match crate::game_ui::page_tabs(ui.ctx()) {
+            use std::sync::atomic::{AtomicUsize, Ordering};
+            static OPENED: AtomicUsize = AtomicUsize::new(usize::MAX);
+            let pages = crate::game_ui::page_tabs(ui.ctx());
+            let all = std::env::var_os("SAVE_EDITOR_SHOT_ALL").map(|_| self_shot::SHOT_TAB.load(Ordering::SeqCst));
+            self_shot::SHOT_TABS.store(pages.as_ref().map_or(list.len(), |(_, names)| names.len()), Ordering::SeqCst);
+            if let Some(n) = all.or_else(|| std::env::var("SAVE_EDITOR_SHOT_TAB").ok().and_then(|s| s.parse::<usize>().ok())) {
+                if OPENED.swap(n, Ordering::SeqCst) != n {
+                    match pages {
                         Some((id, names)) if n < names.len() => crate::game_ui::open_page(ui.ctx(), &id, n),
                         _ => pick = Some(list.get(n).map(|s| s.title.clone())),
                     }
@@ -514,5 +520,29 @@ impl App {
         if let Some(p) = paste_at {
             self.paste_one_at(&p);
         }
+    }
+}
+
+/// How many bytes at the start of every tab's title are the same words before a colon
+/// ("Harmony of Dissonance: Slot 1", "Harmony of Dissonance: Inventory").
+fn shared_start<'a>(mut titles: impl Iterator<Item = &'a str> + Clone) -> usize {
+    let first = titles.clone().next().unwrap_or_default();
+    let end = first.rmatch_indices(": ").map(|(i, _)| i + 2).find(|&n| titles.clone().all(|t| t.starts_with(&first[..n]) && t.len() > n));
+    end.filter(|_| titles.nth(1).is_some()).unwrap_or(0)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::shared_start;
+
+    #[test]
+    fn tabs_leave_out_the_words_they_share() {
+        let cut = |t: &[&str]| shared_start(t.iter().copied());
+        assert_eq!(cut(&["Game: Slot 1", "Game: Inventory (3)"]), 6);
+        assert_eq!(cut(&["Game: USA: Slot 1", "Game: USA: Slot 2"]), 11);
+        assert_eq!(cut(&["Game: Slot 1", "Other: Slot 1"]), 0);
+        assert_eq!(cut(&["Game: Slot 1"]), 0);
+        assert_eq!(cut(&["Slots", "Items"]), 0);
+        assert_eq!(cut(&[]), 0);
     }
 }

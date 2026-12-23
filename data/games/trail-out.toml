@@ -1,0 +1,86 @@
+name = "Trail Out"
+tab = "Garage"
+accent = [220, 90, 40]
+kind = "Unreal Engine save (BP_Save_C)"
+markers = ["/BougthCars", "/AvaliableJunksCars", "/Money"]
+subtitle = '''Save0.sav from %LOCALAPPDATA%\TrailOut\Saved\SaveGames. Money, fans, the cars you own and your records. Close the game first.'''
+tiles = [["Money", "/Money"], ["Fans", "/Level"]]
+
+[[sections]]
+title = "Career"
+rows = [["Money", "/Money"], ["Fans", "/Level"]]
+
+[[sections]]
+title = "Records"
+rows = [["Money earned", "/EarnedTotalMoney"], ["Races won", "/FinishFirst"], ["Cars destroyed", "/CarsDestroyed"], ["Top speed (km/h)", "/MaxSpeedkm"]]
+
+[[lists]]
+title = "Cars owned"
+path = "/BougthCars"
+shape = "ids"
+keep = ["/CurrentCar"]
+free = ["Azaza", "Badger", "Bat", "Bee", "Benton", "BentonGT", "BigSmoker", "Blista", "Buffalo", "Buggy", "Bully", "Burrito", "Bus", "Cherry", "Crane", "Cruiser", "DeSanta", "Eagle", "Exploder", "F70", "Galya", "GoKart", "GolfCart", "GStalker", "HenryGT", "Hermes", "HeroSS", "Hleb", "INTERCEPTOR", "INTERSTELLAR", "Jager", "JoJo", "Klein", "Lastochka", "Mango", "Mauer", "OffRover", "Olegt", "PERENNIAL", "Phantom", "Piggy", "Pony", "Pronco", "Raider", "Raptor", "Retro", "Rhino", "Schnell", "Sinner", "Space", "Sunrise", "Taiga", "Thunder", "Thunder_S", "Titan", "Volga", "WalkerGT"]
+names = [
+    ["Azaza", "Azaza"],
+    ["Badger", "Badger"],
+    ["Bat", "Bat"],
+    ["Bee", "Bee"],
+    ["Benton", "Benton"],
+    ["BentonGT", "Benton GT"],
+    ["BigSmoker", "BigSmoker"],
+    ["Blista", "Blista"],
+    ["Buffalo", "Buffalo"],
+    ["Buggy", "Buggy"],
+    ["Bully", "Bully"],
+    ["Burrito", "Burrito"],
+    ["Bus", "Bus"],
+    ["Cherry", "Cherry"],
+    ["Crane", "Crane"],
+    ["Cruiser", "Cruiser"],
+    ["DeSanta", "DeSanta"],
+    ["Eagle", "Eagle"],
+    ["Exploder", "Exploder"],
+    ["F70", "F70"],
+    ["Galya", "Galya"],
+    ["GoKart", "Go-Kart"],
+    ["GolfCart", "Golf Cart"],
+    ["GStalker", "G Stalker"],
+    ["HenryGT", "Henry GT"],
+    ["Hermes", "Hermes"],
+    ["HeroSS", "Hero SS"],
+    ["Hleb", "Hleb"],
+    ["INTERCEPTOR", "Interceptor"],
+    ["INTERSTELLAR", "Interstellar"],
+    ["Jager", "Jager"],
+    ["JoJo", "JoJo"],
+    ["Klein", "Klein"],
+    ["Lastochka", "Lastochka"],
+    ["Mango", "Mango"],
+    ["Mauer", "Mauer"],
+    ["OffRover", "OffRover"],
+    ["Olegt", "Olegt"],
+    ["PERENNIAL", "Perennial"],
+    ["Phantom", "Phantom"],
+    ["Piggy", "Piggy"],
+    ["Pony", "Pony"],
+    ["Pronco", "Pronco"],
+    ["Raider", "Raider"],
+    ["Raptor", "Raptor"],
+    ["Retro", "Retro"],
+    ["Rhino", "Rhino"],
+    ["Schnell", "Schnell"],
+    ["Sinner", "Sinner"],
+    ["Space", "Space"],
+    ["Sunrise", "Sunrise"],
+    ["Taiga", "Taiga"],
+    ["Thunder", "Thunder"],
+    ["Thunder_S", "Thunder S"],
+    ["Titan", "Titan"],
+    ["Volga", "Volga"],
+    ["WalkerGT", "Walker GT"],
+    ["DLC_CRJ", "CRJ (DLC)"],
+    ["DLC_EmN46", "EmN46 (DLC)"],
+    ["DLC_M3", "M3 (DLC)"],
+    ["DLC_Mask", "Mask (DLC)"],
+    ["DLC_Speedy", "Speedy (DLC)"],
+]

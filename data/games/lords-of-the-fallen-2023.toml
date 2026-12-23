@@ -1,0 +1,49 @@
+name = "Lords of the Fallen (2023)"
+tab = "Player"
+accent = [150, 60, 50]
+kind = "Lords of the Fallen (2023) save"
+markers = ["/Player/Radiance"]
+subtitle = '''Save<number>.sav from %LOCALAPPDATA%\LOTF2\Saved\SaveGames. Vigor, the six attributes (the level follows), items, upgrade materials, weapon levels and what is in storage. Close the game first.'''
+tiles = [["Level", "/Player/Level"], ["Vigor", "/Player/Vigor"]]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Vigor", "/Player/Vigor"],
+    ["Strength", "/Player/Strength"],
+    ["Agility", "/Player/Agility"],
+    ["Endurance", "/Player/Endurance"],
+    ["Vitality", "/Player/Vitality"],
+    ["Radiance", "/Player/Radiance"],
+    ["Inferno", "/Player/Inferno"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = []
+cols = [["Count", "/Count"]]
+
+[[tables]]
+title = "Upgrade materials"
+path = "/Upgrade materials"
+name = []
+cols = [["Count", "/Count"]]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+name = []
+cols = [["Level", "/Level"]]
+
+[[tables]]
+title = "Stored items"
+path = "/Stored items"
+name = []
+cols = [["Count", "/Count"]]
+
+[[tables]]
+title = "Stored weapons"
+path = "/Stored weapons"
+name = []
+cols = [["Level", "/Level"]]

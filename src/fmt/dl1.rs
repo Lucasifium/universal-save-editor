@@ -19,7 +19,7 @@ fn find_all(d: &[u8], pat: &[u8]) -> Vec<usize> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() > 1024 && d.starts_with(&[0xFF, 0xFF, 0xFF, 0xFF, 0, 0, 0, 0]) && d[..1024].windows(8).any(|w| w == b"\x06\x00Runner")
+    d.len() > 1024 && d.starts_with(&[0xFF, 0xFF, 0xFF, 0xFF, 0, 0, 0, 0]) && crate::fmt::find_bytes(&d[..1024], b"\x06\x00Runner").is_some()
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -41,7 +41,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         // The summaries' 32-bit copies have zero top halves, so one 16-bit value covers all.
         let all: Vec<usize> = summary.chain(player).collect();
         let Some(&first) = all.first() else { continue };
-        b.ranged(&["Skill trees", label], first, Kind::U16, 0, 99);
+        let most = match label {
+            "Legend" => 250,
+            "Reputation" => 99,
+            _ => 25,
+        };
+        b.ranged(&["Skill trees", label], first, Kind::U16, 0, most);
         for &at in &all[1..] {
             b.mirror(&["Skill trees", label], at);
         }

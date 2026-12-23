@@ -24,6 +24,7 @@ cols = [
 title = "People in the camp"
 path = "/camp/inhabitants"
 name = ["/characterId"]
+names = [["Jagdhund_Camp", "Hunting dog"]]
 cols = [
     ["Level", "/level"],
     ["Experience", "/exp"],

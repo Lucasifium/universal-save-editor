@@ -20,7 +20,7 @@ use std::sync::OnceLock;
 const CHUNK_MAGIC: u32 = 0xFEED_A1E5;
 const CHUNK: usize = 0x80000;
 const META_MAGIC: u32 = 0xEEEE_EEBE;
-const KEYS: &str = include_str!("data/nms_keys.tsv");
+static KEYS: std::sync::LazyLock<&str> = std::sync::LazyLock::new(|| crate::packed_text!("fmt/data/nms_keys.tsv"));
 
 struct Names {
     /// Scrambled key → real name.
@@ -491,5 +491,11 @@ mod tests {
             n += 1;
         }
         assert!(n > 0);
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("SAMPLE", SAMPLE.as_bytes(), 30);
     }
 }

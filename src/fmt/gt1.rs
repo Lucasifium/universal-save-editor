@@ -67,7 +67,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. The licence tests and race results show the medal or place you got. The garage lists your cars; their colour and dirtiness can be changed. Tuning parts are not edited yet.")))
 }
 
-const CARS: &str = include_str!("data/gt1_cars.tsv");
+static CARS: std::sync::LazyLock<&str> = std::sync::LazyLock::new(|| crate::packed_text!("fmt/data/gt1_cars.tsv"));
 
 /// (name, colour names) of the car with this id in the game's own list.
 fn car(id: u8) -> Option<(&'static str, Vec<&'static str>)> {

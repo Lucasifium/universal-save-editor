@@ -234,10 +234,11 @@ pub fn display(v: &Value) -> String {
 }
 
 /// [`display`] for showing to the user: whole numbers with their digits grouped and decimals
-/// with the language's mark, as the number boxes show them. Searching compares against
+/// in full with the language's mark, so that two values that differ never read the same. Searching compares against
 /// [`display`], which stays as the file has it.
 pub fn display_shown(v: &Value) -> String {
     match v {
+        Value::Number(n) if n.is_f64() => crate::number_input::edit_text(n, crate::number_input::locale()),
         Value::Number(n) => number_shown(n),
         Value::Array(a) => trf("list of {0}", &[&a.len()]),
         Value::Object(m) => trf("group of {0}", &[&m.len()]),
@@ -263,12 +264,29 @@ pub fn choice_editor(ui: &mut Ui, id_src: &str, current: &str, list: &[String], 
     choice_editor_named(ui, id_src, current, list, width, "")
 }
 
+/// Whether the choices in `list` are shown translated: plain words such as "Easy" and "Hard" are,
+/// while a game's own names stay as they are even where a few match a word of the editor.
+pub fn choices_in_words(list: &[String]) -> bool {
+    list.len() <= 100 && crate::i18n::mostly_known(list.iter().map(String::as_str))
+}
+
+/// How the choice `name` reads on screen. An empty place is the editor's own word for it, so it is
+/// translated in any list.
+pub fn choice_text(name: &str, in_words: bool) -> &str {
+    if in_words || matches!(name, "(empty)" | "(none)" | "Empty" | "Empty slot" | "None" | "Nothing") {
+        crate::i18n::tr_any(name)
+    } else {
+        name
+    }
+}
+
 /// `choice_editor` whose drop-down is named `name` for a screen reader (the field it sets).
 pub fn choice_editor_named(ui: &mut Ui, id_src: &str, current: &str, list: &[String], width: f32, name: &str) -> Option<Value> {
     let mut out = None;
     let id = ui.make_persistent_id(("choice", id_src));
     let fid = id.with("filter");
-    let combo = egui::ComboBox::from_id_salt(id).selected_text(crate::i18n::tr_any(current)).width(width.min(260.0)).height(CHOICE_POPUP_HEIGHT).show_ui(ui, |ui| {
+    let in_words = choices_in_words(list);
+    let combo = egui::ComboBox::from_id_salt(id).selected_text(choice_text(current, in_words)).width(width.min(260.0)).height(CHOICE_POPUP_HEIGHT).show_ui(ui, |ui| {
         let before = ui.data(|d| d.get_temp::<String>(fid)).unwrap_or_default();
         let mut filter = before.clone();
         let r = ui.add(TextEdit::singleline(&mut filter).hint_text(tr("Type to filter…")).desired_width(f32::INFINITY));
@@ -276,7 +294,7 @@ pub fn choice_editor_named(ui: &mut Ui, id_src: &str, current: &str, list: &[Str
             r.request_focus();
         }
         let f = filter.trim().to_lowercase();
-        let shown: Vec<&String> = list.iter().filter(|n| f.is_empty() || n.to_lowercase().contains(&f) || crate::i18n::tr_any(n).to_lowercase().contains(&f)).collect();
+        let shown: Vec<&String> = list.iter().filter(|n| f.is_empty() || n.to_lowercase().contains(&f) || choice_text(n, in_words).to_lowercase().contains(&f)).collect();
         // The rows get a fixed-height box of their own (the filter box stays outside it), so the
         // list keeps one readable size however few rows match, and goes back to the top when the
         // filter changes instead of keeping an offset that no longer fits the shorter list.
@@ -289,7 +307,7 @@ pub fn choice_editor_named(ui: &mut Ui, id_src: &str, current: &str, list: &[Str
         area.show_rows(ui, ui.spacing().interact_size.y, shown.len(), |ui, range| {
             for i in range {
                 let name = shown[i];
-                if ui.selectable_label(name == current, crate::i18n::tr_any(name)).clicked() && name != current {
+                if ui.selectable_label(name == current, choice_text(name, in_words)).clicked() && name != current {
                     out = Some(Value::String(name.clone()));
                 }
             }
@@ -331,6 +349,7 @@ fn long_list(ui: &mut Ui, id: egui::Id, n: usize, mut row: impl FnMut(&mut Ui, u
 
 thread_local! {
     static COMPACT: std::cell::Cell<bool> = const { std::cell::Cell::new(false) };
+    static NO_STEPS: std::cell::Cell<bool> = const { std::cell::Cell::new(false) };
 }
 
 thread_local! {
@@ -368,7 +387,16 @@ pub fn steps(n: &Value) -> bool {
 
 const STEP_MAX: u64 = 5000;
 
-/// Runs `f` with number boxes drawn without their −/+ buttons (for tight tables).
+/// Runs `f` with number boxes drawn without their −/+ buttons, but with the most they take
+/// (for a table column where only some values are small enough for them).
+pub fn without_steps<R>(f: impl FnOnce() -> R) -> R {
+    NO_STEPS.with(|c| c.set(true));
+    let r = f();
+    NO_STEPS.with(|c| c.set(false));
+    r
+}
+
+/// Runs `f` with number boxes drawn without −/+ buttons or limits (for tight tables).
 pub fn compact<R>(f: impl FnOnce() -> R) -> R {
     COMPACT.with(|c| c.set(true));
     let r = f();
@@ -528,10 +556,11 @@ pub fn real_cap(opts: &EditOpts, ptr: &str) -> Option<(Value, Value)> {
 }
 
 /// The limit shown faintly after a field's box ("9,999"), with its value: none for a type's own
-/// range or an on/off field kept as 0 or 1. Screens that lay out columns of fields measure it.
+/// range, an on/off field kept as 0 or 1, or a limit so high that it only keeps the number
+/// inside its field ("999,999,999"). Screens that lay out columns of fields measure it.
 pub fn cap_shown(tree: Option<&crate::tree::TreeDoc>, ptr: &str) -> Option<(Value, String)> {
     let (lo, hi) = tree.and_then(|t| t.range(ptr)).filter(|(lo, hi)| !crate::number_input::is_type_range(lo, hi))?;
-    if !hi.as_f64().is_some_and(|h| h > 1.0) || crate::number_input::is_bit_width(&lo, &hi) {
+    if !hi.as_f64().is_some_and(|h| h > 1.0 && h < 1e8) || crate::number_input::is_bit_width(&lo, &hi) {
         return None;
     }
     let text = match &hi {
@@ -546,21 +575,44 @@ pub fn cap_shown(tree: Option<&crate::tree::TreeDoc>, ptr: &str) -> Option<(Valu
 }
 
 /// How a number reads in a box that is not being typed in: whole numbers from 10,000 up with
-/// their digits grouped by the interface language's separator. Display only.
+/// their digits grouped by the interface language's separator, decimals rounded. Display only.
 pub fn number_shown(n: &serde_json::Number) -> String {
     let plain = number_text(n);
     if n.is_i64() || n.is_u64() {
         crate::number_input::group_digits(&plain, crate::number_input::group_separator())
     } else {
         // Decimals with the language's own mark ("2,5" in German), as the box shows them while typing.
-        crate::number_input::edit_text(n, crate::number_input::locale())
+        // Long ones are rounded ("253,462.42", "57.14", "0.1469"); the box has them all when typed in.
+        let loc = crate::number_input::locale();
+        let Some(x) = n.as_f64().filter(|x| x.is_finite() && x.abs() < 1e15) else {
+            return crate::number_input::edit_text(n, loc);
+        };
+        let rounded = if x.abs() >= 1.0 { format!("{x:.2}") } else { format!("{x:.4}") };
+        let rounded = rounded.trim_end_matches('0').trim_end_matches('.');
+        // A value too small for four decimals keeps them all: it must not read as 0.
+        if x != 0.0 && matches!(rounded, "0" | "-0") {
+            return crate::number_input::edit_text(n, loc);
+        }
+        let (whole, part) = rounded.split_once('.').unwrap_or((rounded, ""));
+        let whole = crate::number_input::group_digits(whole, loc.group);
+        if part.is_empty() { whole } else { format!("{whole}{}{part}", loc.decimal) }
     }
+}
+
+/// Whether [`number_shown`] leaves out decimals the number has.
+fn rounds(n: &serde_json::Number) -> bool {
+    let group = crate::number_input::locale().group;
+    n.is_f64() && number_shown(n).replace(group, "") != display_shown(&Value::Number(n.clone())).replace(group, "")
 }
 
 /// Hover text for a value: the range the save file accepts (numbers) and a risk note.
 fn hover_extra(opts: &EditOpts, ptr: &str, v: &Value) -> Option<String> {
     let mut lines: Vec<String> = vec![];
-    if matches!(v, Value::Number(_)) {
+    if let Value::Number(n) = v {
+        // A rounded decimal in full.
+        if rounds(n) {
+            lines.push(display_shown(v));
+        }
         // Only a real limit: a storage type's range is noise ("-2147483648 to 2147483647").
         if let Some((lo, hi)) = real_cap(opts, ptr) {
             lines.push(trf("The save file accepts {0} to {1} (the game may expect less). Right-click for Max.", &[&display(&lo), &display(&hi)]));
@@ -597,10 +649,40 @@ fn name_box(resp: Response, opts: &EditOpts) -> Response {
     }
 }
 
+/// An Unreal enum value without its type: "EDifficulty::Easy" is "Easy". Other text stays.
+fn without_enum(text: &str) -> &str {
+    let word = |s: &str| !s.is_empty() && s.chars().all(|c| c.is_ascii_alphanumeric() || c == '_');
+    match text.split_once("::") {
+        Some((kind, value)) if kind.starts_with('E') && word(kind) && word(value) => value,
+        _ => text,
+    }
+}
+
 fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32, opts: &EditOpts) -> (Option<Value>, Option<Response>) {
     if !editable {
         let why = opts.tree.map(|t| t.read_only_reason(id_src)).filter(|w| !w.is_empty()).unwrap_or_else(|| tr("Read-only: this value can't be edited safely").into());
-        let r = ui.label(RichText::new(display(v)).weak().italics()).on_hover_text(why);
+        let (text, why) = match v {
+            Value::Number(n) if n.is_f64() => {
+                let (short, full) = (number_shown(n), display_shown(v));
+                let why = if rounds(n) { format!("{full}\n{why}") } else { why };
+                (short, why)
+            }
+            _ => {
+                let text = display_shown(v);
+                // What a reader wrote for a flag of the save, and Unreal's own names for a choice.
+                let text = match without_enum(&text) {
+                    "Yes" => tr("Yes"),
+                    "No" => tr("No"),
+                    plain => plain,
+                };
+                (text.to_string(), why)
+            }
+        };
+        // A long line goes on below instead of running out of the window; a narrow cell scrolls.
+        let room = ui.available_width();
+        let long = room >= 160.0 && ui.fonts(|f| f.layout_no_wrap(text.clone(), egui::TextStyle::Body.resolve(ui.style()), Color32::WHITE).size().x) > room;
+        let label = egui::Label::new(RichText::new(text).weak().italics());
+        let r = ui.add(if long { label.wrap() } else { label }).on_hover_text(why);
         return (None, Some(r));
     }
     match v {
@@ -714,7 +796,7 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
                 }
             }
             // On a phone-width screen the −/+ would be pushed off its edge: type the number instead.
-            if integer && !COMPACT.with(|c| c.get()) && (ui.ctx().screen_rect().width() >= 520.0 || STEPPERS.with(|c| c.get())) {
+            if integer && !COMPACT.with(|c| c.get()) && !NO_STEPS.with(|c| c.get()) && (ui.ctx().screen_rect().width() >= 520.0 || STEPPERS.with(|c| c.get())) {
                 // Big values (experience, gold) are typed, not stepped.
                 if let Some(i) = n.as_i64().filter(|i| i.unsigned_abs() <= STEP_MAX) {
                     let step = ui.input(|inp| if inp.modifiers.ctrl || inp.modifiers.command { 100 } else if inp.modifiers.shift { 10 } else { 1 });
@@ -739,7 +821,8 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
             // the value to it. Not in tight tables or on a phone-width screen, and not for on/off
             // fields kept as 0 or 1.
             if !COMPACT.with(|c| c.get()) && ui.ctx().screen_rect().width() >= 520.0 {
-                if let Some((hi, text)) = cap_shown(opts.tree, id_src) {
+                // A value already past the limit ("102 / 99") shows that the game's own is higher.
+                if let Some((hi, text)) = cap_shown(opts.tree, id_src).filter(|(hi, _)| v.as_f64() <= hi.as_f64()) {
                     let r = ui.add(egui::Button::new(RichText::new(format!("/ {text}")).weak()).frame(false)).on_hover_text(trf("The most this field takes. Click to set it to {0}.", &[&text]));
                     let hi = same_kind(v, hi);
                     if r.clicked() && hi != *v {
@@ -768,6 +851,21 @@ mod tests {
             assert!(!shown.contains(['\n', '\r']), "one-line box must not see raw breaks");
             assert_eq!(unescape_breaks(&shown), s);
         }
+    }
+
+    #[test]
+    fn long_decimals_are_rounded_for_reading_only() {
+        crate::i18n::set(Some("en"));
+        let shown = |x: f64| number_shown(serde_json::json!(x).as_number().unwrap());
+        for (x, text) in [(253462.4219, "253,462.42"), (57.142857, "57.14"), (0.14691, "0.1469"), (-2.5, "-2.5"), (3.0, "3"), (0.0, "0"), (2.999999, "3")] {
+            assert_eq!(shown(x), text, "{x}");
+        }
+        // Too small for four decimals: never shown as nothing.
+        assert!(shown(0.00001).ends_with(|c: char| c != '0') && shown(-0.00001).starts_with('-'));
+        let cut = |x: f64| rounds(serde_json::json!(x).as_number().unwrap());
+        assert!(cut(12345.678) && cut(1234567.125) && !cut(12345.5) && !cut(20000.0));
+        // Before and after an edit read differently however small the step.
+        assert_ne!(display_shown(&Value::from(1.00001)), display_shown(&Value::from(1.00002)));
     }
 
     #[test]
@@ -866,7 +964,6 @@ mod tests {
 
     #[test]
     fn numbers_parse_strictly() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         // In the interface language's style (English in tests); every language has its own
         // table in number_input.
@@ -1008,6 +1105,36 @@ pub fn header_row<S: AsRef<str>>(ui: &mut Ui, key: &str, heads: impl IntoIterato
     ui.data_mut(|d| d.insert_temp(egui::Id::new(("sticky_head", key)), seen));
 }
 
+/// A row of headings that wrap: each comes with the width it may take. Returns where they are, for
+/// [`note_headers`].
+pub fn header_cells<'a>(ui: &mut Ui, heads: impl IntoIterator<Item = (&'a str, f32)>) -> Vec<(egui::Rect, String)> {
+    let heads: Vec<_> = heads
+        .into_iter()
+        .map(|(h, width)| {
+            let text = egui::WidgetText::from(RichText::new(h).strong()).into_galley(ui, Some(egui::TextWrapMode::Wrap), width, egui::TextStyle::Body);
+            (h, text)
+        })
+        .collect();
+    // Every heading takes the height of the tallest, so a short one beside a wrapped one stays level with it.
+    let height = heads.iter().map(|(_, g)| g.size().y).fold(0.0, f32::max);
+    let mut seen: Vec<(egui::Rect, String)> = vec![];
+    for (h, text) in heads {
+        let size = text.size();
+        let r = ui.allocate_ui_with_layout(egui::vec2(size.x, height), egui::Layout::top_down(egui::Align::Min), |ui| {
+            ui.set_min_height(height);
+            ui.label(text).rect
+        });
+        seen.push((r.inner, h.to_string()));
+    }
+    ui.end_row();
+    seen
+}
+
+/// Notes the headings of a table, or of all its blocks side by side, for [`sticky_headers`].
+pub fn note_headers(ui: &Ui, key: &str, heads: Vec<(egui::Rect, String)>) {
+    ui.data_mut(|d| d.insert_temp(egui::Id::new(("sticky_head", key)), heads));
+}
+
 /// Paints the headings recorded by [`header_row`] over the top of the scroll area they belong to
 /// (call it right after the area, with the area's `inner_rect`).
 pub fn sticky_headers(ui: &mut Ui, key: &str, area: egui::Rect) {
@@ -1017,13 +1144,16 @@ pub fn sticky_headers(ui: &mut Ui, key: &str, area: egui::Rect) {
     if first.0.top() >= area.top() - 0.5 || first.0.top() > area.bottom() {
         return;
     }
-    let band = egui::Rect::from_min_max(area.left_top(), egui::pos2(area.right(), area.top() + first.0.height() + 6.0));
+    let tall = seen.iter().map(|(r, _)| r.height()).fold(first.0.height(), f32::max);
+    let band = egui::Rect::from_min_max(area.left_top(), egui::pos2(area.right(), area.top() + tall + 6.0));
     let painter = ui.painter_at(band);
     painter.rect_filled(band, 0.0, ui.visuals().faint_bg_color);
     painter.line_segment([band.left_bottom(), band.right_bottom()], egui::Stroke::new(1.0_f32, ui.visuals().widgets.noninteractive.bg_stroke.color));
     let color = ui.visuals().strong_text_color();
     for (r, text) in &seen {
-        painter.text(egui::pos2(r.left(), band.top() + 3.0), egui::Align2::LEFT_TOP, text, egui::TextStyle::Body.resolve(ui.style()), color);
+        // Wrapped where the heading itself was.
+        let text = painter.layout(text.clone(), egui::TextStyle::Body.resolve(ui.style()), color, if r.height() > 1.5 * ui.text_style_height(&egui::TextStyle::Body) { r.width() + 1.0 } else { f32::INFINITY });
+        painter.galley(egui::pos2(r.left(), band.top() + 3.0), text, color);
     }
 }
 
@@ -1056,6 +1186,13 @@ impl ListBox for egui::ScrollArea {
     }
 }
 
+/// Called while drawing the rows of a [`ListBox`] that has just laid them out in another way: the
+/// box takes the height they need now instead of keeping the tallest so far.
+pub fn list_afresh(ui: &Ui) {
+    let frame = ui.ctx().cumulative_pass_nr();
+    ui.data_mut(|d| d.insert_temp(egui::Id::new("list_box_afresh"), frame));
+}
+
 fn list_box<R>(this: egui::ScrollArea, ui: &mut Ui, key: impl std::hash::Hash, base: f32, fill: bool, add: impl FnOnce(&mut Ui) -> R) -> egui::scroll_area::ScrollAreaOutput<R> {
     {
         let self_ = this;
@@ -1072,9 +1209,10 @@ fn list_box<R>(this: egui::ScrollArea, ui: &mut Ui, key: impl std::hash::Hash, b
             None => area.auto_shrink([!fill, true]).min_scrolled_height(0.0).max_height(cap),
         };
         let out = area.show_locked(ui, add);
-        let tallest = kept.unwrap_or(0.0).max(out.content_size.y);
+        let afresh = ui.data_mut(|d| d.remove_temp::<u64>(egui::Id::new("list_box_afresh"))) == Some(frame);
+        let tallest = if afresh { out.content_size.y } else { kept.unwrap_or(0.0).max(out.content_size.y) };
         ui.data_mut(|d| d.insert_temp(mem, (tallest, frame, width)));
-        if kept.is_none_or(|k| tallest > k + 0.5) {
+        if afresh || kept.is_none_or(|k| tallest > k + 0.5) {
             ui.ctx().request_repaint();
         }
         out

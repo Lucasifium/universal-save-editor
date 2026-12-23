@@ -9,7 +9,7 @@ use std::collections::HashMap;
 pub const KIND: &str = "My Time at Sandrock save";
 const FIRST: &[u8] = b"\x22Pathea.PatheaGDCNs.PatheaGDCModule";
 /// Item number, group letter, name.
-const ITEMS: &str = include_str!("data/sandrock_items.txt");
+static ITEMS: std::sync::LazyLock<&str> = std::sync::LazyLock::new(|| crate::packed_text!("fmt/data/sandrock_items.txt"));
 
 struct Reader<'a> {
     d: &'a [u8],

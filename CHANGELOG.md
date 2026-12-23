@@ -2,6 +2,124 @@
 
 ## Unreleased
 
+- Tony Hawk's Pro Skater 2 (PC): new screen for every pro's cash and stats.
+- Duke Nukem Forever: new screen for ego and ammo.
+- Resident Evil 4 (2007): new screen for pesetas, health and ammo in every slot.
+- Ninja Gaiden Sigma and Ninja Gaiden Sigma 2 (Master Collection): new screens for essence.
+- Manhunt (2003): new screen for health and the ammo carried into every scene.
+- Deadpool: new screen for Deadpool points, weapons and every upgrade.
+- Command & Conquer: Renegade: new screen for health, armor and ammo.
+- Vampire: The Masquerade - Redemption: new screen for money and each party member's experience, health, blood, humanity, strength, dexterity and stamina.
+- Beyond Good & Evil (2003): new screen for units.
+- Blade Runner (1997): new screen for chinyen, difficulty and special ammunition.
+- Oddworld: Abe's Oddysee and Abe's Exoddus: new screens for the Mudokons you rescued.
+- Blood (1997): new screen for health, armor, ammo, weapons and items.
+- Thief Gold, Thief: The Dark Project and Thief II: new screens for health, arrows, potions and bombs.
+- Halo: Combat Evolved (2003): new screen for health, shield, grenades and ammo.
+- Medal of Honor: Allied Assault and Spearhead: new screen for health, ammo and grenades.
+- American McGee's Alice: new screen for health and willpower.
+- Star Trek: Elite Force II: new screen for health and ammo.
+- Mafia (2002): new screen for health and ammo.
+- Heavy Metal: F.A.K.K. 2: new screen for health and ammo.
+- Wizardry: Bane of the Cosmic Forge: new screen for the party's experience, gold, hit points, attributes and spell points.
+- Shade: Wrath of Angels: new screen for health, daemon time, tears, sword level and ammo.
+- Dune II: new screen for credits.
+- Alpha Prime: new screen for health, oxygen, bullet time and spare ammo.
+- The Wheel of Time: new screen for health and the charges of your ter'angreal.
+- Star Trek: Deep Space Nine: The Fallen: new screen for health, ammo and hyposprays.
+- Silent Hill: Homecoming: new screen for health, healing items and spare ammo in every slot.
+- Silent Hill 4: The Room: new screen for health in every slot, and the ammo and supplies in the chest.
+- SiN and Wages of Sin: new screen for health, armor and ammo.
+- Dead Island 2: new screen for money, crafting materials, zombie parts, ammunition and weapon levels.
+- GRIME: new screen for Mass, Ardor, hunt points and Breath.
+- Car Dealer Simulator: new screen for money, reputation, bills and the condition of every car.
+- Quarantine Zone: The Last Check: new screen for money, base supplies, syringes and points.
+- WUCHANG: Fallen Feathers: new screen for Red Mercury, Red Mercury Essence, consumables and materials.
+- The First Berserker: Khazan: new screen for gold, Lacrima, skill points and attributes.
+- Steel Seed: new screen for Glitch, gadget ammo and energy.
+- The Precinct: new screen for upgrade points and ammunition.
+- Metal Slug Tactics: new screen for credits, characters and weapons.
+- For the King II: new screen for lore, the party and what it carries.
+- JDM: Japanese Drift Master: new screen for money, reputation and records.
+- Rise of Industry: new screen for the money of your company.
+- Daemon X Machina: new screen for money, ice cream tokens and attachments.
+- Hot Wheels Unleashed 2: Turbocharged: new screen for coins, upgrade kits, skill points and spin tokens.
+- Gungrave G.O.R.E: new screen for DNA points and the upgrades you bought.
+- Loopmancer: new screen for cash, cores and upgrade levels.
+- Black Book: new screen for money, experience, sins and items.
+- Another Crab's Treasure: new screen for microplastics, umami crystals, stats, items, stowaways, shells and costumes.
+- System Shock (2023): new screen for health, energy, items, patches and ammunition.
+- Lost Eidolons: new screen for money, levels, masteries and friendships.
+- Crime Boss: Rockay City: new screen for cash, soldiers, heat and the crew.
+- Lost in Random: new screen for coins.
+- Cris Tales: new screen for gold and the party.
+- F.I.S.T.: Forged In Shadow Torch: new screen for money, data disks and health.
+- Gloomhaven: new screen for gold, experience, perks, prosperity and reputation.
+- King of Seas: new screen for gold, supplies, talent points and the bank.
+- Trail Out: new screen for money, fans and cars.
+- Taxi Life: A City Driving Simulator: new screen for money, experience and skills.
+- Crime Scene Cleaner: new screen for money, perk points and finished missions.
+- Sable: new screen for Cuts and belongings.
+- Aliens: Dark Descent: new screen for materials, supplies and marines.
+- Biomutant: new screen for green leaves, level, experience, attributes, points and resources.
+- Returnal: new screen for ether, weapon traits, and the obolites, keys and levels of a suspended cycle.
+- The Last of Us Part II: new screen for health, supplements, parts, crafting materials, items and ammunition of Ellie and Abby.
+- The Last of Us Part I: new screen for health, supplements, parts, crafting materials, items and ammunition of Joel and Ellie.
+- The program is about a quarter smaller on disk, and files it has no screen for open faster.
+- Star Wars: Knights of the Old Republic I and II: feats and Force powers for every party member, and items by name.
+- World War Z: max every class and weapon, set prestige, and unlock outfits, charms and rewards.
+- Wreckfest: open cars5.ccrs to paint each car, or all of them at once.
+- Medieval Dynasty: item names for the bag and village storage, your villagers' mood, affection and skills, every recipe in one click, and the world rules. Saves of the co-op versions open too.
+- Single Player Tarkov: hideout stations, and a button to max every skill.
+- Ready or Not: a screen for your profile, to add completed missions and grades and open their rewards.
+- Gas Station Simulator: fuel, garage and warehouse levels, what you carry, and decorations. Saves where the station has no money open their screen again.
+- FlatOut 2: new screen for money.
+- Need for Speed: Underground: new screen for money.
+- The Godfather: The Game: new screen for money.
+- Warcraft II: Tides of Darkness (DOS): new screen for gold, lumber and oil.
+- Dino Crisis 2: new screen for health, extinction points, ammo and items.
+- BioShock Remastered and BioShock 2 Remastered: new screen for money, ADAM, EVE, health, ammo, supplies and invention components.
+- Shadow Warrior (1997): new screen for health, armor, ammo, weapons and items.
+- Redneck Rampage: new screen for health, ammo, weapons and items.
+- Kena: Bridge of Spirits: new screen for crystals, Rot, health upgrades, abilities and hats.
+- Lords of the Fallen (2023): new screen for vigor, attributes, items, upgrade materials, weapon levels and the storage.
+- Saints Row (2022): new screen for cash, experience, perks and weapon skins.
+- Caribbean Legend: new screen for money, doubloons, reputation, skills, attributes, the ship, its crew and cargo.
+- Sniper Ghost Warrior Contracts 2: new screens for money, tokens, skills, and the ammo and gadgets you carry in a mission.
+- Sniper Ghost Warrior Contracts: new screens for money, tokens, skills, and the ammo and gadgets you carry in a mission.
+- Sniper Ghost Warrior 3: new screen for money, crafting parts, skill points, skills and the stash.
+- Sniper: Ghost Warrior 2: new screen for health, ammo, grenades and medkits.
+- Prey (2017): new screen for health, psi points, oxygen, items, crafting materials and weapons, Mooncrash included.
+- Master of Magic, Might and Magic: World of Xeen, Sid Meier's Colonization, SimCity 2000, Imperialism II, Escape Velocity Nova and Star Wars: TIE Fighter: new screens.
+- Suikoden I & II HD Remaster: changes to characters, gear and bags can be saved again instead of being refused.
+- OpenXcom: bases can be renamed and soldiers moved from one base to another.
+- Hammerwatch: new screen for each player's class, money, lives, health, mana and potion, the difficulty and the modifiers.
+- Jagged Alliance: new screen for money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in.
+- The Elder Scrolls Adventures: Redguard: new screen for gold, potions and other supplies, and which items Cyrus carries.
+- Jagged Alliance: Back in Action: new screen for money, and the level, experience, attributes and skills of your team and of every other mercenary.
+- Jagged Alliance: Crossfire: new screen for money, and the level, experience, attributes and skills of your team and of every other mercenary.
+- Enclave: new screen for gold, the gold found in each mission, and what each character carries.
+- Knights of the Temple: Infernal Crusade: new screen for health, mana, the weapon of each kind, arrows, armour, divine powers, combos and special attacks.
+- Disciples III: Renaissance: new screen for gold, stone and mana, and your units' HP and attributes, skill points, runes and other items.
+- Omega Quintet: new screen for money, each character's level, experience, HP and SP, and the count of the items, materials, weapons and equipment you carry.
+- ZanZarah: The Hidden Portal: new screen for gold, potions and orbs, and each fairy's level and experience.
+- Warhammer 40,000: Dawn of War II: new screen for the experience and the four traits (stamina, strength, ranged and will) of the Force Commander and every squad.
+- Warhammer 40,000: Dawn of War II - Chaos Rising: new screen for the experience and the four traits (stamina, strength, ranged and will) of the Force Commander and every squad, and their corruption.
+- Rise of the Argonauts: new screen for every power of Ares, Hermes, Apollo and Athena, and the weapons, shields and armour you own.
+- Agarest: Generations of War: new screen for gold, TP, EP, and each character's level, experience, HP and stats.
+- Dungeon Rats: new screen for level, health, skill points, stats and skills of yourself, your companions and the other living fighters.
+- Gothic 3: new screen for gold, level, experience, learning points, life energy, endurance, mana and attributes, also for Forsaken Gods.
+- The Fall: Last Days of Gaia: new screen for each party member's experience, attributes, skills and unspent points, rounds in ammo packs, and weapon and armor condition.
+- MechCommander 2: new screen for C-Bills, and each pilot's rank, gunnery, piloting and kills.
+- The Last Hero of Nostalgaia: new screen for Memory, stats, and the count of each item you carry.
+- Return to Krondor: new screen for each party member's level, experience, advancement points, health and spell points, and the items they carry.
+- Immortal: Unchained: new screen for Bits, attributes, and the count of each item you carry.
+- The Disappearing of Gensokyo: new screen for points, each character's level and experience, and Kogasa's upgrades.
+- Breath of Fire IV: new screen for Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag.
+- Dungeon Lords: new screen for gold, experience, advancement points, attributes, protections and all 43 skills.
+- Shining Resonance Refrain: new screen for money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button.
+- SpellForce: The Order of Dawn: new screen for level, experience, free points, money, attributes and schools, also for The Breath of Winter and Shadow of the Phoenix.
+- Way of the Samurai 4: new screen for money, samurai points, health and vitality, items, and every weapon's attack, durability and quality.
 - FTL: Faster Than Light: the reactor, every system and crew skills. Your profile has a screen too, to unlock ships and their layouts.
 - WorldBox: world laws and ages, the traits of every creature, and every village's storage.
 - Travellers Rest: reputation, skill points, names and the calendar.
@@ -19,6 +137,7 @@
 - Tavern Master: train staff and guards, fill barrels and crates, and edit the winter and beach taverns.
 - Supermarket Simulator: store name, equipment, unpaid bills and rent.
 - BeamNG.drive: career skills and reputation.
+- Help pages and engine guides now cover GameMaker, KiriKiri, Twine, TyranoScript, Naninovel and RPG Maker 2000 and 2003.
 - Pokémon Colosseum and Pokémon XD: Gale of Darkness: new screens for money, the bag and every Pokémon in the party and the PC, with levels, moves, IVs, EVs and a Shadow Pokémon's heart gauge.
 - Animal Crossing: New Leaf: new screen for each resident's Bells, medals and items, turnip prices, native fruit and the villagers.
 - LEGO Batman: Legacy of the Dark Knight: current saves open on the game screen, with studs and WayneTech Chips.
@@ -37,6 +156,19 @@
 - WRATH: Aeon of Ruin: new screen for health, armor and ammunition.
 - Two Point Campus: new screen for money, loans, salaries, energy and happiness, and for Kudosh.
 - Two Point Hospital: new screen for money, loans, staff ranks, experience, salaries, energy and happiness, and for Kudosh.
+- Duke Nukem 3D: new screen for health, armor, ammo, weapons and items.
+- Descent 3: new screen for shields, energy, weapons and ammo.
+- Miasmata: new screen for needs, medicine and the canteen.
+- Gothic and Gothic II: attributes, experience, learning points and item counts can now be edited in the world file of a save.
+- Kingpin: Life of Crime, Heretic II and Land of the Dead: Road to Fiddler's Green: new screens for ammo and what you carry.
+- Omikron: The Nomad Soul, Binary Domain and Iron Marines: new screens.
+- Harry Potter and the Chamber of Secrets: new screen for health, beans, potions and house points.
+- Enslaved: Odyssey to the West, Men of Valor, Unreal Tournament 2003, Steel Rats and Epistory: new screens.
+- NecroVision: Lost Company, Unreal Tournament 2004 and The LEGO NINJAGO Movie Video Game: new screens.
+- The first five Tomb Raider games, PAYDAY: The Heist, Terminator Salvation and Bionic Commando: new screens.
+- Sonic Adventure DX, Shrek 2, Worms 4 Mayhem and Worms Ultimate Mayhem: new screens.
+- Star Wars Jedi Knight: Dark Forces II, Mysteries of the Sith, Carmageddon, X-Blades and Painkiller: Overdose: new screens.
+- Dark Envoy and Bombshell: new screens.
 - New look: dark navy panels with gold headings, square corners and the Nunito Sans typeface. The light theme follows the same style.
 - Elden Ring: change equipped weapons, ammunition, armor and talismans, and hand in the Shadow of the Erdtree bell bearings. Characters last saved on an early patch can now be given weapons, armor and Ashes of War too.
 - Dark Souls: pick which bonfires you can warp to. In Dark Souls Remastered you can also change your attuned spells.
@@ -47,6 +179,15 @@
 - Slime Rancher: learn any gadget blueprint.
 - Minecraft: choose which potion a bottle or tipped arrow is, add items in Java 1.8 to 1.12 worlds, and change the player of a Bedrock world straight from its folder.
 - Pokémon Sword, Shield, Scarlet and Violet: mark Pokémon as seen or caught in the Pokédex.
+- Game screens are easier to read: long lists use the full width of the window, long decimals are rounded (hover to see them in full), and the Balatro collection is sorted by kind.
+- Final Fantasy Pixel Remaster: items and key items are listed by name.
+- Dying Light: the Legend level can be raised up to 250.
+- Farming Simulator 22 and 25: the economic difficulty shows and changes correctly.
+- Drakensang: talents are named in English.
+- Numbers in summaries follow the chosen language (1.234 in German, 1 234 in Russian), and more labels are translated.
+- Tables now fit the window, scroll with their headings in view, and leave out rows and gaps with nothing in them. Very large numbers show in full instead of as 3.1838e+006.
+- Item codes read as words in more games (Potion Craft, Minecraft mods, Grim Dawn, No Man's Sky). Monster Hunter Wilds no longer lists empty decoration slots, and NieR's item lists scroll in their own box.
+- Phasmophobia: one row of tabs instead of two.
 - Painkiller, Weird West, Lionheart, Dark Sector and Forgive Me Father: new screens.
 - Might and Magic VI and VIII, Little Big Adventure 2, The Sinking City, Terminator: Resistance, Gun and Tony Hawk's American Wasteland: new screens.
 - AMID EVIL, Sacred 2: Fallen Angel and Space Siege: new screens.
@@ -455,6 +596,17 @@
 - Command & Conquer: Red Alert 2: new screen for credits of every side.
 - Costume Quest: new screen for candy, experience, battle stamps, costume patterns and costume pieces.
 - Costume Quest 2: new screen for candy, experience, costume patterns, pieces and upgrades.
+- Final Fantasy (NES), Phantasy Star, Super Mario Kart, Super Punch-Out!!, Yoshi's Story, Pokémon Snap and Sonic Rush: new screens for emulator saves.
+- Sonic Adventure 2: the main save now opens too, with lives, rings, story progress, upgrades and the rank, score, time and rings of every mission. Chao can also change type, looks, animal parts, medals and lessons. The GameCube version's saves work as well.
+- Solatorobo: Red the Hunter and Muramasa: The Demon Blade: new screens for emulator saves.
+- Shining Force III, Shining the Holy Ark, ActRaiser and Golden Axe Warrior: new screens for emulator saves.
+- Sega Saturn saves on a backup RAM cartridge (`.bcr`) open as well as the console's own memory.
+- Castlevania and Quest 64 (Nintendo 64), Sonic 3 & Knuckles, Soleil (Crusader of Centy) and Tales of Phantasia (PlayStation): new screens for emulator saves.
+- Nintendo 64 Controller Pak saves from a DexDrive (`.n64`) open too.
+- Pokémon Mystery Dungeon: Red and Blue Rescue Team, Explorers of Time, Darkness and Sky: new screens for emulator saves, with money, every Pokémon that joined, their moves, the bag and the storage.
+- PlayStation memory cards from a DexDrive (`.gme`) that were cut after the last save open too.
+- 3D Dot Game Heroes: new screen for PlayStation 3 saves, with gold, life, magic, potions, tools, every sword and the bestiary.
+- Theatrhythm Final Fantasy: Curtain Call: new screen for 3DS saves, with Rhythmia, every character, items, scrolls and CollectaCards.
 
 ## 0.9.16
 

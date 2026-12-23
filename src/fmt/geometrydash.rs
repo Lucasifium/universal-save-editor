@@ -37,7 +37,7 @@ pub fn open(data: &[u8]) -> Option<Vec<u8>> {
     let mut plain = Vec::new();
     flate2::read::GzDecoder::new(packed.as_slice()).read_to_end(&mut plain).ok()?;
     let head = &plain[..plain.len().min(200)];
-    (head.windows(6).any(|w| w == b"<plist") && looks(std::str::from_utf8(&plain).ok()?)).then_some(plain)
+    (crate::fmt::find_bytes(head, b"<plist").is_some() && looks(std::str::from_utf8(&plain).ok()?)).then_some(plain)
 }
 
 /// Pack edited plist text the way the game writes it. `original` is the file it came from:
@@ -340,5 +340,11 @@ mod tests {
         assert_eq!(doc.kind_name, KIND);
         assert_eq!(doc.view.pointer("/GS_value/6"), Some(&Value::from(120)));
         assert_eq!(crate::formats::encode(&d.layers, &d.content).unwrap(), dat);
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("LIST", LIST.as_bytes(), 30);
     }
 }

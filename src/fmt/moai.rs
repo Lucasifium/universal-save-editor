@@ -139,7 +139,7 @@ impl Scan<'_> {
             self.i += 4;
             let from = self.i;
             let rest = &self.s[self.i..];
-            let at = rest.windows(4).position(|w| w == b"]==]").ok_or("unterminated long string")?;
+            let at = crate::fmt::find_bytes(rest, b"]==]").ok_or("unterminated long string")?;
             self.i += at + 4;
             return Ok(Val::Text(String::from_utf8_lossy(&self.s[from..from + at]).into_owned()));
         }
@@ -338,5 +338,11 @@ mod tests {
     #[test]
     fn a_plain_lua_table_is_not_taken() {
         assert!(!looks("return { [\"a\"] = 1 }"));
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("SAMPLE", SAMPLE.as_bytes(), 30);
     }
 }

@@ -37,7 +37,7 @@ const TAMED_POINTS: &str = "NumberOfLevelUpPointsAppliedTamed";
 const KEPT: &str = "CharacterStatusComponent_";
 
 /// The stats by their number, without torpor and temperature.
-const STATS: &[(i32, &str)] = &[(0, "Health"), (1, "Stamina"), (3, "Oxygen"), (4, "Food"), (5, "Water"), (7, "Weight"), (8, "Melee Damage"), (9, "Movement Speed"), (10, "Fortitude"), (11, "Crafting Skill")];
+const STATS: &[(i32, &str)] = &[(0, "Health"), (1, "Stamina"), (3, "Oxygen"), (4, "Food"), (5, "Water"), (7, "Weight"), (8, "Melee Damage"), (9, crate::i18n::tx("Movement Speed")), (10, "Fortitude"), (11, crate::i18n::tx("Crafting Skill"))];
 
 /// The ones a creature has.
 fn creature_stat(n: i32) -> bool {
@@ -59,7 +59,7 @@ fn items() -> &'static HashMap<&'static str, Sort> {
             let mut f = l.split('\t');
             Some((f.next()?, Sort { sort: *f.next()?.as_bytes().first()?, stack: f.next()?.parse().ok()?, name: f.next()? }))
         };
-        include_str!("data/ark_items.tsv").lines().filter_map(row).collect()
+        crate::packed_text!("fmt/data/ark_items.tsv").lines().filter_map(row).collect()
     })
 }
 
@@ -93,7 +93,7 @@ pub fn engrams() -> &'static [Engram] {
             let mut f = l.split('\t');
             Some(Engram { path: f.next()?, group: f.next()?, level: f.next()?.parse().ok()?, points: f.next()?.parse().ok()?, name: f.next()? })
         };
-        include_str!("data/ark_engrams.tsv").lines().filter_map(row).collect()
+        crate::packed_text!("fmt/data/ark_engrams.tsv").lines().filter_map(row).collect()
     })
 }
 
@@ -107,7 +107,7 @@ impl Engram {
 
 fn dinos() -> &'static HashMap<&'static str, &'static str> {
     static ALL: OnceLock<HashMap<&'static str, &'static str>> = OnceLock::new();
-    ALL.get_or_init(|| include_str!("data/ark_dinos.tsv").lines().filter_map(|l| l.split_once('\t')).collect())
+    ALL.get_or_init(|| crate::packed_text!("fmt/data/ark_dinos.tsv").lines().filter_map(|l| l.split_once('\t')).collect())
 }
 
 fn i32_at(d: &[u8], at: usize) -> Option<i32> {

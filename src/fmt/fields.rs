@@ -210,11 +210,15 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
         // A single bit shown as a tick (see `Builder::tick`).
         _ if l.range.is_none() && l.names.is_none() && matches!(l.bits, Some((_, 1, 0))) => u64::from(v.as_bool().ok_or("tick or untick it")?),
         Kind::F32 => {
-            let f = v.as_f64().filter(|f| f.is_finite()).ok_or("expected a number")?;
+            let f = v.as_f64().ok_or("expected a number")?;
+            // The limit first: the screens learn it from this message by trying a huge number.
             if let Some((lo, hi)) = l.range {
                 if f < lo as f64 || f > hi as f64 {
                     return Err(format!("must be between {lo} and {hi}"));
                 }
+            }
+            if !(f as f32).is_finite() {
+                return Err("expected a number".into());
             }
             u64::from((f as f32).to_bits())
         }
@@ -586,6 +590,11 @@ impl Choices {
         Choices { names: Arc::new(options.iter().map(|(n, _)| n.clone()).collect()), values: Arc::new(options.iter().map(|(_, v)| *v).collect()) }
     }
 
+    /// What `v` is called.
+    pub fn name(&self, v: u64) -> Option<&str> {
+        self.values.iter().position(|x| *x == v).map(|i| self.names[i].as_str())
+    }
+
     pub fn has(&self, v: u64) -> bool {
         self.values.contains(&v)
     }
@@ -928,6 +937,22 @@ mod tests {
         // 11 is past what "Stars" takes itself.
         assert_eq!(doc.view["Stars"], 11);
         assert_eq!(doc.to_bytes().unwrap(), [11, 0, 5, 5]);
+    }
+
+    /// A decimal with a limit shows it, and one too big for the file is refused either way.
+    #[test]
+    fn decimals_keep_their_limit() {
+        let d = [2.5f32.to_le_bytes(), 1f32.to_le_bytes()].concat();
+        let mut b = Builder::new(&d);
+        b.ranged(&["Herbs"], 0, Kind::F32, 0, 30);
+        b.field(&["Fuel"], 4, Kind::F32);
+        let mut doc = b.finish("test", Checksum::None);
+        assert_eq!(doc.range("/Herbs"), Some((0.0.into(), 30.0.into())));
+        assert_eq!(doc.range("/Fuel"), None);
+        for ptr in ["/Herbs", "/Fuel"] {
+            assert!(doc.set(ptr, 1e300.into()).is_err(), "{ptr}");
+        }
+        assert_eq!(doc.to_bytes().unwrap(), d);
     }
 
     #[test]

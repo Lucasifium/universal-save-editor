@@ -1,18 +1,44 @@
 //! Structured save formats. Each module turns bytes into an editable `TreeDoc`.
 
+pub mod abe;
 pub mod adventure_creator;
+pub mod alpha_prime;
 pub mod arx;
 pub mod alien_shooter;
 pub mod amf3;
 pub mod bedrock_db;
 pub mod balatro_cards;
+pub mod bge;
+pub mod bladerunner;
+pub mod blood;
 pub mod brotato_names;
 pub mod command_conquer;
+pub mod deadpool;
+pub mod duke_forever;
+pub mod dune2;
+pub mod halo1;
+pub mod manhunt;
+pub mod ninja_gaiden;
+pub mod pro_skater2;
+pub mod redemption;
+pub mod renegade;
+pub mod resident_evil_4;
+pub mod thief;
+pub mod ubertools;
+pub mod flatout2;
+pub mod godfather;
+pub mod homecoming;
 pub mod inscryption;
 pub mod inscryption_names;
+pub mod mafia1;
+pub mod fall_gaia;
+pub mod immortal_unchained;
+pub mod krondor;
+pub mod mechcommander2;
 pub mod noita_names;
 pub mod deadcells_names;
 pub mod hxbit;
+pub mod nostalgaia;
 pub mod rogue2_names;
 pub mod starcraft;
 pub mod arrowhead;
@@ -22,6 +48,8 @@ pub mod mercenaries2;
 pub mod neverend;
 pub mod deep_sky;
 pub mod earthlock;
+pub mod silenthill4;
+pub mod sin;
 pub mod vampire_names;
 pub mod spire_ids;
 pub mod bethesda;
@@ -37,10 +65,15 @@ pub mod trucks;
 mod timespinner;
 pub mod totalwar;
 pub mod totalwar1;
+pub mod warcraft2_dos;
+pub mod wizardry6;
 pub mod xgames;
 pub mod ufoet;
 pub mod swheist;
 pub mod bussim16;
+pub mod descent3;
+pub mod duke3d;
+pub mod shadow_warrior;
 pub mod disciples_liberation;
 pub mod mgsv;
 pub mod bsonf;
@@ -55,6 +88,8 @@ pub mod pssave;
 pub mod dreamcast;
 pub mod saturn;
 pub mod keyed;
+pub mod khazan;
+pub mod dead_island_2;
 pub mod kirikiri;
 pub mod ksp;
 pub mod acnh;
@@ -74,10 +109,27 @@ pub mod dq11_items;
 pub mod koei;
 pub mod chronicon;
 pub mod lastremnant;
+pub mod argonauts;
+pub mod dawn_of_war2;
+pub mod omega_quintet;
+pub mod omega_quintet_items;
+pub mod zanzarah;
 pub mod lastremnant_items;
 pub mod dqb2;
 pub mod dqb2_items;
 pub mod gothic;
+pub mod gothic_world;
+pub mod miasmata;
+pub mod agarest;
+pub mod dungeon_rats;
+pub mod gothic3;
+pub mod text_spots;
+pub mod xrg;
+pub mod disciples3;
+pub mod jagged_alliance_bia;
+pub mod redguard;
+pub mod hammerwatch;
+pub mod jagged_alliance1;
 pub mod saofb;
 pub mod torchlight;
 pub mod xenoverse1;
@@ -90,6 +142,7 @@ pub mod sr2;
 pub mod tentons;
 pub mod tropico5;
 pub mod twom;
+pub mod nfs_underground;
 pub mod nfsu2;
 pub mod es2;
 pub mod re5;
@@ -249,6 +302,7 @@ pub mod ck3_traits;
 pub mod pdx;
 pub mod pdxbin;
 pub mod pdx_player;
+pub mod rise_of_industry;
 pub mod rimworld;
 pub(crate) mod oni;
 pub mod oni_map;
@@ -318,6 +372,9 @@ pub mod fe9;
 pub mod advancewars;
 pub mod castlevania;
 pub mod classics;
+pub mod dot_heroes;
+pub mod mystery_dungeon;
+pub mod theatrhythm;
 pub mod shiningforce;
 pub mod ttyd;
 pub mod smrpg;
@@ -338,6 +395,9 @@ pub mod bsinfinite;
 pub mod ue3pkg;
 pub mod cbor;
 pub mod nbt;
+pub mod crime_boss;
+pub mod wuchang;
+pub mod kept_crc;
 pub mod lz4net;
 pub mod majesty2;
 pub mod nrbf;
@@ -520,11 +580,25 @@ pub mod ryza;
 pub mod disgaea;
 pub mod xenoverse2;
 pub mod megadimension;
+pub mod spellforce;
+pub mod shining;
+pub mod samurai4;
+pub mod dungeonlords;
+pub mod bof4;
 pub mod neptunia;
 pub mod tropico4;
 pub mod two_point;
 pub mod named_records;
 pub mod wrath;
+pub mod cry_binary;
+pub mod saints_row_2022;
+pub mod kena;
+pub mod lotf;
+pub mod naughty_dog;
+pub mod returnal;
+pub mod aliens_dark_descent;
+pub mod biomutant;
+pub mod ue_tags;
 pub mod spans;
 pub mod hotline2;
 pub mod brutal_legend;
@@ -645,10 +719,32 @@ pub mod weird_west;
 pub mod lionheart;
 pub mod dark_sector;
 pub mod forgive_me_father;
+pub mod dark_envoy;
+pub mod dark_forces2;
+pub mod carmageddon;
+pub mod x_blades;
+pub mod enslaved;
+pub mod men_of_valor;
+pub mod omikron;
+pub mod binary_domain;
+pub mod heretic2;
+pub mod kingpin;
+pub mod sonic_adventure_dx;
+pub mod worms_xom;
+pub mod bombshell;
+pub mod tomb_raider_classic;
+pub mod diesel;
 pub mod sinking_city;
 pub mod terminator_resistance;
 pub mod neversoft;
 pub mod gunslinger;
+pub mod colonization;
+pub mod ev_nova;
+pub mod imperialism2;
+pub mod master_of_magic;
+pub mod simcity2000;
+pub mod tie_fighter;
+pub mod xeen;
 pub mod theme_hospital;
 pub mod true_crime;
 pub mod quake;
@@ -668,6 +764,7 @@ pub mod risen2;
 pub mod spelunky;
 pub mod spelunky2;
 pub mod system_shock;
+pub mod system_shock_2023;
 pub mod tank;
 pub mod tomb_raider;
 pub mod solasta;
@@ -688,6 +785,8 @@ pub mod wasteland2;
 pub mod sonic_mania;
 pub mod metro;
 pub mod bioshock;
+pub mod bioshock_player;
+pub mod dino_crisis2;
 pub mod rgmh;
 pub mod grimrock;
 pub mod ottd;
@@ -720,7 +819,6 @@ pub mod kcd;
 pub mod justcause2;
 pub mod tov;
 pub mod tov_items;
-pub mod sa2chao;
 pub mod jedi;
 pub mod sr3;
 pub mod sr4;
@@ -782,6 +880,29 @@ pub mod bl4_serial;
 pub mod x4;
 
 use crate::tree::TreeDoc;
+
+/// Car Dealer Simulator keeps each part of the game as one text in a row of its database.
+#[cfg(not(target_arch = "wasm32"))]
+fn car_dealer_texts(t: TreeDoc) -> TreeDoc {
+    let rows = t.view.get("table_additional_systems").and_then(serde_json::Value::as_array);
+    let named = rows.into_iter().flatten().enumerate().filter_map(|(i, r)| Some((format!("/table_additional_systems/{i}/json_content"), Some(r.get("system_id")?.as_str()?.to_string()))));
+    let named: Vec<_> = named.collect();
+    t.open_texts(named)
+}
+
+/// Tells whether a file is of one format, and reads it.
+type Format = (fn(&[u8]) -> bool, fn(&[u8]) -> Result<TreeDoc, String>);
+
+/// Strategy games, space sims and role-playing games of the nineties and after.
+const CLASSICS: [Format; 7] = [
+    (colonization::looks, colonization::parse),
+    (ev_nova::looks, ev_nova::parse),
+    (imperialism2::looks, imperialism2::parse),
+    (master_of_magic::looks, master_of_magic::parse),
+    (simcity2000::looks, simcity2000::parse),
+    (tie_fighter::looks, tie_fighter::parse),
+    (xeen::looks, xeen::parse),
+];
 
 /// Binary formats with a recognisable signature (checked before text detection).
 pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
@@ -1156,7 +1277,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
                     return Some(t);
                 }
             }
-            return sqlite::parse(d).ok();
+            return sqlite::parse(d).ok().map(car_dealer_texts);
         }
         // The browser version has no SQLite: the file opens as hex.
         #[cfg(target_arch = "wasm32")]
@@ -1389,6 +1510,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         }
     }
     if let Some(t) = shiningforce::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = mystery_dungeon::parse(d).or_else(|| dot_heroes::parse(d)).or_else(|| theatrhythm::parse(d)) {
         return Some(t);
     }
     if let Some(t) = classics::parse(d) {
@@ -1654,7 +1778,14 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    for (looks, parse) in [(arx::looks as fn(&[u8]) -> bool, arx::parse as fn(&[u8]) -> Result<TreeDoc, String>), (dungeon_siege::looks, dungeon_siege::parse), (darksiders2::looks, darksiders2::parse), (darksiders::looks, darksiders::parse), (bastion::looks, bastion::parse), (simpsons::looks, simpsons::parse), (wizardry8::looks, wizardry8::parse), (pirates::looks, pirates::parse), (hat_in_time::looks, hat_in_time::parse), (risen::looks, risen::parse), (risen2::looks, risen2::parse), (outer_worlds::looks, outer_worlds::parse), (fable3::looks, fable3::parse), (ruined_king::looks, ruined_king::parse), (sandrock::looks, sandrock::parse), (sudeki::looks, sudeki::parse), (arkham_asylum::looks, arkham_asylum::parse), (psychonauts::looks, psychonauts::parse), (silverfall::looks, silverfall::parse), (anachronox::looks, anachronox::parse), (far_cry2::looks, far_cry2::parse), (aquaria::looks, aquaria::parse), (galaxy_on_fire2::looks, galaxy_on_fire2::parse), (doom::looks, doom::parse), (hexen::looks, hexen::parse), (idtech4::looks, idtech4::parse), (quake::looks, quake::parse), (ittle_dew2::looks, ittle_dew2::parse), (jagged_alliance2::looks, jagged_alliance2::parse), (amid_evil::looks, amid_evil::parse), (sacred2::looks, sacred2::parse), (space_siege::looks, space_siege::parse), (lba2::looks, lba2::parse), (sinking_city::looks, sinking_city::parse), (painkiller::looks, painkiller::parse), (weird_west::looks, weird_west::parse), (lionheart::looks, lionheart::parse), (dark_sector::looks, dark_sector::parse), (forgive_me_father::looks, forgive_me_father::parse), (terminator_resistance::looks, terminator_resistance::parse), (neversoft::looks, neversoft::parse), (gunslinger::looks, gunslinger::parse), (classic_unreal::looks, classic_unreal::parse), (crysis::looks, crysis::parse), (serious_sam::looks, serious_sam::parse), (theme_hospital::looks, theme_hospital::parse), (true_crime::looks, true_crime::parse), (quake2::looks, quake2::parse), (raven::looks, raven::parse), (rtcw::looks, rtcw::parse), (sof2::looks, sof2::parse), (scrapland::looks, scrapland::parse), (shadowgrounds::looks, shadowgrounds::parse), (spaceforce::looks, spaceforce::parse), (spelunky::looks, spelunky::parse), (spelunky2::looks, spelunky2::parse), (system_shock::looks, system_shock::parse), (tomb_raider::looks, tomb_raider::parse), (gunfire_games::looks as fn(&[u8]) -> bool, gunfire_games::parse as fn(&[u8]) -> Result<TreeDoc, String>), (phoenix_point::looks, phoenix_point::parse), (pyre::looks as fn(&[u8]) -> bool, pyre::parse as fn(&[u8]) -> Result<TreeDoc, String>), (state_of_decay2::looks, state_of_decay2::parse)] {
+    for (looks, parse) in [(arx::looks as fn(&[u8]) -> bool, arx::parse as fn(&[u8]) -> Result<TreeDoc, String>), (dungeon_siege::looks, dungeon_siege::parse), (darksiders2::looks, darksiders2::parse), (darksiders::looks, darksiders::parse), (bastion::looks, bastion::parse), (simpsons::looks, simpsons::parse), (wizardry8::looks, wizardry8::parse), (pirates::looks, pirates::parse), (hat_in_time::looks, hat_in_time::parse), (risen::looks, risen::parse), (risen2::looks, risen2::parse), (outer_worlds::looks, outer_worlds::parse), (fable3::looks, fable3::parse), (ruined_king::looks, ruined_king::parse), (sandrock::looks, sandrock::parse), (sudeki::looks, sudeki::parse), (arkham_asylum::looks, arkham_asylum::parse), (psychonauts::looks, psychonauts::parse), (silverfall::looks, silverfall::parse), (anachronox::looks, anachronox::parse), (far_cry2::looks, far_cry2::parse), (aquaria::looks, aquaria::parse), (galaxy_on_fire2::looks, galaxy_on_fire2::parse), (doom::looks, doom::parse), (hexen::looks, hexen::parse), (idtech4::looks, idtech4::parse), (quake::looks, quake::parse), (ittle_dew2::looks, ittle_dew2::parse), (jagged_alliance2::looks, jagged_alliance2::parse), (amid_evil::looks, amid_evil::parse), (sacred2::looks, sacred2::parse), (space_siege::looks, space_siege::parse), (lba2::looks, lba2::parse), (sinking_city::looks, sinking_city::parse), (painkiller::looks, painkiller::parse), (weird_west::looks, weird_west::parse), (lionheart::looks, lionheart::parse), (dark_sector::looks, dark_sector::parse), (forgive_me_father::looks, forgive_me_father::parse), (terminator_resistance::looks, terminator_resistance::parse), (neversoft::looks, neversoft::parse), (gunslinger::looks, gunslinger::parse), (classic_unreal::looks, classic_unreal::parse), (crysis::looks, crysis::parse), (serious_sam::looks, serious_sam::parse), (theme_hospital::looks, theme_hospital::parse), (true_crime::looks, true_crime::parse), (quake2::looks, quake2::parse), (raven::looks, raven::parse), (rtcw::looks, rtcw::parse), (sof2::looks, sof2::parse), (scrapland::looks, scrapland::parse), (shadowgrounds::looks, shadowgrounds::parse), (spaceforce::looks, spaceforce::parse), (spelunky::looks, spelunky::parse), (spelunky2::looks, spelunky2::parse), (system_shock::looks, system_shock::parse), (tomb_raider::looks, tomb_raider::parse), (gunfire_games::looks as fn(&[u8]) -> bool, gunfire_games::parse as fn(&[u8]) -> Result<TreeDoc, String>), (phoenix_point::looks, phoenix_point::parse), (pyre::looks as fn(&[u8]) -> bool, pyre::parse as fn(&[u8]) -> Result<TreeDoc, String>), (state_of_decay2::looks, state_of_decay2::parse), (dark_envoy::looks, dark_envoy::parse), (dark_forces2::looks, dark_forces2::parse), (carmageddon::looks, carmageddon::parse), (enslaved::looks, enslaved::parse), (men_of_valor::looks, men_of_valor::parse), (omikron::looks, omikron::parse), (descent3::looks, descent3::parse), (duke3d::looks, duke3d::parse), (shadow_warrior::looks, shadow_warrior::parse), (bioshock_player::looks, bioshock_player::parse), (dino_crisis2::looks, dino_crisis2::parse), (warcraft2_dos::looks, warcraft2_dos::parse), (pro_skater2::looks, pro_skater2::parse), (duke_forever::looks, duke_forever::parse), (resident_evil_4::looks, resident_evil_4::parse), (ninja_gaiden::looks, ninja_gaiden::parse), (manhunt::looks, manhunt::parse), (deadpool::looks, deadpool::parse), (renegade::looks, renegade::parse), (redemption::looks, redemption::parse), (bge::looks, bge::parse), (bladerunner::looks, bladerunner::parse), (abe::looks, abe::parse), (blood::looks, blood::parse), (thief::looks, thief::parse), (halo1::looks, halo1::parse), (mafia1::looks, mafia1::parse), (ubertools::looks, ubertools::parse), (wizardry6::looks, wizardry6::parse), (dune2::looks, dune2::parse), (alpha_prime::looks, alpha_prime::parse), (homecoming::looks, homecoming::parse), (silenthill4::looks, silenthill4::parse), (sin::looks, sin::parse), (flatout2::looks, flatout2::parse), (godfather::looks, godfather::parse), (nfs_underground::looks, nfs_underground::parse), (binary_domain::looks, binary_domain::parse), (kingpin::looks, kingpin::parse), (heretic2::looks, heretic2::parse), (gothic_world::looks, gothic_world::parse), (miasmata::looks, miasmata::parse), (x_blades::looks, x_blades::parse), (sonic_adventure_dx::looks, sonic_adventure_dx::parse), (worms_xom::looks, worms_xom::parse), (bombshell::looks, bombshell::parse), (tomb_raider_classic::looks, tomb_raider_classic::parse), (diesel::looks, diesel::parse), (fall_gaia::looks, fall_gaia::parse), (immortal_unchained::looks, immortal_unchained::parse), (gothic3::looks, gothic3::parse), (xrg::looks, xrg::parse), (disciples3::looks, disciples3::parse), (jagged_alliance_bia::looks, jagged_alliance_bia::parse), (redguard::looks, redguard::parse), (hammerwatch::looks, hammerwatch::parse), (jagged_alliance1::looks, jagged_alliance1::parse), (argonauts::looks, argonauts::parse), (dawn_of_war2::looks, dawn_of_war2::parse), (omega_quintet::looks, omega_quintet::parse), (zanzarah::looks, zanzarah::parse), (agarest::looks, agarest::parse), (dungeon_rats::looks, dungeon_rats::parse), (krondor::looks, krondor::parse), (mechcommander2::looks, mechcommander2::parse), (nostalgaia::looks, nostalgaia::parse)] {
+        if looks(d) {
+            if let Ok(t) = parse(d) {
+                return Some(t);
+            }
+        }
+    }
+    for (looks, parse) in CLASSICS {
         if looks(d) {
             if let Ok(t) = parse(d) {
                 return Some(t);
@@ -1929,6 +2060,66 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if kena::looks(d) {
+        if let Ok(t) = kena::parse(d) {
+            return Some(t);
+        }
+    }
+    if rise_of_industry::looks(d) {
+        if let Ok(t) = rise_of_industry::parse(d) {
+            return Some(t);
+        }
+    }
+    if dead_island_2::looks(d) {
+        if let Ok(t) = dead_island_2::parse(d) {
+            return Some(t);
+        }
+    }
+    if khazan::looks(d) {
+        if let Ok(t) = khazan::parse(d) {
+            return Some(t);
+        }
+    }
+    if system_shock_2023::looks(d) {
+        if let Ok(t) = system_shock_2023::parse(d) {
+            return Some(t);
+        }
+    }
+    if aliens_dark_descent::looks(d) {
+        if let Ok(t) = aliens_dark_descent::parse(d) {
+            return Some(t);
+        }
+    }
+    if biomutant::looks(d) {
+        if let Ok(t) = biomutant::parse(d) {
+            return Some(t);
+        }
+    }
+    if returnal::looks(d) {
+        if let Ok(t) = returnal::parse(d) {
+            return Some(t);
+        }
+    }
+    if naughty_dog::looks(d) {
+        if let Ok(t) = naughty_dog::parse(d) {
+            return Some(t);
+        }
+    }
+    if lotf::looks(d) {
+        if let Ok(t) = lotf::parse(d) {
+            return Some(t);
+        }
+    }
+    if saints_row_2022::looks(d) {
+        if let Ok(t) = saints_row_2022::parse(d) {
+            return Some(t);
+        }
+    }
+    if cry_binary::looks(d) {
+        if let Ok(t) = cry_binary::parse(d) {
+            return Some(t);
+        }
+    }
     if wrath::looks(d) {
         if let Ok(t) = wrath::parse(d) {
             return Some(t);
@@ -1961,6 +2152,31 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if tropico4::looks(d) {
         if let Ok(t) = tropico4::parse(d) {
+            return Some(t);
+        }
+    }
+    if bof4::looks(d) {
+        if let Ok(t) = bof4::parse(d) {
+            return Some(t);
+        }
+    }
+    if dungeonlords::looks(d) {
+        if let Ok(t) = dungeonlords::parse(d) {
+            return Some(t);
+        }
+    }
+    if samurai4::looks(d) {
+        if let Ok(t) = samurai4::parse(d) {
+            return Some(t);
+        }
+    }
+    if shining::looks(d) {
+        if let Ok(t) = shining::parse(d) {
+            return Some(t);
+        }
+    }
+    if spellforce::looks(d) {
+        if let Ok(t) = spellforce::parse(d) {
             return Some(t);
         }
     }
@@ -2431,11 +2647,6 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if sa2chao::looks(d) {
-        if let Ok(t) = sa2chao::parse(d) {
-            return Some(t);
-        }
-    }
     if tov::looks(d) {
         if let Ok(t) = tov::parse(d) {
             return Some(t);
@@ -2796,7 +3007,8 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if nrbf::looks(d) {
         if let Ok(t) = nrbf::parse(d) {
-            return Some(monster_sanctuary::offer(deaths_door::offer(t)));
+            // GRIME keeps what the player has in one text.
+            return Some(monster_sanctuary::offer(deaths_door::offer(t)).open_texts([("/playerDataJson".to_string(), None)]));
         }
     }
     if let Ok(t) = nbt::parse(d) {
@@ -3043,6 +3255,11 @@ pub(crate) fn lz4_block(packed: &[u8], size: usize) -> Option<Vec<u8>> {
 
 /// CRC-32/BZIP2 (MSB-first, polynomial 0x04C11DB7), as XCOM uses.
 pub(crate) fn crc32_bzip2(d: &[u8]) -> u32 {
+    !crc32_msb(0xFFFF_FFFF, d)
+}
+
+/// The same MSB-first CRC-32 from register `c` and without any inversion.
+pub(crate) fn crc32_msb(c: u32, d: &[u8]) -> u32 {
     static T: std::sync::OnceLock<[u32; 256]> = std::sync::OnceLock::new();
     let t = T.get_or_init(|| {
         let mut t = [0u32; 256];
@@ -3055,7 +3272,7 @@ pub(crate) fn crc32_bzip2(d: &[u8]) -> u32 {
         }
         t
     });
-    !d.iter().fold(0xFFFF_FFFFu32, |c, &b| (c << 8) ^ t[((c >> 24) as u8 ^ b) as usize])
+    d.iter().fold(c, |c, &b| (c << 8) ^ t[((c >> 24) as u8 ^ b) as usize])
 }
 
 /// CRC-32 with the 0xEDB88320 polynomial, from register `c` and without any inversion: what

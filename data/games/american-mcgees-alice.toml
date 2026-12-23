@@ -1,0 +1,15 @@
+name = "American McGee's Alice"
+tab = "Player"
+accent = [60, 92, 150]
+kind = "American McGee's Alice save"
+markers = ["/Player/Health"]
+subtitle = '''A .sav file from the game's base\save folder. Health and willpower. Close the game first.'''
+tiles = [
+    ["Health", "/Player/Health"],
+    ["Willpower", "/Player/Willpower"],
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"

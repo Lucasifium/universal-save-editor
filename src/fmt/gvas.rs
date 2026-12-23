@@ -1548,6 +1548,9 @@ impl Backend for GvasBackend {
         matches!(self.leaves[leaf].kind, Kind::Add(_) | Kind::AddName(_))
     }
 
+    fn offered(&self) -> Vec<String> {
+        vec![add::VIEW.to_string()]
+    }
     fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
         if let Some(a) = &self.name_adder {
             let adds = changes.iter().filter_map(|(id, v)| match self.leaves[*id].kind {
@@ -1602,7 +1605,7 @@ fn parse_shared(d: &[u8], own: Option<&Arc<Vec<u8>>>) -> Result<TreeDoc, String>
     // A Palworld world with more characters than the memory holds as values still opens,
     // with the characters left as bytes (as before they were read).
     let first = match parse_checked(d, own) {
-        Err(e) if e == TOO_BIG && d.windows(25).any(|w| w == b"CharacterSaveParameterMap") => {
+        Err(e) if e == TOO_BIG && crate::fmt::find_bytes(d, b"CharacterSaveParameterMap").is_some() => {
             PAL_CHARACTERS.with(|c| c.set(false));
             let r = parse_checked(d, own);
             PAL_CHARACTERS.with(|c| c.set(true));
@@ -2196,7 +2199,7 @@ pub(crate) mod tests {
         assert!(!verified(&tree(&parse(&save).unwrap()), &tree(&t)));
         // Left alone, the file is written as it was; another game's lists aren't offered.
         assert_eq!(parse(&save).unwrap().to_bytes().unwrap(), save);
-        let at = save.windows(5).position(|w| w == b"s5000").unwrap();
+        let at = crate::fmt::find_bytes(&save, b"s5000").unwrap();
         let mut other = save.clone();
         other[at] = b'x';
         assert!(parse(&other).unwrap().view.get("Add items").is_none());
@@ -2530,9 +2533,9 @@ pub(crate) mod tests {
         // Put before the characters of the plain test world, whose size grows to match.
         let mut v = pal_world(false);
         let name = fs("CharacterSaveParameterMap");
-        let at = v.windows(name.len()).position(|w| w == name).unwrap();
+        let at = crate::fmt::find_bytes(&v, &name).unwrap();
         let ty = fs("worldSaveData");
-        let size_at = v.windows(ty.len()).position(|w| w == ty).unwrap() + ty.len() + fs("StructProperty").len();
+        let size_at = crate::fmt::find_bytes(&v, &ty).unwrap() + ty.len() + fs("StructProperty").len();
         let size = i32::from_le_bytes(v[size_at..size_at + 4].try_into().unwrap()) + items.len() as i32;
         v[size_at..size_at + 4].copy_from_slice(&size.to_le_bytes());
         v.splice(at..at, items);
@@ -2562,7 +2565,7 @@ pub(crate) mod tests {
     #[test]
     fn a_damaged_palworld_storage_is_left_unread() {
         let raw = pal_storage_world();
-        let at = raw.windows(6).position(|w| w == b"Slots\0").unwrap();
+        let at = crate::fmt::find_bytes(&raw, b"Slots\0").unwrap();
         for cut in 0..200 {
             let mut d = raw.clone();
             d[at + cut] ^= 0x7F;
@@ -2814,7 +2817,7 @@ pub(crate) mod tests {
         assert_eq!(doc.view["World"][0]["Time"].to_string(), "255.0000");
         assert_eq!(parse_bare(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
         // Undo brings back a number written another way.
-        let at = raw.windows(7).position(|w| w == b"10.2499").unwrap();
+        let at = crate::fmt::find_bytes(&raw, b"10.2499").unwrap();
         let mut raw = raw;
         raw[at..at + 7].copy_from_slice(b"1.23456");
         let mut doc = parse_bare(&raw).unwrap();

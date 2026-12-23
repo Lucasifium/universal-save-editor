@@ -1,0 +1,10 @@
+name = "Ready or Not profile"
+tab = "Unlocks"
+accent = [70, 110, 160]
+kind = "Unreal Engine save (MetaGameProfile)"
+markers = ["/CompletedLevels", "/ProgressionTags"]
+subtitle = '''MetaGameProfile.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames: the missions you have completed and the grades you earned on them, which open the gear and clothing rewards. Close the game first.'''
+
+[[sections]]
+title = "Profile"
+rows = [["Tutorial completed", "/bHasCompletedTutorial"]]

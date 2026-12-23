@@ -61,7 +61,7 @@ struct Item {
 fn items() -> &'static HashMap<String, Item> {
     static T: OnceLock<HashMap<String, Item>> = OnceLock::new();
     T.get_or_init(|| {
-        include_str!("data/morrowind_items.tsv")
+        crate::packed_text!("fmt/data/morrowind_items.tsv")
             .lines()
             .filter_map(|l| {
                 let mut c = l.split('\t');
@@ -76,7 +76,7 @@ fn items() -> &'static HashMap<String, Item> {
 fn spells() -> &'static [(&'static str, &'static str, &'static str, bool)] {
     static T: OnceLock<Vec<(&str, &str, &str, bool)>> = OnceLock::new();
     T.get_or_init(|| {
-        include_str!("data/morrowind_spells.tsv")
+        crate::packed_text!("fmt/data/morrowind_spells.tsv")
             .lines()
             .filter_map(|l| {
                 let mut c = l.split('\t');

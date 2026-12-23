@@ -117,7 +117,7 @@ fn tables() -> &'static Tables {
         let mut items = HashMap::new();
         let mut skills = HashMap::new();
         let mut charms: [Charm; 4] = Default::default();
-        for l in include_str!("data/mhgu.tsv").lines() {
+        for l in crate::packed_text!("fmt/data/mhgu.tsv").lines() {
             let c: Vec<&'static str> = l.split('\t').collect();
             let n = |i: usize| c.get(i).and_then(|v| v.parse::<i64>().ok()).unwrap_or(0);
             match (c[0], c.len()) {

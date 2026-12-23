@@ -64,7 +64,7 @@ fn plain(d: &[u8]) -> Option<(Vec<u8>, bool)> {
     };
     let start = text.trim_ascii_start();
     let head = &start[..start.len().min(4096)];
-    let has = |what: &[u8]| head.windows(what.len()).any(|w| w == what);
+    let has = |what: &[u8]| crate::fmt::find_bytes(head, what).is_some();
     (start.starts_with(b"[Player]") && has(b"_grp") && has(b"house")).then_some((text, mixed))
 }
 
@@ -235,5 +235,11 @@ mod tests {
     fn other_text_is_left_alone() {
         assert!(!looks(b"[Player]\r\nname = Bob\r\nmoney = 5\r\nthis is a config for something else entirely, no factions\r\n"));
         assert!(!looks(b"FLS1"));
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("TEXT", TEXT.as_bytes(), 30);
     }
 }

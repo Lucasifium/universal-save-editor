@@ -7,10 +7,19 @@
 //! Catalog format: an English line, then a line starting with "= " holding its translation,
 //! then a blank line. "\n" stands for a line break. Lines starting with "#" are comments.
 //! `{0}`, `{1}`… in a text are filled in by `trf`, in whatever order the translation needs.
+//!
+//! build.rs packs the catalogs (see `pack_catalogs` there): one list of text ids for all of them,
+//! and each language's translations in that order, compressed. A language is unpacked the first
+//! time it is used.
 
 use std::collections::HashMap;
-use std::sync::atomic::{AtomicUsize, Ordering};
 use std::sync::OnceLock;
+
+#[cfg_attr(not(test), allow(dead_code))]
+pub mod pack;
+
+/// The id (`pack::text_id`) of every English text, eight bytes each.
+static TEXT_IDS: &[u8] = include_bytes!(concat!(env!("OUT_DIR"), "/i18n_ids.bin"));
 
 pub struct Lang {
     /// BCP 47 code ("de", "pt-BR").
@@ -19,101 +28,116 @@ pub struct Lang {
     pub name: &'static str,
     /// Needs the Japanese/Chinese/Korean fonts.
     pub cjk: bool,
+    /// The translations, one a line in the order of `TEXT_IDS`, packed (.lzma).
+    packed: &'static [u8],
+    /// The catalog as written, for the tests that check it.
+    #[cfg(test)]
     catalog: &'static str,
 }
 
+macro_rules! lang {
+    ($code:literal, $name:literal, $cjk:literal) => {
+        Lang {
+            code: $code,
+            name: $name,
+            cjk: $cjk,
+            packed: include_bytes!(concat!(env!("OUT_DIR"), "/i18n_", $code, ".lzma")),
+            #[cfg(test)]
+            catalog: include_str!(concat!("i18n/", $code, ".txt")),
+        }
+    };
+}
+
 pub const LANGS: &[Lang] = &[
-    Lang { code: "en", name: "English", cjk: false, catalog: "" },
-    Lang { code: "de", name: "Deutsch", cjk: false, catalog: include_str!("i18n/de.txt") },
-    Lang { code: "es", name: "Español", cjk: false, catalog: include_str!("i18n/es.txt") },
-    Lang { code: "fr", name: "Français", cjk: false, catalog: include_str!("i18n/fr.txt") },
-    Lang { code: "pt-BR", name: "Português (Brasil)", cjk: false, catalog: include_str!("i18n/pt-BR.txt") },
-    Lang { code: "ja", name: "日本語", cjk: true, catalog: include_str!("i18n/ja.txt") },
-    Lang { code: "zh-CN", name: "简体中文", cjk: true, catalog: include_str!("i18n/zh-CN.txt") },
-    Lang { code: "zh-TW", name: "繁體中文", cjk: true, catalog: include_str!("i18n/zh-TW.txt") },
-    Lang { code: "ko", name: "한국어", cjk: true, catalog: include_str!("i18n/ko.txt") },
-    Lang { code: "it", name: "Italiano", cjk: false, catalog: include_str!("i18n/it.txt") },
-    Lang { code: "pl", name: "Polski", cjk: false, catalog: include_str!("i18n/pl.txt") },
-    Lang { code: "tr", name: "Türkçe", cjk: false, catalog: include_str!("i18n/tr.txt") },
-    Lang { code: "ru", name: "Русский", cjk: false, catalog: include_str!("i18n/ru.txt") },
+    Lang {
+        code: "en",
+        name: "English",
+        cjk: false,
+        packed: &[],
+        #[cfg(test)]
+        catalog: "",
+    },
+    lang!("de", "Deutsch", false),
+    lang!("es", "Español", false),
+    lang!("fr", "Français", false),
+    lang!("pt-BR", "Português (Brasil)", false),
+    lang!("ja", "日本語", true),
+    lang!("zh-CN", "简体中文", true),
+    lang!("zh-TW", "繁體中文", true),
+    lang!("ko", "한국어", true),
+    lang!("it", "Italiano", false),
+    lang!("pl", "Polski", false),
+    lang!("tr", "Türkçe", false),
+    lang!("ru", "Русский", false),
 ];
 
-/// Tests that switch the language take this, so they don't run into each other.
+/// The language in use, as an index in `LANGS`.
+#[cfg(not(test))]
+mod chosen {
+    use std::sync::atomic::{AtomicUsize, Ordering};
+    static CURRENT: AtomicUsize = AtomicUsize::new(0);
+    pub fn get() -> usize {
+        CURRENT.load(Ordering::Relaxed)
+    }
+    pub fn set(i: usize) {
+        CURRENT.store(i, Ordering::Relaxed);
+    }
+}
+
+/// Every test runs on its own thread and has its own language there, so tests that switch it
+/// don't have to wait for each other.
+#[cfg(test)]
+mod chosen {
+    thread_local!(static CURRENT: std::cell::Cell<usize> = const { std::cell::Cell::new(0) });
+    pub fn get() -> usize {
+        CURRENT.get()
+    }
+    pub fn set(i: usize) {
+        CURRENT.set(i);
+    }
+}
+
+/// Not needed since each test has its own language; here for tests that still take it.
 #[cfg(test)]
 pub static LANG_TEST_LOCK: std::sync::Mutex<()> = std::sync::Mutex::new(());
 
-static CURRENT: AtomicUsize = AtomicUsize::new(0);
-
-/// The catalog of language `i`, read the first time that language is used (only the language
-/// in use is ever read, not all of them).
-fn table(i: usize) -> Option<&'static HashMap<String, &'static str>> {
-    static T: OnceLock<Vec<OnceLock<HashMap<String, &'static str>>>> = OnceLock::new();
+/// The translations of language `i` by text id, unpacked the first time that language is used
+/// (only the language in use, not all of them).
+fn table(i: usize) -> Option<&'static HashMap<u64, &'static str>> {
+    static T: OnceLock<Vec<OnceLock<HashMap<u64, &'static str>>>> = OnceLock::new();
     let all = T.get_or_init(|| LANGS.iter().map(|_| OnceLock::new()).collect());
-    Some(all.get(i)?.get_or_init(|| parse(LANGS[i].catalog).into_iter().collect()))
+    Some(all.get(i)?.get_or_init(|| unpack(LANGS[i].packed)))
 }
 
-/// A catalog key: `\\n` is a line break and `\\\\` a backslash.
-fn unescape_key(line: &str) -> String {
-    let mut out = String::new();
-    let mut chars = line.chars();
-    while let Some(c) = chars.next() {
-        if c == '\\' {
-            match chars.next() {
-                Some('n') => out.push('\n'),
-                Some('\\') => out.push('\\'),
-                Some(o) => {
-                    out.push('\\');
-                    out.push(o);
-                }
-                None => out.push('\\'),
-            }
-        } else {
-            out.push(c);
-        }
-    }
-    out
+fn unpack(packed: &[u8]) -> HashMap<u64, &'static str> {
+    let text = crate::packed_text::unpack(packed);
+    let ids = TEXT_IDS.chunks_exact(8).map(|b| u64::from_le_bytes([b[0], b[1], b[2], b[3], b[4], b[5], b[6], b[7]]));
+    // An empty line is a text that isn't in this catalog.
+    ids.zip(text.split('\n')).filter(|(_, t)| !t.is_empty()).collect()
 }
 
 /// (English, translation) pairs of a catalog, in file order.
+#[cfg(test)]
 pub fn parse(text: &'static str) -> Vec<(String, &'static str)> {
-    let mut out = vec![];
-    let mut key: Option<String> = None;
-    for line in text.lines() {
-        let line = line.trim_end_matches('\r');
-        if line.starts_with('#') || line.trim().is_empty() {
-            key = None;
-            continue;
-        }
-        if let Some(t) = line.strip_prefix("= ") {
-            if let Some(k) = key.take() {
-                if !t.trim().is_empty() {
-                    // Folder paths are often written with the doubled backslashes of the key.
-                    let t = if t.contains("\\\\") { t.replace("\\\\", "\\").leak() } else { t };
-                    out.push((k, t));
-                }
-            }
-        } else {
-            key = Some(unescape_key(line));
-        }
-    }
-    out
+    use std::borrow::Cow;
+    pack::parse(text).into_iter().map(|(k, t)| (k, match t { Cow::Borrowed(t) => t, Cow::Owned(t) => &*t.leak() })).collect()
 }
 
 /// The language in use.
 pub fn current() -> &'static Lang {
-    &LANGS[CURRENT.load(Ordering::Relaxed).min(LANGS.len() - 1)]
+    &LANGS[chosen::get().min(LANGS.len() - 1)]
 }
 
 /// Index of the language in use in `LANGS`.
 pub fn current_index() -> usize {
-    CURRENT.load(Ordering::Relaxed).min(LANGS.len() - 1)
+    chosen::get().min(LANGS.len() - 1)
 }
 
 /// Picks the language by code (`None`: the system's language, when there is a catalog for it).
 pub fn set(code: Option<&str>) {
     let want = code.map(str::to_string).or_else(system_language);
     let i = want.as_deref().and_then(find).unwrap_or(0);
-    CURRENT.store(i, Ordering::Relaxed);
+    chosen::set(i);
 }
 
 /// The catalog matching a locale such as "de-AT", "pt_BR.UTF-8" or "zh-Hans-CN".
@@ -140,11 +164,29 @@ fn system_language() -> Option<String> {
 /// `tr` for text that is not a literal (the texts of the data-driven game screens): translated
 /// when the catalog has it, as written otherwise.
 pub fn tr_any(s: &str) -> &str {
-    let i = CURRENT.load(Ordering::Relaxed);
+    let i = chosen::get();
     if i == 0 {
         return s;
     }
-    table(i).and_then(|t| t.get(s).copied()).unwrap_or(s)
+    table(i).and_then(|t| t.get(&pack::text_id(s)).copied()).unwrap_or(s)
+}
+
+/// Whether the catalog of the language in use has `s`, be it a text that stays the same there.
+pub fn known(s: &str) -> bool {
+    table(chosen::get()).is_some_and(|t| t.contains_key(&pack::text_id(s)))
+}
+
+/// Whether at least half of these names are in the catalog of the language in use. A list of a
+/// game's own item names has only a few that match a word of the editor, and keeps the names the
+/// game uses rather than mixing two languages.
+pub fn mostly_known<'a>(names: impl IntoIterator<Item = &'a str>) -> bool {
+    let Some(t) = table(chosen::get()) else { return false };
+    let (mut known, mut all) = (0, 0);
+    for n in names {
+        all += 1;
+        known += usize::from(t.contains_key(&pack::text_id(n)));
+    }
+    known > 0 && known * 2 >= all
 }
 
 /// Marks a text of a data-driven game screen as translatable (the screen shows it through `tr_any`).
@@ -154,11 +196,11 @@ pub const fn tx(s: &'static str) -> &'static str {
 
 /// `s` in the language in use.
 pub fn tr(s: &'static str) -> &'static str {
-    let i = CURRENT.load(Ordering::Relaxed);
+    let i = chosen::get();
     if i == 0 {
         return s;
     }
-    table(i).and_then(|t| t.get(s).copied()).unwrap_or(s)
+    table(i).and_then(|t| t.get(&pack::text_id(s)).copied()).unwrap_or(s)
 }
 
 /// `tr`, then `{0}`, `{1}`… replaced by `args`.
@@ -209,6 +251,19 @@ mod tests {
     fn doubled_backslashes_in_translations_show_once() {
         let all = parse("From AppData\\\\Local\\\\Game\n= Aus AppData\\\\Local\\Game\n");
         assert_eq!(all, vec![(r"From AppData\Local\Game".to_owned(), r"Aus AppData\Local\Game")]);
+    }
+
+    /// Every text reads the same from the packed catalogs as from the files they are made from.
+    #[test]
+    fn packed_catalogs_match_the_files() {
+        for (i, l) in LANGS.iter().enumerate().skip(1) {
+            let packed = table(i).unwrap();
+            let file: HashMap<String, &str> = parse(l.catalog).into_iter().collect();
+            for (k, t) in &file {
+                assert_eq!(packed.get(&pack::text_id(k)).copied(), Some(*t), "{}: {k:?}", l.code);
+            }
+            assert_eq!(packed.len(), file.len(), "{}", l.code);
+        }
     }
 
     #[test]

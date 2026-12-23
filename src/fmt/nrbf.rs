@@ -669,7 +669,13 @@ fn encode(p: Prim, v: &Value) -> Result<Vec<u8>, String> {
 
 impl Backend for NrbfBackend {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
-        self.patches(changes)?.apply(&self.raw)
+        let mut out = self.patches(changes)?.apply(&self.raw)?;
+        // A file of a fixed size (GRIME, Green Hell) keeps it while the zeros at its end allow.
+        let padding = self.raw.iter().rev().take_while(|&&b| b == 0).count();
+        if padding > 0 && out.len() - padding <= self.raw.len() {
+            out.resize(self.raw.len(), 0);
+        }
+        Ok(out)
     }
 
     fn normalize(&self, leaf: usize, v: Value) -> Value {

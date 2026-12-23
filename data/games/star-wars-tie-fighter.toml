@@ -1,0 +1,104 @@
+name = "Star Wars: TIE Fighter"
+tab = "Pilot"
+accent = [90, 110, 140]
+kind = "TIE Fighter pilot"
+markers = ["/Pilot/Rank", "/Pilot/Secret Order"]
+subtitle = '''A .TFR pilot file from the game's folder. Rank, secret order, score, battles, simulator missions and kills. Close the game first.'''
+tiles = [
+    ["Rank", "/Pilot/Rank"],
+    ["Score", "/Pilot/Score"],
+    ["Kills", "/Record/Kills"],
+]
+
+[[sections]]
+title = "Pilot"
+rows = [
+    ["Status", "/Pilot/Status"],
+    ["Rank", "/Pilot/Rank"],
+    ["Secret Order", "/Pilot/Secret Order"],
+    ["Score", "/Pilot/Score"],
+    ["Difficulty", "/Pilot/Difficulty"],
+]
+
+[[sections]]
+title = "Flight record"
+rows = [
+    ["Kills", "/Record/Kills"],
+    ["Captures", "/Record/Captures"],
+    ["Lasers fired", "/Record/Lasers fired"],
+    ["Lasers hit", "/Record/Lasers hit"],
+    ["Warheads fired", "/Record/Warheads fired"],
+    ["Warheads hit", "/Record/Warheads hit"],
+    ["Craft lost", "/Record/Craft lost"],
+]
+
+[[lists]]
+title = "Kills by craft"
+path = "/Kills"
+shape = "map"
+names = [
+    ["X-Wing", "X-Wing"],
+    ["Y-Wing", "Y-Wing"],
+    ["A-Wing", "A-Wing"],
+    ["B-Wing", "B-Wing"],
+    ["TIE Fighter", "TIE Fighter"],
+    ["TIE Interceptor", "TIE Interceptor"],
+    ["TIE Bomber", "TIE Bomber"],
+    ["TIE Advanced", "TIE Advanced"],
+    ["TIE Defender", "TIE Defender"],
+    ["Missile Boat", "Missile Boat"],
+    ["T-Wing", "T-Wing"],
+    ["Z-95 Headhunter", "Z-95 Headhunter"],
+    ["R-41 Starchaser", "R-41 Starchaser"],
+    ["Assault Gunboat", "Assault Gunboat"],
+    ["Shuttle", "Shuttle"],
+    ["Escort Shuttle", "Escort Shuttle"],
+    ["System Patrol Craft", "System Patrol Craft"],
+    ["Scout Craft", "Scout Craft"],
+    ["Transport", "Transport"],
+    ["Assault Transport", "Assault Transport"],
+    ["Escort Transport", "Escort Transport"],
+    ["Tug", "Tug"],
+    ["Combat Utility Vehicle", "Combat Utility Vehicle"],
+    ["Heavy Lifter", "Heavy Lifter"],
+    ["Freighter", "Freighter"],
+    ["Cargo Ferry", "Cargo Ferry"],
+    ["Modular Conveyor", "Modular Conveyor"],
+    ["Container Transport", "Container Transport"],
+    ["Murrian Transport", "Murrian Transport"],
+    ["Corellian Transport", "Corellian Transport"],
+    ["Corvette", "Corvette"],
+    ["Modified Corvette", "Modified Corvette"],
+    ["Nebulon-B Frigate", "Nebulon-B Frigate"],
+    ["Modified Frigate", "Modified Frigate"],
+    ["C-3 Passenger Liner", "C-3 Passenger Liner"],
+    ["Carrack Cruiser", "Carrack Cruiser"],
+    ["Strike Cruiser", "Strike Cruiser"],
+    ["Escort Carrier", "Escort Carrier"],
+    ["Dreadnaught", "Dreadnaught"],
+    ["Calamari Cruiser", "Calamari Cruiser"],
+    ["Light Calamari Cruiser", "Light Calamari Cruiser"],
+    ["Interdictor Cruiser", "Interdictor Cruiser"],
+    ["Victory-class Star Destroyer", "Victory-class Star Destroyer"],
+    ["Imperial Star Destroyer", "Imperial Star Destroyer"],
+    ["Super Star Destroyer", "Super Star Destroyer"],
+    ["Research Facility", "Research Facility"],
+]
+
+[[tables]]
+title = "Tour of duty"
+path = "/Tour"
+cols = [
+    ["Progress", "/Progress"],
+    ["Missions flown", "/Missions flown"],
+]
+
+[[tables]]
+title = "Combat simulator"
+path = "/Simulator"
+cols = [
+    ["Mission 1", "/Mission 1"],
+    ["Mission 2", "/Mission 2"],
+    ["Mission 3", "/Mission 3"],
+    ["Mission 4", "/Mission 4"],
+]

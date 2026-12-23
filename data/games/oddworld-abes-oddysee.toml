@@ -1,0 +1,14 @@
+name = "Oddworld: Abe's Oddysee"
+tab = "Mudokons"
+accent = [96, 112, 60]
+kind = "Oddworld: Abe's Oddysee save"
+markers = ["/Mudokons/Rescued"]
+subtitle = '''A .sav file from the game folder. Rescued and killed together can't pass 99. Rescued Mudokons. Close the game first.'''
+tiles = [
+    ["Rescued", "/Mudokons/Rescued"],
+]
+
+[[lists]]
+title = "Mudokons"
+path = "/Mudokons"
+shape = "map"

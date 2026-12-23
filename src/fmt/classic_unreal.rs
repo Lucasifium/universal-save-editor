@@ -37,8 +37,76 @@ struct Game {
 const AMMO: &str = "AmmoAmount";
 /// The items beyond the first.
 const COPIES: &str = "NumCopies";
+/// How often a ter'angreal can still be used.
+const CHARGES: &str = "CurCharges";
 
-const GAMES: [Game; 8] = [
+const GAMES: [Game; 15] = [
+    Game {
+        kind: "Deep Space Nine: The Fallen save",
+        versions: 73..=73,
+        player: &[
+            "DS9_Sisko", "DS9_SiskoES", "DS9_SiskoEVA", "DS9_Kira", "DS9_KiraES", "DS9_KiraEVA", "DS9_KiraCard", "DS9_KiraBeaten",
+            "DS9_Worf", "DS9_WorfES", "DS9_WorfEVA", "DS9_WorfBeaten",
+        ],
+        values: &[("Health", "Health", 1, Is(100))],
+        carried: &[
+            ("Ammo", tx("Phaser rifle"), "DS9_FederationPhaserRifleAmmo", AMMO, Is(999)),
+            ("Ammo", tx("Cardassian disruptor"), "DS9_CardDisruptorAmmo", AMMO, Is(999)),
+            ("Ammo", tx("EM pulse rifle"), "DS9_EMPulseRifleAmmo", AMMO, Is(999)),
+            ("Ammo", tx("Plasma thrower"), "DS9_PlasmaThrowerAmmo", AMMO, Is(999)),
+            ("Ammo", tx("Photon grenades"), "DS9_FederationPhotonGrenadeAmmo", AMMO, Is(999)),
+            ("Ammo", tx("Phaser mines"), "DS9_FederationPhaserMineDummyAmmo", AMMO, Is(999)),
+            ("Items", tx("Red hyposprays"), "DS9_HypoSprayRed", COPIES, Is(3)),
+            ("Items", tx("Yellow hyposprays"), "DS9_HypoSprayYellow", COPIES, Is(3)),
+            ("Items", tx("Bajoran hyposprays"), "DS9_BajoranHypoSpray", COPIES, Is(3)),
+            ("Items", tx("Cardassian hyposprays"), "DS9_CardassianHypoSpray", COPIES, Is(3)),
+            ("Items", tx("Jem'Hadar hyposprays"), "DS9_JemHadarHypoSpray", COPIES, Is(3)),
+        ],
+        owned: true,
+    },
+    Game {
+        kind: "The Wheel of Time save",
+        versions: 61..=69,
+        player: &["AesSedai"],
+        values: &[("Health", "Health", 1, Is(100))],
+        carried: &[
+            ("Items", tx("Dart"), "AngrealInvDart", CHARGES, Is(100)),
+            ("Items", "Fireball", "AngrealInvFireball", CHARGES, Is(35)),
+            ("Items", tx("Seeker"), "AngrealInvSeeker", CHARGES, Is(20)),
+            ("Items", tx("Lightning"), "AngrealInvLightning", CHARGES, Is(30)),
+            ("Items", "Decay", "AngrealInvDecay", CHARGES, Is(10)),
+            ("Items", tx("Balefire"), "AngrealInvBalefire", CHARGES, Is(10)),
+            ("Items", tx("Explosive ward"), "AngrealInvExpWard", CHARGES, Is(25)),
+            ("Items", tx("Earth tremor"), "AngrealInvEarthTremor", CHARGES, Is(10)),
+            ("Items", tx("Whirlwind"), "AngrealInvWhirlwind", CHARGES, Is(40)),
+            ("Items", tx("Ice"), "AngrealInvIce", CHARGES, Is(10)),
+            ("Items", tx("Heal"), "AngrealInvHeal", CHARGES, Is(10)),
+            ("Items", "Shield", "AngrealInvShield", CHARGES, Is(10)),
+            ("Items", tx("Fire shield"), "AngrealInvFireShield", CHARGES, Is(10)),
+            ("Items", "Reflect", "AngrealInvReflect", CHARGES, Is(5)),
+            ("Items", tx("Remove curse"), "AngrealInvRemoveCurse", CHARGES, Is(10)),
+            ("Items", tx("Swap places"), "AngrealInvSwapPlaces", CHARGES, Is(10)),
+            ("Items", tx("Levitate"), "AngrealInvLevitate", CHARGES, Is(50)),
+        ],
+        owned: true,
+    },
+    Game {
+        kind: "Land of the Dead: Road to Fiddler's Green save",
+        versions: 126..=126,
+        player: &["JackSlade"],
+        values: &[],
+        carried: &[
+            ("Ammo", tx("Glock"), "GlockAmmunition", AMMO, Is(36)),
+            ("Ammo", "Revolver", "RevolverAmmunition", AMMO, Is(30)),
+            ("Ammo", "Shotgun", "ShotGunAmmunition", AMMO, Is(30)),
+            ("Ammo", "Hunting rifle", "RifleAmmunition", AMMO, Is(60)),
+            ("Ammo", "Sniper rifle", "SniperAmmunition", AMMO, Is(100)),
+            ("Ammo", "M16", "M16Ammunition", AMMO, Is(77)),
+            ("Ammo", "Grenades", "GrenadeAmmunition", AMMO, Is(4)),
+            ("Ammo", "Molotov cocktails", "MolotovAmmunition", AMMO, Is(10)),
+        ],
+        owned: true,
+    },
     Game {
         kind: "Unreal save",
         versions: 61..=69,
@@ -172,6 +240,25 @@ const GAMES: [Game; 8] = [
         carried: &[],
         owned: true,
     },
+    // The most of each is what a finished save holds.
+    Game {
+        kind: "Harry Potter and the Chamber of Secrets save",
+        versions: 70..=79,
+        player: &["harry"],
+        values: &[],
+        carried: &[
+            ("Player", "Health", "StatusItemHealth", "nCount", In("nCurrCountPotential", 200)),
+            ("Player", "Bertie Bott's Beans", "StatusItemJellybeans", "nCount", Is(1531)),
+            ("Player", "Wiggenweld potions", "StatusItemWiggenwell", "nCount", Is(14)),
+            ("Player", "Wiggentree bark", "StatusItemWiggenBark", "nCount", Is(9)),
+            ("Player", "Flobberworm mucus", "StatusItemFlobberMucus", "nCount", Is(2)),
+            ("House points", "Gryffindor", "StatusItemGryffindorPts", "nCount", Is(839)),
+            ("House points", "Slytherin", "StatusItemSlytherinPts", "nCount", Is(839)),
+            ("House points", "Hufflepuff", "StatusItemHufflePuffPts", "nCount", Is(839)),
+            ("House points", "Ravenclaw", "StatusItemRavenclawPts", "nCount", Is(839)),
+        ],
+        owned: false,
+    },
     Game {
         kind: "Harry Potter and the Prisoner of Azkaban save",
         versions: 120..=129,
@@ -182,6 +269,44 @@ const GAMES: [Game; 8] = [
             ("Player", "Pumpkin Pasties", "PumpkinPastyCollection", "iNumItems", Is(300)),
             ("Player", "Cauldron Cakes", "CauldronCakeCollection", "iNumItems", Is(100)),
         ],
+        owned: false,
+    },
+    Game {
+        kind: "Shrek 2 save",
+        versions: 120..=129,
+        player: &["Shrek"],
+        values: &[],
+        carried: &[("Player", "Coins", "CoinCollection", "iNumItems", Is(999))],
+        owned: false,
+    },
+    // The profile of the single-player tournament.
+    Game {
+        kind: "Unreal Tournament 2004 save",
+        versions: 126..=128,
+        player: &["UT2K4GameProfile"],
+        values: &[
+            ("Credits", "Balance", 0, Is(999_999)),
+            (tx("Kills"), "Kills", 0, Is(99_999)),
+            (tx("Deaths"), "Deaths", 0, Is(99_999)),
+            (tx("Goals"), "Goals", 0, Is(99_999)),
+            (tx("Wins"), "Wins", 0, Is(99_999)),
+            (tx("Matches"), "Matches", 0, Is(99_999)),
+        ],
+        carried: &[],
+        owned: false,
+    },
+    Game {
+        kind: "Unreal Tournament 2003 save",
+        versions: 118..=122,
+        player: &["UT2003GameProfile"],
+        values: &[
+            (tx("Kills"), "Kills", 0, Is(99_999)),
+            (tx("Deaths"), "Deaths", 0, Is(99_999)),
+            (tx("Goals"), "Goals", 0, Is(99_999)),
+            (tx("Wins"), "Wins", 0, Is(99_999)),
+            (tx("Matches"), "Matches", 0, Is(99_999)),
+        ],
+        carried: &[],
         owned: false,
     },
 ];
@@ -259,7 +384,7 @@ fn show(b: &mut Builder, d: &[u8], path: &[&str], props: &[Prop], name: &str, lo
         Is(most) => most,
         In(name, or) => number(props, name).and_then(|(p, kind)| super::fields::read(d, p.at, kind, false)?.as_f64()).map_or(or, |v| v as i64),
     };
-    if !(1..=99_999).contains(&most) {
+    if !(1..=999_999).contains(&most) {
         return;
     }
     if name == COPIES {

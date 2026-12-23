@@ -154,7 +154,7 @@ fn named() -> &'static HashMap<&'static str, Named> {
             let [key, sort, old, new, group, name] = f[..] else { return None };
             Some((key, Named { sort: *sort.as_bytes().first()?, most: [old.parse().ok()?, new.parse().ok()?], group, name }))
         };
-        include_str!("data/sdtd_skills.tsv").lines().filter_map(row).collect()
+        crate::packed_text!("fmt/data/sdtd_skills.tsv").lines().filter_map(row).collect()
     })
 }
 
@@ -174,7 +174,7 @@ fn items() -> &'static [Item] {
             let mut f = l.split('\t');
             Some(Item { key: f.next()?, sort: *f.next()?.as_bytes().first()?, stack: f.next()?.parse().ok()?, name: f.next()? })
         };
-        include_str!("data/sdtd_items.tsv").lines().filter_map(row).collect()
+        crate::packed_text!("fmt/data/sdtd_items.tsv").lines().filter_map(row).collect()
     })
 }
 

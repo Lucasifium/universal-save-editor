@@ -58,7 +58,7 @@ fn items() -> &'static Items {
     static T: OnceLock<Items> = OnceLock::new();
     T.get_or_init(|| {
         let mut by_id = HashMap::new();
-        for l in include_str!("data/cairn_items.tsv").lines().filter(|l| !l.starts_with('#')) {
+        for l in crate::packed_text!("fmt/data/cairn_items.tsv").lines().filter(|l| !l.starts_with('#')) {
             let mut f = l.split('\t');
             let (Some(id), Some(code)) = (f.next(), f.next()) else { continue };
             let Ok(id) = id.parse::<u32>() else { continue };

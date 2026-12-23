@@ -63,9 +63,6 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             });
         });
         ui.weak(tr("\u{2605} marks the front row. Level goes from 1 to 99; EXP isn't worked out from the level, so set both. HP and SP are current values (the maximum comes from level, job and gear)."));
-        if first {
-            ui.weak(tr("Octopath Traveler (2018): these values are read from the save as it is."));
-        }
     });
     if !members.is_empty() {
         let names: Vec<String> = members.iter().map(|m| ot::character(&kind, m.2).unwrap_or("?").to_string()).collect();
@@ -94,7 +91,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             }
             let q = filter_box(ui, "ot_items_q", tr("e.g. grape"));
             let mut seen = std::collections::HashMap::new();
-            let rows: Vec<(String, String)> = held
+            let mut rows: Vec<(String, String)> = held
                 .into_iter()
                 .map(|h| {
                     // A few different items share a name.
@@ -105,6 +102,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                 })
                 .filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q))
                 .collect();
+            super::sort_by_name(&mut rows);
             egui::ScrollArea::vertical().show_list(ui, "ot_items", 320.0, |ui| value_rows(ui, cx, "ot_items_grid", &rows));
             ui.weak(tr("Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added."));
         });

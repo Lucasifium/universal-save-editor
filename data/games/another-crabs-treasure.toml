@@ -1,0 +1,301 @@
+name = "Another Crab's Treasure"
+tab = "Kril"
+accent = [230, 90, 70]
+markers = ["/inventoryData/wallet/clips", "/inventoryData/inventory"]
+subtitle = '''*.CRAB from AppData\LocalLow\Aggro Crab\AnotherCrabsTreasure. Microplastics, umami crystals, upgrades and stats, and how many of each item, stowaway, technique, shell and costume you have. Close the game first.'''
+tiles = [["Microplastics", "/inventoryData/wallet/clips"], ["Umami crystals", "/inventoryData/wallet/UmamiCrystals"]]
+
+[[sections]]
+title = "Kril"
+rows = [["Microplastics", "/inventoryData/wallet/clips"], ["Umami crystals", "/inventoryData/wallet/UmamiCrystals"], ["Health", "/locationData/playerHealth"], ["Umami", "/locationData/umami"], ["Shell health", "/locationData/shellHealth"], ["New Game+", "/progressData/newGamePlus"]]
+
+[[sections]]
+title = "Upgrades"
+rows = [["Fork", "/inventoryData/stats/forkTier"], ["Health", "/inventoryData/stats/hpTier"], ["Heartkelp strength", "/inventoryData/stats/HeartkelpTier"], ["Heartkelp pods", "/inventoryData/stats/HeartkelpCapTier"], ["Umami charges", "/inventoryData/stats/umamiCapTier"], ["Barbed hooks carried", "/inventoryData/stats/barbedHookCarryTier"]]
+
+[[tables]]
+title = "Stats"
+path = "/inventoryData/inventory"
+name = ["/name"]
+cols = [["Level", "/amount"], ["Found", "/hasBeenAcquired"]]
+only = ["Level_VIT", "Level_RES", "Level_ATK", "Level_MSG"]
+names = [
+    ["Level_VIT", "Vitality"],
+    ["Level_RES", "Resistance"],
+    ["Level_ATK", "Attack"],
+    ["Level_MSG", "MSG"],
+]
+
+[[tables]]
+title = "Items"
+path = "/inventoryData/inventory"
+name = ["/name"]
+cols = [["Count", "/amount"], ["Found", "/hasBeenAcquired"]]
+only = ["00_BreadClaw", "01_ChipClaw", "02_ClothesClaw", "03_HairClaw", "04_PaperClaw", "05_StapleClaw", "06_CarClaw", "07_PremiumBreadclaw", "08_LuxuryBreadclaw", "BarbedHook", "BloodstarLimb", "BloodstarWhole", "Heartkelp Sprout", "Junk_DuchessPearl", "Junk_FishingLine", "Junk_KidsDoll", "LurePouch", "OldWorldWhorl", "StainlessRelic", "SpentRelic", "StowawayTraining", "UmamiTraining", "WhorlHusk"]
+names = [
+    ["00_BreadClaw", "Breadclaw"],
+    ["01_ChipClaw", "Chip claw"],
+    ["02_ClothesClaw", "Clothes claw"],
+    ["03_HairClaw", "Hair claw"],
+    ["04_PaperClaw", "Paper claw"],
+    ["05_StapleClaw", "Staple claw"],
+    ["06_CarClaw", "Car claw"],
+    ["07_PremiumBreadclaw", "Premium breadclaw"],
+    ["08_LuxuryBreadclaw", "Luxury breadclaw"],
+    ["BarbedHook", "Barbed hook"],
+    ["BloodstarLimb", "Bloodstar limb"],
+    ["BloodstarWhole", "Whole bloodstar"],
+    ["Heartkelp Sprout", "Heartkelp sprout"],
+    ["Junk_DuchessPearl", "Duchess pearl"],
+    ["Junk_FishingLine", "Fishing line"],
+    ["Junk_KidsDoll", "Kid's doll"],
+    ["LurePouch", "Lure pouch"],
+    ["OldWorldWhorl", "Old World whorl"],
+    ["StainlessRelic", "Stainless relic"],
+    ["SpentRelic", "Spent relic"],
+    ["StowawayTraining", "Stowaway training"],
+    ["UmamiTraining", "Umami training"],
+    ["WhorlHusk", "Whorl husk"],
+]
+
+[[tables]]
+title = "Stowaways"
+path = "/inventoryData/inventory"
+name = ["/name"]
+cols = [["Count", "/amount"], ["Found", "/hasBeenAcquired"]]
+only = ["Stowaway_Anemone", "Stowaway_Anemone+", "Stowaway_Anemone++", "Stowaway_Anemone+++", "Stowaway_Another Crab", "Stowaway_Barnacle", "Stowaway_Barnacle+", "Stowaway_Barnacle++", "Stowaway_Barnacle+++", "Stowaway_Bleached Phytoplankton", "Stowaway_Bobber", "Stowaway_Chum", "Stowaway_Cockle", "Stowaway_Cockle+", "Stowaway_Cockle++", "Stowaway_Contact Lens", "Stowaway_Cotton Ball", "Stowaway_Earthworm", "Stowaway_Fredrick", "Stowaway_Fruit Sticker", "Stowaway_Fruit Sticker+", "Stowaway_Fruit Sticker++", "Stowaway_Fruit Sticker+++", "Stowaway_Googly Eye", "Stowaway_Isopod", "Stowaway_Lamprey", "Stowaway_Lamprey+", "Stowaway_Lamprey++", "Stowaway_Lamprey+++", "Stowaway_Lanternfish", "Stowaway_Limpet", "Stowaway_Limpet+", "Stowaway_Limpet++", "Stowaway_Limpet+++", "Stowaway_Lugnut", "Stowaway_Lump Sucker", "Stowaway_Lump Sucker+", "Stowaway_Mussel", "Stowaway_Mussel+", "Stowaway_Mussel++", "Stowaway_Mussel+++", "Stowaway_Oyster", "Stowaway_Oyster+", "Stowaway_Oyster++", "Stowaway_Packing Peanut", "Stowaway_Phytoplankton", "Stowaway_Phytoplankton+", "Stowaway_Puffer Quill", "Stowaway_Puffer Quill+", "Stowaway_Razor Blade", "Stowaway_Rubber Band", "Stowaway_Rusty Nail", "Stowaway_Rusty Nail+", "Stowaway_Rusty Nail++", "Stowaway_Rusty Nail+++", "Stowaway_Salp", "Stowaway_Salp+", "Stowaway_Sand Dollar", "Stowaway_Sea Cucumber", "Stowaway_Sea Cucumber+", "Stowaway_Sea Slug", "Stowaway_Sea Star", "Stowaway_Sea Star+", "Stowaway_Sea Star++", "Stowaway_Sea Star+++", "Stowaway_SharkTooth", "Stowaway_SharkTooth+", "Stowaway_SharkTooth++", "Stowaway_Sinker", "Stowaway_Sinker+", "Stowaway_Sinker++", "Stowaway_Sinker+++", "Stowaway_Siphonophore", "Stowaway_Siphonophore+", "Stowaway_Siphonophore++", "Stowaway_Siphonophore+++", "Stowaway_Small Battery", "Stowaway_Small Battery+", "Stowaway_Sponge", "Stowaway_Sponge+", "Stowaway_Turtle Shell Shard", "Stowaway_Used Bandage", "Stowaway_Used Bandage+", "Stowaway_Used Bandage++", "Stowaway_Wad of Gum", "Stowaway_Wad of Gum+", "Stowaway_Whelk", "Stowaway_Whelk+", "Stowaway_Whelk++", "Stowaway_Whelk+++", "Stowaway_Zooplankton", "Stowaway_Zooplankton+", "Stowaway_Zooplankton++"]
+names = [
+    ["Stowaway_Anemone", "Anemone"],
+    ["Stowaway_Anemone+", "Anemone+"],
+    ["Stowaway_Anemone++", "Anemone++"],
+    ["Stowaway_Anemone+++", "Anemone+++"],
+    ["Stowaway_Another Crab", "Another Crab"],
+    ["Stowaway_Barnacle", "Barnacle"],
+    ["Stowaway_Barnacle+", "Barnacle+"],
+    ["Stowaway_Barnacle++", "Barnacle++"],
+    ["Stowaway_Barnacle+++", "Barnacle+++"],
+    ["Stowaway_Bleached Phytoplankton", "Bleached Phytoplankton"],
+    ["Stowaway_Bobber", "Bobber"],
+    ["Stowaway_Chum", "Chum"],
+    ["Stowaway_Cockle", "Cockle"],
+    ["Stowaway_Cockle+", "Cockle+"],
+    ["Stowaway_Cockle++", "Cockle++"],
+    ["Stowaway_Contact Lens", "Contact Lens"],
+    ["Stowaway_Cotton Ball", "Cotton Ball"],
+    ["Stowaway_Earthworm", "Earthworm"],
+    ["Stowaway_Fredrick", "Fredrick"],
+    ["Stowaway_Fruit Sticker", "Fruit Sticker"],
+    ["Stowaway_Fruit Sticker+", "Fruit Sticker+"],
+    ["Stowaway_Fruit Sticker++", "Fruit Sticker++"],
+    ["Stowaway_Fruit Sticker+++", "Fruit Sticker+++"],
+    ["Stowaway_Googly Eye", "Googly Eye"],
+    ["Stowaway_Isopod", "Isopod"],
+    ["Stowaway_Lamprey", "Lamprey"],
+    ["Stowaway_Lamprey+", "Lamprey+"],
+    ["Stowaway_Lamprey++", "Lamprey++"],
+    ["Stowaway_Lamprey+++", "Lamprey+++"],
+    ["Stowaway_Lanternfish", "Lanternfish"],
+    ["Stowaway_Limpet", "Limpet"],
+    ["Stowaway_Limpet+", "Limpet+"],
+    ["Stowaway_Limpet++", "Limpet++"],
+    ["Stowaway_Limpet+++", "Limpet+++"],
+    ["Stowaway_Lugnut", "Lugnut"],
+    ["Stowaway_Lump Sucker", "Lump Sucker"],
+    ["Stowaway_Lump Sucker+", "Lump Sucker+"],
+    ["Stowaway_Mussel", "Mussel"],
+    ["Stowaway_Mussel+", "Mussel+"],
+    ["Stowaway_Mussel++", "Mussel++"],
+    ["Stowaway_Mussel+++", "Mussel+++"],
+    ["Stowaway_Oyster", "Oyster"],
+    ["Stowaway_Oyster+", "Oyster+"],
+    ["Stowaway_Oyster++", "Oyster++"],
+    ["Stowaway_Packing Peanut", "Packing Peanut"],
+    ["Stowaway_Phytoplankton", "Phytoplankton"],
+    ["Stowaway_Phytoplankton+", "Phytoplankton+"],
+    ["Stowaway_Puffer Quill", "Puffer Quill"],
+    ["Stowaway_Puffer Quill+", "Puffer Quill+"],
+    ["Stowaway_Razor Blade", "Razor Blade"],
+    ["Stowaway_Rubber Band", "Rubber Band"],
+    ["Stowaway_Rusty Nail", "Rusty Nail"],
+    ["Stowaway_Rusty Nail+", "Rusty Nail+"],
+    ["Stowaway_Rusty Nail++", "Rusty Nail++"],
+    ["Stowaway_Rusty Nail+++", "Rusty Nail+++"],
+    ["Stowaway_Salp", "Salp"],
+    ["Stowaway_Salp+", "Salp+"],
+    ["Stowaway_Sand Dollar", "Sand Dollar"],
+    ["Stowaway_Sea Cucumber", "Sea Cucumber"],
+    ["Stowaway_Sea Cucumber+", "Sea Cucumber+"],
+    ["Stowaway_Sea Slug", "Sea Slug"],
+    ["Stowaway_Sea Star", "Sea Star"],
+    ["Stowaway_Sea Star+", "Sea Star+"],
+    ["Stowaway_Sea Star++", "Sea Star++"],
+    ["Stowaway_Sea Star+++", "Sea Star+++"],
+    ["Stowaway_SharkTooth", "Shark tooth"],
+    ["Stowaway_SharkTooth+", "Shark tooth+"],
+    ["Stowaway_SharkTooth++", "Shark tooth++"],
+    ["Stowaway_Sinker", "Sinker"],
+    ["Stowaway_Sinker+", "Sinker+"],
+    ["Stowaway_Sinker++", "Sinker++"],
+    ["Stowaway_Sinker+++", "Sinker+++"],
+    ["Stowaway_Siphonophore", "Siphonophore"],
+    ["Stowaway_Siphonophore+", "Siphonophore+"],
+    ["Stowaway_Siphonophore++", "Siphonophore++"],
+    ["Stowaway_Siphonophore+++", "Siphonophore+++"],
+    ["Stowaway_Small Battery", "Small Battery"],
+    ["Stowaway_Small Battery+", "Small Battery+"],
+    ["Stowaway_Sponge", "Sponge"],
+    ["Stowaway_Sponge+", "Sponge+"],
+    ["Stowaway_Turtle Shell Shard", "Turtle Shell Shard"],
+    ["Stowaway_Used Bandage", "Used Bandage"],
+    ["Stowaway_Used Bandage+", "Used Bandage+"],
+    ["Stowaway_Used Bandage++", "Used Bandage++"],
+    ["Stowaway_Wad of Gum", "Wad of Gum"],
+    ["Stowaway_Wad of Gum+", "Wad of Gum+"],
+    ["Stowaway_Whelk", "Whelk"],
+    ["Stowaway_Whelk+", "Whelk+"],
+    ["Stowaway_Whelk++", "Whelk++"],
+    ["Stowaway_Whelk+++", "Whelk+++"],
+    ["Stowaway_Zooplankton", "Zooplankton"],
+    ["Stowaway_Zooplankton+", "Zooplankton+"],
+    ["Stowaway_Zooplankton++", "Zooplankton++"],
+]
+
+[[tables]]
+title = "Umami techniques"
+path = "/inventoryData/inventory"
+name = ["/name"]
+cols = [["Count", "/amount"], ["Found", "/hasBeenAcquired"]]
+only = ["Item_Tech_BobbitTrap", "Item_Tech_BubbleBullet", "Item_Tech_Eelectrocute", "Item_Tech_MantisPunch", "Item_Tech_RoyalWave", "Item_Tech_SnailSanctum", "Item_Tech_SpectralTentacle", "Item_Tech_UrchinToss"]
+names = [
+    ["Item_Tech_BobbitTrap", "Bobbit trap"],
+    ["Item_Tech_BubbleBullet", "Bubble bullet"],
+    ["Item_Tech_Eelectrocute", "Eelectrocute"],
+    ["Item_Tech_MantisPunch", "Mantis punch"],
+    ["Item_Tech_RoyalWave", "Royal wave"],
+    ["Item_Tech_SnailSanctum", "Snail sanctum"],
+    ["Item_Tech_SpectralTentacle", "Spectral tentacle"],
+    ["Item_Tech_UrchinToss", "Urchin toss"],
+]
+
+[[tables]]
+title = "Shells"
+path = "/inventoryData/inventory"
+name = ["/name"]
+cols = [["Count", "/amount"], ["Found", "/hasBeenAcquired"]]
+only = ["Inv_Shell_AggroBro", "Inv_Shell_AmongUs", "Inv_Shell_BabyShoe", "Inv_Shell_BadmintonBirdie", "Inv_Shell_BananaPeel", "Inv_Shell_BoxingGlove", "Inv_Shell_Cactus", "Inv_Shell_CardboardBox", "Inv_Shell_Coconut", "Inv_Shell_CoffeePod", "Inv_Shell_ComputerMouse", "Inv_Shell_ConciergeBell", "Inv_Shell_CrabHusk", "Inv_Shell_Dentures", "Inv_Shell_DetergentCap", "Inv_Shell_Dingus", "Inv_Shell_DiscoBall", "Inv_Shell_DollHead", "Inv_Shell_DumpTruck", "Inv_Shell_EggShell", "Inv_Shell_FelixCube", "Inv_Shell_FidgetSpinner", "Inv_Shell_FKeyCap", "Inv_Shell_Fuse", "Inv_Shell_Gacha", "Inv_Shell_GameCartidge", "Inv_Shell_Gun", "Inv_Shell_HomeShell", "Inv_Shell_InkCartridge", "Inv_Shell_JackoLantern", "Inv_Shell_Jar", "Inv_Shell_Jar Variant", "Inv_Shell_JazzCup", "Inv_Shell_JoblinMug", "Inv_Shell_KnightHelmet", "Inv_Shell_LegoBrick", "Inv_Shell_LightBulb", "Inv_Shell_Matryoshka_L", "Inv_Shell_Matryoshka_M Variant", "Inv_Shell_Matryoshka_S Variant", "Inv_Shell_MoonHermit", "Inv_Shell_Mushroom", "Inv_Shell_PartyHat", "Inv_Shell_PartyPopper", "Inv_Shell_Pawn", "Inv_Shell_PerfectWhorl", "Inv_Shell_PiggyBank", "Inv_Shell_PillBottle", "Inv_Shell_PlasticCap", "Inv_Shell_PlasticCap_WithBrim", "Inv_Shell_RubberDucky", "Inv_Shell_RubberDucky FrederickVariant", "Inv_Shell_SaltShaker", "Inv_Shell_SauceNozzle", "Inv_Shell_Scrubber", "Inv_Shell_Scrubfather", "Inv_Shell_ShellPasta", "Inv_Shell_ShotGlass", "Inv_Shell_ShotgunShell", "Inv_Shell_SkateBoardWheel", "Inv_Shell_Skull", "Inv_Shell_SnowGlobe", "Inv_Shell_SodaCan", "Inv_Shell_SoloCup", "Inv_Shell_SpamCan", "Inv_Shell_Spring", "Inv_Shell_StiffSock", "Inv_Shell_SugarCone", "Inv_Shell_SushiRoll", "Inv_Shell_TeaCup", "Inv_Shell_TennisBall", "Inv_Shell_Thimble", "Inv_Shell_TinCan", "Inv_Shell_TissueBox", "Inv_Shell_ToiletPaperRoll", "Inv_Shell_TreasureChest", "Inv_Shell_Trophy", "Inv_Shell_Umami", "Inv_Shell_Valve", "Inv_Shell_WIneGlass", "Inv_Shell_Yoccult"]
+names = [
+    ["Inv_Shell_AggroBro", "Aggro bro"],
+    ["Inv_Shell_AmongUs", "Among Us"],
+    ["Inv_Shell_BabyShoe", "Baby shoe"],
+    ["Inv_Shell_BadmintonBirdie", "Badminton birdie"],
+    ["Inv_Shell_BananaPeel", "Banana peel"],
+    ["Inv_Shell_BoxingGlove", "Boxing glove"],
+    ["Inv_Shell_Cactus", "Cactus"],
+    ["Inv_Shell_CardboardBox", "Cardboard box"],
+    ["Inv_Shell_Coconut", "Coconut"],
+    ["Inv_Shell_CoffeePod", "Coffee pod"],
+    ["Inv_Shell_ComputerMouse", "Computer mouse"],
+    ["Inv_Shell_ConciergeBell", "Concierge bell"],
+    ["Inv_Shell_CrabHusk", "Crab husk"],
+    ["Inv_Shell_Dentures", "Dentures"],
+    ["Inv_Shell_DetergentCap", "Detergent cap"],
+    ["Inv_Shell_Dingus", "Dingus"],
+    ["Inv_Shell_DiscoBall", "Disco ball"],
+    ["Inv_Shell_DollHead", "Doll head"],
+    ["Inv_Shell_DumpTruck", "Dump truck"],
+    ["Inv_Shell_EggShell", "Eggshell"],
+    ["Inv_Shell_FelixCube", "Felix cube"],
+    ["Inv_Shell_FidgetSpinner", "Fidget spinner"],
+    ["Inv_Shell_FKeyCap", "F key cap"],
+    ["Inv_Shell_Fuse", "Fuse"],
+    ["Inv_Shell_Gacha", "Gacha"],
+    ["Inv_Shell_GameCartidge", "Game cartridge"],
+    ["Inv_Shell_Gun", "Gun"],
+    ["Inv_Shell_HomeShell", "Home shell"],
+    ["Inv_Shell_InkCartridge", "Ink cartridge"],
+    ["Inv_Shell_JackoLantern", "Jack-o'-lantern"],
+    ["Inv_Shell_Jar", "Jar"],
+    ["Inv_Shell_Jar Variant", "Jar (variant)"],
+    ["Inv_Shell_JazzCup", "Jazz cup"],
+    ["Inv_Shell_JoblinMug", "Joblin mug"],
+    ["Inv_Shell_KnightHelmet", "Knight helmet"],
+    ["Inv_Shell_LegoBrick", "Lego brick"],
+    ["Inv_Shell_LightBulb", "Light bulb"],
+    ["Inv_Shell_Matryoshka_L", "Matryoshka (large)"],
+    ["Inv_Shell_Matryoshka_M Variant", "Matryoshka (medium)"],
+    ["Inv_Shell_Matryoshka_S Variant", "Matryoshka (small)"],
+    ["Inv_Shell_MoonHermit", "Moon hermit"],
+    ["Inv_Shell_Mushroom", "Mushroom"],
+    ["Inv_Shell_PartyHat", "Party hat"],
+    ["Inv_Shell_PartyPopper", "Party popper"],
+    ["Inv_Shell_Pawn", "Pawn"],
+    ["Inv_Shell_PerfectWhorl", "Perfect whorl"],
+    ["Inv_Shell_PiggyBank", "Piggy bank"],
+    ["Inv_Shell_PillBottle", "Pill bottle"],
+    ["Inv_Shell_PlasticCap", "Plastic cap"],
+    ["Inv_Shell_PlasticCap_WithBrim", "Plastic cap with brim"],
+    ["Inv_Shell_RubberDucky", "Rubber ducky"],
+    ["Inv_Shell_RubberDucky FrederickVariant", "Rubber ducky (Frederick)"],
+    ["Inv_Shell_SaltShaker", "Salt shaker"],
+    ["Inv_Shell_SauceNozzle", "Sauce nozzle"],
+    ["Inv_Shell_Scrubber", "Scrubber"],
+    ["Inv_Shell_Scrubfather", "Scrubfather"],
+    ["Inv_Shell_ShellPasta", "Shell pasta"],
+    ["Inv_Shell_ShotGlass", "Shot glass"],
+    ["Inv_Shell_ShotgunShell", "Shotgun shell"],
+    ["Inv_Shell_SkateBoardWheel", "Skateboard wheel"],
+    ["Inv_Shell_Skull", "Skull"],
+    ["Inv_Shell_SnowGlobe", "Snow globe"],
+    ["Inv_Shell_SodaCan", "Soda can"],
+    ["Inv_Shell_SoloCup", "Solo cup"],
+    ["Inv_Shell_SpamCan", "Spam can"],
+    ["Inv_Shell_Spring", "Spring"],
+    ["Inv_Shell_StiffSock", "Stiff sock"],
+    ["Inv_Shell_SugarCone", "Sugar cone"],
+    ["Inv_Shell_SushiRoll", "Sushi roll"],
+    ["Inv_Shell_TeaCup", "Tea cup"],
+    ["Inv_Shell_TennisBall", "Tennis ball"],
+    ["Inv_Shell_Thimble", "Thimble"],
+    ["Inv_Shell_TinCan", "Tin can"],
+    ["Inv_Shell_TissueBox", "Tissue box"],
+    ["Inv_Shell_ToiletPaperRoll", "Toilet paper roll"],
+    ["Inv_Shell_TreasureChest", "Treasure chest"],
+    ["Inv_Shell_Trophy", "Trophy"],
+    ["Inv_Shell_Umami", "Umami"],
+    ["Inv_Shell_Valve", "Valve"],
+    ["Inv_Shell_WIneGlass", "Wine glass"],
+    ["Inv_Shell_Yoccult", "Yoccult"],
+]
+
+[[tables]]
+title = "Costumes"
+path = "/inventoryData/inventory"
+name = ["/name"]
+cols = [["Count", "/amount"], ["Found", "/hasBeenAcquired"]]
+only = ["Inv_Costume_BlueCollar", "Inv_Costume_Boss", "Inv_Costume_CaveCrab", "Inv_Costume_Clown", "Inv_Costume_Cowboy", "Inv_Costume_CultLeader", "Inv_Costume_Default", "Inv_Costume_Doctor", "Inv_Costume_Forsburn", "Inv_Costume_GarbageBag-Black", "Inv_Costume_GarbageBag-White", "Inv_Costume_Hunter", "Inv_Costume_Jackie", "Inv_Costume_Knight", "Inv_Costume_Krillionaire", "Inv_Costume_Lizz", "Inv_Costume_Mafioso", "Inv_Costume_Maid", "Inv_Costume_Nephro", "Inv_Costume_PrideGay", "Inv_Costume_Princess", "Inv_Costume_Retro", "Inv_Costume_Swordsman", "Inv_Costume_Wizard"]
+names = [
+    ["Inv_Costume_BlueCollar", "Blue collar"],
+    ["Inv_Costume_Boss", "Boss"],
+    ["Inv_Costume_CaveCrab", "Cave crab"],
+    ["Inv_Costume_Clown", "Clown"],
+    ["Inv_Costume_Cowboy", "Cowboy"],
+    ["Inv_Costume_CultLeader", "Cult leader"],
+    ["Inv_Costume_Default", "Default"],
+    ["Inv_Costume_Doctor", "Doctor"],
+    ["Inv_Costume_Forsburn", "Forsburn"],
+    ["Inv_Costume_GarbageBag-Black", "Garbage bag (black)"],
+    ["Inv_Costume_GarbageBag-White", "Garbage bag (white)"],
+    ["Inv_Costume_Hunter", "Hunter"],
+    ["Inv_Costume_Jackie", "Jackie"],
+    ["Inv_Costume_Knight", "Knight"],
+    ["Inv_Costume_Krillionaire", "Krillionaire"],
+    ["Inv_Costume_Lizz", "Lizz"],
+    ["Inv_Costume_Mafioso", "Mafioso"],
+    ["Inv_Costume_Maid", "Maid"],
+    ["Inv_Costume_Nephro", "Nephro"],
+    ["Inv_Costume_PrideGay", "Pride gay"],
+    ["Inv_Costume_Princess", "Princess"],
+    ["Inv_Costume_Retro", "Retro"],
+    ["Inv_Costume_Swordsman", "Swordsman"],
+    ["Inv_Costume_Wizard", "Wizard"],
+]

@@ -376,7 +376,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let mut f = sk;
         let header = loop {
             let Some(p) = d[..f].windows(9).rposition(|w| w == b"<faction>") else { break None };
-            if d[p.saturating_sub(160)..p].windows(5).any(|w| w == b"</id>") {
+            if crate::fmt::find_bytes(&d[p.saturating_sub(160)..p], b"</id>").is_some() {
                 break Some(p);
             }
             f = p;
@@ -757,5 +757,12 @@ mod tests {
         assert_eq!(b["Traits"].as_object().unwrap().len(), had.0.saturating_sub(1));
         assert_eq!(b["Health"].as_object().unwrap().len(), had.1.saturating_sub(1));
         println!("edit ok, {} -> {} bytes", d.len(), out.len());
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("SAMPLE", SAMPLE.as_bytes(), 30);
+        crate::edit_fuzz::edits_hold("PAWN_EXTRAS", PAWN_EXTRAS.as_bytes(), 30);
     }
 }

@@ -91,7 +91,7 @@ fn name(d: &[u8], o: usize) -> Option<(&str, usize)> {
 fn items(d: &[u8]) -> Option<Vec<(String, usize)>> {
     const FIRST: &[u8] = b"\x0b\x00\x00\x00ArrowNormal";
     let mut from = 0;
-    while let Some(p) = d[from..].windows(FIRST.len()).position(|w| w == FIRST) {
+    while let Some(p) = crate::fmt::find_bytes(&d[from..], FIRST) {
         let start = from + p;
         from = start + 1;
         let Some(count) = start.checked_sub(4).and_then(|c| u32_at(d, c)) else { continue };
@@ -118,7 +118,7 @@ fn items(d: &[u8]) -> Option<Vec<(String, usize)>> {
 /// The currency list (`Xp`, `Talent`, …): `(name, offset of its three values)`.
 fn currencies(d: &[u8]) -> Option<Vec<(String, usize)>> {
     const FIRST: &[u8] = b"\x02\x00\x00\x00Xp";
-    let start = d.windows(FIRST.len()).position(|w| w == FIRST)?;
+    let start = crate::fmt::find_bytes(d, FIRST)?;
     let count = u32_at(d, start.checked_sub(4)?)?;
     if !(2..=64).contains(&count) {
         return None;

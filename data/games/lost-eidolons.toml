@@ -1,0 +1,171 @@
+name = "Lost Eidolons"
+tab = "Company"
+accent = [150, 110, 70]
+markers = ["/DBUser/UserUnit/_units/_dic", "/DBUser/UserItem/_items/_dic"]
+subtitle = '''*.sav from AppData\LocalLow\Ocean Drive Studio\Lost Eidolons\Saves. Money, the level and experience of everyone in the company, weapon and magic masteries, and friendships. Close the game first.'''
+
+[[tables]]
+title = "Money"
+path = "/DBUser/UserItem/_items/_dic/*?$type=US.DataStructure.ItemGoods, Shared"
+name = ["/_pdItemId/GUID"]
+cols = [["Amount", "/_count"]]
+names = [["f07475ab42fb7084ab72f0e55052afc8", "Money"]]
+
+[[tables]]
+title = "Company"
+path = "/DBUser/UserUnit/_units/_dic"
+cols = [["Level", "/_level"], ["Experience", "/_exp"], ["Retreats", "/_retreatCount"]]
+only = ["!$id", "!Unit_NPC*", "!Unit_BC*", "!Unit_M*"]
+names = [
+    ["Unit_Char_Eden", "Eden"],
+    ["Unit_Char_Francisco", "Francisco"],
+    ["Unit_Char_Leon", "Leon"],
+    ["Unit_Char_Robere", "Robere"],
+    ["Unit_Char_Robin", "Robin"],
+    ["Unit_Char_Linard", "Linard"],
+    ["Unit_Char_Marchelle", "Marchelle"],
+    ["Unit_Char_Andrea", "Andrea"],
+    ["Unit_Char_Gilbert", "Gilbert"],
+    ["Unit_Char_Chelcia", "Chelcia"],
+    ["Unit_Char_Elena", "Elena"],
+    ["Unit_Char_Elias", "Elias"],
+    ["Unit_Char_Gio", "Gio"],
+    ["Unit_Char_Celina", "Celina"],
+    ["Unit_Char_Lila", "Lila"],
+    ["Unit_Char_Guillermo", "Guillermo"],
+    ["Unit_Char_Rosalina", "Rosalina"],
+    ["Unit_Char_Godfrey", "Godfrey"],
+    ["Unit_Char_Hector", "Hector"],
+    ["Unit_Char_Karin", "Karin"],
+    ["Unit_Char_Johanna", "Johanna"],
+    ["Unit_Char_Klara", "Klara"],
+    ["Unit_Char_Gabriel", "Gabriel"],
+    ["Unit_Char_Merten", "Merten"],
+    ["Unit_Char_Levana", "Levana"],
+    ["Unit_Char_Dane", "Dane"],
+    ["Unit_Char_Albrecht", "Albrecht"],
+    ["Unit_Char_Dahlia", "Dahlia"],
+    ["Unit_Char_Stella", "Stella"],
+    ["Unit_Char_Edie", "Edie"],
+    ["Unit_Char_Viturin", "Viturin"],
+    ["Unit_Char_Gisep", "Gisep"],
+    ["Unit_Char_Leta", "Leta"],
+    ["Unit_Char_Fontaine", "Fontaine"],
+    ["Unit_Char_Eris", "Eris"],
+    ["Unit_Char_Borislav", "Borislav"],
+    ["Unit_Char_Rafael", "Rafael"],
+    ["Unit_Char_Pavlo", "Pavlo"],
+]
+
+[[tables]]
+title = "Weapons and armor"
+path = "/DBUser/UserUnit/_units/_dic"
+cols = [["Sword", "/_name2Masteries/Mastery_Sword/_level"], ["Axe", "/_name2Masteries/Mastery_Axe/_level"], ["Lance", "/_name2Masteries/Mastery_Lance/_level"], ["Bow", "/_name2Masteries/Mastery_Bow/_level"], ["Shield", "/_name2Masteries/Mastery_Shield/_level"], ["Cloth armor", "/_name2Masteries/Mastery_ClothArmor/_level"], ["Leather armor", "/_name2Masteries/Mastery_LeatherArmor/_level"], ["Plate armor", "/_name2Masteries/Mastery_PlateArmor/_level"]]
+only = ["!$id", "!Unit_NPC*", "!Unit_BC*", "!Unit_M*"]
+names = [
+    ["Unit_Char_Eden", "Eden"],
+    ["Unit_Char_Francisco", "Francisco"],
+    ["Unit_Char_Leon", "Leon"],
+    ["Unit_Char_Robere", "Robere"],
+    ["Unit_Char_Robin", "Robin"],
+    ["Unit_Char_Linard", "Linard"],
+    ["Unit_Char_Marchelle", "Marchelle"],
+    ["Unit_Char_Andrea", "Andrea"],
+    ["Unit_Char_Gilbert", "Gilbert"],
+    ["Unit_Char_Chelcia", "Chelcia"],
+    ["Unit_Char_Elena", "Elena"],
+    ["Unit_Char_Elias", "Elias"],
+    ["Unit_Char_Gio", "Gio"],
+    ["Unit_Char_Celina", "Celina"],
+    ["Unit_Char_Lila", "Lila"],
+    ["Unit_Char_Guillermo", "Guillermo"],
+    ["Unit_Char_Rosalina", "Rosalina"],
+    ["Unit_Char_Godfrey", "Godfrey"],
+    ["Unit_Char_Hector", "Hector"],
+    ["Unit_Char_Karin", "Karin"],
+    ["Unit_Char_Johanna", "Johanna"],
+    ["Unit_Char_Klara", "Klara"],
+    ["Unit_Char_Gabriel", "Gabriel"],
+    ["Unit_Char_Merten", "Merten"],
+    ["Unit_Char_Levana", "Levana"],
+    ["Unit_Char_Dane", "Dane"],
+    ["Unit_Char_Albrecht", "Albrecht"],
+    ["Unit_Char_Dahlia", "Dahlia"],
+    ["Unit_Char_Stella", "Stella"],
+    ["Unit_Char_Edie", "Edie"],
+    ["Unit_Char_Viturin", "Viturin"],
+    ["Unit_Char_Gisep", "Gisep"],
+    ["Unit_Char_Leta", "Leta"],
+    ["Unit_Char_Fontaine", "Fontaine"],
+    ["Unit_Char_Eris", "Eris"],
+    ["Unit_Char_Borislav", "Borislav"],
+    ["Unit_Char_Rafael", "Rafael"],
+    ["Unit_Char_Pavlo", "Pavlo"],
+]
+
+[[tables]]
+title = "Riding and magic"
+path = "/DBUser/UserUnit/_units/_dic"
+cols = [["Riding", "/_name2Masteries/Mastery_Riding/_level"], ["Elemental magic", "/_name2Masteries/Mastery_ElementalMagic/_level"], ["Dark magic", "/_name2Masteries/Mastery_DarkMagic/_level"], ["Light magic", "/_name2Masteries/Mastery_LightMagic/_level"]]
+only = ["!$id", "!Unit_NPC*", "!Unit_BC*", "!Unit_M*"]
+names = [
+    ["Unit_Char_Eden", "Eden"],
+    ["Unit_Char_Francisco", "Francisco"],
+    ["Unit_Char_Leon", "Leon"],
+    ["Unit_Char_Robere", "Robere"],
+    ["Unit_Char_Robin", "Robin"],
+    ["Unit_Char_Linard", "Linard"],
+    ["Unit_Char_Marchelle", "Marchelle"],
+    ["Unit_Char_Andrea", "Andrea"],
+    ["Unit_Char_Gilbert", "Gilbert"],
+    ["Unit_Char_Chelcia", "Chelcia"],
+    ["Unit_Char_Elena", "Elena"],
+    ["Unit_Char_Elias", "Elias"],
+    ["Unit_Char_Gio", "Gio"],
+    ["Unit_Char_Celina", "Celina"],
+    ["Unit_Char_Lila", "Lila"],
+    ["Unit_Char_Guillermo", "Guillermo"],
+    ["Unit_Char_Rosalina", "Rosalina"],
+    ["Unit_Char_Godfrey", "Godfrey"],
+    ["Unit_Char_Hector", "Hector"],
+    ["Unit_Char_Karin", "Karin"],
+    ["Unit_Char_Johanna", "Johanna"],
+    ["Unit_Char_Klara", "Klara"],
+    ["Unit_Char_Gabriel", "Gabriel"],
+    ["Unit_Char_Merten", "Merten"],
+    ["Unit_Char_Levana", "Levana"],
+    ["Unit_Char_Dane", "Dane"],
+    ["Unit_Char_Albrecht", "Albrecht"],
+    ["Unit_Char_Dahlia", "Dahlia"],
+    ["Unit_Char_Stella", "Stella"],
+    ["Unit_Char_Edie", "Edie"],
+    ["Unit_Char_Viturin", "Viturin"],
+    ["Unit_Char_Gisep", "Gisep"],
+    ["Unit_Char_Leta", "Leta"],
+    ["Unit_Char_Fontaine", "Fontaine"],
+    ["Unit_Char_Eris", "Eris"],
+    ["Unit_Char_Borislav", "Borislav"],
+    ["Unit_Char_Rafael", "Rafael"],
+    ["Unit_Char_Pavlo", "Pavlo"],
+]
+
+[[tables]]
+title = "Friendships"
+path = "/DBUser/UserFriendships/_friendships"
+cols = [["Level", "/_level"], ["Experience", "/_exp"]]
+only = ["!$id"]
+names = [
+    ["Character_FranciscoBrest", "Francisco Brest"],
+    ["Character_LeonBanff", "Leon Banff"],
+    ["Character_Robere", "Robere"],
+    ["Character_Robin", "Robin"],
+    ["Character_LinardGael", "Linard Gael"],
+    ["Character_MarchellePorin", "Marchelle Porin"],
+    ["Character_Andrea", "Andrea"],
+    ["Character_Sera", "Sera"],
+    ["Character_GilbertConanod", "Gilbert Conanod"],
+    ["Character_KlaraAlloa", "Klara Alloa"],
+    ["Character_AlbrechtArdross", "Albrecht Ardross"],
+    ["Character_JohannaLyness", "Johanna Lyness"],
+    ["Character_HectorMuathan", "Hector Muathan"],
+]

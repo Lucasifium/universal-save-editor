@@ -388,7 +388,7 @@ fn stats(d: &[u8], gold: i64) -> Option<Vec<u8>> {
         found?
     } else {
         let words = b"<GoldAmount>";
-        let start = text.windows(words.len()).position(|w| w == words)? + words.len();
+        let start = crate::fmt::find_bytes(&text, words)? + words.len();
         start..start + text[start..].iter().position(|b| !b.is_ascii_digit())?
     };
     text.splice(at, gold.to_string().into_bytes());
@@ -422,6 +422,11 @@ impl Backend for Anno {
             Some(n) if (0..=most).contains(&n) => Ok(()),
             _ => Err(format!("must be a whole number between 0 and {most}")),
         }
+    }
+
+    // The room shown is worked out from the goods too.
+    fn sums_up(&self) -> bool {
+        true
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -689,5 +694,11 @@ mod tests {
         let at = files(&d).unwrap()[2].1.start + 4;
         bad[at] ^= 1;
         assert!(looks(&bad) && parse(&bad).is_err());
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("old", &old(), 30);
     }
 }

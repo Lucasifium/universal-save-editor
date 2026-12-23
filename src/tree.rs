@@ -6,10 +6,13 @@
 //! backend only the leaves that changed, so anything the editor doesn't understand is
 //! written back untouched.
 
+use crate::formats::same_json;
 use crate::pointers::PtrMap;
 use serde_json::{Map, Number, Value};
 use std::collections::{HashMap, HashSet};
 use std::sync::Arc;
+
+mod texts;
 
 pub trait Backend: std::fmt::Debug + Send + Sync {
     /// Produce the file bytes with `changes` (leaf id, new value) applied.
@@ -62,6 +65,11 @@ pub trait Backend: std::fmt::Debug + Send + Sync {
     /// the file read back may hold another one, unless the player edited it as well.
     fn follows(&self, _leaf: usize) -> bool {
         false
+    }
+    /// The groups of the view that list what could be added to the file. Which things are in them
+    /// depends on what the file has, so renaming an item it has puts one back.
+    fn offered(&self) -> Vec<String> {
+        vec![]
     }
     /// What the editable values should read back as, where writing changes one that was edited (an
     /// amount added on top of a count). `None` when that is what `view` says.
@@ -154,6 +162,9 @@ impl Backend for Limited {
     fn sums_up(&self) -> bool {
         self.inner.sums_up()
     }
+    fn offered(&self) -> Vec<String> {
+        self.inner.offered()
+    }
     fn expected(&self, view: &Value) -> Option<Value> {
         self.inner.expected(view)
     }
@@ -223,6 +234,9 @@ impl Backend for Follows {
     }
     fn sums_up(&self) -> bool {
         self.inner.sums_up()
+    }
+    fn offered(&self) -> Vec<String> {
+        self.inner.offered()
     }
     fn expected(&self, view: &Value) -> Option<Value> {
         self.inner.expected(view)
@@ -324,6 +338,9 @@ impl Backend for Ruled {
     fn sums_up(&self) -> bool {
         self.inner.sums_up()
     }
+    fn offered(&self) -> Vec<String> {
+        self.inner.offered()
+    }
     fn expected(&self, view: &Value) -> Option<Value> {
         self.inner.expected(view)
     }
@@ -356,6 +373,7 @@ pub trait Additions: std::fmt::Debug + Send + Sync {
 #[derive(Debug)]
 struct Offers {
     inner: Arc<dyn Backend>,
+    groups: Vec<String>,
     first: usize,
     adds: Arc<dyn Additions>,
 }
@@ -407,6 +425,9 @@ impl Backend for Offers {
     fn sums_up(&self) -> bool {
         self.inner.sums_up()
     }
+    fn offered(&self) -> Vec<String> {
+        self.groups.clone()
+    }
     fn expected(&self, view: &Value) -> Option<Value> {
         self.inner.expected(view)
     }
@@ -421,7 +442,7 @@ impl Backend for Offers {
         self.inner.read_only_reason(view, ptr)
     }
     fn clone_box(&self) -> Box<dyn Backend> {
-        Box::new(Offers { inner: self.inner.clone(), first: self.first, adds: self.adds.clone() })
+        Box::new(Offers { inner: self.inner.clone(), groups: self.groups.clone(), first: self.first, adds: self.adds.clone() })
     }
 }
 
@@ -654,6 +675,7 @@ impl TreeDoc {
     /// order `adds` numbers them.
     pub fn offer(&mut self, groups: Map<String, Value>, pointers: Vec<String>, adds: Arc<dyn Additions>) {
         let first = self.editable.nodes().map(|(_, l)| l + 1).max().unwrap_or(0);
+        let names = groups.keys().cloned().collect();
         if let Value::Object(m) = &mut *self.view {
             m.extend(groups);
         }
@@ -661,7 +683,7 @@ impl TreeDoc {
         for (i, p) in pointers.into_iter().enumerate() {
             self.editable.insert(p, first + i);
         }
-        self.backend = Arc::new(Offers { inner: self.backend.clone(), first, adds });
+        self.backend = Arc::new(Offers { inner: self.backend.clone(), groups: names, first, adds });
         self.aliases = Default::default();
         self.ranges = Default::default();
     }
@@ -814,6 +836,19 @@ impl TreeDoc {
                     || self.editable.look_up(&other.view, n).map_or(!all_there, |v| self.editable.look_up(want, n).is_some_and(|w| same_number(v, w)))
             })
         })
+    }
+
+    /// Is the list of what could be added all that differs in `other` (the file read back), with
+    /// nothing picked from it here?
+    pub fn differs_in_offers(&self, other: &TreeDoc) -> bool {
+        let groups = [self.backend.offered(), other.backend.offered()].concat();
+        let offered = |k: &String| groups.contains(k);
+        let (Value::Object(view), Value::Object(original), Value::Object(read)) = (&*self.view, &*self.original, &*other.view) else { return false };
+        let kept = |m: &Map<String, Value>| m.keys().filter(|k| !offered(k)).count();
+        self.kind_name == other.kind_name
+            && view.len() == original.len()
+            && kept(view) == kept(read)
+            && view.iter().all(|(k, v)| if offered(k) { original.get(k) == Some(v) } else { read.get(k).is_some_and(|r| same_json(v, r)) })
     }
 
     /// Many screens list only what the save has some of, so a count set to 0 (or a text left
@@ -1270,7 +1305,6 @@ mod tests {
 
     #[test]
     fn field_ranges_are_found_by_probing() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         let view = serde_json::json!({"level": 5, "gold": 7, "name": "x", "special": 3, "crc32": 1});
         let editable: HashMap<String, usize> = [("/level".to_string(), 0), ("/gold".to_string(), 1), ("/name".to_string(), 2)].into();

@@ -74,7 +74,7 @@ fn open_value(v: &mut Value) -> usize {
 /// The save with its slots decrypted, if `data` is a CrossCode save.
 pub fn open(data: &[u8]) -> Option<Vec<u8>> {
     let head = &data[..data.len().min(64)];
-    if !data.starts_with(b"{") || !head.windows(PREFIX.len()).any(|w| w == PREFIX.as_bytes()) {
+    if !data.starts_with(b"{") || !crate::fmt::find_bytes(head, PREFIX.as_bytes()).is_some() {
         return None;
     }
     let mut v: Value = serde_json::from_slice(data).ok()?;

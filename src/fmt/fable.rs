@@ -123,7 +123,7 @@ struct Save {
 }
 
 fn find(d: &[u8], what: &[u8]) -> Option<usize> {
-    d.windows(what.len()).position(|w| w == what)
+    crate::fmt::find_bytes(d, what)
 }
 
 /// Where a field's value is in the hero cell: the name's CRC inside its component, which ends where

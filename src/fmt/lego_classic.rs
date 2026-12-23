@@ -79,6 +79,7 @@ const BARE: [Bare; 8] = [
     ("LEGO The Incredibles", 358424, V1, 0x1c35b, 2, 0x1e6df, true),
     ("LEGO DC Super-Villains", 358424, V1, 0x22cca, 2, 0x241fb, true),
     ("LEGO Marvel Super Heroes 2", 358424, V3, 0x22582, 2, 0x23a1b, true),
+    ("The LEGO NINJAGO Movie Video Game", 358424, V1, 0x12823, 4, 0x13a0f, true),
 ];
 
 fn words_sum(d: &[u8]) -> u32 {

@@ -18,10 +18,15 @@ mod unlocks;
 mod vampire;
 mod isaac;
 mod ftl;
+mod medieval_dynasty;
 mod space;
 mod worldbox;
+mod ready_or_not;
+mod wreckfest;
+mod wwz;
 mod spire;
 mod spire2;
+mod tarkov;
 mod gungeon;
 mod hades;
 mod team_cherry;
@@ -518,7 +523,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "Sekiro character" => Game::Sekiro,
         "Terraria player" => Game::Terraria,
         "Terraria world" => Game::TerrariaWorld,
-        k if k.starts_with("Pok\u{00E9}mon") && ![crate::fmt::classics::PTCG, crate::fmt::pokemon_gc::COLOSSEUM, crate::fmt::pokemon_gc::XD].contains(&k) => Game::Pokemon,
+        k if k.starts_with("Pok\u{00E9}mon") && ![crate::fmt::classics::PTCG, crate::fmt::classics::more::SNAP, crate::fmt::pokemon_gc::COLOSSEUM, crate::fmt::pokemon_gc::XD].contains(&k) => Game::Pokemon,
         crate::fmt::essentials::KIND if crate::fmt::essentials::is_infinite_fusion(root) => Game::InfiniteFusion,
         crate::fmt::essentials::KIND | crate::fmt::essentials_classic::KIND => Game::Essentials,
         "Fallout 1 save" | "Fallout 2 save" => Game::Fallout12,
@@ -899,6 +904,12 @@ pub fn open_tab_is_none_of(ui: &Ui, titles: &[&str]) -> bool {
     open_tab(ui).map_or(true, |open| !titles.iter().any(|t| same_tab(&open, t) || same_tab(&open, tr_any(t))))
 }
 
+/// Whether the panel titled `title` (in English) is on view: its tab is the open one, or the
+/// screen shows every panel. For a line under the panels that is about one of them.
+pub fn panel_on_view(ui: &Ui, title: &str) -> bool {
+    open_tab(ui).map_or(true, |open| same_tab(&open, title) || same_tab(&open, tr_any(title)))
+}
+
 /// The title (as drawn) of the game screen's open tab, as [`tab_body`] picks it; `None` outside
 /// a game screen, where every panel shows.
 fn open_tab(ui: &Ui) -> Option<String> {
@@ -1247,12 +1258,44 @@ impl GameCtx<'_> {
         let font = egui::TextStyle::Button.resolve(ui.style());
         let widest = paths
             .into_iter()
-            .filter(|p| self.can_edit(p) && self.tree.and_then(|t| t.choices(p)).is_some())
-            .filter_map(|p| self.text(p))
+            .filter(|p| self.can_edit(p))
+            .filter_map(|p| {
+                let list = self.tree?.choices(p)?;
+                let text = self.text(p)?;
+                Some(widgets::choice_text(&text, widgets::choices_in_words(&list)).to_string())
+            })
             .map(|t| ui.fonts(|f| f.layout_no_wrap(t, font.clone(), Color32::WHITE).size().x))
             .reduce(f32::max)?;
         let sp = ui.spacing();
         Some((widest + sp.icon_width + sp.icon_spacing + 2.0 * sp.button_padding.x + 4.0).ceil())
+    }
+
+    /// The width a column of number and text boxes needs so that all of them line up: that of the
+    /// longest value at `paths` that can be edited, within reason.
+    pub fn box_width<'p>(&self, ui: &Ui, paths: impl IntoIterator<Item = &'p str>) -> f32 {
+        let font = egui::TextStyle::Body.resolve(ui.style());
+        let longest = paths
+            .into_iter()
+            .filter(|p| self.can_edit(p))
+            .filter_map(|p| match self.get(p)? {
+                Value::Number(n) => Some(widgets::number_shown(n)),
+                Value::String(s) if gamemaker_number(s).is_some() => gamemaker_number(s).and_then(serde_json::Number::from_f64).map(|n| widgets::number_shown(&n)),
+                Value::String(s) if self.exponent(p, s).is_some() => self.exponent(p, s).map(|n| widgets::number_shown(&n)),
+                Value::String(s) => Some(s.chars().take(40).collect()),
+                _ => None,
+            })
+            .map(|t| ui.fonts(|f| f.layout_no_wrap(t, font.clone(), Color32::WHITE).size().x))
+            .fold(0.0, f32::max);
+        (longest + 20.0).ceil().min(160.0)
+    }
+
+    /// The number `text` at `p` stands for, when the save wrote it with an exponent. Once edited
+    /// it is in plain digits, and still a number.
+    fn exponent(&self, p: &str, text: &str) -> Option<serde_json::Number> {
+        exponent_number(text).or_else(|| {
+            let was = self.baseline.pointer(p)?.as_str()?;
+            exponent_number(was).and_then(|_| text.parse::<i64>().ok()).map(Into::into)
+        })
     }
 
     /// `editor`, whose controls are named `name` for a screen reader.
@@ -1268,7 +1311,7 @@ impl GameCtx<'_> {
         let editable = self.can_edit(p);
         let choices = if editable { self.tree.and_then(|t| t.choices(p)) } else { None };
         // One group, so a number's box and its −/+ stay in one cell of a grid.
-        let opts = widgets::EditOpts { tree: self.tree, baseline: Some(self.baseline), name: Some(name).filter(|n| copyable && !n.is_empty()), spoken: Some(name), kind: self.tree.map(|t| t.kind_name.as_str()), show_in_tree: true, reset_button: true };
+        let mut opts = widgets::EditOpts { tree: self.tree, baseline: Some(self.baseline).filter(|_| self.modified(p)), name: Some(name).filter(|n| copyable && !n.is_empty()), spoken: Some(name), kind: self.tree.map(|t| t.kind_name.as_str()), show_in_tree: true, reset_button: true };
         // A value shown twice on one screen (a hero tile and its panel row) got the same widget
         // ids for both boxes: they shared focus and the debug build painted ID-clash warnings.
         // The first box keeps its ids; later ones this frame are told apart by their count.
@@ -1286,10 +1329,20 @@ impl GameCtx<'_> {
             Value::String(s) if choices.is_none() => gamemaker_number(s),
             _ => None,
         };
-        let v = match gm.and_then(serde_json::Number::from_f64) {
+        // Large numbers some games write as "3.1838e+006" read as 3,183,800 and are written
+        // back in plain digits.
+        let exponent = match &v {
+            Value::String(s) if choices.is_none() => self.exponent(p, s),
+            _ => None,
+        };
+        let v = match gm.and_then(serde_json::Number::from_f64).or_else(|| exponent.clone()) {
             Some(n) => Value::Number(n),
             None => v,
         };
+        // Read as a number, the value no longer equals the text it was opened with.
+        if (gm.is_some() || exponent.is_some()) && !self.modified(p) {
+            opts.baseline = None;
+        }
         let body = |ui: &mut Ui| match (&choices, &v) {
             (Some(list), Value::String(cur)) => {
                 let e = widgets::choice_editor_named(ui, p, cur, list, width, name);
@@ -1307,6 +1360,7 @@ impl GameCtx<'_> {
         if let Some(nv) = out {
             let nv = match (gm, &nv) {
                 (Some(_), Value::Number(n)) => Value::String(format!("{:.6}", n.as_f64().unwrap_or(0.0))),
+                (None, Value::Number(n)) if exponent.is_some() => Value::String(widgets::number_text(n)),
                 _ => nv,
             };
             self.set(p, nv);
@@ -1339,7 +1393,11 @@ impl GameCtx<'_> {
 
     /// "Label [editor]" with the label cut to `label_w`, so columns of them line up.
     pub fn row_fixed(&mut self, ui: &mut Ui, label: &str, p: &str, label_w: f32, width: f32) {
-        let label = tr_any(label);
+        self.row_fixed_as_is(ui, tr_any(label), p, label_w, width);
+    }
+
+    /// `row_fixed` for a name that is never translated.
+    fn row_fixed_as_is(&mut self, ui: &mut Ui, label: &str, p: &str, label_w: f32, width: f32) {
         if self.get(p).is_none() {
             return;
         }
@@ -1350,6 +1408,8 @@ impl GameCtx<'_> {
         let text_w = ui.fonts(|f| f.layout_no_wrap(label.to_string(), egui::TextStyle::Body.resolve(ui.style()), Color32::WHITE).size().x);
         let label_w = label_w.max(text_w.ceil() + 2.0).min(room);
         ui.horizontal(|ui| {
+            // A value that is only shown is as tall as one with a box, so the rows keep their pace.
+            ui.set_min_height(ui.spacing().interact_size.y);
             let c = if self.modified(p) { theme::fg(ui, theme::MODIFIED) } else { ui.visuals().text_color() };
             ui.allocate_ui_with_layout(egui::vec2(label_w, 22.0), egui::Layout::left_to_right(egui::Align::Center), |ui| {
                 ui.set_width(label_w);
@@ -1463,7 +1523,20 @@ impl GameCtx<'_> {
         let group = ui.id();
         ui.horizontal(|ui| {
             let c = if self.modified(p) { theme::fg(ui, theme::MODIFIED) } else { ui.visuals().strong_text_color() };
-            let box_w = if n.fract().abs() > 1e-9 { 84.0 } else { 52.0 };
+            // The widest box so far, so the boxes of a column line up and so do the bars after them.
+            let font = egui::TextStyle::Body.resolve(ui.style());
+            let own = self.get(p).map(|v| match v {
+                Value::Number(n) => widgets::number_shown(n),
+                other => widgets::display(other),
+            });
+            let own = own.map_or(0.0, |t| ui.fonts(|f| f.layout_no_wrap(t, font, Color32::WHITE).size().x) + 20.0);
+            let own = own.clamp(if n.fract().abs() > 1e-9 { 84.0 } else { 52.0 }, 130.0).ceil();
+            let key = egui::Id::new(("attribute_box", group));
+            let (frame, now, before) = ui.data(|d| d.get_temp::<(u64, f32, f32)>(key)).unwrap_or((0, 0.0, 0.0));
+            let this = ui.ctx().cumulative_pass_nr();
+            let (now, before) = if frame == this { (now, before) } else { (0.0, now) };
+            ui.data_mut(|d| d.insert_temp(key, (this, now.max(own), before)));
+            let box_w = own.max(before);
             // A bar takes at least 38 px after the box, so the name leaves room for it too.
             let label_w = attribute_label_width(ui, group, name, box_w + if cap.is_some() { 38.0 } else { 0.0 });
             ui.allocate_ui_with_layout(egui::vec2(label_w, 24.0), egui::Layout::left_to_right(egui::Align::Center), |ui| {
@@ -1472,8 +1545,11 @@ impl GameCtx<'_> {
                 find_mark(ui, r.rect, name);
             });
             // Decimals need a wider box than whole numbers. The line has room for −/+ on a phone.
+            // A value that is only shown keeps that width too, so the bars start in line.
+            let left = ui.cursor().left();
             widgets::with_steppers(|| self.editor_as(ui, p, box_w, name, false));
             if let Some((max, color)) = cap {
+                ui.add_space((left + box_w - ui.cursor().left()).max(0.0));
                 let w = (ui.available_width() - 8.0).max(30.0);
                 bar(ui, w, (n / max) as f32, color, None);
             }
@@ -1486,6 +1562,7 @@ impl GameCtx<'_> {
         let caption = tr_any(caption);
         let Some(cur) = self.get(p).cloned() else { return };
         let editable = self.can_edit(p);
+        let levels = levels_as_saved(&cur, levels);
         let same = |a: &Value, b: &Value| match (a.as_f64(), b.as_f64()) {
             (Some(x), Some(y)) => x == y,
             _ => a == b,
@@ -1499,7 +1576,7 @@ impl GameCtx<'_> {
             let c = if modified { theme::fg(ui, theme::MODIFIED) } else { ui.visuals().text_color() };
             let r = ui.label(RichText::new(caption).color(c));
             find_mark(ui, r.rect, caption);
-            for (name, v) in levels {
+            for (name, v) in &levels {
                 let on = same(&cur, v);
                 if ui.add_enabled(editable, egui::SelectableLabel::new(on, tr_any(name))).clicked() && !on {
                     pick = Some(v.clone());
@@ -1516,7 +1593,11 @@ impl GameCtx<'_> {
 
     /// A toggle chip for an on/off value.
     pub fn chip(&mut self, ui: &mut Ui, label: &str, p: &str, color: Color32) {
-        let label = tr_any(label);
+        self.chip_as_is(ui, tr_any(label), p, color);
+    }
+
+    /// `chip` for a name that is never translated (a character's or an item's name from the game).
+    pub fn chip_as_is(&mut self, ui: &mut Ui, label: &str, p: &str, color: Color32) {
         let Some(v) = self.get(p).cloned() else { return };
         let on = self.flag(p);
         let editable = self.can_edit(p);
@@ -1574,7 +1655,18 @@ pub fn accent_of(ui: &Ui, c: Color32) -> Color32 {
     }
 }
 
-/// The header card: a coloured band with the character's name and a line under it.
+/// A number written as text with a signed exponent ("3.1838e+006"), when it is a whole number
+/// of up to 15 digits.
+fn exponent_number(s: &str) -> Option<serde_json::Number> {
+    let (mantissa, exp) = s.split_once(['e', 'E'])?;
+    let digits = exp.strip_prefix('+').filter(|d| (2..=3).contains(&d.len()) && d.bytes().all(|b| b.is_ascii_digit()));
+    let plain = mantissa.strip_prefix('-').unwrap_or(mantissa);
+    if digits.is_none() || !plain.starts_with(|c: char| c.is_ascii_digit()) {
+        return None;
+    }
+    s.parse::<f64>().ok().filter(|f| f.fract() == 0.0 && f.abs() < 1e15).map(|f| (f as i64).into())
+}
+
 /// A number GameMaker wrote as text: digits, a point and exactly six decimals ("110.000000").
 pub fn gamemaker_number(s: &str) -> Option<f64> {
     let t = s.strip_prefix('-').unwrap_or(s);
@@ -1583,6 +1675,7 @@ pub fn gamemaker_number(s: &str) -> Option<f64> {
     ok.then(|| s.parse().ok()).flatten()
 }
 
+/// The header card: a coloured band with the character's name and a line under it.
 pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl FnOnce(&mut Ui)) {
     let subtitle = tr_any(subtitle);
     // The game series' colour, when the screen belongs to one: tiles drawn in the screen's own
@@ -1599,9 +1692,9 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
     let facts: Vec<_> = header_facts(ui).into_iter().filter(|(c, _, _)| !(tiles_have_time && c == play_time)).collect();
     // The play time shown at the right isn't repeated in the subtitle ("5.9 hours played").
     let subtitle = if facts.iter().any(|(c, _, _)| *c == play_time) { without_hours_played(subtitle) } else { subtitle.to_string() };
-    // A short subtitle (class, difficulty) is drawn in the screen's colour; a longer one is a
-    // description of the screen, easier to read in the normal text colour.
-    let long_subtitle = subtitle.chars().count() > 120;
+    // A short subtitle (class, difficulty) is drawn in the screen's colour; a longer one or a
+    // full sentence describes the screen, easier to read in the normal text colour.
+    let long_subtitle = subtitle.chars().count() > 120 || subtitle.trim_end().ends_with(['.', '\u{3002}']);
     let fill = blend(ui.visuals().window_fill, accent, 0.08);
     let resp = egui::Frame::none().fill(fill).inner_margin(egui::Margin::symmetric(18.0, 14.0)).show(ui, |ui| {
         ui.set_width(ui.available_width());
@@ -1671,7 +1764,20 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
             d.insert_temp(egui::Id::new(HERO_TILES), (before, 0usize));
             d.insert_temp(egui::Id::new(HERO_TIME_NOW), false);
         });
-        ui.horizontal_wrapped(add);
+        // A header with no tiles doesn't keep an empty line for them.
+        let bare = key.with("bare");
+        let line = if ui.ctx().data(|d| d.get_temp::<bool>(bare)).unwrap_or(false) { 0.0 } else { ui.spacing().interact_size.y };
+        let wrapped = egui::Layout::left_to_right(egui::Align::Center).with_main_wrap(true);
+        let empty = ui
+            .allocate_ui_with_layout(egui::vec2(ui.available_width(), line), wrapped, |ui| {
+                add(ui);
+                ui.min_rect().width() < 1.0
+            })
+            .inner;
+        if empty != (line == 0.0) {
+            ui.ctx().data_mut(|d| d.insert_temp(bare, empty));
+            ui.ctx().request_repaint();
+        }
         let now = ui.ctx().data_mut(|d| d.remove_temp::<bool>(egui::Id::new(HERO_TIME_NOW))).unwrap_or(false);
         if now != tiles_have_time {
             ui.ctx().data_mut(|d| d.insert_temp(egui::Id::new(HERO_TIME), now));
@@ -1948,14 +2054,15 @@ pub fn row_columns(ui: &mut Ui, min_w: f32, n: usize, mut add: impl FnMut(&mut U
 }
 
 pub fn fmt_num(n: f64) -> String {
+    let loc = crate::number_input::locale();
     if n.fract().abs() > 1e-9 {
-        return format!("{n:.1}");
+        return format!("{n:.1}").replace('.', &loc.decimal.to_string());
     }
     let s = (n.abs() as u64).to_string();
     let mut out = String::new();
     for (i, c) in s.chars().enumerate() {
         if i > 0 && (s.len() - i) % 3 == 0 {
-            out.push(',');
+            out.push(loc.group);
         }
         out.push(c);
     }
@@ -2237,6 +2344,7 @@ mod tests {
         assert_eq!(detect("Elden Ring character", &json!({})), Some(Game::EldenRing));
         assert_eq!(detect("Pok\u{00E9}mon Crystal", &json!({})), Some(Game::Pokemon));
         assert_ne!(detect(crate::fmt::classics::PTCG, &json!({"Medals": {}})), Some(Game::Pokemon));
+        assert_ne!(detect(crate::fmt::classics::more::SNAP, &json!({"Progress": {}})), Some(Game::Pokemon));
         assert_ne!(detect(crate::fmt::pokemon_gc::XD, &json!({"Trainer": {"Pok\u{00E9} Coupons": 0}})), Some(Game::Pokemon));
         assert_eq!(detect("Lua table", &json!({"GAME": {"dollars": 4}, "cardAreas": {}})), Some(Game::Balatro));
         assert_eq!(detect("Lua table", &json!({"unlocked": {"j_joker": true}, "discovered": {}, "alerted": {}})), Some(Game::BalatroMeta));
@@ -2317,7 +2425,6 @@ mod tests {
 
     #[test]
     fn quick_actions_register_and_report_clicks() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         let ctx = egui::Context::default();
         crate::theme::install_fonts(&ctx);
@@ -2339,6 +2446,15 @@ mod tests {
         assert_eq!(shown.len(), 1, "the screen registered its action");
         assert!(run(&ctx, Some("Max gold")), "a click on the strip reaches the screen's button");
         assert!(!run(&ctx, None), "and is reported once");
+    }
+
+    #[test]
+    fn numbers_with_an_exponent_read_as_plain_numbers() {
+        assert_eq!(super::exponent_number("3.1838e+006"), Some(3_183_800.into()));
+        assert_eq!(super::exponent_number("-1e+07"), Some((-10_000_000).into()));
+        for s in ["12e45", "e+006", "1.5e+300", "1.23456e+02", "12", "3e-05", "nane+01"] {
+            assert_eq!(super::exponent_number(s), None, "{s}");
+        }
     }
 
     #[test]
@@ -2436,6 +2552,7 @@ mod tests {
 
     #[test]
     fn friendly_words() {
+        crate::i18n::set(Some("en"));
         assert_eq!(words("MetaCardPointsCommon"), "Meta card points common");
         assert_eq!(words("current_health"), "Current health");
         assert_eq!(fmt_num(1234567.0), "1,234,567");
@@ -2470,7 +2587,26 @@ pub(super) fn sort_by_name(rows: &mut [(String, String)]) {
     // starts with a digit ("10mm pistol") sorts with the other names.
     let numbered = |k: &str| k.starts_with(|c: char| c.is_ascii_digit()) && k.chars().all(|c| c.is_ascii_hexdigit());
     // By the name as shown, which may be translated (Fallout's item names are).
-    rows.sort_by(|(a, _), (b, _)| numbered(a).cmp(&numbered(b)).then_with(|| simple::natural_cmp(tr_any(a), tr_any(b))));
+    let translated = crate::i18n::mostly_known(rows.iter().map(|(n, _)| n.as_str()));
+    let shown = |n: &str| if translated { tr_any(n).to_string() } else { n.to_string() };
+    rows.sort_by(|(a, _), (b, _)| numbered(a).cmp(&numbered(b)).then_with(|| simple::natural_cmp(&shown(a), &shown(b))));
+}
+
+/// The levels of a selector as this save keeps them. A game may move from numbers to the level's
+/// name in a later version ("EASY"): then the names are what is compared and written, in the same
+/// letter case. Selectors that already give texts are left as they are.
+fn levels_as_saved<'a>(cur: &Value, levels: &[(&'a str, Value)]) -> Vec<(&'a str, Value)> {
+    let named = cur
+        .as_str()
+        .filter(|_| levels.iter().all(|(_, v)| v.is_number()))
+        .filter(|s| levels.iter().any(|(n, _)| n.eq_ignore_ascii_case(s)));
+    let Some(now) = named else { return levels.to_vec() };
+    let as_now = |n: &str| match now {
+        s if s.chars().all(|c| !c.is_lowercase()) => n.to_uppercase(),
+        s if s.chars().all(|c| !c.is_uppercase()) => n.to_lowercase(),
+        _ => n.to_string(),
+    };
+    levels.iter().map(|(n, _)| (*n, Value::String(as_now(n)))).collect()
 }
 
 /// Item rows (name, then its editor of `width`; `extra` is room for buttons beside it) in as many
@@ -2478,13 +2614,24 @@ pub(super) fn sort_by_name(rows: &mut [(String, String)]) {
 /// Only when even one column is too narrow (a phone) is a name shortened, and its full text shows
 /// on hover.
 pub(super) fn fit_rows(ui: &mut Ui, cx: &mut GameCtx, id: impl std::hash::Hash + Copy, rows: &[(String, String)], width: f32, extra: f32) {
-    let rows: Vec<&(String, String)> = rows.iter().filter(|(_, p)| cx.get(p).is_some()).collect();
+    // Decided on the longest list shown here, so typing in a filter doesn't change the language of
+    // the rows that stay.
+    let memo = ui.id().with((id, "translated", crate::i18n::current_index()));
+    let translated = match ui.data(|d| d.get_temp::<(usize, bool)>(memo)) {
+        Some((longest, t)) if longest > rows.len() => t,
+        _ => {
+            let t = crate::i18n::mostly_known(rows.iter().map(|(l, _)| l.as_str()));
+            ui.data_mut(|d| d.insert_temp(memo, (rows.len(), t)));
+            t
+        }
+    };
+    let rows: Vec<(&str, &str)> = rows.iter().filter(|(_, p)| cx.get(p).is_some()).map(|(l, p)| (if translated { tr_any(l) } else { l.as_str() }, p.as_str())).collect();
     if rows.is_empty() {
         return;
     }
     let font = egui::TextStyle::Body.resolve(ui.style());
     let color = ui.visuals().text_color();
-    let widest = rows.iter().map(|(l, _)| ui.fonts(|f| f.layout_no_wrap(tr_any(l).to_string(), font.clone(), color).size().x)).fold(0.0_f32, f32::max);
+    let widest = rows.iter().map(|(l, _)| ui.fonts(|f| f.layout_no_wrap(l.to_string(), font.clone(), color).size().x)).fold(0.0_f32, f32::max);
     let gap = ui.spacing().item_spacing.x;
     let label_w = widest.ceil() + 4.0;
     // The faint limit after a box ("/ 99") takes room too, or it runs into the next column's names.
@@ -2493,6 +2640,8 @@ pub(super) fn fit_rows(ui: &mut Ui, cx: &mut GameCtx, id: impl std::hash::Hash +
         .filter_map(|(_, p)| widgets::cap_shown(cx.tree, p))
         .map(|(_, t)| ui.fonts(|f| f.layout_no_wrap(format!("/ {t}"), font.clone(), color).size().x) + gap + 8.0)
         .fold(0.0_f32, f32::max);
+    // Drop-downs are as wide as the widest choice in them, so they line up.
+    let width = cx.choice_width(ui, rows.iter().map(|(_, p)| *p)).map_or(width, |w| w.max(width));
     let need = label_w + width + extra + cap_w + gap * 2.0 + 16.0;
     let avail = ui.available_width();
     let cols = ((avail / need).floor() as usize).clamp(1, rows.len().min(3));
@@ -2502,7 +2651,7 @@ pub(super) fn fit_rows(ui: &mut Ui, cx: &mut GameCtx, id: impl std::hash::Hash +
             let ui = &mut cs[c];
             ui.push_id((id, c), |ui| {
                 for (label, p) in chunk {
-                    cx.row_fixed(ui, label, p, label_w, width);
+                    cx.row_fixed_as_is(ui, label, p, label_w, width);
                 }
             });
         }
@@ -2513,7 +2662,6 @@ pub(super) fn fit_rows(ui: &mut Ui, cx: &mut GameCtx, id: impl std::hash::Hash +
 mod hero_subtitle_tests {
     #[test]
     fn hours_played_leaves_when_a_tile_shows_play_time() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         let dot = "  \u{00B7}  ";
         assert_eq!(super::without_hours_played(&format!("Classic character{dot}5.9 hours played")), "Classic character");
@@ -2533,5 +2681,24 @@ mod gamemaker_number_tests {
         assert_eq!(super::gamemaker_number("1.0000000"), None);
         assert_eq!(super::gamemaker_number("v1.000000"), None);
         assert_eq!(super::gamemaker_number(".600000"), None);
+    }
+}
+
+#[cfg(test)]
+mod level_name_tests {
+    use super::{levels_as_saved, Value};
+    use serde_json::json;
+
+    #[test]
+    fn a_level_kept_by_name_is_written_by_name() {
+        let numbers = [("Easy", json!(1)), ("Hard", json!(3))];
+        let values = |cur: Value, levels: &[(&str, Value)]| levels_as_saved(&cur, levels).into_iter().map(|(_, v)| v).collect::<Vec<_>>();
+        assert_eq!(values(json!("EASY"), &numbers), [json!("EASY"), json!("HARD")]);
+        assert_eq!(values(json!("easy"), &numbers), [json!("easy"), json!("hard")]);
+        assert_eq!(values(json!(1), &numbers), [json!(1), json!(3)]);
+        assert_eq!(values(json!("1"), &numbers), [json!(1), json!(3)]);
+        // A selector with its own texts keeps them.
+        let texts = [("Easy", json!("easy")), ("Hard", json!("hard"))];
+        assert_eq!(values(json!("easy"), &texts), [json!("easy"), json!("hard")]);
     }
 }

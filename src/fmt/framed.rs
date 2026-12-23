@@ -474,7 +474,7 @@ fn ten_tons(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
         return None;
     }
     // The XML is the first segment: "SEGMENT", its size, "xml", the text's size, the text.
-    let seg = c[..c.len().min(256)].windows(8).position(|w| w == b"SEGMENT\0")?;
+    let seg = crate::fmt::find_bytes(&c[..c.len().min(256)], b"SEGMENT\0")?;
     let text = seg + 20;
     let n = at(&c, seg + 16)?;
     if c.get(seg + 12..seg + 16)? != XML_TAG || at(&c, seg + 8)? != n.checked_add(4)? || !c.get(text.checked_add(n)?..)?.starts_with(b"SEGMENT_END\0") {
@@ -486,7 +486,7 @@ fn ten_tons(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
 
 /// Two or more JSON documents, one to a CRLF line.
 fn json_lines(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
-    let first = d.windows(2).position(|w| w == b"\r\n")?;
+    let first = crate::fmt::find_bytes(d, b"\r\n")?;
     if d.get(first.wrapping_sub(1)) != Some(&b'}') || !matches!(d.get(first + 2), Some(b'{' | b'[')) {
         return None;
     }

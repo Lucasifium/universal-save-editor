@@ -25,7 +25,7 @@ const HEADER: usize = 80;
 fn names() -> &'static HashMap<i32, &'static str> {
     static N: OnceLock<HashMap<i32, &'static str>> = OnceLock::new();
     N.get_or_init(|| {
-        let lines: Vec<&str> = include_str!("data/gk_hashes.txt").lines().map(str::trim).collect();
+        let lines: Vec<&str> = crate::packed_text!("fmt/data/gk_hashes.txt").lines().map(str::trim).collect();
         let mut m = HashMap::new();
         for p in lines.chunks(2) {
             if let [name, h] = p {

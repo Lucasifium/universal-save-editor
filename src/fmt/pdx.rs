@@ -496,7 +496,7 @@ pub fn binary_kind(d: &[u8]) -> Option<&'static str> {
 /// Europa Universalis III text saves: no header, `date="…"` then `player="TAG"` first.
 pub fn is_eu3(d: &[u8]) -> bool {
     let head = &d[..d.len().min(2048)];
-    head.starts_with(b"date=\"") && head.windows(8).any(|w| w == b"\nplayer=") && head.windows(9).any(|w| w == b"\nmonarch=" || w == b"\ncardinal") || (head.starts_with(b"date=\"") && head.windows(8).any(|w| w == b"\nplayer=") && head.windows(9).any(|w| w == b"\npapacy={"))
+    head.starts_with(b"date=\"") && crate::fmt::find_bytes(head, b"\nplayer=").is_some() && head.windows(9).any(|w| w == b"\nmonarch=" || w == b"\ncardinal") || (head.starts_with(b"date=\"") && crate::fmt::find_bytes(head, b"\nplayer=").is_some() && crate::fmt::find_bytes(head, b"\npapacy={").is_some())
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -504,7 +504,7 @@ pub fn looks(d: &[u8]) -> bool {
         return true;
     }
     let head = &d[..d.len().min(4096)];
-    head.starts_with(b"version=\"") && (head.windows(6).any(|w| w == b"\ndate=") || head.windows(6).any(|w| w == b"\nname="))
+    head.starts_with(b"version=\"") && (crate::fmt::find_bytes(head, b"\ndate=").is_some() || crate::fmt::find_bytes(head, b"\nname=").is_some())
 }
 
 #[derive(Clone, Debug)]
@@ -1453,5 +1453,11 @@ mod tests {
             let s = v.to_string();
             println!("{p}: {}", &s[..s.len().min(1500)]);
         }
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("SAMPLE", SAMPLE.as_bytes(), 30);
     }
 }
