@@ -1,0 +1,19 @@
+name = "Bionic Commando"
+tab = "Challenges"
+accent = [200, 100, 40]
+kind = "Bionic Commando save"
+markers = ["/Challenges"]
+subtitle = '''A .sav file from the saves folder. Challenges. Close the game first.'''
+tiles = [
+    ["Zone", "/Spencer/Zone"],
+]
+
+[[lists]]
+title = "Challenges"
+path = "/Challenges"
+shape = "map"
+
+[[lists]]
+title = "Upgrades"
+path = "/Upgrades"
+shape = "map"

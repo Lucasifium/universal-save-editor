@@ -1,0 +1,22 @@
+name = "Sniper Ghost Warrior Contracts"
+tab = "Sniper"
+accent = [70, 140, 190]
+kind = "Sniper Ghost Warrior Contracts progress"
+markers = ["/Resources", "/Skills"]
+subtitle = '''default_main_GlobalData.CSF from <Steam>\userdata\<id>\973580\remote\SaveGames. Money, the three kinds of tokens, and every skill. Close the game first.'''
+tiles = [["Money", "/Resources/Money"]]
+
+[[sections]]
+title = "Resources"
+rows = [
+    ["Money", "/Resources/Money"],
+    ["Contract tokens", "/Resources/Contract tokens"],
+    ["Intel tokens", "/Resources/Intel tokens"],
+    ["Challenge tokens", "/Resources/Challenge tokens"],
+]
+
+[[tables]]
+title = "Skills"
+path = "/Skills"
+name = ["/Skill"]
+cols = [["Unlocked", "/Unlocked"], ["Bought", "/Bought"], ["Switched on", "/Switched on"]]

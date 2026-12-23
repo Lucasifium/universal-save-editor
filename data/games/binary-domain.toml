@@ -1,0 +1,17 @@
+name = "Binary Domain"
+tab = "Dan"
+accent = [60, 110, 140]
+kind = "Binary Domain save"
+markers = ["/Dan/Credits"]
+subtitle = '''A playdata file from the savedata folder. Credits. Close the game first.'''
+tiles = [
+    ["Credits", "/Dan/Credits"],
+    ["Chapter", "/Dan/Chapter"],
+    ["Minutes played", "/Dan/Minutes played"],
+]
+
+[[sections]]
+title = "Dan"
+rows = [
+    ["Credits", "/Dan/Credits"],
+]

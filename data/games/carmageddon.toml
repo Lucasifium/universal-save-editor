@@ -1,0 +1,25 @@
+name = "Carmageddon"
+tab = "Career"
+accent = [190, 50, 40]
+kind = "Carmageddon save"
+markers = ["/Career/Credits"]
+subtitle = '''SAVE0 to SAVE7 from the SAVEGAME folder. Credits, rank and upgrades. Close the game first.'''
+tiles = [
+    ["Credits", "/Career/Credits"],
+    ["Rank", "/Career/Rank"],
+    ["Cars owned", "/Career/Cars owned"],
+    ["Races finished", "/Career/Races finished"],
+]
+
+[[sections]]
+title = "Career"
+rows = [
+    ["Credits", "/Career/Credits"],
+    ["Rank", "/Career/Rank"],
+    ["Driver", "/Career/Driver"],
+]
+
+[[lists]]
+title = "Upgrades"
+path = "/Upgrades"
+shape = "map"

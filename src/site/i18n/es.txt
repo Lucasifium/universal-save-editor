@@ -288,8 +288,8 @@ FAQ
 What can't the browser version do?
 = ¿Qué no puede hacer la versión para navegador?
 
-<a href="{0}">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Database saves, Flash saves and some compressed saves (Palworld and Hogwarts Legacy among them) need the download.
-= <a href="{0}">La versión para navegador</a> no puede buscar partidas en tus carpetas ni hacer copias, así que abre la partida tú mismo y guarda una copia. Al guardar se descarga el archivo editado. En Chrome y Edge puede escribir en el mismo archivo. Tras la primera visita funciona sin conexión. Las partidas en base de datos, las de Flash y algunas comprimidas (entre ellas las de Palworld y Hogwarts Legacy) necesitan la descarga.
+<a href="{0}">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Database saves, Flash saves, some compressed saves (Palworld and Hogwarts Legacy among them) and files over 512 MB need the download.
+= <a href="{0}">La versión para navegador</a> no puede buscar partidas en tus carpetas ni hacer copias, así que abre la partida tú mismo y guarda una copia. Al guardar se descarga el archivo editado. En Chrome y Edge puede escribir en el mismo archivo. Tras la primera visita funciona sin conexión. Las partidas en base de datos, las de Flash, algunas comprimidas (entre ellas las de Palworld y Hogwarts Legacy) y los archivos de más de 512 MB necesitan la descarga.
 
 Keep them to single-player. In online or multiplayer modes an edited save can break the game's rules or get your account flagged.
 = Úsalas solo en un jugador. En los modos en línea o multijugador, una partida editada puede romper las reglas del juego o hacer que marquen tu cuenta.

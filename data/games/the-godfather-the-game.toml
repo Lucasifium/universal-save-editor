@@ -1,0 +1,15 @@
+name = "The Godfather: The Game"
+tab = "Player"
+accent = [140, 90, 40]
+kind = "The Godfather save"
+markers = ["/Player/Money"]
+subtitle = '''A save file from the folder of the same name. Its name is the date and time. Money. Close the game first.'''
+tiles = [
+    ["Name", "/Player/Name"],
+    ["Year", "/Player/Year"],
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"

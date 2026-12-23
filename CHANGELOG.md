@@ -3,6 +3,23 @@
 ## Unreleased
 
 - The program is about a quarter smaller on disk, and files it has no screen for open faster.
+- FlatOut 2: new screen for money.
+- Need for Speed: Underground: new screen for money.
+- The Godfather: The Game: new screen for money.
+- Warcraft II: Tides of Darkness (DOS): new screen for gold, lumber and oil.
+- Dino Crisis 2: new screen for health, extinction points, ammo and items.
+- BioShock Remastered and BioShock 2 Remastered: new screen for money, ADAM, EVE, health, ammo, supplies and invention components.
+- Shadow Warrior (1997): new screen for health, armor, ammo, weapons and items.
+- Redneck Rampage: new screen for health, ammo, weapons and items.
+- Kena: Bridge of Spirits: new screen for crystals, Rot, health upgrades, abilities and hats.
+- Lords of the Fallen (2023): new screen for vigor, attributes, items, upgrade materials, weapon levels and the storage.
+- Saints Row (2022): new screen for cash, experience, perks and weapon skins.
+- Caribbean Legend: new screen for money, doubloons, reputation, skills, attributes, the ship, its crew and cargo.
+- Sniper Ghost Warrior Contracts 2: new screens for money, tokens, skills, and the ammo and gadgets you carry in a mission.
+- Sniper Ghost Warrior Contracts: new screens for money, tokens, skills, and the ammo and gadgets you carry in a mission.
+- Sniper Ghost Warrior 3: new screen for money, crafting parts, skill points, skills and the stash.
+- Sniper: Ghost Warrior 2: new screen for health, ammo, grenades and medkits.
+- Prey (2017): new screen for health, psi points, oxygen, items, crafting materials and weapons, Mooncrash included.
 - Master of Magic, Might and Magic: World of Xeen, Sid Meier's Colonization, SimCity 2000, Imperialism II, Escape Velocity Nova and Star Wars: TIE Fighter: new screens.
 - Suikoden I & II HD Remaster: changes to characters, gear and bags can be saved again instead of being refused.
 - OpenXcom: bases can be renamed and soldiers moved from one base to another.
@@ -51,6 +68,7 @@
 - Tavern Master: train staff and guards, fill barrels and crates, and edit the winter and beach taverns.
 - Supermarket Simulator: store name, equipment, unpaid bills and rent.
 - BeamNG.drive: career skills and reputation.
+- Help pages and engine guides now cover GameMaker, KiriKiri, Twine, TyranoScript, Naninovel and RPG Maker 2000 and 2003.
 - Pokémon Colosseum and Pokémon XD: Gale of Darkness: new screens for money, the bag and every Pokémon in the party and the PC, with levels, moves, IVs, EVs and a Shadow Pokémon's heart gauge.
 - Animal Crossing: New Leaf: new screen for each resident's Bells, medals and items, turnip prices, native fruit and the villagers.
 - LEGO Batman: Legacy of the Dark Knight: current saves open on the game screen, with studs and WayneTech Chips.
@@ -69,6 +87,19 @@
 - WRATH: Aeon of Ruin: new screen for health, armor and ammunition.
 - Two Point Campus: new screen for money, loans, salaries, energy and happiness, and for Kudosh.
 - Two Point Hospital: new screen for money, loans, staff ranks, experience, salaries, energy and happiness, and for Kudosh.
+- Duke Nukem 3D: new screen for health, armor, ammo, weapons and items.
+- Descent 3: new screen for shields, energy, weapons and ammo.
+- Miasmata: new screen for needs, medicine and the canteen.
+- Gothic and Gothic II: attributes, experience, learning points and item counts can now be edited in the world file of a save.
+- Kingpin: Life of Crime, Heretic II and Land of the Dead: Road to Fiddler's Green: new screens for ammo and what you carry.
+- Omikron: The Nomad Soul, Binary Domain and Iron Marines: new screens.
+- Harry Potter and the Chamber of Secrets: new screen for health, beans, potions and house points.
+- Enslaved: Odyssey to the West, Men of Valor, Unreal Tournament 2003, Steel Rats and Epistory: new screens.
+- NecroVision: Lost Company, Unreal Tournament 2004 and The LEGO NINJAGO Movie Video Game: new screens.
+- The first five Tomb Raider games, PAYDAY: The Heist, Terminator Salvation and Bionic Commando: new screens.
+- Sonic Adventure DX, Shrek 2, Worms 4 Mayhem and Worms Ultimate Mayhem: new screens.
+- Star Wars Jedi Knight: Dark Forces II, Mysteries of the Sith, Carmageddon, X-Blades and Painkiller: Overdose: new screens.
+- Dark Envoy and Bombshell: new screens.
 - New look: dark navy panels with gold headings, square corners and the Nunito Sans typeface. The light theme follows the same style.
 - Elden Ring: change equipped weapons, ammunition, armor and talismans, and hand in the Shadow of the Erdtree bell bearings. Characters last saved on an early patch can now be given weapons, armor and Ashes of War too.
 - Dark Souls: pick which bonfires you can warp to. In Dark Souls Remastered you can also change your attuned spells.

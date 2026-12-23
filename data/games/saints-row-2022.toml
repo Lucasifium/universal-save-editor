@@ -1,0 +1,23 @@
+name = "Saints Row (2022)"
+tab = "Player"
+accent = [150, 80, 190]
+kind = "Saints Row (2022) save"
+markers = ["/Player/Cash"]
+subtitle = '''Save<number>.sf_pc from <install folder>\sr5\_cloudfolder\saves\SR. Cash, experience, perks and weapon skins. Close the game first.'''
+tiles = [["Cash", "/Player/Cash"]]
+
+[[sections]]
+title = "Player"
+rows = [["Cash", "/Player/Cash"], ["Experience", "/Player/Experience"]]
+
+[[tables]]
+title = "Perks"
+path = "/Perks"
+name = []
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Weapon skins"
+path = "/Weapon skins"
+name = []
+cols = [["Unlocked", "/Unlocked"]]
