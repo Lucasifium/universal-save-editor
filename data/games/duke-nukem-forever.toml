@@ -1,0 +1,19 @@
+name = "Duke Nukem Forever"
+tab = "Player"
+accent = [200, 60, 30]
+kind = "Duke Nukem Forever save"
+markers = ["/Player/Highest ego"]
+subtitle = '''last.dcp from Steam's cloud folder or the game's System folder. Ego and ammo. Close the game first.'''
+tiles = [
+    ["Ego", "/Player/Ego"],
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"

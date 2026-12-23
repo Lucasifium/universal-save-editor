@@ -1,0 +1,28 @@
+name = "Vampire: The Masquerade - Redemption"
+tab = "Party"
+accent = [170, 40, 50]
+kind = "Vampire: The Masquerade - Redemption save"
+markers = ["/Party/Money"]
+subtitle = '''The file !main.nsg in the folder of a save, such as SaveGames\SP0 in the game folder. Money, experience, health, blood, humanity, strength, dexterity and stamina. Close the game first.'''
+tiles = [
+    ["Money", "/Party/Money"],
+]
+
+[[lists]]
+title = "Party"
+path = "/Party"
+shape = "map"
+
+[[tables]]
+title = "Members"
+path = "/Members"
+cols = [
+    ["Experience to spend", "/Experience to spend"],
+    ["Health", "/Health"],
+    ["Blood", "/Blood"],
+    ["Faith", "/Faith"],
+    ["Humanity", "/Humanity"],
+    ["Strength", "/Strength"],
+    ["Dexterity", "/Dexterity"],
+    ["Stamina", "/Stamina"],
+]

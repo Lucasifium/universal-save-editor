@@ -1,0 +1,19 @@
+name = "Thief II: The Metal Age"
+tab = "Garrett"
+accent = [110, 104, 92]
+kind = "Thief II: The Metal Age save"
+markers = ["/Garrett/Save"]
+subtitle = '''A file such as game0001.sav from the SAVES folder of the game. Health is listed once you've been hurt. Health, arrows, potions and bombs. Close the game first.'''
+tiles = [
+    ["Health", "/Garrett/Health"],
+]
+
+[[lists]]
+title = "Garrett"
+path = "/Garrett"
+shape = "map"
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

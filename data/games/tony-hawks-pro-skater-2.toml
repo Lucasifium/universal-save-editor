@@ -1,0 +1,29 @@
+name = "Tony Hawk's Pro Skater 2"
+tab = "Skaters"
+accent = [40, 110, 180]
+kind = "Tony Hawk's Pro Skater 2 career"
+markers = ["/Skaters/Tony Hawk/Cash"]
+subtitle = '''A THPS2 CAREER .SAV file from the game folder. Cash and skater stats. Close the game first.'''
+
+[[tables]]
+title = "Skaters"
+path = "/Skaters"
+cols = [
+    ["Cash", "/Cash"],
+]
+
+[[tables]]
+title = "Stats"
+path = "/Skaters"
+cols = [
+    ["Air", "/Air"],
+    ["Hangtime", "/Hangtime"],
+    ["Ollie", "/Ollie"],
+    ["Speed", "/Speed"],
+    ["Spins", "/Spins"],
+    ["Landing", "/Landing"],
+    ["Switch stance", "/Switch stance"],
+    ["Rail balance", "/Rail balance"],
+    ["Lip balance", "/Lip balance"],
+    ["Manuals", "/Manuals"],
+]
