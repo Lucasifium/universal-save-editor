@@ -84,7 +84,7 @@ pub enum Shape {
     Slots { id_key: &'static str, qty_key: &'static str },
     /// An array of text ids, one per thing owned (`["RB01", "RB04"]`), shown as ticks by name
     /// (see `owned.rs`). `free` are the ids the screen may add or take out; any other owned id
-    /// (a story or quest item) is shown only. `keep` are pointers of arrays (what is worn) whose
+    /// (a story or quest item) is shown only. `keep` are pointers of arrays or slots (what is worn) whose
     /// ids can't be taken out.
     Ids { free: &'static [&'static str], keep: &'static [&'static str] },
 }
@@ -127,7 +127,8 @@ const TABLE_MAX: &[(&str, &str, List)] = &[("Moonlighter", "Backpack", specs::MO
 pub struct Table {
     pub title: &'static str,
     pub path: &'static str,
-    /// Pointers inside an entry whose text makes up the row's name.
+    /// Pointers inside an entry whose text makes up the row's name. `/^keys` takes the text at
+    /// the same place in the list `keys` beside the table instead (a dictionary saved as two lists).
     pub name: &'static [&'static str],
     /// Editable columns: `(heading, pointer inside the entry)`.
     pub cols: &'static [(&'static str, &'static str)],
@@ -424,7 +425,7 @@ fn holds(v: &Value, key: &str, want: &str) -> bool {
 /// `*!name` leaves out the entries whose key starts with `name`, and `*?key=value` keeps only
 /// those holding that value. `*?team=@teams?own=1#id` keeps those whose `team` is the `id` of an
 /// entry of the top-level list `teams` whose `own` is 1. A `/` at the end lists what each entry
-/// holds itself (`/journal/*/`).
+/// holds itself (`/journal/*/`). More `*` steps go further down (`/wagons/*/chests/*/items`).
 /// Returns the path before the `*` and each row's pointer from there.
 fn nested_rows(root: &Value, path: &str) -> Option<(String, Vec<String>)> {
     let (base, step) = path.split_once("/*").filter(|(_, step)| !step.starts_with('*'))?;
@@ -451,6 +452,8 @@ fn nested_rows(root: &Value, path: &str) -> Option<(String, Vec<String>)> {
         }
         if rest.is_empty() && !own {
             rows.push(key);
+        } else if let Some((base, inner)) = nested_rows(v, rest) {
+            rows.extend(inner.into_iter().map(|k| format!("{key}{base}/{k}")));
         } else if let Some(inner) = v.pointer(rest) {
             rows.extend(children(inner).into_iter().map(|(k, _)| format!("{key}{rest}/{k}")));
         }
@@ -658,11 +661,23 @@ fn set_count(cx: &mut GameCtx, l: &List, count_path: &str, v: Value) {
 /// The name a table row is shown with. A table with a names table shows an id it has no name
 /// for as "Item <id>": its name text is the id, once empty fields (`0`, `-1`) are left out, so
 /// Resident Evil 2's "15 -1" (an item) and "0 21" (a weapon) give "Item 15" and "Item 21".
+/// Where the text naming a table's row is: inside its entry, or in the list beside the table.
+fn name_path(root: &Value, table: &str, key: &str, name: &str) -> String {
+    match name.strip_prefix("/^").zip(table.rsplit_once('/')) {
+        Some((names, (beside, _))) => format!("{beside}/{names}/{key}"),
+        None => resolve(root, &cell_path(table, key, name)),
+    }
+}
+
 fn table_row_name(t: &Table, name: String) -> String {
     // An Unreal class path is found by its last part too.
     let short = short_item_name(&name);
     if let Some((_, n)) = t.names.iter().find(|(id, _)| *id == name || *id == short) {
         return n.to_string();
+    }
+    // One without a name reads by that part: `/Game/Items/IronOre.IronOre_C` is "Iron ore".
+    if name.starts_with("/Game/") {
+        return crate::game_ui::words(short.strip_suffix("_C").unwrap_or(&short));
     }
     if let Some(name) = named_in_words(t.names, &name) {
         return name;
@@ -1153,7 +1168,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     if t.name.is_empty() {
                         key_name.clone()
                     } else {
-                        t.name.iter().filter_map(|k| cx.text(&resolve(cx.root, &cell_path(t_path, key, k)))).collect::<Vec<_>>().join(" ")
+                        t.name.iter().filter_map(|k| cx.text(&name_path(cx.root, t_path, key, k))).collect::<Vec<_>>().join(" ")
                     }
                 };
                 let rows: Vec<(usize, String, String)> = rows.into_iter().enumerate().filter(|(_, (key, key_name))| {
@@ -1610,6 +1625,8 @@ pub(crate) mod tests {
         let v = serde_json::json!({"p": {"keys": ["a", "r"], "values": [1, 7]}});
         assert_eq!(super::resolve(&v, "/p/^keys=r/values"), "/p/values/1");
         assert!(super::resolve(&v, "/p/^keys=x/values").starts_with("/\u{0}"));
+        assert_eq!(super::name_path(&v, "/p/values", "1", "/^keys"), "/p/keys/1");
+        assert_eq!(super::name_path(&v, "/p/values", "1", "/id"), "/p/values/1/id");
     }
 
     #[test]
@@ -1794,6 +1811,8 @@ pub(crate) mod tests {
         assert_eq!(rows("/bags/player_0/*/").unwrap(), ["items/0"]);
         assert!(rows("/heroes").is_none());
         assert!(rows("/a/**/b").is_none());
+        let train = json!({"wagons": [{"chests": [{"items": [{"n": 1}, {"n": 2}]}, {"items": []}]}, {"chests": []}, {"chests": [{"items": [{"n": 3}]}]}]});
+        assert_eq!(nested_rows(&train, "/wagons/*/chests/*/items").unwrap().1, ["0/chests/0/items/0", "0/chests/0/items/1", "2/chests/0/items/0"]);
         assert_eq!(resolve(&root, "/heroes/=?side=-1/army/0/n"), "/heroes/1/army/0/n");
         assert!(root.pointer(&resolve(&root, "/heroes/=?side=5/army")).is_none());
     }

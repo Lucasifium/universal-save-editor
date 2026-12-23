@@ -1,0 +1,29 @@
+name = "Rise of the Tomb Raider"
+tab = "Lara"
+accent = [90, 150, 200]
+kind = "Rise of the Tomb Raider save"
+markers = ["/Lara/Skill points"]
+subtitle = '''save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, Byzantine coins, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.'''
+tiles = [
+    ["Level", "/Lara/Level"],
+    ["Skill points", "/Lara/Skill points"],
+    ["Play time", "/Lara/Play time"],
+    ["Completion %", "/Lara/Completion %"],
+]
+
+[[sections]]
+title = "Lara"
+rows = [
+    ["Experience", "/Lara/Experience"],
+    ["Skill points", "/Lara/Skill points"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
+
+[[lists]]
+title = "Materials"
+path = "/Materials"
+shape = "map"

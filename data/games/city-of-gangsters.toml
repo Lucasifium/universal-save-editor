@@ -1,0 +1,24 @@
+name = "City of Gangsters"
+tab = "Outfit"
+accent = [200, 160, 80]
+kind = "City of Gangsters save"
+markers = ["/Places/1/Place"]
+subtitle = '''savedata.sim.zip from %USERPROFILE%\AppData\LocalLow\SomaSim\City of Gangsters\saves. The cash and goods in your safehouse, cars and other buildings, and what each member of the crew can still do this turn. Close the game first.'''
+
+[[tables]]
+title = "Cash"
+path = "/Places"
+name = ["/Place"]
+cols = [["Cash", "/Cash"]]
+
+[[tables]]
+title = "Goods"
+path = "/Goods"
+name = ["/Item"]
+cols = [["Place", "/Place"], ["Amount", "/Amount"]]
+
+[[tables]]
+title = "Crew"
+path = "/Crew"
+name = ["/Name"]
+cols = [["Actions left", "/Actions left"], ["Moves left", "/Moves left"]]
