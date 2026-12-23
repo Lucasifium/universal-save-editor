@@ -63755,9 +63755,6 @@ Necromancer
 Diggers' souls
 = 挖掘者之魂
 
-Minions
-= 仆从
-
 Health (1 = full)
 = 生命值（1 为满）
 
@@ -63769,6 +63766,45 @@ Ice made
 
 Bottles (ml)
 = 酒瓶（毫升）
+
+A .fsav file from Documents\\Of Orcs and Men. Extra points add to the attributes a hero gets by levelling up: each point of endurance is 20 health. Close the game first.
+= 文档\Of Orcs and Men 中的 .fsav 文件。额外点数会加到英雄升级获得的属性上：每点耐力增加 20 点生命值。请先关闭游戏。
+
+Game screen: favor points, and for Arkail and Styx the experience, extra attribute points and skill points
+= 游戏界面：人情点数，以及 Arkail 和 Styx 的经验、额外属性点和技能点
+
+Favor points
+= 人情点数
+
+Extra strength
+= 额外力量
+
+Extra endurance
+= 额外耐力
+
+Extra agility
+= 额外敏捷
+
+Extra mind
+= 额外心智
+
+A gameNN.gam file, from the SAVEGAME folder of the game or Documents\\Anno 1602 History Edition. Also for 1602 A.D. Stocks are in tons. A city's warehouses take nothing more in while a stock is above what they hold. Close the game first.
+= 游戏 SAVEGAME 文件夹或 文档\Anno 1602 History Edition 中的 gameNN.gam 文件，也适用于 1602 A.D.。库存以吨为单位。库存超过城市仓库容量时，该货物不再入库。请先关闭游戏。
+
+Game screen: money, the goods in every city's warehouse, and the rivals' money and treaties
+= 游戏界面：金钱、每座城市仓库中的货物，以及对手的金钱和条约
+
+Wool
+= 羊毛
+
+Sugar cane
+= 甘蔗
+
+Cattle
+= 牲畜
+
+Tobacco products
+= 烟草制品
 
 Spices
 = 香料
@@ -63911,9 +63947,6 @@ Rack
 
 Immune
 = 免疫
-
-Fists
-= 徒手
 
 Thrown
 = 投掷武器
@@ -64327,6 +64360,39 @@ This save fits more than one game:
 
 These games keep their saves the same way. Pick the one you play.
 = 这些游戏的存档方式相同。请选择您玩的那个。
+
+Cocoa
+= 可可
+
+Peace with you
+= 与你的和平
+
+Trade with you
+= 与你的贸易
+
+Inhabitants
+= 居民
+
+Raw materials and weapons
+= 原料和武器
+
+MainData.dat, from Steam\\userdata\\<account>\\200170\\remote. The credits left for the shop are the ones earned less the ones spent. Close the game first, and turn off Steam Cloud for it before you copy an edited save back.
+= 来自 Steam\userdata\<account>\200170\remote 的 MainData.dat。商店可用点数等于已获得点数减去已花费点数。请先关闭游戏，并在把修改后的存档复制回去之前关闭该游戏的 Steam 云。
+
+Game screen: credits earned and spent, and the record of every worm
+= 游戏界面：已获得和已花费的点数，以及每只虫虫的战绩
+
+Credits earned
+= 已获得点数
+
+Enemies drowned
+= 淹死的敌人
+
+Most damage in a turn
+= 单回合最高伤害
+
+Crates collected
+= 收集的箱子
 
 # DuckTales: Remastered
 

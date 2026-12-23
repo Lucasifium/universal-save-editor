@@ -78,7 +78,13 @@ impl Backend for Text {
         let text = p.apply(&self.raw)?;
         Ok(match &self.outer {
             Some((file, _)) if text == self.raw => file.clone(),
-            Some((file, put)) => put(file, &text),
+            Some((file, put)) => {
+                let out = put(file, &text);
+                if out.is_empty() {
+                    return Err("The edited save could not be put back into its file".into());
+                }
+                out
+            }
             None => text,
         })
     }
