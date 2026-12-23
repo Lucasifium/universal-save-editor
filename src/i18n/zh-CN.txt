@@ -65345,8 +65345,8 @@ Shard slots
 DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, speed and throwing damage of every warrior. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id> 中的 DATA。每名战士的活力、速度和投掷伤害。请先关闭游戏。
 
-Game screen: vigour, strength, speed and throwing damage of every warrior
-= 游戏界面：每名战士的活力、力量、速度和投掷伤害
+Game screen: vigour, speed and throwing damage of every warrior
+= 游戏界面：每名战士的活力、速度和投掷伤害
 
 Warriors
 = 战士
