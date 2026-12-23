@@ -82,7 +82,9 @@ fn head(d: &[u8]) -> Option<Head> {
     if d.len() != REST + base {
         return None;
     }
-    let text = |at: usize, n: usize| std::str::from_utf8(&d[at..at + n]).ok().map(str::to_string);
+    // The game writes in wide letters; plain ones read better and mean the same.
+    let plain = |c: char| if ('！'..='～').contains(&c) { char::from_u32(c as u32 - 0xFEE0).unwrap_or(c) } else { c };
+    let text = |at: usize, n: usize| std::str::from_utf8(&d[at..at + n]).ok().map(|s| s.chars().map(plain).collect());
     let h = Head { name: text(4, first)?, model: text(first + 0x14, second)?, looks: first, base };
     let swords = (0..SWORDS.len()).all(|i| d[base + SWORD + i * SWORD_SIZE] <= 1);
     (swords && long(d, first + 8)? <= 1 && long(d, first + 12)? <= 5 && long(d, base + 0x38)? <= 2).then_some(h)
@@ -257,6 +259,7 @@ mod tests {
             let mut doc = parse(&d).unwrap();
             assert_eq!(doc.to_bytes().unwrap(), d);
             assert_eq!(doc.view["Status"]["Hearts"], 5);
+            assert_eq!(doc.view["Status"]["Name"], name.replace('Ｐ', "P"));
             for (p, v) in [("/Status/Gold", 777), ("/Status/Hearts", 18), ("/Items/Arrows/Count", 15), ("/Items/Elixir/Count", 4)] {
                 doc.set(p, v.into()).unwrap();
             }

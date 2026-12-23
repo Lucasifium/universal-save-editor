@@ -269,10 +269,11 @@ impl Layout {
     }
 }
 
-/// The game's letters are those of Windows for the languages of western Europe.
+/// The game's letters are those of Windows for the languages of western Europe, with the signs for
+/// male and female in place of two fractions.
 fn text(bytes: impl Iterator<Item = u8>) -> String {
     let b: Vec<u8> = bytes.take_while(|b| *b != 0).collect();
-    encoding_rs::WINDOWS_1252.decode_without_bom_handling(&b).0.into_owned()
+    encoding_rs::WINDOWS_1252.decode_without_bom_handling(&b).0.replace('½', "♂").replace('¾', "♀")
 }
 
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
