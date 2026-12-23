@@ -3,6 +3,23 @@
 ## Unreleased
 
 - Master of Magic, Might and Magic: World of Xeen, Sid Meier's Colonization, SimCity 2000, Imperialism II, Escape Velocity Nova and Star Wars: TIE Fighter: new screens.
+- FTL: Faster Than Light: the reactor, every system and crew skills. Your profile has a screen too, to unlock ships and their layouts.
+- WorldBox: world laws and ages, the traits of every creature, and every village's storage.
+- Travellers Rest: reputation, skill points, names and the calendar.
+- Slay the Spire 2: a screen for the run in progress, with gold, HP, deck, upgrades, relics and potions.
+- Kerbal Space Program: Space Center building levels, repairs, crew training and jobs, and bringing back lost kerbals.
+- Space Haven: the items in your ships' storage.
+- Thief Simulator: skills, and the tips and routines of every house.
+- Stranded Deep: crafting recipes.
+- Fallout Shelter: weapons, outfits and junk by name, what each dweller wears, crafting recipes, and the boxes waiting to be opened.
+- SnowRunner: a Maps tab to open garages, reveal watchtowers and collect hidden upgrades.
+- The Planet Crafter: every backpack item by name, and blueprints to unlock.
+- Car Mechanic Simulator 2021: repair your cars and parts in one click, set mileage and number plates, and unlock skills and garage upgrades. The 2018 game's upgrades.dat now has a screen too.
+- PC Building Simulator: clean and fix every part you own, and change rent and bills. Changing cash or kudos now reaches the career itself, where before only the number on the load screen changed.
+- House Flipper: every perk.
+- Tavern Master: train staff and guards, fill barrels and crates, and edit the winter and beach taverns.
+- Supermarket Simulator: store name, equipment, unpaid bills and rent.
+- BeamNG.drive: career skills and reputation.
 - Pokémon Colosseum and Pokémon XD: Gale of Darkness: new screens for money, the bag and every Pokémon in the party and the PC, with levels, moves, IVs, EVs and a Shadow Pokémon's heart gauge.
 - Animal Crossing: New Leaf: new screen for each resident's Bells, medals and items, turnip prices, native fruit and the villagers.
 - LEGO Batman: Legacy of the Dark Knight: current saves open on the game screen, with studs and WayneTech Chips.

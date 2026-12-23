@@ -397,16 +397,10 @@ pub(super) const WORLDBOX: Spec = Spec {
     accent: (92, 168, 96),
     kind: None,
     markers: &["/mapStats/id_unit", "/actors_data"],
-    subtitle: "A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger and ruler stats, and the first village's stored resources.",
+    subtitle: "A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger, ruler stats and traits, the world laws and ages, and what every village has stored.",
     tiles: &[("Population", "/mapStats/population"), ("Deaths", "/mapStats/deaths")],
     sections: &[],
-    lists: &[List {
-        title: "First village: stored resources",
-        path: "/cities/0/storage/savedResources",
-        shape: Shape::Array { id_key: "id", qty_keys: &["amount"], empty: &[] },
-        names: &[],
-        max: None,
-    }],
+    lists: &[],
     tables: &[Table {
         title: "Units",
         path: "/actors_data",
@@ -1440,14 +1434,23 @@ pub(super) const TRAVELLERS_REST: Spec = Spec {
     accent: (214, 150, 60),
     kind: Some(".NET BinaryFormatter (SaveData)"),
     markers: &["/money", "/ingredients", "/itemsInInventory"],
-    subtitle: tx("SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 copper = 1 silver, 100 silver = 1 gold). Items are shown by their game id."),
+    subtitle: tx("SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 copper = 1 silver, 100 silver = 1 gold). Items are shown by their game id. Close the game first."),
     tiles: &[(tx("Money (copper)"), "/money")],
     sections: &[Section {
         title: tx("Tavern"),
         rows: &[
             (tx("Money (copper)"), "/money"), ("Crafting room upgrades", "/craftingRoomUpgradeNumber"), (tx("Tavern floor upgrades"), "/tavernFloorUpgradeNumber"),
             (tx("Cellar upgrades"), "/cellarUpgradeNumber"), ("Halloween candles", "/halloweenCandlesNum"),
+            (tx("Tavern name"), "/characterSave/tavernName"), (tx("Reputation level"), "/tavernRep"), (tx("Reputation progress"), "/tavernProgress"),
         ],
+    }, Section {
+        title: "Character",
+        rows: &[
+            ("Name", "/characterSave/name"), (tx("Physical skill points"), "/skillPoints/physical"), (tx("Mental skill points"), "/skillPoints/mental"), (tx("Nature skill points"), "/skillPoints/nature"),
+        ],
+    }, Section {
+        title: tx("Calendar"),
+        rows: &[("Year", "/currentTime/year"), ("Week", "/currentTime/week"), ("Hour", "/currentTime/hour"), ("Minute", "/currentTime/min")],
     }],
     lists: &[
         List { title: tx("Inventory"), path: "/itemsInInventory", shape: Shape::Array { id_key: "/itemInstanceSave/itemID", qty_keys: &["stack"], empty: &[] }, names: &[], max: None },
