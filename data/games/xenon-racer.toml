@@ -22,3 +22,6 @@ path = "/CareerProgression"
 cols = [
     ["Locked", "/bLocked"],
 ]
+names = [
+    ["#", "Championship {0}"],
+]

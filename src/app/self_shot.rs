@@ -15,7 +15,7 @@ pub(super) static SHOT_TABS: std::sync::atomic::AtomicUsize = std::sync::atomic:
 /// With SAVE_EDITOR_SHOT_ALL set, it goes through every tab of the game screen first and
 /// writes file.0.png, file.1.png and so on.
 #[cfg(not(target_os = "android"))]
-pub(super) fn self_shot(ctx: &egui::Context) {
+pub(super) fn self_shot(ctx: &egui::Context, loading: bool) {
     use std::sync::atomic::{AtomicBool, Ordering};
     static ASKED: AtomicBool = AtomicBool::new(false);
     let Some(out) = std::env::var_os("SAVE_EDITOR_SHOT") else { return };
@@ -40,6 +40,10 @@ pub(super) fn self_shot(ctx: &egui::Context) {
         }
     }
     let after: f64 = std::env::var("SAVE_EDITOR_SHOT_AFTER").ok().and_then(|s| s.parse().ok()).unwrap_or(4.0);
+    if loading {
+        // A save still being opened is not ready for its picture.
+        ctx.data_mut(|d| d.insert_temp(next, ctx_time + 1.0));
+    }
     let after = ctx.data(|d| d.get_temp::<f64>(next)).unwrap_or(after);
     if ctx_time > after && !ASKED.swap(true, Ordering::SeqCst) {
         ctx.send_viewport_cmd(egui::ViewportCommand::Screenshot);

@@ -111,11 +111,24 @@ fn group(id: &str) -> Option<&'static str> {
     }
 }
 
-/// `mat-leather-scraps-a-t2` of rarity 1: "Leather Scraps A T2 (uncommon)".
+/// `mat-leather-scraps-a-t2` of rarity 1: "Leather Scraps A, tier 2 (uncommon)". The number of an
+/// item's variant is shown from the second on, and a flask for the whole party says so.
 fn label(id: &str, rarity: usize) -> Option<String> {
+    let rarity = RARITIES.get(rarity)?;
     let id = id.strip_prefix("mat-").unwrap_or(id);
-    let words: Vec<String> = id.split('-').filter_map(|w| Some(w.chars().next()?.to_uppercase().chain(w.chars().skip(1)).collect())).collect();
-    Some(format!("{} ({})", words.join(" "), RARITIES.get(rarity)?))
+    let (mut words, mut tier, mut group) = (vec![], None, false);
+    for w in id.split('-') {
+        match w {
+            "" | "01" => {}
+            "group" => group = true,
+            _ if w == *rarity => {}
+            _ if w.strip_prefix('t').is_some_and(|n| n.parse::<u8>().is_ok()) => tier = w.strip_prefix('t'),
+            _ => words.push(w.trim_start_matches('0').chars().take(1).flat_map(char::to_uppercase).chain(w.trim_start_matches('0').chars().skip(1)).collect::<String>()),
+        }
+    }
+    let tier = tier.map(|t| format!(", tier {t}")).unwrap_or_default();
+    let group = if group { ", whole party" } else { "" };
+    Some(format!("{}{tier}{group} ({rarity})", words.join(" ")))
 }
 
 fn hero(id: &str) -> &str {
@@ -229,10 +242,10 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view.pointer("/Heroes/Illaoi").unwrap(), 12);
-        assert_eq!(doc.view.pointer("/Materials/Parts T1 (common) 2").unwrap().as_u64().unwrap() + doc.view.pointer("/Materials/Parts T1 (common)").unwrap().as_u64().unwrap(), 43);
+        assert_eq!(doc.view.pointer("/Materials/Parts, tier 1 (common) 2").unwrap().as_u64().unwrap() + doc.view.pointer("/Materials/Parts, tier 1 (common)").unwrap().as_u64().unwrap(), 43);
         doc.set("/Party/Gold", 77_777.into()).unwrap();
         doc.set("/Party/Shadow coins", 900.into()).unwrap();
-        doc.set("/Consumables/Flask Mana T2 01 (uncommon)", 50.into()).unwrap();
+        doc.set("/Consumables/Flask Mana, tier 2 (uncommon)", 50.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.last().copied().unwrap(), sum(&out[..SIZE - 1]));
         assert_eq!(parse(&out).unwrap().view, doc.view);

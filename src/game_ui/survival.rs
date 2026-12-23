@@ -128,7 +128,7 @@ pub fn wasteland3(ui: &mut Ui, cx: &mut GameCtx) {
         panel(ui, "Story values", |ui| {
             super::screens2::story_guard(ui, |ui| {
                 egui::CollapsingHeader::new(crate::i18n::trf("{0} quest and tutorial records", &[&story.len()])).id_salt("w3_story").show(ui, |ui| {
-                    let q = filter(ui, "w3_story", "name");
+                    let q = filter(ui, "w3_story", tr("Type to filter…"));
                     for k in story {
                         if q.is_empty() || k.to_lowercase().contains(&q.to_lowercase()) {
                             cx.row_fixed(ui, &k, &join("/Story values", &k), 380.0, 70.0);
@@ -225,8 +225,10 @@ pub fn valheim(ui: &mut Ui, cx: &mut GameCtx) {
     if !skills.is_empty() {
         panel(ui, "Skills", |ui| {
             columns(ui, 300.0, skills.len(), |ui, i| {
+                // "Run" alone is translated as a playthrough elsewhere.
+                let name = if skills[i] == "Run" { tr("Running") } else { &skills[i] };
                 // cap: skill levels run 0 to 100 (note below the list)
-                cx.capped_attribute(ui, &skills[i], &join("/Skills", &skills[i]), 100.0, accent);
+                cx.capped_attribute(ui, name, &join("/Skills", &skills[i]), 100.0, accent);
             });
             ui.weak(tr("Skill levels go from 0 to 100."));
         });
@@ -412,6 +414,7 @@ fn valheim_unlocks(ui: &mut Ui, cx: &mut GameCtx) {
                 let base = join("/Unlock", key);
                 let Some(missing) = cx.int(&join(&base, "Missing")) else { continue };
                 ui.vertical(|ui| {
+                    ui.style_mut().wrap_mode = Some(egui::TextWrapMode::Extend);
                     ui.label(&**title); // i18n-ok: already translated
                     ui.weak(trf("{0} known, {1} not yet", &[&cx.int(&join("/Progress", known)).unwrap_or(0), &missing]));
                 });

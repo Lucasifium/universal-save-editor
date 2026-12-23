@@ -6,6 +6,19 @@
 - The game list can be grouped by series or genre.
 - When a save fits more than one game, you can switch between their screens.
 - Find my game's saves also looks where Unreal, Ren'Py and Flash games save on Linux and macOS, in games installed inside Wine and Proton prefixes, and in the folder Windows uses for old games installed under Program Files.
+- Baldur's Gate, Baldur's Gate II and Icewind Dale: the original releases now have their own places in the games list.
+- Crash Bandicoot N. Sane Trilogy: new screen for lives in all three games, and for gems, relics and super powers in Crash 3.
+- The Evil Within 2: new screen for gel, weapon parts, crafting materials and ammo.
+- Lost Planet 3: new screen for T-Energy and ammo.
+- Codename: Panzers, Phase Two: new screen for prestige and the experience of your units.
+- Codename: Panzers, Phase One: new screen for prestige and the experience of your units.
+- The Lord of the Rings: The Battle for Middle-earth: new screen for the level, experience and kills of your campaign armies.
+- Ghost Master: new screen for gold plasm, open hauntings and scores.
+- The Bureau: XCOM Declassified: new screen for the experience and kills of every agent.
+- Mount & Blade (2008): new screen for gold, experience, attributes, skills, companions and troops.
+- Mount & Blade: Warband: saves with captured lords among the prisoners open.
+- Arcanum: new screen for gold, experience, attributes, skills, magick and technology.
+- F.E.A.R., Extraction Point and Perseus Mandate: new screen for health, armor, slow motion, medkits and ammo.
 - WEBFISHING: tick the lures, bait, clothes, looks and titles you own.
 - Neon White: medals, gifts and best times for every level and side quest, plus missions and level rushes.
 - My Time at Sandrock: knowledge points and friendships.
@@ -208,6 +221,8 @@
 - Star Wars Jedi Knight: Dark Forces II, Mysteries of the Sith, Carmageddon, X-Blades and Painkiller: Overdose: new screens.
 - Dark Envoy and Bombshell: new screens.
 - New look: dark navy panels with gold headings, square corners and the Nunito Sans typeface. The light theme follows the same style.
+- Many game screens read better: items and characters have proper names instead of internal ones, yes/no values are switches, and squeezed or stray columns are fixed. Among them are The Sims 2, Warriors All-Stars, S.T.A.L.K.E.R., Escape from Tarkov single player, Torchlight III, Slime Rancher, Tooth and Tail, Voidtrain and Valheim.
+- Warhammer 40,000: Rogue Trader saves open on their own screen again.
 - Elden Ring: change equipped weapons, ammunition, armor and talismans, and hand in the Shadow of the Erdtree bell bearings. Characters last saved on an early patch can now be given weapons, armor and Ashes of War too.
 - Dark Souls: pick which bonfires you can warp to. In Dark Souls Remastered you can also change your attuned spells.
 - Dark Souls II: Scholar of the First Sin: light any bonfire, DLC included.
