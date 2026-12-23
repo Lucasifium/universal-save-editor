@@ -1114,6 +1114,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if bugfables::looks(d) {
+        if let Ok(t) = bugfables::parse(d) {
+            return Some(t);
+        }
+    }
     if lotd::looks(d) {
         if let Ok(t) = lotd::parse(d) {
             return Some(t);
@@ -3344,7 +3349,7 @@ pub fn parse_aurora(d: &[u8], path: Option<&std::path::Path>) -> Option<TreeDoc>
         return sdtd::parse(d, path).ok();
     }
     if xcomdat::looks(d, path) {
-        return xcomdat::parse(d).ok();
+        return xcomdat::parse(d, path).ok();
     }
     None
 }
