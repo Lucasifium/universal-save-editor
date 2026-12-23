@@ -1,0 +1,31 @@
+name = "Divinity II: Developer's Cut"
+tab = "Hero"
+accent = [170, 70, 50]
+kind = "Divinity II save"
+markers = ["/Hero/Gold", "/Attributes"]
+subtitle = '''savegame<NN>.dxg from the Savegames folder. Gold, experience, unspent points and attributes. Close the game first.'''
+tiles = [
+    ["Level", "/Hero/Level"],
+    ["Gold", "/Hero/Gold"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Gold", "/Hero/Gold"],
+    ["Experience", "/Hero/Experience"],
+    ["Experience debt", "/Hero/Experience debt"],
+    ["Unspent attribute points", "/Hero/Unspent attribute points"],
+    ["Unspent skill points", "/Hero/Unspent skill points"],
+    ["Unspent dragon skill points", "/Hero/Unspent dragon skill points"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Vitality", "/Attributes/Vitality"],
+    ["Spirit", "/Attributes/Spirit"],
+    ["Strength", "/Attributes/Strength"],
+    ["Dexterity", "/Attributes/Dexterity"],
+    ["Intelligence", "/Attributes/Intelligence"],
+]

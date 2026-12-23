@@ -1,0 +1,459 @@
+//! Resident Evil 2 and Resident Evil 3: Nemesis for the PlayStation (Biohazard 2 and Last Escape in
+//! Japan): one 8 KiB block per save, without a checksum.
+//!
+//! Every item is four bytes: what it is, how many (255 never runs out), how it is drawn, and zero.
+//! Resident Evil 2 draws its big weapons over two inventory slots, marked 1 and 2, or 3 in the item
+//! box. Resident Evil 3 keeps the colour of the number there.
+//!
+//! Item numbers after the lists on almarsguides.com, checked against public saves.
+
+use super::fields::{Builder, Checksum, Kind};
+use super::ps1::{is_save, title};
+use serde_json::Value;
+use crate::tree::TreeDoc;
+
+pub const RE2: &str = "Resident Evil 2 (PlayStation) save";
+pub const RE3: &str = "Resident Evil 3: Nemesis (PlayStation) save";
+const BOX: usize = 64;
+
+fn u16_at(d: &[u8], at: usize) -> u16 {
+    u16::from_le_bytes([d[at], d[at + 1]])
+}
+
+fn starts(d: &[u8], names: [&str; 2]) -> bool {
+    is_save(d, 1) && names.iter().any(|n| title(d).starts_with(n))
+}
+
+fn name_of(items: &[(u8, &str)], id: u8) -> Option<String> {
+    items.iter().find(|(i, _)| *i == id).map(|(_, n)| n.to_string())
+}
+
+fn picks(items: &[(u8, &str)], leave: &[u8]) -> Vec<(String, u64)> {
+    items.iter().filter(|(i, _)| !leave.contains(i)).map(|(i, n)| (n.to_string(), u64::from(*i))).collect()
+}
+
+const HEALTH_2: usize = 0x21A;
+const BAG_2: usize = 0x598;
+const BOX_2: usize = 0x5C4;
+/// Weapons that take two slots.
+const BIG: [u8; 5] = [0x0E, 0x0F, 0x10, 0x11, 0x12];
+
+pub fn looks_2(d: &[u8]) -> bool {
+    starts(d, ["RE2", "BIO2"]) && (1..=400).contains(&u16_at(d, HEALTH_2)) && d[BAG_2..BOX_2 + 4 * BOX].chunks(4).all(|x| x[0] <= 0x66 && x[2] <= 3 && x[3] == 0)
+}
+
+pub fn parse_2(d: &[u8]) -> Result<TreeDoc, String> {
+    if !looks_2(d) {
+        return Err("not a Resident Evil 2 save".into());
+    }
+    let mut b = Builder::new(d);
+    b.info(&["Info", "Save title"], title(d));
+    b.ranged(&["General", "Health"], HEALTH_2, Kind::U16, 1, i64::from(u16_at(d, HEALTH_2).max(200)));
+    let items = picks(ITEMS_2, &BIG);
+    // The side pack and the personal item keep an item, so that their slots stay.
+    let kept: Vec<_> = items.iter().filter(|(_, id)| *id != 0).cloned().collect();
+    let mut were = vec![];
+    for (list, at, n) in [("Inventory", BAG_2, 11), ("Item box", BOX_2, BOX)] {
+        for i in 0..n {
+            let (o, x) = (at + 4 * i, &d[at + 4 * i..at + 4 * i + 4]);
+            // The second half of a big weapon follows the first, and the slots of the side pack may
+            // not be there yet.
+            let extra = list == "Inventory" && i >= 8;
+            if x[2] == 2 || extra && x[0] == 0 {
+                continue;
+            }
+            let slot = if list == "Inventory" && i == 10 { "Personal item".to_string() } else { format!("Slot {}", i + 1) };
+            if x[2] == 0 {
+                b.pick(&[list, &slot, "Item"], o, Kind::U8, if extra { &kept } else { &items });
+                were.push((format!("/{list}/{slot}"), name_of(ITEMS_2, x[0]), x[1]));
+            } else {
+                b.info(&[list, &slot, "Item"], name_of(ITEMS_2, x[0]).unwrap_or_else(|| x[0].to_string()));
+            }
+            if slot != "Personal item" {
+                b.ranged(&[list, &slot, "Quantity"], o + 1, Kind::U8, 0, 255);
+            }
+        }
+    }
+    b.becomes(move |view| settled(view, &were));
+    Ok(b.finish(RE2, Checksum::Touched(fix_2)).with_note(crate::i18n::tx("Close the emulator first. A quantity of 255 never runs out.")))
+}
+
+fn fix_2(d: &mut Vec<u8>, touched: &[usize]) {
+    for o in (BAG_2..BOX_2 + 4 * BOX).step_by(4) {
+        settle(d, o, touched);
+        if d[o + 2] == 1 && d[o + 4] == d[o] && d[o + 6] == 2 && touched.contains(&(o + 1)) {
+            d[o + 5] = d[o + 1];
+        }
+    }
+}
+
+/// A slot whose item was changed: nothing is left of an emptied one, and a new item is there once.
+fn settle(d: &mut [u8], o: usize, touched: &[usize]) -> bool {
+    let changed = touched.contains(&o);
+    if (changed || touched.contains(&(o + 1))) && d[o] == 0 {
+        d[o..o + 4].fill(0);
+    } else if changed && d[o + 1] == 0 {
+        d[o + 1] = 1;
+    }
+    changed
+}
+
+/// What the slots read back as after `settle`; `were` holds each slot with its item
+/// and quantity before.
+fn settled(view: &Value, were: &[(String, Option<String>, u8)]) -> Value {
+    let mut out = view.clone();
+    for (slot, was, count) in were {
+        let Some(slot) = out.pointer_mut(slot) else { continue };
+        let Some(item) = slot["Item"].as_str() else { continue };
+        let changed = Some(item) != was.as_deref();
+        if item == "-" && (changed || slot["Quantity"] != *count) {
+            slot["Quantity"] = 0.into();
+        } else if item != "-" && changed && slot["Quantity"] == 0 {
+            slot["Quantity"] = 1.into();
+        }
+    }
+    out
+}
+
+const HEALTH_3: usize = 0x214;
+/// The inventory of Jill and of Carlos; each item box comes behind the ten slots.
+const BAGS_3: [(&str, usize); 2] = [("Jill", 0x40C), ("Carlos", 0x54C)];
+const SLOTS_3: usize = 10;
+/// How many inventory slots there are, counted from the inventory.
+const COUNT_3: usize = 0x12A;
+
+pub fn looks_3(d: &[u8]) -> bool {
+    starts(d, ["RE3", "BIO3"])
+        && (1..=200).contains(&u16_at(d, HEALTH_3))
+        && BAGS_3.iter().all(|(_, at)| [8, 10].contains(&d[at + COUNT_3]) && d[*at..at + 4 * (SLOTS_3 + BOX)].chunks(4).all(|x| x[0] <= 0x85))
+}
+
+pub fn parse_3(d: &[u8]) -> Result<TreeDoc, String> {
+    if !looks_3(d) {
+        return Err("not a Resident Evil 3 save".into());
+    }
+    let mut b = Builder::new(d);
+    b.info(&["Info", "Save title"], title(d));
+    b.ranged(&["General", "Health"], HEALTH_3, Kind::U16, 1, 200);
+    let items = picks(ITEMS_3, &[]);
+    let mut were = vec![];
+    for (who, bag) in BAGS_3 {
+        let count = usize::from(d[bag + COUNT_3]);
+        for (list, at, n) in [("Inventory", bag, count), ("Item box", bag + 4 * SLOTS_3, BOX)] {
+            for i in 0..n {
+                let slot = format!("Slot {}", i + 1);
+                b.pick(&[who, list, &slot, "Item"], at + 4 * i, Kind::U8, &items);
+                were.push((format!("/{who}/{list}/{slot}"), name_of(ITEMS_3, d[at + 4 * i]), d[at + 4 * i + 1]));
+                b.ranged(&[who, list, &slot, "Quantity"], at + 4 * i + 1, Kind::U8, 0, 255);
+            }
+        }
+    }
+    b.becomes(move |view| settled(view, &were));
+    Ok(b.finish(RE3, Checksum::Touched(fix_3)).with_note(crate::i18n::tx("Close the emulator first. A quantity of 255 never runs out.")))
+}
+
+fn fix_3(d: &mut Vec<u8>, touched: &[usize]) {
+    for (_, bag) in BAGS_3 {
+        for o in (bag..bag + 4 * (SLOTS_3 + BOX)).step_by(4) {
+            if settle(d, o, touched) {
+                d[o + 2] = number_colour(d[o]);
+                d[o + 3] = 0;
+            }
+        }
+    }
+}
+
+/// How Resident Evil 3 draws the number of an item (0 = no number).
+fn number_colour(id: u8) -> u8 {
+    match id {
+        0x02..=0x06 | 0x0A..=0x0D | 0x10 | 0x18 | 0x2A => 1,
+        0x07 | 0x19 | 0x1E | 0x1F => 5,
+        0x08 | 0x1A => 9,
+        0x09 | 0x15..=0x17 | 0x1B | 0x1C | 0x81 => 13,
+        0x11..=0x14 => 7,
+        0x1D => 14,
+        0x0E | 0x0F => 22,
+        _ => 0,
+    }
+}
+
+const ITEMS_2: &[(u8, &str)] = &[
+    (0x00, "-"),
+    (0x01, "Knife"),
+    (0x02, "Handgun (Leon)"),
+    (0x03, "Handgun (Claire)"),
+    (0x04, "Custom Handgun"),
+    (0x05, "Magnum"),
+    (0x06, "Custom Magnum"),
+    (0x07, "Shotgun"),
+    (0x08, "Custom Shotgun"),
+    (0x09, "Grenade Launcher (Grenade Rounds)"),
+    (0x0A, "Grenade Launcher (Flame Rounds)"),
+    (0x0B, "Grenade Launcher (Acid Rounds)"),
+    (0x0C, "Bowgun"),
+    (0x0D, "Colt S.A.A."),
+    (0x0E, "Spark Shot"),
+    (0x0F, "Sub Machine Gun"),
+    (0x10, "Flamethrower"),
+    (0x11, "Rocket Launcher"),
+    (0x12, "Gatling Gun"),
+    (0x14, "Handgun Bullets"),
+    (0x15, "Shotgun Shells"),
+    (0x16, "Magnum Bullets"),
+    (0x17, "Flamethrower Fuel"),
+    (0x18, "Grenade Rounds"),
+    (0x19, "Flame Rounds"),
+    (0x1A, "Acid Rounds"),
+    (0x1B, "Machine Gun Bullets"),
+    (0x1C, "Spark Shot Bullets"),
+    (0x1D, "Bowgun Bolts"),
+    (0x1E, "Ink Ribbon"),
+    (0x1F, "Small Key"),
+    (0x20, "Handgun Parts"),
+    (0x21, "Magnum Parts"),
+    (0x22, "Shotgun Parts"),
+    (0x23, "First Aid Spray"),
+    (0x24, "Chemical FR-W09"),
+    (0x25, "Chemical AC-W24"),
+    (0x26, "Green Herb"),
+    (0x27, "Red Herb"),
+    (0x28, "Blue Herb"),
+    (0x29, "Mixed Herbs (G+G)"),
+    (0x2A, "Mixed Herbs (R+G)"),
+    (0x2B, "Mixed Herbs (B+G)"),
+    (0x2C, "Mixed Herbs (G+G+G)"),
+    (0x2D, "Mixed Herbs (G+G+B)"),
+    (0x2E, "Mixed Herbs (R+G+B)"),
+    (0x2F, "Lighter"),
+    (0x30, "Lockpick"),
+    (0x31, "Picture (Sherry)"),
+    (0x32, "Valve Handle"),
+    (0x33, "Red Jewel"),
+    (0x34, "Red Card Key"),
+    (0x35, "Blue Card Key"),
+    (0x36, "Serpent Stone"),
+    (0x37, "Jaguar Stone"),
+    (0x38, "Blue Stone (left half)"),
+    (0x39, "Blue Stone (right half)"),
+    (0x3A, "Eagle Stone"),
+    (0x3B, "Bishop Plug"),
+    (0x3C, "Rook Plug"),
+    (0x3D, "Knight Plug"),
+    (0x3E, "King Plug"),
+    (0x3F, "Weapon Box Key"),
+    (0x40, "Detonator"),
+    (0x41, "Plastic Bomb"),
+    (0x42, "Bomb and Detonator"),
+    (0x43, "Crank"),
+    (0x44, "Film A"),
+    (0x45, "Film B"),
+    (0x46, "Film C"),
+    (0x47, "Unicorn Medal"),
+    (0x48, "Eagle Medal"),
+    (0x49, "Wolf Medal"),
+    (0x4A, "Cogwheel"),
+    (0x4B, "Manhole Opener"),
+    (0x4C, "Main Fuse"),
+    (0x4D, "Fuse Case"),
+    (0x4E, "Vaccine"),
+    (0x4F, "Vaccine Cartridge"),
+    (0x50, "Film D"),
+    (0x51, "Base Vaccine"),
+    (0x52, "G-Virus"),
+    (0x53, "Special Key"),
+    (0x54, "Joint S Plug"),
+    (0x55, "Joint N Plug"),
+    (0x56, "Cord"),
+    (0x57, "Film"),
+    (0x58, "Cabin Key"),
+    (0x59, "Precinct Key (blue)"),
+    (0x5A, "Precinct Key (red)"),
+    (0x5B, "Precinct Key"),
+    (0x5C, "Precinct Key (green)"),
+    (0x5D, "Control Panel Key (red)"),
+    (0x5E, "Control Panel Key (yellow)"),
+    (0x5F, "Power Room Key"),
+    (0x60, "MO Disk"),
+    (0x61, "Lab Card Key"),
+    (0x62, "Master Key"),
+    (0x63, "Platform Key"),
+];
+
+const ITEMS_3: &[(u8, &str)] = &[
+    (0x00, "-"),
+    (0x01, "Combat Knife"),
+    (0x02, "Merc's Handgun"),
+    (0x03, "Handgun"),
+    (0x04, "Shotgun"),
+    (0x05, "Magnum"),
+    (0x06, "Grenade Launcher (Grenade Rounds)"),
+    (0x07, "Grenade Launcher (Flame Rounds)"),
+    (0x08, "Grenade Launcher (Acid Rounds)"),
+    (0x09, "Grenade Launcher (Freeze Rounds)"),
+    (0x0A, "Rocket Launcher"),
+    (0x0B, "Gatling Gun"),
+    (0x0C, "Mine Thrower"),
+    (0x0D, "Eagle 6.0"),
+    (0x0E, "Assault Rifle (manual)"),
+    (0x0F, "Assault Rifle"),
+    (0x10, "Western Custom"),
+    (0x11, "Sigpro E"),
+    (0x12, "M92F E"),
+    (0x13, "Benelli M3S E"),
+    (0x14, "Mine Thrower E"),
+    (0x15, "Handgun Bullets"),
+    (0x16, "Magnum Bullets"),
+    (0x17, "Shotgun Shells"),
+    (0x18, "Grenade Rounds"),
+    (0x19, "Flame Rounds"),
+    (0x1A, "Acid Rounds"),
+    (0x1B, "Freeze Rounds"),
+    (0x1C, "Mine Thrower Rounds"),
+    (0x1D, "Assault Rifle Bullets"),
+    (0x1E, "Enhanced Handgun Bullets"),
+    (0x1F, "Enhanced Shotgun Shells"),
+    (0x20, "First Aid Spray"),
+    (0x21, "Green Herb"),
+    (0x22, "Blue Herb"),
+    (0x23, "Red Herb"),
+    (0x24, "Mixed Herbs (G+G)"),
+    (0x25, "Mixed Herbs (G+B)"),
+    (0x26, "Mixed Herbs (G+R)"),
+    (0x27, "Mixed Herbs (G+G+G)"),
+    (0x28, "Mixed Herbs (G+G+B)"),
+    (0x29, "Mixed Herbs (G+R+B)"),
+    (0x2A, "First Aid Spray Box"),
+    (0x2B, "Square Crank"),
+    (0x2F, "S.T.A.R.S. Card (Jill)"),
+    (0x31, "Battery"),
+    (0x32, "Fire Hook"),
+    (0x33, "Power Cable"),
+    (0x34, "Fuse"),
+    (0x36, "Oil Additive"),
+    (0x37, "Card Case"),
+    (0x38, "S.T.A.R.S. Card (Brad)"),
+    (0x39, "Machine Oil"),
+    (0x3A, "Mixed Oil"),
+    (0x3C, "Wrench"),
+    (0x3D, "Iron Pipe"),
+    (0x3F, "Fire Hose"),
+    (0x40, "Tape Recorder"),
+    (0x41, "Lighter Oil"),
+    (0x42, "Lighter (empty)"),
+    (0x43, "Lighter"),
+    (0x44, "Green Gem"),
+    (0x45, "Blue Gem"),
+    (0x46, "Amber Ball"),
+    (0x47, "Obsidian Ball"),
+    (0x48, "Crystal Ball"),
+    (0x4C, "Gold Gear"),
+    (0x4D, "Silver Gear"),
+    (0x4E, "Chronos Gear"),
+    (0x4F, "Bronze Book"),
+    (0x50, "Bronze Compass"),
+    (0x51, "Vaccine Medium"),
+    (0x52, "Vaccine Base"),
+    (0x55, "Vaccine"),
+    (0x58, "Medium Base"),
+    (0x59, "Eagle Parts A"),
+    (0x5A, "Eagle Parts B"),
+    (0x5B, "M37 Parts A"),
+    (0x5C, "M37 Parts B"),
+    (0x5E, "Chronos Chain"),
+    (0x5F, "Rusted Crank"),
+    (0x60, "Card Key"),
+    (0x61, "Gun Powder A"),
+    (0x62, "Gun Powder B"),
+    (0x63, "Gun Powder C"),
+    (0x64, "Gun Powder AA"),
+    (0x65, "Gun Powder BB"),
+    (0x66, "Gun Powder AC"),
+    (0x67, "Gun Powder BC"),
+    (0x68, "Gun Powder CC"),
+    (0x69, "Gun Powder AAA"),
+    (0x6A, "Gun Powder AAB"),
+    (0x6B, "Gun Powder BBA"),
+    (0x6C, "Gun Powder BBB"),
+    (0x6D, "Gun Powder CCC"),
+    (0x6E, "Infinite Bullets"),
+    (0x6F, "Water Sample"),
+    (0x70, "System Disk"),
+    (0x72, "Lockpick"),
+    (0x73, "Warehouse Key"),
+    (0x74, "Sickroom Key"),
+    (0x75, "Emblem Key"),
+    (0x77, "Clock Tower Key (bezel)"),
+    (0x78, "Clock Tower Key (winder)"),
+    (0x79, "Chronos Key"),
+    (0x7B, "Park Key (main gate)"),
+    (0x7C, "Park Key (graveyard)"),
+    (0x7D, "Park Key (rear gate)"),
+    (0x7E, "Facility Key"),
+    (0x7F, "Facility Key (with barcode)"),
+    (0x80, "Boutique Key"),
+    (0x81, "Ink Ribbon"),
+    (0x82, "Reloading Tool"),
+];
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn blank(name: &str) -> Vec<u8> {
+        let mut d = vec![0u8; 0x2000];
+        d[..4].copy_from_slice(b"SC\x11\x01");
+        d[4..4 + name.len()].copy_from_slice(name.as_bytes());
+        d
+    }
+
+    /// The written file, which has to read back as the screen says.
+    fn saved(doc: &TreeDoc, parse: fn(&[u8]) -> Result<TreeDoc, String>) -> Vec<u8> {
+        let out = doc.to_bytes().unwrap();
+        assert!(doc.agrees_with(&parse(&out).unwrap()));
+        out
+    }
+
+    #[test]
+    fn resident_evil_2() {
+        let mut d = blank("RE2   1.LeonB");
+        d[HEALTH_2] = 129;
+        d[BAG_2..BAG_2 + 12].copy_from_slice(&[0x0F, 100, 1, 0, 0x0F, 100, 2, 0, 0x14, 30, 0, 0]);
+        assert!(looks_2(&d) && !looks_3(&d));
+        let mut doc = parse_2(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        assert_eq!(doc.view.pointer("/Inventory/Slot 1/Item").and_then(|v| v.as_str()), Some("Sub Machine Gun"));
+        assert!(doc.view.pointer("/Inventory/Slot 2").is_none() && doc.view.pointer("/Inventory/Slot 9").is_none());
+        doc.set("/Inventory/Slot 1/Quantity", 255.into()).unwrap();
+        doc.set("/Inventory/Slot 3/Item", "-".into()).unwrap();
+        doc.set("/Item box/Slot 5/Item", "First Aid Spray".into()).unwrap();
+        assert!(doc.set("/Item box/Slot 5/Item", "Gatling Gun".into()).is_err());
+        let out = saved(&doc, parse_2);
+        assert_eq!(out[BAG_2..BAG_2 + 12], [0x0F, 255, 1, 0, 0x0F, 255, 2, 0, 0, 0, 0, 0]);
+        assert_eq!(out[BOX_2 + 16..BOX_2 + 20], [0x23, 1, 0, 0]);
+    }
+
+    #[test]
+    fn resident_evil_3() {
+        let mut d = blank("RE3  1.");
+        d[HEALTH_3] = 200;
+        for (_, bag) in BAGS_3 {
+            d[bag + COUNT_3] = 8;
+        }
+        assert!(looks_3(&d) && !looks_2(&d));
+        let mut doc = parse_3(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        assert!(doc.view.pointer("/Jill/Inventory/Slot 9").is_none());
+        doc.set("/Carlos/Inventory/Slot 2/Item", "Freeze Rounds".into()).unwrap();
+        doc.set("/Carlos/Inventory/Slot 2/Quantity", 60.into()).unwrap();
+        let at = BAGS_3[1].1 + 4;
+        assert_eq!(saved(&doc, parse_3)[at..at + 4], [0x1B, 60, 13, 0]);
+        doc.set("/Carlos/Inventory/Slot 2/Item", "-".into()).unwrap();
+        doc.set("/Jill/Item box/Slot 1/Item", "Freeze Rounds".into()).unwrap();
+        let out = saved(&doc, parse_3);
+        assert_eq!(out[at..at + 4], [0; 4]);
+        assert_eq!(out[BAGS_3[0].1 + 40..][..4], [0x1B, 1, 13, 0]);
+        let mut doc = parse_3(&out).unwrap();
+        doc.set("/Jill/Item box/Slot 1/Item", "-".into()).unwrap();
+        saved(&doc, parse_3);
+    }
+}

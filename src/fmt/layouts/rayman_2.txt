@@ -1,0 +1,136 @@
+@levels|3=The Woods of Light|10=The Fairy Glade|12=The Iron Mountains|15=The Bayou|20=The Walk of Life|25=The Marshes of Awakening|40=The Top of the World|45=Whale Bay|55=The Menhir Hills|80=The Precipice|95=The Sanctuary of Rock and Lava|105=Beneath the Sanctuary of Rock and Lava|115=The Walk of Power|118=Tomb of the Ancients|130=The Echoing Caves|135=The Cave of Bad Dreams|140=The Prison Ship|145=The Crow's Nest|160=The Sanctuary of Water and Ice|195=The Sanctuary of Stone and Fire|210=The Canopy
+#Slot|100|3
+General>Current Level|e|u8|@levels
+General>Power Fists|62|u8:1:2|0..3
+Levels>The Hall of Doors|4d|b4
+Levels>The Woods of Light|63|b7
+Levels>The Fairy Glade|62|b0
+Levels>The Marshes of Awakening|62|b3
+Levels>The Cave of Bad Dreams|62|b5
+Levels>The Bayou|62|b6
+Levels>The Walk of Life|61|b0
+Levels>The Sanctuary of Water and Ice|61|b1
+Levels>The Menhir Hills|61|b3
+Levels>The Canopy|61|b7
+Levels>Whale Bay|60|b2
+Levels>The Sanctuary of Stone and Fire|60|b4
+Levels>The Echoing Caves|61|b6
+Levels>The Precipice|5f|b0
+Levels>The Top of the World|5f|b3
+Levels>The Sanctuary of Rock and Lava|5f|b5
+Levels>The Walk of Power|5f|b7
+Levels>Beneath the Sanctuary of Rock and Lava|5e|b0
+Levels>Tomb of the Ancients|5d|b6
+Levels>The Iron Mountains|5e|b7
+Levels>The Prison Ship|5d|b1
+Levels>The Crow's Nest|5d|b4
+Masks of Polokus>Mask 1|50|b7
+Masks of Polokus>Mask 2|4f|b0
+Masks of Polokus>Mask 3|4f|b1
+Masks of Polokus>Mask 4|4f|b2
+Silver Lums>Purple Lum Swinging|52|b6
+Silver Lums>Magic Fist Upgrade|4c|b6
+Cages>The Woods of Light - Above a grate|72|b7
+Cages>The Woods of Light - At the end of the level|71|b0
+Cages>The Fairy Glade - Underwater, near the entrance|71|b1
+Cages>The Fairy Glade - Near the entrance grate switch|71|b2
+Cages>The Fairy Glade - On the lilypad area|71|b4
+Cages>The Fairy Glade - Behind a breakable door|71|b5
+Cages>The Fairy Glade - On the fall area|71|b6
+Cages>The Fairy Glade - On the air current area|71|b7
+Cages>The Fairy Glade - Accessible from the Echoing Caves|71|b3
+Events>The Fairy Glade - Entrance grate open|63|b3
+Events>The Fairy Glade - Ly rescued|63|b0
+Events>The Fairy Glade - Purple Lum Swinging obtained|52|b6
+Cages>The Marshes of Awakening - Ssssam's cage|70|b3
+Cages>The Marshes of Awakening - While water-skiing|70|b0
+Cages>The Marshes of Awakening - While water-skiing (2)|70|b1
+Cages>The Marshes of Awakening - While water-skiing (3)|70|b2
+Cages>The Marshes of Awakening - Above the exit|70|b4
+Events>The Marshes of Awakening - Name of the Cave of Bad Dreams obtained|51|b4
+Events>The Cave of Bad Dreams - Elixir of Life obtained|4e|b2
+Cages>The Bayou - Near the entrance|70|b5
+Cages>The Bayou - On the path from the bridge area|70|b7
+Cages>The Bayou - Hanging from a branch after the bridge area|70|b6
+Cages>The Bayou - Inside a hollow trunk|6f|b0
+Cages>The Bayou - On the path to the second area|6f|b1
+Cages>The Bayou - Near the trampoline section|6f|b2
+Cages>The Bayou - At the trampoline section|6f|b3
+Cages>The Sanctuary of Water and Ice - At the entrance|6f|b5
+Cages>The Sanctuary of Water and Ice - At the end of an underwater tunnel|6f|b4
+Events>The Sanctuary of Water and Ice - Access unlocked|5d|b7
+Events>The Sanctuary of Water and Ice - Axel defeated|4a|b5
+Events>The Sanctuary of Water and Ice - Mask of Polokus obtained|50|b7
+Cages>The Menhir Hills - At the entrance, under three menhirs|6f|b7
+Cages>The Menhir Hills - Behind a breakable door near the entrance|6e|b0
+Cages>The Menhir Hills - In a guarded room|6f|b6
+Cages>The Menhir Hills - Hanging in the second area|6e|b3
+Cages>The Menhir Hills - Using a rocket barrel|6e|b1
+Cages>The Menhir Hills - At the top of the Purple Lums room|6e|b2
+Cages>The Menhir Hills - At the top of a climbable vine|6e|b4
+Cages>The Menhir Hills - On a mushroom|6e|b5
+Events>The Menhir Hills - Clark revealed the name of the Cave of Bad Dreams|51|b4
+Events>The Menhir Hills - Elixir of Life obtained in the Cave of Bad Dreams|4e|b2
+Events>The Menhir Hills - Clark healed|51|b5
+Events>The Menhir Hills - Hole in the first wall|48|b2
+Events>The Menhir Hills - Hole in the second wall|48|b3
+Cages>The Canopy - Near the entrance|6e|b6
+Cages>The Canopy - Above a ravine near the entrance|6e|b7
+Cages>The Canopy - In the place with the purple bush|6d|b1
+Cages>The Canopy - In the stronghold|6d|b0
+Events>The Canopy - Globox rescued|63|b5
+Events>The Canopy - Magic Fist Upgrade obtained|4c|b6
+Cages>Whale Bay - Behind a breakable door in the beach area|6d|b2
+Cages>Whale Bay - Behind a breakable door near Carmen's cell|6d|b3
+Cages>Whale Bay - In the wrecked ship lookout|6d|b4
+Cages>Whale Bay - Near the Gorilla Pirate|6d|b5
+Events>Whale Bay - Carmen rescued|63|b1
+Cages>The Sanctuary of Stone and Fire - In a room under a net|6c|b2
+Cages>The Sanctuary of Stone and Fire - Near a Gorilla Pirate|6c|b4
+Cages>The Sanctuary of Stone and Fire - On a pillar in the flamethrower area|6d|b6
+Cages>The Sanctuary of Stone and Fire - Above the lava on the flamethrower area|6d|b7
+Cages>The Sanctuary of Stone and Fire - Hanging on the columns area|6c|b0
+Cages>The Sanctuary of Stone and Fire - In the giant spider room|6c|b1
+Cages>The Sanctuary of Stone and Fire - On a metal platform|6c|b3
+Cages>The Sanctuary of Stone and Fire - In the cobweb area|6c|b5
+Events>The Sanctuary of Stone and Fire - Access unlocked|5c|b1
+Events>The Sanctuary of Stone and Fire - Mask of Polokus obtained|4f|b0
+Cages>The Echoing Caves - Behind a breakable door|6c|b6
+Cages>The Echoing Caves - Hanging in the wooden tower|6c|b7
+Cages>The Echoing Caves - At the entrance of the third area|6b|b0
+Cages>The Echoing Caves - Near a ceiling net|6b|b1
+Cages>The Echoing Caves - At the end of the level|6b|b2
+Cages>The Precipice - On the path from the entrance|6b|b3
+Cages>The Precipice - On the path from the entrance (2)|6b|b4
+Cages>The Precipice - Near a switch|6b|b5
+Cages>The Precipice - Hanging in the tower|6b|b7
+Cages>The Precipice - At the top of the tower|6b|b6
+Cages>The Precipice - At the end of the level|6a|b0
+Cages>The Top of the World - Near a Barrel Pirate|6a|b2
+Cages>The Top of the World - In the red carpet room|6a|b1
+Cages>The Sanctuary of Rock and Lava - Near the wooden bridge|6a|b3
+Cages>The Sanctuary of Rock and Lava - In the balcony room|6a|b4
+Cages>The Sanctuary of Rock and Lava - Behind a window|6a|b5
+Cages>The Sanctuary of Rock and Lava - Near a flamethrower|6a|b6
+Cages>The Sanctuary of Rock and Lava - In the rotating tower room|6a|b7
+Cages>The Sanctuary of Rock and Lava - Near a moving wall|69|b0
+Cages>The Sanctuary of Rock and Lava - At the end of the level|69|b1
+Cages>Beneath the Sanctuary of Rock and Lava - Behind a grate at the entrance|69|b2
+Cages>Beneath the Sanctuary of Rock and Lava - In the pillar room|69|b3
+Cages>Beneath the Sanctuary of Rock and Lava - In a room in the second area|69|b4
+Cages>Beneath the Sanctuary of Rock and Lava - In a room in the second area (2)|69|b5
+Events>Beneath the Sanctuary of Rock and Lava - Access unlocked|5c|b2
+Events>Beneath the Sanctuary of Rock and Lava - Foutch defeated|4a|b6
+Events>Beneath the Sanctuary of Rock and Lava - Mask of Polokus obtained|4f|b1
+Cages>Tomb of the Ancients - Near the entrance grate switch|69|b6
+Cages>Tomb of the Ancients - Behind a pillar in the second area|68|b1
+Cages>Tomb of the Ancients - Under a wooden platform|69|b7
+Cages>Tomb of the Ancients - On a wooden structure|68|b0
+Cages>Tomb of the Ancients - Behind a breakable door|68|b2
+Cages>Tomb of the Ancients - In Clark's room|68|b3
+Events>Tomb of the Ancients - Manipulated Clark defeated|4a|b7
+Cages>The Iron Mountains - Under a wooden platform|68|b4
+Cages>The Iron Mountains - In the river area|68|b5
+Cages>The Iron Mountains - Near a Gorilla Pirate|68|b6
+Events>The Iron Mountains - Access unlocked|5c|b3
+Events>The Iron Mountains - Mask of Polokus obtained|4f|b2
