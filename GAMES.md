@@ -9,7 +9,7 @@ The games below open on a screen of their own (the first tab: *Character*, *Trai
 undo and checksums as everywhere else, and the *Values* and *Tree* tabs still show everything.
 
 <details>
-<summary><strong>#</strong> (9)</summary>
+<summary><strong>#</strong> (7)</summary>
 
 | Game | Screen |
 |---|---|
@@ -20,8 +20,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | 9 Kings | *Kings*: every king's experience and whether it is unlocked, which challenges are open, and the quest and multiplayer modes, from `9KingsSettings.json`. |
 | 9 Monkeys of Shaolin | *Upgrades*: the upgrade points of both players. |
 | 9 Years of Shadows | *Europa*: money, health and magic upgrades, notes, armor and moves. |
-| Ben 10: Power Trip | *Omnitrix*: alien points and the upgrade level of each alien |
-| Gato Roboto | *Kiki*: maximum health and the colour palettes you have found |
 
 </details>
 
@@ -94,7 +92,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>B</strong> (57)</summary>
+<summary><strong>B</strong> (58)</summary>
 
 | Game | Screen |
 |---|---|
@@ -114,6 +112,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Bayonetta | *Bayonetta*: halos and how many of each item you carry (up to 99), from `data00` and the other data files. |
 | BeamNG.drive | *Career*: career money, BeamXP and every skill, and your reputation with each business, from `career/playerAttributes.json` of a save slot. Vehicles open by name in the Tree. |
 | Beholder 2 | *Evan*: money and authority. |
+| Ben 10: Power Trip | *Omnitrix*: alien points and the upgrade level of each alien |
 | Berkley Bass Tournament Tycoon | *Character*: skill points. |
 | Beyond Good & Evil | *Player*: units |
 | Big Ambitions | *Player*: money, energy, hunger, happiness and the day, from a `.hsg` save. |
@@ -449,7 +448,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>G</strong> (47)</summary>
+<summary><strong>G</strong> (48)</summary>
 
 | Game | Screen |
 |---|---|
@@ -460,6 +459,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Gas Guzzlers Extreme | *Driver*: money, sponsor level, and the engine, armor, brakes, tires, capacity, nitro and damage of every car you own. |
 | Gas Guzzlers: Combat Carnage | *Driver*: money, sponsor level, and the upgrades and damage of every car you own. |
 | Gas Station Simulator | *Station*: the player's and the station's money, income and purchases, popularity level, station, garage and warehouse levels, fuel, the items you carry, decorations and quest progress, from `GameSave_N.sav` or `AutoSaveN.sav`. |
+| Gato Roboto | *Kiki*: maximum health and the colour palettes you have found |
 | Gauntlet: Slayer Edition | *Heroes*: the gold of all five heroes. |
 | Gear.Club Unlimited 2 | *Wallet*: money, gold, tickets and rewinds. |
 | Gears Tactics | *Squad*: each soldier's health, accuracy, strength, movement and ability points, and the roster size, from `geargamesavegame_slot_<n>`. |
