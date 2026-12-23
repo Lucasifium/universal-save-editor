@@ -163,13 +163,14 @@ fn bag(b: &mut Builder, d: &[u8]) {
         if have.iter().any(|h| usize::from(d[h.1 + 4]) != kind) {
             continue;
         }
+        // The owned marks have room for 512 ids of a kind.
         // Ids grow with every update of the game, so one above all those owned may be unknown to it.
         let newest = have.iter().map(|h| h.0).max().unwrap_or(0);
         for (id, name) in names(letter) {
             let path = [*title, name];
             if let Some(&(_, at)) = have.iter().find(|h| h.0 == id) {
                 b.ranged(&path, at + 5, Kind::U8, 1, STACK);
-            } else if id <= newest && !(*letter == "m" && GIFTS.contains(&id)) {
+            } else if id <= newest && (id as usize) < PLACES && !(*letter == "m" && GIFTS.contains(&id)) {
                 b.missing(&path, Kind::U8, STACK, format!("{kind}|{id}"));
             }
         }
@@ -182,7 +183,7 @@ fn skills(b: &mut Builder, d: &[u8]) {
         for at in (0..SKILL_RECORDS).map(|i| first + 8 * i) {
             let Some(r) = d.get(at..at + 8) else { return };
             let known = names.get(&u32::from(u16::from_le_bytes([r[6], r[7]])));
-            if let (Some(name), 0 | 1, 0) = (known, r[0], r[1]) {
+            if let (Some(name), 0 | 1, 0, true) = (known, r[0], r[1], letter.parse() == Ok(r[4])) {
                 b.tick(&["Skills", title, name], at, Kind::U16, 0);
             }
         }
@@ -202,9 +203,7 @@ fn add_items(d: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Resul
         let at = (0..PLACES).map(|i| first + 8 * i).find(|&at| item_id(d, at).is_none()).ok_or("The bag has no free place for this kind of item.")?;
         d[at..at + 4].copy_from_slice(&id.to_le_bytes());
         d[at + 4..at + 8].copy_from_slice(&[kind as u8, count, 0, 0]);
-        if (id as usize) < PLACES {
-            d[OWNED + 64 * kind + id as usize / 8] |= 1 << (id % 8);
-        }
+        d[OWNED + 64 * kind + id as usize / 8] |= 1 << (id % 8);
     }
     Ok(())
 }

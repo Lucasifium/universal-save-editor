@@ -161,7 +161,8 @@ fn relation(shown: i64) -> String {
 /// Where a number goes in the text.
 #[derive(Clone, Debug)]
 enum Place {
-    Credits(Vec<Span>),
+    /// The three places, and where an account at 0 gets its amount (the save leaves it out).
+    Credits(Vec<Span>, Option<usize>),
     /// The faction's own line about the player, or where one goes; the player's line about the
     /// faction if there is one; and the passing bonuses on top, which an edit clears.
     Standing { line: Result<Span, usize>, back: Option<Span>, boosts: Vec<Span> },
@@ -196,7 +197,12 @@ impl Backend for Text {
             let n = v.as_i64().ok_or("a whole number is needed")?;
             let text = n.to_string();
             match &self.places[*leaf] {
-                Place::Credits(spans) => spans.iter().for_each(|&(s, e)| p.add(s, e, text.clone().into_bytes())),
+                Place::Credits(spans, amount) => {
+                    spans.iter().for_each(|&(s, e)| p.add(s, e, text.clone().into_bytes()));
+                    if let Some(at) = amount {
+                        new.entry(*at).or_default().push_str(&format!(" amount=\"{text}\""));
+                    }
+                }
                 Place::Standing { line, back, boosts } => {
                     let text = relation(n);
                     match line {
@@ -230,7 +236,7 @@ impl Backend for Text {
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         let (lo, hi, what) = match &self.places[leaf] {
-            Place::Credits(_) => (0, i128::from(MAX_CREDITS), "credits"),
+            Place::Credits(..) => (0, i128::from(MAX_CREDITS), "credits"),
             Place::Standing { .. } => (-30, 30, "standing"),
             Place::Item(_) | Place::One(_) => (1, MAX_ITEMS, "amount"),
             Place::NewItem(..) => (0, MAX_ITEMS, "amount"),
@@ -297,14 +303,15 @@ fn walk(b: &[u8], from: usize) -> Found {
                     found.known.push(id);
                 }
             }
-        } else if rest.starts_with(b"<traits ") {
+        } else if rest.starts_with(b"<traits ") || rest.starts_with(b"<traits>") {
             // A named member of the crew: a captain or a manager.
             let Some(&npc) = open.last() else { continue };
             if !is(b, npc, "class", "npc") || !is(b, npc, "owner", "player") {
                 continue;
             }
             let Some(area) = inside(b, tag, b"</traits>", b.len()) else { continue };
-            let end = find(b, b"component", area.1, b.len()).unwrap_or(b.len());
+            // Up to the next person or thing.
+            let end = [&b"<component "[..], b"</component>"].iter().filter_map(|t| find(b, t, area.1, b.len())).min().unwrap_or(b.len());
             let Some(post) = find(b, b"<entity ", area.1, end).and_then(|e| attr(b, e, "post")) else { continue };
             let post = match &b[post.0..post.1] {
                 b"aipilot" => "captain",
@@ -383,15 +390,17 @@ impl Reader<'_> {
     fn bag(&mut self, area: Span, known: &[&str]) -> Map<String, Value> {
         let b = self.b;
         let mut out = Map::new();
+        let mut seen = vec![];
         let mut at = area.0;
         while let Some(tag) = find(b, b"<ware ", at, area.1) {
             at = tag + 1;
             let Some((s, e)) = attr(b, tag, "ware") else { continue };
             let id = String::from_utf8_lossy(&b[s..e]);
             let Some(name) = ITEMS.iter().find(|i| i.0 == id).map(|i| i.1.to_string()).or_else(|| (id.starts_with("inv_") || id.starts_with("modpart_")).then(|| id.to_string())) else { continue };
-            if out.contains_key(&name) {
+            if seen.contains(&name) {
                 continue;
             }
+            seen.push(name.clone());
             let (place, n) = match attr(b, tag, "amount") {
                 Some(at) => match self.num(at) {
                     Some(n) => (Place::Item(at), n),
@@ -403,7 +412,7 @@ impl Reader<'_> {
             out.insert(name, n.into());
         }
         for &(id, name) in ITEMS {
-            if !out.contains_key(name) && known.contains(&id) {
+            if !seen.iter().any(|s| s == name) && known.contains(&id) {
                 self.add(format!("/Inventory/{name}"), Place::NewItem(area.1, id));
                 out.insert(name.into(), 0.into());
             }
@@ -414,9 +423,11 @@ impl Reader<'_> {
     fn crew(&mut self, hands: Vec<Hand>) -> Vec<Value> {
         let b = self.b;
         // Newer saves write the skills as attributes of one element.
-        let together = !hands.is_empty() && find(b, b"<skills ", 0, b.len()).is_some();
+        let newer = !hands.is_empty() && find(b, b"<skills ", 0, b.len()).is_some();
         let mut out = vec![];
         for (i, Hand { name, area }) in hands.into_iter().enumerate() {
+            let has = |tag: &[u8]| find(b, tag, area.0, area.1).is_some();
+            let together = has(b"<skills") || newer && !has(b"<skill ");
             let mut row = Map::new();
             row.insert("Name".into(), name.into());
             let all = if together { find(b, b"<skills", area.0, area.1) } else { None };
@@ -470,7 +481,9 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     let mut credits = vec![line];
     let factions = find(b, b"<factions>", info_end, b.len());
     let me = factions.and_then(|f| find(b, b"<faction id=\"player\"", f, b.len())).and_then(|t| inside(b, t, b"</faction>", b.len()));
-    let account = me.and_then(|(s, e)| find(b, b"<account ", s, e)).and_then(|t| attr(b, t, "amount"));
+    let tag = me.and_then(|(s, e)| find(b, b"<account ", s, e));
+    let account = tag.and_then(|t| attr(b, t, "amount"));
+    let no_amount = if account.is_none() { tag.map(|t| t + "<account".len()) } else { None };
     let stat = find(b, b"<stat id=\"money_player\" ", info_end, b.len()).and_then(|t| attr(b, t, "value"));
     // An account the save writes in a way we don't know must not be left behind.
     for at in [account, stat].into_iter().flatten() {
@@ -478,7 +491,7 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
         credits.push(at);
     }
     root.insert("Credits".into(), r.num(account.unwrap_or(line)).ok_or_else(bad)?.into());
-    r.add("/Credits".into(), Place::Credits(credits));
+    r.add("/Credits".into(), Place::Credits(credits, no_amount));
 
     if let Some(at) = factions {
         let standing = r.standing(at);
@@ -569,6 +582,19 @@ mod tests {
             assert_eq!(shown(relation(n).parse().unwrap()), n);
         }
         assert_eq!((shown(0.7), shown(1.0), shown(0.01), shown(-0.0032), relation(20)), (28, 30, 10, -5, "0.1".to_string()));
+    }
+
+    /// What an account at 0 looks like, an amount nobody could have, and things in the traits' way.
+    #[test]
+    fn odd_places_are_handled() {
+        let odd = save()
+            .replace("<account id=\"[0x256]\" amount=\"1000\"/>", "<account id=\"[0x256]\"/>")
+            .replace("\"inv_spaceflyeggs\" amount=\"8\"", "\"inv_spaceflyeggs\" amount=\"x\"")
+            .replace("</traits>\n<entity type=\"officer\"", "</traits>\n<value type=\"component\"/>\n<entity type=\"officer\"");
+        let doc = parse(&odd).unwrap();
+        assert_eq!(doc.view["Inventory"].get("Spacefly Eggs"), None);
+        assert_eq!(doc.view["Crew"][0]["Name"], "Ann, captain, ABC-123");
+        assert!(edited(&odd, &[("/Credits", 9)]).contains("<account amount=\"9\" id=\"[0x256]\"/>"));
     }
 
     #[test]
