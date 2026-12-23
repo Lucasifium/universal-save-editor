@@ -58336,3 +58336,173 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Oyun ekranı: kristaller, Rot, sağlık geliştirmeleri, yetenekler ve şapkalar
+
+# Deadpool
+
+The .profile file from Documents\My Games\Deadpool\SaveData. Deadpool points, weapons and upgrades. Close the game first.
+= Belgeler\My Games\Deadpool\SaveData klasöründeki .profile dosyası. Deadpool puanları, silahlar ve geliştirmeler. Önce oyunu kapat.
+Game screen: Deadpool points, weapons and upgrades
+= Oyun ekranı: Deadpool puanları, silahlar ve geliştirmeler
+Bear traps
+= Ayı kapanları
+Bigger momentum bonus
+= Daha büyük momentum bonusu
+Carry more items
+= Daha fazla eşya taşıma
+Charge speed
+= Şarj hızı
+Charged pulse rifle shots
+= Şarjlı darbe tüfeği atışları
+Combo
+= Kombo
+Combos restore health
+= Kombolar sağlık yeniler
+Critical hits in combos
+= Kombolarda kritik vuruşlar
+Critical hits more often
+= Daha sık kritik vuruş
+DP gain
+= DP kazancı
+Deadpool points
+= Deadpool puanları
+Evade several times
+= Art arda kaçınma
+Flaming pistol shots
+= Alevli tabanca atışları
+Health restored more often
+= Sağlık daha sık yenilenir
+Hit back when knocked out of a combo
+= Kombo kesilince karşı vuruş
+Invincible during momentum attacks
+= Momentum saldırılarında yenilmezlik
+Katanas
+= Katanalar
+Land mines
+= Kara mayınları
+Less damage when knocked out of a combo
+= Kombo kesilince daha az hasar
+Magazine size
+= Şarjör kapasitesi
+Momentum back from ranged momentum attacks
+= Menzilli momentum saldırıları momentum yeniler
+Momentum bonus more often
+= Daha sık momentum bonusu
+Momentum from combos
+= Kombolardan momentum
+Momentum lasts longer
+= Momentum daha uzun sürer
+Momentum when knocked out of a combo
+= Kombo kesilince momentum
+More ammo
+= Daha fazla mühimmat
+More health
+= Daha fazla sağlık
+More health restored
+= Daha fazla sağlık yenilenir
+Pulse rifles
+= Darbe tüfekleri
+Sai
+= Sai
+Sledgehammers
+= Balyozlar
+Stronger critical hits
+= Daha güçlü kritik vuruşlar
+Stronger momentum attacks by button mashing
+= Tuşa hızla basarak daha güçlü momentum saldırıları
+
+# Manhunt (2003)
+
+MANHUNT0.SAV or the like from Documents\Manhunt User Files\SaveGames. Health and ammo. Close the game first.
+= Belgeler\Manhunt User Files\SaveGames klasöründeki MANHUNT0.SAV veya benzeri dosya. Sağlık ve mühimmat. Önce oyunu kapat.
+Nail gun
+= Çivi tabancası
+Tranquilizer rifle
+= Uyuşturucu tüfeği
+Colt Commando
+= Colt Commando
+Large gun
+= Büyük silah
+Small gun
+= Küçük silah
+Large gun ammo
+= Büyük silah mühimmatı
+Small gun ammo
+= Küçük silah mühimmatı
+
+# Ninja Gaiden Sigma
+
+A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence. Close the game first.
+= Belgeler\KoeiTecmo içindeki oyun klasöründen bir .DAT dosyası. Öz. Önce oyunu kapat.
+Game screen: essence
+= Oyun ekranı: öz
+
+# Resident Evil 4 (2007)
+
+savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health and ammo. Close the game first.
+= Oyun klasöründeki savedata.dat. Yeniden yapım ve Ultimate HD Edition başka biçimlerde kaydeder. Peseta, sağlık ve mühimmat. Önce oyunu kapat.
+Game screen: pesetas, health and ammo
+= Oyun ekranı: peseta, sağlık ve mühimmat
+Handgun ammo
+= Tabanca mermisi
+TMP ammo
+= TMP mermisi
+Handcannon ammo
+= Handcannon mermisi
+Mine-darts
+= Mayın okları
+Bowgun bolts
+= Arbalet okları
+Ashley's health
+= Ashley'nin sağlığı
+
+# Duke Nukem Forever
+
+last.dcp from Steam's cloud folder or the game's System folder. Ego and ammo. Close the game first.
+= Steam'in bulut klasöründeki ya da oyunun System klasöründeki last.dcp. Ego ve mühimmat. Önce oyunu kapat.
+Game screen: ego and ammo
+= Oyun ekranı: ego ve mühimmat
+Ego
+= Ego
+Highest ego
+= En yüksek ego
+Ripper ammo
+= Ripper mermisi
+Devastator rockets
+= Devastator roketleri
+Railgun ammo
+= Raylı tüfek mermisi
+Shrink ray ammo
+= Küçültme ışını mermisi
+Freeze ray ammo
+= Dondurma ışını mermisi
+AT laser ammo
+= AT lazer mermisi
+AT captain laser ammo
+= AT yüzbaşı lazer mermisi
+Enforcer gun ammo
+= Enforcer mermisi
+Trip mines
+= Tuzak mayınları
+
+# Tony Hawk's Pro Skater 2
+
+A THPS2 CAREER .SAV file from the game folder. Cash and skater stats. Close the game first.
+= Oyun klasöründeki bir THPS2 CAREER .SAV dosyası. Nakit ve kaykaycı özellikleri. Önce oyunu kapat.
+Game screen: cash and skater stats
+= Oyun ekranı: nakit ve kaykaycı özellikleri
+Skaters
+= Kaykaycılar
+Hangtime
+= Havada kalma
+Ollie
+= Ollie
+Landing
+= İniş
+Switch stance
+= Switch duruşu
+Rail balance
+= Ray dengesi
+Lip balance
+= Kenar dengesi
+Manuals
+= Manual

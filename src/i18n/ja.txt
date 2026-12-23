@@ -58334,3 +58334,173 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = ゲーム画面: クリスタル、Rot、体力の強化、アビリティ、帽子
+
+# Deadpool
+
+The .profile file from Documents\My Games\Deadpool\SaveData. Deadpool points, weapons and upgrades. Close the game first.
+= ドキュメント\My Games\Deadpool\SaveData にある .profile ファイル。デッドプール・ポイント、武器、アップグレード。先にゲームを閉じてください。
+Game screen: Deadpool points, weapons and upgrades
+= ゲーム画面: デッドプール・ポイント、武器、アップグレード
+Bear traps
+= トラバサミ
+Bigger momentum bonus
+= モメンタムボーナス増加
+Carry more items
+= アイテム所持数アップ
+Charge speed
+= チャージ速度
+Charged pulse rifle shots
+= パルスライフルのチャージショット
+Combo
+= コンボ
+Combos restore health
+= コンボで体力回復
+Critical hits in combos
+= コンボでクリティカル
+Critical hits more often
+= クリティカル頻度アップ
+DP gain
+= DP獲得量
+Deadpool points
+= デッドプール・ポイント
+Evade several times
+= 連続回避
+Flaming pistol shots
+= 炎のピストル弾
+Health restored more often
+= 体力回復の頻度アップ
+Hit back when knocked out of a combo
+= コンボ中断時に反撃
+Invincible during momentum attacks
+= モメンタム攻撃中は無敵
+Katanas
+= 刀
+Land mines
+= 地雷
+Less damage when knocked out of a combo
+= コンボ中断時のダメージ軽減
+Magazine size
+= 装弾数
+Momentum back from ranged momentum attacks
+= 遠距離モメンタム攻撃でモメンタム回復
+Momentum bonus more often
+= モメンタムボーナスの頻度アップ
+Momentum from combos
+= コンボでモメンタム獲得
+Momentum lasts longer
+= モメンタムの減少を軽減
+Momentum when knocked out of a combo
+= コンボ中断時にモメンタム獲得
+More ammo
+= 最大弾薬数アップ
+More health
+= 最大体力アップ
+More health restored
+= 体力回復量アップ
+Pulse rifles
+= パルスライフル
+Sai
+= サイ
+Sledgehammers
+= スレッジハンマー
+Stronger critical hits
+= クリティカルダメージアップ
+Stronger momentum attacks by button mashing
+= 連打でモメンタム攻撃強化
+
+# Manhunt (2003)
+
+MANHUNT0.SAV or the like from Documents\Manhunt User Files\SaveGames. Health and ammo. Close the game first.
+= ドキュメント\Manhunt User Files\SaveGames にある MANHUNT0.SAV など。体力、弾薬。先にゲームを閉じてください。
+Nail gun
+= ネイルガン
+Tranquilizer rifle
+= 麻酔銃
+Colt Commando
+= コルト・コマンドー
+Large gun
+= 大型銃
+Small gun
+= 小型銃
+Large gun ammo
+= 大型銃の弾薬
+Small gun ammo
+= 小型銃の弾薬
+
+# Ninja Gaiden Sigma
+
+A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence. Close the game first.
+= ドキュメント\KoeiTecmo のゲームのフォルダーにある .DAT ファイル。エッセンス。先にゲームを閉じてください。
+Game screen: essence
+= ゲーム画面: エッセンス
+
+# Resident Evil 4 (2007)
+
+savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health and ammo. Close the game first.
+= ゲームフォルダーの savedata.dat。リメイク版と Ultimate HD Edition はセーブ形式が異なります。ペセタ、体力、弾薬。先にゲームを閉じてください。
+Game screen: pesetas, health and ammo
+= ゲーム画面: ペセタ、体力、弾薬
+Handgun ammo
+= ハンドガンの弾
+TMP ammo
+= TMPの弾
+Handcannon ammo
+= ハンドキャノンの弾
+Mine-darts
+= マインスロアーの弾
+Bowgun bolts
+= ボウガンの矢
+Ashley's health
+= アシュリーの体力
+
+# Duke Nukem Forever
+
+last.dcp from Steam's cloud folder or the game's System folder. Ego and ammo. Close the game first.
+= Steam のクラウドフォルダーまたはゲームの System フォルダーにある last.dcp。エゴ、弾薬。先にゲームを閉じてください。
+Game screen: ego and ammo
+= ゲーム画面: エゴ、弾薬
+Ego
+= エゴ
+Highest ego
+= エゴの最大値
+Ripper ammo
+= リッパーの弾
+Devastator rockets
+= デバステーターのロケット
+Railgun ammo
+= レールガンの弾
+Shrink ray ammo
+= 縮小光線銃の弾
+Freeze ray ammo
+= 冷凍光線銃の弾
+AT laser ammo
+= ATレーザーの弾
+AT captain laser ammo
+= ATキャプテンレーザーの弾
+Enforcer gun ammo
+= エンフォーサーガンの弾
+Trip mines
+= トリップマイン
+
+# Tony Hawk's Pro Skater 2
+
+A THPS2 CAREER .SAV file from the game folder. Cash and skater stats. Close the game first.
+= ゲームフォルダーの「THPS2 CAREER」.SAV ファイル。現金、スケーターのステータス。先にゲームを閉じてください。
+Game screen: cash and skater stats
+= ゲーム画面: 現金、スケーターのステータス
+Skaters
+= スケーター
+Hangtime
+= 滞空時間
+Ollie
+= オーリー
+Landing
+= 着地
+Switch stance
+= スイッチスタンス
+Rail balance
+= レールバランス
+Lip balance
+= リップバランス
+Manuals
+= マニュアル

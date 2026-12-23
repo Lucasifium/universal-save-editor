@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Tony Hawk's Pro Skater 2 (PC): new screen for every pro's cash and stats.
+- Duke Nukem Forever: new screen for ego and ammo.
+- Resident Evil 4 (2007): new screen for pesetas, health and ammo in every slot.
+- Ninja Gaiden Sigma and Ninja Gaiden Sigma 2 (Master Collection): new screens for essence.
+- Manhunt (2003): new screen for health and the ammo carried into every scene.
+- Deadpool: new screen for Deadpool points, weapons and every upgrade.
 - Command & Conquer: Renegade: new screen for health, armor and ammo.
 - Vampire: The Masquerade - Redemption: new screen for money and each party member's experience, health, blood, humanity, strength, dexterity and stamina.
 - Beyond Good & Evil (2003): new screen for units.

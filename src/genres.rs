@@ -1101,4 +1101,11 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Beyond Good & Evil", "action"),
     ("Vampire: The Masquerade - Redemption", "rpg"),
     ("Command & Conquer: Renegade", "shooter"),
+    ("Deadpool", "action"),
+    ("Manhunt (2003)", "action"),
+    ("Ninja Gaiden Sigma", "action"),
+    ("Ninja Gaiden Sigma 2", "action"),
+    ("Resident Evil 4 (2007)", "action"),
+    ("Duke Nukem Forever", "shooter"),
+    ("Tony Hawk's Pro Skater 2", "action"),
 ];

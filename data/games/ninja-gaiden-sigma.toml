@@ -1,0 +1,14 @@
+name = "Ninja Gaiden Sigma"
+tab = "Characters"
+accent = [178, 51, 64]
+kind = "Ninja Gaiden Sigma save"
+markers = ["/Characters/Ryu", "/Characters/Rachel"]
+subtitle = '''A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence. Close the game first.'''
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Essence", "/Essence"],
+    ["Karma", "/Karma"],
+]

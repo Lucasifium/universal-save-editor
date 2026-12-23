@@ -58324,3 +58324,173 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Экран игры: кристаллы, Rot, улучшения здоровья, способности и шляпы
+
+# Deadpool
+
+The .profile file from Documents\My Games\Deadpool\SaveData. Deadpool points, weapons and upgrades. Close the game first.
+= Файл .profile из папки Документы\My Games\Deadpool\SaveData. Очки Дэдпула, оружие и улучшения. Сначала закройте игру.
+Game screen: Deadpool points, weapons and upgrades
+= Экран игры: очки Дэдпула, оружие и улучшения
+Bear traps
+= Медвежьи капканы
+Bigger momentum bonus
+= Увеличенный бонус импульса
+Carry more items
+= Больше предметов с собой
+Charge speed
+= Скорость зарядки
+Charged pulse rifle shots
+= Заряженные выстрелы импульсной винтовки
+Combo
+= Комбо
+Combos restore health
+= Комбо восстанавливают здоровье
+Critical hits in combos
+= Критические удары в комбо
+Critical hits more often
+= Чаще критические удары
+DP gain
+= Получение DP
+Deadpool points
+= Очки Дэдпула
+Evade several times
+= Несколько уклонений подряд
+Flaming pistol shots
+= Огненные выстрелы из пистолета
+Health restored more often
+= Здоровье восстанавливается чаще
+Hit back when knocked out of a combo
+= Ответный удар при прерывании комбо
+Invincible during momentum attacks
+= Неуязвимость во время атак импульса
+Katanas
+= Катаны
+Land mines
+= Наземные мины
+Less damage when knocked out of a combo
+= Меньше урона при прерывании комбо
+Magazine size
+= Ёмкость магазина
+Momentum back from ranged momentum attacks
+= Дальние атаки импульса возвращают импульс
+Momentum bonus more often
+= Чаще бонус импульса
+Momentum from combos
+= Импульс за комбо
+Momentum lasts longer
+= Импульс держится дольше
+Momentum when knocked out of a combo
+= Импульс при прерывании комбо
+More ammo
+= Больше боеприпасов
+More health
+= Больше здоровья
+More health restored
+= Больше восстанавливаемого здоровья
+Pulse rifles
+= Импульсные винтовки
+Sai
+= Саи
+Sledgehammers
+= Кувалды
+Stronger critical hits
+= Усиленные критические удары
+Stronger momentum attacks by button mashing
+= Усиление атак импульса частым нажатием
+
+# Manhunt (2003)
+
+MANHUNT0.SAV or the like from Documents\Manhunt User Files\SaveGames. Health and ammo. Close the game first.
+= MANHUNT0.SAV или похожий файл из папки Документы\Manhunt User Files\SaveGames. Здоровье и боеприпасы. Сначала закройте игру.
+Nail gun
+= Гвоздомёт
+Tranquilizer rifle
+= Винтовка с транквилизатором
+Colt Commando
+= Кольт Коммандо
+Large gun
+= Крупное оружие
+Small gun
+= Малое оружие
+Large gun ammo
+= Патроны крупного оружия
+Small gun ammo
+= Патроны малого оружия
+
+# Ninja Gaiden Sigma
+
+A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence. Close the game first.
+= Файл .DAT из папки игры в Документы\KoeiTecmo. Эссенция. Сначала закройте игру.
+Game screen: essence
+= Экран игры: эссенция
+
+# Resident Evil 4 (2007)
+
+savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health and ammo. Close the game first.
+= savedata.dat из папки игры. Ремейк и Ultimate HD Edition сохраняют в других форматах. Песеты, здоровье и боеприпасы. Сначала закройте игру.
+Game screen: pesetas, health and ammo
+= Экран игры: песеты, здоровье и боеприпасы
+Handgun ammo
+= Патроны для пистолета
+TMP ammo
+= Патроны для TMP
+Handcannon ammo
+= Патроны для Handcannon
+Mine-darts
+= Мины-дротики
+Bowgun bolts
+= Арбалетные болты
+Ashley's health
+= Здоровье Эшли
+
+# Duke Nukem Forever
+
+last.dcp from Steam's cloud folder or the game's System folder. Ego and ammo. Close the game first.
+= last.dcp из облачной папки Steam или папки System игры. Эго и боеприпасы. Сначала закройте игру.
+Game screen: ego and ammo
+= Экран игры: эго и боеприпасы
+Ego
+= Эго
+Highest ego
+= Максимальное эго
+Ripper ammo
+= Патроны для Ripper
+Devastator rockets
+= Ракеты для Devastator
+Railgun ammo
+= Патроны для рельсотрона
+Shrink ray ammo
+= Заряды уменьшающего луча
+Freeze ray ammo
+= Заряды замораживающего луча
+AT laser ammo
+= Заряды лазера AT
+AT captain laser ammo
+= Заряды лазера капитана AT
+Enforcer gun ammo
+= Патроны для Enforcer
+Trip mines
+= Мины-ловушки
+
+# Tony Hawk's Pro Skater 2
+
+A THPS2 CAREER .SAV file from the game folder. Cash and skater stats. Close the game first.
+= Файл .SAV «THPS2 CAREER» из папки игры. Деньги и характеристики скейтеров. Сначала закройте игру.
+Game screen: cash and skater stats
+= Экран игры: деньги и характеристики скейтеров
+Skaters
+= Скейтеры
+Hangtime
+= Время в воздухе
+Ollie
+= Олли
+Landing
+= Приземление
+Switch stance
+= Свитч-стойка
+Rail balance
+= Баланс на рейле
+Lip balance
+= Баланс на липе
+Manuals
+= Мэнуалы

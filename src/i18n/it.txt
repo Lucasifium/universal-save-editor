@@ -58341,3 +58341,173 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Schermata del gioco: cristalli, Rot, potenziamenti della salute, abilità e cappelli
+
+# Deadpool
+
+The .profile file from Documents\My Games\Deadpool\SaveData. Deadpool points, weapons and upgrades. Close the game first.
+= Il file .profile in Documenti\My Games\Deadpool\SaveData. Punti Deadpool, armi e potenziamenti. Chiudi prima il gioco.
+Game screen: Deadpool points, weapons and upgrades
+= Schermata di gioco: punti Deadpool, armi e potenziamenti
+Bear traps
+= Tagliole
+Bigger momentum bonus
+= Bonus slancio maggiore
+Carry more items
+= Trasportare più oggetti
+Charge speed
+= Velocità di carica
+Charged pulse rifle shots
+= Colpi caricati del fucile a impulsi
+Combo
+= Combo
+Combos restore health
+= Le combo ripristinano salute
+Critical hits in combos
+= Colpi critici nelle combo
+Critical hits more often
+= Colpi critici più frequenti
+DP gain
+= Guadagno di DP
+Deadpool points
+= Punti Deadpool
+Evade several times
+= Schivare più volte
+Flaming pistol shots
+= Colpi di pistola infuocati
+Health restored more often
+= Salute ripristinata più spesso
+Hit back when knocked out of a combo
+= Contrattacco quando una combo si interrompe
+Invincible during momentum attacks
+= Invincibile durante gli attacchi slancio
+Katanas
+= Katane
+Land mines
+= Mine antiuomo
+Less damage when knocked out of a combo
+= Meno danni quando una combo si interrompe
+Magazine size
+= Capacità del caricatore
+Momentum back from ranged momentum attacks
+= Slancio recuperato dagli attacchi slancio a distanza
+Momentum bonus more often
+= Bonus slancio più frequente
+Momentum from combos
+= Slancio dalle combo
+Momentum lasts longer
+= Lo slancio dura di più
+Momentum when knocked out of a combo
+= Slancio quando una combo si interrompe
+More ammo
+= Più munizioni
+More health
+= Più salute
+More health restored
+= Più salute ripristinata
+Pulse rifles
+= Fucili a impulsi
+Sai
+= Sai
+Sledgehammers
+= Mazze
+Stronger critical hits
+= Colpi critici più forti
+Stronger momentum attacks by button mashing
+= Attacchi slancio più forti premendo ripetutamente
+
+# Manhunt (2003)
+
+MANHUNT0.SAV or the like from Documents\Manhunt User Files\SaveGames. Health and ammo. Close the game first.
+= MANHUNT0.SAV o simile, in Documenti\Manhunt User Files\SaveGames. Salute e munizioni. Chiudi prima il gioco.
+Nail gun
+= Sparachiodi
+Tranquilizer rifle
+= Fucile a narcotici
+Colt Commando
+= Colt Commando
+Large gun
+= Arma grande
+Small gun
+= Arma piccola
+Large gun ammo
+= Munizioni dell'arma grande
+Small gun ammo
+= Munizioni dell'arma piccola
+
+# Ninja Gaiden Sigma
+
+A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence. Close the game first.
+= Un file .DAT di Documenti\KoeiTecmo, nella cartella del gioco. Essenza. Chiudi prima il gioco.
+Game screen: essence
+= Schermata di gioco: essenza
+
+# Resident Evil 4 (2007)
+
+savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health and ammo. Close the game first.
+= savedata.dat dalla cartella del gioco. Il remake e la Ultimate HD Edition salvano in altri formati. Pesetas, salute e munizioni. Chiudi prima il gioco.
+Game screen: pesetas, health and ammo
+= Schermata di gioco: pesetas, salute e munizioni
+Handgun ammo
+= Munizioni per pistola
+TMP ammo
+= Munizioni per TMP
+Handcannon ammo
+= Munizioni per Handcannon
+Mine-darts
+= Dardi esplosivi
+Bowgun bolts
+= Dardi da balestra
+Ashley's health
+= Salute di Ashley
+
+# Duke Nukem Forever
+
+last.dcp from Steam's cloud folder or the game's System folder. Ego and ammo. Close the game first.
+= last.dcp dalla cartella cloud di Steam o dalla cartella System del gioco. Ego e munizioni. Chiudi prima il gioco.
+Game screen: ego and ammo
+= Schermata di gioco: ego e munizioni
+Ego
+= Ego
+Highest ego
+= Ego massimo
+Ripper ammo
+= Munizioni per Ripper
+Devastator rockets
+= Razzi del Devastator
+Railgun ammo
+= Munizioni per railgun
+Shrink ray ammo
+= Munizioni del raggio riducente
+Freeze ray ammo
+= Munizioni del raggio congelante
+AT laser ammo
+= Munizioni del laser AT
+AT captain laser ammo
+= Munizioni del laser del capitano AT
+Enforcer gun ammo
+= Munizioni per Enforcer
+Trip mines
+= Mine a inciampo
+
+# Tony Hawk's Pro Skater 2
+
+A THPS2 CAREER .SAV file from the game folder. Cash and skater stats. Close the game first.
+= Un file .SAV "THPS2 CAREER" dalla cartella del gioco. Contanti e statistiche degli skater. Chiudi prima il gioco.
+Game screen: cash and skater stats
+= Schermata di gioco: contanti e statistiche degli skater
+Skaters
+= Skater
+Hangtime
+= Tempo in aria
+Ollie
+= Ollie
+Landing
+= Atterraggio
+Switch stance
+= Posizione switch
+Rail balance
+= Equilibrio su rail
+Lip balance
+= Equilibrio su lip
+Manuals
+= Manual

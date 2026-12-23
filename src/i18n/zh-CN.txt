@@ -58320,3 +58320,173 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = 游戏界面：水晶、Rot、生命值升级、能力和帽子
+
+# Deadpool
+
+The .profile file from Documents\My Games\Deadpool\SaveData. Deadpool points, weapons and upgrades. Close the game first.
+= 文档\My Games\Deadpool\SaveData 中的 .profile 文件。死侍点数、武器和升级。请先关闭游戏。
+Game screen: Deadpool points, weapons and upgrades
+= 游戏界面：死侍点数、武器和升级
+Bear traps
+= 捕熊夹
+Bigger momentum bonus
+= 动量奖励提升
+Carry more items
+= 携带更多物品
+Charge speed
+= 充能速度
+Charged pulse rifle shots
+= 脉冲步枪充能射击
+Combo
+= 连击
+Combos restore health
+= 连击恢复生命值
+Critical hits in combos
+= 连击中触发暴击
+Critical hits more often
+= 暴击更频繁
+DP gain
+= DP 获取量
+Deadpool points
+= 死侍点数
+Evade several times
+= 连续闪避
+Flaming pistol shots
+= 手枪火焰弹
+Health restored more often
+= 更频繁恢复生命值
+Hit back when knocked out of a combo
+= 连击被打断时反击
+Invincible during momentum attacks
+= 动量攻击期间无敌
+Katanas
+= 武士刀
+Land mines
+= 地雷
+Less damage when knocked out of a combo
+= 连击被打断时伤害降低
+Magazine size
+= 弹匣容量
+Momentum back from ranged momentum attacks
+= 远程动量攻击恢复动量
+Momentum bonus more often
+= 动量奖励更频繁
+Momentum from combos
+= 连击获得动量
+Momentum lasts longer
+= 动量持续更久
+Momentum when knocked out of a combo
+= 连击被打断时获得动量
+More ammo
+= 弹药上限提升
+More health
+= 生命值上限提升
+More health restored
+= 生命值恢复量提升
+Pulse rifles
+= 脉冲步枪
+Sai
+= 铁尺
+Sledgehammers
+= 大锤
+Stronger critical hits
+= 暴击伤害提升
+Stronger momentum attacks by button mashing
+= 连按强化动量攻击
+
+# Manhunt (2003)
+
+MANHUNT0.SAV or the like from Documents\Manhunt User Files\SaveGames. Health and ammo. Close the game first.
+= 文档\Manhunt User Files\SaveGames 中的 MANHUNT0.SAV 等文件。生命值和弹药。请先关闭游戏。
+Nail gun
+= 钉枪
+Tranquilizer rifle
+= 麻醉步枪
+Colt Commando
+= 柯尔特突击队员
+Large gun
+= 大型枪械
+Small gun
+= 小型枪械
+Large gun ammo
+= 大型枪械弹药
+Small gun ammo
+= 小型枪械弹药
+
+# Ninja Gaiden Sigma
+
+A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence. Close the game first.
+= 文档\KoeiTecmo 中游戏文件夹里的 .DAT 文件。精华。请先关闭游戏。
+Game screen: essence
+= 游戏界面：精华
+
+# Resident Evil 4 (2007)
+
+savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health and ammo. Close the game first.
+= 游戏文件夹中的 savedata.dat。重制版和 Ultimate HD Edition 使用其他存档格式。比塞塔、生命值和弹药。请先关闭游戏。
+Game screen: pesetas, health and ammo
+= 游戏界面：比塞塔、生命值和弹药
+Handgun ammo
+= 手枪子弹
+TMP ammo
+= TMP 子弹
+Handcannon ammo
+= 手炮子弹
+Mine-darts
+= 飞镖雷
+Bowgun bolts
+= 弩箭
+Ashley's health
+= 阿什莉的生命值
+
+# Duke Nukem Forever
+
+last.dcp from Steam's cloud folder or the game's System folder. Ego and ammo. Close the game first.
+= Steam 云文件夹或游戏 System 文件夹中的 last.dcp。自尊值和弹药。请先关闭游戏。
+Game screen: ego and ammo
+= 游戏界面：自尊值和弹药
+Ego
+= 自尊值
+Highest ego
+= 最大自尊值
+Ripper ammo
+= Ripper 子弹
+Devastator rockets
+= Devastator 火箭弹
+Railgun ammo
+= 轨道炮弹药
+Shrink ray ammo
+= 缩小射线弹药
+Freeze ray ammo
+= 冰冻射线弹药
+AT laser ammo
+= AT 激光弹药
+AT captain laser ammo
+= AT 队长激光弹药
+Enforcer gun ammo
+= Enforcer 弹药
+Trip mines
+= 绊雷
+
+# Tony Hawk's Pro Skater 2
+
+A THPS2 CAREER .SAV file from the game folder. Cash and skater stats. Close the game first.
+= 游戏文件夹中的 THPS2 CAREER .SAV 文件。现金和滑手属性。请先关闭游戏。
+Game screen: cash and skater stats
+= 游戏界面：现金和滑手属性
+Skaters
+= 滑手
+Hangtime
+= 滞空时间
+Ollie
+= 豚跳
+Landing
+= 落地
+Switch stance
+= 反脚站姿
+Rail balance
+= 滑杆平衡
+Lip balance
+= 台缘平衡
+Manuals
+= 平衡滑行
