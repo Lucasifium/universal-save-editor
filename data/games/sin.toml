@@ -1,0 +1,24 @@
+name = "SiN"
+tab = "Player"
+accent = [150, 40, 40]
+kind = "SiN save"
+markers = ["/Player/Health"]
+subtitle = '''The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.'''
+tiles = [
+    ["Health", "/Player/Health"],
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"
+
+[[lists]]
+title = "Armor"
+path = "/Armor"
+shape = "map"
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"

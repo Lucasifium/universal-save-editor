@@ -18,6 +18,7 @@
 //! - NBA 2K Playgrounds 2: the SHA-1 and the size of the Unreal save that follows.
 //! - Two Point Hospital and Campus: see `two_point`.
 //! - Fight'N Rage: gzip with old bytes left after its end.
+//! - Disney Infinity, Mercenaries 2, Neverend: see the modules named after them.
 //! - Punch Club 2: XOR with a key text over a tree of values (see `gk`).
 
 use super::wasteland3::{lzf_compress, lzf_inflate};
@@ -56,6 +57,12 @@ pub enum Frame {
     GzipLeftover(Arc<Vec<u8>>),
     /// The whole file.
     TwoPoint(Arc<Vec<u8>>),
+    /// The whole file.
+    DisneyInfinity(Arc<Vec<u8>>),
+    /// The whole file.
+    Mercenaries2(Arc<Vec<u8>>),
+    /// The whole file.
+    Neverend(Arc<Vec<u8>>),
 }
 
 impl Frame {
@@ -75,6 +82,9 @@ impl Frame {
             Frame::Sha1Size => "SHA-1 and size in front (written again)",
             Frame::GzipLeftover(_) => "gzip with old bytes after it",
             Frame::TwoPoint(_) => "Two Point save container (LZ4)",
+            Frame::DisneyInfinity(_) => "Disney Infinity save (zlib, checksums written again)",
+            Frame::Mercenaries2(_) => "Mercenaries 2 save (zlib, CRC-32 written again)",
+            Frame::Neverend(_) => "Neverend save (zlib)",
         }
     }
 }
@@ -96,6 +106,9 @@ pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
         [b'g', b'K', b's', b'G', ..] => gotham(d),
         [b't', b'p', b'c' | b'h', b'l' | b'm' | b'p', ..] => super::two_point::open(d).map(|x| (Frame::TwoPoint(Arc::new(d.to_vec())), x)),
         [0x1F, 0x8B, 8, ..] => gzip_leftover(d),
+        [0xE3, 0x7B, 0xCF, 0x18, ..] => super::neverend::open(d).map(|x| (Frame::Neverend(Arc::new(d.to_vec())), x)),
+        _ if d.get(64..68) == Some(b"CMP1") => super::disney_infinity::open(d).map(|x| (Frame::DisneyInfinity(Arc::new(d.to_vec())), x)),
+        _ if d.len() == super::mercenaries2::SIZE => super::mercenaries2::open(d).map(|x| (Frame::Mercenaries2(Arc::new(d.to_vec())), x)),
         _ if d.get(24..28) == Some(b"GVAS") => sha1_size(d),
         [b'{', ..] => json_lines(d).or_else(|| bare_keys(d)),
         _ if d.len() > PC2_KEY.len() * 4 && d[4..16] == PC2_KEY[4..16] => {
@@ -157,6 +170,9 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
         Frame::GothamKnights(old) => pack_gotham(old, d),
         Frame::Sha1Size => pack_sha1_size(d),
         Frame::TwoPoint(old) => super::two_point::pack(old, d),
+        Frame::DisneyInfinity(old) => super::disney_infinity::pack(old, d),
+        Frame::Mercenaries2(old) => super::mercenaries2::pack(old, d),
+        Frame::Neverend(old) => super::neverend::pack(old, d),
         Frame::GzipLeftover(left) => {
             let mut z = flate2::write::GzEncoder::new(Vec::new(), Compression::default());
             z.write_all(d).map_err(|e| e.to_string())?;

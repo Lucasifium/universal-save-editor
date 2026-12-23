@@ -1,0 +1,38 @@
+name = "Gravity Circuit"
+tab = "Kai"
+accent = [90, 130, 220]
+kind = "bitser data (LÖVE)"
+markers = ["/rescueTokens", "/overallEnemyKills"]
+subtitle = '''slot<n>.sav (one file per slot) from %APPDATA%\Gravity Circuit\profile. Money, rescue tokens, health and burst. Close the game first.'''
+tiles = [
+    ["Money", "/money"],
+    ["Rescue tokens", "/rescueTokens"],
+]
+
+[[sections]]
+title = "Kai"
+rows = [
+    ["Money", "/money"],
+    ["Rescue tokens", "/rescueTokens"],
+    ["Tokens spent", "/spentTokens"],
+]
+
+[[sections]]
+title = "Health and burst"
+rows = [
+    ["Maximum health", "/maxHealth"],
+    ["Health with every booster", "/maxBoostedHealth"],
+    ["Health boosters found", "/healthBoostersPickedUp"],
+    ["Maximum burst", "/maxBurst"],
+    ["Burst with every booster", "/maxBoostedBurst"],
+    ["Burst boosters found", "/energyBoostersPickedUp"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Game cleared", "/gameCleared"],
+    ["New Game+", "/newGamePlus"],
+    ["Deaths", "/overallDeaths"],
+    ["Enemies defeated", "/overallEnemyKills"],
+]

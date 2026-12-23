@@ -1,0 +1,44 @@
+name = "Wizardry: Bane of the Cosmic Forge"
+tab = "Party"
+accent = [70, 90, 150]
+kind = "Wizardry: Bane of the Cosmic Forge save"
+markers = ["/Party"]
+subtitle = '''The SAVEGAME.DBS file from the game folder. Gold, experience, attributes and spell points. Close the game first.'''
+
+[[tables]]
+title = "Party"
+path = "/Party"
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Gold", "/Gold"],
+    ["Hit points", "/Hit points"],
+    ["Stamina", "/Stamina"],
+    ["Monster kills", "/Monster kills"],
+]
+
+[[tables]]
+title = "Attributes"
+path = "/Attributes"
+cols = [
+    ["Strength", "/Strength"],
+    ["Intelligence", "/Intelligence"],
+    ["Piety", "/Piety"],
+    ["Vitality", "/Vitality"],
+    ["Dexterity", "/Dexterity"],
+    ["Speed", "/Speed"],
+    ["Personality", "/Personality"],
+    ["Karma", "/Karma"],
+]
+
+[[tables]]
+title = "Spell points"
+path = "/Spell points"
+cols = [
+    ["Fire", "/Fire"],
+    ["Water", "/Water"],
+    ["Air", "/Air"],
+    ["Earth", "/Earth"],
+    ["Mental", "/Mental"],
+    ["Magic", "/Magic"],
+]

@@ -17,6 +17,7 @@ use serde_json::Value;
 use std::io::{Cursor, Read, Write};
 use std::sync::Arc;
 
+const HERO_ENTRY: &str = r"entity_data\ent.xml";
 const MAX_LAYERS: usize = 10;
 const BOM: &[u8] = &[0xEF, 0xBB, 0xBF];
 
@@ -1228,6 +1229,8 @@ fn generic_unzip(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
         Some(n) => n.clone(),
         // Pillars of Eternity II has hundreds of maps beside the party's entry.
         None if names.iter().any(|n| n == fmt::pillars2::ENTRY) && names.iter().any(|n| n == "gameglobalobjects.lvl") => fmt::pillars2::ENTRY.to_string(),
+        // Hard to Be a God has the hero among hundreds of entries about the map.
+        None if names.iter().any(|n| n.ends_with(HERO_ENTRY)) => names.iter().find(|n| n.ends_with(HERO_ENTRY)).cloned()?,
         // Star Wars: Zero Company keeps the campaign in one entry among several Unreal ones.
         None if names.iter().any(|n| n == fmt::zero_company::ENTRY) && fmt::zero_company::BESIDE.iter().all(|b| names.iter().any(|n| n == b)) => fmt::zero_company::ENTRY.to_string(),
         // The Fall: the party is in the area it stands in, and the other areas can be as big.

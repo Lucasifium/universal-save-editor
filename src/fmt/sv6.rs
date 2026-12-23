@@ -82,7 +82,7 @@ fn repeat_decode(s: &[u8]) -> Option<Vec<u8>> {
     Some(o)
 }
 
-fn decode(enc: u8, s: &[u8]) -> Option<Vec<u8>> {
+pub(super) fn decode_chunk(enc: u8, s: &[u8]) -> Option<Vec<u8>> {
     match enc {
         0 => Some(s.to_vec()),
         1 => rle_decode(s),
@@ -137,7 +137,7 @@ pub(super) fn rle_encode(s: &[u8]) -> Vec<u8> {
     o
 }
 
-fn sum(d: &[u8]) -> u32 {
+pub(super) fn sum(d: &[u8]) -> u32 {
     d.iter().fold(0u32, |a, &b| a.wrapping_add(b as u32))
 }
 
@@ -184,13 +184,13 @@ pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
         chunks.push((p, enc, end));
         p = end;
     }
-    let header = decode(chunks.first()?.1, &d[5..chunks[0].2])?;
+    let header = decode_chunk(chunks.first()?.1, &d[5..chunks[0].2])?;
     // A saved game: type 0, the game's own magic number, no packed objects.
     if header.len() != 0x20 || header[0] != 0 || header[2] != 0 || header[3] != 0 || u32_at(&header, 8)? != MAGIC || chunks.len() != 5 {
         return None;
     }
     let (start, enc, end) = *chunks.last()?;
-    let mut inner = decode(enc, &d[start + 5..end])?;
+    let mut inner = decode_chunk(enc, &d[start + 5..end])?;
     let tail = tail_at(&inner)?;
     let original = Arc::new(inner.clone());
     let cash = u32_at(&inner, tail + CASH)?;
