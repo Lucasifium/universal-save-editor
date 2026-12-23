@@ -64000,3 +64000,97 @@ This save fits more than one game:
 
 These games keep their saves the same way. Pick the one you play.
 = Questi giochi salvano allo stesso modo. Scegli quello a cui giochi.
+
+# DuckTales: Remastered
+
+save0.sav from %APPDATA%\\Wayforward Technologies\\DuckTales, one file per slot. Money. Close the game first.
+= save0.sav da %APPDATA%\Wayforward Technologies\DuckTales, un file per slot. Denaro. Chiudi prima il gioco.
+Scrooge
+= Paperone
+
+# Kaze and the Wild Masks
+
+savefile.kaz from the game's Steam cloud folder. Levels. Close the game first.
+= savefile.kaz dalla cartella Steam Cloud del gioco. Livelli. Chiudi prima il gioco.
+Game screen: levels
+= Schermata di gioco: livelli
+Bonus 1
+= Bonus 1
+Bonus 2
+= Bonus 2
+
+# Ben 10: Power Trip
+
+SaveData0.save from AppData\\LocalLow\\PHL Collective\\Ben 10-2. Alien points and alien upgrades. Close the game first.
+= SaveData0.save da AppData\LocalLow\PHL Collective\Ben 10-2. Punti alieno e potenziamenti degli alieni. Chiudi prima il gioco.
+Game screen: alien points and alien upgrades
+= Schermata di gioco: punti alieno e potenziamenti degli alieni
+Alien points
+= Punti alieno
+Alien upgrades (0 to 3)
+= Potenziamenti degli alieni (da 0 a 3)
+Heatblast
+= Heatblast
+Four Arms
+= Four Arms
+Cannonbolt
+= Cannonbolt
+Grey Matter
+= Grey Matter
+Wildvine
+= Wildvine
+XLR8
+= XLR8
+Upgrade (Mechamorph)
+= Upgrade (Mechamorph)
+Diamondhead
+= Diamondhead
+Overflow
+= Overflow
+Stinkfly
+= Stinkfly
+Omnitrix
+= Omnitrix
+
+# Gato Roboto
+
+save0.ini to save2.ini from %LOCALAPPDATA%\\GatoRoboto_patch_1_1\\default. Maximum health and palettes. Close the game first.
+= Da save0.ini a save2.ini in %LOCALAPPDATA%\GatoRoboto_patch_1_1\default. Salute massima e tavolozze. Chiudi prima il gioco.
+Game screen: maximum health and palettes
+= Csalute massima e tavolozze
+Palette 2
+= Tavolozza 2
+Palette 3
+= Tavolozza 3
+Palette 4
+= Tavolozza 4
+Palette 5
+= Tavolozza 5
+Palette 6
+= Tavolozza 6
+Palette 7
+= Tavolozza 7
+Palette 8
+= Tavolozza 8
+Palette 9
+= Tavolozza 9
+Palette 10
+= Tavolozza 10
+Palette 11
+= Tavolozza 11
+Palette 12
+= Tavolozza 12
+Palette 13
+= Tavolozza 13
+Palette 14
+= Tavolozza 14
+Palette 15
+= Tavolozza 15
+Palettes
+= Tavolozze
+K
+= K
+Z
+= Z
+Kiki
+= Kiki

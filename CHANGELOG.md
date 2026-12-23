@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Gato Roboto: new screen for maximum health and the colour palettes.
+- Ben 10: Power Trip: new screen for alien points and the upgrade level of each alien.
+- Kaze and the Wild Masks: new screen for completed levels, bonus rooms and letters.
+- DuckTales: Remastered: new screen for the money you can spend.
 - Rayman Redemption: new screen for Tings, lives and health.
 - Worms Forts: Under Siege: new screen to unlock weapons, missions, maps, hats, flags, gravestones, voices and Fortapedia pages.
 - Worms 3D: new screen to unlock weapons, maps, challenges, game styles, voices and Wormapedia pages.
