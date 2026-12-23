@@ -212,4 +212,10 @@ mod tests {
         let new = SAVE.replace("cash 250", "cash 12000").replace("qty 1 id", "qty 30 id");
         assert_eq!(String::from_utf8(t.to_bytes().unwrap()).unwrap(), new);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("SAVE", SAVE.as_bytes(), 30);
+    }
 }

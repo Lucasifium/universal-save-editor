@@ -1,4 +1,5 @@
-//! Borderlands 2 and Borderlands: The Pre-Sequel characters (`SaveNNNN.sav`).
+//! Borderlands 2 and Borderlands: The Pre-Sequel characters (`SaveNNNN.sav`), and those of Tiny
+//! Tina's Assault on Dragon Keep, Borderlands 2 as a game of its own, with "PSG" for "WSG".
 //!
 //! The file is a SHA-1 of the rest, the unpacked size (big-endian) and one LZO1X block;
 //! that outer part is a `Layer` in `formats.rs` (`unpack` / `pack` here). Inside is the
@@ -229,8 +230,10 @@ pub fn pack(inner: &[u8]) -> Result<Vec<u8>, String> {
 
 // ------------------------------------------------------------------ WSG blob
 
+const DRAGON_KEEP: &[u8; 3] = b"PSG";
+
 pub fn looks(d: &[u8]) -> bool {
-    d.len() > 19 && &d[4..7] == b"WSG" && u32::from_be_bytes(d[0..4].try_into().unwrap()) as usize + 4 == d.len()
+    d.len() > 19 && (d[4..7] == *b"WSG" || d[4..7] == *DRAGON_KEEP) && u32::from_be_bytes(d[0..4].try_into().unwrap()) as usize + 4 == d.len()
 }
 
 pub fn crc32(d: &[u8]) -> u32 {
@@ -375,7 +378,7 @@ fn encode(like: &[u8], proto: &[u8]) -> Result<Vec<u8>, String> {
     let w = |v: u32| if h.big_endian { v.to_be_bytes() } else { v.to_le_bytes() };
     let body = huff_encode(proto);
     let mut out = vec![0u8; 4];
-    out.extend_from_slice(b"WSG");
+    out.extend_from_slice(&like[4..7]);
     out.extend(w(2));
     out.extend(w(crc32(proto)));
     out.extend(w(proto.len() as u32));
@@ -475,6 +478,8 @@ pub struct GearRules {
 }
 
 pub const BL2: GearRules = GearRules { version: 7, code: "BL2", max_level: 80 };
+/// Assault on Dragon Keep, where characters end at level 35.
+pub const KEEP: GearRules = GearRules { version: 7, code: "BL2", max_level: 35 };
 pub const TPS: GearRules = GearRules { version: 10, code: "BLOZ", max_level: 70 };
 
 /// The rules of the game a serial is from.
@@ -624,7 +629,8 @@ impl Bl2Backend {
     fn range(&self, t: &Target) -> (i64, i64) {
         match t {
             Target::Int(2) => (1, self.max_level),
-            Target::Int(7) => (0, 2),
+            // Assault on Dragon Keep has no third playthrough.
+            Target::Int(7) => (0, if self.gear.max_level == KEEP.max_level { 1 } else { 2 }),
             Target::Int(_) | Target::Currency(_) => (0, i64::from(i32::MAX)),
             Target::BlackMarket(BACKPACK_SDU | BANK_SDU) => (0, MAX_STORAGE_SDU),
             Target::BlackMarket(_) => (0, MAX_AMMO_SDU),
@@ -839,6 +845,7 @@ impl Backend for Bl2Backend {
 }
 
 pub const KIND_BL2: &str = "Borderlands 2 character";
+pub const KIND_KEEP: &str = "Tiny Tina's Assault on Dragon Keep character";
 pub const KIND_TPS: &str = "Borderlands: The Pre-Sequel character";
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -860,6 +867,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         })
         .collect();
     let tps = class.map_or_else(|| resources.iter().any(|r| r.0 == "Laser"), |c| c.3);
+    let keep = &d[4..7] == DRAGON_KEEP;
     let mut view = Map::new();
     let mut editable = HashMap::new();
     let mut targets = vec![];
@@ -875,7 +883,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     add(&mut view, "Character", "Name", name.into(), None);
     add(&mut view, "Character", "Class", class.map_or_else(|| class_obj.clone(), |c| c.1.to_string()).into(), None);
     add(&mut view, "Character", "Vault hunter", class.map_or("", |c| c.2).into(), None);
-    add(&mut view, "Character", "Game", if tps { "Borderlands: The Pre-Sequel" } else { "Borderlands 2" }.into(), None);
+    add(&mut view, "Character", "Game", if tps { "Borderlands: The Pre-Sequel" } else if keep { "Tiny Tina's Assault on Dragon Keep" } else { "Borderlands 2" }.into(), None);
     for (num, label) in [(2, "Level"), (3, "Experience"), (4, "Skill points")] {
         if let Some(n) = int(num) {
             add(&mut view, "Character", label, n.into(), Some(Target::Int(num)));
@@ -922,7 +930,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
     // Gear: one row per entry (an unreadable one too, so rows line up with the save's lists).
     // Gear can have its level changed, be removed when it isn't equipped, and be shared as codes.
-    let gear = if tps { TPS } else { BL2 };
+    let gear = if tps { TPS } else if keep { KEEP } else { BL2 };
     for (num, key) in GEAR_LISTS {
         let mut rows = vec![];
         for (i, f) in pb::all(&top, num).enumerate() {
@@ -978,8 +986,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let n = |group: &str, key: &str| view.get(group)?.get(key)?.as_i64();
         Some((n("SDU upgrades", name)?, n("Character", &format!("{name} room"))?))
     });
-    let backend = Bl2Backend { rooms, blob: Arc::new(d.to_vec()), proto: Arc::new(proto), targets, max_level: if tps { 70 } else { 80 }, gear };
-    let kind = if tps { KIND_TPS } else { KIND_BL2 };
+    let backend = Bl2Backend { rooms, blob: Arc::new(d.to_vec()), proto: Arc::new(proto), targets, max_level: gear.max_level, gear };
+    let kind = if tps { KIND_TPS } else if keep { KIND_KEEP } else { KIND_BL2 };
     let note = if tps {
         crate::i18n::tx("Level, experience, skill points, money, Moonstone, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.")
     } else {
@@ -1039,7 +1047,8 @@ pub(crate) mod tests {
     }
 
     pub fn sample_blob(tps: bool) -> Vec<u8> {
-        let mut like = vec![0u8; 19];
+        let mut like = b"\0\0\0\0WSG".to_vec();
+        like.resize(19, 0);
         like[7..11].copy_from_slice(&2u32.to_le_bytes());
         encode(&like, &sample_proto(tps)).unwrap()
     }
@@ -1050,6 +1059,18 @@ pub(crate) mod tests {
             let e = huff_encode(data);
             assert_eq!(huff_decode(&e, data.len()).unwrap(), data);
         }
+    }
+
+    #[test]
+    fn dragon_keep_ends_at_level_35() {
+        let mut blob = sample_blob(false);
+        blob[4] = b'P';
+        let mut doc = parse(&unpack(&pack(&blob).unwrap()).unwrap()).unwrap();
+        assert_eq!(doc.kind_name, KIND_KEEP);
+        assert!(doc.set("/Character/Level", 36.into()).is_err() && doc.set("/Character/Playthroughs completed", 2.into()).is_err());
+        doc.set("/Character/Level", 35.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((&out[4..7], &parse(&out).unwrap().view["Character"]["Level"]), (&b"PSG"[..], &35.into()));
     }
 
     #[test]

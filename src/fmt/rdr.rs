@@ -543,7 +543,7 @@ impl Save2<'_> {
             return None;
         }
         let (h, start, len) = f.blocks[block - 1];
-        (off <= len && need <= len - off).then_some((h, start + off, len - off))
+        (off <= len && need <= len - off).then(|| (h, start + off, len - off))
     }
 
     /// The items of the inventory in use: (frame, item structure, record, [Guid, ItemId, Quantity]).

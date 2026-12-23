@@ -306,4 +306,11 @@ mod tests {
         let inner = unpack(&out, &world(&out).unwrap()).unwrap();
         assert!(crate::fmt::find_bytes(&inner, b"  - &$b \n  Gold: 7\n  Ingots:\n").is_some());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("save", &save("  Gold: 180\n"), 30);
+        crate::edit_fuzz::edits_hold("save", &save(""), 30);
+    }
 }

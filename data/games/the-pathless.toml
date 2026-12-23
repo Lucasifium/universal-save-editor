@@ -1,0 +1,25 @@
+name = "The Pathless"
+tab = "Hunter"
+accent = [90, 170, 150]
+kind = "Unreal Engine properties"
+markers = ["/ProgressData/CollectibleCountData/ESquidCollectibleType::Crystal", "/CharacterData/HunterSpirit"]
+subtitle = '''PathlessSave_ManualSave<number>.sav from %LOCALAPPDATA%\Pathless\Saved\SaveGames. Crystals, spirit and statistics. Close the game first.'''
+tiles = [
+    ["Crystals", "/ProgressData/CollectibleCountData/ESquidCollectibleType::Crystal"],
+    ["Game time (seconds)", "/TimeData/GameTime"],
+]
+
+[[sections]]
+title = "Hunter"
+rows = [
+    ["Crystals", "/ProgressData/CollectibleCountData/ESquidCollectibleType::Crystal"],
+    ["Spirit", "/CharacterData/HunterSpirit"],
+]
+
+[[sections]]
+title = "Statistics"
+rows = [
+    ["Lore found", "/ProgressData/LoreCount"],
+    ["Talismans shot", "/ProgressData/TalismanShotCount"],
+    ["Times the eagle was petted", "/ProgressData/BirdPetCount"],
+]
