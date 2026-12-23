@@ -1,7 +1,6 @@
 //! Silent Hill 4: The Room saves for PC (`sh4.sav`): a short table, then a list of the saves and
 //! 30 saves of one size. Every part is scrambled with its own run of numbers, and starts with its
-//! own size, which gives the numbers away. No checksum: saves of the same moment differ only in
-//! the word at 0x28.
+//! own size, which gives the numbers away. The last 16 bytes are the MD5 of the file before them.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
@@ -13,7 +12,9 @@ const LIST: usize = 0x7C;
 const LIST_SIZE: usize = 0x5E4;
 const SLOT: usize = 0x5A30;
 const SLOTS: usize = 30;
-const SIZE: usize = LIST + LIST_SIZE + SLOTS * SLOT + 16;
+/// The MD5 of everything before it, as it is in the file.
+const SUM: usize = LIST + LIST_SIZE + SLOTS * SLOT;
+const SIZE: usize = SUM + 16;
 /// The start of the file, the same in every save.
 const START: [u8; 8] = [0x05, 0xF0, 0xFF, 0x7F, 1, 0, 0, 0];
 /// Where the parts of a save start, from its place 0x2C on.
@@ -70,7 +71,20 @@ fn turn(outer: &[u8], d: &mut [u8]) {
 fn put(outer: &[u8], clear: &[u8]) -> Vec<u8> {
     let mut d = clear.to_vec();
     turn(outer, &mut d);
+    if sum_ok(outer) {
+        let sum = md5(&d[..SUM]);
+        d[SUM..].copy_from_slice(&sum);
+    }
     d
+}
+
+fn md5(d: &[u8]) -> [u8; 16] {
+    use md5::{Digest, Md5};
+    Md5::digest(d).into()
+}
+
+fn sum_ok(d: &[u8]) -> bool {
+    d.len() == SIZE && d[SUM..] == md5(&d[..SUM])
 }
 
 fn used(d: &[u8], at: usize) -> bool {
@@ -166,6 +180,19 @@ mod tests {
         assert!(out.iter().zip(&d).filter(|(a, b)| a != b).count() <= 6);
         let again = crate::fmt::parse_binary(&out).unwrap();
         assert_eq!((&again.view["Ammo"]["Slot 1"]["Pistol bullets"], &again.view["Health"]["Slot 2"]["Henry"]), (&999.into(), &100.0.into()));
+    }
+
+    #[test]
+    fn the_sum_at_the_end_is_written_again() {
+        let mut d = sample();
+        let sum = md5(&d[..SUM]);
+        d[SUM..].copy_from_slice(&sum);
+        let mut doc = crate::fmt::parse_binary(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        doc.set("/Ammo/Slot 1/Pistol bullets", 999.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert!(sum_ok(&out) && out != d);
+        assert_eq!(parse(&out).unwrap().view["Ammo"]["Slot 1"]["Pistol bullets"], 999);
     }
 
     #[test]

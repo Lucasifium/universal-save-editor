@@ -72,7 +72,7 @@ impl App {
         };
         // The format may have adjusted the value (e.g. rounded to a 32-bit float).
         let v = self.doc.as_ref().and_then(|d| root(&d.content)).and_then(|r| r.pointer(&ptr)).cloned().unwrap_or(v);
-        let copies = if before == v { vec![] } else { self.set_copies(&ptr, &v) };
+        let copies = if before == v { vec![] } else { self.set_copies(&ptr, &before, &v) };
         if before == v && derived.is_empty() {
             return Ok(false);
         }
@@ -122,10 +122,24 @@ impl App {
 
     /// Some games keep a value in two places. Sets the other places of the one at `ptr`, and
     /// returns what changed as (path, before, after). Back at the file's value, they go back too.
-    fn set_copies(&mut self, ptr: &str, v: &Value) -> Vec<(String, Value, Value)> {
+    fn set_copies(&mut self, ptr: &str, before: &Value, v: &Value) -> Vec<(String, Value, Value)> {
         let Some(Doc { game: Some(crate::game_ui::Game::Simple(i)), .. }) = &self.doc else { return vec![] };
         let copies = self.doc.as_ref().and_then(|d| root(&d.content)).map_or_else(Vec::new, |r| crate::game_ui::simple::copies(*i, r, ptr));
         let mut out = vec![];
+        if let (Some(to), Some(d)) = (crate::game_ui::simple::total(*i, ptr), &self.doc) {
+            let was = |p: &str| root(&d.baseline).and_then(|b| b.pointer(p)).and_then(Value::as_i64);
+            if let (Some(n), Some(points), Some(total)) = (v.as_i64(), was(ptr), was(to)) {
+                let now = root(&d.content).and_then(|r| r.pointer(to)).and_then(Value::as_i64);
+                // A total typed in by hand stays as it is.
+                let follows = before.as_i64().is_some_and(|b| now == Some(total.saturating_add(b).saturating_sub(points)));
+                let new = Value::from(total.saturating_add(n).saturating_sub(points));
+                if follows && now != new.as_i64() {
+                    if let Ok(Some((old, _))) = self.set_value(to, new.clone()) {
+                        out.push((to.to_string(), old, new));
+                    }
+                }
+            }
+        }
         for to in copies {
             let Some(d) = &self.doc else { break };
             let Some(old) = root(&d.content).and_then(|r| r.pointer(&to)) else { continue };
@@ -283,8 +297,17 @@ impl App {
         }
         let start = self.undo.len();
         self.trace = Some(vec![]);
+        // Putting values back (at no time of its own) can't go wrong this way.
+        let again = if now.is_finite() && !self.big() { edits.clone() } else { vec![] };
+        let prior = if many { None } else { self.last_step() };
         for (ptr, v) in edits {
             self.apply_edit(ptr, v, now);
+        }
+        if !again.is_empty() && self.trace.as_ref().is_some_and(|t| !t.is_empty()) {
+            if let Some((ptr, why)) = self.keep_what_fits(start, prior, again, now).pop() {
+                self.fail(trf("Can't use that value: {0}.", &[&why.trim_end_matches('.')]));
+                self.error_ptr = Some(ptr);
+            }
         }
         let mut seen = HashSet::new();
         let mut touched: Vec<String> = self.trace.take().unwrap_or_default();
@@ -301,6 +324,83 @@ impl App {
                 self.touched.leave_group(p);
             }
         }
+    }
+
+    /// Is the file too big to try writing it after an edit?
+    fn big(&self) -> bool {
+        self.doc.as_ref().and_then(|d| d.stamp.as_ref()).is_some_and(|s| s.len() > 16 << 20)
+    }
+
+    fn fits(&self, always: bool) -> Result<(), String> {
+        match self.doc.as_ref().map(|d| &d.content) {
+            Some(Content::Tree(t)) => t.fits(always),
+            Some(json @ Content::Json { .. }) => {
+                let doc = self.doc.as_ref().expect("a document is open");
+                let small = doc.stamp.as_ref().is_none_or(|s| s.len() <= 1 << 20);
+                // The perk points a PAYDAY 2 save can hold depend on those spent; a form holds
+                // only what its layout has room for.
+                let strict = |l: &Layer| matches!(l, Layer::Payday2 { .. }) || small && matches!(l, Layer::Form(_) | Layer::DeadIsland { .. });
+                if doc.layers.iter().any(strict) { formats::encode(&doc.layers, json).map(drop) } else { Ok(()) }
+            }
+            _ => Ok(()),
+        }
+    }
+
+    /// Takes back the undo steps made since the stack held `start`. An edit merged into the last
+    /// step leaves that step as it was, `prior`.
+    fn take_back(&mut self, start: usize, prior: Option<Change>) {
+        for _ in 0..self.undo.len().saturating_sub(start).max(1) {
+            self.undo_redo(true);
+            self.redo.pop();
+        }
+        if let Some(step) = prior {
+            self.redo.push(step);
+            self.undo_redo(false);
+        }
+    }
+
+    /// After `edits`: when the save can't be written with them (a full bag), takes them back and
+    /// returns those with the reason. Of several, the ones that do fit are made again one at a
+    /// time. `start` and `prior` are how long the undo stack was and its last step then.
+    pub(super) fn keep_what_fits(&mut self, start: usize, prior: Option<Change>, edits: Vec<(String, Value)>, now: f64) -> Vec<(String, String)> {
+        // A shorter stack: the edit put a value back where it was.
+        if self.big() || self.undo.len() < start {
+            return vec![];
+        }
+        let Err(why) = self.fits(false) else { return vec![] };
+        let merged = self.undo.len() == start;
+        self.take_back(start, prior.filter(|_| merged));
+        // Another edit is in the way already: not the fault of these.
+        if self.fits(true).is_err() {
+            for (ptr, v) in edits {
+                self.last_edit = None;
+                let _ = self.try_edit(ptr, v, now);
+            }
+            return vec![];
+        }
+        let slow = matches!(self.doc.as_ref().map(|d| &d.content), Some(Content::Tree(t)) if t.slow_to_write());
+        // More at a time are not worth the wait.
+        if edits.len() == 1 || edits.len() > if slow { 20 } else { 400 } {
+            return edits.into_iter().map(|(ptr, _)| (ptr, why.clone())).collect();
+        }
+        let mut out = vec![];
+        for (ptr, v) in edits {
+            let start = self.undo.len();
+            self.last_edit = None;
+            if self.try_edit(ptr.clone(), v, now) != Ok(true) {
+                continue;
+            }
+            if let Err(e) = self.fits(true) {
+                self.take_back(start, None);
+                out.push((ptr, e));
+            }
+        }
+        out
+    }
+
+    /// The last undo step, for `keep_what_fits` after an edit that may be merged into it.
+    pub(super) fn last_step(&self) -> Option<Change> {
+        self.undo.last().filter(|c| matches!(c, Change::Value { before, .. } if !before.is_array())).cloned()
     }
 
     /// Folds the undo steps made since the stack held `start` into one, so a bulk edit or a

@@ -695,8 +695,9 @@ fn parse_sekiro(d: &[u8]) -> Result<TreeDoc, String> {
     // How many Spirit Emblems can be carried; those carried are an item (Items, Spirit Emblem).
     b.num("Character", "Spirit Emblem capacity", &[o + 0x12E], 1, (0, 99), "Spirit Emblem capacity");
     // Vitality and posture are stored three times (current, maximum, base); edit all together.
-    b.num("Status", "Vitality", &[o, o + 4, o + 8], 4, (1, 99_999), "Vitality");
-    b.num("Status", "Posture", &[o + 0x1C, o + 0x20, o + 0x24], 4, (1, 99_999), "Posture");
+    // `find_sekiro` knows the character by them, so they stay within what it looks for.
+    b.num("Status", "Vitality", &[o, o + 4, o + 8], 4, (100, 20_000), "Vitality");
+    b.num("Status", "Posture", &[o + 0x1C, o + 0x20, o + 0x24], 4, (50, 5_000), "Posture");
     // Skills: experience toward the next skill point (the game hands out a point once it's
     // full), how many points have been earned and all experience ever gained. Points to
     // spend are an item (Items, Skill Point).
@@ -929,6 +930,7 @@ mod tests {
         doc.set("/Gestures/Bow", Value::Bool(false)).unwrap();
         doc.set("/Gestures/Polite Bow", Value::Bool(true)).unwrap();
         assert!(doc.set("/Memorised spells/Slot 2", Value::from("[Sorcery] Comet")).is_err(), "not carried");
+        assert!(doc.set("/Memorised spells/Slot 2", Value::from("[Sorcery] Glintstone Pebble")).is_err(), "memorised already");
         assert!(!doc.choices("/Memorised spells/Slot 2").unwrap().contains(&"[Sorcery] Glintstone Pebble".to_string()), "already memorised");
         doc.set("/Memorised spells/Slot 2", Value::from("[Incantation] Catch Flame")).unwrap();
         doc.set("/Memorised spells/Slot 1", Value::from("(empty)")).unwrap();
@@ -1332,6 +1334,9 @@ mod tests {
         assert_eq!((v(&doc, "/Status/Max HP"), v(&doc, "/Status/HP")), (Value::from(1000), Value::from(1000)));
         // Flasks and spells.
         assert!(doc.set("/Flasks/Estus Flask uses", Value::from(15)).is_err(), "the flasks share 15");
+        doc.set("/Flasks/Ashen Estus Flask uses", Value::from(0)).unwrap();
+        assert!(doc.set("/Flasks/Estus Flask uses", Value::from(0)).is_err(), "one use has to stay");
+        doc.set("/Flasks/Ashen Estus Flask uses", Value::from(1)).unwrap();
         doc.set("/Flasks/Estus Flask uses", Value::from(14)).unwrap();
         doc.set("/Flasks/Flask level", Value::from(10)).unwrap();
         assert_eq!(v(&doc, "/Items/Slot 6/Item"), "Ashen Estus Flask +10");

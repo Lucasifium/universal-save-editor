@@ -33,6 +33,10 @@ struct PanelSeen {
 thread_local! {
     /// Pointers the screen read, while a save is being made up for it.
     static READS: RefCell<Option<BTreeSet<String>>> = const { RefCell::new(None) };
+    /// Values the screen drew a box, switch or drop-down for, while that is asked for.
+    static EDITORS: RefCell<Option<BTreeSet<String>>> = const { RefCell::new(None) };
+    /// Rows of tabs inside the screen, with how many each has, noted along with those.
+    static TABS: RefCell<Vec<(String, usize)>> = const { RefCell::new(vec![]) };
     /// Panels drawn, while a frame is being checked.
     static PANELS: RefCell<Option<Vec<PanelSeen>>> = const { RefCell::new(None) };
     /// Every tab drawn at once, each laid out as when it is the open one (see `columns`).
@@ -53,6 +57,34 @@ pub(crate) fn note_read(p: &str) {
             }
         }
     });
+}
+
+/// Called by `GameCtx` for each value it draws a control for.
+pub(crate) fn note_editor(p: &str) {
+    EDITORS.with(|e| {
+        if let Some(s) = e.borrow_mut().as_mut() {
+            s.insert(p.to_string());
+        }
+    });
+}
+
+/// Called by `game_ui::tabs` for each row of tabs it draws.
+pub(crate) fn note_tabs(id: &str, n: usize) {
+    if EDITORS.with(|e| e.borrow().is_some()) {
+        TABS.with(|t| t.borrow_mut().push((id.to_string(), n)));
+    }
+}
+
+/// The rows of tabs drawn since this was last asked, by id, with how many tabs each has.
+pub(crate) fn tabs_drawn() -> Vec<(String, usize)> {
+    TABS.with(|t| std::mem::take(&mut *t.borrow_mut()))
+}
+
+/// The values `draw` shows a control for.
+pub(crate) fn editors_drawn<T>(draw: impl FnOnce() -> T) -> (T, BTreeSet<String>) {
+    EDITORS.with(|e| *e.borrow_mut() = Some(BTreeSet::new()));
+    let r = draw();
+    (r, EDITORS.with(|e| e.borrow_mut().take()).unwrap_or_default())
 }
 
 /// Called by `game_ui::panel` at the end of its card: notes the card's room and content.

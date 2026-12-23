@@ -177,7 +177,7 @@ pub fn open(data: &[u8]) -> Option<Vec<u8>> {
         if list == WEAPONS {
             let c = f32::from_bits(u32_at(data, item.condition())?);
             if (0.0..10_000.0).contains(&c) {
-                one["Condition"] = json!((f64::from(c) * 100.0).round() / 100.0);
+                one["Condition"] = crate::tree::f32_value(c);
             }
         } else {
             one[if list == GUNS { "Rounds loaded" } else { "Amount" }] = json!(u32_at(data, item.count())?);

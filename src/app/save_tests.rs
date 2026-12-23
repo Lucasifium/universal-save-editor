@@ -273,6 +273,40 @@ fn originals(app: &App, ptrs: &[&str]) -> Vec<(String, Value)> {
 }
 
 #[test]
+fn what_the_save_has_no_room_for_is_taken_back() {
+    let _l = locks();
+    let s = Scratch::new("fits");
+    let ctx = window();
+    let path = s.0.join("sg00.sav");
+    std::fs::write(&path, crate::fmt::warband::tests::sample()).unwrap();
+    let mut app = App::with(&ctx, Settings::default(), false);
+    app.load(&path);
+    // The bag has some 30 places.
+    app.apply_edits(vec![("/Inventory/Item 9".into(), json!(96))], 0.0);
+    assert_eq!(value(&app, "/Inventory/Item 9"), Some(json!(1)));
+    assert!(app.undo.is_empty() && app.redo.is_empty() && !app.dirty);
+    assert!(app.status.contains("room"), "{}", app.status);
+    // Of several, the ones that fit stay, in one step.
+    app.apply_edits(vec![("/Inventory/Item 9".into(), json!(3)), ("/Inventory/Item 5".into(), json!(96)), ("/Player/Gold".into(), json!(777))], 10.0);
+    assert_eq!([value(&app, "/Inventory/Item 9"), value(&app, "/Inventory/Item 5")], [Some(json!(3)), Some(json!(1))]);
+    assert_eq!(app.undo.len(), 1);
+    let d = app.doc.as_ref().unwrap();
+    assert!(super::saving::build_save(&d.layers, &d.content, &d.opts).is_ok());
+    app.undo_redo(true);
+    assert_eq!(value(&app, "/Inventory/Item 9"), Some(json!(1)));
+    // One that doesn't fit typed over one that does goes back to that one.
+    app.apply_edits(vec![("/Inventory/Item 9".into(), json!(3))], 20.0);
+    app.apply_edits(vec![("/Inventory/Item 9".into(), json!(96))], 20.5);
+    assert_eq!((value(&app, "/Inventory/Item 9"), app.undo.len()), (Some(json!(3)), 1));
+    app.undo_redo(true);
+    assert_eq!(value(&app, "/Inventory/Item 9"), Some(json!(1)));
+    // Once something doesn't fit already, other edits are left alone.
+    app.apply_edit("/Inventory/Item 9".into(), json!(96), 30.0);
+    app.apply_edits(vec![("/Player/Gold".into(), json!(778))], 40.0);
+    assert_eq!(value(&app, "/Player/Gold"), Some(json!(778)));
+}
+
+#[test]
 fn a_mass_edit_is_one_undo_step_and_one_change_group() {
     let _l = locks();
     let s = Scratch::new("group");

@@ -51,6 +51,10 @@ pub const PICKS: &[Pick] = &[
 /// Swords 15 to 21 came with updates and have no public name, so they aren't offered.
 const GHOSTRUNNER_SWORDS: &[(i64, &str)] = &[(0, "Seisouken"), (1, "TsuruGR-74"), (2, "Sentinel"), (3, "Twilight Seisouken"), (4, "Yama"), (5, "Kinteki Seisouken"), (6, "Venom TsuruGR"), (7, "Vintage Sentinel"), (8, "TsuruGR Nini-chan"), (9, "Modified Carbon Yama"), (10, "Izanami"), (11, "Void Dragon TsuruGR"), (12, "Izanami Unchained"), (13, "Dharma Street Yama"), (14, "Chrome Izanami")];
 
+/// Values whose total the game keeps as well: `(screen, edited value, total)`. The total moves by as
+/// much as the value did.
+pub const TOTALS: &[(&str, &str, &str)] = &[("PAYDAY 2", "/SkillTreeManager/specializations/points", "/SkillTreeManager/specializations/total_points")];
+
 /// Values the game keeps twice: `(screen, edited value, copy)`. When the first is changed the copy
 /// is set to the same number, so the two never disagree. A copy that is a yes or no ("owned" beside
 /// a count) is set to whether the number is above 0, and a copy kept as text stays text.

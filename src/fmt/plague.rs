@@ -106,6 +106,14 @@ impl Backend for Plague {
         Ok(lines.map(|(i, l)| if i == self.line { format!("0:{packed}") } else { l.to_string() }).collect::<Vec<_>>().join("\n").into_bytes())
     }
 
+    /// The cure to two places, as it is shown when the save is read again.
+    fn normalize(&self, leaf: usize, v: Value) -> Value {
+        match (&VALUES[leaf].1, v.as_f64()) {
+            (What::Cure, Some(f)) if f.is_finite() => num((f * 100.0).round() / 100.0),
+            _ => v,
+        }
+    }
+
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         let n = v.as_f64().ok_or("must be a number")?;
         let (most, whole) = match VALUES[leaf].1 {

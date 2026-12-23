@@ -11,6 +11,7 @@
 use super::fields::{Builder, Checksum, Kind};
 use super::triangle_items::{ACCESSORIES, BATTLE, MATERIALS, MEDALS, UNITS};
 use crate::tree::TreeDoc;
+use serde_json::Value;
 use sha1::{Digest, Sha1};
 use std::sync::Arc;
 
@@ -391,7 +392,21 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.count(&[bag, name], n, low, STACK.max(n), id.to_string());
         }
     }
+    b.agree_by(same_party);
     Ok(b.finish_with(KIND, Checksum::None, Some(if version > 0x38 { put_new } else { put_old })))
+}
+
+/// Someone set back to level 1 without experience reads as not having joined, so they may be in
+/// only one of the two.
+fn same_party(edited: &Value, read: &Value) -> bool {
+    let joined = |v: &Value| {
+        let mut v = v.clone();
+        if let Some(all) = v.get_mut("Characters").and_then(Value::as_object_mut) {
+            all.retain(|_, c| c["Level"] != 1 || c["Experience"] != 0);
+        }
+        v
+    };
+    joined(edited) == joined(read)
 }
 
 #[cfg(test)]
@@ -541,5 +556,12 @@ mod tests {
     #[test]
     fn runs_of_edits_hold() {
         crate::edit_fuzz::edits_hold("sample", &sample(0x34), 30);
+    }
+
+    #[test]
+    fn someone_set_back_to_the_start_may_be_gone() {
+        let view = |level: i64| serde_json::json!({"Characters": {"Anna": {"Level": level, "Experience": 0}}});
+        let none = serde_json::json!({"Characters": {}});
+        assert!(same_party(&view(1), &none) && !same_party(&view(2), &none));
     }
 }

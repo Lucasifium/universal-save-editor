@@ -55,7 +55,7 @@ impl Groups {
     }
 }
 
-fn shape(p: &str) -> String {
+pub(crate) fn shape(p: &str) -> String {
     let mut out = String::new();
     for c in p.chars() {
         if c.is_ascii_digit() {
@@ -151,14 +151,14 @@ fn lengths(d: &[u8]) -> Vec<(usize, bool, usize)> {
 }
 
 /// What held in a file before any edit: its checksums and length fields.
-struct Marks {
+pub(crate) struct Marks {
     sums: Vec<Sum>,
     lengths: Vec<(usize, bool, usize)>,
     len: usize,
 }
 
 impl Marks {
-    fn of(d: &[u8], others: &[Vec<u8>]) -> Marks {
+    pub(crate) fn of(d: &[u8], others: &[Vec<u8>]) -> Marks {
         let mut sums = sumfind::auto(d);
         // Plain sums match by chance: only those that hold in several saves of the game count.
         let twins: Vec<Vec<u8>> = others.iter().filter(|o| o.len() == d.len() && o[..] != *d).cloned().collect();
@@ -172,7 +172,7 @@ impl Marks {
         Marks { sums, lengths: lengths(d), len: d.len() }
     }
 
-    fn broken(&self, d: &[u8]) -> Option<String> {
+    pub(crate) fn broken(&self, d: &[u8]) -> Option<String> {
         if d.len() == self.len {
             if let Some(s) = self.sums.iter().find(|s| !s.holds(d)) {
                 return Some(format!("CHECKSUM NOT WRITTEN AGAIN ({})", s.describe()));
@@ -543,4 +543,24 @@ fn size_alone_is_not_enough() {
     for ((kind, what), n) in claimed {
         println!("CLAIMED {kind} | {what} of {n} bytes");
     }
+}
+
+/// A new format comes with a sample its tests edit, save and read back (`edits_hold`). The older
+/// ones without it are counted, and that number only goes down.
+#[test]
+fn new_formats_check_their_edits() {
+    fn files(dir: &Path, out: &mut Vec<String>) {
+        for e in std::fs::read_dir(dir).unwrap().flatten() {
+            let p = e.path();
+            if p.is_dir() {
+                files(&p, out);
+            } else if p.extension().is_some_and(|x| x == "rs") {
+                out.push(std::fs::read_to_string(&p).unwrap());
+            }
+        }
+    }
+    let mut all = vec![];
+    files(&Path::new(env!("CARGO_MANIFEST_DIR")).join("src/fmt"), &mut all);
+    let without = all.iter().filter(|s| s.contains("\npub fn parse(") && !s.contains("edits_hold")).count();
+    assert!(without <= 259, "{without} formats have no test that edits a sample and saves it: call crate::edit_fuzz::edits_hold in the new one's tests");
 }

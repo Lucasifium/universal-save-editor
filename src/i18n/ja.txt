@@ -66437,3 +66437,21 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, expe
 
 Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
 = ゲーム画面：ルクと、主人公、仲間、ペットのレベル、経験値、HP、能力値
+
+The player has to keep one weapon in this save
+= このセーブではプレイヤーが武器を1つ持っている必要があります
+
+a Sim can't have the same trait twice
+= 同じ特質を2つ持つことはできません
+
+two of the traits rule each other out
+= 互いに矛盾する特質が2つあります
+
+one slot has to stay in use
+= 使用中のスロットが1つ必要です
+
+This hero already has eight skills
+= このヒーローはすでに8つのスキルを持っています
+
+Choose a creature for this slot first
+= 先にこの枠のクリーチャーを選んでください

@@ -466,11 +466,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         editable.insert(p, leaves.len());
         leaves.push(int);
     }
+    let loans: Vec<String> = (0..companies.len()).map(|i| format!("/Companies/{i}/current_loan")).collect();
     let mut root = Map::new();
     root.insert("Savegame version".into(), Value::from(ver));
     root.insert("Companies".into(), Value::Array(companies));
     let note = crate::i18n::tx("Close the game first. Money is in the game's own currency units (pounds). The save is packed the same way it was before.");
-    Ok(TreeDoc::new(Value::Object(root), editable, KIND, Box::new(OttdBackend { data: Arc::new(d.to_vec()), ints: leaves })).with_note(note))
+    let mut doc = TreeDoc::new(Value::Object(root), editable, KIND, Box::new(OttdBackend { data: Arc::new(d.to_vec()), ints: leaves })).with_note(note);
+    // A company can owe nothing, but not less.
+    doc.limit(&loans, 0, 10_000_000_000_000);
+    Ok(doc)
 }
 
 #[cfg(test)]
@@ -569,6 +573,7 @@ mod tests {
         assert_eq!(again.view.pointer("/Companies/0/current_loan").unwrap(), 100_000);
         assert_eq!(again.view.pointer("/Companies/0/max_loan").unwrap(), 500_000);
         assert!(doc.set("/Companies/0/money", serde_json::json!(1_000_000_000_000_000i64)).is_err());
+        assert!(doc.set("/Companies/0/current_loan", serde_json::json!(-1)).is_err());
     }
 
     #[test]

@@ -283,7 +283,7 @@ fn keep_perk_total(was: &Value, v: &mut Value) -> Result<(), String> {
     let (Some(old), Some(new), Some(old_total), Some(total)) = (int(was, "points"), int(v, "points"), int(was, "total_points"), int(v, "total_points")) else {
         return Ok(());
     };
-    if old == new || total != old_total {
+    if old == new || total != old_total && total != old_total.saturating_add(new).saturating_sub(old) {
         return Ok(());
     }
     if new < 0 {

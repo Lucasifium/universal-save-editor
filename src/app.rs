@@ -108,6 +108,7 @@ enum StatusKind {
     Err,
 }
 
+#[derive(Clone)]
 enum Change {
     /// `extra`: values that changed along with it (pointer, before, after).
     Value { ptr: String, before: Value, after: Value, extra: Vec<(String, Value, Value)> },
@@ -879,6 +880,9 @@ mod save_tests;
 
 #[cfg(test)]
 mod undo_model_tests;
+
+#[cfg(test)]
+mod resave_tests;
 
 #[cfg(test)]
 mod cairn_label_tests {

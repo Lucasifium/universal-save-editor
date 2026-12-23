@@ -37,7 +37,7 @@ pub(crate) fn screen_of(d: &Decoded) -> Option<String> {
     Some(screen_name(game))
 }
 
-fn screen_name(g: Game) -> String {
+pub(crate) fn screen_name(g: Game) -> String {
     match g {
         Game::Simple(i) => simple::game_name(i).to_string(),
         other => format!("{other:?}"),

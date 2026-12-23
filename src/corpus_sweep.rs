@@ -271,7 +271,7 @@ pub(crate) fn same_value(a: &Value, b: &Value) -> bool {
 }
 
 /// Does the data look compressed or encrypted (it hardly compresses)?
-fn looks_packed(raw: &[u8]) -> bool {
+pub(crate) fn looks_packed(raw: &[u8]) -> bool {
     use std::io::Write;
     let sample = &raw[..raw.len().min(1 << 20)];
     if sample.len() < 256 {
@@ -284,7 +284,7 @@ fn looks_packed(raw: &[u8]) -> bool {
 
 /// Changed runs between two byte strings: (number of runs, bytes changed). Different lengths:
 /// one run covering everything between the common start and the common end.
-fn diff_runs(a: &[u8], b: &[u8]) -> (usize, usize) {
+pub(crate) fn diff_runs(a: &[u8], b: &[u8]) -> (usize, usize) {
     if a.len() == b.len() {
         let mut runs = 0;
         let mut bytes = 0;

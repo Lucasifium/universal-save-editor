@@ -1,7 +1,7 @@
 //! Saves of older games on the Diesel engine: PAYDAY: The Heist (`save<number>.sav`), Terminator
 //! Salvation and the 2009 Bionic Commando. The data is a tree of marked values where every
 //! number is a 32-bit float, so all edits are made in place. The first two wrap the tree in three
-//! blocks that each end in an MD5; the whole file of PAYDAY ends in another.
+//! blocks that each end in an MD5, with another over the whole file at its end.
 
 use md5::{Digest, Md5};
 
@@ -139,15 +139,23 @@ fn sums_right(d: &[u8]) -> bool {
     all.iter().all(|b| md5(&d[b.clone()]) == d[b.end..b.end + 16]) && (d.len() != end + 32 || md5(&d[..end + 16]) == d[end + 16..])
 }
 
-fn seal(d: &mut Vec<u8>) {
+/// Is the end of the file the MD5 of everything before it?
+fn whole_sum(d: &[u8]) -> bool {
+    d.len().checked_sub(16).is_some_and(|n| md5(&d[..n]) == d[n..])
+}
+
+/// `before` is the file as it was opened: Terminator Salvation fills its file up to 512 KiB before
+/// the sum of the whole.
+fn seal(d: &mut Vec<u8>, before: &[u8]) {
     let Some((all, end)) = blocks(d) else { return };
     for b in all {
         let sum = md5(&d[b.clone()]);
         d[b.end..b.end + 16].copy_from_slice(&sum);
     }
-    if d.len() == end + 32 {
-        let sum = md5(&d[..end + 16]);
-        d[end + 16..].copy_from_slice(&sum);
+    if d.len() == end + 32 || d.len() > end + 32 && whole_sum(before) {
+        let n = d.len() - 16;
+        let sum = md5(&d[..n]);
+        d[n..].copy_from_slice(&sum);
     }
 }
 
@@ -225,7 +233,7 @@ fn payday(d: &[u8], root: &Node) -> Option<TreeDoc> {
             count(&mut b, &["Heists", heist, name], row.get(&[part]), MOST_COUNT);
         }
     }
-    Some(b.finish(PAYDAY, Checksum::Custom(seal)))
+    Some(b.finish(PAYDAY, Checksum::Against(seal)))
 }
 
 fn weapon(key: &str) -> &str {
@@ -282,7 +290,7 @@ fn terminator(d: &[u8], root: &Node) -> Option<TreeDoc> {
         }
     }
     b.info(&["Progress", tx("Checkpoints with weapons")], reached);
-    (reached > 0).then(|| b.finish(TERMINATOR, Checksum::Custom(seal)))
+    (reached > 0).then(|| b.finish(TERMINATOR, Checksum::Against(seal)))
 }
 
 fn terminator_weapon(key: &str) -> &str {
@@ -369,7 +377,8 @@ mod tests {
             d.extend([0; 16]);
         }
         d.resize(d.len() + tail, 0);
-        seal(&mut d);
+        let filled = d.clone();
+        seal(&mut d, &filled);
         d
     }
 
@@ -414,6 +423,19 @@ mod tests {
         assert!(sums_right(&out));
         assert_eq!(out.len(), d.len());
         assert_eq!(out[out.len() - 4096..], d[d.len() - 4096..]);
+    }
+
+    #[test]
+    fn terminator_keeps_the_sum_of_the_whole_file() {
+        let point = D(vec![("inventory", D(vec![("items", D(vec![("1", D(vec![("name", T("m4_carbine")), ("ammo", N(120.0))]))]))]))]);
+        let v = D(vec![("difficulty_level", N(1.0)), ("levels", D(vec![("9", D(vec![("checkpoints", D(vec![("2", point)]))]))]))]);
+        let mut d = wrapped(&v, 3, 4096);
+        let sum = md5(&d);
+        d.extend(sum);
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Checkpoints/9-2/M4 Carbine", 999.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert!(whole_sum(&out) && sums_right(&out));
     }
 
     #[test]

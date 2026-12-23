@@ -9,7 +9,7 @@
 
 use super::fields::{Builder, Checksum, Choices, Kind};
 use crate::i18n::tx;
-use crate::tree::TreeDoc;
+use crate::tree::{ItemFirst, TreeDoc};
 use std::collections::HashMap;
 use std::sync::{Arc, OnceLock};
 
@@ -193,7 +193,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     } else {
         tx("This file has a suspended chapter, which keeps its own copy. Start the chapter again to see what you changed.")
     };
-    Ok(b.finish_with(KIND, Checksum::Touched(fix), Some(post)).with_note(note))
+    let mut doc = b.finish_with(KIND, Checksum::Touched(fix), Some(post)).with_note(note);
+    doc.rule(Arc::new(ItemFirst { item: |p| p.strip_suffix(" uses").map(str::to_string).or_else(|| Some(format!("{}Item", p.strip_suffix("Uses")?))), empty: EMPTY }));
+    Ok(doc)
 }
 
 fn unit(b: &mut Builder, t: &'static Tables, row: &str, o: usize) {

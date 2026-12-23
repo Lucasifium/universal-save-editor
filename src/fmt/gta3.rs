@@ -232,7 +232,29 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Weapons", label, "Ammo"], at + 12, Kind::U32, 0, 99_999);
         }
     }
-    Ok(b.finish(l.kind, Checksum::Custom(fix_sum)).with_note(crate::i18n::tx("Close the game first. Money is kept in two places and both should match; the on-screen figure is what counts up and down.")))
+    let mut doc = b.finish(l.kind, Checksum::Custom(fix_sum));
+    if weapons.is_some_and(|(_, size)| size == 20) {
+        doc.rule(std::sync::Arc::new(Armed));
+    }
+    Ok(doc.with_note(crate::i18n::tx("Close the game first. Money is kept in two places and both should match; the on-screen figure is what counts up and down.")))
+}
+
+/// The player of a PlayStation 2 save of GTA III is found by the weapons carried, so one has to stay.
+#[derive(Debug)]
+struct Armed;
+
+impl crate::tree::Rules for Armed {
+    fn derived(&self, _: &str, _: &serde_json::Value) -> Vec<(String, serde_json::Value)> {
+        vec![]
+    }
+    fn check(&self, ptr: &str, v: &serde_json::Value, view: &serde_json::Value) -> Result<(), String> {
+        let Some(slot) = ptr.strip_prefix("/Weapons/").and_then(|p| p.strip_suffix("/Weapon")).filter(|_| v == "None") else { return Ok(()) };
+        let other = view["Weapons"].as_object().is_some_and(|all| all.iter().any(|(k, w)| k != slot && w["Weapon"] != "None"));
+        if other || view.pointer(ptr) == Some(v) {
+            return Ok(());
+        }
+        Err(crate::i18n::tx("The player has to keep one weapon in this save").into())
+    }
 }
 
 #[cfg(test)]
@@ -377,6 +399,9 @@ mod tests {
             let out = doc.to_bytes().unwrap();
             assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 2 + 2 + 2);
             assert_eq!(parse(&out).unwrap().view.pointer("/Player/Money"), Some(&Value::from(1234)));
+            let weapon = format!("/Weapons/{}/Weapon", l.slots[1].1);
+            assert_eq!(doc.set(&weapon, "None".into()).is_err(), ped == 0);
+            crate::edit_fuzz::edits_hold("sample", &d, 30);
         }
     }
 

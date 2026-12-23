@@ -189,6 +189,10 @@ impl RwBackend {
 }
 
 impl Backend for RwBackend {
+    fn normalize(&self, leaf: usize, v: Value) -> Value {
+        if matches!(self.slots.get(leaf), Some(Slot::Float { .. })) { crate::tree::round_f32(v) } else { v }
+    }
+
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         if changes.is_empty() {
             return Ok(self.raw.clone());

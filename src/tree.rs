@@ -283,6 +283,28 @@ impl Rules for Within {
     }
 }
 
+/// Slots of an item and how many of it: an empty slot has no count to change.
+#[derive(Debug)]
+pub struct ItemFirst {
+    /// Where the item of the count at a pointer is.
+    pub item: fn(&str) -> Option<String>,
+    /// What an empty slot is called.
+    pub empty: &'static str,
+}
+
+impl Rules for ItemFirst {
+    fn derived(&self, _ptr: &str, _view: &Value) -> Vec<(String, Value)> {
+        vec![]
+    }
+    fn check(&self, ptr: &str, v: &Value, view: &Value) -> Result<(), String> {
+        let item = (self.item)(ptr).and_then(|p| view.pointer(&p));
+        if item.is_some_and(|i| i == self.empty) && v.as_i64().is_some_and(|n| n > 0) {
+            return Err(crate::i18n::tx("Choose an item for this slot before its count").into());
+        }
+        Ok(())
+    }
+}
+
 /// The same value, where 5 and 5.0 are one number.
 fn same_number(a: &Value, b: &Value) -> bool {
     a == b || a.is_f64() != b.is_f64() && a.is_number() && a.as_f64() == b.as_f64()
@@ -516,6 +538,8 @@ pub struct TreeDoc {
     /// Leaves shown at more than one pointer, built on the first `set` (a save can have tens
     /// of thousands of fields, too many to scan on each of a bulk edit's thousands of sets).
     aliases: AliasCache,
+    /// Writing this save takes too long to try after each edit (see `fits`).
+    slow: Arc<std::sync::atomic::AtomicBool>,
 }
 
 #[derive(Debug, Default)]
@@ -539,7 +563,7 @@ impl Clone for RangeCache {
 impl TreeDoc {
     pub fn new(view: Value, editable: impl Into<PtrMap>, kind_name: impl Into<String>, backend: Box<dyn Backend>) -> Self {
         let (view, backend) = (Shared::from(view), Arc::from(backend));
-        Self { original: view.clone(), view, editable: editable.into(), kind_name: kind_name.into(), advanced: vec![], note: None, backend, derived_log: vec![], ranges: RangeCache::default(), aliases: AliasCache::default() }
+        Self { original: view.clone(), view, editable: editable.into(), kind_name: kind_name.into(), advanced: vec![], note: None, backend, derived_log: vec![], ranges: RangeCache::default(), aliases: AliasCache::default(), slow: Arc::default() }
     }
 
     /// See `Backend::attachment`.
@@ -641,6 +665,31 @@ impl TreeDoc {
             }
         }
         Ok(Some((old, aliases)))
+    }
+
+    /// Can the save be written with the edits so far? A bag can be full, or two values not go
+    /// together, which only shows in writing it. `Ok` as well when finding out takes too long to
+    /// do after every edit (unless `always`): saving checks it again.
+    pub fn fits(&self, always: bool) -> Result<(), String> {
+        use std::sync::atomic::Ordering::Relaxed;
+        if !always && self.slow.load(Relaxed) {
+            return Ok(());
+        }
+        #[cfg(not(target_arch = "wasm32"))]
+        let began = std::time::Instant::now();
+        let out = self.backend.write(&self.view, &self.changes());
+        #[cfg(not(target_arch = "wasm32"))]
+        let slow = began.elapsed().as_millis() > 60;
+        // The browser has no such clock.
+        #[cfg(target_arch = "wasm32")]
+        let slow = out.as_ref().is_ok_and(|b| b.len() > 2 << 20);
+        self.slow.store(slow, Relaxed);
+        out.map(drop)
+    }
+
+    /// Did writing it take too long to do after every edit?
+    pub fn slow_to_write(&self) -> bool {
+        self.slow.load(std::sync::atomic::Ordering::Relaxed)
     }
 
     /// Set a value exactly, without working out consequences (used by undo/redo).
@@ -1319,6 +1368,16 @@ mod tests {
         assert!(!doc.read_only_reason("/other").is_empty());
         assert_ne!(doc.read_only_reason("/crc32"), doc.read_only_reason("/other"));
         assert_eq!(doc.read_only_reason("/level"), "");
+    }
+
+    #[test]
+    fn an_empty_slot_takes_no_count() {
+        let slots = ItemFirst { item: |p| Some(format!("{}Item", p.strip_suffix("Count")?)), empty: "-" };
+        let view = serde_json::json!({"1": {"Item": "-", "Count": 0}, "2": {"Item": "Herb", "Count": 1}});
+        assert!(slots.check("/1/Count", &5.into(), &view).is_err());
+        assert!(slots.check("/1/Count", &0.into(), &view).is_ok());
+        assert!(slots.check("/2/Count", &5.into(), &view).is_ok());
+        assert!(slots.check("/1/Item", &"Herb".into(), &view).is_ok());
     }
 
     #[test]

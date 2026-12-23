@@ -447,8 +447,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             mirrors.insert(leaf, (slot, flag));
         }
     }
+    let kept_twice: Vec<String> = mirrors.values().map(|m: &(String, String)| m.0.clone()).collect();
     let backend = NineSolsBackend { raw: d.to_vec(), head_span: (head_start, head_end), head, targets: hw.targets, mirrors };
-    Ok(TreeDoc::new(view, hw.editable, "Nine Sols save", Box::new(backend)))
+    let mut doc = TreeDoc::new(view, hw.editable, "Nine Sols save", Box::new(backend));
+    // The flags keep them as 32-bit decimals, which hold every whole number up to here.
+    doc.limit(&kept_twice, 0, 1 << 24);
+    Ok(doc)
 }
 
 #[cfg(test)]
@@ -518,6 +522,7 @@ mod tests {
         let mut raw = vec![];
         rmpv::encode::write_value(&mut raw, &tree).unwrap();
         let mut doc = parse(&raw).unwrap();
+        assert!(doc.set("/slot/gold", Value::from(i32::MAX)).is_err());
         doc.set("/slot/gold", Value::from(777)).unwrap();
         let again = parse(&doc.to_bytes().unwrap()).unwrap();
         assert_eq!(again.view.pointer("/slot/gold").unwrap(), 777);

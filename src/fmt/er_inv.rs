@@ -1241,6 +1241,11 @@ impl Inventory {
             }
             return Ok(());
         }
+        if let Some((s, name)) = self.spell(leaf).zip(v.as_str()) {
+            if name != EMPTY && self.other_spells(s, view).contains(name) {
+                return Err(format!("\u{201C}{name}\u{201D} is already memorised \u{2014} pick another spell"));
+            }
+        }
         let Some((row, f)) = self.row(leaf) else { return Ok(()) };
         match f {
             0 => {

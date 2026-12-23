@@ -66509,3 +66509,21 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, expe
 
 Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
 = Экран игры: лукры, а также уровень, опыт, HP и характеристики героя, спутника и питомца
+
+The player has to keep one weapon in this save
+= В этом сохранении у игрока должно остаться одно оружие
+
+a Sim can't have the same trait twice
+= у сима не может быть двух одинаковых черт характера
+
+two of the traits rule each other out
+= две черты характера исключают друг друга
+
+one slot has to stay in use
+= одна ячейка должна оставаться занятой
+
+This hero already has eight skills
+= У этого героя уже восемь навыков
+
+Choose a creature for this slot first
+= Сначала выберите существо для этой ячейки

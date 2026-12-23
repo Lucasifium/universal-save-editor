@@ -308,6 +308,14 @@ struct Storm {
 }
 
 impl Backend for Storm {
+    /// To seven places, as it is written.
+    fn normalize(&self, _leaf: usize, v: Value) -> Value {
+        match v.as_f64() {
+            Some(f) if v.is_f64() && f.is_finite() => format!("{f:.7}").parse().map_or(v, plain),
+            _ => v,
+        }
+    }
+
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         if changes.is_empty() {
             return Ok((*self.file).clone());
@@ -376,9 +384,12 @@ fn read(d: &[u8], node: &Node) -> Option<Value> {
     if let Ok(n) = s.parse::<i64>() {
         return (n.to_string() == s).then(|| n.into());
     }
-    let n = s.parse::<f64>().ok().filter(|n| n.is_finite())?;
-    // 60.0000000 is shown as 60.
-    Some(if n.fract() == 0.0 && n.abs() < 1e15 { json!(n as i64) } else { json!(n) })
+    s.parse::<f64>().ok().filter(|n| n.is_finite()).map(plain)
+}
+
+/// 60.0000000 is shown as 60.
+fn plain(n: f64) -> Value {
+    if n.fract() == 0.0 && n.abs() < 1e15 { json!(n as i64) } else { json!(n) }
 }
 
 impl Shown {
@@ -583,5 +594,13 @@ mod tests {
         for end in 0..vars.len() {
             assert!(player(&vars[..end], THING).is_none());
         }
+    }
+
+    #[test]
+    fn fractions_are_shown_as_they_are_written() {
+        let storm = Storm { file: Default::default(), vars: Default::default(), places: vec![] };
+        assert_eq!(storm.normalize(0, json!(19.27947615)), json!(19.2794762));
+        assert_eq!(storm.normalize(0, json!(60.00000001)), json!(60));
+        assert_eq!(storm.normalize(0, json!(7)), json!(7));
     }
 }

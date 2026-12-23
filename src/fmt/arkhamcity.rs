@@ -160,8 +160,8 @@ fn repack(outer: &[u8], inner: &[u8]) -> Option<Vec<u8>> {
     }
     let mut out = outer[..40].to_vec();
     let mut from = 0;
-    for (k, s) in segs.iter().enumerate() {
-        let old = s.len as u32;
+    let mut sizes = vec![];
+    for s in &segs {
         let mut seg = vec![];
         let mut blocks = vec![];
         for part in rec[from..from + s.unc].chunks(BLOCK) {
@@ -180,12 +180,16 @@ fn repack(outer: &[u8], inner: &[u8]) -> Option<Vec<u8>> {
         for (c, _) in &blocks {
             seg.extend(c);
         }
-        // The wrapper lists each segment's size in word 3, 4, 6, 9 (segment 1, 2, 3, 4).
-        let word = [3, 4, 6, 9].get(k).map(|w| w * 4)?;
-        if be(&out, word)? == old {
-            out[word..word + 4].copy_from_slice(&(seg.len() as u32).to_be_bytes());
-        }
+        sizes.push(seg.len());
         out.extend(seg);
+    }
+    // The wrapper gives the size of the first segment, of the second, and of all the others together.
+    let parts = |sizes: &[usize]| [(12, sizes.first().copied()), (16, sizes.get(1).copied()), (24, Some(sizes.iter().skip(2).sum::<usize>()))];
+    let old: Vec<usize> = segs.iter().map(|s| s.len).collect();
+    for ((at, was), (_, now)) in parts(&old).into_iter().zip(parts(&sizes)) {
+        if was.map(|n| n as u32) == be(&out, at) {
+            out[at..at + 4].copy_from_slice(&(now? as u32).to_be_bytes());
+        }
     }
     if out.len() > outer.len().max(FILE) {
         return None;
@@ -213,6 +217,51 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    /// A save of five segments, as one with much progress is.
+    fn sample() -> Vec<u8> {
+        let mut rec: Vec<u8> = [16u32, 12].iter().flat_map(|n| n.to_be_bytes()).collect();
+        rec.extend(1u32.to_be_bytes());
+        rec.resize(8 + 4 * 38, 0);
+        // Empty lists up to the ones of a set length.
+        rec.extend([0; 4 + 32 + 4 + 8 + 4 + 50 + 4 + 32 + 8 + 8 + 8]);
+        for n in [32u32, 32, 32, 91, 91, 81, 81, 82, 63] {
+            rec.extend(n.to_be_bytes());
+            rec.resize(rec.len() + n as usize, 7);
+        }
+        rec.resize(rec.len() + 201 + 8 + 8 + 4 + 80 + 36 + 12, 0);
+        rec.extend([1000f32, 900.0, 2000.0].iter().flat_map(|f| f.to_be_bytes()));
+        rec.extend([0u32, 0, 5, 6, 12].iter().flat_map(|n| n.to_be_bytes()));
+        rec.resize(4000, 9);
+        let mut out = vec![0u8; 40];
+        let mut sizes = vec![];
+        for part in rec.chunks(800) {
+            let c = lzokay_native::compress(part).unwrap();
+            out.extend(TAG);
+            out.extend([BLOCK as u32, c.len() as u32, part.len() as u32, c.len() as u32, part.len() as u32].iter().flat_map(|n| n.to_be_bytes()));
+            out.extend(&c);
+            sizes.push(24 + c.len() as u32);
+        }
+        for (at, n) in [(0, 3), (4, 1), (20, 4), (12, sizes[0]), (16, sizes[1]), (24, sizes[2..].iter().sum())] {
+            out[at..at + 4].copy_from_slice(&n.to_be_bytes());
+        }
+        out.resize(FILE, 0);
+        out
+    }
+
+    #[test]
+    fn a_long_save_keeps_its_edits_and_sizes() {
+        let d = sample();
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view["Progress"]["Player level"], 12);
+        doc.set("/Progress/Player level", 40.into()).unwrap();
+        doc.set("/Options/Difficulty", "Hard".into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(parse(&out).unwrap().view, doc.view);
+        let sizes: Vec<usize> = unpack(&out).unwrap().0.iter().map(|s| s.len).collect();
+        assert_eq!([be(&out, 12), be(&out, 16), be(&out, 24)].map(|n| n.unwrap() as usize), [sizes[0], sizes[1], sizes[2..].iter().sum()]);
+        crate::edit_fuzz::edits_hold("Save0.sgd", &d, 30);
+    }
 
     #[test]
     fn sample_saves_round_trip_and_edit() {

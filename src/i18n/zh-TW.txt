@@ -66507,3 +66507,21 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, expe
 
 Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
 = 遊戲畫面：盧克，以及主角、同伴和寵物的等級、經驗、HP和能力值
+
+The player has to keep one weapon in this save
+= 此存檔中玩家必須保留一件武器
+
+a Sim can't have the same trait twice
+= 模擬市民不能重複擁有同一特徵
+
+two of the traits rule each other out
+= 其中兩個特徵互相衝突
+
+one slot has to stay in use
+= 必須保留一個使用中的欄位
+
+This hero already has eight skills
+= 這位英雄已有八項技能
+
+Choose a creature for this slot first
+= 請先為此欄位選擇生物

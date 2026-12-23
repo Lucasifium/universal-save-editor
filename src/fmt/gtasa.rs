@@ -278,7 +278,8 @@ fn blocks(d: &[u8]) -> Option<Vec<usize>> {
         at = i + MARK.len();
     }
     // Section 10 (the script block) is always 18,892 bytes long.
-    (v[11] - v[10] - MARK.len() == 18_892 && v[0] == MARK.len()).then_some(v)
+    let long = |i: usize, n: usize| v[i + 1] - v[i] >= n + MARK.len();
+    (v[11] - v[10] - MARK.len() == 18_892 && long(16, 0x304) && long(31, 0x304) && v[0] == MARK.len()).then_some(v)
 }
 
 pub fn looks(d: &[u8]) -> bool {

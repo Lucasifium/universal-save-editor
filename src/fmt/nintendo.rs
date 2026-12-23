@@ -206,7 +206,7 @@ pub fn tkc_looks(d: &[u8]) -> bool {
     let u = |at: usize| u16::from_le_bytes([d[at], d[at + 1]]);
     d.len() == TKC_SIZE
         && u(0x199c) != 0xffff
-        && u(0x19b8) <= 3000
+        && u(0x19b9) <= 3000
         && [0x19bc, 0x19c0, 0x19c4, 0x19c8].iter().all(|&at| u(at) <= 999)
         && u(0x1bb4) != 0
         && (0x1bb4..0x1bd4).step_by(2).map(u).take_while(|&c| c != 0).all(|c| c >= 0x20)
@@ -223,8 +223,8 @@ pub fn parse_tkc(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Profile", "Missions completed"], 0x1b90, Kind::U32, 0, 4_294_967_295);
     b.ranged(&["Profile", "Multiplayer battles"], 0x1b94, Kind::U32, 0, 4_294_967_295);
     b.ranged(&["Profile", "Multiplayer encounters"], 0x1b64, Kind::U32, 0, 65_535);
-    b.ranged(&["Resources", "Apple gems"], 0x199c, Kind::U16, 0, 65_535);
-    b.ranged(&["Resources", "Apple gems bought"], 0x19b8, Kind::U16, 0, 3000);
+    b.ranged(&["Resources", "Apple gems"], 0x199c, Kind::U16, 0, 9_999);
+    b.ranged(&["Resources", "Apple gems bought"], 0x19b9, Kind::U16, 0, 3000);
     b.ranged(&["Resources", "Red shards"], 0x19bc, Kind::U16, 0, 999);
     b.ranged(&["Resources", "Blue shards"], 0x19c0, Kind::U16, 0, 999);
     b.ranged(&["Resources", "Yellow shards"], 0x19c4, Kind::U16, 0, 999);
@@ -325,6 +325,12 @@ mod tests {
         assert!(!tkc_looks(&d), "no profile name");
         d[0x1bb4] = b'A';
         assert!(tkc_looks(&d));
+        // The gems bought follow a byte of their own, and stop at 3,000.
+        d[0x19b9..0x19bb].copy_from_slice(&3000u16.to_le_bytes());
+        let mut doc = parse_tkc(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Resources/Apple gems bought"), Some(&3000.into()));
+        doc.set("/Resources/Apple gems bought", 7.into()).unwrap();
+        assert_eq!(doc.to_bytes().unwrap()[0x19b8..0x19bc], [0, 7, 0, 0]);
     }
 
     #[test]

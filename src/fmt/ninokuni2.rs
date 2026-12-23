@@ -14,6 +14,7 @@
 use super::fields::{Builder, Checksum, Kind};
 use super::ninokuni2_names::GROUPS;
 use crate::tree::TreeDoc;
+use serde_json::Value;
 use std::collections::HashMap;
 
 pub const KIND: &str = "Ni no Kuni II save";
@@ -265,13 +266,29 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
+    b.agree_by(same_items);
     Ok(b.finish(KIND, Checksum::Touched(settle)))
+}
+
+/// A place that was emptied can hold an item the full bag had no room to list, so one that isn't
+/// carried may be in only one of the two.
+fn same_items(edited: &Value, read: &Value) -> bool {
+    let carried = |v: &Value| {
+        let mut v = v.clone();
+        for group in v.get_mut("Items").and_then(Value::as_object_mut).into_iter().flat_map(|m| m.values_mut()).filter_map(Value::as_object_mut) {
+            group.retain(|_, n| *n != 0);
+        }
+        if let Some(items) = v.get_mut("Items").and_then(Value::as_object_mut) {
+            items.retain(|_, g| g.as_object().is_some_and(|g| !g.is_empty()));
+        }
+        v
+    };
+    carried(edited) == carried(read)
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
-    use serde_json::Value;
 
     fn rec(out: &mut Vec<u8>, name: &str, kind: u8, len: usize, body: &[u8]) {
         out.extend(crc(name).to_le_bytes());
@@ -375,5 +392,12 @@ mod tests {
     #[test]
     fn runs_of_edits_hold() {
         crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
+
+    #[test]
+    fn items_not_carried_may_differ() {
+        let view = |n: i64| serde_json::json!({"Items": {"Ore": {"Prism": n}, "Other": {"Pebble": 4}}});
+        let none = serde_json::json!({"Items": {"Other": {"Pebble": 4}}});
+        assert!(same_items(&view(0), &none) && !same_items(&view(1), &none));
     }
 }

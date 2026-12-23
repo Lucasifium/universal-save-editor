@@ -66430,3 +66430,21 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, expe
 
 Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
 = Oyun ekranı: lucre ile kahramanın, yoldaşın ve evcil hayvanın seviyesi, deneyimi, HP ve özellikleri
+
+The player has to keep one weapon in this save
+= Bu kayıtta oyuncuda en az bir silah kalmalı
+
+a Sim can't have the same trait twice
+= bir Sim aynı özelliğe iki kez sahip olamaz
+
+two of the traits rule each other out
+= özelliklerden ikisi birbiriyle çelişiyor
+
+one slot has to stay in use
+= bir yuva kullanımda kalmalı
+
+This hero already has eight skills
+= Bu kahramanın zaten sekiz yeteneği var
+
+Choose a creature for this slot first
+= Önce bu yuva için bir yaratık seç

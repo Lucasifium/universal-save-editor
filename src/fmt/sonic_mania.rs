@@ -10,7 +10,8 @@
 //! game keeps of them, gold at 0x11C and silver or better at 0x120.
 
 use super::fields::{Builder, Checksum, Kind};
-use crate::tree::TreeDoc;
+use crate::tree::{Rules, TreeDoc};
+use serde_json::Value;
 
 pub const KIND: &str = "Sonic Mania save";
 const SIZE: usize = 65_536;
@@ -77,5 +78,41 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for i in 0..32 {
         b.named(&["Medallions", &format!("Stage {:02}", i + 1), "Medallion"], MEDALS + i, Kind::U8, &MEDALLIONS);
     }
-    Ok(b.finish(KIND, Checksum::Touched(total)).with_note(crate::i18n::tx("Close the game first. Play times are not shown.")))
+    let mut doc = b.finish(KIND, Checksum::Touched(total));
+    doc.rule(std::sync::Arc::new(OneInUse));
+    Ok(doc.with_note(crate::i18n::tx("Close the game first. Play times are not shown.")))
+}
+
+/// A file whose slots are all new is one without a save (see `looks`).
+#[derive(Debug)]
+struct OneInUse;
+
+impl Rules for OneInUse {
+    fn derived(&self, _ptr: &str, _view: &Value) -> Vec<(String, Value)> {
+        vec![]
+    }
+    fn check(&self, ptr: &str, v: &Value, view: &Value) -> Result<(), String> {
+        let used = |slot: &str| view[slot]["State"] != STATES[0] && ptr != format!("/{slot}/State");
+        if ptr.ends_with("/State") && v == STATES[0] && !SLOTS.iter().any(|(slot, _)| used(slot)) {
+            return Err(crate::i18n::tx("one slot has to stay in use").into());
+        }
+        Ok(())
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn the_last_slot_in_use_stays() {
+        let mut d = vec![0u8; SIZE];
+        d[SLOTS[0].1 + 0x58] = 1;
+        let mut doc = parse(&d).unwrap();
+        let state = |i: usize| format!("/{}/State", SLOTS[i].0);
+        assert!(doc.set(&state(0), STATES[0].into()).is_err());
+        doc.set(&state(1), STATES[2].into()).unwrap();
+        doc.set(&state(0), STATES[0].into()).unwrap();
+        assert!(looks(&doc.to_bytes().unwrap()));
+    }
 }

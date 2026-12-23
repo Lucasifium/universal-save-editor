@@ -6,7 +6,8 @@
 use super::fields::{Builder, Checksum};
 use super::ps1::{is_save, title};
 use super::retro::flag;
-use crate::tree::TreeDoc;
+use crate::tree::{Rules, TreeDoc};
+use serde_json::Value;
 
 pub const KIND: &str = "Crash Team Racing save";
 
@@ -56,7 +57,27 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. Giving a Gold or Platinum relic also gives the lower relics, as the game expects.")))
+    let mut doc = b.finish(KIND, Checksum::Custom(fix));
+    doc.rule(std::sync::Arc::new(Relics));
+    Ok(doc.with_note(crate::i18n::tx("Close the emulator first. Giving a Gold or Platinum relic also gives the lower relics, as the game expects.")))
+}
+
+/// A better relic comes with the ones below it, and taking one away takes the better ones.
+#[derive(Debug)]
+struct Relics;
+
+impl Rules for Relics {
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)> {
+        const ORDER: [&str; 3] = ["Sapphire Relic", "Gold Relic", "Platinum Relic"];
+        let Some((race, relic)) = ptr.rsplit_once('/') else { return vec![] };
+        let Some(i) = ORDER.iter().position(|r| *r == relic) else { return vec![] };
+        let Some(now) = view.pointer(ptr) else { return vec![] };
+        let others = if now == "Yes" { &ORDER[..i] } else { &ORDER[i + 1..] };
+        others.iter().map(|r| (format!("{race}/{r}"), now.clone())).collect()
+    }
+    fn check(&self, _ptr: &str, _v: &Value, _view: &Value) -> Result<(), String> {
+        Ok(())
+    }
 }
 
 fn fix(d: &mut Vec<u8>) {
@@ -117,3 +138,16 @@ const EVENTS: &[(&str, &str, &[(usize, u32, &str)])] = &[
     ("Gem Stone Valley", "Gems", &[(0x111, 2, "Red Gem"), (0x111, 3, "Green Gem"), (0x111, 4, "Cyan Gem"), (0x111, 5, "Yellow Gem"), (0x111, 6, "Magenta Gem")]),
     ("Gem Stone Valley", "Boss Challenges", &[(0x110, 2, "N. Oxide's Challenge"), (0x112, 3, "N. Oxide's Challenge (percent)"), (0x110, 3, "N. Oxide's Final Challenge"), (0x112, 4, "N. Oxide's Final Challenge (percent)")]),
 ];
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn relics_go_together() {
+        let view = serde_json::json!({"Coco Park": {"Sapphire Relic": "No", "Gold Relic": "Yes", "Platinum Relic": "No"}});
+        assert_eq!(Relics.derived("/Coco Park/Gold Relic", &view), [("/Coco Park/Sapphire Relic".to_string(), "Yes".into())]);
+        let lost: Vec<String> = Relics.derived("/Coco Park/Sapphire Relic", &view).into_iter().map(|(p, _)| p).collect();
+        assert_eq!(lost, ["/Coco Park/Gold Relic", "/Coco Park/Platinum Relic"]);
+    }
+}

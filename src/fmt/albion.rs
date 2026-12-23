@@ -144,7 +144,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             if i >= WORN && (d[slot] > 0 || party.iter().any(|p| p == name)) {
                 let place = format!("{name}: slot {}", i - WORN + 1);
                 b.pick_from(&["Backpack", &place, "Item"], slot + 4, Kind::U16, items());
-                b.ranged(&["Backpack", &place, "Amount"], slot, Kind::U8, 0, STACK_MOST);
+                // A slot in use keeps something, or the row would be gone from the save.
+                b.ranged(&["Backpack", &place, "Amount"], slot, Kind::U8, i64::from(d[slot] > 0), STACK_MOST);
             }
         }
         let mut seen = Vec::new();

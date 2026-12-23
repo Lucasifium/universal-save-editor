@@ -826,6 +826,11 @@ pub fn same_json(a: &Value, b: &Value) -> bool {
             let whole = whole.to_string().parse::<i128>().ok();
             whole.is_some() && decimal.as_f64().filter(|f| f.fract() == 0.0 && f.abs() < 1e38).map(|f| f as i128) == whole
         }
+        // Games keep most decimals in 32 bits: a decimal typed with more digits than fit there
+        // comes back as the nearest one. Past a million that is no longer a rounding.
+        (Value::Number(x), Value::Number(y)) if x.is_f64() => {
+            x == y || matches!((x.as_f64(), y.as_f64()), (Some(x), Some(y)) if x.fract() != 0.0 && y.fract() != 0.0 && x.abs() < 1e6 && x as f32 == y as f32)
+        }
         _ => a == b,
     }
 }
@@ -4316,6 +4321,11 @@ mod tests {
         assert!(same_json(&v(r#"{"a":[1000000000000000000]}"#), &v(r#"{"a":[1e18]}"#)));
         assert!(same_json(&v("-5.0"), &v("-5")));
         assert!(!same_json(&v("5"), &v("5.5")));
+        // The same 32-bit decimal, and another one.
+        assert!(same_json(&v("47.813495"), &v("47.813496")));
+        assert!(!same_json(&v("47.81349"), &v("47.813496")));
+        assert!(!same_json(&v("468.325"), &v("468.33")));
+        assert!(!same_json(&v("1700000000.5"), &v("1700000030.5")));
         assert!(!same_json(&v("9007199254740993"), &v("9007199254740992.0")));
         assert!(!same_json(&v(r#"{"a":1}"#), &v(r#"{"a":1.0,"b":2}"#)));
     }

@@ -390,7 +390,6 @@ pub const GRACES: &[(&str, u32, u8)] = &[
 ];
 
 pub const BOSSES: &[(&str, u32, u8)] = &[
-    ("Alabaster Lord Evergaol", 0x702d3, 7),
     ("Beastman of Faram Azula Groveside Cave", 0x170cc8, 7),
     ("Bell Bearing Hunter Warmasters Shack", 0xa0e25, 5),
     ("Black Knife Assassin Deathtouched Catacombs", 0x16ac1a, 7),
@@ -491,7 +490,6 @@ pub const BOSSES: &[(&str, u32, u8)] = &[
     ("Tree Sentinels Altus Plateau", 0x9b1d6, 7),
     ("Bell Bearing Hunter Hermit Merchants Shack", 0xaca1c, 7),
     ("Crucible Knight Crucible Knight Ordovis Auriza Hero Grave", 0x16a7b5, 7),
-    ("Deathbird Warmasters Shack", 0xa0e25, 5),
     ("Draconic Tree Sentinel Capital Outskirts", 0xbd821, 7),
     ("Fell Twins Divine Tower of East Altus", 0x163579, 5),
     ("Grave Warden Duelist Auriza Side Tomb", 0x16b4e4, 7),
@@ -512,7 +510,6 @@ pub const BOSSES: &[(&str, u32, u8)] = &[
     ("Borealis the Freezing Fog Freezing Lake", 0x10b445, 7),
     ("Commander Niall Castle Sol", 0xf1d88, 7),
     ("Death Rite Bird Mountaintopsof the Giants", 0xe94d0, 7),
-    ("Erdtree Avatar Mountaintopsof the Giants", 0xe94d0, 7),
     ("Fire Giant", 0xf9529, 7),
     ("Godskin Apostle and Godskin Noble Spiritcaller Cave Spiritcaller Snail", 0x175be2, 7),
     ("Ulcerated Tree Spirit Giants Mountaintop Catacombs", 0x16cadd, 7),

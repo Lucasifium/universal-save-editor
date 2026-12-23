@@ -634,7 +634,7 @@ impl Backend for Slot {
         match &self.leaves[leaf] {
             Leaf::Bool => v.as_bool().map(|_| ()).ok_or("must be on or off".into()),
             Leaf::Int(lo, hi) => int_in(v, (*lo).into(), (*hi).into(), "this number").map(|_| ()),
-            Leaf::F32(lo, hi) => match v.as_f64() {
+            Leaf::F32(lo, hi) => match v.as_f64().map(|f| f64::from(f as f32)) {
                 Some(f) if f >= *lo && f <= *hi => Ok(()),
                 Some(_) => Err(format!("this number must be between {lo} and {hi}")),
                 None => Err("must be a number".into()),

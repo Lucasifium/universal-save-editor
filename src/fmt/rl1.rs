@@ -263,10 +263,10 @@ fn spell_options() -> Vec<(String, u64)> {
 pub fn parse_player(d: &[u8]) -> Result<TreeDoc, String> {
     let p = player(d).ok_or("not a Rogue Legacy character")?;
     let mut b = Builder::new(d);
-    b.field(&["Character", "Gold"], p.gold, Kind::I32);
+    b.ranged(&["Character", "Gold"], p.gold, Kind::I32, 0, 2_000_000_000);
     b.ranged(&["Character", "Health"], p.health, Kind::I32, 0, 1_000_000);
     b.ranged(&["Character", "Mana"], p.mana, Kind::I32, 0, 1_000_000);
-    b.ranged(&["Character", "Age"], p.age, Kind::U8, 0, 255);
+    b.ranged(&["Character", "Age"], p.age, Kind::U8, 1, 255);
     b.ranged(&["Character", "Child age"], p.child_age, Kind::U8, 0, 255);
     b.info(&["Character", "Name"], p.name.clone());
     b.named(&["Character", "Class"], p.class, Kind::U8, CLASSES);
@@ -392,6 +392,9 @@ mod tests {
         assert_eq!(doc.view.pointer("/Progress/Hours played").unwrap(), 12.5);
         assert_eq!(doc.view.pointer("/Spells/Spell 1").unwrap(), "Dagger");
         assert_eq!(doc.to_bytes().unwrap(), d);
+        for (value, wrong) in [("Gold", i64::from(i32::MAX)), ("Gold", -1), ("Age", 0)] {
+            assert!(doc.set(&format!("/Character/{value}"), wrong.into()).is_err());
+        }
         doc.set("/Character/Gold", serde_json::json!(5_000_000)).unwrap();
         doc.set("/Spells/Spell 1", serde_json::json!("Axe")).unwrap();
         let out = doc.to_bytes().unwrap();

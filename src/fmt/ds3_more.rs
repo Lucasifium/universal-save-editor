@@ -314,8 +314,10 @@ impl More {
             What::Cycle { .. } => int_in(v, 0, 7, "New Game+ cycle").map(|_| ()),
             What::FlaskLevel => int_in(v, 0, MAX_FLASK, "Flask level").map(|_| ()),
             What::Uses { other, .. } => {
-                let n = int_in(v, 0, MAX_ESTUS, "Uses")?;
-                let other = view.and_then(|(w, _)| w.pointer(other)).and_then(Value::as_i64).unwrap_or(0) as i128;
+                let other = view.and_then(|(w, _)| w.pointer(other)).and_then(Value::as_i64).map(i128::from);
+                // The flasks always hold one use at least between them.
+                let n = int_in(v, i128::from(other == Some(0)), MAX_ESTUS, "Uses")?;
+                let other = other.unwrap_or(0);
                 if n + other > MAX_ESTUS {
                     return Err(format!("the two flasks share {MAX_ESTUS} uses; the other one has {other}"));
                 }

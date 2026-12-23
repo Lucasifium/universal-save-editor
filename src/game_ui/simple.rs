@@ -175,7 +175,9 @@ impl Spec {
 pub fn detect(kind: &str, root: &Value) -> Option<u16> {
     // Places in a list ("/118") say less than names do, so a game known only by those comes last.
     let numbered = |s: &Spec| s.markers.iter().all(|m| m.bytes().all(|b| b == b'/' || b.is_ascii_digit()));
-    let find = |last: bool| all().iter().position(|s| numbered(s) == last && s.matches(kind, root));
+    // Those places hold numbers and text; a list of records is another game's.
+    let plain = |s: &Spec| s.markers.iter().all(|m| root.pointer(m).is_some_and(|v| !v.is_object()));
+    let find = |last: bool| all().iter().position(|s| numbered(s) == last && s.matches(kind, root) && (!last || plain(s)));
     find(false).or_else(|| find(true)).map(|i| i as u16)
 }
 
@@ -972,6 +974,12 @@ fn label_text(s: &str) -> String {
 pub fn copies(i: u16, root: &Value, ptr: &str) -> Vec<String> {
     let name = &all()[i as usize].name;
     choices::MIRRORS.iter().filter(|(spec, from, _)| spec == name && resolve(root, from) == ptr).map(|(_, _, to)| resolve(root, to)).collect()
+}
+
+/// The total that moves along with the value at `ptr` on screen `i`.
+pub fn total(i: u16, ptr: &str) -> Option<&'static str> {
+    let name = &all()[i as usize].name;
+    choices::TOTALS.iter().find(|(spec, from, _)| spec == name && *from == ptr).map(|(_, _, to)| *to)
 }
 
 /// A row of a table as it is drawn: its place in the save, the label shown and its full name.

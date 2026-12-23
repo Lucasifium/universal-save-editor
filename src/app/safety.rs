@@ -39,6 +39,10 @@ impl PartialEq for Stamp {
 impl Eq for Stamp {}
 
 impl Stamp {
+    pub(super) fn len(&self) -> u64 {
+        self.len
+    }
+
     /// When the file was last written, as read or saved.
     pub fn modified(&self) -> Option<SystemTime> {
         self.modified

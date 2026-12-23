@@ -331,7 +331,8 @@ enum Field {
     AddItem { item: [u8; 3], junk: bool },
     /// An item count in the player's own change form: its position in that form's data,
     /// and how many the character starts with (the save stores the difference from that).
-    Count { at: usize, base: i32 },
+    /// `low`: the least it can be; an unnamed item with none left isn't listed.
+    Count { at: usize, base: i32, low: i32 },
     /// Fallout 4 caps: the plain stack's count in the player's change form, and how many
     /// caps the other stacks hold (the game shows the sum).
     Caps { at: usize, others: i32 },
@@ -454,7 +455,7 @@ impl Backend for BethBackend {
                     data[at..at + 4].copy_from_slice(&n.to_le_bytes());
                     continue;
                 }
-                Field::Count { at, base } => {
+                Field::Count { at, base, .. } => {
                     let n = crate::tree::int_in(v, 0, i32::MAX as i128, "The count")? as i32 - base;
                     let p = self.player.as_ref().ok_or("no item list")?;
                     let data = player.get_or_insert_with(|| p.data.clone());
@@ -603,7 +604,7 @@ impl Backend for BethBackend {
         match self.fields[leaf] {
             Field::Level { .. } => crate::tree::int_in(v, 1, 32767, "The level").map(|_| ()),
             Field::Caps { others, .. } => crate::tree::int_in(v, i128::from(others), i32::MAX as i128, "Caps").map(|_| ()),
-            Field::Count { .. } => crate::tree::int_in(v, 0, i32::MAX as i128, "The count").map(|_| ()),
+            Field::Count { low, .. } => crate::tree::int_in(v, i128::from(low), i32::MAX as i128, "The count").map(|_| ()),
             Field::Special { .. } => crate::tree::int_in(v, 1, 100, "This value").map(|_| ()),
             Field::PerkRank { max, .. } => crate::tree::int_in(v, 1, i128::from(max), "Issues read").map(|_| ()),
             Field::PerkChart { ref ranks, have } => crate::tree::int_in(v, i128::from(have), ranks.len() as i128, "The rank").map(|_| ()),
@@ -1353,7 +1354,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 let Some(count) = s.count.checked_add(base) else { continue };
                 if name == "Gold" && gold.is_none() && count >= 0 {
                     editable.insert("/Gold".into(), fields.len());
-                    fields.push(Field::Count { at: s.count_at, base });
+                    fields.push(Field::Count { at: s.count_at, base, low: 0 });
                     gold = Some(count);
                     continue;
                 }
@@ -1366,7 +1367,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 let key = crate::tree::unique_key(map, &name);
                 if can_edit {
                     editable.insert(format!("/Items/{section}/{}", crate::tree::esc(&key)), fields.len());
-                    fields.push(Field::Count { at: s.count_at, base });
+                    fields.push(Field::Count { at: s.count_at, base, low: name.starts_with("Item ").into() });
                 }
                 map.insert(key, Value::from(count));
             }
@@ -1413,7 +1414,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                     let key = crate::tree::unique_key(map, &name);
                     if can_edit && s.plain {
                         editable.insert(format!("/Items/{section}/{}", crate::tree::esc(&key)), fields.len());
-                        fields.push(Field::Count { at: s.count_at, base: 0 });
+                        fields.push(Field::Count { at: s.count_at, base: 0, low: name.starts_with("Item ").into() });
                     }
                     map.insert(key, Value::from(s.count));
                 }

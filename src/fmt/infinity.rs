@@ -29,6 +29,7 @@
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
+use serde_json::Value;
 
 pub const KIND: &str = "Infinity Engine save (GAM V2.0)";
 pub const KIND_PST: &str = "Planescape: Torment EE save (GAM V2.0)";
@@ -339,7 +340,19 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if members == 0 {
         return Err("no party member found".into());
     }
+    b.agree_by(same_charges);
     Ok(b.finish(if pst { KIND_PST } else { lay.kind }, Checksum::None))
+}
+
+/// A counter brought down to 0 isn't listed when the save is read again.
+fn same_charges(edited: &Value, read: &Value) -> bool {
+    fn used(v: &Value) -> Value {
+        match v {
+            Value::Object(m) => m.iter().filter(|(k, v)| !(**v == 0 && k.to_lowercase().contains("charges"))).map(|(k, v)| (k.clone(), used(v))).collect::<serde_json::Map<_, _>>().into(),
+            v => v.clone(),
+        }
+    }
+    used(edited) == used(read)
 }
 
 #[cfg(test)]

@@ -157,7 +157,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
             let r = start + r;
             b.info(&["Saves", slot, "Party", who, "Level"], d[r]);
-            b.ranged(&["Saves", slot, "Party", who, "Experience"], r + 4, Kind::U32, 0, 9_999_999);
+            b.ranged(&["Saves", slot, "Party", who, "Experience"], r + 4, Kind::U32, 1, 9_999_999);
             b.ranged(&["Saves", slot, "Party", who, "Max HP"], r + 0x0A, Kind::U16, 1, 9999);
             b.mirror(&["Saves", slot, "Party", who, "Max HP"], r + 0x10);
             b.ranged(&["Saves", slot, "Party", who, "Max MP"], r + 0x18, Kind::U16, 0, 999);

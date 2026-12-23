@@ -1,7 +1,7 @@
 name = "Split Fiction"
 tab = "Progress"
 accent = [200, 90, 190]
-markers = ["/EULA_Accepted", "/FurthestUnlockedChapter"]
+markers = ["/EULA_Accepted", "/FurthestUnlockedChapter", "/ProfileCounter.TotalJumps"]
 subtitle = '''SaveData.Split from %LOCALAPPDATA%\SplitFiction. Jumps, trick points, cats found and phone game progress. The furthest chapter and every side story stay in the Tree. In co-op the friend pass uses the host's save. Close the game first.'''
 tiles = [
     ["Total jumps", "/ProfileCounter.TotalJumps"],

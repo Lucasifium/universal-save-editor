@@ -281,10 +281,6 @@ fn repack(a: &mut Vec<u8>) {
     // Which bytes were edited: compare with what the packed run held when the save was opened.
     let before = unpack(&a[PACK_FROM..PACK_FROM + PACK_LEN]);
     let touched: Vec<usize> = (0..UNPACKED).filter(|&i| a[U + i] != before[i]).map(|i| U + i).collect();
-    if touched.is_empty() {
-        a.truncate(0x2000);
-        return;
-    }
     for &t in &touched {
         if t < U + PARTY || t >= U + PARTY + 44 * CHAR {
             continue;
@@ -301,8 +297,11 @@ fn repack(a: &mut Vec<u8>) {
             }
         }
     }
-    let packed = pack(&a[U..U + UNPACKED]);
-    a[PACK_FROM..PACK_FROM + PACK_LEN].copy_from_slice(&packed);
+    if !touched.is_empty() {
+        let packed = pack(&a[U..U + UNPACKED]);
+        a[PACK_FROM..PACK_FROM + PACK_LEN].copy_from_slice(&packed);
+    }
+    // The gold is outside the packed run, so the sum always has to be written.
     a.truncate(0x2000);
     let s: u32 = a[..0x1ff8].iter().fold(0u32, |x, b| x.wrapping_add(*b as u32));
     a[0x1ffc..0x2000].copy_from_slice(&s.to_le_bytes());
@@ -392,5 +391,20 @@ mod tests {
         let q = pack(&u);
         // Fields cover the whole packed run, so unpacking what was packed gives the same data.
         assert_eq!(unpack(&q), u);
+    }
+
+    #[test]
+    fn gold_alone_gets_a_new_sum() {
+        let mut d = vec![0u8; 0x2000];
+        d[..4].copy_from_slice(b"SC\x11\x01");
+        d[4..12].copy_from_slice(&[0x82, 0x62, 0x82, 0x67, 0x82, 0x71, 0x82, 0x6e]);
+        d[0x58c] = 100;
+        let sum: u32 = d[..0x1ff8].iter().map(|b| u32::from(*b)).sum();
+        d[0x1ffc..].copy_from_slice(&sum.to_le_bytes());
+        let mut doc = parse(&d).unwrap();
+        doc.set("/General/Gold", 101.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert!(looks(&out));
+        assert_eq!(parse(&out).unwrap().view["General"]["Gold"], 101);
     }
 }

@@ -771,6 +771,12 @@ pub fn quick_action(ui: &Ui, label: &str, tip: &str, enabled: bool, why_off: &st
     hit
 }
 
+/// The quick actions the screen shows, with whether each can be clicked.
+#[cfg(test)]
+pub(crate) fn quick_actions_shown(ctx: &egui::Context) -> Vec<(String, bool)> {
+    ctx.data(|d| d.get_temp::<Vec<QuickAction>>(egui::Id::new(QA_NOW))).unwrap_or_default().into_iter().map(|a| (a.label, a.enabled)).collect()
+}
+
 /// Draws the strip from the actions the screen registered on the previous frame (a screen
 /// registers them as it draws, so they show one frame later).
 fn quick_strip(ui: &mut Ui) {
@@ -1341,6 +1347,10 @@ impl GameCtx<'_> {
             note_edited(ui);
         }
         let editable = self.can_edit(p);
+        #[cfg(test)]
+        if editable {
+            crate::layout_check::note_editor(p);
+        }
         // An id the screen has names for: the name stands in for it until something is picked.
         let named = simple::picks::at(p, &v);
         let id = v.clone();
@@ -2281,6 +2291,8 @@ pub fn name_tabs(ui: &mut Ui, id: &str, names: &[String]) -> usize {
 }
 
 fn tabs_shown(ui: &mut Ui, id: &str, names: &[String], show: fn(&str) -> &str) -> usize {
+    #[cfg(test)]
+    crate::layout_check::note_tabs(id, names.len());
     let mut cur = selection(ui, id).unwrap_or(0).min(names.len().saturating_sub(1));
     // Dozens of names (a Sims 4 save's households) would wrap into a wall of tabs that pushes
     // the page out of sight: they become one drop-down with a search box instead.

@@ -55,6 +55,11 @@ pub(super) enum NamesAction {
 /// Where the game's issue tracker takes requests for new games.
 pub(super) const REQUEST_GAME: &str = "https://github.com/Lucasifium/universal-save-editor/issues/new?title=Support%20for%20";
 
+/// The last name in the path of a value.
+fn last_name(ptr: &str) -> String {
+    ptr.rsplit('/').next().unwrap_or("").replace("~1", "/").replace("~0", "~")
+}
+
 impl App {
     // ------------------------------------------------------------ bulk edit
 
@@ -131,14 +136,14 @@ impl App {
         let mut rows: Vec<usize> = b.ticked.iter().copied().collect();
         rows.sort_unstable();
         let start = self.undo.len();
-        let (mut changed, mut skipped, mut refused) = (0, 0, Vec::new());
+        let (mut changed, mut skipped, mut refused, mut made) = (0, 0, Vec::new(), vec![]);
         for i in rows {
             let Some(row) = self.model.rows.get(i) else { continue };
             let (ptr, name) = (self.model.ptr(i), row.name().to_string());
             let Some(cur) = self.doc.as_ref().and_then(|d| root(&d.content)).and_then(|r| r.pointer(&ptr)).cloned() else { continue };
             match values_view::bulk_value(&cur, op, &arg) {
-                Ok(Some(v)) => match self.try_edit(ptr, v, now) {
-                    Ok(true) => changed += 1,
+                Ok(Some(v)) => match self.try_edit(ptr.clone(), v.clone(), now) {
+                    Ok(true) => made.push((ptr, v)),
                     Ok(false) => {}
                     Err(e) => refused.push(format!("{name} ({e})")),
                 },
@@ -148,6 +153,10 @@ impl App {
             // Each value is its own edit, not merged with the one before.
             self.last_edit = None;
         }
+        changed += made.len();
+        let full = self.keep_what_fits(start, None, made, now);
+        changed -= full.len();
+        refused.extend(full.iter().map(|(p, e)| format!("{} ({e})", last_name(p))));
         self.group_undo_from(start);
         let mut msg = if changed == 1 { tr("Bulk edit changed 1 value.").to_string() } else { trf("Bulk edit changed {0} values.", &[&changed]) };
         if skipped > 0 {
@@ -466,7 +475,7 @@ impl App {
 
     fn apply_preset(&mut self, p: &Preset, now: f64) {
         let start = self.undo.len();
-        let (mut changed, mut missing, mut refused) = (0usize, 0usize, Vec::new());
+        let (mut changed, mut missing, mut refused, mut made) = (0usize, 0usize, Vec::new(), vec![]);
         let binary = matches!(self.doc.as_ref().map(|d| &d.content), Some(Content::Binary(_)));
         if binary {
             let len = match self.doc.as_ref().map(|d| &d.content) {
@@ -490,13 +499,21 @@ impl App {
             missing += gone;
             for c in todo {
                 match self.try_edit(c.path.clone(), c.value.clone(), now) {
-                    Ok(true) => changed += 1,
+                    Ok(true) => made.push((c.path.clone(), c.value.clone())),
                     Ok(false) => {}
                     Err(e) => refused.push(format!("{} ({e})", c.name)),
                 }
                 self.last_edit = None;
             }
             missing += p.bytes.len();
+            changed += made.len();
+            let full = self.keep_what_fits(start, None, made, now);
+            changed -= full.len();
+            refused.extend(full.iter().map(|(p, e)| format!("{} ({e})", last_name(p))));
+            if refused.len() > 20 {
+                refused.truncate(20);
+                refused.push("\u{2026}".into());
+            }
         }
         self.group_undo_from(start);
         let mut msg = if changed == 1 { trf("Applied \u{201C}{0}\u{201D}: 1 value changed.", &[&p.name]) } else { trf("Applied \u{201C}{0}\u{201D}: {1} values changed.", &[&p.name, &changed]) };

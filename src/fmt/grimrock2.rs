@@ -170,6 +170,11 @@ impl Backend for Grim2 {
         Ok(out)
     }
 
+    /// To two places, as it is shown when the save is read again.
+    fn normalize(&self, _leaf: usize, v: Value) -> Value {
+        v.as_f64().filter(|f| f.is_finite()).map_or(v, shown)
+    }
+
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         let Leaf { most, whole, .. } = self.leaves[leaf];
         match v.as_f64() {

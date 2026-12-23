@@ -10,7 +10,8 @@
 use super::fields::{Builder, Checksum, Kind};
 use super::ps1::{is_save, title};
 use serde_json::Value;
-use crate::tree::TreeDoc;
+use crate::tree::{ItemFirst, TreeDoc};
+use std::sync::Arc;
 
 pub const RE2: &str = "Resident Evil 2 (PlayStation) save";
 pub const RE3: &str = "Resident Evil 3: Nemesis (PlayStation) save";
@@ -75,7 +76,9 @@ pub fn parse_2(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     b.becomes(move |view| settled(view, &were));
-    Ok(b.finish(RE2, Checksum::Touched(fix_2)).with_note(crate::i18n::tx("Close the emulator first. A quantity of 255 never runs out.")))
+    let mut doc = b.finish(RE2, Checksum::Touched(fix_2));
+    doc.rule(slots());
+    Ok(doc.with_note(crate::i18n::tx("Close the emulator first. A quantity of 255 never runs out.")))
 }
 
 fn fix_2(d: &mut Vec<u8>, touched: &[usize]) {
@@ -85,6 +88,10 @@ fn fix_2(d: &mut Vec<u8>, touched: &[usize]) {
             d[o + 5] = d[o + 1];
         }
     }
+}
+
+fn slots() -> Arc<ItemFirst> {
+    Arc::new(ItemFirst { item: |p| Some(format!("{}Item", p.strip_suffix("Quantity")?)), empty: "-" })
 }
 
 /// A slot whose item was changed: nothing is left of an emptied one, and a new item is there once.
@@ -149,7 +156,9 @@ pub fn parse_3(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     b.becomes(move |view| settled(view, &were));
-    Ok(b.finish(RE3, Checksum::Touched(fix_3)).with_note(crate::i18n::tx("Close the emulator first. A quantity of 255 never runs out.")))
+    let mut doc = b.finish(RE3, Checksum::Touched(fix_3));
+    doc.rule(slots());
+    Ok(doc.with_note(crate::i18n::tx("Close the emulator first. A quantity of 255 never runs out.")))
 }
 
 fn fix_3(d: &mut Vec<u8>, touched: &[usize]) {

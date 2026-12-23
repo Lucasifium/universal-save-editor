@@ -510,13 +510,13 @@ const FIELDS: &[(&str, &str, F)] = &[
     ("StatusEffectParams", "Value", F::Simple(S::F32)),
     ("StatusEffectParams", "VisualEffectAttach", F::Simple(S::I32)),
     ("StatusEffectParams", "m_deserializeInitialized", F::Simple(S::Bool)),
-    ("StrongholdAdventure", "AdventureType", F::Simple(S::Str)),
+    ("StrongholdAdventure", "AdventureType", F::Simple(S::I32)),
     ("StrongholdAdventure", "DeferredXP", F::Simple(S::I32)),
     ("StrongholdAdventure", "Duration", F::Simple(S::I32)),
     ("StrongholdAdventure", "NumRewards", F::Simple(S::I32)),
     ("StrongholdAdventure", "PremadeAdventureIndex", F::Simple(S::I32)),
     ("StrongholdAdventure", "RewardList", F::Class("Reward")),
-    ("StrongholdAdventure", "SerializedAdventureType", F::Simple(S::Str)),
+    ("StrongholdAdventure", "SerializedAdventureType", F::Simple(S::I32)),
     ("StrongholdAdventure", "SerializedAdventurer", F::Simple(S::Guid)),
     ("StrongholdAdventure", "SerializedDuration", F::Simple(S::I32)),
     ("StrongholdAdventure", "SerializedNumRewards", F::Simple(S::I32)),
@@ -533,7 +533,7 @@ const FIELDS: &[(&str, &str, F)] = &[
     ("StrongholdDatabaseString", "StringTableSerialized", F::Simple(S::I32)),
     ("StrongholdEvent", "EventAttackNameSerialized", F::Simple(S::Str)),
     ("StrongholdEvent", "EventDataInt", F::Simple(S::I32)),
-    ("StrongholdEvent", "EventType", F::Simple(S::Str)),
+    ("StrongholdEvent", "EventType", F::Simple(S::I32)),
     ("StrongholdEvent", "EventUpgradeTypeSerialized", F::Simple(S::I32)),
     ("StrongholdEvent", "EventVisitorNameSerialized", F::Class("StrongholdVisitorSerializeData")),
     ("StrongholdEvent", "RandomValue1", F::Simple(S::I32)),
@@ -1660,5 +1660,12 @@ mod hostile {
             d.extend_from_slice(&[2, 0, 0, 1, 1]);
         }
         assert!(parse(&d).is_err());
+    }
+
+    #[test]
+    fn the_stronghold_keeps_its_kinds_as_numbers() {
+        for key in [("StrongholdAdventure", "AdventureType"), ("StrongholdAdventure", "SerializedAdventureType"), ("StrongholdEvent", "EventType")] {
+            assert!(matches!(fields()[&key], F::Simple(S::I32)), "{key:?}");
+        }
     }
 }

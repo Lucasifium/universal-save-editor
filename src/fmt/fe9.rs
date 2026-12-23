@@ -5,7 +5,7 @@
 
 use super::fields::{Builder, Checksum, Choices, Kind};
 use crate::i18n::tx;
-use crate::tree::TreeDoc;
+use crate::tree::{ItemFirst, TreeDoc};
 use std::collections::HashMap;
 use std::sync::{Arc, OnceLock};
 
@@ -196,7 +196,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     } else {
         tx("Close the emulator first.")
     };
-    Ok(b.finish_with(KIND, Checksum::Touched(seal), Some(post)).with_note(note))
+    let mut doc = b.finish_with(KIND, Checksum::Touched(seal), Some(post)).with_note(note);
+    doc.rule(Arc::new(ItemFirst { item: |p| p.strip_suffix(" uses").map(str::to_string).or_else(|| Some(format!("{}Item", p.strip_suffix("Uses")?))), empty: EMPTY }));
+    Ok(doc)
 }
 
 fn person(b: &mut Builder, t: &'static Tables, row: &str, p: usize) {

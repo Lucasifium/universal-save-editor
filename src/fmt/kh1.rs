@@ -40,13 +40,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let weapons: Vec<(String, u64)> = std::iter::once(("-".to_string(), 0)).chain(ITEMS.iter().filter(|x| x.1 >> 4 == 5).map(|x| (x.3.to_string(), x.0 as u64))).collect();
     for (i, n) in CHARACTERS.iter().enumerate() {
         let s = 0x74 * i;
+        // Sora always has some of these (see `looks`); a character who hasn't joined has none.
+        let sora = i64::from(i == 0);
         b.ranged(&["Party", n, "Level"], s + 4, Kind::U8, 1, 100);
         b.ranged(&["Party", n, "Experience"], s + 0x40, Kind::U32, 0, 999_999);
-        b.ranged(&["Party", n, "HP"], s + 5, Kind::U8, 0, 255);
+        b.ranged(&["Party", n, "HP"], s + 5, Kind::U8, sora, 255);
         b.ranged(&["Party", n, "Max HP"], s + 6, Kind::U8, 1, 255);
         b.ranged(&["Party", n, "MP"], s + 7, Kind::U8, 0, 255);
         b.ranged(&["Party", n, "Max MP"], s + 8, Kind::U8, 0, 255);
-        b.ranged(&["Party", n, "Max AP"], s + 9, Kind::U8, 0, 100);
+        b.ranged(&["Party", n, "Max AP"], s + 9, Kind::U8, sora, 100);
         b.ranged(&["Party", n, "Strength"], s + 10, Kind::U8, 0, 100);
         b.ranged(&["Party", n, "Defense"], s + 11, Kind::U8, 0, 100);
         b.pick(&["Party", n, "Weapon"], s + 0x36, Kind::U8, &weapons);
@@ -376,3 +378,21 @@ const ABILITIES: &[(u8, &str)] = &[
     (64, "EXP Zero"),
     (65, "Combo Master"),
 ];
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn sora_keeps_what_the_save_is_known_by() {
+        let mut d = vec![0u8; SIZE];
+        d[0] = 4;
+        d[4..10].copy_from_slice(&[1, 30, 30, 5, 5, 3]);
+        let mut doc = parse(&d).unwrap();
+        for value in ["HP", "Max AP"] {
+            assert!(doc.set(&format!("/Party/Sora/{value}"), 0.into()).is_err());
+            doc.set(&format!("/Party/Sora/{value}"), 1.into()).unwrap();
+        }
+        assert!(looks(&doc.to_bytes().unwrap()));
+    }
+}

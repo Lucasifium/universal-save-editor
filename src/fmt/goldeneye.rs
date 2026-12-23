@@ -57,7 +57,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let n = name.as_str();
         for (m, off, bit) in MISSIONS {
             for (df, diff) in DIFFS.iter().enumerate() {
-                b.bits(&[n, "Missions", m, diff], s + off + df * 0x19, Kind::U16, bit, 10, 0, 0, 1023);
+                let place = s + off + df * 0x19;
+                let time = u16::from_be_bytes([d[place], d[place + 1]]) >> bit & 1023;
+                // A slot without a time for the first mission counts as empty.
+                b.bits(&[n, "Missions", m, diff], place, Kind::U16, bit, 10, 0, i64::from(m == "Dam" && time > 0), 1023);
             }
         }
         flag(&mut b, &[n, "Cheats", "All levels and 007 difficulty unlocked"], s + 0x29, 0);
@@ -119,6 +122,8 @@ mod tests {
         fix(&mut d, &[s]);
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.view.pointer("/Slot 2/Missions/Dam/Agent").unwrap(), 85);
+        // Without it the slot would be an empty one.
+        assert!(doc.set("/Slot 2/Missions/Dam/Agent", 0.into()).is_err());
         doc.set("/Slot 2/Missions/Facility/Agent", 100.into()).unwrap();
         doc.set("/Slot 2/Cheats/Invincible", "Yes".into()).unwrap();
         let out = doc.to_bytes().unwrap();

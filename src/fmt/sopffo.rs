@@ -57,7 +57,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (name, at) in MONEY {
         let held = i64::from(u32_at(d, at));
         if held > 0 {
-            b.ranged(&["Money", name], at, Kind::U32, 0, held.max(999_999));
+            b.ranged(&["Money", name], at, Kind::U32, 1, held.max(999_999));
         }
     }
     let mut seen = std::collections::HashSet::new();
@@ -85,7 +85,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             if held == 0 && !(hero == 0 && u32_at(d, JOB_POINTS + job * 4) > 0) {
                 continue;
             }
-            b.ranged(&["Jobs", name, who], at, Kind::U32, 0, held.max(99_999_999));
+            // Without any, the job would no longer be listed.
+            b.ranged(&["Jobs", name, who], at, Kind::U32, i64::from(held > 0), held.max(99_999_999));
             if hero == 0 {
                 let points = JOB_POINTS + job * 4;
                 b.ranged(&["Jobs", name, "Job points"], points, Kind::U32, 0, i64::from(u32_at(d, points)).max(99));
@@ -101,7 +102,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let n = in_bag.entry(name).or_insert(0);
             *n += 1;
             let label = if *n > 1 { format!("{name} #{n}") } else { name.to_string() };
-            b.ranged(&["Rift Labyrinth", &label], at, Kind::U32, 0, held.max(999_999));
+            b.ranged(&["Rift Labyrinth", &label], at, Kind::U32, 1, held.max(999_999));
         }
     }
     if b.is_empty() {

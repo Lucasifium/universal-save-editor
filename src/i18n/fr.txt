@@ -66439,3 +66439,21 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, expe
 
 Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
 = Écran de jeu : les lucres et le niveau, l'expérience, les HP et attributs du héros, du compagnon et du familier
+
+The player has to keep one weapon in this save
+= Le joueur doit garder une arme dans cette sauvegarde
+
+a Sim can't have the same trait twice
+= un Sim ne peut pas avoir deux fois le même trait
+
+two of the traits rule each other out
+= deux des traits sont incompatibles
+
+one slot has to stay in use
+= un emplacement doit rester utilisé
+
+This hero already has eight skills
+= Ce héros a déjà huit compétences
+
+Choose a creature for this slot first
+= Choisissez d'abord une créature pour cet emplacement

@@ -1556,8 +1556,33 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         slot_ptrs,
     };
     let _ = header.spawn;
-    let doc = TreeDoc::new(Value::Object(root), b.editable, "Terraria world", Box::new(backend)).with_advanced(vec!["Map edits".into()]);
+    let mut doc = TreeDoc::new(Value::Object(root), b.editable, "Terraria world", Box::new(backend)).with_advanced(vec!["Map edits".into()]);
+    doc.rule(Arc::new(ChestSlots));
     Ok(doc.with_note(crate::i18n::tx("Close the world in Terraria (go back to the title screen) before saving, or the game will overwrite your edit. Keep a copy of the .wld until you've loaded it in the game.")))
+}
+
+/// An empty chest slot has no count or prefix, and one set to 0 is empty.
+#[derive(Debug)]
+struct ChestSlots;
+
+impl crate::tree::Rules for ChestSlots {
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)> {
+        match ptr.strip_prefix("/Chests/").and_then(|_| ptr.strip_suffix("/Stack")) {
+            Some(slot) if view.pointer(ptr) == Some(&Value::from(0)) && view.pointer(&format!("{slot}/Item")).is_some_and(|i| i != EMPTY) => {
+                vec![(format!("{slot}/Item"), EMPTY.into()), (format!("{slot}/Prefix"), NO_PREFIX.into())]
+            }
+            _ => vec![],
+        }
+    }
+    fn check(&self, ptr: &str, v: &Value, view: &Value) -> Result<(), String> {
+        let Some((slot, part)) = ptr.strip_prefix("/Chests/").and_then(|_| ptr.rsplit_once('/')) else { return Ok(()) };
+        let empty = view.pointer(&format!("{slot}/Item")).is_some_and(|i| i == EMPTY);
+        match part {
+            "Stack" if empty && *v != 0 => Err(crate::i18n::tx("Choose an item for this slot before its count").into()),
+            "Prefix" if empty && v != NO_PREFIX => Err(crate::i18n::tx("Pick an item").into()),
+            _ => Ok(()),
+        }
+    }
 }
 
 #[cfg(test)]
@@ -1648,5 +1673,17 @@ mod tests {
             }
             assert!(m2.cells == expect, "painted map reads back differently");
         }
+    }
+
+    #[test]
+    fn an_empty_chest_slot_has_no_count_or_prefix() {
+        use crate::tree::Rules;
+        let view = |item: &str, n: i64| serde_json::json!({"Chests": {"Chest 1": {"Slot 1": {"Item": item, "Stack": n, "Prefix": NO_PREFIX}}}});
+        let (stack, prefix) = ("/Chests/Chest 1/Slot 1/Stack", "/Chests/Chest 1/Slot 1/Prefix");
+        assert!(ChestSlots.check(stack, &5.into(), &view(EMPTY, 0)).is_err());
+        assert!(ChestSlots.check(prefix, &"Large".into(), &view(EMPTY, 0)).is_err());
+        assert!(ChestSlots.check(stack, &5.into(), &view("Torch", 1)).is_ok());
+        assert_eq!(ChestSlots.derived(stack, &view("Torch", 0)).len(), 2);
+        assert!(ChestSlots.derived(stack, &view(EMPTY, 0)).is_empty());
     }
 }

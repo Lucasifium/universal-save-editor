@@ -202,6 +202,12 @@ pub fn read(d: &[u8], at: usize, kind: Kind, be: bool) -> Option<Value> {
     })
 }
 
+/// The highest whole number up to `n` that a 32-bit float holds exactly.
+fn f32_at_most(n: i64) -> i64 {
+    let f = n as f32;
+    if f as i64 <= n { f as i64 } else { f.next_down() as i64 }
+}
+
 fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
     if l.tag.is_some() && l.kind == Kind::B8 {
         return v.as_bool().map(|_| vec![]).ok_or_else(|| "tick or untick it".into());
@@ -226,8 +232,10 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
         Kind::F32 => {
             let f = v.as_f64().ok_or("expected a number")?;
             // The limit first: the screens learn it from this message by trying a huge number.
+            // As the 32 bits hold it: the limit itself can be shown as a rounder, higher number.
             if let Some((lo, hi)) = l.range {
-                if f < lo as f64 || f > hi as f64 {
+                let held = f64::from(f as f32);
+                if held < lo as f64 || held > hi as f64 {
                     return Err(format!("must be between {lo} and {hi}"));
                 }
             }
@@ -695,6 +703,8 @@ impl<'a> Builder<'a> {
     }
 
     pub fn ranged(&mut self, path: &[&str], at: usize, kind: Kind, lo: i64, hi: i64) -> Option<Value> {
+        // The highest value has to be one that the field can hold.
+        let hi = if matches!(kind, Kind::F32 | Kind::F32Int) { f32_at_most(hi) } else { hi };
         self.field_with(path, at, kind, Some((lo, hi)), None)
     }
 
@@ -960,6 +970,18 @@ impl<'a> Builder<'a> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    /// The highest amount a decimal takes is shown rounded up, and that is accepted.
+    #[test]
+    fn a_decimal_reaches_its_limit() {
+        let mut b = Builder::new(&[0; 4]);
+        b.ranged(&["Money"], 0, Kind::F32, 0, 999_999_999);
+        let mut doc = b.finish("test", Checksum::None);
+        doc.set("/Money", 999_999_936.into()).unwrap();
+        assert!(doc.set("/Money", doc.view["Money"].clone()).is_ok());
+        assert!(doc.set("/Money", 1_000_000_100.into()).is_err());
+        assert_eq!(doc.to_bytes().unwrap(), 999_999_936f32.to_le_bytes());
+    }
 
     /// Two values in the same bytes change together on the screen and in the file.
     #[test]

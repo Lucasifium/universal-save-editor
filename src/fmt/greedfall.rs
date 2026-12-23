@@ -261,6 +261,10 @@ fn character(p: &Pssg, b: &mut Builder, base: &[&str], actor: Node) -> bool {
             let pp: Vec<&str> = pp.iter().map(String::as_str).collect();
             b.ranged(&pp, at, kind, lo, hi);
         };
+        // Some actors have a character state that holds none of this, ahead of the component that does.
+        if find("Experience").is_none() {
+            continue;
+        }
         if let Some((at, _)) = find("Experience") {
             let whole = super::fields::read(p.d, at, Kind::F32, true).and_then(|v| v.as_f64()).is_some_and(|v| v.fract() == 0.0 && v.abs() < 16_777_216.0);
             // A 32-bit float holds whole numbers exactly up to here.
@@ -566,6 +570,8 @@ pub(crate) mod tests {
             }
         }
         let mut player = vec![node(GACTOR, &[], &[], &[])];
+        // Real saves have this one first, without any of the values.
+        player.push(component("CharacterState_(pla_hero_m(PlayerGameState))", &[leaf(UINT, "Stance", [0; 4])]));
         player.push(component("ExperienceController_(pla_hero_m(PlayerGameState))", &experience(1000.5, 3)));
         let mut pinv = item("wea_1hs_14c", 1);
         pinv.extend(item("jun_mob_scale", 4));

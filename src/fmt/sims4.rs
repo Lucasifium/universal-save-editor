@@ -39,7 +39,9 @@ use super::dbpf::qfs;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
+use serde_json::Value;
 use std::collections::{HashMap, HashSet};
+use std::sync::Arc;
 
 pub const KIND: &str = "The Sims 4 save";
 const HEAD: usize = 96;
@@ -276,6 +278,30 @@ const TRAIT_CONFLICTS: &[(u64, u64)] = &[
     (16838, 16844),  // Family-Oriented, Hates Children
     (27454, 132589), // Romantic, Unflirty
 ];
+
+/// A trait a Sim has already, or one that rules out another of theirs, is refused when it is picked.
+#[derive(Debug)]
+struct TraitsApart;
+
+impl crate::tree::Rules for TraitsApart {
+    fn derived(&self, _ptr: &str, _view: &Value) -> Vec<(String, Value)> {
+        vec![]
+    }
+    fn check(&self, ptr: &str, v: &Value, view: &Value) -> Result<(), String> {
+        let Some((all, one)) = ptr.rsplit_once('/').filter(|(all, _)| all.ends_with("/Traits")) else { return Ok(()) };
+        let id = |v: &Value| v.as_str().and_then(|n| TRAITS.iter().find(|t| t.1 == n)).map(|t| t.0);
+        let (Some(new), Some(all)) = (id(v), view.pointer(all).and_then(Value::as_object)) else { return Ok(()) };
+        for other in all.iter().filter(|(k, _)| *k != one).filter_map(|(_, v)| id(v)) {
+            if other == new {
+                return Err(crate::i18n::tx("a Sim can't have the same trait twice").into());
+            }
+            if TRAIT_CONFLICTS.iter().any(|&(a, b)| (a, b) == (new, other) || (b, a) == (new, other)) {
+                return Err(crate::i18n::tx("two of the traits rule each other out").into());
+            }
+        }
+        Ok(())
+    }
+}
 
 /// Teens, young adults, adults and elders: the ages whose personality traits can be swapped
 /// (children and younger have traits of their own).
@@ -1133,7 +1159,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             first.get_or_insert(here);
         }
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(tx("Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have). Satisfaction points and each pair's friendship and romance are saved back too.")))
+    let mut doc = b.finish(KIND, Checksum::None);
+    doc.rule(Arc::new(TraitsApart));
+    Ok(doc.with_note(tx("Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have). Satisfaction points and each pair's friendship and romance are saved back too.")))
 }
 
 /// Skill level of `max` for the skill `name` (an English name from `SKILLS`).
@@ -1384,7 +1412,6 @@ pub fn rebuild(original: &[u8], flat: &[u8]) -> Result<Vec<u8>, String> {
 #[cfg(test)]
 pub(crate) mod tests {
     use super::*;
-    use serde_json::Value;
 
     fn fld(num: u32, wire: u8, v: u64, bytes: &[u8]) -> Vec<u8> {
         let mut o = vec![];
@@ -1632,8 +1659,7 @@ pub(crate) mod tests {
         // Gloomy next to Cheerful, or the same trait twice, is refused.
         for (k, t) in [("Trait 2", "Gloomy"), ("Trait 2", "Cheerful")] {
             let mut doc = parse(&flatten(&d).unwrap()).unwrap();
-            doc.set(&format!("{BELLA}/Traits/{k}"), Value::from(t)).unwrap();
-            assert!(rebuild(&d, &doc.to_bytes().unwrap()).is_err(), "{t}");
+            assert!(doc.set(&format!("{BELLA}/Traits/{k}"), Value::from(t)).is_err(), "{t}");
         }
         assert_eq!(trait_problem(4, &[9322], &[27916]), Some("only a teen's or grown-up's traits can be changed"));
         assert_eq!(trait_problem(16, &[1], &[27916]), Some("only personality traits can be swapped"));

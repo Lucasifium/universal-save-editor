@@ -335,7 +335,7 @@ impl App {
             self.compare = None;
         }
         if let Some((p, v)) = take {
-            self.apply_edit(p, v, now);
+            self.apply_edits(vec![(p, v)], now);
         }
         if let Some((at, ty, v)) = take_bytes {
             match hex_view::encode_value(ty, &v.to_string(), big_endian) {

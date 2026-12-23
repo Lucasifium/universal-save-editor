@@ -7,7 +7,7 @@
 
 use super::fields::{Builder, Checksum, Choices, Kind};
 use crate::i18n::tx;
-use crate::tree::TreeDoc;
+use crate::tree::{Rules, TreeDoc};
 use serde_json::Value;
 
 pub const KIND: &str = "Heroes of Might and Magic III save";
@@ -412,7 +412,41 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         put_army(&mut bl, "Garrison", &key, p + 9, p + 37, &creatures);
     }
     bl.becomes(whole_armies);
-    Ok(bl.finish(KIND, Checksum::Against(follow)).with_note(tx("Close the game first. Level and experience are separate numbers in the save: change them together. Heroes 'not hired' are the unused pool.")))
+    let mut doc = bl.finish(KIND, Checksum::Against(follow));
+    doc.rule(std::sync::Arc::new(Whole));
+    Ok(doc.with_note(tx("Close the game first. Level and experience are separate numbers in the save: change them together. Heroes 'not hired' are the unused pool.")))
+}
+
+/// A hero has room for eight skills, and a creature always has a count.
+#[derive(Debug)]
+struct Whole;
+
+impl Rules for Whole {
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)> {
+        let Some((slot, part)) = ptr.rsplit_once('/').filter(|_| ptr.starts_with("/Army/") || ptr.starts_with("/Garrison/")) else { return vec![] };
+        let (creature, count) = (format!("{slot}/Creature"), format!("{slot}/Count"));
+        let empty = view.pointer(&creature).is_some_and(|c| c == "Nothing");
+        let none = view.pointer(&count).is_some_and(|n| *n == 0);
+        match part {
+            "Count" if none && !empty => vec![(creature, "Nothing".into())],
+            "Creature" if empty && !none => vec![(count, 0.into())],
+            "Creature" if none && !empty => vec![(count, 1.into())],
+            _ => vec![],
+        }
+    }
+    fn check(&self, ptr: &str, v: &Value, view: &Value) -> Result<(), String> {
+        if let Some(slot) = ptr.strip_suffix("/Count") {
+            if *v != 0 && view.pointer(&format!("{slot}/Creature")).is_some_and(|c| c == "Nothing") {
+                return Err(tx("Choose a creature for this slot first").into());
+            }
+        }
+        let hero = ptr.strip_prefix("/Skills/").and_then(|_| ptr.rsplit_once('/')).and_then(|(hero, _)| view.pointer(hero)?.as_object());
+        let known = |v: &&Value| **v != "None";
+        if hero.is_some_and(|h| h.values().filter(known).count() >= 8) && known(&v) && view.pointer(ptr).is_some_and(|now| !known(&now)) {
+            return Err(tx("This hero already has eight skills").into());
+        }
+        Ok(())
+    }
 }
 
 #[cfg(test)]
@@ -568,5 +602,24 @@ mod tests {
     #[test]
     fn runs_of_edits_hold() {
         crate::edit_fuzz::edits_hold("fake", &fake(false), 30);
+    }
+
+    #[test]
+    fn a_ninth_skill_is_refused() {
+        let mut skills: serde_json::Map<String, Value> = SKILLS.iter().take(8).map(|s| (s.to_string(), "Basic skill".into())).collect();
+        skills.insert("Ninth".into(), "None".into());
+        let view = serde_json::json!({"Skills": {"Orrin": skills}});
+        assert!(Whole.check("/Skills/Orrin/Ninth", &"Basic skill".into(), &view).is_err());
+        assert!(Whole.check(&format!("/Skills/Orrin/{}", SKILLS[0]), &"Expert skill".into(), &view).is_ok());
+    }
+
+    #[test]
+    fn a_creature_and_its_count_go_together() {
+        let view = |creature: &str, count: i64| serde_json::json!({"Army": {"Orrin": {"Creature": creature, "Count": count}}});
+        let (creature, count) = ("/Army/Orrin/Creature", "/Army/Orrin/Count");
+        assert_eq!(Whole.derived(count, &view("Pikeman", 0)), [(creature.to_string(), "Nothing".into())]);
+        assert_eq!(Whole.derived(creature, &view("Nothing", 5)), [(count.to_string(), 0.into())]);
+        assert_eq!(Whole.derived(creature, &view("Pikeman", 0)), [(count.to_string(), 1.into())]);
+        assert!(Whole.check(count, &5.into(), &view("Nothing", 0)).is_err());
     }
 }
