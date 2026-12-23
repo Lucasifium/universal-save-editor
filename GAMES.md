@@ -148,7 +148,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (50)</summary>
+<summary><strong>C</strong> (52)</summary>
 
 | Game | Screen |
 |---|---|
@@ -175,6 +175,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Chernobylite | *Backpack*: skill points, and the crafting materials, ammo and medicine in your backpack and base storage. |
 | Chronicon | Character level, free skill points and free mastery points. |
 | City of Brass | *Thief*: the experience that opens new gear and blessings. |
+| City of Gangsters | *Outfit*: the cash and goods in your safehouse, cars and other buildings, and what each member of the crew can still do this turn. |
 | Civilization IV: Beyond the Sword | *Empire*: the first player's gold (yours in a single-player game), with the leader's name, gold per turn and population. Saves made with a mod, or a scenario with its own game data, don't open. |
 | Civilization V | *Civilizations*: every civilization's gold, the last turn, which victories count, and the game options, including ones the game was started without. Gold shows from the fourth turn on. |
 | Civilization VI | *Civilizations*: the game's turn, speed, map and mods. Each civilisation can be handed to a human player or the AI, whose turn it is can be changed, and each civilisation's gold can be set in whole numbers. Scenario saves without a full game state show no gold. |
@@ -186,6 +187,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Coffin Dodgers | *Garage*: coins, experience, and the level of each kart upgrade. |
 | Command & Conquer: Renegade | *Player*: health, armor and the spare ammo of every weapon |
 | Content Warning | *Crew*: money, the day, the day of the current quota and the views counted towards it, from `Save0.bin`, `Save1.bin` or `Save2.bin`. |
+| Contraband Police | *Inspector*: money, experience, the items you carry with their uses left, and the fuel and damage of the vehicles in the garage. |
 | Cookie Clicker | *Bakery*: cookies in the bank and baked, counters, ascensions and the number of every building. Paste in the text from Options > Export save. |
 | Core Keeper | *Character*: click a slot to add, swap or remove an item by name, in the backpack and in all three equipment sets. Skill levels, talents, Ancient Coins and the character type. Repair everything and Max crafting materials buttons. |
 | Crash Bandicoot N. Sane Trilogy | *Player*: lives in all three games. For Crash 3 also *Super powers* and *Levels*: every gem, and a better relic where you have one. The totals and the completion follow |
@@ -206,7 +208,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (95)</summary>
+<summary><strong>D</strong> (98)</summary>
 
 | Game | Screen |
 |---|---|
@@ -269,6 +271,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dishonored | *Corvo*: coins. Runes, rewire tools and elixirs aren't editable yet. |
 | Dishonored 2 | *Bonecharms*: Raw Whalebone, runes, and crossbow bolts, pistol bullets, grenades, spring razors and stun mines up to what the player can carry, from `checkpoint.dat`. |
 | Disney Infinity | *Collection*: sparks, and the money of each play set. |
+| Divine Divinity | *Hero*: experience and attributes in `data.000`, and the gold you carry in `inv.b0`. |
+| Divinity II: Developer's Cut | *Hero*: gold, experience, unspent attribute, skill and dragon skill points, and the five attributes. |
 | Divinity: Original Sin 2 Definitive Edition | Each player character's experience, vitality, attributes, combat abilities (up to 10) and civil abilities (up to 5), talents (32, as ticks, leaving racial, quest and Gift Bag talents alone), unspent points and gold, and the stack size of every item each carries (not inside bags). *Learn skills* teaches a character any of 198 skill book skills by name, school by school. *Add items* puts any kind of item found in an inventory in the save into a chosen character's bag. Keys, containers and story items are left out. |
 | Divinity: Original Sin Enhanced Edition | *Party*: each party member's six attributes, unspent attribute, ability and talent points, experience, vitality, gold and item stack sizes. |
 | Don't Starve | *Survivor*: health, hunger, sanity, temperature, time alive, the inventory, worn backpack and every chest (add, swap or remove items, repair gear, freshen food), Max crafting materials, the recipes learned, the season and the day count, from `survival_N`. `profile` opens as JSON. |
@@ -298,6 +302,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dungeon Lords | *Hero*: gold, experience, advancement points, attributes, protections and all 43 skills. |
 | Dungeon Rats | *Fighters*: level, health, skill points, stats and skills of yourself, your companions and the other living fighters. |
 | Dungeon Siege | *Party*: gold, and each hero's Melee, Ranged, Nature magic, Combat magic, Strength, Dexterity and Intelligence up to 150, with experience and the character level kept in step. `*.dssave`, `*.dsasave` and `*.dsqsave` |
+| Dungeon Siege II | *Party*: skill ranks up to 20 and power ranks up to 3 for every character in the party, Broken World included. Levels and attributes are shown. `*.ds2party` |
 | Dying Light | *Survivor*: the skill tree levels. |
 | Dying Light 2 / The Beast | *Survivor*: money, health, the Traversal / Combat / Inhibitor levels and points, and every skill's level. Every saved number is in *Values*. |
 | Dynasty Warriors 4 Hyper | *Officers*: the difficulty, each officer's playable flag, life, Musou, attack, defense, experience and weapon experience, and the level of every item (or whether you own it). |
@@ -309,7 +314,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>E</strong> (25)</summary>
+<summary><strong>E</strong> (26)</summary>
 
 | Game | Screen |
 |---|---|
@@ -319,6 +324,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Elden Ring | Name, class and level, currency, attribute bars (level follows), HP / FP / Stamina meters, and runes to the next level. Inventory grids, with a search box across every list, for items, key items, storage, weapons (level and affinity), armor and talismans. You can add, swap and remove goods, weapons, armor, talismans and Ashes of War, and each quantity stops at the most the game lets you carry or store. A *Max upgrade materials* button sets every Smithing Stone, Somber Smithing Stone and Glovewort to 999, and a **Max crafting materials** button fills the cookbook materials you carry or store (meat, bones, flowers, mushrooms, butterflies, stones…) to 999 and leaves key items alone. You can also change the character name, New Game+ cycle and the Scadutree and Revered Spirit Ash blessing levels. You can tick Sites of Grace, bosses, cookbooks, whetblades, map fragments, summoning pools and colosseums (base game and Shadow of the Erdtree), tick gestures as unlocked, and pick the memorised spell for each memory slot from the spells the character carries. Tick the bell bearings handed to the Twin Maiden Husks, DLC included. An *Equipment* panel changes what is worn: the six hand slots, arrows and bolts, armor and talismans, from what the character carries. Fit an Ash of War you own on any weapon that takes it. A *Flasks and Great Rune* panel sets how the flask charges are shared, the flask level, the two Crystal Tears in the Wondrous Physick, the equipped Great Rune and the number of Talisman Pouches. Summoning pools are named by area because the game gives them no names. Pre-order and unused gestures are left alone. |
 | Elden Ring Nightreign | *Characters*: Murks and Sigs of every character in `NR0000.sl2`. A *Relics* panel lists each character's relics with their effects and curses, and changes them only to combinations the game itself makes: every effect rolls in its slot's pool, deep effects keep their curse, and clashing effects are refused. A random relic can also take another colour of the same relic. A *Relic vessels* panel puts relics in and takes them out of each hero's vessels, only into slots they fit. Edited saves can get an account banned online (Easy Anti-Cheat), so edit only for offline play. |
 | Empire: Total War | *Nation*: every nation's treasury, the men and experience of your units, and your research points. |
+| Encased | *Backpack*: combonds, crafting materials with a *Max crafting materials* button, ammunition, and every other stack your character carries. |
 | Enclave | *Campaign*: gold, the gold found in each mission, and what each character carries. |
 | ENDER LILIES: Quietus of the Knights | *Lily*: level, blight (experience), prayer level and prayers left, Stagnant Blight, Furious Blight and Ancient Souls, and every spirit's level. *Add items*: any spirit, relic or ability Lily doesn't have yet. |
 | Enshrouded | *Character*: level, and the upgrades and durability of everything you wear or carry, from `character1.ksd` and so on. Set the amount of any stack and add materials, food, potions, spells and ammo to free bag slots by name. Buttons upgrade or repair all gear, and **Max crafting materials** fills your material stacks. |
@@ -515,7 +521,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>I</strong> (13)</summary>
+<summary><strong>I</strong> (14)</summary>
 
 | Game | Screen |
 |---|---|
@@ -529,6 +535,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Inscryption | *Cards*: the decks of acts 1, 2 and 3 and of Kaycee's Mod. Pick cards by name, add and remove them, and change the power, health and sigils a card has gained. Also items, currency, lives, and the act 2 collection with a button to get every card. In `SaveFile.gwsave`. |
 | Into the Breach | *Profile*: the squads and pilots you have, and the totals the game keeps, from `profile.lua`. *Run*: Power Grid, Reputation, Reactor Cores, difficulty, your pilots' levels, XP and skills, and the weapons in storage, from `saveData.lua`. |
 | Invisible, Inc. | *Agency*: experience, games played, campaigns and story wins in the profile `savegame.lua`, and each save slot's credits, day, hours used, missions played and rewinds left. |
+| Iratus: Lord of the Dead | *Necromancer*: level, experience, mana, diggers' souls, the experience, points and health of every minion, and the quality of body parts. |
 | Iron Marines | *Currency*: tech points and credits |
 | Itorah | *Player*: money, life, stamina, heals, and how much life a heal gives back. |
 | Ittle Dew 2 | *Ittle*: health and the level of every item, with shards, lockpicks and raft pieces shown |
@@ -590,7 +597,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>L</strong> (46)</summary>
+<summary><strong>L</strong> (47)</summary>
 
 | Game | Screen |
 |---|---|
@@ -637,6 +644,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Lost in Random | *Coins*: the coins you carry. |
 | Lost Judgment, Infinite Wealth, Pirate Yakuza (Dragon Engine) | Values in the Tree, and the Yakuza screen where the save has the same layout. |
 | Lost Planet 3 | *Player*: T-Energy. *Ammo*: rounds in reserve for every weapon you carry, and grenades |
+| Lost Ruins | *Player*: gold, health, mana, and how many of each weapon, spell, potion and food item you carry. |
 | Lucius II | *Lucius*: skill points, lifelines, experience, health and mana. |
 | Luck be a Landlord | *Run*: coins, removal and reroll tokens, spins, the floor, the rent due and the run's progress, from `LBAL.save`. |
 | Lucky Tower Ultimate | *Village*: coins in the bank and with the mayor, Hubert's gold, and the level of the house, statue, attic and cellar. |
@@ -794,10 +802,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>P</strong> (54)</summary>
+<summary><strong>P</strong> (55)</summary>
 
 | Game | Screen |
 |---|---|
+| Pacific Drive | *Driver*: stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools. |
 | Painkiller | *Daniel*: gold, health, armor and ammo, with the weapons and tarot cards he has. Also reads saves of the Black Edition |
 | Painkiller: Overdose | *Belial*: gold for the tarot cards, with weapons and cards shown |
 | Palworld | *World*: each player's level, experience and stat points, and each Pal's level, experience, rank, talents (IVs), souls and up to four passive skills picked by name from a list you can filter (`Level.sav`). Gold, materials, food, ammo and other stacks in every inventory and storage of the world, by name and up to the game's stack size, with a Max crafting materials button. A value the save leaves out because it is at its default, such as a Pal at level 1 or a stat at 0, is added when you change it, and a new level moves the experience to match. A character's moves, equipment and health are kept as they are and left out of the full list of values. A world too big for the free memory on your computer says so and changes nothing. *Player* (`Players\*.sav`): technology points, ancient technology points, Lifmunk effigies and the record counters. |
@@ -868,7 +877,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>R</strong> (56)</summary>
+<summary><strong>R</strong> (57)</summary>
 
 | Game | Screen |
 |---|---|
@@ -907,6 +916,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Rise of Industry | *Company*: money, and unlimited money on or off. |
 | Rise of Nations: Rise of Legends | *Campaign*: wealth, and military, research, magic and hero points of the campaign. |
 | Rise of the Argonauts | *Powers*: every power of Ares, Hermes, Apollo and Athena, and the weapons, shields and armour you own. |
+| Rise of the Tomb Raider | *Lara*: experience, skill points, Byzantine coins, materials and every kind of ammo. |
 | Risen | *Hero*: gold, learning points, maximum health and mana, strength, dexterity and wisdom, every weapon, magic and trade skill, and the counts of the food, plants, potions, scrolls and valuables in your bag |
 | Risen 2: Dark Waters | *Hero*: gold, glory, and the talents Blades, Firearms, Toughness, Cunning and Voodoo |
 | Risk of Rain 2 | *Survivor*: Lunar coins, coins collected, runs played and play time of a profile `.xml`. Unlocks, discovered items and the logbook are in the Tree. |
@@ -932,7 +942,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (132)</summary>
+<summary><strong>S</strong> (135)</summary>
 
 | Game | Screen |
 |---|---|
@@ -943,6 +953,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Saints Row 2 | *Boss*: cash, from a `.bbsave` file. |
 | Saints Row IV | *President*: cash (the game keeps it in cents), data clusters, respect level and respect, from `sr4save_N.sr4s_pc`. |
 | Saints Row: The Third (and Remastered) | *Boss*: cash and the crib stash (the game keeps them in cents), respect level and respect, stunt jumps, barnstorms and difficulty, from `sr3save_NN.sr3s_pc`. |
+| Saloon Simulator | *Saloon*: money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon. |
 | Salt and Sanctuary | *Character*: level, salt, gold, kills, deaths, sanctuary rests, corruption, the playthrough number, your creed, and your standing and devotion with each creed, from `datN.slv`. Items and the skill tree can't be changed. |
 | Samson: A Tyndalston Story | *Samson*: money, debt, unspent skill points, painkillers, health and adrenaline, from `SaveGame.sav`. The debt can't be cleared completely, because paying it off is part of the story. |
 | Samurai Warriors 2 | *Army*: money and the stored stats of each unlocked officer of the original PC release. The stat limits are estimates. |
@@ -960,6 +971,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Serious Sam: The First Encounter | *Player*: health, armor, ammo up to what you can carry, and weapons. For the classic edition |
 | Serious Sam: The Second Encounter | *Player*: health, armor, ammo up to what you can carry, and weapons. For the classic edition |
 | Shade: Wrath of Angels | *Player*: health, daemon time, tears, sword level and ammo, from the save at the start of a level |
+| Shadow of the Tomb Raider | *Lara*: experience, skill points, gold pieces, materials and every kind of ammo. |
 | Shadow Warrior (1997) | *Lo Wang*: health, armor, ammo, weapons and items, with the level shown |
 | Shadow Warrior 2 | *Lo Wang*: level, experience, money, crystal points, perk points, health, mana, rage and every kind of ammunition. Weapons and upgrades are in the Tree. |
 | Shadow Warrior 3 | *Lo Wang*: health, and the loaded and carried ammunition of every weapon. |
@@ -995,6 +1007,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sniper Ghost Warrior Contracts | *Progress*: money, contract, intel and challenge tokens, every skill. *Mission*: ammo, grenades and gadgets you carry. |
 | Sniper Ghost Warrior Contracts 2 | *Progress*: money, contract, intel and challenge tokens, every skill. *Mission*: ammo, grenades and gadgets you carry. |
 | Sniper: Ghost Warrior 2 | *Player*: health. *Ammo*: rounds, grenades, explosives and medkits you carry, with the most the game lets you hold. |
+| Snow Plowing Simulator | *Player*: money, calories, body temperature, and the vehicles you can drive. |
 | SnowRunner | *Garage*: money, rank, experience, the statistics (money earned and spent, trucks and add-ons bought and sold, sessions), the difficulty factors and the trucks in the warehouse. *Maps*: open garages, reveal watchtowers and collect the hidden upgrades of each map, or all of them at once. |
 | Solasta: Crown of the Magister | *Money*: platinum, gold, electrum, silver and copper. *Heroes*: experience, hit points and the six ability scores, up to 20. *Ingredients* and *Other stacks*: the count of each, up to a full slot, with a Max crafting materials button. From `<number>.sav`, `QuickSave.sav` and `AutoSave.sav`. |
 | Soldier of Fortune II: Double Helix | *John Mullins*: health, armor, ammo and grenades, with the map and difficulty shown |
@@ -1072,7 +1085,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (134)</summary>
+<summary><strong>T</strong> (137)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1091,6 +1104,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Terraria (worlds) | A map editor: pan and zoom the whole world and see what every tile is. Points of interest include shimmer, Enchanted Sword shrines, dungeon biome chests and other dungeon chests, Jungle Temple chests, Plantera's Bulbs, Life Fruit, orbs and hearts, altars, larvae, the Jungle Temple, hives, marble and granite caves, spider nests, glowing mushrooms and meteorites, and each kind and every marker can be hidden. Paint blocks, walls and liquids, erase them, and move the spawn point. Chests and furniture are left alone, and each stroke is one undo step. Also the world settings (name, difficulty, evil, hardmode, time, spawn and dungeon), special seeds, bosses defeated, events, rescued NPCs, every chest's contents (with search), signs and the town NPCs' homes. |
 | TerraTech | *Prospector*: money, and the license level and experience with GSO, GeoCorp, Venture, Hawkeye and the other corporations. |
 | The Adventures of Chris | *Chris*: health, balloons, magic and cookies. |
+| The Alters | *Base*: every resource in storage, such as metals, organic matter and rapidium, and the items made in the workshop. |
 | The Ascent | *Characters*: credits, unspent skill points, the three kinds of upgrade components and all eight skills of every character, from `SaveProfiles.sav`. |
 | The Banner Saga | *Caravan*: renown, supplies, morale and people of each caravan, and every hero's rank, kills, stat bonuses and injuries. |
 | The Banner Saga 2 | *Caravan*: renown, supplies, morale and people of each caravan, and every hero's rank, kills, stat bonuses and injuries. |
@@ -1100,6 +1114,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Bureau: XCOM Declassified | *Agents*: experience and kills of the field commander and every agent, with class and level shown. Hangar 6 R&D saves open too |
 | The Dark Occult | *House*: talismans, voodoo dolls, crow eyes and the flashlight battery. |
 | The Disappearing of Gensokyo | *Progress*: points, each character's level and experience, and Kogasa's upgrades. |
+| The Dungeon of Naheulbeuk: The Amulet of Chaos | *Party*: gold, the experience, stat points, skill points, health and astral energy of every hero, and the amounts in the backpack. |
 | The Elder Scrolls Adventures: Redguard | *Cyrus*: gold, potions and other supplies, and which items Cyrus carries. |
 | The Elder Scrolls II: Daggerfall (Daggerfall Unity) | *Character*: gold carried, level, health, magicka and fatigue, the eight attributes, all 35 skills, resistances, reputations and the gold and loan in each region's bank, from a save folder's `SaveData.txt`. Classic `SAVETREE.DAT` saves aren't supported yet. |
 | The Elder Scrolls III: Morrowind | *Character*: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka (now and full), progress to the next level, and rank and reputation in each faction. Every carried item is listed by name, and over a thousand base-game items (weapons, armour, clothing, potions, ingredients, books, tools) and the spells merchants sell can be added. |
@@ -1170,6 +1185,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Tokyo Xanadu eX+ | *Party*: yen. *Items*: supplies, food, ingredients, materials, clothing, shoes, accessories and elements by name for the story you are playing, including ones you don't have yet. From `saveNNN.dat`. |
 | Tokyo Xtreme Racer (2025) | *Driver*: CP (money) and its limit, PP, garage size, the day, and the battle records. |
 | Tomb Raider (1996) | *Lara*: medipacks, guns and their ammo |
+| Tomb Raider (2013) | *Lara*: experience, skill points, salvage and every kind of ammo. |
 | Tomb Raider I-III Remastered | All the saves of the three games and their expansions in one file, one row each: small and large medipacks, flares, New Game+, every gun and its ammo. Play time and kills are shown. Reads files from before and after Patch 5 |
 | Tomb Raider II | *Lara*: medipacks, flares, guns and their ammo. The Golden Mask saves open too |
 | Tomb Raider III | *Lara*: medipacks, flares, guns and their ammo. The Lost Artifact saves open too |
@@ -1363,7 +1379,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 **Console games**, grouped by console (emulator, memory card and decrypted console saves):
 
 <details>
-<summary><strong>PlayStation</strong> (18)</summary>
+<summary><strong>PlayStation</strong> (23)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1377,32 +1393,54 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Final Fantasy VIII (PlayStation) | *Squall*: gil, story progression, Triple Triad record and cards, each party slot's experience, HP and stat bonuses and stocked magic, the Guardian Forces, and all 198 bag slots, with a **Max crafting materials** button for the weapon parts (100 each). |
 | Gran Turismo (PlayStation) | *Driver*: credits, days, every licence test medal and the result of every league, special event and spot race. Garage car colour and dirtiness can be changed, but tuning parts aren't editable yet. For the 1997 game. |
 | Grandia (PlayStation) | *Party*: gold pieces, each character's level, experience, HP, SP and attributes, magic and weapon levels, equipment, the items in each pack, and every learned skill. USA, Europe, France, Germany and Japan. |
+| Metal Gear Solid (PlayStation) | *Snake*: health, ammo and the most you can carry for every weapon, rations, medicine and the gear Snake owns. |
 | Rayman (PlayStation) | *Rayman*: continues, lives, health, the powers, and every level's unlock and Electoon cages. The level totals and completion rate follow your edits. |
 | Resident Evil (PlayStation) | *Survivor*: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity. Director's Cut works too. |
+| Resident Evil 2 (PlayStation) | *Survivor*: health, the inventory and all 64 item box slots with item and quantity, for Leon, Claire and the extra modes. |
+| Resident Evil 3: Nemesis (PlayStation) | *Survivors*: health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity. |
 | Silent Hill (PlayStation) | *Slots*: the options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity. |
 | Tales of Phantasia | Gald, everyone's level, HP, TP, stats and tactics, Cress's mastery of his sword arts, and how many of each item, food, weapon, piece of armor and accessory you hold. |
 | Tekken (PlayStation) | *Characters*: the unlocked characters, the characters the arcade mode was completed with and the game options. |
 | Tekken 2 (PlayStation) | *Characters*: the unlocked characters, the characters the arcade mode was completed with, the game options and each character's arcade and versus statistics. |
 | Tekken 3 (PlayStation) | *Characters*: the unlocked characters, costumes, modes and movies, the characters the arcade mode was completed with, the Tekken Force key and high score, the game options and each character's arcade and versus statistics. |
+| Tomb Raider II (PlayStation) | *Lara*: the levels reached, and the weapons, ammunition, medi packs, flares, secrets and statistics of each level. |
 | Tony Hawk's Skateboarding (PlayStation) | *Skater*: every skater's tapes in each level, the medals of the three competitions, the high scores and the sound levels. |
+| Xenogears (PlayStation) | *Party*: gold, and the level, HP, EP and stats of all eleven party members. |
 
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (11)</summary>
+<summary><strong>PlayStation 2</strong> (28)</summary>
 
 | Game | Screen |
 |---|---|
 | .hack (PlayStation 2) | *Party*: play time, unlocked servers, each party member's class, level, experience, money, affection and stats, and the items in Elf's Haven. Works with .hack//Infection, Mutation, Outbreak and Quarantine, where each `dhdata` file is one slot. Saves can be `.psu`, `.psv` or memory card files. |
+| .hack//G.U. (PlayStation 2) | *Party*: level, experience, GP, HP, SP, attack, defense and elements for Haseo and everyone who joins the party. Works with Rebirth, Reminisce and Redemption, where each `data` file is one slot. |
+| Dark Cloud | *Adventure*: gilda, HP and defense of the six characters, the bag, the storage and the stats of every weapon. |
 | Dead or Alive 2 (PlayStation 2) | *General*: points, games played, play time and play counts, the unlocked characters and menus, each fighter's unlocked costumes and story completions, and the count of every collection item. USA, Europe and Japan. |
 | Devil May Cry (PlayStation 2) | *Dante*: clear and save counts, character, difficulty, mission, maximum health, red, yellow and blue orbs, the Alastor and Ifrit skills, every mission rank, the secret missions, statistics and combo rankings. Each `SaveData-NN` file is one slot. USA, Europe, Japan and Korea. |
+| Devil May Cry 3 | *Orbs*: red orbs, health, the items carried and the level and experience of every style, for each save slot. The first release and the Special Edition both open. |
 | Dragon Ball Z: Budokai Tenkaichi 2 (PlayStation 2) | *General*: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball. USA, Europe, Japanese Sparking! NEO and Korean. |
 | Dragon Quest VIII (PlayStation 2) | *Party*: gold coins, bank vault, casino tokens, mini medals, every warp place, each party member's level, experience, HP, MP, stats and skill attributes, the bag and the battle records. USA, Europe and Japan. |
+| Final Fantasy X (PlayStation 2) | *Party*: gil, and every character's and aeon's stats, abilities, overdrives and equipment. All 112 item slots, the key items and the Monster Arena. USA, Europe, Japanese and International. |
+| Final Fantasy X-2 (PlayStation 2) | *Gullwings*: gil, item and accessory counts by name, dressphere counts and garment grids, and Yuna, Rikku and Paine's experience, HP / MP, stats and the abilities of every dressphere. USA, Europe, Japanese and International. |
+| Final Fantasy XII (PlayStation 2) | *Party*: gil and clan points, and each character's level, experience, license points, stats and gear. Pick gambits from lists and tick licenses. Every item, weapon, armor, accessory and piece of loot is listed by name with how many you own, and a **Max crafting materials** button sets the loot the bazaar uses. *Magicks*, *Technicks* and *Gambits* can be learned one by one or all at once. The first release and the International Zodiac Job System one. |
+| God of War (PlayStation 2) | *Kratos*: red orbs, health, magic and rage, the length of the health and magic bars, Gorgon Eyes and Phoenix Feathers. |
+| God of War II | *Kratos*: red orbs, health and magic, the length of the health and magic bars, Gorgon Eyes and Phoenix Feathers. |
+| Grand Theft Auto III (PlayStation 2) | *Player*: money (both copies the game keeps), the weapons held with their ammunition, hidden packages, and the statistics (progress, stunt jumps, days, times arrested and died, kills). |
+| Grand Theft Auto: Liberty City Stories (PlayStation 2) | *Player*: money, the clock, hidden packages, mission rewards such as infinite sprint, maximum health and armor, and the statistics (progress, stunt jumps, days, times arrested and died, kills). |
+| Grand Theft Auto: Vice City (PlayStation 2) | *Player*: money (both copies the game keeps), the weapons held with their ammunition, hidden packages, and the statistics (progress, stunt jumps, days, times arrested and died, kills). |
+| Grand Theft Auto: Vice City Stories (PlayStation 2) | *Player*: money, the clock, and the statistics (progress, stunt jumps, days, times arrested and died, kills). |
 | Grandia II (PlayStation 2) | *Party*: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Each slot is one file of the save folder. USA, Europe and Japan. |
+| James Bond 007: Agent Under Fire | *Agent*: for each used slot the current mission, every mission's high score and medal, and the gold and platinum rewards. PlayStation 2 saves open too. |
 | Kingdom Hearts (PlayStation 2) | *Sora*: munny, difficulty, magic levels, the ten party members' level, experience, HP, MP, AP, strength, defense and weapon, and the stock of every item, weapon, accessory, key item and synthesis material. A **Max crafting materials** button sets the synthesis materials to 99, the game's own limit. Original and Final Mix. |
 | Kingdom Hearts II (PlayStation 2) | *Sora*: munny, difficulty, magic levels, drive gauge, summon level, each party member's level, experience, HP, MP and bonuses, and the stock of every item, weapon, armor, accessory, key item and synthesis material. A **Max crafting materials** button sets the synthesis materials to 99, the most the stock holds. USA, Europe, Japan and Final Mix. |
+| Marvel vs. Capcom 2 | *Shop*: level, experience, points, and every character, color and stage from the shop. Dreamcast saves (`.vms`, `.dci`) open too. |
 | Persona 3 (PlayStation 2) | *Protagonist*: yen, level, difficulty and the three social stats. The party's levels, stats, skills and equipment effects, the Personas you carry with their skills, every item, new weapons and armor, and Social Link ranks. Persona 3 FES works too, both The Journey and The Answer. |
+| Persona 4 (PlayStation 2) | *Protagonist*: yen, level, experience, HP, SP and the five social stats. *Personas*: the twelve slots, with level, experience, stats and skills by name. Pick a new Persona for any slot and it arrives as it starts out. *Party*: the friends' levels, HP, SP, stats and skills. *Compendium*, *Social Links* and every item by name. USA and Europe. |
+| Resident Evil 4 | *Leon*: pesetas, the health of Leon and Ashley, the level of every weapon up to what the merchant offers, and the count of ammo and treasures. GameCube saves (`.gci`) open too. |
 | Shin Megami Tensei: Lucifer's Call (PlayStation 2) | *Party*: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA and Europe. |
+| SoulCalibur II | *SoulCalibur*: the modes, characters, costumes, stages, gallery and weapons unlocked, and the gold and experience of Weapon Master mode. PlayStation 2 saves open too. |
 | The Bouncer (PlayStation 2) | *Sion Barzahd*: each slot's clear count, the Bouncer Points of Sion, Volt and Kou, their stat levels, ranks and skills, the unlocked stages, characters and costumes, and the survival mode records. The save file holds 16 slots. USA, Europe and Japan. |
 
 </details>
@@ -1457,7 +1495,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>N64</strong> (21)</summary>
+<summary><strong>N64</strong> (22)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1477,6 +1515,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Paper Mario | *Paper Mario* (N64 emulator `.fla` or `.srm` saves): per file coins, Star Pieces, Star Points, level, HP, FP and BP with their maximums, Star Spirits and Star Energy, boots and hammer, the bag items, partners and their ranks, and the battle records. Badges, stored and key items, recipes and found star pieces are in the Tree. The newest save of each file is the one edited. |
 | Pokémon Snap | Open courses, Pokémon Food, Pester Balls, the Poké Flute and the Dash Engine, the Challenge Scores, and the score of every photo in the Pokémon Report. |
 | Quest 64 | Also known as Holy Magic Century. For every save on the Controller Pak: HP, MP, agility, defense, the level of each element, and how many of each food, potion, wing and amulet the bag holds. |
+| Rayman 2: The Great Escape | *Rayman*: for each used slot the current level, power fists, levels, masks, silver lums, every cage and the story events. The health bar follows the cages you have broken. |
 | Super Mario 64 | *Files* (N64 emulator `.eep` saves): for each of the four files the cap, key and switch flags, secret stars, every course's six stars, 100-coin star, cannon and coin record. |
 | Super Smash Bros. | *Fighters* (N64 emulator `.sra` or `.srm` saves): unlocked fighters and stage, every fighter's 1P records and 2P records, and the options. |
 | The Legend of Zelda: Majora's Mask | *Majora* (N64 `.fla` or `.srm` and GameCube `.gci` saves): per slot rupees and wallet, health, heart pieces, magic, double defense, the sword, shield, quiver and bomb bag with all ammunition, every item, mask, song and boss remains, each temple's stray fairies, keys, map, compass and boss key, and the owl statues. The Bombers' Notebook and other events are in the Tree. |
@@ -1486,18 +1525,21 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GameCube</strong> (14)</summary>
+<summary><strong>GameCube</strong> (17)</summary>
 
 | Game | Screen |
 |---|---|
 | Fire Emblem: Path of Radiance | *Army* (GameCube `.gci` saves): each slot's funds, bonus experience and fixed level-ups, every character's level, experience, battle record, stat gains, weapon experience and equipment, and the convoy. |
+| James Bond 007: Agent Under Fire | *Agent*: for each used slot the current mission, every mission's high score and medal, and the gold and platinum rewards. PlayStation 2 saves open too. |
 | Luigi's Mansion | *Luigi* (GameCube `.gci` saves): per slot the treasures, medals, Mario's items, gallery, boos, portrait ghosts and every mansion room's flags, plus the options. |
 | Paper Mario: The Thousand-Year Door | *Slots* (GameCube `.gci` saves of the NTSC and PAL discs): coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power. |
 | Pokémon Colosseum | *Trainer* (GameCube `.gci` saves): money, Poké Coupons, the bag, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge. |
 | Pokémon XD: Gale of Darkness | *Trainer* (GameCube `.gci` saves): money, Poké Coupons, the bag, Battle CDs, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge. |
+| Resident Evil 4 | *Leon*: pesetas, the health of Leon and Ashley, the level of every weapon up to what the merchant offers, and the count of ammo and treasures. GameCube saves (`.gci`) open too. |
 | Resident Evil Zero | Rebecca's and Billy's health, outfits, items and ammo, the difficulty, unlocked extras, maps and files. |
 | Skies of Arcadia Legends | Gold, the level, stats, spells, magic ranks, super moves and equipment of all six characters, the ship's cannons and accessories, the crew, discoveries, Cupil, and how many you carry of every item, weapon and ship part. Items you don't have can be added. |
 | Sonic Adventure 2: Battle | *Progress*: lives, rings, the three stories, upgrades, kart racing, and the rank, best score, time and rings of every mission. *Chao garden*: races, and every Chao's type, garden, stats, looks, animal parts, medals and lessons. |
+| SoulCalibur II | *SoulCalibur*: the modes, characters, costumes, stages, gallery and weapons unlocked, and the gold and experience of Weapon Master mode. PlayStation 2 saves open too. |
 | Super Mario Sunshine | *Mario* (GameCube `.gci` saves): per file lives, nozzles, Yoshi and, for each area, shine sprites, blue coins, events and scores. The shine sprite total follows your edits. |
 | Super Smash Bros. Melee | *Player* (GameCube `.gci` saves): the coins and the unlocked challengers, stages and modes. Trophies and records are left out. |
 | The Legend of Zelda: Majora's Mask | *Majora* (N64 `.fla` or `.srm` and GameCube `.gci` saves): per slot rupees and wallet, health, heart pieces, magic, double defense, the sword, shield, quiver and bomb bag with all ammunition, every item, mask, song and boss remains, each temple's stray fairies, keys, map, compass and boss key, and the owl statues. The Bombers' Notebook and other events are in the Tree. |
@@ -1556,7 +1598,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GBA</strong> (14)</summary>
+<summary><strong>GBA</strong> (15)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1568,6 +1610,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Golden Sun | *Party*: every file in the flash with its coins, and each party member's level, experience, HP / PP, base stats and items. The Djinn grid lets you give each Djinni to a character (set or on standby) or take it away. A *Story* panel holds the choices the password carries into The Lost Age (saved Hammet, beat Colosso, Hsu died, beat Deadbeard, returned to Vale or to the Vault). |
 | Golden Sun: The Lost Age | *Party*: every file in the flash with its coins, and each party member's level, experience, HP / PP, base stats and items. All 72 Djinn, each to give to a character (set or on standby) or take away. A **Max crafting materials** button raises the forging materials the party holds to 30. |
 | Kingdom Hearts: Chain of Memories | *Slots* (GBA emulator `.sav` saves): level, experience, HP, Sora's CP and Moogle Points and Riku's Attack and Dark Points of each used slot. |
+| Konami Krazy Racers | *Racer*: class, title, coins, cups, characters, courses, tests, items and the coins found on every course, for each used slot. |
 | Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon in your friend areas, the bag, and how many of each item the storage holds. |
 | Sonic Advance | How far each character has come, the Chaos Emeralds, versus wins and losses, and the rings for the Tiny Chao Garden. |
 | Sonic Advance 2 | Unlocked characters and modes, each character's Chaos Emeralds, versus records and the rings for the Tiny Chao Garden. |
@@ -1605,6 +1648,15 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Super Kirby Clash | *Resources*: apple gems and the red, blue, yellow and rare shards, from a decrypted 3DS `savedata.dat`. |
 | Team Kirby Clash Deluxe | *Resources*: apple gems, the four kinds of shards and the profile's counters, from a decrypted 3DS `savedata.dat`. |
 | Theatrhythm Final Fantasy: Curtain Call | Both slots: Rhythmia, each of the 65 characters (unlocked, level, resets and bonus stats), items, shards, ability scrolls, Quest Medley items, and how many of every CollectaCard you hold. |
+
+</details>
+
+<details>
+<summary><strong>Dreamcast</strong> (1)</summary>
+
+| Game | Screen |
+|---|---|
+| Marvel vs. Capcom 2 | *Shop*: level, experience, points, and every character, color and stage from the shop. Dreamcast saves (`.vms`, `.dci`) open too. |
 
 </details>
 

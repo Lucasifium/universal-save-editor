@@ -1,0 +1,34 @@
+name = "Iratus: Lord of the Dead"
+tab = "Necromancer"
+accent = [100, 150, 60]
+markers = ["/architectResource", "/manaItarus", "/maximumManaIratus"]
+subtitle = '''PlayerSave.svf from %USERPROFILE%\AppData\LocalLow\Unfrozen\Iratus. Level, experience, mana, diggers' souls, the experience, points and health of every minion, and the quality of body parts. Close the game first.'''
+tiles = [["Level", "/level"], ["Mana", "/manaItarus"], ["Diggers' souls", "/architectResource"]]
+
+[[sections]]
+title = "Necromancer"
+rows = [["Level", "/level"], ["Experience", "/exp"], ["Mana", "/manaItarus"], ["Maximum mana", "/maximumManaIratus"], ["Diggers' souls", "/architectResource"]]
+
+[[tables]]
+title = "Minions"
+path = "/allUnits"
+name = ["/sid"]
+cols = [["Experience", "/exp"], ["Skill points", "/_talentPoints"], ["Stat points", "/_statPoints"], ["Health (1 = full)", "/_currentHealthPercentage"]]
+only = ["!"]
+names = [["*", "words"]]
+
+[[tables]]
+title = "Minions in the lair"
+path = "/unitsInRooms"
+name = ["/sid"]
+cols = [["Experience", "/exp"], ["Skill points", "/_talentPoints"], ["Stat points", "/_statPoints"], ["Health (1 = full)", "/_currentHealthPercentage"]]
+only = ["!"]
+names = [["*", "words"]]
+
+[[tables]]
+title = "Body parts"
+path = "/allItems"
+name = ["/sid"]
+cols = [["Quality", "/rare"]]
+only = ["!"]
+names = [["*", "words"]]

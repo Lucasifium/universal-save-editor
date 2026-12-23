@@ -1,0 +1,119 @@
+@netRanks|0=G|1=F|2=E|3=D|4=C|5=B|6=A|7=S
+General>Level|c|u8|1..99
+General>Experience|d|u8|0..99
+General>Points>D-pts.|e|u16|0..9999
+General>Points>N-pts.|10|u16|0..9999
+General>Points>V-pts.|12|u16|0..9999
+Characters>Cable|16|b7
+Characters>Marrow|16|b6
+Characters>Cyclops|14|b6
+Characters>Captain America|15|b3
+Characters>Psylocke|15|b0
+Characters>Rogue|15|b2
+Characters>Doctor Doom|15|b7
+Characters>Wolverine|1b|b1
+Characters>Iceman|15|b1
+Characters>Spider-Man|15|b4
+Characters>Hulk|15|b5
+Characters>Venom|15|b6
+Characters>Jill|16|b1
+Characters>T.Bonne|16|b0
+Characters>Ruby Heart|16|b3
+Characters>Sonson|16|b4
+Characters>Amingo|16|b5
+Characters>Hayato|16|b2
+Characters>Sakura|18|b2
+Characters>Strider Hiryu|14|b5
+Characters>Guile|14|b2
+Characters>Ryu|14|b0
+Characters>Zangief|14|b1
+Characters>Anakaris|14|b4
+Characters>Silver Samurai|19|b7
+Characters>Gambit|19|b0
+Characters>Juggernaut|19|b1
+Characters>Magneto|19|b4
+Characters>Shuma-Gorath|19|b5
+Characters>Storm|19|b2
+Characters>Wolverine (2)|14|b7
+Characters>Omega Red|1a|b0
+Characters>B.B.Hood|17|b7
+Characters>Akuma|17|b6
+Characters>Jin|1a|b7
+Characters>Morrigan|14|b3
+Characters>Megaman|17|b4
+Characters>Roll|17|b5
+Characters>Captain Commando|1b|b0
+Characters>Chun-Li|17|b3
+Characters>Sabretooth|19|b3
+Characters>Blackheart|1a|b5
+Characters>Spiral|1a|b1
+Characters>Colossus|1a|b2
+Characters>War Machine|19|b6
+Characters>Iron Man|1a|b3
+Characters>Thanos|1a|b6
+Characters>Sentinel|1a|b4
+Characters>Ken|18|b7
+Characters>Charlie|18|b1
+Characters>Dhalsim|18|b5
+Characters>M.Bison|18|b6
+Characters>Dan|18|b3
+Characters>Cammy|18|b4
+Characters>Felicia|18|b0
+Characters>Servbot|1b|b2
+New Colors>Cable|1e|b7
+New Colors>Marrow|1e|b6
+New Colors>Cyclops|1c|b6
+New Colors>Captain America|1d|b3
+New Colors>Psylocke|1d|b0
+New Colors>Rogue|1d|b2
+New Colors>Doctor Doom|1d|b7
+New Colors>Wolverine|23|b1
+New Colors>Iceman|1d|b1
+New Colors>Spider-Man|1d|b4
+New Colors>Hulk|1d|b5
+New Colors>Venom|1d|b6
+New Colors>Jill|1e|b1
+New Colors>T.Bonne|1e|b0
+New Colors>Ruby Heart|1e|b3
+New Colors>Sonson|1e|b4
+New Colors>Amingo|1e|b5
+New Colors>Hayato|1e|b2
+New Colors>Sakura|20|b2
+New Colors>Strider Hiryu|1c|b5
+New Colors>Guile|1c|b2
+New Colors>Ryu|1c|b0
+New Colors>Zangief|1c|b1
+New Colors>Anakaris|1c|b4
+New Colors>Silver Samurai|21|b7
+New Colors>Gambit|21|b0
+New Colors>Juggernaut|21|b1
+New Colors>Magneto|21|b4
+New Colors>Shuma-Gorath|21|b5
+New Colors>Storm|21|b2
+New Colors>Wolverine (2)|1c|b7
+New Colors>Omega Red|22|b0
+New Colors>B.B.Hood|1f|b7
+New Colors>Akuma|1f|b6
+New Colors>Jin|22|b7
+New Colors>Morrigan|1c|b3
+New Colors>Megaman|1f|b4
+New Colors>Roll|1f|b5
+New Colors>Captain Commando|23|b0
+New Colors>Chun-Li|1f|b3
+New Colors>Sabretooth|21|b3
+New Colors>Blackheart|22|b5
+New Colors>Spiral|22|b1
+New Colors>Colossus|22|b2
+New Colors>War Machine|21|b6
+New Colors>Iron Man|22|b3
+New Colors>Thanos|22|b6
+New Colors>Sentinel|22|b4
+New Colors>Ken|20|b7
+New Colors>Charlie|20|b1
+New Colors>Dhalsim|20|b5
+New Colors>M.Bison|20|b6
+New Colors>Dan|20|b3
+New Colors>Cammy|20|b4
+New Colors>Felicia|20|b0
+New Colors>Servbot|23|b2
+Stages|24|u8|0..7

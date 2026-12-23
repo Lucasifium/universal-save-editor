@@ -1,0 +1,33 @@
+name = "Contraband Police"
+tab = "Inspector"
+accent = [150, 60, 50]
+markers = ["/0/GameSave/Player/money", "/0/GameSave/Player/dutyPoints", "/0/GameSave/Player/rankManagerData/currentXP"]
+subtitle = '''save_*.dat from %USERPROFILE%\AppData\LocalLow\CrazyRocks\ContrabandPolice\saves. Money, experience, the items you carry with their uses left, and the fuel and damage of the vehicles in the garage. Close the game first.'''
+tiles = [["Money", "/0/GameSave/Player/money"], ["Experience", "/0/GameSave/Player/rankManagerData/currentXP"]]
+
+[[sections]]
+title = "Inspector"
+rows = [["Money", "/0/GameSave/Player/money"], ["Experience", "/0/GameSave/Player/rankManagerData/currentXP"], ["Days until bankruptcy", "/0/GameSave/Player/bankruptDaysLeft"]]
+
+[[tables]]
+title = "Backpack"
+path = "/0/GameSave/Player/backpackItemContainer/itemsData"
+name = ["/name"]
+cols = [["Amount", "/count"], ["Uses left", "/usesCount"]]
+only = ["!empty"]
+names = [["ak47", "AK-47"], ["Ice-axe", "Ice axe"], ["pitchfork_devils", "Devil's pitchfork"], ["submachinegun", "Submachine gun"], ["ammo box", "Ammo box"], ["cargo notebook", "Cargo notebook"], ["*", "words"]]
+
+[[tables]]
+title = "Weapons at hand"
+path = "/0/GameSave/Player/handsItemContainer/itemsData"
+name = ["/name"]
+cols = [["Amount", "/count"], ["Uses left", "/usesCount"]]
+only = ["!empty"]
+names = [["ak47", "AK-47"], ["Ice-axe", "Ice axe"], ["pitchfork_devils", "Devil's pitchfork"], ["submachinegun", "Submachine gun"], ["ammo box", "Ammo box"], ["cargo notebook", "Cargo notebook"], ["*", "words"]]
+
+[[tables]]
+title = "Garage"
+path = "/0/GameSave/Garage/storedVehicles"
+name = ["/vcd/vehicleName"]
+cols = [["Fuel", "/fuel"], ["Damage", "/damage"]]
+names = [["niva", "Niva"], ["*", "words"]]

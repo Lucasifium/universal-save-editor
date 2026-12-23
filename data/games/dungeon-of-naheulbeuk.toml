@@ -1,0 +1,21 @@
+name = "The Dungeon of Naheulbeuk: The Amulet of Chaos"
+tab = "Party"
+accent = [200, 140, 60]
+kind = "The Dungeon of Naheulbeuk save"
+markers = ["/Party/Gold"]
+subtitle = '''Game_*.sav from %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save. Gold, the experience, stat points, skill points, health and astral energy of every hero, and the amounts in the backpack. Close the game first.'''
+tiles = [["Gold", "/Party/Gold"]]
+
+[[sections]]
+title = "Party"
+rows = [["Gold", "/Party/Gold"]]
+
+[[tables]]
+title = "Heroes"
+path = "/Heroes"
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["Stat points", "/Stat points"], ["Active skill points", "/Active skill points"], ["Passive skill points", "/Passive skill points"], ["Health", "/Health"], ["Astral energy", "/Astral energy"]]
+
+[[tables]]
+title = "Backpack"
+path = "/Backpack"
+cols = [["Amount", "/Amount"]]
