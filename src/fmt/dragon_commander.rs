@@ -224,4 +224,10 @@ mod tests {
         short[4..8].copy_from_slice(&len.to_le_bytes());
         assert!(parse(&short).is_none());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("save", &save(), 30);
+    }
 }

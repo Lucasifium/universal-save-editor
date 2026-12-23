@@ -6,7 +6,7 @@
 
 use super::fields::{Builder, Checksum};
 use crate::i18n::tx;
-use crate::tree::TreeDoc;
+use crate::tree::{TreeDoc, Within};
 use std::ops::Range;
 use std::sync::Arc;
 
@@ -233,7 +233,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.choose(&path, id.into());
         b.info(&path, items.number(id) != 0);
     }
-    Ok(b.finish_with(KIND, Checksum::None, Some(apply)).with_note(tx("Close the game or emulator first. Abilities you add early can open areas out of order, so keep a copy of the save.")))
+    let mut doc = b.finish_with(KIND, Checksum::None, Some(apply));
+    doc.rule(Arc::new(Within(SUPPLIES.iter().map(|s| (format!("/Samus/{}", s.2), format!("/Samus/{}", s.3))).collect())));
+    Ok(doc.with_note(tx("Close the game or emulator first. Abilities you add early can open areas out of order, so keep a copy of the save.")))
 }
 
 #[cfg(test)]
@@ -264,7 +266,8 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Samus"]["Area"], "Burenia");
-        for (p, v) in [("/Samus/Energy", 1299.into()), ("/Samus/Maximum energy", 299.into()), ("/Samus/Play time (seconds)", 36_005.into())] {
+        assert!(doc.set("/Samus/Energy", 1299.into()).is_err());
+        for (p, v) in [("/Samus/Maximum energy", 299.into()), ("/Samus/Energy", 299.into()), ("/Samus/Play time (seconds)", 36_005.into())] {
             doc.set(p, v).unwrap();
         }
         doc.set("/Abilities/Morph Ball/Owned", false.into()).unwrap();
