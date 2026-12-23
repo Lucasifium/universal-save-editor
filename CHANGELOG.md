@@ -12,6 +12,7 @@
 - The Thing: Remastered: ammunition for every weapon.
 - Workers & Resources: Soviet Republic: change your rubles and dollars.
 - Geometry Dash: unlock icons.
+- Switch saves now open on their game screens for A Hat in Time, Bayonetta, FEZ, Gear.Club Unlimited 2, Inscryption, Minecraft Dungeons, Monster Sanctuary, Moonlighter, Ori and the Blind Forest, Phoenix Wright: Ace Attorney Trilogy, Rogue Legacy, Salt and Sanctuary and The Messenger.
 
 ## 0.9.17
 
