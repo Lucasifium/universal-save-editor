@@ -14,7 +14,12 @@ const LUCRE: usize = 0x1CC;
 const HERO: usize = 0x790;
 
 fn sum(d: &[u8]) -> u32 {
-    d[..SUM_AT].iter().fold(0u32, |a, b| a.wrapping_add(*b as u32)).wrapping_mul(2).wrapping_add(0x0414_E410)
+    sum_before(d, SUM_AT)
+}
+
+/// The sum both the PC and the PlayStation game keep, over everything before it.
+pub(super) fn sum_before(d: &[u8], end: usize) -> u32 {
+    d[..end].iter().fold(0u32, |a, b| a.wrapping_add(*b as u32)).wrapping_mul(2).wrapping_add(0x0414_E410)
 }
 
 fn stored(d: &[u8]) -> u32 {

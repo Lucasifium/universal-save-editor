@@ -23009,9 +23009,6 @@ Syrup Jar
 TKOs
 = TKOs
 
-TOSSaveData0.dat. Gald is kept in two places and both are written. Item counts go up to 20.
-= TOSSaveData0.dat。Gald 保存在两处，两处都会写入。物品数量最多 20。
-
 TP
 = TP
 
@@ -65984,3 +65981,528 @@ Game screen: the permanent upgrade ranks, unlocks, bikes and armor, kills, wins 
 
 Game screen: your funds, each agent's level, experience and skill points, and the researcher, scientist, doctor and kill counters
 = 游戏界面：你的资金，每位特工的等级、经验和技能点，以及研究员、科学家、医生和击杀计数器
+
+TOSSaveData0.dat, or a GameCube save. Gald is kept in two places and both are written. Item counts go up to 20.
+= TOSSaveData0.dat，或 GameCube 存档。Gald 保存在两处，两处都会写入。物品数量最多 20。
+
+A PlayStation 2 save, each in a folder of its own. Potch, experience, weapon level and stats of every character, their rune levels, and the items in the bag.
+= PlayStation 2 存档，每个存档一个文件夹。波奇、每名角色的经验、武器等级和属性、纹章等级以及背包里的物品。
+
+<game id>s400 … (one per save)
+= <game id>s400 … (每个存档一个)
+
+Close the emulator first. Every 1,000 experience is one level, up to level 99.
+= 请先关闭模拟器。每 1000 点经验为一级，最高 99 级。
+
+Max level 1
+= 最高等级 1
+
+Max level 2
+= 最高等级 2
+
+Max level 3
+= 最高等级 3
+
+Max level 4
+= 最高等级 4
+
+SKL
+= SKL
+
+MAG
+= MAG
+
+EVA
+= EVA
+
+PDF
+= PDF
+
+MDF
+= MDF
+
+LUC
+= LUC
+
+Game screen: potch, experience, weapon level and stats of every character, their rune levels, and the items in the bag
+= 游戏界面：波奇、每名角色的经验、武器等级和属性、纹章等级以及背包里的物品
+
+A PlayStation 2 save, each in a folder of its own. Zehn, hunter points, and the level, HP, AP and stats of all eight party members.
+= PlayStation 2 存档，每个存档一个文件夹。泽恩、猎人点数，以及八名队员的等级、HP、AP 和属性。
+
+<game id>LV5RG_00 … (one per save)
+= <game id>LV5RG_00 … (每个存档一个)
+
+Close the emulator first. The party members after Jaster are numbered in the order the game keeps them. Their level and HP tell you who is who.
+= 请先关闭模拟器。贾斯特之后的队员按游戏保存的顺序编号，可以通过等级和 HP 辨认。
+
+Zehn
+= 泽恩
+
+Hunter points
+= 猎人点数
+
+Game screen: zehn, hunter points, and the level, HP, AP and stats of all eight party members
+= 游戏界面：泽恩、猎人点数，以及八名队员的等级、HP、AP 和属性
+
+Game screen: gald, grade points, the records, all nine characters and every item
+= 游戏界面：Gald、Grade 点数、记录、全部九名角色和所有物品
+
+Dragoon level
+= 龙骑士等级
+
+Dragoon experience
+= 龙骑士经验值
+
+Additions
+= 连击
+
+Spare equipment
+= 备用装备
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold, stardust, the level, HP, MP and SP of all nine characters, their equipment and additions, and the items carried.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。金币、星尘，全部九名角色的等级、HP、MP 和 SP，他们的装备与连击，以及携带的物品。
+
+Game screen: gold, stardust, the level, HP, MP and SP of all nine characters, their equipment and additions, and the items carried
+= 游戏界面：金币、星尘，全部九名角色的等级、HP、MP 和 SP，他们的装备与连击，以及携带的物品
+
+Fishing points
+= 钓鱼点数
+
+Base maximum HP
+= 基础最大 HP
+
+Base maximum MP
+= 基础最大 MP
+
+Upper defense
+= 上段防御
+
+Lower defense
+= 下段防御
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold, coins, fishing points, the level, HP, MP, stats and equipment of Vahn, Noa and Gala, and the items.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。金币、代币、钓鱼点数，凡、诺亚和加拉的等级、HP、MP、属性与装备，以及物品。
+
+Game screen: gold, coins, fishing points, the level, HP, MP, stats and equipment of Vahn, Noa and Gala, and the items
+= 游戏界面：金币、代币、钓鱼点数，凡、诺亚和加拉的等级、HP、MP、属性与装备，以及物品
+
+Base power
+= 基础力量
+
+Base intelligence
+= 基础智力
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Zenny, the level, HP, AP, stats, equipment and master of all eight characters, and the items, weapons, armor and accessories.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。泽尼，八名角色的等级、HP、AP、属性、装备与师父，以及物品、武器、防具和饰品。
+
+Game screen: zenny, the level, HP, AP, stats, equipment and master of all eight characters, and the items, weapons, armor and accessories
+= 游戏界面：泽尼，八名角色的等级、HP、AP、属性、装备与师父，以及物品、武器、防具和饰品
+
+Magic endurance
+= 魔法抗性
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。银币，每名角色的等级、HP、MP、属性、装备和携带物品，以及公用背包。
+
+Game screen: silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag
+= 游戏界面：银币，每名角色的等级、HP、MP、属性、装备和携带物品，以及公用背包
+
+Ashley
+= 阿什利
+
+DP
+= DP
+
+Max DP
+= 最大 DP
+
+Phantom
+= 幽灵
+
+Undead
+= 亡灵
+
+Dragon
+= 龙
+
+Weapon kills
+= 武器击杀数
+
+Affinities
+= 属性亲和
+
+Enemy types
+= 敌人类型
+
+Grips and gems
+= 握柄与宝石
+
+Great swords
+= 大剑
+
+Axes and maces
+= 斧与锤
+
+Great axes
+= 大斧
+
+Heavy maces
+= 重锤
+
+Bare hands
+= 徒手
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Ashley's HP, MP and stats, the points and values of every blade, piece of armor and gem against enemy types and affinities, the items, and the kills with each kind of weapon.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。阿什利的 HP、MP 和属性，每件刀刃、防具和宝石的点数以及对敌人类型和属性的数值，物品，以及各类武器的击杀数。
+
+Game screen: Ashley's HP, MP and stats, the points and values of every blade, piece of armor and gem against enemy types and affinities, the items, and the kills with each kind of weapon
+= 游戏界面：阿什利的 HP、MP 和属性，每件刀刃、防具和宝石的点数以及对敌人类型和属性的数值，物品，以及各类武器的击杀数
+
+Gella
+= 盖拉
+
+Sorcery
+= 魔力
+
+Response
+= 反应
+
+Personal skill points
+= 个人技能点
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gella, and the level, experience, HP, MP and stats of Rudy, Jack and Cecilia.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。盖拉，以及鲁迪、杰克和塞西莉亚的等级、经验、HP、MP 和属性。
+
+Game screen: gella, and the level, experience, HP, MP and stats of Rudy, Jack and Cecilia
+= 游戏界面：盖拉，以及鲁迪、杰克和塞西莉亚的等级、经验、HP、MP 和属性
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gella, the level, experience, HP, stats and equipment of every character, and the items.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。盖拉，每名角色的等级、经验、HP、属性和装备，以及物品。
+
+Game screen: gella, the level, experience, HP, stats and equipment of every character, and the items
+= 游戏界面：盖拉，每名角色的等级、经验、HP、属性和装备，以及物品
+
+Aya
+= 艾雅
+
+Bonus points
+= 奖励点数
+
+Bonus points spent
+= 已分配奖励点数
+
+Parasite energy
+= 寄生能量
+
+Parasite energies
+= 寄生能力
+
+Active time
+= 行动时间
+
+Item capacity
+= 物品容量
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Aya's level, experience, HP and bonus points, her parasite energies, and the items she carries and keeps in storage.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。艾雅的等级、经验、HP 和奖励点数，寄生能力，以及携带和寄存的物品。
+
+Game screen: Aya's level, experience, HP and bonus points, her parasite energies, and the items she carries and keeps in storage
+= 游戏界面：艾雅的等级、经验、HP 和奖励点数，寄生能力，以及携带和寄存的物品
+
+Psychic power
+= 精神力
+
+LP
+= LP
+
+Max LP
+= 最大 LP
+
+WP
+= WP
+
+Max WP
+= 最大 WP
+
+JP
+= JP
+
+Max JP
+= 最大 JP
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your credits, the HP, LP, WP, JP, stats and equipment of every character, and the items in the bag.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。金钱，每个角色的 HP、LP、WP、JP、能力值和装备，以及背包里的物品。
+
+Game screen: Your credits, the HP, LP, WP, JP, stats and equipment of every character, and the items in the bag
+= 游戏界面：金钱，每个角色的 HP、LP、WP、JP、能力值和装备，以及背包里的物品
+
+Martial arts
+= 体术
+
+Flame
+= 火焰
+
+Tone
+= 音
+
+Armor 3
+= 护甲 3
+
+Armor 4
+= 护甲 4
+
+Art 1
+= 招式 1
+
+Art 2
+= 招式 2
+
+Art 3
+= 招式 3
+
+Art 4
+= 招式 4
+
+Art 5
+= 招式 5
+
+Art 6
+= 招式 6
+
+Art 7
+= 招式 7
+
+Art 8
+= 招式 8
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your chips, the HP, LP, WP, SP, crowns, skill levels, equipment and arts of every character, and all 64 item places.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。筹码，每个角色的 HP、LP、WP、SP、克朗、技能等级、装备和招式，以及全部 64 个物品栏。
+
+Game screen: Your chips, the HP, LP, WP, SP, crowns, skill levels, equipment and arts of every character, and all 64 item places
+= 游戏界面：筹码，每个角色的 HP、LP、WP、SP、克朗、技能等级、装备和招式，以及全部 64 个物品栏
+
+Crest 1
+= 纹章 1
+
+Crest 2
+= 纹章 2
+
+Silver, save 2
+= 银（存档 2）
+
+Characters, save 2
+= 角色（存档 2）
+
+Stats, save 2
+= 属性（存档 2）
+
+Equipment, save 2
+= 装备（存档 2）
+
+Items, save 2
+= 物品（存档 2）
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your silver, the level, experience, HP, MP, stats, equipment and crests of all seven characters, and the count of every item.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。银币，七名角色的等级、经验、HP、MP、能力值、装备和纹章，以及每种物品的数量。
+
+Game screen: Your silver, the level, experience, HP, MP, stats, equipment and crests of all seven characters, and the count of every item
+= 游戏界面：银币，七名角色的等级、经验、HP、MP、能力值、装备和纹章，以及每种物品的数量
+
+Technique
+= 技巧
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your money, casino tokens, the level, HP, SP, stats and equipment of the party, and the count of every tarot card and item.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。金钱、赌场代币，队伍的等级、HP、SP、能力值和装备，以及所有塔罗牌和物品的数量。
+
+Game screen: Your money, casino tokens, the level, HP, SP, stats and equipment of the party, and the count of every tarot card and item
+= 游戏界面：金钱、赌场代币，队伍的等级、HP、SP、能力值和装备，以及所有塔罗牌和物品的数量
+
+Mega Buster
+= 洛克炮
+
+Special weapon
+= 特殊武器
+
+Buster parts
+= 强化零件
+
+Rapid
+= 连射
+
+Part
+= 零件
+
+Buster part 1
+= 强化零件 1
+
+Buster part 2
+= 强化零件 2
+
+Buster part 3
+= 强化零件 3
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Zenny, Mega Man's gear and buster parts, and the upgrade levels of the Mega Buster and every special weapon.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。泽尼，洛克人的装备和强化零件，以及洛克炮和所有特殊武器的强化等级。
+
+Game screen: Zenny, Mega Man's gear and buster parts, and the upgrade levels of the Mega Buster and every special weapon
+= 游戏界面：泽尼，洛克人的装备和强化零件，以及洛克炮和所有特殊武器的强化等级
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Money, steps and play time, the level, HP, MP, experience, stats, esper and equipment of the party, and the inventory's items.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。金钱、步数和游戏时间，队伍的等级、HP、MP、经验、能力值、魔石和装备，以及物品栏。
+
+Game screen: Money, steps and play time, the level, HP, MP, experience, stats, esper and equipment of the party, and the inventory's items
+= 游戏界面：金钱、步数和游戏时间，队伍的等级、HP、MP、经验、能力值、魔石和装备，以及物品栏
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold and silver points, the experience, tech points, HP, MP, stats and equipment of all seven heroes, and the inventory's items.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。金钱和银点，七位主角的经验、技术点、HP、MP、能力值和装备，以及物品栏。
+
+Game screen: Gold and silver points, the experience, tech points, HP, MP, stats and equipment of all seven heroes, and the inventory's items
+= 游戏界面：金钱和银点，七位主角的经验、技术点、HP、MP、能力值和装备，以及物品栏
+
+Right shield
+= 右手盾牌
+
+Left shield
+= 左手盾牌
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your gil, the job, level, experience, HP, MP, stats and equipment of the four heroes, and the inventory's items.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。金币，四位主角的职业、等级、经验、HP、MP、能力值和装备，以及物品栏。
+
+Game screen: Your gil, the job, level, experience, HP, MP, stats and equipment of the four heroes, and the inventory's items
+= 游戏界面：金币，四位主角的职业、等级、经验、HP、MP、能力值和装备，以及物品栏
+
+Level 5
+= 等级 5
+
+Level 6
+= 等级 6
+
+Level 7
+= 等级 7
+
+Level 8
+= 等级 8
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gil and steps, the class, level, experience, HP, MP, stats and equipment of the four heroes, and the items in the bag.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。金币和步数，四位主角的职业、等级、经验、HP、MP、能力值和装备，以及背包里的物品。
+
+Game screen: Gil and steps, the class, level, experience, HP, MP, stats and equipment of the four heroes, and the items in the bag
+= 游戏界面：金币和步数，四位主角的职业、等级、经验、HP、MP、能力值和装备，以及背包里的物品
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gil and steps, the HP, MP, stats, equipment, weapon skills and spells of all nine characters, and the items in the bag.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。金币和步数，九位角色的HP、MP、能力值、装备、武器熟练度和魔法，以及背包里的物品。
+
+Game screen: Gil and steps, the HP, MP, stats, equipment, weapon skills and spells of all nine characters, and the items in the bag
+= 游戏界面：金币和步数，九位角色的HP、MP、能力值、装备、武器熟练度和魔法，以及背包里的物品
+
+Style
+= 帅气
+
+Fodder
+= 饲料
+
+Chicken feed
+= 鸡饲料
+
+Fish food
+= 鱼饲料
+
+Power Berries eaten
+= 吃过的力量果实
+
+Tool experience
+= 工具经验
+
+Sickle
+= 镰刀
+
+Hoe
+= 锄头
+
+Ax
+= 斧头
+
+Watering can
+= 洒水壶
+
+Rucksack tools
+= 背包（工具）
+
+Rucksack items
+= 背包（物品）
+
+Refrigerator
+= 冰箱
+
+Toolbox
+= 工具箱
+
+Shelf
+= 架子
+
+Merit points
+= 功绩点
+
+Partners
+= 伙伴
+
+Brains
+= 智力
+
+Discipline
+= 纪律
+
+Item storage
+= 物品仓库
+
+Below bronze
+= 铜牌以下
+
+B
+= B
+
+IC
+= IC
+
+IB
+= IB
+
+IA
+= IA
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold, the bank and casino coins, and the level, experience, HP, MP and stats of the hero and five companions.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。金币、银行存款和赌场代币，以及主角和五名同伴的等级、经验、HP、MP和能力值。
+
+Game screen: gold, the bank and casino coins, and the level, experience, HP, MP and stats of the hero and five companions
+= 游戏界面：金币、银行存款和赌场代币，以及主角和五名同伴的等级、经验、HP、MP和能力值
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Money, lumber, fodder and feed, stamina, the experience of every tool, and the items in the rucksack, refrigerator, toolbox and shelf.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。金钱、木材、饲料、体力、每种工具的经验，以及背包、冰箱、工具箱和架子里的物品。
+
+Game screen: money, lumber, fodder and feed, stamina, the experience of every tool, and the items in the rucksack, refrigerator, toolbox and shelf
+= 游戏界面：金钱、木材、饲料、体力、每种工具的经验，以及背包、冰箱、工具箱和架子里的物品
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Bits and merit points, the partner's HP, MP, stats, mood, weight and age, and the items in the bag and in storage.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。比特和功绩点，伙伴的HP、MP、能力值、心情、体重和年龄，以及背包和仓库中的物品。
+
+Game screen: bits and merit points, the partner's HP, MP, stats, mood, weight and age, and the items in the bag and in storage
+= 游戏界面：比特和功绩点，伙伴的HP、MP、能力值、心情、体重和年龄，以及背包和仓库中的物品
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Bits, and the level, experience, HP, MP, stats and resistances of all eight partners.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。比特，以及八个伙伴的等级、经验、HP、MP、能力值和抗性。
+
+Game screen: bits, and the level, experience, HP, MP, stats and resistances of all eight partners
+= 游戏界面：比特，以及八个伙伴的等级、经验、HP、MP、能力值和抗性
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Credits and the medal of every licence test.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。点数和每项执照考试的奖牌。
+
+Game screen: credits and the medal of every licence test
+= 游戏界面：点数和每项执照考试的奖牌
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, experience, HP and stats of the hero, the companion and the pet.
+= PlayStation 存档（记忆卡、.mcs、.psx 或 .psv）。卢克，以及主角、同伴和宠物的等级、经验、HP和能力值。
+
+Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
+= 游戏界面：卢克，以及主角、同伴和宠物的等级、经验、HP和能力值
