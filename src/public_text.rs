@@ -6,7 +6,7 @@ use std::path::{Path, PathBuf};
 /// same ideas as they would come out in the interface languages.
 const BANNED: &[&str] = &[
     "public save", "public campaign", "public sample", "public test", "checked on", "not tried", "not yet tried",
-    "untested", "tried in the game", "tested in the game", "verified against",
+    "untested", "tried in the game", "tested in the game", "verified against", "round-tripped on",
     "öffentlichen spielst", "öffentliche spielst", "öffentlichen kampagnenspielst", "öffentlichen testdatei",
     "sauvegardes publiques", "sauvegarde publique", "partidas públicas", "saves públicos", "salvataggi pubblici",
     "publicznych zapis", "публичных сохран", "общедоступных сохран", "herkese açık kayıt",

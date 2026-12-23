@@ -96,7 +96,7 @@ fn species(cx: &GameCtx, info: Option<&Info>, m: &str) -> String {
 fn mon_card(ui: &mut Ui, cx: &mut GameCtx, info: Option<&Info>, m: &str, id: &str) {
     let f = |k: &str| format!("{m}/{k}");
     let known = known(cx, info, m);
-    egui::Frame::none().fill(super::inset_fill(ui, ACCENT)).rounding(10.0).inner_margin(10.0).show(ui, |ui| {
+    egui::Frame::none().fill(super::inset_fill(ui, ACCENT)).inner_margin(10.0).show(ui, |ui| {
         ui.set_width(ui.available_width());
         ui.horizontal_wrapped(|ui| {
             let (sp, nick) = (species(cx, info, m), cx.text(&f("@name")).unwrap_or_default());

@@ -87,7 +87,7 @@ fn slot_table(ui: &mut Ui, cx: &mut GameCtx, id: &str, group: &Slots, most_cash:
             if let Some(cash) = v.get("CashBalance").and_then(Value::as_f64) {
                 ui.label(tr("Cash"));
                 let mut c = cash;
-                let r = ui.add_sized([110.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut c).range(0.0..=most_cash).clamp_existing_to_range(false).max_decimals(2).speed(10.0));
+                let r = crate::widgets::drag_sized(ui, [110.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut c).range(0.0..=most_cash).clamp_existing_to_range(false).max_decimals(2).speed(10.0));
                 r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, name(tr("Cash"))));
                 if c != cash && !super::only_left(&r, cash, c, most_cash, 2) {
                     let mut new = v.clone();
@@ -121,7 +121,7 @@ fn slot_table(ui: &mut Ui, cx: &mut GameCtx, id: &str, group: &Slots, most_cash:
             match stack(v).filter(|m| *m > 1) {
                 Some(most) => {
                     let mut c = count;
-                    let r = ui.add_sized([60.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut c).range(1..=most).clamp_existing_to_range(false).speed(0.1));
+                    let r = crate::widgets::drag_sized(ui, [60.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut c).range(1..=most).clamp_existing_to_range(false).speed(0.1));
                     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, name(tr("Count"))));
                     if c != count {
                         let mut new = v.clone();
@@ -305,7 +305,7 @@ fn person(ui: &mut Ui, cx: &mut GameCtx, p: &Person) {
     };
     let have = bond.get("RelationDelta").and_then(Value::as_f64).unwrap_or(0.0);
     let mut v = have;
-    let r = ui.add_sized([60.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(0.0..=FRIEND).clamp_existing_to_range(false).max_decimals(2).speed(0.02));
+    let r = crate::widgets::drag_sized(ui, [60.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(0.0..=FRIEND).clamp_existing_to_range(false).max_decimals(2).speed(0.02));
     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, format!("{}, {}", p.name, tr("Relationship"))));
     if v != have && !super::only_left(&r, have, v, FRIEND, 2) {
         cx.set(&format!("{place}/RelationDelta"), json!(f64::from(v as f32)));
@@ -321,7 +321,7 @@ fn person(ui: &mut Ui, cx: &mut GameCtx, p: &Person) {
     }
     if let Some((place, cash)) = &p.cash {
         let mut c = *cash;
-        let r = ui.add_sized([90.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut c).range(0.0..=1e9).clamp_existing_to_range(false).max_decimals(2).speed(10.0));
+        let r = crate::widgets::drag_sized(ui, [90.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut c).range(0.0..=1e9).clamp_existing_to_range(false).max_decimals(2).speed(10.0));
         r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, format!("{}, {}", p.name, tr("Cash"))));
         if c != *cash && !super::only_left(&r, *cash, c, 1e9, 2) {
             cx.set(place, json!(f64::from(c as f32)));
@@ -359,7 +359,7 @@ fn show_products(ui: &mut Ui, cx: &mut GameCtx) {
                     cx.label_as_is(ui, name, price);
                     let have = cx.int(price).unwrap_or(0);
                     let mut v = have;
-                    let r = ui.add_sized([70.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(1..=TOP_PRICE).clamp_existing_to_range(false).speed(0.5));
+                    let r = crate::widgets::drag_sized(ui, [70.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(1..=TOP_PRICE).clamp_existing_to_range(false).speed(0.5));
                     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, format!("{name}, {}", tr("Asking price"))));
                     if v != have {
                         cx.set(price, json!(v));

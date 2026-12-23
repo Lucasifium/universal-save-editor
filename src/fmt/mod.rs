@@ -507,6 +507,9 @@ pub mod xenoverse2;
 pub mod megadimension;
 pub mod neptunia;
 pub mod tropico4;
+pub mod two_point;
+pub mod named_records;
+pub mod wrath;
 pub mod spans;
 pub mod hotline2;
 pub mod brutal_legend;
@@ -1845,6 +1848,21 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if altar::looks(d) {
         if let Ok(t) = altar::parse(d) {
+            return Some(t);
+        }
+    }
+    if two_point::looks(d) {
+        if let Ok(t) = two_point::parse(d) {
+            return Some(t);
+        }
+    }
+    if named_records::looks(d) {
+        if let Ok(t) = named_records::parse(d) {
+            return Some(t);
+        }
+    }
+    if wrath::looks(d) {
+        if let Ok(t) = wrath::parse(d) {
             return Some(t);
         }
     }

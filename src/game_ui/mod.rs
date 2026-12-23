@@ -135,7 +135,7 @@ pub fn find_mark(ui: &Ui, rect: egui::Rect, text: &str) {
     });
     let current = index == target;
     let color = if current { theme::fg(ui, theme::MODIFIED) } else { theme::fg(ui, theme::ACCENT) };
-    ui.painter().rect_stroke(rect.expand(2.0), 4.0, egui::Stroke::new(if current { 2.0_f32 } else { 1.0 }, color));
+    ui.painter().rect_stroke(rect.expand(2.0), 0.0, egui::Stroke::new(if current { 2.0_f32 } else { 1.0 }, color));
     if current {
         // Scroll once per search / Next press, not on every frame.
         let key = format!("{needle}#{target}");
@@ -2024,7 +2024,7 @@ pub fn cell_grid(ui: &mut Ui, cells: &[Cell], cols: usize, selected: Option<usiz
                 let p = ui.painter();
                 let base = cell.tint.unwrap_or(ui.visuals().extreme_bg_color);
                 let fill = if resp.hovered() { blend(base, accent, 0.25) } else { base };
-                p.rect_filled(rect, 6.0, fill);
+                p.rect_filled(rect, 0.0, fill);
                 let stroke = if selected == Some(i) {
                     egui::Stroke::new(2.0_f32, accent)
                 } else if cell.modified {
@@ -2032,7 +2032,7 @@ pub fn cell_grid(ui: &mut Ui, cells: &[Cell], cols: usize, selected: Option<usiz
                 } else {
                     egui::Stroke::new(1.0_f32, ui.visuals().widgets.noninteractive.bg_stroke.color)
                 };
-                p.rect_stroke(rect, 6.0, stroke);
+                p.rect_stroke(rect, 0.0, stroke);
                 if !cell.empty {
                     let galley = fit_title(ui, &cell.title, size);
                     let pos = rect.center() - galley.size() / 2.0 - egui::vec2(0.0, 4.0);

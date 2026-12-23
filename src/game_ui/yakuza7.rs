@@ -94,7 +94,7 @@ fn item_cell(ui: &mut Ui, cx: &mut GameCtx, at: Option<usize>, id: i64, name: &s
     }
     let mut v = have;
     ui.horizontal(|ui| {
-        let r = ui.add_sized([64.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(0..=cap).clamp_existing_to_range(false).speed(0.1));
+        let r = crate::widgets::drag_sized(ui, [64.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(0..=cap).clamp_existing_to_range(false).speed(0.1));
         r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, name));
         ui.weak(format!("/ {}", cap));
     });
