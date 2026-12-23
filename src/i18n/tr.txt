@@ -4815,6 +4815,196 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Bir şeyi işaretleyip kaydet; artık Lunais'te olur. Yalnızca henüz sende olmayanlar listelenir; büyü veya yüzük için önce küresi gerekir. Eşyalar ve ekipman bir adetle başlar. Anahtar kartları ve hikâye eşyaları listede yoktur.
 
+# src/game_ui/rain_world.rs
+
+Slugcat
+= Slugcat karakteri
+
+thp_player_profile_adf, animal_population_* (also in each slots folder)
+= thp_player_profile_adf, animal_population_* (her slots klasöründe de var)
+
+# src/game_ui/cotw.rs
+
+Raises every crafting part, infected trophy and herb in the backpack to 999, the most one stack holds. UV shrooms and the stash are left alone.
+= Sırt çantasındaki her üretim parçasını, enfekte ganimetini ve otu bir yığının en fazla aldığı 999'a çıkarır. UV mantarları ve depo değişmez.
+
+Game screen: a character's health and mana, everything they carry by name with its amount, and items to add
+= Oyun ekranı: karakterin sağlığı ve manası, taşıdığı her şey adı ve miktarıyla, ve eklenecek eşyalar
+
+Game screen: cash, level, XP and the skill and perk points of the profile; every animal of a reserve with its weight, trophy score and medal, Great Ones, and hunting pressure
+= Oyun ekranı: profilin parası, seviyesi, XP'si, beceri ve yetenek puanları; bir av sahasındaki her hayvanın ağırlığı, ganimet puanı ve madalyası, Great One'lar ve av baskısı
+
+Game screen: cash, the tools you own with their ammunition and upgrades, mission scores, characters and valuables
+= Oyun ekranı: para, sahip olduğun aletler, cephaneleri ve geliştirmeleri, görev puanları, karakterler ve değerli eşyalar
+
+Game screen: each slugcat's cycle, food, karma, passages, echoes and reputation, and the unlocked arenas, creatures and safari regions
+= Oyun ekranı: her slugcat'in döngüsü, yemeği, karması, geçitleri, yankıları ve itibarı ile açılan arenalar, yaratıklar ve safari bölgeleri
+
+# src/game_ui/necesse.rs
+
+Seeds and saplings
+= Tohumlar ve fidanlar
+
+Void bag
+= Boşluk çantası
+
+Party supplies
+= Grup erzakı
+
+Held on the cursor
+= İmleçte tutulan
+
+The most is {0}, before what the gear adds.
+= En fazla {0}, ekipmanın eklediği hariç.
+
+Each item has its own stack size in the game, so stay near the amounts you normally see.
+= Her eşyanın oyunda kendi yığın boyutu vardır, bu yüzden alıştığın miktarlara yakın kal.
+
+Set how many you want. New items go into free slots of the inventory.
+= Kaç tane istediğini ayarla. Yeni eşyalar envanterdeki boş yuvalara gider.
+
+The inventory only has {0} free slots.
+= Envanterde yalnızca {0} boş yuva var.
+
+# src/game_ui/rain_world.rs
+
+Mark of communication
+= İletişim işareti
+
+Neuron glow
+= Nöron parıltısı
+
+Citizen ID drone
+= Vatandaş kimliği dronu
+
+Cycles survived
+= Hayatta kalınan döngü
+
+Seconds alive
+= Hayatta geçen saniye
+
+Passages
+= Geçişler
+
+Last shelter: {0}
+= Son sığınak: {0}
+
+Hunter only has about 20 cycles to finish the story, so a lower cycle gives more time.
+= Hunter'ın hikâyeyi bitirmek için yalnızca yaklaşık 20 döngüsü vardır; daha düşük bir döngü daha çok zaman verir.
+
+A completed passage lets you travel to a shelter once. Set a used one back to Complete to travel again.
+= Tamamlanan bir geçiş, bir sığınağa bir kez gitmeni sağlar. Kullanılmış olanı yeniden tamamlandı yaparsan tekrar gidebilirsin.
+
+Meeting an echo raises the karma cap. Set that above; this only decides whether the echo is still there.
+= Bir yankıyla karşılaşmak karma sınırını yükseltir. Sınırı yukarıdan ayarla. Burası yalnızca yankının hâlâ orada olup olmadığını belirler.
+
+Make them friendly everywhere
+= Her yerde dost yap
+
+Sets the reputation with this kind of creature to 1 in every region.
+= Bu yaratık türüyle olan itibarı her bölgede 1 yapar.
+
+They already like you as much as they can.
+= Seni zaten olabildiğince seviyorlar.
+
+From -1 (they attack on sight) to 1 (friends).
+= -1 (görür görmez saldırır) ile 1 (dost) arası.
+
+Finishing a campaign opens the next ones in the menu.
+= Bir senaryoyu bitirmek menüde sonrakileri açar.
+
+Unlock everything in this list
+= Bu listedeki her şeyi aç
+
+As if you had found the token of each.
+= Her birinin jetonunu bulmuşsun gibi.
+
+Everywhere
+= Her yerde
+
+Safari regions
+= Safari bölgeleri
+
+Finished campaigns
+= Biten senaryolar
+
+In progress
+= Sürüyor
+
+Used
+= Kullanıldı
+
+Not used
+= Kullanılmadı
+
+Not met
+= Karşılaşılmadı
+
+# src/game_ui/cotw.rs
+
+Clear hunting pressure
+= Av baskısını temizle
+
+Kills in one place make animals leave it. This clears the marks on the whole map.
+= Aynı yerde çok av vurmak hayvanları oradan kaçırır. Bu, tüm haritadaki izleri siler.
+
+There is no hunting pressure in this reserve.
+= Bu av sahasında av baskısı yok.
+
+{0} animals
+= {0} hayvan
+
+Animals: {0}, diamonds: {1}, Great Ones: {2}
+= Hayvan: {0}, elmas: {1}, Great One: {2}
+
+The weights and scores of this species are not known yet, so it is only counted.
+= Bu türün ağırlıkları ve puanları henüz bilinmiyor, bu yüzden yalnızca sayılıyor.
+
+Make them all diamonds
+= Hepsini elmas yap
+
+Raises the weight and trophy score of every animal of this species that can be one. Great Ones stay as they are.
+= Bu türden elmas olabilecek her hayvanın ağırlığını ve ganimet puanını yükseltir. Great One'lar olduğu gibi kalır.
+
+Every animal that can be a diamond is one already.
+= Elmas olabilecek her hayvan zaten elmas.
+
+Picking a medal sets a weight and a score that earn it. Females without a trophy can't have one.
+= Madalya seçmek, onu kazandıran ağırlığı ve puanı ayarlar. Ganimeti olmayan dişiler madalya alamaz.
+
+Only males can be Great Ones.
+= Yalnızca erkekler Great One olabilir.
+
+Trophy score
+= Ganimet puanı
+
+Great One
+= Great One
+
+Spots under hunting pressure
+= Av baskısı olan noktalar
+
+Close the game first. The number in the file's name is the reserve, starting with 0 for Hirschfelden.
+= Önce oyunu kapat. Dosya adındaki sayı av sahasıdır, 0 Hirschfelden'dir.
+
+animal_population_0 and the files after it in your Saves folder, one for each reserve. Every animal with its weight, trophy score and medal, and the hunting pressure on the map. Close the game first.
+= Saves klasöründeki animal_population_0 ve sonraki dosyalar, her av sahası için bir tane. Her hayvanın ağırlığı, ganimet puanı ve madalyası ile haritadaki av baskısı. Önce oyunu kapat.
+
+Stretch
+= Esneme
+
+1 means learned.
+= 1, öğrenilmiş demektir.
+
+savegame.xml from Documents\\Teardown. Cash, the tools you own with their ammunition and upgrades, mission scores, characters and the valuables you have found. Upgrades beyond what the shop sells can look odd in the game.
+= Belgeler\Teardown içindeki savegame.xml. Para, sahip olduğun aletler, cephaneleri ve geliştirmeleri, görev puanları, karakterler ve bulduğun değerli eşyalar. Mağazanın sattığından öte geliştirmeler oyunda tuhaf görünebilir.
+
+A character from saves\\characters, or players\\<steam id>.dat inside a world's save folder. Health, mana, everything the character carries, and items to add. Close the game first.
+= saves\characters içindeki bir karakter ya da bir dünyanın kayıt klasöründeki players\<steam id>.dat. Sağlık, mana, karakterin taşıdığı her şey ve eklenecek eşyalar. Önce oyunu kapat.
+
+sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. Every slugcat's campaign with its karma, passages, echoes and reputation, and what you have unlocked. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Videocult\Rain World içindeki sav. Her slugcat'in seferi, karması, geçitleri, yankıları ve itibarı ile açtıkların. Önce oyunu kapat.
+
 # src/game_ui/Dying Light
 
 Agility, Power and Survivor go up to 24–25 (Legend higher). The game may work a level out again from the experience, so raise both.
@@ -14907,9 +15097,6 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 0–100. Skills never trained sit a little below zero; the game levels them up from there.
 = 0–100. Hiç eğitilmemiş yetenekler sıfırın biraz altında durur; oyun onları oradan seviye atlatır.
 
-1 means learned. Everything else in the save (items, map, quests) is in the Values tab.
-= 1 öğrenildi anlamına gelir. Kayıttaki diğer her şey (eşyalar, harita, görevler) Değerler sekmesindedir.
-
 1-Up Deluxe
 = 1-Up Deluxe
 
@@ -15970,9 +16157,6 @@ Block
 Block:
 = Blok:
 
-Blowtorch
-= Pürmüz
-
 Blue
 = Mavi
 
@@ -16023,9 +16207,6 @@ Bomb Bag
 
 Bomb capacity upgrades (0-7)
 = Bomba kapasitesi yükseltmeleri (0-7)
-
-Bomb damage
-= Bomba hasarı
 
 Bombchu
 = Bombchu
@@ -18207,12 +18388,6 @@ Gullwings
 Gun
 = Silah
 
-Gun damage
-= Silah hasarı
-
-Gun range
-= Silah menzili
-
 Gungeoneers
 = Gungeoneers
 
@@ -20094,12 +20269,6 @@ Piloting
 Pineapple Beach
 = Pineapple Beach
 
-Pipe bomb
-= Boru bombası
-
-Pipe bomb damage
-= Boru bombası hasarı
-
 Piton belt
 = Piton kemeri
 
@@ -20108,15 +20277,6 @@ Pixels
 
 Place
 = Yer
-
-Plank
-= Tahta
-
-Plank length
-= Tahta uzunluğu
-
-Plank width
-= Tahta genişliği
 
 Plasma
 = Plazma
@@ -20448,9 +20608,6 @@ Raises the count of each item you already hold to 99.
 Raises the six nano-element and polymer crafting materials you already have to 1,000, the stack size the game's materials database lists. Gold, cores, bait, grenades, potions, gear and key items are left alone.
 = Zaten sahip olduğunuz altı nano-element ve polimer üretim malzemesini oyunun malzeme veritabanındaki yığın boyutu olan 1.000'e çıkarır. Altına, çekirdeklere, yemlere, el bombalarına, iksirlere, ekipmana ve anahtar eşyalara dokunulmaz.
 
-Range, damage and size upgrades
-= Menzil, hasar ve boyut yükseltmeleri
-
 Ranger
 = Ranger
 
@@ -20699,9 +20856,6 @@ Ring of Vlad
 
 Rivals beaten
 = Yenilen rakipler
-
-Rocket
-= Roket
 
 Rocket damage
 = Roket hasarı
@@ -21125,12 +21279,6 @@ Short blade
 
 Shotgun
 = Pompalı tüfek
-
-Shotgun damage
-= Pompalı tüfek hasarı
-
-Shotgun range
-= Pompalı tüfek menzili
 
 Shovel / flute
 = Kürek / flüt
@@ -23243,9 +23391,6 @@ file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Hea
 
 save.dloop in Saved Games\\Arkane Studios\\Deathloop\\base\\savegame\\<Steam id>\\SLOT01. The save's compressed data is unpacked and packed again with the compression library of any game on this PC (the game's own works), and the file's checksum is made again. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. Weapons, trinkets and slabs are stored as numbers and are not listed.
 = Saved Games\Arkane Studios\Deathloop\base\savegame\<Steam id>\SLOT01 içindeki save.dloop. Kaydın sıkıştırılmış verisi, bu bilgisayardaki herhangi bir oyunun sıkıştırma kütüphanesiyle açılır ve yeniden paketlenir (oyunun kendisininki çalışır) ve dosyanın sağlama toplamı yeniden oluşturulur. Önce oyunu kapatın ve onun için Steam Cloud'u kapatın, yoksa Steam eski kaydı geri getirebilir. Silahlar, süs eşyaları ve levhalar sayı olarak saklanır ve listelenmez.
-
-savegame.xml from Documents\\Teardown (inside the game's data folder). Cash, tool ammunition and tool upgrades, and each mission's score. Upgrades beyond what the shop sells can look odd in the game.
-= Documents\Teardown içindeki savegame.xml (oyunun veri klasörünün içinde). Nakit, alet cephanesi ve alet yükseltmeleri ve her görevin skoru. Mağazanın sattığının ötesindeki yükseltmeler oyunda tuhaf görünebilir.
 
 savegame\\SLOT<n>\\checkpoint.dat: Raw Whalebone, runes and ammo. Each ammo count goes up to what the save says the player can carry. The save is unpacked and packed again, with its check value, on save.
 = savegame\SLOT<n>\checkpoint.dat: Raw Whalebone, rünler ve cephane. Her cephane sayısı, kaydın oyuncunun taşıyabileceğini söylediği miktara kadar çıkar. Kayıt kaydederken açılır ve kontrol değeriyle yeniden paketlenir.
@@ -37931,14 +38076,8 @@ Game screen: cash and the crib stash (in cents), respect level and respect, stun
 Game screen: cash, Eridium, level and experience, specialization, skill points to spend, play time and ammunition for each character save, and every piece of gear in the backpack, the lost loot machine and the bank by its kind and level, with the level to change (equipped gear in both places the save keeps it) and the item code to copy or replace. The save is unlocked with the Steam account found in its folder and packed again when you save
 = Oyun ekranı: her karakter kaydı için nakit, Eridium, seviye ve deneyim, uzmanlaşma, harcanacak yetenek puanları, oynama süresi ve cephane. Ayrıca sırt çantası, kayıp ganimet makinesi ve bankadaki her teçhizat parçası türü ve seviyesiyle; seviye değiştirilebilir (kuşanılmış teçhizat kaydın onu tuttuğu iki yerde de) ve eşya kodu kopyalanabilir ya da değiştirilebilir. Kayıt, klasöründe bulunan Steam hesabıyla açılır ve kaydettiğinizde yeniden paketlenir
 
-Game screen: cash, every tool's ammunition and range, damage and size upgrades
-= Oyun ekranı: nakit, her aracın cephanesi ve menzili, hasar ve boyut yükseltmeleri
-
 Game screen: cash, fuel, ammunition, supplies and the day of the expedition
 = Oyun ekranı: nakit, yakıt, cephane, erzak ve seferin günü
-
-Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
-= Oyun ekranı: profilin nakdi, seviyesi, XP'si ile yetenek ve avantaj puanları; ADF dosyasının kendi tür tanımlarından okunur ve yerinde düzenlenir
 
 Game screen: cash
 = Oyun ekranı: nakit
@@ -38884,9 +39023,6 @@ the exported save .txt
 
 the folder the game writes SAVE0.sav to (a Deltatraveler folder under LocalLow is searched; otherwise open the file with the file browser)
 = oyunun SAVE0.sav dosyasını yazdığı klasör (LocalLow altındaki bir Deltatraveler klasörü aranır; aksi halde dosyayı dosya tarayıcısıyla açın)
-
-thp_player_profile_adf (also in each slots folder)
-= thp_player_profile_adf (her yuva klasöründe de)
 
 user1.dat, user2.dat … (users.dat lists the profiles)
 = user1.dat, user2.dat … (users.dat profilleri listeler)
@@ -42839,12 +42975,6 @@ Karma cap (0 to 9)
 Karma flower (0 or 1)
 = Karma çiçeği (0 veya 1)
 
-Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's salted checksum is made again and the file keeps its size
-= Oyun ekranı: her slugcat kampanyasının döngüsü, yiyeceği, karması, karma sınırı ve karma çiçeği; kaydın tuzlu sağlama toplamı yeniden hesaplanır ve dosya boyutunu korur
-
-sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
-= %USERPROFILE%\AppData\LocalLow\Videocult\Rain World içindeki sav. Her slugcat kampanyasının döngüsü, yiyeceği, karması, karma sınırı ve karma çiçeği. Yalnızca ana kopya değişir (aynı dosyadaki yedek kopya eski değerleri korur). Önce oyunu kapatın.
-
 # Don't Starve Together screen
 Days into the season
 = Mevsimde geçen günler
@@ -46710,12 +46840,6 @@ Game screen: the first player's health and food, and the size of every stack in 
 = Oyun ekranı: ilk oyuncunun sağlığı ve yiyeceği ile hızlı çubuktaki ve çantalarıyla sırt çantasındaki her yığının boyutu (adlar dünyanın kendi eşya listesinden). "Üretim malzemelerini en üste çıkar" düğmesiyle
 
 # Necesse
-players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
-= Bir dünyanın kayıt klasöründeki players/<Steam kimliği>.dat. Karakterin sağlığı ve manası ile ana envanterdeki her yığının miktarı (yığın sınırları eşyaya göre değişir, oyunun izin verdiği aralıkta kalın). Önce oyunu kapatın.
-
-Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place)
-= Oyun ekranı: bir dünyanın oyuncu dosyasından karakterin sağlığı ve manası ile ana envanterdeki her yığının miktarı (düz metin, yerinde değiştirilir)
-
 # F1 Manager 2022
 Manager
 = Menajer

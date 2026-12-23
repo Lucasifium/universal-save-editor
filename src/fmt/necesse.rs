@@ -2,12 +2,18 @@
 //! `NAME = {` opening a block and `}` closing it, `key = value,` for the values and `ITEM = {`
 //! repeated for every stack. The layout was read from a public world.
 //!
-//! Only a few values are editable (health, mana and the stack sizes); each edit
-//! replaces the text of that one value, so everything else is written back as it was.
+//! A character on its own (`saves/characters/<name>.dat`) is the same text with `CHARACTER = {`
+//! around it, where the parts of `MOB` stand in `PLAYER` itself.
+//!
+//! Editable are health, mana and the stack sizes; each edit replaces the text of that one value,
+//! so everything else is written back as it was. New items get an `ITEM = {` block of their own
+//! in the first free slots of the main inventory.
 
-use crate::tree::{child, int_in, Backend, Patches, TreeDoc};
+use super::necesse_items::{most, GROUPS, items};
+use crate::tree::{child, int_in, Additions, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
+use std::sync::Arc;
 
 pub const KIND: &str = "Necesse player";
 
@@ -112,8 +118,8 @@ fn block(lines: &[(usize, &str)], i: &mut usize, depth: usize) -> Option<Vec<(St
 fn editable(chain: &[&str], key: &str) -> Option<Kind> {
     let parent = chain.last().copied().unwrap_or("");
     match (parent, key) {
-        ("MOB", "health") => Some(Kind::Int(1, 1_000_000)),
-        ("MOB", "mana") => Some(Kind::Float(0.0, 1_000_000.0)),
+        ("MOB" | "PLAYER", "health") => Some(Kind::Int(1, 1_000_000)),
+        ("MOB" | "PLAYER", "mana") => Some(Kind::Float(0.0, 1_000_000.0)),
         ("ITEM", "amount") => Some(Kind::Int(1, 9999)),
         _ => None,
     }
@@ -171,7 +177,106 @@ fn emit(cx: &mut Ctx, nodes: &[(String, Node)], ptr: &str, chain: &mut Vec<Strin
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.starts_with(b"PLAYER = {") && crate::fmt::find_bytes(&d[..d.len().min(2000)], b"MOB =").is_some()
+    let near = |what: &[u8]| crate::fmt::find_bytes(&d[..d.len().min(4000)], what).is_some();
+    d.starts_with(b"PLAYER = {") && near(b"MOB =") || d.starts_with(b"CHARACTER = {") && near(b"characterUniqueID = ") && near(b"PLAYER = {")
+}
+
+/// Where the main inventory is in the view, for each kind of file.
+fn main_bag(view: &Value) -> Option<(&'static str, &Map<String, Value>)> {
+    ["/PLAYER/MOB/INVENTORY/MAIN", "/CHARACTER/PLAYER/INVENTORY/MAIN"].into_iter().find_map(|p| Some((p, view.pointer(p)?.as_object()?)))
+}
+
+/// Slots of the main inventory with nothing in them, those of the hotbar last.
+fn free_slots(view: &Value) -> Vec<i64> {
+    let Some((_, bag)) = main_bag(view) else { return vec![] };
+    let size = bag.get("size").and_then(Value::as_i64).unwrap_or(0).clamp(0, 1000);
+    let used: Vec<i64> = bag.get("ITEM").and_then(Value::as_array).into_iter().flatten().filter_map(|i| i.get("slot")?.as_i64()).collect();
+    (10..size).chain(0..size.min(10)).filter(|s| !used.contains(s)).collect()
+}
+
+const ADD: &str = "Add items";
+
+/// The items that can be added: (the game's id, the most of it).
+#[derive(Debug)]
+struct Adds(Vec<(&'static str, i64)>);
+
+impl Adds {
+    /// The new stacks as (slot, id, amount).
+    fn plan(&self, view: &Value, changes: &[(usize, Value)]) -> Result<Vec<(i64, &'static str, i64)>, String> {
+        let wanted: Vec<(&'static str, i64)> = changes.iter().filter_map(|(n, v)| Some((self.0[*n].0, v.as_i64().filter(|&v| v > 0)?))).collect();
+        let free = free_slots(view);
+        if wanted.len() > free.len() {
+            return Err(crate::i18n::trf("The inventory only has {0} free slots.", &[&free.len()]));
+        }
+        Ok(free.into_iter().zip(wanted).map(|(slot, (id, n))| (slot, id, n)).collect())
+    }
+}
+
+impl Additions for Adds {
+    fn check(&self, n: usize, v: &Value) -> Result<(), String> {
+        int_in(v, 0, self.0[n].1.into(), "This value").map(|_| ())
+    }
+
+    fn write(&self, file: Vec<u8>, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
+        let doc = parse(&file)?;
+        let text = std::str::from_utf8(&file).map_err(|e| e.to_string())?;
+        // Past the head of the main inventory: its size line, which every one has.
+        let bag = text.find("INVENTORY = {").and_then(|i| Some(i + text[i..].find("MAIN = {")?)).ok_or("no main inventory in this file")?;
+        let size = bag + text[bag..].find("size = ").ok_or("the inventory has no size")?;
+        let end = size + text[size..].find('\n').ok_or("the inventory ends early")?;
+        let line = text[size..end].trim_end();
+        let nl = if text[..end].ends_with('\r') { "\r\n" } else { "\n" };
+        let tabs = &text[text[..size].rfind('\n').map_or(0, |i| i + 1)..size];
+        let new: Vec<String> = self
+            .plan(&doc.view, changes)?
+            .iter()
+            .map(|(slot, id, n)| format!("{nl}{tabs}ITEM = {{{nl}{tabs}\tslot = {slot},{nl}{tabs}\tstringID = {id},{nl}{tabs}\tamount = {n}{nl}{tabs}}}"))
+            .collect();
+        if new.is_empty() {
+            return Ok(file);
+        }
+        // The last line of a block has no comma.
+        let (line, last) = match line.strip_suffix(',') {
+            Some(l) => (l, ","),
+            None => (line, ""),
+        };
+        let put = format!("{line},{}{last}", new.join(","));
+        let tail = size + text[size..end].trim_end().len();
+        Ok([&file[..size], put.as_bytes(), &file[tail..]].concat())
+    }
+
+    fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> bool {
+        let Ok(plan) = self.plan(view, changes) else { return false };
+        let (mut want, mut got) = (view.clone(), other.clone());
+        for v in [&mut want, &mut got] {
+            v.as_object_mut().map(|m| m.remove(ADD));
+        }
+        let Some((at, _)) = main_bag(view) else { return false };
+        let new = plan.iter().map(|(slot, id, n)| serde_json::json!({ "slot": slot, "stringID": id, "amount": n }));
+        if let Some(bag) = want.pointer_mut(at).and_then(Value::as_object_mut) {
+            let old = bag.remove("ITEM").and_then(|v| v.as_array().cloned()).unwrap_or_default();
+            bag.insert("ITEM".into(), new.chain(old).collect());
+        }
+        want == got
+    }
+}
+
+/// The items to add, in their groups.
+fn offer(t: &mut TreeDoc) {
+    if free_slots(&t.view).is_empty() {
+        return;
+    }
+    let (mut groups, mut pointers, mut adds) = (Map::new(), vec![], vec![]);
+    for (g, title) in GROUPS.iter().enumerate().skip(1) {
+        let mut m = Map::new();
+        for &(id, name, group) in items().iter().filter(|x| x.2 as usize == g) {
+            m.insert(name.into(), 0.into());
+            pointers.push(child(&child(&child("", ADD), title), name));
+            adds.push((id, most(group)));
+        }
+        groups.insert(title.to_string(), Value::Object(m));
+    }
+    t.offer(Map::from_iter([(ADD.to_string(), Value::Object(groups))]), pointers, Arc::new(Adds(adds)));
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -184,13 +289,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut i = 0;
     let nodes = block(&lines, &mut i, 0).ok_or("not a Necesse player file")?;
-    // The whole file is the one PLAYER block; nothing but blank lines may follow.
-    if lines[i..].iter().any(|(_, l)| !l.trim().is_empty()) || !matches!(nodes.as_slice(), [(k, Node::Block(_))] if k == "PLAYER") {
+    // The whole file is the one block; nothing but blank lines may follow.
+    if lines[i..].iter().any(|(_, l)| !l.trim().is_empty()) || !matches!(nodes.as_slice(), [(k, Node::Block(_))] if k == "PLAYER" || k == "CHARACTER") {
         return Err("not a Necesse player file".into());
     }
     let mut cx = Ctx { text, leaves: Vec::new(), editable: HashMap::new() };
     let view = emit(&mut cx, &nodes, "", &mut Vec::new());
-    Ok(TreeDoc::new(view, cx.editable, KIND, Box::new(NecesseBackend { raw: d.to_vec(), leaves: cx.leaves })))
+    let mut doc = TreeDoc::new(view, cx.editable, KIND, Box::new(NecesseBackend { raw: d.to_vec(), leaves: cx.leaves }));
+    offer(&mut doc);
+    Ok(doc)
 }
 
 #[cfg(test)]
@@ -223,6 +330,39 @@ mod tests {
         let out = String::from_utf8(t.to_bytes().unwrap()).unwrap();
         let want = String::from_utf8(d).unwrap().replace("health = 302", "health = 5000").replace("mana = 300.0", "mana = 450.5").replace("amount = 100", "amount = 7");
         assert_eq!(out, want);
+    }
+
+    #[test]
+    fn adds_items_in_free_slots() {
+        let d = sample();
+        let mut t = parse(&d).unwrap();
+        t.set("/Add items/Materials/Gold bar", 25.into()).unwrap();
+        assert!(t.set("/Add items/Weapons/Gold sword", 2.into()).is_err());
+        t.set("/Add items/Weapons/Gold sword", 1.into()).unwrap();
+        let out = t.to_bytes().unwrap();
+        let back = parse(&out).unwrap();
+        assert!(t.agrees_with(&back));
+        assert_eq!(back.view.pointer("/PLAYER/MOB/INVENTORY/MAIN/ITEM").unwrap().as_array().unwrap().len(), 4);
+        assert_eq!(back.view.pointer("/PLAYER/MOB/INVENTORY/MAIN/ITEM/0").unwrap(), &serde_json::json!({ "slot": 10, "stringID": "goldbar", "amount": 25 }));
+        // An inventory with nothing in it: its size is the last line of the block.
+        let s = String::from_utf8(d).unwrap();
+        let (a, z) = (s.find(",\n\t\t\t\tITEM").unwrap(), s.find("\n\t\t\t}\n\t\t}\n\t},").unwrap());
+        let empty = format!("{}{}", &s[..a], &s[z..]);
+        let mut t = parse(empty.as_bytes()).unwrap();
+        t.set("/Add items/Materials/Gold bar", 1.into()).unwrap();
+        assert!(t.agrees_with(&parse(&t.to_bytes().unwrap()).unwrap()));
+    }
+
+    #[test]
+    fn a_character_of_its_own_opens() {
+        let s = String::from_utf8(sample()).unwrap();
+        let bag = &s[s.find("\t\tINVENTORY").unwrap()..s.find("\t},\n\ttags").unwrap()];
+        let d = format!("CHARACTER = {{\n\tcharacterUniqueID = 5,\n\tname = Player,\n\tPLAYER = {{\n\t\thealth = 100,\n\t\tmana = 100.0,\n{bag}\t}}\n}}\n").into_bytes();
+        assert!(looks(&d));
+        let mut t = parse(&d).unwrap();
+        t.set("/CHARACTER/PLAYER/health", 90.into()).unwrap();
+        t.set("/Add items/Food/Apple", 5.into()).unwrap();
+        assert!(t.agrees_with(&parse(&t.to_bytes().unwrap()).unwrap()));
     }
 
     #[test]

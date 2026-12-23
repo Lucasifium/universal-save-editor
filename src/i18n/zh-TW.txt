@@ -4809,6 +4809,196 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 勾選後儲存，露娜伊斯便會擁有它。只列出你還沒有的東西，法術和戒指需要先有對應的法球。物品和裝備從一件開始。門禁卡和劇情物品不在此列。
 
+# src/game_ui/rain_world.rs
+
+Slugcat
+= 蛞蝓貓
+
+thp_player_profile_adf, animal_population_* (also in each slots folder)
+= thp_player_profile_adf、animal_population_*（每個 slots 資料夾中也有）
+
+# src/game_ui/cotw.rs
+
+Raises every crafting part, infected trophy and herb in the backpack to 999, the most one stack holds. UV shrooms and the stash are left alone.
+= 將揹包中的所有制作零件、感染者戰利品和草藥提高到 999，即一組的上限。UV 蘑菇和儲藏箱保持不變。
+
+Game screen: a character's health and mana, everything they carry by name with its amount, and items to add
+= 遊戲介面：角色的生命和魔力、攜帶的所有物品名稱與數量，以及可新增的物品
+
+Game screen: cash, level, XP and the skill and perk points of the profile; every animal of a reserve with its weight, trophy score and medal, Great Ones, and hunting pressure
+= 遊戲介面：檔案的現金、等級、經驗、技能點和特長點；保護區中每隻動物的體重、戰利品評分和獎牌、傳奇巨獸以及狩獵壓力
+
+Game screen: cash, the tools you own with their ammunition and upgrades, mission scores, characters and valuables
+= 遊戲介面：現金、擁有的工具及其彈藥和升級、任務得分、角色和貴重物品
+
+Game screen: each slugcat's cycle, food, karma, passages, echoes and reputation, and the unlocked arenas, creatures and safari regions
+= 遊戲介面：每隻蛞蝓貓的迴圈、食物、業力、通道、迴響和聲望，以及已解鎖的競技場、生物和遊獵區域
+
+# src/game_ui/necesse.rs
+
+Seeds and saplings
+= 種子與樹苗
+
+Void bag
+= 虛空袋
+
+Party supplies
+= 隊伍補給
+
+Held on the cursor
+= 游標拿著的物品
+
+The most is {0}, before what the gear adds.
+= 上限為 {0}，不含裝備加成。
+
+Each item has its own stack size in the game, so stay near the amounts you normally see.
+= 遊戲中每種物品的堆疊上限不同，請保持在平時常見的數量附近。
+
+Set how many you want. New items go into free slots of the inventory.
+= 設定想要的數量。新物品會放進物品欄的空位。
+
+The inventory only has {0} free slots.
+= 物品欄只有 {0} 個空位。
+
+# src/game_ui/rain_world.rs
+
+Mark of communication
+= 交流印記
+
+Neuron glow
+= 神經元微光
+
+Citizen ID drone
+= 公民身份無人機
+
+Cycles survived
+= 存活週期數
+
+Seconds alive
+= 存活秒數
+
+Passages
+= 通行成就
+
+Last shelter: {0}
+= 最近的避難所：{0}
+
+Hunter only has about 20 cycles to finish the story, so a lower cycle gives more time.
+= Hunter 只有大約 20 個週期來完成故事，調低週期就能多出時間。
+
+A completed passage lets you travel to a shelter once. Set a used one back to Complete to travel again.
+= 完成的通行成就可以讓你前往避難所一次。把用過的改回已完成，就能再用一次。
+
+Meeting an echo raises the karma cap. Set that above; this only decides whether the echo is still there.
+= 遇見迴響會提高業力上限，上限在上方設定。這裡只決定迴響是否還在原地。
+
+Make them friendly everywhere
+= 讓它們在各地都友好
+
+Sets the reputation with this kind of creature to 1 in every region.
+= 將你在各區域對這類生物的聲望設為 1。
+
+They already like you as much as they can.
+= 它們對你的好感已經最高。
+
+From -1 (they attack on sight) to 1 (friends).
+= 從 -1（見面就攻擊）到 1（朋友）。
+
+Finishing a campaign opens the next ones in the menu.
+= 通關一個戰役後，選單中會開放後續戰役。
+
+Unlock everything in this list
+= 解鎖此列表中的全部內容
+
+As if you had found the token of each.
+= 相當於你已找到每一項的代幣。
+
+Everywhere
+= 各處
+
+Safari regions
+= 觀光區域
+
+Finished campaigns
+= 已通關的戰役
+
+In progress
+= 進行中
+
+Used
+= 已使用
+
+Not used
+= 未使用
+
+Not met
+= 未遇見
+
+# src/game_ui/cotw.rs
+
+Clear hunting pressure
+= 清除狩獵壓力
+
+Kills in one place make animals leave it. This clears the marks on the whole map.
+= 在同一地點頻繁獵殺會趕走動物。此操作會清除整張地圖上的痕跡。
+
+There is no hunting pressure in this reserve.
+= 這個保護區沒有狩獵壓力。
+
+{0} animals
+= {0} 只動物
+
+Animals: {0}, diamonds: {1}, Great Ones: {2}
+= {0} 只動物，{1} 只鑽石級，{2} 只傳奇巨獸
+
+The weights and scores of this species are not known yet, so it is only counted.
+= 該物種的體重和評分尚不清楚，因此只顯示數量。
+
+Make them all diamonds
+= 全部設為鑽石級
+
+Raises the weight and trophy score of every animal of this species that can be one. Great Ones stay as they are.
+= 提高該物種中所有可成為鑽石級的動物的體重和戰利品評分。傳奇巨獸保持不變。
+
+Every animal that can be a diamond is one already.
+= 所有可成為鑽石級的動物都已經是鑽石級。
+
+Picking a medal sets a weight and a score that earn it. Females without a trophy can't have one.
+= 選擇獎牌會設定相應的體重和評分。沒有戰利品的雌性無法獲得獎牌。
+
+Only males can be Great Ones.
+= 只有雄性才能成為傳奇巨獸。
+
+Trophy score
+= 戰利品評分
+
+Great One
+= 傳奇巨獸
+
+Spots under hunting pressure
+= 有狩獵壓力的地點
+
+Close the game first. The number in the file's name is the reserve, starting with 0 for Hirschfelden.
+= 請先關閉遊戲。檔名中的數字是保護區編號，0 為赫希費爾登。
+
+animal_population_0 and the files after it in your Saves folder, one for each reserve. Every animal with its weight, trophy score and medal, and the hunting pressure on the map. Close the game first.
+= Saves 資料夾中的 animal_population_0 及其後的檔案，每個保護區一個。包含每隻動物的體重、戰利品評分和獎牌，以及地圖上的狩獵壓力。請先關閉遊戲。
+
+Stretch
+= 伸展
+
+1 means learned.
+= 1 表示已學會。
+
+savegame.xml from Documents\\Teardown. Cash, the tools you own with their ammunition and upgrades, mission scores, characters and the valuables you have found. Upgrades beyond what the shop sells can look odd in the game.
+= 來自 Documents\Teardown的 savegame.xml。包含現金、擁有的工具及其彈藥和升級、任務得分、角色以及找到的貴重物品。超出商店出售範圍的升級在遊戲中可能顯得奇怪。
+
+A character from saves\\characters, or players\\<steam id>.dat inside a world's save folder. Health, mana, everything the character carries, and items to add. Close the game first.
+= saves\characters 中的角色，或世界存檔資料夾內的 players\<steam id>.dat。包含生命、魔力、角色攜帶的所有物品以及可新增的物品。請先關閉遊戲。
+
+sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. Every slugcat's campaign with its karma, passages, echoes and reputation, and what you have unlocked. Close the game first.
+= 來自 %USERPROFILE%\AppData\LocalLow\Videocult\Rain World 的 sav。包含每隻蛞蝓貓戰役的業力、通道、迴響和聲望，以及已解鎖的內容。請先關閉遊戲。
+
 # src/game_ui/Dying Light
 
 Agility, Power and Survivor go up to 24–25 (Legend higher). The game may work a level out again from the experience, so raise both.
@@ -14903,9 +15093,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 0–100. Skills never trained sit a little below zero; the game levels them up from there.
 = 0–100。從未訓練過的技能略低於零，遊戲會從該值開始為其升級。
 
-1 means learned. Everything else in the save (items, map, quests) is in the Values tab.
-= 1表示已學會。存檔中的其他內容（物品、地圖、任務）在「數值」選項卡中。
-
 1-Up Deluxe
 = 1-Up Deluxe
 
@@ -15964,9 +16151,6 @@ Block
 Block:
 = 格擋:
 
-Blowtorch
-= 噴燈
-
 Blue
 = 藍色
 
@@ -16017,9 +16201,6 @@ Bomb Bag
 
 Bomb capacity upgrades (0-7)
 = 炸彈容量升級(0-7)
-
-Bomb damage
-= 炸彈傷害
 
 Bombchu
 = 炸彈鼠
@@ -18169,12 +18350,6 @@ Gullwings
 Gun
 = 槍
 
-Gun damage
-= 槍械傷害
-
-Gun range
-= 槍械射程
-
 Gungeoneers
 = Gungeoneers
 
@@ -20076,12 +20251,6 @@ Piloting
 Pineapple Beach
 = Pineapple Beach
 
-Pipe bomb
-= 土製炸彈
-
-Pipe bomb damage
-= 土製炸彈傷害
-
 Piton belt
 = 巖釘腰帶
 
@@ -20090,15 +20259,6 @@ Pixels
 
 Place
 = 地點
-
-Plank
-= 木板
-
-Plank length
-= 木板長度
-
-Plank width
-= 木板寬度
 
 Plasma
 = 等離子
@@ -20430,9 +20590,6 @@ Raises the count of each item you already hold to 99.
 Raises the six nano-element and polymer crafting materials you already have to 1,000, the stack size the game's materials database lists. Gold, cores, bait, grenades, potions, gear and key items are left alone.
 = 將已擁有的六種奈米元素和聚合物製作材料提升到 1,000,即遊戲材料資料庫列出的堆疊數。金幣、核心、魚餌、手雷、藥水、裝備和關鍵物品不受影響。
 
-Range, damage and size upgrades
-= 射程、傷害和體型升級
-
 Ranger
 = 遊俠
 
@@ -20681,9 +20838,6 @@ Ring of Vlad
 
 Rivals beaten
 = 擊敗的對手
-
-Rocket
-= 火箭
 
 Rocket damage
 = 火箭傷害
@@ -21107,12 +21261,6 @@ Short blade
 
 Shotgun
 = 霰彈槍
-
-Shotgun damage
-= 霰彈槍傷害
-
-Shotgun range
-= 霰彈槍射程
 
 Shovel / flute
 = 鏟子 / 笛子
@@ -23237,9 +23385,6 @@ file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Hea
 
 save.dloop in Saved Games\\Arkane Studios\\Deathloop\\base\\savegame\\<Steam id>\\SLOT01. The save's compressed data is unpacked and packed again with the compression library of any game on this PC (the game's own works), and the file's checksum is made again. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. Weapons, trinkets and slabs are stored as numbers and are not listed.
 = Saved Games\Arkane Studios\Deathloop\base\savegame\<Steam id>\SLOT01 中的 save.dloop。存檔的 壓縮資料會被解包，並用本機任意遊戲的 壓縮庫（遊戲自帶的即可）重新打包，同時重新生成檔案總和檢查碼。請先關閉遊戲併為其關閉 Steam 雲，否則 Steam 可能會恢復舊存檔。武器、飾品和石板以數字形式儲存，不會列出。
-
-savegame.xml from Documents\\Teardown (inside the game's data folder). Cash, tool ammunition and tool upgrades, and each mission's score. Upgrades beyond what the shop sells can look odd in the game.
-= Documents\Teardown（遊戲資料資料夾內）中的 savegame.xml。現金、工具彈藥和升級，以及每個任務的分數。超出商店出售範圍的升級在遊戲中可能顯得異常。
 
 savegame\\SLOT<n>\\checkpoint.dat: Raw Whalebone, runes and ammo. Each ammo count goes up to what the save says the player can carry. The save is unpacked and packed again, with its check value, on save.
 = savegame\SLOT<n>\checkpoint.dat：生鯨骨、符文和彈藥。每種彈藥數量最高到存檔所示的玩家攜帶上限。儲存時會解包存檔並連同校驗值重新打包。
@@ -37925,14 +38070,8 @@ Game screen: cash and the crib stash (in cents), respect level and respect, stun
 Game screen: cash, Eridium, level and experience, specialization, skill points to spend, play time and ammunition for each character save, and every piece of gear in the backpack, the lost loot machine and the bank by its kind and level, with the level to change (equipped gear in both places the save keeps it) and the item code to copy or replace. The save is unlocked with the Steam account found in its folder and packed again when you save
 = 遊戲畫面：每個角色存檔的現金、Eridium、等級和經驗、專精、可用技能點、遊戲時間和彈藥。另外列出背包、遺失戰利品機和銀行中的每件裝備的種類和等級，可修改等級（已裝備的物品在存檔的兩處同時修改），並可複製或替換物品代碼。存檔會使用其資料夾中找到的 Steam 帳戶解鎖，並在儲存時重新打包
 
-Game screen: cash, every tool's ammunition and range, damage and size upgrades
-= 遊戲畫面：現金、每件工具的彈藥、射程、傷害和尺寸升級
-
 Game screen: cash, fuel, ammunition, supplies and the day of the expedition
 = 遊戲畫面：現金、燃料、彈藥、補給和遠征的天數
-
-Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
-= 遊戲畫面：個人資料的現金、等級、XP 以及技能點和特技點，讀取自 ADF 檔案自帶的型別定義並就地編輯
 
 Game screen: cash
 = 遊戲畫面：現金
@@ -38878,9 +39017,6 @@ the exported save .txt
 
 the folder the game writes SAVE0.sav to (a Deltatraveler folder under LocalLow is searched; otherwise open the file with the file browser)
 = 遊戲寫入 SAVE0.sav 的資料夾（會在 LocalLow 下搜尋 Deltatraveler 資料夾；否則請用檔案瀏覽器開啟檔案）
-
-thp_player_profile_adf (also in each slots folder)
-= thp_player_profile_adf（每個 slots 資料夾中也有）
 
 user1.dat, user2.dat … (users.dat lists the profiles)
 = user1.dat、user2.dat …（users.dat 列出各個個人資料）
@@ -42830,12 +42966,6 @@ Karma cap (0 to 9)
 Karma flower (0 or 1)
 = 業力之花（0 或 1）
 
-Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's salted checksum is made again and the file keeps its size
-= 遊戲畫面：每隻蛞蝓貓戰役的輪迴、食物、業力、業力上限和業力之花；存檔的加鹽校驗和會重新計算，檔案大小保持不變
-
-sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
-= %USERPROFILE%\AppData\LocalLow\Videocult\Rain World 中的 sav。每隻蛞蝓貓戰役的輪迴、食物、業力、業力上限和業力之花。只修改主副本（同一檔案中的備份副本保留舊值）。請先關閉遊戲。
-
 # Don't Starve Together screen
 Days into the season
 = 本季已過天數
@@ -46701,12 +46831,6 @@ Game screen: the first player's health and food, and the size of every stack in 
 = 遊戲介面：第一位玩家的生命值和食物，以及快捷列和背包（含包袋）中每個堆疊的數量（名稱來自世界自帶的物品清單）。附有「製作材料拉滿」按鈕
 
 # Necesse
-players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
-= 世界存檔資料夾中的 players/<Steam ID>.dat。角色的生命值和魔力，以及主物品欄中每個堆疊的數量（堆疊上限因物品而異，請保持在遊戲允許的範圍內）。請先關閉遊戲。
-
-Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place)
-= 遊戲介面：從世界的玩家檔案（純文字，原位修改）讀取角色的生命值和魔力，以及主物品欄中每個堆疊的數量
-
 # F1 Manager 2022
 Manager
 = 經理
