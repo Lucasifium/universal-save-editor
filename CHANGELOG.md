@@ -89,6 +89,7 @@
 - Tavern Master: train staff and guards, fill barrels and crates, and edit the winter and beach taverns.
 - Supermarket Simulator: store name, equipment, unpaid bills and rent.
 - BeamNG.drive: career skills and reputation.
+- Help pages and engine guides now cover GameMaker, KiriKiri, Twine, TyranoScript, Naninovel and RPG Maker 2000 and 2003.
 - Pokémon Colosseum and Pokémon XD: Gale of Darkness: new screens for money, the bag and every Pokémon in the party and the PC, with levels, moves, IVs, EVs and a Shadow Pokémon's heart gauge.
 - Animal Crossing: New Leaf: new screen for each resident's Bells, medals and items, turnip prices, native fruit and the villagers.
 - LEGO Batman: Legacy of the Dark Knight: current saves open on the game screen, with studs and WayneTech Chips.

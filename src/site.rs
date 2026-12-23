@@ -699,6 +699,7 @@ pub(super) const FEATURES: &[&str] = &[
     "The <em>Save changes?</em> list lets you untick a change to leave it out of this save.",
     "Ctrl+K (Cmd+K on a Mac) searches menu commands, games, recent files and the values of the open save.",
     "There's a command line with the same checks and backups, and a portable mode for a USB stick.",
+    "Saves from many game engines open with their values by name, among them RPG Maker, Ren'Py, Unity, Unreal Engine, Godot, GameMaker, KiriKiri, Twine, TyranoScript and Naninovel.",
 ];
 
 fn features_html(items: &[String]) -> String {
@@ -839,12 +840,12 @@ fn guide_block(g: &guides::Guide) -> String {
 
 /// The page of an engine guide that has no catalog entry: what the engine's saves are and how to
 /// edit one, in the layout of a game page.
-fn guide_page_body(g: &guides::Guide) -> String {
+fn guide_page_body(g: &guides::Guide, skip: &[String]) -> String {
     let faq: String = g.faq.iter().map(|(q, a)| format!("<h3>{q}</h3>\n<p>{a}</p>\n")).collect();
     let faq = if faq.is_empty() { faq } else { format!("<h2>Questions about {} saves</h2>\n{faq}", esc(g.engine)) };
     let others: String = guides::GUIDES
         .iter()
-        .filter(|o| o.anchor != g.anchor)
+        .filter(|o| o.anchor != g.anchor && !skip.contains(&o.game.map_or_else(|| guide_queue_name(o), String::from)))
         .map(|o| match o.game {
             Some(name) => format!(r#"<li><a href="../{}-save-editor/#{}"><span>{}</span><small>{}</small></a></li>"#, slug(&search_name(name)), o.anchor, esc(o.engine), esc(o.blurb)),
             None => format!(r#"<li><a href="../{}/"><span>{}</span><small>{}</small></a></li>"#, o.slug, esc(o.engine), esc(o.blurb)),
@@ -970,7 +971,7 @@ pub(super) const MORE_QUESTIONS: &str = "More questions, from Windows warnings t
 fn engine_guides_html(skip: &[String]) -> String {
     let items: String = guides::GUIDES
         .iter()
-        .filter(|g| g.game.is_some() || !skip.contains(&guide_queue_name(g)))
+        .filter(|g| !skip.contains(&g.game.map_or_else(|| guide_queue_name(g), String::from)))
         .map(|g| {
             let href = match g.game {
                 Some(name) => format!("{}-save-editor/#{}", slug(&search_name(name)), g.anchor),
@@ -1009,7 +1010,7 @@ pub(super) const FAQ: &[(&str, &str)] = &[
     ("Do I have to upload my save?", "No. The download is a program that runs on your own computer, offline. <a href=\"{0}\">The browser version</a> runs inside the page, also on your computer, and never sends the save anywhere."),
     ("Will the game still load an edited save?", "The editor writes the save back in the game's own format and reads the new file back to check it before anything is replaced. The download also backs up the old file first, so if the game doesn't like a change, restore it from <em>Backups</em>. A game can still trip over a value it never expects, like an item you can't have yet, so change a little at a time."),
     ("Does it work on Steam Deck, Linux and Mac?", "Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games."),
-    ("What can't the browser version do?", "<a href=\"{0}\">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Database saves, Flash saves and some compressed saves (Palworld and Hogwarts Legacy among them) need the download."),
+    ("What can't the browser version do?", "<a href=\"{0}\">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Database saves, Flash saves, some compressed saves (Palworld and Hogwarts Legacy among them) and files over 512 MB need the download."),
     ("Can I use edited saves online?", "Keep them to single-player. In online or multiplayer modes an edited save can break the game's rules or get your account flagged."),
     ("My game isn't listed. Can I still edit it?", "Often, yes. Saves in common formats open as a list of named values. For the rest, value search finds a number you know, like your gold, so you can change it. You can also <a href=\"{1}\">ask for the game</a>."),
     ("Why does Windows warn me about the download?", "The downloads aren't code-signed yet, so Windows doesn't recognise them. Click <em>More info</em>, then <em>Run anyway</em>. To check a download, compare it with <code>SHA256SUMS.txt</code> on the <a href=\"{2}\">releases page</a>, using <code>certutil -hashfile &lt;file&gt; SHA256</code> on Windows, <code>shasum -a 256 &lt;file&gt;</code> on macOS or <code>sha256sum &lt;file&gt;</code> on Linux."),
@@ -1805,7 +1806,7 @@ fn build_site() {
         ("whats-new/".to_string(), "What's New in Universal Save Editor".to_string(), WHATS_NEW_DESC.to_string(), whats_new_body(include_str!("../CHANGELOG.md")), "What's new".to_string()),
     ];
     for g in guides::own_pages().filter(|g| !skip.contains(&guide_queue_name(g))) {
-        feature_pages.push((format!("{}/", g.slug), g.title.to_string(), g.desc.to_string(), guide_page_body(g), format!("{} save editor", g.engine)));
+        feature_pages.push((format!("{}/", g.slug), g.title.to_string(), g.desc.to_string(), guide_page_body(g, &skip), format!("{} save editor", g.engine)));
     }
     for (path, title, desc, body, crumb) in feature_pages {
         let (path, title, crumb) = (path.as_str(), title.as_str(), crumb.as_str());
@@ -2280,7 +2281,7 @@ fn engine_guides_have_short_titles_and_belong_to_pages() {
             None => {
                 assert!(g.title.chars().count() <= 62, "{}: title too long", g.slug);
                 assert!(g.desc.chars().count() <= 160, "{}: description too long", g.slug);
-                assert!(tags_balanced(&guide_page_body(g)), "{}: unbalanced tags", g.slug);
+                assert!(tags_balanced(&guide_page_body(g, &[])), "{}: unbalanced tags", g.slug);
                 assert!(!GAMES.iter().any(|x| slug(&search_name(x.name)) == g.slug.trim_end_matches("-save-editor")), "{}: a game has this page name", g.slug);
             }
         }
