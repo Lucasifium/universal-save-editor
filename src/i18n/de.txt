@@ -58959,3 +58959,45 @@ Therapeutics
 = Heilkunde
 Fate points
 = Schicksalspunkte
+
+# Mount & Blade
+
+sg00.sav and the others from the Native folder. Saves of the first game open here; Warband and With Fire & Sword have screens of their own. Gold, experience, attributes, skills, companions and troops. Close the game first.
+= sg00.sav und die anderen aus dem Ordner Native. Hier öffnen sich Spielstände des ersten Spiels; Warband und With Fire & Sword haben eigene Ansichten. Gold, Erfahrung, Attribute, Fertigkeiten, Gefährten und Truppen. Spiel vorher schließen.
+Game screen: gold, experience, attributes, skills, companions and troops
+= Spielansicht: Gold, Erfahrung, Attribute, Fertigkeiten, Gefährten und Truppen
+
+# The Bureau: XCOM Declassified
+
+An XSave file from the Steam folder. The game keeps one for each mission. Experience and kills. Close the game first.
+= Eine XSave-Datei aus dem Steam-Ordner. Das Spiel legt für jede Mission eine an. Erfahrung und Abschüsse. Spiel vorher schließen.
+Game screen: experience and kills
+= Spielansicht: Erfahrung und Abschüsse
+Field commander
+= Einsatzleiter
+Commando
+= Kommandosoldat
+Recon
+= Aufklärer
+
+# Ghost Master
+
+The .sav file of the slot you play, from SaveGames. Gold plasm and hauntings. Close the game first.
+= Die .sav-Datei deines Spielstands aus SaveGames. Goldplasma und Spukorte. Spiel vorher schließen.
+Game screen: gold plasm and hauntings
+= Spielansicht: Goldplasma und Spukorte
+Gold plasm
+= Goldplasma
+Hauntings
+= Spukorte
+Hauntings finished
+= Abgeschlossene Spukorte
+Haunters
+= Spukgeister
+
+# The Lord of the Rings: The Battle for Middle-earth
+
+A campaign .sav file from the Save folder. Every unit that has fought in your armies is listed. Skirmish saves can't be opened here. Units, levels, experience and kills. Close the game first.
+= Eine Kampagnen-.sav-Datei aus dem Ordner Save. Jede Einheit deiner Armeen, die gekämpft hat, ist aufgeführt. Gefechtsspielstände lassen sich hier nicht öffnen. Einheiten, Stufen, Erfahrung und Abschüsse. Spiel vorher schließen.
+Game screen: units, levels, experience and kills
+= Spielansicht: Einheiten, Stufen, Erfahrung und Abschüsse

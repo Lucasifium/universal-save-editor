@@ -58939,3 +58939,45 @@ Therapeutics
 = 治疗学
 Fate points
 = 命运点数
+
+# Mount & Blade
+
+sg00.sav and the others from the Native folder. Saves of the first game open here; Warband and With Fire & Sword have screens of their own. Gold, experience, attributes, skills, companions and troops. Close the game first.
+= Native 文件夹中的 sg00.sav 等存档。这里打开的是初代游戏的存档；Warband 和 With Fire & Sword 有各自的界面。金币、经验、属性、技能、同伴和部队。请先关闭游戏。
+Game screen: gold, experience, attributes, skills, companions and troops
+= 游戏界面：金币、经验、属性、技能、同伴和部队
+
+# The Bureau: XCOM Declassified
+
+An XSave file from the Steam folder. The game keeps one for each mission. Experience and kills. Close the game first.
+= Steam 文件夹中的 XSave 文件。游戏为每个任务保存一个。经验和击杀数。请先关闭游戏。
+Game screen: experience and kills
+= 游戏界面：经验和击杀数
+Field commander
+= 战地指挥官
+Commando
+= 突击兵
+Recon
+= 侦察兵
+
+# Ghost Master
+
+The .sav file of the slot you play, from SaveGames. Gold plasm and hauntings. Close the game first.
+= SaveGames 中你所用存档位的 .sav 文件。黄金灵质和闹鬼地点。请先关闭游戏。
+Game screen: gold plasm and hauntings
+= 游戏界面：黄金灵质和闹鬼地点
+Gold plasm
+= 黄金灵质
+Hauntings
+= 闹鬼地点
+Hauntings finished
+= 已完成的闹鬼地点
+Haunters
+= 鬼魂
+
+# The Lord of the Rings: The Battle for Middle-earth
+
+A campaign .sav file from the Save folder. Every unit that has fought in your armies is listed. Skirmish saves can't be opened here. Units, levels, experience and kills. Close the game first.
+= Save 文件夹中的战役 .sav 文件。会列出你军队中参加过战斗的每支部队。这里无法打开遭遇战存档。货币、等级、经验和击杀数。请先关闭游戏。
+Game screen: units, levels, experience and kills
+= 游戏界面：货币、等级、经验和击杀数

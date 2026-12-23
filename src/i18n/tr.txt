@@ -58955,3 +58955,45 @@ Therapeutics
 = Tedavi bilimi
 Fate points
 = Kader puanları
+
+# Mount & Blade
+
+sg00.sav and the others from the Native folder. Saves of the first game open here; Warband and With Fire & Sword have screens of their own. Gold, experience, attributes, skills, companions and troops. Close the game first.
+= Native klasöründeki sg00.sav ve diğerleri. İlk oyunun kayıtları burada açılır; Warband ve With Fire & Sword'un kendi ekranları var. Altın, deneyim, nitelikler, yetenekler, yoldaşlar ve birlikler. Önce oyunu kapat.
+Game screen: gold, experience, attributes, skills, companions and troops
+= Oyun ekranı: altın, deneyim, nitelikler, yetenekler, yoldaşlar ve birlikler
+
+# The Bureau: XCOM Declassified
+
+An XSave file from the Steam folder. The game keeps one for each mission. Experience and kills. Close the game first.
+= Steam klasöründeki bir XSave dosyası. Oyun her görev için bir tane tutar. Deneyim ve öldürmeler. Önce oyunu kapat.
+Game screen: experience and kills
+= Oyun ekranı: deneyim ve öldürmeler
+Field commander
+= Saha komutanı
+Commando
+= Komando
+Recon
+= Keşifçi
+
+# Ghost Master
+
+The .sav file of the slot you play, from SaveGames. Gold plasm and hauntings. Close the game first.
+= SaveGames klasöründeki, oynadığın yuvanın .sav dosyası. Altın plazma ve musallat olunan yerler. Önce oyunu kapat.
+Game screen: gold plasm and hauntings
+= Oyun ekranı: altın plazma ve musallat olunan yerler
+Gold plasm
+= Altın plazma
+Hauntings
+= Musallat olunan yerler
+Hauntings finished
+= Tamamlanan yerler
+Haunters
+= Hayaletler
+
+# The Lord of the Rings: The Battle for Middle-earth
+
+A campaign .sav file from the Save folder. Every unit that has fought in your armies is listed. Skirmish saves can't be opened here. Units, levels, experience and kills. Close the game first.
+= Save klasöründeki bir sefer .sav dosyası. Ordularındaki savaşmış her birlik listelenir. Çatışma kayıtları burada açılmaz. Birimler, seviyeler, deneyim ve öldürmeler. Önce oyunu kapat.
+Game screen: units, levels, experience and kills
+= Oyun ekranı: birimler, seviyeler, deneyim ve öldürmeler

@@ -1,0 +1,21 @@
+name = "The Bureau: XCOM Declassified"
+tab = "Agents"
+accent = [60, 110, 140]
+kind = "The Bureau: XCOM Declassified save"
+markers = ["/Agents/1/Experience"]
+subtitle = '''An XSave file from the Steam folder. The game keeps one for each mission. Experience and kills. Close the game first.'''
+tiles = [
+    ["Experience", "/Agents/1/Experience"],
+    ["Level", "/Agents/1/Level"],
+]
+
+[[tables]]
+title = "Agents"
+path = "/Agents"
+name = ["/Name"]
+cols = [
+    ["Class", "/Class"],
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Kills", "/Kills"],
+]

@@ -1110,4 +1110,8 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Tony Hawk's Pro Skater 2", "action"),
     ("F.E.A.R.", "shooter"),
     ("Arcanum: Of Steamworks and Magick Obscura", "rpg"),
+    ("Mount & Blade", "rpg"),
+    ("The Bureau: XCOM Declassified", "shooter"),
+    ("Ghost Master", "strategy"),
+    ("The Lord of the Rings: The Battle for Middle-earth", "strategy"),
 ];

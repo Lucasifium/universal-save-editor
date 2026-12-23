@@ -58953,3 +58953,45 @@ Therapeutics
 = 治療学
 Fate points
 = 運命ポイント
+
+# Mount & Blade
+
+sg00.sav and the others from the Native folder. Saves of the first game open here; Warband and With Fire & Sword have screens of their own. Gold, experience, attributes, skills, companions and troops. Close the game first.
+= Native フォルダーの sg00.sav など。ここで開くのは初代のセーブです。Warband と With Fire & Sword には専用の画面があります。ゴールド、経験値、能力値、スキル、仲間、部隊。先にゲームを閉じてください。
+Game screen: gold, experience, attributes, skills, companions and troops
+= ゲーム画面: ゴールド、経験値、能力値、スキル、仲間、部隊
+
+# The Bureau: XCOM Declassified
+
+An XSave file from the Steam folder. The game keeps one for each mission. Experience and kills. Close the game first.
+= Steam フォルダーの XSave ファイル。ゲームは任務ごとに 1 つ保存します。経験値、キル数。先にゲームを閉じてください。
+Game screen: experience and kills
+= ゲーム画面: 経験値、キル数
+Field commander
+= 現場指揮官
+Commando
+= コマンドー
+Recon
+= 偵察兵
+
+# Ghost Master
+
+The .sav file of the slot you play, from SaveGames. Gold plasm and hauntings. Close the game first.
+= SaveGames にある、プレイ中のスロットの .sav ファイル。ゴールドプラズム、怪奇現象。先にゲームを閉じてください。
+Game screen: gold plasm and hauntings
+= ゲーム画面: ゴールドプラズム、怪奇現象
+Gold plasm
+= ゴールドプラズム
+Hauntings
+= 怪奇現象
+Hauntings finished
+= 完了した怪奇現象
+Haunters
+= 幽霊
+
+# The Lord of the Rings: The Battle for Middle-earth
+
+A campaign .sav file from the Save folder. Every unit that has fought in your armies is listed. Skirmish saves can't be opened here. Units, levels, experience and kills. Close the game first.
+= Save フォルダーにあるキャンペーンの .sav ファイル。戦闘に参加した自軍の全ユニットを表示します。スカーミッシュのセーブは開けません。ユニット、レベル、経験値、キル数。先にゲームを閉じてください。
+Game screen: units, levels, experience and kills
+= ゲーム画面: ユニット、レベル、経験値、キル数

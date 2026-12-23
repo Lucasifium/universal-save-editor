@@ -58940,3 +58940,45 @@ Therapeutics
 = 治療學
 Fate points
 = 命運點數
+
+# Mount & Blade
+
+sg00.sav and the others from the Native folder. Saves of the first game open here; Warband and With Fire & Sword have screens of their own. Gold, experience, attributes, skills, companions and troops. Close the game first.
+= Native 資料夾中的 sg00.sav 等存檔。這裡開啟的是初代遊戲的存檔；Warband 和 With Fire & Sword 有各自的介面。金幣、經驗、屬性、技能、同伴和部隊。請先關閉遊戲。
+Game screen: gold, experience, attributes, skills, companions and troops
+= 遊戲畫面：金幣、經驗、屬性、技能、同伴和部隊
+
+# The Bureau: XCOM Declassified
+
+An XSave file from the Steam folder. The game keeps one for each mission. Experience and kills. Close the game first.
+= Steam 資料夾中的 XSave 檔案。遊戲為每個任務保存一個。經驗和擊殺數。請先關閉遊戲。
+Game screen: experience and kills
+= 遊戲畫面：經驗和擊殺數
+Field commander
+= 戰地指揮官
+Commando
+= 突擊兵
+Recon
+= 偵察兵
+
+# Ghost Master
+
+The .sav file of the slot you play, from SaveGames. Gold plasm and hauntings. Close the game first.
+= SaveGames 中你所用存檔欄位的 .sav 檔案。黃金靈質和鬧鬼地點。請先關閉遊戲。
+Game screen: gold plasm and hauntings
+= 遊戲畫面：黃金靈質和鬧鬼地點
+Gold plasm
+= 黃金靈質
+Hauntings
+= 鬧鬼地點
+Hauntings finished
+= 已完成的鬧鬼地點
+Haunters
+= 鬼魂
+
+# The Lord of the Rings: The Battle for Middle-earth
+
+A campaign .sav file from the Save folder. Every unit that has fought in your armies is listed. Skirmish saves can't be opened here. Units, levels, experience and kills. Close the game first.
+= Save 資料夾中的戰役 .sav 檔案。會列出你軍隊中參加過戰鬥的每支部隊。這裡無法開啟遭遇戰存檔。貨幣、等級、經驗和擊殺數。請先關閉遊戲。
+Game screen: units, levels, experience and kills
+= 遊戲畫面：貨幣、等級、經驗和擊殺數

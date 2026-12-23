@@ -58949,3 +58949,45 @@ Therapeutics
 = 치료학
 Fate points
 = 운명 점수
+
+# Mount & Blade
+
+sg00.sav and the others from the Native folder. Saves of the first game open here; Warband and With Fire & Sword have screens of their own. Gold, experience, attributes, skills, companions and troops. Close the game first.
+= Native 폴더의 sg00.sav 등. 첫 번째 게임의 저장 파일이 여기서 열립니다. Warband와 With Fire & Sword에는 전용 화면이 있습니다. 골드, 경험치, 능력치, 기술, 동료, 병력. 먼저 게임을 종료하세요.
+Game screen: gold, experience, attributes, skills, companions and troops
+= 게임 화면: 골드, 경험치, 능력치, 기술, 동료, 병력
+
+# The Bureau: XCOM Declassified
+
+An XSave file from the Steam folder. The game keeps one for each mission. Experience and kills. Close the game first.
+= Steam 폴더의 XSave 파일입니다. 게임은 임무마다 하나씩 저장합니다. 경험치, 처치 수. 먼저 게임을 종료하세요.
+Game screen: experience and kills
+= 게임 화면: 경험치, 처치 수
+Field commander
+= 현장 지휘관
+Commando
+= 코만도
+Recon
+= 정찰병
+
+# Ghost Master
+
+The .sav file of the slot you play, from SaveGames. Gold plasm and hauntings. Close the game first.
+= SaveGames에 있는, 플레이 중인 슬롯의 .sav 파일입니다. 골드 플라즘, 유령 출몰지. 먼저 게임을 종료하세요.
+Game screen: gold plasm and hauntings
+= 게임 화면: 골드 플라즘, 유령 출몰지
+Gold plasm
+= 골드 플라즘
+Hauntings
+= 유령 출몰지
+Hauntings finished
+= 완료한 출몰지
+Haunters
+= 유령
+
+# The Lord of the Rings: The Battle for Middle-earth
+
+A campaign .sav file from the Save folder. Every unit that has fought in your armies is listed. Skirmish saves can't be opened here. Units, levels, experience and kills. Close the game first.
+= Save 폴더의 캠페인 .sav 파일입니다. 전투에 참가한 아군 부대가 모두 표시됩니다. 스커미시 저장은 열 수 없습니다. 유닛, 레벨, 경험치, 처치 수. 먼저 게임을 종료하세요.
+Game screen: units, levels, experience and kills
+= 게임 화면: 유닛, 레벨, 경험치, 처치 수

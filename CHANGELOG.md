@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- The Lord of the Rings: The Battle for Middle-earth: new screen for the level, experience and kills of your campaign armies.
+- Ghost Master: new screen for gold plasm, open hauntings and scores.
+- The Bureau: XCOM Declassified: new screen for the experience and kills of every agent.
+- Mount & Blade (2008): new screen for gold, experience, attributes, skills, companions and troops.
+- Mount & Blade: Warband: saves with captured lords among the prisoners open.
 - Arcanum: new screen for gold, experience, attributes, skills, magick and technology.
 - F.E.A.R., Extraction Point and Perseus Mandate: new screen for health, armor, slow motion, medkits and ammo.
 - Tony Hawk's Pro Skater 2 (PC): new screen for every pro's cash and stats.

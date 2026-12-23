@@ -58957,3 +58957,45 @@ Therapeutics
 = Terapêutica
 Fate points
 = Pontos de destino
+
+# Mount & Blade
+
+sg00.sav and the others from the Native folder. Saves of the first game open here; Warband and With Fire & Sword have screens of their own. Gold, experience, attributes, skills, companions and troops. Close the game first.
+= sg00.sav e os outros da pasta Native. Aqui abrem os saves do primeiro jogo; Warband e With Fire & Sword têm telas próprias. Ouro, experiência, atributos, habilidades, companheiros e tropas. Feche o jogo antes.
+Game screen: gold, experience, attributes, skills, companions and troops
+= Tela do jogo: ouro, experiência, atributos, habilidades, companheiros e tropas
+
+# The Bureau: XCOM Declassified
+
+An XSave file from the Steam folder. The game keeps one for each mission. Experience and kills. Close the game first.
+= Um arquivo XSave da pasta do Steam. O jogo guarda um por missão. Experiência e abates. Feche o jogo antes.
+Game screen: experience and kills
+= Tela do jogo: experiência e abates
+Field commander
+= Comandante de campo
+Commando
+= Comando
+Recon
+= Batedor
+
+# Ghost Master
+
+The .sav file of the slot you play, from SaveGames. Gold plasm and hauntings. Close the game first.
+= O arquivo .sav do espaço que você joga, em SaveGames. Plasma dourado e assombrações. Feche o jogo antes.
+Game screen: gold plasm and hauntings
+= Tela do jogo: plasma dourado e assombrações
+Gold plasm
+= Plasma dourado
+Hauntings
+= Assombrações
+Hauntings finished
+= Assombrações concluídas
+Haunters
+= Fantasmas
+
+# The Lord of the Rings: The Battle for Middle-earth
+
+A campaign .sav file from the Save folder. Every unit that has fought in your armies is listed. Skirmish saves can't be opened here. Units, levels, experience and kills. Close the game first.
+= Um arquivo .sav de campanha da pasta Save. Cada unidade dos seus exércitos que já lutou aparece na lista. Saves de escaramuça não abrem aqui. Unidades, níveis, experiência e abates. Feche o jogo antes.
+Game screen: units, levels, experience and kills
+= Tela do jogo: unidades, níveis, experiência e abates

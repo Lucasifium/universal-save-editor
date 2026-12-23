@@ -58943,3 +58943,45 @@ Therapeutics
 = Терапия
 Fate points
 = Очки судьбы
+
+# Mount & Blade
+
+sg00.sav and the others from the Native folder. Saves of the first game open here; Warband and With Fire & Sword have screens of their own. Gold, experience, attributes, skills, companions and troops. Close the game first.
+= sg00.sav и другие файлы из папки Native. Здесь открываются сохранения первой игры; у Warband и With Fire & Sword свои экраны. Золото, опыт, характеристики, навыки, спутники и войска. Сначала закройте игру.
+Game screen: gold, experience, attributes, skills, companions and troops
+= Экран игры: золото, опыт, характеристики, навыки, спутники и войска
+
+# The Bureau: XCOM Declassified
+
+An XSave file from the Steam folder. The game keeps one for each mission. Experience and kills. Close the game first.
+= Файл XSave из папки Steam. Игра хранит по одному на каждую миссию. Опыт и убийства. Сначала закройте игру.
+Game screen: experience and kills
+= Экран игры: опыт и убийства
+Field commander
+= Полевой командир
+Commando
+= Коммандос
+Recon
+= Разведчик
+
+# Ghost Master
+
+The .sav file of the slot you play, from SaveGames. Gold plasm and hauntings. Close the game first.
+= Файл .sav вашего слота из папки SaveGames. Золотая плазма и места с призраками. Сначала закройте игру.
+Game screen: gold plasm and hauntings
+= Экран игры: золотая плазма и места с призраками
+Gold plasm
+= Золотая плазма
+Hauntings
+= Места с призраками
+Hauntings finished
+= Пройдено мест
+Haunters
+= Призраки
+
+# The Lord of the Rings: The Battle for Middle-earth
+
+A campaign .sav file from the Save folder. Every unit that has fought in your armies is listed. Skirmish saves can't be opened here. Units, levels, experience and kills. Close the game first.
+= Файл .sav кампании из папки Save. Показан каждый отряд ваших армий, побывавший в бою. Сохранения отдельных сражений здесь не открываются. Единицы, уровни, опыт и убийства. Сначала закройте игру.
+Game screen: units, levels, experience and kills
+= Экран игры: единицы, уровни, опыт и убийства

@@ -58956,3 +58956,45 @@ Therapeutics
 = Terapéutica
 Fate points
 = Puntos de destino
+
+# Mount & Blade
+
+sg00.sav and the others from the Native folder. Saves of the first game open here; Warband and With Fire & Sword have screens of their own. Gold, experience, attributes, skills, companions and troops. Close the game first.
+= sg00.sav y las demás de la carpeta Native. Aquí se abren las partidas del primer juego; Warband y With Fire & Sword tienen sus propias pantallas. Oro, experiencia, atributos, habilidades, compañeros y tropas. Cierra el juego antes.
+Game screen: gold, experience, attributes, skills, companions and troops
+= Pantalla del juego: oro, experiencia, atributos, habilidades, compañeros y tropas
+
+# The Bureau: XCOM Declassified
+
+An XSave file from the Steam folder. The game keeps one for each mission. Experience and kills. Close the game first.
+= Un archivo XSave de la carpeta de Steam. El juego guarda uno por misión. Experiencia y bajas. Cierra el juego antes.
+Game screen: experience and kills
+= Pantalla del juego: experiencia y bajas
+Field commander
+= Comandante de campo
+Commando
+= Comando
+Recon
+= Explorador
+
+# Ghost Master
+
+The .sav file of the slot you play, from SaveGames. Gold plasm and hauntings. Close the game first.
+= El archivo .sav de la ranura con la que juegas, en SaveGames. Plasma dorado y apariciones. Cierra el juego antes.
+Game screen: gold plasm and hauntings
+= Pantalla del juego: plasma dorado y apariciones
+Gold plasm
+= Plasma dorado
+Hauntings
+= Apariciones
+Hauntings finished
+= Apariciones completadas
+Haunters
+= Fantasmas
+
+# The Lord of the Rings: The Battle for Middle-earth
+
+A campaign .sav file from the Save folder. Every unit that has fought in your armies is listed. Skirmish saves can't be opened here. Units, levels, experience and kills. Close the game first.
+= Un archivo .sav de campaña de la carpeta Save. Aparece cada unidad de tus ejércitos que ha combatido. Las partidas de escaramuza no se abren aquí. Unidades, niveles, experiencia y bajas. Cierra el juego antes.
+Game screen: units, levels, experience and kills
+= Pantalla del juego: unidades, niveles, experiencia y bajas

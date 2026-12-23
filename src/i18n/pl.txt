@@ -58946,3 +58946,45 @@ Therapeutics
 = Terapeutyka
 Fate points
 = Punkty losu
+
+# Mount & Blade
+
+sg00.sav and the others from the Native folder. Saves of the first game open here; Warband and With Fire & Sword have screens of their own. Gold, experience, attributes, skills, companions and troops. Close the game first.
+= sg00.sav i pozostałe z folderu Native. Tu otwierają się zapisy pierwszej gry; Warband i With Fire & Sword mają własne ekrany. Złoto, doświadczenie, atrybuty, umiejętności, towarzysze i oddziały. Najpierw zamknij grę.
+Game screen: gold, experience, attributes, skills, companions and troops
+= Ekran gry: złoto, doświadczenie, atrybuty, umiejętności, towarzysze i oddziały
+
+# The Bureau: XCOM Declassified
+
+An XSave file from the Steam folder. The game keeps one for each mission. Experience and kills. Close the game first.
+= Plik XSave z folderu Steam. Gra zapisuje jeden na każdą misję. Doświadczenie i zabójstwa. Najpierw zamknij grę.
+Game screen: experience and kills
+= Ekran gry: doświadczenie i zabójstwa
+Field commander
+= Dowódca polowy
+Commando
+= Komandos
+Recon
+= Zwiadowca
+
+# Ghost Master
+
+The .sav file of the slot you play, from SaveGames. Gold plasm and hauntings. Close the game first.
+= Plik .sav używanego miejsca zapisu z folderu SaveGames. Złota plazma i nawiedzenia. Najpierw zamknij grę.
+Game screen: gold plasm and hauntings
+= Ekran gry: złota plazma i nawiedzenia
+Gold plasm
+= Złota plazma
+Hauntings
+= Nawiedzenia
+Hauntings finished
+= Ukończone nawiedzenia
+Haunters
+= Duchy
+
+# The Lord of the Rings: The Battle for Middle-earth
+
+A campaign .sav file from the Save folder. Every unit that has fought in your armies is listed. Skirmish saves can't be opened here. Units, levels, experience and kills. Close the game first.
+= Plik .sav kampanii z folderu Save. Widać każdą jednostkę twoich armii, która walczyła. Zapisów potyczek nie da się tu otworzyć. Jednostki, poziomy, doświadczenie i zabójstwa. Najpierw zamknij grę.
+Game screen: units, levels, experience and kills
+= Ekran gry: jednostki, poziomy, doświadczenie i zabójstwa

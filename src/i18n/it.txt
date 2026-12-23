@@ -58960,3 +58960,45 @@ Therapeutics
 = Terapeutica
 Fate points
 = Punti fato
+
+# Mount & Blade
+
+sg00.sav and the others from the Native folder. Saves of the first game open here; Warband and With Fire & Sword have screens of their own. Gold, experience, attributes, skills, companions and troops. Close the game first.
+= sg00.sav e gli altri dalla cartella Native. Qui si aprono i salvataggi del primo gioco; Warband e With Fire & Sword hanno schermate proprie. Oro, esperienza, attributi, abilità, compagni e truppe. Chiudi prima il gioco.
+Game screen: gold, experience, attributes, skills, companions and troops
+= Schermata di gioco: oro, esperienza, attributi, abilità, compagni e truppe
+
+# The Bureau: XCOM Declassified
+
+An XSave file from the Steam folder. The game keeps one for each mission. Experience and kills. Close the game first.
+= Un file XSave dalla cartella di Steam. Il gioco ne tiene uno per missione. Esperienza e uccisioni. Chiudi prima il gioco.
+Game screen: experience and kills
+= Schermata di gioco: esperienza e uccisioni
+Field commander
+= Comandante sul campo
+Commando
+= Commando
+Recon
+= Ricognitore
+
+# Ghost Master
+
+The .sav file of the slot you play, from SaveGames. Gold plasm and hauntings. Close the game first.
+= Il file .sav dello slot in uso, in SaveGames. Plasma dorato e infestazioni. Chiudi prima il gioco.
+Game screen: gold plasm and hauntings
+= Schermata di gioco: plasma dorato e infestazioni
+Gold plasm
+= Plasma dorato
+Hauntings
+= Infestazioni
+Hauntings finished
+= Infestazioni completate
+Haunters
+= Spettri
+
+# The Lord of the Rings: The Battle for Middle-earth
+
+A campaign .sav file from the Save folder. Every unit that has fought in your armies is listed. Skirmish saves can't be opened here. Units, levels, experience and kills. Close the game first.
+= Un file .sav della campagna dalla cartella Save. È elencata ogni unità dei tuoi eserciti che ha combattuto. I salvataggi delle schermaglie non si aprono qui. Unità, livelli, esperienza e uccisioni. Chiudi prima il gioco.
+Game screen: units, levels, experience and kills
+= Schermata di gioco: unità, livelli, esperienza e uccisioni
