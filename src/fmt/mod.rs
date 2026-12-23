@@ -11,6 +11,7 @@ pub mod bge;
 pub mod bladerunner;
 pub mod blood;
 pub mod brotato_names;
+pub mod command_conquer;
 pub mod deadpool;
 pub mod duke_forever;
 pub mod dune2;
@@ -38,6 +39,12 @@ pub mod deadcells_names;
 pub mod hxbit;
 pub mod nostalgaia;
 pub mod rogue2_names;
+pub mod starcraft;
+pub mod arrowhead;
+pub mod disney_infinity;
+pub mod hard_reset;
+pub mod mercenaries2;
+pub mod neverend;
 pub mod silenthill4;
 pub mod sin;
 pub mod vampire_names;
@@ -610,6 +617,18 @@ pub mod altar;
 pub mod anno_old;
 pub mod apf;
 pub mod bash_arena;
+pub mod warrior_kings;
+pub mod bitser;
+pub mod afterimage;
+pub mod yuppie;
+pub mod re6;
+pub mod mirror_of_fate;
+pub mod tropico3;
+pub mod warcraft2;
+pub mod republique;
+pub mod dragon_commander;
+pub mod locomotion;
+pub mod lords_of_shadow2;
 pub mod podracer;
 pub mod grimrock2;
 pub mod bloons;
@@ -1194,6 +1213,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         if let Some(t) = re5::parse(d) {
             return Some(t);
         }
+    }
+    if let Some(t) = republique::parse(d) {
+        return Some(t);
     }
     if es2::looks(d) {
         if let Some(t) = es2::parse(d) {
@@ -1966,6 +1988,50 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         }
     }
     if let Some(t) = bash_arena::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = warrior_kings::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = bitser::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = afterimage::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = yuppie::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = re6::parse(d) {
+        return Some(t);
+    }
+    for read in [arrowhead::parse, disney_infinity::parse, hard_reset::parse, mercenaries2::parse, neverend::parse] {
+        if let Some(t) = read(d) {
+            return Some(t);
+        }
+    }
+    if let Some(t) = starcraft::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = command_conquer::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = warcraft2::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = tropico3::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = dragon_commander::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = locomotion::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = mirror_of_fate::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = lords_of_shadow2::parse(d) {
         return Some(t);
     }
     if let Some(t) = podracer::parse(d) {

@@ -1,0 +1,23 @@
+name = "Shenmue III"
+tab = "Ryo"
+accent = [80, 130, 170]
+kind = "Unreal Engine save (S3SaveGame)"
+markers = ["/Money", "/BattleStats/KunFuExp"]
+subtitle = '''Slot<n>.sav (one file per slot) from %LOCALAPPDATA%\Shenmue3\Saved\SaveGames. Money and training experience. Close the game first.'''
+tiles = [
+    ["Money", "/Money"],
+]
+
+[[sections]]
+title = "Ryo"
+rows = [
+    ["Money", "/Money"],
+]
+
+[[sections]]
+title = "Training experience"
+rows = [
+    ["Horse stance", "/BattleStats/KunFuExp/AttributePoints/Maho"],
+    ["One-inch punch", "/BattleStats/KunFuExp/AttributePoints/Sunken"],
+    ["Rooster step", "/BattleStats/KunFuExp/AttributePoints/Keiho"],
+]

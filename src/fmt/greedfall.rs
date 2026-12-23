@@ -10,6 +10,9 @@
 //! and a character's `ExperienceController` holds the experience and attribute levels as
 //! named leaf values. Every value edited here has a fixed size, so nothing moves.
 //! Layout and names found by reading public saves.
+//!
+//! Mars: War Logs, Bound by Flame and The Technomancer are older games on the same engine. The
+//! first two have a header of 160 bytes, and all three keep the experience in `CharacterState`.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -20,8 +23,21 @@ use std::sync::Arc;
 
 pub const KIND: &str = "GreedFall save";
 
+/// The older games, with the last `GameStateClassVersion` each one can have.
+const OLDER: [(u32, &str); 3] = [(17, "Mars: War Logs save"), (25, "Bound by Flame save"), (32, "The Technomancer save")];
+
 const GZ: usize = 168;
-const LEN_AT: usize = 160;
+
+/// Where the gzip stream starts and where its size is, by the version of the header.
+fn layout(d: &[u8]) -> Option<(usize, usize)> {
+    let (gz, len_at) = match d.get(..4)? {
+        [0xab, 0xcd, 0, 7] => (160, 152),
+        [0xab, 0xcd, 0, 9] => (GZ, 156),
+        [0xab, 0xcd, 0, 10] => (GZ, 160),
+        _ => return None,
+    };
+    d.get(gz..gz + 3).is_some_and(|m| m == [0x1f, 0x8b, 8]).then_some((gz, len_at))
+}
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Packed {
@@ -36,23 +52,21 @@ fn be32(d: &[u8], at: usize) -> Option<usize> {
 }
 
 pub fn maybe(d: &[u8]) -> bool {
-    d.len() > GZ + 20 && d.starts_with(&[0xab, 0xcd, 0x00, 0x0a]) && d[GZ..GZ + 3] == [0x1f, 0x8b, 8]
+    layout(d).is_some()
 }
 
 pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
-    if !maybe(d) {
-        return None;
-    }
-    let end = GZ.checked_add(be32(d, LEN_AT)?)?;
+    let (gz, len_at) = layout(d)?;
+    let end = gz.checked_add(be32(d, len_at)?)?;
     if end > d.len() {
         return None;
     }
     let mut inner = Vec::new();
-    GzDecoder::new(&d[GZ..end]).take(1 << 29).read_to_end(&mut inner).ok()?;
+    GzDecoder::new(&d[gz..end]).take(1 << 29).read_to_end(&mut inner).ok()?;
     if !looks(&inner) {
         return None;
     }
-    Some((Packed { head: Arc::new(d[..GZ].to_vec()), tail: Arc::new(d[end..].to_vec()), original: Arc::new(inner.clone()), file: Arc::new(d.to_vec()) }, inner))
+    Some((Packed { head: Arc::new(d[..gz].to_vec()), tail: Arc::new(d[end..].to_vec()), original: Arc::new(inner.clone()), file: Arc::new(d.to_vec()) }, inner))
 }
 
 pub fn close(p: &Packed, data: &[u8]) -> Result<Vec<u8>, String> {
@@ -62,8 +76,9 @@ pub fn close(p: &Packed, data: &[u8]) -> Result<Vec<u8>, String> {
     let mut z = GzEncoder::new(Vec::new(), Compression::default());
     z.write_all(data).map_err(|e| e.to_string())?;
     let gz = z.finish().map_err(|e| e.to_string())?;
+    let len_at = layout(&p.file).ok_or("not a GreedFall save")?.1;
     let mut out = p.head.to_vec();
-    out[LEN_AT..LEN_AT + 4].copy_from_slice(&(gz.len() as u32).to_be_bytes());
+    out[len_at..len_at + 4].copy_from_slice(&(gz.len() as u32).to_be_bytes());
     out.extend(gz);
     out.extend(p.tail.iter());
     Ok(out)
@@ -227,7 +242,7 @@ const ATTRIBUTES: [(&str, &str); 6] = [("UsedStrength", "Strength"), ("UsedEndur
 /// One character's experience, attribute levels and skill points.
 fn character(p: &Pssg, b: &mut Builder, base: &[&str], actor: Node) -> bool {
     for comp in p.kids(actor) {
-        if p.name(comp) != "GAMECOMPONENT" || !p.text(comp, "id").is_some_and(|i| i.starts_with("ExperienceController")) {
+        if p.name(comp) != "GAMECOMPONENT" || !p.text(comp, "id").is_some_and(|i| i.starts_with("ExperienceController") || i.starts_with("CharacterState")) {
             continue;
         }
         let Some(dll) = p.kids(comp).into_iter().find(|k| p.name(*k) == "GAMECOMPONENTDLL") else { continue };
@@ -244,7 +259,9 @@ fn character(p: &Pssg, b: &mut Builder, base: &[&str], actor: Node) -> bool {
             // A 32-bit float holds whole numbers exactly up to here.
             put(b, "Experience", at, if whole { Kind::F32Int } else { Kind::F32 }, 0, 16_777_215);
         }
-        for (field, label) in ATTRIBUTES {
+        // The older games use the same fields for attributes with other names, or not at all.
+        let unused = p.text(comp, "id").is_some_and(|i| i.starts_with("CharacterState"));
+        for (field, label) in ATTRIBUTES.into_iter().filter(|_| !unused) {
             if let Some((at, kind)) = find(field) {
                 put(b, label, at, kind, 0, 5);
             }
@@ -289,6 +306,38 @@ fn inventory(p: &Pssg, actor: Node) -> Vec<(String, usize)> {
     out
 }
 
+/// The ingredients, potions and ammunition of the older games, by a readable name.
+fn supply(id: &str) -> Option<String> {
+    let base = id.split('#').next().unwrap_or(id);
+    let name = match base.strip_prefix("item_").unwrap_or(base) {
+        "potionlife" | "lifepotion" => "Life potion",
+        "potionconc" | "concentrationpotion" => "Concentration potion",
+        "potionmana" => "Mana potion",
+        "ammo" => "Ammunition",
+        "nailammo" => "Nails (ammunition)",
+        "trap" => "Trap",
+        "proximitytrap" => "Proximity trap",
+        "fragbomb" => "Grenade",
+        "ing_scrapmetal" => "Scrap metal",
+        "ing_electro" => "Electronics",
+        "ing_chemical" => "Chemicals",
+        "ing_rawmetal" => "Raw metal",
+        "ing_qualitymetal" => "Quality metal",
+        "ing_magicalmetal" => "Magical metal",
+        "ing_jewel" => "Jewel",
+        "ing_magicaljewel" => "Magical jewel",
+        "ing_magicalbone" => "Magical bone",
+        "ing_magicalleather" => "Magical leather",
+        "ing_magicpowder" => "Magic powder",
+        other => {
+            let name = pretty_item(other.strip_prefix("ing_")?);
+            let digits = name.trim_end_matches(|c: char| c.is_ascii_digit()).len();
+            return Some(if digits < name.len() { format!("{} {}", &name[..digits], &name[digits..]) } else { name });
+        }
+    };
+    Some(name.to_string())
+}
+
 fn items(b: &mut Builder, section: &str, list: &[(String, usize)], hi: i64) {
     let width = list.len().to_string().len().max(2);
     for (i, (id, at)) in list.iter().enumerate() {
@@ -308,6 +357,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let top = p.node(p.first, d.len()).ok_or("no database")?;
     let mut b = Builder::new(d);
     b.big_endian = true;
+    let mut older = None;
     let actors: Vec<Node> = p
         .kids(top)
         .into_iter()
@@ -315,11 +365,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         .flat_map(|l| p.kids(l))
         .collect();
     let id_of = |n: Node| p.text(n, "id").unwrap_or_default();
-    let player = actors.iter().copied().find(|n| id_of(*n).starts_with("pla_hero")).ok_or("no player in this save")?;
+    let player = actors.iter().copied().find(|n| id_of(*n).starts_with("pla_hero") || p.kids(*n).iter().any(|c| p.text(*c, "id").is_some_and(|i| i.starts_with("CharacterState_") && i.contains("(PlayerGameState)")))).ok_or("no player in this save")?;
     let state = actors.iter().copied().find(|n| id_of(*n) == "GameState");
 
     if let Some(g) = state.and_then(|s| p.kids(s).into_iter().find(|k| p.name(*k) == "GAMEACTOR")) {
         let (lv, strings) = leaves(&p, g);
+        let version = lv.iter().find(|l| l.0 == "GameStateClassVersion").and_then(|l| be32(d, l.2));
+        older = version.and_then(|v| OLDER.iter().find(|o| v <= o.0 as usize)).map(|o| o.1);
         if let Some((_, k)) = strings.iter().find(|s| s.0 == "LevelName") {
             if let Some(a) = p.text(*k, "Value") {
                 b.info(&["Party", "Area"], a.trim_end_matches(".sle").to_string());
@@ -333,8 +385,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     let party = state.map(|s| inventory(&p, s)).unwrap_or_default();
-    if let Some((_, at)) = party.iter().find(|(id, _)| id == "item_gold") {
-        b.ranged(&["Party", "Gold"], *at, Kind::I32, 0, i32::MAX as i64);
+    if let Some((_, at)) = party.iter().find(|(id, _)| id.split('#').next() == Some("item_gold")) {
+        // Both games on Mars pay with serum, under the same id.
+        let name = if older.is_some_and(|o| o != OLDER[1].1) { "Serum" } else { "Gold" };
+        b.ranged(&["Party", name], *at, Kind::I32, 0, i32::MAX as i64);
     }
 
     if !character(&p, &mut b, &["Player"], player) {
@@ -343,10 +397,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut used: Vec<String> = vec![];
     for a in &actors {
         let id = id_of(*a);
-        if *a == player || !id.contains("_comp_") {
+        if *a == player || !(id.contains("_comp_") || id.starts_with("npc_com_") && !id.ends_with("_stt")) {
             continue;
         }
-        let base = companion_name(&id);
+        let base = companion_name(&id.replace("npc_com_", "npc_comp_"));
         let mut key = base.clone();
         let mut k = 2;
         while used.contains(&key) {
@@ -356,6 +410,16 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if character(&p, &mut b, &["Companions", &key], *a) {
             used.push(key);
         }
+    }
+    if let Some(kind) = older {
+        let mut seen = vec![];
+        for (id, at) in &party {
+            if let Some(name) = supply(id).filter(|n| !seen.contains(n)) {
+                b.ranged(&["Supplies", &name], *at, Kind::I32, 0, 9_999);
+                seen.push(name);
+            }
+        }
+        return Ok(b.finish(kind, Checksum::None));
     }
     items(&mut b, "Party inventory", &party, 99_999);
     items(&mut b, "Inventory", &inventory(&p, player), 99_999);
@@ -514,6 +578,36 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn the_older_games_open_too() {
+        assert_eq!(supply("item_ing_metal###").as_deref(), Some("Metal"));
+        assert_eq!(supply("ing_leather2###").as_deref(), Some("Leather 2"));
+        assert_eq!(supply("item_potionlife###").as_deref(), Some("Life potion"));
+        assert_eq!(supply("item_que_schbook###"), None);
+        let gz = |d: &[u8]| {
+            let mut z = GzEncoder::new(Vec::new(), Compression::fast());
+            z.write_all(d).unwrap();
+            z.finish().unwrap()
+        };
+        let inner = sample();
+        let packed = gz(&inner);
+        for (version, start, len_at) in [(7, 160, 152), (9, 168, 156)] {
+            let mut f = vec![0u8; start];
+            f[..4].copy_from_slice(&[0xab, 0xcd, 0, version]);
+            f[len_at..len_at + 4].copy_from_slice(&(packed.len() as u32).to_be_bytes());
+            f.extend(&packed);
+            f.extend(b"preview");
+            let (p, got) = open(&f).unwrap();
+            assert_eq!(got, inner);
+            let mut changed = got;
+            let at = changed.len() - 5000;
+            changed[at] ^= 1;
+            let out = close(&p, &changed).unwrap();
+            assert!(out.ends_with(b"preview"));
+            assert_eq!(open(&out).unwrap().1, changed);
+        }
+    }
+
+    #[test]
     fn the_header_and_preview_are_kept() {
         let inner = sample();
         let mut f = vec![0u8; GZ];
@@ -521,7 +615,7 @@ pub(crate) mod tests {
         let mut z = GzEncoder::new(Vec::new(), Compression::fast());
         z.write_all(&inner).unwrap();
         let gz = z.finish().unwrap();
-        f[LEN_AT..LEN_AT + 4].copy_from_slice(&(gz.len() as u32).to_be_bytes());
+        f[160..164].copy_from_slice(&(gz.len() as u32).to_be_bytes());
         f.extend(&gz);
         f.extend([0x1f, 0x8b, 8, 0, 1, 2, 3, 4, 5, 6, 7, 8]);
         let (p, got) = open(&f).unwrap();
@@ -531,7 +625,7 @@ pub(crate) mod tests {
         let at = changed.len() - 5000;
         changed[at] = 1;
         let out = close(&p, &changed).unwrap();
-        assert_eq!(&out[..LEN_AT], &f[..LEN_AT]);
+        assert_eq!(&out[..160], &f[..160]);
         assert!(out.ends_with(&[0x1f, 0x8b, 8, 0, 1, 2, 3, 4, 5, 6, 7, 8]));
         assert_eq!(open(&out).unwrap().1, changed);
         assert!(open(&[0u8; 400]).is_none());
