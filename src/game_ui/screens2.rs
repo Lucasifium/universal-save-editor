@@ -859,7 +859,7 @@ pub fn xcom(ui: &mut Ui, cx: &mut GameCtx) {
         };
         panel(ui, "Storage", |ui| {
             value_rows(ui, cx, "xcom_store", &rows);
-            ui.weak(tr("Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them \u{2014} change one and check it in the game."));
+            ui.weak(tr("Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them; change one and check it in the game."));
         });
     }
 }
@@ -1282,7 +1282,7 @@ pub fn civ6(ui: &mut Ui, cx: &mut GameCtx) {
         if civs.iter().any(|c| cx.get(&format!("{c}/Gold")).is_some()) {
             ui.weak(tr("Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet."));
         } else {
-            ui.weak(tr("Hand a civilisation to a human or the AI, or change whose turn it is \u{2014} for hotseat or play-by-cloud games when someone drops out. Gold, faith, cities and units are in the packed part of the save, which isn't mapped yet."));
+            ui.weak(tr("Hand a civilisation to a human or the AI, or change whose turn it is, for hotseat or play-by-cloud games when someone drops out. Gold, faith, cities and units are in the packed part of the save, which isn't mapped yet."));
         }
     });
     let mods: Vec<String> = match cx.get("/Mods") {
@@ -1291,11 +1291,31 @@ pub fn civ6(ui: &mut Ui, cx: &mut GameCtx) {
     };
     if !mods.is_empty() {
         panel(ui, "Mods and DLC", |ui| {
-            for m in mods {
-                ui.label(m); // i18n-ok: a name or value from the save, or already translated
-            }
+            super::row_columns(ui, 300.0, mods.len(), |ui, range, _| {
+                for m in &mods[range] {
+                    ui.label(without_tags(m)); // i18n-ok: a name or value from the save, or already translated
+                }
+            });
         });
     }
+}
+
+/// A mod's name without the game's colour and icon codes: "[COLOR_GREEN]Marks[ENDCOLOR]" is "Marks".
+fn without_tags(name: &str) -> String {
+    let mut out = String::new();
+    let mut rest = name;
+    while let Some((before, after)) = rest.split_once('[') {
+        out.push_str(before);
+        rest = match after.split_once(']') {
+            Some((tag, after)) if tag.starts_with("COLOR") || tag.starts_with("ICON") || tag == "ENDCOLOR" => after,
+            _ => {
+                out.push('[');
+                after
+            }
+        };
+    }
+    out.push_str(rest);
+    out.split_whitespace().collect::<Vec<_>>().join(" ")
 }
 
 pub fn civ7(ui: &mut Ui, cx: &mut GameCtx) {
@@ -1650,7 +1670,7 @@ pub fn ff7(ui: &mut Ui, cx: &mut GameCtx) {
     let names: Vec<String> = slots
         .iter()
         .map(|s| match cx.text(&format!("{}/Location", join("", s))) {
-            Some(l) if !l.is_empty() => format!("{s} \u{2014} {l}"),
+            Some(l) if !l.is_empty() => format!("{s}: {l}"),
             _ => s.clone(),
         })
         .collect();
@@ -1797,7 +1817,12 @@ pub fn ff7(ui: &mut Ui, cx: &mut GameCtx) {
                     for (n, p) in &shown {
                         ui.label(n.as_str());
                         cx.cell(ui, &format!("{p}/Type"), 150.0);
-                        cx.cell(ui, &format!("{p}/AP"), 100.0);
+                        // An empty place keeps the AP of what was there; it means nothing until a type is picked.
+                        if cx.text(&format!("{p}/Type")).as_deref() == Some("Empty") {
+                            ui.label("");
+                        } else {
+                            cx.cell(ui, &format!("{p}/AP"), 100.0);
+                        }
                         ui.end_row();
                     }
                 });
@@ -2259,7 +2284,7 @@ pub fn witcher3(ui: &mut Ui, cx: &mut GameCtx) {
             ("Total experience".into(), "/Geralt/Experience/Total".into()),
         ]);
         if cx.get("/Geralt/Skill points/Unspent").is_none() {
-            ui.weak(tr("This save has no unspent skill points: the game doesn't store a 0, so there's nothing here to raise \u{2014} earn one in the game first."));
+            ui.weak(tr("This save has no unspent skill points: the game doesn't store a 0, so there's nothing here to raise; earn one in the game first."));
         }
         ui.weak(tr("The game decides the level from the total experience when it loads, so change both together."));
     });
@@ -3076,7 +3101,7 @@ pub fn ffx(ui: &mut Ui, cx: &mut GameCtx) {
                             egui::Grid::new(("ffx_g", &title)).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
                                 ui.label("");
                                 for h in cols {
-                                    ui.strong(h.trim_start_matches("Base ").to_string());
+                                    ui.strong(tr_any(COLS.iter().find(|c| c.eq_ignore_ascii_case(h.trim_start_matches("Base "))).unwrap_or(h)));
                                 }
                                 ui.end_row();
                                 for w in &who {
@@ -3520,6 +3545,8 @@ pub fn death_stranding2(ui: &mut Ui, cx: &mut GameCtx) {
     if names.is_empty() {
         return;
     }
+    let stocks: Vec<String> = names.iter().flat_map(|n| crate::fmt::ds2::MATERIALS.map(|m| join(&join("/Facilities", n), m))).collect();
+    let width = cx.box_width(ui, stocks.iter().map(String::as_str)).max(72.0);
     panel(ui, "Facility material stocks", |ui| {
         egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ds2_s").show_locked(ui, |ui| {
             egui::Grid::new("ds2_g").striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
@@ -3534,7 +3561,7 @@ pub fn death_stranding2(ui: &mut Ui, cx: &mut GameCtx) {
                     ui.label(n); // i18n-ok: a name or value from the save, or already translated
                     cx.compact(ui, &join(&p, "Connection level"), 40.0);
                     for m in crate::fmt::ds2::MATERIALS {
-                        cx.compact(ui, &join(&p, m), 72.0);
+                        cx.compact(ui, &join(&p, m), width);
                     }
                     ui.end_row();
                 }
@@ -3543,7 +3570,6 @@ pub fn death_stranding2(ui: &mut Ui, cx: &mut GameCtx) {
         ui.weak(tr("Facilities you have found or connected, with the materials stored at each. Connection level runs 0\u{2013}5."));
         super::crafting::offer(super::Game::DeathStranding2, ui, cx);
     });
-    ui.weak(tr("The save's MD5 is written again when you save."));
 }
 
 // ------------------------------------------------------------------ Death Stranding

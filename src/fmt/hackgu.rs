@@ -136,7 +136,7 @@ mod tests {
         assert!(is_system("BASLUS-21258HACKGU1/BASLUS-21258HACKGU1") && !is_system("BASLUS-21258HACKGU1/data01"));
     }
 
-    /// Public saves (USE_GU_SAVES, comma-separated .psu, .max, .cbs or .psv files): the system file
+    /// Public saves (USE_GU_SAVES, comma-separated single-save files): the system file
     /// already holds the sum of each slot in use, and still does after an edit.
     #[test]
     #[ignore]
@@ -144,8 +144,8 @@ mod tests {
         let mut slots = 0;
         for path in std::env::var("USE_GU_SAVES").unwrap().split(',') {
             let d = std::fs::read(path).unwrap();
-            let Some(c) = crate::fmt::pssave::Container::read(&d) else { continue };
-            let files = c.files(&d).unwrap();
+            let ext = path.rsplit('.').next().unwrap_or("").to_lowercase();
+            let Some((_, files)) = crate::fmt::pssave::open(&d, &ext) else { continue };
             let Some(sys) = files.iter().find(|f| is_system(&f.name)) else { continue };
             for f in &files {
                 let Some(k) = slot_number(&f.name).filter(|_| looks(&f.data)) else { continue };

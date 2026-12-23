@@ -141,7 +141,9 @@ pub enum Layer {
     /// Dragon's Dogma: Dark Arisen: a 32-byte header and one zlib stream of XML in a 512 KB file.
     Ddda,
     /// Prey (2017): RC4 over zlib chunks and an MD5'd XMLCPB header.
-    Prey { header: Arc<Vec<u8>> },
+    Prey(fmt::prey::Packed),
+    /// Lords of the Fallen (2023): zlib chunks behind an Unreal header, CRC-32 at the end.
+    Lotf(fmt::lotf::Packed),
     /// Ace Combat 8: the packed property lists inside the save, with their checksum.
     Ac8(fmt::ac8::Packed),
     /// RollerCoaster Tycoon 2 saved game: the park chunk, scrambled cash, file sum.
@@ -546,7 +548,8 @@ impl Layer {
             Layer::ClickerHeroes => "Clicker Heroes save (base64, deflate)".into(),
             Layer::SizedZlib => "zlib with a size header".into(),
             Layer::SaveZlib => "SAVE header with zlib".into(),
-            Layer::Prey { .. } => "Prey save (RC4, zlib chunks, MD5 written again)".into(),
+            Layer::Prey(_) => "Prey save (RC4, zlib chunks, MD5 written again)".into(),
+            Layer::Lotf(_) => "Lords of the Fallen save (zlib chunks, CRC-32 written again)".into(),
             Layer::Ac8(_) => "Ace Combat 8 packed data (checksum written again)".into(),
             Layer::Sv6(_) => "RollerCoaster Tycoon 2 chunks (run-length packed, file sum written again)".into(),
             Layer::Sv4(_) => "RollerCoaster Tycoon run-length packing".into(),
@@ -664,7 +667,7 @@ impl Layer {
             Layer::Sw5 { .. } => "Samurai Warriors 5 save encryption".into(),
             Layer::Sow { .. } => "Shadow of War save encryption (checksum written again)".into(),
             Layer::DoomEternal { .. } => "DOOM Eternal save encryption".into(),
-            Layer::Kcd(_) => "Kingdom Come: Deliverance save (zlib pieces)".into(),
+            Layer::Kcd(_) => "CryEngine save (zlib pieces)".into(),
             Layer::Citrus { .. } => "Monster Hunter Rise save encryption".into(),
             Layer::RegFile(_) => "Registry values (Unity PlayerPrefs)".into(),
             Layer::Sol { .. } => "Flash shared object (.sol)".into(),
@@ -778,7 +781,7 @@ pub fn same_layers(a: &[Layer], b: &[Layer]) -> bool {
 /// and after a count is set to 0, everything but the entry that is now empty.
 pub fn verified(check: &Content, edited: &Content) -> bool {
     same_data(check, edited)
-        || matches!((check, edited), (Content::Tree(c), Content::Tree(e)) if e.compared_by_values() && e.agrees_with(c) || e.emptied_in(c))
+        || matches!((check, edited), (Content::Tree(c), Content::Tree(e)) if e.compared_by_values() && e.agrees_with(c) || e.emptied_in(c) || e.differs_in_offers(c))
 }
 
 /// Do two decoded contents carry the same data? Used to verify a save before writing it.
@@ -798,7 +801,7 @@ pub fn same_data(a: &Content, b: &Content) -> bool {
 
 /// Is it the same JSON when a whole number may be kept as a decimal one (`1e18` for
 /// 1000000000000000000), as the saves of web games do?
-fn same_json(a: &Value, b: &Value) -> bool {
+pub fn same_json(a: &Value, b: &Value) -> bool {
     match (a, b) {
         (Value::Object(x), Value::Object(y)) => x.len() == y.len() && x.iter().all(|(k, v)| y.get(k).is_some_and(|w| same_json(v, w))),
         (Value::Array(x), Value::Array(y)) => x.len() == y.len() && x.iter().zip(y).all(|(v, w)| same_json(v, w)),
@@ -1492,7 +1495,8 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Ff8Pc(p) => fmt::ff8pc::close(p, &data)?,
         Layer::GreedFall(p) => fmt::greedfall::close(p, &data)?,
         Layer::JediFo(p) => fmt::jedi::close(p, &data)?,
-        Layer::Prey { header } => fmt::prey::close(header, &data)?,
+        Layer::Prey(p) => fmt::prey::close(p, &data)?,
+        Layer::Lotf(p) => fmt::lotf::close(p, &data)?,
         Layer::SizedZlib => {
             let packed = compress(ZlibEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?;
             let mut out = 12u32.to_le_bytes().to_vec();
@@ -2094,10 +2098,13 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         if let Some((p, inner)) = fmt::jedi::open(data) {
             return Some((Layer::JediFo(p), inner));
         }
+        if let Some((p, inner)) = fmt::lotf::open(data) {
+            return Some((Layer::Lotf(p), inner));
+        }
     }
     if data.starts_with(b"CRY3SDK") {
-        if let Some((inner, header)) = fmt::prey::open(data) {
-            return Some((Layer::Prey { header: Arc::new(header) }, inner));
+        if let Some((p, inner)) = fmt::prey::open(data) {
+            return Some((Layer::Prey(p), inner));
         }
     }
     if let Some(padded) = fmt::fromsoft::ptde_pad(data) {
@@ -2222,7 +2229,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
                 None
             } else if info.r2 {
                 Some(tx("Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.").into())
-            } else if info.header.len() < 16 {
+            } else if fmt::satisfactory::header(&info.header).is_none_or(|h| h.map.is_empty()) {
                 Some(tx("Unreal save: unpacked for you and packed again on save.").into())
             } else {
                 Some(tx("Satisfactory save: unpacked for you and packed again on save. Use Value search to find a number you know, then change it.").into())

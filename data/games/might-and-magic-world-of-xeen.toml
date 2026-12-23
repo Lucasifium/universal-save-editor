@@ -1,0 +1,105 @@
+name = "Might and Magic: World of Xeen"
+tab = "Party"
+accent = [130, 70, 60]
+kind = "World of Xeen save"
+markers = ["/Party/Gems in the bank", "/Weapons"]
+subtitle = '''A DARK or XEEN .SAV file from the game's folder, from Clouds of Xeen, Darkside of Xeen or both as World of Xeen. Gold, gems, food, and each character's level, attributes and things. Close the game first.'''
+tiles = [
+    ["Gold", "/Party/Gold"],
+    ["Gems", "/Party/Gems"],
+    ["Food", "/Party/Food"],
+    ["Year", "/Party/Year"],
+]
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Gold", "/Party/Gold"],
+    ["Gems", "/Party/Gems"],
+    ["Gold in the bank", "/Party/Gold in the bank"],
+    ["Gems in the bank", "/Party/Gems in the bank"],
+    ["Food", "/Party/Food"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Class", "/Class"],
+    ["Race", "/Race"],
+    ["Sex", "/Sex"],
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Hit points", "/Hit points"],
+    ["Spell points", "/Spell points"],
+]
+
+[[tables]]
+title = "Attributes"
+path = "/Attributes"
+cols = [
+    ["Might", "/Might"],
+    ["Intellect", "/Intellect"],
+    ["Personality", "/Personality"],
+    ["Endurance", "/Endurance"],
+    ["Speed", "/Speed"],
+    ["Accuracy", "/Accuracy"],
+    ["Luck", "/Luck"],
+]
+
+[[tables]]
+title = "Conditions"
+path = "/Conditions"
+cols = [
+    ["Cursed", "/Cursed"],
+    ["Weak", "/Weak"],
+    ["Poisoned", "/Poisoned"],
+    ["Diseased", "/Diseased"],
+    ["Insane", "/Insane"],
+    ["Paralyzed", "/Paralyzed"],
+    ["Unconscious", "/Unconscious"],
+    ["Dead", "/Dead"],
+    ["Stoned", "/Stoned"],
+    ["Eradicated", "/Eradicated"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [
+    ["Item", "/Item"],
+    ["Quality", "/Quality"],
+    ["Cursed", "/Cursed"],
+    ["Broken", "/Broken"],
+]
+
+[[tables]]
+title = "Armor"
+path = "/Armor"
+cols = [
+    ["Item", "/Item"],
+    ["Quality", "/Quality"],
+    ["Cursed", "/Cursed"],
+    ["Broken", "/Broken"],
+]
+
+[[tables]]
+title = "Accessories"
+path = "/Accessories"
+cols = [
+    ["Item", "/Item"],
+    ["Quality", "/Quality"],
+    ["Cursed", "/Cursed"],
+    ["Broken", "/Broken"],
+]
+
+[[tables]]
+title = "Devices"
+path = "/Devices"
+cols = [
+    ["Item", "/Item"],
+    ["Power", "/Power"],
+    ["Charges", "/Charges"],
+    ["Cursed", "/Cursed"],
+    ["Broken", "/Broken"],
+]

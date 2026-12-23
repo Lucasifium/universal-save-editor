@@ -1,6 +1,6 @@
 # Universal Save Editor
 
-A free save editor and save manager for 1170+ PC games, with no ads or tracking. Download it and it works offline, or use the browser version. It is written in Rust, and nothing you open is uploaded.
+A free save editor and save manager for 1180+ PC games, with no ads or tracking. Download it and it works offline, or use the browser version. It is written in Rust, and nothing you open is uploaded.
 
 [![Latest release](https://img.shields.io/github/v/release/Lucasifium/universal-save-editor)](../../releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Lucasifium/universal-save-editor/total)](../../releases)

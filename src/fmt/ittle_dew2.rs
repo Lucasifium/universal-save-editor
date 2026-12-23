@@ -88,4 +88,10 @@ mod tests {
         assert_eq!(parse(out.as_bytes()).unwrap().view, doc.view);
         assert!(!looks(b"id2\n2\nIttle\n\n{\n  start {\n    level: FluffyFields;\n    door: ;\n  }\n}\n"));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("SAVE", SAVE.as_bytes(), 30);
+    }
 }

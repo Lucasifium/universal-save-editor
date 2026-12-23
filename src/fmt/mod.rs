@@ -542,6 +542,11 @@ pub mod tropico4;
 pub mod two_point;
 pub mod named_records;
 pub mod wrath;
+pub mod cry_binary;
+pub mod saints_row_2022;
+pub mod kena;
+pub mod lotf;
+pub mod ue_tags;
 pub mod spans;
 pub mod hotline2;
 pub mod brutal_legend;
@@ -654,6 +659,13 @@ pub mod sinking_city;
 pub mod terminator_resistance;
 pub mod neversoft;
 pub mod gunslinger;
+pub mod colonization;
+pub mod ev_nova;
+pub mod imperialism2;
+pub mod master_of_magic;
+pub mod simcity2000;
+pub mod tie_fighter;
+pub mod xeen;
 pub mod theme_hospital;
 pub mod true_crime;
 pub mod quake;
@@ -788,6 +800,20 @@ pub mod bl4_serial;
 pub mod x4;
 
 use crate::tree::TreeDoc;
+
+/// Tells whether a file is of one format, and reads it.
+type Format = (fn(&[u8]) -> bool, fn(&[u8]) -> Result<TreeDoc, String>);
+
+/// Strategy games, space sims and role-playing games of the nineties and after.
+const CLASSICS: [Format; 7] = [
+    (colonization::looks, colonization::parse),
+    (ev_nova::looks, ev_nova::parse),
+    (imperialism2::looks, imperialism2::parse),
+    (master_of_magic::looks, master_of_magic::parse),
+    (simcity2000::looks, simcity2000::parse),
+    (tie_fighter::looks, tie_fighter::parse),
+    (xeen::looks, xeen::parse),
+];
 
 /// Binary formats with a recognisable signature (checked before text detection).
 pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
@@ -1669,6 +1695,13 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             }
         }
     }
+    for (looks, parse) in CLASSICS {
+        if looks(d) {
+            if let Ok(t) = parse(d) {
+                return Some(t);
+            }
+        }
+    }
     if psychonauts2::looks(d) {
         if let Ok(t) = psychonauts2::parse(d) {
             return Some(t);
@@ -1885,6 +1918,26 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if named_records::looks(d) {
         if let Ok(t) = named_records::parse(d) {
+            return Some(t);
+        }
+    }
+    if kena::looks(d) {
+        if let Ok(t) = kena::parse(d) {
+            return Some(t);
+        }
+    }
+    if lotf::looks(d) {
+        if let Ok(t) = lotf::parse(d) {
+            return Some(t);
+        }
+    }
+    if saints_row_2022::looks(d) {
+        if let Ok(t) = saints_row_2022::parse(d) {
+            return Some(t);
+        }
+    }
+    if cry_binary::looks(d) {
+        if let Ok(t) = cry_binary::parse(d) {
             return Some(t);
         }
     }
