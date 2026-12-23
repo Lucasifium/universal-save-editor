@@ -1,12 +1,21 @@
 # screen	status	note
 # status: `sample` = a public save of the game was opened on this screen and checked; `none` = no public save found yet.
 .hack	sample	public fixture from the game-tools-collection repository
+.hack//G.U.	sample	public saves from the GameFAQs archive on the Internet Archive
 3D Dot Game Heroes	sample	public fixtures from the game-tools-collection repository
 ActRaiser	sample	public fixtures from the game-tools-collection repository
 Castlevania (Nintendo 64)	sample	public fixtures from the game-tools-collection repository
+Dark Cloud (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
+Devil May Cry 3 (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
 Diddy Kong Racing	sample	public fixtures from the game-tools-collection repository
 Final Fantasy (NES)	sample	public fixtures from the game-tools-collection repository
+God of War (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
+God of War II (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
 Golden Axe Warrior	sample	public fixtures from the game-tools-collection repository
+James Bond 007: Agent Under Fire	sample	public saves from the GameFAQs archive on the Internet Archive
+Konami Krazy Racers	sample	public saves from the GameFAQs archive on the Internet Archive
+Marvel vs. Capcom 2	sample	public saves from the GameFAQs archive on the Internet Archive
+Metal Gear Solid (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
 Muramasa: The Demon Blade	sample	public fixtures from the game-tools-collection repository
 Mystery Dungeon: Explorers of Sky	sample	GameFAQs saves kept by the Internet Archive (item game-faqs-saves-2024-09-05)
 Mystery Dungeon: Explorers of Time and Darkness	sample	GameFAQs saves kept by the Internet Archive (item game-faqs-saves-2024-09-05)
@@ -15,6 +24,10 @@ Phantasy Star	sample	public fixtures from the game-tools-collection repository
 Pokémon Snap	sample	public fixtures from the game-tools-collection repository
 Pokémon Trading Card Game	sample	public fixtures from the game-tools-collection repository
 Quest 64	sample	public fixtures from the game-tools-collection repository
+Rayman 2: The Great Escape	sample	public saves from the GameFAQs archive on the Internet Archive
+Resident Evil 2 (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
+Resident Evil 3: Nemesis (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
+Resident Evil 4 (2005)	sample	public saves from the GameFAQs archive on the Internet Archive
 SevenDays	sample	public player files of game versions 1.0 to 2.x from server backup repositories (file versions 55 and 57)
 9 Kings	sample	public starter save from its author's site
 ASTLIBRA Revision	none	no public save of the current game version found (public saves of an older version open on the older-version screen)
@@ -189,6 +202,7 @@ Final Fantasy Tactics	sample	public fixture from the game-tools-collection repos
 Final Fantasy VI (SNES)	sample	public fixture from the game-tools-collection repository
 Final Fantasy VIII	sample	public fixture from the game-tools-collection repository
 Final Fantasy XII The Zodiac Age	sample	public saves from the Game-Saves repository
+Final Fantasy XII (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
 Final Fantasy XIII	sample	public fixture from the Game-Saves repository
 Fire Emblem: Path of Radiance	sample	public fixtures from the game-tools-collection repository (all regions)
 Food Truck Simulator	sample	public saves from a save-sharing site
@@ -213,6 +227,8 @@ Gran Turismo	sample	public fixture from the game-tools-collection repository
 Grand Theft Auto III	sample	public practice/speedrun save pack
 Grand Theft Auto IV	sample	public 100% save from savegameworld.com (pc-grand-theft-auto-4-savegame-100; older GTA IV 1.0 layout)
 Grand Theft Auto: San Andreas	sample	public saves from a save-sharing site
+Grand Theft Auto: Liberty City Stories	sample	public saves from the GameFAQs archive on the Internet Archive
+Grand Theft Auto: Vice City Stories	sample	public saves from the GameFAQs archive on the Internet Archive
 Grand Theft Auto: Vice City	sample	public saves from a save-sharing site
 Grandia	sample	public fixture from the game-tools-collection repository
 Grandia HD Remaster	sample	public fixture from the Game-Saves repository
@@ -451,6 +467,7 @@ Sons of the Forest: game clock	sample	public fixture from the ZTest repository
 Sons of the Forest: inventory	sample	public fixture from the ZTest repository
 Sons of the Forest: player	sample	public fixture from the ZTest repository
 Sons of the Forest: weather	sample	public weather save files from two GitHub repositories
+SoulCalibur II	sample	public saves from the GameFAQs archive on the Internet Archive
 Space Engineers	sample	public worlds from an LGPL-3.0 test-fixture repository (Sandbox.sbc of modern worlds)
 Space Haven	sample	public sample games from the MIT-licensed Space-Haven-Save-Game-Editor repository (two saves, 1.7 MB each)
 Split Fiction	sample	public saves from savegame.pro
@@ -527,6 +544,8 @@ Thymesia	sample	public 100% save from a save-sharing site
 Timberborn	sample	public settlement files (world.json of two 2021-era settlements, re-zipped) from an open-source repository; no current-version save found
 TitanQuest	sample	public fixture from the tqrespec repository
 Tokyo Xtreme Racer (2025)	sample	public practice/speedrun save pack
+Tomb Raider II	sample	public PC saves from savegame.pro and savegameworld.com
+Tomb Raider II (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
 Tony Hawk's Skateboarding	sample	public fixture from the game-tools-collection repository
 Tooth and Tail	sample	public save from a save-sharing site
 Torchlight III	sample	public save from a save-sharing site
@@ -587,6 +606,7 @@ Xcom2	sample	public saves from a save-sharing site (XCOM 2 and XCOM: Chimera Squ
 Xenoblade Chronicles: Definitive Edition	sample	public main story saves (levels 6 to 53) shared in a public repository
 Xenoblade Chronicles 2	sample	public 100% save from a save game site
 Xenoblade Chronicles 3	sample	public test save (chapter 5, save version 10) from an open-source editor repository
+Xenogears	sample	public saves from the GameFAQs archive on the Internet Archive
 Yakuza 3 Remastered	sample	public fixture from the Game-Saves repository
 Yakuza 4 Remastered	sample	public fixture from the Game-Saves repository
 Yakuza 5 Remastered	sample	public fixture from the Game-Saves repository
@@ -1139,7 +1159,6 @@ Worms 4 Mayhem	sample	public PC saves from savegame.pro and savegameworld.com
 Worms Ultimate Mayhem	sample	public PC saves from savegame.pro and savegameworld.com
 Shrek 2: The Game	sample	public PC saves from savegame.pro and savegameworld.com
 Tomb Raider (1996)	sample	public PC saves from savegame.pro and savegameworld.com
-Tomb Raider II	sample	public PC saves from savegame.pro and savegameworld.com
 Tomb Raider III	sample	public PC saves from savegame.pro and savegameworld.com
 Tomb Raider: The Last Revelation	sample	public PC saves from savegame.pro and savegameworld.com
 Tomb Raider: Chronicles	sample	public PC saves from savegame.pro and savegameworld.com

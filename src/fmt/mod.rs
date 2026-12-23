@@ -371,6 +371,7 @@ pub mod khcom;
 pub mod fe7;
 pub mod fe9;
 pub mod advancewars;
+pub mod cartsave;
 pub mod castlevania;
 pub mod classics;
 pub mod dot_heroes;
@@ -442,6 +443,7 @@ pub mod p3r;
 mod p3r_forms;
 mod p3r_tables;
 pub mod p4g;
+pub mod p4ps2;
 mod p4g_forms;
 mod p4g_tables;
 mod p5s;
@@ -480,12 +482,21 @@ pub mod ff8;
 pub mod ff8pc;
 pub mod fft;
 pub mod re1;
+pub mod dmc3;
+pub mod re23;
+pub mod xenogears;
+pub mod gow_ps2;
+pub mod dark_cloud;
+pub mod mgs1;
+pub mod re4;
 pub mod thps;
 pub mod silenthill;
 pub mod tekken;
 pub mod dmcps2;
 pub mod kagero;
 pub mod dothack;
+pub mod hackgu;
+pub mod layouts;
 pub mod dq8;
 pub mod bouncer;
 pub mod doa2;
@@ -808,6 +819,7 @@ pub mod nier;
 pub mod dbpf;
 pub mod pvz;
 pub mod gta3;
+pub mod gtastories;
 pub mod gtade;
 pub mod gtasa;
 pub mod gta4;
@@ -1066,6 +1078,16 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if let Some(l) = layouts::LAYOUTS.iter().find(|l| l.looks(d)) {
+        if let Ok(t) = l.parse(d) {
+            return Some(t);
+        }
+    }
+    if hackgu::looks(d) {
+        if let Ok(t) = hackgu::parse(d) {
+            return Some(t);
+        }
+    }
     if dothack::looks(d) {
         if let Ok(t) = dothack::parse(d) {
             return Some(t);
@@ -1098,6 +1120,46 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if crash::looks(d) {
         if let Ok(t) = crash::parse(d) {
+            return Some(t);
+        }
+    }
+    if dmc3::looks(d) {
+        if let Ok(t) = dmc3::parse(d) {
+            return Some(t);
+        }
+    }
+    if dark_cloud::looks_like(d) {
+        if let Ok(t) = dark_cloud::parse(d) {
+            return Some(t);
+        }
+    }
+    if gow_ps2::looks_like(d) {
+        if let Ok(t) = gow_ps2::parse(d) {
+            return Some(t);
+        }
+    }
+    if re4::looks(d) {
+        if let Ok(t) = re4::parse(d) {
+            return Some(t);
+        }
+    }
+    if mgs1::looks_like(d) {
+        if let Ok(t) = mgs1::parse(d) {
+            return Some(t);
+        }
+    }
+    if xenogears::looks_like(d) {
+        if let Ok(t) = xenogears::parse(d) {
+            return Some(t);
+        }
+    }
+    if re23::looks_2(d) {
+        if let Ok(t) = re23::parse_2(d) {
+            return Some(t);
+        }
+    }
+    if re23::looks_3(d) {
+        if let Ok(t) = re23::parse_3(d) {
             return Some(t);
         }
     }
@@ -2523,6 +2585,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if p4ps2::looks(d) {
+        if let Ok(t) = p4ps2::parse(d) {
+            return Some(t);
+        }
+    }
     if p4g::looks(d) {
         if let Ok(t) = p4g::parse(d) {
             return Some(t);
@@ -2665,6 +2732,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if gta4::looks(d) {
         if let Ok(t) = gta4::parse(d) {
+            return Some(t);
+        }
+    }
+    if gtastories::looks(d) {
+        if let Ok(t) = gtastories::parse(d) {
             return Some(t);
         }
     }

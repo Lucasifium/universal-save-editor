@@ -582,7 +582,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "Kenshi save" => Game::Kenshi,
         "Kenshi squad" => Game::KenshiSquad,
         "Persona 3 Reload save" => Game::P3r,
-        "Persona 4 Golden save" => Game::P4g,
+        "Persona 4 Golden save" | crate::fmt::p4ps2::KIND => Game::P4g,
         "Final Fantasy X-2 save" => Game::Ffx2,
         "Persona 5 Royal save" => Game::P5r,
         "Persona 5 Strikers save" => Game::P5s,

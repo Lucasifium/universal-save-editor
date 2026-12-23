@@ -13,26 +13,26 @@
 use super::fields::{Builder, Checksum, Kind};
 use super::p4g_forms::FORMS;
 use super::p4g_tables::{ITEMS, PERSONAS, SKILLS};
-use super::persona::{self, by_id, Kinds, MAX_EXP};
+use super::persona::{self, by_id, Form, Kinds, MAX_EXP};
 use crate::tree::TreeDoc;
 use std::collections::HashSet;
 
 const INVENTORY: usize = 136;
 const SLOTS: usize = 2700;
-const PERSONA_SIZE: usize = 48;
-const STOCK: usize = 12;
+pub(super) const PERSONA_SIZE: usize = 48;
+pub(super) const STOCK: usize = 12;
 /// The party's Personas, in the order of `PARTY`.
 const PARTY_PERSONAS: usize = 3500;
 const PARTY_SIZE: usize = 132;
 /// Where HP is, for the protagonist and each member after them; SP follows.
 const HP: usize = 3292;
-const PARTY: [&str; 7] = ["Yosuke", "Chie", "Yukiko", "Rise", "Kanji", "Naoto", "Teddie"];
+pub(super) const PARTY: [&str; 7] = ["Yosuke", "Chie", "Yukiko", "Rise", "Kanji", "Naoto", "Teddie"];
 const COMPENDIUM: usize = 9688;
 const LINKS: usize = 6512;
 const LINK_SLOTS: usize = 23;
 /// Who each Social Link number is; `false` = the story raises the rank (shown, not changed).
 /// The romantic and the friendly version of a link have a number each.
-const LINK_NAMES: [(u8, &str, bool); 34] = [
+pub(super) const LINK_NAMES: [(u8, &str, bool); 34] = [
     (1, "Investigation Team (Fool)", false),
     (2, "Nanako (Justice)", true),
     (3, "Rise (Lovers)", true),
@@ -71,7 +71,7 @@ const LINK_NAMES: [(u8, &str, bool); 34] = [
 
 /// The experience a carried Persona's level starts at: the sample saves' compendium has 111
 /// Personas still at the level they start with, from 2 to 69, and all agree.
-fn persona_exp(level: i64) -> i64 {
+pub(super) fn persona_exp(level: i64) -> i64 {
     if level < 2 { 0 } else { level * level * level * (51_800 - 266 * level) / 10_000 + 10 }
 }
 
@@ -80,11 +80,11 @@ fn party_exp(level: i64) -> i64 {
     if level < 2 { 0 } else { level * level * level * 196 / 100 + 14 }
 }
 
-fn u16_at(d: &[u8], at: usize) -> u16 {
+pub(super) fn u16_at(d: &[u8], at: usize) -> u16 {
     d.get(at..at + 2).map_or(0, |b| u16::from_le_bytes([b[0], b[1]]))
 }
 
-fn persona_name(id: u16) -> Option<&'static str> {
+pub(super) fn persona_name(id: u16) -> Option<&'static str> {
     PERSONAS.get(usize::from(id)).copied().filter(|n| !n.is_empty())
 }
 
@@ -104,17 +104,21 @@ pub fn looks(d: &[u8]) -> bool {
     n > 0 && ends && (1..=99).contains(&level) && d[SLOTS] == 1 && (1..=PERSONAS.len() as u16).contains(&u16_at(d, SLOTS + 2))
 }
 
-/// Completes the Personas that were added (`touched`: where values were written): a slot is
-/// marked as in use, and a new compendium entry gets its data.
 fn settle(d: &mut Vec<u8>, touched: &[usize]) {
+    settle_at(d, touched, SLOTS, COMPENDIUM - PERSONA_SIZE, FORMS);
+}
+
+/// Completes the Personas that were added (`touched`: where values were written): a slot is
+/// marked as in use, and a new compendium entry (one per Persona id from `compendium`) gets its data.
+pub(super) fn settle_at(d: &mut [u8], touched: &[usize], slots: usize, compendium: usize, forms: &'static [Form]) {
     for slot in 0..STOCK {
-        let at = SLOTS + PERSONA_SIZE * slot;
+        let at = slots + PERSONA_SIZE * slot;
         if touched.contains(&(at + 2)) && u16_at(d, at + 2) != 0 {
             d[at] |= 1;
         }
     }
-    for f in FORMS {
-        let at = COMPENDIUM + PERSONA_SIZE * (usize::from(f.id) - 1);
+    for f in forms {
+        let at = compendium + PERSONA_SIZE * usize::from(f.id);
         if touched.contains(&at) && d[at] & 1 == 1 && u16_at(d, at + 2) == 0 {
             persona::write_form(&mut d[at..at + PERSONA_SIZE], f, persona_exp);
         }

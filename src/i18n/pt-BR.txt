@@ -5060,8 +5060,6 @@ Hero levels
 user_1.dat from Steam\\userdata\\<your id>\\1217060\\remote. Soul Essence and the level of each hero you have unlocked. Close the game first.
 = user_1.dat · Steam\userdata\<your id>\1217060\remote. Essência de Alma e o nível de cada herói desbloqueado. Feche o jogo antes.
 
-# data/games/gunfire-reborn.toml
-
 Game screen: Soul Essence and the level of each hero you have unlocked
 = Tela do jogo: Essência de Alma e o nível de cada herói desbloqueado
 
@@ -5152,8 +5150,6 @@ Unlock all squads
 Unlock all pilots
 = Desbloquear todos os pilotos
 
-# src/game_ui/into_the_breach.rs
-
 Game screen: the squads and pilots you have and the totals the game keeps; in a run's save, the Power Grid, Reputation, Reactor Cores, difficulty, your pilots' levels and skills, and the weapons in storage
 = Tela do jogo: os esquadrões e pilotos que você tem e os totais do jogo; no save da partida em andamento, a rede elétrica, a reputação, os núcleos de reator, a dificuldade, os níveis e habilidades dos pilotos e as armas no depósito
 
@@ -5162,8 +5158,6 @@ profile.lua from Documents\\My Games\\Into the Breach\\profile_<name>. The squad
 
 saveData.lua from Documents\\My Games\\Into the Breach\\profile_<name>, while a run is going. The Power Grid, Reputation, Reactor Cores, pilots and stored weapons. Close the game first.
 = saveData.lua de Documents\My Games\Into the Breach\profile_<nome>, durante uma partida. Rede elétrica, reputação, núcleos de reator, pilotos e armas no depósito. Feche o jogo antes.
-
-# src/game_ui/into_the_breach.rs
 
 Power Grid
 = Rede elétrica
@@ -5363,8 +5357,6 @@ SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGam
 Tick something and save; Umbra has it from then on. Only what you don't have yet is listed.
 = Marque algo e salve; Umbra passa a ter. Só aparece o que você ainda não tem.
 
-# src/fmt/gvas_add.rs
-
 Equipped sword
 = Espada equipada
 
@@ -5385,8 +5377,6 @@ Ghostrunner.sav from %LOCALAPPDATA%\\Ghostrunner\\Saved\\SaveGames\\<Steam id> (
 Find an item
 = Procurar um item
 
-# src/game_ui/momodora.rs
-
 Game screen: munny, health, and the active and passive items by name
 = Tela do jogo: munny, vida e os itens ativos e passivos por nome
 
@@ -5404,8 +5394,6 @@ Only items you have are listed. What you take off goes back to your items.
 
 Key items are left out. An equipped item can't be unticked here.
 = Itens-chave ficam de fora. Um item equipado não pode ser desmarcado aqui.
-
-# src/games.rs
 
 Game screen: money, experience, upgrades, items and gear, and orbs, spells, rings, relics and familiars to add
 = Tela do jogo: dinheiro, experiência, melhorias, itens e equipamentos, e orbes, feitiços, anéis, relíquias e familiares para adicionar
@@ -5541,8 +5529,6 @@ GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryF
 Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock
 = Tela do jogo: gemas do caos, tempo de jogo, os trajes e todos os arcanos, assinaturas e relíquias para desbloquear
 
-# src/games.rs
-
 Game screen: silver, gold, shop upgrades, every character's XP and runs, and unlocks for characters, weapons, tomes, items and skins, plus the totals in stats.json. Saves up to version 1.0.17
 = Tela do jogo: prata, ouro, melhorias da loja, XP e partidas de cada personagem, e desbloqueios de personagens, armas, tomos, itens e visuais, além dos totais de stats.json. Saves até a versão 1.0.17
 
@@ -5574,8 +5560,6 @@ A .tunic file from AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. The ga
 
 Game screen: money, flasks, berries, bombs, keys and offerings, every weapon and tool, the cards and how many you can wear, upgrade levels, hero relics, golden trophies and the pages of the manual
 = Tela do jogo: dinheiro, frascos, frutas, bombas, chaves e oferendas, todas as armas e ferramentas, as cartas e quantas você pode usar, níveis de melhoria, relíquias do herói, troféus dourados e as páginas do manual
-
-# src/games.rs
 
 Game screen: gearbits, keys, medkits, grenades and health, the guns you own, hold and have upgraded, every cloak, sword and companion, the skills from the shops, and the modules, monoliths and warp points of each area
 = Tela do jogo: gearbits, chaves, kits médicos, granadas e vida, as armas que você tem, usa e melhorou, cada capa, espada e companheiro, as habilidades das lojas e os módulos, monólitos e pontos de teletransporte de cada área
@@ -5744,8 +5728,6 @@ Raises every trade item you already have to 99, in the save slot picked below.
 Every trade item you have is at 99 already.
 = Todos os itens de troca que você tem já estão em 99.
 
-# src/game_ui/schedule1.rs
-
 Packaging
 = Embalagem
 
@@ -5832,8 +5814,6 @@ Game screens for the save's own files: the cash and items you carry, storage rac
 
 Money.json, Rank.json, Inventory.json, Products.json, NPCs.json, … (open one file at a time)
 = Money.json, Rank.json, Inventory.json, Products.json, NPCs.json, … (abra um arquivo por vez)
-
-# src/games.rs
 
 Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count, unlocked shells, weapons and seals, and weapon and tarstone levels
 = Tela do jogo: Gold, Gloom e Glimpses, seus totais, a quantidade de cada item, cascas, armas e selos desbloqueados, e os níveis de armas e pedras de alcatrão
@@ -7264,7 +7244,6 @@ This character hasn't been played yet, so it has no inventory.
 
 {0} free slots
 = {0} espaços livres
-# data/games, indies 5
 
 <id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, realistic driving and the trips of each bus. Close the game first.
 = <id>.company.sav (um arquivo por slot) de AppData\Local\BusSimulator18\Saved\SaveGames. Dinheiro, direção realista e as viagens de cada ônibus. Feche o jogo primeiro.
@@ -9405,15 +9384,11 @@ Game screen: geo, masks, notches, Pale Ore, every charm and ability, spells, map
 Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, every tool and silk skill, items, maps, stations and the Hunter's Journal. Has a Max crafting materials button
 = Tela do jogo: rosários, fragmentos de casca, máscaras, seda, agulha, habilidades, brasões, todas as ferramentas e habilidades de seda, itens, mapas, estações e o Diário do Caçador. Com o botão "Materiais de criação no máximo"
 
-# src/game_ui/re_box.rs
-
 Add to the item box
 = Adicionar ao baú
 
 Pick an item
 = Escolha um item
-
-# src/games.rs
 
 Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, bales from items.xml, and difficulty, game rules and play time from careerSavegame.xml
 = Tela do jogo: dinheiro e empréstimo de farms.xml, suas máquinas de vehicles.xml, as terras de farmland.xml, os animais e o estoque de placeables.xml, os fardos de items.xml, e a dificuldade, as regras e o tempo de jogo de careerSavegame.xml
@@ -9633,7 +9608,6 @@ Game screen: health, food, water and oxygen, battery charge, the inventory with 
 
 Game screen: health, food, water and oxygen, battery charge and the game mode
 = Tela do jogo: vida, comida, água e oxigênio, carga das baterias e o modo de jogo
-# src/game_ui/darkest.rs
 
 A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
 = Um berloque adicionado aqui é novo; a propriedade mantém os dela. Alguns só podem ser usados por uma classe.
@@ -10197,8 +10171,6 @@ Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (
 Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
 = Save do Civilization VII: descompactado para você e compactado de novo ao salvar. O ouro e a influência de cada civilização estão na tela do jogo; qualquer outro número pode ser achado com a busca de valores.
 
-# src/games.rs
-
 Game screen: every civilization's gold and influence, with its leader, who plays it, the turn, age, speed and map size. The packed game data is packed again on save
 = Tela do jogo: ouro e influência de cada civilização, com seu líder, quem joga, o turno, a era, a velocidade e o tamanho do mapa. Os dados compactados são compactados de novo ao salvar
 
@@ -10663,7 +10635,6 @@ Researched technologies: {0}
 
 Manpower counts thousands. Stability runs from 0 to 100.
 = A mão de obra é contada em milhares. A estabilidade vai de 0 a 100.
-# src/game_ui/isaac.rs, src/games.rs
 
 Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance
 = Tela do jogo: fichas de Eden, sequências de vitórias, mortes e os outros contadores, todas as conquistas, itens vistos e desafios pelo nome, e as marcas de conclusão de cada personagem, para Rebirth, Afterbirth, Afterbirth+ e Repentance
@@ -11353,8 +11324,6 @@ Angler quests completed
 Golf score
 = Pontuação de golfe
 
-# src/games.rs
-
 Game screen: gold, Qi Gems, health, energy, skills, professions, friendships and farm details. Put items in the backpack by name (version 1.6), fill crafting materials to 999, and change recipes, collections, Community Center bundles and mail flags. The load menu's summary file (SaveGameInfo) follows your edits.
 = Tela do jogo: ouro, gemas Qi, vida, energia, habilidades, profissões, amizades e detalhes da fazenda. Coloque itens na mochila pelo nome (versão 1.6), encha os materiais de criação até 999 e mude receitas, coleções, conjuntos do centro comunitário e marcas de correio. O arquivo de resumo do menu de carregamento (SaveGameInfo) acompanha suas edições.
 
@@ -11433,8 +11402,6 @@ Plated
 
 Powered
 = Potencializada
-
-# src/game_ui/simple/specs/part_02.rs
 
 A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
 = Um .sav em %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher (o primeiro jogo). Os newbucks da tela de carregamento mudam com os seus. O jogo corta a energia acima do seu máximo. Escolha o item de um espaço pelo nome e depois defina a quantidade. Escolha "Empty slot" para esvaziar um. O jogo pode cortar quantidades maiores que o seu tanque. No mercado de plorts, 0 paga o preço cheio.
@@ -16968,12 +16935,6 @@ GMP
 GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing.
 = O GMP é limitado a 99.999.999 no jogo. Feche o jogo e desative o Steam Cloud para ele antes de editar.
 
-GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
-= GTA3sf*.b. O dinheiro é guardado em dois lugares; saúde, armadura e as armas carregadas com a munição podem ser definidas.
-
-GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
-= GTAVCsf*.b. O dinheiro é guardado em dois lugares; saúde, armadura e as armas carregadas com a munição podem ser definidas.
-
 Gadgets (count)
 = Gadgets (quantidade)
 
@@ -18122,8 +18083,6 @@ Month
 Year
 = Ano
 
-# src/game_ui/simple/specs_more.rs
-
 A slot_N_steam.json save. Each hero's experience and whether the hero is unlocked, and the gems, stars, food and fame of a run in progress.
 = Um jogo salvo slot_N_steam.json. A experiência de cada herói e se ele está desbloqueado, e as gemas, estrelas, comida e fama de uma partida em andamento.
 
@@ -19152,9 +19111,6 @@ Permanent upgrades
 
 Persona 3 Reload
 = Persona 3 Reload
-
-Persona 4 Golden
-= Persona 4 Golden
 
 Persona 5 Royal
 = Persona 5 Royal
@@ -26395,8 +26351,6 @@ Slot 11: general
 Slot 11: inventory
 = Slot 11: inventário
 
-# src/game_ui/simple/specs_more.rs
-
 roster.xml from Documents\\KillHouseGames\\DoorKickers. The squad's experience and each trooper's experience, kills and mission results. doctrine.xml and unlocked.xml have their own small screens.
 = roster.xml de Documents\KillHouseGames\DoorKickers. A experiência do esquadrão e a experiência, as baixas e os resultados de missão de cada soldado. doctrine.xml e unlocked.xml têm suas próprias telas pequenas.
 
@@ -26562,8 +26516,6 @@ Total money earned
 Orders finished
 = Pedidos concluídos
 
-# src/game_ui/simple/specs_more.rs
-
 save0.bin (a gzip file with JSON inside, opened and packed again) from AppData\\LocalLow\\Robotality\\Pathway or its Local folder. The expedition's cash, fuel, ammunition, supplies and the day. Close the game before editing.
 = save0.bin (um arquivo gzip com JSON dentro, aberto e empacotado de novo) de AppData\LocalLow\Robotality\Pathway ou da pasta Local dele. O dinheiro, o combustível, a munição, os suprimentos e o dia da expedição. Feche o jogo antes de editar.
 
@@ -26705,15 +26657,11 @@ Active rod
 Gear
 = Equipamento
 
-# src/game_ui/simple/specs_more.rs
-
 PlayerSave<N>.sav from %LOCALAPPDATA%\\Thymesia\\Saved\\SaveGames. The experience, the number of healing potions, the play time and a table of the carried items with their quantities. Close the game before editing.
 = PlayerSave<N>.sav de %LOCALAPPDATA%\Thymesia\Saved\SaveGames. A experiência, o número de poções de cura, o tempo de jogo e uma tabela dos itens carregados com suas quantidades. Feche o jogo antes de editar.
 
 Healing potions
 = Poções de cura
-
-# src/game_ui/simple/specs_more.rs
 
 Hour
 = Hora
@@ -31980,8 +31928,6 @@ events
 
 shine sprites
 = Shine Sprites
-
-# src/game_ui/simple/specs_more.rs
 
 A .sav from Documents\\NeocoreGames\\KA_KT\\Users\\<Steam id>\\Save (the container is opened and packed again). Gold, relic dust, soul, spire shards and every hero's level, experience and skill points. Close the game before editing.
 = Um .sav de Documents\NeocoreGames\KA_KT\Users\<Steam id>\Save (o contêiner é aberto e empacotado de novo). Ouro, pó de relíquia, alma, fragmentos da torre e o nível, a experiência e os pontos de habilidade de cada herói. Feche o jogo antes de editar.
@@ -37884,9 +37830,6 @@ The decrypted save from Checkpoint, JKSM or GodMode9, or Citra's sdmc folder
 
 The emulator's memory card folder: DuckStation keeps shared_card_1.mcd in Documents\\DuckStation\\memcards, ePSXe keeps its cards in memcards\\ in its install folder. A single save exported as .mcs, .psx or .psv opens too
 = A pasta de cartões de memória do emulador: o DuckStation guarda shared_card_1.mcd em Documents\DuckStation\memcards, o ePSXe guarda seus cartões em memcards\ na pasta de instalação. Um único save exportado como .mcs, .psx ou .psv também abre
-
-The emulator's memory card folder: PCSX2 keeps its cards in Documents\\PCSX2\\memcards. A single save exported as .psu or .psv opens too
-= A pasta de cartões de memória do emulador: o PCSX2 guarda seus cartões em Documents\PCSX2\memcards. Um único save exportado como .psu ou .psv também abre
 
 The emulator's save folder: Project64 keeps <ROM name>.eep in Save\\, Mupen64Plus and RetroArch next to their data (RetroArch: saves\\)
 = A pasta de saves do emulador: o Project64 guarda <ROM name>.eep em Save\, o Mupen64Plus e o RetroArch ao lado dos seus dados (RetroArch: saves\)
@@ -47174,8 +47117,6 @@ Personas
 The count of each item you can carry, from 0 to 99. Key items are left out.
 = A quantidade de cada item que você pode carregar, de 0 a 99. Itens-chave ficam de fora.
 
-# src/game_ui/stellaris.rs
-
 A megastructure stands on this body, so its class stays.
 = Há uma megaestrutura neste corpo, então a classe dele não muda.
 
@@ -47248,8 +47189,6 @@ Add this body to the system
 {0} deposits
 = {0} depósitos
 
-# src/game_ui/stellaris.rs
-
 Add a deposit
 = Adicionar um depósito
 
@@ -47271,12 +47210,8 @@ New: {0}
 Type a new name; it is kept when you leave the field.
 = Digite um novo nome; ele é mantido quando você sai do campo.
 
-# src/game_ui/stellaris.rs
-
 Body:
 = Corpo:
-
-# src/game_ui/stellaris.rs
 
 Zoom out
 = Afastar
@@ -47295,8 +47230,6 @@ Cut when you save
 
 Keep this hyperlane
 = Manter esta hiper-rota
-
-# src/game_ui/stellaris.rs
 
 Body {0}
 = Corpo {0}
@@ -47327,8 +47260,6 @@ A colony is offered planet features only: resource deposits are mined from orbit
 
 Resource deposits are mined from orbit; planet features work once the body is colonised.
 = Depósitos de recursos são extraídos da órbita; características planetárias funcionam quando o corpo é colonizado.
-
-# src/game_ui/stellaris.rs
 
 Click where the new system goes
 = Clique onde o novo sistema vai ficar
@@ -47362,8 +47293,6 @@ A new system is written with its star when you save; open the save again to add 
 
 New systems
 = Novos sistemas
-
-# src/game_ui/stellaris.rs
 
 ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine.
 = ArchiveSaveFile.<n>.sav de b1\Saved\SaveGames\<ID da Steam>. Vontade, centelhas, nível, experiência, tempo de jogo, quantidades de itens e os espíritos, curiosidades, cabaças e vasos que você ainda não tem; a soma de verificação do arquivo é reescrita ao salvar. Feche o jogo antes e guarde o backup. Subir o nível não adiciona centelhas nem experiência. A reserva de uma pílula repõe a quantidade quando você descansa num santuário.
@@ -47461,8 +47390,6 @@ Weapon skins
 
 Weapon trinkets
 = Berloques de arma
-
-# src/game_ui/stellaris.rs
 
 Starting ruler
 = Governante inicial
@@ -47820,9 +47747,6 @@ It is signed again for the PS3 when you save.
 
 PlayStation 2 memory card: Tools › Open another file in this archive lists every file in every save folder. The card's ECC is written again on save; each game checks its own data its own way, so test the edit in the emulator.
 = Cartão de memória de PlayStation 2: Ferramentas › Abrir outro arquivo deste pacote lista cada arquivo de cada pasta de save. O ECC do cartão é reescrito ao salvar; cada jogo confere seus dados do seu jeito, então teste a edição no emulador.
-
-PlayStation memory card: the first save is open; Tools › Open another file in this archive lists the others. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
-= Cartão de memória de PlayStation: o primeiro save está aberto; Ferramentas › Abrir outro arquivo deste pacote lista os outros. Cada jogo confere seus dados do seu jeito, então use a busca de valores e teste a edição no emulador.
 
 Kingdom Hearts III save: decrypted for you; its CRC and MD5 are worked out again and it is encrypted again on save.
 = Save de Kingdom Hearts III: descriptografado para você; seu CRC e seu MD5 são recalculados e ele é criptografado de novo ao salvar.
@@ -48310,8 +48234,6 @@ Level is worked out from your attributes, and HP, FP and Stamina from those when
 
 Next / previous section of a game's screen
 = Seção seguinte / anterior da tela do jogo
-The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game.
-= Os valores próprios do personagem (livros e bobbleheads incluídos), de 1 a 100. Valores derivados como vida e capacidade de carga acompanham no jogo.
 
 Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only.
 = As tampinhas, o S.P.E.C.I.A.L. e a quantidade de cada item simples carregado podem ser alterados; itens com modificações, condição ou nome próprio, chaves e holofitas são apenas exibidos. As quantidades de itens e o S.P.E.C.I.A.L.
@@ -48458,8 +48380,6 @@ A ticked gesture is unlocked, so you can put it on your gesture wheel in the gam
 
 Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
 = Escolha um feitiço que você carrega para cada espaço de memória que tiver; cada Pedra da Memória adiciona um espaço. Um feitiço só pode ficar em um espaço, e um memorizado continua nos seus itens.
-
-# src/game_ui/simple/specs.rs
 
 Armor and clothing
 = Armaduras e roupas
@@ -48644,8 +48564,6 @@ Now researching: {0}
 
 A project is finished when its points reach its cost, shown in the game's Research tab.
 = Um projeto termina quando seus pontos atingem o custo mostrado na aba de pesquisa do jogo.
-No traits.
-= Sem traços.
 
 Swap a trait for another one this save already uses, or remove it. Adding a new trait isn't possible yet.
 = Troque um traço por outro que este jogo salvo já usa, ou remova-o. Ainda não dá para adicionar traços novos.
@@ -49812,8 +49730,6 @@ Weaver tree
 
 {0} points spent, {1} unspent.
 = {0} pontos gastos, {1} não gastos.
-Horses
-= Cavalos
 
 Bonding XP
 = XP de vínculo
@@ -50258,7 +50174,6 @@ The text from Export in the game's Settings (Export to file or copy). The stockp
 
 wherever you saved the export (Settings > Export)
 = onde você salvou a exportação (Configurações > Exportar)
-# src/fmt/lastremnant.rs
 
 Battle Rank
 = Rank de batalha
@@ -50447,212 +50362,6 @@ Items, Item box, Weapons, Armor, Rings and Key items list what you have: change 
 
 Add weapons
 = Adicionar armas
-Amulet sockets
-= Encaixes do amuleto
-Barbara
-= Barbara
-Body armor (%)
-= Colete à prova de balas (%)
-Bullets that hit
-= Balas que acertaram
-Businesses
-= Negócios
-Catalina's robberies
-= Assaltos da Catalina
-Chi
-= Chi
-Chi (maximum)
-= Chi (máximo)
-Clip
-= Carregador
-Cloth, leather and thread
-= Tecido, couro e linha
-Crane
-= Guindaste
-Criminals killed
-= Criminosos mortos
-Delivered
-= Entregue
-Denise
-= Denise
-Dreamers' Mazes cleared
-= Labirintos dos sonhos concluídos
-Fighting styles
-= Estilos de luta
-Fires extinguished
-= Incêndios apagados
-Focus (maximum)
-= Foco (máximo)
-Franklin
-= Franklin
-Franklin's weapons
-= Armas do Franklin
-GTA3sfN.sav in Documents\\Rockstar Games\\GTA III Definitive Edition\\Profiles\\<id>. The save has no health, armor or weapons in it: the game hands those out again when it loads. Ticking a stunt jump also adds its point to the progress. Close the game first.
-= GTA3sfN.sav em Documents\Rockstar Games\GTA III Definitive Edition\Profiles\<id>. O save não guarda saúde, colete nem armas: o jogo os entrega de novo ao carregar. Marcar um salto acrobático também soma o ponto dele ao progresso. Feche o jogo antes.
-GTASAsfN.sav in Documents\\Rockstar Games\\GTA San Andreas Definitive Edition\\Profiles\\<id>. The story table says which mission each contact offers next. Skipping missions leaves out everything they would have changed, such as new areas and contacts, so keep a backup. Close the game first.
-= GTASAsfN.sav em Documents\Rockstar Games\GTA San Andreas Definitive Edition\Profiles\<id>. A tabela da história mostra qual missão cada contato oferece a seguir. Pular missões deixa de fora tudo o que elas mudariam, como novas áreas e contatos, então guarde um backup. Feche o jogo antes.
-GTAVCsfN.sav in Documents\\Rockstar Games\\GTA Vice City Definitive Edition\\Profiles\\<id>. A weapon picked for a slot comes with ammo. Close the game first.
-= GTAVCsfN.sav em Documents\Rockstar Games\GTA Vice City Definitive Edition\Profiles\<id>. A arma escolhida para um espaço já vem com munição. Feche o jogo antes.
-Game screen (story mode, PC): cash, health, armor, special ability, wanted level and skills of all three characters, their weapons with attachments, businesses, collectibles, the 100% checklist, statistics and the clock
-= Tela do jogo (modo história, PC): dinheiro, saúde, colete, habilidade especial, nível de procurado e habilidades dos três personagens, suas armas com acessórios, negócios, colecionáveis, a lista dos 100%, estatísticas e o relógio
-Game screen: guilders, kingsguilders and tokens, difficulty, each party member's experience, HP and MP, and all 554 remedies, sweets, meals, ingredients and materials by name, with a Max crafting materials button
-= Tela do jogo: guilders, guilders do reino e fichas, dificuldade, experiência, PV e PM de cada membro do grupo e todos os 554 remédios, doces, refeições, ingredientes e materiais pelo nome, com um botão de materiais de criação no máximo
-Game screen: money, health, armor and weapons by slot, body stats, skills, girlfriends, collectibles, territories and statistics, the next mission of 24 story contacts, the clock and weather
-= Tela do jogo: dinheiro, saúde, colete e armas por espaço, atributos corporais, habilidades, namoradas, colecionáveis, territórios e estatísticas, a próxima missão de 24 contatos da história, relógio e clima
-Game screen: money, health, armor and weapons by slot, hidden packages, mission rewards such as infinite sprint, the clock and weather, side jobs and statistics
-= Tela do jogo: dinheiro, saúde, colete e armas por espaço, pacotes escondidos, recompensas de missões como a corrida infinita, relógio e clima, trabalhos paralelos e estatísticas
-Game screen: money, hidden packages, the twenty unique stunt jumps, mission rewards such as infinite sprint, the clock and weather, and statistics
-= Tela do jogo: dinheiro, pacotes escondidos, os vinte saltos acrobáticos únicos, recompensas de missões como a corrida infinita, relógio e clima, e estatísticas
-Game screen: silver, level, experience, attributes, conversation skills, alignment, health, chi and focus, appearance and follower levels; fighting styles, gems and carried items are shown by name
-= Tela do jogo: prata, nível, experiência, atributos, habilidades de conversa, alinhamento, saúde, chi e foco, aparência e níveis dos seguidores; estilos de luta, gemas e itens carregados aparecem pelo nome
-Gang tags sprayed
-= Pichações de gangues cobertas
-Gem
-= Gema
-Girlfriends
-= Namoradas
-Grand Theft Auto V save: decrypted, and its checksum written again and encrypted when you save.
-= Save de Grand Theft Auto V: descriptografado; ao salvar, o checksum é regravado e o arquivo é criptografado de novo.
-Grip
-= Empunhadura
-Guilders
-= Guilders
-Headshots
-= Tiros na cabeça
-Health, chi and focus
-= Saúde, chi e foco
-Helena
-= Helena
-Higgledy sweets
-= Doces para higgledies
-Highest Firefighter level
-= Maior nível de bombeiro
-Highest Paramedic level
-= Maior nível de paramédico
-Highest Vigilante level
-= Maior nível de justiceiro
-Highest damage in one hit
-= Maior dano em um golpe
-Hobbies and pastimes
-= Hobbies e passatempos
-Ice cream sold
-= Sorvetes vendidos
-Import and export cars
-= Carros de importação e exportação
-Intimidation
-= Intimidação
-Katie
-= Katie
-Kingsguilders
-= Guilders do reino
-Lives saved
-= Vidas salvas
-Maximum armor
-= Colete máximo
-Meals
-= Refeições
-Meals cooked
-= Refeições preparadas
-Michael
-= Michael
-Michael's weapons
-= Armas do Michael
-Millie
-= Millie
-Next mission
-= Próxima missão
-Ore, wood and other materials
-= Minério, madeira e outros materiais
-Passed
-= Concluídas
-Photos taken
-= Fotos tiradas
-Pizzas delivered
-= Pizzas entregues
-Playing as
-= Jogando com
-Property destroyed ($)
-= Propriedade destruída ($)
-Property owned
-= Propriedades compradas
-Rampages passed
-= Matanças concluídas
-Random events
-= Eventos aleatórios
-Remedies
-= Remédios
-Rifle
-= Rifle
-SGTA5nnnn in Documents\\Rockstar Games\\GTA V\\Profiles\\<id> (story mode on PC; GTA Online is kept on Rockstar's servers and can't be edited). Close the game and turn off cloud saves in the Rockstar Games Launcher first, or the old save may come back. Collectible counts, the checklist and the completion figure are kept in step with each other. Ticking the checklist changes the record only: it doesn't play the activity for you.
-= SGTA5nnnn em Documents\Rockstar Games\GTA V\Profiles\<id> (modo história no PC; o GTA Online fica nos servidores da Rockstar e não pode ser editado). Feche o jogo e desative antes os saves na nuvem no Rockstar Games Launcher, ou o save antigo pode voltar. O número de colecionáveis, a lista e a porcentagem concluída ficam de acordo entre si. Marcar a lista muda só o registro: não joga a atividade por você.
-Safehouse visits
-= Visitas ao esconderijo
-Save title
-= Título do save
-Saved on
-= Salvo em
-Scope
-= Mira
-Sets every ingredient and crafting material in this list to 999, the most the game holds, including the ones you haven't found yet. Remedies, sweets and meals are left alone.
-= Põe cada ingrediente e material de criação desta lista em 999, o máximo do jogo, inclusive os que você ainda não encontrou. Remédios, doces e refeições não mudam.
-Side jobs
-= Trabalhos paralelos
-Side quests finished
-= Missões secundárias concluídas
-Skills used
-= Habilidades usadas
-Skirmishes won
-= Escaramuças vencidas
-Special ability (%)
-= Habilidade especial (%)
-Spell upgrades
-= Melhorias de feitiços
-Spent on clothes ($)
-= Gasto em roupas ($)
-Spent on weapons ($)
-= Gasto em armas ($)
-Strangers and freaks
-= Estranhos e doidos
-Suppressor
-= Silenciador
-Taxi fares
-= Corridas de táxi
-Territories held
-= Territórios dominados
-This Ni no Kuni II save is cut short or damaged.
-= Este save de Ni no Kuni II está incompleto ou danificado.
-Time fought (seconds)
-= Tempo de luta (segundos)
-Time used (seconds)
-= Tempo de uso (segundos)
-Tint
-= Pintura
-Total
-= Total
-Total damage dealt
-= Dano total causado
-Trevor
-= Trevor
-Trevor's weapons
-= Armas do Trevor
-Unique jumps done
-= Saltos únicos concluídos
-Unique stunt jumps
-= Saltos acrobáticos únicos
-Wanted level
-= Nível de procurado
-Wanted stars attained
-= Estrelas de procurado obtidas
-Wanted stars evaded
-= Estrelas de procurado despistadas
-Weapon upgrades
-= Melhorias de armas
-Weapons made
-= Armas criadas
-data.bin in the USERDATA00 … USERDATA31 and AUTOSAVE folders of Steam\\userdata\\<account>\\589360\\remote. Every item is listed, held or not: give one you don't have a count to add it, or set a count to 0 to take the item out. Close the game and turn Steam Cloud off for it first, or the old save may come back. Saves from before the expansions have room for fewer items, so some you don't have are missing from their lists.
-= data.bin nas pastas USERDATA00 … USERDATA31 e AUTOSAVE de Steam\userdata\<account>\589360\remote. Todos os itens aparecem, tendo ou não: dê uma quantidade a um que falta para adicioná-lo, ou ponha 0 para retirá-lo. Feche o jogo e desative antes o Steam Cloud para ele, ou o save antigo pode voltar. Saves de antes das expansões têm menos espaço, então faltam nas listas alguns itens que você não tem.
-save.sac in the save\\<save name> folders where the game is installed. Alignment runs from 0 (Closed Fist) to 255 (Open Palm), with 128 in the middle. Raising the level here gives no attribute points by itself: set those under Unspent attribute points.
-= save.sac nas pastas save\<save name> onde o jogo está instalado. O alinhamento vai de 0 (Punho Fechado) a 255 (Palma Aberta), com 128 no meio. Aumentar o nível aqui não dá pontos de atributo: defina-os nos pontos de atributo não gastos.
 
 Pokémon fan game
 = Fangame de Pokémon
@@ -51028,78 +50737,16 @@ Game screen: party stats, gear and spells, Dark World items, key items, weapons,
 
 Body (health)
 = Corpo (vida)
-Charm (persuasion)
-= Charme (persuasão)
-Closed Fist to Open Palm
-= De Punho Fechado a Palma Aberta
-Mind (focus)
-= Mente (foco)
-Saved game
-= Jogo salvo
-Spirit (chi)
-= Espírito (chi)
 
 # Mount & Blade: With Fire & Sword
 
 Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, your party's troops, wounded and prisoners, and your inventory, with items and troops by name
 = Tela do jogo: ouro, experiência, pontos não gastos, atributos, proficiências com armas e habilidades do seu personagem e dos heróis do grupo, tropas, feridos e prisioneiros do grupo e o inventário, com os nomes de itens e tropas
-Grenade Throwing
-= Arremesso de granadas
-Shooting from Horseback
-= Tiro a cavalo
-sg00.sav and the others from Documents\\Mount&Blade With Fire and Sword\\Savegames\\<module>. New items are plain and go into free inventory slots you can see. Singleplayer saves only. Close the game first.
-= sg00.sav e os outros de Documents\Mount&Blade With Fire and Sword\Savegames\<module>. Os itens novos têm qualidade normal e vão para espaços livres visíveis do inventário. Só saves de um jogador. Feche o jogo antes.
 
 # Torment: Tides of Numenera, Vampyr, Might and Magic VII
 
 <save name>.mm7 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
 = <nome>.mm7 da pasta Saves do jogo. Atributos e resistências são os valores base, sem itens nem magias. Uma habilidade no nível 0 não foi aprendida. Feche o jogo antes.
-<save name>.ttn from %USERPROFILE%\\AppData\\LocalLow\\InXile Entertainment\\Torment\\Saves. The base value of a pool is its full size before bonuses from gear and effects. Supplies you already carry can be changed. Close the game first.
-= <nome>.ttn de %USERPROFILE%\AppData\LocalLow\InXile Entertainment\Torment\Saves. O valor base de uma reserva é o tamanho total sem bônus de equipamento e efeitos. Dá para mudar os suprimentos que você já carrega. Feche o jogo antes.
-Arcomage losses
-= Derrotas no Arcomage
-Arcomage wins
-= Vitórias no Arcomage
-Blood level
-= Nível de sangue
-Bounties collected
-= Recompensas coletadas
-Companions outside the party
-= Companheiros fora do grupo
-Fine
-= Multa
-Game screen: gold, food, alignment and fines, each party member's class, level, experience, skill points, health, spell points, attributes and resistances, every skill's level and rank, and which spells are learned
-= Tela do jogo: ouro, comida, alinhamento e multas, a classe, nível, experiência, pontos de habilidade, vida, pontos de magia, atributos e resistências de cada membro do grupo, o nível e o grau de cada habilidade e as magias aprendidas
-Game screen: shillings, XP to spend, health, blood, deaths, and the count of every serum, kind of ammunition and crafting material you have carried
-= Tela do jogo: xelins, XP para gastar, vida, sangue, mortes e a quantidade de cada soro, tipo de munição e material de criação que você já carregou
-Game screen: shins, and for you and every companion the tier, the XP left to spend and the health, might, speed and intellect pools, plus how many of each healing item and other supplies you carry
-= Tela do jogo: shins e, para você e cada companheiro, o grau, o XP para gastar e as reservas de vida, poder, velocidade e intelecto, além de quantos itens de cura e outros suprimentos você carrega
-GameSave_Slot<n>.sav from %LOCALAPPDATA%\\AVGame\\Saved\\SaveGames. The level goes up when you spend XP in the game. Items are listed once you have carried them. Close the game first.
-= GameSave_Slot<n>.sav de %LOCALAPPDATA%\AVGame\Saved\SaveGames. O nível sobe quando você gasta XP no jogo. Os itens aparecem depois que você já os carregou. Feche o jogo antes.
-Gold in the bank
-= Ouro no banco
-Health (base)
-= Saúde (base)
-Intellect (base)
-= Intelecto (base)
-Might (base)
-= Poder (base)
-Party money
-= Dinheiro do grupo
-Prison terms
-= Prisões
-Scrap and valuables
-= Sucata e objetos de valor
-Shillings
-= Xelins
-Shins
-= Shins
-Skill resets
-= Redefinições de habilidades
-Speed (base)
-= Velocidade (base)
-XP to spend
-= XP para gastar
 
 Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
 = O dinheiro é contado em prata (100 = 1 ouro, com o cobre nas casas decimais). Os itens aparecem pelos IDs do jogo.
@@ -51118,8 +50765,6 @@ Tools and gear
 
 Keeper
 = Coveiro
-This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
-= Este save ({0} MB) é grande demais para abrir como árvore na versão do navegador, então é mostrado em hexadecimal. Use o aplicativo para computador para este, ou use a busca de valores.
 
 it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
 = ele é grande demais para a versão do navegador ({0} MB, e o máximo é {1} MB). Use o aplicativo para computador para este.
@@ -51328,8 +50973,6 @@ Hair
 
 Beard
 = Barba
-A number is how many copies you own. Cards you don't have yet can be added, one copy each.
-= O número indica quantas cópias você tem. As cartas que faltam podem ser adicionadas, uma cópia de cada.
 
 Add missing Gwent cards
 = Adicionar as cartas de gwent que faltam
@@ -51679,8 +51322,6 @@ name, number or value
 {0}, event {1}, switch {2}
 = {0}, evento {1}, interruptor {2}
 
-# RPG Maker and Ren'Py
-
 Battles fought
 = Batalhas travadas
 
@@ -51692,8 +51333,6 @@ Battles lost
 
 Inside each game's folder, beside RPG_RT.exe
 = Na pasta de cada jogo, ao lado de RPG_RT.exe
-
-# RPG Maker and Ren'Py
 
 {0} lines and scenes seen
 = {0} falas e cenas vistas
@@ -51715,8 +51354,6 @@ This file is shared by every save of the game.
 
 These are the game's own variable names; values inside characters or other objects are shown as name.value. Each save keeps its own copy.
 = Estes são os nomes de variáveis do próprio jogo. Valores dentro de personagens ou outros objetos aparecem como nome.valor. Cada save guarda sua própria cópia.
-
-# RPG Maker and Ren'Py
 
 Ren'Py persistent data
 = Dados compartilhados do Ren'Py
@@ -51936,8 +51573,6 @@ Right leg
 This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.
 = Este arquivo de mapa guarda apenas a cópia de JC Denton de quando ele saiu deste mapa pela última vez; o jogo o carrega do mapa em que você estava ao salvar (o nome está em SaveInfo.dxs, na mesma pasta). Abra o arquivo .dxs desse mapa para editá-lo; esta cópia é somente leitura.
 
-# RPG Maker and Ren'Py
-
 Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
 = Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, criptografado) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
 
@@ -51948,8 +51583,6 @@ at the passage {0}
 
 in the script {0}
 = no roteiro {0}
-
-# src/games.rs
 
 <game>-<date>.save, exported from the game's Saves menu
 = <game>-<date>.save, exportado pelo menu de saves do jogo
@@ -51971,9 +51604,6 @@ Naninovel
 
 Twine
 = Twine
-# Borderlands (2009)
-Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData): level, experience, skill points, money, skill levels and ammunition. Every weapon, shield, grenade mod and class mod is listed with its item level.
-= Save0001.sav e os outros de Documents\My Games\Borderlands\SaveData (a edição Enhanced os guarda em Borderlands GOTY Enhanced\WillowGame\SaveData): nível, experiência, pontos de habilidade, dinheiro, níveis de habilidade e munição. Cada arma, escudo, mod de granada e mod de classe aparece com o seu nível de item.
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
 = Tela do jogo: nível, experiência, pontos de habilidade, dinheiro, níveis de habilidade e munição de cada save de personagem. Cada arma, escudo, mod de granada e mod de classe aparece com o seu nível de item
@@ -53742,8 +53372,6 @@ Medium young fish
 
 Large young fish
 = Peixinhos grandes
-Realistic driving
-= Direção realista
 
 Layered armour
 = Armadura em camadas
@@ -56859,691 +56487,59 @@ Game screen: money, and the health, attributes, skills, level and wage of every 
 
 In the sector
 = No setor
-The player of this Minecraft Bedrock world. Close the world in the game before you save. After you have played, open the newest .log file instead: the game starts a new one.
-= O jogador deste mundo do Minecraft Bedrock. Feche o mundo no jogo antes de salvar e, depois de jogar, abra o .log mais recente: o jogo cria um novo.
-Potion
-= Poção
-Potion {0}
-= Poção {0}
-{0} (longer)
-= {0} (mais longa)
-Air jump
-= Pulo no ar
-Bond
-= Vínculo
-Campus
-= Campus
-Can jump attack
-= Pode atacar pulando
-Can spin attack
-= Pode usar o ataque giratório
-Can throw the sword
-= Pode lançar a espada
-Cannon slag
-= Escória de canhão
-Chainsaw Blaster rounds
-= Munição do blaster de motosserra
-Christopher's items
-= Itens de Christopher
-Crow skulls spent
-= Crânios de corvo gastos
-Dark armor
-= Armadura sombria
-Dashes in the air
-= Arrancadas no ar
-Heals left
-= Curas restantes
-Jumps in the air
-= Pulos no ar
-Kudosh
-= Kudosh
-Lances
-= Lanças
-Left to pay
-= Falta pagar
-Levels unlocked
-= Fases desbloqueadas
-Life restored by a heal
-= Vida dada por cura
-Light bulbs
-= Lâmpadas
-Loaded rounds
-= Balas carregadas
-Loans
-= Empréstimos
-Lollipops
-= Pirulitos
-Megabeam
-= Megafeixe
-Most heals
-= Máximo de curas
-Most life
-= Máximo de vida
-Nick tickets
-= Bilhetes do Nick
-People on campus
-= Pessoas no campus
-Platinum medals
-= Medalhas de platina
-Ranking mode
-= Modo ranking
-Recompile
-= Recompilar
-Respawn
-= Renascer
-Retcher cysts
-= Cistos de regurgitador
-Roberto's items
-= Itens de Roberto
-Roberto's storage box
-= Baú de Roberto
-Slow time
-= Desacelerar o tempo
-Spin attack level
-= Nível do ataque giratório
-Spitter fangs
-= Presas de cuspidor
-Story mode
-= Modo história
-Sword throw level
-= Nível do lançamento da espada
-Weapons unlocked
-= Armas desbloqueadas
-Zombie medals
-= Medalhas zumbi
-<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Money, loans, and every staff member's rank, experience, salary, energy and happiness. Close the game first.
-= <number>.sav de %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Dinheiro, empréstimos e o cargo, a experiência, o salário, a energia e a felicidade de cada funcionário. Feche o jogo primeiro.
-Game screen: money, loans, and every staff member's rank, experience, salary, energy and happiness
-= Tela do jogo: dinheiro, empréstimos e o cargo, a experiência, o salário, a energia e a felicidade de cada funcionário
-<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Money, loans, salaries, and the energy and happiness of everyone on campus. Close the game first.
-= <number>.sav de %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Dinheiro, empréstimos, salários, e a energia e a felicidade de todos no campus. Feche o jogo primeiro.
-Game screen: money, loans, salaries, and the energy and happiness of everyone on campus
-= Tela do jogo: dinheiro, empréstimos, salários, e a energia e a felicidade de todos no campus
-career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. The Kudosh you spend on new items. Close the game first.
-= career.csav de %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Os Kudosh que você gasta em itens novos. Feche o jogo primeiro.
-career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. The Kudosh you spend on new items. Close the game first.
-= career.csav de %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Os Kudosh que você gasta em itens novos. Feche o jogo primeiro.
-<map>.sav from <Steam>\steamapps\common\WRATH\kp1\data\profiles. Health, armor and the ammunition of every weapon. Close the game first.
-= <map>.sav de <Steam>\steamapps\common\WRATH\kp1\data\profiles. Vida, armadura e a munição de cada arma. Feche o jogo primeiro.
-Game screen: health, armor and the ammunition of every weapon
-= Tela do jogo: vida, armadura e a munição de cada arma
-Recompile.sav from %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bits, abilities, weapons, and jumps and dashes in the air. Close the game first.
-= Recompile.sav de %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bits, habilidades, armas, e pulos e arrancadas no ar. Feche o jogo primeiro.
-Game screen: bits, abilities, weapons, and jumps and dashes in the air
-= Tela do jogo: bits, habilidades, armas, e pulos e arrancadas no ar
-slot1.sav from %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Money, life, stamina and heals. Close the game first.
-= slot1.sav de %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Dinheiro, vida, vigor e curas. Feche o jogo primeiro.
-Game screen: money, life, stamina and heals
-= Tela do jogo: dinheiro, vida, vigor e curas
-PlayerSlot<n>.sav from %LOCALAPPDATA%\Storybook\Saved\SaveGames. Light bulbs, moves and sword upgrades. Close the game first.
-= PlayerSlot<n>.sav de %LOCALAPPDATA%\Storybook\Saved\SaveGames. Lâmpadas, movimentos e melhorias da espada. Feche o jogo primeiro.
-Game screen: light bulbs, moves and sword upgrades
-= Tela do jogo: lâmpadas, movimentos e melhorias da espada
-lollipop.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode. Close the game first.
-= lollipop.sav de %LOCALAPPDATA%\<game>\Saved\SaveGames. Medalhas, vida, pirulitos, munição do blaster de motosserra e bilhetes do Nick, nos modos história e ranking. Feche o jogo primeiro.
-Game screen: medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode
-= Tela do jogo: medalhas, vida, pirulitos, munição do blaster de motosserra e bilhetes do Nick, nos modos história e ranking
-GameSave.sav from %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames. The crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked. Close the game first.
-= GameSave.sav de %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames. Os crânios de corvo gastos (diminua o número para gastá-los de novo), e as armas e fases desbloqueadas. Feche o jogo primeiro.
-Game screen: the crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked
-= Tela do jogo: os crânios de corvo gastos (diminua o número para gastá-los de novo), e as armas e fases desbloqueadas
-FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box. Close the game first.
-= FobiaSave<n>.sav de %LOCALAPPDATA%\Fobia\Saved\SaveGames. Vida, pontos de melhoria, balas carregadas e a quantidade de cada item que você carrega ou guarda no baú. Feche o jogo primeiro.
-Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
-= Tela do jogo: vida, pontos de melhoria, balas carregadas e a quantidade de cada item que você carrega ou guarda no baú
 
 # ATOM RPG and more
 
 A .save file from the save folder. Gold, soul cores, ingots and health. Close the game first.
 = Um arquivo .save da pasta save. Ouro, núcleos de alma, lingotes e vida. Feche o jogo antes.
-Game screen: gold, soul cores, ingots and health
-= Tela do jogo: ouro, núcleos de alma, lingotes e vida
-A .profile file from the Save folder. Money, upgrade points and items. Close the game first.
-= Um arquivo .profile da pasta Save. Dinheiro, pontos de melhoria e itens. Feche o jogo antes.
-Game screen: money, upgrade points and items
-= Tela do jogo: dinheiro, pontos de melhoria e itens
-Knowledge fragments
-= Fragmentos de conhecimento
-Ingots, tier 1
-= Lingotes, nível 1
-Ingots, tier 2
-= Lingotes, nível 2
-Ingots, tier 3
-= Lingotes, nível 3
-Highest health
-= Vida máxima
-Shelly
-= Shelly
-Acceleration boots
-= Botas de aceleração
-Holo Bombshells
-= Holo Bombshells
-Power enhancers
-= Amplificadores de poder
 
 # Jedi Knight and more
 
 A .jks file from the folder of a player. Shields, ammo, weapons and Force powers. Close the game first.
 = Um arquivo .jks da pasta de um jogador. Escudos, munição, armas e poderes da Força. Feche o jogo antes.
-Game screen: shields, ammo, weapons and Force powers
-= Tela do jogo: escudos, munição, armas e poderes da Força
-SAVE0 to SAVE7 from the SAVEGAME folder. Credits, rank and upgrades. Close the game first.
-= SAVE0 a SAVE7 da pasta SAVEGAME. Créditos, patente e melhorias. Feche o jogo antes.
-Game screen: credits, rank and upgrades
-= Tela do jogo: créditos, patente e melhorias
-A .blk file from the XBlades folder. Souls and skills. Close the game first.
-= Um arquivo .blk da pasta XBlades. Almas e habilidades. Feche o jogo antes.
-Game screen: souls and skills
-= Tela do jogo: almas e habilidades
-A .OverdoseSave file from the Saves folder. Gold. Close the game first.
-= Um arquivo .OverdoseSave da pasta Saves. Ouro. Feche o jogo antes.
-Game screen: gold
-= Tela do jogo: ouro
-Ayumi
-= Ayumi
-Belial
-= Belial
-Jedi rank
-= Patente Jedi
-Races finished
-= Corridas concluídas
-Places finished
-= Locais concluídos
-Bacta tanks
-= Tanques de bacta
-Rail charges
-= Cargas de trilho
-Force Jump
-= Salto da Força
-Force Speed
-= Velocidade da Força
-Force Seeing
-= Visão da Força
-Force Pull
-= Puxão da Força
-Force Healing
-= Cura da Força
-Force Persuasion
-= Persuasão da Força
-Force Blinding
-= Cegueira da Força
-Force Absorb
-= Absorção da Força
-Force Protection
-= Proteção da Força
-Force Throw
-= Arremesso da Força
-Force Grip
-= Aperto da Força
-Force Lightning
-= Relâmpago da Força
-Force Destruction
-= Destruição da Força
-Deadly Sight
-= Olhar mortal
-Stormtrooper rifle
-= Rifle de stormtrooper
-Bowcaster
-= Besta laser
-Imperial repeater
-= Repetidor imperial
-Rail detonator
-= Detonador de trilho
-Concussion rifle
-= Rifle de concussão
-Lightsaber
-= Sabre de luz
-BlasTech pistol
-= Pistola BlasTech
-Scoped rifle
-= Rifle com mira
-Tusken prod
-= Bastão tusken
-Carbonite gun
-= Arma de carbonita
-Sequencer charges
-= Cargas sequenciais
-Offensive
-= Ofensiva
-Force mana
-= Mana da Força
-<Steam library>\\steamapps\\common\\Jedi Knight Mysteries of the Sith\\player
-= <Steam library>\steamapps\common\Jedi Knight Mysteries of the Sith\player
 
 # Sonic Adventure DX and Worms
 
 SonicDX01.snc from the SAVEDATA folder. Rings, lives and upgrades. Close the game first.
 = SonicDX01.snc da pasta SAVEDATA. Anéis, vidas e melhorias. Feche o jogo antes.
-Game screen: rings, lives and upgrades
-= Tela do jogo: anéis, vidas e melhorias
-SaveGame.xom from the game's save folder. Coins and shop items. Close the game first.
-= SaveGame.xom da pasta de saves do jogo. Moedas e itens da loja. Feche o jogo antes.
-Game screen: coins and shop items
-= Tela do jogo: moedas e itens da loja
-A .usa file from the Save folder. Coins. Close the game first.
-= Um arquivo .usa da pasta Save. Moedas. Feche o jogo antes.
-Shop
-= Loja
-Black market rings
-= Anéis do mercado negro
-Emblems
-= Emblemas
-Metal Sonic emblems
-= Emblemas do Metal Sonic
-Story open
-= História aberta
-Light Speed Shoes
-= Tênis de velocidade da luz
-Crystal Ring
-= Anel de cristal
-Ancient Light
-= Luz ancestral
-Jet Anklet
-= Tornozeleira a jato
-Rhythm Badge
-= Insígnia do ritmo
-Shovel Claw
-= Garra escavadora
-Fighting Gloves
-= Luvas de combate
-Warrior Feather
-= Pena de guerreira
-Long Hammer
-= Martelo longo
-Jet Booster
-= Propulsor a jato
-Laser Blaster
-= Blaster a laser
-Power Rod
-= Vara potente
-Items unlocked
-= Itens desbloqueados
-Moustaches
-= Bigodes
-Voices
-= Vozes
-Game styles
-= Estilos de jogo
 
 # Classic Tomb Raider and PAYDAY: The Heist
 
 A savegame file from the game folder. Medipacks, weapons and ammo. Close the game first.
 = Um arquivo savegame da pasta do jogo. Kits médicos, armas e munição. Feche o jogo antes.
-Game screen: medipacks, weapons and ammo
-= Tela do jogo: kits médicos, armas e munição
-A savegame file from the game folder. Medipacks, flares, weapons and ammo. Close the game first.
-= Um arquivo savegame da pasta do jogo. Kits médicos, sinalizadores, armas e munição. Feche o jogo antes.
-Game screen: medipacks, flares, weapons and ammo
-= Tela do jogo: kits médicos, sinalizadores, armas e munição
-save099.sav from the remote folder. Levels, kills and heists. Close the game first.
-= save099.sav da pasta remote. Níveis, abates e assaltos. Feche o jogo antes.
-Game screen: levels, kills and heists
-= Tela do jogo: níveis, abates e assaltos
-A .sav file from the saves folder. Ammo. Close the game first.
-= Um arquivo .sav da pasta saves. Munição. Feche o jogo antes.
-Game screen: ammo
-= Tela do jogo: munição
-A .sav file from the saves folder. Challenges. Close the game first.
-= Um arquivo .sav da pasta saves. Desafios. Feche o jogo antes.
-Game screen: challenges
-= Tela do jogo: desafios
-Assault
-= Assalto
-Technician
-= Técnico
-Sentry gun
-= Torreta
-Trip mine
-= Mina com fio
-Total earned
-= Total ganho
-Earned towards the next level
-= Ganho para o próximo nível
-Needed for the next level
-= Necessário para o próximo nível
-Times downed
-= Vezes derrubado
-Times in custody
-= Vezes sob custódia
-Started
-= Iniciados
-Heists
-= Assaltos
-Medium
-= Médio
-Checkpoints
-= Pontos de controle
-Checkpoints with weapons
-= Pontos de controle com armas
-Level name
-= Nome da fase
-Save number
-= Número do save
-Magnum ammo
-= Munição de Magnum
-Uzi ammo
-= Munição de Uzi
-Automatic pistol ammo
-= Munição de pistolas automáticas
-M16 ammo
-= Munição de M16
-MP5 ammo
-= Munição de MP5
-Desert Eagle ammo
-= Munição de Desert Eagle
-HK ammo
-= Munição de HK
-Revolver ammo
-= Munição de revólver
-Revolver or Desert Eagle
-= Revólver ou Desert Eagle
-Revolver or Desert Eagle ammo
-= Munição de revólver ou Desert Eagle
-Shotgun normal ammo
-= Munição normal de escopeta
-Shotgun wideshot ammo
-= Munição de dispersão de escopeta
-Super grenades
-= Supergranadas
-Flash grenades
-= Granadas de luz
-Crossbow normal ammo
-= Virotes normais
-Crossbow poison ammo
-= Virotes venenosos
-Crossbow explosive ammo
-= Virotes explosivos
-Grappling gun ammo
-= Munição do gancho
-Laser sight
-= Mira a laser
-Binoculars
-= Binóculos
-Binoculars or headset
-= Binóculos ou fone
-Lara
-= Lara
 
 # NecroVision and Unreal Tournament 2004
 
 Save.dat from the numbered folder of a save. Health, armor and ammo. Close the game first.
 = Save.dat da pasta numerada de um jogo salvo. Vida, armadura e munição. Feche o jogo antes.
-SP_ and your profile name, ending in .uvx, from the Saves folder. Credits and career stats. Close the game first.
-= SP_ com o nome do seu perfil, terminado em .uvx, da pasta Saves. Créditos e estatísticas da carreira. Feche o jogo antes.
-Game screen: credits and career stats
-= Tela do jogo: créditos e estatísticas da carreira
-Goals
-= Gols
-Matches
-= Partidas
-Gewehr 98 grenades
-= Granadas de Gewehr 98
-SMLE grenades
-= Granadas de SMLE
-Flare gun
-= Pistola sinalizadora
-Vampire gun
-= Arma vampírica
-Vampire gun shells
-= Cartuchos da arma vampírica
-Vampire gun rockets
-= Foguetes da arma vampírica
-Vampire gun fire
-= Fogo da arma vampírica
-Bayonets
-= Baionetas
-Stick grenades
-= Granadas de cabo
-Stick grenade bundles
-= Feixes de granadas
-Mills bombs
-= Granadas Mills
-Gas grenades
-= Granadas de gás
-Gas lamps
-= Lampiões a gás
-M4 Carbine
-= M4 Carbine
-M249
-= M249
-RPG-7
-= RPG-7
-BAR 1918
-= BAR 1918
-Gewehr 98
-= Gewehr 98
-Luger
-= Luger
-MG 08-15
-= MG 08-15
-MP 18
-= MP 18
-SMLE
-= SMLE
-Unlimited
-= Ilimitado
 
 # Enslaved, Men of Valor and more
 
 The MAINSAVE file. Tech orbs and ammo. Close the game first.
 = O arquivo MAINSAVE. Orbes tecnológicos e munição. Feche o jogo antes.
-Game screen: tech orbs and ammo
-= Tela do jogo: orbes tecnológicos e munição
-A .usa file from the Save folder. Health, ammo and mission stats. Close the game first.
-= Um arquivo .usa da pasta Save. Vida, munição e estatísticas da missão. Feche o jogo antes.
-Game screen: health, ammo and mission stats
-= Tela do jogo: vida, munição e estatísticas da missão
-A .uvx file from the Saves folder. Career stats. Close the game first.
-= Um arquivo .uvx da pasta Saves. Estatísticas da carreira. Feche o jogo antes.
-Game screen: career stats
-= Tela do jogo: estatísticas da carreira
-SteelRats.sav from the SaveGames folder. Junk and riders. Close the game first.
-= SteelRats.sav da pasta SaveGames. Sucata e motociclistas. Feche o jogo antes.
-Game screen: junk and riders
-= Tela do jogo: sucata e motociclistas
-skill_manager.bin from the Epistory folder. Skill points. Close the game first.
-= skill_manager.bin da pasta Epistory. Pontos de habilidade. Feche o jogo antes.
-Game screen: skill points
-= Tela do jogo: pontos de habilidade
-Monkey
-= Monkey
-Riders unlocked
-= Motociclistas desbloqueados
-Lisa
-= Lisa
-Jimmy
-= Jimmy
-Randy
-= Randy
-Toshi
-= Toshi
-Tech orbs
-= Orbes tecnológicos
-Combat upgrades
-= Melhorias de combate
-Staff upgrades
-= Melhorias do cajado
-Shield upgrades
-= Melhorias do escudo
-Plasma ammo
-= Munição de plasma
-Stun ammo
-= Munição atordoante
-5.56 mm ammo
-= Munição 5,56 mm
-7.62 mm NATO ammo
-= Munição 7,62 mm OTAN
-7.62 mm belt ammo
-= Munição 7,62 mm em fita
-7.62 mm Warsaw Pact ammo
-= Munição 7,62 mm do Pacto de Varsóvia
-.45 ammo
-= Munição .45
-M79 grenades
-= Granadas de M79
-M79 buckshot
-= Chumbo grosso de M79
-RPG-7 rockets
-= Foguetes de RPG-7
 
 # Harry Potter and the Chamber of Secrets
 
 A .usa file from the Save folder. Health, beans, potions and house points. Close the game first.
 = Um arquivo .usa da pasta Save. Vida, feijõezinhos, poções e pontos das casas. Feche o jogo antes.
-Game screen: health, beans, potions and house points
-= Tela do jogo: vida, feijõezinhos, poções e pontos das casas
-Save0.usa in the folder of each slot
-= Save0.usa na pasta de cada espaço
-Wiggenweld potions
-= Poções Wiggenweld
-Wiggentree bark
-= Casca de Wiggentree
-Flobberworm mucus
-= Muco de verme-cego
 
 # Omikron, Binary Domain and Iron Marines
 
 The GAMES file from the IAM folder. Seteks, magic rings and character attributes. Close the game first.
 = O arquivo GAMES da pasta IAM. Seteks, anéis mágicos e atributos do personagem. Feche o jogo antes.
-Game screen: seteks, magic rings and character attributes
-= Tela do jogo: seteks, anéis mágicos e atributos do personagem
-A playdata file from the savedata folder. Credits. Close the game first.
-= Um arquivo playdata da pasta savedata. Créditos. Feche o jogo antes.
-Game screen: credits
-= Tela do jogo: créditos
-The registry values of Iron Marines. Tech points and credits. Close the game first.
-= Os valores do registro do Iron Marines. Pontos de tecnologia e créditos. Feche o jogo antes.
-Game screen: tech points and credits
-= Tela do jogo: pontos de tecnologia e créditos
-Seteks
-= Seteks
-Magic rings
-= Anéis mágicos
-Body resistance
-= Resistência corporal
-Fight experience
-= Experiência de luta
-Saved games
-= Jogos salvos
-Newest save
-= Save mais recente
-Dan
-= Dan
-
-# Enslaved, Men of Valor and more
 
 The game.ssv file from the folder of a save. Cash, ammo, armor and weapons. Close the game first.
 = O arquivo game.ssv da pasta de um save. Dinheiro, munição, armadura e armas. Feche o jogo antes.
-Game screen: cash, ammo, armor and weapons
-= Tela do jogo: dinheiro, munição, armadura e armas
-The game.ssv file from the folder of a save. Mana, ammo, weapons and spells. Close the game first.
-= O arquivo game.ssv da pasta de um save. Mana, munição, armas e feitiços. Feche o jogo antes.
-Game screen: mana, ammo, weapons and spells
-= Tela do jogo: mana, munição, armas e feitiços
-The Save.usa file from a folder in Saves. Ammo. Close the game first.
-= O arquivo Save.usa de uma pasta em Saves. Munição. Feche o jogo antes.
-Save.usa in the folder of each save
-= Save.usa na pasta de cada save
-Pipe
-= Cano
-Bazooka
-= Bazuca
-Gas
-= Gás
-.308 rounds
-= Balas .308
-Jacket
-= Jaqueta
-Leg armor
-= Proteção de pernas
-Heavy helmet
-= Capacete pesado
-Heavy jacket
-= Jaqueta pesada
-Heavy leg armor
-= Proteção de pernas pesada
-Mana and ammo
-= Mana e munição
-Offensive mana
-= Mana ofensiva
-Defensive mana
-= Mana defensiva
-Storm Bow arrows
-= Flechas do Arco da Tempestade
-Phoenix Bow arrows
-= Flechas do Arco da Fênix
-Hellstaff ammo
-= Munição do Cajado Infernal
-Flying Fist
-= Punho Voador
-Hellstaff
-= Cajado Infernal
-Magic missiles
-= Mísseis mágicos
-Storm Bow
-= Arco da Tempestade
-Phoenix Bow
-= Arco da Fênix
-Firewall
-= Parede de Fogo
-Sphere of Annihilation
-= Esfera da Aniquilação
-Iron Doom
-= Perdição de Ferro
-Tome of Power
-= Tomo do Poder
-Ring of Repulsion
-= Anel de Repulsão
-Lightning Shield
-= Escudo de Relâmpagos
-Morph Ovum
-= Ovo da Metamorfose
-Meteor Swarm
-= Chuva de Meteoros
-Glock
-= Glock
 
 # Gothic
 
 The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
 = O arquivo do mundo em que você está, como WORLD.SAV, da pasta de um save. Atributos, pontos de aprendizado e itens. Feche o jogo primeiro.
-Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
-= Tela do jogo: atributos, experiência, pontos de aprendizado e itens do arquivo do mundo; as variáveis de script do SAVEDAT.SAV
-the world file and SAVEDAT.SAV in the folder of each save
-= o arquivo do mundo e SAVEDAT.SAV na pasta de cada save
-Torches
-= Tochas
-The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= O arquivo do mundo em que você está, como NEWWORLD.SAV, da pasta de um save. Atributos, pontos de aprendizado e itens. Feche o jogo primeiro.
 
 # Miasmata
 
 The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.
 = O arquivo saves.dat. Necessidades, remédios e o cantil de cada save. Feche o jogo antes.
-Game screen: needs, medicine and the canteen in every save
-= Tela do jogo: necessidades, remédios e o cantil de cada save
-Saved at
-= Salvo em
-Canteen
-= Cantil
-Basic Medicine
-= Remédio básico
-Extra Strength Medicine
-= Remédio extraforte
-Mental Stimulant
-= Estimulante mental
-Adrenaline Stimulant
-= Estimulante de adrenalina
-Clarity Tonic
-= Tônico da clareza
-Herculean Tonic
-= Tônico hercúleo
-Agent X
-= Agente X
-Agent Y
-= Agente Y
-Agent Z
-= Agente Z
 
 C:\\Program Files (x86)\\Groove Games\\Land of the Dead\\Saves
 = C:\Program Files (x86)\Groove Games\Land of the Dead\Saves
@@ -57558,294 +56554,34 @@ Ironhide - Iron Marines.reg (exported for you)
 
 A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close the game first.
 = Um arquivo saveg da pasta savegame. Escudos, energia, armas e munição. Feche o jogo antes.
-Game screen: shields, energy, weapons and ammo
-= Tela do jogo: escudos, energia, armas e munição
-Laser
-= Laser
-Vauss Cannon
-= Canhão Vauss
-Microwave Cannon
-= Canhão de micro-ondas
-Plasma Cannon
-= Canhão de plasma
-Fusion Cannon
-= Canhão de fusão
-Super Laser
-= Super laser
-Mass Driver
-= Acelerador de massa
-Napalm Cannon
-= Canhão de napalm
-EMD Gun
-= Canhão EMD
-Omega Cannon
-= Canhão Ômega
-Concussion missiles
-= Mísseis de concussão
-Homing missiles
-= Mísseis teleguiados
-Impact Mortars
-= Morteiros de impacto
-Smart missiles
-= Mísseis inteligentes
-Mega missiles
-= Megamísseis
-Frag missiles
-= Mísseis de fragmentação
-Guided missiles
-= Mísseis guiados
-Napalm rockets
-= Foguetes de napalm
-Cyclone missiles
-= Mísseis ciclone
-Black Shark missiles
-= Mísseis Black Shark
 
 # Duke Nukem 3D
 
 A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
 = Um arquivo GAME da Atomic Edition. Vida, armadura, munição, armas e itens. Feche o jogo antes.
-Game screen: health, armor, ammo, weapons and items
-= Tela do jogo: vida, armadura, munição, armas e itens
-Duke
-= Duke
-Episode
-= Episódio
-Chaingun Cannon
-= Canhão giratório
-Pipebombs
-= Bombas de cano
-Shrinker
-= Encolhedor
-Devastator
-= Devastador
-Laser Tripbombs
-= Minas a laser
-Freezethrower
-= Lança-gelo
-Expander
-= Expansor
-Portable Medkit
-= Kit médico portátil
-Steroids
-= Esteroides
-Holoduke
-= Holoduke
-Night Vision Goggles
-= Óculos de visão noturna
-Scuba Gear
-= Equipamento de mergulho
-Protective Boots
-= Botas de proteção
 
 # Redneck Rampage
 
 A GAME file from the game folder. Health, ammo, weapons and items. Close the game first.
 = Um arquivo GAME da pasta do jogo. Vida, munição, armas e itens. Feche o jogo antes.
-Game screen: health, ammo, weapons and items
-= Tela do jogo: vida, munição, armas e itens
-Leonard
-= Leonard
-Alien Arm Gun
-= Canhão de braço alienígena
-Whiskey
-= Uísque
-Moonshine
-= Aguardente caseira
-Cow Pies
-= Bostas de vaca
-Snorkel
-= Snorkel
-Hip Waders
-= Botas de pesca
 
 # Shadow Warrior (1997)
 
 A GAME file from the game folder. Health, armor, ammo, weapons and items. Close the game first.
 = Um arquivo GAME da pasta do jogo. Vida, armadura, munição, armas e itens. Feche o jogo antes.
-Riot Gun
-= Escopeta de choque
-Sticky Bombs
-= Bombas adesivas
-Guardian Head
-= Cabeça de guardião
-Ripper Heart
-= Coração de estripador
-Gas Bombs
-= Bombas de gás
-Flash Bombs
-= Bombas de clarão
-Uzi
-= Uzi
-Missile Launcher
-= Lança-mísseis
-Grenade Launcher
-= Lança-granadas
-Rail Gun
-= Canhão elétrico
-Smoke Bomb
-= Bomba de fumaça
-Night Vision
-= Visão noturna
-Caltrops
-= Estrepes
-
-# Shadow Warrior (1997)
 
 ADAM
 = ADAM
-EVE
-= EVE
-First Aid Kits
-= Kits de primeiros socorros
-EVE Hypos
-= Seringas de EVE
-Pistol Rounds
-= Balas de pistola
-Armor-Piercing Pistol Rounds
-= Balas de pistola perfurantes
-Antipersonnel Pistol Rounds
-= Balas de pistola antipessoal
-Auto Rounds
-= Balas de metralhadora
-Armor-Piercing Auto Rounds
-= Balas de metralhadora perfurantes
-Antipersonnel Auto Rounds
-= Balas de metralhadora antipessoal
-00 Buck
-= Chumbo 00
-Electric Buck
-= Chumbo elétrico
-Exploding Buck
-= Chumbo explosivo
-Phosphorus Buck
-= Chumbo de fósforo
-Solid Slugs
-= Balotes
-Frag Grenades
-= Granadas de fragmentação
-Proximity Mines
-= Minas de proximidade
-Heat-Seeking RPGs
-= RPGs teleguiados por calor
-Heat-Seeking Rockets
-= Foguetes teleguiados por calor
-Liquid Nitrogen
-= Nitrogênio líquido
-Electric Gel
-= Gel elétrico
-Steel-Tip Bolts
-= Virotes com ponta de aço
-Incendiary Bolts
-= Virotes incendiários
-Trap Bolts
-= Virotes armadilha
-Film
-= Filme
-Automatic Hack Tools
-= Ferramentas de hackeamento automático
-Brass Tube
-= Tubo de latão
-Chlorophyll Solution
-= Solução de clorofila
-Distilled Water
-= Água destilada
-Empty Hypo
-= Seringa vazia
-Enzyme Sample
-= Amostra de enzima
-Glue
-= Cola
-Kerosene
-= Querosene
-Rubber Hose
-= Mangueira de borracha
-Shell Casing
-= Cápsula de bala
-Screw
-= Parafuso
-Drill Fuel
-= Combustível da broca
-Rivets
-= Rebites
-Heavy Rivets
-= Rebites pesados
-Trap Rivets
-= Rebites armadilha
-.50 Caliber Rounds
-= Balas calibre .50
-Armor-Piercing .50 Caliber Rounds
-= Balas perfurantes calibre .50
-Antipersonnel .50 Caliber Rounds
-= Balas antipessoal calibre .50
-Trap Spears
-= Arpões armadilha
-Rocket Spears
-= Arpões-foguete
-Remote Hack Darts
-= Dardos de hackeamento remoto
-Auto-Hack Darts
-= Dardos de hackeamento automático
-Mini-Turrets
-= Minitorretas
-Laser Cells
-= Células de laser
-Thermal Cells
-= Células térmicas
-Burst Cells
-= Células de rajada
-Money, ADAM, health, EVE, ammo and supplies in the level you saved in. Close the game first.
-= Dinheiro, ADAM, saúde, EVE, munição e suprimentos da fase em que você salvou. Feche o jogo antes.
-Game screen: money, ADAM, EVE, health, ammo, supplies and the invention components
-= Tela do jogo: dinheiro, ADAM, EVE, saúde, munição, suprimentos e os componentes de invenção
 
 # Dino Crisis 2
 
 A SAVE file from the game folder. Health, extinction points, ammo and items. Close the game first.
 = Um arquivo SAVE da pasta do jogo. Vida, pontos de extinção, munição e itens. Feche o jogo antes.
-Game screen: health, extinction points, ammo and items
-= Tela do jogo: vida, pontos de extinção, munição e itens
-Extinction points
-= Pontos de extinção
-Regina's health
-= Saúde de Regina
-Dylan's health
-= Saúde de Dylan
-Rocket Launcher
-= Lança-foguetes
-Solid Cannon
-= Canhão sólido
-Flame Launcher
-= Lança-chamas
-Submachine Gun
-= Submetralhadora
-Needle Gun
-= Arma de agulhas
-Aqua Grenade
-= Granada aquática
-Shockwave
-= Onda de choque
-Chainmine
-= Mina em cadeia
-Hemostat
-= Hemostático
-Small Med Pak
-= Kit médico pequeno
-Medium Med Pak
-= Kit médico médio
-Large Med Pak
-= Kit médico grande
-Resuscitation Pak
-= Kit de ressuscitação
 
 # Warcraft II: Tides of Darkness
 
 A .SAV file from the game folder of the DOS version. Gold, lumber and oil. Close the game first.
 = Um arquivo .SAV da pasta do jogo da versão DOS. Ouro, madeira e petróleo. Feche o jogo antes.
-Game screen: gold, lumber and oil
-= Tela do jogo: ouro, madeira e petróleo
-Lumber
-= Madeira
 
 # The Godfather: The Game
 
@@ -57861,8 +56597,6 @@ A .ugd file from the NFS Underground folder. Money. Close the game first.
 
 A player001.sav file from the Savegame folder. Money. Close the game first.
 = Um arquivo player001.sav da pasta Savegame. Dinheiro. Feche o jogo antes.
-<name>.hws from the saves folder in the game's folder. Each player's class, money, lives, health, mana and potion, the difficulty and the modifiers. Close the game first.
-= <nome>.hws da pasta saves, na pasta do jogo. A classe, o dinheiro, as vidas, a saúde, a mana e a poção de cada jogador, a dificuldade e os modificadores. Feche o jogo primeiro.
 
 Game screen: each player's class, money, lives, health, mana and potion, the difficulty and the modifiers
 = Tela do jogo: a classe, o dinheiro, as vidas, a saúde, a mana e a poção de cada jogador, a dificuldade e os modificadores
@@ -57899,58 +56633,6 @@ Double lives
 
 5x mana regeneration
 = Regeneração de mana x5
-MEOW Coupons
-= Cupons MEOW
-Island box
-= Caixa da ilha
-Dressers
-= Armários
-Secret storage
-= Depósito secreto
-garden.dat, or garden_plus.dat after the Welcome amiibo update. Each resident's Bells, medals and items, turnip prices and the villagers.
-= garden.dat, ou garden_plus.dat depois da atualização Welcome amiibo. Sinos, medalhas e itens de cada residente, preços dos nabos e os vizinhos.
-Close the game first. Wrapped presents and event items are shown but not changed.
-= Feche o jogo primeiro. Presentes embrulhados e itens de eventos são mostrados, mas não alterados.
-Game screen: each resident's Bells, medals, MEOW Coupons, pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers
-= Tela do jogo: sinos, medalhas, cupons MEOW, bolsos, caixa da ilha, armários e depósito secreto de cada residente, preços dos nabos, fruta nativa e os vizinhos
-Poké Coupons
-= Poké Cupons
-Heart gauge
-= Medidor do coração
-Scents
-= Essências
-Battle CDs
-= CDs de batalha
-Shadow move
-= Golpe sombrio
-IVs
-= IVs
-EVs
-= EVs
-Move 1
-= Golpe 1
-Move 2
-= Golpe 2
-Move 3
-= Golpe 3
-Move 4
-= Golpe 4
-{0}: this pocket has room for {1} different items
-= {0}: neste bolso cabem {1} itens diferentes
-{0}: all EVs together can be at most 510
-= {0}: a soma de todos os EVs pode ser no máximo 510
-A .gci file from Dolphin or a memory card. Money, the bag and every Pokémon in the party and the PC, from the newest save in the file.
-= Um arquivo .gci do Dolphin ou de um cartão de memória. Dinheiro, bolsa e todos os Pokémon da equipe e do PC, do save mais recente do arquivo.
-A .gci file from Dolphin or a memory card. Money, the bag, Battle CDs and every Pokémon in the party and the PC, from the newest save in the file.
-= Um arquivo .gci do Dolphin ou de um cartão de memória. Dinheiro, bolsa, CDs de batalha e todos os Pokémon da equipe e do PC, do save mais recente do arquivo.
-Game screen: money, Poké Coupons, the bag, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge
-= Tela do jogo: dinheiro, Poké Cupons, a bolsa e todos os Pokémon da equipe e do PC: nível, golpes, item segurado, amizade, IVs, EVs e o medidor do coração dos Pokémon sombrios
-Pokémon
-= Pokémon
-WayneTech Chips
-= Chips WayneTech
-Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
-= Tela do jogo: studs, chips WayneTech e tempo de jogo; a criptografia é resolvida para você e todo o resto está na Árvore.
 
 # SiN
 
@@ -58579,9 +57261,6 @@ Water Orb lit
 White Yoshi
 = Yoshi branco
 
-Library
-= Biblioteca
-
 Fuselages
 = Fuselagens
 
@@ -58619,34 +57298,34 @@ A decrypted save.dat. Kisuke and Momohime each have a column for every slot in u
 = Um save.dat descriptografado. Kisuke e Momohime têm uma coluna para cada espaço em uso. A experiência acompanha o nível.
 
 Slot 1: Kisuke
-= Espaço 1: Kisuke
+= Slot 1: Kisuke
 
 Slot 1: Momohime
-= Espaço 1: Momohime
+= Slot 1: Momohime
 
 Slot 2: Kisuke
-= Espaço 2: Kisuke
+= Slot 2: Kisuke
 
 Slot 2: Momohime
-= Espaço 2: Momohime
+= Slot 2: Momohime
 
 Slot 3: Kisuke
-= Espaço 3: Kisuke
+= Slot 3: Kisuke
 
 Slot 3: Momohime
-= Espaço 3: Momohime
+= Slot 3: Momohime
 
 Slot 4: Kisuke
-= Espaço 4: Kisuke
+= Slot 4: Kisuke
 
 Slot 4: Momohime
-= Espaço 4: Momohime
+= Slot 4: Momohime
 
 Slot 5: Kisuke
-= Espaço 5: Kisuke
+= Slot 5: Kisuke
 
 Slot 5: Momohime
-= Espaço 5: Momohime
+= Slot 5: Momohime
 
 Progress and the Chao garden are two files, and both open here. Times are in hundredths of a second: 6000 is one minute.
 = O progresso e o jardim Chao são dois arquivos, e ambos abrem aqui. Os tempos estão em centésimos de segundo: 6000 é um minuto.
@@ -60490,3 +59169,2223 @@ Ellie
 
 Abby
 = Abby
+
+# data/games, indies 5
+
+# src/game_ui/darkest.rs
+
+# src/game_ui/isaac.rs, src/games.rs
+
+GTA3sf*.b, or a PlayStation 2 save. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
+= GTA3sf*.b, ou um save de PlayStation 2. O dinheiro é guardado em dois lugares; saúde, armadura e as armas carregadas com a munição podem ser definidas.
+
+GTAVCsf*.b, or a PlayStation 2 save. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
+= GTAVCsf*.b, ou um save de PlayStation 2. O dinheiro é guardado em dois lugares; saúde, armadura e as armas carregadas com a munição podem ser definidas.
+
+A PlayStation 2 save of .hack//G.U. Rebirth, Reminisce or Redemption: one data file of the save folder (Tools › Open another file in this archive lists the others). Haseo and everyone who joins the party, with level, experience toward the next level, GP, HP, SP, attack, defense and elements.
+= Um save de PlayStation 2 de .hack//G.U. Rebirth, Reminisce ou Redemption: um arquivo data da pasta de saves (Ferramentas › Abrir outro arquivo deste pacote lista os demais). Haseo e todos que entram no grupo, com nível, experiência para o próximo nível, GP, HP, SP, ataque, defesa e elementos.
+
+The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game.
+= Os valores próprios do personagem (livros e bobbleheads incluídos), de 1 a 100. Valores derivados como vida e capacidade de carga acompanham no jogo.
+
+No traits.
+= Sem traços.
+
+Horses
+= Cavalos
+
+# src/fmt/lastremnant.rs
+
+Amulet sockets
+= Encaixes do amuleto
+
+Barbara
+= Barbara
+
+Body armor (%)
+= Colete à prova de balas (%)
+
+Bullets that hit
+= Balas que acertaram
+
+Businesses
+= Negócios
+
+Catalina's robberies
+= Assaltos da Catalina
+
+Chi
+= Chi
+
+Chi (maximum)
+= Chi (máximo)
+
+Clip
+= Carregador
+
+Cloth, leather and thread
+= Tecido, couro e linha
+
+Crane
+= Guindaste
+
+Criminals killed
+= Criminosos mortos
+
+Delivered
+= Entregue
+
+Denise
+= Denise
+
+Dreamers' Mazes cleared
+= Labirintos dos sonhos concluídos
+
+Fighting styles
+= Estilos de luta
+
+Fires extinguished
+= Incêndios apagados
+
+Focus (maximum)
+= Foco (máximo)
+
+Franklin
+= Franklin
+
+Franklin's weapons
+= Armas do Franklin
+
+GTA3sfN.sav in Documents\\Rockstar Games\\GTA III Definitive Edition\\Profiles\\<id>. The save has no health, armor or weapons in it: the game hands those out again when it loads. Ticking a stunt jump also adds its point to the progress. Close the game first.
+= GTA3sfN.sav em Documents\Rockstar Games\GTA III Definitive Edition\Profiles\<id>. O save não guarda saúde, colete nem armas: o jogo os entrega de novo ao carregar. Marcar um salto acrobático também soma o ponto dele ao progresso. Feche o jogo antes.
+
+GTASAsfN.sav in Documents\\Rockstar Games\\GTA San Andreas Definitive Edition\\Profiles\\<id>. The story table says which mission each contact offers next. Skipping missions leaves out everything they would have changed, such as new areas and contacts, so keep a backup. Close the game first.
+= GTASAsfN.sav em Documents\Rockstar Games\GTA San Andreas Definitive Edition\Profiles\<id>. A tabela da história mostra qual missão cada contato oferece a seguir. Pular missões deixa de fora tudo o que elas mudariam, como novas áreas e contatos, então guarde um backup. Feche o jogo antes.
+
+GTAVCsfN.sav in Documents\\Rockstar Games\\GTA Vice City Definitive Edition\\Profiles\\<id>. A weapon picked for a slot comes with ammo. Close the game first.
+= GTAVCsfN.sav em Documents\Rockstar Games\GTA Vice City Definitive Edition\Profiles\<id>. A arma escolhida para um espaço já vem com munição. Feche o jogo antes.
+
+Game screen (story mode, PC): cash, health, armor, special ability, wanted level and skills of all three characters, their weapons with attachments, businesses, collectibles, the 100% checklist, statistics and the clock
+= Tela do jogo (modo história, PC): dinheiro, saúde, colete, habilidade especial, nível de procurado e habilidades dos três personagens, suas armas com acessórios, negócios, colecionáveis, a lista dos 100%, estatísticas e o relógio
+
+Game screen: guilders, kingsguilders and tokens, difficulty, each party member's experience, HP and MP, and all 554 remedies, sweets, meals, ingredients and materials by name, with a Max crafting materials button
+= Tela do jogo: guilders, guilders do reino e fichas, dificuldade, experiência, PV e PM de cada membro do grupo e todos os 554 remédios, doces, refeições, ingredientes e materiais pelo nome, com um botão de materiais de criação no máximo
+
+Game screen: money, health, armor and weapons by slot, body stats, skills, girlfriends, collectibles, territories and statistics, the next mission of 24 story contacts, the clock and weather
+= Tela do jogo: dinheiro, saúde, colete e armas por espaço, atributos corporais, habilidades, namoradas, colecionáveis, territórios e estatísticas, a próxima missão de 24 contatos da história, relógio e clima
+
+Game screen: money, health, armor and weapons by slot, hidden packages, mission rewards such as infinite sprint, the clock and weather, side jobs and statistics
+= Tela do jogo: dinheiro, saúde, colete e armas por espaço, pacotes escondidos, recompensas de missões como a corrida infinita, relógio e clima, trabalhos paralelos e estatísticas
+
+Game screen: money, hidden packages, the twenty unique stunt jumps, mission rewards such as infinite sprint, the clock and weather, and statistics
+= Tela do jogo: dinheiro, pacotes escondidos, os vinte saltos acrobáticos únicos, recompensas de missões como a corrida infinita, relógio e clima, e estatísticas
+
+Game screen: silver, level, experience, attributes, conversation skills, alignment, health, chi and focus, appearance and follower levels; fighting styles, gems and carried items are shown by name
+= Tela do jogo: prata, nível, experiência, atributos, habilidades de conversa, alinhamento, saúde, chi e foco, aparência e níveis dos seguidores; estilos de luta, gemas e itens carregados aparecem pelo nome
+
+Gang tags sprayed
+= Pichações de gangues cobertas
+
+Gem
+= Gema
+
+Girlfriends
+= Namoradas
+
+Grand Theft Auto V save: decrypted, and its checksum written again and encrypted when you save.
+= Save de Grand Theft Auto V: descriptografado; ao salvar, o checksum é regravado e o arquivo é criptografado de novo.
+
+Grip
+= Empunhadura
+
+Guilders
+= Guilders
+
+Headshots
+= Tiros na cabeça
+
+Health, chi and focus
+= Saúde, chi e foco
+
+Helena
+= Helena
+
+Higgledy sweets
+= Doces para higgledies
+
+Highest Firefighter level
+= Maior nível de bombeiro
+
+Highest Paramedic level
+= Maior nível de paramédico
+
+Highest Vigilante level
+= Maior nível de justiceiro
+
+Highest damage in one hit
+= Maior dano em um golpe
+
+Hobbies and pastimes
+= Hobbies e passatempos
+
+Ice cream sold
+= Sorvetes vendidos
+
+Import and export cars
+= Carros de importação e exportação
+
+Intimidation
+= Intimidação
+
+Katie
+= Katie
+
+Kingsguilders
+= Guilders do reino
+
+Lives saved
+= Vidas salvas
+
+Maximum armor
+= Colete máximo
+
+Meals
+= Refeições
+
+Meals cooked
+= Refeições preparadas
+
+Michael
+= Michael
+
+Michael's weapons
+= Armas do Michael
+
+Millie
+= Millie
+
+Next mission
+= Próxima missão
+
+Ore, wood and other materials
+= Minério, madeira e outros materiais
+
+Passed
+= Concluídas
+
+Photos taken
+= Fotos tiradas
+
+Pizzas delivered
+= Pizzas entregues
+
+Playing as
+= Jogando com
+
+Property destroyed ($)
+= Propriedade destruída ($)
+
+Property owned
+= Propriedades compradas
+
+Rampages passed
+= Matanças concluídas
+
+Random events
+= Eventos aleatórios
+
+Remedies
+= Remédios
+
+Rifle
+= Rifle
+
+SGTA5nnnn in Documents\\Rockstar Games\\GTA V\\Profiles\\<id> (story mode on PC; GTA Online is kept on Rockstar's servers and can't be edited). Close the game and turn off cloud saves in the Rockstar Games Launcher first, or the old save may come back. Collectible counts, the checklist and the completion figure are kept in step with each other. Ticking the checklist changes the record only: it doesn't play the activity for you.
+= SGTA5nnnn em Documents\Rockstar Games\GTA V\Profiles\<id> (modo história no PC; o GTA Online fica nos servidores da Rockstar e não pode ser editado). Feche o jogo e desative antes os saves na nuvem no Rockstar Games Launcher, ou o save antigo pode voltar. O número de colecionáveis, a lista e a porcentagem concluída ficam de acordo entre si. Marcar a lista muda só o registro: não joga a atividade por você.
+
+Safehouse visits
+= Visitas ao esconderijo
+
+Save title
+= Título do save
+
+Saved on
+= Salvo em
+
+Scope
+= Mira
+
+Sets every ingredient and crafting material in this list to 999, the most the game holds, including the ones you haven't found yet. Remedies, sweets and meals are left alone.
+= Põe cada ingrediente e material de criação desta lista em 999, o máximo do jogo, inclusive os que você ainda não encontrou. Remédios, doces e refeições não mudam.
+
+Side jobs
+= Trabalhos paralelos
+
+Side quests finished
+= Missões secundárias concluídas
+
+Skills used
+= Habilidades usadas
+
+Skirmishes won
+= Escaramuças vencidas
+
+Special ability (%)
+= Habilidade especial (%)
+
+Spell upgrades
+= Melhorias de feitiços
+
+Spent on clothes ($)
+= Gasto em roupas ($)
+
+Spent on weapons ($)
+= Gasto em armas ($)
+
+Strangers and freaks
+= Estranhos e doidos
+
+Suppressor
+= Silenciador
+
+Taxi fares
+= Corridas de táxi
+
+Territories held
+= Territórios dominados
+
+This Ni no Kuni II save is cut short or damaged.
+= Este save de Ni no Kuni II está incompleto ou danificado.
+
+Time fought (seconds)
+= Tempo de luta (segundos)
+
+Time used (seconds)
+= Tempo de uso (segundos)
+
+Tint
+= Pintura
+
+Total
+= Total
+
+Total damage dealt
+= Dano total causado
+
+Trevor
+= Trevor
+
+Trevor's weapons
+= Armas do Trevor
+
+Unique jumps done
+= Saltos únicos concluídos
+
+Unique stunt jumps
+= Saltos acrobáticos únicos
+
+Wanted level
+= Nível de procurado
+
+Wanted stars attained
+= Estrelas de procurado obtidas
+
+Wanted stars evaded
+= Estrelas de procurado despistadas
+
+Weapon upgrades
+= Melhorias de armas
+
+Weapons made
+= Armas criadas
+
+data.bin in the USERDATA00 … USERDATA31 and AUTOSAVE folders of Steam\\userdata\\<account>\\589360\\remote. Every item is listed, held or not: give one you don't have a count to add it, or set a count to 0 to take the item out. Close the game and turn Steam Cloud off for it first, or the old save may come back. Saves from before the expansions have room for fewer items, so some you don't have are missing from their lists.
+= data.bin nas pastas USERDATA00 … USERDATA31 e AUTOSAVE de Steam\userdata\<account>\589360\remote. Todos os itens aparecem, tendo ou não: dê uma quantidade a um que falta para adicioná-lo, ou ponha 0 para retirá-lo. Feche o jogo e desative antes o Steam Cloud para ele, ou o save antigo pode voltar. Saves de antes das expansões têm menos espaço, então faltam nas listas alguns itens que você não tem.
+
+save.sac in the save\\<save name> folders where the game is installed. Alignment runs from 0 (Closed Fist) to 255 (Open Palm), with 128 in the middle. Raising the level here gives no attribute points by itself: set those under Unspent attribute points.
+= save.sac nas pastas save\<save name> onde o jogo está instalado. O alinhamento vai de 0 (Punho Fechado) a 255 (Palma Aberta), com 128 no meio. Aumentar o nível aqui não dá pontos de atributo: defina-os nos pontos de atributo não gastos.
+
+Charm (persuasion)
+= Charme (persuasão)
+
+Closed Fist to Open Palm
+= De Punho Fechado a Palma Aberta
+
+Mind (focus)
+= Mente (foco)
+
+Saved game
+= Jogo salvo
+
+Spirit (chi)
+= Espírito (chi)
+
+Grenade Throwing
+= Arremesso de granadas
+
+Shooting from Horseback
+= Tiro a cavalo
+
+sg00.sav and the others from Documents\\Mount&Blade With Fire and Sword\\Savegames\\<module>. New items are plain and go into free inventory slots you can see. Singleplayer saves only. Close the game first.
+= sg00.sav e os outros de Documents\Mount&Blade With Fire and Sword\Savegames\<module>. Os itens novos têm qualidade normal e vão para espaços livres visíveis do inventário. Só saves de um jogador. Feche o jogo antes.
+
+<save name>.ttn from %USERPROFILE%\\AppData\\LocalLow\\InXile Entertainment\\Torment\\Saves. The base value of a pool is its full size before bonuses from gear and effects. Supplies you already carry can be changed. Close the game first.
+= <nome>.ttn de %USERPROFILE%\AppData\LocalLow\InXile Entertainment\Torment\Saves. O valor base de uma reserva é o tamanho total sem bônus de equipamento e efeitos. Dá para mudar os suprimentos que você já carrega. Feche o jogo antes.
+
+Arcomage losses
+= Derrotas no Arcomage
+
+Arcomage wins
+= Vitórias no Arcomage
+
+Blood level
+= Nível de sangue
+
+Bounties collected
+= Recompensas coletadas
+
+Companions outside the party
+= Companheiros fora do grupo
+
+Fine
+= Multa
+
+Game screen: gold, food, alignment and fines, each party member's class, level, experience, skill points, health, spell points, attributes and resistances, every skill's level and rank, and which spells are learned
+= Tela do jogo: ouro, comida, alinhamento e multas, a classe, nível, experiência, pontos de habilidade, vida, pontos de magia, atributos e resistências de cada membro do grupo, o nível e o grau de cada habilidade e as magias aprendidas
+
+Game screen: shillings, XP to spend, health, blood, deaths, and the count of every serum, kind of ammunition and crafting material you have carried
+= Tela do jogo: xelins, XP para gastar, vida, sangue, mortes e a quantidade de cada soro, tipo de munição e material de criação que você já carregou
+
+Game screen: shins, and for you and every companion the tier, the XP left to spend and the health, might, speed and intellect pools, plus how many of each healing item and other supplies you carry
+= Tela do jogo: shins e, para você e cada companheiro, o grau, o XP para gastar e as reservas de vida, poder, velocidade e intelecto, além de quantos itens de cura e outros suprimentos você carrega
+
+GameSave_Slot<n>.sav from %LOCALAPPDATA%\\AVGame\\Saved\\SaveGames. The level goes up when you spend XP in the game. Items are listed once you have carried them. Close the game first.
+= GameSave_Slot<n>.sav de %LOCALAPPDATA%\AVGame\Saved\SaveGames. O nível sobe quando você gasta XP no jogo. Os itens aparecem depois que você já os carregou. Feche o jogo antes.
+
+Gold in the bank
+= Ouro no banco
+
+Health (base)
+= Saúde (base)
+
+Intellect (base)
+= Intelecto (base)
+
+Might (base)
+= Poder (base)
+
+Party money
+= Dinheiro do grupo
+
+Prison terms
+= Prisões
+
+Scrap and valuables
+= Sucata e objetos de valor
+
+Shillings
+= Xelins
+
+Shins
+= Shins
+
+Skill resets
+= Redefinições de habilidades
+
+Speed (base)
+= Velocidade (base)
+
+XP to spend
+= XP para gastar
+
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= Este save ({0} MB) é grande demais para abrir como árvore na versão do navegador, então é mostrado em hexadecimal. Use o aplicativo para computador para este, ou use a busca de valores.
+
+A number is how many copies you own. Cards you don't have yet can be added, one copy each.
+= O número indica quantas cópias você tem. As cartas que faltam podem ser adicionadas, uma cópia de cada.
+
+# Borderlands (2009)
+Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData): level, experience, skill points, money, skill levels and ammunition. Every weapon, shield, grenade mod and class mod is listed with its item level.
+= Save0001.sav e os outros de Documents\My Games\Borderlands\SaveData (a edição Enhanced os guarda em Borderlands GOTY Enhanced\WillowGame\SaveData): nível, experiência, pontos de habilidade, dinheiro, níveis de habilidade e munição. Cada arma, escudo, mod de granada e mod de classe aparece com o seu nível de item.
+
+Realistic driving
+= Direção realista
+
+The player of this Minecraft Bedrock world. Close the world in the game before you save. After you have played, open the newest .log file instead: the game starts a new one.
+= O jogador deste mundo do Minecraft Bedrock. Feche o mundo no jogo antes de salvar e, depois de jogar, abra o .log mais recente: o jogo cria um novo.
+
+Potion
+= Poção
+
+Potion {0}
+= Poção {0}
+
+{0} (longer)
+= {0} (mais longa)
+
+Air jump
+= Pulo no ar
+
+Bond
+= Vínculo
+
+Campus
+= Campus
+
+Can jump attack
+= Pode atacar pulando
+
+Can spin attack
+= Pode usar o ataque giratório
+
+Can throw the sword
+= Pode lançar a espada
+
+Cannon slag
+= Escória de canhão
+
+Chainsaw Blaster rounds
+= Munição do blaster de motosserra
+
+Christopher's items
+= Itens de Christopher
+
+Crow skulls spent
+= Crânios de corvo gastos
+
+Dark armor
+= Armadura sombria
+
+Dashes in the air
+= Arrancadas no ar
+
+Heals left
+= Curas restantes
+
+Jumps in the air
+= Pulos no ar
+
+Kudosh
+= Kudosh
+
+Lances
+= Lanças
+
+Left to pay
+= Falta pagar
+
+Levels unlocked
+= Fases desbloqueadas
+
+Life restored by a heal
+= Vida dada por cura
+
+Light bulbs
+= Lâmpadas
+
+Loaded rounds
+= Balas carregadas
+
+Loans
+= Empréstimos
+
+Lollipops
+= Pirulitos
+
+Megabeam
+= Megafeixe
+
+Most heals
+= Máximo de curas
+
+Most life
+= Máximo de vida
+
+Nick tickets
+= Bilhetes do Nick
+
+People on campus
+= Pessoas no campus
+
+Platinum medals
+= Medalhas de platina
+
+Ranking mode
+= Modo ranking
+
+Recompile
+= Recompilar
+
+Respawn
+= Renascer
+
+Retcher cysts
+= Cistos de regurgitador
+
+Roberto's items
+= Itens de Roberto
+
+Roberto's storage box
+= Baú de Roberto
+
+Slow time
+= Desacelerar o tempo
+
+Spin attack level
+= Nível do ataque giratório
+
+Spitter fangs
+= Presas de cuspidor
+
+Story mode
+= Modo história
+
+Sword throw level
+= Nível do lançamento da espada
+
+Weapons unlocked
+= Armas desbloqueadas
+
+Zombie medals
+= Medalhas zumbi
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Money, loans, and every staff member's rank, experience, salary, energy and happiness. Close the game first.
+= <number>.sav de %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Dinheiro, empréstimos e o cargo, a experiência, o salário, a energia e a felicidade de cada funcionário. Feche o jogo primeiro.
+
+Game screen: money, loans, and every staff member's rank, experience, salary, energy and happiness
+= Tela do jogo: dinheiro, empréstimos e o cargo, a experiência, o salário, a energia e a felicidade de cada funcionário
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Money, loans, salaries, and the energy and happiness of everyone on campus. Close the game first.
+= <number>.sav de %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Dinheiro, empréstimos, salários, e a energia e a felicidade de todos no campus. Feche o jogo primeiro.
+
+Game screen: money, loans, salaries, and the energy and happiness of everyone on campus
+= Tela do jogo: dinheiro, empréstimos, salários, e a energia e a felicidade de todos no campus
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. The Kudosh you spend on new items. Close the game first.
+= career.csav de %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Os Kudosh que você gasta em itens novos. Feche o jogo primeiro.
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. The Kudosh you spend on new items. Close the game first.
+= career.csav de %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Os Kudosh que você gasta em itens novos. Feche o jogo primeiro.
+
+<map>.sav from <Steam>\steamapps\common\WRATH\kp1\data\profiles. Health, armor and the ammunition of every weapon. Close the game first.
+= <map>.sav de <Steam>\steamapps\common\WRATH\kp1\data\profiles. Vida, armadura e a munição de cada arma. Feche o jogo primeiro.
+
+Game screen: health, armor and the ammunition of every weapon
+= Tela do jogo: vida, armadura e a munição de cada arma
+
+Recompile.sav from %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bits, abilities, weapons, and jumps and dashes in the air. Close the game first.
+= Recompile.sav de %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bits, habilidades, armas, e pulos e arrancadas no ar. Feche o jogo primeiro.
+
+Game screen: bits, abilities, weapons, and jumps and dashes in the air
+= Tela do jogo: bits, habilidades, armas, e pulos e arrancadas no ar
+
+slot1.sav from %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Money, life, stamina and heals. Close the game first.
+= slot1.sav de %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Dinheiro, vida, vigor e curas. Feche o jogo primeiro.
+
+Game screen: money, life, stamina and heals
+= Tela do jogo: dinheiro, vida, vigor e curas
+
+PlayerSlot<n>.sav from %LOCALAPPDATA%\Storybook\Saved\SaveGames. Light bulbs, moves and sword upgrades. Close the game first.
+= PlayerSlot<n>.sav de %LOCALAPPDATA%\Storybook\Saved\SaveGames. Lâmpadas, movimentos e melhorias da espada. Feche o jogo primeiro.
+
+Game screen: light bulbs, moves and sword upgrades
+= Tela do jogo: lâmpadas, movimentos e melhorias da espada
+
+lollipop.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode. Close the game first.
+= lollipop.sav de %LOCALAPPDATA%\<game>\Saved\SaveGames. Medalhas, vida, pirulitos, munição do blaster de motosserra e bilhetes do Nick, nos modos história e ranking. Feche o jogo primeiro.
+
+Game screen: medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode
+= Tela do jogo: medalhas, vida, pirulitos, munição do blaster de motosserra e bilhetes do Nick, nos modos história e ranking
+
+GameSave.sav from %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames. The crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked. Close the game first.
+= GameSave.sav de %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames. Os crânios de corvo gastos (diminua o número para gastá-los de novo), e as armas e fases desbloqueadas. Feche o jogo primeiro.
+
+Game screen: the crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked
+= Tela do jogo: os crânios de corvo gastos (diminua o número para gastá-los de novo), e as armas e fases desbloqueadas
+
+FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box. Close the game first.
+= FobiaSave<n>.sav de %LOCALAPPDATA%\Fobia\Saved\SaveGames. Vida, pontos de melhoria, balas carregadas e a quantidade de cada item que você carrega ou guarda no baú. Feche o jogo primeiro.
+
+Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
+= Tela do jogo: vida, pontos de melhoria, balas carregadas e a quantidade de cada item que você carrega ou guarda no baú
+
+Game screen: gold, soul cores, ingots and health
+= Tela do jogo: ouro, núcleos de alma, lingotes e vida
+
+A .profile file from the Save folder. Money, upgrade points and items. Close the game first.
+= Um arquivo .profile da pasta Save. Dinheiro, pontos de melhoria e itens. Feche o jogo antes.
+
+Game screen: money, upgrade points and items
+= Tela do jogo: dinheiro, pontos de melhoria e itens
+
+Knowledge fragments
+= Fragmentos de conhecimento
+
+Ingots, tier 1
+= Lingotes, nível 1
+
+Ingots, tier 2
+= Lingotes, nível 2
+
+Ingots, tier 3
+= Lingotes, nível 3
+
+Highest health
+= Vida máxima
+
+Shelly
+= Shelly
+
+Acceleration boots
+= Botas de aceleração
+
+Holo Bombshells
+= Holo Bombshells
+
+Power enhancers
+= Amplificadores de poder
+
+Game screen: shields, ammo, weapons and Force powers
+= Tela do jogo: escudos, munição, armas e poderes da Força
+
+SAVE0 to SAVE7 from the SAVEGAME folder. Credits, rank and upgrades. Close the game first.
+= SAVE0 a SAVE7 da pasta SAVEGAME. Créditos, patente e melhorias. Feche o jogo antes.
+
+Game screen: credits, rank and upgrades
+= Tela do jogo: créditos, patente e melhorias
+
+A .blk file from the XBlades folder. Souls and skills. Close the game first.
+= Um arquivo .blk da pasta XBlades. Almas e habilidades. Feche o jogo antes.
+
+Game screen: souls and skills
+= Tela do jogo: almas e habilidades
+
+A .OverdoseSave file from the Saves folder. Gold. Close the game first.
+= Um arquivo .OverdoseSave da pasta Saves. Ouro. Feche o jogo antes.
+
+Game screen: gold
+= Tela do jogo: ouro
+
+Ayumi
+= Ayumi
+
+Belial
+= Belial
+
+Jedi rank
+= Patente Jedi
+
+Races finished
+= Corridas concluídas
+
+Places finished
+= Locais concluídos
+
+Bacta tanks
+= Tanques de bacta
+
+Rail charges
+= Cargas de trilho
+
+Force Jump
+= Salto da Força
+
+Force Speed
+= Velocidade da Força
+
+Force Seeing
+= Visão da Força
+
+Force Pull
+= Puxão da Força
+
+Force Healing
+= Cura da Força
+
+Force Persuasion
+= Persuasão da Força
+
+Force Blinding
+= Cegueira da Força
+
+Force Absorb
+= Absorção da Força
+
+Force Protection
+= Proteção da Força
+
+Force Throw
+= Arremesso da Força
+
+Force Grip
+= Aperto da Força
+
+Force Lightning
+= Relâmpago da Força
+
+Force Destruction
+= Destruição da Força
+
+Deadly Sight
+= Olhar mortal
+
+Stormtrooper rifle
+= Rifle de stormtrooper
+
+Bowcaster
+= Besta laser
+
+Imperial repeater
+= Repetidor imperial
+
+Rail detonator
+= Detonador de trilho
+
+Concussion rifle
+= Rifle de concussão
+
+Lightsaber
+= Sabre de luz
+
+BlasTech pistol
+= Pistola BlasTech
+
+Scoped rifle
+= Rifle com mira
+
+Tusken prod
+= Bastão tusken
+
+Carbonite gun
+= Arma de carbonita
+
+Sequencer charges
+= Cargas sequenciais
+
+Offensive
+= Ofensiva
+
+Force mana
+= Mana da Força
+
+<Steam library>\\steamapps\\common\\Jedi Knight Mysteries of the Sith\\player
+= <Steam library>\steamapps\common\Jedi Knight Mysteries of the Sith\player
+
+Game screen: rings, lives and upgrades
+= Tela do jogo: anéis, vidas e melhorias
+
+SaveGame.xom from the game's save folder. Coins and shop items. Close the game first.
+= SaveGame.xom da pasta de saves do jogo. Moedas e itens da loja. Feche o jogo antes.
+
+Game screen: coins and shop items
+= Tela do jogo: moedas e itens da loja
+
+A .usa file from the Save folder. Coins. Close the game first.
+= Um arquivo .usa da pasta Save. Moedas. Feche o jogo antes.
+
+Black market rings
+= Anéis do mercado negro
+
+Metal Sonic emblems
+= Emblemas do Metal Sonic
+
+Story open
+= História aberta
+
+Light Speed Shoes
+= Tênis de velocidade da luz
+
+Crystal Ring
+= Anel de cristal
+
+Ancient Light
+= Luz ancestral
+
+Jet Anklet
+= Tornozeleira a jato
+
+Rhythm Badge
+= Insígnia do ritmo
+
+Shovel Claw
+= Garra escavadora
+
+Fighting Gloves
+= Luvas de combate
+
+Warrior Feather
+= Pena de guerreira
+
+Long Hammer
+= Martelo longo
+
+Jet Booster
+= Propulsor a jato
+
+Laser Blaster
+= Blaster a laser
+
+Power Rod
+= Vara potente
+
+Items unlocked
+= Itens desbloqueados
+
+Moustaches
+= Bigodes
+
+Voices
+= Vozes
+
+Game styles
+= Estilos de jogo
+
+Game screen: medipacks, weapons and ammo
+= Tela do jogo: kits médicos, armas e munição
+
+A savegame file from the game folder. Medipacks, flares, weapons and ammo. Close the game first.
+= Um arquivo savegame da pasta do jogo. Kits médicos, sinalizadores, armas e munição. Feche o jogo antes.
+
+Game screen: medipacks, flares, weapons and ammo
+= Tela do jogo: kits médicos, sinalizadores, armas e munição
+
+save099.sav from the remote folder. Levels, kills and heists. Close the game first.
+= save099.sav da pasta remote. Níveis, abates e assaltos. Feche o jogo antes.
+
+Game screen: levels, kills and heists
+= Tela do jogo: níveis, abates e assaltos
+
+A .sav file from the saves folder. Ammo. Close the game first.
+= Um arquivo .sav da pasta saves. Munição. Feche o jogo antes.
+
+Game screen: ammo
+= Tela do jogo: munição
+
+A .sav file from the saves folder. Challenges. Close the game first.
+= Um arquivo .sav da pasta saves. Desafios. Feche o jogo antes.
+
+Game screen: challenges
+= Tela do jogo: desafios
+
+Assault
+= Assalto
+
+Technician
+= Técnico
+
+Sentry gun
+= Torreta
+
+Trip mine
+= Mina com fio
+
+Total earned
+= Total ganho
+
+Earned towards the next level
+= Ganho para o próximo nível
+
+Needed for the next level
+= Necessário para o próximo nível
+
+Times downed
+= Vezes derrubado
+
+Times in custody
+= Vezes sob custódia
+
+Started
+= Iniciados
+
+Heists
+= Assaltos
+
+Medium
+= Médio
+
+Checkpoints
+= Pontos de controle
+
+Checkpoints with weapons
+= Pontos de controle com armas
+
+Level name
+= Nome da fase
+
+Save number
+= Número do save
+
+Magnum ammo
+= Munição de Magnum
+
+Uzi ammo
+= Munição de Uzi
+
+Automatic pistol ammo
+= Munição de pistolas automáticas
+
+M16 ammo
+= Munição de M16
+
+MP5 ammo
+= Munição de MP5
+
+Desert Eagle ammo
+= Munição de Desert Eagle
+
+HK ammo
+= Munição de HK
+
+Revolver ammo
+= Munição de revólver
+
+Revolver or Desert Eagle
+= Revólver ou Desert Eagle
+
+Revolver or Desert Eagle ammo
+= Munição de revólver ou Desert Eagle
+
+Shotgun normal ammo
+= Munição normal de escopeta
+
+Shotgun wideshot ammo
+= Munição de dispersão de escopeta
+
+Super grenades
+= Supergranadas
+
+Flash grenades
+= Granadas de luz
+
+Crossbow normal ammo
+= Virotes normais
+
+Crossbow poison ammo
+= Virotes venenosos
+
+Crossbow explosive ammo
+= Virotes explosivos
+
+Grappling gun ammo
+= Munição do gancho
+
+Laser sight
+= Mira a laser
+
+Binoculars
+= Binóculos
+
+Binoculars or headset
+= Binóculos ou fone
+
+Lara
+= Lara
+
+SP_ and your profile name, ending in .uvx, from the Saves folder. Credits and career stats. Close the game first.
+= SP_ com o nome do seu perfil, terminado em .uvx, da pasta Saves. Créditos e estatísticas da carreira. Feche o jogo antes.
+
+Game screen: credits and career stats
+= Tela do jogo: créditos e estatísticas da carreira
+
+Goals
+= Gols
+
+Matches
+= Partidas
+
+Gewehr 98 grenades
+= Granadas de Gewehr 98
+
+SMLE grenades
+= Granadas de SMLE
+
+Flare gun
+= Pistola sinalizadora
+
+Vampire gun
+= Arma vampírica
+
+Vampire gun shells
+= Cartuchos da arma vampírica
+
+Vampire gun rockets
+= Foguetes da arma vampírica
+
+Vampire gun fire
+= Fogo da arma vampírica
+
+Bayonets
+= Baionetas
+
+Stick grenades
+= Granadas de cabo
+
+Stick grenade bundles
+= Feixes de granadas
+
+Mills bombs
+= Granadas Mills
+
+Gas grenades
+= Granadas de gás
+
+Gas lamps
+= Lampiões a gás
+
+M4 Carbine
+= M4 Carbine
+
+M249
+= M249
+
+RPG-7
+= RPG-7
+
+BAR 1918
+= BAR 1918
+
+Gewehr 98
+= Gewehr 98
+
+Luger
+= Luger
+
+MG 08-15
+= MG 08-15
+
+MP 18
+= MP 18
+
+SMLE
+= SMLE
+
+Unlimited
+= Ilimitado
+
+Game screen: tech orbs and ammo
+= Tela do jogo: orbes tecnológicos e munição
+
+A .usa file from the Save folder. Health, ammo and mission stats. Close the game first.
+= Um arquivo .usa da pasta Save. Vida, munição e estatísticas da missão. Feche o jogo antes.
+
+Game screen: health, ammo and mission stats
+= Tela do jogo: vida, munição e estatísticas da missão
+
+A .uvx file from the Saves folder. Career stats. Close the game first.
+= Um arquivo .uvx da pasta Saves. Estatísticas da carreira. Feche o jogo antes.
+
+Game screen: career stats
+= Tela do jogo: estatísticas da carreira
+
+SteelRats.sav from the SaveGames folder. Junk and riders. Close the game first.
+= SteelRats.sav da pasta SaveGames. Sucata e motociclistas. Feche o jogo antes.
+
+Game screen: junk and riders
+= Tela do jogo: sucata e motociclistas
+
+skill_manager.bin from the Epistory folder. Skill points. Close the game first.
+= skill_manager.bin da pasta Epistory. Pontos de habilidade. Feche o jogo antes.
+
+Monkey
+= Monkey
+
+Riders unlocked
+= Motociclistas desbloqueados
+
+Jimmy
+= Jimmy
+
+Randy
+= Randy
+
+Toshi
+= Toshi
+
+Tech orbs
+= Orbes tecnológicos
+
+Combat upgrades
+= Melhorias de combate
+
+Staff upgrades
+= Melhorias do cajado
+
+Shield upgrades
+= Melhorias do escudo
+
+Plasma ammo
+= Munição de plasma
+
+Stun ammo
+= Munição atordoante
+
+5.56 mm ammo
+= Munição 5,56 mm
+
+7.62 mm NATO ammo
+= Munição 7,62 mm OTAN
+
+7.62 mm belt ammo
+= Munição 7,62 mm em fita
+
+7.62 mm Warsaw Pact ammo
+= Munição 7,62 mm do Pacto de Varsóvia
+
+.45 ammo
+= Munição .45
+
+M79 grenades
+= Granadas de M79
+
+M79 buckshot
+= Chumbo grosso de M79
+
+RPG-7 rockets
+= Foguetes de RPG-7
+
+Game screen: health, beans, potions and house points
+= Tela do jogo: vida, feijõezinhos, poções e pontos das casas
+
+Save0.usa in the folder of each slot
+= Save0.usa na pasta de cada espaço
+
+Wiggenweld potions
+= Poções Wiggenweld
+
+Wiggentree bark
+= Casca de Wiggentree
+
+Flobberworm mucus
+= Muco de verme-cego
+
+Game screen: seteks, magic rings and character attributes
+= Tela do jogo: seteks, anéis mágicos e atributos do personagem
+
+A playdata file from the savedata folder. Credits. Close the game first.
+= Um arquivo playdata da pasta savedata. Créditos. Feche o jogo antes.
+
+Game screen: credits
+= Tela do jogo: créditos
+
+The registry values of Iron Marines. Tech points and credits. Close the game first.
+= Os valores do registro do Iron Marines. Pontos de tecnologia e créditos. Feche o jogo antes.
+
+Game screen: tech points and credits
+= Tela do jogo: pontos de tecnologia e créditos
+
+Seteks
+= Seteks
+
+Magic rings
+= Anéis mágicos
+
+Body resistance
+= Resistência corporal
+
+Fight experience
+= Experiência de luta
+
+Saved games
+= Jogos salvos
+
+Newest save
+= Save mais recente
+
+Dan
+= Dan
+
+Game screen: cash, ammo, armor and weapons
+= Tela do jogo: dinheiro, munição, armadura e armas
+
+The game.ssv file from the folder of a save. Mana, ammo, weapons and spells. Close the game first.
+= O arquivo game.ssv da pasta de um save. Mana, munição, armas e feitiços. Feche o jogo antes.
+
+Game screen: mana, ammo, weapons and spells
+= Tela do jogo: mana, munição, armas e feitiços
+
+The Save.usa file from a folder in Saves. Ammo. Close the game first.
+= O arquivo Save.usa de uma pasta em Saves. Munição. Feche o jogo antes.
+
+Save.usa in the folder of each save
+= Save.usa na pasta de cada save
+
+Pipe
+= Cano
+
+Bazooka
+= Bazuca
+
+.308 rounds
+= Balas .308
+
+Jacket
+= Jaqueta
+
+Leg armor
+= Proteção de pernas
+
+Heavy helmet
+= Capacete pesado
+
+Heavy jacket
+= Jaqueta pesada
+
+Heavy leg armor
+= Proteção de pernas pesada
+
+Mana and ammo
+= Mana e munição
+
+Offensive mana
+= Mana ofensiva
+
+Defensive mana
+= Mana defensiva
+
+Storm Bow arrows
+= Flechas do Arco da Tempestade
+
+Phoenix Bow arrows
+= Flechas do Arco da Fênix
+
+Hellstaff ammo
+= Munição do Cajado Infernal
+
+Flying Fist
+= Punho Voador
+
+Hellstaff
+= Cajado Infernal
+
+Magic missiles
+= Mísseis mágicos
+
+Storm Bow
+= Arco da Tempestade
+
+Phoenix Bow
+= Arco da Fênix
+
+Firewall
+= Parede de Fogo
+
+Sphere of Annihilation
+= Esfera da Aniquilação
+
+Iron Doom
+= Perdição de Ferro
+
+Tome of Power
+= Tomo do Poder
+
+Ring of Repulsion
+= Anel de Repulsão
+
+Lightning Shield
+= Escudo de Relâmpagos
+
+Morph Ovum
+= Ovo da Metamorfose
+
+Meteor Swarm
+= Chuva de Meteoros
+
+Glock
+= Glock
+
+Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
+= Tela do jogo: atributos, experiência, pontos de aprendizado e itens do arquivo do mundo; as variáveis de script do SAVEDAT.SAV
+
+the world file and SAVEDAT.SAV in the folder of each save
+= o arquivo do mundo e SAVEDAT.SAV na pasta de cada save
+
+Torches
+= Tochas
+
+The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
+= O arquivo do mundo em que você está, como NEWWORLD.SAV, da pasta de um save. Atributos, pontos de aprendizado e itens. Feche o jogo primeiro.
+
+Game screen: needs, medicine and the canteen in every save
+= Tela do jogo: necessidades, remédios e o cantil de cada save
+
+Saved at
+= Salvo em
+
+Canteen
+= Cantil
+
+Basic Medicine
+= Remédio básico
+
+Extra Strength Medicine
+= Remédio extraforte
+
+Mental Stimulant
+= Estimulante mental
+
+Adrenaline Stimulant
+= Estimulante de adrenalina
+
+Clarity Tonic
+= Tônico da clareza
+
+Herculean Tonic
+= Tônico hercúleo
+
+Agent X
+= Agente X
+
+Agent Y
+= Agente Y
+
+Agent Z
+= Agente Z
+
+Game screen: shields, energy, weapons and ammo
+= Tela do jogo: escudos, energia, armas e munição
+
+Laser
+= Laser
+
+Vauss Cannon
+= Canhão Vauss
+
+Microwave Cannon
+= Canhão de micro-ondas
+
+Plasma Cannon
+= Canhão de plasma
+
+Fusion Cannon
+= Canhão de fusão
+
+Super Laser
+= Super laser
+
+Mass Driver
+= Acelerador de massa
+
+Napalm Cannon
+= Canhão de napalm
+
+EMD Gun
+= Canhão EMD
+
+Omega Cannon
+= Canhão Ômega
+
+Concussion missiles
+= Mísseis de concussão
+
+Homing missiles
+= Mísseis teleguiados
+
+Impact Mortars
+= Morteiros de impacto
+
+Smart missiles
+= Mísseis inteligentes
+
+Mega missiles
+= Megamísseis
+
+Frag missiles
+= Mísseis de fragmentação
+
+Guided missiles
+= Mísseis guiados
+
+Napalm rockets
+= Foguetes de napalm
+
+Cyclone missiles
+= Mísseis ciclone
+
+Black Shark missiles
+= Mísseis Black Shark
+
+Game screen: health, armor, ammo, weapons and items
+= Tela do jogo: vida, armadura, munição, armas e itens
+
+Duke
+= Duke
+
+Episode
+= Episódio
+
+Chaingun Cannon
+= Canhão giratório
+
+Pipebombs
+= Bombas de cano
+
+Shrinker
+= Encolhedor
+
+Devastator
+= Devastador
+
+Laser Tripbombs
+= Minas a laser
+
+Freezethrower
+= Lança-gelo
+
+Expander
+= Expansor
+
+Portable Medkit
+= Kit médico portátil
+
+Steroids
+= Esteroides
+
+Holoduke
+= Holoduke
+
+Night Vision Goggles
+= Óculos de visão noturna
+
+Scuba Gear
+= Equipamento de mergulho
+
+Protective Boots
+= Botas de proteção
+
+Game screen: health, ammo, weapons and items
+= Tela do jogo: vida, munição, armas e itens
+
+Leonard
+= Leonard
+
+Alien Arm Gun
+= Canhão de braço alienígena
+
+Whiskey
+= Uísque
+
+Moonshine
+= Aguardente caseira
+
+Cow Pies
+= Bostas de vaca
+
+Snorkel
+= Snorkel
+
+Hip Waders
+= Botas de pesca
+
+Riot Gun
+= Escopeta de choque
+
+Sticky Bombs
+= Bombas adesivas
+
+Guardian Head
+= Cabeça de guardião
+
+Ripper Heart
+= Coração de estripador
+
+Gas Bombs
+= Bombas de gás
+
+Flash Bombs
+= Bombas de clarão
+
+Uzi
+= Uzi
+
+Missile Launcher
+= Lança-mísseis
+
+Grenade Launcher
+= Lança-granadas
+
+Rail Gun
+= Canhão elétrico
+
+Smoke Bomb
+= Bomba de fumaça
+
+Night Vision
+= Visão noturna
+
+Caltrops
+= Estrepes
+
+EVE
+= EVE
+
+First Aid Kits
+= Kits de primeiros socorros
+
+EVE Hypos
+= Seringas de EVE
+
+Pistol Rounds
+= Balas de pistola
+
+Armor-Piercing Pistol Rounds
+= Balas de pistola perfurantes
+
+Antipersonnel Pistol Rounds
+= Balas de pistola antipessoal
+
+Auto Rounds
+= Balas de metralhadora
+
+Armor-Piercing Auto Rounds
+= Balas de metralhadora perfurantes
+
+Antipersonnel Auto Rounds
+= Balas de metralhadora antipessoal
+
+00 Buck
+= Chumbo 00
+
+Electric Buck
+= Chumbo elétrico
+
+Exploding Buck
+= Chumbo explosivo
+
+Phosphorus Buck
+= Chumbo de fósforo
+
+Solid Slugs
+= Balotes
+
+Frag Grenades
+= Granadas de fragmentação
+
+Proximity Mines
+= Minas de proximidade
+
+Heat-Seeking RPGs
+= RPGs teleguiados por calor
+
+Heat-Seeking Rockets
+= Foguetes teleguiados por calor
+
+Liquid Nitrogen
+= Nitrogênio líquido
+
+Electric Gel
+= Gel elétrico
+
+Steel-Tip Bolts
+= Virotes com ponta de aço
+
+Incendiary Bolts
+= Virotes incendiários
+
+Trap Bolts
+= Virotes armadilha
+
+Film
+= Filme
+
+Automatic Hack Tools
+= Ferramentas de hackeamento automático
+
+Brass Tube
+= Tubo de latão
+
+Chlorophyll Solution
+= Solução de clorofila
+
+Distilled Water
+= Água destilada
+
+Empty Hypo
+= Seringa vazia
+
+Enzyme Sample
+= Amostra de enzima
+
+Glue
+= Cola
+
+Kerosene
+= Querosene
+
+Rubber Hose
+= Mangueira de borracha
+
+Shell Casing
+= Cápsula de bala
+
+Screw
+= Parafuso
+
+Drill Fuel
+= Combustível da broca
+
+Rivets
+= Rebites
+
+Heavy Rivets
+= Rebites pesados
+
+Trap Rivets
+= Rebites armadilha
+
+.50 Caliber Rounds
+= Balas calibre .50
+
+Armor-Piercing .50 Caliber Rounds
+= Balas perfurantes calibre .50
+
+Antipersonnel .50 Caliber Rounds
+= Balas antipessoal calibre .50
+
+Trap Spears
+= Arpões armadilha
+
+Rocket Spears
+= Arpões-foguete
+
+Remote Hack Darts
+= Dardos de hackeamento remoto
+
+Auto-Hack Darts
+= Dardos de hackeamento automático
+
+Mini-Turrets
+= Minitorretas
+
+Laser Cells
+= Células de laser
+
+Thermal Cells
+= Células térmicas
+
+Burst Cells
+= Células de rajada
+
+Money, ADAM, health, EVE, ammo and supplies in the level you saved in. Close the game first.
+= Dinheiro, ADAM, saúde, EVE, munição e suprimentos da fase em que você salvou. Feche o jogo antes.
+
+Game screen: money, ADAM, EVE, health, ammo, supplies and the invention components
+= Tela do jogo: dinheiro, ADAM, EVE, saúde, munição, suprimentos e os componentes de invenção
+
+Game screen: health, extinction points, ammo and items
+= Tela do jogo: vida, pontos de extinção, munição e itens
+
+Extinction points
+= Pontos de extinção
+
+Regina's health
+= Saúde de Regina
+
+Dylan's health
+= Saúde de Dylan
+
+Rocket Launcher
+= Lança-foguetes
+
+Solid Cannon
+= Canhão sólido
+
+Flame Launcher
+= Lança-chamas
+
+Submachine Gun
+= Submetralhadora
+
+Needle Gun
+= Arma de agulhas
+
+Aqua Grenade
+= Granada aquática
+
+Chainmine
+= Mina em cadeia
+
+Hemostat
+= Hemostático
+
+Small Med Pak
+= Kit médico pequeno
+
+Medium Med Pak
+= Kit médico médio
+
+Large Med Pak
+= Kit médico grande
+
+Resuscitation Pak
+= Kit de ressuscitação
+
+Game screen: gold, lumber and oil
+= Tela do jogo: ouro, madeira e petróleo
+
+<name>.hws from the saves folder in the game's folder. Each player's class, money, lives, health, mana and potion, the difficulty and the modifiers. Close the game first.
+= <nome>.hws da pasta saves, na pasta do jogo. A classe, o dinheiro, as vidas, a saúde, a mana e a poção de cada jogador, a dificuldade e os modificadores. Feche o jogo primeiro.
+
+MEOW Coupons
+= Cupons MEOW
+
+Island box
+= Caixa da ilha
+
+Dressers
+= Armários
+
+Secret storage
+= Depósito secreto
+
+garden.dat, or garden_plus.dat after the Welcome amiibo update. Each resident's Bells, medals and items, turnip prices and the villagers.
+= garden.dat, ou garden_plus.dat depois da atualização Welcome amiibo. Sinos, medalhas e itens de cada residente, preços dos nabos e os vizinhos.
+
+Close the game first. Wrapped presents and event items are shown but not changed.
+= Feche o jogo primeiro. Presentes embrulhados e itens de eventos são mostrados, mas não alterados.
+
+Game screen: each resident's Bells, medals, MEOW Coupons, pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers
+= Tela do jogo: sinos, medalhas, cupons MEOW, bolsos, caixa da ilha, armários e depósito secreto de cada residente, preços dos nabos, fruta nativa e os vizinhos
+
+Poké Coupons
+= Poké Cupons
+
+Heart gauge
+= Medidor do coração
+
+Scents
+= Essências
+
+Battle CDs
+= CDs de batalha
+
+Shadow move
+= Golpe sombrio
+
+IVs
+= IVs
+
+EVs
+= EVs
+
+Move 1
+= Golpe 1
+
+Move 2
+= Golpe 2
+
+Move 3
+= Golpe 3
+
+Move 4
+= Golpe 4
+
+{0}: this pocket has room for {1} different items
+= {0}: neste bolso cabem {1} itens diferentes
+
+{0}: all EVs together can be at most 510
+= {0}: a soma de todos os EVs pode ser no máximo 510
+
+A .gci file from Dolphin or a memory card. Money, the bag and every Pokémon in the party and the PC, from the newest save in the file.
+= Um arquivo .gci do Dolphin ou de um cartão de memória. Dinheiro, bolsa e todos os Pokémon da equipe e do PC, do save mais recente do arquivo.
+
+A .gci file from Dolphin or a memory card. Money, the bag, Battle CDs and every Pokémon in the party and the PC, from the newest save in the file.
+= Um arquivo .gci do Dolphin ou de um cartão de memória. Dinheiro, bolsa, CDs de batalha e todos os Pokémon da equipe e do PC, do save mais recente do arquivo.
+
+Game screen: money, Poké Coupons, the bag, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge
+= Tela do jogo: dinheiro, Poké Cupons, a bolsa e todos os Pokémon da equipe e do PC: nível, golpes, item segurado, amizade, IVs, EVs e o medidor do coração dos Pokémon sombrios
+
+Pokémon
+= Pokémon
+
+WayneTech Chips
+= Chips WayneTech
+
+Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
+= Tela do jogo: studs, chips WayneTech e tempo de jogo; a criptografia é resolvida para você e todo o resto está na Árvore.
+
+Game screen: money, weapons and ammunition, hidden packages and the main statistics
+= Tela do jogo: dinheiro, armas e munição, pacotes ocultos e as principais estatísticas
+
+Game screen: money, the clock, hidden packages, mission rewards and the main statistics
+= Tela do jogo: dinheiro, o relógio, pacotes ocultos, recompensas de missões e as principais estatísticas
+
+Game screen: money, the clock and the main statistics
+= Tela do jogo: dinheiro, o relógio e as principais estatísticas
+
+Game screen: gil and clan points, each character's level, stats, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name, and the magicks, technicks and gambits you own
+= Tela do jogo: gil e pontos de clã, nível, atributos, equipamento, licenças e gambits de cada personagem, todos os itens, armas, armaduras, acessórios e espólios por nome, e suas magias, técnicas e gambits
+
+Game screen: gil, every character's and aeon's stats, abilities, overdrives and equipment, all item slots, key items and the Monster Arena
+= Tela do jogo: gil, atributos, habilidades, overdrives e equipamento de cada personagem e aeon, todos os espaços de itens, os itens-chave e a arena de monstros
+
+Game screen: gil, items and accessories, dresspheres and garment grids, and Yuna, Rikku and Paine's experience, stats and dressphere abilities
+= Tela do jogo: gil, itens e acessórios, dresspheres e garment grids, e a experiência, os atributos e as habilidades de dressphere de Yuna, Rikku e Paine
+
+A PlayStation 2 save (memory card, .psu, .max, .cbs or .psv).
+= Um save de PlayStation 2 (cartão de memória, .psu, .max, .cbs ou .psv).
+
+Quickenings and Espers are shown only.
+= Quickenings e Espers são apenas exibidos.
+
+Close the emulator first. Money is kept in two places and both should match.
+= Feche o emulador antes. O dinheiro é guardado em dois lugares e os dois devem ser iguais.
+
+Get out of jail free
+= Saída grátis da prisão
+
+Get out of hospital free
+= Saída grátis do hospital
+
+An emulator's .sav file of the Game Boy Advance game. Coins, class, cups, and the characters, courses and tests of each save slot.
+= Um arquivo .sav de emulador do jogo de Game Boy Advance. Moedas, classe, copas e os personagens, pistas e testes de cada slot.
+
+A Dreamcast (.vms, .dci) or PlayStation 2 save. Level, experience, points, and every character and color bought in the shop.
+= Um save de Dreamcast (.vms, .dci) ou PlayStation 2. Nível, experiência, pontos e cada personagem e cor comprados na loja.
+
+A PlayStation save (memory card, .mcs, .psx or .psv). The levels you have reached, and the weapons, ammunition, medi packs, secrets and statistics of each one.
+= Um save de PlayStation (cartão de memória, .mcs, .psx ou .psv). As fases alcançadas e, em cada uma, armas, munição, kits médicos, segredos e estatísticas.
+
+An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level, power fists, masks, silver lums, cages and story events of each save slot. Broken cages lengthen the health bar.
+= Um arquivo de Controller Pak (.mpk) de emulador do jogo de Nintendo 64. Fase atual, punhos mágicos, máscaras, Lums prateados, jaulas e eventos de cada slot. Jaulas quebradas aumentam a barra de vida.
+
+A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
+= Um save de GameCube (.gci) ou PlayStation 2. Missão atual, a melhor pontuação e a medalha de cada missão, e as recompensas de ouro e platina de cada slot.
+
+A PlayStation save (memory card, .mcs, .psx or .psv) of either disc. Health, the inventory and all 64 item box slots with item and quantity.
+= Um save de PlayStation (cartão de memória, .mcs, .psx ou .psv) de qualquer um dos dois discos. Vida, inventário e os 64 espaços do baú com item e quantidade.
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
+= Um save de PlayStation (cartão de memória, .mcs, .psx ou .psv). Vida, e o inventário e os 64 espaços do baú de Jill e Carlos com item e quantidade.
+
+Close the emulator first. A quantity of 255 never runs out.
+= Feche o emulador primeiro. Uma quantidade de 255 nunca acaba.
+
+Jill: inventory
+= Jill: inventário
+
+Jill: item box
+= Jill: baú
+
+Carlos: inventory
+= Carlos: inventário
+
+Carlos: item box
+= Carlos: baú
+
+Swordmaster
+= Swordmaster
+
+Trickster
+= Trickster
+
+Royalguard
+= Royalguard
+
+Doppelganger
+= Doppelganger
+
+Krazy Cup
+= Krazy Cup
+
+Hyper Cup
+= Hyper Cup
+
+Premium Cup
+= Premium Cup
+
+Champion Cup
+= Champion Cup
+
+1
+= 1
+
+2
+= 2
+
+3
+= 3
+
+4
+= 4
+
+5
+= 5
+
+6
+= 6
+
+7
+= 7
+
+8
+= 8
+
+9
+= 9
+
+10
+= 10
+
+Raphael
+= Raphael
+
+Talim
+= Talim
+
+Yunsung
+= Yunsung
+
+Cassandra
+= Cassandra
+
+Mitsurugi
+= Mitsurugi
+
+Taki
+= Taki
+
+Voldo
+= Voldo
+
+Astaroth
+= Astaroth
+
+Kilik
+= Kilik
+
+Xianghua
+= Xianghua
+
+Maxi
+= Maxi
+
+Necrid
+= Necrid
+
+Sophitia
+= Sophitia
+
+Seung Mina
+= Seung Mina
+
+Cervantes
+= Cervantes
+
+License tests
+= Testes de licença
+
+License tests passed
+= Testes de licença aprovados
+
+Item sets
+= Conjuntos de itens
+
+D-Points
+= Pontos D
+
+N-Points
+= Pontos N
+
+V-Points
+= Pontos V
+
+Net rank
+= Ranking online
+
+New colors
+= Novas cores
+
+Hits
+= Acertos
+
+Gold Dragon
+= Dragão de ouro
+
+Jade Dragon
+= Dragão de jade
+
+Stone Dragon
+= Dragão de pedra
+
+Power fists
+= Punhos de poder
+
+Silver lums
+= Lums prateados
+
+Cages
+= Jaulas
+
+Extra modes
+= Modos extras
+
+Museum
+= Museu
+
+Weapon demonstrations
+= Demonstrações de armas
+
+Gold rewards
+= Recompensas de ouro
+
+Platinum rewards
+= Recompensas de platina
+
+Firepower
+= Poder de fogo
+
+Firing speed
+= Velocidade de tiro
+
+Leon: health
+= Leon: vida
+
+Leon: maximum health
+= Leon: vida máxima
+
+Ashley: health
+= Ashley: vida
+
+Ashley: maximum health
+= Ashley: vida máxima
+
+A GameCube .gci or PlayStation 2 save. Pesetas, the health of Leon and Ashley, how far each weapon is tuned, and the ammo and treasures you carry.
+= Um save de GameCube (.gci) ou PlayStation 2. Pesetas, a vida de Leon e Ashley, as melhorias de cada arma, e a munição e os tesouros que você carrega.
+
+Close the emulator first. A weapon can be tuned as far as the merchant offers in this save.
+= Feche o emulador primeiro. Uma arma pode ser melhorada até onde o mercador oferece neste save.
+
+A GameCube .gci or PlayStation 2 save. The modes, characters, costumes, stages and weapons unlocked, and the gold and experience of Weapon Master mode.
+= Um save de GameCube (.gci) ou PlayStation 2. Modos, personagens, trajes, cenários e armas desbloqueados, além do ouro e da experiência do modo Weapon Master.
+
+Purple orbs
+= Orbes roxos
+
+Large vital stars
+= Estrelas vitais grandes
+
+Small vital stars
+= Estrelas vitais pequenas
+
+Devil stars
+= Estrelas demoníacas
+
+Holy water
+= Água benta
+
+Style levels
+= Níveis de estilo
+
+A PlayStation 2 save of the first release or the Special Edition. Red orbs, health, items and the level and experience of every style, for each save slot.
+= Um save de PlayStation 2 da primeira edição ou da Special Edition. Orbes vermelhos, vida, itens, e o nível e a experiência de cada estilo, em cada espaço.
+
+Game screen: Haseo and everyone who joins the party, with level, experience toward the next level, GP, HP, SP, attack, defense and elements
+= Tela do jogo: Haseo e todos que entram no grupo, com nível, experiência para o próximo nível, GP, HP, SP, ataque, defesa e elementos
+
+Game screen: red orbs, health, items and the level and experience of every style, for each save slot
+= Tela do jogo: orbes vermelhos, vida, itens, e o nível e a experiência de cada estilo, em cada espaço
+
+Game screen: current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot
+= Tela do jogo: missão atual, a melhor pontuação e a medalha de cada missão, e as recompensas de ouro e platina de cada slot
+
+Game screen: coins, class, cups, and the characters, courses and tests of each save slot
+= Tela do jogo: moedas, classe, copas e os personagens, pistas e testes de cada slot
+
+Game screen: level, experience, points, and every character and color bought in the shop
+= Tela do jogo: nível, experiência, pontos e cada personagem e cor comprados na loja
+
+Game screen: current level, power fists, masks, silver lums, cages and story events of each save slot. Broken cages lengthen the health bar
+= Tela do jogo: fase atual, punhos mágicos, máscaras, Lums prateados, jaulas e eventos de cada slot. Jaulas quebradas aumentam a barra de vida
+
+Game screen: health, the inventory and all 64 item box slots with item and quantity
+= Tela do jogo: vida, inventário e os 64 espaços do baú com item e quantidade
+
+Game screen: health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity
+= Tela do jogo: vida, e o inventário e os 64 espaços do baú de Jill e Carlos com item e quantidade
+
+Game screen: pesetas, the health of Leon and Ashley, how far each weapon is tuned, and the ammo and treasures you carry
+= Tela do jogo: pesetas, a vida de Leon e Ashley, as melhorias de cada arma, e a munição e os tesouros que você carrega
+
+Game screen: the modes, characters, costumes, stages and weapons unlocked, and the gold and experience of Weapon Master mode
+= Tela do jogo: modos, personagens, trajes, cenários e armas desbloqueados, além do ouro e da experiência do modo Weapon Master
+
+Game screen: the levels you have reached, and the weapons, ammunition, medi packs, secrets and statistics of each one
+= Tela do jogo: as fases alcançadas e, em cada uma, armas, munição, kits médicos, segredos e estatísticas
+
+the save folder on a PlayStation 2 card
+= a pasta do save em um cartão de PlayStation 2
+
+<game>.gci, or the save folder on a PlayStation 2 card
+= <game>.gci ou a pasta do save em um cartão de PlayStation 2
+
+<save>.vms or .dci, or the save folder on a PlayStation 2 card
+= <save>.vms, .dci ou a pasta do save em um cartão de PlayStation 2
+
+<game id>HACKGU1/data01 … data07 inside the save folder
+= <game id>HACKGU1/data01 … data07 na pasta do save
+
+The emulator's memory card folder: PCSX2 keeps its cards in Documents\\PCSX2\\memcards. A single save exported as .psu, .max, .cbs, .xps or .psv opens too
+= A pasta de cartões de memória do emulador: o PCSX2 guarda seus cartões em Documents\PCSX2\memcards. Um único save exportado como .psu, .max, .cbs, .xps ou .psv também abre
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold, and the level, HP, EP and stats of all eleven party members.
+= Um save de PlayStation (cartão de memória, .mcs, .psx ou .psv). Ouro, e nível, HP, EP e atributos dos onze membros do grupo.
+
+Ether defense
+= Defesa de éter
+
+Game screen: gold, and the level, HP, EP and stats of all eleven party members
+= Tela do jogo: ouro, e nível, HP, EP e atributos dos onze membros do grupo
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Health, ammo and the most you can carry for every weapon, rations, medicine and the gear Snake owns.
+= Um save de PlayStation (cartão de memória, .mcs, .psx ou .psv). Vida, munição e máximo de cada arma, rações, remédios e o equipamento de Snake.
+
+Close the emulator first. A quantity of -1 means that Snake doesn't have the item.
+= Feche o emulador primeiro. Uma quantidade de -1 significa que Snake não tem o item.
+
+Game screen: health, ammo and the most you can carry for every weapon, rations, medicine and the gear Snake owns
+= Tela do jogo: vida, munição e máximo de cada arma, rações, remédios e o equipamento de Snake
+
+A PlayStation 2 save: each data file of the save folder is one save. Red orbs, health, magic and rage, the length of the health and magic bars, Gorgon Eyes and Phoenix Feathers.
+= Um save de PlayStation 2: cada arquivo data da pasta é um save. Orbes vermelhos, vida, magia e fúria, o tamanho das barras de vida e magia, olhos de górgona e penas de fênix.
+
+Gorgon Eyes
+= Olhos de górgona
+
+Phoenix Feathers
+= Penas de fênix
+
+<game id>GodOfWar/data0.bin … inside the save folder
+= <game id>GodOfWar/data0.bin … na pasta do save
+
+Game screen: red orbs, health, magic and rage, the length of the health and magic bars, Gorgon Eyes and Phoenix Feathers
+= Tela do jogo: orbes vermelhos, vida, magia e fúria, o tamanho das barras de vida e magia, olhos de górgona e penas de fênix
+
+A PlayStation 2 save: each data file of the save folder is one save. Red orbs, health and magic, the length of the health and magic bars, Gorgon Eyes and Phoenix Feathers.
+= Um save de PlayStation 2: cada arquivo data da pasta é um save. Orbes vermelhos, vida e magia, o tamanho das barras de vida e magia, olhos de górgona e penas de fênix.
+
+<game id>GOWII/data00.bin … inside the save folder
+= <game id>GOWII/data00.bin … na pasta do save
+
+Game screen: red orbs, health and magic, the length of the health and magic bars, Gorgon Eyes and Phoenix Feathers
+= Tela do jogo: orbes vermelhos, vida e magia, o tamanho das barras de vida e magia, olhos de górgona e penas de fênix
+
+A PlayStation 2 save: each darkcloud file of the save folder is one save. Gilda, HP and defense of the six characters, the bag, the storage and the stats of every weapon.
+= Um save de PlayStation 2: cada arquivo darkcloud da pasta é um save. Gilda, HP e defesa dos seis personagens, a bolsa, o depósito e os atributos de cada arma.
+
+Gilda
+= Gilda
+
+WHP
+= WHP
+
+Max WHP
+= WHP máx.
+
+Bag size
+= Tamanho da bolsa
+
+<game id>dkcloud/darkcloud0 … inside the save folder
+= <game id>dkcloud/darkcloud0 … na pasta do save
+
+Game screen: gilda, HP and defense of the six characters, the bag, the storage and the stats of every weapon
+= Tela do jogo: gilda, HP e defesa dos seis personagens, a bolsa, o depósito e os atributos de cada arma
