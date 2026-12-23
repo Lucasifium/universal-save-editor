@@ -1,0 +1,5 @@
+name = "World War Z weapons"
+tab = "Weapons"
+accent = [200, 80, 60]
+markers = ["/UserFirearms/firearmsProgressionRevampJson/firearms"]
+subtitle = '''user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\Saber\WWZ\client\storage\slots: the level and experience of every weapon. Keep the file's name, since the game reads it with that. Close the game first.'''

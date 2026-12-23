@@ -3,8 +3,9 @@
 //! Nights keep their saves this way; `kotor.rs` and `nwn.rs` pick the values out.
 //!
 //! Written from the public BioWare Aurora format descriptions (GFF and ERF), checked on real
-//! saves. Everything here only reads; numbers are edited in place by `fields::Builder`
-//! (a number's place never moves, so a GFF stays valid without being rebuilt).
+//! saves. Numbers are edited in place by `fields::Builder` (a number's place never moves, so a
+//! GFF stays valid without being rebuilt). `Rebuild` changes the length of a list, and
+//! `replace_entry` puts the longer file back into its archive.
 //!
 //! GFF: a 56-byte header (type, "V3.2", then offset/count pairs of the struct, field,
 //! label, field data, field index and list index blocks). A struct (12 bytes) is a type,
@@ -295,6 +296,95 @@ impl<'a> At<'a> {
         }
         Some(v)
     }
+}
+
+/// A GFF taken apart to change one of its lists.
+pub struct Rebuild {
+    head: [u8; 8],
+    /// The blocks in the order of the header: structs, fields, labels, field data, field
+    /// indices and list indices. All offsets inside them count from the start of a block.
+    blocks: [Vec<u8>; 6],
+}
+
+/// The size of one element of each block, for the counts in the header.
+const SIZES: [usize; 6] = [12, 12, 16, 1, 1, 1];
+
+impl Rebuild {
+    pub fn new(d: &[u8]) -> Option<Self> {
+        let g = Gff::open(d, 0, d.len())?;
+        let block = |(at, n): (usize, usize), size: usize| d.get(at..at + n * size).map(<[u8]>::to_vec);
+        Some(Self {
+            head: d[..8].try_into().ok()?,
+            blocks: [block(g.structs, 12)?, block(g.fields, 12)?, block(g.labels, 16)?, block(g.data, 1)?, block(g.findex, 1)?, block(g.lindex, 1)?],
+        })
+    }
+
+    pub fn bytes(&self) -> Vec<u8> {
+        let mut out = self.head.to_vec();
+        let mut at = 56;
+        for (b, size) in self.blocks.iter().zip(SIZES) {
+            out.extend((at as u32).to_le_bytes());
+            out.extend(((b.len() / size) as u32).to_le_bytes());
+            at += b.len();
+        }
+        out.extend(self.blocks.iter().flatten());
+        out
+    }
+
+    fn label(&mut self, name: &str) -> u32 {
+        let mut l = [0u8; 16];
+        l[..name.len()].copy_from_slice(name.as_bytes());
+        let found = self.blocks[2].chunks_exact(16).position(|x| x == l);
+        found.unwrap_or_else(|| {
+            self.blocks[2].extend(l);
+            self.blocks[2].len() / 16 - 1
+        }) as u32
+    }
+
+    /// Adds a struct of type `ty` whose one field is the 16-bit number `label`; its index.
+    pub fn add_word(&mut self, ty: u32, label: &str, v: u16) -> u32 {
+        let label = self.label(label);
+        let field = (self.blocks[1].len() / 12) as u32;
+        self.blocks[1].extend([2u32, label, u32::from(v)].iter().flat_map(|x| x.to_le_bytes()));
+        self.blocks[0].extend([ty, field, 1].iter().flat_map(|x| x.to_le_bytes()));
+        (self.blocks[0].len() / 12 - 1) as u32
+    }
+
+    /// Makes the list field `f` (of the file this was made from) hold the structs `items`. The
+    /// new list goes to the end; the old one stays behind unused.
+    pub fn set_list(&mut self, g: &Gff, f: &Field, items: &[u32]) {
+        let at = self.blocks[5].len() as u32;
+        self.blocks[5].extend((items.len() as u32).to_le_bytes());
+        self.blocks[5].extend(items.iter().flat_map(|x| x.to_le_bytes()));
+        let slot = f.slot - g.fields.0;
+        self.blocks[1][slot..slot + 4].copy_from_slice(&at.to_le_bytes());
+    }
+}
+
+/// The ERF archive `d` with the contents of its file number `i` replaced by `new`.
+pub fn replace_entry(d: &[u8], i: usize, new: &[u8]) -> Option<Vec<u8>> {
+    let entries = erf_entries(d, 0, d.len())?;
+    let e = entries.get(i)?;
+    let (at, end) = (e.at, e.at + e.size);
+    let keys = u32_at(d, 0x18)? as usize;
+    let table = u32_at(d, 0x1C)? as usize;
+    // The tables come before the files, and no two files share bytes.
+    if table + 8 * entries.len() > at || keys + 24 * entries.len() > at || entries.iter().enumerate().any(|(k, x)| k != i && x.size > 0 && x.at < end && x.at + x.size > at) {
+        return None;
+    }
+    let mut out = Vec::with_capacity(d.len() + new.len() - e.size);
+    out.extend(&d[..at]);
+    out.extend(new);
+    out.extend(&d[end..]);
+    for (k, x) in entries.iter().enumerate() {
+        let slot = table + 8 * k;
+        if k == i {
+            out[slot + 4..slot + 8].copy_from_slice(&u32::try_from(new.len()).ok()?.to_le_bytes());
+        } else if x.at >= end {
+            out[slot..slot + 4].copy_from_slice(&u32::try_from(x.at - e.size + new.len()).ok()?.to_le_bytes());
+        }
+    }
+    Some(out)
 }
 
 /// One file inside an ERF archive (offsets absolute in the outer file).
