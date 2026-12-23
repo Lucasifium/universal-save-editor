@@ -64205,6 +64205,99 @@ Most damage in a turn
 Crates collected
 = Caixas coletadas
 
+# DuckTales: Remastered
+
+save0.sav from %APPDATA%\\Wayforward Technologies\\DuckTales, one file per slot. Money. Close the game first.
+= save0.sav de %APPDATA%\Wayforward Technologies\DuckTales, um arquivo por espaço. Dinheiro. Feche o jogo antes.
+Scrooge
+= Patinhas
+
+# Kaze and the Wild Masks
+
+savefile.kaz from the game's Steam cloud folder. Levels. Close the game first.
+= savefile.kaz da pasta do Steam Cloud do jogo. Níveis. Feche o jogo antes.
+Game screen: levels
+= Tela do jogo: níveis
+Bonus 1
+= Bônus 1
+Bonus 2
+= Bônus 2
+
+# Ben 10: Power Trip
+
+SaveData0.save from AppData\\LocalLow\\PHL Collective\\Ben 10-2. Alien points and alien upgrades. Close the game first.
+= SaveData0.save de AppData\LocalLow\PHL Collective\Ben 10-2. Pontos de alienígena e melhorias dos alienígenas. Feche o jogo antes.
+Game screen: alien points and alien upgrades
+= Tela do jogo: pontos de alienígena e melhorias dos alienígenas
+Alien points
+= Pontos de alienígena
+Alien upgrades (0 to 3)
+= Melhorias dos alienígenas (0 a 3)
+Heatblast
+= Heatblast
+Four Arms
+= Four Arms
+Cannonbolt
+= Cannonbolt
+Grey Matter
+= Grey Matter
+Wildvine
+= Wildvine
+XLR8
+= XLR8
+Upgrade (Mechamorph)
+= Upgrade (Mechamorph)
+Diamondhead
+= Diamondhead
+Overflow
+= Overflow
+Stinkfly
+= Stinkfly
+Omnitrix
+= Omnitrix
+
+# Gato Roboto
+
+save0.ini to save2.ini from %LOCALAPPDATA%\\GatoRoboto_patch_1_1\\default. Maximum health and palettes. Close the game first.
+= De save0.ini a save2.ini em %LOCALAPPDATA%\GatoRoboto_patch_1_1\default. Vida máxima e paletas. Feche o jogo antes.
+Game screen: maximum health and palettes
+= Pvida máxima e paletas
+Palette 2
+= Paleta 2
+Palette 3
+= Paleta 3
+Palette 4
+= Paleta 4
+Palette 5
+= Paleta 5
+Palette 6
+= Paleta 6
+Palette 7
+= Paleta 7
+Palette 8
+= Paleta 8
+Palette 9
+= Paleta 9
+Palette 10
+= Paleta 10
+Palette 11
+= Paleta 11
+Palette 12
+= Paleta 12
+Palette 13
+= Paleta 13
+Palette 14
+= Paleta 14
+Palette 15
+= Paleta 15
+Palettes
+= Paletas
+K
+= K
+Z
+= Z
+Kiki
+= Kiki
 *.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
 = *.sav de Documents\My Games\Amnesia Rebirth\Main\<user>. A quantidade de tudo o que Tasi carrega: cartelas de fósforos, óleo, láudano e o resto. Feche o jogo primeiro.
 

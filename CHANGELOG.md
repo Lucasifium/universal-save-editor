@@ -5,6 +5,10 @@
 - Worms Revolution: a new screen for credits and the record of every worm.
 - Anno 1602: a new screen for money, the goods in your cities' warehouses, and peace and trade treaties.
 - Of Orcs and Men: a new screen for favor points and both heroes' experience, attributes and skill points.
+- Gato Roboto: new screen for maximum health and the colour palettes.
+- Ben 10: Power Trip: new screen for alien points and the upgrade level of each alien.
+- Kaze and the Wild Masks: new screen for completed levels, bonus rooms and letters.
+- DuckTales: Remastered: new screen for the money you can spend.
 - Tables too wide for the window show a scroll bar, so no column goes unnoticed.
 - Cronos: The New Dawn: new screen for Energy, crafting resources and every stack of ammo and healing items.
 - Amnesia: Rebirth: new screen for matchbooks, oil, laudanum and everything else you carry.

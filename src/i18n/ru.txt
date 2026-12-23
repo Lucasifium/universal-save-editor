@@ -64273,6 +64273,99 @@ Most damage in a turn
 Crates collected
 = Собрано ящиков
 
+# DuckTales: Remastered
+
+save0.sav from %APPDATA%\\Wayforward Technologies\\DuckTales, one file per slot. Money. Close the game first.
+= save0.sav из %APPDATA%\Wayforward Technologies\DuckTales, по файлу на слот. Деньги. Сначала закройте игру.
+Scrooge
+= Скрудж
+
+# Kaze and the Wild Masks
+
+savefile.kaz from the game's Steam cloud folder. Levels. Close the game first.
+= savefile.kaz из папки Steam Cloud игры. Уровни. Сначала закройте игру.
+Game screen: levels
+= Экран игры: уровни
+Bonus 1
+= Бонус 1
+Bonus 2
+= Бонус 2
+
+# Ben 10: Power Trip
+
+SaveData0.save from AppData\\LocalLow\\PHL Collective\\Ben 10-2. Alien points and alien upgrades. Close the game first.
+= SaveData0.save из AppData\LocalLow\PHL Collective\Ben 10-2. Очки пришельцев и улучшения пришельцев. Сначала закройте игру.
+Game screen: alien points and alien upgrades
+= Экран игры: очки пришельцев и улучшения пришельцев
+Alien points
+= Очки пришельцев
+Alien upgrades (0 to 3)
+= Улучшения пришельцев (от 0 до 3)
+Heatblast
+= Heatblast
+Four Arms
+= Four Arms
+Cannonbolt
+= Cannonbolt
+Grey Matter
+= Grey Matter
+Wildvine
+= Wildvine
+XLR8
+= XLR8
+Upgrade (Mechamorph)
+= Upgrade (Mechamorph)
+Diamondhead
+= Diamondhead
+Overflow
+= Overflow
+Stinkfly
+= Stinkfly
+Omnitrix
+= Omnitrix
+
+# Gato Roboto
+
+save0.ini to save2.ini from %LOCALAPPDATA%\\GatoRoboto_patch_1_1\\default. Maximum health and palettes. Close the game first.
+= От save0.ini до save2.ini из %LOCALAPPDATA%\GatoRoboto_patch_1_1\default. Максимальное здоровье и палитры. Сначала закройте игру.
+Game screen: maximum health and palettes
+= Pмаксимальное здоровье и палитры
+Palette 2
+= Палитра 2
+Palette 3
+= Палитра 3
+Palette 4
+= Палитра 4
+Palette 5
+= Палитра 5
+Palette 6
+= Палитра 6
+Palette 7
+= Палитра 7
+Palette 8
+= Палитра 8
+Palette 9
+= Палитра 9
+Palette 10
+= Палитра 10
+Palette 11
+= Палитра 11
+Palette 12
+= Палитра 12
+Palette 13
+= Палитра 13
+Palette 14
+= Палитра 14
+Palette 15
+= Палитра 15
+Palettes
+= Палитры
+K
+= K
+Z
+= Z
+Kiki
+= Кики
 *.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
 = *.sav из Documents\My Games\Amnesia Rebirth\Main\<user>. Количество всего, что несёт Таси: спички, масло, лауданум и остальное. Сначала закройте игру.
 
