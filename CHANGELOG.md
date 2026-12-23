@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Fobia - St. Dinfna Hotel: new screen for health, upgrade points, loaded rounds and items.
+- Pumpkin Jack: new screen for crow skulls, weapons and levels.
+- Lollipop Chainsaw RePOP: new screen for medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets.
+- The Plucky Squire: new screen for light bulbs, moves and sword upgrades.
+- Itorah: new screen for money, life, stamina and heals.
+- Recompile: new screen for bits, abilities, weapons, and jumps and dashes in the air.
+- WRATH: Aeon of Ruin: new screen for health, armor and ammunition.
+- Two Point Campus: new screen for money, loans, salaries, energy and happiness, and for Kudosh.
+- Two Point Hospital: new screen for money, loans, staff ranks, experience, salaries, energy and happiness, and for Kudosh.
 - New look: dark navy panels with gold headings, square corners and the Nunito Sans typeface. The light theme follows the same style.
 - Painkiller, Weird West, Lionheart, Dark Sector and Forgive Me Father: new screens.
 - Might and Magic VI and VIII, Little Big Adventure 2, The Sinking City, Terminator: Resistance, Gun and Tony Hawk's American Wasteland: new screens.
@@ -313,6 +322,9 @@
 - Dying Light: fixed a wrong number written into the save when a skill tree was at level 1.
 - Elden Ring Nightreign: a new effect on a relic that sits in a vessel can now be saved.
 - Baldur's Gate and other Infinity Engine games: reputation is one list, and an odd value can be changed to a round one.
+- Some text files and blank files no longer open as a Kirby, Smash Bros. or Final Fantasy save.
+- Donkey Kong 64: removed the Jetpac high score, which showed a wrong number.
+- Final Fantasy VI (SNES): an inventory place can be set to empty.
 - Anno 1404: new screen for gold, honour and the goods on each of your islands, with or without Venice.
 - Anno 2070: new screen for credits, licences and the goods on each of your islands.
 - Avatar Legends: The Fighting Game: new screen for coins and the experience of every fighter in story mode.
@@ -494,7 +506,7 @@ For the full list of games and what each screen edits, see GAMES.md.
 - New game screens include Kingdom Come: Deliverance II, Oblivion Remastered, Satisfactory, Monster Hunter Wilds, Rise and World, Dragon's Dogma 2, Resident Evil 4, Dragon Age: The Veilguard, Marvel's Midnight Suns, Hogwarts Legacy, Tears of the Kingdom, Bloodborne, Dragon Ball Xenoverse 2, Mafia III, Far Cry 4, Watch Dogs, Grand Theft Auto IV, Madden NFL 25 and 26, and many older and console games (Game Boy Advance, GameCube, Wii, SNES and PS2 memory-card saves)
 - Elden Ring: cookbooks, whetblades and map fragments as ticks, an editable character name and New Game+ cycle
 - Cyberpunk 2077: every stackable item in V's inventory and stash, plus level, street cred, attributes and points (from patch 2.1 on; older saves are shown only)
-- Palworld: a world screen with player levels, stat points and Pal level, rank, talents, souls and passives (checked on public sample files, not yet on current Oodle-packed saves)
+- Palworld: a world screen with player levels, stat points and Pal level, rank, talents, souls and passives
 - Borderlands 2 and 3: edit gear levels, remove gear, copy and add gear codes; rarity and parts are read-only. Borderlands 3 profile: keys, Guardian Rank tokens, SDUs and bank gear
 - Stardew Valley: professions, known recipes, Community Center bundles and mail flags
 - Minecraft: player files, item components and enchantment editing

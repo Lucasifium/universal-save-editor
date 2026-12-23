@@ -135,7 +135,7 @@ pub fn find_mark(ui: &Ui, rect: egui::Rect, text: &str) {
     });
     let current = index == target;
     let color = if current { theme::fg(ui, theme::MODIFIED) } else { theme::fg(ui, theme::ACCENT) };
-    ui.painter().rect_stroke(rect.expand(2.0), 4.0, egui::Stroke::new(if current { 2.0_f32 } else { 1.0 }, color));
+    ui.painter().rect_stroke(rect.expand(2.0), 0.0, egui::Stroke::new(if current { 2.0_f32 } else { 1.0 }, color));
     if current {
         // Scroll once per search / Next press, not on every frame.
         let key = format!("{needle}#{target}");
@@ -157,6 +157,7 @@ pub fn spec_texts() -> Vec<&'static str> {
     let mut out = simple::texts();
     out.extend(crate::fmt::witcher3::group_names());
     out.extend(crate::fmt::dai::labels());
+    #[cfg(not(target_arch = "wasm32"))]
     out.extend(crate::fmt::zomboid::labels());
     out
 }
@@ -194,6 +195,7 @@ pub mod rpgmaker;
 mod woh;
 mod xc3;
 mod yakuza7;
+#[cfg(not(target_arch = "wasm32"))]
 mod zomboid;
 
 use crate::i18n::{tr, tr_any, trf};
@@ -605,6 +607,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         crate::fmt::subnautica::KIND => Game::Subnautica,
         crate::fmt::enshrouded::KIND => Game::Enshrouded,
         crate::fmt::sdtd::KIND => Game::SevenDays,
+        #[cfg(not(target_arch = "wasm32"))]
         crate::fmt::zomboid::KIND => Game::Zomboid,
         crate::fmt::dyson_sphere::KIND => Game::DysonSphere,
         crate::fmt::ark::KIND | crate::fmt::ark::CHARACTER => Game::Ark,
@@ -1038,7 +1041,11 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::RimWorld => dashboards::rimworld(ui, cx),
         Game::Enshrouded => enshrouded::show(ui, cx),
         Game::SevenDays => seven_days::show(ui, cx),
+        #[cfg(not(target_arch = "wasm32"))]
         Game::Zomboid => zomboid::show(ui, cx),
+        // The database reader is not part of the browser version.
+        #[cfg(target_arch = "wasm32")]
+        Game::Zomboid => {}
         Game::DysonSphere => dyson_sphere::show(ui, cx),
         Game::Ark => ark::show(ui, cx),
         Game::Farming => farming::show(ui, cx),
@@ -1690,7 +1697,7 @@ pub fn panel(ui: &mut Ui, title: &str, add: impl FnOnce(&mut Ui)) {
     tab_body(ui, title, |ui| {
         theme::card(ui, |ui| {
             let r = ui.add(egui::Label::new(theme::heading(ui, title)).truncate());
-            theme::diamond(ui, egui::pos2(r.rect.left() - 5.5, r.rect.center().y));
+            theme::diamond(ui, egui::pos2(r.rect.left() - 6.5, r.rect.center().y));
             find_mark(ui, r.rect, title);
             ui.add_space(4.0);
             add(ui);
@@ -2017,7 +2024,7 @@ pub fn cell_grid(ui: &mut Ui, cells: &[Cell], cols: usize, selected: Option<usiz
                 let p = ui.painter();
                 let base = cell.tint.unwrap_or(ui.visuals().extreme_bg_color);
                 let fill = if resp.hovered() { blend(base, accent, 0.25) } else { base };
-                p.rect_filled(rect, 6.0, fill);
+                p.rect_filled(rect, 0.0, fill);
                 let stroke = if selected == Some(i) {
                     egui::Stroke::new(2.0_f32, accent)
                 } else if cell.modified {
@@ -2025,7 +2032,7 @@ pub fn cell_grid(ui: &mut Ui, cells: &[Cell], cols: usize, selected: Option<usiz
                 } else {
                     egui::Stroke::new(1.0_f32, ui.visuals().widgets.noninteractive.bg_stroke.color)
                 };
-                p.rect_stroke(rect, 6.0, stroke);
+                p.rect_stroke(rect, 0.0, stroke);
                 if !cell.empty {
                     let galley = fit_title(ui, &cell.title, size);
                     let pos = rect.center() - galley.size() / 2.0 - egui::vec2(0.0, 4.0);

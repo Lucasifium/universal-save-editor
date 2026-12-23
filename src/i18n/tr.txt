@@ -747,6 +747,332 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# data/games, indies 16b
+
+%USERPROFILE%\\AppData\\LocalLow\\Joey Drew Studios\\Bendy and the Dark Revival\\data
+= %USERPROFILE%\AppData\LocalLow\Joey Drew Studios\Bendy and the Dark Revival\data
+
+*.sav (one file per save, named after it) from <game folder>\\saved. Food, wood and gold of every player on the map. Close the game first.
+= <oyun klasörü>\saved içindeki *.sav (her kayıt için, onun adını taşıyan bir dosya). Haritadaki her oyuncunun yiyeceği, odunu ve altını. Önce oyunu kapat.
+
+<number>.sav (one file per save, named after it) from Documents\\Command and Conquer Generals Zero Hour Data\\Save. Money and general's points of every player. Close the game first.
+= Documents\Command and Conquer Generals Zero Hour Data\Save içindeki <number>.sav (her kayıt için, onun adını taşıyan bir dosya). Her oyuncunun parası ve general puanları. Önce oyunu kapat.
+
+<save name>.SV5 (one file per save, named after it) from <game folder>\\Single Player Saved Games. Money and loan of every company. Close the game first.
+= <oyun klasörü>\Single Player Saved Games içindeki <save name>.SV5 (her kayıt için, onun adını taşıyan bir dosya). Her şirketin parası ve kredisi. Önce oyunu kapat.
+
+<save name>.lsb (one file per save, named after it) from Documents\\Larian Studios\\Dragon Commander\\Savegames. Gold and research points of every commander. Close the game first.
+= Documents\Larian Studios\Dragon Commander\Savegames içindeki <save name>.lsb (her kayıt için, onun adını taşıyan bir dosya). Her komutanın altını ve araştırma puanları. Önce oyunu kapat.
+
+<save name>.sav (one file per save, named after it) from %APPDATA%\\Tropico 3\\Saves. The treasury, and the Swiss bank account once it holds money. Close the game first.
+= %APPDATA%\Tropico 3\Saves içindeki <save name>.sav (her kayıt için, onun adını taşıyan bir dosya). Hazine ve içinde para varsa İsviçre banka hesabı. Önce oyunu kapat.
+
+<save name>.sav (one file per save, named after it) from <game folder>. Credits of every side. Close the game first.
+= <oyun klasörü> içindeki <save name>.sav (her kayıt için, onun adını taşıyan bir dosya). Her tarafın kredisi. Önce oyunu kapat.
+
+<save name>.sav (one file per save, named after it) from <game folder>\\Save. Gold, lumber and oil of every player. Close the game first.
+= <oyun klasörü>\Save içindeki <save name>.sav (her kayıt için, onun adını taşıyan bir dosya). Her oyuncunun altını, kerestesi ve petrolü. Önce oyunu kapat.
+
+<save name>.sng (one file per save, named after it) from <game folder>\\save\\<player>. Minerals and gas of every player, in StarCraft and Brood War. Close the game first.
+= <oyun klasörü>\save\<player> içindeki <save name>.sng (her kayıt için, onun adını taşıyan bir dosya). Her oyuncunun mineralleri ve gazı, StarCraft ve Brood War'da. Önce oyunu kapat.
+
+<save>.save (one file per save, named after it) from %USERPROFILE%\\AppData\\LocalLow\\Joey Drew Studios\\Bendy and the Dark Revival\\data. Slugs, parts, batteries and other supplies, and upgrades. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Joey Drew Studios\Bendy and the Dark Revival\data içindeki <kayıt>.save (her kayıt için, onun adını taşıyan bir dosya). Gent jetonları, parçalar, piller ve diğer malzemeler ile yükseltmeler. Önce oyunu kapat.
+
+Arcade high scores
+= Atari rekorları
+
+Audrey
+= Audrey
+
+Balloon World
+= Balloon World
+
+Battery casings
+= Pil kılıfları
+
+Belmonts
+= Belmontlar
+
+Best combo
+= En iyi kombo
+
+Brian
+= Brian
+
+Bubble
+= Baloncuk
+
+Burst boosters found
+= Bulunan patlama güçlendiricileri
+
+Burst with every booster
+= Tüm güçlendiricilerle patlama
+
+Character follower
+= Karakter yoldaşı
+
+Chica's beak
+= Chica'nın gagası
+
+Cowboy hat
+= Kovboy şapkası
+
+Dodo eggs
+= Dodo yumurtaları
+
+Energy potions
+= Enerji iksirleri
+
+Fazwatch power
+= Fazwatch gücü
+
+Flash charges
+= Flaş şarjları
+
+Focus potions
+= Odak iksirleri
+
+Game screen: coins, health, mana, attack, defence, potions, ingredients, food and trade goods
+= Oyun ekranı: jetonlar, sağlık, mana, saldırı, savunma, iksirler, malzemeler, yiyecek ve ticaret malları
+
+Game screen: credits of every side
+= Oyun ekranı: her tarafın kredisi
+
+Game screen: credits, and how many of each item you carry
+= Oyun ekranı: kredi ve taşıdığın her eşyadan kaç tane olduğu
+
+Game screen: experience points, health, magic and ammo
+= Oyun ekranı: deneyim puanları, sağlık, büyü ve cephane
+
+Game screen: experience points, potions and dodo eggs of both saves
+= Oyun ekranı: iki kaydın deneyim puanları, iksirleri ve dodo yumurtaları
+
+Game screen: food, wood and gold of every player on the map
+= Oyun ekranı: haritadaki her oyuncunun yiyeceği, odunu ve altını
+
+Game screen: gold and research points of every commander
+= Oyun ekranı: her komutanın altını ve araştırma puanları
+
+Game screen: gold, lumber and oil of every player
+= Oyun ekranı: her oyuncunun altını, kerestesi ve petrolü
+
+Game screen: health, keys, orbs and magic
+= Oyun ekranı: sağlık, anahtarlar, küreler ve büyü
+
+Game screen: minerals and gas of every player, in StarCraft and Brood War
+= Oyun ekranı: her oyuncunun mineralleri ve gazı, StarCraft ve Brood War'da
+
+Game screen: money and general's points of every player
+= Oyun ekranı: her oyuncunun parası ve general puanları
+
+Game screen: money and loan of every company
+= Oyun ekranı: her şirketin parası ve kredisi
+
+Game screen: money and training experience
+= Oyun ekranı: para ve antrenman deneyimi
+
+Game screen: money, level, points, followers, and what you own from the shop
+= Oyun ekranı: para, seviye, puanlar, takipçiler ve mağazadan aldıkların
+
+Game screen: money, rescue tokens, health and burst
+= Oyun ekranı: para, kurtarma jetonları, sağlık ve patlama
+
+Game screen: points to spend, extra health, accessories, and the stages you have cleared
+= Oyun ekranı: harcanacak puanlar, ek sağlık, aksesuarlar ve geçtiğin bölümler
+
+Game screen: security level, flash charges, Fazwatch and Freddy power, Freddy's upgrades and arcade high scores
+= Oyun ekranı: güvenlik seviyesi, flaş şarjları, Fazwatch ve Freddy gücü, Freddy'nin yükseltmeleri ve atari rekorları
+
+Game screen: slugs, parts, batteries and other supplies, and upgrades
+= Oyun ekranı: Gent jetonları, parçalar, piller ve diğer malzemeler ile yükseltmeler
+
+Game screen: the money Hope can spend
+= Oyun ekranı: Hope'un harcayabileceği para
+
+Game screen: the treasury, and the Swiss bank account once it holds money
+= Oyun ekranı: hazine ve içinde para varsa İsviçre banka hesabı
+
+GameSave<n>.aisav (one file per slot) from %LOCALAPPDATA%\\Afterimage\\Saved\\SaveGames. Coins, health, mana, attack, defence, potions, ingredients, food and trade goods. Close the game first.
+= %LOCALAPPDATA%\Afterimage\Saved\SaveGames içindeki GameSave<n>.aisav (slot başına bir dosya). Jetonlar, sağlık, mana, saldırı, savunma, iksirler, malzemeler, yiyecek ve ticaret malları. Önce oyunu kapat.
+
+Gas
+= Gaz
+
+General's points
+= General puanı
+
+Gent cards
+= Gent kartları
+
+Gold mined
+= Çıkarılan altın
+
+Gregory
+= Gregory
+
+Hacker level
+= Hacker seviyesi
+
+Health and burst
+= Sağlık ve patlama
+
+Health boosters found
+= Bulunan sağlık güçlendiricileri
+
+Health with every booster
+= Tüm güçlendiricilerle sağlık
+
+Horse stance
+= At duruşu
+
+Kai
+= Kai
+
+Life potions
+= Can iksirleri
+
+Lightning
+= Şimşek
+
+Lumber
+= Kereste
+
+Lumber cut
+= Kesilen kereste
+
+Matches
+= Maçlar
+
+Maximum burst
+= En yüksek patlama
+
+Maximum secondary weapon ammo
+= En fazla ikincil silah cephanesi
+
+Monty Golf
+= Monty Golf
+
+Monty's claws
+= Monty'nin pençeleri
+
+Most Fazwatch power
+= En yüksek Fazwatch gücü
+
+Most power
+= En yüksek güç
+
+Oil pumped
+= Çıkarılan petrol
+
+One-inch punch
+= Bir inçlik yumruk
+
+Other sides
+= Diğer taraflar
+
+Party passes used
+= Kullanılan parti kartları
+
+Performance
+= Performans
+
+Polar follower
+= Polar yoldaşı
+
+Potions in storage
+= Depodaki iksirler
+
+Power upgrade
+= Güç yükseltmesi
+
+Profile.LordsOfShadow2 from Documents\\MercurySteam\\Castlevania Lords of Shadow 2\\<account>. Experience points, potions and dodo eggs of both saves. Close the game first.
+= Documents\MercurySteam\Castlevania Lords of Shadow 2\<account> içindeki Profile.LordsOfShadow2. Iki kaydın deneyim puanları, iksirleri ve dodo yumurtaları. Önce oyunu kapat.
+
+Referee
+= Hakem
+
+Renee
+= Renee
+
+Rescue tokens
+= Kurtarma jetonları
+
+Rooster step
+= Horoz adımı
+
+Roxy's eyes
+= Roxy'nin gözleri
+
+SaveGameSlot<n>.sav (one file per slot) from %LOCALAPPDATA%\\fnaf9\\Saved\\SaveGames. Security level, flash charges, Fazwatch and Freddy power, Freddy's upgrades and arcade high scores. Close the game first.
+= %LOCALAPPDATA%\fnaf9\Saved\SaveGames içindeki SaveGameSlot<n>.sav (slot başına bir dosya). Güvenlik seviyesi, flaş şarjları, Fazwatch ve Freddy gücü, Freddy'nin yükseltmeleri ve atari rekorları. Önce oyunu kapat.
+
+Secondary weapon ammo
+= İkincil silah cephanesi
+
+Security level
+= Güvenlik seviyesi
+
+Shop
+= Mağaza
+
+Shutter shades
+= Panjurlu gözlük
+
+Side
+= Taraf
+
+Slot<n>.sav (one file per slot) from %LOCALAPPDATA%\\Shenmue3\\Saved\\SaveGames. Money and training experience. Close the game first.
+= %LOCALAPPDATA%\Shenmue3\Saved\SaveGames içindeki Slot<n>.sav (slot başına bir dosya). Para ve antrenman deneyimi. Önce oyunu kapat.
+
+Slugs
+= Gent jetonları
+
+Speed potions
+= Hız iksirleri
+
+Tokens spent
+= Harcanan jetonlar
+
+Toolkits
+= Alet takımları
+
+Training experience
+= Antrenman deneyimi
+
+UserSlot<n>_Player.save (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\Camouflaj\\R__publique\\<account>\\Save. The money Hope can spend. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Camouflaj\R__publique\<account>\Save içindeki UserSlot<n>_Player.save (slot başına bir dosya). Hope'un harcayabileceği para. Önce oyunu kapat.
+
+Your side
+= Senin tarafın
+
+Zoe
+= Zoe
+
+antonblast_save_slot<n>.sav (one file per slot) from %LOCALAPPDATA%\\ANTONBLAST. Points to spend, extra health, accessories, and the stages you have cleared. Close the game first.
+= %LOCALAPPDATA%\ANTONBLAST içindeki antonblast_save_slot<n>.sav (slot başına bir dosya). Harcanacak puanlar, ek sağlık, aksesuarlar ve geçtiğin bölümler. Önce oyunu kapat.
+
+common.bmssv from Documents\\MercurySteam\\Castlevania Lords of Shadow Mirror of Fate HD\\<account>\\profile<n>. Experience points, health, magic and ammo. Close the game first.
+= Documents\MercurySteam\Castlevania Lords of Shadow Mirror of Fate HD\<account>\profile<n> içindeki common.bmssv. Deneyim puanları, sağlık, büyü ve cephane. Önce oyunu kapat.
+
+playerInfo<n>.dat (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\EldenPixels\\Alwa's Awakening. Health, keys, orbs and magic. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\EldenPixels\Alwa's Awakening içindeki playerInfo<n>.dat (slot başına bir dosya). Sağlık, anahtarlar, küreler ve büyü. Önce oyunu kapat.
+
+save_<n>_0 (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\VladimirPlyashkun\\Football Referee Simulator. Money, level, points, followers, and what you own from the shop. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\VladimirPlyashkun\Football Referee Simulator içindeki save_<n>_0 (slot başına bir dosya). Para, seviye, puanlar, takipçiler ve mağazadan aldıkların. Önce oyunu kapat.
+
+save_<time> (one file per save, named after it) from <game folder>\\saves. Credits, and how many of each item you carry. Close the game first.
+= <oyun klasörü>\saves içindeki save_<time> (her kayıt için, onun adını taşıyan bir dosya). Kredi ve taşıdığın her eşyadan kaç tane olduğu. Önce oyunu kapat.
+
+savedata.bin from Steam\\userdata\\<account>\\221040\\remote. Skill points. Close the game first.
+= Steam\userdata\<account>\221040\remote içindeki savedata.bin. Yetenek puanları. Önce oyunu kapat.
+
+savegame.<number> (one file per save, named after it) from <game folder>. Credits of every side. Close the game first.
+= <oyun klasörü> içindeki savegame.<number> (her kayıt için, onun adını taşıyan bir dosya). Her tarafın kredisi. Önce oyunu kapat.
+
+slot<n>.sav (one file per slot) from %APPDATA%\\Gravity Circuit\\profile. Money, rescue tokens, health and burst. Close the game first.
+= %APPDATA%\Gravity Circuit\profile içindeki slot<n>.sav (slot başına bir dosya). Para, kurtarma jetonları, sağlık ve patlama. Önce oyunu kapat.
+
 # data/games, indies 15
 
 'Bullseye' Navior

@@ -1100,4 +1100,12 @@ pub(crate) mod tests {
         println!("{ok} of {} saves pass", files.len());
         assert!(bad.is_empty(), "{bad:#?}");
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("goldsrc", &goldsrc(), 30);
+        crate::edit_fuzz::edits_hold("source", &source(), 30);
+        crate::edit_fuzz::edits_hold("alyx", &alyx(), 30);
+    }
 }

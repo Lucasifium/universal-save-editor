@@ -747,6 +747,332 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# data/games, indies 16b
+
+%USERPROFILE%\\AppData\\LocalLow\\Joey Drew Studios\\Bendy and the Dark Revival\\data
+= %USERPROFILE%\AppData\LocalLow\Joey Drew Studios\Bendy and the Dark Revival\data
+
+*.sav (one file per save, named after it) from <game folder>\\saved. Food, wood and gold of every player on the map. Close the game first.
+= <ゲームのインストールフォルダー>\saved の *.sav（セーブごとに1ファイル、名前はセーブ名と同じ）。マップ上の全プレイヤーの食料、木材、金。先にゲームを終了してください。
+
+<number>.sav (one file per save, named after it) from Documents\\Command and Conquer Generals Zero Hour Data\\Save. Money and general's points of every player. Close the game first.
+= Documents\Command and Conquer Generals Zero Hour Data\Save の <number>.sav（セーブごとに1ファイル、名前はセーブ名と同じ）。全プレイヤーの資金と将軍ポイント。先にゲームを終了してください。
+
+<save name>.SV5 (one file per save, named after it) from <game folder>\\Single Player Saved Games. Money and loan of every company. Close the game first.
+= <ゲームのインストールフォルダー>\Single Player Saved Games の <save name>.SV5（セーブごとに1ファイル、名前はセーブ名と同じ）。各社の所持金とローン。先にゲームを終了してください。
+
+<save name>.lsb (one file per save, named after it) from Documents\\Larian Studios\\Dragon Commander\\Savegames. Gold and research points of every commander. Close the game first.
+= Documents\Larian Studios\Dragon Commander\Savegames の <save name>.lsb（セーブごとに1ファイル、名前はセーブ名と同じ）。各司令官のゴールドと研究ポイント。先にゲームを終了してください。
+
+<save name>.sav (one file per save, named after it) from %APPDATA%\\Tropico 3\\Saves. The treasury, and the Swiss bank account once it holds money. Close the game first.
+= %APPDATA%\Tropico 3\Saves の <save name>.sav（セーブごとに1ファイル、名前はセーブ名と同じ）。国庫と、お金が入っている場合のスイス銀行口座。先にゲームを終了してください。
+
+<save name>.sav (one file per save, named after it) from <game folder>. Credits of every side. Close the game first.
+= <ゲームのインストールフォルダー> の <save name>.sav（セーブごとに1ファイル、名前はセーブ名と同じ）。全陣営のクレジット。先にゲームを終了してください。
+
+<save name>.sav (one file per save, named after it) from <game folder>\\Save. Gold, lumber and oil of every player. Close the game first.
+= <ゲームのインストールフォルダー>\Save の <save name>.sav（セーブごとに1ファイル、名前はセーブ名と同じ）。全プレイヤーの金、木材、石油。先にゲームを終了してください。
+
+<save name>.sng (one file per save, named after it) from <game folder>\\save\\<player>. Minerals and gas of every player, in StarCraft and Brood War. Close the game first.
+= <ゲームのインストールフォルダー>\save\<player> の <save name>.sng（セーブごとに1ファイル、名前はセーブ名と同じ）。全プレイヤーのミネラルとガス（StarCraftとBrood War）。先にゲームを終了してください。
+
+<save>.save (one file per save, named after it) from %USERPROFILE%\\AppData\\LocalLow\\Joey Drew Studios\\Bendy and the Dark Revival\\data. Slugs, parts, batteries and other supplies, and upgrades. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Joey Drew Studios\Bendy and the Dark Revival\data の <セーブ名>.save（セーブごとに1ファイル、名前はセーブ名と同じ）。スラグ、部品、バッテリーなどの物資とアップグレード。先にゲームを終了してください。
+
+Arcade high scores
+= アーケードのハイスコア
+
+Audrey
+= Audrey
+
+Balloon World
+= Balloon World
+
+Battery casings
+= バッテリーケース
+
+Belmonts
+= ベルモンド
+
+Best combo
+= 最高コンボ
+
+Brian
+= Brian
+
+Bubble
+= 泡
+
+Burst boosters found
+= 見つけたバースト強化
+
+Burst with every booster
+= 全強化時のバースト
+
+Character follower
+= キャラクターのお供
+
+Chica's beak
+= チカのくちばし
+
+Cowboy hat
+= カウボーイハット
+
+Dodo eggs
+= ドードーの卵
+
+Energy potions
+= エネルギーポーション
+
+Fazwatch power
+= ファズウォッチの電力
+
+Flash charges
+= フラッシュのチャージ
+
+Focus potions
+= フォーカスポーション
+
+Game screen: coins, health, mana, attack, defence, potions, ingredients, food and trade goods
+= ゲーム画面：コイン、体力、マナ、攻撃、防御、ポーション、素材、食べ物、交易品
+
+Game screen: credits of every side
+= ゲーム画面：全陣営のクレジット
+
+Game screen: credits, and how many of each item you carry
+= ゲーム画面：クレジット、持っているアイテムの数
+
+Game screen: experience points, health, magic and ammo
+= ゲーム画面：経験値、体力、魔力、弾数
+
+Game screen: experience points, potions and dodo eggs of both saves
+= ゲーム画面：両方のセーブの経験値、ポーション、ドードーの卵
+
+Game screen: food, wood and gold of every player on the map
+= ゲーム画面：マップ上の全プレイヤーの食料、木材、金
+
+Game screen: gold and research points of every commander
+= ゲーム画面：各司令官のゴールドと研究ポイント
+
+Game screen: gold, lumber and oil of every player
+= ゲーム画面：全プレイヤーの金、木材、石油
+
+Game screen: health, keys, orbs and magic
+= ゲーム画面：体力、鍵、オーブ、魔法
+
+Game screen: minerals and gas of every player, in StarCraft and Brood War
+= ゲーム画面：全プレイヤーのミネラルとガス（StarCraftとBrood War）
+
+Game screen: money and general's points of every player
+= ゲーム画面：全プレイヤーの資金と将軍ポイント
+
+Game screen: money and loan of every company
+= ゲーム画面：各社の所持金とローン
+
+Game screen: money and training experience
+= ゲーム画面：お金と修行の経験値
+
+Game screen: money, level, points, followers, and what you own from the shop
+= ゲーム画面：お金、レベル、ポイント、フォロワー、ショップの所持品
+
+Game screen: money, rescue tokens, health and burst
+= ゲーム画面：お金、救助トークン、体力、バースト
+
+Game screen: points to spend, extra health, accessories, and the stages you have cleared
+= ゲーム画面：使えるポイント、追加の体力、アクセサリー、クリアしたステージ
+
+Game screen: security level, flash charges, Fazwatch and Freddy power, Freddy's upgrades and arcade high scores
+= ゲーム画面：セキュリティレベル、フラッシュのチャージ、ファズウォッチとフレディの電力、フレディのアップグレード、アーケードのハイスコア
+
+Game screen: slugs, parts, batteries and other supplies, and upgrades
+= ゲーム画面：スラグ、部品、バッテリーなどの物資とアップグレード
+
+Game screen: the money Hope can spend
+= ゲーム画面：ホープが使えるお金
+
+Game screen: the treasury, and the Swiss bank account once it holds money
+= ゲーム画面：国庫と、お金が入っている場合のスイス銀行口座
+
+GameSave<n>.aisav (one file per slot) from %LOCALAPPDATA%\\Afterimage\\Saved\\SaveGames. Coins, health, mana, attack, defence, potions, ingredients, food and trade goods. Close the game first.
+= %LOCALAPPDATA%\Afterimage\Saved\SaveGames の GameSave<n>.aisav（スロットごとに1ファイル）。コイン、体力、マナ、攻撃、防御、ポーション、素材、食べ物、交易品。先にゲームを終了してください。
+
+Gas
+= ガス
+
+General's points
+= 将軍ポイント
+
+Gent cards
+= Gentカード
+
+Gold mined
+= 採掘した金
+
+Gregory
+= Gregory
+
+Hacker level
+= ハッカーレベル
+
+Health and burst
+= 体力とバースト
+
+Health boosters found
+= 見つけた体力強化
+
+Health with every booster
+= 全強化時の体力
+
+Horse stance
+= 馬歩
+
+Kai
+= Kai
+
+Life potions
+= ライフポーション
+
+Lightning
+= 稲妻
+
+Lumber
+= 木材資源
+
+Lumber cut
+= 伐採した木材
+
+Matches
+= 試合数
+
+Maximum burst
+= 最大バースト
+
+Maximum secondary weapon ammo
+= サブウェポンの最大弾数
+
+Monty Golf
+= Monty Golf
+
+Monty's claws
+= モンティの爪
+
+Most Fazwatch power
+= ファズウォッチの最大電力
+
+Most power
+= 最大電力
+
+Oil pumped
+= 採掘した石油
+
+One-inch punch
+= 寸勁
+
+Other sides
+= 他の陣営
+
+Party passes used
+= 使ったパーティーパス
+
+Performance
+= 業績
+
+Polar follower
+= ポーラーのお供
+
+Potions in storage
+= 保管中のポーション
+
+Power upgrade
+= 電力アップグレード
+
+Profile.LordsOfShadow2 from Documents\\MercurySteam\\Castlevania Lords of Shadow 2\\<account>. Experience points, potions and dodo eggs of both saves. Close the game first.
+= Documents\MercurySteam\Castlevania Lords of Shadow 2\<account> の Profile.LordsOfShadow2。両方のセーブの経験値、ポーション、ドードーの卵。先にゲームを終了してください。
+
+Referee
+= 審判
+
+Renee
+= Renee
+
+Rescue tokens
+= 救助トークン
+
+Rooster step
+= 鶏歩
+
+Roxy's eyes
+= ロキシーの目
+
+SaveGameSlot<n>.sav (one file per slot) from %LOCALAPPDATA%\\fnaf9\\Saved\\SaveGames. Security level, flash charges, Fazwatch and Freddy power, Freddy's upgrades and arcade high scores. Close the game first.
+= %LOCALAPPDATA%\fnaf9\Saved\SaveGames の SaveGameSlot<n>.sav（スロットごとに1ファイル）。セキュリティレベル、フラッシュのチャージ、ファズウォッチとフレディの電力、フレディのアップグレード、アーケードのハイスコア。先にゲームを終了してください。
+
+Secondary weapon ammo
+= サブウェポンの弾数
+
+Security level
+= セキュリティレベル
+
+Shop
+= ショップ
+
+Shutter shades
+= シャッターグラス
+
+Side
+= 陣営
+
+Slot<n>.sav (one file per slot) from %LOCALAPPDATA%\\Shenmue3\\Saved\\SaveGames. Money and training experience. Close the game first.
+= %LOCALAPPDATA%\Shenmue3\Saved\SaveGames の Slot<n>.sav（スロットごとに1ファイル）。お金と修行の経験値。先にゲームを終了してください。
+
+Slugs
+= スラグ
+
+Speed potions
+= スピードポーション
+
+Tokens spent
+= 使ったトークン
+
+Toolkits
+= ツールキット
+
+Training experience
+= 修行の経験値
+
+UserSlot<n>_Player.save (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\Camouflaj\\R__publique\\<account>\\Save. The money Hope can spend. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Camouflaj\R__publique\<account>\Save の UserSlot<n>_Player.save（スロットごとに1ファイル）。ホープが使えるお金。先にゲームを終了してください。
+
+Your side
+= 自分の陣営
+
+Zoe
+= Zoe
+
+antonblast_save_slot<n>.sav (one file per slot) from %LOCALAPPDATA%\\ANTONBLAST. Points to spend, extra health, accessories, and the stages you have cleared. Close the game first.
+= %LOCALAPPDATA%\ANTONBLAST の antonblast_save_slot<n>.sav（スロットごとに1ファイル）。使えるポイント、追加の体力、アクセサリー、クリアしたステージ。先にゲームを終了してください。
+
+common.bmssv from Documents\\MercurySteam\\Castlevania Lords of Shadow Mirror of Fate HD\\<account>\\profile<n>. Experience points, health, magic and ammo. Close the game first.
+= Documents\MercurySteam\Castlevania Lords of Shadow Mirror of Fate HD\<account>\profile<n> の common.bmssv。経験値、体力、魔力、弾数。先にゲームを終了してください。
+
+playerInfo<n>.dat (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\EldenPixels\\Alwa's Awakening. Health, keys, orbs and magic. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\EldenPixels\Alwa's Awakening の playerInfo<n>.dat（スロットごとに1ファイル）。体力、鍵、オーブ、魔法。先にゲームを終了してください。
+
+save_<n>_0 (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\VladimirPlyashkun\\Football Referee Simulator. Money, level, points, followers, and what you own from the shop. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\VladimirPlyashkun\Football Referee Simulator の save_<n>_0（スロットごとに1ファイル）。お金、レベル、ポイント、フォロワー、ショップの所持品。先にゲームを終了してください。
+
+save_<time> (one file per save, named after it) from <game folder>\\saves. Credits, and how many of each item you carry. Close the game first.
+= <ゲームのインストールフォルダー>\saves の save_<time>（セーブごとに1ファイル、名前はセーブ名と同じ）。クレジット、持っているアイテムの数。先にゲームを終了してください。
+
+savedata.bin from Steam\\userdata\\<account>\\221040\\remote. Skill points. Close the game first.
+= Steam\userdata\<account>\221040\remote の savedata.bin。スキルポイント。先にゲームを終了してください。
+
+savegame.<number> (one file per save, named after it) from <game folder>. Credits of every side. Close the game first.
+= <ゲームのインストールフォルダー> の savegame.<number>（セーブごとに1ファイル、名前はセーブ名と同じ）。全陣営のクレジット。先にゲームを終了してください。
+
+slot<n>.sav (one file per slot) from %APPDATA%\\Gravity Circuit\\profile. Money, rescue tokens, health and burst. Close the game first.
+= %APPDATA%\Gravity Circuit\profile の slot<n>.sav（スロットごとに1ファイル）。お金、救助トークン、体力、バースト。先にゲームを終了してください。
+
 # data/games, indies 15
 
 'Bullseye' Navior

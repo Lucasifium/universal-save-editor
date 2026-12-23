@@ -126,8 +126,12 @@ fn alert_plain(d: &[u8]) -> Option<Vec<u8>> {
 
 fn alert_unpack(d: &[u8]) -> Option<Vec<u8>> {
     let plain = alert_plain(d)?;
+    let blocks = alert_blocks(&plain)?;
+    if blocks.iter().map(|b| b.1).sum::<usize>() > 8 << 20 {
+        return None;
+    }
     let mut inner = vec![];
-    for (at, size) in alert_blocks(&plain)? {
+    for (at, size) in blocks {
         inner.extend(decompress(&plain[at], size)?);
     }
     Some(inner)

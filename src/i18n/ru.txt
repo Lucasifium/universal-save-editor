@@ -747,6 +747,332 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# data/games, indies 16b
+
+%USERPROFILE%\\AppData\\LocalLow\\Joey Drew Studios\\Bendy and the Dark Revival\\data
+= %USERPROFILE%\AppData\LocalLow\Joey Drew Studios\Bendy and the Dark Revival\data
+
+*.sav (one file per save, named after it) from <game folder>\\saved. Food, wood and gold of every player on the map. Close the game first.
+= *.sav (один файл на каждое сохранение с его именем) из <папка игры>\saved. Еда, древесина и золото каждого игрока на карте. Сначала закройте игру.
+
+<number>.sav (one file per save, named after it) from Documents\\Command and Conquer Generals Zero Hour Data\\Save. Money and general's points of every player. Close the game first.
+= <number>.sav (один файл на каждое сохранение с его именем) из Documents\Command and Conquer Generals Zero Hour Data\Save. Деньги и очки генерала каждого игрока. Сначала закройте игру.
+
+<save name>.SV5 (one file per save, named after it) from <game folder>\\Single Player Saved Games. Money and loan of every company. Close the game first.
+= <save name>.SV5 (один файл на каждое сохранение с его именем) из <папка игры>\Single Player Saved Games. Деньги и кредит каждой компании. Сначала закройте игру.
+
+<save name>.lsb (one file per save, named after it) from Documents\\Larian Studios\\Dragon Commander\\Savegames. Gold and research points of every commander. Close the game first.
+= <save name>.lsb (один файл на каждое сохранение с его именем) из Documents\Larian Studios\Dragon Commander\Savegames. Золото и очки исследований каждого командира. Сначала закройте игру.
+
+<save name>.sav (one file per save, named after it) from %APPDATA%\\Tropico 3\\Saves. The treasury, and the Swiss bank account once it holds money. Close the game first.
+= <save name>.sav (один файл на каждое сохранение с его именем) из %APPDATA%\Tropico 3\Saves. Казна и счёт в швейцарском банке, если на нём есть деньги. Сначала закройте игру.
+
+<save name>.sav (one file per save, named after it) from <game folder>. Credits of every side. Close the game first.
+= <save name>.sav (один файл на каждое сохранение с его именем) из <папка игры>. Кредиты каждой стороны. Сначала закройте игру.
+
+<save name>.sav (one file per save, named after it) from <game folder>\\Save. Gold, lumber and oil of every player. Close the game first.
+= <save name>.sav (один файл на каждое сохранение с его именем) из <папка игры>\Save. Золото, лес и нефть каждого игрока. Сначала закройте игру.
+
+<save name>.sng (one file per save, named after it) from <game folder>\\save\\<player>. Minerals and gas of every player, in StarCraft and Brood War. Close the game first.
+= <save name>.sng (один файл на каждое сохранение с его именем) из <папка игры>\save\<player>. Минералы и газ каждого игрока, в StarCraft и Brood War. Сначала закройте игру.
+
+<save>.save (one file per save, named after it) from %USERPROFILE%\\AppData\\LocalLow\\Joey Drew Studios\\Bendy and the Dark Revival\\data. Slugs, parts, batteries and other supplies, and upgrades. Close the game first.
+= <сохранение>.save (один файл на каждое сохранение с его именем) из %USERPROFILE%\AppData\LocalLow\Joey Drew Studios\Bendy and the Dark Revival\data. Жетоны Gent, детали, батареи и другие припасы, а также улучшения. Сначала закройте игру.
+
+Arcade high scores
+= Рекорды на автоматах
+
+Audrey
+= Audrey
+
+Balloon World
+= Balloon World
+
+Battery casings
+= Корпуса батарей
+
+Belmonts
+= Бельмонты
+
+Best combo
+= Лучшее комбо
+
+Brian
+= Brian
+
+Bubble
+= Пузырь
+
+Burst boosters found
+= Найдено усилителей импульса
+
+Burst with every booster
+= Импульс со всеми усилителями
+
+Character follower
+= Спутник-персонаж
+
+Chica's beak
+= Клюв Чики
+
+Cowboy hat
+= Ковбойская шляпа
+
+Dodo eggs
+= Яйца додо
+
+Energy potions
+= Зелья энергии
+
+Fazwatch power
+= Заряд Fazwatch
+
+Flash charges
+= Заряды вспышки
+
+Focus potions
+= Зелья концентрации
+
+Game screen: coins, health, mana, attack, defence, potions, ingredients, food and trade goods
+= Экран игры: монеты, здоровье, мана, атака, защита, зелья, ингредиенты, еда и товары
+
+Game screen: credits of every side
+= Экран игры: кредиты каждой стороны
+
+Game screen: credits, and how many of each item you carry
+= Экран игры: кредиты и количество каждого предмета с собой
+
+Game screen: experience points, health, magic and ammo
+= Экран игры: очки опыта, здоровье, магия и боеприпасы
+
+Game screen: experience points, potions and dodo eggs of both saves
+= Экран игры: очки опыта, зелья и яйца додо в обоих сохранениях
+
+Game screen: food, wood and gold of every player on the map
+= Экран игры: еда, древесина и золото каждого игрока на карте
+
+Game screen: gold and research points of every commander
+= Экран игры: золото и очки исследований каждого командира
+
+Game screen: gold, lumber and oil of every player
+= Экран игры: золото, лес и нефть каждого игрока
+
+Game screen: health, keys, orbs and magic
+= Экран игры: здоровье, ключи, сферы и магия
+
+Game screen: minerals and gas of every player, in StarCraft and Brood War
+= Экран игры: минералы и газ каждого игрока, в StarCraft и Brood War
+
+Game screen: money and general's points of every player
+= Экран игры: деньги и очки генерала каждого игрока
+
+Game screen: money and loan of every company
+= Экран игры: деньги и кредит каждой компании
+
+Game screen: money and training experience
+= Экран игры: деньги и опыт тренировок
+
+Game screen: money, level, points, followers, and what you own from the shop
+= Экран игры: деньги, уровень, очки, подписчики и купленное в магазине
+
+Game screen: money, rescue tokens, health and burst
+= Экран игры: деньги, жетоны спасения, здоровье и импульс
+
+Game screen: points to spend, extra health, accessories, and the stages you have cleared
+= Экран игры: очки для трат, дополнительное здоровье, аксессуары и пройденные этапы
+
+Game screen: security level, flash charges, Fazwatch and Freddy power, Freddy's upgrades and arcade high scores
+= Экран игры: уровень доступа, заряды вспышки, заряд Fazwatch и Фредди, улучшения Фредди и рекорды на автоматах
+
+Game screen: slugs, parts, batteries and other supplies, and upgrades
+= Экран игры: жетоны Gent, детали, батареи и другие припасы, а также улучшения
+
+Game screen: the money Hope can spend
+= Экран игры: деньги, которые может потратить Хоуп
+
+Game screen: the treasury, and the Swiss bank account once it holds money
+= Экран игры: казна и счёт в швейцарском банке, если на нём есть деньги
+
+GameSave<n>.aisav (one file per slot) from %LOCALAPPDATA%\\Afterimage\\Saved\\SaveGames. Coins, health, mana, attack, defence, potions, ingredients, food and trade goods. Close the game first.
+= GameSave<n>.aisav (по файлу на слот) из %LOCALAPPDATA%\Afterimage\Saved\SaveGames. Монеты, здоровье, мана, атака, защита, зелья, ингредиенты, еда и товары. Сначала закройте игру.
+
+Gas
+= Газ
+
+General's points
+= Очки генерала
+
+Gent cards
+= Карты Gent
+
+Gold mined
+= Добыто золота
+
+Gregory
+= Gregory
+
+Hacker level
+= Уровень хакера
+
+Health and burst
+= Здоровье и импульс
+
+Health boosters found
+= Найдено усилителей здоровья
+
+Health with every booster
+= Здоровье со всеми усилителями
+
+Horse stance
+= Стойка всадника
+
+Kai
+= Kai
+
+Life potions
+= Зелья жизни
+
+Lightning
+= Молния
+
+Lumber
+= Лес
+
+Lumber cut
+= Заготовлено леса
+
+Matches
+= Матчи
+
+Maximum burst
+= Максимальный импульс
+
+Maximum secondary weapon ammo
+= Максимум боеприпасов доп. оружия
+
+Monty Golf
+= Monty Golf
+
+Monty's claws
+= Когти Монти
+
+Most Fazwatch power
+= Максимальный заряд Fazwatch
+
+Most power
+= Максимальный заряд
+
+Oil pumped
+= Добыто нефти
+
+One-inch punch
+= Удар в один дюйм
+
+Other sides
+= Другие стороны
+
+Party passes used
+= Использовано пропусков на вечеринку
+
+Performance
+= Показатель успеха
+
+Polar follower
+= Спутник Полар
+
+Potions in storage
+= Зелья на складе
+
+Power upgrade
+= Улучшение питания
+
+Profile.LordsOfShadow2 from Documents\\MercurySteam\\Castlevania Lords of Shadow 2\\<account>. Experience points, potions and dodo eggs of both saves. Close the game first.
+= Profile.LordsOfShadow2 из Documents\MercurySteam\Castlevania Lords of Shadow 2\<account>. Очки опыта, зелья и яйца додо в обоих сохранениях. Сначала закройте игру.
+
+Referee
+= Судья
+
+Renee
+= Renee
+
+Rescue tokens
+= Жетоны спасения
+
+Rooster step
+= Шаг петуха
+
+Roxy's eyes
+= Глаза Рокси
+
+SaveGameSlot<n>.sav (one file per slot) from %LOCALAPPDATA%\\fnaf9\\Saved\\SaveGames. Security level, flash charges, Fazwatch and Freddy power, Freddy's upgrades and arcade high scores. Close the game first.
+= SaveGameSlot<n>.sav (по файлу на слот) из %LOCALAPPDATA%\fnaf9\Saved\SaveGames. Уровень доступа, заряды вспышки, заряд Fazwatch и Фредди, улучшения Фредди и рекорды на автоматах. Сначала закройте игру.
+
+Secondary weapon ammo
+= Боеприпасы доп. оружия
+
+Security level
+= Уровень доступа
+
+Shop
+= Магазин
+
+Shutter shades
+= Очки-жалюзи
+
+Side
+= Сторона
+
+Slot<n>.sav (one file per slot) from %LOCALAPPDATA%\\Shenmue3\\Saved\\SaveGames. Money and training experience. Close the game first.
+= Slot<n>.sav (по файлу на слот) из %LOCALAPPDATA%\Shenmue3\Saved\SaveGames. Деньги и опыт тренировок. Сначала закройте игру.
+
+Slugs
+= Жетоны Gent
+
+Speed potions
+= Зелья скорости
+
+Tokens spent
+= Потрачено жетонов
+
+Toolkits
+= Наборы инструментов
+
+Training experience
+= Опыт тренировок
+
+UserSlot<n>_Player.save (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\Camouflaj\\R__publique\\<account>\\Save. The money Hope can spend. Close the game first.
+= UserSlot<n>_Player.save (по файлу на слот) из %USERPROFILE%\AppData\LocalLow\Camouflaj\R__publique\<account>\Save. Деньги, которые может потратить Хоуп. Сначала закройте игру.
+
+Your side
+= Ваша сторона
+
+Zoe
+= Zoe
+
+antonblast_save_slot<n>.sav (one file per slot) from %LOCALAPPDATA%\\ANTONBLAST. Points to spend, extra health, accessories, and the stages you have cleared. Close the game first.
+= antonblast_save_slot<n>.sav (по файлу на слот) из %LOCALAPPDATA%\ANTONBLAST. Очки для трат, дополнительное здоровье, аксессуары и пройденные этапы. Сначала закройте игру.
+
+common.bmssv from Documents\\MercurySteam\\Castlevania Lords of Shadow Mirror of Fate HD\\<account>\\profile<n>. Experience points, health, magic and ammo. Close the game first.
+= common.bmssv из Documents\MercurySteam\Castlevania Lords of Shadow Mirror of Fate HD\<account>\profile<n>. Очки опыта, здоровье, магия и боеприпасы. Сначала закройте игру.
+
+playerInfo<n>.dat (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\EldenPixels\\Alwa's Awakening. Health, keys, orbs and magic. Close the game first.
+= playerInfo<n>.dat (по файлу на слот) из %USERPROFILE%\AppData\LocalLow\EldenPixels\Alwa's Awakening. Здоровье, ключи, сферы и магия. Сначала закройте игру.
+
+save_<n>_0 (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\VladimirPlyashkun\\Football Referee Simulator. Money, level, points, followers, and what you own from the shop. Close the game first.
+= save_<n>_0 (по файлу на слот) из %USERPROFILE%\AppData\LocalLow\VladimirPlyashkun\Football Referee Simulator. Деньги, уровень, очки, подписчики и купленное в магазине. Сначала закройте игру.
+
+save_<time> (one file per save, named after it) from <game folder>\\saves. Credits, and how many of each item you carry. Close the game first.
+= save_<time> (один файл на каждое сохранение с его именем) из <папка игры>\saves. Кредиты и количество каждого предмета с собой. Сначала закройте игру.
+
+savedata.bin from Steam\\userdata\\<account>\\221040\\remote. Skill points. Close the game first.
+= savedata.bin из Steam\userdata\<account>\221040\remote. Очки навыков. Сначала закройте игру.
+
+savegame.<number> (one file per save, named after it) from <game folder>. Credits of every side. Close the game first.
+= savegame.<number> (один файл на каждое сохранение с его именем) из <папка игры>. Кредиты каждой стороны. Сначала закройте игру.
+
+slot<n>.sav (one file per slot) from %APPDATA%\\Gravity Circuit\\profile. Money, rescue tokens, health and burst. Close the game first.
+= slot<n>.sav (по файлу на слот) из %APPDATA%\Gravity Circuit\profile. Деньги, жетоны спасения, здоровье и импульс. Сначала закройте игру.
+
 # data/games, indies 15
 
 'Bullseye' Navior

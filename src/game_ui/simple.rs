@@ -942,6 +942,8 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     let q = filter(ui, &format!("t{i}/{ti}"), n);
                     // A table wider than the window scrolls sideways; a solid bar (only when it overflows) shows that more is there.
                     ui.style_mut().spacing.scroll = egui::style::ScrollStyle::solid();
+                    // The handle in the text colour: the button colour is too close to the track.
+                    ui.style_mut().spacing.scroll.foreground_color = true;
                     // A column no row has a value in (a Balatro stake no deck has won at) is left out
                     // rather than shown as an empty heading that widens the table.
                     let used: Vec<usize> = (0..t.cols.len()).filter(|&ci| rows.iter().any(|(_, key, _)| cx.get(&resolve(cx.root, &cell_path(t_path, key, t.cols[ci].1))).is_some())).collect();
@@ -983,9 +985,10 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                                 let name = choices::lookup_name(cx.root, s.name, t.path, &raw).unwrap_or_else(|| raw.clone());
                                 let name = table_row_name(t, name);
                                 // A name from the table is shown whole: "S.T.A.R.S. Badge" is no class path.
-                                let listed = t.names.iter().find(|(_, n)| *n == name).map(|(_, n)| crate::i18n::tr(n));
-                                let name = listed.map_or(name, str::to_string);
-                                let short = if listed.is_some() { name.clone() } else { short_item_name(&name) };
+                                let listed = t.names.iter().find(|(_, n)| *n == name).map(|(_, n)| tr_text(n));
+                                let known = listed.is_some();
+                                let name = listed.unwrap_or(name);
+                                let short = if known { name.clone() } else { short_item_name(&name) };
                                 // The search finds a row by the name it is shown with or by its id.
                                 if !q.is_empty() && !name.to_lowercase().contains(&q) && !raw.to_lowercase().contains(&q) {
                                     continue;

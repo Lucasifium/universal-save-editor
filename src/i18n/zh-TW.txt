@@ -747,6 +747,332 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# data/games, indies 16b
+
+%USERPROFILE%\\AppData\\LocalLow\\Joey Drew Studios\\Bendy and the Dark Revival\\data
+= %USERPROFILE%\AppData\LocalLow\Joey Drew Studios\Bendy and the Dark Revival\data
+
+*.sav (one file per save, named after it) from <game folder>\\saved. Food, wood and gold of every player on the map. Close the game first.
+= <遊戲安裝資料夾>\saved 中的 *.sav（每個存檔一個檔案，以存檔名命名）。地圖上每位玩家的食物、木材和黃金。請先關閉遊戲。
+
+<number>.sav (one file per save, named after it) from Documents\\Command and Conquer Generals Zero Hour Data\\Save. Money and general's points of every player. Close the game first.
+= Documents\Command and Conquer Generals Zero Hour Data\Save 中的 <number>.sav（每個存檔一個檔案，以存檔名命名）。每位玩家的資金和將軍點數。請先關閉遊戲。
+
+<save name>.SV5 (one file per save, named after it) from <game folder>\\Single Player Saved Games. Money and loan of every company. Close the game first.
+= <遊戲安裝資料夾>\Single Player Saved Games 中的 <save name>.SV5（每個存檔一個檔案，以存檔名命名）。每家公司的資金和貸款。請先關閉遊戲。
+
+<save name>.lsb (one file per save, named after it) from Documents\\Larian Studios\\Dragon Commander\\Savegames. Gold and research points of every commander. Close the game first.
+= Documents\Larian Studios\Dragon Commander\Savegames 中的 <save name>.lsb（每個存檔一個檔案，以存檔名命名）。每位指揮官的金幣和研究點數。請先關閉遊戲。
+
+<save name>.sav (one file per save, named after it) from %APPDATA%\\Tropico 3\\Saves. The treasury, and the Swiss bank account once it holds money. Close the game first.
+= %APPDATA%\Tropico 3\Saves 中的 <save name>.sav（每個存檔一個檔案，以存檔名命名）。國庫，以及已有存款的瑞士銀行帳戶。請先關閉遊戲。
+
+<save name>.sav (one file per save, named after it) from <game folder>. Credits of every side. Close the game first.
+= <遊戲安裝資料夾> 中的 <save name>.sav（每個存檔一個檔案，以存檔名命名）。每個陣營的資金。請先關閉遊戲。
+
+<save name>.sav (one file per save, named after it) from <game folder>\\Save. Gold, lumber and oil of every player. Close the game first.
+= <遊戲安裝資料夾>\Save 中的 <save name>.sav（每個存檔一個檔案，以存檔名命名）。每位玩家的黃金、木料和石油。請先關閉遊戲。
+
+<save name>.sng (one file per save, named after it) from <game folder>\\save\\<player>. Minerals and gas of every player, in StarCraft and Brood War. Close the game first.
+= <遊戲安裝資料夾>\save\<player> 中的 <save name>.sng（每個存檔一個檔案，以存檔名命名）。每位玩家的晶體礦和瓦斯，適用於《星海爭霸》和《怒火燎原》。請先關閉遊戲。
+
+<save>.save (one file per save, named after it) from %USERPROFILE%\\AppData\\LocalLow\\Joey Drew Studios\\Bendy and the Dark Revival\\data. Slugs, parts, batteries and other supplies, and upgrades. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Joey Drew Studios\Bendy and the Dark Revival\data 中的 <存檔名>.save（每個存檔一個檔案，以存檔名命名）。代幣、零件、電池等物資，以及升級。請先關閉遊戲。
+
+Arcade high scores
+= 街機最高分
+
+Audrey
+= Audrey
+
+Balloon World
+= Balloon World
+
+Battery casings
+= 電池外殼
+
+Belmonts
+= 貝爾蒙特家族
+
+Best combo
+= 最高連擊
+
+Brian
+= Brian
+
+Bubble
+= 氣泡
+
+Burst boosters found
+= 找到的爆發強化
+
+Burst with every booster
+= 全部強化後的爆發
+
+Character follower
+= 角色跟隨者
+
+Chica's beak
+= Chica 的喙
+
+Cowboy hat
+= 牛仔帽
+
+Dodo eggs
+= 渡渡鳥蛋
+
+Energy potions
+= 能量藥水
+
+Fazwatch power
+= Fazwatch 電量
+
+Flash charges
+= 閃光次數
+
+Focus potions
+= 專注藥水
+
+Game screen: coins, health, mana, attack, defence, potions, ingredients, food and trade goods
+= 遊戲畫面：金幣、生命、法力、攻擊、防禦、藥水、食材、食物和貿易品
+
+Game screen: credits of every side
+= 遊戲畫面：每個陣營的資金
+
+Game screen: credits, and how many of each item you carry
+= 遊戲畫面：點數，以及你攜帶的每種物品的數量
+
+Game screen: experience points, health, magic and ammo
+= 遊戲畫面：經驗值、生命、魔力和彈藥
+
+Game screen: experience points, potions and dodo eggs of both saves
+= 遊戲畫面：兩個存檔的經驗值、藥水和渡渡鳥蛋
+
+Game screen: food, wood and gold of every player on the map
+= 遊戲畫面：地圖上每位玩家的食物、木材和黃金
+
+Game screen: gold and research points of every commander
+= 遊戲畫面：每位指揮官的金幣和研究點數
+
+Game screen: gold, lumber and oil of every player
+= 遊戲畫面：每位玩家的黃金、木料和石油
+
+Game screen: health, keys, orbs and magic
+= 遊戲畫面：生命、鑰匙、寶珠和魔法
+
+Game screen: minerals and gas of every player, in StarCraft and Brood War
+= 遊戲畫面：每位玩家的晶體礦和瓦斯，適用於《星海爭霸》和《怒火燎原》
+
+Game screen: money and general's points of every player
+= 遊戲畫面：每位玩家的資金和將軍點數
+
+Game screen: money and loan of every company
+= 遊戲畫面：每家公司的資金和貸款
+
+Game screen: money and training experience
+= 遊戲畫面：金錢和訓練經驗
+
+Game screen: money, level, points, followers, and what you own from the shop
+= 遊戲畫面：金錢、等級、點數、粉絲，以及從商店購買的物品
+
+Game screen: money, rescue tokens, health and burst
+= 遊戲畫面：金錢、救援代幣、生命和爆發
+
+Game screen: points to spend, extra health, accessories, and the stages you have cleared
+= 遊戲畫面：可花費的點數、額外生命、配飾，以及已通關的關卡
+
+Game screen: security level, flash charges, Fazwatch and Freddy power, Freddy's upgrades and arcade high scores
+= 遊戲畫面：保全等級、閃光次數、Fazwatch 和 Freddy 的電量、Freddy 的升級，以及街機最高分
+
+Game screen: slugs, parts, batteries and other supplies, and upgrades
+= 遊戲畫面：代幣、零件、電池等物資，以及升級
+
+Game screen: the money Hope can spend
+= 遊戲畫面：霍普可以花費的金錢
+
+Game screen: the treasury, and the Swiss bank account once it holds money
+= 遊戲畫面：國庫，以及已有存款的瑞士銀行帳戶
+
+GameSave<n>.aisav (one file per slot) from %LOCALAPPDATA%\\Afterimage\\Saved\\SaveGames. Coins, health, mana, attack, defence, potions, ingredients, food and trade goods. Close the game first.
+= %LOCALAPPDATA%\Afterimage\Saved\SaveGames 中的 GameSave<n>.aisav（每個存檔位一個檔案）。金幣、生命、法力、攻擊、防禦、藥水、食材、食物和貿易品。請先關閉遊戲。
+
+Gas
+= 瓦斯
+
+General's points
+= 將軍點數
+
+Gent cards
+= Gent 卡
+
+Gold mined
+= 已採黃金
+
+Gregory
+= Gregory
+
+Hacker level
+= 駭客等級
+
+Health and burst
+= 生命與爆發
+
+Health boosters found
+= 找到的生命強化
+
+Health with every booster
+= 全部強化後的生命
+
+Horse stance
+= 馬步
+
+Kai
+= Kai
+
+Life potions
+= 生命藥水
+
+Lightning
+= 閃電
+
+Lumber
+= 木料
+
+Lumber cut
+= 已伐木料
+
+Matches
+= 比賽場數
+
+Maximum burst
+= 最大爆發
+
+Maximum secondary weapon ammo
+= 副武器彈藥上限
+
+Monty Golf
+= Monty Golf
+
+Monty's claws
+= Monty 的爪子
+
+Most Fazwatch power
+= Fazwatch 電量上限
+
+Most power
+= 電量上限
+
+Oil pumped
+= 已採石油
+
+One-inch punch
+= 寸拳
+
+Other sides
+= 其他陣營
+
+Party passes used
+= 已使用的派對通行證
+
+Performance
+= 業績
+
+Polar follower
+= Polar 跟隨者
+
+Potions in storage
+= 倉庫中的藥水
+
+Power upgrade
+= 電量升級
+
+Profile.LordsOfShadow2 from Documents\\MercurySteam\\Castlevania Lords of Shadow 2\\<account>. Experience points, potions and dodo eggs of both saves. Close the game first.
+= Documents\MercurySteam\Castlevania Lords of Shadow 2\<account> 中的 Profile.LordsOfShadow2。兩個存檔的經驗值、藥水和渡渡鳥蛋。請先關閉遊戲。
+
+Referee
+= 裁判
+
+Renee
+= Renee
+
+Rescue tokens
+= 救援代幣
+
+Rooster step
+= 雞步
+
+Roxy's eyes
+= Roxy 的眼睛
+
+SaveGameSlot<n>.sav (one file per slot) from %LOCALAPPDATA%\\fnaf9\\Saved\\SaveGames. Security level, flash charges, Fazwatch and Freddy power, Freddy's upgrades and arcade high scores. Close the game first.
+= %LOCALAPPDATA%\fnaf9\Saved\SaveGames 中的 SaveGameSlot<n>.sav（每個存檔位一個檔案）。保全等級、閃光次數、Fazwatch 和 Freddy 的電量、Freddy 的升級，以及街機最高分。請先關閉遊戲。
+
+Secondary weapon ammo
+= 副武器彈藥
+
+Security level
+= 保全等級
+
+Shop
+= 商店
+
+Shutter shades
+= 百葉窗眼鏡
+
+Side
+= 陣營
+
+Slot<n>.sav (one file per slot) from %LOCALAPPDATA%\\Shenmue3\\Saved\\SaveGames. Money and training experience. Close the game first.
+= %LOCALAPPDATA%\Shenmue3\Saved\SaveGames 中的 Slot<n>.sav（每個存檔位一個檔案）。金錢和訓練經驗。請先關閉遊戲。
+
+Slugs
+= 代幣
+
+Speed potions
+= 速度藥水
+
+Tokens spent
+= 已花費的代幣
+
+Toolkits
+= 工具包
+
+Training experience
+= 訓練經驗
+
+UserSlot<n>_Player.save (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\Camouflaj\\R__publique\\<account>\\Save. The money Hope can spend. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Camouflaj\R__publique\<account>\Save 中的 UserSlot<n>_Player.save（每個存檔位一個檔案）。霍普可以花費的金錢。請先關閉遊戲。
+
+Your side
+= 你的陣營
+
+Zoe
+= Zoe
+
+antonblast_save_slot<n>.sav (one file per slot) from %LOCALAPPDATA%\\ANTONBLAST. Points to spend, extra health, accessories, and the stages you have cleared. Close the game first.
+= %LOCALAPPDATA%\ANTONBLAST 中的 antonblast_save_slot<n>.sav（每個存檔位一個檔案）。可花費的點數、額外生命、配飾，以及已通關的關卡。請先關閉遊戲。
+
+common.bmssv from Documents\\MercurySteam\\Castlevania Lords of Shadow Mirror of Fate HD\\<account>\\profile<n>. Experience points, health, magic and ammo. Close the game first.
+= Documents\MercurySteam\Castlevania Lords of Shadow Mirror of Fate HD\<account>\profile<n> 中的 common.bmssv。經驗值、生命、魔力和彈藥。請先關閉遊戲。
+
+playerInfo<n>.dat (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\EldenPixels\\Alwa's Awakening. Health, keys, orbs and magic. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\EldenPixels\Alwa's Awakening 中的 playerInfo<n>.dat（每個存檔位一個檔案）。生命、鑰匙、寶珠和魔法。請先關閉遊戲。
+
+save_<n>_0 (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\VladimirPlyashkun\\Football Referee Simulator. Money, level, points, followers, and what you own from the shop. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\VladimirPlyashkun\Football Referee Simulator 中的 save_<n>_0（每個存檔位一個檔案）。金錢、等級、點數、粉絲，以及從商店購買的物品。請先關閉遊戲。
+
+save_<time> (one file per save, named after it) from <game folder>\\saves. Credits, and how many of each item you carry. Close the game first.
+= <遊戲安裝資料夾>\saves 中的 save_<time>（每個存檔一個檔案，以存檔名命名）。點數，以及你攜帶的每種物品的數量。請先關閉遊戲。
+
+savedata.bin from Steam\\userdata\\<account>\\221040\\remote. Skill points. Close the game first.
+= Steam\userdata\<account>\221040\remote 中的 savedata.bin。技能點。請先關閉遊戲。
+
+savegame.<number> (one file per save, named after it) from <game folder>. Credits of every side. Close the game first.
+= <遊戲安裝資料夾> 中的 savegame.<number>（每個存檔一個檔案，以存檔名命名）。每個陣營的資金。請先關閉遊戲。
+
+slot<n>.sav (one file per slot) from %APPDATA%\\Gravity Circuit\\profile. Money, rescue tokens, health and burst. Close the game first.
+= %APPDATA%\Gravity Circuit\profile 中的 slot<n>.sav（每個存檔位一個檔案）。金錢、救援代幣、生命和爆發。請先關閉遊戲。
+
 # data/games, indies 15
 
 'Bullseye' Navior

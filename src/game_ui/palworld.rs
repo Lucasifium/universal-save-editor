@@ -187,7 +187,7 @@ fn items(ui: &mut Ui, cx: &mut GameCtx) {
 
 fn player_card(ui: &mut Ui, cx: &mut GameCtx, p: &str, i: usize) {
     let name = cx.text(&join(p, "NickName")).filter(|n| !n.is_empty()).unwrap_or_else(|| trf("Player {0}", &[&(i + 1)]));
-    egui::Frame::none().fill(super::inset_fill(ui, ACCENT)).rounding(10.0).inner_margin(10.0).show(ui, |ui| {
+    egui::Frame::none().fill(super::inset_fill(ui, ACCENT)).inner_margin(10.0).show(ui, |ui| {
         ui.set_width(ui.available_width());
         ui.label(RichText::new(name).strong().size(crate::theme::size::PANEL)); // i18n-ok: a name from the save
         level_line(ui, cx, p, false);
@@ -298,7 +298,7 @@ fn passives_of(cx: &GameCtx, p: &str) -> Vec<String> {
 
 fn pal_card(ui: &mut Ui, cx: &mut GameCtx, p: &str) {
     let name = pal_name(cx, p);
-    egui::Frame::none().fill(super::inset_fill(ui, ACCENT)).rounding(10.0).inner_margin(10.0).show(ui, |ui| {
+    egui::Frame::none().fill(super::inset_fill(ui, ACCENT)).inner_margin(10.0).show(ui, |ui| {
         ui.set_width(ui.available_width());
         ui.label(RichText::new(name).strong().size(crate::theme::size::PANEL)); // i18n-ok: a name from the save
         level_line(ui, cx, p, true);

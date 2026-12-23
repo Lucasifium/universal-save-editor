@@ -12,4 +12,4 @@ tiles = [
 title = "Players"
 path = "/Players"
 cols = [["Gold", "/Gold"], ["Lumber", "/Lumber"], ["Oil", "/Oil"], ["Gold mined", "/Gold mined"], ["Lumber cut", "/Lumber cut"], ["Oil pumped", "/Oil pumped"]]
-names = [["Red", "Red"], ["Blue", "Blue"], ["Green", "Green"], ["Violet", "Violet"], ["Orange", "Orange"], ["Black", "Black"], ["White", "White"], ["Yellow", "Yellow"]]
+names = [["Red", "Red"], ["Blue", "Blue"], ["Green", "Green"], ["Purple", "Purple"], ["Orange", "Orange"], ["Black", "Black"], ["White", "White"], ["Yellow", "Yellow"]]

@@ -16,6 +16,7 @@
 //! - Gotham Knights: `gKsG`, a CRC-32, then several Unreal property lists behind one header. The
 //!   heroes' list is opened as an Unreal save of its own.
 //! - NBA 2K Playgrounds 2: the SHA-1 and the size of the Unreal save that follows.
+//! - Two Point Hospital and Campus: see `two_point`.
 //! - Fight'N Rage: gzip with old bytes left after its end.
 //! - Punch Club 2: XOR with a key text over a tree of values (see `gk`).
 
@@ -53,6 +54,8 @@ pub enum Frame {
     Sha1Size,
     /// The bytes after the end of the gzip stream.
     GzipLeftover(Arc<Vec<u8>>),
+    /// The whole file.
+    TwoPoint(Arc<Vec<u8>>),
 }
 
 impl Frame {
@@ -71,6 +74,7 @@ impl Frame {
             Frame::GothamKnights(_) => "Gotham Knights save (CRC-32, written again)",
             Frame::Sha1Size => "SHA-1 and size in front (written again)",
             Frame::GzipLeftover(_) => "gzip with old bytes after it",
+            Frame::TwoPoint(_) => "Two Point save container (LZ4)",
         }
     }
 }
@@ -90,6 +94,7 @@ pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
         }
         [0, 1, 0, 0, 0, 0xFF, 0xFF, 0xFF, 0xFF, ..] => net_text(d).or_else(|| net_table(d)).or_else(|| net_texts(d)),
         [b'g', b'K', b's', b'G', ..] => gotham(d),
+        [b't', b'p', b'c' | b'h', b'l' | b'm' | b'p', ..] => super::two_point::open(d).map(|x| (Frame::TwoPoint(Arc::new(d.to_vec())), x)),
         [0x1F, 0x8B, 8, ..] => gzip_leftover(d),
         _ if d.get(24..28) == Some(b"GVAS") => sha1_size(d),
         [b'{', ..] => json_lines(d).or_else(|| bare_keys(d)),
@@ -151,6 +156,7 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
         }
         Frame::GothamKnights(old) => pack_gotham(old, d),
         Frame::Sha1Size => pack_sha1_size(d),
+        Frame::TwoPoint(old) => super::two_point::pack(old, d),
         Frame::GzipLeftover(left) => {
             let mut z = flate2::write::GzEncoder::new(Vec::new(), Compression::default());
             z.write_all(d).map_err(|e| e.to_string())?;
@@ -250,9 +256,10 @@ fn gzip_leftover(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
     let mut text = vec![];
     z.by_ref().take(MAX_SIZE as u64).read_to_end(&mut text).ok()?;
     let left = z.into_inner();
-    // Two gzip streams in a row are one longer text, which is opened elsewhere.
-    let xml = text.starts_with(b"<") && text.trim_ascii_end().ends_with(b">");
-    (xml && !left.is_empty() && !left.starts_with(&[0x1F, 0x8B])).then(|| (Frame::GzipLeftover(Arc::new(left.to_vec())), text))
+    // Two gzip streams in a row are one longer text, and zeros fill a file up to a fixed size.
+    // Both are opened elsewhere.
+    let xml = text.strip_prefix(b"\xEF\xBB\xBF").unwrap_or(&text).starts_with(b"<") && text.trim_ascii_end().ends_with(b">");
+    (xml && left.iter().any(|&b| b != 0) && !left.starts_with(&[0x1F, 0x8B])).then(|| (Frame::GzipLeftover(Arc::new(left.to_vec())), text))
 }
 
 /// The record that closes a .NET message.
@@ -757,8 +764,13 @@ mod tests {
     fn bytes_after_a_gzip_stream_are_kept() {
         let f = Frame::GzipLeftover(Arc::new(b"old\" />".to_vec()));
         let d = pack(&f, b"<SaveData coins=\"5\" />").unwrap();
-        assert_eq!(super::open(&d), Some((f, b"<SaveData coins=\"5\" />".to_vec())));
+        assert_eq!(super::open(&d), Some((f.clone(), b"<SaveData coins=\"5\" />".to_vec())));
         assert!(d.ends_with(b"old\" />"));
         assert!(super::open(&d[..d.len() - 7]).is_none());
+        // A text that starts with a byte order mark is XML too.
+        let d = pack(&f, b"\xEF\xBB\xBF<SaveData />").unwrap();
+        assert_eq!(super::open(&d), Some((f, b"\xEF\xBB\xBF<SaveData />".to_vec())));
+        let zeros = Frame::GzipLeftover(Arc::new(vec![0; 9]));
+        assert!(super::open(&pack(&zeros, b"<SaveData />").unwrap()).is_none());
     }
 }

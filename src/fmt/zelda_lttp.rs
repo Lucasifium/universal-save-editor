@@ -48,7 +48,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let num = |b: &mut Builder, name: &str, off: usize, k: Kind, hi: i64| {
             b.ranged(&[slot, name], s + off, k, 0, hi);
         };
-        num(&mut b, "Max health (8 per heart)", 0x36c, Kind::U8, 160);
+        b.ranged(&[slot, "Max health (8 per heart)"], s + 0x36c, Kind::U8, 8, 160);
         num(&mut b, "Health (8 per heart)", 0x36d, Kind::U8, 160);
         num(&mut b, "Heart pieces", 0x36b, Kind::U8, 3);
         num(&mut b, "Magic", 0x36e, Kind::U8, 128);

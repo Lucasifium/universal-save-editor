@@ -9,7 +9,7 @@ use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Warcraft II save";
 /// The colours of the eight players, in the order the game keeps them.
-const COLOURS: [&str; 8] = ["Red", "Blue", "Green", "Violet", "Orange", "Black", "White", "Yellow"];
+const COLOURS: [&str; 8] = ["Red", "Blue", "Green", "Purple", "Orange", "Black", "White", "Yellow"];
 const NOW: [(&str, usize); 3] = [("Gold", 0x1F4), ("Lumber", 0x1B4), ("Oil", 0x234)];
 const MINED: [(&str, usize); 3] = [("Gold mined", 0x426), ("Lumber cut", 0x466), ("Oil pumped", 0x4A6)];
 const MOST: i64 = 1_000_000;
