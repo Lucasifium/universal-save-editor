@@ -8,6 +8,9 @@
 //! many bytes of plain XML (`<C_SaveGameDescription …>`: save type, place, game build, DLC and mods).
 //! It is kept as it is too; the pieces after it are the same as in the first game.
 //!
+//! The Sniper Ghost Warrior games from the second on pack their `.CSF` files the same way. Their
+//! trailer also holds the sizes of what is inside, so it is left behind the data for `cry_binary`.
+//!
 //! The first game's unpacked data opens for the Hex view and Value search; the second game's is
 //! read by `kcd2`.
 
@@ -104,6 +107,9 @@ pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
     }
     (p == end).then(|| {
         let md5 = d[end + HASH.start..end + HASH.end] == file_md5(d);
+        if super::cry_binary::fits(&d[end..], &out) {
+            out.extend_from_slice(&d[end..]);
+        }
         let packed = Packed { head: Arc::new(d[..start].to_vec()), raw_ok: start > 0 || raw_seen, md5, trailer: Arc::new(d[end..].to_vec()), original: Arc::new(out.clone()), file: Arc::new(d.to_vec()) };
         (packed, out)
     })
@@ -113,6 +119,12 @@ pub fn close(p: &Packed, data: &[u8]) -> Result<Vec<u8>, String> {
     if data == p.original.as_slice() {
         return Ok((*p.file).clone());
     }
+    // The trailer is part of the data when it says how to read the rest (see `open`).
+    let (data, trailer) = match super::cry_binary::split(data) {
+        Some(both) => both,
+        None if super::cry_binary::split(&p.original).is_some() => return Err(super::cry_binary::BROKEN.into()),
+        None => (data, p.trailer.as_slice()),
+    };
     let mut out = Vec::with_capacity(p.head.len() + data.len() / 4);
     out.extend(p.head.iter());
     for c in data.chunks(PIECE) {
@@ -129,7 +141,7 @@ pub fn close(p: &Packed, data: &[u8]) -> Result<Vec<u8>, String> {
         out.extend((c.len() as u32).to_le_bytes());
         out.extend(z);
     }
-    out.extend(p.trailer.iter());
+    out.extend(trailer);
     if p.md5 {
         let hash = file_md5(&out);
         let at = out.len() - TRAILER;

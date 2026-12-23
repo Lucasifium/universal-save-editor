@@ -548,6 +548,11 @@ pub mod tropico4;
 pub mod two_point;
 pub mod named_records;
 pub mod wrath;
+pub mod cry_binary;
+pub mod saints_row_2022;
+pub mod kena;
+pub mod lotf;
+pub mod ue_tags;
 pub mod spans;
 pub mod hotline2;
 pub mod brutal_legend;
@@ -1930,6 +1935,26 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if named_records::looks(d) {
         if let Ok(t) = named_records::parse(d) {
+            return Some(t);
+        }
+    }
+    if kena::looks(d) {
+        if let Ok(t) = kena::parse(d) {
+            return Some(t);
+        }
+    }
+    if lotf::looks(d) {
+        if let Ok(t) = lotf::parse(d) {
+            return Some(t);
+        }
+    }
+    if saints_row_2022::looks(d) {
+        if let Ok(t) = saints_row_2022::parse(d) {
+            return Some(t);
+        }
+    }
+    if cry_binary::looks(d) {
+        if let Ok(t) = cry_binary::parse(d) {
             return Some(t);
         }
     }

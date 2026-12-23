@@ -36619,9 +36619,6 @@ The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = 会解包以供数值搜索（查找一个你知道的数字，然后修改它）；保存时重新打包
 
-Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
-= 会解包以供数值搜索：RC4 加密和 zlib 数据块会被去除并重新套上，同时重新写入存档的 MD5
-
 Unpacked from gzip and opened as JSON: coins, gems, islands, units and mounts, every value by name; packed again on save
 = 从 gzip 解包并以 JSON 打开：硬币、宝石、岛屿、单位和坐骑，每个数值按名称列出；保存时重新打包
 
@@ -56905,3 +56902,102 @@ Wooden boards
 
 Twine cord
 = 细绳
+
+In the stash
+= 储藏处
+
+Switched on
+= 已启用
+
+Psi points
+= 灵能点数
+
+Most psi points
+= 灵能点数上限
+
+Sim points
+= 模拟点数
+
+Contract tokens
+= 合约代币
+
+Intel tokens
+= 情报代币
+
+Challenge tokens
+= 挑战代币
+
+Bullet heads
+= 弹头
+
+Mechanical parts
+= 机械零件
+
+Electronic parts
+= 电子零件
+
+save.CSF from %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames. Health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon. Close the game first.
+= %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames 中的 save.CSF。生命、灵能点数、氧气、弹药、神经调节器、医疗包等物品，制作材料，以及每把武器的装弹数和状态。请先关闭游戏。
+
+Game screen: health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon
+= 游戏界面：生命、灵能点数、氧气、弹药、神经调节器、医疗包等物品，制作材料，以及每把武器的装弹数和状态
+
+default_<level>.CSF from %USERPROFILE%\Saved Games\SniperGhostWarrior2\SaveGames. Health, and the ammo, grenades, explosives and medkits you carry. Close the game first.
+= %USERPROFILE%\Saved Games\SniperGhostWarrior2\SaveGames 中的 default_<level>.CSF。生命，以及携带的弹药、手榴弹、炸药和医疗包。请先关闭游戏。
+
+Game screen: health, and the ammo, grenades, explosives and medkits you carry
+= 游戏界面：生命，以及携带的弹药、手榴弹、炸药和医疗包
+
+default_main_GlobalData.CSF from %USERPROFILE%\Saved Games\Sniper Ghost Warrior 3\SaveGames. Money, crafting parts, skill points, skills, and the ammo and gadgets in your stash. Close the game first.
+= %USERPROFILE%\Saved Games\Sniper Ghost Warrior 3\SaveGames 中的 default_main_GlobalData.CSF。金钱、制作零件、技能点、技能，以及储藏处的弹药和装备。请先关闭游戏。
+
+Game screen: money, crafting parts, skill points, skills, and the ammo and gadgets in your stash
+= 游戏界面：金钱、制作零件、技能点、技能，以及储藏处的弹药和装备
+
+default_main_GlobalData.CSF from <Steam>\userdata\<id>\973580\remote\SaveGames. Money, the three kinds of tokens, and every skill. Close the game first.
+= <Steam>\userdata\<id>\973580\remote\SaveGames 中的 default_main_GlobalData.CSF。金钱、三种代币和所有技能。请先关闭游戏。
+
+Game screen: money, the three kinds of tokens, and every skill
+= 游戏界面：金钱、三种代币和所有技能
+
+default_main_globaldata.csf from <Steam>\userdata\<id>\1338770\remote\savegames. Money, the three kinds of tokens, and every skill. Close the game first.
+= <Steam>\userdata\<id>\1338770\remote\savegames 中的 default_main_globaldata.csf。金钱、三种代币和所有技能。请先关闭游戏。
+
+default_main_<mission>.CSF from <Steam>\userdata\<id>\973580\remote\SaveGames. The ammo, grenades and gadgets you carry in this mission. Close the game first.
+= <Steam>\userdata\<id>\973580\remote\SaveGames 中的 default_main_<mission>.CSF。此任务中携带的弹药、手榴弹和装备。请先关闭游戏。
+
+Paper cartridges
+= 纸壳弹
+
+Bottles of wine
+= 瓶装葡萄酒
+
+Save<number>.sf_pc from <install folder>\sr5\_cloudfolder\saves\SR. Cash, experience, perks and weapon skins. Close the game first.
+= <install folder>\sr5\_cloudfolder\saves\SR 中的 Save<number>.sf_pc。现金、经验、特长和武器皮肤。请先关闭游戏。
+
+Game screen: cash, experience, perks and weapon skins
+= 游戏界面：现金、经验、特长和武器皮肤
+
+Radiance
+= 光辉
+
+Stored weapons
+= 储存的武器
+
+Save<number>.sav from %LOCALAPPDATA%\LOTF2\Saved\SaveGames. Vigor, the six attributes (the level follows), items, upgrade materials, weapon levels and what is in storage. Close the game first.
+= %LOCALAPPDATA%\LOTF2\Saved\SaveGames 中的 Save<number>.sav。生命力、六项属性（等级会随之变化）、物品、强化材料、武器等级以及仓库中的物品。请先关闭游戏。
+
+Game screen: vigor, the six attributes (the level follows), items, upgrade materials, weapon levels and what is in storage
+= 游戏界面：生命力、六项属性（等级会随之变化）、物品、强化材料、武器等级以及仓库中的物品
+
+Rot
+= Rot
+
+Kena
+= Kena
+
+SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, health upgrades, abilities and hats. Close the game first.
+= %LOCALAPPDATA%\Kena\Saved\SaveGames 中的 SaveSlot<number>.sav。水晶、Rot、生命值升级、能力和帽子。请先关闭游戏。
+
+Game screen: crystals, Rot, health upgrades, abilities and hats
+= 游戏界面：水晶、Rot、生命值升级、能力和帽子
