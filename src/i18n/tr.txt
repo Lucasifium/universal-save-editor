@@ -57392,7 +57392,7 @@ Game screen: the last opponent beaten, wins, losses, circuit scores and best tim
 = Oyun ekranı: yenilen son rakip, galibiyetler, yenilgiler, lig puanları ve sekiz yuvanın en iyi süreleri
 
 Heal
-= Heal
+= İyileştirme
 
 Herb
 = Herb
@@ -58782,6 +58782,128 @@ Lip balance
 
 Manuals
 = Manual
+
+# F.E.A.R.
+
+A slot such as Slot01.sav from the game's folder in Public Documents. Extraction Point and Perseus Mandate open too.
+= Ortak Belgeler'deki oyun klasöründen Slot01.sav gibi bir yuva. Extraction Point ve Perseus Mandate de açılır.
+Game screen: health, slow motion, medkits and ammo
+= Oyun ekranı: sağlık, ağır çekim, sağlık kitleri ve mühimmat
+Semi-automatic rifle
+= Yarı otomatik tüfek
+Advanced rifle
+= Gelişmiş tüfek
+Penetrator
+= Çivi tabancası
+Repeating cannon
+= Seri top
+Particle weapon
+= Parçacık silahı
+Laser carbine
+= Lazer karabina
+Lightning gun
+= Şimşek silahı
+Proximity mines
+= Yakınlık mayınları
+Remote bombs
+= Uzaktan kumandalı bombalar
+Turrets
+= Taretler
+Slow motion
+= Ağır çekim
+
+# Arcanum: Of Steamworks and Magick Obscura
+
+A slot's .tfaf file, such as Slot0001.tfaf, from modules/Arcanum/Save in the game folder. Leave the .tfai file next to it.
+= Oyun klasöründeki modules/Arcanum/Save içinden Slot0001.tfaf gibi bir yuvanın .tfaf dosyası. Yanındaki .tfai dosyasını yerinde bırakın.
+Game screen: gold, experience, attributes and skills
+= Oyun ekranı: altın, deneyim, nitelikler ve yetenekler
+Beauty
+= Güzellik
+Backstab
+= Arkadan bıçaklama
+Pick pocket
+= Yankesicilik
+Prowling
+= Sinsi yürüme
+Spot trap
+= Tuzak fark etme
+Apprentice
+= Çırak
+Expert
+= Uzman
+Master
+= Usta
+Conveyance
+= Taşıma
+Divination
+= Kehanet
+Meta
+= Meta
+Morph
+= Dönüşüm
+Black necromancy
+= Kara nekromansi
+White necromancy
+= Ak nekromansi
+Phantasm
+= Yanılsama
+Temporal
+= Zaman
+Herbology
+= Bitki bilimi
+Chemistry
+= Kimya
+Electric
+= Elektrik
+Gunsmithy
+= Silah yapımı
+Therapeutics
+= Tedavi bilimi
+Fate points
+= Kader puanları
+
+# Mount & Blade
+
+sg00.sav and the others from the Native folder. Saves of the first game open here; Warband and With Fire & Sword have screens of their own. Gold, experience, attributes, skills, companions and troops. Close the game first.
+= Native klasöründeki sg00.sav ve diğerleri. İlk oyunun kayıtları burada açılır; Warband ve With Fire & Sword'un kendi ekranları var. Altın, deneyim, nitelikler, yetenekler, yoldaşlar ve birlikler. Önce oyunu kapat.
+Game screen: gold, experience, attributes, skills, companions and troops
+= Oyun ekranı: altın, deneyim, nitelikler, yetenekler, yoldaşlar ve birlikler
+
+# The Bureau: XCOM Declassified
+
+An XSave file from the Steam folder. The game keeps one for each mission. Experience and kills. Close the game first.
+= Steam klasöründeki bir XSave dosyası. Oyun her görev için bir tane tutar. Deneyim ve öldürmeler. Önce oyunu kapat.
+Game screen: experience and kills
+= Oyun ekranı: deneyim ve öldürmeler
+Field commander
+= Saha komutanı
+Commando
+= Komando
+Recon
+= Keşifçi
+
+# Ghost Master
+
+The .sav file of the slot you play, from SaveGames. Gold plasm and hauntings. Close the game first.
+= SaveGames klasöründeki, oynadığın yuvanın .sav dosyası. Altın plazma ve musallat olunan yerler. Önce oyunu kapat.
+Game screen: gold plasm and hauntings
+= Oyun ekranı: altın plazma ve musallat olunan yerler
+Gold plasm
+= Altın plazma
+Hauntings
+= Musallat olunan yerler
+Hauntings finished
+= Tamamlanan yerler
+Haunters
+= Hayaletler
+
+# The Lord of the Rings: The Battle for Middle-earth
+
+A campaign .sav file from the Save folder. Every unit that has fought in your armies is listed. Skirmish saves can't be opened here. Units, levels, experience and kills. Close the game first.
+= Save klasöründeki bir sefer .sav dosyası. Ordularındaki savaşmış her birlik listelenir. Çatışma kayıtları burada açılmaz. Birimler, seviyeler, deneyim ve öldürmeler. Önce oyunu kapat.
+Game screen: units, levels, experience and kills
+= Oyun ekranı: birimler, seviyeler, deneyim ve öldürmeler
 Two-handed melee
 = Çift elli yakın dövüş
 
@@ -59490,6 +59612,93 @@ Ellie
 Abby
 = Abby
 
+# Codename: Panzers, Phase One
+
+Any .save file from the SaveGames folder of a campaign. The experience of the units can be changed before a mission and after you win it, but not during one. Prestige, units and experience. Close the game first.
+= SaveGames klasöründeki herhangi bir sefer .save dosyası. Birliklerin deneyimi görevden önce ve görev kazanıldıktan sonra değiştirilebilir, görev sırasında değiştirilemez. Prestij, birimler ve deneyim. Önce oyunu kapat.
+Game screen: prestige, units and experience
+= Oyun ekranı: prestij, birimler ve deneyim
+
+# Lost Planet 3
+
+SPCheckpoint0.sav from the SaveSlot folder you play. Ammo can be changed for the weapons you carry. T-Energy and ammo. Close the game first.
+= Oynadığın SaveSlot klasöründeki SPCheckpoint0.sav. Cephane, taşıdığın silahlar için değiştirilebilir. Termal enerji ve mühimmat. Önce oyunu kapat.
+Game screen: T-Energy and ammo
+= Oyun ekranı: termal enerji ve mühimmat
+T-Energy
+= Termal enerji
+Halberd rifle
+= Halberd tüfeği
+Disc grenades
+= Disk el bombaları
+Pulse rifle
+= Darbe tüfeği
+
+# The Evil Within 2
+
+global.tsb from the GAME-SLOT folder you play. The other files next to it stay as they are. Green gel, weapon parts, crafting materials and ammo. Close the game first.
+= Oynadığın GAME-SLOT klasöründeki global.tsb. Yanındaki diğer dosyalar değişmez. Yeşil jel, silah parçaları, üretim malzemeleri ve mühimmat. Önce oyunu kapat.
+Game screen: green gel, weapon parts, crafting materials and ammo
+= Oyun ekranı: yeşil jel, silah parçaları, üretim malzemeleri ve mühimmat
+Red gel
+= Kırmızı jel
+High-grade weapon parts
+= Yüksek kaliteli silah parçaları
+Pipes
+= Borular
+Nails
+= Çiviler
+Smoke powder
+= Duman tozu
+Coolant
+= Soğutucu
+Sniper rifle ammo
+= Keskin nişancı mermisi
+Harpoon bolts
+= Zıpkın okları
+Shock bolts
+= Şok okları
+Smoke bolts
+= Duman okları
+Cryo bolts
+= Dondurucu oklar
+Explosive bolts
+= Patlayıcı oklar
+Wire bolts
+= Telli oklar
+Medical kits
+= Sağlık kitleri
+
+# Crash Bandicoot N. Sane Trilogy
+
+ALCHEMYXSAVE_0 to 3 are Crash 1, 4 to 7 are Crash 2 and 8 to 11 are Crash 3. Every game's lives can be changed, the rest only for Crash 3. Lives, gems, relics and super powers. Close the game first.
+= ALCHEMYXSAVE_0-3 Crash 1'e, 4-7 Crash 2'ye, 8-11 Crash 3'e aittir. Canlar her oyunda değiştirilebilir, gerisi yalnızca Crash 3'te. Canlar, mücevherler, kalıntılar ve süper güçler. Önce oyunu kapat.
+Game screen: lives, gems, relics and super powers
+= Oyun ekranı: canlar, mücevherler, kalıntılar ve süper güçler
+Super powers
+= Süper güçler
+Super Charged Body Slam
+= Süper gövde darbesi
+Death Tornado Spin
+= Ölüm kasırgası
+Fruit Bazooka
+= Meyve bazukası
+Speed Shoes
+= Hız ayakkabıları
+Clear gem
+= Beyaz mücevher
+Second gem
+= İkinci mücevher
+Colored gem
+= Renkli mücevher
+Sapphire relics
+= Safir yadigârlar
+Gold relics
+= Altın yadigârlar
+Platinum relics
+= Platin yadigârlar
+Completion
+= Tamamlanma
 # data/games, indies 5
 
 # src/game_ui/darkest.rs
