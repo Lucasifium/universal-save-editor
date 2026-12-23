@@ -972,6 +972,403 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# data/games, indies 22
+
+<captain>.json from AppData\\LocalLow\\Failbetter Games\\Sunless Sea\\saves. Echoes, fuel, supplies, crew, hull, terror and the captain's five stats. Close the game first.
+= AppData\LocalLow\Failbetter Games\Sunless Sea\saves의 <captain>.json. 에코, 연료, 보급품, 선원, 선체, 공포, 선장의 다섯 가지 능력치. 먼저 게임을 종료하세요.
+
+<name>.binary from Documents\\My Games\\Stirring Abyss. Marrow, clues and supplies, and the level, health, sanity and attributes of every diver. Close the game first.
+= Documents\My Games\Stirring Abyss의 <name>.binary. 골수, 단서, 보급품과 각 잠수부의 레벨, 체력, 정신력, 능력치. 먼저 게임을 종료하세요.
+
+Battle stamps
+= 전투 스탬프
+
+CQ_save_0 from %LOCALAPPDATA%\\Doublefine\\CostumeQuest. Candy, experience, battle stamps, costume patterns and costume pieces. Close the game first.
+= %LOCALAPPDATA%\Doublefine\CostumeQuest의 CQ_save_0. 사탕, 경험치, 전투 스탬프, 의상 도안과 의상 조각. 먼저 게임을 종료하세요.
+
+Campaign-<number>.sav from <game folder>\\Content\\SavedGames. Money, wave, total revenue, kills and deaths. Close the game first.
+= <game folder>\Content\SavedGames의 Campaign-<number>.sav. 돈, 웨이브, 총수입, 처치 수, 사망 수. 먼저 게임을 종료하세요.
+
+Clues
+= 단서
+
+Costume patterns
+= 의상 도안
+
+Costume upgrades
+= 의상 업그레이드
+
+Data
+= 데이터
+
+Dice
+= 주사위
+
+Divers
+= 잠수부
+
+Echoes
+= 에코
+
+Equipment load
+= 장비 하중
+
+Extra ammo
+= 추가 탄약
+
+Game screen: Echoes, fuel, supplies, crew, hull, terror and the captain's five stats
+= 게임 화면: 에코, 연료, 보급품, 선원, 선체, 공포, 선장의 다섯 가지 능력치
+
+Game screen: candy, experience, battle stamps, costume patterns and costume pieces
+= 게임 화면: 사탕, 경험치, 전투 스탬프, 의상 도안과 의상 조각
+
+Game screen: candy, experience, costume patterns, pieces and upgrades
+= 게임 화면: 사탕, 경험치, 의상 도안, 의상 조각, 의상 업그레이드
+
+Game screen: data, shards, and the best and last deaths and times of every level
+= 게임 화면: 데이터, 파편, 각 레벨의 최고 기록과 최근 사망 수와 시간
+
+Game screen: gems, kills and equipment load
+= 게임 화면: 보석, 처치 수, 장비 하중
+
+Game screen: level, health and SP level, scrolls, lives and score of every character
+= 게임 화면: 각 캐릭터의 레벨, 체력 레벨, SP 레벨, 두루마리, 목숨, 점수
+
+Game screen: marrow, clues and supplies, and the level, health, sanity and attributes of every diver
+= 게임 화면: 골수, 단서, 보급품과 각 잠수부의 레벨, 체력, 정신력, 능력치
+
+Game screen: money, wave, total revenue, kills and deaths
+= 게임 화면: 돈, 웨이브, 총수입, 처치 수, 사망 수
+
+Game screen: points, unlocked levels and the upgrades of all four weapons
+= 게임 화면: 포인트, 해금된 레벨, 네 가지 무기의 업그레이드
+
+Game screen: supplies, hull and research, and the health, dice and stress of the crew
+= 게임 화면: 보급품, 선체, 연구와 승무원의 체력, 주사위, 스트레스
+
+Game screen: upgrade points, skill points, finished missions, and the weapons and towers you have
+= 게임 화면: 업그레이드 포인트, 스킬 포인트, 완료한 임무, 보유한 무기와 타워
+
+Ghostrunner2.sav from %LOCALAPPDATA%\\Ghostrunner2\\Saved\\SaveGames. Data, shards, and the best and last deaths and times of every level. Close the game first.
+= %LOCALAPPDATA%\Ghostrunner2\Saved\SaveGames의 Ghostrunner2.sav. 데이터, 파편, 각 레벨의 최고 기록과 최근 사망 수와 시간. 먼저 게임을 종료하세요.
+
+Last deaths
+= 최근 사망 수
+
+Last time
+= 최근 시간
+
+Marrow
+= 골수
+
+Maximum dice
+= 최대 주사위
+
+Mirrors
+= 거울
+
+Pages
+= 페이지
+
+SP level
+= SP 레벨
+
+Save0 from Steam\\steamapps\\common\\Hell is other demons\\Saves. Gems, kills and equipment load. Close the game first.
+= Steam\steamapps\common\Hell is other demons\Saves의 Save0. 보석, 처치 수, 장비 하중. 먼저 게임을 종료하세요.
+
+Steam\\steamapps\\common\\Hell is other demons\\Saves
+= Steam\steamapps\common\Hell is other demons\Saves
+
+Stomp kills
+= 밟기 처치
+
+Submarine
+= 잠수함
+
+Terror
+= 공포
+
+Total gems
+= 총 보석
+
+Total revenue
+= 총수입
+
+Unlimited ammo
+= 무한 탄약
+
+Veils
+= 베일
+
+auto.sav from %APPDATA%\\Doublefine\\CostumeQuest2. Candy, experience, costume patterns, pieces and upgrades. Close the game first.
+= %APPDATA%\Doublefine\CostumeQuest2의 auto.sav. 사탕, 경험치, 의상 도안, 의상 조각, 의상 업그레이드. 먼저 게임을 종료하세요.
+
+main_story from Documents\\X-Morph Defense\\playerinfo. Upgrade points, skill points, finished missions, and the weapons and towers you have. Close the game first.
+= Documents\X-Morph Defense\playerinfo의 main_story. 업그레이드 포인트, 스킬 포인트, 완료한 임무, 보유한 무기와 타워. 먼저 게임을 종료하세요.
+
+playerSave.thkm from AppData\\LocalLow\\VRESKI\\The Hong Kong Massacre. Points, unlocked levels and the upgrades of all four weapons. Close the game first.
+= AppData\LocalLow\VRESKI\The Hong Kong Massacre의 playerSave.thkm. 포인트, 해금된 레벨, 네 가지 무기의 업그레이드. 먼저 게임을 종료하세요.
+
+save.dat from %LOCALAPPDATA%\\Jitsu_Squad. Level, health and SP level, scrolls, lives and score of every character. Close the game first.
+= %LOCALAPPDATA%\Jitsu_Squad의 save.dat. 각 캐릭터의 레벨, 체력 레벨, SP 레벨, 두루마리, 목숨, 점수. 먼저 게임을 종료하세요.
+
+savedata.sav from Steam\\userdata\\<account>\\323060\\remote. Supplies, hull and research, and the health, dice and stress of the crew. Close the game first.
+= Steam\userdata\<account>\323060\remote의 savedata.sav. 보급품, 선체, 연구와 승무원의 체력, 주사위, 스트레스. 먼저 게임을 종료하세요.
+
+# data/games, indies 21
+
+<name>.bin from Documents\\Endless Space\\Save. The Dust in the treasury. Close the game first.
+= Documents\Endless Space\Save의 <name>.bin. 국고의 Dust. 먼저 게임을 종료하세요.
+
+<name>.json (one file per save) from AppData\\LocalLow\\Play2ChillSA\\RallyMechanicSimulator\\Saves. Money, level, experience and fame. Close the game first.
+= AppData\LocalLow\Play2ChillSA\RallyMechanicSimulator\Saves의 <name>.json (저장마다 파일 하나). 돈, 레벨, 경험치, 명성. 먼저 게임을 종료하세요.
+
+<name>.lua (one file per save, named after it) from AppData\\LocalLow\\MASSDMG\\Halcyon6LSE. Crew, materials, fuel, dark matter and drones, and the experience and skill points of officers and ships. Close the game first.
+= AppData\LocalLow\MASSDMG\Halcyon6LSE의 <name>.lua(저장마다 파일 하나, 이름은 저장 이름과 같음). 승무원, 자재, 연료, 암흑 물질, 드론, 장교와 함선의 경험치와 스킬 포인트. 먼저 게임을 종료하세요.
+
+<name>.sav (one file per save, named after it) from %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards 2\\<number>\\Save. The money of the party. Close the game first.
+= %LOCALAPPDATA%\Daedalic Entertainment GmbH\Blackguards 2\<number>\Save의 <name>.sav(저장마다 파일 하나, 이름은 저장 이름과 같음). 파티의 돈. 먼저 게임을 종료하세요.
+
+AKQ Save 1.sav (one file per slot) from %LOCALAPPDATA%\\AKnightsQuest\\Saved\\SaveGames. Gold, health and keys. Close the game first.
+= %LOCALAPPDATA%\AKnightsQuest\Saved\SaveGames의 AKQ Save 1.sav(슬롯마다 파일 하나). 골드, 체력, 열쇠. 먼저 게임을 종료하세요.
+
+AppData\\LocalLow\\Duke of alpha centauri\\Duke of alpha centauri
+= AppData\\LocalLow\\Duke of alpha centauri\\Duke of alpha centauri
+
+Best time (seconds)
+= 최고 기록(초)
+
+Commandos
+= 특공대
+
+Corruption points
+= 부패 포인트
+
+Dark matter
+= 암흑 물질
+
+Darkness unlocked
+= 해금된 어둠
+
+Drones
+= 드론
+
+Drug points
+= 약물 포인트
+
+Dungeon runs
+= 던전 도전 횟수
+
+Earthlock_Save_<time>.efom from AppData\\LocalLow\\Snowcastle Games\\Earthlock. Money and the level of everyone in the party. Close the game first.
+= AppData\LocalLow\Snowcastle Games\Earthlock의 Earthlock_Save_<time>.efom. 돈과 파티원 모두의 레벨. 먼저 게임을 종료하세요.
+
+Experience multiplier
+= 경험치 배율
+
+Fights won
+= 이긴 전투
+
+Fists
+= 주먹
+
+Game screen: Hegemony credits, wins, deaths, chests opened and play time
+= 게임 화면: 헤게모니 크레딧, 승리, 사망, 연 상자, 플레이 시간
+
+Game screen: coins, the turn, and the upgrades of each commander
+= 게임 화면: 동전, 턴, 각 지휘관의 강화
+
+Game screen: credits, energy, and the experience, health and ability points of the crew
+= 게임 화면: 크레딧, 에너지, 승무원의 경험치, 체력, 능력 점수
+
+Game screen: crew, materials, fuel, dark matter and drones, and the experience and skill points of officers and ships
+= 게임 화면: 승무원, 자재, 연료, 암흑 물질, 드론, 장교와 함선의 경험치와 스킬 포인트
+
+Game screen: diamonds
+= 게임 화면: 다이아몬드
+
+Game screen: experience, hull, shield and weapon damage
+= 게임 화면: 경험치, 선체, 보호막, 무기 피해
+
+Game screen: experience, level and kilometres driven
+= 게임 화면: 경험치, 레벨, 주행 거리
+
+Game screen: glory, and what each hero has done
+= 게임 화면: 영광과 각 영웅의 전적
+
+Game screen: gold, and the level, experience and health of every character
+= 게임 화면: 골드와 각 캐릭터의 레벨, 경험치, 체력
+
+Game screen: gold, health and keys
+= 게임 화면: 골드, 체력, 열쇠
+
+Game screen: level, experience, and how fast you get hungry, thirsty and tired
+= 게임 화면: 레벨, 경험치, 그리고 배고픔과 갈증, 피로가 쌓이는 속도
+
+Game screen: money and the level of everyone in the party
+= 게임 화면: 돈과 파티원 모두의 레벨
+
+Game screen: money, day, level and experience
+= 게임 화면: 돈, 일차, 레벨, 경험치
+
+Game screen: money, level and experience
+= 게임 화면: 돈, 레벨, 경험치
+
+Game screen: money, level, experience and fame
+= 게임 화면: 돈, 레벨, 경험치, 명성
+
+Game screen: scrap, Neo-N and commandos of the current run
+= 게임 화면: 현재 런의 고철, Neo-N, 특공대
+
+Game screen: souls and the darkness level unlocked
+= 게임 화면: 소울과 해금된 어둠 단계
+
+Game screen: souls, level and runs of every save slot
+= 게임 화면: 각 저장 슬롯의 소울, 레벨, 플레이 횟수
+
+Game screen: tablets, manuscripts and the level of every weapon and style
+= 게임 화면: 석판, 필사본, 각 무기와 스타일의 레벨
+
+Game screen: the Dust in the treasury
+= 게임 화면: 국고의 Dust
+
+Game screen: the medals of the adventure and of the space adventure
+= 게임 화면: 모험과 우주 모험의 메달
+
+Game screen: the money of the party
+= 게임 화면: 파티의 돈
+
+Game screen: upgrade points, and which levels are completed
+= 게임 화면: 업그레이드 포인트와 완료한 레벨
+
+Game screen: water, the fire, the day and everything in the inventory
+= 게임 화면: 물, 불, 일차, 소지품 전체
+
+Game screen: which levels are open and completed, and the best time of each
+= 게임 화면: 열린 레벨과 완료한 레벨, 각 레벨의 최고 기록
+
+Glory earned
+= 획득한 영광
+
+Hats bought
+= 구매한 모자
+
+Hull repair rate
+= 선체 수리 속도
+
+Kao_Save.sav from %LOCALAPPDATA%\\KaoDRMFree\\Saved\\SaveGames. Diamonds. Close the game first.
+= %LOCALAPPDATA%\KaoDRMFree\Saved\SaveGames의 Kao_Save.sav. 다이아몬드. 먼저 게임을 종료하세요.
+
+Kicks
+= 발차기
+
+Kilometres driven
+= 주행 거리(km)
+
+Laser bolt damage
+= 레이저 탄 피해
+
+Laser damage
+= 레이저 피해
+
+Manuscripts
+= 필사본
+
+Maximum hull
+= 최대 선체
+
+Maximum shield
+= 최대 보호막
+
+Monk
+= 수도사
+
+Mothership
+= 모선
+
+Mystic points
+= 신비 포인트
+
+Neo-N
+= Neo-N
+
+Plane uses left
+= 비행기 남은 사용 횟수
+
+Plasma damage
+= 플라스마 피해
+
+Plasma weapons
+= 플라스마 무기
+
+Player.sav from %LOCALAPPDATA%\\ofAshAndSteel\\Saved\\SaveGames\\Slot_<N>. Level, experience, and how fast you get hungry, thirsty and tired. Close the game first.
+= %LOCALAPPDATA%\ofAshAndSteel\Saved\SaveGames\Slot_<N>의 Player.sav. 레벨, 경험치, 그리고 배고픔과 갈증, 피로가 쌓이는 속도. 먼저 게임을 종료하세요.
+
+PlayerUpgrades.json from AppData\\LocalLow\\Duke of alpha centauri\\Duke of alpha centauri. Experience, hull, shield and weapon damage. Close the game first.
+= AppData\LocalLow\Duke of alpha centauri\Duke of alpha centauri의 PlayerUpgrades.json. 경험치, 선체, 보호막, 무기 피해. 먼저 게임을 종료하세요.
+
+Save<N>.ini (one file per slot) from %LOCALAPPDATA%\\Dark_Deity. Gold, and the level, experience and health of every character. Close the game first.
+= %LOCALAPPDATA%\Dark_Deity의 Save<N>.ini(슬롯마다 파일 하나). 골드와 각 캐릭터의 레벨, 경험치, 체력. 먼저 게임을 종료하세요.
+
+SaveFile.save from AppData\\LocalLow\\Silly Sloth Studios\\Alien Market Simulator. Money, day, level and experience. Close the game first.
+= AppData\LocalLow\Silly Sloth Studios\Alien Market Simulator의 SaveFile.save. 돈, 일차, 레벨, 경험치. 먼저 게임을 종료하세요.
+
+SaveGame<N>.sav (one file per slot) from %LOCALAPPDATA%\\BusFlipperGame\\Saved\\SaveGames. Money, level and experience. Close the game first.
+= %LOCALAPPDATA%\BusFlipperGame\Saved\SaveGames의 SaveGame<N>.sav(슬롯마다 파일 하나). 돈, 레벨, 경험치. 먼저 게임을 종료하세요.
+
+SaveInBermuda.sib (one file per profile) from AppData\\LocalLow\\CCCP\\Dead In Bermuda\\Profile<N>. Water, the fire, the day and everything in the inventory. Close the game first.
+= AppData\LocalLow\CCCP\Dead In Bermuda\Profile<N>의 SaveInBermuda.sib(프로필마다 파일 하나). 물, 불, 일차, 소지품 전체. 먼저 게임을 종료하세요.
+
+Save_<N>.json (one file per slot) from AppData\\LocalLow\\Mopeful Games\\Fashion Police Squad. Which levels are open and completed, and the best time of each. Close the game first.
+= AppData\LocalLow\Mopeful Games\Fashion Police Squad의 Save_<N>.json(슬롯마다 파일 하나). 열린 레벨과 완료한 레벨, 각 레벨의 최고 기록. 먼저 게임을 종료하세요.
+
+SavedGame_<N>.sav (one file per slot) from AppData\\LocalLow\\Snowhound\\Deep Sky Derelicts. Credits, energy, and the experience, health and ability points of the crew. Close the game first.
+= AppData\LocalLow\Snowhound\Deep Sky Derelicts의 SavedGame_<N>.sav(슬롯마다 파일 하나). 크레딧, 에너지, 승무원의 경험치, 체력, 능력 점수. 먼저 게임을 종료하세요.
+
+Shield recharge rate
+= 보호막 충전 속도
+
+Slot<A to D>.save from AppData\\LocalLow\\Dodge Roll\\Exit the Gungeon\\<Steam id>. Hegemony credits, wins, deaths, chests opened and play time. Close the game first.
+= AppData\LocalLow\Dodge Roll\Exit the Gungeon\<Steam id>의 Slot<A to D>.save. 헤게모니 크레딧, 승리, 사망, 연 상자, 플레이 시간. 먼저 게임을 종료하세요.
+
+Space medals
+= 우주 메달
+
+Stealth points
+= 은신 포인트
+
+Tiredness rate
+= 피로 속도
+
+Upgrade tablets
+= 강화 석판
+
+UpgradesSaveFile.sav from %LOCALAPPDATA%\\Redeemer\\Saved\\SaveGames\\<number>. Tablets, manuscripts and the level of every weapon and style. Close the game first.
+= %LOCALAPPDATA%\Redeemer\Saved\SaveGames\<number>의 UpgradesSaveFile.sav. 석판, 필사본, 각 무기와 스타일의 레벨. 먼저 게임을 종료하세요.
+
+campaign - 0 (one file per slot) from AppData\\LocalLow\\Plausible Concept\\Bad North\\Saves. Coins, the turn, and the upgrades of each commander. Close the game first.
+= AppData\LocalLow\Plausible Concept\Bad North\Saves의 campaign - 0(슬롯마다 파일 하나). 동전, 턴, 각 지휘관의 강화. 먼저 게임을 종료하세요.
+
+game_save.sav from AppData\\LocalLow\\Hunter Studio\\Lost_Castle\\<number>. Souls, level and runs of every save slot. Close the game first.
+= AppData\LocalLow\Hunter Studio\Lost_Castle\<number>의 game_save.sav. 각 저장 슬롯의 소울, 레벨, 플레이 횟수. 먼저 게임을 종료하세요.
+
+gamedata.json from AppData\\LocalLow\\Flanne\\MinutesTillDawn. Souls and the darkness level unlocked. Close the game first.
+= AppData\LocalLow\Flanne\MinutesTillDawn의 gamedata.json. 소울과 해금된 어둠 단계. 먼저 게임을 종료하세요.
+
+profiles.bin from Steam\\userdata\\<account>\\348510\\remote. Experience, level and kilometres driven. Close the game first.
+= Steam\userdata\<account>\348510\remote의 profiles.bin. 경험치, 레벨, 주행 거리. 먼저 게임을 종료하세요.
+
+runb.bow from AppData\\LocalLow\\13AM Games\\RUNBOW. The medals of the adventure and of the space adventure. Close the game first.
+= AppData\LocalLow\13AM Games\RUNBOW의 runb.bow. 모험과 우주 모험의 메달. 먼저 게임을 종료하세요.
+
+runstate_data (one folder per slot) from AppData\\LocalLow\\Alt Shift\\Crying Suns\\saves\\save<N>. Scrap, Neo-N and commandos of the current run. Close the game first.
+= AppData\LocalLow\Alt Shift\Crying Suns\saves\save<N>의 runstate_data(슬롯마다 폴더 하나). 현재 런의 고철, Neo-N, 특공대. 먼저 게임을 종료하세요.
+
+savegameSlot<N>.data (one file per slot) from AppData\\LocalLow\\PinoklGames\\PartyHard2\\savegame. Upgrade points, and which levels are completed. Close the game first.
+= AppData\LocalLow\PinoklGames\PartyHard2\savegame의 savegameSlot<N>.data (슬롯마다 파일 하나). 업그레이드 포인트와 완료한 레벨. 먼저 게임을 종료하세요.
+
+slot<N>.sav from %APPDATA%\\dungeoneering\\Local Store. Glory, and what each hero has done. Close the game first.
+= %APPDATA%\dungeoneering\Local Store의 slot<N>.sav. 영광과 각 영웅의 전적. 먼저 게임을 종료하세요.
+
 # data/games, indies 20
 
 <date>.sav (one file per save, named after it) from <game folder>. Money, experience, health, attributes and weapon skills. Close the game first.
@@ -20584,8 +20981,8 @@ Studied
 Studs
 = Studs
 
-Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
-= LEGO Star Wars (2005), The Complete Saga, Batman, Indiana Jones의 Studs입니다.
+The studs in this save.
+= 이 저장 파일의 Studs입니다.
 
 Stuns
 = 기절
@@ -31776,7 +32173,7 @@ Meteor level 2
 = Meteor 레벨 2
 
 Michelle
-= Michelle
+= 미셸
 
 Mission
 = 미션
@@ -32112,7 +32509,7 @@ Grit
 = Grit
 
 Pink
-= Pink
+= 분홍색
 
 Pace
 = Pace
@@ -40060,7 +40457,7 @@ Potence
 = Potence
 
 Presence
-= Presence
+= 존재감
 
 Protean
 = Protean
@@ -47683,7 +48080,7 @@ Snapshots in the world
 = 월드의 사진
 
 Unique jumps found
-= 찾은 유니크 점프
+= 찾은 고유 점프
 
 Unique jumps in the world
 = 월드의 유니크 점프
@@ -57615,8 +58012,8 @@ Creativity
 Aspiration score
 = 열망 점수
 
-The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
-= 세이브 폴더에 있는, 레벨 이름이 붙은 .sav 파일. 체력, 방어구, 탄약. 먼저 게임을 종료하세요.
+The .sav file of the level you are in, from the folder of a save. Health, armor and ammo. Close the game first.
+= 세이브 폴더에 있는, 지금 있는 레벨의 .sav 파일. 체력, 방어구, 탄약. 먼저 게임을 종료하세요.
 
 10mm bullets
 = 10mm 탄약
@@ -59901,8 +60298,8 @@ User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health,
 Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
 = 게임 화면: 전승, 파티의 체력, 집중력, 행동 포인트, 각자가 가진 골드, 경험치, 아이템
 
-Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
-= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save의 Macro. 크레딧, 잠금 해제된 캐릭터와 무기, 장비 구성, 프레스티지, 토큰. 먼저 게임을 종료하세요.
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Marco, Eri and Fio are there from the start and show as Off. Close the game first.
+= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save의 Macro. 크레딧, 잠금 해제된 캐릭터와 무기, 장비 구성, 프레스티지, 토큰. 마르코, 에리, 피오는 처음부터 쓸 수 있어 "끔"(으)로 표시됩니다. 먼저 게임을 종료하세요.
 
 Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
 = 게임 화면: 크레딧, 잠금 해제된 캐릭터와 무기, 장비 구성, 프레스티지, 토큰
@@ -62905,3 +63302,120 @@ Bought for the saloon
 
 Vehicles you can drive
 = 운전할 수 있는 차량
+
+Opened
+= 열림
+
+Freezer ammo
+= 냉동총 탄약
+
+Rack
+= 선반
+
+Immune
+= 면역
+
+Fists
+= 맨손
+
+Thrown
+= 투척 무기
+
+Camera
+= 카메라
+
+Gift
+= 선물
+
+Detonator
+= 기폭 장치
+
+Changes on its own
+= 저절로 바뀜
+
+All done
+= 모두 완료
+
+Sunny
+= 맑음
+
+Cloudy
+= 흐림
+
+Rainy
+= 비
+
+Foggy
+= 안개
+
+Extra sunny
+= 매우 맑음
+
+Hurricane
+= 허리케인
+
+Extra sunny (Los Santos)
+= 매우 맑음 (Los Santos)
+
+Sunny (Los Santos)
+= 맑음 (Los Santos)
+
+Extra sunny with smog (Los Santos)
+= 매우 맑음, 스모그 (Los Santos)
+
+Sunny with smog (Los Santos)
+= 맑음, 스모그 (Los Santos)
+
+Cloudy (Los Santos)
+= 흐림 (Los Santos)
+
+Sunny (San Fierro)
+= 맑음 (San Fierro)
+
+Extra sunny (San Fierro)
+= 매우 맑음 (San Fierro)
+
+Cloudy (San Fierro)
+= 흐림 (San Fierro)
+
+Rainy (San Fierro)
+= 비 (San Fierro)
+
+Foggy (San Fierro)
+= 안개 (San Fierro)
+
+Sunny (Las Venturas)
+= 맑음 (Las Venturas)
+
+Extra sunny (Las Venturas)
+= 매우 맑음 (Las Venturas)
+
+Cloudy (Las Venturas)
+= 흐림 (Las Venturas)
+
+Extra sunny (countryside)
+= 매우 맑음 (시골)
+
+Sunny (countryside)
+= 맑음 (시골)
+
+Cloudy (countryside)
+= 흐림 (시골)
+
+Rainy (countryside)
+= 비 (시골)
+
+Extra sunny (desert)
+= 매우 맑음 (사막)
+
+Sunny (desert)
+= 맑음 (사막)
+
+Sandstorm (desert)
+= 모래 폭풍 (사막)
+
+Tower
+= 탑
+
+Defensive
+= 방어

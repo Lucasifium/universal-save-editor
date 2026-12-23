@@ -15,14 +15,17 @@ const FLOAT: u32 = 8;
 const TEXT: u32 = 11;
 const OBJECT: u32 = 13;
 const POINTER: u32 = 14;
+/// A pointer the game clears when the thing it leads to is gone.
+const SAFE_POINTER: u32 = 15;
 /// Stands alone, with no length and no data.
 const EVENT: u32 = 16;
 const ENTITY: u32 = 18;
 
-/// Where an item keeps its owner, and the most of it and how many there are.
-const OWNER: usize = 133;
-const MOST: usize = 140;
-const AMOUNT: usize = 141;
+/// Where an item keeps its owner, and the most of it and how many there are, counted from its last
+/// value: versions of the game differ in how many values come before.
+const OWNER: usize = 11;
+const MOST: usize = 4;
+const AMOUNT: usize = 3;
 
 const AMMO: [(&str, &str); 9] = [
     ("Bullet10mm", tx("10mm bullets")),
@@ -88,6 +91,15 @@ fn part(thing: &Thing, n: usize, kind: u32) -> Option<usize> {
     thing.parts.get(n).filter(|p| p.0 == kind && p.1.len() == 4).map(|p| p.1.start)
 }
 
+/// The value at place `n` from the end if it is of this kind.
+fn last_part(thing: &Thing, n: usize, kind: u32) -> Option<usize> {
+    part(thing, thing.parts.len().checked_sub(n)?, kind)
+}
+
+fn owner(d: &[u8], thing: &Thing) -> Option<u32> {
+    u32_at(d, last_part(thing, OWNER, POINTER).or_else(|| last_part(thing, OWNER, SAFE_POINTER))?)
+}
+
 /// Health and the most of it: two decimals after three texts in a row.
 fn health(player: &Thing) -> Option<usize> {
     let kinds: Vec<u32> = player.parts.iter().map(|p| p.0).collect();
@@ -110,13 +122,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
     let mut b = Builder::new(d);
     let most = float(at + 12).max(float(at)).clamp(1.0, 999.0);
-    b.ranged(&["Player", "Health"], at, Kind::F32, 1, most as i64);
-    let carried: Vec<&Thing> = things.iter().filter(|t| part(t, OWNER, POINTER).and_then(|p| u32_at(d, p)) == Some(me)).collect();
+    b.ranged(&["Player", "Health"], at, Kind::F32, 1, most.ceil() as i64);
+    let carried: Vec<&Thing> = things.iter().filter(|t| owner(d, t) == Some(me)).collect();
     for (group, names) in [("Armor", &ARMOR[..]), ("Ammo", &AMMO[..])] {
         for (class, name) in names {
             let mut same = carried.iter().filter(|t| t.class == class.as_bytes());
             let (Some(item), None) = (same.next(), same.next()) else { continue };
-            let (Some(most), Some(amount)) = (part(item, MOST, INTEGER), part(item, AMOUNT, INTEGER)) else { continue };
+            let (Some(most), Some(amount)) = (last_part(item, MOST, INTEGER), last_part(item, AMOUNT, INTEGER)) else { continue };
             let most = u32_at(d, most).unwrap_or(0).min(9999);
             if u32_at(d, amount).is_some_and(|n| n <= most) {
                 b.ranged(&[group, name], amount, Kind::U32, 0, most.into());
@@ -143,11 +155,13 @@ mod tests {
         [&ENTITY.to_le_bytes()[..], &(rest.len() as u32).to_le_bytes(), &text(class), &number(2, 1), &number(2, index), &rest].concat()
     }
 
+    /// The first items are laid out as in one version of the game, the others as in another.
     fn item(class: &str, index: u32, owner: u32, most: u32, amount: u32) -> Vec<u8> {
-        let mut rest = vec![number(INTEGER, 0); 130];
-        rest.push(number(POINTER, owner));
+        let (before, pointer) = if index < 10 { (123, SAFE_POINTER) } else { (130, POINTER) };
+        let mut rest = vec![number(INTEGER, 0); before];
+        rest.push(number(pointer, owner));
         rest.extend(vec![number(INTEGER, 0); 6]);
-        rest.extend([number(INTEGER, most), number(INTEGER, amount)]);
+        rest.extend([number(INTEGER, most), number(INTEGER, amount), number(10, 0), text("")]);
         entity(class, index, &rest)
     }
 

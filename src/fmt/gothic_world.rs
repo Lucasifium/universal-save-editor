@@ -196,7 +196,14 @@ fn shown(name: &str) -> String {
         return (*n).into();
     }
     let short = STACKS.iter().find_map(|s| name.strip_prefix(s)).unwrap_or(name);
-    let words: Vec<String> = short
+    // "ITPO_HEALTH_01" and "ITARSCROLLHEAL" don't say what they are once the start is gone.
+    let what = match name {
+        n if n.starts_with("ITPO") => "POTION_",
+        n if n.starts_with("ITSC") || n.starts_with("ITARSCROLL") => "SCROLL_",
+        _ => "",
+    };
+    let words: Vec<String> = [what, short]
+        .concat()
         .split('_')
         .filter(|w| !w.is_empty())
         .map(|w| {
@@ -268,13 +275,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     let mut times: HashMap<&str, usize> = HashMap::new();
-    for (name, ..) in &found {
-        *times.entry(name).or_default() += 1;
-    }
     for (name, count, most, tag) in &found {
-        if name.is_empty() || times[name.as_str()] > 1 {
+        if name.is_empty() {
             continue;
         }
+        let n = times.entry(name).or_default();
+        *n += 1;
+        let name = &if *n > 1 { format!("{name} ({n})") } else { name.clone() };
         if room {
             b.count(&["Items", name], *count, 1.min(*count), *most, tag.clone());
         } else {
@@ -393,6 +400,8 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.kind_name, KIND_2);
         assert_eq!(doc.view["Items"].as_object().unwrap().len(), 2);
+        assert_eq!(doc.view["Items"]["Potion Health 1"], 8);
+        assert_eq!((shown("ITARSCROLLHEAL"), shown("ITSC_LIGHT")), ("Scroll Heal".into(), "Scroll Light".into()));
         assert!(doc.view.get("Critical hit chance").is_none() && doc.view["Skills"].get("Lockpick breaks (%)").is_none());
         assert_eq!(doc.view["Weapon skills"]["Two-handed"], 39);
         doc.set("/Weapon skills/Two-handed", 100.into()).unwrap();
@@ -403,6 +412,19 @@ mod tests {
         let mut other = d.clone();
         other[place + 4] = b'X';
         assert!(looks(&other) && parse(&other).is_err());
+    }
+
+    /// Saves changed by other means hold values far above what the game gives.
+    #[test]
+    fn a_value_above_the_limit_stays_allowed() {
+        let mut d = sample(false);
+        let v = hero(&d).unwrap().values;
+        for at in [v, v + 4] {
+            d[at..at + 4].copy_from_slice(&1_410_065_407u32.to_le_bytes());
+        }
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Hero/Health", 100.into()).unwrap();
+        doc.set("/Hero/Maximum health", 1_410_065_407.into()).unwrap();
     }
 
     /// Runs of edits, those that add or remove something included, save and read back.

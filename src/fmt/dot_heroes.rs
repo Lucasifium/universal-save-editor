@@ -169,7 +169,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     for l in include_str!("data/dot_heroes.tsv").lines() {
         let mut p = l.split('\t');
         let (Some(group), Some(off), Some(bit), Some(name)) = (p.next(), p.next().and_then(|x| x.parse().ok()), p.next().and_then(|x| x.parse().ok()), p.next()) else { continue };
-        b.tick(&[group, name, if group == "Bestiary" { "Seen" } else if group == "Tools" { "Owned" } else { "Open" }], at(off), Kind::U8, bit);
+        b.tick(&[group, name, if group == "Bestiary" { "Seen" } else if group == "Tools" { "Owned" } else { "Opened" }], at(off), Kind::U8, bit);
     }
     Some(b.finish_with(KIND, Checksum::None, Some(post)).with_note(crate::i18n::tx("Close the emulator first.")))
 }
