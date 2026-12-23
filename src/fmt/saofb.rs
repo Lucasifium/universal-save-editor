@@ -8,7 +8,7 @@
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
-use aes::cipher::{generic_array::GenericArray, BlockDecrypt, BlockEncrypt, KeyInit};
+use aes::cipher::{generic_array::GenericArray, BlockEncrypt, KeyInit};
 use hmac::{Hmac, Mac};
 use sha1::Sha1;
 use std::collections::HashMap;
@@ -248,6 +248,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use aes::cipher::BlockDecrypt;
 
     #[test]
     fn encryption_and_hmac_round_trip() {

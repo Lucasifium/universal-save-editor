@@ -11,7 +11,7 @@
 use super::dq11_items::ITEMS;
 use crate::i18n::tx;
 use crate::tree::{esc, int_in, insert_unique, Backend, TreeDoc};
-use aes::cipher::{generic_array::GenericArray, BlockDecrypt, BlockEncrypt, KeyInit};
+use aes::cipher::{generic_array::GenericArray, BlockEncrypt, KeyInit};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
 use std::sync::Arc;
