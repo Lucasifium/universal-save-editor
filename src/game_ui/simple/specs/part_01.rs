@@ -1356,7 +1356,7 @@ pub(super) const ROGUE_TRADER: Spec = Spec {
         ],
     }],
     lists: &[],
-    tables: &[Table { title: "Reputation", path: "/player/FractionsReputation", name: &["/Key"], cols: &[("Reputation", "/Value")], only: &[], names: &[] }],
+    tables: &[Table { title: "Reputation", path: "/player/FractionsReputation", name: &["/Key"], cols: &[("Reputation", "/Value")], only: &["!None"], names: &[("ShipVendor", "Ship Vendor")] }],
 };
 
 // ------------------------------------------------------------------ BioShock Infinite

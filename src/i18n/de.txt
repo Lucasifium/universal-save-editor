@@ -46036,8 +46036,8 @@ The Sims 3 save: households, funds, Sims, lifetime reward points and skills are 
 The Sims 2 neighbourhood: families, funds and Sims are shown; changed parts are stored uncompressed when you save. Close the game first.
 = Nachbarschaft von Die Sims 2: Familien, Geld und Sims werden angezeigt; geänderte Teile werden beim Speichern unkomprimiert abgelegt. Schließe zuerst das Spiel.
 
-Pathfinder save: its party, money and header are shown together; changed parts are written back with their checksums.
-= Pathfinder-Spielstand: Gruppe, Geld und Kopfdaten werden zusammen angezeigt; geänderte Teile werden mit ihren Prüfsummen zurückgeschrieben.
+Owlcat save: its party, money and header are shown together; changed parts are written back with their checksums.
+= Owlcat-Spielstand: Gruppe, Geld und Kopfdaten werden zusammen angezeigt; geänderte Teile werden mit ihren Prüfsummen zurückgeschrieben.
 
 Baldur's Gate 3 save: the party summary is shown read-only.
 = Baldur's-Gate-3-Spielstand: Die Gruppenübersicht wird nur zum Lesen angezeigt.

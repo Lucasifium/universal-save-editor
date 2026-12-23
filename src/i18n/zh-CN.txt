@@ -46028,8 +46028,8 @@ The Sims 3 save: households, funds, Sims, lifetime reward points and skills are 
 The Sims 2 neighbourhood: families, funds and Sims are shown; changed parts are stored uncompressed when you save. Close the game first.
 = 模拟人生 2 社区：显示家庭、资金和模拟市民；保存时更改的部分以未压缩方式保存。请先关闭游戏。
 
-Pathfinder save: its party, money and header are shown together; changed parts are written back with their checksums.
-= Pathfinder 存档：队伍、金钱和文件头一起显示；更改的部分连同校验和一起写回。
+Owlcat save: its party, money and header are shown together; changed parts are written back with their checksums.
+= Owlcat 存档：队伍、金钱和文件头一起显示；更改的部分连同校验和一起写回。
 
 Baldur's Gate 3 save: the party summary is shown read-only.
 = 博德之门 3 存档：队伍摘要以只读方式显示。

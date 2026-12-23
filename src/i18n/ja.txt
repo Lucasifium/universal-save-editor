@@ -46022,8 +46022,8 @@ The Sims 3 save: households, funds, Sims, lifetime reward points and skills are 
 The Sims 2 neighbourhood: families, funds and Sims are shown; changed parts are stored uncompressed when you save. Close the game first.
 = ザ・シムズ2 の近所：家族、資金、シムを表示します。変更した部分は保存時に圧縮せずに保存されます。先にゲームを閉じてください。
 
-Pathfinder save: its party, money and header are shown together; changed parts are written back with their checksums.
-= Pathfinder のセーブ：パーティー、所持金、ヘッダーをまとめて表示します。変更した部分はチェックサムとともに書き戻されます。
+Owlcat save: its party, money and header are shown together; changed parts are written back with their checksums.
+= Owlcat のセーブ：パーティー、所持金、ヘッダーをまとめて表示します。変更した部分はチェックサムとともに書き戻されます。
 
 Baldur's Gate 3 save: the party summary is shown read-only.
 = Baldur's Gate 3 のセーブ：パーティーの概要は読み取り専用で表示されます。

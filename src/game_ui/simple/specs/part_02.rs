@@ -1255,7 +1255,7 @@ pub(super) const TYRANNY: Spec = Spec {
             ("Light armor", "/LightArmorSkill"), ("Heavy armor", "/HeavyArmorSkill"), ("Parry", "/ParrySkill"), ("Dodge", "/DodgeSkill"),
             ("Engagement", "/EngagementSkill"), ("Protection", "/ProtectionSkill"),
         ],
-        names: &[("Player_NewCharacter(Clone)_0", "Player character"), ("Comp_Historian", "Lantry")],
+        names: &[("Player_NewCharacter(Clone)_0", "Player character"), ("Comp_Historian", "Lantry"), ("Comp_RangedMagic", "Eb")],
     }],
 };
 

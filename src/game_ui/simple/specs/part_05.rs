@@ -97,7 +97,7 @@ pub(super) const TORCHLIGHT3: Spec = Spec {
             name: &["/itemDataRow"],
             cols: &[(tx("Level"), "/level"), (tx("Quantity"), "/quantity")],
             only: &["!None"],
-            names: &[],
+            names: &[("SkillRegretScroll", "Skill Regret Scroll")],
         },
         Table {
             title: tx("Pet gear"),
