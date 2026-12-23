@@ -1,0 +1,618 @@
+AgedPieceofPaper	Aged Piece of Paper
+AlwinsHoe	Alwin's Copper Hoe
+AlwinsWaterskin	Alwin's Waterskin
+AmberFigurine	Amber Figurine
+AmberNecklace	Amber Necklace
+AnimalFeed	Animal Feed
+Apple	Apple
+AppleJuice	Apple Juice
+AppleSeedling	Apple Tree Seedling
+AppleWine	Apple Wine
+Ash	Ash
+Astrolabe	Astrolabe
+BadgerLard	Badger Lard
+Bag	Bag
+BagHat	Warm Hat
+BanditCampMap	Bandit Camp Map
+BeerBottle	Beer Bottle
+Beetroot	Beetroot
+BeetrootSeed	Beetroot Seed
+Berry	Berry
+BerryJuice	Berry Juice
+BerryWine	Berry Wine
+BirchSeedling	Birch Seedling
+BitterBoleteMushroom	Bitter Bolete Mushroom
+BlackDye	Black Dye
+BlacksmithApron	Blacksmith's Apron
+BlacksmithBoots	Blacksmith's Boots
+BlacksmithCoif	Blacksmith's Coif
+BlacksmithGloves	Blacksmith's Gloves
+BlacksmithPants	Blacksmith's Trousers
+BlueDye	Blue Dye
+BoleteMushroom	Bolete Mushroom
+Boots	Thin Boots
+Bow	Bow
+BroadleafPlantain	Broadleaf Plantain
+Bronze	Bronze Bar
+BronzeArmour	Bronze Armour
+BronzeArrow	Bronze Arrow
+BronzeAxe	Bronze Axe
+BronzeBattleAxe	Bronze Battle Axe
+BronzeBolt	Bronze Bolt
+BronzeBoots	Bronze Greaves
+BronzeBracers	Bronze Bracers
+BronzeBuildingHammer	Bronze Hammer
+BronzeDagger	Bronze Dagger
+BronzeHelmet	Bronze Helmet
+BronzeHoe	Bronze Hoe
+BronzeKiteShield	Bronze Kite Shield
+BronzeLegwear	Bronze Legwear
+BronzeMace	Bronze Mace
+BronzePick	Bronze Pick
+BronzePickaxe	Bronze Pickaxe
+BronzePike	Bronze Spear
+BronzeRoundShield	Bronze Round Shield
+BronzeScythe	Bronze Scythe
+BronzeShearingScissors	Bronze Shearing Scissors
+BronzeShovel	Bronze Shovel
+BronzeSickle	Bronze Sickle
+BronzeSkinningKnife	Bronze Knife
+BronzeSword	Bronze Sword
+Bucket	Bucket
+BucketWithCleanWater	Bucket of Clean Water
+BucketWithMilk	Bucket of Milk
+BucketWithSouredMilk	Bucket of Soured Milk
+BucketWithWater	Bucket of Water
+BurnedNoteFromTheCaravan	Burned Note from the Caravan
+Cabbage	Cabbage
+CabbageSeed	Cabbage Seed
+Cap	Winter Cap
+CapCoif	Thick Coif
+Carrot	Carrot
+CarrotSeed	Carrot Seed
+CastlePlans	Plans of the Castle
+Cheese	Cheese
+Cherry	Cherry
+CherryJuice	Cherry Juice
+CherryPie	Cherry Pie
+CherrySeedling	Cherry Tree Seedling
+CherryWine	Cherry Wine
+Chicory	Chicory
+ChildsDirtyDress	Child's Dirty Dress
+ChildsDrawing	Child's Drawing
+ChildsDrawingQuest	Child's Drawing
+ChildsWashedDress	Child's Washed Dress
+Clay	Clay
+ClayBootle_A	Clay Bottle
+ClayBowl_A	Clay Bowl
+ClayJug_A	Clay Jug
+ClayMug_A	Clay Cup
+ClayMug_B	Clay Mug
+ClayVase	Clay Vase
+ClayVial	Clay Vial
+CloakBrooch	Cloak Brooch
+CloakWrappedRemains	Cloak-Wrapped Remains
+Coif	Simple Coif
+Coin	Coin
+CookApron	Cook's Apron
+CookHat	Cook's Hat
+CookPants	Cook's Trousers
+CookShoes	Cook's Shoes
+Copper	Copper Bar
+CopperArrow	Copper Arrow
+CopperAxe	Copper Axe
+CopperBolt	Copper Bolt
+CopperBuildingHammer	Copper Hammer
+CopperHoe	Copper Hoe
+CopperKiteShield	Copper Kite Shield
+CopperPike	Copper Spear
+CopperRoundShield	Copper Round Shield
+CopperShovel	Copper Shovel
+CopperSickle	Copper Sickle
+CopperSkinningKnife	Copper Knife
+Coverlet	Coverlet
+Crossbow	Iron Crossbow
+Cudgel	Cudgel
+Daisy	Daisy
+Dandelion	Dandelion
+Daub	Daub
+DeadliestPoison	The Deadliest of Poisons
+DeadlyNightshade	Deadly Nightshade
+DeadWomansNote	Dead Woman's Note
+Decolouriser	Decolouriser
+DecoratedBeerMug	Decorated Beer Mug
+DecoratedClayMug	Tavern Clay Mug
+DecoratedClayMug_Poznomir	Clay Mug Lost by Poznomir
+DeliciousMeal	Delicious Meal
+DenicaBread	Denica's Bread
+DenicaDelicacy	Denica's Delicacy
+DiceSet	Dice Set
+DirtyClothes	Dirty Clothes
+DomagojCrossbow	Domagoj's Crossbow
+DriedDates	Dried Dates
+DriedFigs	Dried Figs
+DriedFish	Dried Fish Meat
+DriedMeat	Dried Meat
+DrinkingHorn	Drinking Horn
+EasterEgg_Black	Black Egg
+EasterEgg_Blue	Blue Egg
+EasterEgg_Green	Green Egg
+EasterEgg_Red	Red Egg
+EasterEgg_Yellow	Yellow Egg
+Egg	Egg
+EliteArmour	Elite Armour
+EliteBracers	Elite Bracers
+EliteCollar	Elite Collar
+EliteGreaves	Elite Greaves
+EliteHelmet	Elite Helmet
+EliteLegwear	Elite Legwear
+EliteMace	Elite Mace
+ElitePick	Elite Pick
+EliteShield	Elite Shield
+EliteSword	Elite Sword
+ElricCocktail	Elric's Cocktail
+EssenceOfTheSwamp	Essence of the Swamp
+EvergreenFlower	Evergreen Flower
+EvilHonker	Evil Honker
+ExcellentCoif	Excellent Coif
+ExcellentCollar	Excellent Collar
+ExcellentGloves	Excellent Gloves
+ExquisiteBoots	Exquisite Boots
+ExquisiteCoat	Exquisite Winter Coat
+ExquisiteDress	Exquisite Dress
+ExquisiteGloves	Exquisite Winter Gloves
+ExquisiteGown	Exquisite Winter Dress
+ExquisiteHat	Exquisite Winter Hat
+ExquisiteShoes	Exquisite Shoes
+ExquisiteSword	Exquisite Sword
+ExquisiteTrousers	Exquisite Trousers
+ExquisiteTunic	Exquisite Tunic
+FancyShoes	Light Shoes
+FangNecklace	Fang Necklace
+Feather	Feather
+FeltHat	Rich Hat
+Fertilizer	Fertiliser
+FeverMedicine	Fever Medicine
+FineDress	Fine Dress
+FineShoes	Fine Shoes
+Firewood	Firewood
+Fish	Fish Meat
+FishingSpear	Fishing Spear
+FishTart	Fish Tart
+Flatbread	Flatbread
+FlatbreadWithOnion	Flatbread with Onion
+Flax	Flax
+FlaxGrain	Flax Seed
+FlaxStalk	Flax Stalk
+Flour	Flour
+FlowerVase_Chicory	Clay Vase with Chicory
+FlowerVase_Daisy	Clay Vase with Daisy
+FlowerVase_Dandelion	Clay Vase with Dandelion
+FlowerVase_Henbane	Clay Vase with Henbane
+FlowerVase_StJohnsWort	Clay Vase with St. John's Wort
+FlowerVase_Thistle	Clay Vase with Thistle
+Flute	Flute
+FlyAgaricMushroom	Fly Agaric Mushroom
+FoldingScales	Folding Scales
+FruitPie	Fruit Pie
+FruitTart	Fruit Tart
+Fur	Fur
+FurBoots	Warm Boots
+FurCapelet	Winter Collar
+FurHood	Warm Shawl
+FurShoes	Winter Shoes
+GenericKey	Simple Key
+GirlsBestFriendQuest	Girl’s Best Friend
+GirlsBestFriendSpecial	Girl’s Best Friend
+GlassBeads	Glass Beads
+GlassBottle	Glass Bottle
+GoldenRing	Golden Ring
+GreenDye	Green Dye
+GreenShrubSeed	Green Shrub Seed
+GreenVotingStone	Green Voting Stone
+Gruel	Gruel
+HalfEmptyJugOfWine	Half-Empty Jug of Wine
+HandFan	Hand Fan
+HandLantern	Hand Lantern
+HardSoap	Hard Soap
+Hat	Fine Hat
+HatLapels	Noble Hat
+HedgeSeed	Hedge Seed
+Henbane	Henbane
+HimislawTools	Himislaw's Spare Tools
+Hnefatafl	Hnefatafl
+Honeycomb	Honeycomb
+Hood	Simple Hood
+Hop	Hop
+HopSeedling	Hop Plant Seedling
+HorseSaddle	Saddle
+HorseSaddlebag	Saddlebag
+Horseshoes	Iron Horseshoes
+Hose_A	Fine Hose
+HoseJoined	Noble Hose
+HuntersWine	Hunter's Wine
+HusbandsSecrets	Husband's Secrets
+ImportantLetter	Important Letter
+Incense	Incense
+IngredientsLocations	Ingredients Locations
+Iron	Iron Bar
+IronArmour	Iron Armour
+IronArrow	Iron Arrow
+IronAxe	Iron Axe
+IronBattleAxe	Iron Battle Axe
+IronBolt	Iron Bolt
+IronBracers	Iron Bracers
+IronBuildingHammer	Iron Hammer
+IronDagger	Iron Dagger
+IronGreaves	Iron Greaves
+IronHelmet	Iron Helmet
+IronHoe	Iron Hoe
+IronKiteShield	Iron Kite Shield
+IronLegwear	Iron Legwear
+IronMace	Iron Mace
+IronPan	Iron Pan
+IronPick	Iron Pick
+IronPike	Iron Spear
+IronShovel	Iron Shovel
+IronSickle	Iron Sickle
+IronSkinningKnife	Iron Knife
+IronSpikedCudgel	Spiked Cudgel
+IronSword	Iron Sword
+IvoryKnife	Ivory Knife
+JaneksGlowingVial	Janek's Glowing Vial
+JewelryBox	Jewellry Box
+JugOfFineWine	Jug of Fine Wine
+Kaptorga	Kaptorga
+KegOfHoney	Keg of Honey
+Key_WannabeBandit	Cage Key
+LargeHorseSaddlebag	Large Saddlebag
+LargePouch	Large Pouch
+LavenderHoney	Lavender Honey
+Leather	Leather
+LeatherBracelet	Leather Bracelet
+Legendary_Badger_Trophy	Legendary Badger Trophy
+Legendary_Bear_Trophy	Legendary Bear Trophy
+Legendary_BlackWolf_Trophy	Legendary Black Wolf Trophy
+Legendary_Boar_Trophy	Legendary Boar Trophy
+Legendary_Crow_Trophy	Legendary Crow Trophy
+Legendary_Deer_Trophy	Legendary Deer Trophy
+Legendary_Duck_Trophy	Legendary Duck Trophy
+Legendary_Eagle_Trophy	Legendary Eagle Trophy
+Legendary_Fox_Trophy	Legendary Fox Trophy
+Legendary_Lynx_Trophy	Legendary Lynx Trophy
+Legendary_Perch_Trophy	Legendary Perch
+Legendary_Pigeon_Trophy	Legendary Pigeon Trophy
+Legendary_Pike_Trophy	Legendary Pike
+Legendary_WhiteWolf_Trophy	Legendary White Wolf Trophy
+Legendary_Wisent_Trophy	Legendary Wisent Trophy
+LegendaryBadgerTrousers	Legendary Badger Trousers
+LegendaryBearBoots	Legendary Bear Boots
+LegendaryBoarHat	Legendary Boar Hat
+LegendaryCrowGloves	Legendary Crow Gloves
+LegendaryDeerLoincloth	Legendary Deer Loincloth
+LegendaryDuckHat	Legendary Duck Hat
+LegendaryEagleBow	Legendary Eagle Bow
+LegendaryFishSoup	Legendary Fish Soup
+LegendaryFoxCollar	Legendary Fox Collar
+LegendaryLynxBoots	Legendary Lynx Boots
+LegendaryPerchCrossbow	Legendary Perch Crossbow
+LegendaryPigeonSpear	Legendary Pigeon Spear
+LegendaryPikeTrousers	Legendary Pike Trousers
+LegendaryWisentJacket	Legendary Wisent Jacket
+LegendaryWolfGloves	Legendary Wolf Gloves
+LegendaryWolfKnife	Legendary Wolf Knife
+LightDress	Light Dress
+LightTrousers	Light Trousers
+Limestone	Limestone
+LinenFabric	Linen Fabric
+LinenThread	Linen Thread
+ListOfExcersises	List of Exercises
+Lodestone	Lodestone
+Log	Log
+LongBow	Longbow
+LongFurHood	Rich Hood
+LongHood	Fine Hood
+LostDoll	Lost Doll
+Lunula	Lunula
+MajesticTreeSeedling	Majestic Tree Seedling
+Malmasia	Malvasia
+Manure	Manure
+MapleSeedling	Maple Seedling
+MasticGum	Mastic Gum
+Mead	Mead
+MeadBottle	Mead Bottle
+Meat	Meat
+MeatPie	Meat Pie
+MeatTart	Meat Tart
+MeatWithGravy	Meat with Gravy
+MindScrambler	The Mind Scrambler
+MiniatureFishingSpear	Miniature Fishing Spear
+MirogodsSolace	Mirogod's Solace
+MissingFigurine	Missing Figurine
+MissingSuppliesList	Missing Supplies List
+MorelMushroom	Morel Mushroom
+MultigrainBread	Multigrain Bread
+MushroomSoup	Mushroom Soup
+MysteriousNote1	Mysterious Note I
+MysteriousNote2	Mysterious Note II
+MysteriousNote3	Mysterious Note III
+MysteriousNote4	Mysterious Note IV
+NeedleCase	Needle Case
+NobleBoots	Excellent Boots
+NobleDress	Noble Dress
+NobleHood	Noble Hood
+NobleShoes	Noble Shoes
+NobleTunic	Noble Tunic
+Oat	Oat
+OatAle	Oat Ale
+OatBeer	Oat Beer
+OatGrain	Oat Grain
+OatRolls	Oat Roll
+OldBurntNotes	Old Burnt Notes
+OldScissors	Old Scissors
+OliveOil	Olive Oil
+Onion	Onion
+OnionSeed	Onion Seed
+OpenedSackOfOnions	Opened Sack of Onions
+OrangeDye	Orange Dye
+OreCopper	Copper Ore
+OreIron	Iron Ore
+OreTin	Tin Ore
+OrnateSaddle	Ornate Saddle
+OrnateToolbox	Ornate Toolbox
+OverpricedRock	Overpriced Rock
+PackageForDobroniega	Crate of Rye
+PackageForWolrad	Mysterious Parcel
+PackageOfWoodenHammers	Package of Wooden Hammers
+PanFlute	Pan Flute
+Pants	Basic Trousers
+PantsWraps	Simple Trousers
+ParasolMushroom	Parasol Mushroom
+Pear	Pear
+PearJuice	Pear Juice
+PearSeedling	Pear Tree Seedling
+PearTart	Pear Tart
+PearWine	Pear Wine
+Perch	Perch
+Perfume	Perfume
+Pickaxe	Iron Pickaxe
+Pike	Pike
+Pipe	Pipe
+Plank	Plank
+Plum	Plum
+PlumJuice	Plum Juice
+PlumSeedling	Plum Tree Seedling
+PlumTart	Plum Tart
+PlumWine	Plum Wine
+PoisonedBronzeArrow	Poisoned Bronze Arrow
+PoisonedBronzeBolt	Poisoned Bronze Bolt
+PoisonedCopperArrow	Poisoned Copper Arrow
+PoisonedCopperBolt	Poisoned Copper Bolt
+PoisonedIronArrow	Poisoned Iron Arrow
+PoisonedIronBolt	Poisoned Iron Bolt
+PoisonedStoneArrow	Poisoned Stone Arrow
+PoisonedWoodenBolt	Poisoned Wooden Bolt
+Poppy	Poppy
+PoppySeed	Poppy Seed
+PoppySeedPie	Poppy Seed Pie
+Porridge	Porridge
+PorridgeWithApple	Porridge with Apple
+PorridgeWithBerries	Porridge with Berries
+Potage	Potage
+PotentPotion	Elixir of Cosmic "Potency"
+Potion_Alcochol	Potion of Sobriety
+Potion_CoT	Potion of Cure
+Potion_Cure	Potion of Instant Cure
+Potion_Food	Potion of Satiety
+Potion_Friendly	Potion of Camouflage
+Potion_Heal1	Potion of Instant Healing I
+Potion_Heal2	Potion of Instant Healing II
+Potion_HoT1	Potion of Healing I
+Potion_HoT2	Potion of Healing II
+Potion_HP	Potion of Health
+Potion_NightVision	Potion of Night Vision
+Potion_Poison	Poison
+Potion_Reset	Potion of Possibilities
+Potion_Stamina	Potion of Stamina
+Potion_Strength	Potion of Strength
+Potion_Temp	Potion of Temperature
+Potion_Water	Potion of Saturation
+Potion_Weight	Potion of Weight
+Pouch	Pouch
+PouchofSpices	Pouch of Spices
+PouchWithCoins	Pouch Filled with Coins
+Quark	Quark
+QuestNote	Note
+RabbitCarcass	Rabbit Carcass
+RabbitStew	Rabbit Stew
+RacimirHose	Racimir's Hose
+RacimirShirt	Racimir's Shirt
+RacimirShoes	Racimir's Shoes
+RadomilasFixedDress	Radomila's Fixed Dress
+RadomilasFlowerCollection	Radomila's Flower Collection
+RadomilasRippedDress	Radomila's Ripped Dress
+RadomilasSpecialWine	Radomila's Special Wine
+RadomilasTastyJuice	Radomila's Tasty Juice
+RajmundsCane	Rajmund’s Cane
+Rattle	Rattle
+RecursiveBow	Recurve Bow
+RedDye	Red Dye
+RedPineMushroom	Red Pine Mushroom
+RedVotingStone	Red Voting Stone
+RichBoots	Rich Boots
+RichGloves	Rich Gloves
+RichTrousers	Rich Trousers
+Roach	Roach
+RoastedFish	Roasted Fish Meat
+RoastedMeat	Roasted Meat
+Rock	Stone
+Rot	Rot
+RustyIronAxe	Rusty Iron Axe
+Rye	Rye
+RyeBeer	Rye Beer
+RyeBread	Rye Bread
+RyeGrain	Rye Grain
+SackOfOnions	Sack of Onions
+Salt	Salt
+SaltedFish	Salted Fish Meat
+SaltedMeat	Salted Meat
+SaltyPretzel	Salty Pretzel
+SaltySticks	Salty Sticks
+SaltyThaler	Salty Thaler
+ScrambledEgg	Scrambled Eggs
+ScrambledEggWithMushroom	Scrambled Eggs with Mushroom
+Scythe	Iron Scythe
+SeamsterDoublet	Seamster's Doublet
+SeamsterHat	Seamster's Hat
+SeamsterHose	Seamster's Hose
+SeamsterShoes	Seamster's Shoes
+SedowinsEmptyVial	Sedowin’s Empty Vial
+SedowinsMedicine	Sedowin’s Medicine
+SedowinsNotes	Sedowin's Notes
+SesameHoneyBar	Sesame-honey Bar
+ShearingScissors	Iron Shearing Scissors
+Shirt_A	Basic Shirt
+Shirt_B	Simple Tunic
+Shoes	Simple Shoes
+Shovel	Wooden Shovel
+SickleOfContention	Sickle of Contention
+SilkShawl	Silk Shawl
+SilverEarrings	Silver Earrings
+SimpleBackpack	Simple Backpack
+SimpleDress	Simple Dress
+SimpleLargeBackpack	Simple Large Backpack
+SimpleSack	Simple Bag
+SimpleShoes	Basic Shoes
+SimpleSmallBackpack	Simple Small Backpack
+SimpleTorch	Simple Torch
+Skull_Deer	Deer Skull
+Skull_Moose	Moose Skull
+Skull_Wisent	Wisent Skull
+SlawomirasMedicine	Slawomira’s Medicine
+SlightlyLessDirtyClothes	Slightly Less Dirty Clothes
+SmallEvergreenSeedling	Small Evergreen Seedling
+SmallFishingNet	Small Fishing Net
+SmallHorseSaddlebag	Small Saddlebag
+SmallPouch	Small Pouch
+SmellyFoodPackage	Smelly Food Package
+Snowball	Snowball
+Soup	Soup
+SpecialOccasionWine	Special Occasion Wine
+Spork	Spork
+SpruceBark	Spruce Bark
+SpruceSeedling	Spruce Seedling
+Stew	Stew
+Stick	Stick
+StJohnsWort	St. John's Wort
+StoneArrow	Stone Arrow
+StoneAxe	Stone Axe
+StoneHoe	Stone Hoe
+StonePickaxe	Stone Pickaxe
+StonePike	Stone Spear
+StoneSickle	Stone Sickle
+StoneSkinningKnife	Stone Knife
+StrangeCoin	Strange Coin
+StrangersMap_Oxbow	Stranger's Map
+StrangersMap_Valley	Stranger's Map
+Straw	Straw
+StrawHat	Basic Hat
+StrawHatFlat	Light Hat
+SuspiciousMeal	Suspicious Meal
+SweetenedMirogodsSolace	Sweetened Mirogod's Solace
+TarnishedBronzePin	Tarnished Bronze Pin
+TheBreathtaker	The Breathtaker
+TheBreathtaker(Dull)	The Breathtaker (Dull)
+TheBreathtaker(Sharpened)	The Breathtaker (Sharpened)
+TheHangover	The Hangover
+TheHonker	The Honker
+TheMonarch	The Monarch
+TheObligator	The Obligator
+TheRing	Old Ring
+TheRingQuest	Old Ring
+TheSilencingWind	The Silencing Wind
+TheUnpredictableArrowsOfRandomness	The Unpredictable Arrows of Randomness
+TheWhisperer	The Whisperer
+ThickBoots	Thick Boots
+ThickGambeson	Thick Gambeson
+ThickLeatherGloves	Thick Gloves
+Thimble	Thimble
+ThinGambeson	Thin Gambeson
+ThinGloves	Thin Gloves
+Thistle	Thistle
+ThrowingRock	Throwing Stone
+Tin	Tin Bar
+Torch	Torch
+Toy_Doll	Rag Doll
+Toy_Horse	Toy Horse
+Toy_Sword	Toy Sword
+Tunic_A	Fine Tunic
+Tunic_B	Warm Coat
+TunicShort	Light Tunic
+TunicVest_A	Rich Coat
+TunicVest_B	Excellent Gambeson
+UniegostScythe	Uniegost's Scythe
+UnknownIchor	Unknown Ichor
+UnripeBerry	Unripe Berry
+UtilityBelt	Utility Belt
+VegetableSoup	Vegetable Soup
+VioletDye	Violet Dye
+WarmGloves	Warm Gloves
+WarmTrousers	Warm Trousers
+Waterskin	Waterskin
+WaterskinWithWater	Waterskin with Water
+WeaponCrate	Weapon Crate
+WellWaterSample	Well Water Sample
+Wheat	Wheat
+WheatBeer	Wheat Beer
+WheatBread	Wheat Bread
+WheatGrain	Wheat Grain
+WheatRolls	Wheat Roll
+WhiteBread	White Bread
+WhiteFloweringShrubSeed	White Flowering Shrub Seed
+WickerBasket_A	Medium Wicker Basket
+WickerBasket_B	Wicker Crate
+WickerBasket_C	Large Wicker Basket
+WickerBasket_D	Small Wicker Basket
+WildRoseBushSeed	Wild Rose Bush Seed
+WineBottle	Wine Bottle
+WinterBracers	Winter Bracers
+WinterCoat	Winter Coat
+WinterTrousers	Winter Trousers
+WisentTallow	Wisent Tallow
+WislawsOldWoodenToyHorse	Wislaw's Old Wooden Toy Horse
+WoodcuttersCheese	Woodcutter's Cheese
+WoodenBadgerFigurine	Wooden Badger Figurine
+WoodenBadgerFigurineCoop	Wooden Badger Figurine
+WoodenBearFigurine	Wooden Bear Figurine
+WoodenBearFigurineCoop	Wooden Bear Figurine
+WoodenBirdFigurine	Wooden Bird Figurine
+WoodenBirdFigurineCoop	Wooden Bird Figurine
+WoodenBolt	Wooden Bolt
+WoodenBowl_A	Wooden Bowl
+WoodenBuildingHammer	Wooden Hammer
+WoodenCrossbow	Wooden Crossbow
+WoodenCup_A	Wooden Cup
+WoodenDeerFigurine	Strange Deer Figurine
+WoodenDeerFigurine_Sold	Wooden Deer Figurine
+WoodenDeerFigurine_SoldCoop	Wooden Deer Figurine
+WoodenHoe	Wooden Hoe
+WoodenLadle_A	Wooden Ladle
+WoodenPike	Wooden Spear
+WoodenPlate_A	Wooden Plate
+WoodenRabbitFigurine	Wooden Rabbit Figurine
+WoodenRabbitFigurineCoop	Wooden Rabbit Figurine
+WoodenRoundShield	Wooden Round Shield
+WoodenSpoon_A	Wooden Spoon
+WoodenToyHorseHandle	Wooden Toy Horse Handle
+WoodenToyHorseHead	Wooden Toy Horse Head
+WoodenToyHorseStick	Wooden Toy Horse Stick
+WoodenVial	Wooden Vial
+WoodenWheel	Wooden Wheel
+WoodenWolfFigurine	Wooden Wolf Figurine
+WoodenWolfFigurineCoop	Wooden Wolf Figurine
+Wool	Wool
+WoolFabric	Wool Fabric
+WoolThread	Wool Thread
+WoolyMilkcapMushroom	Wooly Milkcap Mushroom
+YellowDye	Yellow Dye
+YellowFloweringShrubSeed	Yellow Flowering Shrub Seed

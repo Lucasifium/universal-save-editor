@@ -2923,6 +2923,414 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 選んで保存すると、ルナイスが持った状態になります。まだ持っていないものだけが並び、スペルと指輪は先にそのオーブが必要です。アイテムと装備は1個から始まります。キーカードと物語のアイテムは含まれません。
 
+# src/game_ui/kotor.rs
+
+Game screen: the player and party members (attributes, skills, feats, Force powers, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
+= ゲーム画面: SAVEGAME.sav のプレイヤーとパーティメンバー (能力値、スキル、特技、フォースパワー、HP とフォースポイント、XP) およびパーティが所持している各アイテムの数、GLOBALVARS.res のすべてのストーリー変数 (グローバルのフラグと数値: 選択とクエストの段階。ゲーム自身の名前で表示)、PARTYTABLE.res のクレジット、パーティ XP、(KOTOR II では) 影響力、コンポーネント、化学物質。
+
+How many of each item is in the stack. The game may cut a stack back to what the item allows; items can't be added or removed here.
+= スタック内の各アイテムの数。ゲームがアイテムの許容数までスタックを減らす場合があります。ここではアイテムの追加・削除はできません。
+
+Feats meant for another class or for droids can be ticked too, but may do nothing.
+= ほかのクラスやドロイド向けの特技にもチェックを付けられますが、効果がないことがあります。
+
+Learn every Force power
+= フォースパワーをすべて習得
+
+Lightsaber forms and powers that belong to certain characters stay as they are.
+= ライトセーバーの型と、特定のキャラクターだけのパワーは変わりません。
+
+# src/game_ui/wwz.rs
+
+Brings every class to level 30 with all of its skills.
+= すべてのクラスをレベル30にし、スキルもすべて習得させます。
+
+Brings every weapon to its highest level and buys all of its upgrades. Skins stay as they are.
+= すべての武器を最高レベルにし、強化をすべて購入します。スキンは変わりません。
+
+Class {0}
+= クラス{0}
+
+Dronemaster
+= ドローンマスター
+
+Exterminator
+= エクスターミネーター
+
+Hellraiser
+= ヘルレイザー
+
+Medic
+= メディック
+
+Slasher
+= スラッシャー
+
+Vanguard
+= ヴァンガード
+
+Game screen: currency, coins, account level, classes with their skills and prestige, weapons, outfits and rewards
+= ゲーム画面：通貨、コイン、アカウントレベル、クラスとそのスキルとプレステージ、武器、衣装、報酬
+
+Icon frames
+= アイコンフレーム
+
+Jerusalem
+= エルサレム
+
+Marseille
+= マルセイユ
+
+Moscow
+= モスクワ
+
+New York
+= ニューヨーク
+
+Tokyo
+= 東京
+
+Max every class
+= 全クラスを最大にする
+
+Max every weapon
+= 全武器を最大にする
+
+Pump-action shotgun
+= ポンプアクション式ショットガン
+
+Sawed-off Benelli shotgun
+= ソードオフ・ベネリ・ショットガン
+
+Sawed-off double-barreled shotgun
+= ソードオフ・ダブルバレル・ショットガン
+
+M79 grenade launcher
+= M79グレネードランチャー
+
+AR-10 sniper rifle
+= AR-10スナイパーライフル
+
+Tier (0 to 4)
+= ティア（0～4）
+
+Unlock every outfit and reward
+= 衣装と報酬をすべて解除
+
+Unlocks everything in the Unlocks list.
+= 解除リストにあるものをすべて解除します。
+
+Upgrades bought
+= 購入済みの強化
+
+AK rifle
+= AKライフル
+
+AR-15 rifle
+= AR-15ライフル
+
+ASh-12 rifle
+= ASh-12ライフル
+
+FAL rifle
+= FALライフル
+
+FAMAS rifle
+= FAMASライフル
+
+M16 rifle
+= M16ライフル
+
+Mini-14 rifle
+= Mini-14ライフル
+
+SCAR rifle
+= SCARライフル
+
+Tavor rifle
+= Tavorライフル
+
+Glock pistol
+= Glockピストル
+
+M1911 pistol
+= M1911ピストル
+
+Benelli shotgun
+= Benelliショットガン
+
+Saiga shotgun
+= Saigaショットガン
+
+CPW submachine gun
+= CPWサブマシンガン
+
+UMP submachine gun
+= UMPサブマシンガン
+
+Uzi submachine gun
+= Uziサブマシンガン
+
+Vector submachine gun
+= Vectorサブマシンガン
+
+user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots. Currency, classes, weapons, outfits and rewards. Keep the file's name, since the game reads it with that. In later versions the weapons are in user_firearms.dat beside it. Close the game first.
+= user_progression.dat（%LOCALAPPDATA%\Saber\WWZ\client\storage\slots）。通貨、クラス、武器、衣装、報酬。ゲームはファイル名を使って読み込むため、名前は変えないでください。新しいバージョンでは、武器は同じ場所の user_firearms.dat にあります。先にゲームを終了してください。
+
+user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots: the level and experience of every weapon. Keep the file's name, since the game reads it with that. Close the game first.
+= %LOCALAPPDATA%\Saber\WWZ\client\storage\slots の user_progression.dat と同じ場所にある user_firearms.dat。各武器のレベルと経験値です。ゲームはファイル名を使って読み込むため、名前は変えないでください。先にゲームを終了してください。
+
+# src/game_ui/wreckfest.rs and more
+
+A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Close the game first.
+= Quicksave または Autosave ファイル: 体の状態、スキル、バッグ、村の倉庫、村人、レシピ、ワールドのルール。お金はバッグの中の Coin です。先にゲームを終了してください。
+
+A save from %LOCALAPPDATA%\\Medieval_Dynasty\\Saved\\SaveGames, from version 2 of the game on. Every player's needs, skills and bag, the village storage, your villagers and the world rules. Coins are in the bag. Close the game first.
+= %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames のセーブ (ゲームのバージョン 2 以降)。各プレイヤーの体の状態、スキル、バッグ、村の倉庫、村人、ワールドのルール。コインはバッグの中です。先にゲームを終了してください。
+
+Add missions and grades
+= ミッションと評価を追加
+
+Air filtering unit
+= 空気清浄ユニット
+
+An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health, hideout and the stacks of roubles, dollars and euros in your stash.
+= SPT のプロファイル (user/profiles/<id>.json、プレーンな JSON ファイル)。PMC のレベルと経験値、スキル、トレーダーの信頼度、体力、隠れ家、スタッシュ内のルーブル・ドル・ユーロのスタック。
+
+Animal damage (times)
+= 動物のダメージ (倍)
+
+Animal health (times)
+= 動物の体力 (倍)
+
+Armor wear (times)
+= 防具の消耗 (倍)
+
+Bandit damage (times)
+= 盗賊のダメージ (倍)
+
+Bitcoin farm
+= ビットコインファーム
+
+Booze generator
+= 蒸留器
+
+Brings every skill of your PMC to the elite level.
+= PMC のすべてのスキルをエリートレベルにします。
+
+Build the whole hideout
+= 隠れ家をすべて建設
+
+Building limit (times)
+= 建物の上限 (倍)
+
+Choose a color
+= 色を選ぶ
+
+Counts every mission as completed with the best grade, which opens the gear and clothing it gives.
+= すべてのミッションを最高評価でクリアした扱いにし、報酬の装備と衣装を開放します。
+
+Days per season
+= 季節ごとの日数
+
+Dropped items don't spoil
+= 落としたアイテムは腐らない
+
+Dynasty reputation
+= 一族の評判
+
+Factory paint
+= 純正塗装
+
+Fast building
+= 高速建築
+
+Fast crafting
+= 高速クラフト
+
+Food storage
+= 食料倉庫
+
+Food villagers need (times)
+= 村人に必要な食料 (倍)
+
+Fuel in the tank
+= タンクの燃料
+
+Fuel tank size
+= 燃料タンクの容量
+
+Game screen: credits, experience and tournament fame from career.cres, and the paint of every car from cars5.ccrs
+= ゲーム画面: career.cres のクレジット、経験値、トーナメントの名声と、cars5.ccrs の各車の塗装
+
+Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels, the bag and the village storage by name (money is the Coin item), your villagers, recipes and the world rules
+= ゲーム画面: 体力、スタミナ、食料と水、評判、税、技術ポイント、スキルレベル、名前で表示するバッグと村の倉庫 (お金は Coin)、村人、レシピ、ワールドのルール
+
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). The roster opens for Tree editing
+= ゲーム画面: 各ミッションの最高評価、最短時間、クリア回数 (LevelStats.sav) と、報酬を開放するミッションと評価 (MetaGameProfile.sav)。隊員名簿はツリーで編集できます
+
+Game screen: the player's and the station's money, popularity, fuel, the station's levels, stock and decorations
+= ゲーム画面: プレイヤーとスタンドの所持金、人気、燃料、スタンドのレベル、在庫、装飾
+
+Game screen: your PMC's level, experience, skills, trader standing, health, hideout and the roubles, dollars and euros stacks in the stash
+= ゲーム画面: PMC のレベル、経験値、スキル、トレーダーの信頼度、体力、隠れ家、スタッシュ内のルーブル・ドル・ユーロのスタック
+
+GameSave_N.sav or AutoSaveN.sav from %LOCALAPPDATA%\\GSS2\\Saved\\SaveGames. Money, popularity, fuel, stock, decorations and the station's level. Close the game first.
+= %LOCALAPPDATA%\GSS2\Saved\SaveGames の GameSave_N.sav または AutoSaveN.sav。お金、人気、燃料、在庫、装飾、スタンドのレベル。先にゲームを終了してください。
+
+Garage income
+= ガレージの収入
+
+Garage level
+= ガレージのレベル
+
+Generator
+= 発電機
+
+Grades
+= 評価
+
+Hall of fame
+= 栄光の殿堂
+
+Heating
+= 暖房
+
+Hideout
+= 隠れ家
+
+Illumination
+= 照明
+
+Intelligence center
+= 情報センター
+
+Lavatory
+= 洗面所
+
+Library
+= 図書室
+
+Lime
+= ライム
+
+Magenta
+= マゼンタ
+
+Medstation
+= 医療ステーション
+
+MetaGameProfile.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames: the missions you have completed and the grades you earned on them, which open the gear and clothing rewards. Close the game first.
+= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames の MetaGameProfile.sav: クリアしたミッションと獲得した評価。装備や衣装の報酬を開放します。先にゲームを終了してください。
+
+Nutrition unit
+= 栄養ユニット
+
+Opens every building and crafting recipe, whatever technology you have.
+= 技術の進み具合に関係なく、すべての建築とクラフトのレシピを開放します。
+
+Own color
+= 独自の色
+
+Paint
+= 塗装
+
+Paint every car
+= すべての車を塗装
+
+Please every villager
+= 村人全員を満足させる
+
+Reputation gain (times)
+= 評判の獲得量 (倍)
+
+Rest space
+= 休憩スペース
+
+Scav case
+= スカブケース
+
+Sets every station except the stash to its highest level.
+= スタッシュ以外のすべての施設を最高レベルにします。
+
+Sets the affection and mood of everyone in your village to 100.
+= 村の全員の好感度と機嫌を 100 にします。
+
+Shooting range
+= 射撃場
+
+Skill experience (times)
+= スキル経験値 (倍)
+
+Sky blue
+= 空色
+
+Solar power
+= 太陽光発電
+
+Teal
+= 青緑
+
+Technology gain (times)
+= 技術の獲得量 (倍)
+
+Tick a mission or a grade and save. Only what you don't have yet is listed, and the missions of the add-ons are left out.
+= ミッションか評価にチェックを入れて保存します。まだ持っていないものだけが表示され、追加コンテンツのミッションは含まれません。
+
+Tutorial completed
+= チュートリアル完了
+
+Unlimited carry weight
+= 所持重量無制限
+
+Unlimited food
+= 食料無制限
+
+Unlimited health
+= 体力無制限
+
+Unlimited stamina
+= スタミナ無制限
+
+Unlimited water
+= 水無制限
+
+Unlock every recipe
+= すべてのレシピを開放
+
+Unlock every reward
+= すべての報酬を開放
+
+Vents
+= 換気設備
+
+Village
+= 村
+
+Warehouse level
+= 倉庫のレベル
+
+Water collector
+= 集水器
+
+Water villagers need (times)
+= 村人に必要な水 (倍)
+
+Weapon wear (times)
+= 武器の消耗 (倍)
+
+Wood villagers need (times)
+= 村人に必要な木材 (倍)
+
+Workbench
+= 作業台
+
+career.cres from Steam\\userdata\\<account>\\228380\\local\\wreckfest, Documents\\My Games\\wreckfest or the GOG profile folder: credits, experience and tournament fame. Open cars5.ccrs beside it to paint your cars.
+= Steam\userdata\<account>\228380\local\wreckfest、Documents\My Games\wreckfest、または GOG のプロフィールフォルダーにある career.cres: クレジット、経験値、トーナメントの名声。車を塗装するには、同じ場所の cars5.ccrs を開いてください。
+
+cars5.ccrs, beside career.cres in the game's profile folder. Give each car a color, or paint them all at once. Pick Factory paint to take a color off again. Close the game first.
+= ゲームのプロフィールフォルダーで career.cres の隣にある cars5.ccrs。車ごとに色を付けるか、まとめて塗装できます。色を外すには「純正塗装」を選びます。先にゲームを終了してください。
+
 # src/game_ui/src/game_ui/worldbox.rs, ftl.rs
 
 Age of Ash
@@ -12485,9 +12893,6 @@ Wrenches spent
 Yellow orbs
 = 黄オーブ
 
-career.cres from Steam\\userdata\\<account>\\228380\\local\\wreckfest, Documents\\My Games\\wreckfest or the GOG profile folder: credits, experience and tournament fame. The cars file opens as hex.
-= Steam\userdata\<account>\228380\local\wreckfest、Documents\My Games\wreckfest、または GOG のプロファイルフォルダにある career.cres：クレジット、経験値、トーナメントの名声。車のファイルは16進表示で開きます。
-
 dmc1.sav from Steam\\userdata\\<account>\\631510\\remote: orbs and play time of each used slot.
 = Steam\userdata\<account>\631510\remote の dmc1.sav：使用中の各スロットのオーブとプレイ時間。
 
@@ -12499,9 +12904,6 @@ savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>: sk
 
 steamcampaign01.sav from %APPDATA%\\Glaiel Games\\Mewgenics\\<Steam id>\\saves (a SQLite database). The cats' own data is kept as it is.
 = %APPDATA%\Glaiel Games\Mewgenics\<Steam id>\saves の steamcampaign01.sav（SQLiteデータベース）。猫自身のデータはそのままです。
-
-user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots (unpacked with the key derived from the file name, and packed again).
-= %LOCALAPPDATA%\Saber\WWZ\client\storage\slots の user_progression.dat（ファイル名から導いた鍵で展開し、再度パックします）。
 
 Days
 = 日数
@@ -12719,9 +13121,6 @@ A .prison save. The bank balance, the top-level settings and the bureaucracy res
 
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = 2005のプロファイル（PCまたはPlayStation 2）。保存時にファイルのMD5が作り直されます
-
-A Quicksave or Autosave file. Money is the Coin item in the bag; skill levels and the four technology point pools are below.
-= QuicksaveまたはAutosaveのファイル。お金はバッグ内のCoinアイテムです。スキルレベルと4つのテクノロジーポイントのプールは下にあります。
 
 A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for you). Name, gold, experience, play time, party members, and the item, weapon and armor ids. Layout from BenjaminUrquhart's DeltatravelerSaveEditor.
 = SAVEn.sav（.NET BinaryFormatterファイル。自動で展開され、書き戻されます）。名前、ゴールド、経験値、プレイ時間、パーティメンバー、アイテム・武器・防具のID。構造はBenjaminUrquhartのDeltatravelerSaveEditorによります。
@@ -13103,9 +13502,6 @@ Expenses
 
 Station
 = ガソリンスタンド
-
-GameSave_N.sav or AutoSaveN.sav from %LOCALAPPDATA%\\GSS2\\Saved\\SaveGames. Money, popularity and the station's level. Close the game first.
-= %LOCALAPPDATA%\GSS2\Saved\SaveGames の GameSave_N.sav または AutoSaveN.sav。所持金、人気、スタンドのレベル。先にゲームを終了してください。
 
 Player's money
 = プレイヤーの所持金
@@ -18950,184 +19346,184 @@ Slot 1
 = スロット1
 
 Slot 1: Bubblegloop Swamp jiggies
-= スロット1：Bubblegloop SwampのJiggy
+= スロット 1: Bubblegloop SwampのJiggy
 
 Slot 1: Clanker's Cavern jiggies
-= スロット1：Clanker's CavernのJiggy
+= スロット 1: Clanker's CavernのJiggy
 
 Slot 1: Click Clock Wood jiggies
-= スロット1：Click Clock WoodのJiggy
+= スロット 1: Click Clock WoodのJiggy
 
 Slot 1: Freezeezy Peak jiggies
-= スロット1：Freezeezy PeakのJiggy
+= スロット 1: Freezeezy PeakのJiggy
 
 Slot 1: Gobi's Valley jiggies
-= スロット1：Gobi's ValleyのJiggy
+= スロット 1: Gobi's ValleyのJiggy
 
 Slot 1: Gruntilda's Lair jiggies
-= スロット1：Gruntilda's LairのJiggy
+= スロット 1: Gruntilda's LairのJiggy
 
 Slot 1: Mad Monster Mansion jiggies
-= スロット1：Mad Monster MansionのJiggy
+= スロット 1: Mad Monster MansionのJiggy
 
 Slot 1: Mumbo's Mountain jiggies
-= スロット1：Mumbo's MountainのJiggy
+= スロット 1: Mumbo's MountainのJiggy
 
 Slot 1: Rusty Bucket Bay jiggies
-= スロット1：Rusty Bucket BayのJiggy
+= スロット 1: Rusty Bucket BayのJiggy
 
 Slot 1: Treasure Trove Cove jiggies
-= スロット1：Treasure Trove CoveのJiggy
+= スロット 1: Treasure Trove CoveのJiggy
 
 Slot 1: advanced moves
-= スロット1：上級技
+= スロット 1: 上級技
 
 Slot 1: basic moves
-= スロット1：基本技
+= スロット 1: 基本技
 
 Slot 1: cheats
-= スロット1：チート
+= スロット 1: チート
 
 Slot 1: collectibles
-= スロット1：収集アイテム
+= スロット 1: 収集アイテム
 
 Slot 1: items
-= スロット1：アイテム
+= スロット 1: アイテム
 
 Slot 1: mission times (seconds; 0 = not done)
-= スロット1：ミッションタイム（秒、0＝未クリア）
+= スロット 1: ミッションタイム（秒、0＝未クリア）
 
 Slot 1: options
-= スロット1：オプション
+= スロット 1: オプション
 
 Slot 1: weapons
-= スロット1：武器
+= スロット 1: 武器
 
 Slot 2
 = スロット2
 
 Slot 2: Bubblegloop Swamp jiggies
-= スロット2：Bubblegloop SwampのJiggy
+= スロット 2: Bubblegloop SwampのJiggy
 
 Slot 2: Clanker's Cavern jiggies
-= スロット2：Clanker's CavernのJiggy
+= スロット 2: Clanker's CavernのJiggy
 
 Slot 2: Click Clock Wood jiggies
-= スロット2：Click Clock WoodのJiggy
+= スロット 2: Click Clock WoodのJiggy
 
 Slot 2: Freezeezy Peak jiggies
-= スロット2：Freezeezy PeakのJiggy
+= スロット 2: Freezeezy PeakのJiggy
 
 Slot 2: Gobi's Valley jiggies
-= スロット2：Gobi's ValleyのJiggy
+= スロット 2: Gobi's ValleyのJiggy
 
 Slot 2: Gruntilda's Lair jiggies
-= スロット2：Gruntilda's LairのJiggy
+= スロット 2: Gruntilda's LairのJiggy
 
 Slot 2: Mad Monster Mansion jiggies
-= スロット2：Mad Monster MansionのJiggy
+= スロット 2: Mad Monster MansionのJiggy
 
 Slot 2: Mumbo's Mountain jiggies
-= スロット2：Mumbo's MountainのJiggy
+= スロット 2: Mumbo's MountainのJiggy
 
 Slot 2: Rusty Bucket Bay jiggies
-= スロット2：Rusty Bucket BayのJiggy
+= スロット 2: Rusty Bucket BayのJiggy
 
 Slot 2: Treasure Trove Cove jiggies
-= スロット2：Treasure Trove CoveのJiggy
+= スロット 2: Treasure Trove CoveのJiggy
 
 Slot 2: advanced moves
-= スロット2：上級技
+= スロット 2: 上級技
 
 Slot 2: basic moves
-= スロット2：基本技
+= スロット 2: 基本技
 
 Slot 2: cheats
-= スロット2：チート
+= スロット 2: チート
 
 Slot 2: collectibles
-= スロット2：収集アイテム
+= スロット 2: 収集アイテム
 
 Slot 2: items
-= スロット2：アイテム
+= スロット 2: アイテム
 
 Slot 2: mission times (seconds; 0 = not done)
-= スロット2：ミッションタイム（秒、0＝未クリア）
+= スロット 2: ミッションタイム（秒、0＝未クリア）
 
 Slot 2: options
-= スロット2：オプション
+= スロット 2: オプション
 
 Slot 2: weapons
-= スロット2：武器
+= スロット 2: 武器
 
 Slot 3
 = スロット3
 
 Slot 3: Bubblegloop Swamp jiggies
-= スロット3：Bubblegloop SwampのJiggy
+= スロット 3: Bubblegloop SwampのJiggy
 
 Slot 3: Clanker's Cavern jiggies
-= スロット3：Clanker's CavernのJiggy
+= スロット 3: Clanker's CavernのJiggy
 
 Slot 3: Click Clock Wood jiggies
-= スロット3：Click Clock WoodのJiggy
+= スロット 3: Click Clock WoodのJiggy
 
 Slot 3: Freezeezy Peak jiggies
-= スロット3：Freezeezy PeakのJiggy
+= スロット 3: Freezeezy PeakのJiggy
 
 Slot 3: Gobi's Valley jiggies
-= スロット3：Gobi's ValleyのJiggy
+= スロット 3: Gobi's ValleyのJiggy
 
 Slot 3: Gruntilda's Lair jiggies
-= スロット3：Gruntilda's LairのJiggy
+= スロット 3: Gruntilda's LairのJiggy
 
 Slot 3: Mad Monster Mansion jiggies
-= スロット3：Mad Monster MansionのJiggy
+= スロット 3: Mad Monster MansionのJiggy
 
 Slot 3: Mumbo's Mountain jiggies
-= スロット3：Mumbo's MountainのJiggy
+= スロット 3: Mumbo's MountainのJiggy
 
 Slot 3: Rusty Bucket Bay jiggies
-= スロット3：Rusty Bucket BayのJiggy
+= スロット 3: Rusty Bucket BayのJiggy
 
 Slot 3: Treasure Trove Cove jiggies
-= スロット3：Treasure Trove CoveのJiggy
+= スロット 3: Treasure Trove CoveのJiggy
 
 Slot 3: advanced moves
-= スロット3：上級技
+= スロット 3: 上級技
 
 Slot 3: basic moves
-= スロット3：基本技
+= スロット 3: 基本技
 
 Slot 3: cheats
-= スロット3：チート
+= スロット 3: チート
 
 Slot 3: collectibles
-= スロット3：収集アイテム
+= スロット 3: 収集アイテム
 
 Slot 3: items
-= スロット3：アイテム
+= スロット 3: アイテム
 
 Slot 3: mission times (seconds; 0 = not done)
-= スロット3：ミッションタイム（秒、0＝未クリア）
+= スロット 3: ミッションタイム（秒、0＝未クリア）
 
 Slot 3: options
-= スロット3：オプション
+= スロット 3: オプション
 
 Slot 3: weapons
-= スロット3：武器
+= スロット 3: 武器
 
 Slot 4
 = スロット4
 
 Slot 4: cheats
-= スロット4：チート
+= スロット 4: チート
 
 Slot 4: mission times (seconds; 0 = not done)
-= スロット4：ミッションタイム（秒、0＝未クリア）
+= スロット 4: ミッションタイム（秒、0＝未クリア）
 
 Slot 4: options
-= スロット4：オプション
+= スロット 4: オプション
 
 Slot 5
 = スロット5
@@ -24898,19 +25294,19 @@ An emulator's 8 KiB .srm / .sav save. Per slot: money, each hero's level, experi
 = エミュレーターの8 KiBの.srm / .savセーブ。スロットごとに、所持金、各キャラクターのレベル・経験値・HP・MP、各武器と精霊のレベルと経験値。
 
 Slot 1: weapon and spirit skills
-= スロット1:武器と精霊のスキル
+= スロット 1: 武器と精霊のスキル
 
 Slot 2: weapon and spirit skills
-= スロット2:武器と精霊のスキル
+= スロット 2: 武器と精霊のスキル
 
 Slot 3: weapon and spirit skills
-= スロット3:武器と精霊のスキル
+= スロット 3: 武器と精霊のスキル
 
 Slot 4: weapon and spirit skills
-= スロット4:武器と精霊のスキル
+= スロット 4: 武器と精霊のスキル
 
 Slot 4: party
-= スロット4:パーティ
+= スロット 4: パーティ
 
 A PlayStation save (memory card, .mcs, .psx or .psv). The options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity.
 = PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。オプションと解放済みエンディング、そしてファイル内の各セーブスロットの難易度、体力、セーブ回数とコンティニュー回数、射撃の統計、アイテムと数量を含むインベントリ全体。
@@ -24976,61 +25372,61 @@ Unlocked endings
 = 解放済みエンディング
 
 Slot 1: general
-= スロット1:全般
+= スロット 1: 全般
 
 Slot 2: general
-= スロット2:全般
+= スロット 2: 全般
 
 Slot 3: general
-= スロット3:全般
+= スロット 3: 全般
 
 Slot 4: general
-= スロット4:全般
+= スロット 4: 全般
 
 Slot 4: inventory
-= スロット4:インベントリ
+= スロット 4: インベントリ
 
 Slot 5: general
-= スロット5:全般
+= スロット 5: 全般
 
 Slot 5: inventory
-= スロット5:インベントリ
+= スロット 5: インベントリ
 
 Slot 6: general
-= スロット6:全般
+= スロット 6: 全般
 
 Slot 6: inventory
-= スロット6:インベントリ
+= スロット 6: インベントリ
 
 Slot 7: general
-= スロット7:全般
+= スロット 7: 全般
 
 Slot 7: inventory
-= スロット7:インベントリ
+= スロット 7: インベントリ
 
 Slot 8: general
-= スロット8:全般
+= スロット 8: 全般
 
 Slot 8: inventory
-= スロット8:インベントリ
+= スロット 8: インベントリ
 
 Slot 9: general
-= スロット9:全般
+= スロット 9: 全般
 
 Slot 9: inventory
-= スロット9:インベントリ
+= スロット 9: インベントリ
 
 Slot 10: general
-= スロット10:全般
+= スロット 10: 全般
 
 Slot 10: inventory
-= スロット10:インベントリ
+= スロット 10: インベントリ
 
 Slot 11: general
-= スロット11:全般
+= スロット 11: 全般
 
 Slot 11: inventory
-= スロット11:インベントリ
+= スロット 11: インベントリ
 
 # src/game_ui/simple/specs_more.rs
 
@@ -25515,9 +25911,6 @@ Max consumables ({0} each)
 
 Objective: {0}
 = 目的：{0}
-
-Party inventory ({0} kinds)
-= パーティーのインベントリ（{0} 種類）
 
 Rank 0 means not taken; most perks have one rank, a few two or three. A perk that gives a one-off gain when picked (Gain Strength, Lifegiver, the skill-point perks) doesn't give it when set here, so raise that number yourself.
 = ランク 0 は未取得です。ほとんどの特典はランク 1、一部は 2 か 3 まであります。取得時に一度だけ効果が出る特典（Gain Strength、Lifegiver、スキルポイント系）は、ここで設定しても効果が出ないため、その数値は自分で上げてください。
@@ -31481,34 +31874,34 @@ Shared skill points
 = 共有スキルポイント
 
 Slot 1: materials
-= スロット1:素材
+= スロット 1: 素材
 
 Slot 2: materials
-= スロット2:素材
+= スロット 2: 素材
 
 Slot 3: materials
-= スロット3:素材
+= スロット 3: 素材
 
 Slot 4: materials
-= スロット4:素材
+= スロット 4: 素材
 
 Slot 5: materials
-= スロット5:素材
+= スロット 5: 素材
 
 Slot 6: materials
-= スロット6:素材
+= スロット 6: 素材
 
 Slot 7: materials
-= スロット7:素材
+= スロット 7: 素材
 
 Slot 8: materials
-= スロット8:素材
+= スロット 8: 素材
 
 Slot 9
 = スロット9
 
 Slot 9: materials
-= スロット9:素材
+= スロット 9: 素材
 
 Stock EXP
 = ストックEXP
@@ -31559,9 +31952,6 @@ Times cheated
 
 Times wasted
 = 死亡した回数
-
-An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health and the stacks of roubles, dollars and euros in your stash.
-= SPTプロファイル(user/profiles/<id>.json)。単純なJSONファイルです。PMCのレベルと経験値、スキル、トレーダーとの関係、体力、隠し場所にあるルーブル・ドル・ユーロの束を編集できます。
 
 Currency stacks
 = 通貨の束
@@ -33880,49 +34270,49 @@ Romani's Mask
 = ロマニーのお面
 
 Slot 1: boss remains and songs
-= スロット1: ボスの仮面と歌
+= スロット 1: ボスの仮面と歌
 
 Slot 1: dungeons
-= スロット1: ダンジョン
+= スロット 1: ダンジョン
 
 Slot 1: equipment and ammunition
-= スロット1: 装備と弾数
+= スロット 1: 装備と弾数
 
 Slot 1: masks
-= スロット1: お面
+= スロット 1: お面
 
 Slot 1: owl statues
-= スロット1: フクロウの像
+= スロット 1: フクロウの像
 
 Slot 2: boss remains and songs
-= スロット2: ボスの仮面と歌
+= スロット 2: ボスの仮面と歌
 
 Slot 2: dungeons
-= スロット2: ダンジョン
+= スロット 2: ダンジョン
 
 Slot 2: equipment and ammunition
-= スロット2: 装備と弾数
+= スロット 2: 装備と弾数
 
 Slot 2: masks
-= スロット2: お面
+= スロット 2: お面
 
 Slot 2: owl statues
-= スロット2: フクロウの像
+= スロット 2: フクロウの像
 
 Slot 3: boss remains and songs
-= スロット3: ボスの仮面と歌
+= スロット 3: ボスの仮面と歌
 
 Slot 3: dungeons
-= スロット3: ダンジョン
+= スロット 3: ダンジョン
 
 Slot 3: equipment and ammunition
-= スロット3: 装備と弾数
+= スロット 3: 装備と弾数
 
 Slot 3: masks
-= スロット3: お面
+= スロット 3: お面
 
 Slot 3: owl statues
-= スロット3: フクロウの像
+= スロット 3: フクロウの像
 
 Snowhead
 = スノーヘッド
@@ -34212,40 +34602,40 @@ Close the emulator first. Each save is the game's password; a changed save gets 
 = 先にエミュレーターを閉じてください。各セーブはゲームのパスワードです。変更したセーブは保存時に新しいパスワードになります。
 
 Slot 1: castles
-= スロット 1：城
+= スロット 1: 城
 
 Slot 1: character items
-= スロット 1：キャラクターのアイテム
+= スロット 1: キャラクターのアイテム
 
 Slot 1: characters
-= スロット 1：キャラクター
+= スロット 1: キャラクター
 
 Slot 1: key items
-= スロット 1：大事なもの
+= スロット 1: 大事なもの
 
 Slot 2: castles
-= スロット 2：城
+= スロット 2: 城
 
 Slot 2: character items
-= スロット 2：キャラクターのアイテム
+= スロット 2: キャラクターのアイテム
 
 Slot 2: characters
-= スロット 2：キャラクター
+= スロット 2: キャラクター
 
 Slot 2: key items
-= スロット 2：大事なもの
+= スロット 2: 大事なもの
 
 Slot 3: castles
-= スロット 3：城
+= スロット 3: 城
 
 Slot 3: character items
-= スロット 3：キャラクターのアイテム
+= スロット 3: キャラクターのアイテム
 
 Slot 3: characters
-= スロット 3：キャラクター
+= スロット 3: キャラクター
 
 Slot 3: key items
-= スロット 3：大事なもの
+= スロット 3: 大事なもの
 
 # src/game_ui/simple/hardpc_specs.rs (Outer Wilds, Hotline Miami)
 data.owsave in LocalLow\\Mobius Digital\\Outer Wilds\\SteamSaves\\<account> (plain JSON). The loop counters, marshmallows eaten, whether Hornfels has given you the launch codes, and the Eye of the Universe warp. Ship log entries and signals are in the Tree.
@@ -34455,22 +34845,22 @@ Shack Pack
 = 小屋リュック
 
 Slot 1: high scores
-= スロット1：ハイスコア
+= スロット 1: ハイスコア
 
 Slot 1: playtime (seconds)
-= スロット1：プレイ時間（秒）
+= スロット 1: プレイ時間（秒）
 
 Slot 2: high scores
-= スロット2：ハイスコア
+= スロット 2: ハイスコア
 
 Slot 2: playtime (seconds)
-= スロット2：プレイ時間（秒）
+= スロット 2: プレイ時間（秒）
 
 Slot 3: high scores
-= スロット3：ハイスコア
+= スロット 3: ハイスコア
 
 Slot 3: playtime (seconds)
-= スロット3：プレイ時間（秒）
+= スロット 3: プレイ時間（秒）
 
 Snooze Pack
 = おやすみリュック
@@ -34795,49 +35185,49 @@ Slam
 = ヒップドロップ
 
 Slot 1: Chunky Kong
-= スロット1：チャンキーコング
+= スロット 1: チャンキーコング
 
 Slot 1: Diddy Kong
-= スロット1：ディディーコング
+= スロット 1: ディディーコング
 
 Slot 1: Donkey Kong
-= スロット1：ドンキーコング
+= スロット 1: ドンキーコング
 
 Slot 1: Lanky Kong
-= スロット1：ランキーコング
+= スロット 1: ランキーコング
 
 Slot 1: Tiny Kong
-= スロット1：タイニーコング
+= スロット 1: タイニーコング
 
 Slot 2: Chunky Kong
-= スロット2：チャンキーコング
+= スロット 2: チャンキーコング
 
 Slot 2: Diddy Kong
-= スロット2：ディディーコング
+= スロット 2: ディディーコング
 
 Slot 2: Donkey Kong
-= スロット2：ドンキーコング
+= スロット 2: ドンキーコング
 
 Slot 2: Lanky Kong
-= スロット2：ランキーコング
+= スロット 2: ランキーコング
 
 Slot 2: Tiny Kong
-= スロット2：タイニーコング
+= スロット 2: タイニーコング
 
 Slot 3: Chunky Kong
-= スロット3：チャンキーコング
+= スロット 3: チャンキーコング
 
 Slot 3: Diddy Kong
-= スロット3：ディディーコング
+= スロット 3: ディディーコング
 
 Slot 3: Donkey Kong
-= スロット3：ドンキーコング
+= スロット 3: ドンキーコング
 
 Slot 3: Lanky Kong
-= スロット3：ランキーコング
+= スロット 3: ランキーコング
 
 Slot 3: Tiny Kong
-= スロット3：タイニーコング
+= スロット 3: タイニーコング
 
 Sniper
 = スナイパースコープ
@@ -35806,9 +36196,6 @@ Game screen: credits, Praxis kits, crafting parts and ammo stacks; experience is
 Game screen: credits, days, every licence test medal and the result of every league, special event and spot race. Garage cars: colour and dirtiness can be changed. Tuning parts are not edited yet
 = ゲーム画面: クレジット、日数、すべてのライセンステストのメダル、すべてのリーグ、スペシャルイベント、スポットレースの結果。ガレージの車：色と汚れを変更できます。チューニングパーツはまだ編集できません
 
-Game screen: credits, experience and tournament fame from career.cres (the block-compressed file is unpacked, edited and packed again with fresh checksums). The garage and parts files open as hex
-= ゲーム画面: career.cres のクレジット、経験値、トーナメントの名声 (ブロック圧縮されたファイルは展開、編集し、新しいチェックサムとともに再び圧縮します)。ガレージとパーツのファイルは 16 進で開きます
-
 Game screen: credits, level, experience and device upgrade tokens, and the crafting resources by name. The packed save is unpacked and packed again for you; ships and items are in the Tree
 = ゲーム画面: クレジット、レベル、経験値、デバイス強化トークン、および名前付きのクラフト資源。圧縮されたセーブは自動で展開し、再び圧縮します。船とアイテムはツリーにあります
 
@@ -35820,9 +36207,6 @@ Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP 
 
 Game screen: credits, the profit quota and what is paid towards it, quotas passed, the deadline, the current moon, ship upgrades in storage and the run's statistics (LCSaveFile1 to 3); your experience and rank (LCGeneralSaveData). Decrypted and encrypted again on save
 = ゲーム画面: クレジット、利益ノルマとその支払済み額、達成したノルマ数、期限、現在の月、保管中の船のアップグレード、ランの統計 (LCSaveFile1〜3)、経験値とランク (LCGeneralSaveData)。復号して開き、保存時に再び暗号化します
-
-Game screen: currency, coins, account level and the class perk levels. The progression file is unpacked (its key comes from the file name) and packed again on save
-= ゲーム画面: 通貨、コイン、アカウントレベル、クラスパークのレベル。進行ファイルは展開し (キーはファイル名から生成)、保存時に再び圧縮します
 
 Game screen: difficulty, experience, player level and the upgrades bought for Batman and Catwoman; the LZO-packed save is unpacked and packed again. Saves of a brand-new game have no experience yet and are not opened
 = ゲーム画面: 難易度、経験値、プレイヤーレベル、Batman と Catwoman のために購入したアップグレード。LZO 圧縮されたセーブは展開し、再び圧縮します。新規ゲームのセーブはまだ経験値がないため開けません
@@ -36054,9 +36438,6 @@ Game screen: health, oxygen, food and water with their maximums, the player inve
 
 Game screen: health, resin, and pistol, shotgun and rapidfire ammo in the backpack, changed in place; the weapons Alyx has are listed. The Load menu keeps showing the old numbers until the game saves again.
 = ゲーム画面: 体力、レジン、バックパック内のピストル、ショットガン、ラピッドファイアの弾薬。その場で変更します。Alyx が持っている武器が一覧表示されます。ロードメニューは、ゲームが再びセーブするまで古い数値を表示し続けます。
-
-Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels and every stack in the bag (money is the Coin item)
-= ゲーム画面: 体力、スタミナ、食料と水、評判、税金、テクノロジーポイント、スキルレベル、バッグ内のすべてのスタック (所持金は Coin アイテム)
 
 Game screen: hearts, hearts offered to Palutena and Viridi, and the play statistics
 = ゲーム画面: ハート、パルテナとヴィリディに捧げたハート、プレイ統計
@@ -36310,9 +36691,6 @@ Game screen: the account balance, total money earned and orders finished. Large 
 Game screen: the bank balance, play time, the main prison settings and every bureaucracy research item (with a Finish all research button), changed in place in the (often very large) text save
 = ゲーム画面: 銀行残高、プレイ時間、刑務所の主な設定、すべての官僚研究項目 (「すべての研究を完了」ボタン付き)。(非常に大きいことが多い) テキスト形式のセーブ内でその場で変更します
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav). Plain Unreal GVAS; the other files (roster, unlock tags) open for Tree editing
-= ゲーム画面: 各ミッションのベスト評価、ベストタイム、クリア回数 (LevelStats.sav)。プレーンな Unreal GVAS です。その他のファイル (ロスター、アンロックタグ) はツリー編集で開きます
-
 Game screen: the budget, ingredient points, restaurant level, rating, seats and city map points
 = ゲーム画面: 予算、食材ポイント、レストランのレベル、評価、座席数、街のマップポイント
 
@@ -36354,12 +36732,6 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you
 = ゲーム画面: パーティのレベルと経験値、ゴールド、死亡回数。長さ前置の JSON は自動で展開し、再び圧縮します
-
-Game screen: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
-= ゲーム画面: SAVEGAME.sav のプレイヤーとパーティメンバー (能力値、スキル、HP とフォースポイント、XP) およびパーティが所持している各アイテムの数、GLOBALVARS.res のすべてのストーリー変数 (グローバルのフラグと数値: 選択とクエストの段階。ゲーム自身の名前で表示)、PARTYTABLE.res のクレジット、パーティ XP、(KOTOR II では) 影響力、コンポーネント、化学物質。
-
-Game screen: the player's and the station's money, popularity and station level. Plain Unreal GVAS
-= ゲーム画面: プレイヤーとステーションの所持金、人気、ステーションレベル。プレーンな Unreal GVAS です
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
 = ゲーム画面: プレイヤーのクレジット。セーブが保持する 3 か所 (情報行、プレイヤー勢力の口座、統計) すべてに書き込みます。その他はすべて XML ツリーにあります。.xml.gz を直接開き、再び圧縮します。
@@ -36417,9 +36789,6 @@ Game screen: which campaign missions are marked complete
 
 Game screen: wrenches, wrenches spent, difficulty, class, player level and the run statistics. Plain Unreal GVAS
 = ゲーム画面: レンチ、使用済みのレンチ、難易度、クラス、プレイヤーレベル、ランの統計。プレーンな Unreal GVAS です
-
-Game screen: your PMC's level, experience, skills, trader standing, health and the roubles, dollars and euros stacks in the stash. The profile is a plain JSON file
-= ゲーム画面: PMC のレベル、経験値、スキル、トレーダーとの評価、体力、保管庫内のルーブル、ドル、ユーロのスタック。プロフィールはプレーンな JSON ファイルです
 
 Game screen: your company's coins (the load screen's total is kept equal) and the rest of its storage by GUID; the save archive and its game data are unpacked and packed again
 = ゲーム画面: 会社のコイン (ロード画面の合計も同じ値に保たれます) と、GUID で示されるその他のストレージ。セーブアーカイブとそのゲームデータは展開し、再び圧縮します
@@ -41350,7 +41719,7 @@ Slot 1: Quantities
 = スロット 1: 所持数
 
 Slot 1: Light springs
-= スロット1: 光の泉
+= スロット 1: 光の泉
 
 Slot 2: Equipment
 = スロット 2: 装備
@@ -41359,7 +41728,7 @@ Slot 2: Quantities
 = スロット 2: 所持数
 
 Slot 2: Light springs
-= スロット2: 光の泉
+= スロット 2: 光の泉
 
 Slot 3: Equipment
 = スロット 3: 装備
@@ -41368,7 +41737,7 @@ Slot 3: Quantities
 = スロット 3: 所持数
 
 Slot 3: Light springs
-= スロット3: 光の泉
+= スロット 3: 光の泉
 
 Death count
 = 死亡回数
@@ -41755,202 +42124,202 @@ Slot 3: Luigi: Center of the Universe
 = スロット 3: ルイージ: Center of the Universe
 
 Slot 4: Mario: General
-= スロット4: マリオ: 全般
+= スロット 4: マリオ: 全般
 
 Slot 4: Mario: Hungry Lumas
-= スロット4: マリオ: はらぺこチコ
+= スロット 4: マリオ: はらぺこチコ
 
 Slot 4: Mario: Gate
-= スロット4: マリオ: Gate
+= スロット 4: マリオ: Gate
 
 Slot 4: Mario: Terrace
-= スロット4: マリオ: Terrace
+= スロット 4: マリオ: Terrace
 
 Slot 4: Mario: Fountain
-= スロット4: マリオ: Fountain
+= スロット 4: マリオ: Fountain
 
 Slot 4: Mario: Kitchen
-= スロット4: マリオ: Kitchen
+= スロット 4: マリオ: Kitchen
 
 Slot 4: Mario: Bedroom
-= スロット4: マリオ: Bedroom
+= スロット 4: マリオ: Bedroom
 
 Slot 4: Mario: Engine Room
-= スロット4: マリオ: Engine Room
+= スロット 4: マリオ: Engine Room
 
 Slot 4: Mario: Garden
-= スロット4: マリオ: Garden
+= スロット 4: マリオ: Garden
 
 Slot 4: Mario: Planet of Trials
-= スロット4: マリオ: Planet of Trials
+= スロット 4: マリオ: Planet of Trials
 
 Slot 4: Mario: Center of the Universe
-= スロット4: マリオ: Center of the Universe
+= スロット 4: マリオ: Center of the Universe
 
 Slot 4: Luigi: General
-= スロット4: ルイージ: 全般
+= スロット 4: ルイージ: 全般
 
 Slot 4: Luigi: Hungry Lumas
-= スロット4: ルイージ: はらぺこチコ
+= スロット 4: ルイージ: はらぺこチコ
 
 Slot 4: Luigi: Gate
-= スロット4: ルイージ: Gate
+= スロット 4: ルイージ: Gate
 
 Slot 4: Luigi: Terrace
-= スロット4: ルイージ: Terrace
+= スロット 4: ルイージ: Terrace
 
 Slot 4: Luigi: Fountain
-= スロット4: ルイージ: Fountain
+= スロット 4: ルイージ: Fountain
 
 Slot 4: Luigi: Kitchen
-= スロット4: ルイージ: Kitchen
+= スロット 4: ルイージ: Kitchen
 
 Slot 4: Luigi: Bedroom
-= スロット4: ルイージ: Bedroom
+= スロット 4: ルイージ: Bedroom
 
 Slot 4: Luigi: Engine Room
-= スロット4: ルイージ: Engine Room
+= スロット 4: ルイージ: Engine Room
 
 Slot 4: Luigi: Garden
-= スロット4: ルイージ: Garden
+= スロット 4: ルイージ: Garden
 
 Slot 4: Luigi: Planet of Trials
-= スロット4: ルイージ: Planet of Trials
+= スロット 4: ルイージ: Planet of Trials
 
 Slot 4: Luigi: Center of the Universe
-= スロット4: ルイージ: Center of the Universe
+= スロット 4: ルイージ: Center of the Universe
 
 Slot 5: Mario: General
-= スロット5: マリオ: 全般
+= スロット 5: マリオ: 全般
 
 Slot 5: Mario: Hungry Lumas
-= スロット5: マリオ: はらぺこチコ
+= スロット 5: マリオ: はらぺこチコ
 
 Slot 5: Mario: Gate
-= スロット5: マリオ: Gate
+= スロット 5: マリオ: Gate
 
 Slot 5: Mario: Terrace
-= スロット5: マリオ: Terrace
+= スロット 5: マリオ: Terrace
 
 Slot 5: Mario: Fountain
-= スロット5: マリオ: Fountain
+= スロット 5: マリオ: Fountain
 
 Slot 5: Mario: Kitchen
-= スロット5: マリオ: Kitchen
+= スロット 5: マリオ: Kitchen
 
 Slot 5: Mario: Bedroom
-= スロット5: マリオ: Bedroom
+= スロット 5: マリオ: Bedroom
 
 Slot 5: Mario: Engine Room
-= スロット5: マリオ: Engine Room
+= スロット 5: マリオ: Engine Room
 
 Slot 5: Mario: Garden
-= スロット5: マリオ: Garden
+= スロット 5: マリオ: Garden
 
 Slot 5: Mario: Planet of Trials
-= スロット5: マリオ: Planet of Trials
+= スロット 5: マリオ: Planet of Trials
 
 Slot 5: Mario: Center of the Universe
-= スロット5: マリオ: Center of the Universe
+= スロット 5: マリオ: Center of the Universe
 
 Slot 5: Luigi: General
-= スロット5: ルイージ: 全般
+= スロット 5: ルイージ: 全般
 
 Slot 5: Luigi: Hungry Lumas
-= スロット5: ルイージ: はらぺこチコ
+= スロット 5: ルイージ: はらぺこチコ
 
 Slot 5: Luigi: Gate
-= スロット5: ルイージ: Gate
+= スロット 5: ルイージ: Gate
 
 Slot 5: Luigi: Terrace
-= スロット5: ルイージ: Terrace
+= スロット 5: ルイージ: Terrace
 
 Slot 5: Luigi: Fountain
-= スロット5: ルイージ: Fountain
+= スロット 5: ルイージ: Fountain
 
 Slot 5: Luigi: Kitchen
-= スロット5: ルイージ: Kitchen
+= スロット 5: ルイージ: Kitchen
 
 Slot 5: Luigi: Bedroom
-= スロット5: ルイージ: Bedroom
+= スロット 5: ルイージ: Bedroom
 
 Slot 5: Luigi: Engine Room
-= スロット5: ルイージ: Engine Room
+= スロット 5: ルイージ: Engine Room
 
 Slot 5: Luigi: Garden
-= スロット5: ルイージ: Garden
+= スロット 5: ルイージ: Garden
 
 Slot 5: Luigi: Planet of Trials
-= スロット5: ルイージ: Planet of Trials
+= スロット 5: ルイージ: Planet of Trials
 
 Slot 5: Luigi: Center of the Universe
-= スロット5: ルイージ: Center of the Universe
+= スロット 5: ルイージ: Center of the Universe
 
 Slot 6: Mario: General
-= スロット6: マリオ: 全般
+= スロット 6: マリオ: 全般
 
 Slot 6: Mario: Hungry Lumas
-= スロット6: マリオ: はらぺこチコ
+= スロット 6: マリオ: はらぺこチコ
 
 Slot 6: Mario: Gate
-= スロット6: マリオ: Gate
+= スロット 6: マリオ: Gate
 
 Slot 6: Mario: Terrace
-= スロット6: マリオ: Terrace
+= スロット 6: マリオ: Terrace
 
 Slot 6: Mario: Fountain
-= スロット6: マリオ: Fountain
+= スロット 6: マリオ: Fountain
 
 Slot 6: Mario: Kitchen
-= スロット6: マリオ: Kitchen
+= スロット 6: マリオ: Kitchen
 
 Slot 6: Mario: Bedroom
-= スロット6: マリオ: Bedroom
+= スロット 6: マリオ: Bedroom
 
 Slot 6: Mario: Engine Room
-= スロット6: マリオ: Engine Room
+= スロット 6: マリオ: Engine Room
 
 Slot 6: Mario: Garden
-= スロット6: マリオ: Garden
+= スロット 6: マリオ: Garden
 
 Slot 6: Mario: Planet of Trials
-= スロット6: マリオ: Planet of Trials
+= スロット 6: マリオ: Planet of Trials
 
 Slot 6: Mario: Center of the Universe
-= スロット6: マリオ: Center of the Universe
+= スロット 6: マリオ: Center of the Universe
 
 Slot 6: Luigi: General
-= スロット6: ルイージ: 全般
+= スロット 6: ルイージ: 全般
 
 Slot 6: Luigi: Hungry Lumas
-= スロット6: ルイージ: はらぺこチコ
+= スロット 6: ルイージ: はらぺこチコ
 
 Slot 6: Luigi: Gate
-= スロット6: ルイージ: Gate
+= スロット 6: ルイージ: Gate
 
 Slot 6: Luigi: Terrace
-= スロット6: ルイージ: Terrace
+= スロット 6: ルイージ: Terrace
 
 Slot 6: Luigi: Fountain
-= スロット6: ルイージ: Fountain
+= スロット 6: ルイージ: Fountain
 
 Slot 6: Luigi: Kitchen
-= スロット6: ルイージ: Kitchen
+= スロット 6: ルイージ: Kitchen
 
 Slot 6: Luigi: Bedroom
-= スロット6: ルイージ: Bedroom
+= スロット 6: ルイージ: Bedroom
 
 Slot 6: Luigi: Engine Room
-= スロット6: ルイージ: Engine Room
+= スロット 6: ルイージ: Engine Room
 
 Slot 6: Luigi: Garden
-= スロット6: ルイージ: Garden
+= スロット 6: ルイージ: Garden
 
 Slot 6: Luigi: Planet of Trials
-= スロット6: ルイージ: Planet of Trials
+= スロット 6: ルイージ: Planet of Trials
 
 Slot 6: Luigi: Center of the Universe
-= スロット6: ルイージ: Center of the Universe
+= スロット 6: ルイージ: Center of the Universe
 
 Slot 1: Hungry Lumas
 = スロット 1: はらぺこチコ
@@ -52294,13 +52663,13 @@ Ship weapons
 = 船の武器
 
 Slot 1: Player 2
-= スロット1：プレイヤー2
+= スロット 1: プレイヤー2
 
 Slot 2: Player 2
-= スロット2：プレイヤー2
+= スロット 2: プレイヤー2
 
 Slot 3: Player 2
-= スロット3：プレイヤー2
+= スロット 3: プレイヤー2
 
 Sonic
 = ソニック
@@ -52477,13 +52846,13 @@ Yoshi
 = ヨッシー
 
 Slot 1: items and magic
-= スロット1：アイテムと魔法
+= スロット 1: アイテムと魔法
 
 Slot 2: items and magic
-= スロット2：アイテムと魔法
+= スロット 2: アイテムと魔法
 
 Slot 3: items and magic
-= スロット3：アイテムと魔法
+= スロット 3: アイテムと魔法
 
 The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
 = エミュレーターのセーブフォルダー：BlastEmはゲームごとのフォルダー、Kega FusionはROMと同じ場所またはバッテリーRAM用のフォルダー、RetroArchは saves\ に保存します
@@ -57524,7 +57893,7 @@ Slab
 = Slab
 
 Slot 5: party
-= スロット5：パーティー
+= スロット 5: パーティー
 
 Soft
 = Soft
@@ -57611,34 +57980,34 @@ A decrypted save.dat. Kisuke and Momohime each have a column for every slot in u
 = 復号済みの save.dat です。使用中のスロットごとに鬼助と百姫の列があります。経験値はレベルに合わせて変わります。
 
 Slot 1: Kisuke
-= スロット1: 鬼助
+= スロット 1: 鬼助
 
 Slot 1: Momohime
-= スロット1: 百姫
+= スロット 1: 百姫
 
 Slot 2: Kisuke
-= スロット2: 鬼助
+= スロット 2: 鬼助
 
 Slot 2: Momohime
-= スロット2: 百姫
+= スロット 2: 百姫
 
 Slot 3: Kisuke
-= スロット3: 鬼助
+= スロット 3: 鬼助
 
 Slot 3: Momohime
-= スロット3: 百姫
+= スロット 3: 百姫
 
 Slot 4: Kisuke
-= スロット4: 鬼助
+= スロット 4: 鬼助
 
 Slot 4: Momohime
-= スロット4: 百姫
+= スロット 4: 百姫
 
 Slot 5: Kisuke
-= スロット5: 鬼助
+= スロット 5: 鬼助
 
 Slot 5: Momohime
-= スロット5: 百姫
+= スロット 5: 百姫
 
 Progress and the Chao garden are two files, and both open here. Times are in hundredths of a second: 6000 is one minute.
 = 進行状況とチャオガーデンは別々のファイルで、どちらもここで開けます。タイムは1/100秒単位で、6000が1分です。

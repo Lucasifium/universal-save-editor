@@ -2923,6 +2923,414 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Hak etwas an und speichere; Lunais hat es ab dann. Aufgeführt ist nur, was dir noch fehlt, und ein Zauber oder Ring braucht zuerst seinen Orb. Gegenstände und Ausrüstung beginnen mit einem Stück. Schlüsselkarten und Storygegenstände fehlen hier.
 
+# src/game_ui/kotor.rs
+
+Game screen: the player and party members (attributes, skills, feats, Force powers, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
+= Spielansicht: der Spieler und die Gruppenmitglieder (Attribute, Fertigkeiten, Talente, Machtkräfte, HP und Machtpunkte, XP) und wie viele von jedem Gegenstand die Gruppe trägt, aus SAVEGAME.sav; jede Story-Variable (die globalen Flags und Zahlen: Entscheidungen und Queststufen, mit den eigenen Namen des Spiels) aus GLOBALVARS.res; Credits, Gruppen-XP und (KOTOR II) Einfluss, Komponenten und Chemikalien aus PARTYTABLE.res.
+
+How many of each item is in the stack. The game may cut a stack back to what the item allows; items can't be added or removed here.
+= Wie viele von jedem Gegenstand im Stapel sind. Das Spiel kürzt einen Stapel ggf. auf das Erlaubte; Gegenstände können hier nicht hinzugefügt oder entfernt werden.
+
+Feats meant for another class or for droids can be ticked too, but may do nothing.
+= Talente, die für eine andere Klasse oder für Droiden gedacht sind, lassen sich ebenfalls ankreuzen, bewirken aber vielleicht nichts.
+
+Learn every Force power
+= Alle Machtkräfte lernen
+
+Lightsaber forms and powers that belong to certain characters stay as they are.
+= Lichtschwertformen und Kräfte, die bestimmten Figuren gehören, bleiben unverändert.
+
+# src/game_ui/wwz.rs
+
+Brings every class to level 30 with all of its skills.
+= Bringt jede Klasse mit allen Fähigkeiten auf Stufe 30.
+
+Brings every weapon to its highest level and buys all of its upgrades. Skins stay as they are.
+= Bringt jede Waffe auf die höchste Stufe und kauft alle Verbesserungen. Skins bleiben unverändert.
+
+Class {0}
+= Klasse {0}
+
+Dronemaster
+= Drohnenmeister
+
+Exterminator
+= Vernichter
+
+Hellraiser
+= Höllenbote
+
+Medic
+= Sanitäter
+
+Slasher
+= Schlitzer
+
+Vanguard
+= Vorhut
+
+Game screen: currency, coins, account level, classes with their skills and prestige, weapons, outfits and rewards
+= Spielansicht: Währung, Münzen, Kontostufe, Klassen mit Fähigkeiten und Prestige, Waffen, Outfits und Belohnungen
+
+Icon frames
+= Symbolrahmen
+
+Jerusalem
+= Jerusalem
+
+Marseille
+= Marseille
+
+Moscow
+= Moskau
+
+New York
+= New York
+
+Tokyo
+= Tokio
+
+Max every class
+= Alle Klassen maximieren
+
+Max every weapon
+= Alle Waffen maximieren
+
+Pump-action shotgun
+= Vorderschaftrepetierflinte
+
+Sawed-off Benelli shotgun
+= Abgesägte Benelli-Schrotflinte
+
+Sawed-off double-barreled shotgun
+= Abgesägte Doppelflinte
+
+M79 grenade launcher
+= M79-Granatwerfer
+
+AR-10 sniper rifle
+= AR-10-Scharfschützengewehr
+
+Tier (0 to 4)
+= Rang (0 bis 4)
+
+Unlock every outfit and reward
+= Alle Outfits und Belohnungen freischalten
+
+Unlocks everything in the Unlocks list.
+= Schaltet alles in der Liste der Freischaltungen frei.
+
+Upgrades bought
+= Gekaufte Verbesserungen
+
+AK rifle
+= AK-Gewehr
+
+AR-15 rifle
+= AR-15-Gewehr
+
+ASh-12 rifle
+= ASh-12-Gewehr
+
+FAL rifle
+= FAL-Gewehr
+
+FAMAS rifle
+= FAMAS-Gewehr
+
+M16 rifle
+= M16-Gewehr
+
+Mini-14 rifle
+= Mini-14-Gewehr
+
+SCAR rifle
+= SCAR-Gewehr
+
+Tavor rifle
+= Tavor-Gewehr
+
+Glock pistol
+= Glock-Pistole
+
+M1911 pistol
+= M1911-Pistole
+
+Benelli shotgun
+= Benelli-Schrotflinte
+
+Saiga shotgun
+= Saiga-Schrotflinte
+
+CPW submachine gun
+= CPW-Maschinenpistole
+
+UMP submachine gun
+= UMP-Maschinenpistole
+
+Uzi submachine gun
+= Uzi-Maschinenpistole
+
+Vector submachine gun
+= Vector-Maschinenpistole
+
+user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots. Currency, classes, weapons, outfits and rewards. Keep the file's name, since the game reads it with that. In later versions the weapons are in user_firearms.dat beside it. Close the game first.
+= user_progression.dat aus %LOCALAPPDATA%\Saber\WWZ\client\storage\slots. Währung, Klassen, Waffen, Outfits und Belohnungen. Den Dateinamen nicht ändern, denn das Spiel braucht ihn zum Lesen. In späteren Versionen liegen die Waffen daneben in user_firearms.dat. Vorher das Spiel schließen.
+
+user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots: the level and experience of every weapon. Keep the file's name, since the game reads it with that. Close the game first.
+= user_firearms.dat, neben user_progression.dat in %LOCALAPPDATA%\Saber\WWZ\client\storage\slots: Stufe und Erfahrung jeder Waffe. Den Dateinamen nicht ändern, denn das Spiel braucht ihn zum Lesen. Vorher das Spiel schließen.
+
+# src/game_ui/wreckfest.rs and more
+
+A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Close the game first.
+= Eine Quicksave- oder Autosave-Datei: Bedürfnisse, Fertigkeiten, Tasche, Dorflager, Dorfbewohner, Rezepte und die Weltregeln. Geld ist der Gegenstand Coin in der Tasche. Schließen Sie vorher das Spiel.
+
+A save from %LOCALAPPDATA%\\Medieval_Dynasty\\Saved\\SaveGames, from version 2 of the game on. Every player's needs, skills and bag, the village storage, your villagers and the world rules. Coins are in the bag. Close the game first.
+= Ein Spielstand aus %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames ab Version 2 des Spiels. Bedürfnisse, Fertigkeiten und Tasche jedes Spielers, das Dorflager, Ihre Dorfbewohner und die Weltregeln. Münzen sind in der Tasche. Schließen Sie vorher das Spiel.
+
+Add missions and grades
+= Missionen und Bewertungen hinzufügen
+
+Air filtering unit
+= Luftfiltereinheit
+
+An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health, hideout and the stacks of roubles, dollars and euros in your stash.
+= Ein SPT-Profil (user/profiles/<id>.json), eine einfache JSON-Datei. Level und Erfahrung Ihres PMC, Fertigkeiten, Händler-Ansehen, Gesundheit, Versteck und die Stapel aus Rubel, Dollar und Euro in Ihrem Lager.
+
+Animal damage (times)
+= Tierschaden (Faktor)
+
+Animal health (times)
+= Tiergesundheit (Faktor)
+
+Armor wear (times)
+= Rüstungsverschleiß (Faktor)
+
+Bandit damage (times)
+= Banditenschaden (Faktor)
+
+Bitcoin farm
+= Bitcoin-Farm
+
+Booze generator
+= Schnapsbrennerei
+
+Brings every skill of your PMC to the elite level.
+= Bringt jede Fertigkeit Ihres PMC auf die Elite-Stufe.
+
+Build the whole hideout
+= Das ganze Versteck ausbauen
+
+Building limit (times)
+= Gebäudelimit (Faktor)
+
+Choose a color
+= Farbe wählen
+
+Counts every mission as completed with the best grade, which opens the gear and clothing it gives.
+= Zählt jede Mission als mit der besten Bewertung abgeschlossen und schaltet damit ihre Ausrüstung und Kleidung frei.
+
+Days per season
+= Tage pro Jahreszeit
+
+Dropped items don't spoil
+= Fallengelassene Gegenstände verderben nicht
+
+Dynasty reputation
+= Ansehen der Dynastie
+
+Factory paint
+= Werkslackierung
+
+Fast building
+= Schnelles Bauen
+
+Fast crafting
+= Schnelles Herstellen
+
+Food storage
+= Nahrungslager
+
+Food villagers need (times)
+= Nahrungsbedarf der Dorfbewohner (Faktor)
+
+Fuel in the tank
+= Kraftstoff im Tank
+
+Fuel tank size
+= Größe des Kraftstofftanks
+
+Game screen: credits, experience and tournament fame from career.cres, and the paint of every car from cars5.ccrs
+= Spielansicht: Credits, Erfahrung und Turnierruhm aus career.cres und die Lackierung jedes Autos aus cars5.ccrs
+
+Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels, the bag and the village storage by name (money is the Coin item), your villagers, recipes and the world rules
+= Spielansicht: Gesundheit, Ausdauer, Nahrung und Wasser, Ansehen, Steuer, die Technologiepunkte, die Fertigkeitsstufen, Tasche und Dorflager nach Namen (Geld ist der Gegenstand Coin), Ihre Dorfbewohner, Rezepte und die Weltregeln
+
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). The roster opens for Tree editing
+= Spielansicht: beste Wertung, Bestzeit und Abschlüsse jeder Mission (LevelStats.sav) sowie die Missionen und Bewertungen, die Belohnungen freischalten (MetaGameProfile.sav). Die Mannschaft öffnet sich zur Bearbeitung im Baum
+
+Game screen: the player's and the station's money, popularity, fuel, the station's levels, stock and decorations
+= Spielansicht: das Geld des Spielers und der Tankstelle, Beliebtheit, Kraftstoff, die Stufen der Tankstelle, Bestand und Dekorationen
+
+Game screen: your PMC's level, experience, skills, trader standing, health, hideout and the roubles, dollars and euros stacks in the stash
+= Spielansicht: Level, Erfahrung, Fertigkeiten, Händler-Ansehen, Gesundheit und Versteck Ihres PMC sowie die Stapel aus Rubel, Dollar und Euro im Lager
+
+GameSave_N.sav or AutoSaveN.sav from %LOCALAPPDATA%\\GSS2\\Saved\\SaveGames. Money, popularity, fuel, stock, decorations and the station's level. Close the game first.
+= GameSave_N.sav oder AutoSaveN.sav aus %LOCALAPPDATA%\GSS2\Saved\SaveGames. Geld, Beliebtheit, Kraftstoff, Bestand, Dekorationen und die Stufe der Tankstelle. Schließen Sie vorher das Spiel.
+
+Garage income
+= Werkstatteinnahmen
+
+Garage level
+= Werkstattstufe
+
+Generator
+= Stromaggregat
+
+Grades
+= Bewertungen
+
+Hall of fame
+= Ruhmeshalle
+
+Heating
+= Heizung
+
+Hideout
+= Versteck
+
+Illumination
+= Beleuchtung
+
+Intelligence center
+= Geheimdienstzentrum
+
+Lavatory
+= Waschraum
+
+Library
+= Bibliothek
+
+Lime
+= Limettengrün
+
+Magenta
+= Magentarot
+
+Medstation
+= Krankenstation
+
+MetaGameProfile.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames: the missions you have completed and the grades you earned on them, which open the gear and clothing rewards. Close the game first.
+= MetaGameProfile.sav aus %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames: die abgeschlossenen Missionen und die dabei erreichten Bewertungen, die Ausrüstung und Kleidung freischalten. Schließen Sie vorher das Spiel.
+
+Nutrition unit
+= Ernährungseinheit
+
+Opens every building and crafting recipe, whatever technology you have.
+= Öffnet jedes Bau- und Herstellungsrezept, egal wie weit Ihre Technologie ist.
+
+Own color
+= Eigene Farbe
+
+Paint
+= Lackierung
+
+Paint every car
+= Alle Autos lackieren
+
+Please every villager
+= Alle Dorfbewohner zufriedenstellen
+
+Reputation gain (times)
+= Ansehensgewinn (Faktor)
+
+Rest space
+= Ruhebereich
+
+Scav case
+= Scav-Koffer
+
+Sets every station except the stash to its highest level.
+= Setzt jede Station außer dem Lager auf ihre höchste Stufe.
+
+Sets the affection and mood of everyone in your village to 100.
+= Setzt Zuneigung und Stimmung aller in Ihrem Dorf auf 100.
+
+Shooting range
+= Schießstand
+
+Skill experience (times)
+= Fertigkeitserfahrung (Faktor)
+
+Sky blue
+= Himmelblau
+
+Solar power
+= Solarenergie
+
+Teal
+= Blaugrün
+
+Technology gain (times)
+= Technologiegewinn (Faktor)
+
+Tick a mission or a grade and save. Only what you don't have yet is listed, and the missions of the add-ons are left out.
+= Haken Sie eine Mission oder Bewertung an und speichern Sie. Aufgeführt ist nur, was Ihnen noch fehlt, ohne die Missionen der Erweiterungen.
+
+Tutorial completed
+= Tutorial abgeschlossen
+
+Unlimited carry weight
+= Unbegrenztes Traggewicht
+
+Unlimited food
+= Unbegrenzte Nahrung
+
+Unlimited health
+= Unbegrenzte Gesundheit
+
+Unlimited stamina
+= Unbegrenzte Ausdauer
+
+Unlimited water
+= Unbegrenztes Wasser
+
+Unlock every recipe
+= Alle Rezepte freischalten
+
+Unlock every reward
+= Alle Belohnungen freischalten
+
+Vents
+= Belüftung
+
+Village
+= Dorf
+
+Warehouse level
+= Lagerstufe
+
+Water collector
+= Wassersammler
+
+Water villagers need (times)
+= Wasserbedarf der Dorfbewohner (Faktor)
+
+Weapon wear (times)
+= Waffenverschleiß (Faktor)
+
+Wood villagers need (times)
+= Holzbedarf der Dorfbewohner (Faktor)
+
+Workbench
+= Werkbank
+
+career.cres from Steam\\userdata\\<account>\\228380\\local\\wreckfest, Documents\\My Games\\wreckfest or the GOG profile folder: credits, experience and tournament fame. Open cars5.ccrs beside it to paint your cars.
+= career.cres aus Steam\userdata\<account>\228380\local\wreckfest, Documents\My Games\wreckfest oder dem GOG-Profilordner: Credits, Erfahrung und Turnierruhm. Öffnen Sie cars5.ccrs daneben, um Ihre Autos zu lackieren.
+
+cars5.ccrs, beside career.cres in the game's profile folder. Give each car a color, or paint them all at once. Pick Factory paint to take a color off again. Close the game first.
+= cars5.ccrs, neben career.cres im Profilordner des Spiels. Geben Sie jedem Auto eine Farbe oder lackieren Sie alle auf einmal. Mit Werkslackierung nehmen Sie eine Farbe wieder weg. Schließen Sie vorher das Spiel.
+
 # src/game_ui/src/game_ui/worldbox.rs, ftl.rs
 
 Age of Ash
@@ -11694,7 +12102,7 @@ Growth
 = Wachstum
 
 HP
-= LP
+= HP
 
 Haste
 = Tempo
@@ -12485,9 +12893,6 @@ Wrenches spent
 Yellow orbs
 = Gelbe Orbs
 
-career.cres from Steam\\userdata\\<account>\\228380\\local\\wreckfest, Documents\\My Games\\wreckfest or the GOG profile folder: credits, experience and tournament fame. The cars file opens as hex.
-= career.cres aus Steam\userdata\<account>\228380\local\wreckfest, Documents\My Games\wreckfest oder dem GOG-Profilordner: Credits, Erfahrung und Turnierruhm. Die Fahrzeugdatei öffnet sich als Hex.
-
 dmc1.sav from Steam\\userdata\\<account>\\631510\\remote: orbs and play time of each used slot.
 = dmc1.sav aus Steam\userdata\<account>\631510\remote: Orbs und Spielzeit jedes benutzten Slots.
 
@@ -12499,9 +12904,6 @@ savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>: sk
 
 steamcampaign01.sav from %APPDATA%\\Glaiel Games\\Mewgenics\\<Steam id>\\saves (a SQLite database). The cats' own data is kept as it is.
 = steamcampaign01.sav aus %APPDATA%\Glaiel Games\Mewgenics\<Steam id>\saves (eine SQLite-Datenbank). Die Daten der Katzen selbst bleiben unverändert.
-
-user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots (unpacked with the key derived from the file name, and packed again).
-= user_progression.dat aus %LOCALAPPDATA%\Saber\WWZ\client\storage\slots (mit dem aus dem Dateinamen abgeleiteten Schlüssel entpackt und wieder gepackt).
 
 Days
 = Tage
@@ -12721,9 +13123,6 @@ A .prison save. The bank balance, the top-level settings and the bureaucracy res
 
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = Ein Profil von 2005 (PC oder PlayStation 2); der MD5 der Datei wird beim Speichern neu erstellt
-
-A Quicksave or Autosave file. Money is the Coin item in the bag; skill levels and the four technology point pools are below.
-= Eine Quicksave- oder Autosave-Datei. Geld ist der Gegenstand Coin im Beutel; Fertigkeitsstufen und die vier Technologiepunkte-Pools stehen darunter.
 
 A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for you). Name, gold, experience, play time, party members, and the item, weapon and armor ids. Layout from BenjaminUrquhart's DeltatravelerSaveEditor.
 = Eine SAVEn.sav (eine .NET-BinaryFormatter-Datei; sie wird für Sie entpackt und zurückgeschrieben). Name, Gold, Erfahrung, Spielzeit, Gruppenmitglieder sowie die IDs von Gegenständen, Waffen und Rüstungen. Aufbau aus BenjaminUrquharts DeltatravelerSaveEditor.
@@ -13105,9 +13504,6 @@ Expenses
 
 Station
 = Tankstelle
-
-GameSave_N.sav or AutoSaveN.sav from %LOCALAPPDATA%\\GSS2\\Saved\\SaveGames. Money, popularity and the station's level. Close the game first.
-= GameSave_N.sav oder AutoSaveN.sav aus %LOCALAPPDATA%\GSS2\Saved\SaveGames. Geld, Beliebtheit und Stufe der Tankstelle. Zuerst das Spiel schließen.
 
 Player's money
 = Geld des Spielers
@@ -18962,184 +19358,184 @@ Slot 1
 = Slot 1
 
 Slot 1: Bubblegloop Swamp jiggies
-= Slot 1: Jiggies in Bubblegloop Swamp
+= Speicherplatz 1: Jiggies in Bubblegloop Swamp
 
 Slot 1: Clanker's Cavern jiggies
-= Slot 1: Jiggies in Clanker's Cavern
+= Speicherplatz 1: Jiggies in Clanker's Cavern
 
 Slot 1: Click Clock Wood jiggies
-= Slot 1: Jiggies in Click Clock Wood
+= Speicherplatz 1: Jiggies in Click Clock Wood
 
 Slot 1: Freezeezy Peak jiggies
-= Slot 1: Jiggies in Freezeezy Peak
+= Speicherplatz 1: Jiggies in Freezeezy Peak
 
 Slot 1: Gobi's Valley jiggies
-= Slot 1: Jiggies in Gobi's Valley
+= Speicherplatz 1: Jiggies in Gobi's Valley
 
 Slot 1: Gruntilda's Lair jiggies
-= Slot 1: Jiggies in Gruntilda's Lair
+= Speicherplatz 1: Jiggies in Gruntilda's Lair
 
 Slot 1: Mad Monster Mansion jiggies
-= Slot 1: Jiggies in Mad Monster Mansion
+= Speicherplatz 1: Jiggies in Mad Monster Mansion
 
 Slot 1: Mumbo's Mountain jiggies
-= Slot 1: Jiggies in Mumbo's Mountain
+= Speicherplatz 1: Jiggies in Mumbo's Mountain
 
 Slot 1: Rusty Bucket Bay jiggies
-= Slot 1: Jiggies in Rusty Bucket Bay
+= Speicherplatz 1: Jiggies in Rusty Bucket Bay
 
 Slot 1: Treasure Trove Cove jiggies
-= Slot 1: Jiggies in Treasure Trove Cove
+= Speicherplatz 1: Jiggies in Treasure Trove Cove
 
 Slot 1: advanced moves
-= Slot 1: erweiterte Moves
+= Speicherplatz 1: erweiterte Moves
 
 Slot 1: basic moves
-= Slot 1: Grundmoves
+= Speicherplatz 1: Grundmoves
 
 Slot 1: cheats
-= Slot 1: Cheats
+= Speicherplatz 1: Cheats
 
 Slot 1: collectibles
-= Slot 1: Sammelobjekte
+= Speicherplatz 1: Sammelobjekte
 
 Slot 1: items
-= Slot 1: Gegenstände
+= Speicherplatz 1: Gegenstände
 
 Slot 1: mission times (seconds; 0 = not done)
-= Slot 1: Missionszeiten (Sekunden; 0 = nicht erledigt)
+= Speicherplatz 1: Missionszeiten (Sekunden; 0 = nicht erledigt)
 
 Slot 1: options
-= Slot 1: Optionen
+= Speicherplatz 1: Optionen
 
 Slot 1: weapons
-= Slot 1: Waffen
+= Speicherplatz 1: Waffen
 
 Slot 2
 = Slot 2
 
 Slot 2: Bubblegloop Swamp jiggies
-= Slot 2: Jiggies in Bubblegloop Swamp
+= Speicherplatz 2: Jiggies in Bubblegloop Swamp
 
 Slot 2: Clanker's Cavern jiggies
-= Slot 2: Jiggies in Clanker's Cavern
+= Speicherplatz 2: Jiggies in Clanker's Cavern
 
 Slot 2: Click Clock Wood jiggies
-= Slot 2: Jiggies in Click Clock Wood
+= Speicherplatz 2: Jiggies in Click Clock Wood
 
 Slot 2: Freezeezy Peak jiggies
-= Slot 2: Jiggies in Freezeezy Peak
+= Speicherplatz 2: Jiggies in Freezeezy Peak
 
 Slot 2: Gobi's Valley jiggies
-= Slot 2: Jiggies in Gobi's Valley
+= Speicherplatz 2: Jiggies in Gobi's Valley
 
 Slot 2: Gruntilda's Lair jiggies
-= Slot 2: Jiggies in Gruntilda's Lair
+= Speicherplatz 2: Jiggies in Gruntilda's Lair
 
 Slot 2: Mad Monster Mansion jiggies
-= Slot 2: Jiggies in Mad Monster Mansion
+= Speicherplatz 2: Jiggies in Mad Monster Mansion
 
 Slot 2: Mumbo's Mountain jiggies
-= Slot 2: Jiggies in Mumbo's Mountain
+= Speicherplatz 2: Jiggies in Mumbo's Mountain
 
 Slot 2: Rusty Bucket Bay jiggies
-= Slot 2: Jiggies in Rusty Bucket Bay
+= Speicherplatz 2: Jiggies in Rusty Bucket Bay
 
 Slot 2: Treasure Trove Cove jiggies
-= Slot 2: Jiggies in Treasure Trove Cove
+= Speicherplatz 2: Jiggies in Treasure Trove Cove
 
 Slot 2: advanced moves
-= Slot 2: erweiterte Moves
+= Speicherplatz 2: erweiterte Moves
 
 Slot 2: basic moves
-= Slot 2: Grundmoves
+= Speicherplatz 2: Grundmoves
 
 Slot 2: cheats
-= Slot 2: Cheats
+= Speicherplatz 2: Cheats
 
 Slot 2: collectibles
-= Slot 2: Sammelobjekte
+= Speicherplatz 2: Sammelobjekte
 
 Slot 2: items
-= Slot 2: Gegenstände
+= Speicherplatz 2: Gegenstände
 
 Slot 2: mission times (seconds; 0 = not done)
-= Slot 2: Missionszeiten (Sekunden; 0 = nicht erledigt)
+= Speicherplatz 2: Missionszeiten (Sekunden; 0 = nicht erledigt)
 
 Slot 2: options
-= Slot 2: Optionen
+= Speicherplatz 2: Optionen
 
 Slot 2: weapons
-= Slot 2: Waffen
+= Speicherplatz 2: Waffen
 
 Slot 3
 = Slot 3
 
 Slot 3: Bubblegloop Swamp jiggies
-= Slot 3: Jiggies in Bubblegloop Swamp
+= Speicherplatz 3: Jiggies in Bubblegloop Swamp
 
 Slot 3: Clanker's Cavern jiggies
-= Slot 3: Jiggies in Clanker's Cavern
+= Speicherplatz 3: Jiggies in Clanker's Cavern
 
 Slot 3: Click Clock Wood jiggies
-= Slot 3: Jiggies in Click Clock Wood
+= Speicherplatz 3: Jiggies in Click Clock Wood
 
 Slot 3: Freezeezy Peak jiggies
-= Slot 3: Jiggies in Freezeezy Peak
+= Speicherplatz 3: Jiggies in Freezeezy Peak
 
 Slot 3: Gobi's Valley jiggies
-= Slot 3: Jiggies in Gobi's Valley
+= Speicherplatz 3: Jiggies in Gobi's Valley
 
 Slot 3: Gruntilda's Lair jiggies
-= Slot 3: Jiggies in Gruntilda's Lair
+= Speicherplatz 3: Jiggies in Gruntilda's Lair
 
 Slot 3: Mad Monster Mansion jiggies
-= Slot 3: Jiggies in Mad Monster Mansion
+= Speicherplatz 3: Jiggies in Mad Monster Mansion
 
 Slot 3: Mumbo's Mountain jiggies
-= Slot 3: Jiggies in Mumbo's Mountain
+= Speicherplatz 3: Jiggies in Mumbo's Mountain
 
 Slot 3: Rusty Bucket Bay jiggies
-= Slot 3: Jiggies in Rusty Bucket Bay
+= Speicherplatz 3: Jiggies in Rusty Bucket Bay
 
 Slot 3: Treasure Trove Cove jiggies
-= Slot 3: Jiggies in Treasure Trove Cove
+= Speicherplatz 3: Jiggies in Treasure Trove Cove
 
 Slot 3: advanced moves
-= Slot 3: erweiterte Moves
+= Speicherplatz 3: erweiterte Moves
 
 Slot 3: basic moves
-= Slot 3: Grundmoves
+= Speicherplatz 3: Grundmoves
 
 Slot 3: cheats
-= Slot 3: Cheats
+= Speicherplatz 3: Cheats
 
 Slot 3: collectibles
-= Slot 3: Sammelobjekte
+= Speicherplatz 3: Sammelobjekte
 
 Slot 3: items
-= Slot 3: Gegenstände
+= Speicherplatz 3: Gegenstände
 
 Slot 3: mission times (seconds; 0 = not done)
-= Slot 3: Missionszeiten (Sekunden; 0 = nicht erledigt)
+= Speicherplatz 3: Missionszeiten (Sekunden; 0 = nicht erledigt)
 
 Slot 3: options
-= Slot 3: Optionen
+= Speicherplatz 3: Optionen
 
 Slot 3: weapons
-= Slot 3: Waffen
+= Speicherplatz 3: Waffen
 
 Slot 4
 = Slot 4
 
 Slot 4: cheats
-= Slot 4: Cheats
+= Speicherplatz 4: Cheats
 
 Slot 4: mission times (seconds; 0 = not done)
-= Slot 4: Missionszeiten (Sekunden; 0 = nicht erledigt)
+= Speicherplatz 4: Missionszeiten (Sekunden; 0 = nicht erledigt)
 
 Slot 4: options
-= Slot 4: Optionen
+= Speicherplatz 4: Optionen
 
 Slot 5
 = Slot 5
@@ -21276,31 +21672,31 @@ Vigor
 = Kraft
 
 Slot 1: party
-= Spielstand 1: Gruppe
+= Speicherplatz 1: Gruppe
 
 Slot 1: equipment
-= Spielstand 1: Ausrüstung
+= Speicherplatz 1: Ausrüstung
 
 Slot 1: inventory
-= Spielstand 1: Inventar
+= Speicherplatz 1: Inventar
 
 Slot 2: party
-= Spielstand 2: Gruppe
+= Speicherplatz 2: Gruppe
 
 Slot 2: equipment
-= Spielstand 2: Ausrüstung
+= Speicherplatz 2: Ausrüstung
 
 Slot 2: inventory
-= Spielstand 2: Inventar
+= Speicherplatz 2: Inventar
 
 Slot 3: party
-= Spielstand 3: Gruppe
+= Speicherplatz 3: Gruppe
 
 Slot 3: equipment
-= Spielstand 3: Ausrüstung
+= Speicherplatz 3: Ausrüstung
 
 Slot 3: inventory
-= Spielstand 3: Inventar
+= Speicherplatz 3: Inventar
 
 Destined One
 = Der Auserwählte
@@ -24898,19 +25294,19 @@ An emulator's 8 KiB .srm / .sav save. Per slot: money, each hero's level, experi
 = Ein 8-KiB-.srm-/.sav-Spielstand eines Emulators. Pro Slot: Geld sowie Stufe, Erfahrung, LP und MP jedes Helden und Stufe und Erfahrung jeder Waffe und jedes Geistes.
 
 Slot 1: weapon and spirit skills
-= Slot 1: Waffen- und Geisterfertigkeiten
+= Speicherplatz 1: Waffen- und Geisterfertigkeiten
 
 Slot 2: weapon and spirit skills
-= Slot 2: Waffen- und Geisterfertigkeiten
+= Speicherplatz 2: Waffen- und Geisterfertigkeiten
 
 Slot 3: weapon and spirit skills
-= Slot 3: Waffen- und Geisterfertigkeiten
+= Speicherplatz 3: Waffen- und Geisterfertigkeiten
 
 Slot 4: weapon and spirit skills
-= Slot 4: Waffen- und Geisterfertigkeiten
+= Speicherplatz 4: Waffen- und Geisterfertigkeiten
 
 Slot 4: party
-= Slot 4: Gruppe
+= Speicherplatz 4: Gruppe
 
 A PlayStation save (memory card, .mcs, .psx or .psv). The options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity.
 = Ein PlayStation-Spielstand (Memory Card, .mcs, .psx oder .psv). Die Optionen und freigeschalteten Enden sowie für jeden Speicherplatz der Datei Schwierigkeit, Gesundheit, Speicher- und Fortsetzungszähler, Schussstatistik und das ganze Inventar mit Gegenstand und Anzahl.
@@ -24976,61 +25372,61 @@ Unlocked endings
 = Freigeschaltete Enden
 
 Slot 1: general
-= Spielstand 1: Allgemein
+= Speicherplatz 1: Allgemein
 
 Slot 2: general
-= Spielstand 2: Allgemein
+= Speicherplatz 2: Allgemein
 
 Slot 3: general
-= Spielstand 3: Allgemein
+= Speicherplatz 3: Allgemein
 
 Slot 4: general
-= Spielstand 4: Allgemein
+= Speicherplatz 4: Allgemein
 
 Slot 4: inventory
-= Spielstand 4: Inventar
+= Speicherplatz 4: Inventar
 
 Slot 5: general
-= Spielstand 5: Allgemein
+= Speicherplatz 5: Allgemein
 
 Slot 5: inventory
-= Spielstand 5: Inventar
+= Speicherplatz 5: Inventar
 
 Slot 6: general
-= Spielstand 6: Allgemein
+= Speicherplatz 6: Allgemein
 
 Slot 6: inventory
-= Spielstand 6: Inventar
+= Speicherplatz 6: Inventar
 
 Slot 7: general
-= Spielstand 7: Allgemein
+= Speicherplatz 7: Allgemein
 
 Slot 7: inventory
-= Spielstand 7: Inventar
+= Speicherplatz 7: Inventar
 
 Slot 8: general
-= Spielstand 8: Allgemein
+= Speicherplatz 8: Allgemein
 
 Slot 8: inventory
-= Spielstand 8: Inventar
+= Speicherplatz 8: Inventar
 
 Slot 9: general
-= Spielstand 9: Allgemein
+= Speicherplatz 9: Allgemein
 
 Slot 9: inventory
-= Spielstand 9: Inventar
+= Speicherplatz 9: Inventar
 
 Slot 10: general
-= Spielstand 10: Allgemein
+= Speicherplatz 10: Allgemein
 
 Slot 10: inventory
-= Spielstand 10: Inventar
+= Speicherplatz 10: Inventar
 
 Slot 11: general
-= Spielstand 11: Allgemein
+= Speicherplatz 11: Allgemein
 
 Slot 11: inventory
-= Spielstand 11: Inventar
+= Speicherplatz 11: Inventar
 
 # src/game_ui/simple/specs_more.rs
 
@@ -25515,9 +25911,6 @@ Max consumables ({0} each)
 
 Objective: {0}
 = Ziel: {0}
-
-Party inventory ({0} kinds)
-= Gruppeninventar ({0} Arten)
 
 Rank 0 means not taken; most perks have one rank, a few two or three. A perk that gives a one-off gain when picked (Gain Strength, Lifegiver, the skill-point perks) doesn't give it when set here, so raise that number yourself.
 = Rang 0 bedeutet nicht gewählt; die meisten Perks haben einen Rang, einige zwei oder drei. Ein Perk, der beim Wählen einen einmaligen Bonus gibt (Gain Strength, Lifegiver, die Fertigkeitspunkt-Perks), gibt ihn nicht, wenn er hier gesetzt wird – erhöhe diesen Wert also selbst.
@@ -31484,34 +31877,34 @@ Shared skill points
 = Gemeinsame Fertigkeitspunkte
 
 Slot 1: materials
-= Spielstand 1: Materialien
+= Speicherplatz 1: Materialien
 
 Slot 2: materials
-= Spielstand 2: Materialien
+= Speicherplatz 2: Materialien
 
 Slot 3: materials
-= Spielstand 3: Materialien
+= Speicherplatz 3: Materialien
 
 Slot 4: materials
-= Spielstand 4: Materialien
+= Speicherplatz 4: Materialien
 
 Slot 5: materials
-= Spielstand 5: Materialien
+= Speicherplatz 5: Materialien
 
 Slot 6: materials
-= Spielstand 6: Materialien
+= Speicherplatz 6: Materialien
 
 Slot 7: materials
-= Spielstand 7: Materialien
+= Speicherplatz 7: Materialien
 
 Slot 8: materials
-= Spielstand 8: Materialien
+= Speicherplatz 8: Materialien
 
 Slot 9
 = Slot 9
 
 Slot 9: materials
-= Spielstand 9: Materialien
+= Speicherplatz 9: Materialien
 
 Stock EXP
 = EXP-Vorrat
@@ -31562,9 +31955,6 @@ Times cheated
 
 Times wasted
 = Mal gestorben
-
-An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health and the stacks of roubles, dollars and euros in your stash.
-= Ein SPT-Profil (user/profiles/<id>.json), eine einfache JSON-Datei. Stufe und Erfahrung deines PMC, Fertigkeiten, Händleransehen, Gesundheit und die Stapel an Rubel, Dollar und Euro in deinem Versteck.
 
 Currency stacks
 = Währungsstapel
@@ -33880,49 +34270,49 @@ Romani's Mask
 = Romanis Maske
 
 Slot 1: boss remains and songs
-= Slot 1: Überreste der Bosse und Lieder
+= Speicherplatz 1: Überreste der Bosse und Lieder
 
 Slot 1: dungeons
-= Slot 1: Tempel
+= Speicherplatz 1: Tempel
 
 Slot 1: equipment and ammunition
-= Slot 1: Ausrüstung und Munition
+= Speicherplatz 1: Ausrüstung und Munition
 
 Slot 1: masks
-= Slot 1: Masken
+= Speicherplatz 1: Masken
 
 Slot 1: owl statues
-= Slot 1: Eulenstatuen
+= Speicherplatz 1: Eulenstatuen
 
 Slot 2: boss remains and songs
-= Slot 2: Überreste der Bosse und Lieder
+= Speicherplatz 2: Überreste der Bosse und Lieder
 
 Slot 2: dungeons
-= Slot 2: Tempel
+= Speicherplatz 2: Tempel
 
 Slot 2: equipment and ammunition
-= Slot 2: Ausrüstung und Munition
+= Speicherplatz 2: Ausrüstung und Munition
 
 Slot 2: masks
-= Slot 2: Masken
+= Speicherplatz 2: Masken
 
 Slot 2: owl statues
-= Slot 2: Eulenstatuen
+= Speicherplatz 2: Eulenstatuen
 
 Slot 3: boss remains and songs
-= Slot 3: Überreste der Bosse und Lieder
+= Speicherplatz 3: Überreste der Bosse und Lieder
 
 Slot 3: dungeons
-= Slot 3: Tempel
+= Speicherplatz 3: Tempel
 
 Slot 3: equipment and ammunition
-= Slot 3: Ausrüstung und Munition
+= Speicherplatz 3: Ausrüstung und Munition
 
 Slot 3: masks
-= Slot 3: Masken
+= Speicherplatz 3: Masken
 
 Slot 3: owl statues
-= Slot 3: Eulenstatuen
+= Speicherplatz 3: Eulenstatuen
 
 Snowhead
 = Pic des Hiver
@@ -34212,40 +34602,40 @@ Close the emulator first. Each save is the game's password; a changed save gets 
 = Schließe zuerst den Emulator. Jeder Spielstand ist das Passwort des Spiels; ein geänderter Spielstand erhält beim Speichern ein neues Passwort.
 
 Slot 1: castles
-= Spielstand 1: Burgen
+= Speicherplatz 1: Burgen
 
 Slot 1: character items
-= Spielstand 1: Gegenstände der Figuren
+= Speicherplatz 1: Gegenstände der Figuren
 
 Slot 1: characters
-= Spielstand 1: Figuren
+= Speicherplatz 1: Figuren
 
 Slot 1: key items
-= Spielstand 1: Schlüsselgegenstände
+= Speicherplatz 1: Schlüsselgegenstände
 
 Slot 2: castles
-= Spielstand 2: Burgen
+= Speicherplatz 2: Burgen
 
 Slot 2: character items
-= Spielstand 2: Gegenstände der Figuren
+= Speicherplatz 2: Gegenstände der Figuren
 
 Slot 2: characters
-= Spielstand 2: Figuren
+= Speicherplatz 2: Figuren
 
 Slot 2: key items
-= Spielstand 2: Schlüsselgegenstände
+= Speicherplatz 2: Schlüsselgegenstände
 
 Slot 3: castles
-= Spielstand 3: Burgen
+= Speicherplatz 3: Burgen
 
 Slot 3: character items
-= Spielstand 3: Gegenstände der Figuren
+= Speicherplatz 3: Gegenstände der Figuren
 
 Slot 3: characters
-= Spielstand 3: Figuren
+= Speicherplatz 3: Figuren
 
 Slot 3: key items
-= Spielstand 3: Schlüsselgegenstände
+= Speicherplatz 3: Schlüsselgegenstände
 
 # src/game_ui/simple/hardpc_specs.rs (Outer Wilds, Hotline Miami)
 data.owsave in LocalLow\\Mobius Digital\\Outer Wilds\\SteamSaves\\<account> (plain JSON). The loop counters, marshmallows eaten, whether Hornfels has given you the launch codes, and the Eye of the Universe warp. Ship log entries and signals are in the Tree.
@@ -34455,22 +34845,22 @@ Shack Pack
 = Hüttenpack
 
 Slot 1: high scores
-= Slot 1: Rekorde
+= Speicherplatz 1: Rekorde
 
 Slot 1: playtime (seconds)
-= Slot 1: Spielzeit (Sekunden)
+= Speicherplatz 1: Spielzeit (Sekunden)
 
 Slot 2: high scores
-= Slot 2: Rekorde
+= Speicherplatz 2: Rekorde
 
 Slot 2: playtime (seconds)
-= Slot 2: Spielzeit (Sekunden)
+= Speicherplatz 2: Spielzeit (Sekunden)
 
 Slot 3: high scores
-= Slot 3: Rekorde
+= Speicherplatz 3: Rekorde
 
 Slot 3: playtime (seconds)
-= Slot 3: Spielzeit (Sekunden)
+= Speicherplatz 3: Spielzeit (Sekunden)
 
 Snooze Pack
 = Schlummerpack
@@ -34795,49 +35185,49 @@ Slam
 = Stampfer
 
 Slot 1: Chunky Kong
-= Slot 1: Chunky Kong
+= Speicherplatz 1: Chunky Kong
 
 Slot 1: Diddy Kong
-= Slot 1: Diddy Kong
+= Speicherplatz 1: Diddy Kong
 
 Slot 1: Donkey Kong
-= Slot 1: Donkey Kong
+= Speicherplatz 1: Donkey Kong
 
 Slot 1: Lanky Kong
-= Slot 1: Lanky Kong
+= Speicherplatz 1: Lanky Kong
 
 Slot 1: Tiny Kong
-= Slot 1: Tiny Kong
+= Speicherplatz 1: Tiny Kong
 
 Slot 2: Chunky Kong
-= Slot 2: Chunky Kong
+= Speicherplatz 2: Chunky Kong
 
 Slot 2: Diddy Kong
-= Slot 2: Diddy Kong
+= Speicherplatz 2: Diddy Kong
 
 Slot 2: Donkey Kong
-= Slot 2: Donkey Kong
+= Speicherplatz 2: Donkey Kong
 
 Slot 2: Lanky Kong
-= Slot 2: Lanky Kong
+= Speicherplatz 2: Lanky Kong
 
 Slot 2: Tiny Kong
-= Slot 2: Tiny Kong
+= Speicherplatz 2: Tiny Kong
 
 Slot 3: Chunky Kong
-= Slot 3: Chunky Kong
+= Speicherplatz 3: Chunky Kong
 
 Slot 3: Diddy Kong
-= Slot 3: Diddy Kong
+= Speicherplatz 3: Diddy Kong
 
 Slot 3: Donkey Kong
-= Slot 3: Donkey Kong
+= Speicherplatz 3: Donkey Kong
 
 Slot 3: Lanky Kong
-= Slot 3: Lanky Kong
+= Speicherplatz 3: Lanky Kong
 
 Slot 3: Tiny Kong
-= Slot 3: Tiny Kong
+= Speicherplatz 3: Tiny Kong
 
 Sniper
 = Zielfernrohr
@@ -35806,9 +36196,6 @@ Game screen: credits, Praxis kits, crafting parts and ammo stacks; experience is
 Game screen: credits, days, every licence test medal and the result of every league, special event and spot race. Garage cars: colour and dirtiness can be changed. Tuning parts are not edited yet
 = Spielansicht: Credits, Tage, jede Medaille der Lizenztests und das Ergebnis jeder Liga, jedes Sonderevents und jedes Spot-Rennens. Garagenautos: Farbe und Verschmutzung lassen sich ändern. Tuningteile werden noch nicht bearbeitet
 
-Game screen: credits, experience and tournament fame from career.cres (the block-compressed file is unpacked, edited and packed again with fresh checksums). The garage and parts files open as hex
-= Spielansicht: Credits, Erfahrung und Turnierruhm aus career.cres (die blockkomprimierte Datei wird entpackt, bearbeitet und mit neuen Prüfsummen wieder gepackt). Die Garagen- und Teiledateien öffnen sich als Hex
-
 Game screen: credits, level, experience and device upgrade tokens, and the crafting resources by name. The packed save is unpacked and packed again for you; ships and items are in the Tree
 = Spielansicht: Credits, Level, Erfahrung und Geräte-Upgrade-Token sowie die Herstellungsressourcen nach Namen. Der gepackte Spielstand wird für Sie entpackt und wieder gepackt; Schiffe und Gegenstände stehen im Baum
 
@@ -35820,9 +36207,6 @@ Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP 
 
 Game screen: credits, the profit quota and what is paid towards it, quotas passed, the deadline, the current moon, ship upgrades in storage and the run's statistics (LCSaveFile1 to 3); your experience and rank (LCGeneralSaveData). Decrypted and encrypted again on save
 = Spielansicht: Credits, die Gewinnquote und was darauf eingezahlt wurde, erreichte Quoten, die Frist, der aktuelle Mond, gelagerte Schiffs-Upgrades und die Statistiken des Runs (LCSaveFile1 bis 3); Ihre Erfahrung und Ihr Rang (LCGeneralSaveData). Beim Speichern entschlüsselt und wieder verschlüsselt
-
-Game screen: currency, coins, account level and the class perk levels. The progression file is unpacked (its key comes from the file name) and packed again on save
-= Spielansicht: Währung, Münzen, Kontolevel und die Level der Klassen-Perks. Die Fortschrittsdatei wird entpackt (ihr Schlüssel stammt aus dem Dateinamen) und beim Speichern wieder gepackt
 
 Game screen: difficulty, experience, player level and the upgrades bought for Batman and Catwoman; the LZO-packed save is unpacked and packed again. Saves of a brand-new game have no experience yet and are not opened
 = Spielansicht: Schwierigkeitsgrad, Erfahrung, Spielerlevel und die für Batman und Catwoman gekauften Upgrades; der LZO-gepackte Spielstand wird entpackt und wieder gepackt. Spielstände eines brandneuen Spiels haben noch keine Erfahrung und werden nicht geöffnet
@@ -36054,9 +36438,6 @@ Game screen: health, oxygen, food and water with their maximums, the player inve
 
 Game screen: health, resin, and pistol, shotgun and rapidfire ammo in the backpack, changed in place; the weapons Alyx has are listed. The Load menu keeps showing the old numbers until the game saves again.
 = Spielansicht: Gesundheit, Harz sowie Pistolen-, Schrotflinten- und Schnellfeuermunition im Rucksack, direkt geändert; die Waffen, die Alyx hat, werden aufgelistet. Das Lade-Menü zeigt weiterhin die alten Zahlen, bis das Spiel erneut speichert.
-
-Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels and every stack in the bag (money is the Coin item)
-= Spielansicht: Gesundheit, Ausdauer, Nahrung und Wasser, Ruf, Steuer, die Technologiepunkte, die Fertigkeitsstufen und jeder Stapel im Beutel (Geld ist der Gegenstand Coin)
 
 Game screen: hearts, hearts offered to Palutena and Viridi, and the play statistics
 = Spielansicht: Herzen, an Palutena und Viridi geopferte Herzen und die Spielstatistiken
@@ -36310,9 +36691,6 @@ Game screen: the account balance, total money earned and orders finished. Large 
 Game screen: the bank balance, play time, the main prison settings and every bureaucracy research item (with a Finish all research button), changed in place in the (often very large) text save
 = Spielansicht: der Kontostand, die Spielzeit, die wichtigsten Gefängniseinstellungen und jede Bürokratie-Forschung (mit einer Schaltfläche „Alle Forschung abschließen“), direkt im (oft sehr großen) Textspielstand geändert
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav). Plain Unreal GVAS; the other files (roster, unlock tags) open for Tree editing
-= Spielansicht: die beste Wertung, beste Zeit und Abschlussanzahl jeder Mission (LevelStats.sav). Reines Unreal GVAS; die anderen Dateien (Roster, Freischaltungs-Tags) öffnen sich zur Bearbeitung im Baum
-
 Game screen: the budget, ingredient points, restaurant level, rating, seats and city map points
 = Spielansicht: das Budget, Zutatenpunkte, Restaurantlevel, Bewertung, Sitzplätze und Stadtkartenpunkte
 
@@ -36354,12 +36732,6 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you
 = Spielansicht: Level und Erfahrung der Gruppe, Gold und Tode. Das längenpräfigierte JSON wird für Sie entpackt und wieder gepackt
-
-Game screen: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
-= Spielansicht: der Spieler und die Gruppenmitglieder (Attribute, Fertigkeiten, HP und Machtpunkte, XP) und wie viele von jedem Gegenstand die Gruppe trägt, aus SAVEGAME.sav; jede Story-Variable (die globalen Flags und Zahlen: Entscheidungen und Queststufen, mit den eigenen Namen des Spiels) aus GLOBALVARS.res; Credits, Gruppen-XP und (KOTOR II) Einfluss, Komponenten und Chemikalien aus PARTYTABLE.res.
-
-Game screen: the player's and the station's money, popularity and station level. Plain Unreal GVAS
-= Spielansicht: das Geld, die Beliebtheit und das Stationslevel des Spielers und der Station. Reines Unreal GVAS
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
 = Spielansicht: die Credits des Spielers, an alle drei Stellen geschrieben, an denen der Spielstand sie führt (Infozeile, Fraktionskonto des Spielers, Statistiken); alles andere im XML-Baum. Öffnet die .xml.gz direkt und packt sie wieder.
@@ -36417,9 +36789,6 @@ Game screen: which campaign missions are marked complete
 
 Game screen: wrenches, wrenches spent, difficulty, class, player level and the run statistics. Plain Unreal GVAS
 = Spielansicht: Schraubenschlüssel, ausgegebene Schraubenschlüssel, Schwierigkeitsgrad, Klasse, Spielerlevel und die Run-Statistiken. Reines Unreal GVAS
-
-Game screen: your PMC's level, experience, skills, trader standing, health and the roubles, dollars and euros stacks in the stash. The profile is a plain JSON file
-= Spielansicht: Level, Erfahrung, Fertigkeiten, Händleransehen und Gesundheit Ihrer PMC sowie die Stapel an Rubel, Dollar und Euro im Versteck. Das Profil ist eine reine JSON-Datei
 
 Game screen: your company's coins (the load screen's total is kept equal) and the rest of its storage by GUID; the save archive and its game data are unpacked and packed again
 = Spielansicht: die Münzen Ihrer Firma (die Gesamtsumme des Ladebildschirms wird gleich gehalten) und der Rest ihres Lagers nach GUID; das Spielstand-Archiv und seine Spieldaten werden entpackt und wieder gepackt
@@ -41160,49 +41529,49 @@ An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot
 = Ein 8-KiB-.sav-Spielstand eines Emulators (ein Dump der Wii-U-Virtual-Console geht auch). Pro Slot: Gesundheit, Herzteile, Rubine und Geldbeutel, Bomben und Pfeile mit ihren Taschen, die Gegenstände, Flaschen, Questgegenstände, Tigerrollen und Dungeon-Schlüssel sowie die Optionen.
 
 Slot 1: General
-= Spielstand 1: Allgemein
+= Speicherplatz 1: Allgemein
 
 Slot 1: Items
-= Spielstand 1: Gegenstände
+= Speicherplatz 1: Gegenstände
 
 Slot 1: Quest items
-= Spielstand 1: Questgegenstände
+= Speicherplatz 1: Questgegenstände
 
 Slot 1: Dungeon keys
-= Spielstand 1: Dungeon-Schlüssel
+= Speicherplatz 1: Dungeon-Schlüssel
 
 Slot 1: Options
-= Spielstand 1: Optionen
+= Speicherplatz 1: Optionen
 
 Slot 2: General
-= Spielstand 2: Allgemein
+= Speicherplatz 2: Allgemein
 
 Slot 2: Items
-= Spielstand 2: Gegenstände
+= Speicherplatz 2: Gegenstände
 
 Slot 2: Quest items
-= Spielstand 2: Questgegenstände
+= Speicherplatz 2: Questgegenstände
 
 Slot 2: Dungeon keys
-= Spielstand 2: Dungeon-Schlüssel
+= Speicherplatz 2: Dungeon-Schlüssel
 
 Slot 2: Options
-= Spielstand 2: Optionen
+= Speicherplatz 2: Optionen
 
 Slot 3: General
-= Spielstand 3: Allgemein
+= Speicherplatz 3: Allgemein
 
 Slot 3: Items
-= Spielstand 3: Gegenstände
+= Speicherplatz 3: Gegenstände
 
 Slot 3: Quest items
-= Spielstand 3: Questgegenstände
+= Speicherplatz 3: Questgegenstände
 
 Slot 3: Dungeon keys
-= Spielstand 3: Dungeon-Schlüssel
+= Speicherplatz 3: Dungeon-Schlüssel
 
 Slot 3: Options
-= Spielstand 3: Optionen
+= Speicherplatz 3: Optionen
 
 Slain monsters
 = Besiegte Monster
@@ -41350,31 +41719,31 @@ A GameCube .gci save (NTSC, PAL or Japanese). Per slot: hearts, rupees and walle
 = Ein GameCube-.gci-Spielstand (NTSC, PAL oder japanisch). Pro Slot: Herzen, Rubine und Geldbeutel, die Ausrüstung, die Gegenstände, Flaschen und Bombentaschen, die Pfeile und Samen sowie die Lichttränen.
 
 Slot 1: Equipment
-= Spielstand 1: Ausrüstung
+= Speicherplatz 1: Ausrüstung
 
 Slot 1: Quantities
-= Spielstand 1: Mengen
+= Speicherplatz 1: Mengen
 
 Slot 1: Light springs
-= Slot 1: Lichtquellen
+= Speicherplatz 1: Lichtquellen
 
 Slot 2: Equipment
-= Spielstand 2: Ausrüstung
+= Speicherplatz 2: Ausrüstung
 
 Slot 2: Quantities
-= Spielstand 2: Mengen
+= Speicherplatz 2: Mengen
 
 Slot 2: Light springs
-= Slot 2: Lichtquellen
+= Speicherplatz 2: Lichtquellen
 
 Slot 3: Equipment
-= Spielstand 3: Ausrüstung
+= Speicherplatz 3: Ausrüstung
 
 Slot 3: Quantities
-= Spielstand 3: Mengen
+= Speicherplatz 3: Mengen
 
 Slot 3: Light springs
-= Slot 3: Lichtquellen
+= Speicherplatz 3: Lichtquellen
 
 Death count
 = Anzahl Tode
@@ -41563,481 +41932,481 @@ A Wii GameData.bin of Super Mario Galaxy 2 (decrypted). Per slot: lives, Star Bi
 = Eine entschlüsselte Wii-GameData.bin von Super Mario Galaxy 2. Pro Slot: Leben, Sternenstücke, Münzen, Tode, die Hungrigen Lumas, die Power-Stern-Tore sowie jeder Power-Stern und jede Kometenmedaille nach Welt.
 
 Slot 1: Mario: General
-= Spielstand 1: Mario: Allgemein
+= Speicherplatz 1: Mario: Allgemein
 
 Slot 1: Mario: Hungry Lumas
-= Spielstand 1: Mario: Hungrige Lumas
+= Speicherplatz 1: Mario: Hungrige Lumas
 
 Slot 1: Mario: Gate
-= Spielstand 1: Mario: Gate
+= Speicherplatz 1: Mario: Gate
 
 Slot 1: Mario: Terrace
-= Spielstand 1: Mario: Terrace
+= Speicherplatz 1: Mario: Terrace
 
 Slot 1: Mario: Fountain
-= Spielstand 1: Mario: Fountain
+= Speicherplatz 1: Mario: Fountain
 
 Slot 1: Mario: Kitchen
-= Spielstand 1: Mario: Kitchen
+= Speicherplatz 1: Mario: Kitchen
 
 Slot 1: Mario: Bedroom
-= Spielstand 1: Mario: Bedroom
+= Speicherplatz 1: Mario: Bedroom
 
 Slot 1: Mario: Engine Room
-= Spielstand 1: Mario: Engine Room
+= Speicherplatz 1: Mario: Engine Room
 
 Slot 1: Mario: Garden
-= Spielstand 1: Mario: Garden
+= Speicherplatz 1: Mario: Garden
 
 Slot 1: Mario: Planet of Trials
-= Spielstand 1: Mario: Planet of Trials
+= Speicherplatz 1: Mario: Planet of Trials
 
 Slot 1: Mario: Center of the Universe
-= Spielstand 1: Mario: Center of the Universe
+= Speicherplatz 1: Mario: Center of the Universe
 
 Slot 1: Luigi: General
-= Spielstand 1: Luigi: Allgemein
+= Speicherplatz 1: Luigi: Allgemein
 
 Slot 1: Luigi: Hungry Lumas
-= Spielstand 1: Luigi: Hungrige Lumas
+= Speicherplatz 1: Luigi: Hungrige Lumas
 
 Slot 1: Luigi: Gate
-= Spielstand 1: Luigi: Gate
+= Speicherplatz 1: Luigi: Gate
 
 Slot 1: Luigi: Terrace
-= Spielstand 1: Luigi: Terrace
+= Speicherplatz 1: Luigi: Terrace
 
 Slot 1: Luigi: Fountain
-= Spielstand 1: Luigi: Fountain
+= Speicherplatz 1: Luigi: Fountain
 
 Slot 1: Luigi: Kitchen
-= Spielstand 1: Luigi: Kitchen
+= Speicherplatz 1: Luigi: Kitchen
 
 Slot 1: Luigi: Bedroom
-= Spielstand 1: Luigi: Bedroom
+= Speicherplatz 1: Luigi: Bedroom
 
 Slot 1: Luigi: Engine Room
-= Spielstand 1: Luigi: Engine Room
+= Speicherplatz 1: Luigi: Engine Room
 
 Slot 1: Luigi: Garden
-= Spielstand 1: Luigi: Garden
+= Speicherplatz 1: Luigi: Garden
 
 Slot 1: Luigi: Planet of Trials
-= Spielstand 1: Luigi: Planet of Trials
+= Speicherplatz 1: Luigi: Planet of Trials
 
 Slot 1: Luigi: Center of the Universe
-= Spielstand 1: Luigi: Center of the Universe
+= Speicherplatz 1: Luigi: Center of the Universe
 
 Slot 2: Mario: General
-= Spielstand 2: Mario: Allgemein
+= Speicherplatz 2: Mario: Allgemein
 
 Slot 2: Mario: Hungry Lumas
-= Spielstand 2: Mario: Hungrige Lumas
+= Speicherplatz 2: Mario: Hungrige Lumas
 
 Slot 2: Mario: Gate
-= Spielstand 2: Mario: Gate
+= Speicherplatz 2: Mario: Gate
 
 Slot 2: Mario: Terrace
-= Spielstand 2: Mario: Terrace
+= Speicherplatz 2: Mario: Terrace
 
 Slot 2: Mario: Fountain
-= Spielstand 2: Mario: Fountain
+= Speicherplatz 2: Mario: Fountain
 
 Slot 2: Mario: Kitchen
-= Spielstand 2: Mario: Kitchen
+= Speicherplatz 2: Mario: Kitchen
 
 Slot 2: Mario: Bedroom
-= Spielstand 2: Mario: Bedroom
+= Speicherplatz 2: Mario: Bedroom
 
 Slot 2: Mario: Engine Room
-= Spielstand 2: Mario: Engine Room
+= Speicherplatz 2: Mario: Engine Room
 
 Slot 2: Mario: Garden
-= Spielstand 2: Mario: Garden
+= Speicherplatz 2: Mario: Garden
 
 Slot 2: Mario: Planet of Trials
-= Spielstand 2: Mario: Planet of Trials
+= Speicherplatz 2: Mario: Planet of Trials
 
 Slot 2: Mario: Center of the Universe
-= Spielstand 2: Mario: Center of the Universe
+= Speicherplatz 2: Mario: Center of the Universe
 
 Slot 2: Luigi: General
-= Spielstand 2: Luigi: Allgemein
+= Speicherplatz 2: Luigi: Allgemein
 
 Slot 2: Luigi: Hungry Lumas
-= Spielstand 2: Luigi: Hungrige Lumas
+= Speicherplatz 2: Luigi: Hungrige Lumas
 
 Slot 2: Luigi: Gate
-= Spielstand 2: Luigi: Gate
+= Speicherplatz 2: Luigi: Gate
 
 Slot 2: Luigi: Terrace
-= Spielstand 2: Luigi: Terrace
+= Speicherplatz 2: Luigi: Terrace
 
 Slot 2: Luigi: Fountain
-= Spielstand 2: Luigi: Fountain
+= Speicherplatz 2: Luigi: Fountain
 
 Slot 2: Luigi: Kitchen
-= Spielstand 2: Luigi: Kitchen
+= Speicherplatz 2: Luigi: Kitchen
 
 Slot 2: Luigi: Bedroom
-= Spielstand 2: Luigi: Bedroom
+= Speicherplatz 2: Luigi: Bedroom
 
 Slot 2: Luigi: Engine Room
-= Spielstand 2: Luigi: Engine Room
+= Speicherplatz 2: Luigi: Engine Room
 
 Slot 2: Luigi: Garden
-= Spielstand 2: Luigi: Garden
+= Speicherplatz 2: Luigi: Garden
 
 Slot 2: Luigi: Planet of Trials
-= Spielstand 2: Luigi: Planet of Trials
+= Speicherplatz 2: Luigi: Planet of Trials
 
 Slot 2: Luigi: Center of the Universe
-= Spielstand 2: Luigi: Center of the Universe
+= Speicherplatz 2: Luigi: Center of the Universe
 
 Slot 3: Mario: General
-= Spielstand 3: Mario: Allgemein
+= Speicherplatz 3: Mario: Allgemein
 
 Slot 3: Mario: Hungry Lumas
-= Spielstand 3: Mario: Hungrige Lumas
+= Speicherplatz 3: Mario: Hungrige Lumas
 
 Slot 3: Mario: Gate
-= Spielstand 3: Mario: Gate
+= Speicherplatz 3: Mario: Gate
 
 Slot 3: Mario: Terrace
-= Spielstand 3: Mario: Terrace
+= Speicherplatz 3: Mario: Terrace
 
 Slot 3: Mario: Fountain
-= Spielstand 3: Mario: Fountain
+= Speicherplatz 3: Mario: Fountain
 
 Slot 3: Mario: Kitchen
-= Spielstand 3: Mario: Kitchen
+= Speicherplatz 3: Mario: Kitchen
 
 Slot 3: Mario: Bedroom
-= Spielstand 3: Mario: Bedroom
+= Speicherplatz 3: Mario: Bedroom
 
 Slot 3: Mario: Engine Room
-= Spielstand 3: Mario: Engine Room
+= Speicherplatz 3: Mario: Engine Room
 
 Slot 3: Mario: Garden
-= Spielstand 3: Mario: Garden
+= Speicherplatz 3: Mario: Garden
 
 Slot 3: Mario: Planet of Trials
-= Spielstand 3: Mario: Planet of Trials
+= Speicherplatz 3: Mario: Planet of Trials
 
 Slot 3: Mario: Center of the Universe
-= Spielstand 3: Mario: Center of the Universe
+= Speicherplatz 3: Mario: Center of the Universe
 
 Slot 3: Luigi: General
-= Spielstand 3: Luigi: Allgemein
+= Speicherplatz 3: Luigi: Allgemein
 
 Slot 3: Luigi: Hungry Lumas
-= Spielstand 3: Luigi: Hungrige Lumas
+= Speicherplatz 3: Luigi: Hungrige Lumas
 
 Slot 3: Luigi: Gate
-= Spielstand 3: Luigi: Gate
+= Speicherplatz 3: Luigi: Gate
 
 Slot 3: Luigi: Terrace
-= Spielstand 3: Luigi: Terrace
+= Speicherplatz 3: Luigi: Terrace
 
 Slot 3: Luigi: Fountain
-= Spielstand 3: Luigi: Fountain
+= Speicherplatz 3: Luigi: Fountain
 
 Slot 3: Luigi: Kitchen
-= Spielstand 3: Luigi: Kitchen
+= Speicherplatz 3: Luigi: Kitchen
 
 Slot 3: Luigi: Bedroom
-= Spielstand 3: Luigi: Bedroom
+= Speicherplatz 3: Luigi: Bedroom
 
 Slot 3: Luigi: Engine Room
-= Spielstand 3: Luigi: Engine Room
+= Speicherplatz 3: Luigi: Engine Room
 
 Slot 3: Luigi: Garden
-= Spielstand 3: Luigi: Garden
+= Speicherplatz 3: Luigi: Garden
 
 Slot 3: Luigi: Planet of Trials
-= Spielstand 3: Luigi: Planet of Trials
+= Speicherplatz 3: Luigi: Planet of Trials
 
 Slot 3: Luigi: Center of the Universe
-= Spielstand 3: Luigi: Center of the Universe
+= Speicherplatz 3: Luigi: Center of the Universe
 
 Slot 4: Mario: General
-= Slot 4: Mario: Allgemein
+= Speicherplatz 4: Mario: Allgemein
 
 Slot 4: Mario: Hungry Lumas
-= Slot 4: Mario: Hungrige Lumas
+= Speicherplatz 4: Mario: Hungrige Lumas
 
 Slot 4: Mario: Gate
-= Slot 4: Mario: Gate
+= Speicherplatz 4: Mario: Gate
 
 Slot 4: Mario: Terrace
-= Slot 4: Mario: Terrace
+= Speicherplatz 4: Mario: Terrace
 
 Slot 4: Mario: Fountain
-= Slot 4: Mario: Fountain
+= Speicherplatz 4: Mario: Fountain
 
 Slot 4: Mario: Kitchen
-= Slot 4: Mario: Kitchen
+= Speicherplatz 4: Mario: Kitchen
 
 Slot 4: Mario: Bedroom
-= Slot 4: Mario: Bedroom
+= Speicherplatz 4: Mario: Bedroom
 
 Slot 4: Mario: Engine Room
-= Slot 4: Mario: Engine Room
+= Speicherplatz 4: Mario: Engine Room
 
 Slot 4: Mario: Garden
-= Slot 4: Mario: Garden
+= Speicherplatz 4: Mario: Garden
 
 Slot 4: Mario: Planet of Trials
-= Slot 4: Mario: Planet of Trials
+= Speicherplatz 4: Mario: Planet of Trials
 
 Slot 4: Mario: Center of the Universe
-= Slot 4: Mario: Center of the Universe
+= Speicherplatz 4: Mario: Center of the Universe
 
 Slot 4: Luigi: General
-= Slot 4: Luigi: Allgemein
+= Speicherplatz 4: Luigi: Allgemein
 
 Slot 4: Luigi: Hungry Lumas
-= Slot 4: Luigi: Hungrige Lumas
+= Speicherplatz 4: Luigi: Hungrige Lumas
 
 Slot 4: Luigi: Gate
-= Slot 4: Luigi: Gate
+= Speicherplatz 4: Luigi: Gate
 
 Slot 4: Luigi: Terrace
-= Slot 4: Luigi: Terrace
+= Speicherplatz 4: Luigi: Terrace
 
 Slot 4: Luigi: Fountain
-= Slot 4: Luigi: Fountain
+= Speicherplatz 4: Luigi: Fountain
 
 Slot 4: Luigi: Kitchen
-= Slot 4: Luigi: Kitchen
+= Speicherplatz 4: Luigi: Kitchen
 
 Slot 4: Luigi: Bedroom
-= Slot 4: Luigi: Bedroom
+= Speicherplatz 4: Luigi: Bedroom
 
 Slot 4: Luigi: Engine Room
-= Slot 4: Luigi: Engine Room
+= Speicherplatz 4: Luigi: Engine Room
 
 Slot 4: Luigi: Garden
-= Slot 4: Luigi: Garden
+= Speicherplatz 4: Luigi: Garden
 
 Slot 4: Luigi: Planet of Trials
-= Slot 4: Luigi: Planet of Trials
+= Speicherplatz 4: Luigi: Planet of Trials
 
 Slot 4: Luigi: Center of the Universe
-= Slot 4: Luigi: Center of the Universe
+= Speicherplatz 4: Luigi: Center of the Universe
 
 Slot 5: Mario: General
-= Slot 5: Mario: Allgemein
+= Speicherplatz 5: Mario: Allgemein
 
 Slot 5: Mario: Hungry Lumas
-= Slot 5: Mario: Hungrige Lumas
+= Speicherplatz 5: Mario: Hungrige Lumas
 
 Slot 5: Mario: Gate
-= Slot 5: Mario: Gate
+= Speicherplatz 5: Mario: Gate
 
 Slot 5: Mario: Terrace
-= Slot 5: Mario: Terrace
+= Speicherplatz 5: Mario: Terrace
 
 Slot 5: Mario: Fountain
-= Slot 5: Mario: Fountain
+= Speicherplatz 5: Mario: Fountain
 
 Slot 5: Mario: Kitchen
-= Slot 5: Mario: Kitchen
+= Speicherplatz 5: Mario: Kitchen
 
 Slot 5: Mario: Bedroom
-= Slot 5: Mario: Bedroom
+= Speicherplatz 5: Mario: Bedroom
 
 Slot 5: Mario: Engine Room
-= Slot 5: Mario: Engine Room
+= Speicherplatz 5: Mario: Engine Room
 
 Slot 5: Mario: Garden
-= Slot 5: Mario: Garden
+= Speicherplatz 5: Mario: Garden
 
 Slot 5: Mario: Planet of Trials
-= Slot 5: Mario: Planet of Trials
+= Speicherplatz 5: Mario: Planet of Trials
 
 Slot 5: Mario: Center of the Universe
-= Slot 5: Mario: Center of the Universe
+= Speicherplatz 5: Mario: Center of the Universe
 
 Slot 5: Luigi: General
-= Slot 5: Luigi: Allgemein
+= Speicherplatz 5: Luigi: Allgemein
 
 Slot 5: Luigi: Hungry Lumas
-= Slot 5: Luigi: Hungrige Lumas
+= Speicherplatz 5: Luigi: Hungrige Lumas
 
 Slot 5: Luigi: Gate
-= Slot 5: Luigi: Gate
+= Speicherplatz 5: Luigi: Gate
 
 Slot 5: Luigi: Terrace
-= Slot 5: Luigi: Terrace
+= Speicherplatz 5: Luigi: Terrace
 
 Slot 5: Luigi: Fountain
-= Slot 5: Luigi: Fountain
+= Speicherplatz 5: Luigi: Fountain
 
 Slot 5: Luigi: Kitchen
-= Slot 5: Luigi: Kitchen
+= Speicherplatz 5: Luigi: Kitchen
 
 Slot 5: Luigi: Bedroom
-= Slot 5: Luigi: Bedroom
+= Speicherplatz 5: Luigi: Bedroom
 
 Slot 5: Luigi: Engine Room
-= Slot 5: Luigi: Engine Room
+= Speicherplatz 5: Luigi: Engine Room
 
 Slot 5: Luigi: Garden
-= Slot 5: Luigi: Garden
+= Speicherplatz 5: Luigi: Garden
 
 Slot 5: Luigi: Planet of Trials
-= Slot 5: Luigi: Planet of Trials
+= Speicherplatz 5: Luigi: Planet of Trials
 
 Slot 5: Luigi: Center of the Universe
-= Slot 5: Luigi: Center of the Universe
+= Speicherplatz 5: Luigi: Center of the Universe
 
 Slot 6: Mario: General
-= Slot 6: Mario: Allgemein
+= Speicherplatz 6: Mario: Allgemein
 
 Slot 6: Mario: Hungry Lumas
-= Slot 6: Mario: Hungrige Lumas
+= Speicherplatz 6: Mario: Hungrige Lumas
 
 Slot 6: Mario: Gate
-= Slot 6: Mario: Gate
+= Speicherplatz 6: Mario: Gate
 
 Slot 6: Mario: Terrace
-= Slot 6: Mario: Terrace
+= Speicherplatz 6: Mario: Terrace
 
 Slot 6: Mario: Fountain
-= Slot 6: Mario: Fountain
+= Speicherplatz 6: Mario: Fountain
 
 Slot 6: Mario: Kitchen
-= Slot 6: Mario: Kitchen
+= Speicherplatz 6: Mario: Kitchen
 
 Slot 6: Mario: Bedroom
-= Slot 6: Mario: Bedroom
+= Speicherplatz 6: Mario: Bedroom
 
 Slot 6: Mario: Engine Room
-= Slot 6: Mario: Engine Room
+= Speicherplatz 6: Mario: Engine Room
 
 Slot 6: Mario: Garden
-= Slot 6: Mario: Garden
+= Speicherplatz 6: Mario: Garden
 
 Slot 6: Mario: Planet of Trials
-= Slot 6: Mario: Planet of Trials
+= Speicherplatz 6: Mario: Planet of Trials
 
 Slot 6: Mario: Center of the Universe
-= Slot 6: Mario: Center of the Universe
+= Speicherplatz 6: Mario: Center of the Universe
 
 Slot 6: Luigi: General
-= Slot 6: Luigi: Allgemein
+= Speicherplatz 6: Luigi: Allgemein
 
 Slot 6: Luigi: Hungry Lumas
-= Slot 6: Luigi: Hungrige Lumas
+= Speicherplatz 6: Luigi: Hungrige Lumas
 
 Slot 6: Luigi: Gate
-= Slot 6: Luigi: Gate
+= Speicherplatz 6: Luigi: Gate
 
 Slot 6: Luigi: Terrace
-= Slot 6: Luigi: Terrace
+= Speicherplatz 6: Luigi: Terrace
 
 Slot 6: Luigi: Fountain
-= Slot 6: Luigi: Fountain
+= Speicherplatz 6: Luigi: Fountain
 
 Slot 6: Luigi: Kitchen
-= Slot 6: Luigi: Kitchen
+= Speicherplatz 6: Luigi: Kitchen
 
 Slot 6: Luigi: Bedroom
-= Slot 6: Luigi: Bedroom
+= Speicherplatz 6: Luigi: Bedroom
 
 Slot 6: Luigi: Engine Room
-= Slot 6: Luigi: Engine Room
+= Speicherplatz 6: Luigi: Engine Room
 
 Slot 6: Luigi: Garden
-= Slot 6: Luigi: Garden
+= Speicherplatz 6: Luigi: Garden
 
 Slot 6: Luigi: Planet of Trials
-= Slot 6: Luigi: Planet of Trials
+= Speicherplatz 6: Luigi: Planet of Trials
 
 Slot 6: Luigi: Center of the Universe
-= Slot 6: Luigi: Center of the Universe
+= Speicherplatz 6: Luigi: Center of the Universe
 
 Slot 1: Hungry Lumas
-= Spielstand 1: Hungrige Lumas
+= Speicherplatz 1: Hungrige Lumas
 
 Slot 1: Power Star Gates
-= Spielstand 1: Power-Stern-Tore
+= Speicherplatz 1: Power-Stern-Tore
 
 Slot 1: World 1
-= Spielstand 1: Welt 1
+= Speicherplatz 1: Welt 1
 
 Slot 1: World 2
-= Spielstand 1: Welt 2
+= Speicherplatz 1: Welt 2
 
 Slot 1: World 3
-= Spielstand 1: Welt 3
+= Speicherplatz 1: Welt 3
 
 Slot 1: World 4
-= Spielstand 1: Welt 4
+= Speicherplatz 1: Welt 4
 
 Slot 1: World 5
-= Spielstand 1: Welt 5
+= Speicherplatz 1: Welt 5
 
 Slot 1: World 6
-= Spielstand 1: Welt 6
+= Speicherplatz 1: Welt 6
 
 Slot 1: World S
-= Spielstand 1: World S
+= Speicherplatz 1: World S
 
 Slot 2: Hungry Lumas
-= Spielstand 2: Hungrige Lumas
+= Speicherplatz 2: Hungrige Lumas
 
 Slot 2: Power Star Gates
-= Spielstand 2: Power-Stern-Tore
+= Speicherplatz 2: Power-Stern-Tore
 
 Slot 2: World 1
-= Spielstand 2: Welt 1
+= Speicherplatz 2: Welt 1
 
 Slot 2: World 2
-= Spielstand 2: Welt 2
+= Speicherplatz 2: Welt 2
 
 Slot 2: World 3
-= Spielstand 2: Welt 3
+= Speicherplatz 2: Welt 3
 
 Slot 2: World 4
-= Spielstand 2: Welt 4
+= Speicherplatz 2: Welt 4
 
 Slot 2: World 5
-= Spielstand 2: Welt 5
+= Speicherplatz 2: Welt 5
 
 Slot 2: World 6
-= Spielstand 2: Welt 6
+= Speicherplatz 2: Welt 6
 
 Slot 2: World S
-= Spielstand 2: World S
+= Speicherplatz 2: World S
 
 Slot 3: Hungry Lumas
-= Spielstand 3: Hungrige Lumas
+= Speicherplatz 3: Hungrige Lumas
 
 Slot 3: Power Star Gates
-= Spielstand 3: Power-Stern-Tore
+= Speicherplatz 3: Power-Stern-Tore
 
 Slot 3: World 1
-= Spielstand 3: Welt 1
+= Speicherplatz 3: Welt 1
 
 Slot 3: World 2
-= Spielstand 3: Welt 2
+= Speicherplatz 3: Welt 2
 
 Slot 3: World 3
-= Spielstand 3: Welt 3
+= Speicherplatz 3: Welt 3
 
 Slot 3: World 4
-= Spielstand 3: Welt 4
+= Speicherplatz 3: Welt 4
 
 Slot 3: World 5
-= Spielstand 3: Welt 5
+= Speicherplatz 3: Welt 5
 
 Slot 3: World 6
-= Spielstand 3: Welt 6
+= Speicherplatz 3: Welt 6
 
 Slot 3: World S
-= Spielstand 3: World S
+= Speicherplatz 3: World S
 
 Star Bits
 = Sternenstücke
@@ -52300,13 +52669,13 @@ Ship weapons
 = Schiffswaffen
 
 Slot 1: Player 2
-= Platz 1: Spieler 2
+= Speicherplatz 1: Spieler 2
 
 Slot 2: Player 2
-= Platz 2: Spieler 2
+= Speicherplatz 2: Spieler 2
 
 Slot 3: Player 2
-= Platz 3: Spieler 2
+= Speicherplatz 3: Spieler 2
 
 Sonic
 = Sonic
@@ -52483,13 +52852,13 @@ Yoshi
 = Yoshi
 
 Slot 1: items and magic
-= Slot 1: Gegenstände und Magie
+= Speicherplatz 1: Gegenstände und Magie
 
 Slot 2: items and magic
-= Slot 2: Gegenstände und Magie
+= Speicherplatz 2: Gegenstände und Magie
 
 Slot 3: items and magic
-= Slot 3: Gegenstände und Magie
+= Speicherplatz 3: Gegenstände und Magie
 
 The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
 = Der Speicherordner des Emulators: BlastEm legt ihn in einem eigenen Ordner für das Spiel ab, Kega Fusion neben dem ROM oder in seinem Batterie-RAM-Ordner, RetroArch in saves\
@@ -57530,7 +57899,7 @@ Slab
 = Slab
 
 Slot 5: party
-= Slot 5: Gruppe
+= Speicherplatz 5: Gruppe
 
 Soft
 = Soft
@@ -57617,34 +57986,34 @@ A decrypted save.dat. Kisuke and Momohime each have a column for every slot in u
 = Eine entschlüsselte save.dat. Kisuke und Momohime haben für jeden benutzten Slot je eine Spalte. Die Erfahrung richtet sich nach der Stufe.
 
 Slot 1: Kisuke
-= Slot 1: Kisuke
+= Speicherplatz 1: Kisuke
 
 Slot 1: Momohime
-= Slot 1: Momohime
+= Speicherplatz 1: Momohime
 
 Slot 2: Kisuke
-= Slot 2: Kisuke
+= Speicherplatz 2: Kisuke
 
 Slot 2: Momohime
-= Slot 2: Momohime
+= Speicherplatz 2: Momohime
 
 Slot 3: Kisuke
-= Slot 3: Kisuke
+= Speicherplatz 3: Kisuke
 
 Slot 3: Momohime
-= Slot 3: Momohime
+= Speicherplatz 3: Momohime
 
 Slot 4: Kisuke
-= Slot 4: Kisuke
+= Speicherplatz 4: Kisuke
 
 Slot 4: Momohime
-= Slot 4: Momohime
+= Speicherplatz 4: Momohime
 
 Slot 5: Kisuke
-= Slot 5: Kisuke
+= Speicherplatz 5: Kisuke
 
 Slot 5: Momohime
-= Slot 5: Momohime
+= Speicherplatz 5: Momohime
 
 Progress and the Chao garden are two files, and both open here. Times are in hundredths of a second: 6000 is one minute.
 = Fortschritt und Chao-Garten sind zwei Dateien, und beide öffnen sich hier. Zeiten stehen in Hundertstelsekunden: 6000 ist eine Minute.

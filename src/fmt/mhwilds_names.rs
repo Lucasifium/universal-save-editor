@@ -9,7 +9,7 @@ use std::sync::OnceLock;
 
 pub fn items() -> &'static [Item] {
     static ITEMS: OnceLock<Vec<Item>> = OnceLock::new();
-    ITEMS.get_or_init(|| super::mhrise_names::read_items(include_str!("data/mhwilds_items.tsv")))
+    ITEMS.get_or_init(|| super::mhrise_names::read_items(crate::packed_text!("fmt/data/mhwilds_items.tsv")))
 }
 
 pub fn item(id: i64) -> Option<&'static Item> {
@@ -21,7 +21,7 @@ pub fn item(id: i64) -> Option<&'static Item> {
 pub fn decorations() -> &'static [(i64, &'static str)] {
     static DECORATIONS: OnceLock<Vec<(i64, &'static str)>> = OnceLock::new();
     DECORATIONS.get_or_init(|| {
-        include_str!("data/mhwilds_decorations.tsv")
+        crate::packed_text!("fmt/data/mhwilds_decorations.tsv")
             .lines()
             .filter_map(|l| {
                 let (id, name) = l.split_once('\t')?;

@@ -7,6 +7,14 @@
 - God of War (2005): new screen for red orbs, health, magic, rage and upgrades (PlayStation 2).
 - Metal Gear Solid: new screen for health, weapons, ammo, rations and gear (PlayStation).
 - Xenogears: new screen for gold and the level, HP, EP and stats of the whole party (PlayStation).
+- The program is about a quarter smaller on disk, and files it has no screen for open faster.
+- Star Wars: Knights of the Old Republic I and II: feats and Force powers for every party member, and items by name.
+- World War Z: max every class and weapon, set prestige, and unlock outfits, charms and rewards.
+- Wreckfest: open cars5.ccrs to paint each car, or all of them at once.
+- Medieval Dynasty: item names for the bag and village storage, your villagers' mood, affection and skills, every recipe in one click, and the world rules. Saves of the co-op versions open too.
+- Single Player Tarkov: hideout stations, and a button to max every skill.
+- Ready or Not: a screen for your profile, to add completed missions and grades and open their rewards.
+- Gas Station Simulator: fuel, garage and warehouse levels, what you carry, and decorations. Saves where the station has no money open their screen again.
 - FlatOut 2: new screen for money.
 - Need for Speed: Underground: new screen for money.
 - The Godfather: The Game: new screen for money.

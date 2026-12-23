@@ -43,7 +43,7 @@ struct Tables {
 fn tables() -> &'static Tables {
     static T: OnceLock<Tables> = OnceLock::new();
     T.get_or_init(|| {
-        let src = include_str!("data/gen12.txt");
+        let src = crate::packed_text!("fmt/data/gen12.txt");
         let line = |k: &str| src.lines().find_map(|l| l.strip_prefix(k)).unwrap_or("");
         let split = |s: &str| s.split('|').map(str::to_string).collect::<Vec<_>>();
         fn base<const N: usize>(s: &str) -> Vec<Option<[u16; N]>> {

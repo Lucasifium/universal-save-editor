@@ -81,6 +81,7 @@ pub const MVC2_SPEC: Spec = Spec {
         Section { title: "General", rows: &[
             ("Level", "/General/Level"),
             ("Experience", "/General/Experience"),
+            ("Stages", "/Stages"),
         ] },
         Section { title: "Points", rows: &[
             ("D-Points", "/General/Points/D-pts."),
@@ -92,9 +93,6 @@ pub const MVC2_SPEC: Spec = Spec {
             ("Losses", "/General/Net Rank/Lose"),
             ("Draws", "/General/Net Rank/Draw"),
             ("Rank", "/General/Net Rank/Rank"),
-        ] },
-        Section { title: "General", rows: &[
-            ("Stages", "/Stages"),
         ] },
     ],
     lists: &[],

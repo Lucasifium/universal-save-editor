@@ -68,7 +68,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut offered = vec![("-".to_string(), u64::from(EMPTY))];
     offered.extend(ITEMS.iter().filter(|(id, _)| *id < STORY).map(|(id, n)| (n.to_string(), u64::from(*id))));
-    let mut item = |b: &mut Builder, path: &[&str], o: usize| match u16_at(d, o) {
+    let item = |b: &mut Builder, path: &[&str], o: usize| match u16_at(d, o) {
         id if id == EMPTY || id < STORY && ITEMS.iter().any(|(i, _)| *i == id) => {
             b.pick(path, o, Kind::U16, &offered);
         }
@@ -79,12 +79,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     };
     for i in 0..usize::from(d[BAG_SIZE]) + 2 {
-        item(&mut b, &["Bag", &format!("Slot {}", i + 1)], BAG + 2 * i);
+        item(&mut b, &["Bag", &format!("Slot {}", i + 1), "Item"], BAG + 2 * i);
     }
     for i in 0..STORAGE_SLOTS {
         // Rooms of the storage that were never used hold 0.
         if u16_at(d, STORAGE + 2 * i) != 0 {
-            item(&mut b, &["Storage", &format!("Slot {}", i + 1)], STORAGE + 2 * i);
+            item(&mut b, &["Storage", &format!("Slot {}", i + 1), "Item"], STORAGE + 2 * i);
         }
     }
     for i in 0..3 {
@@ -272,8 +272,8 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view.pointer("/Weapons/Toan 1/Weapon").unwrap(), "Dagger");
-        assert_eq!(doc.view.pointer("/Bag/Slot 1").unwrap(), "Bread");
-        doc.set("/Bag/Slot 3", "Repair Powder".into()).unwrap();
+        assert_eq!(doc.view.pointer("/Bag/Slot 1/Item").unwrap(), "Bread");
+        doc.set("/Bag/Slot 3/Item", "Repair Powder".into()).unwrap();
         doc.set("/Weapons/Toan 1/Attack", 50.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!((out[BAG_COUNT], out[BAG + 4], out[WEAPONS + 4]), (3, 177, 50));

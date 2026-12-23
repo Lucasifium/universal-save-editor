@@ -1261,7 +1261,7 @@ fn generic_unzip(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
 fn peel_pdx_sav(data: &[u8]) -> Option<(Layer, Vec<u8>)> {
     let h = fmt::pdxbin::SavHeader::read(data).filter(|h| h.zipped())?;
     let after = h.len + h.meta_len;
-    let zip_at = if data.get(after..after + 4) == Some(b"PK\x03\x04") { after } else { h.len + data[h.len..].windows(4).position(|w| w == b"PK\x03\x04")? };
+    let zip_at = if data.get(after..after + 4) == Some(b"PK\x03\x04") { after } else { h.len + crate::fmt::find_bytes(&data[h.len..], b"PK\x03\x04")? };
     let mut zip = zip::ZipArchive::new(Cursor::new(data)).ok()?;
     let mut out = Vec::new();
     zip.by_name("gamestate").ok()?.read_to_end(&mut out).ok()?;
@@ -1322,7 +1322,7 @@ fn zip_entry_close(archive: &[u8], name: &str, data: &[u8]) -> Result<Vec<u8>, S
 /// The top `name="…"` line of a Paradox game state, near its start.
 fn pdx_name_line(d: &[u8]) -> Option<(usize, usize)> {
     let head = &d[..d.len().min(4096)];
-    let start = if head.starts_with(b"name=\"") { 0 } else { head.windows(7).position(|w| w == b"\nname=\"")? + 1 };
+    let start = if head.starts_with(b"name=\"") { 0 } else { crate::fmt::find_bytes(head, b"\nname=\"")? + 1 };
     let end = head[start..].iter().position(|&c| c == b'\n').map(|i| start + i)?;
     Some((start, end))
 }
@@ -1854,7 +1854,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             // "DONE"; the table moves when the packed data changes size.
             let mut tail = footer.as_ref().clone();
             if tail.len() >= 8 && tail.ends_with(b"ENOD") {
-                if let Some(pos) = tail.windows(4).position(|w| w == b"EDON") {
+                if let Some(pos) = crate::fmt::find_bytes(&tail, b"EDON") {
                     let n = tail.len();
                     tail[n - 8..n - 4].copy_from_slice(&((out.len() + pos) as u32).to_le_bytes());
                 }
@@ -3152,7 +3152,7 @@ fn peel_hogwarts(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
     if !data.starts_with(b"GVAS") {
         return None;
     }
-    let at = data.windows(NAME.len()).position(|w| w == NAME)? + NAME.len();
+    let at = crate::fmt::find_bytes(data, NAME)? + NAME.len();
     if data.get(at..at + TYPE.len())? != TYPE {
         return None;
     }
@@ -3296,7 +3296,7 @@ pub fn cdpr_plain(data: &[u8]) -> Option<(usize, Vec<u8>, Vec<u8>)> {
 /// Cyberpunk 2077 / The Witcher 3: `FZLC`, chunk count, where the first chunk starts, then
 /// (compressed size, unpacked size, end) per chunk (the last one's end is left 0).
 fn peel_cdpr(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
-    let fzlc = data[..data.len().min(64)].windows(4).position(|w| w == b"FZLC")?;
+    let fzlc = crate::fmt::find_bytes(&data[..data.len().min(64)], b"FZLC")?;
     let u = |o: usize| data.get(o..o + 4).map(|b| u32::from_le_bytes(b.try_into().unwrap()) as usize);
     let n = u(fzlc + 4)?;
     let start = u(fzlc + 8)?;
@@ -5110,7 +5110,6 @@ mod tests {
 
     #[test]
     fn empty_and_damaged_files_say_why() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         let opts = |name: &str| Options::for_path(std::path::Path::new(name));
         let empty = decode_with(&[], &opts("slot1.sav"));
@@ -5125,7 +5124,6 @@ mod tests {
 
     #[test]
     fn old_terraria_files_say_how_to_update_them() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         let file = |version: i32, kind: u8| {
             let mut d = version.to_le_bytes().to_vec();
@@ -5347,7 +5345,6 @@ mod download_only_tests {
 #[cfg(test)]
 mod second_look_tests {
     use super::*;
-    use base64::Engine as _;
 
     fn data(n: u32) -> Vec<u8> {
         (0..n).flat_map(|i| (i.wrapping_mul(2_654_435_761) >> 9).to_le_bytes()).collect()

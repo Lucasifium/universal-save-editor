@@ -14,7 +14,7 @@ pub const KIND: &str = "Breath of the Wild save";
 const HEADERS: [u32; 16] = [
     0x24e2, 0x24ee, 0x2588, 0x29c0, 0x2a46, 0x2f8e, 0x3ef8, 0x3ef9, 0x471a, 0x471b, 0x471b, 0x471e, 0x0f423d, 0x0f423e, 0x0f423f, 0x4730,
 ];
-const ITEMS_DATA: &str = include_str!("data/botw_items.txt");
+static ITEMS_DATA: std::sync::LazyLock<&str> = std::sync::LazyLock::new(|| crate::packed_text!("fmt/data/botw_items.txt"));
 const MAX_ITEMS: usize = 420;
 
 fn u32_at(d: &[u8], at: usize, be: bool) -> Option<u32> {

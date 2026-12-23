@@ -253,7 +253,7 @@ fn walk(r: &mut R) -> Result<(), String> {
 /// Story flags and numbers the editor has a name for: (is a flag, id, section, label).
 /// From Trilogy Save Editor's plot databases (Karlitos, CeCILL-2.1, which allows use under the GPL).
 fn plot_names(me3: bool) -> impl Iterator<Item = (bool, usize, &'static str, &'static str)> {
-    let text = if me3 { include_str!("data/me3_plot.tsv") } else { include_str!("data/me2_plot.tsv") };
+    let text = if me3 { crate::packed_text!("fmt/data/me3_plot.tsv") } else { crate::packed_text!("fmt/data/me2_plot.tsv") };
     text.lines().filter_map(|l| {
         let mut c = l.split('\t');
         let (kind, id, section, label) = (c.next()?, c.next()?.parse().ok()?, c.next()?, c.next()?);

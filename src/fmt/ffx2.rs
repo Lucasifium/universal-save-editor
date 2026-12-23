@@ -204,7 +204,7 @@ mod ffx {
     pub const NO_ABILITY: u64 = 0xFF;
     /// Rows of the names table that start with `tag` (tab-separated; see data/ffx.txt).
     pub fn table(tag: char) -> impl Iterator<Item = Vec<&'static str>> {
-        include_str!("data/ffx.txt").lines().filter(move |l| l.starts_with(tag)).map(|l| l.split('\t').collect())
+        crate::packed_text!("fmt/data/ffx.txt").lines().filter(move |l| l.starts_with(tag)).map(|l| l.split('\t').collect())
     }
 }
 

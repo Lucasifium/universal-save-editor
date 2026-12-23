@@ -41,7 +41,7 @@ fn items() -> &'static HashMap<usize, (u8, &'static str)> {
     static N: OnceLock<HashMap<usize, (u8, &'static str)>> = OnceLock::new();
     N.get_or_init(|| {
         let mut out = HashMap::new();
-        for line in include_str!("data/amalur_items.tsv").lines() {
+        for line in crate::packed_text!("fmt/data/amalur_items.tsv").lines() {
             let mut p = line.split('\t');
             let (Some(group), Some(name), Some(ids)) = (p.next(), p.next(), p.next()) else { continue };
             out.extend(ids.split(' ').filter_map(|id| Some((id.parse().ok()?, (*group.as_bytes().first()?, name)))));
@@ -322,7 +322,7 @@ mod tests {
     }
 
     fn of(group: &str) -> u32 {
-        include_str!("data/amalur_items.tsv").lines().find(|l| l.starts_with(group)).and_then(|l| l.rsplit(['\t', ' ']).next()).unwrap().parse().unwrap()
+        crate::packed_text!("fmt/data/amalur_items.tsv").lines().find(|l| l.starts_with(group)).and_then(|l| l.rsplit(['\t', ' ']).next()).unwrap().parse().unwrap()
     }
 
     fn body() -> Vec<u8> {

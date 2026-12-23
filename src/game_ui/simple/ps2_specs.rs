@@ -934,7 +934,7 @@ pub const DARK_CLOUD: Spec = Spec {
         Table { title: tx("Characters"), path: "/Characters", name: &[], cols: &[(tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("Defense"), "/Defense")], only: &[], names: &[] },
         Table { title: tx("Weapons"), path: "/Weapons", name: &[], cols: &[(tx("Weapon"), "/Weapon"), (tx("Level"), "/Level"), (tx("Attack"), "/Attack"), (tx("Endurance"), "/Endurance"), (tx("Speed"), "/Speed"), (tx("Magic"), "/Magic"), (tx("WHP"), "/WHP"), (tx("Max WHP"), "/Max WHP")], only: &[], names: &[] },
         Table { title: tx("Quick slots"), path: "/Quick slots", name: &[], cols: &[(tx("Item"), "/Item"), (tx("Quantity"), "/Quantity")], only: &[], names: &[] },
-        Table { title: tx("Bag"), path: "/Bag", name: &[], cols: &[(tx("Item"), "")], only: &[], names: &[] },
-        Table { title: tx("Storage"), path: "/Storage", name: &[], cols: &[(tx("Item"), "")], only: &[], names: &[] },
+        Table { title: tx("Bag"), path: "/Bag", name: &[], cols: &[(tx("Item"), "Item")], only: &[], names: &[] },
+        Table { title: tx("Storage"), path: "/Storage", name: &[], cols: &[(tx("Item"), "Item")], only: &[], names: &[] },
     ],
 };
