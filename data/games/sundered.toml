@@ -1,7 +1,7 @@
 name = "Sundered: Eldritch Edition"
 tab = "Eshe"
 accent = [150, 60, 160]
-kind = ".NET BinaryFormatter (0, Culture=neutral, PublicKeyToken=null]])"
+kind = ".NET BinaryFormatter (List)"
 markers = ["/0/shards", "/0/elderFragments"]
 subtitle = '''SAVE_GAME.sav from %USERPROFILE%\AppData\LocalLow\Thunder Lotus Games\Sundered. Shards, elder fragments and play time of all three slots. Close the game first.'''
 tiles = [

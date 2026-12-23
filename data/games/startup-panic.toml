@@ -1,7 +1,7 @@
 name = "Startup Panic"
 tab = "Company"
 accent = [90, 120, 230]
-kind = ".NET BinaryFormatter (0, Culture=neutral, PublicKeyToken=null]])"
+kind = ".NET BinaryFormatter (List)"
 markers = ["/0/_companyProperties/_cash", "/0/_companyProperties/contractpoint", "/0/_companyProperties/traitpoint"]
 subtitle = '<name>.gd (one file per slot) from AppData\LocalLow\Algorock\Startup Panic. Cash, trait points, contract points and the skills of every employee. Close the game first.'
 tiles = [

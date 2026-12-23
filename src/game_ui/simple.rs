@@ -1796,6 +1796,15 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn a_dotnet_screen_asks_for_a_plain_class_name() {
+        // The reader names a generic list `List`, without the parts and versions after its name.
+        for s in all() {
+            let class = s.kind.and_then(|k| k.strip_prefix(".NET BinaryFormatter ("));
+            assert!(class.is_none_or(|c| !c.contains([',', '`', '['])), "{}: {:?}", s.name, s.kind);
+        }
+    }
+
+    #[test]
     fn a_class_path_is_named_by_its_last_part() {
         let t = Table { title: "Bag", path: "/Bag", name: &[], only: &[], names: &[("Fuel_CoalSlug", "Coal slug")], cols: &[] };
         assert_eq!(table_row_name(&t, "/Game/Core/Fuel/Fuel_CoalSlug.Fuel_CoalSlug_C".into()), "Coal slug");

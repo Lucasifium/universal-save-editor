@@ -1,5 +1,6 @@
-//! Overlord and Overlord II saves (`slotN.osg.tzf`, `slotN.osg`). The first game packs the
-//! file: its unpacked size, then one zlib stream. Inside is a big-endian 1, `OSG` and a tree of
+//! Overlord and Overlord II saves (`slotN.osg.tzf`, `slotN.osg`). The first game packs the file:
+//! its unpacked size, then one zlib stream, then 0xDEADBEEF, 0xFEEDDEAF, the CRC-32 of everything
+//! before them without its final complement, and a zero. Inside is a big-endian 1, `OSG` and a tree of
 //! numbered values. Each group starts with a list of its values: a byte with the count of short
 //! entries (a one-byte number and offset), with the top bit set when a 32-bit count of long
 //! entries follows. Offsets count from the end of the list. The gold is value 0x1D of group
@@ -15,6 +16,8 @@ use std::ops::Range;
 pub const KIND: &str = "Overlord save";
 pub const KIND2: &str = "Overlord II save";
 const HEAD: &[u8] = &[0, 0, 0, 1, b'O', b'S', b'G', 0, 0, 0x46, 0, 0x37];
+/// What follows the packed part starts with these two numbers.
+const MARK: &[u8] = &[0xEF, 0xBE, 0xAD, 0xDE, 0xAF, 0xDE, 0xED, 0xFE];
 const MAX_INNER: usize = 64 << 20;
 
 fn unpack(d: &[u8]) -> Option<Vec<u8>> {
@@ -27,11 +30,27 @@ fn unpack(d: &[u8]) -> Option<Vec<u8>> {
     (out.len() == size && out.starts_with(HEAD)).then_some(out)
 }
 
-fn pack(_outer: &[u8], inner: &[u8]) -> Vec<u8> {
+fn pack(outer: &[u8], inner: &[u8]) -> Vec<u8> {
     let mut z = ZlibEncoder::new((inner.len() as u32).to_le_bytes().to_vec(), Compression::default());
     // Writing into a list in memory does not fail.
     let _ = z.write_all(inner);
-    z.finish().unwrap_or_default()
+    let mut out = z.finish().unwrap_or_default();
+    let mut tail = tail(outer).to_vec();
+    if tail.starts_with(MARK) && tail.len() >= 12 {
+        tail[8..12].copy_from_slice(&crate::fmt::crc32_raw(!0, &out).to_le_bytes());
+    }
+    out.extend(tail);
+    out
+}
+
+/// What follows the packed part.
+fn tail(outer: &[u8]) -> &[u8] {
+    let Some(packed) = outer.get(4..) else { return &[] };
+    let mut z = ZlibDecoder::new(packed);
+    match std::io::copy(&mut z, &mut std::io::sink()) {
+        Ok(_) => packed.get(z.total_in() as usize..).unwrap_or(&[]),
+        Err(_) => &[],
+    }
 }
 
 /// The value `id` of the group in `at`.
@@ -116,6 +135,20 @@ mod tests {
             assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Gold"], 1_000_000);
         }
         assert_eq!(parse(&first).unwrap().view["Most minions"], 35);
+    }
+
+    #[test]
+    fn the_checksum_at_the_end_follows() {
+        let mut first = pack(&[], &made());
+        let sum = crate::fmt::crc32_raw(!0, &first).to_le_bytes();
+        first.extend([MARK, &sum, &[0; 4]].concat());
+        let mut doc = parse(&first).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), first);
+        doc.set("/Gold", 77.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        let (body, end) = out.split_at(out.len() - 16);
+        assert_eq!(end, [MARK, &crate::fmt::crc32_raw(!0, body).to_le_bytes(), &[0; 4]].concat());
+        assert_eq!(parse(&out).unwrap().view["Gold"], 77);
     }
 
     #[test]

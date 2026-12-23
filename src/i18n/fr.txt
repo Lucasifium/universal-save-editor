@@ -16133,8 +16133,8 @@ A ysf_NN.nacci save (the cipher and both checksums are handled). Level, HP, expe
 ADF
 = ADF
 
-ADR classes (bitmask 0–63)
-= Classes ADR (masque de bits 0–63)
+ADR classes (0–63)
+= Classes ADR (0–63)
 
 AGL
 = AGL

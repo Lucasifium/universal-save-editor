@@ -191,6 +191,8 @@ fn needs_app(g: &GameInfo) -> bool {
 /// a compression library that only an installed game provides.
 const NEEDS_APP: &[&str] = &[
     "Atomic Heart",
+    "Blood Bowl 2",
+    "Car Dealer Simulator",
     "Death Stranding (Director's Cut)",
     "Deathloop",
     "Drakensang: River of Time",
@@ -198,6 +200,7 @@ const NEEDS_APP: &[&str] = &[
     "F1 Manager 2022",
     "Flash and AIR games (.sol saves)",
     "Hogwarts Legacy",
+    "Madballs in Babo: Invasion",
     "Mewgenics",
     "Palworld",
     "Project Zomboid",
@@ -2550,6 +2553,33 @@ fn every_published_game_count_matches_the_catalog() {
             panic!("{}: exact game count {n} at byte {at}: run `cargo test --release --lib build_site -- --ignored`", f.display());
         }
     }
+}
+
+/// Every game with a screen has a row of its own in GAMES.md, or shares one that names it.
+#[test]
+fn games_list_has_every_screen() {
+    let rows = readme_rows();
+    let names: Vec<String> = rows.iter().map(|r| norm(&r.0)).collect();
+    let missing: Vec<&str> = GAMES
+        .iter()
+        .filter(|g| has_screen(g))
+        .filter(|g| {
+            let short = norm(g.name.split(" (").next().unwrap_or(g.name));
+            let shared = match g.name {
+                "Dishonored 2 / Death of the Outsider" => "dishonored 2",
+                "Like a Dragon Gaiden: The Man Who Erased His Name" => "like a dragon gaiden",
+                "The Legend of Zelda: Oracle of Seasons (Game Boy Color, emulator saves)" => "oracle of ages and oracle of seasons",
+                "The Sims 2 / The Sims 2 Legacy Collection" => "the sims 2",
+                "S.T.A.L.K.E.R.: Call of Pripyat" => "call of pripyat",
+                "S.T.A.L.K.E.R.: Clear Sky" => "clear sky",
+                n if n.starts_with("Farming Simulator ") => "farming simulator 15 17 19 22 and 25",
+                _ => &short,
+            };
+            !names.iter().any(|n| n.contains(shared)) && readme_row(g, &rows).is_none_or(|(score, _)| score < 60)
+        })
+        .map(|g| g.name)
+        .collect();
+    assert!(missing.is_empty(), "no row in GAMES.md for {missing:#?}");
 }
 
 /// The "More save editors" lists must depend only on the catalog: building twice gives the same
