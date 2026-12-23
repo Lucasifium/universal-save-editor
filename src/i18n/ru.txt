@@ -62684,3 +62684,81 @@ Abilities (slot 3)
 
 Keys (slot 3)
 = Ключи (слот 3)
+
+*.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
+= *.sav из Documents\My Games\Amnesia Rebirth\Main\<user>. Количество всего, что несёт Таси: спички, масло, лауданум и остальное. Сначала закройте игру.
+
+Game screen: the amount of everything Tasi carries: matchbooks, oil, laudanum and the rest
+= Экран игры: количество всего, что несёт Таси: спички, масло, лауданум и остальное
+
+*.sav from Documents\My Games\Amnesia The Bunker\Main\<user>. Health, generator fuel, and the amount of everything in your bag, ammunition included. Close the game first.
+= *.sav из Documents\My Games\Amnesia The Bunker\Main\<user>. Здоровье, топливо генератора и количество всего в сумке, включая патроны. Сначала закройте игру.
+
+Game screen: health, generator fuel, and the amount of everything in your bag, ammunition included
+= Экран игры: здоровье, топливо генератора и количество всего в сумке, включая патроны
+
+SaveGameData_*.sav from %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Energy, crafting resources, loaded ammo, and every stack in your inventory and storage. Close the game first.
+= SaveGameData_*.sav из %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Энергия, ресурсы для создания, заряженные патроны и каждая стопка в инвентаре и хранилище. Сначала закройте игру.
+
+Game screen: energy, crafting resources, loaded ammo, and every stack in your inventory and storage
+= Экран игры: энергия, ресурсы для создания, заряженные патроны и каждая стопка в инвентаре и хранилище
+
+AutoSave*.ism from %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Health, the pills taken, and ammo for every weapon. Close the game first.
+= AutoSave*.ism из %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Здоровье, принятые таблетки и патроны для каждого оружия. Сначала закройте игру.
+
+Game screen: health, the pills taken, and ammo for every weapon
+= Экран игры: здоровье, принятые таблетки и патроны для каждого оружия
+
+SaveSlot*.sav from %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>. Faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings. Close the game first.
+= SaveSlot*.sav из %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>. Вера, улучшения здоровья, выносливости и рассудка, прочность оружия, лечебные предметы и подношения. Сначала закройте игру.
+
+Game screen: faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings
+= Экран игры: вера, улучшения здоровья, выносливости и рассудка, прочность оружия, лечебные предметы и подношения
+
+Henri
+= Анри
+
+Hinako
+= Хинако
+
+Generator fuel
+= Топливо генератора
+
+Chemicals or metal scraps (1)
+= Химикаты или металлолом (1)
+
+Chemicals or metal scraps (2)
+= Химикаты или металлолом (2)
+
+Health pills
+= Таблетки здоровья
+
+Stamina pills
+= Таблетки выносливости
+
+Speed pills
+= Таблетки скорости
+
+Stealth pills
+= Таблетки скрытности
+
+Loaded pistol rounds
+= Патроны в пистолете
+
+Loaded shotgun shells
+= Патроны в дробовике
+
+Loaded flares
+= Заряженные сигнальные ракеты
+
+Flashlight charge
+= Заряд фонарика
+
+Stamina upgrades
+= Улучшения выносливости
+
+Sanity upgrades
+= Улучшения рассудка
+
+Dark Shrine weapons
+= Оружие Тёмного святилища

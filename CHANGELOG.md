@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Cronos: The New Dawn: new screen for Energy, crafting resources and every stack of ammo and healing items.
+- Amnesia: Rebirth: new screen for matchbooks, oil, laudanum and everything else you carry.
+- Amnesia: The Bunker: new screen for health, generator fuel and everything in the bag.
+- In Sound Mind: new screen for health, pills and ammo.
+- SILENT HILL f: new screen for Faith, upgrades, weapon durability and items.
 - Faint text, chips and dialogs are easier to read in both themes, maps can be moved and zoomed from the keyboard, and screen readers now name the items in inventory grids.
 - Narita Boy: new screen for health, abilities and keys.
 - Tunche: new screen for shards, charges and every hero's coins and experience.
