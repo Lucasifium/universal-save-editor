@@ -431,7 +431,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("The Bard's Tale", "rpg"),
     ("The Dark Occult", "survival"),
     ("The Disappearing of Gensokyo", "action"),
-    ("The Elder Scrolls Adventures: Redguard", "adventure"),
+    ("The Elder Scrolls Adventures: Redguard", "rpg"),
     ("The Fall: Last Days of Gaia", "rpg"),
     ("The Last Hero of Nostalgaia", "soulslike"),
     ("The Last Remnant", "rpg"),
