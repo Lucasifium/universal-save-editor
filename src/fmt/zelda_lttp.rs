@@ -23,7 +23,9 @@ pub(crate) fn valid(d: &[u8], n: usize) -> bool {
 
 pub fn looks(d: &[u8]) -> bool {
     // Nothing in the file names the game: three slots whose sums fit, and at least one is in use.
+    // A PlayStation memory card block ("SC") has this size too.
     d.len() == 0x2000
+        && !d.starts_with(b"SC")
         && (0..3).any(|n| u16::from_le_bytes([d[n * SLOT + 0x36c], d[n * SLOT + 0x36d]]) != 0)
         && (0..3).filter(|&n| valid(d, n)).count() >= 1
         && (0..3).all(|n| d[n * SLOT + 0x36c] <= 160)

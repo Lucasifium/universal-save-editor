@@ -330,6 +330,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
+| F.I.S.T.: Forged In Shadow Torch | *Rayton*: money, data disks, health and stamina. |
 | F1 Manager 2022 | *Team*: your team's money, with the manager, team and season shown. The 2023 and 2024 games use the same container. |
 | Fable Anniversary | *Hero*: gold, morality from -2,000 to 2,000, renown level and age. *Experience*: the general, strength, skill and will experience left to spend. From `AutoSave` and the `Manual - Save` files (PC). |
 | Fable III | *Hero*: gold, the royal treasury, guild seals and morality. Saves locked to a Games for Windows - Live account can only be viewed |
@@ -365,7 +366,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Final Fantasy XV (Windows Edition) | *Party*: gil, ability points and medals. Every character's level, HP / MP and stats, the experience waiting to be banked at the next rest, total experience and kills. Item amounts in every bag by name, with a **Max crafting materials** button that fills every treasure to 99. |
 | Final Fantasy XVI (PC) | *Clive*: gil and Ability Points, with level and max HP shown. Every consumable and material you have picked up, with a **Max crafting materials** button (99, 999 or 9999 per material, as the game's Items menu shows them). Needs your own installed copy of the game. |
 | Fishing Sim World | *Angler*: points to spend, level, experience, and how many of each species you caught with the best weight. |
-| F.I.S.T.: Forged In Shadow Torch | *Rayton*: money, data disks, health and stamina. |
 | Five Nights at Freddy's | *Night*: night and stars. |
 | Five Nights at Freddy's 2 | *Night*: night and stars. |
 | Five Nights at Freddy's 3 | *Night*: night, stars and the good ending. |
@@ -896,8 +896,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
-| Sable | *Belongings*: Cuts, and everything you carry with how many. |
 | S.T.A.L.K.E.R. (Shadow of Chernobyl, Clear Sky, Call of Pripyat) | *Stalker*: your money, rank and reputation, how many medkits, food, grenades and ammo boxes you carry, the rounds in each box, and how worn your weapons and suits are. Name, health and other items are shown only. The save may change size. |
+| Sable | *Belongings*: Cuts, and everything you carry with how many. |
 | Sacred 2: Fallen Angel | *Hero*: gold, the attribute and skill points left to spend, all six attributes and every skill up to the hero's level |
 | Saints Row (2022) | *Player*: cash, experience, perks and weapon skins, from a `.sf_pc` file. |
 | Saints Row 2 | *Boss*: cash, from a `.bbsave` file. |
