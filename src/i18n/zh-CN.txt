@@ -4023,6 +4023,135 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 勾选后保存，露娜伊斯便会拥有它。只列出你还没有的东西，法术和戒指需要先有对应的法球。物品和装备从一件开始。门禁卡和剧情物品不在此列。
 
+# src/game_ui/Dying Light
+
+Agility, Power and Survivor go up to 24–25 (Legend higher). The game may work a level out again from the experience, so raise both.
+= 敏捷、力量和幸存者最高 24–25 级（传奇更高）。游戏可能会根据经验重新计算等级，所以两者都要提高。
+
+Skill tree levels (every copy the save keeps is changed together). The game may work a level out again from the experience in that tree.
+= 技能树等级（存档中的所有副本会一起更改）。游戏可能会根据该技能树的经验重新计算等级。
+
+Stash ammo
+= 储藏库弹药
+
+Stash weapons
+= 储藏库武器
+
+# src/game_ui/Star Wars Jedi
+
+Adds every outfit, paint and part to choose from. What Cal is wearing stays the same.
+= 添加所有可选的服装、涂装和部件。卡尔当前的穿戴保持不变。
+
+BD-1
+= BD-1
+
+BD-1 colors
+= BD-1 配色
+
+Blaster
+= 爆能枪
+
+Close the game first. Skill points are what the skill tree spends.
+= 请先关闭游戏。技能点用于技能树。
+
+Everything is unlocked already.
+= 已全部解锁。
+
+Facial hair
+= 胡须
+
+Game screen (shared with Fallen Order): skill points, skills, abilities and perks, stims, health and Force upgrades, outfits, hair, lightsaber, blaster and BD-1 parts, paints and materials
+= 游戏界面（与 Fallen Order 共用）：技能点、技能、能力和特长、治疗针、生命值和原力升级、服装、发型、光剑、爆能枪和 BD-1 部件、涂装和材质
+
+Game screen: skill points, skills and abilities, stims, health and Force upgrades, lightsaber parts, ponchos, outfits and paints, secrets and map progress, deaths
+= 游戏界面：技能点、技能和能力、治疗针、生命值和原力升级、光剑部件、斗篷、服装和涂装、秘密和地图进度、死亡次数
+
+Jackets
+= 夹克
+
+Lightsaber emitters
+= 光剑发射器
+
+Lightsaber metals
+= 光剑金属材质
+
+Lightsaber sleeves
+= 光剑套筒
+
+Lightsaber switches
+= 光剑开关
+
+Mantis paints
+= 螳螂号涂装
+
+Paints and materials
+= 涂装和材质
+
+Pants
+= 裤子
+
+Perk slots found
+= 已找到的特长栏位
+
+Ponchos
+= 斗篷
+
+SaveGame00.sav and on, one file for each journey.
+= SaveGame00.sav 及后续文件，每段旅程一个文件。
+
+Shirts
+= 衬衫
+
+Skill points stay as they are.
+= 技能点保持不变。
+
+Stim canisters found
+= 已找到的治疗针容器
+
+Story abilities
+= 剧情能力
+
+The story hands these out one by one. Getting one early can let you reach places before the game expects you there.
+= 这些会随剧情逐一获得。提前获得可能让你先于游戏安排到达某些地点。
+
+Unlock every cosmetic
+= 解锁所有外观
+
+Unlock every perk
+= 解锁所有特长
+
+Unlock every skill
+= 解锁所有技能
+
+# src/game_ui/survival.rs
+
+Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
+= 更改金钱、等级或 XP 只会改动存档；存档列表中的摘要会在游戏下次保存时更新。
+
+Every perk is learned already.
+= 所有特长都已习得。
+
+Every skill is at 10 already.
+= 所有技能都已是 10。
+
+Gives the ranger shown every perk listed here.
+= 为当前显示的游侠添加此处列出的所有特长。
+
+Learn every perk
+= 习得所有特长
+
+Perks the ranger already has stay ticked. A perk the game ties to a skill works best once that skill is high enough.
+= 游侠已有的特长保持勾选。与技能挂钩的特长在该技能足够高时效果最好。
+
+Ranger HQ
+= 游侠总部
+
+Sets every skill of the ranger shown to 10.
+= 将当前显示的游侠的所有技能设为 10。
+
+Things the party doesn't carry. Set how many to put in the inventory when you save.
+= 队伍没有携带的物品。设置保存时放入物品栏的数量。
+
 # src/game_ui/kotor.rs
 
 Game screen: the player and party members (attributes, skills, feats, Force powers, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
@@ -14324,9 +14453,6 @@ Agent
 Agility
 = 敏捷
 
-Agility, Power and Survivor go up to 24–25 (Legend higher). Inventory and money aren't decoded yet; use Value search for those.
-= 敏捷、力量和幸存者最高可达 24–25（传奇更高）。物品栏和金钱尚未解码；请使用数值搜索。
-
 Air Dash
 = 空中冲刺
 
@@ -17808,9 +17934,6 @@ Items and currencies
 Item names come from the game's data; an item the editor doesn't know yet shows as Item and its number. 999 is the most the editor lets you set.
 = 物品名称来自游戏数据；编辑器尚不认识的物品显示为 Item 加编号。编辑器允许设置的最大值为 999。
 
-Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
-= 物品按模板名称显示。修改金钱、等级或经验只会更新存档；存档列表中的摘要会在游戏下次存档时更新。
-
 Items by their game resource name. Stack sizes (arrows, potions) and charges (wands) can be changed; items without either show –. Items can't be added here.
 = 物品按游戏资源名称显示。可修改堆叠数(箭、药水)和充能(法杖);两者都没有的物品显示 –。此处无法添加物品。
 
@@ -18987,9 +19110,6 @@ Only the entries this save has are shown. Opening a stag station only unlocks th
 Only the host's save counts in a multiplayer game.
 = 多人游戏中只有主机的存档有效。
 
-Only the skills a ranger has put points in are saved. A skill the editor has no name for shows its number.
-= 仅保存游骑兵已投入点数的技能。编辑器中没有名称的技能会显示其编号。
-
 Only useful if you own the DLC
 = 仅在拥有 DLC 时有用
 
@@ -19967,9 +20087,6 @@ SaveData-<n>_Character_<slot>.sav. Ergo held is what you can spend; the level is
 
 SaveData.bin: eight Mania Mode and three Encore Mode slots. Emeralds are a bit field (127 = all seven).
 = SaveData.bin:八个 Mania Mode 存档位和三个 Encore Mode 存档位。翡翠为位字段(127 = 全部七颗)。
-
-SaveGame00.sav / SaveGameNN.sav. The zlib-packed actor records are opened and packed again on save.
-= SaveGame00.sav / SaveGameNN.sav。经 zlib 压缩的角色记录会被解开，并在保存时重新压缩。
 
 SaveGameData0.sav (the SAVE header and zlib packing are handled). pg, difficulty, each party member's level, experience, HP, MP and special ability points, and the item counts.
 = SaveGameData0.sav(已处理 SAVE 头和 zlib 压缩)。pg、难度，以及每位队员的等级、经验、HP、MP 和特殊能力点数，还有物品数量。
@@ -36928,9 +37045,6 @@ Game screen (original 2017 release): Cole; the tagged profile has no checksum an
 Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (lower only), the weapon-element stacks you own with a Max crafting materials button, and each progressed officer's skill points; both AES blocks and their seeds are handled
 = 游戏界面（原版和 Ultimate 版）：Gems、Crystals、Growth Points、Skill Orbs（只能调低）、你拥有的武器属性素材堆叠（带“制作材料拉满”按钮），以及每位已推进武将的技能点；两个 AES 区块及其种子都会处理
 
-Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save
-= 游戏界面（与 Fallen Order 共用）：技能点（未使用的和总数）、治疗针、生命值和原力升级、秘密和地图进度、死亡次数。经 zlib 压缩的角色记录会被解开，并在保存时重新压缩
-
 Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save
 = 游戏界面（故事模式，PC）：现金、荣誉、生命、耐力和死神之眼的核心及经验、负重、已存生命值、营地资金、挎包中的弹药、消耗品、草药和补给（含金条）、马匹的羁绊经验、污垢和饥饿度、每把枪的磨损、锈蚀、烟灰和脏污、17 项统计数据和时钟；会显示悬赏。缺少的补给可添加到挎包中（实验性）。九项故事挑战的挑战等级，以及图鉴的已研究、已发现和已拥有勾选项。会解密，重新写入所有校验和，并在保存时加密
 
@@ -37593,9 +37707,6 @@ Game screen: shark level, play time and story progress. The save's extra data af
 
 Game screen: silver, health, stamina, mana, hunger, thirst, sleep and the burnt (reduced maximum) vitals of the character. The gzip-compressed XML is unpacked and packed again
 = 游戏界面：银币、生命值、耐力、法力值、饥饿、口渴、睡眠，以及角色被灼伤（最大值降低）的各项生命指标。经 gzip 压缩的 XML 会被解包并重新打包
-
-Game screen: skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save
-= 游戏界面：技能点（未使用的和总数）、治疗针、生命值和原力升级、秘密和地图进度、死亡次数。经 zlib 压缩的角色记录会被解开，并在保存时重新压缩
 
 Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids
 = 游戏界面：每位角色的技能点、经验、等级和物品栏数量、制作资源库存和安全屋储物。物品名称取自其游戏内 ID
@@ -38838,9 +38949,6 @@ Close the game first. Life counts quarters: 4 is one cell (the game's most is 15
 
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = 请先关闭游戏。金钱按除以 10 存储；游戏上限为 99,990。成就不显示。
-
-Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
-= 请先关闭游戏。技能点用于技能树消耗。已解锁的能力以长度会变化的文本保存，因此保持不动。
 
 Close the game first. The Chaos Emerald number is a bit field: Green 1, Yellow 2, Purple 4, Pink 8, Grey 16, Blue 32, Red 64 (127 = all). Play times and the extras are not shown.
 = 请先关闭游戏。Chaos Emerald 数值是位字段：绿 1、黄 2、紫 4、粉 8、灰 16、蓝 32、红 64（127 = 全部）。游戏时间和额外内容不显示。
@@ -50955,9 +51063,6 @@ SAVEGAME.sav: the player and the party members. Credits, party XP, influence, co
 
 Shepard, resources and the squad from player.sav. Paragon and Renegade live in state.sav (pick it from the archive's entries).
 = player.sav 中的薛帕德、资源和小队。楷模值和叛徒值位于 state.sav（请从存档包的条目中选择）。
-
-Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level from the points earned in that tree.
-= 技能树等级（存档中保留的每一份副本会一起修改）。游戏可能根据在该技能树中获得的点数重新计算等级。
 
 The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
 = 游戏设置和各个文明。每个文明都可以交给人类玩家或 AI，还可以更改当前轮到谁（与热座和 Play Your Damn Turn 对局相同）。金币、信仰值和地图位于存档的压缩部分，尚未解析。

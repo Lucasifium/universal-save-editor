@@ -4023,6 +4023,135 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Hak etwas an und speichere; Lunais hat es ab dann. Aufgeführt ist nur, was dir noch fehlt, und ein Zauber oder Ring braucht zuerst seinen Orb. Gegenstände und Ausrüstung beginnen mit einem Stück. Schlüsselkarten und Storygegenstände fehlen hier.
 
+# src/game_ui/Dying Light
+
+Agility, Power and Survivor go up to 24–25 (Legend higher). The game may work a level out again from the experience, so raise both.
+= Beweglichkeit, Kraft und Überlebender gehen bis 24–25 (Legende höher). Das Spiel berechnet eine Stufe eventuell neu aus der Erfahrung, also erhöhe beides.
+
+Skill tree levels (every copy the save keeps is changed together). The game may work a level out again from the experience in that tree.
+= Stufen der Fertigkeitsbäume (alle Kopien im Spielstand werden zusammen geändert). Das Spiel berechnet eine Stufe eventuell neu aus der Erfahrung in diesem Baum.
+
+Stash ammo
+= Munition im Lager
+
+Stash weapons
+= Waffen im Lager
+
+# src/game_ui/Star Wars Jedi
+
+Adds every outfit, paint and part to choose from. What Cal is wearing stays the same.
+= Fügt alle Outfits, Lackierungen und Teile zur Auswahl hinzu. Was Cal gerade trägt, bleibt gleich.
+
+BD-1
+= BD-1
+
+BD-1 colors
+= BD-1-Farben
+
+Blaster
+= Blaster
+
+Close the game first. Skill points are what the skill tree spends.
+= Schließe zuerst das Spiel. Mit Fertigkeitspunkten bezahlst du im Fertigkeitsbaum.
+
+Everything is unlocked already.
+= Es ist bereits alles freigeschaltet.
+
+Facial hair
+= Bart
+
+Game screen (shared with Fallen Order): skill points, skills, abilities and perks, stims, health and Force upgrades, outfits, hair, lightsaber, blaster and BD-1 parts, paints and materials
+= Spielansicht (gemeinsam mit Fallen Order): Fertigkeitspunkte, Fertigkeiten, Fähigkeiten und Talente, Stims, Gesundheits- und Macht-Upgrades, Outfits, Frisuren, Teile für Lichtschwert, Blaster und BD-1, Lackierungen und Materialien
+
+Game screen: skill points, skills and abilities, stims, health and Force upgrades, lightsaber parts, ponchos, outfits and paints, secrets and map progress, deaths
+= Spielansicht: Fertigkeitspunkte, Fertigkeiten und Fähigkeiten, Stims, Gesundheits- und Macht-Upgrades, Lichtschwertteile, Ponchos, Outfits und Lackierungen, Geheimnisse und Kartenfortschritt, Tode
+
+Jackets
+= Jacken
+
+Lightsaber emitters
+= Lichtschwert-Emitter
+
+Lightsaber metals
+= Lichtschwert-Metalle
+
+Lightsaber sleeves
+= Lichtschwert-Hülsen
+
+Lightsaber switches
+= Lichtschwert-Schalter
+
+Mantis paints
+= Mantis-Lackierungen
+
+Paints and materials
+= Lackierungen und Materialien
+
+Pants
+= Hosen
+
+Perk slots found
+= Gefundene Talentplätze
+
+Ponchos
+= Ponchos
+
+SaveGame00.sav and on, one file for each journey.
+= SaveGame00.sav und folgende, eine Datei pro Reise.
+
+Shirts
+= Hemden
+
+Skill points stay as they are.
+= Die Fertigkeitspunkte bleiben unverändert.
+
+Stim canisters found
+= Gefundene Stim-Behälter
+
+Story abilities
+= Story-Fähigkeiten
+
+The story hands these out one by one. Getting one early can let you reach places before the game expects you there.
+= Diese vergibt die Story nach und nach. Hast du eine zu früh, erreichst du Orte, bevor das Spiel dich dort erwartet.
+
+Unlock every cosmetic
+= Alle Kosmetik freischalten
+
+Unlock every perk
+= Alle Talente freischalten
+
+Unlock every skill
+= Alle Fertigkeiten freischalten
+
+# src/game_ui/survival.rs
+
+Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
+= Änderungen an Geld, Stufen oder XP ändern nur den Spielstand; die Übersicht in der Spielstandliste aktualisiert sich beim nächsten Speichern im Spiel.
+
+Every perk is learned already.
+= Alle Vorteile sind bereits erlernt.
+
+Every skill is at 10 already.
+= Alle Fertigkeiten sind bereits auf 10.
+
+Gives the ranger shown every perk listed here.
+= Gibt dem angezeigten Ranger jeden hier aufgeführten Vorteil.
+
+Learn every perk
+= Alle Vorteile lernen
+
+Perks the ranger already has stay ticked. A perk the game ties to a skill works best once that skill is high enough.
+= Vorteile, die der Ranger schon hat, bleiben angehakt. Ein Vorteil, der zu einer Fertigkeit gehört, lohnt sich erst, wenn diese hoch genug ist.
+
+Ranger HQ
+= Ranger-HQ
+
+Sets every skill of the ranger shown to 10.
+= Setzt jede Fertigkeit des angezeigten Rangers auf 10.
+
+Things the party doesn't carry. Set how many to put in the inventory when you save.
+= Dinge, die die Gruppe nicht bei sich hat. Lege fest, wie viele beim Speichern ins Inventar kommen.
+
 # src/game_ui/kotor.rs
 
 Game screen: the player and party members (attributes, skills, feats, Force powers, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
@@ -14326,9 +14455,6 @@ Agent
 Agility
 = Beweglichkeit
 
-Agility, Power and Survivor go up to 24–25 (Legend higher). Inventory and money aren't decoded yet; use Value search for those.
-= Beweglichkeit, Stärke und Überlebender steigen bis 24–25 (Legende höher). Inventar und Geld sind noch nicht entschlüsselt; dafür die Wertsuche verwenden.
-
 Air Dash
 = Luftsprint
 
@@ -17404,7 +17530,7 @@ Health XP
 = Gesundheits-XP
 
 Health and Force
-= Gesundheit und Kraft
+= Gesundheit und Macht
 
 Health and item slots count blocks and slots; attack, speed and throwing count upgrades.
 = Gesundheit und Gegenstandsplätze zählen Blöcke und Plätze; Angriff, Tempo und Werfen zählen Upgrades.
@@ -17819,9 +17945,6 @@ Items and currencies
 
 Item names come from the game's data; an item the editor doesn't know yet shows as Item and its number. 999 is the most the editor lets you set.
 = Gegenstandsnamen stammen aus den Spieldaten; ein dem Editor noch unbekannter Gegenstand erscheint als Item mit seiner Nummer. 999 ist das Maximum, das der Editor zulässt.
-
-Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
-= Gegenstände werden nach Vorlagenname angezeigt. Änderungen an Geld, Stufen oder XP aktualisieren nur den Spielstand; die Zusammenfassung in der Spielstandliste wird beim nächsten Speichern des Spiels aktualisiert.
 
 Items by their game resource name. Stack sizes (arrows, potions) and charges (wands) can be changed; items without either show –. Items can't be added here.
 = Gegenstände nach Ressourcenname des Spiels. Stapelgrößen (Pfeile, Tränke) und Ladungen (Zauberstäbe) lassen sich ändern; Gegenstände ohne beides zeigen –. Gegenstände können hier nicht hinzugefügt werden.
@@ -18999,9 +19122,6 @@ Only the entries this save has are shown. Opening a stag station only unlocks th
 Only the host's save counts in a multiplayer game.
 = Im Mehrspielermodus zählt nur der Spielstand des Hosts.
 
-Only the skills a ranger has put points in are saved. A skill the editor has no name for shows its number.
-= Es werden nur Fertigkeiten gespeichert, in die ein Ranger Punkte investiert hat. Eine Fertigkeit ohne Namen im Editor zeigt ihre Nummer.
-
 Only useful if you own the DLC
 = Nur nützlich, wenn Sie den DLC besitzen
 
@@ -19979,9 +20099,6 @@ SaveData-<n>_Character_<slot>.sav. Ergo held is what you can spend; the level is
 
 SaveData.bin: eight Mania Mode and three Encore Mode slots. Emeralds are a bit field (127 = all seven).
 = SaveData.bin: acht Mania-Mode- und drei Encore-Mode-Slots. Smaragde sind ein Bitfeld (127 = alle sieben).
-
-SaveGame00.sav / SaveGameNN.sav. The zlib-packed actor records are opened and packed again on save.
-= SaveGame00.sav / SaveGameNN.sav. Die zlib-gepackten Akteur-Datensätze werden beim Speichern geöffnet und wieder gepackt.
 
 SaveGameData0.sav (the SAVE header and zlib packing are handled). pg, difficulty, each party member's level, experience, HP, MP and special ability points, and the item counts.
 = SaveGameData0.sav (der SAVE-Header und die zlib-Packung werden verarbeitet). pg, Schwierigkeit, Level, Erfahrung, HP, MP und Spezialfähigkeitspunkte jedes Gruppenmitglieds sowie die Gegenstandsanzahlen.
@@ -36928,9 +37045,6 @@ Game screen (original 2017 release): Cole; the tagged profile has no checksum an
 Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (lower only), the weapon-element stacks you own with a Max crafting materials button, and each progressed officer's skill points; both AES blocks and their seeds are handled
 = Spielansicht (Original und Ultimate): Gems, Crystals, Growth Points, Skill Orbs (nur senkbar), die Waffenelement-Stapel, die Sie besitzen, mit einer Schaltfläche Max. Herstellungsmaterialien, und die Skillpunkte jedes fortgeschrittenen Offiziers; beide AES-Blöcke und ihre Seeds werden berücksichtigt
 
-Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save
-= Spielansicht (gemeinsam mit Fallen Order): Skillpunkte (nicht ausgegebene und gesamt), Stims, Gesundheits- und Macht-Upgrades, Geheimnisse und Kartenfortschritt, Tode. Die zlib-gepackten Actor-Datensätze werden geöffnet und beim Speichern wieder gepackt
-
 Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save
 = Spielansicht (Story-Modus, PC): Bargeld, Ehre, die Gesundheits-, Ausdauer- und Dead-Eye-Kerne samt XP, Gewicht, gespeicherte Gesundheit, Lagerkasse, Munition der Satteltasche, Verbrauchsgüter, Kräuter und Vorräte (auch Goldbarren), Bindungs-EP, Schmutz und Hunger der Pferde, Verschleiß, Rost, Ruß und Schmutz jeder Schusswaffe, 17 Statistiken und die Uhr; Kopfgelder werden angezeigt. Fehlende Vorräte lassen sich der Satteltasche hinzufügen (experimentell). Herausforderungsränge der neun Story-Herausforderungen sowie Häkchen für studiert, entdeckt und besessen im Kompendium. Entschlüsselt, mit neu geschriebenen Prüfsummen, und beim Speichern verschlüsselt
 
@@ -37593,9 +37707,6 @@ Game screen: shark level, play time and story progress. The save's extra data af
 
 Game screen: silver, health, stamina, mana, hunger, thirst, sleep and the burnt (reduced maximum) vitals of the character. The gzip-compressed XML is unpacked and packed again
 = Spielansicht: Silber, Gesundheit, Ausdauer, Mana, Hunger, Durst, Schlaf und die verbrannten (maximal reduzierten) Vitalwerte des Charakters. Das gzip-komprimierte XML wird entpackt und wieder gepackt
-
-Game screen: skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save
-= Spielansicht: Skillpunkte (nicht ausgegebene und gesamt), Stims, Gesundheits- und Macht-Upgrades, Geheimnisse und Kartenfortschritt, Tode. Die zlib-gepackten Actor-Datensätze werden geöffnet und beim Speichern wieder gepackt
 
 Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids
 = Spielansicht: Skillpunkte, Erfahrung, Level und Inventarmengen jedes Charakters, der Herstellungsressourcen-Vorrat und das Lager des Verstecks. Gegenstände werden nach ihren Spiel-IDs benannt
@@ -38844,9 +38955,6 @@ Close the game first. Life counts quarters: 4 is one cell (the game's most is 15
 
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = Zuerst das Spiel schließen. Geld wird durch 10 geteilt gespeichert; die Obergrenze des Spiels ist 99.990. Erfolge werden nicht angezeigt.
-
-Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
-= Zuerst das Spiel schließen. Fertigkeitspunkte sind das, was der Fertigkeitenbaum ausgibt. Freigeschaltete Fähigkeiten werden als Text mit wechselnder Länge gespeichert und daher unverändert gelassen.
 
 Close the game first. The Chaos Emerald number is a bit field: Green 1, Yellow 2, Purple 4, Pink 8, Grey 16, Blue 32, Red 64 (127 = all). Play times and the extras are not shown.
 = Zuerst das Spiel schließen. Die Chaos-Smaragd-Zahl ist ein Bitfeld: Grün 1, Gelb 2, Lila 4, Rosa 8, Grau 16, Blau 32, Rot 64 (127 = alle). Spielzeiten und Extras werden nicht angezeigt.
@@ -50961,9 +51069,6 @@ SAVEGAME.sav: the player and the party members. Credits, party XP, influence, co
 
 Shepard, resources and the squad from player.sav. Paragon and Renegade live in state.sav (pick it from the archive's entries).
 = Shepard, Ressourcen und der Trupp aus player.sav. Paragon und Renegat liegen in state.sav (wähle sie aus den Einträgen des Archivs).
-
-Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level from the points earned in that tree.
-= Stufen im Fertigkeitsbaum (jede Kopie im Spielstand wird mitgeändert). Das Spiel kann eine Stufe aus den in diesem Baum verdienten Punkten neu berechnen.
 
 The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
 = Die Spieleinstellungen und die Zivilisationen. Jede Zivilisation kann einem menschlichen Spieler oder der KI übergeben werden, und wer am Zug ist, lässt sich ändern (wie in Hotseat- und Play-Your-Damn-Turn-Partien). Gold, Glaube und Karte liegen im gepackten Teil des Spielstands, der nicht zugeordnet ist.

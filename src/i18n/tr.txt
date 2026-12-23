@@ -4023,6 +4023,135 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Bir şeyi işaretleyip kaydet; artık Lunais'te olur. Yalnızca henüz sende olmayanlar listelenir; büyü veya yüzük için önce küresi gerekir. Eşyalar ve ekipman bir adetle başlar. Anahtar kartları ve hikâye eşyaları listede yoktur.
 
+# src/game_ui/Dying Light
+
+Agility, Power and Survivor go up to 24–25 (Legend higher). The game may work a level out again from the experience, so raise both.
+= Çeviklik, Güç ve Hayatta Kalan 24–25'e kadar çıkar (Efsane daha yüksek). Oyun seviyeyi deneyimden yeniden hesaplayabilir, bu yüzden ikisini de yükselt.
+
+Skill tree levels (every copy the save keeps is changed together). The game may work a level out again from the experience in that tree.
+= Yetenek ağacı seviyeleri (kayıttaki tüm kopyalar birlikte değişir). Oyun seviyeyi o ağacın deneyiminden yeniden hesaplayabilir.
+
+Stash ammo
+= Depodaki cephane
+
+Stash weapons
+= Depodaki silahlar
+
+# src/game_ui/Star Wars Jedi
+
+Adds every outfit, paint and part to choose from. What Cal is wearing stays the same.
+= Seçilebilecek tüm kıyafetleri, boyaları ve parçaları ekler. Cal'ın üzerindekiler aynı kalır.
+
+BD-1
+= BD-1
+
+BD-1 colors
+= BD-1 renkleri
+
+Blaster
+= Blaster
+
+Close the game first. Skill points are what the skill tree spends.
+= Önce oyunu kapat. Yetenek puanları yetenek ağacında harcanır.
+
+Everything is unlocked already.
+= Her şeyin kilidi zaten açık.
+
+Facial hair
+= Sakal ve bıyık
+
+Game screen (shared with Fallen Order): skill points, skills, abilities and perks, stims, health and Force upgrades, outfits, hair, lightsaber, blaster and BD-1 parts, paints and materials
+= Oyun ekranı (Fallen Order ile ortak): yetenek puanları, yetenekler, güçler ve avantajlar, stim'ler, sağlık ve Force yükseltmeleri, kıyafetler, saçlar, ışın kılıcı, blaster ve BD-1 parçaları, boyalar ve malzemeler
+
+Game screen: skill points, skills and abilities, stims, health and Force upgrades, lightsaber parts, ponchos, outfits and paints, secrets and map progress, deaths
+= Oyun ekranı: yetenek puanları, yetenekler ve güçler, stim'ler, sağlık ve Force yükseltmeleri, ışın kılıcı parçaları, pançolar, kıyafetler ve boyalar, sırlar ve harita ilerlemesi, ölümler
+
+Jackets
+= Ceketler
+
+Lightsaber emitters
+= Işın kılıcı yayıcıları
+
+Lightsaber metals
+= Işın kılıcı metalleri
+
+Lightsaber sleeves
+= Işın kılıcı kabzaları
+
+Lightsaber switches
+= Işın kılıcı anahtarları
+
+Mantis paints
+= Mantis boyaları
+
+Paints and materials
+= Boyalar ve malzemeler
+
+Pants
+= Pantolonlar
+
+Perk slots found
+= Bulunan avantaj yuvaları
+
+Ponchos
+= Pançolar
+
+SaveGame00.sav and on, one file for each journey.
+= SaveGame00.sav ve sonrası, her yolculuk için bir dosya.
+
+Shirts
+= Gömlekler
+
+Skill points stay as they are.
+= Yetenek puanları aynı kalır.
+
+Stim canisters found
+= Bulunan stim kutuları
+
+Story abilities
+= Hikâye güçleri
+
+The story hands these out one by one. Getting one early can let you reach places before the game expects you there.
+= Hikâye bunları birer birer verir. Birini erken almak, oyun seni beklemeden bazı yerlere ulaşmanı sağlayabilir.
+
+Unlock every cosmetic
+= Tüm kozmetiklerin kilidini aç
+
+Unlock every perk
+= Tüm avantajların kilidini aç
+
+Unlock every skill
+= Tüm yeteneklerin kilidini aç
+
+# src/game_ui/survival.rs
+
+Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
+= Para, seviye veya XP değişikliği yalnızca kaydı değiştirir; kayıt listesindeki özet, oyun bir sonraki kez kaydettiğinde güncellenir.
+
+Every perk is learned already.
+= Tüm avantajlar zaten öğrenilmiş.
+
+Every skill is at 10 already.
+= Tüm yetenekler zaten 10.
+
+Gives the ranger shown every perk listed here.
+= Gösterilen Rangera buradaki tüm avantajları verir.
+
+Learn every perk
+= Tüm avantajları öğren
+
+Perks the ranger already has stay ticked. A perk the game ties to a skill works best once that skill is high enough.
+= Rangerın zaten sahip olduğu avantajlar işaretli kalır. Bir yeteneğe bağlı avantaj, o yetenek yeterince yüksek olduğunda en iyi sonucu verir.
+
+Ranger HQ
+= Ranger karargâhı
+
+Sets every skill of the ranger shown to 10.
+= Gösterilen Rangerın tüm yeteneklerini 10 yapar.
+
+Things the party doesn't carry. Set how many to put in the inventory when you save.
+= Ekibin taşımadığı eşyalar. Kaydederken envantere kaç tane konacağını ayarla.
+
 # src/game_ui/kotor.rs
 
 Game screen: the player and party members (attributes, skills, feats, Force powers, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
@@ -14326,9 +14455,6 @@ Agent
 Agility
 = Çeviklik
 
-Agility, Power and Survivor go up to 24–25 (Legend higher). Inventory and money aren't decoded yet; use Value search for those.
-= Çeviklik, Güç ve Hayatta Kalan 24–25'e kadar çıkar (Efsane daha yükseğe). Envanter ve para henüz çözümlenmedi; bunlar için Değer araması kullanın.
-
 Air Dash
 = Havada Atılış
 
@@ -17820,9 +17946,6 @@ Items and currencies
 Item names come from the game's data; an item the editor doesn't know yet shows as Item and its number. 999 is the most the editor lets you set.
 = Eşya adları oyunun verilerinden gelir; düzenleyicinin henüz tanımadığı bir eşya Eşya ve numarası olarak görünür. Düzenleyicinin ayarlamanıza izin verdiği azami değer 999'dur.
 
-Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
-= Eşyalar şablon adlarıyla gösterilir. Parayı, seviyeleri veya XP'yi değiştirmek yalnızca kaydı günceller; kayıt listesindeki özet oyun bir sonraki kaydedişinde güncellenir.
-
 Items by their game resource name. Stack sizes (arrows, potions) and charges (wands) can be changed; items without either show –. Items can't be added here.
 = Eşyalar oyun kaynak adlarına göre. Yığın boyutları (oklar, iksirler) ve şarjlar (asalar) değiştirilebilir; ikisi de olmayan eşyalarda – görünür. Burada eşya eklenemez.
 
@@ -18999,9 +19122,6 @@ Only the entries this save has are shown. Opening a stag station only unlocks th
 Only the host's save counts in a multiplayer game.
 = Çok oyunculu oyunda yalnızca ev sahibinin kaydı geçerlidir.
 
-Only the skills a ranger has put points in are saved. A skill the editor has no name for shows its number.
-= Yalnızca bir korucunun puan harcadığı yetenekler kaydedilir. Düzenleyicinin adını bilmediği bir yetenek numarasıyla gösterilir.
-
 Only useful if you own the DLC
 = Yalnızca DLC'ye sahipseniz işe yarar
 
@@ -19979,9 +20099,6 @@ SaveData-<n>_Character_<slot>.sav. Ergo held is what you can spend; the level is
 
 SaveData.bin: eight Mania Mode and three Encore Mode slots. Emeralds are a bit field (127 = all seven).
 = SaveData.bin: sekiz Mania Mode ve üç Encore Mode slotu. Zümrütler bir bit alanıdır (127 = yedisi de).
-
-SaveGame00.sav / SaveGameNN.sav. The zlib-packed actor records are opened and packed again on save.
-= SaveGame00.sav / SaveGameNN.sav. zlib ile paketlenmiş aktör kayıtları açılır ve kaydederken yeniden paketlenir.
 
 SaveGameData0.sav (the SAVE header and zlib packing are handled). pg, difficulty, each party member's level, experience, HP, MP and special ability points, and the item counts.
 = SaveGameData0.sav (SAVE başlığı ve zlib paketleme işlenir). pg, zorluk, her grup üyesinin seviyesi, deneyimi, HP, MP ve özel yetenek puanları ile eşya sayıları.
@@ -36922,9 +37039,6 @@ Game screen (original 2017 release): Cole; the tagged profile has no checksum an
 Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (lower only), the weapon-element stacks you own with a Max crafting materials button, and each progressed officer's skill points; both AES blocks and their seeds are handled
 = Oyun ekranı (orijinal ve Ultimate): Mücevherler, Kristaller, Gelişim Puanları, Yetenek Küreleri (yalnızca düşürme), sahip olduğunuz silah element yığınları ve Üretim malzemelerini en üste çıkar düğmesi ile ilerleme kaydetmiş her subayın yetenek puanları; her iki AES bloğu ve tohumları işlenir
 
-Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save
-= Oyun ekranı (Fallen Order ile ortak): yetenek puanları (harcanmamış ve toplam), stim'ler, sağlık ve Force yükseltmeleri, sırlar ve harita ilerlemesi, ölümler. zlib ile paketlenmiş aktör kayıtları açılır ve kaydederken yeniden paketlenir
-
 Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save
 = Oyun ekranı (hikâye modu, PC): nakit, onur, sağlık, dayanıklılık ve Dead Eye çekirdekleri ile XP, ağırlık, kayıtlı sağlık, kamp parası, heybedeki cephane, tüketilebilirler, otlar ve erzak (altın külçeler dahil), atların bağ XP'si, kiri ve açlığı, her ateşli silahın aşınması, pası, isi ve kiri, 17 istatistik ve saat; ödül avları gösterilir. Eksik malzemeler heybeye eklenebilir (deneysel). Dokuz hikâye görevi için görev dereceleri ile rehberde incelenen, keşfedilen ve sahip olunan işaretler. Şifresi çözülür, her sağlama toplamı yeniden yazılır ve kaydederken şifrelenir
 
@@ -37587,9 +37701,6 @@ Game screen: shark level, play time and story progress. The save's extra data af
 
 Game screen: silver, health, stamina, mana, hunger, thirst, sleep and the burnt (reduced maximum) vitals of the character. The gzip-compressed XML is unpacked and packed again
 = Oyun ekranı: gümüş, can, dayanıklılık, mana, açlık, susuzluk, uyku ve karakterin yanmış (azaltılmış azami) yaşamsal değerleri. gzip ile sıkıştırılmış XML açılır ve yeniden paketlenir
-
-Game screen: skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save
-= Oyun ekranı: yetenek puanları (harcanmamış ve toplam), stimler, can ve Force yükseltmeleri, sırlar ve harita ilerlemesi, ölümler. zlib ile paketlenmiş aktör kayıtları açılır ve kaydederken yeniden paketlenir
 
 Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids
 = Oyun ekranı: her karakterin yetenek puanları, deneyimi, seviyesi ve envanter miktarları, üretim kaynakları deposu ve sığınak deposu. Eşyalar oyun kimliklerinden adlandırılır
@@ -38835,9 +38946,6 @@ Close the game first. Life counts quarters: 4 is one cell (the game's most is 15
 
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = Önce oyunu kapatın. Para 10'a bölünmüş olarak saklanır; oyunun sınırı 99.990'dır. Başarımlar gösterilmez.
-
-Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
-= Önce oyunu kapatın. Yetenek puanları yetenek ağacının harcadığı puanlardır. Açılmış yetenekler uzunluğu değişen metin olarak saklanır, bu yüzden dokunulmaz.
 
 Close the game first. The Chaos Emerald number is a bit field: Green 1, Yellow 2, Purple 4, Pink 8, Grey 16, Blue 32, Red 64 (127 = all). Play times and the extras are not shown.
 = Önce oyunu kapatın. Chaos Emerald sayısı bir bit alanıdır: Yeşil 1, Sarı 2, Mor 4, Pembe 8, Gri 16, Mavi 32, Kırmızı 64 (127 = hepsi). Oynama süreleri ve ekstralar gösterilmez.
@@ -50959,9 +51067,6 @@ SAVEGAME.sav: the player and the party members. Credits, party XP, influence, co
 
 Shepard, resources and the squad from player.sav. Paragon and Renegade live in state.sav (pick it from the archive's entries).
 = player.sav dosyasından Shepard, kaynaklar ve takım. Paragon ve Renegade state.sav içindedir (arşivin girdilerinden seçin).
-
-Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level from the points earned in that tree.
-= Beceri ağacı seviyeleri (kaydın tuttuğu tüm kopyalar birlikte değiştirilir). Oyun, o ağaçta kazanılan puanlardan bir seviyeyi yeniden hesaplayabilir.
 
 The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
 = Oyunun ayarları ve uygarlıkları. Her uygarlık bir insan oyuncuya veya yapay zekâya devredilebilir ve sıranın kimde olduğu değiştirilebilir (hotseat ve Play Your Damn Turn oyunlarındaki gibi). Altın, inanç ve harita kaydın henüz çözülmemiş sıkıştırılmış bölümündedir.

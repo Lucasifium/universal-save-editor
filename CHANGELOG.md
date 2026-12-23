@@ -6,6 +6,12 @@
 - The game list can be grouped by series or genre.
 - When a save fits more than one game, you can switch between their screens.
 - Find my game's saves also looks where Unreal, Ren'Py and Flash games save on Linux and macOS, in games installed inside Wine and Proton prefixes, and in the folder Windows uses for old games installed under Program Files.
+- Star Wars Jedi: Fallen Order and Survivor: tick skills, abilities and cosmetics, or unlock them all. Survivor saves open their game screen again, with perks too.
+- Death Stranding 2: saves without a version number inside open on their screen.
+- Dying Light: money, weapon condition, items in the backpack and the stash, ammo, and experience.
+- Red Dead Redemption 2: weapons, ammo, food and skins are listed under their names from the game, and most compendium entries that showed as a number now have a name.
+- Fallout and Fallout 2: saves from Fallout with its 1.2 patch open on their screen, and nearly every item in the inventory has a name.
+- Wasteland 3: learn any skill or perk, items listed by name, and a tab to add weapons, armor, mods, ammo and supplies.
 - Baldur's Gate, Baldur's Gate II and Icewind Dale: the original releases now have their own places in the games list.
 - Crash Bandicoot N. Sane Trilogy: new screen for lives in all three games, and for gems, relics and super powers in Crash 3.
 - The Evil Within 2: new screen for gel, weapon parts, crafting materials and ammo.
