@@ -26095,8 +26095,11 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = (empty) を選ぶと、ここで追加したものを削除できます。装備中のものやクイック枠のものは入れ替えられず、武器のレベルは上限の範囲内に収まります。
 
-Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
-= (empty) を選ぶとアイテムを削除できます。装備中のものやクイック枠のものはそのまま残り、大事なものは削除できず、武器のレベルは上限の範囲内に収まります。
+Pick (empty) to remove an item. What's in a quick slot stays put, equipped gear can go once its equipment slot holds something else, key items can't be removed, and a weapon's level stays within what it can have.
+= (empty) を選ぶとアイテムを削除できます。クイック枠のものはそのまま残り、装備中のものは装備枠を別のものに替えると削除でき、大事なものは削除できず、武器のレベルは上限の範囲内に収まります。
+
+Pick from what the character carries. Something you just added can be equipped after you save, and gear in storage has to be taken out in the game first.
+= キャラクターの持ち物から選びます。追加したばかりのものは保存したあとに装備でき、木箱の中の装備は先にゲーム内で取り出す必要があります。
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = 各Djinniを誰が持つか（セット中、待機中、または誰も持たない）を選びます。クラスとPsynergyは、次にDjinnメニューでDjinnを変更したときに、セット中のDjinnから決まります。ロード後はDjinnメニューを開いて、どれか一つを設定し直してください。ストーリーで手に入るDjinnは世界上では入手済みにならず、ゲームが再び入手の機会を出すことがあります。
@@ -47089,8 +47092,8 @@ Bedrock Edition
 Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on stops achievements in this world for good.
 = 時間はゲームのティック数です。24,000で1日、0が日の出です。チートをオンにすると、このワールドでは実績が二度と解除できなくなります。
 
-A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first.
-= 統合版のワールドは、プレイヤーとそのインベントリをワールドのデータベース(dbフォルダー)に保存しています。プレイヤーのスタックを変更するには、ワールドを.mcworldとしてエクスポートし、それを開いてください。先にゲーム内でワールドを閉じてください。
+A Bedrock world keeps its players and their inventories in the world's database (the db folder). To change them, close the world in the game and open the newest .log file in that folder, or export the world as a .mcworld and open that.
+= 統合版のワールドは、プレイヤーとそのインベントリをワールドのデータベース(dbフォルダー)に保存しています。変更するには、ゲーム内でワールドを閉じてからそのフォルダーの最新の.logファイルを開くか、ワールドを.mcworldとしてエクスポートして開いてください。
 
 Minecraft (Bedrock)
 = Minecraft (Bedrock)
@@ -49185,6 +49188,30 @@ Pick from the spells you carry. Your Attunement decides how many slots you have.
 A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
 = チェックした篝火は灯った状態になり、そこへ移動できます。(DLC) と付いたエリアにはDLCが必要です。
 
+Bonfire warps
+= 篝火の転送先
+
+A ticked bonfire is in the list you can warp to. Warping itself starts once you have the Lordvessel. Areas marked (DLC) need the DLC.
+= チェックした篝火は転送先の一覧に入ります。転送そのものは「王の器」を手に入れてから使えます。(DLC) と付いたエリアにはDLCが必要です。
+
+A ticked bonfire is lit, so you can warp to it. The one last rested at stays lit. Areas marked (DLC) need the DLC.
+= チェックした篝火は灯った状態になり、そこへ移動できます。最後に休んだ篝火は灯ったままです。(DLC) と付いたエリアにはDLCが必要です。
+
+A newly attuned spell has no uses until you rest at a bonfire. Spells that fill two slots have to be attuned in the game.
+= 新しく記憶した魔法は、篝火で休むまで使用回数が0です。記憶スロットを2つ使う魔法は、ゲーム内で記憶してください。
+
+Back to the character
+= キャラクターに戻る
+
+Show this character's bonfires
+= このキャラクターの篝火を表示
+
+The bonfires of one character. Close the game before saving.
+= 1人のキャラクターの篝火です。保存する前にゲームを終了してください。
+
+The save keeps them apart from the character, so save or revert your changes first.
+= セーブデータではキャラクターと別に記録されているため、先に変更を保存するか元に戻してください。
+
 A ticked gesture is unlocked, so you can pick it in the gesture menu.
 = チェックしたジェスチャーは解放され、ジェスチャーメニューで選べます。
 
@@ -49523,8 +49550,11 @@ Each Talisman Pouch opens one more talisman slot, up to three.
 Bell bearings
 = 鈴玉
 
-Hand in every bell bearing
-= すべての鈴玉を渡す
+Hand in base game bell bearings
+= 基本ゲームの鈴玉を渡す
+
+Hand in Shadow of the Erdtree bell bearings
+= Shadow of the Erdtreeの鈴玉を渡す
 
 A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
 = チェックした鈴玉は、円卓の双子の老婆に渡したことになり、その品物が売られます。まだ持っている鈴玉はアイテムに残ります。
@@ -49696,14 +49726,14 @@ Game mode for new players
 Hotbar {0}
 = ホットバー {0}
 
-Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
-= 保存したら、編集した .mcworld をゲームにインポートしてください。Bedrockでは建築ブロックは追加できませんが、道具、防具、食料、素材などのアイテムは追加できます。
+If you opened an exported .mcworld, import it into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= エクスポートした.mcworldを開いた場合は、保存後にゲームへインポートしてください。統合版では建築ブロックは追加できませんが、道具、防具、食料、素材などのアイテムは追加できます。
 
 Inside it
 = 中身
 
-Items can only be added to saves from Java 1.13 or later.
-= アイテムを追加できるのは Java 1.13 以降のセーブだけです。
+Items can only be added to saves from Java 1.8 or later. An old save with nothing in its inventory doesn't say which version it is from.
+= アイテムを追加できるのはJava版1.8以降のセーブだけです。インベントリが空の古いセーブからは、どのバージョンのものか分かりません。
 
 Lava sources form
 = 溶岩源ができる
@@ -49807,8 +49837,8 @@ Water sources form
 XP progress
 = 経験値の進み具合
 
-Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
-= ゲーム画面: 体力、食料、経験値、ゲームモード、位置、ワールド設定、ゲームルールに加え、インベントリ、防具、エンダーチェストのすべてのスロット。空のスロットを埋める、アイテムを入れ替える・削除する、個数を変える、道具を修理する、エンチャントを追加・削除することができます。level.dat、ワールドのプレイヤーファイル、game_rules.dat を開けます。「クラフト素材を最大に」ボタンは、所持しているインゴット、原石、宝石、糸、革などの素材を64まで増やし、エンダーパール、エンダーアイなどの進行アイテムはそのままにします。Bedrock Edition も開けます: ワールドの level.dat(ゲームモード、難易度、チート、ゲームルール)と、書き出した .mcworld(プレイヤーのアイテム、体力、経験値、位置)
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, choose potions, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld or the newest .log in the world's db folder (the player's items, health, XP and position)
+= ゲーム画面: 体力、食料、経験値、ゲームモード、位置、ワールド設定、ゲームルールに加え、インベントリ、防具、エンダーチェストのすべてのスロット。空のスロットを埋める、アイテムを入れ替える・削除する、個数を変える、道具を修理する、ポーションを選ぶ、エンチャントを追加・削除することができます。level.dat、ワールドのプレイヤーファイル、game_rules.dat を開けます。「クラフト素材を最大に」ボタンは、所持しているインゴット、原石、宝石、糸、革などの素材を64まで増やし、エンダーパール、エンダーアイなどの進行アイテムはそのままにします。Bedrock Edition も開けます: ワールドの level.dat(ゲームモード、難易度、チート、ゲームルール)と、書き出した .mcworld、またはワールドの db フォルダーにある最新の .log(プレイヤーのアイテム、体力、経験値、位置)
 
 Chapter 2 or later
 = チャプター2以降
@@ -52558,6 +52588,60 @@ Large young fish
 Realistic driving
 = リアルな運転
 
+Layered armour
+= 重ね着装備
+
+Add all layered armour
+= 重ね着装備をすべて追加
+
+Buddy layered armour
+= オトモの重ね着装備
+
+Add all buddy layered armour
+= オトモの重ね着装備をすべて追加
+
+Adds every piece the smithy can make, without spending zenny or materials.
+= 加工屋で作れる部位を、ゼニーや素材を使わずにすべて追加します。
+
+Every piece is already there.
+= すべての部位がそろっています。
+
+Piece to add
+= 追加する部位
+
+Adds this piece to the ones you own.
+= この部位を所持品に加えます。
+
+Only pieces the smithy can make are offered, not paid extras or event rewards. Sunbreak pieces need a Master Rank.
+= 選べるのは加工屋で作れる部位だけで、有料追加コンテンツやイベント報酬は含まれません。サンブレイクの部位にはマスターランクが必要です。
+
+Item sets ({0})
+= アイテムマイセット ({0})
+
+Item set
+= アイテムマイセット
+
+What the set puts in your pouch when you pick it at the item box.
+= アイテムボックスでこのセットを選んだときにポーチに入るものです。
+
+Extractors
+= 抽出器
+
+Utilities
+= ユーティリティ
+
+Warp tech
+= ワープ装置
+
+Learn every blueprint
+= 設計図をすべて覚える
+
+Ticks every gadget. The ones you know already stay as they are.
+= すべてのガジェットにチェックを入れます。すでに覚えているものはそのままです。
+
+A ticked gadget can be built in the Lab. It still costs its newbucks and resources.
+= チェックの入ったガジェットはラボで作れます。ニューバックと資源は必要です。
+
 Raises each material you have to one full stack: 250 Ridge-Wood, 100 Wire and Sparker, 50 Chillwater, Metalburn and Metal Vessels, 25 of each root and Processed Metal Blocks, and 5 machine hearts, lenses, animal bones and skins. Blaze, Echo Shells, ammunition, treasure boxes, trade goods and collectibles are left alone.
 = 持っている素材をそれぞれ1スタックの上限まで増やします。Ridge-Woodは250、WireとSparkerは100、Chillwater、Metalburn、Metal Vesselは50、各種の根（Root）とProcessed Metal Blockは25、機械のハート（Heart）とレンズ（Lens）、動物の骨（Bone）と皮（Skin）は5です。Blaze、Echo Shell、弾薬、宝箱、交易品、収集品は変更しません。
 
@@ -55070,6 +55154,18 @@ What the Avenger has in storage.
 
 Class {0}
 = クラス {0}
+
+The player of this Minecraft Bedrock world. Close the world in the game before you save. After you have played, open the newest .log file instead: the game starts a new one.
+= このMinecraft統合版ワールドのプレイヤーです。保存する前にゲーム内でワールドを閉じてください。プレイした後はゲームが新しいファイルを作るので、最新の.logを開き直してください。
+
+Potion
+= ポーション
+
+Potion {0}
+= ポーション {0}
+
+{0} (longer)
+= {0} (延長)
 
 Air jump
 = 空中ジャンプ

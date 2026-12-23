@@ -26095,8 +26095,11 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = 選擇 (empty) 可移除你在此新增的物品。已裝備或在快捷欄中的物品無法更換，武器等級也會保持在其允許的範圍內。
 
-Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
-= 選擇 (empty) 可移除物品。已裝備或在快捷欄中的物品會保持不動，關鍵物品無法移除，武器等級也會保持在其允許的範圍內。
+Pick (empty) to remove an item. What's in a quick slot stays put, equipped gear can go once its equipment slot holds something else, key items can't be removed, and a weapon's level stays within what it can have.
+= 選擇 (empty) 可移除物品。快捷欄中的物品會保持不動，已裝備的物品在其裝備欄換成別的東西後即可移除，關鍵物品無法移除，武器等級也會保持在其允許的範圍內。
+
+Pick from what the character carries. Something you just added can be equipped after you save, and gear in storage has to be taken out in the game first.
+= 從角色攜帶的物品中選擇。剛加入的物品在儲存後才能裝備，存放在箱子裡的裝備需要先在遊戲中取出。
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = 選擇每隻 Djinni 由誰持有：裝備中、待命或無人持有。下次在 Djinn 選單中更換 Djinn 時，遊戲會根據裝備中的 Djinn 計算職業和 Psynergy，所以讀取存檔後請開啟 Djinn 選單並重新設定一隻。劇情贈送的 Djinn 不會在世界中標記為已收集：遊戲可能會再次提供。
@@ -47096,8 +47099,8 @@ Bedrock Edition
 Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on stops achievements in this world for good.
 = 時間以遊戲刻計算：24,000 刻為一天，0 為日出。開啟作弊後，此世界將永久無法取得成就。
 
-A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first.
-= 基岩版世界把玩家及其物品欄存放在世界資料庫（db 資料夾）中：要修改玩家的物品堆疊，請把世界匯出為 .mcworld 並開啟它。請先在遊戲中關閉該世界。
+A Bedrock world keeps its players and their inventories in the world's database (the db folder). To change them, close the world in the game and open the newest .log file in that folder, or export the world as a .mcworld and open that.
+= 基岩版世界把玩家及其物品欄儲存在世界的資料庫（db 資料夾）中。要修改它們，請先在遊戲中關閉該世界，再開啟該資料夾中最新的 .log 檔案，或將世界匯出為 .mcworld 後開啟。
 
 Minecraft (Bedrock)
 = Minecraft (Bedrock)
@@ -49190,6 +49193,30 @@ Pick from the spells you carry. Your Attunement decides how many slots you have.
 A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
 = 勾選的篝火會被點燃，你可以傳送過去。標有 (DLC) 的區域需要 DLC。
 
+Bonfire warps
+= 篝火傳送
+
+A ticked bonfire is in the list you can warp to. Warping itself starts once you have the Lordvessel. Areas marked (DLC) need the DLC.
+= 勾選的篝火會出現在傳送清單中。獲得王器後才能開始傳送。標有 (DLC) 的區域需要 DLC。
+
+A ticked bonfire is lit, so you can warp to it. The one last rested at stays lit. Areas marked (DLC) need the DLC.
+= 勾選的篝火會被點燃，你可以傳送過去。上次休息的篝火會保持點燃。標有 (DLC) 的區域需要 DLC。
+
+A newly attuned spell has no uses until you rest at a bonfire. Spells that fill two slots have to be attuned in the game.
+= 新記憶的法術在篝火處休息之前沒有使用次數。佔用兩個欄位的法術需要在遊戲中記憶。
+
+Back to the character
+= 返回角色
+
+Show this character's bonfires
+= 顯示此角色的篝火
+
+The bonfires of one character. Close the game before saving.
+= 一名角色的篝火。儲存前請關閉遊戲。
+
+The save keeps them apart from the character, so save or revert your changes first.
+= 存檔將它們與角色分開存放，請先儲存或還原你的變更。
+
 A ticked gesture is unlocked, so you can pick it in the gesture menu.
 = 勾選的手勢已解鎖，可以在手勢選單中選擇。
 
@@ -49528,8 +49555,11 @@ Each Talisman Pouch opens one more talisman slot, up to three.
 Bell bearings
 = 鈴珠
 
-Hand in every bell bearing
-= 交出所有鈴珠
+Hand in base game bell bearings
+= 交出基礎遊戲的鈴珠
+
+Hand in Shadow of the Erdtree bell bearings
+= 交出 Shadow of the Erdtree 的鈴珠
 
 A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
 = 勾選的鈴珠視為已交給圓桌廳堂的雙胞胎老嫗，她們會販售對應的商品。你仍攜帶的鈴珠會留在物品中。
@@ -49701,14 +49731,14 @@ Game mode for new players
 Hotbar {0}
 = 快捷欄 {0}
 
-Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
-= 儲存後，把修改過的 .mcworld 匯入遊戲。基岩版不能新增建築方塊，但可以新增工具、護甲、食物、材料和其他物品。
+If you opened an exported .mcworld, import it into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= 如果你開啟的是匯出的 .mcworld，儲存後請將其匯入遊戲。基岩版不能新增建築方塊，但可以新增工具、盔甲、食物、材料和其他物品。
 
 Inside it
 = 內含物品
 
-Items can only be added to saves from Java 1.13 or later.
-= 只有 Java 1.13 或更新版本的存檔才能新增物品。
+Items can only be added to saves from Java 1.8 or later. An old save with nothing in its inventory doesn't say which version it is from.
+= 只能向 Java 1.8 或更新版本的存檔新增物品。物品欄為空的舊存檔無法看出來自哪個版本。
 
 Lava sources form
 = 形成熔岩源
@@ -49812,8 +49842,8 @@ Water sources form
 XP progress
 = 經驗進度
 
-Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
-= 遊戲介面：生命、食物、經驗、遊戲模式、位置、世界設定和遊戲規則，以及物品欄、護甲和末影箱的每個格子。可以填滿空格子，更換或移除物品，設定數量，修復工具，新增或移除附魔。可開啟 level.dat、世界的玩家檔案和 game_rules.dat。「製作材料拉滿」按鈕會把已攜帶的錠、原礦、寶石、線、皮革等材料補到 64，不會更動終界珍珠、終界之眼等進度物品。也能開啟基岩版：世界的 level.dat（遊戲模式、難度、作弊、遊戲規則）和匯出的 .mcworld（玩家的物品、生命、經驗和位置）
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, choose potions, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld or the newest .log in the world's db folder (the player's items, health, XP and position)
+= 遊戲介面：生命、食物、經驗、遊戲模式、位置、世界設定和遊戲規則，以及物品欄、護甲和末影箱的每個格子。可以填滿空格子，更換或移除物品，設定數量，修復工具，選擇藥水，新增或移除附魔。可開啟 level.dat、世界的玩家檔案和 game_rules.dat。「製作材料拉滿」按鈕會把已攜帶的錠、原礦、寶石、線、皮革等材料補到 64，不會更動終界珍珠、終界之眼等進度物品。也能開啟基岩版：世界的 level.dat（遊戲模式、難度、作弊、遊戲規則）和匯出的 .mcworld，或世界 db 資料夾中最新的 .log（玩家的物品、生命、經驗和位置）
 
 Chapter 2 or later
 = 第2章及以後
@@ -52559,6 +52589,51 @@ Large young fish
 Realistic driving
 = 擬真駕駛
 
+Layered armour
+= 外觀裝備
+
+Add all layered armour
+= 新增全部外觀裝備
+
+Buddy layered armour
+= 隨從外觀裝備
+
+Add all buddy layered armour
+= 新增全部隨從外觀裝備
+
+Adds every piece the smithy can make, without spending zenny or materials.
+= 新增加工屋能製作的所有部件，不消耗金錢或素材。
+
+Every piece is already there.
+= 所有部件都已擁有。
+
+Piece to add
+= 要新增的部件
+
+Adds this piece to the ones you own.
+= 將此部件加入你擁有的部件。
+
+Only pieces the smithy can make are offered, not paid extras or event rewards. Sunbreak pieces need a Master Rank.
+= 只提供加工屋能製作的部件，不包括付費內容和活動獎勵。破曉的部件需要大師等級。
+
+Item sets ({0})
+= 道具組合 ({0})
+
+Item set
+= 道具組合
+
+What the set puts in your pouch when you pick it at the item box.
+= 在道具箱選擇此組合時放入道具袋的物品。
+
+Extractors
+= 提取器
+
+Utilities
+= 實用裝置
+
+Warp tech
+= 傳送裝置
+
 Raises each material you have to one full stack: 250 Ridge-Wood, 100 Wire and Sparker, 50 Chillwater, Metalburn and Metal Vessels, 25 of each root and Processed Metal Blocks, and 5 machine hearts, lenses, animal bones and skins. Blaze, Echo Shells, ammunition, treasure boxes, trade goods and collectibles are left alone.
 = 將你擁有的每種材料補到一整組：Ridge-Wood 250，Wire 和 Sparker 100，Chillwater、Metalburn 和 Metal Vessel 50，各種根莖（Root）和 Processed Metal Block 25，機械心臟（Heart）、鏡片（Lens）以及動物骨頭（Bone）和毛皮（Skin）5。Blaze、Echo Shell、彈藥、寶箱、交易品和收藏品保持不變。
 
@@ -54005,6 +54080,15 @@ Time pieces and tasks
 Decorations
 = 裝飾
 
+Learn every blueprint
+= 學會全部藍圖
+
+Ticks every gadget. The ones you know already stay as they are.
+= 勾選所有裝置。已經學會的保持不變。
+
+A ticked gadget can be built in the Lab. It still costs its newbucks and resources.
+= 勾選的裝置可以在實驗室製作，仍需花費新元和資源。
+
 Game screen: gold, glory and the five talents
 = 遊戲畫面：金幣、榮耀和五項天賦
 
@@ -55033,6 +55117,18 @@ What the Avenger has in storage.
 
 Class {0}
 = 職業 {0}
+
+The player of this Minecraft Bedrock world. Close the world in the game before you save. After you have played, open the newest .log file instead: the game starts a new one.
+= 這是該 Minecraft 基岩版世界的玩家。儲存前請先在遊戲中關閉該世界；遊玩之後遊戲會建立新檔案，請重新開啟最新的 .log。
+
+Potion
+= 藥水
+
+Potion {0}
+= 藥水 {0}
+
+{0} (longer)
+= {0}（延長）
 
 Air jump
 = 空中跳躍

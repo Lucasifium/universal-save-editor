@@ -5,7 +5,7 @@
 //! follow them (next equip index, next acquisition order), and storage has its own. The
 //! handle's top four bits give the kind: 0xB… goods, 0xA… talismans (both are the item id
 //! itself), and 0x8… weapons, 0x9… armor, 0xC… Ashes of War, which point into the slot's
-//! item table ("gaitem" map, 0x1400 entries at 0x20). There a weapon takes 21 bytes
+//! item table ("gaitem" map, 0x1400 entries, see `ga_start`). There a weapon takes 21 bytes
 //! (handle, item id = base + affinity × 100 + level, two values, its Ash of War, a byte),
 //! armor 16 and anything else 8, so adding a weapon or armor makes the table longer and
 //! moves everything after it; the slot keeps its size by giving up unused bytes at its end
@@ -14,8 +14,8 @@
 //!
 //! The low 16 bits of a handle are the entry's index, and the index decides where the entry
 //! goes: Ashes of War come first, in index order, then every other index in order, used or
-//! not (see `lay_out`). Saves from before patch 1.04 or so order it differently, so nothing
-//! that needs an entry is added to those.
+//! not (see `lay_out`). A table in any other order is left alone, and nothing that needs an
+//! entry is added to it.
 //!
 //! New items go after the last used entry of their list, whose place the next equip index
 //! follows. The acquisition order counts up by one per item; since Shadow of the Erdtree the
@@ -34,7 +34,7 @@
 
 use super::er_ashes::{ASH_FITS, FITTED};
 use super::er_equip::{ARMOR, ASHES, TALISMANS, WEAPONS};
-use super::er_flags::{BELL_BEARINGS, BASE_COOKBOOKS, BASE_GRACES, BASE_MAPS, BASE_POOLS, BOSSES, COLOSSEUMS, COOKBOOKS, GRACES, MAPS, SUMMONING_POOLS, WHETBLADES};
+use super::er_flags::{BASE_BELLS, BELL_BEARINGS, BASE_COOKBOOKS, BASE_GRACES, BASE_MAPS, BASE_POOLS, BOSSES, COLOSSEUMS, COOKBOOKS, GRACES, MAPS, SUMMONING_POOLS, WHETBLADES};
 use super::er_items::{GESTURES, GOODS};
 use super::er_limits::{AMMO_INFO, CONTAINERS, GOODS_INFO};
 use super::sekiro_inv::EMPTY;
@@ -83,7 +83,6 @@ const DLC_GESTURES: [u32; 4] = [223, 225, 229, 231];
 /// After the refill list: equipped items again, physick, a value and the face data.
 const EQUIPPED_LEN: usize = 0x9C;
 const AFTER_EQUIPPED: usize = 8 + 4 + 0x12F;
-const GA_START: usize = 0x20;
 const GA_COUNT: usize = 0x1400;
 const GOOD: u32 = 0xB000_0000;
 /// Bare fists, kept as a weapon.
@@ -109,6 +108,11 @@ fn u32_at(d: &[u8], o: usize) -> u32 {
 
 fn put(d: &mut [u8], o: usize, v: u32) {
     d[o..o + 4].copy_from_slice(&v.to_le_bytes());
+}
+
+/// Where the item table starts: patches up to 1.05 or so (version 81) have a shorter header.
+fn ga_start(d: &[u8]) -> usize {
+    if (1..=81).contains(&u32_at(d, 0)) { 0x10 } else { 0x20 }
 }
 
 fn entry(d: &[u8], o: usize) -> [u32; 3] {
@@ -433,6 +437,10 @@ pub struct Inventory {
     worn_ids: usize,
     /// Spells the character carries, by name, sorted, "(empty)" first.
     known_spells: Arc<Vec<String>>,
+    /// Leaves after the extras'.
+    worn: Vec<WornSlot>,
+    /// The places that can be left empty.
+    bare: BTreeSet<usize>,
 }
 
 /// Unused entries offered for new items of each kind at the end of each list (carried, key,
@@ -669,7 +677,7 @@ fn record_len(handle: u32) -> usize {
 
 /// Where the attributes would start, going by the item table before them.
 pub fn after_table(d: &[u8]) -> Option<usize> {
-    let mut o = GA_START;
+    let mut o = ga_start(d);
     for _ in 0..GA_COUNT {
         o += record_len(u32_at(d, o));
     }
@@ -682,7 +690,7 @@ fn read_table(d: &[u8], vigor: usize) -> Option<(HashMap<u32, Ga>, usize)> {
     if after_table(d) != Some(vigor) {
         return None;
     }
-    let mut o = GA_START;
+    let mut o = ga_start(d);
     let mut by_handle = HashMap::new();
     for _ in 0..GA_COUNT {
         let (h, id) = (u32_at(d, o), u32_at(d, o + 4));
@@ -693,7 +701,7 @@ fn read_table(d: &[u8], vigor: usize) -> Option<(HashMap<u32, Ga>, usize)> {
         }
         o += len;
     }
-    Some((by_handle, o - GA_START))
+    Some((by_handle, o - ga_start(d)))
 }
 
 /// The item table holding `entries`, in the game's order: Ashes of War by index, then every
@@ -727,7 +735,7 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
         first_leaf,
         vigor,
         table: match (&table, loc.used_end) {
-            (Some((by_handle, len)), Some(_)) if lay_out(&table_entries(d, by_handle)).is_some_and(|t| t == d[GA_START..GA_START + len]) => Some(Table { len: *len }),
+            (Some((by_handle, len)), Some(_)) if lay_out(&table_entries(d, by_handle)).is_some_and(|t| t == d[ga_start(d)..ga_start(d) + len]) => Some(Table { len: *len }),
             _ => None,
         },
         spare: loc.used_end.map_or(0, |end| d.len() - end),
@@ -739,6 +747,8 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
         extras: vec![],
         worn_ids: loc.refill_at + 4 + 8 * u32_at(d, loc.refill_at) as usize,
         known_spells: Arc::new(vec![]),
+        worn: vec![],
+        bare: BTreeSet::new(),
     };
     let ga = table.map(|t| t.0).unwrap_or_default();
     let mut loc = loc;
@@ -770,8 +780,8 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
             }
             let handle = (e[0] != 0).then_some(e[0]);
             let g = handle.and_then(|h| ga.get(&h).copied());
-            if matches!(kind, Kind::Weapon | Kind::Armor | Kind::Ash) && handle.is_some() && g.is_none_or(|g| g.id == UNARMED) {
-                continue; // not in the item table, or bare fists: leave it alone
+            if matches!(kind, Kind::Weapon | Kind::Armor | Kind::Ash) && handle.is_some() && g.is_none_or(|g| is_bare(g.id)) {
+                continue; // not in the item table, or bare hands or skin: leave it alone
             }
             let (name, level, affinity) = match (kind, handle) {
                 (_, None) => (EMPTY.to_string(), 0, NO_AFFINITY.to_string()),
@@ -890,6 +900,7 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
         root.insert("Memorised spells".into(), Value::Object(m));
     }
     inv.build_extras(d, root, editable);
+    inv.build_worn(d, root, editable);
     Some(inv)
 }
 
@@ -906,6 +917,11 @@ pub fn dlc_graces() -> impl Iterator<Item = &'static str> {
 /// The Shadow of the Erdtree summoning pools, by name.
 pub fn dlc_pools() -> impl Iterator<Item = &'static str> {
     SUMMONING_POOLS[BASE_POOLS..].iter().map(|g| g.0)
+}
+
+/// The Shadow of the Erdtree bell bearings, by name.
+pub fn dlc_bells() -> impl Iterator<Item = &'static str> {
+    BELL_BEARINGS[BASE_BELLS..].iter().map(|g| g.0)
 }
 
 /// The Shadow of the Erdtree cookbooks and map entries, by name.
@@ -940,7 +956,7 @@ impl Inventory {
     }
 
     pub fn owns(&self, leaf: usize) -> bool {
-        self.row(leaf).is_some() || self.flag(leaf).is_some() || self.spell(leaf).is_some() || self.extra(leaf).is_some()
+        self.row(leaf).is_some() || self.flag(leaf).is_some() || self.spell(leaf).is_some() || self.extra(leaf).is_some() || self.worn_slot(leaf).is_some()
     }
 
     /// The first carried row holding goods that `pick` wants, as the file has them.
@@ -1080,6 +1096,9 @@ impl Inventory {
     }
 
     pub fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
+        if self.worn_slot(leaf).is_some() {
+            return v.as_str().map(|_| ()).ok_or_else(|| "pick one from the list".into());
+        }
         if let Some(e) = self.extra(leaf) {
             return self.check_extra(e, v);
         }
@@ -1202,6 +1221,9 @@ impl Inventory {
 
     /// `check`, plus the limits that depend on the other values.
     pub fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        if let Some(w) = self.worn_slot(leaf) {
+            return self.check_worn(w, v, view);
+        }
         if let Some(e) = self.extra(leaf) {
             if let (Some(all), Some(name)) = (self.picks(e, view), v.as_str()) {
                 if !all.iter().any(|n| n == name) {
@@ -1232,6 +1254,9 @@ impl Inventory {
                 }
                 if row.kind == Kind::Ash && name != now && self.fitted(now, view) >= self.rows.iter().filter(|r| r.kind == Kind::Ash && Self::get(r, view, 0).and_then(Value::as_str) == Some(now)).count() && now != EMPTY {
                     return Err(format!("\u{201C}{now}\u{201D} is on a weapon \u{2014} take it off first"));
+                }
+                if name != now && self.worn_by(row, view).is_some() {
+                    return Err(format!("\u{201C}{now}\u{201D} is equipped \u{2014} pick something else for that equipment slot first"));
                 }
                 if name != EMPTY && name != now {
                     if let Some(&l) = self.elsewhere(row, view).get(name) {
@@ -1296,7 +1321,9 @@ impl Inventory {
     pub fn reshapes(&self, leaf: usize) -> bool {
         // Memory Stones open more memory slots.
         let opens = |r: &Row, f: usize| f == 1 && r.handle == Some(GOOD | MEMORY_STONE);
-        self.row(leaf).is_some_and(|(r, f)| f == 0 || r.handle.is_none() || opens(r, f)) || self.extra(leaf).is_some_and(|e| e.kind == Setting::TalismanPouches)
+        // The equipment slots call a weapon by its level and affinity.
+        let renames = |r: &Row, f: usize| (f == 2 || f == 3) && r.list == 0 && !self.worn.is_empty();
+        self.row(leaf).is_some_and(|(r, f)| f == 0 || r.handle.is_none() || opens(r, f) || renames(r, f)) || self.extra(leaf).is_some_and(|e| e.kind == Setting::TalismanPouches) || self.worn_slot(leaf).is_some()
     }
 
     /// Keeps a row consistent: an empty slot holds nothing; a weapon's level and affinity
@@ -1416,6 +1443,9 @@ impl Inventory {
     }
 
     pub fn choices(&self, leaf: usize, view: &Value) -> Option<Arc<Vec<String>>> {
+        if let Some(w) = self.worn_slot(leaf) {
+            return Some(Arc::new(self.wearable(w, view)));
+        }
         if let Some(e) = self.extra(leaf) {
             return self.picks(e, view).map(Arc::new);
         }
@@ -1490,7 +1520,8 @@ impl Inventory {
         }
         let touched: BTreeSet<usize> = changes.iter().filter_map(|(l, _)| l.checked_sub(self.first_leaf).map(|i| i / FIELDS)).filter(|&r| r < self.rows.len()).collect();
         let settings: Vec<&Extra> = changes.iter().filter_map(|(l, _)| self.extra(*l)).collect();
-        if touched.is_empty() && settings.is_empty() {
+        let dressed = changes.iter().any(|(l, _)| self.worn_slot(*l).is_some());
+        if touched.is_empty() && settings.is_empty() && !dressed {
             return Ok(());
         }
         let mut pending = Pending::default();
@@ -1569,6 +1600,7 @@ impl Inventory {
                 pending.fits.push((r.off, Self::id_of(Kind::Ash, ash)));
             }
         }
+        self.write_worn(out, view)?;
         // An entry another list still uses stays.
         pending.gone.retain(|&h| !self.lists.iter().any(|l| (0..l.cap).any(|k| u32_at(out, l.start + k * ENTRY) == h)));
         let table = self.place(out, &mut pending)?;
@@ -1619,7 +1651,8 @@ impl Inventory {
             // A save with no room left for a refill entry goes without: that only means the
             // item isn't topped up from storage until the game lists it itself.
             self.refill(out, &pending, old, spare);
-            out.splice(GA_START..GA_START + was, t);
+            let start = ga_start(out);
+            out.splice(start..start + was, t);
         } else {
             self.refill(out, &pending, old, spare);
         }
@@ -1834,7 +1867,7 @@ impl Inventory {
             v
         };
         let settings = self.extras.iter().all(|e| view.pointer(&e.ptr) == Some(root.pointer(&e.ptr).unwrap_or(&e.orig)));
-        if !settings || back.lists.len() != self.lists.len() || held(&back, &root) != held(self, view) {
+        if !settings || !self.same_worn(&back, view) || back.lists.len() != self.lists.len() || held(&back, &root) != held(self, view) {
             return Err(NOT_UNDERSTOOD.into());
         }
         Ok(())
@@ -1868,6 +1901,276 @@ impl Pending<'_> {
         } else if kind == Kind::Weapon && is_ammo(id) {
             self.refills.insert(id, true);
         }
+    }
+}
+
+/// A place for a weapon, ammunition, armor or a talisman the character uses.
+#[derive(Clone, Debug)]
+struct WornSlot {
+    ptr: String,
+    /// Which of the 22 places it is.
+    place: usize,
+    orig: String,
+    handle: u32,
+}
+
+/// The equipment slots by name, in the order the game's menu has them, and their place in
+/// each of the four copies the save keeps.
+const WORN_SLOTS: [(&str, usize); 18] = [
+    ("Right hand 1", 1),
+    ("Right hand 2", 3),
+    ("Right hand 3", 5),
+    ("Left hand 1", 0),
+    ("Left hand 2", 2),
+    ("Left hand 3", 4),
+    ("Arrows 1", 6),
+    ("Arrows 2", 8),
+    ("Bolts 1", 7),
+    ("Bolts 2", 9),
+    ("Head", 12),
+    ("Chest", 13),
+    ("Arms", 14),
+    ("Legs", 15),
+    ("Talisman 1", 17),
+    ("Talisman 2", 18),
+    ("Talisman 3", 19),
+    ("Talisman 4", 20),
+];
+/// Places the game doesn't use.
+const UNUSED_PLACES: [usize; 4] = [10, 11, 16, 21];
+/// From Vigor: where each item is, its id and its handle (the ids again in `worn_ids`).
+const WORN_INDEX: usize = WORN_FROM_VIGOR;
+const WORN_ID: usize = WORN_FROM_VIGOR + 0x58 + 0x1C;
+const WORN_HANDLE: usize = WORN_FROM_VIGOR + 0x58 + 0x74;
+/// The bare head; body, arms and legs follow 100 apart.
+const BARE: u32 = 10_000;
+
+/// What the game puts in a hand or on a body part with nothing on it.
+fn is_bare(id: u32) -> bool {
+    id == UNARMED || (0..4).any(|i| id == ARMOR_ID | (BARE + i * 100))
+}
+
+/// Talismans of the same kind that don't share a name or neighbouring ids.
+const SAME_KIND: [&[&str]; 3] = [
+    &["Green Turtle Talisman", "Two-Headed Turtle Talisman"],
+    &["Arrow's Reach Talisman", "Arrow's Soaring Sting Talisman", "Arrow's Sting Talisman"],
+    &["Crucible Scale Talisman", "Crucible Feather Talisman", "Fine Crucible Feather Talisman", "Crucible Knot Talisman", "Talisman of All Crucibles"],
+];
+
+/// The game lets only one talisman of a kind be worn (say a medallion and its +1).
+fn same_kind(a: u32, b: u32) -> bool {
+    let n = names(Kind::Talisman);
+    let base = |id: u32| n.by_id.get(&id).map(|s| s.split(" +").next().unwrap_or(s));
+    a / 10 == b / 10 || base(a).is_some_and(|x| base(b).is_some_and(|y| x == y || SAME_KIND.iter().any(|g| g.contains(&x) && g.contains(&y))))
+}
+
+impl Inventory {
+    fn worn_slot(&self, leaf: usize) -> Option<&WornSlot> {
+        self.worn.get(leaf.checked_sub(self.extras_leaf() + self.extras.len())?)
+    }
+
+    /// Bare hands or a bare body part for a place: a carried entry with that item's id.
+    fn bare_entry(&self, d: &[u8], place: usize) -> Option<(u32, usize)> {
+        let id = match place {
+            0..=5 => UNARMED,
+            12..=15 => ARMOR_ID | (BARE + (place as u32 - 12) * 100),
+            _ => return None,
+        };
+        let table = read_table(d, self.vigor)?.0;
+        let l = &self.lists[0];
+        (0..l.cap).map(|k| (u32_at(d, l.start + k * ENTRY), k)).find(|(h, _)| table.get(h).is_some_and(|g| g.id == id))
+    }
+
+    /// Can this carried item go in this place?
+    fn suits(row: &Row, place: usize) -> bool {
+        let id = row.ga.map_or(0, |g| g.id & 0x0FFF_FFFF);
+        let ammo = (id / 1_000_000) % 100;
+        row.list == 0
+            && row.handle.is_some()
+            && match (row.kind, place) {
+                (Kind::Weapon, 0..=5) => !is_ammo(id - id % 10_000),
+                (Kind::Weapon, 6 | 8) => matches!(ammo, 50 | 51),
+                (Kind::Weapon, 7 | 9) => matches!(ammo, 52 | 53),
+                (Kind::Armor, 12..=15) => (id % 1000) / 100 == place as u32 - 12,
+                (Kind::Talisman, 17..=20) => true,
+                _ => false,
+            }
+    }
+
+    /// What a carried item is called in the equipment slots: its slot tells copies apart.
+    fn worn_label(&self, row: &Row) -> String {
+        let title = |r: &Row| match (r.kind, r.ga) {
+            (Kind::Weapon, Some(g)) => {
+                let (level, aff) = (g.id % 100, ((g.id / 100) % 100) as usize);
+                let aff = AFFINITIES.get(aff).filter(|_| aff > 0).map_or(String::new(), |a| format!("{a} "));
+                format!("{aff}{}{}", r.orig_name, if level > 0 { format!(" +{level}") } else { String::new() })
+            }
+            _ => r.orig_name.clone(),
+        };
+        let t = title(row);
+        if self.rows.iter().any(|r| r.list == 0 && r.kind == row.kind && r.off != row.off && r.handle.is_some() && title(r) == t) {
+            format!("{t} (Slot {})", (row.off - self.lists[0].start) / ENTRY + 1)
+        } else {
+            t
+        }
+    }
+
+    /// The equipment slots, when every copy of them agrees with the items carried.
+    fn build_worn(&mut self, d: &[u8], root: &mut Map<String, Value>, editable: &mut HashMap<String, usize>) {
+        let Some((table, _)) = read_table(d, self.vigor) else { return };
+        if u32_at(d, self.refill_at) as usize >= MAX_REFILLS || self.worn_ids + EQUIPPED_LEN > d.len() {
+            return;
+        }
+        let handle = |p: usize| u32_at(d, self.vigor + WORN_HANDLE + p * 4);
+        let l = &self.lists[0];
+        let sound = |p: usize| match handle(p) {
+            0 | u32::MAX => !matches!(p, 0..=5 | 12..=15),
+            h => {
+                let k = u32_at(d, self.vigor + WORN_INDEX + p * 4).wrapping_sub(KEY_CAP as u32) as usize;
+                let id = u32_at(d, self.vigor + WORN_ID + p * 4);
+                k < l.cap && u32_at(d, l.start + k * ENTRY) == h && u32_at(d, self.worn_ids + p * 4) & 0x0FFF_FFFF == id && (h >> 28 == 0xA || table.contains_key(&h))
+            }
+        };
+        if !UNUSED_PLACES.iter().all(|&p| matches!(handle(p), 0 | u32::MAX)) || !WORN_SLOTS.iter().all(|s| sound(s.1)) {
+            return;
+        }
+        let open = 1 + (d[self.vigor + POUCHES_FROM_VIGOR] as usize).min(MAX_POUCHES as usize);
+        let mut m = Map::new();
+        let leaf0 = self.extras_leaf() + self.extras.len();
+        let mut worn = vec![];
+        for (name, place) in WORN_SLOTS {
+            let h = handle(place);
+            if place >= 17 + open && h == 0 {
+                continue;
+            }
+            // Something the item lists don't show, such as an unknown weapon, can't be named.
+            let row = self.rows.iter().find(|r| r.list == 0 && r.handle == Some(h));
+            let bare = matches!(h, 0 | u32::MAX) || table.get(&h).is_some_and(|g| is_bare(g.id));
+            let orig = match row {
+                _ if bare => EMPTY.to_string(),
+                Some(r) => self.worn_label(r),
+                None => return,
+            };
+            let ptr = format!("/Equipment/{name}");
+            m.insert(name.into(), orig.clone().into());
+            editable.insert(ptr.clone(), leaf0 + worn.len());
+            worn.push(WornSlot { ptr, place, orig, handle: h });
+        }
+        root.insert("Equipment".into(), Value::Object(m));
+        // From here on these follow the equipment slots (see `worn_by`).
+        for r in self.rows.iter_mut().filter(|r| matches!(r.kind, Kind::Weapon | Kind::Armor | Kind::Talisman)) {
+            r.equipped = false;
+        }
+        self.worn = worn;
+        self.bare = WORN_SLOTS.iter().map(|s| s.1).filter(|&p| matches!(p, 6..=9 | 17..=20) || self.bare_entry(d, p).is_some()).collect();
+    }
+
+    fn worn_name<'a>(w: &WornSlot, view: &'a Value) -> &'a str {
+        view.pointer(&w.ptr).and_then(Value::as_str).unwrap_or(EMPTY)
+    }
+
+    /// The equipment slot this carried item is in.
+    fn worn_by(&self, row: &Row, view: &Value) -> Option<&WornSlot> {
+        if row.list != 0 || row.handle.is_none() || self.worn.is_empty() {
+            return None;
+        }
+        let label = self.worn_label(row);
+        self.worn.iter().find(|w| Self::suits(row, w.place) && Self::worn_name(w, view) == label)
+    }
+
+    /// The row an equipment slot's value stands for.
+    fn worn_row(&self, w: &WornSlot, name: &str) -> Option<&Row> {
+        self.rows.iter().find(|r| Self::suits(r, w.place) && self.worn_label(r) == name)
+    }
+
+    /// What can go in this equipment slot: carried items no other slot has.
+    fn wearable(&self, w: &WornSlot, view: &Value) -> Vec<String> {
+        let taken: Vec<&Row> = self.worn.iter().filter(|o| o.place != w.place).filter_map(|o| self.worn_row(o, Self::worn_name(o, view))).collect();
+        let mut all: Vec<String> = self
+            .rows
+            .iter()
+            .filter(|r| Self::suits(r, w.place) && Self::get(r, view, 0).and_then(Value::as_str) == Some(&r.orig_name))
+            .filter(|r| !taken.iter().any(|t| t.off == r.off))
+            .filter(|r| {
+                let id = |r: &Row| r.handle.unwrap_or(0) & 0x0FFF_FFFF;
+                r.kind != Kind::Talisman || !taken.iter().any(|t| t.kind == Kind::Talisman && same_kind(id(t), id(r)))
+            })
+            .map(|r| self.worn_label(r))
+            .collect();
+        all.sort_by_key(|n| n.to_lowercase());
+        if w.orig == EMPTY || self.bare.contains(&w.place) {
+            all.insert(0, EMPTY.into());
+        }
+        let now = Self::worn_name(w, view);
+        if !all.iter().any(|n| n == now) {
+            all.insert(0, now.to_string());
+        }
+        all
+    }
+
+    fn check_worn(&self, w: &WornSlot, v: &Value, view: &Value) -> Result<(), String> {
+        let name = v.as_str().unwrap_or(EMPTY);
+        if name == Self::worn_name(w, view) || self.wearable(w, view).iter().any(|n| n == name) {
+            return Ok(());
+        }
+        if name == EMPTY {
+            return Err("this slot can't be emptied here: pick something else for it".into());
+        }
+        Err(format!("\u{201C}{name}\u{201D} can't go in this slot, or it's in use in another one"))
+    }
+
+    /// Writes the equipment slots that changed, and those whose weapon changed its level or affinity.
+    fn write_worn(&self, out: &mut [u8], view: &Value) -> Result<(), String> {
+        for w in &self.worn {
+            let name = Self::worn_name(w, view);
+            let (handle, slot, id) = if name == EMPTY {
+                if w.orig == EMPTY {
+                    continue;
+                }
+                match self.bare_entry(out, w.place) {
+                    Some((h, k)) => (h, k as u32, if w.place < 12 { UNARMED } else { BARE + (w.place as u32 - 12) * 100 }),
+                    None if matches!(w.place, 6..=9 | 17..=20) => (0, u32::MAX, u32::MAX),
+                    None => return Err("this slot can't be emptied here: pick something else for it".into()),
+                }
+            } else {
+                let row = self.worn_row(w, name).ok_or_else(|| format!("\u{201C}{name}\u{201D} isn't among the items"))?;
+                if Self::get(row, view, 0).and_then(Value::as_str) != Some(&row.orig_name) {
+                    return Err(format!("\u{201C}{name}\u{201D} is equipped \u{2014} pick something else for that equipment slot first"));
+                }
+                if self.worn.iter().any(|o| o.place != w.place && self.worn_row(o, Self::worn_name(o, view)).is_some_and(|r| r.off == row.off)) {
+                    return Err(format!("\u{201C}{name}\u{201D} is in two equipment slots"));
+                }
+                let h = row.handle.unwrap_or(0);
+                let id = row.ga.map_or(h & 0x0FFF_FFFF, |g| u32_at(out, g.off + 4) & 0x0FFF_FFFF);
+                if h == w.handle && row.ga.is_none_or(|g| g.id & 0x0FFF_FFFF == id) {
+                    continue;
+                }
+                (h, ((row.off - self.lists[0].start) / ENTRY) as u32, id)
+            };
+            let kind = match w.place {
+                _ if handle == 0 => 0,
+                12..=15 => ARMOR_ID,
+                17..=20 => TALISMAN_ID,
+                _ => 0,
+            };
+            put(out, self.vigor + WORN_INDEX + w.place * 4, if handle == 0 { u32::MAX } else { slot + KEY_CAP as u32 });
+            put(out, self.vigor + WORN_ID + w.place * 4, id);
+            put(out, self.vigor + WORN_HANDLE + w.place * 4, handle);
+            put(out, self.worn_ids + w.place * 4, kind | id);
+        }
+        Ok(())
+    }
+
+    /// Does the saved file, read back, wear what was picked?
+    fn same_worn(&self, back: &Inventory, view: &Value) -> bool {
+        self.worn.iter().all(|w| {
+            let name = Self::worn_name(w, view);
+            let Some(b) = back.worn.iter().find(|b| b.place == w.place) else { return name == EMPTY };
+            match self.worn_row(w, name) {
+                Some(row) => row.handle == Some(b.handle),
+                None => b.orig == EMPTY,
+            }
+        })
     }
 }
 
@@ -1905,15 +2208,16 @@ pub mod tests {
         let entries = weapons
             .iter()
             .map(|&(h, id)| {
-                let mut e = vec![0; 21];
+                let mut e = vec![0; if h >> 28 == 9 { 16 } else { 21 }];
                 put(&mut e, 0, h);
                 put(&mut e, 4, id);
                 (h, e)
             })
             .collect();
         let t = lay_out(&entries).unwrap();
-        d[GA_START..GA_START + t.len()].copy_from_slice(&t);
-        GA_START + t.len() + 0x34
+        let start = ga_start(d);
+        d[start..start + t.len()].copy_from_slice(&t);
+        start + t.len() + 0x34
     }
 
     /// Writes the "2" that `walk_to_end` checks (after the lists are laid out).
@@ -1953,6 +2257,25 @@ pub mod tests {
     /// Wears the item with this handle (first right-hand weapon slot).
     pub fn wear(d: &mut [u8], vigor: usize, handle: u32) {
         put(d, vigor + WORN_FROM_VIGOR + 4, handle);
+    }
+
+    /// Wears the carried item at `slot` in one of the 22 places, in all four copies.
+    pub fn equip(d: &mut [u8], vigor: usize, place: usize, slot: usize, id: u32) {
+        let l = locate(d, vigor).unwrap();
+        let handle = u32_at(d, l.lists[0].start + slot * ENTRY);
+        put(d, vigor + WORN_INDEX + place * 4, (slot + KEY_CAP) as u32);
+        put(d, vigor + WORN_ID + place * 4, id & 0x0FFF_FFFF);
+        put(d, vigor + WORN_HANDLE + place * 4, handle);
+        let ids = l.lists[0].next_at + 8 + SPELLS_LEN + EQUIP_ITEMS_LEN + GESTURES_LEN;
+        put(d, ids + 4 + 8 * u32_at(d, ids) as usize + place * 4, id);
+    }
+
+    /// The four copies of what one of the 22 places holds: slot, id, handle and full id.
+    pub fn equipped(d: &[u8], vigor: usize, place: usize) -> [u32; 4] {
+        let l = locate(d, vigor).unwrap();
+        let ids = l.lists[0].next_at + 8 + SPELLS_LEN + EQUIP_ITEMS_LEN + GESTURES_LEN;
+        let ids = ids + 4 + 8 * u32_at(d, ids) as usize;
+        [vigor + WORN_INDEX, vigor + WORN_ID, vigor + WORN_HANDLE, ids].map(|at| u32_at(d, at + place * 4))
     }
 
     /// Where the memorised spells, the gesture wheel and the gesture list start.
@@ -2045,6 +2368,13 @@ pub mod tests {
                         let Some(c) = doc.choices(&p).filter(|c| c.len() > 1) else { continue };
                         set(&mut doc, p, c.last().cloned().into());
                         break;
+                    }
+                    // Every equipment slot gets the last thing it can have, some of them nothing.
+                    for (i, (n, _)) in WORN_SLOTS.iter().enumerate() {
+                        let p = format!("/Equipment/{n}");
+                        let Some(c) = doc.choices(&p) else { continue };
+                        let v = if i % 5 == 2 { c.first() } else { c.last() };
+                        set(&mut doc, p, v.cloned().into());
                     }
                     let name = e.file_name().to_string_lossy().to_string();
                     match doc.to_bytes() {
