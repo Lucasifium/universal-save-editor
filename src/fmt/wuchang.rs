@@ -3,15 +3,10 @@
 //! again. Unpacked they are their own size and an Unreal text in the wide form, which is JSON.
 
 use super::spans::u32_at;
-use std::io::{Read, Write};
+use super::ue_pieces;
 use std::sync::Arc;
 
 const STAMP: usize = 10;
-/// The Unreal package mark, the mark of the newer head, the most a piece unpacks to, and zlib.
-const MARK: &[u8] = b"\xC1\x83\x2A\x9E\x22\x22\x22\x22\0\0\x02\0\0\0\0\0\x03";
-const PIECE: usize = 1 << 17;
-/// The mark, and the two sizes twice: of all of the piece, and of its only part.
-const HEAD: usize = MARK.len() + 32;
 /// Finished games unpack to about 200 KB.
 const MOST: usize = 1 << 26;
 
@@ -21,27 +16,12 @@ pub struct Packed {
     text: Arc<Vec<u8>>,
 }
 
-fn size(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32_at(d, at)? as usize).filter(|_| u32_at(d, at + 4) == Some(0))
-}
-
 pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
     let end = d.len().checked_sub(STAMP)?;
-    let (mut at, mut raw) = (STAMP, vec![]);
-    while at < end {
-        d.get(at..)?.strip_prefix(MARK)?;
-        let (packed, unpacked) = (size(d, at + MARK.len())?, size(d, at + MARK.len() + 8)?);
-        let from = at + HEAD;
-        at = from.checked_add(packed)?;
-        let before = raw.len();
-        flate2::read::ZlibDecoder::new(d.get(from..at)?).take(PIECE as u64 + 1).read_to_end(&mut raw).ok()?;
-        if raw.len() - before != unpacked || unpacked == 0 || raw.len() > MOST {
-            return None;
-        }
-    }
+    let raw = ue_pieces::unpack(d.get(STAMP..end)?, MOST)?;
     let whole = raw.len();
     let letters = (u32_at(&raw, 4)? as i32).checked_neg().filter(|n| *n > 1)? as usize;
-    if d.get(at..)? != &d[..STAMP] || u32_at(&raw, 0)? as usize != whole - 4 || raw.len() - 8 != letters.checked_mul(2)? {
+    if d[end..] != d[..STAMP] || u32_at(&raw, 0)? as usize != whole - 4 || raw.len() - 8 != letters.checked_mul(2)? {
         return None;
     }
     let units: Vec<u16> = raw[8..].chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).collect();
@@ -53,16 +33,7 @@ fn pack(stamp: &[u8], text: &str) -> std::io::Result<Vec<u8>> {
     let units: Vec<u16> = text.encode_utf16().chain([0]).collect();
     let mut raw = [((units.len() * 2 + 4) as u32).to_le_bytes(), (-(units.len() as i32)).to_le_bytes()].concat();
     raw.extend(units.iter().flat_map(|u| u.to_le_bytes()));
-    let mut out = stamp.to_vec();
-    for piece in raw.chunks(PIECE) {
-        let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::default());
-        z.write_all(piece)?;
-        let z = z.finish()?;
-        let sizes = [(z.len() as u64).to_le_bytes(), (piece.len() as u64).to_le_bytes()].concat();
-        out.extend([MARK, &sizes, &sizes, &z].concat());
-    }
-    out.extend_from_slice(stamp);
-    Ok(out)
+    Ok([stamp, &ue_pieces::pack(&raw)?, stamp].concat())
 }
 
 pub fn close(p: &Packed, text: &[u8]) -> Result<Vec<u8>, String> {
@@ -81,7 +52,7 @@ mod tests {
     #[test]
     fn opens_and_packs_again() {
         // Long enough for a second piece.
-        let json = format!("{{\"playerstatu\":{{\"player_number_prop\":{{\"playerintprop.coin_soul\":573}}}},\"mark\":{{\"boss\":\"玄阳子{}\"}}}}", "a".repeat(PIECE));
+        let json = format!("{{\"playerstatu\":{{\"player_number_prop\":{{\"playerintprop.coin_soul\":573}}}},\"mark\":{{\"boss\":\"玄阳子{}\"}}}}", "a".repeat(ue_pieces::PIECE));
         let d = pack(TIME, &json).unwrap();
         let (p, text) = open(&d).unwrap();
         assert_eq!(text, json.as_bytes());
@@ -98,7 +69,7 @@ mod tests {
             assert!(open(&d[..end]).is_none());
         }
         let mut huge = d.clone();
-        huge[STAMP + MARK.len()..][..4].fill(255);
+        huge[STAMP + ue_pieces::HEAD - 32..][..4].fill(255);
         assert!(open(&huge).is_none());
     }
 }

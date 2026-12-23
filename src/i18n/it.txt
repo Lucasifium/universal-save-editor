@@ -60976,3 +60976,189 @@ Bag size
 
 Game screen: gilda, HP and defense of the six characters, the bag, the storage and the stats of every weapon
 = Schermata di gioco: gilda, HP e difesa dei sei personaggi, la borsa, il deposito e le statistiche di ogni arma
+
+Unspent dragon skill points
+= Punti abilità drago non spesi
+
+inv.b0 from the save's folder. The gold your hero carries, up to 32,767. Carry some gold before you save. Experience and attributes are in data.000, in the same folder. Close the game first.
+= inv.b0 dalla cartella del salvataggio. L'oro che porta il tuo eroe, fino a 32.767. Porta con te un po' d'oro prima di salvare. Esperienza e attributi sono in data.000, nella stessa cartella. Chiudi prima il gioco.
+
+data.000 from the save's folder. Experience and attributes. Gold is in inv.b0, in the same folder. Close the game first.
+= data.000 dalla cartella del salvataggio. Esperienza e attributi. L'oro è in inv.b0, nella stessa cartella. Chiudi prima il gioco.
+
+savegame<NN>.dxg from the Savegames folder. Gold, experience, unspent points and attributes. Close the game first.
+= savegame<NN>.dxg dalla cartella Savegames. Oro, esperienza, punti non spesi e attributi. Chiudi prima il gioco.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, salvage and the ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= save<n>.dat, lastcamp.dat o lastauto.dat dalla cartella Steam del gioco. Esperienza, punti abilità, materiali di recupero e le munizioni di Lara. Disattiva Steam Cloud per il gioco e chiudilo prima.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, Byzantine coins, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= save<n>.dat, lastcamp.dat o lastauto.dat dalla cartella Steam del gioco. Esperienza, punti abilità, monete bizantine e i materiali e le munizioni di Lara. Disattiva Steam Cloud per il gioco e chiudilo prima.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, gold pieces, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= save<n>.dat, lastcamp.dat o lastauto.dat dalla cartella Steam del gioco. Esperienza, punti abilità, pezzi d'oro e i materiali e le munizioni di Lara. Disattiva Steam Cloud per il gioco e chiudilo prima.
+
+Game screen: gold, experience, unspent attribute and skill points, and the five attributes
+= Schermata di gioco: oro, esperienza, punti attributo e abilità non spesi e i cinque attributi
+
+Game screen: experience and attributes, and the gold your hero carries
+= Schermata di gioco: esperienza e attributi, e l'oro che porta il tuo eroe
+
+Game screen: experience, skill points, salvage and ammo
+= Schermata di gioco: esperienza, punti abilità, materiali di recupero e munizioni
+
+Game screen: experience, skill points, Byzantine coins, materials and ammo
+= Schermata di gioco: esperienza, punti abilità, monete bizantine, materiali e munizioni
+
+Game screen: experience, skill points, gold pieces, materials and ammo
+= Schermata di gioco: esperienza, punti abilità, pezzi d'oro, materiali e munizioni
+
+Character 4
+= Personaggio 4
+
+Character 5
+= Personaggio 5
+
+Character 6
+= Personaggio 6
+
+A .ds2party from My Games\Dungeon Siege 2\Save. Skill and power ranks for everyone in the party. Close the game first.
+= Un .ds2party da My Games\Dungeon Siege 2\Save. Gradi di abilità e poteri per tutto il gruppo. Chiudi prima il gioco.
+
+Game screen: skill and power ranks for every character in the party, up to 20 and 3. Levels and attributes are shown
+= Schermata di gioco: gradi di abilità e poteri per ogni personaggio del gruppo, fino a 20 e 3. Livelli e attributi vengono mostrati
+
+odsave1.sav from %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools. Close the game first.
+= odsave1.sav da %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Energia d'ancora stabile, instabile e corrotta, salute, carburante, salute e usura di ogni parte dell'auto e durata degli attrezzi. Chiudi prima il gioco.
+
+Game screen: stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools
+= Schermata del gioco: energia d'ancora stabile, instabile e corrotta, salute, carburante, salute e usura di ogni parte dell'auto e durata degli attrezzi
+
+Anchor energy
+= Energia d'ancora
+
+Stable energy
+= Energia stabile
+
+Unstable energy
+= Energia instabile
+
+Corrupted energy
+= Energia corrotta
+
+Car parts
+= Parti dell'auto
+
+Game_*.sav from %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save. Gold, the experience, stat points, skill points, health and astral energy of every hero, and the amounts in the backpack. Close the game first.
+= Game_*.sav da %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save. Oro, esperienza, punti caratteristica, punti abilità, salute ed energia astrale di ogni eroe e le quantità nello zaino. Chiudi prima il gioco.
+
+Game screen: gold, the experience, stat points, skill points, health and astral energy of every hero, and the amounts in the backpack
+= Schermata del gioco: oro, esperienza, punti caratteristica, punti abilità, salute ed energia astrale di ogni eroe e le quantità nello zaino
+
+*-day-*.sav from %LOCALAPPDATA%\11bitstudios\TheAlters\Steam\Saved\SaveGames. Every resource in storage, such as metals, organic matter and rapidium, and the items made in the workshop. Close the game first.
+= *-day-*.sav da %LOCALAPPDATA%\11bitstudios\TheAlters\Steam\Saved\SaveGames. Ogni risorsa in magazzino, come metalli, materia organica e rapidium, e gli oggetti creati in officina. Chiudi prima il gioco.
+
+Game screen: every resource in storage, such as metals, organic matter and rapidium, and the items made in the workshop
+= Schermata del gioco: ogni risorsa in magazzino, come metalli, materia organica e rapidium, e gli oggetti creati in officina
+
+savedata.sim.zip from %USERPROFILE%\AppData\LocalLow\SomaSim\City of Gangsters\saves. The cash and goods in your safehouse, cars and other buildings, and what each member of the crew can still do this turn. Close the game first.
+= savedata.sim.zip da %USERPROFILE%\AppData\LocalLow\SomaSim\City of Gangsters\saves. Il denaro e le merci nel rifugio, nelle auto e negli altri edifici, e ciò che ogni membro della banda può ancora fare in questo turno. Chiudi prima il gioco.
+
+Game screen: the cash and goods in your safehouse, cars and other buildings, and what each member of the crew can still do this turn
+= Schermata del gioco: il denaro e le merci nel rifugio, nelle auto e negli altri edifici, e ciò che ogni membro della banda può ancora fare in questo turno
+
+*.sav from %USERPROFILE%\AppData\LocalLow\Dark Crystal Games\Encased\UserProfiles. Combonds, crafting materials, ammunition, and every other stack your character carries. Close the game first.
+= *.sav da %USERPROFILE%\AppData\LocalLow\Dark Crystal Games\Encased\UserProfiles. Combonds, materiali da creazione, munizioni e tutte le altre pile che il personaggio porta con sé. Chiudi prima il gioco.
+
+Game screen: combonds, crafting materials, ammunition, and every other stack your character carries
+= Schermata del gioco: combonds, materiali da creazione, munizioni e tutte le altre pile che il personaggio porta con sé
+
+Organic matter
+= Materia organica
+
+Rapidium
+= Rapidium
+
+Actions left
+= Azioni rimaste
+
+Moves left
+= Movimenti rimasti
+
+Combonds
+= Combonds
+
+Sets every material you carry to 10,000, the size of a full stack in this game.
+= Imposta ogni materiale che porti a 10.000, la dimensione di una pila piena in questo gioco.
+
+save_*.dat from %USERPROFILE%\AppData\LocalLow\CrazyRocks\ContrabandPolice\saves. Money, experience, the items you carry with their uses left, and the fuel and damage of the vehicles in the garage. Close the game first.
+= save_*.dat da %USERPROFILE%\AppData\LocalLow\CrazyRocks\ContrabandPolice\saves. Denaro, esperienza, gli oggetti che porti con gli usi rimasti, e il carburante e i danni dei veicoli in garage. Chiudi prima il gioco.
+
+Game screen: money, experience, the items you carry with their uses left, and the fuel and damage of the vehicles in the garage
+= Schermata del gioco: denaro, esperienza, gli oggetti che porti con gli usi rimasti, e il carburante e i danni dei veicoli in garage
+
+0.sav from <install folder>\Saves. Gold, health, mana, and how many of each weapon, spell, potion and food item you carry. Close the game first.
+= 0.sav da <cartella del gioco>\Saves. Oro, salute, mana e quante armi, incantesimi, pozioni e cibi di ogni tipo porti. Chiudi prima il gioco.
+
+Game screen: gold, health, mana, and how many of each weapon, spell, potion and food item you carry
+= Schermata del gioco: oro, salute, mana e quante armi, incantesimi, pozioni e cibi di ogni tipo porti
+
+PlayerSave.svf from %USERPROFILE%\AppData\LocalLow\Unfrozen\Iratus. Level, experience, mana, diggers' souls, the experience, points and health of every minion, and the quality of body parts. Close the game first.
+= PlayerSave.svf da %USERPROFILE%\AppData\LocalLow\Unfrozen\Iratus. Livello, esperienza, mana, anime di scavatori, esperienza, punti e salute di ogni servitore, e la qualità delle parti del corpo. Chiudi prima il gioco.
+
+Game screen: level, experience, mana, diggers' souls, the experience, points and health of every minion, and the quality of body parts
+= Schermata del gioco: livello, esperienza, mana, anime di scavatori, esperienza, punti e salute di ogni servitore, e la qualità delle parti del corpo
+
+SnowPlow.sav from %LOCALAPPDATA%\SPS\Saved\SaveGames. Money, calories, body temperature, and the vehicles you can drive. Close the game first.
+= SnowPlow.sav da %LOCALAPPDATA%\SPS\Saved\SaveGames. Denaro, calorie, temperatura corporea e i veicoli che puoi guidare. Chiudi prima il gioco.
+
+Game screen: money, calories, body temperature, and the vehicles you can drive
+= Schermata del gioco: denaro, calorie, temperatura corporea e i veicoli che puoi guidare
+
+*.sav from %LOCALAPPDATA%\SaloonSimulator\Saved\SaveGames. Money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon. Close the game first.
+= *.sav da %LOCALAPPDATA%\SaloonSimulator\Saved\SaveGames. Denaro, ghiaccio, le bottiglie dietro il bancone, spezie, la capienza del magazzino e tutto ciò che hai comprato per il saloon. Chiudi prima il gioco.
+
+Game screen: money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon
+= Schermata del gioco: denaro, ghiaccio, le bottiglie dietro il bancone, spezie, la capienza del magazzino e tutto ciò che hai comprato per il saloon
+
+Inspector
+= Ispettore
+
+Days until bankruptcy
+= Giorni alla bancarotta
+
+Weapons at hand
+= Armi a portata di mano
+
+Necromancer
+= Negromante
+
+Diggers' souls
+= Anime di scavatori
+
+Minions
+= Servitori
+
+Health (1 = full)
+= Salute (1 = piena)
+
+Minions in the lair
+= Servitori nella tana
+
+Ice made
+= Ghiaccio prodotto
+
+Bottles (ml)
+= Bottiglie (ml)
+
+Spices
+= Spezie
+
+Storage room limits
+= Limiti del magazzino
+
+Bought for the saloon
+= Comprato per il saloon
+
+Vehicles you can drive
+= Veicoli che puoi guidare
