@@ -27,6 +27,9 @@ const PEOPLE: [(u32, &str, [i64; 5]); 22] = [
     (507, "Henchman", [80, 100, 60, 50, 70]), (509, "Henchman", [60, 0, 100, 0, 60]), (510, "Henchman", [60, 80, 100, 100, 60]),
     (511, "Henchman", [70, 70, 50, 60, 60]),
 ];
+/// More people than any base holds, and more abilities than a henchman has.
+const MOST_PEOPLE: usize = 2000;
+const MOST_ABILITIES: usize = 8;
 /// The five agencies, by the kind of their block.
 const AGENCIES: [(u32, &str); 5] = [(1550, "P.A.T.R.I.O.T."), (1551, "S.A.B.R.E."), (1552, "H.A.M.M.E.R."), (1553, "A.N.V.I.L."), (1554, "S.M.A.S.H.")];
 
@@ -89,10 +92,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
     let mut seen = vec![];
     let mut minions = 0;
+    let mut agencies = vec![];
     for block in blocks {
         let get = |name: &str| between(&d[..block.end], block.start, &format!("\n{name}="), b'\n');
         let Some(id) = get("EntityDescriptionID").and_then(|at| word(d, &at).parse::<u32>().ok()) else { continue };
-        if let Some((_, agency)) = AGENCIES.iter().find(|a| a.0 == id) {
+        if let Some((_, agency)) = AGENCIES.iter().find(|a| a.0 == id && !agencies.contains(&id)) {
+            agencies.push(id);
             t.whole(&["Agencies", agency, "Notoriety"], get("NotorietyLevel"), 0, 100);
             t.whole(&["Agencies", agency, "Heat level"], get("HeatLevel"), 0, 100);
             if let Some(at) = get("SuperAgentDefeated") {
@@ -104,7 +109,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let has = |line: &str| memchr::memmem::find(lines, line.as_bytes()).is_some();
         // Prisoners and the enemy's people belong to other players. The dead and those who left stay in the file.
         let Some(name) = get("Name").filter(|_| has("\nPlayerID=1\n") && !has("\nDestroyed\n") && !has("\nNotInGame\n")) else { continue };
-        let name = unique(&mut seen, &String::from_utf8_lossy(&d[name]).split_whitespace().collect::<Vec<_>>().join(" ").replace('/', "-"));
+        if seen.len() == MOST_PEOPLE {
+            break;
+        }
+        let name = unique(&mut seen, &String::from_utf8_lossy(&d[name.start..name.end.min(name.start + 64)]).split_whitespace().collect::<Vec<_>>().join(" ").replace('/', "-"));
         let group = match id {
             0..100 => "Evil genius",
             100..500 => "Minions",
@@ -116,7 +124,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         for (stat, most) in STATS.iter().zip(most) {
             let mark = |kind: &str| between(&d[..block.end], block.start, &format!("\n{kind}={stat},"), b'\n');
-            let more = mark("MaxScaleMod").and_then(|at| word(d, &at).parse::<f64>().ok()).unwrap_or_default();
+            let more = mark("MaxScaleMod").and_then(|at| word(d, &at).parse::<f64>().ok()).filter(|n| n.is_finite()).unwrap_or_default();
             let Some(at) = mark("Scale") else { continue };
             let now = word(d, &at).parse::<f64>().unwrap_or_default();
             let top = if *most > 0 { (*most as f64 + more.max(0.0)).max(now) } else { now };
@@ -124,10 +132,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         if group == "Henchmen" {
             t.whole(&[group, &name, "Lives"], get("NumLives"), 1, 3);
-            let mut from = block.start;
-            while let Some(ability) = between(&d[..block.end], from, "\nSpecialAbility=", b'\n') {
-                from = ability.end;
-                t.flag(&["Special abilities", &format!("{name}: {}", word(d, &ability)), "Learned"], between(&d[..block.end], from, "\nTrainingComplete=", b'\n'));
+            const ABILITY: &str = "\nSpecialAbility=";
+            let starts: Vec<usize> = memchr::memmem::find_iter(lines, ABILITY.as_bytes()).take(MOST_ABILITIES).map(|n| block.start + n).collect();
+            for (i, &at) in starts.iter().enumerate() {
+                let own = &d[..starts.get(i + 1).copied().unwrap_or(block.end)];
+                if let Some(ability) = between(own, at, ABILITY, b'\n').filter(|a| a.len() <= 64) {
+                    let learned = between(own, ability.end, "\nTrainingComplete=", b'\n');
+                    t.flag(&["Special abilities", &format!("{name}: {}", word(d, &ability)), "Learned"], learned);
+                }
             }
         }
     }

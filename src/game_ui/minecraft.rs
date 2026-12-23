@@ -234,7 +234,8 @@ fn player_base(cx: &GameCtx) -> Option<&'static str> {
 fn name_of(id: &str) -> String {
     match id.strip_prefix('#') {
         Some(n) => trf("Enchantment {0}", &[&n]),
-        None => words(id.rsplit_once(':').map_or(id, |(_, s)| s)),
+        // A modded id can be a path: `tfc:metal/helmet/blue_steel`.
+        None => words(&id.rsplit_once(':').map_or(id, |(_, s)| s).replace('/', " ")),
     }
 }
 

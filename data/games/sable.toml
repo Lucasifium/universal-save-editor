@@ -1,0 +1,18 @@
+name = "Sable"
+tab = "Belongings"
+accent = [230, 170, 110]
+markers = ["/PlayerInventory/value/moneyHeld", "/PlayerBike"]
+subtitle = '''sable_data_* from AppData\LocalLow\Shedworks\Sable\SaveData. Cuts and everything you carry, with how many. Close the game first.'''
+tiles = [["Cuts", "/PlayerInventory/value/moneyHeld"]]
+
+[[sections]]
+title = "Money"
+rows = [["Cuts", "/PlayerInventory/value/moneyHeld"]]
+
+[[lists]]
+title = "Belongings"
+path = "/PlayerInventory/value/inventorySlots"
+shape = "array"
+id_key = "item"
+qty_keys = ["amountHeld"]
+names = [["*", "words"]]

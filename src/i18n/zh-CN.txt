@@ -14457,7 +14457,7 @@ Charisma
 = 魅力
 
 Charm
-= 护符
+= 魅力
 
 Charms
 = 护符
@@ -17928,9 +17928,6 @@ Obtained: Yellow Mystery Egg
 
 Ocarina
 = 陶笛
-
-Octopath Traveler (2018): these values are read from the save as it is.
-= Octopath Traveler（2018）：这些数值按存档原样读取。
 
 Officers
 = 军官
@@ -27346,7 +27343,7 @@ ChuChu
 = ChuChu
 
 Cleared
-= Cleared
+= 已通关
 
 Close the emulator first. Health is in quarter hearts, so 12 is three hearts. Changing the sword, shield or bracelets also sets the matching equipped flag. Each edited slot's sum is made again.
 = 请先关闭模拟器。体力以四分之一颗心为单位，所以 12 就是三颗心。更改剑、盾或手镯时，对应的装备标记也会同步设置。每个已编辑存档位的校验和会重新计算。
@@ -49158,9 +49155,6 @@ savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange poi
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = 游戏界面：金钱、交换点数和已购买的特典（服装、画面滤镜、无限弹药、资料库文件）（Steam 版）；存档会被解密并重新计算校验和。不支持旧的 Games for Windows Live 存档
 
-Research (0 not started, 1 done)
-= 研究（0 为未开始，1 为完成）
-
 Finish all research
 = 完成全部研究
 
@@ -58980,6 +58974,468 @@ Flour
 Pikes
 = 长矛
 
+Two-handed melee
+= 双手近战
+
+One-handed melee
+= 单手近战
+
+Find traps and secret doors
+= 发现陷阱和暗门
+
+Lockpick and disarm traps
+= 开锁和拆除陷阱
+
+Divine Favor
+= 神恩
+
+Smite
+= 惩击
+
+Wounding
+= 致伤
+
+Equipped charm
+= 已装备的护符
+
+Ready to use
+= 可直接使用
+
+Four pieces of a crafting material make one.
+= 制作材料每四份合为一个。
+
+USR-DATA from %USERPROFILE%\Saved Games\The Last of Us Part I\users\<id>\savedata\SAVEFILE<slot>. Health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon. Close the game first.
+= %USERPROFILE%\Saved Games\The Last of Us Part I\users\<id>\savedata\SAVEFILE<slot> 中的 USR-DATA。生命值、补给品、零件、制作材料、成品道具、弹药和每把武器里的子弹。请先关闭游戏。
+
+Game screen: health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon
+= 游戏界面：生命值、补给品、零件、制作材料、成品道具、弹药和每把武器里的子弹
+
+USR-DATA from Documents\The Last of Us Part II\<id>\savedata\SAVEFILE<slot>. Health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon. Close the game first.
+= Documents\The Last of Us Part II\<id>\savedata\SAVEFILE<slot> 中的 USR-DATA。生命值、补给品、零件、制作材料、成品道具、弹药和每把武器里的子弹。请先关闭游戏。
+
+Between cycles
+= 循环之间保留
+
+Suspended cycle
+= 暂停的循环
+
+Ether
+= 以太
+
+Obolites
+= 奥波勒斯
+
+Door keys
+= 门钥匙
+
+Weapon traits
+= 武器特性
+
+SaveProfile.sav, SaveProfile.susres.sav from %LOCALAPPDATA%\Returnal\Steam\Saved\SaveGames. Ether and weapon trait levels in the first, and the obolites, keys, proficiency and weapon level of a suspended cycle in the second. Close the game first.
+= %LOCALAPPDATA%\Returnal\Steam\Saved\SaveGames 中的 SaveProfile.sav, SaveProfile.susres.sav。前者有以太和武器特性等级，后者有暂停循环中的奥波勒斯、钥匙、熟练度和武器等级。请先关闭游戏。
+
+Game screen: ether and weapon trait levels in the first, and the obolites, keys, proficiency and weapon level of a suspended cycle in the second
+= 游戏界面：前者有以太和武器特性等级，后者有暂停循环中的奥波勒斯、钥匙、熟练度和武器等级
+
+Green leaves
+= 绿叶
+
+Bio points
+= 生化点数
+
+Syringes
+= 注射器
+
+BIOMUTANT_SaveGame<number>.sav from %LOCALAPPDATA%\Biomutant\Saved\SaveGames. Green leaves, level, experience, attributes, upgrade, Bio and Psi points, crafting resources and healing supplies. Close the game first.
+= %LOCALAPPDATA%\Biomutant\Saved\SaveGames 中的 BIOMUTANT_SaveGame<number>.sav。绿叶、等级、经验、属性、升级点数、生化点数、灵能点数、制作材料和治疗用品。请先关闭游戏。
+
+Game screen: green leaves, level, experience, attributes, upgrade, Bio and Psi points, crafting resources and healing supplies
+= 游戏界面：绿叶、等级、经验、属性、升级点数、生化点数、灵能点数、制作材料和治疗用品
+
+Xeno samples
+= 异形样本
+
+Physicians
+= 医生
+
+Sentry guns
+= 哨戒炮
+
+Ammo clips
+= 弹匣
+
+Lost health
+= 损失的生命值
+
+The Otago or a mission from %LOCALAPPDATA%\ASF\Saved\SaveGames. Materials, xeno samples, engineers, physicians, tools, medikits, sentry guns, and each marine's experience and lost health. Close the game first.
+= %LOCALAPPDATA%\ASF\Saved\SaveGames 中的 The Otago or a mission。材料、异形样本、工程师、医生、工具、医疗包、哨戒炮，以及每名陆战队员的经验和损失的生命值。请先关闭游戏。
+
+Game screen: materials, xeno samples, engineers, physicians, tools, medikits, sentry guns, and each marine's experience and lost health
+= 游戏界面：材料、异形样本、工程师、医生、工具、医疗包、哨戒炮，以及每名陆战队员的经验和损失的生命值
+
+Otago and mission saves (.sav)
+= 奥塔哥号和任务存档 (.sav)
+
+sable_data_* from AppData\LocalLow\Shedworks\Sable\SaveData. Cuts and everything you carry, with how many. Close the game first.
+= AppData\LocalLow\Shedworks\Sable\SaveData 中的 sable_data_*。货币 Cuts 以及你携带的所有物品和数量。请先关闭游戏。
+
+Game screen: Cuts and everything you carry, with how many
+= 游戏界面：货币 Cuts 以及你携带的所有物品和数量
+
+Slot1.es3 from CrimeCleaner_Data\Saves\. Money, perk points, hazard money and points, and the score, time and pay of every finished mission. Close the game first.
+= CrimeCleaner_Data\Saves\ 中的 Slot1.es3。金钱、技能点、危险津贴和危险点数，以及每个已完成任务的评分、时间和报酬。请先关闭游戏。
+
+Game screen: money, perk points, hazard money and points, and the score, time and pay of every finished mission
+= 游戏界面：金钱、技能点、危险津贴和危险点数，以及每个已完成任务的评分、时间和报酬
+
+Career0.sav from %LOCALAPPDATA%\TaxiLife\Saved\SaveGames. Money (in cents), experience, skill points and skill levels of every autosave and save in the career file. The first autosave is the newest. Close the game first.
+= %LOCALAPPDATA%\TaxiLife\Saved\SaveGames 中的 Career0.sav。职业存档中每个自动存档和手动存档的金钱（以分为单位）、经验、技能点和技能等级。第一个自动存档是最新的。请先关闭游戏。
+
+Game screen: money (in cents), experience, skill points and skill levels of every autosave and save in the career file. The first autosave is the newest
+= 游戏界面：职业存档中每个自动存档和手动存档的金钱（以分为单位）、经验、技能点和技能等级。第一个自动存档是最新的
+
+Save0.sav from %LOCALAPPDATA%\TrailOut\Saved\SaveGames. Money, fans, the cars you own and your records. Close the game first.
+= %LOCALAPPDATA%\TrailOut\Saved\SaveGames 中的 Save0.sav。金钱、粉丝、你拥有的车辆和纪录。请先关闭游戏。
+
+Game screen: money, fans, the cars you own and your records
+= 游戏界面：金钱、粉丝、你拥有的车辆和纪录
+
+GameProgression.sav from %LOCALAPPDATA%\3DClouds\KOS\Saved\SaveGames. Gold, supplies, hull, crew and sails, level, experience, talent points, the bank and the save slots. The slot you play keeps its own copy: give it the same values. Close the game first.
+= %LOCALAPPDATA%\3DClouds\KOS\Saved\SaveGames 中的 GameProgression.sav。金币、补给、船体、船员和船帆、等级、经验、天赋点、银行和存档位。你所玩的存档位有自己的副本，请填入相同的数值。请先关闭游戏。
+
+Game screen: gold, supplies, hull, crew and sails, level, experience, talent points, the bank and the save slots. The slot you play keeps its own copy: give it the same values
+= 游戏界面：金币、补给、船体、船员和船帆、等级、经验、天赋点、银行和存档位。你所玩的存档位有自己的副本，请填入相同的数值
+
+Campaign_*.dat from AppData\LocalLow\FlamingFowlStudios\Gloomhaven\GloomSaves. Each mercenary's gold, experience, level and perk points, the prosperity, reputation (from -20 to 20) and party gold. Close the game first.
+= AppData\LocalLow\FlamingFowlStudios\Gloomhaven\GloomSaves 中的 Campaign_*.dat。每名佣兵的金币、经验、等级和专精点，繁荣度、声望（-20 到 20）和队伍金币。请先关闭游戏。
+
+Game screen: each mercenary's gold, experience, level and perk points, the prosperity, reputation (from -20 to 20) and party gold
+= 游戏界面：每名佣兵的金币、经验、等级和专精点，繁荣度、声望（-20 到 20）和队伍金币
+
+SaveData 0.sav from ZingangGame\Saved\SaveGames. Money, data disks, health and stamina. Close the game first.
+= ZingangGame\Saved\SaveGames 中的 SaveData 0.sav。金钱、数据盘、生命值和耐力。请先关闭游戏。
+
+Game screen: money, data disks, health and stamina
+= 游戏界面：金钱、数据盘、生命值和耐力
+
+CristalesSaveData.csd from AppData\LocalLow\Dreams Uncorpored LLC\Cristales. The gold of every save slot, and the level, experience, HP and MP of everyone in the party. Close the game first.
+= AppData\LocalLow\Dreams Uncorpored LLC\Cristales 中的 CristalesSaveData.csd。每个存档位的金币，以及队伍所有成员的等级、经验、HP 和 MP。请先关闭游戏。
+
+Game screen: the gold of every save slot, and the level, experience, HP and MP of everyone in the party
+= 游戏界面：每个存档位的金币，以及队伍所有成员的等级、经验、HP 和 MP
+
+SaveData_1.sav from AppData\LocalLow\Zoink Games\Lost In Random. The coins you carry. Close the game first.
+= AppData\LocalLow\Zoink Games\Lost In Random 中的 SaveData_1.sav。你身上的硬币。请先关闭游戏。
+
+Game screen: the coins you carry
+= 游戏界面：你身上的硬币
+
+CareerSlot_SaveName.sav from %USERPROFILE%\Saved Games\CrimeBoss. Cash, soldiers, police investigation and heat, and the level, injuries, cut, jobs per day and upkeep of every heister. Close the game first.
+= %USERPROFILE%\Saved Games\CrimeBoss 中的 CareerSlot_SaveName.sav。现金、士兵、警方调查和通缉热度，以及每名劫匪的等级、伤势、分成、每日行动数和维持费。请先关闭游戏。
+
+Game screen: cash, soldiers, police investigation and heat, and the level, injuries, cut, jobs per day and upkeep of every heister
+= 游戏界面：现金、士兵、警方调查和通缉热度，以及每名劫匪的等级、伤势、分成、每日行动数和维持费
+
+*.sav from AppData\LocalLow\Ocean Drive Studio\Lost Eidolons\Saves. Money, the level and experience of everyone in the company, weapon and magic masteries, and friendships. Close the game first.
+= AppData\LocalLow\Ocean Drive Studio\Lost Eidolons\Saves 中的 *.sav。金钱、队伍中每个人的等级和经验、武器和魔法精通，以及友谊。请先关闭游戏。
+
+Game screen: money, the level and experience of everyone in the company, weapon and magic masteries, and friendships
+= 游戏界面：金钱、队伍中每个人的等级和经验、武器和魔法精通，以及友谊
+
+*.sav from %USERPROFILE%\Saved Games\Nightdive Studios\SystemShock\Saved\SaveGames. Health, energy, and how many of each item, patch and kind of ammunition you carry. Close the game first.
+= %USERPROFILE%\Saved Games\Nightdive Studios\SystemShock\Saved\SaveGames 中的 *.sav。生命值、能量，以及你携带的每种物品、贴片和弹药的数量。请先关闭游戏。
+
+Game screen: health, energy, and how many of each item, patch and kind of ammunition you carry
+= 游戏界面：生命值、能量，以及你携带的每种物品、贴片和弹药的数量
+
+*.CRAB from AppData\LocalLow\Aggro Crab\AnotherCrabsTreasure. Microplastics, umami crystals, upgrades and stats, and how many of each item, stowaway, technique, shell and costume you have. Close the game first.
+= AppData\LocalLow\Aggro Crab\AnotherCrabsTreasure 中的 *.CRAB。微塑料、鲜味水晶、强化和属性，以及每种物品、偷渡者、技能、外壳和服装的数量。请先关闭游戏。
+
+Game screen: microplastics, umami crystals, upgrades and stats, and how many of each item, stowaway, technique, shell and costume you have
+= 游戏界面：微塑料、鲜味水晶、强化和属性，以及每种物品、偷渡者、技能、外壳和服装的数量
+
+savefile from AppData\LocalLow\Morteshka\Black Book\Saves. Money, experience, sins and the day of both autosaves, and how many of each item you carry. Close the game first.
+= AppData\LocalLow\Morteshka\Black Book\Saves 中的 savefile。两个自动存档的金钱、经验、罪孽和天数，以及你携带的每种物品的数量。请先关闭游戏。
+
+Game screen: money, experience, sins and the day of both autosaves, and how many of each item you carry
+= 游戏界面：两个自动存档的金钱、经验、罪孽和天数，以及你携带的每种物品的数量
+
+LM_SaveGame_V1.0_0.sav from %LOCALAPPDATA%\Loopmancer\Saved\SaveGames. Cash, cores, element bottles, and the upgrade levels of weapons, guns, skill chips and gadgets. Close the game first.
+= %LOCALAPPDATA%\Loopmancer\Saved\SaveGames 中的 LM_SaveGame_V1.0_0.sav。现金、核心、元素瓶，以及武器、枪械、技能芯片和装置的升级等级。请先关闭游戏。
+
+Game screen: cash, cores, element bottles, and the upgrade levels of weapons, guns, skill chips and gadgets
+= 游戏界面：现金、核心、元素瓶，以及武器、枪械、技能芯片和装置的升级等级
+
+AccountDataSlot.sav from %LOCALAPPDATA%\GunGraveGore\Saved\SaveGames. DNA points, the upgrades, skills and outfits you bought, and your records. Close the game first.
+= %LOCALAPPDATA%\GunGraveGore\Saved\SaveGames 中的 AccountDataSlot.sav。DNA 点数、已购买的强化、技能和服装，以及你的记录。请先关闭游戏。
+
+Game screen: DNA points, the upgrades, skills and outfits you bought, and your records
+= 游戏界面：DNA 点数、已购买的强化、技能和服装，以及你的记录
+
+PlayerProfile.sav from %LOCALAPPDATA%\hotwheels2\Saved\SaveGames. Coins, upgrade kits, skill points, spin tokens and totals. Close the game first.
+= %LOCALAPPDATA%\hotwheels2\Saved\SaveGames 中的 PlayerProfile.sav。金币、升级套件、技能点、转盘代币和总计。请先关闭游戏。
+
+Game screen: coins, upgrade kits, skill points, spin tokens and totals
+= 游戏界面：金币、升级套件、技能点、转盘代币和总计
+
+Slot1.sav from %LOCALAPPDATA%\DXM\Saved\SaveGames. Money, ice cream tokens, mercenary rank, and how many of each attachment you own. Close the game first.
+= %LOCALAPPDATA%\DXM\Saved\SaveGames 中的 Slot1.sav。金钱、冰淇淋代币、佣兵等级，以及你拥有的每种附件的数量。请先关闭游戏。
+
+Game screen: money, ice cream tokens, mercenary rank, and how many of each attachment you own
+= 游戏界面：金钱、冰淇淋代币、佣兵等级，以及你拥有的每种附件的数量
+
+*.sav from %APPDATA%\RiseOfIndustry. Money, and unlimited money on or off. Close the game first.
+= %APPDATA%\RiseOfIndustry 中的 *.sav。金钱，以及无限金钱的开关。请先关闭游戏。
+
+Game screen: money, and unlimited money on or off
+= 游戏界面：金钱，以及无限金钱的开关
+
+JDMSlot_S_b_*.sav from %LOCALAPPDATA%\JDM\Saved\SaveGames. Money, reputation and your driving records. Close the game first.
+= %LOCALAPPDATA%\JDM\Saved\SaveGames 中的 JDMSlot_S_b_*.sav。金钱、声望和你的驾驶记录。请先关闭游戏。
+
+Game screen: money, reputation and your driving records
+= 游戏界面：金钱、声望和你的驾驶记录
+
+User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health, focus and action points of the party, and the gold, experience and items everyone carries. Close the game first.
+= AppData\LocalLow\IronOak Games\For The King II 中的 User.ftk2。学识，队伍的生命值、专注和行动点，以及每个人携带的金币、经验和物品。请先关闭游戏。
+
+Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
+= 游戏界面：学识，队伍的生命值、专注和行动点，以及每个人携带的金币、经验和物品
+
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
+= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save 中的 Macro。信用点、已解锁的角色和武器、装备组合、声望和代币。请先关闭游戏。
+
+Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
+= 游戏界面：信用点、已解锁的角色和武器、装备组合、声望和代币
+
+AllManagers.dat.bson from AppData\LocalLow\Fallen Tree Games Ltd\The Precinct. Upgrade points and the ammunition for every weapon. Close the game first.
+= AppData\LocalLow\Fallen Tree Games Ltd\The Precinct 中的 AllManagers.dat.bson。升级点数和每种武器的弹药。请先关闭游戏。
+
+Game screen: upgrade points and the ammunition for every weapon
+= 游戏界面：升级点数和每种武器的弹药
+
+SteelSeed_Manual_1.sav from %LOCALAPPDATA%\SteelSeed\Saved\SaveGames. Glitch, gadget ammo and energy. Close the game first.
+= %LOCALAPPDATA%\SteelSeed\Saved\SaveGames 中的 SteelSeed_Manual_1.sav。Glitch、装置弹药和能量。请先关闭游戏。
+
+Game screen: Glitch, gadget ammo and energy
+= 游戏界面：Glitch、装置弹药和能量
+
+SaveGame00_Player.sav from %LOCALAPPDATA%\The First Berserker Khazan\Saved\SaveGames. Gold, Lacrima, skill points and attributes. Close the game first.
+= %LOCALAPPDATA%\The First Berserker Khazan\Saved\SaveGames 中的 SaveGame00_Player.sav。金币、拉克里玛、技能点和属性。请先关闭游戏。
+
+Game screen: gold, Lacrima, skill points and attributes
+= 游戏界面：金币、拉克里玛、技能点和属性
+
+maingame0.sav from %LOCALAPPDATA%\Project_Plague\Saved\<user ID>\GameSlots. Red Mercury, Red Mercury Essence, and every consumable and material carried or in storage. Close the game first.
+= %LOCALAPPDATA%\Project_Plague\Saved\<user ID>\GameSlots 中的 maingame0.sav。红汞、红汞精华，以及携带和仓库中的所有消耗品与材料。请先关闭游戏。
+
+Game screen: Red Mercury, Red Mercury Essence, and every consumable and material carried or in storage
+= 游戏界面：红汞、红汞精华，以及携带和仓库中的所有消耗品与材料
+
+Save0 from %LOCALAPPDATA%\QZSim\Saved\SaveGames\<Steam ID>. Money, syringes, military and science points, and the food, fuel, medicine and ammunition of the base. Close the game first.
+= %LOCALAPPDATA%\QZSim\Saved\SaveGames\<Steam ID> 中的 Save0。金钱、注射器、军事和科学点数，以及基地的食物、燃料、药品和弹药。请先关闭游戏。
+
+Game screen: money, syringes, military and science points, and the food, fuel, medicine and ammunition of the base
+= 游戏界面：金钱、注射器、军事和科学点数，以及基地的食物、燃料、药品和弹药
+
+Microplastics
+= 微塑料
+
+Umami crystals
+= 鲜味水晶
+
+Umami
+= 鲜味
+
+Shell health
+= 外壳生命值
+
+Fork
+= 叉子
+
+Heartkelp strength
+= 心形海带强度
+
+Heartkelp pods
+= 心形海带数量
+
+Umami charges
+= 鲜味充能
+
+Barbed hooks carried
+= 可携带的倒钩
+
+Stowaways
+= 偷渡客
+
+Umami techniques
+= 鲜味技巧
+
+Home autosave
+= 家中自动存档
+
+Soldiers ready to fight
+= 可作战士兵
+
+Police investigation
+= 警方调查
+
+Cut (%)
+= 分成 (%)
+
+Jobs per day
+= 每日任务数
+
+Upkeep
+= 维护费
+
+Hired heisters
+= 雇佣的劫匪
+
+Hazard money
+= 危险津贴
+
+Hazard points
+= 危险点数
+
+Finished missions
+= 已完成任务
+
+Cleaning score
+= 清洁得分
+
+Time (s)
+= 时间（秒）
+
+Pay
+= 报酬
+
+Gold, first slot
+= 金币（第一个存档位）
+
+Waiting
+= 待命
+
+Ice cream tokens
+= 冰淇淋代币
+
+Mercenary rank
+= 佣兵等级
+
+Attachments
+= 配件
+
+Data disks
+= 数据磁盘
+
+Belongings
+= 随身物品
+
+Belongings 1
+= 随身物品 1
+
+Belongings 2
+= 随身物品 2
+
+Belongings 3
+= 随身物品 3
+
+Belongings 4
+= 随身物品 4
+
+Gold donated to the temple
+= 捐给神殿的金币
+
+Perk checks
+= 特长勾选
+
+Donations
+= 捐款
+
+DNA points
+= DNA 点数
+
+Laboratory
+= 实验室
+
+DNA points spent
+= 已用 DNA 点数
+
+Fury kills
+= 狂怒击杀
+
+Executions
+= 处决
+
+Objects destroyed
+= 摧毁的物体
+
+Bursts
+= 爆发
+
+Upgrades and skills bought
+= 已购买的升级和技能
+
+Upgrade kits
+= 升级套件
+
+Spin tokens
+= 抽奖代币
+
+Upgrade kits collected
+= 累计升级套件
+
+Skill points collected
+= 累计技能点
+
+Spin tokens collected
+= 累计抽奖代币
+
+Money won
+= 赢得的金钱
+
+Drift points
+= 漂移点数
+
+Best drift (points)
+= 最佳漂移（分数）
+
+Longest drift (distance)
+= 最长漂移（距离）
+
+Longest drift (time)
+= 最长漂移（时间）
+
+Hold
+= 货舱
+
+Cores
+= 核心
+
+Element bottles
+= 元素瓶
+
+Combo hits
+= 连击数
+
+Gun upgrades
+= 枪械升级
+
+Skill chip upgrades
+= 技能芯片升级
+
+Gadget upgrades
+= 装置升级
+
+Retreats
+= 撤退
+
+Weapons and armor
+= 武器和护甲
+
+Cloth armor
+= 布甲
+
 Leather armor
 = 皮甲
 
@@ -59033,3 +59489,246 @@ A .lay file from DynamicResources\\Layouts in the game's folder. Money goes as h
 
 Game screen: money, every agency's heat and notoriety, henchmen with their lives and special abilities, and each minion's health, loyalty, smarts, attention and endurance
 = 游戏界面：金钱、各机构的关注度与恶名、亲信的生命数和特殊能力，以及每名手下的生命值、忠诚度、智慧、注意力和耐力
+
+Plate armor
+= 板甲
+
+Riding and magic
+= 骑术和魔法
+
+Elemental magic
+= 元素魔法
+
+Dark magic
+= 黑暗魔法
+
+Light magic
+= 光明魔法
+
+Loadouts unlocked
+= 已解锁配装
+
+Checkpoint
+= 检查站
+
+Military points
+= 军事点数
+
+Quarantine medicine
+= 隔离药品
+
+Unlimited money
+= 无限金钱
+
+Cuts
+= 卡茨
+
+Glitch
+= Glitch
+
+Gadget ammo
+= 装置弹药
+
+Newest autosave
+= 最新自动存档
+
+Autosaves
+= 自动存档
+
+Your own saves
+= 手动存档
+
+Skill levels, autosaves
+= 技能等级（自动存档）
+
+Ride hailing
+= 网约车
+
+Law obedience
+= 守法
+
+Lacrima
+= 拉克里玛
+
+Weapon mastery
+= 武器精通
+
+Attributes (names as in the save)
+= 属性（存档中的名称）
+
+Metal detector allowed
+= 可用金属探测器
+
+Partner does the paperwork
+= 搭档处理文书
+
+Special handgun
+= 特殊手枪
+
+9 mm submachine gun
+= 9 毫米冲锋枪
+
+V80 MP
+= V80 MP
+
+ARM-16
+= ARM-16
+
+SV-47
+= SV-47
+
+Semi-automatic rifle
+= 半自动步枪
+
+Pump shotgun
+= 泵动霰弹枪
+
+Automatic shotgun
+= 自动霰弹枪
+
+Sawed-off shotgun
+= 短管霰弹枪
+
+Stun gun
+= 电击枪
+
+Fire extinguisher
+= 灭火器
+
+Top speed (km/h)
+= 最高速度（公里/时）
+
+Red Mercury
+= 红汞
+
+Red Mercury Essence
+= 红汞精华
+
+Madness
+= 心魔
+
+Red Mercury left where you fell
+= 死亡处遗留的红汞
+
+Consumables in storage
+= 仓库中的消耗品
+
+*_SaveSlot.hrs from %LOCALAPPDATA%\CarDealerSimulator\Saved. Money, reputation, bills, and the mileage and condition of every car. Close the game first.
+= %LOCALAPPDATA%\CarDealerSimulator\Saved 中的 *_SaveSlot.hrs。金钱、声望、账单，以及每辆车的里程和车况。请先关闭游戏。
+
+Game screen: money, reputation, bills, and the mileage and condition of every car
+= 游戏界面：金钱、声望、账单，以及每辆车的里程和车况
+
+*.gd from AppData\LocalLow\Clover Bite\GRIME\Save Files. Mass, Ardor, hunt points and Breath. Close the game first.
+= AppData\LocalLow\Clover Bite\GRIME\Save Files 中的 *.gd。质量、热忱、狩猎点数和气息。请先关闭游戏。
+
+Game screen: Mass, Ardor, hunt points and Breath
+= 游戏界面：质量、热忱、狩猎点数和气息
+
+Second repair machine
+= 第二台维修机
+
+Electric tools
+= 电动工具
+
+Yours
+= 归你所有
+
+Cleaned (0 to 1)
+= 清洁度（0 到 1）
+
+Rust removed (0 to 1)
+= 除锈程度（0 到 1）
+
+Engine condition (0 to 1)
+= 发动机状况（0 到 1）
+
+Ardor
+= 热忱
+
+Hunt points
+= 狩猎点数
+
+Ardor on your last vessel
+= 上一具躯壳上的热忱
+
+Dealership
+= 车行
+
+CrimeCleaner_Data\Saves in the game folder
+= 游戏文件夹中的 CrimeCleaner_Data\Saves
+
+ZingangGame\Saved\SaveGames in the game folder or %LOCALAPPDATA%
+= 游戏文件夹或 %LOCALAPPDATA% 中的 ZingangGame\Saved\SaveGames
+
+%USERPROFILE%\Saved Games\CrimeBoss\Steam\Saved\SaveGames (Epic instead of Steam for that version)
+= %USERPROFILE%\Saved Games\CrimeBoss\Steam\Saved\SaveGames（Epic 版为 Epic 而非 Steam）
+
+%LOCALAPPDATA%\DXM\Saved\SaveGames (Saved_EOS for the Epic version)
+= %LOCALAPPDATA%\DXM\Saved\SaveGames（Epic 版为 Saved_EOS）
+
+Officer
+= 警官
+
+Hacker
+= 黑客
+
+Kril
+= 克里尔
+
+Outer
+= Outer
+
+Rayton
+= 雷顿
+
+Xiang Zixu
+= Xiang Zixu
+
+Zoe
+= 佐伊
+
+Khazan
+= 卡赞
+
+Wuchang
+= 无常
+
+DeadIsland2SaveGame.sav from %LOCALAPPDATA%\DeadIsland\Saved\SaveGames. Money, experience, medkits, fuses, crafting materials, zombie parts, ammunition, and the level of every weapon. Close the game first.
+= %LOCALAPPDATA%\DeadIsland\Saved\SaveGames 中的 DeadIsland2SaveGame.sav。金钱、经验、医疗包、保险丝、制作材料、僵尸部位、弹药，以及每把武器的等级。请先关闭游戏。
+
+Game screen: money, experience, medkits, fuses, crafting materials, zombie parts, ammunition, and the level of every weapon
+= 游戏界面：金钱、经验、医疗包、保险丝、制作材料、僵尸部位、弹药，以及每把武器的等级
+
+Zombie parts
+= 僵尸部位
+
+Fuses
+= 保险丝
+
+The .dat file named after the campaign
+= 以战役命名的 .dat 文件
+
+The file with SaveData and the slot number
+= 带有 SaveData 和存档位编号的文件
+
+a .sav file named after the save
+= 以存档命名的 .sav 文件
+
+a .sav file with a number and a code in its name
+= 名称中带有编号和代码的 .sav 文件
+
+sable_data_ and eight letters
+= sable_data_ 加八个字母
+
+savefile (no extension)
+= savefile（无扩展名）
+
+Sets every material in this tab to 99, the most one character can carry.
+= 将此标签页中的所有材料设为 99，即一个角色最多能携带的数量。
+
+Ellie
+= 艾莉
+
+Abby
+= 艾比

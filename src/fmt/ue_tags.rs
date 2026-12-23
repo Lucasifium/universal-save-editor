@@ -14,6 +14,8 @@ pub fn text(d: &[u8], at: usize) -> Option<(&str, usize)> {
 pub struct Tag<'a> {
     pub name: &'a str,
     pub kind: &'a str,
+    /// Which one this is, when the value is one of a fixed row.
+    pub index: u32,
     /// Where the value is, without its description.
     pub at: usize,
     pub end: usize,
@@ -34,6 +36,7 @@ pub fn tag(d: &[u8], at: usize) -> Option<Tag<'_>> {
     }
     let (kind, at) = text(d, at)?;
     let size = u32_at(d, at)? as usize;
+    let index = u32_at(d, at + 4)?;
     let at = at + 8;
     let at = match kind {
         "StructProperty" => text(d, at)?.1 + 16,
@@ -44,7 +47,7 @@ pub fn tag(d: &[u8], at: usize) -> Option<Tag<'_>> {
     };
     let at = at + if *d.get(at)? == 0 { 1 } else { 17 };
     let end = at.checked_add(size).filter(|end| *end <= d.len())?;
-    Some(Tag { name, kind, at, end })
+    Some(Tag { name, kind, index, at, end })
 }
 
 /// The properties from `at` to the end of the list.
@@ -55,4 +58,18 @@ pub fn tags(d: &[u8], mut at: usize) -> impl Iterator<Item = Tag<'_>> {
 /// The property with this name in the struct `outer`.
 pub fn within<'a>(d: &'a [u8], outer: &Tag<'_>, name: &str) -> Option<Tag<'a>> {
     tags(&d[..outer.end], outer.at).find(|t| t.name == name)
+}
+
+/// The property lists in an array of structs.
+pub fn items<'a>(d: &'a [u8], array: &Tag<'_>) -> Option<Vec<Vec<Tag<'a>>>> {
+    let d = &d[..array.end];
+    let count = u32_at(d, array.at)?;
+    let mut at = tag(d, array.at + 4)?.at;
+    let mut out = vec![];
+    for _ in 0..count {
+        let item: Vec<_> = tags(d, at).collect();
+        at = text(d, item.last()?.end)?.1;
+        out.push(item);
+    }
+    Some(out)
 }

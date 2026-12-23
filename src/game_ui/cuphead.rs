@@ -114,7 +114,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                     equip(ui, cx, tr("Primary weapon"), &format!("{lo}/primaryWeapon"), &w, WEAPONS, false);
                     equip(ui, cx, tr("Secondary weapon"), &format!("{lo}/secondaryWeapon"), &w, WEAPONS, true);
                     equip(ui, cx, tr("Super"), &format!("{lo}/super"), &s, SUPERS, true);
-                    equip(ui, cx, tr("Charm"), &format!("{lo}/charm"), &c, CHARMS, true);
+                    equip(ui, cx, tr("Equipped charm"), &format!("{lo}/charm"), &c, CHARMS, true);
                 });
                 ui.weak(tr("Only items the player owns can be equipped, so the game never loads a loadout it doesn't have."));
             });

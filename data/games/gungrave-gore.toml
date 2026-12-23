@@ -1,0 +1,93 @@
+name = "Gungrave G.O.R.E"
+tab = "Grave"
+accent = [170, 30, 40]
+kind = "Unreal Engine save (PGAccDataMgr)"
+markers = ["/myTotalPoint", "/PurchaseList"]
+subtitle = '''AccountDataSlot.sav from %LOCALAPPDATA%\GunGraveGore\Saved\SaveGames. DNA points, the upgrades, skills and outfits you bought, and your records. Close the game first.'''
+tiles = [["DNA points", "/myTotalPoint"], ["Kills", "/TotalKills"]]
+
+[[sections]]
+title = "Laboratory"
+rows = [["DNA points", "/myTotalPoint"], ["DNA points spent", "/TotalUsedPoint"]]
+
+[[sections]]
+title = "Records"
+rows = [["Kills", "/TotalKills"], ["Fury kills", "/FuryKills"], ["Executions", "/ExcutionCount"], ["Objects destroyed", "/ObjectCount"], ["Bursts", "/BurstModeCount"]]
+
+[[lists]]
+title = "Upgrades and skills bought"
+path = "/PurchaseList"
+shape = "ids"
+keep = ["/EquipedList"]
+free = ["Gunkata01_Unlock", "CoffinBazooka", "Gunkata_Spin_Unlock", "CoffinWave", "GrabCoffin_Unlock", "Fury_mode_Upgrade1", "Fury_mode_Upgrade2", "Fury_mode_Upgrade3", "Fury_mode_Upgrade4", "Fury_mode_Upgrade5", "HP_Lv1", "HP_Lv2", "HP_Lv3", "HP_Lv4", "HP_Lv5", "DP_Lv1", "DP_Lv2", "DP_Lv3", "DP_Lv4", "DP_Lv5", "DP_Lv6", "DP_Lv7", "Bullet_Lv1", "Bullet_Lv2", "DP_Lv8", "Bullet_Lv3", "Bullet_Lv4", "Bullet_Lv5", "Shield_Lv1", "Shield_Lv2", "Shield_Lv3", "Shield_Lv4", "Shield_Lv5", "MeleeDamage_Lv1", "MeleeDamage_Lv2", "MeleeDamage_Lv3", "MeleeDamage_Lv4", "MeleeDamage_Lv5", "Distance_Lv1", "Distance_Lv2", "Distance_Lv3", "Distance_Lv4", "Distance_Lv5", "DP_Lv9", "MeleeDropKick_Unlock", "BodyCheck_Unlock", "Chainsaw_Unlock", "WindSwip_Unlock", "Smash_Unlock", "Storm_Dodge_Unlock", "Storm_Jump_Unlock", "Coffinshoot", "CoffinSpin", "CoffinFlame", "CoffinMissiles", "BulletTime", "Seed_Fall_Unlock", "Death_Drive_Unlock", "Death_Sentence_Unlock", "Blood_Rain_Unlock"]
+names = [
+    ["Gunkata01_Unlock", "Gunkata"],
+    ["CoffinBazooka", "Coffin bazooka"],
+    ["GraveGore", "Grave (G.O.R.E)"],
+    ["GravePart_DefaultGun", "Default gun"],
+    ["GravePart_DefaultCoffin", "Default coffin"],
+    ["DeathGrave", "Death grave"],
+    ["GravePart_DeathGun", "Death gun"],
+    ["GravePart_DeathCoffin", "Death coffin"],
+    ["GraveODBP", "Grave (Overdose)"],
+    ["GravePart_ODGun", "Overdose guns"],
+    ["GravePart_ODCoffin", "Overdose coffin"],
+    ["Gunkata_Spin_Unlock", "Gunkata spin"],
+    ["CoffinWave", "Coffin wave"],
+    ["GrabCoffin_Unlock", "Grab coffin"],
+    ["Fury_mode_Upgrade1", "Fury mode 1"],
+    ["Fury_mode_Upgrade2", "Fury mode 2"],
+    ["Fury_mode_Upgrade3", "Fury mode 3"],
+    ["Fury_mode_Upgrade4", "Fury mode 4"],
+    ["Fury_mode_Upgrade5", "Fury mode 5"],
+    ["HP_Lv1", "Health 1"],
+    ["HP_Lv2", "Health 2"],
+    ["HP_Lv3", "Health 3"],
+    ["HP_Lv4", "Health 4"],
+    ["HP_Lv5", "Health 5"],
+    ["DP_Lv1", "DP 1"],
+    ["DP_Lv2", "DP 2"],
+    ["DP_Lv3", "DP 3"],
+    ["DP_Lv4", "DP 4"],
+    ["DP_Lv5", "DP 5"],
+    ["DP_Lv6", "DP 6"],
+    ["DP_Lv7", "DP 7"],
+    ["Bullet_Lv1", "Bullet damage 1"],
+    ["Bullet_Lv2", "Bullet damage 2"],
+    ["DP_Lv8", "DP 8"],
+    ["Bullet_Lv3", "Bullet damage 3"],
+    ["Bullet_Lv4", "Bullet damage 4"],
+    ["Bullet_Lv5", "Bullet damage 5"],
+    ["Shield_Lv1", "Shield 1"],
+    ["Shield_Lv2", "Shield 2"],
+    ["Shield_Lv3", "Shield 3"],
+    ["Shield_Lv4", "Shield 4"],
+    ["Shield_Lv5", "Shield 5"],
+    ["MeleeDamage_Lv1", "Melee damage 1"],
+    ["MeleeDamage_Lv2", "Melee damage 2"],
+    ["MeleeDamage_Lv3", "Melee damage 3"],
+    ["MeleeDamage_Lv4", "Melee damage 4"],
+    ["MeleeDamage_Lv5", "Melee damage 5"],
+    ["Distance_Lv1", "Distance 1"],
+    ["Distance_Lv2", "Distance 2"],
+    ["Distance_Lv3", "Distance 3"],
+    ["Distance_Lv4", "Distance 4"],
+    ["Distance_Lv5", "Distance 5"],
+    ["DP_Lv9", "DP 9"],
+    ["MeleeDropKick_Unlock", "Melee drop kick"],
+    ["BodyCheck_Unlock", "Body check"],
+    ["Chainsaw_Unlock", "Chainsaw"],
+    ["WindSwip_Unlock", "Wind sweep"],
+    ["Smash_Unlock", "Smash"],
+    ["Storm_Dodge_Unlock", "Storm dodge"],
+    ["Storm_Jump_Unlock", "Storm jump"],
+    ["Coffinshoot", "Coffin shoot"],
+    ["CoffinSpin", "Coffin spin"],
+    ["CoffinFlame", "Coffin flame"],
+    ["CoffinMissiles", "Coffin missiles"],
+    ["BulletTime", "Bullet time"],
+    ["Seed_Fall_Unlock", "Seed fall"],
+    ["Death_Drive_Unlock", "Death drive"],
+    ["Death_Sentence_Unlock", "Death sentence"],
+    ["Blood_Rain_Unlock", "Blood rain"],
+]

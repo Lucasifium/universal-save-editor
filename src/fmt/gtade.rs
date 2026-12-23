@@ -11,10 +11,12 @@
 //! contributors).
 
 use super::fields::{Builder, Checksum, Kind};
-use crate::tree::TreeDoc;
+use crate::tree::{Rules, TreeDoc};
+use serde_json::Value;
 use md5::Digest;
 use std::collections::HashMap;
 use std::io::Read;
+use std::sync::Arc;
 
 pub const KIND_III: &str = "GTA III - The Definitive Edition save";
 pub const KIND_VC: &str = "GTA: Vice City - The Definitive Edition save";
@@ -465,6 +467,31 @@ fn jumps(d: &[u8], s: &Save) -> usize {
     (1..=JUMPS).filter(|n| s.var(&format!("FLAG_USJ{n}_PASSED")).and_then(|at| u32_at(d, at)).is_some_and(|v| v != 0)).count()
 }
 
+/// The rounds beside each weapon, as `settle` writes them.
+#[derive(Debug)]
+struct Rounds(Game);
+
+impl Rules for Rounds {
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)> {
+        let Some(place) = ptr.strip_prefix("/Weapons/").and_then(|p| p.strip_suffix("/Weapon")) else { return vec![] };
+        let ammo = format!("/Weapons/{place}/Ammo");
+        let Some(now) = view.pointer(&ammo).and_then(Value::as_i64) else { return vec![] };
+        let name = view.pointer(ptr).and_then(Value::as_str);
+        let rounds = match weapons(self.0).iter().find(|w| Some(w.1) == name && slots(self.0).get(w.2) == Some(&place)) {
+            None => 0,
+            Some(w) if w.4 == 0 => 1,
+            Some(w) if now <= 1 => i64::from(w.4),
+            Some(_) => now,
+        };
+        vec![(ammo, rounds.into())]
+    }
+
+    fn check(&self, ptr: &str, v: &Value, view: &Value) -> Result<(), String> {
+        let none = ptr.strip_suffix("/Ammo").and_then(|p| view.pointer(&format!("{p}/Weapon"))).is_some_and(|w| w == "None");
+        if none && ptr.starts_with("/Weapons/") && v != &Value::from(0) { Err("choose a weapon for this slot first".into()) } else { Ok(()) }
+    }
+}
+
 /// Brings the totals the game keeps next to the changed values in line with them.
 fn settle(d: &mut [u8], touched: &[usize]) {
     let Some(s) = Save::read(d) else { return };
@@ -814,7 +841,9 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     // The seal says which way it is kept; one that is wrong already gets the game's usual way.
     let sum = seal(d);
     let turned = d[8..24] == sum.map(|b| !b) || d[8..24] != sum && s.game == Game::Three;
-    Some(b.finish(kind, Checksum::Touched(if turned { close_turned } else { close })))
+    let mut doc = b.finish(kind, Checksum::Touched(if turned { close_turned } else { close }));
+    doc.rule(Arc::new(Rounds(s.game)));
+    Some(doc)
 }
 
 /// The cars the two import and export cranes ask for, in the order of the script's slots.
