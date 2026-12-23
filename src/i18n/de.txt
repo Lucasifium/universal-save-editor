@@ -753,7 +753,7 @@ Search the drives again
 = <name>.bin aus Documents\Endless Space\Save. Der Dust in der Staatskasse. Schließe zuerst das Spiel.
 
 <name>.json (one file per save) from AppData\\LocalLow\\Play2ChillSA\\RallyMechanicSimulator\\Saves. Money, level, experience and fame. Close the game first.
-= <name>.json (one file per save) aus AppData\LocalLow\Play2ChillSA\RallyMechanicSimulator\Saves. Geld, Stufe, Erfahrung und Ruhm. Schließe zuerst das Spiel.
+= <name>.json (eine Datei pro Spielstand) aus AppData\LocalLow\Play2ChillSA\RallyMechanicSimulator\Saves. Geld, Stufe, Erfahrung und Ruhm. Schließe zuerst das Spiel.
 
 <name>.lua (one file per save, named after it) from AppData\\LocalLow\\MASSDMG\\Halcyon6LSE. Crew, materials, fuel, dark matter and drones, and the experience and skill points of officers and ships. Close the game first.
 = <name>.lua (eine Datei pro Spielstand, nach ihm benannt) aus AppData\LocalLow\MASSDMG\Halcyon6LSE. Crew, Material, Treibstoff, Dunkle Materie und Drohnen sowie Erfahrung und Skillpunkte der Offiziere und Schiffe. Schließe zuerst das Spiel.
@@ -996,7 +996,7 @@ runstate_data (one folder per slot) from AppData\\LocalLow\\Alt Shift\\Crying Su
 = runstate_data (ein Ordner pro Spielstand) aus AppData\LocalLow\Alt Shift\Crying Suns\saves\save<N>. Schrott, Neo-N und Kommandos des laufenden Durchgangs. Schließe zuerst das Spiel.
 
 savegameSlot<N>.data (one file per slot) from AppData\\LocalLow\\PinoklGames\\PartyHard2\\savegame. Upgrade points, and which levels are completed. Close the game first.
-= savegameSlot<N>.data (one file per slot) aus AppData\LocalLow\PinoklGames\PartyHard2\savegame. Upgrade-Punkte und welche Level abgeschlossen sind. Schließe zuerst das Spiel.
+= savegameSlot<N>.data (eine Datei pro Spielstand) aus AppData\LocalLow\PinoklGames\PartyHard2\savegame. Upgrade-Punkte und welche Level abgeschlossen sind. Schließe zuerst das Spiel.
 
 slot<N>.sav from %APPDATA%\\dungeoneering\\Local Store. Glory, and what each hero has done. Close the game first.
 = slot<N>.sav aus %APPDATA%\dungeoneering\Local Store. Ruhm und was jeder Held geschafft hat. Schließe zuerst das Spiel.
@@ -20496,8 +20496,8 @@ Studied
 Studs
 = Studs
 
-Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
-= Studs in LEGO Star Wars (2005), The Complete Saga, Batman und Indiana Jones.
+The studs in this save.
+= Die Studs in diesem Spielstand.
 
 Stuns
 = Betäubungen

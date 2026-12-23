@@ -51,6 +51,8 @@ enum Obj {
     Class { name: String, members: Vec<(String, Val)> },
     Str(Value),
     Array(Vec<Val>),
+    /// A long list of plain bytes: only its length is kept.
+    Bytes(usize),
 }
 
 #[derive(Clone, Debug)]
@@ -98,6 +100,9 @@ struct Span {
     starts: Vec<usize>,
     end: usize,
 }
+
+/// Longer lists of plain bytes (the fog of a map, a picture) are shown as one entry and kept as they are.
+const BLOB: usize = 1 << 17;
 
 /// Records nested deeper than this are a damaged file (the formatter writes most objects flat).
 const MAX_DEPTH: usize = 200;
@@ -405,6 +410,11 @@ impl P<'_> {
                 let len_at = self.pos;
                 let n = self.count()?;
                 let pt = self.u8()?;
+                if pt == 2 && n > BLOB {
+                    self.take(n)?;
+                    self.objects.insert(id, Obj::Bytes(n));
+                    return Ok(Rec::Val(Val::Ref(id)));
+                }
                 self.room(n)?;
                 let items = (0..n).map(|_| self.prim(pt)).collect::<Result<_, _>>()?;
                 self.arrays.insert(id, (len_at, self.pos));
@@ -503,6 +513,7 @@ impl V<'_> {
         }
         let out = match self.objects.get(&id).cloned() {
             None => Value::String("<missing object>".into()),
+            Some(Obj::Bytes(n)) => Value::String(format!("<{n} bytes>")),
             Some(Obj::Str(s)) => {
                 if let Some(&leaf) = self.own.get(&id) {
                     self.editable.insert(ptr.to_string(), leaf);
@@ -908,6 +919,21 @@ mod tests {
             assert_eq!(read(&doc)[..], want[..]);
             assert_eq!(read(&parse(&doc.to_bytes().unwrap()).unwrap())[..], want[..], "edits {changed:03b}");
         }
+    }
+
+    #[test]
+    fn long_lists_of_bytes_stay_as_they_are() {
+        let list = |id: i32, n: usize| [&[15][..], &id.to_le_bytes(), &(n as i32).to_le_bytes(), &[2], &vec![200; n]].concat();
+        let d = save(&["gold", "fog", "same", "few"], &[string_record(5, "12"), list(2, BLOB + 1), back(2), list(3, 4)].concat());
+        let mut doc = parse(&d).unwrap();
+        assert_eq!((&doc.view["fog"], &doc.view["same"]), (&"<131073 bytes>".into(), &"<131073 bytes>".into()));
+        assert!(doc.set("/fog", "x".into()).is_err() && doc.set("/same", "x".into()).is_err());
+        doc.set("/few/3", 7.into()).unwrap();
+        doc.set("/gold", "9".into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), d.len() - 1);
+        assert_eq!(parse(&out).unwrap().view["few"], serde_json::json!([200, 200, 200, 7]));
+        assert!(parse(&d[..d.len() / 2]).is_err());
     }
 
     #[test]

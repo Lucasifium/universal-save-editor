@@ -753,7 +753,7 @@ Search the drives again
 = <name>.bin из Documents\Endless Space\Save. Запас Dust в казне. Сначала закройте игру.
 
 <name>.json (one file per save) from AppData\\LocalLow\\Play2ChillSA\\RallyMechanicSimulator\\Saves. Money, level, experience and fame. Close the game first.
-= <name>.json (one file per save) из AppData\LocalLow\Play2ChillSA\RallyMechanicSimulator\Saves. Деньги, уровень, опыт и слава. Сначала закройте игру.
+= <name>.json (один файл на сохранение) из AppData\LocalLow\Play2ChillSA\RallyMechanicSimulator\Saves. Деньги, уровень, опыт и слава. Сначала закройте игру.
 
 <name>.lua (one file per save, named after it) from AppData\\LocalLow\\MASSDMG\\Halcyon6LSE. Crew, materials, fuel, dark matter and drones, and the experience and skill points of officers and ships. Close the game first.
 = <name>.lua (один файл на каждое сохранение с его именем) из AppData\LocalLow\MASSDMG\Halcyon6LSE. Экипаж, материалы, топливо, тёмная материя и дроны, а также опыт и очки навыков офицеров и кораблей. Сначала закройте игру.
@@ -996,7 +996,7 @@ runstate_data (one folder per slot) from AppData\\LocalLow\\Alt Shift\\Crying Su
 = runstate_data (одна папка на сохранение) из AppData\LocalLow\Alt Shift\Crying Suns\saves\save<N>. Лом, Neo-N и отряды текущего забега. Сначала закройте игру.
 
 savegameSlot<N>.data (one file per slot) from AppData\\LocalLow\\PinoklGames\\PartyHard2\\savegame. Upgrade points, and which levels are completed. Close the game first.
-= savegameSlot<N>.data (one file per slot) из AppData\LocalLow\PinoklGames\PartyHard2\savegame. Очки улучшений и пройденные уровни. Сначала закройте игру.
+= savegameSlot<N>.data (по файлу на слот) из AppData\LocalLow\PinoklGames\PartyHard2\savegame. Очки улучшений и пройденные уровни. Сначала закройте игру.
 
 slot<N>.sav from %APPDATA%\\dungeoneering\\Local Store. Glory, and what each hero has done. Close the game first.
 = slot<N>.sav из %APPDATA%\dungeoneering\Local Store. Слава и достижения каждого героя. Сначала закройте игру.
@@ -20493,8 +20493,8 @@ Studied
 Studs
 = Studs
 
-Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
-= Studs в LEGO Star Wars (2005), The Complete Saga, Batman и Indiana Jones.
+The studs in this save.
+= Studs в этом сохранении.
 
 Stuns
 = Оглушения

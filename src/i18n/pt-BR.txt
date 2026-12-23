@@ -753,7 +753,7 @@ Search the drives again
 = <name>.bin de Documents\Endless Space\Save. O Dust do tesouro. Feche o jogo primeiro.
 
 <name>.json (one file per save) from AppData\\LocalLow\\Play2ChillSA\\RallyMechanicSimulator\\Saves. Money, level, experience and fame. Close the game first.
-= <name>.json (one file per save) de AppData\LocalLow\Play2ChillSA\RallyMechanicSimulator\Saves. Dinheiro, nível, experiência e fama. Feche o jogo primeiro.
+= <name>.json (um arquivo por save) de AppData\LocalLow\Play2ChillSA\RallyMechanicSimulator\Saves. Dinheiro, nível, experiência e fama. Feche o jogo primeiro.
 
 <name>.lua (one file per save, named after it) from AppData\\LocalLow\\MASSDMG\\Halcyon6LSE. Crew, materials, fuel, dark matter and drones, and the experience and skill points of officers and ships. Close the game first.
 = <name>.lua (um arquivo por jogo salvo, com o mesmo nome) de AppData\LocalLow\MASSDMG\Halcyon6LSE. Tripulação, materiais, combustível, matéria escura e drones, e a experiência e os pontos de habilidade de oficiais e naves. Feche o jogo primeiro.
@@ -996,7 +996,7 @@ runstate_data (one folder per slot) from AppData\\LocalLow\\Alt Shift\\Crying Su
 = runstate_data (uma pasta por save) de AppData\LocalLow\Alt Shift\Crying Suns\saves\save<N>. Sucata, Neo-N e comandos da partida atual. Feche o jogo primeiro.
 
 savegameSlot<N>.data (one file per slot) from AppData\\LocalLow\\PinoklGames\\PartyHard2\\savegame. Upgrade points, and which levels are completed. Close the game first.
-= savegameSlot<N>.data (one file per slot) de AppData\LocalLow\PinoklGames\PartyHard2\savegame. Pontos de melhoria e quais fases foram concluídas. Feche o jogo primeiro.
+= savegameSlot<N>.data (um arquivo por slot) de AppData\LocalLow\PinoklGames\PartyHard2\savegame. Pontos de melhoria e quais fases foram concluídas. Feche o jogo primeiro.
 
 slot<N>.sav from %APPDATA%\\dungeoneering\\Local Store. Glory, and what each hero has done. Close the game first.
 = slot<N>.sav de %APPDATA%\dungeoneering\Local Store. Glória e o que cada herói fez. Feche o jogo primeiro.
@@ -20538,8 +20538,8 @@ Studied
 Studs
 = Studs
 
-Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
-= Studs em LEGO Star Wars (2005), The Complete Saga, Batman e Indiana Jones.
+The studs in this save.
+= Os studs deste save.
 
 Stuns
 = Atordoamentos

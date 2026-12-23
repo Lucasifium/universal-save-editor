@@ -753,7 +753,7 @@ Search the drives again
 = Documents\Endless Space\Save 中的 <name>.bin。国库中的 Dust。请先关闭游戏。
 
 <name>.json (one file per save) from AppData\\LocalLow\\Play2ChillSA\\RallyMechanicSimulator\\Saves. Money, level, experience and fame. Close the game first.
-= AppData\LocalLow\Play2ChillSA\RallyMechanicSimulator\Saves 中的 <name>.json (one file per save)。金钱、等级、经验和名声。请先关闭游戏。
+= AppData\LocalLow\Play2ChillSA\RallyMechanicSimulator\Saves 中的 <name>.json （每个存档一个文件）。金钱、等级、经验和名声。请先关闭游戏。
 
 <name>.lua (one file per save, named after it) from AppData\\LocalLow\\MASSDMG\\Halcyon6LSE. Crew, materials, fuel, dark matter and drones, and the experience and skill points of officers and ships. Close the game first.
 = AppData\LocalLow\MASSDMG\Halcyon6LSE 中的 <name>.lua（每个存档一个文件，以存档名命名）。船员、材料、燃料、暗物质和无人机，以及军官和舰船的经验和技能点。请先关闭游戏。
@@ -996,7 +996,7 @@ runstate_data (one folder per slot) from AppData\\LocalLow\\Alt Shift\\Crying Su
 = AppData\LocalLow\Alt Shift\Crying Suns\saves\save<N> 中的 runstate_data（每个存档一个文件夹）。当前一局的废料、Neo-N 和突击队。请先关闭游戏。
 
 savegameSlot<N>.data (one file per slot) from AppData\\LocalLow\\PinoklGames\\PartyHard2\\savegame. Upgrade points, and which levels are completed. Close the game first.
-= AppData\LocalLow\PinoklGames\PartyHard2\savegame 中的 savegameSlot<N>.data (one file per slot)。升级点数，以及哪些关卡已完成。请先关闭游戏。
+= AppData\LocalLow\PinoklGames\PartyHard2\savegame 中的 savegameSlot<N>.data （每个存档位一个文件）。升级点数，以及哪些关卡已完成。请先关闭游戏。
 
 slot<N>.sav from %APPDATA%\\dungeoneering\\Local Store. Glory, and what each hero has done. Close the game first.
 = %APPDATA%\dungeoneering\Local Store 中的 slot<N>.sav。荣耀以及每位英雄的战绩。请先关闭游戏。
@@ -20490,8 +20490,8 @@ Studied
 Studs
 = Studs
 
-Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
-= LEGO Star Wars(2005)、The Complete Saga、Batman 和 Indiana Jones 中的 Studs。
+The studs in this save.
+= 此存档中的 Studs。
 
 Stuns
 = 眩晕次数
