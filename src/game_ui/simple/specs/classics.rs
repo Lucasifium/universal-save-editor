@@ -871,7 +871,7 @@ pub const DOT_HEROES: Spec = Spec {
         Table { title: "Items", path: "/Items", name: &[], only: &[], names: &[], cols: &[("Count", "/Count")] },
         Table { title: "Swords", path: "/Swords", name: &[], only: &[], names: &[], cols: &[("Owned", "/Owned"), ("Potential", "/Potential"), ("Length", "/Length"), ("Width", "/Width"), ("Strength", "/Strength"), ("Spin", "/Spin"), ("Beam", "/Beam"), ("Pierce", "/Pierce"), ("Special", "/Special")] },
         Table { title: "Tools", path: "/Tools", name: &[], only: &[], names: &[], cols: &[("Owned", "/Owned")] },
-        Table { title: "Warp points", path: "/Warp points", name: &[], only: &[], names: &[], cols: &[("Open", "/Open")] },
+        Table { title: "Warp points", path: "/Warp points", name: &[], only: &[], names: &[], cols: &[("Opened", "/Opened")] },
         Table { title: "Bestiary", path: "/Bestiary", name: &[], only: &[], names: &[], cols: &[("Seen", "/Seen")] },
     ],
 };

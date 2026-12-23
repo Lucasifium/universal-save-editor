@@ -32026,7 +32026,7 @@ Grit
 = Grit
 
 Pink
-= Pink
+= Pembe
 
 Pace
 = Hız
@@ -40003,7 +40003,7 @@ Potence
 = Potence
 
 Presence
-= Presence
+= Varlık
 
 Protean
 = Protean
@@ -47645,7 +47645,7 @@ Snapshots in the world
 = Dünyadaki fotoğraflar
 
 Unique jumps found
-= Bulunan özel atlayışlar
+= Bulunan benzersiz atlayışlar
 
 Unique jumps in the world
 = Dünyadaki özel atlayışlar
@@ -60072,3 +60072,120 @@ Ellie
 
 Abby
 = Abby
+
+Opened
+= Erişilebilir
+
+Freezer ammo
+= Dondurucu silah mühimmatı
+
+Rack
+= Raf
+
+Immune
+= Bağışık
+
+Fists
+= Yumruklar
+
+Thrown
+= Fırlatılanlar
+
+Camera
+= Kamera
+
+Gift
+= Hediye
+
+Detonator
+= Ateşleyici
+
+Changes on its own
+= Kendiliğinden değişir
+
+All done
+= Hepsi tamamlandı
+
+Sunny
+= Güneşli
+
+Cloudy
+= Bulutlu
+
+Rainy
+= Yağmurlu
+
+Foggy
+= Sisli
+
+Extra sunny
+= Çok güneşli
+
+Hurricane
+= Kasırga
+
+Extra sunny (Los Santos)
+= Çok güneşli (Los Santos)
+
+Sunny (Los Santos)
+= Güneşli (Los Santos)
+
+Extra sunny with smog (Los Santos)
+= Çok güneşli, dumanlı (Los Santos)
+
+Sunny with smog (Los Santos)
+= Güneşli, dumanlı (Los Santos)
+
+Cloudy (Los Santos)
+= Bulutlu (Los Santos)
+
+Sunny (San Fierro)
+= Güneşli (San Fierro)
+
+Extra sunny (San Fierro)
+= Çok güneşli (San Fierro)
+
+Cloudy (San Fierro)
+= Bulutlu (San Fierro)
+
+Rainy (San Fierro)
+= Yağmurlu (San Fierro)
+
+Foggy (San Fierro)
+= Sisli (San Fierro)
+
+Sunny (Las Venturas)
+= Güneşli (Las Venturas)
+
+Extra sunny (Las Venturas)
+= Çok güneşli (Las Venturas)
+
+Cloudy (Las Venturas)
+= Bulutlu (Las Venturas)
+
+Extra sunny (countryside)
+= Çok güneşli (kırsal)
+
+Sunny (countryside)
+= Güneşli (kırsal)
+
+Cloudy (countryside)
+= Bulutlu (kırsal)
+
+Rainy (countryside)
+= Yağmurlu (kırsal)
+
+Extra sunny (desert)
+= Çok güneşli (çöl)
+
+Sunny (desert)
+= Güneşli (çöl)
+
+Sandstorm (desert)
+= Kum fırtınası (çöl)
+
+Tower
+= Kule
+
+Defensive
+= Savunma

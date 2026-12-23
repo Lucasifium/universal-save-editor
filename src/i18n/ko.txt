@@ -31690,7 +31690,7 @@ Meteor level 2
 = Meteor 레벨 2
 
 Michelle
-= Michelle
+= 미셸
 
 Mission
 = 미션
@@ -32026,7 +32026,7 @@ Grit
 = Grit
 
 Pink
-= Pink
+= 분홍색
 
 Pace
 = Pace
@@ -40006,7 +40006,7 @@ Potence
 = Potence
 
 Presence
-= Presence
+= 존재감
 
 Protean
 = Protean
@@ -47648,7 +47648,7 @@ Snapshots in the world
 = 월드의 사진
 
 Unique jumps found
-= 찾은 유니크 점프
+= 찾은 고유 점프
 
 Unique jumps in the world
 = 월드의 유니크 점프
@@ -60066,3 +60066,120 @@ Ellie
 
 Abby
 = 애비
+
+Opened
+= 열림
+
+Freezer ammo
+= 냉동총 탄약
+
+Rack
+= 선반
+
+Immune
+= 면역
+
+Fists
+= 맨손
+
+Thrown
+= 투척 무기
+
+Camera
+= 카메라
+
+Gift
+= 선물
+
+Detonator
+= 기폭 장치
+
+Changes on its own
+= 저절로 바뀜
+
+All done
+= 모두 완료
+
+Sunny
+= 맑음
+
+Cloudy
+= 흐림
+
+Rainy
+= 비
+
+Foggy
+= 안개
+
+Extra sunny
+= 매우 맑음
+
+Hurricane
+= 허리케인
+
+Extra sunny (Los Santos)
+= 매우 맑음 (Los Santos)
+
+Sunny (Los Santos)
+= 맑음 (Los Santos)
+
+Extra sunny with smog (Los Santos)
+= 매우 맑음, 스모그 (Los Santos)
+
+Sunny with smog (Los Santos)
+= 맑음, 스모그 (Los Santos)
+
+Cloudy (Los Santos)
+= 흐림 (Los Santos)
+
+Sunny (San Fierro)
+= 맑음 (San Fierro)
+
+Extra sunny (San Fierro)
+= 매우 맑음 (San Fierro)
+
+Cloudy (San Fierro)
+= 흐림 (San Fierro)
+
+Rainy (San Fierro)
+= 비 (San Fierro)
+
+Foggy (San Fierro)
+= 안개 (San Fierro)
+
+Sunny (Las Venturas)
+= 맑음 (Las Venturas)
+
+Extra sunny (Las Venturas)
+= 매우 맑음 (Las Venturas)
+
+Cloudy (Las Venturas)
+= 흐림 (Las Venturas)
+
+Extra sunny (countryside)
+= 매우 맑음 (시골)
+
+Sunny (countryside)
+= 맑음 (시골)
+
+Cloudy (countryside)
+= 흐림 (시골)
+
+Rainy (countryside)
+= 비 (시골)
+
+Extra sunny (desert)
+= 매우 맑음 (사막)
+
+Sunny (desert)
+= 맑음 (사막)
+
+Sandstorm (desert)
+= 모래 폭풍 (사막)
+
+Tower
+= 탑
+
+Defensive
+= 방어

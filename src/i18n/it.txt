@@ -40006,7 +40006,7 @@ Potence
 = Potence
 
 Presence
-= Presence
+= Presenza
 
 Protean
 = Protean
@@ -60077,3 +60077,120 @@ Ellie
 
 Abby
 = Abby
+
+Opened
+= Aperto
+
+Freezer ammo
+= Munizioni dell'arma congelante
+
+Rack
+= Scaffale
+
+Immune
+= Immune
+
+Fists
+= Pugni
+
+Thrown
+= Da lancio
+
+Camera
+= Fotocamera
+
+Gift
+= Regalo
+
+Detonator
+= Detonatore
+
+Changes on its own
+= Cambia da solo
+
+All done
+= Tutte completate
+
+Sunny
+= Soleggiato
+
+Cloudy
+= Nuvoloso
+
+Rainy
+= Piovoso
+
+Foggy
+= Nebbioso
+
+Extra sunny
+= Molto soleggiato
+
+Hurricane
+= Uragano
+
+Extra sunny (Los Santos)
+= Molto soleggiato (Los Santos)
+
+Sunny (Los Santos)
+= Soleggiato (Los Santos)
+
+Extra sunny with smog (Los Santos)
+= Molto soleggiato con smog (Los Santos)
+
+Sunny with smog (Los Santos)
+= Soleggiato con smog (Los Santos)
+
+Cloudy (Los Santos)
+= Nuvoloso (Los Santos)
+
+Sunny (San Fierro)
+= Soleggiato (San Fierro)
+
+Extra sunny (San Fierro)
+= Molto soleggiato (San Fierro)
+
+Cloudy (San Fierro)
+= Nuvoloso (San Fierro)
+
+Rainy (San Fierro)
+= Piovoso (San Fierro)
+
+Foggy (San Fierro)
+= Nebbioso (San Fierro)
+
+Sunny (Las Venturas)
+= Soleggiato (Las Venturas)
+
+Extra sunny (Las Venturas)
+= Molto soleggiato (Las Venturas)
+
+Cloudy (Las Venturas)
+= Nuvoloso (Las Venturas)
+
+Extra sunny (countryside)
+= Molto soleggiato (campagna)
+
+Sunny (countryside)
+= Soleggiato (campagna)
+
+Cloudy (countryside)
+= Nuvoloso (campagna)
+
+Rainy (countryside)
+= Piovoso (campagna)
+
+Extra sunny (desert)
+= Molto soleggiato (deserto)
+
+Sunny (desert)
+= Soleggiato (deserto)
+
+Sandstorm (desert)
+= Tempesta di sabbia (deserto)
+
+Tower
+= Torre
+
+Defensive
+= Difensiva

@@ -820,7 +820,8 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
                 b.info(&["Collectibles", "Gang tags sprayed"], format!("{} / {len}", d[from..from + len].iter().filter(|t| **t == 0xFF).count()));
             }
             let (done, all) = (u32_at(d, s.stat(145))?, u32_at(d, s.stat(144))?);
-            b.info(&["Collectibles", "Unique jumps done"], format!("{done} ({all} found)"));
+            b.info(&["Collectibles", "Unique jumps found"], all.to_string());
+            b.info(&["Collectibles", "Unique jumps done"], done.to_string());
             for (who, counter, missions) in STORY {
                 let Some((at, now)) = s.var(counter).and_then(|at| Some((at, u32_at(d, at)?))) else { continue };
                 let last = missions.last().map_or(0, |m| m.0 + 1);
@@ -857,6 +858,23 @@ const EXPORTS: [(&str, [&str; 16]); 2] = [
         ["Sentinel", "Cheetah", "Banshee", "Idaho", "Infernus", "Taxi", "Kuruma", "Stretch", "Perennial", "Stinger", "Manana", "Landstalker", "Stallion", "BF Injection", "Cabbie", "Esperanto"],
     ),
 ];
+
+/// The words of drop-downs and rows that screens show translated.
+#[allow(dead_code)]
+fn texts() -> [&'static str; 33] {
+    use crate::i18n::tr;
+    [
+        tr("Fists"), tr("Thrown"), tr("Camera"), tr("Gift"),
+        tr("Detonator"), tr("Changes on its own"), tr("All done"), tr("Sunny"),
+        tr("Cloudy"), tr("Rainy"), tr("Foggy"), tr("Extra sunny"),
+        tr("Hurricane"), tr("Extra sunny (Los Santos)"), tr("Sunny (Los Santos)"), tr("Extra sunny with smog (Los Santos)"),
+        tr("Sunny with smog (Los Santos)"), tr("Cloudy (Los Santos)"), tr("Sunny (San Fierro)"), tr("Extra sunny (San Fierro)"),
+        tr("Cloudy (San Fierro)"), tr("Rainy (San Fierro)"), tr("Foggy (San Fierro)"), tr("Sunny (Las Venturas)"),
+        tr("Extra sunny (Las Venturas)"), tr("Cloudy (Las Venturas)"), tr("Extra sunny (countryside)"), tr("Sunny (countryside)"),
+        tr("Cloudy (countryside)"), tr("Rainy (countryside)"), tr("Extra sunny (desert)"), tr("Sunny (desert)"),
+        tr("Sandstorm (desert)"),
+    ]
+}
 
 #[cfg(test)]
 mod tests {

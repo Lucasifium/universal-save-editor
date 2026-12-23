@@ -852,6 +852,13 @@ fn tr_text(s: &str) -> String {
     s.to_string()
 }
 
+/// Whether a section lists a game's own names (blessings, characters), of which only a few happen
+/// to be words the editor translates. Those stay as they are, so the list keeps to one language.
+fn mostly_own_names(sec: &Section) -> bool {
+    let changed = sec.rows.iter().filter(|(l, _)| tr_any(l) != *l).count();
+    sec.rows.len() >= 5 && changed * 3 <= sec.rows.len()
+}
+
 /// A label for a widget that translates what it is given: only one the catalogue doesn't know
 /// needs help first. Translated twice, the German for "Victories" became the German for "Siege".
 fn label_text(s: &str) -> String {
@@ -1086,6 +1093,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
         let (sec, rows) = &visible[k];
         panel(ui, &label_text(sec.title), |ui| {
             let shown: Vec<&(&str, String)> = rows.iter().filter(|(_, p)| single(cx, p)).collect();
+            let own_names = mostly_own_names(sec);
             // In columns where the window is wide, so a long panel doesn't leave most of it empty.
             super::row_columns(ui, 380.0, shown.len(), |ui, range, col| {
                 // A long label ("Max health (sixteenths of a heart)", longer still translated) pushed its
@@ -1095,6 +1103,12 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                 let grid = egui::Grid::new(("simple_grid", i, k, col)).num_columns(2).spacing([14.0, 5.0]).max_col_width((ui.available_width() - 110.0 - 14.0 - steppers).max(90.0));
                 grid.show(ui, |ui| {
                     for (label, p) in &shown[range] {
+                        if own_names && !label.contains(' ') {
+                            cx.label_as_is(ui, label, p);
+                            ui.horizontal(|ui| cx.editor_named(ui, p, 110.0, label));
+                            ui.end_row();
+                            continue;
+                        }
                         cx.grid_row(ui, &label_text(label), p, 110.0);
                     }
                 });

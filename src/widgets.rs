@@ -273,7 +273,7 @@ pub fn choices_in_words(list: &[String]) -> bool {
 /// How the choice `name` reads on screen. An empty place is the editor's own word for it, so it is
 /// translated in any list.
 pub fn choice_text(name: &str, in_words: bool) -> &str {
-    if in_words || matches!(name, "(empty)" | "(none)" | "Empty" | "Empty slot" | "None" | "Nothing") {
+    if in_words || matches!(name, "(empty)" | "(none)" | "Empty" | "Empty slot" | "None" | "Nothing" | "All done") {
         crate::i18n::tr_any(name)
     } else {
         name
@@ -669,13 +669,17 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
             }
             _ => {
                 let text = display_shown(v);
-                // What a reader wrote for a flag of the save, and Unreal's own names for a choice.
+                // What a reader wrote for a flag or a difficulty of the save, and Unreal's own names
+                // for a choice.
                 let text = match without_enum(&text) {
-                    "Yes" => tr("Yes"),
-                    "No" => tr("No"),
-                    plain => plain,
+                    "No" => tr("No").to_string(),
+                    word @ ("Yes" | "None" | "Easy" | "Normal" | "Hard" | "Immune") => crate::i18n::tr_any(word).to_string(),
+                    plain => match plain.strip_prefix("File ").filter(|n| !n.is_empty() && n.bytes().all(|b| b.is_ascii_digit())) {
+                        Some(n) => tr("File {0}").replace("{0}", n),
+                        None => plain.to_string(),
+                    },
                 };
-                (text.to_string(), why)
+                (text, why)
             }
         };
         // A long line goes on below instead of running out of the window; a narrow cell scrolls.
