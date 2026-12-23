@@ -95,11 +95,21 @@ pub fn open(d: &[u8]) -> Option<(Wrapped, Vec<u8>)> {
     if !looks(d) {
         return None;
     }
-    // The text must be a JSON object, and its first bytes are the first literal run (d[0] < 32):
-    // anything there but white space before a `{` rules it out before the whole file is unpacked.
-    let run = &d[1..(usize::from(d[0]) + 2).min(d.len())];
-    if run.iter().find(|b| !matches!(b, b' ' | b'\t' | b'\n' | b'\r')).is_some_and(|&b| b != b'{') {
-        return None;
+    // The text must be a JSON object: anything but white space before a `{` rules it out before
+    // the whole file is unpacked. A match before that only repeats white space.
+    let mut at = 0;
+    while at < d.len() {
+        let ctrl = usize::from(d[at]);
+        if ctrl >= 32 {
+            at += if ctrl >> 5 == 7 { 3 } else { 2 };
+            continue;
+        }
+        let run = &d[at + 1..(at + ctrl + 2).min(d.len())];
+        match run.iter().find(|b| !matches!(b, b' ' | b'\t' | b'\n' | b'\r')) {
+            Some(b'{') => break,
+            Some(_) => return None,
+            None => at += ctrl + 2,
+        }
     }
     let text = String::from_utf8(lzf_inflate(d, LIMIT).ok()?).ok()?;
     if !text.contains("\"m_Dict\"") {
