@@ -419,7 +419,13 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Bloodstained_RotN_SaveConverter and bloodsaved (Bloodstained save obfuscation)](https://github.com/DarkMarkZX/Bloodstained_RotN_SaveConverter) | DarkMarkZX | MIT |
 | [RoboQuest-save-editor (Roboquest RQProfile.sav layout)](https://github.com/tunip3/RoboQuest-save-editor) | tunip3 | Apache-2.0 |
 | [total-war-save-parser, EsfLib and RPFM (Total War ESF layout)](https://github.com/Frodo45127/rpfm) | Frodo45127 | MIT |
-| [ysf-save-tools and ysnacci (Ys: The Oath in Felghana cipher and field layout, ported)](https://github.com/geq991/ysf-save-tools) | geq991 and Luigi Auriemma | GPL-2.0-or-later |
+| [ysf-save-tools and ysnacci (Ys: The Oath in Felghana, Ys VI and Ys Origin cipher, and the Felghana field layout, ported)](https://github.com/geq991/ysf-save-tools) | geq991 and Luigi Auriemma | GPL-2.0-or-later |
+| [save-decrypters (Goat Simulator 3 and Resident Evil HD Remaster / 0 save encryption and keys)](https://github.com/bucanero/save-decrypters) | Damian Parrino (bucanero) and contributors | GPL-3.0-or-later |
+| [BhdTool (Resident Evil HD Remaster item numbers and slots)](https://github.com/eleval/BhdTool) | eleval | GPL-3.0 |
+| [game-tools-collection (Resident Evil 0 items and the order of the save's values)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [DSCSTools and MVGLTools (Digimon Story Cyber Sleuth save cipher, ported)](https://github.com/SydMontague/MVGLTools) | SydMontague | BSD-3-Clause |
+| [DigimonSaveEditor (Digimon Story Cyber Sleuth money, memory and item places)](https://github.com/AnalogMan151/DigimonSaveEditor) | AnalogMan | Unlicense |
+| [Digimon-Story-Cyber-Sleuth-Complete-Edition-Switch-Save-Editor (Digimon and item numbers and names)](https://github.com/M1CR0H4CK3R/Digimon-Story-Cyber-Sleuth-Complete-Edition-Switch-Save-Editor) | GreenMii and M1CR0H4CK3R | facts only (numbers, names and places), credited |
 | [BravelyDefault2 (Bravely Default II save layout and property names)](https://github.com/turtle-insect/BravelyDefault2) | turtle-insect | GPL-3.0 |
 | [GameSaveEditor (Trails in the Sky, SC, the 3rd and Trails of Cold Steel save offsets and item names)](https://github.com/Stormwave/SaveEditor) | Andrew Cornforth, Stormwave and contributors | GPL-3.0 |
 | [Universal Koei Tecmo Save Editor (Warriors Orochi 1, 3 Ultimate and 4, Samurai Warriors 2, 4-II and 5, Dynasty Warriors 7 XL and Warriors All-Stars envelopes, key derivation and field offsets, and the Atelier Sophie/Firis layouts, ported)](https://github.com/Sanrenan/Universal-Koei-Tecmo-Save-Editor) | Sanrenan | MIT |
@@ -601,6 +607,8 @@ Copyright notices of the projects above whose code or tables were used:
 - game-tools-collection (save layouts, names and sums of Konami Krazy Racers, Marvel vs. Capcom 2, Rayman 2, SoulCalibur II, Tomb Raider II and 007: Agent Under Fire): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Paper Mario: The Thousand-Year Door save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Super Mario RPG save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- game-tools-collection (Resident Evil 0 items and the order of the save's values): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- DSCSTools and MVGLTools (Digimon Story Cyber Sleuth save cipher, ported): Copyright (c) 2019, SydMontague. Licensed under BSD-3-Clause.
 - recordkeeper (Xenoblade Chronicles 3 save layout): Copyright (c) RoccoDev. Licensed under LGPL-3.0, used here under GPL-3.0.
 - MLDT_SE (Mario & Luigi: Dream Team save offsets and item names): Copyright (c) 2017 Cefo14. Licensed under MIT.
 - savegame-editors (Super Smash Bros. Ultimate, Mario Kart 7, Super Kirby Clash save offsets; Breath of the Wild and Tears of the Kingdom hashes, item ids and names): Copyright (c) 2017-2023 Marc Robledo. Licensed under MIT.

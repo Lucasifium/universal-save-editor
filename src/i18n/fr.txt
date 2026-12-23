@@ -66806,3 +66806,93 @@ checkpoint.sav in RememberMeSave<number>, in Steam\\userdata\\<number>\\228300\\
 
 save*.dat from the save folder in the game's Steam folder. Krowns, influence, happiness, valour points, companions, professions, paths, gear and items. Close the game first.
 = save*.dat dans le dossier save du dossier Steam du jeu. Krowns, influence, bonheur, points de vaillance, compagnons, métiers, voies, équipement et objets. Fermez d'abord le jeu.
+
+0000.bin and the other numbered saves, from the PC version (the encryption is handled) or the Switch. Yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods you own, for both stories.
+= 0000.bin et les autres sauvegardes numérotées, de la version PC (le chiffrement est géré) ou de la Switch. Yens, mémoire d'équipe, ABI, CAM et personnalité des Digimon de l'équipe, ainsi que les fournitures, l'équipement et les articles de ferme que vous possédez, pour les deux histoires.
+
+A ys6_NN.nacci save (the cipher and both checksums are handled). Gold and HP.
+= Une sauvegarde ys6_NN.nacci (le chiffrement et les deux sommes de contrôle sont gérés). Or et PV.
+
+A yso_NN.bin save from the PC or Switch version (the cipher and both checksums are handled). The SP you spend on blessings.
+= Une sauvegarde yso_NN.bin de la version PC ou Switch (le chiffrement et les deux sommes de contrôle sont gérés). Les SP que vous dépensez en bénédictions.
+
+ABI
+= ABI
+
+CAM (%)
+= CAM (%)
+
+Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten.
+= Fermez d'abord le jeu et désactivez les sauvegardes cloud de Steam. Les deux sommes de contrôle du jeu sont réécrites.
+
+Close the game and turn off Steam cloud saves first. The save's encryption and checksum are handled.
+= Fermez d'abord le jeu et désactivez les sauvegardes cloud de Steam. Le chiffrement et la somme de contrôle de la sauvegarde sont gérés.
+
+Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= Fermez d'abord le jeu et désactivez les sauvegardes cloud de Steam. Le chiffrement de la sauvegarde est géré.
+
+Closet Key
+= Clé du placard
+
+Game screen: Adol's gold, HP and maximum HP; the save's two cipher layers and checksums are handled
+= Écran de jeu : or, PV et PV maximum d'Adol ; les deux couches de chiffrement et les sommes de contrôle de la sauvegarde sont gérées
+
+Game screen: difficulty, unlocked rewards, and what Rebecca and Billy carry, for every save in the file; the encryption and checksum are handled
+= Écran de jeu : difficulté, récompenses débloquées et ce que portent Rebecca et Billy, pour chaque sauvegarde du fichier ; le chiffrement et la somme de contrôle sont gérés
+
+Game screen: karma tokens and all the gear your goat can own; the save's encryption is handled
+= Écran de jeu : jetons de karma et tout l'équipement que votre chèvre peut posséder ; le chiffrement de la sauvegarde est géré
+
+Game screen: the SP you spend on blessings; the save's two cipher layers and checksums are handled
+= Écran de jeu : les SP que vous dépensez en bénédictions ; les deux couches de chiffrement et les sommes de contrôle de la sauvegarde sont gérées
+
+Game screen: the ammo, herbs, sprays, ink ribbons and defense items carried or kept in the item box, for every save in the file; the encryption and checksum are handled
+= Écran de jeu : munitions, herbes, sprays, rubans encreurs et objets de défense portés ou rangés dans le coffre d'objets, pour chaque sauvegarde du fichier ; le chiffrement et la somme de contrôle sont gérés
+
+Game screen: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods, for both stories; the PC version's encryption is handled, and Switch saves open too
+= Écran de jeu : yens, mémoire d'équipe, ABI, CAM et personnalité des Digimon de l'équipe, ainsi que les fournitures, l'équipement et les articles de ferme, pour les deux histoires ; le chiffrement de la version PC est géré, et les sauvegardes Switch s'ouvrent aussi
+
+Hacker rank
+= Rang de hacker
+
+Infinite Handgun ammo
+= Munitions de pistolet infinies
+
+Infinite Hunting Gun ammo
+= Munitions de fusil de chasse infinies
+
+Items (Cyber Sleuth)
+= Objets (Cyber Sleuth)
+
+Items (Hacker's Memory)
+= Objets (Hacker's Memory)
+
+Leech Hunter
+= Leech Hunter
+
+Magnum Revolver
+= Revolver Magnum
+
+Party memory
+= Mémoire d'équipe
+
+PlayerGoatSave.sav from AppData\\Local\\Goat2\\Saved\\SaveGames (the encryption is handled). Karma tokens and the gear your goat owns.
+= PlayerGoatSave.sav dans AppData\\Local\\Goat2\\Saved\\SaveGames (le chiffrement est géré). Jetons de karma et l'équipement que possède votre chèvre.
+
+Stories
+= Histoires
+
+Sub-Machinegun
+= Pistolet-mitrailleur
+
+Sub-Machinegun ammo
+= Munitions de pistolet-mitrailleur
+
+This save can take new entries here, but not lose any.
+= Cette sauvegarde peut recevoir de nouvelles entrées ici, mais pas en perdre.
+
+biodata.bin from Steam\\userdata\\<account>\\304240\\remote (the encryption and checksum are handled). The ammo, herbs, sprays, ink ribbons and defense items you carry or keep in the item box, for every save in the file.
+= biodata.bin dans Steam\\userdata\\<account>\\304240\\remote (le chiffrement et la somme de contrôle sont gérés). Les munitions, herbes, sprays, rubans encreurs et objets de défense que vous portez ou gardez dans le coffre d'objets, pour chaque sauvegarde du fichier.
+
+data0.bin from Steam\\userdata\\<account>\\339340\\remote (the encryption and checksum are handled). For every save in the file: the difficulty, the rewards, and what Rebecca and Billy carry.
+= data0.bin dans Steam\\userdata\\<account>\\339340\\remote (le chiffrement et la somme de contrôle sont gérés). Pour chaque sauvegarde du fichier : la difficulté, les récompenses et ce que portent Rebecca et Billy.

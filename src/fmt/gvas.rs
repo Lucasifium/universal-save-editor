@@ -1234,7 +1234,7 @@ impl<'a> P<'a> {
                     return Ok(Value::String(format!("<{n} values>")));
                 }
                 (0..n).try_for_each(|i| self.scalar(k, &item(i), sizes).map(|v| out.push(v)))?;
-                if other == "IntProperty" {
+                if matches!(other, "IntProperty" | "StrProperty") {
                     self.spot(ptr, count_at, sizes, vec![]);
                 }
             }

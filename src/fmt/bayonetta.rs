@@ -1,5 +1,5 @@
-//! Bayonetta (the PC release, `data00` ... in Steam's remote folder, 70,992 bytes). The save is
-//! plain little-endian data. The header word at 0x14 is the XOR of every 32-bit word from 0x18
+//! Bayonetta (the PC release, `data00` ... in Steam's remote folder, 70,992 bytes, and the Switch
+//! release). The save is plain little-endian data. The header word at 0x14 is the XOR of every 32-bit word from 0x18
 //! to the end (the `system_data` file follows the same rule). Halos sit at 0xEF64 and the item
 //! counts in a table of 4-byte entries at 0xEF78, as the open-source Bayonetta save editor by
 //! type0dev (GPL-3.0) documents.
@@ -11,6 +11,9 @@ use crate::tree::TreeDoc;
 pub const KIND: &str = "Bayonetta save";
 
 const LEN: usize = 70_992;
+/// The Switch release keeps the same layout with 176 more bytes at the end, which the check word
+/// leaves out.
+const SWITCH_LEN: usize = 71_168;
 const HALOS: usize = 0xEF64;
 const ITEMS: [(&str, usize); 16] = [
     ("Yellow compound", 0xEF78),
@@ -32,15 +35,15 @@ const ITEMS: [(&str, usize); 16] = [
 ];
 
 fn xor_sum(d: &[u8]) -> u32 {
-    d[0x18..].chunks_exact(4).fold(0, |a, c| a ^ u32::from_le_bytes([c[0], c[1], c[2], c[3]]))
+    d[0x18..LEN].chunks_exact(4).fold(0, |a, c| a ^ u32::from_le_bytes([c[0], c[1], c[2], c[3]]))
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == LEN && le32(d, 0) == 0x2009_0217 && le32(d, 0x14) == xor_sum(d) && le32(d, HALOS) <= 99_999_999
+    (d.len() == LEN || d.len() == SWITCH_LEN) && le32(d, 0) == 0x2009_0217 && le32(d, 0x14) == xor_sum(d) && le32(d, HALOS) <= 99_999_999
 }
 
 fn fix(d: &mut Vec<u8>) {
-    if d.len() == LEN {
+    if d.len() == LEN || d.len() == SWITCH_LEN {
         let x = xor_sum(d);
         d[0x14..0x18].copy_from_slice(&x.to_le_bytes());
     }

@@ -1,0 +1,15 @@
+name = "Ys VI: The Ark of Napishtim"
+tab = "Adol"
+accent = [50, 110, 190]
+kind = "Ys VI save"
+markers = ["/Adol/Gold", "/Adol/Max HP"]
+subtitle = '''A ys6_NN.nacci save (the cipher and both checksums are handled). Gold and HP.'''
+tiles = [["Gold", "/Adol/Gold"], ["Level", "/Adol/Level"], ["Experience", "/Adol/Experience"]]
+
+[[sections]]
+title = "Adol"
+rows = [["Gold", "/Adol/Gold"], ["HP", "/Adol/HP"], ["Max HP", "/Adol/Max HP"], ["Level", "/Adol/Level"], ["Experience", "/Adol/Experience"]]
+
+[[sections]]
+title = "Saved game"
+rows = [["Place", "/Save/Place"], ["Date", "/Save/Date"], ["Time", "/Save/Time"]]

@@ -699,6 +699,10 @@ pub mod mafia_toc;
 pub mod olden_era;
 pub mod nine_kings;
 pub mod ysf;
+pub mod ys_nacci;
+pub mod goat3;
+pub mod digimon_cs;
+pub mod re_remaster;
 pub mod gust;
 pub mod ryza;
 pub mod disgaea;
@@ -2639,6 +2643,15 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         if let Ok(t) = xenoverse2::parse(d) {
             return Some(t);
         }
+    }
+    if let Some(t) = ys_nacci::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = digimon_cs::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = re_remaster::parse(d) {
+        return Some(t);
     }
     if ysf::looks(d) {
         if let Ok(t) = ysf::parse(d) {

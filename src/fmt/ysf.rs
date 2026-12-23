@@ -18,7 +18,7 @@ const B1_LEN: usize = 0x8C;
 const B2: usize = 0xBC;
 
 /// Takes the keystream off (`sign` = -1) or puts it back on (`sign` = 1).
-fn nacci(buf: &mut [u8], seed: u32, add: bool) {
+pub(super) fn nacci(buf: &mut [u8], seed: u32, add: bool) {
     let mut n = seed;
     for b in buf {
         n = n.wrapping_mul(0x3D09);
@@ -117,7 +117,7 @@ fn post(p: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     Ok(())
 }
 
-fn text(d: &[u8], at: usize, n: usize) -> String {
+pub(super) fn text(d: &[u8], at: usize, n: usize) -> String {
     let s = &d[at..at + n];
     let end = s.iter().position(|&c| c == 0).unwrap_or(n);
     String::from_utf8_lossy(&s[..end]).into_owned()
