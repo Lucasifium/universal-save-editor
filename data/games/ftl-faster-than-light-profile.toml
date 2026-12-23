@@ -1,0 +1,44 @@
+name = "FTL: Faster Than Light profile"
+tab = "Profile"
+accent = [60, 150, 200]
+kind = "FTL profile"
+markers = ["/Ships/Kestrel Cruiser", "/Statistics/Victories"]
+subtitle = '''ae_prof.sav from Documents\My Games\FasterThanLight: the ships and layouts you have unlocked, your lifetime statistics and the crew records. A ship's second layout (Type B) opens with two of its achievements, which are added to the profile. Close the game first.'''
+tiles = [
+    ["Victories", "/Statistics/Victories"],
+    ["Games played", "/Statistics/Games played"],
+]
+
+[[tables]]
+title = "Ships"
+path = "/Ships"
+name = []
+cols = [
+    ["Type A", "/Type A"],
+    ["Type B", "/Type B"],
+    ["Type C", "/Type C"],
+]
+
+[[sections]]
+title = "Statistics"
+rows = [
+    ["Games played", "/Statistics/Games played"],
+    ["Victories", "/Statistics/Victories"],
+    ["Total ships defeated", "/Statistics/Total ships defeated"],
+    ["Total beacons explored", "/Statistics/Total beacons explored"],
+    ["Total scrap collected", "/Statistics/Total scrap collected"],
+    ["Total crew hired", "/Statistics/Total crew hired"],
+    ["Most ships defeated", "/Statistics/Most ships defeated"],
+    ["Most beacons explored", "/Statistics/Most beacons explored"],
+    ["Most scrap collected", "/Statistics/Most scrap collected"],
+    ["Most crew hired", "/Statistics/Most crew hired"],
+]
+
+[[tables]]
+title = "Crew records"
+path = "/Crew records"
+name = []
+cols = [
+    ["Crew member", "/Crew member"],
+    ["Record", "/Record"],
+]
