@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+- Cronos: The New Dawn: new screen for Energy, crafting resources and every stack of ammo and healing items.
+- Amnesia: Rebirth: new screen for matchbooks, oil, laudanum and everything else you carry.
+- Amnesia: The Bunker: new screen for health, generator fuel and everything in the bag.
+- In Sound Mind: new screen for health, pills and ammo.
+- SILENT HILL f: new screen for Faith, upgrades, weapon durability and items.
+- Rayman Redemption: new screen for Tings, lives and health.
+- Worms Forts: Under Siege: new screen to unlock weapons, missions, maps, hats, flags, gravestones, voices and Fortapedia pages.
+- Worms 3D: new screen to unlock weapons, maps, challenges, game styles, voices and Wormapedia pages.
+- Grand Theft Auto 2: new screen for cash, lives, health, the multiplier and ammo.
+- Agents of Mayhem: new screen for cash, intel, dark matter and tech.
+- Thief (2014): new screen for gold, focus points, arrows, food and poppies.
+- Carnivores 2: new screen for the points that pay for weapons, areas and dinosaurs.
+- Disney Epic Mickey: Rebrushed: new screen for e-tickets, health, paint, thinner, guardians and sketches.
 - Max Payne and Max Payne 2: new screens for weapons, ammo and painkillers.
 - Spore: a new screen for each empire's Sporebucks, the uses left of ship tools and the spice in the hold.
 - Evil Genius: a new screen for money, agency heat and notoriety, henchmen and minions.
@@ -708,6 +721,9 @@
 - Sonic Mania: each Chaos Emerald, Debug Mode and the other options, and the Blue Spheres medallions.
 - LEGO Star Wars: The Complete Saga: minikits, red bricks, True Jedi, characters, extras, bounty hunter missions and bonus levels.
 - Dragon Ball Xenoverse 2: items, capsules, Super Souls, clothes and skills by name.
+- Heroes of Might and Magic III: new skills, spells, artifacts for the backpack, war machines, empty army slots and town garrisons.
+- Need for Speed: Most Wanted (2005): every car's upgrades, Junkman parts, bounty and heat level, and the reward markers.
+- Death Must Die: the bonuses on your gear.
 - X4: Foundations: faction standing, the pilot's inventory and crew skills. Late-game saves open faster.
 - Cryptark: new screen for money, wave, total revenue, kills and deaths.
 - Ghostrunner 2: new screen for data, shards, and the best and last deaths and times of every level.

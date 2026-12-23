@@ -4,8 +4,7 @@
 //! the storage room takes and what was bought for the saloon.
 
 use super::fields::{Builder, Checksum, Kind};
-use super::spans::u32_at;
-use super::ue_tags::text;
+use super::ue5_tags::{find, map, one, part, row, tags};
 use crate::tree::TreeDoc;
 use std::collections::HashSet;
 use std::ops::Range;
@@ -17,82 +16,10 @@ const FIRST: &[u8] = b"\x0b\0\0\0PlayerData\0\x0f\0\0\0StructProperty\0";
 
 const MONEY: &[u8] = b"\x06\0\0\0Money\0\x0e\0\0\0Int64Property\0";
 
-struct Tag<'a> {
-    name: &'a str,
-    /// The type's own name; what it is made of is passed over.
-    kind: &'a str,
-    value: Range<usize>,
-}
-
-/// A type and what it is made of, with a count in between.
-fn kind(d: &[u8], at: usize, deep: usize) -> Option<(&str, usize)> {
-    let (name, at) = text(d, at)?;
-    let (mut at, parts) = (at + 4, u32_at(d, at)?);
-    if deep == 0 || parts > 4 {
-        return None;
-    }
-    for _ in 0..parts {
-        at = kind(d, at, deep - 1)?.1;
-    }
-    Some((name, at))
-}
-
-/// The properties from `at` on, up to the one named `None`.
-fn tags(d: &[u8], mut at: usize) -> impl Iterator<Item = Tag<'_>> {
-    std::iter::from_fn(move || {
-        let (name, next) = text(d, at)?;
-        if name == "None" {
-            return None;
-        }
-        let (kind, next) = kind(d, next, 4)?;
-        let size = u32_at(d, next)? as usize;
-        // Bit 1 of the mark puts the place in a fixed row in front of the value.
-        let from = next + 5 + if d.get(next + 4)? & 1 == 1 { 4 } else { 0 };
-        at = from.checked_add(size).filter(|end| *end <= d.len())?;
-        Some(Tag { name, kind, value: from..at })
-    })
-}
-
-fn find<'a>(d: &'a [u8], at: usize, name: &str, kind: &str) -> Option<Tag<'a>> {
-    tags(d, at).find(|t| t.name == name && t.kind == kind)
-}
-
-/// The row of bytes that is the part `name`.
-fn row(d: &[u8], at: usize, name: &str) -> Option<Range<usize>> {
-    find(d, at, name, "ArrayProperty").map(|t| t.value)
-}
-
-/// The properties in the part `name`: after the size of the row and a mark.
-fn part<'a>(d: &'a [u8], at: usize, name: &str) -> Option<Vec<Tag<'a>>> {
-    let row = row(d, at, name)?;
-    Some(tags(&d[..row.end], row.start + 5).collect())
-}
-
 /// The wallet stands in a second list, behind bytes the player's class writes on its own.
 fn wallet(d: &[u8], me: Range<usize>) -> Option<usize> {
     let at = memchr::memmem::find(&d[me.clone()], MONEY)? + me.start;
     tags(&d[..me.end], at).next().filter(|t| t.value.len() == 8).map(|t| t.value.start)
-}
-
-fn one<'t, 'a>(all: &'t [Tag<'a>], name: &str, kind: &str) -> Option<&'t Tag<'a>> {
-    all.iter().find(|t| t.name == name && t.kind == kind)
-}
-
-/// The names in a map and where the number of each is.
-fn map(d: &[u8], part: &[Tag], name: &str) -> Vec<(String, usize)> {
-    let mut out = vec![];
-    let Some(tag) = one(part, name, "MapProperty") else { return out };
-    // Nothing was taken out of the map, and then how many there are.
-    if u32_at(d, tag.value.start) != Some(0) {
-        return out;
-    }
-    let mut at = tag.value.start + 8;
-    for _ in 0..u32_at(d, at - 4).unwrap_or(0) {
-        let Some((name, place)) = text(d, at).filter(|(_, place)| place + 4 <= tag.value.end) else { break };
-        out.push((name.to_string(), place));
-        at = place + 4;
-    }
-    out
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -147,24 +74,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::fmt::ue5_tags::written::{property, s};
     use serde_json::json;
-
-    fn s(t: &str) -> Vec<u8> {
-        [&(t.len() as u32 + 1).to_le_bytes()[..], t.as_bytes(), &[0]].concat()
-    }
-
-    /// A property whose type is made of `parts`.
-    fn property(name: &str, kind: &str, parts: &[&str], value: &[u8]) -> Vec<u8> {
-        let mut out = [s(name), s(kind), (parts.len() as u32).to_le_bytes().to_vec()].concat();
-        for p in parts {
-            out.extend(s(p));
-            out.extend([0; 4]);
-        }
-        out.extend((value.len() as u32).to_le_bytes());
-        out.push(0);
-        out.extend(value);
-        out
-    }
 
     fn row(name: &str, inner: &[Vec<u8>]) -> Vec<u8> {
         let inner = [&[0][..], &inner.concat(), &s("None"), &[0; 4]].concat();

@@ -1,0 +1,20 @@
+name = "Amnesia: The Bunker"
+tab = "Henri"
+accent = [150, 60, 50]
+kind = "Amnesia: The Bunker save"
+markers = []
+subtitle = '''*.sav from Documents\My Games\Amnesia The Bunker\Main\<user>. Health, generator fuel, and the amount of everything in your bag, ammunition included. Close the game first.'''
+tiles = [["Health", "/Player/Health"], ["Generator fuel", "/Player/Generator fuel"]]
+
+[[sections]]
+title = "Henri"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Generator fuel", "/Player/Generator fuel"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = ["/Item"]
+cols = [["Amount", "/Amount"]]
