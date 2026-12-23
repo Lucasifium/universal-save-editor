@@ -1,0 +1,47 @@
+name = "Tony Hawk's Pro Skater 1 + 2 (Switch)"
+tab = "Skaters"
+accent = [220, 60, 60]
+kind = "Unreal Engine save (AlcatrazSaveGame)"
+markers = ["/GameVariableSaveData/SaveAccountScope/GameVariables.AccountScope.PlayerProfile.SkateBucks"]
+subtitle = '''AlcatrazSaveSlot from the game's save data. Skate shop money, career experience and every skater's stat points. Close the game first.'''
+tiles = [
+    ["Money", "/GameVariableSaveData/SaveAccountScope/GameVariables.AccountScope.PlayerProfile.SkateBucks"],
+    ["Money spent", "/GameVariableSaveData/SaveAccountScope/GameVariables.AccountScope.PlayerProfile.SkateBucksSpent"],
+    ["Career experience", "/GameVariableSaveData/SaveAccountScope/GameVariables.AccountScope.PlayerProfile.CareerXP"],
+]
+
+[[tables]]
+title = "Skaters"
+path = "/GameVariableSaveData/SaveSkaterScope"
+cols = [["Stat points to spend", "/Database/GameVariables.SkaterScope.Rewards.StatPoints"]]
+only = ["Skaters.Pros.AndrewReynolds", "Skaters.Pros.AoriNishimura", "Skaters.Pros.BobBurnquist", "Skaters.Pros.BuckyLasek", "Skaters.Pros.ChadMuska", "Skaters.Pros.ElissaSteamer", "Skaters.Pros.ErickOston", "Skaters.Pros.GeoffRowley", "Skaters.Pros.JamieThomas", "Skaters.Pros.KareemCampbell", "Skaters.Pros.LaceyBaker", "Skaters.Pros.LeticiaBufoni", "Skaters.Pros.LizzieArmetto", "Skaters.Pros.NyjaHouston", "Skaters.Pros.RileyHawk", "Skaters.Pros.Ripper", "Skaters.Pros.RodneyMullen", "Skaters.Pros.RuneGlifberg", "Skaters.Pros.SecretSkater1", "Skaters.Pros.SecretSkater2", "Skaters.Pros.ShaneOneil", "Skaters.Pros.SteveCaballero", "Skaters.Pros.TonyHawk", "Skaters.Pros.TyshawnJones", "Skaters.CreateASkater.CustomSkater1", "Skaters.CreateASkater.CustomSkater2", "Skaters.CreateASkater.CustomSkater3", "Skaters.CreateASkater.CustomSkater4"]
+names = [
+    ["Skaters.Pros.AndrewReynolds", "Andrew Reynolds"],
+    ["Skaters.Pros.AoriNishimura", "Aori Nishimura"],
+    ["Skaters.Pros.BobBurnquist", "Bob Burnquist"],
+    ["Skaters.Pros.BuckyLasek", "Bucky Lasek"],
+    ["Skaters.Pros.ChadMuska", "Chad Muska"],
+    ["Skaters.Pros.ElissaSteamer", "Elissa Steamer"],
+    ["Skaters.Pros.ErickOston", "Eric Koston"],
+    ["Skaters.Pros.GeoffRowley", "Geoff Rowley"],
+    ["Skaters.Pros.JamieThomas", "Jamie Thomas"],
+    ["Skaters.Pros.KareemCampbell", "Kareem Campbell"],
+    ["Skaters.Pros.LaceyBaker", "Leo Baker"],
+    ["Skaters.Pros.LeticiaBufoni", "Leticia Bufoni"],
+    ["Skaters.Pros.LizzieArmetto", "Lizzie Armanto"],
+    ["Skaters.Pros.NyjaHouston", "Nyjah Huston"],
+    ["Skaters.Pros.RileyHawk", "Riley Hawk"],
+    ["Skaters.Pros.Ripper", "Ripper"],
+    ["Skaters.Pros.RodneyMullen", "Rodney Mullen"],
+    ["Skaters.Pros.RuneGlifberg", "Rune Glifberg"],
+    ["Skaters.Pros.SecretSkater1", "Secret skater 1"],
+    ["Skaters.Pros.SecretSkater2", "Secret skater 2"],
+    ["Skaters.Pros.ShaneOneil", "Shane O'Neill"],
+    ["Skaters.Pros.SteveCaballero", "Steve Caballero"],
+    ["Skaters.Pros.TonyHawk", "Tony Hawk"],
+    ["Skaters.Pros.TyshawnJones", "Tyshawn Jones"],
+    ["Skaters.CreateASkater.CustomSkater1", "Custom skater 1"],
+    ["Skaters.CreateASkater.CustomSkater2", "Custom skater 2"],
+    ["Skaters.CreateASkater.CustomSkater3", "Custom skater 3"],
+    ["Skaters.CreateASkater.CustomSkater4", "Custom skater 4"],
+]

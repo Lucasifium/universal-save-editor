@@ -1,0 +1,9 @@
+name = "Super Monkey Ball Banana Mania (Switch)"
+tab = "Points"
+accent = [250, 190, 40]
+markers = ["/pointShopParam/m_Point"]
+subtitle = '''user_param from the game's save data. The points spent in the Points Shop. Close the game first.'''
+tiles = [
+    ["Points", "/pointShopParam/m_Point"],
+    ["Bananas", "/mainGameParam/bananaCount"],
+]

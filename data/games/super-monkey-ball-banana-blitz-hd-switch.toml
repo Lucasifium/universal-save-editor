@@ -1,0 +1,17 @@
+name = "Super Monkey Ball Banana Blitz HD (Switch)"
+tab = "Bananas"
+accent = [250, 200, 60]
+markers = ["/mainGameParam/worldParam", "/miscParam/m_isUnlockedAeon"]
+subtitle = '''user_param from the game's save data. Bananas, open worlds and medals. Close the game first.'''
+tiles = [
+    ["Bananas", "/mainGameParam/bananaCount"],
+    ["Decathlons finished", "/decathlonParam/clearCount"],
+]
+
+[[tables]]
+title = "Worlds"
+path = "/mainGameParam/worldParam"
+cols = [["Unlocked", "/open"], ["Medal", "/medal"]]
+names = [
+    ["#", "World {0}"],
+]

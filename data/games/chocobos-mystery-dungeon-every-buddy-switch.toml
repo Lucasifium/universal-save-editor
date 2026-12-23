@@ -1,0 +1,51 @@
+name = "Chocobo's Mystery Dungeon Every Buddy! (Switch)"
+tab = "Chocobo"
+accent = [240, 200, 60]
+markers = ["/PLY/mParam/0/mGil", "/PLY/mJobLv"]
+subtitle = '''000000 from the game's save data. Gil, level, experience, health and every job. Close the game first.'''
+tiles = [
+    ["Gil", "/PLY/mParam/0/mGil"],
+    ["Level", "/PLY/mParam/0/mLv"],
+    ["Experience", "/PLY/mParam/0/mExp"],
+    ["HP", "/PLY/mDgn/mHP"],
+    ["SP", "/PLY/mDgn/mSP"],
+    ["Food", "/PLY/mDgn/mEP"],
+]
+
+[[sections]]
+title = "Job levels"
+rows = [
+    ["Job 1", "/PLY/mJobLv/0"],
+    ["Job 2", "/PLY/mJobLv/1"],
+    ["Job 3", "/PLY/mJobLv/2"],
+    ["Job 4", "/PLY/mJobLv/3"],
+    ["Job 5", "/PLY/mJobLv/4"],
+    ["Job 6", "/PLY/mJobLv/5"],
+    ["Job 7", "/PLY/mJobLv/6"],
+    ["Job 8", "/PLY/mJobLv/7"],
+    ["Job 9", "/PLY/mJobLv/8"],
+    ["Job 10", "/PLY/mJobLv/9"],
+    ["Job 11", "/PLY/mJobLv/10"],
+    ["Job 12", "/PLY/mJobLv/11"],
+    ["Job 13", "/PLY/mJobLv/12"],
+    ["Job 14", "/PLY/mJobLv/13"],
+]
+
+[[sections]]
+title = "Job points"
+rows = [
+    ["Job 1", "/PLY/mJobP/0"],
+    ["Job 2", "/PLY/mJobP/1"],
+    ["Job 3", "/PLY/mJobP/2"],
+    ["Job 4", "/PLY/mJobP/3"],
+    ["Job 5", "/PLY/mJobP/4"],
+    ["Job 6", "/PLY/mJobP/5"],
+    ["Job 7", "/PLY/mJobP/6"],
+    ["Job 8", "/PLY/mJobP/7"],
+    ["Job 9", "/PLY/mJobP/8"],
+    ["Job 10", "/PLY/mJobP/9"],
+    ["Job 11", "/PLY/mJobP/10"],
+    ["Job 12", "/PLY/mJobP/11"],
+    ["Job 13", "/PLY/mJobP/12"],
+    ["Job 14", "/PLY/mJobP/13"],
+]

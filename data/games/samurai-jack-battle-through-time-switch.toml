@@ -1,0 +1,21 @@
+name = "Samurai Jack: Battle Through Time (Switch)"
+tab = "Jack"
+accent = [70, 70, 80]
+kind = "Unreal Engine save (SJ_SaveGameReal)"
+markers = ["/SaveData/GameDataArray/0/PlayerData/BushidoPoint"]
+subtitle = '''SaveData from the game's save data. Money, skill points, health and energy of the first save slot. Close the game first.'''
+tiles = [
+    ["Money", "/SaveData/GameDataArray/0/PlayerData/Money"],
+    ["Skill points", "/SaveData/GameDataArray/0/PlayerData/SoulPoint"],
+    ["Bushido points", "/SaveData/GameDataArray/0/PlayerData/BushidoPoint"],
+    ["Health", "/SaveData/GameDataArray/0/PlayerData/Health"],
+    ["Energy", "/SaveData/GameDataArray/0/PlayerData/Energy"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Enemies killed", "/SaveData/GameDataArray/0/TrophyData/KilledEnemies"],
+    ["Money earned", "/SaveData/GameDataArray/0/TrophyData/EarnMoney"],
+    ["Deaths", "/SaveData/GameDataArray/0/TrophyData/DeadCount"],
+]

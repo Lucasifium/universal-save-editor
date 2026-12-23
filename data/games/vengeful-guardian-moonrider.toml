@@ -1,0 +1,29 @@
+name = "Vengeful Guardian: Moonrider"
+tab = "Moonrider"
+accent = [210, 60, 130]
+markers = ["/data/saveChips_0/data", "/data/clearedLvlNUM_0"]
+subtitle = '''SAVEDATA_1909160031.PIK from steamapps\common\Vengeful Guardian Moonrider. Best scores and armor colors of the first save slot. Close the game first.'''
+
+[[sections]]
+title = "Best scores"
+rows = [
+    ["Stage 1", "/data/hiscore10"],
+    ["Stage 2", "/data/hiscore20"],
+    ["Stage 3", "/data/hiscore30"],
+    ["Stage 4", "/data/hiscore40"],
+    ["Stage 5", "/data/hiscore50"],
+    ["Stage 6", "/data/hiscore60"],
+    ["Stage 7", "/data/hiscore70"],
+    ["Stage 8", "/data/hiscore80"],
+]
+
+[[sections]]
+title = "Armor colors"
+rows = [
+    ["Trim: red", "/data/settings_colorchange_idRED0"],
+    ["Trim: green", "/data/settings_colorchange_idGREEN0"],
+    ["Trim: blue", "/data/settings_colorchange_idBLUE0"],
+    ["Body: red", "/data/settings_colorchangeBODY_idRED0"],
+    ["Body: green", "/data/settings_colorchangeBODY_idGREEN0"],
+    ["Body: blue", "/data/settings_colorchangeBODY_idBLUE0"],
+]

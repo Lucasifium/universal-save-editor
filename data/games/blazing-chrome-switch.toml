@@ -1,0 +1,38 @@
+name = "Blazing Chrome (Switch)"
+tab = "Missions"
+accent = [230, 90, 40]
+markers = ["/SAVE_LIVES_P1", "/MISSION_01_HIGHSCORE_NORMAL"]
+subtitle = '''save.bin from the game's save data. Lives, finished difficulties and the best score of every mission. Close the game first.'''
+tiles = [
+    ["Lives", "/SAVE_LIVES_P1"],
+]
+
+[[sections]]
+title = "Finished"
+rows = [
+    ["Easy", "/GAME_FINISHED_EASY"],
+    ["Normal", "/GAME_FINISHED_NORMAL"],
+    ["Hardcore", "/GAME_FINISHED_HARDCORE"],
+]
+
+[[sections]]
+title = "Best scores: Normal"
+rows = [
+    ["Mission 1", "/MISSION_01_HIGHSCORE_NORMAL"],
+    ["Mission 2", "/MISSION_02_HIGHSCORE_NORMAL"],
+    ["Mission 3", "/MISSION_03_HIGHSCORE_NORMAL"],
+    ["Mission 4", "/MISSION_04_HIGHSCORE_NORMAL"],
+    ["Mission 5", "/MISSION_05_HIGHSCORE_NORMAL"],
+    ["Mission 6", "/MISSION_06_HIGHSCORE_NORMAL"],
+]
+
+[[sections]]
+title = "Best scores: Hardcore"
+rows = [
+    ["Mission 1", "/MISSION_01_HIGHSCORE_HARDCORE"],
+    ["Mission 2", "/MISSION_02_HIGHSCORE_HARDCORE"],
+    ["Mission 3", "/MISSION_03_HIGHSCORE_HARDCORE"],
+    ["Mission 4", "/MISSION_04_HIGHSCORE_HARDCORE"],
+    ["Mission 5", "/MISSION_05_HIGHSCORE_HARDCORE"],
+    ["Mission 6", "/MISSION_06_HIGHSCORE_HARDCORE"],
+]

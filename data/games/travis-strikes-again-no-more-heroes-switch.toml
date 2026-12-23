@@ -1,0 +1,21 @@
+name = "Travis Strikes Again: No More Heroes (Switch)"
+tab = "Travis"
+accent = [240, 200, 50]
+kind = "Unreal Engine save (TsaSaveGame)"
+markers = ["/mSaveGameStruct/playerAztecaStones"]
+subtitle = '''MainSaveSlot from the game's save data. Money, experience, level, Azteca stones and UE tokens. Close the game first.'''
+tiles = [
+    ["Money", "/mSaveGameStruct/playerMoney"],
+    ["Experience", "/mSaveGameStruct/playerExperiencePoints"],
+    ["Level", "/mSaveCharacterStruct/characterLevel"],
+    ["Azteca stones", "/mSaveGameStruct/playerAztecaStones"],
+    ["UE tokens", "/mSaveGameStruct/playerUETokens"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Death Balls", "/mSaveGameStruct/playerUnlockedDeathBalls"],
+    ["Every stage finished", "/mSaveGameStruct/allStageClearFlag"],
+    ["Best arcade score", "/mSaveGameStruct/ShootingGameHiScore"],
+]

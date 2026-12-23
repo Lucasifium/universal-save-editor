@@ -39774,6 +39774,9 @@ slot1_save01.ff8 (the auto save) … slot2_save30.ff8
 system_data.bin (title id 01006A800016E000)
 = system_data.bin（title id 01006A800016E000）
 
+gruntRushSaveFile (title id 0100ACF013E9A000)
+= gruntRushSaveFile（title id 0100ACF013E9A000）
+
 the exported .txt save
 = 导出的 .txt 存档
 
@@ -43602,11 +43605,11 @@ Badtides (days)
 = 恶潮（天）
 
 # Geometry Dash screen
-Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers
-= 游戏界面：星星、月亮、金币、法球、钻石、钥匙、碎片和游玩次数。保存时会去掉并重新加上 XOR、base64 和 gzip 层。修改仅在离线时有效：在线账号保留自己的数值
+Game screen: stars, moons, coins, orbs, diamonds, keys, shards, play counts and unlocked icons. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers
+= 游戏界面：星星、月亮、金币、法球、钻石、钥匙、碎片、游玩次数和已解锁的图标。保存时会去掉并重新加上 XOR、base64 和 gzip 层。修改仅在离线时有效：在线账号保留自己的数值
 
-CCGameManager.dat from %LOCALAPPDATA%\\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards and play counts. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
-= %LOCALAPPDATA%\GeometryDash 中的 CCGameManager.dat（会自动去掉并重新加上 XOR、base64 和 gzip 层）。星星、月亮、金币、法球、钻石、钥匙、碎片和游玩次数。修改仅在离线时有效：在线账号保留自己的数值，在游戏设置中保存或加载账号可能会覆盖这些值，排行榜也可能移除星星或金币被改过的账号。请先关闭游戏。
+CCGameManager.dat from %LOCALAPPDATA%\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards, play counts and the icons you have unlocked. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
+= %LOCALAPPDATA%\GeometryDash 中的 CCGameManager.dat（会自动去掉并重新加上 XOR、base64 和 gzip 层）。星星、月亮、金币、法球、钻石、钥匙、碎片、游玩次数和已解锁的图标。修改仅在离线时有效：在线账号保留自己的数值，在游戏设置中保存或加载账号可能会覆盖这些值，排行榜也可能移除星星或金币被改过的账号。请先关闭游戏。
 
 Moons
 = 月亮
@@ -59132,6 +59135,9 @@ The emulator's save folder: Kega Fusion keeps it next to the ROM or in its batte
 There is no room left in this bag.
 = 这个背包已经没有空位了。
 
+There is no room left in this save.
+= 这个存档已经没有空位了。
+
 Time Attack
 = 计时挑战
 
@@ -66362,6 +66368,153 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, expe
 Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
 = 游戏界面：卢克，以及主角、同伴和宠物的等级、经验、HP和能力值
 
+Close the game and turn off Steam cloud saves first.
+= 请先关闭游戏并关闭 Steam 云存档。
+
+Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= 请先关闭游戏并关闭 Steam 云存档。存档的加密由程序处理。
+
+Bleake Island
+= Bleake Island
+
+Miagani Island
+= Miagani Island
+
+Founders' Island
+= Founders' Island
+
+Stagg Airships
+= Stagg Airships
+
+Panessa Studios
+= Panessa Studios
+
+Arkham Knight HQ
+= Arkham Knight HQ
+
+BAK1Save<n>x<m>.sgd. Tick a Riddler Trophy, riddle, breakable object or bomb rioter to count it as done; what is already done stays done. An area shows up once you have been there. Leave one for yourself: the achievement comes with the last one found in the game. Close the game and turn off Steam cloud saves first.
+= BAK1Save<n>x<m>.sgd。勾选谜语人奖杯、谜题、可破坏物或炸弹暴徒即视为已完成；已完成的保持不变。去过的区域才会显示。请给自己留一个：成就会在游戏中找到最后一个时解锁。请先关闭游戏并关闭 Steam 云存档。
+
+The resources, the items in the inventory and the storage, and the refinement of the gear you have. Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= 资源、背包和仓库中的物品，以及你所有装备的精炼等级。请先关闭游戏并关闭 Steam 云存档。存档的加密由程序处理。
+
+Sets every crafting and refinement material in the inventory to a full stack, up to 100 each.
+= 将背包中每种制作和精炼材料设为满堆叠，每种最多 100 个。
+
+Refinement
+= 精炼
+
+dmc3.sav of the HD Collection or save0.sav of the 2006 release. Red orbs, health, items and the level and experience of every style, for each save slot. Close the game and turn off Steam cloud saves first.
+= HD Collection 的 dmc3.sav 或 2006 年版的 save0.sav。每个存档位的红色宝珠、生命值、道具，以及各风格的等级和经验值。请先关闭游戏并关闭 Steam 云存档。
+
+Money, Anomaly Points, items and the talent, bond and personality of every Digimon you own. Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= 金钱、异常点数、物品，以及你拥有的每只数码宝贝的才能、羁绊和性格。请先关闭游戏并关闭 Steam 云存档。存档的加密由程序处理。
+
+Anomaly Points
+= 异常点数
+
+Agent rank
+= 特工等级
+
+Digimon
+= 数码宝贝
+
+Box
+= 盒子
+
+Campaign saves (.sav). The squad where the game was saved: health, experience, skill points, perks to take, S.P.E.C.I.A.L. and the things each one carries. Close the game first.
+= 战役存档（.sav）。存档地点的小队：生命值、经验、技能点、可选特长、S.P.E.C.I.A.L. 以及每人携带的物品。请先关闭游戏。
+
+Perks to take
+= 可选特长
+
+gruntRushSaveFile. Dark Quartz, the people rescued and play counts. Close the game first.
+= gruntRushSaveFile。黑魔石、救出的人物和游玩统计。请先关闭游戏。
+
+Dark Quartz
+= 黑魔石
+
+Druid
+= 德鲁伊
+
+Death Knight
+= 死亡骑士
+
+Elite kills
+= 精英击杀数
+
+Adventurers defeated
+= 击败的冒险者
+
+Slot<n>.sav and Autosave.sav. The ammunition carried for each weapon you have found, up to what the game lets you carry. Close the game first.
+= Slot<n>.sav 和 Autosave.sav。每件已找到武器携带的弹药，最多到游戏的携带上限。请先关闭游戏。
+
+Republic
+= 共和国
+
+header.bin in a save's folder. The republic's rubles, dollars and date. Close the game first.
+= 存档文件夹中的 header.bin。共和国的卢布、美元和日期。请先关闭游戏。
+
+Dollars
+= 美元
+
+Balls
+= 球
+
+UFOs
+= 飞碟
+
+Waves
+= 波浪
+
+Robots
+= 机器人
+
+Spiders
+= 蜘蛛
+
+Swings
+= 秋千
+
+Jetpacks
+= 喷气背包
+
+A Neverwinter Nights 2 character, for new games and playing online. A saved game keeps its own copy of the player.
+= 《Neverwinter Nights 2》角色，用于新游戏和联机游戏。已存的游戏有自己的玩家副本。
+
+Game screen: tick the Riddler Trophies, riddles, breakable objects and bomb rioters of every area you have been to as done
+= 游戏界面：将去过的每个区域的谜语人奖杯、谜题、可破坏物和炸弹暴徒标记为已完成
+
+Game screen: the resources, the items in the inventory and in storage, and the refinement of the gear you have, with a Max crafting materials button. The save is decrypted and packed again on save
+= 游戏界面：资源、背包和仓库中的物品，以及所有装备的精炼等级，并有制作材料最大化按钮。存档会被解密，保存时重新打包
+
+Game screen: yen, Anomaly Points, items, and the talent, bond and personality of every Digimon you own. The save is decrypted and encrypted again on save
+= 游戏界面：日元、异常点数、物品，以及你拥有的每只数码宝贝的才能、羁绊和性格。存档会被解密，保存时重新加密
+
+Game screen: health, experience, skill points, perks to take and SPECIAL of every squad member, and the ammo and other stacks they carry
+= 游戏界面：每名小队成员的生命值、经验、技能点、可选特长和 SPECIAL，以及携带的弹药和其他堆叠物品
+
+Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of a character file, for new games and playing online. A saved game keeps its own copy of the character
+= 游戏界面：角色文件的金币、经验、属性值、生命值、阵营、技能和物品堆叠数量，用于新游戏和联机游戏。已存的游戏有自己的角色副本
+
+Game screen: the ammunition carried for every weapon you have found
+= 游戏界面：每件已找到武器携带的弹药
+
+Game screen: the republic's rubles and dollars, and the date
+= 游戏界面：共和国的卢布、美元和日期
+
+Game screen: Dark Quartz, the people rescued and play counts
+= 游戏界面：黑魔石、救出的人物和游玩统计
+
+The game has nothing with that name here.
+= 游戏的这里没有这个名称的内容。
+
+A ticked entry counts as found. What was ticked when the save was opened stays.
+= 勾选的条目视为已找到。打开存档时已勾选的会保留。
+
+Already in the save: it stays.
+= 存档中已有，会保留。
+
 0000.bin and the other numbered saves, from the PC version (the encryption is handled) or the Switch. Yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods you own, for both stories.
 = PC 版（加密会自动处理）或 Switch 版的 0000.bin 及其他编号存档。两个故事的日元、队伍内存、队伍中数码兽的 ABI、CAM 和性格，以及你拥有的消耗品、装备和农场用品。
 
@@ -66382,9 +66535,6 @@ Close the game and turn off Steam cloud saves first. The game's two checksums ar
 
 Close the game and turn off Steam cloud saves first. The save's encryption and checksum are handled.
 = 请先关闭游戏并关闭 Steam 云存档。存档的加密和校验和会自动处理。
-
-Close the game and turn off Steam cloud saves first. The save's encryption is handled.
-= 请先关闭游戏并关闭 Steam 云存档。存档的加密会自动处理。
 
 Closet Key
 = 衣柜钥匙
@@ -66451,6 +66601,1511 @@ biodata.bin from Steam\\userdata\\<account>\\304240\\remote (the encryption and 
 
 data0.bin from Steam\\userdata\\<account>\\339340\\remote (the encryption and checksum are handled). For every save in the file: the difficulty, the rewards, and what Rebecca and Billy carry.
 = Steam\\userdata\\<account>\\339340\\remote 中的 data0.bin（加密和校验和会自动处理）。文件中每个存档的难度、奖励，以及瑞贝卡和比利携带的物品。
+
+# How to Fish
+<name>.txt from %USERPROFILE%\\AppData\\LocalLow\\Dazed Games\\How to Fish\\Saves. Money, islands, the boat and its radar, and each player's health and hunger. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Dazed Games\\How to Fish\\Saves 中的 <name>.txt。金钱、岛屿、船和雷达，以及每位玩家的生命值和饥饿度。请先关闭游戏。
+
+Game screen: money, islands, the boat and its radar, and each player's health and hunger
+= 游戏界面：金钱、岛屿、船和雷达，以及每位玩家的生命值和饥饿度
+
+Islands reached
+= 已到达的岛屿
+
+Boat radar
+= 船用雷达
+
+Grill
+= 烤架
+
+Boat engine
+= 船用引擎
+
+Boat paint
+= 船只涂装
+
+Game finished
+= 游戏已通关
+
+# Drive Beyond Horizons
+AUTOSAVE_*.sav from %LOCALAPPDATA%\\DriveBeyondHorizons\\Saved\\SaveGames. The rules of the run: loot, zombies, rust, wear and damage. Close the game first.
+= %LOCALAPPDATA%\\DriveBeyondHorizons\\Saved\\SaveGames 中的 AUTOSAVE_*.sav。本局规则：战利品、僵尸、生锈、磨损和伤害。请先关闭游戏。
+
+Game screen: the rules of the run: loot, zombies, rust, wear and damage
+= 游戏界面：本局规则：战利品、僵尸、生锈、磨损和伤害
+
+Rules
+= 规则
+
+Item spawn chance
+= 物品出现几率
+
+More zombies with distance
+= 僵尸随距离增多
+
+Rust rate
+= 生锈速度
+
+Tyre wear
+= 轮胎磨损
+
+Battery use
+= 电池消耗
+
+Explosion damage
+= 爆炸伤害
+
+Fluid randomness
+= 液体随机度
+
+Cargo weight affects the car
+= 货物重量影响汽车
+
+Cars can knock you down
+= 汽车可撞倒你
+
+# Clone Drone in the Danger Zone
+ChallengeData.json from %USERPROFILE%\\AppData\\LocalLow\\Doborog\\Clone Drone in the Danger Zone. Which challenges are beaten. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Doborog\\Clone Drone in the Danger Zone 中的 ChallengeData.json。已完成的挑战。请先关闭游戏。
+
+Game screen: which challenges are beaten
+= 游戏界面：已完成的挑战
+
+%USERPROFILE%\\AppData\\LocalLow\\Doborog\\Clone Drone in the Danger Zone
+= %USERPROFILE%\\AppData\\LocalLow\\Doborog\\Clone Drone in the Danger Zone
+
+# BONEWORKS
+additional_resources<slot>.dat from %USERPROFILE%\\AppData\\LocalLow\\Stress Level Zero\\BONEWORKS. The light, medium and heavy ammunition you carry into each level. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Stress Level Zero\\BONEWORKS 中的 additional_resources<slot>.dat。带入每个关卡的轻型、中型和重型弹药。请先关闭游戏。
+
+Game screen: the light, medium and heavy ammunition you carry into each level
+= 游戏界面：带入每个关卡的轻型、中型和重型弹药
+
+Ammunition by level
+= 各关卡弹药
+
+Light rounds
+= 轻型弹药
+
+Medium rounds
+= 中型弹药
+
+Heavy rounds
+= 重型弹药
+
+# Car Dealership Simulator 2
+Data.bin from %USERPROFILE%\\AppData\\LocalLow\\Quadfix_Games\\Car Dealership Simulator 2\\SavedGame\\Save000. Money, popularity, staff and the condition and price of each car. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Quadfix_Games\\Car Dealership Simulator 2\\SavedGame\\Save000 中的 Data.bin。金钱、人气、员工，以及每辆车的车况和价格。请先关闭游戏。
+
+Game screen: money, popularity, staff and the condition and price of each car
+= 游戏界面：金钱、人气、员工，以及每辆车的车况和价格
+
+Security guard
+= 保安
+
+Cleaner
+= 清洁工
+
+Kilometres
+= 里程（公里）
+
+Engine condition
+= 发动机状况
+
+Car {0}
+= 汽车 {0}
+
+# Hellblade: Senua's Sacrifice
+HellbladeSave_0.sav from %LOCALAPPDATA%\\HellbladeGame\\Saved\\SaveGames. Sword, torch and focus, the trials you have finished and the stones found. Close the game first.
+= %LOCALAPPDATA%\\HellbladeGame\\Saved\\SaveGames 中的 HellbladeSave_0.sav。剑、火把和专注，已完成的试炼和已找到的石头。请先关闭游戏。
+
+Game screen: sword, torch and focus, the trials you have finished and the stones found
+= 游戏界面：剑、火把和专注，已完成的试炼和已找到的石头
+
+Senua
+= Senua
+
+Sword of Gramr
+= Sword of Gramr
+
+Focus in combat
+= 战斗专注
+
+Combat runes
+= 战斗符文
+
+Bridge to Helheim
+= 通往赫尔海姆的桥
+
+Labyrinth
+= 迷宫
+
+Swamp
+= 沼泽
+
+Lorestones found
+= 已找到的传说石
+
+Arrival
+= 抵达
+
+Gate
+= 大门
+
+Valravn
+= Valravn
+
+Surtr
+= Surtr
+
+Bridge
+= 桥
+
+Beast cave
+= 野兽洞穴
+
+# Marsupilami 2: Salsa Palombia
+Slot 1.sav from %LOCALAPPDATA%\\Marsu2Steam\\Saved\\SaveGames. Completed levels and the fruit collected in them. Close the game first.
+= %LOCALAPPDATA%\\Marsu2Steam\\Saved\\SaveGames 中的 Slot 1.sav。已完成的关卡和收集的水果。请先关闭游戏。
+
+Game screen: completed levels and the fruit collected in them
+= 游戏界面：已完成的关卡和收集的水果
+
+# Ratchet & Clank: Rift Apart
+slot0-s.save from Documents\\Ratchet & Clank - Rift Apart\\<id>. Difficulty, challenge mode, the bolt multiplier and the extras such as infinite ammo and gold weapons. Close the game first.
+= Documents\\Ratchet & Clank - Rift Apart\\<id> 中的 slot0-s.save。难度、挑战模式、螺栓倍数，以及无限弹药和黄金武器等附加内容。请先关闭游戏。
+
+Game screen: difficulty, challenge mode, the bolt multiplier and the extras such as infinite ammo and gold weapons
+= 游戏界面：难度、挑战模式、螺栓倍数，以及无限弹药和黄金武器等附加内容
+
+Bolts collected
+= 收集的螺栓
+
+Bolts spent
+= 花费的螺栓
+
+Raritanium collected
+= 收集的稀有金属
+
+Bolt multiplier
+= 螺栓倍数
+
+Challenge Mode available
+= 挑战模式可用
+
+Challenge Mode
+= 挑战模式
+
+Infinite health
+= 无限生命值
+
+Gold weapons
+= 黄金武器
+
+Home Run Hitter
+= Home Run Hitter
+
+RPG numbers
+= 伤害数字
+
+Confetti headshots
+= 爆头彩纸
+
+# Reigns
+game_save.dat from %USERPROFILE%\\AppData\\LocalLow\\devolver\\Reigns. The four powers of your kingdom and the year. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\devolver\\Reigns 中的 game_save.dat。王国的四股势力和年份。请先关闭游戏。
+
+Game screen: the four powers of your kingdom and the year
+= 游戏界面：王国的四股势力和年份
+
+Powers (0 or 100 ends the reign)
+= 势力（0 或 100 会结束统治）
+
+The people
+= 人民
+
+# Untitled Goose Game
+savegame0.save from %USERPROFILE%\\AppData\\LocalLow\\House House\\Untitled Goose Game. Every task on the to-do list and the gates that are open. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\House House\\Untitled Goose Game 中的 savegame0.save。待办清单上的每项任务和已打开的门。请先关闭游戏。
+
+Game screen: every task on the to-do list and the gates that are open
+= 游戏界面：待办清单上的每项任务和已打开的门
+
+Gates
+= 门
+
+Garden to the hub
+= 花园到枢纽
+
+Pub to the hub
+= 酒吧到枢纽
+
+Back gardens to the hub
+= 后院到枢纽
+
+Pub to the model village
+= 酒吧到模型村
+
+Model village to the park
+= 模型村到公园
+
+Sluice gate
+= 水闸
+
+To do
+= 待办
+
+To do (as well)
+= 待办（其他）
+
+# A Tale of Paper: Refolded
+SlotName.sav from %LOCALAPPDATA%\\ATaleOfPaper\\Saved\\SaveGames. Finished and open levels and the collectibles. Close the game first.
+= %LOCALAPPDATA%\\ATaleOfPaper\\Saved\\SaveGames 中的 SlotName.sav。已完成和已开放的关卡，以及收集品。请先关闭游戏。
+
+Game screen: finished and open levels and the collectibles
+= 游戏界面：已完成和已开放的关卡，以及收集品
+
+Finished levels
+= 已完成的关卡
+
+Tutorial
+= 教程
+
+Attic
+= 阁楼
+
+Pipes 2
+= 管道 2
+
+Spider
+= 蜘蛛
+
+Rooftops
+= 屋顶
+
+Observatory
+= 天文台
+
+Open levels
+= 已开放的关卡
+
+Finale
+= 终章
+
+Collectible 1
+= 收集品 1
+
+Collectible 2
+= 收集品 2
+
+Collectible 3
+= 收集品 3
+
+Collectible 4
+= 收集品 4
+
+Collectible 5
+= 收集品 5
+
+Collectible 6
+= 收集品 6
+
+Collectible 7
+= 收集品 7
+
+Collectible 8
+= 收集品 8
+
+Extra levels
+= 额外关卡
+
+Extra level 1
+= 额外关卡 1
+
+Extra level 2
+= 额外关卡 2
+
+Extra level 3
+= 额外关卡 3
+
+# Doki Doki Literature Club Plus!
+save_persistent.sav from %USERPROFILE%\\AppData\\LocalLow\\Team Salvato\\Doki Doki Literature Club Plus. Your name, the playthrough you are on and the content warnings. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Team Salvato\\Doki Doki Literature Club Plus 中的 save_persistent.sav。你的名字、当前周目和内容警告。请先关闭游戏。
+
+Game screen: your name, the playthrough you are on and the content warnings
+= 游戏界面：你的名字、当前周目和内容警告
+
+All endings seen
+= 已看过所有结局
+
+Content warnings
+= 内容警告
+
+# Ghost Exile
+ghostexile_player.data from Steam\\userdata\\<account>\\1807080\\remote. Money, level and experience. Close the game first.
+= Steam\\userdata\\<account>\\1807080\\remote 中的 ghostexile_player.data。金钱、等级和经验。请先关闭游戏。
+
+# Invincible VS
+<id>_Slot0.sav from %LOCALAPPDATA%\\TagFighter\\Saved\\SaveGames. Account level and the level and experience of each fighter. Close the game first.
+= %LOCALAPPDATA%\\TagFighter\\Saved\\SaveGames 中的 <id>_Slot0.sav。账号等级，以及每位角色的等级和经验。请先关闭游戏。
+
+Game screen: account level and the level and experience of each fighter
+= 游戏界面：账号等级，以及每位角色的等级和经验
+
+Account level
+= 账号等级
+
+Account experience
+= 账号经验
+
+Fighter levels
+= 角色等级
+
+Dupli-Kate
+= Dupli-Kate
+
+Atom Eve
+= Atom Eve
+
+Anissa
+= Anissa
+
+Allen the Alien
+= Allen the Alien
+
+Mark Grayson
+= Mark Grayson
+
+Rex Splode
+= Rex Splode
+
+Monster Girl
+= Monster Girl
+
+Bulletproof
+= Bulletproof
+
+Ella Mental
+= Ella Mental
+
+Omni-Man
+= Omni-Man
+
+Battle Beast
+= Battle Beast
+
+Lucan
+= Lucan
+
+Thula
+= Thula
+
+Cecil
+= Cecil
+
+Powerplex
+= Powerplex
+
+Fighter experience
+= 角色经验
+
+# Omno
+Slot1.sav from %LOCALAPPDATA%\\Omno\\Saved\\SaveGames. Powers, energy, open chapters and the creatures you have found. Close the game first.
+= %LOCALAPPDATA%\\Omno\\Saved\\SaveGames 中的 Slot1.sav。能力、能量、已开放的章节和已发现的生物。请先关闭游戏。
+
+Game screen: powers, energy, open chapters and the creatures you have found
+= 游戏界面：能力、能量、已开放的章节和已发现的生物
+
+Energy gathered
+= 收集的能量
+
+Open chapters
+= 已开放的章节
+
+# Goat Simulator: Remastered
+GGFirebaseReplacementPersistentData.sav from steamapps\\common\\GSR\\Goatsim_UE4\\Saved\\SaveGames. Payday money, the add-ons and every quest with its progress. Close the game first.
+= steamapps\\common\\GSR\\Goatsim_UE4\\Saved\\SaveGames 中的 GGFirebaseReplacementPersistentData.sav。Payday 金钱、扩展内容和每个任务的进度。请先关闭游戏。
+
+Game screen: Payday money, the add-ons and every quest with its progress
+= 游戏界面：Payday 金钱、扩展内容和每个任务的进度
+
+Payday money
+= Payday 金钱
+
+Add-ons
+= 扩展内容
+
+Payday
+= Payday
+
+Goat MMO
+= Goat MMO
+
+Waste of Space
+= Waste of Space
+
+GoatZ
+= GoatZ
+
+# Unruly Heroes
+Normal_save_game_0.gd from %USERPROFILE%\\AppData\\LocalLow\\MAGIC DESIGN STUDIOS\\UnrulyHeroes. Coins, the air dash and your rank on every level. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\MAGIC DESIGN STUDIOS\\UnrulyHeroes 中的 Normal_save_game_0.gd。金币、空中冲刺和每个关卡的评级。请先关闭游戏。
+
+Game screen: coins, the air dash and your rank on every level
+= 游戏界面：金币、空中冲刺和每个关卡的评级
+
+Air dash
+= 空中冲刺
+
+# Until We Die
+GameGlobals.Sav from %USERPROFILE%\\AppData\\LocalLow\\Pixeye Games\\Until We Die. Wagon level, victories and the notes found. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Pixeye Games\\Until We Die 中的 GameGlobals.Sav。车厢等级、胜利次数和已找到的笔记。请先关闭游戏。
+
+Game screen: wagon level, victories and the notes found
+= 游戏界面：车厢等级、胜利次数和已找到的笔记
+
+Wagon level
+= 车厢等级
+
+Notes
+= 笔记
+
+Newspapers
+= 报纸
+
+New
+= 新
+
+Note {0}
+= 笔记 {0}
+
+# INDIKA
+Save_Walkthrought_C.sav from %LOCALAPPDATA%\\Indika\\Saved\\SaveGames. Points and level at each chapter you can load. Close the game first.
+= %LOCALAPPDATA%\\Indika\\Saved\\SaveGames 中的 Save_Walkthrought_C.sav。每个可载入章节的点数和等级。请先关闭游戏。
+
+Game screen: points and level at each chapter you can load
+= 游戏界面：每个可载入章节的点数和等级
+
+# Terminator 2D: NO FATE
+Terminator_SaveStats.dat from %USERPROFILE%\\AppData\\LocalLow\\Bitmap Bureau\\Terminator 2D_ NO FATE. The modes you have opened, and the score and continues of your story run. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Bitmap Bureau\\Terminator 2D_ NO FATE 中的 Terminator_SaveStats.dat。已开放的模式，以及剧情模式的分数和续关次数。请先关闭游戏。
+
+Game screen: the modes you have opened, and the score and continues of your story run
+= 游戏界面：已开放的模式，以及剧情模式的分数和续关次数
+
+Games finished
+= 通关次数
+
+Infinite
+= 无限
+
+Mother of the Future
+= 未来之母
+
+Ultra difficulty
+= 极限难度
+
+# Creepy Nights at Freddy's 2
+Saves.sav from %LOCALAPPDATA%\\CNAF 2\\Saved\\SaveGames. The night you are on, custom night levels, unlocks and finished challenges. Close the game first.
+= %LOCALAPPDATA%\\CNAF 2\\Saved\\SaveGames 中的 Saves.sav。当前夜晚、自定义夜晚等级、解锁内容和已完成的挑战。请先关闭游戏。
+
+Game screen: the night you are on, custom night levels, unlocks and finished challenges
+= 游戏界面：当前夜晚、自定义夜晚等级、解锁内容和已完成的挑战
+
+Custom night levels
+= 自定义夜晚等级
+
+The Puppet
+= The Puppet
+
+Shadow Bonnie
+= Shadow Bonnie
+
+Endo 02
+= Endo 02
+
+Kills by animatronic
+= 各机偶击杀数
+
+Foxy Foxy
+= Foxy Foxy
+
+Double Trouble
+= Double Trouble
+
+Night of Misfits
+= Night of Misfits
+
+# Vengeful Guardian: Moonrider
+SAVEDATA_1909160031.PIK from steamapps\\common\\Vengeful Guardian Moonrider. Best scores and armor colors of the first save slot. Close the game first.
+= steamapps\\common\\Vengeful Guardian Moonrider 中的 SAVEDATA_1909160031.PIK。第一个存档栏的最高分和盔甲颜色。请先关闭游戏。
+
+Game screen: best scores and armor colors of the first save slot
+= 游戏界面：第一个存档栏的最高分和盔甲颜色
+
+Stage 1
+= 关卡 1
+
+Stage 2
+= 关卡 2
+
+Stage 3
+= 关卡 3
+
+Stage 4
+= 关卡 4
+
+Stage 5
+= 关卡 5
+
+Stage 6
+= 关卡 6
+
+Stage 7
+= 关卡 7
+
+Stage 8
+= 关卡 8
+
+Armor colors
+= 盔甲颜色
+
+Trim: red
+= 装饰：红
+
+Trim: green
+= 装饰：绿
+
+Trim: blue
+= 装饰：蓝
+
+Body: red
+= 主体：红
+
+Body: green
+= 主体：绿
+
+Body: blue
+= 主体：蓝
+
+# Escape the Backrooms
+SINGLEPLAYER_*.sav from %LOCALAPPDATA%\\EscapeTheBackrooms\\Saved\\SaveGames. Sanity, keys found, unlocks and the levels you have completed. Close the game first.
+= %LOCALAPPDATA%\\EscapeTheBackrooms\\Saved\\SaveGames 中的 SINGLEPLAYER_*.sav。理智、已找到的钥匙、解锁内容和已完成的关卡。请先关闭游戏。
+
+Game screen: sanity, keys found, unlocks and the levels you have completed
+= 游戏界面：理智、已找到的钥匙、解锁内容和已完成的关卡
+
+Keys found
+= 找到的钥匙
+
+Hotel keys found
+= 找到的酒店钥匙
+
+Ladders found
+= 找到的梯子
+
+First key
+= 第一把钥匙
+
+Vending machine
+= 自动售货机
+
+Hotel lobby
+= 酒店大堂
+
+Garage power
+= 车库电力
+
+All generators running
+= 所有发电机运行中
+
+Open in the hub
+= 在枢纽中开放
+
+# Advance Wars 1+2: Re-Boot Camp (Switch)
+gameState from the game's save data. The officers and extras bought in Hachi's shop. Close the game first.
+= 游戏存档文件夹中的 gameState。在 Hachi 商店购买的指挥官和附加内容。请先关闭游戏。
+
+Game screen: the officers and extras bought in Hachi's shop
+= 游戏界面：在 Hachi 商店购买的指挥官和附加内容
+
+gameState (title id 0100300012F2A000)
+= gameState（游戏 ID 0100300012F2A000）
+
+Commanding officers
+= 指挥官
+
+Max (Orange Star)
+= Max (Orange Star)
+
+Hachi
+= Hachi
+
+Grit (Blue Moon)
+= Grit (Blue Moon)
+
+Colin
+= Colin
+
+Jess
+= Jess
+
+Sensei
+= Sensei
+
+Flak
+= Flak
+
+Lash
+= Lash
+
+Adder
+= Adder
+
+Hawke
+= Hawke
+
+Clone Andy
+= 克隆安迪
+
+Shop extras
+= 商店附加内容
+
+Dossier
+= 档案
+
+Extra officer colors
+= 指挥官额外配色
+
+Advanced Campaign, Advance Wars 1
+= 高级战役，Advance Wars 1
+
+# Blazing Chrome (Switch)
+save.bin from the game's save data. Lives, finished difficulties and the best score of every mission. Close the game first.
+= 游戏存档文件夹中的 save.bin。生命数、已通关的难度和每个任务的最高分。请先关闭游戏。
+
+Game screen: lives, finished difficulties and the best score of every mission
+= 游戏界面：生命数、已通关的难度和每个任务的最高分
+
+save.bin (title id 0100C2700C252000)
+= save.bin（游戏 ID 0100C2700C252000）
+
+Best scores: Normal
+= 最高分：普通
+
+Best scores: Hardcore
+= 最高分：硬核
+
+# Cadence of Hyrule (Switch)
+savedata.xml from the game's save data. Rupees, diamonds, hearts, magic seeds, bombs and the items you carry. Close the game first.
+= 游戏存档文件夹中的 savedata.xml。卢比、钻石、心、魔法种子、炸弹和携带的物品。请先关闭游戏。
+
+Game screen: rupees, diamonds, hearts, magic seeds, bombs and the items you carry
+= 游戏界面：卢比、钻石、心、魔法种子、炸弹和携带的物品
+
+savedata.xml (title id 01000B900D8B0000)
+= savedata.xml（游戏 ID 01000B900D8B0000）
+
+Magic seeds
+= 魔法种子
+
+Roc's Feather
+= 大鹏的羽毛
+
+Power Glove
+= 力量手套
+
+Tingle Rod
+= 丁果尔之杖
+
+Goron Locket
+= 鼓隆坠盒
+
+# Cat Quest (Switch)
+save.dat from the game's save data. Gold, level, experience, health, mana, spells and gear levels. Close the game first.
+= 游戏存档文件夹中的 save.dat。金币、等级、经验、生命值、法力、法术和装备等级。请先关闭游戏。
+
+Game screen: gold, level, experience, health, mana, spells and gear levels
+= 游戏界面：金币、等级、经验、生命值、法力、法术和装备等级
+
+save.dat (title id 0100A2F006FBE000)
+= save.dat（游戏 ID 0100A2F006FBE000）
+
+Gear {0}
+= 装备 {0}
+
+# Chocobo's Mystery Dungeon Every Buddy! (Switch)
+000000 from the game's save data. Gil, level, experience, health and every job. Close the game first.
+= 游戏存档文件夹中的 000000。金币、等级、经验、生命值和所有职业。请先关闭游戏。
+
+Game screen: gil, level, experience, health and every job
+= 游戏界面：金币、等级、经验、生命值和所有职业
+
+000000 (title id 0100BF600BF26000)
+= 000000（游戏 ID 0100BF600BF26000）
+
+Job 1
+= 职业 1
+
+Job 2
+= 职业 2
+
+Job 3
+= 职业 3
+
+Job 4
+= 职业 4
+
+Job 5
+= 职业 5
+
+Job 6
+= 职业 6
+
+Job 7
+= 职业 7
+
+Job 8
+= 职业 8
+
+Job 9
+= 职业 9
+
+Job 10
+= 职业 10
+
+Job 11
+= 职业 11
+
+Job 12
+= 职业 12
+
+Job 13
+= 职业 13
+
+Job 14
+= 职业 14
+
+# Clustertruck (Switch)
+Progress from the game's save data. Ability points, open levels and the abilities you have bought. Close the game first.
+= 游戏存档文件夹中的 Progress。能力点数、已开放的关卡和已购买的能力。请先关闭游戏。
+
+Game screen: ability points, open levels and the abilities you have bought
+= 游戏界面：能力点数、已开放的关卡和已购买的能力
+
+Progress (title id 010096900A4D2000)
+= Progress（游戏 ID 010096900A4D2000）
+
+Levels finished
+= 已完成关卡
+
+Holiday levels finished
+= 已完成的节日关卡
+
+Halloween
+= 万圣节
+
+Christmas
+= 圣诞节
+
+Grappling hook
+= 抓钩
+
+Time slow
+= 时间减缓
+
+Epic mode
+= 史诗模式
+
+Trucksolute zero
+= Trucksolute zero
+
+# Creature in the Well (Switch)
+CITW from the game's save data. Health, energy and core upgrades of every save slot. Close the game first.
+= 游戏存档文件夹中的 CITW。每个存档栏的生命值、能量和核心升级。请先关闭游戏。
+
+Game screen: health, energy and core upgrades of every save slot
+= 游戏界面：每个存档栏的生命值、能量和核心升级
+
+CITW (title id 01007C600D778000)
+= CITW（游戏 ID 01007C600D778000）
+
+Core upgrades
+= 核心升级
+
+# Donut County (Switch)
+savegame from the game's save data. Your place in the story, the Trashopedia and the finished tasks. Close the game first.
+= 游戏存档文件夹中的 savegame。剧情进度、Trashopedia 和已完成的任务。请先关闭游戏。
+
+Game screen: your place in the story, the Trashopedia and the finished tasks
+= 游戏界面：剧情进度、Trashopedia 和已完成的任务
+
+savegame (title id 0100E2800C364000)
+= savegame（游戏 ID 0100E2800C364000）
+
+Current chapter
+= 当前章节
+
+Trashopedia entries
+= Trashopedia 条目
+
+Hot air balloon released
+= 已放飞热气球
+
+Donut shop destroyed
+= 已摧毁甜甜圈店
+
+Raccoon Lagoon destroyed
+= 已摧毁 Raccoon Lagoon
+
+HQ hacked
+= 已入侵总部
+
+Boss fight won
+= 已赢得头目战
+
+Quacks
+= 嘎嘎次数
+
+Eggs broken
+= 打碎的蛋
+
+# Goblin Sword (Switch)
+gs_data from the game's save data. Gems, crowns and the treasures found. Close the game first.
+= 游戏存档文件夹中的 gs_data。宝石、王冠和已找到的宝藏。请先关闭游戏。
+
+Game screen: gems, crowns and the treasures found
+= 游戏界面：宝石、王冠和已找到的宝藏
+
+gs_data (title id 010067C010F88000)
+= gs_data（游戏 ID 010067C010F88000）
+
+Potions drunk
+= 喝下的药水
+
+Chapter 2
+= 第 2 章
+
+Chapter 3
+= 第 3 章
+
+Chapter 4
+= 第 4 章
+
+Chapter 5
+= 第 5 章
+
+# Good Job! (Switch)
+SaveFile from the game's save data. Switches that open every floor, level and costume. Close the game first.
+= 游戏存档文件夹中的 SaveFile。开放所有楼层、关卡和服装的开关。请先关闭游戏。
+
+Game screen: switches that open every floor, level and costume
+= 游戏界面：开放所有楼层、关卡和服装的开关
+
+SaveFile (title id 0100B0500FE4E000)
+= SaveFile（游戏 ID 0100B0500FE4E000）
+
+Every floor
+= 所有楼层
+
+Every level
+= 所有关卡
+
+Every costume
+= 所有服装
+
+# Hungry Shark World (Switch)
+HSWSaveData from the game's save data. Coins earned, open maps and the level of every shark. Close the game first.
+= 游戏存档文件夹中的 HSWSaveData。获得的金币、已开放的地图和每条鲨鱼的等级。请先关闭游戏。
+
+Game screen: coins earned, open maps and the level of every shark
+= 游戏界面：获得的金币、已开放的地图和每条鲨鱼的等级
+
+HSWSaveData (title id 0100E1A00AF40000)
+= HSWSaveData（游戏 ID 0100E1A00AF40000）
+
+Highest shark tier
+= 最高鲨鱼等级
+
+Open maps
+= 已开放的地图
+
+Pacific Islands
+= 太平洋群岛
+
+Arctic Ocean
+= 北冰洋
+
+Arabian Sea
+= 阿拉伯海
+
+South China Sea
+= 南海
+
+# John Wick Hex (Switch)
+metagame.sav from the game's save data. Coins, health, focus and ammunition. Close the game first.
+= 游戏存档文件夹中的 metagame.sav。金币、生命值、专注和弹药。请先关闭游戏。
+
+Game screen: coins, health, focus and ammunition
+= 游戏界面：金币、生命值、专注和弹药
+
+metagame.sav (title id 01007090104EC000)
+= metagame.sav（游戏 ID 01007090104EC000）
+
+Ammunition loaded
+= 已装弹药
+
+# KUNAI (Switch)
+Save0 from the game's save data. The coins you spend on weapon and skill upgrades. Close the game first.
+= 游戏存档文件夹中的 Save0。用于升级武器和技能的金币。请先关闭游戏。
+
+Game screen: the coins you spend on weapon and skill upgrades
+= 游戏界面：用于升级武器和技能的金币
+
+Save0 (title id 010035A00DF62000)
+= Save0（游戏 ID 010035A00DF62000）
+
+# Lovers in a Dangerous Spacetime (Switch)
+SaveData from the game's save data. Rescued friends, ship upgrades and the current run of the first save slot. Close the game first.
+= 游戏存档文件夹中的 SaveData。第一个存档栏中救出的朋友、飞船升级和当前一局。请先关闭游戏。
+
+Game screen: rescued friends, ship upgrades and the current run of the first save slot
+= 游戏界面：第一个存档栏中救出的朋友、飞船升级和当前一局
+
+SaveData (title id 0100230005A52000)
+= SaveData（游戏 ID 0100230005A52000）
+
+Friends rescued
+= 救出的朋友
+
+Ship health
+= 飞船生命值
+
+Yamato Cannon
+= 大和炮
+
+Power gems
+= 力量宝石
+
+Metal gems
+= 金属宝石
+
+Beam gems
+= 光束宝石
+
+Current run
+= 当前一局
+
+Friends rescued in this galaxy
+= 在此星系救出的朋友
+
+# Mana Spark (Switch)
+SaveData.gms from the game's save data. Money, runes, camp level and trap levels. Close the game first.
+= 游戏存档文件夹中的 SaveData.gms。金钱、符文、营地等级和陷阱等级。请先关闭游戏。
+
+Game screen: money, runes, camp level and trap levels
+= 游戏界面：金钱、符文、营地等级和陷阱等级
+
+SaveData.gms (title id 01005A700CC3C000)
+= SaveData.gms（游戏 ID 01005A700CC3C000）
+
+Runes carried
+= 携带的符文
+
+Runes in the camp
+= 营地里的符文
+
+Camp level
+= 营地等级
+
+Trap levels
+= 陷阱等级
+
+Bear trap
+= 捕兽夹
+
+Slowing trap
+= 减速陷阱
+
+Turret
+= 炮塔
+
+# Miraculous: Rise of the Sphinx (Switch)
+gamedata.bin from the game's save data. Money, macaroons and the upgrades of Ladybug and Cat Noir. Close the game first.
+= 游戏存档文件夹中的 gamedata.bin。金钱、马卡龙，以及瓢虫少女和黑猫诺尔的升级。请先关闭游戏。
+
+Game screen: money, macaroons and the upgrades of Ladybug and Cat Noir
+= 游戏界面：金钱、马卡龙，以及瓢虫少女和黑猫诺尔的升级
+
+gamedata.bin (title id 0100D06015B58000)
+= gamedata.bin（游戏 ID 0100D06015B58000）
+
+Cat Noir
+= Cat Noir
+
+Macaroons
+= 马卡龙
+
+Combos
+= 连击
+
+# Must Dash Amigos (Switch)
+mda from the game's save data. Money and unlocked outfits. Close the game first.
+= 游戏存档文件夹中的 mda。金钱和已解锁的服装。请先关闭游戏。
+
+Game screen: money and unlocked outfits
+= 游戏界面：金钱和已解锁的服装
+
+mda (title id 0100F6000EAA8000)
+= mda（游戏 ID 0100F6000EAA8000）
+
+Golden outfits
+= 黄金服装
+
+Pedro's outfits
+= Pedro 的服装
+
+Outfit 1
+= 服装 1
+
+Outfit 2
+= 服装 2
+
+Outfit 3
+= 服装 3
+
+Outfit 4
+= 服装 4
+
+Outfit 5
+= 服装 5
+
+Chomp's outfits
+= Chomp 的服装
+
+Maria's outfits
+= Maria 的服装
+
+Lelei's outfits
+= Lelei 的服装
+
+# No More Heroes 3 (Switch)
+JCTSaveSlot from the game's save data. Money, WESN, skill levels, sushi and story unlocks. Close the game first.
+= 游戏存档文件夹中的 JCTSaveSlot。金钱、WESN、技能等级、寿司和剧情解锁内容。请先关闭游戏。
+
+Game screen: money, WESN, skill levels, sushi and story unlocks
+= 游戏界面：金钱、WESN、技能等级、寿司和剧情解锁内容
+
+JCTSaveSlot (title id 01007C600EB42000)
+= JCTSaveSlot（游戏 ID 01007C600EB42000）
+
+WESN
+= WESN
+
+Ranking
+= 排名
+
+Death Glove
+= 死亡手套
+
+Death Glove skills
+= 死亡手套技能
+
+Death Kick
+= Death Kick
+
+Death Force
+= Death Force
+
+Death Slow
+= Death Slow
+
+Death Rain
+= Death Rain
+
+Sushi
+= 寿司
+
+Tuna
+= 金枪鱼
+
+Cucumber roll
+= 黄瓜卷
+
+Salmon roe
+= 鲑鱼籽
+
+Shrimp
+= 虾
+
+Thick roll
+= 粗卷寿司
+
+Main story
+= 主线剧情
+
+WESN earned
+= 获得的 WESN
+
+# One Step From Eden (Switch)
+SaveData from the game's save data. Unlock level, hell passes and the heroes and kits you can pick. Close the game first.
+= 游戏存档文件夹中的 SaveData。解锁等级、Hell Pass，以及可选的英雄和套装。请先关闭游戏。
+
+Game screen: unlock level, hell passes and the heroes and kits you can pick
+= 游戏界面：解锁等级、Hell Pass，以及可选的英雄和套装
+
+SaveData (title id 010048800F41C000)
+= SaveData（游戏 ID 010048800F41C000）
+
+Unlock experience
+= 解锁经验
+
+Hell passes open
+= 已开放的 Hell Pass
+
+Hell pass picked
+= 所选 Hell Pass
+
+Saffron
+= Saffron
+
+Violette
+= Violette
+
+Reva
+= Reva
+
+Terra
+= Terra
+
+Selicy
+= Selicy
+
+Hazel
+= Hazel
+
+Shiso
+= Shiso
+
+Shopkeeper
+= 店主
+
+Second kits
+= 第二套装备
+
+# Part Time UFO (Switch)
+RootData.json from the game's save data. Coins, plane tickets and unlocked costumes. Close the game first.
+= 游戏存档文件夹中的 RootData.json。金币、机票和已解锁的服装。请先关闭游戏。
+
+Game screen: coins, plane tickets and unlocked costumes
+= 游戏界面：金币、机票和已解锁的服装
+
+RootData.json (title id 01006B5012B32000)
+= RootData.json（游戏 ID 01006B5012B32000）
+
+Plane tickets
+= 机票
+
+Every medal
+= 所有奖牌
+
+Things stacked
+= 堆叠的物品
+
+Aliens caught
+= 抓到的外星人
+
+Costume 1
+= 服装 1
+
+Costume 2
+= 服装 2
+
+Costume 3
+= 服装 3
+
+Costume 4
+= 服装 4
+
+Costume 5
+= 服装 5
+
+Costume 6
+= 服装 6
+
+Costume 7
+= 服装 7
+
+Costume 8
+= 服装 8
+
+Costume 9
+= 服装 9
+
+Costume 10
+= 服装 10
+
+Costume 11
+= 服装 11
+
+Costume 12
+= 服装 12
+
+Costume 13
+= 服装 13
+
+Costume 14
+= 服装 14
+
+Costume 15
+= 服装 15
+
+Costume 16
+= 服装 16
+
+Costume 17
+= 服装 17
+
+Costume 18
+= 服装 18
+
+Costume 19
+= 服装 19
+
+Costume 20
+= 服装 20
+
+Costume 21
+= 服装 21
+
+# Poi: Explorer Edition (Switch)
+poi_save from the game's save data. Coins, tools and totals of all three save slots. Close the game first.
+= 游戏存档文件夹中的 poi_save。三个存档栏的金币、工具和总计。请先关闭游戏。
+
+Game screen: coins, tools and totals of all three save slots
+= 游戏界面：三个存档栏的金币、工具和总计
+
+poi_save (title id 01005EC0039E4000)
+= poi_save（游戏 ID 01005EC0039E4000）
+
+Tools in slot 1
+= 存档栏 1 的工具
+
+Shovel
+= 铲子
+
+# Razed (Switch)
+PlayerGameState_ from the game's save data. Abilities, totals and finished levels. Close the game first.
+= 游戏存档文件夹中的 PlayerGameState_。能力、总计和已完成的关卡。请先关闭游戏。
+
+Game screen: abilities, totals and finished levels
+= 游戏界面：能力、总计和已完成的关卡
+
+PlayerGameState_ (title id 0100CB5009A2C000)
+= PlayerGameState_（游戏 ID 0100CB5009A2C000）
+
+Drift
+= 漂移
+
+Strafe
+= 侧移
+
+Wall run
+= 墙跑
+
+Longest air time (s)
+= 最长滞空时间（秒）
+
+Skipped
+= 已跳过
+
+Best time (s)
+= 最佳时间（秒）
+
+# Samurai Jack: Battle Through Time (Switch)
+SaveData from the game's save data. Money, skill points, health and energy of the first save slot. Close the game first.
+= 游戏存档文件夹中的 SaveData。第一个存档栏的金钱、技能点、生命值和能量。请先关闭游戏。
+
+Game screen: money, skill points, health and energy of the first save slot
+= 游戏界面：第一个存档栏的金钱、技能点、生命值和能量
+
+SaveData (title id 01006C600E46E000)
+= SaveData（游戏 ID 01006C600E46E000）
+
+Bushido points
+= 武士道点数
+
+# Snake Pass (Switch)
+SnakeSave1 from the game's save data. Open and finished levels and Snake Vision. Close the game first.
+= 游戏存档文件夹中的 SnakeSave1。已开放和已完成的关卡，以及蛇之视野。请先关闭游戏。
+
+Game screen: open and finished levels and Snake Vision
+= 游戏界面：已开放和已完成的关卡，以及蛇之视野
+
+SnakeSave1 (title id 0100C0F0020E8000)
+= SnakeSave1（游戏 ID 0100C0F0020E8000）
+
+Snake Vision
+= 蛇之视野
+
+Level 9
+= 关卡 9
+
+Level 10
+= 关卡 10
+
+Level 11
+= 关卡 11
+
+Level 12
+= 关卡 12
+
+Level 13
+= 关卡 13
+
+Level 14
+= 关卡 14
+
+Level 15
+= 关卡 15
+
+Hummingbird assists
+= 蜂鸟协助次数
+
+# Super Monkey Ball Banana Blitz HD (Switch)
+user_param from the game's save data. Bananas, open worlds and medals. Close the game first.
+= 游戏存档文件夹中的 user_param。香蕉、已开放的世界和奖牌。请先关闭游戏。
+
+Game screen: bananas, open worlds and medals
+= 游戏界面：香蕉、已开放的世界和奖牌
+
+user_param (title id 0100B2A00E1E0000)
+= user_param（游戏 ID 0100B2A00E1E0000）
+
+Bananas
+= 香蕉
+
+Decathlons finished
+= 已完成的十项全能
+
+# Super Monkey Ball Banana Mania (Switch)
+user_param from the game's save data. The points spent in the Points Shop. Close the game first.
+= 游戏存档文件夹中的 user_param。在点数商店使用的点数。请先关闭游戏。
+
+Game screen: the points spent in the Points Shop
+= 游戏界面：在点数商店使用的点数
+
+user_param (title id 010001701248C000)
+= user_param（游戏 ID 010001701248C000）
+
+# Tony Hawk's Pro Skater 1 + 2 (Switch)
+AlcatrazSaveSlot from the game's save data. Skate shop money, career experience and every skater's stat points. Close the game first.
+= 游戏存档文件夹中的 AlcatrazSaveSlot。滑板店金钱、生涯经验和每位滑手的属性点。请先关闭游戏。
+
+Game screen: skate shop money, career experience and every skater's stat points
+= 游戏界面：滑板店金钱、生涯经验和每位滑手的属性点
+
+AlcatrazSaveSlot (title id 0100CC00102B4000)
+= AlcatrazSaveSlot（游戏 ID 0100CC00102B4000）
+
+Career experience
+= 生涯经验
+
+# Travis Strikes Again: No More Heroes (Switch)
+MainSaveSlot from the game's save data. Money, experience, level, Azteca stones and UE tokens. Close the game first.
+= 游戏存档文件夹中的 MainSaveSlot。金钱、经验、等级、Azteca 石和 UE 代币。请先关闭游戏。
+
+Game screen: money, experience, level, Azteca stones and UE tokens
+= 游戏界面：金钱、经验、等级、Azteca 石和 UE 代币
+
+MainSaveSlot (title id 010011600C946000)
+= MainSaveSlot（游戏 ID 010011600C946000）
+
+Azteca stones
+= Azteca 石
+
+UE tokens
+= UE 代币
+
+Death Balls
+= Death Balls
+
+Every stage finished
+= 所有关卡已完成
+
+Best arcade score
+= 街机最高分
+
+# Turnip Boy Commits Tax Evasion (Switch)
+save.tnp from the game's save data. Hearts and dungeon keys. Close the game first.
+= 游戏存档文件夹中的 save.tnp。心和地牢钥匙。请先关闭游戏。
+
+Game screen: hearts and dungeon keys
+= 游戏界面：心和地牢钥匙
+
+save.tnp (title id 01008DF012A7A000)
+= save.tnp（游戏 ID 01008DF012A7A000）
+
+Dungeon keys
+= 地牢钥匙
+
+# Urban Trial Playground (Switch)
+PlayerProgress from the game's save data. The money for bikes, parts and outfits. Close the game first.
+= 游戏存档文件夹中的 PlayerProgress。购买摩托车、零件和服装的金钱。请先关闭游戏。
+
+Game screen: the money for bikes, parts and outfits
+= 游戏界面：购买摩托车、零件和服装的金钱
+
+PlayerProgress (title id 01001B10068EC000)
+= PlayerProgress（游戏 ID 01001B10068EC000）
+
+# Who Wants to Be a Millionaire? (Switch)
+save from the game's save data. Neurons, right answers and your best online score. Close the game first.
+= 游戏存档文件夹中的 save。神经元、答对题数和最高在线分数。请先关闭游戏。
+
+Game screen: neurons, right answers and your best online score
+= 游戏界面：神经元、答对题数和最高在线分数
+
+save (title id 010027F0128EA000)
+= save（游戏 ID 010027F0128EA000）
+
+Neurons
+= 神经元
+
+Right answers
+= 答对题数
+
+Best online score
+= 最高在线分数
+
+# Yu-Gi-Oh! Rush Duel: Dawn of the Battle Royale!! (Switch)
+GeneralSaveData.json from the game's save data. Money, wins and duel points. Close the game first.
+= 游戏存档文件夹中的 GeneralSaveData.json。金钱、胜场和决斗点数。请先关闭游戏。
+
+Game screen: money, wins and duel points
+= 游戏界面：金钱、胜场和决斗点数
+
+GeneralSaveData.json (title id 0100261015BE2000)
+= GeneralSaveData.json（游戏 ID 0100261015BE2000）
+
+Duels
+= 决斗
+
+Local wins
+= 本地胜场
+
+Solo duels
+= 单人决斗
+
+# VVVVVV
+tsave.vvv from %USERPROFILE%\\Documents\\VVVVVV\\saves. Trinkets, deaths, flips and play time of the saved game. Close the game first.
+= %USERPROFILE%\\Documents\\VVVVVV\\saves 中的 tsave.vvv。存档中的小饰品、死亡次数、翻转次数和游戏时间。请先关闭游戏。
+
+Game screen: trinkets, deaths, flips and play time of the saved game
+= 游戏界面：存档中的小饰品、死亡次数、翻转次数和游戏时间
+
+Flips
+= 翻转次数
 
 The player has to keep one weapon in this save
 = 此存档中玩家必须保留一件武器

@@ -1,0 +1,22 @@
+name = "Terminator 2D: NO FATE"
+tab = "Story"
+accent = [190, 40, 40]
+kind = ".NET BinaryFormatter (StatsBlob)"
+markers = ["/storyContinues", "/bossRushModeUnlocked"]
+subtitle = '''Terminator_SaveStats.dat from %USERPROFILE%\AppData\LocalLow\Bitmap Bureau\Terminator 2D_ NO FATE. The modes you have opened, and the score and continues of your story run. Close the game first.'''
+tiles = [
+    ["Score", "/storyScore"],
+    ["Continues", "/storyContinues"],
+    ["Kills", "/totalKills"],
+    ["Games finished", "/gamesCompleted"],
+]
+
+[[sections]]
+title = "Unlocks"
+rows = [
+    ["Infinite", "/infiniteModeUnlocked"],
+    ["Boss Rush", "/bossRushModeUnlocked"],
+    ["Mother of the Future", "/motherOfTheFutureModeUnlocked"],
+    ["Ultra difficulty", "/ultraUnlocked"],
+    ["Cheats", "/cheatsUnlocked"],
+]

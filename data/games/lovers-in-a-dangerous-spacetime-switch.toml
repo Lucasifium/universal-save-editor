@@ -1,0 +1,29 @@
+name = "Lovers in a Dangerous Spacetime (Switch)"
+tab = "Ship"
+accent = [240, 80, 160]
+markers = ["/saveSlot1/globalData/totalNumberOfMacGuffinsAcquired"]
+subtitle = '''SaveData from the game's save data. Rescued friends, ship upgrades and the current run of the first save slot. Close the game first.'''
+tiles = [
+    ["Friends rescued", "/saveSlot1/globalData/totalNumberOfMacGuffinsAcquired"],
+    ["Ship health", "/saveSlot1/globalData/resumeData/campaignLevelLoadProperties/shipHealth"],
+    ["Current level", "/saveSlot1/globalData/resumeData/currentLevelNumber"],
+]
+
+[[sections]]
+title = "Upgrades"
+rows = [
+    ["Turrets", "/saveSlot1/globalData/selectedUpgrades/turrets"],
+    ["Shield", "/saveSlot1/globalData/selectedUpgrades/shield"],
+    ["Engine", "/saveSlot1/globalData/selectedUpgrades/engine"],
+    ["Yamato Cannon", "/saveSlot1/globalData/selectedUpgrades/yamato"],
+    ["Power gems", "/saveSlot1/globalData/selectedUpgrades/powerShip"],
+    ["Metal gems", "/saveSlot1/globalData/selectedUpgrades/metalShip"],
+    ["Beam gems", "/saveSlot1/globalData/selectedUpgrades/beamShip"],
+]
+
+[[sections]]
+title = "Current run"
+rows = [
+    ["Friends rescued in this galaxy", "/saveSlot1/globalData/resumeData/campaignLevelLoadProperties/numberOfMacGuffinsAcquiredInWorld"],
+    ["Enemies destroyed", "/saveSlot1/globalData/resumeData/campaignLevelLoadProperties/totalEnemiesDestroyed"],
+]

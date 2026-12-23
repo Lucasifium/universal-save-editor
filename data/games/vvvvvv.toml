@@ -1,0 +1,19 @@
+name = "VVVVVV"
+tab = "Captain"
+accent = [80, 200, 230]
+kind = "XML"
+markers = ["/Save/Data/worldmap", "/Save/Data/trinkets", "/Save/Data/deathcounts"]
+subtitle = '''tsave.vvv from %USERPROFILE%\Documents\VVVVVV\saves. Trinkets, deaths, flips and play time of the saved game. Close the game first.'''
+tiles = [
+    ["Trinkets", "/Save/Data/trinkets"],
+    ["Deaths", "/Save/Data/deathcounts"],
+    ["Flips", "/Save/Data/totalflips"],
+]
+
+[[sections]]
+title = "Play time"
+rows = [
+    ["Hours", "/Save/Data/hours"],
+    ["Minutes", "/Save/Data/minutes"],
+    ["Seconds", "/Save/Data/seconds"],
+]

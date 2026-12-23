@@ -1,0 +1,11 @@
+name = "Ghost Exile"
+tab = "Exorcist"
+accent = [110, 90, 160]
+kind = ".NET BinaryFormatter (Player+Data)"
+markers = ["/level", "/exp", "/money"]
+subtitle = '''ghostexile_player.data from Steam\userdata\<account>\1807080\remote. Money, level and experience. Close the game first.'''
+tiles = [
+    ["Money", "/money"],
+    ["Level", "/level"],
+    ["Experience", "/exp"],
+]

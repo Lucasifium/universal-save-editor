@@ -1,0 +1,10 @@
+name = "Who Wants to Be a Millionaire? (Switch)"
+tab = "Contestant"
+accent = [90, 60, 190]
+markers = ["/mNeurons", "/mRightAnswersCount"]
+subtitle = '''save from the game's save data. Neurons, right answers and your best online score. Close the game first.'''
+tiles = [
+    ["Neurons", "/mNeurons"],
+    ["Right answers", "/mRightAnswersCount"],
+    ["Best online score", "/mOnlineHighScore"],
+]

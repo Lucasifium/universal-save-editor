@@ -17,6 +17,18 @@
 - It Takes Two saves no longer open as Split Fiction.
 - Dark Souls III: the two flasks keep at least one use between them, and an Elden Ring spell can't be memorised twice.
 - Unnamed items in Skyrim and Fallout 4 no longer accept a count of 0, which could not be saved.
+- New screens for 24 PC games, among them Untitled Goose Game, Hellblade: Senua's Sacrifice, Ratchet & Clank: Rift Apart, Escape the Backrooms, BONEWORKS, Reigns, Goat Simulator: Remastered and VVVVVV.
+- New screens for 32 Switch games, among them Cadence of Hyrule, No More Heroes 3, Tony Hawk's Pro Skater 1 + 2, Cat Quest and Advance Wars 1+2: Re-Boot Camp.
+- Batman: Arkham Knight: tick off Riddler Trophies, riddles, breakable objects and bomb rioters.
+- Crimson Desert: change your resources, inventory, storage and gear refinement, with a Max crafting materials button.
+- Devil May Cry 3 on PC: red orbs, health, items and styles, for the HD Collection and the 2006 release.
+- Digimon Story: Time Stranger: change yen, Anomaly Points and items, and the talent, bond and personality of your Digimon.
+- Fallout Tactics: heal and train your squad, set S.P.E.C.I.A.L. and change what they carry.
+- Neverwinter Nights 2: character files show their skills with the right names.
+- Skul: The Hero Slayer (Switch): Dark Quartz and rescued characters.
+- The Thing: Remastered: ammunition for every weapon.
+- Workers & Resources: Soviet Republic: change your rubles and dollars.
+- Geometry Dash: unlock icons.
 - Switch saves now open on their game screens for A Hat in Time, Bayonetta, FEZ, Gear.Club Unlimited 2, Inscryption, Minecraft Dungeons, Monster Sanctuary, Moonlighter, Ori and the Blind Forest, Phoenix Wright: Ace Attorney Trilogy, Rogue Legacy, Salt and Sanctuary and The Messenger.
 - Digimon Story Cyber Sleuth: Complete Edition: new screen for yen, party memory, the party's ABI, CAM and personality, and the items, in both stories. PC and Switch saves open.
 - Goat Simulator 3: new screen for karma tokens and the gear your goat owns. The save's encryption is handled.

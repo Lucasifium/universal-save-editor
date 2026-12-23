@@ -1,0 +1,19 @@
+name = "Miraculous: Rise of the Sphinx (Switch)"
+tab = "Heroes"
+accent = [220, 50, 60]
+kind = ".NET BinaryFormatter (PlatformSaveGameData)"
+markers = ["/macaroon", "/stats/m_CharacterStats"]
+subtitle = '''gamedata.bin from the game's save data. Money, macaroons and the upgrades of Ladybug and Cat Noir. Close the game first.'''
+tiles = [
+    ["Money", "/currency"],
+    ["Macaroons", "/macaroon"],
+]
+
+[[tables]]
+title = "Upgrades"
+path = "/stats/m_CharacterStats"
+cols = [["Health", "/m_HealthPointsLevel"], ["Energy", "/m_EnergyLevel"], ["Damage", "/m_BaseDamageLevel"], ["Focus", "/m_FocusLevel"], ["Combos", "/m_ComboMovesLevel"], ["First skill", "/m_S1SkillLevel"], ["Second skill", "/m_S2SkillLevel"]]
+names = [
+    ["#1", "Ladybug"],
+    ["#2", "Cat Noir"],
+]

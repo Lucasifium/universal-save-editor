@@ -514,6 +514,14 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [OpenTESArena and tes-arena-rs (The Elder Scrolls: Arena save layout and masking)](https://github.com/afritz1/OpenTESArena) | OpenTESArena developers; [Belphegor](https://github.com/7ucina/tes-arena-rs) | MIT |
 | [1oom (Master of Orion save layout, read as facts; no code ported)](https://github.com/1oom-fork/1oom) | 1oom contributors | GPL-2.0, so facts only, credited |
 | [Darklands (save layout, read as facts; no code ported)](https://github.com/vvendigo/Darklands) | Wendigo | facts only, credited |
+| [timestranger-nx (Digimon Story: Time Stranger save encryption, layout, and item and Digimon names)](https://github.com/cbreezy210/timestranger-nx) and [digimon-story-time-stranger-save-converter (the key of the PC save)](https://github.com/tiago-err/digimon-story-time-stranger-save-converter) | cbreezy210, Tyo | MIT |
+| [crimson-desert-save-editor (Crimson Desert save container and record layout, ported)](https://github.com/geonuz/crimson-desert-save-editor) and [crimsonatomtic (item stack sizes)](https://github.com/bbfox0703/crimsonatomtic) | geonuz, RicePaddySoftware, bbfox0703 | MIT and MPL-2.0 |
+| [fot-save-edit (Fallout Tactics save container and entity layout, ported)](https://github.com/mykola2312/fot-save-edit) | mykola2312 | GPL-3.0 |
+| [srsge (where the money and date of a Workers & Resources: Soviet Republic save are; facts only, no code)](https://github.com/henkman/srsge) | henkman | facts only |
+| [batman-arkham-knight-save-editor (Batman: Arkham Knight save layout and its Riddler collectibles, ported)](https://github.com/chocovanis/batman-arkham-knight-save-editor) | chocovanis | GPL-3.0 |
+| [dmc3-save-converter (where the PC versions of Devil May Cry 3 keep what the PlayStation 2 save holds)](https://github.com/xaM9I4uk/dmc3-save-converter) | xaM9I4uk | MIT |
+| [GDSaveEditor (how many icons of each kind Geometry Dash has)](https://github.com/hunggisagoner/GDSaveEditor) | Hung | MIT |
+| [xoreos (Neverwinter Nights 2 skill numbers; facts only, no code)](https://github.com/xoreos/xoreos) | xoreos team | GPL-3.0 |
 
 Copyright notices of the projects above whose code or tables were used:
 
@@ -653,6 +661,12 @@ Copyright notices of the projects above whose code or tables were used:
 - OpenTESArena (The Elder Scrolls: Arena save layout): Copyright (c) 2016-2026 The OpenTESArena Developers. Licensed under MIT.
 - tes-arena-rs (The Elder Scrolls: Arena item records): Copyright (c) 2026 Belphegor. Licensed under MIT.
 - noxcrypt (Nox file encryption key): Copyright (c) 2021 OpenNox. Licensed under MIT.
+- timestranger-nx (Digimon Story: Time Stranger save layout and names): Copyright (c) 2026 cbreezy210. Licensed under MIT.
+- digimon-story-time-stranger-save-converter: Copyright (c) 2026 Tyo. Licensed under MIT.
+- crimsonatomtic (Crimson Desert item stack sizes): Copyright (c) 2026 bbfox0703. Licensed under MIT.
+- crimson-desert-save-editor (Crimson Desert save layout): Copyright (c) 2026 geonuz, licensed under MIT; its save container and layout files Copyright 2026 RicePaddySoftware, licensed under MPL-2.0 (https://mozilla.org/MPL/2.0/).
+- dmc3-save-converter (Devil May Cry 3 save layouts): Copyright (c) 2026 John Doe. Licensed under MIT.
+- GDSaveEditor (Geometry Dash icon counts): Copyright (c) 2026 Hung. Licensed under MIT.
 
 The MIT, Apache-2.0 and zlib licence texts are included below with the crates that use them.
 

@@ -1,0 +1,29 @@
+name = "Clustertruck (Switch)"
+tab = "Levels"
+accent = [240, 140, 50]
+markers = ["/_intDict/0/key", "/_floatDict/0/key", "/_stringDict/0/key"]
+subtitle = '''Progress from the game's save data. Ability points, open levels and the abilities you have bought. Close the game first.'''
+tiles = [
+    ["Points", "/_floatDict/=points/value"],
+    ["Levels finished", "/_intDict/=completed/value"],
+    ["Current level", "/_intDict/=currentLevel/value"],
+]
+
+[[sections]]
+title = "Holiday levels finished"
+rows = [
+    ["Halloween", "/_intDict/=completedHalloween/value"],
+    ["Christmas", "/_intDict/=completedChristmas/value"],
+]
+
+[[sections]]
+title = "Abilities"
+rows = [
+    ["Double jump", "/_intDict/=Double jump/value"],
+    ["Air dash", "/_intDict/=air dash/value"],
+    ["Jetpack", "/_intDict/=jetpack/value"],
+    ["Grappling hook", "/_intDict/=Grappling hook/value"],
+    ["Time slow", "/_intDict/=Time slow/value"],
+    ["Epic mode", "/_intDict/=Epic mode/value"],
+    ["Trucksolute zero", "/_intDict/=trucksolute zero/value"],
+]

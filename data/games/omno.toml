@@ -1,0 +1,17 @@
+name = "Omno"
+tab = "Journey"
+accent = [90, 190, 170]
+kind = "Unreal Engine save (OmnoSaveGameObj_C)"
+markers = ["/SAVESkillLevel", "/SAVEAnimalsDiscovered", "/SAVEUnlockedChapters"]
+subtitle = '''Slot1.sav from %LOCALAPPDATA%\Omno\Saved\SaveGames. Powers, energy, open chapters and the creatures you have found. Close the game first.'''
+tiles = [
+    ["Skill level", "/SAVESkillLevel"],
+    ["Energy gathered", "/SAVENuggetsGathered"],
+    ["Open chapters", "/SAVEUnlockedChapters"],
+]
+
+[[tables]]
+title = "Creatures"
+path = "/SAVEAnimalsDiscovered"
+name = ["/GameName_34_7A46902B451424AFD8906EB6526070D4"]
+cols = [["Found", "/Found_10_A009D93840C9FA951F01179EA515C865"]]

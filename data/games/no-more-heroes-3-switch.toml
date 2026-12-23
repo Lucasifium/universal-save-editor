@@ -1,0 +1,56 @@
+name = "No More Heroes 3 (Switch)"
+tab = "Travis"
+accent = [230, 50, 90]
+kind = "Unreal Engine save (JCTSaveGame)"
+markers = ["/GameDataArray/0/WESN", "/GameDataArray/0/SkillWESNHealth"]
+subtitle = '''JCTSaveSlot from the game's save data. Money, WESN, skill levels, sushi and story unlocks. Close the game first.'''
+tiles = [
+    ["Money", "/GameDataArray/0/Money"],
+    ["WESN", "/GameDataArray/0/WESN"],
+    ["Ranking", "/GameDataArray/0/Ranking"],
+    ["Playthrough", "/GameDataArray/0/PlayingAroundNum"],
+]
+
+[[sections]]
+title = "Skill levels"
+rows = [
+    ["Health", "/GameDataArray/0/SkillLevelHealth"],
+    ["Battery", "/GameDataArray/0/SkillLevelBattery"],
+    ["Power", "/GameDataArray/0/SkillLevelPower"],
+    ["Death Glove", "/GameDataArray/0/SkillLevelDeathGlove"],
+]
+
+[[sections]]
+title = "Death Glove skills"
+rows = [
+    ["Death Kick", "/GameDataArray/0/LearnSkillWarp"],
+    ["Death Force", "/GameDataArray/0/LearnSkillForce"],
+    ["Death Slow", "/GameDataArray/0/LearnSkillSlow"],
+    ["Death Rain", "/GameDataArray/0/LearnSkillRain"],
+]
+
+[[sections]]
+title = "Sushi"
+rows = [
+    ["Tuna", "/GameDataArray/0/SushiNumMaguro"],
+    ["Cucumber roll", "/GameDataArray/0/SushiNumKappa"],
+    ["Egg", "/GameDataArray/0/SushiNumTamago"],
+    ["Salmon roe", "/GameDataArray/0/SushiNumIkura"],
+    ["Shrimp", "/GameDataArray/0/SushiNumEbi"],
+    ["Thick roll", "/GameDataArray/0/SushiNumFutomaki"],
+]
+
+[[sections]]
+title = "Finished"
+rows = [
+    ["Main story", "/GameDataArray/0/IsMainStoryClear"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Enemies defeated", "/GameDataArray/0/TotalCountDefeatEnemy"],
+    ["Deaths", "/GameDataArray/0/TotalCountDeath"],
+    ["Money earned", "/GameDataArray/0/TotalMoney"],
+    ["WESN earned", "/GameDataArray/0/TotalWESN"],
+]

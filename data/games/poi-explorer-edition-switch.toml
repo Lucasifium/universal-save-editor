@@ -1,0 +1,33 @@
+name = "Poi: Explorer Edition (Switch)"
+tab = "Explorer"
+accent = [80, 180, 150]
+kind = ".NET BinaryFormatter (SwitchSaveData)"
+markers = ["/PlayerData/0/Flags", "/GenericData/NewGamePlusUnlocked"]
+subtitle = '''poi_save from the game's save data. Coins, tools and totals of all three save slots. Close the game first.'''
+
+[[sections]]
+title = "New Game Plus"
+rows = [
+    ["Unlocked", "/GenericData/NewGamePlusUnlocked"],
+    ["Finished", "/GenericData/NewGamePlusComplete"],
+]
+
+[[sections]]
+title = "Tools in slot 1"
+rows = [
+    ["Compass", "/PlayerData/0/Flags/=ItemUnlocked_Compass/value"],
+    ["Wallet", "/PlayerData/0/Flags/=ItemUnlocked_Wallet/value"],
+    ["Shovel", "/PlayerData/0/Flags/=ItemUnlocked_Shovel/value"],
+    ["Heart", "/PlayerData/0/Flags/=ItemUnlocked_Heart/value"],
+    ["Magnet", "/PlayerData/0/Flags/=ItemUnlocked_Magnet/value"],
+    ["Camera", "/PlayerData/0/Flags/=ItemUnlocked_Camera/value"],
+    ["Telescope", "/PlayerData/0/Flags/=ItemUnlocked_Telescope/value"],
+]
+
+[[tables]]
+title = "Save slots"
+path = "/PlayerData"
+cols = [["Coins", "/Flags/=Coins/value"], ["Coins collected", "/Stats/TotalCoinsCollected"], ["Deaths", "/Stats/TotalDeaths"], ["Jumps", "/Stats/TotalJumps"]]
+names = [
+    ["#", "Slot {0}"],
+]

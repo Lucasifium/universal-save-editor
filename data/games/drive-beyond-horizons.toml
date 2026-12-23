@@ -1,0 +1,24 @@
+name = "Drive Beyond Horizons"
+tab = "Rules"
+accent = [200, 140, 70]
+kind = "Unreal Engine save (DBHSaveGame)"
+markers = ["/SaveGameMetadata/ScenarioClass", "/SaveGameMetadata/DifficultySaveGameStruct/RustRate"]
+subtitle = '''AUTOSAVE_*.sav from %LOCALAPPDATA%\DriveBeyondHorizons\Saved\SaveGames. The rules of the run: loot, zombies, rust, wear and damage. Close the game first.'''
+tiles = [
+    ["Distance driven", "/SaveGameMetadata/Distance"],
+    ["Play time (s)", "/SaveGameMetadata/MyInfo/Playtime"],
+]
+
+[[sections]]
+title = "Rules"
+rows = [
+    ["Item spawn chance", "/SaveGameMetadata/DifficultySaveGameStruct/ItemSpawnProbability"],
+    ["More zombies with distance", "/SaveGameMetadata/DifficultySaveGameStruct/ZombieSpawnIncreaseWithDistance"],
+    ["Rust rate", "/SaveGameMetadata/DifficultySaveGameStruct/RustRate"],
+    ["Tyre wear", "/SaveGameMetadata/DifficultySaveGameStruct/WheelConsumption"],
+    ["Battery use", "/SaveGameMetadata/DifficultySaveGameStruct/BatteryConsumption"],
+    ["Explosion damage", "/SaveGameMetadata/DifficultySaveGameStruct/ExplosionDamage"],
+    ["Fluid randomness", "/SaveGameMetadata/DifficultySaveGameStruct/FluidRandomness"],
+    ["Cargo weight affects the car", "/SaveGameMetadata/DifficultySaveGameStruct/WeightImpactCar"],
+    ["Cars can knock you down", "/SaveGameMetadata/DifficultySaveGameStruct/CarCanRagdollPlayer"],
+]

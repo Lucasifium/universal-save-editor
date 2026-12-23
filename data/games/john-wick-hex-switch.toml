@@ -1,0 +1,20 @@
+name = "John Wick Hex (Switch)"
+tab = "John"
+accent = [150, 80, 200]
+kind = ".NET BinaryFormatter (MetagameData)"
+markers = ["/Loadout/CurrentHealth", "/SpentCoins", "/CurrentNodeIndex"]
+subtitle = '''metagame.sav from the game's save data. Coins, health, focus and ammunition. Close the game first.'''
+tiles = [
+    ["Coins", "/Coins"],
+    ["Coins spent", "/SpentCoins"],
+    ["Health", "/Loadout/CurrentHealth"],
+    ["Focus", "/Loadout/CurrentFocus"],
+]
+
+[[sections]]
+title = "Supplies"
+rows = [
+    ["Bandages", "/Loadout/HealthResources"],
+    ["Ammunition loaded", "/Loadout/Weapon/Ammo"],
+    ["Magazines", "/Loadout/Weapon/Clips"],
+]

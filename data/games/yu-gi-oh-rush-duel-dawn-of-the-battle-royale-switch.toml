@@ -1,0 +1,17 @@
+name = "Yu-Gi-Oh! Rush Duel: Dawn of the Battle Royale!! (Switch)"
+tab = "Duelist"
+accent = [230, 60, 50]
+markers = ["/user_data/game_money", "/card_data/card_params"]
+subtitle = '''GeneralSaveData.json from the game's save data. Money, wins and duel points. Close the game first.'''
+tiles = [
+    ["Money", "/user_data/game_money"],
+    ["Duel points", "/user_data/player_data/online_duel_point"],
+]
+
+[[sections]]
+title = "Duels"
+rows = [
+    ["Local wins", "/user_data/player_data/local_battle_win"],
+    ["Online wins", "/user_data/player_data/online_battle_win"],
+    ["Solo duels", "/user_data/solo_plays"],
+]

@@ -196,6 +196,12 @@ pub mod tld;
 pub mod forager;
 pub mod nfsmw;
 pub mod nfsmw_names;
+pub mod crimson_desert;
+pub mod digimon_ts;
+pub mod fallout_tactics;
+pub mod soviet_republic;
+pub mod the_thing;
+pub mod arkham_knight;
 pub mod sr2;
 pub mod tentons;
 pub mod tropico5;
@@ -1476,6 +1482,24 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         return Some(t);
     }
     if let Some(t) = pillars2::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = digimon_ts::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = fallout_tactics::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = the_thing::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = arkham_knight::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = soviet_republic::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = crimson_desert::parse(d) {
         return Some(t);
     }
     if let Some(t) = sr2::parse(d) {

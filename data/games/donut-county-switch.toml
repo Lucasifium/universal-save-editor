@@ -1,0 +1,28 @@
+name = "Donut County (Switch)"
+tab = "Story"
+accent = [240, 170, 110]
+kind = "XML"
+markers = ["/game_data/current_delivery_index", "/game_data/trashopedia_index"]
+subtitle = '''savegame from the game's save data. Your place in the story, the Trashopedia and the finished tasks. Close the game first.'''
+tiles = [
+    ["Current chapter", "/game_data/current_delivery_index"],
+    ["Trashopedia entries", "/game_data/trashopedia_index"],
+]
+
+[[sections]]
+title = "Finished"
+rows = [
+    ["Story", "/game_data/game_complete"],
+    ["Hot air balloon released", "/game_data/RELEASE_HOT_AIR_BALLOON"],
+    ["Donut shop destroyed", "/game_data/DESTROY_DONUT_SHOP"],
+    ["Raccoon Lagoon destroyed", "/game_data/DESTROY_RACCOON_LAGOON"],
+    ["HQ hacked", "/game_data/HACK_HQ"],
+    ["Boss fight won", "/game_data/WIN_BOSS_FIGHT"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Quacks", "/game_data/QUACK_100_TIMES"],
+    ["Eggs broken", "/game_data/BREAK_EGGS"],
+]

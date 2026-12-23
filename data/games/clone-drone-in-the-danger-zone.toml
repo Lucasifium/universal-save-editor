@@ -1,0 +1,14 @@
+name = "Clone Drone in the Danger Zone"
+tab = "Challenges"
+accent = [90, 170, 230]
+markers = ["/BowOnlyChallenge/HasBeatenChallenge"]
+subtitle = '''ChallengeData.json from %USERPROFILE%\AppData\LocalLow\Doborog\Clone Drone in the Danger Zone. Which challenges are beaten. Close the game first.'''
+
+[[tables]]
+title = "Challenges"
+path = ""
+name = ["/ChallengeID"]
+cols = [["Beaten", "/HasBeatenChallenge"]]
+names = [
+    ["*", "words"],
+]

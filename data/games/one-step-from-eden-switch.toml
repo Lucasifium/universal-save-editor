@@ -1,0 +1,39 @@
+name = "One Step From Eden (Switch)"
+tab = "Heroes"
+accent = [120, 110, 220]
+kind = ".NET BinaryFormatter (Hashtable)"
+markers = ["/^Keys=HellPassNum/Values", "/^Keys=UnlockLevel/Values"]
+subtitle = '''SaveData from the game's save data. Unlock level, hell passes and the heroes and kits you can pick. Close the game first.'''
+tiles = [
+    ["Unlock level", "/^Keys=UnlockLevel/Values"],
+    ["Unlock experience", "/^Keys=UnlockExp/Values"],
+    ["Hell passes open", "/^Keys=UnlockedHellPassNum/Values"],
+    ["Hell pass picked", "/^Keys=HellPassNum/Values"],
+]
+
+[[sections]]
+title = "Heroes"
+rows = [
+    ["Saffron", "/^Keys=Saffron/Values"],
+    ["Violette", "/^Keys=Violette/Values"],
+    ["Reva", "/^Keys=Reva/Values"],
+    ["Terra", "/^Keys=Terra/Values"],
+    ["Gunner", "/^Keys=Gunner/Values"],
+    ["Selicy", "/^Keys=Selicy/Values"],
+    ["Hazel", "/^Keys=Hazel/Values"],
+    ["Shiso", "/^Keys=Shiso/Values"],
+    ["Shopkeeper", "/^Keys=Shopkeeper/Values"],
+]
+
+[[sections]]
+title = "Second kits"
+rows = [
+    ["Saffron", "/^Keys=SaffronAlt/Values"],
+    ["Violette", "/^Keys=VioletteAlt/Values"],
+    ["Reva", "/^Keys=RevaAlt/Values"],
+    ["Terra", "/^Keys=TerraAlt/Values"],
+    ["Gunner", "/^Keys=GunnerAlt/Values"],
+    ["Selicy", "/^Keys=SelicyAlt/Values"],
+    ["Hazel", "/^Keys=HazelAlt/Values"],
+    ["Shiso", "/^Keys=ShisoAlt/Values"],
+]

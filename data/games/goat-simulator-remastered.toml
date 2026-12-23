@@ -1,0 +1,107 @@
+name = "Goat Simulator: Remastered"
+tab = "Goat"
+accent = [150, 190, 80]
+kind = "Unreal Engine save (GGFirebaseReplacementPersistentData)"
+markers = ["/mQuestInfo", "/mSecretsFound", "/mHeist/money"]
+subtitle = '''GGFirebaseReplacementPersistentData.sav from steamapps\common\GSR\Goatsim_UE4\Saved\SaveGames. Payday money, the add-ons and every quest with its progress. Close the game first.'''
+tiles = [
+    ["Payday money", "/mHeist/money"],
+]
+
+[[sections]]
+title = "Add-ons"
+rows = [
+    ["Payday", "/bHeist"],
+    ["Goat MMO", "/bMMO"],
+    ["Waste of Space", "/bSpace"],
+    ["GoatZ", "/bZombie"],
+]
+
+[[tables]]
+title = "Quests"
+path = "/mQuestInfo"
+cols = [["Completed", "/IsCompleted"], ["Progress", "/Progress"]]
+names = [
+    ["QI_AirtimeHard", "Airtime (hard)"],
+    ["QI_AirheightHard", "Airheight (hard)"],
+    ["QI_AirtimeNormal", "Airtime (normal)"],
+    ["QI_AirtimeEasy", "Airtime (easy)"],
+    ["QI_AirheightNormal", "Airheight (normal)"],
+    ["QI_AirheightEasy", "Airheight (easy)"],
+    ["QI_KnockDistanceEasy", "Knock Distance (easy)"],
+    ["QI_TotalScoreEasy", "Total Score (easy)"],
+    ["QI_TotalScoreNormal", "Total Score (normal)"],
+    ["QI_TotalScoreHard", "Total Score (hard)"],
+    ["QI_BiggestComboEasy", "Biggest Combo (easy)"],
+    ["QI_ManualPointsEasy", "Manual Points (easy)"],
+    ["QI_BiggestComboNormal", "Biggest Combo (normal)"],
+    ["QI_ManualPointsNormal", "Manual Points (normal)"],
+    ["QI_BiggestComboHard", "Biggest Combo (hard)"],
+    ["QI_ManualPointsHard", "Manual Points (hard)"],
+    ["QI_ManualCombo", "Manual Combo"],
+    ["QI_KnockDistanceNormal", "Knock Distance (normal)"],
+    ["QI_Baa", "Baa"],
+    ["QI_WallRunEasy", "Wall Run (easy)"],
+    ["QI_WallRunNormal", "Wall Run (normal)"],
+    ["QI_WallRunHard", "Wall Run (hard)"],
+    ["QI_JumpObstacle", "Jump Obstacle"],
+    ["QI_ScareHumans", "Scare Humans"],
+    ["QI_Ritual", "Ritual"],
+    ["QI_GoatCastle", "Goat Castle"],
+    ["QI_RideBike", "Ride Bike"],
+    ["QI_GoatBreadLevel1", "Goat Bread Level 1"],
+    ["QI_BreadSacrifice", "Bread Sacrifice"],
+    ["QI_FlippingEasy", "Flipping (easy)"],
+    ["QI_GoatHenge", "Goat Henge"],
+    ["QI_KnockDistanceHard", "Knock Distance (hard)"],
+    ["QI_BlowUpGasStation", "Blow Up Gas Station"],
+    ["QI_HitByCar", "Hit by Car"],
+    ["QI_Collectible", "Collectible"],
+    ["QI_RepulsiveGoat", "Repulsive Goat"],
+    ["QI_GoatRider", "Goat Rider"],
+    ["QI_Mushrooms", "Mushrooms"],
+    ["QI_DeadGoa7", "deadgoa7"],
+    ["QI_GoatBreadLevel2", "Goat Bread Level 2"],
+    ["QI_Collectible2", "Collectible 2"],
+    ["QI_TheCamper", "The Camper"],
+    ["QI_ReleaseBuck", "Release Buck"],
+    ["QI_ArtClass", "Art Class"],
+    ["QI_RockNRoll", "Rock 'n' Roll"],
+    ["QI_ScoreWithCheerleader", "Score with Cheerleader"],
+    ["QI_PromQueen", "Prom Queen"],
+    ["QI_LibraryCard", "Library Card"],
+    ["QI_ShallNotBeGoat", "Shall Not Be Goat"],
+    ["QI_Statue", "Statue"],
+    ["QI_Lockers", "Lockers"],
+    ["QI_CartHelper", "Cart Helper"],
+    ["QI_Ant", "Ant"],
+    ["QI_OldGoat", "Old Goat"],
+    ["QI_Apple", "Apple"],
+    ["QI_I HateBears", "I Hate Bears"],
+    ["QI_Portal", "Portal"],
+    ["QI_Mermaid", "Mermaid"],
+    ["QI_HeistSwitchGoat", "Payday: Switch Goat"],
+    ["QI_HeistGearUp", "Payday: Gear Up"],
+    ["QI_HeistBaaaMachine", "Payday: Baaa Machine"],
+    ["QI_HeistPoliceSign", "Payday: Police Sign"],
+    ["QI_HeistDriveInHeist", "Payday: Drive-In Heist"],
+    ["QI_HeistBurger", "Payday: Burger"],
+    ["QI_HeistCat", "Payday: Cat"],
+    ["QI_HeistSavePilgor", "Payday: Save Pilgor"],
+    ["QI_HeistWhenPigsFly", "Payday: When Pigs Fly"],
+    ["QI_HeistDrillForCheese", "Payday: Drill for Cheese"],
+    ["QI_HeistExplodingCake", "Payday: Exploding Cake"],
+    ["QI_ActivateSurvivalMode", "Activate Survival Mode"],
+    ["QI_GoatSimSim", "Goat Sim Sim"],
+    ["QI_RichDude", "Rich Dude"],
+    ["QI_CraftyGoatEasy", "Crafty Goat (easy)"],
+    ["QI_CraftyGoatNormal", "Crafty Goat (normal)"],
+    ["QI_CraftyGoatHard", "Crafty Goat (hard)"],
+    ["QI_GoldFarmers", "Gold Farmers"],
+    ["QI_Inventory", "Inventory"],
+    ["QI_Stocken", "Stocken"],
+    ["QI_TheSound", "The Sound"],
+    ["QI_JustAroundTheCorner", "Just Around the Corner"],
+    ["QI_Intro", "Intro"],
+    ["QI_HeistSanctum3", "Payday: Sanctum 3"],
+]

@@ -1,0 +1,37 @@
+name = "Fallout Tactics: Brotherhood of Steel"
+tab = "Squad"
+accent = [150, 130, 70]
+kind = "Fallout Tactics save"
+markers = ["/Squad"]
+subtitle = '''Campaign saves (.sav). The squad where the game was saved: health, experience, skill points, perks to take, S.P.E.C.I.A.L. and the things each one carries. Close the game first.'''
+tiles = [
+]
+
+[[tables]]
+title = "Squad"
+path = "/Squad"
+cols = [
+    ["Rank", "/Rank"],
+    ["Health", "/Health"],
+    ["Experience", "/Experience"],
+    ["Skill points", "/Skill points"],
+    ["Perks to take", "/Perks to take"],
+]
+
+[[tables]]
+title = "S.P.E.C.I.A.L."
+path = "/Squad"
+cols = [
+    ["Strength", "/Strength"],
+    ["Perception", "/Perception"],
+    ["Endurance", "/Endurance"],
+    ["Charisma", "/Charisma"],
+    ["Intelligence", "/Intelligence"],
+    ["Agility", "/Agility"],
+    ["Luck", "/Luck"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
