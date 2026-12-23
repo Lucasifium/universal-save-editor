@@ -426,7 +426,7 @@ pub const SPT: Spec = Spec {
     accent: (200, 170, 70),
     kind: None,
     markers: &["/characters/pmc/Info/Level", "/characters/pmc/Inventory/items"],
-    subtitle: tx("An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health and the stacks of roubles, dollars and euros in your stash."),
+    subtitle: tx("An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health, hideout and the stacks of roubles, dollars and euros in your stash."),
     tiles: &[(tx("Level"), "/characters/pmc/Info/Level"), (tx("Experience"), "/characters/pmc/Info/Experience")],
     sections: &[
     Section { title: tx("Character"), rows: &[

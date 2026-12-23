@@ -171,7 +171,7 @@ fn emit(cx: &mut Ctx, nodes: &[(String, Node)], ptr: &str, chain: &mut Vec<Strin
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.starts_with(b"PLAYER = {") && d[..d.len().min(2000)].windows(5).any(|w| w == b"MOB =")
+    d.starts_with(b"PLAYER = {") && crate::fmt::find_bytes(&d[..d.len().min(2000)], b"MOB =").is_some()
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {

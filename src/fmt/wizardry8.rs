@@ -76,7 +76,7 @@ const SPELL_NAMES: [(&str, usize, usize); 119] = [
 ];
 
 fn item_name(id: usize) -> Option<&'static str> {
-    include_str!("data/wizardry8_items.txt").lines().nth(id)
+    crate::packed_text!("fmt/data/wizardry8_items.txt").lines().nth(id)
 }
 
 fn int(d: &[u8], at: usize) -> i32 {

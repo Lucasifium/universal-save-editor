@@ -38,7 +38,7 @@ fn items() -> &'static [Item] {
             let mut f = l.split('\t');
             Some(Item { id: f.next()?.parse().ok()?, stack: f.next()?.parse().ok()?, since: *f.next()?.as_bytes().first()?, material: f.next()? == "m", name: f.next()? })
         };
-        include_str!("data/dyson_sphere_items.tsv").lines().filter_map(row).collect()
+        crate::packed_text!("fmt/data/dyson_sphere_items.tsv").lines().filter_map(row).collect()
     })
 }
 

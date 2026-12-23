@@ -8,7 +8,7 @@
 use super::{List, Max, Section, Shape, Spec, Table};
 use serde::{Deserialize, Serialize};
 
-include!(concat!(env!("OUT_DIR"), "/game_definitions.rs"));
+use crate::packed_text::game_definitions;
 
 #[derive(Serialize, Deserialize, Debug, PartialEq, Default)]
 #[serde(deny_unknown_fields)]
@@ -337,8 +337,7 @@ impl Def {
 /// The games described in data files, in file-name order. A file that fails to parse is left
 /// out (and named on stderr); `every_definition_parses` keeps that from shipping.
 pub fn load() -> Vec<Spec> {
-    GAME_DEFINITIONS
-        .iter()
+    game_definitions()
         .filter_map(|(file, text)| match Def::parse(text) {
             Ok(d) => Some(d.into_spec()),
             Err(e) => {
@@ -356,7 +355,7 @@ mod tests {
 
     #[test]
     fn every_definition_parses() {
-        for (file, text) in GAME_DEFINITIONS {
+        for (file, text) in game_definitions() {
             if let Err(e) = Def::parse(text) {
                 panic!("data/games/{file}: {e}");
             }
@@ -365,8 +364,8 @@ mod tests {
 
     #[test]
     fn every_definition_is_in_use_and_has_its_own_name() {
-        assert!(GAME_DEFINITIONS.len() >= 13, "data/games is missing from the build");
-        assert_eq!(load().len(), GAME_DEFINITIONS.len());
+        assert!(game_definitions().count() >= 13, "data/games is missing from the build");
+        assert_eq!(load().len(), game_definitions().count());
         let data: HashSet<&str> = load().iter().map(|s| s.name).collect();
         for d in &data {
             assert_eq!(super::super::all().iter().filter(|s| s.name == *d).count(), 1, "another screen is also called \"{d}\"");

@@ -77,7 +77,7 @@ pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
         chunk(d, &mut at, &mut text)?;
         ends.push((at, text.len()));
     }
-    let homeworld = matches!(text.trim_ascii_start().first(), Some(b'[' | b'{')) && text[..text.len().min(400)].windows(8).any(|w| w == b"SaveLoad");
+    let homeworld = matches!(text.trim_ascii_start().first(), Some(b'[' | b'{')) && crate::fmt::find_bytes(&text[..text.len().min(400)], b"SaveLoad").is_some();
     if !homeworld && !super::rise_of_industry::looks(&text) {
         return None;
     }

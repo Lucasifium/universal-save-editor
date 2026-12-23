@@ -27,7 +27,7 @@ fn string(d: &[u8], o: usize) -> Option<(String, usize)> {
 
 pub fn looks(d: &[u8]) -> bool {
     let head = &d[..d.len().min(4096)];
-    head.windows(4).any(|w| w == b"SGDd") && head.windows(10).any(|w| w == b"Savegame::")
+    crate::fmt::find_bytes(head, b"SGDd").is_some() && crate::fmt::find_bytes(head, b"Savegame::").is_some()
 }
 
 enum Val {
@@ -78,7 +78,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut used: std::collections::HashSet<(String, String)> = std::collections::HashSet::new();
     let mut objects = 0;
     let mut p = 0;
-    while let Some(i) = d[p..].windows(3).position(|w| w == b"SGD").map(|i| i + p) {
+    while let Some(i) = crate::fmt::find_bytes(&d[p..], b"SGD").map(|i| i + p) {
         p = i + 4;
         let tag = d.get(i + 3).copied();
         let (Some(size), Some(body)) = (u32_at(d, i + 8), Some(i + 12)) else { continue };

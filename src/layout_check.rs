@@ -597,7 +597,6 @@ fn sweep(only: Option<&str>) {
 
 fn sweep_in(lang: &str, only: Option<&str>) {
     let lang = lang.to_string();
-    let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
     crate::i18n::set(Some(&lang));
     let start = std::time::Instant::now();
     let ctx = new_ctx();
@@ -713,7 +712,6 @@ fn unreachable_controls(d: &Drawn) -> Vec<String> {
 /// Every control a click presses can be reached with Tab, on every game screen.
 #[test]
 fn every_clickable_control_on_every_screen_takes_focus() {
-    let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
     crate::i18n::set(Some("en"));
     let ctx = new_ctx();
     let mut all = fixtures(&ctx);
@@ -744,7 +742,6 @@ fn every_clickable_control_on_every_screen_takes_focus() {
 /// every tab shown at once). `LAYOUT_ONLY=<part of a screen's name>` limits it.
 #[test]
 fn every_control_on_every_screen_has_a_name() {
-    let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
     crate::i18n::set(Some("en"));
     let ctx = new_ctx();
     let mut all = fixtures(&ctx);
@@ -797,7 +794,6 @@ fn every_screen_lays_out_in_every_language() {
         }
     }
     {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
     }
     assert!(failed.is_empty(), "layout problems in: {failed:?}");

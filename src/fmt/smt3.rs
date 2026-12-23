@@ -25,7 +25,7 @@ struct Data {
 
 fn data() -> Data {
     let mut out = Data { demons: HashMap::new(), skills: vec![("-".to_string(), 0)], items: vec![], special: vec![] };
-    for l in include_str!("data/smt3.tsv").lines().filter(|l| !l.starts_with('#') && !l.is_empty()) {
+    for l in crate::packed_text!("fmt/data/smt3.tsv").lines().filter(|l| !l.starts_with('#') && !l.is_empty()) {
         let f: Vec<&str> = l.split('\t').collect();
         let idx: usize = f[1].parse().unwrap_or(0);
         match f[0] {

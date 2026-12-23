@@ -36,7 +36,7 @@ fn split(d: &[u8]) -> Option<Parts> {
     if !d.starts_with(b"GVAS") {
         return None;
     }
-    let at = d.windows(MARKER.len()).position(|w| w == MARKER)?;
+    let at = crate::fmt::find_bytes(d, MARKER)?;
     let head = at + MARKER.len() + 4;
     let zlen = u32_at(d, head)?;
     let sizes = [u32_at(d, head + 4)?, u32_at(d, head + 8)?, u32_at(d, head + 12)?];
@@ -54,7 +54,7 @@ fn split(d: &[u8]) -> Option<Parts> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.starts_with(b"GVAS") && d[..d.len().min(4000)].windows(23).any(|w| w == b"RaceGame.CareerSaveGame")
+    d.starts_with(b"GVAS") && crate::fmt::find_bytes(&d[..d.len().min(4000)], b"RaceGame.CareerSaveGame").is_some()
 }
 
 #[derive(Clone, Debug)]

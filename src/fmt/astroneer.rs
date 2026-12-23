@@ -162,7 +162,7 @@ fn levels(d: &[u8]) -> Option<Vec<Level<'_>>> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.starts_with(b"GVAS") && d.get(..4096.min(d.len())).is_some_and(|h| h.windows(10).any(|w| w == b"AstroSave\0"))
+    d.starts_with(b"GVAS") && d.get(..4096.min(d.len())).is_some_and(|h| crate::fmt::find_bytes(h, b"AstroSave\0").is_some())
 }
 
 /// An object's properties: name, type, what the type says first, and the value's place.
