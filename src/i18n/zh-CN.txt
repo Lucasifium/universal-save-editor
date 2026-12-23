@@ -15646,11 +15646,11 @@ GMP
 GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing.
 = GMP 在游戏中上限为 99,999,999。编辑前请关闭游戏，并为其关闭 Steam 云存档。
 
-GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
-= GTA3sf*.b。金钱存储在两处；可以设置生命值、护甲以及持有的武器和弹药。
+GTA3sf*.b, or a PlayStation 2 save. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
+= GTA3sf*.b 或 PlayStation 2 存档。金钱存储在两处；可以设置生命值、护甲以及持有的武器和弹药。
 
-GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
-= GTAVCsf*.b。金钱存储在两处；可以设置生命值、护甲以及持有的武器和弹药。
+GTAVCsf*.b, or a PlayStation 2 save. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
+= GTAVCsf*.b 或 PlayStation 2 存档。金钱存储在两处；可以设置生命值、护甲以及持有的武器和弹药。
 
 Gadgets (count)
 = 小工具(数量)
@@ -32339,6 +32339,9 @@ Last difficulty
 A PlayStation 2 save of .hack//Infection, Mutation, Outbreak or Quarantine: one dhdata file of the save folder (Tools › Open another file in this archive lists the others). Play time, the unlocked servers, each party member's class, level, experience, money, affection and stats, and the items in Elf's Haven. The slot's checksum and preview in the save's system file are written again.
 = .hack//Infection、Mutation、Outbreak 或 Quarantine 的 PlayStation 2 存档:存档文件夹中的一个 dhdata 文件(工具›打开此存档中的其他文件 可列出其他文件)。游戏时间、已解锁的服务器、每名队员的职业、等级、经验、金钱、好感度和属性，以及精灵之家中的物品。存档系统文件中该存档位的校验和与预览会被重新写入。
 
+A PlayStation 2 save of .hack//G.U. Rebirth, Reminisce or Redemption: one data file of the save folder (Tools › Open another file in this archive lists the others). Haseo and everyone who joins the party, with level, experience toward the next level, GP, HP, SP, attack, defense and elements.
+= .hack//G.U. Rebirth、Reminisce 或 Redemption 的 PlayStation 2 存档:存档文件夹中的一个 data 文件(工具›打开此存档中的其他文件 可列出其他文件)。包括 Haseo 和所有入队角色的等级、升级经验、GP、HP、SP、攻击、防御和元素数值。
+
 Close the emulator first. The checksum and preview kept for this slot in the save's system file are written again when you save.
 = 请先关闭模拟器。保存时会重新写入该存档位在系统文件中的校验和与预览。
 
@@ -46756,9 +46759,6 @@ It is signed again for the PS3 when you save.
 PlayStation 2 memory card: Tools › Open another file in this archive lists every file in every save folder. The card's ECC is written again on save; each game checks its own data its own way, so test the edit in the emulator.
 = PlayStation 2 记忆卡：工具 › 打开此压缩包中的其他文件 可列出每个存档文件夹中的每个文件。保存时重写记忆卡的 ECC；每个游戏检查数据的方式不同，请在模拟器中测试修改。
 
-PlayStation memory card: the first save is open; Tools › Open another file in this archive lists the others. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
-= PlayStation 记忆卡：已打开第一个存档；工具 › 打开此压缩包中的其他文件 可列出其他存档。每个游戏检查数据的方式不同，请使用数值搜索并在模拟器中测试修改。
-
 Kingdom Hearts III save: decrypted for you; its CRC and MD5 are worked out again and it is encrypted again on save.
 = 王国之心 III 存档：已为你解密；重新计算其 CRC 和 MD5，保存时重新加密。
 
@@ -55758,3 +55758,36 @@ WayneTech Chips
 = 韦恩科技芯片
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = 游戏界面：积木币、韦恩科技芯片和游戏时间；加密会自动处理，其余内容都在树状视图中。
+
+Game screen: money, weapons and ammunition, hidden packages and the main statistics
+= 游戏界面：金钱、武器和弹药、隐藏包裹以及主要统计
+
+Game screen: money, the clock, hidden packages, mission rewards and the main statistics
+= 游戏界面：金钱、时钟、隐藏包裹、任务奖励以及主要统计
+
+Game screen: money, the clock and the main statistics
+= 游戏界面：金钱、时钟以及主要统计
+
+Game screen: gil and clan points, each character's level, stats, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name, and the magicks, technicks and gambits you own
+= 游戏界面：金币和猎团点数，每个角色的等级、属性、装备、执照和战术，所有道具、武器、防具、饰品和战利品的数量，以及拥有的魔法、技能和战术
+
+Game screen: gil, every character's and aeon's stats, abilities, overdrives and equipment, all item slots, key items and the Monster Arena
+= 游戏界面：金币，每个角色和召唤兽的属性、能力、超限技和装备，所有道具栏位、重要物品以及怪物训练场
+
+Game screen: gil, items and accessories, dresspheres and garment grids, and Yuna, Rikku and Paine's experience, stats and dressphere abilities
+= 游戏界面：金币、道具和饰品、服装晶球和服装板，以及尤娜、琉克和派因的经验、属性和服装晶球能力
+
+A PlayStation 2 save (memory card, .psu, .max, .cbs or .psv).
+= PlayStation 2 存档（记忆卡、.psu、.max、.cbs 或 .psv）。
+
+Quickenings and Espers are shown only.
+= 秘技和召唤兽仅供查看。
+
+Close the emulator first. Money is kept in two places and both should match.
+= 请先关闭模拟器。金钱存储在两处，两者应保持一致。
+
+Get out of jail free
+= 免费出狱
+
+Get out of hospital free
+= 免费出院

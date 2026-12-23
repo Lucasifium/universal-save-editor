@@ -15684,11 +15684,11 @@ GMP
 GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing.
 = GMP는 게임에서 99,999,999로 제한됩니다. 편집하기 전에 게임을 종료하고 해당 게임의 Steam Cloud를 끄세요.
 
-GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
-= GTA3sf*.b. 돈은 두 곳에 보관됩니다. 체력, 방어구, 소지한 무기와 탄약을 바꿀 수 있습니다.
+GTA3sf*.b, or a PlayStation 2 save. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
+= GTA3sf*.b 또는 PlayStation 2 세이브. 돈은 두 곳에 보관됩니다. 체력, 방어구, 소지한 무기와 탄약을 바꿀 수 있습니다.
 
-GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
-= GTAVCsf*.b. 돈은 두 곳에 보관됩니다. 체력, 방어구, 소지한 무기와 탄약을 바꿀 수 있습니다.
+GTAVCsf*.b, or a PlayStation 2 save. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
+= GTAVCsf*.b 또는 PlayStation 2 세이브. 돈은 두 곳에 보관됩니다. 체력, 방어구, 소지한 무기와 탄약을 바꿀 수 있습니다.
 
 Gadgets (count)
 = 가젯 (개수)
@@ -32338,6 +32338,9 @@ Last difficulty
 A PlayStation 2 save of .hack//Infection, Mutation, Outbreak or Quarantine: one dhdata file of the save folder (Tools › Open another file in this archive lists the others). Play time, the unlocked servers, each party member's class, level, experience, money, affection and stats, and the items in Elf's Haven. The slot's checksum and preview in the save's system file are written again.
 = .hack//Infection, Mutation, Outbreak 또는 Quarantine의 PlayStation 2 세이브: 세이브 폴더의 dhdata 파일 하나입니다(도구 › 이 아카이브의 다른 파일 열기에서 나머지 파일을 볼 수 있습니다). 플레이 시간, 해금된 서버, 각 파티원의 클래스, 레벨, 경험치, 돈, 호감도, 능력치, Elf's Haven의 아이템을 다룹니다. 세이브 시스템 파일에 있는 슬롯의 체크섬과 미리보기가 다시 기록됩니다.
 
+A PlayStation 2 save of .hack//G.U. Rebirth, Reminisce or Redemption: one data file of the save folder (Tools › Open another file in this archive lists the others). Haseo and everyone who joins the party, with level, experience toward the next level, GP, HP, SP, attack, defense and elements.
+= .hack//G.U. Rebirth, Reminisce 또는 Redemption의 PlayStation 2 세이브: 세이브 폴더의 data 파일 하나입니다(도구 › 이 아카이브의 다른 파일 열기에서 나머지 파일을 볼 수 있습니다). 하세오와 파티에 합류하는 모두의 레벨, 다음 레벨까지의 경험치, GP, HP, SP, 공격력, 방어력, 속성 수치를 다룹니다.
+
 Close the emulator first. The checksum and preview kept for this slot in the save's system file are written again when you save.
 = 먼저 에뮬레이터를 종료하십시오. 저장할 때 세이브 시스템 파일에 보관된 이 슬롯의 체크섬과 미리보기가 다시 기록됩니다.
 
@@ -46765,9 +46768,6 @@ It is signed again for the PS3 when you save.
 PlayStation 2 memory card: Tools › Open another file in this archive lists every file in every save folder. The card's ECC is written again on save; each game checks its own data its own way, so test the edit in the emulator.
 = PlayStation 2 메모리 카드: 도구 › 이 아카이브의 다른 파일 열기에서 모든 세이브 폴더의 모든 파일을 볼 수 있습니다. 카드의 ECC는 저장할 때 다시 씁니다. 게임마다 데이터를 확인하는 방식이 다르므로 에뮬레이터에서 변경을 확인하세요.
 
-PlayStation memory card: the first save is open; Tools › Open another file in this archive lists the others. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
-= PlayStation 메모리 카드: 첫 번째 세이브가 열려 있습니다. 도구 › 이 아카이브의 다른 파일 열기에서 나머지를 볼 수 있습니다. 게임마다 데이터를 확인하는 방식이 다르므로 값 검색을 사용하고 에뮬레이터에서 변경을 확인하세요.
-
 Kingdom Hearts III save: decrypted for you; its CRC and MD5 are worked out again and it is encrypted again on save.
 = 킹덤 하츠 III 세이브: 자동으로 복호화합니다. CRC와 MD5를 다시 계산하고 저장할 때 다시 암호화합니다.
 
@@ -55776,3 +55776,36 @@ WayneTech Chips
 = 웨인테크 칩
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = 게임 화면: 스터드, 웨인테크 칩, 플레이 시간. 암호화는 자동으로 처리되며 나머지는 모두 트리에 있습니다.
+
+Game screen: money, weapons and ammunition, hidden packages and the main statistics
+= 게임 화면: 돈, 무기와 탄약, 숨겨진 패키지, 주요 통계
+
+Game screen: money, the clock, hidden packages, mission rewards and the main statistics
+= 게임 화면: 돈, 시계, 숨겨진 패키지, 임무 보상, 주요 통계
+
+Game screen: money, the clock and the main statistics
+= 게임 화면: 돈, 시계, 주요 통계
+
+Game screen: gil and clan points, each character's level, stats, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name, and the magicks, technicks and gambits you own
+= 게임 화면: 길과 클랜 포인트, 각 캐릭터의 레벨, 능력치, 장비, 라이선스, 갬빗, 모든 아이템, 무기, 방어구, 액세서리, 전리품의 개수, 보유한 마법, 기술, 갬빗
+
+Game screen: gil, every character's and aeon's stats, abilities, overdrives and equipment, all item slots, key items and the Monster Arena
+= 게임 화면: 길, 모든 캐릭터와 소환수의 능력치, 어빌리티, 오버드라이브, 장비, 모든 아이템 칸, 중요 아이템, 몬스터 훈련장
+
+Game screen: gil, items and accessories, dresspheres and garment grids, and Yuna, Rikku and Paine's experience, stats and dressphere abilities
+= 게임 화면: 길, 아이템과 액세서리, 드레스피어와 리절트 플레이트, 유나, 류크, 파인의 경험치, 능력치, 드레스피어 어빌리티
+
+A PlayStation 2 save (memory card, .psu, .max, .cbs or .psv).
+= PlayStation 2 세이브 (메모리 카드, .psu, .max, .cbs 또는 .psv).
+
+Quickenings and Espers are shown only.
+= 미스트너크와 소환수는 표시만 됩니다.
+
+Close the emulator first. Money is kept in two places and both should match.
+= 먼저 에뮬레이터를 종료하세요. 돈은 두 곳에 저장되며 두 값이 같아야 합니다.
+
+Get out of jail free
+= 감옥에서 무료 석방
+
+Get out of hospital free
+= 병원에서 무료 퇴원

@@ -15644,11 +15644,11 @@ GMP
 GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing.
 = GMPはゲーム内で99,999,999が上限です。編集前にゲームを終了し、そのゲームのSteamクラウドをオフにしてください。
 
-GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
-= GTA3sf*.b。お金は2か所に保持されます。体力、アーマー、所持している武器と弾薬を変更できます。
+GTA3sf*.b, or a PlayStation 2 save. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
+= GTA3sf*.b または PlayStation 2 のセーブ。お金は2か所に保持されます。体力、アーマー、所持している武器と弾薬を変更できます。
 
-GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
-= GTAVCsf*.b。お金は2か所に保持されます。体力、アーマー、所持している武器と弾薬を変更できます。
+GTAVCsf*.b, or a PlayStation 2 save. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
+= GTAVCsf*.b または PlayStation 2 のセーブ。お金は2か所に保持されます。体力、アーマー、所持している武器と弾薬を変更できます。
 
 Gadgets (count)
 = ガジェット(数)
@@ -32333,6 +32333,9 @@ Last difficulty
 A PlayStation 2 save of .hack//Infection, Mutation, Outbreak or Quarantine: one dhdata file of the save folder (Tools › Open another file in this archive lists the others). Play time, the unlocked servers, each party member's class, level, experience, money, affection and stats, and the items in Elf's Haven. The slot's checksum and preview in the save's system file are written again.
 = .hack//Infection・Mutation・Outbreak・QuarantineのPlayStation 2セーブ(セーブフォルダ内のdhdataファイル1つ。ツール›このアーカイブ内の別のファイルを開く で他のファイルを一覧できます)。プレイ時間、解放済みサーバー、各パーティメンバーのクラス・レベル・経験値・所持金・好感度・能力値、そしてエルフの隠れ家のアイテムを編集できます。スロットのチェックサムとシステムファイル内のプレビューは作り直されます。
 
+A PlayStation 2 save of .hack//G.U. Rebirth, Reminisce or Redemption: one data file of the save folder (Tools › Open another file in this archive lists the others). Haseo and everyone who joins the party, with level, experience toward the next level, GP, HP, SP, attack, defense and elements.
+= .hack//G.U. Rebirth・Reminisce・RedemptionのPlayStation 2セーブ(セーブフォルダ内のdataファイル1つ。ツール›このアーカイブ内の別のファイルを開く で他のファイルを一覧できます)。ハセヲとパーティに加わる全員のレベル、次のレベルまでの経験値、GP、HP、SP、攻撃力、防御力、属性値を編集できます。
+
 Close the emulator first. The checksum and preview kept for this slot in the save's system file are written again when you save.
 = 先にエミュレーターを閉じてください。保存時に、このスロットのチェックサムとシステムファイル内のプレビューが作り直されます。
 
@@ -46750,9 +46753,6 @@ It is signed again for the PS3 when you save.
 PlayStation 2 memory card: Tools › Open another file in this archive lists every file in every save folder. The card's ECC is written again on save; each game checks its own data its own way, so test the edit in the emulator.
 = PlayStation 2 メモリーカード：ツール › このアーカイブ内の別のファイルを開く で、すべてのセーブフォルダーのすべてのファイルが一覧できます。カードの ECC は保存時に書き直されます。ゲームごとにデータの確認方法が違うので、エミュレーターで変更を確かめてください。
 
-PlayStation memory card: the first save is open; Tools › Open another file in this archive lists the others. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
-= PlayStation メモリーカード：最初のセーブを開いています。ツール › このアーカイブ内の別のファイルを開く で他のセーブが一覧できます。ゲームごとにデータの確認方法が違うので、値の検索を使い、エミュレーターで変更を確かめてください。
-
 Kingdom Hearts III save: decrypted for you; its CRC and MD5 are worked out again and it is encrypted again on save.
 = キングダム ハーツIII のセーブ：自動で復号されます。CRC と MD5 は再計算され、保存時に再び暗号化されます。
 
@@ -55770,3 +55770,36 @@ WayneTech Chips
 = ウェインテックチップ
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = ゲーム画面: スタッド、ウェインテックチップ、プレイ時間。暗号化は自動で処理され、その他はすべてツリーにあります。
+
+Game screen: money, weapons and ammunition, hidden packages and the main statistics
+= ゲーム画面: 所持金、武器と弾薬、隠しパッケージ、主な統計
+
+Game screen: money, the clock, hidden packages, mission rewards and the main statistics
+= ゲーム画面: 所持金、時刻、隠しパッケージ、ミッション報酬、主な統計
+
+Game screen: money, the clock and the main statistics
+= ゲーム画面: 所持金、時刻、主な統計
+
+Game screen: gil and clan points, each character's level, stats, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name, and the magicks, technicks and gambits you own
+= ゲーム画面: ギルとクランポイント、各キャラクターのレベル、能力値、装備、ライセンス、ガンビット、すべてのアイテム、武器、防具、アクセサリ、お宝の個数、所持している魔法、技、ガンビット
+
+Game screen: gil, every character's and aeon's stats, abilities, overdrives and equipment, all item slots, key items and the Monster Arena
+= ゲーム画面: ギル、各キャラクターと召喚獣の能力値、アビリティ、オーバードライブ、装備、すべてのアイテム枠、だいじなもの、モンスター訓練場
+
+Game screen: gil, items and accessories, dresspheres and garment grids, and Yuna, Rikku and Paine's experience, stats and dressphere abilities
+= ゲーム画面: ギル、アイテムとアクセサリ、ドレスフィアとリザルトプレート、ユウナ、リュック、パインの経験値、能力値、ドレスフィアのアビリティ
+
+A PlayStation 2 save (memory card, .psu, .max, .cbs or .psv).
+= PlayStation 2 のセーブ (メモリーカード、.psu、.max、.cbs、.psv)。
+
+Quickenings and Espers are shown only.
+= ミストナックと召喚獣は表示のみです。
+
+Close the emulator first. Money is kept in two places and both should match.
+= 先にエミュレーターを終了してください。所持金は 2 か所に保存され、両方が一致している必要があります。
+
+Get out of jail free
+= 逮捕時に没収なし
+
+Get out of hospital free
+= 病院搬送時に没収なし

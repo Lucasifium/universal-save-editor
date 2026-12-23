@@ -15684,11 +15684,11 @@ GMP
 GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing.
 = GMP ограничено 99 999 999 в игре. Закройте игру и отключите для неё Steam Cloud перед редактированием.
 
-GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
-= GTA3sf*.b. Деньги хранятся в двух местах; можно изменить здоровье, броню и имеющееся оружие с патронами.
+GTA3sf*.b, or a PlayStation 2 save. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
+= GTA3sf*.b или сохранение PlayStation 2. Деньги хранятся в двух местах; можно изменить здоровье, броню и имеющееся оружие с патронами.
 
-GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
-= GTAVCsf*.b. Деньги хранятся в двух местах; можно изменить здоровье, броню и имеющееся оружие с патронами.
+GTAVCsf*.b, or a PlayStation 2 save. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
+= GTAVCsf*.b или сохранение PlayStation 2. Деньги хранятся в двух местах; можно изменить здоровье, броню и имеющееся оружие с патронами.
 
 Gadgets (count)
 = Гаджеты (кол-во)
@@ -32338,6 +32338,9 @@ Last difficulty
 A PlayStation 2 save of .hack//Infection, Mutation, Outbreak or Quarantine: one dhdata file of the save folder (Tools › Open another file in this archive lists the others). Play time, the unlocked servers, each party member's class, level, experience, money, affection and stats, and the items in Elf's Haven. The slot's checksum and preview in the save's system file are written again.
 = Сохранение PlayStation 2 для .hack//Infection, Mutation, Outbreak или Quarantine: один файл dhdata из папки сохранения (Сервис › «Открыть другой файл в этом архиве» показывает остальные). Время игры, открытые серверы, класс, уровень, опыт, деньги, привязанность и характеристики каждого члена отряда, а также предметы в Elf's Haven. Контрольная сумма слота и превью в системном файле сохранения записываются заново.
 
+A PlayStation 2 save of .hack//G.U. Rebirth, Reminisce or Redemption: one data file of the save folder (Tools › Open another file in this archive lists the others). Haseo and everyone who joins the party, with level, experience toward the next level, GP, HP, SP, attack, defense and elements.
+= Сохранение PlayStation 2 для .hack//G.U. Rebirth, Reminisce или Redemption: один файл data из папки сохранения (Сервис › «Открыть другой файл в этом архиве» показывает остальные). Хасэо и все, кто вступает в отряд: уровень, опыт до следующего уровня, GP, HP, SP, атака, защита и стихии.
+
 Close the emulator first. The checksum and preview kept for this slot in the save's system file are written again when you save.
 = Сначала закройте эмулятор. Контрольная сумма и превью этого слота в системном файле сохранения записываются заново при сохранении.
 
@@ -46762,9 +46765,6 @@ It is signed again for the PS3 when you save.
 PlayStation 2 memory card: Tools › Open another file in this archive lists every file in every save folder. The card's ECC is written again on save; each game checks its own data its own way, so test the edit in the emulator.
 = Карта памяти PlayStation 2: Инструменты › Открыть другой файл в этом архиве показывает каждый файл в каждой папке сохранения. ECC карты перезаписывается при сохранении; каждая игра проверяет свои данные по-своему, поэтому проверьте правку в эмуляторе.
 
-PlayStation memory card: the first save is open; Tools › Open another file in this archive lists the others. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
-= Карта памяти PlayStation: открыто первое сохранение; Инструменты › Открыть другой файл в этом архиве показывает остальные. Каждая игра проверяет свои данные по-своему, поэтому используйте поиск значения и проверьте правку в эмуляторе.
-
 Kingdom Hearts III save: decrypted for you; its CRC and MD5 are worked out again and it is encrypted again on save.
 = Сохранение Kingdom Hearts III: расшифровано за вас; его CRC и MD5 пересчитываются, и оно шифруется обратно при сохранении.
 
@@ -55764,3 +55764,36 @@ WayneTech Chips
 = Чипы WayneTech
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = Экран игры: студы, чипы WayneTech и время игры; шифрование выполняется за вас, всё остальное — в Дереве.
+
+Game screen: money, weapons and ammunition, hidden packages and the main statistics
+= Экран игры: деньги, оружие и патроны, скрытые пакеты и основная статистика
+
+Game screen: money, the clock, hidden packages, mission rewards and the main statistics
+= Экран игры: деньги, часы, скрытые пакеты, награды за миссии и основная статистика
+
+Game screen: money, the clock and the main statistics
+= Экран игры: деньги, часы и основная статистика
+
+Game screen: gil and clan points, each character's level, stats, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name, and the magicks, technicks and gambits you own
+= Экран игры: гили и очки клана, уровень, характеристики, снаряжение, лицензии и гамбиты каждого персонажа, все предметы, оружие, доспехи, аксессуары и добыча по названиям, а также ваши заклинания, приёмы и гамбиты
+
+Game screen: gil, every character's and aeon's stats, abilities, overdrives and equipment, all item slots, key items and the Monster Arena
+= Экран игры: гили, характеристики, способности, овердрайвы и снаряжение каждого персонажа и эона, все ячейки предметов, ключевые предметы и арена монстров
+
+Game screen: gil, items and accessories, dresspheres and garment grids, and Yuna, Rikku and Paine's experience, stats and dressphere abilities
+= Экран игры: гили, предметы и аксессуары, дрессферы и гармент-гриды, а также опыт, характеристики и способности дрессфер Юны, Рикку и Пэйн
+
+A PlayStation 2 save (memory card, .psu, .max, .cbs or .psv).
+= Сохранение PlayStation 2 (карта памяти, .psu, .max, .cbs или .psv).
+
+Quickenings and Espers are shown only.
+= Квикенинги и эсперы только показаны.
+
+Close the emulator first. Money is kept in two places and both should match.
+= Сначала закройте эмулятор. Деньги хранятся в двух местах, и оба значения должны совпадать.
+
+Get out of jail free
+= Бесплатный выход из тюрьмы
+
+Get out of hospital free
+= Бесплатный выход из больницы

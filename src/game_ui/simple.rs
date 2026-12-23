@@ -1248,7 +1248,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.name == "Final Fantasy Pixel Remaster (I-VI)" {
         super::ffpr::show(ui, cx);
     }
-    if s.kind == Some(crate::fmt::ff12::KIND) {
+    if [crate::fmt::ff12::KIND, crate::fmt::ff12::KIND_PS2].map(Some).contains(&s.kind) {
         super::ff12::show(ui, cx);
     }
     if s.kind == Some(crate::fmt::ff13::KIND) {

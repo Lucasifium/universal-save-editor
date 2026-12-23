@@ -15684,11 +15684,11 @@ GMP
 GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing.
 = GMP oyunda 99.999.999 ile sınırlıdır. Düzenlemeden önce oyunu kapatın ve oyun için Steam Bulut'u kapatın.
 
-GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
-= GTA3sf*.b. Para iki yerde tutulur; sağlık, zırh ve taşınan silahlar ile cephaneleri ayarlanabilir.
+GTA3sf*.b, or a PlayStation 2 save. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
+= GTA3sf*.b veya bir PlayStation 2 kaydı. Para iki yerde tutulur; sağlık, zırh ve taşınan silahlar ile cephaneleri ayarlanabilir.
 
-GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
-= GTAVCsf*.b. Para iki yerde tutulur; sağlık, zırh ve taşınan silahlar ile cephaneleri ayarlanabilir.
+GTAVCsf*.b, or a PlayStation 2 save. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
+= GTAVCsf*.b veya bir PlayStation 2 kaydı. Para iki yerde tutulur; sağlık, zırh ve taşınan silahlar ile cephaneleri ayarlanabilir.
 
 Gadgets (count)
 = Aletler (sayı)
@@ -32338,6 +32338,9 @@ Last difficulty
 A PlayStation 2 save of .hack//Infection, Mutation, Outbreak or Quarantine: one dhdata file of the save folder (Tools › Open another file in this archive lists the others). Play time, the unlocked servers, each party member's class, level, experience, money, affection and stats, and the items in Elf's Haven. The slot's checksum and preview in the save's system file are written again.
 = .hack//Infection, Mutation, Outbreak veya Quarantine için bir PlayStation 2 kaydı: kayıt klasöründeki bir dhdata dosyası (Araçlar › Bu arşivdeki başka bir dosyayı aç diğerlerini listeler). Oynama süresi, açılan sunucular, her ekip üyesinin sınıfı, seviyesi, deneyimi, parası, sevgisi ve istatistikleri ile Elf's Haven'daki eşyalar. Kaydın sistem dosyasındaki slotun sağlama toplamı ve önizlemesi yeniden yazılır.
 
+A PlayStation 2 save of .hack//G.U. Rebirth, Reminisce or Redemption: one data file of the save folder (Tools › Open another file in this archive lists the others). Haseo and everyone who joins the party, with level, experience toward the next level, GP, HP, SP, attack, defense and elements.
+= .hack//G.U. Rebirth, Reminisce veya Redemption için bir PlayStation 2 kaydı: kayıt klasöründeki bir data dosyası (Araçlar › Bu arşivdeki başka bir dosyayı aç diğerlerini listeler). Haseo ve ekibe katılan herkes: seviye, sonraki seviye için deneyim, GP, HP, SP, saldırı, savunma ve elementler.
+
 Close the emulator first. The checksum and preview kept for this slot in the save's system file are written again when you save.
 = Önce emülatörü kapatın. Kaydın sistem dosyasında bu slot için tutulan sağlama toplamı ve önizleme kaydettiğinizde yeniden yazılır.
 
@@ -46762,9 +46765,6 @@ It is signed again for the PS3 when you save.
 PlayStation 2 memory card: Tools › Open another file in this archive lists every file in every save folder. The card's ECC is written again on save; each game checks its own data its own way, so test the edit in the emulator.
 = PlayStation 2 hafıza kartı: Araçlar › Bu arşivdeki başka bir dosyayı aç her kayıt klasöründeki her dosyayı listeler. Kartın ECC'si kaydederken yeniden yazılır; her oyun kendi verisini kendi yöntemiyle denetler, bu yüzden değişikliği emülatörde deneyin.
 
-PlayStation memory card: the first save is open; Tools › Open another file in this archive lists the others. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
-= PlayStation hafıza kartı: ilk kayıt açık; Araçlar › Bu arşivdeki başka bir dosyayı aç diğerlerini listeler. Her oyun kendi verisini kendi yöntemiyle denetler; Değer aramasını kullanın ve değişikliği emülatörde deneyin.
-
 Kingdom Hearts III save: decrypted for you; its CRC and MD5 are worked out again and it is encrypted again on save.
 = Kingdom Hearts III kaydı: şifresi sizin için çözüldü; CRC ve MD5'i yeniden hesaplanır ve kaydederken yeniden şifrelenir.
 
@@ -55776,3 +55776,36 @@ WayneTech Chips
 = WayneTech Çipleri
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = Oyun ekranı: studlar, WayneTech çipleri ve oyun süresi; şifreleme sizin için halledilir, geri kalan her şey Ağaç'ta.
+
+Game screen: money, weapons and ammunition, hidden packages and the main statistics
+= Oyun ekranı: para, silahlar ve cephane, gizli paketler ve başlıca istatistikler
+
+Game screen: money, the clock, hidden packages, mission rewards and the main statistics
+= Oyun ekranı: para, saat, gizli paketler, görev ödülleri ve başlıca istatistikler
+
+Game screen: money, the clock and the main statistics
+= Oyun ekranı: para, saat ve başlıca istatistikler
+
+Game screen: gil and clan points, each character's level, stats, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name, and the magicks, technicks and gambits you own
+= Oyun ekranı: gil ve klan puanları, her karakterin seviyesi, istatistikleri, ekipmanı, lisansları ve gambitleri, tüm eşya, silah, zırh, aksesuar ve ganimetler adlarıyla, sahip olduğun büyüler, teknikler ve gambitler
+
+Game screen: gil, every character's and aeon's stats, abilities, overdrives and equipment, all item slots, key items and the Monster Arena
+= Oyun ekranı: gil, her karakterin ve aeonun istatistikleri, yetenekleri, overdrive'ları ve ekipmanı, tüm eşya yuvaları, önemli eşyalar ve canavar arenası
+
+Game screen: gil, items and accessories, dresspheres and garment grids, and Yuna, Rikku and Paine's experience, stats and dressphere abilities
+= Oyun ekranı: gil, eşyalar ve aksesuarlar, dressphere'ler ve garment grid'ler, Yuna, Rikku ve Paine'in deneyimi, istatistikleri ve dressphere yetenekleri
+
+A PlayStation 2 save (memory card, .psu, .max, .cbs or .psv).
+= Bir PlayStation 2 kaydı (hafıza kartı, .psu, .max, .cbs veya .psv).
+
+Quickenings and Espers are shown only.
+= Quickening'ler ve Esper'ler yalnızca gösterilir.
+
+Close the emulator first. Money is kept in two places and both should match.
+= Önce emülatörü kapatın. Para iki yerde tutulur ve ikisi aynı olmalıdır.
+
+Get out of jail free
+= Hapisten ücretsiz çıkış
+
+Get out of hospital free
+= Hastaneden ücretsiz çıkış

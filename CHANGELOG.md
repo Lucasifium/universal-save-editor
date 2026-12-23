@@ -412,6 +412,16 @@
 - Ski-E-O! Ski Resort Tycoon: new screen for money, ticket price, experience, and the wage of the people you can hire.
 - Super Stunt Spectacular: new screen for points to spend, career level and best scores.
 - Adrenalin: Extreme Show: new screen for money.
+- Final Fantasy XII: saves from the PlayStation 2 now open, both the first release and the International Zodiac Job System one, with the same gear, licenses, gambits and item lists as on PC.
+- Final Fantasy X-2: PlayStation 2 saves now open with gil, items, dresspheres, garment grids and the party's stats and abilities.
+- Persona 4: PlayStation 2 saves now open with yen, social stats, Social Links, Personas, the compendium, items and the party's levels, stats and skills.
+- Grand Theft Auto III and Vice City: PlayStation 2 saves now open with money, weapons, ammunition and statistics.
+- .hack//G.U. Vol. 1, 2 and 3: new screen for the level, experience, GP, HP, SP and stats of Haseo and the rest of the party (PlayStation 2).
+- Grand Theft Auto: Liberty City Stories: new screen for money, the clock, hidden packages, mission rewards and statistics (PlayStation 2).
+- Grand Theft Auto: Vice City Stories: new screen for money, the clock and statistics (PlayStation 2).
+- Saves exported from cheat cartridges for the Game Boy Advance, GameCube and Nintendo 64 (.sps, .xps, .gsv, .gcs, .sav, .n64) and PSP and Vita memory cards for PlayStation games (.vmp) now open and are written back in the same format.
+- Memory cards and save archives with several saves now start on the first one that has a screen.
+- Tekken, Rayman, Dead or Alive 2, Luigi's Mansion, The Wind Waker and Silent Hill: more regions and more kinds of saves open on their screens.
 
 ## 0.9.16
 

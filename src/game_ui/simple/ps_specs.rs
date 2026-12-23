@@ -1456,7 +1456,7 @@ pub const SILENT_HILL: Spec = Spec {
     tab: "Slots",
     accent: (120, 130, 140),
     kind: Some(crate::fmt::silenthill::KIND),
-    markers: &["/Slot 1/General/Health"],
+    markers: &[],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). The options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity."),
     tiles: &[],
     sections: &[
@@ -2490,5 +2490,43 @@ pub const DOT_HACK: Spec = Spec {
             names: &[],
         },
         Table { title: "Elf's Haven", path: "/Elf's Haven", name: &[], cols: &[("Item", "/Item"), ("Quantity", "/Quantity")], only: &[], names: &[] },
+    ],
+};
+
+pub const DOT_HACK_GU: Spec = Spec {
+    name: ".hack//G.U.",
+    tab: "Party",
+    accent: (150, 60, 60),
+    kind: Some(crate::fmt::hackgu::KIND),
+    markers: &["/General/Game", "/Party/Haseo/GP"],
+    subtitle: tx("A PlayStation 2 save of .hack//G.U. Rebirth, Reminisce or Redemption: one data file of the save folder (Tools › Open another file in this archive lists the others). Haseo and everyone who joins the party, with level, experience toward the next level, GP, HP, SP, attack, defense and elements."),
+    tiles: &[],
+    sections: &[Section { title: "General", rows: &[("Game", "/General/Game")] }],
+    lists: &[],
+    tables: &[
+        Table {
+            title: "Party",
+            path: "/Party",
+            name: &[],
+            cols: &[
+                ("Level", "/Level"),
+                ("Experience", "/Experience"),
+                ("GP", "/GP"),
+                ("HP", "/HP"),
+                ("SP", "/SP"),
+                ("Physical attack", "/Physical attack"),
+                ("Physical defense", "/Physical defense"),
+                ("Magic attack", "/Magic attack"),
+                ("Magic defense", "/Magic defense"),
+                ("Fire", "/Fire"),
+                ("Water", "/Water"),
+                ("Wind", "/Wind"),
+                ("Earth", "/Earth"),
+                ("Light", "/Light"),
+                ("Dark", "/Dark"),
+            ],
+            only: &[],
+            names: &[],
+        },
     ],
 };

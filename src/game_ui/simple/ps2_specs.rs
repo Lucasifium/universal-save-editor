@@ -1,7 +1,7 @@
 //! Screens for more PlayStation 2 game saves (see `crate::fmt`).
 
 use crate::i18n::tx;
-use super::{List, Section, Shape, Spec, Table};
+use super::{List, Max, Section, Shape, Spec, Table};
 
 pub const BOUNCER: Spec = Spec {
     name: "The Bouncer",
@@ -672,4 +672,128 @@ pub const GRANDIA_HD: Spec = Spec {
             names: &[],
         },
     ],
+};
+
+pub const FF12_PS2: Spec = Spec {
+    name: "Final Fantasy XII (PlayStation 2)",
+    tab: "Party",
+    accent: (190, 150, 90),
+    kind: Some(crate::fmt::ff12::KIND_PS2),
+    markers: &["/Party/Gil"],
+    subtitle: tx("A PlayStation 2 save (memory card, .psu, .max, .cbs or .psv)."),
+    tiles: &[("Gil", "/Party/Gil"), ("Clan points", "/Party/Clan points")],
+    sections: &[],
+    lists: &[
+        List { title: "Items", path: "/Items", shape: Shape::Map, names: &[], max: None },
+        List { title: "Weapons", path: "/Weapons", shape: Shape::Map, names: &[], max: None },
+        List { title: "Armor", path: "/Armor", shape: Shape::Map, names: &[], max: None },
+        List { title: "Accessories", path: "/Accessories", shape: Shape::Map, names: &[], max: None },
+        List { title: "Ammunition", path: "/Ammunition", shape: Shape::Map, names: &[], max: None },
+        List {
+            title: "Loot",
+            path: "/Loot",
+            shape: Shape::Map,
+            names: &[],
+            max: Some(Max {
+                ids: &crate::fmt::ff12::MATERIALS,
+                cap: crate::fmt::ff12::STACK,
+                caps: &[],
+                estimate: false,
+                label: "",
+                about: "Sets all loot the bazaar makes goods from to 99, the most the bag holds. Teleport Stones and loot for quests are left alone.",
+            }),
+        },
+    ],
+    tables: &[
+        Table {
+            title: "Characters",
+            path: "/Characters",
+            name: &[],
+            only: &[],
+            cols: &[("Level", "/Level"), ("Experience", "/Experience"), ("License points", "/License points"), ("HP", "/HP"), ("Max HP", "/Max HP")],
+            names: &[],
+        },
+        Table {
+            title: "Stats",
+            path: "/Characters",
+            name: &[],
+            only: &[],
+            cols: &[("MP", "/MP"), ("Max MP", "/Max MP"), ("Strength", "/Strength"), ("Magick power", "/Magick power"), ("Vitality", "/Vitality"), ("Speed", "/Speed")],
+            names: &[],
+        },
+        Table {
+            title: "Gear",
+            path: "/Characters",
+            name: &[],
+            only: &[],
+            cols: &[
+                ("Weapon", "/Weapon"), ("Off hand", "/Off hand"), ("Head", "/Head"), ("Body", "/Body"), ("Accessory", "/Accessory"),
+            ],
+            names: &[],
+        },
+    ],
+};
+
+pub const GTA_LCS: Spec = Spec {
+    name: "Grand Theft Auto: Liberty City Stories",
+    tab: "Player",
+    accent: (200, 60, 60),
+    kind: Some(crate::fmt::gtastories::KIND_LCS),
+    markers: &["/Player/Money", "/Statistics/Progress made"],
+    subtitle: tx("A PlayStation 2 save (memory card, .psu, .max, .cbs or .psv)."),
+    tiles: &[("Money", "/Player/Money"), ("Progress", "/Statistics/Progress made"), ("Packages", "/Player/Hidden packages collected")],
+    sections: &[
+        Section { title: "Player", rows: &[("Money", "/Player/Money"), ("Money shown on screen", "/Player/Money shown on screen"), ("Hidden packages collected", "/Player/Hidden packages collected")] },
+        Section { title: "Time of day", rows: &[("Hour", "/Clock/Hour"), ("Minute", "/Clock/Minute")] },
+        Section {
+            title: "Rewards",
+            rows: &[
+                ("Maximum health", "/Rewards/Maximum health"), ("Maximum armor", "/Rewards/Maximum armor"), ("Infinite sprint", "/Rewards/Infinite sprint"),
+                ("Fast reload", "/Rewards/Fast reload"), ("Fireproof", "/Rewards/Fireproof"), ("Get out of jail free", "/Rewards/Get out of jail free"),
+                ("Get out of hospital free", "/Rewards/Get out of hospital free"),
+            ],
+        },
+        Section {
+            title: "Statistics",
+            rows: &[
+                ("Progress made", "/Statistics/Progress made"), ("Total progress in the game", "/Statistics/Total progress in the game"),
+                ("Missions given", "/Statistics/Missions given"), ("Unique stunt jumps found", "/Statistics/Unique stunt jumps found"),
+                ("Total unique stunt jumps", "/Statistics/Total unique stunt jumps"), ("Days passed", "/Statistics/Days passed"),
+                ("Times arrested", "/Statistics/Times arrested"), ("Times died", "/Statistics/Times died"),
+                ("People killed by the player", "/Statistics/People killed by the player"), ("Cars exploded", "/Statistics/Cars exploded"),
+                ("Boats exploded", "/Statistics/Boats exploded"), ("Rounds fired", "/Statistics/Rounds fired"),
+                ("Helicopters destroyed", "/Statistics/Helicopters destroyed"),
+            ],
+        },
+    ],
+    lists: &[],
+    tables: &[],
+};
+
+pub const GTA_VCS: Spec = Spec {
+    name: "Grand Theft Auto: Vice City Stories",
+    tab: "Player",
+    accent: (230, 110, 60),
+    kind: Some(crate::fmt::gtastories::KIND_VCS),
+    markers: &["/Player/Money", "/Statistics/Progress made"],
+    subtitle: tx("A PlayStation 2 save (memory card, .psu, .max, .cbs or .psv)."),
+    tiles: &[("Money", "/Player/Money"), ("Progress", "/Statistics/Progress made"), ("Days passed", "/Statistics/Days passed")],
+    sections: &[
+        Section { title: "Player", rows: &[("Money", "/Player/Money"), ("Money shown on screen", "/Player/Money shown on screen")] },
+        Section { title: "Time of day", rows: &[("Hour", "/Clock/Hour"), ("Minute", "/Clock/Minute")] },
+        Section {
+            title: "Statistics",
+            rows: &[
+                ("Progress made", "/Statistics/Progress made"), ("Total progress in the game", "/Statistics/Total progress in the game"),
+                ("Missions given", "/Statistics/Missions given"), ("Unique stunt jumps found", "/Statistics/Unique stunt jumps found"),
+                ("Total unique stunt jumps", "/Statistics/Total unique stunt jumps"), ("Days passed", "/Statistics/Days passed"),
+                ("Times arrested", "/Statistics/Times arrested"), ("Times died", "/Statistics/Times died"),
+                ("People killed by the player", "/Statistics/People killed by the player"), ("Cars exploded", "/Statistics/Cars exploded"),
+                ("Boats exploded", "/Statistics/Boats exploded"), ("Rounds fired", "/Statistics/Rounds fired"),
+                ("Helicopters destroyed", "/Statistics/Helicopters destroyed"),
+            ],
+        },
+    ],
+    lists: &[],
+    tables: &[],
 };

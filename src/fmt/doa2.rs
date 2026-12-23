@@ -15,7 +15,7 @@ fn xor(d: &[u8]) -> u8 {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == LEN && d[LEN - 1] == xor(d) && d.iter().any(|b| *b != 0) && d[0x1816] != 0xff
+    d.len() == LEN && d[LEN - 1] == xor(d) && d.iter().any(|b| *b != 0)
 }
 
 /// (name, number of costumes) in the game's own order; the costume byte of the fighter is at
@@ -31,7 +31,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Dead or Alive 2 save".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["General", "Points"], 0x1816, Kind::U8, 0, 254);
+    b.ranged(&["General", "Points"], 0x1816, Kind::U8, 0, 255);
     b.ranged(&["General", "Total games played"], 0x1817, Kind::U8, 0, 255);
     b.ranged(&["General", "Play time (seconds)"], 0x92c, Kind::U32, 0, 359_999);
     b.ranged(&["General", "Story mode plays"], 0xaf4, Kind::U32, 0, 999_999);

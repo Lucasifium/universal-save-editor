@@ -325,6 +325,7 @@ pub mod khcom;
 pub mod fe7;
 pub mod fe9;
 pub mod advancewars;
+pub mod cartsave;
 pub mod castlevania;
 pub mod classics;
 pub mod shiningforce;
@@ -390,6 +391,7 @@ pub mod p3r;
 mod p3r_forms;
 mod p3r_tables;
 pub mod p4g;
+pub mod p4ps2;
 mod p4g_forms;
 mod p4g_tables;
 mod p5s;
@@ -434,6 +436,7 @@ pub mod tekken;
 pub mod dmcps2;
 pub mod kagero;
 pub mod dothack;
+pub mod hackgu;
 pub mod dq8;
 pub mod bouncer;
 pub mod doa2;
@@ -710,6 +713,7 @@ pub mod nier;
 pub mod dbpf;
 pub mod pvz;
 pub mod gta3;
+pub mod gtastories;
 pub mod gtade;
 pub mod gtasa;
 pub mod gta4;
@@ -943,6 +947,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if dq8::looks(d) {
         if let Ok(t) = dq8::parse(d) {
+            return Some(t);
+        }
+    }
+    if hackgu::looks(d) {
+        if let Ok(t) = hackgu::parse(d) {
             return Some(t);
         }
     }
@@ -2286,6 +2295,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if p4ps2::looks(d) {
+        if let Ok(t) = p4ps2::parse(d) {
+            return Some(t);
+        }
+    }
     if p4g::looks(d) {
         if let Ok(t) = p4g::parse(d) {
             return Some(t);
@@ -2433,6 +2447,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if gta4::looks(d) {
         if let Ok(t) = gta4::parse(d) {
+            return Some(t);
+        }
+    }
+    if gtastories::looks(d) {
+        if let Ok(t) = gtastories::parse(d) {
             return Some(t);
         }
     }

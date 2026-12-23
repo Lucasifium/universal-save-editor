@@ -15654,11 +15654,11 @@ GMP
 GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing.
 = O GMP é limitado a 99.999.999 no jogo. Feche o jogo e desative o Steam Cloud para ele antes de editar.
 
-GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
-= GTA3sf*.b. O dinheiro é guardado em dois lugares; saúde, armadura e as armas carregadas com a munição podem ser definidas.
+GTA3sf*.b, or a PlayStation 2 save. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
+= GTA3sf*.b, ou um save de PlayStation 2. O dinheiro é guardado em dois lugares; saúde, armadura e as armas carregadas com a munição podem ser definidas.
 
-GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
-= GTAVCsf*.b. O dinheiro é guardado em dois lugares; saúde, armadura e as armas carregadas com a munição podem ser definidas.
+GTAVCsf*.b, or a PlayStation 2 save. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
+= GTAVCsf*.b, ou um save de PlayStation 2. O dinheiro é guardado em dois lugares; saúde, armadura e as armas carregadas com a munição podem ser definidas.
 
 Gadgets (count)
 = Gadgets (quantidade)
@@ -32344,6 +32344,9 @@ Last difficulty
 A PlayStation 2 save of .hack//Infection, Mutation, Outbreak or Quarantine: one dhdata file of the save folder (Tools › Open another file in this archive lists the others). Play time, the unlocked servers, each party member's class, level, experience, money, affection and stats, and the items in Elf's Haven. The slot's checksum and preview in the save's system file are written again.
 = Um save de PlayStation 2 de .hack//Infection, Mutation, Outbreak ou Quarantine: um arquivo dhdata da pasta de saves (Ferramentas › Abrir outro arquivo deste pacote lista os demais). Tempo de jogo, servidores desbloqueados, e a classe, o nível, a experiência, o dinheiro, a afeição e os atributos de cada membro do grupo, além dos itens do Elf's Haven. A soma de verificação e a prévia do slot no arquivo de sistema do save são gravadas de novo.
 
+A PlayStation 2 save of .hack//G.U. Rebirth, Reminisce or Redemption: one data file of the save folder (Tools › Open another file in this archive lists the others). Haseo and everyone who joins the party, with level, experience toward the next level, GP, HP, SP, attack, defense and elements.
+= Um save de PlayStation 2 de .hack//G.U. Rebirth, Reminisce ou Redemption: um arquivo data da pasta de saves (Ferramentas › Abrir outro arquivo deste pacote lista os demais). Haseo e todos que entram no grupo, com nível, experiência para o próximo nível, GP, HP, SP, ataque, defesa e elementos.
+
 Close the emulator first. The checksum and preview kept for this slot in the save's system file are written again when you save.
 = Feche o emulador primeiro. A soma de verificação e a prévia deste slot no arquivo de sistema do save são gravadas de novo ao salvar.
 
@@ -46764,9 +46767,6 @@ It is signed again for the PS3 when you save.
 PlayStation 2 memory card: Tools › Open another file in this archive lists every file in every save folder. The card's ECC is written again on save; each game checks its own data its own way, so test the edit in the emulator.
 = Cartão de memória de PlayStation 2: Ferramentas › Abrir outro arquivo deste pacote lista cada arquivo de cada pasta de save. O ECC do cartão é reescrito ao salvar; cada jogo confere seus dados do seu jeito, então teste a edição no emulador.
 
-PlayStation memory card: the first save is open; Tools › Open another file in this archive lists the others. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
-= Cartão de memória de PlayStation: o primeiro save está aberto; Ferramentas › Abrir outro arquivo deste pacote lista os outros. Cada jogo confere seus dados do seu jeito, então use a busca de valores e teste a edição no emulador.
-
 Kingdom Hearts III save: decrypted for you; its CRC and MD5 are worked out again and it is encrypted again on save.
 = Save de Kingdom Hearts III: descriptografado para você; seu CRC e seu MD5 são recalculados e ele é criptografado de novo ao salvar.
 
@@ -55778,3 +55778,36 @@ WayneTech Chips
 = Chips WayneTech
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = Tela do jogo: studs, chips WayneTech e tempo de jogo; a criptografia é resolvida para você e todo o resto está na Árvore.
+
+Game screen: money, weapons and ammunition, hidden packages and the main statistics
+= Tela do jogo: dinheiro, armas e munição, pacotes ocultos e as principais estatísticas
+
+Game screen: money, the clock, hidden packages, mission rewards and the main statistics
+= Tela do jogo: dinheiro, o relógio, pacotes ocultos, recompensas de missões e as principais estatísticas
+
+Game screen: money, the clock and the main statistics
+= Tela do jogo: dinheiro, o relógio e as principais estatísticas
+
+Game screen: gil and clan points, each character's level, stats, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name, and the magicks, technicks and gambits you own
+= Tela do jogo: gil e pontos de clã, nível, atributos, equipamento, licenças e gambits de cada personagem, todos os itens, armas, armaduras, acessórios e espólios por nome, e suas magias, técnicas e gambits
+
+Game screen: gil, every character's and aeon's stats, abilities, overdrives and equipment, all item slots, key items and the Monster Arena
+= Tela do jogo: gil, atributos, habilidades, overdrives e equipamento de cada personagem e aeon, todos os espaços de itens, os itens-chave e a arena de monstros
+
+Game screen: gil, items and accessories, dresspheres and garment grids, and Yuna, Rikku and Paine's experience, stats and dressphere abilities
+= Tela do jogo: gil, itens e acessórios, dresspheres e garment grids, e a experiência, os atributos e as habilidades de dressphere de Yuna, Rikku e Paine
+
+A PlayStation 2 save (memory card, .psu, .max, .cbs or .psv).
+= Um save de PlayStation 2 (cartão de memória, .psu, .max, .cbs ou .psv).
+
+Quickenings and Espers are shown only.
+= Quickenings e Espers são apenas exibidos.
+
+Close the emulator first. Money is kept in two places and both should match.
+= Feche o emulador antes. O dinheiro é guardado em dois lugares e os dois devem ser iguais.
+
+Get out of jail free
+= Saída grátis da prisão
+
+Get out of hospital free
+= Saída grátis do hospital

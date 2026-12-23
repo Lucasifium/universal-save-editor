@@ -385,6 +385,7 @@ pub static SPECS: &[Spec] = &[
     POLICE_SIM,
     ALIENS_FE,
     DOT_HACK,
+    DOT_HACK_GU,
     MAD_MAX,
     RAFT,
     RAFT_PLAYER,
@@ -396,6 +397,9 @@ pub static SPECS: &[Spec] = &[
     DK64,
     // More PlayStation 2 games (ps2_specs.rs)
     BOUNCER,
+    FF12_PS2,
+    GTA_LCS,
+    GTA_VCS,
     DOA2,
     DBZ_BT2,
     SMT3,

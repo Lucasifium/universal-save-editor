@@ -7,7 +7,7 @@ pub(super) const WINDWAKER: Spec = Spec {
     tab: "Link",
     accent: (40, 150, 170),
     kind: Some(crate::fmt::windwaker::KIND),
-    markers: &["/Slot 2/General/General/Rupees"],
+    markers: &[],
     subtitle: "An emulator's or Dolphin's .gci save. Per slot: health, magic, rupees, the equipment and wallet, every item and bag, the quantities, the figurines, the dungeons' maps, compasses and keys, and the events (Big Octos, mini-games, postbox and more). The sword, shield and bracelet flags follow the equipment you pick.",
     tiles: &[],
     sections: &[
