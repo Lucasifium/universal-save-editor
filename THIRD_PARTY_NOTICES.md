@@ -447,6 +447,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [pirates_savegame_editor (Sid Meier's Pirates! save tables, read for facts)](https://github.com/jlangsdo/pirates_savegame_editor) | Langsdorf | no licence, facts only |
 | [Penumbra: Overture source (limits of health and battery, read for facts)](https://github.com/FrictionalGames/PenumbraOverture) | Frictional Games | GPL-3.0 |
 | [GenomeSDK-R (Risen skill order and stack kinds, read for facts)](https://github.com/AdanosGotoman/GenomeSDK-R) | AdanosGotoman | no licence, facts only |
+| [CnC_Renegade (Command & Conquer: Renegade save layout, read for facts)](https://github.com/electronicarts/CnC_Renegade) | Electronic Arts | GPL-3.0 |
+| [ScummVM Blade Runner engine (Blade Runner save layout)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
 | [Medieval-Dynasty-Save-Editor (Medieval Dynasty item names and save layout)](https://github.com/sopleb/Medieval-Dynasty-Save-Editor) | sopleb | MIT |
 | [SPT-AKI-Profile-Editor (Single Player Tarkov hideout stations and their levels)](https://github.com/SkiTles55/SPT-AKI-Profile-Editor) | Dmitry Khudyakov (SkiTles55) | MIT |
 | [TR-SaveMaster (save layout of the first five Tomb Raider games, read for facts)](https://github.com/JulianOzelRose/TR-SaveMaster) | JulianOzelRose | no licence, facts only |

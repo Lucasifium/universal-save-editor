@@ -57026,6 +57026,363 @@ WayneTech Chips
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = Экран игры: студы, чипы WayneTech и время игры; шифрование выполняется за вас, всё остальное — в Дереве.
 
+# SiN
+
+The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
+= Файл .sav с названием уровня из папки сохранения. Здоровье, броня и боеприпасы. Сначала закройте игру.
+10mm bullets
+= Патроны 10 мм
+50mm bullets
+= Патроны 50 мм
+Pulse ammo
+= Импульсные заряды
+Flame fuel
+= Топливо для огнемёта
+Spider mines
+= Мины-пауки
+Concussion batteries
+= Батареи ударной пушки
+
+# Silent Hill 4: The Room
+
+The sh4.sav file from the game's save folder. Health, ammo and supplies. Close the game first.
+= Файл sh4.sav из папки save игры. Здоровье, боеприпасы и припасы. Сначала закройте игру.
+Game screen: health, ammo and supplies
+= Экран игры: здоровье, боеприпасы и припасы
+Eileen
+= Эйлин
+Pistol bullets
+= Патроны для пистолета
+Revolver bullets
+= Патроны для револьвера
+Holy candles
+= Святые свечи
+Nutrition drinks
+= Питательные напитки
+Ampoules
+= Ампулы
+Portable medical kits
+= Переносные аптечки
+
+# Silent Hill: Homecoming
+
+A shv_save.bin file from the Silent Hill Homecoming folder. Health, items and ammo. Close the game first.
+= Файл shv_save.bin из папки Silent Hill Homecoming. Здоровье, предметы и боеприпасы. Сначала закройте игру.
+Game screen: health, items and ammo
+= Экран игры: здоровье, предметы и боеприпасы
+Health drinks
+= Лечебные напитки
+Serums
+= Сыворотки
+
+# Star Trek: Deep Space Nine: The Fallen
+
+A .dsa file from the Save folder. Health, ammo and items. Close the game first.
+= Файл .dsa из папки Save. Здоровье, боеприпасы и предметы. Сначала закройте игру.
+Phaser rifle
+= Фазерная винтовка
+Cardassian disruptor
+= Кардассианский дизраптор
+EM pulse rifle
+= Электромагнитная импульсная винтовка
+Plasma thrower
+= Плазмомёт
+Photon grenades
+= Фотонные гранаты
+Phaser mines
+= Фазерные мины
+Red hyposprays
+= Красные гипоспреи
+Yellow hyposprays
+= Жёлтые гипоспреи
+Bajoran hyposprays
+= Баджорские гипоспреи
+Cardassian hyposprays
+= Кардассианские гипоспреи
+Jem'Hadar hyposprays
+= Гипоспреи джем'хадар
+
+# The Wheel of Time
+
+A .usa file from the Save folder. Health and items. Close the game first.
+= Файл .usa из папки Save. Здоровье и предметы. Сначала закройте игру.
+Game screen: health and items
+= Экран игры: здоровье и предметы
+Dart
+= Дротик
+Seeker
+= Искатель
+Lightning
+= Молния
+Balefire
+= Погибельный огонь
+Explosive ward
+= Взрывной страж
+Earth tremor
+= Содрогание земли
+Whirlwind
+= Вихрь
+Ice
+= Лёд
+Heal
+= Исцеление
+Fire shield
+= Огненный щит
+Remove curse
+= Снятие проклятия
+Swap places
+= Обмен местами
+Levitate
+= Левитация
+
+# Alpha Prime
+
+A level start save such as l020004.sav from the save folder. Quick saves can't be opened. Health, oxygen and ammo. Close the game first.
+= Сохранение начала уровня, например l020004.sav, из папки save. Быстрые сохранения не открываются. Здоровье, кислород и боеприпасы. Сначала закройте игру.
+Game screen: health, oxygen and ammo
+= Экран игры: здоровье, кислород и боеприпасы
+Bullet time
+= Замедление времени
+
+# Dune II
+
+A _SAVE000.DAT file from the Dune II folder. Credits. Close the game first.
+= Файл _SAVE000.DAT из папки Dune II. Кредиты. Сначала закройте игру.
+
+# Shade: Wrath of Angels
+
+A level start save such as l020004.sav from the save folder. Quick saves can't be opened. Health and ammo. Close the game first.
+= Сохранение начала уровня, например l020004.sav, из папки save. Быстрые сохранения не открываются. Здоровье и боеприпасы. Сначала закройте игру.
+Crossbow bolts
+= Арбалетные болты
+Tears
+= Слёзы
+Daemon time
+= Время демона
+
+# Wizardry: Bane of the Cosmic Forge
+
+The SAVEGAME.DBS file from the game folder. Gold, experience, attributes and spell points. Close the game first.
+= Файл SAVEGAME.DBS из папки игры. Золото, опыт, характеристики и очки заклинаний. Сначала закройте игру.
+Game screen: gold, experience, attributes and spell points
+= Экран игры: золото, опыт, характеристики и очки заклинаний
+Monster kills
+= Убито монстров
+
+# Heavy Metal: F.A.K.K. 2
+
+The .sav file named after the level, from the game's fakk\save folder. Health and ammo. Close the game first.
+= Файл .sav с названием уровня из папки fakk\save игры. Здоровье и боеприпасы. Сначала закройте игру.
+Sling rocks
+= Камни для пращи
+Asteroids
+= Астероиды
+Gas pods
+= Газовые капсулы
+
+# Mafia: The City of Lost Heaven
+
+A file such as mafia000.010 from the savegame folder in the game folder. Health and ammo. Close the game first.
+= Файл вида mafia000.010 из папки savegame в папке игры. Здоровье и боеприпасы. Сначала закройте игру.
+Colt 1911
+= Colt 1911
+Thompson 1928
+= Thompson 1928
+Sawed-off shotgun
+= Обрез
+
+# Star Trek: Elite Force II
+
+The .sav file from the game's base\save folder, inside the folder named after the save. Health and ammo. Close the game first.
+= Файл .sav из папки base\save игры, внутри папки с названием сохранения. Здоровье и боеприпасы. Сначала закройте игру.
+Federation ammo
+= Боеприпасы Федерации
+Idryll ammo
+= Боеприпасы идриллов
+Phaser ammo
+= Заряды фазера
+Disruptor ammo
+= Заряды дизраптора
+
+# American McGee's Alice
+
+A .sav file from the game's base\save folder. Health and willpower. Close the game first.
+= Файл .sav из папки base\save игры. Здоровье и сила воли. Сначала закройте игру.
+Game screen: health and willpower
+= Экран игры: здоровье и сила воли
+
+# Medal of Honor: Allied Assault
+
+The .sav file from the game's main\save folder. Spearhead saves are in mainta\save. Health and ammo. Close the game first.
+= Файл .sav из папки main\save игры. Сохранения Spearhead лежат в mainta\save. Здоровье и боеприпасы. Сначала закройте игру.
+Machine gun ammo
+= Патроны для пулемёта
+Submachine gun ammo
+= Патроны для пистолета-пулемёта
+Rifle grenades
+= Винтовочные гранаты
+German grenades
+= Немецкие гранаты
+German smoke grenades
+= Немецкие дымовые гранаты
+
+# Halo: Combat Evolved
+
+savegame.bin from Documents\My Games\Halo\savegames, in the folder of your profile. This is the PC version from 2003. Health, shield, ammo and grenades. Close the game first.
+= savegame.bin из папки профиля в Документы\My Games\Halo\savegames. Подходит для версии для ПК 2003 года. Здоровье, щит, боеприпасы и гранаты. Сначала закройте игру.
+Game screen: health, shield, ammo and grenades
+= Экран игры: здоровье, щит, боеприпасы и гранаты
+Shield (%)
+= Щит (%)
+Battery used (%)
+= Израсходовано заряда (%)
+Heroic
+= Героический
+
+# Thief Gold
+
+A file such as game0001.sav from the SAVES folder of the game. Health is listed once you've been hurt. Health, arrows, potions and bombs. Close the game first.
+= Файл вида game0001.sav из папки SAVES игры. Здоровье показано, если вы уже были ранены. Здоровье, стрелы, зелья и бомбы. Сначала закройте игру.
+Game screen: health, arrows, potions and bombs
+= Экран игры: здоровье, стрелы, зелья и бомбы
+Broadhead arrows
+= Обычные стрелы
+Water arrows
+= Водяные стрелы
+Fire arrows
+= Огненные стрелы
+Moss arrows
+= Моховые стрелы
+Gas arrows
+= Газовые стрелы
+Rope arrows
+= Стрелы с верёвкой
+Vine arrows
+= Стрелы с лозой
+Noisemaker arrows
+= Шумовые стрелы
+Speed potions
+= Зелья скорости
+Breath potions
+= Зелья дыхания
+Invisibility potions
+= Зелья невидимости
+Slow-fall potions
+= Зелья плавного падения
+Holy water
+= Святая вода
+Flash bombs
+= Световые бомбы
+Flash mines
+= Световые мины
+Explosive mines
+= Взрывные мины
+Gas mines
+= Газовые мины
+Scouting orbs
+= Разведывательные сферы
+Frogbeast eggs
+= Яйца лягухозверя
+Loot from finished missions
+= Добыча за пройденные миссии
+Kills in finished missions
+= Убийства в пройденных миссиях
+
+Garrett
+= Garrett
+
+# Blood
+
+GAME0000.SAV or the like, from the game folder. Saves from the unpatched first release and from newer ports of the game can't be opened. Health, armor, ammo, weapons and items. Close the game first.
+= GAME0000.SAV или похожий файл из папки игры. Сохранения первой версии без патчей и новых портов открыть нельзя. Здоровье, броня, боеприпасы, оружие и предметы. Сначала закройте игру.
+Pitchfork
+= Вилы
+Dynamite bundles
+= Связки динамита
+Spray can
+= Аэрозольный баллон
+Tesla cannon
+= Пушка Теслы
+Life leech
+= Похититель жизни
+Voodoo doll
+= Кукла вуду
+Proximity dynamite
+= Динамит с датчиком приближения
+Remote dynamite
+= Динамит с дистанционным взрывателем
+Napalm cans
+= Канистры напалма
+Spray can fuel
+= Заряд баллона
+Tesla charges
+= Заряды Теслы
+Trapped souls
+= Пойманные души
+Voodoo doll pins
+= Иглы куклы вуду
+Doctor's bag (%)
+= Докторская сумка (%)
+Diving suit (%)
+= Водолазный костюм (%)
+Crystal ball (%)
+= Хрустальный шар (%)
+Beast vision (%)
+= Звериное зрение (%)
+Jump boots (%)
+= Прыжковые ботинки (%)
+Spirit armor
+= Духовная броня
+
+# Oddworld: Abe's Oddysee
+
+A .sav file from the game folder. Rescued and killed together can't pass 99. Rescued Mudokons. Close the game first.
+= Файл .sav из папки игры. Спасённых и погибших вместе не может быть больше 99. Спасённые мудоконы. Сначала закройте игру.
+Game screen: rescued Mudokons
+= Экран игры: спасённые мудоконы
+Rescued
+= Спасено
+Mudokons
+= Мудоконы
+
+# Oddworld: Abe's Exoddus
+
+A .sav file from the game folder. Rescued and killed together can't pass 300. Rescued Mudokons. Close the game first.
+= Файл .sav из папки игры. Спасённых и погибших вместе не может быть больше 300. Спасённые мудоконы. Сначала закройте игру.
+
+# Blade Runner
+
+A .SAV file from the SAVE folder in the game folder. Saves made by ScummVM can't be opened. Chinyen, difficulty and special ammo. Close the game first.
+= Файл .SAV из папки SAVE в папке игры. Сохранения ScummVM открыть нельзя. Чиньены, сложность и особые патроны. Сначала закройте игру.
+Game screen: chinyen, difficulty and special ammo
+= Экран игры: чиньены, сложность и особые патроны
+McCoy
+= Маккой
+Chinyen
+= Чиньены
+Bullet Bob's rounds
+= Патроны Буллет Боба
+Izo's rounds
+= Патроны Изо
+
+# Beyond Good & Evil
+
+slot0.sav to slot4.sav, in the game folder. Units. Close the game first.
+= Файлы от slot0.sav до slot4.sav в папке игры. Единицы. Сначала закройте игру.
+Game screen: units
+= Экран игры: единицы
+
+# Vampire: The Masquerade - Redemption
+
+The file !main.nsg in the folder of a save, such as SaveGames\SP0 in the game folder. Money, experience, health, blood, humanity, strength, dexterity and stamina. Close the game first.
+= Файл !main.nsg в папке сохранения, например SaveGames\SP0 в папке игры. Деньги, опыт, здоровье, кровь, человечность, сила, ловкость и выносливость. Сначала закройте игру.
+Game screen: money, experience, health, blood, humanity, strength, dexterity and stamina
+= Экран игры: деньги, опыт, здоровье, кровь, человечность, сила, ловкость и выносливость
+
+# Command & Conquer: Renegade
+
+A .sav file from the Data\save folder in the game folder. Health, armor and ammo. Close the game first.
+= Файл .sav из папки Data\save в папке игры. Здоровье, броня и боеприпасы. Сначала закройте игру.
 100cc: Flower Cup
 = 100cc: Кубок Цветка
 
@@ -58331,6 +58688,175 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Экран игры: кристаллы, Rot, улучшения здоровья, способности и шляпы
 
+# Deadpool
+
+The .profile file from Documents\My Games\Deadpool\SaveData. Deadpool points, weapons and upgrades. Close the game first.
+= Файл .profile из папки Документы\My Games\Deadpool\SaveData. Очки Дэдпула, оружие и улучшения. Сначала закройте игру.
+Game screen: Deadpool points, weapons and upgrades
+= Экран игры: очки Дэдпула, оружие и улучшения
+Bear traps
+= Медвежьи капканы
+Bigger momentum bonus
+= Увеличенный бонус импульса
+Carry more items
+= Больше предметов с собой
+Charge speed
+= Скорость зарядки
+Charged pulse rifle shots
+= Заряженные выстрелы импульсной винтовки
+Combo
+= Комбо
+Combos restore health
+= Комбо восстанавливают здоровье
+Critical hits in combos
+= Критические удары в комбо
+Critical hits more often
+= Чаще критические удары
+DP gain
+= Получение DP
+Deadpool points
+= Очки Дэдпула
+Evade several times
+= Несколько уклонений подряд
+Flaming pistol shots
+= Огненные выстрелы из пистолета
+Health restored more often
+= Здоровье восстанавливается чаще
+Hit back when knocked out of a combo
+= Ответный удар при прерывании комбо
+Invincible during momentum attacks
+= Неуязвимость во время атак импульса
+Katanas
+= Катаны
+Land mines
+= Наземные мины
+Less damage when knocked out of a combo
+= Меньше урона при прерывании комбо
+Magazine size
+= Ёмкость магазина
+Momentum back from ranged momentum attacks
+= Дальние атаки импульса возвращают импульс
+Momentum bonus more often
+= Чаще бонус импульса
+Momentum from combos
+= Импульс за комбо
+Momentum lasts longer
+= Импульс держится дольше
+Momentum when knocked out of a combo
+= Импульс при прерывании комбо
+More ammo
+= Больше боеприпасов
+More health
+= Больше здоровья
+More health restored
+= Больше восстанавливаемого здоровья
+Pulse rifles
+= Импульсные винтовки
+Sai
+= Саи
+Sledgehammers
+= Кувалды
+Stronger critical hits
+= Усиленные критические удары
+Stronger momentum attacks by button mashing
+= Усиление атак импульса частым нажатием
+
+# Manhunt (2003)
+
+MANHUNT0.SAV or the like from Documents\Manhunt User Files\SaveGames. Health and ammo. Close the game first.
+= MANHUNT0.SAV или похожий файл из папки Документы\Manhunt User Files\SaveGames. Здоровье и боеприпасы. Сначала закройте игру.
+Nail gun
+= Гвоздомёт
+Tranquilizer rifle
+= Винтовка с транквилизатором
+Colt Commando
+= Кольт Коммандо
+Large gun
+= Крупное оружие
+Small gun
+= Малое оружие
+Large gun ammo
+= Патроны крупного оружия
+Small gun ammo
+= Патроны малого оружия
+
+# Ninja Gaiden Sigma
+
+A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence. Close the game first.
+= Файл .DAT из папки игры в Документы\KoeiTecmo. Эссенция. Сначала закройте игру.
+Game screen: essence
+= Экран игры: эссенция
+
+# Resident Evil 4 (2007)
+
+savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health and ammo. Close the game first.
+= savedata.dat из папки игры. Ремейк и Ultimate HD Edition сохраняют в других форматах. Песеты, здоровье и боеприпасы. Сначала закройте игру.
+Game screen: pesetas, health and ammo
+= Экран игры: песеты, здоровье и боеприпасы
+Handgun ammo
+= Патроны для пистолета
+TMP ammo
+= Патроны для TMP
+Handcannon ammo
+= Патроны для Handcannon
+Mine-darts
+= Мины-дротики
+Bowgun bolts
+= Арбалетные болты
+Ashley's health
+= Здоровье Эшли
+
+# Duke Nukem Forever
+
+last.dcp from Steam's cloud folder or the game's System folder. Ego and ammo. Close the game first.
+= last.dcp из облачной папки Steam или папки System игры. Эго и боеприпасы. Сначала закройте игру.
+Game screen: ego and ammo
+= Экран игры: эго и боеприпасы
+Ego
+= Эго
+Highest ego
+= Максимальное эго
+Ripper ammo
+= Патроны для Ripper
+Devastator rockets
+= Ракеты для Devastator
+Railgun ammo
+= Патроны для рельсотрона
+Shrink ray ammo
+= Заряды уменьшающего луча
+Freeze ray ammo
+= Заряды замораживающего луча
+AT laser ammo
+= Заряды лазера AT
+AT captain laser ammo
+= Заряды лазера капитана AT
+Enforcer gun ammo
+= Патроны для Enforcer
+Trip mines
+= Мины-ловушки
+
+# Tony Hawk's Pro Skater 2
+
+A THPS2 CAREER .SAV file from the game folder. Cash and skater stats. Close the game first.
+= Файл .SAV «THPS2 CAREER» из папки игры. Деньги и характеристики скейтеров. Сначала закройте игру.
+Game screen: cash and skater stats
+= Экран игры: деньги и характеристики скейтеров
+Skaters
+= Скейтеры
+Hangtime
+= Время в воздухе
+Ollie
+= Олли
+Landing
+= Приземление
+Switch stance
+= Свитч-стойка
+Rail balance
+= Баланс на рейле
+Lip balance
+= Баланс на липе
+Manuals
+= Мэнуалы
 Two-handed melee
 = Двуручное оружие
 

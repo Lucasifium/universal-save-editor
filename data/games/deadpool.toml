@@ -1,0 +1,47 @@
+name = "Deadpool"
+tab = "Player"
+accent = [191, 41, 41]
+kind = "Deadpool save"
+markers = ["/Player/Deadpool points"]
+subtitle = '''The .profile file from Documents\My Games\Deadpool\SaveData. Deadpool points, weapons and upgrades. Close the game first.'''
+tiles = [
+    ["Deadpool points", "/Player/Deadpool points"],
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [
+    ["Owned", "/Owned"],
+    ["Damage", "/Damage"],
+    ["DP gain", "/DP gain"],
+    ["Combo", "/Combo"],
+    ["Effect", "/Effect"],
+    ["Rate of fire", "/Rate of fire"],
+    ["Magazine size", "/Magazine size"],
+    ["Charge speed", "/Charge speed"],
+]
+names = [
+    ["Katanas", "Katanas"],
+    ["Sai", "Sai"],
+    ["Sledgehammers", "Sledgehammers"],
+    ["Pistols", "Pistols"],
+    ["Shotguns", "Shotguns"],
+    ["Submachine guns", "Submachine guns"],
+    ["Pulse rifles", "Pulse rifles"],
+]
+
+[[lists]]
+title = "Equipment"
+path = "/Equipment"
+shape = "map"
+
+[[lists]]
+title = "Abilities"
+path = "/Abilities"
+shape = "map"

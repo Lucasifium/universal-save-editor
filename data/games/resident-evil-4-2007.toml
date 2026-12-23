@@ -1,0 +1,32 @@
+name = "Resident Evil 4 (2007)"
+tab = "Slots"
+accent = [153, 115, 51]
+kind = "Resident Evil 4 save"
+markers = ["/Slots"]
+subtitle = '''savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health and ammo. Close the game first.'''
+
+[[tables]]
+title = "Slots"
+path = "/Slots"
+cols = [
+    ["Pesetas", "/Pesetas"],
+    ["Health", "/Health"],
+    ["Highest health", "/Highest health"],
+    ["Ashley's health", "/Ashley's health"],
+    ["Play time", "/Play time"],
+]
+
+[[tables]]
+title = "Ammo"
+path = "/Ammo"
+cols = [
+    ["Handgun ammo", "/Handgun ammo"],
+    ["Shotgun shells", "/Shotgun shells"],
+    ["Rifle ammo", "/Rifle ammo"],
+    ["TMP ammo", "/TMP ammo"],
+    ["Magnum ammo", "/Magnum ammo"],
+    ["Handcannon ammo", "/Handcannon ammo"],
+    ["Mine-darts", "/Mine-darts"],
+    ["Bowgun bolts", "/Bowgun bolts"],
+    ["Arrows", "/Arrows"],
+]

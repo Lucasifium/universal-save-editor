@@ -57032,6 +57032,363 @@ WayneTech Chips
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = 게임 화면: 스터드, 웨인테크 칩, 플레이 시간. 암호화는 자동으로 처리되며 나머지는 모두 트리에 있습니다.
 
+# SiN
+
+The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
+= 세이브 폴더에 있는, 레벨 이름이 붙은 .sav 파일. 체력, 방어구, 탄약. 먼저 게임을 종료하세요.
+10mm bullets
+= 10mm 탄약
+50mm bullets
+= 50mm 탄약
+Pulse ammo
+= 펄스 탄약
+Flame fuel
+= 화염방사기 연료
+Spider mines
+= 거미 지뢰
+Concussion batteries
+= 충격포 배터리
+
+# Silent Hill 4: The Room
+
+The sh4.sav file from the game's save folder. Health, ammo and supplies. Close the game first.
+= 게임의 save 폴더에 있는 sh4.sav 파일. 체력, 탄약, 보급품. 먼저 게임을 종료하세요.
+Game screen: health, ammo and supplies
+= 게임 화면: 체력, 탄약, 보급품
+Eileen
+= 아일린
+Pistol bullets
+= 권총 탄약
+Revolver bullets
+= 리볼버 탄약
+Holy candles
+= 성스러운 양초
+Nutrition drinks
+= 영양 드링크
+Ampoules
+= 앰플
+Portable medical kits
+= 휴대용 구급상자
+
+# Silent Hill: Homecoming
+
+A shv_save.bin file from the Silent Hill Homecoming folder. Health, items and ammo. Close the game first.
+= Silent Hill Homecoming 폴더의 shv_save.bin 파일. 체력, 아이템, 탄약. 먼저 게임을 종료하세요.
+Game screen: health, items and ammo
+= 게임 화면: 체력, 아이템, 탄약
+Health drinks
+= 건강 음료
+Serums
+= 혈청
+
+# Star Trek: Deep Space Nine: The Fallen
+
+A .dsa file from the Save folder. Health, ammo and items. Close the game first.
+= Save 폴더의 .dsa 파일. 체력, 탄약, 아이템. 먼저 게임을 종료하세요.
+Phaser rifle
+= 페이저 라이플
+Cardassian disruptor
+= 카다시안 디스럽터
+EM pulse rifle
+= 전자기 펄스 라이플
+Plasma thrower
+= 플라스마 방사기
+Photon grenades
+= 광자 수류탄
+Phaser mines
+= 페이저 지뢰
+Red hyposprays
+= 빨간색 하이포스프레이
+Yellow hyposprays
+= 노란색 하이포스프레이
+Bajoran hyposprays
+= 베이조 하이포스프레이
+Cardassian hyposprays
+= 카다시안 하이포스프레이
+Jem'Hadar hyposprays
+= 젬하다 하이포스프레이
+
+# The Wheel of Time
+
+A .usa file from the Save folder. Health and items. Close the game first.
+= Save 폴더의 .usa 파일. 체력, 아이템. 먼저 게임을 종료하세요.
+Game screen: health and items
+= 게임 화면: 체력, 아이템
+Dart
+= 다트
+Seeker
+= 추적탄
+Lightning
+= 번개
+Balefire
+= 베일파이어
+Explosive ward
+= 폭발 결계
+Earth tremor
+= 지진
+Whirlwind
+= 회오리바람
+Ice
+= 얼음
+Heal
+= 치유
+Fire shield
+= 화염 방패
+Remove curse
+= 저주 해제
+Swap places
+= 자리 바꾸기
+Levitate
+= 공중 부양
+
+# Alpha Prime
+
+A level start save such as l020004.sav from the save folder. Quick saves can't be opened. Health, oxygen and ammo. Close the game first.
+= save 폴더에 있는 l020004.sav 같은 레벨 시작 세이브. 빠른 저장은 열 수 없습니다. 체력, 산소, 탄약. 먼저 게임을 종료하세요.
+Game screen: health, oxygen and ammo
+= 게임 화면: 체력, 산소, 탄약
+Bullet time
+= 불릿 타임
+
+# Dune II
+
+A _SAVE000.DAT file from the Dune II folder. Credits. Close the game first.
+= Dune II 폴더의 _SAVE000.DAT 파일. 크레딧. 먼저 게임을 종료하세요.
+
+# Shade: Wrath of Angels
+
+A level start save such as l020004.sav from the save folder. Quick saves can't be opened. Health and ammo. Close the game first.
+= save 폴더에 있는 l020004.sav 같은 레벨 시작 세이브. 빠른 저장은 열 수 없습니다. 체력, 탄약. 먼저 게임을 종료하세요.
+Crossbow bolts
+= 석궁 화살
+Tears
+= 눈물
+Daemon time
+= 악마 시간
+
+# Wizardry: Bane of the Cosmic Forge
+
+The SAVEGAME.DBS file from the game folder. Gold, experience, attributes and spell points. Close the game first.
+= 게임 폴더에 있는 SAVEGAME.DBS 파일. 골드, 경험치, 능력치, 주문 포인트. 먼저 게임을 종료하세요.
+Game screen: gold, experience, attributes and spell points
+= 게임 화면: 골드, 경험치, 능력치, 주문 포인트
+Monster kills
+= 처치한 몬스터
+
+# Heavy Metal: F.A.K.K. 2
+
+The .sav file named after the level, from the game's fakk\save folder. Health and ammo. Close the game first.
+= 게임의 fakk\save 폴더에 있는 레벨 이름의 .sav 파일. 체력, 탄약. 먼저 게임을 종료하세요.
+Sling rocks
+= 새총 돌
+Asteroids
+= 소행성
+Gas pods
+= 가스 포드
+
+# Mafia: The City of Lost Heaven
+
+A file such as mafia000.010 from the savegame folder in the game folder. Health and ammo. Close the game first.
+= 게임 폴더의 savegame 폴더에 있는 mafia000.010 같은 파일. 체력, 탄약. 먼저 게임을 종료하세요.
+Colt 1911
+= Colt 1911
+Thompson 1928
+= Thompson 1928
+Sawed-off shotgun
+= 소드오프 샷건
+
+# Star Trek: Elite Force II
+
+The .sav file from the game's base\save folder, inside the folder named after the save. Health and ammo. Close the game first.
+= 게임의 base\save 폴더에서 세이브 이름의 폴더 안에 있는 .sav 파일. 체력, 탄약. 먼저 게임을 종료하세요.
+Federation ammo
+= 연방 탄약
+Idryll ammo
+= 이드릴 탄약
+Phaser ammo
+= 페이저 탄약
+Disruptor ammo
+= 디스럽터 탄약
+
+# American McGee's Alice
+
+A .sav file from the game's base\save folder. Health and willpower. Close the game first.
+= 게임의 base\save 폴더에 있는 .sav 파일. 체력, 의지력. 먼저 게임을 종료하세요.
+Game screen: health and willpower
+= 게임 화면: 체력, 의지력
+
+# Medal of Honor: Allied Assault
+
+The .sav file from the game's main\save folder. Spearhead saves are in mainta\save. Health and ammo. Close the game first.
+= 게임의 main\save 폴더에 있는 .sav 파일. Spearhead 세이브는 mainta\save에 있습니다. 체력, 탄약. 먼저 게임을 종료하세요.
+Machine gun ammo
+= 기관총 탄약
+Submachine gun ammo
+= 기관단총 탄약
+Rifle grenades
+= 총류탄
+German grenades
+= 독일군 수류탄
+German smoke grenades
+= 독일군 연막탄
+
+# Halo: Combat Evolved
+
+savegame.bin from Documents\My Games\Halo\savegames, in the folder of your profile. This is the PC version from 2003. Health, shield, ammo and grenades. Close the game first.
+= Documents\My Games\Halo\savegames의 프로필 폴더에 있는 savegame.bin. 2003년 PC 버전입니다. 체력, 실드, 탄약, 수류탄. 먼저 게임을 종료하세요.
+Game screen: health, shield, ammo and grenades
+= 게임 화면: 체력, 실드, 탄약, 수류탄
+Shield (%)
+= 실드(%)
+Battery used (%)
+= 배터리 사용량(%)
+Heroic
+= 영웅
+
+# Thief Gold
+
+A file such as game0001.sav from the SAVES folder of the game. Health is listed once you've been hurt. Health, arrows, potions and bombs. Close the game first.
+= 게임의 SAVES 폴더에 있는 game0001.sav 같은 파일. 체력은 다친 적이 있을 때 표시됩니다. 체력, 화살, 물약, 폭탄. 먼저 게임을 종료하세요.
+Game screen: health, arrows, potions and bombs
+= 게임 화면: 체력, 화살, 물약, 폭탄
+Broadhead arrows
+= 넓은 촉 화살
+Water arrows
+= 물 화살
+Fire arrows
+= 불 화살
+Moss arrows
+= 이끼 화살
+Gas arrows
+= 가스 화살
+Rope arrows
+= 밧줄 화살
+Vine arrows
+= 덩굴 화살
+Noisemaker arrows
+= 소음 화살
+Speed potions
+= 속도 물약
+Breath potions
+= 호흡 물약
+Invisibility potions
+= 투명 물약
+Slow-fall potions
+= 느린 낙하 물약
+Holy water
+= 성수
+Flash bombs
+= 섬광탄
+Flash mines
+= 섬광 지뢰
+Explosive mines
+= 폭발 지뢰
+Gas mines
+= 가스 지뢰
+Scouting orbs
+= 정찰 구슬
+Frogbeast eggs
+= 개구리 괴물 알
+Loot from finished missions
+= 완료한 임무의 전리품
+Kills in finished missions
+= 완료한 임무의 처치 수
+
+Garrett
+= Garrett
+
+# Blood
+
+GAME0000.SAV or the like, from the game folder. Saves from the unpatched first release and from newer ports of the game can't be opened. Health, armor, ammo, weapons and items. Close the game first.
+= 게임 폴더에 있는 GAME0000.SAV 등의 파일. 패치하지 않은 초기 버전과 최신 이식판의 세이브는 열 수 없습니다. 체력, 방어구, 탄약, 무기, 아이템. 먼저 게임을 종료하세요.
+Pitchfork
+= 쇠스랑
+Dynamite bundles
+= 다이너마이트 묶음
+Spray can
+= 스프레이 캔
+Tesla cannon
+= 테슬라 캐논
+Life leech
+= 생명 흡수기
+Voodoo doll
+= 부두 인형
+Proximity dynamite
+= 근접 다이너마이트
+Remote dynamite
+= 원격 다이너마이트
+Napalm cans
+= 네이팜 통
+Spray can fuel
+= 스프레이 캔 잔량
+Tesla charges
+= 테슬라 충전량
+Trapped souls
+= 갇힌 영혼
+Voodoo doll pins
+= 부두 인형 바늘
+Doctor's bag (%)
+= 의사 가방(%)
+Diving suit (%)
+= 잠수복(%)
+Crystal ball (%)
+= 수정 구슬(%)
+Beast vision (%)
+= 야수의 시야(%)
+Jump boots (%)
+= 점프 부츠(%)
+Spirit armor
+= 영혼 방어구
+
+# Oddworld: Abe's Oddysee
+
+A .sav file from the game folder. Rescued and killed together can't pass 99. Rescued Mudokons. Close the game first.
+= 게임 폴더에 있는 .sav 파일. 구출과 사망의 합은 99를 넘을 수 없습니다. 구출한 무도콘. 먼저 게임을 종료하세요.
+Game screen: rescued Mudokons
+= 게임 화면: 구출한 무도콘
+Rescued
+= 구출
+Mudokons
+= 무도콘
+
+# Oddworld: Abe's Exoddus
+
+A .sav file from the game folder. Rescued and killed together can't pass 300. Rescued Mudokons. Close the game first.
+= 게임 폴더에 있는 .sav 파일. 구출과 사망의 합은 300을 넘을 수 없습니다. 구출한 무도콘. 먼저 게임을 종료하세요.
+
+# Blade Runner
+
+A .SAV file from the SAVE folder in the game folder. Saves made by ScummVM can't be opened. Chinyen, difficulty and special ammo. Close the game first.
+= 게임 폴더의 SAVE 폴더에 있는 .SAV 파일. ScummVM에서 만든 세이브는 열 수 없습니다. 친옌, 난이도, 특수 탄약. 먼저 게임을 종료하세요.
+Game screen: chinyen, difficulty and special ammo
+= 게임 화면: 친옌, 난이도, 특수 탄약
+McCoy
+= 맥코이
+Chinyen
+= 친옌
+Bullet Bob's rounds
+= 불릿 밥의 탄약
+Izo's rounds
+= 이조의 탄약
+
+# Beyond Good & Evil
+
+slot0.sav to slot4.sav, in the game folder. Units. Close the game first.
+= 게임 폴더에 있는 slot0.sav ~ slot4.sav. 유닛. 먼저 게임을 종료하세요.
+Game screen: units
+= 게임 화면: 유닛
+
+# Vampire: The Masquerade - Redemption
+
+The file !main.nsg in the folder of a save, such as SaveGames\SP0 in the game folder. Money, experience, health, blood, humanity, strength, dexterity and stamina. Close the game first.
+= 게임 폴더의 SaveGames\SP0 같은 세이브 폴더에 있는 !main.nsg 파일. 돈, 경험치, 체력, 혈액, 인간성, 힘, 민첩, 체력. 먼저 게임을 종료하세요.
+Game screen: money, experience, health, blood, humanity, strength, dexterity and stamina
+= 게임 화면: 돈, 경험치, 체력, 혈액, 인간성, 힘, 민첩, 체력
+
+# Command & Conquer: Renegade
+
+A .sav file from the Data\save folder in the game folder. Health, armor and ammo. Close the game first.
+= 게임 폴더의 Data\save 폴더에 있는 .sav 파일. 체력, 방어구, 탄약. 먼저 게임을 종료하세요.
 100cc: Flower Cup
 = 100cc: 플라워컵
 
@@ -58337,6 +58694,175 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = 게임 화면: 크리스탈, Rot, 체력 강화, 능력, 모자
 
+# Deadpool
+
+The .profile file from Documents\My Games\Deadpool\SaveData. Deadpool points, weapons and upgrades. Close the game first.
+= 문서\My Games\Deadpool\SaveData에 있는 .profile 파일. 데드풀 포인트, 무기, 업그레이드. 먼저 게임을 종료하세요.
+Game screen: Deadpool points, weapons and upgrades
+= 게임 화면: 데드풀 포인트, 무기, 업그레이드
+Bear traps
+= 곰덫
+Bigger momentum bonus
+= 모멘텀 보너스 증가
+Carry more items
+= 아이템 소지량 증가
+Charge speed
+= 충전 속도
+Charged pulse rifle shots
+= 펄스 라이플 충전 사격
+Combo
+= 콤보
+Combos restore health
+= 콤보로 체력 회복
+Critical hits in combos
+= 콤보 중 치명타
+Critical hits more often
+= 치명타 빈도 증가
+DP gain
+= DP 획득량
+Deadpool points
+= 데드풀 포인트
+Evade several times
+= 연속 회피
+Flaming pistol shots
+= 화염 권총탄
+Health restored more often
+= 체력 회복 빈도 증가
+Hit back when knocked out of a combo
+= 콤보가 끊길 때 반격
+Invincible during momentum attacks
+= 모멘텀 공격 중 무적
+Katanas
+= 카타나
+Land mines
+= 지뢰
+Less damage when knocked out of a combo
+= 콤보가 끊길 때 피해 감소
+Magazine size
+= 탄창 용량
+Momentum back from ranged momentum attacks
+= 원거리 모멘텀 공격 시 모멘텀 회복
+Momentum bonus more often
+= 모멘텀 보너스 빈도 증가
+Momentum from combos
+= 콤보로 모멘텀 획득
+Momentum lasts longer
+= 모멘텀 지속 시간 증가
+Momentum when knocked out of a combo
+= 콤보가 끊길 때 모멘텀 획득
+More ammo
+= 탄약 증가
+More health
+= 체력 증가
+More health restored
+= 체력 회복량 증가
+Pulse rifles
+= 펄스 라이플
+Sai
+= 사이
+Sledgehammers
+= 대형 망치
+Stronger critical hits
+= 치명타 피해 증가
+Stronger momentum attacks by button mashing
+= 버튼 연타로 모멘텀 공격 강화
+
+# Manhunt (2003)
+
+MANHUNT0.SAV or the like from Documents\Manhunt User Files\SaveGames. Health and ammo. Close the game first.
+= 문서\Manhunt User Files\SaveGames에 있는 MANHUNT0.SAV 등의 파일. 체력, 탄약. 먼저 게임을 종료하세요.
+Nail gun
+= 네일건
+Tranquilizer rifle
+= 마취총
+Colt Commando
+= 콜트 코만도
+Large gun
+= 대형 총기
+Small gun
+= 소형 총기
+Large gun ammo
+= 대형 총기 탄약
+Small gun ammo
+= 소형 총기 탄약
+
+# Ninja Gaiden Sigma
+
+A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence. Close the game first.
+= 문서\KoeiTecmo의 게임 폴더에 있는 .DAT 파일. 에센스. 먼저 게임을 종료하세요.
+Game screen: essence
+= 게임 화면: 에센스
+
+# Resident Evil 4 (2007)
+
+savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health and ammo. Close the game first.
+= 게임 폴더의 savedata.dat. 리메이크와 Ultimate HD Edition은 저장 형식이 다릅니다. 페세타, 체력, 탄약. 먼저 게임을 종료하세요.
+Game screen: pesetas, health and ammo
+= 게임 화면: 페세타, 체력, 탄약
+Handgun ammo
+= 권총탄
+TMP ammo
+= TMP 탄약
+Handcannon ammo
+= 핸드캐넌 탄약
+Mine-darts
+= 마인 다트
+Bowgun bolts
+= 석궁 화살
+Ashley's health
+= 애슐리의 체력
+
+# Duke Nukem Forever
+
+last.dcp from Steam's cloud folder or the game's System folder. Ego and ammo. Close the game first.
+= Steam 클라우드 폴더나 게임의 System 폴더에 있는 last.dcp. 에고, 탄약. 먼저 게임을 종료하세요.
+Game screen: ego and ammo
+= 게임 화면: 에고, 탄약
+Ego
+= 에고
+Highest ego
+= 최대 에고
+Ripper ammo
+= 리퍼 탄약
+Devastator rockets
+= 데바스테이터 로켓
+Railgun ammo
+= 레일건 탄약
+Shrink ray ammo
+= 축소 광선총 탄약
+Freeze ray ammo
+= 냉동 광선총 탄약
+AT laser ammo
+= AT 레이저 탄약
+AT captain laser ammo
+= AT 캡틴 레이저 탄약
+Enforcer gun ammo
+= 인포서 건 탄약
+Trip mines
+= 지뢰
+
+# Tony Hawk's Pro Skater 2
+
+A THPS2 CAREER .SAV file from the game folder. Cash and skater stats. Close the game first.
+= 게임 폴더의 THPS2 CAREER .SAV 파일. 현금, 스케이터 능력치. 먼저 게임을 종료하세요.
+Game screen: cash and skater stats
+= 게임 화면: 현금, 스케이터 능력치
+Skaters
+= 스케이터
+Hangtime
+= 체공 시간
+Ollie
+= 올리
+Landing
+= 착지
+Switch stance
+= 스위치 스탠스
+Rail balance
+= 레일 균형
+Lip balance
+= 립 균형
+Manuals
+= 매뉴얼
 Two-handed melee
 = 양손 근접
 
