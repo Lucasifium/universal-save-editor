@@ -5,6 +5,7 @@
 - Game search takes short names and numbers either way (bg3, gta 5, dark souls iii), other names a game is known by, and small typos. The closest match comes first.
 - The game list can be grouped by series or genre.
 - When a save fits more than one game, you can switch between their screens.
+- Find my game's saves also looks where Unreal, Ren'Py and Flash games save on Linux and macOS, in games installed inside Wine and Proton prefixes, and in the folder Windows uses for old games installed under Program Files.
 - WEBFISHING: tick the lures, bait, clothes, looks and titles you own.
 - Neon White: medals, gifts and best times for every level and side quest, plus missions and level rushes.
 - My Time at Sandrock: knowledge points and friendships.

@@ -35,7 +35,7 @@ fn base_folders(base: Base) -> &'static [&'static [&'static str]] {
         Base::SavedGames => &[&["Saved Games"]],
         Base::UserProfile => &[&["Users", "*"], &["home", "*"]],
         Base::SteamUser(_) => &[&["userdata", "*"]],
-        Base::SteamGame(_) => &[&["common"]],
+        Base::SteamGame(_) => &[&["common"], &["GOG Games"], &["GOG Galaxy", "Games"], &["Epic Games"], &["Program Files (x86)"], &["Program Files"]],
         Base::ProgramFilesX86 => &[&["Program Files (x86)"], &["Program Files"]],
         Base::ProgramData => &[&["ProgramData"]],
         Base::UnityPrefs | Base::GamePass(_) => &[],
