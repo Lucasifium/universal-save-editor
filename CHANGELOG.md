@@ -480,6 +480,11 @@
 - Police Simulator: conduct points, handcuffs, taser cartridges and ammo, with the districts by name.
 - Dead Island: weapon condition and upgrades, loaded rounds, crafting parts and supplies.
 - High on Life: Warp Crystals.
+- Warhammer 40,000: Rogue Trader: characteristics, skills and experience of each companion, colony resources, medikits, grenades and drugs.
+- My Summer Car: fill the fluids, renew worn parts, tune the engine and tighten every bolt.
+- Clicker Heroes: ancients, relics and mercenaries, and current versions' exported saves can be edited.
+- HoloCure: G ranks, stages, weapons, items and outfits.
+- Mon Bazou: every vehicle's fuel, distance and plate, the sugar shack and the bills.
 
 ## 0.9.16
 

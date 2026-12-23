@@ -399,6 +399,7 @@ pub static SPECS: &[Spec] = &[
     FANTASIAN,
     DONT_STARVE,
     MON_BAZOU,
+    MON_BAZOU_VEHICLES,
     DEAD_ISLAND,
     CHRONO_CROSS,
     TOV,

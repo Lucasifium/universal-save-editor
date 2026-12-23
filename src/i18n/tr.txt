@@ -1,5 +1,350 @@
 # src/app.rs
 
+Open a save_n.dat from %LOCALAPPDATA%\\HoloCure. Close the game first.
+= %LOCALAPPDATA%\HoloCure içinden bir save_n.dat aç. Önce oyunu kapat.
+
+Game screen: gold, rubies, hero souls, ancient souls, zones reached, multipliers, and the levels of every hero, ancient, outsider, relic and mercenary
+= Oyun ekranı: altın, yakut, kahraman ruhları, kadim ruhlar, ulaşılan bölgeler, çarpanlar ve tüm kahraman, kadim, yabancı, kalıntı ve paralı askerlerin seviyeleri
+
+Game screen: HoloCoins, every upgrade level, each idol's G rank, fandom tears, and the stages, weapons, items and outfits you have unlocked
+= Oyun ekranı: HoloCoins, tüm yükseltme seviyeleri, her idolün G rütbesi, hayran gözyaşları ve açılmış bölümler, silahlar, eşyalar ve kıyafetler
+
+Game screen: cash, the player's meters, the clock, the sugar shack, bills and fuel (marguerite.txt), and the fuel, distance and plate of every vehicle (braaaap.txt)
+= Oyun ekranı: para, oyuncunun göstergeleri, saat, şurup kulübesi, faturalar ve yakıt (marguerite.txt) ile her aracın yakıtı, mesafesi ve plakası (braaaap.txt)
+
+Game screen: money, needs and bills, the Satsuma's fluids, wear, tuning and bolts, the fuel of the other vehicles, and the keys
+= Oyun ekranı: para, ihtiyaçlar ve faturalar, Satsuma'nın sıvıları, aşınması, ayarı ve cıvataları, diğer araçların yakıtı ve anahtarlar
+
+Day and time
+= Gün ve saat
+
+Open defaultES2File.txt. Money is in marks. The needs run from 0 (fine) to 100 (passing out).
+= defaultES2File.txt dosyasını aç. Para mark cinsindendir. İhtiyaçlar 0 (iyi) ile 100 (bayılma) arasındadır.
+
+Open marguerite.txt from a save's folder for the player, and braaaap.txt beside it for the vehicles. Close the game first.
+= Oyuncu için bir kaydın klasöründeki marguerite.txt'yi, araçlar için yanındaki braaaap.txt'yi aç. Önce oyunu kapat.
+
+The exported save text (Settings, Save) or the Steam version's save. The game keeps very large numbers such as gold as text, and they are edited that way.
+= Dışa aktarılan kayıt metni (Ayarlar, Kaydet) ya da Steam sürümünün kaydı. Altın gibi çok büyük sayılar metin olarak tutulur ve öyle düzenlenir.
+
+Drunkenness
+= Sarhoşluk
+
+Body weight
+= Vücut ağırlığı
+
+Unpaid fines
+= Ödenmemiş cezalar
+
+Unpaid electricity bill
+= Ödenmemiş elektrik faturası
+
+Unpaid phone bill
+= Ödenmemiş telefon faturası
+
+Lottery jackpot
+= Piyango ikramiyesi
+
+G rank
+= G rütbesi
+
+Fandom tears
+= Hayran gözyaşları
+
+Tears
+= Gözyaşları
+
+Ancients
+= Kadimler
+
+Hero souls spent
+= Harcanan kahraman ruhları
+
+Extra lives
+= Ek canlar
+
+Sugar shack
+= Şurup kulübesi
+
+Water in the tank
+= Depodaki su
+
+Water in the evaporator
+= Buharlaştırıcıdaki su
+
+Syrup
+= Şurup
+
+Lids at the canning machine
+= Konserve makinesindeki kapaklar
+
+Logs on the slab
+= Zemindeki kütükler
+
+Fuel in the generator
+= Jeneratördeki yakıt
+
+Fuel in the speedway tank
+= Yarış pisti deposundaki yakıt
+
+Cheese curds at the fryer
+= Fritözdeki peynir taneleri
+
+Compost at the cottage
+= Kulübedeki kompost
+
+Fertilizer at the cottage
+= Kulübedeki gübre
+
+Fertilizer in the bunker
+= Sığınaktaki gübre
+
+Best drag time
+= En iyi drag süresi
+
+Best track time
+= En iyi pist süresi
+
+Best oval time
+= En iyi oval süresi
+
+Derbies won
+= Kazanılan derbiler
+
+braaaap.txt from a save's folder. Your cash is in marguerite.txt beside it. Close the game first.
+= Bir kaydın klasöründeki braaaap.txt. Paran yanındaki marguerite.txt içinde. Önce oyunu kapat.
+
+Distance (km)
+= Mesafe (km)
+
+Plate
+= Plaka
+
+Main car
+= Ana araba
+
+Race car
+= Yarış arabası
+
+Aluminium trailer
+= Alüminyum römork
+
+Dolly trailer
+= Dolly römork
+
+Wood splitter
+= Odun yarma makinesi
+
+Engine oil
+= Motor yağı
+
+Coolant, stock radiator
+= Soğutma suyu, standart radyatör
+
+Coolant, racing radiator
+= Soğutma suyu, yarış radyatörü
+
+Brake fluid, front
+= Fren hidroliği, ön
+
+Brake fluid, rear
+= Fren hidroliği, arka
+
+Clutch fluid
+= Debriyaj hidroliği
+
+Alternator
+= Alternatör
+
+Crankshaft
+= Krank mili
+
+Fuel pump
+= Yakıt pompası
+
+Head gasket
+= Silindir kapak contası
+
+Piston {0}
+= Piston {0}
+
+Rocker shaft
+= Külbütör mili
+
+Starter
+= Marş motoru
+
+Water pump
+= Su pompası
+
+Tire, front left
+= Lastik, sol ön
+
+Tire, front right
+= Lastik, sağ ön
+
+Tire, rear left
+= Lastik, sol arka
+
+Tire, rear right
+= Lastik, sağ arka
+
+Spark timing
+= Ateşleme zamanı
+
+Fan belt tightness
+= Kayış gerginliği
+
+Camshaft gear angle
+= Eksantrik dişlisi açısı
+
+Stock carburetor
+= Standart karbüratör
+
+Twin carburetors
+= Çift karbüratör
+
+Racing carburetor {0}
+= Yarış karbüratörü {0}
+
+Intake valve {0}
+= Emme supabı {0}
+
+Exhaust valve {0}
+= Egzoz supabı {0}
+
+Wheel alignment, left
+= Rot ayarı, sol
+
+Wheel alignment, right
+= Rot ayarı, sağ
+
+Final gear ratio
+= Son dişli oranı
+
+{0}: distance
+= {0}: mesafe
+
+Fuel and distance
+= Yakıt ve mesafe
+
+Diesel can
+= Dizel bidonu
+
+Fluids
+= Sıvılar
+
+Fill the Satsuma's fluids
+= Satsuma'nın sıvılarını doldur
+
+Fills the fuel, coolant, brake and clutch fluid, and the oil with fresh oil.
+= Yakıtı, soğutma suyunu, fren ve debriyaj hidroliğini doldurur, taze yağ koyar.
+
+Dirt in the oil
+= Yağdaki kir
+
+Renew worn parts
+= Aşınmış parçaları yenile
+
+Sets the engine parts and the tires on the car back to 100.
+= Motor parçalarını ve takılı lastikleri 100'e getirir.
+
+A new part is at 100.
+= Yeni bir parça 100'dür.
+
+Tuning
+= Ayar
+
+Tune the engine
+= Motoru ayarla
+
+Sets the valves, carburetors, timing, belt and wheel alignment to good values. The gear ratio stays.
+= Supapları, karbüratörleri, ateşlemeyi, kayışı ve rot ayarını iyi değerlere getirir. Dişli oranı değişmez.
+
+Tighten every bolt
+= Tüm cıvataları sık
+
+Tightens the bolts of every part that is on the car.
+= Arabaya takılı her parçanın cıvatalarını sıkar.
+
+Loose bolts
+= Gevşek cıvatalar
+
+{0} of {1} tight
+= {0} / {1} sıkı
+
+Rogue Trader
+= Serbest tüccar
+
+Characteristics
+= Karakter özellikleri
+
+Coercion
+= Zorlama
+
+Medicae
+= Medicae
+
+Movement points
+= Hareket puanı
+
+Fellowship
+= Dostluk
+
+Psy rating
+= Psişik derece
+
+Weapon skill
+= Yakın dövüş becerisi
+
+Ballistic skill
+= Atış becerisi
+
+Carouse
+= Eğlence
+
+Lore (Imperium)
+= Bilgi (Imperium)
+
+Lore (Warp)
+= Bilgi (Warp)
+
+Lore (Xenos)
+= Bilgi (Xenos)
+
+Tech-use
+= Teknoloji kullanımı
+
+Colony resources
+= Koloni kaynakları
+
+Contentment (base)
+= Memnuniyet (temel)
+
+Efficiency (base)
+= Verimlilik (temel)
+
+Security (base)
+= Güvenlik (temel)
+
+Experience and turns
+= Deneyim ve turlar
+
+Medikits, grenades and drugs
+= Sağlık kitleri, el bombaları ve ilaçlar
+
+Base values, before level-ups, talents and gear.
+= Seviye atlamaları, yetenekler ve ekipman eklenmeden önceki temel değerler.
+
+What is added here comes on top of the characteristic behind the skill.
+= Buraya eklenen, becerinin dayandığı özelliğin üzerine eklenir.
+
+More experience gives level-ups to pick in the game.
+= Daha fazla deneyim, oyunda seçilecek seviye atlamaları verir.
+
+Game screen: scrap, Profit Factor, reputation, colony resources, the characteristics and skills of the party, medikits, grenades and drugs, and the difficulty
+= Oyun ekranı: hurda, kâr faktörü, itibar, koloni kaynakları, grubun özellikleri ve becerileri, sağlık kitleri, el bombaları ve ilaçlar ile zorluk
+
 Close the game before you save here. What you carry and what is in storage are in the same lists.
 = Burada kaydetmeden önce oyunu kapatın. Üzerinizdekiler ve depodakiler aynı listelerdedir.
 
@@ -11765,9 +12110,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = AppData\LocalLow\niceplay games\Potion Craft\SavesSteam içinden bir .pcsave dosyası (iki parça olarak gösterilir: kaydın adı ve günü, ardından oyun durumu). Düzenlemeden önce oyunu kapatın.
 
-A save_n.dat from %LOCALAPPDATA%\\HoloCure (base64 JSON, unpacked and packed again). HoloCoins and the level of each upgrade.
-= %LOCALAPPDATA%\HoloCure içinden bir save_n.dat (base64 JSON, açılıp yeniden paketlenir). HoloCoins ve her yükseltmenin seviyesi.
-
 ATK
 = SLD
 
@@ -20382,9 +20724,6 @@ The Planet Crafter
 The Secret Aquarium
 = The Secret Aquarium
 
-The Steam version's save (a text key, then base64 of raw-deflated JSON; both handled for you). Gold, rubies, hero souls, ancient souls, zones and each hero's and outsider's level. Numbers the game keeps as text (gold, primal souls) are edited as text.
-= Steam sürümünün kaydı (bir metin anahtarı, ardından raw-deflate JSON'un base64'ü; ikisi de sizin için işlenir). Altın, yakutlar, kahraman ruhları, kadim ruhlar, bölgeler ve her kahraman ile yabancının seviyesi. Oyunun metin olarak tuttuğu sayılar (altın, ilkel ruhlar) metin olarak düzenlenir.
-
 The Vigilante
 = The Vigilante
 
@@ -21338,9 +21677,6 @@ carried
 
 count
 = adet
-
-defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
-= defaultES2File.txt (items.txt mağaza eşyalarını içerir). Para mark cinsindendir. İhtiyaçlar 0 (iyi) ile 100 (bayılma) arasındadır; açlık, susuzluk ve diğerlerini düşük ayarlamak en iyisidir.
 
 The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one. Close the game first.
 = Oyun her yuva için dönüşümlü dört dosya tutar (drg_save_slot<n>_0 - _3): en yenisini düzenleyin. Önce oyunu kapatın.
@@ -36192,9 +36528,6 @@ Game screen: Gold, the five strategy tomes and every officer's Health, Attack, D
 Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own
 = Oyun ekranı: Gelişim Puanları, Mücevherler, her subayın sağlığı, Musou'su, saldırısı, savunması ve hızı ile sahip olduğunuz silah nitelik küreleri ve üretim malzemeleri
 
-Game screen: HoloCoins and the levels of every Holo House upgrade (ATK, HP, SPD, crit, pickup range, haste, damage resistance, regen, EXP, money gain, rerolls and the rest). The save_n.dat is base64 JSON, unpacked and packed again
-= Oyun ekranı: HoloCoins ve her Holo House yükseltmesinin seviyeleri (ATK, HP, SPD, kritik, toplama menzili, hızlanma, hasar direnci, yenilenme, EXP, para kazancı, yeniden çevirmeler ve gerisi). save_n.dat base64 JSON'dur, açılır ve yeniden paketlenir
-
 Game screen: Kiryu's money and each character's HP and heat; the MessagePack save is decrypted with the game's key and its checksum kept right, every other value in the Tree
 = Oyun ekranı: Kiryu'nun parası ile her karakterin HP'si ve heat değeri; MessagePack kaydının şifresi oyunun anahtarıyla çözülür ve sağlama toplamı doğru tutulur, diğer her değer Ağaç'ta
 
@@ -36266,9 +36599,6 @@ Game screen: cash, fuel, ammunition, supplies and the day of the expedition
 
 Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
 = Oyun ekranı: profilin nakdi, seviyesi, XP'si ile yetenek ve avantaj puanları; ADF dosyasının kendi tür tanımlarından okunur ve yerinde düzenlenir
-
-Game screen: cash, the player's meters and the hard mode and permadeath flags (marguerite.txt); the vehicle, garden and other files open for Tree editing
-= Oyun ekranı: nakit, oyuncunun göstergeleri ile zor mod ve kalıcı ölüm bayrakları (marguerite.txt)
 
 Game screen: cash
 = Oyun ekranı: nakit
@@ -36516,9 +36846,6 @@ Game screen: gold, popularity, karma, experience and the whole inventory (ingred
 Game screen: gold, relic dust, soul, spire shards and every hero's level, experience and skill points. The save container is opened and packed again
 = Oyun ekranı: altın, kalıntı tozu, ruh, kule kırıkları ve her kahramanın seviyesi, deneyimi ve yetenek puanları. Kayıt kapsayıcısı açılır ve yeniden paketlenir
 
-Game screen: gold, rubies, hero souls, ancient souls, zones reached, multipliers and every hero's and outsider's level. The save's base64 and deflate packing is handled
-= Oyun ekranı: altın, yakutlar, kahraman ruhları, kadim ruhlar, ulaşılan bölgeler, çarpanlar ve her kahraman ile outsider'ın seviyesi. Kaydın base64 ve deflate paketlemesi işlenir
-
 Game screen: gold, runs, wins, streaks and play time. The JSON held inside the save's strings is opened and written back as strings
 = Oyun ekranı: altın, turlar, galibiyetler, seriler ve oynama süresi. Kaydın dizelerinin içindeki JSON açılır ve dize olarak geri yazılır
 
@@ -36611,9 +36938,6 @@ Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP
 
 Game screen: money and face, cop and triad XP. The save is unscrambled and scrambled again, with its checksum, on save
 = Oyun ekranı: para ve yüz, polis ve triad XP'si. Kaydın karıştırması geri alınır ve kaydederken sağlama toplamıyla yeniden karıştırılır
-
-Game screen: money and the needs (hunger, thirst, fatigue, stress, urine, dirtiness); every other single value of the Easy Save 2 file by name
-= Oyun ekranı: para ve ihtiyaçlar (açlık, susuzluk, yorgunluk, stres, idrar, kirlilik); Easy Save 2 dosyasının diğer her tekil değeri adıyla
 
 Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, the Zen Garden's plants, and the mini-game and puzzle trophies (with Win all buttons)
 = Oyun ekranı: para, Adventure seviyesi ve tamamlamalar, Crazy Dave'in dükkânı, erzak, Survival ilerlemesi Zen Garden'ın bitkileri ile mini oyun ve bulmaca kupaları (Hepsini kazan düğmeleriyle)
@@ -36737,9 +37061,6 @@ Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max cra
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition
 = Oyun ekranı: skor, canlar, seviye, can, mana, dört istatistik, harcanacak puanlar ve her silahın cephanesi
-
-Game screen: scrap, Profit Factor, the Navigator's insight, difficulty settings and reputation with each faction; every other value is in the Tree. Read from the same save family as the Pathfinder games
-= Oyun ekranı: hurda, Profit Factor, Kılavuz'un sezgisi, zorluk ayarları ve her hizipteki itibar; diğer tüm değerler Ağaç'ta.
 
 Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, population and levels, the squad level, and each squad member's level, XP, health, sanity and mutation points
 = Oyun ekranı: hurda, silah parçaları ve tıbbi paketler, Ark'ın eser puanları, nüfusu ve seviyeleri, takım seviyesi ile her takım üyesinin seviyesi, XP'si, canı, akıl sağlığı ve mutasyon puanları
@@ -46933,8 +47254,8 @@ The Sims 3 save: households, funds, Sims, lifetime reward points and skills are 
 The Sims 2 neighbourhood: families, funds and Sims are shown; changed parts are stored uncompressed when you save. Close the game first.
 = The Sims 2 mahallesi: aileler, para ve Sim'ler gösterilir; değişen kısımlar kaydederken sıkıştırılmadan saklanır. Önce oyunu kapatın.
 
-Pathfinder save: its party, money and header are shown together; changed parts are written back with their checksums.
-= Pathfinder kaydı: grubu, parası ve başlığı birlikte gösterilir; değişen kısımlar sağlama toplamlarıyla geri yazılır.
+The party, money and header are shown together; changed parts are written back with their checksums.
+= Grup, para ve başlık birlikte gösterilir; değişen kısımlar sağlama toplamlarıyla geri yazılır.
 
 Baldur's Gate 3 save: the party summary is shown read-only.
 = Baldur's Gate 3 kaydı: grup özeti salt okunur gösterilir.

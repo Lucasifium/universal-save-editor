@@ -1,5 +1,350 @@
 # src/app.rs
 
+Open a save_n.dat from %LOCALAPPDATA%\\HoloCure. Close the game first.
+= %LOCALAPPDATA%\HoloCure の save_n.dat を開いてください。先にゲームを終了してください。
+
+Game screen: gold, rubies, hero souls, ancient souls, zones reached, multipliers, and the levels of every hero, ancient, outsider, relic and mercenary
+= ゲーム画面: ゴールド、ルビー、ヒーローソウル、古代の魂、到達ゾーン、倍率、ヒーロー・古代神・アウトサイダー・レリック・傭兵のレベル
+
+Game screen: HoloCoins, every upgrade level, each idol's G rank, fandom tears, and the stages, weapons, items and outfits you have unlocked
+= ゲーム画面: HoloCoins、各強化のレベル、アイドルごとのGランク、ファンダムの涙、解放済みのステージ・武器・アイテム・衣装
+
+Game screen: cash, the player's meters, the clock, the sugar shack, bills and fuel (marguerite.txt), and the fuel, distance and plate of every vehicle (braaaap.txt)
+= ゲーム画面: 所持金、プレイヤーのメーター、時刻、シュガーシャック、請求書と燃料（marguerite.txt）、全車両の燃料・走行距離・ナンバー（braaaap.txt）
+
+Game screen: money, needs and bills, the Satsuma's fluids, wear, tuning and bolts, the fuel of the other vehicles, and the keys
+= ゲーム画面: お金、欲求、請求書、Satsumaの油脂類・摩耗・調整・ボルト、ほかの車両の燃料、鍵
+
+Day and time
+= 日付と時刻
+
+Open defaultES2File.txt. Money is in marks. The needs run from 0 (fine) to 100 (passing out).
+= defaultES2File.txt を開いてください。お金の単位はマルッカです。欲求は0（良好）から100（気絶）までです。
+
+Open marguerite.txt from a save's folder for the player, and braaaap.txt beside it for the vehicles. Close the game first.
+= プレイヤーはセーブのフォルダーの marguerite.txt、車両は隣の braaaap.txt を開いてください。先にゲームを終了してください。
+
+The exported save text (Settings, Save) or the Steam version's save. The game keeps very large numbers such as gold as text, and they are edited that way.
+= 書き出したセーブのテキスト（設定 > セーブ）またはSteam版のセーブです。ゴールドなどの巨大な数値はテキストとして保存されており、そのまま編集します。
+
+Drunkenness
+= 酔い
+
+Body weight
+= 体重
+
+Unpaid fines
+= 未払いの罰金
+
+Unpaid electricity bill
+= 未払いの電気代
+
+Unpaid phone bill
+= 未払いの電話代
+
+Lottery jackpot
+= 宝くじの賞金
+
+G rank
+= Gランク
+
+Fandom tears
+= ファンダムの涙
+
+Tears
+= 涙
+
+Ancients
+= 古代神
+
+Hero souls spent
+= 使ったヒーローソウル
+
+Extra lives
+= 追加ライフ
+
+Sugar shack
+= シュガーシャック
+
+Water in the tank
+= タンクの水
+
+Water in the evaporator
+= 蒸発器の水
+
+Syrup
+= シロップ
+
+Lids at the canning machine
+= 缶詰機のふた
+
+Logs on the slab
+= 台の上の丸太
+
+Fuel in the generator
+= 発電機の燃料
+
+Fuel in the speedway tank
+= レース場タンクの燃料
+
+Cheese curds at the fryer
+= フライヤーのチーズカード
+
+Compost at the cottage
+= コテージの堆肥
+
+Fertilizer at the cottage
+= コテージの肥料
+
+Fertilizer in the bunker
+= バンカーの肥料
+
+Best drag time
+= ドラッグ最速タイム
+
+Best track time
+= サーキット最速タイム
+
+Best oval time
+= オーバル最速タイム
+
+Derbies won
+= ダービー勝利数
+
+braaaap.txt from a save's folder. Your cash is in marguerite.txt beside it. Close the game first.
+= セーブのフォルダーにある braaaap.txt です。所持金は隣の marguerite.txt にあります。先にゲームを終了してください。
+
+Distance (km)
+= 走行距離 (km)
+
+Plate
+= ナンバープレート
+
+Main car
+= メインカー
+
+Race car
+= レースカー
+
+Aluminium trailer
+= アルミトレーラー
+
+Dolly trailer
+= ドリートレーラー
+
+Wood splitter
+= 薪割り機
+
+Engine oil
+= エンジンオイル
+
+Coolant, stock radiator
+= 冷却水（純正ラジエーター）
+
+Coolant, racing radiator
+= 冷却水（レース用ラジエーター）
+
+Brake fluid, front
+= ブレーキ液（前）
+
+Brake fluid, rear
+= ブレーキ液（後）
+
+Clutch fluid
+= クラッチ液
+
+Alternator
+= オルタネーター
+
+Crankshaft
+= クランクシャフト
+
+Fuel pump
+= 燃料ポンプ
+
+Head gasket
+= ヘッドガスケット
+
+Piston {0}
+= ピストン {0}
+
+Rocker shaft
+= ロッカーシャフト
+
+Starter
+= スターター
+
+Water pump
+= ウォーターポンプ
+
+Tire, front left
+= タイヤ（左前）
+
+Tire, front right
+= タイヤ（右前）
+
+Tire, rear left
+= タイヤ（左後）
+
+Tire, rear right
+= タイヤ（右後）
+
+Spark timing
+= 点火時期
+
+Fan belt tightness
+= ファンベルトの張り
+
+Camshaft gear angle
+= カムギアの角度
+
+Stock carburetor
+= 純正キャブレター
+
+Twin carburetors
+= ツインキャブレター
+
+Racing carburetor {0}
+= レース用キャブレター {0}
+
+Intake valve {0}
+= 吸気バルブ {0}
+
+Exhaust valve {0}
+= 排気バルブ {0}
+
+Wheel alignment, left
+= アライメント（左）
+
+Wheel alignment, right
+= アライメント（右）
+
+Final gear ratio
+= 最終減速比
+
+{0}: distance
+= {0}：走行距離
+
+Fuel and distance
+= 燃料と走行距離
+
+Diesel can
+= 軽油缶
+
+Fluids
+= 油脂類と水
+
+Fill the Satsuma's fluids
+= Satsumaの油脂類と水を満タンに
+
+Fills the fuel, coolant, brake and clutch fluid, and the oil with fresh oil.
+= 燃料、冷却水、ブレーキ液、クラッチ液を満たし、オイルを新品にします。
+
+Dirt in the oil
+= オイルの汚れ
+
+Renew worn parts
+= 摩耗した部品を新品に
+
+Sets the engine parts and the tires on the car back to 100.
+= エンジン部品と装着中のタイヤを100に戻します。
+
+A new part is at 100.
+= 新品は100です。
+
+Tuning
+= チューニング
+
+Tune the engine
+= エンジンを調整
+
+Sets the valves, carburetors, timing, belt and wheel alignment to good values. The gear ratio stays.
+= バルブ、キャブレター、点火時期、ベルト、アライメントを適正値にします。減速比はそのままです。
+
+Tighten every bolt
+= すべてのボルトを締める
+
+Tightens the bolts of every part that is on the car.
+= 車に付いているすべての部品のボルトを締めます。
+
+Loose bolts
+= 緩んだボルト
+
+{0} of {1} tight
+= {1}本中{0}本が締まっています
+
+Rogue Trader
+= ローグトレーダー
+
+Characteristics
+= 特性値
+
+Coercion
+= 威圧
+
+Medicae
+= メディカエ
+
+Movement points
+= 移動ポイント
+
+Fellowship
+= 協調性
+
+Psy rating
+= サイ・レーティング
+
+Weapon skill
+= 近接技能
+
+Ballistic skill
+= 射撃技能
+
+Carouse
+= 酒宴
+
+Lore (Imperium)
+= 知識（帝国）
+
+Lore (Warp)
+= 知識（ワープ）
+
+Lore (Xenos)
+= 知識（ゼノ）
+
+Tech-use
+= 技術利用
+
+Colony resources
+= 植民地の資源
+
+Contentment (base)
+= 満足度（基本値）
+
+Efficiency (base)
+= 効率（基本値）
+
+Security (base)
+= 治安（基本値）
+
+Experience and turns
+= 経験値とターン
+
+Medikits, grenades and drugs
+= メディキット、グレネード、薬物
+
+Base values, before level-ups, talents and gear.
+= レベルアップ、タレント、装備を加える前の基本値です。
+
+What is added here comes on top of the characteristic behind the skill.
+= ここで加えた値は、そのスキルの元になる特性値に上乗せされます。
+
+More experience gives level-ups to pick in the game.
+= 経験値を増やすと、ゲーム内で選べるレベルアップが得られます。
+
+Game screen: scrap, Profit Factor, reputation, colony resources, the characteristics and skills of the party, medikits, grenades and drugs, and the difficulty
+= ゲーム画面: スクラップ、利益係数、評判、植民地の資源、パーティーの特性値とスキル、メディキット、グレネード、薬物、難易度
+
 Close the game before you save here. What you carry and what is in storage are in the same lists.
 = ここで保存する前にゲームを終了してください。所持品と保管品は同じ一覧に表示されます。
 
@@ -11870,9 +12215,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = AppData\LocalLow\niceplay games\Potion Craft\SavesSteam の .pcsave（セーブ名と日数、ゲーム状態の2つに分けて表示）。編集前にゲームを終了してください。
 
-A save_n.dat from %LOCALAPPDATA%\\HoloCure (base64 JSON, unpacked and packed again). HoloCoins and the level of each upgrade.
-= %LOCALAPPDATA%\HoloCure の save_n.dat（base64 JSON。展開して再エンコードします）。ホロコインと各強化のレベル。
-
 ATK
 = 攻撃力
 
@@ -20385,9 +20727,6 @@ The Planet Crafter
 The Secret Aquarium
 = The Secret Aquarium
 
-The Steam version's save (a text key, then base64 of raw-deflated JSON; both handled for you). Gold, rubies, hero souls, ancient souls, zones and each hero's and outsider's level. Numbers the game keeps as text (gold, primal souls) are edited as text.
-= Steam版のセーブ(テキストキーに続くraw-deflate圧縮JSONのbase64。どちらも自動で処理されます)。ゴールド、ルビー、ヒーローソウル、古代ソウル、ゾーン、各ヒーローとアウトサイダーのレベル。ゲームがテキストで保持する数値(ゴールド、原初ソウル)はテキストとして編集します。
-
 The Vigilante
 = The Vigilante
 
@@ -21341,9 +21680,6 @@ carried
 
 count
 = 個数
-
-defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
-= defaultES2File.txt（items.txt にショップのアイテムがあります）。お金の単位はマルクです。欲求は 0（良好）から 100（失神）までで、空腹や喉の渇きなどは低めに設定するのがおすすめです。
 
 The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one. Close the game first.
 = ゲームはスロットごとに 4 つのファイル (drg_save_slot<n>_0 から _3) を順番に使います。いちばん新しいものを編集してください。先にゲームを終了してください。
@@ -36198,9 +36534,6 @@ Game screen: Gold, the five strategy tomes and every officer's Health, Attack, D
 Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own
 = ゲーム画面: Growth Points、Gems、各武将の体力、無双、攻撃、防御、速度、所持している武器属性オーブとクラフト素材
 
-Game screen: HoloCoins and the levels of every Holo House upgrade (ATK, HP, SPD, crit, pickup range, haste, damage resistance, regen, EXP, money gain, rerolls and the rest). The save_n.dat is base64 JSON, unpacked and packed again
-= ゲーム画面: HoloCoins と、すべての Holo House アップグレードのレベル (ATK、HP、SPD、クリティカル、拾得範囲、ヘイスト、ダメージ耐性、リジェネ、EXP、お金の獲得量、リロールなど)。save_n.dat は base64 の JSON で、展開して再び圧縮します
-
 Game screen: Kiryu's money and each character's HP and heat; the MessagePack save is decrypted with the game's key and its checksum kept right, every other value in the Tree
 = ゲーム画面: Kiryu の所持金と各キャラクターの HP およびヒート。MessagePack のセーブはゲームのキーで復号し、チェックサムを正しく保ちます。その他の値はすべてツリーに表示されます
 
@@ -36272,9 +36605,6 @@ Game screen: cash, fuel, ammunition, supplies and the day of the expedition
 
 Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
 = ゲーム画面: プロフィールの所持金、レベル、XP、スキルポイントとパークポイント。ADF ファイル自身の型定義から読み取り、その場で編集します
-
-Game screen: cash, the player's meters and the hard mode and permadeath flags (marguerite.txt); the vehicle, garden and other files open for Tree editing
-= ゲーム画面: 所持金、プレイヤーのメーター、ハードモードとパーマデスのフラグ (marguerite.txt)
 
 Game screen: cash
 = ゲーム画面: 所持金
@@ -36522,9 +36852,6 @@ Game screen: gold, popularity, karma, experience and the whole inventory (ingred
 Game screen: gold, relic dust, soul, spire shards and every hero's level, experience and skill points. The save container is opened and packed again
 = ゲーム画面: ゴールド、レリックダスト、ソウル、スパイアシャード、すべてのヒーローのレベル、経験値、スキルポイント。セーブコンテナーを開き、再び圧縮します
 
-Game screen: gold, rubies, hero souls, ancient souls, zones reached, multipliers and every hero's and outsider's level. The save's base64 and deflate packing is handled
-= ゲーム画面: ゴールド、ルビー、ヒーローソウル、エンシェントソウル、到達したゾーン、倍率、すべてのヒーローとアウトサイダーのレベル。セーブの base64 と deflate の圧縮にも対応しています
-
 Game screen: gold, runs, wins, streaks and play time. The JSON held inside the save's strings is opened and written back as strings
 = ゲーム画面: ゴールド、ラン回数、勝利数、連勝数、プレイ時間。セーブの文字列に含まれる JSON は開き、文字列として書き戻します
 
@@ -36617,9 +36944,6 @@ Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP
 
 Game screen: money and face, cop and triad XP. The save is unscrambled and scrambled again, with its checksum, on save
 = ゲーム画面: 所持金と、面子、警察、三合会の XP。セーブはスクランブルを解除し、保存時にチェックサムとともに再びスクランブルします
-
-Game screen: money and the needs (hunger, thirst, fatigue, stress, urine, dirtiness); every other single value of the Easy Save 2 file by name
-= ゲーム画面: 所持金と欲求 (空腹、渇き、疲労、ストレス、尿意、汚れ)。Easy Save 2 ファイルのその他の単独の値はすべて名前付きで表示されます
 
 Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, the Zen Garden's plants, and the mini-game and puzzle trophies (with Win all buttons)
 = ゲーム画面: 所持金、アドベンチャーのレベルとクリア回数、Crazy Dave のショップ、物資、サバイバルの進行状況、禅の庭の植物、ミニゲームとパズルのトロフィー (「すべてクリア」ボタン付き)
@@ -36743,9 +37067,6 @@ Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max cra
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition
 = ゲーム画面: スコア、ライフ、レベル、体力、マナ、4 つのステータス、使用可能なポイント、すべての武器の弾薬
-
-Game screen: scrap, Profit Factor, the Navigator's insight, difficulty settings and reputation with each faction; every other value is in the Tree. Read from the same save family as the Pathfinder games
-= ゲーム画面: スクラップ、Profit Factor、Navigator の洞察、難易度設定、各勢力との評判。その他のすべての値はツリーにあります。
 
 Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, population and levels, the squad level, and each squad member's level, XP, health, sanity and mutation points
 = ゲーム画面: スクラップ、武器パーツ、メドパック、Ark のアーティファクトポイント、人口とレベル、分隊レベル、各分隊メンバーのレベル、XP、体力、正気度、ミューテーションポイント
@@ -46929,8 +47250,8 @@ The Sims 3 save: households, funds, Sims, lifetime reward points and skills are 
 The Sims 2 neighbourhood: families, funds and Sims are shown; changed parts are stored uncompressed when you save. Close the game first.
 = ザ・シムズ2 の近所：家族、資金、シムを表示します。変更した部分は保存時に圧縮せずに保存されます。先にゲームを閉じてください。
 
-Pathfinder save: its party, money and header are shown together; changed parts are written back with their checksums.
-= Pathfinder のセーブ：パーティー、所持金、ヘッダーをまとめて表示します。変更した部分はチェックサムとともに書き戻されます。
+The party, money and header are shown together; changed parts are written back with their checksums.
+= パーティー、所持金、ヘッダーをまとめて表示します。変更した部分はチェックサムとともに書き戻されます。
 
 Baldur's Gate 3 save: the party summary is shown read-only.
 = Baldur's Gate 3 のセーブ：パーティーの概要は読み取り専用で表示されます。

@@ -1390,7 +1390,25 @@ pub(super) const ROGUE_TRADER: Spec = Spec {
         ],
     }],
     lists: &[],
-    tables: &[Table { title: "Reputation", path: "/player/FractionsReputation", name: &["/Key"], cols: &[("Reputation", "/Value")], only: &[], names: &[] }],
+    tables: &[
+        Table {
+            title: "Reputation",
+            path: "/player/FractionsReputation",
+            name: &["/Key"],
+            cols: &[("Reputation", "/Value")],
+            only: &["!None"],
+            names: &[("Pirates", "Fellowship of the Void"), ("ShipVendor", "Imperial Navy")],
+        },
+        Table { title: tx("Colony resources"), path: "/player/ColoniesState/ResourcesNotFromColonies", name: &["/Key"], cols: &[("Amount", "/Value")], only: &[], names: crate::fmt::rogue_trader_names::RESOURCES },
+        Table {
+            title: tx("Colonies"),
+            path: "/player/ColoniesState/Colonies",
+            name: &["/Colony/Blueprint"],
+            cols: &[(tx("Contentment (base)"), "/Colony/Contentment/InitialValue"), (tx("Efficiency (base)"), "/Colony/Efficiency/InitialValue"), (tx("Security (base)"), "/Colony/Security/InitialValue")],
+            only: &[],
+            names: crate::fmt::rogue_trader_names::COLONIES,
+        },
+    ],
 };
 
 // ------------------------------------------------------------------ BioShock Infinite

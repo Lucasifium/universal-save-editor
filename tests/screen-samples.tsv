@@ -230,7 +230,7 @@ High on Life	sample	public saves from savegame.pro (pc-high-on-life-savegame)
 Hogwarts	sample	public fixture from the pygvas repository
 HogwartsDb	sample	public early saves from savegame.pro (pc-hogwarts-legacy-savegame), whose database is stored uncompressed; current saves pack it with Oodle
 HollowKnight	sample	public fixture from the GAMES repository
-HoloCure - Save the Fans!	sample	public fixture from the GAMES repository
+HoloCure - Save the Fans!	sample	public fixture from the GAMES repository; layout of the MIT-licensed holocure-save-editor
 Horizon Chase Turbo	sample	public saves from savegameworld.com (pc-horizon-chase-turbo-savegame-100; Epic Games Store profile)
 Horizon Forbidden West	sample	public 100% save pack (PC Complete Edition)
 Horizon Zero Dawn	sample	public practice/speedrun save pack
@@ -298,6 +298,7 @@ Minecraft Dungeons	sample	public saves from savegame.pro and a public backup rep
 Minecraft Dungeons II	sample	public save from a public backup repository
 MISERY	sample	public world save from a save-sharing site
 Mon Bazou	sample	public saves from savegame.pro (pc-mon-bazou-savegame)
+Mon Bazou: vehicles	sample	braaaap.txt of the same saves
 Monster Hunter Generations Ultimate	sample	public save from a player's repository
 Monster Hunter: World	sample	public save-sharing site save from before Iceborne (saves since Iceborne are not supported)
 Monster Train	sample	public metagameSave.json from a GitHub repository

@@ -1342,6 +1342,12 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.name == "Hellpoint" {
         super::hellpoint::show(ui, cx);
     }
+    if s.name == "My Summer Car" {
+        super::my_summer_car::show(ui, cx);
+    }
+    if s.name == "Warhammer 40,000: Rogue Trader" {
+        super::rogue_trader::show(ui, cx);
+    }
     if s.name.starts_with("Kingdom Rush") {
         super::kingdom_rush::show(ui, cx);
     }

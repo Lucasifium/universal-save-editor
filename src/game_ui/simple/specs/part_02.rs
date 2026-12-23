@@ -31,13 +31,15 @@ pub(super) const MSC: Spec = Spec {
     accent: (214, 168, 46),
     kind: Some(crate::fmt::es2::KIND),
     markers: &["/PlayerMoney", "/PlayerHunger"],
-    subtitle: "defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.",
+    subtitle: "Open defaultES2File.txt. Money is in marks. The needs run from 0 (fine) to 100 (passing out).",
     tiles: &[("Money (mk)", "/PlayerMoney"), ("Hunger", "/PlayerHunger"), ("Thirst", "/PlayerThirst"), ("Fatigue", "/PlayerFatigue")],
     sections: &[Section {
         title: "Player",
         rows: &[
             ("Money (mk)", "/PlayerMoney"), ("Hunger", "/PlayerHunger"), ("Thirst", "/PlayerThirst"), ("Fatigue", "/PlayerFatigue"),
             ("Stress", "/PlayerStress"), ("Urine", "/PlayerUrine"), ("Dirtiness", "/PlayerDirtiness"),
+            (tx("Drunkenness"), "/PlayerDrunk"), (tx("Body weight"), "/PlayerWeight"), (tx("Unpaid fines"), "/PlayerFines"),
+            (tx("Unpaid electricity bill"), "/ElectricityUnpaidBills"), (tx("Unpaid phone bill"), "/PhoneUnpaidBills"), (tx("Lottery jackpot"), "/LottoPot"),
         ],
     }],
     lists: &[],

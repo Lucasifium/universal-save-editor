@@ -1,5 +1,350 @@
 # src/app.rs
 
+Open a save_n.dat from %LOCALAPPDATA%\\HoloCure. Close the game first.
+= %LOCALAPPDATA%\HoloCure의 save_n.dat를 여세요. 먼저 게임을 종료하세요.
+
+Game screen: gold, rubies, hero souls, ancient souls, zones reached, multipliers, and the levels of every hero, ancient, outsider, relic and mercenary
+= 게임 화면: 골드, 루비, 영웅 영혼, 고대 영혼, 도달한 구역, 배수, 모든 영웅·고대신·아웃사이더·유물·용병의 레벨
+
+Game screen: HoloCoins, every upgrade level, each idol's G rank, fandom tears, and the stages, weapons, items and outfits you have unlocked
+= 게임 화면: HoloCoins, 모든 업그레이드 레벨, 아이돌별 G 랭크, 팬덤 눈물, 해금한 스테이지·무기·아이템·의상
+
+Game screen: cash, the player's meters, the clock, the sugar shack, bills and fuel (marguerite.txt), and the fuel, distance and plate of every vehicle (braaaap.txt)
+= 게임 화면: 현금, 플레이어 게이지, 시각, 메이플 시럽 오두막, 요금과 연료(marguerite.txt), 모든 차량의 연료·주행 거리·번호판(braaaap.txt)
+
+Game screen: money, needs and bills, the Satsuma's fluids, wear, tuning and bolts, the fuel of the other vehicles, and the keys
+= 게임 화면: 돈, 욕구, 요금, Satsuma의 액체류·마모·튜닝·볼트, 다른 차량의 연료, 열쇠
+
+Day and time
+= 날짜와 시간
+
+Open defaultES2File.txt. Money is in marks. The needs run from 0 (fine) to 100 (passing out).
+= defaultES2File.txt를 여세요. 돈의 단위는 마르카입니다. 욕구는 0(양호)에서 100(기절)까지입니다.
+
+Open marguerite.txt from a save's folder for the player, and braaaap.txt beside it for the vehicles. Close the game first.
+= 플레이어는 세이브 폴더의 marguerite.txt를, 차량은 옆의 braaaap.txt를 여세요. 먼저 게임을 종료하세요.
+
+The exported save text (Settings, Save) or the Steam version's save. The game keeps very large numbers such as gold as text, and they are edited that way.
+= 내보낸 세이브 텍스트(설정, 저장) 또는 Steam 버전의 세이브입니다. 골드처럼 매우 큰 수는 텍스트로 저장되어 있으며 그대로 편집합니다.
+
+Drunkenness
+= 취기
+
+Body weight
+= 체중
+
+Unpaid fines
+= 미납 벌금
+
+Unpaid electricity bill
+= 미납 전기 요금
+
+Unpaid phone bill
+= 미납 전화 요금
+
+Lottery jackpot
+= 복권 당첨금
+
+G rank
+= G 랭크
+
+Fandom tears
+= 팬덤 눈물
+
+Tears
+= 눈물
+
+Ancients
+= 고대신
+
+Hero souls spent
+= 사용한 영웅 영혼
+
+Extra lives
+= 추가 생명
+
+Sugar shack
+= 메이플 시럽 오두막
+
+Water in the tank
+= 탱크의 물
+
+Water in the evaporator
+= 증발기의 물
+
+Syrup
+= 시럽
+
+Lids at the canning machine
+= 캔 기계의 뚜껑
+
+Logs on the slab
+= 받침 위의 통나무
+
+Fuel in the generator
+= 발전기 연료
+
+Fuel in the speedway tank
+= 경주장 탱크의 연료
+
+Cheese curds at the fryer
+= 튀김기의 치즈 커드
+
+Compost at the cottage
+= 별장의 퇴비
+
+Fertilizer at the cottage
+= 별장의 비료
+
+Fertilizer in the bunker
+= 벙커의 비료
+
+Best drag time
+= 드래그 최고 기록
+
+Best track time
+= 트랙 최고 기록
+
+Best oval time
+= 오벌 최고 기록
+
+Derbies won
+= 더비 승리
+
+braaaap.txt from a save's folder. Your cash is in marguerite.txt beside it. Close the game first.
+= 세이브 폴더의 braaaap.txt입니다. 현금은 옆에 있는 marguerite.txt에 있습니다. 먼저 게임을 종료하세요.
+
+Distance (km)
+= 주행 거리 (km)
+
+Plate
+= 번호판
+
+Main car
+= 주력 차
+
+Race car
+= 경주차
+
+Aluminium trailer
+= 알루미늄 트레일러
+
+Dolly trailer
+= 돌리 트레일러
+
+Wood splitter
+= 장작 패는 기계
+
+Engine oil
+= 엔진 오일
+
+Coolant, stock radiator
+= 냉각수 (순정 라디에이터)
+
+Coolant, racing radiator
+= 냉각수 (레이싱 라디에이터)
+
+Brake fluid, front
+= 브레이크액 (앞)
+
+Brake fluid, rear
+= 브레이크액 (뒤)
+
+Clutch fluid
+= 클러치액
+
+Alternator
+= 발전기
+
+Crankshaft
+= 크랭크축
+
+Fuel pump
+= 연료 펌프
+
+Head gasket
+= 헤드 개스킷
+
+Piston {0}
+= 피스톤 {0}
+
+Rocker shaft
+= 로커 샤프트
+
+Starter
+= 시동 모터
+
+Water pump
+= 워터 펌프
+
+Tire, front left
+= 타이어 (앞 왼쪽)
+
+Tire, front right
+= 타이어 (앞 오른쪽)
+
+Tire, rear left
+= 타이어 (뒤 왼쪽)
+
+Tire, rear right
+= 타이어 (뒤 오른쪽)
+
+Spark timing
+= 점화 시기
+
+Fan belt tightness
+= 팬벨트 장력
+
+Camshaft gear angle
+= 캠축 기어 각도
+
+Stock carburetor
+= 순정 카뷰레터
+
+Twin carburetors
+= 트윈 카뷰레터
+
+Racing carburetor {0}
+= 레이싱 카뷰레터 {0}
+
+Intake valve {0}
+= 흡기 밸브 {0}
+
+Exhaust valve {0}
+= 배기 밸브 {0}
+
+Wheel alignment, left
+= 휠 얼라인먼트 (왼쪽)
+
+Wheel alignment, right
+= 휠 얼라인먼트 (오른쪽)
+
+Final gear ratio
+= 최종 감속비
+
+{0}: distance
+= {0}: 주행 거리
+
+Fuel and distance
+= 연료와 주행 거리
+
+Diesel can
+= 경유통
+
+Fluids
+= 액체류
+
+Fill the Satsuma's fluids
+= Satsuma 액체류 채우기
+
+Fills the fuel, coolant, brake and clutch fluid, and the oil with fresh oil.
+= 연료, 냉각수, 브레이크액, 클러치액을 채우고 새 오일을 넣습니다.
+
+Dirt in the oil
+= 오일 오염도
+
+Renew worn parts
+= 마모된 부품 새것으로
+
+Sets the engine parts and the tires on the car back to 100.
+= 엔진 부품과 장착된 타이어를 100으로 되돌립니다.
+
+A new part is at 100.
+= 새 부품은 100입니다.
+
+Tuning
+= 튜닝
+
+Tune the engine
+= 엔진 조율
+
+Sets the valves, carburetors, timing, belt and wheel alignment to good values. The gear ratio stays.
+= 밸브, 카뷰레터, 점화 시기, 벨트, 얼라인먼트를 알맞은 값으로 맞춥니다. 감속비는 그대로입니다.
+
+Tighten every bolt
+= 모든 볼트 조이기
+
+Tightens the bolts of every part that is on the car.
+= 차에 달린 모든 부품의 볼트를 조입니다.
+
+Loose bolts
+= 풀린 볼트
+
+{0} of {1} tight
+= {1}개 중 {0}개 조임
+
+Rogue Trader
+= 로그 트레이더
+
+Characteristics
+= 특성치
+
+Coercion
+= 강요
+
+Medicae
+= 메디카에
+
+Movement points
+= 이동 포인트
+
+Fellowship
+= 친화력
+
+Psy rating
+= 사이킥 등급
+
+Weapon skill
+= 근접 기술
+
+Ballistic skill
+= 사격 기술
+
+Carouse
+= 주연
+
+Lore (Imperium)
+= 지식 (제국)
+
+Lore (Warp)
+= 지식 (워프)
+
+Lore (Xenos)
+= 지식 (제노)
+
+Tech-use
+= 기술 사용
+
+Colony resources
+= 식민지 자원
+
+Contentment (base)
+= 만족도 (기본)
+
+Efficiency (base)
+= 효율 (기본)
+
+Security (base)
+= 치안 (기본)
+
+Experience and turns
+= 경험치와 턴
+
+Medikits, grenades and drugs
+= 의료 키트, 수류탄, 약물
+
+Base values, before level-ups, talents and gear.
+= 레벨 상승, 재능, 장비를 더하기 전의 기본값입니다.
+
+What is added here comes on top of the characteristic behind the skill.
+= 여기서 더한 값은 해당 스킬의 바탕이 되는 특성치에 추가됩니다.
+
+More experience gives level-ups to pick in the game.
+= 경험치를 늘리면 게임에서 선택할 레벨 상승을 얻습니다.
+
+Game screen: scrap, Profit Factor, reputation, colony resources, the characteristics and skills of the party, medikits, grenades and drugs, and the difficulty
+= 게임 화면: 고철, 이윤 지수, 평판, 식민지 자원, 파티의 특성치와 스킬, 의료 키트, 수류탄, 약물, 난이도
+
 Close the game before you save here. What you carry and what is in storage are in the same lists.
 = 여기서 저장하기 전에 게임을 종료하세요. 들고 있는 것과 보관함에 있는 것이 같은 목록에 나옵니다.
 
@@ -11765,9 +12110,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = AppData\LocalLow\niceplay games\Potion Craft\SavesSteam의 .pcsave 파일입니다 (세이브 이름과 날짜, 게임 상태의 두 부분으로 표시됩니다). 편집하기 전에 게임을 종료하세요.
 
-A save_n.dat from %LOCALAPPDATA%\\HoloCure (base64 JSON, unpacked and packed again). HoloCoins and the level of each upgrade.
-= %LOCALAPPDATA%\HoloCure의 save_n.dat 파일입니다 (base64 JSON이며, 풀었다가 다시 압축합니다). HoloCoins와 각 업그레이드의 레벨을 편집합니다.
-
 ATK
 = 공격력
 
@@ -20382,9 +20724,6 @@ The Planet Crafter
 The Secret Aquarium
 = The Secret Aquarium
 
-The Steam version's save (a text key, then base64 of raw-deflated JSON; both handled for you). Gold, rubies, hero souls, ancient souls, zones and each hero's and outsider's level. Numbers the game keeps as text (gold, primal souls) are edited as text.
-= Steam 버전의 세이브입니다 (텍스트 키 뒤에 raw-deflate JSON의 base64가 오며, 둘 다 자동으로 처리됩니다). 골드, 루비, 영웅 영혼, 고대 영혼, 지역, 각 영웅과 아웃사이더의 레벨. 게임이 텍스트로 저장하는 숫자(골드, 원초 영혼)는 텍스트로 편집합니다.
-
 The Vigilante
 = The Vigilante
 
@@ -21338,9 +21677,6 @@ carried
 
 count
 = 개수
-
-defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
-= defaultES2File.txt입니다(items.txt에는 상점 아이템이 들어 있습니다). 돈은 마르크 단위입니다. 욕구는 0(양호)에서 100(기절)까지이며, 배고픔, 갈증 등은 낮게 설정하는 것이 좋습니다.
 
 The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one. Close the game first.
 = 게임은 슬롯마다 파일 네 개(drg_save_slot<n>_0 ~ _3)를 번갈아 씁니다. 가장 최신 파일을 편집하세요. 먼저 게임을 종료하세요.
@@ -36192,9 +36528,6 @@ Game screen: Gold, the five strategy tomes and every officer's Health, Attack, D
 Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own
 = 게임 화면: Growth Points, Gems, 각 장수의 체력, Musou, 공격, 방어, 속도, 그리고 보유한 무기 속성 오브와 제작 재료
 
-Game screen: HoloCoins and the levels of every Holo House upgrade (ATK, HP, SPD, crit, pickup range, haste, damage resistance, regen, EXP, money gain, rerolls and the rest). The save_n.dat is base64 JSON, unpacked and packed again
-= 게임 화면: HoloCoins와 모든 Holo House 업그레이드의 레벨(ATK, HP, SPD, 치명타, 획득 범위, 가속, 피해 저항, 재생, EXP, 돈 획득, 리롤 등). save_n.dat은 base64 JSON이며 압축 해제 후 다시 압축합니다
-
 Game screen: Kiryu's money and each character's HP and heat; the MessagePack save is decrypted with the game's key and its checksum kept right, every other value in the Tree
 = 게임 화면: Kiryu의 돈과 각 캐릭터의 HP 및 히트. MessagePack 세이브는 게임의 키로 복호화되고 체크섬은 올바르게 유지되며 나머지 값은 모두 트리에 있습니다
 
@@ -36266,9 +36599,6 @@ Game screen: cash, fuel, ammunition, supplies and the day of the expedition
 
 Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
 = 게임 화면: 프로필의 현금, 레벨, XP, 스킬 및 퍽 포인트. ADF 파일 자체의 타입 정의로 읽어 그 자리에서 편집합니다
-
-Game screen: cash, the player's meters and the hard mode and permadeath flags (marguerite.txt); the vehicle, garden and other files open for Tree editing
-= 게임 화면: 현금, 플레이어의 수치, 하드 모드 및 영구 사망 플래그(marguerite.txt)
 
 Game screen: cash
 = 게임 화면: 현금
@@ -36516,9 +36846,6 @@ Game screen: gold, popularity, karma, experience and the whole inventory (ingred
 Game screen: gold, relic dust, soul, spire shards and every hero's level, experience and skill points. The save container is opened and packed again
 = 게임 화면: 골드, 유물 가루, 영혼, 첨탑 조각, 모든 영웅의 레벨, 경험치, 스킬 포인트. 세이브 컨테이너는 열었다가 다시 압축합니다
 
-Game screen: gold, rubies, hero souls, ancient souls, zones reached, multipliers and every hero's and outsider's level. The save's base64 and deflate packing is handled
-= 게임 화면: 골드, 루비, 영웅 영혼, 고대 영혼, 도달한 존, 배율, 모든 영웅과 outsider의 레벨. 세이브의 base64 및 deflate 압축을 처리합니다
-
 Game screen: gold, runs, wins, streaks and play time. The JSON held inside the save's strings is opened and written back as strings
 = 게임 화면: 골드, 런, 승리, 연승, 플레이 시간. 세이브의 문자열 안에 들어 있는 JSON은 열었다가 다시 문자열로 기록합니다
 
@@ -36611,9 +36938,6 @@ Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP
 
 Game screen: money and face, cop and triad XP. The save is unscrambled and scrambled again, with its checksum, on save
 = 게임 화면: 돈과 얼굴, 경찰, 삼합회 XP. 세이브는 스크램블을 해제했다가 저장할 때 체크섬과 함께 다시 스크램블합니다
-
-Game screen: money and the needs (hunger, thirst, fatigue, stress, urine, dirtiness); every other single value of the Easy Save 2 file by name
-= 게임 화면: 돈과 욕구(허기, 갈증, 피로, 스트레스, 소변, 불결함). Easy Save 2 파일의 나머지 모든 단일 값도 이름별로 표시합니다
 
 Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, the Zen Garden's plants, and the mini-game and puzzle trophies (with Win all buttons)
 = 게임 화면: 돈, Adventure 레벨과 완료 횟수, Crazy Dave의 상점, 보급품, Survival 진행도, Zen Garden의 식물, 미니게임과 퍼즐 트로피('모두 승리' 버튼 포함)
@@ -36737,9 +37061,6 @@ Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max cra
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition
 = 게임 화면: 점수, 생명, 레벨, 체력, 마나, 네 가지 능력치, 사용 가능한 포인트, 모든 무기의 탄약
-
-Game screen: scrap, Profit Factor, the Navigator's insight, difficulty settings and reputation with each faction; every other value is in the Tree. Read from the same save family as the Pathfinder games
-= 게임 화면: 스크랩, Profit Factor, 항법사의 통찰, 난이도 설정, 각 진영과의 평판. 그 외 모든 값은 트리에 있습니다. Pathfinder 게임과 같은 세이브 계열에서 읽습니다.
 
 Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, population and levels, the squad level, and each squad member's level, XP, health, sanity and mutation points
 = 게임 화면: 스크랩, 무기 부품, 의료 키트, 방주의 유물 포인트, 인구, 레벨, 분대 레벨, 각 분대원의 레벨, XP, 체력, 정신력, 변이 포인트
@@ -46936,8 +47257,8 @@ The Sims 3 save: households, funds, Sims, lifetime reward points and skills are 
 The Sims 2 neighbourhood: families, funds and Sims are shown; changed parts are stored uncompressed when you save. Close the game first.
 = 심즈 2 이웃: 가족, 자금, 심이 표시됩니다. 바뀐 부분은 저장할 때 압축하지 않고 저장됩니다. 먼저 게임을 닫으세요.
 
-Pathfinder save: its party, money and header are shown together; changed parts are written back with their checksums.
-= Pathfinder 세이브: 파티, 돈, 헤더가 함께 표시됩니다. 바뀐 부분은 체크섬과 함께 다시 씁니다.
+The party, money and header are shown together; changed parts are written back with their checksums.
+= 파티, 돈, 헤더가 함께 표시됩니다. 바뀐 부분은 체크섬과 함께 다시 씁니다.
 
 Baldur's Gate 3 save: the party summary is shown read-only.
 = 발더스 게이트 3 세이브: 파티 요약은 읽기 전용으로 표시됩니다.

@@ -1,5 +1,350 @@
 # src/app.rs
 
+Open a save_n.dat from %LOCALAPPDATA%\\HoloCure. Close the game first.
+= Ouvrez un save_n.dat de %LOCALAPPDATA%\HoloCure. Fermez d'abord le jeu.
+
+Game screen: gold, rubies, hero souls, ancient souls, zones reached, multipliers, and the levels of every hero, ancient, outsider, relic and mercenary
+= Écran de jeu : or, rubis, âmes de héros, âmes anciennes, zones atteintes, multiplicateurs, et niveaux des héros, anciens, étrangers, reliques et mercenaires
+
+Game screen: HoloCoins, every upgrade level, each idol's G rank, fandom tears, and the stages, weapons, items and outfits you have unlocked
+= Écran de jeu : HoloCoins, niveau de chaque amélioration, rang G de chaque idole, larmes du fandom, et stages, armes, objets et tenues débloqués
+
+Game screen: cash, the player's meters, the clock, the sugar shack, bills and fuel (marguerite.txt), and the fuel, distance and plate of every vehicle (braaaap.txt)
+= Écran de jeu : argent, jauges du joueur, heure, cabane à sucre, factures et carburant (marguerite.txt), et carburant, distance et plaque de chaque véhicule (braaaap.txt)
+
+Game screen: money, needs and bills, the Satsuma's fluids, wear, tuning and bolts, the fuel of the other vehicles, and the keys
+= Écran de jeu : argent, besoins et factures, liquides, usure, réglages et boulons de la Satsuma, carburant des autres véhicules et clés
+
+Day and time
+= Jour et heure
+
+Open defaultES2File.txt. Money is in marks. The needs run from 0 (fine) to 100 (passing out).
+= Ouvrez defaultES2File.txt. L'argent est en marks. Les besoins vont de 0 (tout va bien) à 100 (évanouissement).
+
+Open marguerite.txt from a save's folder for the player, and braaaap.txt beside it for the vehicles. Close the game first.
+= Ouvrez marguerite.txt dans le dossier d'une sauvegarde pour le joueur, et braaaap.txt juste à côté pour les véhicules. Fermez d'abord le jeu.
+
+The exported save text (Settings, Save) or the Steam version's save. The game keeps very large numbers such as gold as text, and they are edited that way.
+= Le texte de sauvegarde exporté (Paramètres, Sauvegarder) ou la sauvegarde de la version Steam. Les très grands nombres, comme l'or, sont enregistrés en texte et se modifient ainsi.
+
+Drunkenness
+= Ivresse
+
+Body weight
+= Poids
+
+Unpaid fines
+= Amendes impayées
+
+Unpaid electricity bill
+= Facture d'électricité impayée
+
+Unpaid phone bill
+= Facture de téléphone impayée
+
+Lottery jackpot
+= Cagnotte du loto
+
+G rank
+= Rang G
+
+Fandom tears
+= Larmes du fandom
+
+Tears
+= Larmes
+
+Ancients
+= Anciens
+
+Hero souls spent
+= Âmes de héros dépensées
+
+Extra lives
+= Vies supplémentaires
+
+Sugar shack
+= Cabane à sucre
+
+Water in the tank
+= Eau dans la cuve
+
+Water in the evaporator
+= Eau dans l'évaporateur
+
+Syrup
+= Sirop
+
+Lids at the canning machine
+= Couvercles à la sertisseuse
+
+Logs on the slab
+= Bûches sur la dalle
+
+Fuel in the generator
+= Carburant du générateur
+
+Fuel in the speedway tank
+= Carburant dans la cuve du circuit
+
+Cheese curds at the fryer
+= Fromage en grains à la friteuse
+
+Compost at the cottage
+= Compost au chalet
+
+Fertilizer at the cottage
+= Engrais au chalet
+
+Fertilizer in the bunker
+= Engrais dans le bunker
+
+Best drag time
+= Meilleur temps en dragster
+
+Best track time
+= Meilleur temps sur circuit
+
+Best oval time
+= Meilleur temps sur ovale
+
+Derbies won
+= Derbys gagnés
+
+braaaap.txt from a save's folder. Your cash is in marguerite.txt beside it. Close the game first.
+= braaaap.txt dans le dossier d'une sauvegarde. Votre argent est dans marguerite.txt, juste à côté. Fermez d'abord le jeu.
+
+Distance (km)
+= Distance (km)
+
+Plate
+= Plaque
+
+Main car
+= Voiture principale
+
+Race car
+= Voiture de course
+
+Aluminium trailer
+= Remorque en aluminium
+
+Dolly trailer
+= Remorque dolly
+
+Wood splitter
+= Fendeuse à bois
+
+Engine oil
+= Huile moteur
+
+Coolant, stock radiator
+= Liquide, radiateur d'origine
+
+Coolant, racing radiator
+= Liquide, radiateur de course
+
+Brake fluid, front
+= Liquide de frein, avant
+
+Brake fluid, rear
+= Liquide de frein, arrière
+
+Clutch fluid
+= Liquide d'embrayage
+
+Alternator
+= Alternateur
+
+Crankshaft
+= Vilebrequin
+
+Fuel pump
+= Pompe à essence
+
+Head gasket
+= Joint de culasse
+
+Piston {0}
+= Piston {0}
+
+Rocker shaft
+= Rampe de culbuteurs
+
+Starter
+= Démarreur
+
+Water pump
+= Pompe à eau
+
+Tire, front left
+= Pneu avant gauche
+
+Tire, front right
+= Pneu avant droit
+
+Tire, rear left
+= Pneu arrière gauche
+
+Tire, rear right
+= Pneu arrière droit
+
+Spark timing
+= Calage de l'allumage
+
+Fan belt tightness
+= Tension de la courroie
+
+Camshaft gear angle
+= Angle du pignon d'arbre à cames
+
+Stock carburetor
+= Carburateur d'origine
+
+Twin carburetors
+= Double carburateur
+
+Racing carburetor {0}
+= Carburateur de course {0}
+
+Intake valve {0}
+= Soupape d'admission {0}
+
+Exhaust valve {0}
+= Soupape d'échappement {0}
+
+Wheel alignment, left
+= Parallélisme, gauche
+
+Wheel alignment, right
+= Parallélisme, droite
+
+Final gear ratio
+= Rapport de pont
+
+{0}: distance
+= {0} : distance
+
+Fuel and distance
+= Carburant et distance
+
+Diesel can
+= Bidon de diesel
+
+Fluids
+= Liquides
+
+Fill the Satsuma's fluids
+= Remplir les liquides de la Satsuma
+
+Fills the fuel, coolant, brake and clutch fluid, and the oil with fresh oil.
+= Fait le plein de carburant, de liquide de refroidissement, de frein et d'embrayage, avec de l'huile neuve.
+
+Dirt in the oil
+= Saleté dans l'huile
+
+Renew worn parts
+= Remettre à neuf les pièces usées
+
+Sets the engine parts and the tires on the car back to 100.
+= Remet à 100 les pièces du moteur et les pneus montés.
+
+A new part is at 100.
+= Une pièce neuve est à 100.
+
+Tuning
+= Réglages
+
+Tune the engine
+= Régler le moteur
+
+Sets the valves, carburetors, timing, belt and wheel alignment to good values. The gear ratio stays.
+= Règle les soupapes, les carburateurs, l'allumage, la courroie et le parallélisme sur de bonnes valeurs. Le rapport de pont ne change pas.
+
+Tighten every bolt
+= Serrer tous les boulons
+
+Tightens the bolts of every part that is on the car.
+= Serre les boulons de chaque pièce montée sur la voiture.
+
+Loose bolts
+= Boulons desserrés
+
+{0} of {1} tight
+= {0} sur {1} serrés
+
+Rogue Trader
+= Libre-Marchand
+
+Characteristics
+= Caractéristiques
+
+Coercion
+= Coercition
+
+Medicae
+= Medicae
+
+Movement points
+= Points de mouvement
+
+Fellowship
+= Sociabilité
+
+Psy rating
+= Niveau psy
+
+Weapon skill
+= Capacité de combat
+
+Ballistic skill
+= Capacité de tir
+
+Carouse
+= Beuverie
+
+Lore (Imperium)
+= Connaissances (Imperium)
+
+Lore (Warp)
+= Connaissances (Warp)
+
+Lore (Xenos)
+= Connaissances (Xenos)
+
+Tech-use
+= Technomancie
+
+Colony resources
+= Ressources des colonies
+
+Contentment (base)
+= Satisfaction (base)
+
+Efficiency (base)
+= Efficacité (base)
+
+Security (base)
+= Sécurité (base)
+
+Experience and turns
+= Expérience et tours
+
+Medikits, grenades and drugs
+= Médikits, grenades et drogues
+
+Base values, before level-ups, talents and gear.
+= Valeurs de base, sans les montées de niveau, les talents ni l'équipement.
+
+What is added here comes on top of the characteristic behind the skill.
+= Ce que vous ajoutez ici s'additionne à la caractéristique dont dépend la compétence.
+
+More experience gives level-ups to pick in the game.
+= Plus d'expérience donne des montées de niveau à choisir dans le jeu.
+
+Game screen: scrap, Profit Factor, reputation, colony resources, the characteristics and skills of the party, medikits, grenades and drugs, and the difficulty
+= Écran de jeu : ferraille, facteur de profit, réputation, ressources des colonies, caractéristiques et compétences du groupe, médikits, grenades et drogues, et difficulté
+
 Close the game before you save here. What you carry and what is in storage are in the same lists.
 = Fermez le jeu avant d'enregistrer ici. Ce que vous portez et ce qui est stocké se trouvent dans les mêmes listes.
 
@@ -11765,9 +12110,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = Un fichier .pcsave de AppData\LocalLow\niceplay games\Potion Craft\SavesSteam (affiché en deux parties : le nom et le jour de la sauvegarde, puis l'état du jeu). Fermez le jeu avant de modifier.
 
-A save_n.dat from %LOCALAPPDATA%\\HoloCure (base64 JSON, unpacked and packed again). HoloCoins and the level of each upgrade.
-= Un fichier save_n.dat de %LOCALAPPDATA%\HoloCure (JSON en base64, décodé puis réencodé). HoloCoins et niveau de chaque amélioration.
-
 ATK
 = ATQ
 
@@ -20385,9 +20727,6 @@ The Planet Crafter
 The Secret Aquarium
 = The Secret Aquarium
 
-The Steam version's save (a text key, then base64 of raw-deflated JSON; both handled for you). Gold, rubies, hero souls, ancient souls, zones and each hero's and outsider's level. Numbers the game keeps as text (gold, primal souls) are edited as text.
-= La sauvegarde de la version Steam (une clé texte, puis base64 de JSON compressé en deflate brut ; les deux sont gérés pour vous). Or, rubis, âmes de héros, âmes anciennes, zones et niveau de chaque héros et de chaque étranger. Les nombres que le jeu conserve sous forme de texte (or, âmes primordiales) sont modifiés comme du texte.
-
 The Vigilante
 = The Vigilante
 
@@ -21341,9 +21680,6 @@ carried
 
 count
 = nombre
-
-defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
-= defaultES2File.txt (items.txt contient les objets de la boutique). L'argent est en marks. Les besoins vont de 0 (bien) à 100 (évanouissement) ; mieux vaut garder la faim, la soif et le reste bas.
 
 The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one. Close the game first.
 = Le jeu garde quatre fichiers tournants par emplacement (drg_save_slot<n>_0 à _3) : modifiez le plus récent. Fermez d'abord le jeu.
@@ -36198,9 +36534,6 @@ Game screen: Gold, the five strategy tomes and every officer's Health, Attack, D
 Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own
 = Écran de jeu : Growth Points, Gems, santé, Musou, attaque, défense et vitesse de chaque officier, ainsi que les orbes d'attribut d'arme et les matériaux d'artisanat que vous possédez
 
-Game screen: HoloCoins and the levels of every Holo House upgrade (ATK, HP, SPD, crit, pickup range, haste, damage resistance, regen, EXP, money gain, rerolls and the rest). The save_n.dat is base64 JSON, unpacked and packed again
-= Écran de jeu : HoloCoins et niveaux de chaque amélioration de la Holo House (ATK, PV, VIT, critique, portée de ramassage, hâte, résistance aux dégâts, régénération, EXP, gain d'argent, relances et le reste). Le fichier save_n.dat est du JSON en base64, décompressé et recompressé
-
 Game screen: Kiryu's money and each character's HP and heat; the MessagePack save is decrypted with the game's key and its checksum kept right, every other value in the Tree
 = Écran de jeu : argent de Kiryu et PV et jauge de heat de chaque personnage ; la sauvegarde MessagePack est déchiffrée avec la clé du jeu et sa somme de contrôle maintenue correcte, toutes les autres valeurs dans l'Arbre
 
@@ -36272,9 +36605,6 @@ Game screen: cash, fuel, ammunition, supplies and the day of the expedition
 
 Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
 = Écran de jeu : argent, niveau, XP et points de compétence et d'avantage du profil, lus d'après les définitions de types propres au fichier ADF et modifiés sur place
-
-Game screen: cash, the player's meters and the hard mode and permadeath flags (marguerite.txt); the vehicle, garden and other files open for Tree editing
-= Écran de jeu : argent, jauges du joueur et indicateurs du mode difficile et de la mort permanente (marguerite.txt)
 
 Game screen: cash
 = Écran de jeu : argent
@@ -36522,9 +36852,6 @@ Game screen: gold, popularity, karma, experience and the whole inventory (ingred
 Game screen: gold, relic dust, soul, spire shards and every hero's level, experience and skill points. The save container is opened and packed again
 = Écran de jeu : or, poussière de relique, âme, éclats de flèche et niveau, expérience et points de compétence de chaque héros. Le conteneur de sauvegarde est ouvert et recompressé
 
-Game screen: gold, rubies, hero souls, ancient souls, zones reached, multipliers and every hero's and outsider's level. The save's base64 and deflate packing is handled
-= Écran de jeu : or, rubis, âmes de héros, âmes anciennes, zones atteintes, multiplicateurs et niveau de chaque héros et outsider. La compression base64 et deflate de la sauvegarde est gérée
-
 Game screen: gold, runs, wins, streaks and play time. The JSON held inside the save's strings is opened and written back as strings
 = Écran de jeu : or, parties, victoires, séries et temps de jeu. Le JSON contenu dans les chaînes de la sauvegarde est ouvert et réécrit sous forme de chaînes
 
@@ -36617,9 +36944,6 @@ Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP
 
 Game screen: money and face, cop and triad XP. The save is unscrambled and scrambled again, with its checksum, on save
 = Écran de jeu : argent et XP de face, de flic et de triade. La sauvegarde est démêlée puis rebrouillée, avec sa somme de contrôle, à l'enregistrement
-
-Game screen: money and the needs (hunger, thirst, fatigue, stress, urine, dirtiness); every other single value of the Easy Save 2 file by name
-= Écran de jeu : argent et besoins (faim, soif, fatigue, stress, urine, saleté) ; chaque autre valeur simple du fichier Easy Save 2 par nom
 
 Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, the Zen Garden's plants, and the mini-game and puzzle trophies (with Win all buttons)
 = Écran de jeu : argent, niveau d'Aventure et parties terminées, boutique de Crazy Dave, provisions, progression du mode Survie plantes du Zen Garden, et trophées de mini-jeux et de casse-têtes (avec des boutons Tout gagner)
@@ -36743,9 +37067,6 @@ Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max cra
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition
 = Écran de jeu : score, vies, niveau, santé, mana, les quatre stats, points à dépenser et munitions de chaque arme
-
-Game screen: scrap, Profit Factor, the Navigator's insight, difficulty settings and reputation with each faction; every other value is in the Tree. Read from the same save family as the Pathfinder games
-= Écran de jeu : ferraille, Profit Factor, perspicacité du Navigator, réglages de difficulté et réputation auprès de chaque faction ; toutes les autres valeurs sont dans l'Arbre. Lu d'après la même famille de sauvegardes que les jeux Pathfinder
 
 Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, population and levels, the squad level, and each squad member's level, XP, health, sanity and mutation points
 = Écran de jeu : ferraille, pièces d'armes et medpacks, points d'artefact, population et niveaux de l'Arche, niveau de l'escouade, et niveau, XP, santé, santé mentale et points de mutation de chaque membre de l'escouade
@@ -46932,8 +47253,8 @@ The Sims 3 save: households, funds, Sims, lifetime reward points and skills are 
 The Sims 2 neighbourhood: families, funds and Sims are shown; changed parts are stored uncompressed when you save. Close the game first.
 = Quartier des Sims 2 : familles, argent et Sims sont affichés ; les parties modifiées sont stockées sans compression à l'enregistrement. Ferme d'abord le jeu.
 
-Pathfinder save: its party, money and header are shown together; changed parts are written back with their checksums.
-= Sauvegarde Pathfinder : son groupe, son argent et son en-tête sont affichés ensemble ; les parties modifiées sont réécrites avec leurs sommes de contrôle.
+The party, money and header are shown together; changed parts are written back with their checksums.
+= Le groupe, l'argent et l'en-tête sont affichés ensemble ; les parties modifiées sont réécrites avec leurs sommes de contrôle.
 
 Baldur's Gate 3 save: the party summary is shown read-only.
 = Sauvegarde de Baldur's Gate 3 : le résumé du groupe est affiché en lecture seule.

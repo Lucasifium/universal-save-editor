@@ -73,15 +73,57 @@ pub(super) const MON_BAZOU: Spec = Spec {
     accent: (200, 90, 50),
     kind: Some(".NET BinaryFormatter (PlayerData)"),
     markers: &["/intCash", "/Poutine"],
-    subtitle: "marguerite.txt from a save's folder in AppData\\LocalLow\\<company>\\Mon Bazou (.NET BinaryFormatter, read and written in place). Cash, the player's meters and the game mode. Close the game first.",
+    subtitle: "Open marguerite.txt from a save's folder for the player, and braaaap.txt beside it for the vehicles. Close the game first.",
     tiles: &[("Cash", "/intCash"), ("Energy", "/Energy"), ("Anxiety", "/Anxiety")],
     sections: &[
         Section { title: "Money", rows: &[("Cash", "/intCash"), ("Spent at the traveling van", "/CashSpentAtTravelingVan")] },
         Section { title: "Meters", rows: &[("Maple syrup", "/MappleSyrup"), ("Poutine", "/Poutine"), ("Energy", "/Energy"), ("Anxiety", "/Anxiety")] },
         Section { title: "Game", rows: &[("Hard mode", "/gameSaveData/isHardMode"), ("Permadeath", "/gameSaveData/isPermadeath"), ("Cheats activated", "/isCheatsActivated")] },
+        Section { title: "Day and time", rows: &[("Day", "/NumberOfDays"), ("Hour", "/Hour"), ("Minute", "/Minute")] },
+        Section {
+            title: tx("Sugar shack"),
+            rows: &[
+                (tx("Water in the tank"), "/WaterLevelInTank"), (tx("Water in the evaporator"), "/WaterLevelInEvap"), (tx("Syrup"), "/SyrupLevel"),
+                (tx("Lids at the canning machine"), "/CrimpingMachine_LidsAmount"), (tx("Logs on the slab"), "/AmountOfLogOnTheSlab"),
+            ],
+        },
+        Section {
+            title: tx("Property"),
+            rows: &[
+                (tx("Unpaid electricity bill"), "/hydroData/BillToPay"), (tx("Fuel in the generator"), "/Generator_Fuel"), (tx("Fuel in the speedway tank"), "/speedwayData/StorageFuelTank"),
+                (tx("Cheese curds at the fryer"), "/homeData/Fryer_FromageCurdsIn"), (tx("Compost at the cottage"), "/homeData/Cottage_Compost_Compost"), (tx("Fertilizer at the cottage"), "/homeData/Cottage_Compost_Fertilizer"),
+                (tx("Fertilizer in the bunker"), "/dealerBunkerData/FertilizerAmounInReservoir"),
+            ],
+        },
+        Section {
+            title: "Records",
+            rows: &[(tx("Best drag time"), "/speedwayData/Player_Best_Drag"), (tx("Best track time"), "/speedwayData/Player_Best_Track"), (tx("Best oval time"), "/speedwayData/Player_Best_Oval"), (tx("Derbies won"), "/speedwayData/DerbyWon")],
+        },
     ],
     lists: &[],
     tables: &[],
+};
+pub(super) const MON_BAZOU_VEHICLES: Spec = Spec {
+    name: "Mon Bazou: vehicles",
+    tab: "Vehicles",
+    accent: (200, 90, 50),
+    kind: Some(".NET BinaryFormatter"),
+    markers: &["/0/TotalKM", "/0/FuelLevel", "/0/InteriorLightMode"],
+    subtitle: tx("braaaap.txt from a save's folder. Your cash is in marguerite.txt beside it. Close the game first."),
+    tiles: &[],
+    sections: &[],
+    lists: &[],
+    tables: &[Table {
+        title: "Vehicles",
+        path: "",
+        name: &["/id"],
+        cols: &[("Fuel", "/FuelLevel"), (tx("Distance (km)"), "/TotalKM"), (tx("Plate"), "/PlateText")],
+        only: &[],
+        names: &[
+            ("MainVehicle", tx("Main car")), ("OlTruck", "Ol' Truck"), ("SmollATV", "Smoll ATV"), ("LeMissile", "Le Missile"), ("Racecar", tx("Race car")), ("Buggy", "Buggy"),
+            ("SmallCruiser", "Small Cruiser"), ("AluminiumTrailer", tx("Aluminium trailer")), ("DollyTrailer", tx("Dolly trailer")), ("WoodSplitter", tx("Wood splitter")),
+        ],
+    }],
 };
 // ------------------------------------------------------------------ Dead Island
 

@@ -1,5 +1,350 @@
 # src/app.rs
 
+Open a save_n.dat from %LOCALAPPDATA%\\HoloCure. Close the game first.
+= 打开 %LOCALAPPDATA%\HoloCure 中的 save_n.dat。请先关闭游戏。
+
+Game screen: gold, rubies, hero souls, ancient souls, zones reached, multipliers, and the levels of every hero, ancient, outsider, relic and mercenary
+= 游戏界面：金币、红宝石、英雄之魂、远古之魂、到达区域、倍率，以及所有英雄、古神、域外者、圣物和佣兵的等级
+
+Game screen: HoloCoins, every upgrade level, each idol's G rank, fandom tears, and the stages, weapons, items and outfits you have unlocked
+= 游戏界面：HoloCoins、各项升级等级、每位偶像的 G 等级、粉丝之泪，以及已解锁的关卡、武器、道具和服装
+
+Game screen: cash, the player's meters, the clock, the sugar shack, bills and fuel (marguerite.txt), and the fuel, distance and plate of every vehicle (braaaap.txt)
+= 游戏界面：现金、玩家状态、时间、枫糖小屋、账单与燃料（marguerite.txt），以及每辆车的燃料、里程和车牌（braaaap.txt）
+
+Game screen: money, needs and bills, the Satsuma's fluids, wear, tuning and bolts, the fuel of the other vehicles, and the keys
+= 游戏界面：金钱、需求和账单，Satsuma 的油液、磨损、调校和螺栓，其他车辆的燃料，以及钥匙
+
+Day and time
+= 日期与时间
+
+Open defaultES2File.txt. Money is in marks. The needs run from 0 (fine) to 100 (passing out).
+= 请打开 defaultES2File.txt。金钱单位为马克。需求值从 0（良好）到 100（昏倒）。
+
+Open marguerite.txt from a save's folder for the player, and braaaap.txt beside it for the vehicles. Close the game first.
+= 玩家数据请打开存档文件夹中的 marguerite.txt，车辆请打开旁边的 braaaap.txt。请先关闭游戏。
+
+The exported save text (Settings, Save) or the Steam version's save. The game keeps very large numbers such as gold as text, and they are edited that way.
+= 导出的存档文本（设置、保存）或 Steam 版的存档。金币等极大的数字以文本保存，也按文本编辑。
+
+Drunkenness
+= 醉酒程度
+
+Body weight
+= 体重
+
+Unpaid fines
+= 未付罚款
+
+Unpaid electricity bill
+= 未付电费
+
+Unpaid phone bill
+= 未付电话费
+
+Lottery jackpot
+= 彩票头奖
+
+G rank
+= G 等级
+
+Fandom tears
+= 粉丝之泪
+
+Tears
+= 眼泪
+
+Ancients
+= 古神
+
+Hero souls spent
+= 已花费的英雄之魂
+
+Extra lives
+= 额外生命
+
+Sugar shack
+= 枫糖小屋
+
+Water in the tank
+= 水箱中的水
+
+Water in the evaporator
+= 蒸发器中的水
+
+Syrup
+= 糖浆
+
+Lids at the canning machine
+= 封罐机的盖子
+
+Logs on the slab
+= 石板上的原木
+
+Fuel in the generator
+= 发电机燃料
+
+Fuel in the speedway tank
+= 赛道油罐燃料
+
+Cheese curds at the fryer
+= 炸锅旁的奶酪粒
+
+Compost at the cottage
+= 小屋的堆肥
+
+Fertilizer at the cottage
+= 小屋的肥料
+
+Fertilizer in the bunker
+= 地堡中的肥料
+
+Best drag time
+= 直线加速最佳时间
+
+Best track time
+= 赛道最佳时间
+
+Best oval time
+= 椭圆赛道最佳时间
+
+Derbies won
+= 撞车赛胜场
+
+braaaap.txt from a save's folder. Your cash is in marguerite.txt beside it. Close the game first.
+= 存档文件夹中的 braaaap.txt。现金在旁边的 marguerite.txt 中。请先关闭游戏。
+
+Distance (km)
+= 里程（公里）
+
+Plate
+= 车牌
+
+Main car
+= 主力车
+
+Race car
+= 赛车
+
+Aluminium trailer
+= 铝制拖车
+
+Dolly trailer
+= 拖车架
+
+Wood splitter
+= 劈柴机
+
+Engine oil
+= 机油
+
+Coolant, stock radiator
+= 冷却液（原厂水箱）
+
+Coolant, racing radiator
+= 冷却液（赛车水箱）
+
+Brake fluid, front
+= 刹车油（前）
+
+Brake fluid, rear
+= 刹车油（后）
+
+Clutch fluid
+= 离合器油
+
+Alternator
+= 交流发电机
+
+Crankshaft
+= 曲轴
+
+Fuel pump
+= 燃油泵
+
+Head gasket
+= 气缸垫
+
+Piston {0}
+= 活塞 {0}
+
+Rocker shaft
+= 摇臂轴
+
+Starter
+= 起动机
+
+Water pump
+= 水泵
+
+Tire, front left
+= 轮胎（左前）
+
+Tire, front right
+= 轮胎（右前）
+
+Tire, rear left
+= 轮胎（左后）
+
+Tire, rear right
+= 轮胎（右后）
+
+Spark timing
+= 点火正时
+
+Fan belt tightness
+= 风扇皮带松紧
+
+Camshaft gear angle
+= 凸轮轴齿轮角度
+
+Stock carburetor
+= 原厂化油器
+
+Twin carburetors
+= 双化油器
+
+Racing carburetor {0}
+= 赛车化油器 {0}
+
+Intake valve {0}
+= 进气门 {0}
+
+Exhaust valve {0}
+= 排气门 {0}
+
+Wheel alignment, left
+= 车轮定位（左）
+
+Wheel alignment, right
+= 车轮定位（右）
+
+Final gear ratio
+= 主减速比
+
+{0}: distance
+= {0}：里程
+
+Fuel and distance
+= 燃料与里程
+
+Diesel can
+= 柴油桶
+
+Fluids
+= 油液
+
+Fill the Satsuma's fluids
+= 加满 Satsuma 的油液
+
+Fills the fuel, coolant, brake and clutch fluid, and the oil with fresh oil.
+= 加满燃料、冷却液、刹车油和离合器油，并换上新机油。
+
+Dirt in the oil
+= 机油污染
+
+Renew worn parts
+= 翻新磨损零件
+
+Sets the engine parts and the tires on the car back to 100.
+= 将发动机零件和车上的轮胎恢复到 100。
+
+A new part is at 100.
+= 新零件为 100。
+
+Tuning
+= 调校
+
+Tune the engine
+= 调校发动机
+
+Sets the valves, carburetors, timing, belt and wheel alignment to good values. The gear ratio stays.
+= 将气门、化油器、点火、皮带和车轮定位调到合适的数值。主减速比不变。
+
+Tighten every bolt
+= 拧紧所有螺栓
+
+Tightens the bolts of every part that is on the car.
+= 拧紧车上所有零件的螺栓。
+
+Loose bolts
+= 松动的螺栓
+
+{0} of {1} tight
+= 已拧紧 {0}/{1}
+
+Rogue Trader
+= 行商浪人
+
+Characteristics
+= 特征值
+
+Coercion
+= 胁迫
+
+Medicae
+= 医疗
+
+Movement points
+= 移动点数
+
+Fellowship
+= 亲和
+
+Psy rating
+= 灵能等级
+
+Weapon skill
+= 近战技能
+
+Ballistic skill
+= 射击技能
+
+Carouse
+= 宴饮
+
+Lore (Imperium)
+= 学识（帝国）
+
+Lore (Warp)
+= 学识（亚空间）
+
+Lore (Xenos)
+= 学识（异形）
+
+Tech-use
+= 技术使用
+
+Colony resources
+= 殖民地资源
+
+Contentment (base)
+= 满意度（基础）
+
+Efficiency (base)
+= 效率（基础）
+
+Security (base)
+= 安全（基础）
+
+Experience and turns
+= 经验与回合
+
+Medikits, grenades and drugs
+= 医疗包、手榴弹和药剂
+
+Base values, before level-ups, talents and gear.
+= 基础数值，不含升级、天赋和装备加成。
+
+What is added here comes on top of the characteristic behind the skill.
+= 此处增加的数值会叠加在该技能所依据的特征值之上。
+
+More experience gives level-ups to pick in the game.
+= 经验增加后，可在游戏中选择升级内容。
+
+Game screen: scrap, Profit Factor, reputation, colony resources, the characteristics and skills of the party, medikits, grenades and drugs, and the difficulty
+= 游戏界面：废料、利润因子、声望、殖民地资源、队伍的特征值与技能、医疗包、手榴弹和药剂，以及难度
+
 Close the game before you save here. What you carry and what is in storage are in the same lists.
 = 在此保存前请先关闭游戏。随身携带的和存放在仓库里的物品在同一列表中。
 
@@ -11765,9 +12110,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = 来自 AppData\LocalLow\niceplay games\Potion Craft\SavesSteam 的 .pcsave（分为两部分显示：存档名称与天数，以及游戏状态）。编辑前请关闭游戏。
 
-A save_n.dat from %LOCALAPPDATA%\\HoloCure (base64 JSON, unpacked and packed again). HoloCoins and the level of each upgrade.
-= 来自 %LOCALAPPDATA%\HoloCure 的 save_n.dat（base64 JSON，会解码并重新编码）。HoloCoins 以及每项升级的等级。
-
 ATK
 = 攻击
 
@@ -20385,9 +20727,6 @@ The Planet Crafter
 The Secret Aquarium
 = The Secret Aquarium
 
-The Steam version's save (a text key, then base64 of raw-deflated JSON; both handled for you). Gold, rubies, hero souls, ancient souls, zones and each hero's and outsider's level. Numbers the game keeps as text (gold, primal souls) are edited as text.
-= Steam 版存档(文本密钥，后接 raw-deflate 压缩 JSON 的 base64;两者均自动处理)。包含金币、红宝石、英雄之魂、远古之魂、区域以及每位英雄和局外人的等级。游戏以文本保存的数字(金币、原初之魂)按文本编辑。
-
 The Vigilante
 = The Vigilante
 
@@ -21341,9 +21680,6 @@ carried
 
 count
 = 数量
-
-defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
-= defaultES2File.txt（items.txt 保存商店物品）。金钱单位为马克。需求值范围 0（良好）到 100（昏厥）；饥饿、口渴等建议设得低一些。
 
 The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one. Close the game first.
 = 游戏为每个存档位轮流使用四个文件（drg_save_slot<n>_0 到 _3）：请编辑最新的那个。请先关闭游戏。
@@ -36198,9 +36534,6 @@ Game screen: Gold, the five strategy tomes and every officer's Health, Attack, D
 Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own
 = 游戏界面：Growth Points、Gems、每位武将的生命、无双、攻击、防御和速度，以及你拥有的武器属性宝珠和制作材料
 
-Game screen: HoloCoins and the levels of every Holo House upgrade (ATK, HP, SPD, crit, pickup range, haste, damage resistance, regen, EXP, money gain, rerolls and the rest). The save_n.dat is base64 JSON, unpacked and packed again
-= 游戏界面：HoloCoins 以及每项 Holo House 升级的等级（ATK、HP、SPD、暴击、拾取范围、急速、伤害抗性、回复、EXP、金钱获取、重掷次数等）。save_n.dat 是 base64 JSON，会解包并重新打包
-
 Game screen: Kiryu's money and each character's HP and heat; the MessagePack save is decrypted with the game's key and its checksum kept right, every other value in the Tree
 = 游戏界面：Kiryu 的金钱以及每位角色的 HP 和 heat；MessagePack 存档会用游戏的密钥解密并保持校验和正确，其他所有数值都在树状视图中
 
@@ -36272,9 +36605,6 @@ Game screen: cash, fuel, ammunition, supplies and the day of the expedition
 
 Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
 = 游戏界面：个人资料的现金、等级、XP 以及技能点和特技点，读取自 ADF 文件自带的类型定义并就地编辑
-
-Game screen: cash, the player's meters and the hard mode and permadeath flags (marguerite.txt); the vehicle, garden and other files open for Tree editing
-= 游戏界面：现金、玩家的各项计量条，以及困难模式和永久死亡标志（marguerite.txt）
 
 Game screen: cash
 = 游戏界面：现金
@@ -36522,9 +36852,6 @@ Game screen: gold, popularity, karma, experience and the whole inventory (ingred
 Game screen: gold, relic dust, soul, spire shards and every hero's level, experience and skill points. The save container is opened and packed again
 = 游戏界面：金币、relic dust、soul、spire shards 以及每位英雄的等级、经验和技能点。存档容器会被打开并重新打包
 
-Game screen: gold, rubies, hero souls, ancient souls, zones reached, multipliers and every hero's and outsider's level. The save's base64 and deflate packing is handled
-= 游戏界面：金币、rubies、hero souls、ancient souls、已到达的区域数、倍率以及每位英雄和 outsider 的等级。存档的 base64 和 deflate 压缩会被处理
-
 Game screen: gold, runs, wins, streaks and play time. The JSON held inside the save's strings is opened and written back as strings
 = 游戏界面：金币、游玩次数、胜场、连胜和游戏时间。存档字符串中包含的 JSON 会被打开，并以字符串形式写回
 
@@ -36617,9 +36944,6 @@ Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP
 
 Game screen: money and face, cop and triad XP. The save is unscrambled and scrambled again, with its checksum, on save
 = 游戏界面：金钱以及 face、cop 和 triad 的 XP。存档会被解除混淆，并在保存时连同校验和重新混淆
-
-Game screen: money and the needs (hunger, thirst, fatigue, stress, urine, dirtiness); every other single value of the Easy Save 2 file by name
-= 游戏界面：金钱和各项需求（饥饿、口渴、疲劳、压力、尿意、脏污）；Easy Save 2 文件中的其他所有单个数值按名称列出
 
 Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, the Zen Garden's plants, and the mini-game and puzzle trophies (with Win all buttons)
 = 游戏界面：金钱、Adventure 等级和通关次数、Crazy Dave 的商店、补给、Survival 进度，Zen Garden 的植物，以及小游戏和解谜奖杯（带“全部获胜”按钮）
@@ -36743,9 +37067,6 @@ Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max cra
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition
 = 游戏界面：得分、生命数、等级、生命值、法力值、四项属性、可用点数以及每件武器的弹药
-
-Game screen: scrap, Profit Factor, the Navigator's insight, difficulty settings and reputation with each faction; every other value is in the Tree. Read from the same save family as the Pathfinder games
-= 游戏界面：scrap、Profit Factor、Navigator 的 insight、难度设置以及与各派系的声望；其他所有数值都在树状视图中。
 
 Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, population and levels, the squad level, and each squad member's level, XP, health, sanity and mutation points
 = 游戏界面：scrap、武器部件和医疗包、Ark 的神器点数、人口和等级、小队等级，以及每位小队成员的等级、XP、生命值、理智和变异点数
@@ -46929,8 +47250,8 @@ The Sims 3 save: households, funds, Sims, lifetime reward points and skills are 
 The Sims 2 neighbourhood: families, funds and Sims are shown; changed parts are stored uncompressed when you save. Close the game first.
 = 模拟人生 2 社区：显示家庭、资金和模拟市民；保存时更改的部分以未压缩方式保存。请先关闭游戏。
 
-Pathfinder save: its party, money and header are shown together; changed parts are written back with their checksums.
-= Pathfinder 存档：队伍、金钱和文件头一起显示；更改的部分连同校验和一起写回。
+The party, money and header are shown together; changed parts are written back with their checksums.
+= 队伍、金钱和文件头一起显示；更改的部分连同校验和一起写回。
 
 Baldur's Gate 3 save: the party summary is shown read-only.
 = 博德之门 3 存档：队伍摘要以只读方式显示。
