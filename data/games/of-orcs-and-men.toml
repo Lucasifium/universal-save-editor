@@ -1,0 +1,32 @@
+name = "Of Orcs and Men"
+tab = "Heroes"
+accent = [150, 90, 50]
+kind = "Of Orcs and Men save"
+markers = ["/Arkail/Experience", "/Styx/Experience"]
+subtitle = '''*.fsav from Documents\Of Orcs and Men. Experience, spent skill points and extra attributes of Arkail and Styx. Close the game first.'''
+tiles = [
+    ["Area", "/Party/Area"],
+    ["Play time", "/Party/Play time"],
+]
+
+[[sections]]
+title = "Arkail"
+rows = [
+    ["Experience", "/Arkail/Experience"],
+    ["Skill points spent", "/Arkail/Skill points spent"],
+    ["Extra strength", "/Arkail/Extra strength"],
+    ["Extra endurance", "/Arkail/Extra endurance"],
+    ["Extra agility", "/Arkail/Extra agility"],
+    ["Extra mind", "/Arkail/Extra mind"],
+]
+
+[[sections]]
+title = "Styx"
+rows = [
+    ["Experience", "/Styx/Experience"],
+    ["Skill points spent", "/Styx/Skill points spent"],
+    ["Extra strength", "/Styx/Extra strength"],
+    ["Extra endurance", "/Styx/Extra endurance"],
+    ["Extra agility", "/Styx/Extra agility"],
+    ["Extra mind", "/Styx/Extra mind"],
+]

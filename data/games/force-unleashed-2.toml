@@ -1,0 +1,23 @@
+name = "Star Wars: The Force Unleashed II"
+tab = "Slots"
+accent = [80, 120, 200]
+kind = "The Force Unleashed II save"
+markers = ["/Slots", "/Costumes"]
+subtitle = '''LEC_TFU2.BIN from Documents\LucasArts\Star Wars The Force Unleashed 2\Saves. Force points and Force Fury of every slot, and the costumes and saber crystals of the slot being played. Close the game first.'''
+tiles = [
+]
+
+[[tables]]
+title = "Slots"
+path = "/Slots"
+cols = [["Force points", "/Force points"], ["Force Fury", "/Force Fury"]]
+
+[[tables]]
+title = "Costumes"
+path = "/Costumes"
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Saber crystals"
+path = "/Saber crystals"
+cols = [["Unlocked", "/Unlocked"], ["Count", "/Count"]]

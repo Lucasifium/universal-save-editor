@@ -100,6 +100,8 @@ pub mod forest;
 pub mod forest_items;
 pub mod mechanicus;
 pub mod jsondoc;
+pub mod naheulbeuk;
+pub mod plague;
 pub mod planet_crafter;
 pub mod suikoden;
 pub mod suikoden_items;
@@ -191,7 +193,11 @@ pub mod madden;
 pub mod madmax;
 pub mod bugfables;
 pub mod cookieclicker;
+pub mod avowed;
+pub mod constance;
+pub mod fez;
 pub mod costume_quest;
+pub mod force_unleashed;
 pub mod cotl;
 pub mod hotlinemiami;
 pub mod looseson;
@@ -2033,6 +2039,26 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if force_unleashed::looks(d) {
+        if let Ok(t) = force_unleashed::parse(d) {
+            return Some(t);
+        }
+    }
+    if naheulbeuk::looks(d) {
+        if let Ok(t) = naheulbeuk::parse(d) {
+            return Some(t);
+        }
+    }
+    if fez::looks(d) {
+        if let Ok(t) = fez::parse(d) {
+            return Some(t);
+        }
+    }
+    if avowed::looks(d) {
+        if let Ok(t) = avowed::parse(d) {
+            return Some(t);
+        }
+    }
     if costume_quest::looks(d) {
         if let Ok(t) = costume_quest::parse(d) {
             return Some(t);
@@ -3038,7 +3064,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if d.starts_with(&[1, 0, 0, 0]) {
+    if d.starts_with(&[1, 0, 0, 0]) || gvas::starts_with_property(d) {
         if let Ok(t) = gvas::parse_bare(d) {
             return Some(t);
         }

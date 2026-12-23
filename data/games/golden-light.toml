@@ -1,0 +1,31 @@
+name = "Golden Light"
+tab = "Gut"
+accent = [210, 80, 90]
+kind = ".NET BinaryFormatter (SavingData)"
+markers = ["/playersGold", "/lobotomizersAmount"]
+subtitle = '''glSoloSave<number>.spook from %USERPROFILE%\AppData\LocalLow\MrPink\GoldenLight. Gold, golden keys, heart containers, golden amber, royal meat, lobotomizers, Halloween tickets, new game plus, kills and deaths. Close the game first.'''
+tiles = [
+    ["Gold", "/playersGold"],
+    ["Golden keys", "/goldenKeysAmount"],
+    ["Heart containers", "/heartContainerAmount"],
+]
+
+[[sections]]
+title = "Gut"
+rows = [
+    ["Gold", "/playersGold"],
+    ["Golden keys", "/goldenKeysAmount"],
+    ["Heart containers", "/heartContainerAmount"],
+    ["Golden amber", "/goldenAmberAmount"],
+    ["Royal meat", "/royalMeatAmount"],
+    ["Lobotomizers", "/lobotomizersAmount"],
+    ["Halloween tickets", "/halloweenTicketsAmount"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["New game plus", "/newGamePlus"],
+    ["Kills", "/overallKills"],
+    ["Deaths", "/overallDeaths"],
+]

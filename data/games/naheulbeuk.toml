@@ -1,0 +1,14 @@
+name = "The Dungeon of Naheulbeuk"
+tab = "Party"
+accent = [200, 150, 60]
+kind = "The Dungeon of Naheulbeuk save"
+markers = ["/Gold", "/Party"]
+subtitle = '''Game_<name>.sav from %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save. Gold, and the experience, attribute points and skill points of every hero. Close the game first.'''
+tiles = [
+    ["Gold", "/Gold"],
+]
+
+[[tables]]
+title = "Party"
+path = "/Party"
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["Attribute points", "/Attribute points"], ["Active skill points", "/Active skill points"], ["Passive skill points", "/Passive skill points"]]
