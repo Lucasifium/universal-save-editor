@@ -87,10 +87,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         let slot = format!("Slot {}", s + 1);
         b.ranged(&[&slot, "Gold"], base + 0x2F6A, Kind::U32, 0, 9_999_999);
-        for i in 0..MATERIAL_IDS {
-            let at = base + 0x2F10 + 2 * i;
+    }
+    // By material and then by slot, so one table shows the slots side by side.
+    for i in 0..MATERIAL_IDS {
+        for s in 0..9usize {
+            let at = SB + s * LB + 0x2F10 + 2 * i;
             if (1..=9_999).contains(&le16(&p, at)) {
-                b.ranged(&[&slot, "Materials", &format!("Material ID {i}")], at, Kind::U16, 0, 9_999);
+                b.ranged(&["Materials", &format!("Material ID {i}"), &format!("Slot {}", s + 1)], at, Kind::U16, 0, 9_999);
             }
         }
     }
@@ -120,8 +123,8 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/Slot 1/Gold", 9_999_999.into()).unwrap();
-        doc.set("/Slot 1/Materials/Material ID 2", 9999.into()).unwrap();
-        assert!(doc.set("/Slot 1/Materials/Material ID 2", 10_000.into()).is_err());
+        doc.set("/Materials/Material ID 2/Slot 1", 9999.into()).unwrap();
+        assert!(doc.set("/Materials/Material ID 2/Slot 1", 10_000.into()).is_err());
         let out = doc.to_bytes().unwrap();
         assert!(unpack(&out).is_some());
     }

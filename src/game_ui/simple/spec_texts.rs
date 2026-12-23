@@ -342,7 +342,7 @@ pub fn all() -> Vec<&'static str> {
         tr("Refine level"),
         tr("Equipment maximum health"),
         tr("Highest difficulty"),
-        tr("LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames (Unreal GVAS). The best rating, best time and number of completions of every mission and mode. Close the game first."),
+        tr("LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames. The best rating, best time and number of completions of every mission and mode. Close the game first."),
         tr("Best rating"),
         tr("Best time"),
         tr("Horsemen"),
