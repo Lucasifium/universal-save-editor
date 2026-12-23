@@ -56327,3 +56327,24 @@ Tiger Blade
 
 Void Shift
 = Void Shift
+
+Slot 10
+= Spielstand 10
+
+Slot 11
+= Spielstand 11
+
+Slot 12
+= Spielstand 12
+
+Slot 13
+= Spielstand 13
+
+Slot 14
+= Spielstand 14
+
+Slot 15
+= Spielstand 15
+
+Slot 16
+= Spielstand 16

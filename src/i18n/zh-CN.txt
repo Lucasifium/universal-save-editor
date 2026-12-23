@@ -56315,3 +56315,24 @@ Tiger Blade
 
 Void Shift
 = Void Shift
+
+Slot 10
+= 存档位10
+
+Slot 11
+= 存档位11
+
+Slot 12
+= 存档位12
+
+Slot 13
+= 存档位13
+
+Slot 14
+= 存档位14
+
+Slot 15
+= 存档位15
+
+Slot 16
+= 存档位16
