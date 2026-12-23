@@ -64466,6 +64466,45 @@ Sanity upgrades
 Dark Shrine weapons
 = 暗之神社武器
 
+# Disney Bolt
+
+Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
+= %APPDATA%\Disney Interactive Studios\Disney Bolt\storage 中的 Saved Game 文件。生命升级、能量升级和小游戏。请先关闭游戏。
+Game screen: health upgrades, power upgrades and mini-games
+= D生命升级、能量升级和小游戏
+Power upgrades (Bolt)
+= 能量升级（波特）
+Power upgrades (Penny)
+= 能量升级（佩妮）
+
+# Spider-Man: Friend or Foe
+
+SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
+= Documents\Activision\Spider-Man FoF\Saved Games 中的 SavedGame 文件。科技代币和伙伴升级。请先关闭游戏。
+Game screen: tech tokens and sidekick upgrades
+= A科技代币和伙伴升级
+Tech tokens
+= 科技代币
+Sidekicks
+= 伙伴
+Tangaroa
+= 坦加罗亚
+Egypt
+= 埃及
+Transylvania
+= 特兰西瓦尼亚
+Nepal
+= 尼泊尔
+Silver Sable
+= 银貂
+Prowler
+= 徘徊者
+Black Cat
+= 黑猫
+Doctor Octopus
+= 章鱼博士
+Venom
+= 毒液
 *.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious 中的 *.savegame。现金、生命值、护甲、制作材料，以及背包和武器中的弹药。请先关闭游戏。
 

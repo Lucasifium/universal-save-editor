@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Spider-Man: Friend or Foe: new screen for tech tokens and the upgrades of six sidekicks.
+- Disney Bolt: new screen for health and power upgrades and the mini-games.
 - Worms Revolution: a new screen for credits and the record of every worm.
 - Anno 1602: a new screen for money, the goods in your cities' warehouses, and peace and trade treaties.
 - Of Orcs and Men: a new screen for favor points and both heroes' experience, attributes and skill points.

@@ -64473,6 +64473,45 @@ Sanity upgrades
 Dark Shrine weapons
 = Broń z Mrocznej Świątyni
 
+# Disney Bolt
+
+Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
+= Pliki Saved Game z %APPDATA%\Disney Interactive Studios\Disney Bolt\storage. Ulepszenia zdrowia, ulepszenia mocy i minigry. Najpierw zamknij grę.
+Game screen: health upgrades, power upgrades and mini-games
+= Tulepszenia zdrowia, ulepszenia mocy i minigry
+Power upgrades (Bolt)
+= Ulepszenia mocy (Piorun)
+Power upgrades (Penny)
+= Ulepszenia mocy (Penny)
+
+# Spider-Man: Friend or Foe
+
+SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
+= Pliki SavedGame z Documents\Activision\Spider-Man FoF\Saved Games. Żetony technologiczne i ulepszenia pomocników. Najpierw zamknij grę.
+Game screen: tech tokens and sidekick upgrades
+= nżetony technologiczne i ulepszenia pomocników
+Tech tokens
+= Żetony technologiczne
+Sidekicks
+= Pomocnicy
+Tangaroa
+= Tangaroa
+Egypt
+= Egipt
+Transylvania
+= Transylwania
+Nepal
+= Nepal
+Silver Sable
+= Silver Sable
+Prowler
+= Prowler
+Black Cat
+= Czarna Kotka
+Doctor Octopus
+= Doktor Octopus
+Venom
+= Venom
 *.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons. Close the game first.
 = *.savegame z %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Gotówka, zdrowie, pancerz, materiały do wytwarzania oraz amunicja w torbie i w broni. Najpierw zamknij grę.
 
