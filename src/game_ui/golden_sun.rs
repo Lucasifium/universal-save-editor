@@ -2,7 +2,7 @@
 //! stat cards and inventories, and a Djinn grid per element.
 
 use crate::i18n::{tr, trf};
-use super::{columns, fact, hero, inset_fill, meter, panel, tabs, GameCtx};
+use super::{columns, fact, hero, inset_fill, join, keys, meter, panel, tabs, GameCtx};
 use crate::fmt::goldensun::{djinn_name, ELEMENTS, KIND_GS2};
 use crate::json_view::pointer_escape;
 use eframe::egui::{self, Color32, RichText, Ui};
@@ -12,17 +12,6 @@ const ACCENT: Color32 = Color32::from_rgb(214, 160, 40);
 /// Venus, Mercury, Mars, Jupiter.
 const ELEMENT_COLORS: [Color32; 4] =
     [Color32::from_rgb(176, 128, 56), Color32::from_rgb(52, 128, 205), Color32::from_rgb(208, 72, 48), Color32::from_rgb(150, 92, 200)];
-
-fn keys(cx: &GameCtx, p: &str) -> Vec<String> {
-    match cx.get(p) {
-        Some(Value::Object(m)) => m.keys().cloned().collect(),
-        _ => vec![],
-    }
-}
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let lost_age = cx.tree.is_some_and(|t| t.kind_name == KIND_GS2);

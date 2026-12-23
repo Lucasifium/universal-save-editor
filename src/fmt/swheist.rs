@@ -50,7 +50,7 @@ impl Backend for Heist {
             patches.add(at, at + 4, written(limit, v)?.to_vec());
         }
         let mut out = patches.apply(&self.raw)?;
-        let sum = super::borderlands::crc32(&out[5..]);
+        let sum = super::crc32(&out[5..]);
         out[1..5].copy_from_slice(&sum.to_le_bytes());
         Ok(out)
     }
@@ -132,7 +132,7 @@ impl<'a> Reader<'a> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() > 64 && d[0] == 1 && d[5] == 3 && matches!(&d[22..26], [4..=12, rest @ ..] if rest.is_ascii()) && d[1..5] == super::borderlands::crc32(&d[5..]).to_le_bytes()
+    d.len() > 64 && d[0] == 1 && d[5] == 3 && matches!(&d[22..26], [4..=12, rest @ ..] if rest.is_ascii()) && d[1..5] == super::crc32(&d[5..]).to_le_bytes()
 }
 
 /// `sally_bolt` as "Sally Bolt".
@@ -285,7 +285,7 @@ mod tests {
         d.push(0);
         d.extend(room.to_le_bytes());
         d.extend(b"the rest");
-        let sum = crate::fmt::borderlands::crc32(&d[5..]);
+        let sum = crate::fmt::crc32(&d[5..]);
         d[1..5].copy_from_slice(&sum.to_le_bytes());
         d
     }

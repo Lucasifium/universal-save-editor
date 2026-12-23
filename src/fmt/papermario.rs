@@ -6,6 +6,7 @@
 //!
 //! Layout after RyudoSynbios/game-tools-collection (MIT; see THIRD_PARTY_NOTICES.md).
 
+use super::bytes::be32;
 use super::fields::{Builder, Checksum};
 use super::n64data::{add, pm, swap32};
 use crate::tree::TreeDoc;
@@ -26,22 +27,18 @@ enum Src {
     Swapped(usize),
 }
 
-fn word(s: &[u8], at: usize) -> u32 {
-    u32::from_be_bytes([s[at], s[at + 1], s[at + 2], s[at + 3]])
-}
-
 fn sums(s: &[u8], b: usize) -> (u32, u32) {
     let mut c = 0xffff_ffffu32;
     for i in (0..SPAN).step_by(4) {
         if i != 0x30 && i != 0x34 {
-            c = c.wrapping_add(word(s, b + i));
+            c = c.wrapping_add(be32(s, b + i));
         }
     }
     (c, !c)
 }
 
 fn record_ok(s: &[u8], b: usize) -> bool {
-    &s[b..b + MAGIC.len()] == MAGIC && word(s, b + 0x80) != 0xffff_ffff && sums(s, b) == (word(s, b + 0x30), word(s, b + 0x34))
+    &s[b..b + MAGIC.len()] == MAGIC && be32(s, b + 0x80) != 0xffff_ffff && sums(s, b) == (be32(s, b + 0x30), be32(s, b + 0x34))
 }
 
 fn valid(s: &[u8]) -> bool {
@@ -83,13 +80,13 @@ fn newest(s: &[u8]) -> Vec<(usize, usize)> {
 
 /// The record header alone (after an edit the sums are not yet right).
 fn header_ok(s: &[u8], b: usize) -> bool {
-    &s[b..b + MAGIC.len()] == MAGIC && word(s, b + 0x80) != 0xffff_ffff
+    &s[b..b + MAGIC.len()] == MAGIC && be32(s, b + 0x80) != 0xffff_ffff
 }
 
 fn newest_by(s: &[u8], ok: fn(&[u8], usize) -> bool) -> Vec<(usize, usize)> {
     let mut out = vec![];
     for file in 0..4u32 {
-        let best = (0..8).map(|r| r * REC).filter(|&b| ok(s, b) && word(s, b + 0x38) == file).max_by_key(|&b| word(s, b + 0x3c));
+        let best = (0..8).map(|r| r * REC).filter(|&b| ok(s, b) && be32(s, b + 0x38) == file).max_by_key(|&b| be32(s, b + 0x3c));
         if let Some(b) = best {
             out.push((file as usize, b));
         }

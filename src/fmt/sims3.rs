@@ -18,12 +18,12 @@
 //! first) and UTF-8 text.
 //!
 //! The editor reads households (`Sims3.Gameplay.CAS.Household`: funds), Sims
-//! (`Sims3.Gameplay.CAS.SimDescription`: names, lifetime happiness, lifetime reward points)
-//! and skill objects (any class with `SkillLevel` and `mSkillOwner`, which points at the Sim).
-//! The flat form is `S3FL` followed by the unpacked resource; every value is changed in place,
-//! so its size never changes. On save the resource is stored uncompressed in the package.
-//! Layout worked out from public saves.
+//! (`Sims3.Gameplay.CAS.SimDescription`: names, lifetime happiness, lifetime reward points) and
+//! skill objects (any class with `SkillLevel` and `mSkillOwner`, which points at the Sim). The
+//! flat form is `S3FL` followed by the unpacked resource; every value is changed in place, so
+//! its size never changes. On save the resource is stored uncompressed in the package.
 
+use super::bytes::u32_at;
 use super::dbpf::qfs;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
@@ -151,10 +151,6 @@ pub const NEEDS: &[(u32, &str)] = &[
 /// Highest level of a skill shown under `name`.
 pub fn skill_max(name: &str) -> i64 {
     SKILLS.iter().find(|(_, n, _)| *n == name).map_or(10, |s| s.2)
-}
-
-fn u32_at(d: &[u8], o: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(o..o.checked_add(4)?)?.try_into().ok()?))
 }
 
 // ---- the package

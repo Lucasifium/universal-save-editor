@@ -12,10 +12,10 @@
 //!   (Windows byte order), then records; `0000` in them is the u32 count.
 //!
 //! Groschen are items of kind `5ef63059-322e-4e1b-abe8-926e100c770e` (the id the first game's
-//! console commands use for money). Every other stack is listed by its kind's name (`kcd2_items`)
-//! under its group; counts of ammunition, herbs, food and potions and crafting materials can be
-//! changed. Counts are changed in place, so nothing moves. Worked out on public saves; skills and
-//! stats are stored as experience whose scale isn't known, so they aren't shown.
+//! console commands use for money). Every other stack is listed by its kind's name
+//! (`kcd2_items`) under its group; counts of ammunition, herbs, food and potions and crafting
+//! materials can be changed. Counts are changed in place, so nothing moves. Skills and stats
+//! are stored as experience whose scale isn't known, so they aren't shown.
 
 use super::fields::{Builder, Checksum, Kind};
 use super::kcd2_items::{GROUPS, ITEMS};
@@ -32,13 +32,9 @@ const MAX_STACK: i64 = 9_999;
 /// keys and other single items keep their count.
 const COUNTED: [&str; 4] = ["Ammunition", "Herbs", "Food and potions", "Crafting materials"];
 
-pub(super) fn u16_at(d: &[u8], at: usize) -> Option<u16> {
-    Some(u16::from_le_bytes(d.get(at..at.checked_add(2)?)?.try_into().ok()?))
-}
+pub(super) use super::bytes::u16_at;
 
-pub(super) fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
+pub(super) use super::bytes::u32_at;
 
 /// The records in `d[a..b]` as (id, payload start, payload end); None unless they fill it exactly.
 pub(super) fn records(d: &[u8], a: usize, b: usize) -> Option<Vec<(u16, usize, usize)>> {

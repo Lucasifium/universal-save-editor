@@ -8,6 +8,7 @@
 //! An edited budget goes at the end of the file, packed again the way the package's directory of
 //! packed resources says it is, and the index points there. The game's own saves leave gaps too.
 
+use super::bytes::u32_at;
 use super::dbpf::qfs;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -16,10 +17,6 @@ pub const KIND: &str = "SimCity 4 city";
 const BUDGET: u32 = 0xE990_BE01;
 const REGION_VIEW: u32 = 0xCA02_7EDB;
 const FUNDS: usize = 14;
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 pub fn looks(d: &[u8]) -> bool {
     d.starts_with(b"DBPF") && u32_at(d, 4) == Some(1) && u32_at(d, 32) == Some(7) && matches!(u32_at(d, 60), Some(0 | 1)) && find(d, BUDGET).is_some()

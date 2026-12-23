@@ -35,6 +35,7 @@
 //! protobuf (every length around them is written again). The save is then stored uncompressed
 //! in the package; every other resource is copied unchanged.
 
+use super::bytes::{ReadBytes, u32_at};
 use super::dbpf::qfs;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
@@ -432,10 +433,6 @@ fn put_skills(body: &[u8], learnt: &HashMap<usize, Vec<(u64, u8)>>) -> Option<Ve
 /// The level a skill is at with `points` (1 to 10).
 pub fn level(points: f32) -> u8 {
     LEVELS.iter().filter(|&&t| points >= t).count().max(1) as u8
-}
-
-fn u32_at(d: &[u8], o: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(o..o.checked_add(4)?)?.try_into().ok()?))
 }
 
 struct Entry {
@@ -903,20 +900,15 @@ struct Reader<'a> {
     p: usize,
 }
 
-impl Reader<'_> {
-    fn take(&mut self, n: usize) -> Option<&[u8]> {
-        let s = self.d.get(self.p..self.p.checked_add(n)?)?;
-        self.p += n;
-        Some(s)
+impl<'a> ReadBytes<'a> for Reader<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize) {
+        (self.d, &mut self.p)
     }
+}
+
+impl Reader<'_> {
     fn u16(&mut self) -> Option<usize> {
         Some(u16::from_le_bytes(self.take(2)?.try_into().ok()?) as usize)
-    }
-    fn u32(&mut self) -> Option<u32> {
-        Some(u32::from_le_bytes(self.take(4)?.try_into().ok()?))
-    }
-    fn u64(&mut self) -> Option<u64> {
-        Some(u64::from_le_bytes(self.take(8)?.try_into().ok()?))
     }
     fn str(&mut self) -> Option<String> {
         let n = self.u16()?;

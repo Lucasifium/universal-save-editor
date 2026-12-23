@@ -9,6 +9,7 @@
 //! kept in from BhdTool (GPL-3.0); Resident Evil 0 values, in the order the GameCube version has
 //! them, from game-tools-collection (MIT).
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::{Rules, TreeDoc};
@@ -23,10 +24,6 @@ pub const KIND_RE0: &str = "Resident Evil 0 HD Remaster save";
 const KEY: &[u8] = b"SBmdYgEamc=#sA0)Mhs9#>/4iiXbMPxW";
 const HEAD: usize = 0x40;
 const HASH: usize = 0xC;
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    d.get(at..at + 4).map(|b| u32::from_le_bytes(b.try_into().unwrap()))
-}
 
 fn cipher() -> BlowfishLE {
     BlowfishLE::new_from_slice(KEY).expect("the key fits")
@@ -76,7 +73,7 @@ fn saves(p: &[u8], size: u32) -> Vec<(usize, usize)> {
                 return None;
             }
             let name = u32_at(p, at)?;
-            let n = (0..32).find(|n| super::crc32_raw(!0, format!("GAMEDATA{n}").as_bytes()) == name)?;
+            let n = (0..32).find(|n| super::sums::crc32_raw(!0, format!("GAMEDATA{n}").as_bytes()) == name)?;
             Some((n + 1, at))
         })
         .collect();
@@ -323,7 +320,7 @@ mod tests {
         let at = [HEAD + 8 + step, HEAD + 8];
         for (n, a) in at.iter().enumerate() {
             put(&mut p, HEAD + 4 * (1 - n), *a as u32);
-            put(&mut p, *a, crate::fmt::crc32_raw(!0, format!("GAMEDATA{n}").as_bytes()));
+            put(&mut p, *a, crate::fmt::sums::crc32_raw(!0, format!("GAMEDATA{n}").as_bytes()));
             put(&mut p, a + 4, 12);
             put(&mut p, a + 8, size);
         }

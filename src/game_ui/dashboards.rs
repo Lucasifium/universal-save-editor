@@ -4,22 +4,11 @@
 
 use crate::i18n::{tr, tr_any, trf, tx};
 use crate::widgets::ListBox;
-use super::{fact, fmt_num, hero, meter, panel, tabs, words, GameCtx};
+use super::{fact, fmt_num, hero, join, keys, meter, panel, tabs, words, GameCtx};
 use crate::json_view::pointer_escape;
 use eframe::egui::{self, Color32, RichText, Ui};
 use crate::widgets;
 use serde_json::Value;
-
-pub(super) fn keys(cx: &GameCtx, p: &str) -> Vec<String> {
-    match cx.get(p) {
-        Some(Value::Object(m)) => m.keys().cloned().collect(),
-        _ => vec![],
-    }
-}
-
-pub(super) fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
 
 /// Rows of (label, pointer) as a two-column grid, split into columns where the panel is wide.
 fn grid(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(&str, String)]) {

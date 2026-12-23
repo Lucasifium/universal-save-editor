@@ -19,14 +19,16 @@ const FACTIONS: [(&str, &str); 3] = [
     ("975f0cbb-2dbc-b274-4b54-3d1479a989f4", "New Jericho"),
     ("e1964d03-aad7-2a74-2a99-9876110748a0", "Synedrion"),
 ];
-/// The game's name of each resource, the one on screen, and the most in a public save.
-const RESOURCES: [(&str, &str, i64); 4] = [("Supplies", "Food", 129_115), ("Materials", "Materials", 74_740), ("Tech", "Tech", 96_464), ("Mutagen", "Mutagens", 2_999_236)];
-/// What a public save's trained soldiers reached: the points added to each attribute, the
-/// experience of the last level and the skill points of one soldier and of the whole project.
+/// The game's name of each resource and the one on screen.
+const RESOURCES: [(&str, &str); 4] = [("Supplies", "Food"), ("Materials", "Materials"), ("Tech", "Tech"), ("Mutagen", "Mutagens")];
+/// The points a soldier can have added to each attribute.
 const ATTRIBUTES: [(&str, i64); 3] = [("Strength gained", 16), ("Willpower gained", 14), ("Speed gained", 11)];
+/// The experience of a soldier of the last level.
 const MOST_XP: i64 = 2350;
-const MOST_SKILL: i64 = 1009;
-const MOST_SHARED: i64 = 1234;
+/// The game sets no limit on skill points and resources.
+const ANY: i64 = i32::MAX as i64;
+/// The same for a resource, which is a decimal number: one it holds exactly.
+const ANY_RESOURCE: i64 = 1_000_000_000;
 
 #[derive(Clone, Copy)]
 enum Val {
@@ -168,12 +170,12 @@ fn read(s: &Save, level: Val, b: &mut Builder) -> Option<()> {
         } else if id == PHOENIX {
             for held in s.list(s.path(faction, &["Wallet", "_resources"])?)? {
                 let kind = s.text(s.path(held, &["Key", "EnumName"])?)?;
-                let Some((_, name, most)) = RESOURCES.iter().find(|r| r.0 == kind) else { continue };
+                let Some((_, name)) = RESOURCES.iter().find(|r| r.0 == kind) else { continue };
                 let (at, _) = s.float(s.path(held, &["Value", "Value"])?)?;
-                b.ranged(&["Resources", name], at, Kind::F32Int, 0, *most);
+                b.ranged(&["Resources", name], at, Kind::F32Int, 0, ANY_RESOURCE);
             }
             if let Some((at, _)) = s.path(faction, &["ExtendedInstanceData", "Skillpoints"]).and_then(|v| s.int(v)) {
-                b.ranged(&["Resources", "Shared skill points"], at, Kind::I32, 0, MOST_SHARED);
+                b.ranged(&["Resources", "Shared skill points"], at, Kind::I32, 0, ANY);
             }
         }
     }
@@ -185,7 +187,7 @@ fn read(s: &Save, level: Val, b: &mut Builder) -> Option<()> {
         let Some(points) = s.get(grown, "SkillPoints").and_then(|v| s.int(v)) else { continue };
         let name = unique_key(&used, name);
         used.insert(name.clone(), Value::Null);
-        b.ranged(&["Soldiers", &name, "Skill points"], points.0, Kind::I32, 0, MOST_SKILL);
+        b.ranged(&["Soldiers", &name, "Skill points"], points.0, Kind::I32, 0, ANY);
         if let Some((at, _)) = s.path(grown, &["LevelProgression", "Experience"]).and_then(|v| s.int(v)) {
             b.ranged(&["Soldiers", &name, "Experience"], at, Kind::I32, 0, MOST_XP);
         }

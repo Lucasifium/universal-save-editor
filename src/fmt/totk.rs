@@ -7,6 +7,7 @@
 //! Hashes (MurmurHash3 of the variable's name), item ids, English names and limits after
 //! marcrobledo/savegame-editors (MIT; see THIRD_PARTY_NOTICES.md).
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::totk_armour;
 use super::totk_names::name as item_label;
@@ -76,10 +77,6 @@ const GEAR: [Gear; 3] = [
         bonuses: &[NO_BONUS, DURABILITY_UP, DURABILITY_UP_PLUS, (tx("Block up"), 0x37ea_e30f), (tx("Block up plus"), 0x0b3c_94e5)],
     },
 ];
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 /// Where each hash's value sits, for every pair of the table; None if the file is not a
 /// Tears of the Kingdom save.
@@ -175,7 +172,8 @@ fn gear(b: &mut Builder, d: &[u8], map: &HashMap<u32, usize>, g: &Gear) {
 
 const ARMOUR_NAMES: u32 = 0x754e_8549;
 const ARMOUR_DYE: u32 = 0x183e_2a32;
-const DYES: [(&str, u32); 16] = [
+/// Dye colours in the order Breath of the Wild numbers them, with the hash this game keeps.
+pub(super) const DYES: [(&str, u32); 16] = [
     (tx("Default colour"), 0xb6ee_de09),
     (tx("Blue"), 0xe291_1aba),
     (tx("Red"), 0x6e1a_9181),

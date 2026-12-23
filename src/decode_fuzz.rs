@@ -7,6 +7,7 @@
 //! own source), followed by short, long, zero, 0xFF and pseudo-random tails, and the same
 //! under the file extensions the readers look at; plus truncated copies of valid files.
 
+use crate::fmt::zlib::gzip;
 use crate::formats::{decode_with, encode, Options};
 use std::panic::{catch_unwind, AssertUnwindSafe};
 use std::path::{Path, PathBuf};
@@ -185,9 +186,7 @@ fn readers_never_panic_whatever_the_file_is_called() {
 #[test]
 fn truncated_and_flipped_copies_of_valid_files_never_panic() {
     use std::io::Write;
-    let mut gz = flate2::write::GzEncoder::new(vec![], flate2::Compression::default());
-    gz.write_all(br#"{"gold": 100, "name": "Ann", "party": [1, 2, 3]}"#).unwrap();
-    let gz = gz.finish().unwrap();
+    let gz = gzip(br#"{"gold": 100, "name": "Ann", "party": [1, 2, 3]}"#, 6);
     let mut zip = vec![];
     {
         let mut w = zip::ZipWriter::new(std::io::Cursor::new(&mut zip));

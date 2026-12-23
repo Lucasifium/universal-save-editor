@@ -2,6 +2,7 @@
 //! things carried included. It is a run of typed values: a type and a length, both 32-bit, then
 //! the data. An object writes the length of what follows its class name and its numbers.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -41,10 +42,6 @@ const AMMO: [(&str, &str); 9] = [
 const ARMOR: [(&str, &str); 3] = [("RiotHelmet", tx("Helmet")), ("FlakJacket", tx("Jacket")), ("FlakPants", tx("Leg armor"))];
 
 type Token = (u32, Range<usize>);
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 /// The values from `at` up to `end`. An object is one value with everything in it.
 fn tokens(d: &[u8], mut at: usize, end: usize) -> Option<Vec<Token>> {

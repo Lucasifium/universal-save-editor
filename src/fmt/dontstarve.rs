@@ -2,7 +2,8 @@
 //! text size, packed size) and a zlib stream of Lua text. Layout facts only; the code is new.
 
 use base64::{engine::general_purpose::STANDARD, Engine};
-use std::io::{Read, Write};
+use std::io::Read;
+use super::zlib::zlib;
 
 const MAGIC: &[u8] = b"KLEI     1D";
 
@@ -58,9 +59,7 @@ fn raw(text: &[u8]) -> Vec<u8> {
 
 pub fn pack(text: &[u8]) -> Vec<u8> {
     let text = &raw(text);
-    let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-    let _ = z.write_all(text);
-    let packed = z.finish().unwrap_or_default();
+    let packed = zlib(text, 6);
     let mut raw = Vec::with_capacity(16 + packed.len());
     raw.extend_from_slice(&1u32.to_le_bytes());
     raw.extend_from_slice(&16u32.to_le_bytes());

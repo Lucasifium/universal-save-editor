@@ -10,8 +10,9 @@ use crate::i18n::tx;
 use super::fields::{Builder, Checksum, Kind};
 use super::unreal_package::{get, u32_at, Pkg, Prop, COMMANDO, MAGIC};
 use crate::tree::TreeDoc;
-use std::io::{Read, Write};
+use std::io::Read;
 use std::ops::RangeInclusive;
+use super::zlib::zlib;
 
 /// The highest value: a number, or another property of the same object.
 #[derive(Clone, Copy)]
@@ -351,9 +352,7 @@ fn put(file: &[u8], inner: &[u8]) -> Vec<u8> {
         if new == &old[from..from + size] {
             out.extend(&file[at..end]);
         } else {
-            let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::default());
-            z.write_all(new).expect("a Vec takes everything");
-            let z = z.finish().expect("a Vec takes everything");
+            let z = zlib(new, 6);
             out.extend(BLOCK);
             out.extend((z.len() as u32).to_le_bytes());
             out.extend((size as u32).to_le_bytes());
@@ -488,9 +487,7 @@ mod tests {
         let plain = save(85, "Patrick", "Health", COPIES);
         let mut file = plain[..HEADER].to_vec();
         for part in plain[HEADER..].chunks(70) {
-            let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::best());
-            z.write_all(part).unwrap();
-            let z = z.finish().unwrap();
+            let z = zlib(part, 9);
             file.extend(BLOCK);
             file.extend((z.len() as u32).to_le_bytes());
             file.extend((part.len() as u32).to_le_bytes());

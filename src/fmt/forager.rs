@@ -12,6 +12,7 @@ use std::collections::HashMap;
 use std::io::{Read, Write};
 use std::ops::Range;
 use std::sync::Arc;
+use super::bytes::{ReadBytes, size_at};
 
 pub const KIND: &str = "Forager save";
 /// Above any amount a long game reaches, and well inside what the game's numbers hold.
@@ -56,15 +57,13 @@ struct Reader<'a> {
     keys: &'a [(String, u8)],
 }
 
+impl<'a> ReadBytes<'a> for Reader<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize) {
+        (self.d, &mut self.p)
+    }
+}
+
 impl Reader<'_> {
-    fn take(&mut self, n: usize) -> Option<&[u8]> {
-        let b = self.d.get(self.p..self.p.checked_add(n)?)?;
-        self.p += n;
-        Some(b)
-    }
-    fn u8(&mut self) -> Option<u8> {
-        Some(self.take(1)?[0])
-    }
     fn u16(&mut self) -> Option<usize> {
         Some(u16::from_le_bytes(self.take(2)?.try_into().ok()?).into())
     }
@@ -117,10 +116,6 @@ impl Reader<'_> {
     }
 }
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
-}
-
 fn parts(d: &[u8]) -> Option<Vec<([u8; 4], Part)>> {
     let n = u16::from_le_bytes(d.strip_prefix(b"cndr")?.get(2..4)?.try_into().ok()?);
     let mut end = 10 + 12 * usize::from(n);
@@ -129,7 +124,7 @@ fn parts(d: &[u8]) -> Option<Vec<([u8; 4], Part)>> {
     (0..usize::from(n))
         .map(|i| {
             let entry = 10 + 12 * i;
-            let (size, at) = (u32_at(d, entry + 4)?, u32_at(d, entry + 8)?);
+            let (size, at) = (size_at(d, entry + 4)?, size_at(d, entry + 8)?);
             // The parts follow one another with nothing in between.
             if at != end {
                 return None;
@@ -152,7 +147,7 @@ fn parts(d: &[u8]) -> Option<Vec<([u8; 4], Part)>> {
 
 fn keys(d: &[u8]) -> Option<Vec<(String, u8)>> {
     let mut r = Reader { d, p: 4, keys: &[] };
-    (0..u32_at(d, 0)?)
+    (0..size_at(d, 0)?)
         .map(|_| match r.value(11, 0)?.value {
             Kept::Text(name) if name.len() <= 256 => Some((name, r.u8()?)),
             _ => None,
@@ -347,6 +342,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::fmt::zlib::zlib;
 
     fn sample() -> Vec<u8> {
         let names: &[(&str, u8)] = &[
@@ -365,9 +361,7 @@ mod tests {
             pair(12, b"\x0B\x03\0Forager.royalsteel\0.\0Mod.thing\0"), pair(13, b"\x12\x03\x0012\x000\x007\0"),
         ];
         let pack = |d: &[u8]| {
-            let mut z = ZlibEncoder::new(vec![], Compression::default());
-            z.write_all(d).unwrap();
-            z.finish().unwrap()
+            zlib(d, 6)
         };
         let parts = [(b"KEY\0", pack(&key)), (b"INFO", b"\0\x004.1.8\0".to_vec()), (b"GLO\0", pack(&glo.concat())), (b"CHA\0", pack(&cha.concat())), (b"MOD\0", vec![])];
         let mut out = [&b"cndr\x03\0"[..], &[parts.len() as u8, 0, 0, 0]].concat();

@@ -13,6 +13,7 @@
 //! facts from satisfactory-file-parser (etothepii4, MIT); item names and stack sizes from
 //! SatisfactoryTools' game data (greeny, MIT). See THIRD_PARTY_NOTICES.md.
 
+use super::bytes::ReadBytes;
 use crate::tree::{int_in, Backend, TreeDoc};
 use serde_json::{json, Map, Value};
 use std::collections::{HashMap, HashSet};
@@ -132,23 +133,15 @@ struct Rd<'a> {
     p: usize,
 }
 
+impl<'a> ReadBytes<'a> for Rd<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize) {
+        (self.d, &mut self.p)
+    }
+}
+
 impl<'a> Rd<'a> {
     fn new(d: &'a [u8], p: usize) -> Self {
         Self { d, p }
-    }
-    fn take(&mut self, n: usize) -> Option<&'a [u8]> {
-        let s = self.d.get(self.p..self.p.checked_add(n)?)?;
-        self.p += n;
-        Some(s)
-    }
-    fn i32(&mut self) -> Option<i32> {
-        Some(i32::from_le_bytes(self.take(4)?.try_into().ok()?))
-    }
-    fn u8(&mut self) -> Option<u8> {
-        Some(self.take(1)?[0])
-    }
-    fn skip(&mut self, n: usize) -> Option<()> {
-        self.take(n).map(|_| ())
     }
     /// A length-prefixed Unreal string (Latin-1 when the length is positive, UTF-16 when not).
     fn str(&mut self) -> Option<String> {

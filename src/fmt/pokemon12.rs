@@ -7,6 +7,8 @@
 //! PC; Gen II keeps a 16-bit sum and a second copy of the main data. All of that is
 //! rewritten on save.
 
+use super::pkm::name_of;
+use super::pkm::STATS as STAT_NAMES_G2;
 use super::pkm_dex::STATES;
 use crate::tree::{esc, int_in, Backend, TreeDoc};
 use serde_json::{Map, Value};
@@ -104,14 +106,6 @@ fn g1_not_an_item(name: &str) -> bool {
     let n = name.to_lowercase();
     let floor = n.strip_prefix('b').unwrap_or(&n).strip_suffix('f').is_some_and(|d| !d.is_empty() && d.bytes().all(|b| b.is_ascii_digit()));
     n.ends_with("badge") || floor
-}
-
-fn name_of(table: &[String], i: usize) -> String {
-    match table.get(i) {
-        _ if i == 0 => NONE.into(),
-        Some(s) if !s.is_empty() => s.clone(),
-        _ => format!("#{i}"),
-    }
 }
 
 fn index_of(table: &[String], name: &str) -> Option<usize> {
@@ -458,7 +452,6 @@ struct Mon {
 }
 
 const STAT_NAMES_G1: [&str; 5] = ["HP", "Attack", "Defense", "Speed", "Special"];
-const STAT_NAMES_G2: [&str; 6] = ["HP", "Attack", "Defense", "Speed", "Sp. Atk", "Sp. Def"];
 const IV_NAMES: [&str; 4] = ["Attack", "Defense", "Speed", "Special"];
 
 #[derive(Clone, Debug)]

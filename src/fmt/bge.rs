@@ -2,6 +2,7 @@
 //! comes first, then every photo Jade has taken as a JPEG picture. The end of the record says
 //! where each picture ends, so the last one gives the length of the file. There is no checksum.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -15,10 +16,6 @@ const UNITS: usize = 0x380c;
 const LAST_PHOTO: usize = 0x3e70;
 /// Numbers that are the same in every save.
 const FIXED: [(usize, u32); 6] = [(4, 12), (8, 8), (0x31c, 12), (0x350, 12), (0x390, 12), (0x3e4, 12)];
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 pub fn looks(d: &[u8]) -> bool {
     d.len() >= RECORD && FIXED.iter().all(|(at, v)| u32_at(d, *at) == Some(*v)) && u32_at(d, LAST_PHOTO).map(|n| n as usize) == Some(d.len() - RECORD)

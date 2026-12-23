@@ -7,6 +7,7 @@
 //! Offsets follow the MIT-licensed save editor in RyudoSynbios/game-tools-collection (see
 //! THIRD_PARTY_NOTICES.md).
 
+use super::bytes::le32;
 use super::fields::{Builder, Checksum, Choices, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -77,12 +78,8 @@ fn slot_sum(d: &[u8], n: usize) -> u32 {
     (sum & 0xffff) | (u32::from(xor) << 16)
 }
 
-fn rd32(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
-
 fn used(d: &[u8], n: usize) -> bool {
-    rd32(d, 0x64 + n * 0x10) == 0x11217 && rd32(d, 0x70 + n * 0x10) == slot_sum(d, n)
+    le32(d, 0x64 + n * 0x10) == 0x11217 && le32(d, 0x70 + n * 0x10) == slot_sum(d, n)
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -269,7 +266,7 @@ mod tests {
         let o = 2 * LEN + 0x3f74;
         assert_eq!(u16::from_le_bytes([out[o], out[o + 1]]) >> 7 & 31, 20);
         assert_eq!(u16::from_le_bytes([out[o], out[o + 1]]) & 0x7f, 2, "the class bits stay");
-        assert_eq!(rd32(&out, 2 * LEN + 0x3f34), 5000);
+        assert_eq!(le32(&out, 2 * LEN + 0x3f34), 5000);
         assert_eq!(bits(&out, o + 1, 4, 7), NO_MORE);
         assert!(used(&out, 2));
 

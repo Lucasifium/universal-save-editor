@@ -4,6 +4,7 @@
 //! values that are each followed by a tag. Things in the inventory have how many were used up,
 //! how many are there, and whether they are new. No checksum.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -27,10 +28,6 @@ const THINGS: [(&str, &str, &str, i64); 8] = [
     ("tech_rare_c", "Tech", tx("Rare tech C"), 99_999),
 ];
 
-fn word(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
-
 /// Where a record of this name has its count.
 fn owned(d: &[u8], name: &str) -> Option<usize> {
     let mut head = Vec::with_capacity(48);
@@ -45,11 +42,11 @@ fn owned(d: &[u8], name: &str) -> Option<usize> {
         return None;
     }
     let first = end.next_multiple_of(4);
-    [first, first + 4].into_iter().find(|&at| word(d, at + 4) == Some(USED) && word(d, at + 12) == Some(HAVE)).map(|at| at + 8)
+    [first, first + 4].into_iter().find(|&at| u32_at(d, at + 4) == Some(USED) && u32_at(d, at + 12) == Some(HAVE)).map(|at| at + 8)
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.starts_with(b"evas\x01\0\0\0") && word(d, HEADER + 8) == Some(SECTION)
+    d.starts_with(b"evas\x01\0\0\0") && u32_at(d, HEADER + 8) == Some(SECTION)
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {

@@ -19,6 +19,7 @@
 
 #![cfg_attr(target_arch = "wasm32", allow(dead_code))]
 
+use crate::fmt::template::hex as parse_hex;
 use serde_json::{json, Value};
 
 #[derive(Clone, Debug, PartialEq)]
@@ -49,14 +50,6 @@ pub struct Preset {
 
 fn hex_text(b: &[u8]) -> String {
     b.iter().map(|x| format!("{x:02X}")).collect::<Vec<_>>().join(" ")
-}
-
-fn parse_hex(s: &str) -> Option<Vec<u8>> {
-    let s: String = s.chars().filter(|c| !c.is_whitespace()).collect();
-    if s.is_empty() || s.len() % 2 != 0 {
-        return None;
-    }
-    (0..s.len()).step_by(2).map(|i| u8::from_str_radix(&s[i..i + 2], 16).ok()).collect()
 }
 
 fn offset(v: &Value) -> Option<usize> {

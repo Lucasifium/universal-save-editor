@@ -1,8 +1,9 @@
 //! Master of Orion II saves (`SAVE1.GAM` to `SAVE10.GAM`, 208000 bytes). The file is the game's
 //! memory written block by block with no headers, so every value sits at a fixed offset. The
-//! layout is from the OpenOrion2 project's format notes (GPL-3.0), checked on public saves.
-//! Values are edited in place and the length never changes; no checksum is kept.
+//! layout is from the OpenOrion2 project's format notes (GPL-3.0). Values are edited in place
+//! and the length never changes; no checksum is kept.
 
+use super::bytes::size16_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -22,11 +23,7 @@ const PLAYER: usize = 0x1aa0e;
 const PLAYER_LEN: usize = 3753;
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == SIZE && d[..4] == [0xE0, 0, 0, 0] && u16le(d, NUM_PLAYERS).is_some_and(|n| (1..=8).contains(&n))
-}
-
-fn u16le(d: &[u8], at: usize) -> Option<usize> {
-    Some(u16::from_le_bytes(d.get(at..at + 2)?.try_into().ok()?) as usize)
+    d.len() == SIZE && d[..4] == [0xE0, 0, 0, 0] && size16_at(d, NUM_PLAYERS).is_some_and(|n| (1..=8).contains(&n))
 }
 
 fn text(d: &[u8], at: usize, len: usize) -> String {
@@ -42,7 +39,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     b.info(&["Game", "Save name"], text(d, 4, 37));
     b.info(&["Game", "Stardate"], format!("{:.1}", i32::from_le_bytes(d[0x29..0x2d].try_into().unwrap()) as f64 / 10.0));
-    let players = u16le(d, NUM_PLAYERS).unwrap_or(0);
+    let players = size16_at(d, NUM_PLAYERS).unwrap_or(0);
     let mut names: Vec<String> = Vec::new();
     for i in 0..players {
         let at = PLAYER + i * PLAYER_LEN;
@@ -56,8 +53,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Empires", row, "Research points"], at + 0x1eb, Kind::I32, 0, 2_000_000_000);
         b.ranged(&["Empires", row, "Fuel range (parsecs)"], at + 0x324, Kind::I16, 0, 99);
     }
-    let colonies = u16le(d, NUM_COLONIES).unwrap_or(0).min(250);
-    let stars = u16le(d, NUM_STARS).unwrap_or(0).min(72);
+    let colonies = size16_at(d, NUM_COLONIES).unwrap_or(0).min(250);
+    let stars = size16_at(d, NUM_STARS).unwrap_or(0).min(72);
     for i in 0..colonies {
         let at = COLONY + i * COLONY_LEN;
         let owner = d[at] as i8;

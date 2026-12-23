@@ -6,7 +6,7 @@
 use std::path::{Path, PathBuf};
 
 fn crc(sum: u32, data: &[u8]) -> u32 {
-    data.iter().fold(sum, |sum, b| (0..8).fold(sum ^ u32::from(*b), |c, _| (c >> 1) ^ (0xEDB8_8320 & (c & 1).wrapping_neg())))
+    super::crc32_raw(sum, data)
 }
 
 /// The last part of a Windows path.

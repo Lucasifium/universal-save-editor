@@ -1,6 +1,6 @@
-//! Item numbers, kinds and names of the four Trails of Cold Steel games.
-//! The first list follows the GameSaveEditor by Andrew Cornforth and contributors (GPL-3.0). The others follow the item
-//! numbers players have published, checked against the bags of public saves.
+//! Item numbers, kinds and names of the four Trails of Cold Steel games. The first list follows
+//! the GameSaveEditor by Andrew Cornforth and contributors (GPL-3.0). The others follow the
+//! item numbers players have published.
 
 /// Kinds as in `trails_items`. A small letter is an item that is shown when held, but not offered.
 pub const CS1: &[(u16, u8, &str)] = &[

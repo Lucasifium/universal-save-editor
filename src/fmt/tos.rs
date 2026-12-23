@@ -11,6 +11,7 @@
 //! the parts after the header a little earlier. It starts with two sums of the 32-bit words
 //! from its eighth byte on: the whole save's and the header's.
 
+use super::bytes::{be32_or_0, le32_or_0};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -36,17 +37,9 @@ const GCI_SIZE: usize = 0x6040;
 /// The ends of what the GameCube save's two sums cover, from the save's start.
 const SUM_ENDS: [usize; 2] = [0x29D4, 0x198];
 
-fn u32_le(d: &[u8], at: usize) -> u32 {
-    d.get(at..at + 4).map_or(0, |b| u32::from_le_bytes(b.try_into().unwrap()))
-}
-
-fn u32_be(d: &[u8], at: usize) -> u32 {
-    d.get(at..at + 4).map_or(0, |b| u32::from_be_bytes(b.try_into().unwrap()))
-}
-
 /// The sum of the GameCube save's words up to `end`.
 fn sum(d: &[u8], end: usize) -> u32 {
-    d[GAMECUBE.base + 8..GAMECUBE.base + end].chunks_exact(4).fold(0, |t, w| t.wrapping_add(u32_be(w, 0)))
+    d[GAMECUBE.base + 8..GAMECUBE.base + end].chunks_exact(4).fold(0, |t, w| t.wrapping_add(be32_or_0(w, 0)))
 }
 
 fn fix_sums(d: &mut Vec<u8>) {
@@ -63,10 +56,10 @@ fn layout(d: &[u8]) -> Option<&'static Layout> {
         GCI_SIZE if (d.starts_with(b"GQS") || d.starts_with(b"GTO")) && d[4..6] == *b"AF" => &GAMECUBE,
         _ => return None,
     };
-    if l.big_endian && (0..2).any(|i| u32_be(d, l.base + i * 4) != sum(d, SUM_ENDS[i])) {
+    if l.big_endian && (0..2).any(|i| be32_or_0(d, l.base + i * 4) != sum(d, SUM_ENDS[i])) {
         return None;
     }
-    let read = if l.big_endian { u32_be } else { u32_le };
+    let read = if l.big_endian { be32_or_0 } else { le32_or_0 };
     let chars = l.base + l.chars;
     let levels_ok = (0..9).all(|i| (1..=250).contains(&d[chars + i * STRIDE]));
     let exp_ok = (0..9).all(|i| read(d, chars + i * STRIDE + 8) <= 99_999_999);
@@ -681,8 +674,8 @@ mod tests {
         doc.set("/Party/Gald", Value::from(123_456)).unwrap();
         doc.set("/Characters/Lloyd/Level", Value::from(200)).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!(u32_le(&out, 0x14), 123_456);
-        assert_eq!(u32_le(&out, 0x1D0), 123_456, "the copy follows");
+        assert_eq!(le32_or_0(&out, 0x14), 123_456);
+        assert_eq!(le32_or_0(&out, 0x1D0), 123_456, "the copy follows");
         assert_eq!(out[PC.chars], 200);
         assert_eq!(out.len(), SIZE);
     }

@@ -7,6 +7,7 @@
 //! - Rift Labyrinth: gil at 0x5958; the bag has 50 item numbers from 0x67B4 and their 50 counts (8 bytes each) from
 //!   0x687C.
 
+use super::bytes::le32_or_0;
 use super::fields::{Builder, Checksum, Kind};
 use super::sopffo_items::{CRESTS, MATERIALS, RIFT};
 use crate::tree::TreeDoc;
@@ -35,17 +36,13 @@ const MONEY: [(&str, usize); 4] = [("Gil", 0x5958), ("Dragon Treasure", 0x5E_B0A
 const RIFT_IDS: usize = 0x67B4;
 const RIFT_COUNTS: usize = 0x687C;
 
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    d.get(at..at + 4).map_or(0, |b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]))
-}
-
 fn u16_at(d: &[u8], at: usize) -> i64 {
     d.get(at..at + 2).map_or(0, |b| i64::from(u16::from_le_bytes([b[0], b[1]])))
 }
 
 /// A slot save of the last game version.
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == SIZE && u32_at(d, 0) == 0 && u32_at(d, 8) == 0x2301_3100 && u32_at(d, 0x14) == 11
+    d.len() == SIZE && le32_or_0(d, 0) == 0 && le32_or_0(d, 8) == 0x2301_3100 && le32_or_0(d, 0x14) == 11
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -55,16 +52,16 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     // Money the player has not come across yet stays out.
     for (name, at) in MONEY {
-        let held = i64::from(u32_at(d, at));
+        let held = i64::from(le32_or_0(d, at));
         if held > 0 {
             b.ranged(&["Money", name], at, Kind::U32, 0, held.max(999_999));
         }
     }
     let mut seen = std::collections::HashSet::new();
     for at in (0..SLOT_COUNT).map(|i| SLOTS + i * SLOT) {
-        let id = u32_at(d, at);
+        let id = le32_or_0(d, at);
         let held = u16_at(d, at + 8);
-        if id == 0 || id != u32_at(d, at + 4) || held == 0 || u16_at(d, at + 10) != 1 {
+        if id == 0 || id != le32_or_0(d, at + 4) || held == 0 || u16_at(d, at + 10) != 1 {
             continue;
         }
         let find = |list: &'static [(u32, &'static str)]| list.iter().find(|x| x.0 == id).map(|x| x.1);
@@ -80,23 +77,23 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (job, name) in JOBS.iter().enumerate().filter(|(_, n)| !n.is_empty()) {
         for (hero, who) in HEROES.iter().enumerate() {
             let at = EXPERIENCE + (hero * JOB_SLOTS + job) * 8;
-            let held = i64::from(u32_at(d, at));
+            let held = i64::from(le32_or_0(d, at));
             // Only jobs that have been used.
-            if held == 0 && !(hero == 0 && u32_at(d, JOB_POINTS + job * 4) > 0) {
+            if held == 0 && !(hero == 0 && le32_or_0(d, JOB_POINTS + job * 4) > 0) {
                 continue;
             }
             b.ranged(&["Jobs", name, who], at, Kind::U32, 0, held.max(99_999_999));
             if hero == 0 {
                 let points = JOB_POINTS + job * 4;
-                b.ranged(&["Jobs", name, "Job points"], points, Kind::U32, 0, i64::from(u32_at(d, points)).max(99));
+                b.ranged(&["Jobs", name, "Job points"], points, Kind::U32, 0, i64::from(le32_or_0(d, points)).max(99));
             }
         }
     }
     let mut in_bag = std::collections::HashMap::new();
     for i in 0..50 {
-        let id = u32_at(d, RIFT_IDS + i * 4);
+        let id = le32_or_0(d, RIFT_IDS + i * 4);
         let at = RIFT_COUNTS + i * 8;
-        let held = i64::from(u32_at(d, at));
+        let held = i64::from(le32_or_0(d, at));
         if let Some(&(_, name)) = RIFT.iter().find(|x| x.0 == id && held > 0) {
             let n = in_bag.entry(name).or_insert(0);
             *n += 1;

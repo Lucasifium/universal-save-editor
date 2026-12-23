@@ -8,6 +8,7 @@
 //! Garrett's belongings: named items with how many there are, followed by the most he can carry
 //! of each arrow and potion.
 
+use super::bytes::u32_at;
 use std::io::{Read, Write};
 use std::ops::Range;
 
@@ -41,10 +42,6 @@ const NAMES: &[(&str, &str)] = &[
     ("Health", tx("Food")),
     ("Focus", tx("Poppies")),
 ];
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 fn crc(d: &[u8]) -> u32 {
     static T: std::sync::OnceLock<[u32; 256]> = std::sync::OnceLock::new();

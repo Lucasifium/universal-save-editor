@@ -40,6 +40,7 @@ impl App {
             }
             bar(ui, add)
         };
+        let mut options_fit = true;
         views_bar(ui, &mut |ui| {
             let r = ui.selectable_value(&mut self.tab, Tab::Values, tr("Values")).on_hover_text(tr("Every editable value in a simple list"));
             theme::mark_selected(ui, &r, old == Tab::Values);
@@ -109,11 +110,12 @@ impl App {
                     self.bulk = if on { None } else { Some(Bulk { ticked: HashSet::new(), op: values_view::BulkOp::Set, arg: String::new(), model_gen: self.model_gen }) };
                 }
             }
-            if !narrow(ui) && self.tab != Tab::Game {
+            options_fit = !narrow(ui) && ui.available_size_before_wrap().x >= self.view_options_width(ui);
+            if options_fit && self.tab != Tab::Game {
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| self.view_options(ui));
             }
         });
-        if narrow(ui) && matches!(self.tab, Tab::Values | Tab::Tree) {
+        if !options_fit && matches!(self.tab, Tab::Values | Tab::Tree) {
             ui.horizontal(|ui| self.view_options(ui));
         }
         if self.tab == Tab::Values {
@@ -327,6 +329,22 @@ impl App {
         }
     }
 
+    fn rarely_needed_label(&self) -> String {
+        let hidden = self.model.sections.iter().filter(|s| s.advanced).count();
+        if hidden > 0 && !self.settings.show_advanced { format!("{} ({hidden})", tr("Rarely needed")) } else { tr("Rarely needed").into() }
+    }
+
+    /// The room `view_options` takes on one line.
+    fn view_options_width(&self, ui: &egui::Ui) -> f32 {
+        let font = egui::TextStyle::Body.resolve(ui.style());
+        let mut labels = vec![tr("Raw keys").to_string()];
+        if self.tab == Tab::Values {
+            labels.push(self.rarely_needed_label());
+        }
+        // Beside each label its switch, and the gaps.
+        labels.into_iter().map(|l| ui.painter().layout_no_wrap(l, font.clone(), Color32::WHITE).size().x + 72.0).sum()
+    }
+
     /// The Raw keys / Advanced toggles.
     pub(super) fn view_options(&mut self, ui: &mut egui::Ui) {
         let mut changed = widgets::labeled_toggle(
@@ -350,7 +368,7 @@ impl App {
         } else {
             tr("Also show engine internals and read-only values").to_string()
         };
-        let label = if hidden > 0 && !self.settings.show_advanced { format!("{} ({hidden})", tr("Rarely needed")) } else { tr("Rarely needed").into() };
+        let label = self.rarely_needed_label();
         changed |= widgets::labeled_toggle(ui, &mut self.settings.show_advanced, &label, &tip);
         if changed {
             self.settings.save();

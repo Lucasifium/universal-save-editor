@@ -9,14 +9,11 @@
 //!
 //! Layout follows Gibbed.Borderlands (Rick, zlib licence).
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Borderlands save";
-
-fn u32at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 /// A length-prefixed string (a negative length counts UTF-16 characters); returns it and the end.
 fn string(d: &[u8], at: usize) -> Option<(String, usize)> {
@@ -55,7 +52,7 @@ struct Gear {
 
 /// A counted list of gear with `parts` names each; returns it and the end.
 fn gear_list(d: &[u8], at: usize, parts: usize) -> Option<(Vec<Gear>, usize)> {
-    let n = u32at(d, at)? as usize;
+    let n = u32_at(d, at)? as usize;
     let mut p = at + 4;
     if n > 10_000 {
         return None;
@@ -77,12 +74,12 @@ fn gear_list(d: &[u8], at: usize, parts: usize) -> Option<(Vec<Gear>, usize)> {
 
 /// The gear in the add-on block, when its sections and the backpack read exactly to their ends.
 fn addon_gear(d: &[u8], from: usize) -> Option<Vec<Gear>> {
-    let first = (from..d.len().checked_sub(3)?).find(|&p| u32at(d, p) == Some(ADDON))?;
-    let end = first.checked_add(u32at(d, first.checked_sub(4)?)? as usize).filter(|&e| e <= d.len())?;
+    let first = (from..d.len().checked_sub(3)?).find(|&p| u32_at(d, p) == Some(ADDON))?;
+    let end = first.checked_add(u32_at(d, first.checked_sub(4)?)? as usize).filter(|&e| e <= d.len())?;
     let mut p = first;
     let mut found = None;
     while p < end {
-        let (id, size) = (u32at(d, p)?, u32at(d, p + 4)? as usize);
+        let (id, size) = (u32_at(d, p)?, u32_at(d, p + 4)? as usize);
         let next = (p + 8).checked_add(size).filter(|&n| n <= end)?;
         if id == BACKPACK {
             let (mut gear, q) = gear_list(d, p + 9, 9)?;
@@ -146,7 +143,7 @@ fn add_gear(b: &mut Builder, gear: &[Gear]) {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() > 64 && &d[..3] == b"WSG" && u32at(d, 3) == Some(2) && &d[7..11] == b"PLYR" && u32at(d, 11) == Some(35)
+    d.len() > 64 && &d[..3] == b"WSG" && u32_at(d, 3) == Some(2) && &d[7..11] == b"PLYR" && u32_at(d, 11) == Some(35)
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -163,7 +160,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Character", "Money"], p + 16, Kind::U32, 0, 2_000_000_000).ok_or_else(bad)?;
     p += 24;
     // Skills: name, level, experience, artifact mode.
-    let n = u32at(d, p).ok_or_else(bad)? as usize;
+    let n = u32_at(d, p).ok_or_else(bad)? as usize;
     p += 4;
     if n > 1000 {
         return Err(bad());
@@ -180,7 +177,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     p += 16;
     // Ammunition pools: name, pool, quantity (float), upgrade level.
-    let n = u32at(d, p).ok_or_else(bad)? as usize;
+    let n = u32_at(d, p).ok_or_else(bad)? as usize;
     p += 4;
     if n > 1000 {
         return Err(bad());

@@ -13,19 +13,7 @@ const KEY: [u8; 32] = [
 ];
 
 pub fn crc(d: &[u8]) -> u32 {
-    static TABLE: std::sync::OnceLock<[u32; 256]> = std::sync::OnceLock::new();
-    let t = TABLE.get_or_init(|| {
-        let mut t = [0u32; 256];
-        for (i, e) in t.iter_mut().enumerate() {
-            let mut c = (i as u32) << 24;
-            for _ in 0..8 {
-                c = if c & 0x8000_0000 != 0 { (c << 1) ^ 0x04C1_1DB7 } else { c << 1 };
-            }
-            *e = c;
-        }
-        t
-    });
-    d.iter().fold(0xFFFF_FFFF, |c, &b| (c << 8) ^ t[((c >> 24) as u8 ^ b) as usize])
+    super::crc32_msb(!0, d)
 }
 
 fn u32_at(d: &[u8], o: usize) -> usize {
@@ -117,9 +105,7 @@ fn with_level(head: &[u8], data: &[u8]) -> Option<Vec<u8>> {
     }
     let mut out = head[..0x40].to_vec();
     if flags & 1 != 0 {
-        let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::best());
-        std::io::Write::write_all(&mut z, &screen).ok()?;
-        let z = z.finish().ok()?;
+        let z = zlib(&screen, 9);
         out[0x22..0x24].copy_from_slice(&u16::try_from(0x40 + z.len()).ok()?.to_le_bytes());
         out.extend(z);
     } else {
@@ -136,9 +122,7 @@ pub fn pack(head: &[u8], data: &[u8]) -> Vec<u8> {
     out[0x24..0x28].copy_from_slice(&(data.len() as u32).to_le_bytes());
     out[0x30..0x34].copy_from_slice(&crc(data).to_le_bytes());
     let body = if flags & 2 != 0 {
-        let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::best());
-        std::io::Write::write_all(&mut z, data).unwrap();
-        let z = z.finish().unwrap();
+        let z = zlib(data, 9);
         out[0x28..0x2C].copy_from_slice(&(z.len() as u32).to_le_bytes());
         z
     } else {
@@ -159,14 +143,12 @@ pub fn pack(head: &[u8], data: &[u8]) -> Vec<u8> {
 
 // ------------------------------------------------------------------ the game data
 //
-// Worked out from sample PC saves (data version 0x31): ten party records of 0x2B0 bytes
-// from 0x18 — the character's number at +0x10, HP +0x14, SP +0x18, the protagonist's own
-// level +0x20 and experience +0x24, then 12 Persona slots of 0x30 bytes from +0x4C (flags
-// +0, 1 = in use; the
-// Persona layout as documented for the PS4 saves: id +2, level +4, experience +8, eight
-// skills, then strength, magic, endurance, agility and luck from +0x1C). The party's
-// levels are their Persona's. A second copy of the table sits at 0x18528. Money is the
-// u32 at 0x35C0.
+// Data version 0x31: ten party records of 0x2B0 bytes from 0x18 — the character's number at
+// +0x10, HP +0x14, SP +0x18, the protagonist's own level +0x20 and experience +0x24, then 12
+// Persona slots of 0x30 bytes from +0x4C (flags +0, 1 = in use; the Persona layout as documented
+// for the PS4 saves: id +2, level +4, experience +8, eight skills, then strength, magic,
+// endurance, agility and luck from +0x1C). The party's levels are their Persona's. A second copy
+// of the table sits at 0x18528. Money is the u32 at 0x35C0.
 
 use super::fields::{Builder, Checksum, Kind};
 use super::p5r_forms::FORMS;
@@ -174,6 +156,7 @@ use super::p5r_items::ITEMS;
 use super::p5r_tables::{OTHER_SKILLS, PERSONAS, SKILLS, TRAITS};
 use super::persona::{self, by_id, Kinds, MAX_EXP};
 use crate::tree::TreeDoc;
+use super::zlib::zlib;
 
 pub const DATA_LEN: usize = 0x30720;
 const TABLE: usize = 0x18;
@@ -274,7 +257,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 /// The experience a carried Persona's level starts at (the same sum as the game, in 32-bit
-/// floats; every compendium entry of the sample saves agrees).
+/// floats).
 fn persona_exp(level: i64) -> i64 {
     if level < 2 {
         return 0;
@@ -362,7 +345,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             flag => b.info(&path, flag & 1 == 1),
         }
     }
-    // Money: after the item counts (found by comparing saves from different days).
+    // Money: after the item counts.
     if u32_at(d, MONEY) <= 9_999_999 {
         b.ranged(&["Joker", "Money"], MONEY, Kind::U32, 0, 9_999_999);
     }
@@ -638,9 +621,7 @@ pub mod tests {
             head[0x20..0x22].copy_from_slice(&(0x40 + SCREEN_LEN as u16).to_le_bytes());
             head[0x2C..0x30].copy_from_slice(&flags.to_le_bytes());
             if flags & 1 == 1 {
-                let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::fast());
-                std::io::Write::write_all(&mut z, &screen).unwrap();
-                screen = z.finish().unwrap();
+                screen = zlib(&screen, 1);
                 head[0x22..0x24].copy_from_slice(&(0x40 + screen.len() as u16).to_le_bytes());
             }
             head.extend(screen);

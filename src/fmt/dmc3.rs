@@ -1,8 +1,8 @@
 //! Devil May Cry 3 for the PlayStation 2, and its Special Edition: ten save slots in one file.
 //!
-//! Each slot ends with a 16-bit ones' complement sum (as in network packets) and is marked 1 before
-//! it. The Special Edition put four more bytes before the weapons, so everything behind them moved.
-//! The order of the values follows serpentiem/ddmk (facts only), checked against public saves.
+//! Each slot ends with a 16-bit ones' complement sum (as in network packets) and is marked 1
+//! before it. The Special Edition put four more bytes before the weapons, so everything behind
+//! them moved. The order of the values follows serpentiem/ddmk (facts only).
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

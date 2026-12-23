@@ -10,6 +10,7 @@ use serde_json::{json, Value};
 use std::collections::HashMap;
 use std::ops::Range;
 use std::sync::Arc;
+use super::bytes::size_at;
 
 pub const KIND: &str = "Tropico 5 dynasty";
 const LIST_AT: usize = 0x1C;
@@ -19,20 +20,16 @@ const MOST_FILES: usize = 64;
 const KEY: &[u8] = b"\n\tswiss_account = ";
 const MOST: i64 = 999_999_999;
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
-
 /// The files of the archive: where the row of each is and its bytes. The names come first.
 fn files(d: &[u8]) -> Option<Vec<(usize, Range<usize>)>> {
-    let (list, size) = (u32_at(d, LIST_AT)?, u32_at(d, LIST_AT + 4)?);
+    let (list, size) = (size_at(d, LIST_AT)?, size_at(d, LIST_AT + 4)?);
     if !d.starts_with(b"BPUL") || size % ROW != 0 || size > MOST_FILES * ROW || list.checked_add(size)? != d.len() {
         return None;
     }
     (list..d.len())
         .step_by(ROW)
         .map(|row| {
-            let (at, len) = (u32_at(d, row)?, u32_at(d, row + 4)?);
+            let (at, len) = (size_at(d, row)?, size_at(d, row + 4)?);
             let end = at.checked_add(len).filter(|end| *end <= list)?;
             // Only files in one piece.
             d[row + 8..row + ROW].iter().all(|b| *b == 0).then_some((row, at..end))
@@ -75,7 +72,7 @@ impl Backend for Dynasty {
                 out[row..row + 4].copy_from_slice(&moved(bytes.start)?);
             }
         }
-        out[LIST_AT..LIST_AT + 4].copy_from_slice(&moved(u32_at(&self.data, LIST_AT).unwrap_or(0))?);
+        out[LIST_AT..LIST_AT + 4].copy_from_slice(&moved(size_at(&self.data, LIST_AT).unwrap_or(0))?);
         out.splice(self.at.clone(), text.into_bytes());
         Ok(out)
     }

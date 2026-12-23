@@ -1,7 +1,7 @@
 //! Samurai Warriors 2 (the original PC release, `save.dat`, exactly 0x22EB4 bytes): a plain
 //! little-endian save with revision 2 at offset 4 and an additive checksum, the sum of every
 //! byte before it, in the dword at 0x22E94. Offsets follow the Universal Koei Tecmo Save Editor
-//! by Sanrenan (MIT), checked on a public save.
+//! by Sanrenan (MIT).
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

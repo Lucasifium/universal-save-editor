@@ -16,8 +16,9 @@
 //! and the 21 skills; form 0x14 (the player reference, kind 50) holds the inventory, whose
 //! entries are `item index u32, count u32, extra count u32`. The gold is the item whose form is
 //! 0x0000000F. The record layout of the NPC change record follows the community documentation
-//! of the format (Wrye Bash, GPL-3.0); the gold entry was found on public saves.
+//! of the format (Wrye Bash, GPL-3.0).
 
+use super::bytes::{u16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::{HashMap, HashSet};
@@ -27,7 +28,7 @@ pub const KIND: &str = "Oblivion save";
 /// The same `.ess` as Oblivion Remastered keeps it inside its `.sav` (format 0.127).
 pub const KIND_REMASTERED: &str = "Oblivion Remastered save";
 
-const ATTRIBUTES: [&str; 8] = ["Strength", "Intelligence", "Willpower", "Agility", "Speed", "Endurance", "Personality", "Luck"];
+pub(super) const ATTRIBUTES: [&str; 8] = ["Strength", "Intelligence", "Willpower", "Agility", "Speed", "Endurance", "Personality", "Luck"];
 const SKILLS: [&str; 21] = [
     "Armorer", "Athletics", "Blade", "Block", "Blunt", "Hand to Hand", "Heavy Armor", "Alchemy", "Alteration", "Conjuration", "Destruction",
     "Illusion", "Mysticism", "Restoration", "Acrobatics", "Light Armor", "Marksman", "Mercantile", "Security", "Sneak", "Speechcraft",
@@ -357,14 +358,6 @@ struct Bag {
     stacks: Vec<Stack>,
     count_at: usize,
     end: usize,
-}
-
-fn u16_at(d: &[u8], i: usize) -> Option<u16> {
-    d.get(i..i + 2).map(|b| u16::from_le_bytes([b[0], b[1]]))
-}
-
-fn u32_at(d: &[u8], i: usize) -> Option<u32> {
-    d.get(i..i + 4).map(|b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]))
 }
 
 /// Reads one properties list (a u16 count of flagged values). Returns how many items it

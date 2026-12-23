@@ -10,6 +10,8 @@
 
 use aes::cipher::{BlockDecrypt, BlockEncrypt, KeyInit};
 use md5::{Digest, Md5};
+use super::bytes::le32;
+use super::crc32;
 
 pub const MAGIC: &[u8; 4] = b"S@vE";
 const TRAILER: usize = 17;
@@ -45,25 +47,14 @@ pub fn reseal(plain: &mut [u8]) -> Result<(), String> {
     if fs == 0 || fs + 0x10 > plain.len() {
         return Err("the save's size field no longer fits it".into());
     }
-    let crc = crc32fast_ieee(&plain[0x10..0x10 + fs]);
+    let crc = crc32(&plain[0x10..0x10 + fs]);
     plain[0x0C..0x10].copy_from_slice(&crc.to_le_bytes());
     Ok(())
 }
 
-fn crc32fast_ieee(d: &[u8]) -> u32 {
-    let mut crc = !0u32;
-    for &b in d {
-        crc ^= b as u32;
-        for _ in 0..8 {
-            crc = (crc >> 1) ^ (0xEDB8_8320 & (crc & 1).wrapping_neg());
-        }
-    }
-    !crc
-}
-
 fn crc_ok(plain: &[u8]) -> bool {
     let fs = size(plain);
-    fs != 0 && fs + 0x10 <= plain.len() && crc32fast_ieee(&plain[0x10..0x10 + fs]).to_le_bytes() == plain[0x0C..0x10]
+    fs != 0 && fs + 0x10 <= plain.len() && crc32(&plain[0x10..0x10 + fs]).to_le_bytes() == plain[0x0C..0x10]
 }
 
 /// Does `account` open this file? (One AES block.)
@@ -184,10 +175,6 @@ fn addable(id: u16) -> bool {
     within(&CONSUMABLES, id) || weapon(id) || within(&EQUIPMENT, id)
 }
 
-fn word(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes(d[at..at + 4].try_into().unwrap())
-}
-
 /// A plain (decrypted) save, which the game screen reads.
 pub fn looks(d: &[u8]) -> bool {
     d.len() >= CHAR_BASE + 16 * CHAR_SIZE && &d[..4] == MAGIC && crc_ok(d)
@@ -206,7 +193,7 @@ pub fn parse(d: &[u8]) -> Result<crate::tree::TreeDoc, String> {
     b.field(&["Sora", "Play time (seconds)"], 0x20, Kind::U32);
     b.field(&["Sora", "Enemies defeated"], 0x70, Kind::U32);
     // The game keeps this count twice.
-    if word(d, 0x504) == word(d, 0x70) {
+    if le32(d, 0x504) == le32(d, 0x70) {
         b.mirror(&["Sora", "Enemies defeated"], 0x504);
     }
     b.field(&["Sora", "Crabs collected"], 0x17EC, Kind::I32);
@@ -234,10 +221,10 @@ pub fn parse(d: &[u8]) -> Result<crate::tree::TreeDoc, String> {
     }
     for (n, name) in super::kh3_tables::SORA_ABILITIES {
         let at = CHAR_BASE + ABILITIES + n * 4;
-        if word(d, at) == ABSENT {
+        if le32(d, at) == ABSENT {
             b.tick(&["Abilities", name], at, Kind::U8, 0);
         } else {
-            b.info(&["Abilities", name], word(d, at) & 1 == 1);
+            b.info(&["Abilities", name], le32(d, at) & 1 == 1);
         }
     }
     // What the save already holds (its "obtained" flag is set) by name, and at 0 what can be
@@ -288,7 +275,7 @@ fn keep_ledger(d: &mut Vec<u8>, touched: &[usize]) {
     }
     for (n, _) in super::kh3_tables::SORA_ABILITIES {
         let at = CHAR_BASE + ABILITIES + n * 4;
-        if touched.contains(&at) && word(d, at) == ABSENT | 1 {
+        if touched.contains(&at) && le32(d, at) == ABSENT | 1 {
             d[at..at + 4].copy_from_slice(&LEARNED.to_le_bytes());
         }
     }
@@ -296,7 +283,7 @@ fn keep_ledger(d: &mut Vec<u8>, touched: &[usize]) {
     if touched.contains(&DIFFICULTY) && d[DIFFICULTY] != CRITICAL {
         for n in CRITICAL_ABILITIES {
             let at = CHAR_BASE + ABILITIES + n * 4;
-            let w = word(d, at);
+            let w = le32(d, at);
             if w & 9 == 9 && w >> 12 == 0 {
                 d[at..at + 4].copy_from_slice(&ABSENT.to_le_bytes());
             }
@@ -468,7 +455,7 @@ mod tests {
         assert!(!doc.editable.contains_key("/Abilities/Block"), "already learned");
         let out = doc.to_bytes().unwrap();
         assert!(verified(&Content::Tree(Box::new(parse(&out).unwrap())), &Content::Tree(Box::new(doc.clone()))));
-        let ability = |n: usize| word(&out, CHAR_BASE + ABILITIES + n * 4);
+        let ability = |n: usize| le32(&out, CHAR_BASE + ABILITIES + n * 4);
         assert_eq!((ability(20), ability(0x68), ability(0x6A)), (LEARNED, ABSENT, ABSENT));
         assert_eq!((out[DIFFICULTY], out[INVENTORY + 78], out[INVENTORY + 79]), (2, 1, ITEM_FRESH));
         assert!(parse(&out).unwrap().set("/Save/Difficulty", "Critical".into()).is_err());
@@ -518,7 +505,7 @@ mod tests {
         }
         for (n, name) in super::super::kh3_tables::SORA_ABILITIES {
             let at = CHAR_BASE + ABILITIES + n * 4;
-            if word(&plain, at) == ABSENT && doc.set(&format!("/Abilities/{}", crate::json_view::pointer_escape(name)), true.into()).is_ok() {
+            if le32(&plain, at) == ABSENT && doc.set(&format!("/Abilities/{}", crate::json_view::pointer_escape(name)), true.into()).is_ok() {
                 allowed.push(at..at + 4);
             }
         }

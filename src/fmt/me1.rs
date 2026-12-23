@@ -7,6 +7,7 @@
 //! The package layout follows Trilogy Save Editor (Karlitos, CeCILL 2.1; facts only).
 //! Every value is changed in place.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -25,10 +26,6 @@ struct Prop {
     size: usize,
     /// StructProperty: its tags; ArrayProperty of structs: one list per element.
     sub: Vec<Vec<Prop>>,
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 fn fstring(d: &[u8], at: usize) -> Option<(String, usize)> {

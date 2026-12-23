@@ -8,6 +8,7 @@
 //!
 //! One file holds both stories, each with a party, items and money of its own.
 
+use super::bytes::le32;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -107,10 +108,6 @@ fn name(list: &'static str, id: u32) -> String {
     NAMES.get(&(list, id)).map_or_else(|| format!("No. {id}"), |n| n.to_string())
 }
 
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes(d[at..at + 4].try_into().unwrap())
-}
-
 fn story(b: &mut Builder, p: &[u8], s: &Story, less: usize) {
     // A story not begun has no Digimon.
     let members: Vec<usize> = (0..PARTY).map(|i| s.party - less + i * DIGIMON).filter(|&at| p[at] == 1).collect();
@@ -119,7 +116,7 @@ fn story(b: &mut Builder, p: &[u8], s: &Story, less: usize) {
     }
     let money = s.money - less;
     b.ranged(&["Stories", s.name, "Yen"], money, Kind::U32, 0, 9_999_999);
-    b.info(&["Stories", s.name, "Hacker rank"], u32_at(p, money + 8));
+    b.info(&["Stories", s.name, "Hacker rank"], le32(p, money + 8));
     b.ranged(&["Stories", s.name, "Party memory"], money + 12, Kind::U32, 0, 255);
     let personalities: Vec<(String, u64)> = PERSONALITIES.iter().map(|(n, v)| (n.to_string(), *v)).collect();
     for (i, at) in members.into_iter().enumerate() {
@@ -134,7 +131,7 @@ fn story(b: &mut Builder, p: &[u8], s: &Story, less: usize) {
     let mut seen = vec![];
     for at in (0..ITEMS).map(|i| s.items - less + i * ITEM) {
         // Only things that stack: supplies, equipment and farm goods. Key items and medals stay as they are.
-        let (used, kind, id) = (p[at] & 1 == 1, u32_at(p, at + 8), u32_at(p, at + 12));
+        let (used, kind, id) = (p[at] & 1 == 1, le32(p, at + 8), le32(p, at + 12));
         if used && kind <= 2 && (1..=99).contains(&p[at + 20]) {
             let row = super::fields::unique(&mut seen, &name("I", id));
             b.ranged(&["Items", s.name, &row], at + 20, Kind::U8, 1, 99);
@@ -153,7 +150,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         decrypt(&mut p);
     }
     // Both versions begin with the layout's number.
-    if u32_at(&p, 0) != 0x13 {
+    if le32(&p, 0) != 0x13 {
         return None;
     }
     let mut b = Builder::new(&p);

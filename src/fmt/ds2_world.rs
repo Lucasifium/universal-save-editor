@@ -2,11 +2,12 @@
 //! archive (ten entries after the character's own): the world as the character left it.
 //!
 //! Every bonfire's id (u16, ascending) is listed in a run of 256, followed by a byte per
-//! bonfire that is 1 once it's lit and another with the Bonfire Ascetics burned there. The
-//! runs are found by the ids; most characters have a second copy further on. The bonfire last
-//! rested at lies 0xC00 bytes after the first run (map, bonfire, state). The layout was worked
-//! out by er-save-manager and checked on public saves.
+//! bonfire that is 1 once it's lit and another with the Bonfire Ascetics burned there. The runs
+//! are found by the ids; most characters have a second copy further on. The bonfire last rested
+//! at lies 0xC00 bytes after the first run (map, bonfire, state). The layout is from
+//! er-save-manager.
 
+use super::bytes::le32_or_0;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -96,10 +97,6 @@ const BONFIRES: [(u16, &str); 77] = [
     (37685, "Inner Wall (DLC)"),
 ];
 
-fn u32_at(d: &[u8], o: usize) -> u32 {
-    d.get(o..o + 4).map_or(0, |b| u32::from_le_bytes(b.try_into().unwrap()))
-}
-
 /// Where the runs of ids start, with a sound list of lit bonfires behind each.
 fn runs(d: &[u8]) -> Vec<usize> {
     if d.len() != LEN {
@@ -116,7 +113,7 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let runs = runs(d);
     let first = *runs.first().ok_or("no bonfires in this slot")?;
-    let rested = u32_at(d, first + RESTED + 4);
+    let rested = le32_or_0(d, first + RESTED + 4);
     let mut b = Builder::new(d);
     for (i, (id, name)) in BONFIRES.iter().enumerate() {
         let path = ["Bonfires", *name];

@@ -1,6 +1,7 @@
 //! Tests for games added from public save formats: synthetic saves built here, plus ignored
 //! checks against real saves named in environment variables.
 
+use crate::fmt::zlib::deflate;
 use crate::formats::{decode_with, encode, Content, Options};
 use serde_json::{json, Value};
 use std::path::Path;
@@ -371,12 +372,10 @@ fn slay_the_spire_preference_files_open_edit_and_save_back() {
 
 #[test]
 fn balatro_profile_opens_edits_and_saves_back_as_a_jkr() {
-    use flate2::{write::DeflateEncoder, Compression};
-    use std::io::Write;
+    
+    
     let lua = r#"return {["name"]="P1",["career_stats"]={["c_wins"]=3,["c_losses"]=10,["c_rounds"]=77},["high_scores"]={["furthest_ante"]={["amt"]=8},["collection"]={["amt"]=120,["tot"]=340}},["progress"]={["challenges"]={["tally"]=1,["of"]=20},["deck_stakes"]={["tally"]=2,["of"]=120}},["deck_usage"]={["b_red"]={["count"]=9,["wins"]={[1]=2,[2]=1},["losses"]={[1]=4}},["b_blue"]={["count"]=1}},["joker_usage"]={["j_joker"]={["count"]=5}}}"#;
-    let mut enc = DeflateEncoder::new(Vec::new(), Compression::default());
-    enc.write_all(lua.as_bytes()).unwrap();
-    let jkr = enc.finish().unwrap();
+    let jkr = deflate(lua.as_bytes(), 6);
     let (kind, root) = edit_and_reopen("profile.jkr", &jkr, "/career_stats/c_wins", json!(99));
     assert_eq!(screen_name(&kind, &root), Some("Balatro profile"));
     assert_eq!(root.pointer("/career_stats/c_wins"), Some(&json!(99)));
@@ -387,9 +386,7 @@ fn balatro_profile_opens_edits_and_saves_back_as_a_jkr() {
     // The collection file is a different screen.
     let meta = r#"return {["unlocked"]={["j_joker"]=true,["b_red"]=false},["discovered"]={["j_joker"]=true},["alerted"]={}}"#;
     let (kind, root) = edit_and_reopen("meta.jkr", &{
-        let mut enc = DeflateEncoder::new(Vec::new(), Compression::default());
-        enc.write_all(meta.as_bytes()).unwrap();
-        enc.finish().unwrap()
+        deflate(meta.as_bytes(), 6)
     }, "/unlocked/b_red", json!(true));
     assert_eq!(root.pointer("/unlocked/b_red"), Some(&json!(true)));
     assert_eq!(super::super::detect(&kind, &root), Some(super::super::Game::BalatroMeta));
@@ -455,7 +452,7 @@ fn noita_wand_stats_edit_in_place() {
         wand("Other wand", &spell("HOMING")),
         flask
     );
-    let (kind, root) = edit_and_reopen("player.xml", xml.as_bytes(), "/Entity/Entity/2/Entity/0/AbilityComponent/gun_config/@deck_capacity", json!(9));
+    let (_, root) = edit_and_reopen("player.xml", xml.as_bytes(), "/Entity/Entity/2/Entity/0/AbilityComponent/gun_config/@deck_capacity", json!(9));
     assert!(crate::game_ui::noita::looks(&root));
     assert_eq!(root.pointer("/Entity/Entity/2/Entity/0/AbilityComponent/gun_config/@deck_capacity"), Some(&json!(9)));
     let (_, root) = edit_and_reopen("player.xml", xml.as_bytes(), "/Entity/Entity/2/Entity/0/Entity/1/ItemComponent/@uses_remaining", json!(7));
@@ -481,7 +478,7 @@ fn noita_sample_round_trip_and_wands() {
 #[test]
 fn noita_lone_entities_stay_lists() {
     let xml = r#"<Entity name="DEBUG_NAME:player"><Entity name="arm_r"></Entity><Entity name="cape"></Entity><Entity name="inventory_quick"><Entity name="" tags="wand,item"><AbilityComponent mana="9" mana_max="9" ui_name="Solo wand"><gun_config deck_capacity="3"></gun_config></AbilityComponent><Entity tags="card_action"><ItemActionComponent action_id="DAMAGE"></ItemActionComponent><ItemComponent uses_remaining="-1"></ItemComponent></Entity></Entity></Entity><WalletComponent money="10" money_spent="0"></WalletComponent><DamageModelComponent hp="4" max_hp="4" max_hp_cap="4"></DamageModelComponent><InventoryGuiComponent wallet_money_target="10"></InventoryGuiComponent></Entity>"#;
-    let (kind, root) = edit_and_reopen("player.xml", xml.as_bytes(), "/Entity/Entity/2/Entity/0/Entity/0/ItemComponent/@uses_remaining", json!(5));
+    let (_, root) = edit_and_reopen("player.xml", xml.as_bytes(), "/Entity/Entity/2/Entity/0/Entity/0/ItemComponent/@uses_remaining", json!(5));
     assert!(crate::game_ui::noita::looks(&root));
     assert_eq!(root.pointer("/Entity/Entity/2/Entity/0/Entity/0/ItemComponent/@uses_remaining"), Some(&json!(5)));
     assert_eq!(root.pointer("/Entity/Entity/2/Entity/0/AbilityComponent/gun_config/@deck_capacity"), Some(&json!(3)));

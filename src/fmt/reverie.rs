@@ -6,6 +6,7 @@
 //!
 //! Item numbers and names follow kiseki_ce (eArmada8, GPL-3.0).
 
+use super::bytes::le32;
 use super::falcom_bag::Records;
 use super::falcom_cs::checksum;
 use super::fields::{Builder, Checksum, Kind};
@@ -26,12 +27,8 @@ const MIRA_CAP: i64 = 9_999_999;
 /// A safe count for the rest. Some go on beyond it.
 const STACK: i64 = 99;
 
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
-
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == SIZE && [u32_at(d, 0), u32_at(d, 4), u32_at(d, 8)] == [8, 3, SIZE as u32] && u32_at(d, 12) == checksum(d) && Records::Short.held(&d[BAG]).is_some()
+    d.len() == SIZE && [le32(d, 0), le32(d, 4), le32(d, 8)] == [8, 3, SIZE as u32] && le32(d, 12) == checksum(d) && Records::Short.held(&d[BAG]).is_some()
 }
 
 fn fix(d: &mut Vec<u8>) {
@@ -87,7 +84,7 @@ mod tests {
     }
 
     fn numbers(d: &[u8]) -> Vec<(u16, u32)> {
-        Records::Short.held(&d[BAG]).unwrap().iter().map(|r| (number(r), u32_at(r, 4))).collect()
+        Records::Short.held(&d[BAG]).unwrap().iter().map(|r| (number(r), le32(r, 4))).collect()
     }
 
     #[test]
@@ -106,7 +103,7 @@ mod tests {
         let out = t.to_bytes().unwrap();
         assert!(looks(&out));
         assert_eq!(numbers(&out), [(318, 2), (300, 99_999), (43, 607), (1012, 1), (100, 99)]);
-        assert_eq!((out[BAG.start + 18], u32_at(&out, SEPITH + 28), u32_at(&out, MIRA)), (0xAB, 7, 9_999_999));
+        assert_eq!((out[BAG.start + 18], le32(&out, SEPITH + 28), le32(&out, MIRA)), (0xAB, 7, 9_999_999));
         assert_eq!(*parse(&out).unwrap().view, *t.view);
         t.set("/Items/Ingredients/Fresh Egg", 0.into()).unwrap();
         let out = t.to_bytes().unwrap();

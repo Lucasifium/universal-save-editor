@@ -16,9 +16,12 @@
 //! Worked out independently from saves and the game's own program; no third-party Final
 //! Fantasy XVI tools or their documentation were used.
 
-use std::io::{Read, Write};
+use std::io::Read;
 use std::path::PathBuf;
 use std::sync::Mutex;
+use super::adler32;
+use super::bytes::{le32, u32_at, u64_at};
+use super::zlib::deflate;
 
 pub const CHUNK: [u8; 4] = *b"faTh";
 const MAGIC: &[u8; 4] = b"UMIF";
@@ -52,14 +55,6 @@ pub struct Entry {
     pub data: Vec<u8>,
     /// The stored name bytes (XORed), kept as they were.
     name_raw: Vec<u8>,
-}
-
-fn u32_at(d: &[u8], p: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(p..p + 4)?.try_into().ok()?))
-}
-
-fn u64_at(d: &[u8], p: usize) -> Option<u64> {
-    Some(u64::from_le_bytes(d.get(p..p + 8)?.try_into().ok()?))
 }
 
 pub fn looks_archive(c: &[u8]) -> bool {
@@ -135,19 +130,6 @@ pub fn build(entries: &[Entry]) -> Vec<u8> {
         body[p + 24..p + 32].copy_from_slice(&(datas[i] as u64).to_le_bytes());
     }
     body
-}
-
-fn adler32(d: &[u8]) -> u32 {
-    let (mut a, mut b) = (1u32, 0u32);
-    for chunk in d.chunks(5552) {
-        for &x in chunk {
-            a += x as u32;
-            b += a;
-        }
-        a %= 65521;
-        b %= 65521;
-    }
-    (b << 16) | a
 }
 
 /// Finds the 32 KiB window of `exe` whose Adler-32 is `id`.
@@ -303,9 +285,7 @@ pub fn unpack_with(stored: &[u8], dict: &[u8]) -> Result<Vec<u8>, String> {
 
 /// Packs data for an entry: dictionary id, deflate (not using the dictionary), Adler-32, XOR.
 pub fn pack_with_id(data: &[u8], id: u32) -> Result<Vec<u8>, String> {
-    let mut e = flate2::write::DeflateEncoder::new(Vec::new(), flate2::Compression::default());
-    e.write_all(data).map_err(|e| e.to_string())?;
-    let body = e.finish().map_err(|e| e.to_string())?;
+    let body = deflate(data, 6);
     let mut out = id.to_be_bytes().to_vec();
     out.extend(body);
     out.extend(adler32(data).to_be_bytes());
@@ -435,10 +415,6 @@ pub const MATERIALS: &[(u32, &str, i64)] = &[
 /// The stack size of the material called `name`.
 pub fn material_cap(name: &str) -> Option<i64> {
     MATERIALS.iter().find(|m| m.1 == name).map(|m| m.2)
-}
-
-fn le32(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes(d[at..at + 4].try_into().unwrap())
 }
 
 /// The game save inside a slot picture (after `unpack`).

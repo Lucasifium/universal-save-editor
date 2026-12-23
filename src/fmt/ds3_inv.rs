@@ -7,15 +7,15 @@
 //! count and 0x80 entries, a third list of the same size that stays empty, then the highest
 //! index in use. The storage box, after a table of varying length, is laid out the same way.
 //!
-//! Goods (0xB… handle, 0x4… id) and rings (0xA…, 0x2…) are the item itself; weapons (0x8…)
-//! and armor (0x9…) point into the item table by the handle's low 16 bits, where a weapon's id
-//! is base + infusion × 100 + level. An entry's index is its place in the menu × 4096 plus its
+//! Goods (0xB… handle, 0x4… id) and rings (0xA…, 0x2…) are the item itself; weapons (0x8…) and
+//! armor (0x9…) point into the item table by the handle's low 16 bits, where a weapon's id is
+//! base + infusion × 100 + level. An entry's index is its place in the menu × 4096 plus its
 //! position (from 0x80 up, key items from 0); equipment and quick items refer to it, and what
 //! is worn has its id copied twice. Adding a weapon or armor makes the table 52 bytes longer
 //! and moves every section behind it; the slot keeps its size by giving up filler at its end.
-//! Item ids from alfizari's Dark-Souls-3-Save-Editor; the layout was worked out on a run of
-//! public saves of one playthrough.
+//! Item ids from alfizari's Dark-Souls-3-Save-Editor.
 
+use super::bytes::{le32_or_0, put32};
 use super::ds3_data::{ARMOR_DURABILITY, ARMOR_ORDER, CARRY, GOODS_ORDER, RING_ORDER, WEAPON_DURABILITY, WEAPON_ORDER};
 use super::ds3_items::{ARMOR, GOODS, RINGS, WEAPONS};
 use super::ds3_more::{self, More, Places, Sections};
@@ -92,16 +92,8 @@ fn tail(durability: u32) -> [u8; 52] {
     t
 }
 
-fn u32_at(d: &[u8], o: usize) -> u32 {
-    d.get(o..o + 4).map_or(0, |b| u32::from_le_bytes(b.try_into().unwrap()))
-}
-
-fn put(d: &mut [u8], o: usize, v: u32) {
-    d[o..o + 4].copy_from_slice(&v.to_le_bytes());
-}
-
 fn entry(d: &[u8], o: usize) -> [u32; 4] {
-    [u32_at(d, o), u32_at(d, o + 4), u32_at(d, o + 8), u32_at(d, o + 12)]
+    [le32_or_0(d, o), le32_or_0(d, o + 4), le32_or_0(d, o + 8), le32_or_0(d, o + 12)]
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -364,7 +356,7 @@ fn read_table(d: &[u8], vigor: usize) -> Option<(HashMap<u32, Ga>, Vec<(usize, u
     let mut by_handle = HashMap::new();
     let mut free = vec![];
     for pos in 0..GA_COUNT {
-        let (h, id) = (u32_at(d, o), u32_at(d, o + 4));
+        let (h, id) = (le32_or_0(d, o), le32_or_0(d, o + 4));
         if h == 0 && id == u32::MAX {
             free.push((o, pos));
         }
@@ -395,11 +387,11 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
     }
     let mut lists = vec![List { which: CARRIED, start: inv, cap: CAP, count_at: inv - 4, last_at: last }];
     let keys = inv + KEY_COUNT + 4;
-    if u32_at(d, keys - 4) as usize <= KEY_CAP && all_valid(keys, KEY_CAP) {
+    if le32_or_0(d, keys - 4) as usize <= KEY_CAP && all_valid(keys, KEY_CAP) {
         lists.push(List { which: KEYS, start: keys, cap: KEY_CAP, count_at: keys - 4, last_at: last });
     }
     let t_at = last + TABLE_FROM_LAST;
-    let n = u32_at(d, t_at) as usize;
+    let n = le32_or_0(d, t_at) as usize;
     let copies = t_at + 4 + n.min(0x1000) * 8;
     let st = copies + STORAGE_AFTER_TABLE;
     let stored = n < 0x1000 && st + GESTURES_FROM_STORAGE + 0xA4 <= d.len() && all_valid(st, CAP);
@@ -415,9 +407,9 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
         None => (HashMap::new(), None),
     };
     // Indexes in use: worn equipment, then quick items and the menu's shortcuts.
-    let worn: Vec<u32> = (0..WORN).map(|k| u32_at(d, vigor + WORN_INDEX + k * 4)).collect();
-    let quick: Vec<u32> = (0..QUICK_LEN).map(|k| last + QUICK_FROM_LAST + k * 8 + usize::from(k >= 10) * 4 + 4).map(|o| u32_at(d, o)).collect();
-    let ring_slots = (0..WORN).map(|k| u32_at(d, vigor + WORN_IDS + k * 4)).map(|id| if matches!(id, 20310 | 20320) { 1 } else if id == 20330 { 2 } else { 0 }).sum();
+    let worn: Vec<u32> = (0..WORN).map(|k| le32_or_0(d, vigor + WORN_INDEX + k * 4)).collect();
+    let quick: Vec<u32> = (0..QUICK_LEN).map(|k| last + QUICK_FROM_LAST + k * 8 + usize::from(k >= 10) * 4 + 4).map(|o| le32_or_0(d, o)).collect();
+    let ring_slots = (0..WORN).map(|k| le32_or_0(d, vigor + WORN_IDS + k * 4)).map(|id| if matches!(id, 20310 | 20320) { 1 } else if id == 20330 { 2 } else { 0 }).sum();
     let mut rows: Vec<Row> = vec![];
     let mut flasks = vec![];
     let mut sections_out: Vec<(&str, Map<String, Value>)> = ["Items", "Key items", "Storage", "Weapons", "Armor", "Rings"].iter().map(|s| (*s, Map::new())).collect();
@@ -693,9 +685,9 @@ impl Inventory {
             let Some(id) = id else {
                 if row.handle.is_some() {
                     out[o..o + ENTRY].fill(0);
-                    put(out, o + 4, u32::MAX);
-                    let n = u32_at(out, list.count_at).wrapping_sub(1);
-                    put(out, list.count_at, n);
+                    put32(out, o + 4, u32::MAX);
+                    let n = le32_or_0(out, list.count_at).wrapping_sub(1);
+                    put32(out, list.count_at, n);
                     if let Some(g) = row.ga {
                         table_ops.push((g.off, GA_EQUIP_LEN, [0u32, u32::MAX].iter().flat_map(|v| v.to_le_bytes()).collect()));
                     }
@@ -708,9 +700,9 @@ impl Inventory {
                 (Kind::Ring, _) => 0xA000_0000 | id,
                 (_, Some(h)) => {
                     let g = row.ga.ok_or_else(|| format!("this {what} isn't in the item table"))?;
-                    put(out, g.off + 4, full);
+                    put32(out, g.off + 4, full);
                     if !same {
-                        put(out, g.off + 8, durability(row.kind, if row.kind == Kind::Weapon { base_of(id) } else { id }));
+                        put32(out, g.off + 8, durability(row.kind, if row.kind == Kind::Weapon { base_of(id) } else { id }));
                     }
                     h
                 }
@@ -726,25 +718,25 @@ impl Inventory {
                     h
                 }
             };
-            put(out, o, handle);
-            put(out, o + 4, full);
-            put(out, o + 8, if matches!(row.kind, Kind::Good | Kind::Weapon) { qty } else { 1 });
+            put32(out, o, handle);
+            put32(out, o + 4, full);
+            put32(out, o + 8, if matches!(row.kind, Kind::Good | Kind::Weapon) { qty } else { 1 });
             if !same {
                 if matches!(row.kind, Kind::Good | Kind::Ring) {
                     added.push((row.list, row.kind, handle));
                 }
                 let order = row.kind.order(if row.kind == Kind::Weapon { base_of(id) } else { id }) + level;
-                put(out, o + 12, (order << 12) | list.index(row.pos));
+                put32(out, o + 12, (order << 12) | list.index(row.pos));
             }
             if row.handle.is_none() {
-                let n = u32_at(out, list.count_at).wrapping_add(1);
-                put(out, list.count_at, n);
-                let last = u32_at(out, list.last_at).max(list.index(row.pos));
-                put(out, list.last_at, last);
+                let n = le32_or_0(out, list.count_at).wrapping_add(1);
+                put32(out, list.count_at, n);
+                let last = le32_or_0(out, list.last_at).max(list.index(row.pos));
+                put32(out, list.last_at, last);
             }
             if row.kind == Kind::Weapon {
                 for &at in &row.worn {
-                    put(out, at, full);
+                    put32(out, at, full);
                 }
                 // The best weapon level counts double for weapons that stop at +5.
                 let reached = if max_level(base_of(id), 0) == 5 { level * 2 } else { level };
@@ -755,7 +747,7 @@ impl Inventory {
         }
         for (which, kind, handle) in added {
             let l = self.lists.iter().find(|l| l.which == which).ok_or("unknown list")?;
-            if (0..l.cap).filter(|k| u32_at(out, l.start + k * ENTRY) == handle).count() > 1 {
+            if (0..l.cap).filter(|k| le32_or_0(out, l.start + k * ENTRY) == handle).count() > 1 {
                 return Err(is_there(&name_of(kind, handle & 0x0FFF_FFFF)));
             }
         }
@@ -790,42 +782,42 @@ pub mod tests {
     pub fn with_table(d: &mut [u8], weapons: &[(u32, u32)]) -> usize {
         let mut o = GA_START;
         for &(h, id) in weapons {
-            put(d, o, h);
-            put(d, o + 4, id);
+            put32(d, o, h);
+            put32(d, o + 4, id);
             d[o + 8..o + GA_EQUIP_LEN].copy_from_slice(&tail(75));
             o += GA_EQUIP_LEN;
         }
         for _ in weapons.len()..GA_COUNT {
-            put(d, o, 0);
-            put(d, o + 4, u32::MAX);
+            put32(d, o, 0);
+            put32(d, o + 4, u32::MAX);
             o += 8;
         }
         let vigor = o + 0x34;
         for k in 0..WORN {
-            put(d, vigor + WORN_INDEX + k * 4, u32::MAX);
-            put(d, vigor + WORN_IDS + k * 4, u32::MAX);
+            put32(d, vigor + WORN_INDEX + k * 4, u32::MAX);
+            put32(d, vigor + WORN_IDS + k * 4, u32::MAX);
         }
         let last = vigor + INV_FROM_VIGOR + LAST_INDEX;
         for k in 0..ds3_more::SPELL_SLOTS {
-            put(d, last + SPELLS_FROM_LAST + k * 8, u32::MAX);
+            put32(d, last + SPELLS_FROM_LAST + k * 8, u32::MAX);
         }
         for k in 0..QUICK_LEN {
-            put(d, last + QUICK_FROM_LAST + k * 8 + usize::from(k >= 10) * 4 + 4, u32::MAX);
+            put32(d, last + QUICK_FROM_LAST + k * 8 + usize::from(k >= 10) * 4 + 4, u32::MAX);
         }
         let gestures = storage(d, vigor) + GESTURES_FROM_STORAGE;
         for k in 0..41u32 {
-            put(d, gestures + k as usize * 4, k << 16 | (k + 1) * 2);
+            put32(d, gestures + k as usize * 4, k << 16 | (k + 1) * 2);
         }
         // Everything up to the gestures, the New Game+ count's section, then the flags.
         let end = gestures + 0xA4;
         let mut at = end - 4 + 8 + 0x20;
         for (pair, o, n) in [(0x10, 0x6C, end - 4 + 8 + 0x20 - 0x6C), (0x18, 0x6C, end - 4 - 0x6C), (0x28, end - 4, 4), (0x30, end, 4)] {
-            put(d, pair, o as u32);
-            put(d, pair + 4, n as u32);
+            put32(d, pair, o as u32);
+            put32(d, pair + 4, n as u32);
         }
         for (pair, n) in [(0x38, 0x33E01), (0x40, 0x100), (0x48, 0x50), (0x50, 0x20004), (0x58, 0x5B)] {
-            put(d, pair, at as u32);
-            put(d, pair + 4, n);
+            put32(d, pair, at as u32);
+            put32(d, pair + 4, n);
             at += n as usize;
         }
         let flags = flags_at(d);
@@ -835,15 +827,15 @@ pub mod tests {
 
     fn storage(d: &[u8], vigor: usize) -> usize {
         let t = vigor + INV_FROM_VIGOR + LAST_INDEX + TABLE_FROM_LAST;
-        t + 4 + u32_at(d, t) as usize * 8 + STORAGE_AFTER_TABLE
+        t + 4 + le32_or_0(d, t) as usize * 8 + STORAGE_AFTER_TABLE
     }
 
     pub fn flags_at(d: &[u8]) -> usize {
-        u32_at(d, 0x38) as usize + 4
+        le32_or_0(d, 0x38) as usize + 4
     }
 
     pub fn cycle_at(d: &[u8]) -> usize {
-        (u32_at(d, 0x30) + u32_at(d, 0x34)) as usize
+        (le32_or_0(d, 0x30) + le32_or_0(d, 0x34)) as usize
     }
 
     /// Puts an entry in the carried list (0), storage (1) or the key items (2) at `slot`.
@@ -851,22 +843,22 @@ pub mod tests {
         let inv = vigor + INV_FROM_VIGOR;
         let start = [inv, storage(d, vigor), inv + KEY_COUNT + 4][list];
         let o = start + slot * ENTRY;
-        put(d, o, handle);
-        put(d, o + 4, id);
-        put(d, o + 8, qty);
+        put32(d, o, handle);
+        put32(d, o + 4, id);
+        put32(d, o + 8, qty);
         let index = slot as u32 + if list == 2 { 0 } else { 0x80 };
-        put(d, o + 12, index);
-        put(d, start - 4, u32_at(d, start - 4) + 1);
+        put32(d, o + 12, index);
+        put32(d, start - 4, le32_or_0(d, start - 4) + 1);
         let last = if list == 1 { start } else { inv } + LAST_INDEX;
-        put(d, last, u32_at(d, last).max(index));
+        put32(d, last, le32_or_0(d, last).max(index));
     }
 
     /// Wears the weapon at `slot` in the second hand slot.
     pub fn wear(d: &mut [u8], vigor: usize, slot: usize) {
-        let id = u32_at(d, vigor + INV_FROM_VIGOR + slot * ENTRY + 4);
-        put(d, vigor + WORN_INDEX + 4, 0x80 + slot as u32);
+        let id = le32_or_0(d, vigor + INV_FROM_VIGOR + slot * ENTRY + 4);
+        put32(d, vigor + WORN_INDEX + 4, 0x80 + slot as u32);
         for at in worn_ids(d, vigor) {
-            put(d, at, id);
+            put32(d, at, id);
         }
     }
 

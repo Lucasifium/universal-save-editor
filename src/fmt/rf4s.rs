@@ -5,6 +5,7 @@
 //! health, rune points, the three base attributes (low 24 bits of their words), order points
 //! and tourists. Ranges are the game's own clamps where that editor found them.
 
+use super::crc32;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -13,17 +14,6 @@ const TRAILER: usize = 224;
 const PC_LEN: usize = 140_424;
 const SWITCH_LEN: usize = PC_LEN - 8;
 pub const MATERIAL_CAP: i64 = 50_000;
-
-fn crc32(d: &[u8]) -> u32 {
-    let mut crc = !0u32;
-    for &b in d {
-        crc ^= b as u32;
-        for _ in 0..8 {
-            crc = (crc >> 1) ^ (0xEDB8_8320 & (crc & 1).wrapping_neg());
-        }
-    }
-    !crc
-}
 
 pub fn looks(d: &[u8]) -> bool {
     (d.len() == PC_LEN || d.len() == SWITCH_LEN) && crc32(&d[4..d.len() - TRAILER]).to_le_bytes() == d[..4]

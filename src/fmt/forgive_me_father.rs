@@ -6,7 +6,8 @@ use super::fields::{read, Builder, Checksum, Kind};
 use super::uprops::{get, int, int_at, props4, u32_at, Props};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
-use std::io::{Read, Write};
+use std::io::Write;
+use super::zlib::unzlib;
 
 pub const KIND: &str = "Forgive Me Father save";
 const HEAD: usize = 48;
@@ -29,9 +30,7 @@ fn unpack(d: &[u8]) -> Option<Vec<u8>> {
     if !d.starts_with(&TAG) || packed.checked_add(HEAD) != Some(d.len()) || size > CHUNK || u32_at(d, 32) != Some(packed) || u32_at(d, 40) != Some(size) {
         return None;
     }
-    let mut out = vec![];
-    flate2::read::ZlibDecoder::new(&d[HEAD..]).take(size as u64 + 1).read_to_end(&mut out).ok()?;
-    (out.len() == size).then_some(out)
+    unzlib(&d[HEAD..], size)
 }
 
 fn pack(file: &[u8], inner: &[u8]) -> Vec<u8> {
@@ -88,10 +87,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 #[cfg(test)]
 mod tests {
     use super::*;
-
-    fn words(s: &str) -> Vec<u8> {
-        [&(s.len() as u32 + 1).to_le_bytes()[..], s.as_bytes(), b"\0"].concat()
-    }
+    use crate::fmt::unreal_samples::words;
 
     fn prop(name: &str, ty: &str, value: &[u8]) -> Vec<u8> {
         [words(name), words(ty), (value.len() as u32).to_le_bytes().to_vec(), vec![0; 5], value.to_vec()].concat()

@@ -8,13 +8,15 @@
 //! the main database, which is then packed again. The two backups are left as they are.
 //! Checked on an F1 Manager 22 save.
 
+use super::bytes::size_at;
 use super::sqlite::Temp;
 use crate::tree::{int_in, Backend, TreeDoc};
-use flate2::{bufread::ZlibDecoder, write::ZlibEncoder, Compression};
+use flate2::bufread::ZlibDecoder;
 use rusqlite::{Connection, OpenFlags};
 use serde_json::{json, Value};
 use std::collections::HashMap;
-use std::io::{Read, Write};
+use std::io::Read;
+use super::zlib::zlib;
 
 pub const KIND: &str = "F1 Manager save";
 const MARKER: &[u8] = b"\x00\x05\x00\x00\x00None\x00\x05\x00\x00\x00None\x00";
@@ -28,18 +30,14 @@ struct Parts {
     db: Vec<u8>,
 }
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
-}
-
 fn split(d: &[u8]) -> Option<Parts> {
     if !d.starts_with(b"GVAS") {
         return None;
     }
     let at = crate::fmt::find_bytes(d, MARKER)?;
     let head = at + MARKER.len() + 4;
-    let zlen = u32_at(d, head)?;
-    let sizes = [u32_at(d, head + 4)?, u32_at(d, head + 8)?, u32_at(d, head + 12)?];
+    let zlen = size_at(d, head)?;
+    let sizes = [size_at(d, head + 4)?, size_at(d, head + 8)?, size_at(d, head + 12)?];
     let stream = d.get(head + 16..)?;
     if stream.len() != zlen || stream.first() != Some(&0x78) {
         return None;
@@ -82,9 +80,7 @@ impl Backend for F1Backend {
         let new_main = std::fs::read(&tmp.0).map_err(|e| e.to_string())?;
         let mut all = new_main.clone();
         all.extend(&self.db[self.sizes[0]..]);
-        let mut z = ZlibEncoder::new(Vec::new(), Compression::default());
-        z.write_all(&all).map_err(|e| e.to_string())?;
-        let packed = z.finish().map_err(|e| e.to_string())?;
+        let packed = zlib(&all, 6);
         let mut out = self.raw[..self.head].to_vec();
         for n in [packed.len(), new_main.len(), self.sizes[1], self.sizes[2]] {
             out.extend(u32::try_from(n).map_err(|_| "The save is too large".to_string())?.to_le_bytes());
@@ -148,9 +144,7 @@ mod tests {
         let backup = main.clone();
         let mut all = main.clone();
         all.extend(&backup);
-        let mut z = ZlibEncoder::new(Vec::new(), Compression::default());
-        z.write_all(&all).unwrap();
-        let packed = z.finish().unwrap();
+        let packed = zlib(&all, 6);
         let mut d = b"GVAS\x02\0\0\0/Script/RaceGame.CareerSaveGame\0".to_vec();
         d.extend(MARKER);
         d.extend([0u8; 4]);
@@ -188,9 +182,7 @@ mod tests {
 
     #[test]
     fn a_zlib_bomb_is_refused() {
-        let mut z = ZlibEncoder::new(Vec::new(), Compression::best());
-        z.write_all(&vec![0u8; 8 << 20]).unwrap();
-        let packed = z.finish().unwrap();
+        let packed = zlib(&vec![0u8; 8 << 20], 9);
         let mut d = b"GVAS\x02\0\0\0/Script/RaceGame.CareerSaveGame\0".to_vec();
         d.extend(MARKER);
         d.extend([0u8; 4]);

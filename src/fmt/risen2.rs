@@ -2,6 +2,7 @@
 //! kept only as its hash. The hero's bag and talents are two sections of the same object, joined
 //! by the one that names the "Player" party. Only whole numbers are changed.
 
+use super::bytes::{size16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -22,14 +23,6 @@ const fn hash(name: &str) -> u32 {
         i += 1;
     }
     h
-}
-
-fn u16_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u16::from_le_bytes(d.get(at..at + 2)?.try_into().ok()?).into())
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
 }
 
 /// How a section starts: its name, `GEC0` and its name again.
@@ -73,7 +66,7 @@ fn gold(d: &[u8], bag: usize) -> Option<usize> {
     for i in 0..count {
         let at = inner + 14 + i * STACK_SIZE;
         (d.get(at..at + 4)? == b"GEC0" && u32_at(d, at + 4)? == STACK).then_some(())?;
-        let (values, body) = (u16_at(d, at + 22)?, at + 24);
+        let (values, body) = (size16_at(d, at + 22)?, at + 24);
         let (amount, _) = value(d, body, values, "int", "Amount")?;
         let (item, size) = value(d, body, values, "", "Template")?;
         if size == 16 && d.get(item..item + 16)? == GOLD && found.replace(amount).is_some() {
@@ -92,7 +85,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if talents - party > 4096 {
         return Err(bad());
     }
-    let count = u16_at(d, talents + 26).ok_or_else(bad)?;
+    let count = size16_at(d, talents + 26).ok_or_else(bad)?;
     let place = |name: &str| value(d, talents + 28, count, "int", name).filter(|&(_, size)| size == 4).map(|(at, _)| at);
 
     let mut b = Builder::new(d);

@@ -11,6 +11,7 @@
 //! in the carried table (as "weapons"), but they point into another table, so they're
 //! listed, not changed. Checked against sample saves and alfizari's Sekiro-Save-Editor.
 
+use super::bytes::{le32_or_0, put32};
 use super::sekiro_items::{GOODS, WEAPONS};
 use crate::tree::int_in;
 use serde_json::{Map, Value};
@@ -36,16 +37,8 @@ const LISTED: [usize; 3] = [320, 128, 128];
 const GOOD: u32 = 0xB000_0000;
 const GOOD_ID: u32 = 0x4000_0000;
 
-fn u32_at(d: &[u8], o: usize) -> u32 {
-    d.get(o..o + 4).map_or(0, |b| u32::from_le_bytes(b.try_into().unwrap()))
-}
-
-fn put(d: &mut [u8], o: usize, v: u32) {
-    d[o..o + 4].copy_from_slice(&v.to_le_bytes());
-}
-
 fn entry(d: &[u8], o: usize) -> [u32; 4] {
-    [u32_at(d, o), u32_at(d, o + 4), u32_at(d, o + 8), u32_at(d, o + 12)]
+    [le32_or_0(d, o), le32_or_0(d, o + 4), le32_or_0(d, o + 8), le32_or_0(d, o + 12)]
 }
 
 fn is_empty(e: [u32; 4]) -> bool {
@@ -78,8 +71,8 @@ fn used(d: &[u8], at: usize, cap: usize) -> Option<usize> {
 pub fn find(d: &[u8]) -> Option<usize> {
     let end = d.len().checked_sub(STORAGE_AT + STORAGE_CAP * ENTRY)?;
     (0x10..end).step_by(4).find(|&t| {
-        let (last, carried, key) = (u32_at(d, t - 0x10), u32_at(d, t - 0xC) as usize, u32_at(d, t - 8) as usize);
-        u32_at(d, t - 4) == 0
+        let (last, carried, key) = (le32_or_0(d, t - 0x10), le32_or_0(d, t - 0xC) as usize, le32_or_0(d, t - 8) as usize);
+        le32_or_0(d, t - 4) == 0
             && (0x100..0x1000).contains(&last)
             && (1..=CARRIED_CAP).contains(&carried)
             && key <= KEY_CAP
@@ -164,11 +157,11 @@ pub fn build(d: &[u8], first_leaf: usize, root: &mut Map<String, Value>, editabl
         Table { section: "Items", start: t, cap: CARRIED_CAP, count_at: t - 0xC, last_at: Some(t - 0x10) },
         Table { section: "Key items", start: t + KEY_AT, cap: KEY_CAP, count_at: t - 8, last_at: None },
     ];
-    let storage_count = u32_at(d, t + STORAGE_HDR + 4) as usize;
+    let storage_count = le32_or_0(d, t + STORAGE_HDR + 4) as usize;
     if used(d, t + STORAGE_AT, STORAGE_CAP) == Some(storage_count) {
         tables.push(Table { section: "Storage", start: t + STORAGE_AT, cap: STORAGE_CAP, count_at: t + STORAGE_HDR + 4, last_at: Some(t + STORAGE_HDR) });
     }
-    let quick: BTreeSet<u32> = (0..QUICK_LEN / 4).map(|i| u32_at(d, t + QUICK_AT + i * 4)).filter(|h| h >> 28 == 0xB).collect();
+    let quick: BTreeSet<u32> = (0..QUICK_LEN / 4).map(|i| le32_or_0(d, t + QUICK_AT + i * 4)).filter(|h| h >> 28 == 0xB).collect();
     let weapons: HashMap<u32, &str> = WEAPONS.iter().copied().collect();
 
     let mut inv = Inventory { tables, rows: vec![], first_leaf, sort: HashMap::new() };
@@ -291,7 +284,7 @@ impl Inventory {
             .tables
             .iter()
             .map(|t| match t.last_at {
-                Some(a) => u32_at(out, a),
+                Some(a) => le32_or_0(out, a),
                 None => (0..t.cap).map(|i| entry(out, t.start + i * ENTRY)).filter(|e| !is_empty(*e)).map(|e| e[3] & 0xFFF).max().unwrap_or(0),
             })
             .collect();
@@ -313,30 +306,30 @@ impl Inventory {
             match (row.orig, new) {
                 (None, None) => {}
                 (Some(_), None) => {
-                    put(out, o, 0);
-                    put(out, o + 4, u32::MAX);
-                    put(out, o + 8, 0);
-                    put(out, o + 12, 0);
+                    put32(out, o, 0);
+                    put32(out, o + 4, u32::MAX);
+                    put32(out, o + 8, 0);
+                    put32(out, o + 12, 0);
                     delta[row.table] -= 1;
                 }
                 (None, Some(id)) => {
                     added.push((row.table, id));
                     last[row.table] += 1;
-                    put(out, o, GOOD | id);
-                    put(out, o + 4, GOOD_ID | id);
-                    put(out, o + 8, qty.max(1));
-                    put(out, o + 12, (last[row.table] & 0xFFF) | self.sort.get(&id).copied().unwrap_or(0));
+                    put32(out, o, GOOD | id);
+                    put32(out, o + 4, GOOD_ID | id);
+                    put32(out, o + 8, qty.max(1));
+                    put32(out, o + 12, (last[row.table] & 0xFFF) | self.sort.get(&id).copied().unwrap_or(0));
                     delta[row.table] += 1;
                 }
                 (Some(was), Some(id)) => {
                     if was != id {
                         added.push((row.table, id));
-                        let idx = u32_at(out, o + 12);
-                        put(out, o, GOOD | id);
-                        put(out, o + 4, GOOD_ID | id);
-                        put(out, o + 12, (idx & 0xFFF) | self.sort.get(&id).copied().unwrap_or(idx & !0xFFF));
+                        let idx = le32_or_0(out, o + 12);
+                        put32(out, o, GOOD | id);
+                        put32(out, o + 4, GOOD_ID | id);
+                        put32(out, o + 12, (idx & 0xFFF) | self.sort.get(&id).copied().unwrap_or(idx & !0xFFF));
                     }
-                    put(out, o + 8, qty.max(1));
+                    put32(out, o + 8, qty.max(1));
                 }
             }
         }
@@ -347,10 +340,10 @@ impl Inventory {
                     return Err(format!("{} already has {} \u{2014} change its quantity instead", t.section, good_name(id)));
                 }
             }
-            let n = u32_at(out, t.count_at) as i64 + delta[i];
-            put(out, t.count_at, n as u32);
+            let n = le32_or_0(out, t.count_at) as i64 + delta[i];
+            put32(out, t.count_at, n as u32);
             if let Some(a) = t.last_at {
-                put(out, a, last[i]);
+                put32(out, a, last[i]);
             }
         }
         Ok(())
@@ -366,11 +359,11 @@ pub mod tests {
         let mut d = vec![0u8; len];
         for (at, cap) in [(t, CARRIED_CAP), (t + KEY_AT, KEY_CAP), (t + STORAGE_AT, STORAGE_CAP)] {
             for i in 0..cap {
-                put(&mut d, at + i * ENTRY + 4, u32::MAX);
+                put32(&mut d, at + i * ENTRY + 4, u32::MAX);
             }
         }
-        put(&mut d, t - 0x10, 0xFF);
-        put(&mut d, t + STORAGE_HDR, 0xFF);
+        put32(&mut d, t - 0x10, 0xFF);
+        put32(&mut d, t + STORAGE_HDR, 0xFF);
         d
     }
 
@@ -383,22 +376,22 @@ pub mod tests {
         };
         let idx = match last {
             Some(a) => {
-                let n = u32_at(d, a) + 1;
-                put(d, a, n);
+                let n = le32_or_0(d, a) + 1;
+                put32(d, a, n);
                 n
             }
             None => slot as u32,
         };
         let o = at + slot * ENTRY;
-        put(d, o, GOOD | id);
-        put(d, o + 4, GOOD_ID | id);
-        put(d, o + 8, qty);
-        put(d, o + 12, idx | (id << 12));
-        let c = u32_at(d, count) + 1;
-        put(d, count, c);
+        put32(d, o, GOOD | id);
+        put32(d, o + 4, GOOD_ID | id);
+        put32(d, o + 8, qty);
+        put32(d, o + 12, idx | (id << 12));
+        let c = le32_or_0(d, count) + 1;
+        put32(d, count, c);
     }
 
     pub fn quick(d: &mut [u8], t: usize, id: u32) {
-        put(d, t + QUICK_AT + 4, GOOD | id);
+        put32(d, t + QUICK_AT + 4, GOOD | id);
     }
 }

@@ -4,6 +4,7 @@
 //! Sebastian: numbers without names, then the inventory, each item by name with how many there
 //! are and, for ammo and syringes, how many fit.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -52,10 +53,6 @@ const NAMES: &[(&[u8], &str, &str)] = &[
     (b"inventory/health/firstaid/medium", "Supplies", tx("Medical kits")),
     (b"zwei/throwable/bottle/bottle_00", "Supplies", tx("Bottles")),
 ];
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 fn sum(d: &[u8]) -> [u8; 4] {
     let hash = Md5::digest(d);

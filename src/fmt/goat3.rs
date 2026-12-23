@@ -2,9 +2,10 @@
 //! and of the encrypted data, then AES-256 (each block on its own, padded the PKCS#7 way) over a
 //! zlib stream that holds an Unreal Engine save. Layout and key from save-decrypters (GPL-3.0).
 
+use super::bytes::size_at;
+use super::zlib::{unzlib, zlib};
 use aes::cipher::{BlockDecrypt, BlockEncrypt, KeyInit};
 use aes::{Aes256, Block};
-use std::io::{Read, Write};
 
 const MAGIC: [u8; 8] = [0x1A, 0x47, 0x77, 0x92, 0x4F, 0x98, 0xF2, 0x82];
 const HEAD: usize = 16;
@@ -14,15 +15,11 @@ const KEY: [u8; 32] = [
     0x4F, 0x60, 0x06, 0x44, 0xB6, 0xDE, 0x4F, 0x54, 0x73, 0xDB, 0x5B, 0x92, 0x27, 0x3E, 0xC0, 0xAF,
 ];
 
-fn u32_at(d: &[u8], at: usize) -> usize {
-    u32::from_le_bytes(d[at..at + 4].try_into().unwrap()) as usize
-}
-
 /// The Unreal Engine save inside, if the file is one of these.
 pub fn open(d: &[u8]) -> Option<Vec<u8>> {
     let body = d.strip_prefix(&MAGIC)?.get(HEAD - MAGIC.len()..)?;
-    let size = u32_at(d, 8);
-    if body.is_empty() || body.len() % 16 != 0 || body.len() != u32_at(d, 12) || size > 256 << 20 {
+    let size = size_at(d, 8)?;
+    if body.is_empty() || body.len() % 16 != 0 || body.len() != size_at(d, 12)? || size > 256 << 20 {
         return None;
     }
     let c = Aes256::new(&KEY.into());
@@ -33,15 +30,11 @@ pub fn open(d: &[u8]) -> Option<Vec<u8>> {
         return None;
     }
     z.truncate(z.len() - pad);
-    let mut out = Vec::new();
-    flate2::read::ZlibDecoder::new(&z[..]).take(size as u64 + 1).read_to_end(&mut out).ok()?;
-    (out.len() == size).then_some(out)
+    unzlib(&z, size)
 }
 
 pub fn close(plain: &[u8]) -> Result<Vec<u8>, String> {
-    let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-    z.write_all(plain).map_err(|e| e.to_string())?;
-    let mut z = z.finish().map_err(|e| e.to_string())?;
+    let mut z = zlib(plain, 6);
     let pad = 16 - z.len() % 16;
     z.resize(z.len() + pad, pad as u8);
     let c = Aes256::new(&KEY.into());

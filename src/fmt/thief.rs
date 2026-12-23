@@ -8,6 +8,7 @@
 //! An object that keeps its class's own value isn't listed under that property: Garrett's
 //! health is there once he has been hurt.
 
+use super::bytes::{i32_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -49,14 +50,6 @@ const ITEMS: [(&str, &str); 21] = [
     ("CameraGrenade", tx("Scouting orbs")),
     ("FrogEgg", tx("Frogbeast eggs")),
 ];
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    u32_at(d, at).map(|v| v as i32)
-}
 
 fn text(d: &[u8]) -> String {
     let end = d.iter().position(|&b| b == 0).unwrap_or(d.len());

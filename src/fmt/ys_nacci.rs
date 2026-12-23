@@ -2,8 +2,10 @@
 //! blocks as in The Oath in Felghana (see `ysf`), at other places. The places of the blocks, seeds
 //! and checksums are from Luigi Auriemma's `ysnacci` (GPL-2.0-or-later).
 
+use super::bytes::{le32, put32};
+use super::crc32;
 use super::fields::{Builder, Checksum, Kind};
-use super::ysf::{crc32, le32, nacci, put32, text};
+use super::ysf::{nacci, text};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 

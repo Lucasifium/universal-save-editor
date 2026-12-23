@@ -8,10 +8,9 @@
 //! in Remake, and items 1, 2 and 11 are gil, Moogle Medals and Gold Saucer Points in Rebirth.
 //! Remake characters wear armor and accessories by inventory slot number.
 //!
-//! Worked out from real saves (current HP below max where a slot was saved hurt, levels
-//! matching the game's caps, and currency amounts matching what a memory table showed for
-//! the same slot); only these values are offered.
+//! Only the values with a known place are offered.
 
+use super::bytes::u32_at;
 use super::ff7r_items as items;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::{Rules, TreeDoc};
@@ -23,10 +22,6 @@ const FIRST: usize = 0x30;
 
 /// Whose record is whose in Remake.
 const REMAKE_PARTY: [&str; 7] = ["Cloud", "Barret", "Tifa", "Aerith", "Red XIII", "Yuffie", "Sonon"];
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 /// The record size that makes every used record look like a character, if one does.
 fn layout(d: &[u8]) -> Option<(usize, usize)> {

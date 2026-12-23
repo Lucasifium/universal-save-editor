@@ -6,8 +6,9 @@
 //! prey-save-editor (MIT).
 
 use md5::{Digest, Md5};
-use std::io::{Read, Write};
+use std::io::Read;
 use std::sync::Arc;
+use super::zlib::zlib;
 
 const MAGIC: &[u8] = b"CRY3SDK";
 const CHUNK: usize = 0x8000;
@@ -95,9 +96,7 @@ pub fn close(p: &Packed, data: &[u8]) -> Result<Vec<u8>, String> {
 fn pack(header: &[u8], data: &[u8]) -> Result<Vec<u8>, String> {
     let mut body = Vec::with_capacity(data.len() / 2);
     for blk in data.chunks(CHUNK) {
-        let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::new(5));
-        z.write_all(blk).map_err(|e| e.to_string())?;
-        let c = z.finish().map_err(|e| e.to_string())?;
+        let c = zlib(blk, 5);
         body.extend_from_slice(&(c.len() as u32).to_le_bytes());
         body.extend_from_slice(&(blk.len() as u32).to_le_bytes());
         body.extend_from_slice(&c);

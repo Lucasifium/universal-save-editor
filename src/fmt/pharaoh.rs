@@ -7,6 +7,7 @@
 //!
 //! Block and field places as described by the Tutankhamun project (MIT).
 
+pub(super) use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Choices, Kind};
 use super::implode::explode;
 use crate::tree::TreeDoc;
@@ -40,10 +41,6 @@ pub(super) struct Block {
     stored: usize,
     size: usize,
     packed: bool,
-}
-
-pub(super) fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 pub(super) fn i32_at(d: &[u8], at: usize) -> i32 {

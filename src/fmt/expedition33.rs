@@ -1,9 +1,10 @@
-//! Clair Obscur: Expedition 33 (`EXPEDITION_*.sav`, an Unreal Engine 5.4 save read by `gvas.rs`):
-//! what the save can take and doesn't hold yet. A picto or weapon is an entry of the
-//! `InventoryItems` map and one of `WeaponProgressions` (its level). A picto worn in battle also
-//! gets an entry in `PassiveEffectsProgressions`: after four wins its Lumina is learned.
-//! Checked against public saves; ids and names in `expedition33_tables.rs`.
+//! Clair Obscur: Expedition 33 (`EXPEDITION_*.sav`, an Unreal Engine 5.4 save read by
+//! `gvas.rs`): what the save can take and doesn't hold yet. A picto or weapon is an entry of
+//! the `InventoryItems` map and one of `WeaponProgressions` (its level). A picto worn in battle
+//! also gets an entry in `PassiveEffectsProgressions`: after four wins its Lumina is learned.
+//! Ids and names are in `expedition33_tables.rs`.
 
+use super::bytes::ReadBytes;
 use super::expedition33_tables::{HAIR, NAMES, OUTFITS, PICTOS, WEAPONS};
 use crate::tree::{child, Additions, TreeDoc};
 use serde_json::{Map, Value};
@@ -238,15 +239,13 @@ struct Props<'a> {
     at: usize,
 }
 
+impl<'a> ReadBytes<'a> for Props<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize) {
+        (self.d, &mut self.at)
+    }
+}
+
 impl<'a> Props<'a> {
-    fn take(&mut self, n: usize) -> Option<&'a [u8]> {
-        let s = self.d.get(self.at..self.at.checked_add(n)?)?;
-        self.at += n;
-        Some(s)
-    }
-    fn i32(&mut self) -> Option<i32> {
-        Some(i32::from_le_bytes(self.take(4)?.try_into().ok()?))
-    }
     fn text(&mut self) -> Option<String> {
         let n = self.i32()?;
         let wide = if n < 0 { 2 } else { 1 };

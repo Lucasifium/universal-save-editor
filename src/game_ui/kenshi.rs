@@ -2,7 +2,7 @@
 //! with their stats, health and bags (a `.platoon` file). See `fmt::kenshi`.
 
 use super::crafting::Stack;
-use super::{columns, fact, hero, panel, Game, GameCtx};
+use super::{columns, fact, hero, join, keys, panel, Game, GameCtx};
 use crate::fmt::kenshi::{left_over, subjects, Subject};
 use crate::i18n::{tr, tr_any, trf, tx};
 use crate::json_view::pointer_escape;
@@ -16,10 +16,6 @@ pub const ABOUT: &str = tx("Raises the building materials, plates, ores, fabrics
 
 /// The subjects' groups, as the research bench lists them.
 const GROUPS: &[&str] = &[tx("Core"), tx("Industry"), tx("Farming"), tx("Crafting"), tx("Smithing"), tx("Electrics"), tx("Defence"), tx("Training")];
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     hero(ui, ACCENT, "Kenshi", "Your faction", |ui| {
@@ -92,13 +88,6 @@ fn research(ui: &mut Ui, cx: &mut GameCtx) {
             });
         }
     });
-}
-
-fn keys(cx: &GameCtx, p: &str) -> Vec<String> {
-    match cx.get(p) {
-        Some(Value::Object(m)) => m.keys().cloned().collect(),
-        _ => vec![],
-    }
 }
 
 /// Every attribute and skill of one member to 100 (the game's own cap).

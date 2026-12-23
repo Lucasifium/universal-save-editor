@@ -79,7 +79,7 @@ fn flip(d: &[u8]) -> Vec<u8> {
 }
 
 fn crc16(d: &[u8]) -> u16 {
-    d.iter().fold(0, |crc, &b| (0..8).fold(crc ^ u16::from(b), |c: u16, _| if c & 1 != 0 { (c >> 1) ^ 0xA001 } else { c >> 1 }))
+    super::crc16_arc(0, d)
 }
 
 /// One record of Knights of the Temple: where its name and its value are.

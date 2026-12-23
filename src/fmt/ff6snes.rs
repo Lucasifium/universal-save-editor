@@ -4,8 +4,7 @@
 //! sit at 0x260-0x268, the item ids at 0x269 and their quantities at 0x369.
 //!
 //! Layout and name tables follow the MIT-licensed save editor in
-//! RyudoSynbios/game-tools-collection (see THIRD_PARTY_NOTICES.md); the sums are checked on a
-//! public save.
+//! RyudoSynbios/game-tools-collection (see THIRD_PARTY_NOTICES.md).
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

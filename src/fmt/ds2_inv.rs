@@ -1,13 +1,14 @@
-//! Dark Souls II: Scholar of the First Sin's item lists, at fixed places in the character
-//! slot: everything owned (carried, and in Bonfire storage, marked by a flag) and the key
-//! items. An entry is 16 bytes: item id, flags (0x100: in the item box), quantity (a spell's
-//! casts; for weapons, armor and rings the durability, as a float), and the upgrade level
-//! (low byte; a weapon's infusion in the next). An unused entry has id 0. Equipment is referred to by
-//! its position in the list (a table of 16-bit positions), so entries never move here.
-//! Levels, infusions, quantities and durability stop where the game's own tables stop them
-//! (`ds2_data`). Checked against public saves, alfizari's Dark-Souls-2-Save-Editor and
-//! er-save-manager's notes on the format.
+//! Dark Souls II: Scholar of the First Sin's item lists, at fixed places in the character slot:
+//! everything owned (carried, and in Bonfire storage, marked by a flag) and the key items. An
+//! entry is 16 bytes: item id, flags (0x100: in the item box), quantity (a spell's casts; for
+//! weapons, armor and rings the durability, as a float), and the upgrade level (low byte; a
+//! weapon's infusion in the next). An unused entry has id 0. Equipment is referred to by its
+//! position in the list (a table of 16-bit positions), so entries never move here. Levels,
+//! infusions, quantities and durability stop where the game's own tables stop them
+//! (`ds2_data`). The format follows alfizari's Dark-Souls-2-Save-Editor and er-save-manager's
+//! notes.
 
+use super::bytes::{le16_or_0, le32_or_0, put32};
 use super::ds2_data;
 use super::ds2_items::{ARMOR, GOODS, KEY_ITEMS, LOST, RINGS, WEAPONS};
 use super::er_inv::{Names, NO_AFFINITY};
@@ -31,18 +32,6 @@ const EQUIP_AMMO: usize = 14;
 const AMMO_QUANTITY: usize = 0x260;
 const IN_BOX: u32 = 0x100;
 pub const INFUSIONS: [&str; 10] = ["Normal", "Fire", "Magic", "Lightning", "Dark", "Poison", "Bleed", "Raw", "Enchanted", "Mundane"];
-fn u32_at(d: &[u8], o: usize) -> u32 {
-    d.get(o..o + 4).map_or(0, |b| u32::from_le_bytes(b.try_into().unwrap()))
-}
-
-fn u16_at(d: &[u8], o: usize) -> u16 {
-    d.get(o..o + 2).map_or(0, |b| u16::from_le_bytes(b.try_into().unwrap()))
-}
-
-fn put(d: &mut [u8], o: usize, v: u32) {
-    d[o..o + 4].copy_from_slice(&v.to_le_bytes());
-}
-
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 enum Kind {
     Good,
@@ -189,7 +178,7 @@ pub fn build(d: &[u8], first_leaf: usize, root: &mut Map<String, Value>, editabl
     if d.len() < EQUIP_INDEX + EQUIP_INDEX_COUNT * 2 {
         return None;
     }
-    let worn: Vec<usize> = (0..EQUIP_INDEX_COUNT).map(|i| u16_at(d, EQUIP_INDEX + i * 2) as usize).collect();
+    let worn: Vec<usize> = (0..EQUIP_INDEX_COUNT).map(|i| le16_or_0(d, EQUIP_INDEX + i * 2) as usize).collect();
     let mut inv = Inventory { rows: vec![], first_leaf };
     let mut sections: Vec<(&str, Map<String, Value>)> =
         ["Items", "Item box", "Weapons", "Armor", "Rings", "Key items"].iter().map(|s| (*s, Map::new())).collect();
@@ -198,7 +187,7 @@ pub fn build(d: &[u8], first_leaf: usize, root: &mut Map<String, Value>, editabl
     for (list, (start, n)) in [(MAIN.0, n_main), (KEY.0, n_key)].into_iter().enumerate() {
         for i in 0..n {
             let off = start + i * ENTRY;
-            let (id, flags, qty, extra) = (u32_at(d, off), u32_at(d, off + 4), u32_at(d, off + 8), u32_at(d, off + 12));
+            let (id, flags, qty, extra) = (le32_or_0(d, off), le32_or_0(d, off + 4), le32_or_0(d, off + 8), le32_or_0(d, off + 12));
             let offered = if list == 0 { offered_kind(i) } else { (i >= n - OFFERED_KEYS).then_some((Kind::Key, false)) };
             let kind = match (id, offered) {
                 (0, Some((k, _))) => k,
@@ -259,7 +248,7 @@ pub fn build(d: &[u8], first_leaf: usize, root: &mut Map<String, Value>, editabl
                 boxed,
                 equipped: list == 0 && worn.contains(&i),
                 offered: offered.is_some_and(|o| o.0 == kind),
-                ammo: (0..4).find(|&k| list == 0 && worn[EQUIP_AMMO + k] == i).map(|k| AMMO_QUANTITY + k * 2).filter(|&at| qty != 0 && u16_at(d, at) as u32 == qty),
+                ammo: (0..4).find(|&k| list == 0 && worn[EQUIP_AMMO + k] == i).map(|k| AMMO_QUANTITY + k * 2).filter(|&at| qty != 0 && le16_or_0(d, at) as u32 == qty),
             });
         }
     }
@@ -429,20 +418,20 @@ impl Inventory {
                     if new && matches!(row.kind, Kind::Good | Kind::Key) {
                         added.push((row.kind, row.boxed, id));
                     }
-                    put(out, o, id);
+                    put32(out, o, id);
                     if was.is_none() {
-                        put(out, o + 4, if row.boxed { IN_BOX } else { 0 });
+                        put32(out, o + 4, if row.boxed { IN_BOX } else { 0 });
                     }
                     if !row.kind.equipment() {
-                        put(out, o + 8, qty.max(1));
+                        put32(out, o + 8, qty.max(1));
                         if let Some(at) = row.ammo.filter(|_| !new) {
                             out[at..at + 2].copy_from_slice(&(qty.max(1) as u16).to_le_bytes());
                         }
                     } else if new {
-                        put(out, o + 8, limits(id).map_or(30.0, |l| l.1 as f32).to_bits());
+                        put32(out, o + 8, limits(id).map_or(30.0, |l| l.1 as f32).to_bits());
                     }
                     if new {
-                        put(out, o + 12, 0);
+                        put32(out, o + 12, 0);
                     }
                     if matches!(row.kind, Kind::Weapon | Kind::Armor) {
                         out[o + 12] = level as u8;
@@ -458,7 +447,7 @@ impl Inventory {
             }
         }
         for (kind, boxed, id) in added {
-            let n = self.rows.iter().filter(|r| r.kind == kind && r.boxed == boxed && u32_at(out, r.off) == id).count();
+            let n = self.rows.iter().filter(|r| r.kind == kind && r.boxed == boxed && le32_or_0(out, r.off) == id).count();
             if n > 1 {
                 return Err(is_there(&name_of(kind, id)));
             }
@@ -476,14 +465,14 @@ mod tests {
         let mut d = vec![0u8; EQUIP_INDEX + EQUIP_INDEX_COUNT * 2];
         d[EQUIP_INDEX..].fill(0xFF);
         // Carried, in an entry that is offered for the box, and a level left in an unused one.
-        put(&mut d, MAIN.0 + 2050 * ENTRY, GOODS[2].0);
-        put(&mut d, MAIN.0 + 2050 * ENTRY + 8, 5);
-        put(&mut d, MAIN.0 + 1953 * ENTRY + 12, 0x105);
+        put32(&mut d, MAIN.0 + 2050 * ENTRY, GOODS[2].0);
+        put32(&mut d, MAIN.0 + 2050 * ENTRY + 8, 5);
+        put32(&mut d, MAIN.0 + 1953 * ENTRY + 12, 0x105);
         for (k, flags) in [(0, IN_BOX), (1, 0)] {
             let o = MAIN.0 + k * ENTRY;
-            put(&mut d, o, GOODS[k].0);
-            put(&mut d, o + 4, flags);
-            put(&mut d, o + 8, 5);
+            put32(&mut d, o, GOODS[k].0);
+            put32(&mut d, o + 4, flags);
+            put32(&mut d, o + 8, 5);
         }
         let (mut root, mut editable) = (Map::new(), HashMap::new());
         let inv = build(&d, 0, &mut root, &mut editable).unwrap();

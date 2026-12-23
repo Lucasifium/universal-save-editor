@@ -194,23 +194,8 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::fmt::unreal_samples::{cut_and_broken, list, number, prop, words};
     use serde_json::Value;
-
-    fn words(s: &str) -> Vec<u8> {
-        [&(s.len() as u32 + 1).to_le_bytes()[..], s.as_bytes(), b"\0"].concat()
-    }
-
-    fn prop(name: &str, ty: &str, of: &[u8], value: &[u8]) -> Vec<u8> {
-        [words(name), words(ty), (value.len() as u32).to_le_bytes().to_vec(), vec![0; 4], of.to_vec(), vec![0], value.to_vec()].concat()
-    }
-
-    fn list(parts: &[Vec<u8>]) -> Vec<u8> {
-        [parts.concat(), words("None")].concat()
-    }
-
-    fn number(name: &str, n: i32) -> Vec<u8> {
-        prop(name, "IntProperty", &[], &n.to_le_bytes())
-    }
 
     fn strukt(name: &str, parts: &[Vec<u8>]) -> Vec<u8> {
         prop(name, "StructProperty", &[words("Some"), vec![0; 16]].concat(), &list(parts))
@@ -301,13 +286,7 @@ mod tests {
 
     #[test]
     fn a_cut_or_broken_save_never_panics() {
-        let d = synthetic();
-        for n in 0..d.len() {
-            let _ = parse(&d[..n]);
-            let mut x = d.clone();
-            x[n] ^= 0xFF;
-            let _ = parse(&x);
-        }
+        cut_and_broken(&synthetic(), |d| drop(parse(d)));
     }
 
     /// Runs of edits, those that add or remove something included, save and read back.

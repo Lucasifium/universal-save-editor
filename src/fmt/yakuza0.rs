@@ -1,11 +1,12 @@
 //! Yakuza 0 (PC) `SaveData00NN.sav`: "YZFH", no checksum. Field positions from the
-//! y0-save-editor layout (etra0, after Capitán Retraso's reversing) and the Nexus Mods
-//! offsets list; checked against sample saves (save time, difficulty, money, CP).
+//! y0-save-editor layout (etra0, after Capitán Retraso's reversing) and the Nexus Mods offsets
+//! list.
 //!
 //! Things carried and stored are 16-byte entries: id, wear left (weapons) or 1 (materials and
 //! parts), shots, count, and eight zero bytes. Positions and names from apocalyptech's
-//! y0-cli-save (BSD-3-Clause); every entry of the sample saves fits them.
+//! y0-cli-save (BSD-3-Clause).
 
+use super::bytes::le16;
 use super::fields::{Builder, Checksum, Kind};
 use super::yakuza0_items::{GEAR, HOSTESSES, ITEMS, MATERIALS, PARTS, WEAPONS};
 use crate::tree::TreeDoc;
@@ -63,13 +64,9 @@ pub const MATERIAL_CAP: i64 = 999;
 /// The experience of the first hostess, and the step to the next.
 const HOSTESS: (usize, usize) = (0x277E8, 0x30);
 
-fn u16_at(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
 /// The item box, weapons, gear, rods and darts of one man.
 fn belongings(b: &mut Builder, d: &[u8], g: &Bags) {
-    let ids = |at: usize, n: usize| (0..n).map(|i| u16_at(d, at + 16 * i)).collect::<Vec<u16>>();
+    let ids = |at: usize, n: usize| (0..n).map(|i| le16(d, at + 16 * i)).collect::<Vec<u16>>();
     let free = |at: usize| ids(at, BOX).into_iter().filter(|id| *id == 0).count();
 
     let stored = ids(g.item_box, BOX);
@@ -102,9 +99,9 @@ fn belongings(b: &mut Builder, d: &[u8], g: &Bags) {
 
 /// A box to tick for something that has its own place, unless that place holds something else.
 fn place(b: &mut Builder, d: &[u8], path: &[&str], at: usize, id: u16, wear: i16) {
-    if u16_at(d, at) == id && u16_at(d, at + 6) > 0 {
+    if le16(d, at) == id && le16(d, at + 6) > 0 {
         b.info(path, true);
-    } else if [0, id].contains(&u16_at(d, at)) {
+    } else if [0, id].contains(&le16(d, at)) {
         b.choose(path, format!("={at}|{id}|{wear}|0"));
     }
 }
@@ -123,7 +120,7 @@ fn add(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
         let (own, tag) = tag.strip_prefix('=').map_or((false, &**tag), |t| (true, t));
         let v: Vec<i64> = tag.split('|').filter_map(|x| x.parse().ok()).collect();
         let [at, id, wear, shots] = v[..] else { return Err("unknown item".into()) };
-        let at = if own { at as usize } else { (0..BOX).map(|i| at as usize + 16 * i).find(|at| u16_at(d, *at) == 0).ok_or("The item box is full.")? };
+        let at = if own { at as usize } else { (0..BOX).map(|i| at as usize + 16 * i).find(|at| le16(d, *at) == 0).ok_or("The item box is full.")? };
         let entry = [(id as u16).to_le_bytes(), (wear as i16).to_le_bytes(), (shots as i16).to_le_bytes(), n.to_le_bytes()].concat();
         d[at..at + 8].copy_from_slice(&entry);
         d[at + 8..at + 16].fill(0);
@@ -158,10 +155,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         for (i, (id, name)) in MATERIALS.iter().enumerate() {
             let at = MATERIALS_AT + 16 * i;
-            if u16_at(d, at) != *id {
+            if le16(d, at) != *id {
                 continue;
             }
-            if u16_at(d, at + 6) > 0 {
+            if le16(d, at + 6) > 0 {
                 b.ranged(&["Crafting materials", name], at + 6, Kind::U16, 1, MATERIAL_CAP);
             } else {
                 b.count(&["Crafting materials", name], 0, 0, MATERIAL_CAP, format!("={at}|{id}|1|0"));
@@ -224,7 +221,7 @@ mod tests {
         }
         let out = doc.to_bytes().unwrap();
         assert_eq!(*parse(&out).unwrap().view, *doc.view);
-        let entry = |at: usize| -> [i16; 4] { std::array::from_fn(|i| u16_at(&out, at + 2 * i) as i16) };
+        let entry = |at: usize| -> [i16; 4] { std::array::from_fn(|i| le16(&out, at + 2 * i) as i16) };
         assert_eq!(entry(BAGS[0].item_box + 16), [3, 0, 0, 7]);
         assert_eq!(entry(BAGS[1].weapon_box), [295, -1, 12, 1]);
         assert_eq!(entry(BAGS[0].gear_box), [362, 0, 0, 1]);

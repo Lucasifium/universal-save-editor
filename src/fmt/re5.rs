@@ -8,6 +8,7 @@
 use crate::tree::{Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
+use super::bytes::le32;
 
 pub const KIND: &str = "Resident Evil 5 save";
 const KEY: [u8; 8] = [0x00, 0x21, 0x11, 0x08, 0xC0, 0x4B, 0x00, 0x00];
@@ -84,12 +85,8 @@ fn encode(p: &[u8]) -> Vec<u8> {
     out
 }
 
-fn u32at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes(d[at..at + 4].try_into().unwrap())
-}
-
 fn sum(p: &[u8]) -> u32 {
-    let add = |r: u32, from: usize, n: usize| (0..n).fold(r, |r, i| r.wrapping_add(u32at(p, from + i * 4)));
+    let add = |r: u32, from: usize, n: usize| (0..n).fold(r, |r, i| r.wrapping_add(le32(p, from + i * 4)));
     add(add(0, 0x10, 0xEE7), 0x3BB0, 0x5C0)
 }
 
@@ -99,11 +96,11 @@ fn open(d: &[u8]) -> Option<Vec<u8>> {
         return None;
     }
     // The year at 0x10 needs only the first blocks: tested before the whole file is decoded.
-    if !(2009..2100).contains(&u32at(&decode(&d[..0x18]), 0x10)) {
+    if !(2009..2100).contains(&le32(&decode(&d[..0x18]), 0x10)) {
         return None;
     }
     let p = decode(d);
-    (u32at(&p, SUM_AT) == sum(&p) && (2009..2100).contains(&u32at(&p, 0x10))).then_some(p)
+    (le32(&p, SUM_AT) == sum(&p) && (2009..2100).contains(&le32(&p, 0x10))).then_some(p)
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -122,7 +119,7 @@ impl Backend for B {
                 None => v.as_u64().filter(|n| *n <= u32::MAX as u64).ok_or("Must be a whole number")? as u32,
                 Some(b) => {
                     let on = v.as_bool().ok_or("Must be on or off")?;
-                    let cur = u32at(&plain, at);
+                    let cur = le32(&plain, at);
                     if on { cur | b } else { cur & !b }
                 }
             };
@@ -148,17 +145,17 @@ impl Backend for B {
 
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let p = open(d)?;
-    let t: Vec<u32> = (0..6).map(|i| u32at(&p, 0x10 + i * 4)).collect();
+    let t: Vec<u32> = (0..6).map(|i| le32(&p, 0x10 + i * 4)).collect();
     let mut m = Map::new();
-    m.insert("Money".into(), Value::from(u32at(&p, MONEY)));
-    m.insert("Exchange points".into(), Value::from(u32at(&p, POINTS)));
+    m.insert("Money".into(), Value::from(le32(&p, MONEY)));
+    m.insert("Exchange points".into(), Value::from(le32(&p, POINTS)));
     m.insert("Saved".into(), Value::String(format!("{}-{:02}-{:02} {:02}:{:02}:{:02}", t[0], t[1], t[2], t[3], t[4], t[5])));
     let mut root = Map::new();
     root.insert("Save".into(), Value::Object(m));
     let mut edit = HashMap::from([("/Save/Money".to_string(), 0usize), ("/Save/Exchange points".to_string(), 1)]);
     let mut id = 2;
     for (group, at, names) in BONUS {
-        let bits = u32at(&p, at);
+        let bits = le32(&p, at);
         let mut g = Map::new();
         for (i, name) in names.iter().enumerate() {
             g.insert((*name).into(), Value::Bool(bits & (1 << i) != 0));
@@ -214,10 +211,10 @@ mod tests {
         assert!(doc.set("/Infinite ammo/M3", Value::from(1)).is_err());
         let out = doc.to_bytes().unwrap();
         let p = open(&out).unwrap();
-        assert_eq!(u32at(&p, 0x130), 1 | 1 << 18);
-        assert_eq!(u32at(&p, 0x128), 2);
-        assert_eq!(u32at(&p, 0x134), 1 << 11);
-        assert_eq!(u32at(&p, MONEY), 5000);
+        assert_eq!(le32(&p, 0x130), 1 | 1 << 18);
+        assert_eq!(le32(&p, 0x128), 2);
+        assert_eq!(le32(&p, 0x134), 1 << 11);
+        assert_eq!(le32(&p, MONEY), 5000);
         let back = parse(&out).unwrap();
         assert_eq!(back.view.pointer("/Infinite ammo/Rocket launcher").unwrap(), true);
         assert_eq!(back.view.pointer("/Infinite ammo/M3").unwrap(), false);
@@ -239,7 +236,7 @@ mod tests {
         }
         doc.set("/Infinite ammo/Hydra", Value::Bool(false)).unwrap();
         let p = open(&doc.to_bytes().unwrap()).unwrap();
-        assert_eq!(u32at(&p, 0x130), 0x7FFFF & !(1 << 7));
+        assert_eq!(le32(&p, 0x130), 0x7FFFF & !(1 << 7));
     }
 
     /// Runs of edits, those that add or remove something included, save and read back.
