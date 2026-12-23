@@ -55245,3 +55245,600 @@ Water Orb lit
 
 White Yoshi
 = 하양 요시
+
+Solatorobo: Red the Hunter
+= Solatorobo: Red the Hunter
+
+Library
+= 라이브러리
+
+Fuselages
+= 기체
+
+Theater
+= 극장
+
+P Crystals
+= P 크리스탈
+
+Quest Points
+= 퀘스트 포인트
+
+Tune Points
+= 튠 포인트
+
+Fishing Points
+= 낚시 포인트
+
+Customize menu
+= 커스터마이즈 메뉴
+
+Change Type menu
+= 타입 변경 메뉴
+
+Rings collected
+= 모은 링
+
+Ships harpooned
+= 작살로 잡은 배
+
+Talks with people
+= 사람들과 나눈 대화
+
+Muramasa: The Demon Blade
+= Muramasa: The Demon Blade
+
+A decrypted save.dat. Kisuke and Momohime each have a column for every slot in use. Experience follows the level.
+= 복호화된 save.dat입니다. 사용 중인 슬롯마다 키스케와 모모히메의 열이 있습니다. 경험치는 레벨을 따라갑니다.
+
+Slot 1: Kisuke
+= 슬롯 1: 키스케
+
+Slot 1: Momohime
+= 슬롯 1: 모모히메
+
+Slot 2: Kisuke
+= 슬롯 2: 키스케
+
+Slot 2: Momohime
+= 슬롯 2: 모모히메
+
+Slot 3: Kisuke
+= 슬롯 3: 키스케
+
+Slot 3: Momohime
+= 슬롯 3: 모모히메
+
+Slot 4: Kisuke
+= 슬롯 4: 키스케
+
+Slot 4: Momohime
+= 슬롯 4: 모모히메
+
+Slot 5: Kisuke
+= 슬롯 5: 키스케
+
+Slot 5: Momohime
+= 슬롯 5: 모모히메
+
+Sonic Adventure 2
+= Sonic Adventure 2
+
+Progress and the Chao garden are two files, and both open here. Times are in hundredths of a second: 6000 is one minute.
+= 진행 상황과 차오 가든은 파일이 따로 있으며 둘 다 여기서 열립니다. 시간은 100분의 1초 단위로, 6000이 1분입니다.
+
+Boss attack
+= 보스 어택
+
+Chao gardens
+= 차오 가든
+
+Chao races and karate
+= 차오 레이스와 가라테
+
+Kart racing
+= 카트 레이싱
+
+Menu themes
+= 메뉴 테마
+
+Most rings
+= 최다 링
+
+Stat grades
+= 능력치 등급
+
+Animal parts
+= 동물 파츠
+
+Race medals
+= 레이스 메달
+
+Drawings
+= 그림
+
+Instruments
+= 악기
+
+Dances
+= 춤
+
+Total rings
+= 총 링
+
+Emblems
+= 엠블럼
+
+Hero story
+= 히어로 스토리
+
+Dark story
+= 다크 스토리
+
+Last story
+= 라스트 스토리
+
+2P battles won: Player 1
+= 2P 배틀 승리: 플레이어 1
+
+2P battles won: Player 2
+= 2P 배틀 승리: 플레이어 2
+
+Green Hill Zone
+= Green Hill Zone
+
+Hero story bosses
+= 히어로 스토리 보스
+
+Dark story bosses
+= 다크 스토리 보스
+
+All bosses
+= 모든 보스
+
+Eggman
+= 에그맨
+
+Rouge
+= 루주
+
+Chao Race: visited
+= 차오 레이스: 방문함
+
+Chao Race: Beginner
+= 차오 레이스: 초급
+
+Chao Race: Jewel
+= 차오 레이스: 보석
+
+Chao Race: Challenge
+= 차오 레이스: 챌린지
+
+Chao Race: Hero
+= 차오 레이스: 히어로
+
+Chao Race: Dark
+= 차오 레이스: 다크
+
+Chao Karate: visited
+= 차오 가라테: 방문함
+
+Chao Karate: Beginner
+= 차오 가라테: 초급
+
+Chao Karate: Standard
+= 차오 가라테: 표준
+
+Chao Karate: Expert
+= 차오 가라테: 고급
+
+Chao Karate: Super
+= 차오 가라테: 슈퍼
+
+Omochao
+= 오모차오
+
+Eggrobo
+= 에그로보
+
+Beginner: cleared
+= 초급: 클리어
+
+Beginner: best time
+= 초급: 최고 기록
+
+Standard: cleared
+= 표준: 클리어
+
+Standard: best time
+= 표준: 최고 기록
+
+Expert: cleared
+= 고급: 클리어
+
+Expert: best time
+= 고급: 최고 기록
+
+Maria
+= 마리아
+
+Secretary
+= 비서
+
+Chao Kindergarten
+= 차오 유치원
+
+Hero Garden
+= 히어로 가든
+
+Dark Garden
+= 다크 가든
+
+Beginner Race
+= 초급 레이스
+
+Jewel Race
+= 보석 레이스
+
+Challenge Race
+= 챌린지 레이스
+
+Hero Race
+= 히어로 레이스
+
+Dark Race
+= 다크 레이스
+
+Party Race
+= 파티 레이스
+
+Beginner: Crab Pool
+= 초급: 크랩 풀
+
+Beginner: Stump Valley
+= 초급: 스텀프 밸리
+
+Beginner: Mushroom Forest
+= 초급: 머시룸 포레스트
+
+Beginner: Block Canyon
+= 초급: 블록 캐니언
+
+Jewel: Aquamarine
+= 보석: 아쿠아마린
+
+Jewel: Topaz
+= 보석: 토파즈
+
+Jewel: Peridot
+= 보석: 페리도트
+
+Jewel: Garnet
+= 보석: 가넷
+
+Jewel: Onyx
+= 보석: 오닉스
+
+Jewel: Diamond
+= 보석: 다이아몬드
+
+Challenge
+= 챌린지
+
+Garden
+= 가든
+
+Karate rank
+= 가라테 등급
+
+Jewel
+= 보석
+
+Eyes
+= 눈
+
+Mouth
+= 입
+
+Emote ball
+= 감정 구슬
+
+Hat
+= 모자
+
+Medal
+= 메달
+
+Ears
+= 귀
+
+Forehead
+= 이마
+
+Horns
+= 뿔
+
+Wings
+= 날개
+
+Beginner
+= 초급
+
+Aquamarine
+= 아쿠아마린
+
+Peridot
+= 페리도트
+
+Garnet
+= 가넷
+
+Onyx
+= 오닉스
+
+Drawing 1
+= 그림 1
+
+Drawing 2
+= 그림 2
+
+Drawing 3
+= 그림 3
+
+Drawing 4
+= 그림 4
+
+Drawing 5
+= 그림 5
+
+Song 1
+= 노래 1
+
+Song 2
+= 노래 2
+
+Song 3
+= 노래 3
+
+Song 4
+= 노래 4
+
+Song 5
+= 노래 5
+
+Bell
+= 종
+
+Castanets
+= 캐스터네츠
+
+Cymbals
+= 심벌즈
+
+Drum
+= 북
+
+Flute
+= 플루트
+
+Maracas
+= 마라카스
+
+Trumpet
+= 트럼펫
+
+Tambourine
+= 탬버린
+
+Shake dance
+= 흔들기 춤
+
+Spin dance
+= 회전 춤
+
+Step dance
+= 스텝 춤
+
+Go go dance
+= 고고 춤
+
+Shining Force III
+= Shining Force III
+
+All three scenarios. New equipment goes in an empty place or in the headquarters, and is put on in the game.
+= 세 시나리오를 모두 지원합니다. 새 장비는 빈자리나 본부에 들어가며 게임에서 장착합니다.
+
+Headquarters: weapons
+= 본부: 무기
+
+Headquarters: accessories
+= 본부: 액세서리
+
+Headquarters: items
+= 본부: 아이템
+
+Battle difficulty
+= 전투 난이도
+
+Highest HP
+= 최대 HP
+
+Highest MP
+= 최대 MP
+
+Level 1
+= 레벨 1
+
+Level 2
+= 레벨 2
+
+Level 3
+= 레벨 3
+
+Level 4
+= 레벨 4
+
+Shining the Holy Ark
+= Shining the Holy Ark
+
+Items someone wears can be changed once they are taken off in the game.
+= 착용 중인 아이템은 게임에서 벗으면 바꿀 수 있습니다.
+
+Pixies
+= 요정
+
+Melody
+= 멜로디
+
+Rodi
+= 로디
+
+Basso
+= 바소
+
+Akane
+= 아카네
+
+Doyle
+= 도일
+
+Lisa
+= 리사
+
+ActRaiser
+= ActRaiser
+
+An emulator's save file. Experience follows the level.
+= 에뮬레이터의 세이브 파일입니다. 경험치는 레벨을 따라갑니다.
+
+Magic and items
+= 마법과 아이템
+
+Areas
+= 지역
+
+Golden Axe Warrior
+= Golden Axe Warrior
+
+An emulator's save file. A full heart or magic pot is eight eighths.
+= 에뮬레이터의 세이브 파일입니다. 가득 찬 하트나 마법 항아리는 8분의 8입니다.
+
+The emulator's save folder: Mednafen keeps <ROM name>.bkr (the console's memory) and .bcr (the cartridge) in sav\\, RetroArch in saves\\
+= 에뮬레이터의 세이브 폴더: Mednafen은 <ROM name>.bkr(본체 메모리)와 .bcr(카트리지)를 sav\\에, RetroArch는 saves\\에 보관합니다
+
+<ROM name>.bkr or .bcr
+= <ROM name>.bkr or .bcr
+
+<game>.gci (progress and Chao garden are two files)
+= <game>.gci (진행 상황과 차오 가든은 서로 다른 파일입니다)
+
+A Controller Pak or an emulator's save file. A key counts as found once you hold it.
+= 컨트롤러 팩 또는 에뮬레이터의 세이브 파일입니다. 열쇠는 가지고 있으면 찾은 것으로 처리됩니다.
+
+A new level sets the experience, not the stats. Equipment is put on in the game.
+= 레벨을 바꾸면 경험치가 바뀌지만 능력치는 바뀌지 않습니다. 장비는 게임에서 착용하세요.
+
+Also sold as Crusader of Centy. The animals you add wait for you to pick them.
+= Crusader of Centy라는 이름으로도 발매되었습니다. 추가한 동물은 게임에서 고를 수 있습니다.
+
+Arche
+= 아체
+
+Chaos Blade
+= Chaos Blade
+
+Chester
+= 체스터
+
+Claus
+= 클라스
+
+Cress
+= 크레스
+
+Cress's mastery
+= 크레스의 숙련도
+
+Demon Fang
+= Demon Fang
+
+Distortion Blade
+= Distortion Blade
+
+Every save on the Controller Pak is a slot. The bag holds 150 things.
+= 컨트롤러 팩의 세이브 하나가 슬롯 하나입니다. 가방에는 150개까지 들어갑니다.
+
+Game screen for all three scenarios: gold, difficulty, everyone's level, stats, items and spells, and the headquarters' weapons and items
+= 세 시나리오 모두를 위한 게임 화면: 골드, 난이도, 모두의 레벨, 능력치, 아이템과 마법, 본진의 무기와 아이템
+
+Game screen: Gald, everyone's level, HP, TP and stats, sword arts mastery, and how many of each item, food, weapon and piece of armor you hold
+= 게임 화면: 갈드, 모두의 레벨, HP, TP, 능력치, 검술 숙련도, 아이템·음식·무기·방어구의 소지 수
+
+Game screen: HP, MP, agility, defense, the four elements and every healing item, wing and amulet in the bag
+= 게임 화면: HP, MP, 민첩, 방어, 네 가지 속성, 가방 속의 모든 회복 아이템, 날개, 부적
+
+Game screen: character, zone, lives and continues of every slot, and the Chaos Emeralds of Sonic 3 on its own
+= 게임 화면: 각 슬롯의 캐릭터, 존, 목숨, 컨티뉴, 소닉 3 단독판의 카오스 에메랄드
+
+Game screen: gold, everyone's level, experience, stats, items and spells, and the pixies found
+= 게임 화면: 골드, 모두의 레벨, 경험치, 능력치, 아이템과 마법, 찾은 요정
+
+Game screen: gold, red jewels, health, items, keys, subweapon, difficulty, endings and unlocks of every slot
+= 게임 화면: 각 슬롯의 골드, 붉은 보석, 체력, 아이템, 열쇠, 서브웨폰, 난이도, 엔딩과 해금 요소
+
+Game screen: health, Malins, abilities, animal friends and items of every slot
+= 게임 화면: 각 슬롯의 체력, 말린, 능력, 동물 친구, 아이템
+
+Game screen: horns, keys, life, magic, weapons, armor, items and crystals for all three slots
+= 게임 화면: 세 슬롯의 뿔, 열쇠, 체력, 마력, 무기, 방어구, 아이템, 크리스탈
+
+Game screen: level, Mon, spirit, souls and every item, accessory and book of Kisuke and Momohime, and the difficulty, for all five slots
+= 게임 화면: 다섯 슬롯의 난이도와 키스케, 모모히메의 레벨, 몬, 영력, 혼, 모든 아이템·장신구·책
+
+Game screen: level, lives, HP, SP, magic, items and the best scores
+= 게임 화면: 레벨, 목숨, HP, SP, 마법, 아이템, 최고 점수
+
+Game screen: level, rings, P Crystals, hunter rank, robot parts, fuselages, quests, songs and theater scenes
+= 게임 화면: 레벨, 링, P 크리스탈, 헌터 랭크, 로봇 부품, 기체, 퀘스트, 노래, 극장 장면
+
+Game screen: story progress, ranks, scores, times, upgrades, lives and rings, and the Chao garden with every Chao's type, stats, looks and lessons
+= 게임 화면: 스토리 진행, 랭크, 점수, 시간, 업그레이드, 목숨과 링, 차오 가든에 있는 모든 차오의 유형, 능력치, 외모, 수업
+
+Light Spear
+= Light Spear
+
+Lightning Tiger Blade
+= Lightning Tiger Blade
+
+Mint
+= 민트
+
+Most hits in a combo
+= 최다 콤보 수
+
+Rising Phoenix
+= Rising Phoenix
+
+Sonic 3
+= Sonic 3
+
+Sonic 3 & Knuckles
+= Sonic 3 & Knuckles
+
+Sonic 3 on its own and together with Sonic & Knuckles keep separate slots.
+= 소닉 3 단독과 소닉 & 너클즈를 합친 게임은 슬롯이 따로 있습니다.
+
+Suzu
+= 스즈
+
+Swallow Dance
+= Swallow Dance
+
+Sword Rain: Alpha
+= Sword Rain: Alpha
+
+Tiger Blade
+= Tiger Blade
+
+Void Shift
+= Void Shift

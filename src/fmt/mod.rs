@@ -694,7 +694,6 @@ pub mod kcd;
 pub mod justcause2;
 pub mod tov;
 pub mod tov_items;
-pub mod sa2chao;
 pub mod jedi;
 pub mod sr3;
 pub mod sr4;
@@ -2347,11 +2346,6 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if sr3::looks(d) {
         if let Ok(t) = sr3::parse(d) {
-            return Some(t);
-        }
-    }
-    if sa2chao::looks(d) {
-        if let Ok(t) = sa2chao::parse(d) {
             return Some(t);
         }
     }

@@ -55086,3 +55086,600 @@ Water Orb lit
 
 White Yoshi
 = Белый Йоши
+
+Solatorobo: Red the Hunter
+= Solatorobo: Red the Hunter
+
+Library
+= Библиотека
+
+Fuselages
+= Корпуса
+
+Theater
+= Театр
+
+P Crystals
+= P-кристаллы
+
+Quest Points
+= Очки заданий
+
+Tune Points
+= Очки настройки
+
+Fishing Points
+= Очки рыбалки
+
+Customize menu
+= Меню улучшений
+
+Change Type menu
+= Меню смены типа
+
+Rings collected
+= Собрано колец
+
+Ships harpooned
+= Кораблей загарпунено
+
+Talks with people
+= Разговоры с жителями
+
+Muramasa: The Demon Blade
+= Muramasa: The Demon Blade
+
+A decrypted save.dat. Kisuke and Momohime each have a column for every slot in use. Experience follows the level.
+= Расшифрованный save.dat. У Кисукэ и Момохимэ есть по столбцу на каждый занятый слот. Опыт следует за уровнем.
+
+Slot 1: Kisuke
+= Слот 1: Кисукэ
+
+Slot 1: Momohime
+= Слот 1: Момохимэ
+
+Slot 2: Kisuke
+= Слот 2: Кисукэ
+
+Slot 2: Momohime
+= Слот 2: Момохимэ
+
+Slot 3: Kisuke
+= Слот 3: Кисукэ
+
+Slot 3: Momohime
+= Слот 3: Момохимэ
+
+Slot 4: Kisuke
+= Слот 4: Кисукэ
+
+Slot 4: Momohime
+= Слот 4: Момохимэ
+
+Slot 5: Kisuke
+= Слот 5: Кисукэ
+
+Slot 5: Momohime
+= Слот 5: Момохимэ
+
+Sonic Adventure 2
+= Sonic Adventure 2
+
+Progress and the Chao garden are two files, and both open here. Times are in hundredths of a second: 6000 is one minute.
+= Прогресс и сад чао — это два файла, и оба открываются здесь. Время указано в сотых долях секунды: 6000 — это одна минута.
+
+Boss attack
+= Атака боссов
+
+Chao gardens
+= Сады чао
+
+Chao races and karate
+= Гонки и карате чао
+
+Kart racing
+= Гонки на картах
+
+Menu themes
+= Темы меню
+
+Most rings
+= Больше всего колец
+
+Stat grades
+= Ранги характеристик
+
+Animal parts
+= Части животных
+
+Race medals
+= Медали гонок
+
+Drawings
+= Рисунки
+
+Instruments
+= Инструменты
+
+Dances
+= Танцы
+
+Total rings
+= Всего колец
+
+Emblems
+= Эмблемы
+
+Hero story
+= История героев
+
+Dark story
+= История тьмы
+
+Last story
+= Последняя история
+
+2P battles won: Player 1
+= Победы в битвах 2P: Игрок 1
+
+2P battles won: Player 2
+= Победы в битвах 2P: Игрок 2
+
+Green Hill Zone
+= Green Hill Zone
+
+Hero story bosses
+= Боссы истории героев
+
+Dark story bosses
+= Боссы истории тьмы
+
+All bosses
+= Все боссы
+
+Eggman
+= Эггман
+
+Rouge
+= Руж
+
+Chao Race: visited
+= Гонка чао: посещено
+
+Chao Race: Beginner
+= Гонка чао: Новичок
+
+Chao Race: Jewel
+= Гонка чао: Самоцвет
+
+Chao Race: Challenge
+= Гонка чао: Испытание
+
+Chao Race: Hero
+= Гонка чао: Герой
+
+Chao Race: Dark
+= Гонка чао: Тьма
+
+Chao Karate: visited
+= Карате чао: посещено
+
+Chao Karate: Beginner
+= Карате чао: Новичок
+
+Chao Karate: Standard
+= Карате чао: Стандарт
+
+Chao Karate: Expert
+= Карате чао: Эксперт
+
+Chao Karate: Super
+= Карате чао: Супер
+
+Omochao
+= Омочао
+
+Eggrobo
+= Эггробо
+
+Beginner: cleared
+= Новичок: пройдено
+
+Beginner: best time
+= Новичок: лучшее время
+
+Standard: cleared
+= Стандарт: пройдено
+
+Standard: best time
+= Стандарт: лучшее время
+
+Expert: cleared
+= Эксперт: пройдено
+
+Expert: best time
+= Эксперт: лучшее время
+
+Maria
+= Мария
+
+Secretary
+= Секретарь
+
+Chao Kindergarten
+= Детский сад чао
+
+Hero Garden
+= Сад: Герой
+
+Dark Garden
+= Сад: Тьма
+
+Beginner Race
+= Гонка: Новичок
+
+Jewel Race
+= Гонка: Самоцвет
+
+Challenge Race
+= Гонка: Испытание
+
+Hero Race
+= Гонка: Герой
+
+Dark Race
+= Гонка: Тьма
+
+Party Race
+= Гонка: Вечеринка
+
+Beginner: Crab Pool
+= Новичок: Крабовый пруд
+
+Beginner: Stump Valley
+= Новичок: Долина пней
+
+Beginner: Mushroom Forest
+= Новичок: Грибной лес
+
+Beginner: Block Canyon
+= Новичок: Каньон блоков
+
+Jewel: Aquamarine
+= Самоцвет: Аквамарин
+
+Jewel: Topaz
+= Самоцвет: Топаз
+
+Jewel: Peridot
+= Самоцвет: Перидот
+
+Jewel: Garnet
+= Самоцвет: Гранат
+
+Jewel: Onyx
+= Самоцвет: Оникс
+
+Jewel: Diamond
+= Самоцвет: Алмаз
+
+Challenge
+= Испытание
+
+Garden
+= Сад
+
+Karate rank
+= Ранг в карате
+
+Jewel
+= Самоцвет
+
+Eyes
+= Глаза
+
+Mouth
+= Рот
+
+Emote ball
+= Шарик эмоций
+
+Hat
+= Шляпа
+
+Medal
+= Медаль
+
+Ears
+= Уши
+
+Forehead
+= Лоб
+
+Horns
+= Рога
+
+Wings
+= Крылья
+
+Beginner
+= Новичок
+
+Aquamarine
+= Аквамарин
+
+Peridot
+= Перидот
+
+Garnet
+= Гранат
+
+Onyx
+= Оникс
+
+Drawing 1
+= Рисунок 1
+
+Drawing 2
+= Рисунок 2
+
+Drawing 3
+= Рисунок 3
+
+Drawing 4
+= Рисунок 4
+
+Drawing 5
+= Рисунок 5
+
+Song 1
+= Песня 1
+
+Song 2
+= Песня 2
+
+Song 3
+= Песня 3
+
+Song 4
+= Песня 4
+
+Song 5
+= Песня 5
+
+Bell
+= Колокольчик
+
+Castanets
+= Кастаньеты
+
+Cymbals
+= Тарелки
+
+Drum
+= Барабан
+
+Flute
+= Флейта
+
+Maracas
+= Маракасы
+
+Trumpet
+= Труба
+
+Tambourine
+= Бубен
+
+Shake dance
+= Танец с тряской
+
+Spin dance
+= Танец с вращением
+
+Step dance
+= Степ
+
+Go go dance
+= Гоу-гоу
+
+Shining Force III
+= Shining Force III
+
+All three scenarios. New equipment goes in an empty place or in the headquarters, and is put on in the game.
+= Все три сценария. Новое снаряжение попадает на свободное место или в штаб, а надевается уже в игре.
+
+Headquarters: weapons
+= Штаб: оружие
+
+Headquarters: accessories
+= Штаб: аксессуары
+
+Headquarters: items
+= Штаб: предметы
+
+Battle difficulty
+= Сложность боёв
+
+Highest HP
+= Макс. HP
+
+Highest MP
+= Макс. MP
+
+Level 1
+= Уровень 1
+
+Level 2
+= Уровень 2
+
+Level 3
+= Уровень 3
+
+Level 4
+= Уровень 4
+
+Shining the Holy Ark
+= Shining the Holy Ark
+
+Items someone wears can be changed once they are taken off in the game.
+= Надетые предметы можно изменить, когда они сняты в игре.
+
+Pixies
+= Пикси
+
+Melody
+= Мелоди
+
+Rodi
+= Роди
+
+Basso
+= Бассо
+
+Akane
+= Аканэ
+
+Doyle
+= Дойл
+
+Lisa
+= Лиза
+
+ActRaiser
+= ActRaiser
+
+An emulator's save file. Experience follows the level.
+= Файл сохранения эмулятора. Опыт следует за уровнем.
+
+Magic and items
+= Магия и предметы
+
+Areas
+= Области
+
+Golden Axe Warrior
+= Golden Axe Warrior
+
+An emulator's save file. A full heart or magic pot is eight eighths.
+= Файл сохранения эмулятора. Полное сердце или сосуд магии — это восемь восьмых.
+
+The emulator's save folder: Mednafen keeps <ROM name>.bkr (the console's memory) and .bcr (the cartridge) in sav\\, RetroArch in saves\\
+= Папка сохранений эмулятора: Mednafen хранит <ROM name>.bkr (память консоли) и .bcr (картридж) в sav\\, RetroArch — в saves\\
+
+<ROM name>.bkr or .bcr
+= <ROM name>.bkr or .bcr
+
+<game>.gci (progress and Chao garden are two files)
+= <game>.gci (прогресс и сад чао хранятся в двух файлах)
+
+A Controller Pak or an emulator's save file. A key counts as found once you hold it.
+= Controller Pak или файл сохранения эмулятора. Ключ считается найденным, как только он у вас есть.
+
+A new level sets the experience, not the stats. Equipment is put on in the game.
+= Новый уровень меняет опыт, но не характеристики. Снаряжение надевается в игре.
+
+Also sold as Crusader of Centy. The animals you add wait for you to pick them.
+= Также выходила под названием Crusader of Centy. Добавленных животных можно выбрать в игре.
+
+Arche
+= Арче
+
+Chaos Blade
+= Chaos Blade
+
+Chester
+= Честер
+
+Claus
+= Клаус
+
+Cress
+= Кресс
+
+Cress's mastery
+= Мастерство Кресса
+
+Demon Fang
+= Demon Fang
+
+Distortion Blade
+= Distortion Blade
+
+Every save on the Controller Pak is a slot. The bag holds 150 things.
+= Каждое сохранение на Controller Pak занимает свой слот. В сумку помещается 150 предметов.
+
+Game screen for all three scenarios: gold, difficulty, everyone's level, stats, items and spells, and the headquarters' weapons and items
+= Экран игры для всех трёх сценариев: золото, сложность, уровень, характеристики, предметы и заклинания каждого, оружие и предметы в штабе
+
+Game screen: Gald, everyone's level, HP, TP and stats, sword arts mastery, and how many of each item, food, weapon and piece of armor you hold
+= Экран игры: гальды, уровень, HP, TP и характеристики каждого, мастерство приёмов меча, количество всех предметов, еды, оружия и брони
+
+Game screen: HP, MP, agility, defense, the four elements and every healing item, wing and amulet in the bag
+= Экран игры: HP, MP, ловкость, защита, четыре стихии и все лечебные предметы, крылья и амулеты в сумке
+
+Game screen: character, zone, lives and continues of every slot, and the Chaos Emeralds of Sonic 3 on its own
+= Экран игры: персонаж, зона, жизни и продолжения каждого слота, а также Изумруды Хаоса отдельной Sonic 3
+
+Game screen: gold, everyone's level, experience, stats, items and spells, and the pixies found
+= Экран игры: золото, уровень, опыт, характеристики, предметы и заклинания каждого, найденные пикси
+
+Game screen: gold, red jewels, health, items, keys, subweapon, difficulty, endings and unlocks of every slot
+= Экран игры: золото, красные самоцветы, здоровье, предметы, ключи, дополнительное оружие, сложность, концовки и открытое в каждом слоте
+
+Game screen: health, Malins, abilities, animal friends and items of every slot
+= Экран игры: здоровье, малины, способности, друзья-животные и предметы каждого слота
+
+Game screen: horns, keys, life, magic, weapons, armor, items and crystals for all three slots
+= Экран игры: рога, ключи, жизнь, магия, оружие, броня, предметы и кристаллы всех трёх слотов
+
+Game screen: level, Mon, spirit, souls and every item, accessory and book of Kisuke and Momohime, and the difficulty, for all five slots
+= Экран игры: уровень, моны, дух, души и все предметы, украшения и книги Кисукэ и Момохимэ, а также сложность, для всех пяти слотов
+
+Game screen: level, lives, HP, SP, magic, items and the best scores
+= Экран игры: уровень, жизни, HP, SP, магия, предметы и лучшие результаты
+
+Game screen: level, rings, P Crystals, hunter rank, robot parts, fuselages, quests, songs and theater scenes
+= Экран игры: уровень, кольца, P-кристаллы, ранг охотника, детали робота, фюзеляжи, задания, песни и сцены кинотеатра
+
+Game screen: story progress, ranks, scores, times, upgrades, lives and rings, and the Chao garden with every Chao's type, stats, looks and lessons
+= Экран игры: прогресс сюжета, ранги, очки, время, улучшения, жизни и кольца, а также сад чао с типом, характеристиками, внешностью и уроками каждого чао
+
+Light Spear
+= Light Spear
+
+Lightning Tiger Blade
+= Lightning Tiger Blade
+
+Mint
+= Минт
+
+Most hits in a combo
+= Самая длинная серия ударов
+
+Rising Phoenix
+= Rising Phoenix
+
+Sonic 3
+= Sonic 3
+
+Sonic 3 & Knuckles
+= Sonic 3 & Knuckles
+
+Sonic 3 on its own and together with Sonic & Knuckles keep separate slots.
+= У Sonic 3 и у Sonic 3 вместе с Sonic & Knuckles отдельные слоты.
+
+Suzu
+= Судзу
+
+Swallow Dance
+= Swallow Dance
+
+Sword Rain: Alpha
+= Sword Rain: Alpha
+
+Tiger Blade
+= Tiger Blade
+
+Void Shift
+= Void Shift

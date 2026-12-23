@@ -42,6 +42,23 @@ pub const GAMES: &[(&str, &str)] = &[
     ("ysj", more::YOSHI),
     ("snap", more::SNAP),
     ("sr", more::RUSH),
+    ("sol", more::discs::SOLATOROBO),
+    ("mura", more::discs::MURAMASA),
+    ("sa2m", more::discs::SONIC),
+    ("sa2c", more::discs::SONIC),
+    ("sf1", more::quests::FORCE),
+    ("sf2", more::quests::FORCE),
+    ("sf3", more::quests::FORCE),
+    ("ark", more::quests::ARK),
+    ("act", more::quests::ACTRAISER),
+    ("gaw", more::quests::WARRIOR),
+    ("cve", more::voyages::CASTLEVANIA),
+    ("cvu", more::voyages::CASTLEVANIA),
+    ("cvj", more::voyages::CASTLEVANIA),
+    ("q64", more::voyages::QUEST),
+    ("s3k", more::voyages::SONIC),
+    ("soleil", more::voyages::SOLEIL),
+    ("top", more::voyages::PHANTASIA),
 ];
 pub const LINKS_AWAKENING: &str = "The Legend of Zelda: Link's Awakening save";
 pub const DKC: &str = "Donkey Kong Country save";
@@ -354,7 +371,7 @@ fn read_save(d: &[u8], outer: Option<(&[u8], super::fields::Wrap)>) -> Option<Tr
                 // So do the times and the drivers of Super Mario Kart.
                 ("smk", "Records") => ["Records", r.name, "Time"],
                 ("smk", "Drivers") => ["Records", r.name, "Driver"],
-                _ => [r.group, r.name, column.as_str()],
+                _ => more::discs::place(key, r.group, r.name, column).unwrap_or([r.group, r.name, column.as_str()]),
             };
             // The base is behind the file's start where a region's save begins earlier.
             let at = base.wrapping_add(r.at);
@@ -376,7 +393,7 @@ fn read_save(d: &[u8], outer: Option<(&[u8], super::fields::Wrap)>) -> Option<Tr
                 "c8" => Kind::Bcd8,
                 _ => Kind::U8,
             };
-            b.big_endian = r.kind.contains(['U', 'I', 'C']);
+            b.big_endian = r.kind.contains(['U', 'I', 'C']) && !more::discs::little(key, d);
             let Some(raw) = super::fields::read(d, at, kind, b.big_endian).and_then(|v| v.as_i64()) else { continue };
             match r.kind {
                 // Ten of these make a coin.
@@ -845,9 +862,12 @@ mod tests {
         for (i, (p, v)) in paths.iter().enumerate() {
             // A career with nobody beaten has no wins to change.
             skipped += usize::from(doc.kind_name == more::PUNCH && p.contains("/Wins/") && doc.range(p).is_none());
+            // Everything worn is only shown.
+            let shown = [more::quests::FORCE, more::quests::ARK, more::quests::ACTRAISER, more::voyages::SONIC, more::voyages::PHANTASIA].contains(&doc.kind_name.as_str()) && !doc.editable.contains_key(p);
+            skipped += usize::from(shown);
             let Some(new) = other(p, v) else { continue };
-            // The items of Phantasy Star share the room of one bag, and a career starts over with nobody beaten.
-            let shared = doc.kind_name == more::PHANTASY && p.contains("tems/") || doc.kind_name == more::PUNCH && p.contains("/Last opponent beaten/");
+            // The items of Phantasy Star share the room of one bag, a career starts over with nobody beaten, and a Chao with a color is no jewel.
+            let shared = doc.kind_name == more::PHANTASY && p.contains("tems/") || doc.kind_name == more::voyages::QUEST && p.starts_with("/Items/") || doc.kind_name == more::PUNCH && p.contains("/Last opponent beaten/") || p.starts_with("/Looks/") && p.ends_with("/Jewel");
             if !shared {
                 all.set(p, new.clone()).unwrap();
                 want.push((p, new.clone()));
@@ -876,6 +896,19 @@ mod tests {
             let d = sample(key);
             assert_eq!(game(&d).map(|g| g.1), Some(*kind), "{key}");
             edits(&d, key);
+        }
+    }
+
+    /// A row of a common kind is always there, whatever its value.
+    #[test]
+    fn no_row_goes_missing() {
+        for &(key, _) in GAMES {
+            let d = sample(key);
+            let doc = parse(&d).unwrap();
+            let shown: std::collections::HashSet<&str> = doc.view.as_object().unwrap().values().filter_map(|g| g.as_object()).flat_map(|g| g.iter().flat_map(|(row, cols)| std::iter::once(row.as_str()).chain(cols.as_object().into_iter().flatten().map(|c| c.0.as_str())))).collect();
+            let plain = |k: &str| ["u", "U", "i", "I", "b", "c", "C", "n", "shown"].iter().any(|p| k.strip_prefix(p).is_some_and(|n| !n.is_empty() && n.bytes().all(|b| b.is_ascii_digit() || b == b'.')));
+            let gone: Vec<&str> = tables().rows[key].iter().filter(|r| plain(r.kind) && !shown.contains(r.name)).map(|r| r.name).collect();
+            assert!(gone.is_empty(), "{key}: {gone:?}");
         }
     }
 

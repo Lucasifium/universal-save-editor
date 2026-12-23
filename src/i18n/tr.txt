@@ -55086,3 +55086,600 @@ Water Orb lit
 
 White Yoshi
 = Beyaz Yoshi
+
+Solatorobo: Red the Hunter
+= Solatorobo: Red the Hunter
+
+Library
+= Kütüphane
+
+Fuselages
+= Gövdeler
+
+Theater
+= Tiyatro
+
+P Crystals
+= P Kristalleri
+
+Quest Points
+= Görev Puanları
+
+Tune Points
+= Ayar Puanları
+
+Fishing Points
+= Balıkçılık Puanları
+
+Customize menu
+= Özelleştirme menüsü
+
+Change Type menu
+= Tip değiştirme menüsü
+
+Rings collected
+= Toplanan halkalar
+
+Ships harpooned
+= Zıpkınlanan gemiler
+
+Talks with people
+= İnsanlarla konuşmalar
+
+Muramasa: The Demon Blade
+= Muramasa: The Demon Blade
+
+A decrypted save.dat. Kisuke and Momohime each have a column for every slot in use. Experience follows the level.
+= Şifresi çözülmüş bir save.dat. Kisuke ve Momohime’nin kullanılan her yuva için birer sütunu var. Deneyim, seviyeyi izler.
+
+Slot 1: Kisuke
+= Yuva 1: Kisuke
+
+Slot 1: Momohime
+= Yuva 1: Momohime
+
+Slot 2: Kisuke
+= Yuva 2: Kisuke
+
+Slot 2: Momohime
+= Yuva 2: Momohime
+
+Slot 3: Kisuke
+= Yuva 3: Kisuke
+
+Slot 3: Momohime
+= Yuva 3: Momohime
+
+Slot 4: Kisuke
+= Yuva 4: Kisuke
+
+Slot 4: Momohime
+= Yuva 4: Momohime
+
+Slot 5: Kisuke
+= Yuva 5: Kisuke
+
+Slot 5: Momohime
+= Yuva 5: Momohime
+
+Sonic Adventure 2
+= Sonic Adventure 2
+
+Progress and the Chao garden are two files, and both open here. Times are in hundredths of a second: 6000 is one minute.
+= İlerleme ve Chao bahçesi iki ayrı dosyadır ve ikisi de burada açılır. Süreler saniyenin yüzde biri cinsindendir: 6000 bir dakikadır.
+
+Boss attack
+= Boss saldırısı
+
+Chao gardens
+= Chao bahçeleri
+
+Chao races and karate
+= Chao yarışları ve karate
+
+Kart racing
+= Kart yarışı
+
+Menu themes
+= Menü temaları
+
+Most rings
+= En çok halka
+
+Stat grades
+= Özellik dereceleri
+
+Animal parts
+= Hayvan parçaları
+
+Race medals
+= Yarış madalyaları
+
+Drawings
+= Çizimler
+
+Instruments
+= Enstrümanlar
+
+Dances
+= Danslar
+
+Total rings
+= Toplam halka
+
+Emblems
+= Amblemler
+
+Hero story
+= Kahraman hikâyesi
+
+Dark story
+= Karanlık hikâye
+
+Last story
+= Son hikâye
+
+2P battles won: Player 1
+= Kazanılan 2K savaşları: Oyuncu 1
+
+2P battles won: Player 2
+= Kazanılan 2K savaşları: Oyuncu 2
+
+Green Hill Zone
+= Green Hill Zone
+
+Hero story bosses
+= Kahraman hikâyesi bossları
+
+Dark story bosses
+= Karanlık hikâye bossları
+
+All bosses
+= Tüm bosslar
+
+Eggman
+= Eggman
+
+Rouge
+= Rouge
+
+Chao Race: visited
+= Chao Yarışı: ziyaret edildi
+
+Chao Race: Beginner
+= Chao Yarışı: Başlangıç
+
+Chao Race: Jewel
+= Chao Yarışı: Mücevher
+
+Chao Race: Challenge
+= Chao Yarışı: Meydan okuma
+
+Chao Race: Hero
+= Chao Yarışı: Kahraman
+
+Chao Race: Dark
+= Chao Yarışı: Karanlık
+
+Chao Karate: visited
+= Chao Karate: ziyaret edildi
+
+Chao Karate: Beginner
+= Chao Karate: Başlangıç
+
+Chao Karate: Standard
+= Chao Karate: Standart
+
+Chao Karate: Expert
+= Chao Karate: Uzman
+
+Chao Karate: Super
+= Chao Karate: Süper
+
+Omochao
+= Omochao
+
+Eggrobo
+= Eggrobo
+
+Beginner: cleared
+= Başlangıç: tamamlandı
+
+Beginner: best time
+= Başlangıç: en iyi süre
+
+Standard: cleared
+= Standart: tamamlandı
+
+Standard: best time
+= Standart: en iyi süre
+
+Expert: cleared
+= Uzman: tamamlandı
+
+Expert: best time
+= Uzman: en iyi süre
+
+Maria
+= Maria
+
+Secretary
+= Sekreter
+
+Chao Kindergarten
+= Chao Anaokulu
+
+Hero Garden
+= Kahraman Bahçesi
+
+Dark Garden
+= Karanlık Bahçesi
+
+Beginner Race
+= Başlangıç Yarışı
+
+Jewel Race
+= Mücevher Yarışı
+
+Challenge Race
+= Meydan okuma Yarışı
+
+Hero Race
+= Kahraman Yarışı
+
+Dark Race
+= Karanlık Yarışı
+
+Party Race
+= Parti Yarışı
+
+Beginner: Crab Pool
+= Başlangıç: Yengeç Havuzu
+
+Beginner: Stump Valley
+= Başlangıç: Kütük Vadisi
+
+Beginner: Mushroom Forest
+= Başlangıç: Mantar Ormanı
+
+Beginner: Block Canyon
+= Başlangıç: Blok Kanyonu
+
+Jewel: Aquamarine
+= Mücevher: Akuamarin
+
+Jewel: Topaz
+= Mücevher: Topaz
+
+Jewel: Peridot
+= Mücevher: Peridot
+
+Jewel: Garnet
+= Mücevher: Lal
+
+Jewel: Onyx
+= Mücevher: Oniks
+
+Jewel: Diamond
+= Mücevher: Elmas
+
+Challenge
+= Meydan okuma
+
+Garden
+= Bahçe
+
+Karate rank
+= Karate derecesi
+
+Jewel
+= Mücevher
+
+Eyes
+= Gözler
+
+Mouth
+= Ağız
+
+Emote ball
+= Duygu topu
+
+Hat
+= Şapka
+
+Medal
+= Madalya
+
+Ears
+= Kulaklar
+
+Forehead
+= Alın
+
+Horns
+= Boynuzlar
+
+Wings
+= Kanatlar
+
+Beginner
+= Başlangıç
+
+Aquamarine
+= Akuamarin
+
+Peridot
+= Peridot
+
+Garnet
+= Lal
+
+Onyx
+= Oniks
+
+Drawing 1
+= Çizim 1
+
+Drawing 2
+= Çizim 2
+
+Drawing 3
+= Çizim 3
+
+Drawing 4
+= Çizim 4
+
+Drawing 5
+= Çizim 5
+
+Song 1
+= Şarkı 1
+
+Song 2
+= Şarkı 2
+
+Song 3
+= Şarkı 3
+
+Song 4
+= Şarkı 4
+
+Song 5
+= Şarkı 5
+
+Bell
+= Zil
+
+Castanets
+= Kastanyet
+
+Cymbals
+= Ziller
+
+Drum
+= Davul
+
+Flute
+= Flüt
+
+Maracas
+= Marakas
+
+Trumpet
+= Trompet
+
+Tambourine
+= Tef
+
+Shake dance
+= Sallanma dansı
+
+Spin dance
+= Dönme dansı
+
+Step dance
+= Adım dansı
+
+Go go dance
+= Go go dansı
+
+Shining Force III
+= Shining Force III
+
+All three scenarios. New equipment goes in an empty place or in the headquarters, and is put on in the game.
+= Üç senaryonun tümü. Yeni ekipman boş bir yere ya da karargâha gider ve oyunda kuşanılır.
+
+Headquarters: weapons
+= Karargâh: silahlar
+
+Headquarters: accessories
+= Karargâh: aksesuarlar
+
+Headquarters: items
+= Karargâh: eşyalar
+
+Battle difficulty
+= Savaş zorluğu
+
+Highest HP
+= En yüksek HP
+
+Highest MP
+= En yüksek MP
+
+Level 1
+= Seviye 1
+
+Level 2
+= Seviye 2
+
+Level 3
+= Seviye 3
+
+Level 4
+= Seviye 4
+
+Shining the Holy Ark
+= Shining the Holy Ark
+
+Items someone wears can be changed once they are taken off in the game.
+= Kuşanılan eşyalar oyunda çıkarıldıktan sonra değiştirilebilir.
+
+Pixies
+= Periler
+
+Melody
+= Melody
+
+Rodi
+= Rodi
+
+Basso
+= Basso
+
+Akane
+= Akane
+
+Doyle
+= Doyle
+
+Lisa
+= Lisa
+
+ActRaiser
+= ActRaiser
+
+An emulator's save file. Experience follows the level.
+= Bir emülatörün kayıt dosyası. Deneyim, seviyeyi izler.
+
+Magic and items
+= Büyü ve eşyalar
+
+Areas
+= Bölgeler
+
+Golden Axe Warrior
+= Golden Axe Warrior
+
+An emulator's save file. A full heart or magic pot is eight eighths.
+= Bir emülatörün kayıt dosyası. Dolu bir kalp ya da büyü kabı sekiz sekizdir.
+
+The emulator's save folder: Mednafen keeps <ROM name>.bkr (the console's memory) and .bcr (the cartridge) in sav\\, RetroArch in saves\\
+= Emülatörün kayıt klasörü: Mednafen <ROM name>.bkr (konsolun belleği) ve .bcr (kartuş) dosyalarını sav\\ içinde, RetroArch saves\\ içinde tutar
+
+<ROM name>.bkr or .bcr
+= <ROM name>.bkr or .bcr
+
+<game>.gci (progress and Chao garden are two files)
+= <game>.gci (ilerleme ve Chao bahçesi iki ayrı dosyadır)
+
+A Controller Pak or an emulator's save file. A key counts as found once you hold it.
+= Bir Controller Pak ya da emülatörün kayıt dosyası. Bir anahtar sende olduğu anda bulunmuş sayılır.
+
+A new level sets the experience, not the stats. Equipment is put on in the game.
+= Yeni seviye deneyimi değiştirir, özellikleri değiştirmez. Ekipman oyunda kuşanılır.
+
+Also sold as Crusader of Centy. The animals you add wait for you to pick them.
+= Crusader of Centy adıyla da satıldı. Eklediğin hayvanlar onları seçmeni bekler.
+
+Arche
+= Arche
+
+Chaos Blade
+= Chaos Blade
+
+Chester
+= Chester
+
+Claus
+= Claus
+
+Cress
+= Cress
+
+Cress's mastery
+= Cress'in ustalığı
+
+Demon Fang
+= Demon Fang
+
+Distortion Blade
+= Distortion Blade
+
+Every save on the Controller Pak is a slot. The bag holds 150 things.
+= Controller Pak'teki her kayıt bir yuvadır. Çantaya 150 eşya sığar.
+
+Game screen for all three scenarios: gold, difficulty, everyone's level, stats, items and spells, and the headquarters' weapons and items
+= Üç senaryonun tümü için oyun ekranı: altın, zorluk, herkesin seviyesi, özellikleri, eşyaları ve büyüleri, karargâhtaki silahlar ve eşyalar
+
+Game screen: Gald, everyone's level, HP, TP and stats, sword arts mastery, and how many of each item, food, weapon and piece of armor you hold
+= Oyun ekranı: Gald, herkesin seviyesi, HP, TP ve özellikleri, kılıç sanatları ustalığı, her eşya, yiyecek, silah ve zırhın sayısı
+
+Game screen: HP, MP, agility, defense, the four elements and every healing item, wing and amulet in the bag
+= Oyun ekranı: HP, MP, çeviklik, savunma, dört element ve çantadaki tüm iyileştirme eşyaları, kanatlar ve muskalar
+
+Game screen: character, zone, lives and continues of every slot, and the Chaos Emeralds of Sonic 3 on its own
+= Oyun ekranı: her yuvanın karakteri, bölgesi, canları ve devam hakları, tek başına Sonic 3'ün Chaos Emerald'ları
+
+Game screen: gold, everyone's level, experience, stats, items and spells, and the pixies found
+= Oyun ekranı: altın, herkesin seviyesi, deneyimi, özellikleri, eşyaları ve büyüleri, bulunan periler
+
+Game screen: gold, red jewels, health, items, keys, subweapon, difficulty, endings and unlocks of every slot
+= Oyun ekranı: her yuvanın altını, kırmızı mücevherleri, sağlığı, eşyaları, anahtarları, ikincil silahı, zorluğu, sonları ve açılanları
+
+Game screen: health, Malins, abilities, animal friends and items of every slot
+= Oyun ekranı: her yuvanın sağlığı, Malins'i, yetenekleri, hayvan dostları ve eşyaları
+
+Game screen: horns, keys, life, magic, weapons, armor, items and crystals for all three slots
+= Oyun ekranı: üç yuvanın boynuzları, anahtarları, canı, büyüsü, silahları, zırhları, eşyaları ve kristalleri
+
+Game screen: level, Mon, spirit, souls and every item, accessory and book of Kisuke and Momohime, and the difficulty, for all five slots
+= Oyun ekranı: beş yuvanın tümü için Kisuke ve Momohime'nin seviyesi, monu, ruhu, canları ve tüm eşyaları, aksesuarları ve kitapları, ayrıca zorluk
+
+Game screen: level, lives, HP, SP, magic, items and the best scores
+= Oyun ekranı: seviye, canlar, HP, SP, büyü, eşyalar ve en iyi skorlar
+
+Game screen: level, rings, P Crystals, hunter rank, robot parts, fuselages, quests, songs and theater scenes
+= Oyun ekranı: seviye, halkalar, P Kristalleri, avcı rütbesi, robot parçaları, gövdeler, görevler, şarkılar ve sinema sahneleri
+
+Game screen: story progress, ranks, scores, times, upgrades, lives and rings, and the Chao garden with every Chao's type, stats, looks and lessons
+= Oyun ekranı: hikâye ilerlemesi, dereceler, skorlar, süreler, geliştirmeler, canlar ve halkalar, her Chao'nun türü, özellikleri, görünümü ve dersleriyle Chao bahçesi
+
+Light Spear
+= Light Spear
+
+Lightning Tiger Blade
+= Lightning Tiger Blade
+
+Mint
+= Mint
+
+Most hits in a combo
+= En uzun kombo
+
+Rising Phoenix
+= Rising Phoenix
+
+Sonic 3
+= Sonic 3
+
+Sonic 3 & Knuckles
+= Sonic 3 & Knuckles
+
+Sonic 3 on its own and together with Sonic & Knuckles keep separate slots.
+= Tek başına Sonic 3 ile Sonic & Knuckles takılı Sonic 3 ayrı yuvalar kullanır.
+
+Suzu
+= Suzu
+
+Swallow Dance
+= Swallow Dance
+
+Sword Rain: Alpha
+= Sword Rain: Alpha
+
+Tiger Blade
+= Tiger Blade
+
+Void Shift
+= Void Shift

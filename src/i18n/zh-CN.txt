@@ -55080,3 +55080,600 @@ Water Orb lit
 
 White Yoshi
 = 白色耀西
+
+Solatorobo: Red the Hunter
+= Solatorobo: Red the Hunter
+
+Library
+= 资料库
+
+Fuselages
+= 机身
+
+Theater
+= 剧场
+
+P Crystals
+= P 水晶
+
+Quest Points
+= 任务点数
+
+Tune Points
+= 调校点数
+
+Fishing Points
+= 钓鱼点数
+
+Customize menu
+= 自定义菜单
+
+Change Type menu
+= 切换类型菜单
+
+Rings collected
+= 收集的环
+
+Ships harpooned
+= 用鱼叉命中的船
+
+Talks with people
+= 与人交谈次数
+
+Muramasa: The Demon Blade
+= Muramasa: The Demon Blade
+
+A decrypted save.dat. Kisuke and Momohime each have a column for every slot in use. Experience follows the level.
+= 已解密的 save.dat。每个使用中的存档，鬼助和百姬各占一列。经验值随等级变化。
+
+Slot 1: Kisuke
+= 存档 1: 鬼助
+
+Slot 1: Momohime
+= 存档 1: 百姬
+
+Slot 2: Kisuke
+= 存档 2: 鬼助
+
+Slot 2: Momohime
+= 存档 2: 百姬
+
+Slot 3: Kisuke
+= 存档 3: 鬼助
+
+Slot 3: Momohime
+= 存档 3: 百姬
+
+Slot 4: Kisuke
+= 存档 4: 鬼助
+
+Slot 4: Momohime
+= 存档 4: 百姬
+
+Slot 5: Kisuke
+= 存档 5: 鬼助
+
+Slot 5: Momohime
+= 存档 5: 百姬
+
+Sonic Adventure 2
+= Sonic Adventure 2
+
+Progress and the Chao garden are two files, and both open here. Times are in hundredths of a second: 6000 is one minute.
+= 进度和 Chao 花园是两个文件，都可以在这里打开。时间以百分之一秒为单位：6000 是一分钟。
+
+Boss attack
+= Boss 挑战
+
+Chao gardens
+= Chao 花园
+
+Chao races and karate
+= Chao 赛跑与空手道
+
+Kart racing
+= 卡丁车赛
+
+Menu themes
+= 菜单主题
+
+Most rings
+= 最多金环
+
+Stat grades
+= 能力评级
+
+Animal parts
+= 动物部位
+
+Race medals
+= 赛跑奖牌
+
+Drawings
+= 涂鸦
+
+Instruments
+= 乐器
+
+Dances
+= 舞蹈
+
+Total rings
+= 金环总数
+
+Emblems
+= 徽章
+
+Hero story
+= 英雄篇
+
+Dark story
+= 黑暗篇
+
+Last story
+= 最终篇
+
+2P battles won: Player 1
+= 双人对战胜场: 玩家 1
+
+2P battles won: Player 2
+= 双人对战胜场: 玩家 2
+
+Green Hill Zone
+= Green Hill Zone
+
+Hero story bosses
+= 英雄篇 Boss
+
+Dark story bosses
+= 黑暗篇 Boss
+
+All bosses
+= 全部 Boss
+
+Eggman
+= 蛋头博士
+
+Rouge
+= 露姬
+
+Chao Race: visited
+= Chao 赛跑: 已到访
+
+Chao Race: Beginner
+= Chao 赛跑: 初级
+
+Chao Race: Jewel
+= Chao 赛跑: 宝石
+
+Chao Race: Challenge
+= Chao 赛跑: 挑战
+
+Chao Race: Hero
+= Chao 赛跑: 英雄
+
+Chao Race: Dark
+= Chao 赛跑: 黑暗
+
+Chao Karate: visited
+= Chao 空手道: 已到访
+
+Chao Karate: Beginner
+= Chao 空手道: 初级
+
+Chao Karate: Standard
+= Chao 空手道: 标准
+
+Chao Karate: Expert
+= Chao 空手道: 专家
+
+Chao Karate: Super
+= Chao 空手道: 超级
+
+Omochao
+= Omochao
+
+Eggrobo
+= Eggrobo
+
+Beginner: cleared
+= 初级: 已通关
+
+Beginner: best time
+= 初级: 最佳时间
+
+Standard: cleared
+= 标准: 已通关
+
+Standard: best time
+= 标准: 最佳时间
+
+Expert: cleared
+= 专家: 已通关
+
+Expert: best time
+= 专家: 最佳时间
+
+Maria
+= 玛丽亚
+
+Secretary
+= 秘书
+
+Chao Kindergarten
+= Chao 幼儿园
+
+Hero Garden
+= 英雄花园
+
+Dark Garden
+= 黑暗花园
+
+Beginner Race
+= 初级赛跑
+
+Jewel Race
+= 宝石赛跑
+
+Challenge Race
+= 挑战赛跑
+
+Hero Race
+= 英雄赛跑
+
+Dark Race
+= 黑暗赛跑
+
+Party Race
+= 派对赛跑
+
+Beginner: Crab Pool
+= 初级: 螃蟹池
+
+Beginner: Stump Valley
+= 初级: 树桩谷
+
+Beginner: Mushroom Forest
+= 初级: 蘑菇森林
+
+Beginner: Block Canyon
+= 初级: 方块峡谷
+
+Jewel: Aquamarine
+= 宝石: 海蓝宝石
+
+Jewel: Topaz
+= 宝石: 黄玉
+
+Jewel: Peridot
+= 宝石: 橄榄石
+
+Jewel: Garnet
+= 宝石: 石榴石
+
+Jewel: Onyx
+= 宝石: 黑玛瑙
+
+Jewel: Diamond
+= 宝石: 钻石
+
+Challenge
+= 挑战
+
+Garden
+= 花园
+
+Karate rank
+= 空手道段位
+
+Jewel
+= 宝石
+
+Eyes
+= 眼睛
+
+Mouth
+= 嘴巴
+
+Emote ball
+= 表情球
+
+Hat
+= 帽子
+
+Medal
+= 奖牌
+
+Ears
+= 耳朵
+
+Forehead
+= 额头
+
+Horns
+= 角
+
+Wings
+= 翅膀
+
+Beginner
+= 初级
+
+Aquamarine
+= 海蓝宝石
+
+Peridot
+= 橄榄石
+
+Garnet
+= 石榴石
+
+Onyx
+= 黑玛瑙
+
+Drawing 1
+= 涂鸦 1
+
+Drawing 2
+= 涂鸦 2
+
+Drawing 3
+= 涂鸦 3
+
+Drawing 4
+= 涂鸦 4
+
+Drawing 5
+= 涂鸦 5
+
+Song 1
+= 歌曲 1
+
+Song 2
+= 歌曲 2
+
+Song 3
+= 歌曲 3
+
+Song 4
+= 歌曲 4
+
+Song 5
+= 歌曲 5
+
+Bell
+= 铃铛
+
+Castanets
+= 响板
+
+Cymbals
+= 钹
+
+Drum
+= 鼓
+
+Flute
+= 长笛
+
+Maracas
+= 沙锤
+
+Trumpet
+= 小号
+
+Tambourine
+= 铃鼓
+
+Shake dance
+= 摇摆舞
+
+Spin dance
+= 旋转舞
+
+Step dance
+= 踏步舞
+
+Go go dance
+= 阿哥哥舞
+
+Shining Force III
+= Shining Force III
+
+All three scenarios. New equipment goes in an empty place or in the headquarters, and is put on in the game.
+= 支持全部三个剧本。新装备放入空位或本部，在游戏中穿戴。
+
+Headquarters: weapons
+= 本部: 武器
+
+Headquarters: accessories
+= 本部: 饰品
+
+Headquarters: items
+= 本部: 道具
+
+Battle difficulty
+= 战斗难度
+
+Highest HP
+= 最大 HP
+
+Highest MP
+= 最大 MP
+
+Level 1
+= 等级 1
+
+Level 2
+= 等级 2
+
+Level 3
+= 等级 3
+
+Level 4
+= 等级 4
+
+Shining the Holy Ark
+= Shining the Holy Ark
+
+Items someone wears can be changed once they are taken off in the game.
+= 穿戴中的物品在游戏中卸下后才能更改。
+
+Pixies
+= 妖精
+
+Melody
+= 梅洛蒂
+
+Rodi
+= 罗迪
+
+Basso
+= 巴索
+
+Akane
+= 茜
+
+Doyle
+= 道尔
+
+Lisa
+= 莉萨
+
+ActRaiser
+= ActRaiser
+
+An emulator's save file. Experience follows the level.
+= 模拟器的存档文件。经验值随等级变化。
+
+Magic and items
+= 魔法与道具
+
+Areas
+= 区域
+
+Golden Axe Warrior
+= Golden Axe Warrior
+
+An emulator's save file. A full heart or magic pot is eight eighths.
+= 模拟器的存档文件。一颗满的心或一个满的魔法壶为八个八分之一。
+
+The emulator's save folder: Mednafen keeps <ROM name>.bkr (the console's memory) and .bcr (the cartridge) in sav\\, RetroArch in saves\\
+= 模拟器的存档文件夹：Mednafen 将 <ROM name>.bkr（主机内存）和 .bcr（卡带）存放在 sav\\，RetroArch 存放在 saves\\
+
+<ROM name>.bkr or .bcr
+= <ROM name>.bkr or .bcr
+
+<game>.gci (progress and Chao garden are two files)
+= <game>.gci（进度和 Chao 花园是两个文件）
+
+A Controller Pak or an emulator's save file. A key counts as found once you hold it.
+= 控制器记忆包或模拟器的存档文件。持有钥匙后即视为已找到。
+
+A new level sets the experience, not the stats. Equipment is put on in the game.
+= 更改等级会改变经验值，但不会改变属性。装备请在游戏中穿戴。
+
+Also sold as Crusader of Centy. The animals you add wait for you to pick them.
+= 也以 Crusader of Centy 之名发售。添加的动物可在游戏中选择。
+
+Arche
+= Arche
+
+Chaos Blade
+= Chaos Blade
+
+Chester
+= Chester
+
+Claus
+= Claus
+
+Cress
+= Cress
+
+Cress's mastery
+= Cress 的熟练度
+
+Demon Fang
+= Demon Fang
+
+Distortion Blade
+= Distortion Blade
+
+Every save on the Controller Pak is a slot. The bag holds 150 things.
+= 控制器记忆包中的每个存档对应一个存档位。背包可容纳 150 件物品。
+
+Game screen for all three scenarios: gold, difficulty, everyone's level, stats, items and spells, and the headquarters' weapons and items
+= 适用于全部三个剧本的游戏界面：金币、难度、所有人的等级、属性、物品和魔法，以及总部的武器和物品
+
+Game screen: Gald, everyone's level, HP, TP and stats, sword arts mastery, and how many of each item, food, weapon and piece of armor you hold
+= 游戏界面：加德、所有人的等级、HP、TP 和属性、剑技熟练度，以及每种物品、食物、武器和防具的数量
+
+Game screen: HP, MP, agility, defense, the four elements and every healing item, wing and amulet in the bag
+= 游戏界面：HP、MP、敏捷、防御、四种元素，以及背包中的所有恢复物品、翅膀和护符
+
+Game screen: character, zone, lives and continues of every slot, and the Chaos Emeralds of Sonic 3 on its own
+= 游戏界面：每个存档位的角色、区域、生命和续关次数，以及单独 Sonic 3 的混沌翡翠
+
+Game screen: gold, everyone's level, experience, stats, items and spells, and the pixies found
+= 游戏界面：金币、所有人的等级、经验、属性、物品和魔法，以及找到的精灵
+
+Game screen: gold, red jewels, health, items, keys, subweapon, difficulty, endings and unlocks of every slot
+= 游戏界面：每个存档位的金币、红宝石、生命、物品、钥匙、副武器、难度、结局和解锁内容
+
+Game screen: health, Malins, abilities, animal friends and items of every slot
+= 游戏界面：每个存档位的生命、马林币、能力、动物伙伴和物品
+
+Game screen: horns, keys, life, magic, weapons, armor, items and crystals for all three slots
+= 游戏界面：三个存档位的号角、钥匙、生命、魔力、武器、防具、物品和水晶
+
+Game screen: level, Mon, spirit, souls and every item, accessory and book of Kisuke and Momohime, and the difficulty, for all five slots
+= 游戏界面：全部五个存档位的难度，以及鬼助和百姬的等级、文、灵力、魂和所有物品、饰品与书籍
+
+Game screen: level, lives, HP, SP, magic, items and the best scores
+= 游戏界面：等级、生命数、HP、SP、魔法、物品和最高分
+
+Game screen: level, rings, P Crystals, hunter rank, robot parts, fuselages, quests, songs and theater scenes
+= 游戏界面：等级、环、P 水晶、猎人等级、机器人部件、机身、任务、歌曲和剧场场景
+
+Game screen: story progress, ranks, scores, times, upgrades, lives and rings, and the Chao garden with every Chao's type, stats, looks and lessons
+= 游戏界面：剧情进度、评级、分数、时间、升级、生命和环，以及 Chao 花园中每只 Chao 的类型、属性、外观和课程
+
+Light Spear
+= Light Spear
+
+Lightning Tiger Blade
+= Lightning Tiger Blade
+
+Mint
+= Mint
+
+Most hits in a combo
+= 最高连击数
+
+Rising Phoenix
+= Rising Phoenix
+
+Sonic 3
+= Sonic 3
+
+Sonic 3 & Knuckles
+= Sonic 3 & Knuckles
+
+Sonic 3 on its own and together with Sonic & Knuckles keep separate slots.
+= 单独的 Sonic 3 与结合 Sonic & Knuckles 的版本使用不同的存档位。
+
+Suzu
+= Suzu
+
+Swallow Dance
+= Swallow Dance
+
+Sword Rain: Alpha
+= Sword Rain: Alpha
+
+Tiger Blade
+= Tiger Blade
+
+Void Shift
+= Void Shift

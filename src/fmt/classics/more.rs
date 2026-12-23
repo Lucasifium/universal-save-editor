@@ -5,6 +5,10 @@ use crate::fmt::fields::Wrap;
 use crate::fmt::n64data::swap32;
 use serde_json::Value;
 
+pub mod discs;
+pub mod quests;
+pub mod voyages;
+
 pub const FF1: &str = "Final Fantasy (NES) save";
 pub const KART: &str = "Super Mario Kart save";
 pub const PHANTASY: &str = "Phantasy Star save";
@@ -44,7 +48,7 @@ pub fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
             let copy = (0..10).filter(good).max_by_key(|i| (u32_at(d, i * 0x320 + 0x10), 10 - i));
             copy.map_or(vec![], |i| one(true, i * 0x320))
         }
-        _ => vec![],
+        _ => discs::slots(key, d),
     }
 }
 
@@ -56,13 +60,16 @@ pub fn inner(d: &[u8]) -> Option<(Vec<u8>, Wrap)> {
     let at = match d.len() {
         FLASH => 0,
         0x48800 => 0x28800,
-        _ => return None,
+        _ => return voyages::inner(d),
     };
     let flash = d.get(at..at + FLASH)?;
     if has(flash, 0x10, b"HAL_SNAP_V1") {
         return (at > 0).then(|| (flash.to_vec(), put_flash as Wrap));
     }
-    has(flash, 0x10, b"_LAH").then(|| (swap32(flash), put_flash as Wrap))
+    if has(flash, 0x10, b"_LAH") {
+        return Some((swap32(flash), put_flash as Wrap));
+    }
+    voyages::inner(d)
 }
 
 fn put_flash(outer: &[u8], new: &[u8]) -> Vec<u8> {
@@ -81,7 +88,7 @@ pub fn columns(key: &str, group: &str, d: &[u8], slots: &[(String, usize)]) -> O
         // How many have joined comes after the party.
         ("ps", "Party") => slots.iter().flat_map(|(s, at)| HEROES.iter().enumerate().take(usize::from(d[at + 0x5F0]) + 1).map(move |(i, h)| (format!("{s}: {h}"), at + i * 0x10))).collect(),
         ("snap", g) if g != "Challenge scores" && d[0x23] == 0x68 => vec![("Value".to_string(), 0usize.wrapping_sub(4))],
-        _ => return None,
+        _ => return discs::columns(key, group, d, slots),
     })
 }
 
@@ -160,7 +167,7 @@ pub fn value(b: &mut Builder, r: &Row, path: &[&str], at: usize, base: usize, d:
                 b.ranged(path, at, Kind::U32, r.lo, r.hi.max(score));
             }
         }
-        _ => return false,
+        _ => return discs::value(b, r, path, at, d),
     }
     true
 }
@@ -268,7 +275,7 @@ pub fn change(d: &mut [u8], kind: &str, at: usize, id: Option<usize>, value: &st
             }
             Ok(())
         }
-        _ => return None,
+        _ => return discs::change(d, kind, at, id, value),
     };
     Some(done)
 }
@@ -341,7 +348,7 @@ pub fn seal_of(key: &str) -> Option<Checksum> {
                 d.copy_within(copy + 0xC..copy + 0x320, copy + 0x32C);
             }
         },
-        _ => return None,
+        _ => return discs::seal_of(key),
     }))
 }
 
@@ -409,6 +416,9 @@ const PS_LEVELS: [[u16; 30]; 4] = [
 /// A small save of a game with one slot in use, for the tests of the parent module.
 #[cfg(test)]
 pub fn sample(key: &str) -> Vec<u8> {
+    if discs::seal_of(key).is_some() {
+        return discs::sample(key);
+    }
     let mut d = vec![0; 0x2000];
     match key {
         "ff1" => {

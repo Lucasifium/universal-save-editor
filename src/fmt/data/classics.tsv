@@ -5047,3 +5047,2599 @@ sr	Scores	Blaze: Zone 6: Huge Crisis, Boss	B8	0	u32	0	999999
 sr	Scores	Blaze: Zone 7: Dead Line, Act 1	BC	0	u32	0	999999	
 sr	Scores	Blaze: Zone 7: Dead Line, Act 2	C0	0	u32	0	999999	
 sr	Scores	Blaze: Zone 7: Dead Line, Boss	C4	0	u32	0	999999	
+=sol.quests	0:Not available	1:Available	4:Pending	12:Cleared
+=mura.blades	0:None	145:Kagura Muramasa	146:Shinmei	147:Yakumo	148:Hayate Muramasa	149:Kagero Muramasa	150:Nagasone Kotetsu	151:Natsusame Muramasa	152:Yunagi Muramasa	153:Edauchi Muramasa	154:Yoiyami Muramasa	155:Iganokami Kanemichi	156:Fumitsuki Muramasa	157:Hazuki Muramasa	158:Nagatsuki Muramasa	159:Magoroku Kanemoto	160:Kirisame Muramasa	161:Asaarashi Muramasa	162:Shigure Muramasa	163:Amagiri Muramasa	164:Kogarasumaru	165:Yogetsu Muramasa	166:Shimotsuki Muramasa	167:Gokugetsu Muramasa	168:Kumokiri	169:Hibashiri Muramasa	170:Ishizuki Muramasa	171:Kazanami Muramasa	172:Suiran Muramasa	173:Osafune Kanemitsu	174:Hisame Muramasa	175:Mizutachi Muramasa	176:Tanahashi Muramasa	177:Goro Masamune	178:Tasogare Muramasa	179:Reimei Muramasa	180:Gyoko Muramasa	181:Tsubamegaeshi Muramasa	182:Mumei Tamanoo	183:Iwatoshi Muramasa	184:Hiten Muramasa	185:Meikyo Muramasa	186:Sasanoyuki Muramasa	187:Shusui Muramasa	188:Nukehishaku Muramasa	189:Chizuru Muramasa	190:Hisui	191:Sazanami	192:Botan Muramasa	193:Ayame Muramasa	194:Hasebe Kunishige	195:Umitsubame Muramasa	196:Getsuei Muramasa	197:Hibari Muramasa	198:Tachigesa Muramasa	199:Kashagiri Hiromitsu	200:Mutsuki Muramasa	201:Kisaragi Muramasa	202:Kagetsu Muramasa	203:Izumokami Naganori	204:Tamatsubaki Muramasa	205:Yamabuki Muramasa	206:Kuchinawa Muramasa	207:Asazakura Muramasa	208:Ichimonji Norimune	209:Uzuki Muramasa	210:Satsuki Muramasa	211:Suigetsu Muramasa	212:Shishiou	213:Seika Muramasa	214:Maidori Muramasa	215:Midarekaze Muramasa	216:Tsukimigiri Muramasa	217:Onikiri	218:Shiden Muramasa	219:Hiei Muramasa	220:Chisuberi Muramasa	221:Mutsunokami Yoshiyuki	222:Suiren Muramasa	223:Muhyo Muramasa	224:Shiratsuyu Muramasa	225:Tsuyuharai Muramasa	226:Tsukiotoshi	227:Setsugekka Muramasa	228:Kasai Muramasa	229:Takinomizu Muramasa	230:Oka Muramasa	231:Chizakura Muramasa	232:Torinuke Muramasa	233:Tsukuyomi Muramasa	234:Mikazuki Munechika	235:Amatsu Muramasa	236:Onimaru Kunitsuna	237:Seiryu Muramasa	238:Byakko Muramasa	239:Jyuzumaru Tsunetsugu	240:Suzaku Muramasa	241:Kamikaze Muramasa	242:Genbu Muramasa	243:Ouryu Muramasa	244:Mugen Muramasa	245:Kagotsurube Muramasa	246:Otenta Mitsuyo	247:Okanehira	248:Kyoshu Muramasa	249:Suisei Muramasa	250:Dojigiri Yasutsuna	251:Tokiwatari Muramasa	252:Oboro Muramasa
+=mura.accessories	0:None	38:Ninja Gauntlet	39:Fox Spirit Gauntlet	40:Tengu Gauntlet	41:Utsusemi Gauntlet	42:Shura Gauntlet	43:Yata Gauntlet	44:Demon God Gauntlet	45:Dragon God Gauntlet	46:Ninja Belt	47:Fox Spirit Belt	48:Tengu Belt	49:Utsusemi Belt	50:Shura Belt	51:Yata Belt	52:Demon God Belt	53:Dragon God Belt	54:Tengu Mask	55:Shura Mask	56:Demon God Mask	57:Dragon God Mask	58:Hinezumi Dress	59:Suiko Scale	60:Oni Necklace	61:Dragon Necklace	62:Master's Handbook	259:Kusarikatabira	260:Wolfsbane Poison	261:Iwami Poison	262:Cypress Rosary	263:Cloisonne Rosary	264:Clove Oil	265:Swashbuckler's Sheath	266:Swordmaster's Sheath	267:Ise Charm	268:Izumo Charm	269:Yamato Miracle Drug	270:Toyama Miracle Drug	271:Hungry Devil Saucer	272:Chowhound Saucer	273:Lucky Mallet	274:Straw Stalk	275:Crystal Magatama	276:Jade Magatama	277:Ghoulish Seal	278:Shura Seal	279:Ninja Socks	280:Ninja Socks II	281:Clapper	282:A Pair of Clappers	283:Swordsmith Mallet	284:Merchant's Abacus	285:Imari Platter	286:Sacred Tree Tablet	287:Narukami Bracelet	288:Nio Bracelet
+=mura.difficulty	1:Muso	5:Shura	37:Shigurui
+=sa2.heroProgressions	0:Cutscene 01	1:Stage 01: City Escape	2:Boss: F-6t Big Foot	3:Cutscene 02	4:Stage 02: Wild Canyon	5:Cutscene 03	6:Boss: Dr. Eggman 1	7:Cutscene 04	8:Stage 03: Prison Lane	9:Cutscene 05	10:Stage 04: Metal Harbor	11:Boss: Shadow 1	12:Stage 05: Green Forest	13:Cutscene 06	14:Stage 06: Pumpkin Hill	15:Cutscene 07	16:Stage 07: Mission Street	17:Cutscene 08	18:Stage 08: Aquatic Mine	19:Cutscene 09	20:Stage 09: Route 101	21:Cutscene 10	22:Stage 10: Hidden Base	23:Stage 11: Pyramid Cave	24:Cutscene 11	25:Stage 12: Death Chamber	26:Boss: King Boom Boo	27:Cutscene 12	28:Boss: Egg Golem	29:Cutscene 13	30:Stage 13: Eternal Engine	31:Cutscene 14	32:Stage 14: Meteor Herd	33:Boss: Rouge	34:Cutscene 15	35:Stage 15: Crazy Gadget	36:Cutscene 16	37:Boss: Dr. Eggman 2	38:Cutscene 17	39:Stage 16: Final Rush	40:Cutscene 18	41:Boss: Shadow 2	42:Cutscene 19	45:Finished
+=sa2.darkProgressions	0:Cutscene 01	1:Stage 01: Iron Gate	2:Cutscene 02	3:Boss: B-3x Hot Shot	4:Cutscene 03	5:Stage 02: Dry Lagoon	6:Cutscene 04	7:Stage 03: Sand Ocean	8:Cutscene 05	9:Stage 04: Radical Highway	10:Cutscene 06	11:Stage 05: Egg Quarters	12:Cutscene 07	13:Stage 06: Lost Colony	14:Cutscene 08	15:Stage 07: Weapons Bed	16:Cutscene 09	17:Boss: Tails 1	18:Stage 08: Security Hall	19:Boss: R-1/A Flying Dog	20:Cutscene 10	21:Stage 09: White Jungle	22:Boss: Sonic 1	23:Cutscene 11	24:Cutscene 12	25:Stage 10: Route 280	26:Stage 11: Sky Rail	27:Cutscene 13	28:Boss: Egg Golem	29:Cutscene 14	30:Stage 12: Mad Space	31:Boss: Knuckles	32:Cutscene 15	33:Stage 13: Cosmic Wall	34:Cutscene 16	35:Boss: Tails 2	36:Cutscene 17	37:Stage 14: Final Chase	38:Cutscene 18	39:Boss: Sonic 2	40:Cutscene 19	43:Finished
+=sa2.lastProgressions	0:Cutscene 01	1:Final Stage: Cannon's Core	2:Cutscene 02	3:Boss: The Biolizard	4:Cutscene 03	5:Boss: The Finalhazard	6:Cutscene 04	7:Finished
+=sa2.ranks	0:None	1:E	2:D	3:C	4:B	5:A
+=sa2.beginner	255:None	0:Level 1	1:Level 2	2:Level 3
+=sa2.jewel	255:None	0:Level 1	1:Level 2	2:Level 3	3:Level 4	4:Level 5
+=sa2.challenge	255:None	0:Challenge 1	1:Challenge 2	2:Challenge 3	3:Challenge 4	4:Challenge 5	5:Challenge 6	6:Challenge 7	7:Challenge 8	8:Challenge 9	9:Challenge 10	10:Challenge 11	11:Challenge 12
+=sa2.hero	255:None	0:Race 1	1:Race 2	2:Race 3	3:Race 4
+=sa2.grades	0:E	1:D	2:C	3:B	4:A	5:S
+=sa2.chaoTypes	1:Egg	2:Child	5:Neutral (Normal)	6:Hero (Normal)	7:Dark (Normal)	8:Neutral (Swim)	9:Hero (Swim)	10:Dark (Swim)	11:Neutral (Fly)	12:Hero (Fly)	13:Dark (Fly)	14:Neutral (Run)	15:Hero (Run)	16:Dark (Run)	17:Neutral (Power)	18:Hero (Power)	19:Dark (Power)	20:Neutral (Chaos)	21:Hero (Chaos)	22:Dark (Chaos)	23:Tails	24:Knuckles	25:Amy
+=sa2.chaoGardens	1:Chao Garden	2:Hero Garden	3:Dark Garden
+=sa2.chaoKarateRanks	0:None	1:10 Kyu	2:9 Kyu	3:8 Kyu	4:7 Kyu	5:6 Kyu	6:5 Kyu	7:4 Kyu	8:3 Kyu	9:2 Kyu	10:1 Kyu	11:1 Degree	12:2 Degree	13:3 Degree	14:4 Degree	15:5 Degree	16:6 Degree	17:7 Degree	18:8 Degree	19:9 Degree	20:Grand Master
+=sa2.chaoColors	0:Normal	1:Yellow	2:White	3:Brown	4:Sky Blue	5:Pink	6:Blue	7:Grey	8:Green	9:Red	10:Lime Green	11:Purple	12:Orange	13:Black
+=sa2.chaoTextures	0:Normal	1:Gold	2:Silver	3:Ruby	4:Sapphire	5:Emerald	6:Amethyst	7:Aquamarine	8:Garnet	9:Onyx	10:Peridot	11:Topaz	12:Pearl	13:Misc. 1	14:Misc. 2	15:Misc. 3
+=sa2.chaoEyes	0:Normal	1:Annoyed	2:Closed	3:Sleepy 1	4:Happy	5:Tiny pupils	6:Dizzy	7:Sleepy 2	8:Tiny pupils 2	9:Half closed	10:Angry	11:Green	12:Blue	13:Yellow
+=sa2.chaoMouths	0:None	1:Smile teeth	2:Surprised	3:V shape	4:Upside-down V	5:Open smile	6:Open sad	8:Dizzy	9:Sad teeth	11:Wide open sad
+=sa2.chaoEmoteBall	0:Normal	1:Flaming ball	2:None
+=sa2.chaoHats	0:None	1:Pumpkin	2:Skull	3:Apple	4:Bucket	5:Empty can	6:Cardboard box	7:Flower pot	8:Paper bag	9:Pan	10:Stump	11:Watermelon	12:Wool hat (red)	13:Wool hat (blue)	14:Wool hat (grey)	15:Pacifier	16:Egg shell	17:Yellow egg shell	18:White egg shell	19:Brown egg shell	20:Sky blue egg shell	21:Pink egg shell	22:Blue egg shell	23:Grey egg shell	24:Green egg shell	25:Red egg shell	26:Lime green egg shell	27:Purple egg shell	28:Orange egg shell	29:Black egg shell	30:Egg shell (yellow)	31:Egg shell (white)	32:Egg shell (brown)	33:Egg shell (sky blue)	34:Egg shell (pink)	35:Egg shell (blue)	36:Egg shell (grey)	37:Egg shell (green)	38:Egg shell (red)	39:Egg shell (lime green)	40:Egg shell (purple)	41:Egg shell (orange)	42:Egg shell (black)	43:Shiny egg shell	44:Shiny yellow egg shell	45:Shiny white egg shell	46:Shiny brown egg shell	47:Shiny sky blue egg shell	48:Shiny pink egg shell	49:Shiny blue egg shell	50:Shiny grey egg shell	51:Shiny green egg shell	52:Shiny red egg shell	53:Shiny lime green egg shell	54:Shiny purple egg shell	55:Shiny orange egg shell	56:Shiny black egg shell	57:Egg shell (shiny yellow)	58:Egg shell (shiny white)	59:Egg shell (shiny brown)	60:Egg shell (shiny sky blue)	61:Egg shell (shiny pink)	62:Egg shell (shiny blue)	63:Egg shell (shiny grey)	64:Egg shell (shiny green)	65:Egg shell (shiny red)	66:Egg shell (shiny lime green)	67:Egg shell (shiny purple)	68:Egg shell (shiny orange)	69:Egg shell (shiny black)	70:Egg shell (jewel gold)	71:Egg shell (jewel silver)	72:Egg shell (jewel ruby)	73:Egg shell (jewel sapphire)	74:Egg shell (jewel emerald)	75:Egg shell (jewel amethyst)	76:Egg shell (jewel aquamarine)	77:Egg shell (jewel garnet)	78:Egg shell (jewel onyx)	79:Egg shell (jewel peridot)	80:Egg shell (jewel topaz)	81:Egg shell (jewel pearl)	82:Egg shell (jewel misc. 1)	83:Egg shell (jewel misc. 2)	84:Egg shell (jewel misc. 3)
+=sa2.chaoMedals	0:None	1:Aquamarine	2:Topaz	3:Peridot	4:Garnet	5:Onyx	6:Diamond	7:Beginner	8:Challenge	9:Hero	10:Dark	11:Pearl	12:Amethyst	13:Emerald	14:Ruby	15:Sapphire
+=sa2.chaoAnimalArms	255:None	0:Penguin	1:Seal	2:Otter	3:Rabbit	4:Cheetah	5:Boar	6:Bear	7:Tiger	8:Gorilla	12:Skunk	13:Sheep	14:Raccoon	18:Dragon	19:Unicorn
+=sa2.chaoAnimalEars	255:None	2:Otter	3:Rabbit	4:Cheetah	5:Boar	6:Bear	7:Tiger	8:Gorilla	11:Condor	13:Sheep	14:Raccoon	18:Dragon	19:Unicorn
+=sa2.chaoAnimalCentralHorns	255:None	0:Penguin	8:Gorilla	9:Peacock	10:Parrot	12:Skunk	19:Unicorn	20:Phoenix
+=sa2.chaoAnimalHorns	255:None	13:Sheep	18:Dragon
+=sa2.chaoAnimalLegs	255:None	0:Penguin	2:Otter	3:Rabbit	4:Cheetah	5:Boar	6:Bear	7:Tiger	8:Gorilla	9:Peacock	10:Parrot	11:Condor	12:Skunk	13:Sheep	14:Raccoon	18:Dragon	19:Unicorn	20:Phoenix
+=sa2.chaoAnimalTails	255:None	1:Seal	2:Otter	3:Rabbit	4:Cheetah	5:Boar	7:Tiger	9:Peacock	10:Parrot	11:Condor	12:Skunk	13:Sheep	18:Dragon	19:Unicorn	20:Phoenix
+=sa2.chaoAnimalWings	255:None	9:Peacock	10:Parrot	11:Condor	18:Dragon	20:Phoenix
+sol	Status	Level	72	0	copy30	1	20	
+sol	Status	Experience	74	0	u32	0	99999	
+sol	Status	Rings	78	0	copy40	0	99999	
+sol	Status	P Crystals	7C	0	u16	0	9999	
+sol	Status	Hunter Rank	63E	0	u16	0	10	
+sol	Status	Quest Points	640	0	u16	0	10	
+sol	Status	Tune Points	66C	0	u32	0	99999	
+sol	Status	Fishing Points	670	0	u32	0	99999	
+sol	Unlocks	Customize menu	5D1	0	b0	0	1	
+sol	Unlocks	Change Type menu	5D1	0	b1	0	1	
+sol	Fuselages	Type S	62B	0	b0	0	1	
+sol	Fuselages	Type R	62B	0	b1	0	1	
+sol	Fuselages	Type G	62B	0	b2	0	1	
+sol	Fuselages	Type C	62B	0	b3	0	1	
+sol	Fuselages	Type SX	62B	0	b4	0	1	
+sol	Fuselages	Type RX	62B	0	b5	0	1	
+sol	Fuselages	Type GX	62B	0	b6	0	1	
+sol	Fuselages	Type CX	62B	0	b7	0	1	
+sol	Fuselages	Type Omega	62C	0	b0	0	1	
+sol	Parts	Attack + 1	82	0	part	0	100	
+sol	Parts	Attack + 3	83	0	part	0	100	
+sol	Parts	Attack + 5	84	0	part	0	100	
+sol	Parts	Attack + 7	85	0	part	0	100	
+sol	Parts	Attack + 10	86	0	part	0	100	
+sol	Parts	Attack + 12A	87	0	part	0	100	
+sol	Parts	Attack + 12B	88	0	part	0	100	
+sol	Parts	Attack + 14A	89	0	part	0	100	
+sol	Parts	Attack + 14B	8A	0	part	0	100	
+sol	Parts	Attack + 16A	8B	0	part	0	100	
+sol	Parts	Attack + 16B	8C	0	part	0	100	
+sol	Parts	Attack + 18A	8D	0	part	0	100	
+sol	Parts	Attack + 18B	8E	0	part	0	100	
+sol	Parts	Rare Attack 1	8F	0	part	0	100	
+sol	Parts	Rare Attack 2	90	0	part	0	100	
+sol	Parts	Rare Attack 3	91	0	part	0	100	
+sol	Parts	Rare Attack 4	92	0	part	0	100	
+sol	Parts	Rare Attack 5	93	0	part	0	100	
+sol	Parts	Rare Attack 6	94	0	part	0	100	
+sol	Parts	Defense + 1	95	0	part	0	100	
+sol	Parts	Defense + 3	96	0	part	0	100	
+sol	Parts	Defense + 5	97	0	part	0	100	
+sol	Parts	Defense + 7	98	0	part	0	100	
+sol	Parts	Defense + 10	99	0	part	0	100	
+sol	Parts	Defense + 12A	9A	0	part	0	100	
+sol	Parts	Defense + 12B	9B	0	part	0	100	
+sol	Parts	Defense + 14A	9C	0	part	0	100	
+sol	Parts	Defense + 14B	9D	0	part	0	100	
+sol	Parts	Defense + 16A	9E	0	part	0	100	
+sol	Parts	Defense + 16B	9F	0	part	0	100	
+sol	Parts	Defense + 18A	A0	0	part	0	100	
+sol	Parts	Defense + 18B	A1	0	part	0	100	
+sol	Parts	Rare Defense 1	A2	0	part	0	100	
+sol	Parts	Rare Defense 2	A3	0	part	0	100	
+sol	Parts	Rare Defense 3	A4	0	part	0	100	
+sol	Parts	Rare Defense 4	A5	0	part	0	100	
+sol	Parts	Rare Defense 5	A6	0	part	0	100	
+sol	Parts	Rare Defense 6	A7	0	part	0	100	
+sol	Parts	Hydraulics + 1	A8	0	part	0	100	
+sol	Parts	Hydraulics + 3	A9	0	part	0	100	
+sol	Parts	Hydraulics + 5	AA	0	part	0	100	
+sol	Parts	Hydraulics + 7	AB	0	part	0	100	
+sol	Parts	Hydraulics + 10	AC	0	part	0	100	
+sol	Parts	Hydraulics + 12A	AD	0	part	0	100	
+sol	Parts	Hydraulics + 12B	AE	0	part	0	100	
+sol	Parts	Hydraulics + 14A	AF	0	part	0	100	
+sol	Parts	Hydraulics + 14B	B0	0	part	0	100	
+sol	Parts	Hydraulics + 16A	B1	0	part	0	100	
+sol	Parts	Hydraulics + 16B	B2	0	part	0	100	
+sol	Parts	Hydraulics + 18A	B3	0	part	0	100	
+sol	Parts	Hydraulics + 18B	B4	0	part	0	100	
+sol	Parts	Rare Hydraulics 1	B5	0	part	0	100	
+sol	Parts	Rare Hydraulics 2	B6	0	part	0	100	
+sol	Parts	Rare Hydraulics 3	B7	0	part	0	100	
+sol	Parts	Rare Hydraulics 4	B8	0	part	0	100	
+sol	Parts	Rare Hydraulics 5	B9	0	part	0	100	
+sol	Parts	Rare Hydraulics 6	BA	0	part	0	100	
+sol	Parts	Mobility + 1	BB	0	part	0	100	
+sol	Parts	Mobility + 3	BC	0	part	0	100	
+sol	Parts	Mobility + 5	BD	0	part	0	100	
+sol	Parts	Mobility + 7	BE	0	part	0	100	
+sol	Parts	Mobility + 10	BF	0	part	0	100	
+sol	Parts	Mobility + 12A	C0	0	part	0	100	
+sol	Parts	Mobility + 12B	C1	0	part	0	100	
+sol	Parts	Mobility + 14A	C2	0	part	0	100	
+sol	Parts	Mobility + 14B	C3	0	part	0	100	
+sol	Parts	Mobility + 16A	C4	0	part	0	100	
+sol	Parts	Mobility + 16B	C5	0	part	0	100	
+sol	Parts	Mobility + 18A	C6	0	part	0	100	
+sol	Parts	Mobility + 18B	C7	0	part	0	100	
+sol	Parts	Rare Mobility 1	C8	0	part	0	100	
+sol	Parts	Rare Mobility 2	C9	0	part	0	100	
+sol	Parts	Rare Mobility 3	CA	0	part	0	100	
+sol	Parts	Rare Mobility 4	CB	0	part	0	100	
+sol	Parts	Rare Mobility 5	CC	0	part	0	100	
+sol	Parts	Rare Mobility 6	CD	0	part	0	100	
+sol	Parts	Revive C	CE	0	part	0	100	
+sol	Parts	Revive B	CF	0	part	0	100	
+sol	Parts	Revive A	D0	0	part	0	100	
+sol	Songs	1. Verdant Vizsla	5EB	0	b0	0	1	
+sol	Songs	2. Beyond Darkness	5EB	0	b3	0	1	
+sol	Songs	3. Decisive Battle	5EB	0	b6	0	1	
+sol	Songs	4. Little Tail March	5EC	0	b1	0	1	
+sol	Songs	5. Cutting The Sky	5EC	0	b4	0	1	
+sol	Songs	6. Air In Airedale	5EC	0	b7	0	1	
+sol	Songs	7. The Hindenburg	5ED	0	b2	0	1	
+sol	Songs	8. Spinon Watertown	5ED	0	b5	0	1	
+sol	Songs	9. Shetland Mine	5EE	0	b0	0	1	
+sol	Songs	10. Sealyham Sky Sea	5EE	0	b3	0	1	
+sol	Songs	11. Mau -The Bower-	5EE	0	b6	0	1	
+sol	Songs	12. By My Tail!	5EF	0	b1	0	1	
+sol	Songs	13. Overture	5EF	0	b4	0	1	
+sol	Songs	14. Brief Respite	5EF	0	b7	0	1	
+sol	Songs	15. Another Morning	5F0	0	b2	0	1	
+sol	Songs	16. Comic Sylings	5F0	0	b5	0	1	
+sol	Songs	17. Spiral Nightmare	5F1	0	b0	0	1	
+sol	Songs	18. Bad Omen	5F1	0	b3	0	1	
+sol	Songs	19. Hopeless Wounds	5F1	0	b6	0	1	
+sol	Songs	20. The Master	5F2	0	b1	0	1	
+sol	Songs	21. 100 Glitterings	5F2	0	b4	0	1	
+sol	Songs	22. Soulless Enemy	5F2	0	b7	0	1	
+sol	Songs	23. Next Story	5F3	0	b2	0	1	
+sol	Songs	24. Roll'n Roll'n	5F3	0	b5	0	1	
+sol	Songs	25. The Royal Envy	5F4	0	b0	0	1	
+sol	Songs	26. Pride In Blood	5F4	0	b3	0	1	
+sol	Songs	27. Limits Of Greed	5F4	0	b6	0	1	
+sol	Songs	28. To True Return	5F5	0	b1	0	1	
+sol	Songs	29. DNA	5F5	0	b4	0	1	
+sol	Songs	30. Slums Of Basset	5F5	0	b7	0	1	
+sol	Songs	31. Gold Golden Roar	5F6	0	b2	0	1	
+sol	Songs	32. Pulse Of Lares	5F6	0	b5	0	1	
+sol	Songs	33. Big City Pharaoh	5F7	0	b0	0	1	
+sol	Songs	34. Holy Samoyede	5F7	0	b3	0	1	
+sol	Songs	35. Battle Of Fate	5F7	0	b6	0	1	
+sol	Songs	36. Eat Or Be Eaten	5F8	0	b1	0	1	
+sol	Songs	37. Impossible!	5F8	0	b4	0	1	
+sol	Songs	38. Good Preparation	5F8	0	b7	0	1	
+sol	Songs	39. I Win!	5F9	0	b2	0	1	
+sol	Songs	40. My Distant Blade	5F9	0	b5	0	1	
+sol	Songs	41. Our Hero Appears	5FA	0	b0	0	1	
+sol	Songs	42. Opéra Triangle	5FA	0	b3	0	1	
+sol	Songs	43. Tears Of Courage	5FA	0	b6	0	1	
+sol	Songs	44. Terror Awakes	5FB	0	b1	0	1	
+sol	Songs	45. Drop Of Light	5FB	0	b4	0	1	
+sol	Songs	46. See Tomorrow	5FB	0	b7	0	1	
+sol	Songs	47. Unknown	5FC	0	b2	0	1	
+sol	Songs	48. Try Again!	5FC	0	b5	0	1	
+sol	Songs	49. Ancient Earth	5FD	0	b0	0	1	
+sol	Songs	50. The Futzu Tower	5FD	0	b3	0	1	
+sol	Songs	51. Tartaros	5FD	0	b6	0	1	
+sol	Songs	52. Song Of Sky Sea	5FE	0	b1	0	1	
+sol	Songs	53. King Of The Sky	5FE	0	b4	0	1	
+sol	Songs	54. Yurlungur	5FE	0	b7	0	1	
+sol	Songs	55. Order	5FF	0	b2	0	1	
+sol	Songs	56. Overdrive	5FF	0	b5	0	1	
+sol	Songs	57. A Flower For You	600	0	b0	0	1	
+sol	Songs	58. Depend On Me	600	0	b3	0	1	
+sol	Songs	59. Name Of Light	600	0	b6	0	1	
+sol	Songs	60. Pulse of Memory	601	0	b1	0	1	
+sol	Songs	61. Showdown	601	0	b4	0	1	
+sol	Songs	62. Skies of Davren	601	0	b7	0	1	
+sol	Songs	63. Titano-Machina	602	0	b2	0	1	
+sol	Songs	64. Blue Sky Extreme	602	0	b5	0	1	
+sol	Songs	65. Cloud Puncher	603	0	b0	0	1	
+sol	Songs	66. Evening Scrap	603	0	b3	0	1	
+sol	Songs	67. Thunder Explosion	603	0	b6	0	1	
+sol	Songs	68. Full Moon Extend	604	0	b1	0	1	
+sol	Songs	69. Mind in Chains	604	0	b4	0	1	
+sol	Songs	70. City in Tragedy	604	0	b7	0	1	
+sol	Songs	71. Re-CODA(instrumental)	605	0	b2	0	1	
+sol	Songs	72. A New Foe	605	0	b5	0	1	
+sol	Songs	73. Sleeping Gently	606	0	b0	0	1	
+sol	Songs	74. Shooting Star ☆	606	0	b3	0	1	
+sol	Songs	75. Backwards March!	606	0	b6	0	1	
+sol	Songs	76. Go! Air Robo GP!	607	0	b1	0	1	
+sol	Songs	77. Three Sisters	607	0	b4	0	1	
+sol	Songs	78. Cute Policeman	607	0	b7	0	1	
+sol	Songs	79. Re-CODA	608	0	b2	0	1	
+sol	Songs	80. To the Blue Sky	608	0	b5	0	1	
+sol	Songs bought	1. Verdant Vizsla	5EB	0	b1	0	1	
+sol	Songs bought	2. Beyond Darkness	5EB	0	b4	0	1	
+sol	Songs bought	3. Decisive Battle	5EB	0	b7	0	1	
+sol	Songs bought	4. Little Tail March	5EC	0	b2	0	1	
+sol	Songs bought	5. Cutting The Sky	5EC	0	b5	0	1	
+sol	Songs bought	6. Air In Airedale	5ED	0	b0	0	1	
+sol	Songs bought	7. The Hindenburg	5ED	0	b3	0	1	
+sol	Songs bought	8. Spinon Watertown	5ED	0	b6	0	1	
+sol	Songs bought	9. Shetland Mine	5EE	0	b1	0	1	
+sol	Songs bought	10. Sealyham Sky Sea	5EE	0	b4	0	1	
+sol	Songs bought	11. Mau -The Bower-	5EE	0	b7	0	1	
+sol	Songs bought	12. By My Tail!	5EF	0	b2	0	1	
+sol	Songs bought	13. Overture	5EF	0	b5	0	1	
+sol	Songs bought	14. Brief Respite	5F0	0	b0	0	1	
+sol	Songs bought	15. Another Morning	5F0	0	b3	0	1	
+sol	Songs bought	16. Comic Sylings	5F0	0	b6	0	1	
+sol	Songs bought	17. Spiral Nightmare	5F1	0	b1	0	1	
+sol	Songs bought	18. Bad Omen	5F1	0	b4	0	1	
+sol	Songs bought	19. Hopeless Wounds	5F1	0	b7	0	1	
+sol	Songs bought	20. The Master	5F2	0	b2	0	1	
+sol	Songs bought	21. 100 Glitterings	5F2	0	b5	0	1	
+sol	Songs bought	22. Soulless Enemy	5F3	0	b0	0	1	
+sol	Songs bought	23. Next Story	5F3	0	b3	0	1	
+sol	Songs bought	24. Roll'n Roll'n	5F3	0	b6	0	1	
+sol	Songs bought	25. The Royal Envy	5F4	0	b1	0	1	
+sol	Songs bought	26. Pride In Blood	5F4	0	b4	0	1	
+sol	Songs bought	27. Limits Of Greed	5F4	0	b7	0	1	
+sol	Songs bought	28. To True Return	5F5	0	b2	0	1	
+sol	Songs bought	29. DNA	5F5	0	b5	0	1	
+sol	Songs bought	30. Slums Of Basset	5F6	0	b0	0	1	
+sol	Songs bought	31. Gold Golden Roar	5F6	0	b3	0	1	
+sol	Songs bought	32. Pulse Of Lares	5F6	0	b6	0	1	
+sol	Songs bought	33. Big City Pharaoh	5F7	0	b1	0	1	
+sol	Songs bought	34. Holy Samoyede	5F7	0	b4	0	1	
+sol	Songs bought	35. Battle Of Fate	5F7	0	b7	0	1	
+sol	Songs bought	36. Eat Or Be Eaten	5F8	0	b2	0	1	
+sol	Songs bought	37. Impossible!	5F8	0	b5	0	1	
+sol	Songs bought	38. Good Preparation	5F9	0	b0	0	1	
+sol	Songs bought	39. I Win!	5F9	0	b3	0	1	
+sol	Songs bought	40. My Distant Blade	5F9	0	b6	0	1	
+sol	Songs bought	41. Our Hero Appears	5FA	0	b1	0	1	
+sol	Songs bought	42. Opéra Triangle	5FA	0	b4	0	1	
+sol	Songs bought	43. Tears Of Courage	5FA	0	b7	0	1	
+sol	Songs bought	44. Terror Awakes	5FB	0	b2	0	1	
+sol	Songs bought	45. Drop Of Light	5FB	0	b5	0	1	
+sol	Songs bought	46. See Tomorrow	5FC	0	b0	0	1	
+sol	Songs bought	47. Unknown	5FC	0	b3	0	1	
+sol	Songs bought	48. Try Again!	5FC	0	b6	0	1	
+sol	Songs bought	49. Ancient Earth	5FD	0	b1	0	1	
+sol	Songs bought	50. The Futzu Tower	5FD	0	b4	0	1	
+sol	Songs bought	51. Tartaros	5FD	0	b7	0	1	
+sol	Songs bought	52. Song Of Sky Sea	5FE	0	b2	0	1	
+sol	Songs bought	53. King Of The Sky	5FE	0	b5	0	1	
+sol	Songs bought	54. Yurlungur	5FF	0	b0	0	1	
+sol	Songs bought	55. Order	5FF	0	b3	0	1	
+sol	Songs bought	56. Overdrive	5FF	0	b6	0	1	
+sol	Songs bought	57. A Flower For You	600	0	b1	0	1	
+sol	Songs bought	58. Depend On Me	600	0	b4	0	1	
+sol	Songs bought	59. Name Of Light	600	0	b7	0	1	
+sol	Songs bought	60. Pulse of Memory	601	0	b2	0	1	
+sol	Songs bought	61. Showdown	601	0	b5	0	1	
+sol	Songs bought	62. Skies of Davren	602	0	b0	0	1	
+sol	Songs bought	63. Titano-Machina	602	0	b3	0	1	
+sol	Songs bought	64. Blue Sky Extreme	602	0	b6	0	1	
+sol	Songs bought	65. Cloud Puncher	603	0	b1	0	1	
+sol	Songs bought	66. Evening Scrap	603	0	b4	0	1	
+sol	Songs bought	67. Thunder Explosion	603	0	b7	0	1	
+sol	Songs bought	68. Full Moon Extend	604	0	b2	0	1	
+sol	Songs bought	69. Mind in Chains	604	0	b5	0	1	
+sol	Songs bought	70. City in Tragedy	605	0	b0	0	1	
+sol	Songs bought	71. Re-CODA(instrumental)	605	0	b3	0	1	
+sol	Songs bought	72. A New Foe	605	0	b6	0	1	
+sol	Songs bought	73. Sleeping Gently	606	0	b1	0	1	
+sol	Songs bought	74. Shooting Star ☆	606	0	b4	0	1	
+sol	Songs bought	75. Backwards March!	606	0	b7	0	1	
+sol	Songs bought	76. Go! Air Robo GP!	607	0	b2	0	1	
+sol	Songs bought	77. Three Sisters	607	0	b5	0	1	
+sol	Songs bought	78. Cute Policeman	608	0	b0	0	1	
+sol	Songs bought	79. Re-CODA	608	0	b3	0	1	
+sol	Songs bought	80. To the Blue Sky	608	0	b6	0	1	
+sol	Theater	1. Opening	60B	0	b0	0	1	
+sol	Theater	2. To Hindenburg	60B	0	b2	0	1	
+sol	Theater	3. Disaster Awakes	60B	0	b4	0	1	
+sol	Theater	4. Meeting in Fire	60B	0	b6	0	1	
+sol	Theater	5. Sleeping Gently	60C	0	b0	0	1	
+sol	Theater	6. Shade Attack	60C	0	b2	0	1	
+sol	Theater	7. Contract with You	60C	0	b4	0	1	
+sol	Theater	8. Kurvaz Ops	60C	0	b6	0	1	
+sol	Theater	9. Asmodeus Falling	60D	0	b0	0	1	
+sol	Theater	10. Wings of Gale	60D	0	b2	0	1	
+sol	Theater	11. Elh's Phobia	60D	0	b4	0	1	
+sol	Theater	12. Heartless Attack	60D	0	b6	0	1	
+sol	Theater	13. Holy Quarter	60E	0	b0	0	1	
+sol	Theater	14. To The Rite	60E	0	b2	0	1	
+sol	Theater	15. Rite of Forfeit	60E	0	b4	0	1	
+sol	Theater	16. Striking Roar	60E	0	b6	0	1	
+sol	Theater	17. I'm Coming, Elh!	60F	0	b0	0	1	
+sol	Theater	18. Lares Awakes	60F	0	b2	0	1	
+sol	Theater	19. He's Still Alive	60F	0	b4	0	1	
+sol	Theater	20. Into Lares	60F	0	b6	0	1	
+sol	Theater	21. Go On Ahead!	610	0	b0	0	1	
+sol	Theater	22. Trance	610	0	b2	0	1	
+sol	Theater	23. Core Crunching	610	0	b4	0	1	
+sol	Theater	24. Lares Crumbles	610	0	b6	0	1	
+sol	Theater	25. Ominous Encore	611	0	b0	0	1	
+sol	Theater	26. Is This Paradise?	611	0	b2	0	1	
+sol	Theater	27. Nightmare Rain	611	0	b4	0	1	
+sol	Theater	28. The Dahak Mk2	611	0	b6	0	1	
+sol	Theater	29. Big Summoning	612	0	b0	0	1	
+sol	Theater	30. To Earth	612	0	b2	0	1	
+sol	Theater	31. Tartaros Appears	612	0	b4	0	1	
+sol	Theater	32. Titano, Silenced	612	0	b6	0	1	
+sol	Theater	33. Destroy All	613	0	b0	0	1	
+sol	Theater	34. The Order	613	0	b2	0	1	
+sol	Theater	35. Eyes Of Insanity	613	0	b4	0	1	
+sol	Theater	36. Phase 1, Start	613	0	b6	0	1	
+sol	Theater	37. Into Tartaros	614	0	b0	0	1	
+sol	Theater	38. Toward Climax	614	0	b2	0	1	
+sol	Theater	39. Homeward	614	0	b4	0	1	
+sol	Theater	40. Ending	614	0	b6	0	1	
+sol	Theater	41. CODA -Intro-	615	0	b0	0	1	
+sol	Theater	42. CODA -Outro-	615	0	b2	0	1	
+sol	Theater bought	1. Opening	60B	0	b1	0	1	
+sol	Theater bought	2. To Hindenburg	60B	0	b3	0	1	
+sol	Theater bought	3. Disaster Awakes	60B	0	b5	0	1	
+sol	Theater bought	4. Meeting in Fire	60B	0	b7	0	1	
+sol	Theater bought	5. Sleeping Gently	60C	0	b1	0	1	
+sol	Theater bought	6. Shade Attack	60C	0	b3	0	1	
+sol	Theater bought	7. Contract with You	60C	0	b5	0	1	
+sol	Theater bought	8. Kurvaz Ops	60C	0	b7	0	1	
+sol	Theater bought	9. Asmodeus Falling	60D	0	b1	0	1	
+sol	Theater bought	10. Wings of Gale	60D	0	b3	0	1	
+sol	Theater bought	11. Elh's Phobia	60D	0	b5	0	1	
+sol	Theater bought	12. Heartless Attack	60D	0	b7	0	1	
+sol	Theater bought	13. Holy Quarter	60E	0	b1	0	1	
+sol	Theater bought	14. To The Rite	60E	0	b3	0	1	
+sol	Theater bought	15. Rite of Forfeit	60E	0	b5	0	1	
+sol	Theater bought	16. Striking Roar	60E	0	b7	0	1	
+sol	Theater bought	17. I'm Coming, Elh!	60F	0	b1	0	1	
+sol	Theater bought	18. Lares Awakes	60F	0	b3	0	1	
+sol	Theater bought	19. He's Still Alive	60F	0	b5	0	1	
+sol	Theater bought	20. Into Lares	60F	0	b7	0	1	
+sol	Theater bought	21. Go On Ahead!	610	0	b1	0	1	
+sol	Theater bought	22. Trance	610	0	b3	0	1	
+sol	Theater bought	23. Core Crunching	610	0	b5	0	1	
+sol	Theater bought	24. Lares Crumbles	610	0	b7	0	1	
+sol	Theater bought	25. Ominous Encore	611	0	b1	0	1	
+sol	Theater bought	26. Is This Paradise?	611	0	b3	0	1	
+sol	Theater bought	27. Nightmare Rain	611	0	b5	0	1	
+sol	Theater bought	28. The Dahak Mk2	611	0	b7	0	1	
+sol	Theater bought	29. Big Summoning	612	0	b1	0	1	
+sol	Theater bought	30. To Earth	612	0	b3	0	1	
+sol	Theater bought	31. Tartaros Appears	612	0	b5	0	1	
+sol	Theater bought	32. Titano, Silenced	612	0	b7	0	1	
+sol	Theater bought	33. Destroy All	613	0	b1	0	1	
+sol	Theater bought	34. The Order	613	0	b3	0	1	
+sol	Theater bought	35. Eyes Of Insanity	613	0	b5	0	1	
+sol	Theater bought	36. Phase 1, Start	613	0	b7	0	1	
+sol	Theater bought	37. Into Tartaros	614	0	b1	0	1	
+sol	Theater bought	38. Toward Climax	614	0	b3	0	1	
+sol	Theater bought	39. Homeward	614	0	b5	0	1	
+sol	Theater bought	40. Ending	614	0	b7	0	1	
+sol	Theater bought	41. CODA -Intro-	615	0	b1	0	1	
+sol	Theater bought	42. CODA -Outro-	615	0	b3	0	1	
+sol	Crafts	Rapid Edge	633	0	b0	0	1	
+sol	Crafts	Twin Nose	633	0	b1	0	1	
+sol	Crafts	Whirlwind	633	0	b2	0	1	
+sol	Crafts	Aero-Rider	633	0	b3	0	1	
+sol	Crafts	Storm Bringer	633	0	b4	0	1	
+sol	Crafts	Police Gyro	633	0	b5	0	1	
+sol	Crafts	Light Fafna	633	0	b6	0	1	
+sol	Crafts	Dark Zahak	633	0	b7	0	1	
+sol	Crafts	Death Papion	634	0	b0	0	1	
+sol	Crafts	Fire Bee	634	0	b1	0	1	
+sol	Crafts	Potato Masher	634	0	b2	0	1	
+sol	Crafts	Viper Bite	634	0	b3	0	1	
+sol	Quests	Airedale: Battle Rehearsal	583	0	quest4	0	0	sol.quests
+sol	Quests	Airedale: All Fighters Welcome!	59F	0	quest0	0	0	sol.quests
+sol	Quests	Airedale: Photograph Retrieval	582	0	quest0	0	0	sol.quests
+sol	Quests	Airedale: Storage Cleaning	584	0	quest0	0	0	sol.quests
+sol	Quests	Airedale: Collecting Tunes	581	0	quest4	0	0	sol.quests
+sol	Quests	Airedale: Pest Extermination	583	0	quest0	0	0	sol.quests
+sol	Quests	Airedale: Container Arrangement	582	0	quest4	0	0	sol.quests
+sol	Quests	Airedale: Wonders Of The World	58B	0	quest0	0	0	sol.quests
+sol	Quests	Airedale: Recover Belongings	589	0	quest4	0	0	sol.quests
+sol	Quests	Airedale: Rookie Discipline	584	0	quest4	0	0	sol.quests
+sol	Quests	Airedale: Container Contest	585	0	quest4	0	0	sol.quests
+sol	Quests	Airedale: Pirate Hunting	585	0	quest0	0	0	sol.quests
+sol	Quests	Airedale: What's Truly Important	58B	0	quest4	0	0	sol.quests
+sol	Quests	Airedale: Wassup It's Me!	591	0	quest4	0	0	sol.quests
+sol	Quests	Airedale: Search for a Son	5A9	0	quest0	0	0	sol.quests
+sol	Quests	Spinon: Friend's Lost Treasure	586	0	quest0	0	0	sol.quests
+sol	Quests	Spinon: Pamphlet Delivery	587	0	quest0	0	0	sol.quests
+sol	Quests	Spinon: Waterway Wipeout	586	0	quest4	0	0	sol.quests
+sol	Quests	Spinon: Big Fishies	588	0	quest4	0	0	sol.quests
+sol	Quests	Spinon: Aid In The Search	589	0	quest0	0	0	sol.quests
+sol	Quests	Spinon: Protect The Idol!	588	0	quest0	0	0	sol.quests
+sol	Quests	Spinon: Errand For Dahmon	587	0	quest4	0	0	sol.quests
+sol	Quests	Spinon: Emergency Search	5A5	0	quest0	0	0	sol.quests
+sol	Quests	Davren Islands: Faster and Fastest	58C	0	quest0	0	0	sol.quests
+sol	Quests	Davren Islands: Pie Delivery	58C	0	quest4	0	0	sol.quests
+sol	Quests	Davren Islands: Reinforcing Patrol	58D	0	quest0	0	0	sol.quests
+sol	Quests	Davren Islands: New Challenger	58D	0	quest4	0	0	sol.quests
+sol	Quests	Vizsla: Broken Bug Flute	58E	0	quest0	0	0	sol.quests
+sol	Quests	Vizsla: Scarabee Problem	58E	0	quest4	0	0	sol.quests
+sol	Quests	Vizsla: Protect Cargo Ship	58A	0	quest0	0	0	sol.quests
+sol	Quests	Vizsla: Scarabee Problem Again	58F	0	quest0	0	0	sol.quests
+sol	Quests	Shetland: Temp Miners Wanted!	590	0	quest0	0	0	sol.quests
+sol	Quests	Shetland: Protect Cargo Again	58A	0	quest4	0	0	sol.quests
+sol	Quests	Shetland: A Kidnapped Sister	5A5	0	quest4	0	0	sol.quests
+sol	Quests	Shetland: Cave-In Accident	58F	0	quest4	0	0	sol.quests
+sol	Quests	Basset: Hermit Crab Hunting	590	0	quest4	0	0	sol.quests
+sol	Quests	Basset: That Peculiar Ship	591	0	quest0	0	0	sol.quests
+sol	Quests	Basset: Metal Crusher	592	0	quest0	0	0	sol.quests
+sol	Quests	Basset: To Samoyede	592	0	quest4	0	0	sol.quests
+sol	Quests	Basset: Find the Lost Girl	5A6	0	quest0	0	0	sol.quests
+sol	Quests	Basset: Fire Drill!	5A6	0	quest4	0	0	sol.quests
+sol	Quests	Basset: A Request for Red	5AA	0	quest4	0	0	sol.quests
+sol	Quests	Samoyede: White Flower Bouquet	593	0	quest0	0	0	sol.quests
+sol	Quests	Samoyede: Forest Weeding	593	0	quest4	0	0	sol.quests
+sol	Quests	Golden Roar: Test Simulation	599	0	quest0	0	0	sol.quests
+sol	Quests	Golden Roar: Simulation Lv.1	598	0	quest4	0	0	sol.quests
+sol	Quests	Golden Roar: Simulation Lv.2	598	0	quest0	0	0	sol.quests
+sol	Quests	Golden Roar: Simulation Lv.3	599	0	quest4	0	0	sol.quests
+sol	Quests	Golden Roar: Boss Battle Part 1	59A	0	quest0	0	0	sol.quests
+sol	Quests	Golden Roar: Boss Battle Part 2	59A	0	quest4	0	0	sol.quests
+sol	Quests	Golden Roar: Futzu Tower Data	5A7	0	quest4	0	0	sol.quests
+sol	Quests	Golden Roar: A New Simulation	5A8	0	quest4	0	0	sol.quests
+sol	Quests	Golden Roar: Dahak's Memory	5A9	0	quest4	0	0	sol.quests
+sol	Quests	Pharaoh: Machinery Repairs	594	0	quest0	0	0	sol.quests
+sol	Quests	Pharaoh: Freight Inspection	594	0	quest4	0	0	sol.quests
+sol	Quests	Pharaoh: Bodyguard Duty	596	0	quest0	0	0	sol.quests
+sol	Quests	Pharaoh: Pharaoh Trivia Contest	596	0	quest4	0	0	sol.quests
+sol	Quests	Pharaoh: Recover The Transport!	597	0	quest0	0	0	sol.quests
+sol	Quests	Pharaoh: Infiltrate And Recover	597	0	quest4	0	0	sol.quests
+sol	Quests	Pharaoh: Rescue from Rubble	595	0	quest0	0	0	sol.quests
+sol	Quests	Pharaoh: Bomb Retrieval	595	0	quest4	0	0	sol.quests
+sol	Quests	Pharaoh: Air GP Pharaoh Cup	5A7	0	quest0	0	0	sol.quests
+sol	Quests	Pharaoh: Kurvaz Quiz Contest	5AA	0	quest0	0	0	sol.quests
+sol	Quests	Mau: Message Delivery	59B	0	quest0	0	0	sol.quests
+sol	Quests	Mau: Harsh Training	59B	0	quest4	0	0	sol.quests
+sol	Quests	Mau: Stamp Rally	59C	0	quest0	0	0	sol.quests
+sol	Quests	Sealyham: Fish Tank Fishing	59C	0	quest4	0	0	sol.quests
+sol	Quests	Sealyham: Phantom Sky Fish	59D	0	quest4	0	0	sol.quests
+sol	Quests	Sealyham: Venom Barnacle Problem	59D	0	quest0	0	0	sol.quests
+sol	Quests	Sealyham: Stop The Poachers	59E	0	quest0	0	0	sol.quests
+sol	Quests	Sealyham: Fisherman's Food	59E	0	quest4	0	0	sol.quests
+sol	Quests	Duel Ship: Warrior's Strength	5A1	0	quest0	0	0	sol.quests
+sol	Quests	Duel Ship: Fan Day	5A0	0	quest0	0	0	sol.quests
+sol	Quests	Duel Ship: Mixed Combat Showdown!	59F	0	quest4	0	0	sol.quests
+sol	Quests	Duel Ship: Aiming For The Top	5A1	0	quest4	0	0	sol.quests
+sol	Quests	Duel Ship: Wild Beast Battle	5A2	0	quest0	0	0	sol.quests
+sol	Quests	Duel Ship: Special Rules Matches	5A3	0	quest4	0	0	sol.quests
+sol	Quests	Duel Ship: Exciting Match	5A4	0	quest0	0	0	sol.quests
+sol	Quests	Duel Ship: Flaming Death Match	5A0	0	quest4	0	0	sol.quests
+sol	Quests	Duel Ship: Calua Strikes!	5A2	0	quest4	0	0	sol.quests
+sol	Quests	Duel Ship: Gren On The Warpath!	5A3	0	quest0	0	0	sol.quests
+sol	Quests	Duel Ship: Special Match	5A4	0	quest4	0	0	sol.quests
+sol	Quests	Duel Ship: Prairie Kingdom Cup	5A8	0	quest0	0	0	sol.quests
+sol	Library	Enemies beaten	62	0	u16	0	65535	
+sol	Library	Rings collected	64	0	u32	0	999999	
+sol	Library	Ships harpooned	674	0	u16	0	1000	
+sol	Library	Steps	68	0	u32	0	999999	
+sol	Library	Talks with people	6C	0	u16	0	65535	
+sol	Library	Objects broken	6E	0	u16	0	65535	
+mura	Status	Level	A0	0	mlevel	1	99	
+mura	Status	Experience	A0	0	mexp	0	0	
+mura	Status	Mon	B8	0	U32	0	999999	
+mura	Status	Spirit	BC	0	U32	0	999999	
+mura	Status	Souls	C0	0	U32	0	999999	
+mura	Status	Blade 1	C4	0	shown	0	0	mura.blades
+mura	Status	Blade 2	C8	0	shown	0	0	mura.blades
+mura	Status	Blade 3	CC	0	shown	0	0	mura.blades
+mura	Status	Accessory	D0	0	shown	0	0	mura.accessories
+mura	Difficulty	Difficulty	15A0	0	hard	0	0	mura.difficulty
+mura	Recovery	Bamboo Flask	AA1	0	u8	0	9	
+mura	Recovery	Amazake	AA2	0	u8	0	9	
+mura	Recovery	Liquor	AA3	0	u8	0	9	
+mura	Recovery	Sake Libation	AA4	0	u8	0	9	
+mura	Recovery	Doburoku	AA5	0	u8	0	9	
+mura	Recovery	Persimmon	AA6	0	u8	0	9	
+mura	Recovery	Mandarin	AA7	0	u8	0	9	
+mura	Recovery	Peach	AA8	0	u8	0	9	
+mura	Recovery	Healing Pellet	AA9	0	u8	0	9	
+mura	Recovery	Recovery Pellet	AAA	0	u8	0	9	
+mura	Recovery	Bear Pellet	AAB	0	u8	0	9	
+mura	Recovery	Tiger Pellet	AAC	0	u8	0	9	
+mura	Recovery	Dragon Pellet	AAD	0	u8	0	9	
+mura	Recovery	Sage Pellet	AAE	0	u8	0	9	
+mura	Recovery	Trillium Tablet	AAF	0	u8	0	9	
+mura	Recovery	Spirit Tablet	AB0	0	u8	0	9	
+mura	Recovery	Fire Charm	AB1	0	u8	0	9	
+mura	Recovery	Herbal Remedy	AB2	0	u8	0	9	
+mura	Recovery	Toad Oil	AB3	0	u8	0	9	
+mura	Recovery	Rice Ball	B04	0	u8	0	9	
+mura	Recovery	Sweet Potato	B05	0	u8	0	9	
+mura	Recovery	Roasted Fish	B06	0	u8	0	9	
+mura	Recovery	Roasted Squid	B07	0	u8	0	9	
+mura	Supplies	Bronze Mirror	AB4	0	u8	0	9	
+mura	Supplies	Yata Mirror	AB5	0	u8	0	1	
+mura	Supplies	Smoke Bomb	AB6	0	u8	0	9	
+mura	Supplies	Omura Stone	AB7	0	u8	0	9	
+mura	Supplies	Iyo Stone	AB8	0	u8	0	9	
+mura	Supplies	Igarashi Stone	AB9	0	u8	0	9	
+mura	Supplies	Jyokenji Stone	ABA	0	u8	0	9	
+mura	Supplies	Kumori Stone	ABB	0	u8	0	9	
+mura	Ingredients	Rice Bag	ABC	0	u8	0	9	
+mura	Ingredients	Cabbage	ABD	0	u8	0	9	
+mura	Ingredients	Radish	ABE	0	u8	0	9	
+mura	Ingredients	Tofu	ABF	0	u8	0	9	
+mura	Ingredients	Fried Tofu	AC0	0	u8	0	9	
+mura	Ingredients	Yam	AC1	0	u8	0	9	
+mura	Ingredients	Pheasant	AC2	0	u8	0	9	
+mura	Ingredients	Boar	AC3	0	u8	0	9	
+mura	Ingredients	Char	AC4	0	u8	0	9	
+mura	Ingredients	Squid	AC5	0	u8	0	9	
+mura	Accessories	Ninja Gauntlet	AC6	0	b0	0	1	
+mura	Accessories	Fox Spirit Gauntlet	AC7	0	b0	0	1	
+mura	Accessories	Tengu Gauntlet	AC8	0	b0	0	1	
+mura	Accessories	Utsusemi Gauntlet	AC9	0	b0	0	1	
+mura	Accessories	Shura Gauntlet	ACA	0	b0	0	1	
+mura	Accessories	Yata Gauntlet	ACB	0	b0	0	1	
+mura	Accessories	Demon God Gauntlet	ACC	0	b0	0	1	
+mura	Accessories	Dragon God Gauntlet	ACD	0	b0	0	1	
+mura	Accessories	Ninja Belt	ACE	0	b0	0	1	
+mura	Accessories	Fox Spirit Belt	ACF	0	b0	0	1	
+mura	Accessories	Tengu Belt	AD0	0	b0	0	1	
+mura	Accessories	Utsusemi Belt	AD1	0	b0	0	1	
+mura	Accessories	Shura Belt	AD2	0	b0	0	1	
+mura	Accessories	Yata Belt	AD3	0	b0	0	1	
+mura	Accessories	Demon God Belt	AD4	0	b0	0	1	
+mura	Accessories	Dragon God Belt	AD5	0	b0	0	1	
+mura	Accessories	Tengu Mask	AD6	0	b0	0	1	
+mura	Accessories	Shura Mask	AD7	0	b0	0	1	
+mura	Accessories	Demon God Mask	AD8	0	b0	0	1	
+mura	Accessories	Dragon God Mask	AD9	0	b0	0	1	
+mura	Accessories	Hinezumi Dress	ADA	0	b0	0	1	
+mura	Accessories	Suiko Scale	ADB	0	b0	0	1	
+mura	Accessories	Oni Necklace	ADC	0	b0	0	1	
+mura	Accessories	Dragon Necklace	ADD	0	b0	0	1	
+mura	Accessories	Master's Handbook	ADE	0	b0	0	1	
+mura	Accessories	Kusarikatabira	BA3	0	b0	0	1	
+mura	Accessories	Wolfsbane Poison	BA4	0	b0	0	1	
+mura	Accessories	Iwami Poison	BA5	0	b0	0	1	
+mura	Accessories	Cypress Rosary	BA6	0	b0	0	1	
+mura	Accessories	Cloisonne Rosary	BA7	0	b0	0	1	
+mura	Accessories	Clove Oil	BA8	0	b0	0	1	
+mura	Accessories	Swashbuckler's Sheath	BA9	0	b0	0	1	
+mura	Accessories	Swordmaster's Sheath	BAA	0	b0	0	1	
+mura	Accessories	Ise Charm	BAB	0	b0	0	1	
+mura	Accessories	Izumo Charm	BAC	0	b0	0	1	
+mura	Accessories	Yamato Miracle Drug	BAD	0	b0	0	1	
+mura	Accessories	Toyama Miracle Drug	BAE	0	b0	0	1	
+mura	Accessories	Hungry Devil Saucer	BAF	0	b0	0	1	
+mura	Accessories	Chowhound Saucer	BB0	0	b0	0	1	
+mura	Accessories	Lucky Mallet	BB1	0	b0	0	1	
+mura	Accessories	Straw Stalk	BB2	0	b0	0	1	
+mura	Accessories	Crystal Magatama	BB3	0	b0	0	1	
+mura	Accessories	Jade Magatama	BB4	0	b0	0	1	
+mura	Accessories	Ghoulish Seal	BB5	0	b0	0	1	
+mura	Accessories	Shura Seal	BB6	0	b0	0	1	
+mura	Accessories	Ninja Socks	BB7	0	b0	0	1	
+mura	Accessories	Ninja Socks II	BB8	0	b0	0	1	
+mura	Accessories	Clapper	BB9	0	b0	0	1	
+mura	Accessories	A Pair of Clappers	BBA	0	b0	0	1	
+mura	Accessories	Swordsmith Mallet	BBB	0	b0	0	1	
+mura	Accessories	Merchant's Abacus	BBC	0	b0	0	1	
+mura	Accessories	Imari Platter	BBD	0	b0	0	1	
+mura	Accessories	Sacred Tree Tablet	BBE	0	b0	0	1	
+mura	Accessories	Narukami Bracelet	BBF	0	b0	0	1	
+mura	Accessories	Nio Bracelet	BC0	0	b0	0	1	
+mura	Books	Grilled Cooking Vol. 1	AE0	0	b0	0	1	
+mura	Books	Grilled Cooking Vol. 2	AE1	0	b0	0	1	
+mura	Books	Grilled Cooking Vol. 3	AE2	0	b0	0	1	
+mura	Books	Kitchen Secrets Vol. 1	ADF	0	b0	0	1	
+mura	Books	Kitchen Secrets Vol. 2	AE4	0	b0	0	1	
+mura	Books	Kitchen Secrets Vol. 3	AE5	0	b0	0	1	
+mura	Books	Kitchen Secrets Vol. 4	AE6	0	b0	0	1	
+mura	Books	Kitchen Secrets Vol. 5	AE7	0	b0	0	1	
+mura	Books	Culinary Tips Vol. 1	AE3	0	b0	0	1	
+mura	Books	Culinary Tips Vol. 2	AE9	0	b0	0	1	
+mura	Books	Culinary Tips Vol. 3	AEA	0	b0	0	1	
+mura	Books	Culinary Tips Vol. 4	AEB	0	b0	0	1	
+mura	Books	Culinary Tips Vol. 5	AEC	0	b0	0	1	
+mura	Books	Hot Pot Cooking Vol. 1	AE8	0	b0	0	1	
+mura	Books	Hot Pot Cooking Vol. 2	AED	0	b0	0	1	
+mura	Books	Hot Pot Cooking Vol. 3	AEE	0	b0	0	1	
+mura	Books	The Grand Hot Pot Vol. 1	AEF	0	b0	0	1	
+mura	Books	The Grand Hot Pot Vol. 2	AF0	0	b0	0	1	
+mura	Books	The Grand Hot Pot Vol. 3	AF1	0	b0	0	1	
+mura	Books	The Grand Hot Pot Vol. 4	AF2	0	b0	0	1	
+mura	Books	Map of Yamashiro	AF4	0	b0	0	1	
+mura	Books	Map of Yamato	AF5	0	b0	0	1	
+mura	Books	Map of Iga	AF6	0	b0	0	1	
+mura	Books	Map of Ise	AF7	0	b0	0	1	
+mura	Books	Map of Omi	AF8	0	b0	0	1	
+mura	Books	Map of Mino	AF9	0	b0	0	1	
+mura	Books	Map of Owari	AFA	0	b0	0	1	
+mura	Books	Map of Mikawa	AFB	0	b0	0	1	
+mura	Books	Map of Hida	AFC	0	b0	0	1	
+mura	Books	Map of Shinano	AFD	0	b0	0	1	
+mura	Books	Map of Totomi	AFE	0	b0	0	1	
+mura	Books	Map of Kai	AFF	0	b0	0	1	
+mura	Books	Map of Suruga	B00	0	b0	0	1	
+mura	Books	Map of Izu	B01	0	b0	0	1	
+mura	Books	Map of Sagami	B02	0	b0	0	1	
+mura	Books	Map of Musashi	B03	0	b0	0	1	
+sa2m	Status	Lives	289D	0	u8	0	99	
+sa2m	Status	Total rings	28B0	0	U32	0	9999999	
+sa2m	Status	Emblems	288D	0	info8	0	0	
+sa2m	Status	Hero story	288A	0	u8	0	0	sa2.heroProgressions
+sa2m	Status	Dark story	288B	0	u8	0	0	sa2.darkProgressions
+sa2m	Status	Last story	288C	0	u8	0	0	sa2.lastProgressions
+sa2m	Status	2P battles won: Player 1	28A0	0	U16	0	65535	
+sa2m	Status	2P battles won: Player 2	28A2	0	U16	0	65535	
+sa2m	Status	Green Hill Zone	4074	0	bool	0	1	
+sa2m	Kart racing	Sonic	5B13	0	bool	0	1	
+sa2m	Kart racing	Omochao	5B14	0	bool	0	1	
+sa2m	Kart racing	Knuckles	5B15	0	bool	0	1	
+sa2m	Kart racing	Shadow	5B16	0	bool	0	1	
+sa2m	Kart racing	Eggman	5B17	0	bool	0	1	
+sa2m	Kart racing	Eggrobo	5B18	0	bool	0	1	
+sa2m	Menu themes	Maria	5B1C	0	bool	0	1	
+sa2m	Menu themes	Secretary	5B1D	0	bool	0	1	
+sa2m	Menu themes	Omochao	5B1E	0	bool	0	1	
+sa2m	Upgrades	Sonic: Light Shoes	5AB7	0	bool	0	1	
+sa2m	Upgrades	Sonic: Ancient Light	5AB8	0	bool	0	1	
+sa2m	Upgrades	Sonic: Magic Gloves	5AB9	0	bool	0	1	
+sa2m	Upgrades	Sonic: Flame Ring	5ABA	0	bool	0	1	
+sa2m	Upgrades	Sonic: Bounce Bracelet	5ABB	0	bool	0	1	
+sa2m	Upgrades	Sonic: Mystic Melody	5ABC	0	bool	0	1	
+sa2m	Upgrades	Tails: Booster	5ABD	0	bool	0	1	
+sa2m	Upgrades	Tails: Bazooka	5ABE	0	bool	0	1	
+sa2m	Upgrades	Tails: Laser Blaster	5ABF	0	bool	0	1	
+sa2m	Upgrades	Tails: Mystic Melody	5AC0	0	bool	0	1	
+sa2m	Upgrades	Knuckles: Shovel Claw	5AC1	0	bool	0	1	
+sa2m	Upgrades	Knuckles: Sunglasses	5AC2	0	bool	0	1	
+sa2m	Upgrades	Knuckles: Hammer Gloves	5AC3	0	bool	0	1	
+sa2m	Upgrades	Knuckles: Air Necklace	5AC4	0	bool	0	1	
+sa2m	Upgrades	Knuckles: Mystic Melody	5AC5	0	bool	0	1	
+sa2m	Upgrades	Shadow: Air Shoes	5AC7	0	bool	0	1	
+sa2m	Upgrades	Shadow: Ancient Light	5AC8	0	bool	0	1	
+sa2m	Upgrades	Shadow: Flame Ring	5AC9	0	bool	0	1	
+sa2m	Upgrades	Shadow: Mystic Melody	5ACA	0	bool	0	1	
+sa2m	Upgrades	Eggman: Jet Engine	5ACB	0	bool	0	1	
+sa2m	Upgrades	Eggman: Large Cannon	5ACC	0	bool	0	1	
+sa2m	Upgrades	Eggman: Laser Blaster	5ACD	0	bool	0	1	
+sa2m	Upgrades	Eggman: Protective Armor	5ACE	0	bool	0	1	
+sa2m	Upgrades	Eggman: Mystic Melody	5ACF	0	bool	0	1	
+sa2m	Upgrades	Rouge: Pick Nails	5AD0	0	bool	0	1	
+sa2m	Upgrades	Rouge: Treasure Scope	5AD1	0	bool	0	1	
+sa2m	Upgrades	Rouge: Iron Boots	5AD2	0	bool	0	1	
+sa2m	Upgrades	Rouge: Mystic Melody	5AD3	0	bool	0	1	
+sa2m	Chao gardens	Sonic	5AA9	0	bool	0	1	
+sa2m	Chao gardens	Tails	5AAF	0	bool	0	1	
+sa2m	Chao gardens	Knuckles	5AAD	0	bool	0	1	
+sa2m	Chao gardens	Shadow	5AAA	0	bool	0	1	
+sa2m	Chao gardens	Eggman	5AB0	0	bool	0	1	
+sa2m	Chao gardens	Rouge	5AAE	0	bool	0	1	
+sa2m	Chao races and karate	Chao Race: visited	5AB6	0	bool	0	1	
+sa2m	Chao races and karate	Chao Race: Beginner	5AA4	0	bool	0	1	
+sa2m	Chao races and karate	Chao Race: Jewel	5AA5	0	bool	0	1	
+sa2m	Chao races and karate	Chao Race: Challenge	5AA6	0	bool	0	1	
+sa2m	Chao races and karate	Chao Race: Hero	5AA7	0	bool	0	1	
+sa2m	Chao races and karate	Chao Race: Dark	5AA8	0	bool	0	1	
+sa2m	Chao races and karate	Chao Karate: visited	5AB5	0	bool	0	1	
+sa2m	Chao races and karate	Chao Karate: Beginner	5AB1	0	bool	0	1	
+sa2m	Chao races and karate	Chao Karate: Standard	5AB2	0	bool	0	1	
+sa2m	Chao races and karate	Chao Karate: Expert	5AB3	0	bool	0	1	
+sa2m	Chao races and karate	Chao Karate: Super	5AB4	0	bool	0	1	
+sa2m	Kart racing	Beginner: cleared	583C	0	bool	0	1	
+sa2m	Kart racing	Beginner: best time	5830	0	msc	0	599999	
+sa2m	Kart racing	Standard: cleared	5849	0	bool	0	1	
+sa2m	Kart racing	Standard: best time	583D	0	msc	0	599999	
+sa2m	Kart racing	Expert: cleared	5856	0	bool	0	1	
+sa2m	Kart racing	Expert: best time	584A	0	msc	0	599999	
+sa2m	Ranks	City Escape	32AC	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Metal Harbor	3060	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Green Forest	2B04	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Pyramid Cave	3E28	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Crazy Gadget	3990	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Final Rush	3FB0	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Prison Lane	2F9C	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Mission Street	35BC	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Route 101	56A8	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Hidden Base	3A54	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Eternal Engine	3B18	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Wild Canyon	34F8	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Pumpkin Hill	2C8C	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Aquatic Mine	2E14	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Death Chamber	3BDC	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Meteor Herd	4138	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Radical Highway	3370	0	u8	0	0	sa2.ranks
+sa2m	Ranks	White Jungle	2BC8	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Sky Rail	2D50	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Final Chase	4758	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Iron Gate	3124	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Sand Ocean	38CC	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Lost Colony	3D64	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Weapons Bed	31E8	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Cosmic Wall	49A4	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Dry Lagoon	3680	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Egg Quarters	3CA0	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Security Hall	2ED8	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Route 280	576C	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Mad Space	4A68	0	u8	0	0	sa2.ranks
+sa2m	Ranks	Cannon's Core	42C0	0	u8	0	0	sa2.ranks
+sa2m	Best scores	City Escape	32C0	0	U32	0	9999999	
+sa2m	Best scores	Metal Harbor	3074	0	U32	0	9999999	
+sa2m	Best scores	Green Forest	2B18	0	U32	0	9999999	
+sa2m	Best scores	Pyramid Cave	3E3C	0	U32	0	9999999	
+sa2m	Best scores	Crazy Gadget	39A4	0	U32	0	9999999	
+sa2m	Best scores	Final Rush	3FC4	0	U32	0	9999999	
+sa2m	Best scores	Prison Lane	2FB0	0	U32	0	9999999	
+sa2m	Best scores	Mission Street	35D0	0	U32	0	9999999	
+sa2m	Best scores	Route 101	56BC	0	U32	0	9999999	
+sa2m	Best scores	Hidden Base	3A68	0	U32	0	9999999	
+sa2m	Best scores	Eternal Engine	3B2C	0	U32	0	9999999	
+sa2m	Best scores	Wild Canyon	350C	0	U32	0	9999999	
+sa2m	Best scores	Pumpkin Hill	2CA0	0	U32	0	9999999	
+sa2m	Best scores	Aquatic Mine	2E28	0	U32	0	9999999	
+sa2m	Best scores	Death Chamber	3BF0	0	U32	0	9999999	
+sa2m	Best scores	Meteor Herd	414C	0	U32	0	9999999	
+sa2m	Best scores	Radical Highway	3384	0	U32	0	9999999	
+sa2m	Best scores	White Jungle	2BDC	0	U32	0	9999999	
+sa2m	Best scores	Sky Rail	2D64	0	U32	0	9999999	
+sa2m	Best scores	Final Chase	476C	0	U32	0	9999999	
+sa2m	Best scores	Iron Gate	3138	0	U32	0	9999999	
+sa2m	Best scores	Sand Ocean	38E0	0	U32	0	9999999	
+sa2m	Best scores	Lost Colony	3D78	0	U32	0	9999999	
+sa2m	Best scores	Weapons Bed	31FC	0	U32	0	9999999	
+sa2m	Best scores	Cosmic Wall	49B8	0	U32	0	9999999	
+sa2m	Best scores	Dry Lagoon	3694	0	U32	0	9999999	
+sa2m	Best scores	Egg Quarters	3CB4	0	U32	0	9999999	
+sa2m	Best scores	Security Hall	2EEC	0	U32	0	9999999	
+sa2m	Best scores	Route 280	5780	0	U32	0	9999999	
+sa2m	Best scores	Mad Space	4A7C	0	U32	0	9999999	
+sa2m	Best scores	Cannon's Core	42D4	0	U32	0	9999999	
+sa2m	Best times	City Escape	32C4	0	msc	0	599999	
+sa2m	Best times	Metal Harbor	3078	0	msc	0	599999	
+sa2m	Best times	Green Forest	2B1C	0	msc	0	599999	
+sa2m	Best times	Pyramid Cave	3E40	0	msc	0	599999	
+sa2m	Best times	Crazy Gadget	39A8	0	msc	0	599999	
+sa2m	Best times	Final Rush	3FC8	0	msc	0	599999	
+sa2m	Best times	Prison Lane	2FB4	0	msc	0	599999	
+sa2m	Best times	Mission Street	35D4	0	msc	0	599999	
+sa2m	Best times	Route 101	56C0	0	msc	0	599999	
+sa2m	Best times	Hidden Base	3A6C	0	msc	0	599999	
+sa2m	Best times	Eternal Engine	3B30	0	msc	0	599999	
+sa2m	Best times	Wild Canyon	3510	0	msc	0	599999	
+sa2m	Best times	Pumpkin Hill	2CA4	0	msc	0	599999	
+sa2m	Best times	Aquatic Mine	2E2C	0	msc	0	599999	
+sa2m	Best times	Death Chamber	3BF4	0	msc	0	599999	
+sa2m	Best times	Meteor Herd	4150	0	msc	0	599999	
+sa2m	Best times	Radical Highway	3388	0	msc	0	599999	
+sa2m	Best times	White Jungle	2BE0	0	msc	0	599999	
+sa2m	Best times	Sky Rail	2D68	0	msc	0	599999	
+sa2m	Best times	Final Chase	4770	0	msc	0	599999	
+sa2m	Best times	Iron Gate	313C	0	msc	0	599999	
+sa2m	Best times	Sand Ocean	38E4	0	msc	0	599999	
+sa2m	Best times	Lost Colony	3D7C	0	msc	0	599999	
+sa2m	Best times	Weapons Bed	3200	0	msc	0	599999	
+sa2m	Best times	Cosmic Wall	49BC	0	msc	0	599999	
+sa2m	Best times	Dry Lagoon	3698	0	msc	0	599999	
+sa2m	Best times	Egg Quarters	3CB8	0	msc	0	599999	
+sa2m	Best times	Security Hall	2EF0	0	msc	0	599999	
+sa2m	Best times	Route 280	5784	0	msc	0	599999	
+sa2m	Best times	Mad Space	4A80	0	msc	0	599999	
+sa2m	Best times	Cannon's Core	42D8	0	msc	0	599999	
+sa2m	Most rings	City Escape	32BC	0	U16	0	999	
+sa2m	Most rings	Metal Harbor	3070	0	U16	0	999	
+sa2m	Most rings	Green Forest	2B14	0	U16	0	999	
+sa2m	Most rings	Pyramid Cave	3E38	0	U16	0	999	
+sa2m	Most rings	Crazy Gadget	39A0	0	U16	0	999	
+sa2m	Most rings	Final Rush	3FC0	0	U16	0	999	
+sa2m	Most rings	Prison Lane	2FAC	0	U16	0	999	
+sa2m	Most rings	Mission Street	35CC	0	U16	0	999	
+sa2m	Most rings	Route 101	56B8	0	U16	0	999	
+sa2m	Most rings	Hidden Base	3A64	0	U16	0	999	
+sa2m	Most rings	Eternal Engine	3B28	0	U16	0	999	
+sa2m	Most rings	Wild Canyon	3508	0	U16	0	999	
+sa2m	Most rings	Pumpkin Hill	2C9C	0	U16	0	999	
+sa2m	Most rings	Aquatic Mine	2E24	0	U16	0	999	
+sa2m	Most rings	Death Chamber	3BEC	0	U16	0	999	
+sa2m	Most rings	Meteor Herd	4148	0	U16	0	999	
+sa2m	Most rings	Radical Highway	3380	0	U16	0	999	
+sa2m	Most rings	White Jungle	2BD8	0	U16	0	999	
+sa2m	Most rings	Sky Rail	2D60	0	U16	0	999	
+sa2m	Most rings	Final Chase	4768	0	U16	0	999	
+sa2m	Most rings	Iron Gate	3134	0	U16	0	999	
+sa2m	Most rings	Sand Ocean	38DC	0	U16	0	999	
+sa2m	Most rings	Lost Colony	3D74	0	U16	0	999	
+sa2m	Most rings	Weapons Bed	31F8	0	U16	0	999	
+sa2m	Most rings	Cosmic Wall	49B4	0	U16	0	999	
+sa2m	Most rings	Dry Lagoon	3690	0	U16	0	999	
+sa2m	Most rings	Egg Quarters	3CB0	0	U16	0	999	
+sa2m	Most rings	Security Hall	2EE8	0	U16	0	999	
+sa2m	Most rings	Route 280	577C	0	U16	0	999	
+sa2m	Most rings	Mad Space	4A78	0	U16	0	999	
+sa2m	Most rings	Cannon's Core	42D0	0	U16	0	999	
+sa2m	Boss attack	Hero story bosses	5858	0	bool	0	1	
+sa2m	Boss attack	Dark story bosses	591C	0	bool	0	1	
+sa2m	Boss attack	All bosses	59E0	0	bool	0	1	
+sa2c	Places	Chao Kindergarten	308F	0	b2	0	1	
+sa2c	Places	Hero Garden	308F	0	b4	0	1	
+sa2c	Places	Dark Garden	308F	0	b6	0	1	
+sa2c	Races	Beginner Race	3800	0	b0	0	1	
+sa2c	Races	Jewel Race	3801	0	b0	0	1	
+sa2c	Races	Challenge Race	3802	0	b0	0	1	
+sa2c	Races	Hero Race	3803	0	b0	0	1	
+sa2c	Races	Dark Race	3804	0	b0	0	1	
+sa2c	Races	Party Race	3805	0	b0	0	1	
+sa2c	Races won	Beginner: Crab Pool	3813	0	u8	0	0	sa2.beginner
+sa2c	Races won	Beginner: Stump Valley	3814	0	u8	0	0	sa2.beginner
+sa2c	Races won	Beginner: Mushroom Forest	3815	0	u8	0	0	sa2.beginner
+sa2c	Races won	Beginner: Block Canyon	3816	0	u8	0	0	sa2.beginner
+sa2c	Races won	Jewel: Aquamarine	3817	0	u8	0	0	sa2.jewel
+sa2c	Races won	Jewel: Topaz	3818	0	u8	0	0	sa2.jewel
+sa2c	Races won	Jewel: Peridot	3819	0	u8	0	0	sa2.jewel
+sa2c	Races won	Jewel: Garnet	381A	0	u8	0	0	sa2.jewel
+sa2c	Races won	Jewel: Onyx	381B	0	u8	0	0	sa2.jewel
+sa2c	Races won	Jewel: Diamond	381C	0	u8	0	0	sa2.jewel
+sa2c	Races won	Challenge	381D	0	u8	0	0	sa2.challenge
+sa2c	Races won	Hero	381E	0	u8	0	0	sa2.hero
+sa2c	Races won	Dark	381F	0	u8	0	0	sa2.hero
+sa2c	Stat levels	Swim	3B14	0	u8	0	99	
+sa2c	Stat points	Swim	3B1C	0	U16	0	9999	
+sa2c	Stat grades	Swim	3B0C	0	u8	0	0	sa2.grades
+sa2c	Stat levels	Fly	3B15	0	u8	0	99	
+sa2c	Stat points	Fly	3B1E	0	U16	0	9999	
+sa2c	Stat grades	Fly	3B0D	0	u8	0	0	sa2.grades
+sa2c	Stat levels	Run	3B16	0	u8	0	99	
+sa2c	Stat points	Run	3B20	0	U16	0	9999	
+sa2c	Stat grades	Run	3B0E	0	u8	0	0	sa2.grades
+sa2c	Stat levels	Power	3B17	0	u8	0	99	
+sa2c	Stat points	Power	3B22	0	U16	0	9999	
+sa2c	Stat grades	Power	3B0F	0	u8	0	0	sa2.grades
+sa2c	Stat levels	Stamina	3B18	0	u8	0	99	
+sa2c	Stat points	Stamina	3B24	0	U16	0	9999	
+sa2c	Stat grades	Stamina	3B10	0	u8	0	0	sa2.grades
+sa2c	Stat levels	Luck	3B19	0	u8	0	99	
+sa2c	Stat points	Luck	3B26	0	U16	0	9999	
+sa2c	Stat grades	Luck	3B11	0	u8	0	0	sa2.grades
+sa2c	Stat levels	Intelligence	3B1A	0	u8	0	99	
+sa2c	Stat points	Intelligence	3B28	0	U16	0	9999	
+sa2c	Stat grades	Intelligence	3B12	0	u8	0	0	sa2.grades
+sa2c	About	Type	3B64	0	u8	0	0	sa2.chaoTypes
+sa2c	About	Garden	3B65	0	u8	0	0	sa2.chaoGardens
+sa2c	About	Karate rank	3BEE	0	u8	0	0	sa2.chaoKarateRanks
+sa2c	About	Happiness	3B66	0	I16	-100	100	
+sa2c	Looks	Color	3BBC	0	color	0	0	sa2.chaoColors
+sa2c	Looks	Jewel	3BBE	0	jewel	0	0	sa2.chaoTextures
+sa2c	Looks	Eyes	3BB5	0	u8	0	0	sa2.chaoEyes
+sa2c	Looks	Mouth	3BB6	0	u8	0	0	sa2.chaoMouths
+sa2c	Looks	Emote ball	3BB7	0	u8	0	0	sa2.chaoEmoteBall
+sa2c	Looks	Hat	3BB9	0	u8	0	0	sa2.chaoHats
+sa2c	Looks	Medal	3BBB	0	u8	0	0	sa2.chaoMedals
+sa2c	Looks	Shiny	3BBF	0	b0	0	1	
+sa2c	Animal parts	Arms	3C00	0	u8	0	0	sa2.chaoAnimalArms
+sa2c	Animal parts	Ears	3C01	0	u8	0	0	sa2.chaoAnimalEars
+sa2c	Animal parts	Forehead	3C02	0	u8	0	0	sa2.chaoAnimalCentralHorns
+sa2c	Animal parts	Horns	3C03	0	u8	0	0	sa2.chaoAnimalHorns
+sa2c	Animal parts	Legs	3C04	0	u8	0	0	sa2.chaoAnimalLegs
+sa2c	Animal parts	Tail	3C05	0	u8	0	0	sa2.chaoAnimalTails
+sa2c	Animal parts	Wings	3C06	0	u8	0	0	sa2.chaoAnimalWings
+sa2c	Drawings	Drawing 1	3C44	0	b0	0	1	
+sa2c	Drawings	Drawing 2	3C44	0	b1	0	1	
+sa2c	Drawings	Drawing 3	3C44	0	b2	0	1	
+sa2c	Drawings	Drawing 4	3C44	0	b3	0	1	
+sa2c	Drawings	Drawing 5	3C44	0	b4	0	1	
+sa2c	Songs	Song 1	3C46	0	b0	0	1	
+sa2c	Songs	Song 2	3C46	0	b1	0	1	
+sa2c	Songs	Song 3	3C46	0	b2	0	1	
+sa2c	Songs	Song 4	3C46	0	b3	0	1	
+sa2c	Songs	Song 5	3C46	0	b4	0	1	
+sa2c	Instruments	Bell	3C47	0	b0	0	1	
+sa2c	Instruments	Castanets	3C47	0	b1	0	1	
+sa2c	Instruments	Cymbals	3C47	0	b2	0	1	
+sa2c	Instruments	Drum	3C47	0	b3	0	1	
+sa2c	Instruments	Flute	3C47	0	b4	0	1	
+sa2c	Instruments	Maracas	3C47	0	b5	0	1	
+sa2c	Instruments	Trumpet	3C47	0	b6	0	1	
+sa2c	Instruments	Tambourine	3C47	0	b7	0	1	
+sa2c	Dances	Shake dance	3C45	0	b0	0	1	
+sa2c	Dances	Spin dance	3C45	0	b1	0	1	
+sa2c	Dances	Step dance	3C45	0	b2	0	1	
+sa2c	Dances	Go go dance	3C45	0	b3	0	1	
+sa2c	Dances	Exercise	3C45	0	b4	0	1	
+sa2c	Race medals	Beginner	3BED	0	b1	0	1	
+sa2c	Race medals	Aquamarine	3BED	0	b4	0	1	
+sa2c	Race medals	Topaz	3BED	0	b5	0	1	
+sa2c	Race medals	Peridot	3BED	0	b6	0	1	
+sa2c	Race medals	Garnet	3BED	0	b7	0	1	
+sa2c	Race medals	Onyx	3BEC	0	b0	0	1	
+sa2c	Race medals	Diamond	3BEC	0	b1	0	1	
+sa2c	Race medals	Challenge	3BED	0	b0	0	1	
+sa2c	Race medals	Hero	3BED	0	b2	0	1	
+sa2c	Race medals	Dark	3BED	0	b3	0	1	
+=sf1.who	0:Synbios	1:Dantares	2:Masqurin	3:Grace	4:Hayward	5:Obright	6:Irene	7:Julian	8:Cybel	9:Eldar	10:Kahn	11:Noon	12:Justin	13:Horst	14:Penn	15:Ratchet	16:Frank	17:Hagane	18:Murasame	19:Fynnding
+=sf1.classes	0:Soldier	1:Knight	2:Warrior	3:Priest	4:Magician	5:Archer	6:Monk	7:Birdsoldier	8:Ranger	9:Penguin	32:Swordsman	33:Cavalier	34:Gladiator	35:Cleric	36:Wizard	37:Marksman	38:Master Monk	39:Birdknight	40:Bow Knight	41:Emperor Penn	42:Steam Knight	43:Werewolf	44:Ninja	64:Swordsmaster	65:Paladin	66:Berserker	67:Holy Knight	68:Sorcerer	69:Sumonner
+=sf1.items	1:Bronze Knife	2:Steel Knife	3:Hunter Knife	4:Steel Sword	5:Broad Sword	6:Bastard Sword	7:Great Sword	8:Epee	9:Foil	10:Rapier	11:Iron Blade	12:Battle Blade	13:Steel Blade	14:Booty Sword	15:Iron Ninjato	16:Stl Ninjato	17:Bronze Lance	18:Iron Lance	19:Heavy Lance	20:Steel Lance	21:Spear	22:Power Spear	23:Battle Spear	24:Halberd	25:Hvy Halberd	26:Poleaxe	27:Small Axe	28:Power Axe	29:Battle Axe	30:Great Axe	31:Hand Axe	32:Irn Hand Axe	33:Stl Hand Axe	34:Mace	35:Flail	36:Maul	37:Bronze Claw	38:Iron Claw	39:Steel Claw	40:Battle Claw	41:Cloth Glove	42:Iron Glove	43:Steel Glove	44:Cestus	45:Iron Cestus	46:Steel Cestus	47:Wooden Rod	48:Bronze Rod	49:Talisman Rod	50:Small Wand	51:Magic Wand	52:Angel Wand	53:Power Ankh	54:Saint Ankh	55:Misty Ankh	56:Small Bow	57:Short Bow	58:Faerie Bow	59:King's Bow	60:Light X-Bow	61:Heavy X-Bow	62:Arbalest	63:Long Bow	64:Hvy Long Bow	65:Elven Bow	66:Scimitar	67:Gladius	68:Power Ring	69:Protect Ring	70:Magic Ring	71:Gale Ring	72:Attack Ring	73:Master Ring	74:Silver Ring	75:Life Ring	76:Nimble Ring	77:White Ring	78:Black Ring	79:Ibiru Ring	80:Artemis Pin	81:Apollo Pin	82:Iron Bracer	83:Steel Bracer	84:Medical Herb	85:Healing Drop	86:Potion	87:Healing Rain	88:Goddess Tear	89:Hope Light	90:AntidoteHerb	91:Fairy Powder	92:Angel's Wing	93:Power Wine	94:Armor Milk	95:Quick Chickn	96:Nimble Onion	97:Happy Cookie	98:Health Bread	99:Brain Food	100:Brave Apple	101:Lrg Mithril	102:Sml Mithril	103:Dark Matter	104:Iron Circlet	105:Steel Tiara	106:Swift Boots	107:Shadow Bowl	108:Dark Bowl	109:Loincloth	110:Power Undies	111:Mithril Dirk	112:Butter Knife	113:Killer Knife	114:Sneaky Knife	115:Joker Knife	116:CounterSword	117:Shiva Sword	118:Leviathan	119:Dark Sword	120:PhoenixSword	121:JusticeSword	122:Magic Rapier	123:Mist Rapier	124:Shiny Rapier	125:Dark Rapier	126:Luster Blade	127:Rune Blade	128:Photon Blade	129:Venom Blade	130:Force Blade	131:Nelson Lance	132:Holy Lance	133:Dragon Lance	134:Ultra Lance	135:Silver Spear	136:CounterSpear	137:Rune Spear	138:Beast Spear	139:Comet Spear	140:Holy Halberd	141:Star Halberd	142:Ark Halberd	143:Dark Halberd	144:Heat Axe	145:Gigantic Axe	146:Sharp Axe	147:Gaia Axe	148:Sorrow Axe	149:Accurate Axe	150:Super Axe	151:Arrow Axe	152:Ultra Axe	153:Saint's Mace	154:Revenge Mace	155:Power Hammer	156:Macho Maul	157:Mithril Claw	158:Tiger Claw	159:Berserk Claw	160:Pokey Claw	161:Spiked Glove	162:Muscle Glove	163:Spark Glove	164:Magna Glove	165:Pretty Glove	166:Giant Cestus	167:Mist Cestus	168:Wire Cestus	169:Holy Cestus	170:Torture Rod	171:Sleepy Rod	172:Soul Rod	173:Tiamat Rod	174:Demon Rod	175:Jester Wand	176:Jewel Wand	177:Witch Wand	178:Spark Wand	179:Wendigo Wand	180:Tornado Ankh	181:Silence Ankh	182:Blessed Ankh	183:Holy Ankh	184:Moon Bow	185:Dragon Bow	186:Breaker Bow	187:Kantar's Bow	188:Caylon's Bow	189:Hunter X-Bow	190:Flame X-Bow	191:Sonic X-Bow	192:Needle X-Bow	193:Magnum Bow	194:Storm Bow	195:Meteor Bow	196:Pulsar Bow	197:Wind Cutter	198:Bone Eater	199:Rumbling Sea	200:Kusanagi	201:Muramasa	202:Cross Star	203:Fox Shuriken	204:Shaken	205:Deadly Star	206:Octagon Star	207:Wind Star	208:Metal Wing	209:Silver Wing	210:Battle Wing	211:Silk Wing	212:Sonic Wing	213:Cosmic Wing	214:Zero Wing	215:Stealth Wing	216:Light Anchor	217:Heavy Anchor	218:Power Anchor	219:Spin Anchor	220:Crash Anchor	221:Grav Anchor	222:Cut Flower	223:Chicken Feed	224:Volcano Wand	225:Large Egg	226:Ship's Key	227:Statue Gem	228:Mitra Ankh	229:Elbesem Orb	230:Divine Cane	231:Negate Cane	232:Spark Blade	233:Hill Rn Map	234:Blue Rn Map	235:Middle Rn Map	236:Desert Rn Map	237:Tower Rn Map	238:Kingdom Rn Map	239:Elbesem Orb 2	254:Pen Beak
+=sf1.bag	0:Nothing	1:Bronze Knife	2:Steel Knife	3:Hunter Knife	4:Steel Sword	5:Broad Sword	6:Bastard Sword	7:Great Sword	8:Epee	9:Foil	10:Rapier	11:Iron Blade	12:Battle Blade	13:Steel Blade	14:Booty Sword	15:Iron Ninjato	16:Stl Ninjato	17:Bronze Lance	18:Iron Lance	19:Heavy Lance	20:Steel Lance	21:Spear	22:Power Spear	23:Battle Spear	24:Halberd	25:Hvy Halberd	26:Poleaxe	27:Small Axe	28:Power Axe	29:Battle Axe	30:Great Axe	31:Hand Axe	32:Irn Hand Axe	33:Stl Hand Axe	34:Mace	35:Flail	36:Maul	37:Bronze Claw	38:Iron Claw	39:Steel Claw	40:Battle Claw	41:Cloth Glove	42:Iron Glove	43:Steel Glove	44:Cestus	45:Iron Cestus	46:Steel Cestus	47:Wooden Rod	48:Bronze Rod	49:Talisman Rod	50:Small Wand	51:Magic Wand	52:Angel Wand	53:Power Ankh	54:Saint Ankh	55:Misty Ankh	56:Small Bow	57:Short Bow	58:Faerie Bow	59:King's Bow	60:Light X-Bow	61:Heavy X-Bow	62:Arbalest	63:Long Bow	64:Hvy Long Bow	65:Elven Bow	66:Scimitar	67:Gladius	68:Power Ring	69:Protect Ring	70:Magic Ring	71:Gale Ring	72:Attack Ring	73:Master Ring	74:Silver Ring	75:Life Ring	76:Nimble Ring	77:White Ring	78:Black Ring	79:Ibiru Ring	80:Artemis Pin	81:Apollo Pin	82:Iron Bracer	83:Steel Bracer	84:Medical Herb	85:Healing Drop	86:Potion	87:Healing Rain	88:Goddess Tear	89:Hope Light	90:AntidoteHerb	91:Fairy Powder	92:Angel's Wing	93:Power Wine	94:Armor Milk	95:Quick Chickn	96:Nimble Onion	97:Happy Cookie	98:Health Bread	99:Brain Food	100:Brave Apple	101:Lrg Mithril	102:Sml Mithril	103:Dark Matter	104:Iron Circlet	105:Steel Tiara	106:Swift Boots	107:Shadow Bowl	108:Dark Bowl	109:Loincloth	110:Power Undies	111:Mithril Dirk	112:Butter Knife	113:Killer Knife	114:Sneaky Knife	115:Joker Knife	116:CounterSword	117:Shiva Sword	118:Leviathan	119:Dark Sword	120:PhoenixSword	121:JusticeSword	122:Magic Rapier	123:Mist Rapier	124:Shiny Rapier	125:Dark Rapier	126:Luster Blade	127:Rune Blade	128:Photon Blade	129:Venom Blade	130:Force Blade	131:Nelson Lance	132:Holy Lance	133:Dragon Lance	134:Ultra Lance	135:Silver Spear	136:CounterSpear	137:Rune Spear	138:Beast Spear	139:Comet Spear	140:Holy Halberd	141:Star Halberd	142:Ark Halberd	143:Dark Halberd	144:Heat Axe	145:Gigantic Axe	146:Sharp Axe	147:Gaia Axe	148:Sorrow Axe	149:Accurate Axe	150:Super Axe	151:Arrow Axe	152:Ultra Axe	153:Saint's Mace	154:Revenge Mace	155:Power Hammer	156:Macho Maul	157:Mithril Claw	158:Tiger Claw	159:Berserk Claw	160:Pokey Claw	161:Spiked Glove	162:Muscle Glove	163:Spark Glove	164:Magna Glove	165:Pretty Glove	166:Giant Cestus	167:Mist Cestus	168:Wire Cestus	169:Holy Cestus	170:Torture Rod	171:Sleepy Rod	172:Soul Rod	173:Tiamat Rod	174:Demon Rod	175:Jester Wand	176:Jewel Wand	177:Witch Wand	178:Spark Wand	179:Wendigo Wand	180:Tornado Ankh	181:Silence Ankh	182:Blessed Ankh	183:Holy Ankh	184:Moon Bow	185:Dragon Bow	186:Breaker Bow	187:Kantar's Bow	188:Caylon's Bow	189:Hunter X-Bow	190:Flame X-Bow	191:Sonic X-Bow	192:Needle X-Bow	193:Magnum Bow	194:Storm Bow	195:Meteor Bow	196:Pulsar Bow	197:Wind Cutter	198:Bone Eater	199:Rumbling Sea	200:Kusanagi	201:Muramasa	202:Cross Star	203:Fox Shuriken	204:Shaken	205:Deadly Star	206:Octagon Star	207:Wind Star	208:Metal Wing	209:Silver Wing	210:Battle Wing	211:Silk Wing	212:Sonic Wing	213:Cosmic Wing	214:Zero Wing	215:Stealth Wing	216:Light Anchor	217:Heavy Anchor	218:Power Anchor	219:Spin Anchor	220:Crash Anchor	221:Grav Anchor	222:Cut Flower	223:Chicken Feed	224:Volcano Wand	225:Large Egg	226:Ship's Key	227:Statue Gem	228:Mitra Ankh	229:Elbesem Orb	230:Divine Cane	231:Negate Cane	232:Spark Blade	233:Hill Rn Map	234:Blue Rn Map	235:Middle Rn Map	236:Desert Rn Map	237:Tower Rn Map	238:Kingdom Rn Map	239:Elbesem Orb 2	254:Pen Beak
+=sf1.spells	1:Blaze	2:Freeze	3:Spark	4:Tornado	5:Soul Stl	6:Inferno	7:Support	8:Slow	9:Pacify	10:Resist	11:Attack	12:Dispel	13:Confuse	14:Sleep	15:Charm	16:Tsunami	17:Heal	18:Aura	19:Chant	20:Antidote	21:Return	38:Phoenix	39:Wendigo	40:Tiamat	41:Tanatos
+=sf1.learn	0:None	1:Blaze	2:Freeze	3:Spark	4:Tornado	5:Soul Stl	6:Inferno	7:Support	8:Slow	9:Pacify	10:Resist	11:Attack	12:Dispel	13:Confuse	14:Sleep	15:Charm	16:Tsunami	17:Heal	18:Aura	19:Chant	20:Antidote	21:Return	38:Phoenix	39:Wendigo	40:Tiamat	41:Tanatos
+=sf2.who	0:Synbios	1:Dantares	2:Masqurin	3:Grace	4:Hayward	5:Obright	6:Irene	7:Julian	8:Cybel	9:Eldar	10:Kahn	11:Noon	12:Justin	13:Horst	14:Penn	15:Ratchet	16:Frank	17:Hagane	18:Murasame	19:Fynnding	20:Medion	21:Campbell	22:Syntesis	23:Uryudo	24:Waltz	25:Rock	26:Bernard	27:Zero	28:Hazuki	29:David	30:Hedva	31:Julian 2	32:Donhort	33:Hera	34:Robby	35:Arthur	36:Garosh	37:Jade	38:Penko	39:Pappets
+=sf2.classes	0:Swordsman	1:Knight	2:Warrior	3:Priest	4:Magician	5:Archer	6:Monk	7:Birdsoldier	8:Ranger	9:Penguin	10:Steam Soldier	11:Werewolf	12:Ninja Tyro	13:Kunoichi	14:Elven Ranger	15:Shaman	16:Mecha Bot	17:Metal Driver	18:Penguin 2	19:Trainer	32:Hero	33:Cavalier	34:Gladiator	35:Cleric	36:Wizard	37:Sniper	38:Master Monk	39:Birdknight	40:Bow Knight	41:Dynamo	42:Steam Knight	43:Wolf Baron	44:Ninja	45:Ninja 2	46:Striker	47:Summoner	48:Mecha Soldier	49:Gunner	50:Diva	51:Beast Tamer	52:Godchild	64:Light Apostle	65:Paladin	66:Berserker	67:Paladin 2	68:Sorcerer	69:Sumonner
+=sf2.items	1:Bronze Knife	2:Steel Knife	3:Hunter Knife	4:Steel Sword	5:Broad Sword	6:Bastard Sword	7:Great Sword	8:Epee	9:Foil	10:Rapier	11:Iron Blade	12:Battle Blade	13:Steel Blade	14:Small Katana	15:Ninja Katana	16:Steel Ninjato	17:Bronze Lance	18:Iron Lance	19:Heavy Lance	20:Steel Lance	21:Spear	22:Power Spear	23:Battle Spear	24:Halberd	25:Heavy Halberd	26:Poleaxe	27:Small Axe	28:Power Axe	29:Battle Axe	30:Great Axe	31:Tomahawk	32:Power Hatchet	33:Battle Hatchet	34:Mace	35:Flail	36:Battle Mace	37:Bronze Claw	38:Iron Claw	39:Steel Claw	40:Battle Claw	41:Leather Glove	42:Iron Glove	43:Steel Glove	44:Cestus	45:Iron Cestus	46:Steel Cestus	47:Wooden Rod	48:Bronze Rod	49:Talisman Rod	50:Small Wand	51:Magic Wand	52:Anger Wand	53:Power Ankh	54:Saint Ankh	55:Mystery Ankh	56:Wooden Arrow	57:Steel Arrow	58:Robin Arrow	59:King Arrow	60:Light Quarrel	61:Middle Quarrel	62:Heavy Quarrel	63:Assault Shell	64:Great Shell	65:Buster Shot	66:Scimitar	67:Chaos Ring	68:Power Ring	69:Protect Ring	70:Magic Ring	71:Gale Ring	72:Attack Ring	73:Master Ring	74:Silver Ring	75:Life Ring	76:Running Ring	77:White Ring	78:Black Ring	79:Evil Ring	80:Artemis Pin	81:Apollo Pin	82:Battle Bracer	83:Protect Bracer	84:Medical Herb	85:Healing Drop	86:Potion	87:Healing Rain	88:Goddess Tear	89:Light of Hope	90:Antidote Herb	91:Fairy Powder	92:Angel Wing	93:Power Wine	94:Protect Milk	95:Quick Chicken	96:Running Pepper	97:Lucky Cookie	98:Health Bread	99:Bright Honey	100:Brave Apple	101:Large Mithril	102:Small Mithril	103:Dark Matter	104:Platina Circlet	105:Royal Tiara	106:Swift Boots	107:Shadow Helm	108:Dark Helmet	109:Loincloth	110:Power Undies	111:Mithril Dirk	112:Butterfly Knife	113:Assassin Knife	114:Thief Knife	115:Joker Knife	116:Counter Sword	117:Shiva Sword	118:Leviathan	119:Dark Sword	120:Phoenix Sword	121:Justice Sword	122:Mist Rapier	123:Magic Rapier	124:Shiny Rapier	125:Final Rapier	126:Luster Blade	127:Rune Blade	128:Photon Blade	129:Venom Blade	130:Force Blade	131:Gale Lance	132:Holy Lance	133:Dragon Lance	134:Gungnir	135:Silver Spear	136:Counter Spear	137:Rune Spear	138:Beast Spear	139:Comet Spear	140:Holy Halberd	141:Lord Halberd	142:Ark Halberd	143:Dark Halberd	144:Heat Axe	145:Giant Axe	146:Dragon Axe	147:Gaia Axe	148:Evil Axe	149:Rune Tomahawk	150:Killer Hatchet	151:Sky Tomahawk	152:Ultra Tomahawk	153:Saint Mace	154:Revenge Mace	155:Thor Hammer	156:Macho Mace	157:Mithril Claw	158:Tiger Claw	159:Berserk Claw	160:Digitalis Claw	161:Spiked Glove	162:Muscle Glove	163:Spark Glove	164:Magna Glove	165:Pretty Glove	166:Giant Cestus	167:Mist Cestus	168:Wire Cestus	169:Dragon Cestus	170:Torture Rod	171:Sleepy Rod	172:Alchemy Rod	173:Crystal Rod	174:Demon Rod	175:Jester Wand	176:Charm Wand	177:Witch Wand	178:Pyra's Wand	179:Wendigo Wand	180:Druid Ankh	181:Silence Ankh	182:Blessed Ankh	183:Holy Ankh	184:Moonlight Arrow	185:Dragon Arrow	186:Breaker Arrow	187:Cantarella	188:Moogie Arrow	189:Mithril Quarrel	190:Flame Quarrel	191:Sonic Quarrel	192:Needle Quarrel	193:Magnum Shell	194:Storm Shot	195:Meteor Shot	196:Cold Blood	197:Wind Cutter	198:Bone Eater	199:Rumbling Sea	200:Kusanagi	201:Muramasa	202:Cross Shuriken	203:Fox Shuriken	204:Shaken	205:Spark Shuriken	206:Octagon Star	207:Wind Shuriken	208:Metal Wing	209:Silver Wing	210:Battle Wing	211:Sylph Wing	212:Sonic Wing	213:Cosmic Wing	214:Zero Wing	215:Stealth Wing	216:Light Anchor	217:Heavy Anchor	218:Power Anchor	219:Spin Anchor	220:Crash Anchor	221:Gravity Anchor	222:Cut Flowers	223:Chicken Feed	224:Volcanon Wand	225:Large Egg	226:Ship Key	227:Statue Gem	228:Mitra Ankh	229:Saraband Key	230:Divine Cane	231:Hell Rod	232:Penko Beak	233:Lake Ruins Map	234:River Map	235:Beach Map	236:Treasury Map	237:Border Map	238:Subsurface Map	239:Elbesem Orb	240:Barrand Key	241:Robot Eye	242:Secret Key	243:Freeze Orb	244:God Rapier	245:Thunder Wand	246:Dragon Rod	247:Earth Rod	248:Chain Whip	249:Queen Whip	250:Love Whip	251:Jester Whip	252:Silver Beak	253:Golden Beak	254:Penguin Beak
+=sf2.bag	0:Nothing	1:Bronze Knife	2:Steel Knife	3:Hunter Knife	4:Steel Sword	5:Broad Sword	6:Bastard Sword	7:Great Sword	8:Epee	9:Foil	10:Rapier	11:Iron Blade	12:Battle Blade	13:Steel Blade	14:Small Katana	15:Ninja Katana	16:Steel Ninjato	17:Bronze Lance	18:Iron Lance	19:Heavy Lance	20:Steel Lance	21:Spear	22:Power Spear	23:Battle Spear	24:Halberd	25:Heavy Halberd	26:Poleaxe	27:Small Axe	28:Power Axe	29:Battle Axe	30:Great Axe	31:Tomahawk	32:Power Hatchet	33:Battle Hatchet	34:Mace	35:Flail	36:Battle Mace	37:Bronze Claw	38:Iron Claw	39:Steel Claw	40:Battle Claw	41:Leather Glove	42:Iron Glove	43:Steel Glove	44:Cestus	45:Iron Cestus	46:Steel Cestus	47:Wooden Rod	48:Bronze Rod	49:Talisman Rod	50:Small Wand	51:Magic Wand	52:Anger Wand	53:Power Ankh	54:Saint Ankh	55:Mystery Ankh	56:Wooden Arrow	57:Steel Arrow	58:Robin Arrow	59:King Arrow	60:Light Quarrel	61:Middle Quarrel	62:Heavy Quarrel	63:Assault Shell	64:Great Shell	65:Buster Shot	66:Scimitar	67:Chaos Ring	68:Power Ring	69:Protect Ring	70:Magic Ring	71:Gale Ring	72:Attack Ring	73:Master Ring	74:Silver Ring	75:Life Ring	76:Running Ring	77:White Ring	78:Black Ring	79:Evil Ring	80:Artemis Pin	81:Apollo Pin	82:Battle Bracer	83:Protect Bracer	84:Medical Herb	85:Healing Drop	86:Potion	87:Healing Rain	88:Goddess Tear	89:Light of Hope	90:Antidote Herb	91:Fairy Powder	92:Angel Wing	93:Power Wine	94:Protect Milk	95:Quick Chicken	96:Running Pepper	97:Lucky Cookie	98:Health Bread	99:Bright Honey	100:Brave Apple	101:Large Mithril	102:Small Mithril	103:Dark Matter	104:Platina Circlet	105:Royal Tiara	106:Swift Boots	107:Shadow Helm	108:Dark Helmet	109:Loincloth	110:Power Undies	111:Mithril Dirk	112:Butterfly Knife	113:Assassin Knife	114:Thief Knife	115:Joker Knife	116:Counter Sword	117:Shiva Sword	118:Leviathan	119:Dark Sword	120:Phoenix Sword	121:Justice Sword	122:Mist Rapier	123:Magic Rapier	124:Shiny Rapier	125:Final Rapier	126:Luster Blade	127:Rune Blade	128:Photon Blade	129:Venom Blade	130:Force Blade	131:Gale Lance	132:Holy Lance	133:Dragon Lance	134:Gungnir	135:Silver Spear	136:Counter Spear	137:Rune Spear	138:Beast Spear	139:Comet Spear	140:Holy Halberd	141:Lord Halberd	142:Ark Halberd	143:Dark Halberd	144:Heat Axe	145:Giant Axe	146:Dragon Axe	147:Gaia Axe	148:Evil Axe	149:Rune Tomahawk	150:Killer Hatchet	151:Sky Tomahawk	152:Ultra Tomahawk	153:Saint Mace	154:Revenge Mace	155:Thor Hammer	156:Macho Mace	157:Mithril Claw	158:Tiger Claw	159:Berserk Claw	160:Digitalis Claw	161:Spiked Glove	162:Muscle Glove	163:Spark Glove	164:Magna Glove	165:Pretty Glove	166:Giant Cestus	167:Mist Cestus	168:Wire Cestus	169:Dragon Cestus	170:Torture Rod	171:Sleepy Rod	172:Alchemy Rod	173:Crystal Rod	174:Demon Rod	175:Jester Wand	176:Charm Wand	177:Witch Wand	178:Pyra's Wand	179:Wendigo Wand	180:Druid Ankh	181:Silence Ankh	182:Blessed Ankh	183:Holy Ankh	184:Moonlight Arrow	185:Dragon Arrow	186:Breaker Arrow	187:Cantarella	188:Moogie Arrow	189:Mithril Quarrel	190:Flame Quarrel	191:Sonic Quarrel	192:Needle Quarrel	193:Magnum Shell	194:Storm Shot	195:Meteor Shot	196:Cold Blood	197:Wind Cutter	198:Bone Eater	199:Rumbling Sea	200:Kusanagi	201:Muramasa	202:Cross Shuriken	203:Fox Shuriken	204:Shaken	205:Spark Shuriken	206:Octagon Star	207:Wind Shuriken	208:Metal Wing	209:Silver Wing	210:Battle Wing	211:Sylph Wing	212:Sonic Wing	213:Cosmic Wing	214:Zero Wing	215:Stealth Wing	216:Light Anchor	217:Heavy Anchor	218:Power Anchor	219:Spin Anchor	220:Crash Anchor	221:Gravity Anchor	222:Cut Flowers	223:Chicken Feed	224:Volcanon Wand	225:Large Egg	226:Ship Key	227:Statue Gem	228:Mitra Ankh	229:Saraband Key	230:Divine Cane	231:Hell Rod	232:Penko Beak	233:Lake Ruins Map	234:River Map	235:Beach Map	236:Treasury Map	237:Border Map	238:Subsurface Map	239:Elbesem Orb	240:Barrand Key	241:Robot Eye	242:Secret Key	243:Freeze Orb	244:God Rapier	245:Thunder Wand	246:Dragon Rod	247:Earth Rod	248:Chain Whip	249:Queen Whip	250:Love Whip	251:Jester Whip	252:Silver Beak	253:Golden Beak	254:Penguin Beak
+=sf2.spells	1:Blaze	2:Freeze	3:Spark	4:Tornado	5:Soul Steal	6:Inferno	7:Support	8:Slow	9:Pacify	10:Resist	11:Attack	12:Dispel	13:Confuse	14:Sleep	15:Charm	16:Tsunami	17:Heal	18:Aura	19:Chant	20:Antidote	21:Egress	38:Phoenix	39:Wendigo	40:Tiamat	41:Thanatos	52:Thor	53:Zephyrus	54:Golem	55:Hell Dragon	59:Fake Charm
+=sf2.learn	0:None	1:Blaze	2:Freeze	3:Spark	4:Tornado	5:Soul Steal	6:Inferno	7:Support	8:Slow	9:Pacify	10:Resist	11:Attack	12:Dispel	13:Confuse	14:Sleep	15:Charm	16:Tsunami	17:Heal	18:Aura	19:Chant	20:Antidote	21:Egress	38:Phoenix	39:Wendigo	40:Tiamat	41:Thanatos	52:Thor	53:Zephyrus	54:Golem	55:Hell Dragon	59:Fake Charm
+=sf3.who	0:Synbios	1:Dantares	2:Masqurin	3:Grace	4:Hayward	5:Obright	6:Irene	7:Julian	8:Cybel	9:Eldar	10:Kahn	11:Noon	12:Justin	13:Horst	14:Penn	15:Ratchet	16:Frank	17:Hagane	18:Murasame	19:Fynnding	20:Medion	21:Campbell	22:Syntesis	23:Uryudo	24:Waltz	25:Rock	26:Bernard	27:Zero	28:Hazuki	29:David	30:Hedva	31:Gracia	32:Donhort	33:Hera	34:Robby	35:Arthur	36:Garosh	37:Jade	38:Penko	39:Pappets	40:Kate	41:Rogan	42:Edmund	43:Isabella	44:Brigit	45:Cyclops	46:Rollie	47:Thousand	48:Leon	49:Honesty	50:Produn	51:Harold	52:Pendolf	53:Spiriel	54:Jubei	55:Primula	56:Marky	57:Turk	58:Unoma
+=sf3.classes	0:Swordsman	1:Knight	2:Warrior	3:Priest	4:Magician	5:Archer	6:Monk	7:Birdsoldier	8:Ranger	9:Penguin	10:Steam Soldier	11:Werewolf	12:Ninja Tyro	13:Kunoichi	14:Elven Ranger	15:Shaman	16:Mecha Bot	17:Metal Driver	18:Penguin 2	19:Trainer	20:Child	21:Officer	22:Royal Youth	23:Dragon Child	24:Unicorn Filly	25:Dragon	26:Lion Soldier	27:Pegasus	28:Penguin 3	29:Samurai Tyro	30:Sprite	31:Harridan	32:Hero	33:Cavalier	34:Gladiator	35:Cleric	36:Wizard	37:Sniper	38:Master Monk	39:Birdknight	40:Bow Knight	41:Dynamo	42:Steam Knight	43:Wolf Baron	44:Ninja	45:Ninja 2	46:Striker	47:Summoner	48:Mecha Soldier	49:Gunner	50:Diva	51:Beast Tamer	52:Godchild	53:Commander	54:Princess	55:Dragonman	56:Unicorn	57:White Dragon	58:Lion Warrior	59:Pegasus Knight	60:Scholar	61:Samurai	62:Fairy	63:Witch	64:Ogre Rider	65:Master	66:Rider	67:Monk 2	72:Champion	73:Paladin	74:High Wizard	75:Bishop	76:Bow Master	77:Baron	78:Fist Master	79:Wing Lord	80:Saint	81:Buster Knight	82:Emperor	83:Steam Baron	84:Berserker	85:Master Ninja	86:Commando	87:Sorceress	88:Innovator	89:Mecha God	90:Magic Knight	91:Buster	92:Queen	93:Beast Master	94:General	95:Light Princess	96:Dragon Master	97:Unicorn Queen	98:Sacred Dragon	99:Lion King	100:Pegasus Lord	101:Professor	102:Taisho	103:Light Fairy	104:Enchantress	105:Mad Rider	106:Hermit
+=sf3.items	1:Bronze Knife	2:Steel Knife	3:Hunter Knife	4:Steel Sword	5:Broad Sword	6:Bastard Sword	7:Great Sword	8:Epee	9:Foil	10:Rapier	11:Iron Blade	12:Battle Blade	13:Steel Blade	14:Small Katana	15:Ninja Katana	16:Steel Ninjato	17:Bronze Lance	18:Iron Lance	19:Heavy Lance	20:Steel Lance	21:Spear	22:Power Spear	23:Battle Spear	24:Halberd	25:Heavy Halberd	26:Poleaxe	27:Small Axe	28:Power Axe	29:Battle Axe	30:Great Axe	31:Tomahawk	32:Power Hatchet	33:Battle Hatchet	34:Mace	35:Flail	36:Battle Mace	37:Bronze Claw	38:Iron Claw	39:Steel Claw	40:Battle Claw	41:Leather Glove	42:Iron Glove	43:Steel Glove	44:Cestus	45:Iron Cestus	46:Steel Cestus	47:Wooden Rod	48:Bronze Rod	49:Talisman Rod	50:Small Wand	51:Magic Wand	52:Anger Wand	53:Power Ankh	54:Saint Ankh	55:Mystery Ankh	56:Wooden Arrow	57:Steel Arrow	58:Robin Arrow	59:King Arrow	60:Light Quarrel	61:Middle Quarrel	62:Heavy Quarrel	63:Assault Shell	64:Great Shell	65:Buster Shot	66:Scimitar	67:Chaos Ring	68:Power Ring	69:Protect Ring	70:Magic Ring	71:Gale Ring	72:Attack Ring	73:Master Ring	74:Silver Ring	75:Life Ring	76:Running Ring	77:White Ring	78:Black Ring	79:Evil Ring	80:Artemis Pin	81:Apollo Pin	82:Battle Bracer	83:Protect Bracer	84:Medical Herb	85:Healing Drop	86:Potion	87:Healing Rain	88:Goddess Tear	89:Light of Hope	90:Antidote Herb	91:Fairy Powder	92:Angel Wing	93:Power Wine	94:Protect Milk	95:Quick Chicken	96:Running Pepper	97:Lucky Cookie	98:Health Bread	99:Bright Honey	100:Brave Apple	101:Large Mithril	102:Small Mithril	103:Dark Matter	104:Platina Circlet	105:Royal Tiara	106:Swift Boots	107:Shadow Helm	108:Dark Helmet	109:Loincloth	110:Power Undies	111:Mithril Dirk	112:Butterfly Knife	113:Assassin Knife	114:Thief Knife	115:Joker Knife	116:Counter Sword	117:Shiva Sword	118:Leviathan	119:Dark Sword	120:Phoenix Sword	121:Justice Sword	122:Mist Rapier	123:Magic Rapier	124:Shiny Rapier	125:Final Rapier	126:Luster Blade	127:Rune Blade	128:Photon Blade	129:Venom Blade	130:Force Blade	131:Gale Lance	132:Holy Lance	133:Dragon Lance	134:Gungnir	135:Silver Spear	136:Counter Spear	137:Rune Spear	138:Beast Spear	139:Comet Spear	140:Holy Halberd	141:Lord Halberd	142:Ark Halberd	143:Dark Halberd	144:Heat Axe	145:Giant Axe	146:Dragon Axe	147:Gaia Axe	148:Evil Axe	149:Rune Tomahawk	150:Killer Hatchet	151:Sky Tomahawk	152:Ultra Tomahawk	153:Saint Mace	154:Revenge Mace	155:Thor Hammer	156:Macho Mace	157:Mithril Claw	158:Tiger Claw	159:Berserk Claw	160:Digitalis Claw	161:Spiked Glove	162:Muscle Glove	163:Spark Glove	164:Magna Glove	165:Pretty Glove	166:Giant Cestus	167:Mist Cestus	168:Wire Cestus	169:Dragon Cestus	170:Torture Rod	171:Sleepy Rod	172:Alchemy Rod	173:Crystal Rod	174:Demon Rod	175:Jester Wand	176:Charm Wand	177:Witch Wand	178:Pyra's Wand	179:Wendigo Wand	180:Druid Ankh	181:Silence Ankh	182:Blessed Ankh	183:Holy Ankh	184:Moonlight Arrow	185:Dragon Arrow	186:Breaker Arrow	187:Cantarella	188:Moogie Arrow	189:Mithril Quarrel	190:Flame Quarrel	191:Sonic Quarrel	192:Needle Quarrel	193:Magnum Shell	194:Storm Shot	195:Meteor Shot	196:Cold Blood	197:Wind Cutter	198:Bone Eater	199:Rumbling Sea	200:Kusanagi	201:Muramasa	202:Cross Shuriken	203:Fox Shuriken	204:Shaken	205:Spark Shuriken	206:Octagon Star	207:Wind Shuriken	208:Metal Wing	209:Silver Wing	210:Battle Wing	211:Sylph Wing	212:Sonic Wing	213:Cosmic Wing	214:Zero Wing	215:Stealth Wing	216:Light Anchor	217:Heavy Anchor	218:Power Anchor	219:Spin Anchor	220:Crash Anchor	221:Gravity Anchor	222:Cut Flowers	223:Chicken Feed	224:Volcanon Wand	225:Large Egg	226:Ship Key	227:Statue Gem	228:Mitra Ankh	229:Saraband Key	230:Divine Cane	231:Hell Rod	232:Penko Beak	233:Gateway Map	234:Cave Ruins Map	235:Mountain Map	236:Dark Ruins Map	237:Mine Map	238:Armoury Map	239:Elbesem Orb	240:Barrand Key	241:Robot Eye	242:Secret Key	243:Freeze Orb	244:God Rapier	245:Thunder Wand	246:Dragon Rod	247:Earth Rod	248:Chain Whip	249:Queen Whip	250:Love Whip	251:Jester Whip	252:Silver Beak	253:Golden Beak	254:Penguin Beak	256:Staff of Besem	257:Unicorn Horn	258:Unicorn Horn 2	259:Dragon Talon	260:Dragon Talon 2	261:Reaper Knife	262:Lord Sword	263:Nebula Rapier	264:Varion Blade	265:Masamune	266:Full Metal Wing	267:Bozon Lance	268:Mercurius	269:Buster Halberd	270:Apollo Axe	271:Flame Hatchet	272:Geo Hammer	273:Plasma Anchor	274:Gehenna Claw	275:Cocytus Glove	276:Aura Cestus	277:Rod of Will	278:Eternal Wand	279:Golgotha Ankh	280:Sagittarius	281:Doppler Quarrel	282:Hot Rod Shell	283:Dark Shuriken	284:Rainbow Beak	285:Silk Whip	286:Orichalcum	287:Shining Sword	288:Ark Rapier	289:Dragonman Claw	290:Chaos Blade	291:Raphael Ankh	292:Abyss Wand	293:Murasame	294:Divine Wind Fan	295:Halberod	296:Delicious Meat	297:Chaos Mobius	298:Staff of Besem 2
+=sf3.bag	0:Nothing	1:Bronze Knife	2:Steel Knife	3:Hunter Knife	4:Steel Sword	5:Broad Sword	6:Bastard Sword	7:Great Sword	8:Epee	9:Foil	10:Rapier	11:Iron Blade	12:Battle Blade	13:Steel Blade	14:Small Katana	15:Ninja Katana	16:Steel Ninjato	17:Bronze Lance	18:Iron Lance	19:Heavy Lance	20:Steel Lance	21:Spear	22:Power Spear	23:Battle Spear	24:Halberd	25:Heavy Halberd	26:Poleaxe	27:Small Axe	28:Power Axe	29:Battle Axe	30:Great Axe	31:Tomahawk	32:Power Hatchet	33:Battle Hatchet	34:Mace	35:Flail	36:Battle Mace	37:Bronze Claw	38:Iron Claw	39:Steel Claw	40:Battle Claw	41:Leather Glove	42:Iron Glove	43:Steel Glove	44:Cestus	45:Iron Cestus	46:Steel Cestus	47:Wooden Rod	48:Bronze Rod	49:Talisman Rod	50:Small Wand	51:Magic Wand	52:Anger Wand	53:Power Ankh	54:Saint Ankh	55:Mystery Ankh	56:Wooden Arrow	57:Steel Arrow	58:Robin Arrow	59:King Arrow	60:Light Quarrel	61:Middle Quarrel	62:Heavy Quarrel	63:Assault Shell	64:Great Shell	65:Buster Shot	66:Scimitar	67:Chaos Ring	68:Power Ring	69:Protect Ring	70:Magic Ring	71:Gale Ring	72:Attack Ring	73:Master Ring	74:Silver Ring	75:Life Ring	76:Running Ring	77:White Ring	78:Black Ring	79:Evil Ring	80:Artemis Pin	81:Apollo Pin	82:Battle Bracer	83:Protect Bracer	84:Medical Herb	85:Healing Drop	86:Potion	87:Healing Rain	88:Goddess Tear	89:Light of Hope	90:Antidote Herb	91:Fairy Powder	92:Angel Wing	93:Power Wine	94:Protect Milk	95:Quick Chicken	96:Running Pepper	97:Lucky Cookie	98:Health Bread	99:Bright Honey	100:Brave Apple	101:Large Mithril	102:Small Mithril	103:Dark Matter	104:Platina Circlet	105:Royal Tiara	106:Swift Boots	107:Shadow Helm	108:Dark Helmet	109:Loincloth	110:Power Undies	111:Mithril Dirk	112:Butterfly Knife	113:Assassin Knife	114:Thief Knife	115:Joker Knife	116:Counter Sword	117:Shiva Sword	118:Leviathan	119:Dark Sword	120:Phoenix Sword	121:Justice Sword	122:Mist Rapier	123:Magic Rapier	124:Shiny Rapier	125:Final Rapier	126:Luster Blade	127:Rune Blade	128:Photon Blade	129:Venom Blade	130:Force Blade	131:Gale Lance	132:Holy Lance	133:Dragon Lance	134:Gungnir	135:Silver Spear	136:Counter Spear	137:Rune Spear	138:Beast Spear	139:Comet Spear	140:Holy Halberd	141:Lord Halberd	142:Ark Halberd	143:Dark Halberd	144:Heat Axe	145:Giant Axe	146:Dragon Axe	147:Gaia Axe	148:Evil Axe	149:Rune Tomahawk	150:Killer Hatchet	151:Sky Tomahawk	152:Ultra Tomahawk	153:Saint Mace	154:Revenge Mace	155:Thor Hammer	156:Macho Mace	157:Mithril Claw	158:Tiger Claw	159:Berserk Claw	160:Digitalis Claw	161:Spiked Glove	162:Muscle Glove	163:Spark Glove	164:Magna Glove	165:Pretty Glove	166:Giant Cestus	167:Mist Cestus	168:Wire Cestus	169:Dragon Cestus	170:Torture Rod	171:Sleepy Rod	172:Alchemy Rod	173:Crystal Rod	174:Demon Rod	175:Jester Wand	176:Charm Wand	177:Witch Wand	178:Pyra's Wand	179:Wendigo Wand	180:Druid Ankh	181:Silence Ankh	182:Blessed Ankh	183:Holy Ankh	184:Moonlight Arrow	185:Dragon Arrow	186:Breaker Arrow	187:Cantarella	188:Moogie Arrow	189:Mithril Quarrel	190:Flame Quarrel	191:Sonic Quarrel	192:Needle Quarrel	193:Magnum Shell	194:Storm Shot	195:Meteor Shot	196:Cold Blood	197:Wind Cutter	198:Bone Eater	199:Rumbling Sea	200:Kusanagi	201:Muramasa	202:Cross Shuriken	203:Fox Shuriken	204:Shaken	205:Spark Shuriken	206:Octagon Star	207:Wind Shuriken	208:Metal Wing	209:Silver Wing	210:Battle Wing	211:Sylph Wing	212:Sonic Wing	213:Cosmic Wing	214:Zero Wing	215:Stealth Wing	216:Light Anchor	217:Heavy Anchor	218:Power Anchor	219:Spin Anchor	220:Crash Anchor	221:Gravity Anchor	222:Cut Flowers	223:Chicken Feed	224:Volcanon Wand	225:Large Egg	226:Ship Key	227:Statue Gem	228:Mitra Ankh	229:Saraband Key	230:Divine Cane	231:Hell Rod	232:Penko Beak	233:Gateway Map	234:Cave Ruins Map	235:Mountain Map	236:Dark Ruins Map	237:Mine Map	238:Armoury Map	239:Elbesem Orb	240:Barrand Key	241:Robot Eye	242:Secret Key	243:Freeze Orb	244:God Rapier	245:Thunder Wand	246:Dragon Rod	247:Earth Rod	248:Chain Whip	249:Queen Whip	250:Love Whip	251:Jester Whip	252:Silver Beak	253:Golden Beak	254:Penguin Beak	256:Staff of Besem	257:Unicorn Horn	258:Unicorn Horn 2	259:Dragon Talon	260:Dragon Talon 2	261:Reaper Knife	262:Lord Sword	263:Nebula Rapier	264:Varion Blade	265:Masamune	266:Full Metal Wing	267:Bozon Lance	268:Mercurius	269:Buster Halberd	270:Apollo Axe	271:Flame Hatchet	272:Geo Hammer	273:Plasma Anchor	274:Gehenna Claw	275:Cocytus Glove	276:Aura Cestus	277:Rod of Will	278:Eternal Wand	279:Golgotha Ankh	280:Sagittarius	281:Doppler Quarrel	282:Hot Rod Shell	283:Dark Shuriken	284:Rainbow Beak	285:Silk Whip	286:Orichalcum	287:Shining Sword	288:Ark Rapier	289:Dragonman Claw	290:Chaos Blade	291:Raphael Ankh	292:Abyss Wand	293:Murasame	294:Divine Wind Fan	295:Halberod	296:Delicious Meat	297:Chaos Mobius	298:Staff of Besem 2
+=sf3.spells	1:Blaze	2:Freeze	3:Spark	4:Tornado	5:Soul Steal	6:Inferno	7:Support	8:Slow	9:Shining	10:Resist	11:Attack	12:Dispel	13:Confuse	14:Sleep	15:Charm	16:Drain	17:Heal	18:Aura	19:Chant	20:Antidote	21:Egress	38:Phoenix	39:Wendigo	40:Tiamat	41:Thanatos	52:Thor	53:Zephyrus	54:Golem	55:Hell Dragon	59:Fake Charm	62:Proserpina	63:Demon King	64:Penko	65:Penn	67:Wind Storm	68:Keppyoudo	70:Blessing	71:Chaos Gate
+=sf3.learn	0:None	1:Blaze	2:Freeze	3:Spark	4:Tornado	5:Soul Steal	6:Inferno	7:Support	8:Slow	9:Shining	10:Resist	11:Attack	12:Dispel	13:Confuse	14:Sleep	15:Charm	16:Drain	17:Heal	18:Aura	19:Chant	20:Antidote	21:Egress	38:Phoenix	39:Wendigo	40:Tiamat	41:Thanatos	52:Thor	53:Zephyrus	54:Golem	55:Hell Dragon	59:Fake Charm	62:Proserpina	63:Demon King	64:Penko	65:Penn	67:Wind Storm	68:Keppyoudo	70:Blessing	71:Chaos Gate
+=sf.difficulty	0:Standard	16:Hard	32:Difficult	48:Insane
+=ark.classes	0:Swordsman	1:Shaman	2:Ninja	3:Dragon Warrior	4:Kunoichi	5:Magician	6:Halfling	7:Knight	8:Champion	9:Summoner	10:Master Ninja	11:Dragon Knight	12:Chief Kunoichi	13:Sorcerer	14:Berserker	15:Paladin
+=ark.items	0:Dagger	1:Shoto	2:Daito	3:Broadsword	4:Kotetsu	5:Kikuichimonji	6:Masamune	7:Kusanagi	8:Muramasa	9:Short Sword	10:Middle Sword	11:Long Sword	12:Steel Sword	13:Broad Sword	14:Buster Sword	15:Sacred Sword	16:Great Sword	17:Force Blade	18:Shining Sword	19:Dark Sword	20:Middle Axe	21:Power Axe	22:Battle Axe	23:Great Axe	24:Heat Axe	25:Runic Axe	26:Dragon Axe	27:Demon Axe	28:Wooden Staff	29:Bronze Staff	30:Iron Staff	31:Power Staff	32:Magic Wand	33:Amulet Staff	34:Saint Ankh	35:Rage Wand	36:Mystery Ankh	37:Demon Staff	38:Iron Claw	39:Power Claw	40:Battle Claw	41:Mithril Claw	42:Demon Claw	43:Ring Mail	44:Scale Mail	45:Chain Mail	46:Bronze Armor	47:Iron Armor	48:Steel Armor	49:Battle Armor	50:Mithril Mail	51:Dragon Mail	52:Shining Mail	53:Haunted Mail	54:Silk Robe	55:Feather Robe	56:Leather Robe	57:Druid's Robe	58:Fairy's Robe	59:Magical Robe	60:Hermit's Robe	61:Saint's Robe	62:Merlin's Robe	63:Angel's Robe	64:Demon's Robe	65:Leather Suit	66:Scale Suit	67:Chain Suit	68:Steel Suit	69:Disguise	70:Kasumi Attire	71:Hayate Attire	72:Dragon Suit	73:Leather Shell	74:Bronze Shell	75:Iron Shell	76:Battle Armor 2	77:Breast Plate	78:Mirror Plate	79:Spike Shell	80:Holy Plate	81:Dragon Shell	82:Force Shell	83:Leather Brace	84:Bronze Brace	85:Iron Brace	86:Power Brace	87:Battle Brace	88:Gauntlet	89:Shield Brace	90:War Brace	91:Runic Brace	92:Strike Sleeve	93:Dragon Sleeve	94:Small Shield	95:Middle Shield	96:Large Shield	97:Power Shield	98:Knight Shield	99:Sacred Mirror	100:Great Shield	101:Force Shield	102:Mesh Glove	103:Leather Glove	104:Chain Glove	105:Steel Glove	106:Shinobi Glove	107:Onmitsu Glove	108:Spike Glove	109:Iga Glove	110:Holy Circlet	111:Iron Circlet	112:Steel Circlet	113:Silver Tiara	114:Shield Tiara	115:Golden Tiara	116:Magic Circlet	117:Mithril Tiara	118:Royal Circlet	119:Demon Crown	120:Iron Helmet	121:Iron Mask	122:Steel Helmet	123:Shinobi Helm	124:Gold Helmet	125:Goblin Helmet	126:Fuma's Helmet	127:Demon's Mask	128:Power Ring	129:Shield Ring	130:Magic Ring	131:Artemis Ring	132:Mars Chain	133:Attack Ring	134:Master Ring	135:Wisdom Ring	136:Warrior Knife	137:Slash Dagger	138:Haste Ring	139:Royal Crest	140:Life Ring	141:Dragon Orb	142:Evil Ring	143:Holy Crest	144:Holy Pendant	145:Elemental Orb	146:Evil Orb	147:Turbo Boots	148:Energy Bread	149:Magic Nectar	150:Power Juice	151:Protect Milk	152:Quick Chicken	153:Critical Juice	154:Lucky Cookie	155:Arcane Garlic	156:Stamina Onion	157:Brave Apple	158:Herb	159:Potion	160:Elixir	161:Holy Rain	162:Goddess Tears	163:Light Of Hope	164:Antidote Herb	165:Fairy Powder	166:Angel Wing	167:Life Candle	168:Mithril Ore	169:Mithril Ingot	170:Snake Crest	171:Goat Crest	172:Eagle Crest	173:Gold Key	174:Crystal Key	175:Turtle Snacks	176:Old Key	177:Holy Water	178:Arcane Book	179:Clock Key	180:Magic Mattock	181:Gravity Stone	182:Stone Key	183:Aquamarine	184:Black Onyx	185:Opal	186:Ruby	187:Sapphire	188:Emerald	189:Diamond	190:Eyes Of Truth	191:Crystal Scale	192:Crystal Eyes	193:Crystal Guard	194:Crystal Staff	195:Crystal Jug	196:Lunar Shard	197:Solar Shard	198:Red Dagger	199:Aladdin Lamp	200:Crystal Jug (unused)	201:Squeaksandals	202:Pixie Bell	203:Cygnus Mallet (unused)	204:Giant Bomb (unused)	205:Shark Fins (unused)	206:Treasure Box (unused)	207:Courage Suit	208:Vigor Scarf	209:Spike Shield
+=ark.bag	4095:Nothing	0:Dagger	1:Shoto	2:Daito	3:Broadsword	4:Kotetsu	5:Kikuichimonji	6:Masamune	7:Kusanagi	8:Muramasa	9:Short Sword	10:Middle Sword	11:Long Sword	12:Steel Sword	13:Broad Sword	14:Buster Sword	15:Sacred Sword	16:Great Sword	17:Force Blade	18:Shining Sword	19:Dark Sword	20:Middle Axe	21:Power Axe	22:Battle Axe	23:Great Axe	24:Heat Axe	25:Runic Axe	26:Dragon Axe	27:Demon Axe	28:Wooden Staff	29:Bronze Staff	30:Iron Staff	31:Power Staff	32:Magic Wand	33:Amulet Staff	34:Saint Ankh	35:Rage Wand	36:Mystery Ankh	37:Demon Staff	38:Iron Claw	39:Power Claw	40:Battle Claw	41:Mithril Claw	42:Demon Claw	43:Ring Mail	44:Scale Mail	45:Chain Mail	46:Bronze Armor	47:Iron Armor	48:Steel Armor	49:Battle Armor	50:Mithril Mail	51:Dragon Mail	52:Shining Mail	53:Haunted Mail	54:Silk Robe	55:Feather Robe	56:Leather Robe	57:Druid's Robe	58:Fairy's Robe	59:Magical Robe	60:Hermit's Robe	61:Saint's Robe	62:Merlin's Robe	63:Angel's Robe	64:Demon's Robe	65:Leather Suit	66:Scale Suit	67:Chain Suit	68:Steel Suit	69:Disguise	70:Kasumi Attire	71:Hayate Attire	72:Dragon Suit	73:Leather Shell	74:Bronze Shell	75:Iron Shell	76:Battle Armor 2	77:Breast Plate	78:Mirror Plate	79:Spike Shell	80:Holy Plate	81:Dragon Shell	82:Force Shell	83:Leather Brace	84:Bronze Brace	85:Iron Brace	86:Power Brace	87:Battle Brace	88:Gauntlet	89:Shield Brace	90:War Brace	91:Runic Brace	92:Strike Sleeve	93:Dragon Sleeve	94:Small Shield	95:Middle Shield	96:Large Shield	97:Power Shield	98:Knight Shield	99:Sacred Mirror	100:Great Shield	101:Force Shield	102:Mesh Glove	103:Leather Glove	104:Chain Glove	105:Steel Glove	106:Shinobi Glove	107:Onmitsu Glove	108:Spike Glove	109:Iga Glove	110:Holy Circlet	111:Iron Circlet	112:Steel Circlet	113:Silver Tiara	114:Shield Tiara	115:Golden Tiara	116:Magic Circlet	117:Mithril Tiara	118:Royal Circlet	119:Demon Crown	120:Iron Helmet	121:Iron Mask	122:Steel Helmet	123:Shinobi Helm	124:Gold Helmet	125:Goblin Helmet	126:Fuma's Helmet	127:Demon's Mask	128:Power Ring	129:Shield Ring	130:Magic Ring	131:Artemis Ring	132:Mars Chain	133:Attack Ring	134:Master Ring	135:Wisdom Ring	136:Warrior Knife	137:Slash Dagger	138:Haste Ring	139:Royal Crest	140:Life Ring	141:Dragon Orb	142:Evil Ring	143:Holy Crest	144:Holy Pendant	145:Elemental Orb	146:Evil Orb	147:Turbo Boots	148:Energy Bread	149:Magic Nectar	150:Power Juice	151:Protect Milk	152:Quick Chicken	153:Critical Juice	154:Lucky Cookie	155:Arcane Garlic	156:Stamina Onion	157:Brave Apple	158:Herb	159:Potion	160:Elixir	161:Holy Rain	162:Goddess Tears	163:Light Of Hope	164:Antidote Herb	165:Fairy Powder	166:Angel Wing	167:Life Candle	168:Mithril Ore	169:Mithril Ingot	170:Snake Crest	171:Goat Crest	172:Eagle Crest	173:Gold Key	174:Crystal Key	175:Turtle Snacks	176:Old Key	177:Holy Water	178:Arcane Book	179:Clock Key	180:Magic Mattock	181:Gravity Stone	182:Stone Key	183:Aquamarine	184:Black Onyx	185:Opal	186:Ruby	187:Sapphire	188:Emerald	189:Diamond	190:Eyes Of Truth	191:Crystal Scale	192:Crystal Eyes	193:Crystal Guard	194:Crystal Staff	195:Crystal Jug	196:Lunar Shard	197:Solar Shard	198:Red Dagger	199:Aladdin Lamp	200:Crystal Jug (unused)	201:Squeaksandals	202:Pixie Bell	203:Cygnus Mallet (unused)	204:Giant Bomb (unused)	205:Shark Fins (unused)	206:Treasure Box (unused)	207:Courage Suit	208:Vigor Scarf	209:Spike Shield
+=ark.spells	0:Blaze	1:Freeze	2:Spark	3:Hell Blast	4:Inferno	5:Elemental	6:Brutal Fire	7:Lightning	8:Weasel Slash	9:Support	10:Slow	11:Attack	12:Elude	13:Confuse	14:Sleep	15:Soul Steal	16:Anti-Spell	17:Shield	18:Barrier	19:Negate	20:Swift Wind	21:Spider Thread	22:Ferocity	23:Ayakashi	24:Madness	25:Illusion	26:Spiritual	27:Talisman	28:God's Wind	29:Heal	30:Aura	31:Restore	32:Raise	33:Antidote	34:Healing	35:Praying	36:Revival	37:Antidote 2	38:Return	39:Suppress
+=ark.learn	255:None	0:Blaze	1:Freeze	2:Spark	3:Hell Blast	4:Inferno	5:Elemental	6:Brutal Fire	7:Lightning	8:Weasel Slash	9:Support	10:Slow	11:Attack	12:Elude	13:Confuse	14:Sleep	15:Soul Steal	16:Anti-Spell	17:Shield	18:Barrier	19:Negate	20:Swift Wind	21:Spider Thread	22:Ferocity	23:Ayakashi	24:Madness	25:Illusion	26:Spiritual	27:Talisman	28:God's Wind	29:Heal	30:Aura	31:Restore	32:Raise	33:Antidote	34:Healing	35:Praying	36:Revival	37:Antidote 2	38:Return	39:Suppress
+=act.areas	0:Act 1	2:Act 1 cleared	3:Act 2	4:Act 2 cleared
+=act.heim	0:Closed	1:Open	4:Cleared
+=act.difficulty	0:Not chosen	1:Beginner	2:Normal	3:Expert
+=act.magic	1:Magical Fire	2:Magical Stardust	3:Magical Aura	4:Magical Light
+=act.learn	0:None	1:Magical Fire	2:Magical Stardust	3:Magical Aura	4:Magical Light
+=act.items	5:Source of Life	6:Source of Magic	7:Loaf of Bread	8:Wheat	9:Herb	10:Bridge	11:Harmonious Music	13:Ancient Tablet	14:Magic Skull	15:Sheep's Fleece	18:Bomb!	19:Compass	20:Strength of Angel
+=act.bag	0:Nothing	5:Source of Life	6:Source of Magic	7:Loaf of Bread	8:Wheat	9:Herb	10:Bridge	11:Harmonious Music	13:Ancient Tablet	14:Magic Skull	15:Sheep's Fleece	18:Bomb!	19:Compass	20:Strength of Angel
+=act.pro	0:Locked	1:Unlocked
+=gaw.swords	1:Short Sword	2:Long Sword	3:Flame Sword
+=gaw.axes	0:None	1:Battle Axe	2:Golden Axe
+=gaw.magicScrolls	0:None	1:Level 1	2:Level 2
+=gaw.mails	1:Chain Mail	2:Plate Mail	3:Dragon Mail
+=gaw.shields	1:Small Shield	2:Knight's Shield	3:Dragon Shield
+sf1	Status	Gold	38	0	U32	0	999999	
+sf1	Status	Battle difficulty	1EF	0	u8	0	0	sf.difficulty
+sf1	Party	Level	242B	0	u8	1	99	
+sf1	Party	Experience	24AD	0	u8	0	99	
+sf1	Party	HP	249A	0	U16	0	999	
+sf1	Party	Highest HP	2428	0	U16	1	999	
+sf1	Party	MP	249C	0	u8	0	255	
+sf1	Party	Highest MP	242A	0	u8	0	255	
+sf1	Party	Attack	242C	0	u8	0	255	
+sf1	Party	Defense	242D	0	u8	0	255	
+sf1	Party	Agility	242E	0	u8	0	255	
+sf1	Party	Speed	242F	0	u8	0	255	
+sf1	Party	Luck	2430	0	u8	0	255	
+sf1	Party	Move	24A0	0	u8	0	15	
+sf1	Careers	Class	2490	0	shown8	0	0	sf1.classes
+sf1	Careers	Kills	2492	0	U16	0	1000	
+sf1	Careers	Losses	2491	0	u8	0	255	
+sf1	Gear	Weapon	2444	0	worn14	0	0	sf1.bag
+sf1	Gear	Accessory	2446	0	worn14	0	0	sf1.bag
+sf1	Gear	Item 1	2448	0	item14	0	0	sf1.items
+sf1	Gear	Item 1	2448	0	free14	0	0	sf1.bag
+sf1	Gear	Item 2	244A	0	item14	1	0	sf1.items
+sf1	Gear	Item 2	244A	0	free14	1	0	sf1.bag
+sf1	Gear	Item 3	244C	0	item14	2	0	sf1.items
+sf1	Gear	Item 3	244C	0	free14	2	0	sf1.bag
+sf1	Gear	Item 4	244E	0	item14	3	0	sf1.items
+sf1	Gear	Item 4	244E	0	free14	3	0	sf1.bag
+sf1	Spells	Spell 1	243C	0	spell2	0	0	sf1.spells
+sf1	Spells	Spell 1	243C	0	learn2	0	0	sf1.learn
+sf1	Spells	Level 1	243D	0	splevel	1	4	
+sf1	Spells	Spell 2	243E	0	spell2	1	0	sf1.spells
+sf1	Spells	Spell 2	243E	0	learn2	1	0	sf1.learn
+sf1	Spells	Level 2	243F	0	splevel	1	4	
+sf1	Spells	Spell 3	2440	0	spell2	2	0	sf1.spells
+sf1	Spells	Spell 3	2440	0	learn2	2	0	sf1.learn
+sf1	Spells	Level 3	2441	0	splevel	1	4	
+sf1	Spells	Spell 4	2442	0	spell2	3	0	sf1.spells
+sf1	Spells	Spell 4	2442	0	learn2	3	0	sf1.learn
+sf1	Spells	Level 4	2443	0	splevel	1	4	
+sf1	Headquarters: weapons	Bronze Knife	3CD	0	u8	0	99	
+sf1	Headquarters: weapons	Steel Knife	3CE	0	u8	0	99	
+sf1	Headquarters: weapons	Hunter Knife	3CF	0	u8	0	99	
+sf1	Headquarters: weapons	Steel Sword	3D0	0	u8	0	99	
+sf1	Headquarters: weapons	Broad Sword	3D1	0	u8	0	99	
+sf1	Headquarters: weapons	Bastard Sword	3D2	0	u8	0	99	
+sf1	Headquarters: weapons	Great Sword	3D3	0	u8	0	99	
+sf1	Headquarters: weapons	Epee	3D4	0	u8	0	99	
+sf1	Headquarters: weapons	Foil	3D5	0	u8	0	99	
+sf1	Headquarters: weapons	Rapier	3D6	0	u8	0	99	
+sf1	Headquarters: weapons	Iron Blade	3D7	0	u8	0	99	
+sf1	Headquarters: weapons	Battle Blade	3D8	0	u8	0	99	
+sf1	Headquarters: weapons	Steel Blade	3D9	0	u8	0	99	
+sf1	Headquarters: weapons	Booty Sword	3DA	0	u8	0	99	
+sf1	Headquarters: weapons	Iron Ninjato	3DB	0	u8	0	99	
+sf1	Headquarters: weapons	Stl Ninjato	3DC	0	u8	0	99	
+sf1	Headquarters: weapons	Bronze Lance	3DD	0	u8	0	99	
+sf1	Headquarters: weapons	Iron Lance	3DE	0	u8	0	99	
+sf1	Headquarters: weapons	Heavy Lance	3DF	0	u8	0	99	
+sf1	Headquarters: weapons	Steel Lance	3E0	0	u8	0	99	
+sf1	Headquarters: weapons	Spear	3E1	0	u8	0	99	
+sf1	Headquarters: weapons	Power Spear	3E2	0	u8	0	99	
+sf1	Headquarters: weapons	Battle Spear	3E3	0	u8	0	99	
+sf1	Headquarters: weapons	Halberd	3E4	0	u8	0	99	
+sf1	Headquarters: weapons	Hvy Halberd	3E5	0	u8	0	99	
+sf1	Headquarters: weapons	Poleaxe	3E6	0	u8	0	99	
+sf1	Headquarters: weapons	Small Axe	3E7	0	u8	0	99	
+sf1	Headquarters: weapons	Power Axe	3E8	0	u8	0	99	
+sf1	Headquarters: weapons	Battle Axe	3E9	0	u8	0	99	
+sf1	Headquarters: weapons	Great Axe	3EA	0	u8	0	99	
+sf1	Headquarters: weapons	Hand Axe	3EB	0	u8	0	99	
+sf1	Headquarters: weapons	Irn Hand Axe	3EC	0	u8	0	99	
+sf1	Headquarters: weapons	Stl Hand Axe	3ED	0	u8	0	99	
+sf1	Headquarters: weapons	Mace	3EE	0	u8	0	99	
+sf1	Headquarters: weapons	Flail	3EF	0	u8	0	99	
+sf1	Headquarters: weapons	Maul	3F0	0	u8	0	99	
+sf1	Headquarters: weapons	Bronze Claw	3F1	0	u8	0	99	
+sf1	Headquarters: weapons	Iron Claw	3F2	0	u8	0	99	
+sf1	Headquarters: weapons	Steel Claw	3F3	0	u8	0	99	
+sf1	Headquarters: weapons	Battle Claw	3F4	0	u8	0	99	
+sf1	Headquarters: weapons	Cloth Glove	3F5	0	u8	0	99	
+sf1	Headquarters: weapons	Iron Glove	3F6	0	u8	0	99	
+sf1	Headquarters: weapons	Steel Glove	3F7	0	u8	0	99	
+sf1	Headquarters: weapons	Cestus	3F8	0	u8	0	99	
+sf1	Headquarters: weapons	Iron Cestus	3F9	0	u8	0	99	
+sf1	Headquarters: weapons	Steel Cestus	3FA	0	u8	0	99	
+sf1	Headquarters: weapons	Wooden Rod	3FB	0	u8	0	99	
+sf1	Headquarters: weapons	Bronze Rod	3FC	0	u8	0	99	
+sf1	Headquarters: weapons	Talisman Rod	3FD	0	u8	0	99	
+sf1	Headquarters: weapons	Small Wand	3FE	0	u8	0	99	
+sf1	Headquarters: weapons	Magic Wand	3FF	0	u8	0	99	
+sf1	Headquarters: weapons	Angel Wand	400	0	u8	0	99	
+sf1	Headquarters: weapons	Power Ankh	401	0	u8	0	99	
+sf1	Headquarters: weapons	Saint Ankh	402	0	u8	0	99	
+sf1	Headquarters: weapons	Misty Ankh	403	0	u8	0	99	
+sf1	Headquarters: weapons	Small Bow	404	0	u8	0	99	
+sf1	Headquarters: weapons	Short Bow	405	0	u8	0	99	
+sf1	Headquarters: weapons	Faerie Bow	406	0	u8	0	99	
+sf1	Headquarters: weapons	King's Bow	407	0	u8	0	99	
+sf1	Headquarters: weapons	Light X-Bow	408	0	u8	0	99	
+sf1	Headquarters: weapons	Heavy X-Bow	409	0	u8	0	99	
+sf1	Headquarters: weapons	Arbalest	40A	0	u8	0	99	
+sf1	Headquarters: weapons	Long Bow	40B	0	u8	0	99	
+sf1	Headquarters: weapons	Hvy Long Bow	40C	0	u8	0	99	
+sf1	Headquarters: weapons	Elven Bow	40D	0	u8	0	99	
+sf1	Headquarters: weapons	Scimitar	40E	0	u8	0	99	
+sf1	Headquarters: weapons	Gladius	40F	0	u8	0	99	
+sf1	Headquarters: accessories	Power Ring	410	0	u8	0	99	
+sf1	Headquarters: accessories	Protect Ring	411	0	u8	0	99	
+sf1	Headquarters: accessories	Magic Ring	412	0	u8	0	99	
+sf1	Headquarters: accessories	Gale Ring	413	0	u8	0	99	
+sf1	Headquarters: accessories	Attack Ring	414	0	u8	0	99	
+sf1	Headquarters: accessories	Master Ring	415	0	u8	0	99	
+sf1	Headquarters: accessories	Silver Ring	416	0	u8	0	99	
+sf1	Headquarters: accessories	Life Ring	417	0	u8	0	99	
+sf1	Headquarters: accessories	Nimble Ring	418	0	u8	0	99	
+sf1	Headquarters: accessories	White Ring	419	0	u8	0	99	
+sf1	Headquarters: accessories	Black Ring	41A	0	u8	0	99	
+sf1	Headquarters: accessories	Ibiru Ring	41B	0	u8	0	99	
+sf1	Headquarters: accessories	Artemis Pin	41C	0	u8	0	99	
+sf1	Headquarters: accessories	Apollo Pin	41D	0	u8	0	99	
+sf1	Headquarters: accessories	Iron Bracer	41E	0	u8	0	99	
+sf1	Headquarters: accessories	Steel Bracer	41F	0	u8	0	99	
+sf1	Headquarters: items	Medical Herb	420	0	u8	0	99	
+sf1	Headquarters: items	Healing Drop	421	0	u8	0	99	
+sf1	Headquarters: items	Potion	422	0	u8	0	99	
+sf1	Headquarters: items	Healing Rain	423	0	u8	0	99	
+sf1	Headquarters: items	Goddess Tear	424	0	u8	0	99	
+sf1	Headquarters: items	Hope Light	425	0	u8	0	99	
+sf1	Headquarters: items	AntidoteHerb	426	0	u8	0	99	
+sf1	Headquarters: items	Fairy Powder	427	0	u8	0	99	
+sf1	Headquarters: items	Angel's Wing	428	0	u8	0	99	
+sf1	Headquarters: items	Power Wine	429	0	u8	0	99	
+sf1	Headquarters: items	Armor Milk	42A	0	u8	0	99	
+sf1	Headquarters: items	Quick Chickn	42B	0	u8	0	99	
+sf1	Headquarters: items	Nimble Onion	42C	0	u8	0	99	
+sf1	Headquarters: items	Happy Cookie	42D	0	u8	0	99	
+sf1	Headquarters: items	Health Bread	42E	0	u8	0	99	
+sf1	Headquarters: items	Brain Food	42F	0	u8	0	99	
+sf1	Headquarters: items	Brave Apple	430	0	u8	0	99	
+sf1	Headquarters: items	Lrg Mithril	431	0	u8	0	99	
+sf1	Headquarters: items	Sml Mithril	432	0	u8	0	99	
+sf1	Headquarters: items	Dark Matter	433	0	u8	0	99	
+sf1	Headquarters: accessories	Iron Circlet	434	0	u8	0	99	
+sf1	Headquarters: accessories	Steel Tiara	435	0	u8	0	99	
+sf1	Headquarters: accessories	Swift Boots	436	0	u8	0	99	
+sf1	Headquarters: accessories	Shadow Bowl	437	0	u8	0	99	
+sf1	Headquarters: accessories	Dark Bowl	438	0	u8	0	99	
+sf1	Headquarters: accessories	Loincloth	439	0	u8	0	99	
+sf1	Headquarters: accessories	Power Undies	43A	0	u8	0	99	
+sf1	Headquarters: weapons	Mithril Dirk	43B	0	u8	0	99	
+sf1	Headquarters: weapons	Butter Knife	43C	0	u8	0	99	
+sf1	Headquarters: weapons	Killer Knife	43D	0	u8	0	99	
+sf1	Headquarters: weapons	Sneaky Knife	43E	0	u8	0	99	
+sf1	Headquarters: weapons	Joker Knife	43F	0	u8	0	99	
+sf1	Headquarters: weapons	CounterSword	440	0	u8	0	99	
+sf1	Headquarters: weapons	Shiva Sword	441	0	u8	0	99	
+sf1	Headquarters: weapons	Leviathan	442	0	u8	0	99	
+sf1	Headquarters: weapons	Dark Sword	443	0	u8	0	99	
+sf1	Headquarters: weapons	PhoenixSword	444	0	u8	0	99	
+sf1	Headquarters: weapons	JusticeSword	445	0	u8	0	99	
+sf1	Headquarters: weapons	Magic Rapier	446	0	u8	0	99	
+sf1	Headquarters: weapons	Mist Rapier	447	0	u8	0	99	
+sf1	Headquarters: weapons	Shiny Rapier	448	0	u8	0	99	
+sf1	Headquarters: weapons	Dark Rapier	449	0	u8	0	99	
+sf1	Headquarters: weapons	Luster Blade	44A	0	u8	0	99	
+sf1	Headquarters: weapons	Rune Blade	44B	0	u8	0	99	
+sf1	Headquarters: weapons	Photon Blade	44C	0	u8	0	99	
+sf1	Headquarters: weapons	Venom Blade	44D	0	u8	0	99	
+sf1	Headquarters: weapons	Force Blade	44E	0	u8	0	99	
+sf1	Headquarters: weapons	Nelson Lance	44F	0	u8	0	99	
+sf1	Headquarters: weapons	Holy Lance	450	0	u8	0	99	
+sf1	Headquarters: weapons	Dragon Lance	451	0	u8	0	99	
+sf1	Headquarters: weapons	Ultra Lance	452	0	u8	0	99	
+sf1	Headquarters: weapons	Silver Spear	453	0	u8	0	99	
+sf1	Headquarters: weapons	CounterSpear	454	0	u8	0	99	
+sf1	Headquarters: weapons	Rune Spear	455	0	u8	0	99	
+sf1	Headquarters: weapons	Beast Spear	456	0	u8	0	99	
+sf1	Headquarters: weapons	Comet Spear	457	0	u8	0	99	
+sf1	Headquarters: weapons	Holy Halberd	458	0	u8	0	99	
+sf1	Headquarters: weapons	Star Halberd	459	0	u8	0	99	
+sf1	Headquarters: weapons	Ark Halberd	45A	0	u8	0	99	
+sf1	Headquarters: weapons	Dark Halberd	45B	0	u8	0	99	
+sf1	Headquarters: weapons	Heat Axe	45C	0	u8	0	99	
+sf1	Headquarters: weapons	Gigantic Axe	45D	0	u8	0	99	
+sf1	Headquarters: weapons	Sharp Axe	45E	0	u8	0	99	
+sf1	Headquarters: weapons	Gaia Axe	45F	0	u8	0	99	
+sf1	Headquarters: weapons	Sorrow Axe	460	0	u8	0	99	
+sf1	Headquarters: weapons	Accurate Axe	461	0	u8	0	99	
+sf1	Headquarters: weapons	Super Axe	462	0	u8	0	99	
+sf1	Headquarters: weapons	Arrow Axe	463	0	u8	0	99	
+sf1	Headquarters: weapons	Ultra Axe	464	0	u8	0	99	
+sf1	Headquarters: weapons	Saint's Mace	465	0	u8	0	99	
+sf1	Headquarters: weapons	Revenge Mace	466	0	u8	0	99	
+sf1	Headquarters: weapons	Power Hammer	467	0	u8	0	99	
+sf1	Headquarters: weapons	Macho Maul	468	0	u8	0	99	
+sf1	Headquarters: weapons	Mithril Claw	469	0	u8	0	99	
+sf1	Headquarters: weapons	Tiger Claw	46A	0	u8	0	99	
+sf1	Headquarters: weapons	Berserk Claw	46B	0	u8	0	99	
+sf1	Headquarters: weapons	Pokey Claw	46C	0	u8	0	99	
+sf1	Headquarters: weapons	Spiked Glove	46D	0	u8	0	99	
+sf1	Headquarters: weapons	Muscle Glove	46E	0	u8	0	99	
+sf1	Headquarters: weapons	Spark Glove	46F	0	u8	0	99	
+sf1	Headquarters: weapons	Magna Glove	470	0	u8	0	99	
+sf1	Headquarters: weapons	Pretty Glove	471	0	u8	0	99	
+sf1	Headquarters: weapons	Giant Cestus	472	0	u8	0	99	
+sf1	Headquarters: weapons	Mist Cestus	473	0	u8	0	99	
+sf1	Headquarters: weapons	Wire Cestus	474	0	u8	0	99	
+sf1	Headquarters: weapons	Holy Cestus	475	0	u8	0	99	
+sf1	Headquarters: weapons	Torture Rod	476	0	u8	0	99	
+sf1	Headquarters: weapons	Sleepy Rod	477	0	u8	0	99	
+sf1	Headquarters: weapons	Soul Rod	478	0	u8	0	99	
+sf1	Headquarters: weapons	Tiamat Rod	479	0	u8	0	99	
+sf1	Headquarters: weapons	Demon Rod	47A	0	u8	0	99	
+sf1	Headquarters: weapons	Jester Wand	47B	0	u8	0	99	
+sf1	Headquarters: weapons	Jewel Wand	47C	0	u8	0	99	
+sf1	Headquarters: weapons	Witch Wand	47D	0	u8	0	99	
+sf1	Headquarters: weapons	Spark Wand	47E	0	u8	0	99	
+sf1	Headquarters: weapons	Wendigo Wand	47F	0	u8	0	99	
+sf1	Headquarters: weapons	Tornado Ankh	480	0	u8	0	99	
+sf1	Headquarters: weapons	Silence Ankh	481	0	u8	0	99	
+sf1	Headquarters: weapons	Blessed Ankh	482	0	u8	0	99	
+sf1	Headquarters: weapons	Holy Ankh	483	0	u8	0	99	
+sf1	Headquarters: weapons	Moon Bow	484	0	u8	0	99	
+sf1	Headquarters: weapons	Dragon Bow	485	0	u8	0	99	
+sf1	Headquarters: weapons	Breaker Bow	486	0	u8	0	99	
+sf1	Headquarters: weapons	Kantar's Bow	487	0	u8	0	99	
+sf1	Headquarters: weapons	Caylon's Bow	488	0	u8	0	99	
+sf1	Headquarters: weapons	Hunter X-Bow	489	0	u8	0	99	
+sf1	Headquarters: weapons	Flame X-Bow	48A	0	u8	0	99	
+sf1	Headquarters: weapons	Sonic X-Bow	48B	0	u8	0	99	
+sf1	Headquarters: weapons	Needle X-Bow	48C	0	u8	0	99	
+sf1	Headquarters: weapons	Magnum Bow	48D	0	u8	0	99	
+sf1	Headquarters: weapons	Storm Bow	48E	0	u8	0	99	
+sf1	Headquarters: weapons	Meteor Bow	48F	0	u8	0	99	
+sf1	Headquarters: weapons	Pulsar Bow	490	0	u8	0	99	
+sf1	Headquarters: weapons	Wind Cutter	491	0	u8	0	99	
+sf1	Headquarters: weapons	Bone Eater	492	0	u8	0	99	
+sf1	Headquarters: weapons	Rumbling Sea	493	0	u8	0	99	
+sf1	Headquarters: weapons	Kusanagi	494	0	u8	0	99	
+sf1	Headquarters: weapons	Muramasa	495	0	u8	0	99	
+sf1	Headquarters: weapons	Cross Star	496	0	u8	0	99	
+sf1	Headquarters: weapons	Fox Shuriken	497	0	u8	0	99	
+sf1	Headquarters: weapons	Shaken	498	0	u8	0	99	
+sf1	Headquarters: weapons	Deadly Star	499	0	u8	0	99	
+sf1	Headquarters: weapons	Octagon Star	49A	0	u8	0	99	
+sf1	Headquarters: weapons	Wind Star	49B	0	u8	0	99	
+sf1	Headquarters: weapons	Metal Wing	49C	0	u8	0	99	
+sf1	Headquarters: weapons	Silver Wing	49D	0	u8	0	99	
+sf1	Headquarters: weapons	Battle Wing	49E	0	u8	0	99	
+sf1	Headquarters: weapons	Silk Wing	49F	0	u8	0	99	
+sf1	Headquarters: weapons	Sonic Wing	4A0	0	u8	0	99	
+sf1	Headquarters: weapons	Cosmic Wing	4A1	0	u8	0	99	
+sf1	Headquarters: weapons	Zero Wing	4A2	0	u8	0	99	
+sf1	Headquarters: weapons	Stealth Wing	4A3	0	u8	0	99	
+sf1	Headquarters: weapons	Light Anchor	4A4	0	u8	0	99	
+sf1	Headquarters: weapons	Heavy Anchor	4A5	0	u8	0	99	
+sf1	Headquarters: weapons	Power Anchor	4A6	0	u8	0	99	
+sf1	Headquarters: weapons	Spin Anchor	4A7	0	u8	0	99	
+sf1	Headquarters: weapons	Crash Anchor	4A8	0	u8	0	99	
+sf1	Headquarters: weapons	Grav Anchor	4A9	0	u8	0	99	
+sf1	Headquarters: items	Cut Flower	4AA	0	u8	0	99	
+sf1	Headquarters: items	Chicken Feed	4AB	0	u8	0	99	
+sf1	Headquarters: weapons	Volcano Wand	4AC	0	u8	0	99	
+sf1	Headquarters: items	Large Egg	4AD	0	u8	0	99	
+sf1	Headquarters: items	Ship's Key	4AE	0	u8	0	99	
+sf1	Headquarters: items	Statue Gem	4AF	0	u8	0	99	
+sf1	Headquarters: weapons	Mitra Ankh	4B0	0	u8	0	99	
+sf1	Headquarters: accessories	Elbesem Orb	4B1	0	u8	0	99	
+sf1	Headquarters: weapons	Divine Cane	4B2	0	u8	0	99	
+sf1	Headquarters: weapons	Negate Cane	4B3	0	u8	0	99	
+sf1	Headquarters: weapons	Spark Blade	4B4	0	u8	0	99	
+sf1	Headquarters: items	Hill Rn Map	4B5	0	u8	0	99	
+sf1	Headquarters: items	Blue Rn Map	4B6	0	u8	0	99	
+sf1	Headquarters: items	Middle Rn Map	4B7	0	u8	0	99	
+sf1	Headquarters: items	Desert Rn Map	4B8	0	u8	0	99	
+sf1	Headquarters: items	Tower Rn Map	4B9	0	u8	0	99	
+sf1	Headquarters: items	Kingdom Rn Map	4BA	0	u8	0	99	
+sf1	Headquarters: accessories	Elbesem Orb 2	4BB	0	u8	0	99	
+sf1	Headquarters: weapons	Pen Beak	4CA	0	u8	0	99	
+sf2	Status	Gold	38	0	U32	0	999999	
+sf2	Status	Battle difficulty	1EF	0	u8	0	0	sf.difficulty
+sf2	Party	Level	242B	0	u8	1	99	
+sf2	Party	Experience	24AD	0	u8	0	99	
+sf2	Party	HP	249A	0	U16	0	999	
+sf2	Party	Highest HP	2428	0	U16	1	999	
+sf2	Party	MP	249C	0	u8	0	255	
+sf2	Party	Highest MP	242A	0	u8	0	255	
+sf2	Party	Attack	242C	0	u8	0	255	
+sf2	Party	Defense	242D	0	u8	0	255	
+sf2	Party	Agility	242E	0	u8	0	255	
+sf2	Party	Speed	242F	0	u8	0	255	
+sf2	Party	Luck	2430	0	u8	0	255	
+sf2	Party	Move	24A0	0	u8	0	15	
+sf2	Careers	Class	2490	0	shown8	0	0	sf2.classes
+sf2	Careers	Kills	2492	0	U16	0	1000	
+sf2	Careers	Losses	2491	0	u8	0	255	
+sf2	Gear	Weapon	2444	0	worn14	0	0	sf2.bag
+sf2	Gear	Accessory	2446	0	worn14	0	0	sf2.bag
+sf2	Gear	Item 1	2448	0	item14	0	0	sf2.items
+sf2	Gear	Item 1	2448	0	free14	0	0	sf2.bag
+sf2	Gear	Item 2	244A	0	item14	1	0	sf2.items
+sf2	Gear	Item 2	244A	0	free14	1	0	sf2.bag
+sf2	Gear	Item 3	244C	0	item14	2	0	sf2.items
+sf2	Gear	Item 3	244C	0	free14	2	0	sf2.bag
+sf2	Gear	Item 4	244E	0	item14	3	0	sf2.items
+sf2	Gear	Item 4	244E	0	free14	3	0	sf2.bag
+sf2	Spells	Spell 1	243C	0	spell2	0	0	sf2.spells
+sf2	Spells	Spell 1	243C	0	learn2	0	0	sf2.learn
+sf2	Spells	Level 1	243D	0	splevel	1	4	
+sf2	Spells	Spell 2	243E	0	spell2	1	0	sf2.spells
+sf2	Spells	Spell 2	243E	0	learn2	1	0	sf2.learn
+sf2	Spells	Level 2	243F	0	splevel	1	4	
+sf2	Spells	Spell 3	2440	0	spell2	2	0	sf2.spells
+sf2	Spells	Spell 3	2440	0	learn2	2	0	sf2.learn
+sf2	Spells	Level 3	2441	0	splevel	1	4	
+sf2	Spells	Spell 4	2442	0	spell2	3	0	sf2.spells
+sf2	Spells	Spell 4	2442	0	learn2	3	0	sf2.learn
+sf2	Spells	Level 4	2443	0	splevel	1	4	
+sf2	Headquarters: weapons	Bronze Knife	3CD	0	u8	0	99	
+sf2	Headquarters: weapons	Steel Knife	3CE	0	u8	0	99	
+sf2	Headquarters: weapons	Hunter Knife	3CF	0	u8	0	99	
+sf2	Headquarters: weapons	Steel Sword	3D0	0	u8	0	99	
+sf2	Headquarters: weapons	Broad Sword	3D1	0	u8	0	99	
+sf2	Headquarters: weapons	Bastard Sword	3D2	0	u8	0	99	
+sf2	Headquarters: weapons	Great Sword	3D3	0	u8	0	99	
+sf2	Headquarters: weapons	Epee	3D4	0	u8	0	99	
+sf2	Headquarters: weapons	Foil	3D5	0	u8	0	99	
+sf2	Headquarters: weapons	Rapier	3D6	0	u8	0	99	
+sf2	Headquarters: weapons	Iron Blade	3D7	0	u8	0	99	
+sf2	Headquarters: weapons	Battle Blade	3D8	0	u8	0	99	
+sf2	Headquarters: weapons	Steel Blade	3D9	0	u8	0	99	
+sf2	Headquarters: weapons	Small Katana	3DA	0	u8	0	99	
+sf2	Headquarters: weapons	Ninja Katana	3DB	0	u8	0	99	
+sf2	Headquarters: weapons	Steel Ninjato	3DC	0	u8	0	99	
+sf2	Headquarters: weapons	Bronze Lance	3DD	0	u8	0	99	
+sf2	Headquarters: weapons	Iron Lance	3DE	0	u8	0	99	
+sf2	Headquarters: weapons	Heavy Lance	3DF	0	u8	0	99	
+sf2	Headquarters: weapons	Steel Lance	3E0	0	u8	0	99	
+sf2	Headquarters: weapons	Spear	3E1	0	u8	0	99	
+sf2	Headquarters: weapons	Power Spear	3E2	0	u8	0	99	
+sf2	Headquarters: weapons	Battle Spear	3E3	0	u8	0	99	
+sf2	Headquarters: weapons	Halberd	3E4	0	u8	0	99	
+sf2	Headquarters: weapons	Heavy Halberd	3E5	0	u8	0	99	
+sf2	Headquarters: weapons	Poleaxe	3E6	0	u8	0	99	
+sf2	Headquarters: weapons	Small Axe	3E7	0	u8	0	99	
+sf2	Headquarters: weapons	Power Axe	3E8	0	u8	0	99	
+sf2	Headquarters: weapons	Battle Axe	3E9	0	u8	0	99	
+sf2	Headquarters: weapons	Great Axe	3EA	0	u8	0	99	
+sf2	Headquarters: weapons	Tomahawk	3EB	0	u8	0	99	
+sf2	Headquarters: weapons	Power Hatchet	3EC	0	u8	0	99	
+sf2	Headquarters: weapons	Battle Hatchet	3ED	0	u8	0	99	
+sf2	Headquarters: weapons	Mace	3EE	0	u8	0	99	
+sf2	Headquarters: weapons	Flail	3EF	0	u8	0	99	
+sf2	Headquarters: weapons	Battle Mace	3F0	0	u8	0	99	
+sf2	Headquarters: weapons	Bronze Claw	3F1	0	u8	0	99	
+sf2	Headquarters: weapons	Iron Claw	3F2	0	u8	0	99	
+sf2	Headquarters: weapons	Steel Claw	3F3	0	u8	0	99	
+sf2	Headquarters: weapons	Battle Claw	3F4	0	u8	0	99	
+sf2	Headquarters: weapons	Leather Glove	3F5	0	u8	0	99	
+sf2	Headquarters: weapons	Iron Glove	3F6	0	u8	0	99	
+sf2	Headquarters: weapons	Steel Glove	3F7	0	u8	0	99	
+sf2	Headquarters: weapons	Cestus	3F8	0	u8	0	99	
+sf2	Headquarters: weapons	Iron Cestus	3F9	0	u8	0	99	
+sf2	Headquarters: weapons	Steel Cestus	3FA	0	u8	0	99	
+sf2	Headquarters: weapons	Wooden Rod	3FB	0	u8	0	99	
+sf2	Headquarters: weapons	Bronze Rod	3FC	0	u8	0	99	
+sf2	Headquarters: weapons	Talisman Rod	3FD	0	u8	0	99	
+sf2	Headquarters: weapons	Small Wand	3FE	0	u8	0	99	
+sf2	Headquarters: weapons	Magic Wand	3FF	0	u8	0	99	
+sf2	Headquarters: weapons	Anger Wand	400	0	u8	0	99	
+sf2	Headquarters: weapons	Power Ankh	401	0	u8	0	99	
+sf2	Headquarters: weapons	Saint Ankh	402	0	u8	0	99	
+sf2	Headquarters: weapons	Mystery Ankh	403	0	u8	0	99	
+sf2	Headquarters: weapons	Wooden Arrow	404	0	u8	0	99	
+sf2	Headquarters: weapons	Steel Arrow	405	0	u8	0	99	
+sf2	Headquarters: weapons	Robin Arrow	406	0	u8	0	99	
+sf2	Headquarters: weapons	King Arrow	407	0	u8	0	99	
+sf2	Headquarters: weapons	Light Quarrel	408	0	u8	0	99	
+sf2	Headquarters: weapons	Middle Quarrel	409	0	u8	0	99	
+sf2	Headquarters: weapons	Heavy Quarrel	40A	0	u8	0	99	
+sf2	Headquarters: weapons	Assault Shell	40B	0	u8	0	99	
+sf2	Headquarters: weapons	Great Shell	40C	0	u8	0	99	
+sf2	Headquarters: weapons	Buster Shot	40D	0	u8	0	99	
+sf2	Headquarters: weapons	Scimitar	40E	0	u8	0	99	
+sf2	Headquarters: accessories	Chaos Ring	40F	0	u8	0	99	
+sf2	Headquarters: accessories	Power Ring	410	0	u8	0	99	
+sf2	Headquarters: accessories	Protect Ring	411	0	u8	0	99	
+sf2	Headquarters: accessories	Magic Ring	412	0	u8	0	99	
+sf2	Headquarters: accessories	Gale Ring	413	0	u8	0	99	
+sf2	Headquarters: accessories	Attack Ring	414	0	u8	0	99	
+sf2	Headquarters: accessories	Master Ring	415	0	u8	0	99	
+sf2	Headquarters: accessories	Silver Ring	416	0	u8	0	99	
+sf2	Headquarters: accessories	Life Ring	417	0	u8	0	99	
+sf2	Headquarters: accessories	Running Ring	418	0	u8	0	99	
+sf2	Headquarters: accessories	White Ring	419	0	u8	0	99	
+sf2	Headquarters: accessories	Black Ring	41A	0	u8	0	99	
+sf2	Headquarters: accessories	Evil Ring	41B	0	u8	0	99	
+sf2	Headquarters: accessories	Artemis Pin	41C	0	u8	0	99	
+sf2	Headquarters: accessories	Apollo Pin	41D	0	u8	0	99	
+sf2	Headquarters: accessories	Battle Bracer	41E	0	u8	0	99	
+sf2	Headquarters: accessories	Protect Bracer	41F	0	u8	0	99	
+sf2	Headquarters: items	Medical Herb	420	0	u8	0	99	
+sf2	Headquarters: items	Healing Drop	421	0	u8	0	99	
+sf2	Headquarters: items	Potion	422	0	u8	0	99	
+sf2	Headquarters: items	Healing Rain	423	0	u8	0	99	
+sf2	Headquarters: items	Goddess Tear	424	0	u8	0	99	
+sf2	Headquarters: items	Light of Hope	425	0	u8	0	99	
+sf2	Headquarters: items	Antidote Herb	426	0	u8	0	99	
+sf2	Headquarters: items	Fairy Powder	427	0	u8	0	99	
+sf2	Headquarters: items	Angel Wing	428	0	u8	0	99	
+sf2	Headquarters: items	Power Wine	429	0	u8	0	99	
+sf2	Headquarters: items	Protect Milk	42A	0	u8	0	99	
+sf2	Headquarters: items	Quick Chicken	42B	0	u8	0	99	
+sf2	Headquarters: items	Running Pepper	42C	0	u8	0	99	
+sf2	Headquarters: items	Lucky Cookie	42D	0	u8	0	99	
+sf2	Headquarters: items	Health Bread	42E	0	u8	0	99	
+sf2	Headquarters: items	Bright Honey	42F	0	u8	0	99	
+sf2	Headquarters: items	Brave Apple	430	0	u8	0	99	
+sf2	Headquarters: items	Large Mithril	431	0	u8	0	99	
+sf2	Headquarters: items	Small Mithril	432	0	u8	0	99	
+sf2	Headquarters: items	Dark Matter	433	0	u8	0	99	
+sf2	Headquarters: accessories	Platina Circlet	434	0	u8	0	99	
+sf2	Headquarters: accessories	Royal Tiara	435	0	u8	0	99	
+sf2	Headquarters: accessories	Swift Boots	436	0	u8	0	99	
+sf2	Headquarters: accessories	Shadow Helm	437	0	u8	0	99	
+sf2	Headquarters: accessories	Dark Helmet	438	0	u8	0	99	
+sf2	Headquarters: accessories	Loincloth	439	0	u8	0	99	
+sf2	Headquarters: accessories	Power Undies	43A	0	u8	0	99	
+sf2	Headquarters: weapons	Mithril Dirk	43B	0	u8	0	99	
+sf2	Headquarters: weapons	Butterfly Knife	43C	0	u8	0	99	
+sf2	Headquarters: weapons	Assassin Knife	43D	0	u8	0	99	
+sf2	Headquarters: weapons	Thief Knife	43E	0	u8	0	99	
+sf2	Headquarters: weapons	Joker Knife	43F	0	u8	0	99	
+sf2	Headquarters: weapons	Counter Sword	440	0	u8	0	99	
+sf2	Headquarters: weapons	Shiva Sword	441	0	u8	0	99	
+sf2	Headquarters: weapons	Leviathan	442	0	u8	0	99	
+sf2	Headquarters: weapons	Dark Sword	443	0	u8	0	99	
+sf2	Headquarters: weapons	Phoenix Sword	444	0	u8	0	99	
+sf2	Headquarters: weapons	Justice Sword	445	0	u8	0	99	
+sf2	Headquarters: weapons	Mist Rapier	446	0	u8	0	99	
+sf2	Headquarters: weapons	Magic Rapier	447	0	u8	0	99	
+sf2	Headquarters: weapons	Shiny Rapier	448	0	u8	0	99	
+sf2	Headquarters: weapons	Final Rapier	449	0	u8	0	99	
+sf2	Headquarters: weapons	Luster Blade	44A	0	u8	0	99	
+sf2	Headquarters: weapons	Rune Blade	44B	0	u8	0	99	
+sf2	Headquarters: weapons	Photon Blade	44C	0	u8	0	99	
+sf2	Headquarters: weapons	Venom Blade	44D	0	u8	0	99	
+sf2	Headquarters: weapons	Force Blade	44E	0	u8	0	99	
+sf2	Headquarters: weapons	Gale Lance	44F	0	u8	0	99	
+sf2	Headquarters: weapons	Holy Lance	450	0	u8	0	99	
+sf2	Headquarters: weapons	Dragon Lance	451	0	u8	0	99	
+sf2	Headquarters: weapons	Gungnir	452	0	u8	0	99	
+sf2	Headquarters: weapons	Silver Spear	453	0	u8	0	99	
+sf2	Headquarters: weapons	Counter Spear	454	0	u8	0	99	
+sf2	Headquarters: weapons	Rune Spear	455	0	u8	0	99	
+sf2	Headquarters: weapons	Beast Spear	456	0	u8	0	99	
+sf2	Headquarters: weapons	Comet Spear	457	0	u8	0	99	
+sf2	Headquarters: weapons	Holy Halberd	458	0	u8	0	99	
+sf2	Headquarters: weapons	Lord Halberd	459	0	u8	0	99	
+sf2	Headquarters: weapons	Ark Halberd	45A	0	u8	0	99	
+sf2	Headquarters: weapons	Dark Halberd	45B	0	u8	0	99	
+sf2	Headquarters: weapons	Heat Axe	45C	0	u8	0	99	
+sf2	Headquarters: weapons	Giant Axe	45D	0	u8	0	99	
+sf2	Headquarters: weapons	Dragon Axe	45E	0	u8	0	99	
+sf2	Headquarters: weapons	Gaia Axe	45F	0	u8	0	99	
+sf2	Headquarters: weapons	Evil Axe	460	0	u8	0	99	
+sf2	Headquarters: weapons	Rune Tomahawk	461	0	u8	0	99	
+sf2	Headquarters: weapons	Killer Hatchet	462	0	u8	0	99	
+sf2	Headquarters: weapons	Sky Tomahawk	463	0	u8	0	99	
+sf2	Headquarters: weapons	Ultra Tomahawk	464	0	u8	0	99	
+sf2	Headquarters: weapons	Saint Mace	465	0	u8	0	99	
+sf2	Headquarters: weapons	Revenge Mace	466	0	u8	0	99	
+sf2	Headquarters: weapons	Thor Hammer	467	0	u8	0	99	
+sf2	Headquarters: weapons	Macho Mace	468	0	u8	0	99	
+sf2	Headquarters: weapons	Mithril Claw	469	0	u8	0	99	
+sf2	Headquarters: weapons	Tiger Claw	46A	0	u8	0	99	
+sf2	Headquarters: weapons	Berserk Claw	46B	0	u8	0	99	
+sf2	Headquarters: weapons	Digitalis Claw	46C	0	u8	0	99	
+sf2	Headquarters: weapons	Spiked Glove	46D	0	u8	0	99	
+sf2	Headquarters: weapons	Muscle Glove	46E	0	u8	0	99	
+sf2	Headquarters: weapons	Spark Glove	46F	0	u8	0	99	
+sf2	Headquarters: weapons	Magna Glove	470	0	u8	0	99	
+sf2	Headquarters: weapons	Pretty Glove	471	0	u8	0	99	
+sf2	Headquarters: weapons	Giant Cestus	472	0	u8	0	99	
+sf2	Headquarters: weapons	Mist Cestus	473	0	u8	0	99	
+sf2	Headquarters: weapons	Wire Cestus	474	0	u8	0	99	
+sf2	Headquarters: weapons	Dragon Cestus	475	0	u8	0	99	
+sf2	Headquarters: weapons	Torture Rod	476	0	u8	0	99	
+sf2	Headquarters: weapons	Sleepy Rod	477	0	u8	0	99	
+sf2	Headquarters: weapons	Alchemy Rod	478	0	u8	0	99	
+sf2	Headquarters: weapons	Crystal Rod	479	0	u8	0	99	
+sf2	Headquarters: weapons	Demon Rod	47A	0	u8	0	99	
+sf2	Headquarters: weapons	Jester Wand	47B	0	u8	0	99	
+sf2	Headquarters: weapons	Charm Wand	47C	0	u8	0	99	
+sf2	Headquarters: weapons	Witch Wand	47D	0	u8	0	99	
+sf2	Headquarters: weapons	Pyra's Wand	47E	0	u8	0	99	
+sf2	Headquarters: weapons	Wendigo Wand	47F	0	u8	0	99	
+sf2	Headquarters: weapons	Druid Ankh	480	0	u8	0	99	
+sf2	Headquarters: weapons	Silence Ankh	481	0	u8	0	99	
+sf2	Headquarters: weapons	Blessed Ankh	482	0	u8	0	99	
+sf2	Headquarters: weapons	Holy Ankh	483	0	u8	0	99	
+sf2	Headquarters: weapons	Moonlight Arrow	484	0	u8	0	99	
+sf2	Headquarters: weapons	Dragon Arrow	485	0	u8	0	99	
+sf2	Headquarters: weapons	Breaker Arrow	486	0	u8	0	99	
+sf2	Headquarters: weapons	Cantarella	487	0	u8	0	99	
+sf2	Headquarters: weapons	Moogie Arrow	488	0	u8	0	99	
+sf2	Headquarters: weapons	Mithril Quarrel	489	0	u8	0	99	
+sf2	Headquarters: weapons	Flame Quarrel	48A	0	u8	0	99	
+sf2	Headquarters: weapons	Sonic Quarrel	48B	0	u8	0	99	
+sf2	Headquarters: weapons	Needle Quarrel	48C	0	u8	0	99	
+sf2	Headquarters: weapons	Magnum Shell	48D	0	u8	0	99	
+sf2	Headquarters: weapons	Storm Shot	48E	0	u8	0	99	
+sf2	Headquarters: weapons	Meteor Shot	48F	0	u8	0	99	
+sf2	Headquarters: accessories	Cold Blood	490	0	u8	0	99	
+sf2	Headquarters: weapons	Wind Cutter	491	0	u8	0	99	
+sf2	Headquarters: weapons	Bone Eater	492	0	u8	0	99	
+sf2	Headquarters: weapons	Rumbling Sea	493	0	u8	0	99	
+sf2	Headquarters: weapons	Kusanagi	494	0	u8	0	99	
+sf2	Headquarters: weapons	Muramasa	495	0	u8	0	99	
+sf2	Headquarters: weapons	Cross Shuriken	496	0	u8	0	99	
+sf2	Headquarters: weapons	Fox Shuriken	497	0	u8	0	99	
+sf2	Headquarters: weapons	Shaken	498	0	u8	0	99	
+sf2	Headquarters: weapons	Spark Shuriken	499	0	u8	0	99	
+sf2	Headquarters: weapons	Octagon Star	49A	0	u8	0	99	
+sf2	Headquarters: weapons	Wind Shuriken	49B	0	u8	0	99	
+sf2	Headquarters: weapons	Metal Wing	49C	0	u8	0	99	
+sf2	Headquarters: weapons	Silver Wing	49D	0	u8	0	99	
+sf2	Headquarters: weapons	Battle Wing	49E	0	u8	0	99	
+sf2	Headquarters: weapons	Sylph Wing	49F	0	u8	0	99	
+sf2	Headquarters: weapons	Sonic Wing	4A0	0	u8	0	99	
+sf2	Headquarters: weapons	Cosmic Wing	4A1	0	u8	0	99	
+sf2	Headquarters: weapons	Zero Wing	4A2	0	u8	0	99	
+sf2	Headquarters: weapons	Stealth Wing	4A3	0	u8	0	99	
+sf2	Headquarters: weapons	Light Anchor	4A4	0	u8	0	99	
+sf2	Headquarters: weapons	Heavy Anchor	4A5	0	u8	0	99	
+sf2	Headquarters: weapons	Power Anchor	4A6	0	u8	0	99	
+sf2	Headquarters: weapons	Spin Anchor	4A7	0	u8	0	99	
+sf2	Headquarters: weapons	Crash Anchor	4A8	0	u8	0	99	
+sf2	Headquarters: weapons	Gravity Anchor	4A9	0	u8	0	99	
+sf2	Headquarters: items	Cut Flowers	4AA	0	u8	0	99	
+sf2	Headquarters: items	Chicken Feed	4AB	0	u8	0	99	
+sf2	Headquarters: weapons	Volcanon Wand	4AC	0	u8	0	99	
+sf2	Headquarters: items	Large Egg	4AD	0	u8	0	99	
+sf2	Headquarters: items	Ship Key	4AE	0	u8	0	99	
+sf2	Headquarters: items	Statue Gem	4AF	0	u8	0	99	
+sf2	Headquarters: weapons	Mitra Ankh	4B0	0	u8	0	99	
+sf2	Headquarters: items	Saraband Key	4B1	0	u8	0	99	
+sf2	Headquarters: weapons	Divine Cane	4B2	0	u8	0	99	
+sf2	Headquarters: weapons	Hell Rod	4B3	0	u8	0	99	
+sf2	Headquarters: weapons	Penko Beak	4B4	0	u8	0	99	
+sf2	Headquarters: items	Lake Ruins Map	4B5	0	u8	0	99	
+sf2	Headquarters: items	River Map	4B6	0	u8	0	99	
+sf2	Headquarters: items	Beach Map	4B7	0	u8	0	99	
+sf2	Headquarters: items	Treasury Map	4B8	0	u8	0	99	
+sf2	Headquarters: items	Border Map	4B9	0	u8	0	99	
+sf2	Headquarters: items	Subsurface Map	4BA	0	u8	0	99	
+sf2	Headquarters: accessories	Elbesem Orb	4BB	0	u8	0	99	
+sf2	Headquarters: items	Barrand Key	4BC	0	u8	0	99	
+sf2	Headquarters: items	Robot Eye	4BD	0	u8	0	99	
+sf2	Headquarters: items	Secret Key	4BE	0	u8	0	99	
+sf2	Headquarters: items	Freeze Orb	4BF	0	u8	0	99	
+sf2	Headquarters: weapons	God Rapier	4C0	0	u8	0	99	
+sf2	Headquarters: weapons	Thunder Wand	4C1	0	u8	0	99	
+sf2	Headquarters: weapons	Dragon Rod	4C2	0	u8	0	99	
+sf2	Headquarters: weapons	Earth Rod	4C3	0	u8	0	99	
+sf2	Headquarters: weapons	Chain Whip	4C4	0	u8	0	99	
+sf2	Headquarters: weapons	Queen Whip	4C5	0	u8	0	99	
+sf2	Headquarters: weapons	Love Whip	4C6	0	u8	0	99	
+sf2	Headquarters: weapons	Jester Whip	4C7	0	u8	0	99	
+sf2	Headquarters: weapons	Silver Beak	4C8	0	u8	0	99	
+sf2	Headquarters: weapons	Golden Beak	4C9	0	u8	0	99	
+sf2	Headquarters: weapons	Penguin Beak	4CA	0	u8	0	99	
+sf3	Status	Gold	38	0	U32	0	999999	
+sf3	Status	Battle difficulty	1EF	0	u8	0	0	sf.difficulty
+sf3	Party	Level	242B	0	u8	1	99	
+sf3	Party	Experience	24AD	0	u8	0	99	
+sf3	Party	HP	249A	0	U16	0	999	
+sf3	Party	Highest HP	2428	0	U16	1	999	
+sf3	Party	MP	249C	0	u8	0	255	
+sf3	Party	Highest MP	242A	0	u8	0	255	
+sf3	Party	Attack	242C	0	u8	0	255	
+sf3	Party	Defense	242D	0	u8	0	255	
+sf3	Party	Agility	242E	0	u8	0	255	
+sf3	Party	Speed	242F	0	u8	0	255	
+sf3	Party	Luck	2430	0	u8	0	255	
+sf3	Party	Move	24A0	0	u8	0	15	
+sf3	Careers	Class	2490	0	shown8	0	0	sf3.classes
+sf3	Careers	Kills	2492	0	U16	0	1000	
+sf3	Careers	Losses	2491	0	u8	0	255	
+sf3	Gear	Weapon	2444	0	worn14	0	0	sf3.bag
+sf3	Gear	Accessory	2446	0	worn14	0	0	sf3.bag
+sf3	Gear	Item 1	2448	0	item14	0	0	sf3.items
+sf3	Gear	Item 1	2448	0	free14	0	0	sf3.bag
+sf3	Gear	Item 2	244A	0	item14	1	0	sf3.items
+sf3	Gear	Item 2	244A	0	free14	1	0	sf3.bag
+sf3	Gear	Item 3	244C	0	item14	2	0	sf3.items
+sf3	Gear	Item 3	244C	0	free14	2	0	sf3.bag
+sf3	Gear	Item 4	244E	0	item14	3	0	sf3.items
+sf3	Gear	Item 4	244E	0	free14	3	0	sf3.bag
+sf3	Spells	Spell 1	243C	0	spell2	0	0	sf3.spells
+sf3	Spells	Spell 1	243C	0	learn2	0	0	sf3.learn
+sf3	Spells	Level 1	243D	0	splevel	1	4	
+sf3	Spells	Spell 2	243E	0	spell2	1	0	sf3.spells
+sf3	Spells	Spell 2	243E	0	learn2	1	0	sf3.learn
+sf3	Spells	Level 2	243F	0	splevel	1	4	
+sf3	Spells	Spell 3	2440	0	spell2	2	0	sf3.spells
+sf3	Spells	Spell 3	2440	0	learn2	2	0	sf3.learn
+sf3	Spells	Level 3	2441	0	splevel	1	4	
+sf3	Spells	Spell 4	2442	0	spell2	3	0	sf3.spells
+sf3	Spells	Spell 4	2442	0	learn2	3	0	sf3.learn
+sf3	Spells	Level 4	2443	0	splevel	1	4	
+sf3	Headquarters: weapons	Bronze Knife	3CC	0	n0.4	0	9	
+sf3	Headquarters: weapons	Steel Knife	3CD	0	n4.4	0	9	
+sf3	Headquarters: weapons	Hunter Knife	3CD	0	n0.4	0	9	
+sf3	Headquarters: weapons	Steel Sword	3CE	0	n4.4	0	9	
+sf3	Headquarters: weapons	Broad Sword	3CE	0	n0.4	0	9	
+sf3	Headquarters: weapons	Bastard Sword	3CF	0	n4.4	0	9	
+sf3	Headquarters: weapons	Great Sword	3CF	0	n0.4	0	9	
+sf3	Headquarters: weapons	Epee	3D0	0	n4.4	0	9	
+sf3	Headquarters: weapons	Foil	3D0	0	n0.4	0	9	
+sf3	Headquarters: weapons	Rapier	3D1	0	n4.4	0	9	
+sf3	Headquarters: weapons	Iron Blade	3D1	0	n0.4	0	9	
+sf3	Headquarters: weapons	Battle Blade	3D2	0	n4.4	0	9	
+sf3	Headquarters: weapons	Steel Blade	3D2	0	n0.4	0	9	
+sf3	Headquarters: weapons	Small Katana	3D3	0	n4.4	0	9	
+sf3	Headquarters: weapons	Ninja Katana	3D3	0	n0.4	0	9	
+sf3	Headquarters: weapons	Steel Ninjato	3D4	0	n4.4	0	9	
+sf3	Headquarters: weapons	Bronze Lance	3D4	0	n0.4	0	9	
+sf3	Headquarters: weapons	Iron Lance	3D5	0	n4.4	0	9	
+sf3	Headquarters: weapons	Heavy Lance	3D5	0	n0.4	0	9	
+sf3	Headquarters: weapons	Steel Lance	3D6	0	n4.4	0	9	
+sf3	Headquarters: weapons	Spear	3D6	0	n0.4	0	9	
+sf3	Headquarters: weapons	Power Spear	3D7	0	n4.4	0	9	
+sf3	Headquarters: weapons	Battle Spear	3D7	0	n0.4	0	9	
+sf3	Headquarters: weapons	Halberd	3D8	0	n4.4	0	9	
+sf3	Headquarters: weapons	Heavy Halberd	3D8	0	n0.4	0	9	
+sf3	Headquarters: weapons	Poleaxe	3D9	0	n4.4	0	9	
+sf3	Headquarters: weapons	Small Axe	3D9	0	n0.4	0	9	
+sf3	Headquarters: weapons	Power Axe	3DA	0	n4.4	0	9	
+sf3	Headquarters: weapons	Battle Axe	3DA	0	n0.4	0	9	
+sf3	Headquarters: weapons	Great Axe	3DB	0	n4.4	0	9	
+sf3	Headquarters: weapons	Tomahawk	3DB	0	n0.4	0	9	
+sf3	Headquarters: weapons	Power Hatchet	3DC	0	n4.4	0	9	
+sf3	Headquarters: weapons	Battle Hatchet	3DC	0	n0.4	0	9	
+sf3	Headquarters: weapons	Mace	3DD	0	n4.4	0	9	
+sf3	Headquarters: weapons	Flail	3DD	0	n0.4	0	9	
+sf3	Headquarters: weapons	Battle Mace	3DE	0	n4.4	0	9	
+sf3	Headquarters: weapons	Bronze Claw	3DE	0	n0.4	0	9	
+sf3	Headquarters: weapons	Iron Claw	3DF	0	n4.4	0	9	
+sf3	Headquarters: weapons	Steel Claw	3DF	0	n0.4	0	9	
+sf3	Headquarters: weapons	Battle Claw	3E0	0	n4.4	0	9	
+sf3	Headquarters: weapons	Leather Glove	3E0	0	n0.4	0	9	
+sf3	Headquarters: weapons	Iron Glove	3E1	0	n4.4	0	9	
+sf3	Headquarters: weapons	Steel Glove	3E1	0	n0.4	0	9	
+sf3	Headquarters: weapons	Cestus	3E2	0	n4.4	0	9	
+sf3	Headquarters: weapons	Iron Cestus	3E2	0	n0.4	0	9	
+sf3	Headquarters: weapons	Steel Cestus	3E3	0	n4.4	0	9	
+sf3	Headquarters: weapons	Wooden Rod	3E3	0	n0.4	0	9	
+sf3	Headquarters: weapons	Bronze Rod	3E4	0	n4.4	0	9	
+sf3	Headquarters: weapons	Talisman Rod	3E4	0	n0.4	0	9	
+sf3	Headquarters: weapons	Small Wand	3E5	0	n4.4	0	9	
+sf3	Headquarters: weapons	Magic Wand	3E5	0	n0.4	0	9	
+sf3	Headquarters: weapons	Anger Wand	3E6	0	n4.4	0	9	
+sf3	Headquarters: weapons	Power Ankh	3E6	0	n0.4	0	9	
+sf3	Headquarters: weapons	Saint Ankh	3E7	0	n4.4	0	9	
+sf3	Headquarters: weapons	Mystery Ankh	3E7	0	n0.4	0	9	
+sf3	Headquarters: weapons	Wooden Arrow	3E8	0	n4.4	0	9	
+sf3	Headquarters: weapons	Steel Arrow	3E8	0	n0.4	0	9	
+sf3	Headquarters: weapons	Robin Arrow	3E9	0	n4.4	0	9	
+sf3	Headquarters: weapons	King Arrow	3E9	0	n0.4	0	9	
+sf3	Headquarters: weapons	Light Quarrel	3EA	0	n4.4	0	9	
+sf3	Headquarters: weapons	Middle Quarrel	3EA	0	n0.4	0	9	
+sf3	Headquarters: weapons	Heavy Quarrel	3EB	0	n4.4	0	9	
+sf3	Headquarters: weapons	Assault Shell	3EB	0	n0.4	0	9	
+sf3	Headquarters: weapons	Great Shell	3EC	0	n4.4	0	9	
+sf3	Headquarters: weapons	Buster Shot	3EC	0	n0.4	0	9	
+sf3	Headquarters: weapons	Scimitar	3ED	0	n4.4	0	9	
+sf3	Headquarters: accessories	Chaos Ring	3ED	0	n0.4	0	9	
+sf3	Headquarters: accessories	Power Ring	3EE	0	n4.4	0	9	
+sf3	Headquarters: accessories	Protect Ring	3EE	0	n0.4	0	9	
+sf3	Headquarters: accessories	Magic Ring	3EF	0	n4.4	0	9	
+sf3	Headquarters: accessories	Gale Ring	3EF	0	n0.4	0	9	
+sf3	Headquarters: accessories	Attack Ring	3F0	0	n4.4	0	9	
+sf3	Headquarters: accessories	Master Ring	3F0	0	n0.4	0	9	
+sf3	Headquarters: accessories	Silver Ring	3F1	0	n4.4	0	9	
+sf3	Headquarters: accessories	Life Ring	3F1	0	n0.4	0	9	
+sf3	Headquarters: accessories	Running Ring	3F2	0	n4.4	0	9	
+sf3	Headquarters: accessories	White Ring	3F2	0	n0.4	0	9	
+sf3	Headquarters: accessories	Black Ring	3F3	0	n4.4	0	9	
+sf3	Headquarters: accessories	Evil Ring	3F3	0	n0.4	0	9	
+sf3	Headquarters: accessories	Artemis Pin	3F4	0	n4.4	0	9	
+sf3	Headquarters: accessories	Apollo Pin	3F4	0	n0.4	0	9	
+sf3	Headquarters: accessories	Battle Bracer	3F5	0	n4.4	0	9	
+sf3	Headquarters: accessories	Protect Bracer	3F5	0	n0.4	0	9	
+sf3	Headquarters: items	Medical Herb	462	0	u8	0	99	
+sf3	Headquarters: items	Healing Drop	463	0	u8	0	99	
+sf3	Headquarters: items	Potion	464	0	u8	0	99	
+sf3	Headquarters: items	Healing Rain	465	0	u8	0	99	
+sf3	Headquarters: items	Goddess Tear	466	0	u8	0	99	
+sf3	Headquarters: items	Light of Hope	467	0	u8	0	99	
+sf3	Headquarters: items	Antidote Herb	468	0	u8	0	99	
+sf3	Headquarters: items	Fairy Powder	469	0	u8	0	99	
+sf3	Headquarters: items	Angel Wing	46A	0	u8	0	99	
+sf3	Headquarters: items	Power Wine	46B	0	u8	0	99	
+sf3	Headquarters: items	Protect Milk	46C	0	u8	0	99	
+sf3	Headquarters: items	Quick Chicken	46D	0	u8	0	99	
+sf3	Headquarters: items	Running Pepper	46E	0	u8	0	99	
+sf3	Headquarters: items	Lucky Cookie	46F	0	u8	0	99	
+sf3	Headquarters: items	Health Bread	470	0	u8	0	99	
+sf3	Headquarters: items	Bright Honey	471	0	u8	0	99	
+sf3	Headquarters: items	Brave Apple	472	0	u8	0	99	
+sf3	Headquarters: items	Large Mithril	473	0	u8	0	99	
+sf3	Headquarters: items	Small Mithril	474	0	u8	0	99	
+sf3	Headquarters: items	Dark Matter	475	0	u8	0	99	
+sf3	Headquarters: accessories	Platina Circlet	400	0	n4.4	0	9	
+sf3	Headquarters: accessories	Royal Tiara	400	0	n0.4	0	9	
+sf3	Headquarters: accessories	Swift Boots	401	0	n4.4	0	9	
+sf3	Headquarters: accessories	Shadow Helm	401	0	n0.4	0	9	
+sf3	Headquarters: accessories	Dark Helmet	402	0	n4.4	0	9	
+sf3	Headquarters: accessories	Loincloth	402	0	n0.4	0	9	
+sf3	Headquarters: accessories	Power Undies	403	0	n4.4	0	9	
+sf3	Headquarters: weapons	Mithril Dirk	403	0	n0.4	0	9	
+sf3	Headquarters: weapons	Butterfly Knife	404	0	n4.4	0	9	
+sf3	Headquarters: weapons	Assassin Knife	404	0	n0.4	0	9	
+sf3	Headquarters: weapons	Thief Knife	405	0	n4.4	0	9	
+sf3	Headquarters: weapons	Joker Knife	405	0	n0.4	0	9	
+sf3	Headquarters: weapons	Counter Sword	406	0	n4.4	0	9	
+sf3	Headquarters: weapons	Shiva Sword	406	0	n0.4	0	9	
+sf3	Headquarters: weapons	Leviathan	407	0	n4.4	0	9	
+sf3	Headquarters: weapons	Dark Sword	407	0	n0.4	0	9	
+sf3	Headquarters: weapons	Phoenix Sword	408	0	n4.4	0	9	
+sf3	Headquarters: weapons	Justice Sword	408	0	n0.4	0	9	
+sf3	Headquarters: weapons	Mist Rapier	409	0	n4.4	0	9	
+sf3	Headquarters: weapons	Magic Rapier	409	0	n0.4	0	9	
+sf3	Headquarters: weapons	Shiny Rapier	40A	0	n4.4	0	9	
+sf3	Headquarters: weapons	Final Rapier	40A	0	n0.4	0	9	
+sf3	Headquarters: weapons	Luster Blade	40B	0	n4.4	0	9	
+sf3	Headquarters: weapons	Rune Blade	40B	0	n0.4	0	9	
+sf3	Headquarters: weapons	Photon Blade	40C	0	n4.4	0	9	
+sf3	Headquarters: weapons	Venom Blade	40C	0	n0.4	0	9	
+sf3	Headquarters: weapons	Force Blade	40D	0	n4.4	0	9	
+sf3	Headquarters: weapons	Gale Lance	40D	0	n0.4	0	9	
+sf3	Headquarters: weapons	Holy Lance	40E	0	n4.4	0	9	
+sf3	Headquarters: weapons	Dragon Lance	40E	0	n0.4	0	9	
+sf3	Headquarters: weapons	Gungnir	40F	0	n4.4	0	9	
+sf3	Headquarters: weapons	Silver Spear	40F	0	n0.4	0	9	
+sf3	Headquarters: weapons	Counter Spear	410	0	n4.4	0	9	
+sf3	Headquarters: weapons	Rune Spear	410	0	n0.4	0	9	
+sf3	Headquarters: weapons	Beast Spear	411	0	n4.4	0	9	
+sf3	Headquarters: weapons	Comet Spear	411	0	n0.4	0	9	
+sf3	Headquarters: weapons	Holy Halberd	412	0	n4.4	0	9	
+sf3	Headquarters: weapons	Lord Halberd	412	0	n0.4	0	9	
+sf3	Headquarters: weapons	Ark Halberd	413	0	n4.4	0	9	
+sf3	Headquarters: weapons	Dark Halberd	413	0	n0.4	0	9	
+sf3	Headquarters: weapons	Heat Axe	414	0	n4.4	0	9	
+sf3	Headquarters: weapons	Giant Axe	414	0	n0.4	0	9	
+sf3	Headquarters: weapons	Dragon Axe	415	0	n4.4	0	9	
+sf3	Headquarters: weapons	Gaia Axe	415	0	n0.4	0	9	
+sf3	Headquarters: weapons	Evil Axe	416	0	n4.4	0	9	
+sf3	Headquarters: weapons	Rune Tomahawk	416	0	n0.4	0	9	
+sf3	Headquarters: weapons	Killer Hatchet	417	0	n4.4	0	9	
+sf3	Headquarters: weapons	Sky Tomahawk	417	0	n0.4	0	9	
+sf3	Headquarters: weapons	Ultra Tomahawk	418	0	n4.4	0	9	
+sf3	Headquarters: weapons	Saint Mace	418	0	n0.4	0	9	
+sf3	Headquarters: weapons	Revenge Mace	419	0	n4.4	0	9	
+sf3	Headquarters: weapons	Thor Hammer	419	0	n0.4	0	9	
+sf3	Headquarters: weapons	Macho Mace	41A	0	n4.4	0	9	
+sf3	Headquarters: weapons	Mithril Claw	41A	0	n0.4	0	9	
+sf3	Headquarters: weapons	Tiger Claw	41B	0	n4.4	0	9	
+sf3	Headquarters: weapons	Berserk Claw	41B	0	n0.4	0	9	
+sf3	Headquarters: weapons	Digitalis Claw	41C	0	n4.4	0	9	
+sf3	Headquarters: weapons	Spiked Glove	41C	0	n0.4	0	9	
+sf3	Headquarters: weapons	Muscle Glove	41D	0	n4.4	0	9	
+sf3	Headquarters: weapons	Spark Glove	41D	0	n0.4	0	9	
+sf3	Headquarters: weapons	Magna Glove	41E	0	n4.4	0	9	
+sf3	Headquarters: weapons	Pretty Glove	41E	0	n0.4	0	9	
+sf3	Headquarters: weapons	Giant Cestus	41F	0	n4.4	0	9	
+sf3	Headquarters: weapons	Mist Cestus	41F	0	n0.4	0	9	
+sf3	Headquarters: weapons	Wire Cestus	420	0	n4.4	0	9	
+sf3	Headquarters: weapons	Dragon Cestus	420	0	n0.4	0	9	
+sf3	Headquarters: weapons	Torture Rod	421	0	n4.4	0	9	
+sf3	Headquarters: weapons	Sleepy Rod	421	0	n0.4	0	9	
+sf3	Headquarters: weapons	Alchemy Rod	422	0	n4.4	0	9	
+sf3	Headquarters: weapons	Crystal Rod	422	0	n0.4	0	9	
+sf3	Headquarters: weapons	Demon Rod	423	0	n4.4	0	9	
+sf3	Headquarters: weapons	Jester Wand	423	0	n0.4	0	9	
+sf3	Headquarters: weapons	Charm Wand	424	0	n4.4	0	9	
+sf3	Headquarters: weapons	Witch Wand	424	0	n0.4	0	9	
+sf3	Headquarters: weapons	Pyra's Wand	425	0	n4.4	0	9	
+sf3	Headquarters: weapons	Wendigo Wand	425	0	n0.4	0	9	
+sf3	Headquarters: weapons	Druid Ankh	426	0	n4.4	0	9	
+sf3	Headquarters: weapons	Silence Ankh	426	0	n0.4	0	9	
+sf3	Headquarters: weapons	Blessed Ankh	427	0	n4.4	0	9	
+sf3	Headquarters: weapons	Holy Ankh	427	0	n0.4	0	9	
+sf3	Headquarters: weapons	Moonlight Arrow	428	0	n4.4	0	9	
+sf3	Headquarters: weapons	Dragon Arrow	428	0	n0.4	0	9	
+sf3	Headquarters: weapons	Breaker Arrow	429	0	n4.4	0	9	
+sf3	Headquarters: weapons	Cantarella	429	0	n0.4	0	9	
+sf3	Headquarters: weapons	Moogie Arrow	42A	0	n4.4	0	9	
+sf3	Headquarters: weapons	Mithril Quarrel	42A	0	n0.4	0	9	
+sf3	Headquarters: weapons	Flame Quarrel	42B	0	n4.4	0	9	
+sf3	Headquarters: weapons	Sonic Quarrel	42B	0	n0.4	0	9	
+sf3	Headquarters: weapons	Needle Quarrel	42C	0	n4.4	0	9	
+sf3	Headquarters: weapons	Magnum Shell	42C	0	n0.4	0	9	
+sf3	Headquarters: weapons	Storm Shot	42D	0	n4.4	0	9	
+sf3	Headquarters: weapons	Meteor Shot	42D	0	n0.4	0	9	
+sf3	Headquarters: accessories	Cold Blood	42E	0	n4.4	0	9	
+sf3	Headquarters: weapons	Wind Cutter	42E	0	n0.4	0	9	
+sf3	Headquarters: weapons	Bone Eater	42F	0	n4.4	0	9	
+sf3	Headquarters: weapons	Rumbling Sea	42F	0	n0.4	0	9	
+sf3	Headquarters: weapons	Kusanagi	430	0	n4.4	0	9	
+sf3	Headquarters: weapons	Muramasa	430	0	n0.4	0	9	
+sf3	Headquarters: weapons	Cross Shuriken	431	0	n4.4	0	9	
+sf3	Headquarters: weapons	Fox Shuriken	431	0	n0.4	0	9	
+sf3	Headquarters: weapons	Shaken	432	0	n4.4	0	9	
+sf3	Headquarters: weapons	Spark Shuriken	432	0	n0.4	0	9	
+sf3	Headquarters: weapons	Octagon Star	433	0	n4.4	0	9	
+sf3	Headquarters: weapons	Wind Shuriken	433	0	n0.4	0	9	
+sf3	Headquarters: weapons	Metal Wing	434	0	n4.4	0	9	
+sf3	Headquarters: weapons	Silver Wing	434	0	n0.4	0	9	
+sf3	Headquarters: weapons	Battle Wing	435	0	n4.4	0	9	
+sf3	Headquarters: weapons	Sylph Wing	435	0	n0.4	0	9	
+sf3	Headquarters: weapons	Sonic Wing	436	0	n4.4	0	9	
+sf3	Headquarters: weapons	Cosmic Wing	436	0	n0.4	0	9	
+sf3	Headquarters: weapons	Zero Wing	437	0	n4.4	0	9	
+sf3	Headquarters: weapons	Stealth Wing	437	0	n0.4	0	9	
+sf3	Headquarters: weapons	Light Anchor	438	0	n4.4	0	9	
+sf3	Headquarters: weapons	Heavy Anchor	438	0	n0.4	0	9	
+sf3	Headquarters: weapons	Power Anchor	439	0	n4.4	0	9	
+sf3	Headquarters: weapons	Spin Anchor	439	0	n0.4	0	9	
+sf3	Headquarters: weapons	Crash Anchor	43A	0	n4.4	0	9	
+sf3	Headquarters: weapons	Gravity Anchor	43A	0	n0.4	0	9	
+sf3	Headquarters: items	Cut Flowers	43B	0	n4.4	0	9	
+sf3	Headquarters: items	Chicken Feed	43B	0	n0.4	0	9	
+sf3	Headquarters: weapons	Volcanon Wand	43C	0	n4.4	0	9	
+sf3	Headquarters: items	Large Egg	43C	0	n0.4	0	9	
+sf3	Headquarters: items	Ship Key	43D	0	n4.4	0	9	
+sf3	Headquarters: items	Statue Gem	43D	0	n0.4	0	9	
+sf3	Headquarters: weapons	Mitra Ankh	43E	0	n4.4	0	9	
+sf3	Headquarters: items	Saraband Key	43E	0	n0.4	0	9	
+sf3	Headquarters: weapons	Divine Cane	43F	0	n4.4	0	9	
+sf3	Headquarters: weapons	Hell Rod	43F	0	n0.4	0	9	
+sf3	Headquarters: weapons	Penko Beak	440	0	n4.4	0	9	
+sf3	Headquarters: items	Gateway Map	440	0	n0.4	0	9	
+sf3	Headquarters: items	Cave Ruins Map	441	0	n4.4	0	9	
+sf3	Headquarters: items	Mountain Map	441	0	n0.4	0	9	
+sf3	Headquarters: items	Dark Ruins Map	442	0	n4.4	0	9	
+sf3	Headquarters: items	Mine Map	442	0	n0.4	0	9	
+sf3	Headquarters: items	Armoury Map	443	0	n4.4	0	9	
+sf3	Headquarters: accessories	Elbesem Orb	443	0	n0.4	0	9	
+sf3	Headquarters: items	Barrand Key	444	0	n4.4	0	9	
+sf3	Headquarters: items	Robot Eye	444	0	n0.4	0	9	
+sf3	Headquarters: items	Secret Key	445	0	n4.4	0	9	
+sf3	Headquarters: items	Freeze Orb	476	0	u8	0	99	
+sf3	Headquarters: weapons	God Rapier	446	0	n4.4	0	9	
+sf3	Headquarters: weapons	Thunder Wand	446	0	n0.4	0	9	
+sf3	Headquarters: weapons	Dragon Rod	447	0	n4.4	0	9	
+sf3	Headquarters: weapons	Earth Rod	447	0	n0.4	0	9	
+sf3	Headquarters: weapons	Chain Whip	448	0	n4.4	0	9	
+sf3	Headquarters: weapons	Queen Whip	448	0	n0.4	0	9	
+sf3	Headquarters: weapons	Love Whip	449	0	n4.4	0	9	
+sf3	Headquarters: weapons	Jester Whip	449	0	n0.4	0	9	
+sf3	Headquarters: weapons	Silver Beak	44A	0	n4.4	0	9	
+sf3	Headquarters: weapons	Golden Beak	44A	0	n0.4	0	9	
+sf3	Headquarters: weapons	Penguin Beak	44B	0	n4.4	0	9	
+sf3	Headquarters: weapons	Staff of Besem	44C	0	n4.4	0	9	
+sf3	Headquarters: weapons	Unicorn Horn	44C	0	n0.4	0	9	
+sf3	Headquarters: weapons	Unicorn Horn 2	44D	0	n4.4	0	9	
+sf3	Headquarters: weapons	Dragon Talon	44D	0	n0.4	0	9	
+sf3	Headquarters: weapons	Dragon Talon 2	44E	0	n4.4	0	9	
+sf3	Headquarters: weapons	Reaper Knife	44E	0	n0.4	0	9	
+sf3	Headquarters: weapons	Lord Sword	44F	0	n4.4	0	9	
+sf3	Headquarters: weapons	Nebula Rapier	44F	0	n0.4	0	9	
+sf3	Headquarters: weapons	Varion Blade	450	0	n4.4	0	9	
+sf3	Headquarters: weapons	Masamune	450	0	n0.4	0	9	
+sf3	Headquarters: weapons	Full Metal Wing	451	0	n4.4	0	9	
+sf3	Headquarters: weapons	Bozon Lance	451	0	n0.4	0	9	
+sf3	Headquarters: weapons	Mercurius	452	0	n4.4	0	9	
+sf3	Headquarters: weapons	Buster Halberd	452	0	n0.4	0	9	
+sf3	Headquarters: weapons	Apollo Axe	453	0	n4.4	0	9	
+sf3	Headquarters: weapons	Flame Hatchet	453	0	n0.4	0	9	
+sf3	Headquarters: weapons	Geo Hammer	454	0	n4.4	0	9	
+sf3	Headquarters: weapons	Plasma Anchor	454	0	n0.4	0	9	
+sf3	Headquarters: weapons	Gehenna Claw	455	0	n4.4	0	9	
+sf3	Headquarters: weapons	Cocytus Glove	455	0	n0.4	0	9	
+sf3	Headquarters: weapons	Aura Cestus	456	0	n4.4	0	9	
+sf3	Headquarters: weapons	Rod of Will	456	0	n0.4	0	9	
+sf3	Headquarters: weapons	Eternal Wand	457	0	n4.4	0	9	
+sf3	Headquarters: weapons	Golgotha Ankh	457	0	n0.4	0	9	
+sf3	Headquarters: weapons	Sagittarius	458	0	n4.4	0	9	
+sf3	Headquarters: weapons	Doppler Quarrel	458	0	n0.4	0	9	
+sf3	Headquarters: weapons	Hot Rod Shell	459	0	n4.4	0	9	
+sf3	Headquarters: weapons	Dark Shuriken	459	0	n0.4	0	9	
+sf3	Headquarters: weapons	Rainbow Beak	45A	0	n4.4	0	9	
+sf3	Headquarters: weapons	Silk Whip	45A	0	n0.4	0	9	
+sf3	Headquarters: items	Orichalcum	477	0	u8	0	99	
+sf3	Headquarters: weapons	Shining Sword	45B	0	n0.4	0	9	
+sf3	Headquarters: weapons	Ark Rapier	45C	0	n4.4	0	9	
+sf3	Headquarters: weapons	Dragonman Claw	45C	0	n0.4	0	9	
+sf3	Headquarters: weapons	Chaos Blade	45D	0	n4.4	0	9	
+sf3	Headquarters: weapons	Raphael Ankh	45D	0	n0.4	0	9	
+sf3	Headquarters: weapons	Abyss Wand	45E	0	n4.4	0	9	
+sf3	Headquarters: weapons	Murasame	45E	0	n0.4	0	9	
+sf3	Headquarters: items	Divine Wind Fan	45F	0	n4.4	0	9	
+sf3	Headquarters: weapons	Halberod	45F	0	n0.4	0	9	
+sf3	Headquarters: items	Delicious Meat	460	0	n4.4	0	9	
+sf3	Headquarters: items	Chaos Mobius	460	0	n0.4	0	9	
+sf3	Headquarters: weapons	Staff of Besem 2	461	0	n4.4	0	9	
+ark	Status	Gold	B80	0	U32	0	999999	
+ark	Party	Level	BA	0	arklevel	1	99	
+ark	Party	Experience	C8	0	arkexp	0	0	
+ark	Party	HP	A0	0	U16	0	999	
+ark	Party	Highest HP	2C	0	U16	1	999	
+ark	Party	MP	A2	0	U16	0	999	
+ark	Party	Highest MP	2E	0	U16	0	999	
+ark	Party	Attack	30	0	U16	0	999	
+ark	Party	Defense	32	0	U16	0	999	
+ark	Party	Agility	34	0	U16	0	999	
+ark	Party	Critical	36	0	U16	0	999	
+ark	Party	Technique	38	0	U16	0	999	
+ark	Party	Luck	3A	0	U16	0	999	
+ark	Party	Magic Defense	3C	0	U16	0	999	
+ark	Party	Breath Defense	3E	0	U16	0	999	
+ark	Party	Class	BC	0	shown16	0	0	ark.classes
+ark	Bags	Item 1	70	0	item12	0	0	ark.items
+ark	Bags	Item 1	70	0	free12	0	0	ark.bag
+ark	Bags	Item 2	72	0	item12	1	0	ark.items
+ark	Bags	Item 2	72	0	free12	1	0	ark.bag
+ark	Bags	Item 3	74	0	item12	2	0	ark.items
+ark	Bags	Item 3	74	0	free12	2	0	ark.bag
+ark	Bags	Item 4	76	0	item12	3	0	ark.items
+ark	Bags	Item 4	76	0	free12	3	0	ark.bag
+ark	Bags	Item 5	78	0	item12	4	0	ark.items
+ark	Bags	Item 5	78	0	free12	4	0	ark.bag
+ark	Bags	Item 6	7A	0	item12	5	0	ark.items
+ark	Bags	Item 6	7A	0	free12	5	0	ark.bag
+ark	Bags	Item 7	7C	0	item12	6	0	ark.items
+ark	Bags	Item 7	7C	0	free12	6	0	ark.bag
+ark	Bags	Item 8	7E	0	item12	7	0	ark.items
+ark	Bags	Item 8	7E	0	free12	7	0	ark.bag
+ark	Bags	Item 9	80	0	item12	8	0	ark.items
+ark	Bags	Item 9	80	0	free12	8	0	ark.bag
+ark	Bags	Item 10	82	0	item12	9	0	ark.items
+ark	Bags	Item 10	82	0	free12	9	0	ark.bag
+ark	Bags	Item 11	84	0	item12	10	0	ark.items
+ark	Bags	Item 11	84	0	free12	10	0	ark.bag
+ark	Bags	Item 12	86	0	item12	11	0	ark.items
+ark	Bags	Item 12	86	0	free12	11	0	ark.bag
+ark	Bags	Item 13	88	0	item12	12	0	ark.items
+ark	Bags	Item 13	88	0	free12	12	0	ark.bag
+ark	Bags	Item 14	8A	0	item12	13	0	ark.items
+ark	Bags	Item 14	8A	0	free12	13	0	ark.bag
+ark	Bags	Item 15	8C	0	item12	14	0	ark.items
+ark	Bags	Item 15	8C	0	free12	14	0	ark.bag
+ark	Bags	Item 16	8E	0	item12	15	0	ark.items
+ark	Bags	Item 16	8E	0	free12	15	0	ark.bag
+ark	Spells	Spell 1	90	0	spell1	0	0	ark.spells
+ark	Spells	Spell 1	90	0	learn1	0	0	ark.learn
+ark	Spells	Spell 2	91	0	spell1	1	0	ark.spells
+ark	Spells	Spell 2	91	0	learn1	1	0	ark.learn
+ark	Spells	Spell 3	92	0	spell1	2	0	ark.spells
+ark	Spells	Spell 3	92	0	learn1	2	0	ark.learn
+ark	Spells	Spell 4	93	0	spell1	3	0	ark.spells
+ark	Spells	Spell 4	93	0	learn1	3	0	ark.learn
+ark	Spells	Spell 5	94	0	spell1	4	0	ark.spells
+ark	Spells	Spell 5	94	0	learn1	4	0	ark.learn
+ark	Spells	Spell 6	95	0	spell1	5	0	ark.spells
+ark	Spells	Spell 6	95	0	learn1	5	0	ark.learn
+ark	Spells	Spell 7	96	0	spell1	6	0	ark.spells
+ark	Spells	Spell 7	96	0	learn1	6	0	ark.learn
+ark	Spells	Spell 8	97	0	spell1	7	0	ark.spells
+ark	Spells	Spell 8	97	0	learn1	7	0	ark.learn
+ark	Spells	Level 1	98	0	arkspell	1	4	
+ark	Spells	Level 2	99	0	arkspell	1	4	
+ark	Spells	Level 3	9A	0	arkspell	1	4	
+ark	Spells	Level 4	9B	0	arkspell	1	4	
+ark	Spells	Level 5	9C	0	arkspell	1	4	
+ark	Spells	Level 6	9D	0	arkspell	1	4	
+ark	Spells	Level 7	9E	0	arkspell	1	4	
+ark	Spells	Level 8	9F	0	arkspell	1	4	
+ark	Pixies	Pixie: Maple	759	0	b6	0	1	
+ark	Pixies	Pixie: Cherry	759	0	b7	0	1	
+ark	Pixies	Pixie: Willow	75A	0	b0	0	1	
+ark	Pixies	Pixie: Cedar	75A	0	b1	0	1	
+ark	Pixies	Pixie: Palm	75A	0	b2	0	1	
+ark	Pixies	Pixie: Apple	75A	0	b3	0	1	
+ark	Pixies	Pixie: Lime	75A	0	b4	0	1	
+ark	Pixies	Pixie: Pear	75A	0	b5	0	1	
+ark	Pixies	Pixie: Plum	75A	0	b6	0	1	
+ark	Pixies	Pixie: Baldric	75A	0	b7	0	1	
+ark	Pixies	Fairy: Daisy	75B	0	b0	0	1	
+ark	Pixies	Fairy: Iris	75B	0	b1	0	1	
+ark	Pixies	Fairy: Camellia	75B	0	b2	0	1	
+ark	Pixies	Fairy: Peony	75B	0	b3	0	1	
+ark	Pixies	Fairy: Lily	75B	0	b4	0	1	
+ark	Pixies	Fairy: Azalea	75B	0	b5	0	1	
+ark	Pixies	Fairy: Sisal	75B	0	b6	0	1	
+ark	Pixies	Fairy: Mimosa	75B	0	b7	0	1	
+ark	Pixies	Fairy: Primrose	75C	0	b0	0	1	
+ark	Pixies	Fairy: Clyde	75C	0	b1	0	1	
+ark	Pixies	Succubus: Muran	75C	0	b2	0	1	
+ark	Pixies	Succubus: Dahlia	75C	0	b3	0	1	
+ark	Pixies	Succubus: Roberia	75C	0	b4	0	1	
+ark	Pixies	Succubus: Lacey	75C	0	b5	0	1	
+ark	Pixies	Succubus: Orlea	75C	0	b6	0	1	
+ark	Pixies	Succubus: Ripanos	75C	0	b7	0	1	
+ark	Pixies	Succubus: Kathorea	75D	0	b0	0	1	
+ark	Pixies	Succubus: Viola	75D	0	b1	0	1	
+ark	Pixies	Succubus: Lunaria	75D	0	b2	0	1	
+ark	Pixies	Succubus: Natasha	75D	0	b3	0	1	
+ark	Pixies	Incubus: Lantano	75D	0	b4	0	1	
+ark	Pixies	Incubus: Enjewel	75D	0	b5	0	1	
+ark	Pixies	Incubus: Masakari	75D	0	b6	0	1	
+ark	Pixies	Incubus: Krupis	75D	0	b7	0	1	
+ark	Pixies	Incubus: Liknis	75E	0	b0	0	1	
+ark	Pixies	Incubus: Cypress	75E	0	b1	0	1	
+ark	Pixies	Incubus: Aster	75E	0	b2	0	1	
+ark	Pixies	Incubus: Adonis	75E	0	b3	0	1	
+ark	Pixies	Incubus: Croton	75E	0	b4	0	1	
+ark	Pixies	Incubus: Boris	75E	0	b5	0	1	
+ark	Pixies	Leprechaun: Dana	75E	0	b6	0	1	
+ark	Pixies	Leprechaun: Tak	75E	0	b7	0	1	
+ark	Pixies	Leprechaun: Morgan	75F	0	b0	0	1	
+ark	Pixies	Leprechaun: Kokus	75F	0	b1	0	1	
+ark	Pixies	Leprechaun: Zircon	75F	0	b2	0	1	
+ark	Pixies	Leprechaun: Mangus	75F	0	b3	0	1	
+ark	Pixies	Leprechaun: Darbie	75F	0	b4	0	1	
+ark	Pixies	Leprechaun: Solo	75F	0	b5	0	1	
+ark	Pixies	Leprechaun: Stilt	75F	0	b6	0	1	
+ark	Pixies	Leprechaun: Eric	75F	0	b7	0	1	
+act	Fixed	Difficulty	13B6	0	actdiff	0	0	act.difficulty
+act	Fixed	Professional Mode	1FF0	0	actpro	0	0	act.pro
+act	Status	Lives	145E	0	actlives	1	9	
+act	Status	Level	1444	0	actlevel	1	17	
+act	Status	Next level at	144A	0	info16	0	0	
+act	Fixed	HP	1246	0	u8	1	24	
+act	Status	Magic scrolls	1448	0	u16	0	10	
+act	Status	Angel: HP	1439	0	u8	0	24	
+act	Status	Angel: highest HP	143A	0	u8	1	24	
+act	Status	Angel: SP	1435	0	u16	0	999	
+act	Status	Angel: highest SP	1437	0	u16	0	999	
+act	Magic and items	Magic 1	144C	0	item7	0	0	act.magic
+act	Magic and items	Magic 1	144C	0	free7	0	0	act.learn
+act	Magic and items	Magic 2	144D	0	item7	1	0	act.magic
+act	Magic and items	Magic 2	144D	0	free7	1	0	act.learn
+act	Magic and items	Magic 3	144E	0	item7	2	0	act.magic
+act	Magic and items	Magic 3	144E	0	free7	2	0	act.learn
+act	Magic and items	Magic 4	144F	0	item7	3	0	act.magic
+act	Magic and items	Magic 4	144F	0	free7	3	0	act.learn
+act	Magic and items	Item 1	1455	0	item8	0	0	act.items
+act	Magic and items	Item 1	1455	0	free8	0	0	act.bag
+act	Magic and items	Item 2	1456	0	item8	1	0	act.items
+act	Magic and items	Item 2	1456	0	free8	1	0	act.bag
+act	Magic and items	Item 3	1457	0	item8	2	0	act.items
+act	Magic and items	Item 3	1457	0	free8	2	0	act.bag
+act	Magic and items	Item 4	1458	0	item8	3	0	act.items
+act	Magic and items	Item 4	1458	0	free8	3	0	act.bag
+act	Magic and items	Item 5	1459	0	item8	4	0	act.items
+act	Magic and items	Item 5	1459	0	free8	4	0	act.bag
+act	Magic and items	Item 6	145A	0	item8	5	0	act.items
+act	Magic and items	Item 6	145A	0	free8	5	0	act.bag
+act	Magic and items	Item 7	145B	0	item8	6	0	act.items
+act	Magic and items	Item 7	145B	0	free8	6	0	act.bag
+act	Magic and items	Item 8	145C	0	item8	7	0	act.items
+act	Magic and items	Item 8	145C	0	free8	7	0	act.bag
+act	Areas	Fillmore	1200	0	actarea	0	0	act.areas
+act	Areas	Bloodpool	1202	0	actarea	0	0	act.areas
+act	Areas	Kasandora	1204	0	actarea	0	0	act.areas
+act	Areas	Aitos	1206	0	actarea	0	0	act.areas
+act	Areas	Marahna	1208	0	actarea	0	0	act.areas
+act	Areas	Northwall	120A	0	actarea	0	0	act.areas
+act	Areas	Death Heim	120C	0	actheim	0	0	act.heim
+act	Scores	Fillmore, act 1	1466	0	score	0	99990	
+act	Scores	Fillmore, act 2	1468	0	score	0	99990	
+act	Scores	Bloodpool, act 1	146A	0	score	0	99990	
+act	Scores	Bloodpool, act 2	146C	0	score	0	99990	
+act	Scores	Kasandora, act 1	146E	0	score	0	99990	
+act	Scores	Kasandora, act 2	1470	0	score	0	99990	
+act	Scores	Aitos, act 1	1472	0	score	0	99990	
+act	Scores	Aitos, act 2	1474	0	score	0	99990	
+act	Scores	Marahna, act 1	1476	0	score	0	99990	
+act	Scores	Marahna, act 2	1478	0	score	0	99990	
+act	Scores	Northwall, act 1	147A	0	score	0	99990	
+act	Scores	Northwall, act 2	147C	0	score	0	99990	
+gaw	Status	Horns	42D	0	u8	0	255	
+gaw	Status	Keys	42E	0	u8	0	99	
+gaw	Status	Life, in eighths	429	0	u8	2	128	
+gaw	Status	Highest life, in eighths	42A	0	u8	8	128	
+gaw	Status	Magic, in eighths	42B	0	u8	0	128	
+gaw	Status	Highest magic, in eighths	42C	0	u8	8	128	
+gaw	Gear	Sword	430	0	u8	0	0	gaw.swords
+gaw	Gear	Axe	431	0	u8	0	0	gaw.axes
+gaw	Gear	Armor	441	0	u8	0	0	gaw.mails
+gaw	Gear	Shield	442	0	u8	0	0	gaw.shields
+gaw	Gear	Thunder magic	434	0	u8	0	0	gaw.magicScrolls
+gaw	Gear	Earth magic	435	0	u8	0	0	gaw.magicScrolls
+gaw	Gear	Fire magic	436	0	u8	0	0	gaw.magicScrolls
+gaw	Gear	Water magic	437	0	u8	0	0	gaw.magicScrolls
+gaw	Items	Magic Oil	432	0	b0	0	1	
+gaw	Items	Torch	433	0	b0	0	1	
+gaw	Items	Golden Apple	438	0	b0	0	1	
+gaw	Items	Magic Feather	439	0	b0	0	1	
+gaw	Items	Ice Bell	43A	0	b0	0	1	
+gaw	Items	Magic Balloon	43B	0	b0	0	1	
+gaw	Items	Canoe	43C	0	b0	0	1	
+gaw	Items	Magic Rope	43D	0	b0	0	1	
+gaw	Items	Speed Shoes	43E	0	b0	0	1	
+gaw	Items	Thief's Key	43F	0	b0	0	1	
+gaw	Items	Ship	440	0	b0	0	1	
+gaw	Crystals	Orange Crystal	41F	0	b7	0	1	
+gaw	Crystals	Yellow Crystal	420	0	b7	0	1	
+gaw	Crystals	Green Crystal	421	0	b7	0	1	
+gaw	Crystals	Blue Crystal	422	0	b7	0	1	
+gaw	Crystals	Lime Crystal	423	0	b7	0	1	
+gaw	Crystals	White Crystal	425	0	b7	0	1	
+gaw	Crystals	Sky Crystal	426	0	b7	0	1	
+gaw	Crystals	Silver Crystal	424	0	b7	0	1	
+gaw	Crystals	Red Crystal	427	0	b7	0	1	
+cve	Status	Character	5C	0	shown16	0	0	cv.who
+cve	Fixed	Difficulty	43	0	n4.3	0	0	cv.difficulty
+cve	Status	Gold	64	0	U32	0	99999	
+cve	Status	Red jewels	69	0	u8	0	99	
+cve	Status	Health	5E	0	U16	1	100	
+cve	Status	Subweapon	62	0	U16	0	0	cv.subweapons
+cve	Status	Deaths	BC	0	U32	0	9999	
+cve	Status	Gold paid to Renon	E0	0	U32	0	999999	
+cve	Items	Special1	6B	0	u8	0	1	
+cve	Items	Special2	6C	0	u8	0	1	
+cve	Items	Special3	6D	0	u8	0	1	
+cve	Items	Roast chicken	6E	0	u8	0	10	
+cve	Items	Roast beef	6F	0	u8	0	10	
+cve	Items	Healing kit	70	0	u8	0	10	
+cve	Items	Purifying	71	0	u8	0	10	
+cve	Items	Cure ampoule	72	0	u8	0	10	
+cve	Items	Sun card	7E	0	u8	0	10	
+cve	Items	Moon card	7F	0	u8	0	10	
+cve	Items	Archives Key	81	0	u8	0	1	
+cve	Items	Left Tower Key	82	0	u8	0	1	
+cve	Items	Storeroom Key	83	0	u8	0	1	
+cve	Items	Garden Key	84	0	u8	0	1	
+cve	Items	Copper Key	85	0	u8	0	1	
+cve	Items	Chamber Key	86	0	u8	0	1	
+cve	Items	Execution Key	87	0	u8	0	1	
+cve	Items	Science Key1	88	0	u8	0	1	
+cve	Items	Science Key2	89	0	u8	0	1	
+cve	Items	Science Key3	8A	0	u8	0	1	
+cve	Items	Clocktower Key1	8B	0	u8	0	1	
+cve	Items	Clocktower Key2	8C	0	u8	0	1	
+cve	Items	Clocktower Key3	8D	0	u8	0	1	
+cve	Items	PowerUp	73	0	u8	0	2	
+cve	Unlocks	Hard Mode	42	0	b0	0	1	
+cve	Unlocks	Reinhardt's other costume	42	0	b1	0	1	
+cve	Unlocks	Carrie's other costume	42	0	b2	0	1	
+cve	Unlocks	Reinhardt: good ending	41	0	b1	0	1	
+cve	Unlocks	Reinhardt: bad ending	41	0	b3	0	1	
+cve	Unlocks	Carrie: good ending	41	0	b2	0	1	
+cve	Unlocks	Carrie: bad ending	41	0	b4	0	1	
+cvu	Status	Character	5C	0	shown16	0	0	cv.who
+cvu	Fixed	Difficulty	43	0	n4.3	0	0	cv.difficulty
+cvu	Status	Gold	64	0	U32	0	99999	
+cvu	Status	Red jewels	69	0	u8	0	99	
+cvu	Status	Health	5E	0	U16	1	100	
+cvu	Status	Subweapon	62	0	U16	0	0	cv.subweapons
+cvu	Status	Deaths	BC	0	U32	0	9999	
+cvu	Status	Gold paid to Renon	E0	0	U32	0	999999	
+cvu	Items	Special1	6B	0	u8	0	1	
+cvu	Items	Special2	6C	0	u8	0	1	
+cvu	Items	Roast chicken	6D	0	u8	0	10	
+cvu	Items	Roast beef	6E	0	u8	0	10	
+cvu	Items	Healing kit	6F	0	u8	0	10	
+cvu	Items	Purifying	70	0	u8	0	10	
+cvu	Items	Cure ampoule	71	0	u8	0	10	
+cvu	Items	Sun card	7E	0	u8	0	10	
+cvu	Items	Moon card	7F	0	u8	0	10	
+cvu	Items	Archives Key	81	0	u8	0	1	
+cvu	Items	Left Tower Key	82	0	u8	0	1	
+cvu	Items	Storeroom Key	83	0	u8	0	1	
+cvu	Items	Garden Key	84	0	u8	0	1	
+cvu	Items	Copper Key	85	0	u8	0	1	
+cvu	Items	Chamber Key	86	0	u8	0	1	
+cvu	Items	Execution Key	87	0	u8	0	1	
+cvu	Items	Science Key1	88	0	u8	0	1	
+cvu	Items	Science Key2	89	0	u8	0	1	
+cvu	Items	Science Key3	8A	0	u8	0	1	
+cvu	Items	Clocktower Key1	8B	0	u8	0	1	
+cvu	Items	Clocktower Key2	8C	0	u8	0	1	
+cvu	Items	Clocktower Key3	8D	0	u8	0	1	
+cvu	Items	Pot-pourri	72	0	u8	0	10	
+cvu	Items	PowerUp	73	0	u8	0	2	
+cvu	Unlocks	Hard Mode	42	0	b0	0	1	
+cvu	Unlocks	Reinhardt's other costume	42	0	b1	0	1	
+cvu	Unlocks	Carrie's other costume	42	0	b2	0	1	
+cvu	Unlocks	Reinhardt: good ending	41	0	b1	0	1	
+cvu	Unlocks	Reinhardt: bad ending	41	0	b3	0	1	
+cvu	Unlocks	Carrie: good ending	41	0	b2	0	1	
+cvu	Unlocks	Carrie: bad ending	41	0	b4	0	1	
+cvj	Status	Character	5C	0	shown16	0	0	cv.who
+cvj	Fixed	Difficulty	43	0	n4.3	0	0	cv.difficulty
+cvj	Status	Gold	64	0	U32	0	99999	
+cvj	Status	Red jewels	69	0	u8	0	99	
+cvj	Status	Health	5E	0	U16	1	100	
+cvj	Status	Subweapon	62	0	U16	0	0	cv.subweapons
+cvj	Status	Deaths	BC	0	U32	0	9999	
+cvj	Status	Gold paid to Renon	E0	0	U32	0	999999	
+cvj	Items	Special1	6B	0	u8	0	1	
+cvj	Items	Special2	6C	0	u8	0	1	
+cvj	Items	Special3	6D	0	u8	0	1	
+cvj	Items	Roast chicken	6E	0	u8	0	10	
+cvj	Items	Roast beef	6F	0	u8	0	10	
+cvj	Items	Healing kit	70	0	u8	0	10	
+cvj	Items	Purifying	71	0	u8	0	10	
+cvj	Items	Cure ampoule	72	0	u8	0	10	
+cvj	Items	Sun card	7E	0	u8	0	10	
+cvj	Items	Moon card	7F	0	u8	0	10	
+cvj	Items	Archives Key	81	0	u8	0	1	
+cvj	Items	Left Tower Key	82	0	u8	0	1	
+cvj	Items	Storeroom Key	83	0	u8	0	1	
+cvj	Items	Garden Key	84	0	u8	0	1	
+cvj	Items	Copper Key	85	0	u8	0	1	
+cvj	Items	Chamber Key	86	0	u8	0	1	
+cvj	Items	Execution Key	87	0	u8	0	1	
+cvj	Items	Science Key1	88	0	u8	0	1	
+cvj	Items	Science Key2	89	0	u8	0	1	
+cvj	Items	Science Key3	8A	0	u8	0	1	
+cvj	Items	Clocktower Key1	8B	0	u8	0	1	
+cvj	Items	Clocktower Key2	8C	0	u8	0	1	
+cvj	Items	Clocktower Key3	8D	0	u8	0	1	
+cvj	Items	PowerUp	73	0	u8	0	2	
+cvj	Unlocks	Hard Mode	42	0	b0	0	1	
+cvj	Unlocks	Reinhardt's other costume	42	0	b1	0	1	
+cvj	Unlocks	Carrie's other costume	42	0	b2	0	1	
+cvj	Unlocks	Reinhardt: good ending	41	0	b1	0	1	
+cvj	Unlocks	Reinhardt: bad ending	41	0	b3	0	1	
+cvj	Unlocks	Carrie: good ending	41	0	b2	0	1	
+cvj	Unlocks	Carrie: bad ending	41	0	b4	0	1	
+q64	Status	HP	8	0	U16	1	500	
+q64	Status	Highest HP	A	0	U16	1	500	
+q64	Status	MP	C	0	U16	0	500	
+q64	Status	Highest MP	E	0	U16	0	500	
+q64	Status	Agility	10	0	U16	0	255	
+q64	Status	Defense	12	0	U16	0	255	
+q64	Status	Fire	28	0	u8	1	50	
+q64	Status	Earth	29	0	u8	1	50	
+q64	Status	Water	2A	0	u8	1	50	
+q64	Status	Wind	2B	0	u8	1	50	
+q64	Items	Fresh Bread	B4	0	pack	1	150	
+q64	Items	Honey Bread	B4	0	pack	2	150	
+q64	Items	Healing Potion	B4	0	pack	3	150	
+q64	Items	Dragon's Potion	B4	0	pack	4	150	
+q64	Items	Dew Drop	B4	0	pack	5	150	
+q64	Items	Mint Leaves	B4	0	pack	6	150	
+q64	Items	Heroes Drink	B4	0	pack	7	150	
+q64	Items	Silent Flute	B4	0	pack	8	150	
+q64	Items	Celine's Bell	B4	0	pack	9	150	
+q64	Items	Replica	B4	0	pack	10	150	
+q64	Items	Giant's Shoes	B4	0	pack	11	150	
+q64	Items	Silver Amulet	B4	0	pack	12	150	
+q64	Items	Golden Amulet	B4	0	pack	13	150	
+q64	Items	White Wings	B4	0	pack	14	150	
+q64	Items	Yellow Wings	B4	0	pack	15	150	
+q64	Items	Blue Wings	B4	0	pack	16	150	
+q64	Items	Green Wings	B4	0	pack	17	150	
+q64	Items	Red Wings	B4	0	pack	18	150	
+q64	Items	Black Wings	B4	0	pack	19	150	
+s3k	Sonic 3 & Knuckles	Character	142	0	n4.4	0	0	s3.who
+s3k	Sonic 3 & Knuckles	Zone	143	0	s3zone	0	0	s3.zones
+s3k	Sonic 3 & Knuckles	Lives	148	0	u8	1	99	
+s3k	Sonic 3 & Knuckles	Continues	149	0	u8	0	99	
+s3k	Sonic 3	Character	B6	0	u8	0	0	s3.who3
+s3k	Sonic 3	Zone	B7	0	u8	0	0	s3.zones3
+s3k	Sonic 3	Next special stage	B8	0	less8	1	7	
+s3k	Sonic 3	Green Chaos Emerald	BA	0	b7	0	1	
+s3k	Sonic 3	Yellow Chaos Emerald	BA	0	b6	0	1	
+s3k	Sonic 3	Purple Chaos Emerald	BA	0	b5	0	1	
+s3k	Sonic 3	Blue Chaos Emerald	BA	0	b4	0	1	
+s3k	Sonic 3	White Chaos Emerald	BA	0	b3	0	1	
+s3k	Sonic 3	Red Chaos Emerald	BA	0	b2	0	1	
+s3k	Sonic 3	Cyan Chaos Emerald	BA	0	b1	0	1	
+soleil	Status	Health	60	0	U16	1	32	
+soleil	Status	Highest health	62	0	U16	1	32	
+soleil	Status	Malins	66	0	U16	0	9999	
+soleil	Abilities	Throw sword	C	0	b3	0	1	
+soleil	Abilities	Talk to animals	D	0	b0	0	1	
+soleil	Abilities	Jump	E	0	b3	0	1	
+soleil	Abilities	Lift objects	F	0	b1	0	1	
+soleil	Abilities	Talk to humans	19	0	b5	0	1	
+soleil	Animals	Kitty	6D	0	b5	0	1	
+soleil	Animals	Johnny	6D	0	b6	0	1	
+soleil	Animals	Moa	6D	0	b7	0	1	
+soleil	Animals	Lion	6C	0	b0	0	1	
+soleil	Animals	Penguy	6C	0	b1	0	1	
+soleil	Animals	Charlie	6C	0	b2	0	1	
+soleil	Animals	Dinosaur	6C	0	b3	0	1	
+soleil	Animals	Dodo	6C	0	b4	0	1	
+soleil	Animals	Leviathan	6C	0	b5	0	1	
+soleil	Animals	Raccoon Dog	6C	0	b6	0	1	
+soleil	Animals	Ciel	6C	0	b7	0	1	
+soleil	Animals	Caterpillar	6B	0	b0	0	1	
+soleil	Animals	Armadillo	6B	0	b1	0	1	
+soleil	Animals	Bat	6B	0	b2	0	1	
+soleil	Animals	Egg	6B	0	b3	0	1	
+soleil	Items	Bronze Medal	7E	0	found	0	1	
+soleil	Items	Silver Medal	7E	0	found	1	1	
+soleil	Items	Gold Medal	7E	0	found	2	1	
+soleil	Items	Holy Sword	7E	0	found	3	1	
+soleil	Items	Giant Plant Seed	7E	0	found	4	1	
+soleil	Items	Magic Shoes	7E	0	found	5	1	
+soleil	Items	Awakening Powder	7E	0	found	6	1	
+soleil	Items	Mother Monster Horn	7E	0	found	7	1	
+top	Status	Gald	B14	0	topcopy	0	9999999	
+top	Status	Most hits in a combo	11D4	0	topcopy	0	99999	
+top	Cress's mastery	Demon Fang	116C	0	mastery	0	100	
+top	Cress's mastery	Swallow Dance	116D	0	mastery	0	100	
+top	Cress's mastery	Lightning Tiger Blade	116E	0	mastery	0	100	
+top	Cress's mastery	Sword Rain: Alpha	116F	0	mastery	0	100	
+top	Cress's mastery	Tiger Blade	1170	0	mastery	0	100	
+top	Cress's mastery	Rising Phoenix	1171	0	mastery	0	100	
+top	Cress's mastery	Beast	1172	0	mastery	0	100	
+top	Cress's mastery	Light Spear	1173	0	mastery	0	100	
+top	Cress's mastery	Chaos Blade	1174	0	mastery	0	100	
+top	Cress's mastery	Void Shift	1175	0	mastery	0	100	
+top	Cress's mastery	Distortion Blade	1176	0	mastery	0	100	
+top	Party	Level	602	0	toplevel	1	999	
+top	Party	Experience	604	0	topexp	0	0	
+top	Party	HP	618	0	topnow	1	9999	
+top	Party	Highest HP	616	0	topmax	1	9999	
+top	Party	TP	61E	0	topnow	0	999	
+top	Party	Highest TP	61C	0	topmax	0	999	
+top	Party	Strength	620	0	u16	0	999	
+top	Party	Constitution	624	0	u16	0	999	
+top	Party	Agility	62C	0	topstat4	0	999	
+top	Party	Luck	630	0	topstat2	0	999	
+top	Party	Tactics	64C	0	u8	0	0	top.tactics
+top	Gear	Weapon	63C	0	gear16	0	0	top.gear
+top	Gear	Body	63E	0	gear16	0	0	top.gear
+top	Gear	Shield	640	0	gear16	0	0	top.gear
+top	Gear	Head	642	0	gear16	0	0	top.gear
+top	Gear	Hands	644	0	gear16	0	0	top.gear
+top	Gear	Accessory 1	646	0	gear16	0	0	top.gear
+top	Gear	Accessory 2	648	0	gear16	0	0	top.gear
+top	Food	Carrot	B6E	0	stock	82	15	
+top	Food	Cabbage	B6F	0	stock	83	15	
+top	Food	Lettuce	B70	0	stock	84	15	
+top	Food	Radish	B71	0	stock	85	15	
+top	Food	Cucumber	B72	0	stock	86	15	
+top	Food	Potato	B73	0	stock	87	15	
+top	Food	Tomato	B74	0	stock	88	15	
+top	Food	Onion	B75	0	stock	89	15	
+top	Food	Apple	B76	0	stock	90	15	
+top	Food	Lemon	B77	0	stock	91	15	
+top	Food	Strawberry	B78	0	stock	92	15	
+top	Food	Banana	B79	0	stock	93	15	
+top	Food	Pineapple	B7A	0	stock	94	15	
+top	Food	Melon	B7B	0	stock	95	15	
+top	Food	Grapes	B7C	0	stock	96	15	
+top	Food	Mangosteen	B7D	0	stock	97	15	
+top	Food	Prune	B7E	0	stock	98	15	
+top	Food	Tuna	B7F	0	stock	99	15	
+top	Food	Mackerel	B80	0	stock	100	15	
+top	Food	Sardine	B81	0	stock	101	15	
+top	Food	Squid	B82	0	stock	102	15	
+top	Food	Octopus	B83	0	stock	103	15	
+top	Food	Shrimp	B84	0	stock	104	15	
+top	Food	Chicken	B85	0	stock	105	15	
+top	Food	Beef	B86	0	stock	106	15	
+top	Food	Pork	B87	0	stock	107	15	
+top	Food	Milk	B88	0	stock	108	15	
+top	Food	Cheese	B89	0	stock	109	15	
+top	Food	Konjac	B8A	0	stock	110	15	
+top	Food	Kelp	B8B	0	stock	111	15	
+top	Food	Egg	B8C	0	stock	112	15	
+top	Food	Miso	B8D	0	stock	113	15	
+top	Food	Bread	B8E	0	stock	114	15	
+top	Food	Rice	B8F	0	stock	115	15	
+top	Food	Seaweed	B90	0	stock	116	15	
+top	Food	Spices	B91	0	stock	117	15	
+top	Food	Pasta	B92	0	stock	118	15	
+top	Items	Apple Gel	B93	0	stock	119	15	
+top	Items	Orange Gel	B94	0	stock	120	15	
+top	Items	Melange Gel	B95	0	stock	121	15	
+top	Items	Lemon Gel	B96	0	stock	122	15	
+top	Items	Pineapple Gel	B97	0	stock	123	15	
+top	Items	Miracle Gel	B98	0	stock	124	15	
+top	Items	Elixir	B99	0	stock	125	15	
+top	Items	Basilisk Scale	B9A	0	stock	126	15	
+top	Items	Sage	B9B	0	stock	127	15	
+top	Items	Savory	B9C	0	stock	128	15	
+top	Items	Verbena	B9D	0	stock	129	15	
+top	Items	Lavender	B9E	0	stock	130	15	
+top	Items	Red Sage	B9F	0	stock	131	15	
+top	Items	Red Savory	BA0	0	stock	132	15	
+top	Items	Red Verbena	BA1	0	stock	133	15	
+top	Items	Red Lavender	BA2	0	stock	134	15	
+top	Items	Panacea Bottle	BA3	0	stock	135	15	
+top	Items	Life Bottle	BA4	0	stock	136	15	
+top	Items	Flare Bottle	BA5	0	stock	137	15	
+top	Items	Liqueur Bottle	BA6	0	stock	138	15	
+top	Items	Holy Bottle	BA7	0	stock	139	15	
+top	Items	Dark Bottle	BA8	0	stock	140	15	
+top	Items	Rune Bottle	BA9	0	stock	141	15	
+top	Items	Charm Bottle	BAA	0	stock	142	15	
+top	Items	Miracle Charm	BAB	0	stock	143	15	
+top	Items	World Map	BAC	0	stock	144	15	
+top	Items	Scout Orb	BAD	0	stock	145	15	
+top	Items	Hourglass	BAE	0	stock	146	15	
+top	Items	Chronos' Hourglass	BAF	0	stock	147	15	
+top	Items	Combo Counter	BB0	0	stock	148	15	
+top	Items	Magic Lens	BB1	0	stock	149	15	
+top	Items	Pickaxe	BB2	0	stock	150	15	
+top	Items	Magical Rouge	BB3	0	stock	151	15	
+top	Items	Red Lantern	BB4	0	stock	152	15	
+top	Items	Green Torch	BB5	0	stock	153	15	
+top	Items	Blue Candle	BB6	0	stock	154	15	
+top	Items	Rope	BB7	0	stock	155	15	
+top	Items	Drum Set	BB8	0	stock	156	15	
+top	Items	Mahjong Tile	BB9	0	stock	157	15	
+top	Items	Monster Book	BBA	0	stock	158	15	
+top	Items	Collector's Book	BBB	0	stock	159	15	
+top	Items	Ticket	BBC	0	stock	160	15	
+top	Weapons	Long Sword	BBD	0	stock	161	15	
+top	Weapons	Saber	BBE	0	stock	162	15	
+top	Weapons	Rapier	BBF	0	stock	163	15	
+top	Weapons	Knight's Saber	BC0	0	stock	164	15	
+top	Weapons	Verdun	BC1	0	stock	165	15	
+top	Weapons	Colichemarde	BC2	0	stock	166	15	
+top	Weapons	Fine Saber	BC3	0	stock	167	15	
+top	Weapons	Walloon Sword	BC4	0	stock	168	15	
+top	Weapons	Fame and Faith	BC5	0	stock	169	15	
+top	Weapons	Slayer Sword	BC6	0	stock	170	15	
+top	Weapons	Moon Falx	BC7	0	stock	171	15	
+top	Weapons	Damascus Sword	BC8	0	stock	172	15	
+top	Weapons	Sinclair Saber	BC9	0	stock	173	15	
+top	Weapons	Destroyer	BCA	0	stock	174	15	
+top	Weapons	Holy Sword	BCB	0	stock	175	15	
+top	Weapons	Dragon's Tooth	BCC	0	stock	176	15	
+top	Weapons	Flare Basilard	BCD	0	stock	177	15	
+top	Weapons	Ice Coffin	BCE	0	stock	178	15	
+top	Weapons	Laser Blade	BCF	0	stock	179	15	
+top	Weapons	Duelist's Sword	BD0	0	stock	180	15	
+top	Weapons	Blessed Blade	BD1	0	stock	181	15	
+top	Weapons	Muramasa	BD2	0	stock	182	15	
+top	Weapons	Vizier's Rapier	BD3	0	stock	183	15	
+top	Weapons	Saint's Rapier	BD4	0	stock	184	15	
+top	Weapons	Doom Blade	BD5	0	stock	185	15	
+top	Weapons	Excalibur	BD6	0	stock	186	15	
+top	Weapons	Vorpal Sword	BD7	0	stock	187	15	
+top	Weapons	Flamberge	BD8	0	stock	188	15	
+top	Weapons	Swordian Dymlos	BD9	0	stock	189	15	
+top	Weapons	Corsesca	BDA	0	stock	190	15	
+top	Weapons	Gungnir (Lv1)	BDB	0	stock	191	15	
+top	Weapons	Bisento	BDC	0	stock	192	15	
+top	Weapons	Vanguard	BDD	0	stock	193	15	
+top	Weapons	Arc Wind	BDE	0	stock	194	15	
+top	Weapons	Gungnir (Lv3)	BDF	0	stock	195	15	
+top	Weapons	Gungnir (Lv2)	BE0	0	stock	196	15	
+top	Weapons	Battle Axe	BE1	0	stock	197	15	
+top	Weapons	Crescent Axe	BE2	0	stock	198	15	
+top	Weapons	Bardiche	BE3	0	stock	199	15	
+top	Weapons	Strike Axe	BE4	0	stock	200	15	
+top	Weapons	Labrys	BE5	0	stock	201	15	
+top	Weapons	Bahamut's Tear	BE6	0	stock	202	15	
+top	Weapons	Halberd	BE7	0	stock	203	15	
+top	Weapons	Pole Axe	BE8	0	stock	204	15	
+top	Weapons	Mechanical Halberd	BE9	0	stock	205	15	
+top	Weapons	Saint's Halberd	BEA	0	stock	206	15	
+top	Weapons	Self Shortbow	BEB	0	stock	207	15	
+top	Weapons	Self Longbow	BEC	0	stock	208	15	
+top	Weapons	Composite Bow	BED	0	stock	209	15	
+top	Weapons	Cranequin	BEE	0	stock	210	15	
+top	Weapons	Aqua Spreader	BEF	0	stock	211	15	
+top	Weapons	Flare Spreader	BF0	0	stock	212	15	
+top	Weapons	Sand Spreader	BF1	0	stock	213	15	
+top	Weapons	Gale Spreader	BF2	0	stock	214	15	
+top	Weapons	Crescent Bow	BF3	0	stock	215	15	
+top	Weapons	Elven Bow (Lv1)	BF4	0	stock	216	15	
+top	Weapons	Merciless Bow	BF5	0	stock	217	15	
+top	Weapons	Berserker Bow	BF6	0	stock	218	15	
+top	Weapons	Elven Bow (Lv2)	BF7	0	stock	219	15	
+top	Weapons	Rod	BF8	0	stock	220	15	
+top	Weapons	Gem Rod	BF9	0	stock	221	15	
+top	Weapons	Ruby Wand	BFA	0	stock	222	15	
+top	Weapons	Rune Staff	BFB	0	stock	223	15	
+top	Weapons	Unicorn Horn	BFC	0	stock	224	15	
+top	Weapons	Holy Staff	BFD	0	stock	225	15	
+top	Weapons	Star Mace	BFE	0	stock	226	15	
+top	Weapons	Blue Crystal Rod	BFF	0	stock	227	15	
+top	Weapons	Naughty Magazine	C00	0	stock	228	15	
+top	Weapons	N.G.	C01	0	stock	229	15	
+top	Weapons	Necronomicon	C02	0	stock	230	15	
+top	Weapons	The King in Yellow	C03	0	stock	231	15	
+top	Weapons	Celaeno Fragments	C04	0	stock	232	15	
+top	Weapons	Liber Ivonis	C05	0	stock	233	15	
+top	Weapons	Cthaat Aquadingen	C06	0	stock	234	15	
+top	Weapons	G'harne Fragments	C07	0	stock	235	15	
+top	Weapons	Seven Books of Hsan	C08	0	stock	236	15	
+top	Weapons	Massa di Requiem	C09	0	stock	237	15	
+top	Weapons	True Magic	C0A	0	stock	238	15	
+top	Weapons	Broom	C0B	0	stock	239	15	
+top	Weapons	Mystic Broom	C0C	0	stock	240	15	
+top	Weapons	Magical Broom	C0D	0	stock	241	15	
+top	Weapons	Sylphic Broom	C0E	0	stock	242	15	
+top	Weapons	Wonder Broom	C0F	0	stock	243	15	
+top	Weapons	Star Broom	C10	0	stock	244	15	
+top	Weapons	Deck Brush	C11	0	stock	245	15	
+top	Weapons	Botan	C12	0	stock	246	15	
+top	Weapons	Ayame	C13	0	stock	247	15	
+top	Weapons	Kikyo	C14	0	stock	248	15	
+top	Weapons	Kuroyuri	C15	0	stock	249	15	
+top	Weapons	Chizakura	C16	0	stock	250	15	
+top	Weapons	Eternal Sword	C17	0	stock	251	15	
+top	Armor	Leather Armor	C18	0	stock	252	15	
+top	Armor	Chain Mail	C19	0	stock	253	15	
+top	Armor	Ring Mail	C1A	0	stock	254	15	
+top	Armor	Splint Mail	C1B	0	stock	255	15	
+top	Armor	Breastplate	C1C	0	stock	256	15	
+top	Armor	Plate Mail	C1D	0	stock	257	15	
+top	Armor	Mythril Plate	C1E	0	stock	258	15	
+top	Armor	Reflex	C1F	0	stock	259	15	
+top	Armor	Silver Plate	C20	0	stock	260	15	
+top	Armor	Rare Plate	C21	0	stock	261	15	
+top	Armor	Mumbane	C22	0	stock	262	15	
+top	Armor	Gold Armor	C23	0	stock	263	15	
+top	Armor	Cloak	C24	0	stock	264	15	
+top	Armor	Amber Cloak	C25	0	stock	265	15	
+top	Armor	Silver Cloak	C26	0	stock	266	15	
+top	Armor	Holy Cloak	C27	0	stock	267	15	
+top	Armor	Star Cloak	C28	0	stock	268	15	
+top	Armor	Mythril Mesh	C29	0	stock	269	15	
+top	Armor	Witch Dress	C2A	0	stock	270	15	
+top	Armor	Kisaragi	C2B	0	stock	271	15	
+top	Armor	Yayoi	C2C	0	stock	272	15	
+top	Armor	Nagatsuki	C2D	0	stock	273	15	
+top	Armor	Kannazuki	C2E	0	stock	274	15	
+top	Armor	Wooden Shield	C2F	0	stock	275	15	
+top	Armor	Round Shield	C30	0	stock	276	15	
+top	Armor	Kite Shield	C31	0	stock	277	15	
+top	Armor	Tower Shield	C32	0	stock	278	15	
+top	Armor	Fine Shield	C33	0	stock	279	15	
+top	Armor	Ankh Shield	C34	0	stock	280	15	
+top	Armor	Rare Shield	C35	0	stock	281	15	
+top	Armor	Red Shield	C36	0	stock	282	15	
+top	Armor	Star Shield	C37	0	stock	283	15	
+top	Armor	Blue Shield	C38	0	stock	284	15	
+top	Armor	Shield Ring	C39	0	stock	285	15	
+top	Armor	Leather Helm	C3A	0	stock	286	15	
+top	Armor	Iron Sallet	C3B	0	stock	287	15	
+top	Armor	Armet	C3C	0	stock	288	15	
+top	Armor	Close Helm	C3D	0	stock	289	15	
+top	Armor	Duelist's Helm	C3E	0	stock	290	15	
+top	Armor	Rare Helm	C3F	0	stock	291	15	
+top	Armor	Golden Helm	C40	0	stock	292	15	
+top	Armor	Star Helm	C41	0	stock	293	15	
+top	Armor	Beret	C42	0	stock	294	15	
+top	Armor	Mitre	C43	0	stock	295	15	
+top	Armor	Straw Hat	C44	0	stock	296	15	
+top	Armor	Fine Hat	C45	0	stock	297	15	
+top	Armor	Star Cap	C46	0	stock	298	15	
+top	Armor	Ninja Hood	C47	0	stock	299	15	
+top	Armor	Ninja Mask	C48	0	stock	300	15	
+top	Armor	Blue Ribbon	C49	0	stock	301	15	
+top	Armor	Long Blue Ribbon	C4A	0	stock	302	15	
+top	Armor	Striped Ribbon	C4B	0	stock	303	15	
+top	Armor	Pretty Ribbon	C4C	0	stock	304	15	
+top	Armor	Magical Ribbon	C4D	0	stock	305	15	
+top	Armor	Leather Gloves	C4E	0	stock	306	15	
+top	Armor	Iron Gloves	C4F	0	stock	307	15	
+top	Armor	Gauntlets	C50	0	stock	308	15	
+top	Armor	Mythril Gloves	C51	0	stock	309	15	
+top	Armor	Rare Gauntlets	C52	0	stock	310	15	
+top	Armor	Star Gloves	C53	0	stock	311	15	
+top	Armor	Hyper Gauntlets	C54	0	stock	312	15	
+top	Armor	Claw Gauntlet	C55	0	stock	313	15	
+top	Armor	Oven Mitts	C56	0	stock	314	15	
+top	Armor	Pretty Mittens	C57	0	stock	315	15	
+top	Armor	Mother's Mittens	C58	0	stock	316	15	
+top	Armor	Bridal Gloves	C59	0	stock	317	15	
+top	Accessories	Stone Charm	C5A	0	stock	318	15	
+top	Accessories	Talisman	C5B	0	stock	319	15	
+top	Accessories	Blue Talisman	C5C	0	stock	320	15	
+top	Accessories	Paralysis Charm	C5D	0	stock	321	15	
+top	Accessories	Stun Bracelet	C5E	0	stock	322	15	
+top	Accessories	Poison Charm	C5F	0	stock	323	15	
+top	Accessories	Rabbit's Foot	C60	0	stock	324	15	
+top	Accessories	Flame Charm	C61	0	stock	325	15	
+top	Accessories	Ice Charm	C62	0	stock	326	15	
+top	Accessories	Manji Symbol	C63	0	stock	327	15	
+top	Accessories	Silver Cape	C64	0	stock	328	15	
+top	Accessories	Princess Cape	C65	0	stock	329	15	
+top	Accessories	Heavy Boots	C66	0	stock	330	15	
+top	Accessories	Elven Boots	C67	0	stock	331	15	
+top	Accessories	Jet Boots	C68	0	stock	332	15	
+top	Accessories	Persian Boots	C69	0	stock	333	15	
+top	Accessories	Succubus Boots	C6A	0	stock	334	15	
+top	Accessories	Water Spiders	C6B	0	stock	335	15	
+top	Accessories	Cape	C6C	0	stock	336	15	
+top	Accessories	Leather Cape	C6D	0	stock	337	15	
+top	Accessories	Thief's Cape	C6E	0	stock	338	15	
+top	Accessories	Elven Cape	C6F	0	stock	339	15	
+top	Accessories	Flare Cape	C70	0	stock	340	15	
+top	Accessories	Aqua Cape	C71	0	stock	341	15	
+top	Accessories	Aquamarine	C72	0	stock	342	15	
+top	Accessories	Amethyst	C73	0	stock	343	15	
+top	Accessories	Emerald	C74	0	stock	344	15	
+top	Accessories	Opal	C75	0	stock	345	15	
+top	Accessories	Garnet	C76	0	stock	346	15	
+top	Accessories	Sardonyx	C77	0	stock	347	15	
+top	Accessories	Sapphire	C78	0	stock	348	15	
+top	Accessories	Turquoise	C79	0	stock	349	15	
+top	Accessories	Diamond	C7A	0	stock	350	15	
+top	Accessories	Topaz	C7B	0	stock	351	15	
+top	Accessories	Moonstone	C7C	0	stock	352	15	
+top	Accessories	Ruby	C7D	0	stock	353	15	
+top	Accessories	Sorcerer's Ring	C7E	0	stock	354	15	
+top	Accessories	Emerald Ring	C7F	0	stock	355	15	
+top	Accessories	Faerie Ring	C80	0	stock	356	15	
+top	Accessories	Spirit Ring	C81	0	stock	357	15	
+top	Accessories	Protect Ring	C82	0	stock	358	15	
+top	Accessories	Force Ring	C83	0	stock	359	15	
+top	Accessories	Resist Ring	C84	0	stock	360	15	
+top	Accessories	Reflect Ring	C85	0	stock	361	15	
+top	Accessories	Channeling Ring	C86	0	stock	362	15	
+top	Accessories	Dash Ring	C87	0	stock	363	15	
+top	Accessories	Technical Ring	C88	0	stock	364	15	
+top	Accessories	Rebirth Doll	C89	0	stock	365	15	
+top	Accessories	Sephira	C8A	0	stock	366	15	
+top	Accessories	Blue Sephira	C8B	0	stock	367	15	
+top	Accessories	Gravity Stone	C8C	0	stock	368	15	
+top	Accessories	Black Onyx	C8D	0	stock	369	15	
+top	Accessories	Orb of White Mist	C8E	0	stock	370	15	
+top	Accessories	Orb of Magical Mist	C8F	0	stock	371	15	
+top	Accessories	Moon Crystal	C90	0	stock	372	15	
+top	Accessories	Derris Emblem	C91	0	stock	373	15	
+top	Accessories	Warrior Symbol	C92	0	stock	374	15	
+top	Accessories	Attack Symbol	C93	0	stock	375	15	
+top	Accessories	Holy Symbol	C94	0	stock	376	15	
+top	Accessories	Mystic Symbol	C95	0	stock	377	15	
+top	Accessories	Dark Seal	C96	0	stock	378	15	
+top	Accessories	Demon's Seal	C97	0	stock	379	15	
+top	Accessories	Unicorn Earring 2	C98	0	stock	380	15	
+top	Accessories	Combo Command	C99	0	stock	381	15	
+top	Accessories	Rock Breaker	C9A	0	stock	382	15	
+top	Accessories	Magical Pouch	C9B	0	stock	383	15	
+top	Accessories	Mystic Pouch	C9C	0	stock	384	15	
+top	Accessories	Mirror Image Patch	C9D	0	stock	385	15	
+=cv.difficulty	1:Easy	2:Normal	4:Hard
+=cv.subweapons	0:None	1:Knife	2:Holy Water	3:Cross	4:Axe
+=cv.who	0:Reinhardt	1:Carrie
+=s3.who	0:Sonic & Tails	1:Sonic	2:Tails	3:Knuckles
+=s3.who3	0:Sonic & Tails	1:Sonic	2:Tails
+=s3.zones	0:Angel Island	1:Hydrocity	2:Marble Garden	3:Carnival Night	4:IceCap	5:Launch Base	6:Mushroom Hill	7:Flying Battery	8:Sandopolis	9:Lava Reef	10:Hidden Palace	11:Sky Sanctuary	12:Death Egg	13:The Doomsday
+=s3.zones3	0:Angel Island	1:Hydrocity	2:Marble Garden	3:Carnival Night	5:IceCap	6:Launch Base	7:Finished
+=top.gear	0:Nothing	1:? Sword (Long Sword)	2:? Sword (Fame and Faith)	3:? Sword (Slayer Sword)	4:? Sword (Moon Falx)	5:? Sword (Holy Sword)	6:? Sword (Dragon's Tooth)	7:? Sword (Flare Basilard)	8:? Sword (Ice Coffin)	9:? Sword (Duelist's Sword)	10:? Sword (Blessed Blade)	11:? Sword (Vizier's Rapier)	12:? Sword (Saint's Rapier)	13:? Sword (Doom Blade)	14:? Sword (Excalibur)	15:? Spear (Arc Wind)	16:? Axe (Strike Axe)	17:? Axe (Bahamut's Tear)	18:? Halberd (Saint's Halberd)	19:? Bow (Self Longbow)	20:? Bow (Aqua Spreader)	21:? Bow (Flare Spreader)	22:? Bow (Sand Spreader)	23:? Bow (Gale Spreader)	24:? Bow (Merciless Bow)	25:? Bow (Berserker Bow)	26:? Rod (Rod)	27:? Rod (Rune Staff)	28:? Rod (Star Mace)	29:? Grimoire (Naughty Magazine)	30:? Grimoire (The King in Yellow)	31:? Grimoire (Liber Ivonis)	32:? Grimoire (Seven Books of Hsan)	33:? Grimoire (Massa di Requiem)	34:? Grimoire (True Magic)	35:? Clothing (Star Cloak)	36:? Clothing (Mythril Mesh)	37:? Armor (Leather Armor)	38:? Armor (Reflex)	39:? Armor (Mumbane)	40:? Armor (Gold Armor)	41:? Helmet (Leather Helm)	42:? Helmet (Duelist's Helm)	43:? Helmet (Star Helm)	44:? Hat (Star Cap)	45:? Spear (Corsesca)	46:? Axe (Battle Axe)	47:? Bow (Crescent Bow)	48:Pendant	49:Stuffed Cress	50:Unicorn Earring	51:Wraith Ruby	52:Morrison's Book	53:Broken Bow	54:Elemental Orb	55:Demeter's Key	56:Moria Mine Permit	57:Royal Crest	58:Lundgrom's Letter	59:Broken Rings	60:Lava Key	61:Card	62:Mysterious Mirror	63:Golden Key	64:Wing Pack	65:Ancient Scroll	66:Rozania's Dress	67:Common Key	68:Sacred Wood	69:Quicksilver	70:Agalloch Incense	71:Ukiyo-e	72:Coral	73:Marble	74:Earthenware Pot	75:Tapestry	76:Ebony Wood	77:Pelt	78:Caterpillar Fungus	79:Teacup	80:Shamisen	81:Ivory	82:Carrot	83:Cabbage	84:Lettuce	85:Radish	86:Cucumber	87:Potato	88:Tomato	89:Onion	90:Apple	91:Lemon	92:Strawberry	93:Banana	94:Pineapple	95:Melon	96:Grapes	97:Mangosteen	98:Prune	99:Tuna	100:Mackerel	101:Sardine	102:Squid	103:Octopus	104:Shrimp	105:Chicken	106:Beef	107:Pork	108:Milk	109:Cheese	110:Konjac	111:Kelp	112:Egg	113:Miso	114:Bread	115:Rice	116:Seaweed	117:Spices	118:Pasta	119:Apple Gel	120:Orange Gel	121:Melange Gel	122:Lemon Gel	123:Pineapple Gel	124:Miracle Gel	125:Elixir	126:Basilisk Scale	127:Sage	128:Savory	129:Verbena	130:Lavender	131:Red Sage	132:Red Savory	133:Red Verbena	134:Red Lavender	135:Panacea Bottle	136:Life Bottle	137:Flare Bottle	138:Liqueur Bottle	139:Holy Bottle	140:Dark Bottle	141:Rune Bottle	142:Charm Bottle	143:Miracle Charm	144:World Map	145:Scout Orb	146:Hourglass	147:Chronos' Hourglass	148:Combo Counter	149:Magic Lens	150:Pickaxe	151:Magical Rouge	152:Red Lantern	153:Green Torch	154:Blue Candle	155:Rope	156:Drum Set	157:Mahjong Tile	158:Monster Book	159:Collector's Book	160:Ticket	161:Long Sword	162:Saber	163:Rapier	164:Knight's Saber	165:Verdun	166:Colichemarde	167:Fine Saber	168:Walloon Sword	169:Fame and Faith	170:Slayer Sword	171:Moon Falx	172:Damascus Sword	173:Sinclair Saber	174:Destroyer	175:Holy Sword	176:Dragon's Tooth	177:Flare Basilard	178:Ice Coffin	179:Laser Blade	180:Duelist's Sword	181:Blessed Blade	182:Muramasa	183:Vizier's Rapier	184:Saint's Rapier	185:Doom Blade	186:Excalibur	187:Vorpal Sword	188:Flamberge	189:Swordian Dymlos	190:Corsesca	191:Gungnir (Lv1)	192:Bisento	193:Vanguard	194:Arc Wind	195:Gungnir (Lv3)	196:Gungnir (Lv2)	197:Battle Axe	198:Crescent Axe	199:Bardiche	200:Strike Axe	201:Labrys	202:Bahamut's Tear	203:Halberd	204:Pole Axe	205:Mechanical Halberd	206:Saint's Halberd	207:Self Shortbow	208:Self Longbow	209:Composite Bow	210:Cranequin	211:Aqua Spreader	212:Flare Spreader	213:Sand Spreader	214:Gale Spreader	215:Crescent Bow	216:Elven Bow (Lv1)	217:Merciless Bow	218:Berserker Bow	219:Elven Bow (Lv2)	220:Rod	221:Gem Rod	222:Ruby Wand	223:Rune Staff	224:Unicorn Horn	225:Holy Staff	226:Star Mace	227:Blue Crystal Rod	228:Naughty Magazine	229:N.G.	230:Necronomicon	231:The King in Yellow	232:Celaeno Fragments	233:Liber Ivonis	234:Cthaat Aquadingen	235:G'harne Fragments	236:Seven Books of Hsan	237:Massa di Requiem	238:True Magic	239:Broom	240:Mystic Broom	241:Magical Broom	242:Sylphic Broom	243:Wonder Broom	244:Star Broom	245:Deck Brush	246:Botan	247:Ayame	248:Kikyo	249:Kuroyuri	250:Chizakura	251:Eternal Sword	252:Leather Armor	253:Chain Mail	254:Ring Mail	255:Splint Mail	256:Breastplate	257:Plate Mail	258:Mythril Plate	259:Reflex	260:Silver Plate	261:Rare Plate	262:Mumbane	263:Gold Armor	264:Cloak	265:Amber Cloak	266:Silver Cloak	267:Holy Cloak	268:Star Cloak	269:Mythril Mesh	270:Witch Dress	271:Kisaragi	272:Yayoi	273:Nagatsuki	274:Kannazuki	275:Wooden Shield	276:Round Shield	277:Kite Shield	278:Tower Shield	279:Fine Shield	280:Ankh Shield	281:Rare Shield	282:Red Shield	283:Star Shield	284:Blue Shield	285:Shield Ring	286:Leather Helm	287:Iron Sallet	288:Armet	289:Close Helm	290:Duelist's Helm	291:Rare Helm	292:Golden Helm	293:Star Helm	294:Beret	295:Mitre	296:Straw Hat	297:Fine Hat	298:Star Cap	299:Ninja Hood	300:Ninja Mask	301:Blue Ribbon	302:Long Blue Ribbon	303:Striped Ribbon	304:Pretty Ribbon	305:Magical Ribbon	306:Leather Gloves	307:Iron Gloves	308:Gauntlets	309:Mythril Gloves	310:Rare Gauntlets	311:Star Gloves	312:Hyper Gauntlets	313:Claw Gauntlet	314:Oven Mitts	315:Pretty Mittens	316:Mother's Mittens	317:Bridal Gloves	318:Stone Charm	319:Talisman	320:Blue Talisman	321:Paralysis Charm	322:Stun Bracelet	323:Poison Charm	324:Rabbit's Foot	325:Flame Charm	326:Ice Charm	327:Manji Symbol	328:Silver Cape	329:Princess Cape	330:Heavy Boots	331:Elven Boots	332:Jet Boots	333:Persian Boots	334:Succubus Boots	335:Water Spiders	336:Cape	337:Leather Cape	338:Thief's Cape	339:Elven Cape	340:Flare Cape	341:Aqua Cape	342:Aquamarine	343:Amethyst	344:Emerald	345:Opal	346:Garnet	347:Sardonyx	348:Sapphire	349:Turquoise	350:Diamond	351:Topaz	352:Moonstone	353:Ruby	354:Sorcerer's Ring	355:Emerald Ring	356:Faerie Ring	357:Spirit Ring	358:Protect Ring	359:Force Ring	360:Resist Ring	361:Reflect Ring	362:Channeling Ring	363:Dash Ring	364:Technical Ring	365:Rebirth Doll	366:Sephira	367:Blue Sephira	368:Gravity Stone	369:Black Onyx	370:Orb of White Mist	371:Orb of Magical Mist	372:Moon Crystal	373:Derris Emblem	374:Warrior Symbol	375:Attack Symbol	376:Holy Symbol	377:Mystic Symbol	378:Dark Seal	379:Demon's Seal	380:Unicorn Earring 2	381:Combo Command	382:Rock Breaker	383:Magical Pouch	384:Mystic Pouch	385:Mirror Image Patch	386:Curio's Mirror	387:Red Card	388:Green Card	389:Blue Card	390:Yellow Card	391:White Card	392:Brown Card	393:Black Card	394:Statue of Bravery	395:Statue of Justice	396:Statue of Friendship	397:Statue of Love	398:Statue of Dreams	399:Special Flag
+=top.tactics	0:Go All-Out	1:Conserve Artes	2:Keep Watch	3:Don't Use Artes	4:Defend

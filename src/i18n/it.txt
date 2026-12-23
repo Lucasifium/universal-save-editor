@@ -55243,3 +55243,600 @@ Water Orb lit
 
 White Yoshi
 = Yoshi bianco
+
+Solatorobo: Red the Hunter
+= Solatorobo: Red the Hunter
+
+Library
+= Biblioteca
+
+Fuselages
+= Fusoliere
+
+Theater
+= Teatro
+
+P Crystals
+= Cristalli P
+
+Quest Points
+= Punti missione
+
+Tune Points
+= Punti messa a punto
+
+Fishing Points
+= Punti pesca
+
+Customize menu
+= Menu di personalizzazione
+
+Change Type menu
+= Menu di cambio tipo
+
+Rings collected
+= Anelli raccolti
+
+Ships harpooned
+= Navi arpionate
+
+Talks with people
+= Conversazioni con la gente
+
+Muramasa: The Demon Blade
+= Muramasa: The Demon Blade
+
+A decrypted save.dat. Kisuke and Momohime each have a column for every slot in use. Experience follows the level.
+= Un save.dat decifrato. Kisuke e Momohime hanno una colonna per ogni slot in uso. L’esperienza segue il livello.
+
+Slot 1: Kisuke
+= Slot 1: Kisuke
+
+Slot 1: Momohime
+= Slot 1: Momohime
+
+Slot 2: Kisuke
+= Slot 2: Kisuke
+
+Slot 2: Momohime
+= Slot 2: Momohime
+
+Slot 3: Kisuke
+= Slot 3: Kisuke
+
+Slot 3: Momohime
+= Slot 3: Momohime
+
+Slot 4: Kisuke
+= Slot 4: Kisuke
+
+Slot 4: Momohime
+= Slot 4: Momohime
+
+Slot 5: Kisuke
+= Slot 5: Kisuke
+
+Slot 5: Momohime
+= Slot 5: Momohime
+
+Sonic Adventure 2
+= Sonic Adventure 2
+
+Progress and the Chao garden are two files, and both open here. Times are in hundredths of a second: 6000 is one minute.
+= I progressi e il giardino Chao sono due file, ed entrambi si aprono qui. I tempi sono in centesimi di secondo: 6000 è un minuto.
+
+Boss attack
+= Attacco ai boss
+
+Chao gardens
+= Giardini Chao
+
+Chao races and karate
+= Corse e karate Chao
+
+Kart racing
+= Corse di kart
+
+Menu themes
+= Temi del menu
+
+Most rings
+= Più anelli
+
+Stat grades
+= Gradi delle statistiche
+
+Animal parts
+= Parti di animali
+
+Race medals
+= Medaglie delle corse
+
+Drawings
+= Disegni
+
+Instruments
+= Strumenti
+
+Dances
+= Balli
+
+Total rings
+= Anelli totali
+
+Emblems
+= Emblemi
+
+Hero story
+= Storia degli eroi
+
+Dark story
+= Storia oscura
+
+Last story
+= Ultima storia
+
+2P battles won: Player 1
+= Battaglie 2G vinte: Giocatore 1
+
+2P battles won: Player 2
+= Battaglie 2G vinte: Giocatore 2
+
+Green Hill Zone
+= Green Hill Zone
+
+Hero story bosses
+= Boss della storia degli eroi
+
+Dark story bosses
+= Boss della storia oscura
+
+All bosses
+= Tutti i boss
+
+Eggman
+= Eggman
+
+Rouge
+= Rouge
+
+Chao Race: visited
+= Corsa Chao: visitata
+
+Chao Race: Beginner
+= Corsa Chao: Principiante
+
+Chao Race: Jewel
+= Corsa Chao: Gioiello
+
+Chao Race: Challenge
+= Corsa Chao: Sfida
+
+Chao Race: Hero
+= Corsa Chao: Eroe
+
+Chao Race: Dark
+= Corsa Chao: Oscuro
+
+Chao Karate: visited
+= Karate Chao: visitata
+
+Chao Karate: Beginner
+= Karate Chao: Principiante
+
+Chao Karate: Standard
+= Karate Chao: Standard
+
+Chao Karate: Expert
+= Karate Chao: Esperto
+
+Chao Karate: Super
+= Karate Chao: Super
+
+Omochao
+= Omochao
+
+Eggrobo
+= Eggrobo
+
+Beginner: cleared
+= Principiante: completata
+
+Beginner: best time
+= Principiante: tempo migliore
+
+Standard: cleared
+= Standard: completata
+
+Standard: best time
+= Standard: tempo migliore
+
+Expert: cleared
+= Esperto: completata
+
+Expert: best time
+= Esperto: tempo migliore
+
+Maria
+= Maria
+
+Secretary
+= Segretaria
+
+Chao Kindergarten
+= Asilo Chao
+
+Hero Garden
+= Giardino Eroe
+
+Dark Garden
+= Giardino Oscuro
+
+Beginner Race
+= Corsa Principiante
+
+Jewel Race
+= Corsa Gioiello
+
+Challenge Race
+= Corsa Sfida
+
+Hero Race
+= Corsa Eroe
+
+Dark Race
+= Corsa Oscuro
+
+Party Race
+= Corsa Festa
+
+Beginner: Crab Pool
+= Principiante: Pozza dei granchi
+
+Beginner: Stump Valley
+= Principiante: Valle dei ceppi
+
+Beginner: Mushroom Forest
+= Principiante: Foresta dei funghi
+
+Beginner: Block Canyon
+= Principiante: Canyon dei blocchi
+
+Jewel: Aquamarine
+= Gioiello: Acquamarina
+
+Jewel: Topaz
+= Gioiello: Topazio
+
+Jewel: Peridot
+= Gioiello: Peridoto
+
+Jewel: Garnet
+= Gioiello: Granato
+
+Jewel: Onyx
+= Gioiello: Onice
+
+Jewel: Diamond
+= Gioiello: Diamante
+
+Challenge
+= Sfida
+
+Garden
+= Giardino
+
+Karate rank
+= Grado di karate
+
+Jewel
+= Gioiello
+
+Eyes
+= Occhi
+
+Mouth
+= Bocca
+
+Emote ball
+= Sfera delle emozioni
+
+Hat
+= Cappello
+
+Medal
+= Medaglia
+
+Ears
+= Orecchie
+
+Forehead
+= Fronte
+
+Horns
+= Corna
+
+Wings
+= Ali
+
+Beginner
+= Principiante
+
+Aquamarine
+= Acquamarina
+
+Peridot
+= Peridoto
+
+Garnet
+= Granato
+
+Onyx
+= Onice
+
+Drawing 1
+= Disegno 1
+
+Drawing 2
+= Disegno 2
+
+Drawing 3
+= Disegno 3
+
+Drawing 4
+= Disegno 4
+
+Drawing 5
+= Disegno 5
+
+Song 1
+= Canzone 1
+
+Song 2
+= Canzone 2
+
+Song 3
+= Canzone 3
+
+Song 4
+= Canzone 4
+
+Song 5
+= Canzone 5
+
+Bell
+= Campana
+
+Castanets
+= Nacchere
+
+Cymbals
+= Piatti
+
+Drum
+= Tamburo
+
+Flute
+= Flauto
+
+Maracas
+= Maracas
+
+Trumpet
+= Tromba
+
+Tambourine
+= Tamburello
+
+Shake dance
+= Ballo scatenato
+
+Spin dance
+= Ballo girevole
+
+Step dance
+= Ballo a passi
+
+Go go dance
+= Ballo go-go
+
+Shining Force III
+= Shining Force III
+
+All three scenarios. New equipment goes in an empty place or in the headquarters, and is put on in the game.
+= Tutti e tre gli scenari. Il nuovo equipaggiamento va in un posto libero o al quartier generale, e si indossa nel gioco.
+
+Headquarters: weapons
+= Quartier generale: armi
+
+Headquarters: accessories
+= Quartier generale: accessori
+
+Headquarters: items
+= Quartier generale: oggetti
+
+Battle difficulty
+= Difficoltà delle battaglie
+
+Highest HP
+= HP massimi
+
+Highest MP
+= MP massimi
+
+Level 1
+= Livello 1
+
+Level 2
+= Livello 2
+
+Level 3
+= Livello 3
+
+Level 4
+= Livello 4
+
+Shining the Holy Ark
+= Shining the Holy Ark
+
+Items someone wears can be changed once they are taken off in the game.
+= Gli oggetti indossati si possono cambiare dopo averli tolti nel gioco.
+
+Pixies
+= Folletti
+
+Melody
+= Melody
+
+Rodi
+= Rodi
+
+Basso
+= Basso
+
+Akane
+= Akane
+
+Doyle
+= Doyle
+
+Lisa
+= Lisa
+
+ActRaiser
+= ActRaiser
+
+An emulator's save file. Experience follows the level.
+= Il file di salvataggio di un emulatore. L’esperienza segue il livello.
+
+Magic and items
+= Magia e oggetti
+
+Areas
+= Aree
+
+Golden Axe Warrior
+= Golden Axe Warrior
+
+An emulator's save file. A full heart or magic pot is eight eighths.
+= Il file di salvataggio di un emulatore. Un cuore o un vaso di magia pieno vale otto ottavi.
+
+The emulator's save folder: Mednafen keeps <ROM name>.bkr (the console's memory) and .bcr (the cartridge) in sav\\, RetroArch in saves\\
+= La cartella dei salvataggi dell’emulatore: Mednafen tiene <ROM name>.bkr (la memoria della console) e .bcr (la cartuccia) in sav\\, RetroArch in saves\\
+
+<ROM name>.bkr or .bcr
+= <ROM name>.bkr or .bcr
+
+<game>.gci (progress and Chao garden are two files)
+= <game>.gci (progressi e giardino Chao sono due file)
+
+A Controller Pak or an emulator's save file. A key counts as found once you hold it.
+= Un Controller Pak o il file di salvataggio di un emulatore. Una chiave conta come trovata appena ce l'hai.
+
+A new level sets the experience, not the stats. Equipment is put on in the game.
+= Un nuovo livello cambia l'esperienza, non le statistiche. L'equipaggiamento si indossa nel gioco.
+
+Also sold as Crusader of Centy. The animals you add wait for you to pick them.
+= Venduto anche come Crusader of Centy. Gli animali aggiunti aspettano che tu li scelga.
+
+Arche
+= Arche
+
+Chaos Blade
+= Chaos Blade
+
+Chester
+= Chester
+
+Claus
+= Claus
+
+Cress
+= Cress
+
+Cress's mastery
+= Maestria di Cress
+
+Demon Fang
+= Demon Fang
+
+Distortion Blade
+= Distortion Blade
+
+Every save on the Controller Pak is a slot. The bag holds 150 things.
+= Ogni salvataggio sul Controller Pak è uno slot. La borsa contiene 150 oggetti.
+
+Game screen for all three scenarios: gold, difficulty, everyone's level, stats, items and spells, and the headquarters' weapons and items
+= Schermata di gioco per tutti e tre gli scenari: oro, difficoltà, livello, statistiche, oggetti e magie di tutti, e le armi e gli oggetti del quartier generale
+
+Game screen: Gald, everyone's level, HP, TP and stats, sword arts mastery, and how many of each item, food, weapon and piece of armor you hold
+= Schermata di gioco: Gald, livello, HP, TP e statistiche di tutti, maestria delle arti di spada e quantità di ogni oggetto, cibo, arma e armatura
+
+Game screen: HP, MP, agility, defense, the four elements and every healing item, wing and amulet in the bag
+= Schermata di gioco: HP, MP, agilità, difesa, i quattro elementi e tutti gli oggetti curativi, le ali e gli amuleti nella borsa
+
+Game screen: character, zone, lives and continues of every slot, and the Chaos Emeralds of Sonic 3 on its own
+= Schermata di gioco: personaggio, zona, vite e continue di ogni slot, e i Chaos Emerald di Sonic 3 da solo
+
+Game screen: gold, everyone's level, experience, stats, items and spells, and the pixies found
+= Schermata di gioco: oro, livello, esperienza, statistiche, oggetti e magie di tutti, e le fate trovate
+
+Game screen: gold, red jewels, health, items, keys, subweapon, difficulty, endings and unlocks of every slot
+= Schermata di gioco: oro, gioielli rossi, salute, oggetti, chiavi, arma secondaria, difficoltà, finali e sblocchi di ogni slot
+
+Game screen: health, Malins, abilities, animal friends and items of every slot
+= Schermata di gioco: salute, Malins, abilità, amici animali e oggetti di ogni slot
+
+Game screen: horns, keys, life, magic, weapons, armor, items and crystals for all three slots
+= Schermata di gioco: corni, chiavi, vita, magia, armi, armature, oggetti e cristalli dei tre slot
+
+Game screen: level, Mon, spirit, souls and every item, accessory and book of Kisuke and Momohime, and the difficulty, for all five slots
+= Schermata di gioco: livello, mon, spirito, anime e tutti gli oggetti, accessori e libri di Kisuke e Momohime, e la difficoltà, per tutti e cinque gli slot
+
+Game screen: level, lives, HP, SP, magic, items and the best scores
+= Schermata di gioco: livello, vite, HP, SP, magia, oggetti e i punteggi migliori
+
+Game screen: level, rings, P Crystals, hunter rank, robot parts, fuselages, quests, songs and theater scenes
+= Schermata di gioco: livello, anelli, cristalli P, grado da cacciatore, parti del robot, fusoliere, missioni, canzoni e scene del cinema
+
+Game screen: story progress, ranks, scores, times, upgrades, lives and rings, and the Chao garden with every Chao's type, stats, looks and lessons
+= Schermata di gioco: progressi della storia, gradi, punteggi, tempi, potenziamenti, vite e anelli, e il giardino Chao con tipo, statistiche, aspetto e lezioni di ogni Chao
+
+Light Spear
+= Light Spear
+
+Lightning Tiger Blade
+= Lightning Tiger Blade
+
+Mint
+= Mint
+
+Most hits in a combo
+= Combo più lunga
+
+Rising Phoenix
+= Rising Phoenix
+
+Sonic 3
+= Sonic 3
+
+Sonic 3 & Knuckles
+= Sonic 3 & Knuckles
+
+Sonic 3 on its own and together with Sonic & Knuckles keep separate slots.
+= Sonic 3 da solo e insieme a Sonic & Knuckles usano slot separati.
+
+Suzu
+= Suzu
+
+Swallow Dance
+= Swallow Dance
+
+Sword Rain: Alpha
+= Sword Rain: Alpha
+
+Tiger Blade
+= Tiger Blade
+
+Void Shift
+= Void Shift

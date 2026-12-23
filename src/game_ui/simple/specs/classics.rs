@@ -536,3 +536,258 @@ pub const RUSH: Spec = Spec {
         Table { title: "Scores", path: "/Scores", name: &[], only: &[], names: &[], cols: &[("Score", "/Value")] },
     ],
 };
+
+pub const SOLATOROBO: Spec = Spec {
+    name: "Solatorobo: Red the Hunter",
+    tab: "Progress",
+    accent: (200, 70, 40),
+    kind: Some(crate::fmt::classics::more::discs::SOLATOROBO),
+    markers: &[],
+    subtitle: "An emulator's save file.",
+    tiles: &[],
+    sections: &[
+        Section { title: "Status", rows: &[("Level", "/Status/Level/Value"), ("Experience", "/Status/Experience/Value"), ("Rings", "/Status/Rings/Value"), ("P Crystals", "/Status/P Crystals/Value"), ("Hunter Rank", "/Status/Hunter Rank/Value"), ("Quest Points", "/Status/Quest Points/Value"), ("Tune Points", "/Status/Tune Points/Value"), ("Fishing Points", "/Status/Fishing Points/Value")] },
+        Section { title: "Unlocks", rows: &[("Customize menu", "/Unlocks/Customize menu/Value"), ("Change Type menu", "/Unlocks/Change Type menu/Value")] },
+        Section { title: "Library", rows: &[("Enemies beaten", "/Library/Enemies beaten/Value"), ("Rings collected", "/Library/Rings collected/Value"), ("Ships harpooned", "/Library/Ships harpooned/Value"), ("Steps", "/Library/Steps/Value"), ("Talks with people", "/Library/Talks with people/Value"), ("Objects broken", "/Library/Objects broken/Value")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Fuselages", path: "/Fuselages", name: &[], only: &[], names: &[], cols: &[("Owned", "/Value")] },
+        Table { title: "Crafts", path: "/Crafts", name: &[], only: &[], names: &[], cols: &[("Owned", "/Value")] },
+        Table { title: "Parts", path: "/Parts", name: &[], only: &[], names: &[], cols: &[("Owned", "/Value")] },
+        Table { title: "Quests", path: "/Quests", name: &[], only: &[], names: &[], cols: &[("Progress", "/Value")] },
+        Table { title: "Songs", path: "/Songs", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Unlocked"), ("Bought", "/Bought")] },
+        Table { title: "Theater", path: "/Theater", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Unlocked"), ("Bought", "/Bought")] },
+    ],
+};
+
+pub const MURAMASA: Spec = Spec {
+    name: "Muramasa: The Demon Blade",
+    tab: "Status",
+    accent: (150, 40, 60),
+    kind: Some(crate::fmt::classics::more::discs::MURAMASA),
+    markers: &[],
+    subtitle: "A decrypted save.dat. Kisuke and Momohime each have a column for every slot in use. Experience follows the level.",
+    tiles: &[],
+    sections: &[],
+    lists: &[],
+    tables: &[
+        Table { title: "Status", path: "/Status", name: &[], only: &[], names: &[], cols: &[("Slot 1: Kisuke", "/Slot 1: Kisuke"), ("Slot 1: Momohime", "/Slot 1: Momohime"), ("Slot 2: Kisuke", "/Slot 2: Kisuke"), ("Slot 2: Momohime", "/Slot 2: Momohime"), ("Slot 3: Kisuke", "/Slot 3: Kisuke"), ("Slot 3: Momohime", "/Slot 3: Momohime"), ("Slot 4: Kisuke", "/Slot 4: Kisuke"), ("Slot 4: Momohime", "/Slot 4: Momohime"), ("Slot 5: Kisuke", "/Slot 5: Kisuke"), ("Slot 5: Momohime", "/Slot 5: Momohime")] },
+        Table { title: "Recovery", path: "/Recovery", name: &[], only: &[], names: &[], cols: &[("Slot 1: Kisuke", "/Slot 1: Kisuke"), ("Slot 1: Momohime", "/Slot 1: Momohime"), ("Slot 2: Kisuke", "/Slot 2: Kisuke"), ("Slot 2: Momohime", "/Slot 2: Momohime"), ("Slot 3: Kisuke", "/Slot 3: Kisuke"), ("Slot 3: Momohime", "/Slot 3: Momohime"), ("Slot 4: Kisuke", "/Slot 4: Kisuke"), ("Slot 4: Momohime", "/Slot 4: Momohime"), ("Slot 5: Kisuke", "/Slot 5: Kisuke"), ("Slot 5: Momohime", "/Slot 5: Momohime")] },
+        Table { title: "Supplies", path: "/Supplies", name: &[], only: &[], names: &[], cols: &[("Slot 1: Kisuke", "/Slot 1: Kisuke"), ("Slot 1: Momohime", "/Slot 1: Momohime"), ("Slot 2: Kisuke", "/Slot 2: Kisuke"), ("Slot 2: Momohime", "/Slot 2: Momohime"), ("Slot 3: Kisuke", "/Slot 3: Kisuke"), ("Slot 3: Momohime", "/Slot 3: Momohime"), ("Slot 4: Kisuke", "/Slot 4: Kisuke"), ("Slot 4: Momohime", "/Slot 4: Momohime"), ("Slot 5: Kisuke", "/Slot 5: Kisuke"), ("Slot 5: Momohime", "/Slot 5: Momohime")] },
+        Table { title: "Ingredients", path: "/Ingredients", name: &[], only: &[], names: &[], cols: &[("Slot 1: Kisuke", "/Slot 1: Kisuke"), ("Slot 1: Momohime", "/Slot 1: Momohime"), ("Slot 2: Kisuke", "/Slot 2: Kisuke"), ("Slot 2: Momohime", "/Slot 2: Momohime"), ("Slot 3: Kisuke", "/Slot 3: Kisuke"), ("Slot 3: Momohime", "/Slot 3: Momohime"), ("Slot 4: Kisuke", "/Slot 4: Kisuke"), ("Slot 4: Momohime", "/Slot 4: Momohime"), ("Slot 5: Kisuke", "/Slot 5: Kisuke"), ("Slot 5: Momohime", "/Slot 5: Momohime")] },
+        Table { title: "Accessories", path: "/Accessories", name: &[], only: &[], names: &[], cols: &[("Slot 1: Kisuke", "/Slot 1: Kisuke"), ("Slot 1: Momohime", "/Slot 1: Momohime"), ("Slot 2: Kisuke", "/Slot 2: Kisuke"), ("Slot 2: Momohime", "/Slot 2: Momohime"), ("Slot 3: Kisuke", "/Slot 3: Kisuke"), ("Slot 3: Momohime", "/Slot 3: Momohime"), ("Slot 4: Kisuke", "/Slot 4: Kisuke"), ("Slot 4: Momohime", "/Slot 4: Momohime"), ("Slot 5: Kisuke", "/Slot 5: Kisuke"), ("Slot 5: Momohime", "/Slot 5: Momohime")] },
+        Table { title: "Books", path: "/Books", name: &[], only: &[], names: &[], cols: &[("Slot 1: Kisuke", "/Slot 1: Kisuke"), ("Slot 1: Momohime", "/Slot 1: Momohime"), ("Slot 2: Kisuke", "/Slot 2: Kisuke"), ("Slot 2: Momohime", "/Slot 2: Momohime"), ("Slot 3: Kisuke", "/Slot 3: Kisuke"), ("Slot 3: Momohime", "/Slot 3: Momohime"), ("Slot 4: Kisuke", "/Slot 4: Kisuke"), ("Slot 4: Momohime", "/Slot 4: Momohime"), ("Slot 5: Kisuke", "/Slot 5: Kisuke"), ("Slot 5: Momohime", "/Slot 5: Momohime")] },
+        Table { title: "Difficulty", path: "/Difficulty", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4"), ("Slot 5", "/Slot 5")] },
+    ],
+};
+
+pub const SA2: Spec = Spec {
+    name: "Sonic Adventure 2",
+    tab: "Progress",
+    accent: (70, 130, 230),
+    kind: Some(crate::fmt::classics::more::discs::SONIC),
+    markers: &[],
+    subtitle: "Progress and the Chao garden are two files, and both open here. Times are in hundredths of a second: 6000 is one minute.",
+    tiles: &[],
+    sections: &[
+        Section { title: "Status", rows: &[("Lives", "/Status/Lives/Value"), ("Total rings", "/Status/Total rings/Value"), ("Emblems", "/Status/Emblems/Value"), ("Hero story", "/Status/Hero story/Value"), ("Dark story", "/Status/Dark story/Value"), ("Last story", "/Status/Last story/Value"), ("2P battles won: Player 1", "/Status/2P battles won: Player 1/Value"), ("2P battles won: Player 2", "/Status/2P battles won: Player 2/Value"), ("Green Hill Zone", "/Status/Green Hill Zone/Value")] },
+        Section { title: "Boss attack", rows: &[("Hero story bosses", "/Boss attack/Hero story bosses/Value"), ("Dark story bosses", "/Boss attack/Dark story bosses/Value"), ("All bosses", "/Boss attack/All bosses/Value")] },
+        Section { title: "Chao gardens", rows: &[("Sonic", "/Chao gardens/Sonic/Value"), ("Tails", "/Chao gardens/Tails/Value"), ("Knuckles", "/Chao gardens/Knuckles/Value"), ("Shadow", "/Chao gardens/Shadow/Value"), ("Eggman", "/Chao gardens/Eggman/Value"), ("Rouge", "/Chao gardens/Rouge/Value")] },
+        Section { title: "Chao races and karate", rows: &[("Chao Race: visited", "/Chao races and karate/Chao Race: visited/Value"), ("Chao Race: Beginner", "/Chao races and karate/Chao Race: Beginner/Value"), ("Chao Race: Jewel", "/Chao races and karate/Chao Race: Jewel/Value"), ("Chao Race: Challenge", "/Chao races and karate/Chao Race: Challenge/Value"), ("Chao Race: Hero", "/Chao races and karate/Chao Race: Hero/Value"), ("Chao Race: Dark", "/Chao races and karate/Chao Race: Dark/Value"), ("Chao Karate: visited", "/Chao races and karate/Chao Karate: visited/Value"), ("Chao Karate: Beginner", "/Chao races and karate/Chao Karate: Beginner/Value"), ("Chao Karate: Standard", "/Chao races and karate/Chao Karate: Standard/Value"), ("Chao Karate: Expert", "/Chao races and karate/Chao Karate: Expert/Value"), ("Chao Karate: Super", "/Chao races and karate/Chao Karate: Super/Value")] },
+        Section { title: "Kart racing", rows: &[("Sonic", "/Kart racing/Sonic/Value"), ("Omochao", "/Kart racing/Omochao/Value"), ("Knuckles", "/Kart racing/Knuckles/Value"), ("Shadow", "/Kart racing/Shadow/Value"), ("Eggman", "/Kart racing/Eggman/Value"), ("Eggrobo", "/Kart racing/Eggrobo/Value"), ("Beginner: cleared", "/Kart racing/Beginner: cleared/Value"), ("Beginner: best time", "/Kart racing/Beginner: best time/Value"), ("Standard: cleared", "/Kart racing/Standard: cleared/Value"), ("Standard: best time", "/Kart racing/Standard: best time/Value"), ("Expert: cleared", "/Kart racing/Expert: cleared/Value"), ("Expert: best time", "/Kart racing/Expert: best time/Value")] },
+        Section { title: "Menu themes", rows: &[("Maria", "/Menu themes/Maria/Value"), ("Secretary", "/Menu themes/Secretary/Value"), ("Omochao", "/Menu themes/Omochao/Value")] },
+        Section { title: "Places", rows: &[("Chao Kindergarten", "/Places/Chao Kindergarten/Value"), ("Hero Garden", "/Places/Hero Garden/Value"), ("Dark Garden", "/Places/Dark Garden/Value")] },
+        Section { title: "Races", rows: &[("Beginner Race", "/Races/Beginner Race/Value"), ("Jewel Race", "/Races/Jewel Race/Value"), ("Challenge Race", "/Races/Challenge Race/Value"), ("Hero Race", "/Races/Hero Race/Value"), ("Dark Race", "/Races/Dark Race/Value"), ("Party Race", "/Races/Party Race/Value")] },
+        Section { title: "Races won", rows: &[("Beginner: Crab Pool", "/Races won/Beginner: Crab Pool/Value"), ("Beginner: Stump Valley", "/Races won/Beginner: Stump Valley/Value"), ("Beginner: Mushroom Forest", "/Races won/Beginner: Mushroom Forest/Value"), ("Beginner: Block Canyon", "/Races won/Beginner: Block Canyon/Value"), ("Jewel: Aquamarine", "/Races won/Jewel: Aquamarine/Value"), ("Jewel: Topaz", "/Races won/Jewel: Topaz/Value"), ("Jewel: Peridot", "/Races won/Jewel: Peridot/Value"), ("Jewel: Garnet", "/Races won/Jewel: Garnet/Value"), ("Jewel: Onyx", "/Races won/Jewel: Onyx/Value"), ("Jewel: Diamond", "/Races won/Jewel: Diamond/Value"), ("Challenge", "/Races won/Challenge/Value"), ("Hero", "/Races won/Hero/Value"), ("Dark", "/Races won/Dark/Value")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Upgrades", path: "/Upgrades", name: &[], only: &[], names: &[], cols: &[("Owned", "/Value")] },
+        Table { title: "Ranks", path: "/Ranks", name: &[], only: &[], names: &[], cols: &[("Mission 1", "/Mission 1"), ("Mission 2", "/Mission 2"), ("Mission 3", "/Mission 3"), ("Mission 4", "/Mission 4"), ("Mission 5", "/Mission 5")] },
+        Table { title: "Best scores", path: "/Best scores", name: &[], only: &[], names: &[], cols: &[("Mission 1", "/Mission 1"), ("Mission 2", "/Mission 2"), ("Mission 3", "/Mission 3"), ("Mission 4", "/Mission 4"), ("Mission 5", "/Mission 5")] },
+        Table { title: "Best times", path: "/Best times", name: &[], only: &[], names: &[], cols: &[("Mission 1", "/Mission 1"), ("Mission 2", "/Mission 2"), ("Mission 3", "/Mission 3"), ("Mission 4", "/Mission 4"), ("Mission 5", "/Mission 5")] },
+        Table { title: "Most rings", path: "/Most rings", name: &[], only: &[], names: &[], cols: &[("Mission 1", "/Mission 1"), ("Mission 2", "/Mission 2"), ("Mission 3", "/Mission 3"), ("Mission 4", "/Mission 4"), ("Mission 5", "/Mission 5")] },
+        Table { title: "Chao", path: "/About", name: &[], only: &[], names: &[], cols: &[("Type", "/Type"), ("Garden", "/Garden"), ("Karate rank", "/Karate rank"), ("Happiness", "/Happiness")] },
+        Table { title: "Stat levels", path: "/Stat levels", name: &[], only: &[], names: &[], cols: &[("Swim", "/Swim"), ("Fly", "/Fly"), ("Run", "/Run"), ("Power", "/Power"), ("Stamina", "/Stamina"), ("Luck", "/Luck"), ("Intelligence", "/Intelligence")] },
+        Table { title: "Stat points", path: "/Stat points", name: &[], only: &[], names: &[], cols: &[("Swim", "/Swim"), ("Fly", "/Fly"), ("Run", "/Run"), ("Power", "/Power"), ("Stamina", "/Stamina"), ("Luck", "/Luck"), ("Intelligence", "/Intelligence")] },
+        Table { title: "Stat grades", path: "/Stat grades", name: &[], only: &[], names: &[], cols: &[("Swim", "/Swim"), ("Fly", "/Fly"), ("Run", "/Run"), ("Power", "/Power"), ("Stamina", "/Stamina"), ("Luck", "/Luck"), ("Intelligence", "/Intelligence")] },
+        Table { title: "Looks", path: "/Looks", name: &[], only: &[], names: &[], cols: &[("Color", "/Color"), ("Jewel", "/Jewel"), ("Eyes", "/Eyes"), ("Mouth", "/Mouth"), ("Emote ball", "/Emote ball"), ("Hat", "/Hat"), ("Medal", "/Medal"), ("Shiny", "/Shiny")] },
+        Table { title: "Animal parts", path: "/Animal parts", name: &[], only: &[], names: &[], cols: &[("Arms", "/Arms"), ("Ears", "/Ears"), ("Forehead", "/Forehead"), ("Horns", "/Horns"), ("Legs", "/Legs"), ("Tail", "/Tail"), ("Wings", "/Wings")] },
+        Table { title: "Race medals", path: "/Race medals", name: &[], only: &[], names: &[], cols: &[("Beginner", "/Beginner"), ("Aquamarine", "/Aquamarine"), ("Topaz", "/Topaz"), ("Peridot", "/Peridot"), ("Garnet", "/Garnet"), ("Onyx", "/Onyx"), ("Diamond", "/Diamond"), ("Challenge", "/Challenge"), ("Hero", "/Hero"), ("Dark", "/Dark")] },
+        Table { title: "Drawings", path: "/Drawings", name: &[], only: &[], names: &[], cols: &[("Drawing 1", "/Drawing 1"), ("Drawing 2", "/Drawing 2"), ("Drawing 3", "/Drawing 3"), ("Drawing 4", "/Drawing 4"), ("Drawing 5", "/Drawing 5")] },
+        Table { title: "Songs", path: "/Songs", name: &[], only: &[], names: &[], cols: &[("Song 1", "/Song 1"), ("Song 2", "/Song 2"), ("Song 3", "/Song 3"), ("Song 4", "/Song 4"), ("Song 5", "/Song 5")] },
+        Table { title: "Instruments", path: "/Instruments", name: &[], only: &[], names: &[], cols: &[("Bell", "/Bell"), ("Castanets", "/Castanets"), ("Cymbals", "/Cymbals"), ("Drum", "/Drum"), ("Flute", "/Flute"), ("Maracas", "/Maracas"), ("Trumpet", "/Trumpet"), ("Tambourine", "/Tambourine")] },
+        Table { title: "Dances", path: "/Dances", name: &[], only: &[], names: &[], cols: &[("Shake dance", "/Shake dance"), ("Spin dance", "/Spin dance"), ("Step dance", "/Step dance"), ("Go go dance", "/Go go dance"), ("Exercise", "/Exercise")] },
+    ],
+};
+
+pub const SHINING_FORCE3: Spec = Spec {
+    name: "Shining Force III",
+    tab: "Status",
+    accent: (60, 110, 190),
+    kind: Some(crate::fmt::classics::more::quests::FORCE),
+    markers: &[],
+    subtitle: "All three scenarios. New equipment goes in an empty place or in the headquarters, and is put on in the game.",
+    tiles: &[],
+    sections: &[
+        Section { title: "Status", rows: &[("Gold", "/Status/Gold/Value"), ("Battle difficulty", "/Status/Battle difficulty/Value")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Party", path: "/Party", name: &[], only: &[], names: &[], cols: &[("Level", "/Level"), ("Experience", "/Experience"), ("HP", "/HP"), ("Highest HP", "/Highest HP"), ("MP", "/MP"), ("Highest MP", "/Highest MP"), ("Attack", "/Attack"), ("Defense", "/Defense"), ("Agility", "/Agility"), ("Speed", "/Speed"), ("Luck", "/Luck"), ("Move", "/Move")] },
+        Table { title: "Careers", path: "/Careers", name: &[], only: &[], names: &[], cols: &[("Class", "/Class"), ("Kills", "/Kills"), ("Losses", "/Losses")] },
+        Table { title: "Gear", path: "/Gear", name: &[], only: &[], names: &[], cols: &[("Weapon", "/Weapon"), ("Accessory", "/Accessory"), ("Item 1", "/Item 1"), ("Item 2", "/Item 2"), ("Item 3", "/Item 3"), ("Item 4", "/Item 4")] },
+        Table { title: "Spells", path: "/Spells", name: &[], only: &[], names: &[], cols: &[("Spell 1", "/Spell 1"), ("Level 1", "/Level 1"), ("Spell 2", "/Spell 2"), ("Level 2", "/Level 2"), ("Spell 3", "/Spell 3"), ("Level 3", "/Level 3"), ("Spell 4", "/Spell 4"), ("Level 4", "/Level 4")] },
+        Table { title: "Headquarters: weapons", path: "/Headquarters: weapons", name: &[], only: &[], names: &[], cols: &[("Amount", "/Value")] },
+        Table { title: "Headquarters: accessories", path: "/Headquarters: accessories", name: &[], only: &[], names: &[], cols: &[("Amount", "/Value")] },
+        Table { title: "Headquarters: items", path: "/Headquarters: items", name: &[], only: &[], names: &[], cols: &[("Amount", "/Value")] },
+    ],
+};
+
+pub const HOLY_ARK: Spec = Spec {
+    name: "Shining the Holy Ark",
+    tab: "Status",
+    accent: (120, 90, 180),
+    kind: Some(crate::fmt::classics::more::quests::ARK),
+    markers: &[],
+    subtitle: "Items someone wears can be changed once they are taken off in the game.",
+    tiles: &[],
+    sections: &[
+        Section { title: "Status", rows: &[("Gold", "/Status/Gold/Value")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Party", path: "/Party", name: &[], only: &[], names: &[], cols: &[("Arthur", "/Arthur"), ("Melody", "/Melody"), ("Rodi", "/Rodi"), ("Basso", "/Basso"), ("Akane", "/Akane"), ("Forte", "/Forte"), ("Doyle", "/Doyle"), ("Lisa", "/Lisa")] },
+        Table { title: "Bags", path: "/Bags", name: &[], only: &[], names: &[], cols: &[("Arthur", "/Arthur"), ("Melody", "/Melody"), ("Rodi", "/Rodi"), ("Basso", "/Basso"), ("Akane", "/Akane"), ("Forte", "/Forte"), ("Doyle", "/Doyle"), ("Lisa", "/Lisa")] },
+        Table { title: "Spells", path: "/Spells", name: &[], only: &[], names: &[], cols: &[("Arthur", "/Arthur"), ("Melody", "/Melody"), ("Rodi", "/Rodi"), ("Basso", "/Basso"), ("Akane", "/Akane"), ("Forte", "/Forte"), ("Doyle", "/Doyle"), ("Lisa", "/Lisa")] },
+        Table { title: "Pixies", path: "/Pixies", name: &[], only: &[], names: &[], cols: &[("Found", "/Value")] },
+    ],
+};
+
+pub const ACTRAISER: Spec = Spec {
+    name: "ActRaiser",
+    tab: "Status",
+    accent: (170, 130, 50),
+    kind: Some(crate::fmt::classics::more::quests::ACTRAISER),
+    markers: &[],
+    subtitle: "An emulator's save file. Experience follows the level.",
+    tiles: &[],
+    sections: &[],
+    lists: &[],
+    tables: &[
+        Table { title: "Status", path: "/Status", name: &[], only: &[], names: &[], cols: &[("Value", "/Value")] },
+        Table { title: "Magic and items", path: "/Magic and items", name: &[], only: &[], names: &[], cols: &[("Value", "/Value")] },
+        Table { title: "Areas", path: "/Areas", name: &[], only: &[], names: &[], cols: &[("Value", "/Value")] },
+        Table { title: "Scores", path: "/Scores", name: &[], only: &[], names: &[], cols: &[("Value", "/Value")] },
+    ],
+};
+
+pub const GOLDEN_AXE_WARRIOR: Spec = Spec {
+    name: "Golden Axe Warrior",
+    tab: "Status",
+    accent: (190, 90, 40),
+    kind: Some(crate::fmt::classics::more::quests::WARRIOR),
+    markers: &[],
+    subtitle: "An emulator's save file. A full heart or magic pot is eight eighths.",
+    tiles: &[],
+    sections: &[],
+    lists: &[],
+    tables: &[
+        Table { title: "Status", path: "/Status", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3")] },
+        Table { title: "Gear", path: "/Gear", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3")] },
+        Table { title: "Items", path: "/Items", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3")] },
+        Table { title: "Crystals", path: "/Crystals", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3")] },
+    ],
+};
+
+pub const CASTLEVANIA64: Spec = Spec {
+    name: "Castlevania (Nintendo 64)",
+    tab: "Status",
+    accent: (150, 40, 50),
+    kind: Some(crate::fmt::classics::more::voyages::CASTLEVANIA),
+    markers: &[],
+    subtitle: "A Controller Pak or an emulator's save file. A key counts as found once you hold it.",
+    tiles: &[],
+    sections: &[],
+    lists: &[],
+    tables: &[
+        Table { title: "Status", path: "/Status", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4")] },
+        Table { title: "Items", path: "/Items", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4")] },
+        Table { title: "Unlocks", path: "/Unlocks", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4")] },
+    ],
+};
+
+pub const QUEST64: Spec = Spec {
+    name: "Quest 64",
+    tab: "Status",
+    accent: (70, 120, 200),
+    kind: Some(crate::fmt::classics::more::voyages::QUEST),
+    markers: &[],
+    subtitle: "Every save on the Controller Pak is a slot. The bag holds 150 things.",
+    tiles: &[],
+    sections: &[],
+    lists: &[],
+    tables: &[
+        Table { title: "Status", path: "/Status", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4"), ("Slot 5", "/Slot 5"), ("Slot 6", "/Slot 6"), ("Slot 7", "/Slot 7"), ("Slot 8", "/Slot 8"), ("Slot 9", "/Slot 9"), ("Slot 10", "/Slot 10"), ("Slot 11", "/Slot 11"), ("Slot 12", "/Slot 12"), ("Slot 13", "/Slot 13"), ("Slot 14", "/Slot 14"), ("Slot 15", "/Slot 15"), ("Slot 16", "/Slot 16")] },
+        Table { title: "Items", path: "/Items", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4"), ("Slot 5", "/Slot 5"), ("Slot 6", "/Slot 6"), ("Slot 7", "/Slot 7"), ("Slot 8", "/Slot 8"), ("Slot 9", "/Slot 9"), ("Slot 10", "/Slot 10"), ("Slot 11", "/Slot 11"), ("Slot 12", "/Slot 12"), ("Slot 13", "/Slot 13"), ("Slot 14", "/Slot 14"), ("Slot 15", "/Slot 15"), ("Slot 16", "/Slot 16")] },
+    ],
+};
+
+pub const SONIC3K: Spec = Spec {
+    name: "Sonic 3 & Knuckles",
+    tab: "Sonic 3 & Knuckles",
+    accent: (40, 90, 200),
+    kind: Some(crate::fmt::classics::more::voyages::SONIC),
+    markers: &[],
+    subtitle: "Sonic 3 on its own and together with Sonic & Knuckles keep separate slots.",
+    tiles: &[],
+    sections: &[],
+    lists: &[],
+    tables: &[
+        Table { title: "Sonic 3 & Knuckles", path: "/Sonic 3 & Knuckles", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4"), ("Slot 5", "/Slot 5"), ("Slot 6", "/Slot 6"), ("Slot 7", "/Slot 7"), ("Slot 8", "/Slot 8")] },
+        Table { title: "Sonic 3", path: "/Sonic 3", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4"), ("Slot 5", "/Slot 5"), ("Slot 6", "/Slot 6")] },
+    ],
+};
+
+pub const SOLEIL: Spec = Spec {
+    name: "Soleil",
+    tab: "Status",
+    accent: (60, 140, 80),
+    kind: Some(crate::fmt::classics::more::voyages::SOLEIL),
+    markers: &[],
+    subtitle: "Also sold as Crusader of Centy. The animals you add wait for you to pick them.",
+    tiles: &[],
+    sections: &[],
+    lists: &[],
+    tables: &[
+        Table { title: "Status", path: "/Status", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4")] },
+        Table { title: "Abilities", path: "/Abilities", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4")] },
+        Table { title: "Animals", path: "/Animals", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4")] },
+        Table { title: "Items", path: "/Items", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4")] },
+    ],
+};
+
+pub const TALES_OF_PHANTASIA: Spec = Spec {
+    name: "Tales of Phantasia",
+    tab: "Status",
+    accent: (60, 130, 170),
+    kind: Some(crate::fmt::classics::more::voyages::PHANTASIA),
+    markers: &[],
+    subtitle: "A new level sets the experience, not the stats. Equipment is put on in the game.",
+    tiles: &[],
+    sections: &[
+        Section { title: "Status", rows: &[("Gald", "/Status/Gald/Value"), ("Most hits in a combo", "/Status/Most hits in a combo/Value")] },
+        Section { title: "Cress's mastery", rows: &[("Demon Fang", "/Cress's mastery/Demon Fang/Value"), ("Swallow Dance", "/Cress's mastery/Swallow Dance/Value"), ("Lightning Tiger Blade", "/Cress's mastery/Lightning Tiger Blade/Value"), ("Sword Rain: Alpha", "/Cress's mastery/Sword Rain: Alpha/Value"), ("Tiger Blade", "/Cress's mastery/Tiger Blade/Value"), ("Rising Phoenix", "/Cress's mastery/Rising Phoenix/Value"), ("Beast", "/Cress's mastery/Beast/Value"), ("Light Spear", "/Cress's mastery/Light Spear/Value"), ("Chaos Blade", "/Cress's mastery/Chaos Blade/Value"), ("Void Shift", "/Cress's mastery/Void Shift/Value"), ("Distortion Blade", "/Cress's mastery/Distortion Blade/Value")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Party", path: "/Party", name: &[], only: &[], names: &[], cols: &[("Cress", "/Cress"), ("Mint", "/Mint"), ("Arche", "/Arche"), ("Claus", "/Claus"), ("Chester", "/Chester"), ("Suzu", "/Suzu")] },
+        Table { title: "Gear", path: "/Gear", name: &[], only: &[], names: &[], cols: &[("Cress", "/Cress"), ("Mint", "/Mint"), ("Arche", "/Arche"), ("Claus", "/Claus"), ("Chester", "/Chester"), ("Suzu", "/Suzu")] },
+        Table { title: "Items", path: "/Items", name: &[], only: &[], names: &[], cols: &[("Amount", "/Value")] },
+        Table { title: "Food", path: "/Food", name: &[], only: &[], names: &[], cols: &[("Amount", "/Value")] },
+        Table { title: "Weapons", path: "/Weapons", name: &[], only: &[], names: &[], cols: &[("Amount", "/Value")] },
+        Table { title: "Armor", path: "/Armor", name: &[], only: &[], names: &[], cols: &[("Amount", "/Value")] },
+        Table { title: "Accessories", path: "/Accessories", name: &[], only: &[], names: &[], cols: &[("Amount", "/Value")] },
+    ],
+};

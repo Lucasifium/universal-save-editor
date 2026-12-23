@@ -55230,3 +55230,600 @@ Water Orb lit
 
 White Yoshi
 = しろヨッシー
+
+Solatorobo: Red the Hunter
+= Solatorobo: Red the Hunter
+
+Library
+= ライブラリ
+
+Fuselages
+= 機体
+
+Theater
+= シアター
+
+P Crystals
+= Pクリスタル
+
+Quest Points
+= クエストポイント
+
+Tune Points
+= チューンポイント
+
+Fishing Points
+= フィッシングポイント
+
+Customize menu
+= カスタマイズメニュー
+
+Change Type menu
+= タイプチェンジメニュー
+
+Rings collected
+= 集めたリング
+
+Ships harpooned
+= ハープーンを当てた船
+
+Talks with people
+= 人と話した回数
+
+Muramasa: The Demon Blade
+= Muramasa: The Demon Blade
+
+A decrypted save.dat. Kisuke and Momohime each have a column for every slot in use. Experience follows the level.
+= 復号済みの save.dat です。使用中のスロットごとに鬼助と百姫の列があります。経験値はレベルに合わせて変わります。
+
+Slot 1: Kisuke
+= スロット1: 鬼助
+
+Slot 1: Momohime
+= スロット1: 百姫
+
+Slot 2: Kisuke
+= スロット2: 鬼助
+
+Slot 2: Momohime
+= スロット2: 百姫
+
+Slot 3: Kisuke
+= スロット3: 鬼助
+
+Slot 3: Momohime
+= スロット3: 百姫
+
+Slot 4: Kisuke
+= スロット4: 鬼助
+
+Slot 4: Momohime
+= スロット4: 百姫
+
+Slot 5: Kisuke
+= スロット5: 鬼助
+
+Slot 5: Momohime
+= スロット5: 百姫
+
+Sonic Adventure 2
+= Sonic Adventure 2
+
+Progress and the Chao garden are two files, and both open here. Times are in hundredths of a second: 6000 is one minute.
+= 進行状況とチャオガーデンは別々のファイルで、どちらもここで開けます。タイムは1/100秒単位で、6000が1分です。
+
+Boss attack
+= ボスアタック
+
+Chao gardens
+= チャオガーデン
+
+Chao races and karate
+= チャオレースとカラテ
+
+Kart racing
+= カートレース
+
+Menu themes
+= メニューテーマ
+
+Most rings
+= 最多リング
+
+Stat grades
+= 能力ランク
+
+Animal parts
+= 小動物パーツ
+
+Race medals
+= レースメダル
+
+Drawings
+= らくがき
+
+Instruments
+= 楽器
+
+Dances
+= ダンス
+
+Total rings
+= 合計リング
+
+Emblems
+= エンブレム
+
+Hero story
+= ヒーローサイドストーリー
+
+Dark story
+= ダークサイドストーリー
+
+Last story
+= ラストストーリー
+
+2P battles won: Player 1
+= 2Pバトルの勝利: プレイヤー1
+
+2P battles won: Player 2
+= 2Pバトルの勝利: プレイヤー2
+
+Green Hill Zone
+= Green Hill Zone
+
+Hero story bosses
+= ヒーローサイドのボス
+
+Dark story bosses
+= ダークサイドのボス
+
+All bosses
+= 全ボス
+
+Eggman
+= エッグマン
+
+Rouge
+= ルージュ
+
+Chao Race: visited
+= チャオレース: 訪問済み
+
+Chao Race: Beginner
+= チャオレース: ビギナー
+
+Chao Race: Jewel
+= チャオレース: ジュエル
+
+Chao Race: Challenge
+= チャオレース: チャレンジ
+
+Chao Race: Hero
+= チャオレース: ヒーロー
+
+Chao Race: Dark
+= チャオレース: ダーク
+
+Chao Karate: visited
+= チャオカラテ: 訪問済み
+
+Chao Karate: Beginner
+= チャオカラテ: ビギナー
+
+Chao Karate: Standard
+= チャオカラテ: スタンダード
+
+Chao Karate: Expert
+= チャオカラテ: エキスパート
+
+Chao Karate: Super
+= チャオカラテ: スーパー
+
+Omochao
+= オモチャオ
+
+Eggrobo
+= エッグロボ
+
+Beginner: cleared
+= ビギナー: クリア済み
+
+Beginner: best time
+= ビギナー: ベストタイム
+
+Standard: cleared
+= スタンダード: クリア済み
+
+Standard: best time
+= スタンダード: ベストタイム
+
+Expert: cleared
+= エキスパート: クリア済み
+
+Expert: best time
+= エキスパート: ベストタイム
+
+Maria
+= マリア
+
+Secretary
+= 秘書
+
+Chao Kindergarten
+= チャオ幼稚園
+
+Hero Garden
+= ヒーローガーデン
+
+Dark Garden
+= ダークガーデン
+
+Beginner Race
+= ビギナーレース
+
+Jewel Race
+= ジュエルレース
+
+Challenge Race
+= チャレンジレース
+
+Hero Race
+= ヒーローレース
+
+Dark Race
+= ダークレース
+
+Party Race
+= パーティーレース
+
+Beginner: Crab Pool
+= ビギナー: クラブプール
+
+Beginner: Stump Valley
+= ビギナー: スタンプバレー
+
+Beginner: Mushroom Forest
+= ビギナー: マッシュルームフォレスト
+
+Beginner: Block Canyon
+= ビギナー: ブロックキャニオン
+
+Jewel: Aquamarine
+= ジュエル: アクアマリン
+
+Jewel: Topaz
+= ジュエル: トパーズ
+
+Jewel: Peridot
+= ジュエル: ペリドット
+
+Jewel: Garnet
+= ジュエル: ガーネット
+
+Jewel: Onyx
+= ジュエル: オニキス
+
+Jewel: Diamond
+= ジュエル: ダイヤモンド
+
+Challenge
+= チャレンジ
+
+Garden
+= ガーデン
+
+Karate rank
+= カラテの段位
+
+Jewel
+= ジュエル
+
+Eyes
+= 目
+
+Mouth
+= 口
+
+Emote ball
+= 頭上マーク
+
+Hat
+= 帽子
+
+Medal
+= メダル
+
+Ears
+= 耳
+
+Forehead
+= 額
+
+Horns
+= 角
+
+Wings
+= 羽
+
+Beginner
+= ビギナー
+
+Aquamarine
+= アクアマリン
+
+Peridot
+= ペリドット
+
+Garnet
+= ガーネット
+
+Onyx
+= オニキス
+
+Drawing 1
+= らくがき 1
+
+Drawing 2
+= らくがき 2
+
+Drawing 3
+= らくがき 3
+
+Drawing 4
+= らくがき 4
+
+Drawing 5
+= らくがき 5
+
+Song 1
+= うた 1
+
+Song 2
+= うた 2
+
+Song 3
+= うた 3
+
+Song 4
+= うた 4
+
+Song 5
+= うた 5
+
+Bell
+= ベル
+
+Castanets
+= カスタネット
+
+Cymbals
+= シンバル
+
+Drum
+= 太鼓
+
+Flute
+= フルート
+
+Maracas
+= マラカス
+
+Trumpet
+= トランペット
+
+Tambourine
+= タンバリン
+
+Shake dance
+= ふりふりダンス
+
+Spin dance
+= くるくるダンス
+
+Step dance
+= ステップダンス
+
+Go go dance
+= ゴーゴーダンス
+
+Shining Force III
+= Shining Force III
+
+All three scenarios. New equipment goes in an empty place or in the headquarters, and is put on in the game.
+= 3つのシナリオすべてに対応しています。新しい装備は空いている場所か本陣に入り、ゲーム内で装備します。
+
+Headquarters: weapons
+= 本陣: 武器
+
+Headquarters: accessories
+= 本陣: アクセサリー
+
+Headquarters: items
+= 本陣: アイテム
+
+Battle difficulty
+= 戦闘の難易度
+
+Highest HP
+= 最大HP
+
+Highest MP
+= 最大MP
+
+Level 1
+= レベル 1
+
+Level 2
+= レベル 2
+
+Level 3
+= レベル 3
+
+Level 4
+= レベル 4
+
+Shining the Holy Ark
+= Shining the Holy Ark
+
+Items someone wears can be changed once they are taken off in the game.
+= 装備中のアイテムは、ゲーム内で外すと変更できます。
+
+Pixies
+= 妖精
+
+Melody
+= メロディ
+
+Rodi
+= ロディ
+
+Basso
+= バッソ
+
+Akane
+= アカネ
+
+Doyle
+= ドイル
+
+Lisa
+= リサ
+
+ActRaiser
+= ActRaiser
+
+An emulator's save file. Experience follows the level.
+= エミュレーターのセーブファイルです。経験値はレベルに合わせて変わります。
+
+Magic and items
+= 魔法とアイテム
+
+Areas
+= エリア
+
+Golden Axe Warrior
+= Golden Axe Warrior
+
+An emulator's save file. A full heart or magic pot is eight eighths.
+= エミュレーターのセーブファイルです。ハートや魔法のつぼは、満タンで8/8です。
+
+The emulator's save folder: Mednafen keeps <ROM name>.bkr (the console's memory) and .bcr (the cartridge) in sav\\, RetroArch in saves\\
+= エミュレーターのセーブフォルダー: Mednafen は <ROM name>.bkr（本体メモリー）と .bcr（カートリッジ）を sav\\ に、RetroArch は saves\\ に保存します
+
+<ROM name>.bkr or .bcr
+= <ROM name>.bkr or .bcr
+
+<game>.gci (progress and Chao garden are two files)
+= <game>.gci（進行状況とチャオガーデンは別々のファイルです）
+
+A Controller Pak or an emulator's save file. A key counts as found once you hold it.
+= コントローラパックまたはエミュレーターのセーブファイルです。鍵は持っていれば発見済みになります。
+
+A new level sets the experience, not the stats. Equipment is put on in the game.
+= レベルを変えると経験値が変わりますが、能力値は変わりません。装備はゲーム内で行ってください。
+
+Also sold as Crusader of Centy. The animals you add wait for you to pick them.
+= Crusader of Centyという名前でも発売されました。追加した動物はゲーム内で選べます。
+
+Arche
+= アーチェ
+
+Chaos Blade
+= Chaos Blade
+
+Chester
+= チェスター
+
+Claus
+= クラース
+
+Cress
+= クレス
+
+Cress's mastery
+= クレスの熟練度
+
+Demon Fang
+= Demon Fang
+
+Distortion Blade
+= Distortion Blade
+
+Every save on the Controller Pak is a slot. The bag holds 150 things.
+= コントローラパックのセーブはそれぞれ1つのスロットです。袋には150個まで入ります。
+
+Game screen for all three scenarios: gold, difficulty, everyone's level, stats, items and spells, and the headquarters' weapons and items
+= 3つのシナリオすべてに対応したゲーム画面：お金、難易度、全員のレベル、能力値、アイテム、魔法、本陣の武器とアイテム
+
+Game screen: Gald, everyone's level, HP, TP and stats, sword arts mastery, and how many of each item, food, weapon and piece of armor you hold
+= ゲーム画面：ガルド、全員のレベル、HP、TP、能力値、剣技の熟練度、アイテム・食材・武器・防具の所持数
+
+Game screen: HP, MP, agility, defense, the four elements and every healing item, wing and amulet in the bag
+= ゲーム画面：HP、MP、素早さ、防御、4つの属性、袋の中の回復アイテム・翼・お守り
+
+Game screen: character, zone, lives and continues of every slot, and the Chaos Emeralds of Sonic 3 on its own
+= ゲーム画面：各スロットのキャラクター、ゾーン、残機、コンティニュー、ソニック3単体のカオスエメラルド
+
+Game screen: gold, everyone's level, experience, stats, items and spells, and the pixies found
+= ゲーム画面：お金、全員のレベル、経験値、能力値、アイテム、魔法、見つけた妖精
+
+Game screen: gold, red jewels, health, items, keys, subweapon, difficulty, endings and unlocks of every slot
+= ゲーム画面：各スロットのゴールド、赤い宝石、体力、アイテム、鍵、サブウェポン、難易度、エンディング、解放要素
+
+Game screen: health, Malins, abilities, animal friends and items of every slot
+= ゲーム画面：各スロットの体力、マリン、能力、仲間の動物、アイテム
+
+Game screen: horns, keys, life, magic, weapons, armor, items and crystals for all three slots
+= ゲーム画面：3つのスロットの角、鍵、体力、魔力、武器、防具、アイテム、クリスタル
+
+Game screen: level, Mon, spirit, souls and every item, accessory and book of Kisuke and Momohime, and the difficulty, for all five slots
+= ゲーム画面：5つのスロットの難易度と、鬼助と百姫のレベル、文、霊力、魂、すべてのアイテム・装飾品・書物
+
+Game screen: level, lives, HP, SP, magic, items and the best scores
+= ゲーム画面：レベル、残機、HP、SP、魔法、アイテム、ベストスコア
+
+Game screen: level, rings, P Crystals, hunter rank, robot parts, fuselages, quests, songs and theater scenes
+= ゲーム画面：レベル、リング、Pクリスタル、ハンターランク、ロボのパーツ、機体、クエスト、曲、シアターの場面
+
+Game screen: story progress, ranks, scores, times, upgrades, lives and rings, and the Chao garden with every Chao's type, stats, looks and lessons
+= ゲーム画面：ストーリーの進行、ランク、スコア、タイム、強化、残機、リング、チャオガーデンの全チャオのタイプ、能力値、見た目、習い事
+
+Light Spear
+= Light Spear
+
+Lightning Tiger Blade
+= Lightning Tiger Blade
+
+Mint
+= ミント
+
+Most hits in a combo
+= 最大コンボ数
+
+Rising Phoenix
+= Rising Phoenix
+
+Sonic 3
+= Sonic 3
+
+Sonic 3 & Knuckles
+= Sonic 3 & Knuckles
+
+Sonic 3 on its own and together with Sonic & Knuckles keep separate slots.
+= ソニック3単体と、ソニック＆ナックルズと合体させた場合とでは、スロットが別々です。
+
+Suzu
+= すず
+
+Swallow Dance
+= Swallow Dance
+
+Sword Rain: Alpha
+= Sword Rain: Alpha
+
+Tiger Blade
+= Tiger Blade
+
+Void Shift
+= Void Shift

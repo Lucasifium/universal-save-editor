@@ -360,6 +360,12 @@
 - Super Stunt Spectacular: new screen for points to spend, career level and best scores.
 - Adrenalin: Extreme Show: new screen for money.
 - Final Fantasy (NES), Phantasy Star, Super Mario Kart, Super Punch-Out!!, Yoshi's Story, Pokémon Snap and Sonic Rush: new screens for emulator saves.
+- Sonic Adventure 2: the main save now opens too, with lives, rings, story progress, upgrades and the rank, score, time and rings of every mission. Chao can also change type, looks, animal parts, medals and lessons. The GameCube version's saves work as well.
+- Solatorobo: Red the Hunter and Muramasa: The Demon Blade: new screens for emulator saves.
+- Shining Force III, Shining the Holy Ark, ActRaiser and Golden Axe Warrior: new screens for emulator saves.
+- Sega Saturn saves on a backup RAM cartridge (`.bcr`) open as well as the console's own memory.
+- Castlevania and Quest 64 (Nintendo 64), Sonic 3 & Knuckles, Soleil (Crusader of Centy) and Tales of Phantasia (PlayStation): new screens for emulator saves.
+- Nintendo 64 Controller Pak saves from a DexDrive (`.n64`) open too.
 
 ## 0.9.16
 
