@@ -63457,6 +63457,115 @@ Lisa
 Lumber
 = 木材
 
+# Disney Epic Mickey: Rebrushed
+
+Slot<n>_AutoSave<n>.sav, one set of files per slot. E-tickets, health, paint, thinner, guardians and sketches. Close the game first.
+= Slot<n>_AutoSave<n>.sav。スロットごとに一組のファイルがあります。Eチケット、体力、ペイント、うすめ液、ガーディアン、スケッチ。先にゲームを閉じてください。
+Game screen: e-tickets, health, paint, thinner, guardians and sketches
+= ゲーム画面: Eチケット、体力、ペイント、うすめ液、ガーディアン、スケッチ
+E-tickets
+= Eチケット
+Thinner
+= うすめ液
+Guardians
+= ガーディアン
+Anvil sketches
+= 金床のスケッチ
+TV sketches
+= テレビのスケッチ
+Watch sketches
+= 時計のスケッチ
+What Mickey can hold
+= ミッキーが持てる上限
+
+# Carnivores 2
+
+trophy00.sav to trophy05.sav in the game's folder, one file per hunter. Points. Close the game first.
+= ゲームフォルダーの trophy00.sav から trophy05.sav。ハンターごとに 1 ファイルです。ポイント。先にゲームを閉じてください。
+Game screen: points
+= ゲーム画面: ポイント
+Shots
+= 発射数
+
+# Thief (2014)
+
+Thief<slot>C.sav, the last checkpoint of the slot, or another Thief<slot> file next to it. Only supplies you have already found are listed. Gold, focus points, arrows, food and poppies. Close the game first.
+= スロットの最後のチェックポイント Thief<slot>C.sav、または同じ場所にある別の Thief<slot> ファイル。すでに見つけた補給品だけが表示されます。ゴールド、フォーカスポイント、矢、食料、ケシの花。先にゲームを閉じてください。
+Game screen: gold, focus points, arrows, food and poppies
+= ゲーム画面: ゴールド、フォーカスポイント、矢、食料、ケシの花
+Focus points
+= フォーカスポイント
+Sawtooth arrows
+= ノコギリ刃の矢
+Blunt arrows
+= 鈍い矢
+Blast arrows
+= 爆発の矢
+Choke arrows
+= 窒息の矢
+Poppies
+= ケシの花
+
+Mickey
+= ミッキー
+
+# Agents of Mayhem
+
+aom_save.sf_pc, one file for the whole game. Cash, intel, dark matter and tech. Close the game first.
+= aom_save.sf_pc。ゲーム全体で 1 ファイルです。現金、情報、ダークマター、テック。先にゲームを閉じてください。
+Game screen: cash, intel, dark matter and tech
+= ゲーム画面: 現金、情報、ダークマター、テック
+Agency
+= エージェンシー
+Dark matter cores
+= ダークマターコア
+Dark matter shards
+= ダークマターの欠片
+Common tech
+= 一般的なテック
+Rare tech A
+= レアテック A
+Rare tech B
+= レアテック B
+Rare tech C
+= レアテック C
+
+# Grand Theft Auto 2
+
+plyslot0.svg to plyslot7.svg in the player folder, one file per player. Cash, lives, multiplier, health and ammo. Close the game first.
+= player フォルダーの plyslot0.svg から plyslot7.svg。プレイヤーごとに 1 ファイルです。現金、残機、倍率、体力、弾薬。先にゲームを閉じてください。
+Game screen: cash, lives, multiplier, health and ammo
+= ゲーム画面: 現金、残機、倍率、体力、弾薬
+Multiplier
+= 倍率
+Electro gun
+= エレクトロガン
+Electro baton
+= スタンバトン
+Silenced machine gun
+= 消音マシンガン
+Dual pistols
+= 2丁拳銃
+
+# Worms 3D
+
+SaveGame.xom from the game's Data folder. Weapons, maps, challenges and voices. Close the game first.
+= ゲームの Data フォルダーにある SaveGame.xom。武器、マップ、チャレンジ、ボイス。先にゲームを閉じてください。
+Game screen: weapons, maps, challenges and voices
+= ゲーム画面: 武器、マップ、チャレンジ、ボイス
+Gravestones
+= 墓石
+Wormapedia
+= Wormapedia
+Fortapedia
+= Fortapedia
+
+# Worms Forts: Under Siege
+
+SaveGame.xom from the game's Data folder. Weapons, missions, maps, hats and flags. Close the game first.
+= ゲームの Data フォルダーにある SaveGame.xom。武器、ミッション、マップ、帽子、旗。先にゲームを閉じてください。
+Game screen: weapons, missions, maps, hats and flags
+= ゲーム画面: 武器、ミッション、マップ、帽子、旗
 Opened
 = 開放済み
 
@@ -63574,6 +63683,14 @@ Tower
 Defensive
 = 防御
 
+# Rayman Redemption
+
+rayrede1.txt to rayrede3.txt from %LOCALAPPDATA%\\RaymanRedemption, one file per slot. Tings, lives and health. Close the game first.
+= %LOCALAPPDATA%\RaymanRedemption の rayrede1.txt～rayrede3.txt（スロットごとに 1 ファイル）。Tings、残機、体力。先にゲームを閉じてください。
+Game screen: tings, lives and health
+= ゲーム画面: Tings、残機、体力
+Rayman
+= レイマン
 save.<n> from %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item. Close the game first.
 = %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete の save.<n>。ヘル、ジュースバーの在庫、各キャラクターのレベル・経験値・マナ・カルマ・基本ステータス、各アイテムのステータス。先にゲームを終了してください。
 

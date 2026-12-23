@@ -1,0 +1,35 @@
+name = "Disney Epic Mickey: Rebrushed"
+tab = "Mickey"
+accent = [60, 110, 170]
+kind = "Disney Epic Mickey: Rebrushed save"
+markers = ["/PersistentData/PlayerData/MaxHealth"]
+subtitle = '''Slot<n>_AutoSave<n>.sav, one set of files per slot. E-tickets, health, paint, thinner, guardians and sketches. Close the game first.'''
+tiles = [
+    ["E-tickets", "/PersistentData/InventoryData/Items/InventoryItem|DA_RedEticket"],
+    ["Health", "/PersistentData/PlayerData/Health"],
+]
+
+[[sections]]
+title = "Mickey"
+rows = [
+    ["E-tickets", "/PersistentData/InventoryData/Items/InventoryItem|DA_RedEticket"],
+    ["Health", "/PersistentData/PlayerData/Health"],
+    ["Paint", "/PersistentData/PlayerData/Paint"],
+    ["Thinner", "/PersistentData/PlayerData/Thinner"],
+    ["Guardians", "/PersistentData/PlayerData/GuardianAmount"],
+    ["Anvil sketches", "/PersistentData/PlayerData/Anvil"],
+    ["TV sketches", "/PersistentData/PlayerData/Television"],
+    ["Watch sketches", "/PersistentData/PlayerData/Watch"],
+]
+
+[[sections]]
+title = "What Mickey can hold"
+rows = [
+    ["Health", "/PersistentData/PlayerData/MaxHealth"],
+    ["Paint", "/PersistentData/PlayerData/MaxPaint"],
+    ["Thinner", "/PersistentData/PlayerData/MaxThinner"],
+    ["Guardians", "/PersistentData/PlayerData/MaxGuardianAmount"],
+    ["Anvil sketches", "/PersistentData/PlayerData/MaxAnvil"],
+    ["TV sketches", "/PersistentData/PlayerData/MaxTelevision"],
+    ["Watch sketches", "/PersistentData/PlayerData/MaxWatch"],
+]
