@@ -204,9 +204,6 @@ Reward markers
 Offenses of past cars
 = Нарушения прежних машин
 
-Heat level
-= Уровень розыска
-
 Police escapes
 = Уходы от полиции
 
@@ -1934,9 +1931,6 @@ Cobra assault cannon rounds
 Compass pieces
 = Части компаса
 
-Crates collected
-= Собрано ящиков
-
 DODO_SAVE.sav from %LOCALAPPDATA%\\DodoPeak\\Saved\\SaveGames. Coins, the highest level unlocked, and the stars and best time of every level. Close the game first.
 = DODO_SAVE.sav из %LOCALAPPDATA%\DodoPeak\Saved\SaveGames. Монеты, самый высокий открытый уровень, а также звёзды и лучшее время каждого уровня. Сначала закройте игру.
 
@@ -1945,9 +1939,6 @@ Deduction
 
 Dodo
 = Додо
-
-Enemies drowned
-= Утоплено врагов
 
 Fullness
 = Сытость
@@ -2239,9 +2230,6 @@ Expanded holster
 Expanded memory
 = Расширенная память
 
-Extra agility
-= Доп. ловкость
-
 Extra cost of abilities
 = Наценка на способности
 
@@ -2250,15 +2238,6 @@ Extra cost of symptoms
 
 Extra cost of transmissions
 = Наценка на пути передачи
-
-Extra endurance
-= Доп. выносливость
-
-Extra mind
-= Доп. разум
-
-Extra strength
-= Доп. сила
 
 Finished with 32 cubes
 = Пройдено с 32 кубами
@@ -2424,9 +2403,6 @@ Lightstones
 
 LimaSaveGame.sav from %LOCALAPPDATA%\\<game>\\Saved\\SaveGames. Void coins, Voidium, Decryptors, health, ammo and every permanent upgrade. Close the game first.
 = LimaSaveGame.sav из %LOCALAPPDATA%\<game>\Saved\SaveGames. Монеты пустоты, войдиум, дешифраторы, здоровье, патроны и все постоянные улучшения. Сначала закройте игру.
-
-Loaded ammo
-= Заряженные патроны
 
 Loadout
 = Снаряжение
@@ -3157,9 +3133,6 @@ MOAB
 Magic points
 = Очки магии
 
-Military points
-= Военные очки
-
 Missions fought
 = Сыграно миссий
 
@@ -3417,9 +3390,6 @@ Lightning
 Lumber cut
 = Заготовлено леса
 
-Matches
-= Матчи
-
 Maximum burst
 = Максимальный импульс
 
@@ -3515,9 +3485,6 @@ UserSlot<n>_Player.save (one file per slot) from %USERPROFILE%\\AppData\\LocalLo
 
 Your side
 = Ваша сторона
-
-Zoe
-= Zoe
 
 antonblast_save_slot<n>.sav (one file per slot) from %LOCALAPPDATA%\\ANTONBLAST. Points to spend, extra health, accessories, and the stages you have cleared. Close the game first.
 = antonblast_save_slot<n>.sav (по файлу на слот) из %LOCALAPPDATA%\ANTONBLAST. Очки для трат, дополнительное здоровье, аксессуары и пройденные этапы. Сначала закройте игру.
@@ -6045,9 +6012,6 @@ Brings every class to level 30 with all of its skills.
 Brings every weapon to its highest level and buys all of its upgrades. Skins stay as they are.
 = Поднимает каждое оружие до высшего уровня и покупает все улучшения. Облики не меняются.
 
-Class {0}
-= Класс {0}
-
 Dronemaster
 = Мастер дронов
 
@@ -7759,8 +7723,6 @@ Gun energy (%)
 HyperLight_RecordOfTheDrifter_0.sav (and _1, _2, _3) from %LOCALAPPDATA%\HyperLightDrifter. A save only loads on the PC that made it, and editing doesn't change that. Close the game first.
 = HyperLight_RecordOfTheDrifter_0.sav (и _1, _2, _3) из %LOCALAPPDATA%\HyperLightDrifter. Сохранение загружается только на том ПК, где создано, и правка этого не меняет. Сначала закройте игру.
 
-# src/game_ui/schedule1.rs
-
 # src/game_ui/dave.rs
 
 Game screen: gold, Bei, chef flames, research and trust points, every sushi ingredient, ore and material by name with a Max crafting materials button, and your staff's levels and skills. The save's encryption is removed and put back on save
@@ -8112,8 +8074,6 @@ Game screen: Eve's health, shield, gauges, level, experience and skill points, t
 
 Game screen: health of the player and other characters, money, every item by name with its count and the ammo it holds, and the save count
 = Экран игры: здоровье игрока и других персонажей, деньги, все предметы по названиям с количеством и заряженными патронами, а также число сохранений
-
-# src/game_ui/re_box.rs
 
 # ARK: Survival Evolved
 
@@ -43931,7 +43891,6 @@ Zenny
 SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999) and in the item and ammo pouches (up to the carry limit). Ranks, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
 = SAVEDATA1000 из Steam\userdata\<account>\582010\remote, до Iceborne (расшифровывается, а при сохранении снова шифруется и подписывается); сохранения, записанные после Iceborne, пока не поддерживаются. Зенни и очки исследований каждого охотника и стопки в ящиках предметов, боеприпасов, материалов и украшений (от 1 до 9999), а также в сумках для предметов и боеприпасов (до предела переноски). Ранги, снаряжение и остальное — в Дереве. Сначала закройте игру и дождитесь окончания синхронизации Steam Cloud, иначе он может вернуть свою копию. Другие игроки видят вашего охотника в сети, поэтому ставьте значения, которые могла бы дать игра.
 
-# 7 Days to Die
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
 Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
 = Поднимает количество каждого материала для изготовления в ящике до 9999, предела для одного предмета. Увеличиваются только материалы, которые уже есть в ящике. Расходники, боеприпасы, товары на продажу и предметы коллабораций не меняются.
@@ -46988,7 +46947,6 @@ Game screen: credits, and each party member's level, experience, HP and SP. The 
 dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP. The MD5 kept in the .savslot file is written again for you. Close the game first.
 = dataNNNN.sav из Documents\Neptunia ReBirth1 и dataNNNN.savslot рядом с ним. Кредиты, а также уровень, опыт, HP и SP каждого участника отряда. MD5 в файле .savslot записывается заново за вас. Сначала закройте игру.
 
-# Trials of Mana
 # Ni no Kuni: Wrath of the White Witch Remastered
 Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
 = Сначала закройте игру. Отключите синхронизацию Steam Cloud для игры, иначе копия из облака может заменить изменённое сохранение.
@@ -47005,8 +46963,6 @@ Trick
 Toughness
 = Стойкость
 
-# The Legend of Heroes: Trails of Cold Steel III
-# The Legend of Heroes: Trails of Cold Steel IV
 # Legend of Mana
 Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
 = Сначала закройте игру. Контрольная сумма сохранения записывается заново автоматически. Отключите Steam Cloud для игры, иначе копия из облака может заменить изменённое сохранение.
@@ -47149,8 +47105,6 @@ A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, S
 
 Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again
 = Экран игры: для каждого занятого слота монеты, блестящие звёздочки, Star Pieces, уровень Марио, очки звёзд, HP, FP, BP и звёздная сила; обе контрольные суммы слота пересчитываются
-
-# Castlevania: Aria of Sorrow
 
 # Advance Wars
 COs
@@ -47534,8 +47488,6 @@ Sole Survivor
 If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
 = Если в имени или локации неправильные буквы, выберите язык Windows, на котором было сделано сохранение. Это меняет только отображение текста; сохранение не изменяется.
 
-# Bloodborne
-
 # src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
 Bonfires
 = Костры
@@ -47623,7 +47575,6 @@ Dairy
 Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list). Has a Max crafting materials button
 = Экран игры: здоровье и сытость первого игрока и размер каждой стопки на панели быстрого доступа и в рюкзаке с сумками (названия из списка предметов самого мира). Есть кнопка «Максимум материалов для крафта»
 
-# Necesse
 # F1 Manager 2022
 Manager
 = Менеджер
@@ -58309,8 +58260,6 @@ The GAMES file from the IAM folder. Seteks, magic rings and character attributes
 The game.ssv file from the folder of a save. Cash, ammo, armor and weapons. Close the game first.
 = Файл game.ssv из папки сохранения. Деньги, боеприпасы, броня и оружие. Сначала закройте игру.
 
-# Gothic
-
 # Miasmata
 
 The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.
@@ -58414,14 +58363,6 @@ Watering Can
 
 5x mana regeneration
 = Восстановление маны x5
-A Starfield .sfs save: credits, digipicks and the carried resources, ammo, aid, food and other items. Resources, ammo, aid and food can be added.
-= Сохранение Starfield (.sfs): кредиты, цифровые отмычки и носимые ресурсы, боеприпасы, медикаменты, еда и другие предметы. Ресурсы, боеприпасы, медикаменты и еду можно добавлять.
-How many of each item the character carries. Weapons, apparel, books, keys, quest items and items from mods are shown but can't be changed.
-= Сколько штук каждого предмета несёт персонаж. Оружие, одежда, книги, ключи, предметы заданий и предметы из модов показаны, но изменить их нельзя.
-Digipicks
-= Цифровые отмычки
-Game screen: credits, digipicks and the count of every carried resource, ammo, aid, food and junk item by name. Resources, ammo, aid and food can be added
-= Экран игры: кредиты, цифровые отмычки и количество всех носимых ресурсов, боеприпасов, медикаментов, еды и хлама по названиям. Ресурсы, боеприпасы, медикаменты и еду можно добавлять
 
 # More classic PC games
 
@@ -58477,75 +58418,6 @@ Added value
 = Добавочное значение
 
 # SiN
-
-Monsties
-= Монсти
-Growth items
-= Предметы развития
-Bronze Points
-= Бронзовые очки
-Silver Points
-= Серебряные очки
-Gold Points
-= Золотые очки
-data001Slot.bin from Steam\\userdata\\<account>\\2852190\\remote\\win64_save (opened with your Steam account and encrypted again on save). The rider's experience, trade points, items, and every Monstie's experience and friendship. Close the game first.
-= data001Slot.bin из Steam\\userdata\\<account>\\2852190\\remote\\win64_save (открывается с вашей учётной записью Steam и снова шифруется при сохранении). Опыт наездника, очки обмена, предметы, а также опыт и дружба каждого монсти. Сначала закройте игру.
-Raises every material to 999, the most the game stores. Recipes, trade goods and story items are left alone.
-= Поднимает все материалы до 999, максимума, который хранит игра. Рецепты, товары для обмена и сюжетные предметы не меняются.
-Game screen: the rider's experience, Bronze, Silver and Gold Points, battle items, materials and trade goods by name, and every Monstie's experience and friendship
-= Экран игры: опыт наездника, бронзовые, серебряные и золотые очки, боевые предметы, материалы и товары для обмена по названиям, а также опыт и дружба каждого монсти
-MEOW Coupons
-= Купоны MEOW
-Island box
-= Ящик на острове
-Dressers
-= Шкафы
-Secret storage
-= Тайная кладовая
-garden.dat, or garden_plus.dat after the Welcome amiibo update. Each resident's Bells, medals and items, turnip prices and the villagers.
-= garden.dat или garden_plus.dat после обновления Welcome amiibo. Колокольчики, медали и вещи каждого игрока, цены на репу и жители.
-Close the game first. Wrapped presents and event items are shown but not changed.
-= Сначала закройте игру. Завёрнутые подарки и предметы событий показаны, но не меняются.
-Game screen: each resident's Bells, medals, MEOW Coupons, pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers
-= Экран игры: колокольчики, медали, купоны MEOW, карманы, ящик на острове, шкафы и тайная кладовая каждого игрока, цены на репу, местный фрукт и жители
-Poké Coupons
-= Покекупоны
-Heart gauge
-= Шкала сердца
-Scents
-= Ароматы
-Battle CDs
-= Боевые диски
-Shadow move
-= Тёмный приём
-IVs
-= IV
-EVs
-= EV
-Move 1
-= Приём 1
-Move 2
-= Приём 2
-Move 3
-= Приём 3
-Move 4
-= Приём 4
-{0}: this pocket has room for {1} different items
-= {0}: в этом кармане помещается {1} разных предметов
-{0}: all EVs together can be at most 510
-= {0}: сумма всех EV не может быть больше 510
-A .gci file from Dolphin or a memory card. Money, the bag and every Pokémon in the party and the PC, from the newest save in the file.
-= Файл .gci из Dolphin или с карты памяти. Деньги, сумка и все покемоны в команде и на ПК из самого нового сохранения в файле.
-A .gci file from Dolphin or a memory card. Money, the bag, Battle CDs and every Pokémon in the party and the PC, from the newest save in the file.
-= Файл .gci из Dolphin или с карты памяти. Деньги, сумка, боевые диски и все покемоны в команде и на ПК из самого нового сохранения в файле.
-Game screen: money, Poké Coupons, the bag, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge
-= Экран игры: деньги, покекупоны, сумка и все покемоны в команде и на ПК: уровень, приёмы, предмет, дружба, IV, EV и шкала сердца тёмных покемонов
-Pokémon
-= Покемоны
-WayneTech Chips
-= Чипы WayneTech
-Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
-= Экран игры: студы, чипы WayneTech и время игры; шифрование выполняется за вас, всё остальное — в Дереве.
 
 Playable shells
 = Панцири
@@ -58885,9 +58757,6 @@ Invisibility potions
 
 Slow-fall potions
 = Зелья плавного падения
-
-Holy water
-= Святая вода
 
 Flash bombs
 = Световые бомбы
@@ -60181,9 +60050,6 @@ Design 5
 Design 6
 = Проект 6
 
-Divine Favor
-= Божья милость
-
 EOBDATA.SAV from the game's folder. Hit points, food, level, experience and attributes of your party. Close the game first.
 = EOBDATA.SAV из папки игры. Очки здоровья, еда, уровень, опыт и характеристики вашего отряда. Сначала закройте игру.
 
@@ -60439,9 +60305,6 @@ Third class level
 Thrown Weapon
 = Метательное оружие
 
-Torches
-= Факелы
-
 Valor
 = Доблесть
 
@@ -60468,9 +60331,6 @@ A SAVEENGN.00 to SAVEENGN.09 file from the game's ARENA folder. Gold, experience
 
 Game screen: gold, experience, health, spell points, attributes, potions, charges of magic items, and the condition of weapons and armor
 = Экран игры: золото, опыт, здоровье, очки заклинаний, характеристики, зелья, заряды магических предметов, состояние оружия и доспехов
-
-Weapons and armor
-= Оружие и доспехи
 
 Oranges
 = Апельсины
@@ -61197,8 +61057,6 @@ A slot such as Slot01.sav from the game's folder in Public Documents. Extraction
 = Слот, например Slot01.sav, из папки игры в общих документах. Extraction Point и Perseus Mandate тоже открываются.
 Game screen: health, slow motion, medkits and ammo
 = Экран игры: здоровье, замедление времени, аптечки и боеприпасы
-Semi-automatic rifle
-= Полуавтоматическая винтовка
 Advanced rifle
 = Усовершенствованная винтовка
 Penetrator
@@ -62128,9 +61986,6 @@ Platinum relics
 = Платиновые реликвии
 Completion
 = Прохождение
-# data/games, indies 5
-
-# src/game_ui/darkest.rs
 
 # src/game_ui/isaac.rs, src/games.rs
 

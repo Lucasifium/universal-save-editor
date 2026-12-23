@@ -4,22 +4,11 @@
 //! Values are found by name and left out when a save doesn't have them.
 
 use crate::i18n::{tr, trf, tr_any};
-use super::{columns, fact, fmt_num, hero, panel, tabs, words, GameCtx};
+use super::{columns, fact, fmt_num, hero, join, keys, panel, tabs, words, GameCtx};
 use crate::fmt::starbound::extras::{self, NEW_ITEMS, RECIPES, RECIPE_GROUPS, TECHS, TECH_LIST, WEARING};
 use crate::json_view::pointer_escape;
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
-
-fn keys(cx: &GameCtx, p: &str) -> Vec<String> {
-    match cx.get(p) {
-        Some(Value::Object(m)) => m.keys().cloned().collect(),
-        _ => vec![],
-    }
-}
 
 /// Friendly names for the bags and currencies the base game has.
 fn label(key: &str) -> String {

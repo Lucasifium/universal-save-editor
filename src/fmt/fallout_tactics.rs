@@ -5,42 +5,37 @@
 //! Each thing there is a type and a list of named properties; the squad's soldiers are the ones
 //! with a `GuiSlot`. The layout follows fot-save-edit (GPL-3.0).
 
+use super::bytes::{size16_at, size_at, ReadBytes};
 use super::fields::{unique, Builder, Checksum, Kind};
+use super::zlib::zlib;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::collections::{HashMap, HashSet};
-use std::io::{Read, Write};
+use std::io::Read;
 
 pub const KIND: &str = "Fallout Tactics save";
 const WORLD: &[u8] = b"<world>\0";
 /// The most one world unpacks to; real ones have 2 MB.
 const MOST: u64 = 64 << 20;
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
-
-fn u16_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u16::from_le_bytes(d.get(at..at.checked_add(2)?)?.try_into().ok()?).into())
-}
-
 struct Reader<'a> {
     d: &'a [u8],
     at: usize,
 }
 
-impl<'a> Reader<'a> {
-    fn take(&mut self, n: usize) -> Option<&'a [u8]> {
-        let b = self.d.get(self.at..self.at.checked_add(n)?)?;
-        self.at += n;
-        Some(b)
+impl<'a> ReadBytes<'a> for Reader<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize) {
+        (self.d, &mut self.at)
     }
-    fn u32(&mut self) -> Option<usize> {
-        self.take(4).and_then(|b| u32_at(b, 0))
+}
+
+impl Reader<'_> {
+    fn size(&mut self) -> Option<usize> {
+        self.u32().map(|n| n as usize)
     }
     /// A text: its length, with the top bit set for two bytes a letter.
     fn text(&mut self) -> Option<String> {
-        let n = self.u32()?;
+        let n = self.size()?;
         let len = n & 0x7FFF_FFFF;
         Some(if n >> 31 == 1 {
             let b = self.take(len.checked_mul(2)?)?;
@@ -62,10 +57,10 @@ impl<'a> Reader<'a> {
     fn props(&mut self) -> Option<Props> {
         self.tag("<esh>")?;
         let mut out = Props::new();
-        for _ in 0..self.u32()? {
+        for _ in 0..self.size()? {
             let name = self.text()?;
-            self.u32()?;
-            let n = self.u32()?;
+            self.size()?;
+            let n = self.size()?;
             out.insert(name, (self.at, n));
             self.take(n)?;
         }
@@ -81,26 +76,26 @@ fn things(w: &[u8]) -> Option<HashMap<usize, Props>> {
     r.text()?;
     r.tag("<sgd>")?;
     r.take(0x48)?;
-    for _ in 0..r.u32()? {
+    for _ in 0..r.size()? {
         r.text()?;
     }
-    for _ in 0..r.u32()? {
-        for _ in 0..r.u32()? {
+    for _ in 0..r.size()? {
+        for _ in 0..r.size()? {
             r.text()?;
         }
     }
     r.tag("<SSG>")?;
     r.take(0x14)?;
     r.tag("<entity_file>")?;
-    for _ in 0..r.u32()? {
+    for _ in 0..r.size()? {
         r.text()?;
     }
-    let count = u16_at(r.take(2)?, 0)?;
+    let count = size16_at(r.take(2)?, 0)?;
     r.take(4)?;
     let mut out = HashMap::new();
     for i in 1..count {
         r.take(4)?;
-        if u16_at(r.take(2)?, 0)? != 0xFFFF {
+        if size16_at(r.take(2)?, 0)? != 0xFFFF {
             out.insert(i, r.props()?);
         }
     }
@@ -130,8 +125,8 @@ fn worlds(d: &[u8]) -> Vec<usize> {
 fn world(d: &[u8], at: usize) -> Option<World> {
     let mut r = Reader { d, at };
     r.tag("<world>")?;
-    let size = r.u32()?;
-    if r.u32()? != size || size as u64 > MOST {
+    let size = r.size()?;
+    if r.size()? != size || size as u64 > MOST {
         return None;
     }
     let packed = r.at;
@@ -140,7 +135,7 @@ fn world(d: &[u8], at: usize) -> Option<World> {
     z.by_ref().take(size as u64 + 1).read_to_end(&mut data).ok()?;
     let end = packed + z.total_in() as usize;
     // The file it is in starts shortly before it, with its length in front.
-    let file = (at.saturating_sub(4096).max(4)..at).rev().find(|&s| d[s..].starts_with(b"<saveh>\0") && u32_at(d, s - 4) == Some(end - s))?;
+    let file = (at.saturating_sub(4096).max(4)..at).rev().find(|&s| d[s..].starts_with(b"<saveh>\0") && size_at(d, s - 4) == Some(end - s))?;
     (data.len() == size).then_some(World { file, packed, end, data })
 }
 
@@ -156,10 +151,8 @@ fn with_squad(d: &[u8]) -> Option<(World, HashMap<usize, Props>)> {
 
 fn put(outer: &[u8], data: &[u8]) -> Vec<u8> {
     let Some((w, _)) = with_squad(outer) else { return vec![] };
-    let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::new(6));
-    let Ok(packed) = z.write_all(data).and_then(|()| z.finish()) else { return vec![] };
     let mut out = outer[..w.packed].to_vec();
-    out.extend(&packed);
+    out.extend(zlib(data, 6));
     let len = (out.len() - w.file) as u32;
     out[w.file - 4..w.file].copy_from_slice(&len.to_le_bytes());
     out.extend(&outer[w.end..]);
@@ -214,7 +207,7 @@ fn nested(w: &[u8], p: &Props, name: &str) -> Option<Props> {
 
 fn soldier(b: &mut Builder, w: &[u8], all: &HashMap<usize, Props>, p: &Props, seen: &mut Vec<String>, bags: &mut HashSet<usize>) -> Option<()> {
     let text = |name: &str| p.get(name).and_then(|(at, _)| Reader { d: w, at: *at }.text()).unwrap_or_default();
-    let int = |at: usize| u32_at(w, at).map_or(0, |n| n as u32 as i32 as i64);
+    let int = |at: usize| size_at(w, at).map_or(0, |n| n as u32 as i32 as i64);
     let base = numbers(w, p, "Attributes")?;
     let code = text("Display Name");
     let who = match code.strip_prefix("CORE_") {
@@ -239,7 +232,7 @@ fn soldier(b: &mut Builder, w: &[u8], all: &HashMap<usize, Props>, p: &Props, se
         b.ranged(&["Squad", row, name], base + 4 * i, Kind::I32, 1, 10);
     }
     // Only a stack of two or more has its number in the list.
-    let id = |p: &Props, name: &str| p.get(name).and_then(|(at, _)| u16_at(w, *at));
+    let id = |p: &Props, name: &str| p.get(name).and_then(|(at, _)| size16_at(w, *at));
     // Damaged files may give one bag, or one thing in it, to several.
     let bag = id(p, "Inventory").filter(|i| bags.insert(*i))?;
     let bag = all.get(&bag)?;
@@ -258,7 +251,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         return None;
     }
     let (w, all) = with_squad(d)?;
-    let slot = |p: &Props| p.get("GuiSlot").and_then(|(at, _)| u32_at(&w.data, *at));
+    let slot = |p: &Props| p.get("GuiSlot").and_then(|(at, _)| size_at(&w.data, *at));
     let mut squad: Vec<_> = all.iter().filter_map(|(id, p)| Some((slot(p)?, *id, p))).collect();
     squad.sort_by_key(|s| (s.0, s.1));
     let mut b = Builder::new(&w.data);
@@ -345,10 +338,8 @@ mod tests {
         let mut out = b"<saveh>\x002\0<campaign_save>\x001\0\x02\0\0\0".to_vec();
         for (name, squad) in [("bunker01.sav", true), ("mission01.sav", false)] {
             let data = place(squad);
-            let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::new(6));
-            z.write_all(&data).unwrap();
             let size = (data.len() as u32).to_le_bytes();
-            let file = [b"<saveh>\x002\0<world>\x0070\0".to_vec(), size.to_vec(), size.to_vec(), z.finish().unwrap()].concat();
+            let file = [b"<saveh>\x002\0<world>\x0070\0".to_vec(), size.to_vec(), size.to_vec(), zlib(&data, 6)].concat();
             out.extend(text(name));
             out.extend(inside(file));
         }

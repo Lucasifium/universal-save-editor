@@ -7,6 +7,7 @@
 //! three heroes. A hero's weapon and magic skills are kept in hundredths of a level: a weapon's skill stops at the
 //! weapon's own level, a spirit's at 8.
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::ops::Range;
@@ -21,13 +22,9 @@ const ITEMS: [&str; 6] = ["Candy", "Chocolate", "Royal Jam", "Faerie Walnut", "M
 /// The most of one item the bag holds, unless the game's own option for more was used.
 const CARRY: i64 = 4;
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
-
 /// The value at `at` (behind its size, version and kind).
 fn value(d: &[u8], at: usize) -> Option<Range<usize>> {
-    let size = u32_at(d, at)?;
+    let size = size_at(d, at)?;
     let end = (at + 8).checked_add(size)?;
     (end <= d.len()).then_some(at + 8..end)
 }
@@ -36,7 +33,7 @@ fn value(d: &[u8], at: usize) -> Option<Range<usize>> {
 fn named(d: &[u8], mut at: usize, count: usize, name: &str) -> Option<Range<usize>> {
     for _ in 0..count {
         let start = at + 4;
-        let end = start.checked_add(u32_at(d, at)?)?;
+        let end = start.checked_add(size_at(d, at)?)?;
         let v = value(d, end)?;
         if d.get(start..end)? == name.as_bytes() {
             return Some(v);
@@ -48,13 +45,13 @@ fn named(d: &[u8], mut at: usize, count: usize, name: &str) -> Option<Range<usiz
 
 /// The value called `name` in the group at `g`.
 fn member(d: &[u8], g: &Range<usize>, name: &str) -> Option<Range<usize>> {
-    named(d, g.start + 4, u32_at(d, g.start)?, name)
+    named(d, g.start + 4, size_at(d, g.start)?, name)
 }
 
 /// The values of the list called `name` in the group at `g`, when it has `n` of them.
 fn list(d: &[u8], g: &Range<usize>, name: &str, n: usize) -> Option<Vec<Range<usize>>> {
     let l = member(d, g, name)?;
-    if u32_at(d, l.start)? != n {
+    if size_at(d, l.start)? != n {
         return None;
     }
     let mut at = l.start + 4;
@@ -73,7 +70,7 @@ fn numbers(d: &[u8], g: &Range<usize>, name: &str, n: usize) -> Option<Vec<usize
 }
 
 fn player(d: &[u8]) -> Option<Range<usize>> {
-    (d.starts_with(b"MRDA") && u32_at(d, 4)? == 1).then(|| named(d, 12, u32_at(d, 8)?, "TPlayerSaveData"))?
+    (d.starts_with(b"MRDA") && size_at(d, 4)? == 1).then(|| named(d, 12, size_at(d, 8)?, "TPlayerSaveData"))?
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -86,7 +83,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
 fn build(d: &[u8]) -> Option<TreeDoc> {
     let p = player(d)?;
-    let int = |at: usize| u32_at(d, at).map_or(0, |n| i64::from(n as i32));
+    let int = |at: usize| size_at(d, at).map_or(0, |n| i64::from(n as i32));
     let number = |g: &Range<usize>, name: &str| member(d, g, name).filter(|v| v.len() == 4).map(|v| v.start);
     let mut b = Builder::new(d);
     b.ranged(&["Game", "Money"], number(&p, "money")?, Kind::I32, 0, 9_999_999);

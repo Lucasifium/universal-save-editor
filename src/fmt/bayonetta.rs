@@ -1,9 +1,10 @@
 //! Bayonetta (the PC release, `data00` ... in Steam's remote folder, 70,992 bytes). The save is
 //! plain little-endian data. The header word at 0x14 is the XOR of every 32-bit word from 0x18
-//! to the end (found on the public saves; the `system_data` file follows the same rule). Halos
-//! sit at 0xEF64 and the item counts in a table of 4-byte entries at 0xEF78, as the open-source
-//! Bayonetta save editor by type0dev (GPL-3.0) documents.
+//! to the end (the `system_data` file follows the same rule). Halos sit at 0xEF64 and the item
+//! counts in a table of 4-byte entries at 0xEF78, as the open-source Bayonetta save editor by
+//! type0dev (GPL-3.0) documents.
 
+use super::bytes::le32;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -30,16 +31,12 @@ const ITEMS: [(&str, usize); 16] = [
     ("Magic Flute", 0xEFB4),
 ];
 
-fn word(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
-
 fn xor_sum(d: &[u8]) -> u32 {
     d[0x18..].chunks_exact(4).fold(0, |a, c| a ^ u32::from_le_bytes([c[0], c[1], c[2], c[3]]))
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == LEN && word(d, 0) == 0x2009_0217 && word(d, 0x14) == xor_sum(d) && word(d, HALOS) <= 99_999_999
+    d.len() == LEN && le32(d, 0) == 0x2009_0217 && le32(d, 0x14) == xor_sum(d) && le32(d, HALOS) <= 99_999_999
 }
 
 fn fix(d: &mut Vec<u8>) {
@@ -86,9 +83,9 @@ mod tests {
         doc.set("/Items/Magic Flute", serde_json::Value::from(99)).unwrap();
         assert!(doc.set("/Items/Magic Flute", serde_json::Value::from(100)).is_err());
         let out = doc.to_bytes().unwrap();
-        assert_eq!(word(&out, HALOS), 99_999_999);
-        assert_eq!(word(&out, 0x14), xor_sum(&out));
-        assert_ne!(word(&out, 0x14), word(&d, 0x14));
+        assert_eq!(le32(&out, HALOS), 99_999_999);
+        assert_eq!(le32(&out, 0x14), xor_sum(&out));
+        assert_ne!(le32(&out, 0x14), le32(&d, 0x14));
         assert!(looks(&out));
     }
 

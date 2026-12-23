@@ -1,9 +1,8 @@
 //! Cairn (The Game Bakers) saves, after the pack layer (and gzip, for most saves). A save
-//! starts with the 💿 marker. Its run statistics follow the name of the current route
-//! fragment (`FRAG_<ticks>_<GUID>`) and a few fields that newer formats added: play time
-//! in seconds, three more 64-bit totals (the last can be negative), then 32-bit counters:
-//! deaths, then falls. Worked out from sample saves against the game's
-//! own slot cards (play time to the second, falls, deaths; deaths stay 0 in Free solo).
+//! starts with the 💿 marker. Its run statistics follow the name of the current route fragment
+//! (`FRAG_<ticks>_<GUID>`) and a few fields that newer formats added: play time in seconds,
+//! three more 64-bit totals (the last can be negative), then 32-bit counters: deaths, then
+//! falls. The values are the ones on the game's own slot cards (deaths stay 0 in Free solo).
 
 pub const MARKER: [u8; 4] = [0xF0, 0x9F, 0x92, 0xBF];
 
@@ -355,9 +354,8 @@ fn strength(x: f32) -> f64 {
 /// The climbers, by the game's character number (1 and 2).
 const CLIMBERS: [&str; 2] = ["Aava", "Marco"];
 
-/// Where the save says who climbs: a u32 (1 Aava, 2 Marco) after the run's 16-byte id, two
-/// flag bytes and a 4-byte hash. The first such spot from the start is the one (checked
-/// against the run id in every save of every slot, Story and On the Trail).
+/// Where the save says who climbs: a u32 (1 Aava, 2 Marco) after the run's 16-byte id, two flag
+/// bytes and a 4-byte hash. The first such spot from the start is the one.
 fn climber_at(d: &[u8], before: usize) -> Option<usize> {
     (24..before.min(200).saturating_sub(4)).find(|&k| {
         let v = u32::from_le_bytes(d[k..k + 4].try_into().unwrap());

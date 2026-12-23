@@ -7,7 +7,8 @@ use super::fields::{Builder, Checksum, Kind};
 use super::spans::u32_at;
 use super::ue_tags::{items, tags, text, within, Tag};
 use crate::tree::TreeDoc;
-use std::io::{Read, Write};
+use std::io::Write;
+use super::zlib::unzlib;
 
 pub const KIND: &str = "Biomutant save";
 
@@ -60,9 +61,7 @@ fn turned(d: &[u8]) -> Vec<u8> {
 fn unpack(d: &[u8]) -> Option<Vec<u8>> {
     let at = start(d)?;
     let size = u32_at(d, at).filter(|size| *size <= MOST)?;
-    let mut out = vec![];
-    flate2::read::ZlibDecoder::new(&turned(&d[at + 8..])[..]).take(u64::from(size) + 1).read_to_end(&mut out).ok()?;
-    (out.len() == size as usize).then_some(out)
+    unzlib(&turned(&d[at + 8..])[..], size as usize)
 }
 
 fn pack(outer: &[u8], inner: &[u8]) -> Vec<u8> {

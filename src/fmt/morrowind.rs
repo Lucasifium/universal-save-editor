@@ -18,10 +18,11 @@
 //! Items and spells the player made have an id of digits; their names are in the save's own
 //! records. Every other name comes from the tables in `data/`.
 //!
-//! The `GAME` record's `GMDT` repeats the health for the load screen, so it is kept equal.
-//! Layouts worked out on public saves (a level-53 Breton and a cheated Dark Elf), with the
-//! record framing as described by the long-standing community documentation of the format.
+//! The `GAME` record's `GMDT` repeats the health for the load screen, so it is kept equal. The
+//! record framing is as described by the long-standing community documentation of the format.
 
+use super::oblivion::ATTRIBUTES;
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use std::collections::{HashMap, HashSet};
 use std::sync::{Arc, OnceLock};
@@ -29,7 +30,6 @@ use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Morrowind save";
 
-const ATTRIBUTES: [&str; 8] = ["Strength", "Intelligence", "Willpower", "Agility", "Speed", "Endurance", "Personality", "Luck"];
 const SKILLS: [&str; 27] = [
     "Block", "Armorer", "Medium armor", "Heavy armor", "Blunt weapon", "Long blade", "Axe", "Spear", "Athletics", "Enchant", "Destruction",
     "Alteration", "Illusion", "Conjuration", "Mysticism", "Restoration", "Alchemy", "Unarmored", "Security", "Sneak", "Acrobatics", "Light armor",
@@ -125,16 +125,12 @@ fn find_game(d: &[u8]) -> bool {
     records(d).any(|(t, _, _)| &t == b"GAME")
 }
 
-fn u32at(d: &[u8], o: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(o..o + 4)?.try_into().ok()?) as usize)
-}
-
 /// `(tag, body start, body length)` of every top-level record.
 fn records(d: &[u8]) -> impl Iterator<Item = ([u8; 4], usize, usize)> + '_ {
     let mut at = 0usize;
     std::iter::from_fn(move || {
         let tag: [u8; 4] = d.get(at..at + 4)?.try_into().ok()?;
-        let size = u32at(d, at + 4)?;
+        let size = size_at(d, at + 4)?;
         let start = at + 16;
         if start.checked_add(size)? > d.len() {
             return None;
@@ -151,7 +147,7 @@ fn subs(d: &[u8], start: usize, len: usize) -> Vec<([u8; 4], usize, usize)> {
     let mut at = start;
     while at + 8 <= end {
         let Ok(tag) = <[u8; 4]>::try_from(&d[at..at + 4]) else { break };
-        let Some(size) = u32at(d, at + 4) else { break };
+        let Some(size) = size_at(d, at + 4) else { break };
         if size > end - at - 8 {
             break;
         }
@@ -203,7 +199,7 @@ fn add(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     let after = |tags: &[&[u8; 4]]| s.iter().rev().find(|x| tags.contains(&&x.0)).map(|x| x.1 + x.2);
     let items_at = after(&[b"NPCO"]).or_else(|| after(&[b"FLAG"])).ok_or("the inventory wasn't found")?;
     let spells_at = after(&[b"NPCS"]).unwrap_or(items_at);
-    let size = u32at(out, start - 12).and_then(|n| u32::try_from(n + items.len() + spells.len()).ok()).ok_or("the save is too big")?;
+    let size = size_at(out, start - 12).and_then(|n| u32::try_from(n + items.len() + spells.len()).ok()).ok_or("the save is too big")?;
     out[start - 12..start - 8].copy_from_slice(&size.to_le_bytes());
     // The later place first, so the earlier one stays where it was found.
     let mut parts = [(items_at, items), (spells_at, spells)];
@@ -351,7 +347,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     // Factions: rank, reputation, a member mark, then the name.
     for &(_, at, len) in pcdt.iter().filter(|x| &x.0 == b"FNAM") {
         let name = if len == 44 { text(d, at + 12, 32) } else { continue };
-        let member = u32at(d, at + 8).is_some_and(|f| f & 1 == 1);
+        let member = size_at(d, at + 8).is_some_and(|f| f & 1 == 1);
         if name.is_empty() {
             continue;
         }

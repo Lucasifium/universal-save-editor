@@ -21,6 +21,8 @@
 //! version lists the copies), and the write is atomic. `--password <p>` decrypts like
 //! Tools › Decrypt with password.
 
+use crate::app::flatten;
+use crate::app::root;
 use crate::formats::{self, Content, Options};
 // Output that can't be written (a pipe closed early as in `list | head`, a full disk behind a
 // redirect) is dropped instead of panicking, which would report a failure after the save was
@@ -278,14 +280,6 @@ fn open(path: &str, a: &Args) -> Result<(PathBuf, Options, formats::Decoded), St
     Ok((p, opts, d))
 }
 
-fn root(c: &Content) -> Option<&Value> {
-    match c {
-        Content::Json { value, .. } => Some(value),
-        Content::Tree(t) => Some(&t.view),
-        _ => None,
-    }
-}
-
 fn screen(c: &Content) -> Option<String> {
     let g = match c {
         Content::Tree(t) => crate::game_ui::detect(&t.kind_name, &t.view),
@@ -293,14 +287,6 @@ fn screen(c: &Content) -> Option<String> {
         _ => None,
     }?;
     Some(format!("{g:?}"))
-}
-
-fn flatten(v: &Value, ptr: &str, out: &mut Vec<(String, Value)>) {
-    match v {
-        Value::Object(m) => m.iter().for_each(|(k, c)| flatten(c, &crate::tree::child(ptr, k), out)),
-        Value::Array(a) => a.iter().enumerate().for_each(|(i, c)| flatten(c, &format!("{ptr}/{i}"), out)),
-        other => out.push((ptr.to_string(), other.clone())),
-    }
 }
 
 fn go(cmd: &str, args: &[String]) -> Result<(), String> {
@@ -737,6 +723,7 @@ fn write(path: &Path, out: Option<&Path>, bytes: &[u8], no_backup: bool) -> Resu
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::fmt::zlib::gzip;
 
     #[test]
     fn set_get_decode_encode() {
@@ -751,11 +738,9 @@ mod tests {
         assert_eq!(v, json!({"gold": 999, "name": "Bo"}));
         assert_eq!(run(&s(&["set", &p, "/missing=1", "--no-backup"])), Some(1));
         // A gzip-packed save: decode, edit, encode back.
-        use std::io::Write;
+        
         let gz = dir.join("save.dat");
-        let mut e = flate2::write::GzEncoder::new(vec![], flate2::Compression::default());
-        e.write_all(br#"{"hp": 5}"#).unwrap();
-        std::fs::write(&gz, e.finish().unwrap()).unwrap();
+        std::fs::write(&gz, gzip(br#"{"hp": 5}"#, 6)).unwrap();
         let g = gz.to_string_lossy().to_string();
         let plain = dir.join("plain.json");
         assert_eq!(run(&s(&["decode", &g, "-o", &plain.to_string_lossy()])), Some(0));
@@ -850,10 +835,8 @@ mod tests {
         let _g = crate::backups::tests::LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::backups::set_root(None);
         let s = Scratch::new("decode-over");
-        use std::io::Write;
-        let mut e = flate2::write::GzEncoder::new(vec![], flate2::Compression::default());
-        e.write_all(br#"{"hp": 5}"#).unwrap();
-        let packed = e.finish().unwrap();
+        
+        let packed = gzip(br#"{"hp": 5}"#, 6);
         let save = s.0.join("save.dat");
         std::fs::write(&save, &packed).unwrap();
         let p = save.to_string_lossy().to_string();

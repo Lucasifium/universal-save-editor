@@ -3,6 +3,7 @@
 //! The diamonds stand in the file twice, in the statistics and in the player's own economy record,
 //! and both copies always agree.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -15,13 +16,9 @@ const KILLS: [u8; 10] = [0xa5, 0x10, 0xa6, 0xee, 3, 0x3d, 0xb3, 0x16, 0x0f, 4];
 /// From the count to the weapon's name: the count itself, the weapon's class and the name's hash.
 const TO_NAME: usize = 17;
 
-fn le(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
-
 /// The counted text at `at`, and where it ends.
 fn text(d: &[u8], at: usize) -> Option<(String, usize)> {
-    let end = (at + 4).checked_add(le(d, at)? as usize)?;
+    let end = (at + 4).checked_add(u32_at(d, at)? as usize)?;
     let t = d.get(at + 4..end).filter(|t| t.len() <= 64 && t.iter().all(|b| (0x20..0x7f).contains(b)))?;
     Some((String::from_utf8_lossy(t).into_owned(), end))
 }
@@ -30,7 +27,7 @@ fn text(d: &[u8], at: usize) -> Option<(String, usize)> {
 fn diamonds(d: &[u8]) -> Option<[usize; 2]> {
     let mut found = memchr::memmem::find_iter(d, &DIAMONDS).map(|at| at + DIAMONDS.len());
     let both = [found.next()?, found.next()?];
-    (found.next().is_none() && le(d, both[0])? == le(d, both[1])?).then_some(both)
+    (found.next().is_none() && u32_at(d, both[0])? == u32_at(d, both[1])?).then_some(both)
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -57,7 +54,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for at in memchr::memmem::find_iter(d, &KILLS).map(|at| at + KILLS.len()) {
         let Some(&size) = d.get(at + TO_NAME) else { break };
         let weapon = d.get(at + TO_NAME + 1..at + TO_NAME + size as usize).and_then(|n| std::str::from_utf8(n).ok());
-        if let (Some(weapon), Some(n)) = (weapon.filter(|w| !w.is_empty() && !w.contains(char::is_control)), le(d, at)) {
+        if let (Some(weapon), Some(n)) = (weapon.filter(|w| !w.is_empty() && !w.contains(char::is_control)), u32_at(d, at)) {
             b.info(&["Kills", weapon], n);
         }
     }
@@ -86,7 +83,7 @@ mod tests {
         assert_eq!(doc.view.pointer("/Kills/AR-16").unwrap(), 78);
         doc.set("/Player/Diamonds", 1000.into()).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!(diamonds(&out).unwrap().map(|at| le(&out, at)), [Some(1000); 2]);
+        assert_eq!(diamonds(&out).unwrap().map(|at| u32_at(&out, at)), [Some(1000); 2]);
         assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 4);
         for n in 0..d.len() {
             let _ = parse(&d[..n]);

@@ -3,6 +3,7 @@
 //! values of an INI file, and often one inside another. The layout follows GameMaker's own HTML5
 //! runtime and SavePrism's notes on it (MIT).
 
+use super::bytes::ReadBytes;
 use crate::tree::{child, int_in, num, text_to_value, unique_key, value_to_text, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::{BTreeMap, HashMap};
@@ -51,21 +52,13 @@ struct R<'a> {
     old: bool,
 }
 
+impl<'a> ReadBytes<'a> for R<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize) {
+        (self.d, &mut self.pos)
+    }
+}
+
 impl R<'_> {
-    fn take(&mut self, n: usize) -> Option<&[u8]> {
-        let b = self.d.get(self.pos..self.pos.checked_add(n)?)?;
-        self.pos += n;
-        Some(b)
-    }
-    fn u32(&mut self) -> Option<u32> {
-        Some(u32::from_le_bytes(self.take(4)?.try_into().ok()?))
-    }
-    fn i64(&mut self) -> Option<i64> {
-        Some(i64::from_le_bytes(self.take(8)?.try_into().ok()?))
-    }
-    fn f64(&mut self) -> Option<f64> {
-        Some(f64::from_le_bytes(self.take(8)?.try_into().ok()?))
-    }
     fn row(&mut self, depth: usize) -> Option<Vec<V>> {
         let n = self.u32()?;
         (0..n).map(|_| self.value(depth + 1)).collect()

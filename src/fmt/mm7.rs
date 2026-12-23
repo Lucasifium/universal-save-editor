@@ -7,6 +7,7 @@
 //!
 //! Layout and names of VII from OpenEnroth, read as facts (see THIRD_PARTY_NOTICES.md).
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::{unique_key, TreeDoc};
 use serde_json::{Map, Value};
@@ -88,7 +89,7 @@ const SKILLS_VIII: [&str; 39] = [
 const RENAMED_VIII: [(usize, &str); 5] = [(55, "Telepathy"), (56, "Remove Fear"), (58, "Mind Blast"), (81, "Summon Wisp"), (95, "Dark Grasp")];
 
 /// Base values the game keeps next to their bonuses, so four bytes apart.
-const ATTRIBUTES: [&str; 7] = ["Might", "Intellect", "Personality", "Endurance", "Speed", "Accuracy", "Luck"];
+pub(super) const ATTRIBUTES: [&str; 7] = ["Might", "Intellect", "Personality", "Endurance", "Speed", "Accuracy", "Luck"];
 
 type Row = (&'static str, usize, Kind, i64, i64);
 
@@ -230,21 +231,17 @@ const GAMES: [Game; 3] = [
     },
 ];
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
-
 /// Which game it is, and where `party.bin` starts.
 fn party(d: &[u8]) -> Option<(&'static Game, usize)> {
     if !d.starts_with(b"LOD\0MMVI") {
         return None;
     }
-    let folder = u32_at(d, 0x110)?;
+    let folder = size_at(d, 0x110)?;
     let count = u16::from_le_bytes(d.get(0x11C..0x11E)?.try_into().ok()?) as usize;
     let list = d.get(folder..folder.checked_add(count * 32)?)?;
     let entry = list.chunks_exact(32).find(|e| e[..10].eq_ignore_ascii_case(b"party.bin\0"))?;
-    let at = folder.checked_add(u32_at(entry, 16)?)?;
-    let size = u32_at(entry, 20)?;
+    let at = folder.checked_add(size_at(entry, 16)?)?;
+    let size = size_at(entry, 20)?;
     let game = GAMES.iter().find(|g| g.size == size && d.starts_with(g.marker))?;
     (at.checked_add(size)? <= d.len()).then_some((game, at))
 }
@@ -258,7 +255,7 @@ fn characters(d: &[u8], g: &Game, p: usize) -> Vec<usize> {
     let at = |i: usize| p + g.first + i * g.each;
     match g.travelling {
         None => (0..g.count).map(at).collect(),
-        Some(list) => (0..5).filter_map(|i| u32_at(d, p + list + 4 * i)).filter(|&i| i < g.count).map(at).collect(),
+        Some(list) => (0..5).filter_map(|i| size_at(d, p + list + 4 * i)).filter(|&i| i < g.count).map(at).collect(),
     }
 }
 

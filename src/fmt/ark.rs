@@ -7,6 +7,7 @@
 //! moves what comes after it, and `Moved` corrects the places kept in the lists. Layout from
 //! ark-savegame-toolkit (MIT).
 
+use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use serde_json::Value;
@@ -108,10 +109,6 @@ impl Engram {
 fn dinos() -> &'static HashMap<&'static str, &'static str> {
     static ALL: OnceLock<HashMap<&'static str, &'static str>> = OnceLock::new();
     ALL.get_or_init(|| crate::packed_text!("fmt/data/ark_dinos.tsv").lines().filter_map(|l| l.split_once('\t')).collect())
-}
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
 }
 
 /// Reads on and stops at the end of the data. `names` is the world's table.

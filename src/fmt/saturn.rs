@@ -15,6 +15,8 @@
 //! Layouts follow saturn-save-tools (Damian Parrino) and SAROO's savetool (tpunix), both GPL-3.0.
 
 use base64::Engine;
+use super::bytes::{size16_be_at, size_be_at};
+use super::crc32;
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Kind {
@@ -62,26 +64,9 @@ pub struct Save {
     pub at: Vec<usize>,
 }
 
-fn be16(d: &[u8], o: usize) -> Option<usize> {
-    Some(u16::from_be_bytes(d.get(o..o + 2)?.try_into().ok()?) as usize)
-}
-fn be32(d: &[u8], o: usize) -> Option<usize> {
-    Some(u32::from_be_bytes(d.get(o..o + 4)?.try_into().ok()?) as usize)
-}
 fn name(d: &[u8]) -> String {
     let end = d.iter().position(|&b| b == 0).unwrap_or(d.len());
     d[..end].iter().map(|&b| if (0x20..0x7f).contains(&b) { b as char } else { '_' }).collect::<String>().trim_end().to_string()
-}
-
-fn crc32(d: &[u8]) -> u32 {
-    let mut crc = !0u32;
-    for &b in d {
-        crc ^= b as u32;
-        for _ in 0..8 {
-            crc = (crc >> 1) ^ (0xEDB8_8320 & (crc & 1).wrapping_neg());
-        }
-    }
-    !crc
 }
 
 const XML_HEAD: &[u8] = b"<?xml";
@@ -100,12 +85,12 @@ fn tag<'a>(s: &'a str, t: &str) -> Option<(usize, &'a str)> {
 /// Opens a single exported save. Returns its kind, the save's name and its data.
 pub fn open(d: &[u8], ext: &str) -> Option<(Kind, String, Vec<u8>)> {
     if d.len() >= 0x40 && &d[..8] == b"SSAVERAW" {
-        let size = be32(d, 0x1c)?;
+        let size = size_be_at(d, 0x1c)?;
         let data = d.get(0x40..0x40 + size)?.to_vec();
         return Some((Kind::Sro, name(&d[0x10..0x1b]), data));
     }
-    if d.len() >= 0x40 && &d[..4] == b"Vmem" && (ext == "bup" || d.len() == 0x40 + be32(d, 0x2c)?) {
-        let size = be32(d, 0x2c)?;
+    if d.len() >= 0x40 && &d[..4] == b"Vmem" && (ext == "bup" || d.len() == 0x40 + size_be_at(d, 0x2c)?) {
+        let size = size_be_at(d, 0x2c)?;
         let data = d.get(0x40..0x40 + size)?.to_vec();
         return Some((Kind::Bup, name(&d[0x10..0x1b]), data));
     }
@@ -131,7 +116,7 @@ pub fn open(d: &[u8], ext: &str) -> Option<(Kind, String, Vec<u8>)> {
         }
         let body: Vec<u8> = d[nl + 1..].iter().copied().filter(|b| !b.is_ascii_whitespace()).collect();
         let data = b64().decode(body).ok()?;
-        if be32(&head, 32)? != data.len() {
+        if size_be_at(&head, 32)? != data.len() {
             return None;
         }
         return Some((Kind::B64, name(&head[..12]), data));
@@ -146,7 +131,7 @@ pub fn open(d: &[u8], ext: &str) -> Option<(Kind, String, Vec<u8>)> {
 /// File offsets of a PC Comms Link save's data: the save's backup RAM blocks one after another,
 /// each starting with a 4-byte block header, the block list (ending in 0) first.
 fn cms_positions(d: &[u8]) -> Option<Vec<usize>> {
-    let size = be32(d, 0x1e)?;
+    let size = size_be_at(d, 0x1e)?;
     let stream: Vec<usize> = (0..d.len() / 0x40).flat_map(|b| (b * 0x40 + 4)..(b + 1) * 0x40).collect();
     // Stream index 0 is file offset 4; the block list starts at file offset 0x22.
     // A save that fits in its first block still has the empty list's 0.
@@ -178,7 +163,7 @@ pub fn save(kind: Kind, original: &[u8], data: &[u8]) -> Result<Vec<u8>, String>
     let size32 = (data.len() as u32).to_be_bytes();
     match kind {
         Kind::Bup | Kind::Sro => {
-            let (size_at, crc) = if kind == Kind::Sro { (0x1c, be32(original, 0x0c).unwrap_or(0) != 0) } else { (0x2c, false) };
+            let (size_at, crc) = if kind == Kind::Sro { (0x1c, size_be_at(original, 0x0c).unwrap_or(0) != 0) } else { (0x2c, false) };
             let mut out = original[..0x40].to_vec();
             out[size_at..size_at + 4].copy_from_slice(&size32);
             out.extend_from_slice(data);
@@ -298,10 +283,10 @@ fn backup_ram(d: &[u8], odd: bool) -> Option<Vec<Save>> {
     let mut taken = vec![false; blocks];
     for start in 2..blocks {
         let bp0 = start * bs;
-        if be32(&m, bp0)? != 0x8000_0000 {
+        if size_be_at(&m, bp0)? != 0x8000_0000 {
             continue;
         }
-        let dsize = be32(&m, bp0 + 0x1e)?;
+        let dsize = size_be_at(&m, bp0 + 0x1e)?;
         if dsize > m.len() {
             return None;
         }
@@ -315,7 +300,7 @@ fn backup_ram(d: &[u8], odd: bool) -> Option<Vec<Save>> {
         {
             let mut bp = bp0;
             loop {
-                let b = be16(&m, bp + dp)?;
+                let b = size16_be_at(&m, bp + dp)?;
                 if b == 0 {
                     break;
                 }
@@ -362,7 +347,7 @@ fn saroo(d: &[u8]) -> Option<Vec<Save>> {
     let mut out = vec![];
     for slot in 1..4096 {
         let o = slot * 16;
-        if o + 16 > 0x10000 || be32(d, o)? == 0 || (slot + 1) * 0x10000 > d.len() {
+        if o + 16 > 0x10000 || size_be_at(d, o)? == 0 || (slot + 1) * 0x10000 > d.len() {
             break;
         }
         let game = name(&d[o..o + 16]);
@@ -370,11 +355,11 @@ fn saroo(d: &[u8]) -> Option<Vec<Save>> {
         if &d[base..base + 8] != b"SaroSave" {
             continue;
         }
-        let bs = be16(d, base + 0x0c)?;
+        let bs = size16_be_at(d, base + 0x0c)?;
         if bs == 0 || bs * 512 > 0x10000 {
             return None;
         }
-        let mut block = be16(d, base + 0x3e)?;
+        let mut block = size16_be_at(d, base + 0x3e)?;
         let mut guard = 0;
         while block != 0 {
             guard += 1;
@@ -382,7 +367,7 @@ fn saroo(d: &[u8]) -> Option<Vec<Save>> {
                 return None;
             }
             let bp = base + block * bs;
-            let dsize = be32(d, bp + 0x0c)?;
+            let dsize = size_be_at(d, bp + 0x0c)?;
             let mut at = Vec::with_capacity(dsize.min(d.len()));
             let mut blk = 1;
             while at.len() < dsize {
@@ -398,7 +383,7 @@ fn saroo(d: &[u8]) -> Option<Vec<Save>> {
                 blk += 1;
             }
             out.push(Save { name: format!("{}/{}", game, name(&d[bp..bp + 11])), at });
-            block = be16(d, bp + 0x3e)?;
+            block = size16_be_at(d, bp + 0x3e)?;
         }
     }
     Some(out)
@@ -412,15 +397,15 @@ fn mems(d: &[u8]) -> Option<Vec<Save>> {
         if *d.get(e)? == 0 {
             continue;
         }
-        let bp = be16(d, e + 0x0e)? * BS;
-        let dsize = be32(d, bp + 0x0c)?;
+        let bp = size16_be_at(d, e + 0x0e)? * BS;
+        let dsize = size_be_at(d, bp + 0x0c)?;
         let at: Vec<usize> = if dsize <= BS - 64 {
             (bp + 0x40..bp + 0x40 + dsize).collect()
         } else {
             let mut at = Vec::with_capacity(dsize.min(d.len()));
             let mut list = bp + 0x40;
             while at.len() < dsize {
-                let b = be16(d, list)?;
+                let b = size16_be_at(d, list)?;
                 if b == 0 || list >= bp + BS {
                     return None;
                 }
@@ -458,7 +443,7 @@ mod tests {
         let mut edited = got.clone();
         edited[5] ^= 0xff;
         let out = save(k, &sro, &edited).unwrap();
-        assert_eq!(be32(&out, 0x0c).unwrap() as u32, crc32(&out[0x10..]));
+        assert_eq!(size_be_at(&out, 0x0c).unwrap() as u32, crc32(&out[0x10..]));
         assert_eq!(open(&out, "sro").unwrap().2, edited);
 
         let mut bup = vec![0u8; 0x40];
@@ -569,8 +554,8 @@ mod tests {
             if let Some((k, n, data)) = open(&d, &ext) {
                 singles.insert(n, data.clone());
                 assert_eq!(save(k, &d, &data).unwrap(), d, "{}", p.display());
-                if k == Kind::Sro && be32(&d, 0x0c).unwrap() != 0 {
-                    assert_eq!(be32(&d, 0x0c).unwrap() as u32, crc32(&d[0x10..0x40 + data.len()]), "crc {}", p.display());
+                if k == Kind::Sro && size_be_at(&d, 0x0c).unwrap() != 0 {
+                    assert_eq!(size_be_at(&d, 0x0c).unwrap() as u32, crc32(&d[0x10..0x40 + data.len()]), "crc {}", p.display());
                 }
                 if !data.is_empty() {
                     let mut e = data.clone();

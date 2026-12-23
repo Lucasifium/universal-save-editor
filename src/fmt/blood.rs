@@ -3,6 +3,7 @@
 //! keys, which never changes. Health isn't with the player but in the extra record of the
 //! player's sprite: there is one for every sprite that needs it, in the order of the sprites.
 
+use super::bytes::{i16_at, i32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -51,14 +52,6 @@ const AMMO_NAMES: [(&str, i64); 11] = [
 
 const PACK_NAMES: [&str; 5] = [tx("Doctor's bag (%)"), tx("Diving suit (%)"), tx("Crystal ball (%)"), tx("Beast vision (%)"), tx("Jump boots (%)")];
 const ARMOR_NAMES: [&str; 3] = ["Body armor", "Fire armor", tx("Spirit armor")];
-
-fn i16_at(d: &[u8], at: usize) -> Option<i16> {
-    Some(i16::from_le_bytes(d.get(at..at.checked_add(2)?)?.try_into().ok()?))
-}
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 fn map(d: &[u8]) -> Option<String> {
     let name = d.get(MAP..MAP + 16)?.split(|&b| b == 0).next()?;

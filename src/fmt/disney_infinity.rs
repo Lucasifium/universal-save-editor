@@ -18,9 +18,10 @@
 
 use super::spans::{self, u32_at, Kind, Span};
 use crate::tree::TreeDoc;
-use flate2::{bufread::ZlibDecoder, write::ZlibEncoder, Compression};
+use flate2::bufread::ZlibDecoder;
 use serde_json::{Map, Value};
-use std::io::{Read, Write};
+use std::io::Read;
+use super::zlib::zlib;
 
 pub const KIND: &str = "Disney Infinity save";
 
@@ -75,9 +76,7 @@ pub fn open(d: &[u8]) -> Option<Vec<u8>> {
 }
 
 pub fn pack(old: &[u8], text: &[u8]) -> Result<Vec<u8>, String> {
-    let mut z = ZlibEncoder::new(vec![], Compression::default());
-    z.write_all(text).map_err(|e| e.to_string())?;
-    let z = z.finish().map_err(|e| e.to_string())?;
+    let z = zlib(text, 6);
     let size = u32::try_from(text.len()).ok().filter(|n| *n <= MAX_TEXT).ok_or("The save is too big")?;
     let mut out = old.get(..HEAD).ok_or("the save is cut off")?.to_vec();
     out.extend(b"CMP1");

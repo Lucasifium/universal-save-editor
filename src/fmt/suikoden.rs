@@ -1,6 +1,6 @@
 //! Suikoden I & II HD Remaster slots (`Data0` … `Data16`), after their encryption is taken off:
-//! JSON, a layout for each game. The fields were worked out by faospark's suisaveeditor (MIT) and
-//! asilverthorn's notes, and checked against public saves.
+//! JSON, a layout for each game. The fields were worked out by faospark's suisaveeditor (MIT)
+//! and asilverthorn's notes.
 //!
 //! Suikoden I: `player_base` holds a record per recruited fighter; `shiro_data.azukari_kantei`
 //! holds `[appraised, unappraised]` for every item number in the warehouse.

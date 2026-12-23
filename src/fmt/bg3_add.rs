@@ -30,6 +30,7 @@
 //! are appended before the store's directory, and the few pointers to them are updated in
 //! place. Stackable items, equipped items, containers, keys and story items aren't copied.
 
+use super::bytes::{u16_at, u32_at, u64_at};
 use super::larian_add::{bytes, clone_node, random_guid};
 use super::lsf::{Lsf, Writer};
 use std::collections::{BTreeMap, HashMap, HashSet};
@@ -69,15 +70,6 @@ const NOT_COPIED: [&str; 14] = [
 /// Most copies of one item per save.
 pub const COPIES: [u32; 5] = [1, 2, 3, 5, 10];
 
-fn u16_at(d: &[u8], at: usize) -> Option<u16> {
-    Some(u16::from_le_bytes(d.get(at..at.checked_add(2)?)?.try_into().ok()?))
-}
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
-fn u64_at(d: &[u8], at: usize) -> Option<u64> {
-    Some(u64::from_le_bytes(d.get(at..at.checked_add(8)?)?.try_into().ok()?))
-}
 fn abs(v: u64) -> Option<usize> {
     usize::try_from(v).ok()?.checked_add(BASE)
 }

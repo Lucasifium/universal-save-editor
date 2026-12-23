@@ -1,8 +1,7 @@
-//! Yakuza Kiwami (PC) `SaveData00NN.sav` / `autosave00NN.sav`: "YKFH", then the save time
-//! as seven u16s from 8 (year, month, weekday, day, hour, minute, second). No checksum: two
-//! saves made seconds apart differ only in the time and a few counters. Money (u64) and the
-//! experience Kiryu hasn't spent yet (u32) were found by following them across sample saves;
-//! the block around them is laid out like Yakuza 0's.
+//! Yakuza Kiwami (PC) `SaveData00NN.sav` / `autosave00NN.sav`: "YKFH", then the save time as
+//! seven u16s from 8 (year, month, weekday, day, hour, minute, second). No checksum: two saves
+//! made seconds apart differ only in the time and a few counters. Money (u64) and the
+//! experience Kiryu hasn't spent yet (u32) sit in a block laid out like Yakuza 0's.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

@@ -1,9 +1,8 @@
 //! Ni no Kuni: Wrath of the White Witch Remastered (`savedata00`..., 461,046 bytes, magic
 //! `PLANET`). The save is plain data. After a text header (title, location, goal, play time)
-//! comes a table of 866-byte character records from 0x17E2F (name, level, HP, MP and six
-//! stats as little-endian 16-bit numbers). The record fields are those of the open-source
-//! Switch save editor by turtle-insect (GPL-3.0); the PC stride and start were found on a
-//! public PC save.
+//! comes a table of 866-byte character records from 0x17E2F (name, level, HP, MP and six stats
+//! as little-endian 16-bit numbers). The record fields are those of the open-source Switch save
+//! editor by turtle-insect (GPL-3.0); the PC file has its own stride and start.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

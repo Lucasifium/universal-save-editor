@@ -7,13 +7,13 @@
 //! key material). Under the XOR: the account id (u32 length + text, "steam_…"), then the save
 //! itself, Oodle Kraken compressed in 256 KiB pieces to a fixed 12 MiB image.
 //!
-//! The image is Decima game data like Death Stranding 2's: an MD5 of its data block at 0x1EC and
-//! the block's size at 0x1FC. Facilities are a table of 152-byte records after the marker
+//! The image is Decima game data like Death Stranding 2's: an MD5 of its data block at 0x1EC
+//! and the block's size at 0x1FC. Facilities are a table of 152-byte records after the marker
 //! `D5 98 82 17 05 F1 C4 89 55 29` (+13 bytes): the six material stocks (u32, 8 bytes apart) at
-//! +0x34, the facility code at +0x94, then its index (u16) and connection level (u16). The table
-//! layout and the facilities' order follow the public PS4 save patches (bucanero/apollo-patches,
-//! facts only); the key derivation is from mi5hmash/DeathStrandingSaveDataResigner (MIT). Checked
-//! on public PC saves.
+//! +0x34, the facility code at +0x94, then its index (u16) and connection level (u16). The
+//! table layout and the facilities' order follow the public PS4 save patches
+//! (bucanero/apollo-patches, facts only); the key derivation is from
+//! mi5hmash/DeathStrandingSaveDataResigner (MIT).
 //!
 //! Oodle isn't part of this program: the saves are read and written with the Oodle library a
 //! game on this computer already has (see `crate::oodle`).

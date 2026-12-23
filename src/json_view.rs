@@ -11,9 +11,7 @@ use std::collections::HashSet;
 /// Containers with more children than this are split into collapsible pages.
 const PAGE: usize = 100;
 
-pub fn pointer_escape(key: &str) -> String {
-    key.replace('~', "~0").replace('/', "~1")
-}
+pub use crate::tree::esc as pointer_escape;
 
 pub struct TreeCtx<'a> {
     pub names: &'a Names,

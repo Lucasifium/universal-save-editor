@@ -3,17 +3,12 @@
 
 use crate::i18n::{tr, trf};
 use crate::widgets::ListBox;
-use super::{columns, hero, panel, GameCtx};
-use crate::json_view::pointer_escape;
+use super::{columns, hero, join, panel, GameCtx};
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
 
 /// Old gold and oxblood, like a tavern's sign.
 const GOLD: Color32 = Color32::from_rgb(196, 150, 60);
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let c = "/Character";

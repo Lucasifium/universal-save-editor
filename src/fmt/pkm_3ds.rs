@@ -2,6 +2,7 @@
 //! (Nintendo 3DS, also Citra-family emulators) `main` saves, as exported by Checkpoint, JKSM or
 //! the emulator. Block tables, checksums and record layouts follow PKHeX (GPL-3.0).
 
+use super::pokemon3::HOENN_BADGES as HOENN;
 use super::pkm::{crc16_ccitt, Builder, EXPORTED, Field, Finish, Gen, Slot, Txt};
 use super::pkm_dex::Dex;
 use super::pkm_rules::Edition;
@@ -56,14 +57,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 /// CRC-16 as the 3DS saves of Generation 7 use it (reflected 0xA001, start 0xFFFF, inverted).
 fn crc16_usb(d: &[u8]) -> u16 {
-    let mut crc: u16 = 0xFFFF;
-    for &b in d {
-        crc ^= b as u16;
-        for _ in 0..8 {
-            crc = if crc & 1 != 0 { (crc >> 1) ^ 0xA001 } else { crc >> 1 };
-        }
-    }
-    !crc
+    !super::crc16_arc(0xFFFF, d)
 }
 
 fn finish(out: &mut Vec<u8>, p: &[usize]) -> Result<Vec<u8>, String> {
@@ -144,7 +138,6 @@ fn sign(checksums: &[u8]) -> Result<[u8; 0x80], String> {
 }
 
 const KALOS: [&str; 8] = ["Bug", "Cliff", "Rumble", "Plant", "Voltage", "Fairy", "Psychic", "Iceberg"];
-const HOENN: [&str; 8] = ["Stone", "Knuckle", "Dynamo", "Heat", "Balance", "Feather", "Mind", "Rain"];
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
@@ -263,7 +256,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         params.push(*o);
         params.push(*l);
     }
-    Ok(b.finish(g, d.to_vec(), root, kind, Finish::Custom(finish, params), EXPORTED))
+    Ok(b.finish(g, d.to_vec(), root, kind, Finish(finish, params), EXPORTED))
 }
 
 #[cfg(test)]

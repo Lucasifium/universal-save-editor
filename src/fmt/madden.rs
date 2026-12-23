@@ -15,17 +15,16 @@
 //! first word, starting at the header's next free record.
 //!
 //! The file does not name its fields (the names live in the game's own schema files, which are
-//! not used here). The player fields this reader knows were found by comparing public sample
-//! franchise files of Madden NFL 25 and 26 with publicly listed player facts (age, height,
-//! weight, jersey number, years in the league) and EA's published player ratings; a layout is
-//! only used when every one of its fields sits at the bit offset it was found at, so another
-//! game version is refused instead of misread. Contracts, teams and money are not read.
+//! not used here). The player fields this reader knows are those of Madden NFL 25 and 26; a
+//! layout is only used when every one of its fields sits at the bit offset it was found at, so
+//! another game version is refused instead of misread. Contracts, teams and money are not read.
 
 use crate::tree::{child, int_in, Backend, TreeDoc};
 use serde_json::{json, Map, Value};
 use std::collections::{HashMap, HashSet};
-use std::io::Write;
 use std::sync::Arc;
+use super::bytes::{size_at, u32_be_at};
+use super::zlib::zlib;
 
 pub const KIND: &str = "Madden NFL franchise file";
 
@@ -243,21 +242,13 @@ const GROUPS: &[(&str, &[u32], &[F])] = &[
 /// Every row has these (the tables show the first few).
 const COMMON: &[F] = &[Overall, Age, YearsPro, Awareness, Jersey, Height, Weight, Injury, Stamina, Toughness];
 
-fn le32(d: &[u8], o: usize) -> Option<usize> {
-    d.get(o..o + 4).map(|b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]) as usize)
-}
-
-fn be32(d: &[u8], o: usize) -> Option<u32> {
-    d.get(o..o + 4).map(|b| u32::from_be_bytes([b[0], b[1], b[2], b[3]]))
-}
-
 pub fn looks(d: &[u8]) -> bool {
     d.len() > DATA + 2
         && d.starts_with(MAGIC)
         && d[8..10] == [1, 0]
         && d[DATA] == 0x78
-        && le32(d, 0x4A).is_some_and(|n| n > 2 && DATA + n <= d.len())
-        && le32(d, 0x0E).is_some_and(|n| DATA + n == d.len())
+        && size_at(d, 0x4A).is_some_and(|n| n > 2 && DATA + n <= d.len())
+        && size_at(d, 0x0E).is_some_and(|n| DATA + n == d.len())
 }
 
 /// One table of the `FrTk` file (offsets into the unpacked data).
@@ -277,15 +268,15 @@ fn tables(p: &[u8]) -> Result<Vec<Table>, String> {
     if !p.starts_with(b"FrTk") {
         return Err("not a franchise file (no FrTk data inside)".into());
     }
-    let count = be32(p, 0x14).ok_or_else(bad)? as usize;
-    let refs = be32(p, 0x24).ok_or_else(bad)? as usize;
+    let count = u32_be_at(p, 0x14).ok_or_else(bad)? as usize;
+    let refs = u32_be_at(p, 0x24).ok_or_else(bad)? as usize;
     let mut s = 0x80usize.checked_add(refs.checked_mul(8).ok_or_else(bad)?).ok_or_else(bad)?;
     let mut out = Vec::new();
     for _ in 0..count.min(100_000) {
         let n = s + 0x80;
-        let extra = be32(p, n + 0x24).ok_or_else(bad)? as usize;
+        let extra = u32_be_at(p, n + 0x24).ok_or_else(bad)? as usize;
         let m = n.checked_add(0x28 + extra).ok_or_else(bad)?;
-        let h = |k: usize| be32(p, m + 4 * k).map(|v| v as usize).ok_or_else(bad);
+        let h = |k: usize| u32_be_at(p, m + 4 * k).map(|v| v as usize).ok_or_else(bad);
         let (t1, t2, t3, words) = (h(4)?, h(5)?, h(6)?, h(14)?);
         if h(9)? != t1 || h(10)? != t1.checked_add(t2).and_then(|x| x.checked_add(t3)).ok_or_else(bad)? || words < 8 {
             return Err(bad());
@@ -299,7 +290,7 @@ fn tables(p: &[u8]) -> Result<Vec<Table>, String> {
         let nlist = words - 8;
         let records = list + 4 * nlist;
         let name = p[s..s + 0x80].split(|&b| b == 0).next().unwrap_or(&[]);
-        let offsets = (0..nlist).map(|k| be32(p, list + 4 * k).ok_or_else(bad)).collect::<Result<Vec<_>, _>>()?;
+        let offsets = (0..nlist).map(|k| u32_be_at(p, list + 4 * k).ok_or_else(bad)).collect::<Result<Vec<_>, _>>()?;
         out.push(Table {
             name: String::from_utf8_lossy(name).into_owned(),
             record_words: h(11)?,
@@ -325,7 +316,7 @@ struct Slot {
 
 impl Slot {
     fn get(&self, p: &[u8]) -> u32 {
-        be32(p, self.word).map_or(0, |w| (w >> self.shift) & ((1u64 << self.width) - 1) as u32)
+        u32_be_at(p, self.word).map_or(0, |w| (w >> self.shift) & ((1u64 << self.width) - 1) as u32)
     }
 }
 
@@ -352,7 +343,7 @@ fn unpack(d: &[u8]) -> Result<Vec<u8>, String> {
 /// gives, and unpack to at most `limit` bytes.
 fn unpack_limited(d: &[u8], limit: usize) -> Result<Vec<u8>, String> {
     use flate2::{Decompress, FlushDecompress, Status};
-    let n = le32(d, 0x4A).ok_or("not a franchise file")?;
+    let n = size_at(d, 0x4A).ok_or("not a franchise file")?;
     let packed = d.get(DATA..DATA + n).ok_or("the packed data is cut short")?;
     let mut z = Decompress::new(true);
     let mut out: Vec<u8> = Vec::with_capacity(packed.len().saturating_mul(8).min(limit) + 1);
@@ -391,13 +382,11 @@ impl Backend for MaddenBackend {
             let n = (int_in(v, l.min, l.max, "this value")? - l.bias) as u32;
             let s = l.slot;
             let mask = (((1u64 << s.width) - 1) as u32) << s.shift;
-            let w = be32(&plain, s.word).ok_or("value outside the data")?;
+            let w = u32_be_at(&plain, s.word).ok_or("value outside the data")?;
             let w = (w & !mask) | ((n << s.shift) & mask);
             plain[s.word..s.word + 4].copy_from_slice(&w.to_be_bytes());
         }
-        let mut z = flate2::write::ZlibEncoder::new(Vec::with_capacity(plain.len() / 6), flate2::Compression::best());
-        z.write_all(&plain).map_err(|e| e.to_string())?;
-        let packed = z.finish().map_err(|e| e.to_string())?;
+        let packed = zlib(&plain, 9);
         let room = self.raw.len() - DATA;
         if packed.len() > room {
             return Err("the packed franchise data no longer fits the file's reserved size; nothing was written".into());
@@ -437,7 +426,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let plain = unpack(d)?;
     // The bytes after the stream must be what the game leaves there (the end of the unpacked
     // data, then zeros); anything else is refused, so a rewrite never drops unknown data.
-    let n = le32(d, 0x4A).unwrap_or(0);
+    let n = size_at(d, 0x4A).unwrap_or(0);
     // (The unpacked data is usually larger than the reserved size: the game packs it in place
     // and the file ends at the reserved size, so only its part up to there follows the stream.)
     let room = d.len() - DATA;
@@ -469,7 +458,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut free = HashSet::new();
     let mut n = t.next_free;
     while n < t.capacity && free.insert(n) {
-        n = be32(&plain, t.records + n * stride).map_or(usize::MAX, |v| v as usize);
+        n = u32_be_at(&plain, t.records + n * stride).map_or(usize::MAX, |v| v as usize);
     }
     let text = |r: usize, f: F| -> String {
         let at = slot(r, f).get(&plain) as usize;
@@ -607,9 +596,7 @@ mod tests {
         p.extend_from_slice(&recs);
         p.extend_from_slice(&strings);
         p.extend_from_slice(&[0; 8]);
-        let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-        z.write_all(&p).unwrap();
-        let packed = z.finish().unwrap();
+        let packed = zlib(&p, 6);
         let reserved = p.len() + 64;
         let mut d = vec![0u8; DATA];
         d[..8].copy_from_slice(MAGIC);
@@ -666,9 +653,7 @@ mod tests {
         let list = t.records - 4 * t.offsets.len();
         let at = list + 4 * LAYOUTS[0].fields[0].1 as usize;
         p[at + 3] ^= 1;
-        let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-        z.write_all(&p).unwrap();
-        let packed = z.finish().unwrap();
+        let packed = zlib(&p, 6);
         let mut e = d[..DATA].to_vec();
         e[0x4A..0x4E].copy_from_slice(&(packed.len() as u32).to_le_bytes());
         e.extend_from_slice(&packed);
@@ -686,7 +671,7 @@ mod tests {
         assert!(unpack_limited(&d, plain.len() - 1).unwrap_err().contains("more than"));
         // A stream length one short: the stream doesn't reach its end.
         let mut e = d.clone();
-        let n = le32(&d, 0x4A).unwrap();
+        let n = size_at(&d, 0x4A).unwrap();
         e[0x4A..0x4E].copy_from_slice(&((n - 1) as u32).to_le_bytes());
         assert!(parse(&e).is_err());
         // A stream length one long: the stream ends before it.
@@ -701,7 +686,7 @@ mod tests {
         let mut e = d.clone();
         *e.last_mut().unwrap() = 1;
         assert!(parse(&e).unwrap_err().contains("after the packed data"));
-        let n = le32(&d, 0x4A).unwrap();
+        let n = size_at(&d, 0x4A).unwrap();
         let mut e = d.clone();
         e[DATA + n] ^= 0xFF;
         assert!(parse(&e).unwrap_err().contains("after the packed data"));

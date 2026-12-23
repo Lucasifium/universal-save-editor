@@ -5,6 +5,7 @@
 //! about the save; the Digimon records follow it, 0x150 bytes each, and the item slots and the
 //! agent's money and points sit at fixed places.
 
+use super::bytes::le32;
 use super::fields::{unique, Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -48,10 +49,6 @@ fn name(list: &'static str, id: u32) -> Option<&'static str> {
     NAMES.get(&(list, id)).copied()
 }
 
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes(d[at..at + 4].try_into().unwrap())
-}
-
 fn encrypt(d: &mut Vec<u8>) {
     let cipher = Aes128::new(KEY.into());
     for b in d.chunks_exact_mut(16) {
@@ -81,16 +78,16 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     b.info(&["Agent", "Name"], text(&p[AGENT + 0x10..AGENT + 0x50]));
     b.ranged(&["Agent", "Yen"], AGENT + 0x58, Kind::U32, 0, 9_999_999);
     b.ranged(&["Agent", "Anomaly Points"], AGENT + 0x5C, Kind::U32, 0, 9_999);
-    b.info(&["Agent", "Agent rank"], u32_at(&p, AGENT + 0x64));
+    b.info(&["Agent", "Agent rank"], le32(&p, AGENT + 0x64));
 
     let personalities: Vec<(String, u64)> = PERSONALITIES.iter().zip(1..).map(|(n, v)| (n.to_string(), v)).collect();
     let mut seen = vec![];
     for i in 0..(FARM - PARTY) / DIGIMON {
         let at = PARTY + i * DIGIMON;
-        let id = u32_at(&p, at);
+        let id = le32(&p, at);
         // The record repeats the number of the Digimon further on.
         let at = at + 4;
-        if id == 0 || u32_at(&p, at + 0x104) != id {
+        if id == 0 || le32(&p, at + 0x104) != id {
             continue;
         }
         let species = name("D", id).map_or_else(|| format!("No. {id}"), str::to_string);
@@ -99,9 +96,9 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         let row = unique(&mut seen, &format!("{own}, {}", if i < PARTY_SLOTS { i + 1 } else { i + 1 - PARTY_SLOTS }));
         let row = row.as_str();
         b.info(&[group, row, "Digimon"], species);
-        b.info(&[group, row, "Level"], u32_at(&p, at + 0x60));
+        b.info(&[group, row, "Level"], le32(&p, at + 0x60));
         // In thousandths; it decides how far the level can go.
-        if u32_at(&p, at + 0x100) <= 100_000 {
+        if le32(&p, at + 0x100) <= 100_000 {
             b.ranged(&[group, row, "Talent"], at + 0x100, Kind::PartsI32(1000), 0, 100);
         }
         b.ranged(&[group, row, "Bond (%)"], at + 0x13C, Kind::CentsF32, 0, 100);
@@ -110,8 +107,8 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
 
     let mut seen = vec![];
     for at in (0..ITEM_SLOTS).map(|i| ITEMS + i * ITEM) {
-        let Some(item) = name("I", u32_at(&p, at + 4)) else { continue };
-        if u32_at(&p, at + 8) > 0 {
+        let Some(item) = name("I", le32(&p, at + 4)) else { continue };
+        if le32(&p, at + 8) > 0 {
             b.ranged(&["Items", &unique(&mut seen, item)], at + 8, Kind::U32, 1, 999);
         }
     }

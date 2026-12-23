@@ -5,33 +5,10 @@
 
 use crate::i18n::{tr, trf};
 use crate::widgets::ListBox;
-use super::{columns, fact, fmt_num, hero, panel, tabs, GameCtx};
-use crate::json_view::pointer_escape;
+use super::screens2::filter_box;
+use super::{columns, fact, fmt_num, hero, join, keys, panel, tabs, GameCtx};
 use eframe::egui::{self, Color32, Ui};
 use serde_json::Value;
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
-
-fn keys(cx: &GameCtx, p: &str) -> Vec<String> {
-    match cx.get(p) {
-        Some(Value::Object(m)) => m.keys().cloned().collect(),
-        _ => vec![],
-    }
-}
-
-/// A text filter remembered per screen.
-fn filter_box(ui: &mut Ui, id: &str, hint: &str) -> String {
-    let sid = egui::Id::new(("arpg_filter", id));
-    let mut q = ui.data(|d| d.get_temp::<String>(sid)).unwrap_or_default();
-    ui.horizontal(|ui| {
-        ui.label(tr("Filter:"));
-        ui.add(egui::TextEdit::singleline(&mut q).hint_text(hint).desired_width(220.0));
-    });
-    ui.data_mut(|d| d.insert_temp(sid, q.clone()));
-    q.to_lowercase()
-}
 
 /// Label + editor rows, spread over as many columns as fit.
 fn rows(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(String, String)]) {

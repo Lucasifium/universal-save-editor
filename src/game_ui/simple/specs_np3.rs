@@ -1,5 +1,4 @@
 //! Games added from the new-games list (third batch): one `Spec` per game, as in `specs.rs`.
-//! Values are only listed once they read correctly on a real save.
 
 use super::{Section, Spec, Table};
 use crate::i18n::tx;

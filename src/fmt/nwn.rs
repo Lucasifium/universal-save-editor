@@ -5,8 +5,7 @@
 //!
 //! Opening the `.sav` edits the player the game loads; when it's saved, the same values are
 //! copied into `player.bic` beside it (see `companions`). Every value is a number edited in
-//! place (see `gff.rs`). Field labels follow the public BioWare creature format and were
-//! checked on sample NWN:EE saves and server-vault characters.
+//! place (see `gff.rs`). Field labels follow the public BioWare creature format.
 //!
 //! Neverwinter Nights 2 keeps its characters the same way, with three skills gone and two new.
 
@@ -16,8 +15,7 @@ use crate::tree::TreeDoc;
 use serde_json::{Map, Value};
 use std::path::{Path, PathBuf};
 
-/// skills.2da rows (checked against ranks on sample characters: a wizard's Concentration,
-/// Lore and Spellcraft, a barbarian's Discipline, Listen and Taunt).
+/// skills.2da rows.
 const SKILLS: [&str; 28] = [
     "Animal Empathy", "Concentration", "Disable Trap", "Discipline", "Heal", "Hide", "Listen", "Lore", "Move Silently", "Open Lock",
     "Parry", "Perform", "Persuade", "Pick Pocket", "Search", "Set Trap", "Spellcraft", "Spot", "Taunt", "Use Magic Device", "Appraise",

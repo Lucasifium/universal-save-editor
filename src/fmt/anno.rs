@@ -14,14 +14,15 @@
 //! next GUIDs (each minus one), then one i32 amount per GUID. Coins are GUID 1010017. The load
 //! screen's copy is `CorporationProfile/TotalMoney` in `header.a7s`, kept equal.
 //!
-//! The RDA and FileDB layouts are as documented by RDAExplorer and FileDBReader (facts only; neither has a licence file);
-//! the storage encoding was checked on a public save. Amounts are changed in place, so the
-//! documents keep their layout; the changed files are packed again and the archive rebuilt.
+//! The RDA and FileDB layouts are as documented by RDAExplorer and FileDBReader (facts only; neither has a licence file).
+//! Amounts are changed in place, so the documents keep their layout; the changed files are packed again and the archive rebuilt.
 
 use crate::tree::{Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
-use std::io::{Read, Write};
+use std::io::Read;
+use super::bytes::{u32_at, u64_at};
+use super::zlib::zlib;
 
 pub const KIND: &str = "Anno 1800 save";
 const MAGIC: &[u8] = b"Resource File V2.2";
@@ -39,33 +40,26 @@ struct Entry {
     data: (usize, usize),
 }
 
-fn u32at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-fn u64at(d: &[u8], at: usize) -> Option<u64> {
-    Some(u64::from_le_bytes(d.get(at..at + 8)?.try_into().ok()?))
-}
-
 /// The files of an RDA 2.2 archive whose directories are stored plainly (as saves are).
 fn rda(d: &[u8]) -> Option<Vec<Entry>> {
     if !d.starts_with(MAGIC) {
         return None;
     }
     let mut out = vec![];
-    let mut off = u64at(d, HEADER - 8)? as usize;
+    let mut off = u64_at(d, HEADER - 8)? as usize;
     for _ in 0..64 {
-        let flags = u32at(d, off)?;
-        let n = u32at(d, off + 4)? as usize;
-        let dir_size = u64at(d, off + 8)? as usize;
-        let next = u64at(d, off + 24)? as usize;
+        let flags = u32_at(d, off)?;
+        let n = u32_at(d, off + 4)? as usize;
+        let dir_size = u64_at(d, off + 8)? as usize;
+        let next = u64_at(d, off + 24)? as usize;
         if flags != 0 || dir_size != n * DIR_ENTRY || dir_size > off {
             return None;
         }
         let dir = d.get(off - dir_size..off)?;
         for e in dir.chunks(DIR_ENTRY) {
             let name: String = char::decode_utf16(e[..520].chunks(2).map(|c| u16::from_le_bytes([c[0], c[1]])).take_while(|c| *c != 0)).filter_map(Result::ok).collect();
-            let at = u64at(e, 520)? as usize;
-            let size = u64at(e, 528)? as usize;
+            let at = u64_at(e, 520)? as usize;
+            let size = u64_at(e, 528)? as usize;
             d.get(at..at + size)?;
             out.push(Entry { name, block: d[off..off + 32].try_into().ok()?, dir: e.to_vec(), data: (at, size) });
         }
@@ -109,7 +103,7 @@ fn rda_write(d: &[u8], entries: &[Entry], replace: &HashMap<String, Vec<u8>>) ->
 
 /// An inner file: zlib streams, then the unpacked size.
 fn unpack(b: &[u8]) -> Option<Vec<u8>> {
-    let size = u32at(b, b.len().checked_sub(4)?)? as usize;
+    let size = u32_at(b, b.len().checked_sub(4)?)? as usize;
     let mut out = Vec::with_capacity(size.min(super::plain_limit(b.len())));
     let mut rest = &b[..b.len() - 4];
     while !rest.is_empty() {
@@ -125,9 +119,7 @@ fn unpack(b: &[u8]) -> Option<Vec<u8>> {
 }
 
 fn pack(u: &[u8]) -> Vec<u8> {
-    let mut z = flate2::write::ZlibEncoder::new(Vec::with_capacity(u.len() / 20), flate2::Compression::best());
-    z.write_all(u).expect("writing to memory");
-    let mut out = z.finish().expect("writing to memory");
+    let mut out = zlib(u, 9);
     out.extend_from_slice(&EMPTY_ZLIB);
     out.extend_from_slice(&(u.len() as u32).to_le_bytes());
     out
@@ -140,7 +132,7 @@ fn names(d: &[u8]) -> Option<(HashMap<i32, String>, HashMap<i32, String>, usize)
         return None;
     }
     let dict = |base: usize| -> Option<HashMap<i32, String>> {
-        let count = u32at(d, base)? as usize;
+        let count = u32_at(d, base)? as usize;
         let mut p = base + 4 + 2 * count;
         let mut m = HashMap::new();
         for i in 0..count {
@@ -151,8 +143,8 @@ fn names(d: &[u8]) -> Option<(HashMap<i32, String>, HashMap<i32, String>, usize)
         }
         Some(m)
     };
-    let to = u32at(d, n - 16)? as usize;
-    let ao = u32at(d, n - 12)? as usize;
+    let to = u32_at(d, n - 16)? as usize;
+    let ao = u32_at(d, n - 12)? as usize;
     Some((dict(to)?, dict(ao)?, to.min(ao)))
 }
 
@@ -162,8 +154,8 @@ fn walk(d: &[u8], mut f: impl FnMut(&[&str], &str, usize, usize)) -> Option<()> 
     let mut stack: Vec<&str> = vec![];
     let mut p = 0;
     while p + 8 <= end {
-        let size = u32at(d, p)? as usize;
-        let id = u32at(d, p + 4)? as i32;
+        let size = u32_at(d, p)? as usize;
+        let id = u32_at(d, p + 4)? as i32;
         p += 8;
         if id >= 0x8000 {
             if p.saturating_add(size) > end {
@@ -199,13 +191,13 @@ fn storage(b: &[u8]) -> Option<Vec<(u32, i32)>> {
         return None;
     }
     let n = b.len() / 8;
-    let mut guid = u32at(b, 0)?;
+    let mut guid = u32_at(b, 0)?;
     let mut out = vec![];
     for i in 0..n {
         if i > 0 {
-            guid = guid.checked_add(u32at(b, i * 4)?)?.checked_add(1)?;
+            guid = guid.checked_add(u32_at(b, i * 4)?)?.checked_add(1)?;
         }
-        out.push((guid, u32at(b, (n + i) * 4)? as i32));
+        out.push((guid, u32_at(b, (n + i) * 4)? as i32));
     }
     Some(out)
 }
@@ -396,7 +388,7 @@ mod tests {
         assert_eq!(back.view.pointer("/Player/GUID 119392").unwrap(), 0);
         let he = rda(&out).unwrap().into_iter().find(|e| e.name == "header.a7s").unwrap();
         let h = unpack(&out[he.data.0..he.data.0 + he.data.1]).unwrap();
-        assert_eq!(u32at(&h, total_money(&h).unwrap()), Some(2_000_000));
+        assert_eq!(u32_at(&h, total_money(&h).unwrap()), Some(2_000_000));
         assert_eq!(rda(&out).unwrap().len(), 3);
     }
 

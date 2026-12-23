@@ -12,6 +12,7 @@
 //! only when there is one block for each player.
 
 use crate::i18n::tx;
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::sync::Arc;
@@ -41,10 +42,6 @@ pub fn split(d: &[u8]) -> Option<(&[u8], &[u8])> {
 
 pub fn looks(d: &[u8]) -> bool {
     split(d).is_some_and(|(h, _)| h.starts_with(b"CIV5"))
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
 }
 
 /// A text with its length in front, and where it ends.

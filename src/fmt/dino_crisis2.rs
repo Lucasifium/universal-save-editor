@@ -2,6 +2,7 @@
 //! and picture, then the game's data. No checksum. Weapons and items share one table of twelve
 //! bytes a slot: owned, number, shots fired, what is left and the most the slot holds.
 
+use super::bytes::le16;
 use super::fields::{Builder, Checksum, Kind};
 use super::unreal_package::u32_at;
 use crate::i18n::tx;
@@ -45,10 +46,6 @@ const ITEMS: [(u8, &str); 5] = [
     (30, tx("Resuscitation Pak")),
 ];
 
-fn short(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
 pub fn looks(d: &[u8]) -> bool {
     d.len() == SIZE && d.starts_with(b"SC") && d[4..].starts_with(TITLE)
 }
@@ -64,17 +61,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Player", "Extinction points"], POINTS, Kind::U32, 0, points.max(9_999_999));
     for (name, at, played) in [(tx("Regina's health"), REGINA, d[PLAYED] != 1), (tx("Dylan's health"), DYLAN, d[PLAYED] == 1)] {
         // A save made after the ending holds no health of its own for who is played.
-        let now = short(d, NOW);
-        if short(d, at) == 0 || (played && now != 0 && now != short(d, at)) {
+        let now = le16(d, NOW);
+        if le16(d, at) == 0 || (played && now != 0 && now != le16(d, at)) {
             continue;
         }
-        b.ranged(&["Player", name], at, Kind::U16, 1, FULL.max(short(d, at).into()));
+        b.ranged(&["Player", name], at, Kind::U16, 1, FULL.max(le16(d, at).into()));
         if played && now != 0 {
             b.mirror(&["Player", name], NOW);
         }
     }
     for at in SLOTS.step_by(12) {
-        let (left, most) = (short(d, at + 8), short(d, at + 10));
+        let (left, most) = (le16(d, at + 8), le16(d, at + 10));
         if d[at] != 1 || most == ENDLESS || left > most {
             continue;
         }
@@ -125,7 +122,7 @@ mod tests {
         doc.set("/Ammo/Handgun", 200.into()).unwrap();
         doc.set("/Items/Resuscitation Pak", 2.into()).unwrap();
         let new = doc.to_bytes().unwrap();
-        assert_eq!((short(&new, REGINA), short(&new, NOW), short(&new, DYLAN)), (1200, 1200, 1100));
+        assert_eq!((le16(&new, REGINA), le16(&new, NOW), le16(&new, DYLAN)), (1200, 1200, 1100));
         let changed = d.iter().zip(&new).filter(|(a, b)| a != b).count();
         assert_eq!(changed, 6);
         assert!(parse(&d[1..]).is_err());

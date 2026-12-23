@@ -7,6 +7,7 @@ use serde_json::{json, Map, Value};
 use std::collections::HashMap;
 use std::ops::Range;
 use std::sync::Arc;
+use super::bytes::size_at;
 
 pub const KIND: &str = "Afterimage save";
 
@@ -48,10 +49,6 @@ struct Afterimage {
     tables: Vec<Table>,
 }
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
-
 /// Text as the file keeps it: the length in bytes, then UTF-16.
 fn text_bytes(s: &str) -> Vec<u8> {
     let b: Vec<u8> = s.encode_utf16().flat_map(u16::to_le_bytes).collect();
@@ -61,17 +58,17 @@ fn text_bytes(s: &str) -> Vec<u8> {
 /// The number the last table of names gives this property.
 fn number_of(d: &[u8], name: &str) -> Option<usize> {
     let at = memchr::memmem::rfind(d, &text_bytes(name))?;
-    let id = u32_at(d, at.checked_sub(8)?)?;
-    (id < 0x1000 && u32_at(d, at - 4)? == 0).then_some(id)
+    let id = size_at(d, at.checked_sub(8)?)?;
+    (id < 0x1000 && size_at(d, at - 4)? == 0).then_some(id)
 }
 
 /// The properties from here on: their number, and where the type byte is.
 fn properties(d: &[u8], mut at: usize) -> HashMap<usize, usize> {
     let mut found = HashMap::new();
-    while let (Some(id), Some(0), Some(kind)) = (u32_at(d, at), u32_at(d, at + 4), d.get(at + 8)) {
+    while let (Some(id), Some(0), Some(kind)) = (size_at(d, at), size_at(d, at + 4), d.get(at + 8)) {
         let len = match kind {
             0 => 4,
-            1 | 2 => match u32_at(d, at + 9) {
+            1 | 2 => match size_at(d, at + 9) {
                 Some(n) if n < 1 << 30 => n + 4,
                 _ => break,
             },
@@ -203,7 +200,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let names = usize::from(u16::from_le_bytes([*d.get(6)?, *d.get(7)?]));
     let mut at = 8;
     for _ in 0..names {
-        let len = u32_at(d, at + 8)?;
+        let len = size_at(d, at + 8)?;
         d.get(at + 12..at + 12 + len)?;
         at += 12 + len;
     }
@@ -241,7 +238,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let mut lists: Vec<(&str, Vec<Value>)> = BAG.iter().map(|b| (b.1, vec![])).chain([("Potions in storage", vec![])]).collect();
     for name in ["prop_item_bag", "prop_item_storage"] {
         let Some(&at) = number_of(d, name).and_then(|id| mine.get(&id)).filter(|at| d[**at] == 2) else { continue };
-        let len = u32_at(d, at + 1)?;
+        let len = size_at(d, at + 1)?;
         let Some((lua, packed)) = unpack(d.get(at + 5..at + 5 + len)?) else { continue };
         let Some(found) = stacks(&lua) else { continue };
         for (item, n, at) in found {

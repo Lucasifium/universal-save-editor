@@ -204,9 +204,6 @@ Reward markers
 Offenses of past cars
 = 已出售车辆的违规记录
 
-Heat level
-= 通缉等级
-
 Police escapes
 = 摆脱警察次数
 
@@ -1934,9 +1931,6 @@ Cobra assault cannon rounds
 Compass pieces
 = 罗盘碎片
 
-Crates collected
-= 收集的箱子
-
 DODO_SAVE.sav from %LOCALAPPDATA%\\DodoPeak\\Saved\\SaveGames. Coins, the highest level unlocked, and the stars and best time of every level. Close the game first.
 = %LOCALAPPDATA%\DodoPeak\Saved\SaveGames 中的 DODO_SAVE.sav。金币、已解锁的最高关卡，以及每关的星星和最佳时间。请先关闭游戏。
 
@@ -1945,9 +1939,6 @@ Deduction
 
 Dodo
 = 渡渡鸟
-
-Enemies drowned
-= 淹死的敌人
 
 Fullness
 = 饱腹度
@@ -2239,9 +2230,6 @@ Expanded holster
 Expanded memory
 = 扩展内存
 
-Extra agility
-= 额外敏捷
-
 Extra cost of abilities
 = 能力额外花费
 
@@ -2250,15 +2238,6 @@ Extra cost of symptoms
 
 Extra cost of transmissions
 = 传播途径额外花费
-
-Extra endurance
-= 额外耐力
-
-Extra mind
-= 额外心智
-
-Extra strength
-= 额外力量
 
 Finished with 32 cubes
 = 以 32 个立方体通关
@@ -2424,9 +2403,6 @@ Lightstones
 
 LimaSaveGame.sav from %LOCALAPPDATA%\\<game>\\Saved\\SaveGames. Void coins, Voidium, Decryptors, health, ammo and every permanent upgrade. Close the game first.
 = %LOCALAPPDATA%\<game>\Saved\SaveGames 中的 LimaSaveGame.sav。虚空硬币、虚空矿、解密器、生命值、弹药和所有永久升级。请先关闭游戏。
-
-Loaded ammo
-= 已装填弹药
 
 Loadout
 = 装备
@@ -3157,9 +3133,6 @@ MOAB
 Magic points
 = 魔法点数
 
-Military points
-= 军事点数
-
 Missions fought
 = 参与的任务
 
@@ -3417,9 +3390,6 @@ Lightning
 Lumber cut
 = 已伐木料
 
-Matches
-= 比赛场数
-
 Maximum burst
 = 最大爆发
 
@@ -3515,9 +3485,6 @@ UserSlot<n>_Player.save (one file per slot) from %USERPROFILE%\\AppData\\LocalLo
 
 Your side
 = 你的阵营
-
-Zoe
-= Zoe
 
 antonblast_save_slot<n>.sav (one file per slot) from %LOCALAPPDATA%\\ANTONBLAST. Points to spend, extra health, accessories, and the stages you have cleared. Close the game first.
 = %LOCALAPPDATA%\ANTONBLAST 中的 antonblast_save_slot<n>.sav（每个存档位一个文件）。可花费的点数、额外生命、配饰，以及已通关的关卡。请先关闭游戏。
@@ -6045,9 +6012,6 @@ Brings every class to level 30 with all of its skills.
 Brings every weapon to its highest level and buys all of its upgrades. Skins stay as they are.
 = 将每件武器升到最高级并购买全部升级。皮肤保持不变。
 
-Class {0}
-= 职业 {0}
-
 Dronemaster
 = 无人机大师
 
@@ -7759,8 +7723,6 @@ Gun energy (%)
 HyperLight_RecordOfTheDrifter_0.sav (and _1, _2, _3) from %LOCALAPPDATA%\HyperLightDrifter. A save only loads on the PC that made it, and editing doesn't change that. Close the game first.
 = %LOCALAPPDATA%\HyperLightDrifter 中的 HyperLight_RecordOfTheDrifter_0.sav（以及 _1、_2、_3）。存档只能在创建它的电脑上读取，编辑不会改变这一点。请先关闭游戏。
 
-# src/game_ui/schedule1.rs
-
 # src/game_ui/dave.rs
 
 Game screen: gold, Bei, chef flames, research and trust points, every sushi ingredient, ore and material by name with a Max crafting materials button, and your staff's levels and skills. The save's encryption is removed and put back on save
@@ -8112,8 +8074,6 @@ Game screen: Eve's health, shield, gauges, level, experience and skill points, t
 
 Game screen: health of the player and other characters, money, every item by name with its count and the ammo it holds, and the save count
 = 游戏界面：玩家和其他角色的生命，金钱，按名称列出的所有物品、数量及装填的弹药，以及保存次数
-
-# src/game_ui/re_box.rs
 
 # ARK: Survival Evolved
 
@@ -43927,7 +43887,6 @@ Zenny
 SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999) and in the item and ammo pouches (up to the carry limit). Ranks, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
 = Steam\userdata\<account>\582010\remote 中的 SAVEDATA1000，冰原之前的存档（读取时解密，保存时重新加密并签名）；冰原之后写入的存档暂不支持。每位猎人的金币和调查点数，以及道具、弹药、素材和装饰品箱中的数量（1 到 9,999），还有随身物品袋和弹药袋中的数量（不超过携带上限）。等级、装备等留在树中。请先关闭游戏，并等 Steam 云同步完成，否则它可能放回自己的副本。在线时其他玩家能看到你的猎人，请使用游戏中可能获得的数值。
 
-# 7 Days to Die
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
 Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
 = 将物品箱中的每种制作素材提高到9,999，即单种物品的上限。只提高箱中已有的素材，消耗品、弹药、换金物品和联动物品保持不变。
@@ -46984,7 +46943,6 @@ Game screen: credits, and each party member's level, experience, HP and SP. The 
 dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP. The MD5 kept in the .savslot file is written again for you. Close the game first.
 = 位于 Documents\Neptunia ReBirth1 的 dataNNNN.sav 及其旁边的 dataNNNN.savslot。点数（credits）以及每位队员的等级、经验、HP 和 SP。.savslot 文件中的 MD5 会自动重新写入。请先关闭游戏。
 
-# Trials of Mana
 # Ni no Kuni: Wrath of the White Witch Remastered
 Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
 = 请先关闭游戏。请关闭该游戏的 Steam 云同步，否则云端副本可能会覆盖已编辑的存档。
@@ -47001,8 +46959,6 @@ Trick
 Toughness
 = 韧性
 
-# The Legend of Heroes: Trails of Cold Steel III
-# The Legend of Heroes: Trails of Cold Steel IV
 # Legend of Mana
 Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
 = 请先关闭游戏。存档的校验和会自动重新写入。请关闭该游戏的 Steam 云同步，否则云端副本可能会覆盖已编辑的存档。
@@ -47145,8 +47101,6 @@ A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, S
 
 Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again
 = 游戏界面：每个已用存档位的硬币、闪耀精灵、星之碎片、马里奥的等级、星星点数、HP、FP、BP 和星之力；存档位的两个校验和会重新计算
-
-# Castlevania: Aria of Sorrow
 
 # Advance Wars
 COs
@@ -47530,8 +47484,6 @@ Sole Survivor
 If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
 = 如果名称或地点显示为乱码，请选择存档时 Windows 所用的语言。这只改变文字的显示方式，不会修改存档。
 
-# Bloodborne
-
 # src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
 Bonfires
 = 篝火
@@ -47619,7 +47571,6 @@ Dairy
 Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list). Has a Max crafting materials button
 = 游戏界面：第一位玩家的生命值和食物，以及快捷栏和背包（含包袋）中每个堆叠的数量（名称来自世界自带的物品列表）。带有“制作材料拉满”按钮
 
-# Necesse
 # F1 Manager 2022
 Manager
 = 经理
@@ -58303,8 +58254,6 @@ The GAMES file from the IAM folder. Seteks, magic rings and character attributes
 The game.ssv file from the folder of a save. Cash, ammo, armor and weapons. Close the game first.
 = 存档文件夹中的 game.ssv 文件。现金、弹药、护甲和武器。请先关闭游戏。
 
-# Gothic
-
 # Miasmata
 
 The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.
@@ -58408,14 +58357,6 @@ Watering Can
 
 5x mana regeneration
 = 5 倍法力恢复
-A Starfield .sfs save: credits, digipicks and the carried resources, ammo, aid, food and other items. Resources, ammo, aid and food can be added.
-= Starfield 的 .sfs 存档：信用点、数字撬锁器，以及携带的资源、弹药、药品、食物和其他物品。可以添加资源、弹药、药品和食物。
-How many of each item the character carries. Weapons, apparel, books, keys, quest items and items from mods are shown but can't be changed.
-= 角色携带的每种物品的数量。武器、服装、书籍、钥匙、任务物品和模组物品只显示，不能更改。
-Digipicks
-= 数字撬锁器
-Game screen: credits, digipicks and the count of every carried resource, ammo, aid, food and junk item by name. Resources, ammo, aid and food can be added
-= 游戏界面：信用点、数字撬锁器，以及按名称列出的每种资源、弹药、药品、食物和杂物的数量。可以添加资源、弹药、药品和食物
 
 # More classic PC games
 
@@ -58471,75 +58412,6 @@ Added value
 = 附加值
 
 # SiN
-
-Monsties
-= 随从兽
-Growth items
-= 成长道具
-Bronze Points
-= 铜点数
-Silver Points
-= 银点数
-Gold Points
-= 金点数
-data001Slot.bin from Steam\\userdata\\<account>\\2852190\\remote\\win64_save (opened with your Steam account and encrypted again on save). The rider's experience, trade points, items, and every Monstie's experience and friendship. Close the game first.
-= Steam\\userdata\\<account>\\2852190\\remote\\win64_save 中的 data001Slot.bin（用你的 Steam 账号打开，保存时重新加密）。骑士的经验值、交换点数、道具，以及每只随从兽的经验值和友好度。请先关闭游戏。
-Raises every material to 999, the most the game stores. Recipes, trade goods and story items are left alone.
-= 把所有素材提高到 999，即游戏保存的上限。配方、交换品和剧情道具保持不变。
-Game screen: the rider's experience, Bronze, Silver and Gold Points, battle items, materials and trade goods by name, and every Monstie's experience and friendship
-= 游戏界面：骑士的经验值，铜、银、金点数，按名称列出的战斗道具、素材和交换品，以及每只随从兽的经验值和友好度
-MEOW Coupons
-= MEOW 券
-Island box
-= 岛屿收纳箱
-Dressers
-= 衣柜
-Secret storage
-= 秘密仓库
-garden.dat, or garden_plus.dat after the Welcome amiibo update. Each resident's Bells, medals and items, turnip prices and the villagers.
-= garden.dat，Welcome amiibo 更新后为 garden_plus.dat。每位玩家的铃钱、奖章和物品，大头菜价格以及动物居民。
-Close the game first. Wrapped presents and event items are shown but not changed.
-= 请先关闭游戏。包装好的礼物和活动物品只显示，不能修改。
-Game screen: each resident's Bells, medals, MEOW Coupons, pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers
-= 游戏界面：每位玩家的铃钱、奖章、MEOW 券、口袋、岛屿收纳箱、衣柜和秘密仓库，大头菜价格，本地水果和动物居民
-Poké Coupons
-= 宝可梦礼券
-Heart gauge
-= 心灵槽
-Scents
-= 香水
-Battle CDs
-= 对战光盘
-Shadow move
-= 黑暗招式
-IVs
-= 个体值
-EVs
-= 努力值
-Move 1
-= 招式 1
-Move 2
-= 招式 2
-Move 3
-= 招式 3
-Move 4
-= 招式 4
-{0}: this pocket has room for {1} different items
-= {0}：这个口袋最多放 {1} 种道具
-{0}: all EVs together can be at most 510
-= {0}：所有努力值合计最多 510
-A .gci file from Dolphin or a memory card. Money, the bag and every Pokémon in the party and the PC, from the newest save in the file.
-= 来自 Dolphin 或记忆卡的 .gci 文件。金钱、包包以及同行和电脑里的每只宝可梦，取自文件中最新的存档。
-A .gci file from Dolphin or a memory card. Money, the bag, Battle CDs and every Pokémon in the party and the PC, from the newest save in the file.
-= 来自 Dolphin 或记忆卡的 .gci 文件。金钱、包包、对战光盘以及同行和电脑里的每只宝可梦，取自文件中最新的存档。
-Game screen: money, Poké Coupons, the bag, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge
-= 游戏界面：金钱、宝可梦礼券、包包，以及同行和电脑里的每只宝可梦：等级、招式、携带物品、亲密度、个体值、努力值和黑暗宝可梦的心灵槽
-Pokémon
-= 宝可梦
-WayneTech Chips
-= 韦恩科技芯片
-Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
-= 游戏界面：积木币、韦恩科技芯片和游戏时间；加密会自动处理，其余内容都在树状视图中。
 
 Playable shells
 = 躯壳
@@ -58879,9 +58751,6 @@ Invisibility potions
 
 Slow-fall potions
 = 缓降药水
-
-Holy water
-= 圣水
 
 Flash bombs
 = 闪光弹
@@ -60175,9 +60044,6 @@ Design 5
 Design 6
 = 设计 6
 
-Divine Favor
-= 神恩
-
 EOBDATA.SAV from the game's folder. Hit points, food, level, experience and attributes of your party. Close the game first.
 = 游戏文件夹中的 EOBDATA.SAV。队伍的生命值、食物、等级、经验和属性。请先关闭游戏。
 
@@ -60433,9 +60299,6 @@ Third class level
 Thrown Weapon
 = 投掷类武器
 
-Torches
-= 火把
-
 Valor
 = 英勇
 
@@ -60462,9 +60325,6 @@ A SAVEENGN.00 to SAVEENGN.09 file from the game's ARENA folder. Gold, experience
 
 Game screen: gold, experience, health, spell points, attributes, potions, charges of magic items, and the condition of weapons and armor
 = 游戏界面：金币、经验、生命值、法术点数、属性、药水、魔法物品的使用次数，以及武器和护甲的状态
-
-Weapons and armor
-= 武器和护甲
 
 Oranges
 = 橙子
@@ -61143,8 +61003,6 @@ A slot such as Slot01.sav from the game's folder in Public Documents. Extraction
 = 公用文档中游戏文件夹里的 Slot01.sav 等存档。Extraction Point 和 Perseus Mandate 的存档也能打开。
 Game screen: health, slow motion, medkits and ammo
 = 游戏界面：生命值、慢动作、医疗包和弹药
-Semi-automatic rifle
-= 半自动步枪
 Advanced rifle
 = 先进步枪
 Penetrator
@@ -62125,9 +61983,6 @@ Platinum relics
 = 白金圣物
 Completion
 = 完成度
-# data/games, indies 5
-
-# src/game_ui/darkest.rs
 
 # src/game_ui/isaac.rs, src/games.rs
 

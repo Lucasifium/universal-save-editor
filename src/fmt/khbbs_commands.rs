@@ -1,7 +1,7 @@
 //! Kingdom Hearts Birth by Sleep Final Mix commands and items: number, name, highest level with
-//! the command points it takes, and who can have it (bit 0 Ventus, bit 1 Aqua, bit 2 Terra). The
-//! names and numbers are facts from kikeprime's KH-Save-Editor; the limits and owners were read off
-//! finished public saves of all three characters. A highest level of 1 means it isn't known.
+//! the command points it takes, and who can have it (bit 0 Ventus, bit 1 Aqua, bit 2 Terra).
+//! The names and numbers are facts from kikeprime's KH-Save-Editor; the limits and owners are
+//! those of finished public saves. A highest level of 1 means it isn't known.
 
 use crate::i18n::tx;
 

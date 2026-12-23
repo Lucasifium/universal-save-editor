@@ -5,7 +5,7 @@
 //! quarter hearts.
 //!
 //! Layout follows the MIT-licensed save editor in RyudoSynbios/game-tools-collection (see
-//! THIRD_PARTY_NOTICES.md); the sums are checked on public saves.
+//! THIRD_PARTY_NOTICES.md).
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

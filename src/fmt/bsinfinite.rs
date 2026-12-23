@@ -5,6 +5,7 @@
 //! Eagles, the current salts and lockpicks sit in one block after a marker. Layout, item
 //! ids and limits from Baistus's bioshock-infinite-profile-manager (MIT).
 
+use super::bytes::{i32_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -17,14 +18,6 @@ const INFUSIONS: [(u64, &str); 3] = [(276, "Health"), (329, "Shield"), (235, "Sa
 pub const INFUSION_MAX: i64 = 10;
 pub const EAGLES_MAX: i64 = 99_999;
 pub const LOCKPICKS_MAX: i64 = 999;
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    u32_at(d, at).map(|v| v as i32)
-}
 
 struct Player {
     /// (item id, offset of its count).

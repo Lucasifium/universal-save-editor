@@ -11,6 +11,7 @@
 //! OpenXcom project (GPL-3.0) and by aaronjacobs-chelt/openxcom-save-editor (MIT); see
 //! THIRD_PARTY_NOTICES.md.
 
+use super::yaml::register;
 use crate::tree::{Backend, Rules, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::{HashMap, HashSet};
@@ -176,26 +177,6 @@ fn restore(view: &Value) -> Result<Value, String> {
         }
     }
     if rest.is_empty() { Ok(data) } else { Err("a soldier is in a base that isn't in the save".into()) }
-}
-
-fn register(v: &Value, ptr: &str, editable: &mut HashMap<String, usize>) {
-    match v {
-        Value::Object(m) => {
-            for (k, c) in m {
-                register(c, &crate::tree::child(ptr, k), editable);
-            }
-        }
-        Value::Array(a) => {
-            for (i, c) in a.iter().enumerate() {
-                register(c, &format!("{ptr}/{i}"), editable);
-            }
-        }
-        Value::Null => {}
-        _ => {
-            let n = editable.len();
-            editable.insert(ptr.to_string(), n);
-        }
-    }
 }
 
 pub fn parse(text: &str) -> Result<TreeDoc, String> {

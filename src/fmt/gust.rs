@@ -1,8 +1,8 @@
-//! Atelier Sophie and Atelier Firis (original Steam PC, `GAMEDATA00`..., no extension).
-//! A 32-byte header (01 33 79 C9 for Sophie, 01 33 A1 3D for Firis), then root blocks that each
+//! Atelier Sophie and Atelier Firis (original Steam PC, `GAMEDATA00`..., no extension). A
+//! 32-byte header (01 33 79 C9 for Sophie, 01 33 A1 3D for Firis), then root blocks that each
 //! start with a little-endian size and a zero-terminated name; inside them, tagged nodes keep
 //! big-endian values. There is no checksum. Layout follows the Universal Koei Tecmo Save Editor
-//! by Sanrenan (MIT) and was checked on public saves of both games.
+//! by Sanrenan (MIT).
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

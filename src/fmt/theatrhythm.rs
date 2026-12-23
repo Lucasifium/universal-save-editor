@@ -1,6 +1,7 @@
 //! Theatrhythm Final Fantasy: Curtain Call (Nintendo 3DS): `savedata.bk`, two save slots without a
 //! sum. Places and names from game-tools-collection (MIT).
 
+use super::bytes::le16;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::sync::{Arc, OnceLock};
@@ -33,10 +34,6 @@ fn rows(what: &str) -> impl Iterator<Item = &'static Row> + '_ {
     .filter(move |r| r.group == what)
 }
 
-fn word(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
 fn character(slot: usize, i: usize) -> usize {
     slot * SLOT + 0xD1C + i * CHARACTER
 }
@@ -52,13 +49,13 @@ fn slots(d: &[u8]) -> Vec<usize> {
         rhythmia <= 999_999
             && (0..CHARACTERS).all(|i| {
                 let at = character(s, i);
-                let abilities = (0..4).map(|n| word(d, at + 0x58 + n * 2));
+                let abilities = (0..4).map(|n| le16(d, at + 0x58 + n * 2));
                 started |= d[at + 4] > 0;
                 d[at + 4] <= 99 && d[at + 5] <= 99 && abilities.into_iter().all(|a| a < 0x200 || a == 0xFFFF)
             })
             && started
     };
-    (0..2).filter(|&s| word(d, s * SLOT + 0x12) != 0 && fits(s)).collect()
+    (0..2).filter(|&s| le16(d, s * SLOT + 0x12) != 0 && fits(s)).collect()
 }
 
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
@@ -70,7 +67,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     for s in slots {
         let base = s * SLOT;
         let slot = format!("Slot {}", s + 1);
-        let name: Vec<u16> = (0..12).map(|i| word(d, base + 0x12 + i * 2)).take_while(|c| *c != 0).collect();
+        let name: Vec<u16> = (0..12).map(|i| le16(d, base + 0x12 + i * 2)).take_while(|c| *c != 0).collect();
         b.info(&["Status", "Profile name", &slot], String::from_utf16_lossy(&name));
         b.ranged(&["Status", "Rhythmia", &slot], base + 0x2C, Kind::U32, 0, 999_999);
 
@@ -160,7 +157,7 @@ mod tests {
         doc.set("/Slot 1 characters/Zack/Unlocked", true.into()).unwrap();
         doc.set("/Slot 2 cards/162 King Behemoth/Premium", 3.into()).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!((word(&out, SLOT + 0x2C), out[0xCA0], out[character(0, 64) + 4], out[character(0, 64)], out[SLOT + 13948]), (5000, 0x87, 50, 3, 0x83));
+        assert_eq!((le16(&out, SLOT + 0x2C), out[0xCA0], out[character(0, 64) + 4], out[character(0, 64)], out[SLOT + 13948]), (5000, 0x87, 50, 3, 0x83));
         assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 6);
         assert!(doc.agrees_with(&parse(&out).unwrap()));
         assert!(doc.set("/Slot 1 characters/Zack/Level", 100.into()).is_err());

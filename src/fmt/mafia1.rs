@@ -5,6 +5,7 @@
 //! The runs are the header, two blocks whose sizes the header gives, and then everyone and
 //! everything in the level: 140 bytes with a name, a model, a kind and a size, then that many bytes.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -45,10 +46,6 @@ const WEAPONS: [(u32, &str, u32); 10] = [
     (14, RIFLE, 100),
     (15, "Grenades", 100),
 ];
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 struct Scrambler {
     key: u32,

@@ -13,6 +13,7 @@
 //! and alfizari's Dark-Souls-Remastered-Save-Editor (offsets here are 0x10 lower: the first
 //! decrypted block isn't part of the data).
 
+use super::bytes::{le32_or_0, put32};
 use super::ds1_data::{Upgrade, ARMOR_INFO, ARMOR_ORDER, CARRY, GOODS_KNOWN, GOODS_ORDER, KEY_GOODS, RING_ORDER, WEAPON_INFO, WEAPON_ORDER};
 use super::ds1_more::{self, attuned, Flask, More, ATTUNED, SPELL_SLOTS};
 use super::ds1_items::{ARMOR, GOODS, RINGS, WEAPONS};
@@ -52,14 +53,6 @@ const STORY: std::ops::RangeInclusive<u32> = 2500..=2510;
 /// Highest level of an infusable weapon by infusion.
 const INFUSION_LEVELS: [u32; 10] = [15, 5, 5, 5, 10, 5, 10, 5, 10, 5];
 pub const INFUSIONS: [&str; 10] = ["Normal", "Crystal", "Lightning", "Raw", "Magic", "Enchanted", "Divine", "Occult", "Fire", "Chaos"];
-
-fn u32_at(d: &[u8], o: usize) -> u32 {
-    d.get(o..o + 4).map_or(0, |b| u32::from_le_bytes(b.try_into().unwrap()))
-}
-
-fn put(d: &mut [u8], o: usize, v: u32) {
-    d[o..o + 4].copy_from_slice(&v.to_le_bytes());
-}
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 enum Kind {
@@ -286,7 +279,7 @@ fn offered_kind(i: usize) -> Option<Kind> {
 }
 
 fn is_used(d: &[u8], off: usize) -> bool {
-    u32_at(d, off + 16) == 1
+    le32_or_0(d, off + 16) == 1
 }
 
 /// The infusion shown for a weapon.
@@ -303,14 +296,14 @@ pub fn build(d: &[u8], ptde: bool, first_leaf: usize, root: &mut Map<String, Val
     if d.len() < HIGHEST + 4 {
         return None;
     }
-    let equipped: Vec<(usize, usize)> = (0..EQUIP_SLOTS).map(|i| (u32_at(d, EQUIPPED - shift + i * 4) as usize, EQUIPPED_IDS - shift + i * 4)).collect();
-    let attuned: Vec<u32> = (0..SPELL_SLOTS).map(|i| u32_at(d, ATTUNED - shift + i * 8)).collect();
+    let equipped: Vec<(usize, usize)> = (0..EQUIP_SLOTS).map(|i| (le32_or_0(d, EQUIPPED - shift + i * 4) as usize, EQUIPPED_IDS - shift + i * 4)).collect();
+    let attuned: Vec<u32> = (0..SPELL_SLOTS).map(|i| le32_or_0(d, ATTUNED - shift + i * 8)).collect();
     let mut rows: Vec<Row> = vec![];
     let mut flasks = vec![];
     let mut sections: Vec<(&str, Map<String, Value>)> = ["Items", "Key items", "Weapons", "Armor", "Rings"].iter().map(|s| (*s, Map::new())).collect();
     for i in 0..COUNT {
         let off = LIST - shift + i * ENTRY;
-        let (cat, id, qty) = (u32_at(d, off), u32_at(d, off + 4), u32_at(d, off + 8));
+        let (cat, id, qty) = (le32_or_0(d, off), le32_or_0(d, off + 4), le32_or_0(d, off + 8));
         let used = is_used(d, off);
         let offered = offered_kind(i);
         let kind = match (used, offered) {
@@ -528,7 +521,7 @@ impl Inventory {
             return Ok(());
         }
         let (mut common, mut key) = (0i64, 0i64);
-        let mut highest = u32_at(out, HIGHEST - self.shift);
+        let mut highest = le32_or_0(out, HIGHEST - self.shift);
         let mut added = vec![];
         for r in touched {
             let row = &self.rows[r];
@@ -549,7 +542,7 @@ impl Inventory {
             let (Some(id), Some(base)) = (full, base) else {
                 if row.id.is_some() {
                     out[o..o + ENTRY].fill(0xFF);
-                    put(out, o + 16, 0);
+                    put32(out, o + 16, 0);
                     *count -= 1;
                 }
                 continue;
@@ -559,10 +552,10 @@ impl Inventory {
                 if row.kind.stacks() {
                     added.push((row.kind, id));
                 }
-                put(out, o, row.kind.bits());
-                put(out, o + 12, (order(row.kind, base) << 12) | row.slot as u32);
-                put(out, o + 16, 1);
-                put(out, o + 24, 0);
+                put32(out, o, row.kind.bits());
+                put32(out, o + 12, (order(row.kind, base) << 12) | row.slot as u32);
+                put32(out, o + 16, 1);
+                put32(out, o + 24, 0);
             }
             if row.id.is_none() {
                 *count += 1;
@@ -570,12 +563,12 @@ impl Inventory {
             }
             let reinfused = row.kind == Kind::Weapon && row.id.is_some_and(|w| split(w).1 != infusion);
             if !same_item || reinfused {
-                put(out, o + 20, durability(row.kind, base, infusion));
+                put32(out, o + 20, durability(row.kind, base, infusion));
             }
-            put(out, o + 4, id);
-            put(out, o + 8, if row.kind.stacks() || row.kind == Kind::Weapon { qty.max(1) } else { 1 });
+            put32(out, o + 4, id);
+            put32(out, o + 8, if row.kind.stacks() || row.kind == Kind::Weapon { qty.max(1) } else { 1 });
             for &at in &row.equipped_ids {
-                put(out, at, id);
+                put32(out, at, id);
             }
             if row.kind == Kind::Weapon && self.shift == 0 && !infusions(base).is_empty() {
                 // An infused weapon counts from the level its path starts at.
@@ -587,17 +580,17 @@ impl Inventory {
             }
         }
         for (kind, id) in added {
-            if self.rows.iter().filter(|r| r.kind == kind && is_used(out, r.off) && u32_at(out, r.off + 4) == id).count() > 1 {
+            if self.rows.iter().filter(|r| r.kind == kind && is_used(out, r.off) && le32_or_0(out, r.off + 4) == id).count() > 1 {
                 return Err(is_there(&names(kind).name(id, kind.word())));
             }
         }
         for (at, d) in [(COMMON_COUNT - self.shift, common), (KEY_COUNT - self.shift, key)] {
             if d != 0 {
-                let n = (u32_at(out, at) as i64 + d).max(0) as u32;
-                put(out, at, n);
+                let n = (le32_or_0(out, at) as i64 + d).max(0) as u32;
+                put32(out, at, n);
             }
         }
-        put(out, HIGHEST - self.shift, highest);
+        put32(out, HIGHEST - self.shift, highest);
         Ok(())
     }
 }
@@ -611,36 +604,36 @@ pub mod tests {
         for i in 0..COUNT {
             let o = LIST + i * ENTRY;
             d[o..o + ENTRY].fill(0xFF);
-            put(d, o + 16, 0);
+            put32(d, o + 16, 0);
         }
     }
 
     /// Puts an item in the list: `cat` is the kind's top four bits.
     pub fn add(d: &mut [u8], slot: usize, cat: u32, id: u32, qty: u32) {
         let o = LIST + slot * ENTRY;
-        put(d, o, cat << 28);
-        put(d, o + 4, id);
-        put(d, o + 8, qty);
-        put(d, o + 12, (7 << 12) | slot as u32);
-        put(d, o + 16, 1);
-        put(d, o + 20, 200);
-        put(d, o + 24, 0);
+        put32(d, o, cat << 28);
+        put32(d, o + 4, id);
+        put32(d, o + 8, qty);
+        put32(d, o + 12, (7 << 12) | slot as u32);
+        put32(d, o + 16, 1);
+        put32(d, o + 20, 200);
+        put32(d, o + 24, 0);
         let at = if slot < KEY_SLOTS { KEY_COUNT } else { COMMON_COUNT };
-        let n = u32_at(d, at) + 1;
-        put(d, at, n);
-        let h = u32_at(d, HIGHEST).max(slot as u32);
-        put(d, HIGHEST, h);
+        let n = le32_or_0(d, at) + 1;
+        put32(d, at, n);
+        let h = le32_or_0(d, HIGHEST).max(slot as u32);
+        put32(d, HIGHEST, h);
     }
 
     /// Equips the item at `slot` in the first right-hand slot.
     pub fn equip(d: &mut [u8], slot: usize) {
-        let id = u32_at(d, LIST + slot * ENTRY + 4);
-        put(d, EQUIPPED + 4, slot as u32);
-        put(d, EQUIPPED_IDS + 4, id);
+        let id = le32_or_0(d, LIST + slot * ENTRY + 4);
+        put32(d, EQUIPPED + 4, slot as u32);
+        put32(d, EQUIPPED_IDS + 4, id);
     }
 
     /// (common count, key count, highest position in use).
     pub fn counts(d: &[u8]) -> (u32, u32, u32) {
-        (u32_at(d, COMMON_COUNT), u32_at(d, KEY_COUNT), u32_at(d, HIGHEST))
+        (le32_or_0(d, COMMON_COUNT), le32_or_0(d, KEY_COUNT), le32_or_0(d, HIGHEST))
     }
 }

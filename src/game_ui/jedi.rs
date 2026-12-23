@@ -1,7 +1,6 @@
 //! Star Wars Jedi: Fallen Order and Survivor: abilities, skills, perks and cosmetics.
 
-use super::{panel, quick_action, tabs, GameCtx};
-use crate::json_view::pointer_escape;
+use super::{join, panel, quick_action, tabs, GameCtx};
 use crate::i18n::{tr, tr_any, trf, tx};
 use crate::widgets::ListBox as _;
 use eframe::egui::{self, Ui};
@@ -27,10 +26,6 @@ static KINDS: [&str; 17] = [
     tx("Mantis paints"),
     tx("Paints and materials"),
 ];
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
 
 pub(super) fn show(ui: &mut Ui, cx: &mut GameCtx) {
     list(ui, cx, "/Skills", "Skills", tr("Unlock every skill"));

@@ -146,12 +146,6 @@ fn levels(id: &str) -> Option<(usize, [&'static str; 5])> {
     (out.iter().all(|i| !i.is_empty()) && out[level] == id).then_some((level, out))
 }
 
-/// Dye colours in the order the game numbers them.
-const DYES: [&str; 16] = [
-    tx("Default colour"), tx("Blue"), tx("Red"), tx("Yellow"), tx("White"), tx("Black"), tx("Purple"), tx("Green"), tx("Light blue"), tx("Navy"), tx("Orange"), tx("Pink"),
-    tx("Crimson"), tx("Light yellow"), tx("Brown"), tx("Grey"),
-];
-
 fn armour(b: &mut Builder, d: &[u8], be: bool, row: usize, id: &str, name_at: usize, dye: usize) {
     let row = format!("{row:03}");
     let name = label(id).unwrap_or(id);
@@ -161,7 +155,7 @@ fn armour(b: &mut Builder, d: &[u8], be: bool, row: usize, id: &str, name_at: us
     }
     // Pieces that can't be dyed hold -1.
     if u32_at(d, dye, be).is_some_and(|c| c < 16) {
-        let options: Vec<(String, u64)> = DYES.iter().enumerate().map(|(i, n)| (n.to_string(), i as u64)).collect();
+        let options: Vec<(String, u64)> = super::totk::DYES.iter().enumerate().map(|(i, (n, _))| (n.to_string(), i as u64)).collect();
         b.pick(&["Armour", &row, "Dye colour"], dye, Kind::U32, &options);
     }
 }

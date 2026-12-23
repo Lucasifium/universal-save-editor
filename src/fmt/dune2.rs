@@ -1,6 +1,7 @@
 //! Dune II saves (`_SAVE000.DAT`): an IFF file with big-endian sizes and little-endian content.
 //! INFO holds the state of the game and PLYR one record of 66 bytes for each house.
 
+use super::bytes::le16;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -32,15 +33,11 @@ fn part(d: &[u8], name: &[u8; 4]) -> Option<(usize, usize)> {
     None
 }
 
-fn u16_at(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
 /// Where INFO starts, and the record of the house the player leads.
 fn places(d: &[u8]) -> Option<(usize, usize)> {
     let (info, _) = part(d, b"INFO").filter(|p| p.1 > KEPT + 2)?;
     let (first, size) = part(d, b"PLYR").filter(|p| p.1 % HOUSE == 0)?;
-    let at = (first..first + size).step_by(HOUSE).find(|at| u16_at(d, at + FLAGS) & PLAYER != 0)?;
+    let at = (first..first + size).step_by(HOUSE).find(|at| le16(d, at + FLAGS) & PLAYER != 0)?;
     Some((info, at))
 }
 
@@ -49,8 +46,8 @@ fn places(d: &[u8]) -> Option<(usize, usize)> {
 fn put(outer: &[u8], new: &[u8]) -> Vec<u8> {
     let mut d = new.to_vec();
     if let (true, Some((info, at))) = (new != outer, places(new)) {
-        let credits = u16_at(new, at + CREDITS);
-        if credits > u16_at(new, at + STORAGE).max(u16_at(new, info + KEPT)) {
+        let credits = le16(new, at + CREDITS);
+        if credits > le16(new, at + STORAGE).max(le16(new, info + KEPT)) {
             d[info + KEPT..][..2].copy_from_slice(&credits.to_le_bytes());
         }
     }
@@ -64,10 +61,10 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let refused = "This Dune II save is laid out in a way this editor does not know.";
     let (_, at) = places(d).ok_or(refused)?;
-    let name = HOUSES.get(usize::from(u16_at(d, at))).ok_or(refused)?;
+    let name = HOUSES.get(usize::from(le16(d, at))).ok_or(refused)?;
     let mut b = Builder::new(d);
     b.info(&["Player", "House"], *name);
-    let now = i64::from(u16_at(d, at + CREDITS));
+    let now = i64::from(le16(d, at + CREDITS));
     b.ranged(&["Player", "Credits"], at + CREDITS, Kind::U16, 0, MOST.max(now));
     b.inside(d, put);
     Ok(b.finish(KIND, Checksum::None))
@@ -111,7 +108,7 @@ mod tests {
         doc.set("/Player/Credits", 30000.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         let (info, _) = places(&out).unwrap();
-        assert_eq!(u16_at(&out, info + KEPT), 30000);
+        assert_eq!(le16(&out, info + KEPT), 30000);
         assert_eq!(parse(&out).unwrap().view["Player"]["Credits"], 30000);
     }
 

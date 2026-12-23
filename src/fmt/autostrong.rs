@@ -174,14 +174,14 @@ pub fn encrypt(plain: &[u8], game: usize) -> Result<Vec<u8>, String> {
     Ok(out)
 }
 
-/// Does the checksum at the end match? (Saves whose checksum is wrong are refused by the game.)
-pub fn checksum_ok(d: &[u8]) -> bool {
-    d.len() >= DATA + 4 && super::ree::murmur3(&d[..d.len() - 4], 0xFFFF_FFFF).to_le_bytes() == d[d.len() - 4..]
-}
-
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    /// Does the checksum at the end match? (Saves whose checksum is wrong are refused by the game.)
+    fn checksum_ok(d: &[u8]) -> bool {
+        d.len() >= DATA + 4 && crate::fmt::ree::murmur3(&d[..d.len() - 4], 0xFFFF_FFFF).to_le_bytes() == d[d.len() - 4..]
+    }
 
     /// "DSSSDSSS" as each game stores it at 0x10 (the same in every save of that game).
     const MARKS: [[u8; 8]; 5] = [

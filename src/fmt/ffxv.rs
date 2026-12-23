@@ -11,8 +11,8 @@
 //! with runs of `bool`s sharing bytes as bits. Values are found by structure id and edited in
 //! place, so nothing moves.
 //!
-//! Facts from Surihix/FFXVSaveCrypt (encryption, facts only) and the gameplay0.save template
-//! in Kizari/FFXVTemplates (MIT); checked on sample saves.
+//! Facts from Surihix/FFXVSaveCrypt (encryption, facts only) and the gameplay0.save template in
+//! Kizari/FFXVTemplates (MIT).
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

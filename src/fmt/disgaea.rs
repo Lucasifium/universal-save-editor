@@ -3,10 +3,11 @@
 //! `YKCMP_V1`, and the game's own byte compression (literal runs and back references). The
 //! unpacked data is 297,080 bytes; the characters are 0x6B8 bytes each from 0xBB8.
 //!
-//! Layouts follow the Disgaea PC save tools by Xkeeper0 (MIT) and the stats were checked against
-//! the screenshots stored with its sample saves. An edited save is packed again with the same
-//! codes (its bytes differ from the game's own packing but unpack to the same data).
+//! Layouts follow the Disgaea PC save tools by Xkeeper0 (MIT). An edited save is packed again
+//! with the same codes (its bytes differ from the game's own packing but unpack to the same
+//! data).
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::ykcmp::{pack, unpack};
 use crate::tree::TreeDoc;
@@ -31,10 +32,6 @@ fn decrypt(raw: &[u8]) -> Option<Vec<u8>> {
     Some(d)
 }
 
-fn le32(d: &[u8], at: usize) -> Option<usize> {
-    d.get(at..at + 4).map(|b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]) as usize)
-}
-
 struct Opened {
     unpacked: Vec<u8>,
 }
@@ -44,12 +41,12 @@ fn open(raw: &[u8]) -> Option<Opened> {
         return None;
     }
     let d = decrypt(raw)?;
-    if &d[0x30..0x38] != b"YKCMP_V1" || le32(&d, 0x40)? != UNPACKED {
+    if &d[0x30..0x38] != b"YKCMP_V1" || size_at(&d, 0x40)? != UNPACKED {
         return None;
     }
-    let length = le32(&d, 0x2C)?;
+    let length = size_at(&d, 0x2C)?;
     let end = 0x30 + length;
-    if length < 0x14 || end > d.len() || (end + 3) & !3 != d.len() || le32(&d, 0x3C)? != length {
+    if length < 0x14 || end > d.len() || (end + 3) & !3 != d.len() || size_at(&d, 0x3C)? != length {
         return None;
     }
     let unpacked = unpack(&d[DATA..end], UNPACKED)?;

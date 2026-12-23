@@ -11,6 +11,7 @@
 //! follows from the place's number, so an item is added by filling in a free place, as the
 //! game does.
 
+use super::bytes::{u16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use super::ninokuni2_names::GROUPS;
 use crate::tree::TreeDoc;
@@ -22,17 +23,7 @@ pub const KIND: &str = "Ni no Kuni II save";
 const MOST: i64 = 999;
 
 fn crc(name: &str) -> u32 {
-    let mut c = flate2::Crc::new();
-    c.update(name.as_bytes());
-    c.sum()
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
-fn u16_at(d: &[u8], at: usize) -> Option<u16> {
-    Some(u16::from_le_bytes(d.get(at..at + 2)?.try_into().ok()?))
+    super::crc32(name.as_bytes())
 }
 
 /// One field: a value at `at`, or the structures inside it.

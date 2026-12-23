@@ -14,11 +14,7 @@ const POWER: &[u8] = b"_Purchased\0";
 const FIRST: &[u8] = b"\0\0\0\x1cAres_Armor_Damage_Purchased\0\x03";
 
 fn crc(d: &[u8]) -> u32 {
-    let head = [0; 4];
-    let bytes = head.iter().chain(d.get(4..).unwrap_or_default());
-    !bytes.fold(u32::MAX, |crc, b| {
-        (0..8).fold(crc ^ u32::from(*b) << 24, |c, _| if c >> 31 == 1 { c << 1 ^ 0x04C1_1DB7 } else { c << 1 })
-    })
+    !super::crc32_msb(super::crc32_msb(!0, &[0; 4]), d.get(4..).unwrap_or_default())
 }
 
 pub fn looks(d: &[u8]) -> bool {

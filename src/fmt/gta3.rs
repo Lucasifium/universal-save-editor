@@ -1,11 +1,11 @@
 //! Grand Theft Auto III and Vice City (PC): `GTA3sf1.b` … and `GTAVCsf1.b` …, 22 and 24 blocks, each `[u32 size][data]`,
 //! with the sum of every byte but the last four stored there as a u32 (little-endian).
 //!
-//! From public notes on the save format (facts): block 16 is the player info (money at 8
-//! bytes into the block, on-screen money at 23, packages collected and total at 27 and 31) and
-//! block 17 the statistics. The player's ped sits in block 1: health and armor as floats at 122 and
-//! 126 bytes in (counted from the block's inner size field), then one 24-byte record per weapon slot (type, state, rounds in the clip, total rounds,
-//! timer, padding). The offsets were checked against public saves of both games.
+//! From public notes on the save format (facts): block 16 is the player info (money at 8 bytes
+//! into the block, on-screen money at 23, packages collected and total at 27 and 31) and block
+//! 17 the statistics. The player's ped sits in block 1: health and armor as floats at 122 and
+//! 126 bytes in (counted from the block's inner size field), then one 24-byte record per weapon
+//! slot (type, state, rounds in the clip, total rounds, timer, padding).
 //!
 //! The PlayStation 2 saves have the same frame and sum around a few larger blocks, each holding
 //! several of the PC's (padded, and followed by leftovers of memory). Player info and statistics

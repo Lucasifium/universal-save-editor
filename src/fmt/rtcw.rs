@@ -3,6 +3,7 @@
 //! a count followed by that many bytes, or a count with its top bit set for as many zeros. The
 //! health stands in the player's record and in the first entity.
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::ops::Range;
@@ -52,14 +53,10 @@ const WEAPONS: [(u32, &str); 15] = [
     (10, "Tesla gun"),
 ];
 
-fn le(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
-
 /// A packed record at `at`, its length first.
 fn record(d: &[u8], at: usize, size: usize) -> Option<(Range<usize>, Vec<u8>)> {
     let start = at + 4;
-    let raw = d.get(start..start.checked_add(le(d, at)?)?)?;
+    let raw = d.get(start..start.checked_add(size_at(d, at)?)?)?;
     let (mut out, mut i) = (Vec::with_capacity(size), 0);
     while let Some(&n) = raw.get(i) {
         let count = usize::from(n & 0x7f);
@@ -101,20 +98,20 @@ struct Save {
 }
 
 fn open(d: &[u8]) -> Option<Save> {
-    if le(d, 0)? != VERSION {
+    if size_at(d, 0)? != VERSION {
         return None;
     }
     // The map, the times and the episode come first; after the lines the date and the music.
-    let about = le(d, 80).filter(|n| *n < 1024)?;
+    let about = size_at(d, 80).filter(|n| *n < 1024)?;
     let fog_at = 84 + about + 36 + 64;
     // With no fog to save the text is `none`, though its length is zero.
-    let fog = match le(d, fog_at)? {
+    let fog = match size_at(d, fog_at)? {
         0 => 4,
         n if n < 1024 => n,
         _ => return None,
     };
     let at = fog_at + 4 + fog + 4;
-    if le(d, at)? != ENTITY || le(d, at + 4)? != 0 {
+    if size_at(d, at)? != ENTITY || size_at(d, at + 4)? != 0 {
         return None;
     }
     let entity = record(d, at + 8, ENTITY)?;
@@ -125,12 +122,12 @@ fn open(d: &[u8]) -> Option<Save> {
     let from = entity.0.end;
     let mut found = memchr::memmem::find_iter(&d[from..], &mark).filter_map(|i| record(d, from + i + mark.len(), CLIENT));
     let client = found.next().filter(|_| found.next().is_none())?;
-    let whole = le(&client.1, HEALTH)? as i32;
+    let whole = size_at(&client.1, HEALTH)? as i32;
     let sound = (1..=200).contains(&whole)
-        && le(&entity.1, ENTITY_HEALTH)? as i32 == whole
-        && le(&client.1, ARMOR)? <= 200
-        && ROUNDS.iter().all(|(i, _, most)| le(&client.1, AMMO + 4 * i).is_some_and(|n| n as i64 <= *most))
-        && IN_HAND.iter().all(|(i, _, most)| le(&client.1, LOADED + 4 * i).is_some_and(|n| n as i64 <= *most));
+        && size_at(&entity.1, ENTITY_HEALTH)? as i32 == whole
+        && size_at(&client.1, ARMOR)? <= 200
+        && ROUNDS.iter().all(|(i, _, most)| size_at(&client.1, AMMO + 4 * i).is_some_and(|n| n as i64 <= *most))
+        && IN_HAND.iter().all(|(i, _, most)| size_at(&client.1, LOADED + 4 * i).is_some_and(|n| n as i64 <= *most));
     sound.then_some(Save { about: 84..84 + about, entity, client })
 }
 
@@ -157,7 +154,7 @@ fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let save = open(d).ok_or("The player was not found in this Return to Castle Wolfenstein save.")?;
     let inner = &save.client.1;
-    let now = |at: usize| le(inner, at).unwrap_or_default() as i64;
+    let now = |at: usize| size_at(inner, at).unwrap_or_default() as i64;
     let mut b = Builder::new(inner);
     b.inside(d, put);
     let map = d[4..68].split(|c| *c == 0).next().unwrap_or_default();
@@ -225,7 +222,7 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert!(out.ends_with(b"the rest"));
         assert_eq!(parse(&out).unwrap().view, doc.view);
-        assert_eq!(le(&open(&out).unwrap().entity.1, ENTITY_HEALTH), Some(100));
+        assert_eq!(size_at(&open(&out).unwrap().entity.1, ENTITY_HEALTH), Some(100));
         assert!(!looks(&sample(0)) && !looks(&d[..d.len() - 40]));
     }
 

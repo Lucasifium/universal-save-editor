@@ -1,7 +1,7 @@
 //! Persona 5 Royal data as the PS4 version writes it: the same blocks in the same order as on
 //! PC, with big-endian numbers, 8-byte block headers and no padding. Block layout and field
-//! sizes from P3R Save Lab (MIT), checked against public saves. The data is laid out like a
-//! PC save for the screen, and only what the screen knows is put back.
+//! sizes from P3R Save Lab (MIT). The data is laid out like a PC save for the screen, and only
+//! what the screen knows is put back.
 
 use super::p5r::{self, DATA_LEN};
 

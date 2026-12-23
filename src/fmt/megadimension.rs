@@ -3,6 +3,7 @@
 //! characters who have joined, in the order they did, with their level. A second table has a place
 //! for every character number, with the experience and the HP and SP they have left.
 
+use super::bytes::size16_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -29,21 +30,17 @@ const PLACES: usize = 24;
 const NAMES: [&str; 12] =
     ["Neptune", "Noire", "Blanc", "Vert", "Nepgear", "Uni", "Rom", "Ram", "IF", "Compa", "Uzume", "Older Neptune"];
 
-fn u16_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u16::from_le_bytes(d.get(at..at + 2)?.try_into().ok()?).into())
-}
-
 /// The character numbers in the order they joined, and where each record is.
 fn joined(d: &[u8], l: &Layout) -> Option<Vec<(usize, usize)>> {
     let mut out: Vec<(usize, usize)> = vec![];
     for i in 0..PLACES {
         let at = l.joined.0 + i * l.joined.1;
-        let id = u16_at(d, at + 4)?;
+        let id = size16_at(d, at + 4)?;
         if id == 0 {
             break;
         }
-        let level = u16_at(d, at + l.level)?;
-        if id > PLACES || u16_at(d, at + l.level - 2)? != id || !(1..=999).contains(&level) || out.iter().any(|o| o.0 == id) {
+        let level = size16_at(d, at + l.level)?;
+        if id > PLACES || size16_at(d, at + l.level - 2)? != id || !(1..=999).contains(&level) || out.iter().any(|o| o.0 == id) {
             return None;
         }
         out.push((id, at));
@@ -107,7 +104,7 @@ mod tests {
             doc.set("/Characters/Nepgear/HP", 1500.into()).unwrap();
             assert!(doc.set("/Characters/Nepgear/Level", (l.top_level + 1).into()).is_err());
             let out = doc.to_bytes().unwrap();
-            assert_eq!(u16_at(&out, l.stats.0 + 4 * l.stats.1), Some(1500));
+            assert_eq!(size16_at(&out, l.stats.0 + 4 * l.stats.1), Some(1500));
             assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 2);
         }
     }

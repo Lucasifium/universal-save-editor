@@ -103,7 +103,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     root.insert("PC boxes".into(), Value::Object(boxes));
     b.pokedex(&mut root, d, Dex { off: DEX, edition: Edition::DiamondPearlRemakes, language: d[LANGUAGE], later: [None; 2] });
 
-    Ok(b.finish(g, d.to_vec(), root, kind, Finish::Custom(finish, vec![]), EXPORTED))
+    Ok(b.finish(g, d.to_vec(), root, kind, Finish(finish, vec![]), EXPORTED))
 }
 
 #[cfg(test)]

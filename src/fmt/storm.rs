@@ -5,12 +5,14 @@
 //! zlib. The picture for the load menu follows and is kept as it is.
 
 use crate::tree::{Backend, TreeDoc};
-use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};
+use flate2::read::ZlibDecoder;
 use serde_json::{json, Map, Value};
 use std::collections::HashMap;
-use std::io::{Read, Write};
+use std::io::Read;
 use std::ops::Range;
 use std::sync::Arc;
+use super::bytes::size_at;
+use super::zlib::zlib;
 
 pub const PIRATES: &str = "Pirates of the Caribbean save";
 pub const TALES: &str = "Age of Pirates: Caribbean Tales save";
@@ -31,16 +33,12 @@ const DEEPEST: usize = 64;
 /// The games have some thousand names.
 const MOST_NAMES: usize = 1 << 17;
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    super::spans::u32_at(d, at).map(|n| n as usize)
-}
-
 fn packed(d: &[u8]) -> bool {
-    (d.starts_with(b"ver ") || d.starts_with(b"ADDON ver ")) && u32_at(d, 44).and_then(|n| n.checked_add(HEAD)).is_some_and(|end| u32_at(d, 32) == Some(end) && end <= d.len())
+    (d.starts_with(b"ver ") || d.starts_with(b"ADDON ver ")) && size_at(d, 44).and_then(|n| n.checked_add(HEAD)).is_some_and(|end| size_at(d, 32) == Some(end) && end <= d.len())
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    let plain = d.get(8..).is_some_and(|x| x.starts_with(PROGRAM)) && u32_at(d, 0).zip(u32_at(d, 4)).and_then(|(a, b)| a.checked_add(b)) == Some(d.len());
+    let plain = d.get(8..).is_some_and(|x| x.starts_with(PROGRAM)) && size_at(d, 0).zip(size_at(d, 4)).and_then(|(a, b)| a.checked_add(b)) == Some(d.len());
     plain || packed(d)
 }
 
@@ -133,12 +131,12 @@ fn player(d: &[u8], thing: usize) -> Option<Node> {
     let (mut people, mut main) = (vec![], None);
     for _ in 0..number(d, &mut at)? {
         let name = text(d, &mut at)?;
-        let (kind, count) = (u32_at(d, at)?, u32_at(d, at + 4)?);
+        let (kind, count) = (size_at(d, at)?, size_at(d, at + 4)?);
         at += 8;
         // Whole numbers and fractions.
         if matches!(kind, 6 | 7) {
             if count > 0 && &d[name] == b"nMainCharacterIndex" && kind == 6 {
-                main = u32_at(d, at);
+                main = size_at(d, at);
             }
             at = count.checked_mul(4).and_then(|n| at.checked_add(n)).filter(|end| *end <= d.len())?;
             continue;
@@ -332,14 +330,12 @@ impl Backend for Storm {
         }
         let too_big = |_| "The save is too big";
         if !packed(&self.file) {
-            let picture = u32_at(&self.file, 0).ok_or("the save is cut off")?;
+            let picture = size_at(&self.file, 0).ok_or("the save is cut off")?;
             let at = u32::try_from(8 + vars.len()).map_err(too_big)?;
             return Ok([&at.to_le_bytes(), &self.file[4..8], &vars, &self.file[picture..]].concat());
         }
-        let picture = u32_at(&self.file, 32).ok_or("the save is cut off")?;
-        let mut z = ZlibEncoder::new(Vec::new(), Compression::best());
-        z.write_all(&vars).map_err(|e| e.to_string())?;
-        let small = z.finish().map_err(|e| e.to_string())?;
+        let picture = size_at(&self.file, 32).ok_or("the save is cut off")?;
+        let small = zlib(&vars, 9);
         let at = u32::try_from(HEAD + small.len()).map_err(too_big)?;
         let sizes = [u32::try_from(vars.len()).map_err(too_big)?.to_le_bytes(), (at - HEAD as u32).to_le_bytes()].concat();
         Ok([&self.file[..32], &at.to_le_bytes(), &self.file[36..40], &sizes, &small, &self.file[picture..]].concat())
@@ -399,11 +395,11 @@ impl Shown {
 
 fn unpack(d: &[u8]) -> Option<Vec<u8>> {
     if !packed(d) {
-        return Some(d.get(8..u32_at(d, 0)?)?.to_vec());
+        return Some(d.get(8..size_at(d, 0)?)?.to_vec());
     }
     let mut vars = vec![];
-    ZlibDecoder::new(&d[HEAD..u32_at(d, 32)?]).take(MOST).read_to_end(&mut vars).ok()?;
-    (Some(vars.len()) == u32_at(d, 40)).then_some(vars)
+    ZlibDecoder::new(&d[HEAD..size_at(d, 32)?]).take(MOST).read_to_end(&mut vars).ok()?;
+    (Some(vars.len()) == size_at(d, 40)).then_some(vars)
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -545,9 +541,7 @@ mod tests {
         let vars = vars(THING);
         let plain = [&(8 + vars.len() as u32).to_le_bytes()[..], &7u32.to_le_bytes(), &vars, b"picture"].concat();
         check(&plain, PIRATES);
-        let mut z = ZlibEncoder::new(Vec::new(), Compression::best());
-        z.write_all(&vars).unwrap();
-        let small = z.finish().unwrap();
+        let small = zlib(&vars, 9);
         let head = [&b"ver 1.0.7\0"[..], &[0xCC; 22]].concat();
         let sizes = [48 + small.len() as u32, 65590, vars.len() as u32, small.len() as u32].map(u32::to_le_bytes).concat();
         check(&[&head, &sizes, &small, &b"picture"[..]].concat(), TALES);
@@ -556,9 +550,7 @@ mod tests {
     #[test]
     fn caribbean_legend_has_shorter_numbers_of_things() {
         let vars = vars(THING_LATER);
-        let mut z = ZlibEncoder::new(Vec::new(), Compression::best());
-        z.write_all(&vars).unwrap();
-        let small = z.finish().unwrap();
+        let small = zlib(&vars, 9);
         let head = [&b"ver 1.7.3\0"[..], &[0xCC; 22]].concat();
         let sizes = [48 + small.len() as u32, 65590, vars.len() as u32, small.len() as u32].map(u32::to_le_bytes).concat();
         let d = [&head, &sizes, &small, &b"picture"[..]].concat();

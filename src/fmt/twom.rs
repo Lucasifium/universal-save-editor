@@ -19,6 +19,7 @@ use std::collections::HashMap;
 use std::io::{Read, Write};
 use std::ops::Range;
 use std::sync::Arc;
+use super::bytes::{f32_at, u32_at};
 
 pub const KIND: &str = "This War of Mine save";
 /// Where the size of the first part (the shelter and the places) is kept.
@@ -37,7 +38,7 @@ const ITEMS: &[&str] = &[
 const STATES: &[(&str, &str)] = &[("Hunger", "Hungry"), ("Illness", "Sick"), ("Wounds", "Wounded"), ("Tiredness", "Tired")];
 
 fn crc(d: &[u8]) -> u32 {
-    d.iter().fold(0, |c, b| (0..8).fold(c ^ (u32::from(*b) << 24), |c, _| (c << 1) ^ (0x04C1_1DB7 & (c >> 31).wrapping_neg())))
+    super::crc32_msb(0, d)
 }
 
 /// The bytes in front of the unpacked size, and the unpacked data.
@@ -62,14 +63,6 @@ pub fn pack(head: &[u8; 12], d: &[u8]) -> Result<Vec<u8>, String> {
     let sum = crc(&out[12..]);
     out.extend(sum.to_le_bytes());
     Ok(out)
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
-
-fn f32_at(d: &[u8], at: usize) -> Option<f32> {
-    u32_at(d, at).map(f32::from_bits)
 }
 
 fn find(d: &[u8], what: &[u8], from: usize) -> Option<usize> {

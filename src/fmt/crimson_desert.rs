@@ -9,6 +9,7 @@
 //! A bag keeps one record per stacking item, however many there are, and shows it over as many
 //! slots as the item's stack size asks for. So the most one can hold depends on the free slots.
 
+use super::bytes::{size16_at, size_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::{esc, insert_unique, Rules, TreeDoc};
@@ -68,14 +69,6 @@ fn chacha(d: &mut [u8], key: &[u8; 32], start: &[u8; 16]) {
     }
 }
 
-fn u16_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u16::from_le_bytes(d.get(at..at + 2)?.try_into().ok()?).into())
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
-}
-
 fn sign(packed: &[u8]) -> Hmac<Sha256> {
     let mut mac = Hmac::<Sha256>::new_from_slice(&key()).expect("any key length works");
     mac.update(packed);
@@ -87,7 +80,7 @@ fn open(d: &[u8]) -> Option<Vec<u8>> {
     if !d.starts_with(b"SAVE\x02\0") || d.len() < HEADER {
         return None;
     }
-    let (size, packed) = (u32_at(d, 0x12)?, u32_at(d, 0x16)?);
+    let (size, packed) = (size_at(d, 0x12)?, size_at(d, 0x16)?);
     if size > MOST {
         return None;
     }
@@ -106,7 +99,7 @@ fn put(outer: &[u8], body: &[u8]) -> Vec<u8> {
     let start: [u8; 16] = outer[NONCE..NONCE + 16].try_into().unwrap();
     chacha(&mut p, &key(), &start);
     out.extend(p);
-    let was = u32_at(outer, 0x16).unwrap_or(0);
+    let was = size_at(outer, 0x16).unwrap_or(0);
     out.extend(outer.get(HEADER + was..).unwrap_or(&[]));
     out
 }
@@ -141,38 +134,38 @@ struct Body<'a> {
 impl<'a> Body<'a> {
     fn read(d: &'a [u8]) -> Option<Body<'a>> {
         fn text(d: &[u8], at: &mut usize) -> Option<String> {
-            let n = u32_at(d, *at).filter(|n| *n <= 256)?;
+            let n = size_at(d, *at).filter(|n| *n <= 256)?;
             let s = d.get(*at + 4..(*at + 4).checked_add(n)?)?;
             *at += 4 + n;
             String::from_utf8(s.to_vec()).ok()
         }
         let mut at = 20;
-        let count = u16_at(d, 18)?;
+        let count = size16_at(d, 18)?;
         let mut types = vec![];
         for _ in 0..count {
             let name = text(d, &mut at)?;
-            let n = u16_at(d, at).filter(|n| *n <= 1024)?;
+            let n = size16_at(d, at).filter(|n| *n <= 1024)?;
             at += 2;
             let mut fields = vec![];
             for _ in 0..n {
                 let name = text(d, &mut at)?;
                 text(d, &mut at)?;
-                fields.push(Field { name, kind: u16_at(d, at)?, size: u16_at(d, at + 2)? });
+                fields.push(Field { name, kind: size16_at(d, at)?, size: size16_at(d, at + 2)? });
                 at += 8;
             }
             types.push(Type { name, fields });
         }
-        let blocks = u32_at(d, at + 4)?;
-        if u32_at(d, at)? != 0 || u32_at(d, at + 8)? != d.len() || blocks > d.len() / 20 {
+        let blocks = size_at(d, at + 4)?;
+        if size_at(d, at)? != 0 || size_at(d, at + 8)? != d.len() || blocks > d.len() / 20 {
             return None;
         }
-        let blocks = (0..blocks).map(|i| at + 12 + 20 * i).map(|at| Some((u32_at(d, at)?, u32_at(d, at + 12)?))).collect::<Option<_>>()?;
+        let blocks = (0..blocks).map(|i| at + 12 + 20 * i).map(|at| Some((size_at(d, at)?, size_at(d, at + 12)?))).collect::<Option<_>>()?;
         Some(Body { d, types, blocks })
     }
 
     fn block(&self, name: &str) -> Option<Record> {
         let &(kind, at) = self.blocks.iter().find(|(t, _)| self.types.get(*t).is_some_and(|t| t.name == name))?;
-        let mask = u16_at(self.d, at)?;
+        let mask = size16_at(self.d, at)?;
         self.fields(kind, at + 2, at + 2 + mask + 4, 0).map(|r| r.0)
     }
 
@@ -180,7 +173,7 @@ impl<'a> Body<'a> {
     /// array or list still takes one byte.
     fn fields(&self, kind: usize, mask: usize, mut at: usize, depth: usize) -> Option<(Record, usize)> {
         let mut out = Record::new();
-        let bits = 8 * u16_at(self.d, mask.checked_sub(2)?)?;
+        let bits = 8 * size16_at(self.d, mask.checked_sub(2)?)?;
         if self.types.get(kind)?.fields.len() > bits {
             return None;
         }
@@ -201,7 +194,7 @@ impl<'a> Body<'a> {
                 }
                 1 | 3 => {
                     let head = if f.kind == 1 { 0 } else { 1 };
-                    let n = u32_at(self.d, at + head)?.checked_mul(f.size)?;
+                    let n = size_at(self.d, at + head)?.checked_mul(f.size)?;
                     at = at.checked_add(head + 4 + n)?;
                     continue;
                 }
@@ -211,7 +204,7 @@ impl<'a> Body<'a> {
                     Node::One(r)
                 }
                 6 | 7 => {
-                    let n = u32_at(self.d, at + 1)?;
+                    let n = size_at(self.d, at + 1)?;
                     at += 18;
                     let mut l = vec![];
                     for _ in 0..n {
@@ -232,15 +225,15 @@ impl<'a> Body<'a> {
     }
 
     fn record(&self, at: usize, depth: usize) -> Option<(Record, usize)> {
-        let mask = u16_at(self.d, at)?;
+        let mask = size16_at(self.d, at)?;
         let head = at + 2 + mask;
         let start = head + 15;
         // The record keeps its own address and, at the end, its length.
-        if depth > 32 || u32_at(self.d, start - 4)? != start {
+        if depth > 32 || size_at(self.d, start - 4)? != start {
             return None;
         }
-        let (r, end) = self.fields(u16_at(self.d, head)?, at + 2, start + 4, depth)?;
-        (u32_at(self.d, end)? == end - start).then_some((r, end + 4))
+        let (r, end) = self.fields(size16_at(self.d, head)?, at + 2, start + 4, depth)?;
+        (size_at(self.d, end)? == end - start).then_some((r, end + 4))
     }
 }
 
@@ -319,13 +312,13 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let body = open(d)?;
     let r = Body::read(&body)?;
     let u64_at = |at: usize| body.get(at..at + 8).map_or(0, |b| u64::from_le_bytes(b.try_into().unwrap()));
-    let u32_of = |rec: &Record, n: &str| place(rec, n, 4).and_then(|at| u32_at(&body, at)).unwrap_or(0) as u32;
+    let u32_of = |rec: &Record, n: &str| place(rec, n, 4).and_then(|at| size_at(&body, at)).unwrap_or(0) as u32;
     let mut b = Builder::new(&body);
 
     let mut gear = Map::new();
     let mut refine = |b: &mut Builder, rec: &Record| {
         let Some(it) = item(u32_of(rec, "_itemKey")).filter(|i| i.refine > 0) else { return };
-        let Some(at) = place(rec, "_enchantLevel", 2).filter(|at| u16_at(&body, *at).is_some_and(|n| n as i64 <= it.refine)) else { return };
+        let Some(at) = place(rec, "_enchantLevel", 2).filter(|at| size16_at(&body, *at).is_some_and(|n| n as i64 <= it.refine)) else { return };
         let row = insert_unique(&mut gear, it.name, Value::Null);
         b.ranged(&["Gear", &row, "Refinement"], at, Kind::U16, 0, it.refine);
     };
@@ -338,8 +331,8 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
 
     let mut bags = vec![];
     for bag in list(&r.block("InventorySaveData")?, "_inventorylist") {
-        let grown = place(bag, "_varyExpandSlotCount", 2).and_then(|at| u16_at(&body, at)).unwrap_or(0) as u64;
-        let (group, slots) = match place(bag, "_inventoryKey", 2).and_then(|at| u16_at(&body, at)) {
+        let grown = place(bag, "_varyExpandSlotCount", 2).and_then(|at| size16_at(&body, at)).unwrap_or(0) as u64;
+        let (group, slots) = match place(bag, "_inventoryKey", 2).and_then(|at| size16_at(&body, at)) {
             Some(1) => ("Resources", 0),
             Some(2) => ("Inventory", (INVENTORY.0 + grown).min(INVENTORY.1)),
             Some(8) => ("Storage", STORAGE),

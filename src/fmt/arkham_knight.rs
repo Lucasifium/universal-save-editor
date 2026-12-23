@@ -6,6 +6,7 @@
 //! the copies, so a pickup is written to all of them. The layout and the names follow
 //! batman-arkham-knight-save-editor (GPL-3.0).
 
+use super::bytes::size_at;
 use crate::i18n::{tr, tx};
 use crate::tree::{Backend, TreeDoc};
 use serde_json::{json, Map, Value};
@@ -86,13 +87,9 @@ fn challenges(have: &HashSet<&str>) -> usize {
     n + broken.values().map(|b| b / BREAKABLES).sum::<usize>()
 }
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
-
 /// A text with its length, which counts the zero at its end, and where it stops.
 fn text(d: &[u8], at: usize) -> Option<(&str, usize)> {
-    let n = u32_at(d, at)?;
+    let n = size_at(d, at)?;
     if n == 0 {
         return Some(("", at + 4));
     }
@@ -151,7 +148,7 @@ fn sections(d: &[u8]) -> Option<Vec<Range<usize>>> {
     let mut at = HEAD;
     let mut out = vec![];
     for l in LENGTHS {
-        let end = at.checked_add(u32_at(d, l)?)?;
+        let end = at.checked_add(size_at(d, l)?)?;
         out.push(at..end);
         at = end;
     }
@@ -160,13 +157,13 @@ fn sections(d: &[u8]) -> Option<Vec<Range<usize>>> {
 
 fn store(d: &[u8], s: &Range<usize>) -> Option<Store> {
     (s.start..s.end.min(s.start + 8192)).find_map(|at| {
-        let n = u32_at(d, at)?;
+        let n = size_at(d, at)?;
         if !(1..=200_000).contains(&n) {
             return None;
         }
         let (keys, end) = texts(d, at + 4, n)?;
         let values = end + 4..end + 4 + 4 * n;
-        (u32_at(d, end)? == n && values.end <= s.end && keys.iter().any(|k| k.starts_with(PICKED))).then_some(Store { count: at, keys: at + 4..end, values })
+        (size_at(d, end)? == n && values.end <= s.end && keys.iter().any(|k| k.starts_with(PICKED))).then_some(Store { count: at, keys: at + 4..end, values })
     })
 }
 
@@ -178,16 +175,16 @@ fn places(d: &[u8]) -> Option<Places<'_>> {
     if d.get(s[1].start..flags_at)? != [0, 0, 0, 0x1C, 0, 0, 0, 0, 0, 0, 0] {
         return None;
     }
-    let (flags, flags_end) = texts(d, flags_at + 4, u32_at(d, flags_at)?)?;
+    let (flags, flags_end) = texts(d, flags_at + 4, size_at(d, flags_at)?)?;
     let shown = (s[0].start..s[0].end.saturating_sub(32)).find_map(|at| {
-        if u32_at(d, at)? != 4 {
+        if size_at(d, at)? != 4 {
             return None;
         }
         let all = texts(d, at + 4, 4)?.0;
         let count = |t: &&str| t.split_once('/').is_some_and(|(a, b)| a.parse::<u32>().is_ok() && b.parse::<u32>().is_ok());
         all.iter().all(count).then_some(text(d, at + 4)?.1)
     })?;
-    let counts = (flags_end..s[1].end.saturating_sub(380)).find(|&at| [9, 9, 9, 10].iter().enumerate().all(|(i, n)| u32_at(d, at + 40 * i) == Some(*n)))?;
+    let counts = (flags_end..s[1].end.saturating_sub(380)).find(|&at| [9, 9, 9, 10].iter().enumerate().all(|(i, n)| size_at(d, at + 40 * i) == Some(*n)))?;
     let between = &d[..counts];
     let mut areas = vec![];
     let mut puzzles = vec![];
@@ -198,12 +195,12 @@ fn places(d: &[u8]) -> Option<Places<'_>> {
             areas.push((usize::from(b[0]) - 1, at + 7));
         }
         if b[0] == 0 && b[2] == 0 && (1..=6).contains(&b[3]) {
-            let n = u32_at(d, at + 4)?;
+            let n = size_at(d, at + 4)?;
             if matches!(n, 9 | 18) && b.get(8..8 + n).is_some_and(|v| v.iter().all(|x| *x <= SOLVED)) {
                 puzzles.push((at + 8, b[1], n));
             }
         }
-        if b[..4] == (RIDDLES as u32).to_le_bytes() && b.len() >= 4 + 4 * RIDDLES && (0..RIDDLES).all(|i| u32_at(b, 4 + 4 * i).unwrap() <= RIDDLE as usize) {
+        if b[..4] == (RIDDLES as u32).to_le_bytes() && b.len() >= 4 + 4 * RIDDLES && (0..RIDDLES).all(|i| size_at(b, 4 + 4 * i).unwrap() <= RIDDLE as usize) {
             riddles.push(at + 4);
         }
     }
@@ -212,7 +209,7 @@ fn places(d: &[u8]) -> Option<Places<'_>> {
         !v.is_empty() && v.windows(2).all(|w| w[0] != w[1])
     };
     let known = puzzles.iter().all(|(_, id, n)| NAMES.puzzles.get(id).is_some_and(|p| p.1.len() == *n));
-    if !known || !once(areas.iter().map(|a| a.0).collect()) || !once(puzzles.iter().map(|p| p.1.into()).collect()) || riddles.len() != 1 || u32_at(d, areas[0].1 - 12) != Some(areas.len()) {
+    if !known || !once(areas.iter().map(|a| a.0).collect()) || !once(puzzles.iter().map(|p| p.1.into()).collect()) || riddles.len() != 1 || size_at(d, areas[0].1 - 12) != Some(areas.len()) {
         return None;
     }
     let stores: Vec<Store> = s[2..].iter().filter_map(|s| store(d, s)).collect();
@@ -259,7 +256,7 @@ fn picked_up(d: &[u8], p: &Places, ticks: &[u8]) -> Option<Vec<u8>> {
     for f in add.iter().filter(|f| sort(f) == "Riddler") {
         let n: usize = f.rsplit('_').next()?.parse().ok()?;
         let at = p.riddles + 4 * n;
-        if n < RIDDLES && u32_at(d, at)? == 0 {
+        if n < RIDDLES && size_at(d, at)? == 0 {
             set(at, RIDDLE as usize);
         }
     }
@@ -308,7 +305,7 @@ pub fn parse(outer: &[u8]) -> Option<TreeDoc> {
         return None;
     }
     let d = &outer[outer.len() - SIZE..];
-    if u32_at(d, 0)? != 6 || d[sections(d)?.last()?.end..].iter().any(|b| *b != 0) {
+    if size_at(d, 0)? != 6 || d[sections(d)?.last()?.end..].iter().any(|b| *b != 0) {
         return None;
     }
     let played = f32::from_le_bytes(d[PLAYED..PLAYED + 4].try_into().unwrap());
@@ -462,13 +459,13 @@ mod tests {
             let p = places(d).unwrap();
             assert_eq!(text(d, p.shown).unwrap().0, "4/243");
             assert_eq!(p.flags.len(), 9);
-            assert_eq!((u32_at(d, p.counts + 12), u32_at(d, p.counts + 376)), (Some(2), Some(2)));
+            assert_eq!((size_at(d, p.counts + 12), size_at(d, p.counts + 376)), (Some(2), Some(2)));
             assert_eq!(p.areas.iter().map(|(i, at)| (*i, d[*at])).collect::<Vec<_>>(), [(0, 0), (1, 0), (2, 2), (3, 0), (4, 0), (5, 0)]);
             assert_eq!(p.puzzles.iter().flat_map(|(at, _, n)| &d[*at..at + n]).filter(|v| **v >= SOLVED_FROM).count(), 4);
             assert_eq!((0..RIDDLES).filter(|i| d[p.riddles + 4 * i] == 2).count(), 1);
             assert_eq!(p.stores.len(), 2);
             for s in &p.stores {
-                assert_eq!(u32_at(d, s.count), Some(9));
+                assert_eq!(size_at(d, s.count), Some(9));
                 assert_eq!(d[s.values.clone()], [&[7u8, 0, 0, 0][..], &[1, 0, 0, 0].repeat(8)].concat());
             }
         }

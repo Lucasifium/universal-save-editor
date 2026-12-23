@@ -2,6 +2,7 @@
 //! with a CRC-32 signature at offset 12 and a save counter at offset 16. The places of the unlocks,
 //! the campaign and the card list are those of the Lotd tools by pixeltris (facts only).
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -56,10 +57,6 @@ const STAT_NAMES: [&str; 43] = [
     "Decks created",
     "Cards earned",
 ];
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 /// The version's file length and the offset of the duel points, from the header.
 fn layout(d: &[u8]) -> Option<(usize, usize)> {

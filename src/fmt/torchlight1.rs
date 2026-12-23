@@ -1,10 +1,9 @@
 //! Torchlight characters (`<n>.SVT`, also the game's `backup.tmp`).
 //!
 //! The file is plain: u32 version (0x17), class, difficulty, the hero's looks and place, name,
-//! level, experience, fame, health, mana, unspent points, skill levels, spells, the four
-//! stats, gold and the items, and at the end of the file its own size. The layout is the
-//! forerunner of Torchlight II's (see [`super::torchlight2`]) and was worked out from
-//! public saves. Every number is changed in place.
+//! level, experience, fame, health, mana, unspent points, skill levels, spells, the four stats,
+//! gold and the items, and at the end of the file its own size. The layout is the forerunner of
+//! Torchlight II's (see [`super::torchlight2`]). Every number is changed in place.
 
 use super::fields::{Builder, Checksum, Kind};
 use super::torchlight2::Rd;

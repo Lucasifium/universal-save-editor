@@ -2,6 +2,7 @@
 //! prestige and the core units as named, typed values. A save from a mission holds both a second
 //! time, as they go on to the next one once it is won, and then the battlefield. No checksum.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -22,10 +23,6 @@ const DEEPEST: u8 = 6;
 const MOST_EXPERIENCE: i64 = 1_000;
 const MOST_PRESTIGE: i64 = 99_999;
 const OBJECT: &[u8] = b"_mcl";
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 /// A text with its length in two bytes, and where it ends.
 fn text(d: &[u8], at: usize) -> Option<(&[u8], usize)> {

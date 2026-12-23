@@ -10,6 +10,7 @@
 //! `fields::Builder`. Layout facts from xoreos (GPL-3.0, facts only) and the MIT
 //! dragon-age-save-editor by Aleksei Tovkachev.
 
+use super::bytes::{u16_at, u32_at};
 use super::fields::Kind;
 
 const LIST: u16 = 0x8000;
@@ -47,14 +48,6 @@ pub struct Gff4<'a> {
     pub templates: Vec<Template>,
     /// V4.1 string table: the (start, end) of every string, indexed by the stored value.
     strings: Option<Vec<(usize, usize)>>,
-}
-
-fn u16_at(d: &[u8], at: usize) -> Option<u16> {
-    Some(u16::from_le_bytes(d.get(at..at + 2)?.try_into().ok()?))
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 impl<'a> Gff4<'a> {

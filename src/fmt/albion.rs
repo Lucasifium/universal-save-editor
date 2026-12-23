@@ -1,6 +1,7 @@
 //! Albion (`SAVES/SAVE.001`): every companion's gold, rations, attributes, skills, spells and backpack.
 //! Layout, item and spell names as worked out by the ualbion project.
 
+use super::bytes::{size16_at, u32_at};
 use std::sync::OnceLock;
 
 use super::fields::{unique, Builder, Checksum, Choices, Kind};
@@ -58,14 +59,6 @@ fn items() -> &'static Choices {
     })
 }
 
-fn u16_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(usize::from(u16::from_le_bytes(d.get(at..at + 2)?.try_into().ok()?)))
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
 struct Save {
     header: usize,
     /// Each companion's name and where the record starts.
@@ -73,7 +66,7 @@ struct Save {
 }
 
 fn read(d: &[u8]) -> Option<Save> {
-    let magic = 4 + u16_at(d, 0)?;
+    let magic = 4 + size16_at(d, 0)?;
     if u32_at(d, magic)? != MAGIC || !VERSIONS.contains(&u32_at(d, magic + 4)?) {
         return None;
     }
@@ -82,11 +75,11 @@ fn read(d: &[u8]) -> Option<Save> {
     for _ in 0..3 {
         at = at.checked_add(4 + u32_at(d, at)? as usize)?;
     }
-    if u16_at(d, at + 4)? != usize::from(PARTY) || d.get(at + 8..at + 8 + LIBRARY.len())? != LIBRARY {
+    if size16_at(d, at + 4)? != usize::from(PARTY) || d.get(at + 8..at + 8 + LIBRARY.len())? != LIBRARY {
         return None;
     }
     let lengths = at + 8 + LIBRARY.len() + 2;
-    let count = u16_at(d, lengths - 2)?;
+    let count = size16_at(d, lengths - 2)?;
     let mut from = lengths + 4 * count;
     let mut people = Vec::new();
     for i in 0..count.min(PEOPLE) {
@@ -109,7 +102,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let Save { header, people } = read(d).ok_or("This is not an Albion save.")?;
-    let num = |at: usize| u16_at(d, at).unwrap_or(0) as i64;
+    let num = |at: usize| size16_at(d, at).unwrap_or(0) as i64;
     let mut b = Builder::new(d);
     b.info(&["Game", "Save name"], d[4..header - 8].iter().map(|c| char::from(*c)).collect::<String>());
     b.info(&["Game", "Day"], num(header + 4) + 1);

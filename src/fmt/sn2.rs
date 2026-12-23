@@ -10,6 +10,7 @@
 //!
 //! Block and tag layout as described by the MIT-licensed sn2-save-tools (Joey Fisher).
 
+use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
@@ -27,10 +28,6 @@ pub struct Layout {
     /// Offset (in `head`) of the byte count of the compressed data.
     count_at: usize,
     old_len: usize,
-}
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 fn put_i32(d: &mut [u8], at: usize, v: i64) -> Result<(), String> {

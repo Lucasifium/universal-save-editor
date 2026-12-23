@@ -21,6 +21,7 @@ use crate::tree::{Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::{BTreeMap, HashMap};
 use std::sync::{Arc, OnceLock};
+use super::bytes::u32_at;
 
 const MAGIC: u32 = 0xAA55_AA55;
 pub const CLASSES: [&str; 8] = ["Amazon", "Sorceress", "Necromancer", "Paladin", "Barbarian", "Druid", "Assassin", "Warlock"];
@@ -54,10 +55,6 @@ fn skill_names() -> &'static Vec<Vec<String>> {
     T.get_or_init(|| {
         include_str!("data/d2_skills.tsv").lines().filter(|l| !l.starts_with('#') && !l.is_empty()).map(|l| l.split('\t').map(str::to_string).collect()).collect()
     })
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 /// Offsets that moved in "Reign of the Warlock" (version 105).

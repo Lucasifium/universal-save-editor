@@ -1,7 +1,7 @@
 //! Schedule I: what a player carries, what stands in storage, people and products. Item
 //! slots, racks and people are JSON inside text values in these files, opened by `fmt::nested`.
 
-use super::dashboards::join;
+use super::join;
 use super::simple::schedule1_ids::{Item, Sort, FRIEND, INVENTORY, ITEMS, PACKAGES, PEOPLE, PRODUCTS, PROPERTY, QUALITIES, RACK_CASH, RECRUITED, STORAGE, TOP_PRICE};
 use super::simple::Spec;
 use super::{note_edited, panel, quick_action, row_columns, GameCtx};

@@ -1,7 +1,7 @@
 //! Dave the Diver: ingredients, materials and staff by name. `Ingredients` is keyed by the
 //! ingredient's number; `InventoryItemSlot` by a made-up id, each entry holding its `itemID`.
 
-use super::dashboards::{join, keys};
+use super::{join, keys};
 use super::simple::dave_ids::{Kind, ITEMS, NEW_ID};
 use super::{panel, quick_action, row_columns, GameCtx};
 use crate::i18n::{tr, trf};

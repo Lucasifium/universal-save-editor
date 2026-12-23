@@ -18,6 +18,7 @@ pub mod blood;
 pub mod bolt;
 pub mod brotato_names;
 pub mod bureau;
+pub(crate) mod bytes;
 pub mod carnivores2;
 pub mod command_conquer;
 pub mod crash_nsane;
@@ -324,6 +325,9 @@ pub mod fromsoft;
 pub mod sekiro_inv;
 pub mod er_inv;
 pub mod ds3_inv;
+
+#[cfg(test)]
+mod unreal_samples;
 
 /// Names of every good a FromSoftware game's item lists know (for tests).
 #[cfg(test)]
@@ -886,6 +890,7 @@ pub mod sof2;
 pub mod scrapland;
 pub mod shadowgrounds;
 pub mod spaceforce;
+mod sums;
 mod text_values;
 pub mod amnesia;
 pub mod anachronox;
@@ -998,6 +1003,7 @@ pub mod wasteland3;
 pub mod wasteland3_add;
 pub mod xml;
 #[cfg(not(target_arch = "wasm32"))]
+pub(crate) mod zlib;
 pub mod zomboid;
 #[cfg(not(target_arch = "wasm32"))]
 pub mod vintagestory;
@@ -3732,52 +3738,7 @@ pub(crate) fn lz4_block(packed: &[u8], size: usize) -> Option<Vec<u8>> {
     lz4_flex::block::decompress(packed, size).ok()
 }
 
-/// CRC-32/BZIP2 (MSB-first, polynomial 0x04C11DB7), as XCOM uses.
-pub(crate) fn crc32_bzip2(d: &[u8]) -> u32 {
-    !crc32_msb(0xFFFF_FFFF, d)
-}
-
-/// The same MSB-first CRC-32 from register `c` and without any inversion.
-pub(crate) fn crc32_msb(c: u32, d: &[u8]) -> u32 {
-    static T: std::sync::OnceLock<[u32; 256]> = std::sync::OnceLock::new();
-    let t = T.get_or_init(|| {
-        let mut t = [0u32; 256];
-        for (i, e) in t.iter_mut().enumerate() {
-            let mut c = (i as u32) << 24;
-            for _ in 0..8 {
-                c = if c & 0x8000_0000 != 0 { (c << 1) ^ 0x04C1_1DB7 } else { c << 1 };
-            }
-            *e = c;
-        }
-        t
-    });
-    d.iter().fold(c, |c, &b| (c << 8) ^ t[((c >> 24) as u8 ^ b) as usize])
-}
-
-/// CRC-32 with the 0xEDB88320 polynomial, from register `c` and without any inversion: what
-/// the bit-by-bit loops `c ^= byte; 8 × c = (c >> 1) ^ (0xEDB88320 & -(c & 1))` give, worked a
-/// byte at a time from a table.
-pub(crate) fn crc32_raw(mut c: u32, d: &[u8]) -> u32 {
-    const TABLE: [u32; 256] = {
-        let mut t = [0u32; 256];
-        let mut i = 0;
-        while i < 256 {
-            let mut c = i as u32;
-            let mut k = 0;
-            while k < 8 {
-                c = (c >> 1) ^ (0xEDB8_8320 & (c & 1).wrapping_neg());
-                k += 1;
-            }
-            t[i] = c;
-            i += 1;
-        }
-        t
-    };
-    for &b in d {
-        c = (c >> 8) ^ TABLE[((c ^ u32::from(b)) & 0xFF) as usize];
-    }
-    c
-}
+pub(crate) use sums::{adler32, crc16_arc, crc16_ccitt, crc32, crc32_bzip2, crc32_msb, crc32_raw, crc32c};
 
 /// Where `needle` first appears in `hay`: `hay.windows(needle.len()).position(|w| w == needle)`, but faster.
 pub(crate) fn find_bytes(hay: &[u8], needle: &[u8]) -> Option<usize> {
@@ -3786,7 +3747,7 @@ pub(crate) fn find_bytes(hay: &[u8], needle: &[u8]) -> Option<usize> {
 }
 
 #[cfg(test)]
-mod crc_tests {
+mod helper_tests {
     /// A header naming a plain size the packed data can't hold is refused before room for it is
     /// made (running out of memory there would stop the program).
     #[test]
@@ -3809,23 +3770,5 @@ mod crc_tests {
             }
         }
         assert_eq!(super::find_bytes(b"xxxxxxxxxxxxxxxxxxxxxxxxxxxab", b"ab"), Some(27));
-    }
-
-    #[test]
-    fn crc32_raw_matches_the_bitwise_loop() {
-        let d: Vec<u8> = (0..5000u32).map(|i| (i.wrapping_mul(2_654_435_761) >> 13) as u8).collect();
-        for start in [0u32, 0x1F_3FFC, 0xFFFF_FFFF] {
-            let mut c = start;
-            for &b in &d {
-                c ^= u32::from(b);
-                for _ in 0..8 {
-                    c = (c >> 1) ^ (0xEDB8_8320 & (c & 1).wrapping_neg());
-                }
-            }
-            assert_eq!(super::crc32_raw(start, &d), c);
-        }
-        let mut z = flate2::Crc::new();
-        z.update(&d);
-        assert_eq!(!super::crc32_raw(!0, &d), z.sum());
     }
 }

@@ -80,18 +80,22 @@ pub fn chests(root: &Value) -> Vec<Chest> {
 
 /// What the "Max crafting materials" button does; returns the stacks raised.
 pub fn max_materials(cx: &mut GameCtx) -> usize {
+    let stacks = chests(cx.root).into_iter().flat_map(|c| c.stacks).map(|s| (s.item, s.amount, s.amount_ptr)).collect();
+    fill_materials(cx, stacks)
+}
+
+/// Fills the stacks of crafting materials among these (item, amount, where the amount is).
+fn fill_materials(cx: &mut GameCtx, stacks: Vec<(i64, i64, String)>) -> usize {
     let mut n = 0;
-    for c in chests(cx.root) {
-        for s in c.stacks {
-            let Ok(id) = i32::try_from(s.item) else { continue };
-            if !MATERIALS.contains(&id) {
-                continue;
-            }
-            let cap = item(id).map_or(20, |(_, cap)| cap) as i64;
-            if s.amount < cap && cx.can_edit(&s.amount_ptr) {
-                cx.set(&s.amount_ptr, Value::from(cap));
-                n += 1;
-            }
+    for (id, amount, ptr) in stacks {
+        let Ok(id) = i32::try_from(id) else { continue };
+        if !MATERIALS.contains(&id) {
+            continue;
+        }
+        let cap = item(id).map_or(20, |(_, cap)| cap) as i64;
+        if amount < cap && cx.can_edit(&ptr) {
+            cx.set(&ptr, Value::from(cap));
+            n += 1;
         }
     }
     n
@@ -148,21 +152,8 @@ pub fn players(root: &Value) -> Vec<PlayerSave> {
 
 /// "Max crafting materials" for the player file; returns the stacks raised.
 pub fn max_player_materials(cx: &mut GameCtx) -> usize {
-    let mut n = 0;
-    for p in players(cx.root) {
-        for s in p.slots {
-            let Ok(id) = i32::try_from(s.item) else { continue };
-            if !MATERIALS.contains(&id) {
-                continue;
-            }
-            let cap = item(id).map_or(20, |(_, cap)| cap) as i64;
-            if s.amount < cap && cx.can_edit(&s.amount_ptr) {
-                cx.set(&s.amount_ptr, Value::from(cap));
-                n += 1;
-            }
-        }
-    }
-    n
+    let stacks = players(cx.root).into_iter().flat_map(|p| p.slots).map(|s| (s.item, s.amount, s.amount_ptr)).collect();
+    fill_materials(cx, stacks)
 }
 
 fn show_players(ui: &mut Ui, cx: &mut GameCtx) {

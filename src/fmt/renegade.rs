@@ -7,6 +7,7 @@
 
 use std::ops::Range;
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -34,10 +35,6 @@ const LOADED: u8 = 18;
 const SPARE: u8 = 19;
 
 const DEEPEST: usize = 24;
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 struct Chunk {
     id: u32,

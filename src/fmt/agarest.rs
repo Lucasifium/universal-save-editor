@@ -1,6 +1,7 @@
 //! Agarest: Generations of War (`Agarest<NN>.sav`): plain numbers at fixed places, closed by the
 //! sum of all the ones before it.
 
+use super::bytes::le32_or_0;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::HashSet;
@@ -24,16 +25,12 @@ const EQUIPPED: usize = 0x28;
 const HP_EQUIPPED: usize = 0x24;
 const STAT_NAMES: [&str; 5] = ["STR", "VIT", "AGI", "INT", "LUK"];
 
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    d.get(at..at + 4).map_or(0, |b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]))
-}
-
 fn sum(d: &[u8]) -> u32 {
     d[..SUM].chunks_exact(4).fold(0, |n, b| n.wrapping_add(u32::from_le_bytes([b[0], b[1], b[2], b[3]])))
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == LEN && u32_at(d, SUM) == sum(d)
+    d.len() == LEN && le32_or_0(d, SUM) == sum(d)
 }
 
 fn name(d: &[u8], at: usize) -> Option<&str> {
@@ -52,11 +49,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Party", "EP"], EP, Kind::U32, 0, 99_999_999);
     let mut seen = HashSet::new();
     for at in (0..COUNT).map(|i| PEOPLE + i * PERSON) {
-        let Some(who) = name(d, at).filter(|who| u32_at(d, at + LEVEL) > 0 && seen.insert(*who)) else { continue };
+        let Some(who) = name(d, at).filter(|who| le32_or_0(d, at + LEVEL) > 0 && seen.insert(*who)) else { continue };
         b.ranged(&["Characters", who, "Level"], at + LEVEL, Kind::U32, 1, 100);
         b.ranged(&["Characters", who, "Experience"], at + EXPERIENCE, Kind::U32, 0, 9_999_999);
         b.ranged(&["Characters", who, "HP"], at + HP, Kind::U32, 0, 99_999);
-        let more = |place: usize, equipped: usize| i64::from(u32_at(d, place)) - i64::from(u32_at(d, equipped));
+        let more = |place: usize, equipped: usize| i64::from(le32_or_0(d, place)) - i64::from(le32_or_0(d, equipped));
         let (place, equipped) = (at + MAX_HP, at + MAX_HP + HP_EQUIPPED);
         // Gear can lower a value, and the copy with gear never goes below zero.
         b.ranged(&["Characters", who, "Max HP"], place, Kind::U32, more(place, equipped).max(1), 99_999);
@@ -117,8 +114,8 @@ mod tests {
         assert!(doc.set("/Characters/Rex/Level", 101.into()).is_err());
         let out = doc.to_bytes().unwrap();
         assert!(looks(&out));
-        assert_eq!(u32_at(&out, PEOPLE + PERSON + MAX_HP + HP_EQUIPPED), 540);
-        assert_eq!(u32_at(&out, PEOPLE + STATS + EQUIPPED + 12), 55);
+        assert_eq!(le32_or_0(&out, PEOPLE + PERSON + MAX_HP + HP_EQUIPPED), 540);
+        assert_eq!(le32_or_0(&out, PEOPLE + STATS + EQUIPPED + 12), 55);
         assert_eq!(parse(&out).unwrap().view.pointer("/Stats/Ellis/INT").unwrap(), 50);
     }
 

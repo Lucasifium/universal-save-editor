@@ -97,7 +97,7 @@ mod tests {
             d[0x13204 + s..0x13204 + s + 4].copy_from_slice(b"PASS");
             d[0x13498 + s..0x1349a + s].copy_from_slice(&100u16.to_be_bytes());
         }
-        let mut f = |d: &mut Vec<u8>| {
+        let f = |d: &mut Vec<u8>| {
             let all: Vec<usize> = (0..4).map(|n| FROM + n * SLOT).collect();
             fix(d, &all);
         };

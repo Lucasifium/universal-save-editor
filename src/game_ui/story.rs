@@ -4,11 +4,6 @@
 
 use super::screens2::{story_panels, StoryVars};
 use super::*;
-use crate::json_view::pointer_escape;
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
 
 /// Whether an array is something SugarCube writes out in its own way (`["(revive:map)", …]`).
 fn revived(a: &[Value]) -> Option<&str> {

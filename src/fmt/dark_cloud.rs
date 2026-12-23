@@ -5,6 +5,7 @@
 //! (BSD-2-Clause; see THIRD_PARTY_NOTICES.md), which knows them as addresses in memory; `BASE` is
 //! the address the save starts with.
 
+use super::bytes::le16;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -38,10 +39,6 @@ const EMPTY: u16 = 0xFFFF;
 /// Items from this number on belong to the story, like keys and gifts.
 const STORY: u16 = 195;
 
-fn u16_at(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
 fn weapon(id: u16) -> Option<&'static str> {
     WEAPON_NAMES.get(usize::from(id.checked_sub(257)?)).copied().filter(|n| !n.is_empty())
 }
@@ -49,8 +46,8 @@ fn weapon(id: u16) -> Option<&'static str> {
 pub fn looks_like(d: &[u8]) -> bool {
     d.len() == LEN
         && (50..=100).contains(&d[BAG_SIZE])
-        && (0..6).all(|i| (1..=255).contains(&u16_at(d, HP_MAX + 2 * i)) && u16_at(d, HP + 2 * i) <= 255)
-        && (0..6 * WEAPON_SLOTS).all(|i| matches!(u16_at(d, WEAPONS + i * WEAPON), 0 | 257..=400 | EMPTY))
+        && (0..6).all(|i| (1..=255).contains(&le16(d, HP_MAX + 2 * i)) && le16(d, HP + 2 * i) <= 255)
+        && (0..6 * WEAPON_SLOTS).all(|i| matches!(le16(d, WEAPONS + i * WEAPON), 0 | 257..=400 | EMPTY))
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -59,7 +56,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     b.ranged(&["General", "Gilda"], GILDA, Kind::U16, 0, 65535);
-    b.info(&["General", "Day"], u16_at(d, DAY));
+    b.info(&["General", "Day"], le16(d, DAY));
     b.info(&["General", "Bag size"], d[BAG_SIZE]);
     for (i, who) in NAMES.iter().enumerate() {
         b.ranged(&["Characters", who, "HP"], HP + 2 * i, Kind::U16, 0, 255);
@@ -68,7 +65,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut offered = vec![("-".to_string(), u64::from(EMPTY))];
     offered.extend(ITEMS.iter().filter(|(id, _)| *id < STORY).map(|(id, n)| (n.to_string(), u64::from(*id))));
-    let item = |b: &mut Builder, path: &[&str], o: usize| match u16_at(d, o) {
+    let item = |b: &mut Builder, path: &[&str], o: usize| match le16(d, o) {
         id if id == EMPTY || id < STORY && ITEMS.iter().any(|(i, _)| *i == id) => {
             b.pick(path, o, Kind::U16, &offered);
         }
@@ -83,12 +80,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     for i in 0..STORAGE_SLOTS {
         // Rooms of the storage that were never used hold 0.
-        if u16_at(d, STORAGE + 2 * i) != 0 {
+        if le16(d, STORAGE + 2 * i) != 0 {
             item(&mut b, &["Storage", &format!("Slot {}", i + 1), "Item"], STORAGE + 2 * i);
         }
     }
     for i in 0..3 {
-        if let Some((_, name)) = ITEMS.iter().find(|(id, _)| *id == u16_at(d, QUICK + 2 * i)) {
+        if let Some((_, name)) = ITEMS.iter().find(|(id, _)| *id == le16(d, QUICK + 2 * i)) {
             b.info(&["Quick slots", &format!("Slot {}", i + 1), "Item"], *name);
             b.ranged(&["Quick slots", &format!("Slot {}", i + 1), "Quantity"], QUICK_COUNT + 2 * i, Kind::U16, 1, 9);
         }
@@ -96,7 +93,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (c, who) in NAMES.iter().enumerate() {
         for i in 0..WEAPON_SLOTS - 1 {
             let o = WEAPONS + (c * WEAPON_SLOTS + i) * WEAPON;
-            let Some(name) = weapon(u16_at(d, o)) else { continue };
+            let Some(name) = weapon(le16(d, o)) else { continue };
             let row = format!("{who} {}", i + 1);
             b.info(&["Weapons", &row, "Weapon"], name);
             b.ranged(&["Weapons", &row, "Level"], o + 2, Kind::U16, 0, 99);
@@ -113,8 +110,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 fn fix(d: &mut Vec<u8>, touched: &[usize]) {
     let bag = BAG..BAG + 2 * (usize::from(d[BAG_SIZE]) + 2);
     if touched.iter().any(|t| bag.contains(t) || (QUICK_COUNT..QUICK_COUNT + 6).contains(t)) {
-        let items = bag.step_by(2).filter(|&o| u16_at(d, o) != EMPTY).count();
-        let quick: usize = (0..3).filter(|i| u16_at(d, QUICK + 2 * i) != EMPTY).map(|i| usize::from(u16_at(d, QUICK_COUNT + 2 * i))).sum();
+        let items = bag.step_by(2).filter(|&o| le16(d, o) != EMPTY).count();
+        let quick: usize = (0..3).filter(|i| le16(d, QUICK + 2 * i) != EMPTY).map(|i| usize::from(le16(d, QUICK_COUNT + 2 * i))).sum();
         d[BAG_COUNT] = (items + quick).min(255) as u8;
     }
 }

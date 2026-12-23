@@ -2,6 +2,7 @@
 //! bytes, then the state of the world. Those two are masked with one running key. Layout as
 //! described by the OpenTESArena and tes-arena-rs projects.
 
+use super::oblivion::ATTRIBUTES;
 use super::fields::{unique, Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -16,7 +17,6 @@ const CLASSES: [&str; 18] = [
     "Mage", "Spellsword", "Battlemage", "Sorcerer", "Healer", "Nightblade", "Bard", "Burglar", "Rogue", "Acrobat", "Thief", "Assassin", "Monk", "Archer", "Ranger",
     "Barbarian", "Warrior", "Knight",
 ];
-const ATTRIBUTES: [&str; 8] = ["Strength", "Intelligence", "Willpower", "Agility", "Speed", "Endurance", "Personality", "Luck"];
 const NAME: usize = 9;
 const NOW: usize = 0x29;
 const BASE: usize = 0x31;

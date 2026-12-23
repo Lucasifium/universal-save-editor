@@ -8,18 +8,13 @@
 //! from the tree's "Item slots" section (`fmt::nbt::slots`), which has one shape for all of
 //! these and for Bedrock players. Everything else in the file is left exactly as it was.
 
-use super::{cell_grid, hero, meter, panel, select, selection, words, Cell, GameCtx};
+use super::{cell_grid, hero, join, meter, panel, select, selection, words, Cell, GameCtx};
 use crate::fmt::nbt::slots::{self, Edition, Slots};
 use crate::i18n::{tr, tr_any, trf, tx};
-use crate::json_view::pointer_escape;
 use crate::widgets;
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
 use std::sync::Arc;
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
 
 /// A player file: the player's own tags at the top, not inside `Data/Player`.
 pub fn is_player_file(root: &Value) -> bool {

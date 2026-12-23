@@ -1,8 +1,8 @@
 //! Costume Quest (`CQ_save_0`) and Costume Quest 2 (`auto.sav`) saves, in the Double Fine
 //! container `brutal_legend` reads too: `GSFD`, a version, in the second game the length of the
-//! text, then text such as `Name{key=value;list=[1,2];}`. The bytes after the text are left over
-//! from a longer save. Candy and experience stand once in the game's own part, the inventory in a
-//! quoted text inside it. The layout was worked out from public saves.
+//! text, then text such as `Name{key=value;list=[1,2];}`. The bytes after the text are left
+//! over from a longer save. Candy and experience stand once in the game's own part, the
+//! inventory in a quoted text inside it.
 
 use super::spans::{finish, read, u32_at, Kind, Span};
 use crate::tree::TreeDoc;
