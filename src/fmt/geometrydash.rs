@@ -13,7 +13,7 @@ use crate::tree::{child, num, plain_decimal, text_to_value, value_to_text, Backe
 use base64::engine::{general_purpose::GeneralPurposeConfig, DecodePaddingMode, GeneralPurpose};
 use base64::{alphabet, Engine};
 use serde_json::{Map, Value};
-use std::collections::HashMap;
+use std::collections::{BTreeSet, HashMap, HashSet};
 use std::io::{Read, Write};
 
 pub const KIND: &str = "Geometry Dash save";
@@ -55,7 +55,7 @@ pub fn open(data: &[u8]) -> Option<Vec<u8>> {
     }
     let packed = B64.decode(body).ok()?;
     let mut plain = Vec::new();
-    flate2::read::GzDecoder::new(packed.as_slice()).read_to_end(&mut plain).ok()?;
+    flate2::read::GzDecoder::new(packed.as_slice()).take(1 << 29).read_to_end(&mut plain).ok()?;
     let head = &plain[..plain.len().min(200)];
     (crate::fmt::find_bytes(head, b"<plist").is_some() && looks(std::str::from_utf8(&plain).ok()?)).then_some(plain)
 }
@@ -204,12 +204,13 @@ impl Backend for GdBackend {
         let mut new = String::new();
         for (leaf, v) in changes {
             if let Some(icons) = self.icon_list(*leaf) {
-                let want: Vec<i64> = v.as_array().into_iter().flatten().filter_map(Value::as_i64).collect();
+                let want: BTreeSet<i64> = v.as_array().into_iter().flatten().filter_map(Value::as_i64).collect();
                 for (_, from, to) in icons.have.iter().filter(|h| !want.contains(&h.0)) {
                     p.add(*from, *to, vec![]);
                 }
                 let (key, text) = if self.short { ("k", "s") } else { ("key", "string") };
-                for n in want.iter().filter(|n| !icons.have.iter().any(|h| h.0 == **n)) {
+                let have: BTreeSet<i64> = icons.have.iter().map(|h| h.0).collect();
+                for n in want.difference(&have) {
                     new += &format!("<{key}>{}_{n}</{key}><{text}>1</{text}>", icons.prefix);
                 }
                 continue;
@@ -366,7 +367,7 @@ impl<'a> P<'a> {
 /// Takes the icons out of `valueKeeper` in the view and lists their numbers by kind.
 fn icons(root: &mut Value, p: &mut P) -> Vec<Icons> {
     // An entry kept twice can't be told from one kept once in the view: leave them all as they are.
-    let mut seen = std::collections::HashSet::new();
+    let mut seen = HashSet::new();
     if p.keeper.end == 0 || !p.keeper.entries.iter().all(|e| seen.insert(&e.0)) {
         return vec![];
     }
@@ -374,6 +375,7 @@ fn icons(root: &mut Value, p: &mut P) -> Vec<Icons> {
     let group = if version < V22 { "Icons (2.1)" } else { "Icons" };
     let mut lists = Map::new();
     let mut out = vec![];
+    let mut taken = HashSet::new();
     for (name, prefix, v21, v22) in ICONS {
         let most = if version < V22 { v21 } else { v22 };
         if most == 0 {
@@ -383,9 +385,9 @@ fn icons(root: &mut Value, p: &mut P) -> Vec<Icons> {
         for (key, from, to) in &p.keeper.entries {
             let Some(n) = key.strip_prefix(prefix).and_then(|k| k.strip_prefix('_')) else { continue };
             let Some(n) = n.parse::<i64>().ok().filter(|v| v.to_string() == n) else { continue };
-            let keeper = root.get_mut("valueKeeper").and_then(Value::as_object_mut);
-            if keeper.is_some_and(|k| k.get(key).and_then(Value::as_i64) == Some(1) && k.shift_remove(key).is_some()) {
+            if root["valueKeeper"].get(key).and_then(Value::as_i64) == Some(1) {
                 p.editable.remove(&child(KEEPER, key));
+                taken.insert(key.clone());
                 have.push((n, *from, *to));
             }
         }
@@ -396,6 +398,9 @@ fn icons(root: &mut Value, p: &mut P) -> Vec<Icons> {
     }
     // Another version has other icons, so it stays as it is.
     p.editable.remove("/binaryVersion");
+    if let Some(keeper) = root.get_mut("valueKeeper").and_then(Value::as_object_mut) {
+        keeper.retain(|k, _| !taken.contains(k));
+    }
     if let Some(root) = root.as_object_mut() {
         root.insert(group.into(), Value::Object(lists));
     }
@@ -445,11 +450,11 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), LIST.as_bytes());
         doc.set("/GS_value/6", Value::from(9999)).unwrap();
         doc.set("/GS_value/14", Value::from("7")).unwrap();
-        doc.set("/binaryVersion", Value::from(46)).unwrap();
-        assert!(doc.set("/binaryVersion", Value::from("x")).is_err());
+        assert!(!doc.editable.contains_key("/binaryVersion"));
+        assert!(doc.set("/bgVolume", Value::from("x")).is_err());
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
         assert!(out.contains("<k>6</k><s>9999</s><k>13</k><s>0</s><k>14</k><s>7</s>"));
-        assert!(out.contains("<i>46</i>") && out.contains("Player &amp; Co"));
+        assert!(out.contains("Player &amp; Co"));
         assert_eq!(parse(&out).unwrap().view.pointer("/GS_value/6"), Some(&Value::from(9999)));
     }
 

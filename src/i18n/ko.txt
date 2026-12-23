@@ -39808,6 +39808,9 @@ slot1_save01.ff8 (the auto save) … slot2_save30.ff8
 system_data.bin (title id 01006A800016E000)
 = system_data.bin (title id 01006A800016E000)
 
+gruntRushSaveFile (title id 0100ACF013E9A000)
+= gruntRushSaveFile (title id 0100ACF013E9A000)
+
 the exported .txt save
 = 내보낸 .txt 세이브
 
@@ -60356,6 +60359,9 @@ The emulator's save folder: Kega Fusion keeps it next to the ROM or in its batte
 There is no room left in this bag.
 = 이 가방에는 남은 자리가 없습니다.
 
+There is no room left in this save.
+= 이 세이브에는 남은 자리가 없습니다.
+
 Time Attack
 = 타임어택
 
@@ -67611,12 +67617,6 @@ Panessa Studios
 
 Arkham Knight HQ
 = Arkham Knight HQ
-
-Skul
-= Skul
-
-Riddler
-= 리들러
 
 BAK1Save<n>x<m>.sgd. Tick a Riddler Trophy, riddle, breakable object or bomb rioter to count it as done; what is already done stays done. An area shows up once you have been there. Leave one for yourself: the achievement comes with the last one found in the game. Close the game and turn off Steam cloud saves first.
 = BAK1Save<n>x<m>.sgd. 리들러 트로피, 수수께끼, 부술 수 있는 물건, 폭탄 폭도를 선택하면 완료로 처리됩니다. 이미 완료한 것은 그대로 남습니다. 지역은 한 번 방문한 뒤에 나타납니다. 하나는 남겨 두세요. 도전 과제는 게임에서 마지막 하나를 찾을 때 달성됩니다. 먼저 게임을 종료하고 Steam 클라우드 세이브를 끄세요.

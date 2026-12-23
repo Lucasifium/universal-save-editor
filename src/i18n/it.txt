@@ -39814,6 +39814,9 @@ slot1_save01.ff8 (the auto save) … slot2_save30.ff8
 system_data.bin (title id 01006A800016E000)
 = system_data.bin (ID del titolo 01006A800016E000)
 
+gruntRushSaveFile (title id 0100ACF013E9A000)
+= gruntRushSaveFile (ID del titolo 0100ACF013E9A000)
+
 the exported .txt save
 = il salvataggio .txt esportato
 
@@ -59239,6 +59242,9 @@ The emulator's save folder: Kega Fusion keeps it next to the ROM or in its batte
 There is no room left in this bag.
 = Non c'è più posto in questa borsa.
 
+There is no room left in this save.
+= Non c'è più posto in questo salvataggio.
+
 Time Attack
 = Corsa a tempo
 
@@ -66468,12 +66474,6 @@ Panessa Studios
 
 Arkham Knight HQ
 = Arkham Knight HQ
-
-Skul
-= Skul
-
-Riddler
-= Enigmista
 
 BAK1Save<n>x<m>.sgd. Tick a Riddler Trophy, riddle, breakable object or bomb rioter to count it as done; what is already done stays done. An area shows up once you have been there. Leave one for yourself: the achievement comes with the last one found in the game. Close the game and turn off Steam cloud saves first.
 = BAK1Save<n>x<m>.sgd. Spunta un trofeo dell'Enigmista, un indovinello, un oggetto da rompere o un rivoltoso con bomba per segnarlo come fatto; ciò che è già fatto resta tale. Una zona appare dopo che ci sei stato. Lasciane uno: l'obiettivo arriva con l'ultimo trovato nel gioco. Chiudi prima il gioco e disattiva i salvataggi cloud di Steam.

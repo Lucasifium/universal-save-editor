@@ -8,7 +8,7 @@
 use super::fields::{unique, Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
-use std::collections::HashMap;
+use std::collections::{HashMap, HashSet};
 use std::io::{Read, Write};
 
 pub const KIND: &str = "Fallout Tactics save";
@@ -116,12 +116,13 @@ struct World {
     data: Vec<u8>,
 }
 
-fn worlds(d: &[u8]) -> Vec<World> {
+/// Where each world starts.
+fn worlds(d: &[u8]) -> Vec<usize> {
     let mut out = vec![];
     let mut from = 0;
     while let Some(at) = super::find_bytes(&d[from..], WORLD).map(|i| i + from) {
         from = at + WORLD.len();
-        out.extend(world(d, at));
+        out.push(at);
     }
     out
 }
@@ -136,7 +137,7 @@ fn world(d: &[u8], at: usize) -> Option<World> {
     let packed = r.at;
     let mut z = flate2::read::ZlibDecoder::new(&d[packed..]);
     let mut data = vec![];
-    z.by_ref().take(MOST).read_to_end(&mut data).ok()?;
+    z.by_ref().take(size as u64 + 1).read_to_end(&mut data).ok()?;
     let end = packed + z.total_in() as usize;
     // The file it is in starts shortly before it, with its length in front.
     let file = (at.saturating_sub(4096).max(4)..at).rev().find(|&s| d[s..].starts_with(b"<saveh>\0") && u32_at(d, s - 4) == Some(end - s))?;
@@ -145,7 +146,9 @@ fn world(d: &[u8], at: usize) -> Option<World> {
 
 /// The last world the squad is in: where the player left it.
 fn with_squad(d: &[u8]) -> Option<(World, HashMap<usize, Props>)> {
-    worlds(d).into_iter().rev().find_map(|w| {
+    // A save has a few dozen at most.
+    worlds(d).into_iter().rev().take(200).find_map(|at| {
+        let w = world(d, at)?;
         let t = things(&w.data)?;
         t.values().any(|p| p.contains_key("GuiSlot")).then_some((w, t))
     })
@@ -196,10 +199,10 @@ const MAX_HEALTH: usize = 18;
 
 /// Where the numbers of an `Attributes` or `Modifiers` block start.
 fn numbers(w: &[u8], p: &Props, name: &str) -> Option<usize> {
-    let (at, _) = nested(w, p, name)?.remove("esbin")?;
+    let (at, n) = nested(w, p, name)?.remove("esbin")?;
     let mut r = Reader { d: w, at: at + 4 };
     r.tag("<attribs>")?;
-    Some(r.at)
+    (r.at + 4 * (MAX_HEALTH + 1) <= at + n).then_some(r.at)
 }
 
 /// Properties kept inside one property.
@@ -209,7 +212,7 @@ fn nested(w: &[u8], p: &Props, name: &str) -> Option<Props> {
     Reader { d: &w[..end], at: at + 4 }.props()
 }
 
-fn soldier(b: &mut Builder, w: &[u8], all: &HashMap<usize, Props>, p: &Props, seen: &mut Vec<String>) -> Option<()> {
+fn soldier(b: &mut Builder, w: &[u8], all: &HashMap<usize, Props>, p: &Props, seen: &mut Vec<String>, bags: &mut HashSet<usize>) -> Option<()> {
     let text = |name: &str| p.get(name).and_then(|(at, _)| Reader { d: w, at: *at }.text()).unwrap_or_default();
     let int = |at: usize| u32_at(w, at).map_or(0, |n| n as u32 as i32 as i64);
     let base = numbers(w, p, "Attributes")?;
@@ -237,7 +240,9 @@ fn soldier(b: &mut Builder, w: &[u8], all: &HashMap<usize, Props>, p: &Props, se
     }
     // Only a stack of two or more has its number in the list.
     let id = |p: &Props, name: &str| p.get(name).and_then(|(at, _)| u16_at(w, *at));
-    let bag = all.get(&id(p, "Inventory")?)?;
+    // Damaged files may give one bag, or one thing in it, to several.
+    let bag = id(p, "Inventory").filter(|i| bags.insert(*i))?;
+    let bag = all.get(&bag)?;
     let mut things = vec![];
     for i in 0..bag.get("IListSz").map_or(0, |(at, _)| int(*at)).clamp(0, 1000) {
         let Some((at, 4)) = bag.get(&format!("ILinkCnt{i}")).copied() else { continue };
@@ -258,8 +263,9 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     squad.sort_by_key(|s| (s.0, s.1));
     let mut b = Builder::new(&w.data);
     let mut seen = vec![];
+    let mut bags = HashSet::new();
     for (_, _, p) in squad {
-        soldier(&mut b, &w.data, &all, p, &mut seen);
+        soldier(&mut b, &w.data, &all, p, &mut seen, &mut bags);
     }
     if b.is_empty() {
         return None;
@@ -364,7 +370,8 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view, doc.view);
         // Both worlds still open, and only the squad's changed.
-        let (a, b) = (worlds(&d), worlds(&out));
+        let open = |d: &[u8]| -> Vec<World> { worlds(d).into_iter().filter_map(|at| world(d, at)).collect() };
+        let (a, b) = (open(&d), open(&out));
         assert_eq!((a.len(), b.len()), (2, 2));
         assert_eq!(a[1].data, b[1].data);
         assert_eq!(a[0].data.iter().zip(&b[0].data).filter(|(a, b)| a != b).count(), 4);

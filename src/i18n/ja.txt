@@ -39820,6 +39820,9 @@ slot1_save01.ff8 (the auto save) … slot2_save30.ff8
 system_data.bin (title id 01006A800016E000)
 = system_data.bin (タイトル ID 01006A800016E000)
 
+gruntRushSaveFile (title id 0100ACF013E9A000)
+= gruntRushSaveFile (タイトル ID 0100ACF013E9A000)
+
 the exported .txt save
 = エクスポートした .txt のセーブ
 
@@ -59232,6 +59235,9 @@ The emulator's save folder: Kega Fusion keeps it next to the ROM or in its batte
 There is no room left in this bag.
 = この袋にはもう空きがありません。
 
+There is no room left in this save.
+= このセーブにはもう空きがありません。
+
 Time Attack
 = タイムアタック
 
@@ -66461,12 +66467,6 @@ Panessa Studios
 
 Arkham Knight HQ
 = Arkham Knight HQ
-
-Skul
-= Skul
-
-Riddler
-= リドラー
 
 BAK1Save<n>x<m>.sgd. Tick a Riddler Trophy, riddle, breakable object or bomb rioter to count it as done; what is already done stays done. An area shows up once you have been there. Leave one for yourself: the achievement comes with the last one found in the game. Close the game and turn off Steam cloud saves first.
 = BAK1Save<n>x<m>.sgd。リドラートロフィー、謎、壊せる物、爆弾暴徒にチェックを入れると完了扱いになります。すでに完了したものはそのままです。エリアは一度訪れると表示されます。1つは残しておいてください。実績はゲーム内で最後の1つを見つけたときに解除されます。先にゲームを終了し、Steamクラウドセーブをオフにしてください。

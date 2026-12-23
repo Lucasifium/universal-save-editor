@@ -9,11 +9,11 @@
 //! A bag keeps one record per stacking item, however many there are, and shows it over as many
 //! slots as the item's stack size asks for. So the most one can hold depends on the free slots.
 
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
-use crate::tree::{esc, Rules, TreeDoc};
+use crate::tree::{esc, insert_unique, Rules, TreeDoc};
 use hmac::{Hmac, Mac};
-use serde_json::Value;
+use serde_json::{Map, Value};
 use sha2::Sha256;
 use std::collections::HashMap;
 use std::sync::{Arc, LazyLock};
@@ -94,7 +94,7 @@ fn open(d: &[u8]) -> Option<Vec<u8>> {
     let mut p = d.get(HEADER..HEADER.checked_add(packed)?)?.to_vec();
     chacha(&mut p, &key(), d[NONCE..NONCE + 16].try_into().ok()?);
     sign(&p).verify_slice(&d[SIGNATURE..SIGNATURE + 32]).ok()?;
-    lz4_flex::block::decompress(&p, size).ok().filter(|b| b.len() == size)
+    super::lz4_block(&p, size).filter(|b| b.len() == size)
 }
 
 fn put(outer: &[u8], body: &[u8]) -> Vec<u8> {
@@ -124,7 +124,7 @@ struct Type {
 
 /// A field that is there: where its value starts, or the records it holds.
 enum Node {
-    At(usize),
+    At(usize, usize),
     One(Record),
     List(Vec<Record>),
 }
@@ -141,7 +141,7 @@ struct Body<'a> {
 impl<'a> Body<'a> {
     fn read(d: &'a [u8]) -> Option<Body<'a>> {
         fn text(d: &[u8], at: &mut usize) -> Option<String> {
-            let n = u32_at(d, *at)?;
+            let n = u32_at(d, *at).filter(|n| *n <= 256)?;
             let s = d.get(*at + 4..(*at + 4).checked_add(n)?)?;
             *at += 4 + n;
             String::from_utf8(s.to_vec()).ok()
@@ -151,7 +151,7 @@ impl<'a> Body<'a> {
         let mut types = vec![];
         for _ in 0..count {
             let name = text(d, &mut at)?;
-            let n = u16_at(d, at)?;
+            let n = u16_at(d, at).filter(|n| *n <= 1024)?;
             at += 2;
             let mut fields = vec![];
             for _ in 0..n {
@@ -180,6 +180,10 @@ impl<'a> Body<'a> {
     /// array or list still takes one byte.
     fn fields(&self, kind: usize, mask: usize, mut at: usize, depth: usize) -> Option<(Record, usize)> {
         let mut out = Record::new();
+        let bits = 8 * u16_at(self.d, mask.checked_sub(2)?)?;
+        if self.types.get(kind)?.fields.len() > bits {
+            return None;
+        }
         for (i, f) in self.types.get(kind)?.fields.iter().enumerate() {
             let there = self.d.get(mask + i / 8)? >> (i % 8) & 1 == 1;
             let list = matches!(f.kind, 3 | 6 | 7);
@@ -193,7 +197,7 @@ impl<'a> Body<'a> {
             let node = match f.kind {
                 0 | 2 => {
                     at += f.size;
-                    Node::At(at - f.size)
+                    Node::At(at - f.size, f.size)
                 }
                 1 | 3 => {
                     let head = if f.kind == 1 { 0 } else { 1 };
@@ -240,9 +244,10 @@ impl<'a> Body<'a> {
     }
 }
 
-fn place(r: &Record, name: &str) -> Option<usize> {
+/// Where a number of `size` bytes is.
+fn place(r: &Record, name: &str, size: usize) -> Option<usize> {
     match r.get(name)? {
-        Node::At(at) => Some(*at),
+        Node::At(at, n) if *n == size => Some(*at),
         _ => None,
     }
 }
@@ -300,9 +305,9 @@ impl Rules for Room {
     fn check(&self, ptr: &str, v: &Value, view: &Value) -> Result<(), String> {
         let Some((bag, stack)) = self.0.iter().find_map(|b| Some((b, b.items.iter().find(|i| i.0 == ptr)?.1))) else { return Ok(()) };
         let amount = |p: &str| view.pointer(p).and_then(Value::as_u64).unwrap_or(0);
-        let others: u64 = bag.items.iter().filter(|i| i.0 != ptr).map(|(p, s)| amount(p).div_ceil(*s)).sum();
+        let others: u64 = bag.items.iter().filter(|i| i.0 != ptr).map(|(p, s)| amount(p).div_ceil(*s)).fold(bag.fixed, u64::saturating_add);
         // One that is over already may go down.
-        let most = (bag.slots.saturating_sub(bag.fixed + others).max(1) * stack).max(amount(ptr));
+        let most = (bag.slots.saturating_sub(others).max(1) * stack).max(amount(ptr));
         match v.as_u64() {
             Some(n) if n > most => Err(format!("must be between 1 and {most}")),
             _ => Ok(()),
@@ -314,14 +319,14 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let body = open(d)?;
     let r = Body::read(&body)?;
     let u64_at = |at: usize| body.get(at..at + 8).map_or(0, |b| u64::from_le_bytes(b.try_into().unwrap()));
-    let u32_of = |rec: &Record, n: &str| place(rec, n).and_then(|at| u32_at(&body, at)).unwrap_or(0) as u32;
+    let u32_of = |rec: &Record, n: &str| place(rec, n, 4).and_then(|at| u32_at(&body, at)).unwrap_or(0) as u32;
     let mut b = Builder::new(&body);
 
-    let mut gear = vec![];
+    let mut gear = Map::new();
     let mut refine = |b: &mut Builder, rec: &Record| {
         let Some(it) = item(u32_of(rec, "_itemKey")).filter(|i| i.refine > 0) else { return };
-        let Some(at) = place(rec, "_enchantLevel").filter(|at| u16_at(&body, *at).is_some_and(|n| n as i64 <= it.refine)) else { return };
-        let row = unique(&mut gear, it.name);
+        let Some(at) = place(rec, "_enchantLevel", 2).filter(|at| u16_at(&body, *at).is_some_and(|n| n as i64 <= it.refine)) else { return };
+        let row = insert_unique(&mut gear, it.name, Value::Null);
         b.ranged(&["Gear", &row, "Refinement"], at, Kind::U16, 0, it.refine);
     };
     let equipment = r.block("EquipmentSaveData")?;
@@ -333,23 +338,23 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
 
     let mut bags = vec![];
     for bag in list(&r.block("InventorySaveData")?, "_inventorylist") {
-        let grown = place(bag, "_varyExpandSlotCount").and_then(|at| u16_at(&body, at)).unwrap_or(0) as u64;
-        let (group, slots) = match place(bag, "_inventoryKey").and_then(|at| u16_at(&body, at)) {
+        let grown = place(bag, "_varyExpandSlotCount", 2).and_then(|at| u16_at(&body, at)).unwrap_or(0) as u64;
+        let (group, slots) = match place(bag, "_inventoryKey", 2).and_then(|at| u16_at(&body, at)) {
             Some(1) => ("Resources", 0),
             Some(2) => ("Inventory", (INVENTORY.0 + grown).min(INVENTORY.1)),
             Some(8) => ("Storage", STORAGE),
             _ => continue,
         };
         let mut room = Bag { slots, fixed: 0, items: vec![] };
-        let mut seen = vec![];
+        let mut seen = Map::new();
         for rec in list(bag, "_itemList") {
             refine(&mut b, rec);
             let known = item(u32_of(rec, "_itemKey")).filter(|i| i.stack > 1);
-            let (Some(it), Some(at)) = (known, place(rec, "_stackCount")) else {
+            let (Some(it), Some(at)) = (known, place(rec, "_stackCount", 8)) else {
                 room.fixed += 1;
                 continue;
             };
-            let row = unique(&mut seen, it.name);
+            let row = insert_unique(&mut seen, it.name, Value::Null);
             let own_slots = slots > 0 && it.stack < 100_000;
             let most = if own_slots { (slots * it.stack).max(u64_at(at)) } else { UNCOUNTED };
             b.ranged(&[group, &row], at, Kind::U64, 1, most as i64);

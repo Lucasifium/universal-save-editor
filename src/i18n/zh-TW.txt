@@ -39808,6 +39808,9 @@ slot1_save01.ff8 (the auto save) … slot2_save30.ff8
 system_data.bin (title id 01006A800016E000)
 = system_data.bin（title id 01006A800016E000）
 
+gruntRushSaveFile (title id 0100ACF013E9A000)
+= gruntRushSaveFile（title id 0100ACF013E9A000）
+
 the exported .txt save
 = 匯出的 .txt 存檔
 
@@ -59264,6 +59267,9 @@ The emulator's save folder: Kega Fusion keeps it next to the ROM or in its batte
 There is no room left in this bag.
 = 這個背包已經沒有空位了。
 
+There is no room left in this save.
+= 這個存檔已經沒有空位了。
+
 Time Attack
 = 計時挑戰
 
@@ -66531,12 +66537,6 @@ Panessa Studios
 
 Arkham Knight HQ
 = Arkham Knight HQ
-
-Skul
-= Skul
-
-Riddler
-= 謎語人
 
 BAK1Save<n>x<m>.sgd. Tick a Riddler Trophy, riddle, breakable object or bomb rioter to count it as done; what is already done stays done. An area shows up once you have been there. Leave one for yourself: the achievement comes with the last one found in the game. Close the game and turn off Steam cloud saves first.
 = BAK1Save<n>x<m>.sgd。勾選謎語人獎盃、謎題、可破壞物或炸彈暴徒即視為已完成；已完成的保持不變。去過的區域才會顯示。請給自己留一個：成就會在遊戲中找到最後一個時解鎖。請先關閉遊戲並關閉 Steam 雲存檔。

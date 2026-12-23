@@ -112,7 +112,9 @@ fn character(b: &mut Builder, c: At) {
     }
     let mut seen: Vec<(String, i64)> = vec![];
     let mut keys = Map::new();
-    for it in c.list("ItemList") {
+    // A damaged file may list one item over and over.
+    let mut once = std::collections::HashSet::new();
+    for it in c.list("ItemList").into_iter().filter(|i| once.insert(i.s)) {
         let tag = it.text("Tag").unwrap_or_default();
         let n = it.int("StackSize").unwrap_or(1).max(1);
         if it.has("StackSize") {
@@ -180,6 +182,11 @@ pub fn companions(path: &Path, bytes: &[u8]) -> Vec<(PathBuf, Vec<u8>)> {
     }
     for (a, b) in pc.list("SkillList").into_iter().zip(them.list("SkillList")) {
         copy(a, b, "Rank");
+    }
+    for (a, b) in pc.list("ItemList").into_iter().zip(them.list("ItemList")) {
+        if a.text("Tag") == b.text("Tag") {
+            copy(a, b, "StackSize");
+        }
     }
     if new == old {
         return vec![];

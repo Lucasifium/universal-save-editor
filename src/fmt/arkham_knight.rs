@@ -228,11 +228,11 @@ fn solved(have: &HashSet<&str>, puzzle: &str, piece: &str) -> bool {
 }
 
 /// Writes the pickups ticked in `ticks` (one byte for each of `NAMES.items`) everywhere.
-fn put(outer: &[u8], ticks: &[u8]) -> Vec<u8> {
+fn put(outer: &[u8], ticks: &[u8]) -> Option<Vec<u8>> {
     let front = outer.len() - SIZE;
     let d = &outer[front..];
-    let Some(new) = places(d).and_then(|p| picked_up(d, &p, ticks)) else { return outer.to_vec() };
-    [&outer[..front], &new].concat()
+    let new = picked_up(d, &places(d)?, ticks)?;
+    Some([&outer[..front], &new].concat())
 }
 
 fn picked_up(d: &[u8], p: &Places, ticks: &[u8]) -> Option<Vec<u8>> {
@@ -328,7 +328,7 @@ pub fn parse(outer: &[u8]) -> Option<TreeDoc> {
     }
     let lists: Map<String, Value> = areas.iter().map(|a| (a.to_string(), found(a, |i| have[i]))).collect();
     let view = json!({"Game": {"Hours played": (f64::from(played) / 360.0).round() / 10.0}, "Riddler": lists});
-    let editable = areas.iter().enumerate().map(|(i, a)| (format!("/Riddler/{a}"), i)).collect();
+    let editable: HashMap<String, usize> = areas.iter().enumerate().map(|(i, a)| (format!("/Riddler/{a}"), i)).collect();
     let doc = TreeDoc::new(view, editable, KIND, Box::new(Riddler { outer: outer.to_vec(), have, areas }));
     Some(doc.with_note(tx("Close the game and turn off Steam cloud saves first.")))
 }
@@ -364,7 +364,7 @@ impl Backend for Riddler {
                 *t |= u8::from(i.area == self.areas[*leaf] && names.iter().any(|n| n == i.name));
             }
         }
-        Ok(put(&self.outer, &ticks))
+        put(&self.outer, &ticks).ok_or_else(|| tr("There is no room left in this save.").into())
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
@@ -490,6 +490,20 @@ mod tests {
 
     #[test]
     fn runs_of_edits_hold() {
-        crate::edit_fuzz::edits_hold("BAK1Save0x0.sgd", &sample(0), 8);
+        // The lists are ticked in turn, a few names more each time, and saved in between.
+        let mut d = sample(0);
+        for run in 1..9 {
+            let mut doc = parse(&d).unwrap();
+            let had = doc.view.clone();
+            let areas: Vec<String> = doc.view["Riddler"].as_object().unwrap().keys().cloned().collect();
+            for a in areas.iter().skip(run % 3).step_by(2) {
+                let all = found(a, |i| i % 8 < run || had["Riddler"][a].as_array().unwrap().iter().any(|n| n == NAMES.items[i].name));
+                doc.set(&format!("/Riddler/{a}"), all).unwrap();
+            }
+            d = doc.to_bytes().unwrap();
+            let again = parse(&d).unwrap();
+            assert_eq!(again.view, doc.view);
+            assert_eq!(again.to_bytes().unwrap(), d);
+        }
     }
 }
