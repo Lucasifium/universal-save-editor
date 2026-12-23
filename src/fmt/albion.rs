@@ -53,7 +53,7 @@ const SCHOOLS: [&[&str]; 4] = [
 fn items() -> &'static Choices {
     static ALL: OnceLock<Choices> = OnceLock::new();
     ALL.get_or_init(|| {
-        let named = include_str!("data/albion_items.txt").lines().filter_map(|l| l.split_once('\t')).filter_map(|(id, n)| Some((n.to_string(), id.parse().ok()?)));
+        let named = crate::packed_text!("fmt/data/albion_items.txt").lines().filter_map(|l| l.split_once('\t')).filter_map(|(id, n)| Some((n.to_string(), id.parse().ok()?)));
         Choices::new(&std::iter::once(("Empty".to_string(), 0)).chain(named).collect::<Vec<_>>())
     })
 }

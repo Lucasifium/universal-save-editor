@@ -44,7 +44,7 @@ const PACK_MOST: usize = 500;
 fn items() -> &'static Choices {
     static CELL: OnceLock<Choices> = OnceLock::new();
     CELL.get_or_init(|| {
-        let lines = include_str!("data/might_magic9_items.txt").lines();
+        let lines = crate::packed_text!("fmt/data/might_magic9_items.txt").lines();
         Choices::new(&lines.filter_map(|l| l.split_once('\t')).filter_map(|(i, n)| Some((n.to_string(), i.parse().ok()?))).collect::<Vec<_>>())
     })
 }
