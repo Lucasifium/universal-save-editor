@@ -375,4 +375,10 @@ mod tests {
         }
         assert!(parse(&seal(b"*GAMESTATE \r\n}\r\n".to_vec())).is_err());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("temple_save", &temple_save(), 30);
+    }
 }

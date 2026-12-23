@@ -14457,7 +14457,7 @@ Charisma
 = Carisma
 
 Charm
-= Amuleto
+= Encanto
 
 Charms
 = Amuletos
@@ -17928,9 +17928,6 @@ Obtained: Yellow Mystery Egg
 
 Ocarina
 = Ocarina
-
-Octopath Traveler (2018): these values are read from the save as it is.
-= Octopath Traveler (2018): estos valores se leen tal cual de la partida.
 
 Officers
 = Oficiales
@@ -27349,7 +27346,7 @@ ChuChu
 = ChuChu
 
 Cleared
-= Cleared
+= Superado
 
 Close the emulator first. Health is in quarter hearts, so 12 is three hearts. Changing the sword, shield or bracelets also sets the matching equipped flag. Each edited slot's sum is made again.
 = Cierra primero el emulador. La salud va en cuartos de corazón, así que 12 son tres corazones. Al cambiar la espada, el escudo o los brazaletes también se pone la marca de equipado correspondiente. La suma de cada ranura editada se vuelve a calcular.
@@ -49161,9 +49158,6 @@ savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange poi
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = Pantalla del juego: dinero, puntos de canje y los extras comprados (trajes, filtros de pantalla, munición infinita, archivos de la biblioteca) (edición de Steam); la partida se descifra y su suma de control se rehace. La antigua partida de Games for Windows Live no es compatible
 
-Research (0 not started, 1 done)
-= Investigación (0 sin empezar, 1 terminada)
-
 Finish all research
 = Terminar toda la investigación
 
@@ -58876,3 +58870,26 @@ Lip balance
 = Equilibrio en lip
 Manuals
 = Manuales
+Two-handed melee
+= Cuerpo a cuerpo a dos manos
+
+One-handed melee
+= Cuerpo a cuerpo a una mano
+
+Find traps and secret doors
+= Hallar trampas y puertas secretas
+
+Lockpick and disarm traps
+= Abrir cerraduras y desarmar trampas
+
+Divine Favor
+= Favor divino
+
+Smite
+= Castigo
+
+Wounding
+= Herir
+
+Equipped charm
+= Amuleto equipado

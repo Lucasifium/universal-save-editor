@@ -262,6 +262,8 @@ pub(crate) fn record_name(path: &str) -> String {
     let parts: Vec<&str> = path.split(['/', '\\']).filter(|s| !s.is_empty()).collect();
     let Some(last) = parts.last() else { return String::new() };
     let stem = last.strip_suffix(".dbr").or_else(|| last.strip_suffix(".DBR")).unwrap_or(last);
+    // Crafting materials: components of the three tiers, and the rest.
+    let stem = ["compa_", "compb_", "compc_", "craft_"].iter().find_map(|k| stem.strip_prefix(k)).filter(|s| !s.is_empty()).unwrap_or(stem);
     match parts.len() {
         0 | 1 => words(stem),
         n => format!("{}: {}", words(parts[n - 2]), words(stem)),
@@ -876,7 +878,7 @@ pub(crate) mod tests {
         assert_eq!(v.pointer("/Character/Money"), Some(&5000.into()));
         assert_eq!(v.pointer("/Character/Level"), Some(&12.into()));
         assert_eq!(v.pointer("/Attributes/Physique"), Some(&90.0.into()));
-        assert_eq!(v.pointer("/Inventory/Materia: Compa scrapmetal"), Some(&40.into()));
+        assert_eq!(v.pointer("/Inventory/Materia: Scrapmetal"), Some(&40.into()));
         assert_eq!(v.pointer("/Stash 1/Potions: Potion healtha01"), Some(&9.into()));
         assert_eq!(v.pointer("/Skills/Soldier: Blitz1"), Some(&5.into()));
         doc.set("/Character/Money", 5001.into()).unwrap();
@@ -970,6 +972,7 @@ pub(crate) mod tests {
     #[test]
     fn readable_record_names() {
         assert_eq!(record_name("records/skills/playerclass01/blitz1.dbr"), "Playerclass01: Blitz1");
+        assert_eq!(record_name("records/items/materia/compa_scrapmetal.dbr"), "Materia: Scrapmetal");
         assert_eq!(skill_name("records/skills/playerclass01/blitz1.dbr"), "Soldier: Blitz1");
         assert_eq!(skill_name("records/skills/playerclass09/_classtraining_class09.dbr"), "Oathkeeper: Mastery level");
         assert_eq!(skill_name("records/skills/playerclass42/x.dbr"), "Playerclass42: X");
