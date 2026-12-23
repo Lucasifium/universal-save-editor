@@ -1,0 +1,44 @@
+name = "Tomb Raider: Chronicles"
+tab = "Lara"
+accent = [120, 110, 170]
+kind = "Tomb Raider: Chronicles save"
+markers = ["/Lara/Small medipacks"]
+subtitle = '''A savegame file from the game folder. Medipacks, flares, weapons and ammo. Close the game first.'''
+tiles = [
+    ["Level name", "/Lara/Level name"],
+    ["Save number", "/Lara/Save number"],
+    ["Small medipacks", "/Lara/Small medipacks"],
+    ["Large medipacks", "/Lara/Large medipacks"],
+]
+
+[[sections]]
+title = "Lara"
+rows = [
+    ["Small medipacks", "/Lara/Small medipacks"],
+    ["Large medipacks", "/Lara/Large medipacks"],
+    ["Flares", "/Lara/Flares"],
+    ["Secrets found", "/Lara/Secrets found"],
+]
+
+[[sections]]
+title = "Weapons"
+rows = [
+    ["Uzis", "/Weapons/Uzis"],
+    ["Shotgun", "/Weapons/Shotgun"],
+    ["Grappling gun", "/Weapons/Grappling gun"],
+    ["HK gun", "/Weapons/HK gun"],
+    ["Revolver or Desert Eagle", "/Weapons/Revolver or Desert Eagle"],
+    ["Laser sight", "/Weapons/Laser sight"],
+    ["Binoculars or headset", "/Weapons/Binoculars or headset"],
+]
+
+[[sections]]
+title = "Ammo"
+rows = [
+    ["Uzi ammo", "/Ammo/Uzi ammo"],
+    ["Revolver or Desert Eagle ammo", "/Ammo/Revolver or Desert Eagle ammo"],
+    ["Shotgun normal ammo", "/Ammo/Shotgun normal ammo"],
+    ["Shotgun wideshot ammo", "/Ammo/Shotgun wideshot ammo"],
+    ["HK ammo", "/Ammo/HK ammo"],
+    ["Grappling gun ammo", "/Ammo/Grappling gun ammo"],
+]

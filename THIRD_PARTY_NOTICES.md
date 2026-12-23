@@ -445,6 +445,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [pirates_savegame_editor (Sid Meier's Pirates! save tables, read for facts)](https://github.com/jlangsdo/pirates_savegame_editor) | Langsdorf | no licence, facts only |
 | [Penumbra: Overture source (limits of health and battery, read for facts)](https://github.com/FrictionalGames/PenumbraOverture) | Frictional Games | GPL-3.0 |
 | [GenomeSDK-R (Risen skill order and stack kinds, read for facts)](https://github.com/AdanosGotoman/GenomeSDK-R) | AdanosGotoman | no licence, facts only |
+| [TR-SaveMaster (save layout of the first five Tomb Raider games, read for facts)](https://github.com/JulianOzelRose/TR-SaveMaster) | JulianOzelRose | no licence, facts only |
+| [dethrace (layout and checksum of the Carmageddon save, read for facts)](https://github.com/dethrace-labs/dethrace) | dethrace-labs | GPL-3.0 |
+| [Descent 3 (save file layout)](https://github.com/DescentDevelopers/Descent3) | Parallax Software and the Descent 3 contributors | GPL-3.0 |
 | [ScummVM Xeen engine (Might and Magic: World of Xeen save layout and item names)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
 | [ReMoM (Master of Magic save layout, retort and spell names)](https://github.com/jbalcomb/ReMoM) | jbalcomb | GPL-3.0 |
 | [TIE Fighter Pilot Editor (Star Wars: TIE Fighter pilot layout and craft names)](https://github.com/j-mathes/TIE-Fighter-Pilot-Editor) | j-mathes | GPL-3.0 |

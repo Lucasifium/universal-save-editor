@@ -36364,9 +36364,6 @@ Game screen: the player's credits, written to all three places the save keeps th
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = Экран игры: количество каждого оружия, костюма, аксессуара, пули и материала в инвентаре, с названиями предметов. Сохранение состоит из блоков, зашифрованных AES-256 (в новых версиях с HMAC в конце), и открывается и снова запечатывается за вас
 
-Game screen: the script variables of the save (chapter, quest and story flags) and the dialogue flags, edited in place; character attributes and items are in WORLD.SAV and are not covered
-= Экран игры: переменные скриптов сохранения (флаги глав, заданий и сюжета) и флаги диалогов, изменяются на месте; атрибуты и предметы персонажей находятся в WORLD.SAV и не охвачены
-
 Game screen: the squad's experience, each trooper's experience, kills, injuries and mission results, the doctrine points and the stars used
 = Экран игры: опыт отряда, опыт, убийства, ранения и результаты миссий каждого бойца, очки доктрины и использованные звёзды
 
@@ -55686,6 +55683,875 @@ FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade poin
 Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
 = Экран игры: здоровье, очки улучшений, патроны в оружии и количество каждого предмета с собой и в сундуке
 
+# ATOM RPG and more
+
+A .save file from the save folder. Gold, soul cores, ingots and health. Close the game first.
+= Файл .save из папки save. Золото, ядра душ, слитки и здоровье. Сначала закройте игру.
+Game screen: gold, soul cores, ingots and health
+= Экран игры: золото, ядра душ, слитки и здоровье
+A .profile file from the Save folder. Money, upgrade points and items. Close the game first.
+= Файл .profile из папки Save. Деньги, очки улучшений и предметы. Сначала закройте игру.
+Game screen: money, upgrade points and items
+= Экран игры: деньги, очки улучшений и предметы
+Knowledge fragments
+= Фрагменты знаний
+Ingots, tier 1
+= Слитки, уровень 1
+Ingots, tier 2
+= Слитки, уровень 2
+Ingots, tier 3
+= Слитки, уровень 3
+Highest health
+= Максимальное здоровье
+Shelly
+= Шелли
+Acceleration boots
+= Ускоряющие ботинки
+Holo Bombshells
+= Голограммы Bombshell
+Power enhancers
+= Усилители мощности
+
+# Jedi Knight and more
+
+A .jks file from the folder of a player. Shields, ammo, weapons and Force powers. Close the game first.
+= Файл .jks из папки игрока. Щиты, боеприпасы, оружие и силы. Сначала закройте игру.
+Game screen: shields, ammo, weapons and Force powers
+= Экран игры: щиты, боеприпасы, оружие и силы
+SAVE0 to SAVE7 from the SAVEGAME folder. Credits, rank and upgrades. Close the game first.
+= SAVE0–SAVE7 из папки SAVEGAME. Кредиты, ранг и улучшения. Сначала закройте игру.
+Game screen: credits, rank and upgrades
+= Экран игры: кредиты, ранг и улучшения
+A .blk file from the XBlades folder. Souls and skills. Close the game first.
+= Файл .blk из папки XBlades. Души и навыки. Сначала закройте игру.
+Game screen: souls and skills
+= Экран игры: души и навыки
+A .OverdoseSave file from the Saves folder. Gold. Close the game first.
+= Файл .OverdoseSave из папки Saves. Золото. Сначала закройте игру.
+Game screen: gold
+= Экран игры: золото
+Ayumi
+= Аюми
+Belial
+= Белиал
+Jedi rank
+= Ранг джедая
+Races finished
+= Завершённые гонки
+Places finished
+= Пройденные места
+Bacta tanks
+= Баки с бактой
+Rail charges
+= Рельсовые заряды
+Force Jump
+= Прыжок Силы
+Force Speed
+= Скорость Силы
+Force Seeing
+= Зрение Силы
+Force Pull
+= Притяжение Силы
+Force Healing
+= Исцеление Силы
+Force Persuasion
+= Убеждение Силы
+Force Blinding
+= Ослепление Силы
+Force Absorb
+= Поглощение Силы
+Force Protection
+= Защита Силы
+Force Throw
+= Бросок Силы
+Force Grip
+= Хватка Силы
+Force Lightning
+= Молния Силы
+Force Destruction
+= Разрушение Силы
+Deadly Sight
+= Смертельный взгляд
+Stormtrooper rifle
+= Винтовка штурмовика
+Bowcaster
+= Боукастер
+Imperial repeater
+= Имперский повторитель
+Rail detonator
+= Рельсовый детонатор
+Concussion rifle
+= Ударная винтовка
+Lightsaber
+= Световой меч
+BlasTech pistol
+= Пистолет БласТех
+Scoped rifle
+= Винтовка с прицелом
+Tusken prod
+= Тускенский шокер
+Carbonite gun
+= Карбонитовая пушка
+Sequencer charges
+= Последовательные заряды
+Offensive
+= Атака
+Force mana
+= Мана Силы
+<Steam library>\\steamapps\\common\\Jedi Knight Mysteries of the Sith\\player
+= <Steam library>\steamapps\common\Jedi Knight Mysteries of the Sith\player
+
+# Sonic Adventure DX and Worms
+
+SonicDX01.snc from the SAVEDATA folder. Rings, lives and upgrades. Close the game first.
+= SonicDX01.snc из папки SAVEDATA. Кольца, жизни и улучшения. Сначала закройте игру.
+Game screen: rings, lives and upgrades
+= Экран игры: кольца, жизни и улучшения
+SaveGame.xom from the game's save folder. Coins and shop items. Close the game first.
+= SaveGame.xom из папки сохранений игры. Монеты и товары магазина. Сначала закройте игру.
+Game screen: coins and shop items
+= Экран игры: монеты и товары магазина
+A .usa file from the Save folder. Coins. Close the game first.
+= Файл .usa из папки Save. Монеты. Сначала закройте игру.
+Shop
+= Магазин
+Black market rings
+= Кольца для чёрного рынка
+Emblems
+= Эмблемы
+Metal Sonic emblems
+= Эмблемы Метал Соника
+Story open
+= История открыта
+Light Speed Shoes
+= Световые ботинки
+Crystal Ring
+= Хрустальное кольцо
+Ancient Light
+= Древний свет
+Jet Anklet
+= Реактивный браслет
+Rhythm Badge
+= Значок ритма
+Shovel Claw
+= Коготь-лопата
+Fighting Gloves
+= Боевые перчатки
+Warrior Feather
+= Перо воина
+Long Hammer
+= Длинный молот
+Jet Booster
+= Реактивный ускоритель
+Laser Blaster
+= Лазерный бластер
+Power Rod
+= Мощная удочка
+Items unlocked
+= Открыто предметов
+Moustaches
+= Усы
+Voices
+= Голоса
+Game styles
+= Стили игры
+
+# Classic Tomb Raider and PAYDAY: The Heist
+
+A savegame file from the game folder. Medipacks, weapons and ammo. Close the game first.
+= Файл savegame из папки игры. Аптечки, оружие и боеприпасы. Сначала закройте игру.
+Game screen: medipacks, weapons and ammo
+= Экран игры: аптечки, оружие и боеприпасы
+A savegame file from the game folder. Medipacks, flares, weapons and ammo. Close the game first.
+= Файл savegame из папки игры. Аптечки, фальшфейеры, оружие и боеприпасы. Сначала закройте игру.
+Game screen: medipacks, flares, weapons and ammo
+= Экран игры: аптечки, фальшфейеры, оружие и боеприпасы
+save099.sav from the remote folder. Levels, kills and heists. Close the game first.
+= Файл save099.sav из папки remote. Уровни, убийства и ограбления. Сначала закройте игру.
+Game screen: levels, kills and heists
+= Экран игры: уровни, убийства и ограбления
+A .sav file from the saves folder. Ammo. Close the game first.
+= Файл .sav из папки saves. Боеприпасы. Сначала закройте игру.
+Game screen: ammo
+= Экран игры: боеприпасы
+A .sav file from the saves folder. Challenges. Close the game first.
+= Файл .sav из папки saves. Испытания. Сначала закройте игру.
+Game screen: challenges
+= Экран игры: испытания
+Assault
+= Штурм
+Technician
+= Техник
+Sentry gun
+= Турель
+Trip mine
+= Растяжка
+Total earned
+= Всего заработано
+Earned towards the next level
+= Заработано до следующего уровня
+Needed for the next level
+= Нужно до следующего уровня
+Times downed
+= Падений
+Times in custody
+= Задержаний
+Started
+= Начато
+Heists
+= Ограбления
+Medium
+= Средний
+Checkpoints
+= Контрольные точки
+Checkpoints with weapons
+= Контрольные точки с оружием
+Level name
+= Название уровня
+Save number
+= Номер сохранения
+Magnum ammo
+= Патроны для «Магнумов»
+Uzi ammo
+= Патроны для «Узи»
+Automatic pistol ammo
+= Патроны для автоматических пистолетов
+M16 ammo
+= Патроны для M16
+MP5 ammo
+= Патроны для MP5
+Desert Eagle ammo
+= Патроны для Desert Eagle
+HK ammo
+= Патроны для HK
+Revolver ammo
+= Патроны для револьвера
+Revolver or Desert Eagle
+= Револьвер или Desert Eagle
+Revolver or Desert Eagle ammo
+= Патроны для револьвера или Desert Eagle
+Shotgun normal ammo
+= Обычные патроны для дробовика
+Shotgun wideshot ammo
+= Патроны широкого разброса для дробовика
+Super grenades
+= Супергранаты
+Flash grenades
+= Световые гранаты
+Crossbow normal ammo
+= Обычные болты
+Crossbow poison ammo
+= Отравленные болты
+Crossbow explosive ammo
+= Взрывные болты
+Grappling gun ammo
+= Заряды для гарпуна-кошки
+Laser sight
+= Лазерный прицел
+Binoculars
+= Бинокль
+Binoculars or headset
+= Бинокль или гарнитура
+Lara
+= Лара
+
+# NecroVision and Unreal Tournament 2004
+
+Save.dat from the numbered folder of a save. Health, armor and ammo. Close the game first.
+= Save.dat из пронумерованной папки сохранения. Здоровье, броня и боеприпасы. Сначала закройте игру.
+SP_ and your profile name, ending in .uvx, from the Saves folder. Credits and career stats. Close the game first.
+= Файл SP_ с именем профиля и окончанием .uvx из папки Saves. Кредиты и статистика карьеры. Сначала закройте игру.
+Game screen: credits and career stats
+= Экран игры: кредиты и статистика карьеры
+Goals
+= Голы
+Matches
+= Матчи
+Gewehr 98 grenades
+= Гранаты для Gewehr 98
+SMLE grenades
+= Гранаты для SMLE
+Flare gun
+= Ракетница
+Vampire gun
+= Оружие вампиров
+Vampire gun shells
+= Дробь для оружия вампиров
+Vampire gun rockets
+= Ракеты для оружия вампиров
+Vampire gun fire
+= Огонь оружия вампиров
+Bayonets
+= Штыки
+Stick grenades
+= Гранаты-колотушки
+Stick grenade bundles
+= Связки гранат
+Mills bombs
+= Гранаты Миллса
+Gas grenades
+= Газовые гранаты
+Gas lamps
+= Газовые лампы
+M4 Carbine
+= M4 Carbine
+M249
+= M249
+RPG-7
+= RPG-7
+BAR 1918
+= BAR 1918
+Gewehr 98
+= Gewehr 98
+Luger
+= Luger
+MG 08-15
+= MG 08-15
+MP 18
+= MP 18
+SMLE
+= SMLE
+Unlimited
+= Без ограничений
+
+# Enslaved, Men of Valor and more
+
+The MAINSAVE file. Tech orbs and ammo. Close the game first.
+= Файл MAINSAVE. Техносферы и боеприпасы. Сначала закройте игру.
+Game screen: tech orbs and ammo
+= Экран игры: техносферы и боеприпасы
+A .usa file from the Save folder. Health, ammo and mission stats. Close the game first.
+= Файл .usa из папки Save. Здоровье, боеприпасы и статистика задания. Сначала закройте игру.
+Game screen: health, ammo and mission stats
+= Экран игры: здоровье, боеприпасы и статистика задания
+A .uvx file from the Saves folder. Career stats. Close the game first.
+= Файл .uvx из папки Saves. Статистика карьеры. Сначала закройте игру.
+Game screen: career stats
+= Экран игры: статистика карьеры
+SteelRats.sav from the SaveGames folder. Junk and riders. Close the game first.
+= Файл SteelRats.sav из папки SaveGames. Хлам и байкеры. Сначала закройте игру.
+Game screen: junk and riders
+= Экран игры: хлам и байкеры
+skill_manager.bin from the Epistory folder. Skill points. Close the game first.
+= Файл skill_manager.bin из папки Epistory. Очки навыков. Сначала закройте игру.
+Game screen: skill points
+= Экран игры: очки навыков
+Monkey
+= Манки
+Riders unlocked
+= Открытые байкеры
+Lisa
+= Лиза
+Jimmy
+= Джимми
+Randy
+= Рэнди
+Toshi
+= Тоши
+Tech orbs
+= Техносферы
+Combat upgrades
+= Улучшения боя
+Staff upgrades
+= Улучшения посоха
+Shield upgrades
+= Улучшения щита
+Plasma ammo
+= Плазменные заряды
+Stun ammo
+= Оглушающие заряды
+5.56 mm ammo
+= Патроны 5,56 мм
+7.62 mm NATO ammo
+= Патроны 7,62 мм НАТО
+7.62 mm belt ammo
+= Патроны 7,62 мм в ленте
+7.62 mm Warsaw Pact ammo
+= Патроны 7,62 мм Варшавского договора
+.45 ammo
+= Патроны .45
+M79 grenades
+= Гранаты для M79
+M79 buckshot
+= Картечь для M79
+RPG-7 rockets
+= Ракеты для РПГ-7
+
+# Harry Potter and the Chamber of Secrets
+
+A .usa file from the Save folder. Health, beans, potions and house points. Close the game first.
+= Файл .usa из папки Save. Здоровье, бобы, зелья и баллы факультетов. Сначала закройте игру.
+Game screen: health, beans, potions and house points
+= Экран игры: здоровье, бобы, зелья и баллы факультетов
+Save0.usa in the folder of each slot
+= Save0.usa в папке каждого слота
+Wiggenweld potions
+= Зелья «Виггенвельд»
+Wiggentree bark
+= Кора рябины «Вигген»
+Flobberworm mucus
+= Слизь флоббер-червя
+
+# Omikron, Binary Domain and Iron Marines
+
+The GAMES file from the IAM folder. Seteks, magic rings and character attributes. Close the game first.
+= Файл GAMES из папки IAM. Сетеки, магические кольца и характеристики персонажа. Сначала закройте игру.
+Game screen: seteks, magic rings and character attributes
+= Экран игры: сетеки, магические кольца и характеристики персонажа
+A playdata file from the savedata folder. Credits. Close the game first.
+= Файл playdata из папки savedata. Кредиты. Сначала закройте игру.
+Game screen: credits
+= Экран игры: кредиты
+The registry values of Iron Marines. Tech points and credits. Close the game first.
+= Значения реестра Iron Marines. Очки технологий и кредиты. Сначала закройте игру.
+Game screen: tech points and credits
+= Экран игры: очки технологий и кредиты
+Seteks
+= Сетеки
+Magic rings
+= Магические кольца
+Body resistance
+= Стойкость тела
+Fight experience
+= Опыт рукопашного боя
+Saved games
+= Сохранённые игры
+Newest save
+= Последнее сохранение
+Dan
+= Дэн
+
+# Enslaved, Men of Valor and more
+
+The game.ssv file from the folder of a save. Cash, ammo, armor and weapons. Close the game first.
+= Файл game.ssv из папки сохранения. Деньги, боеприпасы, броня и оружие. Сначала закройте игру.
+Game screen: cash, ammo, armor and weapons
+= Экран игры: деньги, боеприпасы, броня и оружие
+The game.ssv file from the folder of a save. Mana, ammo, weapons and spells. Close the game first.
+= Файл game.ssv из папки сохранения. Мана, боеприпасы, оружие и заклинания. Сначала закройте игру.
+Game screen: mana, ammo, weapons and spells
+= Экран игры: мана, боеприпасы, оружие и заклинания
+The Save.usa file from a folder in Saves. Ammo. Close the game first.
+= Файл Save.usa из папки внутри Saves. Боеприпасы. Сначала закройте игру.
+Save.usa in the folder of each save
+= Save.usa в папке каждого сохранения
+Pipe
+= Труба
+Bazooka
+= Базука
+Gas
+= Газ
+.308 rounds
+= Патроны .308
+Jacket
+= Куртка
+Leg armor
+= Защита ног
+Heavy helmet
+= Тяжёлый шлем
+Heavy jacket
+= Тяжёлая куртка
+Heavy leg armor
+= Тяжёлая защита ног
+Mana and ammo
+= Мана и боеприпасы
+Offensive mana
+= Атакующая мана
+Defensive mana
+= Защитная мана
+Storm Bow arrows
+= Стрелы для Штормового лука
+Phoenix Bow arrows
+= Стрелы для Лука феникса
+Hellstaff ammo
+= Заряды Адского посоха
+Flying Fist
+= Летящий кулак
+Hellstaff
+= Адский посох
+Magic missiles
+= Магические снаряды
+Storm Bow
+= Штормовой лук
+Phoenix Bow
+= Лук феникса
+Firewall
+= Огненная стена
+Sphere of Annihilation
+= Сфера уничтожения
+Iron Doom
+= Железный рок
+Tome of Power
+= Том силы
+Ring of Repulsion
+= Кольцо отталкивания
+Lightning Shield
+= Щит молний
+Morph Ovum
+= Яйцо превращения
+Meteor Swarm
+= Метеоритный рой
+Glock
+= Глок
+
+# Gothic
+
+The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
+= Файл мира, в котором вы находитесь, например WORLD.SAV, из папки сохранения. Характеристики, очки обучения и предметы. Сначала закройте игру.
+Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
+= Экран игры: характеристики, опыт, очки обучения и предметы из файла мира; переменные скриптов из SAVEDAT.SAV
+the world file and SAVEDAT.SAV in the folder of each save
+= файл мира и SAVEDAT.SAV в папке каждого сохранения
+Torches
+= Факелы
+The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
+= Файл мира, в котором вы находитесь, например NEWWORLD.SAV, из папки сохранения. Характеристики, очки обучения и предметы. Сначала закройте игру.
+
+# Miasmata
+
+The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.
+= Файл saves.dat. Потребности, лекарства и фляга в каждом сохранении. Сначала закройте игру.
+Game screen: needs, medicine and the canteen in every save
+= Экран игры: потребности, лекарства и фляга в каждом сохранении
+Saved at
+= Сохранено
+Canteen
+= Фляга
+Basic Medicine
+= Простое лекарство
+Extra Strength Medicine
+= Сильное лекарство
+Mental Stimulant
+= Ментальный стимулятор
+Adrenaline Stimulant
+= Адреналиновый стимулятор
+Clarity Tonic
+= Тоник ясности
+Herculean Tonic
+= Геркулесов тоник
+Agent X
+= Агент X
+Agent Y
+= Агент Y
+Agent Z
+= Агент Z
+
+C:\\Program Files (x86)\\Groove Games\\Land of the Dead\\Saves
+= C:\Program Files (x86)\Groove Games\Land of the Dead\Saves
+
+Windows: the registry; Linux: ~/.config/unity3d
+= Windows: реестр; Linux: ~/.config/unity3d
+
+Ironhide - Iron Marines.reg (exported for you)
+= Ironhide - Iron Marines.reg (экспортируется за вас)
+
+# Descent 3
+
+A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close the game first.
+= Файл saveg из папки savegame. Щиты, энергия, оружие и боеприпасы. Сначала закройте игру.
+Game screen: shields, energy, weapons and ammo
+= Экран игры: щиты, энергия, оружие и боеприпасы
+Laser
+= Лазер
+Vauss Cannon
+= Пушка Vauss
+Microwave Cannon
+= Микроволновая пушка
+Plasma Cannon
+= Плазменная пушка
+Fusion Cannon
+= Термоядерная пушка
+Super Laser
+= Суперлазер
+Mass Driver
+= Масс-драйвер
+Napalm Cannon
+= Напалмовая пушка
+EMD Gun
+= Пушка EMD
+Omega Cannon
+= Пушка «Омега»
+Concussion missiles
+= Ударные ракеты
+Homing missiles
+= Самонаводящиеся ракеты
+Impact Mortars
+= Ударные мины
+Smart missiles
+= Умные ракеты
+Mega missiles
+= Мегаракеты
+Frag missiles
+= Осколочные ракеты
+Guided missiles
+= Управляемые ракеты
+Napalm rockets
+= Напалмовые ракеты
+Cyclone missiles
+= Ракеты «Циклон»
+Black Shark missiles
+= Ракеты Black Shark
+
+# Duke Nukem 3D
+
+A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
+= Файл GAME из Atomic Edition. Здоровье, броня, боеприпасы, оружие и предметы. Сначала закройте игру.
+Game screen: health, armor, ammo, weapons and items
+= Экран игры: здоровье, броня, боеприпасы, оружие и предметы
+Duke
+= Дюк
+Episode
+= Эпизод
+Chaingun Cannon
+= Цепная пушка
+Pipebombs
+= Трубные бомбы
+Shrinker
+= Уменьшитель
+Devastator
+= Опустошитель
+Laser Tripbombs
+= Лазерные мины
+Freezethrower
+= Замораживатель
+Expander
+= Расширитель
+Portable Medkit
+= Переносная аптечка
+Steroids
+= Стероиды
+Holoduke
+= Голодюк
+Night Vision Goggles
+= Очки ночного видения
+Scuba Gear
+= Акваланг
+Protective Boots
+= Защитные ботинки
+
+# Redneck Rampage
+
+A GAME file from the game folder. Health, ammo, weapons and items. Close the game first.
+= Файл GAME из папки игры. Здоровье, боеприпасы, оружие и предметы. Сначала закройте игру.
+Game screen: health, ammo, weapons and items
+= Экран игры: здоровье, боеприпасы, оружие и предметы
+Leonard
+= Леонард
+Alien Arm Gun
+= Наручная пушка пришельцев
+Whiskey
+= Виски
+Moonshine
+= Самогон
+Cow Pies
+= Коровьи лепёшки
+Snorkel
+= Дыхательная трубка
+Hip Waders
+= Болотные сапоги
+
+# Shadow Warrior (1997)
+
+A GAME file from the game folder. Health, armor, ammo, weapons and items. Close the game first.
+= Файл GAME из папки игры. Здоровье, броня, боеприпасы, оружие и предметы. Сначала закройте игру.
+Riot Gun
+= Штурмовой дробовик
+Sticky Bombs
+= Липкие бомбы
+Guardian Head
+= Голова стража
+Ripper Heart
+= Сердце потрошителя
+Gas Bombs
+= Газовые бомбы
+Flash Bombs
+= Световые бомбы
+Uzi
+= Узи
+Missile Launcher
+= Ракетомёт
+Grenade Launcher
+= Гранатомёт
+Rail Gun
+= Рельсотрон
+Smoke Bomb
+= Дымовая бомба
+Night Vision
+= Ночное видение
+Caltrops
+= Чеснок
+
+# Shadow Warrior (1997)
+
+ADAM
+= АДАМ
+EVE
+= ЕВА
+First Aid Kits
+= Аптечки
+EVE Hypos
+= Шприцы с ЕВОЙ
+Pistol Rounds
+= Пистолетные патроны
+Armor-Piercing Pistol Rounds
+= Бронебойные пистолетные патроны
+Antipersonnel Pistol Rounds
+= Противопехотные пистолетные патроны
+Auto Rounds
+= Автоматные патроны
+Armor-Piercing Auto Rounds
+= Бронебойные автоматные патроны
+Antipersonnel Auto Rounds
+= Противопехотные автоматные патроны
+00 Buck
+= Картечь 00
+Electric Buck
+= Электрическая картечь
+Exploding Buck
+= Взрывная картечь
+Phosphorus Buck
+= Фосфорная картечь
+Solid Slugs
+= Пулевые патроны
+Frag Grenades
+= Осколочные гранаты
+Proximity Mines
+= Мины с датчиком движения
+Heat-Seeking RPGs
+= Самонаводящиеся РПГ
+Heat-Seeking Rockets
+= Самонаводящиеся ракеты
+Liquid Nitrogen
+= Жидкий азот
+Electric Gel
+= Электрогель
+Steel-Tip Bolts
+= Болты со стальным наконечником
+Incendiary Bolts
+= Зажигательные болты
+Trap Bolts
+= Болты-ловушки
+Film
+= Плёнка
+Automatic Hack Tools
+= Автовзломщики
+Brass Tube
+= Латунная трубка
+Chlorophyll Solution
+= Раствор хлорофилла
+Distilled Water
+= Дистиллированная вода
+Empty Hypo
+= Пустой шприц
+Enzyme Sample
+= Образец фермента
+Glue
+= Клей
+Kerosene
+= Керосин
+Rubber Hose
+= Резиновый шланг
+Shell Casing
+= Гильза
+Screw
+= Винт
+Drill Fuel
+= Топливо для бура
+Rivets
+= Заклёпки
+Heavy Rivets
+= Тяжёлые заклёпки
+Trap Rivets
+= Заклёпки-ловушки
+.50 Caliber Rounds
+= Патроны калибра .50
+Armor-Piercing .50 Caliber Rounds
+= Бронебойные патроны калибра .50
+Antipersonnel .50 Caliber Rounds
+= Противопехотные патроны калибра .50
+Trap Spears
+= Гарпуны-ловушки
+Rocket Spears
+= Реактивные гарпуны
+Remote Hack Darts
+= Дротики удалённого взлома
+Auto-Hack Darts
+= Дротики автовзлома
+Mini-Turrets
+= Мини-турели
+Laser Cells
+= Лазерные батареи
+Thermal Cells
+= Тепловые батареи
+Burst Cells
+= Импульсные батареи
+Money, ADAM, health, EVE, ammo and supplies in the level you saved in. Close the game first.
+= Деньги, АДАМ, здоровье, ЕВА, боеприпасы и припасы на уровне, где вы сохранились. Сначала закройте игру.
+Game screen: money, ADAM, EVE, health, ammo, supplies and the invention components
+= Экран игры: деньги, АДАМ, ЕВА, здоровье, боеприпасы, припасы и компоненты для изобретений
+
+# Dino Crisis 2
+
+A SAVE file from the game folder. Health, extinction points, ammo and items. Close the game first.
+= Файл SAVE из папки игры. Здоровье, очки вымирания, боеприпасы и предметы. Сначала закройте игру.
+Game screen: health, extinction points, ammo and items
+= Экран игры: здоровье, очки вымирания, боеприпасы и предметы
+Extinction points
+= Очки вымирания
+Regina's health
+= Здоровье Регины
+Dylan's health
+= Здоровье Дилана
+Rocket Launcher
+= Ракетница
+Solid Cannon
+= Импульсная пушка
+Flame Launcher
+= Огнемёт
+Submachine Gun
+= Пистолет-пулемёт
+Needle Gun
+= Игломёт
+Aqua Grenade
+= Подводная граната
+Shockwave
+= Ударная волна
+Chainmine
+= Цепная мина
+Hemostat
+= Кровоостанавливающее
+Small Med Pak
+= Малая аптечка
+Medium Med Pak
+= Средняя аптечка
+Large Med Pak
+= Большая аптечка
+Resuscitation Pak
+= Реанимационный набор
+
+# Warcraft II: Tides of Darkness
+
+A .SAV file from the game folder of the DOS version. Gold, lumber and oil. Close the game first.
+= Файл .SAV из папки игры версии для DOS. Золото, древесина и нефть. Сначала закройте игру.
+Game screen: gold, lumber and oil
+= Экран игры: золото, древесина и нефть
+Lumber
+= Древесина
+
+# The Godfather: The Game
+
+A save file from the folder of the same name. Its name is the date and time. Money. Close the game first.
+= Файл сохранения из папки с тем же именем. Имя — это дата и время. Деньги. Сначала закройте игру.
+
+# Need for Speed: Underground
+
+A .ugd file from the NFS Underground folder. Money. Close the game first.
+= Файл .ugd из папки NFS Underground. Деньги. Сначала закройте игру.
+
+# FlatOut 2
+
+A player001.sav file from the Savegame folder. Money. Close the game first.
+= Файл player001.sav из папки Savegame. Деньги. Сначала закройте игру.
 <name>.hws from the saves folder in the game's folder. Each player's class, money, lives, health, mana and potion, the difficulty and the modifiers. Close the game first.
 = <имя>.hws из папки saves в папке игры. Класс, деньги, жизни, здоровье, мана и зелье каждого игрока, сложность и модификаторы. Сначала закройте игру.
 

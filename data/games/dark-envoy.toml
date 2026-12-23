@@ -1,0 +1,33 @@
+name = "Dark Envoy"
+tab = "Loot"
+accent = [90, 80, 160]
+kind = "Dark Envoy save"
+markers = ["/Loot/Gold"]
+subtitle = '''A .save file from the save folder. Gold, soul cores, ingots and health. Close the game first.'''
+tiles = [
+    ["Gold", "/Loot/Gold"],
+    ["Soul cores", "/Loot/Soul cores"],
+    ["Knowledge fragments", "/Loot/Knowledge fragments"],
+]
+
+[[sections]]
+title = "Loot"
+rows = [
+    ["Gold", "/Loot/Gold"],
+    ["Soul cores", "/Loot/Soul cores"],
+    ["Knowledge fragments", "/Loot/Knowledge fragments"],
+    ["Ingots, tier 1", "/Loot/Ingots, tier 1"],
+    ["Ingots, tier 2", "/Loot/Ingots, tier 2"],
+    ["Ingots, tier 3", "/Loot/Ingots, tier 3"],
+]
+
+[[tables]]
+title = "Party"
+path = "/Party"
+cols = [
+    ["Level", "/Level"],
+    ["Health", "/Health"],
+    ["Highest health", "/Highest health"],
+    ["Attribute points", "/Attribute points"],
+    ["Skill points", "/Skill points"],
+]
