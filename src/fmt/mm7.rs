@@ -285,7 +285,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         for &(label, off, kind, lo, hi) in g.row {
             // A lich in VIII resists mind and body with 65,000, which the game shows as immune.
             if label.ends_with("resistance") && d.get(c + off..c + off + 2).is_some_and(|v| u16::from_le_bytes([v[0], v[1]]) >= 65_000) {
-                b.info(&[at[0], at[1], label], "Immune");
+                b.info(&[at[0], at[1], label], crate::i18n::tx("Immune"));
                 continue;
             }
             b.ranged(&[at[0], at[1], label], c + off, kind, lo, hi);

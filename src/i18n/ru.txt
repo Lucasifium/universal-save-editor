@@ -40163,7 +40163,7 @@ Potence
 = Potence
 
 Presence
-= Presence
+= Присутствие
 
 Protean
 = Protean
@@ -61900,3 +61900,120 @@ Emblems
 
 Lisa
 = Лиза
+
+Opened
+= Доступно
+
+Freezer ammo
+= Заряды замораживателя
+
+Rack
+= Стеллаж
+
+Immune
+= Иммунитет
+
+Fists
+= Кулаки
+
+Thrown
+= Метательное
+
+Camera
+= Фотоаппарат
+
+Gift
+= Подарок
+
+Detonator
+= Детонатор
+
+Changes on its own
+= Меняется само
+
+All done
+= Все пройдены
+
+Sunny
+= Солнечно
+
+Cloudy
+= Облачно
+
+Rainy
+= Дождливо
+
+Foggy
+= Туманно
+
+Extra sunny
+= Очень солнечно
+
+Hurricane
+= Ураган
+
+Extra sunny (Los Santos)
+= Очень солнечно (Los Santos)
+
+Sunny (Los Santos)
+= Солнечно (Los Santos)
+
+Extra sunny with smog (Los Santos)
+= Очень солнечно, смог (Los Santos)
+
+Sunny with smog (Los Santos)
+= Солнечно, смог (Los Santos)
+
+Cloudy (Los Santos)
+= Облачно (Los Santos)
+
+Sunny (San Fierro)
+= Солнечно (San Fierro)
+
+Extra sunny (San Fierro)
+= Очень солнечно (San Fierro)
+
+Cloudy (San Fierro)
+= Облачно (San Fierro)
+
+Rainy (San Fierro)
+= Дождливо (San Fierro)
+
+Foggy (San Fierro)
+= Туманно (San Fierro)
+
+Sunny (Las Venturas)
+= Солнечно (Las Venturas)
+
+Extra sunny (Las Venturas)
+= Очень солнечно (Las Venturas)
+
+Cloudy (Las Venturas)
+= Облачно (Las Venturas)
+
+Extra sunny (countryside)
+= Очень солнечно (сельская местность)
+
+Sunny (countryside)
+= Солнечно (сельская местность)
+
+Cloudy (countryside)
+= Облачно (сельская местность)
+
+Rainy (countryside)
+= Дождливо (сельская местность)
+
+Extra sunny (desert)
+= Очень солнечно (пустыня)
+
+Sunny (desert)
+= Солнечно (пустыня)
+
+Sandstorm (desert)
+= Песчаная буря (пустыня)
+
+Tower
+= Башня
+
+Defensive
+= Защита
