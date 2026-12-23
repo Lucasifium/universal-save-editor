@@ -1,0 +1,530 @@
+2	Poor Sword
+5	Shaba Couta
+7	Scramasax
+9	Imperial Sword
+12	Mercenary Sword
+15	Mortuary Sword
+17	Saber
+18	Scimitar
+21	Flamberge
+22	The Chopper
+26	Stiletto
+29	Elite Dagger
+32	Baselard
+33	Chedian Dirk
+34	Throwing Dagger
+36	Hatchet
+37	Combat Axe
+38	Battle Witch
+39	Storm Axe
+40	Throwing Axe
+41	Student's Bow
+42	Cavalry Bow
+43	Coward's Bow
+48	Composite Bow
+50	Dark Bow
+51	Deadman's Crossbow
+55	Thjoradric Arbalest
+56	Crude Spear
+57	Sergeant's Spear
+58	Abli Duta
+59	Pike
+60	Imperial Spear
+61	Halberd
+62	Ronenguard Bill
+63	Yagar Axe
+64	Regimental Halberd
+65	Laga Couta
+66	Bone Club
+67	Crude Mace
+68	Spiked Club
+69	Dragon Club
+70	Thjoradric Mace
+71	Flail
+72	Horseman's Flail
+73	Morning Star
+74	War Star
+75	Imperial Star
+76	Wooden Staff
+77	Tournament Staff
+78	Steel Staff
+79	Monastic Staff
+80	Truth Staff
+81	Hammer
+82	Dwarven Hammer
+83	Pondata
+84	Dragon Hammer
+85	Trellborg Hammer
+86	Arming Doublet
+87	Padded Leather
+88	Hardened Leather
+89	Beldonian Hard Leather
+90	Scaled Leather
+91	Imperial Scale
+92	Brigandine
+93	Combat Brigandine
+94	Brigan der Combit
+95	Aklean Bouila
+96	Butted Chain
+97	Rivited Chain
+98	Iron Chain
+99	Steel Chain
+100	Chain Haubergeon
+101	Chain Hauberk
+102	Chedian Chain
+103	Chain Harness
+104	Lachmon Hauberk
+105	Trigvanian Mail
+108	Ronenguard Plate
+109	Field Plate
+110	Full Plate
+111	Paladin's Plate
+112	Heavy Plate
+113	Thjoradric Plate
+114	Imperial Harness
+115	Dark Plate
+116	Coif
+117	Plain Helm
+119	Barbute Helm
+120	Loaf Helm
+121	Bascinet
+122	Sallet
+123	Dragon Helm
+124	Imperial Helm
+125	Jarl's Helm
+126	Leather Boots
+127	Hardened Boots
+128	Chain Boots
+129	Ronenguard Boots
+130	Steel Boots
+131	Sabaton
+132	Prote der Fatta
+133	Leather Gloves
+134	Leather Gauntlets
+135	Mail Gauntlets
+136	Steel Gauntlets
+137	Exceptional Mail Gauntlets
+138	Superior Steel Gauntlets
+139	Prote der Hanne
+140	Processional Gauntlets
+141	Magreeb Gauntlets
+142	Footman's Buckler
+143	Small Shield
+144	Kite Shield
+145	Heater
+146	Pavise
+147	Ronenguard Shield
+148	Prote der Solle
+149	Haklea Shovis
+150	Peasant Belt
+151	Fancy Belt
+152	Soldier's Belt
+153	Regal Belt
+154	Dragon Belt
+155	Iron Ring
+156	Gold Ring
+157	Puzzle Ring
+158	Pearl Ring
+159	Diamond Ring
+160	Bronze Amulet
+161	Platinum Amulet
+162	Gemmed Amulet
+163	Warrior Amulet
+164	Thjoradric Amulet
+175	Sing Sword
+176	Excala Banna
+178	Mevan Sword
+179	Jorhgamesh
+180	Black's Heart
+181	Integris
+182	Bloodaxe
+183	Sygnir
+184	Everstrike
+185	Trolleri
+186	Tillhygge
+187	Kraftig Bage
+188	Blackpowder
+189	Gungnir
+190	Formanir
+191	Einherjar
+192	Stouka Couta
+193	Vanir's Hammer
+194	Blutterbunger
+195	Manarus
+196	Samarjit
+197	Thjorad
+198	Spencer's Obedience
+199	Mjulnir
+200	Igdrasine
+201	Poltergeist
+202	Swordsbane
+203	Witchbane
+204	Brongnoker
+205	Walking Boots
+206	Laet'ax
+207	Arrowfoe
+208	Hubris
+209	Weregild
+210	Soulband
+211	Sturkabygel
+212	Lubricious
+213	The Green Man
+214	Mountbatten
+215	Pendant of the Spheres
+216	Fizbin of Misfortune
+217	Screever
+218	Fre's Heart
+219	Prize Gladius
+220	Prize Plate
+221	Prize Skullcap
+222	Prize Ring
+223	Prize Shield
+224	Broderick's Two-handed Sword
+225	Broderick's Hauberk
+226	Broderick's Helm
+227	Broderick's Gloves
+228	Broderick's Amulet
+229	Death Hammer
+230	Death Cuirass
+231	Death Cap
+232	Death Ring
+233	Death Boots
+234	Fre's Smooth Mace
+235	Fre's Ring
+236	Fre's Helm
+237	Fre's Gloves
+238	Fre's Chain Boots
+239	Green Stone
+240	Lock of Hair
+241	Tree of Life
+242	Verhoffin's Book (242)
+243	Verhoffin's Book (243)
+244	Book Key
+245	Lich Instructions (245)
+246	Elixir of Defedation
+247	Love Letter
+248	Ludwig's Manuscript
+249	Keg of Strange Brew
+250	Black Orb of Knowledge
+251	Scroll of Bad News
+252	Orb of Linking
+253	Cure Wounds
+254	Magic Potion
+255	Cure Weakness
+256	Cure Disease
+257	Awaken
+258	Cure Poison
+259	Haste (259)
+260	Bless (260)
+261	Red Stone
+262	Remove Fear
+263	Remove Curse
+264	Might Boost
+265	Magic Boost
+266	Endurance Boost
+267	Accuracy Boost
+268	Speed Boost
+269	Luck Boost
+270	Cure Paralysis
+271	Flaming Potion
+272	Freezing Potion
+273	Vampiric Potion
+274	Shocking Potion
+275	Divine Cure
+276	Divine Power
+277	Divine Restoration
+278	Pure Might
+279	Pure Magic
+280	Pure Endurance
+281	Pure Accuracy
+282	Pure Speed
+283	Pure Luck
+284	Slaying Potion
+285	Blade Skill
+286	Bow Skill
+287	Cudgel Skill
+288	Spear Skill
+289	Armsmaster Skill
+290	Unarmed Skill
+291	Armor Skill
+292	Shield Skill
+293	Dodge Skill
+294	Elemental Skill
+295	Light Skill
+296	Dark Skill
+297	Spirit Skill
+298	Disarm Trap Skill
+299	Merchant Skill
+300	Perception Skill
+301	Repair Item Skill
+302	Identify Item Skill
+303	Identify Monster Skill
+304	Body Building Skill
+305	Learning Skill
+306	Meditation Skill
+307	Thrown Skill
+308	Resist Death
+309	Pain Reflection
+310	Power Draw
+312	Dark Grasp
+313	Wound
+314	Spell Reaver
+315	Death's Touch
+316	Transfusion
+317	Fear
+318	Curse
+319	Poison
+320	Enchant Item
+321	Town Portal
+322	Poison Cloud
+323	Lloyd's Beacon
+324	Chain Lightning
+325	Column of Fire
+326	Elemental Blast
+327	Elemental Protection
+328	Magic Mine
+329	Arms of Earth
+330	Wrath of the Bugs!
+331	Meteor Shower
+332	Fleet Foot
+333	Bless (333)
+334	Heal
+335	Turn Undead
+336	Faith
+337	Regeneration
+338	Paralyze
+339	Shared Life
+340	Resurrection
+341	Divine Intervention
+342	Haste (342)
+343	Enrage
+344	Phantom Fighter
+345	Souldrinker
+346	Sparks
+347	Eye of the Storm
+349	Elemental Bolt
+350	Purify
+351	Natural Armor
+352	Disease
+353	Elemental Aura
+354	Stone of Earth
+355	Lightning Stone
+356	Fire Stone
+357	Elemental Stone
+358	Jar
+359	Lump of Elemental Thjorad
+360	Chunk of Elemental Thjorad
+361	Lode of Elemental Thjorad
+362	Wooden Sword
+363	Wooden Shield
+364	Fur Cap
+365	Cloth Gloves
+366	Fuzzy Slippers
+367	Quilted Armor
+368	Saint's Relic
+369	The Golden Honk
+370	Dolly
+371	Farmer's Plow
+372	Midwife's Bag of Herbs
+373	Basket of Food
+375	Kira's Shield
+378	Elixir Ingredients
+379	Broken Jar
+380	Basilisk Skin
+390	Crona Kiga
+391	Book of Rules
+392	Writ of Fate (392)
+393	Writ of Fate (393)
+394	Writ of Fate (394)
+395	Dragon
+396	Capstone of Order
+397	Gospel of Honk
+398	Broken Slag Extractor
+399	Slag Extractor
+400	Victory Certificate
+401	Peace Treaty
+402	Mine Stone
+403	Meteor Stone
+404	Flint Stone
+405	Scroll of Earth
+419	Letter (419)
+420	Feather Fall
+421	Wizard Eye
+422	Torchlight
+423	Eye of Leggib
+424	Invoice (424)
+425	Letter (425)
+426	Memo
+427	Invoice (427)
+428	Letter (428)
+429	Wanted Poster
+430	Ritual of Consecration
+431	Soul Jar
+432	Letter (432)
+433	Letter (433)
+434	Letter (434)
+435	Textbook (435)
+436	Textbook (436)
+437	Textbook (437)
+438	Textbook (438)
+439	Letter (439)
+440	Letter (440)
+441	Letter (441)
+442	Letter (442)
+443	Letter (443)
+444	Letter (444)
+445	Accountant's Key
+446	Visitor's Pass
+447	Lich Instructions (447)
+448	Training Memo
+449	Book (449)
+450	Post (450)
+451	Letter (451)
+452	Invoice (452)
+453	Letter (453)
+454	Pamphlet
+455	Letter (455)
+456	Post (456)
+457	Letter (457)
+458	The Study of Poltergeist
+459	Letter (459)
+460	Letter (460)
+461	Post (461)
+462	Post (462)
+463	Letter (463)
+464	Poem
+465	Letter (465)
+466	Letter (466)
+467	Letter (467)
+468	Invoice (468)
+469	Letter (469)
+470	Prayer
+471	Letter (471)
+472	Letter (472)
+473	Post (473)
+474	Letter (474)
+475	Post (475)
+476	Letter (476)
+477	Invoice (477)
+478	Letter (478)
+479	Bill of Sale (479)
+480	Bill of Sale (480)
+481	Letter (481)
+482	Post (482)
+483	Scrap of Book
+484	Scrap of Diary (484)
+485	Scrap of Diary (485)
+486	Post (486)
+487	Post (487)
+488	Post (488)
+489	Letter (489)
+490	Post (490)
+491	Letter (491)
+492	Post (492)
+493	Letter (493)
+494	Letter (494)
+495	Book (495)
+496	Machine Instructions
+497	Scrap of Diary (497)
+498	Post (498)
+499	Letter (499)
+500	Invoice (500)
+501	Scrap of Paper (501)
+502	Book Fragment
+503	Scrap of Diary (503)
+504	Wand of Chain Lightning
+505	Wand of Elemental Blast
+506	Wand of Elemental Bolts
+507	Wand of Poison
+508	Wand of Poison Cloud
+509	Wand of Sparks
+510	Scroll of Blessing
+511	Scroll of Lightning
+512	Scroll of Fire
+513	Scroll of Curses
+514	Scroll of Dark Grasp
+515	Scroll of Death's Touch
+516	Scroll of Divine Intervention
+517	Scroll of Elemental Blast
+518	Scroll of Elemental Bolt
+519	Scroll of Elemental Protection
+520	Scroll of Elemental Aura
+521	Scroll of Enchanting
+522	Scroll of Rage
+523	Scroll of Leggib
+524	Scroll of the Storm
+525	Scroll of Faith
+526	Scroll of Fear
+527	Scroll of Feather Fall
+528	Scroll of Fleet Foot
+529	Scroll of Haste
+530	Scroll of Heal
+531	Scroll of Beacons
+532	Scroll of Mines
+533	Scroll of Meteors
+534	Scroll of Natural Armor
+535	Scroll of Pain Reflection
+536	Scroll of Paralysis
+537	Scroll of Phantoms
+538	Scroll of Poison
+539	Scroll of Poison Cloud
+541	Scroll of Purification
+542	Scroll of Regeneration
+543	Scroll of Resistance to Death
+544	Scroll of Ressurection
+545	Scroll of Shared Life
+546	Scroll of Souldrinking
+547	Scroll of Sparks
+548	Scroll of Spell Reaving
+549	Scroll of Torch Light
+550	Scroll of Town Portal
+551	Scroll of Transfusion
+552	Scroll of Turn Undead
+553	Scroll of Wizard Eye
+554	Scroll of Wounding
+555	Scroll of the Bugs
+556	Scroll of Disease
+557	Game Ticket
+558	Nurtigan's Potion
+559	Key to Study
+560	Verhoffin's Book (560)
+561	Elixir Fluid
+562	Fjordor's Boat Schedule
+563	Sven's Sword
+564	Bjarni's Sword
+565	Sigmund's Sword
+566	Tryygva's Sword
+567	Kira's Sword
+568	Turret Key
+569	Post (569)
+570	Yanmir's Key
+571	East Mine
+572	West Mine and Refinery
+573	West Mine
+574	Refinery
+575	Njam's Struggle
+576	Njam's Key
+577	Super Guber Award
+578	Post (578)
+579	Interface I
+580	Interface II
+581	Spells
+582	Skills
+583	Classes
+584	Notes
+585	Shopkeepers
+586	Movement I
+587	Movement II
+588	Combat
+589	Strategy Tips
+590	Clover
+591	King Basilisk Skin
+592	Post (592)
+593	Scrap of Paper (593)
+594	Game Instructions
+595	Sage Diary
+596	Trap Key
+597	Ramnivar Diary
+598	Note
+599	Maze Key
+600	Stairs Key

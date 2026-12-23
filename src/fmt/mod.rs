@@ -2,6 +2,7 @@
 
 pub mod abe;
 pub mod adventure_creator;
+pub mod arena;
 pub mod alpha_prime;
 pub mod arcanum;
 pub mod arx;
@@ -49,7 +50,21 @@ pub mod noita_names;
 pub mod deadcells_names;
 pub mod hxbit;
 pub mod nostalgaia;
+pub mod albion;
+pub mod daggerfall;
+pub mod darklands;
+pub mod evil_genius;
+pub mod eye_of_the_beholder;
+pub mod master_of_orion;
+pub mod max_payne;
+pub mod might_magic12;
+pub mod might_magic9;
+pub mod robin_hood;
+pub mod nox;
 pub mod rogue2_names;
+pub mod ultima123;
+pub mod ultima4;
+pub mod ultima8;
 pub mod starcraft;
 pub mod arrowhead;
 pub mod disney_infinity;
@@ -76,6 +91,7 @@ mod timespinner;
 pub mod totalwar;
 pub mod totalwar1;
 pub mod warcraft2_dos;
+pub mod wolf3d;
 pub mod wizardry6;
 pub mod xgames;
 pub mod ufoet;
@@ -408,7 +424,16 @@ pub mod ac8;
 pub mod morrowind;
 pub mod oblivion;
 pub mod oblivion_remastered;
+pub mod diablo;
+pub mod heroes2;
 pub mod heroes3;
+pub mod pharaoh;
+pub mod zeus;
+pub mod spore;
+pub mod stronghold;
+pub mod emperor;
+pub mod civ2;
+pub mod civ3;
 pub mod moo2;
 pub mod openxcom;
 pub mod sv6;
@@ -935,14 +960,39 @@ fn car_dealer_texts(t: TreeDoc) -> TreeDoc {
 type Format = (fn(&[u8]) -> bool, fn(&[u8]) -> Result<TreeDoc, String>);
 
 /// Strategy games, space sims and role-playing games of the nineties and after.
-const CLASSICS: [Format; 7] = [
+const CLASSICS: [Format; 32] = [
+    (albion::looks, albion::parse),
+    (arena::looks, arena::parse),
+    (civ2::looks, civ2::parse),
+    (civ3::looks, civ3::parse),
     (colonization::looks, colonization::parse),
+    (daggerfall::looks, daggerfall::parse),
+    (darklands::looks, darklands::parse),
+    (diablo::looks, diablo::parse),
+    (emperor::looks, emperor::parse),
     (ev_nova::looks, ev_nova::parse),
+    (evil_genius::looks, evil_genius::parse),
+    (eye_of_the_beholder::looks, eye_of_the_beholder::parse),
+    (heroes2::looks, heroes2::parse),
     (imperialism2::looks, imperialism2::parse),
     (master_of_magic::looks, master_of_magic::parse),
+    (master_of_orion::looks, master_of_orion::parse),
+    (max_payne::looks, max_payne::parse),
+    (might_magic12::looks, might_magic12::parse),
+    (might_magic9::looks, might_magic9::parse),
+    (nox::looks, nox::parse),
+    (pharaoh::looks, pharaoh::parse),
+    (robin_hood::looks, robin_hood::parse),
     (simcity2000::looks, simcity2000::parse),
+    (spore::looks, spore::parse),
+    (stronghold::looks, stronghold::parse),
     (tie_fighter::looks, tie_fighter::parse),
+    (ultima123::looks, ultima123::parse),
+    (ultima4::looks, ultima4::parse),
+    (ultima8::looks, ultima8::parse),
+    (wolf3d::looks, wolf3d::parse),
     (xeen::looks, xeen::parse),
+    (zeus::looks, zeus::parse),
 ];
 
 /// Binary formats with a recognisable signature (checked before text detection).

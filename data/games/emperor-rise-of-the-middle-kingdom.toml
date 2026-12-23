@@ -1,0 +1,19 @@
+name = "Emperor: Rise of the Middle Kingdom"
+tab = "City"
+accent = [196, 60, 48]
+kind = "Emperor save"
+markers = ["/City/Treasury", "/City/City health"]
+subtitle = '''A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.'''
+tiles = [
+    ["Treasury", "/City/Treasury"],
+    ["Population", "/City/Population"],
+    ["City health", "/City/City health"],
+]
+
+[[sections]]
+title = "City"
+rows = [
+    ["Treasury", "/City/Treasury"],
+    ["Population", "/City/Population"],
+    ["City health", "/City/City health"],
+]

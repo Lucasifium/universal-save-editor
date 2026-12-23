@@ -1,0 +1,20 @@
+name = "Ultima VIII: Pagan"
+tab = "Avatar"
+accent = [150, 60, 50]
+kind = "Ultima VIII: Pagan save"
+markers = ["/Avatar/Mana", "/Avatar/Strength"]
+subtitle = '''A U8SAVE.000 file from the SAVEGAME folder of the game. Hit points, mana, strength, dexterity and intelligence of the Avatar. Close the game first.'''
+tiles = [
+    ["Hit points", "/Avatar/Hit points"],
+    ["Mana", "/Avatar/Mana"],
+]
+
+[[sections]]
+title = "Avatar"
+rows = [
+    ["Hit points", "/Avatar/Hit points"],
+    ["Mana", "/Avatar/Mana"],
+    ["Strength", "/Avatar/Strength"],
+    ["Dexterity", "/Avatar/Dexterity"],
+    ["Intelligence", "/Avatar/Intelligence"],
+]

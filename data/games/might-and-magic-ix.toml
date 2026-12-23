@@ -1,0 +1,87 @@
+name = "Might and Magic IX: Writ of Fate"
+tab = "Party"
+accent = [130, 70, 60]
+kind = "Might and Magic IX save"
+markers = ["/Party/Gold", "/Skills"]
+subtitle = '''A .HDR file from the game's SaveGames folder (the .MM9 file of the same name holds the map). Gold, experience, attributes, skills, spells and items of your four characters. Close the game first.'''
+tiles = [
+    ["Gold", "/Party/Gold"],
+    ["Place", "/Party/Place"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Class", "/Class"],
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Hit points", "/Hit points"],
+    ["Max hit points", "/Max hit points"],
+    ["Spell points", "/Spell points"],
+    ["Max spell points", "/Max spell points"],
+    ["Skill points", "/Skill points"],
+]
+
+[[tables]]
+title = "Attributes"
+path = "/Attributes"
+cols = [
+    ["Might", "/Might"],
+    ["Magic", "/Magic"],
+    ["Endurance", "/Endurance"],
+    ["Accuracy", "/Accuracy"],
+    ["Speed", "/Speed"],
+    ["Luck", "/Luck"],
+]
+
+[[tables]]
+title = "Skills"
+path = "/Skills"
+cols = [
+    ["Level", "/Level"],
+    ["Mastery", "/Mastery"],
+]
+
+[[tables]]
+title = "Spells"
+path = "/Spells"
+cols = [
+    ["Known", "/Known"],
+]
+
+[[tables]]
+title = "Equipment"
+path = "/Equipment"
+cols = [
+    ["Item", "/Item"],
+    ["Quality", "/Quality"],
+    ["Identified", "/Identified"],
+    ["Broken", "/Broken"],
+    ["Charges", "/Charges"],
+    ["Added value", "/Added value"],
+]
+
+[[tables]]
+title = "Backpack"
+path = "/Backpack"
+cols = [
+    ["Item", "/Item"],
+    ["Quality", "/Quality"],
+    ["Identified", "/Identified"],
+    ["Broken", "/Broken"],
+    ["Charges", "/Charges"],
+    ["Added value", "/Added value"],
+]
+
+[[tables]]
+title = "Pure potions used"
+path = "/Pure potions used"
+cols = [
+    ["Might", "/Might"],
+    ["Magic", "/Magic"],
+    ["Endurance", "/Endurance"],
+    ["Accuracy", "/Accuracy"],
+    ["Speed", "/Speed"],
+    ["Luck", "/Luck"],
+]

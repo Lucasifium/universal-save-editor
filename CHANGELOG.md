@@ -2,6 +2,21 @@
 
 ## Unreleased
 
+- Max Payne and Max Payne 2: new screens for weapons, ammo and painkillers.
+- Spore: a new screen for each empire's Sporebucks, the uses left of ship tools and the spice in the hold.
+- Evil Genius: a new screen for money, agency heat and notoriety, henchmen and minions.
+- Stronghold, Stronghold Crusader and Crusader Extreme: new screens for every lord's gold, popularity, taxes and rations, and the goods in their stockpiles, granaries and armouries.
+- Civilization II (every release up to Test of Time): new screen for gold and research, your cities' food, shields and improvements, and your units.
+- Civilization III (Conquests and Play the World): new screen for every civilization's gold and research, and your units' experience and damage.
+- Emperor: Rise of the Middle Kingdom: new screen for the city's treasury.
+- Zeus and Poseidon: new screen for the treasury and the food and goods in granaries, storehouses, piers and trading posts.
+- The Elder Scrolls II: Daggerfall: new screen for the original game's SAVETREE.DAT, with gold, attributes, skills, reputation, bank accounts and items.
+- Pharaoh and Cleopatra: new screen for the treasury, savings, taxes, wages, ratings, the mood of the gods, and the goods in granaries and storage yards.
+- Heroes of Might and Magic II (fheroes2): new screen for every player's resources, heroes, armies, artifacts and castle garrisons.
+- Diablo: new screen for gold, experience, attributes, spell levels, and the durability and charges of items. It opens saves from the original game and from DevilutionX.
+- Euro Truck Simulator: the odometer and fuel are shown when you pull a trailer too.
+- German Truck Simulator: money, reputation points, the truck's odometer and fuel, garages and visited cities.
+- Ultima I, II, III, IV and VIII, Albion, Might and Magic I, II and IX, Eye of the Beholder, Wolfenstein 3D with Spear of Destiny, Master of Orion (1993), Darklands, Nox, Robin Hood: The Legend of Sherwood and The Elder Scrolls: Arena: new screens.
 - Game search takes short names and numbers either way (bg3, gta 5, dark souls iii), other names a game is known by, and small typos. The closest match comes first.
 - The game list can be grouped by series or genre.
 - When a save fits more than one game, you can switch between their screens.
