@@ -454,7 +454,7 @@ pub(super) fn pages(skip: &[String], rows: &[(String, String)]) -> Vec<(String, 
     for l in LANGS {
         if !skip.contains(&queue_name(l, None)) {
             let path = format!("{}/", l.dir);
-            let desc = tlf(l, "Free offline save editor for PC games: change money, items and stats in the saves of {0}+ games. Nothing is uploaded, and every save is backed up first.", &[&many().to_string(), &GAMES.len().to_string()]);
+            let desc = tlf(l, "Free offline save editor for PC and console games: change money, items and stats in the saves of {0}+ games. Nothing is uploaded, and every save is backed up first.", &[&many().to_string(), &GAMES.len().to_string()]);
             let title = tlf(l, "Free offline save editor for {0}+ games | Universal Save Editor", &[&many().to_string(), &GAMES.len().to_string()]);
             let body = home_body(l, skip);
             let alts = alternates(skip, None);

@@ -1112,9 +1112,9 @@ pub(super) fn faq_schema(url: &str, qa: &[(String, String)]) -> serde_json::Valu
     })
 }
 
-/// Rewrites "N+ PC games" (and the older "N+ (M) PC games") to the catalog count rounded down to ten.
+/// Rewrites "N+ PC and console games" to the catalog count rounded down to ten.
 fn with_game_count(text: &str) -> String {
-    const TAIL: &str = " PC games";
+    const TAIL: &str = " PC and console games";
     let mut out = String::new();
     let mut rest = text;
     while let Some(i) = rest.find(TAIL) {
@@ -1945,7 +1945,7 @@ fn build_site() {
     }
     let full = GAMES.iter().filter(|g| has_screen(g)).count();
     let many = GAMES.len() / 10 * 10;
-    let desc = format!("Free save editor for {many}+ PC games, online in your browser or as an offline download. Elden Ring, Skyrim, Stardew Valley and more: change money, items and stats. Nothing is uploaded.");
+    let desc = format!("Free save editor for {many}+ PC and console games, online in your browser or as an offline download. Elden Ring, Skyrim, Stardew Valley and more: change money, items and stats. Nothing is uploaded.");
     let questions = home_questions();
     let questions_html = qa_html(&questions);
     let body = format!(
@@ -2144,7 +2144,7 @@ fn confirmed_in_game_names_are_games() {
     }
 }
 
-/// The README and Cargo.toml say "N+ (count) games"; keep the bracketed count equal to the registry.
+/// The README and Cargo.toml say "N+ PC and console games"; keep the count equal to the registry.
 #[test]
 fn readme_game_count_matches_registry() {
     let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
