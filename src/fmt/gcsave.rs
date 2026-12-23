@@ -4,6 +4,7 @@
 //!
 //! Layouts after RyudoSynbios/game-tools-collection (MIT; see THIRD_PARTY_NOTICES.md).
 
+use super::bytes::be32;
 use super::fields::{Builder, Checksum};
 use super::n64data::{add, F};
 use crate::tree::TreeDoc;
@@ -35,10 +36,6 @@ pub struct Gc {
     pub after: fn(&mut [u8]),
 }
 
-fn word(d: &[u8], at: usize) -> u32 {
-    u32::from_be_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
-
 pub fn sum(s: &[u8]) -> u32 {
     let (mut a, mut b) = (0u32, 0u32);
     for c in s[..SECTION - 4].chunks(2) {
@@ -50,12 +47,12 @@ pub fn sum(s: &[u8]) -> u32 {
 }
 
 fn good(d: &[u8], at: usize) -> bool {
-    word(d, at + SECTION - 4) == sum(&d[at..at + SECTION])
+    be32(d, at + SECTION - 4) == sum(&d[at..at + SECTION])
 }
 
 /// The section of the pair at `p` the game reads: the one with the higher save count.
 fn newer(d: &[u8], p: usize) -> usize {
-    let (a, b) = (word(d, p), word(d, p + SECTION));
+    let (a, b) = (be32(d, p), be32(d, p + SECTION));
     if b != 0xffff && b > a {
         p + SECTION
     } else {

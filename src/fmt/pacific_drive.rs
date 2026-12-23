@@ -4,6 +4,7 @@
 //! Objects lie in a list by GUID and point at each other: a container has slots, and a slot has
 //! one object for each piece in its stack.
 
+use super::bytes::ReadBytes;
 use super::fields::{Builder, Checksum, Kind};
 use super::spans::u32_at;
 use crate::tree::TreeDoc;
@@ -78,21 +79,13 @@ struct Reader<'a> {
     left: usize,
 }
 
+impl<'a> ReadBytes<'a> for Reader<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize) {
+        (self.d, &mut self.at)
+    }
+}
+
 impl<'a> Reader<'a> {
-    fn take(&mut self, n: usize) -> Option<&'a [u8]> {
-        let part = self.d.get(self.at..self.at.checked_add(n)?)?;
-        self.at += n;
-        Some(part)
-    }
-
-    fn byte(&mut self) -> Option<u8> {
-        Some(self.take(1)?[0])
-    }
-
-    fn u32(&mut self) -> Option<u32> {
-        Some(u32::from_le_bytes(self.take(4)?.try_into().ok()?))
-    }
-
     /// A count of things that take a byte at least.
     fn count(&mut self) -> Option<usize> {
         let n = self.u32()? as usize;
@@ -114,7 +107,7 @@ impl<'a> Reader<'a> {
     fn spoken(&mut self, deep: usize) -> Option<()> {
         deep.checked_sub(1)?;
         self.u32()?;
-        match self.byte()? as i8 {
+        match self.u8()? as i8 {
             -1 => {
                 if self.u32()? != 0 {
                     self.text()?;
@@ -151,7 +144,7 @@ impl<'a> Reader<'a> {
     }
 
     fn argument(&mut self, deep: usize) -> Option<()> {
-        match self.byte()? {
+        match self.u8()? {
             0 | 1 | 3 => self.take(8).map(|_| ()),
             2 => self.take(4).map(|_| ()),
             4 => self.spoken(deep),
@@ -160,7 +153,7 @@ impl<'a> Reader<'a> {
     }
 
     fn value(&mut self, deep: usize) -> Option<V<'a>> {
-        let kind = self.byte()?;
+        let kind = self.u8()?;
         self.typed(kind, deep)
     }
 
@@ -195,7 +188,7 @@ impl<'a> Reader<'a> {
                 }
                 V::Struct(all)
             }
-            0x12 => match self.byte()? {
+            0x12 => match self.u8()? {
                 0 => V::Other,
                 1 => {
                     self.text()?;
@@ -208,12 +201,12 @@ impl<'a> Reader<'a> {
                 _ => return None,
             },
             0x13 => {
-                let kind = self.byte()?;
+                let kind = self.u8()?;
                 let n = self.count()?;
                 V::List((0..n).map(|_| self.typed(kind, deep)).collect::<Option<_>>()?)
             }
             0x14 => {
-                let (key, value) = (self.byte()?, self.byte()?);
+                let (key, value) = (self.u8()?, self.u8()?);
                 let (n, m) = (self.count()?, self.count()?);
                 let keys: Vec<_> = (0..n).map(|_| self.typed(key, deep)).collect::<Option<_>>()?;
                 let values: Vec<_> = (0..m).map(|_| self.typed(value, deep)).collect::<Option<_>>()?;

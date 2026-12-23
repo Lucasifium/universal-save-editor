@@ -1,6 +1,7 @@
 //! Sudeki saves (`sudeki.fish`): a fixed-size file with the party's money near the start and the
 //! game's objects after it, every value with its name in front. No checksum.
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -35,16 +36,12 @@ const STATS: [(&[u8], &str, Option<(i64, i64)>); 8] = [
     (b"Essence\0", "Essence", None),
 ];
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
-
 /// Where the value called `name` stands inside a `CStats` record: a size, the name, then a
 /// second size with "Number Value" and the float.
 fn stat(d: &[u8], body: std::ops::Range<usize>, name: &[u8]) -> Option<usize> {
     let mut at = body.start;
     while at < body.end {
-        let end = at.checked_add(u32_at(d, at)?).filter(|&e| e > at + 4 && e <= body.end)?;
+        let end = at.checked_add(size_at(d, at)?).filter(|&e| e > at + 4 && e <= body.end)?;
         let found = d[at + 4..end].strip_prefix(name);
         if found.is_some_and(|rest| rest.len() == 21 && rest[4..].starts_with(VALUE)) {
             return Some(end - 4);
@@ -58,7 +55,7 @@ fn stat(d: &[u8], body: std::ops::Range<usize>, name: &[u8]) -> Option<usize> {
 fn stats(d: &[u8], from: usize) -> Option<std::ops::Range<usize>> {
     let name = b"CStats\0";
     let at = from + memchr::memmem::find(d.get(from..(from + 128).min(d.len()))?, name)?;
-    let end = (at - 4).checked_add(u32_at(d, at.checked_sub(4)?)?).filter(|&e| e <= d.len())?;
+    let end = (at - 4).checked_add(size_at(d, at.checked_sub(4)?)?).filter(|&e| e <= d.len())?;
     Some(at + name.len()..end)
 }
 
@@ -68,7 +65,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let bad = || "This Sudeki save is laid out in a way this editor does not know.".to_string();
-    if u32_at(d, MONEY).ok_or_else(bad)? > 10_000 {
+    if size_at(d, MONEY).ok_or_else(bad)? > 10_000 {
         return Err(bad());
     }
     let mut b = Builder::new(d);

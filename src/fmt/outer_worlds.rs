@@ -2,6 +2,7 @@
 //! unpacked before this reader sees the save. `Player.dat` has the character and the inventory, `Factions.dat` the reputations. Counts are changed where
 //! they stand, so no size or offset inside the save moves.
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::uprops::spaced;
 use crate::tree::TreeDoc;
@@ -24,17 +25,13 @@ const FACTIONS: [(&str, &str); 8] = [
     ("TheBoard_C", "The Board"),
 ];
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
-
 fn u64_at(d: &[u8], at: usize) -> Option<usize> {
     u64::from_le_bytes(d.get(at..at.checked_add(8)?)?.try_into().ok()?).try_into().ok()
 }
 
 /// A string with its length in front, and where it ends.
 fn text(d: &[u8], at: usize) -> Option<(&str, usize)> {
-    let end = (at + 4).checked_add(u32_at(d, at)?)?;
+    let end = (at + 4).checked_add(size_at(d, at)?)?;
     let s = d.get(at + 4..end)?.strip_suffix(b"\0")?;
     Some((std::str::from_utf8(s).ok()?, end))
 }
@@ -51,7 +48,7 @@ fn part(d: &[u8], name: &str, tag: &[u8; 4]) -> Option<std::ops::Range<usize>> {
     for at in memchr::memmem::find_iter(d, &key) {
         let start = at + key.len() + 4;
         if d.get(start..start + 8) == Some(&[b"\x05\0\0\0", &tag[..]].concat()[..]) {
-            let end = start.checked_add(u32_at(d, start - 4)?).filter(|&e| e <= d.len())?;
+            let end = start.checked_add(size_at(d, start - 4)?).filter(|&e| e <= d.len())?;
             if found.replace(start..end).is_some() {
                 return None;
             }
@@ -63,7 +60,7 @@ fn part(d: &[u8], name: &str, tag: &[u8; 4]) -> Option<std::ops::Range<usize>> {
 /// The class names a `Player.dat` refers to by number, and where they start.
 fn classes(p: &[u8]) -> Option<(Vec<&str>, usize)> {
     let start = u64_at(p, 15)?;
-    let (count, mut at) = (u32_at(p, start)?, start + 4);
+    let (count, mut at) = (size_at(p, start)?, start + 4);
     let mut names = Vec::new();
     for _ in 0..count {
         let (name, next) = text(p, at)?;
@@ -77,9 +74,9 @@ fn classes(p: &[u8]) -> Option<(Vec<&str>, usize)> {
 /// The body of the component of the class ending in `class`.
 fn component(p: &[u8], names: &[&str], end: usize, class: &str) -> Option<std::ops::Range<usize>> {
     memchr::memmem::find_iter(&p[..end], COMPONENT).find_map(|at| {
-        names.get(u32_at(p, at + 17)?).filter(|n| n.ends_with(class))?;
+        names.get(size_at(p, at + 17)?).filter(|n| n.ends_with(class))?;
         let body = at + COMPONENT_HEAD;
-        let stop = body.checked_add(u32_at(p, at + 21)?).filter(|&e| e <= end)?;
+        let stop = body.checked_add(size_at(p, at + 21)?).filter(|&e| e <= end)?;
         Some(body..stop)
     })
 }
@@ -120,13 +117,13 @@ fn item_name(class: &str) -> Option<(&'static str, String)> {
 /// The counted items of the bag: group, name and where the count stands.
 fn bag(p: &[u8], names: &[&str], end: usize) -> Option<Vec<(&'static str, String, usize)>> {
     let body = component(p, names, end, ".PlayerInventoryComponent")?;
-    let (count, mut at) = (u32_at(p, body.start + 3)?, body.start + 7);
+    let (count, mut at) = (size_at(p, body.start + 3)?, body.start + 7);
     let mut items: Vec<(&'static str, String, usize)> = Vec::new();
     let mut seen = std::collections::HashMap::new();
     for _ in 0..count {
         // Each item starts with where it ends, and closes with its count and a flag.
         let next = u64_at(p, at).filter(|&n| n >= at + 40 && n <= body.end)?;
-        let class = names.get(u32_at(p, at + 16)?)?;
+        let class = names.get(size_at(p, at + 16)?)?;
         if let Some((group, name)) = item_name(class) {
             let n = seen.entry((group, name.clone())).or_insert(0u32);
             *n += 1;
@@ -141,7 +138,7 @@ fn bag(p: &[u8], names: &[&str], end: usize) -> Option<Vec<(&'static str, String
 /// Where the unspent skill points stand, after the perks, flaws, attributes and skills.
 fn skill_points(p: &[u8], info: std::ops::Range<usize>) -> Option<usize> {
     let d = &p[..info.end];
-    let list = |at: usize, size: usize| (at + 4).checked_add(u32_at(d, at)?.checked_mul(size)?).filter(|&e| e <= d.len());
+    let list = |at: usize, size: usize| (at + 4).checked_add(size_at(d, at)?.checked_mul(size)?).filter(|&e| e <= d.len());
     let perks = list(info.start + 11, 4)?;
     let flaws = list(perks + 19, 4)?;
     let attributes = list(flaws + 1, 2)?;
@@ -149,7 +146,7 @@ fn skill_points(p: &[u8], info: std::ops::Range<usize>) -> Option<usize> {
     let looks = list(attributes + 1, 1)?;
     let start = (looks..looks + 64).find(|&a| d.get(a) == Some(&18) && d.get(a + 1..a + 73).is_some_and(|z| z.iter().all(|&b| b == 0)))?;
     let skills = start + 73;
-    (d.get(skills) == Some(&18) && u32_at(d, skills + 73)? == 1 && d.get(skills + 77) == Some(&0)).then_some(skills + 78)
+    (d.get(skills) == Some(&18) && size_at(d, skills + 73)? == 1 && d.get(skills + 77) == Some(&0)).then_some(skills + 78)
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -161,7 +158,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut items = bag(p, &names, end).ok_or_else(bad)?;
 
     let mut b = Builder::new(d);
-    b.info(&["Character", "Level"], u32_at(p, info.start + 3).ok_or_else(bad)? as u64);
+    b.info(&["Character", "Level"], size_at(p, info.start + 3).ok_or_else(bad)? as u64);
     if let Some(at) = skill_points(p, info) {
         b.ranged(&["Character", "Skill points"], base + at, Kind::I32, 0, 999);
     }
@@ -171,13 +168,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&[group, name], base + at, Kind::I32, 1, most);
     }
     if let Some(f) = part(d, "Factions.dat", b"FMHF") {
-        let count = u32_at(d, f.start + 16).ok_or_else(bad)?;
+        let count = size_at(d, f.start + 16).ok_or_else(bad)?;
         let mut at = f.start + 20;
         for _ in 0..count {
             let (id, body) = text(&d[..f.end], at).ok_or_else(bad)?;
             at = body + 25;
             // Only factions the character has met have a standing to show.
-            let met = u32_at(&d[..f.end], body + 9).ok_or_else(bad)? != 0;
+            let met = size_at(&d[..f.end], body + 9).ok_or_else(bad)? != 0;
             if let Some((_, name)) = FACTIONS.iter().find(|x| x.0 == id && met) {
                 b.ranged(&["Reputation", name, "Liked"], body + 1, Kind::I32, 0, 200);
                 b.ranged(&["Reputation", name, "Disliked"], body + 5, Kind::I32, 0, 200);

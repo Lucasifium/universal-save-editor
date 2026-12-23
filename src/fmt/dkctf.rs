@@ -24,7 +24,7 @@ const ITEMS: [(&str, usize); 10] = [
 
 /// The usual CRC-32 without its last step of flipping every bit.
 fn crc(d: &[u8]) -> [u8; 4] {
-    (!super::borderlands::crc32(&d[4..])).to_be_bytes()
+    (!super::crc32(&d[4..])).to_be_bytes()
 }
 
 pub fn looks(d: &[u8]) -> bool {

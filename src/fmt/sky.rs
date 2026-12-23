@@ -1,8 +1,9 @@
-//! The first releases of Trails in the Sky (`SVDATnnn.SAV`, 212,160 bytes), Trails in the Sky SC (177,184 bytes) and
-//! Trails in the Sky the 3rd (184,176 bytes, also `Auto<n>.sav`): plain files of a fixed layout without a checksum.
-//! Offsets follow the GameSaveEditor by Andrew Cornforth and contributors (GPL-3.0); the character fields were checked
-//! against public saves.
+//! The first releases of Trails in the Sky (`SVDATnnn.SAV`, 212,160 bytes), Trails in the Sky
+//! SC (177,184 bytes) and Trails in the Sky the 3rd (184,176 bytes, also `Auto<n>.sav`): plain
+//! files of a fixed layout without a checksum. Offsets follow the GameSaveEditor by Andrew
+//! Cornforth and contributors (GPL-3.0).
 
+use super::bytes::{le16, le32};
 use super::falcom_bag::Records;
 use super::fields::{Builder, Checksum, Kind};
 use super::sky_items::{SC, SKY, THIRD};
@@ -79,20 +80,12 @@ const GAMES: [Game; 3] = [
     },
 ];
 
-fn u16at(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
-fn u32at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
-
 fn game(d: &[u8]) -> Option<&'static Game> {
     GAMES.iter().find(|g| {
         d.len() == g.size
-            && u32at(d, g.mira) <= 99_999_999
-            && (0..g.names.len()).all(|i| u16at(d, g.characters + i * g.stride) <= LEVEL_MOST)
-            && (0..g.names.len()).any(|i| u16at(d, g.characters + i * g.stride) > 0)
+            && le32(d, g.mira) <= 99_999_999
+            && (0..g.names.len()).all(|i| le16(d, g.characters + i * g.stride) <= LEVEL_MOST)
+            && (0..g.names.len()).any(|i| le16(d, g.characters + i * g.stride) > 0)
             && Records::Pairs.held(&d[g.bag.clone()]).is_some()
     })
 }
@@ -126,14 +119,14 @@ fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let g = game(d).ok_or("not a Trails in the Sky save")?;
     let mut b = Builder::new(d);
-    b.ranged(&["Party", "Mira"], g.mira, Kind::U32, 0, i64::from(u32at(d, g.mira)).max(MIRA_CAP));
+    b.ranged(&["Party", "Mira"], g.mira, Kind::U32, 0, i64::from(le32(d, g.mira)).max(MIRA_CAP));
     for (i, name) in ["Earth", "Water", "Fire", "Wind", "Time", "Space", "Mirage"].iter().enumerate() {
         let at = g.sepith + 4 * i;
-        b.ranged(&["Sepith", name], at, Kind::U32, 0, i64::from(u32at(d, at)).max(SEPITH_CAP));
+        b.ranged(&["Sepith", name], at, Kind::U32, 0, i64::from(le32(d, at)).max(SEPITH_CAP));
     }
     for (i, name) in g.names.iter().enumerate() {
         let at = g.characters + g.stride * i;
-        let level = i64::from(u16at(d, at));
+        let level = i64::from(le16(d, at));
         if level == 0 {
             continue;
         }
@@ -143,9 +136,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             continue;
         }
         b.count(&["Characters", name, "Level"], level, 1, most, format!("level{i}"));
-        b.ranged(&["Characters", name, "HP"], at + 8, Kind::U32, 0, u32at(d, at + 4).max(u32at(d, at + 8)).into());
-        b.ranged(&["Characters", name, "EP"], at + 14, Kind::U16, 0, u16at(d, at + 12).max(u16at(d, at + 14)).into());
-        b.ranged(&["Characters", name, "CP"], at + 16, Kind::U32, 0, i64::from(u32at(d, at + 16)).max(200));
+        b.ranged(&["Characters", name, "HP"], at + 8, Kind::U32, 0, le32(d, at + 4).max(le32(d, at + 8)).into());
+        b.ranged(&["Characters", name, "EP"], at + 14, Kind::U16, 0, le16(d, at + 12).max(le16(d, at + 14)).into());
+        b.ranged(&["Characters", name, "CP"], at + 16, Kind::U32, 0, i64::from(le32(d, at + 16)).max(200));
     }
     // One copy of each book is all there is to own.
     Records::Pairs.offer(&mut b, &d[g.bag.clone()], g.items, |_, kind| if kind == b'K' { 1 } else { 99 });
@@ -186,8 +179,8 @@ mod tests {
             let out = t.to_bytes().unwrap();
             let held: Vec<_> = Records::Pairs.held(&out[g.bag.clone()]).unwrap().iter().map(|r| (number(r), number(&r[2..]))).collect();
             assert_eq!(held, [(800, 1), (901, 7), (502, 9)]);
-            assert_eq!((u16at(&out, g.characters), u32at(&out, g.mira)), (49, 5_000_000));
-            assert_eq!(u32at(&out, g.characters + 20), if g.kind == KIND_SKY { 0 } else { 24_010 });
+            assert_eq!((le16(&out, g.characters), le32(&out, g.mira)), (49, 5_000_000));
+            assert_eq!(le32(&out, g.characters + 20), if g.kind == KIND_SKY { 0 } else { 24_010 });
             assert_eq!(*parse(&out).unwrap().view, *t.view);
         }
     }

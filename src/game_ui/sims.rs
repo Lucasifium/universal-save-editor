@@ -3,18 +3,11 @@
 
 use crate::i18n::{tr, trf};
 use super::screens2::value_rows;
-use super::{fact, hero, panel, tabs, GameCtx};
+use super::{fact, hero, keys, panel, tabs, GameCtx};
 use crate::json_view::pointer_escape;
 use crate::widgets::ListBox;
 use eframe::egui::{self, Color32, Ui};
 use serde_json::Value;
-
-fn keys(cx: &GameCtx, base: &str) -> Vec<String> {
-    match cx.get(base) {
-        Some(Value::Object(m)) => m.keys().cloned().collect(),
-        _ => vec![],
-    }
-}
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx, two: bool) {
     let accent = if two { Color32::from_rgb(70, 160, 220) } else { Color32::from_rgb(88, 190, 96) };

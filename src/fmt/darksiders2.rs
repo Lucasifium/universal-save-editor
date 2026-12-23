@@ -2,6 +2,7 @@
 //! what the load menu shows, then where the hero stands and what they carry in coins, and further
 //! on every item and skill, each with its name spelled out where it is first used.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::uprops::spaced;
 use crate::tree::TreeDoc;
@@ -35,10 +36,6 @@ pub fn looks(d: &[u8]) -> bool {
     d.starts_with(MAGIC)
 }
 
-fn number(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
 /// Where `what` is, as long as it is there only once.
 fn only(d: &[u8], what: &[u8]) -> Option<usize> {
     let mut all = d.windows(what.len()).enumerate().filter(|(_, w)| *w == what).map(|(at, _)| at);
@@ -68,16 +65,16 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
         return Err("not a Darksiders II save".into());
     }
-    let level = number(d, LEVEL).filter(|n| (1..=TOP_LEVEL).contains(n)).ok_or("the hero's level could not be read")?;
+    let level = u32_at(d, LEVEL).filter(|n| (1..=TOP_LEVEL).contains(n)).ok_or("the hero's level could not be read")?;
     let purse = purse(d).ok_or("the hero's gilt could not be found in this save")?;
-    let played = number(d, PLAYED).unwrap_or(0);
+    let played = u32_at(d, PLAYED).unwrap_or(0);
 
     let mut b = Builder::new(d);
     // Cheat tools go past the game's limit: what the save has can stay.
-    b.ranged(&["Hero", "Gilt"], purse, Kind::I32, 0, MOST_GILT.max(number(d, purse).map_or(0, i64::from)));
+    b.ranged(&["Hero", "Gilt"], purse, Kind::I32, 0, MOST_GILT.max(u32_at(d, purse).map_or(0, i64::from)));
     b.ranged(&["Hero", "Boatman coins"], purse + 4, Kind::I32, 0, MOST_COINS);
     for (shown, id) in POTIONS {
-        if let Some(at) = only(d, id).map(|at| at + id.len() + TO_COUNT).filter(|at| number(d, *at).is_some_and(|n| i64::from(n) <= MOST_POTIONS)) {
+        if let Some(at) = only(d, id).map(|at| at + id.len() + TO_COUNT).filter(|at| u32_at(d, *at).is_some_and(|n| i64::from(n) <= MOST_POTIONS)) {
             b.ranged(&["Hero", shown], at, Kind::I32, 0, MOST_POTIONS);
         }
     }

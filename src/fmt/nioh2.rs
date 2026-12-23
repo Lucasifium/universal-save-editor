@@ -4,6 +4,7 @@
 //! save editor (Apache-2.0), which lists them from the start of the decrypted file; here they are
 //! taken from the data after the header.
 
+use super::bytes::le32;
 use super::fields::{Builder, Checksum, Kind};
 use super::nioh2_effects::{Cap, EFFECTS};
 use super::nioh2_items::{ITEMS, KINDS};
@@ -138,7 +139,7 @@ fn gear(b: &mut Builder, d: &[u8]) {
         let k = seen.entry((grp, name.clone())).or_default();
         *k += 1;
         let label = if *k > 1 { format!("{name} ({k})") } else { name };
-        let u32_at = |at: usize| u32at(rec, at);
+        let u32_at = |at: usize| le32(rec, at);
         let (level, base) = (u16::from_le_bytes([rec[6], rec[7]]), u16::from_le_bytes([rec[8], rec[9]]));
         let path = ["Gear", grp, &label, "Level"];
         if (1..=GEAR_LEVEL).contains(&i64::from(level)) {
@@ -201,12 +202,8 @@ fn slots(b: &mut Builder, d: &[u8], seen: &mut Seen, at: usize, size: usize, cou
     }
 }
 
-fn u32at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
-
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == LEN && (1..=9999).contains(&u32at(d, LEVEL)) && ATTRS.iter().all(|(_, a)| (1..=9999).contains(&u32at(d, a - HEADER)))
+    d.len() == LEN && (1..=9999).contains(&le32(d, LEVEL)) && ATTRS.iter().all(|(_, a)| (1..=9999).contains(&le32(d, a - HEADER)))
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -257,7 +254,7 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
         assert_eq!(u64::from_le_bytes(out[GOLD..GOLD + 8].try_into().unwrap()), 9_999_999_999);
-        assert_eq!(u32at(&out, 0x1C4910 - HEADER), 99);
+        assert_eq!(le32(&out, 0x1C4910 - HEADER), 99);
     }
 
     #[test]
@@ -310,8 +307,8 @@ mod tests {
         geared.set(&format!("{w}/Effects/Melee Damage (Critical)"), 87.into()).unwrap();
         let out = geared.to_bytes().unwrap();
         assert_eq!(out[g + 6..g + 10], [150, 0, 150, 0]);
-        assert_eq!(u32at(&out, g + 0xC), 50_000);
-        assert_eq!(u32at(&out, g + EFFECTS_AT + 4), 87);
+        assert_eq!(le32(&out, g + 0xC), 50_000);
+        assert_eq!(le32(&out, g + EFFECTS_AT + 4), 87);
         assert!(doc.set(p, serde_json::Value::from(0)).is_err());
         doc.set(p, serde_json::Value::from(MAX_COUNT)).unwrap();
         let out = doc.to_bytes().unwrap();

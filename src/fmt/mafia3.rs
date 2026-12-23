@@ -7,6 +7,7 @@
 //! The CRC range and the member names are facts from vantage-editor-mafia-iii by XB36Hazard (GPL-3.0); the code
 //! here is written for this editor and finds the values by the class description instead of fixed offsets.
 
+use super::crc32;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -15,10 +16,6 @@ pub const KIND: &str = "Mafia III save";
 const MAGIC: &[u8; 4] = b"GENR";
 /// The 32-bit number type both members use.
 const NUM: [u8; 4] = [0x62, 0x50, 0x12, 0x0d];
-
-fn crc32(d: &[u8]) -> u32 {
-    !super::crc32_raw(!0, d)
-}
 
 fn crc_ok(d: &[u8]) -> bool {
     d.len() > 64 && d.starts_with(MAGIC) && crc32(&d[..d.len() - 4]).to_le_bytes() == d[d.len() - 4..]

@@ -5,8 +5,9 @@
 //! Resident Evil 2 draws its big weapons over two inventory slots, marked 1 and 2, or 3 in the item
 //! box. Resident Evil 3 keeps the colour of the number there.
 //!
-//! Item numbers after the lists on almarsguides.com, checked against public saves.
+//! Item numbers after the lists on almarsguides.com.
 
+use super::bytes::le16;
 use super::fields::{Builder, Checksum, Kind};
 use super::ps1::{is_save, title};
 use serde_json::Value;
@@ -15,10 +16,6 @@ use crate::tree::TreeDoc;
 pub const RE2: &str = "Resident Evil 2 (PlayStation) save";
 pub const RE3: &str = "Resident Evil 3: Nemesis (PlayStation) save";
 const BOX: usize = 64;
-
-fn u16_at(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
 
 fn starts(d: &[u8], names: [&str; 2]) -> bool {
     is_save(d, 1) && names.iter().any(|n| title(d).starts_with(n))
@@ -39,7 +36,7 @@ const BOX_2: usize = 0x5C4;
 const BIG: [u8; 5] = [0x0E, 0x0F, 0x10, 0x11, 0x12];
 
 pub fn looks_2(d: &[u8]) -> bool {
-    starts(d, ["RE2", "BIO2"]) && (1..=400).contains(&u16_at(d, HEALTH_2)) && d[BAG_2..BOX_2 + 4 * BOX].chunks(4).all(|x| x[0] <= 0x66 && x[2] <= 3 && x[3] == 0)
+    starts(d, ["RE2", "BIO2"]) && (1..=400).contains(&le16(d, HEALTH_2)) && d[BAG_2..BOX_2 + 4 * BOX].chunks(4).all(|x| x[0] <= 0x66 && x[2] <= 3 && x[3] == 0)
 }
 
 pub fn parse_2(d: &[u8]) -> Result<TreeDoc, String> {
@@ -48,7 +45,7 @@ pub fn parse_2(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     b.info(&["Info", "Save title"], title(d));
-    b.ranged(&["General", "Health"], HEALTH_2, Kind::U16, 1, i64::from(u16_at(d, HEALTH_2).max(200)));
+    b.ranged(&["General", "Health"], HEALTH_2, Kind::U16, 1, i64::from(le16(d, HEALTH_2).max(200)));
     let items = picks(ITEMS_2, &BIG);
     // The side pack and the personal item keep an item, so that their slots stay.
     let kept: Vec<_> = items.iter().filter(|(_, id)| *id != 0).cloned().collect();
@@ -124,7 +121,7 @@ const COUNT_3: usize = 0x12A;
 
 pub fn looks_3(d: &[u8]) -> bool {
     starts(d, ["RE3", "BIO3"])
-        && (1..=200).contains(&u16_at(d, HEALTH_3))
+        && (1..=200).contains(&le16(d, HEALTH_3))
         && BAGS_3.iter().all(|(_, at)| [8, 10].contains(&d[at + COUNT_3]) && d[*at..at + 4 * (SLOTS_3 + BOX)].chunks(4).all(|x| x[0] <= 0x85))
 }
 

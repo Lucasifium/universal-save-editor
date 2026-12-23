@@ -19,13 +19,10 @@
 //! (field names, weapon ammo; facts only). No compression or checksum: values are edited
 //! in place.
 
+use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::BTreeMap;
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 fn cstr(b: &[u8]) -> String {
     b.iter().take_while(|&&c| c != 0).map(|&c| c as char).collect()

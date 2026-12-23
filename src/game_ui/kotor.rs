@@ -5,8 +5,7 @@
 use crate::i18n::{tr, trf};
 use crate::fmt::kotor::{item_name, for_any_jedi};
 use crate::widgets::ListBox;
-use super::{columns, hero, panel, tabs, GameCtx};
-use crate::json_view::pointer_escape;
+use super::{columns, hero, join, keys, panel, tabs, GameCtx};
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
 
@@ -14,17 +13,6 @@ use serde_json::Value;
 const GOLD: Color32 = Color32::from_rgb(230, 190, 40);
 const BLUE: Color32 = Color32::from_rgb(70, 150, 230);
 const RED: Color32 = Color32::from_rgb(200, 60, 50);
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
-
-fn keys(cx: &GameCtx, p: &str) -> Vec<String> {
-    match cx.get(p) {
-        Some(Value::Object(m)) => m.keys().cloned().collect(),
-        _ => vec![],
-    }
-}
 
 fn list(cx: &GameCtx, p: &str) -> Vec<String> {
     match cx.get(p) {

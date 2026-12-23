@@ -2,6 +2,7 @@
 //! karma, S.P.E.C.I.A.L., the points added to each skill and the carried items. Values the save doesn't have (some saves lack a readable
 //! inventory or base form) are left out.
 
+use crate::fmt::fallout12::SPECIAL;
 use crate::i18n::{tr, trf};
 use super::{columns, fact, hero, panel, GameCtx};
 use crate::widgets::ListBox;
@@ -32,7 +33,6 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     columns(ui, 340.0, 2, |ui, i| {
         if i == 0 {
             panel(ui, "S.P.E.C.I.A.L.", |ui| {
-                const SPECIAL: [&str; 7] = ["Strength", "Perception", "Endurance", "Charisma", "Intelligence", "Agility", "Luck"];
                 super::row_columns(ui, 300.0, SPECIAL.len(), |ui, range, col| {
                     egui::Grid::new(("fo_special", col)).num_columns(2).spacing([12.0, 6.0]).show(ui, |ui| {
                         for n in &SPECIAL[range] {

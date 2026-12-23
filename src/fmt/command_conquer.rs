@@ -1,9 +1,10 @@
 //! Command & Conquer saves: the first game, Red Alert, Red Alert 2, Yuri's Revenge and Generals
-//! Zero Hour. All keep the game's own objects, so the money sits at a fixed place in each side's
-//! record. Layouts follow the source code that Electronic Arts published under the GPL-3.0
-//! (Tiberian Dawn, Red Alert, Generals Zero Hour), checked against saves; Red Alert 2 and Yuri's
-//! Revenge from saves.
+//! Zero Hour. All keep the game's own objects, so the money sits at a fixed place in each
+//! side's record. Layouts follow the source code that Electronic Arts published under the
+//! GPL-3.0 (Tiberian Dawn, Red Alert, Generals Zero Hour); Red Alert 2 and Yuri's Revenge from
+//! saves.
 
+use super::bytes::{size16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use super::lzo1x::decompress;
 use crate::tree::{Backend, TreeDoc};
@@ -17,14 +18,6 @@ use std::sync::Arc;
 
 const MOST: i64 = 1_000_000;
 const NOTE: &str = "Close the game first.";
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
-
-fn u16_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(usize::from(u16::from_le_bytes(d.get(at..at.checked_add(2)?)?.try_into().ok()?)))
-}
 
 /// One side: its name, and where its credits and what it has in storage are.
 struct Side<'a> {
@@ -104,8 +97,8 @@ fn alert_blocks(plain: &[u8]) -> Option<Vec<(Range<usize>, usize)>> {
     let mut blocks = vec![];
     let mut at = 0;
     while at < plain.len() {
-        let end = (at + 4).checked_add(u16_at(plain, at)?)?;
-        let size = u16_at(plain, at + 2)?;
+        let end = (at + 4).checked_add(size16_at(plain, at)?)?;
+        let size = size16_at(plain, at + 2)?;
         if end > plain.len() || size > ALERT_BLOCK {
             return None;
         }
@@ -217,7 +210,7 @@ struct Stream {
 
 /// The large streams of a compound file with 512-byte sectors.
 fn streams(d: &[u8]) -> Option<HashMap<String, Stream>> {
-    if !d.starts_with(&[0xD0, 0xCF, 0x11, 0xE0, 0xA1, 0xB1, 0x1A, 0xE1]) || u16_at(d, 30)? != 9 || d.len() > 64 << 20 {
+    if !d.starts_with(&[0xD0, 0xCF, 0x11, 0xE0, 0xA1, 0xB1, 0x1A, 0xE1]) || size16_at(d, 30)? != 9 || d.len() > 64 << 20 {
         return None;
     }
     let mut fat_sectors: Vec<u32> = (0..109).filter_map(|i| u32_at(d, 76 + 4 * i)).collect();
@@ -259,11 +252,11 @@ fn streams(d: &[u8]) -> Option<HashMap<String, Stream>> {
     let mut found = HashMap::new();
     for sector in chain(u32_at(d, 48)?)? {
         for at in (sector..sector + 512).step_by(128).filter(|at| at + 128 <= d.len()) {
-            let (letters, size) = (u16_at(d, at + 64)? / 2, u32_at(d, at + 120)? as usize);
+            let (letters, size) = (size16_at(d, at + 64)? / 2, u32_at(d, at + 120)? as usize);
             if d[at + 66] != 2 || size < small || !(1..=32).contains(&letters) {
                 continue;
             }
-            let name: Vec<u16> = (0..letters - 1).filter_map(|i| u16_at(d, at + 2 * i)).map(|c| c as u16).collect();
+            let name: Vec<u16> = (0..letters - 1).filter_map(|i| size16_at(d, at + 2 * i)).map(|c| c as u16).collect();
             let sectors = chain(u32_at(d, at + 116)?)?;
             if size > sectors.iter().map(|s| d.len().min(s + 512) - s).sum() {
                 return None;
@@ -443,7 +436,7 @@ fn chunk<'a>(d: &'a [u8], name: &str) -> Option<(usize, &'a [u8])> {
 /// Where the list of a general's sciences ends, if there is one here.
 fn sciences(d: &[u8], at: usize) -> Option<usize> {
     let mut end = at + 3;
-    let n = u16_at(d, at + 1).filter(|n| d[at] == 1 && (1..=200).contains(n))?;
+    let n = size16_at(d, at + 1).filter(|n| d[at] == 1 && (1..=200).contains(n))?;
     for _ in 0..n {
         let len = usize::from(*d.get(end)?);
         if !d.get(end + 1..end + 1 + len)?.starts_with(b"SCIENCE_") {
@@ -464,7 +457,7 @@ fn generals(d: &[u8]) -> Option<TreeDoc> {
     // Version 8 of a player, version 1 of the money, the amount, the upgrades, not bought early.
     let start = |at: usize| {
         let lists_empty = p.get(at + 9..at + 15) == Some(&[1, 0, 0, 1, 0, 0]);
-        (p[at..].starts_with(&[8, 1]) && u16_at(p, at + 6)? < 200 && p.get(at + 8)? < &2 && lists_empty).then_some(at)
+        (p[at..].starts_with(&[8, 1]) && size16_at(p, at + 6)? < 200 && p.get(at + 8)? < &2 && lists_empty).then_some(at)
     };
     let starts: Vec<usize> = (5..p.len()).filter_map(start).take(17).collect();
     if starts.len() != players || starts[0] != 5 {

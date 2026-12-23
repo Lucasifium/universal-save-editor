@@ -2,8 +2,7 @@
 //! many of it can be carried, its durability and its place in the menu.
 //!
 //! Levels, infusions, durabilities and carry limits are from er-save-manager 1.7.0 (MIT,
-//! Copyright (c) 2026 Hapfel) and hold for every item in the public saves looked at. The
-//! menu order is read from those saves.
+//! Copyright (c) 2026 Hapfel). The menu order is read from those saves.
 
 /// What a weapon can become.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]

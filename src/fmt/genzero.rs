@@ -6,19 +6,13 @@
 //!
 //! Layout and item hashes follow GrimChan/GenZ-Save-File-Editor (MIT). Nothing is checksummed.
 
+use super::bytes::{u32_at, u64_at};
 use super::fields::{Builder, Checksum, Kind};
 use super::genzero_names::ITEMS;
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 
 pub const KIND: &str = "Generation Zero save";
-
-fn u32at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-fn u64at(d: &[u8], at: usize) -> Option<u64> {
-    Some(u64::from_le_bytes(d.get(at..at + 8)?.try_into().ok()?))
-}
 
 struct Struct {
     size: usize,
@@ -34,10 +28,10 @@ struct Adf {
 }
 
 fn read_adf(d: &[u8]) -> Option<Adf> {
-    if d.get(0..4)? != b" FDA" || u32at(d, 4)? != 4 {
+    if d.get(0..4)? != b" FDA" || u32_at(d, 4)? != 4 {
         return None;
     }
-    let (ic, io, tc, to, nc, no) = (u32at(d, 8)?, u32at(d, 12)?, u32at(d, 16)?, u32at(d, 20)?, u32at(d, 32)?, u32at(d, 36)?);
+    let (ic, io, tc, to, nc, no) = (u32_at(d, 8)?, u32_at(d, 12)?, u32_at(d, 16)?, u32_at(d, 20)?, u32_at(d, 32)?, u32_at(d, 36)?);
     if ic != 1 || tc == 0 || tc > 4096 || nc > 8192 {
         return None;
     }
@@ -50,21 +44,21 @@ fn read_adf(d: &[u8]) -> Option<Adf> {
         p += l as usize + 1;
     }
     let inst = io as usize;
-    let root_type = u32at(d, inst + 4)?;
-    let base = u32at(d, inst + 8)? as usize;
+    let root_type = u32_at(d, inst + 4)?;
+    let base = u32_at(d, inst + 8)? as usize;
     let mut types = HashMap::new();
     let mut root_hash = HashMap::new();
     let mut p = to as usize;
     for _ in 0..tc {
-        let (ty, size, hash, name_ix) = (u32at(d, p)?, u32at(d, p + 4)? as usize, u32at(d, p + 12)?, u64at(d, p + 16)? as usize);
+        let (ty, size, hash, name_ix) = (u32_at(d, p)?, u32_at(d, p + 4)? as usize, u32_at(d, p + 12)?, u64_at(d, p + 16)? as usize);
         p += 36;
         match ty {
             1 => {
-                let mc = u32at(d, p)? as usize;
+                let mc = u32_at(d, p)? as usize;
                 p += 4;
                 let mut members = vec![];
                 for _ in 0..mc {
-                    let (ni, off) = (u64at(d, p)? as usize, u32at(d, p + 16)? as usize & 0xFF_FFFF);
+                    let (ni, off) = (u64_at(d, p)? as usize, u32_at(d, p + 16)? as usize & 0xFF_FFFF);
                     members.push((names.get(ni)?.clone(), off));
                     p += 32;
                 }
@@ -73,7 +67,7 @@ fn read_adf(d: &[u8]) -> Option<Adf> {
                 types.insert(name, Struct { size, members });
             }
             // An enumeration lists (name, value) pairs of 12 bytes.
-            8 => p += 4 + u32at(d, p)? as usize * 12,
+            8 => p += 4 + u32_at(d, p)? as usize * 12,
             // Arrays, bit fields and the other kinds carry one more 4-byte field.
             _ => p += 4,
         }
@@ -108,8 +102,8 @@ pub fn looks(d: &[u8]) -> bool {
 
 /// Where an array's elements start, and how many there are.
 fn array(d: &[u8], base: usize, at: usize) -> Option<(usize, usize)> {
-    let off = u32at(d, at)? as usize;
-    let n = u64at(d, at + 8)? as usize;
+    let off = u32_at(d, at)? as usize;
+    let n = u64_at(d, at + 8)? as usize;
     (n <= 1_000_000).then_some((base + off, n))
 }
 
@@ -137,7 +131,7 @@ fn items(b: &mut Builder, a: &Adf, d: &[u8], path: &[&str], at: usize) -> Option
     let mut seen = HashMap::new();
     for i in 0..n {
         let o = start + i * size;
-        let key = unique(&mut seen, u32at(d, o + hash_at)?);
+        let key = unique(&mut seen, u32_at(d, o + hash_at)?);
         let mut p = path.to_vec();
         p.push(&key);
         p.push("Amount");
@@ -152,7 +146,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Generation Zero save".into());
     }
     let bad = || "unexpected Generation Zero save layout".to_string();
-    let follow = |at: usize| -> Option<usize> { Some(a.base + u32at(d, a.base + at)? as usize) };
+    let follow = |at: usize| -> Option<usize> { Some(a.base + u32_at(d, a.base + at)? as usize) };
     let root_at = a.member("SaveGameRoot", "SaveData").ok_or_else(bad)?;
     let data = follow(root_at).ok_or_else(bad)?;
     let rel = |st: &str, m: &str| a.member(st, m).map(|o| data + o).ok_or_else(bad);
@@ -170,7 +164,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if o + psize > d.len() {
             break;
         }
-        let used = d[o + cr] != 0 || u32at(d, o + xp).unwrap_or(0) > 0;
+        let used = d[o + cr] != 0 || u32_at(d, o + xp).unwrap_or(0) > 0;
         if !used {
             continue;
         }
@@ -188,7 +182,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let (ni, ai) = (a.member("ResourceStorageItem", "Name").unwrap_or(0), a.member("ResourceStorageItem", "Amount").unwrap_or(4));
         for i in 0..n {
             let o = start + i * size;
-            let name = item_name(u32at(d, o + ni).ok_or_else(bad)?).map_or_else(|| format!("Resource {}", u32at(d, o + ni).unwrap_or(0)), str::to_string);
+            let name = item_name(u32_at(d, o + ni).ok_or_else(bad)?).map_or_else(|| format!("Resource {}", u32_at(d, o + ni).unwrap_or(0)), str::to_string);
             b.ranged(&["Resource storage", &name], o + ai, Kind::U32, 0, 999_999);
         }
     }

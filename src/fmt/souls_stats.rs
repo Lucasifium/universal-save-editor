@@ -1,6 +1,6 @@
 //! Dark Souls I and III: the bars that follow an attribute. The slot keeps each bar's current,
 //! highest and base value and the games load them as they are, so a changed attribute has to
-//! change them too. Every table agrees with all values found in public saves.
+//! change them too.
 
 /// Dark Souls III's attribute curve: between two stages the value grows by a power, or by one
 /// that slows down (a negative exponent).

@@ -2,6 +2,7 @@
 //! data) without the memory card around it. The byte at 0x184F is all bytes before it XORed.
 //! Offsets and names from bof4-save-editor (MIT).
 
+use super::bytes::le16;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -132,10 +133,6 @@ pub fn looks(d: &[u8]) -> bool {
     d.len() == LEN && d.starts_with(b"SC") && sum(d) == d[SUM] && (0..7).all(|i| name(d, i).is_some() && (1..=99).contains(&d[PEOPLE.0 + i * PEOPLE.1 + 10]))
 }
 
-fn u16_at(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
         return Err("not a Breath of Fire IV save".into());
@@ -178,7 +175,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let mut seen: Vec<u8> = vec![];
         for p in 0..PLACES {
             let at = BAGS + 2 * (n * PLACES + p);
-            let Some(name) = names.get(usize::from(d[at])).filter(|_| u16_at(d, at) > 0xFF && d[at] != 0) else { continue };
+            let Some(name) = names.get(usize::from(d[at])).filter(|_| le16(d, at) > 0xFF && d[at] != 0) else { continue };
             // Two stacks of one item are told apart by a number.
             let stacks = seen.iter().filter(|&&s| s == d[at]).count();
             seen.push(d[at]);
@@ -216,7 +213,7 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert!(looks(&out));
         let c = PEOPLE.0 + 2 * PEOPLE.1;
-        assert_eq!((u16_at(&out, c + 56), u16_at(&out, c + 92), u16_at(&out, ZENNY)), (900, 900, 5000));
+        assert_eq!((le16(&out, c + 56), le16(&out, c + 92), le16(&out, ZENNY)), (900, 900, 5000));
         d[SUM] ^= 1;
         assert!(!looks(&d));
     }

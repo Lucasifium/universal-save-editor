@@ -4,6 +4,7 @@
 //!
 //! The layout follows ScummVM's Blade Runner engine, which reads the same files.
 
+use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -25,10 +26,6 @@ const VARIABLES: usize = 56;
 
 const CHAPTER: usize = 1;
 const CHINYEN: usize = 2;
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 /// Where the story variables start.
 fn variables(d: &[u8]) -> Option<usize> {

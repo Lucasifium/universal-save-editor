@@ -270,7 +270,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 fn crc16(d: &[u8]) -> u16 {
-    d.iter().fold(0, |crc, &b| (0..8).fold(crc ^ b as u16, |c: u16, _| if c & 1 != 0 { (c >> 1) ^ 0xA001 } else { c >> 1 }))
+    super::crc16_arc(0, d)
 }
 
 fn finish(out: &mut Vec<u8>, _: &[usize]) -> Result<Vec<u8>, String> {
@@ -354,7 +354,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     root.insert("PC boxes".into(), Value::Object(boxes));
 
     let note = tx("Changing a Pokémon's level, IVs, AVs, nature or friendship also sets its stats and CP. Your partner Pokémon can't be changed into another one. This works on saves you extract from your console (JKSV, Checkpoint) or from a Switch emulator.");
-    Ok(b.finish(g, d.to_vec(), root, kind, Finish::Custom(finish, vec![]), note))
+    Ok(b.finish(g, d.to_vec(), root, kind, Finish(finish, vec![]), note))
 }
 
 #[cfg(test)]

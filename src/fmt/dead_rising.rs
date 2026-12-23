@@ -9,14 +9,13 @@
 //! at 0x24 and the PP total at 0x90.
 //!
 //! Dead Rising 2 and Off the Record: the layout follows the PlayStation 3 cheat codes in
-//! bucanero's apollo-patches (GPL, facts only), moved to where the PC files keep it and
-//! checked on public speedrun saves: level, PP, money, then the attack, speed, health,
-//! item slots and throwing levels, one 32-bit value each. Sections of the file carry a
-//! CRC-32 (polynomial 0xEDB88320 run most-significant bit first, each byte bit-reversed,
-//! starting at 0) of what's between them, stored before and after. Off the Record also
-//! keeps level, PP and money in the load screen's header. Two arrangements of each game's file
-//! are known (one with an extra block of a few hundred bytes); the file's size and its CRCs
-//! decide which, and files that match neither are not opened.
+//! bucanero's apollo-patches (GPL, facts only), moved to where the PC files keep it: level, PP,
+//! money, then the attack, speed, health, item slots and throwing levels, one 32-bit value
+//! each. Sections of the file carry a CRC-32 (polynomial 0xEDB88320 run most-significant bit
+//! first, each byte bit-reversed, starting at 0) of what's between them, stored before and
+//! after. Off the Record also keeps level, PP and money in the load screen's header. Two
+//! arrangements of each game's file are known (one with an extra block of a few hundred bytes);
+//! the file's size and its CRCs decide which, and files that match neither are not opened.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

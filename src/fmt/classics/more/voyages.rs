@@ -38,7 +38,7 @@ pub fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
         }
         "s3k" if d.len() <= 0x10000 => one(SONIC_BLOCKS.iter().any(|b| !sonic_slots(d, b).is_empty())),
         "soleil" if d.len() <= 0x10000 => (0..4).map(|s| (name(s), s * 0x800)).filter(|&(_, at)| has(d, at + 2, b"RAGN") && has(d, at + 0xAA, &soleil_sum(d, at))).collect(),
-        "top" => one(d.len() == 0x2000 && ps1::is_save(d, 1) && u32_at(d, 0x1FFC) != 0 && has(d, 0x5FC, &phantasia_sum(d, 0x400, 0x5FC)) && has(d, 0x1FFC, &phantasia_sum(d, 0, 0x1FFC))),
+        "top" => one(d.len() == 0x2000 && ps1::is_save(d, 1) && le32_or_0(d, 0x1FFC) != 0 && has(d, 0x5FC, &phantasia_sum(d, 0x400, 0x5FC)) && has(d, 0x1FFC, &phantasia_sum(d, 0, 0x1FFC))),
         _ => vec![],
     }
 }
@@ -133,7 +133,7 @@ pub fn columns(key: &str, group: &str, d: &[u8], slots: &[(String, usize)]) -> O
         ("cve" | "cvu" | "cvj", "Status" | "Items") => slots.iter().map(|(s, at)| (s.clone(), at.wrapping_sub(earlier(key)))).collect(),
         ("s3k", _) => sonic_slots(d, SONIC_BLOCKS.iter().find(|b| b.group == group)?),
         // The last two of the eight aren't the player's.
-        ("top", "Party" | "Gear") => (0..8).filter_map(|i| Some((PARTY.get(usize::from(u16_at(d, 0x600 + i * HERO)).checked_sub(1)?)?.to_string(), i * HERO))).collect(),
+        ("top", "Party" | "Gear") => (0..8).filter_map(|i| Some((PARTY.get(usize::from(le16_or_0(d, 0x600 + i * HERO)).checked_sub(1)?)?.to_string(), i * HERO))).collect(),
         _ => return None,
     })
 }
@@ -162,7 +162,7 @@ fn preview(at: usize) -> usize {
 /// Shows a value kept in a way of its own; false when the row's kind is a common one.
 pub fn value(b: &mut Builder, r: &Row, path: &[&str], at: usize, d: &[u8]) -> bool {
     let raw = d[at];
-    let word = || i64::from(u16_at(d, at));
+    let word = || i64::from(le16_or_0(d, at));
     match r.kind {
         // Only a story under way can go on from another zone.
         "s3zone" => match &r.list {
@@ -178,7 +178,7 @@ pub fn value(b: &mut Builder, r: &Row, path: &[&str], at: usize, d: &[u8]) -> bo
             b.count(path, n, 0, n + free, format!("pack:{at}:{}", r.lo));
         }
         "topcopy" => {
-            let now = i64::from(u32_at(d, at));
+            let now = i64::from(le32_or_0(d, at));
             b.ranged(path, at, Kind::U32, r.lo, r.hi.max(now));
             b.mirror(path, if at == 0xB14 { 0x50C } else { 0x514 });
         }
@@ -186,7 +186,7 @@ pub fn value(b: &mut Builder, r: &Row, path: &[&str], at: usize, d: &[u8]) -> bo
             b.count(path, word(), r.lo.min(word()), r.hi.max(word()), format!("toplevel:{at}"));
             b.moves(path);
         }
-        "topexp" => b.info(path, u32_at(d, at)),
+        "topexp" => b.info(path, le32_or_0(d, at)),
         "topnow" => {
             b.ranged(path, at, Kind::U16, r.lo.min(word()), r.hi.max(word()));
             b.mirror(path, preview(at));
@@ -194,7 +194,7 @@ pub fn value(b: &mut Builder, r: &Row, path: &[&str], at: usize, d: &[u8]) -> bo
         // These are kept with and without what accessories add.
         "topmax" | "topstat2" | "topstat4" => {
             let back = if r.kind == "topstat4" { 4 } else { 2 };
-            let more = word() - i64::from(u16_at(d, at - back));
+            let more = word() - i64::from(le16_or_0(d, at - back));
             b.ranged(path, at, Kind::U16, r.lo.max(more).min(word()), r.hi.max(word()));
             b.mirror_less(path, at - back, more);
             if r.kind == "topmax" {
@@ -255,7 +255,7 @@ pub fn change(d: &mut [u8], kind: &str, at: usize, id: Option<usize>, value: &st
         "stock" => number().and_then(|n| {
             // The order they are listed in comes after how many there are of each.
             let list = at - id + 0x200;
-            let place = |d: &[u8], id: usize| (0..0x17A).map(|i| list + i * 2).find(|&p| usize::from(u16_at(d, p)) == id);
+            let place = |d: &[u8], id: usize| (0..0x17A).map(|i| list + i * 2).find(|&p| usize::from(le16_or_0(d, p)) == id);
             match (place(d, id), n) {
                 (Some(p), 0) => put(d, p, &[0, 0]),
                 (None, 1..) => put(d, place(d, 0).ok_or_else(full)?, &(id as u16).to_le_bytes()),

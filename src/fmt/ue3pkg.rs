@@ -1,4 +1,4 @@
-//! Dishonored (2012) `.sav` files, worked out from sample saves.
+//! Dishonored (2012) `.sav` files.
 //!
 //! The file is a short plain header followed by sections. Each section is a u32 with the
 //! total length of the chunks after it, then those chunks back to back. A chunk is the Unreal
@@ -6,7 +6,9 @@
 //! size, (packed, unpacked) per block, then the zlib blocks. The editor shows every chunk
 //! unpacked one after another and packs them again (with the section lengths) on save.
 
-use std::io::{Read, Write};
+use std::io::Read;
+use super::bytes::size_at;
+use super::zlib::zlib;
 
 const MAGIC: [u8; 4] = [0xC1, 0x83, 0x2A, 0x9E];
 
@@ -19,16 +21,12 @@ pub struct Layout {
     tail: Vec<u8>,
 }
 
-fn u32_at(d: &[u8], o: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(o..o + 4)?.try_into().ok()?) as usize)
-}
-
 /// The chunk at `i` (its magic): its unpacked bytes, block size and where it ends.
 fn chunk(d: &[u8], i: usize) -> Option<(Vec<u8>, usize, usize)> {
     if d.get(i..i + 4)? != MAGIC {
         return None;
     }
-    let (bs, packed, raw) = (u32_at(d, i + 4)?, u32_at(d, i + 8)?, u32_at(d, i + 12)?);
+    let (bs, packed, raw) = (size_at(d, i + 4)?, size_at(d, i + 8)?, size_at(d, i + 12)?);
     if bs == 0 || raw > 64 << 20 {
         return None;
     }
@@ -37,7 +35,7 @@ fn chunk(d: &[u8], i: usize) -> Option<(Vec<u8>, usize, usize)> {
     let end = q.checked_add(packed).filter(|&e| e <= d.len())?;
     let mut out = Vec::with_capacity(raw);
     for k in 0..n {
-        let (c, r) = (u32_at(d, i + 16 + 8 * k)?, u32_at(d, i + 20 + 8 * k)?);
+        let (c, r) = (size_at(d, i + 16 + 8 * k)?, size_at(d, i + 20 + 8 * k)?);
         let before = out.len();
         flate2::read::ZlibDecoder::new(d.get(q..q + c)?).read_to_end(&mut out).ok()?;
         if out.len() - before != r {
@@ -55,7 +53,7 @@ pub fn unpack(d: &[u8]) -> Option<(Layout, Vec<u8>)> {
     let mut view = Vec::with_capacity(d.len() * 4);
     let mut sections = Vec::new();
     while d.get(p + 4..p + 8) == Some(&MAGIC[..]) {
-        let len = u32_at(d, p)?;
+        let len = size_at(d, p)?;
         let stop = (p + 4).checked_add(len)?;
         let mut at = p + 4;
         let mut list = Vec::new();
@@ -81,9 +79,7 @@ fn pack_chunk(data: &[u8], bs: usize, out: &mut Vec<u8>) {
     let mut blocks: Vec<Vec<u8>> = data
         .chunks(bs)
         .map(|b| {
-            let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-            z.write_all(b).unwrap();
-            z.finish().unwrap()
+            zlib(b, 6)
         })
         .collect();
     if blocks.is_empty() {

@@ -3,6 +3,7 @@
 //! belongings are read: the weapons carried with their ammo, then the T-Energy, which is followed
 //! by the list of ammo types owned. Texts have their length with a closing zero first. No checksum.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -30,10 +31,6 @@ const NAMES: &[(&[u8], &str)] = &[
     (b"HuntingRifle", tx("Hunting rifle")),
     (b"GrenadeLauncher", tx("Grenade launcher")),
 ];
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 fn find(d: &[u8], from: usize, what: &[u8]) -> Option<usize> {
     memchr::memmem::find(d.get(from..)?, what).map(|n| from + n)

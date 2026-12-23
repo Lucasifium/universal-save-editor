@@ -12,6 +12,7 @@
 //! Layout facts from 7daystodie-SaveDoctor by gamerpaddy (Unlicense) and 7D2DProfileEditor by
 //! RussDev7 (GPL-3.0); the code here is written fresh.
 
+use super::bytes::{i32_at, u16_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use serde_json::Value;
@@ -28,14 +29,6 @@ const ATTRIBUTES: [(&str, &str); 5] =
     [("attperception", "Perception"), ("attstrength", "Strength"), ("attfortitude", "Fortitude"), ("attagility", "Agility"), ("attintellect", "Intellect")];
 /// Highest player level the game allows.
 pub const MAX_LEVEL: i64 = 300;
-
-fn u16_at(d: &[u8], o: usize) -> Option<u16> {
-    d.get(o..o + 2).map(|b| u16::from_le_bytes([b[0], b[1]]))
-}
-
-fn i32_at(d: &[u8], o: usize) -> Option<i32> {
-    d.get(o..o + 4).map(|b| i32::from_le_bytes([b[0], b[1], b[2], b[3]]))
-}
 
 fn read7(d: &[u8], mut p: usize) -> Option<(usize, usize)> {
     let mut v = 0usize;
@@ -59,9 +52,7 @@ struct Skill {
 struct Progression {
     /// Offset of the version byte.
     start: usize,
-    level: u16,
     exp_next: i32,
-    points: u16,
     skills: Vec<Skill>,
     deficit: Option<i32>,
 }
@@ -76,9 +67,7 @@ fn progression_at(d: &[u8], start: usize, len: usize) -> Option<Progression> {
     if !(1..=3).contains(&version) {
         return None;
     }
-    let level = u16_at(d, start + 1)?;
     let exp_next = i32_at(d, start + 3)?;
-    let points = u16_at(d, start + 7)?;
     let count = i32_at(d, start + 9)?;
     if !(1..=5000).contains(&count) {
         return None;
@@ -107,7 +96,7 @@ fn progression_at(d: &[u8], start: usize, len: usize) -> Option<Progression> {
     } else {
         None
     };
-    (p == end).then_some(Progression { start, level, exp_next, points, skills, deficit })
+    (p == end).then_some(Progression { start, exp_next, skills, deficit })
 }
 
 /// Every place where a length word is followed by a progression block that fills it exactly.

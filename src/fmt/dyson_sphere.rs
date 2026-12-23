@@ -5,6 +5,7 @@
 //! where the player is found. A depot is written like the inventory, with every slot's stack
 //! size next to its count, so depots are recognised by their slots. All edits keep the length.
 
+use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::sync::{Arc, OnceLock};
@@ -46,13 +47,9 @@ fn item(id: i32) -> Option<&'static Item> {
     items().binary_search_by_key(&id, |i| i.id).ok().map(|n| &items()[n])
 }
 
-fn int(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
-
 /// A list length.
 fn len(d: &[u8], at: usize) -> Option<usize> {
-    usize::try_from(int(d, at)?).ok()
+    usize::try_from(i32_at(d, at)?).ok()
 }
 
 struct Storage {
@@ -69,7 +66,7 @@ fn storage(d: &[u8], at: usize) -> Option<Storage> {
     let n = len(d, at.checked_add(32)?).filter(|n| (1..=MOST_SLOTS).contains(n))?;
     let (slots, blocked) = (at + STORAGE_HEAD, len(d, at + 36)?);
     let end = slots + n * SLOT;
-    if int(d, at)? != 2 || blocked > n || end > d.len() {
+    if i32_at(d, at)? != 2 || blocked > n || end > d.len() {
         return None;
     }
     for s in d[slots..end].chunks_exact(SLOT) {
@@ -80,7 +77,7 @@ fn storage(d: &[u8], at: usize) -> Option<Storage> {
             return None;
         }
     }
-    Some(Storage { slots, count: n, end, kind: int(d, at + 28)?, id: int(d, at + 4)? })
+    Some(Storage { slots, count: n, end, kind: i32_at(d, at + 28)?, id: i32_at(d, at + 4)? })
 }
 
 struct Player {
@@ -95,23 +92,23 @@ struct Player {
 fn soil(d: &[u8], bag_end: usize) -> Option<usize> {
     let slots = len(d, bag_end + 4)?;
     let mut at = bag_end + 12;
-    if int(d, bag_end)? != 0 || slots > 1000 {
+    if i32_at(d, bag_end)? != 0 || slots > 1000 {
         return None;
     }
     for _ in 0..slots {
-        at += if int(d, at)? > 0 { 28 } else { 4 };
+        at += if i32_at(d, at)? > 0 { 28 } else { 4 };
     }
     at += 10;
-    if int(d, at)? != 2 {
+    if i32_at(d, at)? != 2 {
         return None;
     }
     at += 80;
     let fits = |at: usize| {
         let n = i64::from_le_bytes(d.get(at..at.checked_add(8)?)?.try_into().ok()?);
-        ((0..=MOST_SOIL).contains(&n) && (0..=10_000).contains(&int(d, at + 8)?) && int(d, at + 12)? == 1).then_some(at)
+        ((0..=MOST_SOIL).contains(&n) && (0..=10_000).contains(&i32_at(d, at + 8)?) && i32_at(d, at + 12)? == 1).then_some(at)
     };
     let past_plants = || {
-        if int(d, at)? != 0 {
+        if i32_at(d, at)? != 0 {
             return None;
         }
         let list = |at: usize| at.checked_add(4)?.checked_add(len(d, at)?.checked_mul(8)?).filter(|e| *e < d.len());
@@ -142,7 +139,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 /// The game's version, for the layouts that write it as four plain numbers.
 fn version(d: &[u8]) -> Option<[i32; 4]> {
-    (int(d, 14)? >= 7).then_some([int(d, 20)?, int(d, 24)?, int(d, 28)?, int(d, 32)?])
+    (i32_at(d, 14)? >= 7).then_some([i32_at(d, 20)?, i32_at(d, 24)?, i32_at(d, 28)?, i32_at(d, 32)?])
 }
 
 /// The depots built on every planet that hold something, from `from` on: Mk.I has 30 slots,
@@ -151,7 +148,7 @@ fn depots(d: &[u8], from: usize) -> Vec<Storage> {
     let (mut out, mut at, mut stacks) = (vec![], from, 0);
     while let Some(i) = d.get(at..).and_then(|rest| memchr::memmem::find(rest, &[2, 0, 0, 0])) {
         at += i;
-        let built = |s: &Storage| s.kind == 0 && matches!(s.count, 30 | 60) && s.id > 0 && int(d, at + 8).is_some_and(|n| n > 0);
+        let built = |s: &Storage| s.kind == 0 && matches!(s.count, 30 | 60) && s.id > 0 && i32_at(d, at + 8).is_some_and(|n| n > 0);
         match storage(d, at).filter(built) {
             Some(s) => {
                 let named = d[s.slots..s.end].chunks_exact(SLOT).filter(|c| item(i32::from_le_bytes([c[0], c[1], c[2], c[3]])).is_some()).count();
@@ -172,7 +169,7 @@ fn depots(d: &[u8], from: usize) -> Vec<Storage> {
 
 /// One stack: its count can go up to the stack size kept beside it.
 fn show(b: &mut Builder, base: &[&str], at: usize) {
-    let v = |k: usize| int(b.d, at + 4 * k).unwrap_or(0);
+    let v = |k: usize| i32_at(b.d, at + 4 * k).unwrap_or(0);
     let (id, count, stack, points) = (v(0), v(2), v(3), v(4));
     let known = item(id);
     let path = |k: &'static str| -> Vec<&str> { base.iter().copied().chain([k]).collect() };
@@ -205,9 +202,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     };
     for n in 0..p.bag.count {
         let (slot, at) = ((n + 1).to_string(), p.bag.slots + n * SLOT);
-        if int(d, at) != Some(0) {
+        if i32_at(d, at) != Some(0) {
             show(&mut b, &["Inventory", &slot], at);
-        } else if int(d, at + 4) == Some(0) {
+        } else if i32_at(d, at + 4) == Some(0) {
             // A slot reserved for one item (its second number) is left as it is.
             b.option_list(&["New items", &slot], names.clone(), 0, at.to_string());
         }
@@ -217,7 +214,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let depot = (n + 1).to_string();
         for k in 0..s.count {
             let at = s.slots + k * SLOT;
-            if int(d, at).and_then(item).is_some() {
+            if i32_at(d, at).and_then(item).is_some() {
                 show(&mut b, &["Depots", &depot, &(k + 1).to_string()], at);
             }
         }

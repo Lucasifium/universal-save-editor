@@ -12,7 +12,8 @@
 use crate::tree::{Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
-use std::io::{Read, Write};
+use std::io::Read;
+use super::zlib::zlib;
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 enum Game {
@@ -303,9 +304,7 @@ fn recompress(d: &[u8], c: &Container, body: &[u8]) -> Result<Vec<u8>, String> {
             let packed = match c.compression {
                 Compression::Lz4 => lz4_flex::block::compress(body),
                 _ => {
-                    let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-                    e.write_all(body).map_err(|e| e.to_string())?;
-                    e.finish().map_err(|e| e.to_string())?
+                    zlib(body, 6)
                 }
             };
             out.extend_from_slice(&(body.len() as u32).to_le_bytes());
@@ -828,9 +827,7 @@ fn replace_form(body: &[u8], p: &PlayerForm, data: &[u8]) -> Result<Vec<u8>, Str
     let packed = if f.l2 == 0 {
         data.to_vec()
     } else {
-        let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-        e.write_all(data).map_err(|e| e.to_string())?;
-        e.finish().map_err(|e| e.to_string())?
+        zlib(data, 6)
     };
     // The size fields keep their width.
     let limit = match f.ty >> 6 {
@@ -1178,11 +1175,10 @@ fn skyrim_spells(known: &[[u8; 3]], ids: &[u32], plugins: &[String], editable: &
     out
 }
 
-/// How many of a base-game item Skyrim's player character starts with. The save stores
-/// each count as the difference from this starting kit (so a new character who lost the
-/// kit in the opening shows them as negative numbers). Worked out from public saves: the
-/// stored counts never go below these, and "Most Gold Carried" is the stored gold plus 140
-/// whenever the character is at their richest.
+/// How many of a base-game item Skyrim's player character starts with. The save stores each
+/// count as the difference from this starting kit (so a new character who lost the kit in the
+/// opening shows them as negative numbers). The stored counts never go below these, and "Most
+/// Gold Carried" is the stored gold plus 140 whenever the character is at their richest.
 fn skyrim_start_count(form: u32) -> i32 {
     match form {
         0xF => 140,                                              // gold
@@ -1781,9 +1777,7 @@ mod tests {
         achr.extend_from_slice(&[0x41, 0x71, 0x1D, 0x42, 0xDD, 0x2A]);
         achr.extend_from_slice(&[9; 6]); // the rest of the actor
         let stored = if packed {
-            let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::fast());
-            e.write_all(&achr).unwrap();
-            e.finish().unwrap()
+            zlib(&achr, 1)
         } else {
             achr.clone()
         };

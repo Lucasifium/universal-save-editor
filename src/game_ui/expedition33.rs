@@ -7,24 +7,12 @@
 
 use crate::i18n::{tr, trf};
 use super::screens2::{filter_box, value_rows};
-use super::{columns, fact, grid_head, hero, name_tabs, panel, quick_button, row_columns, tabs, words, GameCtx};
+use super::{columns, fact, grid_head, hero, join, keys, name_tabs, panel, quick_button, row_columns, tabs, words, GameCtx};
 use crate::fmt::expedition33::{is, learned, levels, name_of, TOP_LEVEL};
 use crate::fmt::expedition33_tables::{PICTOS, WEAPONS};
-use crate::json_view::pointer_escape;
 use crate::widgets::{checkbox, ListBox};
 use eframe::egui::{self, Color32, Ui};
 use serde_json::Value;
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
-
-fn keys(cx: &GameCtx, p: &str) -> Vec<String> {
-    match cx.get(p) {
-        Some(Value::Object(m)) => m.keys().cloned().collect(),
-        _ => vec![],
-    }
-}
 
 /// The full key under `base` that starts with `prefix` followed by `_` and a number.
 fn find(cx: &GameCtx, base: &str, prefix: &str) -> Option<String> {

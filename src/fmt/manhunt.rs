@@ -2,6 +2,7 @@
 //! far, then every changed object of the running scene, each closed by the same made-up word. The
 //! player is one of them. There is no checksum.
 
+use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -38,10 +39,6 @@ const GUNS: [(&str, &str); 11] = [
     ("Sniper_Rifle_(CT)", "Sniper rifle"),
     ("Chainsaw_Player_(CT)", "Chainsaw"),
 ];
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 fn player(d: &[u8]) -> Option<usize> {
     let mut found = memchr::memmem::find_iter(d, b"player\0").filter(|at| d.get(at + TO_WORD..).is_some_and(|d| d.starts_with(WORD)));

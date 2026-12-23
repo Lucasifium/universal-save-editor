@@ -1,6 +1,7 @@
 //! Binary Domain saves (`playdata00.pp` and the like): a header with a CRC-32, the state of the
 //! game now, and a copy of that state from the start of each chapter.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -16,19 +17,15 @@ const SECONDS: usize = 0x9bc;
 /// Five digits, in steps of ten.
 const MOST: i64 = 99_990;
 
-fn long(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
 fn sum(d: &[u8]) -> Option<u32> {
-    let end = long(d, END)? as usize;
+    let end = u32_at(d, END)? as usize;
     let mut sum = flate2::Crc::new();
     sum.update(d.get(END..end)?);
     Some(sum.sum())
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.starts_with(MAGIC) && d.len() > SECONDS + 4 && long(d, END).is_some_and(|n| n as usize > SECONDS + 4) && sum(d) == long(d, SUM)
+    d.starts_with(MAGIC) && d.len() > SECONDS + 4 && u32_at(d, END).is_some_and(|n| n as usize > SECONDS + 4) && sum(d) == u32_at(d, SUM)
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -40,7 +37,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if let Some(act) = act {
         b.info(&["Dan", "Chapter"], act);
     }
-    b.info(&["Dan", tx("Minutes played")], long(d, SECONDS).unwrap_or(0) / 60);
+    b.info(&["Dan", tx("Minutes played")], u32_at(d, SECONDS).unwrap_or(0) / 60);
     b.ranged(&["Dan", "Credits"], CREDITS, Kind::I32, 0, MOST);
     Ok(b.finish(
         KIND,

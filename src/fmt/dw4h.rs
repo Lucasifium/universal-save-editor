@@ -1,7 +1,7 @@
 //! Dynasty Warriors 4 Hyper (the PC release, `save.dat`, exactly 0x10FC0 bytes): a plain
 //! little-endian save whose checksum is the sum of every byte before 0x10FA8, stored there as a
 //! dword; the last 20 bytes are zero. Offsets follow the Universal Koei Tecmo Save Editor by
-//! Sanrenan (MIT) and talkative-platano's DW4 Hyper save editor, checked on a public save.
+//! Sanrenan (MIT) and talkative-platano's DW4 Hyper save editor.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

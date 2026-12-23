@@ -6,6 +6,7 @@
 //! points, the ability a crystal gave it, and flags for the decks it is in. The decks point at
 //! records by place, so a record never moves; the game leaves a used-up one with number 0.
 
+use super::bytes::{le16, le32};
 use super::fields::{Builder, Checksum, Kind};
 use super::khbbs_commands::{Command, ABILITIES, GROUPS, ITEMS};
 use crate::tree::TreeDoc;
@@ -24,20 +25,12 @@ const PASSIVE: usize = 0x4D64;
 const STATS: usize = 0x59D0;
 const DIFFICULTY: usize = 0x11;
 
-fn u16_at(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
-
 fn sum(d: &[u8]) -> u32 {
     d[0x10..LEN].chunks_exact(4).fold(0u32, |a, w| a.wrapping_add(u32::from_le_bytes([w[0], w[1], w[2], w[3]])))
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    matches!(d.len(), LEN | SLOT) && d.starts_with(b"BBSD") && u32_at(d, 8) as usize == LEN && u32_at(d, 0x0C) == sum(d)
+    matches!(d.len(), LEN | SLOT) && d.starts_with(b"BBSD") && le32(d, 8) as usize == LEN && le32(d, 0x0C) == sum(d)
 }
 
 fn fix(d: &mut Vec<u8>) {
@@ -83,14 +76,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Character", "Experience"], STATS, Kind::U32, 0, 2_304_666);
     b.ranged(&["Character", "Munny"], STATS + 4, Kind::U32, 0, 999_999);
     for (n, at) in [("Strength", 0x2E), ("Magic", 0x18), ("Defense", 0x1A), ("Max HP", 0x10)] {
-        b.info(&["Character", n], u16_at(d, STATS + at));
+        b.info(&["Character", n], le16(d, STATS + at));
     }
-    b.info(&["Character", "Arena medals"], u32_at(d, STATS + 8));
-    b.info(&["Character", "Arena level"], u16_at(d, STATS + 0x1C));
+    b.info(&["Character", "Arena medals"], le32(d, STATS + 8));
+    b.info(&["Character", "Arena level"], le16(d, STATS + 0x1C));
 
     let mut owned: HashMap<u16, Vec<usize>> = HashMap::new();
     for at in (0..RECORDS).map(record) {
-        owned.entry(u16_at(d, at)).or_default().push(at);
+        owned.entry(le16(d, at)).or_default().push(at);
     }
     let room = unused(d).is_some();
     let named = |c: &Command, i: usize| if i == 0 { c.name.to_string() } else { format!("{} ({})", c.name, i + 1) };
@@ -99,8 +92,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let path = ["Commands", group, c.name];
             let mut steps = vec![];
             // Only the best copy is shown; the first one of equals, so that raising it keeps it here.
-            if let Some(&at) = owned.get(&c.id).and_then(|v| v.iter().min_by_key(|&&at| std::cmp::Reverse(u16_at(d, at + 2)))) {
-                let (now, ability) = (u16_at(d, at + 2), u16_at(d, at + 6));
+            if let Some(&at) = owned.get(&c.id).and_then(|v| v.iter().min_by_key(|&&at| std::cmp::Reverse(le16(d, at + 2)))) {
+                let (now, ability) = (le16(d, at + 2), le16(d, at + 6));
                 // Reaching the top level is also what teaches a crystal's ability, so a command
                 // carrying one is left for the game to raise.
                 if now < c.top && ability == 0 {
@@ -132,7 +125,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             continue;
         }
         // The low six bits after the counts only say whether the menu has shown it.
-        if times(u32_at(d, PASSIVE + 4 * i)) >= times(*full) {
+        if times(le32(d, PASSIVE + 4 * i)) >= times(*full) {
             b.info(&["Abilities", name], true);
         } else {
             b.choose(&["Abilities", name], format!("ability {i}"));
@@ -154,7 +147,7 @@ fn post(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
         match what {
             "ability" if value == "true" => d[PASSIVE + 4 * n..][..4].copy_from_slice(&ABILITIES[n].1.to_le_bytes()),
             "level" => {
-                let c = command(u16_at(d, n)).ok_or("unknown command")?;
+                let c = command(le16(d, n)).ok_or("unknown command")?;
                 if step == c.top {
                     d[n + 2..n + 4].copy_from_slice(&step.to_le_bytes());
                     d[n + 4..n + 6].copy_from_slice(&c.points.to_le_bytes());
@@ -210,7 +203,7 @@ mod tests {
         assert_eq!(out[record(1)..record(3)], d[record(1)..record(3)]);
         let again = parse(&out).unwrap();
         assert!(again.view == t.view, "{:#?}", again.view);
-        assert_eq!(u16_at(&out, record(3) + 2).max(u16_at(&out, record(4) + 2)), 99);
+        assert_eq!(le16(&out, record(3) + 2).max(le16(&out, record(4) + 2)), 99);
     }
 
     #[test]

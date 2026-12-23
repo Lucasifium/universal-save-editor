@@ -12,6 +12,7 @@
 //!
 //! Format, limits and names from JadeForge (MIT, Nils Feierabend).
 
+use super::bytes::{size_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use super::jade_names::{ITEMS, STYLES};
 use crate::tree::TreeDoc;
@@ -33,14 +34,6 @@ const LEFT_OUT: [(&str, u32, u32); 7] = [
     ("Alignment", INT, 128),
     ("HealthBase", DWORD, 0),
 ];
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
-
-fn size_at(d: &[u8], at: usize) -> Option<usize> {
-    u32_at(d, at).map(|n| n as usize)
-}
 
 /// Where the block called `name` starts and how long it is.
 fn block(d: &[u8], name: &str) -> Option<(usize, usize)> {

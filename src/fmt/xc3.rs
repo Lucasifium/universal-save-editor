@@ -11,6 +11,7 @@
 //! and flags; an empty one is all zeros. Class points count from rank 1 on, so rank 10 always
 //! holds the sum of the first nine steps.
 
+use super::bytes::{le16, le32};
 use super::xc3_tables::{ACCESSORIES, CHARACTERS, CLASSES, COLLECTIBLES, GEMS};
 use crate::i18n::tx;
 use crate::tree::{esc, int_in, insert_unique, Backend, TreeDoc};
@@ -51,14 +52,6 @@ const KEY_ITEMS: Pocket = (4116, 200, 7);
 
 pub fn looks(d: &[u8]) -> bool {
     d.len() > INV_SLOTS + 4316 * SLOT && d[..4] == MAGIC && d[4] == VERSION
-}
-
-fn le16(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
-fn le32(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
 }
 
 fn put16(d: &mut [u8], at: usize, v: i64) {

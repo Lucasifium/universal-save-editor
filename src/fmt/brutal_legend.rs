@@ -2,8 +2,7 @@
 //! such as `Name{key=value;list=[1,2];}`. The bytes after the text are left over from a longer
 //! save. The part `BuddhaSaveGameData` holds the campaign. A second copy of it from the last
 //! checkpoint comes first, inside a quoted text, and is kept in step. Fire tributes are the
-//! second number of `Cash`, the one for the player's own side. The layout was worked out from
-//! public saves.
+//! second number of `Cash`, the one for the player's own side.
 
 use super::find_bytes;
 use super::spans::{finish, read, u32_at, Kind, Span};

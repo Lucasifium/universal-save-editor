@@ -8,7 +8,9 @@
 
 use aes::cipher::{block_padding::NoPadding, BlockDecryptMut, BlockEncryptMut, KeyIvInit};
 use md5::{Digest, Md5};
-use std::io::{Read, Write};
+use std::io::Read;
+use super::bytes::u32_at;
+use super::zlib::{gzip, zlib};
 
 // ------------------------------------------------------------------ BND4
 
@@ -23,16 +25,12 @@ pub struct Bnd4Entry {
     pub size: usize,
 }
 
-fn le32(d: &[u8], o: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(o..o + 4)?.try_into().ok()?))
-}
-
 pub fn bnd4_entries(d: &[u8]) -> Option<Vec<Bnd4Entry>> {
     if !d.starts_with(b"BND4") || d.len() < 0x40 {
         return None;
     }
-    let count = le32(d, 0x0C)? as usize;
-    let header_size = le32(d, 0x20)? as usize;
+    let count = u32_at(d, 0x0C)? as usize;
+    let header_size = u32_at(d, 0x20)? as usize;
     // Saves use 0x20-byte entry headers with sizes, offsets and UTF-16 names.
     if header_size != 0x20 || d[0x30] != 1 || count == 0 || count > 1000 {
         return None;
@@ -41,8 +39,8 @@ pub fn bnd4_entries(d: &[u8]) -> Option<Vec<Bnd4Entry>> {
     for i in 0..count {
         let h = 0x40 + i * header_size;
         let size = u64::from_le_bytes(d.get(h + 8..h + 16)?.try_into().ok()?) as usize;
-        let offset = le32(d, h + 0x10)? as usize;
-        let name_off = le32(d, h + 0x14)? as usize;
+        let offset = u32_at(d, h + 0x10)? as usize;
+        let name_off = u32_at(d, h + 0x14)? as usize;
         if offset.checked_add(size)? > d.len() || size < 16 {
             return None;
         }
@@ -163,18 +161,9 @@ pub fn region_open(d: &[u8], index: usize) -> Option<(Vec<u8>, u8)> {
 }
 
 pub fn region_replace(d: &[u8], index: usize, data: &[u8], kind: u8) -> Result<Vec<u8>, String> {
-    let io = |e: std::io::Error| e.to_string();
     let body = match kind {
-        1 => {
-            let mut e = flate2::write::GzEncoder::new(Vec::new(), flate2::Compression::default());
-            e.write_all(data).map_err(io)?;
-            e.finish().map_err(io)?
-        }
-        2 => {
-            let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-            e.write_all(data).map_err(io)?;
-            e.finish().map_err(io)?
-        }
+        1 => gzip(data, 6),
+        2 => zlib(data, 6),
         _ => data.to_vec(),
     };
     let mut chunk = ((body.len() + 1) as u32).to_be_bytes().to_vec();

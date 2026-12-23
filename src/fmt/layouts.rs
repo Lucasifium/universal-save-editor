@@ -17,6 +17,7 @@
 use std::borrow::Cow;
 use std::collections::HashMap;
 
+use super::bytes::{be32, le16, le32};
 use super::fields::{Builder, Checksum, Kind, Wrap};
 use super::mpk;
 use crate::tree::TreeDoc;
@@ -163,18 +164,6 @@ fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, ty: &str, l
     Ok(())
 }
 
-fn u16_le(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
-fn u32_be(d: &[u8], at: usize) -> u32 {
-    u32::from_be_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
-
-fn u32_le(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
-
 fn sum8(d: &[u8]) -> u32 {
     d.iter().fold(0, |a, &b| a.wrapping_add(u32::from(b)))
 }
@@ -184,7 +173,7 @@ fn always(_: &[u8]) -> bool {
 }
 
 pub const LAYOUTS: &[Layout] = &[
-    Layout { kind: KRAZY_RACERS, text: include_str!("layouts/krazy_racers.txt"), open: krazy_open, put: None, used: |s| u16_le(s, 0x45C) != 0, checksum: Checksum::Touched(krazy_fix), note: "" },
+    Layout { kind: KRAZY_RACERS, text: include_str!("layouts/krazy_racers.txt"), open: krazy_open, put: None, used: |s| le16(s, 0x45C) != 0, checksum: Checksum::Touched(krazy_fix), note: "" },
     Layout { kind: MVC2, text: include_str!("layouts/mvc2.txt"), open: mvc2_open, put: None, used: always, checksum: Checksum::Custom(mvc2_fix), note: "" },
     Layout { kind: MVC2, text: include_str!("layouts/mvc2_ps2.txt"), open: mvc2_ps2_open, put: None, used: always, checksum: Checksum::Custom(mvc2_ps2_fix), note: "" },
     Layout { kind: TOMB_RAIDER_2, text: include_str!("layouts/tomb_raider_2.txt"), open: tr2_open, put: None, used: always, checksum: Checksum::Custom(tr2_fix), note: "" },
@@ -225,11 +214,11 @@ fn mvc2_sum(d: &[u8]) -> u32 {
 }
 
 fn mvc2_open(d: &[u8]) -> Option<Open<'_>> {
-    (d.len() == 2560 && d.starts_with(b"MVS.C2_") && u32_le(d, MVC2_DC.end) == mvc2_sum(&d[MVC2_DC])).then(|| plain(d, 0, false))?
+    (d.len() == 2560 && d.starts_with(b"MVS.C2_") && le32(d, MVC2_DC.end) == mvc2_sum(&d[MVC2_DC])).then(|| plain(d, 0, false))?
 }
 
 fn mvc2_ps2_open(d: &[u8]) -> Option<Open<'_>> {
-    (d.len() == 0x754 && (1..=99).contains(&d[0xC]) && u32_le(d, MVC2_PS2.end) == mvc2_sum(&d[MVC2_PS2])).then(|| plain(d, 0, false))?
+    (d.len() == 0x754 && (1..=99).contains(&d[0xC]) && le32(d, MVC2_PS2.end) == mvc2_sum(&d[MVC2_PS2])).then(|| plain(d, 0, false))?
 }
 
 fn mvc2_fix(d: &mut Vec<u8>) {
@@ -271,7 +260,7 @@ fn rayman_sum(d: &[u8]) -> u32 {
 }
 
 fn rayman_used(s: &[u8]) -> bool {
-    s[..0xE0].iter().any(|&b| b != 0) && u32_be(s, 0) == rayman_sum(s)
+    s[..0xE0].iter().any(|&b| b != 0) && be32(s, 0) == rayman_sum(s)
 }
 
 fn rayman_open(d: &[u8]) -> Option<Open<'_>> {
@@ -309,7 +298,7 @@ const SC2_LEN: usize = 0x2000;
 const SC2_GCI: usize = 0x4040;
 
 fn sc2_mask(d: &mut [u8]) {
-    let key = u16_le(d, 0x1FF6);
+    let key = le16(d, 0x1FF6);
     let mut x = key.rotate_right(3) ^ 0xEB7D;
     for b in &mut d[..SC2_LEN - 10] {
         *b ^= x as u8;
@@ -331,13 +320,13 @@ fn sc2_take(d: &[u8]) -> Option<(usize, Vec<u8>)> {
         return None;
     }
     sc2_mask(&mut s);
-    (sc2_key(&s) == u16_le(&s, 0x1FF6)).then_some((at, s))
+    (sc2_key(&s) == le16(&s, 0x1FF6)).then_some((at, s))
 }
 
 fn sc2_open(d: &[u8]) -> Option<Open<'_>> {
     let (at, data) = sc2_take(d)?;
         // One byte near the start is missing in the American version, three in the Japanese one.
-    let version = if at != 0 { u32_be(&data, 0) } else { u32_le(&data, 0) };
+    let version = if at != 0 { be32(&data, 0) } else { le32(&data, 0) };
     let (base, without): (isize, &[&str]) = match version {
         1 => (0, &[]),
         2 => (-1, &[]),
@@ -357,7 +346,7 @@ fn sc2_put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
     let key = sc2_key(&s);
     s[0x1FF6..0x1FF8].copy_from_slice(&key.to_le_bytes());
     // Behind the key: eight letters hidden with the save's first two bytes.
-    let mut x = u16_le(&s, 0);
+    let mut x = le16(&s, 0);
     for (k, c) in b"BESTGAME".iter().enumerate() {
         s[0x1FF8 + k] = c ^ x as u8;
         x = x.rotate_right(5).wrapping_mul(5).wrapping_add(1);
@@ -495,6 +484,6 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         let (_, s) = mpk::take(&out, is_rayman, true).unwrap();
         assert_eq!((s[0x25], s[0x21], s[0x22]), (1, 31, 31));
-        assert_eq!((u32_be(&s, 0), u32_be(&s, 0xE0)), (rayman_sum(&s), rayman_sum(&s)));
+        assert_eq!((be32(&s, 0), be32(&s, 0xE0)), (rayman_sum(&s), rayman_sum(&s)));
     }
 }

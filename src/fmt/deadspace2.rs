@@ -7,9 +7,9 @@
 //! Values are edited in place and never move. The game checks two sums, which are made again on
 //! save: a multiply-and-add hash of the data at 0x2854 and three MC02 checksums at 0x2844.
 //!
-//! The block tags, the item ids and the sum routines were read from the GPL-2.0 Dead Space 2 save
-//! editor by VakhtinAndrey as facts only (see THIRD_PARTY_NOTICES.md); the code is written fresh and the
-//! sums are checked on public saves.
+//! The block tags, the item ids and the sum routines were read from the GPL-2.0 Dead Space 2
+//! save editor by VakhtinAndrey as facts only (see THIRD_PARTY_NOTICES.md); the code is written
+//! fresh.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -27,9 +27,7 @@ pub(super) fn tag(t: [u8; 4]) -> Vec<u8> {
     v
 }
 
-pub(super) fn u32le(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
+pub(super) use super::bytes::u32_at as u32le;
 
 pub(super) fn find(d: &[u8], pat: &[u8]) -> Option<usize> {
     crate::fmt::find_bytes(d, pat)

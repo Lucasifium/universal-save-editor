@@ -1,5 +1,6 @@
 //! Wreckfest's garage: a paint for each car, or one for all of them.
 
+use crate::tree::esc;
 use super::{panel, GameCtx};
 use crate::i18n::{tr, tx};
 use eframe::egui::{self, ecolor::Hsva, Color32, Ui};
@@ -28,10 +29,6 @@ static PAINTS: [(&str, Paint); 15] = [
 
 static PAINTED: &str = "Painted";
 static PARTS: [&str; 3] = ["Hue", "Saturation", "Brightness"];
-
-fn esc(k: &str) -> String {
-    k.replace('~', "~0").replace('/', "~1")
-}
 
 fn paint_of(car: &Value, slot: usize) -> Option<Paint> {
     let at = car.get(format!("Color {slot}"))?;

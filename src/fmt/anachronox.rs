@@ -3,6 +3,7 @@
 //! a running total, the money, the party members with their gear, then everything carried as a name
 //! and a count. Some items keep notes of their own after the count.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -15,31 +16,27 @@ const LEADER: [u8; 4] = [0x4f, 0x1e, 0xdd, 0xba];
 /// Healing, energy and throwing supplies. The rest are gear, keepsakes and things quests look for.
 const SUPPLIES: [&str; 7] = ["BlastSack", "Bindlebag", "Glodent", "Glodent Colony", "HealGrease", "HealGrease Complete", "HealGrease Plus"];
 
-fn le(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
-
 /// A counted name in Latin-1, and where it ends.
 fn name(d: &[u8], at: usize) -> Option<(String, usize)> {
-    let n = le(d, at)? as usize;
+    let n = u32_at(d, at)? as usize;
     let text = d.get(at + 4..at + 4 + n).filter(|t| (1..=60).contains(&t.len()))?;
     text.iter().all(|&b| (0x20..0x7f).contains(&b) || b >= 0xa0).then(|| (text.iter().map(|&b| b as char).collect(), at + 4 + n))
 }
 
 /// The items listed at `at`: each name and where its count stands.
 fn items(d: &[u8], at: usize) -> Option<Vec<(String, usize)>> {
-    let n = le(d, at).filter(|n| (1..=400).contains(n))?;
+    let n = u32_at(d, at).filter(|n| (1..=400).contains(n))?;
     let (mut p, mut out) = (at + 4, vec![]);
     for _ in 0..n {
         let (item, count) = name(d, p)?;
         out.push((item, count));
         p = count + 4;
-        if le(d, p)? == NOTES {
-            let notes = le(d, p + 4).filter(|n| *n < 10)?;
+        if u32_at(d, p)? == NOTES {
+            let notes = u32_at(d, p + 4).filter(|n| *n < 10)?;
             p += 8;
             for _ in 0..notes {
                 let value = name(d, p + 4)?.1;
-                p = match le(d, p)? {
+                p = match u32_at(d, p)? {
                     0 => value + 4,
                     2 => name(d, value)?.1,
                     // A MysTech host with everything set in it.
@@ -56,7 +53,7 @@ fn items(d: &[u8], at: usize) -> Option<Vec<(String, usize)>> {
 /// Where the party's record starts.
 fn party(d: &[u8]) -> Option<usize> {
     let at = memchr::memmem::find(d, &PARTY)?;
-    (1..=8).contains(&le(d, at + 16)?).then_some(at).filter(|_| name(d, at + 20).is_some())
+    (1..=8).contains(&u32_at(d, at + 16)?).then_some(at).filter(|_| name(d, at + 20).is_some())
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -67,14 +64,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let at = party(d).ok_or("This is not an Anachronox save.")?;
     let mut b = Builder::new(d);
     b.ranged(&["Party", "Money"], at + 12, Kind::U32, 0, 999_999);
-    b.info(&["Party", "Members"], le(d, at + 16).unwrap_or(0));
+    b.info(&["Party", "Members"], u32_at(d, at + 16).unwrap_or(0));
     // The gear of each member comes first and varies in size, so look for the list that ends well.
     let carried = (at + 20..at + 40_000).take_while(|p| *p < d.len()).find_map(|p| items(d, p));
     for (item, count) in carried.unwrap_or_default() {
         if SUPPLIES.contains(&item.as_str()) {
             b.ranged(&["Supplies", &item], count, Kind::U32, 1, 999);
         } else {
-            b.info(&["Other items", &item], le(d, count).unwrap_or(0));
+            b.info(&["Other items", &item], u32_at(d, count).unwrap_or(0));
         }
     }
     Ok(b.finish(KIND, Checksum::None))

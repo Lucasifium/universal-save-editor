@@ -84,41 +84,9 @@ impl Algo {
     /// The checksum of `d` as a number (hashes: not used).
     pub(crate) fn value(self, d: &[u8]) -> u64 {
         match self {
-            Algo::Crc32 => {
-                let mut h = flate2::Crc::new();
-                h.update(d);
-                h.sum() as u64
-            }
-            Algo::Crc32c => {
-                const TABLE: [u32; 256] = {
-                    let mut t = [0u32; 256];
-                    let mut i = 0;
-                    while i < 256 {
-                        let mut c = i as u32;
-                        let mut k = 0;
-                        while k < 8 {
-                            c = (c >> 1) ^ (0x82F6_3B78 & (c & 1).wrapping_neg());
-                            k += 1;
-                        }
-                        t[i] = c;
-                        i += 1;
-                    }
-                    t
-                };
-                !d.iter().fold(!0u32, |c, &b| (c >> 8) ^ TABLE[usize::from(c as u8 ^ b)]) as u64
-            }
-            Algo::Adler32 => {
-                let (mut a, mut b) = (1u32, 0u32);
-                for chunk in d.chunks(5552) {
-                    for &x in chunk {
-                        a += x as u32;
-                        b += a;
-                    }
-                    a %= 65521;
-                    b %= 65521;
-                }
-                ((b << 16) | a) as u64
-            }
+            Algo::Crc32 => super::crc32(d) as u64,
+            Algo::Crc32c => super::crc32c(d) as u64,
+            Algo::Adler32 => super::adler32(d) as u64,
             Algo::Fletcher32 => {
                 let (mut a, mut b) = (0u32, 0u32);
                 for w in d.chunks(2) {
@@ -458,7 +426,6 @@ pub fn auto(d: &[u8]) -> Vec<Sum> {
         let w = algo.width();
         // The slower ones on big files would hold up opening them.
         let most = if algo == Algo::Crc32 { 8 << 20 } else { 1 << 20 };
-        let most = if cfg!(target_arch = "wasm32") { most / 4 } else { most };
         if n < w + 16 || n > most || (algo == Algo::Adler32 && n < 512) {
             continue;
         }

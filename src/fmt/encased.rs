@@ -41,13 +41,6 @@ impl<'a> V<'a> {
             _ => None,
         }
     }
-
-    fn text(&self) -> Option<&'a str> {
-        match self {
-            V::Text(t) => Some(t),
-            _ => None,
-        }
-    }
 }
 
 struct Reader<'a> {

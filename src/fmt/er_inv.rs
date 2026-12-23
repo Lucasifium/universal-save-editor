@@ -28,10 +28,11 @@
 //! Sites of Grace and bosses are bits in the event flags, which follow the items ever
 //! acquired and the tutorial data (see `walk`).
 //!
-//! The carried list sits a fixed distance after the attributes; storage follows the
-//! equipment, the variable-length ammunition list and the face data. Checked against real
-//! saves, ClayAmore's ER-Save-Editor and alfizari's Elden-Ring-Save-Editor.
+//! The carried list sits a fixed distance after the attributes; storage follows the equipment,
+//! the variable-length ammunition list and the face data. The layout follows ClayAmore's
+//! ER-Save-Editor and alfizari's Elden-Ring-Save-Editor.
 
+use super::bytes::{le32_or_0, put32};
 use super::er_ashes::{ASH_FITS, FITTED};
 use super::er_equip::{ARMOR, ASHES, TALISMANS, WEAPONS};
 use super::er_flags::{BASE_BELLS, BELL_BEARINGS, BASE_COOKBOOKS, BASE_GRACES, BASE_MAPS, BASE_POOLS, BOSSES, COLOSSEUMS, COOKBOOKS, GRACES, MAPS, SUMMONING_POOLS, WHETBLADES};
@@ -102,21 +103,13 @@ pub const AFFINITIES: [&str; 13] = ["Standard", "Heavy", "Keen", "Quality", "Fir
 /// Shown as the affinity of weapons that can't have one.
 pub const NO_AFFINITY: &str = "\u{2014}";
 
-fn u32_at(d: &[u8], o: usize) -> u32 {
-    d.get(o..o + 4).map_or(0, |b| u32::from_le_bytes(b.try_into().unwrap()))
-}
-
-fn put(d: &mut [u8], o: usize, v: u32) {
-    d[o..o + 4].copy_from_slice(&v.to_le_bytes());
-}
-
 /// Where the item table starts: patches up to 1.05 or so (version 81) have a shorter header.
 fn ga_start(d: &[u8]) -> usize {
-    if (1..=81).contains(&u32_at(d, 0)) { 0x10 } else { 0x20 }
+    if (1..=81).contains(&le32_or_0(d, 0)) { 0x10 } else { 0x20 }
 }
 
 fn entry(d: &[u8], o: usize) -> [u32; 3] {
-    [u32_at(d, o), u32_at(d, o + 4), u32_at(d, o + 8)]
+    [le32_or_0(d, o), le32_or_0(d, o + 4), le32_or_0(d, o + 8)]
 }
 
 /// Used entries in a list, or `None` if one doesn't look like an entry.
@@ -136,7 +129,7 @@ fn used(d: &[u8], at: usize, cap: usize) -> Option<usize> {
 
 /// Does a list's count match its used entries? Some saves count a few more than there are.
 fn counts(d: &[u8], count_at: usize, used: usize) -> bool {
-    (used..=used + 8).contains(&(u32_at(d, count_at) as usize))
+    (used..=used + 8).contains(&(le32_or_0(d, count_at) as usize))
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -494,12 +487,12 @@ fn locate(d: &[u8], vigor: usize) -> Option<Located> {
     ];
     let equip_items = end + SPELLS_LEN;
     let ammo = equip_items + EQUIP_ITEMS_LEN + GESTURES_LEN;
-    let n_ammo = u32_at(d, ammo) as usize;
+    let n_ammo = le32_or_0(d, ammo) as usize;
     let equipped_at = ammo + 4 + 8 * n_ammo;
     let mut equipped: BTreeSet<u32> = BTreeSet::new();
     for (at, len) in [(vigor + WORN_FROM_VIGOR, WORN_LEN), (equip_items, EQUIP_ITEMS_LEN), (equipped_at, EQUIPPED_LEN)] {
         for i in 0..len / 4 {
-            let v = u32_at(d, at + i * 4);
+            let v = le32_or_0(d, at + i * 4);
             if matches!(v >> 28, 0x4 | 0x8 | 0x9 | 0xA | 0xB) {
                 equipped.insert(v);
                 // Goods may be referred to by id (0x4…) rather than handle.
@@ -550,7 +543,7 @@ fn is_spell(id: u32) -> bool {
 /// doesn't look like a spell slot.
 fn spell_slots(d: &[u8], at: usize) -> Option<Vec<Option<(u32, u32)>>> {
     (0..SPELL_SLOTS)
-        .map(|i| match (u32_at(d, at + i * 8), u32_at(d, at + i * 8 + 4)) {
+        .map(|i| match (le32_or_0(d, at + i * 8), le32_or_0(d, at + i * 8 + 4)) {
             (u32::MAX, 0) => Some(None),
             (id, u32::MAX) if is_spell(id) => Some(Some((id, u32::MAX))),
             _ => None,
@@ -565,7 +558,7 @@ fn gesture_list(d: &[u8], at: usize) -> Option<Vec<(usize, u32, bool)>> {
     let mut padding = false;
     for i in 0..GESTURE_LIST {
         let o = at + i * 4;
-        let v = u32_at(d, o);
+        let v = le32_or_0(d, o);
         // 0 is padding too on some slots, except as the first entry (Bow, still locked).
         if v == GESTURE_PAD || (v == 0 && i > 0) {
             padding = true;
@@ -585,7 +578,7 @@ fn gesture_list(d: &[u8], at: usize) -> Option<Vec<(usize, u32, bool)>> {
 /// ever acquired and the event flags start, and where the sections end.
 fn walk(d: &[u8], mut o: usize) -> Option<(usize, usize, usize)> {
     o += 0x40 * 4; // gestures
-    o += 4 + 4 * u32_at(d, o) as usize; // unlocked regions
+    o += 4 + 4 * le32_or_0(d, o) as usize; // unlocked regions
     o += 0x28 + 1 + 0x40 + 12 + 0x1008 + 0x34; // horse, menu and trophy data
     let acquired = o;
     o += 8 + ACQUIRED_CAP * 16; // items ever acquired
@@ -593,13 +586,13 @@ fn walk(d: &[u8], mut o: usize) -> Option<(usize, usize, usize)> {
     let flags = o;
     o += 0x1B_F99F + 1; // event flags
     for _ in 0..5 {
-        o += 4 + u32_at(d, o) as usize;
+        o += 4 + le32_or_0(d, o) as usize;
         if o > d.len() {
             return None;
         }
     }
     o += 0x3D + 0xF; // position
-    if u32_at(d, o) != 2 {
+    if le32_or_0(d, o) != 2 {
         return None;
     }
     o += 4 + 0x2_0000 + 12 + 12 + 0x10 + 8 + 0x20 + 0x32 + 0x80;
@@ -610,17 +603,17 @@ fn walk(d: &[u8], mut o: usize) -> Option<(usize, usize, usize)> {
 /// a value, zero) up to patch 1.10 and 8 bytes (id, flag) since; the ids only come out in
 /// order when read the right way.
 fn note_acquired(d: &mut [u8], at: usize, ids: &BTreeSet<u32>) -> Result<(), String> {
-    let n = u32_at(d, at) as usize;
+    let n = le32_or_0(d, at) as usize;
     let first = at + 8;
     let read = |d: &[u8], len: usize| -> Option<Vec<u32>> {
-        let v: Vec<u32> = (0..n).map(|i| u32_at(d, first + i * len)).collect();
+        let v: Vec<u32> = (0..n).map(|i| le32_or_0(d, first + i * len)).collect();
         v.windows(2).all(|w| w[0] < w[1]).then_some(v)
     };
     if n > ACQUIRED_CAP || first + ACQUIRED_CAP * 16 > d.len() {
         return Err(NOT_UNDERSTOOD.into());
     }
     // With one entry or none both readings work; the slot's version settles it.
-    let old = n < 2 && u32_at(d, 0) < 200;
+    let old = n < 2 && le32_or_0(d, 0) < 200;
     let (len, have) = [16, 8]
         .into_iter()
         .filter(|&l| n >= 2 || (l == 16) == old)
@@ -633,15 +626,15 @@ fn note_acquired(d: &mut [u8], at: usize, ids: &BTreeSet<u32>) -> Result<(), Str
     let mut entries: Vec<Vec<u8>> = (0..n).map(|i| d[first + i * len..first + (i + 1) * len].to_vec()).collect();
     for id in &new {
         let mut e = vec![0; len];
-        put(&mut e, 0, *id);
-        put(&mut e, 4, if len == 16 { 0xFFFF_FF01 } else { 1 });
+        put32(&mut e, 0, *id);
+        put32(&mut e, 4, if len == 16 { 0xFFFF_FF01 } else { 1 });
         entries.push(e);
     }
-    entries.sort_by_key(|e| u32_at(e, 0));
+    entries.sort_by_key(|e| le32_or_0(e, 0));
     for (i, e) in entries.iter().enumerate() {
         d[first + i * len..first + (i + 1) * len].copy_from_slice(e);
     }
-    put(d, at, entries.len() as u32);
+    put32(d, at, entries.len() as u32);
     Ok(())
 }
 
@@ -649,11 +642,11 @@ const NOT_UNDERSTOOD: &str = "this save's item lists aren't laid out as expected
 
 /// The refill list with `add` put in, or `None` if it isn't the sorted list it should be.
 fn with_refills(d: &[u8], at: usize, add: &BTreeMap<u32, bool>) -> Option<Vec<u8>> {
-    let n = u32_at(d, at) as usize;
+    let n = le32_or_0(d, at) as usize;
     if n >= MAX_REFILLS {
         return None;
     }
-    let have: Vec<(u32, u32)> = (0..n).map(|i| (u32_at(d, at + 4 + i * 8), u32_at(d, at + 8 + i * 8))).collect();
+    let have: Vec<(u32, u32)> = (0..n).map(|i| (le32_or_0(d, at + 4 + i * 8), le32_or_0(d, at + 8 + i * 8))).collect();
     if !have.windows(2).all(|w| w[0].0 < w[1].0) || have.iter().any(|e| e.1 > 1) {
         return None;
     }
@@ -679,7 +672,7 @@ fn record_len(handle: u32) -> usize {
 pub fn after_table(d: &[u8]) -> Option<usize> {
     let mut o = ga_start(d);
     for _ in 0..GA_COUNT {
-        o += record_len(u32_at(d, o));
+        o += record_len(le32_or_0(d, o));
     }
     (o + 0x34 + INV_FROM_VIGOR < d.len()).then_some(o + 0x34)
 }
@@ -693,10 +686,10 @@ fn read_table(d: &[u8], vigor: usize) -> Option<(HashMap<u32, Ga>, usize)> {
     let mut o = ga_start(d);
     let mut by_handle = HashMap::new();
     for _ in 0..GA_COUNT {
-        let (h, id) = (u32_at(d, o), u32_at(d, o + 4));
+        let (h, id) = (le32_or_0(d, o), le32_or_0(d, o + 4));
         let len = record_len(h);
         if h != 0 {
-            let aow = if len == 21 { u32_at(d, o + 16) } else { 0 };
+            let aow = if len == 21 { le32_or_0(d, o + 16) } else { 0 };
             by_handle.insert(h, Ga { off: o, len, id, aow });
         }
         o += len;
@@ -745,7 +738,7 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
         flags: vec![],
         spells: vec![],
         extras: vec![],
-        worn_ids: loc.refill_at + 4 + 8 * u32_at(d, loc.refill_at) as usize,
+        worn_ids: loc.refill_at + 4 + 8 * le32_or_0(d, loc.refill_at) as usize,
         known_spells: Arc::new(vec![]),
         worn: vec![],
         bare: BTreeSet::new(),
@@ -753,7 +746,7 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
     let ga = table.map(|t| t.0).unwrap_or_default();
     let mut loc = loc;
     // An ash stays put while it's on a weapon that isn't in the lists (see `check_with` for the rest).
-    let listed: BTreeSet<u32> = inv.lists.iter().flat_map(|l| (0..l.cap).map(|k| u32_at(d, l.start + k * ENTRY))).collect();
+    let listed: BTreeSet<u32> = inv.lists.iter().flat_map(|l| (0..l.cap).map(|k| le32_or_0(d, l.start + k * ENTRY))).collect();
     loc.equipped.extend(ga.iter().filter(|(h, g)| g.len == 21 && g.aow != 0 && g.aow != u32::MAX && (inv.table.is_none() || !listed.contains(h))).map(|(_, g)| g.aow));
     let mut sections: Vec<(&str, Map<String, Value>)> =
         ["Items", "Key items", "Storage", "Weapons", "Armor", "Talismans", "Ashes of War"].iter().map(|s| (*s, Map::new())).collect();
@@ -861,7 +854,7 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
     let leaf0 = first_leaf + inv.rows.len() * FIELDS;
     if let Some(list) = loc.gestures_at.and_then(|at| gesture_list(d, at)) {
         // The wheel holds each gesture as one less than its id; an empty place holds -2.
-        let wheel: BTreeSet<u32> = (0..6).map(|i| u32_at(d, loc.wheel_at + i * 4).wrapping_add(1)).collect();
+        let wheel: BTreeSet<u32> = (0..6).map(|i| le32_or_0(d, loc.wheel_at + i * 4).wrapping_add(1)).collect();
         let mut m = Map::new();
         for (o, id, on) in list {
             let Some(&(_, name, can)) = GESTURES.iter().find(|g| g.0 == id) else { continue };
@@ -876,8 +869,8 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
         root.insert("Gestures".into(), Value::Object(m));
     }
     if let Some(slots) = spell_slots(d, loc.spells_at) {
-        let carried: Vec<u32> = inv.lists.iter().take(2).flat_map(|l| (0..l.cap).map(move |i| u32_at(d, l.start + i * ENTRY))).filter(|h| h >> 28 == 0xB).map(|h| h & 0x0FFF_FFFF).collect();
-        let stones = inv.lists.get(1).and_then(|l| (0..l.cap).find(|i| u32_at(d, l.start + i * ENTRY) == GOOD | MEMORY_STONE).map(|i| u32_at(d, l.start + i * ENTRY + 4) as usize)).unwrap_or(0);
+        let carried: Vec<u32> = inv.lists.iter().take(2).flat_map(|l| (0..l.cap).map(move |i| le32_or_0(d, l.start + i * ENTRY))).filter(|h| h >> 28 == 0xB).map(|h| h & 0x0FFF_FFFF).collect();
+        let stones = inv.lists.get(1).and_then(|l| (0..l.cap).find(|i| le32_or_0(d, l.start + i * ENTRY) == GOOD | MEMORY_STONE).map(|i| le32_or_0(d, l.start + i * ENTRY + 4) as usize)).unwrap_or(0);
         let goods = names(Kind::Good);
         // Only spells the editor knows by name, so a pick can always be written.
         let mut known: Vec<String> = carried.iter().filter(|&&id| is_spell(id)).filter_map(|id| goods.by_id.get(id).cloned()).collect::<BTreeSet<_>>().into_iter().collect();
@@ -989,7 +982,7 @@ impl Inventory {
                 found.push(("Flasks", "Flask level", 0, levels[0].into(), Setting::FlaskLevel));
             }
         }
-        let tears = [0, 4].map(|o| (self.worn_ids + EQUIPPED_LEN + o, u32_at(d, self.worn_ids + EQUIPPED_LEN + o)));
+        let tears = [0, 4].map(|o| (self.worn_ids + EQUIPPED_LEN + o, le32_or_0(d, self.worn_ids + EQUIPPED_LEN + o)));
         if tears.iter().all(|t| t.1 == u32::MAX || (t.1 >> 28 == 4 && is_tear(t.1 & 0x0FFF_FFFF))) && self.carried(is_tear).is_some() {
             for (name, (at, t)) in ["Physick tear 1", "Physick tear 2"].into_iter().zip(tears) {
                 let v = if t == u32::MAX { EMPTY.into() } else { goods.name(t & 0x0FFF_FFFF, "Item") };
@@ -997,7 +990,7 @@ impl Inventory {
             }
         }
         let at = self.spells_end() + GREAT_RUNE;
-        let (rune, place) = (u32_at(d, at), u32_at(d, at + 4));
+        let (rune, place) = (le32_or_0(d, at), le32_or_0(d, at + 4));
         let on = rune >> 28 == 0xB && is_great_rune(rune & 0x0FFF_FFFF);
         if (on || (rune == 0 && place == u32::MAX)) && self.carried(is_great_rune).is_some() {
             let v = if on { goods.name(rune & 0x0FFF_FFFF, "Item") } else { EMPTY.into() };
@@ -1514,8 +1507,8 @@ impl Inventory {
                     let id = Self::id_of(Kind::Good, name).filter(|&id| is_spell(id)).ok_or_else(|| format!("\u{201C}{name}\u{201D} isn't an Elden Ring spell"))?;
                     (id, u32::MAX)
                 };
-                put(out, s.at, id);
-                put(out, s.at + 4, second);
+                put32(out, s.at, id);
+                put32(out, s.at + 4, second);
             }
         }
         let touched: BTreeSet<usize> = changes.iter().filter_map(|(l, _)| l.checked_sub(self.first_leaf).map(|i| i / FIELDS)).filter(|&r| r < self.rows.len()).collect();
@@ -1540,8 +1533,8 @@ impl Inventory {
                 (Some(h), None) => {
                     out[o..o + ENTRY].fill(0);
                     let at = self.lists[row.list].count_at;
-                    let n = u32_at(out, at).saturating_sub(1);
-                    put(out, at, n);
+                    let n = le32_or_0(out, at).saturating_sub(1);
+                    put32(out, at, n);
                     if row.ga.is_some() {
                         pending.gone.push(h);
                     }
@@ -1555,9 +1548,9 @@ impl Inventory {
                 }
                 (Some(h), Some(id)) => match (row.kind, row.ga) {
                     (Kind::Weapon | Kind::Armor | Kind::Ash, Some(g)) => {
-                        put(out, g.off + 4, id);
+                        put32(out, g.off + 4, id);
                         if row.kind == Kind::Weapon {
-                            put(out, o + 4, qty);
+                            put32(out, o + 4, qty);
                             let ash = Self::get(row, view, 4).and_then(Value::as_str).unwrap_or(EMPTY);
                             if ash != row.orig_ash {
                                 pending.fits.push((o, Self::id_of(Kind::Ash, ash)));
@@ -1570,7 +1563,7 @@ impl Inventory {
                     (Kind::Good | Kind::Talisman, _) => {
                         let nh = if row.kind == Kind::Good { GOOD } else { TALISMAN } | id;
                         if nh != h {
-                            put(out, o, nh);
+                            put32(out, o, nh);
                             swapped.push((row, nh));
                             if is_flask(id) && row.kind == Kind::Good {
                                 self.same_quick_slots(out, h & 0x0FFF_FFFF, id);
@@ -1579,7 +1572,7 @@ impl Inventory {
                             }
                         }
                         if row.kind == Kind::Good {
-                            put(out, o + 4, qty);
+                            put32(out, o + 4, qty);
                         }
                     }
                     _ => return Err(format!("this {what} isn't in the item table")),
@@ -1602,7 +1595,7 @@ impl Inventory {
         }
         self.write_worn(out, view)?;
         // An entry another list still uses stays.
-        pending.gone.retain(|&h| !self.lists.iter().any(|l| (0..l.cap).any(|k| u32_at(out, l.start + k * ENTRY) == h)));
+        pending.gone.retain(|&h| !self.lists.iter().any(|l| (0..l.cap).any(|k| le32_or_0(out, l.start + k * ENTRY) == h)));
         let table = self.place(out, &mut pending)?;
         for (row, handle) in swapped {
             self.once(out, row, handle)?;
@@ -1619,7 +1612,7 @@ impl Inventory {
         for e in self.extras.iter().filter(|e| matches!(e.kind, Setting::Tear | Setting::GreatRune)) {
             let name = view.pointer(&e.ptr).and_then(Value::as_str).unwrap_or(EMPTY);
             let Some(id) = Self::id_of(Kind::Good, name) else { continue };
-            let carried = self.lists.iter().take(2).any(|l| (0..l.cap).any(|k| u32_at(out, l.start + k * ENTRY) == GOOD | id));
+            let carried = self.lists.iter().take(2).any(|l| (0..l.cap).any(|k| le32_or_0(out, l.start + k * ENTRY) == GOOD | id));
             if !carried && (e.orig != *name || self.carried(|i| i == id).is_some()) {
                 return Err(format!("\u{201C}{name}\u{201D} is in use \u{2014} take it off before removing it"));
             }
@@ -1630,7 +1623,7 @@ impl Inventory {
         for s in &self.spells {
             let name = view.pointer(&s.ptr).and_then(Value::as_str).unwrap_or(EMPTY);
             let Some(id) = Self::id_of(Kind::Good, name).filter(|_| self.known_spells.iter().any(|k| k == name)) else { continue };
-            let carried = self.lists.iter().take(2).any(|l| (0..l.cap).any(|k| u32_at(out, l.start + k * ENTRY) == GOOD | id));
+            let carried = self.lists.iter().take(2).any(|l| (0..l.cap).any(|k| le32_or_0(out, l.start + k * ENTRY) == GOOD | id));
             if !carried {
                 return Err(format!("\u{201C}{name}\u{201D} is memorised \u{2014} take it out of its memory slot before removing it"));
             }
@@ -1639,7 +1632,7 @@ impl Inventory {
         // size: unused bytes at the end make up the difference.
         let len = out.len();
         let mut spare = self.spare;
-        let old = 4 + 8 * u32_at(out, self.refill_at) as usize;
+        let old = 4 + 8 * le32_or_0(out, self.refill_at) as usize;
         let mut vigor = self.vigor;
         if let Some(t) = table {
             let was = self.table.as_ref().map_or(0, |t| t.len);
@@ -1663,8 +1656,8 @@ impl Inventory {
     /// The quick slots and the pouch refer to a flask by its level.
     fn same_quick_slots(&self, out: &mut [u8], old: u32, new: u32) {
         for o in QUICK_IDS.map(|i| self.worn_ids + i * 4) {
-            if u32_at(out, o) == GOOD_ID | old {
-                put(out, o, GOOD_ID | new);
+            if le32_or_0(out, o) == GOOD_ID | old {
+                put32(out, o, GOOD_ID | new);
             }
         }
     }
@@ -1678,7 +1671,7 @@ impl Inventory {
         let place = |id: u32| {
             [(1, 0), (0, KEY_CAP)].into_iter().find_map(|(l, first)| {
                 let l = &self.lists[l];
-                (0..l.cap).find(|k| u32_at(out, l.start + k * ENTRY) == GOOD | id).map(|k| (first + k) as u32)
+                (0..l.cap).find(|k| le32_or_0(out, l.start + k * ENTRY) == GOOD | id).map(|k| (first + k) as u32)
             })
         };
         let gone = || format!("{v} isn't among the items");
@@ -1689,15 +1682,15 @@ impl Inventory {
                 if let Some(id) = id {
                     place(id).ok_or_else(gone)?;
                 }
-                put(out, e.at, id.map_or(u32::MAX, |id| GOOD_ID | id));
+                put32(out, e.at, id.map_or(u32::MAX, |id| GOOD_ID | id));
             }
             Setting::GreatRune => {
                 let (h, at) = match id {
                     Some(id) => (GOOD | id, place(id).ok_or_else(gone)?),
                     None => (0, u32::MAX),
                 };
-                put(out, e.at, h);
-                put(out, e.at + 4, at);
+                put32(out, e.at, h);
+                put32(out, e.at + 4, at);
             }
         }
         Ok(())
@@ -1740,7 +1733,7 @@ impl Inventory {
     /// Refuses more than one entry of a good or talisman in the same list.
     fn once(&self, d: &[u8], row: &Row, handle: u32) -> Result<(), String> {
         let l = &self.lists[row.list];
-        if (0..l.cap).filter(|k| u32_at(d, l.start + k * ENTRY) == handle).count() > 1 {
+        if (0..l.cap).filter(|k| le32_or_0(d, l.start + k * ENTRY) == handle).count() > 1 {
             let name = names(row.kind).name(handle & 0x0FFF_FFFF, kind_word(row.kind));
             return Err(format!("{} already has {name} \u{2014} change its quantity instead", l.section));
         }
@@ -1783,8 +1776,8 @@ impl Inventory {
                             _ => 0xC000_0000,
                         };
                     let mut entry = vec![0; record_len(h)];
-                    put(&mut entry, 0, h);
-                    put(&mut entry, 4, id);
+                    put32(&mut entry, 0, h);
+                    put32(&mut entry, 4, id);
                     e.insert(h, entry);
                     h
                 }
@@ -1793,22 +1786,22 @@ impl Inventory {
             // A slot emptied by this same save waits for the next one, so the file reads back
             // the way the lists look on screen.
             let held: BTreeSet<usize> = self.rows.iter().filter(|r| r.handle.is_some()).map(|r| r.off).collect();
-            let free = |k: &usize| u32_at(out, l.start + k * ENTRY) == 0 && !held.contains(&(l.start + k * ENTRY));
+            let free = |k: &usize| le32_or_0(out, l.start + k * ENTRY) == 0 && !held.contains(&(l.start + k * ENTRY));
             let after = (0..l.cap).rfind(|k| !free(k)).map_or(0, |k| k + 1);
             let slot = (after..l.cap).chain(0..after).find(free).ok_or_else(|| format!("{} is full", l.section))?;
-            let (equip, order) = (u32_at(out, l.next_at), u32_at(out, l.next_at + 4));
+            let (equip, order) = (le32_or_0(out, l.next_at), le32_or_0(out, l.next_at + 4));
             let o = l.start + slot * ENTRY;
-            put(out, o, handle);
-            put(out, o + 4, qty);
-            put(out, o + 8, if doubled { order * 2 } else { order });
-            put(out, l.next_at + 4, order + 1);
+            put32(out, o, handle);
+            put32(out, o + 4, qty);
+            put32(out, o + 8, if doubled { order * 2 } else { order });
+            put32(out, l.next_at + 4, order + 1);
             // Counts on from the key items before the list; adding a key item leaves it alone.
             let first = if row.list == 2 { STORAGE_KEY_CAP } else { KEY_CAP };
             if row.list != 1 {
-                put(out, l.next_at, equip.max((first + slot) as u32));
+                put32(out, l.next_at, equip.max((first + slot) as u32));
             }
-            let n = u32_at(out, l.count_at) + 1;
-            put(out, l.count_at, n);
+            let n = le32_or_0(out, l.count_at) + 1;
+            put32(out, l.count_at, n);
             if matches!(row.kind, Kind::Good | Kind::Talisman) {
                 self.once(out, row, handle)?;
             }
@@ -1825,28 +1818,28 @@ impl Inventory {
             return Ok(());
         }
         let entries = entries.ok_or(NOT_UNDERSTOOD)?;
-        let weapon = |off: usize| placed.get(&off).copied().unwrap_or_else(|| u32_at(out, off));
+        let weapon = |off: usize| placed.get(&off).copied().unwrap_or_else(|| le32_or_0(out, off));
         for &(off, _) in &pending.fits {
-            put(entries.get_mut(&weapon(off)).ok_or(NOT_UNDERSTOOD)?, 16, 0);
+            put32(entries.get_mut(&weapon(off)).ok_or(NOT_UNDERSTOOD)?, 16, 0);
         }
-        let listed: BTreeSet<u32> = self.lists.iter().flat_map(|l| (0..l.cap).map(|k| u32_at(out, l.start + k * ENTRY))).filter(|h| h >> 28 == 0xC).collect();
-        let mut used: BTreeSet<u32> = entries.values().filter(|e| e.len() == 21).map(|e| u32_at(e, 16)).collect();
+        let listed: BTreeSet<u32> = self.lists.iter().flat_map(|l| (0..l.cap).map(|k| le32_or_0(out, l.start + k * ENTRY))).filter(|h| h >> 28 == 0xC).collect();
+        let mut used: BTreeSet<u32> = entries.values().filter(|e| e.len() == 21).map(|e| le32_or_0(e, 16)).collect();
         for &(off, ash) in &pending.fits {
             let Some(ash) = ash else { continue };
-            let free = listed.iter().copied().find(|h| !used.contains(h) && entries.get(h).is_some_and(|e| u32_at(e, 4) == ASH_ID | ash));
+            let free = listed.iter().copied().find(|h| !used.contains(h) && entries.get(h).is_some_and(|e| le32_or_0(e, 4) == ASH_ID | ash));
             let h = free.ok_or_else(|| format!("no \u{201C}{}\u{201D} is free", names(Kind::Ash).name(ash, "Ash of War")))?;
             used.insert(h);
-            put(entries.get_mut(&weapon(off)).ok_or(NOT_UNDERSTOOD)?, 16, h);
+            put32(entries.get_mut(&weapon(off)).ok_or(NOT_UNDERSTOOD)?, 16, h);
         }
         Ok(())
     }
 
     /// Do the lists hold twice the acquisition order? Some entry is past the next one then.
     fn doubled(&self, d: &[u8]) -> bool {
-        u32_at(d, 0) >= 200
+        le32_or_0(d, 0) >= 200
             || self.lists.iter().any(|l| {
-                let next = u32_at(d, l.next_at + 4);
-                (0..l.cap).any(|k| u32_at(d, l.start + k * ENTRY) != 0 && u32_at(d, l.start + k * ENTRY + 8) > next)
+                let next = le32_or_0(d, l.next_at + 4);
+                (0..l.cap).any(|k| le32_or_0(d, l.start + k * ENTRY) != 0 && le32_or_0(d, l.start + k * ENTRY + 8) > next)
             })
     }
 
@@ -1978,7 +1971,7 @@ impl Inventory {
         };
         let table = read_table(d, self.vigor)?.0;
         let l = &self.lists[0];
-        (0..l.cap).map(|k| (u32_at(d, l.start + k * ENTRY), k)).find(|(h, _)| table.get(h).is_some_and(|g| g.id == id))
+        (0..l.cap).map(|k| (le32_or_0(d, l.start + k * ENTRY), k)).find(|(h, _)| table.get(h).is_some_and(|g| g.id == id))
     }
 
     /// Can this carried item go in this place?
@@ -2018,17 +2011,17 @@ impl Inventory {
     /// The equipment slots, when every copy of them agrees with the items carried.
     fn build_worn(&mut self, d: &[u8], root: &mut Map<String, Value>, editable: &mut HashMap<String, usize>) {
         let Some((table, _)) = read_table(d, self.vigor) else { return };
-        if u32_at(d, self.refill_at) as usize >= MAX_REFILLS || self.worn_ids + EQUIPPED_LEN > d.len() {
+        if le32_or_0(d, self.refill_at) as usize >= MAX_REFILLS || self.worn_ids + EQUIPPED_LEN > d.len() {
             return;
         }
-        let handle = |p: usize| u32_at(d, self.vigor + WORN_HANDLE + p * 4);
+        let handle = |p: usize| le32_or_0(d, self.vigor + WORN_HANDLE + p * 4);
         let l = &self.lists[0];
         let sound = |p: usize| match handle(p) {
             0 | u32::MAX => !matches!(p, 0..=5 | 12..=15),
             h => {
-                let k = u32_at(d, self.vigor + WORN_INDEX + p * 4).wrapping_sub(KEY_CAP as u32) as usize;
-                let id = u32_at(d, self.vigor + WORN_ID + p * 4);
-                k < l.cap && u32_at(d, l.start + k * ENTRY) == h && u32_at(d, self.worn_ids + p * 4) & 0x0FFF_FFFF == id && (h >> 28 == 0xA || table.contains_key(&h))
+                let k = le32_or_0(d, self.vigor + WORN_INDEX + p * 4).wrapping_sub(KEY_CAP as u32) as usize;
+                let id = le32_or_0(d, self.vigor + WORN_ID + p * 4);
+                k < l.cap && le32_or_0(d, l.start + k * ENTRY) == h && le32_or_0(d, self.worn_ids + p * 4) & 0x0FFF_FFFF == id && (h >> 28 == 0xA || table.contains_key(&h))
             }
         };
         if !UNUSED_PLACES.iter().all(|&p| matches!(handle(p), 0 | u32::MAX)) || !WORN_SLOTS.iter().all(|s| sound(s.1)) {
@@ -2141,7 +2134,7 @@ impl Inventory {
                     return Err(format!("\u{201C}{name}\u{201D} is in two equipment slots"));
                 }
                 let h = row.handle.unwrap_or(0);
-                let id = row.ga.map_or(h & 0x0FFF_FFFF, |g| u32_at(out, g.off + 4) & 0x0FFF_FFFF);
+                let id = row.ga.map_or(h & 0x0FFF_FFFF, |g| le32_or_0(out, g.off + 4) & 0x0FFF_FFFF);
                 if h == w.handle && row.ga.is_none_or(|g| g.id & 0x0FFF_FFFF == id) {
                     continue;
                 }
@@ -2153,10 +2146,10 @@ impl Inventory {
                 17..=20 => TALISMAN_ID,
                 _ => 0,
             };
-            put(out, self.vigor + WORN_INDEX + w.place * 4, if handle == 0 { u32::MAX } else { slot + KEY_CAP as u32 });
-            put(out, self.vigor + WORN_ID + w.place * 4, id);
-            put(out, self.vigor + WORN_HANDLE + w.place * 4, handle);
-            put(out, self.worn_ids + w.place * 4, kind | id);
+            put32(out, self.vigor + WORN_INDEX + w.place * 4, if handle == 0 { u32::MAX } else { slot + KEY_CAP as u32 });
+            put32(out, self.vigor + WORN_ID + w.place * 4, id);
+            put32(out, self.vigor + WORN_HANDLE + w.place * 4, handle);
+            put32(out, self.worn_ids + w.place * 4, kind | id);
         }
         Ok(())
     }
@@ -2189,17 +2182,17 @@ pub mod tests {
     pub fn blank(d: &mut [u8], vigor: usize, ammo: u32) {
         let inv = vigor + INV_FROM_VIGOR;
         let next = inv + 4 + CARRIED_CAP * ENTRY + 4 + KEY_CAP * ENTRY;
-        put(d, next, 10);
-        put(d, next + 8 + SPELLS_LEN + GREAT_RUNE + 4, u32::MAX);
-        put(d, next + 4, 100);
-        put(d, vigor + STORAGE_NEXT_FROM_VIGOR + 8 * ammo as usize, 0x80);
-        put(d, vigor + STORAGE_NEXT_FROM_VIGOR + 8 * ammo as usize + 4, 100);
+        put32(d, next, 10);
+        put32(d, next + 8 + SPELLS_LEN + GREAT_RUNE + 4, u32::MAX);
+        put32(d, next + 4, 100);
+        put32(d, vigor + STORAGE_NEXT_FROM_VIGOR + 8 * ammo as usize, 0x80);
+        put32(d, vigor + STORAGE_NEXT_FROM_VIGOR + 8 * ammo as usize + 4, 100);
         let ammo_at = next + 8 + SPELLS_LEN + EQUIP_ITEMS_LEN + GESTURES_LEN;
-        put(d, ammo_at, ammo);
+        put32(d, ammo_at, ammo);
         // No tears in the physick.
         let tears = ammo_at + 4 + 8 * ammo as usize + EQUIPPED_LEN;
-        put(d, tears, u32::MAX);
-        put(d, tears + 4, u32::MAX);
+        put32(d, tears, u32::MAX);
+        put32(d, tears + 4, u32::MAX);
     }
 
     /// An item table of unused entries and `weapons` (handle, id), ending where the
@@ -2209,8 +2202,8 @@ pub mod tests {
             .iter()
             .map(|&(h, id)| {
                 let mut e = vec![0; if h >> 28 == 9 { 16 } else { 21 }];
-                put(&mut e, 0, h);
-                put(&mut e, 4, id);
+                put32(&mut e, 0, h);
+                put32(&mut e, 4, id);
                 (h, e)
             })
             .collect();
@@ -2225,13 +2218,13 @@ pub mod tests {
         let loc = locate(d, vigor).unwrap();
         let st = &loc.lists[2];
         let mut o = st.next_at + 8 + 0x40 * 4;
-        o += 4 + 4 * u32_at(d, o) as usize;
+        o += 4 + 4 * le32_or_0(d, o) as usize;
         o += 0x28 + 1 + 0x40 + 12 + 0x1008 + 0x34 + 8 + 0x1B58 * 16 + 0x408 + 0x1D + 0x1B_F99F + 1;
         for _ in 0..5 {
-            o += 4 + u32_at(d, o) as usize;
+            o += 4 + le32_or_0(d, o) as usize;
         }
         o += 0x3D + 0xF;
-        put(d, o, 2);
+        put32(d, o, 2);
     }
 
     /// Adds goods `id` to list 0 (carried), 1 (key) or 2 (storage) at `slot`.
@@ -2242,40 +2235,40 @@ pub mod tests {
     pub fn add_handle(d: &mut [u8], vigor: usize, list: usize, slot: usize, handle: u32, qty: u32) {
         let l = &locate(d, vigor).unwrap().lists[list];
         let o = l.start + slot * ENTRY;
-        put(d, o, handle);
-        put(d, o + 4, qty);
-        put(d, o + 8, 50 + slot as u32);
-        put(d, l.count_at, u32_at(d, l.count_at) + 1);
+        put32(d, o, handle);
+        put32(d, o + 4, qty);
+        put32(d, o + 8, 50 + slot as u32);
+        put32(d, l.count_at, le32_or_0(d, l.count_at) + 1);
     }
 
     /// Puts goods `id` in the first quick slot.
     pub fn quick(d: &mut [u8], vigor: usize, id: u32) {
         let next = vigor + INV_FROM_VIGOR + 4 + CARRIED_CAP * ENTRY + 4 + KEY_CAP * ENTRY;
-        put(d, next + 8 + SPELLS_LEN, 0x4000_0000 | id);
+        put32(d, next + 8 + SPELLS_LEN, 0x4000_0000 | id);
     }
 
     /// Wears the item with this handle (first right-hand weapon slot).
     pub fn wear(d: &mut [u8], vigor: usize, handle: u32) {
-        put(d, vigor + WORN_FROM_VIGOR + 4, handle);
+        put32(d, vigor + WORN_FROM_VIGOR + 4, handle);
     }
 
     /// Wears the carried item at `slot` in one of the 22 places, in all four copies.
     pub fn equip(d: &mut [u8], vigor: usize, place: usize, slot: usize, id: u32) {
         let l = locate(d, vigor).unwrap();
-        let handle = u32_at(d, l.lists[0].start + slot * ENTRY);
-        put(d, vigor + WORN_INDEX + place * 4, (slot + KEY_CAP) as u32);
-        put(d, vigor + WORN_ID + place * 4, id & 0x0FFF_FFFF);
-        put(d, vigor + WORN_HANDLE + place * 4, handle);
+        let handle = le32_or_0(d, l.lists[0].start + slot * ENTRY);
+        put32(d, vigor + WORN_INDEX + place * 4, (slot + KEY_CAP) as u32);
+        put32(d, vigor + WORN_ID + place * 4, id & 0x0FFF_FFFF);
+        put32(d, vigor + WORN_HANDLE + place * 4, handle);
         let ids = l.lists[0].next_at + 8 + SPELLS_LEN + EQUIP_ITEMS_LEN + GESTURES_LEN;
-        put(d, ids + 4 + 8 * u32_at(d, ids) as usize + place * 4, id);
+        put32(d, ids + 4 + 8 * le32_or_0(d, ids) as usize + place * 4, id);
     }
 
     /// The four copies of what one of the 22 places holds: slot, id, handle and full id.
     pub fn equipped(d: &[u8], vigor: usize, place: usize) -> [u32; 4] {
         let l = locate(d, vigor).unwrap();
         let ids = l.lists[0].next_at + 8 + SPELLS_LEN + EQUIP_ITEMS_LEN + GESTURES_LEN;
-        let ids = ids + 4 + 8 * u32_at(d, ids) as usize;
-        [vigor + WORN_INDEX, vigor + WORN_ID, vigor + WORN_HANDLE, ids].map(|at| u32_at(d, at + place * 4))
+        let ids = ids + 4 + 8 * le32_or_0(d, ids) as usize;
+        [vigor + WORN_INDEX, vigor + WORN_ID, vigor + WORN_HANDLE, ids].map(|at| le32_or_0(d, at + place * 4))
     }
 
     /// Where the memorised spells, the gesture wheel and the gesture list start.
@@ -2287,13 +2280,13 @@ pub mod tests {
     /// The ids in the list of items ever acquired.
     pub fn acquired(d: &[u8], vigor: usize) -> Vec<u32> {
         let at = locate(d, vigor).unwrap().acquired_at.unwrap();
-        let len = if u32_at(d, 0) < 200 { 16 } else { 8 };
-        (0..u32_at(d, at) as usize).map(|i| u32_at(d, at + 8 + i * len)).collect()
+        let len = if le32_or_0(d, 0) < 200 { 16 } else { 8 };
+        (0..le32_or_0(d, at) as usize).map(|i| le32_or_0(d, at + 8 + i * len)).collect()
     }
 
     pub fn refills(d: &[u8], vigor: usize) -> Vec<(u32, u32)> {
         let at = locate(d, vigor).unwrap().refill_at;
-        (0..u32_at(d, at) as usize).map(|i| (u32_at(d, at + 4 + i * 8), u32_at(d, at + 8 + i * 8))).collect()
+        (0..le32_or_0(d, at) as usize).map(|i| (le32_or_0(d, at + 4 + i * 8), le32_or_0(d, at + 8 + i * 8))).collect()
     }
 
     /// Adds, swaps and removes on every slot in SAVE_EDITOR_SLOTS, written to SAVE_EDITOR_OUT.

@@ -23,6 +23,7 @@
 use crate::tree::{Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
+use super::bytes::u32_at;
 
 const MAGIC: [u8; 4] = [0xAC, 0xDB, 0xFE, 0x00];
 const SIG: [u8; 8] = [0x33, 0xAA, 0xFB, 0x57, 0x99, 0xFA, 0x04, 0x10];
@@ -262,10 +263,6 @@ fn pack(ctype: u8, data: &[u8]) -> Result<Vec<u8>, String> {
 }
 
 // ------------------------------------------------------------------ wrapper and key
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 /// Where the body starts.
 fn body_offset(d: &[u8]) -> Option<usize> {

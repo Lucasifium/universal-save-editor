@@ -2,8 +2,8 @@
 //! of `BLOCK` sections (34 markers; the player info, statistics and one more block are stored twice) followed by
 //! a u32 sum of every other byte.
 //!
-//! Where the values sit follows the public documentation of the layout (facts); the offsets were checked against a
-//! public save. Offsets below are counted from the end of a section's `BLOCK` marker.
+//! Where the values sit follows the public documentation of the layout (facts). Offsets below
+//! are counted from the end of a section's `BLOCK` marker.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

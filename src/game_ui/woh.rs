@@ -1,9 +1,9 @@
 //! WORLD OF HORROR (`%LOCALAPPDATA%\wohgame\save.ito`, a plain GameMaker INI file).
 //!
-//! Unlocks are not stored as "yes": when a run ends the game writes each unlocked
-//! achievement, mystery ending, enemy, event and pantheon entry as that entry's own code,
-//! and its unlock checks compare against the code. The codes below are the ones the game
-//! writes (read from public completed saves); entries whose code isn't known are left alone.
+//! Unlocks are not stored as "yes": when a run ends the game writes each unlocked achievement,
+//! mystery ending, enemy, event and pantheon entry as that entry's own code, and its unlock
+//! checks compare against the code. The codes below are the ones the game writes; entries whose
+//! code isn't known are left alone.
 
 use crate::i18n::{tr, trf};
 use super::{fact, hero, panel, GameCtx};

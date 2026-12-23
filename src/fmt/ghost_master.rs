@@ -1,6 +1,7 @@
 //! Ghost Master saves (`<player>_<slot>.sav`): the gold plasm, one record for each haunting with
 //! the ghosts it can free, then the haunters of the team in records of 526 bytes. No checksum.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -24,10 +25,6 @@ const HAUNTER: usize = 526;
 const NAME: usize = 50;
 const MOST_PLASM: f64 = 99_999.0;
 const MOST_SCORE: i64 = 9_999_999;
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 struct Save {
     hauntings: Vec<usize>,

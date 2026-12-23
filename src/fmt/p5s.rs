@@ -8,6 +8,7 @@
 //! Money, Persona points and item positions follow Sanrenan's Universal Koei Tecmo Save Editor
 //! (MIT) and Amuyea's save editor script (GPL-3.0).
 
+use super::bytes::le16;
 use super::fields::{Builder, Checksum, Choices, Kind};
 use super::koei::{p5s_fix, KIND_P5S, P5S_SIZE};
 use super::p5s_tables::{ITEMS, PERSONAS, SKILLS};
@@ -43,10 +44,6 @@ const REGISTERED: usize = 63;
 const STOCK: usize = 0x832CA;
 const STOCK_SLOTS: usize = 10;
 const EMPTY: u16 = 0xFFFF;
-
-fn u16_at(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
 
 fn occupied(d: &[u8], slot: usize) -> bool {
     let base = HEADER + slot * SLOT;
@@ -90,10 +87,10 @@ fn party_exp(level: i64) -> i64 {
 fn stock(d: &[u8], base: usize) -> Option<Vec<u16>> {
     let at = base + STOCK;
     let room = usize::from(d[at + 23]);
-    let all: Vec<u16> = (0..STOCK_SLOTS).map(|i| u16_at(d, at + 2 * i)).collect();
+    let all: Vec<u16> = (0..STOCK_SLOTS).map(|i| le16(d, at + 2 * i)).collect();
     let held: Vec<u16> = all.iter().copied().take_while(|i| *i != EMPTY).collect();
     let once = held.iter().enumerate().all(|(n, i)| usize::from(*i) < PERSONAS.len() && carried(usize::from(*i)) && !held[..n].contains(i));
-    let used = held.get(usize::from(d[at + 22])).is_some_and(|i| *i == u16_at(d, base + LEVELS + 4));
+    let used = held.get(usize::from(d[at + 22])).is_some_and(|i| *i == le16(d, base + LEVELS + 4));
     (once && used && all[held.len()..].iter().all(|i| *i == EMPTY) && (held.len()..=STOCK_SLOTS).contains(&room)).then_some(held)
 }
 
@@ -101,13 +98,13 @@ fn stock(d: &[u8], base: usize) -> Option<Vec<u16>> {
 fn records_ok(d: &[u8], base: usize) -> bool {
     (0..2 * PERSONAS.len()).all(|n| {
         let at = base + RECORDS + RECORD * n;
-        usize::from(u16_at(d, at + ID)) == n / 2 && (1..=99).contains(&u16_at(d, at + LEVEL))
+        usize::from(le16(d, at + ID)) == n / 2 && (1..=99).contains(&le16(d, at + LEVEL))
     }) && (0..16).all(|c| {
         let at = base + LEVELS + CHARACTER * c;
         // Everyone but the protagonist has a Persona of their own; Sophia's changes in the story.
-        let own = usize::from(u16_at(d, at + 4));
+        let own = usize::from(le16(d, at + 4));
         let fits = !(1..10).contains(&c) || own == c || (c == 8 && own == 10);
-        (1..=99).contains(&u16_at(d, at)) && usize::from(u16_at(d, at + 2)) == c && fits
+        (1..=99).contains(&le16(d, at)) && usize::from(le16(d, at + 2)) == c && fits
     })
 }
 
@@ -119,7 +116,7 @@ fn registered_at(base: usize, id: usize) -> [usize; 2] {
 fn skills(b: &mut Builder, path: &[&str], at: usize, table: &Choices) {
     for i in 0..8 {
         let at = at + SKILL + 2 * i;
-        let id = u16_at(b.d, at);
+        let id = le16(b.d, at);
         let key = format!("Skill {}", i + 1);
         let path = [path, &[&key]].concat();
         if table.has(u64::from(id)) {
@@ -142,7 +139,7 @@ fn details(b: &mut Builder, s: &str, base: usize, table: &Choices) {
     let record = |id: usize| base + RECORDS + 2 * RECORD * id;
     for (c, who) in PARTY {
         let at = base + LEVELS + CHARACTER * c;
-        let persona = usize::from(u16_at(d, at + 4));
+        let persona = usize::from(le16(d, at + 4));
         let Some(name) = PERSONAS.get(persona) else { continue };
         let (level, exp) = ([s, "Party", who, "Level"], [s, "Party", who, "Experience"]);
         b.ranged(&level, at, Kind::U16, 1, 99);
@@ -209,7 +206,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&[&s, "Unspent BOND points"], base + 0x876E2, Kind::U32, 0, 999);
         if records_ok(d, base) {
             details(&mut b, &s, base, &table);
-            if let Some(name) = PERSONAS.get(usize::from(u16_at(d, base + LEVELS + 4))) {
+            if let Some(name) = PERSONAS.get(usize::from(le16(d, base + LEVELS + 4))) {
                 used.insert(format!("/{s}"), *name);
             }
         }
@@ -383,7 +380,7 @@ mod tests {
         let record = |id: usize| base + RECORDS + 2 * RECORD * id;
         assert_eq!([record(7), record(1), record(12)].map(|r| out[r + LEVEL]), [60, 50, 20]);
         assert_eq!(out[record(1) + EXP..record(1) + EXP + 8], out[base + LEVELS + CHARACTER - 8..base + LEVELS + CHARACTER]);
-        assert_eq!(u16_at(&out, record(12) + SKILL + 2), 300);
+        assert_eq!(le16(&out, record(12) + SKILL + 2), 300);
         assert_eq!(out[base + 0x869F6], 99);
         assert_eq!(parse(&out).unwrap().view, t.view);
         // The file's own level brings back its own experience.

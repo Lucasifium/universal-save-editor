@@ -89,6 +89,7 @@ pub(super) fn chosen_label(way: ReadAs) -> Option<&'static str> {
 mod tests {
     use super::*;
     use crate::app::review::tests::Fixture;
+    use crate::fmt::zlib::gzip;
 
     #[test]
     fn a_file_opened_as_its_bytes_saves_exactly_those_bytes_and_goes_back_as_detected() {
@@ -129,10 +130,8 @@ mod tests {
 
     #[test]
     fn unpacked_data_is_packed_again_on_save() {
-        use std::io::Write as _;
-        let mut gz = flate2::write::GzEncoder::new(Vec::new(), flate2::Compression::default());
-        gz.write_all(br#"{"gold": 100}"#).unwrap();
-        let packed = gz.finish().unwrap();
+        
+        let packed = gzip(br#"{"gold": 100}"#, 6);
         let f = Fixture::new("open-as-unpacked", &packed);
         let mut app = f.app();
         assert!(!app.doc.as_ref().unwrap().layers.is_empty(), "the sample should be unpacked");

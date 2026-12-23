@@ -8,11 +8,11 @@
 //! shrink is stored as it is). The game data (Decima) holds an MD5 of its data block (first
 //! byte XOR 6) at 0x1EC, written again on save. Unchanged pieces keep their original bytes.
 //!
-//! Inside the data block: sections found through a directory at its end (magic
-//! `05 A0 0E 53 FF FF EE EE`, count, then (id, offset, version) as Decima variable-length
-//! ints). Facilities (`73dacf23`), likes (`202659d5`) and the clock (`3926c2c4`) are laid out as
-//! documented by binsento-netizen/ds2-peko-check (MIT); the key derivation is from
-//! mi5hmash/DeathStrandingSaveDataResigner (MIT). Checked on sample saves.
+//! Inside the data block: sections found through a directory at its end (magic `05 A0 0E 53 FF
+//! FF EE EE`, count, then (id, offset, version) as Decima variable-length ints). Facilities
+//! (`73dacf23`), likes (`202659d5`) and the clock (`3926c2c4`) are laid out as documented by
+//! binsento-netizen/ds2-peko-check (MIT); the key derivation is from
+//! mi5hmash/DeathStrandingSaveDataResigner (MIT).
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

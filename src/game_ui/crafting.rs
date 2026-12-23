@@ -7,7 +7,7 @@
 //! no critters, nothing whose possession the game reacts to. A game whose stack size no public
 //! source states gets no button.
 
-use super::{Game, GameCtx};
+use super::{keys, Game, GameCtx};
 use crate::json_view::pointer_escape;
 use eframe::egui::Ui;
 use serde_json::Value;
@@ -279,20 +279,13 @@ pub fn offer(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
     }
 }
 
-fn object_keys(cx: &GameCtx, p: &str) -> Vec<String> {
-    match cx.get(p) {
-        Some(Value::Object(m)) => m.keys().cloned().collect(),
-        _ => vec![],
-    }
-}
-
 // ------------------------------------------------------------------ Golden Sun and Silksong
 
 fn golden_sun(cx: &GameCtx, party: &str) -> Vec<Stack> {
     let mut out = vec![];
-    for m in object_keys(cx, party) {
+    for m in keys(cx, party) {
         let items = format!("{party}/{}/Items", pointer_escape(&m));
-        for slot in object_keys(cx, &items) {
+        for slot in keys(cx, &items) {
             let p = format!("{items}/{}", pointer_escape(&slot));
             if let Some(name) = cx.text(&format!("{p}/Item")).filter(|n| crate::fmt::goldensun::FORGEABLE.contains(&n.as_str())) {
                 out.extend(single(cx, format!("{p}/Quantity"), name, 30));
@@ -319,7 +312,7 @@ fn tm_materials(cx: &GameCtx) -> Vec<Stack> {
 
 /// The crafting materials in the satchel of Pokémon Legends: Arceus.
 fn satchel(cx: &GameCtx) -> Vec<Stack> {
-    object_keys(cx, "/Bag/Satchel")
+    keys(cx, "/Bag/Satchel")
         .iter()
         .filter_map(|k| {
             let slot = format!("/Bag/Satchel/{}", pointer_escape(k));
@@ -336,7 +329,7 @@ fn rimworld(cx: &GameCtx) -> Vec<Stack> {
     let mut out = vec![];
     for (cap, def) in crate::fmt::rimworld::MATERIALS.iter().flat_map(|(cap, defs)| defs.iter().map(move |d| (*cap, *d))) {
         let base = format!("/Resources/{def}");
-        for k in object_keys(cx, &base).into_iter().filter(|k| k.starts_with("Stack at ") && !k.contains("-1000")) {
+        for k in keys(cx, &base).into_iter().filter(|k| k.starts_with("Stack at ") && !k.contains("-1000")) {
             let p = format!("{base}/{}", pointer_escape(&k));
             if let Some(have) = cx.int(&p) {
                 out.push(Stack { paths: vec![p], name: def.to_string(), have, cap, create: vec![] });
@@ -376,7 +369,7 @@ fn terraria(cx: &GameCtx) -> Result<Vec<Stack>, &'static str> {
     let mut out = vec![];
     for store in ["Inventory", "Piggy bank", "Safe", "Defender's Forge", "Void Vault"] {
         let base = format!("/{}", pointer_escape(store));
-        for k in object_keys(cx, &base) {
+        for k in keys(cx, &base) {
             let p = format!("{base}/{}", pointer_escape(&k));
             let item = cx.text(&format!("{p}/Item")).unwrap_or_default();
             let stack = format!("{p}/Stack");
@@ -392,8 +385,7 @@ fn terraria(cx: &GameCtx) -> Result<Vec<Stack>, &'static str> {
 
 // ------------------------------------------------------------------ Stardew Valley
 
-/// Materials by name, with the category the game files them under (checked on saves
-/// from 1.5); all stack to 999.
+/// Materials by name, with the category the game files them under; all stack to 999.
 const STARDEW: [(&str, i64); 23] = [
     ("Wood", -16),
     ("Stone", -16),
@@ -448,7 +440,7 @@ fn stardew(cx: &GameCtx) -> Vec<Stack> {
 
 /// The reader already files only plain materials under "Materials" (see `fmt::nier::MATERIALS`).
 fn nier(cx: &GameCtx) -> Vec<Stack> {
-    object_keys(cx, "/Materials")
+    keys(cx, "/Materials")
         .into_iter()
         .filter_map(|k| {
             let p = format!("/Materials/{}", pointer_escape(&k));
@@ -460,7 +452,7 @@ fn nier(cx: &GameCtx) -> Vec<Stack> {
 // ------------------------------------------------------------------ Final Fantasy XVI
 
 fn ff16(cx: &GameCtx) -> Vec<Stack> {
-    object_keys(cx, "/Materials")
+    keys(cx, "/Materials")
         .into_iter()
         .filter_map(|k| {
             let cap = crate::fmt::ff16::material_cap(&k)?;
@@ -477,7 +469,7 @@ fn single(cx: &GameCtx, p: String, name: String, cap: i64) -> Option<Stack> {
 
 /// The number values under the object at `base` whose key passes `keep`.
 fn counts_under(cx: &GameCtx, base: &str, cap: i64, keep: impl Fn(&str) -> bool) -> Vec<Stack> {
-    object_keys(cx, base)
+    keys(cx, base)
         .into_iter()
         .filter(|k| keep(k))
         .filter_map(|k| single(cx, format!("{base}/{}", pointer_escape(&k)), k, cap))
@@ -529,7 +521,7 @@ const ELDEN_RING: [&str; 107] = [
 fn elden_ring(cx: &GameCtx) -> Vec<Stack> {
     let mut out = vec![];
     for list in ["/Items", "/Storage"] {
-        for k in object_keys(cx, list) {
+        for k in keys(cx, list) {
             let p = format!("{list}/{}", pointer_escape(&k));
             let item = cx.text(&format!("{p}/Item")).unwrap_or_default();
             if !ELDEN_RING.contains(&item.as_str()) {
@@ -588,7 +580,7 @@ fn ds2_caps(facility: &str) -> [i64; 6] {
 
 fn death_stranding2(cx: &GameCtx) -> Vec<Stack> {
     let mut out = vec![];
-    for f in object_keys(cx, "/Facilities") {
+    for f in keys(cx, "/Facilities") {
         let base = format!("/Facilities/{}", pointer_escape(&f));
         let caps = ds2_caps(&f);
         for (m, cap) in crate::fmt::ds2::MATERIALS.iter().zip(caps) {
@@ -623,7 +615,7 @@ fn ffxv(cx: &GameCtx) -> Vec<Stack> {
 
 /// Ores, bars, cloth and parts of the base game, each to its own largest stack.
 fn starbound(cx: &GameCtx) -> Vec<Stack> {
-    let mut bags: Vec<String> = object_keys(cx, "/inventory/itemBags").into_iter().map(|k| format!("/inventory/itemBags/{}", pointer_escape(&k))).collect();
+    let mut bags: Vec<String> = keys(cx, "/inventory/itemBags").into_iter().map(|k| format!("/inventory/itemBags/{}", pointer_escape(&k))).collect();
     if bags.is_empty() {
         bags = ["bag", "tileBag", "actionBar"].iter().map(|k| format!("/inventory/{k}")).collect();
     }
@@ -890,7 +882,7 @@ fn valheim_caps() -> &'static HashMap<&'static str, i64> {
 fn valheim(cx: &GameCtx) -> Vec<Stack> {
     let caps = valheim_caps();
     let mut out = vec![];
-    for k in object_keys(cx, "/Inventory") {
+    for k in keys(cx, "/Inventory") {
         // A second stack of the same item is listed as "Wood (2)".
         let prefab = match k.rsplit_once(" (") {
             Some((a, b)) if b.ends_with(')') && b[..b.len() - 1].chars().all(|c| c.is_ascii_digit()) => a,

@@ -1,6 +1,7 @@
 //! Robin Hood: The Legend of Sherwood (`Savegame/Profile_001/Savegame_000`): the campaign with its money,
 //! and every merry man with his skills and supplies. Layout as described by the OpenSherwood project.
 
+use super::bytes::{size16_at, size_at};
 use super::fields::{unique, Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -24,14 +25,6 @@ const MEN_MOST: usize = 1000;
 const MONEY_MOST: i64 = 9_999_999;
 const CLOVERS_MOST: i64 = 10;
 
-fn u16_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(usize::from(u16::from_le_bytes(d.get(at..at + 2)?.try_into().ok()?)))
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
-}
-
 fn find(d: &[u8], mark: &[u8], from: usize) -> Option<usize> {
     d.get(from..)?.windows(mark.len()).position(|w| w == mark).map(|i| from + i)
 }
@@ -41,7 +34,7 @@ fn man(d: &[u8], at: usize) -> Option<(String, usize)> {
     if d.get(at..at + 16)? != SKILLS_MARK || d.get(at + 32..at + STATE)? != STATE_MARK {
         return None;
     }
-    let len = u16_at(d, at + NAME - 2)?;
+    let len = size16_at(d, at + NAME - 2)?;
     if !(1..=40).contains(&len) {
         return None;
     }
@@ -63,7 +56,7 @@ fn read(d: &[u8]) -> Option<Save> {
     }
     let campaign = find(d, d.get(FIRST..FIRST + MARK)?, FIRST + MARK)?;
     let mut at = find(d, &SKILLS_MARK, campaign)?;
-    let count = u32_at(d, at.checked_sub(4)?)?;
+    let count = size_at(d, at.checked_sub(4)?)?;
     if !(1..=MEN_MOST).contains(&count) || at < campaign + COUNTERS + 27 * 4 {
         return None;
     }

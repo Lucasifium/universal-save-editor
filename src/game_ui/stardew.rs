@@ -4,7 +4,7 @@
 //! game knows of) as an on/off value under `Unlocks`, and adding or removing it inserts or
 //! cuts the element (see `fmt::xml::sets`).
 
-use super::{cell_grid, panel, select, selection, Cell, GameCtx};
+use super::{cell_grid, join, panel, select, selection, Cell, GameCtx};
 use crate::fmt::xml::backpack;
 use crate::i18n::{tr, trf, tx};
 use crate::json_view::pointer_escape;
@@ -157,10 +157,6 @@ pub fn offered(list: &str) -> Vec<String> {
         "mail" => ROOMS.iter().map(|r| r.1.to_string()).chain(["ccIsComplete".to_string()]).collect(),
         _ => vec![],
     }
-}
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
 }
 
 const ACCENT: Color32 = Color32::from_rgb(110, 170, 70);

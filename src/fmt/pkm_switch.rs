@@ -373,7 +373,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.pokedex(&mut root, &raw, Dex { off, edition, language: raw[status + ver_off + 3], later: [dex[1], dex[2]] });
     }
 
-    Ok(b.finish(g, raw, root, kind, Finish::Custom(finish, vec![]), EXPORTED))
+    Ok(b.finish(g, raw, root, kind, Finish(finish, vec![]), EXPORTED))
 }
 
 #[cfg(test)]

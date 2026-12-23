@@ -3,6 +3,7 @@
 //! load screen shows, one for the rest. Layout and names after RyudoSynbios/game-tools-collection
 //! (MIT; see THIRD_PARTY_NOTICES.md).
 
+use super::bytes::{le16, le32};
 use super::fields::{Builder, Checksum, Choices, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -109,14 +110,6 @@ fn tables(fes: bool) -> &'static Tables {
     })
 }
 
-fn u16_at(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
-
 fn sum(d: &[u8], over: std::ops::Range<usize>) -> u8 {
     d[over].iter().fold(0, |s, b| s.wrapping_add(*b))
 }
@@ -164,7 +157,7 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
     }
     for (level, exp, v) in of("level:") {
         d[level] = v.parse().map_err(|_| NUMBER)?;
-        if level_of(u32_at(d, exp)) != d[level] {
+        if level_of(le32(d, exp)) != d[level] {
             let start = exp_of(d[level]);
             d[exp..exp + 4].copy_from_slice(&start.to_le_bytes());
         }
@@ -197,7 +190,7 @@ fn persona(b: &mut Builder, t: &'static Tables, table: &str, row: &str, at: usiz
     let skills = if table == "Party" { "Party skills" } else { "Persona skills" };
     for i in 0..8 {
         let (path, at) = ([skills, row, &format!("Skill {}", i + 1)], at + 0x0C + 2 * i);
-        let id = u16_at(b.d, at);
+        let id = le16(b.d, at);
         if id == 0 || t.skill_names.contains_key(&id) {
             b.pick_from(&path, at, Kind::U16, &t.skills);
         } else {
@@ -210,7 +203,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let l = Layout::of(d).filter(|_| looks(d)).ok_or("not a Persona 3 save")?;
     let t = tables(l.fes);
     // The Answer begins with Aigis at level 25, and its days count on from The Journey's.
-    let answer = l.fes && u16_at(d, 4) >= 0x168;
+    let answer = l.fes && le16(d, 4) >= 0x168;
     let mut b = Builder::new(d);
     let at = |place| l.at(place);
 
@@ -237,21 +230,21 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, who) in PARTY.into_iter().enumerate().filter(|(i, _)| !(answer && *i == 1)) {
         let who = if answer && i == 7 { "Metis" } else { who };
         let (person, own) = (at(0x63B1) + i * PARTY_LEN, at(0x64A9) + i * PARTY_LEN);
-        b.info(&["Party", who, "Persona"], t.persona_names.get(&u16_at(d, own + 2)).copied().unwrap_or(NONE));
+        b.info(&["Party", who, "Persona"], t.persona_names.get(&le16(d, own + 2)).copied().unwrap_or(NONE));
         level(&mut b, "Party", who, own + 4, own + 8);
         b.ranged(&["Party", who, "HP"], person + 8, Kind::U16, 1, 999);
         b.ranged(&["Party", who, "SP"], person + 10, Kind::U16, 0, 999);
         persona(&mut b, t, "Party", who, own);
         for (k, kind) in GEAR_KINDS.into_iter().enumerate() {
             let worn = at(0x6419) + i * PARTY_LEN + k * GEAR_LEN;
-            b.info(&["Party equipment", who, kind], t.gear.get(&u16_at(d, worn)).map_or(NONE, |g| g.name));
+            b.info(&["Party equipment", who, kind], t.gear.get(&le16(d, worn)).map_or(NONE, |g| g.name));
             effect(&mut b, t, &["Party equipment", who, &format!("{kind} effect")], worn);
         }
     }
 
     for i in 0..PERSONAS {
         let at = at(0x2418) + i * PERSONA_LEN;
-        if u16_at(d, at + 2) == 0 {
+        if le16(d, at + 2) == 0 {
             continue;
         }
         let row = format!("Slot {}", i + 1);
@@ -262,10 +255,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
 
     let gear = |i: usize| at(GEAR) + i * GEAR_LEN;
-    let used = (0..GEAR_SLOTS).rev().find(|&i| u16_at(d, gear(i)) != 0).map_or(0, |i| i + 1);
+    let used = (0..GEAR_SLOTS).rev().find(|&i| le16(d, gear(i)) != 0).map_or(0, |i| i + 1);
     for i in 0..(used + SPARE).min(GEAR_SLOTS) {
         let (at, row) = (gear(i), format!("{:03}", i + 1));
-        match u16_at(d, at) {
+        match le16(d, at) {
             0 => b.option_from(&["Equipment", &row, "Item"], &t.gear_menu, NONE, format!("gear:{at}")),
             id => {
                 b.info(&["Equipment", &row, "Item"], t.gear.get(&id).map_or("Unknown", |g| g.name));
@@ -276,7 +269,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
     for (id, kind, name) in rows("item", l.fes) {
         let at = at(0x1D74) + 2 * usize::from(id);
-        let held = u16_at(d, at);
+        let held = le16(d, at);
         if kind.parse() == Ok(QUEST_ITEMS) {
             if held > 0 {
                 b.info(&["Quest items", name], held);
@@ -302,13 +295,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 /// A level and the experience it goes with, which move together.
 fn level(b: &mut Builder, table: &str, row: &str, level: usize, exp: usize) {
     let path = |field| [table, row, field].into_iter().filter(|p| !p.is_empty()).collect::<Vec<_>>();
-    let (now, has) = (b.d[level], u32_at(b.d, exp));
+    let (now, has) = (b.d[level], le32(b.d, exp));
     b.count(&path("Level"), now.into(), 1, 99, format!("level:{level}:{exp}"));
     b.count(&path("Experience"), has.into(), 0, MOST_EXP, format!("exp:{level}:{exp}"));
 }
 
 fn effect(b: &mut Builder, t: &'static Tables, path: &[&str], gear: usize) {
-    if t.gear.contains_key(&u16_at(b.d, gear)) && t.effects.has(b.d[gear + 9].into()) {
+    if t.gear.contains_key(&le16(b.d, gear)) && t.effects.has(b.d[gear + 9].into()) {
         b.pick_from(path, gear + 9, Kind::U8, &t.effects);
     }
 }
@@ -355,12 +348,12 @@ mod tests {
             doc.set("/Persona skills/Slot 1/Skill 2", "Agidyne".into()).unwrap();
             let out = doc.to_bytes().unwrap();
             assert!(looks(&out));
-            assert_eq!((out[l.at(0x72)], u32_at(&out, l.at(0xB0)), out[0x0C]), (50, 175_010, 50));
+            assert_eq!((out[l.at(0x72)], le32(&out, l.at(0xB0)), out[0x0C]), (50, 175_010, 50));
             assert_eq!(out[l.at(0x64A9) + 3 * PARTY_LEN + 4], 25);
             assert_eq!((out[l.at(0x5CFB)], out[0x0D]), (2, 2));
             let second = l.at(GEAR) + GEAR_LEN;
-            assert_eq!([0, 4, 6, 10, 12].map(|o| u16_at(&out, second + o)), [6, 1, 0, 42, 91]);
-            assert_eq!(u16_at(&out, l.at(0x2418) + 14), 3);
+            assert_eq!([0, 4, 6, 10, 12].map(|o| le16(&out, second + o)), [6, 1, 0, 42, 91]);
+            assert_eq!(le16(&out, l.at(0x2418) + 14), 3);
             let again = parse(&out).unwrap();
             assert!(doc.view == again.view || doc.reshaped() && doc.agrees_with(&again));
         }

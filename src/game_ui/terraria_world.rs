@@ -4,7 +4,7 @@
 use crate::i18n::{tr, trf};
 use crate::widgets::ListBox;
 use super::terraria::slots;
-use super::{fact, hero, panel, select, selection, tabs, GameCtx};
+use super::{fact, hero, keys, panel, select, selection, tabs, GameCtx};
 use crate::fmt::terraria_world::{self as tw, Op, WorldMap};
 use crate::json_view::pointer_escape;
 use eframe::egui::{self, Color32, ColorImage, PointerButton, Pos2, Rect, RichText, Sense, Stroke, TextureHandle, TextureOptions, Ui, Vec2};
@@ -45,10 +45,6 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
 }
 
 // ------------------------------------------------------------------ settings tabs
-
-fn keys(cx: &GameCtx, p: &str) -> Vec<String> {
-    cx.get(p).and_then(Value::as_object).map(|m| m.keys().cloned().collect()).unwrap_or_default()
-}
 
 fn world_tab(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, "World", |ui| {

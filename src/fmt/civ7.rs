@@ -6,6 +6,7 @@
 //!
 //! The unpacked form is `CV7U`, the header's length (u32), the header, then the game data.
 
+use super::bytes::u32_at;
 use super::civ6::pretty;
 use crate::tree::{Backend, Patches, TreeDoc};
 use flate2::{Compress, Compression, Decompress, FlushCompress, FlushDecompress};
@@ -55,10 +56,6 @@ fn find(h: &[u8], n: &[u8], from: usize) -> Option<usize> {
     h.get(from..)?.windows(n.len()).position(|w| w == n).map(|p| p + from)
 }
 
-fn u32le(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
 pub fn open(d: &[u8]) -> Option<(Info, Vec<u8>)> {
     if !d.starts_with(b"CIV7") {
         return None;
@@ -66,14 +63,14 @@ pub fn open(d: &[u8]) -> Option<(Info, Vec<u8>)> {
     let start = find(d, &START, 0)?;
     let rest = &d[start..];
     let mut pos = 0;
-    let chunk = u32le(rest, 0)?;
+    let chunk = u32_at(rest, 0)?;
     let mut comp = Vec::new();
     let mut size = chunk;
     pos += 4;
     while size > 1 {
         comp.extend_from_slice(rest.get(pos..pos + size as usize)?);
         pos += size as usize;
-        size = u32le(rest, pos)?;
+        size = u32_at(rest, pos)?;
         pos += 4;
     }
     pos -= 4;
@@ -103,7 +100,7 @@ pub fn pack(info: &Info, data: &[u8]) -> Result<Vec<u8>, String> {
     if !data.starts_with(TAG) {
         return Err("Not an unpacked Civilization VII save".into());
     }
-    let hl = u32le(data, 4).ok_or("short")? as usize;
+    let hl = u32_at(data, 4).ok_or("short")? as usize;
     let header = data.get(8..8 + hl).ok_or("short")?;
     let body = &data[8 + hl..];
     let mut z = Compress::new(Compression::default(), true);
@@ -131,7 +128,7 @@ pub fn pack(info: &Info, data: &[u8]) -> Result<Vec<u8>, String> {
 
 /// Whole numbers as the game shows them, from 24.8 fixed point.
 fn whole(b: &[u8], at: usize) -> Option<i64> {
-    let v = u32le(b, at)? as i32;
+    let v = u32_at(b, at)? as i32;
     Some(((v >> 8) + i32::from(v & 0xff == 0xff)) as i64)
 }
 
@@ -179,19 +176,19 @@ struct Chunk {
 fn chunk(h: &[u8], at: usize, marked: bool, depth: usize) -> Option<Chunk> {
     let head = if marked { 4 } else { 0 };
     let marker = if marked { h.get(at..at + 4)?.try_into().ok()? } else { [0; 4] };
-    let kind = u32le(h, at + head)?;
+    let kind = u32_at(h, at + head)?;
     let data = at + head + 8;
-    let len = u32le(h, data)? as usize & 0xffff;
+    let len = u32_at(h, data)? as usize & 0xffff;
     let end = match kind {
         1 | 8 | 12 => data + 12,
         2 => data + 8 + len,
         3 => data + 8 + len * 2,
         9 => data + 8 + len * 4,
         10 | 11 | 17 => data + 8 + len * 8,
-        32 => (data + 8).checked_add(u32le(h, data + 4)? as usize)?,
+        32 => (data + 8).checked_add(u32_at(h, data + 4)? as usize)?,
         29 | 30 if depth < 8 => {
             let mut p = data + 12;
-            for _ in 0..u32le(h, data + 8)? {
+            for _ in 0..u32_at(h, data + 8)? {
                 p = chunk(h, p, kind == 29, depth + 1)?.end;
             }
             p
@@ -215,9 +212,9 @@ fn chunks(h: &[u8], at: usize, count: u32) -> Option<(Vec<Chunk>, usize)> {
 
 /// The header's settings and its player records.
 fn header_groups(h: &[u8]) -> Option<(Vec<Chunk>, Vec<Chunk>)> {
-    let (game, p) = chunks(h, 12, u32le(h, 8)?)?;
-    let (_, p) = chunks(h, p + 12, u32le(h, p + 8)?)?;
-    let (players, _) = chunks(h, p + 8, u32le(h, p + 4)?)?;
+    let (game, p) = chunks(h, 12, u32_at(h, 8)?)?;
+    let (_, p) = chunks(h, p + 12, u32_at(h, p + 8)?)?;
+    let (players, _) = chunks(h, p + 8, u32_at(h, p + 4)?)?;
     Some((game, players))
 }
 
@@ -229,7 +226,7 @@ fn text(h: &[u8], list: &[Chunk], marker: [u8; 4]) -> Option<String> {
 
 /// The number eight bytes into a field, where both plain numbers and the alive flag are.
 fn number(h: &[u8], list: &[Chunk], marker: [u8; 4]) -> Option<u32> {
-    u32le(h, list.iter().find(|c| c.marker == marker && matches!(c.kind, 1 | 8 | 12))?.data + 8)
+    u32_at(h, list.iter().find(|c| c.marker == marker && matches!(c.kind, 1 | 8 | 12))?.data + 8)
 }
 
 /// Where the first number of every table of `table`'s kind is, one table per player in slot
@@ -245,9 +242,9 @@ fn amounts(body: &[u8], table: [u8; 4], column: [u8; 4]) -> Vec<usize> {
     while let Some(q) = find(body, &key, p) {
         p = q + key.len();
         let value = || -> Option<usize> {
-            let columns = u32le(body, q + 28)?;
+            let columns = u32_at(body, q + 28)?;
             let values = q + 32 + 8 * columns as usize;
-            let known = (2..4096).contains(&columns) && body.get(q + 40..q + 44)? == column && u32le(body, q + 44)? == FIXED_POINT && u32le(body, values)? == 1 && body.get(values + 8..values + 16)? == BLOCK;
+            let known = (2..4096).contains(&columns) && body.get(q + 40..q + 44)? == column && u32_at(body, q + 44)? == FIXED_POINT && u32_at(body, values)? == 1 && body.get(values + 8..values + 16)? == BLOCK;
             (known && values + 20 <= body.len()).then_some(values + 16)
         };
         // One table that can't be read would shift every player after it.
@@ -262,7 +259,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     if !d.starts_with(TAG) {
         return None;
     }
-    let hl = u32le(d, 4)? as usize;
+    let hl = u32_at(d, 4)? as usize;
     let h = d.get(8..8 + hl)?;
     let body_at = 8 + hl;
     let body = &d[body_at..];
@@ -284,7 +281,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let mut at = vec![];
     for (slot, marker) in SLOTS.iter().enumerate() {
         let Some(r) = records.iter().find(|r| r.marker == *marker && r.kind == 29) else { continue };
-        let (fields, _) = chunks(h, r.data + 12, u32le(h, r.data + 8)?)?;
+        let (fields, _) = chunks(h, r.data + 12, u32_at(h, r.data + 8)?)?;
         // Independent powers and city-states sit in the slots no civilization plays.
         if text(h, &fields, LEVEL).as_deref() != Some("CIVILIZATION_LEVEL_FULL_CIV") {
             continue;

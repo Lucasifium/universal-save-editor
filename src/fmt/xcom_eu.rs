@@ -6,6 +6,7 @@
 //! Every object's numbers and ticks become editable in place. Text, enums and object
 //! references are shown but left alone, so nothing changes size.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
@@ -47,10 +48,6 @@ fn ident(d: &[u8], at: usize) -> Option<(String, usize)> {
     let (s, end) = fstring(d, at)?;
     let ok = !s.is_empty() && s.len() < 80 && s.bytes().all(|c| c.is_ascii_alphanumeric() || c == b'_');
     ok.then_some((s, end))
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 impl P<'_, '_> {

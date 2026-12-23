@@ -4,8 +4,7 @@
 //! (u32) and a flag (0 or 1). Inventory counts are such records; the object numbers differ from
 //! save to save, so the coins are found by their surroundings: the record three object numbers
 //! before is a small count (the rewire tools, runes or similar) and the one after is an
-//! ordinary 1. Only a single clear candidate is offered, and the value is checked against the
-//! game's own display (coins 77342 in one save, 74375 in another).
+//! ordinary 1. Only a single clear candidate is offered.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

@@ -6,6 +6,7 @@
 //! The key, the checksum recipe and the slot checks follow Sword-Art-Online-FB-Inventory-Editor
 //! (alfizari, Apache-2.0); the item names come from that project's list.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use aes::cipher::{generic_array::GenericArray, BlockEncrypt, KeyInit};
@@ -51,10 +52,6 @@ fn may_be_known(len: usize, first: u8) -> bool {
 /// Whether one of the item codes appears anywhere in `skip`.
 fn holds_a_code(skip: &[u8]) -> bool {
     code_lens().iter().any(|&n| skip.windows(n).any(|w| std::str::from_utf8(w).is_ok_and(|s| names().contains_key(s))))
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 /// The item code stored as a length-prefixed string at `at`: (code, offset just after it).

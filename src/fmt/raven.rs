@@ -5,6 +5,7 @@
 //! between two levels holds what the player carries as text; one made in a level holds the
 //! player's own record, and the health stands once more in the first entity.
 
+use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::ops::Range;
@@ -79,10 +80,6 @@ struct Chunk {
     at: Range<usize>,
     packed: bool,
     data: Vec<u8>,
-}
-
-fn le(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
 }
 
 fn words(d: &[u8]) -> Vec<i32> {
@@ -165,7 +162,7 @@ fn pack(d: &[u8]) -> Vec<u8> {
 }
 
 fn game(d: &[u8]) -> Option<Game> {
-    let first = le(d, 4)?;
+    let first = i32_at(d, 4)?;
     match d.get(..4)? {
         b"REV_" if first == 4 && d.get(16..20)? == MAGIC => Some(Game::Outcast),
         b"REV_" if first == 4 && d.get(16..20)? == b"MMOC" => Some(Game::Academy),
@@ -185,19 +182,19 @@ fn chunks(d: &[u8], game: Game) -> Option<Vec<Chunk>> {
     while at < d.len() {
         let start = at;
         let tag: [u8; 4] = d.get(at..at + 4)?.try_into().ok()?;
-        let len = le(d, at + 4)?;
+        let len = i32_at(d, at + 4)?;
         at += 8;
-        let mut sum = le(d, at)?;
+        let mut sum = i32_at(d, at)?;
         if !late {
             at += 4;
         }
         let packed = len < 0;
-        let size = if packed { le(d, at)? } else { len };
+        let size = if packed { i32_at(d, at)? } else { len };
         at += if packed { 4 } else { 0 };
         let raw = d.get(at..at.checked_add(usize::try_from(size).ok()?)?)?;
         at += raw.len();
         if late {
-            sum = le(d, at)?;
+            sum = i32_at(d, at)?;
         } else if d.get(at..at + 4)? != MAGIC {
             return None;
         }
@@ -266,7 +263,7 @@ fn places(game: Game, all: &[Chunk]) -> Option<(Vec<Option<Place>>, Place)> {
         if let (Game::Academy, Some(from)) = (game, (player.data.len() / 4).checked_sub(644)) {
             (0..16).for_each(|i| out[FORCE + i] = Some(w(from + i)));
         }
-        let number = |i: usize| le(&player.data, 4 * i);
+        let number = |i: usize| i32_at(&player.data, 4 * i);
         if number(stats + 6)? != 100 || !matches!(number(ammo)?, 0 | 32_000) {
             return None;
         }
@@ -301,7 +298,7 @@ fn token(d: &[u8], n: usize) -> Option<Range<usize>> {
 
 fn read(all: &[Chunk], place: Place) -> Option<i32> {
     match place {
-        Place::Word(tag, i) => le(&all.iter().find(|c| c.tag == tag)?.data, 4 * i),
+        Place::Word(tag, i) => i32_at(&all.iter().find(|c| c.tag == tag)?.data, 4 * i),
         Place::Text(tag, i) => {
             let d = &all.iter().find(|c| c.tag == tag)?.data;
             std::str::from_utf8(&d[token(d, i)?]).ok()?.parse().ok()

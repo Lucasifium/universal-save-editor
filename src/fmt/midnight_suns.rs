@@ -17,7 +17,8 @@
 use crate::tree::{Backend, TreeDoc};
 use serde_json::{json, Map, Value};
 use std::collections::HashMap;
-use std::io::{Read, Write};
+use std::io::Read;
+use super::zlib::zlib;
 
 pub const KIND: &str = "Marvel's Midnight Suns save";
 
@@ -122,9 +123,7 @@ fn inflate(d: &[u8], mut p: usize) -> Result<(Vec<u8>, usize), String> {
 fn deflate(data: &[u8]) -> Result<Vec<u8>, String> {
     let mut packed = Vec::new();
     for c in data.chunks(CHUNK_SIZE) {
-        let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-        z.write_all(c).map_err(|e| e.to_string())?;
-        packed.push((z.finish().map_err(|e| e.to_string())?, c.len()));
+        packed.push((zlib(c, 6), c.len()));
     }
     let mut out = CHUNK_TAG.to_le_bytes().to_vec();
     out.extend((CHUNK_SIZE as i64).to_le_bytes());

@@ -15,9 +15,10 @@
 //! job at 56, age at 58, job performance at 63, gender at 65); then the neighbour id, the
 //! GUID, -1 and the relationship list.
 //!
-//! Layout and the person-data index names from SimObliterator Suite (Dnf_Jeff, MIT), itself
-//! a port of FreeSO's NBRS reader; checked on a public neighbourhood.
+//! Layout and the person-data index names from SimObliterator Suite (Dnf_Jeff, MIT), itself a
+//! port of FreeSO's NBRS reader.
 
+use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
@@ -57,10 +58,6 @@ fn chunks(d: &[u8]) -> Vec<Chunk> {
 
 pub fn looks(d: &[u8]) -> bool {
     d.len() > 64 + HEAD && d.starts_with(MAGIC) && chunks(d).iter().any(|c| &c.kind == b"FAMI" || &c.kind == b"NBRS")
-}
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 /// The first string of a `FAMs` chunk (the family's name).

@@ -2,6 +2,7 @@
 //! games. The chunk `CVAR` is zlib text and holds what the player carries into the level, one
 //! block for each of the game's variables. Only the text of a changed value is rewritten.
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::raven::check;
 use crate::tree::TreeDoc;
@@ -35,10 +36,6 @@ const VALUES: [(&str, &str, &str, i32, i32); 18] = [
     ("Ammo", "Throwing knives", "am_knife", 0, 6),
 ];
 
-fn le(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
-
 /// The chunk with the variables and its text.
 fn open(d: &[u8]) -> Option<(Range<usize>, Vec<u8>)> {
     if !d.starts_with(b"MMOC") {
@@ -46,14 +43,14 @@ fn open(d: &[u8]) -> Option<(Range<usize>, Vec<u8>)> {
     }
     let mut at = 0;
     while at < d.len() {
-        let end = (at + 16).checked_add(le(d, at + 8)?)?;
+        let end = (at + 16).checked_add(size_at(d, at + 8)?)?;
         if d.get(end..end.checked_add(4)?)? != MAGIC {
             return None;
         }
         if d[at..at + 4] == *b"RAVC" {
             let mut text = vec![];
             flate2::read::ZlibDecoder::new(&d[at + 16..end]).take(TEXT_MOST as u64).read_to_end(&mut text).ok()?;
-            let whole = text.len() == le(d, at + 4)? && check(&text) as usize == le(d, at + 12)?;
+            let whole = text.len() == size_at(d, at + 4)? && check(&text) as usize == size_at(d, at + 12)?;
             return whole.then_some((at..end + 4, text));
         }
         at = end + 4;

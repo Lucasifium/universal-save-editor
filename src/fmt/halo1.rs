@@ -3,6 +3,7 @@
 //! tables with a name, the size of a row and the mark `@t@d`. The player's row has the number of
 //! the Chief's own object, and the object table says where in the file that object is.
 
+use super::bytes::{u16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -24,14 +25,6 @@ const SPARE: i64 = 999;
 
 const PLAYER: u8 = 0;
 const WEAPON: u8 = 2;
-
-fn u16_at(d: &[u8], at: usize) -> Option<u16> {
-    Some(u16::from_le_bytes(d.get(at..at.checked_add(2)?)?.try_into().ok()?))
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 fn f32_at(d: &[u8], at: usize) -> Option<f32> {
     u32_at(d, at).map(f32::from_bits).filter(|v| v.is_finite())

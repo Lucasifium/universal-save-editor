@@ -1,6 +1,5 @@
 //! The Bard's Tale (2004) saves (`RU0000` and up): `NXL`, a header, a 32-bit sum of every byte
-//! from 0x14 on, then the name of the place and the Bard's own values at fixed places. The
-//! layout was worked out from public saves.
+//! from 0x14 on, then the name of the place and the Bard's own values at fixed places.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

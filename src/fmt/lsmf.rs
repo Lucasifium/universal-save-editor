@@ -24,9 +24,10 @@
 //!   without an entry is a single item.
 //!
 //! Layout facts from public research on BG3 saves (the unlicensed bg3-savefile-parser notes,
-//! used as facts only), checked here against public sample saves.
+//! used as facts only).
 
 use std::collections::HashMap;
+use super::bytes::{u16_at, u32_at, u64_at};
 
 const BASE: u64 = 48;
 const SEED: u64 = 0xf001_5eed_5eed_f001;
@@ -91,16 +92,6 @@ pub fn fix_checksum(b: &mut [u8]) -> bool {
         }
         None => false,
     }
-}
-
-fn u16_at(d: &[u8], at: usize) -> Option<u16> {
-    Some(u16::from_le_bytes(d.get(at..at + 2)?.try_into().ok()?))
-}
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-fn u64_at(d: &[u8], at: usize) -> Option<u64> {
-    Some(u64::from_le_bytes(d.get(at..at + 8)?.try_into().ok()?))
 }
 
 /// One component type: row size, row count and where its rows start (in the blob).

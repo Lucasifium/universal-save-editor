@@ -2,6 +2,7 @@
 //! opponents stand low byte first, everything after them high byte first, and the sum at the end
 //! is taken, and kept, as if all of it stood low byte first. Layout and sum from dethrace.
 
+use super::bytes::u32_be_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -15,10 +16,6 @@ const VERSION: u32 = 6;
 /// The counter in the game has six figures.
 const MOST_CREDITS: i64 = 999_999;
 const RACES: usize = 100;
-
-fn turned(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_be_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 fn sum(d: &[u8]) -> u32 {
     let tail = d[TURNED..SUM].chunks_exact(4).flat_map(|c| c.iter().rev());
@@ -34,7 +31,7 @@ fn seal(d: &mut Vec<u8>) {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == SIZE && turned(d, SUM - 4) == Some(VERSION) && d[SUM..] == sum(d).to_le_bytes()
+    d.len() == SIZE && u32_be_at(d, SUM - 4) == Some(VERSION) && d[SUM..] == sum(d).to_le_bytes()
 }
 
 fn text(d: &[u8]) -> String {
@@ -49,11 +46,11 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
     let mut b = Builder::new(d);
     b.big_endian = true;
     b.info(&["Career", tx("Save")], text(&d[..16]));
-    let who = if turned(d, 924)? == 0 { 32 } else { 46 };
+    let who = if u32_be_at(d, 924)? == 0 { 32 } else { 46 };
     b.info(&["Career", tx("Driver")], text(&d[who..who + 14]));
     b.ranged(&["Career", tx("Credits")], 652, Kind::U32, 0, MOST_CREDITS);
     b.ranged(&["Career", tx("Rank")], 656, Kind::U32, 1, 99);
-    b.info(&["Career", tx("Cars owned")], turned(d, 668)?);
+    b.info(&["Career", tx("Cars owned")], u32_be_at(d, 668)?);
     let done = d[60..60 + RACES * 4].chunks_exact(4).filter(|c| c.iter().any(|x| *x != 0)).count();
     b.info(&["Career", tx("Races finished")], done);
     for (i, label) in [tx("Armor"), tx("Power"), tx("Offensive")].into_iter().enumerate() {
@@ -88,7 +85,7 @@ mod tests {
         assert!(doc.set("/Career/Rank", 0.into()).is_err());
         let out = doc.to_bytes().unwrap();
         assert!(looks(&out));
-        assert_eq!(turned(&out, 652), Some(750_000));
+        assert_eq!(u32_be_at(&out, 652), Some(750_000));
         assert_eq!(parse(&out).unwrap().view["Upgrades"]["Armor"], 5);
     }
 }

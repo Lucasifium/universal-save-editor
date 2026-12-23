@@ -1,8 +1,7 @@
 //! Xenogears for the PlayStation: one 8 KiB block per save. Each party member has 0xA4 bytes from
 //! 0x3CC on, in a fixed order, and the last byte is the sum of all bytes from 0x100 up to it.
 //!
-//! The places follow from the memory addresses in the cheat lists on almarsguides.com, checked
-//! against public saves.
+//! The places follow from the memory addresses in the cheat lists on almarsguides.com.
 
 use super::fields::{Builder, Checksum, Kind};
 use super::ps1::{is_save, title};
