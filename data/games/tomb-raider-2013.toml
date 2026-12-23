@@ -1,0 +1,28 @@
+name = "Tomb Raider (2013)"
+tab = "Lara"
+accent = [190, 110, 60]
+kind = "Tomb Raider 2013 save"
+markers = ["/Lara/Skill points"]
+subtitle = '''save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, salvage and the ammo Lara carries. Turn off Steam Cloud for the game and close it first.'''
+tiles = [
+    ["Level", "/Lara/Level"],
+    ["Skill points", "/Lara/Skill points"],
+    ["Play time", "/Lara/Play time"],
+]
+
+[[sections]]
+title = "Lara"
+rows = [
+    ["Experience", "/Lara/Experience"],
+    ["Skill points", "/Lara/Skill points"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
+
+[[lists]]
+title = "Materials"
+path = "/Materials"
+shape = "map"

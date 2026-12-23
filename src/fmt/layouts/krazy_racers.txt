@@ -1,0 +1,219 @@
+@classes|0=C Class|1=B Class|2=A Class|3=S Class
+@titles|0=Driver's Permit|1=Gold Collector|2=Ninja Mania|3=Examinator A|4=Chicken|5=Diving Player|6=Krazy Driver|7=Hippopotamus|8=Krazy Driver|9=Speed Master|10=Turtle|11=Crasher|12=Krazy Driver|13=Money Grubber|14=Mirror Driver|15=Examinator B|16=Examinator S|17=Mini Gamer|18=Bronze Collector|19=Silver Collector|20=Krazy Driver|21=Speed Combo|22=Unlicensed Driver|23=Konami Master|24=Legend|25=Goemon Mania|26=Nyami Mania|27=Pawapuro-Kun Mania|28=Dracula Mania|29=Takosuke Mania|30=Moai Mania|31=Paster Mania|32=Viper Mania|33=Ebisumaru Mania|34=Bear Tank Mania|35=King Mania|36=Goemon Fan|37=Nyami Fan|38=Pawapuro-Kun Fan|39=Dracula Fan|40=Takosuke Fan|41=Moai Fan|42=Paster Fan|43=Viper Fan|44=Ebisumaru Fan|45=Bear Tank Fan|46=King Fan|47=Krazy Driver|48=Secret Master|49=Ninja Fan
+@characters|0=Goemon|1=Pastel|2=Nyami|3=Ninja|4=Pawapuro-Kun|5=Takosuke|6=Dracula|7=Moai|8=Ebisumaru|9=King|10=Vic Viper|11=Bear Tank
+@cups|0=-|1=Bronze|2=Silver|3=Gold
+@items|0=-|1=Turbo|2=Eye Wrap|3=Time Bomber|4=Scooper Drill|5=Barrier|6=Blue Missile|7=Red Missile|8=Ice Crash|10=Electric Battery|11=Pigs|12=Ally Spark
+#Slot|110|3
+General>Class|480|u8|@classes
+General>Title|484|u8|@titles
+General>Coins|48c|u16|0..999
+General>Character Displayed|488|u8|@characters
+General>Krazy Cup|47c|u8|@cups
+General>Hyper Cup|47d|u8|@cups
+General>Premium Cup|47e|u8|@cups
+General>Champion Cup|47f|u8|@cups
+Unlocked Characters>Ebisumaru|3df|b6
+Unlocked Characters>King|3df|b5
+Unlocked Characters>Vic Viper|3df|b4
+Unlocked Characters>Bear Tank|3df|b3
+Unlocked Courses>Ganbare Dochu 1|4d9|n0
+Unlocked Courses>Sky Bridge 1|4da|n0
+Unlocked Courses>Moon Road|4e5|n0
+Unlocked Courses>Poppin' Beach 1|4dd|n0
+Unlocked Courses>Power Stadium|4e0|n0
+Unlocked Courses>Ganbare Dochu 2|4d8|n0
+Unlocked Courses>Space Colony 1|4e1|n0
+Unlocked Courses>Cyber Field 1|4de|n0
+Unlocked Courses>Magma Castle 1|4e3|n0
+Unlocked Courses>Poppin' Beach 2|4dc|n0
+Unlocked Courses>Space Colony 2|4e2|n0
+Unlocked Courses>Ice Paradise 1|4e6|n0
+Unlocked Courses>Sky Bridge 2|4db|n0
+Unlocked Courses>Ice Paradise 2|4e7|n0
+Unlocked Courses>Magma Castle 2|4e4|n0
+Unlocked Courses>Cyber Field 2|4df|n0
+Tests>Allow to take the B Class Test|3df|b2
+Tests>Allow to take the A Class Test|3df|b1
+Tests>Allow to take the S Class Test|3df|b0
+Tests Completed>Test 1|3de|b6
+Tests Completed>Test 2|3de|b5
+Tests Completed>Test 3|3de|b4
+Tests Completed>Test 4|3de|b3
+Items>Eye Wrap|49a|u8|0..2
+Items>Time Bomber|49b|u8|0..2
+Items>Scooper Drill|49c|u8|0..2
+Items>Barrier|49d|u8|0..2
+Items>Blue Missile|49e|u8|0..2
+Items>Red Missile|49f|u8|0..2
+Items>Ice Crash|4a0|u8|0..2
+Items>Electric Battery|4a2|u8|0..2
+Items>Pigs|4a3|u8|0..2
+Item Sets>Slot 1>Item|4a8|u16|@items
+Item Sets>Slot 1>Quantity|4ae|u16|0..2
+Item Sets>Slot 2>Item|4aa|u16|@items
+Item Sets>Slot 2>Quantity|4b0|u16|0..2
+Item Sets>Slot 3>Item|4ac|u16|@items
+Item Sets>Slot 3>Quantity|4b2|u16|0..2
+Collectibles>Ganbare Dochu 1>Coin 1|3ed|n5
+Collectibles>Ganbare Dochu 1>Coin 2|3ed|n6
+Collectibles>Ganbare Dochu 1>Coin 3|3ed|n7
+Collectibles>Ganbare Dochu 1>Coin 4|3ee|n0
+Collectibles>Ganbare Dochu 1>Coin 5|3ee|n1
+Collectibles>Ganbare Dochu 1>Coin 6|3ee|n2
+Collectibles>Ganbare Dochu 1>Coin 7|3ee|n3
+Collectibles>Ganbare Dochu 1>Coin 8|3ee|n4
+Collectibles>Ganbare Dochu 1>Coin 9|3ee|n5
+Collectibles>Ganbare Dochu 1>Coin 10|3ee|n6
+Collectibles>Sky Bridge 1>Coin 1|3ec|n3
+Collectibles>Sky Bridge 1>Coin 2|3ec|n4
+Collectibles>Sky Bridge 1>Coin 3|3ec|n5
+Collectibles>Sky Bridge 1>Coin 4|3ec|n6
+Collectibles>Sky Bridge 1>Coin 5|3ec|n7
+Collectibles>Sky Bridge 1>Coin 6|3ed|n0
+Collectibles>Sky Bridge 1>Coin 7|3ed|n1
+Collectibles>Sky Bridge 1>Coin 8|3ed|n2
+Collectibles>Sky Bridge 1>Coin 9|3ed|n3
+Collectibles>Sky Bridge 1>Coin 10|3ed|n4
+Collectibles>Moon Road>Coin 1|3fe|n3
+Collectibles>Moon Road>Coin 2|3fe|n4
+Collectibles>Moon Road>Coin 3|3fe|n5
+Collectibles>Moon Road>Coin 4|3fe|n6
+Collectibles>Moon Road>Coin 5|3fe|n7
+Collectibles>Moon Road>Coin 6|3ff|n0
+Collectibles>Moon Road>Coin 7|3ff|n1
+Collectibles>Moon Road>Coin 8|3ff|n2
+Collectibles>Moon Road>Coin 9|3ff|n3
+Collectibles>Moon Road>Coin 10|3ff|n4
+Collectibles>Moon Road>Crystal|3fe|n2
+Collectibles>Poppin' Beach 1>Coin 1|3f0|n4
+Collectibles>Poppin' Beach 1>Coin 2|3f0|n5
+Collectibles>Poppin' Beach 1>Coin 3|3f0|n6
+Collectibles>Poppin' Beach 1>Coin 4|3f0|n7
+Collectibles>Poppin' Beach 1>Coin 5|3f1|n0
+Collectibles>Poppin' Beach 1>Coin 6|3f1|n1
+Collectibles>Poppin' Beach 1>Coin 7|3f1|n2
+Collectibles>Poppin' Beach 1>Coin 8|3f1|n3
+Collectibles>Poppin' Beach 1>Coin 9|3f1|n4
+Collectibles>Poppin' Beach 1>Coin 10|3f1|n5
+Collectibles>Power Stadium>Coin 1|3f4|n5
+Collectibles>Power Stadium>Coin 2|3f4|n6
+Collectibles>Power Stadium>Coin 3|3f4|n7
+Collectibles>Power Stadium>Coin 4|3f5|n0
+Collectibles>Power Stadium>Coin 5|3f5|n1
+Collectibles>Power Stadium>Coin 6|3f5|n2
+Collectibles>Power Stadium>Coin 7|3f5|n3
+Collectibles>Power Stadium>Coin 8|3f5|n4
+Collectibles>Power Stadium>Coin 9|3f5|n5
+Collectibles>Power Stadium>Coin 10|3f5|n6
+Collectibles>Ganbare Dochu 2>Coin 1|3e8|n0
+Collectibles>Ganbare Dochu 2>Coin 2|3ee|n7
+Collectibles>Ganbare Dochu 2>Coin 3|3ef|n0
+Collectibles>Ganbare Dochu 2>Coin 4|3ef|n1
+Collectibles>Ganbare Dochu 2>Coin 5|3ef|n2
+Collectibles>Ganbare Dochu 2>Coin 6|3ef|n3
+Collectibles>Ganbare Dochu 2>Coin 7|3ef|n4
+Collectibles>Ganbare Dochu 2>Coin 8|3ef|n5
+Collectibles>Ganbare Dochu 2>Coin 9|3ef|n6
+Collectibles>Ganbare Dochu 2>Coin 10|3ef|n7
+Collectibles>Space Colony 1>Coin 1|3f4|n0
+Collectibles>Space Colony 1>Coin 2|3f4|n1
+Collectibles>Space Colony 1>Coin 3|3f4|n2
+Collectibles>Space Colony 1>Coin 4|3f4|n3
+Collectibles>Space Colony 1>Coin 5|3f4|n4
+Collectibles>Space Colony 1>Coin 6|3fb|n3
+Collectibles>Space Colony 1>Coin 7|3fb|n4
+Collectibles>Space Colony 1>Coin 8|3fb|n5
+Collectibles>Space Colony 1>Coin 9|3fb|n6
+Collectibles>Space Colony 1>Coin 10|3fb|n7
+Collectibles>Cyber Field 1>Coin 1|3f0|n0
+Collectibles>Cyber Field 1>Coin 2|3f0|n1
+Collectibles>Cyber Field 1>Coin 3|3f0|n2
+Collectibles>Cyber Field 1>Coin 4|3f0|n3
+Collectibles>Cyber Field 1>Coin 5|3f7|n2
+Collectibles>Cyber Field 1>Coin 6|3f7|n3
+Collectibles>Cyber Field 1>Coin 7|3f7|n4
+Collectibles>Cyber Field 1>Coin 8|3f7|n5
+Collectibles>Cyber Field 1>Coin 9|3f7|n6
+Collectibles>Cyber Field 1>Coin 10|3f7|n7
+Collectibles>Magma Castle 1>Coin 1|3f8|n7
+Collectibles>Magma Castle 1>Coin 2|3f9|n0
+Collectibles>Magma Castle 1>Coin 3|3f9|n1
+Collectibles>Magma Castle 1>Coin 4|3f9|n2
+Collectibles>Magma Castle 1>Coin 5|3f9|n3
+Collectibles>Magma Castle 1>Coin 6|3f9|n4
+Collectibles>Magma Castle 1>Coin 7|3f9|n5
+Collectibles>Magma Castle 1>Coin 8|3f9|n6
+Collectibles>Magma Castle 1>Coin 9|3f9|n7
+Collectibles>Magma Castle 1>Coin 10|3fa|n0
+Collectibles>Poppin' Beach 2>Coin 1|3f1|n6
+Collectibles>Poppin' Beach 2>Coin 2|3f1|n7
+Collectibles>Poppin' Beach 2>Coin 3|3f2|n0
+Collectibles>Poppin' Beach 2>Coin 4|3f2|n1
+Collectibles>Poppin' Beach 2>Coin 5|3f2|n2
+Collectibles>Poppin' Beach 2>Coin 6|3f2|n3
+Collectibles>Poppin' Beach 2>Coin 7|3f2|n4
+Collectibles>Poppin' Beach 2>Coin 8|3f2|n5
+Collectibles>Poppin' Beach 2>Coin 9|3f2|n6
+Collectibles>Poppin' Beach 2>Coin 10|3f2|n7
+Collectibles>Space Colony 2>Coin 1|3fa|n1
+Collectibles>Space Colony 2>Coin 2|3fa|n2
+Collectibles>Space Colony 2>Coin 3|3fa|n3
+Collectibles>Space Colony 2>Coin 4|3fa|n4
+Collectibles>Space Colony 2>Coin 5|3fa|n5
+Collectibles>Space Colony 2>Coin 6|3fa|n6
+Collectibles>Space Colony 2>Coin 7|3fa|n7
+Collectibles>Space Colony 2>Coin 8|3fb|n0
+Collectibles>Space Colony 2>Coin 9|3fb|n1
+Collectibles>Space Colony 2>Coin 10|3fb|n2
+Collectibles>Ice Paradise 1>Coin 1|3fd|n0
+Collectibles>Ice Paradise 1>Coin 2|3fd|n1
+Collectibles>Ice Paradise 1>Coin 3|3fd|n2
+Collectibles>Ice Paradise 1>Coin 4|3fd|n3
+Collectibles>Ice Paradise 1>Coin 5|3fd|n4
+Collectibles>Ice Paradise 1>Coin 6|3fd|n5
+Collectibles>Ice Paradise 1>Coin 7|3fd|n6
+Collectibles>Ice Paradise 1>Coin 8|3fd|n7
+Collectibles>Ice Paradise 1>Coin 9|3fe|n0
+Collectibles>Ice Paradise 1>Coin 10|3fe|n1
+Collectibles>Sky Bridge 2>Coin 1|3ec|n0
+Collectibles>Sky Bridge 2>Coin 2|3ec|n1
+Collectibles>Sky Bridge 2>Coin 3|3ec|n2
+Collectibles>Sky Bridge 2>Coin 4|3f3|n1
+Collectibles>Sky Bridge 2>Coin 5|3f3|n2
+Collectibles>Sky Bridge 2>Coin 6|3f3|n3
+Collectibles>Sky Bridge 2>Coin 7|3f3|n4
+Collectibles>Sky Bridge 2>Coin 8|3f3|n5
+Collectibles>Sky Bridge 2>Coin 9|3f3|n6
+Collectibles>Sky Bridge 2>Coin 10|3f3|n7
+Collectibles>Sky Bridge 2>Crystal|3f3|n0
+Collectibles>Ice Paradise 2>Coin 1|3fc|n0
+Collectibles>Ice Paradise 2>Coin 2|3fc|n1
+Collectibles>Ice Paradise 2>Coin 3|3fc|n2
+Collectibles>Ice Paradise 2>Coin 4|3fc|n3
+Collectibles>Ice Paradise 2>Coin 5|3fc|n4
+Collectibles>Ice Paradise 2>Coin 6|3fc|n5
+Collectibles>Ice Paradise 2>Coin 7|3fc|n6
+Collectibles>Ice Paradise 2>Coin 8|3fc|n7
+Collectibles>Ice Paradise 2>Coin 9|403|n6
+Collectibles>Ice Paradise 2>Coin 10|403|n7
+Collectibles>Magma Castle 2>Coin 1|3f8|n0
+Collectibles>Magma Castle 2>Coin 2|3f8|n1
+Collectibles>Magma Castle 2>Coin 3|3f8|n2
+Collectibles>Magma Castle 2>Coin 4|3f8|n3
+Collectibles>Magma Castle 2>Coin 5|3f8|n4
+Collectibles>Magma Castle 2>Coin 6|3f8|n5
+Collectibles>Magma Castle 2>Coin 7|3f8|n6
+Collectibles>Magma Castle 2>Coin 8|3ff|n5
+Collectibles>Magma Castle 2>Coin 9|3ff|n6
+Collectibles>Magma Castle 2>Coin 10|3ff|n7
+Collectibles>Cyber Field 2>Coin 1|3f6|n0
+Collectibles>Cyber Field 2>Coin 2|3f6|n1
+Collectibles>Cyber Field 2>Coin 3|3f6|n2
+Collectibles>Cyber Field 2>Coin 4|3f6|n3
+Collectibles>Cyber Field 2>Coin 5|3f6|n4
+Collectibles>Cyber Field 2>Coin 6|3f6|n5
+Collectibles>Cyber Field 2>Coin 7|3f6|n6
+Collectibles>Cyber Field 2>Coin 8|3f6|n7
+Collectibles>Cyber Field 2>Coin 9|3f7|n0
+Collectibles>Cyber Field 2>Coin 10|3f7|n1
+Collectibles>Cyber Field 2>Crystal|3f5|n7

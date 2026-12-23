@@ -16,7 +16,11 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, &tr("Licenses"), |ui| {
         let who = PARTY[tabs(ui, "ff12_license_who", &names).min(PARTY.len() - 1)];
         ticks(ui, cx, &format!("/Characters/{who}/Licenses"), &format!("{}: {who}", tr("Learn all licenses")));
-        ui.weak(tr("Quickenings, Espers and the second license board are shown only. Pick a second job under Jobs and gear to open the second board."));
+        if cx.get("/Characters/Vaan/Second job").is_some() {
+            ui.weak(tr("Quickenings, Espers and the second license board are shown only. Pick a second job under Jobs and gear to open the second board."));
+        } else {
+            ui.weak(tr("Quickenings and Espers are shown only."));
+        }
     });
     panel(ui, &tr("Gambit setup"), |ui| {
         let who = PARTY[tabs(ui, "ff12_gambit_who", &names).min(PARTY.len() - 1)];

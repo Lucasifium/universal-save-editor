@@ -6,6 +6,11 @@
 //! player owns sits in ordered id lists beside its count or ownership bit, and worn gear is
 //! counted in the top bits of the owned count, so every edit here updates those records too.
 //! Saves of the current version keep a second copy of the characters and the bag.
+//!
+//! The PlayStation 2 saves are the first 0xE208 bytes of the same thing, not packed: character
+//! records are 4 bytes shorter with the level a byte earlier, and the counts and ownership bits
+//! sit 0xA0 bytes earlier. Things added by the International Zodiac Job System release are left
+//! out for the first release, as no save of it holds them.
 
 use super::ff12_tables::{EQUIPMENT, GAMBITS, ITEMS, KEY_ITEMS, KINDS, LICENSES, LOOT, MAGICKS, TECHNICKS};
 use super::fields::{read, Kind};
@@ -18,13 +23,17 @@ use std::io::{Read, Write};
 use std::sync::Arc;
 
 pub const KIND: &str = "Final Fantasy XII save";
+pub const KIND_PS2: &str = "Final Fantasy XII (PlayStation 2) save";
 const TITLE: &[u8; 32] = b"FINAL FANTASY XII THE ZODIAC AGE";
 /// The unpacked size of saves before and after the 2019 update.
 const SIZES: [usize; 2] = [321_168, 353_936];
 /// How far the second copy of the characters and the bag lies from the first (current saves).
 const COPY: usize = 0x4_C48C;
-const COPIED: [(usize, usize); 2] = [(CHARS, CHARS + 17 * RECORD), (ITEM_QTY, 0x7180)];
+const COPIED: [(usize, usize); 2] = [(CHARS, CHARS + 17 * 0x1C8), (ITEM_QTY, 0x7180)];
 const CRC_END: usize = 0xE200;
+const PS2_LEN: usize = 0xE208;
+/// Licenses the first release has.
+const PS2_LICENSES: usize = 300;
 
 const GIL: usize = 0x08;
 /// Load-screen party: up to eight entries of (character, level, two more bytes).
@@ -32,12 +41,10 @@ const SUMMARY: usize = 0x20;
 const CLAN_COPY: usize = 0x40;
 const CLAN: usize = 0xBA68;
 const CHARS: usize = 0x2210;
-const RECORD: usize = 0x1C8;
 const GEAR: usize = 0x48;
 const GAMBIT: usize = 0x80;
 const GAMBIT_ON: usize = 0xB0;
 const LICENSE: usize = 0x18C;
-const LEVEL: usize = 0x1BA;
 const JOB: usize = 0x1BB;
 const NONE: u16 = 0xFFFF;
 
@@ -159,24 +166,54 @@ fn put_bit(d: &mut [u8], o: usize, n: usize, on: bool) {
     }
 }
 
+fn is_ps2(d: &[u8]) -> bool {
+    d.len() == PS2_LEN
+}
+
+/// Where the record of character `c` starts.
+fn record(d: &[u8], c: usize) -> usize {
+    CHARS + c * if is_ps2(d) { 0x1C4 } else { 0x1C8 }
+}
+
+fn level_at(d: &[u8], c: usize) -> usize {
+    record(d, c) + if is_ps2(d) { 0x1B9 } else { 0x1BA }
+}
+
+/// How much earlier than on PC the counts and ownership bits are.
+fn earlier(d: &[u8]) -> usize {
+    if is_ps2(d) { 0xA0 } else { 0 }
+}
+
+/// Whether this is the first release, without jobs: it leaves zeros where the later one has a
+/// character's job and license points.
+fn first_release(d: &[u8]) -> bool {
+    is_ps2(d) && (0..PARTY.len()).all(|c| d[level_at(d, c) + 1] == 0 && u16_at(d, record(d, c) + 0x1C2) == 0)
+}
+
+/// Things the first release doesn't have.
+fn added_later(id: u16) -> bool {
+    matches!(id, 0x16..=0x2A | 0x36..=0x3C | 0x10A9..=0x10AC | 0x10AE..=0x10C7 | 0x6043 | 0x6045 | 0x6047 | 0x60AB | 0x60E2..=0x60FF)
+}
+
 /// Where the count of a thing is kept.
-fn qty_at(id: u16) -> Option<usize> {
-    match id {
+fn qty_at(d: &[u8], id: u16) -> Option<usize> {
+    let at = match id {
         0..=0x3F => Some(ITEM_QTY + 2 * usize::from(id)),
         0x1000..=0x11A3 => Some(GEAR_QTY + 2 * usize::from(id - 0x1000)),
         0x2000..=0x21FF => Some(LOOT_QTY + 2 * usize::from(id - 0x2000)),
         _ => None,
-    }
+    };
+    at.map(|at| at - earlier(d))
 }
 
 /// How many are owned, worn ones included. The top six bits hold the worn count (gear) or a
 /// mark of the game's (loot).
 fn quantity(d: &[u8], id: u16) -> u16 {
-    qty_at(id).map_or(0, |o| u16_at(d, o) & 0x3FF)
+    qty_at(d, id).map_or(0, |o| u16_at(d, o) & 0x3FF)
 }
 
 fn worn(d: &[u8], id: u16) -> u16 {
-    if is_gear(id) { u16_at(d, qty_at(id).unwrap()) >> 10 } else { 0 }
+    if is_gear(id) { u16_at(d, qty_at(d, id).unwrap()) >> 10 } else { 0 }
 }
 
 fn listed(d: &[u8], l: &Kept) -> Vec<u16> {
@@ -206,7 +243,7 @@ fn set_listed(d: &mut [u8], id: u16, on: bool) -> Result<(), String> {
 }
 
 fn set_quantity(d: &mut [u8], id: u16, n: u16) -> Result<(), String> {
-    let o = qty_at(id).ok_or("not something with a count")?;
+    let o = qty_at(d, id).ok_or("not something with a count")?;
     if n < worn(d, id) {
         return Err("Someone is wearing this. Take it off first.".into());
     }
@@ -218,7 +255,7 @@ fn set_quantity(d: &mut [u8], id: u16, n: u16) -> Result<(), String> {
 fn set_owned(d: &mut [u8], id: u16, on: bool) -> Result<(), String> {
     let l = list_of(id).ok_or("not something the party learns")?;
     let bits = l.bits.ok_or("this has a count")?;
-    put_bit(d, bits, usize::from(id - l.first), on);
+    put_bit(d, bits - earlier(d), usize::from(id - l.first), on);
     set_listed(d, id, on)
 }
 
@@ -232,19 +269,19 @@ fn counts_worn(id: u16) -> bool {
 }
 
 fn wear(d: &mut [u8], c: usize, slot: usize, id: u16) -> Result<(), String> {
-    let at = CHARS + c * RECORD + GEAR + 2 * slot;
+    let at = record(d, c) + GEAR + 2 * slot;
     let old = u16_at(d, at);
     if old == id {
         return Ok(());
     }
     if joined(d, c) {
         if counts_worn(old) && worn(d, old) > 0 {
-            let o = qty_at(old).unwrap();
+            let o = qty_at(d, old).unwrap();
             let v = u16_at(d, o);
             put16(d, o, v - 0x400);
         }
         if counts_worn(id) {
-            let o = qty_at(id).unwrap();
+            let o = qty_at(d, id).unwrap();
             let v = u16_at(d, o);
             let n = (v >> 10) + 1;
             put16(d, o, n << 10 | (v & 0x3FF).max(n));
@@ -312,7 +349,7 @@ fn checksum(d: &[u8]) -> u32 {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    SIZES.contains(&d.len()) && u32_at(d, 4) == 1 && u32_at(d, 0) == u32_at(d, CRC_END) && LISTS.iter().all(|l| listed(d, l).iter().all(|id| (l.first..=l.last).contains(id)))
+    (is_ps2(d) || SIZES.contains(&d.len())) && u32_at(d, 4) == 1 && u32_at(d, 0) == u32_at(d, CRC_END) && LISTS.iter().all(|l| listed(d, l).iter().all(|id| (l.first..=l.last).contains(id)))
 }
 
 #[derive(Clone, Copy, Debug)]
@@ -376,6 +413,10 @@ impl Party {
         view.pointer(&format!("/Characters/{}/{}", PARTY[c], SLOTS[slot])).and_then(Value::as_str).and_then(|n| self.gear_id(n)).unwrap_or(NONE)
     }
 
+    fn missing(&self, id: u16) -> bool {
+        added_later(id) && first_release(&self.data)
+    }
+
     /// Whether `weapon` and `off` can be held together.
     fn together(weapon: u16, off: u16) -> bool {
         if off == NONE {
@@ -393,7 +434,7 @@ impl Party {
     }
 
     fn as_read(&self, c: usize, slot: usize) -> u16 {
-        u16_at(&self.data, CHARS + c * RECORD + GEAR + 2 * slot)
+        u16_at(&self.data, record(&self.data, c) + GEAR + 2 * slot)
     }
 
     fn fits(&self, view: &Value, c: usize, slot: usize, id: u16) -> bool {
@@ -407,7 +448,7 @@ impl Party {
         if id == 0x1000 {
             return slot == 0 && self.shown_gear(view, c, 1) == NONE;
         }
-        if unusable(id) || !is_gear(id) {
+        if unusable(id) || !is_gear(id) || self.missing(id) {
             return false;
         }
         let kind = gear_kind(id);
@@ -461,7 +502,7 @@ impl Party {
             }
             Leaf::Level(c) => {
                 let n = whole(1, 99)? as u8;
-                d[CHARS + c * RECORD + LEVEL] = n;
+                d[level_at(d, c)] = n;
                 for k in 0..8 {
                     if usize::from(d[SUMMARY + 4 * k]) == c {
                         d[SUMMARY + 4 * k + 1] = n;
@@ -470,29 +511,29 @@ impl Party {
             }
             Leaf::Job(c, n) => {
                 let j = Self::job(text()?).ok_or("pick one from the list")?;
-                let at = CHARS + c * RECORD + JOB;
+                let at = record(d, c) + JOB;
                 if n == 0 && d[at + 2] == d[at] {
                     d[at + 2] = j;
                 }
                 d[at + n] = j;
                 if n == 1 {
-                    put_bit(d, CHARS + c * RECORD + LICENSE, SECOND_BOARD, j != 0xFF);
+                    put_bit(d, record(d, c) + LICENSE, SECOND_BOARD, j != 0xFF);
                 }
             }
             Leaf::Gear(c, slot) => wear(d, c, slot, pick(self.gear_id(text()?))?)?,
-            Leaf::License(c, n) => put_bit(d, CHARS + c * RECORD + LICENSE, n, on()?),
+            Leaf::License(c, n) => put_bit(d, record(d, c) + LICENSE, n, on()?),
             Leaf::Quantity(id) => set_quantity(d, id, whole(0, STACK)? as u16)?,
             Leaf::Owned(id) => set_owned(d, id, on()?)?,
-            Leaf::GambitOn(c, n) => put_bit(d, CHARS + c * RECORD + GAMBIT_ON, n, on()?),
+            Leaf::GambitOn(c, n) => put_bit(d, record(d, c) + GAMBIT_ON, n, on()?),
             Leaf::Target(c, n) => {
                 let t = text()?;
                 let id = if t == EMPTY { NONE } else { pick(GAMBITS.iter().position(|g| *g == t).map(|i| 0x6000 + i as u16))? };
-                put16(d, CHARS + c * RECORD + GAMBIT + 4 * n, id);
+                put16(d, record(d, c) + GAMBIT + 4 * n, id);
             }
             Leaf::Action(c, n) => {
                 let t = text()?;
                 let id = if t == EMPTY { NONE } else { pick(actions().find(|&a| action_name(a) == t))? };
-                put16(d, CHARS + c * RECORD + GAMBIT + 4 * n + 2, id);
+                put16(d, record(d, c) + GAMBIT + 4 * n + 2, id);
             }
         }
         Ok(())
@@ -589,8 +630,8 @@ impl Backend for Party {
                 let (blank, jobs) = if n == 0 { (other == EMPTY, true) } else { (true, other != EMPTY) };
                 blank.then(none).into_iter().chain(JOBS.iter().filter(|j| jobs && **j != other).map(|j| j.to_string())).collect()
             }
-            Leaf::Target(..) => std::iter::once(none()).chain(GAMBITS.iter().filter(|g| !g.is_empty()).map(|g| g.to_string())).collect(),
-            Leaf::Action(..) => std::iter::once(none()).chain(actions().map(|a| action_name(a).to_string())).collect(),
+            Leaf::Target(..) => std::iter::once(none()).chain(GAMBITS.iter().enumerate().filter(|(i, g)| !g.is_empty() && !self.missing(0x6000 + *i as u16)).map(|(_, g)| g.to_string())).collect(),
+            Leaf::Action(..) => std::iter::once(none()).chain(actions().filter(|a| !((82..=145).contains(a) && self.missing(a - 82))).map(|a| action_name(a).to_string())).collect(),
             _ => return None,
         }))
     }
@@ -672,6 +713,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     // The autosave's checksum isn't made from the data as it is written, so it is shown only.
     let locked = checksum(d) != u32_at(d, 0);
+    let first = first_release(d);
     let names = Arc::new(gear_names());
     let mut b = Build { d, leaves: vec![], editable: HashMap::new(), locked };
     let mut root = Map::new();
@@ -684,10 +726,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let gear_name = |id: u16| names.by_id.get(&id).cloned().unwrap_or_else(|| if id == NONE { EMPTY.into() } else { format!("#{id:04X}") });
     let mut chars = Map::new();
     for (c, who) in PARTY.iter().enumerate() {
-        let r = CHARS + c * RECORD;
+        let r = record(&d, c);
         let path = format!("/Characters/{who}");
         let mut m = Map::new();
-        b.add(&mut m, &path, "Level", Value::from(d[r + LEVEL]), Leaf::Level(c));
+        b.add(&mut m, &path, "Level", Value::from(d[level_at(d, c)]), Leaf::Level(c));
         b.num(&mut m, &path, "Experience", r + 0x184, Kind::U32, 0, 99_999_999);
         b.num(&mut m, &path, "License points", r + 0x188, Kind::U32, 0, 99_999);
         b.num(&mut m, &path, "HP", r + 0x40, Kind::U32, 0, 9999);
@@ -697,7 +739,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         for (i, k) in ["Strength", "Magick power", "Vitality", "Speed"].iter().enumerate() {
             b.num(&mut m, &path, k, r + 8 + 4 * i, Kind::F32, 0, 99);
         }
-        for (n, k) in JOB_KEYS.iter().enumerate() {
+        // The PlayStation 2 releases have no second job, and the first of them none at all.
+        for (n, k) in JOB_KEYS.iter().enumerate().filter(|_| !is_ps2(d)) {
             let j = d[r + JOB + n];
             let name = if j == 0xFF { EMPTY } else { JOBS.get(usize::from(j)).copied().unwrap_or("?") };
             if name == "?" {
@@ -717,7 +760,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         let lp = format!("{path}/Licenses");
         let mut lic = Map::new();
-        for (n, k) in LICENSES.iter().enumerate() {
+        for (n, k) in LICENSES.iter().enumerate().take(if first { PS2_LICENSES } else { LICENSES.len() }) {
             let v = Value::from(bit(d, r + LICENSE, n));
             if n < FIXED_LICENSES || n == SECOND_BOARD {
                 lic.insert(k.to_string(), v);
@@ -744,12 +787,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     root.insert("Characters".into(), Value::Object(chars));
 
+    let held = |id: u16| quantity(d, id) > 0 || list_of(id).is_some_and(|l| listed(d, l).contains(&id));
     for l in &LISTS {
         let mut m = Map::new();
         let path = format!("/{}", l.title);
         for id in l.first..=l.last {
             let name = if is_gear(id) { names.by_id[&id].clone() } else { name_of(id).to_string() };
-            if name.is_empty() || unusable(id) {
+            if name.is_empty() || unusable(id) || (first && added_later(id) && !held(id)) {
                 continue;
             }
             match l.bits {
@@ -761,7 +805,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 }
                 None => b.add(&mut m, &path, &name, Value::from(quantity(d, id)), Leaf::Quantity(id)),
                 Some(bits) => {
-                    let v = Value::from(bit(d, bits, usize::from(id - l.first)));
+                    let v = Value::from(bit(d, bits - earlier(d), usize::from(id - l.first)));
                     if l.title == "Key items" {
                         // Maps share the names of the places they show.
                         if v == Value::Bool(true) {
@@ -778,9 +822,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
     let copied = d.len() == SIZES[1] && COPIED.iter().all(|&(a, e)| d[a..e] == d[a + COPY..e + COPY]);
     let back = Party { data: Arc::new(d.to_vec()), leaves: Arc::new(b.leaves), names, copied };
-    let doc = TreeDoc::new(Value::Object(root), b.editable, KIND, Box::new(back)).with_advanced(vec!["Key items".into()]);
+    let doc = TreeDoc::new(Value::Object(root), b.editable, if is_ps2(d) { KIND_PS2 } else { KIND }, Box::new(back)).with_advanced(vec!["Key items".into()]);
     Ok(if locked {
         doc.with_note(tx("This is the game's autosave, which is shown only. Save in the game and open that save to change it."))
+    } else if is_ps2(d) {
+        doc.with_note(tx("Close the emulator first."))
     } else {
         doc.with_note(tx("Close the game first (and turn off Steam cloud saves)."))
     })
@@ -805,7 +851,7 @@ pub const MATERIALS: [&str; 214] = {
 mod tests {
     use super::*;
 
-    /// A current save with nothing in it but Vaan holding a Mythril Sword.
+    /// A current save with nothing in it but Vaan holding a Broadsword.
     fn blank() -> Vec<u8> {
         let mut d = vec![0u8; SIZES[1]];
         d[4] = 1;
@@ -818,14 +864,15 @@ mod tests {
         d[SUMMARY] = 0;
         d[SUMMARY + 1] = 5;
         for c in 0..17 {
-            let r = CHARS + c * RECORD;
+            let r = record(&d, c);
             for k in 0..5 {
                 put16(&mut d, r + GEAR + 2 * k, NONE);
             }
             for k in 0..24 {
                 put16(&mut d, r + GAMBIT + 2 * k, NONE);
             }
-            d[r + LEVEL] = 5;
+            let level = level_at(&d, c);
+            d[level] = 5;
             d[r + JOB..r + JOB + 3].fill(0xFF);
             d[r + 0x1C] = 50;
         }
@@ -844,6 +891,51 @@ mod tests {
         put32(&mut d, 0, sum);
         put32(&mut d, CRC_END, sum);
         d
+    }
+
+    /// The same save as the PlayStation 2 keeps it.
+    fn blank_ps2(later: bool) -> Vec<u8> {
+        let mut d = blank();
+        let weapons = d[GEAR_QTY..GEAR_QTY + 4].to_vec();
+        d.truncate(PS2_LEN);
+        d[CHARS..LOOT_QTY].fill(0);
+        for c in 0..17 {
+            let r = record(&d, c);
+            d[r + GEAR..r + GAMBIT + 48].fill(0xFF);
+            d[r + 0x1C] = 50;
+            let level = level_at(&d, c);
+            d[level] = 5;
+            d[level + 1] = if later { 0xFF } else { 0 };
+        }
+        put16(&mut d, CHARS + GEAR, 0x1001);
+        d[GEAR_QTY - 0xA0..][..4].copy_from_slice(&weapons);
+        let sum = checksum(&d);
+        put32(&mut d, 0, sum);
+        put32(&mut d, CRC_END, sum);
+        d
+    }
+
+    #[test]
+    fn playstation_2_saves() {
+        for later in [false, true] {
+            let d = blank_ps2(later);
+            let mut doc = parse(&d).unwrap();
+            assert_eq!((doc.kind_name.as_str(), doc.to_bytes().unwrap()), (KIND_PS2, d.clone()));
+            assert_eq!(at(&doc, "/Characters/Penelo/Level"), 5);
+            assert_eq!(at(&doc, "/Characters/Vaan/Weapon"), "Broadsword");
+            assert_eq!(at(&doc, "/Weapons/Broadsword"), 1);
+            assert!(doc.view.pointer("/Characters/Vaan/First job").is_none());
+            assert_eq!(doc.view.pointer("/Weapons/Excalipur").is_some(), later);
+            assert_eq!(doc.view.pointer("/Gambits/Foe: HP < 10%").is_some(), later);
+            doc.set("/Characters/Penelo/Level", 60.into()).unwrap();
+            doc.set("/Items/Potion", 99.into()).unwrap();
+            doc.set("/Magicks/Cure", true.into()).unwrap();
+            let out = doc.to_bytes().unwrap();
+            assert!(looks(&out));
+            assert_eq!(out[CHARS + 5 * 0x1C4 + 0x1B9], 60);
+            assert_eq!((out[ITEM_QTY - 0xA0], out[0x7110 - 0xA0] & 1), (99, 1));
+            assert_eq!(listed(&out, &LISTS[0]), [0]);
+        }
     }
 
     fn at<'a>(doc: &'a TreeDoc, p: &str) -> &'a Value {
