@@ -328,7 +328,7 @@ impl<'a> P<'a> {
 }
 
 /// Decode XML entities; None if there's an entity we don't know (kept read-only).
-fn unescape(s: &str) -> Option<Cow<'_, str>> {
+pub(super) fn unescape(s: &str) -> Option<Cow<'_, str>> {
     if !s.contains('&') {
         return Some(s.into());
     }
