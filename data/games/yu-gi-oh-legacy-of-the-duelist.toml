@@ -67,28 +67,34 @@ shape = "map"
 title = "Yu-Gi-Oh!"
 path = "/Campaign/Yu-Gi-Oh!"
 cols = [["Duel", "/Duel"], ["Reverse duel", "/Reverse duel"]]
+names = [["#", "Duel {0}"]]
 
 [[tables]]
 title = "Yu-Gi-Oh! GX"
 path = "/Campaign/Yu-Gi-Oh! GX"
 cols = [["Duel", "/Duel"], ["Reverse duel", "/Reverse duel"]]
+names = [["#", "Duel {0}"]]
 
 [[tables]]
 title = "Yu-Gi-Oh! 5D's"
 path = "/Campaign/Yu-Gi-Oh! 5D's"
 cols = [["Duel", "/Duel"], ["Reverse duel", "/Reverse duel"]]
+names = [["#", "Duel {0}"]]
 
 [[tables]]
 title = "Yu-Gi-Oh! ZEXAL"
 path = "/Campaign/Yu-Gi-Oh! ZEXAL"
 cols = [["Duel", "/Duel"], ["Reverse duel", "/Reverse duel"]]
+names = [["#", "Duel {0}"]]
 
 [[tables]]
 title = "Yu-Gi-Oh! ARC-V"
 path = "/Campaign/Yu-Gi-Oh! ARC-V"
 cols = [["Duel", "/Duel"], ["Reverse duel", "/Reverse duel"]]
+names = [["#", "Duel {0}"]]
 
 [[tables]]
 title = "Yu-Gi-Oh! VRAINS"
 path = "/Campaign/Yu-Gi-Oh! VRAINS"
 cols = [["Duel", "/Duel"], ["Reverse duel", "/Reverse duel"]]
+names = [["#", "Duel {0}"]]

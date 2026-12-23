@@ -522,7 +522,7 @@ pub const OUTER_WILDS: Spec = Spec {
     accent: (230, 130, 50),
     kind: None,
     markers: &["/loopCount", "/shipLogFactSaves", "/knownSignals"],
-    subtitle: tx("data.owsave in LocalLow\\Mobius Digital\\Outer Wilds\\SteamSaves\\<account> (plain JSON). The loop counters, marshmallows eaten, whether Hornfels has given you the launch codes, and the Eye of the Universe warp. Ship log entries and signals are in the Tree."),
+    subtitle: "",
     tiles: &[(tx("Loops"), "/loopCount"), (tx("Full time loops"), "/fullTimeloops")],
     sections: &[
     Section { title: tx("Time loop"), rows: &[

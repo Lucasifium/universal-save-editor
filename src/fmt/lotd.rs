@@ -224,7 +224,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let series = p.campaign + 8 + s * (50 * 24 + 8);
         for n in 1..=duels {
             let at = series + 8 + n * 24;
-            let row = format!("Duel {n}");
+            let row = n.to_string();
             b.named(&["Campaign", SERIES[s], &row, "Duel"], at, Kind::U32, &STATES);
             // The first duel has no reverse duel.
             if n > 1 {
@@ -277,7 +277,7 @@ mod tests {
         t.set("/Unlocks/Three copies of every card", true.into()).unwrap();
         t.set("/Unlocks/Every avatar", true.into()).unwrap();
         t.set("/Card packs/Yugi Muto", true.into()).unwrap();
-        t.set("/Campaign/Yu-Gi-Oh! GX/Duel 2/Reverse duel", "Complete".into()).unwrap();
+        t.set("/Campaign/Yu-Gi-Oh! GX/2/Reverse duel", "Complete".into()).unwrap();
         let out = t.to_bytes().unwrap();
         assert_eq!((out[21424], out[21425], out[21426]), (11, 0x83, 11), "a card that has three copies stays as it was");
         assert_eq!(&out[3624..3656], [&[0xFE][..], &[0xFF; 16], &[0, 0xF0, 0xFF], &[0; 12]].concat());

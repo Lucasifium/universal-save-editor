@@ -1,0 +1,14 @@
+name = "Carnivores 2"
+tab = "Hunter"
+accent = [110, 130, 60]
+kind = "Carnivores 2 save"
+markers = ["/Hunter/Points"]
+subtitle = '''trophy00.sav to trophy05.sav in the game's folder, one file per hunter. Points. Close the game first.'''
+tiles = [
+    ["Points", "/Hunter/Points"],
+]
+
+[[lists]]
+title = "Hunter"
+path = "/Hunter"
+shape = "map"

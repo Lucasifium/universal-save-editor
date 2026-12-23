@@ -1,0 +1,20 @@
+name = "Thief (2014)"
+tab = "Garrett"
+accent = [70, 100, 130]
+kind = "Thief (2014) save"
+markers = ["/Garrett/Gold"]
+subtitle = '''Thief<slot>C.sav, the last checkpoint of the slot, or another Thief<slot> file next to it. Only supplies you have already found are listed. Gold, focus points, arrows, food and poppies. Close the game first.'''
+tiles = [
+    ["Gold", "/Garrett/Gold"],
+    ["Focus points", "/Garrett/Focus points"],
+]
+
+[[lists]]
+title = "Supplies"
+path = "/Supplies"
+shape = "map"
+
+[[lists]]
+title = "Garrett"
+path = "/Garrett"
+shape = "map"

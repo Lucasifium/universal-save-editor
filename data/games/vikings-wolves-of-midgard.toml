@@ -58,12 +58,12 @@ names = [
 [[picks]]
 at = ["/playerStorage/data/0/meadhalLevel/*/buildingLevel"]
 names = [
-    ["Default", "Not upgraded"],
-    ["Level1", "Level 1"],
-    ["Level2", "Level 2"],
-    ["Level3", "Level 3"],
-    ["Level4", "Level 4"],
-    ["Level5", "Level 5"],
+    ["Default", "0"],
+    ["Level1", "1"],
+    ["Level2", "2"],
+    ["Level3", "3"],
+    ["Level4", "4"],
+    ["Level5", "5"],
 ]
 
 [[tables]]

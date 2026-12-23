@@ -464,6 +464,11 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [share (The Simpsons: Hit & Run save header, read for facts)](https://github.com/occanowey/share) | occanowey | no licence, facts only |
 | [SHARChecklistChecker (The Simpsons: Hit & Run level records, read for facts)](https://github.com/mja00/SHARChecklistChecker) | mja00 | no licence, facts only |
 | [pirates_savegame_editor (Sid Meier's Pirates! save tables, read for facts)](https://github.com/jlangsdo/pirates_savegame_editor) | Langsdorf | no licence, facts only |
+| [legosw-tsc-saves (LEGO Star Wars: The Complete Saga save layout)](https://github.com/meanwhile-labs/legosw-tsc-saves) | Polly May | MIT |
+| [Archipelago-TCS (LEGO Star Wars: The Complete Saga chapter, character and extra numbers and names)](https://github.com/Mysteryem/Archipelago-TCS) | Thomas Barlow | MIT |
+| [XV2-Tools (Dragon Ball Xenoverse 2 inventory and skill layout)](https://github.com/LazyBone152/XV2-Tools) | LazyBone152 | MIT |
+| [XV2-Save-Editor (Dragon Ball Xenoverse 2 item and skill names, read for facts)](https://github.com/MuazShafiq/XV2-Save-Editor) | MuazShafiq | no licence, facts only |
+| [X4SaveEditor (X4: Foundations faction, crew and inventory elements and limits)](https://github.com/Tartarshia/X4SaveEditor) | X4SaveEditor contributors | MIT |
 | [Penumbra: Overture source (limits of health and battery, read for facts)](https://github.com/FrictionalGames/PenumbraOverture) | Frictional Games | GPL-3.0 |
 | [GenomeSDK-R (Risen skill order and stack kinds, read for facts)](https://github.com/AdanosGotoman/GenomeSDK-R) | AdanosGotoman | no licence, facts only |
 | [ScummVM (save layouts and item names of Might and Magic: World of Xeen, Might and Magic I, Ultima IV, Ultima VIII and Eye of the Beholder)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
@@ -567,6 +572,10 @@ Copyright notices of the projects above whose code or tables were used:
 - game-tools-collection (Fire Emblem: Path of Radiance save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Final Fantasy VII and Final Fantasy IX PlayStation save layouts): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Persona 3 and Persona 3 FES save layouts and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- legosw-tsc-saves (LEGO Star Wars: The Complete Saga save layout): Copyright (c) 2024 Polly May. Licensed under MIT.
+- Archipelago-TCS (LEGO Star Wars: The Complete Saga chapter, character and extra numbers and names): Copyright (c) 2025 Thomas Barlow. Licensed under MIT.
+- XV2-Tools (Dragon Ball Xenoverse 2 inventory and skill layout): Copyright (c) 2024 LazyBone152. Licensed under MIT.
+- X4SaveEditor (X4: Foundations faction, crew and inventory elements and limits): Copyright (c) 2026 X4SaveEditor contributors. Licensed under MIT.
 - game-tools-collection (Advance Wars save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (save layouts, names and sums of The Legend of Zelda: Link's Awakening, Donkey Kong Country 1 to 3, Wario Land 1 to 4, Sonic Advance 1 to 3, Kirby's Adventure, Skies of Arcadia Legends, Resident Evil Zero, Super Smash Bros. Brawl, Mario Party 1 and 2, Shining Force, Diddy Kong Racing and Pokémon Trading Card Game): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (save layouts, names and sums of Final Fantasy, Phantasy Star, Super Mario Kart, Super Punch-Out!!, Yoshi's Story, Pokémon Snap and Sonic Rush): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
