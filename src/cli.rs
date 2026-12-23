@@ -261,7 +261,7 @@ fn patch(a: &Args) -> Result<(), String> {
     }
     d.content = Content::Binary(out);
     let bytes = formats::encode(&d.layers, &d.content)?;
-    let check = formats::decode_with(&bytes, &opts);
+    let check = formats::decode_with(&bytes, &opts.pinned(&d.layers));
     if !formats::same_layers(&check.layers, &d.layers) || !formats::verified(&check.content, &d.content) {
         return Err("the patched save didn't read back identically; nothing was written".into());
     }
@@ -353,7 +353,7 @@ fn go(cmd: &str, args: &[String]) -> Result<(), String> {
                 }
             };
             let bytes = formats::encode(&d.layers, &d.content)?;
-            let check = formats::decode_with(&bytes, &opts);
+            let check = formats::decode_with(&bytes, &opts.pinned(&d.layers));
             if !formats::same_layers(&check.layers, &d.layers) || !formats::verified(&check.content, &d.content) {
                 return Err("the changed save didn't read back identically; nothing was written".into());
             }
@@ -627,7 +627,7 @@ fn go(cmd: &str, args: &[String]) -> Result<(), String> {
             let (path, opts, d) = open(f, &a)?;
             let payload = std::fs::read(data).map_err(|e| format!("{data}: {e}"))?;
             let bytes = formats::encode(&d.layers, &Content::Binary(payload.clone()))?;
-            let check = formats::decode_with(&bytes, &opts);
+            let check = formats::decode_with(&bytes, &opts.pinned(&d.layers));
             let same = check.content.to_bytes()? == payload || {
                 // JSON may come back with other spacing: compare the values.
                 let want = formats::decode_with(&payload, &Options::default());
@@ -646,7 +646,7 @@ fn go(cmd: &str, args: &[String]) -> Result<(), String> {
 /// Packs the edited data, checks the new file reads back exactly as intended and only then writes it.
 fn write_edited(path: &Path, opts: &Options, d: &formats::Decoded, a: &Args) -> Result<(), String> {
     let bytes = formats::encode(&d.layers, &d.content)?;
-    let check = formats::decode_with(&bytes, opts);
+    let check = formats::decode_with(&bytes, &opts.pinned(&d.layers));
     if !formats::same_layers(&check.layers, &d.layers) || !formats::verified(&check.content, &d.content) {
         return Err("the new file didn't read back identically; nothing was written".into());
     }
@@ -771,6 +771,30 @@ mod tests {
 
     fn args(v: &[&str]) -> Vec<String> {
         v.iter().map(|x| x.to_string()).collect()
+    }
+
+    /// An edit can make the opened entry of an archive smaller than another one, and the new file
+    /// is still read back from the same entry.
+    #[test]
+    fn an_edit_that_shrinks_the_opened_archive_entry_is_kept() {
+        use std::io::{Read, Write};
+        let dir = Scratch::new("zip");
+        let path = dir.0.join("saves.zip");
+        let mut z = zip::ZipWriter::new(std::io::Cursor::new(vec![]));
+        let stored = zip::write::SimpleFileOptions::default().compression_method(zip::CompressionMethod::Stored);
+        for (name, text) in [("a.json", r#"{"name": "Longer"}"#), ("b.json", r#"{"name": "Other"}"#)] {
+            z.start_file(name, stored).unwrap();
+            z.write_all(text.as_bytes()).unwrap();
+        }
+        std::fs::write(&path, z.finish().unwrap().into_inner()).unwrap();
+        let p = path.to_string_lossy().to_string();
+        assert_eq!(run(&args(&["set", &p, "/name=Al", "--no-backup"])), Some(0));
+        let mut z = zip::ZipArchive::new(std::io::Cursor::new(std::fs::read(&path).unwrap())).unwrap();
+        for (name, want) in [("a.json", "Al"), ("b.json", "Other")] {
+            let mut text = String::new();
+            z.by_name(name).unwrap().read_to_string(&mut text).unwrap();
+            assert_eq!(serde_json::from_str::<Value>(&text).unwrap()["name"], json!(want), "{name}");
+        }
     }
 
     fn backed_up(path: &Path) -> Vec<Vec<u8>> {

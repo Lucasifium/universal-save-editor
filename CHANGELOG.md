@@ -17,6 +17,7 @@
 - It Takes Two saves no longer open as Split Fiction.
 - Dark Souls III: the two flasks keep at least one use between them, and an Elden Ring spell can't be memorised twice.
 - Unnamed items in Skyrim and Fallout 4 no longer accept a count of 0, which could not be saved.
+- Command line: a save inside a zip archive could be refused after an edit that made it smaller. It is now written.
 - New screens for ELEX, ELEX II, Risen 3, Vampire: The Masquerade - Bloodlines 2, Banishers: Ghosts of New Eden, Asterigos: Curse of the Stars, Wartales and Dispatch.
 - New screens for Coral Island, Alaskan Road Truckers, My Winter Car, Gold Mining Simulator, Hydroneer, Cash Cleaner Simulator, ContractVille, Mindustry, Tempest Rising, Commandos: Origins and Remember Me.
 - New screens for 24 PC games, among them Untitled Goose Game, Hellblade: Senua's Sacrifice, Ratchet & Clank: Rift Apart, Escape the Backrooms, BONEWORKS, Reigns, Goat Simulator: Remastered and VVVVVV.
