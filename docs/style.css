@@ -46,7 +46,8 @@ details#all{margin:12px 0}details#all>summary{cursor:pointer;display:inline-bloc
 details#all>summary::-webkit-details-marker,details.letter>summary::-webkit-details-marker{display:none}details#all>summary::before{content:"\25B8";display:inline-block;margin-right:8px;transition:transform .15s}
 details#all[open]>summary::before{transform:rotate(90deg)}details#all>summary:hover{border-color:var(--accent)}
 details.letter{margin:10px 0;border-top:1px solid var(--line)}details.letter>summary{cursor:pointer;font:800 1.2rem var(--head);padding:12px 0;list-style:none}details.letter>summary::before{content:"\25B8";display:inline-block;width:1.2em;color:var(--accent);transition:transform .15s}details.letter[open]>summary::before{transform:rotate(90deg)}details.letter>summary span{color:var(--muted);font:400 .95rem system-ui}
-#q{width:100%;max-width:440px;padding:12px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:1rem}
+.find{display:flex;flex-wrap:wrap;gap:10px}#note{color:var(--muted);margin:12px 0}#note:empty{display:none}#only{max-width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-size:1rem}
+#q{width:100%;max-width:440px;padding:12px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-size:1rem}
 ol li,ul li{margin:6px 0}
 .what>:first-child{margin-top:0}.what>:last-child{margin-bottom:0}.what>p{margin:0 0 6px}.what ul{margin:0;padding-left:1.3em}.what li{margin:5px 0}.what li::marker{color:var(--accent)}.what ul+p{margin:14px 0 0;color:var(--muted);font-size:.95rem}
 h2 .ver{display:block;font:600 .85rem/1.4 system-ui,sans-serif;color:var(--muted);letter-spacing:.02em;margin-bottom:4px}

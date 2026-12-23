@@ -48,6 +48,7 @@ mod json_view;
 mod memory;
 mod names;
 mod game_match;
+mod game_search;
 mod number_input;
 mod oodle;
 #[cfg(feature = "parity")]
@@ -71,6 +72,7 @@ mod risks;
 mod cloud;
 mod running;
 mod save_cache;
+mod series;
 mod settings;
 mod i18n;
 mod steamid;

@@ -1,0 +1,55 @@
+name = "Diablo"
+tab = "Character"
+accent = [176, 40, 32]
+kind = "Diablo save"
+markers = ["/Character/Experience", "/Attributes/Maximum mana"]
+subtitle = '''A single_0.sv to single_9.sv file, from the original game or from DevilutionX (%APPDATA%\diasurgical\devilution). Gold, experience, attributes, spell levels, and the durability and charges of items. Close the game first.'''
+tiles = [
+    ["Level", "/Character/Level"],
+    ["Experience", "/Character/Experience"],
+    ["Points to spend", "/Character/Points to spend"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Name", "/Character/Name"],
+    ["Class", "/Character/Class"],
+    ["Level", "/Character/Level"],
+    ["Experience", "/Character/Experience"],
+    ["Points to spend", "/Character/Points to spend"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Strength", "/Attributes/Strength"],
+    ["Magic", "/Attributes/Magic"],
+    ["Dexterity", "/Attributes/Dexterity"],
+    ["Vitality", "/Attributes/Vitality"],
+    ["Life", "/Attributes/Life"],
+    ["Maximum life", "/Attributes/Maximum life"],
+    ["Mana", "/Attributes/Mana"],
+    ["Maximum mana", "/Attributes/Maximum mana"],
+]
+
+[[lists]]
+title = "Gold"
+path = "/Gold"
+shape = "map"
+names = []
+
+[[lists]]
+title = "Spell levels"
+path = "/Spells"
+shape = "map"
+names = []
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [
+    ["Place", "/Place"],
+    ["Durability", "/Durability"],
+    ["Charges", "/Charges"],
+]

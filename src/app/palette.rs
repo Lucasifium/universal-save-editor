@@ -604,16 +604,9 @@ impl App {
             .collect();
         out.extend(best(cmds));
         if HAS_GAMES {
-            let games: Vec<(u32, usize, Hit)> = crate::games::GAMES
-                .iter()
-                .enumerate()
-                .filter(|(_, g)| crate::games::name_matches(g.name, &q))
-                .map(|(i, g)| {
-                    let s = score(&w, g.name).unwrap_or(3);
-                    (s, i, Hit { group: Group::Games, act: Act::Game(i), label: g.name.to_string(), sub: String::new(), right: String::new(), enabled: true, tip: None })
-                })
-                .collect();
-            out.extend(best(games));
+            let found = crate::game_search::search(&q);
+            let games = found.games.into_iter().take(PER_GROUP);
+            out.extend(games.map(|i| Hit { group: Group::Games, act: Act::Game(i), label: crate::games::GAMES[i].name.to_string(), sub: String::new(), right: String::new(), enabled: true, tip: None }));
         }
         out.extend(self.recent_hits(&w));
         out.extend(self.value_hits(&q, &w));

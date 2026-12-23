@@ -36771,9 +36771,6 @@ none found
 {0} {1} not changed, the save can't hold that: {2}
 = {0} {1}은(는) 세이브에 담을 수 없어 변경하지 않았습니다: {2}
 
-Words in any order work ("witcher 3" or "3 witcher"), and so do short names made from the initials of the name with its numbers, such as bg3, gta5 or ff7.
-= 단어는 순서에 상관없이 입력할 수 있고("witcher 3" 또는 "3 witcher"), 이름의 머리글자와 숫자로 만든 줄임말(bg3, gta5, ff7 등)도 사용할 수 있습니다.
-
 Show all {0}
 = {0} 모두 표시
 
@@ -41632,9 +41629,6 @@ The badge beside each game says how far editing goes: Screen (a screen of its ow
 
 The most this field takes. Click to set it to {0}.
 = 이 필드에 입력할 수 있는 최댓값입니다. 클릭하면 {0}(으)로 설정됩니다.
-
-Type part of a name, or short names such as bg3 or ff7; the letters holding a match open by themselves.
-= 이름의 일부나 bg3, ff7 같은 짧은 이름을 입력하세요. 일치하는 글자는 자동으로 열립니다.
 
 What can it open?
 = 무엇을 열 수 있나요?
@@ -57984,6 +57978,61 @@ Digipicks
 Game screen: credits, digipicks and the count of every carried resource, ammo, aid, food and junk item by name. Resources, ammo, aid and food can be added
 = 게임 화면: 크레딧, 디지픽, 소지한 자원, 탄약, 치료제, 음식, 잡동사니의 이름별 수량. 자원, 탄약, 치료제, 음식을 추가할 수 있습니다
 
+# More classic PC games
+
++2 Axe
+= 도끼 +2
+
++2 Bow
+= 활 +2
+
++2 Chain
+= 사슬 갑옷 +2
+
++2 Plate
+= 판금 갑옷 +2
+
++2 Sword
+= 검 +2
+
++4 Axe
+= 도끼 +4
+
++4 Bow
+= 활 +4
+
++4 Sword
+= 검 +4
+
+2-H Sword
+= 양손검
+
+A .HDR file from the game's SaveGames folder (the .MM9 file of the same name holds the map). Gold, experience, attributes, skills, spells and items of your four characters. Close the game first.
+= 게임의 SaveGames 폴더에 있는 .HDR 파일입니다(같은 이름의 .MM9 파일에는 지도가 들어 있습니다). 네 캐릭터의 골드, 경험치, 능력치, 기술, 주문, 아이템. 먼저 게임을 종료하세요.
+
+A DKSAVE0.SAV to DKSAVE99.SAV file from the game's SAVES folder. Money, bank notes, reputation, attributes and skills of your party. Close the game first.
+= 게임의 SAVES 폴더에 있는 DKSAVE0.SAV~DKSAVE99.SAV 파일입니다. 일행의 돈, 은행 어음, 평판, 능력치, 기술. 먼저 게임을 종료하세요.
+
+A PLAYER1.U1 to PLAYER4.U1 file from the game's folder. Hit points, coin, food, attributes, gems, weapons, armor and spells. Close the game first.
+= 게임 폴더의 PLAYER1.U1~PLAYER4.U1 파일입니다. 히트 포인트, 동전, 식량, 능력치, 보석, 무기, 방어구, 주문. 먼저 게임을 종료하세요.
+
+A SAVE.001 file from the SAVES folder of the game. Gold, rations, attributes, skills, spells and backpacks of everyone who can join you. Close the game first.
+= 게임의 SAVES 폴더에 있는 SAVE.001 같은 파일입니다. 합류할 수 있는 모든 동료의 골드, 식량, 능력치, 기술, 주문, 배낭. 먼저 게임을 종료하세요.
+
+A SAVEGAM0 to SAVEGAM9 file (.WL6, or .SOD from Spear of Destiny) from the game's folder. Lives, health, ammo, keys, weapon and score. Close the game first.
+= 게임 폴더의 SAVEGAM0~SAVEGAM9 파일입니다(.WL6, Spear of Destiny는 .SOD). 목숨, 체력, 탄약, 열쇠, 무기, 점수. 먼저 게임을 종료하세요.
+
+A Savegame file, QuickSave or Sherwood from Savegame\\Profile_001 in the game's folder (not the ones ending in _t, those are pictures). Money for the ransom, clovers, and the health, skills and supplies of every man. Close the game first.
+= 게임 폴더의 Savegame\\Profile_001에 있는 Savegame, QuickSave 또는 Sherwood 파일입니다(_t로 끝나는 파일은 그림입니다). 몸값으로 쓸 돈, 클로버, 모든 동료의 체력, 기술, 보급품. 먼저 게임을 종료하세요.
+
+A U8SAVE.000 file from the SAVEGAME folder of the game. Hit points, mana, strength, dexterity and intelligence of the Avatar. Close the game first.
+= 게임의 SAVEGAME 폴더에 있는 U8SAVE.000 같은 파일입니다. 아바타의 히트 포인트, 마나, 힘, 민첩, 지능. 먼저 게임을 종료하세요.
+
+Added value
+= 추가 수치
+
+# SiN
+
 
 
 Monsties
@@ -59637,6 +59686,348 @@ None trained.
 Apples
 = 사과
 
+Artifice
+= 기교
+
+Avatar
+= 아바타
+
+Backpack charges
+= 배낭 충전 횟수
+
+Bank notes
+= 은행 어음
+
+Bell of Courage
+= 용기의 종
+
+Best weapon
+= 최고의 무기
+
+Blue gem
+= 파란 보석
+
+Book of Truth
+= 진리의 책
+
+Candle of Love
+= 사랑의 촛불
+
+Coin
+= 동전
+
+Critical hit
+= 치명타
+
+Design 1
+= 설계 1
+
+Design 2
+= 설계 2
+
+Design 3
+= 설계 3
+
+Design 4
+= 설계 4
+
+Design 5
+= 설계 5
+
+Design 6
+= 설계 6
+
+Divine Favor
+= 신의 은총
+
+EOBDATA.SAV from the game's folder. Hit points, food, level, experience and attributes of your party. Close the game first.
+= 게임 폴더의 EOBDATA.SAV입니다. 일행의 히트 포인트, 식량, 레벨, 경험치, 능력치. 먼저 게임을 종료하세요.
+
+Edged Weapon
+= 날붙이
+
+Emperor
+= 황제
+
+Enemies spared
+= 살려 준 적
+
+Equipped charges
+= 장비 충전 횟수
+
+Exotic
+= 이국 무기
+
+Factories
+= 공장
+
+Flail Weapon
+= 도리깨류
+
+Full name
+= 전체 이름
+
+Galaxy
+= 은하
+
+Game screen: gold, food, virtues, runes, stones, quest items, reagents, spells, weapons, armor and your companions, from the PC version and ScummVM
+= 게임 화면: 골드, 식량, 미덕, 룬, 돌, 퀘스트 아이템, 시약, 주문, 무기, 방어구, 동료. PC 버전과 ScummVM 지원
+
+Game screen: gold, health, mana, the quality and material of weapons and armor, ammunition and spell levels
+= 게임 화면: 골드, 체력, 마나, 무기와 방어구의 품질과 재질, 탄약, 주문 레벨
+
+Game screen: gold, levels, experience, attributes, all 23 skills and 48 spells, and every item in the backpacks by name
+= 게임 화면: 골드, 레벨, 경험치, 능력치, 23가지 기술과 48가지 주문 전부, 배낭의 모든 아이템 이름
+
+Game screen: gold, rations, experience, attributes, skills, spells and backpack items of every companion
+= 게임 화면: 모든 동료의 골드, 식량, 경험치, 능력치, 기술, 주문, 배낭 아이템
+
+Game screen: hit points, coin, experience, food, attributes, gems, weapons, armor and spells
+= 게임 화면: 히트 포인트, 동전, 경험치, 식량, 능력치, 보석, 무기, 방어구, 주문
+
+Game screen: hit points, experience, attributes, gold, food, gems, keys, powders, weapons and armor of every character
+= 게임 화면: 각 캐릭터의 히트 포인트, 경험치, 능력치, 골드, 식량, 보석, 열쇠, 가루, 무기, 방어구
+
+Game screen: hit points, food, level, experience, attributes and alignment of every character
+= 게임 화면: 각 캐릭터의 히트 포인트, 식량, 레벨, 경험치, 능력치, 성향
+
+Game screen: hit points, gold, experience, food, attributes, torches, keys, tools, weapons, armor, spells and items
+= 게임 화면: 히트 포인트, 골드, 경험치, 식량, 능력치, 횃불, 열쇠, 도구, 무기, 방어구, 주문, 아이템
+
+Game screen: hit points, mana, strength, dexterity and intelligence
+= 게임 화면: 히트 포인트, 마나, 힘, 민첩, 지능
+
+Game screen: level, experience, attributes, gold, gems, food and every item of your characters by name
+= 게임 화면: 레벨, 경험치, 능력치, 골드, 보석, 식량, 캐릭터의 모든 아이템 이름
+
+Game screen: lives, health, ammo, keys, weapon, score and difficulty, in Spear of Destiny too
+= 게임 화면: 목숨, 체력, 탄약, 열쇠, 무기, 점수, 난이도. Spear of Destiny도 지원
+
+Game screen: money, bank notes, reputation, the philosopher's stone, and the attributes and 19 skills of your party
+= 게임 화면: 돈, 은행 어음, 평판, 현자의 돌, 일행의 능력치와 19가지 기술
+
+Game screen: money, clovers, score, and the health, combat and archery skill and supplies of every merry man
+= 게임 화면: 돈, 클로버, 점수, 모든 동료의 체력, 전투와 궁술 기술, 보급품
+
+Game screen: treasury, race, difficulty, the people, factories and missile bases of your colonies, ships in orbit and the money of your rivals
+= 게임 화면: 국고, 종족, 난이도, 식민지의 인구와 공장과 미사일 기지, 궤도의 함선, 경쟁자의 자금
+
+Gold key
+= 금 열쇠
+
+Green gem
+= 초록 보석
+
+Healing herbs
+= 약초
+
+Highest attributes
+= 최대 능력치
+
+Honesty
+= 정직
+
+Humility
+= 겸손
+
+Impact Weapon
+= 타격 무기
+
+Key of Courage
+= 용기의 열쇠
+
+Key of Love
+= 사랑의 열쇠
+
+Key of Truth
+= 진리의 열쇠
+
+Learned skills
+= 배운 기술
+
+Life points
+= 생명 점수
+
+Magic resistance
+= 마법 저항
+
+Magic talent
+= 마법 재능
+
+Max spell points
+= 최대 주문 점수
+
+Men so far
+= 지금까지의 동료 수
+
+Merry men
+= 유쾌한 동료들
+
+Missile Weapon
+= 발사 무기
+
+Missile bases
+= 미사일 기지
+
+More weapons
+= 추가 무기
+
+Most people
+= 최대 인구
+
+Nets
+= 그물
+
+PARTY.SAV from the game's folder, or a slot of ScummVM (ultima4.000 and up). Gold, food, virtues, runes, stones, quest items, reagents, spells and your companions. A virtue at 0 means you have become an Avatar in it. Close the game first.
+= 게임 폴더의 PARTY.SAV 또는 ScummVM 슬롯(ultima4.000 이후)입니다. 골드, 식량, 미덕, 룬, 돌, 퀘스트 아이템, 시약, 주문, 동료. 미덕이 0이면 그 미덕에서 아바타가 되었다는 뜻입니다. 먼저 게임을 종료하세요.
+
+PARTY.SAV, ultima4.000 and up
+= PARTY.SAV, ultima4.000 이후
+
+Pfennigs
+= 페니히
+
+Philosopher's stone
+= 현자의 돌
+
+Plate
+= 판금 갑옷
+
+Player.plr from a folder inside the game's Save folder. Gold, health, mana, what your weapons and armor are made of, ammunition and spell levels. Close the game first.
+= 게임의 Save 폴더 안 각 폴더에 있는 Player.plr입니다. 골드, 체력, 마나, 무기와 방어구의 재질, 탄약, 주문 레벨. 먼저 게임을 종료하세요.
+
+Powders
+= 가루
+
+Pure potions used
+= 사용한 순수 물약
+
+Purses
+= 돈주머니
+
+ROSTER.ULT or PARTY.ULT from the game's folder. While a party is on its journey its characters are in PARTY.ULT. Gold, food, attributes, weapons and armor. Close the game first.
+= 게임 폴더의 ROSTER.ULT 또는 PARTY.ULT입니다. 여행 중인 일행의 캐릭터는 PARTY.ULT에 있습니다. 골드, 식량, 능력치, 무기, 방어구. 먼저 게임을 종료하세요.
+
+Ranged combat
+= 원거리 전투
+
+Rations
+= 식량
+
+Read/Write
+= 읽기/쓰기
+
+Red gem
+= 빨간 보석
+
+Religion
+= 종교
+
+Rivals
+= 경쟁자
+
+Runes and stones
+= 룬과 돌
+
+SAVE1.GAM to SAVE7.GAM from the game's folder (version 1.3). Number 7 is the game you left last. Treasury, colonies, ships in orbit and the money of your rivals. Close the game first.
+= 게임 폴더의 SAVE1.GAM~SAVE7.GAM입니다(버전 1.3). 7번은 마지막으로 나간 게임입니다. 국고, 식민지, 궤도의 함선, 경쟁자의 자금. 먼저 게임을 종료하세요.
+
+Sacrifice
+= 희생
+
+Second class experience
+= 두 번째 직업 경험치
+
+Second class level
+= 두 번째 직업 레벨
+
+Sextants
+= 육분의
+
+Ship designs
+= 함선 설계
+
+Ships in orbit
+= 궤도의 함선
+
+Silver Horn
+= 은 나팔
+
+Silver key
+= 은 열쇠
+
+Skull of Mondain
+= 몬데인의 해골
+
+Sling
+= 투석구
+
+Speak Common
+= 공용어
+
+Speak Latin
+= 라틴어
+
+Spell level
+= 주문 레벨
+
+Spirituality
+= 영성
+
+Strength (%)
+= 힘 (%)
+
+The PLAYER file from the game's folder. Hit points, gold, food, attributes, supplies, weapons, armor, spells and items. Close the game first.
+= 게임 폴더의 PLAYER 파일입니다. 히트 포인트, 골드, 식량, 능력치, 보급품, 무기, 방어구, 주문, 아이템. 먼저 게임을 종료하세요.
+
+The ROSTER.DAT file from the game's folder. Level, attributes, gold, gems, food and items of every character who waits at an inn. Close the game first.
+= 게임 폴더의 ROSTER.DAT 파일입니다. 여관에서 기다리는 모든 캐릭터의 레벨, 능력치, 골드, 보석, 식량, 아이템. 먼저 게임을 종료하세요.
+
+The ROSTER.DTA file from the game's folder. Level, attributes, gold, gems, food and items of every character who waits at an inn. Close the game first.
+= 게임 폴더의 ROSTER.DTA 파일입니다. 여관에서 기다리는 모든 캐릭터의 레벨, 능력치, 골드, 보석, 식량, 아이템. 먼저 게임을 종료하세요.
+
+Third class experience
+= 세 번째 직업 경험치
+
+Third class level
+= 세 번째 직업 레벨
+
+Thrown Weapon
+= 투척 무기
+
+Torches
+= 횃불
+
+Valor
+= 용맹
+
+Virtues
+= 미덕
+
+Wasp nests
+= 말벌집
+
+Waste
+= 폐기물
+
+Wheel of H.M.S. Cape
+= 케이프호의 타륜
+
+White gem
+= 하얀 보석
+
+Woodwise
+= 숲 지식
+
+A SAVEENGN.00 to SAVEENGN.09 file from the game's ARENA folder. Gold, experience, health, attributes, potions, charges of magic items, and the condition of weapons and armor. Close the game first.
+= 게임의 ARENA 폴더에 있는 SAVEENGN.00~SAVEENGN.09 파일입니다. 골드, 경험치, 체력, 능력치, 물약, 마법 아이템의 충전 횟수, 무기와 방어구의 상태. 먼저 게임을 종료하세요.
+
+Game screen: gold, experience, health, spell points, attributes, potions, charges of magic items, and the condition of weapons and armor
+= 게임 화면: 골드, 경험치, 체력, 주문 점수, 능력치, 물약, 마법 아이템의 충전 횟수, 무기와 방어구의 상태
+
+Weapons and armor
+= 무기와 방어구
+
 Oranges
 = 오렌지
 
@@ -59723,6 +60114,105 @@ Wooden boards
 
 Twine cord
 = 노끈
+
+Game screen: money, reputation points, the truck's odometer and fuel, garages and visited cities
+= 게임 화면: 돈, 평판 점수, 트럭의 주행 거리와 연료, 차고, 방문한 도시
+
+Maximum life
+= 최대 생명력
+
+Spell levels
+= 주문 레벨
+
+Hero skills
+= 영웅 기술
+
+Castle garrisons
+= 성 수비대
+
+Creatures for hire
+= 고용 가능한 생물
+
+Personal savings
+= 개인 저축
+
+Wages paid by the kingdom
+= 왕국의 임금
+
+City sentiment
+= 도시 민심
+
+Monument
+= 기념물
+
+Granaries
+= 곡물 창고
+
+Lettuce
+= 상추
+
+Chickpeas
+= 병아리콩
+
+Pomegranates
+= 석류
+
+Figs
+= 무화과
+
+Game meat
+= 사냥 고기
+
+Storage yards
+= 저장소
+
+Maximum spell points
+= 최대 주문 점수
+
+Gold value
+= 금화 가치
+
+%APPDATA%\\diasurgical\\devilution (DevilutionX) or the install folder
+= %APPDATA%\diasurgical\devilution(DevilutionX) 또는 설치 폴더
+
+A single_0.sv to single_9.sv file, from the original game or from DevilutionX (%APPDATA%\\diasurgical\\devilution). Gold, experience, attributes, spell levels, and the durability and charges of items. Close the game first.
+= 원작 또는 DevilutionX(%APPDATA%\diasurgical\devilution)의 single_0.sv~single_9.sv 파일입니다. 금화, 경험치, 능력치, 주문 레벨, 아이템의 내구도와 충전 횟수. 먼저 게임을 종료하세요.
+
+Game screen: gold, experience, attributes, life and mana, spell levels, and the durability and charges of items. Works with DevilutionX saves too
+= 게임 화면: 금화, 경험치, 능력치, 생명력과 마나, 주문 레벨, 아이템의 내구도와 충전 횟수. DevilutionX 세이브도 지원
+
+A .sav, .savc, .savh or .savm file made by fheroes2, in %APPDATA%\\fheroes2\\files\\save. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
+= %APPDATA%\fheroes2\files\save에 있는 fheroes2의 .sav, .savc, .savh 또는 .savm 파일입니다. 모든 플레이어의 자원, 영웅의 기술과 군대와 유물, 성의 부대. 먼저 게임을 종료하세요.
+
+Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves made with fheroes2
+= 게임 화면: 모든 플레이어의 금화와 자원, 각 영웅의 경험치, 능력치, 주문 점수, 기술 레벨, 군대와 유물, 성 수비대와 고용 가능한 생물. fheroes2 세이브용
+
+A .sav file from the Save folder of Pharaoh or Pharaoh + Cleopatra. The treasury, your family's savings, taxes, wages, ratings, how the gods feel, and the goods in granaries and storage yards. Close the game first.
+= Pharaoh 또는 Pharaoh + Cleopatra의 Save 폴더에 있는 .sav 파일입니다. 국고, 가문의 저축, 세금, 임금, 평가, 신들의 기분, 곡물 창고와 저장소의 물품. 먼저 게임을 종료하세요.
+
+Game screen: the treasury, personal savings, tax rate, wages, prosperity and kingdom ratings, the mood of the gods, and the food and goods in every granary and storage yard. Cleopatra included
+= 게임 화면: 국고, 개인 저축, 세율, 임금, 번영과 왕국 평가, 신들의 기분, 모든 곡물 창고와 저장소의 식량과 물품. Cleopatra 포함
+
+SAVETREE.DAT from a SAVE0 to SAVE5 folder of the original DOS game. Gold, level, health, attributes, skills, reputation, the bank in each region, and the condition of items. Close the game first.
+= 원작 DOS 게임의 SAVE0~SAVE5 폴더에 있는 SAVETREE.DAT입니다. 금화, 레벨, 체력, 능력치, 기술, 평판, 지역별 은행, 아이템 상태. 먼저 게임을 종료하세요.
+
+Game screen: gold, level, health, spell points, attributes, all 35 skills, reputation, the bank account and loan in every region, letters of credit, arrows, and the condition of items. For the original game
+= 게임 화면: 금화, 레벨, 체력, 주문 점수, 능력치, 35가지 기술 전체, 평판, 지역별 은행 계좌와 대출, 신용장, 화살, 아이템 상태. 원작 게임용
+
+Urchins
+= 성게
+
+Onions
+= 양파
+
+Storehouses
+= 창고
+
+A .sav file from the Save folder of Zeus or Poseidon. The treasury, and the food and goods in granaries, storehouses, piers and trading posts. In a colony, the city you are playing is shown. Close the game first.
+= Zeus 또는 Poseidon의 Save 폴더에 있는 .sav 파일입니다. 국고와 곡물 창고, 창고, 부두, 교역소의 식량과 물품. 식민지에서는 지금 플레이 중인 도시가 표시됩니다. 먼저 게임을 종료하세요.
+
+Game screen: the treasury, and the food and goods in every granary, storehouse, pier and trading post. Poseidon included
+= 게임 화면: 국고와 모든 곡물 창고, 창고, 부두, 교역소의 식량과 물품. Poseidon 포함
 
 In the stash
 = 보관함
@@ -59822,6 +60312,209 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = 게임 화면: 크리스탈, Rot, 체력 강화, 능력, 모자
+
+.sav, .savc (campaign), .savh (hot seat), .savm
+= .sav, .savc (캠페인), .savh (핫시트), .savm
+
+A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
+= Emperor: Rise of the Middle Kingdom의 Save 폴더에 있는 .sav 파일입니다. 국고의 금액을 정할 수 있습니다. 먼저 게임을 종료하세요.
+
+Game screen: the city's treasury
+= 게임 화면: 도시의 국고
+
+Your units
+= 내 유닛
+
+Research done
+= 누적 연구
+
+Units in the world
+= 세계의 유닛 수
+
+Cities in the world
+= 세계의 도시 수
+
+A .SAV file from the Saves folder of Civilization III: Conquests or Play the World. Every civilization's gold and research, and the experience and damage of your units. Close the game first.
+= Civilization III: Conquests 또는 Play the World의 Saves 폴더에 있는 .SAV 파일입니다. 모든 문명의 금과 연구, 내 유닛의 경험과 피해. 먼저 게임을 종료하세요.
+
+Game screen: every civilization's gold and research, and the experience and damage of your units. For Conquests and Play the World
+= 게임 화면: 모든 문명의 금과 연구, 내 유닛의 경험과 피해. Conquests와 Play the World용
+
+Your cities
+= 내 도시
+
+Food in store
+= 저장된 식량
+
+Shields in store
+= 저장된 방패
+
+City improvements
+= 도시 시설
+
+Granary
+= 곡물 창고
+
+Marketplace
+= 시장
+
+Courthouse
+= 법원
+
+City Walls
+= 성벽
+
+Aqueduct
+= 수로
+
+Cathedral
+= 대성당
+
+University
+= 대학교
+
+Mass Transit
+= 대중교통
+
+Colosseum
+= 콜로세움
+
+Manufacturing Plant
+= 제조 공장
+
+SDI Defense
+= SDI 방어
+
+Recycling Center
+= 재활용 센터
+
+Power Plant
+= 발전소
+
+Hydro Plant
+= 수력 발전소
+
+Nuclear Plant
+= 원자력 발전소
+
+Stock Exchange
+= 증권 거래소
+
+Sewer System
+= 하수도
+
+Supermarket
+= 슈퍼마켓
+
+Superhighways
+= 고속도로
+
+Research Lab
+= 연구소
+
+SAM Missile Battery
+= SAM 미사일 포대
+
+Coastal Fortress
+= 해안 요새
+
+Solar Plant
+= 태양열 발전소
+
+Harbor
+= 항구
+
+Offshore Platform
+= 해상 플랫폼
+
+Airport
+= 공항
+
+Police Station
+= 경찰서
+
+Port Facility
+= 항만 시설
+
+Movement used
+= 사용한 이동력
+
+A .sav file from the game folder of Civilization II, with or without its expansions, Multiplayer Gold Edition or Test of Time. Every civilization's gold and research, and your cities and units. Close the game first.
+= Civilization II 게임 폴더의 .sav 파일(확장팩, Multiplayer Gold Edition, Test of Time 포함). 모든 문명의 금과 연구, 내 도시와 유닛. 먼저 게임을 종료하세요.
+
+Game screen: every civilization's gold and research, the food, shields and improvements of your cities, and your units' veteran status, damage and movement. From the first release to Test of Time
+= 게임 화면: 모든 문명의 금과 연구, 내 도시의 식량·방패·시설, 유닛의 베테랑 상태·피해·이동력. 첫 출시판부터 Test of Time까지
+
+Taxes
+= 세금
+
+Stockpile
+= 비축 창고
+
+Armoury
+= 무기고
+
+Hops
+= 홉
+
+Pitch
+= 역청
+
+Flour
+= 밀가루
+
+Pikes
+= 장창
+
+Metal armor
+= 금속 갑옷
+
+A .sav file from Documents\\Stronghold\\Saves. Gold, popularity, taxes and rations of every castle, and the goods it stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Documents\Stronghold\Saves에 있는 .sav 파일. 모든 성의 금, 인기도, 세금, 배급과 저장된 물자. 물자를 넣으려면 먼저 비축 창고, 곡물 창고, 무기고를 지어야 합니다. 먼저 게임을 종료하세요.
+
+Game screen: gold, popularity, taxes and rations of every castle, and the goods in its stockpile, granary and armoury
+= 게임 화면: 모든 성의 금, 인기도, 세금, 배급과 비축 창고·곡물 창고·무기고의 물자
+
+A .sav file from Documents\\Stronghold Crusader\\Saves, or SavesExtreme for Crusader Extreme. Gold, popularity, taxes and rations of every lord, and the goods each one stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Documents\Stronghold Crusader\Saves에 있는 .sav 파일(Crusader Extreme은 SavesExtreme). 모든 영주의 금, 인기도, 세금, 배급과 저장된 물자. 물자를 넣으려면 먼저 비축 창고, 곡물 창고, 무기고를 지어야 합니다. 먼저 게임을 종료하세요.
+
+Game screen: gold, popularity, taxes and rations of every lord, and the goods in each stockpile, granary and armoury. Crusader Extreme too
+= 게임 화면: 모든 영주의 금, 인기도, 세금, 배급과 비축 창고·곡물 창고·무기고의 물자. Crusader Extreme 포함
+
+Agencies
+= 기관
+
+Notoriety
+= 악명
+
+Heat level
+= 경계 수준
+
+Super agent defeated
+= 슈퍼 요원 처치
+
+Henchmen
+= 심복
+
+Attention
+= 주의력
+
+Evil genius
+= 악의 천재
+
+Special abilities
+= 특수 능력
+
+Alert
+= 경보
+
+A .lay file from DynamicResources\\Layouts in the game's folder. Money goes as high as the strongrooms can hold: another stack of gold makes room for 400,000. Health, loyalty and the rest go up to each minion type's own maximum. Close the game first.
+= 게임 폴더의 DynamicResources\Layouts에 있는 .lay 파일. 돈은 금고실에 들어갈 수 있는 만큼 늘릴 수 있으며, 금 더미가 하나 늘 때마다 400,000이 더 들어갑니다. 체력, 충성심 등은 부하 종류별 최대치까지 올라갑니다. 먼저 게임을 종료하세요.
+
+Game screen: money, every agency's heat and notoriety, henchmen with their lives and special abilities, and each minion's health, loyalty, smarts, attention and endurance
+= 게임 화면: 돈, 각 기관의 경계 수준과 악명, 심복의 생명과 특수 능력, 모든 부하의 체력·충성심·지능·주의력·지구력
+
+# Deadpool
 
 Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them; change one and check it in the game.
 = HQ가 보유한 아이템이며, 게임의 아이템 번호 기준입니다(보유 중인 것만 표시). 엘리륨, 합금, Meld도 포함됩니다. 하나를 변경한 뒤 게임에서 확인하세요.
@@ -60882,6 +61575,27 @@ Ellie
 
 Abby
 = 애비
+
+A .mps file from Documents\\Max Payne Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= 문서\Max Payne Savegames의 .mps 파일입니다. 무기에 체크하면 소지하게 되며 탄약을 설정할 수 있습니다. 두 가지 방식으로 드는 무기는 탄약을 함께 씁니다.
+
+A .mp2s file from Documents\\Max Payne 2 Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= 문서\Max Payne 2 Savegames의 .mp2s 파일입니다. 무기에 체크하면 소지하게 되며 탄약을 설정할 수 있습니다. 두 가지 방식으로 드는 무기는 탄약을 함께 씁니다.
+
+Game screen: weapons carried, ammo for every weapon, grenades, Molotov cocktails and painkillers
+= 게임 화면: 소지한 무기, 무기별 탄약, 수류탄, 화염병, 진통제
+
+From %APPDATA%\\SPORE\\Games\\Game0. A planet's .spo file has the ship's tools and spice for the Space Stage, and stars.db has the Sporebucks of every empire you have played. A tool or spice has to be on board before its amount can be changed. Close the game first.
+= %APPDATA%\SPORE\Games\Game0에 있습니다. 행성의 .spo 파일에는 우주 단계 우주선의 도구와 스파이스가, stars.db에는 플레이한 각 제국의 Sporebucks가 들어 있습니다. 도구나 스파이스는 배에 실려 있어야 수량을 바꿀 수 있습니다. 먼저 게임을 종료하세요.
+
+Game screen: Sporebucks of every empire you have played, and in the Space Stage the uses left of each ship tool and the spice in the cargo hold
+= 게임 화면: 플레이한 각 제국의 Sporebucks, 우주 단계에서는 우주선 도구별 남은 사용 횟수와 화물칸의 스파이스
+
+Tools on board
+= 탑재된 도구
+
+Sporebucks
+= Sporebucks
 
 # Codename: Panzers, Phase One
 
@@ -63794,3 +64508,36 @@ Abilities (slot 3)
 
 Keys (slot 3)
 = 열쇠 (슬롯 3)
+
+A to Z
+= 이름순
+
+By series
+= 시리즈별
+
+By genre
+= 장르별
+
+Other games
+= 기타 게임
+
+How the list is grouped while no name is typed
+= 이름을 입력하지 않았을 때 목록을 묶는 방법
+
+Part of a name is enough, in any order and with small typos. Short names work too, such as bg3, gta 5 or re4 remake. Enter picks the first game.
+= 이름의 일부만 입력해도 됩니다. 순서는 상관없고 작은 오타도 괜찮습니다. bg3, gta 5, re4 remake 같은 줄임말도 됩니다. Enter를 누르면 첫 번째 게임을 고릅니다.
+
+No name matches exactly. Did you mean:
+= 정확히 일치하는 이름이 없습니다. 혹시 이 게임인가요:
+
+Games found: {0}
+= 찾은 게임: {0}
+
+Type part of a name, or a short name such as bg3 or ff7. The closest match comes first.
+= 이름의 일부나 bg3, ff7 같은 줄임말을 입력하세요. 가장 가까운 게임이 먼저 나옵니다.
+
+This save fits more than one game:
+= 이 세이브는 두 개 이상의 게임에 맞습니다:
+
+These games keep their saves the same way. Pick the one you play.
+= 이 게임들은 같은 방식으로 저장합니다. 플레이하는 게임을 고르세요.

@@ -73,6 +73,8 @@ fn search_name(name: &str) -> String {
         // Remakes, told apart from the older game.
         "Secret of Mana" if name.ends_with("(2018)") => "Secret of Mana 2018".into(),
         "System Shock" if name.ends_with("(2023)") => "System Shock 2023".into(),
+        // The original game, told apart from the Unity remake.
+        "The Elder Scrolls II: Daggerfall" if n == name => "The Elder Scrolls II: Daggerfall DOS".into(),
         "Final Fantasy III" => "Final Fantasy III 3D Remake".into(),
         "Final Fantasy VII" | "Final Fantasy IX" if name.contains("PlayStation") => format!("{n} PlayStation"),
         "God of War" | "Resident Evil 2" | "Resident Evil 4" | "Tomb Raider II" | "Grand Theft Auto III" | "Grand Theft Auto: Vice City" if name.contains("PlayStation") => format!("{n} PlayStation"),
@@ -326,10 +328,43 @@ fn what_html(what: &str) -> String {
     format!("{lead}<ul>\n{list}</ul>{note}")
 }
 
-/// The short names the app's game search accepts for a game ("gtav gta5"), for the home page's search.
+/// What the app's game search knows a game by besides its name, for the site's own search.
 fn search_keys(name: &str) -> String {
-    let [plain, digits] = crate::games::short_names(name);
-    esc(&if plain == digits { plain } else { format!("{plain} {digits}") })
+    esc(&crate::game_search::site_keys(name))
+}
+
+/// The home page's search script without its comments and indentation.
+fn search_js() -> String {
+    include_str!("site/search.js").lines().map(str::trim).filter(|l| !l.is_empty() && !l.starts_with("//")).collect::<Vec<_>>().join("\n")
+}
+
+/// The letter a game is listed under, or `None` for digits and signs.
+fn first_letter(name: &str) -> Option<char> {
+    name.chars().next().and_then(|c| c.to_uppercase().next()).filter(|c| c.is_alphabetic())
+}
+
+/// A game's card in the list on the home page, linked to its page if it has one. `console` is the
+/// console it is listed under.
+fn list_card(g: &GameInfo, what: Option<&str>, console: Option<&str>, page: Option<&str>) -> String {
+    let blurb = what.map(card_blurb).filter(|b| !b.is_empty()).map(|b| format!("<small>{}</small>", esc(&b))).unwrap_or_default();
+    let tag = if has_screen(g) { "tag screen" } else { "tag" };
+    let inner = format!(r#"<span>{}</span>{blurb}<span class="{tag}">{}</span>"#, esc(g.name), level(g).0);
+    let inner = match page {
+        Some(p) => format!(r#"<a href="{p}/">{inner}</a>"#),
+        None => format!("<div>{inner}</div>"),
+    };
+    let group = match console {
+        Some(c) => format!(r#" data-c data-g="{}""#, esc(c)),
+        None => genre_of(g.name).map(|x| format!(r#" data-g="{}""#, x.0)).unwrap_or_default(),
+    };
+    format!(r#"<li data-k="{}"{group}>{inner}</li>"#, search_keys(g.name))
+}
+
+/// The choices beside the search box: every genre, then every console with games on the site.
+fn only_options(consoles: &[usize]) -> String {
+    let genres: String = GENRES.iter().map(|g| format!(r#"<option value="{}">{}</option>"#, g.0, esc(g.2))).collect();
+    let consoles: String = consoles.iter().filter_map(|&at| crate::games::CONSOLES.get(at)).map(|(c, _)| format!(r#"<option value="{0}">{0}</option>"#, esc(c))).collect();
+    format!(r#"<option value="">All games</option><optgroup label="Genre">{genres}</optgroup><optgroup label="Console">{consoles}</optgroup>"#)
 }
 
 fn level(g: &GameInfo) -> (&'static str, &'static str) {
@@ -393,7 +428,8 @@ details#all{margin:12px 0}details#all>summary{cursor:pointer;display:inline-bloc
 details#all>summary::-webkit-details-marker,details.letter>summary::-webkit-details-marker{display:none}details#all>summary::before{content:"\25B8";display:inline-block;margin-right:8px;transition:transform .15s}
 details#all[open]>summary::before{transform:rotate(90deg)}details#all>summary:hover{border-color:var(--accent)}
 details.letter{margin:10px 0;border-top:1px solid var(--line)}details.letter>summary{cursor:pointer;font:800 1.2rem var(--head);padding:12px 0;list-style:none}details.letter>summary::before{content:"\25B8";display:inline-block;width:1.2em;color:var(--accent);transition:transform .15s}details.letter[open]>summary::before{transform:rotate(90deg)}details.letter>summary span{color:var(--muted);font:400 .95rem system-ui}
-#q{width:100%;max-width:440px;padding:12px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:1rem}
+.find{display:flex;flex-wrap:wrap;gap:10px}#note{color:var(--muted);margin:12px 0}#note:empty{display:none}#only{max-width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-size:1rem}
+#q{width:100%;max-width:440px;padding:12px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-size:1rem}
 ol li,ul li{margin:6px 0}
 .what>:first-child{margin-top:0}.what>:last-child{margin-bottom:0}.what>p{margin:0 0 6px}.what ul{margin:0;padding-left:1.3em}.what li{margin:5px 0}.what li::marker{color:var(--accent)}.what ul+p{margin:14px 0 0;color:var(--muted);font-size:.95rem}
 h2 .ver{display:block;font:600 .85rem/1.4 system-ui,sans-serif;color:var(--muted);letter-spacing:.02em;margin-bottom:4px}
@@ -881,7 +917,7 @@ fn guide_page_body(g: &guides::Guide, skip: &[String]) -> String {
     )
 }
 
-const POKEMON_ITEM: &str = r#"<li><a href="pokemon-save-editor/"><span>Pokémon (Gen 1-9)</span><small>Every mainline game, Red and Blue to Scarlet and Violet: trainer, money, badges, bag, party and PC boxes</small><span class="tag screen">Game screen</span></a></li>"#;
+const POKEMON_ITEM: &str = r#"<li data-k="pkmn|ポケモン,宝可梦,покемон|pokemon|1" data-g="rpg"><a href="pokemon-save-editor/"><span>Pokémon (Gen 1-9)</span><small>Every mainline game, Red and Blue to Scarlet and Violet: trainer, money, badges, bag, party and PC boxes</small><span class="tag screen">Game screen</span></a></li>"#;
 
 const POKEMON_DESC: &str = "Free, offline Pokémon save editor for every generation, Red and Blue to Scarlet and Violet: trainer, money, badges, bag, party and PC boxes, IVs, EVs and moves.";
 
@@ -1290,17 +1326,142 @@ fn genre_of(name: &str) -> Option<&'static (&'static str, &'static str, &'static
     GENRES.iter().find(|g| g.0 == key)
 }
 
-/// Up to six links to other game pages: the same series first (same first word), then games of
+/// The series with a page of their own: four or more PC games each. A page added here is new to the
+/// site, so put its `series_queue_name` in SITE_SKIP until it should come out.
+const SERIES_PAGES: &[&str] = &[
+    "Age of Pirates and Sea Dogs",
+    "Assassin's Creed",
+    "Atelier",
+    "Baldur's Gate",
+    "Batman",
+    "Borderlands",
+    "Castlevania",
+    "Civilization",
+    "Command & Conquer",
+    "Dark Souls",
+    "Darksiders",
+    "Dead Rising",
+    "Divinity",
+    "Dragon Age",
+    "Dynasty Warriors",
+    "Fallout",
+    "Farming Simulator",
+    "Final Fantasy",
+    "Five Nights at Freddy's",
+    "Grand Theft Auto",
+    "Half-Life",
+    "Harry Potter",
+    "Heroes of Might and Magic",
+    "Jagged Alliance",
+    "Kingdom Hearts",
+    "Kingdom Rush",
+    "LEGO",
+    "Mass Effect",
+    "Monster Hunter",
+    "Neptunia",
+    "Penumbra and Amnesia",
+    "Persona",
+    "Resident Evil",
+    "Saints Row",
+    "Sniper Ghost Warrior",
+    "Star Wars",
+    "The Elder Scrolls",
+    "The Legend of Heroes: Trails",
+    "The Sims",
+    "Tomb Raider",
+    "Total War",
+    "Undertale and Deltarune",
+    "Unreal",
+    "Warhammer 40,000",
+    "XCOM",
+    "Yakuza and Like a Dragon",
+];
+
+/// The series of a game in the list, worked out once for all of them.
+fn series_of(name: &str) -> Option<usize> {
+    static ALL: std::sync::OnceLock<std::collections::HashMap<&str, usize>> = std::sync::OnceLock::new();
+    ALL.get_or_init(|| GAMES.iter().filter_map(|g| Some((g.name, crate::series::series_of(g.name)?))).collect()).get(name).copied()
+}
+
+/// The PC games of a series.
+fn series_games(series: usize) -> impl Iterator<Item = &'static GameInfo> {
+    GAMES.iter().filter(move |g| series_of(g.name) == Some(series) && crate::games::consoles_of(g.name).is_empty())
+}
+
+fn has_series_page(series: usize) -> bool {
+    SERIES_PAGES.contains(&crate::series::SERIES[series].name)
+}
+
+fn series_slug(series: usize) -> String {
+    format!("{}-save-editors", slug(crate::series::SERIES[series].name))
+}
+
+/// The name that keeps a series page off the site while it is in SITE_SKIP.
+fn series_queue_name(series: usize) -> String {
+    format!("{} series", crate::series::SERIES[series].name)
+}
+
+/// The series that have a page now.
+fn series_pages(skip: &[String]) -> Vec<usize> {
+    (0..crate::series::SERIES.len()).filter(|&i| has_series_page(i) && !skip.contains(&series_queue_name(i))).collect()
+}
+
+/// "Browse by series" on the home page, or nothing while no series page is out.
+fn series_links_html(skip: &[String]) -> String {
+    let links: String = series_pages(skip)
+        .into_iter()
+        .map(|i| {
+            let n = GAMES.iter().filter(|g| series_of(g.name) == Some(i)).count();
+            format!(r#"<li><a href="{}/"><span>{}</span><small>{n} games</small></a></li>"#, series_slug(i), esc(crate::series::SERIES[i].name))
+        })
+        .collect();
+    if links.is_empty() {
+        return links;
+    }
+    format!("<h2>Browse by series</h2>\n<ul class=\"grid genres\">{links}</ul>\n")
+}
+
+/// A series page: (title, description, body). Games whose own page is not out yet are listed without a link.
+fn series_page(series: usize, skip: &[String], rows: &[(String, String)]) -> (String, String, String) {
+    let name = crate::series::SERIES[series].name;
+    let mut games: Vec<&GameInfo> = GAMES.iter().filter(|g| series_of(g.name) == Some(series)).collect();
+    games.sort_by_key(|g| (!crate::games::consoles_of(g.name).is_empty(), g.name.to_lowercase()));
+    let (mut cards, mut folders) = (String::new(), String::new());
+    for g in &games {
+        let pc = crate::games::consoles_of(g.name).is_empty();
+        let link = (pc && !skip.iter().any(|s| s == g.name)).then(|| format!("../{}-save-editor", slug(&search_name(g.name))));
+        cards.push_str(&list_card(g, description(g, rows).as_deref(), None, link.as_deref()));
+        if pc {
+            let _ = writeln!(folders, "<li><strong>{}</strong>: <code>{}</code></li>", esc(g.name), esc(g.folder));
+        }
+    }
+    let n = games.len();
+    let h = esc(name);
+    let title = [format!("{name} Save Editor: {n} games, free and offline"), format!("{name} Save Editor: {n} games")].into_iter().find(|t| t.chars().count() <= 60).unwrap_or_else(|| format!("{name} Save Editor"));
+    let desc = format!("Free, offline save editor for {n} {name} games. See what you can change in each one and where it keeps its saves.");
+    let genre = series_games(series).find_map(|g| genre_of(g.name)).map(|g| format!(r#"<a href="../{}/">All {} save editors</a> · "#, g.1, g.2)).unwrap_or_default();
+    let body = format!(
+        r#"<section class="hero game"><div><h1>{h} save editors</h1>
+<p class="lead">Universal Save Editor opens the saves of {n} {h} games. Pick yours to see what it can change. It's free, works offline and backs up every save before changing it.</p>
+<a class="btn" href="{DOWNLOAD}">Download for free</a><a class="btn alt" href="../{WEB_APP}">Use it in your browser</a></div></section>
+<ul class="grid">{cards}</ul>
+<h2>Where {h} games keep their saves</h2>
+<ul>
+{folders}</ul>
+<p>{genre}<a href="../#games">See all {total} supported games</a></p>
+"#,
+        total = crate::games::count_label(),
+    );
+    (title, desc, body)
+}
+
+/// Up to six links to other game pages: the same series first, then games of
 /// the same genre, then others, ranked by a hash of the two names so they depend only on the catalog.
-fn related_html(g: &GameInfo, pages: &[(&str, String)]) -> String {
+fn related_html(g: &GameInfo, pages: &[(&str, String)], skip: &[String]) -> String {
     let key = |n: &str| search_name(n).split_whitespace().next().unwrap_or("").to_lowercase();
     let mine = key(g.name);
+    let series = series_of(g.name);
     let at = pages.iter().position(|p| p.0 == g.name).unwrap_or(0);
-    let mut picked: Vec<usize> = vec![];
-    if mine.len() > 3 && !["the", "final", "super", "star", "dead"].contains(&mine.as_str()) {
-        picked.extend((0..pages.len()).filter(|&i| i != at && key(pages[i].0) == mine).take(4));
-    }
-    // Then games of the same genre.
     // Candidates are ranked by a hash of the two game names, so the picks depend only on the catalog:
     // adding an unrelated game never reshuffles the list (unlike picking by position).
     let rank = |i: usize| -> u64 {
@@ -1310,6 +1471,15 @@ fn related_html(g: &GameInfo, pages: &[(&str, String)]) -> String {
         }
         h
     };
+    let mut picked: Vec<usize> = vec![];
+    if series.is_some() {
+        picked.extend((0..pages.len()).filter(|&i| i != at && series_of(pages[i].0) == series));
+        picked.sort_by_key(|&i| (rank(i), pages[i].0));
+        picked.truncate(4);
+    } else if mine.len() > 3 && !["the", "final", "super", "star", "dead"].contains(&mine.as_str()) {
+        picked.extend((0..pages.len()).filter(|&i| i != at && key(pages[i].0) == mine).take(4));
+    }
+    // Then games of the same genre.
     let genre = genre_of(g.name).map(|x| x.0);
     let mut same: Vec<usize> = (0..pages.len()).filter(|&i| i != at && !picked.contains(&i) && genre.is_some() && genre_of(pages[i].0).map(|x| x.0) == genre).collect();
     same.sort_by_key(|&i| (rank(i), pages[i].0));
@@ -1328,7 +1498,10 @@ fn related_html(g: &GameInfo, pages: &[(&str, String)]) -> String {
         picked.push(i);
     }
     let links: String = picked.iter().map(|&i| format!(r#"<li><a href="../{}/">{}</a></li>"#, pages[i].1, esc(pages[i].0))).collect();
-    let hub = genre_of(g.name).map(|x| format!(r#"<a href="../{}/">All {} save editors</a> · "#, x.1, x.2)).unwrap_or_default();
+    let mut hub = genre_of(g.name).map(|x| format!(r#"<a href="../{}/">All {} save editors</a> · "#, x.1, x.2)).unwrap_or_default();
+    if let Some(i) = series.filter(|&i| has_series_page(i) && !skip.contains(&series_queue_name(i))) {
+        hub.insert_str(0, &format!(r#"<a href="../{}/">All {} save editors</a> · "#, series_slug(i), esc(crate::series::SERIES[i].name)));
+    }
     format!("<h2>More save editors</h2>\n<ul class=\"grid more\">{links}</ul>\n<p>{hub}<a href=\"../#games\">See all {} supported games</a></p>\n", crate::games::count_label())
 }
 
@@ -1398,6 +1571,9 @@ fn live_queue_names(skip: &[String], exists: &dyn Fn(&str) -> bool) -> Vec<Strin
             }
             if let Some(g) = guides::own_pages().find(|g| &guide_queue_name(g) == *name) {
                 return page(g.slug.trim_end_matches('/'));
+            }
+            if let Some(i) = (0..crate::series::SERIES.len()).find(|&i| &series_queue_name(i) == *name) {
+                return page(&series_slug(i));
             }
             lang::LANGS.iter().any(|l| {
                 (&lang::queue_name(l, None) == *name && page(l.dir))
@@ -1585,11 +1761,12 @@ fn build_site() {
     // Console games go under their console instead (by position in the console list).
     let mut console_cards: std::collections::BTreeMap<usize, (usize, String)> = Default::default();
     let mut unmatched = vec![];
-    let mut games: Vec<&GameInfo> = GAMES.iter().filter(|g| !skip.iter().any(|s| s == g.name)).collect();
+    let skipped = |g: &GameInfo| skip.iter().any(|s| s == g.name);
+    let mut games: Vec<&GameInfo> = GAMES.iter().collect();
     games.sort_by_key(|g| (!has_screen(g), g.name.to_lowercase()));
 
     // Every game that gets a page, for the "More save editors" lists.
-    let pages: Vec<(&str, String)> = games.iter().filter(|g| crate::games::consoles_of(g.name).is_empty()).map(|g| (g.name, format!("{}-save-editor", slug(&search_name(g.name))))).collect();
+    let pages: Vec<(&str, String)> = games.iter().filter(|g| !skipped(g) && crate::games::consoles_of(g.name).is_empty()).map(|g| (g.name, format!("{}-save-editor", slug(&search_name(g.name))))).collect();
     let mut pages = pages;
     let mut pokemon_listed = false;
     let mut genre_items: std::collections::HashMap<&str, Vec<(String, String)>> = Default::default();
@@ -1599,12 +1776,9 @@ fn build_site() {
         // Console and emulated games have no page of their own: they only appear in their console's section.
         let consoles = crate::games::consoles_of(g.name);
         if !consoles.is_empty() {
-            let (lvl, _) = level(g);
-            let blurb = description(g, &rows).as_deref().map(card_blurb).unwrap_or_default();
-            let blurb_html = if blurb.is_empty() { String::new() } else { format!("<small>{}</small>", esc(&blurb)) };
-            let tag_class = if has_screen(g) { "tag screen" } else { "tag" };
-            let item = format!(r#"<li data-k="{}"><div><span>{}</span>{blurb_html}<span class="{tag_class}">{lvl}</span></div></li>"#, search_keys(g.name), esc(g.name));
+            let what = description(g, &rows);
             for c in consoles {
+                let item = list_card(g, what.as_deref(), Some(c), None);
                 let at = crate::games::CONSOLES.iter().position(|(n, _)| *n == c).unwrap_or(usize::MAX);
                 let (count, cards) = console_cards.entry(at).or_default();
                 *count += 1;
@@ -1618,6 +1792,14 @@ fn build_site() {
         let what = description(g, &rows);
         if what.is_none() && g.support == "Game screen" {
             unmatched.push(g.name);
+        }
+        // A game whose page isn't out yet is in the list all the same, without a link.
+        if skipped(g) {
+            let first = first_letter(g.name);
+            let (count, cards) = letters.entry((first.is_some(), first.unwrap_or('#'))).or_default();
+            *count += 1;
+            cards.push_str(&list_card(g, what.as_deref(), None, None));
+            continue;
         }
         // For search results: the description without its tab label, short enough for a snippet.
         let clean_what = what.as_deref().map(|w| {
@@ -1703,7 +1885,7 @@ fn build_site() {
             guide = guides::guide_for(g.name).map(guide_block).unwrap_or_default(),
             faq = faq_html(g),
             shot = shot_html(&s, g.name, what.as_deref()),
-            related = related_html(g, &pages),
+            related = related_html(g, &pages, &skip),
             h = esc(&search),
             n = esc(g.name),
             what = what.as_deref().map(what_html).unwrap_or_else(|| format!("<p>{}</p>", esc(lvl_note))),
@@ -1716,11 +1898,8 @@ fn build_site() {
         let schema_json = website_schema(&schema(&format!("Universal Save Editor ({search} save editor)"), &desc, &format!("{SITE}/{path}")), Some((&format!("{search} Save Editor"), &format!("{SITE}/{path}"))));
         std::fs::write(dir.join("index.html"), page_in(&Chrome::english(&path), &title, &desc, &path, &body, &schema_json, &lang::alternates(&skip, Some(g)))).unwrap();
         urls.push(format!("{SITE}/{path}"));
-        let blurb = what.as_deref().map(card_blurb).unwrap_or_default();
-        let tag_class = if has_screen(g) { "tag screen" } else { "tag" };
-        let blurb_html = if blurb.is_empty() { String::new() } else { format!("<small>{}</small>", esc(&blurb)) };
-        let first = g.name.chars().next().and_then(|c| c.to_uppercase().next()).filter(|c| c.is_alphabetic());
-        let item = format!(r#"<li data-k="{}"><a href="{s}/"><span>{}</span>{blurb_html}<span class="{tag_class}">{lvl}</span></a></li>"#, search_keys(g.name), esc(g.name));
+        let first = first_letter(g.name);
+        let item = list_card(g, what.as_deref(), None, Some(&s));
         if let Some(gen) = genre_of(g.name) {
             genre_items.entry(gen.0).or_default().push((g.name.to_lowercase(), item.replace(r#"<a href=""#, r#"<a href="../"#)));
         }
@@ -1780,16 +1959,20 @@ fn build_site() {
 {questions_html}<p>{more_q}</p>
 {newest}{engine_guides}<h2>Browse by genre</h2>
 <ul class="grid genres">{genre_links}</ul>
-<h2 id="games">Games</h2>
+{series_links}<h2 id="games">Games</h2>
 <p>{full} games open on a screen made for them; the rest can be edited value by value. Type to find yours, or open the full list:</p>
-<input id="q" type="search" placeholder="Find a game" aria-label="Find a game">
+<div class="find"><input id="q" type="search" placeholder="Find a game" aria-label="Find a game"><select id="only" aria-label="Genre or console">{only}</select></div>
+<p id="note" role="status"></p>
+<ul class="grid" id="found"></ul>
 <details id="all"><summary>Show all {n} supported games</summary>
 <div id="list">{cards}</div>
 </details>
 <p class="empty" id="none">No game matches. The editor can still open saves of games that aren't listed: try it, or <a href="{REPO}/issues">ask for the game</a>.</p>
-<script>var all=document.getElementById('all');if(location.hash==='#games')all.open=true;window.addEventListener('hashchange',function(){{if(location.hash==='#games')all.open=true}});function fold(s){{s=s.toLowerCase();return s.normalize?s.normalize('NFD').replace(/[̀-ͯ]/g,''):s}}document.getElementById('q').addEventListener('input',function(){{var q=fold(this.value).trim(),n=0,words=q.split(/\s+/),short=q.replace(/[^a-z0-9]/g,'');if(q)all.open=true;document.querySelectorAll('#list details.letter').forEach(function(d){{var h=0;d.querySelectorAll('li').forEach(function(li){{var name=fold(li.querySelector('span').textContent),keys=fold(li.getAttribute('data-k')||'').split(' ');var hit=words.every(function(w){{return name.indexOf(w)>=0}})||(short.length>=2&&keys.some(function(k){{return k.indexOf(short)>=0}}));li.style.display=hit?'':'none';if(hit){{h++;n++}}}});d.style.display=h?'':'none';d.open=!!q&&h>0}});document.getElementById('none').style.display=n?'none':'block';var ch=document.getElementById('consoles');if(ch){{var v=false;for(var e=ch.nextElementSibling;e;e=e.nextElementSibling)if(e.style.display!=='none')v=true;ch.style.display=v?'':'none'}}}});document.getElementById('q').addEventListener('keydown',function(e){{if(e.key!=='Enter'||!this.value.trim())return;var a=[].find.call(document.querySelectorAll('#list li'),function(li){{return li.style.display!=='none'}});if(a){{e.preventDefault();a.querySelector('a').focus()}}}})</script>
+<script>{search_js}</script>
 "#,
         n = crate::games::count_label(),
+        only = only_options(&console_cards.keys().copied().collect::<Vec<_>>()),
+        search_js = search_js(),
         lead = format!("{HOME_LEAD} {FREE_LINE}"),
         online = BROWSER_TEXT.replace("{0}", WEB_APP),
         how4 = HOW_SAVE,
@@ -1800,6 +1983,7 @@ fn build_site() {
         newest = newest_html(&newest_games(&skip, 10)),
         engine_guides = engine_guides_html(&skip),
         hero_shots = hero_shots_html(),
+        series_links = series_links_html(&skip),
         genre_links = GENRES.iter().filter(|g| genre_items.contains_key(g.0)).map(|g| format!(r#"<li><a href="{}/"><span>{}</span><small>{} games</small></a></li>"#, g.1, g.2, genre_items[g.0].len())).collect::<String>(),
     );
     std::fs::write(out.join("index.html"), page_in(&Chrome::english(""), &format!("Free Save Editor for {many}+ Games, Online or Offline | Universal Save Editor"), &desc, "", &body, &home_schema(&desc), &lang::alternates(&skip, None))).unwrap();
@@ -1847,6 +2031,17 @@ fn build_site() {
         std::fs::create_dir_all(&dir).unwrap();
         let url = format!("{SITE}/{path}");
         let crumb = format!("{name} save editors");
+        std::fs::write(dir.join("index.html"), page(&title, &desc, &path, &body, &website_schema(&schema(&format!("Universal Save Editor ({crumb})"), &desc, &url), Some((&crumb, &url))))).unwrap();
+        urls.push(url);
+    }
+
+    for i in series_pages(&skip) {
+        let (title, desc, body) = series_page(i, &skip, &rows);
+        let path = format!("{}/", series_slug(i));
+        let url = format!("{SITE}/{path}");
+        let crumb = format!("{} save editors", crate::series::SERIES[i].name);
+        let dir = out.join(series_slug(i));
+        std::fs::create_dir_all(&dir).unwrap();
         std::fs::write(dir.join("index.html"), page(&title, &desc, &path, &body, &website_schema(&schema(&format!("Universal Save Editor ({crumb})"), &desc, &url), Some((&crumb, &url))))).unwrap();
         urls.push(url);
     }
@@ -2069,8 +2264,9 @@ fn whats_new_has_each_version() {
 
 #[test]
 fn home_search_keys_are_the_apps_short_names() {
-    assert_eq!(search_keys("Grand Theft Auto V"), "gtav gta5");
-    assert_eq!(search_keys("Baldur's Gate 3"), "bg3");
+    assert_eq!(search_keys("Grand Theft Auto V"), "gta5 gtav|侠盗猎车手,гта|gta");
+    let known = search_keys("Baldur's Gate 3");
+    assert!(known.starts_with("bg3|") && known.ends_with("|1"), "{known}");
     for (shot, game, page) in HERO_SHOTS {
         assert!(shot_heights().contains_key(*shot), "no picture for {shot}");
         assert!(GAMES.iter().any(|g| format!("{}-save-editor", slug(&search_name(g.name))) == *page && g.name.starts_with(game)), "no page {page} for {game}");
@@ -2361,12 +2557,12 @@ fn every_published_game_count_matches_the_catalog() {
 fn related_lists_are_stable() {
     let pages: Vec<(&str, String)> = GAMES.iter().take(60).map(|g| (g.name, format!("{}-save-editor", slug(&search_name(g.name))))).collect();
     let g = GAMES.iter().take(60).nth(30).unwrap();
-    let first = related_html(g, &pages);
-    assert_eq!(first, related_html(g, &pages), "same catalog, different list");
+    let first = related_html(g, &pages, &[]);
+    assert_eq!(first, related_html(g, &pages, &[]), "same catalog, different list");
     // Shifting every position (a new game sorted first) must not change the picks, except by the new game itself.
     let mut shifted = pages.clone();
     shifted.insert(0, ("Zzz Unrelated Test Game", "zzz-save-editor".to_string()));
-    let after = related_html(g, &shifted);
+    let after = related_html(g, &shifted, &[]);
     let names = |s: &str| s.split("<li><a href").skip(1).map(|x| x.split("</li>").next().unwrap_or(x).to_string()).collect::<std::collections::HashSet<_>>();
     let overlap = names(&first).intersection(&names(&after)).count();
     assert!(overlap >= 5, "adding one game reshuffled the list ({overlap}/6 kept)");
@@ -2399,4 +2595,70 @@ mod needs_app_tests {
             assert!(crate::games::GAMES.iter().any(|g| g.name == *n), "{n} is not in the games list");
         }
     }
+}
+
+#[test]
+fn series_pages_are_gated_and_list_every_game_of_the_series() {
+    let rows = readme_rows();
+    let all = series_pages(&[]);
+    assert_eq!(all.len(), SERIES_PAGES.len(), "a name in SERIES_PAGES is not a series");
+    for &i in &all {
+        assert!(series_games(i).count() >= 4, "{} has too few games for a page", crate::series::SERIES[i].name);
+    }
+    let mut dirs: Vec<String> = GAMES.iter().map(|g| format!("{}-save-editor", slug(&search_name(g.name)))).chain(GENRES.iter().map(|g| g.1.to_string())).collect();
+    let mut texts = std::collections::HashSet::new();
+    for &i in &all {
+        let name = series_queue_name(i);
+        assert!(!GAMES.iter().any(|g| g.name == name), "{name} is also a game");
+        assert!(!series_pages(&[name.clone()]).contains(&i));
+        assert_eq!(live_queue_names(&[name.clone()], &|p| p == format!("{}/index.html", series_slug(i))), [name.clone()]);
+        assert!(live_queue_names(&[name], &|_| false).is_empty());
+        assert!(!dirs.contains(&series_slug(i)), "{}", series_slug(i));
+        dirs.push(series_slug(i));
+        let (title, desc, body) = series_page(i, &[], &rows);
+        assert!(title.chars().count() <= 60 && desc.chars().count() <= 160, "{title} / {desc}");
+        assert!(texts.insert(title));
+        assert!(tags_balanced(&body), "{body}");
+        assert!(series_games(i).all(|g| body.contains(&format!("<strong>{}</strong>", esc(g.name)))));
+    }
+    // A game whose page is still in the queue is listed without a link.
+    let re = all.iter().copied().find(|&i| crate::series::SERIES[i].name == "Resident Evil").unwrap();
+    let village = "Resident Evil Village";
+    assert!(series_page(re, &[], &rows).2.contains("../resident-evil-village-save-editor/"));
+    assert!(!series_page(re, &[village.to_string()], &rows).2.contains("../resident-evil-village-save-editor/"));
+    assert!(series_links_html(&(0..crate::series::SERIES.len()).map(series_queue_name).collect::<Vec<_>>()).is_empty());
+}
+
+/// Every published page can be reached by following links from the home page.
+#[test]
+fn every_page_is_linked_from_another_page() {
+    let docs = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("docs");
+    let read = |dir: &str| std::fs::read_to_string(docs.join(dir).join("index.html")).ok();
+    let mut seen = std::collections::BTreeSet::from([String::new()]);
+    let mut open = vec![String::new()];
+    while let Some(dir) = open.pop() {
+        let Some(html) = read(&dir) else { continue };
+        for link in html.split("<a ").skip(1).filter_map(|a| a.split('>').next()?.split_once("href=")?.1.trim_matches('"').split(['"', '#', '?', ' ']).next()) {
+            let mut at: Vec<&str> = if link.starts_with(['/', 'h']) { vec![] } else { dir.split('/').filter(|p| !p.is_empty()).collect() };
+            let link = link.strip_prefix(SITE).unwrap_or(link);
+            if link.contains(':') {
+                continue;
+            }
+            for p in link.split('/').filter(|p| !p.is_empty() && *p != "." && *p != "index.html") {
+                if p == ".." {
+                    at.pop();
+                } else {
+                    at.push(p);
+                }
+            }
+            let to = at.join("/");
+            if !seen.contains(&to) && docs.join(&to).join("index.html").exists() {
+                seen.insert(to.clone());
+                open.push(to);
+            }
+        }
+    }
+    let map = std::fs::read_to_string(docs.join("sitemap.xml")).unwrap();
+    let alone: Vec<&str> = map.split("<loc>").skip(1).filter_map(|l| l.split("</loc>").next()).map(|u| u.trim_start_matches(SITE).trim_matches('/')).filter(|d| !seen.contains(*d)).collect();
+    assert!(alone.is_empty(), "no page links to {alone:?}");
 }

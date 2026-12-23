@@ -1,0 +1,62 @@
+name = "Pharaoh"
+tab = "City"
+accent = [196, 150, 60]
+kind = "Pharaoh save"
+markers = ["/City/Treasury", "/City/Wages paid by the kingdom"]
+subtitle = '''A .sav file from the Save folder of Pharaoh or Pharaoh + Cleopatra. The treasury, your family's savings, taxes, wages, ratings, how the gods feel, and the goods in granaries and storage yards. Close the game first.'''
+tiles = [
+    ["Treasury", "/City/Treasury"],
+    ["Population", "/City/Population"],
+    ["Year", "/City/Year"],
+]
+
+[[sections]]
+title = "City"
+rows = [
+    ["Treasury", "/City/Treasury"],
+    ["Personal savings", "/City/Personal savings"],
+    ["Tax rate", "/City/Tax rate"],
+    ["Wages", "/City/Wages"],
+    ["Wages paid by the kingdom", "/City/Wages paid by the kingdom"],
+    ["City sentiment", "/City/City sentiment"],
+    ["City health", "/City/City health"],
+    ["Population", "/City/Population"],
+    ["Year", "/City/Year"],
+]
+
+[[sections]]
+title = "Ratings"
+rows = [
+    ["Prosperity", "/Ratings/Prosperity"],
+    ["Kingdom", "/Ratings/Kingdom"],
+    ["Culture", "/Ratings/Culture"],
+    ["Monument", "/Ratings/Monument"],
+]
+
+[[lists]]
+title = "Mood of the gods"
+path = "/Gods"
+shape = "map"
+names = []
+
+[[tables]]
+title = "Granaries"
+path = "/Granaries"
+cols = [
+    ["Grain", "/Grain"],
+    ["Meat", "/Meat"],
+    ["Lettuce", "/Lettuce"],
+    ["Chickpeas", "/Chickpeas"],
+    ["Pomegranates", "/Pomegranates"],
+    ["Figs", "/Figs"],
+    ["Fish", "/Fish"],
+    ["Game meat", "/Game meat"],
+]
+
+[[tables]]
+title = "Storage yards"
+path = "/Storage yards"
+cols = [
+    ["Goods", "/Goods"],
+    ["Amount", "/Amount"],
+]

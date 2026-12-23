@@ -36780,9 +36780,6 @@ none found
 {0} {1} not changed, the save can't hold that: {2}
 = {0} {1} sin cambiar, la partida no admite ese valor: {2}
 
-Words in any order work ("witcher 3" or "3 witcher"), and so do short names made from the initials of the name with its numbers, such as bg3, gta5 or ff7.
-= Funcionan las palabras en cualquier orden ("witcher 3" o "3 witcher") y también los nombres cortos formados por las iniciales del nombre con sus números, como bg3, gta5 o ff7.
-
 Show all {0}
 = Mostrar los {0}
 
@@ -41631,9 +41628,6 @@ Click a save to open it. Nothing is written until you save, and the file on disk
 
 The badge beside each game says how far editing goes: Screen (a screen of its own), Values (every value by name) or Hex (find a number you know, then change it).
 = La etiqueta junto a cada juego indica hasta dónde llega la edición: Pantalla (una pantalla propia), Valores (cada valor por nombre) o Hex (busca un número que conozcas y cámbialo).
-
-Type part of a name, or short names such as bg3 or ff7; the letters holding a match open by themselves.
-= Escribe parte de un nombre, o nombres cortos como bg3 o ff7; las letras con coincidencias se abren solas.
 
 Look through all the usual places on this computer again, for games added since.
 = Volver a buscar en todos los sitios habituales de este ordenador, por si hay juegos nuevos.
@@ -56894,6 +56888,61 @@ Watering Can
 5x mana regeneration
 = Regeneración de maná x5
 
+# More classic PC games
+
++2 Axe
+= Hacha +2
+
++2 Bow
+= Arco +2
+
++2 Chain
+= Malla +2
+
++2 Plate
+= Placas +2
+
++2 Sword
+= Espada +2
+
++4 Axe
+= Hacha +4
+
++4 Bow
+= Arco +4
+
++4 Sword
+= Espada +4
+
+2-H Sword
+= Espada a dos manos
+
+A .HDR file from the game's SaveGames folder (the .MM9 file of the same name holds the map). Gold, experience, attributes, skills, spells and items of your four characters. Close the game first.
+= Un archivo .HDR de la carpeta SaveGames del juego (el archivo .MM9 del mismo nombre guarda el mapa). Oro, experiencia, atributos, habilidades, hechizos y objetos de tus cuatro personajes. Cierra primero el juego.
+
+A DKSAVE0.SAV to DKSAVE99.SAV file from the game's SAVES folder. Money, bank notes, reputation, attributes and skills of your party. Close the game first.
+= Un archivo de DKSAVE0.SAV a DKSAVE99.SAV de la carpeta SAVES del juego. Dinero, billetes, reputación, atributos y habilidades de tu grupo. Cierra primero el juego.
+
+A PLAYER1.U1 to PLAYER4.U1 file from the game's folder. Hit points, coin, food, attributes, gems, weapons, armor and spells. Close the game first.
+= Un archivo de PLAYER1.U1 a PLAYER4.U1 de la carpeta del juego. Puntos de vida, monedas, comida, atributos, gemas, armas, armadura y hechizos. Cierra primero el juego.
+
+A SAVE.001 file from the SAVES folder of the game. Gold, rations, attributes, skills, spells and backpacks of everyone who can join you. Close the game first.
+= Un archivo como SAVE.001 de la carpeta SAVES del juego. Oro, raciones, atributos, habilidades, hechizos y mochilas de todos los que pueden unirse a ti. Cierra primero el juego.
+
+A SAVEGAM0 to SAVEGAM9 file (.WL6, or .SOD from Spear of Destiny) from the game's folder. Lives, health, ammo, keys, weapon and score. Close the game first.
+= Un archivo de SAVEGAM0 a SAVEGAM9 (.WL6, o .SOD de Spear of Destiny) de la carpeta del juego. Vidas, salud, munición, llaves, arma y puntuación. Cierra primero el juego.
+
+A Savegame file, QuickSave or Sherwood from Savegame\\Profile_001 in the game's folder (not the ones ending in _t, those are pictures). Money for the ransom, clovers, and the health, skills and supplies of every man. Close the game first.
+= Un archivo Savegame, QuickSave o Sherwood de Savegame\\Profile_001 en la carpeta del juego (no los que terminan en _t, que son imágenes). Dinero para el rescate, tréboles, y la salud, las habilidades y los suministros de cada hombre. Cierra primero el juego.
+
+A U8SAVE.000 file from the SAVEGAME folder of the game. Hit points, mana, strength, dexterity and intelligence of the Avatar. Close the game first.
+= Un archivo como U8SAVE.000 de la carpeta SAVEGAME del juego. Puntos de vida, maná, fuerza, destreza e inteligencia del Avatar. Cierra primero el juego.
+
+Added value
+= Valor añadido
+
+# SiN
+
 Playable shells
 = Cascarones
 
@@ -58474,6 +58523,348 @@ None trained.
 Apples
 = Manzanas
 
+Artifice
+= Artificio
+
+Avatar
+= Avatar
+
+Backpack charges
+= Cargas de la mochila
+
+Bank notes
+= Billetes
+
+Bell of Courage
+= Campana del Valor
+
+Best weapon
+= Mejor arma
+
+Blue gem
+= Gema azul
+
+Book of Truth
+= Libro de la Verdad
+
+Candle of Love
+= Vela del Amor
+
+Coin
+= Monedas
+
+Critical hit
+= Golpe crítico
+
+Design 1
+= Diseño 1
+
+Design 2
+= Diseño 2
+
+Design 3
+= Diseño 3
+
+Design 4
+= Diseño 4
+
+Design 5
+= Diseño 5
+
+Design 6
+= Diseño 6
+
+Divine Favor
+= Favor divino
+
+EOBDATA.SAV from the game's folder. Hit points, food, level, experience and attributes of your party. Close the game first.
+= EOBDATA.SAV de la carpeta del juego. Puntos de vida, comida, nivel, experiencia y atributos de tu grupo. Cierra primero el juego.
+
+Edged Weapon
+= Arma de filo
+
+Emperor
+= Emperador
+
+Enemies spared
+= Enemigos perdonados
+
+Equipped charges
+= Cargas del equipo
+
+Exotic
+= Exótica
+
+Factories
+= Fábricas
+
+Flail Weapon
+= Mangual
+
+Full name
+= Nombre completo
+
+Galaxy
+= Galaxia
+
+Game screen: gold, food, virtues, runes, stones, quest items, reagents, spells, weapons, armor and your companions, from the PC version and ScummVM
+= Pantalla del juego: oro, comida, virtudes, runas, piedras, objetos de misión, reactivos, hechizos, armas, armadura y tus compañeros, de la versión de PC y de ScummVM
+
+Game screen: gold, health, mana, the quality and material of weapons and armor, ammunition and spell levels
+= Pantalla del juego: oro, salud, maná, la calidad y el material de armas y armaduras, munición y niveles de hechizos
+
+Game screen: gold, levels, experience, attributes, all 23 skills and 48 spells, and every item in the backpacks by name
+= Pantalla del juego: oro, niveles, experiencia, atributos, las 23 habilidades y los 48 hechizos, y cada objeto de las mochilas por su nombre
+
+Game screen: gold, rations, experience, attributes, skills, spells and backpack items of every companion
+= Pantalla del juego: oro, raciones, experiencia, atributos, habilidades, hechizos y objetos de la mochila de cada compañero
+
+Game screen: hit points, coin, experience, food, attributes, gems, weapons, armor and spells
+= Pantalla del juego: puntos de vida, monedas, experiencia, comida, atributos, gemas, armas, armadura y hechizos
+
+Game screen: hit points, experience, attributes, gold, food, gems, keys, powders, weapons and armor of every character
+= Pantalla del juego: puntos de vida, experiencia, atributos, oro, comida, gemas, llaves, polvos, armas y armadura de cada personaje
+
+Game screen: hit points, food, level, experience, attributes and alignment of every character
+= Pantalla del juego: puntos de vida, comida, nivel, experiencia, atributos y alineamiento de cada personaje
+
+Game screen: hit points, gold, experience, food, attributes, torches, keys, tools, weapons, armor, spells and items
+= Pantalla del juego: puntos de vida, oro, experiencia, comida, atributos, antorchas, llaves, herramientas, armas, armadura, hechizos y objetos
+
+Game screen: hit points, mana, strength, dexterity and intelligence
+= Pantalla del juego: puntos de vida, maná, fuerza, destreza e inteligencia
+
+Game screen: level, experience, attributes, gold, gems, food and every item of your characters by name
+= Pantalla del juego: nivel, experiencia, atributos, oro, gemas, comida y cada objeto de tus personajes por su nombre
+
+Game screen: lives, health, ammo, keys, weapon, score and difficulty, in Spear of Destiny too
+= Pantalla del juego: vidas, salud, munición, llaves, arma, puntuación y dificultad, también en Spear of Destiny
+
+Game screen: money, bank notes, reputation, the philosopher's stone, and the attributes and 19 skills of your party
+= Pantalla del juego: dinero, billetes, reputación, la piedra filosofal, y los atributos y 19 habilidades de tu grupo
+
+Game screen: money, clovers, score, and the health, combat and archery skill and supplies of every merry man
+= Pantalla del juego: dinero, tréboles, puntuación, y la salud, la habilidad de combate y de tiro con arco y los suministros de cada hombre
+
+Game screen: treasury, race, difficulty, the people, factories and missile bases of your colonies, ships in orbit and the money of your rivals
+= Pantalla del juego: tesoro, raza, dificultad, la población, las fábricas y las bases de misiles de tus colonias, las naves en órbita y el dinero de tus rivales
+
+Gold key
+= Llave dorada
+
+Green gem
+= Gema verde
+
+Healing herbs
+= Hierbas curativas
+
+Highest attributes
+= Atributos máximos
+
+Honesty
+= Honestidad
+
+Humility
+= Humildad
+
+Impact Weapon
+= Arma contundente
+
+Key of Courage
+= Llave del Valor
+
+Key of Love
+= Llave del Amor
+
+Key of Truth
+= Llave de la Verdad
+
+Learned skills
+= Habilidades aprendidas
+
+Life points
+= Puntos de vida
+
+Magic resistance
+= Resistencia mágica
+
+Magic talent
+= Talento mágico
+
+Max spell points
+= Puntos de hechizo máx.
+
+Men so far
+= Hombres hasta ahora
+
+Merry men
+= Hombres alegres
+
+Missile Weapon
+= Arma de tiro
+
+Missile bases
+= Bases de misiles
+
+More weapons
+= Más armas
+
+Most people
+= Población máxima
+
+Nets
+= Redes
+
+PARTY.SAV from the game's folder, or a slot of ScummVM (ultima4.000 and up). Gold, food, virtues, runes, stones, quest items, reagents, spells and your companions. A virtue at 0 means you have become an Avatar in it. Close the game first.
+= PARTY.SAV de la carpeta del juego, o una ranura de ScummVM (ultima4.000 y siguientes). Oro, comida, virtudes, runas, piedras, objetos de misión, reactivos, hechizos y tus compañeros. Una virtud en 0 significa que ya eres un Avatar en ella. Cierra primero el juego.
+
+PARTY.SAV, ultima4.000 and up
+= PARTY.SAV, ultima4.000 y siguientes
+
+Pfennigs
+= Peniques
+
+Philosopher's stone
+= Piedra filosofal
+
+Plate
+= Placas
+
+Player.plr from a folder inside the game's Save folder. Gold, health, mana, what your weapons and armor are made of, ammunition and spell levels. Close the game first.
+= Player.plr de una carpeta dentro de la carpeta Save del juego. Oro, salud, maná, el material de tus armas y armaduras, munición y niveles de hechizos. Cierra primero el juego.
+
+Powders
+= Polvos
+
+Pure potions used
+= Pociones puras usadas
+
+Purses
+= Bolsas de monedas
+
+ROSTER.ULT or PARTY.ULT from the game's folder. While a party is on its journey its characters are in PARTY.ULT. Gold, food, attributes, weapons and armor. Close the game first.
+= ROSTER.ULT o PARTY.ULT de la carpeta del juego. Mientras un grupo está de viaje, sus personajes están en PARTY.ULT. Oro, comida, atributos, armas y armadura. Cierra primero el juego.
+
+Ranged combat
+= Combate a distancia
+
+Rations
+= Raciones
+
+Read/Write
+= Leer/escribir
+
+Red gem
+= Gema roja
+
+Religion
+= Religión
+
+Rivals
+= Rivales
+
+Runes and stones
+= Runas y piedras
+
+SAVE1.GAM to SAVE7.GAM from the game's folder (version 1.3). Number 7 is the game you left last. Treasury, colonies, ships in orbit and the money of your rivals. Close the game first.
+= SAVE1.GAM a SAVE7.GAM de la carpeta del juego (versión 1.3). El número 7 es la última partida que dejaste. Tesoro, colonias, naves en órbita y el dinero de tus rivales. Cierra primero el juego.
+
+Sacrifice
+= Sacrificio
+
+Second class experience
+= Experiencia de la segunda clase
+
+Second class level
+= Nivel de la segunda clase
+
+Sextants
+= Sextantes
+
+Ship designs
+= Diseños de naves
+
+Ships in orbit
+= Naves en órbita
+
+Silver Horn
+= Cuerno de plata
+
+Silver key
+= Llave plateada
+
+Skull of Mondain
+= Calavera de Mondain
+
+Sling
+= Honda
+
+Speak Common
+= Hablar común
+
+Speak Latin
+= Hablar latín
+
+Spell level
+= Nivel de hechizos
+
+Spirituality
+= Espiritualidad
+
+Strength (%)
+= Fuerza (%)
+
+The PLAYER file from the game's folder. Hit points, gold, food, attributes, supplies, weapons, armor, spells and items. Close the game first.
+= El archivo PLAYER de la carpeta del juego. Puntos de vida, oro, comida, atributos, suministros, armas, armadura, hechizos y objetos. Cierra primero el juego.
+
+The ROSTER.DAT file from the game's folder. Level, attributes, gold, gems, food and items of every character who waits at an inn. Close the game first.
+= El archivo ROSTER.DAT de la carpeta del juego. Nivel, atributos, oro, gemas, comida y objetos de cada personaje que espera en una posada. Cierra primero el juego.
+
+The ROSTER.DTA file from the game's folder. Level, attributes, gold, gems, food and items of every character who waits at an inn. Close the game first.
+= El archivo ROSTER.DTA de la carpeta del juego. Nivel, atributos, oro, gemas, comida y objetos de cada personaje que espera en una posada. Cierra primero el juego.
+
+Third class experience
+= Experiencia de la tercera clase
+
+Third class level
+= Nivel de la tercera clase
+
+Thrown Weapon
+= Arma arrojadiza
+
+Torches
+= Antorchas
+
+Valor
+= Valor
+
+Virtues
+= Virtudes
+
+Wasp nests
+= Avisperos
+
+Waste
+= Residuos
+
+Wheel of H.M.S. Cape
+= Timón del H.M.S. Cape
+
+White gem
+= Gema blanca
+
+Woodwise
+= Saber del bosque
+
+A SAVEENGN.00 to SAVEENGN.09 file from the game's ARENA folder. Gold, experience, health, attributes, potions, charges of magic items, and the condition of weapons and armor. Close the game first.
+= Un archivo de SAVEENGN.00 a SAVEENGN.09 de la carpeta ARENA del juego. Oro, experiencia, salud, atributos, pociones, cargas de objetos mágicos y el estado de armas y armaduras. Cierra primero el juego.
+
+Game screen: gold, experience, health, spell points, attributes, potions, charges of magic items, and the condition of weapons and armor
+= Pantalla del juego: oro, experiencia, salud, puntos de hechizo, atributos, pociones, cargas de objetos mágicos y el estado de armas y armaduras
+
+Weapons and armor
+= Armas y armaduras
+
 Oranges
 = Naranjas
 
@@ -58560,6 +58951,105 @@ Wooden boards
 
 Twine cord
 = Cordel
+
+Game screen: money, reputation points, the truck's odometer and fuel, garages and visited cities
+= Pantalla del juego: dinero, puntos de reputación, kilómetros y combustible del camión, garajes y ciudades visitadas
+
+Maximum life
+= Vida máxima
+
+Spell levels
+= Niveles de hechizos
+
+Hero skills
+= Habilidades de los héroes
+
+Castle garrisons
+= Guarniciones de los castillos
+
+Creatures for hire
+= Criaturas para reclutar
+
+Personal savings
+= Ahorros personales
+
+Wages paid by the kingdom
+= Salarios del reino
+
+City sentiment
+= Ánimo de la ciudad
+
+Monument
+= Monumento
+
+Granaries
+= Graneros
+
+Lettuce
+= Lechuga
+
+Chickpeas
+= Garbanzos
+
+Pomegranates
+= Granadas
+
+Figs
+= Higos
+
+Game meat
+= Carne de caza
+
+Storage yards
+= Almacenes
+
+Maximum spell points
+= Puntos de magia máximos
+
+Gold value
+= Valor en oro
+
+%APPDATA%\\diasurgical\\devilution (DevilutionX) or the install folder
+= %APPDATA%\diasurgical\devilution (DevilutionX) o la carpeta de instalación
+
+A single_0.sv to single_9.sv file, from the original game or from DevilutionX (%APPDATA%\\diasurgical\\devilution). Gold, experience, attributes, spell levels, and the durability and charges of items. Close the game first.
+= Un archivo de single_0.sv a single_9.sv, del juego original o de DevilutionX (%APPDATA%\diasurgical\devilution). Oro, experiencia, atributos, niveles de hechizos y la durabilidad y las cargas de los objetos. Cierra antes el juego.
+
+Game screen: gold, experience, attributes, life and mana, spell levels, and the durability and charges of items. Works with DevilutionX saves too
+= Pantalla del juego: oro, experiencia, atributos, vida y maná, niveles de hechizos y la durabilidad y las cargas de los objetos. También funciona con partidas de DevilutionX
+
+A .sav, .savc, .savh or .savm file made by fheroes2, in %APPDATA%\\fheroes2\\files\\save. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
+= Un archivo .sav, .savc, .savh o .savm creado por fheroes2, en %APPDATA%\fheroes2\files\save. Los recursos de cada jugador, los héroes con sus habilidades, ejércitos y artefactos, y las tropas de los castillos. Cierra antes el juego.
+
+Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves made with fheroes2
+= Pantalla del juego: el oro y los recursos de cada jugador, y la experiencia, los atributos, los puntos de magia, las habilidades, el ejército y los artefactos de cada héroe, además de las guarniciones de los castillos y las criaturas para reclutar. Para partidas de fheroes2
+
+A .sav file from the Save folder of Pharaoh or Pharaoh + Cleopatra. The treasury, your family's savings, taxes, wages, ratings, how the gods feel, and the goods in granaries and storage yards. Close the game first.
+= Un archivo .sav de la carpeta Save de Pharaoh o Pharaoh + Cleopatra. El tesoro, los ahorros de tu familia, impuestos, salarios, valoraciones, el ánimo de los dioses y las mercancías de graneros y almacenes. Cierra antes el juego.
+
+Game screen: the treasury, personal savings, tax rate, wages, prosperity and kingdom ratings, the mood of the gods, and the food and goods in every granary and storage yard. Cleopatra included
+= Pantalla del juego: el tesoro, los ahorros personales, el tipo impositivo, los salarios, las valoraciones de prosperidad y del reino, el ánimo de los dioses, y los alimentos y las mercancías de cada granero y almacén. Incluye Cleopatra
+
+SAVETREE.DAT from a SAVE0 to SAVE5 folder of the original DOS game. Gold, level, health, attributes, skills, reputation, the bank in each region, and the condition of items. Close the game first.
+= SAVETREE.DAT de una carpeta SAVE0 a SAVE5 del juego original de DOS. Oro, nivel, salud, atributos, habilidades, reputación, el banco de cada región y el estado de los objetos. Cierra antes el juego.
+
+Game screen: gold, level, health, spell points, attributes, all 35 skills, reputation, the bank account and loan in every region, letters of credit, arrows, and the condition of items. For the original game
+= Pantalla del juego: oro, nivel, salud, puntos de magia, atributos, las 35 habilidades, reputación, la cuenta bancaria y el préstamo de cada región, cartas de crédito, flechas y el estado de los objetos. Para el juego original
+
+Urchins
+= Erizos de mar
+
+Onions
+= Cebollas
+
+Storehouses
+= Almacenes
+
+A .sav file from the Save folder of Zeus or Poseidon. The treasury, and the food and goods in granaries, storehouses, piers and trading posts. In a colony, the city you are playing is shown. Close the game first.
+= Un archivo .sav de la carpeta Save de Zeus o Poseidon. El tesoro, y los alimentos y las mercancías de graneros, almacenes, muelles y puestos comerciales. En una colonia se muestra la ciudad que estás jugando. Cierra antes el juego.
+
+Game screen: the treasury, and the food and goods in every granary, storehouse, pier and trading post. Poseidon included
+= Pantalla del juego: el tesoro, y los alimentos y las mercancías de cada granero, almacén, muelle y puesto comercial. Incluye Poseidon
 
 In the stash
 = En el alijo
@@ -58659,6 +59149,209 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Pantalla del juego: cristales, Rot, mejoras de salud, habilidades y sombreros
+
+.sav, .savc (campaign), .savh (hot seat), .savm
+= .sav, .savc (campaña), .savh (turnos en el mismo equipo), .savm
+
+A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
+= Un archivo .sav de la carpeta Save de Emperor: Rise of the Middle Kingdom. Elige cuánto dinero hay en el tesoro. Cierra antes el juego.
+
+Game screen: the city's treasury
+= Pantalla del juego: el tesoro de la ciudad
+
+Your units
+= Tus unidades
+
+Research done
+= Investigación acumulada
+
+Units in the world
+= Unidades en el mundo
+
+Cities in the world
+= Ciudades en el mundo
+
+A .SAV file from the Saves folder of Civilization III: Conquests or Play the World. Every civilization's gold and research, and the experience and damage of your units. Close the game first.
+= Un archivo .SAV de la carpeta Saves de Civilization III: Conquests o Play the World. El oro y la investigación de cada civilización, y la experiencia y el daño de tus unidades. Cierra antes el juego.
+
+Game screen: every civilization's gold and research, and the experience and damage of your units. For Conquests and Play the World
+= Pantalla del juego: el oro y la investigación de cada civilización, y la experiencia y el daño de tus unidades. Para Conquests y Play the World
+
+Your cities
+= Tus ciudades
+
+Food in store
+= Comida almacenada
+
+Shields in store
+= Escudos almacenados
+
+City improvements
+= Mejoras de la ciudad
+
+Granary
+= Granero
+
+Marketplace
+= Mercado
+
+Courthouse
+= Juzgado
+
+City Walls
+= Murallas
+
+Aqueduct
+= Acueducto
+
+Cathedral
+= Catedral
+
+University
+= Universidad
+
+Mass Transit
+= Transporte público
+
+Colosseum
+= Coliseo
+
+Manufacturing Plant
+= Planta industrial
+
+SDI Defense
+= Defensa SDI
+
+Recycling Center
+= Centro de reciclaje
+
+Power Plant
+= Central eléctrica
+
+Hydro Plant
+= Central hidroeléctrica
+
+Nuclear Plant
+= Central nuclear
+
+Stock Exchange
+= Bolsa de valores
+
+Sewer System
+= Alcantarillado
+
+Supermarket
+= Supermercado
+
+Superhighways
+= Autopistas
+
+Research Lab
+= Laboratorio de investigación
+
+SAM Missile Battery
+= Batería de misiles SAM
+
+Coastal Fortress
+= Fortaleza costera
+
+Solar Plant
+= Central solar
+
+Harbor
+= Puerto
+
+Offshore Platform
+= Plataforma marina
+
+Airport
+= Aeropuerto
+
+Police Station
+= Comisaría
+
+Port Facility
+= Instalación portuaria
+
+Movement used
+= Movimiento usado
+
+A .sav file from the game folder of Civilization II, with or without its expansions, Multiplayer Gold Edition or Test of Time. Every civilization's gold and research, and your cities and units. Close the game first.
+= Un archivo .sav de la carpeta de Civilization II, con o sin expansiones, Multiplayer Gold Edition o Test of Time. El oro y la investigación de cada civilización, y tus ciudades y unidades. Cierra el juego primero.
+
+Game screen: every civilization's gold and research, the food, shields and improvements of your cities, and your units' veteran status, damage and movement. From the first release to Test of Time
+= Pantalla del juego: el oro y la investigación de cada civilización, la comida, los escudos y las mejoras de tus ciudades, y el rango de veterano, el daño y el movimiento de tus unidades. Desde la primera versión hasta Test of Time
+
+Taxes
+= Impuestos
+
+Stockpile
+= Almacén
+
+Armoury
+= Armería
+
+Hops
+= Lúpulo
+
+Pitch
+= Brea
+
+Flour
+= Harina
+
+Pikes
+= Picas
+
+Metal armor
+= Armaduras de metal
+
+A .sav file from Documents\\Stronghold\\Saves. Gold, popularity, taxes and rations of every castle, and the goods it stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Un archivo .sav de Documents\Stronghold\Saves. El oro, la popularidad, los impuestos y las raciones de cada castillo, y los bienes que almacena. Para guardar bienes hay que construir antes un almacén, un granero o una armería. Cierra el juego primero.
+
+Game screen: gold, popularity, taxes and rations of every castle, and the goods in its stockpile, granary and armoury
+= Pantalla del juego: el oro, la popularidad, los impuestos y las raciones de cada castillo, y los bienes de su almacén, granero y armería
+
+A .sav file from Documents\\Stronghold Crusader\\Saves, or SavesExtreme for Crusader Extreme. Gold, popularity, taxes and rations of every lord, and the goods each one stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Un archivo .sav de Documents\Stronghold Crusader\Saves, o SavesExtreme en Crusader Extreme. El oro, la popularidad, los impuestos y las raciones de cada señor, y los bienes que almacena. Para guardar bienes hay que construir antes un almacén, un granero o una armería. Cierra el juego primero.
+
+Game screen: gold, popularity, taxes and rations of every lord, and the goods in each stockpile, granary and armoury. Crusader Extreme too
+= Pantalla del juego: el oro, la popularidad, los impuestos y las raciones de cada señor, y los bienes de cada almacén, granero y armería. También Crusader Extreme
+
+Agencies
+= Agencias
+
+Notoriety
+= Notoriedad
+
+Heat level
+= Nivel de atención
+
+Super agent defeated
+= Superagente derrotado
+
+Henchmen
+= Secuaces
+
+Attention
+= Atención
+
+Evil genius
+= Genio del mal
+
+Special abilities
+= Habilidades especiales
+
+Alert
+= Alerta
+
+A .lay file from DynamicResources\\Layouts in the game's folder. Money goes as high as the strongrooms can hold: another stack of gold makes room for 400,000. Health, loyalty and the rest go up to each minion type's own maximum. Close the game first.
+= Un archivo .lay de DynamicResources\Layouts, en la carpeta del juego. El dinero llega hasta donde quepa en las cámaras acorazadas: cada montón de oro más deja sitio para 400.000. La salud, la lealtad y los demás valores llegan al máximo de cada tipo de esbirro. Cierra antes el juego.
+
+Game screen: money, every agency's heat and notoriety, henchmen with their lives and special abilities, and each minion's health, loyalty, smarts, attention and endurance
+= Pantalla del juego: el dinero, la atención y la notoriedad ante cada agencia, los secuaces con sus vidas y habilidades especiales, y la salud, lealtad, astucia, atención y resistencia de cada esbirro
+
+# Deadpool
 
 Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them; change one and check it in the game.
 = Objetos que guarda el HQ, por número de objeto del juego (solo se listan los que tiene). Elerium, aleaciones y Meld están entre ellos: tras cambiar uno, compruébelo en el juego.
@@ -59719,6 +60412,27 @@ Ellie
 
 Abby
 = Abby
+
+A .mps file from Documents\\Max Payne Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= Un archivo .mps de Documentos\Max Payne Savegames. Marca un arma para llevarla y ajusta su munición. Las armas que se empuñan de dos maneras comparten la munición.
+
+A .mp2s file from Documents\\Max Payne 2 Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= Un archivo .mp2s de Documentos\Max Payne 2 Savegames. Marca un arma para llevarla y ajusta su munición. Las armas que se empuñan de dos maneras comparten la munición.
+
+Game screen: weapons carried, ammo for every weapon, grenades, Molotov cocktails and painkillers
+= Pantalla del juego: armas que llevas, munición de cada arma, granadas, cócteles molotov y analgésicos
+
+From %APPDATA%\\SPORE\\Games\\Game0. A planet's .spo file has the ship's tools and spice for the Space Stage, and stars.db has the Sporebucks of every empire you have played. A tool or spice has to be on board before its amount can be changed. Close the game first.
+= De %APPDATA%\SPORE\Games\Game0. El archivo .spo de un planeta tiene las herramientas y la especia de la nave para el estadio espacial, y stars.db tiene los sporedólares de cada imperio que has jugado. Una herramienta o especia debe estar a bordo para poder cambiar su cantidad. Cierra antes el juego.
+
+Game screen: Sporebucks of every empire you have played, and in the Space Stage the uses left of each ship tool and the spice in the cargo hold
+= Pantalla del juego: sporedólares de cada imperio que has jugado y, en el estadio espacial, los usos restantes de cada herramienta de la nave y la especia de la bodega
+
+Tools on board
+= Herramientas a bordo
+
+Sporebucks
+= Sporedólares
 
 # Codename: Panzers, Phase One
 
@@ -62605,3 +63319,36 @@ Abilities (slot 3)
 
 Keys (slot 3)
 = Llaves (ranura 3)
+
+A to Z
+= De la A a la Z
+
+By series
+= Por serie
+
+By genre
+= Por género
+
+Other games
+= Otros juegos
+
+How the list is grouped while no name is typed
+= Cómo se agrupa la lista mientras no escribes un nombre
+
+Part of a name is enough, in any order and with small typos. Short names work too, such as bg3, gta 5 or re4 remake. Enter picks the first game.
+= Basta con parte del nombre, en cualquier orden y con pequeñas erratas. También valen nombres cortos como bg3, gta 5 o re4 remake. Intro elige el primer juego.
+
+No name matches exactly. Did you mean:
+= Ningún nombre coincide del todo. Quizá quisiste decir:
+
+Games found: {0}
+= Juegos encontrados: {0}
+
+Type part of a name, or a short name such as bg3 or ff7. The closest match comes first.
+= Escribe parte de un nombre o un nombre corto como bg3 o ff7. El más parecido sale primero.
+
+This save fits more than one game:
+= Esta partida encaja con más de un juego:
+
+These games keep their saves the same way. Pick the one you play.
+= Estos juegos guardan las partidas de la misma forma. Elige el que juegas.

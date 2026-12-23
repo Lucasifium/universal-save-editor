@@ -1,0 +1,47 @@
+name = "Eye of the Beholder"
+tab = "Party"
+accent = [110, 110, 70]
+kind = "Eye of the Beholder save"
+markers = ["/Characters", "/Party/Dungeon level"]
+subtitle = '''EOBDATA.SAV from the game's folder. Hit points, food, level, experience and attributes of your party. Close the game first.'''
+tiles = [
+    ["Dungeon level", "/Party/Dungeon level"],
+    ["Characters", "/Party/Characters"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Race", "/Race"],
+    ["Class", "/Class"],
+    ["Alignment", "/Alignment"],
+    ["Hit points", "/Hit points"],
+    ["Max hit points", "/Max hit points"],
+    ["Food", "/Food"],
+]
+
+[[tables]]
+title = "Attributes"
+path = "/Attributes"
+cols = [
+    ["Strength", "/Strength"],
+    ["Strength (%)", "/Strength (%)"],
+    ["Intelligence", "/Intelligence"],
+    ["Wisdom", "/Wisdom"],
+    ["Dexterity", "/Dexterity"],
+    ["Constitution", "/Constitution"],
+    ["Charisma", "/Charisma"],
+]
+
+[[tables]]
+title = "Experience"
+path = "/Experience"
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Second class level", "/Second class level"],
+    ["Second class experience", "/Second class experience"],
+    ["Third class level", "/Third class level"],
+    ["Third class experience", "/Third class experience"],
+]

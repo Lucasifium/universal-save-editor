@@ -1,0 +1,112 @@
+name = "Ultima II: The Revenge of the Enchantress"
+tab = "Character"
+accent = [90, 110, 160]
+kind = "Ultima II save"
+markers = ["/Character/Gold", "/Items/Tri-Lithium"]
+subtitle = '''The PLAYER file from the game's folder. Hit points, gold, food, attributes, supplies, weapons, armor, spells and items. Close the game first.'''
+tiles = [
+    ["Gold", "/Character/Gold"],
+    ["Food", "/Character/Food"],
+    ["Hit points", "/Character/Hit points"],
+    ["Experience", "/Character/Experience"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Name", "/Character/Name"],
+    ["Race", "/Character/Race"],
+    ["Class", "/Character/Class"],
+    ["Sex", "/Character/Sex"],
+    ["Hit points", "/Character/Hit points"],
+    ["Gold", "/Character/Gold"],
+    ["Experience", "/Character/Experience"],
+    ["Food", "/Character/Food"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Strength", "/Attributes/Strength"],
+    ["Agility", "/Attributes/Agility"],
+    ["Stamina", "/Attributes/Stamina"],
+    ["Charisma", "/Attributes/Charisma"],
+    ["Wisdom", "/Attributes/Wisdom"],
+    ["Intelligence", "/Attributes/Intelligence"],
+]
+
+[[sections]]
+title = "Supplies"
+rows = [
+    ["Torches", "/Supplies/Torches"],
+    ["Keys", "/Supplies/Keys"],
+    ["Tools", "/Supplies/Tools"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
+names = [
+    ["Ring", "Ring"],
+    ["Wand", "Wand"],
+    ["Staff", "Staff"],
+    ["Boots", "Boots"],
+    ["Cloak", "Cloak"],
+    ["Helm", "Helm"],
+    ["Gem", "Gem"],
+    ["Ankh", "Ankh"],
+    ["Red Gem", "Red Gem"],
+    ["Skull Key", "Skull Key"],
+    ["Green Gem", "Green Gem"],
+    ["Brass Button", "Brass Button"],
+    ["Blue Tassle", "Blue Tassle"],
+    ["Strange Coin", "Strange Coin"],
+    ["Green Idol", "Green Idol"],
+    ["Tri-Lithium", "Tri-Lithium"],
+]
+
+[[lists]]
+title = "Weapons"
+path = "/Weapons"
+shape = "map"
+names = [
+    ["Dagger", "Dagger"],
+    ["Mace", "Mace"],
+    ["Axe", "Axe"],
+    ["Bow", "Bow"],
+    ["Sword", "Sword"],
+    ["Great Sword", "Great Sword"],
+    ["Light Sword", "Light Sword"],
+    ["Phaser", "Phaser"],
+    ["Quicksword", "Quicksword"],
+]
+
+[[lists]]
+title = "Armor"
+path = "/Armor"
+shape = "map"
+names = [
+    ["Cloth", "Cloth"],
+    ["Leather", "Leather"],
+    ["Chain", "Chain"],
+    ["Plate", "Plate"],
+    ["Reflect", "Reflect"],
+    ["Power", "Power"],
+]
+
+[[lists]]
+title = "Spells"
+path = "/Spells"
+shape = "map"
+names = [
+    ["Light", "Light"],
+    ["Down Ladder", "Down Ladder"],
+    ["Up Ladder", "Up Ladder"],
+    ["Passwall", "Passwall"],
+    ["Surface", "Surface"],
+    ["Prayer", "Prayer"],
+    ["Magic Missile", "Magic Missile"],
+    ["Blink", "Blink"],
+    ["Kill", "Kill"],
+]
