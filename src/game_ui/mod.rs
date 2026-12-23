@@ -191,6 +191,8 @@ mod death_must_die;
 mod heroes3;
 mod nfsmw;
 mod x4;
+mod txr;
+mod rct2;
 mod mgsv;
 mod mhrise;
 mod tick_groups;
@@ -1791,7 +1793,7 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
                 }
             }
             if !side && !facts.is_empty() {
-                let line: Vec<String> = facts.iter().map(|(c, v, _)| format!("{c}: {v}")).collect();
+                let line: Vec<String> = facts.iter().map(|(c, v, _)| crate::i18n::labelled(c, v)).collect();
                 ui.label(crate::theme::caption(line.join("  \u{00B7}  ")).color(caption_color(ui)));
             }
         });

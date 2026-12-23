@@ -853,7 +853,7 @@ fn max_button(ui: &Ui, cx: &mut GameCtx, l: &List, many: bool) {
     let tip = format!("{}{}", crate::i18n::tr_any(m.about), if m.estimate { format!(" {}", crate::i18n::tr("The cap is an estimate from community guides.")) } else { String::new() });
     let mut label = if m.label.is_empty() { tr("Max crafting materials") } else { crate::i18n::tr_any(m.label) }.to_string();
     if many {
-        label = format!("{label}: {}", crate::i18n::tr_any(l.title));
+        label = crate::i18n::labelled(&label, crate::i18n::tr_any(l.title));
     }
     // The number only where every material goes to it.
     if m.cap != 0 && m.caps.is_empty() {
@@ -936,7 +936,7 @@ fn tr_text(s: &str) -> String {
         return t.to_string();
     }
     if let Some((head, rest)) = s.split_once(": ") {
-        return format!("{}: {}", tr_text(head), tr_text(rest));
+        return crate::i18n::labelled(&tr_text(head), &tr_text(rest));
     }
     // "Slot 2", "Item slot 12": a name and a number.
     if let Some((word, n)) = s.rsplit_once(' ') {
@@ -1297,6 +1297,9 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     if t.path == "/Medallions" {
                         gold_medallions(ui, cx, t_path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
                     }
+                    if s.name == "RollerCoaster Tycoon 2" {
+                        super::rct2::buttons(ui, cx, t.path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
+                    }
                     if s.name == "X4: Foundations" {
                         super::x4::max_skills(ui, cx, t_path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
                     }
@@ -1570,6 +1573,9 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if s.name == into_the_breach_ids::PROFILE {
         super::into_the_breach::profile(ui, cx);
+    }
+    if s.name == "Tokyo Xtreme Racer (2025)" {
+        super::txr::show(ui, cx);
     }
     if s.name == "Death Must Die" {
         super::death_must_die::show(ui, cx);

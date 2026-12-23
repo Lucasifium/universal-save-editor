@@ -1,5 +1,164 @@
 # src/app.rs
 
+A saved park (.SV6) from the game's Saved Games folder. Close the game first.
+= Zapisany park (.SV6) z folderu Saved Games gry. Najpierw zamknij grę.
+
+Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths).
+= Najpierw zamknij grę. Gotówka, kredyt i opłaty są w pełnych jednostkach waluty z jednym miejscem po przecinku (gra zapisuje dziesiąte części).
+
+Interest rate
+= Oprocentowanie
+
+Land price
+= Cena ziemi
+
+Construction rights price
+= Cena praw do budowy
+
+Goal and research
+= Cel i badania
+
+By the end of year
+= Do końca roku
+
+Guests needed
+= Wymagana liczba gości
+
+Park value needed
+= Wymagana wartość parku
+
+Research funding
+= Finansowanie badań
+
+Rating penalty for accidents
+= Kara do oceny za wypadki
+
+Minimum funding
+= Minimalne środki
+
+Normal funding
+= Normalne środki
+
+Maximum funding
+= Maksymalne środki
+
+Guests by the end of a year
+= Goście do końca roku
+
+Park value by the end of a year
+= Wartość parku do końca roku
+
+Just have fun
+= Po prostu dobra zabawa
+
+Park rules
+= Zasady parku
+
+No landscape changes
+= Bez zmian terenu
+
+No tree removal
+= Bez wycinki drzew
+
+No building above the trees
+= Bez budowania ponad drzewami
+
+No marketing campaigns
+= Bez kampanii reklamowych
+
+Play without money
+= Gra bez pieniędzy
+
+Free park entry
+= Darmowy wstęp do parku
+
+Guests are harder to attract
+= Trudniej przyciągnąć gości
+
+Park rating is harder to keep up
+= Trudniej utrzymać ocenę parku
+
+Guests prefer gentle rides
+= Goście wolą łagodne atrakcje
+
+Guests prefer intense rides
+= Goście wolą intensywne atrakcje
+
+New guests
+= Nowi goście
+
+Cash in pocket
+= Gotówka w kieszeni
+
+Thirst quenched
+= Ugaszone pragnienie
+
+Nausea
+= Nudności
+
+Need for a toilet
+= Potrzeba toalety
+
+Rides and stalls
+= Atrakcje i stoiska
+
+Reliability
+= Niezawodność
+
+Customers so far
+= Klienci do tej pory
+
+Guests in the park
+= Goście w parku
+
+Make every guest happy
+= Uszczęśliw wszystkich gości
+
+Everyone in the park is happy, fed, not thirsty, not sick and needs no toilet.
+= Wszyscy w parku są szczęśliwi, najedzeni, niespragnieni, bez nudności i nie potrzebują toalety.
+
+Make every ride reliable
+= Przywróć niezawodność wszystkich atrakcji
+
+Sets the reliability of every ride and stall to 100.
+= Ustawia niezawodność każdej atrakcji i stoiska na 100.
+
+Game screen: a saved park's cash, loan, prices, rules, goal and research, how every guest feels, and the price and reliability of every ride
+= Ekran gry: gotówka, kredyt, ceny, zasady, cel i badania zapisanego parku, samopoczucie każdego gościa oraz cena i niezawodność każdej atrakcji
+
+Own engine
+= Własny silnik
+
+Intake
+= Dolot
+
+Exhaust
+= Wydech
+
+Car body
+= Nadwozie
+
+Front tires
+= Opony przednie
+
+Rear tires
+= Opony tylne
+
+Differential
+= Dyferencjał
+
+Car tuning
+= Tuning samochodów
+
+Max tuning
+= Maksymalny tuning
+
+Raises every part of every car to the best level the shop sells.
+= Podnosi każdą część każdego auta do najlepszego poziomu sprzedawanego w sklepie.
+
+Game screen: CP (money) and its limit, PP, garage size, every car's model, engine, distance and tuning, and the race records
+= Ekran gry: CP (pieniądze) i ich limit, PP, wielkość garażu, model, silnik, przebieg i tuning każdego auta oraz rekordy wyścigów
+
 Ballista
 = Balista
 
@@ -6984,7 +7143,7 @@ user_1.dat from Steam\\userdata\\<your id>\\1217060\\remote. Soul Essence and th
 = user_1.dat · Steam\userdata\<your id>\1217060\remote. Esencja dusz i poziom każdego odblokowanego bohatera. Najpierw zamknij grę.
 
 Game screen: Soul Essence and the level of each hero you have unlocked
-= Ekran Gra: esencja dusz i poziom każdego odblokowanego bohatera
+= Ekran gry: esencja dusz i poziom każdego odblokowanego bohatera
 
 Ao Bai
 = Ao Bai
@@ -15961,9 +16120,6 @@ A rocket's habitat: its name is the rocket's name.
 
 A save (.gz or the JSON inside it). Every faction's stockpile is listed, yours and the AI's. Saves from an ironman campaign aren't covered.
 = Zapis (.gz lub JSON wewnątrz niego). Wyświetlane są zasoby każdej frakcji, Twojej i SI. Zapisy z kampanii ironman nie są obsługiwane.
-
-A saved park (.SV6) from the game's Saved Games folder. Cash, loan, maximum loan and the entrance fee; the park's chunk is unpacked and packed again, with the file sum written right.
-= Zapisany park (.SV6) z folderu Saved Games gry. Gotówka, pożyczka, maksymalna pożyczka i opłata za wstęp; fragment parku jest rozpakowywany i pakowany ponownie, a suma pliku zapisywana poprawnie.
 
 A stack holds up to 500 in the base game.
 = Stos mieści do 500 w podstawowej wersji gry.
@@ -38619,9 +38775,6 @@ Game screen: Beli and the quantity of every coin you own. The encrypted save is 
 Game screen: Blackstone, the Ark's bonus points and slots, and each Techpriest's level, XP, skill points, slot points and augment capacity. Values are patched in place and the checksum in SaveState.sav is written again
 = Ekran gry: Blackstone, punkty bonusowe i sloty Arki oraz poziom, XP, punkty umiejętności, punkty slotów i pojemność augmentacji każdego Techpriesta. Wartości są poprawiane w miejscu, a suma kontrolna w SaveState.sav jest zapisywana ponownie
 
-Game screen: CP (money) and its limit, PP, garage size and the race records
-= Ekran gry: CP (pieniądze) i ich limit, PP, rozmiar garażu i rekordy wyścigów
-
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json)
 = Ekran gry: Candles of Hope (profil), Relikwie, pochodnia i ekwipunek (run.json), HP i stres bohaterów (actors.json)
 
@@ -39212,9 +39365,6 @@ Game screen: the level you have reached, every gem, both keys and the volumes; t
 
 Game screen: the options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity; the checksums are written again
 = Ekran gry: opcje i odblokowane zakończenia oraz dla każdego slotu zapisu w pliku poziom trudności, zdrowie, liczby zapisów i kontynuacji, statystyki strzelania i cały ekwipunek z przedmiotem i ilością; sumy kontrolne są zapisywane ponownie
-
-Game screen: the park's cash, bank loan, maximum loan and entrance fee from a saved park (.SV6); the park's chunk is unpacked and packed again with the file's sum written right, and the scrambled cash is handled for you
-= Ekran gry: gotówka parku, kredyt bankowy, maksymalny kredyt i opłata za wstęp z zapisanego parku (.SV6); fragment parku jest rozpakowywany i pakowany ponownie z poprawnie zapisaną sumą pliku, a zaciemniona gotówka jest obsługiwana za Ciebie
 
 Game screen: the party's coppers; the Nameless One's and each companion's experience, level, hit points, abilities, alignment and item stacks (BALDUR.gam, same layout as the other Enhanced Editions); every global variable by name (quest stages, story choices)
 = Ekran gry: miedziaki drużyny; doświadczenie, poziom, punkty wytrzymałości, zdolności, charakter i stosy przedmiotów Bezimiennego i każdego towarzysza (BALDUR.gam, ten sam układ co w innych Enhanced Edition); każda zmienna globalna według nazwy (etapy zadań, wybory fabularne)
@@ -40246,7 +40396,7 @@ Slingshot level
 = Poziom procy
 
 Game screen: for each of the three slots health, heart pieces, rupees, deaths, sword and shield levels, bombs, bombchus and every kind of seed. Each slot's sum is kept right
-= Ekran Gra: dla każdego z trzech slotów zdrowie, fragmenty serc, rupie, liczba zgonów, poziomy miecza i tarczy, bomby, bombchu i każdy rodzaj nasion. Suma każdego slotu jest utrzymywana poprawnie
+= Ekran gry: dla każdego z trzech slotów zdrowie, fragmenty serc, rupie, liczba zgonów, poziomy miecza i tarczy, bomby, bombchu i każdy rodzaj nasion. Suma każdego slotu jest utrzymywana poprawnie
 
 The emulator's save folder: BGB and SameBoy keep <ROM name>.sav next to the ROM, RetroArch in saves\\
 = Folder zapisów emulatora: BGB i SameBoy trzymają <ROM name>.sav obok ROM-u, RetroArch w saves\
@@ -40441,7 +40591,7 @@ GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 
 = GAMEDATA00 do GAMEDATA30 z Documents\KoeiTecmo\A17\SAVEDATA (oryginalne wydanie z 2017). Cole i Tess wymieniają bilety; jakości przedmiotów i receptury nie są ruszane.
 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write
-= Ekran Gra: GMP (i portfel FOB), punkty heroizmu i demona, każdy członek personelu Mother Base (ranga, umiejętność, sekcja, morale, biegłość, bonus do statystyk; przyciski do awansowania wszystkich na S++ i podniesienia morale do maksimum), zapasy zasobów z przyciskiem Maksymalna liczba materiałów do wytwarzania, przycisk otwierający każdą sekcję Mother Base oraz liczniki Mother Base i statystyk ogólnych; każda inna zmienna w zapisie jest w Drzewie pod nazwami zmiennych używanymi przez grę. Szyfrowanie i suma kontrolna zapisu są wykonywane ponownie przy zapisie. Zapisy Ground Zeroes (mgsv_gz_save_data_gl_en0/1 w Steam\userdata\<account>\311340\remote) są odszyfrowywane na potrzeby widoku szesnastkowego, a suma kontrolna jest wykonywana ponownie przy zapisie
+= Ekran gry: GMP (i portfel FOB), punkty heroizmu i demona, każdy członek personelu Mother Base (ranga, umiejętność, sekcja, morale, biegłość, bonus do statystyk; przyciski do awansowania wszystkich na S++ i podniesienia morale do maksimum), zapasy zasobów z przyciskiem Maksymalna liczba materiałów do wytwarzania, przycisk otwierający każdą sekcję Mother Base oraz liczniki Mother Base i statystyk ogólnych; każda inna zmienna w zapisie jest w Drzewie pod nazwami zmiennych używanymi przez grę. Szyfrowanie i suma kontrolna zapisu są wykonywane ponownie przy zapisie. Zapisy Ground Zeroes (mgsv_gz_save_data_gl_en0/1 w Steam\userdata\<account>\311340\remote) są odszyfrowywane na potrzeby widoku szesnastkowego, a suma kontrolna jest wykonywana ponownie przy zapisie
 
 Only what you already have is listed, up to 99 of each.
 = Widoczne jest tylko to, co już masz, do 99 sztuk.
@@ -40573,7 +40723,7 @@ Close the game first. The stream cipher and the word checksum are written again.
 = Najpierw zamknij grę. Szyfr strumieniowy i suma kontrolna słów są zapisywane ponownie. Przedmioty są pokazywane według numeru w zapisie, nie według nazwy; wymienione są tylko przedmioty, które posiadasz.
 
 Game screen: funds and the quantity of every item you own; the stream cipher and word checksum are rewritten
-= Ekran Gra: fundusze i ilość każdego posiadanego przedmiotu; szyfr strumieniowy i suma kontrolna słów są zapisywane ponownie
+= Ekran gry: fundusze i ilość każdego posiadanego przedmiotu; szyfr strumieniowy i suma kontrolna słów są zapisywane ponownie
 
 Game screen (Final Battle): regiment funds, Wings of Freedom, level and experience, Another Mode EXP of each character, Training Field points, Titan Research Room level and EXP, friendship points, every crafting material and gift by name with a Max crafting materials button, your Blades, Scabbards and ODM gear (upgrade them, add pieces or use a Max gear upgrades button), and equipped skills with an Equip all skills button; the stream cipher and word checksum are rewritten. Soldiers still shown as "?" in the Camaraderie list can be unlocked
 = Ekran Gra (Final Battle): fundusze regimentu, Wings of Freedom, poziom i doświadczenie, EXP trybu Another Mode każdej postaci, punkty Training Field, poziom i EXP Titan Research Room, punkty przyjaźni, każdy materiał do wytwarzania i prezent według nazwy z przyciskiem Maksymalna liczba materiałów do wytwarzania, Twoje Ostrza, Pochwy i sprzęt ODM (ulepszaj je, dodawaj elementy lub użyj przycisku Maks. ulepszeń sprzętu) oraz wyposażone umiejętności z przyciskiem Wyposaż wszystkie umiejętności; szyfr strumieniowy i suma kontrolna słów są zapisywane ponownie. Żołnierzy wciąż pokazanych jako "?" na liście braterstwa można odblokować
@@ -40652,16 +40802,16 @@ Force
 = Siła
 
 Game screen: Crypto's DNA, the currency for weapon, saucer and ability upgrades
-= Ekran Gra: DNA Cryptosa, waluta na ulepszenia broni, spodka i zdolności
+= Ekran gry: DNA Cryptosa, waluta na ulepszenia broni, spodka i zdolności
 
 Game screen: credits, shots fired, animals spotted, tracks inspected and time played
-= Ekran Gra: kredyty, oddane strzały, zauważone zwierzęta, sprawdzone ślady i czas gry
+= Ekran gry: kredyty, oddane strzały, zauważone zwierzęta, sprawdzone ślady i czas gry
 
 Game screen: gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy). Older versions of the game keep these values in SAVE_SYSTEM_<n>.DAT instead (no checksums), which opens on its own screen
-= Ekran Gra: złoto, poziom, doświadczenie do następnego poziomu i sześć pul sił (ogień, ziemia, woda, ciemność, wiatr, światło). Starsze wersje gry trzymają te wartości w SAVE_SYSTEM_<n>.DAT (bez sum kontrolnych), który otwiera się na osobnym ekranie
+= Ekran gry: złoto, poziom, doświadczenie do następnego poziomu i sześć pul sił (ogień, ziemia, woda, ciemność, wiatr, światło). Starsze wersje gry trzymają te wartości w SAVE_SYSTEM_<n>.DAT (bez sum kontrolnych), który otwiera się na osobnym ekranie
 
 Game screen: money, guild rank, and the totals the game keeps (money earned, enemies defeated, dungeons cleared, longest combo, time played)
-= Ekran Gra: pieniądze, ranga gildii i sumy trzymane przez grę (zarobione pieniądze, pokonani wrogowie, ukończone lochy, najdłuższe combo, czas gry)
+= Ekran gry: pieniądze, ranga gildii i sumy trzymane przez grę (zarobione pieniądze, pokonani wrogowie, ukończone lochy, najdłuższe combo, czas gry)
 
 Guild rank
 = Ranga gildii
@@ -40722,7 +40872,7 @@ Tracks inspected
 
 # Escape from Duckov
 Game screen: money, experience and the day. Easy Save 3 data (the game's own quirk of writing a value without its key is read)
-= Ekran Gra: pieniądze, doświadczenie i dzień. Dane Easy Save 3 (osobliwość gry polegająca na zapisywaniu wartości bez klucza jest obsługiwana przy odczycie)
+= Ekran gry: pieniądze, doświadczenie i dzień. Dane Easy Save 3 (osobliwość gry polegająca na zapisywaniu wartości bez klucza jest obsługiwana przy odczycie)
 
 Operator
 = Operator
@@ -40757,10 +40907,10 @@ Company level
 = Poziom firmy
 
 Game screen: every saved company's cash, fans, research points, staff limit and level. The game keeps its saves in a browser-style database; the company's game and the load menu's copy of cash and fans are changed together
-= Ekran Gra: gotówka, fani, punkty badań, limit personelu i poziom każdej zapisanej firmy. Gra trzyma zapisy w bazie danych w stylu przeglądarki; gra firmy i kopia gotówki i fanów w menu wczytywania są zmieniane razem
+= Ekran gry: gotówka, fani, punkty badań, limit personelu i poziom każdej zapisanej firmy. Gra trzyma zapisy w bazie danych w stylu przeglądarki; gra firmy i kopia gotówki i fanów w menu wczytywania są zmieniane razem
 
 Game screen: the money a career keeps for each island, with the file's checksum written again; the career, island and play time are shown
-= Ekran Gra: pieniądze, które kariera trzyma dla każdej wyspy, z ponownie zapisaną sumą kontrolną pliku; pokazywane są kariera, wyspa i czas gry
+= Ekran gry: pieniądze, które kariera trzyma dla każdej wyspy, z ponownie zapisaną sumą kontrolną pliku; pokazywane są kariera, wyspa i czas gry
 
 Hours played
 = Godziny gry
@@ -40806,7 +40956,7 @@ A saved park (.SV4) from the game's Saved Games folder: Added Attractions and Lo
 = Zapisany park (.SV4) z folderu Saved Games gry: także parki Added Attractions i Loopy Landscapes. Gotówka parku, pożyczka bankowa, maksymalna pożyczka i opłata za wstęp. Plik jest rozpakowywany i pakowany ponownie przy zapisie. Najpierw zamknij grę.
 
 Game screen: a saved park's cash, bank loan, maximum loan and entrance fee (Added Attractions and Loopy Landscapes parks too); the file's run-length packing is opened and closed for you
-= Ekran Gra: gotówka zapisanego parku, pożyczka bankowa, maksymalna pożyczka i opłata za wstęp (także parki Added Attractions i Loopy Landscapes); pakowanie plików metodą run-length jest dla Ciebie otwierane i zamykane
+= Ekran gry: gotówka zapisanego parku, pożyczka bankowa, maksymalna pożyczka i opłata za wstęp (także parki Added Attractions i Loopy Landscapes); pakowanie plików metodą run-length jest dla Ciebie otwierane i zamykane
 
 Park finances
 = Finanse parku
@@ -43349,7 +43499,7 @@ Time this run
 
 # Axiom Verge screen
 Game screen: deaths, screens explored, red goo and bricks destroyed. The Steam save's fixed-key encryption is undone and redone on save
-= Ekran Gra: śmierci, odkryte ekrany, zniszczony czerwony szlam i cegły. Szyfrowanie zapisu ze Steam stałym kluczem jest zdejmowane i przywracane przy zapisie
+= Ekran gry: śmierci, odkryte ekrany, zniszczony czerwony szlam i cegły. Szyfrowanie zapisu ze Steam stałym kluczem jest zdejmowane i przywracane przy zapisie
 
 Save<n>.sav from Documents\\SavedGames\\AxiomVerge\\Saves\\Player1 (the Steam version encrypts it; that is undone and redone for you). Deaths, screens explored, red goo and bricks destroyed. Weapons, tools and health nodes stay in the Tree. Close the game first.
 = Save<n>.sav z Documents\SavedGames\AxiomVerge\Saves\Player1 (wersja Steam go szyfruje; szyfrowanie jest zdejmowane i nakładane za ciebie). Śmierci, odkryte ekrany, zniszczony czerwony szlam i cegły. Bronie, narzędzia i węzły zdrowia pozostają w Drzewie. Najpierw zamknij grę.
@@ -43365,7 +43515,7 @@ Bricks destroyed
 
 # Nuclear Throne screen
 Game screen: unlock mutants, B-skins, crowns and hard mode, and each mutant's runs, wins, deaths and kills. Turn Steam Cloud off before editing
-= Ekran Gra: odblokowywanie mutantów, skórek B, koron i trybu trudnego oraz podejścia, zwycięstwa, śmierci i zabójstwa każdego mutanta. Przed edycją wyłącz Steam Cloud
+= Ekran gry: odblokowywanie mutantów, skórek B, koron i trybu trudnego oraz podejścia, zwycięstwa, śmierci i zabójstwa każdego mutanta. Przed edycją wyłącz Steam Cloud
 
 nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save). Each mutant's runs, wins, deaths and kills. Close the game first.
 = nuclearthrone.sav z %LOCALAPPDATA%\nuclearthrone (nie kopia zapasowa obok; wyłącz Steam Cloud dla gry, bo może przywrócić stary zapis). Podejścia, zwycięstwa, śmierci i zabójstwa każdego mutanta. Najpierw zamknij grę.
@@ -43375,7 +43525,7 @@ Mutants
 
 # Split Fiction screen
 Game screen: jumps, trick points, the cats found and the phone game's progress. The text values are read as numbers and on/off flags and written back in the game's own layout
-= Ekran Gra: skoki, punkty za triki, znalezione koty i postęp gry w telefonie. Wartości tekstowe są odczytywane jako liczby i przełączniki i zapisywane z powrotem we własnym układzie gry
+= Ekran gry: skoki, punkty za triki, znalezione koty i postęp gry w telefonie. Wartości tekstowe są odczytywane jako liczby i przełączniki i zapisywane z powrotem we własnym układzie gry
 
 SaveData.Split from %LOCALAPPDATA%\\SplitFiction. Jumps, trick points, cats found and phone game progress. The furthest chapter and every side story stay in the Tree. In co-op the friend pass uses the host's save. Close the game first.
 = SaveData.Split z %LOCALAPPDATA%\SplitFiction. Skoki, punkty za triki, znalezione koty i postęp gry w telefonie. Najdalszy rozdział i wszystkie wątki poboczne pozostają w Drzewie. W trybie współpracy przepustka dla znajomego używa zapisu gospodarza. Najpierw zamknij grę.
@@ -43425,7 +43575,7 @@ Account resources
 
 # Gears Tactics screen
 Game screen: each soldier's health, accuracy, strength, movement and ability points, and the roster size. The plain Unreal save is edited in place
-= Ekran Gra: zdrowie, celność, siła, ruch i punkty umiejętności każdego żołnierza oraz wielkość oddziału. Zwykły zapis Unreala jest edytowany w miejscu
+= Ekran gry: zdrowie, celność, siła, ruch i punkty umiejętności każdego żołnierza oraz wielkość oddziału. Zwykły zapis Unreala jest edytowany w miejscu
 
 geargamesavegame_slot_<n> from %LOCALAPPDATA%\\GearGame\\Saved\\SaveGames. Each soldier's health, accuracy (a multiplier: 0.6 is 60%), strength, movement and ability points, and the roster size. Names, skills and gear stay in the Tree. Close the game first.
 = geargamesavegame_slot_<n> z %LOCALAPPDATA%\GearGame\Saved\SaveGames. Zdrowie, celność (mnożnik: 0.6 to 60%), siła, ruch i punkty umiejętności każdego żołnierza oraz wielkość oddziału. Imiona, umiejętności i wyposażenie pozostają w Drzewie. Najpierw zamknij grę.
@@ -43438,7 +43588,7 @@ Roster size
 
 # Timberborn screen
 Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Made for settlements saved in 2021; newer ones may not open
-= Ekran Gra: punkty nauki oraz długość łagodnych pór roku, susz i złych przypływów. Archiwum .timber jest otwierane i pakowane ponownie z zachowaniem reszty. Przygotowane dla osad zapisanych w 2021 roku; nowsze mogą się nie otworzyć
+= Ekran gry: punkty nauki oraz długość łagodnych pór roku, susz i złych przypływów. Archiwum .timber jest otwierane i pakowane ponownie z zachowaniem reszty. Przygotowane dla osad zapisanych w 2021 roku; nowsze mogą się nie otworzyć
 
 <settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
 = <settlement>.timber z Documents\Timberborn\Saves\<settlement> (archiwum zip; edytowany jest world.json, reszta zostaje bez zmian). Punkty nauki i długość pór roku w dniach. Zapasy, bobry i mapa pozostają w Drzewie. Zachowaj oryginał: zapis może się nie wczytać po aktualizacji gry. Najpierw zamknij grę.
@@ -47423,7 +47573,7 @@ Dairy
 = <świat>.vcdbs w %APPDATA%\VintagestoryData\Saves. Zdrowie i jedzenie pierwszego gracza oraz rozmiar każdego stosu na pasku szybkiego dostępu i w plecaku z torbami (gra może przyciąć stos powyżej limitu). Najpierw zamknij grę.
 
 Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list). Has a Max crafting materials button
-= Widok gry: zdrowie i jedzenie pierwszego gracza oraz rozmiar każdego stosu na pasku szybkiego dostępu i w plecaku z torbami (nazwy z listy przedmiotów świata). Z przyciskiem „Maksymalna liczba materiałów do wytwarzania”
+= Ekran gry: zdrowie i jedzenie pierwszego gracza oraz rozmiar każdego stosu na pasku szybkiego dostępu i w plecaku z torbami (nazwy z listy przedmiotów świata). Z przyciskiem „Maksymalna liczba materiałów do wytwarzania”
 
 # F1 Manager 2022
 Manager
@@ -47433,7 +47583,7 @@ Manager
 = *.sav w %LOCALAPPDATA%\F1Manager22\Saved\SaveGames. Menedżer, zespół i sezon oraz pieniądze twojego zespołu. Spakowana baza danych zapisu jest otwierana, zmieniana i pakowana ponownie; jej dwie kopie zapasowe pozostają bez zmian. Najpierw zamknij grę.
 
 Game screen: the manager, team and season, and your team's money; the save's packed database is unpacked, changed and packed again
-= Widok gry: menedżer, zespół i sezon oraz pieniądze twojego zespołu; spakowana baza danych zapisu jest rozpakowywana, zmieniana i pakowana ponownie.
+= Ekran gry: menedżer, zespół i sezon oraz pieniądze twojego zespołu; spakowana baza danych zapisu jest rozpakowywana, zmieniana i pakowana ponownie.
 
 # Hitman: Blood Money
 Slot 1 money
@@ -47452,7 +47602,7 @@ Profile.pro in the profile's folder in the game's install folder (Profiles\<name
 = Profile.pro w folderze profilu w folderze instalacyjnym gry (Profiles\<nazwa>). Pieniądze zapisane w każdym z czterech slotów. Najpierw zamknij grę.
 
 Game screen: the money kept in each of the four save slots of a profile (a plain binary file, changed in place)
-= Widok gry: pieniądze zapisane w każdym z czterech slotów profilu (zwykły plik binarny, zmieniany w miejscu)
+= Ekran gry: pieniądze zapisane w każdym z czterech slotów profilu (zwykły plik binarny, zmieniany w miejscu)
 
 # src/game_ui/stardew.rs
 
@@ -52384,9 +52534,6 @@ Close OpenXcom first. Saving rewrites the data part of the file, so its comments
 Close the game (and DOSBox) first. The game's money is a signed 32-bit number: keep it well under 2,000,000,000, because monthly income is added to it and a total past the limit wraps around.
 = Najpierw zamknij grę (i DOSBox). Pieniądze w grze to liczba 32-bitowa ze znakiem: trzymaj ją znacznie poniżej 2 000 000 000, bo dochodzi do niej miesięczny dochód, a suma ponad limit się przekręca.
 
-Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). The park's chunk is unpacked and packed again on save, with the file's sum written right.
-= Najpierw zamknij grę. Gotówka, pożyczka i opłaty są w całych jednostkach waluty z jednym miejscem po przecinku (gra przechowuje dziesiąte części). Fragment parku jest przy zapisie rozpakowywany i pakowany ponownie, a suma pliku zapisywana poprawnie.
-
 Close the game first. Level only changes the number the game shows; the stat points a level gives are not added.
 = Najpierw zamknij grę. Poziom zmienia tylko liczbę pokazywaną w grze; punkty statystyk za poziom nie są dodawane.
 
@@ -53898,7 +54045,7 @@ Game screen: the dynasty's Swiss bank account, with the treasury, population and
 Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
 = Najpierw zamknij grę lub emulator. Zaznaczone księżyce trzeba jeszcze załadować do Odyssey. Te, które posuwają historię królestwa, zostają dla gry. Nazwy są po angielsku.
 
-File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.
+File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, hats, souvenirs and stickers.
 = File1.bin do File5.bin z gry na Switch: monety, księżyce według królestw, stroje, czapki, pamiątki i naklejki.
 
 Moons collected
@@ -53928,7 +54075,7 @@ Souvenirs
 there is no free slot left
 = nie ma już wolnego miejsca
 
-Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, caps, souvenirs and stickers Mario owns
+Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, hats, souvenirs and stickers Mario owns
 = Ekran gry: monety, serce życia, tryb pomocy, dwa rekordy minigier, każdy księżyc według królestwa oraz stroje, czapki, pamiątki i naklejki Maria
 
 File1.bin to File5.bin (title id 0100000000010000)
@@ -64943,7 +65090,7 @@ Omnitrix
 save0.ini to save2.ini from %LOCALAPPDATA%\\GatoRoboto_patch_1_1\\default. Maximum health and palettes. Close the game first.
 = save0.ini do save2.ini z %LOCALAPPDATA%\GatoRoboto_patch_1_1\default. Maksymalne zdrowie i palety. Najpierw zamknij grę.
 Game screen: maximum health and palettes
-= Amaksymalne zdrowie i palety
+= Ekran gry: maksymalne zdrowie i palety
 Palette 2
 = Paleta 2
 Palette 3
@@ -65063,7 +65210,7 @@ Dark Shrine weapons
 Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
 = Pliki Saved Game z %APPDATA%\Disney Interactive Studios\Disney Bolt\storage. Ulepszenia zdrowia, ulepszenia mocy i minigry. Najpierw zamknij grę.
 Game screen: health upgrades, power upgrades and mini-games
-= Tulepszenia zdrowia, ulepszenia mocy i minigry
+= Ekran gry: ulepszenia zdrowia, ulepszenia mocy i minigry
 Power upgrades (Bolt)
 = Ulepszenia mocy (Piorun)
 Power upgrades (Penny)
@@ -65074,7 +65221,7 @@ Power upgrades (Penny)
 SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
 = Pliki SavedGame z Documents\Activision\Spider-Man FoF\Saved Games. Żetony technologiczne i ulepszenia pomocników. Najpierw zamknij grę.
 Game screen: tech tokens and sidekick upgrades
-= nżetony technologiczne i ulepszenia pomocników
+= Ekran gry: żetony technologiczne i ulepszenia pomocników
 Tech tokens
 = Żetony technologiczne
 Sidekicks

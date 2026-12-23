@@ -7,7 +7,7 @@ pub fn civ5(ui: &mut Ui, cx: &mut GameCtx) {
     let mut sub = vec![cx.int("/Game/Turn").map(|t| trf("Turn {0}", &[&t])).unwrap_or_default()];
     for k in ["Difficulty", "Speed", "Map size", "Map"] {
         if let Some(v) = cx.text(&format!("/Game/{k}")) {
-            sub.push(format!("{}: {v}", crate::i18n::tr_any(k)));
+            sub.push(crate::i18n::labelled(crate::i18n::tr_any(k), &v));
         }
     }
     let name = cx.text("/Game/Civilization").unwrap_or_default();

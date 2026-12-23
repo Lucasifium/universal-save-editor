@@ -1,5 +1,164 @@
 # src/app.rs
 
+A saved park (.SV6) from the game's Saved Games folder. Close the game first.
+= Сохранённый парк (.SV6) из папки Saved Games игры. Сначала закройте игру.
+
+Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths).
+= Сначала закройте игру. Деньги, кредит и плата указаны в целых единицах валюты с одним знаком после запятой (игра хранит десятые доли).
+
+Interest rate
+= Процентная ставка
+
+Land price
+= Цена земли
+
+Construction rights price
+= Цена прав на строительство
+
+Goal and research
+= Цель и исследования
+
+By the end of year
+= До конца года
+
+Guests needed
+= Нужно посетителей
+
+Park value needed
+= Нужная стоимость парка
+
+Research funding
+= Финансирование исследований
+
+Rating penalty for accidents
+= Штраф к рейтингу за аварии
+
+Minimum funding
+= Минимальные средства
+
+Normal funding
+= Обычные средства
+
+Maximum funding
+= Максимальные средства
+
+Guests by the end of a year
+= Посетители к концу года
+
+Park value by the end of a year
+= Стоимость парка к концу года
+
+Just have fun
+= Просто развлекаться
+
+Park rules
+= Правила парка
+
+No landscape changes
+= Нельзя менять ландшафт
+
+No tree removal
+= Нельзя убирать деревья
+
+No building above the trees
+= Нельзя строить выше деревьев
+
+No marketing campaigns
+= Нельзя вести рекламу
+
+Play without money
+= Играть без денег
+
+Free park entry
+= Бесплатный вход в парк
+
+Guests are harder to attract
+= Труднее привлечь посетителей
+
+Park rating is harder to keep up
+= Труднее удержать рейтинг парка
+
+Guests prefer gentle rides
+= Посетители любят спокойные аттракционы
+
+Guests prefer intense rides
+= Посетители любят экстремальные аттракционы
+
+New guests
+= Новые посетители
+
+Cash in pocket
+= Деньги с собой
+
+Thirst quenched
+= Жажда утолена
+
+Nausea
+= Тошнота
+
+Need for a toilet
+= Хочет в туалет
+
+Rides and stalls
+= Аттракционы и киоски
+
+Reliability
+= Надёжность
+
+Customers so far
+= Клиентов всего
+
+Guests in the park
+= Посетители в парке
+
+Make every guest happy
+= Осчастливить всех посетителей
+
+Everyone in the park is happy, fed, not thirsty, not sick and needs no toilet.
+= Все в парке счастливы, сыты, не хотят пить, их не тошнит и им не нужно в туалет.
+
+Make every ride reliable
+= Восстановить надёжность всех аттракционов
+
+Sets the reliability of every ride and stall to 100.
+= Устанавливает надёжность каждого аттракциона и киоска на 100.
+
+Game screen: a saved park's cash, loan, prices, rules, goal and research, how every guest feels, and the price and reliability of every ride
+= Экран игры: деньги, кредит, цены, правила, цель и исследования сохранённого парка, самочувствие каждого посетителя, а также цена и надёжность каждого аттракциона
+
+Own engine
+= Свой двигатель
+
+Intake
+= Впуск
+
+Exhaust
+= Выпуск
+
+Car body
+= Кузов
+
+Front tires
+= Передние шины
+
+Rear tires
+= Задние шины
+
+Differential
+= Дифференциал
+
+Car tuning
+= Тюнинг машин
+
+Max tuning
+= Максимальный тюнинг
+
+Raises every part of every car to the best level the shop sells.
+= Поднимает каждую деталь каждой машины до лучшего уровня, который продаётся в магазине.
+
+Game screen: CP (money) and its limit, PP, garage size, every car's model, engine, distance and tuning, and the race records
+= Экран игры: CP (деньги) и их лимит, PP, размер гаража, модель, двигатель, пробег и тюнинг каждой машины, а также гоночные рекорды
+
 Ballista
 = Баллиста
 
@@ -15961,9 +16120,6 @@ A rocket's habitat: its name is the rocket's name.
 
 A save (.gz or the JSON inside it). Every faction's stockpile is listed, yours and the AI's. Saves from an ironman campaign aren't covered.
 = Сохранение (.gz или JSON внутри него). Перечислены запасы всех фракций, ваши и ИИ. Сохранения из кампании в режиме «Железный человек» не поддерживаются.
-
-A saved park (.SV6) from the game's Saved Games folder. Cash, loan, maximum loan and the entrance fee; the park's chunk is unpacked and packed again, with the file sum written right.
-= Сохранённый парк (.SV6) из папки Saved Games игры. Наличные, кредит, максимальный кредит и входная плата; блок парка распаковывается и упаковывается снова, а сумма файла записывается правильно.
 
 A stack holds up to 500 in the base game.
 = В базовой игре в одной стопке помещается до 500.
@@ -38619,9 +38775,6 @@ Game screen: Beli and the quantity of every coin you own. The encrypted save is 
 Game screen: Blackstone, the Ark's bonus points and slots, and each Techpriest's level, XP, skill points, slot points and augment capacity. Values are patched in place and the checksum in SaveState.sav is written again
 = Экран игры: Blackstone, бонусные очки и слоты Ковчега, а также уровень, опыт, очки навыков, очки слотов и ёмкость улучшений каждого техножреца. Значения правятся на месте, а контрольная сумма в SaveState.sav переписывается
 
-Game screen: CP (money) and its limit, PP, garage size and the race records
-= Экран игры: CP (деньги) и их предел, PP, размер гаража и рекорды гонок
-
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json)
 = Экран игры: Candles of Hope (профиль), Relics, факел и инвентарь (run.json), HP и стресс героев (actors.json)
 
@@ -39212,9 +39365,6 @@ Game screen: the level you have reached, every gem, both keys and the volumes; t
 
 Game screen: the options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity; the checksums are written again
 = Экран игры: параметры и открытые концовки, а также для каждого слота сохранения в файле сложность, здоровье, количество сохранений и продолжений, статистика стрельбы и весь инвентарь с предметами и количеством; контрольные суммы записываются заново
-
-Game screen: the park's cash, bank loan, maximum loan and entrance fee from a saved park (.SV6); the park's chunk is unpacked and packed again with the file's sum written right, and the scrambled cash is handled for you
-= Экран игры: наличные парка, банковский кредит, максимальный кредит и стоимость входа из сохранённого парка (.SV6); блок парка распаковывается и упаковывается снова с правильно записанной суммой файла, а скремблированные наличные обрабатываются за вас
 
 Game screen: the party's coppers; the Nameless One's and each companion's experience, level, hit points, abilities, alignment and item stacks (BALDUR.gam, same layout as the other Enhanced Editions); every global variable by name (quest stages, story choices)
 = Экран игры: медяки отряда; опыт, уровень, очки здоровья, способности, мировоззрение и стопки предметов Безымянного и каждого спутника (BALDUR.gam, та же структура, что и в других Enhanced Edition); каждая глобальная переменная по имени (этапы заданий, сюжетные выборы)
@@ -52381,9 +52531,6 @@ Close OpenXcom first. Saving rewrites the data part of the file, so its comments
 Close the game (and DOSBox) first. The game's money is a signed 32-bit number: keep it well under 2,000,000,000, because monthly income is added to it and a total past the limit wraps around.
 = Сначала закройте игру (и DOSBox). Деньги в игре хранятся 32-битным числом со знаком: держите сумму заметно ниже 2 000 000 000, потому что к ней прибавляется ежемесячный доход, а сумма выше предела переворачивается.
 
-Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). The park's chunk is unpacked and packed again on save, with the file's sum written right.
-= Сначала закройте игру. Наличные, кредит и плата указаны в целых денежных единицах с одним знаком после запятой (игра хранит десятые доли). Блок парка при сохранении распаковывается и упаковывается заново, сумма файла записывается правильно.
-
 Close the game first. Level only changes the number the game shows; the stat points a level gives are not added.
 = Сначала закройте игру. Уровень меняет только число, которое показывает игра; очки характеристик за уровень не добавляются.
 
@@ -53895,7 +54042,7 @@ Game screen: the dynasty's Swiss bank account, with the treasury, population and
 Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
 = Сначала закройте игру или эмулятор. Отмеченные луны ещё нужно загрузить в «Одиссею». Те, что двигают сюжет царства, остаются за игрой. Названия на английском.
 
-File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.
+File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, hats, souvenirs and stickers.
 = File1.bin–File5.bin из игры для Switch: монеты, луны по царствам, костюмы, кепки, сувениры и наклейки.
 
 Moons collected
@@ -53925,7 +54072,7 @@ Souvenirs
 there is no free slot left
 = свободных ячеек не осталось
 
-Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, caps, souvenirs and stickers Mario owns
+Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, hats, souvenirs and stickers Mario owns
 = Экран игры: монеты, сердце жизни, режим помощи, два рекорда мини-игр, все луны по царствам, а также костюмы, кепки, сувениры и наклейки Марио
 
 File1.bin to File5.bin (title id 0100000000010000)
@@ -64939,7 +65086,7 @@ Omnitrix
 save0.ini to save2.ini from %LOCALAPPDATA%\\GatoRoboto_patch_1_1\\default. Maximum health and palettes. Close the game first.
 = От save0.ini до save2.ini из %LOCALAPPDATA%\GatoRoboto_patch_1_1\default. Максимальное здоровье и палитры. Сначала закройте игру.
 Game screen: maximum health and palettes
-= Pмаксимальное здоровье и палитры
+= Экран игры: максимальное здоровье и палитры
 Palette 2
 = Палитра 2
 Palette 3
@@ -65059,7 +65206,7 @@ Dark Shrine weapons
 Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
 = Файлы Saved Game из %APPDATA%\Disney Interactive Studios\Disney Bolt\storage. Улучшения здоровья, улучшения энергии и мини-игры. Сначала закройте игру.
 Game screen: health upgrades, power upgrades and mini-games
-= %улучшения здоровья, улучшения энергии и мини-игры
+= Экран игры: улучшения здоровья, улучшения энергии и мини-игры
 Power upgrades (Bolt)
 = Улучшения энергии (Вольт)
 Power upgrades (Penny)
@@ -65070,7 +65217,7 @@ Power upgrades (Penny)
 SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
 = Файлы SavedGame из Documents\Activision\Spider-Man FoF\Saved Games. Техножетоны и улучшения напарников. Сначала закройте игру.
 Game screen: tech tokens and sidekick upgrades
-= sтехножетоны и улучшения напарников
+= Экран игры: техножетоны и улучшения напарников
 Tech tokens
 = Техножетоны
 Sidekicks

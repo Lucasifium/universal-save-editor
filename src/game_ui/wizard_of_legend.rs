@@ -43,7 +43,7 @@ fn list(ui: &mut Ui, cx: &mut GameCtx, title: &str, hint: &str, at: &str, cols: 
     super::sort_by_name(&mut rows);
     panel(ui, title, |ui| {
         let locked: Vec<String> = rows.iter().flat_map(|r| cols.iter().map(|c| format!("{}/{}", r.1, c.1))).filter(|p| cx.get(p) == Some(&json!(false)) && cx.can_edit(p)).collect();
-        if !locked.is_empty() && quick_button(ui, format!("{}: {title}", tr("Unlock all")), tr("Ticks everything in this list.")) {
+        if !locked.is_empty() && quick_button(ui, crate::i18n::labelled(tr("Unlock all"), title), tr("Ticks everything in this list.")) {
             for p in &locked {
                 cx.set(p, json!(true));
             }

@@ -49,7 +49,7 @@ struct Shelf {
 
 const SHELVES: [(&str, Shelf); 4] = [
     ("O", Shelf { list: "ItemCloth", title: "Outfits" }),
-    ("C", Shelf { list: "ItemCap", title: "Caps" }),
+    ("C", Shelf { list: "ItemCap", title: "Hats" }),
     ("G", Shelf { list: "ItemGift", title: "Souvenirs" }),
     ("K", Shelf { list: "ItemSticker", title: "Stickers" }),
 ];
