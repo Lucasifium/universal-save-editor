@@ -1,0 +1,21 @@
+name = "Sonic Adventure DX"
+tab = "Save"
+accent = [40, 110, 210]
+kind = "Sonic Adventure DX save"
+markers = ["/Save/Black market rings"]
+subtitle = '''SonicDX01.snc from the SAVEDATA folder. Rings, lives and upgrades. Close the game first.'''
+tiles = [
+    ["Black market rings", "/Save/Black market rings"],
+    ["Emblems", "/Save/Emblems"],
+    ["Metal Sonic emblems", "/Save/Metal Sonic emblems"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [["Lives", "/Lives"], ["Story open", "/Story open"]]
+
+[[tables]]
+title = "Upgrades"
+path = "/Upgrades"
+cols = [["Found", "/Found"]]

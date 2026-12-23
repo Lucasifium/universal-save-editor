@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- FlatOut 2: new screen for money.
+- Need for Speed: Underground: new screen for money.
+- The Godfather: The Game: new screen for money.
+- Warcraft II: Tides of Darkness (DOS): new screen for gold, lumber and oil.
+- Dino Crisis 2: new screen for health, extinction points, ammo and items.
+- BioShock Remastered and BioShock 2 Remastered: new screen for money, ADAM, EVE, health, ammo, supplies and invention components.
+- Shadow Warrior (1997): new screen for health, armor, ammo, weapons and items.
+- Redneck Rampage: new screen for health, ammo, weapons and items.
 - Kena: Bridge of Spirits: new screen for crystals, Rot, health upgrades, abilities and hats.
 - Lords of the Fallen (2023): new screen for vigor, attributes, items, upgrade materials, weapon levels and the storage.
 - Saints Row (2022): new screen for cash, experience, perks and weapon skins.
@@ -59,6 +67,7 @@
 - Tavern Master: train staff and guards, fill barrels and crates, and edit the winter and beach taverns.
 - Supermarket Simulator: store name, equipment, unpaid bills and rent.
 - BeamNG.drive: career skills and reputation.
+- Help pages and engine guides now cover GameMaker, KiriKiri, Twine, TyranoScript, Naninovel and RPG Maker 2000 and 2003.
 - Pokémon Colosseum and Pokémon XD: Gale of Darkness: new screens for money, the bag and every Pokémon in the party and the PC, with levels, moves, IVs, EVs and a Shadow Pokémon's heart gauge.
 - Animal Crossing: New Leaf: new screen for each resident's Bells, medals and items, turnip prices, native fruit and the villagers.
 - LEGO Batman: Legacy of the Dark Knight: current saves open on the game screen, with studs and WayneTech Chips.
@@ -77,6 +86,19 @@
 - WRATH: Aeon of Ruin: new screen for health, armor and ammunition.
 - Two Point Campus: new screen for money, loans, salaries, energy and happiness, and for Kudosh.
 - Two Point Hospital: new screen for money, loans, staff ranks, experience, salaries, energy and happiness, and for Kudosh.
+- Duke Nukem 3D: new screen for health, armor, ammo, weapons and items.
+- Descent 3: new screen for shields, energy, weapons and ammo.
+- Miasmata: new screen for needs, medicine and the canteen.
+- Gothic and Gothic II: attributes, experience, learning points and item counts can now be edited in the world file of a save.
+- Kingpin: Life of Crime, Heretic II and Land of the Dead: Road to Fiddler's Green: new screens for ammo and what you carry.
+- Omikron: The Nomad Soul, Binary Domain and Iron Marines: new screens.
+- Harry Potter and the Chamber of Secrets: new screen for health, beans, potions and house points.
+- Enslaved: Odyssey to the West, Men of Valor, Unreal Tournament 2003, Steel Rats and Epistory: new screens.
+- NecroVision: Lost Company, Unreal Tournament 2004 and The LEGO NINJAGO Movie Video Game: new screens.
+- The first five Tomb Raider games, PAYDAY: The Heist, Terminator Salvation and Bionic Commando: new screens.
+- Sonic Adventure DX, Shrek 2, Worms 4 Mayhem and Worms Ultimate Mayhem: new screens.
+- Star Wars Jedi Knight: Dark Forces II, Mysteries of the Sith, Carmageddon, X-Blades and Painkiller: Overdose: new screens.
+- Dark Envoy and Bombshell: new screens.
 - New look: dark navy panels with gold headings, square corners and the Nunito Sans typeface. The light theme follows the same style.
 - Elden Ring: change equipped weapons, ammunition, armor and talismans, and hand in the Shadow of the Erdtree bell bearings. Characters last saved on an early patch can now be given weapons, armor and Ashes of War too.
 - Dark Souls: pick which bonfires you can warp to. In Dark Souls Remastered you can also change your attuned spells.
@@ -431,6 +453,17 @@
 - Ski-E-O! Ski Resort Tycoon: new screen for money, ticket price, experience, and the wage of the people you can hire.
 - Super Stunt Spectacular: new screen for points to spend, career level and best scores.
 - Adrenalin: Extreme Show: new screen for money.
+- Final Fantasy (NES), Phantasy Star, Super Mario Kart, Super Punch-Out!!, Yoshi's Story, Pokémon Snap and Sonic Rush: new screens for emulator saves.
+- Sonic Adventure 2: the main save now opens too, with lives, rings, story progress, upgrades and the rank, score, time and rings of every mission. Chao can also change type, looks, animal parts, medals and lessons. The GameCube version's saves work as well.
+- Solatorobo: Red the Hunter and Muramasa: The Demon Blade: new screens for emulator saves.
+- Shining Force III, Shining the Holy Ark, ActRaiser and Golden Axe Warrior: new screens for emulator saves.
+- Sega Saturn saves on a backup RAM cartridge (`.bcr`) open as well as the console's own memory.
+- Castlevania and Quest 64 (Nintendo 64), Sonic 3 & Knuckles, Soleil (Crusader of Centy) and Tales of Phantasia (PlayStation): new screens for emulator saves.
+- Nintendo 64 Controller Pak saves from a DexDrive (`.n64`) open too.
+- Pokémon Mystery Dungeon: Red and Blue Rescue Team, Explorers of Time, Darkness and Sky: new screens for emulator saves, with money, every Pokémon that joined, their moves, the bag and the storage.
+- PlayStation memory cards from a DexDrive (`.gme`) that were cut after the last save open too.
+- 3D Dot Game Heroes: new screen for PlayStation 3 saves, with gold, life, magic, potions, tools, every sword and the bestiary.
+- Theatrhythm Final Fantasy: Curtain Call: new screen for 3DS saves, with Rhythmia, every character, items, scrolls and CollectaCards.
 
 ## 0.9.16
 

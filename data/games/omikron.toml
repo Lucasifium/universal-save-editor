@@ -1,0 +1,20 @@
+name = "Omikron: The Nomad Soul"
+tab = "Saves"
+accent = [50, 90, 150]
+kind = "Omikron: The Nomad Soul save"
+markers = ["/Omikron/Saved games"]
+subtitle = '''The GAMES file from the IAM folder. Seteks, magic rings and character attributes. Close the game first.'''
+tiles = [
+    ["Saved games", "/Omikron/Saved games"],
+    ["Newest save", "/Omikron/Newest save"],
+]
+
+[[tables]]
+title = "Saves"
+path = "/Saves"
+cols = [["Job", "/Job"], ["Energy", "/Energy"], ["Seteks", "/Seteks"], ["Magic rings", "/Magic rings"]]
+
+[[tables]]
+title = "Attributes"
+path = "/Saves"
+cols = [["Attack", "/Attack"], ["Dodge", "/Dodge"], ["Body resistance", "/Body resistance"], ["Speed", "/Speed"], ["Fight experience", "/Fight experience"], ["Mana", "/Mana"]]

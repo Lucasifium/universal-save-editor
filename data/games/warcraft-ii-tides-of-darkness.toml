@@ -1,0 +1,15 @@
+name = "Warcraft II: Tides of Darkness"
+tab = "Resources"
+accent = [150, 60, 40]
+kind = "Warcraft II DOS save"
+markers = ["/Resources/Lumber"]
+subtitle = '''A .SAV file from the game folder of the DOS version. Gold, lumber and oil. Close the game first.'''
+tiles = [
+    ["Name", "/Save/Name"],
+    ["Race", "/Save/Race"],
+]
+
+[[lists]]
+title = "Resources"
+path = "/Resources"
+shape = "map"
