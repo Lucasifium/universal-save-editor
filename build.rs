@@ -16,9 +16,25 @@ fn lzma(data: &[u8]) -> Vec<u8> {
     w.finish().expect("lzma")
 }
 
+/// Writes `data`, packed, as `name` in OUT_DIR. This script runs again after any change under src, so
+/// a file whose data (and this script) didn't change since the last run is left alone.
+fn write_packed(out_dir: &std::path::Path, name: &str, data: &[u8]) {
+    use std::hash::{Hash, Hasher};
+    let mut h = std::hash::DefaultHasher::new();
+    (include_str!("build.rs"), data).hash(&mut h);
+    let stamp = format!("{:016x} {}", h.finish(), data.len());
+    let (file, stamp_file) = (out_dir.join(name), out_dir.join(format!("{name}.stamp")));
+    if file.is_file() && std::fs::read_to_string(&stamp_file).is_ok_and(|s| s == stamp) {
+        return;
+    }
+    let _ = std::fs::remove_file(&stamp_file);
+    std::fs::write(&file, lzma(data)).expect("write packed file");
+    std::fs::write(&stamp_file, stamp).expect("write stamp");
+}
+
 /// Packs the translations (src/i18n/*.txt) for `src/i18n.rs`: i18n_ids.bin has the id of every
 /// English text once, and i18n_<language>.lzma the translations in the same order, one a line,
-/// with an empty line for a text that stays as it is.
+/// with an empty line for a text that isn't in the catalog.
 fn pack_catalogs(out_dir: &std::path::Path) {
     let dir = std::path::PathBuf::from(std::env::var("CARGO_MANIFEST_DIR").unwrap()).join("src").join("i18n");
     println!("cargo:rerun-if-changed={}", dir.display());
@@ -52,8 +68,8 @@ fn pack_catalogs(out_dir: &std::path::Path) {
         for (code, table) in &tables {
             let order = &order;
             s.spawn(move || {
-                let lines: Vec<&str> = order.iter().map(|k| table.get(k).filter(|t| *t != k).map_or("", String::as_str)).collect();
-                std::fs::write(out_dir.join(format!("i18n_{code}.lzma")), lzma(lines.join("\n").as_bytes())).expect("write catalog");
+                let lines: Vec<&str> = order.iter().map(|k| table.get(k).map_or("", String::as_str)).collect();
+                write_packed(out_dir, &format!("i18n_{code}.lzma"), lines.join("\n").as_bytes());
             });
         }
     });
@@ -103,7 +119,7 @@ fn pack_texts(out_dir: &std::path::Path) {
         games.extend(std::fs::read(&f).expect("game definition"));
         games.push(0);
     }
-    std::fs::write(out_dir.join("games.lzma"), lzma(&games)).expect("write game definitions");
+    write_packed(out_dir, "games.lzma", &games);
     let mut list = String::from("static GAME_DEFINITIONS: &[u8] = include_bytes!(concat!(env!(\"OUT_DIR\"), \"/games.lzma\"));\nconst FILES: &[(&str, &[u8])] = &[\n");
     for (i, (name, _)) in texts.iter().enumerate() {
         list.push_str(&format!("    ({name:?}, include_bytes!(concat!(env!(\"OUT_DIR\"), \"/text{i}.lzma\"))),\n"));
@@ -116,7 +132,7 @@ fn pack_texts(out_dir: &std::path::Path) {
         for _ in 0..threads {
             s.spawn(|| {
                 while let Some((i, (_, text))) = Some(next.fetch_add(1, std::sync::atomic::Ordering::Relaxed)).and_then(|i| Some((i, texts.get(i)?))) {
-                    std::fs::write(out_dir.join(format!("text{i}.lzma")), lzma(text)).expect("write name list");
+                    write_packed(out_dir, &format!("text{i}.lzma"), text);
                 }
             });
         }

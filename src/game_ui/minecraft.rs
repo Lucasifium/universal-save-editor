@@ -705,7 +705,6 @@ mod tests {
 
     #[test]
     fn potions_have_names() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         assert_eq!(potion_name("minecraft:strong_healing"), "Healing II");
         assert_eq!(potion_name("minecraft:long_night_vision"), "Night vision (longer)");
@@ -714,7 +713,6 @@ mod tests {
 
     #[test]
     fn slots_have_names() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         assert_eq!(slot_name("mc_inv", "/Item slots/Inventory/2"), "Hotbar 3");
         assert_eq!(slot_name("mc_inv", "/Item slots/Inventory/11"), "Item slot 12");

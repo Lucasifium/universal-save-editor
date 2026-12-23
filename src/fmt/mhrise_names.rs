@@ -63,7 +63,7 @@ pub const BUDDY_LAYERED: u32 = 0x2010_0000;
 pub fn layered() -> &'static [Layered] {
     static LAYERED: OnceLock<Vec<Layered>> = OnceLock::new();
     LAYERED.get_or_init(|| {
-        include_str!("data/mhrise_layered.tsv")
+        crate::packed_text!("fmt/data/mhrise_layered.tsv")
             .lines()
             .filter_map(|l| {
                 let mut c = l.split('\t');

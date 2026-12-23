@@ -15,6 +15,7 @@
 use std::collections::HashMap;
 use std::sync::OnceLock;
 
+#[cfg_attr(not(test), allow(dead_code))]
 pub mod pack;
 
 /// The id (`pack::text_id`) of every English text, eight bytes each.
@@ -107,7 +108,7 @@ fn table(i: usize) -> Option<&'static HashMap<u64, &'static str>> {
 fn unpack(packed: &[u8]) -> HashMap<u64, &'static str> {
     let text = crate::packed_text::unpack(packed);
     let ids = TEXT_IDS.chunks_exact(8).map(|b| u64::from_le_bytes([b[0], b[1], b[2], b[3], b[4], b[5], b[6], b[7]]));
-    // An empty line is a text that stays as it is.
+    // An empty line is a text that isn't in this catalog.
     ids.zip(text.split('\n')).filter(|(_, t)| !t.is_empty()).collect()
 }
 
@@ -170,11 +171,11 @@ pub fn tr_any(s: &str) -> &str {
 /// game's own item names has only a few that match a word of the editor, and keeps the names the
 /// game uses rather than mixing two languages.
 pub fn mostly_known<'a>(names: impl IntoIterator<Item = &'a str>) -> bool {
-    let Some(t) = table(CURRENT.load(Ordering::Relaxed)) else { return false };
+    let Some(t) = table(chosen::get()) else { return false };
     let (mut known, mut all) = (0, 0);
     for n in names {
         all += 1;
-        known += usize::from(t.contains_key(n));
+        known += usize::from(t.contains_key(&pack::text_id(n)));
     }
     known > 0 && known * 2 >= all
 }
@@ -250,9 +251,9 @@ mod tests {
             let packed = table(i).unwrap();
             let file: HashMap<String, &str> = parse(l.catalog).into_iter().collect();
             for (k, t) in &file {
-                assert_eq!(packed.get(&pack::text_id(k)).copied().unwrap_or(k), *t, "{}: {k:?}", l.code);
+                assert_eq!(packed.get(&pack::text_id(k)).copied(), Some(*t), "{}: {k:?}", l.code);
             }
-            assert_eq!(packed.len(), file.iter().filter(|(k, t)| k != *t).count(), "{}", l.code);
+            assert_eq!(packed.len(), file.len(), "{}", l.code);
         }
     }
 
