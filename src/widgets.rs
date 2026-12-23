@@ -263,12 +263,29 @@ pub fn choice_editor(ui: &mut Ui, id_src: &str, current: &str, list: &[String], 
     choice_editor_named(ui, id_src, current, list, width, "")
 }
 
+/// Whether the choices in `list` are shown translated: plain words such as "Easy" and "Hard" are,
+/// while a game's own names stay as they are even where a few match a word of the editor.
+pub fn choices_in_words(list: &[String]) -> bool {
+    list.len() <= 100 && 2 * list.iter().filter(|n| crate::i18n::known(n)).count() >= list.len()
+}
+
+/// How the choice `name` reads on screen. An empty place is the editor's own word for it, so it is
+/// translated in any list.
+pub fn choice_text(name: &str, in_words: bool) -> &str {
+    if in_words || matches!(name, "(empty)" | "(none)" | "Empty" | "Empty slot" | "None" | "Nothing") {
+        crate::i18n::tr_any(name)
+    } else {
+        name
+    }
+}
+
 /// `choice_editor` whose drop-down is named `name` for a screen reader (the field it sets).
 pub fn choice_editor_named(ui: &mut Ui, id_src: &str, current: &str, list: &[String], width: f32, name: &str) -> Option<Value> {
     let mut out = None;
     let id = ui.make_persistent_id(("choice", id_src));
     let fid = id.with("filter");
-    let combo = egui::ComboBox::from_id_salt(id).selected_text(crate::i18n::tr_any(current)).width(width.min(260.0)).height(CHOICE_POPUP_HEIGHT).show_ui(ui, |ui| {
+    let in_words = choices_in_words(list);
+    let combo = egui::ComboBox::from_id_salt(id).selected_text(choice_text(current, in_words)).width(width.min(260.0)).height(CHOICE_POPUP_HEIGHT).show_ui(ui, |ui| {
         let before = ui.data(|d| d.get_temp::<String>(fid)).unwrap_or_default();
         let mut filter = before.clone();
         let r = ui.add(TextEdit::singleline(&mut filter).hint_text(tr("Type to filter…")).desired_width(f32::INFINITY));
@@ -276,7 +293,7 @@ pub fn choice_editor_named(ui: &mut Ui, id_src: &str, current: &str, list: &[Str
             r.request_focus();
         }
         let f = filter.trim().to_lowercase();
-        let shown: Vec<&String> = list.iter().filter(|n| f.is_empty() || n.to_lowercase().contains(&f) || crate::i18n::tr_any(n).to_lowercase().contains(&f)).collect();
+        let shown: Vec<&String> = list.iter().filter(|n| f.is_empty() || n.to_lowercase().contains(&f) || choice_text(n, in_words).to_lowercase().contains(&f)).collect();
         // The rows get a fixed-height box of their own (the filter box stays outside it), so the
         // list keeps one readable size however few rows match, and goes back to the top when the
         // filter changes instead of keeping an offset that no longer fits the shorter list.
@@ -289,7 +306,7 @@ pub fn choice_editor_named(ui: &mut Ui, id_src: &str, current: &str, list: &[Str
         area.show_rows(ui, ui.spacing().interact_size.y, shown.len(), |ui, range| {
             for i in range {
                 let name = shown[i];
-                if ui.selectable_label(name == current, crate::i18n::tr_any(name)).clicked() && name != current {
+                if ui.selectable_label(name == current, choice_text(name, in_words)).clicked() && name != current {
                     out = Some(Value::String(name.clone()));
                 }
             }

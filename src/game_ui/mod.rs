@@ -1238,8 +1238,12 @@ impl GameCtx<'_> {
         let font = egui::TextStyle::Button.resolve(ui.style());
         let widest = paths
             .into_iter()
-            .filter(|p| self.can_edit(p) && self.tree.and_then(|t| t.choices(p)).is_some())
-            .filter_map(|p| self.text(p))
+            .filter(|p| self.can_edit(p))
+            .filter_map(|p| {
+                let list = self.tree?.choices(p)?;
+                let text = self.text(p)?;
+                Some(widgets::choice_text(&text, widgets::choices_in_words(&list)).to_string())
+            })
             .map(|t| ui.fonts(|f| f.layout_no_wrap(t, font.clone(), Color32::WHITE).size().x))
             .reduce(f32::max)?;
         let sp = ui.spacing();
@@ -1366,7 +1370,11 @@ impl GameCtx<'_> {
 
     /// "Label [editor]" with the label cut to `label_w`, so columns of them line up.
     pub fn row_fixed(&mut self, ui: &mut Ui, label: &str, p: &str, label_w: f32, width: f32) {
-        let label = tr_any(label);
+        self.row_fixed_as_is(ui, tr_any(label), p, label_w, width);
+    }
+
+    /// `row_fixed` for a name shown as it is.
+    fn row_fixed_as_is(&mut self, ui: &mut Ui, label: &str, p: &str, label_w: f32, width: f32) {
         if self.get(p).is_none() {
             return;
         }
@@ -1556,7 +1564,11 @@ impl GameCtx<'_> {
 
     /// A toggle chip for an on/off value.
     pub fn chip(&mut self, ui: &mut Ui, label: &str, p: &str, color: Color32) {
-        let label = tr_any(label);
+        self.chip_as_is(ui, tr_any(label), p, color);
+    }
+
+    /// `chip` for a name that is never translated (a character's or an item's name from the game).
+    pub fn chip_as_is(&mut self, ui: &mut Ui, label: &str, p: &str, color: Color32) {
         let Some(v) = self.get(p).cloned() else { return };
         let on = self.flag(p);
         let editable = self.can_edit(p);
@@ -2555,7 +2567,10 @@ pub(super) fn fit_rows(ui: &mut Ui, cx: &mut GameCtx, id: impl std::hash::Hash +
     }
     let font = egui::TextStyle::Body.resolve(ui.style());
     let color = ui.visuals().text_color();
-    let widest = rows.iter().map(|(l, _)| ui.fonts(|f| f.layout_no_wrap(tr_any(l).to_string(), font.clone(), color).size().x)).fold(0.0_f32, f32::max);
+    // A list of the game's own names stays in one language where only a few match a word of the editor.
+    let own_names = rows.len() >= 8 && 4 * rows.iter().filter(|(l, _)| crate::i18n::known(l)).count() < rows.len();
+    let shown_as = |l: &str| if own_names { l.to_string() } else { tr_any(l).to_string() };
+    let widest = rows.iter().map(|(l, _)| ui.fonts(|f| f.layout_no_wrap(shown_as(l), font.clone(), color).size().x)).fold(0.0_f32, f32::max);
     let gap = ui.spacing().item_spacing.x;
     let label_w = widest.ceil() + 4.0;
     // The faint limit after a box ("/ 99") takes room too, or it runs into the next column's names.
@@ -2573,7 +2588,7 @@ pub(super) fn fit_rows(ui: &mut Ui, cx: &mut GameCtx, id: impl std::hash::Hash +
             let ui = &mut cs[c];
             ui.push_id((id, c), |ui| {
                 for (label, p) in chunk {
-                    cx.row_fixed(ui, label, p, label_w, width);
+                    cx.row_fixed_as_is(ui, &shown_as(label), p, label_w, width);
                 }
             });
         }

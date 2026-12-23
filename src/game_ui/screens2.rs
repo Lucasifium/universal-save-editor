@@ -2843,7 +2843,7 @@ fn persona_compendium(ui: &mut Ui, cx: &mut GameCtx, base: &str, accent: Color32
         egui::ScrollArea::vertical().show_list(ui, "persona_compendium", 420.0, |ui| {
             ui.horizontal_wrapped(|ui| {
                 for k in shown {
-                    cx.chip(ui, k, &join(&list, k), accent);
+                    cx.chip_as_is(ui, k, &join(&list, k), accent);
                 }
             });
         });

@@ -32,11 +32,11 @@ pub fn is_phasmophobia(root: &Value) -> bool {
 
 /// An item's key in words, its abbreviations in capitals: `EMFReader` is "EMF reader".
 fn gear_name(key: &str) -> String {
-    let short = ["DSLR", "EMF", "EVP", "IR", "UV"].iter().find_map(|a| {
-        let (head, rest) = key.split_at_checked(a.len())?;
-        (head.eq_ignore_ascii_case(a) && rest.starts_with(|c: char| c.is_ascii_uppercase())).then(|| format!("{a} {}", words(rest).to_lowercase()))
-    });
-    short.unwrap_or_else(|| words(key))
+    let short = ["DSLR", "EMF", "EVP", "IR", "UV"].iter().find(|a| key.get(..a.len()).is_some_and(|k| k.eq_ignore_ascii_case(a)) && key[a.len()..].starts_with(|c: char| c.is_ascii_uppercase()));
+    match short {
+        Some(a) => format!("{a} {}", words(&key[a.len()..]).to_lowercase()),
+        None => words(key),
+    }
 }
 
 pub fn phasmophobia(ui: &mut Ui, cx: &mut GameCtx) {
@@ -60,38 +60,41 @@ pub fn phasmophobia(ui: &mut Ui, cx: &mut GameCtx) {
     let names = ["Equipment", "Tiers", "Unlocks", "Statistics"];
     let t = super::pages(ui, "phasmo_tabs", &names.iter().map(|s| s.to_string()).collect::<Vec<_>>());
     panel(ui, names[t], |ui| {
-        let q = filter_box(ui, "phasmo_filter", "name");
+        let rows = entries(cx, |k, v| match t {
+            0 => (v.is_number() && !k.starts_with("committed")).then(|| k.strip_suffix("Inventory").map(gear_name)).flatten(),
+            1 => v.is_number().then(|| k.strip_suffix("Tier").map(gear_name)).flatten(),
+            2 => v.is_boolean().then(|| k.strip_suffix("UnlockOwned").map(gear_name)).flatten(),
+            _ => {
+                let above = ["PlayersMoney", "NewLevel", "Prestige", "PrestigeIndex", "Experience"].contains(&k);
+                let other = k.ends_with("Inventory") || k.ends_with("Tier") || k.ends_with("Seed") || k.starts_with("daily") || k.starts_with("weekly");
+                (v.is_number() && !other && !above).then(|| words(k))
+            }
+        });
+        // A handful of rows needs no filter.
+        let q = if rows.len() > 8 { filter_box(ui, "phasmo_filter", "name") } else { String::new() };
+        let rows = filtered(rows, &q);
         ui.add_space(4.0);
         match t {
             0 => {
-                let rows = entries(cx, |k, v| (v.is_number() && !k.starts_with("committed")).then(|| k.strip_suffix("Inventory").map(gear_name)).flatten());
-                value_rows(ui, cx, "phasmo_eq", &filtered(rows, &q));
+                value_rows(ui, cx, "phasmo_eq", &rows);
                 ui.weak(tr("How many of each item you own. The shop sells them one at a time; the save itself takes any number."));
             }
             1 => {
-                let rows = entries(cx, |k, v| v.is_number().then(|| k.strip_suffix("Tier").map(gear_name)).flatten());
-                value_rows(ui, cx, "phasmo_tier", &filtered(rows, &q));
+                value_rows(ui, cx, "phasmo_tier", &rows);
                 ui.weak(tr("The tier of each item in your loadout: 0, 1 or 2 for tiers I, II and III. A tier also has to be unlocked (next tab)."));
             }
+            2 if rows.is_empty() && q.is_empty() => {
+                ui.weak(tr("No unlock flags in this save."));
+            }
             2 => {
-                let rows = entries(cx, |k, v| v.is_boolean().then(|| k.strip_suffix("UnlockOwned").map(gear_name)).flatten());
-                let rows = filtered(rows, &q);
                 ui.horizontal_wrapped(|ui| {
                     for (label, p) in &rows {
                         cx.chip(ui, label, p, accent);
                     }
                 });
-                if rows.is_empty() {
-                    ui.weak(tr("No unlock flags in this save."));
-                }
             }
             _ => {
-                let skip = ["PlayersMoney", "NewLevel", "Prestige", "PrestigeIndex", "Experience"];
-                let rows = entries(cx, |k, v| {
-                    let other = k.ends_with("Inventory") || k.ends_with("Tier") || k.ends_with("Seed") || k.starts_with("daily") || k.starts_with("weekly") || skip.contains(&k);
-                    (v.is_number() && !other).then(|| words(k))
-                });
-                value_rows(ui, cx, "phasmo_stats", &filtered(rows, &q));
+                value_rows(ui, cx, "phasmo_stats", &rows);
                 ui.weak(tr("Counters from the journal's statistics pages and the other numbers the save keeps."));
             }
         }

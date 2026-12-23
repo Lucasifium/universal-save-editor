@@ -29,7 +29,7 @@ pub(super) fn self_shot(ctx: &egui::Context) {
                 ctx.send_viewport_cmd(egui::ViewportCommand::Close);
                 continue;
             }
-            let _ = std::fs::write(Path::new(&out).with_extension(format!("{n}.png")), png(&image));
+            let _ = std::fs::write(Path::new(&out).with_extension(format!("{n}.png")), png(&image)); // i18n-ok: a file name
             if n + 1 < SHOT_TABS.load(Ordering::SeqCst) {
                 SHOT_TAB.store(n + 1, Ordering::SeqCst);
                 ctx.data_mut(|d| d.insert_temp(next, ctx_time + 1.5));

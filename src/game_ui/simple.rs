@@ -794,6 +794,12 @@ fn has_words(s: &str) -> bool {
     known(s) || s.rsplit_once(' ').is_some_and(numbered)
 }
 
+/// Whether at least half of `names` are plain words the editor translates.
+fn mostly_words(names: impl Iterator<Item = String>) -> bool {
+    let (all, known) = names.fold((0, 0), |(all, known), n| (all + 1, known + usize::from(has_words(&n))));
+    known * 2 >= all
+}
+
 /// A title, heading or label of a table-driven screen in the language in use. Titles such as
 /// "Slot 2: options" or "Spiral Mountain jiggies" are put together from translated parts; names
 /// of games, items and moves stay as they are.
@@ -1015,9 +1021,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         let short = if t.names.iter().any(|(_, n)| *n == name) { name.clone() } else { short_item_name(&name) };
                         (raw, name, short)
                     };
-                    // Plain words such as "Handgun" and "Rifle" are translated, but only when every
-                    // row is: names of items and people stay in one language.
-                    let in_words = crate::i18n::current_index() != 0 && rows.iter().all(|(_, key, key_name)| has_words(&names_of(cx, key, key_name).2));
+                    // Plain words such as "Handgun" and "Rifle" are translated; the game's own names of
+                    // items and people stay as they are, also where a few match a word of the editor.
+                    let in_words = crate::i18n::current_index() != 0 && mostly_words(rows.iter().map(|(_, key, key_name)| names_of(cx, key, key_name).2));
                     let head_key = format!("simple_table/{i}/{ti}");
                     let area = crate::widgets::ListBox::show_list(egui::ScrollArea::both(), ui, ("simple_table_scroll", i, ti), 520.0, |ui| {
                         let grid = egui::Grid::new(("simple_table", i, ti)).num_columns(used.len() + 1).spacing([8.0, 4.0]).striped(true).show(ui, |ui| {
@@ -1115,8 +1121,16 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     if s.name == "Monster Hunter Wilds" {
                         super::mhwilds::add_item(ui, cx, l);
                     }
+                    // The game's own item names are left as they are rather than translating the few
+                    // that match a word of the editor.
+                    let in_words = crate::i18n::current_index() != 0 && l.names.len() <= 100 && mostly_words(list.iter().map(|(id, _)| name_of(l, id)));
                     let q = filter(ui, &format!("{i}/{li}"), list.len());
-                    let mut shown: Vec<(String, &String)> = list.iter().map(|(id, p)| (name_of(l, id), p)).filter(|(name, _)| q.is_empty() || name.to_lowercase().contains(&q)).collect();
+                    let mut shown: Vec<(String, &String)> = list
+                        .iter()
+                        .map(|(id, p)| (name_of(l, id), p))
+                        .filter(|(name, _)| q.is_empty() || name.to_lowercase().contains(&q) || (in_words && tr_text(name).to_lowercase().contains(&q)))
+                        .map(|(name, p)| (if in_words { tr_text(&name) } else { name }, p))
+                        .collect();
                     // A to Z, as the other lists of names are; entries without a name of their
                     // own ("Item 302") after the named ones. Each list keeps its rows in place
                     // while it is edited, as names don't change.
@@ -1130,13 +1144,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         let grid = egui::Grid::new(("simple_list", i, li, col)).num_columns(2).spacing([14.0, 4.0]).max_col_width((ui.available_width() - 110.0 - 14.0 - 84.0).max(90.0));
                         grid.show(ui, |ui| {
                             for (name, p) in &shown[range] {
-                                // Long tables of names are the game's own item names: left as they are
-                                // rather than translating the few that match a word of the editor.
-                                if l.names.len() > 100 {
-                                    cx.label_as_is(ui, name, p);
-                                } else {
-                                    cx.label(ui, name, p);
-                                }
+                                cx.label_as_is(ui, name, p);
                                 let n = cx.edits.len();
                                 ui.horizontal(|ui| cx.editor(ui, p, 110.0));
                                 if cx.edits.len() > n {
