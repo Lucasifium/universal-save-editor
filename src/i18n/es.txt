@@ -1168,9 +1168,6 @@ Experience multiplier
 Fights won
 = Combates ganados
 
-Fists
-= Puños
-
 Game screen: Hegemony credits, wins, deaths, chests opened and play time
 = Pantalla del juego: créditos de la Hegemonía, victorias, muertes, cofres abiertos y tiempo de juego
 
@@ -1479,9 +1476,6 @@ MOAB
 Magic points
 = Puntos de magia
 
-Military points
-= Puntos militares
-
 Missions fought
 = Misiones jugadas
 
@@ -1739,9 +1733,6 @@ Lightning
 Lumber cut
 = Madera obtenida
 
-Matches
-= Partidos
-
 Maximum burst
 = Ráfaga máxima
 
@@ -1837,9 +1828,6 @@ UserSlot<n>_Player.save (one file per slot) from %USERPROFILE%\\AppData\\LocalLo
 
 Your side
 = Tu bando
-
-Zoe
-= Zoe
 
 antonblast_save_slot<n>.sav (one file per slot) from %LOCALAPPDATA%\\ANTONBLAST. Points to spend, extra health, accessories, and the stages you have cleared. Close the game first.
 = antonblast_save_slot<n>.sav (un archivo por ranura) de %LOCALAPPDATA%\ANTONBLAST. Puntos para gastar, salud extra, accesorios y las fases que has superado. Cierra primero el juego.
@@ -4177,9 +4165,6 @@ Brings every class to level 30 with all of its skills.
 Brings every weapon to its highest level and buys all of its upgrades. Skins stay as they are.
 = Sube cada arma a su nivel máximo y compra todas sus mejoras. Los aspectos no cambian.
 
-Class {0}
-= Clase {0}
-
 Dronemaster
 = Maestro de drones
 
@@ -5891,8 +5876,6 @@ Gun energy (%)
 HyperLight_RecordOfTheDrifter_0.sav (and _1, _2, _3) from %LOCALAPPDATA%\HyperLightDrifter. A save only loads on the PC that made it, and editing doesn't change that. Close the game first.
 = HyperLight_RecordOfTheDrifter_0.sav (y _1, _2, _3) de %LOCALAPPDATA%\HyperLightDrifter. Una partida solo carga en el PC que la creó, y editarla no cambia eso. Cierra antes el juego.
 
-# src/game_ui/schedule1.rs
-
 # src/game_ui/dave.rs
 
 Game screen: gold, Bei, chef flames, research and trust points, every sushi ingredient, ore and material by name with a Max crafting materials button, and your staff's levels and skills. The save's encryption is removed and put back on save
@@ -6244,8 +6227,6 @@ Game screen: Eve's health, shield, gauges, level, experience and skill points, t
 
 Game screen: health of the player and other characters, money, every item by name with its count and the ammo it holds, and the save count
 = Pantalla del juego: salud del jugador y de otros personajes, dinero, cada objeto por su nombre con su cantidad y la munición que lleva, y el número de guardados
-
-# src/game_ui/re_box.rs
 
 # ARK: Survival Evolved
 
@@ -20277,8 +20258,6 @@ Shell game plays
 Shells
 = Cartuchos de escopeta
 
-
-
 Shield
 = Escudo
 
@@ -33019,7 +32998,6 @@ Times cheated
 Times wasted
 = Veces muerto
 
-
 Currency stacks
 = Pilas de divisas
 
@@ -42339,7 +42317,6 @@ Zenny
 SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999) and in the item and ammo pouches (up to the carry limit). Ranks, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
 = SAVEDATA1000 de Steam\userdata\<account>\582010\remote, de antes de Iceborne (se descifra y al guardar se vuelve a cifrar y firmar); las partidas guardadas desde Iceborne aún no son compatibles. Los zenis y puntos de investigación de cada cazador y las pilas de las cajas de objetos, munición, materiales y adornos (de 1 a 9999) y de las bolsas de objetos y munición (hasta el máximo que se puede llevar). Rangos, equipo y lo demás quedan en el Árbol. Cierra antes el juego y deja que Steam Cloud termine de sincronizar, o podría restaurar su propia copia. Otros jugadores ven a tu cazador en línea, así que usa valores que el juego podría dar.
 
-# 7 Days to Die
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
 Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
 = Sube cada material de fabricación del baúl a 9.999, lo máximo que guarda de un objeto. Solo cambian los materiales que ya están en el baúl. Consumibles, munición, artículos de venta y objetos de colaboración no se tocan.
@@ -45402,7 +45379,6 @@ Game screen: credits, and each party member's level, experience, HP and SP. The 
 dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP. The MD5 kept in the .savslot file is written again for you. Close the game first.
 = dataNNNN.sav de Documents\Neptunia ReBirth1, con el dataNNNN.savslot al lado. Los créditos y el nivel, la experiencia, los PV y PM de cada miembro del grupo. El MD5 del archivo .savslot se vuelve a escribir por ti. Cierra el juego primero.
 
-# Trials of Mana
 # Ni no Kuni: Wrath of the White Witch Remastered
 Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
 = Cierra primero el juego. Desactiva la sincronización de Steam Cloud para el juego, o la copia de la nube puede reemplazar una partida editada.
@@ -45419,8 +45395,6 @@ Trick
 Toughness
 = Dureza
 
-# The Legend of Heroes: Trails of Cold Steel III
-# The Legend of Heroes: Trails of Cold Steel IV
 # Legend of Mana
 Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
 = Cierra primero el juego. La suma de la partida se vuelve a escribir por ti. Desactiva Steam Cloud para el juego, o la copia de la nube puede reemplazar una partida editada.
@@ -45563,8 +45537,6 @@ A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, S
 
 Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again
 = Pantalla del juego: por cada ranura usada, monedas, estrellas brillantes, fragmentos estelares, nivel de Mario, puntos estelares, PS, PF, PB y poder estelar; las dos sumas de control de la ranura se recalculan
-
-# Castlevania: Aria of Sorrow
 
 # Advance Wars
 COs
@@ -45947,8 +45919,6 @@ Sole Survivor
 
 If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
 = Si el nombre o la ubicación muestran letras erróneas, elige el idioma que tenía Windows cuando se creó la partida. Solo cambia cómo se muestra el texto; la partida no se modifica.
-
-# Bloodborne
 
 # src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
 Bonfires
@@ -56782,8 +56752,6 @@ The GAMES file from the IAM folder. Seteks, magic rings and character attributes
 The game.ssv file from the folder of a save. Cash, ammo, armor and weapons. Close the game first.
 = El archivo game.ssv de la carpeta de una partida. Efectivo, munición, armadura y armas. Cierra el juego antes.
 
-# Gothic
-
 # Miasmata
 
 The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.
@@ -57281,9 +57249,6 @@ Invisibility potions
 
 Slow-fall potions
 = Pociones de caída lenta
-
-Holy water
-= Agua bendita
 
 Flash bombs
 = Bombas cegadoras
@@ -58574,9 +58539,6 @@ Design 5
 Design 6
 = Diseño 6
 
-Divine Favor
-= Favor divino
-
 EOBDATA.SAV from the game's folder. Hit points, food, level, experience and attributes of your party. Close the game first.
 = EOBDATA.SAV de la carpeta del juego. Puntos de vida, comida, nivel, experiencia y atributos de tu grupo. Cierra primero el juego.
 
@@ -58832,9 +58794,6 @@ Third class level
 Thrown Weapon
 = Arma arrojadiza
 
-Torches
-= Antorchas
-
 Valor
 = Valor
 
@@ -58861,9 +58820,6 @@ A SAVEENGN.00 to SAVEENGN.09 file from the game's ARENA folder. Gold, experience
 
 Game screen: gold, experience, health, spell points, attributes, potions, charges of magic items, and the condition of weapons and armor
 = Pantalla del juego: oro, experiencia, salud, puntos de hechizo, atributos, pociones, cargas de objetos mágicos y el estado de armas y armaduras
-
-Weapons and armor
-= Armas y armaduras
 
 Oranges
 = Naranjas
@@ -59590,8 +59546,6 @@ A slot such as Slot01.sav from the game's folder in Public Documents. Extraction
 = Una ranura como Slot01.sav, de la carpeta del juego en Documentos públicos. También abre Extraction Point y Perseus Mandate.
 Game screen: health, slow motion, medkits and ammo
 = Pantalla del juego: salud, cámara lenta, botiquines y munición
-Semi-automatic rifle
-= Rifle semiautomático
 Advanced rifle
 = Rifle avanzado
 Penetrator
@@ -60521,9 +60475,6 @@ Platinum relics
 = Reliquias de platino
 Completion
 = Progreso
-# data/games, indies 5
-
-# src/game_ui/darkest.rs
 
 # src/game_ui/isaac.rs, src/games.rs
 

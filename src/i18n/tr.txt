@@ -1168,9 +1168,6 @@ Experience multiplier
 Fights won
 = Kazanılan dövüşler
 
-Fists
-= Yumruklar
-
 Game screen: Hegemony credits, wins, deaths, chests opened and play time
 = Oyun ekranı: Hegemonya kredileri, galibiyetler, ölümler, açılan sandıklar ve oyun süresi
 
@@ -1479,9 +1476,6 @@ MOAB
 Magic points
 = Büyü puanları
 
-Military points
-= Askeri puanlar
-
 Missions fought
 = Oynanan görevler
 
@@ -1739,9 +1733,6 @@ Lightning
 Lumber cut
 = Kesilen kereste
 
-Matches
-= Maçlar
-
 Maximum burst
 = En yüksek patlama
 
@@ -1837,9 +1828,6 @@ UserSlot<n>_Player.save (one file per slot) from %USERPROFILE%\\AppData\\LocalLo
 
 Your side
 = Senin tarafın
-
-Zoe
-= Zoe
 
 antonblast_save_slot<n>.sav (one file per slot) from %LOCALAPPDATA%\\ANTONBLAST. Points to spend, extra health, accessories, and the stages you have cleared. Close the game first.
 = %LOCALAPPDATA%\ANTONBLAST içindeki antonblast_save_slot<n>.sav (slot başına bir dosya). Harcanacak puanlar, ek sağlık, aksesuarlar ve geçtiğin bölümler. Önce oyunu kapat.
@@ -4177,9 +4165,6 @@ Brings every class to level 30 with all of its skills.
 Brings every weapon to its highest level and buys all of its upgrades. Skins stay as they are.
 = Her silahı en yüksek seviyeye çıkarır ve tüm geliştirmelerini satın alır. Görünümler değişmez.
 
-Class {0}
-= Sınıf {0}
-
 Dronemaster
 = Drone ustası
 
@@ -5891,8 +5876,6 @@ Gun energy (%)
 HyperLight_RecordOfTheDrifter_0.sav (and _1, _2, _3) from %LOCALAPPDATA%\HyperLightDrifter. A save only loads on the PC that made it, and editing doesn't change that. Close the game first.
 = %LOCALAPPDATA%\HyperLightDrifter içindeki HyperLight_RecordOfTheDrifter_0.sav (ve _1, _2, _3). Bir kayıt yalnızca oluşturulduğu bilgisayarda yüklenir, düzenlemek bunu değiştirmez. Önce oyunu kapatın.
 
-# src/game_ui/schedule1.rs
-
 # src/game_ui/dave.rs
 
 Game screen: gold, Bei, chef flames, research and trust points, every sushi ingredient, ore and material by name with a Max crafting materials button, and your staff's levels and skills. The save's encryption is removed and put back on save
@@ -6244,8 +6227,6 @@ Game screen: Eve's health, shield, gauges, level, experience and skill points, t
 
 Game screen: health of the player and other characters, money, every item by name with its count and the ammo it holds, and the save count
 = Oyun ekranı: oyuncunun ve diğer karakterlerin canı, para, adıyla her eşya, sayısı ve içindeki mermi, ayrıca kayıt sayısı
-
-# src/game_ui/re_box.rs
 
 # ARK: Survival Evolved
 
@@ -33011,7 +32992,6 @@ Times cheated
 Times wasted
 = Ölme sayısı
 
-
 Currency stacks
 = Para birimi yığınları
 
@@ -42338,7 +42318,6 @@ Zenny
 SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999) and in the item and ammo pouches (up to the carry limit). Ranks, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
 = Steam\userdata\<account>\582010\remote içindeki SAVEDATA1000, Iceborne öncesi (şifresi çözülür, kaydederken yeniden şifrelenip imzalanır); Iceborne'dan beri yazılan kayıtlar henüz desteklenmiyor. Her avcının zenny ve araştırma puanları ile eşya, cephane, malzeme ve süs kutularındaki yığınlar (1 ile 9.999 arası) ve eşya ile cephane keselerindeki yığınlar (taşıma sınırına kadar). Rütbeler, ekipman ve geri kalanı Ağaç'ta. Önce oyunu kapatın ve Steam Cloud'un eşitlemeyi bitirmesini bekleyin, yoksa kendi kopyasını geri koyabilir. Diğer oyuncular avcınızı çevrimiçi görür, bu yüzden oyunun verebileceği değerler kullanın.
 
-# 7 Days to Die
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
 Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
 = Sandıktaki her üretim malzemesini, bir eşya için en yüksek sayı olan 9.999'a çıkarır. Yalnızca sandıkta zaten bulunan malzemeler artar. Tüketilenler, mühimmat, satılık mallar ve iş birliği eşyaları olduğu gibi kalır.
@@ -45401,7 +45380,6 @@ Game screen: credits, and each party member's level, experience, HP and SP. The 
 dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP. The MD5 kept in the .savslot file is written again for you. Close the game first.
 = Documents\Neptunia ReBirth1 içindeki dataNNNN.sav ve yanındaki dataNNNN.savslot. Krediler ile her grup üyesinin seviyesi, deneyimi, HP ve SP'si. .savslot dosyasındaki MD5 sizin için yeniden yazılır. Önce oyunu kapatın.
 
-# Trials of Mana
 # Ni no Kuni: Wrath of the White Witch Remastered
 Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
 = Önce oyunu kapatın. Oyun için Steam Cloud eşitlemesini kapatın, yoksa bulut kopyası düzenlenmiş kaydın yerini alabilir.
@@ -45418,8 +45396,6 @@ Trick
 Toughness
 = Dayanıklılık
 
-# The Legend of Heroes: Trails of Cold Steel III
-# The Legend of Heroes: Trails of Cold Steel IV
 # Legend of Mana
 Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
 = Önce oyunu kapatın. Kaydın sağlama toplamı sizin için yeniden yazılır. Oyun için Steam Cloud'u kapatın, yoksa bulut kopyası düzenlenmiş kaydın yerini alabilir.
@@ -45562,8 +45538,6 @@ A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, S
 
 Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again
 = Oyun ekranı: kullanılan her slot için paralar, Parlak Yıldızlar, Yıldız Parçaları, Mario'nun seviyesi, Yıldız Puanları, HP, FP, BP ve yıldız gücü; slotun iki sağlama toplamı yeniden hesaplanır
-
-# Castlevania: Aria of Sorrow
 
 # Advance Wars
 COs
@@ -45946,8 +45920,6 @@ Sole Survivor
 
 If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
 = Ad veya konum yanlış harflerle görünüyorsa, kayıt yapıldığında Windows'un ayarlı olduğu dili seçin. Bu yalnızca metnin nasıl gösterildiğini değiştirir; kayıt değiştirilmez.
-
-# Bloodborne
 
 # src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
 Bonfires
@@ -56779,8 +56751,6 @@ The GAMES file from the IAM folder. Seteks, magic rings and character attributes
 The game.ssv file from the folder of a save. Cash, ammo, armor and weapons. Close the game first.
 = Bir kaydın klasöründeki game.ssv dosyası. Nakit, cephane, zırh ve silahlar. Önce oyunu kapat.
 
-# Gothic
-
 # Miasmata
 
 The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.
@@ -57611,9 +57581,6 @@ Invisibility potions
 
 Slow-fall potions
 = Yavaş düşüş iksirleri
-
-Holy water
-= Kutsal su
 
 Flash bombs
 = Işık bombaları
@@ -59530,8 +59497,6 @@ A slot such as Slot01.sav from the game's folder in Public Documents. Extraction
 = Ortak Belgeler'deki oyun klasöründen Slot01.sav gibi bir yuva. Extraction Point ve Perseus Mandate de açılır.
 Game screen: health, slow motion, medkits and ammo
 = Oyun ekranı: sağlık, ağır çekim, sağlık kitleri ve mühimmat
-Semi-automatic rifle
-= Yarı otomatik tüfek
 Advanced rifle
 = Gelişmiş tüfek
 Penetrator
@@ -60140,9 +60105,6 @@ Super agent defeated
 Henchmen
 = Sağ kollar
 
-Minions
-= Uşaklar
-
 Attention
 = Dikkat
 
@@ -60512,9 +60474,6 @@ Platinum relics
 = Platin yadigârlar
 Completion
 = Tamamlanma
-# data/games, indies 5
-
-# src/game_ui/darkest.rs
 
 # src/game_ui/isaac.rs, src/games.rs
 

@@ -1168,9 +1168,6 @@ Experience multiplier
 Fights won
 = 勝った戦闘
 
-Fists
-= 拳
-
 Game screen: Hegemony credits, wins, deaths, chests opened and play time
 = ゲーム画面：ヘゲモニークレジット、勝利数、死亡数、開けた宝箱、プレイ時間
 
@@ -1479,9 +1476,6 @@ MOAB
 Magic points
 = マジックポイント
 
-Military points
-= 軍事ポイント
-
 Missions fought
 = 出撃したミッション
 
@@ -1739,9 +1733,6 @@ Lightning
 Lumber cut
 = 伐採した木材
 
-Matches
-= 試合数
-
 Maximum burst
 = 最大バースト
 
@@ -1837,9 +1828,6 @@ UserSlot<n>_Player.save (one file per slot) from %USERPROFILE%\\AppData\\LocalLo
 
 Your side
 = 自分の陣営
-
-Zoe
-= Zoe
 
 antonblast_save_slot<n>.sav (one file per slot) from %LOCALAPPDATA%\\ANTONBLAST. Points to spend, extra health, accessories, and the stages you have cleared. Close the game first.
 = %LOCALAPPDATA%\ANTONBLAST の antonblast_save_slot<n>.sav（スロットごとに1ファイル）。使えるポイント、追加の体力、アクセサリー、クリアしたステージ。先にゲームを終了してください。
@@ -4177,9 +4165,6 @@ Brings every class to level 30 with all of its skills.
 Brings every weapon to its highest level and buys all of its upgrades. Skins stay as they are.
 = すべての武器を最高レベルにし、強化をすべて購入します。スキンは変わりません。
 
-Class {0}
-= クラス{0}
-
 Dronemaster
 = ドローンマスター
 
@@ -5891,8 +5876,6 @@ Gun energy (%)
 HyperLight_RecordOfTheDrifter_0.sav (and _1, _2, _3) from %LOCALAPPDATA%\HyperLightDrifter. A save only loads on the PC that made it, and editing doesn't change that. Close the game first.
 = %LOCALAPPDATA%\HyperLightDrifter の HyperLight_RecordOfTheDrifter_0.sav（および _1、_2、_3）。セーブは作成したPCでしか読み込めず、編集してもそれは変わりません。先にゲームを閉じてください。
 
-# src/game_ui/schedule1.rs
-
 # src/game_ui/dave.rs
 
 Game screen: gold, Bei, chef flames, research and trust points, every sushi ingredient, ore and material by name with a Max crafting materials button, and your staff's levels and skills. The save's encryption is removed and put back on save
@@ -6244,8 +6227,6 @@ Game screen: Eve's health, shield, gauges, level, experience and skill points, t
 
 Game screen: health of the player and other characters, money, every item by name with its count and the ammo it holds, and the save count
 = ゲーム画面：プレイヤーと他のキャラクターの体力、所持金、名前付きの全アイテムとその数、装填された弾薬、セーブ回数
-
-# src/game_ui/re_box.rs
 
 # ARK: Survival Evolved
 
@@ -20277,8 +20258,6 @@ Shell game plays
 Shells
 = ショットガンの弾
 
-
-
 Shield
 = シールド
 
@@ -33016,7 +32995,6 @@ Times cheated
 Times wasted
 = 死亡した回数
 
-
 Currency stacks
 = 通貨の束
 
@@ -42336,7 +42314,6 @@ Zenny
 SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999) and in the item and ammo pouches (up to the carry limit). Ranks, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
 = Steam\userdata\<account>\582010\remote の SAVEDATA1000（アイスボーン以前のセーブ。読み込み時に復号し、保存時に再び暗号化と署名を行います）。アイスボーン以後に書かれたセーブにはまだ対応していません。各ハンターのゼニーと調査ポイント、アイテム・弾薬・素材・装飾品ボックスの所持数（1～9,999）と、アイテム・弾薬ポーチの所持数（持てる上限まで）。ランク、装備などはツリーにあります。先にゲームを閉じ、Steam クラウドの同期が終わるのを待ってください。そうしないと元のコピーに戻されることがあります。オンラインでは他のプレイヤーにハンターが見えるので、ゲームで得られる範囲の値にしてください。
 
-# 7 Days to Die
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
 Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
 = アイテムボックス内の生産素材をすべて、1種類の上限である9,999個にします。増えるのは既にボックスにある素材だけです。消耗品、弾、換金アイテム、コラボアイテムは変わりません。
@@ -45533,8 +45510,6 @@ A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, S
 Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again
 = ゲーム画面：使用中のスロットごとに、コイン、シャインシンボル、スターのかけら、マリオのレベル、スターポイント、HP、FP、BP、スターパワー。スロットの2つのチェックサムは計算し直されます
 
-# Castlevania: Aria of Sorrow
-
 # Advance Wars
 COs
 = CO
@@ -45748,8 +45723,6 @@ Trick
 Toughness
 = タフネス
 
-# The Legend of Heroes: Trails of Cold Steel III
-# The Legend of Heroes: Trails of Cold Steel IV
 # Legend of Mana
 Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
 = 先にゲームを閉じてください。セーブデータのチェックサムは自動で書き直されます。このゲームの Steam クラウドをオフにしないと、編集したセーブがクラウド上のコピーで置き換えられることがあります。
@@ -56779,8 +56752,6 @@ The GAMES file from the IAM folder. Seteks, magic rings and character attributes
 The game.ssv file from the folder of a save. Cash, ammo, armor and weapons. Close the game first.
 = セーブフォルダーの game.ssv ファイル。現金、弾薬、アーマー、武器。先にゲームを閉じてください。
 
-# Gothic
-
 # Miasmata
 
 The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.
@@ -57278,9 +57249,6 @@ Invisibility potions
 
 Slow-fall potions
 = 落下減速ポーション
-
-Holy water
-= 聖水
 
 Flash bombs
 = 閃光弾
@@ -58571,9 +58539,6 @@ Design 5
 Design 6
 = 設計6
 
-Divine Favor
-= 神の恩寵
-
 EOBDATA.SAV from the game's folder. Hit points, food, level, experience and attributes of your party. Close the game first.
 = ゲームフォルダーにあるEOBDATA.SAV。パーティーのヒットポイント、食料、レベル、経験値、能力値。先にゲームを閉じてください。
 
@@ -58829,9 +58794,6 @@ Third class level
 Thrown Weapon
 = 投擲武器
 
-Torches
-= たいまつ
-
 Valor
 = 武勇
 
@@ -58858,9 +58820,6 @@ A SAVEENGN.00 to SAVEENGN.09 file from the game's ARENA folder. Gold, experience
 
 Game screen: gold, experience, health, spell points, attributes, potions, charges of magic items, and the condition of weapons and armor
 = ゲーム画面：ゴールド、経験値、体力、スペルポイント、能力値、ポーション、魔法の品の使用回数、武器と防具の状態
-
-Weapons and armor
-= 武器と防具
 
 Oranges
 = オレンジ
@@ -59587,8 +59546,6 @@ A slot such as Slot01.sav from the game's folder in Public Documents. Extraction
 = パブリックのドキュメントにあるゲームフォルダーの Slot01.sav などのスロット。Extraction Point と Perseus Mandate も開けます。
 Game screen: health, slow motion, medkits and ammo
 = ゲーム画面: 体力、スローモーション、医療キット、弾薬
-Semi-automatic rifle
-= セミオートライフル
 Advanced rifle
 = アドバンストライフル
 Penetrator
@@ -60518,9 +60475,6 @@ Platinum relics
 = プラチナの遺物
 Completion
 = 達成率
-# data/games, indies 5
-
-# src/game_ui/darkest.rs
 
 # src/game_ui/isaac.rs, src/games.rs
 
