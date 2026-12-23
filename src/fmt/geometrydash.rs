@@ -234,7 +234,7 @@ impl Backend for GdBackend {
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         if let Some(icons) = self.icon_list(leaf) {
             let known = |n: &Value| n.as_i64().is_some_and(|n| (1..=icons.most).contains(&n) || icons.have.iter().any(|h| h.0 == n));
-            return if v.as_array().is_some_and(|a| a.iter().all(known)) { Ok(()) } else { Err("the game has no icon with that number".into()) };
+            return if v.as_array().is_some_and(|a| a.iter().all(known)) { Ok(()) } else { Err(crate::i18n::tr("The game has nothing with that name here.").into()) };
         }
         self.text_for(leaf, v).map(|_| ())
     }

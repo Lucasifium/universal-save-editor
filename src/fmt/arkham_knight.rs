@@ -6,9 +6,9 @@
 //! the copies, so a pickup is written to all of them. The layout and the names follow
 //! batman-arkham-knight-save-editor (GPL-3.0).
 
-use super::fields::{Builder, Checksum, Kind};
-use crate::i18n::tx;
-use crate::tree::TreeDoc;
+use crate::i18n::{tr, tx};
+use crate::tree::{Backend, TreeDoc};
+use serde_json::{json, Map, Value};
 use std::collections::{HashMap, HashSet};
 use std::ops::Range;
 use std::sync::LazyLock;
@@ -317,27 +317,74 @@ pub fn parse(outer: &[u8]) -> Option<TreeDoc> {
     }
     let p = places(d)?;
     let have: HashSet<&str> = p.flags.iter().filter_map(|f| f.strip_prefix(PICKED)).collect();
+    let have: Vec<bool> = NAMES.items.iter().map(|i| have.contains(i.flag)).collect();
     // The save has no place for an area the player hasn't been to.
     let been: HashSet<&str> = p.puzzles.iter().map(|(_, id, _)| NAMES.puzzles[id].0).collect();
-    let ticks = vec![0; NAMES.items.len()];
-    let mut b = Builder::new(&ticks);
-    b.info(&["Game", "Hours played"], (f64::from(played) / 360.0).round() / 10.0);
-    for (i, item) in NAMES.items.iter().enumerate() {
-        let path = ["Riddler", item.area, item.name];
-        if have.contains(item.flag) {
-            b.info(&path, true);
-        } else if been.contains(area(item.flag)) {
-            b.field(&path, i, Kind::B8);
+    let mut areas: Vec<&'static str> = vec![];
+    for i in NAMES.items.iter().filter(|i| been.contains(area(i.flag))) {
+        if !areas.contains(&i.area) {
+            areas.push(i.area);
         }
     }
-    b.inside(outer, put);
-    Some(b.finish(KIND, Checksum::None).with_note(tx("Close the game and turn off Steam cloud saves first.")))
+    let lists: Map<String, Value> = areas.iter().map(|a| (a.to_string(), found(a, |i| have[i]))).collect();
+    let view = json!({"Game": {"Hours played": (f64::from(played) / 360.0).round() / 10.0}, "Riddler": lists});
+    let editable = areas.iter().enumerate().map(|(i, a)| (format!("/Riddler/{a}"), i)).collect();
+    let doc = TreeDoc::new(view, editable, KIND, Box::new(Riddler { outer: outer.to_vec(), have, areas }));
+    Some(doc.with_note(tx("Close the game and turn off Steam cloud saves first.")))
+}
+
+/// The names of an area's collectibles that are found, in the order of `NAMES`.
+fn found(area: &str, is: impl Fn(usize) -> bool) -> Value {
+    NAMES.items.iter().enumerate().filter(|(i, item)| item.area == area && is(*i)).map(|(_, item)| item.name).collect()
+}
+
+/// Each area is one value: the list of what was found there. It can only grow.
+#[derive(Clone, Debug)]
+struct Riddler {
+    outer: Vec<u8>,
+    /// For each of `NAMES.items`: is it found in the save?
+    have: Vec<bool>,
+    areas: Vec<&'static str>,
+}
+
+impl Backend for Riddler {
+    fn normalize(&self, leaf: usize, v: Value) -> Value {
+        let known = |n: &Value| NAMES.items.iter().any(|i| i.area == self.areas[leaf] && n == i.name);
+        match &v {
+            Value::Array(a) if a.iter().all(known) => found(self.areas[leaf], |i| a.iter().any(|n| n == NAMES.items[i].name)),
+            _ => v,
+        }
+    }
+
+    fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
+        let mut ticks = vec![0; NAMES.items.len()];
+        for (leaf, v) in changes {
+            let names = v.as_array().ok_or("not a list")?;
+            for (t, i) in ticks.iter_mut().zip(&NAMES.items) {
+                *t |= u8::from(i.area == self.areas[*leaf] && names.iter().any(|n| n == i.name));
+            }
+        }
+        Ok(put(&self.outer, &ticks))
+    }
+
+    fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
+        let names = v.as_array().ok_or("not a list")?;
+        let here = |i: &Item| i.area == self.areas[leaf];
+        if !names.iter().all(|n| NAMES.items.iter().any(|i| here(i) && n == i.name)) {
+            return Err(tr("The game has nothing with that name here.").into());
+        }
+        let stays = NAMES.items.iter().zip(&self.have).all(|(i, have)| !(*have && here(i)) || names.iter().any(|n| n == i.name));
+        if stays { Ok(()) } else { Err(tr("Already in the save: it stays.").into()) }
+    }
+
+    fn clone_box(&self) -> Box<dyn Backend> {
+        Box::new(self.clone())
+    }
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
-    use serde_json::json;
 
     fn list(names: &[&str]) -> Vec<u8> {
         let mut b = (names.len() as u32).to_le_bytes().to_vec();
@@ -402,12 +449,13 @@ mod tests {
             let mut doc = parse(&d).unwrap();
             assert_eq!(doc.to_bytes().unwrap(), d);
             assert_eq!(doc.view["Game"]["Hours played"], json!(2.0));
-            let z = doc.view["Riddler"]["Bleake Island"].as_object().unwrap().clone();
-            assert_eq!(z.values().filter(|v| **v == json!(true)).count(), 1);
-            for k in ["Riddler Trophy 2", "Riddle 1", "Breakable 1", "Breakable 2", "Breakable 3", "Breakable 4", "Breakable 5"] {
-                assert_eq!(z[k], json!(false), "{k}");
-                doc.set(&format!("/Riddler/Bleake Island/{k}"), json!(true)).unwrap();
-            }
+            const AREA: &str = "/Riddler/Bleake Island";
+            let mut names = doc.view.pointer(AREA).unwrap().as_array().unwrap().clone();
+            assert_eq!(names.len(), 1);
+            assert!(doc.set(AREA, json!([])).is_err());
+            assert!(doc.set(AREA, json!([names[0], "Riddler Trophy 999"])).is_err());
+            names.extend(["Riddler Trophy 2", "Riddle 1", "Breakable 1", "Breakable 2", "Breakable 3", "Breakable 4", "Breakable 5"].map(|n| json!(n)));
+            doc.set(AREA, json!(names)).unwrap();
             let out = doc.to_bytes().unwrap();
             assert_eq!(parse(&out).unwrap().view, doc.view);
             let d = &out[front..];
@@ -430,10 +478,8 @@ mod tests {
     fn everything_sets_the_last_flag() {
         let d = sample(0);
         let mut doc = parse(&d).unwrap();
-        for i in &NAMES.items {
-            if i.flag != "CityZ_Pickup_1" {
-                doc.set(&format!("/Riddler/{}/{}", i.area, i.name), json!(true)).unwrap();
-            }
+        for a in doc.view["Riddler"].as_object().unwrap().clone().keys() {
+            doc.set(&format!("/Riddler/{a}"), found(a, |_| true)).unwrap();
         }
         let out = doc.to_bytes().unwrap();
         let p = places(&out).unwrap();

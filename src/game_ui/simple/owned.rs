@@ -15,6 +15,9 @@ use eframe::egui::{self, RichText, Ui};
 use serde_json::Value;
 use std::collections::HashSet;
 
+/// In `keep`: what the save held when it was opened can't be taken out.
+pub(super) const OPENED: &str = "=opened";
+
 /// An id as text; a game may number its things.
 fn id_text(v: &Value) -> Option<String> {
     v.as_str().map(str::to_string).or_else(|| v.as_i64().map(|n| n.to_string()))
@@ -61,6 +64,7 @@ pub(super) fn rows(cx: &GameCtx, l: &List) -> Option<Vec<Row>> {
     let path = resolve(cx.root, l.path);
     let owned = ids_of(cx.get(&path))?;
     let worn: HashSet<String> = keep.iter().flat_map(|k| worn_ids(cx.get(&resolve(cx.root, k)))).collect();
+    let stays: HashSet<String> = if keep.contains(&OPENED) { ids_of(cx.baseline.pointer(&path)).unwrap_or_default().into_iter().collect() } else { HashSet::new() };
     let growable = cx.tree.is_none() || cx.can_edit(&path);
     let name = |id: &str| l.names.iter().find(|(i, _)| *i == id).map(|(_, n)| n.to_string());
     let mut seen = HashSet::new();
@@ -77,6 +81,8 @@ pub(super) fn rows(cx: &GameCtx, l: &List) -> Option<Vec<Row>> {
                 tr("A story or quest item: shown only, as adding or removing it can break the game.")
             } else if worn.contains(id) {
                 tr("Worn or equipped: take it off in the game first.")
+            } else if stays.contains(id) {
+                tr("Already in the save: it stays.")
             } else {
                 ""
             },
@@ -190,6 +196,14 @@ mod tests {
         assert!(!by("Mid bead").locked.is_empty(), "worn: can't be taken out");
         assert!(!by("Quest thing").locked.is_empty(), "not free: shown only");
         assert!(!by("X7").locked.is_empty());
+    }
+
+    #[test]
+    fn what_was_there_can_stay() {
+        let list = List { shape: Shape::Ids { free: &["A1", "A2"], keep: &[OPENED] }, ..LIST };
+        let (before, now) = (json!({"inv": {"own": ["A1"]}}), json!({"inv": {"own": ["A1", "A2"]}}));
+        let rows = rows(&GameCtx { baseline: &before, ..cx(&now) }, &list).unwrap();
+        assert_eq!(rows.iter().map(|r| (r.id.as_str(), r.locked.is_empty())).collect::<Vec<_>>(), [("A2", true), ("A1", false)]);
     }
 
     #[test]

@@ -32,8 +32,8 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     b.info(&["Republic", "Name"], String::from_utf16(&units).ok()?);
     b.info(&["Republic", "Year"], year);
     b.info(&["Republic", "Day"], day);
-    b.ranged(&["Republic", "Rubles"], RUBLES, Kind::F32, 0, 999_999_999);
-    b.ranged(&["Republic", "Dollars"], DOLLARS, Kind::F32, 0, 999_999_999);
+    b.ranged(&["Republic", "Rubles"], RUBLES, Kind::F32, 0, 1_000_000_000);
+    b.ranged(&["Republic", "Dollars"], DOLLARS, Kind::F32, 0, 1_000_000_000);
     Some(b.finish(KIND, Checksum::None).with_note(tx("Close the game first.")))
 }
 
