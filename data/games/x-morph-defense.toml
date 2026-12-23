@@ -20,16 +20,58 @@ rows = [
 title = "Missions"
 path = "/SingleCampaignProgress/MissionsProgress"
 name = ["/name"]
+names = [
+    ["story_argentina", "Argentina"],
+    ["story_australia", "Australia"],
+    ["story_britain", "Britain"],
+    ["story_canada", "Canada"],
+    ["story_china", "China"],
+    ["story_egypt", "Egypt"],
+    ["story_germany", "Germany"],
+    ["story_hawaii", "Hawaii"],
+    ["story_japan", "Japan"],
+    ["story_mexico", "Mexico"],
+    ["story_nigeria", "Nigeria"],
+    ["story_russia", "Russia"],
+    ["story_south_africa", "South Africa"],
+    ["story_usa", "USA"],
+]
 cols = [["Finished", "/finished"]]
 
 [[tables]]
 title = "Weapons"
 path = "/SingleCampaignProgress/CampaignRewards/Player/Upgrades"
 name = ["/name"]
+names = [
+    ["plasma", "Plasma"],
+    ["charged_plasma", "Charged plasma"],
+    ["charged_plasma_upgrade", "Charged plasma upgrade"],
+    ["missiles", "Missiles"],
+    ["charged_missiles", "Charged missiles"],
+    ["charged_missiles_upgrade", "Charged missiles upgrade"],
+    ["bombs", "Bombs"],
+    ["charged_bombs", "Charged bombs"],
+    ["charged_bombs_upgrade", "Charged bombs upgrade"],
+    ["laser", "Laser"],
+    ["charged_laser", "Charged laser"],
+    ["charged_laser_upgrade", "Charged laser upgrade"],
+]
 cols = [["Unlocked", "/unlocked"], ["Bought", "/bought"]]
 
 [[tables]]
 title = "Towers"
 path = "/SingleCampaignProgress/CampaignRewards/Tower/Upgrades"
 name = ["/name"]
+names = [
+    ["tower_air_basic", "Air: basic"],
+    ["tower_air_laser", "Air: laser"],
+    ["tower_air_missile", "Air: missile"],
+    ["tower_ground_basic", "Ground: basic"],
+    ["tower_ground_artillery", "Ground: artillery"],
+    ["tower_ground_flamer", "Ground: flamer"],
+    ["tower_ground_flamer_artillery", "Ground: flame artillery"],
+    ["tower_ground_laser", "Ground: laser"],
+    ["tower_ground_railgun", "Ground: railgun"],
+    ["tower_ground_shockwave", "Ground: shockwave"],
+]
 cols = [["Unlocked", "/unlocked"], ["Bought", "/bought"]]

@@ -232,7 +232,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.info(&[player, tx("Max health")], most(3));
     b.ranged(&[player, tx("Armor")], 4, Kind::F32, 0, i64::from(most(4)));
     let slow = float(p.slow_motion_most);
-    b.ranged(&[player, tx("Slow motion")], 8, Kind::F32, 0, slow as i64);
+    b.ranged(&[player, tx("Slow motion")], 8, Kind::F32, 0, slow.ceil() as i64);
     b.ranged(&[player, tx("Medkits")], 12, Kind::I32, 0, MEDKITS);
     for (k, (id, _)) in p.ammo.iter().enumerate() {
         if let Some((name, cap)) = ammo(id) {
