@@ -2984,3 +2984,116 @@ pub const FF2_PS1: Spec = Spec {
         Table { title: tx("Items"), path: "/Items", name: &[], cols: &[(tx("Item"), "/Item")], only: &[], names: &[] },
     ],
 };
+
+pub const DRAGON_WARRIOR_7: Spec = Spec {
+    name: "Dragon Warrior VII",
+    tab: "Characters",
+    accent: (70, 110, 190),
+    kind: Some(crate::fmt::dragon_warrior7::KIND),
+    markers: &["/General/Gold"],
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Gold, the bank and casino coins, and the level, experience, HP, MP and stats of the hero and five companions."),
+    tiles: &[(tx("Gold"), "/General/Gold"), (tx("Casino coins"), "/General/Casino coins")],
+    sections: &[
+        Section { title: tx("General"), rows: &[(tx("Gold"), "/General/Gold"), (tx("Gold in the bank"), "/General/Gold in the bank"), (tx("Casino coins"), "/General/Casino coins")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Characters"), path: "/Characters", name: &[], cols: &[(tx("Level"), "/Level"), (tx("Experience"), "/Experience"), (tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("MP"), "/MP"), (tx("Max MP"), "/Max MP")], only: &[], names: &[] },
+        Table { title: tx("Stats"), path: "/Stats", name: &[], cols: &[(tx("Strength"), "/Strength"), (tx("Agility"), "/Agility"), (tx("Resilience"), "/Resilience"), (tx("Wisdom"), "/Wisdom"), (tx("Style"), "/Style")], only: &[], names: &[] },
+    ],
+};
+
+pub const HARVEST_MOON_BTN: Spec = Spec {
+    name: "Harvest Moon: Back to Nature",
+    tab: "Farm",
+    accent: (90, 150, 70),
+    kind: Some(crate::fmt::harvest_moon_btn::KIND),
+    markers: &["/General/Money"],
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Money, lumber, fodder and feed, stamina, the experience of every tool, and the items in the rucksack, refrigerator, toolbox and shelf."),
+    tiles: &[(tx("Money"), "/General/Money"), (tx("Lumber"), "/General/Lumber")],
+    sections: &[
+        Section { title: tx("General"), rows: &[(tx("Money"), "/General/Money"), (tx("Medals"), "/General/Medals"), (tx("Lumber"), "/General/Lumber"), (tx("Fodder"), "/General/Fodder"), (tx("Chicken feed"), "/General/Chicken feed"), (tx("Fish food"), "/General/Fish food"), (tx("Stamina"), "/General/Stamina"), (tx("Max stamina"), "/General/Max stamina"), (tx("Power Berries eaten"), "/General/Power Berries eaten")] },
+        Section { title: tx("Tool experience"), rows: &[(tx("Sickle"), "/Tool experience/Sickle"), (tx("Hoe"), "/Tool experience/Hoe"), (tx("Ax"), "/Tool experience/Ax"), (tx("Hammer"), "/Tool experience/Hammer"), (tx("Watering can"), "/Tool experience/Watering can")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Rucksack tools"), path: "/Rucksack tools", name: &[], cols: &[(tx("Item"), "/Item"), (tx("Quantity"), "/Quantity")], only: &[], names: &[] },
+        Table { title: tx("Rucksack items"), path: "/Rucksack items", name: &[], cols: &[(tx("Item"), "/Item"), (tx("Quantity"), "/Quantity")], only: &[], names: &[] },
+        Table { title: tx("Refrigerator"), path: "/Refrigerator", name: &[], cols: &[(tx("Item"), "/Item"), (tx("Quantity"), "/Quantity")], only: &[], names: &[] },
+        Table { title: tx("Toolbox"), path: "/Toolbox", name: &[], cols: &[(tx("Item"), "/Item"), (tx("Quantity"), "/Quantity")], only: &[], names: &[] },
+        Table { title: tx("Shelf"), path: "/Shelf", name: &[], cols: &[(tx("Item"), "/Item"), (tx("Quantity"), "/Quantity")], only: &[], names: &[] },
+    ],
+};
+
+pub const DIGIMON_WORLD: Spec = Spec {
+    name: "Digimon World",
+    tab: "Partner",
+    accent: (230, 130, 40),
+    kind: Some(crate::fmt::digimon_world::KIND),
+    markers: &["/General/Bits"],
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Bits and merit points, the partner's HP, MP, stats, mood, weight and age, and the items in the bag and in storage."),
+    tiles: &[(tx("Bits"), "/General/Bits"), (tx("Merit points"), "/General/Merit points")],
+    sections: &[
+        Section { title: tx("General"), rows: &[(tx("Bits"), "/General/Bits"), (tx("Merit points"), "/General/Merit points")] },
+        Section { title: tx("Partner"), rows: &[(tx("HP"), "/Partner/HP"), (tx("Max HP"), "/Partner/Max HP"), (tx("MP"), "/Partner/MP"), (tx("Max MP"), "/Partner/Max MP"), (tx("Offense"), "/Partner/Offense"), (tx("Defense"), "/Partner/Defense"), (tx("Speed"), "/Partner/Speed"), (tx("Brains"), "/Partner/Brains"), (tx("Happiness"), "/Partner/Happiness"), (tx("Discipline"), "/Partner/Discipline"), (tx("Weight"), "/Partner/Weight"), (tx("Age"), "/Partner/Age")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Bag"), path: "/Bag", name: &[], cols: &[(tx("Item"), "/Item"), (tx("Quantity"), "/Quantity")], only: &[], names: &[] },
+        Table { title: tx("Item storage"), path: "/Item storage", name: &[], cols: &[(tx("Quantity"), "/Quantity")], only: &[], names: &[] },
+    ],
+};
+
+pub const DIGIMON_WORLD_3: Spec = Spec {
+    name: "Digimon World 3",
+    tab: "Partners",
+    accent: (60, 120, 210),
+    kind: Some(crate::fmt::digimon_world3::KIND),
+    markers: &["/General/Bits"],
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Bits, and the level, experience, HP, MP, stats and resistances of all eight partners."),
+    tiles: &[(tx("Bits"), "/General/Bits")],
+    sections: &[
+        Section { title: tx("General"), rows: &[(tx("Bits"), "/General/Bits")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Partners"), path: "/Partners", name: &[], cols: &[(tx("Level"), "/Level"), (tx("Experience"), "/Experience"), (tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("MP"), "/MP"), (tx("Max MP"), "/Max MP")], only: &[], names: &[] },
+        Table { title: tx("Stats"), path: "/Stats", name: &[], cols: &[(tx("Attack"), "/Attack"), (tx("Defense"), "/Defense"), (tx("Agility"), "/Agility"), (tx("Wisdom"), "/Wisdom"), (tx("Spirit"), "/Spirit"), (tx("Magic"), "/Magic")], only: &[], names: &[] },
+        Table { title: tx("Resistances"), path: "/Resistances", name: &[], cols: &[(tx("Fire"), "/Fire"), (tx("Water"), "/Water"), (tx("Stone"), "/Stone"), (tx("Wind"), "/Wind"), (tx("Lightning"), "/Lightning"), (tx("Machine"), "/Machine"), (tx("Dark"), "/Dark")], only: &[], names: &[] },
+    ],
+};
+
+pub const GRAN_TURISMO_2: Spec = Spec {
+    name: "Gran Turismo 2",
+    tab: "Licenses",
+    accent: (200, 60, 60),
+    kind: Some(crate::fmt::gt2::KIND),
+    markers: &["/General/Credits"],
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Credits and the medal of every licence test."),
+    tiles: &[(tx("Credits"), "/General/Credits")],
+    sections: &[
+        Section { title: tx("General"), rows: &[(tx("Credits"), "/General/Credits")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Licenses"), path: "/Licenses", name: &[], cols: &[(tx("B"), "/B"), (tx("A"), "/A"), (tx("IC"), "/IC"), (tx("IB"), "/IB"), (tx("IA"), "/IA"), (tx("S"), "/S")], only: &[], names: &[] },
+    ],
+};
+
+pub const LEGEND_OF_MANA_PS1: Spec = Spec {
+    name: "Legend of Mana (PlayStation)",
+    tab: "Characters",
+    accent: (110, 160, 90),
+    kind: Some(crate::fmt::legend_of_mana_ps1::KIND),
+    markers: &["/General/Lucre"],
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, experience, HP and stats of the hero, the companion and the pet."),
+    tiles: &[(tx("Lucre"), "/General/Lucre")],
+    sections: &[
+        Section { title: tx("General"), rows: &[(tx("Lucre"), "/General/Lucre")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Characters"), path: "/Characters", name: &[], cols: &[(tx("Level"), "/Level"), (tx("Experience"), "/Experience"), (tx("HP"), "/HP")], only: &[], names: &[] },
+        Table { title: tx("Stats"), path: "/Stats", name: &[], cols: &[(tx("Power"), "/Power"), (tx("Skill"), "/Skill"), (tx("Defense"), "/Defense"), (tx("Magic"), "/Magic"), (tx("Stamina"), "/Stamina"), (tx("Spirit"), "/Spirit"), (tx("Charm"), "/Charm"), (tx("Luck"), "/Luck")], only: &[], names: &[] },
+    ],
+};

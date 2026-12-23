@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Legend of Mana (PlayStation): new screen for Lucre, and the level, experience, HP and stats of the hero, the companion and the pet.
+- Gran Turismo 2 (PlayStation): new screen for credits and the medal of every licence test.
+- Digimon World 3 (PlayStation): new screen for bits, and the level, experience, HP, MP, stats and resistances of all eight partners.
+- Digimon World (PlayStation): new screen for bits and merit points, the partner's HP, MP, stats, mood, weight and age, and the items in the bag and in storage.
+- Harvest Moon: Back to Nature (PlayStation): new screen for money, lumber, fodder and feed, stamina, the experience of every tool, and the items in the rucksack, refrigerator, toolbox and shelf.
+- Dragon Warrior VII (PlayStation): new screen for gold, the bank and casino coins, and the level, experience, HP, MP and stats of the hero and five companions.
 - Final Fantasy II (PlayStation): new screen for gil and steps, the HP, MP, stats, equipment, weapon skills and spells of all nine characters, and the items in the bag.
 - Final Fantasy (PlayStation): new screen for gil and steps, the class, level, experience, HP, MP, stats and equipment of the four heroes, and the items in the bag.
 - Final Fantasy V (PlayStation): new screen for gil, the job, level, experience, HP, MP, stats and equipment of the four heroes, and the inventory's items.

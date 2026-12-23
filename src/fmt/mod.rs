@@ -531,6 +531,12 @@ pub mod re1;
 pub mod dmc3;
 pub mod re23;
 pub mod xenogears;
+pub mod legend_of_mana_ps1;
+pub mod gt2;
+pub mod digimon_world3;
+pub mod digimon_world;
+pub mod harvest_moon_btn;
+pub mod dragon_warrior7;
 pub mod ff_origins;
 pub mod square_ps1;
 pub mod ff5ps1;
@@ -1335,6 +1341,36 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if ff_origins::is_2(d) {
         if let Ok(t) = ff_origins::parse_2(d) {
+            return Some(t);
+        }
+    }
+    if dragon_warrior7::looks_like(d) {
+        if let Ok(t) = dragon_warrior7::parse(d) {
+            return Some(t);
+        }
+    }
+    if harvest_moon_btn::looks_like(d) {
+        if let Ok(t) = harvest_moon_btn::parse(d) {
+            return Some(t);
+        }
+    }
+    if digimon_world::looks_like(d) {
+        if let Ok(t) = digimon_world::parse(d) {
+            return Some(t);
+        }
+    }
+    if digimon_world3::looks_like(d) {
+        if let Ok(t) = digimon_world3::parse(d) {
+            return Some(t);
+        }
+    }
+    if gt2::looks_like(d) {
+        if let Ok(t) = gt2::parse(d) {
+            return Some(t);
+        }
+    }
+    if legend_of_mana_ps1::looks_like(d) {
+        if let Ok(t) = legend_of_mana_ps1::parse(d) {
             return Some(t);
         }
     }

@@ -63763,3 +63763,114 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Gil and steps, the HP, MP,
 
 Game screen: Gil and steps, the HP, MP, stats, equipment, weapon skills and spells of all nine characters, and the items in the bag
 = ゲーム画面：ギルと歩数、9人のHP、MP、能力値、装備、武器熟練度、魔法、所持アイテム
+
+Style
+= かっこよさ
+
+Fodder
+= 牧草
+
+Chicken feed
+= ニワトリのエサ
+
+Fish food
+= 魚のエサ
+
+Power Berries eaten
+= 食べた力の実
+
+Tool experience
+= 道具の経験値
+
+Sickle
+= カマ
+
+Hoe
+= クワ
+
+Ax
+= オノ
+
+Watering can
+= ジョウロ
+
+Rucksack tools
+= リュック（道具）
+
+Rucksack items
+= リュック（アイテム）
+
+Refrigerator
+= 冷蔵庫
+
+Toolbox
+= 道具箱
+
+Shelf
+= 棚
+
+Merit points
+= メリットポイント
+
+Partners
+= パートナー
+
+Brains
+= かしこさ
+
+Discipline
+= しつけ
+
+Item storage
+= 預かり所
+
+Below bronze
+= ブロンズ未満
+
+B
+= B
+
+IC
+= IC
+
+IB
+= IB
+
+IA
+= IA
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold, the bank and casino coins, and the level, experience, HP, MP and stats of the hero and five companions.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。ゴールド、預り所のゴールド、カジノコインと、主人公と5人の仲間のレベル、経験値、HP、MP、能力値。
+
+Game screen: gold, the bank and casino coins, and the level, experience, HP, MP and stats of the hero and five companions
+= ゲーム画面：ゴールド、預り所のゴールド、カジノコインと、主人公と5人の仲間のレベル、経験値、HP、MP、能力値
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Money, lumber, fodder and feed, stamina, the experience of every tool, and the items in the rucksack, refrigerator, toolbox and shelf.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。所持金、材木、牧草とエサ、体力、各道具の経験値と、リュック、冷蔵庫、道具箱、棚のアイテム。
+
+Game screen: money, lumber, fodder and feed, stamina, the experience of every tool, and the items in the rucksack, refrigerator, toolbox and shelf
+= ゲーム画面：所持金、材木、牧草とエサ、体力、各道具の経験値と、リュック、冷蔵庫、道具箱、棚のアイテム
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Bits and merit points, the partner's HP, MP, stats, mood, weight and age, and the items in the bag and in storage.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。ビットとメリットポイント、パートナーのHP、MP、能力値、機嫌、体重、年齢と、持ち物と預かり所のアイテム。
+
+Game screen: bits and merit points, the partner's HP, MP, stats, mood, weight and age, and the items in the bag and in storage
+= ゲーム画面：ビットとメリットポイント、パートナーのHP、MP、能力値、機嫌、体重、年齢と、持ち物と預かり所のアイテム
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Bits, and the level, experience, HP, MP, stats and resistances of all eight partners.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。ビットと、パートナー8体のレベル、経験値、HP、MP、能力値、耐性。
+
+Game screen: bits, and the level, experience, HP, MP, stats and resistances of all eight partners
+= ゲーム画面：ビットと、パートナー8体のレベル、経験値、HP、MP、能力値、耐性
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Credits and the medal of every licence test.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。クレジットと各ライセンステストのメダル。
+
+Game screen: credits and the medal of every licence test
+= ゲーム画面：クレジットと各ライセンステストのメダル
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, experience, HP and stats of the hero, the companion and the pet.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。ルクと、主人公、仲間、ペットのレベル、経験値、HP、能力値。
+
+Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
+= ゲーム画面：ルクと、主人公、仲間、ペットのレベル、経験値、HP、能力値
