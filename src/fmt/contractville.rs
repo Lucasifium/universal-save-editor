@@ -31,7 +31,7 @@ fn string(d: &[u8], at: usize) -> Option<String> {
     if n >= 0 {
         return Some(String::from_utf8_lossy(d.get(from..from + n as usize)?).trim_end_matches('\0').to_string());
     }
-    let raw = d.get(from..from.checked_add(n.unsigned_abs() as usize * 2)?)?;
+    let raw = d.get(from..from.checked_add((n.unsigned_abs() as usize).saturating_mul(2))?)?;
     let units: Vec<u16> = raw.chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).collect();
     Some(String::from_utf16_lossy(&units).trim_end_matches('\0').to_string())
 }

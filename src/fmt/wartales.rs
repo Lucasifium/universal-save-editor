@@ -599,7 +599,7 @@ fn stack(b: &mut Builder, path: &[&str], cell: &Val) {
     if let (&Val::Int(v, at, n), &Val::Int(check, to, m)) = (cell.get("count"), cell.get("chk")) {
         // A check that isn't the usual one is of a version this doesn't know.
         if check == 0 || check == SALT ^ v.wrapping_mul(31) {
-            b.count(path, v.into(), 1, MOST, format!("{at} {n} {to} {m}"));
+            b.count(path, v.into(), 1.min(v.into()), MOST.max(v.into()), format!("{at} {n} {to} {m}"));
         } else {
             b.info(path, v);
         }
@@ -627,8 +627,12 @@ fn view(original: &[u8], d: &[u8]) -> Option<TreeDoc> {
     }
 
     let (mut people, mut trades, mut worn) = (vec![], vec![], vec![]);
-    let gear = |b: &mut Builder, seen: &mut Vec<String>, label: String, item: &Object| {
-        if matches!(item.fields.get("quality"), Val::Int(..)) {
+    // A piece can be met twice, on someone and in the bag. It is one piece, so it is listed once.
+    let mut met = vec![];
+    let mut gear = |b: &mut Builder, seen: &mut Vec<String>, label: String, item: &Object| {
+        let Val::Int(_, place, _) = *item.fields.get("quality") else { return };
+        if !met.contains(&place) {
+            met.push(place);
             let label = unique(seen, &label);
             whole(b, &["Gear", &label, "Quality"], item.fields.get("quality"), 0, MAX_QUALITY);
             whole(b, &["Gear", &label, "Level"], item.fields.get("level"), 1, MAX_LEVEL);

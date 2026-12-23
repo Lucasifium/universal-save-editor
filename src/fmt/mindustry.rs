@@ -106,7 +106,7 @@ fn cores(d: &[u8], at: usize, end: usize, blocks: &[&str], wide: bool) -> Option
             if !more {
                 r.u8()?;
             }
-        } else {
+        } else if !more {
             i += usize::from(r.u8()?);
         }
         i += 1;
@@ -225,7 +225,7 @@ pub(crate) mod tests {
             building(1, 2, 77),
             building(2, 1, 5),
             vec![0, 0, 2, 9],
-            vec![0, 0, 4, 1, 2, 3, 4, 5, 6, 7, 0],
+            vec![0, 0, 4, 1, 2, 3, 4, 5, 6, 7],
             vec![0, 0, 0, 4],
         ]
         .concat();
