@@ -1,0 +1,12 @@
+name = "Amnesia: Rebirth"
+tab = "Items"
+accent = [190, 150, 80]
+kind = "Amnesia: Rebirth save"
+markers = []
+subtitle = '''*.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.'''
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = ["/Item"]
+cols = [["Amount", "/Amount"]]

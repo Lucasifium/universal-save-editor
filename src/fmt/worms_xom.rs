@@ -36,16 +36,16 @@ const GROUPS: [(usize, &str); 9] = [
     (7, "Weapons"),
 ];
 
-struct File<'a> {
+pub(super) struct File<'a> {
     d: &'a [u8],
-    texts: Vec<&'a [u8]>,
+    pub(super) texts: Vec<&'a [u8]>,
     /// The name of each class and how many objects it has.
     types: Vec<(&'a [u8], usize)>,
     objects: Vec<Range<usize>>,
 }
 
 /// A number in groups of seven bits, and where it ends.
-fn short(d: &[u8], at: usize) -> Option<(usize, usize)> {
+pub(super) fn short(d: &[u8], at: usize) -> Option<(usize, usize)> {
     let mut v = 0;
     for i in 0..4 {
         let b = *d.get(at + i)?;
@@ -62,7 +62,7 @@ fn word(d: &[u8]) -> &[u8] {
 }
 
 impl<'a> File<'a> {
-    fn new(d: &'a [u8]) -> Option<Self> {
+    pub(super) fn new(d: &'a [u8]) -> Option<Self> {
         if !d.starts_with(b"MOIK") {
             return None;
         }
@@ -91,7 +91,7 @@ impl<'a> File<'a> {
         Some(Self { d, texts, types, objects: starts.windows(2).map(|w| w[0] + BODY..w[1]).collect() })
     }
 
-    fn of(&self, class: &[u8]) -> &[Range<usize>] {
+    pub(super) fn of(&self, class: &[u8]) -> &[Range<usize>] {
         let mut from = 0;
         for (name, n) in &self.types {
             if *name == class {
@@ -103,14 +103,14 @@ impl<'a> File<'a> {
     }
 
     /// Where the number called `name` stands.
-    fn number(&self, name: &str) -> Option<usize> {
+    pub(super) fn number(&self, name: &str) -> Option<usize> {
         let named = |o: &&Range<usize>| short(&self.d[..o.end], o.start + 4).and_then(|(n, _)| self.texts.get(n).copied()) == Some(name.as_bytes());
         self.of(b"XUintResourceDetails").iter().find(named).map(|o| o.start)
     }
 }
 
 /// "FETXT.Hat.SpaceWorm.Grey" gives "Space Worm Grey".
-fn label(text: &[u8]) -> Option<String> {
+pub(super) fn label(text: &[u8]) -> Option<String> {
     let text = std::str::from_utf8(text).ok()?;
     let mut out = String::new();
     let parts: Vec<&str> = text.split('.').filter(|p| !["MissionName", "DLC1"].contains(p)).collect();
