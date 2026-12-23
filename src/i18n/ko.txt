@@ -57034,8 +57034,8 @@ Game screen: studs, WayneTech Chips and play time; the encryption is handled for
 
 # SiN
 
-The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
-= 세이브 폴더에 있는, 레벨 이름이 붙은 .sav 파일. 체력, 방어구, 탄약. 먼저 게임을 종료하세요.
+The .sav file of the level you are in, from the folder of a save. Health, armor and ammo. Close the game first.
+= 세이브 폴더에 있는, 지금 있는 레벨의 .sav 파일. 체력, 방어구, 탄약. 먼저 게임을 종료하세요.
 10mm bullets
 = 10mm 탄약
 50mm bullets

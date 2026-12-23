@@ -57028,8 +57028,8 @@ Game screen: studs, WayneTech Chips and play time; the encryption is handled for
 
 # SiN
 
-The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
-= Файл .sav с названием уровня из папки сохранения. Здоровье, броня и боеприпасы. Сначала закройте игру.
+The .sav file of the level you are in, from the folder of a save. Health, armor and ammo. Close the game first.
+= Файл .sav уровня, на котором вы находитесь, из папки сохранения. Здоровье, броня и боеприпасы. Сначала закройте игру.
 10mm bullets
 = Патроны 10 мм
 50mm bullets

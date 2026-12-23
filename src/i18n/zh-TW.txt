@@ -57025,8 +57025,8 @@ Game screen: studs, WayneTech Chips and play time; the encryption is handled for
 
 # SiN
 
-The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
-= 存檔資料夾中以關卡命名的 .sav 檔案。生命值、護甲和彈藥。請先關閉遊戲。
+The .sav file of the level you are in, from the folder of a save. Health, armor and ammo. Close the game first.
+= 存檔資料夾中你所在關卡的 .sav 檔案。生命值、護甲和彈藥。請先關閉遊戲。
 10mm bullets
 = 10公釐子彈
 50mm bullets

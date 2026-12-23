@@ -57042,8 +57042,8 @@ Game screen: studs, WayneTech Chips and play time; the encryption is handled for
 
 # SiN
 
-The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
-= O arquivo .sav com o nome da fase, da pasta de um save. Vida, armadura e munição. Feche o jogo antes.
+The .sav file of the level you are in, from the folder of a save. Health, armor and ammo. Close the game first.
+= O arquivo .sav da fase em que você está, da pasta de um save. Vida, armadura e munição. Feche o jogo antes.
 10mm bullets
 = Balas 10 mm
 50mm bullets

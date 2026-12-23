@@ -57040,8 +57040,8 @@ Game screen: studs, WayneTech Chips and play time; the encryption is handled for
 
 # SiN
 
-The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
-= Bir kaydın klasöründeki, bölümün adını taşıyan .sav dosyası. Sağlık, zırh ve mühimmat. Önce oyunu kapat.
+The .sav file of the level you are in, from the folder of a save. Health, armor and ammo. Close the game first.
+= Bir kaydın klasöründeki, bulunduğun bölümün .sav dosyası. Sağlık, zırh ve mühimmat. Önce oyunu kapat.
 10mm bullets
 = 10 mm mermi
 50mm bullets
