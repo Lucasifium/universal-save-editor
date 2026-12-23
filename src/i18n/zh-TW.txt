@@ -1,5 +1,164 @@
 # src/app.rs
 
+Ballista
+= 弩車
+
+Game screen: every player's gold and resources, and every hero's level, experience, attributes, spell points, movement, army, war machines, skills, spells and backpack, and the garrisons of the towns. Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8 or newer
+= 遊戲介面：每位玩家的金幣和資源，每位英雄的等級、經驗、屬性、魔法值、移動力、軍隊、戰爭機器、技能、法術和揹包，以及城鎮的駐軍。支援 Shadow of Death、Armageddon's Blade 和 Horn of the Abyss 1.8 或更新版本
+
+Game screen: gold, runs, wins, streaks, play time and the bonuses on worn, carried and stashed gear
+= 遊戲介面：金幣、局數、勝利、連勝、遊戲時間，以及已裝備、攜帶和倉庫中裝備的加成
+
+Game screen: money, bounty and offenses (PC and PlayStation 2). On PC also every car's bounty, heat level, upgrades and Junkman parts, and the reward markers
+= 遊戲介面：金錢、懸賞和違章（PC 和 PlayStation 2）。PC 版還包括每輛車的懸賞、通緝等級、升級和 Junkman 零件，以及獎勵標記
+
+Close the game first. Level and experience are separate numbers in the save: change them together. Heroes 'not hired' are the unused pool.
+= 請先關閉遊戲。等級和經驗是存檔中各自獨立的數字：請一起更改。“not hired”的英雄是未使用的備選池。
+
+A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+).
+= 來自遊戲 Games 資料夾的 .GM1、.CGM 或 .GM2 存檔（Shadow of Death、Armageddon's Blade 和 Horn of the Abyss 1.8+）。
+
+Basic skill
+= 初級
+
+Advanced skill
+= 中級
+
+Expert skill
+= 高階
+
+A 2005 profile. The PC version also shows the cars, their upgrades and the reward markers.
+= 2005 年版的檔案。PC 版還會顯示車輛、改裝等級和獎勵標記。
+
+Total bounty
+= 總懸賞金
+
+Bounty of past cars
+= 已出售車輛的懸賞金
+
+Blacklist rival
+= 黑名單對手
+
+Reward markers
+= 獎勵標記
+
+Offenses of past cars
+= 已出售車輛的違規記錄
+
+Heat level
+= 通緝等級
+
+Police escapes
+= 擺脫警察次數
+
+Car upgrades
+= 車輛升級
+
+Junkman parts
+= Junkman 部件
+
+Offenses
+= 違規記錄
+
+Speeding
+= 超速
+
+Excessive speeding
+= 嚴重超速
+
+Reckless driving
+= 危險駕駛
+
+Ramming a police vehicle
+= 撞擊警車
+
+Hit and run
+= 肇事逃逸
+
+Damage to property
+= 損壞財物
+
+Resisting arrest
+= 拒捕
+
+Driving off roadway
+= 駛離道路
+
+My Cars upgrades
+= “我的車輛”升級
+
+My Cars Junkman parts
+= “我的車輛”Junkman 部件
+
+Nitrous
+= 氮氣
+
+Town garrisons
+= 城鎮駐軍
+
+War machines and spell books
+= 戰爭機器與魔法書
+
+Spell book
+= 魔法書
+
+Ammo cart
+= 彈藥車
+
+First aid tent
+= 急救帳篷
+
+Epic
+= 史詩
+
+Mythic
+= 神話
+
+Immortal
+= 不朽
+
+Hands
+= 手部
+
+Waist
+= 腰部
+
+Ring
+= 戒指
+
+Gear bonuses
+= 裝備加成
+
+Unique items aren't listed: the game always gives them the same bonuses.
+= 獨特物品不在列表中：遊戲始終賦予它們相同的加成。
+
+Raises every part to the best level the car can have and fits the Junkman's version of it.
+= 將每個部件提升到該車可達的最高等級，並裝上其 Junkman 版本。
+
+Max upgrades
+= 升級全滿
+
+Every car already has the best parts.
+= 所有車輛都已裝上最好的部件。
+
+Spells in the book
+= 魔法書中的魔法
+
+Learn every spell
+= 學會所有魔法
+
+Writes every spell into this hero's spell book.
+= 將所有魔法寫入該英雄的魔法書。
+
+Secondary skills
+= 次要技能
+
+A hero can have eight secondary skills.
+= 一名英雄最多擁有八項次要技能。
+
+Artifacts go into the backpack. Put them on in the game, which then adds their bonuses.
+= 寶物會放入揹包。請在遊戲中穿戴，遊戲會自動加上其加成。
+
 Game screen: Zeni, TP medals, items, capsules, Super Souls and clothes by name, the skills you have learned, and each custom character's level, experience and attributes. Edit offline only
 = 遊戲介面：索尼、TP 獎牌、按名稱列出的物品、膠囊、超級魂和服裝，已學會的技能，以及每個自創角色的等級、經驗和屬性。僅限離線編輯
 
@@ -14876,14 +15035,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 A
 = A
 
-A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+). Each player's resources, and each hero's level, experience, attributes, spell points, movement, army and the skills they already have.
-= 遊戲Games資料夾中的.GM1、.CGM或.GM2存檔（Shadow of Death、Armageddon's Blade和Horn of the Abyss 1.8+）。每位玩家的資源，以及每位英雄的等級、經驗、屬性、法術點、移動力、軍隊和已有技能。
-
 A .prison save. The bank balance, the top-level settings and the bureaucracy research (each item's progress, 0 not started to 1 done) are shown; the rest of the file is left byte for byte as it was. Finishing research here doesn't spend money or staff time.
 = .prison 存檔。顯示銀行餘額、主要設定和行政研究（每項的進度，0 為未開始，1 為完成）；檔案其餘部分逐位元組保持不變。在這裡完成研究不會花費金錢或員工時間。
-
-A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
-= 2005年的配置檔案（PC或PlayStation 2）；儲存時會重新生成檔案的MD5
 
 A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for you). Name, gold, experience, play time, party members, and the item, weapon and armor ids. Layout from BenjaminUrquhart's DeltatravelerSaveEditor.
 = SAVEn.sav（.NET BinaryFormatter 檔案，會自動解包並寫回）。名稱、金幣、經驗、遊戲時間、隊伍成員，以及道具、武器和護甲的 id。結構參考自 BenjaminUrquhart 的 DeltatravelerSaveEditor。
@@ -20168,9 +20321,6 @@ Purple key (94)
 
 Purse
 = 錢包
-
-Pursuit bounty
-= 追捕賞金
 
 Puzzle mode unlocked (1 = yes)
 = 已解鎖解謎模式 (1 = 是)
@@ -37901,9 +38051,6 @@ Game screen: every file in the flash with its coins, each party member's level, 
 Game screen: every party member's level, experience, attributes, skills and free points, and each inventory (rubles are the Money item). The save's gzip packing is opened and closed for you
 = 遊戲畫面：每位隊伍成員的等級、經驗、屬性、技能和未分配點數，以及每個物品欄（盧布即 Money 物品）。存檔的 gzip 壓縮會為你解開並重新壓縮
 
-Game screen: every player's gold and resources, and every hero's level, experience, attributes, spell points, movement, army (creature and count) and the skills they already have. Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8 or newer; the save's gzip packing is opened and closed for you
-= 遊戲畫面：每位玩家的金幣和資源，以及每位英雄的等級、經驗、屬性、法術點、移動力、軍隊（生物及數量）和已掌握的技能。適用於 Shadow of Death、Armageddon's Blade 以及 Horn of the Abyss 1.8 或更新版本；存檔的 gzip 壓縮會為你解開並重新壓縮
-
 Game screen: every save slot's difficulty (Normal, Easy, Hard), health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo; equipment, items and the stage are shown. The freeware Cave Story's Profile.dat opens too
 = 遊戲畫面：每個存檔位的難度（Normal、Easy、Hard）、生命值、最大生命值和 Whimsical Stars，以及每件武器的型別、等級、能量和彈藥；會顯示裝備、物品和關卡。免費版 Cave Story 的 Profile.dat 同樣可以開啟
 
@@ -38029,9 +38176,6 @@ Game screen: gold, popularity, karma, experience and the whole inventory (ingred
 
 Game screen: gold, relic dust, soul, spire shards and every hero's level, experience and skill points. The save container is opened and packed again
 = 遊戲畫面：金幣、relic dust、soul、spire shards 以及每位英雄的等級、經驗和技能點。存檔容器會被開啟並重新打包
-
-Game screen: gold, runs, wins, streaks and play time. The JSON held inside the save's strings is opened and written back as strings
-= 遊戲畫面：金幣、遊玩次數、勝場、連勝和遊戲時間。存檔字串中包含的 JSON 會被開啟，並以字串形式寫回
 
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = 遊戲畫面：金幣、Dojo 的庫存 EXP、共享技能點和庫存武器熟練度，以及城堡的木材、礦物和布料；使用你的 Steam 帳號解密，並在儲存時重新加密
@@ -39482,9 +39626,6 @@ Close the game first. Edit one checkpoint at a time; the game reads Checkpoints\
 Close the game first. Item counts go up to 20; key items are single items. Techs, titles, recipes and the Collector's Book are not shown.
 = 請先關閉遊戲。物品數量最多 20；關鍵物品為單件。科技、稱號、配方和收藏家手冊不顯示。
 
-Close the game first. Level and experience are separate numbers in the save: change them together. Skills that a hero already has can change level; heroes 'not hired' are the unused pool.
-= 請先關閉遊戲。等級和經驗是存檔中各自獨立的數字：請一起更改。英雄已有的技能可以改變等級；「未僱傭」的英雄是未使用的備選池。
-
 Close the game first. Life counts quarters: 4 is one cell (the game's most is 15 cells, 60). The load menu's copy of life and energy is written again for you.
 = 請先關閉遊戲。生命以四分之一計：4 為一格（遊戲最多 15 格，即 60）。讀取選單中的生命和能量副本會自動為你重寫。
 
@@ -39937,9 +40078,6 @@ autosave1.dat, manualsave0.dat, quicksave0.dat ... (the profile file next to the
 
 Raises common and uncommon resources to 200, rare ones to 35 and very rare ones to 15, the largest Resource Pouch capacities the Horizon wiki lists. Legendary resources, food, ammunition, outfits and key items are left alone.
 = 將普通和不常見資源提高到 200，稀有資源提高到 35，非常稀有資源提高到 15，這是 Horizon 維基列出的資源袋最大容量。傳奇資源、食物、彈藥、服裝和關鍵物品保持不變。
-
-Game screen: money and pursuit bounty of a profile file (PC and PlayStation 2 layouts); the file's MD5 is made again on save
-= 遊戲畫面：配置檔案的金錢和追捕懸賞（PC 和 PlayStation 2 格式）；儲存時重新計算檔案的 MD5。
 
 # src/app.rs and src/formats.rs (opening progress)
 Reading the file
@@ -64066,3 +64204,81 @@ This save fits more than one game:
 
 These games keep their saves the same way. Pick the one you play.
 = 這些遊戲的存檔方式相同。請選擇您玩的那個。
+
+*.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
+= Documents\My Games\Amnesia Rebirth\Main\<user> 中的 *.sav。塔西攜帶的所有物品的數量：火柴、燈油、鴉片酊等。請先關閉遊戲。
+
+Game screen: the amount of everything Tasi carries: matchbooks, oil, laudanum and the rest
+= 遊戲畫面：塔西攜帶的所有物品的數量：火柴、燈油、鴉片酊等
+
+*.sav from Documents\My Games\Amnesia The Bunker\Main\<user>. Health, generator fuel, and the amount of everything in your bag, ammunition included. Close the game first.
+= Documents\My Games\Amnesia The Bunker\Main\<user> 中的 *.sav。生命值、發電機燃料，以及背包中所有物品的數量，包括彈藥。請先關閉遊戲。
+
+Game screen: health, generator fuel, and the amount of everything in your bag, ammunition included
+= 遊戲畫面：生命值、發電機燃料，以及背包中所有物品的數量，包括彈藥
+
+SaveGameData_*.sav from %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Energy, crafting resources, loaded ammo, and every stack in your inventory and storage. Close the game first.
+= %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number> 中的 SaveGameData_*.sav。能量、製作資源、已裝填的彈藥，以及物品欄和倉庫中的每一堆物品。請先關閉遊戲。
+
+Game screen: energy, crafting resources, loaded ammo, and every stack in your inventory and storage
+= 遊戲畫面：能量、製作資源、已裝填的彈藥，以及物品欄和倉庫中的每一堆物品
+
+AutoSave*.ism from %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Health, the pills taken, and ammo for every weapon. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind 中的 AutoSave*.ism。生命值、服用的藥片，以及每種武器的彈藥。請先關閉遊戲。
+
+Game screen: health, the pills taken, and ammo for every weapon
+= 遊戲畫面：生命值、服用的藥片，以及每種武器的彈藥
+
+SaveSlot*.sav from %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>. Faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings. Close the game first.
+= %LOCALAPPDATA%\SHf\Saved\SaveGames\<number> 中的 SaveSlot*.sav。信仰、生命值、體力和理智的強化，武器耐久度，治療物品和供品。請先關閉遊戲。
+
+Game screen: faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings
+= 遊戲畫面：信仰、生命值、體力和理智的強化，武器耐久度，治療物品和供品
+
+Henri
+= 亨利
+
+Hinako
+= 雛子
+
+Generator fuel
+= 發電機燃料
+
+Chemicals or metal scraps (1)
+= 化學品或金屬廢料 (1)
+
+Chemicals or metal scraps (2)
+= 化學品或金屬廢料 (2)
+
+Health pills
+= 生命藥片
+
+Stamina pills
+= 體力藥片
+
+Speed pills
+= 速度藥片
+
+Stealth pills
+= 潛行藥片
+
+Loaded pistol rounds
+= 手槍已裝子彈
+
+Loaded shotgun shells
+= 霰彈槍已裝子彈
+
+Loaded flares
+= 已裝信號彈
+
+Flashlight charge
+= 手電筒電量
+
+Stamina upgrades
+= 體力強化
+
+Sanity upgrades
+= 理智強化
+
+Dark Shrine weapons
+= 暗之神社武器

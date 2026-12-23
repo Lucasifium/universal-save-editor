@@ -1,5 +1,164 @@
 # src/app.rs
 
+Ballista
+= Баллиста
+
+Game screen: every player's gold and resources, and every hero's level, experience, attributes, spell points, movement, army, war machines, skills, spells and backpack, and the garrisons of the towns. Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8 or newer
+= Экран игры: золото и ресурсы каждого игрока, уровень, опыт, характеристики, очки магии, перемещение, армия, боевые машины, навыки, заклинания и рюкзак каждого героя, а также гарнизоны городов. Shadow of Death, Armageddon's Blade и Horn of the Abyss 1.8 или новее
+
+Game screen: gold, runs, wins, streaks, play time and the bonuses on worn, carried and stashed gear
+= Экран игры: золото, забеги, победы, серии, время игры и бонусы надетого, носимого и хранимого снаряжения
+
+Game screen: money, bounty and offenses (PC and PlayStation 2). On PC also every car's bounty, heat level, upgrades and Junkman parts, and the reward markers
+= Экран игры: деньги, награда за поимку и нарушения (ПК и PlayStation 2). На ПК также награда, уровень розыска, улучшения и детали Junkman каждой машины и призовые жетоны
+
+Close the game first. Level and experience are separate numbers in the save: change them together. Heroes 'not hired' are the unused pool.
+= Сначала закройте игру. Уровень и опыт в сохранении хранятся отдельно: меняйте их вместе. Герои «not hired» — это неиспользуемый резерв.
+
+A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+).
+= Сохранение .GM1, .CGM или .GM2 из папки Games игры (Shadow of Death, Armageddon's Blade и Horn of the Abyss 1.8+).
+
+Basic skill
+= Основной уровень
+
+Advanced skill
+= Продвинутый уровень
+
+Expert skill
+= Экспертный уровень
+
+A 2005 profile. The PC version also shows the cars, their upgrades and the reward markers.
+= Профиль игры 2005 года. В версии для ПК видны также машины, их улучшения и призовые жетоны.
+
+Total bounty
+= Общая награда за поимку
+
+Bounty of past cars
+= Награда за прежние машины
+
+Blacklist rival
+= Соперник из Чёрного списка
+
+Reward markers
+= Призовые жетоны
+
+Offenses of past cars
+= Нарушения прежних машин
+
+Heat level
+= Уровень розыска
+
+Police escapes
+= Уходы от полиции
+
+Car upgrades
+= Улучшения машин
+
+Junkman parts
+= Детали Junkman
+
+Offenses
+= Нарушения
+
+Speeding
+= Превышение скорости
+
+Excessive speeding
+= Сильное превышение скорости
+
+Reckless driving
+= Опасное вождение
+
+Ramming a police vehicle
+= Таран полицейской машины
+
+Hit and run
+= Бегство с места аварии
+
+Damage to property
+= Порча имущества
+
+Resisting arrest
+= Сопротивление аресту
+
+Driving off roadway
+= Езда вне дороги
+
+My Cars upgrades
+= Улучшения в разделе «Мои машины»
+
+My Cars Junkman parts
+= Детали Junkman в разделе «Мои машины»
+
+Nitrous
+= Закись азота
+
+Town garrisons
+= Гарнизоны городов
+
+War machines and spell books
+= Боевые машины и книги заклинаний
+
+Spell book
+= Книга заклинаний
+
+Ammo cart
+= Подвода с боеприпасами
+
+First aid tent
+= Палатка первой помощи
+
+Epic
+= Эпический
+
+Mythic
+= Мифический
+
+Immortal
+= Бессмертный
+
+Hands
+= Руки
+
+Waist
+= Пояс
+
+Ring
+= Кольцо
+
+Gear bonuses
+= Бонусы снаряжения
+
+Unique items aren't listed: the game always gives them the same bonuses.
+= Уникальных предметов здесь нет: игра всегда даёт им одни и те же бонусы.
+
+Raises every part to the best level the car can have and fits the Junkman's version of it.
+= Поднимает каждую деталь до высшего уровня для этой машины и ставит её версию Junkman.
+
+Max upgrades
+= Максимум улучшений
+
+Every car already has the best parts.
+= У всех машин уже лучшие детали.
+
+Spells in the book
+= Заклинания в книге
+
+Learn every spell
+= Выучить все заклинания
+
+Writes every spell into this hero's spell book.
+= Записывает все заклинания в книгу этого героя.
+
+Secondary skills
+= Вторичные навыки
+
+A hero can have eight secondary skills.
+= У героя может быть восемь вторичных навыков.
+
+Artifacts go into the backpack. Put them on in the game, which then adds their bonuses.
+= Артефакты попадают в рюкзак. Наденьте их в игре, и она добавит их бонусы.
+
 Game screen: Zeni, TP medals, items, capsules, Super Souls and clothes by name, the skills you have learned, and each custom character's level, experience and attributes. Edit offline only
 = Экран игры: зени, медали TP, предметы, капсулы, суперсущности и одежда по названиям, изученные навыки, а также уровень, опыт и характеристики каждого своего персонажа. Редактируйте только офлайн
 
@@ -14878,14 +15037,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 A
 = A
 
-A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+). Each player's resources, and each hero's level, experience, attributes, spell points, movement, army and the skills they already have.
-= Сохранение .GM1, .CGM или .GM2 из папки Games игры (Shadow of Death, Armageddon's Blade и Horn of the Abyss 1.8+). Ресурсы каждого игрока, а также уровень, опыт, атрибуты, очки заклинаний, перемещение, армия и уже имеющиеся навыки каждого героя.
-
 A .prison save. The bank balance, the top-level settings and the bureaucracy research (each item's progress, 0 not started to 1 done) are shown; the rest of the file is left byte for byte as it was. Finishing research here doesn't spend money or staff time.
 = Сохранение .prison. Показаны баланс счёта, основные настройки и бюрократические исследования (прогресс каждого пункта: 0 — не начато, 1 — завершено); остальная часть файла остаётся байт в байт без изменений. Завершение исследований здесь не тратит деньги и время персонала.
-
-A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
-= Профиль 2005 года (PC или PlayStation 2); MD5 файла пересчитывается при сохранении
 
 A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for you). Name, gold, experience, play time, party members, and the item, weapon and armor ids. Layout from BenjaminUrquhart's DeltatravelerSaveEditor.
 = SAVEn.sav (файл .NET BinaryFormatter; редактор сам распаковывает его и записывает обратно). Имя, золото, опыт, время игры, члены отряда, а также идентификаторы предметов, оружия и брони. Структура взята из DeltatravelerSaveEditor от BenjaminUrquhart.
@@ -20180,9 +20333,6 @@ Purple key (94)
 
 Purse
 = Кошелёк
-
-Pursuit bounty
-= Награда за погоню
 
 Puzzle mode unlocked (1 = yes)
 = Режим головоломок открыт (1 = да)
@@ -37901,9 +38051,6 @@ Game screen: every file in the flash with its coins, each party member's level, 
 Game screen: every party member's level, experience, attributes, skills and free points, and each inventory (rubles are the Money item). The save's gzip packing is opened and closed for you
 = Экран игры: уровень, опыт, атрибуты, навыки и свободные очки каждого члена отряда, а также каждый инвентарь (рубли — это предмет Money). Упаковка gzip сохранения открывается и закрывается за вас
 
-Game screen: every player's gold and resources, and every hero's level, experience, attributes, spell points, movement, army (creature and count) and the skills they already have. Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8 or newer; the save's gzip packing is opened and closed for you
-= Экран игры: золото и ресурсы каждого игрока, а также уровень, опыт, атрибуты, очки заклинаний, перемещение, армия (существо и количество) и уже имеющиеся навыки каждого героя. Shadow of Death, Armageddon's Blade и Horn of the Abyss 1.8 или новее; упаковка gzip сохранения открывается и закрывается за вас
-
 Game screen: every save slot's difficulty (Normal, Easy, Hard), health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo; equipment, items and the stage are shown. The freeware Cave Story's Profile.dat opens too
 = Экран игры: сложность (Normal, Easy, Hard), здоровье, максимум здоровья и Whimsical Stars каждого слота сохранения, а также тип, уровень, энергия и боеприпасы каждого оружия; снаряжение, предметы и этап показываются. Profile.dat бесплатной Cave Story тоже открывается
 
@@ -38029,9 +38176,6 @@ Game screen: gold, popularity, karma, experience and the whole inventory (ingred
 
 Game screen: gold, relic dust, soul, spire shards and every hero's level, experience and skill points. The save container is opened and packed again
 = Экран игры: золото, реликтовая пыль, душа, осколки шпиля, а также уровень, опыт и очки навыков каждого героя. Контейнер сохранения открывается и снова упаковывается
-
-Game screen: gold, runs, wins, streaks and play time. The JSON held inside the save's strings is opened and written back as strings
-= Экран игры: золото, забеги, победы, серии и время игры. JSON внутри строк сохранения открывается и записывается обратно как строки
 
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = Экран игры: золото, запас EXP Додзё, общие очки навыков и запас мастерства оружия, а также древесина, минералы и ткань замка; расшифровывается номером вашей учётной записи Steam и снова шифруется при сохранении
@@ -39485,9 +39629,6 @@ Close the game first. Edit one checkpoint at a time; the game reads Checkpoints\
 Close the game first. Item counts go up to 20; key items are single items. Techs, titles, recipes and the Collector's Book are not shown.
 = Сначала закройте игру. Количество предметов — до 20; ключевые предметы бывают только в единственном экземпляре. Технологии, титулы, рецепты и Книга коллекционера не показаны.
 
-Close the game first. Level and experience are separate numbers in the save: change them together. Skills that a hero already has can change level; heroes 'not hired' are the unused pool.
-= Сначала закройте игру. Уровень и опыт — отдельные числа в сохранении: меняйте их вместе. Навыки, которые у героя уже есть, могут менять уровень; герои «не наняты» — это неиспользуемый резерв.
-
 Close the game first. Life counts quarters: 4 is one cell (the game's most is 15 cells, 60). The load menu's copy of life and energy is written again for you.
 = Сначала закройте игру. Жизнь считается четвертями: 4 — одна ячейка (максимум в игре — 15 ячеек, то есть 60). Копия жизни и энергии в меню загрузки записывается заново за вас.
 
@@ -39940,9 +40081,6 @@ autosave1.dat, manualsave0.dat, quicksave0.dat ... (the profile file next to the
 
 Raises common and uncommon resources to 200, rare ones to 35 and very rare ones to 15, the largest Resource Pouch capacities the Horizon wiki lists. Legendary resources, food, ammunition, outfits and key items are left alone.
 = Доводит обычные и необычные ресурсы до 200, редкие до 35, а очень редкие до 15 — наибольшей вместимости Resource Pouch, указанной в вики Horizon. Легендарные ресурсы, еда, боеприпасы, наряды и ключевые предметы не затрагиваются.
-
-Game screen: money and pursuit bounty of a profile file (PC and PlayStation 2 layouts); the file's MD5 is made again on save
-= Экран игры: деньги и награда за розыск в файле профиля (структуры для ПК и PlayStation 2); MD5 файла создаётся заново при сохранении.
 
 # src/app.rs and src/formats.rs (opening progress)
 Reading the file
@@ -64065,3 +64203,81 @@ This save fits more than one game:
 
 These games keep their saves the same way. Pick the one you play.
 = Эти игры хранят сохранения одинаково. Выберите ту, в которую играете.
+
+*.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
+= *.sav из Documents\My Games\Amnesia Rebirth\Main\<user>. Количество всего, что несёт Таси: спички, масло, лауданум и остальное. Сначала закройте игру.
+
+Game screen: the amount of everything Tasi carries: matchbooks, oil, laudanum and the rest
+= Экран игры: количество всего, что несёт Таси: спички, масло, лауданум и остальное
+
+*.sav from Documents\My Games\Amnesia The Bunker\Main\<user>. Health, generator fuel, and the amount of everything in your bag, ammunition included. Close the game first.
+= *.sav из Documents\My Games\Amnesia The Bunker\Main\<user>. Здоровье, топливо генератора и количество всего в сумке, включая патроны. Сначала закройте игру.
+
+Game screen: health, generator fuel, and the amount of everything in your bag, ammunition included
+= Экран игры: здоровье, топливо генератора и количество всего в сумке, включая патроны
+
+SaveGameData_*.sav from %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Energy, crafting resources, loaded ammo, and every stack in your inventory and storage. Close the game first.
+= SaveGameData_*.sav из %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Энергия, ресурсы для создания, заряженные патроны и каждая стопка в инвентаре и хранилище. Сначала закройте игру.
+
+Game screen: energy, crafting resources, loaded ammo, and every stack in your inventory and storage
+= Экран игры: энергия, ресурсы для создания, заряженные патроны и каждая стопка в инвентаре и хранилище
+
+AutoSave*.ism from %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Health, the pills taken, and ammo for every weapon. Close the game first.
+= AutoSave*.ism из %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Здоровье, принятые таблетки и патроны для каждого оружия. Сначала закройте игру.
+
+Game screen: health, the pills taken, and ammo for every weapon
+= Экран игры: здоровье, принятые таблетки и патроны для каждого оружия
+
+SaveSlot*.sav from %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>. Faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings. Close the game first.
+= SaveSlot*.sav из %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>. Вера, улучшения здоровья, выносливости и рассудка, прочность оружия, лечебные предметы и подношения. Сначала закройте игру.
+
+Game screen: faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings
+= Экран игры: вера, улучшения здоровья, выносливости и рассудка, прочность оружия, лечебные предметы и подношения
+
+Henri
+= Анри
+
+Hinako
+= Хинако
+
+Generator fuel
+= Топливо генератора
+
+Chemicals or metal scraps (1)
+= Химикаты или металлолом (1)
+
+Chemicals or metal scraps (2)
+= Химикаты или металлолом (2)
+
+Health pills
+= Таблетки здоровья
+
+Stamina pills
+= Таблетки выносливости
+
+Speed pills
+= Таблетки скорости
+
+Stealth pills
+= Таблетки скрытности
+
+Loaded pistol rounds
+= Патроны в пистолете
+
+Loaded shotgun shells
+= Патроны в дробовике
+
+Loaded flares
+= Заряженные сигнальные ракеты
+
+Flashlight charge
+= Заряд фонарика
+
+Stamina upgrades
+= Улучшения выносливости
+
+Sanity upgrades
+= Улучшения рассудка
+
+Dark Shrine weapons
+= Оружие Тёмного святилища
