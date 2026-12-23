@@ -188,7 +188,14 @@ fn which_screen() {
             let d = decode_with(&raw, &opts);
             let screen = screen_of(&d);
             if std::env::var_os("SAVE_EDITOR_SCREEN_ONLY").is_some() {
-                return (screen, "not written".to_string());
+                // With the other screens the save fits, when there are any.
+                let fits = match &d.content {
+                    Content::Tree(t) => crate::game_ui::fitting(&t.kind_name, &t.view, p),
+                    Content::Json { value, .. } => crate::game_ui::fitting("JSON", value, p),
+                    _ => vec![],
+                };
+                let also: Vec<String> = fits.into_iter().skip(1).map(screen_name).collect();
+                return (screen, if also.is_empty() { "not written".to_string() } else { format!("also fits {}", also.join(", ")) });
             }
             let res = match encode(&d.layers, &d.content) {
                 Err(_) => "noencode".to_string(),

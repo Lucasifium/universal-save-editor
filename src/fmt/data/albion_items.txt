@@ -1,0 +1,462 @@
+1	Knife
+2	Short Dagger
+3	Dagger
+4	Large Dagger
+5	Short Sword
+6	Sword
+7	Two Hander
+8	Lugh's Dagger
+9	Danu's Light
+10	Stab
+11	Double Stab
+12	Heavy Short Sword (12)
+13	Decorative Sword
+14	Throwing Dagger
+15	Long Sword
+16	Small Axe
+17	Axe (17)
+18	Battle Axe
+19	Small Battle Axe
+20	Big Battle Axe
+21	Double Battle Axe
+22	Battle Club
+23	Battle Hammer
+24	Iskai Knife
+25	Iskai Dagger
+26	Iskai Stiletto
+27	Iskai Short Sword
+28	Big Iskai Stiletto
+29	Iskai Sword
+30	Big Iskai Saber
+31	Iskai Long Sword
+32	Iskai Lance
+33	Big Iskai Dagger
+34	Iskai Short Stiletto
+35	Bradir's Stiletto
+36	Big Iskai Sword
+37	Small Bow
+38	Bow
+39	Longbow
+40	Arrow (40)
+41	Long Arrow
+42	Mini Bolt Thrower
+43	Bolt Thrower
+44	Bolt Rifle
+45	Bolt
+46	Poison Bolt
+47	Pistol
+48	Small Leather Shield
+49	Leather Shield
+50	Round Shield
+51	Big Shield
+52	Framed Shield
+53	Metal Shield
+54	Small Iskai Shield
+55	Iskai Shield
+56	Big Iskai Shield
+57	Leather Cap
+58	Studded Cap
+59	Metal Half Shell
+60	Metal Helmet
+61	Iskai Leather Cap
+62	Iskai Metal Cap
+63	Iskai Metal Helmet
+64	Leather Vest
+65	Leather Armor
+66	Studded Leather
+67	Light Chainmail
+68	Heavy Chainmail
+69	Iskai Chest Plate
+70	Iskai Metal Plate
+71	Light Iskai Armor
+72	Iskai Armor
+73	Shoes
+74	Boots
+75	Empty Bottle
+76	Green Healing Potion
+77	Turquoise Healing Potion
+78	Blue Healing Potion
+79	Red Potion
+80	Violet Potion
+81	Blue Potion
+82	Hunter Clan Key
+83	Door Key (83)
+84	Equipment Maker's Key
+85	Door Key (85)
+86	Cell Key
+87	Chest Key
+88	Dungeon Key
+89	Herra's Key
+90	Door Key (90)
+91	Beastmaster's Key
+92	Rope
+93	Serpent Staff
+94	Crystal Staff
+95	Danu's Collar
+96	Ice Ring
+97	Fire Ring
+98	Ring of Wrath
+99	Ring of the Goddess
+100	Book (100)
+101	Torch
+102	Torch Burning
+103	Container (103)
+104	Container (104)
+105	Container (105)
+106	Plate (106)
+107	Herbs (107)
+108	Herbs (108)
+109	Pastries (109)
+110	Spice (110)
+111	Container (111)
+112	Can (112)
+113	Container (113)
+114	Container (114)
+115	Container (115)
+116	Kitchen Knife (116)
+117	Container (117)
+118	Bottle (118)
+119	Bottle (119)
+120	Book (120)
+121	Cutlery (121)
+122	Cup (122)
+123	Book (123)
+124	Container (124)
+125	Container (125)
+126	Container (126)
+127	Container (127)
+128	Container (128)
+129	Bottle (129)
+130	Aromatic Root
+131	Bottle (131)
+132	Damaged Bottle
+133	Container (133)
+134	Bottle (134)
+135	Book (135)
+136	Pillow (136)
+137	Plate (137)
+138	Ladle (138)
+139	Herbs (139)
+140	Fruit (140)
+141	Cold Roast
+142	Bottle (142)
+143	Bottle (143)
+144	Bucket (144)
+145	Rag
+146	Towel
+147	Cup (147)
+148	Fur Brush
+149	Spoon (149)
+150	Cup (150)
+151	Shell
+152	Spice (152)
+153	Fruit (153)
+154	Small Container
+155	Cutlery (155)
+156	Plate (156)
+157	Fork (157)
+158	Container (158)
+159	Sausage
+160	Ham
+161	Spoon (161)
+162	Pliers (162)
+163	File
+164	Small File
+165	Pick
+166	Screwdriver (166)
+167	Hammer (167)
+168	Small Hammer
+169	Flat Hammer
+170	Special Hammer
+171	Pliers (171)
+172	Kitchen Knife (172)
+173	Pastries (173)
+174	Fruit (174)
+175	Small Screwdriver
+176	Cup (176)
+177	Metal Saw
+178	Fine Tools
+179	Wrench (179)
+180	Small Metal Box
+181	Metal Structure
+182	Wire Structure
+183	Metal Shell
+184	Brass Balls
+185	Phial
+186	Phials
+187	Red Phial
+188	Hammer (188)
+189	Scissors
+190	Bowl (190)
+191	Wrench (191)
+192	Fine Scissors
+193	Bottle (193)
+194	Little Bottle
+195	Bowl of Water
+196	Bowl (196)
+197	Mortar
+198	Magnifying Glass
+199	Pincer
+200	Smoked Sausages
+201	Clay Bowl (201)
+202	Clay Bowl (202)
+203	Fork (203)
+204	Table Knife
+205	Plate (205)
+206	Spoon (206)
+207	Clay Container (207)
+208	Clay Container (208)
+209	Clay Container (209)
+210	Clay Container (210)
+211	Clay Container (211)
+212	Clay Container (212)
+213	Cutlery (213)
+214	Jug
+215	Clay Container (215)
+216	Drinking Horn
+217	Plate (217)
+218	Clay Jug
+219	Ladle (219)
+220	Clay Container (220)
+221	Clay Container (221)
+222	Clay Container (222)
+223	Clay Container (223)
+224	Clay Container (224)
+225	Bucket (225)
+226	Pillow (226)
+227	Heavy Short Sword (227)
+228	Heavy Dagger
+229	Metal Plate (229)
+230	Book (230)
+231	Leather Bound Book
+232	Notes
+233	Pencil (233)
+234	Book (234)
+235	Book (235)
+236	Bucket (236)
+237	Bucket (237)
+238	Vegetables
+239	Metal Cup
+240	Pastries (240)
+241	Ladle (241)
+242	Glass Container (242)
+243	Glass Container (243)
+244	Big Glass Pot
+245	Plate (245)
+246	Plate (246)
+247	Bottle (247)
+248	Bottle (248)
+249	Wood Jar
+250	Large Glass Jar
+251	Big Glass Vase
+252	Clay Container (252)
+253	Clay Container (253)
+254	Clay Container (254)
+255	Woven Basket
+256	Iskai Notebook
+257	Note
+258	Iskai Ring Book
+259	Iskai Ring Block
+260	Pencil (260)
+261	Short Pencil
+262	Lever
+263	Bucket of Water
+264	Monster Eye
+265	Compass
+266	Clock
+267	Pick Axe
+268	Rainbow Staff
+269	Blue Staff
+270	Fine Iskai Dagger
+271	Special Screwdriver
+272	Blue Code Card
+273	Red Code Card
+274	Green Code Card
+275	Turquoise Code Card
+276	Notebook
+277	Turquoise Music Crystal
+278	Blue Music Crystal
+279	Red Music Crystal
+280	Green Music Crystal
+281	Purple Music Crystal
+282	Violet Music Crystal
+283	Ochre Music Crystal
+284	Piece of Meat
+285	Axe (285)
+286	Large Arrow
+287	Arrow (287)
+288	Bolt Belt
+289	Canister
+290	Lockpick
+291	Stimdrink
+292	Metal Plate (292)
+293	Metal Plate (293)
+294	Glass
+295	Cup (295)
+296	Cup (296)
+297	Container (297)
+298	Container (298)
+299	Bottle (299)
+300	Bottle (300)
+301	Cup (301)
+302	Container (302)
+303	Container (303)
+304	Container (304)
+305	Can (305)
+306	Cup (306)
+307	Cup (307)
+308	Can (308)
+309	Jar (309)
+310	Jar (310)
+311	Pepper and Salt
+312	Soy Sauce
+313	Pot (313)
+314	Small Can
+315	Pot (315)
+316	Shovel
+317	Spade
+318	Wrench (318)
+319	Wrench (319)
+320	Screwdriver (320)
+321	Hand Console
+322	PDA
+323	Screwdriver (323)
+324	Pliers (324)
+325	Silver Torque
+326	Gold Torque
+327	Silver Ring
+328	Ring with Gold
+329	Gold Ring
+330	Silver Chain
+331	Chain with Gold
+332	Gold Chain
+333	Jewel Chain
+334	Jewel (334)
+335	Jewel (335)
+336	Jewel (336)
+337	Jewel (337)
+338	Jewel (338)
+339	Jewel (339)
+340	Jewel (340)
+341	Jewel (341)
+342	Jewel (342)
+343	Jewel (343)
+344	Triifalai Seed
+345	Luck Chain
+346	Thief's Amulet
+347	Speed Amulet
+348	Protection Amulet
+349	Power Amulet
+350	Strength Amulet
+351	Porenoil
+352	Fragrant Water
+353	Crystal Dagger (353)
+354	Sun Dagger
+355	Fireblade
+356	Gaze of Kamulos
+357	Frostbringer
+358	Crystal Throwing Axe
+359	Helmet with Crystal
+360	Lugh's Hand Helmet
+361	Document
+362	Document Part (362)
+363	Document Part (363)
+364	Dreamshield
+365	Lugh's Shield
+366	Warniak Sphere
+367	Krondir Trii
+368	Diamond
+369	Tharnoss Permit
+370	Fireball
+371	Flame Bite
+372	Shadowsword
+373	Red Sword
+374	Crystal Dagger (374)
+375	Blue Dagger
+376	Blackstone Helmet
+377	White Ring
+378	Overall
+379	Clothes
+380	Stone of Visions
+381	Metal Magic Knowledge
+382	High Knowledge
+383	Kenget Note
+384	The Seed (384)
+385	The Seed (385)
+386	Code Note Part 2
+387	Code Note Part 3
+388	Code Note Part 4
+389	Cellar Map
+390	Video Camera
+391	Storage Medium
+392	Joe's Chip
+393	Light Staff (393)
+394	Light Staff (394)
+395	Goddess' Amulet
+396	Small Warniak Sphere
+397	Dji-Cantos Stone
+398	Thorn Snare
+399	Hurry
+400	View of Life
+401	Poison Antidote
+402	Insanity Antidote
+403	Sickness Antidote
+404	Frost Splinter
+405	Frost Crystal
+406	Frost Avalanche
+407	Light Healing
+408	Blinding Spark
+409	Blinding Ray
+410	Blinding Storm
+411	Sleep Spores
+412	Thorn Trap
+413	Remove Trap (413)
+414	Heal Paralysis
+415	Heal Intoxication
+416	Heal Blindness
+417	Heal Poisoning
+418	Fungification
+419	Light
+420	Regeneration
+421	Map View
+422	Lifebringer
+423	Teleporter
+424	Quick Withdrawal
+425	Levitation
+426	Stone
+427	Goddess' Wrath
+428	Irritation
+429	Recuperation
+430	Berserk
+431	Banish Demon
+432	Banish Demons
+433	Demon Exodus
+434	Small Fireball
+435	Magic Shield
+436	Healing
+437	Boasting
+438	Shock
+439	Panic
+440	Poison Stone
+441	Lightning Strike
+442	Fire Rain
+443	Thunderbolt
+444	Fire Hail
+445	Thunderstorm
+446	Lightning Trap
+447	Big Lightning Trap
+448	Lightning Mine
+449	Big Lightning Mine
+450	Steal Life
+451	Steal Magic
+452	Personal Protection
+453	Kamulos' Gaze
+454	Remove Trap (454)
+455	Shock Staff
+456	Heavy Firearm
+457	Iskai Shoes
+458	Color Map
+459	Treasure Map
+460	Mellthas' Notes
+461	Mellthas' Pencil
+462	Laser

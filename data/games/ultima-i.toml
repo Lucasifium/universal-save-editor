@@ -1,0 +1,96 @@
+name = "Ultima I: The First Age of Darkness"
+tab = "Character"
+accent = [110, 90, 160]
+kind = "Ultima I save"
+markers = ["/Character/Coin", "/Gems/Red gem"]
+subtitle = '''A PLAYER1.U1 to PLAYER4.U1 file from the game's folder. Hit points, coin, food, attributes, gems, weapons, armor and spells. Close the game first.'''
+tiles = [
+    ["Coin", "/Character/Coin"],
+    ["Food", "/Character/Food"],
+    ["Hit points", "/Character/Hit points"],
+    ["Experience", "/Character/Experience"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Name", "/Character/Name"],
+    ["Race", "/Character/Race"],
+    ["Class", "/Character/Class"],
+    ["Sex", "/Character/Sex"],
+    ["Hit points", "/Character/Hit points"],
+    ["Coin", "/Character/Coin"],
+    ["Experience", "/Character/Experience"],
+    ["Food", "/Character/Food"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Strength", "/Attributes/Strength"],
+    ["Agility", "/Attributes/Agility"],
+    ["Stamina", "/Attributes/Stamina"],
+    ["Charisma", "/Attributes/Charisma"],
+    ["Wisdom", "/Attributes/Wisdom"],
+    ["Intelligence", "/Attributes/Intelligence"],
+]
+
+[[sections]]
+title = "Gems"
+rows = [
+    ["Red gem", "/Gems/Red gem"],
+    ["Green gem", "/Gems/Green gem"],
+    ["Blue gem", "/Gems/Blue gem"],
+    ["White gem", "/Gems/White gem"],
+]
+
+[[lists]]
+title = "Weapons"
+path = "/Weapons"
+shape = "map"
+names = [
+    ["Dagger", "Dagger"],
+    ["Mace", "Mace"],
+    ["Axe", "Axe"],
+    ["Rope & Spikes", "Rope & Spikes"],
+    ["Sword", "Sword"],
+    ["Great Sword", "Great Sword"],
+    ["Bow & Arrows", "Bow & Arrows"],
+    ["Amulet", "Amulet"],
+    ["Wand", "Wand"],
+    ["Staff", "Staff"],
+    ["Triangle", "Triangle"],
+    ["Pistol", "Pistol"],
+    ["Light Sword", "Light Sword"],
+    ["Phazor", "Phazor"],
+    ["Blaster", "Blaster"],
+]
+
+[[lists]]
+title = "Armor"
+path = "/Armor"
+shape = "map"
+names = [
+    ["Leather Armour", "Leather Armour"],
+    ["Chain Mail", "Chain Mail"],
+    ["Plate Mail", "Plate Mail"],
+    ["Vacuum Suit", "Vacuum Suit"],
+    ["Reflect Suit", "Reflect Suit"],
+]
+
+[[lists]]
+title = "Spells"
+path = "/Spells"
+shape = "map"
+names = [
+    ["Open", "Open"],
+    ["Unlock", "Unlock"],
+    ["Magic Missile", "Magic Missile"],
+    ["Steal", "Steal"],
+    ["Ladder Down", "Ladder Down"],
+    ["Ladder Up", "Ladder Up"],
+    ["Blink", "Blink"],
+    ["Create", "Create"],
+    ["Destroy", "Destroy"],
+    ["Kill", "Kill"],
+]

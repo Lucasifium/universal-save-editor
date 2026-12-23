@@ -37,6 +37,8 @@ pub enum Kind {
     CentsI32,
     /// Money kept as tenths of the currency in a signed 32-bit integer (RollerCoaster Tycoon), shown and edited in whole units with one decimal.
     TenthsI32,
+    /// The same in an unsigned 16-bit integer (Albion).
+    TenthsU16,
     /// A one-byte binary-coded decimal (two digits), shown and edited as a plain number (Game Boy games).
     Bcd8,
     /// A two-byte little-endian binary-coded decimal (four digits).
@@ -48,6 +50,8 @@ pub enum Kind {
     PercentF32,
     /// The same share kept in one byte (255 is all of it).
     PercentU8,
+    /// A whole percentage kept as so many 256ths, with 100 as 255.
+    PercentOf256,
     /// An amount kept as whole parts in a signed 32-bit integer, this many to one, shown and
     /// edited with at most two decimals.
     PartsI32(u32),
@@ -76,8 +80,8 @@ fn to_bcd(mut n: u64) -> u64 {
 impl Kind {
     pub fn size(self) -> usize {
         match self {
-            Kind::U8 | Kind::B8 | Kind::Bcd8 | Kind::PercentU8 => 1,
-            Kind::I16 | Kind::U16 | Kind::Bcd16 => 2,
+            Kind::U8 | Kind::B8 | Kind::Bcd8 | Kind::PercentU8 | Kind::PercentOf256 => 1,
+            Kind::I16 | Kind::U16 | Kind::Bcd16 | Kind::TenthsU16 => 2,
             Kind::U24 => 3,
             Kind::U64 | Kind::I64 | Kind::F64Int => 8,
             _ => 4,
@@ -181,8 +185,10 @@ pub fn read(d: &[u8], at: usize, kind: Kind, be: bool) -> Option<Value> {
         Kind::CentsF32 => crate::tree::num(f64::from(f32::from_bits(u(4) as u32)).round() / 100.0),
         Kind::CentsI32 => crate::tree::num(f64::from(u(4) as u32 as i32) / 100.0),
         Kind::TenthsI32 => crate::tree::num(f64::from(u(4) as u32 as i32) / 10.0),
+        Kind::TenthsU16 => crate::tree::num(u(2) as f64 / 10.0),
         Kind::Fixed8U32 => Value::from(u(4) >> 8),
         Kind::PercentF32 => crate::tree::num((f64::from(f32::from_bits(u(4) as u32)) * 1000.0).round() / 10.0),
+        Kind::PercentOf256 => Value::from((u32::from(b[0]) * 100 + 128) / 256),
         Kind::PercentU8 => crate::tree::num((f64::from(b[0]) / 0.255).round() / 10.0),
         Kind::PartsI32(one) => crate::tree::num((f64::from(u(4) as u32 as i32) / f64::from(one) * 100.0).round() / 100.0),
     })
@@ -223,9 +229,9 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
             u64::from((f as f32).to_bits())
         }
         Kind::B32 | Kind::B8 => u64::from(v.as_bool().ok_or("tick or untick it")?),
-        Kind::TenthsI32 => {
+        Kind::TenthsI32 | Kind::TenthsU16 => {
             let f = v.as_f64().filter(|f| f.is_finite()).ok_or("expected an amount")?;
-            let (lo, hi) = l.range.unwrap_or((0, 9_999_999));
+            let (lo, hi) = l.range.unwrap_or((0, if l.kind == Kind::TenthsU16 { 6553 } else { 9_999_999 }));
             if f < lo as f64 || f > hi as f64 {
                 return Err(format!("must be between {lo} and {hi}"));
             }
@@ -234,6 +240,11 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
                 return Err("at most one decimal place".into());
             }
             u64::from(tenths as i64 as i32 as u32)
+        }
+        Kind::PercentOf256 => {
+            let (lo, hi) = l.range.unwrap_or((0, 100));
+            let n = int_in(v, lo.into(), hi.into(), "This value")? as u64;
+            ((n * 256 + 50) / 100).min(255)
         }
         Kind::PercentF32 | Kind::PercentU8 => {
             let f = v.as_f64().filter(|f| f.is_finite()).ok_or("expected an amount")?;
@@ -381,6 +392,13 @@ fn writes(l: &Leaf, v: &Value) -> Result<Vec<(usize, Vec<u8>)>, String> {
         out.push((at, encode(&copy, v)?));
     }
     for &(at, less) in &l.also_less {
+        // An amount in parts keeps its bonus in the same parts.
+        if let (Kind::PartsI32(_), &[a, b, c, d]) = (l.kind, bytes.as_slice()) {
+            let read = if l.big_endian { i32::from_be_bytes } else { i32::from_le_bytes };
+            let n = i64::from(read([a, b, c, d])).checked_sub(less).and_then(|n| i32::try_from(n).ok()).ok_or("This value is out of range")?;
+            out.push((at, if l.big_endian { n.to_be_bytes() } else { n.to_le_bytes() }.to_vec()));
+            continue;
+        }
         let n = v.as_i64().ok_or("This value must be a whole number")?.checked_sub(less).ok_or("This value is out of range")?;
         let copy = Leaf { at, range: None, also: vec![], also_as: vec![], also_less: vec![], bits: None, ..l.clone() };
         out.push((at, encode(&copy, &Value::from(n))?));
@@ -541,7 +559,7 @@ impl Backend for FieldsBackend {
             // Above 16,777,216 a 32-bit float can't hold every whole number.
             Kind::F32Int => v.as_i64().map_or(v, |n| Value::from(n as f32 as i64)),
             // Money is shown as a decimal number, so `500` and `500.0` are the same amount.
-            Kind::CentsF32 | Kind::CentsI32 | Kind::TenthsI32 | Kind::PercentF32 | Kind::PercentU8 | Kind::PartsI32(_) => v.as_f64().map_or(v, crate::tree::num),
+            Kind::CentsF32 | Kind::CentsI32 | Kind::TenthsI32 | Kind::TenthsU16 | Kind::PercentF32 | Kind::PercentU8 | Kind::PartsI32(_) => v.as_f64().map_or(v, crate::tree::num),
             _ => v,
         }
     }
@@ -590,19 +608,33 @@ impl Choices {
         Choices { names: Arc::new(options.iter().map(|(n, _)| n.clone()).collect()), values: Arc::new(options.iter().map(|(_, v)| *v).collect()) }
     }
 
-    /// What `v` is called.
-    pub fn name(&self, v: u64) -> Option<&str> {
-        self.values.iter().position(|x| *x == v).map(|i| self.names[i].as_str())
-    }
-
     pub fn has(&self, v: u64) -> bool {
         self.values.contains(&v)
+    }
+
+    /// The name of a raw value.
+    pub fn name(&self, v: u64) -> Option<&str> {
+        self.values.iter().position(|x| *x == v).map(|i| self.names[i].as_str())
     }
 
     /// The raw value behind a name.
     pub fn value(&self, name: &str) -> Option<u64> {
         self.names.iter().position(|n| n == name).map(|i| self.values[i])
     }
+}
+
+/// `name`, or `name (2)` and so on when an earlier one has it, so that no two share a path.
+pub fn unique(seen: &mut Vec<String>, name: &str) -> String {
+    let mut own = name.to_string();
+    let number = |s: &String| if s == name { Some(1u64) } else { s.strip_prefix(name)?.strip_prefix(" (")?.strip_suffix(')')?.parse::<u32>().ok().map(u64::from) };
+    // Go on from the last one of this name: a long list can hold thousands of them.
+    let mut n = if seen.contains(&own) { seen.iter().rev().find_map(number).unwrap_or(1) } else { 1 };
+    while seen.contains(&own) {
+        n += 1;
+        own = format!("{name} ({n})");
+    }
+    seen.push(own.clone());
+    own
 }
 
 /// Builds the view as nested objects while recording where each editable value lives.
@@ -847,7 +879,7 @@ impl<'a> Builder<'a> {
     }
 
     /// Writes the value last added at `path` to `at` as well, less `less` (a base value the
-    /// game keeps under a bonus), in the same type.
+    /// game keeps under a bonus), in the same type. For `PartsI32`, `less` is in parts.
     pub fn mirror_less(&mut self, path: &[&str], at: usize, less: i64) {
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         if let Some(&id) = self.editable.get(&ptr) {
