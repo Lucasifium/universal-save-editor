@@ -3,7 +3,7 @@ tab = "Garage"
 accent = [240, 110, 30]
 kind = "Unreal Engine save (GameSpecificPlayerProfileSaveGame)"
 markers = ["/PlayerProfile/CurrenciesData/Coins", "/PlayerProfile/CurrenciesData/Gears"]
-subtitle = 'PlayerProfile.sav from AppData\Local\hotwheels\Saved\SaveGames. Coins, gears and blind boxes. Close the game first.'
+subtitle = 'PlayerProfile.sav from AppData\Local\hotwheels\Saved\SaveGames. Coins, gears, blind boxes and which tracks are open. Close the game first.'
 tiles = [
     ["Coins", "/PlayerProfile/CurrenciesData/Coins"],
     ["Gears", "/PlayerProfile/CurrenciesData/Gears"],
@@ -16,4 +16,61 @@ rows = [
     ["Coins collected", "/PlayerProfile/CurrenciesData/TotalObtainedCoins"],
     ["Gears collected", "/PlayerProfile/CurrenciesData/TotalObtainedGears"],
     ["Blind boxes opened", "/PlayerProfile/BlindBoxData/NumTotBlindBoxesOpened"],
+]
+
+[[tables]]
+title = "Tracks"
+path = "/OfficialTrackProgress"
+name = ["/OfficialTrackKey"]
+cols = [
+    ["Locked", "/bIsLocked"],
+    ["Still to buy", "/bRequiresPurchase"],
+]
+names = [
+    ["Basement_Track01", "Basement 1"],
+    ["Basement_Track02", "Basement 2"],
+    ["Basement_Track03", "Basement 3"],
+    ["Basement_Track04", "Basement 4"],
+    ["Basement_Track05", "Basement 5"],
+    ["Basement_Track06", "Basement 6"],
+    ["Basement_Track07", "Basement 7"],
+    ["Basement_Track08", "Basement 8"],
+    ["Basement_Track09", "Basement 9"],
+    ["Skatepark_Track01", "Skatepark 1"],
+    ["Skatepark_Track02", "Skatepark 2"],
+    ["Skatepark_Track03", "Skatepark 3"],
+    ["Skatepark_Track04", "Skatepark 4"],
+    ["Skatepark_Track05", "Skatepark 5"],
+    ["Skatepark_Track06", "Skatepark 6"],
+    ["Skatepark_Track07", "Skatepark 7"],
+    ["Skatepark_Track08", "Skatepark 8"],
+    ["Skatepark_Track09", "Skatepark 9"],
+    ["College_Track01", "College Campus 1"],
+    ["College_Track02", "College Campus 2"],
+    ["College_Track03", "College Campus 3"],
+    ["College_Track04", "College Campus 4"],
+    ["College_Track05", "College Campus 5"],
+    ["College_Track06", "College Campus 6"],
+    ["College_Track07", "College Campus 7"],
+    ["College_Track08", "College Campus 8"],
+    ["College_Track09", "College Campus 9"],
+    ["Garage_Track01", "Garage 1"],
+    ["Garage_Track02", "Garage 2"],
+    ["Garage_Track03", "Garage 3"],
+    ["Garage_Track04", "Garage 4"],
+    ["Garage_Track05", "Garage 5"],
+    ["Garage_Track06", "Garage 6"],
+    ["Garage_Track07", "Garage 7"],
+    ["Garage_Track08", "Garage 8"],
+    ["Garage_Track09", "Garage 9"],
+    ["Skyscraper_Track01", "Skyscraper 1"],
+    ["Skyscraper_Track02", "Skyscraper 2"],
+    ["Skyscraper_Track03", "Skyscraper 3"],
+    ["Skyscraper_Track04", "Skyscraper 4"],
+    ["Skyscraper_Track05", "Skyscraper 5"],
+    ["Skyscraper_Track06", "Skyscraper 6"],
+    ["Skyscraper_Track07", "Skyscraper 7"],
+    ["Skyscraper_Track08", "Skyscraper 8"],
+    ["Skyscraper_Track09", "Skyscraper 9"],
+    ["Tutorial_Track", "Tutorial"],
 ]

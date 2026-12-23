@@ -2,7 +2,7 @@ name = "Bloons TD 5"
 tab = "Profile"
 accent = [90, 170, 60]
 markers = ["/Items/MonkeyMoney", "/Items/TowerInventory", "/Levels/RankXP"]
-subtitle = 'Profile.save from Steam\userdata\<account>\306020\local\Data\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings and the monkey lab. Close the game first.'
+subtitle = 'Profile.save from Steam\userdata\<account>\306020\local\Data\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings, the monkey lab and map medals. Close the game first.'
 tiles = [
     ["Monkey money", "/Items/MonkeyMoney"],
     ["Tokens", "/Items/Tokens"],
@@ -95,4 +95,64 @@ names = [
     ["SpikesRUs.json", "Spikes R Us"],
     ["SuperMonkeyLair.json", "Super Monkey Lair"],
     ["TackResearchCenter.json", "Tack Research Center"],
+]
+
+[[tables]]
+title = "Map medals"
+path = "/MapMedals/Maps"
+name = ["/MapName"]
+cols = [
+    ["Bronze", "/HasBronze"],
+    ["Silver", "/HasSilver"],
+    ["Gold", "/HasGold"],
+    ["Impoppable", "/HasImpoppable"],
+    ["Reverse", "/HasReverse"],
+    ["Highest round", "/HighestRound"],
+]
+names = [
+    ["against_the_clock", "Against the Clock"],
+    ["battle_knot", "Battle Knot"],
+    ["bloon_of_clubs", "Bloon of Clubs"],
+    ["candyland", "Candyland"],
+    ["canyon", "Canyon"],
+    ["castle", "Castle"],
+    ["challenger_deep", "Challenger Deep"],
+    ["country_road", "Country Road"],
+    ["covert_pops", "Covert Pops"],
+    ["crypt_keeper", "Crypt Keeper"],
+    ["double_double_crossover", "Double Double Crossover"],
+    ["down_the_drain", "Down the Drain"],
+    ["drag_strip", "Drag Strip"],
+    ["dune_sea", "Dune Sea"],
+    ["fast_upgrades", "Fast Upgrades"],
+    ["full_house", "Full House"],
+    ["ice_flow", "Ice Flow"],
+    ["jungle", "Jungle"],
+    ["lava_fields", "Lava Fields"],
+    ["long_range", "Long Range"],
+    ["main_street", "Main Street"],
+    ["moab_madness", "MOAB Madness"],
+    ["monkey_lane", "Monkey Lane"],
+    ["no_escape", "No Escape"],
+    ["one_direction", "One Direction"],
+    ["patch", "Patch"],
+    ["protect_monkey_town", "Protect Monkey Town"],
+    ["pyramids", "Pyramids"],
+    ["radioactive", "Radioactive"],
+    ["rink_revenge", "Rink Revenge"],
+    ["runway", "Runway"],
+    ["scorched_earth", "Scorched Earth"],
+    ["short_lived", "Short Lived"],
+    ["special_agents_only", "Special Agents Only"],
+    ["tar_pit", "Tar Pit"],
+    ["the_eye", "The Eye"],
+    ["the_great_divide", "The Great Divide"],
+    ["there_can_be_only_one", "There Can Be Only One"],
+    ["treetops", "Treetops"],
+    ["tunnels", "Tunnels"],
+    ["u_turn", "U Turn"],
+    ["water_hazard", "Water Hazard"],
+    ["wattle_trees", "Wattle Trees"],
+    ["wizard_lord", "Wizard Lord"],
+    ["workshop", "Workshop"],
 ]

@@ -17,6 +17,35 @@
 - Euro Truck Simulator: the odometer and fuel are shown when you pull a trailer too.
 - German Truck Simulator: money, reputation points, the truck's odometer and fuel, garages and visited cities.
 - Ultima I, II, III, IV and VIII, Albion, Might and Magic I, II and IX, Eye of the Beholder, Wolfenstein 3D with Spear of Destiny, Master of Orion (1993), Darklands, Nox, Robin Hood: The Legend of Sherwood and The Elder Scrolls: Arena: new screens.
+- WEBFISHING: tick the lures, bait, clothes, looks and titles you own.
+- Neon White: medals, gifts and best times for every level and side quest, plus missions and level rushes.
+- My Time at Sandrock: knowledge points and friendships.
+- Voidtrain: items stored on the train and at the depot.
+- The Tenants: helpers, gifts, services and sabotage, and each tenant's needs.
+- Startup Company: salary, speed and mood of every employee.
+- Bloons TD 5: medals and highest round for each map.
+- Hot Wheels Unleashed: unlock tracks.
+- Bastion: building levels.
+- Volcanoids: everything stored in your drillship, by name.
+- Gothic: critical hit chance with each kind of weapon, lockpicking and pickpocketing risk, and magic circle. Gothic II: weapon skills and magic circle.
+- Gothic 3: protection against weapons and elements.
+- Subsistence: the power and mass of each base.
+- Saloon Simulator: new screen for money, bottles, spices, storage and furniture.
+- Snow Plowing Simulator: new screen for money, calories, body temperature and vehicles.
+- Iratus: Lord of the Dead: new screen for level, mana, diggers' souls, minions and body parts.
+- Lost Ruins: new screen for gold, health, mana and items.
+- Contraband Police: new screen for money, experience, items and vehicles.
+- Encased: new screen for combonds, crafting materials, ammunition and other stacks.
+- City of Gangsters: new screen for cash, goods and the crew's actions.
+- The Alters: new screen for the resources and items in storage.
+- The Dungeon of Naheulbeuk: The Amulet of Chaos: new screen for gold, every hero's experience, points, health and astral energy, and the backpack.
+- Pacific Drive: new screen for anchor energy, fuel, car parts and tools.
+- Dungeon Siege II: new screen for the skill and power ranks of everyone in the party.
+- Rise of the Tomb Raider: new screen for experience, skill points, Byzantine coins, materials and ammo.
+- Shadow of the Tomb Raider: new screen for experience, skill points, gold pieces, materials and ammo.
+- Tomb Raider (2013): new screen for experience, skill points, salvage and ammo.
+- Divinity II: Developer's Cut: new screen for gold, experience, unspent points and attributes.
+- Divine Divinity: new screens for experience and attributes, and for the gold you carry.
 - Dark Cloud: new screen for gilda, characters, items and weapons (PlayStation 2).
 - God of War II: new screen for red orbs, health, magic and upgrades (PlayStation 2).
 - God of War (2005): new screen for red orbs, health, magic, rage and upgrades (PlayStation 2).

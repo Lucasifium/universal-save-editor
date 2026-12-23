@@ -88,6 +88,9 @@ pub struct SatInfo {
 }
 
 pub fn sat_open(d: &[u8]) -> Option<(SatInfo, Vec<u8>)> {
+    if super::the_alters::looks(d) {
+        return None;
+    }
     // Only a tag in the first 64 KiB counts: no need to look further. (A Satisfactory header
     // grows with the players who joined the session; one public 1.2 save's is 4,097 bytes.)
     const HEAD_MAX: usize = 64 * 1024;

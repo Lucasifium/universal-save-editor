@@ -1,0 +1,16 @@
+name = "Lost Ruins"
+tab = "Player"
+accent = [90, 120, 190]
+kind = "Lost Ruins save"
+markers = ["/Player/Gold"]
+subtitle = '''0.sav from <install folder>\Saves. Gold, health, mana, and how many of each weapon, spell, potion and food item you carry. Close the game first.'''
+tiles = [["Gold", "/Player/Gold"], ["Health", "/Player/Health"], ["Mana", "/Player/Mana"]]
+
+[[sections]]
+title = "Player"
+rows = [["Gold", "/Player/Gold"], ["Health", "/Player/Health"], ["Mana", "/Player/Mana"]]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

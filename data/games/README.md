@@ -39,7 +39,7 @@ qty_keys = ["Count"]                # array: the count's key, then keys of copie
 # map: nothing more (an object of name: count)
 # ids: an array of text ids, one per thing owned, shown as ticks by name (no max):
 #   free = ["RB01"]                 #   the ids the screen may add or take out (never story items)
-#   keep = ["/Worn"]                #   pointers of arrays (what is worn) whose ids stay owned
+#   keep = ["/Worn"]                #   pointers of arrays or slots (what is worn) whose ids stay owned
 names = [                           # [id, name]; ids without a name show as "Item <id>"
     ["Base_Carbon", "Carbon"],
 ]
@@ -79,12 +79,15 @@ own name also appears elsewhere.
 when it doesn't, so a marker can tell two games with the same layout apart
 (`/=?saga_id=saga2/caravans`).
 
-A table's path may hold one `*` step, for rows kept one level further down: `/chests/*/items`
-lists the items of every chest, and `/journal/*/` the records kept inside every group of
+A table's path may hold a `*` step, for rows kept one level further down: `/chests/*/items`
+lists the items of every chest, `/wagons/*/chests/*/items` those of every chest in every wagon, and `/journal/*/` the records kept inside every group of
 `journal`. `*!player_` leaves out the entries whose key starts with
 `player_`, and `*?side=0` keeps only those whose `side` is 0 (`/heroes/*?side=0`).
 `/players/*?team=@teams?own=1#id` keeps the players whose `team` is the `id` of an entry of the
 top-level list `teams` whose `own` is 1.
+
+A dictionary saved as two lists side by side (`keys` and `values`): `/^keys=Gold/values` is the
+value whose key is `Gold`, and a table of `values` names its rows with `name = ["/^keys"]`.
 
 ### Rules
 
