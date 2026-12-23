@@ -359,9 +359,11 @@ fn list_card(g: &GameInfo, what: Option<&str>, console: Option<&str>, page: Opti
     };
     let group = match console {
         Some(c) => format!(r#" data-c data-g="{}""#, esc(c)),
-        None => genre_of(g.name).map(|x| format!(r#" data-g="{}""#, x.0)).unwrap_or_default(),
+        None => String::new(),
     };
-    format!(r#"<li data-k="{}"{group}>{inner}</li>"#, search_keys(g.name))
+    // The genre is what the search box filters on; a console card has its console as well.
+    let genre = genre_of(g.name).map(|x| format!(r#" data-t="{}""#, x.0)).unwrap_or_default();
+    format!(r#"<li data-k="{}"{group}{genre}>{inner}</li>"#, search_keys(g.name))
 }
 
 /// The choices beside the search box: every genre, then every console with games on the site.
@@ -921,7 +923,7 @@ fn guide_page_body(g: &guides::Guide, skip: &[String]) -> String {
     )
 }
 
-const POKEMON_ITEM: &str = r#"<li data-k="pkmn|ポケモン,宝可梦,покемон|pokemon|1" data-g="rpg"><a href="pokemon-save-editor/"><span>Pokémon (Gen 1-9)</span><small>Every mainline game, Red and Blue to Scarlet and Violet: trainer, money, badges, bag, party and PC boxes</small><span class="tag screen">Game screen</span></a></li>"#;
+const POKEMON_ITEM: &str = r#"<li data-k="pkmn|ポケモン,宝可梦,покемон|pokemon|1" data-t="rpg"><a href="pokemon-save-editor/"><span>Pokémon (Gen 1-9)</span><small>Every mainline game, Red and Blue to Scarlet and Violet: trainer, money, badges, bag, party and PC boxes</small><span class="tag screen">Game screen</span></a></li>"#;
 
 const POKEMON_DESC: &str = "Free, offline Pokémon save editor for every generation, Red and Blue to Scarlet and Violet: trainer, money, badges, bag, party and PC boxes, IVs, EVs and moves.";
 
@@ -1781,6 +1783,9 @@ fn build_site() {
         let consoles = crate::games::consoles_of(g.name);
         if !consoles.is_empty() {
             let what = description(g, &rows);
+            if let Some(gen) = genre_of(g.name) {
+                genre_items.entry(gen.0).or_default().push((g.name.to_lowercase(), list_card(g, what.as_deref(), None, None)));
+            }
             for c in consoles {
                 let item = list_card(g, what.as_deref(), Some(c), None);
                 let at = crate::games::CONSOLES.iter().position(|(n, _)| *n == c).unwrap_or(usize::MAX);
@@ -1802,7 +1807,11 @@ fn build_site() {
             let first = first_letter(g.name);
             let (count, cards) = letters.entry((first.is_some(), first.unwrap_or('#'))).or_default();
             *count += 1;
-            cards.push_str(&list_card(g, what.as_deref(), None, None));
+            let item = list_card(g, what.as_deref(), None, None);
+            if let Some(gen) = genre_of(g.name) {
+                genre_items.entry(gen.0).or_default().push((g.name.to_lowercase(), item.clone()));
+            }
+            cards.push_str(&item);
             continue;
         }
         // For search results: the description without its tab label, short enough for a snippet.
@@ -2021,7 +2030,7 @@ fn build_site() {
         let desc = format!("Free, offline save editor for {} {about}. Edit money, items, stats and more, with a backup before every save.", items.len());
         let body = format!(
             r#"<section class="hero game"><div><h1>{name} save editors</h1>
-<p class="lead">Universal Save Editor opens the saves of {n} {about}. Pick your game to see what it can change and where its saves are. It's free, works offline and backs up every save before changing it.</p>
+<p class="lead">Universal Save Editor opens the saves of {n} {about}. Games with a link have their own page showing what can be changed and where the saves are. It's free, works offline and backs up every save before changing it.</p>
 <a class="btn" href="{DOWNLOAD}">Download for free</a><a class="btn alt" href="../{WEB_APP}">Use it in your browser</a></div></section>
 <ul class="grid">{list}</ul>
 <h2>Other genres</h2>

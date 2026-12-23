@@ -32,12 +32,12 @@
     games = [];
     document.querySelectorAll('#list li').forEach(function (li) {
       var name = li.querySelector('span').textContent, k = (li.getAttribute('data-k') || '').split('|');
-      if (seen[name]) { seen[name].groups.push(li.getAttribute('data-g')); return; }
+      if (seen[name]) { seen[name].groups.push(li.getAttribute('data-g'), li.getAttribute('data-t')); return; }
       var title = digits(fold(name.split('(')[0])), others = split(k[1], ',').map(function (o) { return digits(fold(o)); });
       games.push(seen[name] = {
         li: li, title: title, joined: title.replace(/ /g, ''), shorts: split(k[0], ' '), others: others, series: split(k[2], ' '),
         words: split(digits(fold(name)), ' ').concat(others.join(' ').split(' ')).filter(Boolean),
-        known: k[3] === '1', console: !li.querySelector('a') && li.hasAttribute('data-c'), groups: [li.getAttribute('data-g')]
+        known: k[3] === '1', console: !li.querySelector('a') && li.hasAttribute('data-c'), groups: [li.getAttribute('data-g'), li.getAttribute('data-t')]
       });
     });
   }
