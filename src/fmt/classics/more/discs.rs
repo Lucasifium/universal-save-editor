@@ -208,9 +208,12 @@ pub fn change(d: &mut [u8], kind: &str, at: usize, id: Option<usize>, value: &st
         "color" | "jewel" => {
             // Of the two, the one set last stays.
             d[at] = code(if kind == "color" { "sa2.chaoColors" } else { "sa2.chaoTextures" });
+            let (color, jewel) = if kind == "color" { (at, at + 2) } else { (at - 2, at) };
             if d[at] != 0 {
-                d[if kind == "color" { at + 2 } else { at - 2 }] = 0;
+                d[color + jewel - at] = 0;
             }
+            // A Chao with a color is of a single tone, which the byte after the color says.
+            d[color + 1] = u8::from(d[color] != 0);
             Ok(())
         }
         "msc" => number().map(|n| put(d, at, &[(n / 6000) as u8, (n / 100 % 60) as u8, (n % 100) as u8])),
@@ -245,14 +248,8 @@ pub fn seal_of(key: &str) -> Option<Checksum> {
             let sum: u32 = d[at(0x2884)..].iter().map(|b| u32::from(*b)).sum();
             put(d, at(0x2880), &if pc { sum.to_le_bytes() } else { sum.to_be_bytes() });
         },
-        "sa2c" => |d, touched| {
+        "sa2c" => |d, _| {
             let base = if d.len() == 0x10000 { 0usize.wrapping_sub(PC) } else { 0 };
-            for i in 0..CHAO {
-                let color = base.wrapping_add(0x3BBC + i * 0x800);
-                if touched.contains(&color) {
-                    d[color + 1] = u8::from(d[color] != 0);
-                }
-            }
             let sum = garden_sum(d, base);
             for (at, b) in GARDEN_SUM.into_iter().zip(sum) {
                 d[base.wrapping_add(at)] = b;
