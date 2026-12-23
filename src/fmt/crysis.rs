@@ -17,7 +17,7 @@ const PICTURE_SIZE: usize = 20;
 const MOST: u32 = 128 << 20;
 const SUIT_ENERGY: f64 = 200.0;
 
-const AMMO: [(&str, &str); 25] = [
+const AMMO: [(&str, &str); 26] = [
     ("bullet", tx("SCAR ammo")),
     ("fybullet", tx("FY71 ammo")),
     ("incendiarybullet", tx("Incendiary ammo")),
@@ -41,6 +41,7 @@ const AMMO: [(&str, &str); 25] = [
     ("avexplosive", tx("Anti-vehicle mines")),
     ("c4explosive", tx("C4 charges")),
     ("tacgunprojectile", tx("TAC launcher rounds")),
+    ("tacgunprojectile_xp", tx("TAC launcher rounds")),
     ("fgl40fraggrenade", tx("FGL40 frag grenades")),
     ("fgl40empgrenade", tx("FGL40 EMP grenades")),
 ];
@@ -204,5 +205,11 @@ mod tests {
         let wanted = LEVEL.replacen("\"12\"", "\"280\"", 1).replace("\"80\"", "\"200\"").replace("57.39584", "200.00");
         assert_eq!(unpack(&doc.to_bytes().unwrap()).unwrap(), wanted.as_bytes());
         assert!(parse(&d[..d.len() - 9]).is_err());
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("save", &save(), 30);
     }
 }

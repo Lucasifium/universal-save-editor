@@ -76,4 +76,10 @@ mod tests {
         let want = SAVE.replace("h=\"7\"", "h=\"10\"").replace(" 0 1 67", " 0 8 67");
         assert_eq!(String::from_utf8(doc.to_bytes().unwrap()).unwrap(), want);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("SAVE", SAVE.as_bytes(), 30);
+    }
 }

@@ -1,0 +1,61 @@
+name = "Worms 4 Mayhem"
+tab = "Shop"
+accent = [220, 150, 40]
+kind = "Worms 4 Mayhem save"
+markers = ["/Shop/Coins"]
+subtitle = '''SaveGame.xom from the game's save folder. Coins and shop items. Close the game first.'''
+tiles = [
+    ["Coins", "/Shop/Coins"],
+    ["Items unlocked", "/Shop/Items unlocked"],
+]
+
+[[sections]]
+title = "Shop"
+rows = [
+    ["Coins", "/Shop/Coins"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Maps"
+path = "/Maps"
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Game styles"
+path = "/Game styles"
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Hats"
+path = "/Hats"
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Glasses"
+path = "/Glasses"
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Moustaches"
+path = "/Moustaches"
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Gloves"
+path = "/Gloves"
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Outfits"
+path = "/Outfits"
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Voices"
+path = "/Voices"
+cols = [["Unlocked", "/Unlocked"]]

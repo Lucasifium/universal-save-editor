@@ -123,6 +123,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
             let key = format!("{:03}", i + 1);
             b.pick(&[slot, "Inventory", &key, "Item"], s + 0x269 + i, Kind::U8, &items);
+            // An emptied place is off the list.
+            b.moves(&[slot, "Inventory", &key, "Item"]);
             b.ranged(&[slot, "Inventory", &key, "Quantity"], s + 0x369 + i, Kind::U8, 1, 99);
         }
     }

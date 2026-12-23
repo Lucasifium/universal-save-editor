@@ -472,4 +472,10 @@ pub(crate) mod tests {
         let (_, back) = unpack(&pack(&w, &q).unwrap()).unwrap();
         assert_eq!(back[0x400], q[0x400]);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("data", &data(), 30);
+    }
 }

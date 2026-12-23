@@ -239,6 +239,10 @@ pub enum Layer {
     Ff9,
     /// Persona 5 Royal (PC): encrypted, zlib-packed game data; `head` is the file up to the data, decrypted.
     P5r { head: Arc<Vec<u8>> },
+    /// Persona 5 Royal data from the PS4 version, laid out like a PC save; the data as it was.
+    P5rConsole(Arc<Vec<u8>>),
+    /// The log of a Minecraft Bedrock world's database, with the local player taken from it.
+    BedrockLog(fmt::bedrock_db::Log),
     /// Final Fantasy XII (PC): RC4 over zlib; `turn` picks the key.
     Ff12 { turn: u32 },
     /// Final Fantasy XIII (PC): the plain header, then 8-byte blocks encrypted one by one.
@@ -594,6 +598,8 @@ impl Layer {
             Layer::Rdr2 => "Red Dead Redemption 2 save encryption (checksums)".into(),
             Layer::Ff9 => "Final Fantasy IX save encryption".into(),
             Layer::P5r { .. } => "Persona 5 Royal save (encrypted, zlib)".into(),
+            Layer::BedrockLog(_) => "Minecraft Bedrock world database".into(),
+            Layer::P5rConsole(_) => "Persona 5 Royal PS4 data".into(),
             Layer::Ff12 { .. } => "Final Fantasy XII save encryption".into(),
             Layer::Ff13 { .. } => "Final Fantasy XIII save encryption".into(),
             Layer::Ffr { .. } => "Final Fantasy Resonance save encryption".into(),
@@ -676,7 +682,8 @@ impl Layer {
             Layer::Stoneshard { .. } => "Stoneshard save (zlib and MD5)".into(),
             Layer::Astroneer => "Astroneer save (zlib)".into(),
             Layer::SizePrefixedGvas => "Length-prefixed Unreal save".into(),
-            Layer::Satisfactory { info } if info.header.is_empty() => "Unreal save (zlib chunks)".into(),
+            // Satisfactory's own header names the map and the session, so it is never this short.
+            Layer::Satisfactory { info } if !info.r2 && info.header.len() < 16 => "Unreal save (zlib chunks)".into(),
             Layer::Satisfactory { info } => if info.r2 { "Remnant 2 save (zlib chunks)".into() } else { "Satisfactory save (zlib chunks)".into() },
             Layer::Civ7 { .. } => "Civilization VII save (zlib chunks)".into(),
             Layer::Tld { .. } => "The Long Dark save (nested LZF)".into(),
@@ -779,7 +786,7 @@ pub fn same_layers(a: &[Layer], b: &[Layer]) -> bool {
 /// and after a count is set to 0, everything but the entry that is now empty.
 pub fn verified(check: &Content, edited: &Content) -> bool {
     same_data(check, edited)
-        || matches!((check, edited), (Content::Tree(c), Content::Tree(e)) if e.compared_by_values() && e.agrees_with(c) || e.emptied_in(c))
+        || matches!((check, edited), (Content::Tree(c), Content::Tree(e)) if e.compared_by_values() && e.agrees_with(c) || e.emptied_in(c) || e.differs_in_offers(c))
 }
 
 /// Do two decoded contents carry the same data? Used to verify a save before writing it.
@@ -799,7 +806,7 @@ pub fn same_data(a: &Content, b: &Content) -> bool {
 
 /// Is it the same JSON when a whole number may be kept as a decimal one (`1e18` for
 /// 1000000000000000000), as the saves of web games do?
-fn same_json(a: &Value, b: &Value) -> bool {
+pub fn same_json(a: &Value, b: &Value) -> bool {
     match (a, b) {
         (Value::Object(x), Value::Object(y)) => x.len() == y.len() && x.iter().all(|(k, v)| y.get(k).is_some_and(|w| same_json(v, w))),
         (Value::Array(x), Value::Array(y)) => x.len() == y.len() && x.iter().zip(y).all(|(v, w)| same_json(v, w)),
@@ -1222,6 +1229,8 @@ fn generic_unzip(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
         None if names.iter().any(|n| n == fmt::pillars2::ENTRY) && names.iter().any(|n| n == "gameglobalobjects.lvl") => fmt::pillars2::ENTRY.to_string(),
         // Star Wars: Zero Company keeps the campaign in one entry among several Unreal ones.
         None if names.iter().any(|n| n == fmt::zero_company::ENTRY) && fmt::zero_company::BESIDE.iter().all(|b| names.iter().any(|n| n == b)) => fmt::zero_company::ENTRY.to_string(),
+        // The Fall: the party is in the area it stands in, and the other areas can be as big.
+        None if fmt::fall_gaia::BESIDE.iter().chain([&fmt::fall_gaia::ENTRY]).all(|b| names.iter().any(|n| n == b)) => fmt::fall_gaia::ENTRY.to_string(),
         None => {
             // The likeliest first (by name, then by size), so that only entries up to the first
             // one that can be edited are decoded.
@@ -1654,6 +1663,8 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Ds2(w) => fmt::ds2::pack(w, &data)?,
         Layer::Ds1(w) => fmt::ds1::pack(w, &data)?,
         Layer::P5r { head } => fmt::p5r::pack(head, &data),
+        Layer::BedrockLog(log) => fmt::bedrock_db::write_log(log, &data),
+        Layer::P5rConsole(was) => fmt::p5r_console::pack(was, &data).ok_or("the Persona 5 Royal data changed size")?,
         Layer::Ff12 { turn } => fmt::ff12::pack(*turn, &data)?,
         Layer::Ff13 { head } => fmt::ff13::pack(head, &data),
         Layer::Ffr { head } => fmt::ffr::pack(head, &data),
@@ -2006,6 +2017,10 @@ impl<'a> JsonOnce<'a> {
 }
 
 fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)> {
+    // The reader unpacks the file and packs it again on its own.
+    if fmt::dark_envoy::looks(data) {
+        return None;
+    }
     if let Some((s, p)) = fmt::cotl::unseal(data) {
         return Some((Layer::CotlSeal(s), p));
     }
@@ -2218,7 +2233,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
                 None
             } else if info.r2 {
                 Some(tx("Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.").into())
-            } else if info.header.is_empty() {
+            } else if fmt::satisfactory::header(&info.header).is_none_or(|h| h.map.is_empty()) {
                 Some(tx("Unreal save: unpacked for you and packed again on save.").into())
             } else {
                 Some(tx("Satisfactory save: unpacked for you and packed again on save. Use Value search to find a number you know, then change it.").into())
@@ -2473,6 +2488,12 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         }
         ctx.hint = Some(tx("This looks like a Shadow of War save, but no user id opens it. Keep the file's own name (<8 hex digits>_ShadowOfWar.sav) or enter its user id in Tools \u{203A} Decrypt with password (0 opens a GOG save).").into());
     }
+    if ctx.opts.ext.eq_ignore_ascii_case("log") {
+        if let Some((log, player)) = fmt::bedrock_db::open_log(data, ctx.opts.path.as_deref()) {
+            ctx.hint = Some(tx("The player of this Minecraft Bedrock world. Close the world in the game before you save. After you have played, open the newest .log file instead: the game starts a new one.").into());
+            return Some((Layer::BedrockLog(log), player));
+        }
+    }
     match fmt::acnh::open(data, ctx.opts.path.as_deref()) {
         Some(fmt::acnh::Found::Open { header, plain }) => {
             ctx.hint = Some(tx("Animal Crossing: New Horizons save: decrypted with the header file beside it and encrypted again on save. Keep the two files together.").into());
@@ -2683,7 +2704,8 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if let Some((w, p)) = fmt::rgg::decrypt(data) {
         return Some((Layer::Rgg(w), p));
     }
-    if fmt::rgmh::looks(data) {
+    // The level the player is in has a reader of its own; anything else is unpacked in place.
+    if fmt::rgmh::looks(data) && !fmt::bioshock_player::opens(data) {
         if let Some((blocks, p)) = fmt::rgmh::unpack(data) {
             return Some((Layer::Rgmh { original: Arc::new(data.to_vec()), blocks: Arc::new(blocks) }, p));
         }
@@ -2722,6 +2744,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         if let Some((head, p)) = fmt::p5r::unpack(data) {
             return Some((Layer::P5r { head: Arc::new(head) }, p));
         }
+    }
+    if let Some(p) = fmt::p5r_console::unpack(data) {
+        return Some((Layer::P5rConsole(Arc::new(data.to_vec())), p));
     }
     if fmt::ds2::looks(data) {
         if let Some((w, p)) = fmt::ds2::unpack(data) {
@@ -4932,6 +4957,17 @@ mod tests {
         let state = doc.to_bytes().unwrap();
         assert_eq!(&out[h.len..h.len + h.meta_len], &state[..h.meta_len]);
         assert_eq!(&out[h.len + h.meta_len..h.len + h.meta_len + 4], b"PK\x03\x04");
+    }
+
+    #[test]
+    fn the_fall_opens_the_area_the_party_is_in() {
+        let mut w = zip::ZipWriter::new(Cursor::new(Vec::new()));
+        for (name, len) in [("info", 9), ("preview.png", 9), ("act_mission", 50), ("old_mission", 90_000)] {
+            w.start_file(name, zip::write::SimpleFileOptions::default()).unwrap();
+            w.write_all(&vec![b'x'; len]).unwrap();
+        }
+        let zip = w.finish().unwrap().into_inner();
+        assert_eq!(generic_unzip(&zip, &mut Ctx { opts: &Options::default(), zip_entries: vec![], hint: None }).unwrap().1.len(), 50);
     }
 
     #[test]

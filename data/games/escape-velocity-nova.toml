@@ -1,0 +1,93 @@
+name = "Escape Velocity Nova"
+tab = "Pilot"
+accent = [60, 100, 160]
+kind = "EV Nova pilot"
+markers = ["/Pilot/Credits", "/Licenses/Heavy Weapons License"]
+subtitle = '''A .plt pilot file from the Pilots folder (Windows version). Credits, combat rating, upgrades, licenses and ammunition. Plug-ins can give outfits other names. Close the game first.'''
+tiles = [
+    ["Credits", "/Pilot/Credits"],
+    ["Combat rating", "/Pilot/Combat rating"],
+    ["Ship", "/Pilot/Ship"],
+]
+
+[[sections]]
+title = "Pilot"
+rows = [
+    ["Nickname", "/Pilot/Nickname"],
+    ["Ship", "/Pilot/Ship"],
+    ["Credits", "/Pilot/Credits"],
+    ["Combat rating", "/Pilot/Combat rating"],
+]
+
+[[lists]]
+title = "Ammunition"
+path = "/Ammunition"
+shape = "map"
+names = [
+    ["IR Missile", "IR Missile"],
+    ["Radar Missile", "Radar Missile"],
+    ["Gravimetric Missile", "Gravimetric Missile"],
+    ["Etheric Wake Missile", "Etheric Wake Missile"],
+    ["Raven Rocket", "Raven Rocket"],
+    ["Stellar Grenade", "Stellar Grenade"],
+    ["Wraithii", "Wraithii"],
+    ["Polaron Torpedo", "Polaron Torpedo"],
+    ["Chaingun Ammunition", "Chaingun Ammunition"],
+    ["EMP Torpedo", "EMP Torpedo"],
+    ["Polaron Multi-Torpedo", "Polaron Multi-Torpedo"],
+    ["Hellhound Missile", "Hellhound Missile"],
+    ["Dart", "Dart"],
+]
+
+[[lists]]
+title = "Upgrades"
+path = "/Upgrades"
+shape = "map"
+names = [
+    ["Fusion Reactor", "Fusion Reactor"],
+    ["Thorium Reactor", "Thorium Reactor"],
+    ["Fission Reactor", "Fission Reactor"],
+    ["Carbon Fiber", "Carbon Fiber"],
+    ["Matrix Steel", "Matrix Steel"],
+    ["Titanium Lattice", "Titanium Lattice"],
+    ["Spun Diamond", "Spun Diamond"],
+    ["Gravimetric Sensors", "Gravimetric Sensors"],
+    ["IFF Decoder", "IFF Decoder"],
+    ["Auto-recharger", "Auto-recharger"],
+    ["Escape Pod", "Escape Pod"],
+    ["Shield Recharger", "Shield Recharger"],
+    ["Organic Shield", "Organic Shield"],
+    ["Shield Buffer", "Shield Buffer"],
+    ["Shield Organelles", "Shield Organelles"],
+    ["Afterburner", "Afterburner"],
+    ["Port & Polish", "Port & Polish"],
+    ["Sutherland Alluvial Dampener", "Sutherland Alluvial Dampener"],
+    ["Fed Cloaking Device", "Fed Cloaking Device"],
+    ["Marine Platoon", "Marine Platoon"],
+    ["Solar Panels", "Solar Panels"],
+    ["Matter/Antimatter Reactor", "Matter/Antimatter Reactor"],
+    ["Civilian IR Jammer", "Civilian IR Jammer"],
+    ["Civilian Radar Jammer", "Civilian Radar Jammer"],
+    ["Military IR Jammer", "Military IR Jammer"],
+    ["Military Radar Jammer", "Military Radar Jammer"],
+    ["Auroran IR Jammer", "Auroran IR Jammer"],
+    ["Auroran Radar Jammer", "Auroran Radar Jammer"],
+    ["Battery Pack", "Battery Pack"],
+    ["Ion Dissipator", "Ion Dissipator"],
+    ["Asteroid Scoop", "Asteroid Scoop"],
+    ["Repair Droids", "Repair Droids"],
+]
+
+[[lists]]
+title = "Licenses"
+path = "/Licenses"
+shape = "map"
+names = [
+    ["Heavy Weapons License", "Heavy Weapons License"],
+    ["Missile Weapons License", "Missile Weapons License"],
+    ["Fighter Bay License", "Fighter Bay License"],
+    ["Protective Technologies License", "Protective Technologies License"],
+    ["Capital Ships License", "Capital Ships License"],
+    ["Capital Warships License", "Capital Warships License"],
+    ["Exotic Ships & Weapons License", "Exotic Ships & Weapons License"],
+]

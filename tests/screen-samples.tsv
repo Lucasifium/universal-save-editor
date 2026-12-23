@@ -1,8 +1,20 @@
 # screen	status	note
 # status: `sample` = a public save of the game was opened on this screen and checked; `none` = no public save found yet.
 .hack	sample	public fixture from the game-tools-collection repository
+3D Dot Game Heroes	sample	public fixtures from the game-tools-collection repository
+ActRaiser	sample	public fixtures from the game-tools-collection repository
+Castlevania (Nintendo 64)	sample	public fixtures from the game-tools-collection repository
 Diddy Kong Racing	sample	public fixtures from the game-tools-collection repository
+Final Fantasy (NES)	sample	public fixtures from the game-tools-collection repository
+Golden Axe Warrior	sample	public fixtures from the game-tools-collection repository
+Muramasa: The Demon Blade	sample	public fixtures from the game-tools-collection repository
+Mystery Dungeon: Explorers of Sky	sample	GameFAQs saves kept by the Internet Archive (item game-faqs-saves-2024-09-05)
+Mystery Dungeon: Explorers of Time and Darkness	sample	GameFAQs saves kept by the Internet Archive (item game-faqs-saves-2024-09-05)
+Mystery Dungeon: Rescue Team	sample	GameFAQs saves kept by the Internet Archive (item game-faqs-saves-2024-09-05)
+Phantasy Star	sample	public fixtures from the game-tools-collection repository
+Pokémon Snap	sample	public fixtures from the game-tools-collection repository
 Pokémon Trading Card Game	sample	public fixtures from the game-tools-collection repository
+Quest 64	sample	public fixtures from the game-tools-collection repository
 SevenDays	sample	public player files of game versions 1.0 to 2.x from server backup repositories (file versions 55 and 57)
 9 Kings	sample	public starter save from its author's site
 ASTLIBRA Revision	none	no public save of the current game version found (public saves of an older version open on the older-version screen)
@@ -22,7 +34,7 @@ Assassin's Creed Origins	sample	public saves from a save-sharing site
 Assassin's Creed Revelations	sample	public saves from a save-sharing site
 Assassin's Creed Rogue	sample	public saves from a save-sharing site
 Assassin's Creed Syndicate	sample	public saves from a save-sharing site
-Assassin's Creed Unity	none	no public save found
+Assassin's Creed Unity	none	public saves exist, but they are encrypted
 Atelier Firis: The Alchemist and the Mysterious Journey	sample	public saves from a save-sharing site
 Atelier Sophie: The Alchemist of the Mysterious Book	sample	public saves from a save-sharing site
 Atomic Heart	sample	public early-2023 saves (zlib blocks) from a save-sharing site; saves from newer builds (Oodle blocks) not checked
@@ -53,6 +65,7 @@ Bug Fables: The Everlasting Sapling	sample	public fixture from the Bug-Fables-Sa
 Brotato	sample	public save folder from an open-source repository (2024 builds)
 Cairn	none	no public save found
 Car Mechanic Simulator 2018	sample	public saves from a save-sharing site
+Car Mechanic Simulator 2018 upgrades	sample	public save from a save-sharing site
 Car Mechanic Simulator 2021	sample	public saves from a save-sharing site
 Castle Flipper	sample	public saves from a save-sharing site
 Castlevania Advance Collection	sample	public fixtures from the game-tools-collection repository (new-game saves in every region)
@@ -65,8 +78,8 @@ Castlevania: Order of Ecclesia	sample	public fixtures from the game-tools-collec
 Castlevania: Portrait of Ruin	sample	public fixtures from the game-tools-collection repository (new-game saves in every region)
 Castlevania: Symphony of the Night	sample	public fixture from the game-tools-collection repository
 Cat Goes Fishing	sample	public saves from a save-sharing site
-Cave Story	none	no public save found
-Cave Story+	none	no public save found
+Cave Story	sample	public saves from an open-source engine port's repository
+Cave Story+	sample	public save from a save-sharing site
 Celeste	sample	public saves from a dotfile backup repository and a save-sharing site
 Chef: A Restaurant Tycoon Game	sample	public saves from a save-sharing site
 Chrono Cross	sample	public fixture from the game-tools-collection repository
@@ -106,10 +119,10 @@ DeadRising	sample	public saves from a save-sharing site
 DeadRising2	sample	public saves of Dead Rising 2 and Off the Record from a save-sharing site
 Death Must Die	sample	public fixture from the DeathMustDieSaveEditor repository
 DeathStranding1	none	public saves exist, but their data is Oodle-compressed and could not be opened without the library
-DeathStranding2	none	no public save found
+DeathStranding2	sample	public saves from a save collection repository
 Deathloop	none	public saves exist, but their data is Oodle-compressed and could not be opened without the library
 Deep Rock Galactic	sample	public fixture from the pygvas repository
-Deep Rock Galactic: Survivor	none	no public save found
+Deep Rock Galactic: Survivor	sample	public save of a level 570 player from a save-sharing site
 Deltarune	sample	public saves from a save-sharing site
 Deltatraveler	sample	public fixture from the DeltatravelerSaveEditor repository
 Destroy All Humans! (2020)	sample	public saves from a save-sharing site
@@ -160,7 +173,7 @@ Farming Simulator 15	sample	public saves from a save-sharing site
 Farming Simulator 17	sample	public save from a save-sharing site (two career saves)
 Farming Simulator 19, 22 and 25	sample	public saves from a save-sharing site
 Farming Simulator 19, 22 and 25: savegame	sample	public saves from a save-sharing site
-Ff16	none	no public save found
+Ff16	none	public saves exist, but opening one needs the dictionary from the player's own game
 Ff7	sample	public fixture from the Game-Saves repository
 Ff7Remake	sample	public fixture from the Game-Saves repository
 Ff9	sample	public fixture from the ff9SaveLib repository
@@ -254,7 +267,7 @@ Kotor	sample	public saves from savegame.pro (pc-star-wars-knights-of-the-old-rep
 LEGO Star Wars: The Skywalker Saga	sample	public save from savegame.pro (pc-lego-star-wars-the-skywalker-saga-savegame)
 LastEpoch	sample	public save from the dotfiles repository (item data version 2) and public character templates from two character-generator repositories (version 5)
 Legends of Kingdom Rush	sample	public save from savegameworld.com (pc-legends-of-kingdom-rush-savegame-100)
-LegoBatman	none	no public save found
+LegoBatman	sample	public 100% save from a save-sharing site
 LethalCompany	sample	public fixture from the GreatAsset repository
 Lies of P	sample	public saves from savegameworld.com (pc-lies-of-p-savegame)
 Like a Dragon: Ishin!	sample	public fixture from the Game-Saves repository
@@ -265,7 +278,7 @@ Magicraft	none	no public save found
 Maneater	sample	public save from savegameworld.com (pc-maneater-savegame)
 Mario & Luigi: Dream Team	sample	public save from a save-editor repository (MIT)
 Mario Kart 64	sample	public fixture from the game-tools-collection repository
-Mario Kart 7	none	no public save found
+Mario Kart 7	sample	public system6.dat and system7.dat saves from the Internet Archive
 Mario Kart 8 Deluxe	sample	public save from a Switch save repository
 Mario Party	sample	public fixtures from the game-tools-collection repository
 Mario Party 2	sample	public fixtures from the game-tools-collection repository
@@ -294,7 +307,7 @@ Moonlighter	sample	public save from savegameworld.com (pc-moonlighter-savegame-1
 Mortal Shell	sample	public saves from savegameworld.com (pc-mortal-shell-savegame)
 Mortal Shell II	sample	public save from savegame world (pc-mortal-shell-2-savegame)
 Mutant Year Zero: Road to Eden	sample	public saves from savegame.pro (pc-mutant-year-zero-road-to-eden-savegame)
-My Hero One's Justice	none	no public save found
+My Hero One's Justice	sample	public save from a save-sharing site
 My Hero One's Justice 2	sample	public save from savegameworld.com (pc-my-hero-ones-justice-2-savegame)
 My Summer Car	sample	public saves from savegameworld.com (pc-my-summer-car-savegame variants)
 Mystic Quest (SNES)	sample	public fixture from the game-tools-collection repository
@@ -313,7 +326,7 @@ OMORI	sample	public fixture from the GAMES repository
 ONINAKI	sample	public saves from savegame.pro (pc-oninaki-savegame)
 Octopath	sample	public fixture from the Game-Saves repository
 Older LEGO games	sample	public practice/speedrun save pack
-Onimusha	none	no public save found
+Onimusha	sample	public finished New Game+ save from a save-sharing site (its page names the account it belongs to)
 OpenXcom (X-COM: UFO Defense)	sample	public fixture from the openxcom-save-editor repository
 Oracle of Ages (Game Boy Color)	sample	public fixture from the game-tools-collection repository
 Oracle of Seasons (Game Boy Color)	sample	public fixture from the game-tools-collection repository
@@ -341,22 +354,22 @@ Phoenix Wright: Ace Attorney Trilogy	sample	public fixture from the Game-Saves r
 Pillars of Eternity	sample	public fixture saves from a GPL-3.0 editor repository (zipped .savegame and a Microsoft Store folder)
 Pillars of Eternity II: Deadfire	sample	public PC saves of one playthrough from savegameworld.com
 Pizza Tower	sample	public saveData1.ini from an open-source stats repository
-PlanetCrafter	none	no public save found
+PlanetCrafter	sample	public saves from player repositories
 Planetbase	sample	public save from savegameworld.com (pc-planetbase-savegame)
 Plants vs. Zombies	sample	public practice/speedrun save pack
 Pokemon	sample	public fixture from the game-tools-collection repository
 Police Simulator: Patrol Officers	sample	public save from savegame.pro (pc-police-simulator-patrol-officers-savegame)
 Potion Craft: Alchemist Simulator	sample	public saves from savegame.pro (pc-potion-craft-alchemist-simulator-savegame)
-Pragmata	none	no public save found
+Pragmata	sample	public saves from a player repository that gives the account id they are keyed to
 Prison Architect	sample	public saves from savegameworld.com (pc-prison-architect-savegame variants)
 Project Warlock	sample	public save from savegameworld.com (pc-project-warlock-savegame-100)
 Raft	sample	public saves from savegameworld.com (pc-raft-savegame variants)
 Rain World	sample	public saves from the QuitoTactico GAMES repository (both XML layouts)
 Rayman	sample	public fixture from the game-tools-collection repository
 Resident Evil Zero	sample	public fixtures from the game-tools-collection repository
-ReSlot	none	no public save found
+ReSlot	sample	public Resident Evil Requiem saves from a player repository
 Ready or Not	sample	public save from savegameworld.com (pc-ready-or-not-savegame)
-Red Dead Redemption	none	no public save found
+Red Dead Redemption	sample	public 100% PC saves from save-sharing sites
 Red Dead Redemption 2	sample	public save from savegameworld.com (pc-red-dead-redemption-2-savegame-100)
 RenPy	sample	public saves from a public backup repository (Ren'Py visual novels)
 Repo	sample	public fixture from the R.E.P.O-Save-Editor repository
@@ -400,29 +413,36 @@ Secret of Mana (2018)	sample	public saves from the Game-Saves repository
 Secret of Mana (SNES)	sample	public fixture from the game-tools-collection repository
 Sekiro	sample	public fixture from the savefiles repository
 Shadow Warrior 2	sample	public practice/speedrun save pack
-Shape of Dreams	none	no public save found
-Shape of Dreams (statistics)	none	no public save found
+Shape of Dreams	sample	public save with every traveler unlocked from a save-sharing site
+Shape of Dreams (statistics)	sample	public save with every traveler unlocked from a save-sharing site
 Shin Megami Tensei: Lucifer's Call	sample	public fixture from the game-tools-collection repository
 Shining Force	sample	public fixtures from the game-tools-collection repository
+Shining Force III	sample	public fixtures from the game-tools-collection repository
+Shining the Holy Ark	sample	public fixtures from the game-tools-collection repository
 Silent Hill	sample	public fixture from the game-tools-collection repository
 Silksong	sample	public fixture from the savefiles repository
-Sims1	none	no public save found
-Sims2	none	no public save found
+Sims1	sample	public neighbourhood save from the Internet Archive
+Sims2	sample	public neighbourhood packages of the base game and its expansions
 Sims3	sample	public practice/speedrun save pack
 Sims4	sample	public world and blank save files from a modding site (game versions 1.112 to 1.124)
 Single Player Tarkov (SPT)	sample	public example profiles from the tarkov-stash repository (several SPT versions, one empty profile)
 Skies of Arcadia Legends	sample	public fixtures from the game-tools-collection repository
 Slay the Spire 2	sample	public progress.save from open-source repositories (discovered lists checked on two)
+Slay the Spire 2 run	sample	public current_run.save files from open-source repositories
 SlayTheSpire	sample	public fixture from the spireslayer repository
 Sleeping Dogs	sample	public fixture from the Game-Saves repository
-Slime Rancher	sample	public practice/speedrun save pack
+Slime Rancher	sample	public practice/speedrun save pack; public 1.3 save from a save-sharing site
 Slime Rancher 2	sample	public early access save from a save-parser repository; the 1.1 to 1.3 layouts are covered by made-up saves
 SnowRunner	sample	public CompleteSave.cfg files from three open-source repositories
+Solatorobo: Red the Hunter	sample	public fixtures from the game-tools-collection repository
+Soleil	sample	public fixtures from the game-tools-collection repository
+Sonic 3 & Knuckles	sample	public fixtures from the game-tools-collection repository
 Sonic Advance	sample	public fixtures from the game-tools-collection repository
 Sonic Advance 2	sample	public fixtures from the game-tools-collection repository
 Sonic Advance 3	sample	public fixtures from the game-tools-collection repository
 Sonic Adventure 2	sample	public save files from a save-sharing site
 Sonic Mania	sample	public fixture from the sonic-mania-save-editor repository
+Sonic Rush	sample	public fixtures from the game-tools-collection repository
 Sons of the Forest: companions	sample	public save folders from two GitHub repositories
 Sons of the Forest: game clock	sample	public fixture from the ZTest repository
 Sons of the Forest: inventory	sample	public fixture from the ZTest repository
@@ -441,20 +461,23 @@ Stranded Deep	sample	public save from a save-sharing site
 Stranger of Paradise: Final Fantasy Origin	sample	public saves from the Game-Saves repository
 Streets of Rogue	sample	public fixture from the Rogue_Save_Editor_UnlockTool repository
 Subnautica	sample	public 100% save from a save-sharing site (gameinfo.json, scene-objects.bin)
-Subnautica 2	none	no public save found
+Subnautica 2	none	public saves exist, but their data is Oodle-compressed and could not be opened without the library
 SugarCube	sample	public test fixtures of the SavePrism project
 SULFUR	sample	public save from a save-sharing site
 Super Kirby Clash	sample	public sample save from the savegame-editors repository (MIT)
 Super Mario 64	sample	public fixture from the game-tools-collection repository
 Super Mario Bros. Wonder	sample	public save from a Switch save repository
+Super Mario Kart	sample	public fixtures from the game-tools-collection repository
 Super Mario Odyssey	sample	public saves from a Switch save repository and a save editor's repository
 Super Mario Sunshine	sample	public fixture from the game-tools-collection repository
 Super Metroid	sample	public fixture from the game-tools-collection repository
+Super Punch-Out!!	sample	public fixtures from the game-tools-collection repository
 Super Smash Bros. (N64)	sample	public fixture from the game-tools-collection repository
 Super Smash Bros. Brawl	sample	public fixtures from the game-tools-collection repository
 Super Smash Bros. Ultimate	sample	public sample system save from the savegame-editors repository (MIT)
-Supermarket Simulator	none	no public save found
+Supermarket Simulator	sample	public saves from player repositories
 Supraland	sample	public fixture from the supraland_saves repository
+Tales of Phantasia	sample	public fixtures from the game-tools-collection repository
 Tales of Symphonia	sample	public fixture from the Game-Saves repository
 Tales of Vesperia: Definitive Edition	sample	public 100% save from a save-sharing site
 Tavern Master	sample	public saves from a save-sharing site (slots 1 to 100%)
@@ -465,15 +488,15 @@ Tekken 2	sample	public fixture from the game-tools-collection repository
 Tekken 3	sample	public fixture from the game-tools-collection repository
 Terra Invicta	sample	public practice/speedrun save pack
 Terraria	sample	public player file (file version 319, Terraria 1.4.5) from an open-source repository; older 1.3 player files are not read
-TerrariaWorld	none	no public save found
+TerrariaWorld	sample	public world from a player repository
 The Ascent	sample	public save from a save-sharing site
 The Banner Saga 3	sample	public fixture from the Game-Saves repository
 Isaac	sample	public saves of all four versions from a save-sharing site
 The Bouncer	sample	public fixture from the game-tools-collection repository
-The Elder Scrolls II: Daggerfall (Daggerfall Unity)	none	no public save found
+The Elder Scrolls II: Daggerfall (Daggerfall Unity)	sample	public saves from a player repository
 The Elder Scrolls III: Morrowind	sample	public fixture from the Game-Saves repository
 The Elder Scrolls IV: Oblivion	sample	public saves from a save-sharing site
-The Elder Scrolls IV: Oblivion Remastered	none	no public save found; synthetic saves only
+The Elder Scrolls IV: Oblivion Remastered	none	public saves exist, but their data is Oodle-compressed and could not be opened without the library; synthetic saves only
 The Evil Within	sample	public save from a save-sharing site
 The Forest	sample	public save from a save-sharing site
 The Last Remnant	sample	public save from the Game-Saves repository (original PC release)
@@ -493,8 +516,9 @@ The Legend of Zelda: Twilight Princess	sample	public fixture from the game-tools
 Super Smash Bros. Melee	sample	public fixture from the game-tools-collection repository (a blank save)
 Super Mario Galaxy	sample	public fixture from the game-tools-collection repository (slot 4 is a fresh test slot)
 Super Mario Galaxy 2	sample	public fixture from the game-tools-collection repository (one slot in use, fresh)
-The Long Drive	none	no public save found
+The Long Drive	sample	public saves from a save-sharing site
 The Messenger	sample	public save from a save-sharing site (Windows file with CRLF line ending)
+Theatrhythm Final Fantasy: Curtain Call	sample	public fixtures from the game-tools-collection repository
 Thief Simulator	sample	public 100% save from a save-sharing site
 Thymesia	sample	public 100% save from a save-sharing site
 Timberborn	sample	public settlement files (world.json of two 2021-era settlements, re-zipped) from an open-source repository; no current-version save found
@@ -509,7 +533,7 @@ Torment	sample	public save from a save-sharing site (Planescape: Torment Enhance
 Torment: Tides of Numenera	sample	public saves from a save-sharing site
 TotalWar	sample	public practice/speedrun save pack
 Touhou Luna Nights	sample	public fixture from the js-civ5save repository
-Trails in the Sky 1st Chapter	sample	public clear save linked in the Steam discussions
+Trails in the Sky 1st Chapter	sample	public save shared in the game's community forum
 Travellers Rest	sample	public saves from a save-sharing site
 TruckSim	sample	public Euro Truck Simulator 2 and American Truck Simulator profiles (text saves) from an open-source repository
 Tyranny	sample	public save from a save-sharing site
@@ -522,9 +546,9 @@ VampireSurvivors	sample	public sample save from the vampire-survivors-progress r
 Vampyr	sample	public saves from a save-sharing site
 Vikings: Wolves of Midgard	sample	public 100% save from a save-sharing site
 Voidtrain	sample	public save from a save-sharing site
-Wandering Sword	none	no public save found
+Wandering Sword	sample	public saves from a player repository
 Warhammer 40,000: Mechanicus	sample	public 100% save from a save-sharing site
-Warhammer 40,000: Rogue Trader	none	no public save found
+Warhammer 40,000: Rogue Trader	sample	public saves from a player repository (2023 builds)
 Wario Land 3	sample	public fixtures from the game-tools-collection repository
 Wario Land 4	sample	public fixtures from the game-tools-collection repository
 Wario Land II	sample	public fixtures from the game-tools-collection repository
@@ -563,11 +587,13 @@ Yakuza 4 Remastered	sample	public fixture from the Game-Saves repository
 Yakuza 5 Remastered	sample	public fixture from the Game-Saves repository
 Yakuza0	sample	public fixture from the Game-Saves repository
 YakuzaDe	sample	public fixture from the Game-Saves repository
+Yoshi's Story	sample	public fixtures from the game-tools-collection repository
 Youtubers Life	sample	public save from a save-sharing site
 Ys: The Oath in Felghana	sample	public 100% save from a save-sharing site
 theHunter: Call of the Wild	sample	public save from a save-sharing site
 Dragon's Dogma: Dark Arisen	sample	public save pack from a save-sharing site (two PC saves)
 FTL: Faster Than Light	sample	public fixture from the ftl-editor repository
+FTL: Faster Than Light profile	sample	public fixture from the ftl-editor repository
 Darkwood	sample	public save pack from a save-sharing site (one PC profile)
 Big Ambitions	sample	public Early Access 0.7 save from a save-sharing repository
 Barotrauma	sample	public saves from a save-editor repository (two campaigns)
@@ -599,7 +625,8 @@ Ghostrunner	sample	public save from a save-sharing site
 Devil May Cry 5	sample	public save from savegame.pro (pc-devil-may-cry-5-savegame)
 Dragon's Dogma 2	none	no public save found (built from the game's field names)
 Monster Hunter Rise	sample	public save from savegame.pro (pc-monster-hunter-rise-savegame, an unencrypted save from before the 2023 update)
-Monster Hunter Wilds	sample	the public empty-hunter template save in the ree-save-editor repository (assets/mhwilds)
+Monster Hunter Stories 3: Twisted Reflection	sample	public saves from a player repository that gives the account id they are keyed to
+Monster Hunter Wilds	sample	the public empty-hunter template save in the ree-save-editor repository (assets/mhwilds), and a played save of the open beta from a player repository
 Resident Evil 4 (2023)	sample	LimebrellaSharp's public test save (QualityControl.xUnit/Resources)
 Xenonauts	sample	public saves from a save-sharing repository (Geoscape and ground-mission saves)
 Mount & Blade: Warband	sample	public saves from a save-sharing site (two Native campaigns)
@@ -682,6 +709,7 @@ Tails of Iron	sample	public PC saves from savegame.pro and savegameworld.com
 Yooka-Laylee	sample	public PC saves from savegame.pro and savegameworld.com
 Yooka-Laylee and the Impossible Lair	sample	public PC save from savegame.pro
 Timespinner	sample	public PC save from savegame.pro
+Starfield	sample	public saves of game versions 1.7, 1.14 and 1.16 from a save-sharing site and a public save repository
 Startup Company	sample	public PC save from savegame.pro
 Hellpoint	sample	public PC save from savegame.pro
 The Tenants	sample	public PC save from savegame.pro
@@ -735,6 +763,7 @@ Scrapnaut	sample	public PC save from savegame.pro
 Shadow Warrior 3	sample	public PC save from savegame.pro
 Startup Panic	sample	public PC save from savegame.pro
 Animal Crossing: New Horizons	sample	public early saves (1.0.0 and 1.1) from two public save repositories
+Animal Crossing: New Leaf	sample	public garden.dat towns from the Internet Archive (game versions before the Welcome amiibo update)
 Dragon Quest Builders 2	sample	public PC saves of both layouts from a save-sharing site
 Dragon Quest XI S	sample	public PC saves from two save-sharing sites
 Evil West	sample	public PC save from savegame.pro
@@ -953,6 +982,30 @@ The Legend of Heroes: Trails of Cold Steel II	sample	public saves from Trails Se
 The Legend of Heroes: Trails in the Sky	sample	public save from Trails Series Cafe
 The Legend of Heroes: Trails in the Sky SC	sample	public saves from Trails Series Cafe
 Triangle Strategy	sample	public saves from the TriangleStrategySaves repository
+Pokémon Colosseum	sample	public GameFAQs saves from the Internet Archive (US, European and Japanese)
+Pokémon XD: Gale of Darkness	sample	public GameFAQs saves from the Internet Archive (US, European and Japanese)
+Anno 1404	sample	public PC save from savegame.pro
+Anno 2070	sample	public PC save from savegame.pro
+Avatar Legends: The Fighting Game	sample	public PC save from savegame.pro
+Atlantis Underwater Tycoon	sample	public PC save from savegame.pro
+Berkley Bass Tournament Tycoon	sample	public PC save from savegame.pro
+Five Nights at Freddy's	sample	public PC save from savegame.pro
+Five Nights at Freddy's 2	sample	public PC save from savegame.pro
+Five Nights at Freddy's 3	sample	public PC save from savegame.pro
+Five Nights at Freddy's 4	sample	public PC save from savegame.pro
+Five Nights at Freddy's: Sister Location	sample	public PC save from savegame.pro
+Ultimate Custom Night	sample	public PC save from savegame.pro
+Filthy Lucre	sample	public PC save from savegame.pro
+Garbage Truck Simulator 2011	sample	public PC save from savegame.pro
+Star Wars Episode I: Racer	sample	public PC save from savegame.pro
+Hot Wheels Bash Arena	sample	public PC save from savegame.pro
+Spaceland	sample	public PC save from savegame.pro
+MotorM4X	sample	public PC save from savegame.pro
+John Deere: American Farmer	sample	public PC save from savegame.pro
+John Deere: Drive Green	sample	public PC save from savegame.pro
+Ski-E-O! Ski Resort Tycoon	sample	public PC save from savegame.pro
+Super Stunt Spectacular	sample	public PC save from savegame.pro
+Adrenalin: Extreme Show	sample	public PC save from savegame.pro
 AMID EVIL	sample	public PC saves from savegame.pro and savegameworld.com
 Sacred 2: Fallen Angel	sample	public PC saves from savegame.pro and savegameworld.com
 Space Siege	sample	public PC saves from savegame.pro and savegameworld.com
@@ -1002,6 +1055,39 @@ Disciples: Liberation	sample	public save from a save-sharing site
 UFO: Extraterrestrials	sample	public save from a save-sharing site
 Bus Simulator 16	sample	public save from a save-sharing site
 SteamWorld Heist	sample	public save from a save-sharing site
+Master of Magic	sample	public saves of the ReMoM project
+SimCity 2000	sample	public cities of open-source SimCity 2000 projects
+Sid Meier's Colonization	sample	public saves of the OpenCol project
+Star Wars: TIE Fighter	sample	public pilots of the TIE Fighter Pilot Editor project
+Imperialism II	sample	public saves of the imp project
+Escape Velocity Nova	sample	public pilot of the Drydock project
+Might and Magic: World of Xeen	sample	public PC saves from savegame.pro
+Breath of Fire IV	sample	public PC save from savegame.pro
+Dungeon Lords	sample	public PC save from savegame.pro
+Shining Resonance Refrain	sample	public PC save from savegame.pro
+SpellForce: The Order of Dawn	sample	public PC save from savegame.pro
+Way of the Samurai 4	sample	public PC save from savegame.pro
+The Fall: Last Days of Gaia	sample	public PC save from savegame.pro
+MechCommander 2	sample	public PC save from savegame.pro
+The Last Hero of Nostalgaia	sample	public PC save from savegame.pro
+Return to Krondor	sample	public PC save from savegame.pro
+Immortal: Unchained	sample	public PC save from savegame.pro
+The Disappearing of Gensokyo	sample	public PC save from savegame.pro
+Gothic 3	sample	public PC save from savegame.pro
+Dungeon Rats	sample	public PC save from savegame.pro
+Agarest: Generations of War	sample	public PC save from savegame.pro
+Omega Quintet	sample	public PC save from savegame.pro
+ZanZarah: The Hidden Portal	sample	public PC save from savegame.pro
+Warhammer 40,000: Dawn of War II	sample	public PC save from savegame.pro
+Warhammer 40,000: Dawn of War II - Chaos Rising	sample	public PC save from savegame.pro
+Rise of the Argonauts	sample	public PC save from savegame.pro
+Jagged Alliance: Back in Action	sample	public PC save from savegame.pro
+Jagged Alliance: Crossfire	sample	public PC save from savegame.pro
+Enclave	sample	public PC save from savegame.pro
+Knights of the Temple: Infernal Crusade	sample	public PC save from savegame.pro
+Disciples III: Renaissance	sample	public PC save from savegame.pro
+The Elder Scrolls Adventures: Redguard	sample	public PC save from savegame.pro
+Jagged Alliance	sample	public PC save from savegame.pro
 Two Point Hospital	sample	public save from a save-sharing site
 Two Point Hospital (career)	sample	public save from a save-sharing site
 Two Point Campus	sample	public save from a save-sharing site
@@ -1013,6 +1099,53 @@ The Plucky Squire	sample	public save from a save-sharing site
 Lollipop Chainsaw RePOP	sample	public save from a save-sharing site
 Pumpkin Jack	sample	public save from a save-sharing site
 Fobia - St. Dinfna Hotel	sample	public save from a save-sharing site
+Dark Envoy	sample	public PC saves from savegame.pro and savegameworld.com
+Bombshell	sample	public PC saves from savegame.pro and savegameworld.com
+Star Wars Jedi Knight: Dark Forces II	sample	public PC saves from savegame.pro and savegameworld.com
+Star Wars Jedi Knight: Mysteries of the Sith	sample	public PC saves from savegame.pro and savegameworld.com
+Carmageddon	sample	public PC saves from savegame.pro and savegameworld.com
+X-Blades	sample	public PC saves from savegame.pro and savegameworld.com
+Painkiller: Overdose	sample	public PC saves from savegame.pro and savegameworld.com
+Sonic Adventure DX	sample	public PC saves from savegame.pro and savegameworld.com
+Worms 4 Mayhem	sample	public PC saves from savegame.pro and savegameworld.com
+Worms Ultimate Mayhem	sample	public PC saves from savegame.pro and savegameworld.com
+Shrek 2: The Game	sample	public PC saves from savegame.pro and savegameworld.com
+Tomb Raider (1996)	sample	public PC saves from savegame.pro and savegameworld.com
+Tomb Raider II	sample	public PC saves from savegame.pro and savegameworld.com
+Tomb Raider III	sample	public PC saves from savegame.pro and savegameworld.com
+Tomb Raider: The Last Revelation	sample	public PC saves from savegame.pro and savegameworld.com
+Tomb Raider: Chronicles	sample	public PC saves from savegame.pro and savegameworld.com
+PAYDAY: The Heist	sample	public PC saves from savegame.pro and savegameworld.com
+Terminator Salvation	sample	public PC saves from savegame.pro and savegameworld.com
+Bionic Commando	sample	public PC saves from savegame.pro and savegameworld.com
+NecroVision: Lost Company	sample	public PC saves from savegame.pro and savegameworld.com
+Unreal Tournament 2004	sample	public PC saves from savegame.pro and savegameworld.com
+Enslaved: Odyssey to the West	sample	public PC saves from savegame.pro and savegameworld.com
+Men of Valor	sample	public PC saves from savegame.pro and savegameworld.com
+Unreal Tournament 2003	sample	public PC saves from savegame.pro and savegameworld.com
+Steel Rats	sample	public PC saves from savegame.pro and savegameworld.com
+Epistory - Typing Chronicles	sample	public PC saves from savegame.pro and savegameworld.com
+Harry Potter and the Chamber of Secrets	sample	public PC saves from savegame.pro and savegameworld.com
+Omikron: The Nomad Soul	sample	public PC saves from savegame.pro and savegameworld.com
+Binary Domain	sample	public PC saves from savegame.pro and savegameworld.com
+Iron Marines	sample	public PC saves from savegame.pro and savegameworld.com
+Kingpin: Life of Crime	sample	public PC saves from savegame.pro and savegameworld.com
+Heretic II	sample	public PC saves from savegame.pro and savegameworld.com
+Land of the Dead: Road to Fiddler's Green	sample	public PC saves from savegame.pro and savegameworld.com
+Gothic	sample	public PC saves from savegame.pro and savegameworld.com
+Gothic II	sample	public PC saves from savegame.pro and savegameworld.com
+Miasmata	sample	public PC saves from savegame.pro and savegameworld.com
+Descent 3	sample	public PC saves from savegame.pro and savegameworld.com
+Duke Nukem 3D	sample	public PC saves from savegame.pro and savegameworld.com
+Redneck Rampage	sample	public PC saves from savegame.pro and savegameworld.com
+Shadow Warrior (1997)	sample	public PC saves from savegame.pro and savegameworld.com
+BioShock Remastered / BioShock 2 Remastered	sample	public PC saves from savegame.pro and savegameworld.com
+Dino Crisis 2	sample	public PC saves from savegame.pro and savegameworld.com
+Warcraft II: Tides of Darkness	sample	public PC saves from savegame.pro and savegameworld.com
+The Godfather: The Game	sample	public PC saves from savegame.pro and savegameworld.com
+Need for Speed: Underground	sample	public PC saves from savegame.pro and savegameworld.com
+FlatOut 2	sample	public PC saves from savegame.pro and savegameworld.com
+Hammerwatch	sample	public PC save on GitHub
 Prey (2017)	sample	public save from a save-sharing site
 Sniper: Ghost Warrior 2	sample	public save from a save-sharing site
 Sniper Ghost Warrior 3	sample	public save from a save-sharing site
@@ -1023,9 +1156,9 @@ Caribbean Legend	sample	public save from a save-sharing site
 Saints Row (2022)	sample	public save from a save-sharing site
 Lords of the Fallen (2023)	sample	public save from a save-sharing site
 Kena: Bridge of Spirits	sample	public save from a save-sharing site
-The Last of Us Part I	sample	public save from a save-sharing site
-The Last of Us Part II	sample	public save from a save-sharing site
-Returnal	sample	public save from a save-sharing site
+The Last of Us Part I save	sample	public save from a save-sharing site
+The Last of Us Part II save	sample	public save from a save-sharing site
+Returnal save	sample	public save from a save-sharing site
 Biomutant	sample	public save from a save-sharing site
 Aliens: Dark Descent	sample	public save from a save-sharing site
 Sable	sample	public save from a save-sharing site

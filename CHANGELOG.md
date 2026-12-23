@@ -37,6 +37,14 @@
 - Returnal: new screen for ether, weapon traits, and the obolites, keys and levels of a suspended cycle.
 - The Last of Us Part II: new screen for health, supplements, parts, crafting materials, items and ammunition of Ellie and Abby.
 - The Last of Us Part I: new screen for health, supplements, parts, crafting materials, items and ammunition of Joel and Ellie.
+- FlatOut 2: new screen for money.
+- Need for Speed: Underground: new screen for money.
+- The Godfather: The Game: new screen for money.
+- Warcraft II: Tides of Darkness (DOS): new screen for gold, lumber and oil.
+- Dino Crisis 2: new screen for health, extinction points, ammo and items.
+- BioShock Remastered and BioShock 2 Remastered: new screen for money, ADAM, EVE, health, ammo, supplies and invention components.
+- Shadow Warrior (1997): new screen for health, armor, ammo, weapons and items.
+- Redneck Rampage: new screen for health, ammo, weapons and items.
 - Kena: Bridge of Spirits: new screen for crystals, Rot, health upgrades, abilities and hats.
 - Lords of the Fallen (2023): new screen for vigor, attributes, items, upgrade materials, weapon levels and the storage.
 - Saints Row (2022): new screen for cash, experience, perks and weapon skins.
@@ -46,6 +54,64 @@
 - Sniper Ghost Warrior 3: new screen for money, crafting parts, skill points, skills and the stash.
 - Sniper: Ghost Warrior 2: new screen for health, ammo, grenades and medkits.
 - Prey (2017): new screen for health, psi points, oxygen, items, crafting materials and weapons, Mooncrash included.
+- Master of Magic, Might and Magic: World of Xeen, Sid Meier's Colonization, SimCity 2000, Imperialism II, Escape Velocity Nova and Star Wars: TIE Fighter: new screens.
+- Suikoden I & II HD Remaster: changes to characters, gear and bags can be saved again instead of being refused.
+- OpenXcom: bases can be renamed and soldiers moved from one base to another.
+- Depth Hunter 2: the profile's checksum is written again after a change.
+- Hammerwatch: new screen for each player's class, money, lives, health, mana and potion, the difficulty and the modifiers.
+- Jagged Alliance: new screen for money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in.
+- The Elder Scrolls Adventures: Redguard: new screen for gold, potions and other supplies, and which items Cyrus carries.
+- Jagged Alliance: Back in Action: new screen for money, and the level, experience, attributes and skills of your team and of every other mercenary.
+- Jagged Alliance: Crossfire: new screen for money, and the level, experience, attributes and skills of your team and of every other mercenary.
+- Enclave: new screen for gold, the gold found in each mission, and what each character carries.
+- Knights of the Temple: Infernal Crusade: new screen for health, mana, the weapon of each kind, arrows, armour, divine powers, combos and special attacks.
+- Disciples III: Renaissance: new screen for gold, stone and mana, and your units' HP and attributes, skill points, runes and other items.
+- Omega Quintet: new screen for money, each character's level, experience, HP and SP, and the count of the items, materials, weapons and equipment you carry.
+- ZanZarah: The Hidden Portal: new screen for gold, potions and orbs, and each fairy's level and experience.
+- Warhammer 40,000: Dawn of War II: new screen for the experience and the four traits (stamina, strength, ranged and will) of the Force Commander and every squad.
+- Warhammer 40,000: Dawn of War II - Chaos Rising: new screen for the experience and the four traits (stamina, strength, ranged and will) of the Force Commander and every squad, and their corruption.
+- Rise of the Argonauts: new screen for every power of Ares, Hermes, Apollo and Athena, and the weapons, shields and armour you own.
+- Agarest: Generations of War: new screen for gold, TP, EP, and each character's level, experience, HP and stats.
+- Dungeon Rats: new screen for level, health, skill points, stats and skills of yourself, your companions and the other living fighters.
+- Gothic 3: new screen for gold, level, experience, learning points, life energy, endurance, mana and attributes, also for Forsaken Gods.
+- The Fall: Last Days of Gaia: new screen for each party member's experience, attributes, skills and unspent points, rounds in ammo packs, and weapon and armor condition.
+- MechCommander 2: new screen for C-Bills, and each pilot's rank, gunnery, piloting and kills.
+- The Last Hero of Nostalgaia: new screen for Memory, stats, and the count of each item you carry.
+- Return to Krondor: new screen for each party member's level, experience, advancement points, health and spell points, and the items they carry.
+- Immortal: Unchained: new screen for Bits, attributes, and the count of each item you carry.
+- The Disappearing of Gensokyo: new screen for points, each character's level and experience, and Kogasa's upgrades.
+- Breath of Fire IV: new screen for Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag.
+- Dungeon Lords: new screen for gold, experience, advancement points, attributes, protections and all 43 skills.
+- Shining Resonance Refrain: new screen for money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button.
+- SpellForce: The Order of Dawn: new screen for level, experience, free points, money, attributes and schools, also for The Breath of Winter and Shadow of the Phoenix.
+- Way of the Samurai 4: new screen for money, samurai points, health and vitality, items, and every weapon's attack, durability and quality.
+- FTL: Faster Than Light: the reactor, every system and crew skills. Your profile has a screen too, to unlock ships and their layouts.
+- WorldBox: world laws and ages, the traits of every creature, and every village's storage.
+- Travellers Rest: reputation, skill points, names and the calendar.
+- Slay the Spire 2: a screen for the run in progress, with gold, HP, deck, upgrades, relics and potions.
+- Kerbal Space Program: Space Center building levels, repairs, crew training and jobs, and bringing back lost kerbals.
+- Space Haven: the items in your ships' storage.
+- Thief Simulator: skills, and the tips and routines of every house.
+- Stranded Deep: crafting recipes.
+- Fallout Shelter: weapons, outfits and junk by name, what each dweller wears, crafting recipes, and the boxes waiting to be opened.
+- SnowRunner: a Maps tab to open garages, reveal watchtowers and collect hidden upgrades.
+- The Planet Crafter: every backpack item by name, and blueprints to unlock.
+- Car Mechanic Simulator 2021: repair your cars and parts in one click, set mileage and number plates, and unlock skills and garage upgrades. The 2018 game's upgrades.dat now has a screen too.
+- PC Building Simulator: clean and fix every part you own, and change rent and bills. Changing cash or kudos now reaches the career itself, where before only the number on the load screen changed.
+- House Flipper: every perk.
+- Tavern Master: train staff and guards, fill barrels and crates, and edit the winter and beach taverns.
+- Supermarket Simulator: store name, equipment, unpaid bills and rent.
+- BeamNG.drive: career skills and reputation.
+- Help pages and engine guides now cover GameMaker, KiriKiri, Twine, TyranoScript, Naninovel and RPG Maker 2000 and 2003.
+- Pokémon Colosseum and Pokémon XD: Gale of Darkness: new screens for money, the bag and every Pokémon in the party and the PC, with levels, moves, IVs, EVs and a Shadow Pokémon's heart gauge.
+- Animal Crossing: New Leaf: new screen for each resident's Bells, medals and items, turnip prices, native fruit and the villagers.
+- LEGO Batman: Legacy of the Dark Knight: current saves open on the game screen, with studs and WayneTech Chips.
+- Deep Rock Galactic: Survivor: the save files current versions write (drg_save_slot) are found on your PC.
+- Shape of Dreams: profiles from current versions open on the game screen.
+- Slime Rancher: saves from version 1.3 open on the game screen too.
+- WOLF RPG Editor games: saves can be edited now: the game's own data (characters, items, money) and its variables.
+- Starfield: new screen for credits, digipicks and the inventory. Change how many resources, ammo, aid and food items you carry, and add new ones.
+- Monster Hunter Stories 3: new screen for experience, trade points, items and every Monstie, with a Max crafting materials button.
 - Fobia - St. Dinfna Hotel: new screen for health, upgrade points, loaded rounds and items.
 - Pumpkin Jack: new screen for crow skulls, weapons and levels.
 - Lollipop Chainsaw RePOP: new screen for medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets.
@@ -55,7 +121,35 @@
 - WRATH: Aeon of Ruin: new screen for health, armor and ammunition.
 - Two Point Campus: new screen for money, loans, salaries, energy and happiness, and for Kudosh.
 - Two Point Hospital: new screen for money, loans, staff ranks, experience, salaries, energy and happiness, and for Kudosh.
+- Duke Nukem 3D: new screen for health, armor, ammo, weapons and items.
+- Descent 3: new screen for shields, energy, weapons and ammo.
+- Miasmata: new screen for needs, medicine and the canteen.
+- Gothic and Gothic II: attributes, experience, learning points and item counts can now be edited in the world file of a save.
+- Kingpin: Life of Crime, Heretic II and Land of the Dead: Road to Fiddler's Green: new screens for ammo and what you carry.
+- Omikron: The Nomad Soul, Binary Domain and Iron Marines: new screens.
+- Harry Potter and the Chamber of Secrets: new screen for health, beans, potions and house points.
+- Enslaved: Odyssey to the West, Men of Valor, Unreal Tournament 2003, Steel Rats and Epistory: new screens.
+- NecroVision: Lost Company, Unreal Tournament 2004 and The LEGO NINJAGO Movie Video Game: new screens.
+- The first five Tomb Raider games, PAYDAY: The Heist, Terminator Salvation and Bionic Commando: new screens.
+- Sonic Adventure DX, Shrek 2, Worms 4 Mayhem and Worms Ultimate Mayhem: new screens.
+- Star Wars Jedi Knight: Dark Forces II, Mysteries of the Sith, Carmageddon, X-Blades and Painkiller: Overdose: new screens.
+- Dark Envoy and Bombshell: new screens.
 - New look: dark navy panels with gold headings, square corners and the Nunito Sans typeface. The light theme follows the same style.
+- Elden Ring: change equipped weapons, ammunition, armor and talismans, and hand in the Shadow of the Erdtree bell bearings. Characters last saved on an early patch can now be given weapons, armor and Ashes of War too.
+- Dark Souls: pick which bonfires you can warp to. In Dark Souls Remastered you can also change your attuned spells.
+- Dark Souls II: Scholar of the First Sin: light any bonfire, DLC included.
+- Monster Hunter Rise: add layered armour for your hunter and buddies, and change what your item sets hold.
+- Persona 5 Royal: decrypted PS4 saves open on the same screen as PC ones.
+- Persona 4 Golden: change HP and SP for everyone in the party.
+- Slime Rancher: learn any gadget blueprint.
+- Minecraft: choose which potion a bottle or tipped arrow is, add items in Java 1.8 to 1.12 worlds, and change the player of a Bedrock world straight from its folder.
+- Pokémon Sword, Shield, Scarlet and Violet: mark Pokémon as seen or caught in the Pokédex.
+- Game screens are easier to read: long lists use the full width of the window, long decimals are rounded (hover to see them in full), and the Balatro collection is sorted by kind.
+- Final Fantasy Pixel Remaster: items and key items are listed by name.
+- Dying Light: the Legend level can be raised up to 250.
+- Farming Simulator 22 and 25: the economic difficulty shows and changes correctly.
+- Drakensang: talents are named in English.
+- Numbers in summaries follow the chosen language (1.234 in German, 1 234 in Russian), and more labels are translated.
 - Painkiller, Weird West, Lionheart, Dark Sector and Forgive Me Father: new screens.
 - Might and Magic VI and VIII, Little Big Adventure 2, The Sinking City, Terminator: Resistance, Gun and Tony Hawk's American Wasteland: new screens.
 - AMID EVIL, Sacred 2: Fallen Angel and Space Siege: new screens.
@@ -255,6 +349,9 @@
 - Trials of Mana: items are shown by name, and you can add ones you don't have.
 - Final Fantasy VII Remake Intergrade: add weapons you missed, change the level and AP of materia, and see party members by name.
 - Triangle Strategy: new screen for money, convictions, levels and every item by name, with adding items you don't have.
+- The Sims 2: Pleasantview, Strangetown, Veronaville and the tutorial neighbourhood open, with their families and funds.
+- Warhammer 40,000: Rogue Trader saves open on their own screen instead of the Pathfinder one.
+- Cave Story+ saves open when the first slot is empty.
 - More to edit in games added in 0.9.16: worlds, race times and outfits in Mail Mole, stickers and high scores in No Straight Roads, bait in Ultimate Fishing Simulator, worlds in SpongeBob: Battle for Bikini Bottom - Rehydrated, skills, tricks and tracks in Moto Racer 4, and abilities in Supraland Six Inches Under.
 - Undo and Revert now also put back the second copy of a value that some games keep in two places, such as the money in House Flipper.
 - Dead Age 2: edit the ammo, crafting parts and consumables in storage.
@@ -366,6 +463,42 @@
 - Dying Light: fixed a wrong number written into the save when a skill tree was at level 1.
 - Elden Ring Nightreign: a new effect on a relic that sits in a vessel can now be saved.
 - Baldur's Gate and other Infinity Engine games: reputation is one list, and an odd value can be changed to a round one.
+- Some text files and blank files no longer open as a Kirby, Smash Bros. or Final Fantasy save.
+- Donkey Kong 64: removed the Jetpac high score, which showed a wrong number.
+- Final Fantasy VI (SNES): an inventory place can be set to empty.
+- Anno 1404: new screen for gold, honour and the goods on each of your islands, with or without Venice.
+- Anno 2070: new screen for credits, licences and the goods on each of your islands.
+- Avatar Legends: The Fighting Game: new screen for coins and the experience of every fighter in story mode.
+- Atlantis Underwater Tycoon: new screen for skill points.
+- Berkley Bass Tournament Tycoon: new screen for skill points.
+- Five Nights at Freddy's: new screen for night and stars.
+- Five Nights at Freddy's 2: new screen for night and stars.
+- Five Nights at Freddy's 3: new screen for night, stars and the good ending.
+- Five Nights at Freddy's 4: new screen for night, and which nights are beaten.
+- Five Nights at Freddy's: Sister Location: new screen for night, lives and the keycard.
+- Ultimate Custom Night: new screen for high score and best time.
+- Filthy Lucre: new screen for credits and experience.
+- Garbage Truck Simulator 2011: new screen for money of every profile, and the fuel and damage of your trucks.
+- Star Wars Episode I: Racer: new screen for Truguts, pit droids, podracer parts and unlocked podracers.
+- Hot Wheels Bash Arena: new screen for points, and which cars and arenas are open.
+- Spaceland: new screen for money, rare money, reputation, and the level and experience of your heroes.
+- MotorM4X: new screen for money, stars, and the fuel and damage of your cars.
+- John Deere: American Farmer: new screen for money and loan.
+- John Deere: Drive Green: new screen for coins and unlocked vehicles.
+- Ski-E-O! Ski Resort Tycoon: new screen for money, ticket price, experience, and the wage of the people you can hire.
+- Super Stunt Spectacular: new screen for points to spend, career level and best scores.
+- Adrenalin: Extreme Show: new screen for money.
+- Final Fantasy (NES), Phantasy Star, Super Mario Kart, Super Punch-Out!!, Yoshi's Story, Pokémon Snap and Sonic Rush: new screens for emulator saves.
+- Sonic Adventure 2: the main save now opens too, with lives, rings, story progress, upgrades and the rank, score, time and rings of every mission. Chao can also change type, looks, animal parts, medals and lessons. The GameCube version's saves work as well.
+- Solatorobo: Red the Hunter and Muramasa: The Demon Blade: new screens for emulator saves.
+- Shining Force III, Shining the Holy Ark, ActRaiser and Golden Axe Warrior: new screens for emulator saves.
+- Sega Saturn saves on a backup RAM cartridge (`.bcr`) open as well as the console's own memory.
+- Castlevania and Quest 64 (Nintendo 64), Sonic 3 & Knuckles, Soleil (Crusader of Centy) and Tales of Phantasia (PlayStation): new screens for emulator saves.
+- Nintendo 64 Controller Pak saves from a DexDrive (`.n64`) open too.
+- Pokémon Mystery Dungeon: Red and Blue Rescue Team, Explorers of Time, Darkness and Sky: new screens for emulator saves, with money, every Pokémon that joined, their moves, the bag and the storage.
+- PlayStation memory cards from a DexDrive (`.gme`) that were cut after the last save open too.
+- 3D Dot Game Heroes: new screen for PlayStation 3 saves, with gold, life, magic, potions, tools, every sword and the bestiary.
+- Theatrhythm Final Fantasy: Curtain Call: new screen for 3DS saves, with Rhythmia, every character, items, scrolls and CollectaCards.
 
 ## 0.9.16
 
@@ -502,7 +635,7 @@ For the full list of games and what each screen edits, see GAMES.md.
 - New game screens include Kingdom Come: Deliverance II, Oblivion Remastered, Satisfactory, Monster Hunter Wilds, Rise and World, Dragon's Dogma 2, Resident Evil 4, Dragon Age: The Veilguard, Marvel's Midnight Suns, Hogwarts Legacy, Tears of the Kingdom, Bloodborne, Dragon Ball Xenoverse 2, Mafia III, Far Cry 4, Watch Dogs, Grand Theft Auto IV, Madden NFL 25 and 26, and many older and console games (Game Boy Advance, GameCube, Wii, SNES and PS2 memory-card saves)
 - Elden Ring: cookbooks, whetblades and map fragments as ticks, an editable character name and New Game+ cycle
 - Cyberpunk 2077: every stackable item in V's inventory and stash, plus level, street cred, attributes and points (from patch 2.1 on; older saves are shown only)
-- Palworld: a world screen with player levels, stat points and Pal level, rank, talents, souls and passives (checked on public sample files, not yet on current Oodle-packed saves)
+- Palworld: a world screen with player levels, stat points and Pal level, rank, talents, souls and passives
 - Borderlands 2 and 3: edit gear levels, remove gear, copy and add gear codes; rarity and parts are read-only. Borderlands 3 profile: keys, Guardian Rank tokens, SDUs and bank gear
 - Stardew Valley: professions, known recipes, Community Center bundles and mail flags
 - Minecraft: player files, item components and enchantment editing

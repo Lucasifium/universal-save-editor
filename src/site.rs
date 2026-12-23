@@ -75,7 +75,7 @@ fn search_name(name: &str) -> String {
         "Final Fantasy III" => "Final Fantasy III 3D Remake".into(),
         "Final Fantasy VII" | "Final Fantasy IX" if name.contains("PlayStation") => format!("{n} PlayStation"),
         // A second entry for the same game's other save folder, or a game with the name of another, gets a page name of its own.
-        _ if [" (account)", " (skills)", " (2006)"].iter().any(|end| name.ends_with(end)) => format!("{n} {}", name.rsplit('(').next().unwrap_or("").trim_end_matches(')')),
+        _ if [" (account)", " (skills)", " (2006)", " (1996)"].iter().any(|end| name.ends_with(end)) => format!("{n} {}", name.rsplit('(').next().unwrap_or("").trim_end_matches(')')),
         _ => n.to_string(),
     }
 }
@@ -699,6 +699,7 @@ pub(super) const FEATURES: &[&str] = &[
     "The <em>Save changes?</em> list lets you untick a change to leave it out of this save.",
     "Ctrl+K (Cmd+K on a Mac) searches menu commands, games, recent files and the values of the open save.",
     "There's a command line with the same checks and backups, and a portable mode for a USB stick.",
+    "Saves from many game engines open with their values by name, among them RPG Maker, Ren'Py, Unity, Unreal Engine, Godot, GameMaker, KiriKiri, Twine, TyranoScript and Naninovel.",
 ];
 
 fn features_html(items: &[String]) -> String {
@@ -839,12 +840,12 @@ fn guide_block(g: &guides::Guide) -> String {
 
 /// The page of an engine guide that has no catalog entry: what the engine's saves are and how to
 /// edit one, in the layout of a game page.
-fn guide_page_body(g: &guides::Guide) -> String {
+fn guide_page_body(g: &guides::Guide, skip: &[String]) -> String {
     let faq: String = g.faq.iter().map(|(q, a)| format!("<h3>{q}</h3>\n<p>{a}</p>\n")).collect();
     let faq = if faq.is_empty() { faq } else { format!("<h2>Questions about {} saves</h2>\n{faq}", esc(g.engine)) };
     let others: String = guides::GUIDES
         .iter()
-        .filter(|o| o.anchor != g.anchor)
+        .filter(|o| o.anchor != g.anchor && !skip.contains(&o.game.map_or_else(|| guide_queue_name(o), String::from)))
         .map(|o| match o.game {
             Some(name) => format!(r#"<li><a href="../{}-save-editor/#{}"><span>{}</span><small>{}</small></a></li>"#, slug(&search_name(name)), o.anchor, esc(o.engine), esc(o.blurb)),
             None => format!(r#"<li><a href="../{}/"><span>{}</span><small>{}</small></a></li>"#, o.slug, esc(o.engine), esc(o.blurb)),
@@ -927,28 +928,25 @@ fn home_questions() -> Vec<(String, String)> {
     FAQ[HOME_FAQ].iter().map(|(q, a)| (q.to_string(), faq_answer(a, ""))).collect()
 }
 
-/// Counts for "How games are checked": (screens opened on a public save, games confirmed by players).
-pub(super) fn checked_counts() -> (usize, usize) {
-    let checked = include_str!("../tests/screen-samples.tsv").lines().filter(|l| !l.starts_with('#')).filter(|l| l.split('\t').nth(1) == Some("sample")).count();
-    let confirmed = CONFIRMED_IN_GAME.lines().map(str::trim).filter(|l| !l.is_empty() && !l.starts_with('#')).count();
-    (checked, confirmed)
+/// How many games players have confirmed an edit in.
+pub(super) fn confirmed_count() -> usize {
+    CONFIRMED_IN_GAME.lines().map(str::trim).filter(|l| !l.is_empty() && !l.starts_with('#')).count()
 }
 
-/// The texts of "How games are checked": heading, the screens tried on real saves (`{0}`), the
-/// players' reports, and how many games players confirmed (`{0}`, shown once there are any).
-pub(super) const CHECKED: [&str; 4] = [
-    "How games are checked",
-    "{0} game screens have been tried on real saves from public collections: opened, changed, written and read back.",
+/// The texts of "Did it work for you?": heading, the players' reports, and how many games players
+/// confirmed (`{0}`, shown once there are any).
+pub(super) const REPORTS: [&str; 3] = [
+    "Did it work for you?",
     "When you try an edit in your game, the form at the end of that game's page lets you tell us whether it worked.",
     "Players have confirmed {0} games so far.",
 ];
 
-/// "How games are checked" as HTML, with its texts passed through `t` (a translation).
-pub(super) fn checked_html(t: &dyn Fn(&str) -> String) -> String {
-    let (checked, confirmed) = checked_counts();
-    let mut out = format!("<p>{}</p>\n<p>{}", t(CHECKED[1]).replace("{0}", &checked.to_string()), t(CHECKED[2]));
+/// The "Did it work for you?" paragraph as HTML, with its texts passed through `t` (a translation).
+pub(super) fn reports_html(t: &dyn Fn(&str) -> String) -> String {
+    let confirmed = confirmed_count();
+    let mut out = format!("<p>{}", t(REPORTS[1]));
     if confirmed > 0 {
-        let _ = write!(out, " {}", t(CHECKED[3]).replace("{0}", &confirmed.to_string()));
+        let _ = write!(out, " {}", t(REPORTS[2]).replace("{0}", &confirmed.to_string()));
     }
     out.push_str("</p>\n");
     out
@@ -973,7 +971,7 @@ pub(super) const MORE_QUESTIONS: &str = "More questions, from Windows warnings t
 fn engine_guides_html(skip: &[String]) -> String {
     let items: String = guides::GUIDES
         .iter()
-        .filter(|g| g.game.is_some() || !skip.contains(&guide_queue_name(g)))
+        .filter(|g| !skip.contains(&g.game.map_or_else(|| guide_queue_name(g), String::from)))
         .map(|g| {
             let href = match g.game {
                 Some(name) => format!("{}-save-editor/#{}", slug(&search_name(name)), g.anchor),
@@ -1012,7 +1010,7 @@ pub(super) const FAQ: &[(&str, &str)] = &[
     ("Do I have to upload my save?", "No. The download is a program that runs on your own computer, offline. <a href=\"{0}\">The browser version</a> runs inside the page, also on your computer, and never sends the save anywhere."),
     ("Will the game still load an edited save?", "The editor writes the save back in the game's own format and reads the new file back to check it before anything is replaced. The download also backs up the old file first, so if the game doesn't like a change, restore it from <em>Backups</em>. A game can still trip over a value it never expects, like an item you can't have yet, so change a little at a time."),
     ("Does it work on Steam Deck, Linux and Mac?", "Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games."),
-    ("What can't the browser version do?", "<a href=\"{0}\">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Database saves, Flash saves and some compressed saves (Palworld and Hogwarts Legacy among them) need the download."),
+    ("What can't the browser version do?", "<a href=\"{0}\">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Database saves, Flash saves, some compressed saves (Palworld and Hogwarts Legacy among them) and files over 512 MB need the download."),
     ("Can I use edited saves online?", "Keep them to single-player. In online or multiplayer modes an edited save can break the game's rules or get your account flagged."),
     ("My game isn't listed. Can I still edit it?", "Often, yes. Saves in common formats open as a list of named values. For the rest, value search finds a number you know, like your gold, so you can change it. You can also <a href=\"{1}\">ask for the game</a>."),
     ("Why does Windows warn me about the download?", "The downloads aren't code-signed yet, so Windows doesn't recognise them. Click <em>More info</em>, then <em>Run anyway</em>. To check a download, compare it with <code>SHA256SUMS.txt</code> on the <a href=\"{2}\">releases page</a>, using <code>certutil -hashfile &lt;file&gt; SHA256</code> on Windows, <code>shasum -a 256 &lt;file&gt;</code> on macOS or <code>sha256sum &lt;file&gt;</code> on Linux."),
@@ -1404,6 +1402,102 @@ fn live_queue_names(skip: &[String], exists: &dyn Fn(&str) -> bool) -> Vec<Strin
         .collect()
 }
 
+/// The file a sitemap address is served from.
+fn page_file(out: &std::path::Path, url: &str) -> std::path::PathBuf {
+    out.join(url.strip_prefix(SITE).unwrap_or(url).trim_start_matches('/')).join("index.html")
+}
+
+/// What a page says, for telling a real change from a rebuild: its main content without digits,
+/// so a new version number or game count on every page doesn't count as a change.
+fn page_content(html: &str) -> String {
+    let main = html.find("<main").and_then(|a| html[a..].find("</main>").map(|b| &html[a..a + b])).unwrap_or(html);
+    main.chars().filter(|c| !c.is_ascii_digit()).collect()
+}
+
+/// The pages as they were before a rebuild: the date each last changed and what it said.
+#[derive(Default)]
+struct PagesBefore {
+    dates: std::collections::HashMap<String, String>,
+    content: std::collections::HashMap<String, String>,
+}
+
+impl PagesBefore {
+    fn read(out: &std::path::Path) -> Self {
+        let mut me = Self::default();
+        let sitemap = std::fs::read_to_string(out.join("sitemap.xml")).unwrap_or_default();
+        for entry in sitemap.split("<url>").skip(1) {
+            let field = |tag: &str| entry.split_once(&format!("<{tag}>")).and_then(|(_, r)| r.split_once(&format!("</{tag}>"))).map(|(v, _)| v.to_string());
+            let Some(url) = field("loc") else { continue };
+            if let Ok(html) = std::fs::read_to_string(page_file(out, &url)) {
+                me.content.insert(url.clone(), page_content(&html));
+            }
+            if let Some(date) = field("lastmod") {
+                me.dates.insert(url, date);
+            }
+        }
+        me
+    }
+
+    /// The sitemap date for a page: its old date while the content is the same, today when it is
+    /// new or changed. `committed` dates a page that was in the sitemap without one.
+    fn last_changed(&self, url: &str, html_now: &str, today: &str, committed: &dyn Fn() -> Option<String>) -> String {
+        match self.content.get(url) {
+            Some(old) if *old == page_content(html_now) => self.dates.get(url).cloned().or_else(committed).unwrap_or_else(|| today.to_string()),
+            _ => today.to_string(),
+        }
+    }
+}
+
+/// The day the page's file was last committed.
+fn committed_on(url: &str) -> Option<String> {
+    let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    let file = page_file(&root.join("docs"), url);
+    let o = std::process::Command::new("git").arg("-C").arg(root).args(["log", "-1", "--format=%cs", "--"]).arg(file).output().ok()?;
+    let day = String::from_utf8_lossy(&o.stdout).trim().to_string();
+    (day.len() == 10).then_some(day)
+}
+
+/// Today's date in UTC as YYYY-MM-DD.
+fn today_utc() -> String {
+    let secs = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map(|d| d.as_secs()).unwrap_or(0);
+    ymd((secs / 86_400) as i64)
+}
+
+/// The calendar date of a day counted from 1970-01-01.
+fn ymd(days: i64) -> String {
+    let z = days + 719_468;
+    let era = z.div_euclid(146_097);
+    let doe = z.rem_euclid(146_097);
+    let yoe = (doe - doe / 1_460 + doe / 36_524 - doe / 146_096) / 365;
+    let doy = doe - (365 * yoe + yoe / 4 - yoe / 100);
+    let mp = (5 * doy + 2) / 153;
+    let (d, m) = (doy - (153 * mp + 2) / 5 + 1, if mp < 10 { mp + 3 } else { mp - 9 });
+    format!("{:04}-{m:02}-{d:02}", yoe + era * 400 + i64::from(m <= 2))
+}
+
+#[test]
+fn sitemap_dates_follow_the_page_content() {
+    assert_eq!(ymd(0), "1970-01-01");
+    assert_eq!(ymd(19_782), "2024-02-29");
+    assert_eq!(ymd(20_819), "2027-01-01");
+    let page = |text: &str| format!("<header>v1.2.3</header><main id=\"main\">{text}</main><footer>680+ games</footer>");
+    let url = format!("{SITE}/x-save-editor/");
+    let mut before = PagesBefore::default();
+    before.content.insert(url.clone(), page_content(&page("Edit gold. Version 0.9.1")));
+    before.dates.insert(url.clone(), "2026-11-02".into());
+    let none = || None;
+    // A new version number or a change outside the main content keeps the date.
+    assert_eq!(before.last_changed(&url, &page("Edit gold. Version 0.9.2").replace("680+", "700+"), "2026-12-01", &none), "2026-11-02");
+    // New wording, and a page that wasn't there before, get today's date.
+    assert_eq!(before.last_changed(&url, &page("Edit gold and gems. Version 0.9.2"), "2026-12-01", &none), "2026-12-01");
+    assert_eq!(before.last_changed("https://example.com/new/", &page("x"), "2026-12-01", &none), "2026-12-01");
+    // An unchanged page that had no date takes the day it was committed.
+    before.dates.clear();
+    assert_eq!(before.last_changed(&url, &page("Edit gold. Version 0.9.1"), "2026-12-01", &|| Some("2026-11-20".into())), "2026-11-20");
+    assert_eq!(page_file(std::path::Path::new("docs"), &url), std::path::Path::new("docs/x-save-editor/index.html"));
+    assert_eq!(page_file(std::path::Path::new("docs"), &format!("{SITE}/")), std::path::Path::new("docs/index.html"));
+}
+
 #[test]
 #[ignore]
 fn build_site() {
@@ -1431,6 +1525,8 @@ fn build_site() {
         println!("page queue names whose page is already live (remove them from the queue): {stale:?}");
         skip.retain(|n| !stale.contains(n));
     }
+    // Remember what each page said and when it last changed, for the sitemap dates.
+    let before = PagesBefore::read(&out);
     // Start over, except for the browser version (web/build.sh builds it separately) and the game pictures.
     for e in std::fs::read_dir(&out).into_iter().flatten().flatten() {
         if e.file_name() != "app" && e.file_name() != "shots" {
@@ -1673,8 +1769,8 @@ fn build_site() {
 <li>{how4}</li>
 </ol>
 <h2>What else it does</h2>
-{features}<h2>{checked_h}</h2>
-{checked}<h2 id="questions">Questions about save editing</h2>
+{features}<h2>{reports_h}</h2>
+{reports}<h2 id="questions">Questions about save editing</h2>
 {questions_html}<p>{more_q}</p>
 {newest}{engine_guides}<h2>Browse by genre</h2>
 <ul class="grid genres">{genre_links}</ul>
@@ -1692,8 +1788,8 @@ fn build_site() {
         online = BROWSER_TEXT.replace("{0}", WEB_APP),
         how4 = HOW_SAVE,
         features = features_html(&FEATURES.iter().map(|f| f.to_string()).collect::<Vec<_>>()),
-        checked_h = CHECKED[0],
-        checked = checked_html(&|t: &str| t.to_string()),
+        reports_h = REPORTS[0],
+        reports = reports_html(&|t: &str| t.to_string()),
         more_q = MORE_QUESTIONS.replace("{0}", "faq/"),
         newest = newest_html(&newest_games(&skip, 10)),
         engine_guides = engine_guides_html(&skip),
@@ -1710,7 +1806,7 @@ fn build_site() {
         ("whats-new/".to_string(), "What's New in Universal Save Editor".to_string(), WHATS_NEW_DESC.to_string(), whats_new_body(include_str!("../CHANGELOG.md")), "What's new".to_string()),
     ];
     for g in guides::own_pages().filter(|g| !skip.contains(&guide_queue_name(g))) {
-        feature_pages.push((format!("{}/", g.slug), g.title.to_string(), g.desc.to_string(), guide_page_body(g), format!("{} save editor", g.engine)));
+        feature_pages.push((format!("{}/", g.slug), g.title.to_string(), g.desc.to_string(), guide_page_body(g, &skip), format!("{} save editor", g.engine)));
     }
     for (path, title, desc, body, crumb) in feature_pages {
         let (path, title, crumb) = (path.as_str(), title.as_str(), crumb.as_str());
@@ -1802,8 +1898,11 @@ fn build_site() {
 
     // Every indexable page; the 404 page is the only one left out.
     let mut sm = String::from("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n");
+    let today = today_utc();
     for u in &urls {
-        let _ = writeln!(sm, "<url><loc>{u}</loc></url>");
+        let now = std::fs::read_to_string(page_file(&out, u)).unwrap_or_default();
+        let date = before.last_changed(u, &now, &today, &|| committed_on(u));
+        let _ = writeln!(sm, "<url><loc>{u}</loc><lastmod>{date}</lastmod></url>");
     }
     sm.push_str("</urlset>\n");
     std::fs::write(out.join("sitemap.xml"), sm).unwrap();
@@ -2002,7 +2101,7 @@ fn translated_pages_have_every_text_translated() {
     let used: std::collections::HashSet<String> = lang::take_used().into_iter().collect();
     // Shown only for a game that was reported to work in the game.
     // Shown only for some games, or once players have confirmed a game.
-    let mut conditional = vec!["Confirmed in game", "Edited saves of this game have been reported to load and work in the game.", CHECKED[3]];
+    let mut conditional = vec!["Confirmed in game", "Edited saves of this game have been reported to load and work in the game.", REPORTS[2]];
     for g in GAMES {
         for (q, a) in game_questions(g) {
             conditional.extend([q, a]);
@@ -2182,7 +2281,7 @@ fn engine_guides_have_short_titles_and_belong_to_pages() {
             None => {
                 assert!(g.title.chars().count() <= 62, "{}: title too long", g.slug);
                 assert!(g.desc.chars().count() <= 160, "{}: description too long", g.slug);
-                assert!(tags_balanced(&guide_page_body(g)), "{}: unbalanced tags", g.slug);
+                assert!(tags_balanced(&guide_page_body(g, &[])), "{}: unbalanced tags", g.slug);
                 assert!(!GAMES.iter().any(|x| slug(&search_name(x.name)) == g.slug.trim_end_matches("-save-editor")), "{}: a game has this page name", g.slug);
             }
         }

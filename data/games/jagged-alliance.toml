@@ -1,0 +1,44 @@
+name = "Jagged Alliance"
+tab = "Mercenaries"
+accent = [150, 130, 70]
+kind = "Jagged Alliance save"
+markers = ["/Mercenaries"]
+subtitle = '''DAY.SAV, QUICK.SAV or <name>.SAV from the game's folder. Money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in. Close the game first.'''
+tiles = [
+    ["Money", "/Island/Money"],
+    ["Day", "/Island/Day"],
+]
+
+[[tables]]
+title = "In the sector"
+path = "/In the sector"
+name = []
+cols = [
+    ["Health", "/Health"],
+    ["Max health", "/Max health"],
+    ["Agility", "/Agility"],
+    ["Dexterity", "/Dexterity"],
+    ["Wisdom", "/Wisdom"],
+    ["Medical", "/Medical"],
+    ["Explosives", "/Explosives"],
+    ["Mechanical", "/Mechanical"],
+    ["Marksmanship", "/Marksmanship"],
+    ["Level", "/Level"],
+]
+
+[[tables]]
+title = "Mercenaries"
+path = "/Mercenaries"
+name = []
+cols = [
+    ["Health", "/Health"],
+    ["Agility", "/Agility"],
+    ["Dexterity", "/Dexterity"],
+    ["Wisdom", "/Wisdom"],
+    ["Medical", "/Medical"],
+    ["Explosives", "/Explosives"],
+    ["Mechanical", "/Mechanical"],
+    ["Marksmanship", "/Marksmanship"],
+    ["Level", "/Level"],
+    ["Daily wage", "/Daily wage"],
+]

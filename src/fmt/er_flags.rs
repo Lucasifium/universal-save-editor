@@ -891,8 +891,11 @@ pub const COLOSSEUMS: &[(&str, u32, u8)] = &[
     ("Royal Colosseum", 0x510, 5),
 ];
 
-/// Bell bearings handed to the Twin Maiden Husks (the base game's; flag numbers from
-/// EldenRing-SaveForge, GPL-3.0).
+/// The rest of the bell bearings are Shadow of the Erdtree's.
+pub const BASE_BELLS: usize = 52;
+
+/// Bell bearings handed to the Twin Maiden Husks (flag numbers from EldenRing-SaveForge,
+/// GPL-3.0).
 pub const BELL_BEARINGS: &[(&str, u32, u8)] = &[
     ("Abandoned Merchant's Bell Bearing", 0x153a71, 6),
     ("Bernahl's Bell Bearing", 0x153a6e, 3),
@@ -946,6 +949,16 @@ pub const BELL_BEARINGS: &[(&str, u32, u8)] = &[
     ("Somberstone Miner's Bell Bearing [4]", 0x153a73, 1),
     ("Somberstone Miner's Bell Bearing [5]", 0x153a73, 0),
     ("Thops's Bell Bearing", 0x153a6e, 0),
+    ("Moore's Bell Bearing", 0x153a77, 1),
+    ("Ymir's Bell Bearing", 0x153a77, 0),
+    ("Herbalist's Bell Bearing", 0x153a78, 7),
+    ("Mushroom-Seller's Bell Bearing [1]", 0x153a78, 6),
+    ("Mushroom-Seller's Bell Bearing [2]", 0x153a78, 5),
+    ("Greasemonger's Bell Bearing", 0x153a78, 4),
+    ("Moldmonger's Bell Bearing", 0x153a78, 3),
+    ("Igon's Bell Bearing", 0x153a78, 2),
+    ("Spellmachinist's Bell Bearing", 0x153a78, 1),
+    ("String-Seller's Bell Bearing", 0x153a78, 0),
 ];
 
 #[cfg(test)]

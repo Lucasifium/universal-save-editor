@@ -259,7 +259,7 @@ fn parse4(file: &[u8], game: Game) -> Result<TreeDoc, String> {
         Game::Platinum => 0x1328,
         _ => 0x12B8,
     };
-    b.pokedex(&mut root, d, Dex { off: go + dex, edition: game.edition(), language: d[t + 0x19] });
+    b.pokedex(&mut root, d, Dex { off: go + dex, edition: game.edition(), language: d[t + 0x19], later: [None; 2] });
     let fin = Finish::Custom(finish4, vec![go, c.general, so, c.storage, c.footer, usize::from(hgss)]);
     Ok(b.finish(g, raw, root, kind, fin, NOTE))
 }
@@ -337,7 +337,7 @@ fn parse5(file: &[u8], game: Game) -> Result<TreeDoc, String> {
     root.insert("PC boxes".into(), Value::Object(boxes));
 
     let dex = blocks[if b2 { 54 } else { 55 }][0];
-    b.pokedex(&mut root, d, Dex { off: dex, edition: game.edition(), language: d[trainer + 0x1E] });
+    b.pokedex(&mut root, d, Dex { off: dex, edition: game.edition(), language: d[trainer + 0x1E], later: [None; 2] });
     let flat: Vec<usize> = blocks.iter().flat_map(|x| x.iter().copied()).collect();
     Ok(b.finish(g, file.to_vec(), root, kind, Finish::Custom(finish5, flat), NOTE))
 }

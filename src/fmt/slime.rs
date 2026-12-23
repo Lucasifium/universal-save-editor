@@ -1,4 +1,4 @@
-//! Slime Rancher (the first game, 1.4) saves: Monomi Park's tagged records.
+//! Slime Rancher (the first game, 1.3 and 1.4) saves: Monomi Park's tagged records.
 //!
 //! ```text
 //! record = tag (7-bit length + ASCII), i32 version, 00 30, body, 00 40
@@ -31,6 +31,9 @@ use std::sync::{Arc, OnceLock};
 pub const KIND: &str = "Slime Rancher save";
 const ROOT: &[u8] = b"\x06SRGAME";
 const PLAYER: &[u8] = b"\x04SRPL\x0e\x00\x00\x00\x00\x30";
+/// The player and world records of game version 1.3; the values read from them sit in the same places.
+const PLAYER_1_3: &[u8] = b"\x04SRPL\x0d\x00\x00\x00\x00\x30";
+const WORLD_1_3: &[u8] = b"\x03SRW\x13\x00\x00\x00\x00\x30";
 const SUMMARY: &[u8] = b"\x07SRGSUMM\x04\x00\x00\x00\x00\x30";
 const POSITION: &[u8] = b"\x04SRV3\x02\x00\x00\x00\x00\x30";
 const SLOT: &[u8] = b"\x04SRAD\x02\x00\x00\x00\x00\x30";
@@ -38,6 +41,7 @@ const EMOTIONS: &[u8] = b"\x05SRSED\x02\x00\x00\x00\x00\x30";
 const RANCH: &[u8] = b"\x07SRRANCH";
 /// The record after the ranch's plots (the world's actors); the ranch ends where it starts.
 const ACTOR: &[u8] = b"\x04SRAD\x09\x00\x00\x00\x00\x30";
+const ACTOR_1_3: &[u8] = b"\x04SRAD\x05\x00\x00\x00\x00\x30";
 
 const WORLD: &[u8] = b"\x03SRW\x16\x00\x00\x00\x00\x30";
 /// The record after the player's lists.
@@ -80,6 +84,145 @@ pub const UPGRADES: &[(i32, &str)] = &[
     (101, "Cracker 2"),
     (102, "Cracker 3"),
 ];
+
+/// `(gadget id, name)`: what the gadget shop builds once its blueprint is known. Ids from a
+/// public list, checked against a finished save; names as in the game. Gadgets the game never
+/// gives out are left off.
+pub const GADGETS: &[(i32, &str)] = &[
+    (100, "Novice Drill"),
+    (101, "Advanced Drill"),
+    (102, "Master Drill"),
+    (103, "Titan Drill"),
+    (110, "Novice Pump"),
+    (111, "Advanced Pump"),
+    (112, "Master Pump"),
+    (113, "Abyssal Pump"),
+    (120, "Novice Apiary"),
+    (121, "Advanced Apiary"),
+    (122, "Master Apiary"),
+    (123, "Royal Apiary"),
+    (200, "Pink Teleporter"),
+    (201, "Blue Teleporter"),
+    (202, "Violet Teleporter"),
+    (203, "Grey Teleporter"),
+    (204, "Green Teleporter"),
+    (205, "Red Teleporter"),
+    (206, "Amber Teleporter"),
+    (207, "Gold Teleporter"),
+    (208, "Berry Teleporter"),
+    (209, "Cocoa Teleporter"),
+    (210, "Butterscotch Teleporter"),
+    (300, "Pink Warp Depot"),
+    (301, "Blue Warp Depot"),
+    (302, "Violet Warp Depot"),
+    (303, "Grey Warp Depot"),
+    (304, "Green Warp Depot"),
+    (305, "Red Warp Depot"),
+    (306, "Amber Warp Depot"),
+    (307, "Gold Warp Depot"),
+    (308, "Berry Warp Depot"),
+    (309, "Cocoa Warp Depot"),
+    (310, "Butterscotch Warp Depot"),
+    (390, "Market Link"),
+    (400, "Med Station"),
+    (410, "Hydro Turret"),
+    (411, "Super Hydro Turret"),
+    (430, "Taming Bell"),
+    (460, "Spring Pad"),
+    (461, "Potted Tactus"),
+    (462, "Refinery Link"),
+    (463, "Slimeball Hoop"),
+    (464, "Slime Stage"),
+    (465, "Echo Net"),
+    (500, "Pink Slime Lamp"),
+    (501, "Blue Slime Lamp"),
+    (502, "Violet Slime Lamp"),
+    (503, "Grey Slime Lamp"),
+    (504, "Green Slime Lamp"),
+    (505, "Red Slime Lamp"),
+    (506, "Amber Slime Lamp"),
+    (507, "Gold Slime Lamp"),
+    (508, "Berry Slime Lamp"),
+    (509, "Cocoa Slime Lamp"),
+    (510, "Butterscotch Slime Lamp"),
+    (600, "Handlebar Fashion Pod"),
+    (601, "Shady Fashion Pod"),
+    (602, "Clip-On Fashion Pod"),
+    (603, "Googly Fashion Pod"),
+    (604, "Serious Fashion Pod"),
+    (605, "Smart Fashion Pod"),
+    (606, "Cute Fashion Pod"),
+    (607, "Royal Fashion Pod"),
+    (608, "Dandy Fashion Pod"),
+    (609, "Piratey Fashion Pod"),
+    (610, "Heroic Fashion Pod"),
+    (611, "Galactic Fashion Pod"),
+    (699, "Fashion Pod Remover"),
+    (700, "Novice Gordo Snare"),
+    (701, "Advanced Gordo Snare"),
+    (702, "Master Gordo Snare"),
+    (11000, "Sponge Tree"),
+    (11001, "Sponge Shrub"),
+    (11002, "Pink Coral Columns"),
+    (11003, "Coral Grass Patch"),
+    (12000, "Mossy Tree"),
+    (12001, "Mossy Tree Stump"),
+    (12002, "Glow Cones"),
+    (12003, "Wildflower Patch"),
+    (12004, "Jumbo Shroom"),
+    (13000, "Minty Grass Patch"),
+    (13001, "Blue Coral Columns"),
+    (13002, "Hexium Formation"),
+    (13003, "Crystal Cluster"),
+    (13004, "Fireflower Patch"),
+    (14000, "Sunburst Tree"),
+    (14001, "Verdant Grass Patch"),
+    (14002, "Star Flower Patch"),
+    (14003, "Ruined Pillar"),
+    (14004, "Glow Sticks"),
+    (14005, "Crystal Sconce"),
+    (15000, "Fiery Glass Sculpture"),
+    (15001, "Thundering Glass Sculpture"),
+    (15002, "Towering Glass Sculpture"),
+    (15003, "Palm Tree"),
+    (15004, "Palm Sprout"),
+    (15005, "Coil Grass"),
+    (15006, "Ruined Desert Column"),
+    (15007, "Ruined Desert Blocks"),
+    (16000, "Cave Rocks"),
+    (16001, "Glow Rocks"),
+    (16002, "Carved Rocks"),
+    (16003, "Peach Cloud Tree"),
+    (16004, "Wild Coral Columns"),
+    (16005, "Wild Grass Patch"),
+    (16006, "Cotton Flower Patch"),
+    (17000, "Small Magneticore Array"),
+    (17001, "Tall Magneticore Array"),
+    (17002, "Sturdy Magneticore Array"),
+    (17003, "Ornate Magneticore Array"),
+    (17004, "Nimble Grass Patch"),
+    (17005, "Nimble Needle Tree"),
+    (17100, "Battery Tower"),
+    (17101, "Digi Panel"),
+    (17102, "Digi Shrub"),
+    (17103, "Digi Tree"),
+    (17104, "Field Kit"),
+    (17105, "Supply Drop"),
+    (18000, "Drone"),
+    (18001, "Advanced Drone"),
+    (19000, "Chicken Cloner"),
+    (19001, "Portable Water Tap"),
+    (19002, "Fruit Slime Bait"),
+    (19003, "Portable Scareslime"),
+    (19005, "Dash Pad"),
+    (19006, "Veggie Slime Bait"),
+    (19007, "Meat Slime Bait"),
+];
+
+/// Gadgets that came with the updates after version 1.3.
+fn since_1_4(id: i32) -> bool {
+    matches!(id, 609..=611 | 17100..=17105 | 18001 | 19000..=19007)
+}
 
 /// The most a slot can hold with every tank upgrade.
 pub const MAX_COUNT: i64 = 100;
@@ -129,10 +272,12 @@ struct Save {
     /// Where the summary's newbucks are.
     summary_money: Option<usize>,
     /// The upgrade list: where its count is, where it ends, and the ids in it.
-    upgrades: Option<(usize, usize, Vec<i32>)>,
+    upgrades: Option<Ids>,
     pack: Vec<Slot>,
     storage: Vec<Slot>,
     refinery: Option<Dict>,
+    /// The blueprints known, like `upgrades`.
+    blueprints: Option<Ids>,
     /// `(plort, how much, where that is)`.
     market: Vec<(i32, f32, usize)>,
 }
@@ -150,8 +295,12 @@ fn refined(id: i32) -> bool {
     (is_plort(id) && id != 167) || (matches!(id, 11000..=11019) && !matches!(id, 11012..=11015))
 }
 
-/// The refinery's counts, at the end of the player's lists. `at` is where the slots start.
-fn refinery(d: &[u8], at: usize) -> Option<Dict> {
+/// A list of ids: where its count is, where it ends, and the ids.
+type Ids = (usize, usize, Vec<i32>);
+
+/// The blueprints and the refinery's counts, from the player's lists. `at` is where the slots
+/// start.
+fn science(d: &[u8], at: usize) -> Option<(Ids, Dict)> {
     let mut c = Cursor { d, at };
     for _ in 0..c.count(10)? {
         c.i32()?;
@@ -182,7 +331,9 @@ fn refinery(d: &[u8], at: usize) -> Option<Dict> {
         c.take(12)?;
         c.is(PAIR)?;
     }
-    c.ints()?;
+    let from = c.at;
+    let known = c.ints()?;
+    let blueprints = (from, c.at, known);
     c.ints()?;
     locks(&mut c)?;
     c.dict()?;
@@ -192,14 +343,18 @@ fn refinery(d: &[u8], at: usize) -> Option<Dict> {
     if c.flag()? {
         c.take(8)?;
     }
-    c.flag()?;
-    c.is(DECORATIONS)?;
-    Some(counts)
+    // Version 1.3 closes here; later ones have one more flag and the decorizer.
+    if d.get(c.at + 1..)?.starts_with(DECORATIONS) {
+        c.flag()?;
+    } else {
+        c.close()?;
+    }
+    Some((blueprints, counts))
 }
 
 /// The plort market, near the start of the world record.
 fn market(d: &[u8]) -> Option<Vec<(i32, f32, usize)>> {
-    let from = find_once(d, WORLD)? + WORLD.len();
+    let from = find_once(d, WORLD).or_else(|| find_once(d, WORLD_1_3))? + WORLD.len();
     let read = |at: usize| -> Option<Vec<(i32, f32, usize)>> {
         let mut c = Cursor { d, at };
         let n = c.count(10).filter(|n| (10..=40).contains(n))?;
@@ -217,7 +372,7 @@ fn market(d: &[u8]) -> Option<Vec<(i32, f32, usize)>> {
 }
 
 /// The upgrade list and the vacpack slots behind the player's fixed fields.
-type Lists = ((usize, usize, Vec<i32>), Vec<Slot>, Option<Dict>);
+type Lists = (Ids, Vec<Slot>, Option<Ids>, Option<Dict>);
 
 fn player_lists(d: &[u8], player: usize) -> Option<Lists> {
     // Fixed fields (24 bytes), the game version text, two i32, two positions.
@@ -232,7 +387,8 @@ fn player_lists(d: &[u8], player: usize) -> Option<Lists> {
     let n = usize::try_from(i32at(d, at)?).ok().filter(|n| *n <= 64)?;
     let ids: Vec<i32> = (0..n).map(|i| i32at(d, at + 4 + 4 * i)).collect::<Option<_>>()?;
     let end = at + 4 + 4 * n;
-    let refinery = refinery(d, end).filter(|r| !r.pairs.is_empty() && r.pairs.iter().all(|(id, n, _)| refined(*id) && *n >= 0));
+    let (blueprints, refinery) = science(d, end).unzip();
+    let refinery = refinery.filter(|r| !r.pairs.is_empty() && r.pairs.iter().all(|(id, n, _)| refined(*id) && *n >= 0));
     let slots = usize::try_from(i32at(d, end + 8)?).ok().filter(|n| (1..=16).contains(n))?;
     let mut at = end + 12;
     let mut pack = vec![];
@@ -241,7 +397,7 @@ fn player_lists(d: &[u8], player: usize) -> Option<Lists> {
         pack.push(slot);
         at = next;
     }
-    Some(((at_count(end, n), end, ids), pack, refinery))
+    Some(((at_count(end, n), end, ids), pack, blueprints, refinery))
 }
 
 fn at_count(end: usize, n: usize) -> usize {
@@ -251,7 +407,7 @@ fn at_count(end: usize, n: usize) -> usize {
 /// The ranch's own slots (silos and the like): every slot between the ranch header and the actors.
 fn ranch_slots(d: &[u8]) -> Vec<Slot> {
     let Some(from) = find_once(d, RANCH) else { return vec![] };
-    let to = d[from..].windows(ACTOR.len()).position(|w| w == ACTOR).map_or(d.len(), |p| from + p);
+    let to = d[from..].windows(ACTOR.len()).position(|w| w == ACTOR || w == ACTOR_1_3).map_or(d.len(), |p| from + p);
     let mut out = vec![];
     let mut at = from;
     while at < to {
@@ -270,7 +426,7 @@ fn open(d: &[u8]) -> Option<Save> {
     if !d.starts_with(ROOT) {
         return None;
     }
-    let player = find_once(d, PLAYER)? + PLAYER.len();
+    let player = find_once(d, PLAYER).or_else(|| find_once(d, PLAYER_1_3))? + PLAYER.len();
     i32at(d, player + 20)?;
     let summary_money = find_once(d, SUMMARY).and_then(|s| {
         let at = s + SUMMARY.len();
@@ -279,12 +435,12 @@ fn open(d: &[u8]) -> Option<Save> {
     });
     // The summary's copy only counts when it agrees with the player's.
     let summary_money = summary_money.filter(|&at| i32at(d, at) == i32at(d, player + 12));
-    let (upgrades, pack, refinery) = match player_lists(d, player) {
-        Some((u, p, r)) => (Some(u), p, r),
-        None => (None, vec![], None),
+    let (upgrades, pack, blueprints, refinery) = match player_lists(d, player) {
+        Some((u, p, b, r)) => (Some(u), p, b, r),
+        None => (None, vec![], None, None),
     };
     let storage = ranch_slots(d).into_iter().filter(|s| pack.iter().all(|p| p.id != s.id)).collect();
-    Some(Save { raw: d.to_vec(), player, summary_money, upgrades, pack, storage, refinery, market: market(d).unwrap_or_default() })
+    Some(Save { raw: d.to_vec(), player, summary_money, upgrades, pack, storage, refinery, blueprints, market: market(d).unwrap_or_default() })
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -298,6 +454,8 @@ enum Leaf {
     Upgrade(i32),
     Item(bool, usize),
     Count(bool, usize),
+    /// The whole list, by name.
+    Blueprints,
     Refinery(i32),
     Market(usize),
 }
@@ -308,6 +466,10 @@ struct B(Save, Vec<Leaf>);
 /// An item's name; one that isn't listed goes by its number.
 fn shown(id: i32) -> String {
     name_of(id).map_or_else(|| id.to_string(), str::to_string)
+}
+
+fn gadget(id: i32) -> String {
+    GADGETS.iter().find(|g| g.0 == id).map_or_else(|| id.to_string(), |g| g.1.to_string())
 }
 
 fn id_of(name: &str) -> Option<i32> {
@@ -335,13 +497,33 @@ impl B {
     fn slot(&self, storage: bool, i: usize) -> &Slot {
         if storage { &self.0.storage[i] } else { &self.0.pack[i] }
     }
+
+    /// The gadgets this save's version of the game has.
+    fn buildable(&self) -> impl Iterator<Item = &'static (i32, &'static str)> {
+        let old = i32at(&self.0.raw, self.0.player - 6) == Some(13);
+        GADGETS.iter().filter(move |g| !(old && since_1_4(g.0)))
+    }
+
+    /// The ids of a list of blueprints: gadgets by name, each once, or what the file had.
+    fn gadgets(&self, v: &Value) -> Result<Vec<i32>, String> {
+        let own = self.0.blueprints.as_ref().map_or(&[][..], |b| &b.2);
+        let mut ids: Vec<i32> = vec![];
+        for name in v.as_array().ok_or("Must be a list")? {
+            let id = own.iter().copied().chain(self.buildable().map(|g| g.0)).find(|&id| Some(gadget(id).as_str()) == name.as_str());
+            let id = id.ok_or("Not a gadget that has a blueprint")?;
+            if ids.contains(&id) && own.iter().filter(|x| **x == id).count() < 2 {
+                return Err("A blueprint is known once".into());
+            }
+            ids.push(id);
+        }
+        Ok(ids)
+    }
 }
 
 impl Backend for B {
     fn write(&self, view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut p = Patches::default();
-        let mut upgrades = self.0.upgrades.as_ref().map(|u| u.2.clone());
-        let mut upgrades_changed = false;
+        let (mut upgrades, mut blueprints) = (None, None);
         let mut slots: Vec<(bool, usize)> = vec![];
         let mut refinery = vec![];
         for (id, v) in changes {
@@ -357,14 +539,14 @@ impl Backend for B {
                     }
                 }
                 Leaf::Upgrade(u) => {
-                    let list = upgrades.as_mut().ok_or("No upgrade list")?;
+                    let list = upgrades.get_or_insert_with(|| self.0.upgrades.as_ref().map(|u| u.2.clone()).unwrap_or_default());
                     let on = v.as_bool().ok_or("Must be on or off")?;
                     list.retain(|x| *x != u);
                     if on {
                         list.push(u);
                     }
-                    upgrades_changed = true;
                 }
+                Leaf::Blueprints => blueprints = Some(self.gadgets(v)?),
                 Leaf::Refinery(item) => refinery.push((item, int(v).ok_or("Must be a whole number")?)),
                 Leaf::Market(i) => {
                     let at = self.0.market[i].2;
@@ -377,10 +559,12 @@ impl Backend for B {
                 }
             }
         }
-        if let (true, Some((from, end, _)), Some(list)) = (upgrades_changed, &self.0.upgrades, &upgrades) {
-            let mut b = (list.len() as i32).to_le_bytes().to_vec();
-            list.iter().for_each(|u| b.extend(u.to_le_bytes()));
-            p.add(*from, *end, b);
+        for (at, list) in [(&self.0.upgrades, upgrades), (&self.0.blueprints, blueprints)] {
+            if let (Some((from, end, _)), Some(list)) = (at, list) {
+                let mut b = (list.len() as i32).to_le_bytes().to_vec();
+                list.iter().for_each(|u| b.extend(u.to_le_bytes()));
+                p.add(*from, *end, b);
+            }
         }
         if let (Some(dict), false) = (&self.0.refinery, refinery.is_empty()) {
             dict.patch(&mut p, &refinery);
@@ -414,6 +598,7 @@ impl Backend for B {
                     _ => Err(format!("Must be a whole number from 0 to {max}")),
                 }
             }
+            Leaf::Blueprints => self.gadgets(v).map(|_| ()),
             Leaf::Upgrade(_) => v.as_bool().map(|_| ()).ok_or_else(|| "Must be on or off".to_string()),
             Leaf::Item(st, i) => {
                 let own = i32at(&self.0.raw, self.slot(st, i).id).map(shown);
@@ -445,7 +630,11 @@ impl Backend for B {
         count_fits(item.and_then(id_of) == Some(0), v, own.into())
     }
     fn choices(&self, leaf: usize, _view: &Value) -> Option<Arc<Vec<String>>> {
-        matches!(self.1[leaf], Leaf::Item(..)).then(names)
+        match self.1[leaf] {
+            Leaf::Item(..) => Some(names()),
+            Leaf::Blueprints => Some(Arc::new(self.buildable().map(|g| g.1.to_string()).collect())),
+            _ => None,
+        }
     }
     /// An item put in an empty slot starts at one; an emptied slot holds none.
     fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
@@ -460,7 +649,7 @@ impl Backend for B {
         }
     }
     fn reshapes(&self, leaf: usize) -> bool {
-        matches!(self.1[leaf], Leaf::Upgrade(_) | Leaf::Item(..) | Leaf::Count(..) | Leaf::Refinery(_))
+        matches!(self.1[leaf], Leaf::Upgrade(_) | Leaf::Blueprints | Leaf::Item(..) | Leaf::Count(..) | Leaf::Refinery(_))
     }
     fn clone_box(&self) -> Box<dyn Backend> {
         Box::new(self.clone())
@@ -487,6 +676,11 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             leaves.push(Leaf::Upgrade(*u));
         }
         root.insert("Upgrades".into(), Value::Object(up));
+    }
+    if let Some((_, _, known)) = &s.blueprints {
+        root.insert("Blueprints".into(), known.iter().map(|id| Value::from(gadget(*id))).collect());
+        edit.insert("/Blueprints".into(), leaves.len());
+        leaves.push(Leaf::Blueprints);
     }
     for (key, storage, slots) in [("Pack", false, &s.pack), ("Storage", true, &s.storage)] {
         if slots.is_empty() {
@@ -624,6 +818,27 @@ mod tests {
     }
 
     #[test]
+    fn reads_the_1_3_records() {
+        let mut d = sample();
+        for (new, old) in [(PLAYER, PLAYER_1_3), (WORLD, WORLD_1_3), (ACTOR, ACTOR_1_3)] {
+            let at = find_once(&d, new).unwrap();
+            d[at..at + old.len()].copy_from_slice(old);
+        }
+        // The decorizer came later, with a flag.
+        let at = find_once(&d, DECORATIONS).unwrap();
+        d.drain(at - 1..at + DECORATIONS.len() + 2);
+        let mut doc = parse(&d).unwrap();
+        let now = parse(&sample()).unwrap();
+        assert_eq!(doc.view, now.view);
+        // Gadgets that came later aren't offered.
+        assert_eq!([&doc, &now].map(|d| d.choices("/Blueprints").unwrap().len()), [111, 128]);
+        assert!(doc.set("/Blueprints", json!(["Drone", "Chicken Cloner"])).is_err());
+        doc.set("/Blueprints", json!(["Drone"])).unwrap();
+        doc.set("/Player/Newbucks", Value::from(7)).unwrap();
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Player"]["Newbucks"], 7);
+    }
+
+    #[test]
     fn reads_upgrades_and_slots() {
         let doc = parse(&sample()).unwrap();
         assert_eq!(doc.view.pointer("/Upgrades/Jetpack"), Some(&json!(true)));
@@ -716,6 +931,24 @@ mod tests {
     }
 
     #[test]
+    fn blueprints_are_learned_and_forgotten() {
+        let raw = sample();
+        let mut doc = parse(&raw).unwrap();
+        assert_eq!(doc.view["Blueprints"], json!(["Novice Drill"]));
+        doc.set("/Blueprints", json!(["Novice Drill", "Drone"])).unwrap();
+        doc.set("/Upgrades/Jetpack", json!(true)).unwrap();
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
+        for bad in [json!(["Drone", "Drone"]), json!(["Hydro Shower"]), json!([18000]), json!("Drone")] {
+            assert!(doc.set("/Blueprints", bad).is_err());
+        }
+        doc.set("/Blueprints", json!([])).unwrap();
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
+        let mut names: Vec<&str> = GADGETS.iter().map(|g| g.1).collect();
+        names.sort_unstable();
+        assert!(names.windows(2).all(|w| w[0] != w[1]) && GADGETS.windows(2).all(|w| w[0].0 < w[1].0));
+    }
+
+    #[test]
     fn plort_prices_reset() {
         let raw = sample();
         let mut doc = parse(&raw).unwrap();
@@ -781,7 +1014,7 @@ mod tests {
                         if (v.is_string(), v.is_boolean()) == (was.is_string(), was.is_boolean()) && doc.set(&at, v).is_ok() {
                             let back = parse(&doc.to_bytes().unwrap()).or_else(|| super::super::slime2::parse(&doc.to_bytes().unwrap())).unwrap();
                             assert_eq!(back.view["Player"], doc.view["Player"], "{at}");
-                            for k in ["Refinery", "Upgrades", "Storage", "Plots"] {
+                            for k in ["Refinery", "Upgrades", "Blueprints", "Storage", "Plots"] {
                                 assert_eq!(back.view.get(k), doc.view.get(k), "{at}");
                             }
                         }

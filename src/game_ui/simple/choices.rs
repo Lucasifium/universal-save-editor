@@ -61,6 +61,8 @@ pub const MIRRORS: &[(&str, &str, &str)] = &[
     ("The Banner Saga 3", "/caravans/=?name=hero_caravan/legend/renown", "/caravans/=?name=hero_caravan/vars/renown"),
     ("The Banner Saga 3", "/caravans/=?name=iver_caravan/legend/renown", "/caravans/=?name=iver_caravan/vars/renown"),
     ("House Flipper", "/moneyProgress/Money", "/moneyProgress/_money"),
+    ("PC Building Simulator", "/2/m_cash", "/0/m_cash"),
+    ("PC Building Simulator", "/2/m_kudos", "/0/m_kudos"),
     ("The Dark Occult", "/Talisman_Count", "/PlayerAttributes/TalismansCounter_10_5B787EE648A7B5756FFEFD93C26DEDCF"),
     ("Ultimate Fishing Simulator", "/BAIT_MAGGOT_01_amount", "/BAIT_MAGGOT_01_isBought"),
     ("Ultimate Fishing Simulator", "/BAIT_RED_WORM_01_amount", "/BAIT_RED_WORM_01_isBought"),

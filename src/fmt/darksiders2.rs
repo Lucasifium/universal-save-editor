@@ -73,7 +73,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let played = number(d, PLAYED).unwrap_or(0);
 
     let mut b = Builder::new(d);
-    b.ranged(&["Hero", "Gilt"], purse, Kind::I32, 0, MOST_GILT);
+    // Cheat tools go past the game's limit: what the save has can stay.
+    b.ranged(&["Hero", "Gilt"], purse, Kind::I32, 0, MOST_GILT.max(number(d, purse).map_or(0, i64::from)));
     b.ranged(&["Hero", "Boatman coins"], purse + 4, Kind::I32, 0, MOST_COINS);
     for (shown, id) in POTIONS {
         if let Some(at) = only(d, id).map(|at| at + id.len() + TO_COUNT).filter(|at| number(d, *at).is_some_and(|n| i64::from(n) <= MOST_POTIONS)) {
@@ -168,5 +169,11 @@ mod tests {
         let mark = purse(&d).unwrap() - MARK.len();
         twice.splice(mark..mark, d[mark..mark + 60].to_vec());
         assert!(parse(&twice).is_err());
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
     }
 }

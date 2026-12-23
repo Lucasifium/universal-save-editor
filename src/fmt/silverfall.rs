@@ -82,6 +82,16 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let now = i32::from_le_bytes(inner[4 * i..4 * i + 4].try_into().unwrap()) as i64;
         b.ranged(&["Character", label], 4 * i, Kind::I32, (*low).min(now), high.max(now));
     }
+    // The file keeps decimal numbers, which hold the biggest amounts only roughly.
+    b.becomes(|view| {
+        let mut out = view.clone();
+        for (label, _, scale, _, _) in FIELDS {
+            if let Some(v) = out.pointer_mut(&format!("/Character/{label}")) {
+                *v = v.as_i64().map_or_else(|| v.clone(), |n| ((n as f32 * scale / scale).round() as i64).into());
+            }
+        }
+        out
+    });
     Ok(b.finish(KIND, Checksum::None))
 }
 
@@ -135,5 +145,11 @@ mod tests {
             assert_eq!(parse(&out).unwrap().view, doc.view);
             assert!(out.iter().zip(&d).filter(|(a, b)| a != b).count() <= 4);
         }
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
     }
 }

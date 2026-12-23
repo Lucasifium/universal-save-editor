@@ -210,7 +210,7 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
         // A single bit shown as a tick (see `Builder::tick`).
         _ if l.range.is_none() && l.names.is_none() && matches!(l.bits, Some((_, 1, 0))) => u64::from(v.as_bool().ok_or("tick or untick it")?),
         Kind::F32 => {
-            let f = v.as_f64().filter(|f| f.is_finite()).ok_or("expected a number")?;
+            let f = v.as_f64().filter(|&f| (f as f32).is_finite()).ok_or("expected a number")?;
             if let Some((lo, hi)) = l.range {
                 if f < lo as f64 || f > hi as f64 {
                     return Err(format!("must be between {lo} and {hi}"));
@@ -586,8 +586,18 @@ impl Choices {
         Choices { names: Arc::new(options.iter().map(|(n, _)| n.clone()).collect()), values: Arc::new(options.iter().map(|(_, v)| *v).collect()) }
     }
 
+    /// What `v` is called.
+    pub fn name(&self, v: u64) -> Option<&str> {
+        self.values.iter().position(|x| *x == v).map(|i| self.names[i].as_str())
+    }
+
     pub fn has(&self, v: u64) -> bool {
         self.values.contains(&v)
+    }
+
+    /// The raw value behind a name.
+    pub fn value(&self, name: &str) -> Option<u64> {
+        self.names.iter().position(|n| n == name).map(|i| self.values[i])
     }
 }
 
@@ -755,6 +765,7 @@ impl<'a> Builder<'a> {
     pub fn bits(&mut self, path: &[&str], at: usize, kind: Kind, shift: u32, width: u32, bias: i64, lo: i64, hi: i64) -> Option<Value> {
         let raw = read(self.d, at, kind, self.big_endian)?.as_u64()?;
         let shown = Value::from(((raw >> shift) & ((1u64 << width) - 1)) as i64 + bias);
+        let hi = hi.min(((1u64 << width) - 1) as i64 + bias);
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
         self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: Some((lo, hi)), names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: None, bits: Some((shift, width, bias)), moves: false, follows: false });

@@ -1,0 +1,19 @@
+name = "Berkley Bass Tournament Tycoon"
+tab = "Character"
+accent = [80, 140, 90]
+kind = "Berkley Bass Tournament Tycoon character"
+markers = ["/Skill points"]
+subtitle = '''*.apf (one file per character, named after them) from <game folder>\save_game. Skill points. Close the game first.'''
+tiles = [["Skill points", "/Skill points"]]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Name", "/Name"],
+    ["Skill points", "/Skill points"],
+    ["Charm skill", "/Charm"],
+    ["Compassion", "/Compassion"],
+    ["Leadership", "/Leadership"],
+    ["Smarts", "/Smarts"],
+    ["Strength", "/Strength"],
+]

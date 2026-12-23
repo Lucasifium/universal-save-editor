@@ -256,9 +256,10 @@ fn gzip_leftover(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
     let mut text = vec![];
     z.by_ref().take(MAX_SIZE as u64).read_to_end(&mut text).ok()?;
     let left = z.into_inner();
-    // Two gzip streams in a row are one longer text, which is opened elsewhere.
-    let xml = text.starts_with(b"<") && text.trim_ascii_end().ends_with(b">");
-    (xml && !left.is_empty() && !left.starts_with(&[0x1F, 0x8B])).then(|| (Frame::GzipLeftover(Arc::new(left.to_vec())), text))
+    // Two gzip streams in a row are one longer text, and zeros fill a file up to a fixed size.
+    // Both are opened elsewhere.
+    let xml = text.strip_prefix(b"\xEF\xBB\xBF").unwrap_or(&text).starts_with(b"<") && text.trim_ascii_end().ends_with(b">");
+    (xml && left.iter().any(|&b| b != 0) && !left.starts_with(&[0x1F, 0x8B])).then(|| (Frame::GzipLeftover(Arc::new(left.to_vec())), text))
 }
 
 /// The record that closes a .NET message.
@@ -763,8 +764,13 @@ mod tests {
     fn bytes_after_a_gzip_stream_are_kept() {
         let f = Frame::GzipLeftover(Arc::new(b"old\" />".to_vec()));
         let d = pack(&f, b"<SaveData coins=\"5\" />").unwrap();
-        assert_eq!(super::open(&d), Some((f, b"<SaveData coins=\"5\" />".to_vec())));
+        assert_eq!(super::open(&d), Some((f.clone(), b"<SaveData coins=\"5\" />".to_vec())));
         assert!(d.ends_with(b"old\" />"));
         assert!(super::open(&d[..d.len() - 7]).is_none());
+        // A text that starts with a byte order mark is XML too.
+        let d = pack(&f, b"\xEF\xBB\xBF<SaveData />").unwrap();
+        assert_eq!(super::open(&d), Some((f, b"\xEF\xBB\xBF<SaveData />".to_vec())));
+        let zeros = Frame::GzipLeftover(Arc::new(vec![0; 9]));
+        assert!(super::open(&pack(&zeros, b"<SaveData />").unwrap()).is_none());
     }
 }

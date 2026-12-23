@@ -6,7 +6,7 @@ use super::{fit, modal, safe_choice, write_in_place, App, WEB};
 use crate::fmt::slot_copy::{self, Slot};
 use crate::i18n::{tr, trf};
 use crate::theme;
-use eframe::egui::{self, Color32, RichText};
+use eframe::egui::{self, RichText};
 
 /// The "copy a slot" dialog.
 pub struct CopySlots {

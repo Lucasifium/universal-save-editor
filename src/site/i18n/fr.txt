@@ -270,11 +270,8 @@ Save, then load the save in your game. In the browser version, keep a copy of th
 What else it does
 = Ce qu'il fait d'autre
 
-How games are checked
-= Comment les jeux sont vérifiés
-
-{0} game screens have been tried on real saves from public collections: opened, changed, written and read back.
-= {0} écrans de jeux ont été essayés sur de vraies sauvegardes issues de collections publiques : ouvertes, modifiées, écrites et relues.
+Did it work for you?
+= Est-ce que ça a marché pour vous ?
 
 When you try an edit in your game, the form at the end of that game's page lets you tell us whether it worked.
 = Quand vous essayez une modification dans votre jeu, le formulaire en bas de la page de ce jeu vous permet de nous dire si elle a fonctionné.
@@ -291,8 +288,8 @@ FAQ
 What can't the browser version do?
 = Que ne peut pas faire la version navigateur ?
 
-<a href="{0}">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Database saves, Flash saves and some compressed saves (Palworld and Hogwarts Legacy among them) need the download.
-= <a href="{0}">La version navigateur</a> ne peut pas chercher les sauvegardes dans vos dossiers ni les copier, alors ouvrez la sauvegarde vous-même et gardez-en une copie. L'enregistrement télécharge le fichier modifié. Dans Chrome et Edge, elle peut écrire dans le même fichier à la place. Après la première visite, elle fonctionne sans connexion. Les sauvegardes en base de données, les sauvegardes Flash et certaines sauvegardes compressées (dont celles de Palworld et Hogwarts Legacy) demandent la version à télécharger.
+<a href="{0}">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Database saves, Flash saves, some compressed saves (Palworld and Hogwarts Legacy among them) and files over 512 MB need the download.
+= <a href="{0}">La version navigateur</a> ne peut pas chercher les sauvegardes dans vos dossiers ni les copier, alors ouvrez la sauvegarde vous-même et gardez-en une copie. L'enregistrement télécharge le fichier modifié. Dans Chrome et Edge, elle peut écrire dans le même fichier à la place. Après la première visite, elle fonctionne sans connexion. Les sauvegardes en base de données, les sauvegardes Flash, certaines sauvegardes compressées (dont celles de Palworld et Hogwarts Legacy) et les fichiers de plus de 512 Mo demandent la version à télécharger.
 
 Keep them to single-player. In online or multiplayer modes an edited save can break the game's rules or get your account flagged.
 = Gardez-les pour le solo. En ligne ou en multijoueur, une sauvegarde modifiée peut enfreindre les règles du jeu ou faire signaler votre compte.

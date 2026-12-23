@@ -5,7 +5,7 @@
 use super::screens2::{filter_box, value_rows};
 use super::simple::List;
 use super::{panel, GameCtx};
-use crate::fmt::mhrise_names::{armor, item, level_points, items, DECORATIONS, SKILLS};
+use crate::fmt::mhrise_names::{armor, item, items, layered, level_points, Layered, BUDDY_LAYERED, DECORATIONS, SKILLS};
 use crate::i18n::{tr, trf};
 use crate::widgets::{choice_editor_named, ListBox};
 use eframe::egui::{self, RichText, Ui};
@@ -24,6 +24,8 @@ const CHARM: i64 = 3;
 const CHARM_R7: i64 = 0x1010_0006;
 /// The id the game keeps in an unused item slot.
 const NO_ITEM: i64 = 0x0400_0000;
+/// The id the game keeps in an unused slot of the buddies' layered armour.
+const NO_BUDDY_LAYERED: i64 = 0x2000_0000;
 /// Items from here on came with Sunbreak.
 const SUNBREAK_ITEMS: u32 = 68_159_441;
 const MASTER_RANK: &str = "/**/?_MasterRankPoint/_MasterRank";
@@ -84,12 +86,16 @@ pub fn add_item(ui: &mut Ui, cx: &mut GameCtx, l: &List) {
 }
 
 /// A pick of the items `missing` from a box and an Add button; the id to add once it is pressed.
-pub(super) fn add_row(ui: &mut Ui, id_src: &str, mut missing: Vec<(String, i64)>, label: &str) -> Option<i64> {
+pub(super) fn add_row(ui: &mut Ui, id_src: &str, missing: Vec<(String, i64)>, label: &str) -> Option<i64> {
+    pick_row(ui, id_src, missing, label, tr("Adds one of this item. Set the count in the list afterwards."))
+}
+
+fn pick_row(ui: &mut Ui, id_src: &str, mut missing: Vec<(String, i64)>, label: &str, tip: &str) -> Option<i64> {
     missing.sort();
     let names: Vec<String> = missing.iter().map(|m| m.0.clone()).collect();
     let add = ui.horizontal_wrapped(|ui| {
         let pick = remembered_pick(ui, id_src, &names, label);
-        ui.button(tr("Add")).on_hover_text(tr("Adds one of this item. Set the count in the list afterwards.")).clicked().then_some(pick)
+        ui.button(tr("Add")).on_hover_text(tip).clicked().then_some(pick)
     });
     let pick = add.inner?;
     missing.iter().find(|m| m.0 == pick).map(|m| m.1)
@@ -168,7 +174,7 @@ fn number_cell(ui: &mut Ui, cx: &mut GameCtx, p: &str, max: i64, name: &str) {
         super::note_edited(ui);
     }
     let mut v = have;
-    let r = ui.add_sized([60.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(1..=max).clamp_existing_to_range(false).speed(0.1));
+    let r = crate::widgets::drag_sized(ui, [60.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(1..=max).clamp_existing_to_range(false).speed(0.1));
     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, name));
     if v != have {
         cx.set(p, Value::from(v));
@@ -238,7 +244,7 @@ fn armour_level(ui: &mut Ui, cx: &mut GameCtx, name: &str, p: &str, points: &[i6
         super::note_edited(ui);
     }
     let mut v = level;
-    let r = ui.add_sized([60.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(1..=points.len() as i64).speed(0.05));
+    let r = crate::widgets::drag_sized(ui, [60.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(1..=points.len() as i64).speed(0.05));
     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, name));
     if v != level {
         if let Some(pts) = usize::try_from(v - 1).ok().and_then(|i| points.get(i)) {
@@ -249,9 +255,102 @@ fn armour_level(ui: &mut Ui, cx: &mut GameCtx, name: &str, p: &str, points: &[i6
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx, l: &List) {
     pouch(ui, cx, l);
+    item_sets(ui, cx, l);
     armour(ui, cx);
+    layered_armour(ui, cx);
     decorations(ui, cx);
     charms(ui, cx);
+}
+
+/// The layered armour the hunter and the buddies own, and a pick to add one the smithy makes.
+fn layered_armour(ui: &mut Ui, cx: &mut GameCtx) {
+    let master = cx.int(&super::simple::resolve(cx.root, MASTER_RANK)).is_some_and(|r| r > 0);
+    let (buddies, hunters): (Vec<&Layered>, Vec<&Layered>) = layered().iter().partition(|l| l.id >= BUDDY_LAYERED);
+    let boxes = [
+        ("/**/_PlOverWearBoxInventoryDataList", -1, hunters, "mhr_layered", tr("Layered armour"), tr("Add all layered armour")),
+        ("/**/_OtEquipBox/_OverwearInventoryList", NO_BUDDY_LAYERED, buddies, "mhr_buddy_layered", tr("Buddy layered armour"), tr("Add all buddy layered armour")),
+    ];
+    for (list, none, known, id_src, title, all) in boxes {
+        let slots: Vec<String> = entries(cx, list).into_iter().map(|p| format!("{p}/_Id")).collect();
+        if slots.is_empty() {
+            continue;
+        }
+        let held: HashSet<i64> = slots.iter().filter_map(|p| cx.int(p)).filter(|&id| id != none).collect();
+        let free: Vec<&String> = slots.iter().filter(|p| cx.int(p) == Some(none) && cx.can_edit(p)).collect();
+        let missing: Vec<(String, i64)> =
+            known.iter().filter(|l| (l.made == 1 || master && l.made == 2) && !held.contains(&i64::from(l.id))).map(|l| (l.name.to_string(), i64::from(l.id))).collect();
+        panel(ui, &format!("{title} ({})", held.len()), |ui| {
+            let tip = tr("Adds every piece the smithy can make, without spending zenny or materials.");
+            if super::quick_action(ui, all, tip, !missing.is_empty() && !free.is_empty(), tr("Every piece is already there.")) {
+                for (p, (_, id)) in free.iter().zip(&missing) {
+                    cx.set(p, Value::from(*id));
+                }
+            }
+            if let (Some(p), false) = (free.first(), missing.is_empty()) {
+                if let Some(id) = pick_row(ui, id_src, missing, tr("Piece to add"), tr("Adds this piece to the ones you own.")) {
+                    cx.set(p, Value::from(id));
+                }
+            }
+            let q = filter_box(ui, &format!("{id_src}_q"), tr("e.g. helm"));
+            let mut rows: Vec<(String, &String)> = slots
+                .iter()
+                .filter_map(|p| Some((cx.int(p).filter(|&id| id != none)?, p)))
+                .map(|(id, p)| (known.iter().find(|l| i64::from(l.id) == id).map_or_else(|| trf("Item {0}", &[&id]), |l| l.name.to_string()), p))
+                .filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q))
+                .collect();
+            rows.sort();
+            if !rows.is_empty() {
+                egui::ScrollArea::vertical().show_list(ui, id_src, 240.0, |ui| {
+                    for (name, p) in rows {
+                        cx.label(ui, &name, p);
+                    }
+                });
+            }
+            ui.weak(tr("Only pieces the smithy can make are offered, not paid extras or event rewards. Sunbreak pieces need a Master Rank."));
+        });
+    }
+}
+
+/// The items and counts of the item sets kept at the item box.
+fn item_sets(ui: &mut Ui, cx: &mut GameCtx, l: &List) {
+    let lists = |p: &str| [format!("{p}/_NormalCountList"), format!("{p}/_BulletBottleCountList")];
+    // Sets with something in them, under the name the player gave them.
+    let sets: Vec<(String, String)> = entries(cx, "/**/_ItemMySet/_MySetList")
+        .into_iter()
+        .enumerate()
+        .filter(|(_, p)| lists(p).iter().any(|c| entries(cx, c).iter().any(|e| cx.int(&format!("{e}/_Num")).is_some_and(|n| n > 0))))
+        .map(|(i, p)| {
+            let name = cx.get(&format!("{p}/_Name")).and_then(Value::as_str).unwrap_or("").to_string();
+            (format!("{}. {name}", i + 1), p)
+        })
+        .collect();
+    if sets.is_empty() {
+        return;
+    }
+    panel(ui, &trf("Item sets ({0})", &[&sets.len()]), |ui| {
+        let names: Vec<String> = sets.iter().map(|s| s.0.clone()).collect();
+        let pick = ui.horizontal(|ui| remembered_pick(ui, "mhr_set", &names, tr("Item set"))).inner;
+        let Some((_, set)) = sets.iter().find(|s| s.0 == pick) else { return };
+        let mut rows = vec![];
+        for e in lists(set).iter().flat_map(|c| entries(cx, c)) {
+            let num_p = format!("{e}/_Num");
+            let (Some(id), Some(n)) = (cx.int(&format!("{e}/_Id")).filter(|&id| id != NO_ITEM && id != 0), cx.int(&num_p)) else { continue };
+            rows.push((item_name(l, id), num_p, item(id).map_or(n, |i| i64::from(i.carry))));
+        }
+        egui::Grid::new("mhr_set_grid").num_columns(3).spacing([14.0, 4.0]).striped(true).show(ui, |ui| {
+            ui.label("");
+            super::grid_head(ui, tr("Count"));
+            super::grid_head(ui, tr("Carry limit"));
+            ui.end_row();
+            for (name, p, cap) in &rows {
+                cx.label(ui, name, p);
+                number_cell(ui, cx, p, *cap, name);
+                ui.label(cap.to_string());
+                ui.end_row();
+            }
+        });
+        ui.weak(tr("What the set puts in your pouch when you pick it at the item box."));
+    });
 }
 
 /// The decoration box: a count per decoration held, and a pick to put a new one in a free slot.
@@ -434,7 +533,7 @@ fn skill_cells(ui: &mut Ui, cx: &mut GameCtx, p: &str, k: usize, names: &[String
             if cx.modified(&lv_p) {
                 super::note_edited(ui);
             }
-            let r = ui.add(egui::DragValue::new(&mut v).range(1..=i64::from(s.2)).clamp_existing_to_range(false).speed(0.05));
+            let r = crate::widgets::drag(ui, egui::DragValue::new(&mut v).range(1..=i64::from(s.2)).clamp_existing_to_range(false).speed(0.05));
             r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, trf("Skill {0} level", &[&(k + 1)])));
             if v != lv {
                 cx.set(&lv_p, Value::from(v));
@@ -552,6 +651,17 @@ mod tests {
         // A fully upgraded rarity 10 piece.
         assert_eq!(level_points(29).unwrap().last(), Some(&31_600));
         assert!(level_points(30).is_none());
+    }
+
+    #[test]
+    fn layered_armour_has_names() {
+        let name = |id: u32| layered().iter().find(|l| l.id == id).map(|l| (l.name, l.made));
+        assert_eq!(name(4 << 12 | 1), Some(("Kamura Leggings", 1)));
+        assert_eq!(name(200), Some(("Damascus Helm X", 2)));
+        // Paid sets are named but not offered.
+        assert_eq!(name(88), Some(("Sinister Seal Mask", 0)));
+        assert_eq!(name(BUDDY_LAYERED + 110), Some(("F Sinister Seal Mask", 0)));
+        assert!(layered().windows(2).all(|w| w[0].id < w[1].id));
     }
 
     #[test]

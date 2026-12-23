@@ -1,0 +1,27 @@
+name = "Bombshell"
+tab = "Shelly"
+accent = [170, 60, 90]
+kind = "Bombshell save"
+markers = ["/Shelly/Money"]
+subtitle = '''A .profile file from the Save folder. Money, upgrade points and items. Close the game first.'''
+tiles = [
+    ["Money", "/Shelly/Money"],
+    ["Upgrade points", "/Shelly/Upgrade points"],
+    ["Level", "/Shelly/Level"],
+    ["Health", "/Shelly/Health"],
+]
+
+[[sections]]
+title = "Shelly"
+rows = [
+    ["Money", "/Shelly/Money"],
+    ["Upgrade points", "/Shelly/Upgrade points"],
+    ["Level", "/Shelly/Level"],
+    ["Experience", "/Shelly/Experience"],
+    ["Health", "/Shelly/Health"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

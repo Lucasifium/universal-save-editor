@@ -33,13 +33,16 @@ const FIGHTERS: &[(usize, &str)] = &[
 ];
 
 pub fn smash_looks(d: &[u8]) -> bool {
-    d.len() == SMASH_SIZE
+    // Other files can have this size, so the amounts must be ones the game allows.
+    d.len() == SMASH_SIZE && d[0x5506cc] <= 99 && d[0x555e5c] <= 9 && ki_u32(d, 0x5506dc) <= 999_999 && ki_u32(d, 0x4831e4) <= 999_999
 }
 pub fn mk7_looks(d: &[u8]) -> bool {
     d.len() == MK7_SIZE && crc32(&d[..MK7_SIZE - 4]).to_le_bytes() == d[MK7_SIZE - 4..]
 }
 pub fn skc_looks(d: &[u8]) -> bool {
-    d.len() == SKC_SIZE && d[0x3ef0..0x3ef4] != [0xff; 4]
+    // Other files can have this size, so the amounts must be ones the game allows.
+    let shards = |at: usize| u16::from_le_bytes([d[at], d[at + 1]]) <= 9999;
+    d.len() == SKC_SIZE && ki_u32(d, 0x3ef0) <= 99_999 && [0x3f20, 0x3f24, 0x3f28, 0x3f2c].into_iter().all(shards)
 }
 
 fn crc32(d: &[u8]) -> u32 {
@@ -198,7 +201,15 @@ pub fn parse_ki(d: &[u8]) -> Result<TreeDoc, String> {
 }
 
 pub fn tkc_looks(d: &[u8]) -> bool {
-    d.len() == TKC_SIZE && d[0x199c..0x199e] != [0xff; 2]
+    // Other files can have this size: the shards must be within the game's cap and the profile
+    // must have a name.
+    let u = |at: usize| u16::from_le_bytes([d[at], d[at + 1]]);
+    d.len() == TKC_SIZE
+        && u(0x199c) != 0xffff
+        && u(0x19b8) <= 3000
+        && [0x19bc, 0x19c0, 0x19c4, 0x19c8].iter().all(|&at| u(at) <= 999)
+        && u(0x1bb4) != 0
+        && (0x1bb4..0x1bd4).step_by(2).map(u).take_while(|&c| c != 0).all(|c| c >= 0x20)
 }
 
 pub fn parse_tkc(d: &[u8]) -> Result<TreeDoc, String> {
@@ -304,6 +315,16 @@ mod tests {
         let mut bad = d;
         bad[KI_WEAPONS + 0x25..KI_WEAPONS + 0x27].copy_from_slice(&(12u16 << 7).to_le_bytes());
         assert!(!ki_looks(&bad));
+    }
+
+    #[test]
+    fn a_text_file_of_the_same_size_is_not_a_kirby_save() {
+        let text = |n: usize| b"<game><clock hours=\"5\"/></game>\n".iter().copied().cycle().take(n).collect::<Vec<u8>>();
+        assert!(!tkc_looks(&text(TKC_SIZE)) && !skc_looks(&text(SKC_SIZE)) && !smash_looks(&text(SMASH_SIZE)));
+        let mut d = vec![0u8; TKC_SIZE];
+        assert!(!tkc_looks(&d), "no profile name");
+        d[0x1bb4] = b'A';
+        assert!(tkc_looks(&d));
     }
 
     #[test]

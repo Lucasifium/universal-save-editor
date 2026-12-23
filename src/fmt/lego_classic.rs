@@ -70,7 +70,7 @@ const V1: [u8; 8] = [1, 0, 0, 0, 0x5b, 0xf2, 0x12, 0x8f];
 const V2: [u8; 8] = [2, 0, 0, 0, 0x7a, 0xd8, 0x5e, 0xd2];
 const V3: [u8; 8] = [3, 0, 0, 0, 0xc5, 0x8b, 0x45, 0x11];
 const TAG_END: [u8; 4] = [0x6e, 0x48, 0x54, 0xeb];
-const BARE: [Bare; 7] = [
+const BARE: [Bare; 8] = [
     ("LEGO The Hobbit", 262164, V1, 0xd19c, 2, 0x20a64, false),
     ("LEGO Jurassic World", 163860, V1, 0x260f, 2, 0x24493, true),
     ("LEGO Batman 3: Beyond Gotham", 307220, V1, 0xf7d4, 4, 0x11833, true),
@@ -78,6 +78,7 @@ const BARE: [Bare; 7] = [
     ("LEGO The Incredibles", 358424, V1, 0x1c35b, 2, 0x1e6df, true),
     ("LEGO DC Super-Villains", 358424, V1, 0x22cca, 2, 0x241fb, true),
     ("LEGO Marvel Super Heroes 2", 358424, V3, 0x22582, 2, 0x23a1b, true),
+    ("The LEGO NINJAGO Movie Video Game", 358424, V1, 0x12823, 4, 0x13a0f, true),
 ];
 
 fn words_sum(d: &[u8]) -> u32 {
@@ -368,5 +369,11 @@ mod tests {
         assert_eq!(c.len(), 1);
         assert_eq!(c[0].1, 9_999_999u32.to_le_bytes());
         std::fs::remove_dir_all(&dir).ok();
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("hmgr", &hmgr(GAMES[0].1, GAMES[0].2, 4, 5), 30);
     }
 }

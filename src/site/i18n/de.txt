@@ -270,11 +270,8 @@ Save, then load the save in your game. In the browser version, keep a copy of th
 What else it does
 = Was er sonst noch kann
 
-How games are checked
-= Wie die Spiele geprüft werden
-
-{0} game screens have been tried on real saves from public collections: opened, changed, written and read back.
-= {0} Spiel-Oberflächen wurden mit echten Spielständen aus öffentlichen Sammlungen ausprobiert: geöffnet, geändert, gespeichert und wieder eingelesen.
+Did it work for you?
+= Hat es bei dir geklappt?
 
 When you try an edit in your game, the form at the end of that game's page lets you tell us whether it worked.
 = Wenn du eine Änderung in deinem Spiel ausprobierst, kannst du uns mit dem Formular am Ende der Seite des Spiels sagen, ob sie funktioniert hat.
@@ -291,8 +288,8 @@ FAQ
 What can't the browser version do?
 = Was kann die Browser-Version nicht?
 
-<a href="{0}">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Database saves, Flash saves and some compressed saves (Palworld and Hogwarts Legacy among them) need the download.
-= <a href="{0}">Die Browser-Version</a> kann deine Ordner nicht nach Spielständen durchsuchen und sie nicht sichern. Öffne den Spielstand also selbst und behalte eine Kopie. Beim Speichern wird die bearbeitete Datei heruntergeladen. In Chrome und Edge kann sie stattdessen in dieselbe Datei schreiben. Nach dem ersten Besuch funktioniert sie auch ohne Verbindung. Datenbank-Spielstände, Flash-Spielstände und manche komprimierten Spielstände (darunter Palworld und Hogwarts Legacy) brauchen die Download-Version.
+<a href="{0}">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Database saves, Flash saves, some compressed saves (Palworld and Hogwarts Legacy among them) and files over 512 MB need the download.
+= <a href="{0}">Die Browser-Version</a> kann deine Ordner nicht nach Spielständen durchsuchen und sie nicht sichern. Öffne den Spielstand also selbst und behalte eine Kopie. Beim Speichern wird die bearbeitete Datei heruntergeladen. In Chrome und Edge kann sie stattdessen in dieselbe Datei schreiben. Nach dem ersten Besuch funktioniert sie auch ohne Verbindung. Datenbank-Spielstände, Flash-Spielstände, manche komprimierten Spielstände (darunter Palworld und Hogwarts Legacy) und Dateien über 512 MB brauchen die Download-Version.
 
 Keep them to single-player. In online or multiplayer modes an edited save can break the game's rules or get your account flagged.
 = Nur im Einzelspielermodus. In Online- oder Mehrspielermodi kann ein bearbeiteter Spielstand gegen die Regeln des Spiels verstoßen oder dein Konto auffällig machen.

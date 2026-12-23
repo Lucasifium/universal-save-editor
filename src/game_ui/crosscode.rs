@@ -101,7 +101,7 @@ fn counts(ui: &mut Ui, cx: &mut GameCtx, player: &str, id: &str, kinds: &[Kind],
                 for (i, have) in &rows[range] {
                     cx.label_as_is(ui, i.1, &format!("{player}/items/{}", i.0));
                     let mut n = *have;
-                    let r = ui.push_id(i.0, |ui| ui.add_sized([60.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut n).range(0..=MOST).clamp_existing_to_range(false).speed(0.2))).inner;
+                    let r = ui.push_id(i.0, |ui| crate::widgets::drag_sized(ui, [60.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut n).range(0..=MOST).clamp_existing_to_range(false).speed(0.2))).inner;
                     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, format!("{}, {}", i.1, tr("Count"))));
                     if n != *have && !super::only_left(&r, *have as f64, n as f64, MOST as f64, 0) {
                         set_count(cx, player, i.0, n);

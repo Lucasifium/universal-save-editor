@@ -270,11 +270,8 @@ Save, then load the save in your game. In the browser version, keep a copy of th
 What else it does
 = そのほかの機能
 
-How games are checked
-= ゲームの確認方法
-
-{0} game screens have been tried on real saves from public collections: opened, changed, written and read back.
-= {0}個のゲーム画面を、公開されている実際のセーブデータで試しています（開く、変更する、書き込む、読み直す）。
+Did it work for you?
+= うまくいきましたか？
 
 When you try an edit in your game, the form at the end of that game's page lets you tell us whether it worked.
 = ゲームで編集を試したら、そのゲームのページの最後にあるフォームで、うまくいったかどうか教えてください。
@@ -291,8 +288,8 @@ FAQ
 What can't the browser version do?
 = ブラウザー版でできないことは？
 
-<a href="{0}">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Database saves, Flash saves and some compressed saves (Palworld and Hogwarts Legacy among them) need the download.
-= <a href="{0}">ブラウザー版</a>はフォルダーからセーブデータを探したり、バックアップを取ったりできないので、セーブデータは自分で開き、コピーを取っておいてください。保存すると編集したファイルがダウンロードされます。ChromeとEdgeでは同じファイルに書き込むこともできます。一度開けば、その後は接続なしでも使えます。データベース形式のセーブ、Flash のセーブ、一部の圧縮されたセーブ（Palworld や Hogwarts Legacy など）にはダウンロード版が必要です。
+<a href="{0}">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Database saves, Flash saves, some compressed saves (Palworld and Hogwarts Legacy among them) and files over 512 MB need the download.
+= <a href="{0}">ブラウザー版</a>はフォルダーからセーブデータを探したり、バックアップを取ったりできないので、セーブデータは自分で開き、コピーを取っておいてください。保存すると編集したファイルがダウンロードされます。ChromeとEdgeでは同じファイルに書き込むこともできます。一度開けば、その後は接続なしでも使えます。データベース形式のセーブ、Flash のセーブ、一部の圧縮されたセーブ（Palworld や Hogwarts Legacy など）、512 MB を超えるファイルにはダウンロード版が必要です。
 
 Keep them to single-player. In online or multiplayer modes an edited save can break the game's rules or get your account flagged.
 = シングルプレイだけで使ってください。オンラインやマルチプレイのモードでは、編集したセーブデータがゲームのルールに反したり、アカウントが目を付けられたりすることがあります。

@@ -1,6 +1,6 @@
 # Universal Save Editor
 
-A free save editor and save manager for 1100+ PC games, with no ads or tracking. Download it and it works offline, or use the browser version. It is written in Rust, and nothing you open is uploaded.
+A free save editor and save manager for 1250+ PC games, with no ads or tracking. Download it and it works offline, or use the browser version. It is written in Rust, and nothing you open is uploaded.
 
 [![Latest release](https://img.shields.io/github/v/release/Lucasifium/universal-save-editor)](../../releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Lucasifium/universal-save-editor/total)](../../releases)
@@ -34,6 +34,7 @@ The builds are not code-signed yet, so Windows SmartScreen may warn about a new 
 - Searches saves it doesn't know for a number of any type, and narrows the results with a second save.
 - Opens several saves in tabs, and copies values from one to another.
 - Runs from the command line for scripts and batch edits.
+- Reads saves from common game engines, among them RPG Maker, Ren'Py, Unity, Unreal Engine, Godot, GameMaker, KiriKiri, Twine, TyranoScript and Naninovel.
 - Comes in 13 languages: English, German, Spanish, French, Italian, Polish, Turkish, Russian, Brazilian Portuguese, Japanese, Korean and Chinese (simplified and traditional).
 
 More detail is in the [reference](help/reference.md).
@@ -51,9 +52,9 @@ More detail is in the [reference](help/reference.md).
 
 The full list, with what each screen edits, is in **[GAMES.md](GAMES.md)**. Every game also has a page on the [website](https://universalsaveeditor.com/#games).
 
-## How games are checked
+## Did it work for you?
 
-Screens are tested on real saves of the game: the editor opens a public save, changes values, writes it and reads it back. 643 of the 693 game screens have such a save so far. If an edit worked or didn't work for you in the game, [tell me](https://github.com/Lucasifium/universal-save-editor/issues/new?template=worked-in-game.yml). No save is sent.
+If an edit worked or didn't work for you in the game, [tell me](https://github.com/Lucasifium/universal-save-editor/issues/new?template=worked-in-game.yml). No save is sent.
 
 Editing is meant for single-player games. Don't use edited saves online or in multiplayer, and back up your saves first.
 

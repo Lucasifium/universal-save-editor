@@ -114,6 +114,12 @@ pub(super) fn elder_scrolls(ui: &mut Ui, cx: &mut GameCtx, morrowind: bool) {
     });
 }
 
+/// Starfield: the carried items and the ones that can be added.
+pub(super) fn starfield(ui: &mut Ui, cx: &mut GameCtx) {
+    grouped(ui, cx, tr("Inventory"), "/Items", tr("How many of each item the character carries. Weapons, apparel, books, keys, quest items and items from mods are shown but can't be changed."));
+    grouped(ui, cx, tr("Add items"), "/Add items", tr("Base-game items the character doesn't carry. Set a count and save; the items join the inventory."));
+}
+
 /// Every scalar value of an object, as a grid spread over columns.
 fn object_columns(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, label: impl Fn(&str) -> String) {
     let ks: Vec<String> = keys(cx, base).into_iter().filter(|k| !matches!(cx.get(&join(base, k)), Some(Value::Object(_) | Value::Array(_)))).collect();
@@ -421,14 +427,14 @@ fn hades_more(ui: &mut Ui, cx: &mut GameCtx, two: bool, accent: Color32) {
             ui.set_min_width(ui.available_width());
             // A long (translated) name or heading wraps on a phone instead of pushing the boxes past the edge.
             let names_w = (ui.available_width() - 220.0).max(110.0);
-            egui::Grid::new("hades_arcana").num_columns(3).striped(true).spacing([18.0, 4.0]).max_col_width(names_w).show(ui, |ui| {
+            egui::Grid::new("hades_arcana").num_columns(3).striped(true).spacing([12.0, 4.0]).max_col_width(names_w).show(ui, |ui| {
                 ui.strong(tr("Card"));
                 ui.strong(tr("Rank"));
                 ui.strong(tr("Unlocked"));
                 ui.end_row();
                 for (name, level, unlocked) in &cards {
                     cx.label(ui, name, level);
-                    cx.compact(ui, level, 70.0);
+                    cx.compact(ui, level, 36.0);
                     // A card not unlocked yet has no such entry; the save can still be given one.
                     let unlocked = if cx.get(unlocked).is_some() { unlocked.clone() } else { join("/Unlocks/Arcana", name) };
                     if cx.get(&unlocked).is_some() {
@@ -720,7 +726,7 @@ pub fn balatro(ui: &mut Ui, cx: &mut GameCtx) {
             ("Hands left", "/GAME/current_round/hands_left".into()),
             ("Discards left", "/GAME/current_round/discards_left".into()),
             ("Reroll cost", "/GAME/current_round/reroll_cost".into()),
-            ("Interest cap", join(g, "interest_cap")),
+            (tx("Interest cap"), join(g, "interest_cap")),
             ("Joker slots", "/cardAreas/jokers/config/card_limit".into()),
             ("Consumable slots", "/cardAreas/consumeables/config/card_limit".into()),
         ]);
@@ -912,19 +918,30 @@ pub fn balatro_meta(ui: &mut Ui, cx: &mut GameCtx) {
                 }
             }
         });
-        egui::ScrollArea::vertical().show_list(ui, ("bal_meta", t), 320.0, |ui| {
-            for (k, v) in &m {
-                let p = format!("{base}/{}", pointer_escape(k));
-                let mut b = v.as_bool().unwrap_or(false);
-                let name = balatro_name(k);
-                let text = if cx.modified(&p) { RichText::new(&name).color(crate::theme::fg(ui, crate::theme::MODIFIED)) } else { RichText::new(&name) };
-                ui.horizontal(|ui| {
-                    if widgets::checkbox(ui, &mut b, text).changed() {
-                        cx.set(&p, Value::Bool(b));
+        // By kind, and A to Z within it.
+        let q = super::simple::filter(ui, "bal_meta", m.len());
+        let mut groups = vec![vec![]; BALATRO_KINDS.len() + 1];
+        for id in m.keys() {
+            let name = balatro_name(id);
+            if q.is_empty() || name.to_lowercase().contains(&q) {
+                let kind = BALATRO_KINDS.iter().position(|(prefix, _)| id.starts_with(prefix));
+                groups[kind.unwrap_or(BALATRO_KINDS.len())].push((name, format!("{base}/{}", pointer_escape(id)), id));
+            }
+        }
+        egui::ScrollArea::vertical().show_list(ui, ("bal_meta", t), 420.0, |ui| {
+            for (i, mut rows) in groups.into_iter().enumerate().filter(|(_, g)| !g.is_empty()) {
+                rows.sort();
+                ui.strong(tr_any(BALATRO_KINDS.get(i).map_or(crate::i18n::tx("Other"), |k| k.1)));
+                super::row_columns(ui, 220.0, rows.len(), |ui, range, _| {
+                    for (name, p, id) in &rows[range] {
+                        let mut on = cx.flag(p);
+                        let text = if cx.modified(p) { RichText::new(name).color(crate::theme::fg(ui, crate::theme::MODIFIED)) } else { RichText::new(name) };
+                        if widgets::checkbox(ui, &mut on, text).on_hover_text(id.as_str()).changed() {
+                            cx.set(p, Value::Bool(on));
+                        }
                     }
-                    // The id stays beside it: the note below explains the prefixes.
-                    ui.weak(k); // i18n-ok: the game's own id
                 });
+                ui.add_space(6.0);
             }
         });
         ui.weak(match t {
@@ -932,9 +949,22 @@ pub fn balatro_meta(ui: &mut Ui, cx: &mut GameCtx) {
             1 => tr("A ticked entry is discovered, so it shows in the collection instead of as a question mark."),
             _ => tr("A ticked entry has had its \"new\" badge seen, so the badge is gone."),
         });
-        ui.weak(tr("Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables, tag_ tags). Only entries already in the file are listed; the game adds the rest when it saves."));
+        ui.weak(tr("Only entries already in the file are listed. The game adds the rest when it saves."));
     });
 }
+
+/// What the ids of Balatro's collection start with. "bl_" is told from "b_" by its underscore.
+const BALATRO_KINDS: [(&str, &str); 9] = [
+    ("j_", "Jokers"),
+    ("b_", "Decks"),
+    ("v_", crate::i18n::tx("Vouchers")),
+    ("c_", "Consumables"),
+    ("tag_", crate::i18n::tx("Tags")),
+    ("bl_", crate::i18n::tx("Blinds")),
+    ("e_", crate::i18n::tx("Editions")),
+    ("m_", crate::i18n::tx("Enhancements")),
+    ("p_", crate::i18n::tx("Booster packs")),
+];
 
 /// A readable name for one of Balatro's ids: "j_greedy_joker" reads "Greedy Joker".
 fn balatro_name(id: &str) -> String {
@@ -1011,7 +1041,7 @@ fn onimusha_add_material(ui: &mut Ui, cx: &mut GameCtx, items: &str, slot: usize
                 ui.selectable_value(&mut pick, *m, *n);
             }
         });
-        ui.add(egui::DragValue::new(&mut count).range(1..=ONIMUSHA_CAP));
+        crate::widgets::drag(ui, egui::DragValue::new(&mut count).range(1..=ONIMUSHA_CAP));
         add = ui
             .add_enabled(!free.is_empty(), egui::Button::new(tr("Add")))
             .on_hover_text(tr("Adds it on hand, in the next unused entry of the item list, as if just picked up."))
@@ -1048,7 +1078,7 @@ fn percent_box(ui: &mut Ui, cx: &mut GameCtx, p: &str, name: &str) {
         ui.scope(|ui| {
             ui.visuals_mut().override_text_color = Some(color);
             let drag = egui::DragValue::new(&mut pct).range(0.0..=100.0).clamp_existing_to_range(false).max_decimals(1).suffix("%");
-            let r = ui.add_enabled(editable, drag);
+            let r = ui.add_enabled_ui(editable, |ui| crate::widgets::drag(ui, drag)).inner;
             r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, editable, name));
             if r.changed() && percent_changed(v, pct) {
                 cx.set(p, Value::from(pct.clamp(0.0, 100.0) / 100.0));
@@ -1120,7 +1150,7 @@ pub fn onimusha(ui: &mut Ui, cx: &mut GameCtx) {
         let sub = cx.text(&format!("{base}/{i}/Subtitle")).unwrap_or_default();
         let place = sub.split('\t').nth(1).filter(|s| !s.is_empty());
         match place {
-            Some(p) => trf("Slot {0} \u{2014} {1}", &[&(i + 1), &p]),
+            Some(p) => trf("Slot {0}: {1}", &[&(i + 1), &p]),
             None if i + 1 == count => tr("Autosave").to_string(),
             None => trf("Slot {0}", &[&(i + 1)]),
         }
@@ -1265,7 +1295,7 @@ pub fn onimusha(ui: &mut Ui, cx: &mut GameCtx) {
     });
     onimusha_appearances(ui, cx);
     ui.add_space(4.0);
-    ui.weak(tr("Each save slot is edited separately; the game keeps the slot you load. Item and equipment names aren't known yet \u{2014} the Values tab lists everything."));
+    ui.weak(tr("Each save slot is edited separately; the game keeps the slot you load. Item and equipment names aren't known yet; the Values tab lists everything."));
 }
 
 /// Stellaris, Hearts of Iron IV and other Paradox text saves.
