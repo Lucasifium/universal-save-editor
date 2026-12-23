@@ -1,0 +1,26 @@
+name = "Tharsis"
+tab = "Mission"
+accent = [180, 80, 40]
+kind = ".NET BinaryFormatter (SaveData)"
+markers = ["/progress/cannibalismSupplies", "/progress/astronaut0"]
+subtitle = '''savedata.sav from Steam\userdata\<account>\323060\remote. Supplies, hull and research, and the health, dice and stress of the crew. Close the game first.'''
+tiles = [
+    ["Supplies", "/progress/supplies"],
+    ["Hull", "/progress/hull"],
+]
+
+[[sections]]
+title = "Ship"
+rows = [
+    ["Supplies", "/progress/supplies"],
+    ["Hull", "/progress/hull"],
+    ["Maximum hull", "/progress/maxHull"],
+    ["Research", "/progress/research"],
+    ["Turn", "/progress/numTurns"],
+]
+
+[[tables]]
+title = "Crew"
+path = "/progress/*?version=2"
+name = ["/firstName"]
+cols = [["Health", "/health"], ["Maximum health", "/maxHealth"], ["Dice", "/ap"], ["Maximum dice", "/maxAp"], ["Stress", "/stress"]]

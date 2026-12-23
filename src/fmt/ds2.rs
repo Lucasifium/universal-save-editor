@@ -136,11 +136,11 @@ pub fn unpack(d: &[u8]) -> Option<(Wrap, Vec<u8>)> {
 
 /// The MD5 of the data block (first byte XOR 6) at 0x1EC, when the game data has one.
 fn fix_md5(p: &mut [u8]) {
-    if p.len() < 0x200 || !p.starts_with(b"v") {
+    if p.len() < 0x200 {
         return;
     }
     let n = u32::from_le_bytes(p[0x1FC..0x200].try_into().unwrap()) as usize;
-    if 0x200usize.saturating_add(n) > p.len() {
+    if n == 0 || 0x200usize.saturating_add(n) > p.len() {
         return;
     }
     use md5::Digest;
@@ -309,8 +309,9 @@ fn sections(p: &[u8]) -> Option<Vec<(u32, usize, usize)>> {
     Some(out)
 }
 
+/// Some copies of the game leave the version text empty.
 pub fn looks_data(p: &[u8]) -> bool {
-    p.len() > 0x200 && p.starts_with(b"v") && p[1].is_ascii_digit() && sections(p).is_some()
+    p.len() > 0x200 && (p.starts_with(b"v") && p[1].is_ascii_digit() || p[..0x20].iter().all(|&b| b == 0)) && sections(p).is_some()
 }
 
 pub fn parse(p: &[u8]) -> Result<TreeDoc, String> {
@@ -319,7 +320,9 @@ pub fn parse(p: &[u8]) -> Result<TreeDoc, String> {
     let u32_at = |at: usize| u32::from_le_bytes(p[at..at + 4].try_into().unwrap());
     let mut b = Builder::new(p);
     let version = String::from_utf8_lossy(&p[..32]).trim_end_matches('\0').to_string();
-    b.info(&["Save", "Game version"], version);
+    if !version.is_empty() {
+        b.info(&["Save", "Game version"], version);
+    }
     let secs_played = f64::from_le_bytes(p[0x178..0x180].try_into().unwrap());
     if secs_played.is_finite() && secs_played >= 0.0 {
         let s = secs_played as u64;
@@ -335,9 +338,9 @@ pub fn parse(p: &[u8]) -> Result<TreeDoc, String> {
     }
     if let Some((at, end)) = sec(0x2026_59D5).filter(|(a, e)| e - a >= 48) {
         let _ = end;
-        b.ranged(&["Likes", "From NPCs"], at + 4, Kind::U32, 0, 99_999_999);
-        b.ranged(&["Likes", "From other porters"], at + 12, Kind::U32, 0, 99_999_999);
-        b.ranged(&["Likes", "Given"], at + 44, Kind::U32, 0, 99_999_999);
+        b.ranged(&["Likes", "From NPCs"], at + 4, Kind::U32, 0, 999_999_999);
+        b.ranged(&["Likes", "From other porters"], at + 12, Kind::U32, 0, 999_999_999);
+        b.ranged(&["Likes", "Given"], at + 44, Kind::U32, 0, 999_999_999);
     }
     // Facilities: 112-byte records from +106: u32 code, u16 index, u16 connection level; the six
     // material stocks (u32, 8 bytes apart) start 96 bytes before the code.
@@ -451,6 +454,10 @@ pub(crate) mod tests {
         fix_md5(&mut check);
         assert_eq!(check, back);
         assert_ne!(back[0x1EC..0x1FC], plain[0x1EC..0x1FC]);
+        // The same save without its version text.
+        let mut bare = plain.clone();
+        bare[..0x20].fill(0);
+        assert!(looks_data(&bare) && parse(&bare).unwrap().view.pointer("/Save/Game version").is_none());
     }
 
     /// `SAVE_EDITOR_DS2=<save>.dat`: unpacks, checks the MD5 and the round trip, prints what's read.

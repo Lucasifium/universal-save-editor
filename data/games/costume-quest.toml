@@ -1,0 +1,32 @@
+name = "Costume Quest"
+tab = "Party"
+accent = [230, 120, 30]
+kind = "Costume Quest save"
+markers = ["/Experience"]
+subtitle = '''CQ_save_0 from %LOCALAPPDATA%\Doublefine\CostumeQuest. Candy, experience, battle stamps, costume patterns and costume pieces. Close the game first.'''
+tiles = [
+    ["Candy", "/Candy"],
+    ["Experience", "/Experience"],
+]
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Candy", "/Candy"],
+    ["Experience", "/Experience"],
+]
+
+[[tables]]
+title = "Battle stamps"
+path = "/Battle stamps"
+cols = [["Owned", "/Owned"]]
+
+[[tables]]
+title = "Costume patterns"
+path = "/Costume patterns"
+cols = [["Owned", "/Owned"]]
+
+[[tables]]
+title = "Costume pieces"
+path = "/Costume pieces"
+cols = [["Owned", "/Owned"]]

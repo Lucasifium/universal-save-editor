@@ -1,0 +1,32 @@
+name = "Costume Quest 2"
+tab = "Party"
+accent = [120, 70, 180]
+kind = "Costume Quest 2 save"
+markers = ["/Experience"]
+subtitle = '''auto.sav from %APPDATA%\Doublefine\CostumeQuest2. Candy, experience, costume patterns, pieces and upgrades. Close the game first.'''
+tiles = [
+    ["Candy", "/Candy"],
+    ["Experience", "/Experience"],
+]
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Candy", "/Candy"],
+    ["Experience", "/Experience"],
+]
+
+[[tables]]
+title = "Costume patterns"
+path = "/Costume patterns"
+cols = [["Owned", "/Owned"]]
+
+[[tables]]
+title = "Costume pieces"
+path = "/Costume pieces"
+cols = [["Owned", "/Owned"]]
+
+[[tables]]
+title = "Costume upgrades"
+path = "/Costume upgrades"
+cols = [["Owned", "/Owned"]]

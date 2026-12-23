@@ -1,0 +1,22 @@
+name = "Crying Suns"
+tab = "Run"
+accent = [60, 100, 160]
+kind = "JSON"
+markers = ["/scrapAmount", "/commandoAmount"]
+subtitle = '''runstate_data (one folder per slot) from AppData\LocalLow\Alt Shift\Crying Suns\saves\save<N>. Scrap, Neo-N and commandos of the current run. Close the game first.'''
+tiles = [
+    ["Scrap", "/scrapAmount"],
+    ["Neo-N", "/fuelAmount"],
+    ["Commandos", "/commandoAmount"],
+]
+
+[[sections]]
+title = "Run"
+rows = [
+    ["Scrap", "/scrapAmount"],
+    ["Neo-N", "/fuelAmount"],
+    ["Commandos", "/commandoAmount"],
+    ["Sector", "/sectorNumber"],
+    ["Chapter", "/chapterNumber"],
+    ["Fights won", "/fightWonCount"],
+]

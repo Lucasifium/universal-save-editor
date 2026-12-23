@@ -1,0 +1,20 @@
+name = "Cryptark"
+tab = "Campaign"
+accent = [40, 130, 110]
+kind = "XML"
+markers = ["/Campaign/Money", "/Campaign/ResupplyCosts", "/Campaign/MothershipBeat"]
+subtitle = '''Campaign-<number>.sav from <game folder>\Content\SavedGames. Money, wave, total revenue, kills and deaths. Close the game first.'''
+tiles = [
+    ["Money", "/Campaign/Money"],
+    ["Wave", "/Campaign/WaveNumber"],
+]
+
+[[sections]]
+title = "Campaign"
+rows = [
+    ["Money", "/Campaign/Money"],
+    ["Wave", "/Campaign/WaveNumber"],
+    ["Total revenue", "/Campaign/TotalRevenue"],
+    ["Kills", "/Campaign/Kills"],
+    ["Deaths", "/Campaign/Deaths"],
+]

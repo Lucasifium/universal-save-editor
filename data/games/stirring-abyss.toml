@@ -1,0 +1,24 @@
+name = "Stirring Abyss"
+tab = "Mission"
+accent = [40, 90, 120]
+kind = ".NET BinaryFormatter (SaveData)"
+markers = ["/genData/marrow", "/SavedActiveCharacterData"]
+subtitle = '''<name>.binary from Documents\My Games\Stirring Abyss. Marrow, clues and supplies, and the level, health, sanity and attributes of every diver. Close the game first.'''
+tiles = [
+    ["Marrow", "/genData/marrow"],
+    ["Clues", "/genData/clues"],
+    ["Supplies", "/genData/supplies"],
+]
+
+[[sections]]
+title = "Submarine"
+rows = [
+    ["Marrow", "/genData/marrow"],
+    ["Clues", "/genData/clues"],
+    ["Supplies", "/genData/supplies"],
+]
+
+[[tables]]
+title = "Divers"
+path = "/SavedActiveCharacterData"
+cols = [["Level", "/level"], ["Experience", "/experience"], ["Health", "/health"], ["Sanity", "/sanity"], ["Strength", "/str"], ["Agility", "/agi"], ["Insight", "/ins"], ["Endurance", "/end"]]
