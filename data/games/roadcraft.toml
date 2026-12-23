@@ -1,0 +1,37 @@
+name = "RoadCraft"
+tab = "Company"
+accent = [230, 150, 50]
+kind = "JSON"
+markers = ["/SslValue/recoveryCoins", "/SslValue/roadPlanBuiltRoads"]
+subtitle = '''CompleteSave from %LOCALAPPDATA%\Saber\RoadCraftGame\storage\steam\user\<account>\Main\save\SLOT_<number>. Company name, money, company experience, recovery coins of every map and statistics. Close the game first.'''
+tiles = [
+    ["Money", "/SslValue/money"],
+    ["Company experience", "/SslValue/xp"],
+    ["Company", "/SslValue/companyName"],
+]
+
+[[sections]]
+title = "Company"
+rows = [
+    ["Company name", "/SslValue/companyName"],
+    ["Money", "/SslValue/money"],
+    ["Company experience", "/SslValue/xp"],
+]
+
+[[sections]]
+title = "Statistics"
+rows = [
+    ["Distance driven", "/SslValue/totalDistance"],
+    ["Asphalt paved", "/SslValue/asphaltPaved"],
+    ["Roads built", "/SslValue/roadPlanBuiltRoads"],
+    ["Bridges built", "/SslValue/profileStatistics/bridgesBuilt"],
+    ["Vehicles owned", "/SslValue/profileStatistics/vehiclesOwned"],
+    ["Resources recycled", "/SslValue/profileStatistics/resourcesRecycled"],
+    ["Money earned", "/SslValue/profileStatistics/totalMoneyEarned"],
+]
+
+[[tables]]
+title = "Recovery coins"
+path = "/SslValue/recoveryCoins"
+names = [["rb_map_01_storm_preparation", "Storm preparation"], ["rb_map_07_rail_failure", "Rail failure"], ["rb_map_08_contamination", "Contamination"], ["*", "words"]]
+cols = [["Coins", ""]]

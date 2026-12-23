@@ -1,0 +1,15 @@
+name = "Solitairica"
+tab = "Profile"
+accent = [120, 90, 170]
+kind = "Unreal Engine save (Profile)"
+markers = ["/WildstoneCount", "/UniquePosturesBattled"]
+subtitle = '''Profile.sav from %LOCALAPPDATA%\Solitairica\Saved\SaveGames. Wildstones, which buy new decks and upgrades. Close the game first.'''
+tiles = [
+    ["Wildstones", "/WildstoneCount"],
+]
+
+[[sections]]
+title = "Profile"
+rows = [
+    ["Wildstones", "/WildstoneCount"],
+]

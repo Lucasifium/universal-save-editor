@@ -1,0 +1,31 @@
+name = "Dandara: Trials of Fear Edition"
+tab = "Dandara"
+accent = [240, 150, 60]
+kind = ".NET BinaryFormatter (SaveManager+SaveState)"
+markers = ["/savedObjects/PlayerController.PlayerState/currentMoney", "/savedObjects/PlayerController.PlayerState/currentAmmo"]
+subtitle = '''Slot1.banana from AppData\LocalLow\Long Hat House\Dandara. Pleas of the Salt, health, energy and flasks. Close the game first.'''
+tiles = [
+    ["Pleas of the Salt", "/savedObjects/PlayerController.PlayerState/currentMoney"],
+    ["Health", "/savedObjects/PlayerController.PlayerState/currentHealth"],
+]
+
+[[sections]]
+title = "Dandara"
+rows = [
+    ["Pleas of the Salt", "/savedObjects/PlayerController.PlayerState/currentMoney"],
+    ["Health", "/savedObjects/PlayerController.PlayerState/currentHealth"],
+    ["Max health", "/savedObjects/PlayerController.PlayerState/maxHealth"],
+    ["Energy", "/savedObjects/PlayerController.PlayerState/currentAmmo"],
+    ["Max energy", "/savedObjects/PlayerController.PlayerState/maxAmmo"],
+]
+
+[[sections]]
+title = "Flasks"
+rows = [
+    ["Health flasks", "/savedObjects/InventoryItemPU_HealthFlask/itemCount"],
+    ["Most health flasks", "/savedObjects/InventoryItemPU_HealthFlask/itemMax"],
+    ["Health flask level", "/savedObjects/InventoryItemPU_HealthFlask/level"],
+    ["Energy flasks", "/savedObjects/InventoryItemPU_ManaFlask/itemCount"],
+    ["Most energy flasks", "/savedObjects/InventoryItemPU_ManaFlask/itemMax"],
+    ["Energy flask level", "/savedObjects/InventoryItemPU_ManaFlask/level"],
+]
