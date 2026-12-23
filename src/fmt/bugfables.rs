@@ -2,36 +2,76 @@
 //! character is the save's character XOR 543. The plain text is 18 lines (header, party, global
 //! values, medal shops, quests, items, medals, …) of `,` and `@` separated values.
 //!
-//! The line order and field order follow aldelaro5/Bug-Fables-Save-Editor (MIT; see
-//! THIRD_PARTY_NOTICES.md). Only the values shown are rewritten; every other character is kept.
+//! The line order, the field order and the names follow aldelaro5/Bug-Fables-Save-Editor (MIT; see
+//! THIRD_PARTY_NOTICES.md). Only the values that change are rewritten; every other character is kept.
 
-use serde_json::{json, Map, Value};
+use super::fields::{Builder, Checksum, Choices};
+use crate::tree::TreeDoc;
+use serde_json::Value;
+use std::sync::{Arc, OnceLock};
 
+pub const KIND: &str = "Bug Fables save";
 const KEY: u32 = 543;
-const GAME: &str = "Bug Fables";
 
-/// Line 2 (global values): (JSON key, index). Index 6 and 7 are the map and area, 15 the icon.
-const GLOBAL: [(&str, usize); 13] = [
-    ("Rank", 0),
-    ("Experience", 1),
-    ("Experience needed", 2),
-    ("Max TP", 3),
-    ("TP", 4),
-    ("Berries", 5),
-    ("MP", 8),
-    ("Max MP", 9),
-    ("Inventory slots", 10),
-    ("Storage slots", 11),
-    ("Play time (hours)", 12),
-    ("Play time (minutes)", 13),
-    ("Play time (seconds)", 14),
+const PARTY: usize = 1;
+const GLOBAL: usize = 2;
+const ITEMS: usize = 6;
+const MEDALS: usize = 7;
+const LIBRARY: usize = 10;
+
+/// Values of the global line: (panel, name, index, highest). Index 6 and 7 are the map and area, 15 the icon.
+const GLOBALS: [(&str, &str, usize, i64); 13] = [
+    ("Bug Fables", "Berries", 5, 999),
+    ("Bug Fables", "Rank", 0, 27),
+    ("Bug Fables", "Experience", 1, 9999),
+    ("Bug Fables", "Experience needed", 2, 9999),
+    ("Bug Fables", "TP", 4, 999),
+    ("Bug Fables", "Max TP", 3, 999),
+    ("Bug Fables", "MP", 8, 999),
+    ("Bug Fables", "Max MP", 9, 999),
+    ("Bug Fables", "Inventory slots", 10, 99),
+    ("Bug Fables", "Storage slots", 11, 99),
+    ("Play time", "Hours", 12, 99_999),
+    ("Play time", "Minutes", 13, 59),
+    ("Play time", "Seconds", 14, 59),
 ];
 
-/// Line 1, one `@` entry per member: (JSON key, index). Index 0 is the member's id.
-const MEMBER: [(&str, usize); 7] =
-    [("HP", 1), ("Max HP", 2), ("Base HP", 3), ("Attack", 4), ("Base attack", 5), ("Defense", 6), ("Base defense", 7)];
-
+/// One `@` entry per member on the party line. Index 0 is the member's id.
+const MEMBER: [&str; 7] = ["HP", "Max HP", "Base HP", "Attack", "Base attack", "Defense", "Base defense"];
 const NAMES: [&str; 3] = ["Vi", "Kabbu", "Leif"];
+
+/// The two bags: (panel, which list of the items line, index of its size on the global line).
+const BAGS: [(&str, usize, usize); 2] = [("Carried", 0, 10), ("Stored", 2, 11)];
+const EMPTY: &str = "Empty";
+
+/// Sections of the library whose names are known: (panel, section, kind of name).
+const BOOKS: [(&str, usize, &str); 2] = [("Discoveries", 0, "discovery"), ("Recipes", 2, "recipe")];
+
+struct Name {
+    kind: &'static str,
+    id: i64,
+    name: &'static str,
+    /// Food and battle items, which can be put in a bag at any time.
+    free: bool,
+}
+
+fn names() -> &'static [Name] {
+    static V: OnceLock<Vec<Name>> = OnceLock::new();
+    V.get_or_init(|| {
+        crate::packed_text!("fmt/data/bugfables.tsv")
+            .lines()
+            .filter(|l| !l.starts_with('#'))
+            .filter_map(|l| {
+                let mut f = l.split('\t');
+                Some(Name { kind: f.next()?, id: f.next()?.parse().ok()?, name: f.next()?, free: f.next().is_some() })
+            })
+            .collect()
+    })
+}
+
+fn item(id: i64) -> String {
+    names().iter().find(|n| n.kind == "item" && n.id == id).map_or_else(|| format!("Item {id}"), |n| n.name.to_string())
+}
 
 fn xor(text: &str) -> Option<String> {
     text.chars().map(|c| char::from_u32(c as u32 ^ KEY)).collect()
@@ -41,128 +81,213 @@ fn int(t: &str) -> Option<i64> {
     t.trim().parse().ok()
 }
 
-fn member(id: i64) -> String {
-    usize::try_from(id).ok().and_then(|i| NAMES.get(i)).map_or_else(|| format!("Member {id}"), |n| n.to_string())
-}
-
-/// The plain save text and the values shown, when `data` is a PC save.
-pub fn open(data: &[u8]) -> Option<(Vec<u8>, Vec<u8>)> {
+/// The plain save text, when `d` is a PC save.
+fn plain(d: &[u8]) -> Option<String> {
     // The text starts with the player's X position: a digit or '-' (0x30..0x39, 0x2D XOR 543).
-    let first = std::str::from_utf8(data.get(..2)?).ok()?.chars().next()? as u32 ^ KEY;
+    let first = std::str::from_utf8(d.get(..2)?).ok()?.chars().next()? as u32 ^ KEY;
     if !(first == 0x2D || (0x30..=0x39).contains(&first)) {
         return None;
     }
-    let plain = xor(std::str::from_utf8(data).ok()?)?;
-    let lines: Vec<&str> = plain.split('\n').collect();
-    if lines.len() < 18 || lines[0].split(',').count() != 10 {
-        return None;
-    }
-    let global: Vec<&str> = lines[2].split(',').collect();
-    if global.len() != 16 || global.iter().any(|t| int(t).is_none()) {
-        return None;
-    }
-    let mut g = Map::new();
-    for (k, i) in GLOBAL {
-        g.insert(k.into(), json!(int(global[i])?));
-    }
-    let mut party = vec![];
-    for m in lines[1].split('@') {
-        let f: Vec<&str> = m.split(',').collect();
-        if f.len() != 8 || f.iter().any(|t| int(t).is_none()) {
-            return None;
-        }
-        let id = int(f[0])?;
-        let mut o = Map::new();
-        o.insert("Member".into(), json!(member(id)));
-        for (k, i) in MEMBER {
-            o.insert(k.into(), json!(int(f[i])?));
-        }
-        party.push(Value::Object(o));
-    }
-    let js = serde_json::to_vec_pretty(&json!({ GAME: Value::Object(g), "Party": party })).ok()?;
-    Some((plain.into_bytes(), js))
+    let text = xor(std::str::from_utf8(d).ok()?)?;
+    let lines: Vec<&str> = text.split('\n').collect();
+    let whole = |l: &str, n: usize| l.split(',').count() == n && l.split(',').all(|t| int(t).is_some());
+    let fits = lines.len() >= 18 && lines[0].split(',').count() == 10 && whole(lines[GLOBAL], 16) && lines[PARTY].split('@').all(|m| whole(m, 8));
+    fits.then_some(text)
 }
 
-/// Writes `tok` again only when the value really changed.
-fn patch(tok: &mut String, new: Option<&Value>) {
-    if let Some(n) = new.and_then(Value::as_i64) {
-        if int(tok) != Some(n) {
-            *tok = n.clamp(i64::from(i32::MIN), i64::from(i32::MAX)).to_string();
-        }
-    }
+pub fn looks(d: &[u8]) -> bool {
+    plain(d).is_some()
 }
 
-pub fn pack(plain: &[u8], json: &[u8]) -> Result<Vec<u8>, String> {
-    let text = std::str::from_utf8(plain).map_err(|e| e.to_string())?;
-    let v: Value = serde_json::from_slice(json).map_err(|e| e.to_string())?;
+/// The filled slots move up, as the game keeps them.
+fn moved_up(view: &Value) -> Value {
+    let mut v = view.clone();
+    for (bag, ..) in BAGS {
+        let Some(Value::Object(rows)) = v.get_mut("Items") else { continue };
+        let mut slots: Vec<&mut Value> = rows.values_mut().filter_map(|r| r.get_mut(bag)).collect();
+        let full: Vec<Value> = slots.iter().filter(|s| ***s != EMPTY).map(|s| (**s).clone()).collect();
+        for (i, s) in slots.iter_mut().enumerate() {
+            **s = full.get(i).cloned().unwrap_or_else(|| EMPTY.into());
+        }
+    }
+    v
+}
+
+pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+    let bad = "not a Bug Fables save";
+    let text = plain(d).ok_or(bad)?;
+    let lines: Vec<&str> = text.split('\n').collect();
+    let mut b = Builder::new(d);
+    let global: Vec<i64> = lines[GLOBAL].split(',').filter_map(int).collect();
+    for (panel, name, i, most) in GLOBALS {
+        b.count(&[panel, name], global[i], 0, most.max(global[i]), format!("{GLOBAL} 0 {i}"));
+    }
+    for (m, line) in lines[PARTY].split('@').enumerate() {
+        let f: Vec<i64> = line.split(',').filter_map(int).collect();
+        let who = usize::try_from(f[0]).ok().and_then(|i| NAMES.get(i)).map_or_else(|| format!("Member {}", f[0]), |n| n.to_string());
+        for (i, name) in MEMBER.iter().enumerate() {
+            b.count(&["Party", &who, name], f[i + 1], f[i + 1].min(0), 999.max(f[i + 1]), format!("{PARTY} {m} {}", i + 1));
+        }
+    }
+
+    let mut food: Vec<(String, u64)> = names().iter().filter(|n| n.kind == "item" && n.free).map(|n| (n.name.to_string(), n.id as u64)).collect();
+    food.sort();
+    food.insert(0, (EMPTY.into(), 0));
+    let food = Choices::new(&food);
+    let lists: Vec<Vec<i64>> = lines[ITEMS].split('@').map(|l| l.split(',').filter_map(int).collect()).collect();
+    for (bag, list, size) in BAGS {
+        let held = lists.get(list).map_or(&[][..], Vec::as_slice);
+        for n in 0..held.len().max(global[size].clamp(0, 99) as usize) {
+            let now = held.get(n).map_or_else(|| EMPTY.to_string(), |id| item(*id));
+            let slot = format!("Slot {}", n + 1);
+            // Something the story put there stays until it's used in the game.
+            if food.value(&now).is_some() {
+                b.option_from(&["Items", &slot, bag], &food, &now, format!("bag {list} {n}"));
+            } else {
+                b.info(&["Items", &slot, bag], now);
+            }
+        }
+    }
+    for (n, id) in lists.get(1).map_or(&[][..], Vec::as_slice).iter().enumerate() {
+        b.info(&["Items", &format!("Slot {}", n + 1), "Key items"], item(*id));
+    }
+
+    let medals: Vec<(i64, i64)> = lines[MEDALS].split('@').filter_map(|m| m.split_once(',')).filter_map(|(id, on)| Some((int(id)?, int(on)?))).collect();
+    for n in names().iter().filter(|n| n.kind == "medal") {
+        let mut mine = medals.iter().filter(|(id, _)| *id == n.id).peekable();
+        let owned = mine.peek().is_some();
+        // One that is worn can't be taken away.
+        if mine.any(|(_, on)| *on != -2) {
+            b.info(&["Medals", n.name, "Owned"], true);
+        } else {
+            b.choose_at(&["Medals", n.name, "Owned"], owned, format!("medal {}", n.id));
+        }
+    }
+    let books: Vec<Vec<&str>> = lines[LIBRARY].split('@').map(|l| l.split(',').collect()).collect();
+    for (panel, section, kind) in BOOKS {
+        for n in names().iter().filter(|n| n.kind == kind) {
+            if let Some(on) = books.get(section).and_then(|b| b.get(n.id as usize)).filter(|t| matches!(**t, "True" | "False")) {
+                b.choose_at(&[panel, n.name, if panel == "Recipes" { "Learned" } else { "Found" }], *on == "True", format!("{LIBRARY} {section} {}", n.id));
+            }
+        }
+    }
+    b.becomes(moved_up);
+    Ok(b.finish_with(KIND, Checksum::None, Some(write)).with_note(crate::i18n::tx("Close the game first.")))
+}
+
+fn write(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
+    let bad = "That change can't be written to this save";
+    let text = plain(d).ok_or(bad)?;
     let mut lines: Vec<String> = text.split('\n').map(str::to_string).collect();
-    if lines.len() < 3 {
-        return Err("not a Bug Fables save".into());
-    }
-    if let Some(g) = v.get(GAME) {
-        let mut f: Vec<String> = lines[2].split(',').map(str::to_string).collect();
-        for (k, i) in GLOBAL {
-            if let Some(t) = f.get_mut(i) {
-                patch(t, g.get(k));
-            }
-        }
-        lines[2] = f.join(",");
-    }
-    if let Some(p) = v.get("Party").and_then(Value::as_array) {
-        let mut ms: Vec<String> = lines[1].split('@').map(str::to_string).collect();
-        for (m, o) in ms.iter_mut().zip(p) {
-            let mut f: Vec<String> = m.split(',').map(str::to_string).collect();
-            if f.first().and_then(|t| int(t)).map(member) != o.get("Member").and_then(Value::as_str).map(str::to_string) {
-                return Err("The party members can't be renamed or swapped".into());
-            }
-            for (k, i) in MEMBER {
-                if let Some(t) = f.get_mut(i) {
-                    patch(t, o.get(k));
+    let mut bags: Vec<Vec<String>> = lines[ITEMS].split('@').map(|l| l.split(',').filter(|t| !t.is_empty()).map(str::to_string).collect()).collect();
+    let mut moved = false;
+    for (tag, new) in chosen {
+        let tag: Vec<&str> = tag.split(' ').collect();
+        match tag[..] {
+            ["bag", list, slot] => {
+                let id = names().iter().find(|n| n.kind == "item" && n.free && n.name == new).map_or(String::new(), |n| n.id.to_string());
+                let (bag, slot) = (bags.get_mut(list.parse::<usize>().map_err(|_| bad)?).ok_or(bad)?, slot.parse::<usize>().map_err(|_| bad)?);
+                if bag.len() <= slot {
+                    bag.resize(slot + 1, String::new());
                 }
+                bag[slot] = id;
+                moved = true;
             }
-            *m = f.join(",");
+            ["medal", id] => {
+                let mut all: Vec<&str> = lines[MEDALS].split('@').filter(|m| !m.is_empty() && (new == "true" || m.split(',').next() != Some(id))).collect();
+                let add = format!("{id},-2");
+                if new == "true" {
+                    all.push(&add);
+                }
+                lines[MEDALS] = all.join("@");
+            }
+            [line, part, i] => {
+                let at = |t: &str| t.parse::<usize>().map_err(|_| bad.to_string());
+                let line = lines.get_mut(at(line)?).ok_or(bad)?;
+                let mut parts: Vec<String> = line.split('@').map(str::to_string).collect();
+                let part = parts.get_mut(at(part)?).ok_or(bad)?;
+                let mut f: Vec<&str> = part.split(',').collect();
+                *f.get_mut(at(i)?).ok_or(bad)? = match new.as_str() {
+                    "true" => "True",
+                    "false" => "False",
+                    n => n,
+                };
+                *part = f.join(",");
+                *line = parts.join("@");
+            }
+            _ => return Err(bad.into()),
         }
-        lines[1] = ms.join("@");
     }
-    let out = xor(&lines.join("\n")).ok_or("a character can't be written back")?;
-    Ok(out.into_bytes())
+    if moved {
+        lines[ITEMS] = bags.iter().map(|b| b.iter().filter(|t| !t.is_empty()).cloned().collect::<Vec<_>>().join(",")).collect::<Vec<_>>().join("@");
+    }
+    *d = xor(&lines.join("\n")).ok_or(bad)?.into_bytes();
+    Ok(())
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
+    use serde_json::json;
 
     fn sample() -> Vec<u8> {
-        let plain = "-7,0,3.17,False,True,False,False,False,False,Test\n0,17,17,17,9,4,0,2@1,22,22,22,2,2,0,0@2,22,22,22,2,2,0,0\n27,140,140,39,39,367,0,1,2,32,15,35,99,2,46,6\n@\n@\n0@61\n1,2@@\n@\n@\n@\n@\n0\n\n0\n0\n0\n0\n0,0@0,0";
-        xor(plain).unwrap().into_bytes()
+        let book = ["True", "False", "False"].join(",");
+        let plain = format!("-7,0,3.17,False,True,False,False,False,False,Test\n0,17,17,17,9,4,0,2@1,22,22,22,2,2,0,0@2,22,22,22,2,2,0,0\n27,140,140,39,39,367,0,1,2,32,5,4,99,2,46,6\n@\n@\n0@61\n0,1,27@27,41@\n0,-2@0,-2@2,-1\n@\n@\n{book}@{book}@{book}@{book}@{book}\n0\n\n0\n0\n0\n0\n0,0@0,0");
+        xor(&plain).unwrap().into_bytes()
+    }
+
+    fn line(d: &[u8], n: usize) -> String {
+        plain(d).unwrap().split('\n').nth(n).unwrap().to_string()
     }
 
     #[test]
     fn round_trip_and_edit() {
         let d = sample();
-        let (plain, js) = open(&d).unwrap();
-        assert_eq!(pack(&plain, &js).unwrap(), d);
-        let mut v: Value = serde_json::from_slice(&js).unwrap();
-        assert_eq!(v["Bug Fables"]["Berries"], 367);
-        assert_eq!(v["Party"][1]["Member"], "Kabbu");
-        v["Bug Fables"]["Berries"] = json!(9999);
-        v["Party"][0]["Max HP"] = json!(60);
-        let out = pack(&plain, &serde_json::to_vec(&v).unwrap()).unwrap();
-        let (p2, j2) = open(&out).unwrap();
-        let v2: Value = serde_json::from_slice(&j2).unwrap();
-        assert_eq!(v2["Bug Fables"]["Berries"], 9999);
-        assert_eq!(v2["Party"][0]["Max HP"], 60);
-        assert_eq!(v2["Party"][0]["HP"], 17);
-        assert_eq!(p2.len(), plain.len() + 1);
-        assert!(open(b"{\"a\": 1}").is_none());
+        let mut t = parse(&d).unwrap();
+        assert_eq!(t.to_bytes().unwrap(), d);
+        assert_eq!(t.view["Bug Fables"]["Berries"], 367);
+        t.set("/Bug Fables/Berries", json!(999)).unwrap();
+        assert!(t.set("/Bug Fables/Berries", json!(1000)).is_err());
+        t.set("/Party/Kabbu/Max HP", json!(60)).unwrap();
+        t.set("/Recipes/Leaf Salad/Learned", json!(true)).unwrap();
+        t.set("/Discoveries/Snakemouth Den/Found", json!(false)).unwrap();
+        let out = t.to_bytes().unwrap();
+        let back = parse(&out).unwrap();
+        assert_eq!(*back.view, *t.view);
+        assert_eq!(line(&out, PARTY), "0,17,17,17,9,4,0,2@1,22,60,22,2,2,0,0@2,22,22,22,2,2,0,0");
+        assert_eq!(line(&out, LIBRARY), "False,False,False@True,False,False@True,True,False@True,False,False@True,False,False");
+        assert!(!looks(b"{\"a\": 1}"));
+    }
+
+    #[test]
+    fn bags_fill_from_the_top_and_keep_story_items() {
+        let mut t = parse(&sample()).unwrap();
+        assert_eq!(t.view["Items"]["Slot 3"]["Carried"], "Explorer Permit");
+        assert!(t.editable.get("/Items/Slot 3/Carried").is_none());
+        t.set("/Items/Slot 1/Carried", json!("Empty")).unwrap();
+        t.set("/Items/Slot 5/Carried", json!("Mushroom")).unwrap();
+        t.set("/Items/Slot 2/Stored", json!("Clear Water")).unwrap();
+        let out = t.to_bytes().unwrap();
+        assert_eq!(line(&out, ITEMS), "1,27,13@27,41@12");
+        let back = parse(&out).unwrap();
+        let carried: Vec<&str> = (1..=5).map(|n| back.view["Items"][format!("Slot {n}")]["Carried"].as_str().unwrap()).collect();
+        assert_eq!(carried, ["Honey Drop", "Explorer Permit", "Mushroom", "Empty", "Empty"]);
+    }
+
+    #[test]
+    fn medals_are_added_unworn_and_a_worn_one_stays() {
+        let mut t = parse(&sample()).unwrap();
+        assert!(t.editable.get("/Medals/Detector/Owned").is_none());
+        t.set("/Medals/HP Plus/Owned", json!(false)).unwrap();
+        t.set("/Medals/Hard Mode/Owned", json!(true)).unwrap();
+        assert_eq!(line(&t.to_bytes().unwrap(), MEDALS), "2,-1@11,-2");
     }
 
     #[test]
     fn public_sample() {
         let Ok(p) = std::env::var("BUGFABLES_SAMPLE") else { return };
         let d = std::fs::read(p).unwrap();
-        let (plain, js) = open(&d).unwrap();
-        assert_eq!(pack(&plain, &js).unwrap(), d);
+        assert_eq!(parse(&d).unwrap().to_bytes().unwrap(), d);
     }
 
     /// Runs of edits, those that add or remove something included, save and read back.

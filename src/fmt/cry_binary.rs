@@ -1121,4 +1121,10 @@ mod tests {
         assert_eq!(skill("Warrior_AdditionalArmor2"), "Warrior: additional armor2");
         assert_eq!(words("FasterClimbing"), "Faster climbing");
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("third_game", &third_game(false), 30);
+    }
 }

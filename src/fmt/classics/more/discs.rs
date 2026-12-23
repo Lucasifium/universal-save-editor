@@ -162,6 +162,26 @@ pub fn value(b: &mut Builder, r: &Row, path: &[&str], at: usize, d: &[u8]) -> bo
     true
 }
 
+/// Of a Chao's color and jewel, the one set last stays (see `change`).
+#[derive(Debug)]
+pub struct Coats;
+
+impl crate::tree::Rules for Coats {
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)> {
+        let other = match ptr.rsplit_once('/') {
+            Some((chao, "Color")) => format!("{chao}/Jewel"),
+            Some((chao, "Jewel")) => format!("{chao}/Color"),
+            _ => return vec![],
+        };
+        let plain = |p: &str| view.pointer(p).is_none_or(|v| v == "Normal");
+        if plain(ptr) || plain(&other) { vec![] } else { vec![(other, "Normal".into())] }
+    }
+
+    fn check(&self, _ptr: &str, _v: &Value, _view: &Value) -> Result<(), String> {
+        Ok(())
+    }
+}
+
 /// Writes what isn't a plain number (see `value`).
 pub fn change(d: &mut [u8], kind: &str, at: usize, id: Option<usize>, value: &str) -> Option<Result<(), String>> {
     let number = || value.parse::<usize>().map_err(|_| "this must be a whole number".to_string());

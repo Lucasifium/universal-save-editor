@@ -1,0 +1,87 @@
+name = "Road Redemption"
+tab = "Rider"
+accent = [200, 70, 40]
+kind = "XML"
+markers = ["/PlayerSave/maxHealthUpRank", "/PlayerSave/MoneyAcquired"]
+subtitle = 'A N_N.save from the Road Redemption folder in AppData\LocalLow (profile 0, slot 0 and so on). Upgrade ranks, unlocks, bikes, armor, kills and the XP carried over. Close the game first.'
+tiles = [
+    ["Money acquired", "/PlayerSave/MoneyAcquired"],
+    ["Melee kills", "/PlayerSave/MeleeKills"],
+    ["Wins", "/PlayerSave/NumberOfWins"],
+]
+
+[[sections]]
+title = "Upgrade ranks"
+rows = [
+    ["Max health", "/PlayerSave/maxHealthUpRank"],
+    ["Base damage", "/PlayerSave/baseDamageUpRank"],
+    ["Base armor", "/PlayerSave/baseArmorUpRank"],
+    ["Max nitro", "/PlayerSave/maxNitroUpRank"],
+    ["Nitro gain", "/PlayerSave/nitroGainUpRank"],
+    ["Health gain", "/PlayerSave/healthGainUpRank"],
+    ["Critical hit damage", "/PlayerSave/critDamageUpRank"],
+    ["Critical hit chance", "/PlayerSave/critChanceUpRank"],
+    ["XP gain", "/PlayerSave/xpGainUpRank"],
+    ["Money gain", "/PlayerSave/moneyGainUpRank"],
+    ["Store prices", "/PlayerSave/storeCostDownRank"],
+    ["Ammo", "/PlayerSave/increasedAmmoRank"],
+    ["Weapon durability", "/PlayerSave/increasedWeaponDurabilityRank"],
+    ["Jump jets", "/PlayerSave/startWithJumpJetRank"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["XP at death", "/PlayerSave/amountOfXPAtDeath"],
+    ["Money acquired", "/PlayerSave/MoneyAcquired"],
+    ["Melee kills", "/PlayerSave/MeleeKills"],
+    ["Wins", "/PlayerSave/NumberOfWins"],
+    ["Campaign Plus wins", "/PlayerSave/NumberOfCampaignPlusWins"],
+]
+
+[[sections]]
+title = "More upgrades"
+rows = [
+    ["Critical charge rate", "/PlayerSave/critChargeRateRank"],
+    ["Chance to disarm", "/PlayerSave/chanceOfDisarmingUpRank"],
+    ["Shorter stun", "/PlayerSave/hitStunDownRank"],
+    ["Keep XP after a run", "/PlayerSave/keepXPWhenRestartingRank"],
+    ["Extra money gain", "/PlayerSave/superMoneyGainUpRank"],
+    ["Ally attack", "/PlayerSave/allyAttackUpRank"],
+    ["Ally health", "/PlayerSave/alliesHaveIncreasedHealth"],
+    ["Start with a melee weapon", "/PlayerSave/startWithMeleeWeaponRank"],
+    ["Start with C4", "/PlayerSave/startwithC4Rank"],
+]
+
+[[sections]]
+title = "Bikes and armor"
+rows = [
+    ["Bike 1 upgrade", "/PlayerSave/bikeOneUpgradeRank"],
+    ["Bike 2 upgrade", "/PlayerSave/bikeTwoUpgradeRank"],
+    ["Bike 3 upgrade", "/PlayerSave/bikeThreeUpgradeRank"],
+    ["Bike 4 upgrade", "/PlayerSave/bikeFourUpgradeRank"],
+    ["Bike 5 upgrade", "/PlayerSave/bikeFiveUpgradeRank"],
+    ["Blunt weapon armor", "/PlayerSave/bluntWeaponArmor"],
+    ["Sword armor", "/PlayerSave/swordWeaponArmor"],
+    ["Bullet armor", "/PlayerSave/bulletWeaponArmor"],
+    ["Crash armor", "/PlayerSave/crashArmor"],
+    ["Combat armor", "/PlayerSave/combatArmor"],
+]
+
+[[sections]]
+title = "Unlocks"
+rows = [
+    ["All riders and bikes", "/PlayerSave/unlockAllRidersAndBikes"],
+    ["Two-star guns", "/PlayerSave/unlockTwoStarGuns"],
+    ["Start with a sword", "/PlayerSave/startWithSword"],
+    ["Start with a basic weapon", "/PlayerSave/startWithBasicWeapon"],
+    ["Start with a gun", "/PlayerSave/startWithGun"],
+    ["Full nitro at the start", "/PlayerSave/fullNitroAtStart"],
+    ["Defy death", "/PlayerSave/hasDefyDeath"],
+    ["Double health", "/PlayerSave/has2xHealthMultiplier"],
+    ["Nitro turns into health", "/PlayerSave/convertsNitroToHealth"],
+    ["Store food heals more", "/PlayerSave/storeFoodHealsMore"],
+    ["Skip level 1", "/PlayerSave/skipLevelOne"],
+    ["Skip level 2", "/PlayerSave/skipLevelTwo"],
+    ["Skip level 3", "/PlayerSave/skipLevelThree"],
+]

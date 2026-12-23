@@ -1,0 +1,45 @@
+name = "Intravenous"
+tab = "Mission"
+accent = [190, 60, 60]
+kind = "bitser data (LÖVE)"
+markers = ["/remainingSaves", "/world/player/health", "/difficulty/damageMult"]
+subtitle = '''<level>.gds from %APPDATA%\intravenous\savegames. Health, saves left, damage, enemy sight, noise and other difficulty settings, and statistics. Close the game first.'''
+tiles = [
+    ["Health", "/world/player/health"],
+    ["Saves left", "/remainingSaves"],
+    ["Level", "/levelStartData/mapID"],
+]
+
+[[sections]]
+title = "Mission"
+rows = [
+    ["Health", "/world/player/health"],
+    ["Saves left", "/remainingSaves"],
+    ["Deaths", "/curDeaths"],
+    ["Quicksaves", "/quicksaves"],
+]
+
+[[sections]]
+title = "Difficulty"
+rows = [
+    ["Damage taken by the player", "/difficulty/playerDamageMult"],
+    ["Damage dealt by the player", "/difficulty/playerDamageDealtMult"],
+    ["Enemy sight range", "/difficulty/enemyVisRangeMult"],
+    ["Noise", "/difficulty/noiseMultiplier"],
+    ["Gun noise", "/difficulty/gunNoiseMultiplier"],
+    ["Saves per level", "/difficulty/savesPerLevel"],
+    ["Health regeneration", "/difficulty/healthRegen"],
+    ["Instant death", "/difficulty/instaDeath"],
+    ["Enemies with radios", "/difficulty/enemiesWithRadios"],
+]
+
+[[sections]]
+title = "Statistics"
+rows = [
+    ["Kills", "/playthrough/occurences/kills"],
+    ["Knocked out", "/playthrough/occurences/kos"],
+    ["Shots fired", "/playthrough/occurences/shotsfired"],
+    ["Shots hit", "/playthrough/occurences/shothits"],
+    ["Times spotted", "/playthrough/occurences/spots"],
+    ["Bodies found", "/playthrough/occurences/bodiesfound"],
+]

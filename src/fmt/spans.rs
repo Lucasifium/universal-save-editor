@@ -14,11 +14,15 @@ pub enum Kind {
     Tick,
     /// `true` or `false`, shown as a tick.
     Truth,
+    /// Something the player has when this is `true` or a number other than 0, shown as a tick.
+    Unlocked,
     /// A whole number between two limits.
     Number(i64, i64),
     /// The same, written with a point behind it (`600.`). A fraction is dropped only when the
     /// value is changed.
     Dotted(i64, i64),
+    /// The same with six zeros behind the point.
+    Whole(i64, i64),
     /// A number with a decimal point, between two limits.
     Real(f64, f64),
     /// The same with six digits behind the point, shown as a whole number when it is one.
@@ -53,8 +57,10 @@ impl Backend for Spans {
             let text = match (span.kind, v) {
                 (Kind::Tick, Value::Bool(b)) => u8::from(*b).to_string(),
                 (Kind::Truth, Value::Bool(b)) => b.to_string(),
+                (Kind::Unlocked, Value::Bool(b)) => if *b { "2.000000" } else { "0.000000" }.to_string(),
                 (_, Value::String(s)) => s.clone(),
                 (Kind::Dotted(..), v) => format!("{}.", v.as_i64().ok_or("expected a whole number")?),
+                (Kind::Whole(..), v) => format!("{}.000000", v.as_i64().ok_or("expected a whole number")?),
                 (Kind::Real(..), v) => Value::from(v.as_f64().ok_or("expected a number")?).to_string(),
                 (Kind::Six(..), v) => format!("{:.6}", v.as_f64().ok_or("expected a number")?),
                 (Kind::Point(..), v) => format!("{:?}", v.as_f64().ok_or("expected a number")?),
@@ -78,9 +84,9 @@ impl Backend for Spans {
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match self.spans[leaf].kind {
-            Kind::Tick | Kind::Truth if v.is_boolean() => Ok(()),
-            Kind::Tick | Kind::Truth => Err("must be true or false".into()),
-            Kind::Number(least, most) | Kind::Dotted(least, most) => match v.as_i64() {
+            Kind::Tick | Kind::Truth | Kind::Unlocked if v.is_boolean() => Ok(()),
+            Kind::Tick | Kind::Truth | Kind::Unlocked => Err("must be true or false".into()),
+            Kind::Number(least, most) | Kind::Dotted(least, most) | Kind::Whole(least, most) => match v.as_i64() {
                 Some(n) if (least..=most).contains(&n) => Ok(()),
                 _ => Err(format!("must be a whole number between {least} and {most}")),
             },
@@ -117,11 +123,16 @@ pub fn read(text: &[u8], kind: Kind) -> Option<Value> {
     match kind {
         Kind::Tick => matches!(s, "0" | "1").then(|| (s == "1").into()),
         Kind::Truth => matches!(s, "true" | "false").then(|| (s == "true").into()),
+        Kind::Unlocked => match s {
+            "true" | "false" => Some((s == "true").into()),
+            _ => s.parse::<f64>().ok().map(|n| (n != 0.0).into()),
+        },
         Kind::Number(..) => s.parse::<i64>().ok().filter(|n| n.to_string() == s).map(Value::from),
         Kind::Dotted(..) => {
             let digits = !s.is_empty() && s.bytes().all(|b| b.is_ascii_digit() || b == b'.');
             digits.then(|| s.split_once('.')?.0.parse::<i64>().ok().map(Value::from)).flatten()
         }
+        Kind::Whole(..) => read(s.strip_suffix(".000000")?.as_bytes(), Kind::Number(0, 0)),
         Kind::Real(..) => s.parse::<f64>().ok().map(Value::from).filter(|n| n.to_string() == s),
         Kind::Six(..) | Kind::Point(..) => {
             let write = |n: f64| if matches!(kind, Kind::Six(..)) { format!("{n:.6}") } else { format!("{n:?}") };

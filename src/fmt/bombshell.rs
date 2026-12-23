@@ -110,4 +110,10 @@ mod tests {
         assert_eq!((&t.view["Shelly"]["Money"], &t.view["Items"]["Health packs"]), (&46_704.into(), &9.into()));
         assert!(out.ends_with(&d[d.len() - 200..]));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("save", &save(), 30);
+    }
 }

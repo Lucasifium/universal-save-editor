@@ -95,4 +95,10 @@ mod tests {
         assert!(parse(&SAVE.as_bytes()[..SAVE.len() - 60]).is_none());
         assert!(parse(SAVE.replace("\"gold\"", "\"food\"").as_bytes()).is_none());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("SAVE", SAVE.as_bytes(), 30);
+    }
 }

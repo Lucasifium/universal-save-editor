@@ -1,0 +1,31 @@
+name = "X-COM: UFO Defense and Terror from the Deep (original saves)"
+tab = "Command"
+accent = [96, 150, 110]
+kind = "X-COM save"
+markers = ["/File/Holds"]
+subtitle = "The original games keep one save slot as a folder (GAME_1 to GAME_10). Open LIGLOB.DAT for the funds, SOLDIER.DAT for the soldiers and BASE.DAT for the bases and their stores."
+tiles = [["Funds", "/Funds/Money"]]
+
+[[sections]]
+title = "Funds"
+rows = [["Funds", "/Funds/Money"]]
+
+[[tables]]
+title = "Soldiers"
+path = "/Soldiers"
+cols = [["Rank", "/Rank"], ["Armor", "/Armor"], ["Missions", "/Missions"], ["Kills", "/Kills"], ["Days to recover", "/Days to recover"]]
+
+[[tables]]
+title = "Stats"
+path = "/Soldiers"
+cols = [["Time units", "/Time units"], ["Health", "/Health"], ["Energy", "/Energy"], ["Reactions", "/Reactions"], ["Strength", "/Strength"], ["Firing accuracy", "/Firing accuracy"], ["Throwing accuracy", "/Throwing accuracy"], ["Melee accuracy", "/Melee accuracy"], ["Bravery", "/Bravery"], ["Psi strength", "/Psi strength"], ["Psi skill", "/Psi skill"], ["M.C. strength", "/M.C. strength"], ["M.C. skill", "/M.C. skill"]]
+
+[[tables]]
+title = "Bases"
+path = "/Bases"
+cols = [["Name", "/Name"], ["Engineers", "/Engineers"], ["Technicians", "/Technicians"], ["Scientists", "/Scientists"], ["Being built", "/Being built"], ["Ready tomorrow", "/Ready tomorrow"]]
+
+[[tables]]
+title = "Stores"
+path = "/Stores"
+cols = [["Base 1", "/Base 1"], ["Base 2", "/Base 2"], ["Base 3", "/Base 3"], ["Base 4", "/Base 4"], ["Base 5", "/Base 5"], ["Base 6", "/Base 6"], ["Base 7", "/Base 7"], ["Base 8", "/Base 8"]]

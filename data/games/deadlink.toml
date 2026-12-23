@@ -1,0 +1,32 @@
+name = "Deadlink"
+tab = "Agent"
+accent = [230, 80, 60]
+kind = "Unreal Engine save (CDSave_GameState)"
+markers = ["/PlayerAttributes/Currency_Electrum|<FieldPathProperty: 62 bytes>|None", "/GameplayDatabase"]
+subtitle = '''SaveSlot_01.sav from %LOCALAPPDATA%\Deadlink\Saved\SaveGames. Electrum, blueprints and the permanent upgrades you bought. Close the game first.'''
+tiles = [
+    ["Electrum", "/PlayerAttributes/Currency_Electrum|<FieldPathProperty: 62 bytes>|None"],
+    ["Blueprints", "/PlayerAttributes/Currency_Blueprints|<FieldPathProperty: 64 bytes>|None"],
+]
+
+[[sections]]
+title = "Agent"
+rows = [
+    ["Electrum", "/PlayerAttributes/Currency_Electrum|<FieldPathProperty: 62 bytes>|None"],
+    ["Blueprints", "/PlayerAttributes/Currency_Blueprints|<FieldPathProperty: 64 bytes>|None"],
+]
+
+[[sections]]
+title = "Upgrades"
+rows = [
+    ["Attack power", "/GameplayDatabase/unlock.Passive_AttackPower/AsFloat"],
+    ["Defense power", "/GameplayDatabase/unlock.Passive_DefensePower/AsFloat"],
+    ["Max health", "/GameplayDatabase/unlock.Passive_MaxHealth/AsFloat"],
+    ["Max shield", "/GameplayDatabase/unlock.Passive_MaxShield/AsFloat"],
+    ["Max grenades", "/GameplayDatabase/unlock.Passive_MaxGrenades/AsFloat"],
+    ["Dash charges", "/GameplayDatabase/unlock.Passive_DashStack/AsFloat"],
+    ["Starting credits", "/GameplayDatabase/unlock.Passive_StartingCredits/AsFloat"],
+    ["Healing after a fight", "/GameplayDatabase/unlock.Passive_HealAfterArena/AsFloat"],
+    ["Damage to marked enemies", "/GameplayDatabase/unlock.Passive_MarkedDamageMult/AsFloat"],
+    ["Implant rerolls", "/GameplayDatabase/unlock.Passive_ImplantRerolls/AsFloat"],
+]

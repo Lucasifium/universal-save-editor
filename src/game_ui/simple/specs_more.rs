@@ -3,7 +3,7 @@
 use super::{Section, Spec, Table};
 use crate::i18n::tx;
 
-pub static MORE: &[Spec] = &[STRANDED_DEEP, LOKR, TRIMPS, PROJECT_WARLOCK, HORIZON_CHASE, DOORKICKERS, DOORKICKERS_DOCTRINE, DOORKICKERS_UNLOCKED, SATELLITE_REIGN, TOOTH_AND_TAIL, CHEF, XREBIRTH, ETHERLORDS, NECROMUNDA, FOOD_TRUCK, WORKSHOP_SIM, PATHWAY, GLADIATOR_GUILD, CAT_GOES_FISHING, THYMESIA, KING_ARTHUR, VOTV, VOTV_STATS, SPACE_ENGINEERS];
+pub static MORE: &[Spec] = &[STRANDED_DEEP, LOKR, TRIMPS, PROJECT_WARLOCK, HORIZON_CHASE, DOORKICKERS, DOORKICKERS_DOCTRINE, DOORKICKERS_UNLOCKED, TOOTH_AND_TAIL, CHEF, XREBIRTH, ETHERLORDS, FOOD_TRUCK, WORKSHOP_SIM, GLADIATOR_GUILD, CAT_GOES_FISHING, THYMESIA, VOTV, VOTV_STATS, SPACE_ENGINEERS];
 
 // ------------------------------------------------------------------ House Flipper
 
@@ -218,28 +218,6 @@ const DOORKICKERS_UNLOCKED: Spec = Spec {
     tables: &[],
 };
 
-// ------------------------------------------------------------------ Satellite Reign
-
-const SATELLITE_REIGN: Spec = Spec {
-    name: "Satellite Reign",
-    tab: "Syndicate",
-    accent: (60, 200, 220),
-    kind: Some("XML"),
-    markers: &["/SaveGame/m_MoneyManagerSave/m_PlayersCurrentFunds"],
-    subtitle: tx("srbSave<N>.xml or srbAutoSave.xml from AppData\\Local\\SatelliteReign\\<profile>. Your funds and the progress counters. Agents, research and the world are in the Tree."),
-    tiles: &[(tx("Funds"), "/SaveGame/m_MoneyManagerSave/m_PlayersCurrentFunds")],
-    sections: &[Section {
-        title: tx("Syndicate"),
-        rows: &[
-            (tx("Funds"), "/SaveGame/m_MoneyManagerSave/m_PlayersCurrentFunds"), (tx("Researchers"), "/SaveGame/m_ProgressionManagerSave/m_ResearcherCount"),
-            (tx("Scientists"), "/SaveGame/m_ProgressionManagerSave/m_ScientistCount"), (tx("Doctors"), "/SaveGame/m_ProgressionManagerSave/m_DoctorCount"),
-            (tx("Enemies killed"), "/SaveGame/m_ProgressionManagerSave/m_EnemiesKilled"), (tx("Enemies killed unseen"), "/SaveGame/m_ProgressionManagerSave/m_EnemiesKilledWithoutBeingSeen"),
-        ],
-    }],
-    lists: &[],
-    tables: &[],
-};
-
 // ------------------------------------------------------------------ Tooth and Tail
 
 /// Six missions for each of the four commanders, and the same again with the heroic goal.
@@ -369,24 +347,6 @@ const ETHERLORDS: Spec = Spec {
 
 
 
-// ------------------------------------------------------------------ Necromunda: Hired Gun
-
-const NECROMUNDA: Spec = Spec {
-    name: "Necromunda: Hired Gun",
-    tab: "Hired Gun",
-    accent: (200, 110, 40),
-    kind: Some("Unreal Engine save (NMPlayerSaveSlot)"),
-    markers: &["/Credits", "/CurrentLevel", "/ActualFactionsXP"],
-    subtitle: tx("Campaign1.sav from %LOCALAPPDATA%\\Streumon\\Necromunda\\Saved\\SaveGames. Credits, level, experience and each faction's reputation experience (the game also keeps a last-seen copy that follows it). Close the game before editing."),
-    tiles: &[(tx("Credits"), "/Credits"), (tx("Level"), "/CurrentLevel")],
-    sections: &[Section {
-        title: tx("Hired Gun"),
-        rows: &[(tx("Credits"), "/Credits"), (tx("Level"), "/CurrentLevel"), (tx("Experience"), "/CurrentXP"), (tx("New Game Plus"), "/NewGamePlus")],
-    }],
-    lists: &[],
-    tables: &[Table { title: tx("Faction experience"), path: "/ActualFactionsXP", name: &["/FactionType"], only: &[], cols: &[(tx("Experience"), "/CurrentXP")], names: &[] }],
-};
-
 // ------------------------------------------------------------------ Gas Station Simulator
 
 
@@ -416,37 +376,6 @@ const WORKSHOP_SIM: Spec = Spec {
     subtitle: tx("WorkshopSave_<n>.sav or AutoSave.sav from %LOCALAPPDATA%\\WS2020\\Saved\\SaveGames. The account balance and the totals earned and orders finished. The file is large, so it takes a moment to open."),
     tiles: &[(tx("Account balance"), "/AccountBalance")],
     sections: &[Section { title: tx("Workshop"), rows: &[(tx("Account balance"), "/AccountBalance"), (tx("Total money earned"), "/TotalMoneyEarned"), (tx("Orders finished"), "/TotalOrdersFinished")] }],
-    lists: &[],
-    tables: &[],
-};
-
-// ------------------------------------------------------------------ Pathway
-
-const PATHWAY: Spec = Spec {
-    name: "Pathway",
-    tab: "Expedition",
-    accent: (210, 160, 70),
-    kind: None,
-    markers: &["/exploration/player/resources/cash", "/exploration/time/day"],
-    subtitle: tx("save0.bin (a gzip file with JSON inside, opened and packed again) from AppData\\LocalLow\\Robotality\\Pathway or its Local folder. The expedition's cash, fuel, ammunition, supplies and the day. Close the game before editing."),
-    tiles: &[(tx("Cash"), "/exploration/player/resources/cash")],
-    sections: &[
-        Section {
-            title: tx("Resources"),
-            rows: &[
-                (tx("Cash"), "/exploration/player/resources/cash"), (tx("Fuel"), "/exploration/player/resources/fuel"), (tx("Largest fuel tank"), "/exploration/player/resources/maxFuel"),
-                (tx("Ammunition"), "/exploration/player/resources/ammo"), (tx("Largest ammunition store"), "/exploration/player/resources/maxAmmo"),
-                (tx("Supplies"), "/exploration/player/resources/supplies"), (tx("Largest supplies store"), "/exploration/player/resources/maxSupplies"),
-            ],
-        },
-        Section {
-            title: tx("Time and statistics"),
-            rows: &[
-                (tx("Day"), "/exploration/time/day"), (tx("Fuel used"), "/exploration/stats/fuelUsed"), (tx("Ammunition used"), "/exploration/stats/ammoUsed"),
-                (tx("Items collected"), "/exploration/stats/itemsCollected"),
-            ],
-        },
-    ],
     lists: &[],
     tables: &[],
 };
@@ -515,41 +444,6 @@ const THYMESIA: Spec = Spec {
         only: &[],
         cols: &[(tx("Quantity"), "/Quantity_2_E0AE79EF4A4E386C95FE7C9479CAD4DC")],
         names: &[],
-    }],
-};
-
-// ------------------------------------------------------------------ King Arthur: Knight's Tale
-
-const KING_ARTHUR: Spec = Spec {
-    name: "King Arthur: Knight's Tale",
-    tab: "Camelot",
-    accent: (190, 150, 60),
-    kind: Some("King Arthur save (C2AR)"),
-    markers: &["/Adventure.cfg/Gold", "/Adventure.cfg/Heroes"],
-    subtitle: tx("A .sav from Documents\\NeocoreGames\\KA_KT\\Users\\<Steam id>\\Save (the container is opened and packed again). Gold, relic dust, soul, spire shards and every hero's level, experience and skill points. Close the game before editing."),
-    tiles: &[(tx("Gold"), "/Adventure.cfg/Gold")],
-    sections: &[Section {
-        title: tx("Camelot"),
-        rows: &[
-            (tx("Gold"), "/Adventure.cfg/Gold"), (tx("Relic dust"), "/Adventure.cfg/RelicDust"), (tx("Soul"), "/Adventure.cfg/Soul"),
-            (tx("Spire shards"), "/Adventure.cfg/SpireShard"), (tx("Resurrection tokens"), "/Adventure.cfg/ResurrectionTokens"), (tx("Turn"), "/Adventure.cfg/Turn"),
-        ],
-    }],
-    lists: &[],
-    tables: &[Table {
-        title: tx("Heroes"),
-        path: "/Adventure.cfg/Heroes",
-        name: &["/HeroType"],
-        only: &[],
-        cols: &[(tx("Level"), "/Level"), (tx("Experience"), "/xp"), (tx("Skill points"), "/extraskillpoints"), (tx("Enemies killed"), "/EnemiesKilled")],
-        names: &[
-            ("SirKay", "Sir Kay"), ("SirMordred", "Sir Mordred"), ("LadyDindraine", "Lady Dindraine"), ("SirEctor", "Sir Ector"),
-            ("SirTegyr", "Sir Tegyr"), ("SirLeodegrance", "Sir Leodegrance"), ("LadyGuinevere", "Lady Guinevere"), ("WhiteKnight", "White Knight"),
-            ("SirLucan", "Sir Lucan"), ("SirPercival", "Sir Percival"), ("SirLancelot", "Sir Lancelot"), ("SirGalahad", "Sir Galahad"),
-            ("SirTristan", "Sir Tristan"), ("SirPelleas", "Sir Pelleas"), ("SirBalan", "Sir Balan"), ("SirBors", "Sir Bors"),
-            ("SirYvain", "Sir Yvain"), ("FaerieKnight", "Faerie Knight"), ("LadyBoudicea", "Lady Boudicea"), ("SirAlun", "Sir Alun"),
-            ("SirBrunorleNoir", "Sir Brunor le Noir"),
-        ],
     }],
 };
 

@@ -311,4 +311,11 @@ mod tests {
         assert!(parse(&vec![0xFF; REST]).is_none());
         assert!(parse(&[]).is_none());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample("A"), 30);
+        crate::edit_fuzz::edits_hold("sample", &sample("PASS"), 30);
+    }
 }

@@ -5,7 +5,7 @@
 use crate::i18n::{tr, trf};
 use crate::widgets::ListBox;
 use super::{bar, blend, fmt_num, join, keys, panel, tabs, GameCtx};
-use crate::fmt::borderlands::{ammo_capacity, import_codes, BL2, MAX_AMMO_SDU, TPS};
+use crate::fmt::borderlands::{ammo_capacity, import_codes, BL2, KEEP, MAX_AMMO_SDU, TPS};
 use crate::json_view::pointer_escape;
 use crate::theme;
 use eframe::egui::{self, Color32, RichText, Ui};
@@ -326,7 +326,7 @@ pub fn gear4(ui: &mut Ui, cx: &mut GameCtx) {
     });
 }
 
-/// Borderlands 2 and The Pre-Sequel.
+/// Borderlands 2, The Pre-Sequel and Assault on Dragon Keep.
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let game = cx.text("/Character/Game").unwrap_or_else(|| "Borderlands 2".into());
     header(ui, cx, &game);
@@ -336,6 +336,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         true,
         tr("Bars show the ammo each SDU level holds before relic and class mod bonuses (the game allows more with those)."),
     );
+    let keep = game.contains("Dragon Keep");
     if cx.get("/SDU upgrades/Backpack").is_some() || cx.get("/Character/Weapon slots").is_some() {
         panel(ui, "Storage and playthroughs", |ui| {
             // A long (translated) label wraps on a phone instead of pushing the slot count past the edge.
@@ -355,13 +356,17 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                 cx.grid_row(ui, "Weapon slots", "/Character/Weapon slots", 56.0);
                 cx.grid_row(ui, "Playthroughs completed", "/Character/Playthroughs completed", 56.0);
             });
+            // Assault on Dragon Keep has no Ultimate Vault Hunter Mode.
+            if keep {
+                return;
+            }
             ui.weak(trf("Backpack and bank SDUs go from 0 to {0}: the backpack holds 12 items plus 3 a level, the bank 6 plus 2 a level. Weapon slots go from 2 to 4. Playthroughs completed 1 opens True Vault Hunter Mode and 2 opens Ultimate Vault Hunter Mode.",
                 &[&crate::fmt::borderlands::MAX_STORAGE_SDU],
             ));
         });
     }
     let tps = game.contains("Pre-Sequel");
-    let rules = if tps { TPS } else { BL2 };
+    let rules = if tps { TPS } else if keep { KEEP } else { BL2 };
     let nw = cx.get("/Weapons").and_then(Value::as_array).map_or(0, Vec::len);
     let ni = cx.get("/Items").and_then(Value::as_array).map_or(0, Vec::len);
     let nb = cx.get("/Bank items").and_then(Value::as_array).map_or(0, Vec::len);

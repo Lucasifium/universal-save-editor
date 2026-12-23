@@ -115,7 +115,7 @@ pub enum Layer {
     /// Plain names and values in a small layout of their own (see `fmt::forms`).
     Form(&'static fmt::forms::Form),
     /// JSON with every character XORed with 0x81 (The Messenger).
-    CharXor { tail: Vec<u8> },
+    CharXor { key: u32, tail: Vec<u8> },
     /// JSON text followed by NUL bytes (SnowRunner's `CompleteSave.cfg` ends in one).
     NulPadded(usize),
     /// UTF-16 text (converted to UTF-8 for editing), with or without a byte-order mark.
@@ -355,8 +355,6 @@ pub enum Layer {
     Shifted,
     /// Cookie Clicker save text (base64): the decoded text and how it was wrapped are kept to patch values back.
     CookieClicker { wrap: fmt::cookieclicker::Wrap, plain: Arc<Vec<u8>> },
-    /// Bug Fables (PC): text XORed per character; holds the plain text so every value not shown is kept.
-    BugFables { plain: Arc<Vec<u8>> },
     /// Hotline Miami: the file bundle holding `saves.dat`; the original is kept for every other byte.
     HotlineMiami { original: Arc<Vec<u8>> },
     /// A game's own header around zlib or gzip data (one of its parts is opened).
@@ -664,7 +662,6 @@ impl Layer {
             Layer::MadMax { .. } => "Mad Max save encryption".into(),
             Layer::Shifted => "Every byte one less (Aliens: Fireteam Elite)".into(),
             Layer::CookieClicker { .. } => "Cookie Clicker save text (base64)".into(),
-            Layer::BugFables { .. } => "Bug Fables save text (XORed)".into(),
             Layer::HotlineMiami { .. } => "Hotline Miami save bundle".into(),
             Layer::LooseJson => "JSON with bare values (Inscryption)".into(),
             Layer::Packed(p) if p.names().len() > 1 => format!("packed data after a header (part {})", p.name()),
@@ -1061,6 +1058,8 @@ fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
         // the game's `aerC` file. (Read from any data of a fitting size, it took other games'
         // saves for it.)
         Some(Layer::Dqb2 { .. }) => fmt::dqb2::parse(&data).ok(),
+        Some(Layer::Framed(fmt::framed::Frame::Plague(_))) => fmt::plague::parse(&data).ok(),
+        Some(_) if layers.iter().any(|l| matches!(l, Layer::ZipEntry { name, .. } if name == "save.json")) && layers.iter().any(|l| matches!(l, Layer::Framed(fmt::framed::Frame::Constance))) => fmt::constance::parse(&data),
         // Europa Universalis IV and Crusader Kings II keep the date and the player beside
         // the game state, in the archive's `meta` entry.
         Some(Layer::ZipEntry { archive, name }) if name == "gamestate" && (data.starts_with(b"EU4txt") || fmt::pdxbin::looks(&data)) => {
@@ -1465,7 +1464,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Form(form) => fmt::forms::pack(form, &data)?,
         Layer::ContentWarning => fmt::content_warning::pack(&data)?,
         Layer::Framed(f) => fmt::framed::pack(f, &data)?,
-        Layer::CharXor { tail } => fmt::charxor::pack(&data, tail)?,
+        Layer::CharXor { key, tail } => fmt::charxor::pack(&data, *key, tail)?,
         Layer::JsonByPath { ends_with_newline } => json_by_path_close(&data, *ends_with_newline)?,
         Layer::Base64Values { crlf } => base64_values_close(&data, *crlf)?,
         Layer::NulPadded(n) => [data, vec![0u8; *n]].concat(),
@@ -1761,7 +1760,6 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::MadMax { plain } => fmt::madmax::pack(plain, &data)?,
         Layer::Shifted => fmt::shifted::pack(&data),
         Layer::CookieClicker { wrap, plain } => fmt::cookieclicker::pack(wrap, plain, &data),
-        Layer::BugFables { plain } => fmt::bugfables::pack(plain, &data)?,
         Layer::HotlineMiami { original } => fmt::hotlinemiami::pack(original, &data)?,
         Layer::LooseJson => fmt::looseson::pack(&data),
         Layer::Packed(p) => p.close(&data)?,
@@ -2282,9 +2280,11 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         return Some((Layer::Astroneer, body));
     }
     // These two use the same chunks but have readers of their own.
-    if data.len() > 400 && (ctx.opts.ext.eq_ignore_ascii_case("sav") || ctx.opts.ext.eq_ignore_ascii_case("save") || ctx.opts.ext.eq_ignore_ascii_case("aesave")) && !fmt::midnight_suns::looks(data) && !fmt::forgive_me_father::looks(data) {
-        if let Some((info, body)) = fmt::uepack::sat_open(data) {
-            ctx.hint = if fmt::amid_evil::looks(&body) {
+    // The Xbox app gives its files no extension.
+    let known_ext = ["sav", "save", "aesave"].iter().any(|e| ctx.opts.ext.eq_ignore_ascii_case(e));
+    if data.len() > 400 && (known_ext || data.starts_with(&fmt::uepack::SAT_TAG)) && !fmt::midnight_suns::looks(data) && !fmt::forgive_me_father::looks(data) {
+        if let Some((info, body)) = fmt::uepack::sat_open(data).filter(|(_, body)| known_ext || fmt::avowed::looks(body)) {
+            ctx.hint = if fmt::amid_evil::looks(&body) || fmt::avowed::looks(&body) {
                 None
             } else if info.r2 {
                 Some(tx("Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.").into())
@@ -2326,8 +2326,8 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if data.starts_with(BOM) {
         return Some((Layer::Utf8Bom, data[BOM.len()..].to_vec()));
     }
-    if let Some((json, tail)) = fmt::charxor::open(data) {
-        return Some((Layer::CharXor { tail }, json));
+    if let Some((json, key, tail)) = fmt::charxor::open(data) {
+        return Some((Layer::CharXor { key, tail }, json));
     }
     if let Some((around, json)) = fmt::olden_era::open(data) {
         return Some((Layer::OldenEra { around }, json));
@@ -2995,9 +2995,6 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(json) = fmt::hotlinemiami::open(data) {
         return Some((Layer::HotlineMiami { original: Arc::new(data.to_vec()) }, json));
-    }
-    if let Some((plain, json)) = fmt::bugfables::open(data) {
-        return Some((Layer::BugFables { plain: Arc::new(plain) }, json));
     }
     if let Some((wrap, plain, json)) = fmt::cookieclicker::open(data) {
         return Some((Layer::CookieClicker { wrap, plain: Arc::new(plain) }, json));

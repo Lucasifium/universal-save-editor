@@ -297,7 +297,7 @@ fn one_of_two(p: &Pssg, b: &mut Builder, name: &str, actor: Node) -> bool {
         }
     }
     if let Some(at) = find("UsedSkillPoints", "u") {
-        b.ranged(&["Heroes", name, "Skill points spent"], at, Kind::I32, 0, 99);
+        b.ranged(&["Heroes", name, "Skill points spent"], at, Kind::I32, -999, 999);
     }
     true
 }

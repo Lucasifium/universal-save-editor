@@ -140,4 +140,11 @@ mod tests {
         assert!(!looks_inventory(&two));
         assert!(!looks_inventory(&d[..d.len() - 1]) && !looks_inventory(&[0; 4000]));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("save", &save(), 30);
+        crate::edit_fuzz::edits_hold("bag", &bag(), 30);
+    }
 }

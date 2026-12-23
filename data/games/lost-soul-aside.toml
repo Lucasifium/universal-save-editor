@@ -1,0 +1,23 @@
+name = "Lost Soul Aside"
+tab = "Progress"
+accent = [60, 110, 190]
+kind = "Unreal Engine save (SaveGamelsa)"
+markers = ["/lsaGameData/BagInfoData/SkillPoint", "/lsaGameData/KazerSavedData"]
+subtitle = '''0.sav from Saved Games\LostSoulAside\<account>. Skill points, health and the count of every consumable you carry. Close the game first.'''
+tiles = [
+    ["Skill points", "/lsaGameData/BagInfoData/SkillPoint"],
+    ["Health", "/lsaGameData/KazerSavedData/CurHP"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Skill points", "/lsaGameData/BagInfoData/SkillPoint"],
+    ["Health", "/lsaGameData/KazerSavedData/CurHP"],
+]
+
+[[tables]]
+title = "Consumables"
+path = "/lsaGameData/BagInfoData/ConsumableList"
+name = ["/ItemId"]
+cols = [["Count", "/ItemNum"]]

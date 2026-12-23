@@ -16,7 +16,7 @@ use super::bytes::u32_at;
 use super::zlib::zlib;
 
 const ASTRO_MAGIC: [u8; 8] = [0xBE, 0x40, 0x37, 0x4A, 0xEE, 0x0B, 0x74, 0xA3];
-const SAT_TAG: [u8; 4] = [0xC1, 0x83, 0x2A, 0x9E];
+pub const SAT_TAG: [u8; 4] = [0xC1, 0x83, 0x2A, 0x9E];
 
 // ------------------------------------------------------------------ Astroneer
 
@@ -25,12 +25,12 @@ pub fn astro_open(d: &[u8]) -> Option<Vec<u8>> {
         return None;
     }
     let want = u32_at(d, 12)? as usize;
-    let mut out = Vec::with_capacity(want);
+    let mut out = Vec::with_capacity(want.min(1 << 24));
     let mut pos = 16;
     while pos < d.len() && out.len() < want {
         let mut z = flate2::bufread::ZlibDecoder::new(&d[pos..]);
         let before = out.len();
-        z.read_to_end(&mut out).ok()?;
+        z.by_ref().take((want - before) as u64 + 1).read_to_end(&mut out).ok()?;
         let used = d.len() - pos - z.into_inner().len();
         if used == 0 || out.len() == before {
             return None;
@@ -73,6 +73,9 @@ pub struct SatInfo {
     pub max: u32,
 }
 
+/// The most a save may unpack to.
+const MOST_BODY: usize = 1 << 30;
+
 pub fn sat_open(d: &[u8]) -> Option<(SatInfo, Vec<u8>)> {
     if super::the_alters::looks(d) || super::frostpunk2::looks(d) {
         return None;
@@ -104,7 +107,10 @@ pub fn sat_open(d: &[u8]) -> Option<(SatInfo, Vec<u8>)> {
         let ulen = u32_at(d, pos + ul_at)? as usize;
         let z = d.get(pos + hs..pos + hs + clen)?;
         let before = body.len();
-        flate2::read::ZlibDecoder::new(z).read_to_end(&mut body).ok()?;
+        if ulen > max as usize || before + ulen > MOST_BODY {
+            return None;
+        }
+        flate2::read::ZlibDecoder::new(z).take(ulen as u64 + 1).read_to_end(&mut body).ok()?;
         if body.len() - before != ulen {
             return None;
         }

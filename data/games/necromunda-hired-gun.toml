@@ -1,0 +1,119 @@
+name = "Necromunda: Hired Gun"
+tab = "Hired Gun"
+accent = [200, 110, 40]
+kind = "Unreal Engine save (NMPlayerSaveSlot)"
+markers = ["/Credits", "/CurrentLevel", "/ActualFactionsXP"]
+subtitle = '''Campaign1.sav from %LOCALAPPDATA%\Streumon\Necromunda\Saved\SaveGames. Credits, level, experience, stimms and grenades, augmetics and each faction's reputation (the game also keeps a last-seen copy that follows it). Close the game before editing.'''
+tiles = [
+    ["Credits", "/Credits"],
+    ["Level", "/CurrentLevel"],
+]
+
+[[sections]]
+title = "Hired Gun"
+rows = [
+    ["Credits", "/Credits"],
+    ["Level", "/CurrentLevel"],
+    ["Experience", "/CurrentXP"],
+    ["New Game Plus", "/NewGamePlus"],
+]
+
+[[tables]]
+title = "Faction experience"
+path = "/ActualFactionsXP"
+name = ["/FactionType"]
+cols = [
+    ["Experience", "/CurrentXP"],
+]
+names = [
+    ["ENMBackerFaction::ImperialLegit_Inquisition", "Inquisition"],
+    ["ENMBackerFaction::ImperialLegit_Enforcer", "Enforcers"],
+    ["ENMBackerFaction::ImperialLegit_Ministorum", "Ministorum"],
+    ["ENMBackerFaction::MainGangs_Orlock", "House Orlock"],
+    ["ENMBackerFaction::MainGangs_Goliath", "House Goliath"],
+    ["ENMBackerFaction::MainGangs_Escher", "House Escher"],
+    ["ENMBackerFaction::MainGangs_Venator", "Venators"],
+    ["ENMBackerFaction::NonVisibleGangs_Delaque", "House Delaque"],
+    ["ENMBackerFaction::NonVisibleGangs_VanSaar", "House Van Saar"],
+    ["ENMBackerFaction::Cultists_HelotChaosCult", "Helot Chaos Cult"],
+    ["ENMBackerFaction::Cultists_GenestealerCult", "Genestealer Cult"],
+    ["ENMBackerFaction::Cultists_CorpseGrinderCult", "Corpse Grinder Cult"],
+    ["ENMBackerFaction::Cultists_Redemptionists", "Redemptionists"],
+    ["ENMBackerFaction::Execs_NobleHouse", "Noble Houses"],
+    ["ENMBackerFaction::Execs_WaterGuild", "Water Guild"],
+    ["ENMBackerFaction::Execs_PromethiumGuild", "Promethium Guild"],
+    ["ENMBackerFaction::Execs_CorpseGuild", "Corpse Guild"],
+    ["ENMBackerFaction::Execs_SlaveGuild", "Slave Guild"],
+    ["ENMBackerFaction::Execs_GuildOfCoin", "Guild of Coin"],
+    ["ENMBackerFaction::Execs_IronGuild", "Iron Guild"],
+    ["ENMBackerFaction::Outlaws_PsiSyndicate", "Psi-Syndicate"],
+    ["ENMBackerFaction::Outlaws_RogueFactoria", "Rogue Factoria"],
+    ["ENMBackerFaction::Outlaws_NarcoLords", "Narco Lords"],
+    ["ENMBackerFaction::Outlaws_ColdTraders", "Cold Traders"],
+    ["ENMBackerFaction::Outlaws_RebelLord", "Rebel Lord"],
+]
+
+[[sections]]
+title = "Gear"
+rows = [
+    ["Stimms", "/StimmsQuantity"],
+    ["Grenades", "/GrenadesAmount"],
+]
+
+[[tables]]
+title = "Augmetics"
+path = "/ImplantsSave"
+name = ["/ImplantType"]
+cols = [
+    ["Level", "/ImplantLevel"],
+]
+names = [
+    ["ENMImplantType::BionicArms", "Bionic arms"],
+    ["ENMImplantType::BionicLegs", "Bionic legs"],
+    ["ENMImplantType::CerebralImplant", "Cerebral implant"],
+    ["ENMImplantType::ForceField", "Force field"],
+    ["ENMImplantType::InternalImplants", "Internal implants"],
+    ["ENMImplantType::LuminenCapacitor", "Luminen capacitor"],
+    ["ENMImplantType::Mastiff_BionicBody", "Mastiff: bionic body"],
+    ["ENMImplantType::Mastiff_BionicHead", "Mastiff: bionic head"],
+    ["ENMImplantType::Mastiff_BionicPaws", "Mastiff: bionic paws"],
+]
+
+[[tables]]
+title = "Augmetic modules"
+path = "/ModulesSave"
+name = ["/ModuleType"]
+cols = [
+    ["Level", "/ModuleLevel"],
+]
+names = [
+    ["ENMModuleType::Arms_FerricLure", "Ferric Lure"],
+    ["ENMModuleType::Arms_GrapnelLauncher", "Grapnel Launcher"],
+    ["ENMModuleType::Arms_HaywirePulse", "Haywire Pulse"],
+    ["ENMModuleType::Arms_Suspensors", "Suspensors"],
+    ["ENMModuleType::Capacitor_Blast", "Capacitor Blast"],
+    ["ENMModuleType::Capacitor_Crush", "Capacitor Crush"],
+    ["ENMModuleType::Capacitor_Shock", "Capacitor Shock"],
+    ["ENMModuleType::Cerebral_AugurArray", "Augur Array"],
+    ["ENMModuleType::Cerebral_HeightenedSenses", "Heightened Senses"],
+    ["ENMModuleType::Cerebral_PerfectAim", "Perfect Aim"],
+    ["ENMModuleType::Cerebral_Vocal", "Vocal"],
+    ["ENMModuleType::Internal_AutoSanguine", "Auto-Sanguine"],
+    ["ENMModuleType::Internal_BioBoost", "Bio-Boost"],
+    ["ENMModuleType::Internal_Reservoir", "Reservoir"],
+    ["ENMModuleType::Legs_AttractionControl", "Attraction Control"],
+    ["ENMModuleType::Legs_MaglevCoils", "Maglev Coils"],
+    ["ENMModuleType::Legs_RepulsionControl", "Repulsion Control"],
+    ["ENMModuleType::Legs_StrengthBooster", "Strength Booster"],
+    ["ENMModuleType::Mastiff_Body_Autosanguine", "Mastiff: Auto-Sanguine"],
+    ["ENMModuleType::Mastiff_Body_InternalImplants", "Mastiff: Internal Implants"],
+    ["ENMModuleType::Mastiff_Body_InternalReser", "Mastiff: Internal Reservoir"],
+    ["ENMModuleType::Mastiff_Body_StrengthBooster", "Mastiff: Strength Booster"],
+    ["ENMModuleType::Mastiff_Head_BionicNose", "Mastiff: Bionic Nose"],
+    ["ENMModuleType::Mastiff_Head_CranialArmor", "Mastiff: Cranial Armor"],
+    ["ENMModuleType::Mastiff_Head_Crusher", "Mastiff: Crusher"],
+    ["ENMModuleType::Mastiff_Head_CyberJaw", "Mastiff: Cyber Jaw"],
+    ["ENMModuleType::Mastiff_Head_DaggerTeeth", "Mastiff: Dagger Teeth"],
+    ["ENMModuleType::Mastiff_Paws_ImprovedReflexes", "Mastiff: Improved Reflexes"],
+    ["ENMModuleType::Mastiff_Paws_SubskinArmor", "Mastiff: Subskin Armor"],
+]

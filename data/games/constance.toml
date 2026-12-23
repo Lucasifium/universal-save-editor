@@ -1,0 +1,29 @@
+name = "Constance"
+tab = "Constance"
+accent = [220, 80, 150]
+kind = "Constance save"
+markers = ["/Glimmer"]
+subtitle = '''ConSaveSlot1_1766042817.save from AppData\LocalLow\bluebackpack\CONSTANCE\Saves\Prod\<account>\ConSaveSlot1. Glimmer, lightstones, erasers and health. Close the game first.'''
+tiles = [
+    ["Glimmer", "/Glimmer"],
+    ["Lightstones", "/Lightstones"],
+    ["Erasers", "/Erasers"],
+]
+
+[[sections]]
+title = "Constance"
+rows = [
+    ["Health", "/Health"],
+    ["Glimmer", "/Glimmer"],
+    ["Lightstones", "/Lightstones"],
+    ["Erasers", "/Erasers"],
+]
+
+[[sections]]
+title = "Found"
+rows = [
+    ["Heart pieces", "/Heart pieces"],
+    ["Paint pieces", "/Paint pieces"],
+    ["Potions", "/Potions"],
+    ["Polaroids", "/Polaroids"],
+]

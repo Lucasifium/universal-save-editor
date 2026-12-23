@@ -1712,12 +1712,24 @@ pub fn parse_milestone(d: &[u8]) -> Result<TreeDoc, String> {
 
 pub const MILESTONE: &[u8] = b"mgvs";
 
+/// Whether the name and the type of a property come first.
+pub fn starts_with_property(d: &[u8]) -> bool {
+    let text = |at: usize| {
+        let n = u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize;
+        let s = d.get(at + 4..at + 4 + n)?;
+        (n > 2 && n < 64 && s[n - 1] == 0 && s[..n - 1].iter().all(u8::is_ascii_graphic)).then_some((s, at + 4 + n))
+    };
+    text(0).and_then(|(_, at)| text(at)).is_some_and(|(kind, _)| kind.ends_with(b"Property\0"))
+}
+
 /// A property list with nothing in front of it but the number 1: Bus Simulator 18 (an unfinished
 /// `None` list ends it) and, with -1 after the 1, the save objects of Unreal Engine 3 games.
 pub fn parse_bare(d: &[u8]) -> Result<TreeDoc, String> {
     let (at, dialect, name) = match d {
         [1, 0, 0, 0, 0xFF, 0xFF, 0xFF, 0xFF, ..] => (8, Dialect::Unreal3, "Unreal Engine 3 save"),
         [1, 0, 0, 0, ..] => (4, Dialect::Plain, "Unreal Engine properties"),
+        // The Pathless: the list from the first byte on.
+        _ if starts_with_property(d) => (0, Dialect::Plain, "Unreal Engine properties"),
         _ => return Err("not a property list".into()),
     };
     let stopped = std::cell::Cell::new(None);
