@@ -1658,7 +1658,7 @@ pub(super) const TOS: Spec = Spec {
     accent: (230, 170, 60),
     kind: Some(crate::fmt::tos::KIND),
     markers: &["/Party/Gald", "/Characters/Lloyd/Level"],
-    subtitle: "TOSSaveData0.dat. Gald is kept in two places and both are written. Item counts go up to 20.",
+    subtitle: "TOSSaveData0.dat, or a GameCube save. Gald is kept in two places and both are written. Item counts go up to 20.",
     tiles: &[("Gald", "/Party/Gald"), ("Grade (x100)", "/Party/Grade points (stored x100)"), ("Battles", "/Party/Battles")],
     sections: &[Section {
         title: "Party and records",
@@ -1813,43 +1813,6 @@ pub(super) const BITBURNER: Spec = Spec {
     ],
     lists: &[],
     tables: &[Table { title: "Factions", path: "/data/FactionsSave", name: &[], cols: &[("Reputation", "/playerReputation"), (tx("Favor"), "/favor")], only: &[], names: &[] }],
-};
-
-// ------------------------------------------------------------------ Terra Invicta
-
-pub(super) const TERRA_INVICTA: Spec = Spec {
-    name: "Terra Invicta",
-    tab: "Factions",
-    accent: (80, 150, 230),
-    kind: None,
-    markers: &["/gamestates/PavonisInteractive.TerraInvicta.TIFactionState"],
-    subtitle: "A save (.gz or the JSON inside it). Every faction's stockpile is listed, yours and the AI's. Saves from an ironman campaign aren't covered.",
-    tiles: &[],
-    sections: &[],
-    lists: &[],
-    tables: &[Table {
-        title: "Faction resources",
-        path: "/gamestates/PavonisInteractive.TerraInvicta.TIFactionState",
-        name: &["/Value/displayName"],
-        only: &[],
-        cols: &[
-            ("Money", "/Value/resources/Money"),
-            ("Influence", "/Value/resources/Influence"),
-            ("Operations", "/Value/resources/Operations"),
-            ("Research", "/Value/resources/Research"),
-            ("Projects", "/Value/resources/Projects"),
-            ("Boost", "/Value/resources/Boost"),
-            ("MissionControl", "/Value/resources/MissionControl"),
-            ("Water", "/Value/resources/Water"),
-            ("Volatiles", "/Value/resources/Volatiles"),
-            ("Metals", "/Value/resources/Metals"),
-            ("NobleMetals", "/Value/resources/NobleMetals"),
-            ("Fissiles", "/Value/resources/Fissiles"),
-            ("Antimatter", "/Value/resources/Antimatter"),
-            ("Exotics", "/Value/resources/Exotics"),
-        ],
-        names: &[],
-    }],
 };
 
 // ------------------------------------------------------------------ Prison Architect

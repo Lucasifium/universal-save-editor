@@ -1,0 +1,109 @@
+name = "Mutant Year Zero: Road to Eden"
+tab = "Squad"
+accent = [150, 170, 70]
+kind = "Unreal Engine save (ZoneSavegame)"
+markers = ["/Inventory/Scrap", "/PlayerUnits", "/Ark/Population"]
+subtitle = "A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points. The map lists the places you know and can travel to."
+tiles = [
+    ["Scrap", "/Inventory/Scrap"],
+    ["Weapon parts", "/Inventory/WeaponParts"],
+    ["Medpacks", "/Inventory/Medpacks"],
+]
+
+[[sections]]
+title = "The Ark"
+rows = [
+    ["Artifact points available", "/Ark/AvailableArtifactPoints"],
+    ["Artifact points spent", "/Ark/SpentArtifactPoints"],
+    ["Population", "/Ark/Population"],
+    ["Food quality", "/Ark/FoodQuality"],
+    ["Recruits this week", "/Ark/AvailableRecruitsThisWeek"],
+    ["Electricity level", "/Ark/ElectricityLevel"],
+    ["Science level", "/Ark/ScienceLevel"],
+    ["Living level", "/Ark/LivingLevel"],
+]
+
+[[sections]]
+title = "Squad"
+rows = [
+    ["Squad level", "/SquadXPData/SquadLevel"],
+    ["Elias level", "/EliasLevel"],
+    ["Week", "/CurrentWeek"],
+]
+
+[[lists]]
+title = "Shared stock"
+path = "/Inventory"
+shape = "map"
+names = [
+    ["Scrap", "Scrap"],
+    ["WeaponParts", "Weapon parts"],
+    ["Medpacks", "Medpacks"],
+]
+
+[[tables]]
+title = "Squad members"
+path = "/PlayerUnits"
+name = ["/UniqueCharacterName"]
+cols = [
+    ["Level", "/Level"],
+    ["Max health", "/MaxHitpoints"],
+    ["Health", "/Hitpoints"],
+    ["Max sanity", "/MaxSanity"],
+    ["Sanity", "/Sanity"],
+    ["Mutation points", "/MutationPoints"],
+]
+names = [
+    ["bormin", "Bormin"],
+    ["dux", "Dux"],
+    ["selma", "Selma"],
+    ["farrow", "Farrow"],
+    ["magnus", "Magnus"],
+]
+
+[[tables]]
+title = "Map"
+path = "/Locations"
+name = ["/Name"]
+cols = [
+    ["On the map", "/Known"],
+    ["Visited", "/Discovered"],
+    ["Quick travel", "/UnlockedQuicktravel"],
+]
+names = [
+    ["ARKEN", "The Ark"],
+    ["HOUSEOFBONES", "House of Bones"],
+    ["BLOCKEDTUNNEL", "Blocked tunnel"],
+    ["UNDERGROUNDENTRANCE", "Underground entrance"],
+    ["LARGEMETALARM", "Large metal arm"],
+    ["GHOULCAMP", "Ghoul camp"],
+    ["FORESTPETROL", "Forest petrol station"],
+    ["PIZZASECTION", "Pizza section"],
+    ["LIGHTBULB", "Light bulb"],
+    ["BREWERY", "Brewery"],
+    ["CHURCH", "Church"],
+    ["TUTORIAL_02", "Tutorial 2"],
+    ["TUTORIAL_01", "Tutorial 1"],
+    ["FARM", "Farm"],
+    ["CITY_01", "City 1"],
+    ["CITY_02", "City 2"],
+    ["EDEN", "Eden"],
+    ["FORESTFERRY", "Forest ferry"],
+    ["TRAINYARD", "Train yard"],
+    ["SCRAPYARD", "Scrapyard"],
+    ["CAVEOFFEAR", "Cave of Fear"],
+    ["CRASHEDCHOPPER", "Crashed chopper"],
+    ["DELUXERS", "Deluxers"],
+    ["HIPSTERBEER", "Hipster beer"],
+    ["MISSILESILO", "Missile silo"],
+    ["CITYEDEN", "City of Eden"],
+    ["THEZONE", "The Zone"],
+    ["SUBERBIA", "Suburbia"],
+    ["ARCADE", "Arcade"],
+    ["RUINEDARK", "Ruined ark"],
+    ["FROZENCITY", "Frozen city"],
+    ["GHOULTOWN", "Ghoul town"],
+    ["THISISTHEPOLICE", "Police station"],
+    ["JYKO", "Jyko"],
+    ["BOATLOCKS", "Boat locks"],
+]
