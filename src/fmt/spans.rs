@@ -82,6 +82,14 @@ impl Backend for Spans {
         Ok(out)
     }
 
+    fn normalize(&self, leaf: usize, v: Value) -> Value {
+        match (self.spans[leaf].kind, v.as_f64()) {
+            // Only six decimals are written.
+            (Kind::Six(..), Some(n)) if n.fract() != 0.0 => read(format!("{n:.6}").as_bytes(), self.spans[leaf].kind).unwrap_or(v),
+            _ => v,
+        }
+    }
+
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match self.spans[leaf].kind {
             Kind::Tick | Kind::Truth | Kind::Unlocked if v.is_boolean() => Ok(()),

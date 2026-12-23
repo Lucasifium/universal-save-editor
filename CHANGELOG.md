@@ -831,6 +831,7 @@
 - Murder by Numbers: new screen for the score of the case.
 - Dodo Peak: new screen for coins, the highest level unlocked, and the stars and best time of every level.
 - DARQ: new screen for unlocked levels and found journals.
+- PlayStation 2 saves in CodeBreaker files (.cbs): fixed the length written after an edit for files that count their header in it.
 - Yu-Gi-Oh! Legacy of the Duelist: own three copies of every card, open card packs, avatars, deck recipes and the shop, and mark any campaign duel as won. Link Evolution saves open too.
 - X-COM: UFO Defense and Terror from the Deep: soldiers' ranks, stats and armor, and each base's stores, staff and buildings under construction.
 - One Piece: Pirate Warriors 3 and 4 and Sword Art Online: Fatal Bullet: new screens for characters, coins and inventory.
