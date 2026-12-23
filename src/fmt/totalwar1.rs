@@ -186,9 +186,17 @@ impl Found {
     }
 }
 
-/// `Inf_Line_Spanish_Fusiliers` as words.
+/// `Inf_Line_Spanish_Fusiliers` as "Spanish Fusiliers": the kind of unit in front of the name is
+/// the game's own sorting, and so is the group a technology starts with ("admin5_").
 fn words(id: &str) -> String {
-    let mut out = id.replace('_', " ");
+    const KINDS: [&str; 17] = [
+        "inf_line_", "inf_light_", "inf_militia_", "inf_skirm_", "inf_grenadier_", "inf_guard_", "inf_elite_", "inf_irregular_",
+        "cav_light_", "cav_heavy_", "cav_lancer_", "cav_dragoon_", "cav_missile_", "art_foot_", "art_horse_", "art_fix_", "gen_",
+    ];
+    let low = id.to_ascii_lowercase();
+    let group = low.find('_').filter(|&n| low[..n].trim_end_matches(|c: char| c.is_ascii_digit()).len() < n);
+    let cut = KINDS.iter().find(|k| low.starts_with(**k)).map(|k| k.len()).or(group.map(|n| n + 1)).unwrap_or(0);
+    let mut out = id.get(cut..).filter(|r| !r.is_empty()).unwrap_or(id).replace('_', " ");
     if let Some(c) = out.get_mut(..1) {
         c.make_ascii_uppercase();
     }

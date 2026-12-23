@@ -14953,7 +14953,7 @@ Charisma
 = 魅力
 
 Charm
-= お守り
+= 魅力
 
 Charms
 = お守り
@@ -18424,9 +18424,6 @@ Obtained: Yellow Mystery Egg
 
 Ocarina
 = オカリナ
-
-Octopath Traveler (2018): these values are read from the save as it is.
-= Octopath Traveler（2018）：これらの値はセーブからそのまま読み込まれます。
 
 Officers
 = 士官
@@ -27842,7 +27839,7 @@ ChuChu
 = ChuChu
 
 Cleared
-= Cleared
+= クリア済み
 
 Close the emulator first. Health is in quarter hearts, so 12 is three hearts. Changing the sword, shield or bracelets also sets the matching equipped flag. Each edited slot's sum is made again.
 = 先にエミュレーターを閉じてください。体力はハートの4分の1単位なので、12はハート3つです。剣・盾・腕輪を変えると、対応する装備フラグも更新されます。編集したスロットのチェックサムは再計算されます。
@@ -49654,9 +49651,6 @@ savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange poi
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = ゲーム画面：お金、交換ポイント、購入済みのボーナス特典（コスチューム、画面フィルター、弾数無限、ライブラリーのファイル）（Steam版）。セーブは復号され、チェックサムは作り直されます。旧Games for Windows Live版のセーブには対応していません
 
-Research (0 not started, 1 done)
-= 研究（0 は未着手、1 は完了）
-
 Finish all research
 = すべての研究を完了
 
@@ -58842,3 +58836,27 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = ゲーム画面: クリスタル、Rot、体力の強化、アビリティ、帽子
+
+Two-handed melee
+= 両手近接
+
+One-handed melee
+= 片手近接
+
+Find traps and secret doors
+= 罠と隠し扉の発見
+
+Lockpick and disarm traps
+= 開錠と罠の解除
+
+Divine Favor
+= 神の加護
+
+Smite
+= 鉄槌
+
+Wounding
+= 負傷
+
+Equipped charm
+= 装備中のお守り
