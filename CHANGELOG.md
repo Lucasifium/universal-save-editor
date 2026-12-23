@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- theHunter: Call of the Wild: open a reserve's animals, turn any of them into a diamond or a Great One, and clear the hunting pressure.
+- Dying Light 2: weapon condition, crafting parts, items and the stash by name, and Max crafting materials.
+- Necesse: opens characters as well as world player files, lists every item by name and adds new ones.
+- Rain World: passages, echoes, reputation, and everything you can unlock.
+- Teardown: tools you own, mission scores, characters and valuables.
+- Potion Craft: talent points.
 - Gato Roboto: new screen for maximum health and the colour palettes.
 - Ben 10: Power Trip: new screen for alien points and the upgrade level of each alien.
 - Kaze and the Wild Masks: new screen for completed levels, bonus rooms and letters.

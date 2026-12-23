@@ -2239,6 +2239,9 @@ pub fn dying_light2(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Traversal and Combat are the two skill trees; their points fill the bar to the next level. Inhibitors raise health and stamina."));
         });
     }
+    for list in ["Weapons", "Crafting parts", "Items", "Stash weapons", "Stash"] {
+        dying_light_items(ui, cx, list);
+    }
     let skills: Vec<(String, String)> = match cx.get("/SkillInstance") {
         Some(Value::Object(m)) => m.keys().map(|k| (words(k), format!("{}/SkillLevel", join("/SkillInstance", k)))).collect(),
         _ => vec![],
@@ -2248,7 +2251,7 @@ pub fn dying_light2(ui: &mut Ui, cx: &mut GameCtx) {
             let q = filter_box(ui, "dl2_sk", tr("e.g. dash"));
             let rows: Vec<(String, String)> = skills.into_iter().filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q)).collect();
             egui::ScrollArea::vertical().show_list(ui, "dl2_sk_s", 320.0, |ui| value_rows(ui, cx, "dl2_skills", &rows));
-            ui.weak(tr("1 means learned. Everything else in the save (items, map, quests) is in the Values tab."));
+            ui.weak(tr("1 means learned."));
         });
     }
 }
@@ -2280,7 +2283,7 @@ pub fn dying_light(ui: &mut Ui, cx: &mut GameCtx) {
     });
 }
 
-/// One list of a Dying Light save: each item's count, and the condition of weapons that wear out.
+/// One list of a Dying Light or Dying Light 2 save: each item's count, and the condition of weapons that wear out.
 fn dying_light_items(ui: &mut Ui, cx: &mut GameCtx, title: &'static str) {
     let base = format!("/{title}");
     let mut names = keys_of(cx, &base);
@@ -2289,6 +2292,9 @@ fn dying_light_items(ui: &mut Ui, cx: &mut GameCtx, title: &'static str) {
     }
     names.sort_by(|a, b| super::simple::natural_cmp(a, b));
     panel(ui, title, |ui| {
+        if title == "Crafting parts" {
+            super::crafting::button(super::Game::DyingLight2, ui, cx);
+        }
         let q = super::simple::filter(ui, &base, names.len());
         names.retain(|n| q.is_empty() || n.to_lowercase().contains(&q));
         egui::ScrollArea::vertical().show_list(ui, ("dying_light", title), 420.0, |ui| {
@@ -2303,7 +2309,7 @@ fn dying_light_items(ui: &mut Ui, cx: &mut GameCtx, title: &'static str) {
                     for (part, tip) in [("Condition", tr("Condition")), ("Rounds loaded", tr("Rounds loaded")), ("Count", "")] {
                         let p = join(&p, part);
                         if cx.get(&p).is_some() {
-                            cx.row_fixed_as_is(ui, &names[i], &p, 200.0, 80.0);
+                            cx.row_fixed_as_is(ui, &names[i], &p, if part == "Count" { 200.0 } else { 260.0 }, 80.0);
                             ui.weak(tip); // i18n-ok: translated in the list above
                             break;
                         }
