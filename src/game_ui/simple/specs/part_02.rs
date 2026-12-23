@@ -308,47 +308,6 @@ pub(super) const X4: Spec = Spec {
     tables: &[Table { title: "Crew", path: "/Crew", name: &["/Name"], only: &[], cols: &[("Piloting", "/Piloting"), ("Morale", "/Morale"), ("Management", "/Management"), ("Engineering", "/Engineering"), ("Boarding", "/Boarding")], names: &[] }],
 };
 
-// ------------------------------------------------------------------ Mutant Year Zero: Road to Eden
-
-pub(super) const MYZ: Spec = Spec {
-    name: "Mutant Year Zero: Road to Eden",
-    tab: "Squad",
-    accent: (150, 170, 70),
-    kind: Some("Unreal Engine save (ZoneSavegame)"),
-    markers: &["/Inventory/Scrap", "/PlayerUnits", "/Ark/Population"],
-    subtitle: "A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.",
-    tiles: &[("Scrap", "/Inventory/Scrap"), ("Weapon parts", "/Inventory/WeaponParts"), ("Medpacks", "/Inventory/Medpacks")],
-    sections: &[
-        Section {
-            title: "The Ark",
-            rows: &[
-                ("Artifact points available", "/Ark/AvailableArtifactPoints"), ("Artifact points spent", "/Ark/SpentArtifactPoints"),
-                ("Population", "/Ark/Population"), ("Food quality", "/Ark/FoodQuality"), ("Recruits this week", "/Ark/AvailableRecruitsThisWeek"),
-                ("Electricity level", "/Ark/ElectricityLevel"), ("Science level", "/Ark/ScienceLevel"), ("Living level", "/Ark/LivingLevel"),
-            ],
-        },
-        Section { title: "Squad", rows: &[("Squad level", "/SquadXPData/SquadLevel"), ("Elias level", "/EliasLevel"), ("Week", "/CurrentWeek")] },
-    ],
-    lists: &[List {
-        title: "Shared stock",
-        path: "/Inventory",
-        shape: Shape::Map,
-        names: &[("Scrap", "Scrap"), ("WeaponParts", "Weapon parts"), ("Medpacks", "Medpacks")],
-        max: None,
-    }],
-    tables: &[Table {
-        title: "Squad members",
-        path: "/PlayerUnits",
-        name: &["/UniqueCharacterName"],
-        only: &[],
-        cols: &[
-            ("Level", "/Level"), ("Max health", "/MaxHitpoints"), ("Health", "/Hitpoints"),
-            ("Max sanity", "/MaxSanity"), ("Sanity", "/Sanity"), ("Mutation points", "/MutationPoints"),
-        ],
-        names: &[("bormin", "Bormin"), ("dux", "Dux"), ("selma", "Selma"), ("farrow", "Farrow"), ("magnus", "Magnus")],
-    }],
-};
-
 // ------------------------------------------------------------------ Car Mechanic Simulator 2021
 
 pub(super) const CMS21: Spec = Spec {
@@ -439,34 +398,6 @@ pub(super) const MEDIEVAL_DYNASTY: Spec = Spec {
     ],
     lists: &[],
     tables: &[],
-};
-
-// ------------------------------------------------------------------ Warhammer 40,000: Mechanicus
-
-pub(super) const MECHANICUS: Spec = Spec {
-    name: "Warhammer 40,000: Mechanicus",
-    tab: "Cadmus",
-    accent: (200, 60, 50),
-    kind: Some(crate::fmt::mechanicus::KIND),
-    markers: &["/Ark/Blackstone"],
-    subtitle: "Meta.sav of a save slot. Blackstone is the Ark's research currency; SaveState.sav (the game's checksum of this file) is updated when you save.",
-    tiles: &[("Blackstone", "/Ark/Blackstone"), ("Cognition bonus points", "/Ark/Cognition bonus points")],
-    sections: &[Section {
-        title: "Ark",
-        rows: &[
-            ("Extra deployment points", "/Ark/Extra deployment points"), ("Troop deployment cost reduction", "/Ark/Troop deployment cost reduction"),
-            ("Techpriest slots", "/Ark/Techpriest slots"), ("Troop slots", "/Ark/Troop slots"),
-        ],
-    }],
-    lists: &[],
-    tables: &[Table {
-        title: "Techpriests",
-        path: "/Techpriests",
-        name: &["/Name"],
-        only: &[],
-        cols: &[("Level", "/Level"), ("XP", "/XP"), ("Skill points", "/Skill points"), ("Slot points", "/Slot points"), ("Augment capacity", "/Augment capacity"), ("Health", "/Health")],
-        names: &[],
-    }],
 };
 
 // ------------------------------------------------------------------ Ori and the Blind Forest
@@ -622,44 +553,6 @@ pub(super) const ENDER_LILIES: Spec = Spec {
         },
         List { title: "Spirit levels", path: "/Player/Inventory/ItemSpiritLevels", shape: Shape::Map, names: crate::fmt::gvas_items::ENDER_LILIES_SPIRITS, max: None },
     ],
-    tables: &[],
-};
-
-// ------------------------------------------------------------------ Shadow Warrior 2
-
-pub(super) const SW2: Spec = Spec {
-    name: "Shadow Warrior 2",
-    tab: "Lo Wang",
-    accent: (214, 60, 48),
-    kind: Some(crate::fmt::roadhog::KIND),
-    markers: &["/PlayerTemplate/Stats/Money", "/PlayerTemplate/Stats/Level"],
-    subtitle: "save_auto.bin and the other .bin saves in the game's save folder (each is a zip; the text inside is opened for you). Weapons and upgrades are in the Tree tab under PlayerTemplate.",
-    tiles: &[
-        ("Level", "/PlayerTemplate/Stats/Level"), ("Money", "/PlayerTemplate/Stats/Money"),
-        ("Crystal points", "/PlayerTemplate/Stats/CrystalPoints"), ("Perk points", "/PlayerTemplate/Stats/PerksPoints"),
-    ],
-    sections: &[
-        Section {
-            title: "Lo Wang",
-            rows: &[
-                ("Level", "/PlayerTemplate/Stats/Level"), ("Experience", "/PlayerTemplate/Stats/XP"), ("Money", "/PlayerTemplate/Stats/Money"),
-                ("Crystal points", "/PlayerTemplate/Stats/CrystalPoints"), ("Perk points", "/PlayerTemplate/Stats/PerksPoints"),
-                ("Health", "/PlayerTemplate/Stats/HP"), ("Mana (chi)", "/PlayerTemplate/Stats/Mana"), ("Rage", "/PlayerTemplate/Stats/Rage"),
-            ],
-        },
-        Section {
-            title: "Ammunition",
-            rows: &[
-                ("Light bullets", "/PlayerTemplate/Stats/Ammo_Bullet_Light"), ("Medium bullets", "/PlayerTemplate/Stats/Ammo_Bullet_Medium"),
-                ("Heavy bullets", "/PlayerTemplate/Stats/Ammo_Bullet_Heavy"), ("Shells", "/PlayerTemplate/Stats/Ammo_Shell"),
-                ("Energy", "/PlayerTemplate/Stats/Ammo_Energy"), ("Plasma", "/PlayerTemplate/Stats/Ammo_Plasma"),
-                ("Rockets", "/PlayerTemplate/Stats/Ammo_Rocket"), ("Grenades", "/PlayerTemplate/Stats/Ammo_Grenade"),
-                ("Bolts", "/PlayerTemplate/Stats/Ammo_Bolt"), ("Arrows", "/PlayerTemplate/Stats/Ammo_Arrow"),
-                ("Chainsaw fuel", "/PlayerTemplate/Stats/Ammo_Chainsaw"),
-            ],
-        },
-    ],
-    lists: &[],
     tables: &[],
 };
 
