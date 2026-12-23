@@ -56846,8 +56846,8 @@ Creativity
 Aspiration score
 = Hedef puanı
 
-The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
-= Bir kaydın klasöründeki, bölümün adını taşıyan .sav dosyası. Sağlık, zırh ve mühimmat. Önce oyunu kapat.
+The .sav file of the level you are in, from the folder of a save. Health, armor and ammo. Close the game first.
+= Bir kaydın klasöründeki, bulunduğun bölümün .sav dosyası. Sağlık, zırh ve mühimmat. Önce oyunu kapat.
 
 10mm bullets
 = 10 mm mermi
@@ -59132,8 +59132,8 @@ User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health,
 Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
 = Oyun ekranı: bilgi, grubun sağlığı, odağı ve eylem puanları ile herkesin taşıdığı altın, deneyim ve eşyalar
 
-Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
-= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save içindeki Macro. Krediler, açılmış karakterler ve silahlar, donanımlar, prestij ve jetonlar. Önce oyunu kapat.
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Marco, Eri and Fio are there from the start and show as Off. Close the game first.
+= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save içindeki Macro. Krediler, açılmış karakterler ve silahlar, donanımlar, prestij ve jetonlar. Marco, Eri ve Fio baştan beri vardır ve "Kapalı" görünür. Önce oyunu kapat.
 
 Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
 = Oyun ekranı: krediler, açılmış karakterler ve silahlar, donanımlar, prestij ve jetonlar
