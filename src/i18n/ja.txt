@@ -62327,6 +62327,276 @@ Tower
 Defensive
 = 防御
 
+save.<n> from %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item. Close the game first.
+= %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete の save.<n>。ヘル、ジュースバーの在庫、各キャラクターのレベル・経験値・マナ・カルマ・基本ステータス、各アイテムのステータス。先にゲームを終了してください。
+
+Game screen: HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item
+= ゲーム画面: ヘル、ジュースバーの在庫、各キャラクターのレベル・経験値・マナ・カルマ・基本ステータス、各アイテムのステータス
+
+HL
+= ヘル
+
+Juice Bar
+= ジュースバー
+
+Throw
+= 投げ
+
+HP extract
+= HPエキス
+
+SP extract
+= SPエキス
+
+ATK extract
+= ATKエキス
+
+DEF extract
+= DEFエキス
+
+INT extract
+= INTエキス
+
+RES extract
+= RESエキス
+
+HIT extract
+= HITエキス
+
+SPD extract
+= SPDエキス
+
+ManualSave_<n>.sav, AutoSave_<n>.sav or QuickSave.sav from %LOCALAPPDATA%\Postal4\Saved\SaveGames. Health, armor, ammo, money and items. Close the game first.
+= %LOCALAPPDATA%\Postal4\Saved\SaveGames の ManualSave_<n>.sav, AutoSave_<n>.sav or QuickSave.sav。体力、アーマー、弾薬、お金、アイテム。先にゲームを終了してください。
+
+Game screen: health, armor, ammo, money and items
+= ゲーム画面: 体力、アーマー、弾薬、お金、アイテム
+
+intData.txt, stringData.txt or permData.txt from %USERPROFILE%\AppData\LocalLow\John Szymanski\My Friendly Neighborhood. Health, loaded ammo and maps (intData), the items you carry (stringData), cheat tapes and unlocks (permData). Close the game first.
+= %USERPROFILE%\AppData\LocalLow\John Szymanski\My Friendly Neighborhood の intData.txt, stringData.txt or permData.txt。体力・装填中の弾薬・マップ（intData）、持っているアイテム（stringData）、チートテープと解放要素（permData）。先にゲームを終了してください。
+
+Game screen: health, loaded ammo and maps (intData), the items you carry (stringData), cheat tapes and unlocks (permData)
+= ゲーム画面: 体力・装填中の弾薬・マップ（intData）、持っているアイテム（stringData）、チートテープと解放要素（permData）
+
+SaveFile_<n>.es3 from %USERPROFILE%\AppData\LocalLow\Double Dagger Studio\Little Kitty, Big City. Shinies, stamina, the map and the fast travel portals. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Double Dagger Studio\Little Kitty, Big City の SaveFile_<n>.es3。キラキラ、スタミナ、マップ、ファストトラベルのポータル。先にゲームを終了してください。
+
+Game screen: shinies, stamina, the map and the fast travel portals
+= ゲーム画面: キラキラ、スタミナ、マップ、ファストトラベルのポータル
+
+Kitty
+= 子ネコ
+
+Shinies
+= キラキラ
+
+Has the map
+= マップを所持
+
+Portal 1
+= ポータル1
+
+Portal 2
+= ポータル2
+
+Portal 3
+= ポータル3
+
+Portal 4
+= ポータル4
+
+Portal 5
+= ポータル5
+
+Portal 6
+= ポータル6
+
+Portal 7
+= ポータル7
+
+Portal 8
+= ポータル8
+
+Portal 9
+= ポータル9
+
+Loaded ammo
+= 装填中の弾薬
+
+Loaded shotgun ammo
+= 装填中の散弾
+
+Cheat tapes
+= チートテープ
+
+Studio map
+= スタジオのマップ
+
+Exterior map
+= 屋外のマップ
+
+Basement map
+= 地下のマップ
+
+Mega wrench
+= メガレンチ
+
+Chipmunk voices
+= シマリスボイス
+
+Recording mode
+= 録画モード
+
+Speedrun mode
+= スピードランモード
+
+The Dude
+= デュード
+
+Ammo and items
+= 弾薬とアイテム
+
+*.sav from %LOCALAPPDATA%\11bitstudios\Frostpunk2\Steam\Saved\SaveGames. Heatstamps, food, coal, oil, materials, prefabs, goods and steam cores in the city and in each colony, and the size of every community. Close the game first.
+= %LOCALAPPDATA%\11bitstudios\Frostpunk2\Steam\Saved\SaveGames の *.sav。都市と各コロニーのヒートスタンプ・食料・石炭・石油・資材・プレハブ・物資・蒸気コア、各コミュニティの人数。先にゲームを終了してください。
+
+Game screen: heatstamps, food, coal, oil, materials, prefabs, goods and steam cores in the city and in each colony, and the size of every community
+= ゲーム画面: 都市と各コロニーのヒートスタンプ・食料・石炭・石油・資材・プレハブ・物資・蒸気コア、各コミュニティの人数
+
+Heatstamps
+= ヒートスタンプ
+
+City stockpile
+= 都市の備蓄
+
+People in each community
+= 各コミュニティの人数
+
+Colony stockpiles
+= コロニーの備蓄
+
+Prefabs
+= プレハブ
+
+Steam cores
+= 蒸気コア
+
+Tunche_savefile.tnch from %USERPROFILE%\AppData\LocalLow\Leap Game Studios\Tunche\Tunche_SaveSlot_<n>. Shards, charges and food, and every hero's coins, experience, health, mana and potions, once for the camp and once for the run. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Leap Game Studios\Tunche\Tunche_SaveSlot_<n> の Tunche_savefile.tnch。シャード、チャージ、食料と、各ヒーローのコイン・経験値・体力・マナ・ポーション（キャンプ用と冒険中用がそれぞれあります）。先にゲームを終了してください。
+
+Game screen: shards, charges and food, and every hero's coins, experience, health, mana and potions, once for the camp and once for the run
+= ゲーム画面: シャード、チャージ、食料と、各ヒーローのコイン・経験値・体力・マナ・ポーション（キャンプ用と冒険中用がそれぞれあります）
+
+SaveGame.nb from %USERPROFILE%\AppData\LocalLow\StudioKoba\Narita Boy. Health, every ability and the keys you carry in all three slots. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\StudioKoba\Narita Boy の SaveGame.nb。3つのスロットそれぞれの体力、すべてのアビリティ、持っている鍵。先にゲームを終了してください。
+
+Game screen: health, every ability and the keys you carry in all three slots
+= ゲーム画面: 3つのスロットそれぞれの体力、すべてのアビリティ、持っている鍵
+
+Heroes at camp
+= キャンプのヒーロー
+
+Heroes in the run
+= 冒険中のヒーロー
+
+Shoulder bash
+= ショルダーバッシュ
+
+Down stab
+= 下突き
+
+Dash stab
+= ダッシュ突き
+
+Floppyboard
+= フロッピーボード
+
+Yellow aura
+= 黄色のオーラ
+
+Blue aura
+= 青のオーラ
+
+Red aura
+= 赤のオーラ
+
+Yellow wildfire
+= 黄色のワイルドファイア
+
+Blue wildfire
+= 青のワイルドファイア
+
+Red wildfire
+= 赤のワイルドファイア
+
+Quantic Meditator
+= 量子の瞑想者
+
+Baba
+= ババ
+
+Shape-shifting
+= 変身
+
+Capital
+= 首都
+
+King's palace
+= 王の宮殿
+
+Worm bar
+= ワームバー
+
+Servohorse
+= サーボホース
+
+Lighthouse man
+= 灯台の男
+
+Onsen guru
+= 温泉のグル
+
+Onsen ancients
+= 温泉の長老たち
+
+Onsen taiko
+= 温泉の太鼓
+
+Capital balcony
+= 首都のバルコニー
+
+Fishkoi
+= フィッシュコイ
+
+Train stop
+= 停車駅
+
+Main hall
+= 大広間
+
+Studio
+= スタジオ
+
+Bar
+= バー
+
+Abilities (slot 1)
+= アビリティ（スロット1）
+
+Keys (slot 1)
+= 鍵（スロット1）
+
+Abilities (slot 2)
+= アビリティ（スロット2）
+
+Keys (slot 2)
+= 鍵（スロット2）
+
+Abilities (slot 3)
+= アビリティ（スロット3）
+
+Keys (slot 3)
+= 鍵（スロット3）
+
 A to Z
 = 名前順
 
