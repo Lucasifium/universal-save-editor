@@ -1,0 +1,24 @@
+name = "HELLDIVERS"
+tab = "Helldiver"
+accent = [60, 90, 120]
+kind = "Arrowhead save"
+markers = ["/research_samples", "/lifetime_stats"]
+subtitle = '''helldivers_steam_<account>_user.sav from %APPDATA%\Arrowhead\Helldivers\saves. Research samples and the service record. Close the game first.'''
+tiles = [
+    ["Research samples", "/research_samples"],
+]
+
+[[sections]]
+title = "Research"
+rows = [
+    ["Research samples", "/research_samples"],
+]
+
+[[sections]]
+title = "Service record"
+rows = [
+    ["Missions fought", "/lifetime_stats/missions_fought"],
+    ["Missions won", "/lifetime_stats/missions_won"],
+    ["Kills", "/lifetime_stats/kills"],
+    ["Deaths", "/lifetime_stats/deaths"],
+]

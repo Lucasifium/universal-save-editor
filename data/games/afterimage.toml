@@ -1,0 +1,51 @@
+name = "Afterimage"
+tab = "Renee"
+accent = [120, 170, 200]
+kind = "Afterimage save"
+markers = ["/Coins"]
+subtitle = '''GameSave<n>.aisav (one file per slot) from %LOCALAPPDATA%\Afterimage\Saved\SaveGames. Coins, health, mana, attack, defence, potions, ingredients, food and trade goods. Close the game first.'''
+tiles = [
+    ["Coins", "/Coins"],
+    ["Level", "/Level"],
+]
+
+[[sections]]
+title = "Renee"
+rows = [
+    ["Coins", "/Coins"],
+    ["Maximum health", "/Maximum health"],
+    ["Maximum mana", "/Maximum mana"],
+    ["Attack", "/Attack"],
+    ["Magic attack", "/Magic attack"],
+    ["Defence", "/Defence"],
+]
+
+[[tables]]
+title = "Potions"
+path = "/Potions"
+name = ["/Item"]
+cols = [["Count", "/Count"]]
+
+[[tables]]
+title = "Potions in storage"
+path = "/Potions in storage"
+name = ["/Item"]
+cols = [["Count", "/Count"]]
+
+[[tables]]
+title = "Ingredients"
+path = "/Ingredients"
+name = ["/Item"]
+cols = [["Count", "/Count"]]
+
+[[tables]]
+title = "Food"
+path = "/Food"
+name = ["/Item"]
+cols = [["Count", "/Count"]]
+
+[[tables]]
+title = "Trade goods"
+path = "/Trade goods"
+name = ["/Item"]
+cols = [["Count", "/Count"]]

@@ -1,0 +1,14 @@
+name = "StarCraft"
+tab = "Players"
+accent = [60, 110, 170]
+kind = "StarCraft save"
+markers = ["/Players"]
+subtitle = '''<save name>.sng (one file per save, named after it) from <game folder>\save\<player>. Minerals and gas of every player, in StarCraft and Brood War. Close the game first.'''
+tiles = [
+]
+
+[[tables]]
+title = "Players"
+path = "/Players"
+name = ["/Name"]
+cols = [["Race", "/Race"], ["Minerals", "/Minerals"], ["Gas", "/Gas"]]
