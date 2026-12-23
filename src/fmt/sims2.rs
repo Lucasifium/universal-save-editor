@@ -83,9 +83,9 @@ fn funds_at(b: &[u8]) -> Option<usize> {
     (at + 16 + members.checked_mul(4)? <= b.len()).then_some(at)
 }
 
-const PERSONALITY: [(&str, usize); 5] = [("Neat", 0x1A), ("Outgoing", 0x18), ("Active", 0x12), ("Playful", 0x16), ("Nice", 0x10)];
+const PERSONALITY: [(&str, usize); 5] = [("Neat", 0x1A), ("Outgoing", 0x18), ("Active", 0x12), (crate::i18n::tx("Playful"), 0x16), (crate::i18n::tx("Nice"), 0x10)];
 const SKILLS: [(&str, usize); 7] =
-    [("Cooking", 0x20), ("Mechanical", 0x24), ("Charisma", 0x22), ("Body", 0x2E), ("Logic", 0x30), ("Creativity", 0x2A), ("Cleaning", 0x1E)];
+    [("Cooking", 0x20), ("Mechanical", 0x24), ("Charisma", 0x22), ("Body", 0x2E), ("Logic", 0x30), (crate::i18n::tx("Creativity"), 0x2A), ("Cleaning", 0x1E)];
 
 fn age(v: u16) -> String {
     match v {
@@ -157,7 +157,7 @@ fn person(b: &mut Builder, path: &[&str], f: &dbpf::Flat) {
     p.push("Job performance");
     b.field(&p, at(0x8A), Kind::U16);
     p.pop();
-    p.push("Aspiration score");
+    p.push(crate::i18n::tx("Aspiration score"));
     b.field(&p, at(0x14C), Kind::U16);
 }
 

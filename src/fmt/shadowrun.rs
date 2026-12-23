@@ -235,6 +235,27 @@ fn kind_of(title: &str, points: &[&[u8]]) -> &'static str {
     }
 }
 
+/// A scene id as words, without its act and part numbers: "a3_HK_Hub" is "HK Hub",
+/// "a2_WalledCity_s1" is "Walled City".
+fn scene_name(id: &str) -> String {
+    let number = |p: &str| p.is_ascii() && (2..4).contains(&p.len()) && p[1..].bytes().all(|b| b.is_ascii_digit());
+    let mut parts: Vec<&str> = id.split('_').filter(|p| !p.is_empty()).collect();
+    if parts.len() > 1 && number(parts[0]) {
+        parts.remove(0);
+    }
+    if parts.len() > 1 && parts.last().is_some_and(|p| number(p)) {
+        parts.pop();
+    }
+    let mut out = String::new();
+    for c in parts.join(" ").chars() {
+        if c.is_uppercase() && out.ends_with(char::is_lowercase) {
+            out.push(' ');
+        }
+        out.push(c);
+    }
+    out
+}
+
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let (title, points) = open(d)?;
     let mut leaves = vec![];
@@ -243,8 +264,8 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         let runner = message(point, RUNNER)?;
         let scene = text(point, 4)?;
         let mut row = Map::new();
-        let named = text(point, 1).filter(|t| !t.is_empty() && !t.contains("$("));
-        row.insert("Scene".into(), named.unwrap_or(scene).into());
+        let named = text(point, 1).map(|t| t.trim().to_string()).filter(|t| !t.is_empty() && !t.contains("$("));
+        row.insert("Scene".into(), named.unwrap_or_else(|| scene_name(&scene)).into());
         if let Some(name) = text(runner, 8) {
             row.insert("Runner".into(), name.into());
         }
@@ -317,6 +338,13 @@ mod tests {
         }
         d.extend([80, 1]);
         d
+    }
+
+    #[test]
+    fn scene_ids_read_as_words() {
+        for (id, name) in [("a3_HK_Hub", "HK Hub"), ("a2_WalledCity_s1", "Walled City"), ("Is0belTrust_s1", "Is0bel Trust"), ("c01-s1", "c01-s1")] {
+            assert_eq!(scene_name(id), name);
+        }
     }
 
     #[test]

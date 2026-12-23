@@ -2224,7 +2224,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return None;
         }
         if let Some(json) = fmt::owlcat::open(data) {
-            ctx.hint = Some(tx("Pathfinder save: its party, money and header are shown together; changed parts are written back with their checksums.").into());
+            ctx.hint = Some(tx("Owlcat save: its party, money and header are shown together; changed parts are written back with their checksums.").into());
             return Some((Layer::Owlcat { archive: Arc::new(data.to_vec()) }, json));
         }
         return renpy_unzip(data).or_else(|| generic_unzip(data, ctx));

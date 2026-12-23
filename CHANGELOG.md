@@ -210,6 +210,8 @@
 - Star Wars Jedi Knight: Dark Forces II, Mysteries of the Sith, Carmageddon, X-Blades and Painkiller: Overdose: new screens.
 - Dark Envoy and Bombshell: new screens.
 - New look: dark navy panels with gold headings, square corners and the Nunito Sans typeface. The light theme follows the same style.
+- Many game screens read better: items and characters have proper names instead of internal ones, yes/no values are switches, and squeezed or stray columns are fixed. Among them are The Sims 2, Warriors All-Stars, S.T.A.L.K.E.R., Escape from Tarkov single player, Torchlight III, Slime Rancher, Tooth and Tail, Voidtrain and Valheim.
+- Warhammer 40,000: Rogue Trader saves open on their own screen again.
 - Elden Ring: change equipped weapons, ammunition, armor and talismans, and hand in the Shadow of the Erdtree bell bearings. Characters last saved on an early patch can now be given weapons, armor and Ashes of War too.
 - Dark Souls: pick which bonfires you can warp to. In Dark Souls Remastered you can also change your attuned spells.
 - Dark Souls II: Scholar of the First Sin: light any bonfire, DLC included.

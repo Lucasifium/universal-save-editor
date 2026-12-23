@@ -35,9 +35,15 @@ fn item(id: &str) -> Option<&'static Item> {
     ITEMS.iter().find(|i| i.0 == id)
 }
 
+/// Tools the game names in one word.
+const TOOLS: [(&str, &str); 2] = [("wateringcan", "Watering Can"), ("trashgrabber", "Trash Grabber")];
+
 fn item_name(id: &str) -> String {
     if id.is_empty() {
         return tr("Empty").to_string();
+    }
+    if let Some((_, name)) = TOOLS.iter().find(|t| t.0 == id) {
+        return name.to_string();
     }
     item(id).map_or_else(|| crate::names::humanize(id), |i| i.1.to_string())
 }
