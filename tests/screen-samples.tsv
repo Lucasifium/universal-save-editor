@@ -261,7 +261,7 @@ High on Life	sample	public saves from savegame.pro (pc-high-on-life-savegame)
 Hogwarts	sample	public fixture from the pygvas repository
 HogwartsDb	sample	public early saves from savegame.pro (pc-hogwarts-legacy-savegame), whose database is stored uncompressed; current saves pack it with Oodle
 HollowKnight	sample	public fixture from the GAMES repository
-HoloCure - Save the Fans!	sample	public fixture from the GAMES repository
+HoloCure - Save the Fans!	sample	public fixture from the GAMES repository; layout of the MIT-licensed holocure-save-editor
 Horizon Chase Turbo	sample	public saves from savegameworld.com (pc-horizon-chase-turbo-savegame-100; Epic Games Store profile)
 Horizon Forbidden West	sample	public 100% save pack (PC Complete Edition)
 Horizon Zero Dawn	sample	public practice/speedrun save pack
@@ -329,6 +329,7 @@ Minecraft Dungeons	sample	public saves from savegame.pro and a public backup rep
 Minecraft Dungeons II	sample	public save from a public backup repository
 MISERY	sample	public world save from a save-sharing site
 Mon Bazou	sample	public saves from savegame.pro (pc-mon-bazou-savegame)
+Mon Bazou: vehicles	sample	braaaap.txt of the same saves
 Monster Hunter Generations Ultimate	sample	public save from a player's repository
 Monster Hunter: World	sample	public save-sharing site save from before Iceborne (saves since Iceborne are not supported)
 Monster Train	sample	public metagameSave.json from a GitHub repository
@@ -619,7 +620,7 @@ Wreckfest	sample	public career.cres of the older one-block form (header number 4
 Wreckfest garage	sample	public cars5.ccrs of both header numbers (4 from savegame.pro, 7 from the RSWreckGarage samples)
 X Rebirth	sample	public save from a save-sharing site (early build)
 X-COM: UFO Defense and Terror from the Deep (original saves)	sample	public original-game save from a save-sharing site
-X4	sample	public late-game saves (147 and 166 MB XML) from savegame.pro; opened with the credits-only reader
+X4: Foundations	sample	public late-game saves (147 and 166 MB XML) from savegame.pro
 Xcom	sample	public saves from a save-sharing site (XCOM: Enemy Unknown)
 Xcom2	sample	public saves from a save-sharing site (XCOM 2 and XCOM: Chimera Squad)
 Xenoblade Chronicles: Definitive Edition	sample	public main story saves (levels 6 to 53) shared in a public repository
@@ -1374,6 +1375,7 @@ Quarantine Zone: The Last Check	sample	public save from a save-sharing site
 Car Dealer Simulator	sample	public save from a save-sharing site
 GRIME	sample	public save from a save-sharing site
 Dead Island 2	sample	public save from a save-sharing site
+LEGO Star Wars: The Complete Saga	sample	public save from savegame.pro
 Spore	sample	public PC saves from a save-sharing site
 Max Payne	sample	public PC saves from a save-sharing site
 Max Payne 2: The Fall of Max Payne	sample	public PC saves from a save-sharing site
@@ -1396,6 +1398,14 @@ Lost Ruins	sample	public save from a save-sharing site
 Iratus: Lord of the Dead	sample	public save from a save-sharing site
 Snow Plowing Simulator	sample	public save from a save-sharing site
 Saloon Simulator	sample	public save from a save-sharing site
+Disney Epic Mickey: Rebrushed	sample	public PC saves from savegame.pro and savegameworld.com
+Carnivores 2	sample	public PC saves from savegame.pro and savegameworld.com
+Thief (2014)	sample	public PC saves from savegame.pro and savegameworld.com
+Agents of Mayhem	sample	public PC saves from savegame.pro and savegameworld.com
+Grand Theft Auto 2	sample	public PC saves from savegame.pro and savegameworld.com
+Worms 3D	sample	public PC saves from savegame.pro and savegameworld.com
+Worms Forts: Under Siege	sample	public PC saves from savegame.pro and savegameworld.com
+Rayman Redemption	sample	public PC saves from savegame.pro and savegameworld.com
 Disgaea 6 Complete	sample	public save from a save-sharing site
 POSTAL 4: No Regerts	sample	public save from a save-sharing site
 My Friendly Neighborhood	sample	public save from a save-sharing site
