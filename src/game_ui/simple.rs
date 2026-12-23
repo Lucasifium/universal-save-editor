@@ -1750,6 +1750,7 @@ pub(crate) mod tests {
         // take longest to make.
         let ctx = egui::Context::default();
         crate::theme::install_fonts(&ctx);
+        let _ = ctx.run(egui::RawInput::default(), |_| {});
         let cut = |i: usize, root: &Value, w: f32| -> Vec<String> {
             ctx.memory_mut(|m| {
                 let mut empty = egui::Memory::default();
