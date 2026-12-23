@@ -1,0 +1,34 @@
+name = "Agarest: Generations of War"
+tab = "Party"
+accent = [150, 60, 90]
+kind = "Agarest: Generations of War save"
+markers = ["/Party/EP", "/Stats"]
+subtitle = '''Agarest<NN>.sav (one file per slot) from Documents\My Games\Ghostlight Ltd\Agarest - Generations of War. Gold, TP, EP, and each character's level, experience, HP and stats. Close the game first.'''
+tiles = [
+    ["Gold", "/Party/Gold"],
+    ["TP", "/Party/TP"],
+    ["EP", "/Party/EP"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+]
+
+[[tables]]
+title = "Stats"
+path = "/Stats"
+name = []
+cols = [
+    ["STR", "/STR"],
+    ["VIT", "/VIT"],
+    ["AGI", "/AGI"],
+    ["INT", "/INT"],
+    ["LUK", "/LUK"],
+]

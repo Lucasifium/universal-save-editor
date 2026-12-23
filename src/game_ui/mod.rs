@@ -88,6 +88,7 @@ mod nier;
 mod nioh2;
 mod nightreign;
 mod sims;
+mod slime;
 mod sotf;
 mod screens2;
 pub mod stellaris;
@@ -517,7 +518,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
     Some(match kind {
         "Elden Ring character" => Game::EldenRing,
         "Dark Souls III character" => Game::DarkSouls3,
-        "Dark Souls II character" => Game::DarkSouls2,
+        "Dark Souls II character" | crate::fmt::ds2_world::KIND => Game::DarkSouls2,
         "Dark Souls character" => Game::DarkSouls1,
         "Sekiro character" => Game::Sekiro,
         "Terraria player" => Game::Terraria,
@@ -1183,7 +1184,7 @@ pub struct GameCtx<'a> {
     /// where every value can be edited.
     pub tree: Option<&'a TreeDoc>,
     pub edits: Vec<(String, Value)>,
-    /// For saves inside an archive (a Cairn slot pack): the entry open now and all entries.
+    /// For saves inside an archive (a Cairn slot pack, a FromSoftware save): the entry open now and all entries.
     /// The third item is the entry the game itself would load (Cairn: the newest save).
     pub archive: Option<(&'a str, &'a [String], Option<&'a str>)>,
     /// An entry of that archive the screen asked to open instead.

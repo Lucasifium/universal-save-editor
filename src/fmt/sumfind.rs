@@ -82,7 +82,7 @@ impl Algo {
     }
 
     /// The checksum of `d` as a number (hashes: not used).
-    fn value(self, d: &[u8]) -> u64 {
+    pub(crate) fn value(self, d: &[u8]) -> u64 {
         match self {
             Algo::Crc32 => {
                 let mut h = flate2::Crc::new();
