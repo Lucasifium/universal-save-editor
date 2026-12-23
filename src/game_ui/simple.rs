@@ -1716,9 +1716,12 @@ pub(crate) mod tests {
             let nums: Vec<f32> = t.rsplit("spans ").next().unwrap_or("").split(|c: char| !(c.is_ascii_digit() || c == '-')).filter_map(|x| x.parse().ok()).collect();
             nums.len() >= 4 && nums[0] > nums[3] - 120.0
         };
+        // One window for them all, emptied before each: it keeps the letters it has drawn, which
+        // take longest to make.
+        let ctx = egui::Context::default();
+        crate::theme::install_fonts(&ctx);
         let cut = |i: usize, root: &Value, w: f32| -> Vec<String> {
-            let ctx = egui::Context::default();
-            crate::theme::install_fonts(&ctx);
+            ctx.memory_mut(|m| *m = egui::Memory { options: m.options.clone(), ..Default::default() });
             let mut bad = vec![];
             for frame in 0..3 {
                 let input = egui::RawInput { screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(w, 800.0))), ..Default::default() };
