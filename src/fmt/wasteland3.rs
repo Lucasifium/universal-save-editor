@@ -179,18 +179,18 @@ pub fn pack(original: &[u8], xml: &[u8]) -> Result<Vec<u8>, String> {
 // ------------------------------------------------------------------ the XML document
 
 /// An element: its name, where its content starts and ends, and its child elements.
-struct Node {
+pub(super) struct Node {
     name: String,
-    cs: usize,
-    ce: usize,
+    pub(super) cs: usize,
+    pub(super) ce: usize,
     kids: Vec<Node>,
 }
 
 impl Node {
-    fn kid(&self, name: &str) -> Option<&Node> {
+    pub(super) fn kid(&self, name: &str) -> Option<&Node> {
         self.kids.iter().find(|k| k.name == name)
     }
-    fn all<'a>(&'a self, name: &'a str) -> impl Iterator<Item = &'a Node> + 'a {
+    pub(super) fn all<'a>(&'a self, name: &'a str) -> impl Iterator<Item = &'a Node> + 'a {
         self.kids.iter().filter(move |k| k.name == name)
     }
 }
@@ -281,7 +281,7 @@ impl P<'_> {
     }
 }
 
-fn root(d: &[u8]) -> Result<Node, String> {
+pub(super) fn root(d: &[u8]) -> Result<Node, String> {
     let mut p = P { d, pos: 0 };
     p.misc()?;
     p.element(0)
@@ -441,6 +441,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     view.insert("Party".into(), Value::Object(party));
 
+    let mut people = vec![];
     for (section, list) in [("Rangers", Some(pcs)), ("Bench", save.kid("rosterpcs"))] {
         let Some(list) = list else { continue };
         let mut m = Map::new();
@@ -448,6 +449,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let name = pc.kid("displayName").map(|n| b.text(n)).filter(|s| !s.trim().is_empty()).unwrap_or_else(|| "Ranger".into());
             let key = unique_key(&m, &name);
             let r = b.ranger(pc, &format!("/{section}/{}", esc(&key)));
+            people.push((section, m.len(), key.clone()));
             m.insert(key, Value::Object(r));
         }
         if section == "Rangers" || !m.is_empty() {
@@ -487,7 +489,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
 
     let backend = W3Backend { data: Arc::new(d.to_vec()), spans: b.spans };
-    Ok(TreeDoc::new(Value::Object(view), b.editable, "Wasteland 3 save", Box::new(backend)))
+    let mut doc = TreeDoc::new(Value::Object(view), b.editable, "Wasteland 3 save", Box::new(backend));
+    super::wasteland3_add::offer(&mut doc, &people);
+    Ok(doc)
 }
 
 #[cfg(test)]

@@ -1438,6 +1438,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
         "Space Haven" => super::space::space_haven(ui, cx),
         "WorldBox - God Simulator" => super::worldbox::show(ui, cx),
         "World War Z (and Aftermath)" | "World War Z weapons" => super::wwz::show(ui, cx),
+        "Star Wars Jedi: Fallen Order / Survivor" => super::jedi::show(ui, cx),
         "Wreckfest garage" => super::wreckfest::show(ui, cx),
         "Medieval Dynasty" | "Medieval Dynasty (co-op versions)" => super::medieval_dynasty::show(ui, cx),
         "Single Player Tarkov (SPT)" => super::tarkov::show(ui, cx),
