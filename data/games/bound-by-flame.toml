@@ -1,0 +1,25 @@
+name = "Bound by Flame"
+tab = "Hero"
+accent = [190, 90, 40]
+kind = "Bound by Flame save"
+markers = ["/Party/Gold", "/Player/Experience"]
+subtitle = '''save_<date>.fsav (one file per save, named after it) from Documents\Bound by Flame. Gold, experience, potions, ammunition and crafting parts. Close the game first.'''
+tiles = [
+    ["Gold", "/Party/Gold"],
+    ["Experience", "/Player/Experience"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Gold", "/Party/Gold"],
+    ["Experience", "/Player/Experience"],
+    ["Skill points spent", "/Player/Skill points spent"],
+    ["Area", "/Party/Area"],
+    ["Play time", "/Party/Play time"],
+]
+
+[[lists]]
+title = "Supplies"
+path = "/Supplies"
+shape = "map"

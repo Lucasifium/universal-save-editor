@@ -1,0 +1,14 @@
+name = "Castlevania: Lords of Shadow 2"
+tab = "Dracula"
+accent = [170, 50, 60]
+kind = "Lords of Shadow 2 save"
+markers = ["/Saves/0/Experience points"]
+subtitle = '''Profile.LordsOfShadow2 from Documents\MercurySteam\Castlevania Lords of Shadow 2\<account>. Experience points, potions and dodo eggs of both saves. Close the game first.'''
+tiles = [
+]
+
+[[tables]]
+title = "Saves"
+path = "/Saves"
+name = ["/Save"]
+cols = [["Experience points", "/Experience points"], ["Life potions", "/Life potions"], ["Focus potions", "/Focus potions"], ["Energy potions", "/Energy potions"], ["Speed potions", "/Speed potions"], ["Dodo eggs", "/Dodo eggs"]]

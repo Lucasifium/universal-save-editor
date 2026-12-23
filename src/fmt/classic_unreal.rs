@@ -37,8 +37,59 @@ struct Game {
 const AMMO: &str = "AmmoAmount";
 /// The items beyond the first.
 const COPIES: &str = "NumCopies";
+/// How often a ter'angreal can still be used.
+const CHARGES: &str = "CurCharges";
 
-const GAMES: [Game; 13] = [
+const GAMES: [Game; 15] = [
+    Game {
+        kind: "Deep Space Nine: The Fallen save",
+        versions: 73..=73,
+        player: &[
+            "DS9_Sisko", "DS9_SiskoES", "DS9_SiskoEVA", "DS9_Kira", "DS9_KiraES", "DS9_KiraEVA", "DS9_KiraCard", "DS9_KiraBeaten",
+            "DS9_Worf", "DS9_WorfES", "DS9_WorfEVA", "DS9_WorfBeaten",
+        ],
+        values: &[("Health", "Health", 1, Is(100))],
+        carried: &[
+            ("Ammo", tx("Phaser rifle"), "DS9_FederationPhaserRifleAmmo", AMMO, Is(999)),
+            ("Ammo", tx("Cardassian disruptor"), "DS9_CardDisruptorAmmo", AMMO, Is(999)),
+            ("Ammo", tx("EM pulse rifle"), "DS9_EMPulseRifleAmmo", AMMO, Is(999)),
+            ("Ammo", tx("Plasma thrower"), "DS9_PlasmaThrowerAmmo", AMMO, Is(999)),
+            ("Ammo", tx("Photon grenades"), "DS9_FederationPhotonGrenadeAmmo", AMMO, Is(999)),
+            ("Ammo", tx("Phaser mines"), "DS9_FederationPhaserMineDummyAmmo", AMMO, Is(999)),
+            ("Items", tx("Red hyposprays"), "DS9_HypoSprayRed", COPIES, Is(3)),
+            ("Items", tx("Yellow hyposprays"), "DS9_HypoSprayYellow", COPIES, Is(3)),
+            ("Items", tx("Bajoran hyposprays"), "DS9_BajoranHypoSpray", COPIES, Is(3)),
+            ("Items", tx("Cardassian hyposprays"), "DS9_CardassianHypoSpray", COPIES, Is(3)),
+            ("Items", tx("Jem'Hadar hyposprays"), "DS9_JemHadarHypoSpray", COPIES, Is(3)),
+        ],
+        owned: true,
+    },
+    Game {
+        kind: "The Wheel of Time save",
+        versions: 61..=69,
+        player: &["AesSedai"],
+        values: &[("Health", "Health", 1, Is(100))],
+        carried: &[
+            ("Items", tx("Dart"), "AngrealInvDart", CHARGES, Is(100)),
+            ("Items", "Fireball", "AngrealInvFireball", CHARGES, Is(35)),
+            ("Items", tx("Seeker"), "AngrealInvSeeker", CHARGES, Is(20)),
+            ("Items", tx("Lightning"), "AngrealInvLightning", CHARGES, Is(30)),
+            ("Items", "Decay", "AngrealInvDecay", CHARGES, Is(10)),
+            ("Items", tx("Balefire"), "AngrealInvBalefire", CHARGES, Is(10)),
+            ("Items", tx("Explosive ward"), "AngrealInvExpWard", CHARGES, Is(25)),
+            ("Items", tx("Earth tremor"), "AngrealInvEarthTremor", CHARGES, Is(10)),
+            ("Items", tx("Whirlwind"), "AngrealInvWhirlwind", CHARGES, Is(40)),
+            ("Items", tx("Ice"), "AngrealInvIce", CHARGES, Is(10)),
+            ("Items", tx("Heal"), "AngrealInvHeal", CHARGES, Is(10)),
+            ("Items", "Shield", "AngrealInvShield", CHARGES, Is(10)),
+            ("Items", tx("Fire shield"), "AngrealInvFireShield", CHARGES, Is(10)),
+            ("Items", "Reflect", "AngrealInvReflect", CHARGES, Is(5)),
+            ("Items", tx("Remove curse"), "AngrealInvRemoveCurse", CHARGES, Is(10)),
+            ("Items", tx("Swap places"), "AngrealInvSwapPlaces", CHARGES, Is(10)),
+            ("Items", tx("Levitate"), "AngrealInvLevitate", CHARGES, Is(50)),
+        ],
+        owned: true,
+    },
     Game {
         kind: "Land of the Dead: Road to Fiddler's Green save",
         versions: 126..=126,

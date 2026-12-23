@@ -1,0 +1,35 @@
+name = "Bendy and the Dark Revival"
+tab = "Audrey"
+accent = [200, 160, 80]
+markers = ["/m_PlayerData/m_Statistics/m_Slugs", "/m_PlayerData/m_Statistics/m_Toolkits"]
+subtitle = '''<save>.save (one file per save, named after it) from %USERPROFILE%\AppData\LocalLow\Joey Drew Studios\Bendy and the Dark Revival\data. Slugs, parts, batteries and other supplies, and upgrades. Close the game first.'''
+tiles = [
+    ["Slugs", "/m_PlayerData/m_Statistics/m_Slugs"],
+    ["Parts", "/m_PlayerData/m_Statistics/m_Parts"],
+]
+
+[[sections]]
+title = "Audrey"
+rows = [
+    ["Slugs", "/m_PlayerData/m_Statistics/m_Slugs"],
+    ["Food eaten", "/m_PlayerData/m_Statistics/m_Food"],
+    ["Enemies defeated", "/m_PlayerData/m_Statistics/m_Kills"],
+]
+
+[[sections]]
+title = "Supplies"
+rows = [
+    ["Gent cards", "/m_PlayerData/m_Statistics/m_Cards"],
+    ["Toolkits", "/m_PlayerData/m_Statistics/m_Toolkits"],
+    ["Parts", "/m_PlayerData/m_Statistics/m_Parts"],
+    ["Battery casings", "/m_PlayerData/m_Statistics/m_BatteryCasings"],
+    ["Batteries", "/m_PlayerData/m_Statistics/m_Batteries"],
+]
+
+[[sections]]
+title = "Upgrades"
+rows = [
+    ["Health", "/m_PlayerData/m_Statistics/m_UpgradeLevelHealth"],
+    ["Stamina", "/m_PlayerData/m_Statistics/m_UpgradeLevelStamina"],
+    ["Ability", "/m_PlayerData/m_Statistics/m_UpgradeLevelAbility"],
+]

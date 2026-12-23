@@ -1,0 +1,19 @@
+name = "Star Trek: Deep Space Nine: The Fallen"
+tab = "Player"
+accent = [40, 90, 150]
+kind = "Deep Space Nine: The Fallen save"
+markers = ["/Save/Level"]
+subtitle = '''A .dsa file from the Save folder. Health, ammo and items. Close the game first.'''
+tiles = [
+    ["Health", "/Player/Health"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

@@ -1,0 +1,31 @@
+name = "ANTONBLAST"
+tab = "Anton"
+accent = [220, 60, 50]
+markers = ["/inventory/scoreCurrency", "/inventory/permanentHp"]
+subtitle = '''antonblast_save_slot<n>.sav (one file per slot) from %LOCALAPPDATA%\ANTONBLAST. Points to spend, extra health, accessories, and the stages you have cleared. Close the game first.'''
+tiles = [
+    ["Points to spend", "/inventory/scoreCurrency"],
+    ["Extra health", "/inventory/permanentHp"],
+]
+
+[[sections]]
+title = "Anton"
+rows = [
+    ["Points to spend", "/inventory/scoreCurrency"],
+    ["Extra health", "/inventory/permanentHp"],
+]
+
+[[sections]]
+title = "Accessories"
+rows = [
+    ["Shutter shades", "/inventory/shutterShadesUnlocked"],
+    ["Cowboy hat", "/inventory/cowboyHatUnlocked"],
+    ["Character follower", "/inventory/characterFollowerUnlocked"],
+    ["Polar follower", "/inventory/polarFollowerUnlocked"],
+]
+
+[[tables]]
+title = "Stages"
+path = "/stageData"
+cols = [["Visited", "/visited"], ["Cleared", "/cleared"], ["High score", "/highScore"], ["Best combo", "/bestCombo"]]
+names = [["concreteJungle", "Concrete Jungle"], ["crimsonFactory", "Crimson Factory"], ["malledAlive", "Malled Alive"], ["limesABeach", "Lime's A Beach"], ["devilledGardens", "Devilled Gardens"], ["distilledHill", "Distilled Hill"], ["boilerCity", "Boiler City"], ["hellManor", "Hell Manor"], ["tallbuster", "Tallbuster"], ["theBigBath", "The Big Bath"], ["theMadMall", "The Mad Mall"], ["theMysteriousGlasshouse", "The Mysterious Glasshouse"], ["pinballMire", "Pinball Mire"], ["maulbuster", "Maulbuster"], ["satan", "Satan"], ["slowroastSewer", "Slowroast Sewer"], ["bombCandyMines", "Bomb Candy Mines"], ["smallbuster", "Smallbuster"], ["ringADing", "Ring-A-Ding"], ["freakoDragon", "Freako Dragon"], ["jewelGhoul", "Jewel Ghoul"], ["cinnamonSprings", "Cinnamon Springs"], ["brawlbuster", "Brawlbuster"]]

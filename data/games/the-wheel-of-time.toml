@@ -1,0 +1,14 @@
+name = "The Wheel of Time"
+tab = "Player"
+accent = [150, 120, 50]
+kind = "The Wheel of Time save"
+markers = ["/Save/Level"]
+subtitle = '''A .usa file from the Save folder. Health and items. Close the game first.'''
+tiles = [
+    ["Health", "/Player/Health"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

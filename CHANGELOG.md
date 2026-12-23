@@ -15,6 +15,34 @@
 - Gothic: critical hit chance with each kind of weapon, lockpicking and pickpocketing risk, and magic circle. Gothic II: weapon skills and magic circle.
 - Gothic 3: protection against weapons and elements.
 - Subsistence: the power and mass of each base.
+- Tony Hawk's Pro Skater 2 (PC): new screen for every pro's cash and stats.
+- Duke Nukem Forever: new screen for ego and ammo.
+- Resident Evil 4 (2007): new screen for pesetas, health and ammo in every slot.
+- Ninja Gaiden Sigma and Ninja Gaiden Sigma 2 (Master Collection): new screens for essence.
+- Manhunt (2003): new screen for health and the ammo carried into every scene.
+- Deadpool: new screen for Deadpool points, weapons and every upgrade.
+- Command & Conquer: Renegade: new screen for health, armor and ammo.
+- Vampire: The Masquerade - Redemption: new screen for money and each party member's experience, health, blood, humanity, strength, dexterity and stamina.
+- Beyond Good & Evil (2003): new screen for units.
+- Blade Runner (1997): new screen for chinyen, difficulty and special ammunition.
+- Oddworld: Abe's Oddysee and Abe's Exoddus: new screens for the Mudokons you rescued.
+- Blood (1997): new screen for health, armor, ammo, weapons and items.
+- Thief Gold, Thief: The Dark Project and Thief II: new screens for health, arrows, potions and bombs.
+- Halo: Combat Evolved (2003): new screen for health, shield, grenades and ammo.
+- Medal of Honor: Allied Assault and Spearhead: new screen for health, ammo and grenades.
+- American McGee's Alice: new screen for health and willpower.
+- Star Trek: Elite Force II: new screen for health and ammo.
+- Mafia (2002): new screen for health and ammo.
+- Heavy Metal: F.A.K.K. 2: new screen for health and ammo.
+- Wizardry: Bane of the Cosmic Forge: new screen for the party's experience, gold, hit points, attributes and spell points.
+- Shade: Wrath of Angels: new screen for health, daemon time, tears, sword level and ammo.
+- Dune II: new screen for credits.
+- Alpha Prime: new screen for health, oxygen, bullet time and spare ammo.
+- The Wheel of Time: new screen for health and the charges of your ter'angreal.
+- Star Trek: Deep Space Nine: The Fallen: new screen for health, ammo and hyposprays.
+- Silent Hill: Homecoming: new screen for health, healing items and spare ammo in every slot.
+- Silent Hill 4: The Room: new screen for health in every slot, and the ammo and supplies in the chest.
+- SiN and Wages of Sin: new screen for health, armor and ammo.
 - Dead Island 2: new screen for money, crafting materials, zombie parts, ammunition and weapon levels.
 - GRIME: new screen for Mass, Ardor, hunt points and Breath.
 - Car Dealer Simulator: new screen for money, reputation, bills and the condition of every car.
@@ -511,6 +539,42 @@
 - Ski-E-O! Ski Resort Tycoon: new screen for money, ticket price, experience, and the wage of the people you can hire.
 - Super Stunt Spectacular: new screen for points to spend, career level and best scores.
 - Adrenalin: Extreme Show: new screen for money.
+- Warrior Kings: new screen for food, wood and gold of every player on the map.
+- Gravity Circuit: new screen for money, rescue tokens, health and burst.
+- Afterimage: new screen for coins, health, mana, attack, defence, potions, ingredients, food and trade goods.
+- Yuppie Psycho: new screen for credits, and how many of each item you carry.
+- Shenmue III: new screen for money and training experience.
+- Alwa's Awakening: new screen for health, keys, orbs and magic.
+- Football Referee Simulator: new screen for money, level, points, followers, and what you own from the shop.
+- ANTONBLAST: new screen for points to spend, extra health, accessories, and the stages you have cleared.
+- Bendy and the Dark Revival: new screen for slugs, parts, batteries and other supplies, and upgrades.
+- Five Nights at Freddy's: Security Breach: new screen for security level, flash charges, Fazwatch and Freddy power, Freddy's upgrades and arcade high scores.
+- Resident Evil 6: new screen for skill points.
+- Castlevania: Lords of Shadow - Mirror of Fate HD: new screen for experience points, health, magic and ammo.
+- Castlevania: Lords of Shadow 2: new screen for experience points, potions and dodo eggs of both saves.
+- Chris Sawyer's Locomotion: new screen for money and loan of every company.
+- Divinity: Dragon Commander: new screen for gold and research points of every commander.
+- Tropico 3: new screen for the treasury, and the Swiss bank account once it holds money.
+- République: new screen for the money Hope can spend.
+- Warcraft II: Battle.net Edition: new screen for gold, lumber and oil of every player.
+- Command & Conquer: new screen for credits of every side.
+- Command & Conquer: Red Alert: new screen for credits of every side.
+- Command & Conquer: Yuri's Revenge: new screen for credits of every side.
+- Command & Conquer: Generals Zero Hour: new screen for money and general's points of every player.
+- StarCraft: new screen for minerals and gas of every player, in StarCraft and Brood War.
+- Disney Infinity: new screen for sparks, and the money of each play set.
+- Gauntlet: Slayer Edition: new screen for the gold of all five heroes.
+- HELLDIVERS: new screen for research samples and the service record.
+- Hard Reset Redux: new screen for level, experience, skill points, health and shield.
+- Mercenaries 2: World in Flames: new screen for money, fuel and the stock of airstrikes.
+- Neverend: new screen for money, experience, health, attributes and weapon skills.
+- Rise of Nations: Rise of Legends: new screen for wealth, and military, research, magic and hero points of the campaign.
+- Sports Car GT: new screen for credits and race results.
+- Just Die Already: new screen for the tickets you hold.
+- Hard to Be a God: new screen for money, experience, skill points, health, energy and skills.
+- Mars: War Logs: new screen for serum, experience, ammunition, potions and crafting parts.
+- Bound by Flame: new screen for gold, experience, potions, ammunition and crafting parts.
+- The Technomancer: new screen for serum, experience of the hero and the companions, potions and crafting parts.
 - Final Fantasy (NES), Phantasy Star, Super Mario Kart, Super Punch-Out!!, Yoshi's Story, Pokémon Snap and Sonic Rush: new screens for emulator saves.
 - Sonic Adventure 2: the main save now opens too, with lives, rings, story progress, upgrades and the rank, score, time and rings of every mission. Chao can also change type, looks, animal parts, medals and lessons. The GameCube version's saves work as well.
 - Solatorobo: Red the Hunter and Muramasa: The Demon Blade: new screens for emulator saves.
