@@ -62414,3 +62414,273 @@ Tower
 
 Defensive
 = Защита
+
+save.<n> from %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item. Close the game first.
+= save.<n> из %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, запасы сок-бара, уровень, опыт, мана, карма и базовые характеристики каждого персонажа, а также характеристики каждого предмета. Сначала закройте игру.
+
+Game screen: HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item
+= Экран игры: HL, запасы сок-бара, уровень, опыт, мана, карма и базовые характеристики каждого персонажа, а также характеристики каждого предмета
+
+HL
+= HL
+
+Juice Bar
+= Сок-бар
+
+Throw
+= Бросок
+
+HP extract
+= Экстракт HP
+
+SP extract
+= Экстракт SP
+
+ATK extract
+= Экстракт ATK
+
+DEF extract
+= Экстракт DEF
+
+INT extract
+= Экстракт INT
+
+RES extract
+= Экстракт RES
+
+HIT extract
+= Экстракт HIT
+
+SPD extract
+= Экстракт SPD
+
+ManualSave_<n>.sav, AutoSave_<n>.sav or QuickSave.sav from %LOCALAPPDATA%\Postal4\Saved\SaveGames. Health, armor, ammo, money and items. Close the game first.
+= ManualSave_<n>.sav, AutoSave_<n>.sav or QuickSave.sav из %LOCALAPPDATA%\Postal4\Saved\SaveGames. Здоровье, броня, боеприпасы, деньги и предметы. Сначала закройте игру.
+
+Game screen: health, armor, ammo, money and items
+= Экран игры: здоровье, броня, боеприпасы, деньги и предметы
+
+intData.txt, stringData.txt or permData.txt from %USERPROFILE%\AppData\LocalLow\John Szymanski\My Friendly Neighborhood. Health, loaded ammo and maps (intData), the items you carry (stringData), cheat tapes and unlocks (permData). Close the game first.
+= intData.txt, stringData.txt or permData.txt из %USERPROFILE%\AppData\LocalLow\John Szymanski\My Friendly Neighborhood. Здоровье, заряженные патроны и карты (intData), предметы с собой (stringData), чит-кассеты и открытия (permData). Сначала закройте игру.
+
+Game screen: health, loaded ammo and maps (intData), the items you carry (stringData), cheat tapes and unlocks (permData)
+= Экран игры: здоровье, заряженные патроны и карты (intData), предметы с собой (stringData), чит-кассеты и открытия (permData)
+
+SaveFile_<n>.es3 from %USERPROFILE%\AppData\LocalLow\Double Dagger Studio\Little Kitty, Big City. Shinies, stamina, the map and the fast travel portals. Close the game first.
+= SaveFile_<n>.es3 из %USERPROFILE%\AppData\LocalLow\Double Dagger Studio\Little Kitty, Big City. Блестяшки, выносливость, карта и порталы быстрого перемещения. Сначала закройте игру.
+
+Game screen: shinies, stamina, the map and the fast travel portals
+= Экран игры: блестяшки, выносливость, карта и порталы быстрого перемещения
+
+Kitty
+= Кошечка
+
+Shinies
+= Блестяшки
+
+Has the map
+= Есть карта
+
+Portal 1
+= Портал 1
+
+Portal 2
+= Портал 2
+
+Portal 3
+= Портал 3
+
+Portal 4
+= Портал 4
+
+Portal 5
+= Портал 5
+
+Portal 6
+= Портал 6
+
+Portal 7
+= Портал 7
+
+Portal 8
+= Портал 8
+
+Portal 9
+= Портал 9
+
+Loaded ammo
+= Заряжено патронов
+
+Loaded shotgun ammo
+= Заряжено в дробовик
+
+Cheat tapes
+= Чит-кассеты
+
+Studio map
+= Карта студии
+
+Exterior map
+= Карта окрестностей
+
+Basement map
+= Карта подвала
+
+Mega wrench
+= Мегаключ
+
+Chipmunk voices
+= Голоса бурундуков
+
+Recording mode
+= Режим записи
+
+Speedrun mode
+= Режим спидрана
+
+The Dude
+= Чувак
+
+Ammo and items
+= Боеприпасы и предметы
+
+*.sav from %LOCALAPPDATA%\11bitstudios\Frostpunk2\Steam\Saved\SaveGames. Heatstamps, food, coal, oil, materials, prefabs, goods and steam cores in the city and in each colony, and the size of every community. Close the game first.
+= *.sav из %LOCALAPPDATA%\11bitstudios\Frostpunk2\Steam\Saved\SaveGames. Тепловые марки, еда, уголь, нефть, материалы, заготовки, товары и паровые ядра в городе и в каждой колонии, а также размер каждой общины. Сначала закройте игру.
+
+Game screen: heatstamps, food, coal, oil, materials, prefabs, goods and steam cores in the city and in each colony, and the size of every community
+= Экран игры: тепловые марки, еда, уголь, нефть, материалы, заготовки, товары и паровые ядра в городе и в каждой колонии, а также размер каждой общины
+
+Heatstamps
+= Тепловые марки
+
+City stockpile
+= Запасы города
+
+People in each community
+= Людей в каждой общине
+
+Colony stockpiles
+= Запасы колоний
+
+Prefabs
+= Заготовки
+
+Steam cores
+= Паровые ядра
+
+Tunche_savefile.tnch from %USERPROFILE%\AppData\LocalLow\Leap Game Studios\Tunche\Tunche_SaveSlot_<n>. Shards, charges and food, and every hero's coins, experience, health, mana and potions, once for the camp and once for the run. Close the game first.
+= Tunche_savefile.tnch из %USERPROFILE%\AppData\LocalLow\Leap Game Studios\Tunche\Tunche_SaveSlot_<n>. Осколки, заряды и еда, а также монеты, опыт, здоровье, мана и зелья каждого героя, отдельно для лагеря и для вылазки. Сначала закройте игру.
+
+Game screen: shards, charges and food, and every hero's coins, experience, health, mana and potions, once for the camp and once for the run
+= Экран игры: осколки, заряды и еда, а также монеты, опыт, здоровье, мана и зелья каждого героя, отдельно для лагеря и для вылазки
+
+SaveGame.nb from %USERPROFILE%\AppData\LocalLow\StudioKoba\Narita Boy. Health, every ability and the keys you carry in all three slots. Close the game first.
+= SaveGame.nb из %USERPROFILE%\AppData\LocalLow\StudioKoba\Narita Boy. Здоровье, все способности и ключи, которые вы несёте, во всех трёх слотах. Сначала закройте игру.
+
+Game screen: health, every ability and the keys you carry in all three slots
+= Экран игры: здоровье, все способности и ключи, которые вы несёте, во всех трёх слотах
+
+Heroes at camp
+= Герои в лагере
+
+Heroes in the run
+= Герои на вылазке
+
+Shoulder bash
+= Удар плечом
+
+Down stab
+= Удар вниз
+
+Dash stab
+= Удар с рывка
+
+Floppyboard
+= Флоппиборд
+
+Yellow aura
+= Жёлтая аура
+
+Blue aura
+= Синяя аура
+
+Red aura
+= Красная аура
+
+Yellow wildfire
+= Жёлтый дикий огонь
+
+Blue wildfire
+= Синий дикий огонь
+
+Red wildfire
+= Красный дикий огонь
+
+Quantic Meditator
+= Квантовый медитатор
+
+Baba
+= Баба
+
+Shape-shifting
+= Смена облика
+
+Capital
+= Столица
+
+King's palace
+= Дворец короля
+
+Worm bar
+= Бар «Червь»
+
+Servohorse
+= Сервоконь
+
+Lighthouse man
+= Смотритель маяка
+
+Onsen guru
+= Гуру онсэна
+
+Onsen ancients
+= Старейшины онсэна
+
+Onsen taiko
+= Тайко онсэна
+
+Capital balcony
+= Балкон столицы
+
+Fishkoi
+= Фишкой
+
+Train stop
+= Остановка поезда
+
+Main hall
+= Главный зал
+
+Studio
+= Студия
+
+Bar
+= Бар
+
+Abilities (slot 1)
+= Способности (слот 1)
+
+Keys (slot 1)
+= Ключи (слот 1)
+
+Abilities (slot 2)
+= Способности (слот 2)
+
+Keys (slot 2)
+= Ключи (слот 2)
+
+Abilities (slot 3)
+= Способности (слот 3)
+
+Keys (slot 3)
+= Ключи (слот 3)

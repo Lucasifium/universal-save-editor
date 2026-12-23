@@ -1,0 +1,29 @@
+name = "Little Kitty, Big City"
+tab = "Kitty"
+accent = [80, 130, 170]
+kind = "Easy Save 3 data"
+markers = ["/CatCurrency/value/CurrencyAmounts/0/Amount", "/CatStaminaStat/value"]
+subtitle = '''SaveFile_<n>.es3 from %USERPROFILE%\AppData\LocalLow\Double Dagger Studio\Little Kitty, Big City. Shinies, stamina, the map and the fast travel portals. Close the game first.'''
+tiles = [["Shinies", "/CatCurrency/value/CurrencyAmounts/0/Amount"], ["Stamina", "/CatStaminaStat/value"]]
+
+[[sections]]
+title = "Kitty"
+rows = [
+    ["Shinies", "/CatCurrency/value/CurrencyAmounts/0/Amount"],
+    ["Stamina", "/CatStaminaStat/value"],
+    ["Has the map", "/PlayerHasMap/value"],
+]
+
+[[sections]]
+title = "Fast travel"
+rows = [
+    ["Portal 1", "/PurchasedPortals/value/0"],
+    ["Portal 2", "/PurchasedPortals/value/1"],
+    ["Portal 3", "/PurchasedPortals/value/2"],
+    ["Portal 4", "/PurchasedPortals/value/3"],
+    ["Portal 5", "/PurchasedPortals/value/4"],
+    ["Portal 6", "/PurchasedPortals/value/5"],
+    ["Portal 7", "/PurchasedPortals/value/6"],
+    ["Portal 8", "/PurchasedPortals/value/7"],
+    ["Portal 9", "/PurchasedPortals/value/8"],
+]
