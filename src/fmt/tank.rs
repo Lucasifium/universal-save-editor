@@ -10,6 +10,8 @@ use std::io::{Read, Write};
 /// Every chunk but a file's last keeps this many bytes at its end as they are.
 const TAIL: usize = 16;
 const MOST: usize = 256 << 20;
+/// The sums end here.
+const HEADER: usize = 0x58;
 
 struct Entry {
     name: String,
@@ -59,10 +61,10 @@ impl<'a> Tank<'a> {
     pub fn new(d: &'a [u8], magic: &[u8; 8]) -> Option<Self> {
         d.starts_with(magic).then_some(())?;
         let [dirs, list, len, data] = [12, 16, 20, 24].map(|at| u32_at(d, at).unwrap_or(usize::MAX));
-        (data <= dirs && dirs < list && dirs.checked_add(len)? == d.len()).then_some(())?;
+        (HEADER <= data && data <= dirs && dirs < list && dirs.checked_add(len)? == d.len()).then_some(())?;
         let mut files = vec![];
         let n = u32_at(d, list)?;
-        let mut named = 0;
+        let (mut named, mut kept, mut plain) = (0, 0, 0);
         for i in 0..n {
             let at = list.checked_add(u32_at(d, list + 4 + i * 4)?)?;
             let [size, offset, packed, name] = [u32_at(d, at + 4)?, u32_at(d, at + 8)?, u32_at(d, at + 24)?, u32_at(d, at + 28)? & 0xFFFF];
@@ -78,7 +80,10 @@ impl<'a> Tank<'a> {
             (from.checked_add(stored)? <= dirs && size <= MOST && (zip.is_none() || chunk > TAIL)).then_some(())?;
             // Entries that share bytes would add up to more names than the file holds.
             named += name;
-            (named <= d.len()).then_some(())?;
+            // The same goes for their contents.
+            kept += stored;
+            plain += size;
+            (named <= d.len() && kept <= d.len() && plain <= MOST).then_some(())?;
             let name = d.get(name_at..name_at + name)?.iter().map(|&b| b as char).collect();
             files.push(Entry { name, at, chunks: end, size, from, stored, chunk });
         }
@@ -269,5 +274,20 @@ pub mod tests {
             }
             assert!(Tank::new(&d[..i], b"DSigTank").is_none());
         }
+    }
+
+    #[test]
+    fn refuses_a_short_header_and_too_much_to_unpack() {
+        let magic = b"DSg2Tank";
+        let d = pack(magic, &[("a", vec![7; 50_000]), ("b", vec![0; 9])]);
+        assert!(Tank::new(&d, magic).is_some());
+        let mut short = d.clone();
+        set(&mut short, 24, 0);
+        assert!(Tank::new(&short, magic).is_none());
+        // Together the files would unpack to more than the limit.
+        let mut large = d.clone();
+        let list = u32_at(&d, 16).unwrap();
+        set(&mut large, list + u32_at(&d, list + 4).unwrap() + 4, MOST);
+        assert!(Tank::new(&large, magic).is_none());
     }
 }

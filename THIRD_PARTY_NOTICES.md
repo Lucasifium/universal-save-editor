@@ -6,6 +6,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 
 | What | By | Licence |
 |---|---|---|
+| [webfishing-save-editor (WEBFISHING lure, bait and clothing ids and names)](https://github.com/NotNite/webfishing-save-editor) | NotNite | MIT |
 | [fallout-shelter-save-editor (Fallout Shelter weapon, outfit, junk and recipe ids and names)](https://github.com/dneverson/fallout-shelter-save-editor) | dneverson | MIT |
 | [snowrunner-save-editor (SnowRunner map names and where garages, watchtowers and upgrades are kept)](https://github.com/randombits-dev/snowrunner-save-editor) | Matthew Nienow | MIT |
 | [SpaceHaven-Save-Editor (Space Haven item ids and names, and how much each storage holds)](https://github.com/xLPMG/SpaceHaven-Save-Editor) | xLPMG | GPL-3.0 |
@@ -270,6 +271,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [MHGen Database (Monster Hunter Generations Ultimate item and skill names)](https://github.com/gatheringhallstudios/MHGenDatabase) | DavianCorp and Gathering Hall Studios | MIT |
 | [mario-odyssey-save-editor (Super Mario Odyssey Power Moon and outfit names)](https://github.com/anorum/mario_odyssey_save_editor) | anorum | MIT |
 | [SuperMarioOdysseyArchipelago (Super Mario Odyssey Power Moon ids)](https://github.com/CraftyBoss/SuperMarioOdysseyArchipelago) | CraftyBoss | MIT |
+| [Dark Cloud Enhanced (Dark Cloud item and weapon numbers and where things are kept)](https://github.com/Gundorada-Workshop/DarkCloud-Enhanced) | Gundorada Workshop | BSD-2-Clause |
 | [MDSaveEditor (Metroid Dread save layout and ability names)](https://github.com/KhaosVoid/MDSaveEditor) | KhaosVoid | BSD-3-Clause |
 | [Kirby Forgotten Land Save Editor (Kirby and the Forgotten Land value names)](https://github.com/Yeet2121/kirby-forgotten-land-sw1-2-save-editor) | Yeet2121 | free for any use |
 | [game-tools-collection (Fire Emblem: The Blazing Blade save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
@@ -286,6 +288,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [SkyTemple Randomizer (Pokémon Mystery Dungeon species list)](https://github.com/SkyTemple/skytemple-randomizer) | Capypara and the SkyTemple Contributors | GPL-3.0-or-later |
 | [game-tools-collection (save layouts, names and sums of 3D Dot Game Heroes and Theatrhythm Final Fantasy: Curtain Call)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Castlevania: Circle of the Moon, Harmony of Dissonance, Aria of Sorrow, Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia save layouts, names and sums; the Castlevania collections)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [game-tools-collection (save layouts, names and sums of Konami Krazy Racers, Marvel vs. Capcom 2, Rayman 2, SoulCalibur II, Tomb Raider II and 007: Agent Under Fire)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Paper Mario: The Thousand-Year Door save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Super Mario RPG save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [DQ11_NS (Dragon Quest XI S save key and field positions)](https://github.com/turtle-insect/DQ11_NS) | turtle-insect | GPL-3.0 |
@@ -475,6 +478,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [dlse (Dungeon Lords save layout and skill names)](https://github.com/stolenlan/dlse) | Tyler Anderson | MIT |
 | [shining-editor (Shining Resonance Refrain save layout, item and character names)](https://github.com/type0dev/shining-editor) | CriminalMuppet | GPL-3.0 |
 | [zzio (Zanzarah save layout and item ids)](https://github.com/Helco/zzio) | Helco | MIT |
+| [TrRebootModTools (item codes of the Tomb Raider games from 2013 on)](https://github.com/arcusmaximus/TrRebootModTools) | arcusmaximus | MIT |
+| [cheat-tables (the most of each resource in Shadow of the Tomb Raider)](https://github.com/neurone/cheat-tables) | Giuseppe Bertone | MIT |
 | [HWSEdit (Hammerwatch's save values, class, potion and difficulty names)](https://github.com/joedf/HWSEdit) | Joe DF, Drew Burden | MIT |
 
 Copyright notices of the projects above whose code or tables were used:
@@ -537,6 +542,7 @@ Copyright notices of the projects above whose code or tables were used:
 - MHGen Database (Monster Hunter Generations Ultimate item and skill names): Copyright (c) 2014 DavianCorp. Licensed under MIT.
 - mario-odyssey-save-editor (Super Mario Odyssey Power Moon and outfit names): Copyright (c) 2026 Alex Norum. Licensed under MIT.
 - SuperMarioOdysseyArchipelago (Super Mario Odyssey Power Moon ids): Copyright (c) 2022 CraftyBoss. Licensed under MIT.
+- Dark Cloud Enhanced (Dark Cloud item and weapon numbers and where things are kept): Copyright (c) 2023, Gundorada Workshop. Licensed under BSD-2-Clause.
 - MDSaveEditor (Metroid Dread save layout and ability names): Copyright (c) 2021, Zach "KhaosVoid" Tommey. Licensed under BSD-3-Clause.
 - Kirby Forgotten Land Save Editor (Kirby and the Forgotten Land value names): Copyright (c) Yeet2121. Free for any use.
 - game-tools-collection (Fire Emblem: The Blazing Blade save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
@@ -557,6 +563,7 @@ Copyright notices of the projects above whose code or tables were used:
 - SkyTemple Randomizer (Pokémon Mystery Dungeon species list): Copyright (c) 2020-2024 Capypara and the SkyTemple Contributors. Licensed under GPL-3.0-or-later.
 - game-tools-collection (save layouts, names and sums of 3D Dot Game Heroes and Theatrhythm Final Fantasy: Curtain Call): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Castlevania: Circle of the Moon, Harmony of Dissonance, Aria of Sorrow, Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia save layouts, names and sums; the Castlevania collections): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- game-tools-collection (save layouts, names and sums of Konami Krazy Racers, Marvel vs. Capcom 2, Rayman 2, SoulCalibur II, Tomb Raider II and 007: Agent Under Fire): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Paper Mario: The Thousand-Year Door save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Super Mario RPG save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - recordkeeper (Xenoblade Chronicles 3 save layout): Copyright (c) RoccoDev. Licensed under LGPL-3.0, used here under GPL-3.0.
@@ -595,6 +602,7 @@ Copyright notices of the projects above whose code or tables were used:
 - Medieval-Dynasty-Save-Editor (Medieval Dynasty item names and save layout): Copyright (c) 2026 sopleb. Licensed under MIT.
 - SPT-AKI-Profile-Editor (Single Player Tarkov hideout stations and their levels): Copyright (c) 2022 Дмитрий Худяков. Licensed under MIT.
 - Drydock (Escape Velocity Nova pilot layout and encryption): Copyright (c) 2026 geuis. Licensed under MIT.
+- nsane-save-editor (Crash Bandicoot N. Sane Trilogy save layout, level table and rules): Copyright (c) 2026 blubster. Licensed under MIT.
 - OpenSC2K (SimCity 2000 city layout): Copyright (c) 2026 Nicholas Ochoa. Licensed under MIT.
 
 The MIT, Apache-2.0 and zlib licence texts are included below with the crates that use them.

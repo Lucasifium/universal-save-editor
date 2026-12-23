@@ -20,33 +20,50 @@ pub enum Game {
     Three,
 }
 
-fn prefix(d: &[u8]) -> Option<&[u8]> {
-    d.get(4..24)
+/// The game a save's title names. Most give it as TEKKEN or 鉄拳 (in Shift-JIS) with its number;
+/// some of the first game's titles only say what has been unlocked.
+fn named(title: &[u8]) -> Option<Game> {
+    const TEKKEN: &[u8] = b"\x82\x73\x82\x64\x82\x6a\x82\x6a\x82\x64\x82\x6d";
+    const KANJI: &[u8] = b"\x93\x53\x8c\x9d";
+    const FIRST: [&[u8]; 4] = [
+        // "True f", "真の格闘", "Select" and "TEKKEN:"
+        b"\x82\x73\x82\x92\x82\x95\x82\x85\x81\x40\x82\x86",
+        b"\x90\x5e\x82\xcc\x8a\x69\x93\xac",
+        b"\x82\x72\x82\x85\x82\x8c\x82\x85\x82\x83\x82\x94",
+        b"\x82\x73\x82\x64\x82\x6a\x82\x6a\x82\x64\x82\x6d\x81\x46",
+    ];
+    if FIRST.iter().any(|t| title.starts_with(t)) {
+        return Some(Game::One);
+    }
+    if title.starts_with(b"\x8c\x83\x93\xac\x8d\xc4\x8a\x4a") {
+        return Some(Game::Two);
+    }
+    if title.starts_with(b"\x90\x56\x82\xbd\x82\xc8\x82\xe9\x93\xac\x82\xa2") {
+        return Some(Game::Three);
+    }
+    let rest = [TEKKEN, KANJI].into_iter().find_map(|n| title.windows(n.len()).position(|w| w == n).map(|i| &title[i + n.len()..]))?;
+    match rest.strip_prefix(b"\x81\x40").unwrap_or(rest) {
+        [0x81, 0x6e, ..] => Some(Game::One),
+        [0x82, 0x51, ..] => Some(Game::Two),
+        [0x82, 0x52, ..] => Some(Game::Three),
+        _ => None,
+    }
 }
 
 pub fn game(d: &[u8]) -> Option<Game> {
     if !is_save(d, 1) {
         return None;
     }
-    let t = prefix(d)?;
-    if t.starts_with(&[0x82, 0x73, 0x82, 0x92, 0x82, 0x95, 0x82, 0x85, 0x81, 0x40, 0x82, 0x86]) || t.starts_with(&[0x90, 0x5e, 0x82, 0xcc, 0x8a, 0x69, 0x93, 0xac]) {
-        return Some(Game::One);
-    }
-    let ok = |d: &[u8]| {
-        let a = unscramble(d);
-        a[0x200] == checksum(&a)
+    let game = named(&d[4..0x44])?;
+    let ok = match game {
+        // Its options are plain: sound, music, difficulty, fights, time, wins shown as, continue.
+        Game::One => d[0x201..0x208].iter().zip([1u8, 2, 4, 5, 5, 1, 1]).all(|(v, max)| *v <= max),
+        _ => {
+            let a = unscramble(d);
+            a[0x200] == checksum(&a)
+        }
     };
-    if t.starts_with(&[0x81, 0x6d, 0x82, 0x73, 0x82, 0x64, 0x82, 0x6a, 0x82, 0x6a, 0x82, 0x64, 0x82, 0x6d]) {
-        let g = if t[14..16] == [0x82, 0x51] { Game::Two } else if t[14..18] == [0x81, 0x40, 0x82, 0x52] { Game::Three } else { return None };
-        return ok(d).then_some(g);
-    }
-    if t.starts_with(&[0x8c, 0x83, 0x93, 0xac, 0x8d, 0xc4, 0x8a, 0x4a]) {
-        return ok(d).then_some(Game::Two);
-    }
-    if t.starts_with(&[0x90, 0x56, 0x82, 0xbd, 0x82, 0xc8, 0x82, 0xe9, 0x93, 0xac, 0x82, 0xa2]) {
-        return ok(d).then_some(Game::Three);
-    }
-    None
+    ok.then_some(game)
 }
 
 pub fn looks(d: &[u8]) -> bool {

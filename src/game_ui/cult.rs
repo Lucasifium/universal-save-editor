@@ -492,7 +492,7 @@ fn unlocks(ui: &mut Ui, cx: &mut GameCtx) {
             let new = changed(cx, path, &[], &missing);
             set_ids(cx, path, new);
         }
-        let q = filter_box(ui, &format!("cult_{kind}_q"), "");
+        let q = filter_box(ui, &format!("cult_{kind}_q"), tr("Type to filter…"));
         let shown: Vec<&(String, String, bool, &str)> = rows.iter().filter(|r| q.is_empty() || r.1.to_lowercase().contains(&q)).collect();
         egui::ScrollArea::vertical().show_list(ui, ("cult_unlocks", *kind), 360.0, |ui| {
             row_columns(ui, 280.0, shown.len(), |ui, range, _| {

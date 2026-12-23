@@ -1,0 +1,31 @@
+name = "Saloon Simulator"
+tab = "Saloon"
+accent = [180, 110, 50]
+kind = "Saloon Simulator save"
+markers = ["/Saloon/Money"]
+subtitle = '''*.sav from %LOCALAPPDATA%\SaloonSimulator\Saved\SaveGames. Money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon. Close the game first.'''
+tiles = [["Money", "/Saloon/Money"], ["Ice made", "/Saloon/Ice made"]]
+
+[[sections]]
+title = "Saloon"
+rows = [["Money", "/Saloon/Money"], ["Ice made", "/Saloon/Ice made"]]
+
+[[lists]]
+title = "Bottles (ml)"
+path = "/Bottles"
+shape = "map"
+
+[[lists]]
+title = "Spices"
+path = "/Spices"
+shape = "map"
+
+[[lists]]
+title = "Storage room limits"
+path = "/Storage room"
+shape = "map"
+
+[[lists]]
+title = "Bought for the saloon"
+path = "/Bought for the saloon"
+shape = "map"

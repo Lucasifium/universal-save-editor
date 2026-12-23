@@ -33,8 +33,17 @@ pub struct Wrap {
 
 fn xor(d: &[u8], key: &[u8]) -> Vec<u8> {
     let mut out = d.to_vec();
-    for c in out.chunks_mut(key.len()) {
-        c.iter_mut().zip(key).for_each(|(b, k)| *b ^= k);
+    // Eight bytes at a time: eight times the key is a whole number of those.
+    let keys: Vec<u64> = key.repeat(8).chunks_exact(8).map(|k| u64::from_le_bytes(k.try_into().unwrap())).collect();
+    let mut eights = out.chunks_exact_mut(8);
+    let mut n = 0;
+    for (i, c) in (&mut eights).enumerate() {
+        let v = u64::from_le_bytes((&*c).try_into().unwrap()) ^ keys[i % keys.len()];
+        c.copy_from_slice(&v.to_le_bytes());
+        n = i + 1;
+    }
+    for (i, b) in eights.into_remainder().iter_mut().enumerate() {
+        *b ^= key[(n * 8 + i) % key.len()];
     }
     out
 }
@@ -118,6 +127,17 @@ pub fn games(w: &Wrap) -> &'static str {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn xor_repeats_the_key() {
+        let d: Vec<u8> = (0..500u32).map(|i| (i * 7) as u8).collect();
+        for (_, key) in KEYS {
+            for n in [0, 1, 7, 8, 9, 103, 104, 105, 500] {
+                let want: Vec<u8> = d[..n].iter().zip(key.iter().cycle()).map(|(b, k)| b ^ k).collect();
+                assert_eq!(xor(&d[..n], key), want, "{n}");
+            }
+        }
+    }
 
     #[test]
     fn every_key_round_trips() {

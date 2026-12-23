@@ -232,7 +232,7 @@ pub(super) const STS2: Spec = Spec {
             title: "Characters",
             path: "/character_stats",
             name: &["/id"],
-            only: &[],
+            only: &["!CHARACTER.RANDOM_CHARACTER"],
             cols: &[
                 ("Highest Ascension", "/max_ascension"),
                 ("Preferred Ascension", "/preferred_ascension"),
@@ -619,7 +619,7 @@ pub(super) const WO4: Spec = Spec {
     tiles: &[("Gems", "/Resources/Gems"), ("Crystals", "/Resources/Crystals"), ("Growth Points", "/Resources/Growth Points")],
     sections: &[Section { title: "Resources", rows: &[("Gems", "/Resources/Gems"), ("Crystals", "/Resources/Crystals"), ("Growth Points", "/Resources/Growth Points"), ("Skill Orbs (lower only)", "/Resources/Skill Orbs (can only be lowered)")] }],
     lists: &[List {
-        title: "Weapon elements (fusion materials you own)",
+        title: "Weapon elements",
         path: "/Weapon elements",
         shape: Shape::Map,
         names: &[],

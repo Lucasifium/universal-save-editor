@@ -1,0 +1,20 @@
+name = "F.E.A.R."
+tab = "Player"
+accent = [190, 30, 30]
+kind = "F.E.A.R. save"
+markers = ["/Player/Slow motion"]
+subtitle = '''A slot such as Slot01.sav from the game's folder in Public Documents. Extraction Point and Perseus Mandate open too.'''
+tiles = [
+    ["Health", "/Player/Health"],
+    ["Medkits", "/Player/Medkits"],
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"

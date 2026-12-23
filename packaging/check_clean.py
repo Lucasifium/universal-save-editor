@@ -7,7 +7,8 @@ Looks inside tar.gz / zip / apk files too, as plain bytes and as UTF-16 (Windows
 import io, os, re, sys, tarfile, zipfile
 
 PATTERNS = [
-    rb"[A-Za-z]:[\\/]Users[\\/]",
+    # Public documents are the same folder on every PC (some games keep their saves there).
+    rb"[A-Za-z]:[\\/]Users[\\/](?!Public[\\/])",
     rb"[A-Za-z]:[\\/]a[\\/]",
     rb"/home/runner",
     rb"/Users/runner",

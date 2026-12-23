@@ -814,7 +814,7 @@ pub fn xcom(ui: &mut Ui, cx: &mut GameCtx) {
             let stat = |base: &str, c: &str, i: usize| format!("{base}/{c}/aStats[{i}]");
             let area = egui::ScrollArea::both().show_list(ui, "xcom_s", 420.0, |ui| {
                 egui::Grid::new("xcom_grid").num_columns(9).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
-                    crate::widgets::header_row(ui, "xcom_s", ["Soldier", "Class", "Rank", "XP", "Kills", "HP", "Aim", "Mobility", "Will"].map(crate::i18n::tr_any));
+                    crate::widgets::header_row(ui, "xcom_s", ["Soldier", "Class", "Rank", "XP", "Kills", "HP", "Aim", "Mobility", "Willpower"].map(crate::i18n::tr_any));
                     // The living first, then the fallen.
                     let mut order: Vec<(bool, &(String, &str, &str))> =
                         soldiers.iter().map(|x| (cx.text(&format!("{}/m_strKIAReport", x.0)).is_some_and(|r| !r.is_empty()), x)).collect();
@@ -929,7 +929,7 @@ pub fn xcom2(ui: &mut Ui, cx: &mut GameCtx) {
             let q = filter_box(ui, "xcom2_sold", tr("name or class"));
             let area = egui::ScrollArea::both().show_list(ui, "xcom2_s", 460.0, |ui| {
                 egui::Grid::new("xcom2_grid").num_columns(6 + shown.len()).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
-                    crate::widgets::header_row(ui, "xcom2_s", [if chimera { "Agent" } else { "Soldier" }, "Class", "Rank", "Kills", "Missions", "Ability points"].into_iter().chain(shown.iter().map(|s| s.as_ref())).map(crate::i18n::tr_any));
+                    crate::widgets::header_row(ui, "xcom2_s", [if chimera { "Agent" } else { "Soldier" }, "Class", "Rank", "Kills", "Missions", "Ability points"].into_iter().chain(shown.iter().map(|s| if *s == "Will" { "Willpower" } else { s })).map(crate::i18n::tr_any));
                     for b in &soldiers {
                         let first = cx.text(&format!("{b}/First name")).unwrap_or_default();
                         let last = cx.text(&format!("{b}/Last name")).unwrap_or_default();
@@ -984,13 +984,13 @@ pub fn xcom2(ui: &mut Ui, cx: &mut GameCtx) {
         });
     }
     let rows: Vec<(String, String)> = match cx.get("/Storage") {
-        Some(Value::Object(m)) => m.iter().filter(|(_, v)| v.as_i64().is_some_and(|n| n > 0)).map(|(k, _)| (words(k), join("/Storage", k))).collect(),
+        Some(Value::Object(m)) => m.iter().filter(|(_, v)| v.as_i64().is_some_and(|n| n > 0)).map(|(k, _)| (template_words(k).replace("Advent", "ADVENT"), join("/Storage", k))).collect(),
         _ => vec![],
     };
     if !rows.is_empty() {
         panel(ui, "Storage", |ui| {
             value_rows(ui, cx, "xcom2_store", &rows);
-            ui.weak(tr("Items HQ holds, by the game's template name."));
+            ui.weak(tr("What the Avenger has in storage."));
         });
     }
 }
@@ -2317,7 +2317,7 @@ fn witcher3_gear(ui: &mut Ui, cx: &mut GameCtx) {
     }
     panel(ui, "Gear", |ui| {
         grouped_rows(ui, cx, "w3_gear", "/Gear", tr("Type to filter…"));
-        ui.weak(tr("Each piece's condition, up to 100. A \u{2713} marks what Geralt has equipped."));
+        ui.weak(tr("Each piece's condition, up to 100. A * marks what Geralt has equipped."));
     });
     let worn: Vec<String> = witcher3_leaves(cx, "/Gear").into_iter().filter(|p| cx.num(p).is_some_and(|v| v < 100.0)).collect();
     if super::quick_action(ui, tr("Repair all items"), tr("Sets every weapon and armour piece Geralt carries to full condition."), !worn.is_empty(), tr("Nothing is damaged.")) {
@@ -2579,8 +2579,10 @@ fn p3r_items(ui: &mut Ui, cx: &mut GameCtx) {
 const P4G_CATEGORIES: [&str; 5] = [crate::i18n::tx("Skill cards"), crate::i18n::tx("Books"), crate::i18n::tx("Bugs"), crate::i18n::tx("Costumes"), crate::i18n::tx("Shelf items")];
 
 pub fn p4g(ui: &mut Ui, cx: &mut GameCtx) {
+    // The PlayStation 2 original has no skill cards.
+    let title = if cx.get("/Items/Skill cards").is_some() { "Persona 4 Golden" } else { "Persona 4" };
     let accent = Color32::from_rgb(230, 190, 30);
-    hero(ui, accent, "Persona 4 Golden", "Protagonist", |ui| {
+    hero(ui, accent, title, "Protagonist", |ui| {
         cx.tile(ui, "Yen", "/Protagonist/Yen", accent);
         cx.tile(ui, "Level", "/Protagonist/Level", accent);
         cx.tile(ui, "Experience", "/Protagonist/Experience", accent);
@@ -2763,18 +2765,20 @@ pub fn ffx2(ui: &mut Ui, cx: &mut GameCtx) {
         cx.tile(ui, "Gil", "/Gullwings/Gil", accent);
     });
     const COLS: [&str; 14] = ["Level", "Experience", "HP", "Max HP", "MP", "Max MP", "Strength", "Defense", "Magic", "Magic defense", "Agility", "Accuracy", "Evasion", "Luck"];
+    // Saves of the American PlayStation 2 release keep no level.
+    let cols: Vec<&str> = COLS.into_iter().filter(|k| cx.get(&format!("/Party/Yuna/{k}")).is_some()).collect();
     panel(ui, "Party", |ui| {
         egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ffx2_scroll").show_locked(ui, |ui| {
-            egui::Grid::new("ffx2_party").num_columns(COLS.len() + 1).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
+            egui::Grid::new("ffx2_party").num_columns(cols.len() + 1).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
                 ui.label("");
-                for h in COLS {
+                for h in &cols {
                     ui.strong(crate::i18n::tr_any(h));
                 }
                 ui.end_row();
                 for m in ["Yuna", "Rikku", "Paine"] {
                     let p = join("/Party", m);
                     ui.label(m); // i18n-ok: a name or value from the save, or already translated
-                    for k in COLS {
+                    for &k in &cols {
                         cx.compact(ui, &join(&p, k), if k == "Experience" { 80.0 } else { 52.0 });
                     }
                     ui.end_row();

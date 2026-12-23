@@ -6,6 +6,7 @@ use super::ps_specs::*;
 use super::ps2_specs::*;
 use super::new_specs::*;
 use super::retro_specs::*;
+use super::layout_specs::*;
 use super::n64_specs::*;
 use super::Spec;
 
@@ -412,6 +413,22 @@ pub static SPECS: &[Spec] = &[
     POLICE_SIM,
     ALIENS_FE,
     DOT_HACK,
+    DOT_HACK_GU,
+    RESIDENT_EVIL_2_PS1,
+    RESIDENT_EVIL_3_PS1,
+    RESIDENT_EVIL_4_2005,
+    DEVIL_MAY_CRY_3,
+    DARK_CLOUD,
+    GOD_OF_WAR_2,
+    GOD_OF_WAR_PS2,
+    METAL_GEAR_SOLID,
+    XENOGEARS,
+    KRAZY_RACERS_SPEC,
+    MVC2_SPEC,
+    TOMB_RAIDER_2_SPEC,
+    RAYMAN_2_SPEC,
+    SOULCALIBUR_2_SPEC,
+    AGENT_UNDER_FIRE_SPEC,
     MAD_MAX,
     RAFT,
     RAFT_PLAYER,
@@ -423,6 +440,9 @@ pub static SPECS: &[Spec] = &[
     DK64,
     // More PlayStation 2 games (ps2_specs.rs)
     BOUNCER,
+    FF12_PS2,
+    GTA_LCS,
+    GTA_VCS,
     DOA2,
     DBZ_BT2,
     SMT3,

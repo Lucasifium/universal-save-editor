@@ -580,7 +580,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "Kenshi save" => Game::Kenshi,
         "Kenshi squad" => Game::KenshiSquad,
         "Persona 3 Reload save" => Game::P3r,
-        "Persona 4 Golden save" => Game::P4g,
+        "Persona 4 Golden save" | crate::fmt::p4ps2::KIND => Game::P4g,
         "Final Fantasy X-2 save" => Game::Ffx2,
         "Persona 5 Royal save" => Game::P5r,
         "Persona 5 Strikers save" => Game::P5s,
@@ -1251,7 +1251,7 @@ impl GameCtx<'_> {
     /// when the value isn't in this save.
     pub fn editor(&mut self, ui: &mut Ui, p: &str, width: f32) {
         let name = spoken_name(ui, p);
-        self.editor_as(ui, p, width, &name, false);
+        self.editor_as(ui, p, width, &name, false, false);
     }
 
     /// The width that fits the widest current choice among the drop-downs at `paths`, so a
@@ -1302,10 +1302,10 @@ impl GameCtx<'_> {
 
     /// `editor`, whose controls are named `name` for a screen reader.
     pub fn editor_named(&mut self, ui: &mut Ui, p: &str, width: f32, name: &str) {
-        self.editor_as(ui, p, width, name, true);
+        self.editor_as(ui, p, width, name, true, false);
     }
 
-    fn editor_as(&mut self, ui: &mut Ui, p: &str, width: f32, name: &str, copyable: bool) {
+    fn editor_as(&mut self, ui: &mut Ui, p: &str, width: f32, name: &str, copyable: bool, yes_no: bool) {
         let Some(v) = self.get(p).cloned() else { return };
         if self.modified(p) {
             note_edited(ui);
@@ -1337,8 +1337,13 @@ impl GameCtx<'_> {
             Value::String(s) if choices.is_none() => self.exponent(p, s),
             _ => None,
         };
+        // Yes/no values kept as the text "True"/"False" (.NET) or as 0 and 1 get a switch and are
+        // written back the way they were.
+        let flag = editable && choices.is_none() && (matches!(v.as_str(), Some("True" | "False")) || (yes_no && matches!(v.as_i64(), Some(0 | 1))));
+        let old = v.clone();
         let v = match gm.and_then(serde_json::Number::from_f64).or_else(|| exponent.clone()) {
             Some(n) => Value::Number(n),
+            None if flag => Value::Bool(v == "True" || v == 1),
             None => v,
         };
         // Read as a number, the value no longer equals the text it was opened with.
@@ -1362,6 +1367,8 @@ impl GameCtx<'_> {
         if let Some(nv) = out {
             let nv = match (gm, &nv) {
                 (Some(_), Value::Number(n)) => Value::String(format!("{:.6}", n.as_f64().unwrap_or(0.0))),
+                (None, Value::Bool(on)) if flag && old.is_string() => Value::from(if *on { "True" } else { "False" }),
+                (None, Value::Bool(on)) if flag => Value::from(i64::from(*on)),
                 (None, Value::Number(n)) if exponent.is_some() => Value::String(widgets::number_text(n)),
                 _ => nv,
             };
@@ -1376,6 +1383,12 @@ impl GameCtx<'_> {
         } else {
             self.editor(ui, p, width);
         }
+    }
+
+    /// The editor of a value that is only ever 0 or 1, as a switch.
+    pub fn switch(&mut self, ui: &mut Ui, p: &str, width: f32) {
+        let name = spoken_name(ui, p);
+        self.editor_as(ui, p, width, &name, false, true);
     }
 
     /// An editor without −/+ buttons, for tables with many columns.
@@ -1472,7 +1485,7 @@ impl GameCtx<'_> {
                 } else {
                     (ui.available_width() - 8.0).clamp(60.0, 160.0f32.max(need))
                 };
-                widgets::with_steppers(|| self.editor_as(ui, p, w, caption, false));
+                widgets::with_steppers(|| self.editor_as(ui, p, w, caption, false, false));
             });
         });
     }
@@ -1549,7 +1562,7 @@ impl GameCtx<'_> {
             // Decimals need a wider box than whole numbers. The line has room for −/+ on a phone.
             // A value that is only shown keeps that width too, so the bars start in line.
             let left = ui.cursor().left();
-            widgets::with_steppers(|| self.editor_as(ui, p, box_w, name, false));
+            widgets::with_steppers(|| self.editor_as(ui, p, box_w, name, false, false));
             if let Some((max, color)) = cap {
                 ui.add_space((left + box_w - ui.cursor().left()).max(0.0));
                 let w = (ui.available_width() - 8.0).max(30.0);

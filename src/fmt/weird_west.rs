@@ -86,11 +86,13 @@ fn read(file: &[u8], d: &[u8]) -> Option<TreeDoc> {
             }
         }
         // What never comes in twos may not stack at all, so only things that do are counted.
-        let mut seen: Vec<&str> = vec![];
+        let mut seen: Vec<String> = vec![];
         for (id, n, at) in piles.iter().filter(|p| piles.iter().any(|q| q.0 == p.0 && q.1 > 1)) {
-            let before = seen.iter().filter(|s| *s == id).count();
-            seen.push(id);
-            let name = spaced(id);
+            let name = spaced(id).replace("Elixer", "Elixir");
+            // "Cutlet Raw" reads "Raw Cutlet".
+            let name = name.strip_suffix(" Raw").map_or(name.clone(), |food| format!("Raw {food}"));
+            let before = seen.iter().filter(|s| **s == name).count();
+            seen.push(name.clone());
             let name = if before > 0 { format!("{name} ({})", before + 1) } else { name };
             b.ranged(&["Supplies", &name], *at, Kind::I32, (*n).clamp(1, 2), STACK.max(*n));
         }

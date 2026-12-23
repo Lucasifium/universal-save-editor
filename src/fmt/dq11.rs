@@ -11,7 +11,7 @@
 use super::dq11_items::ITEMS;
 use crate::i18n::tx;
 use crate::tree::{esc, int_in, insert_unique, Backend, TreeDoc};
-use aes::cipher::{generic_array::GenericArray, BlockDecrypt, BlockEncrypt, KeyInit};
+use aes::cipher::{generic_array::GenericArray, BlockEncrypt, KeyInit};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
 use std::sync::Arc;
@@ -52,10 +52,14 @@ pub fn unpack(d: &[u8]) -> Option<(Vec<u8>, Vec<u8>)> {
         return None;
     }
     let cipher = aes::Aes256::new(GenericArray::from_slice(KEY));
-    let mut plain = d[8..].to_vec();
-    for blk in plain.chunks_exact_mut(16) {
-        cipher.decrypt_block(GenericArray::from_mut_slice(blk));
+    // The first block tells for most files.
+    let mut first = d[8..24].to_vec();
+    super::crypto::decrypt_blocks(&cipher, &mut first);
+    if !first.starts_with(b"SQEX") {
+        return None;
     }
+    let mut plain = d[8..].to_vec();
+    super::crypto::decrypt_blocks(&cipher, &mut plain);
     crc_ok(&plain).then(|| (d[..8].to_vec(), plain))
 }
 

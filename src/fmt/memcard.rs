@@ -1,19 +1,23 @@
 //! Console memory-card images from emulators. Each save on the card opens on its own (chosen like
 //! a zip entry) and is written back into the blocks it came from.
 //!
-//! PlayStation (`.mcr`, `.mcd`, `.mem`, `.vgs`, `.gme`): 128 KiB, sixteen 8 KiB blocks. Block 0
+//! PlayStation (`.mcr`, `.mcd`, `.mem`, `.vgs`, `.gme`, `.vmp`): 128 KiB, sixteen 8 KiB blocks. Block 0
 //! holds the card header and fifteen 128-byte directory frames (state, size, next block, file
 //! name, XOR checksum); a save fills one or more of blocks 1–15, its first block starting with
 //! the "SC" title frame. Layout as documented in the no$psx specifications ("Memory Card Data
-//! Format"). DexDrive and VGS images carry an extra header in front of the raw card.
+//! Format"). DexDrive and VGS images carry an extra header in front of the raw card, and so do the
+//! PSP's and Vita's `.vmp`, signed the way the PS3's `.psv` saves are.
 
 pub const PS1_CARD: usize = 128 * 1024;
 const BLOCK: usize = 8192;
 const FRAME: usize = 128;
+const VMP: &[u8] = b"\0PMV";
+const VMP_HEADER: usize = 128;
 
-/// Where the raw card starts in the image (after a DexDrive or VGS header), if this is one.
+/// Where the raw card starts in the image (after a DexDrive, VGS or PSP header), if this is one.
 pub fn ps1_offset(d: &[u8]) -> Option<usize> {
-    [0usize, 64, 3904].into_iter().find(|&o| d.len() == o + PS1_CARD && d[o..].starts_with(b"MC\0") && (o != 64 || d.starts_with(b"VgsM")) && (o != 3904 || d.starts_with(b"123-456-STD"))).or_else(|| dex_cut(d))
+    let headers: [(usize, &[u8]); 4] = [(0, b""), (64, b"VgsM"), (VMP_HEADER, VMP), (3904, b"123-456-STD")];
+    headers.into_iter().find(|&(o, magic)| d.len() == o + PS1_CARD && d.starts_with(magic) && d[o..].starts_with(b"MC\0")).map(|(o, _)| o).or_else(|| dex_cut(d))
 }
 
 /// A DexDrive image that ends after the last block in use.
@@ -115,6 +119,9 @@ pub fn ps1_write(image: &[u8], offset: usize, s: &Ps1Save, data: &[u8]) -> Resul
     let mut out = image.to_vec();
     for (i, &b) in s.blocks.iter().enumerate() {
         out[offset + b * BLOCK..offset + (b + 1) * BLOCK].copy_from_slice(&data[i * BLOCK..(i + 1) * BLOCK]);
+    }
+    if out.starts_with(VMP) {
+        super::pssave::vmp_sign(&mut out);
     }
     Ok(out)
 }

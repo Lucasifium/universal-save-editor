@@ -185,7 +185,8 @@ fn bars(ui: &mut Ui, cx: &mut GameCtx, rows: &[(&str, &str, f64)], color: Color3
     let rows: Vec<_> = rows.iter().filter(|r| cx.num(r.1).is_some()).collect();
     row_columns(ui, 400.0, rows.len(), |ui, range, _| {
         for (name, p, max) in &rows[range] {
-            cx.capped_attribute(ui, name, p, *max, color); // cap: see FLUIDS and NEW
+            // cap: table: FLUIDS (the parts' caps are in NEW)
+            cx.capped_attribute(ui, name, p, *max, color);
         }
     });
 }

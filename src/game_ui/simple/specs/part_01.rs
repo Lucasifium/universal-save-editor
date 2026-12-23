@@ -1448,7 +1448,7 @@ pub(super) const SPACE_HAVEN: Spec = Spec {
     accent: (64, 160, 200),
     kind: Some("XML"),
     markers: &["/game/playerBank/@ca", "/game/ships", "/game/clock"],
-    subtitle: "Skills run 0 to 8 and attributes 0 to 10. A skill can only be trained up to its own limit, so raising a level here past what a crew member could reach is kept as typed",
+    subtitle: "Skills run 0 to 8 and attributes 0 to 10. A skill can only be trained up to its own limit, so raising a level here past what a crew member could reach is kept as typed.",
     tiles: &[("Credits", "/game/playerBank/@ca"), ("Day", "/game/clock/@days"), ("Hour", "/game/clock/@hours")],
     sections: &[
         Section {
@@ -1660,7 +1660,7 @@ pub(super) const GTA3: Spec = Spec {
     accent: (210, 120, 60),
     kind: Some(crate::fmt::gta3::KIND),
     markers: &["/Player/Money", "/Statistics/Progress made"],
-    subtitle: "GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.",
+    subtitle: "GTA3sf*.b, or a PlayStation 2 save. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.",
     tiles: &[("Money", "/Player/Money"), ("Progress", "/Statistics/Progress made"), ("Packages", "/Player/Hidden packages collected")],
     sections: &[
         Section {
@@ -1694,7 +1694,7 @@ pub(super) const GTAVC: Spec = Spec {
     accent: (240, 110, 170),
     kind: Some(crate::fmt::gta3::KIND_VC),
     markers: &["/Player/Money", "/Statistics/Progress made"],
-    subtitle: "GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.",
+    subtitle: "GTAVCsf*.b, or a PlayStation 2 save. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.",
     tiles: &[("Money", "/Player/Money"), ("Progress", "/Statistics/Progress made"), ("Packages", "/Player/Hidden packages collected")],
     sections: &[
         Section {

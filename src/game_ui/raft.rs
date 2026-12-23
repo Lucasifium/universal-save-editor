@@ -252,7 +252,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             let mut q = ui.data(|d| d.get_temp::<String>(id)).unwrap_or_default();
             ui.horizontal(|ui| {
                 ui.label(tr("Filter:"));
-                ui.add(egui::TextEdit::singleline(&mut q).desired_width(200.0));
+                ui.add(egui::TextEdit::singleline(&mut q).hint_text(tr("Type to filter…")).desired_width(200.0));
             });
             ui.data_mut(|d| d.insert_temp(id, q.clone()));
             let q = q.to_lowercase();

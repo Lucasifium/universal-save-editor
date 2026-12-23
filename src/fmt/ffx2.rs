@@ -12,18 +12,57 @@
 //!
 //! Each character's AP per ability is a run of u16 from 0x8D70, 0x6A0 bytes apart. A mastered
 //! ability holds exactly its AP cost.
+//!
+//! The PlayStation 2 games: International + Last Mission and the European release have the same
+//! layout in 0x16270 bytes, all of them summed. The American release is 0xD428 bytes, with the
+//! sum at 0xD424, the bags 0x10 bytes earlier, records of 0x70 bytes from 0x81F4 without a level
+//! (it follows from the experience) and the AP from 0x8BF0.
 
 use super::ffx2_tables::{ABILITIES, ACCESSORIES, DRESSPHERES, GARMENT_GRIDS, ITEMS};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
-const CRC_AT: usize = 0x16268;
 const GIL: usize = 0x7818;
-const CHARS: usize = 0x8204;
 const GRIDS: usize = 0x7844;
 const DRESS: usize = 0x784D;
-const AP: usize = 0x8D70;
 const AP_LEN: usize = 0x6A0;
+
+/// Dresspheres the American release doesn't have.
+const LATER: [&str; 2] = ["Psychic", "Festivalist"];
+
+struct Layout {
+    /// Where the sum is, and the end of what it covers.
+    crc: usize,
+    end: usize,
+    chars: usize,
+    char_len: usize,
+    ap: usize,
+    /// How much earlier than on PC the bags start.
+    bags: usize,
+    /// The American release: no level in the records and two dresspheres fewer.
+    first: bool,
+}
+
+const PC: Layout = Layout { crc: 0x16268, end: 0x1626C, chars: 0x8204, char_len: 0x80, ap: 0x8D70, bags: 0, first: false };
+const PS2: Layout = Layout { end: PS2_LEN, ..PC };
+const PS2_US: Layout = Layout { crc: 0xD424, end: PS2_US_LEN, chars: 0x81F4, char_len: 0x70, ap: 0x8BF0, bags: 0x10, first: true };
+const PS2_LEN: usize = 0x16270;
+const PS2_US_LEN: usize = 0xD428;
+
+fn layout(d: &[u8]) -> Option<&'static Layout> {
+    let fits = |l: &Layout| {
+        let s = stored(d, l);
+        (s == sum(d, l, 2) || s == sum(d, l, 4)) && d[0x1A..0x1C] == s.to_le_bytes()
+    };
+    let l = match d.len() {
+        PS2_US_LEN => &PS2_US,
+        PS2_LEN if fits(&PS2) => &PS2,
+        0x1626C..0x40000 => &PC,
+        _ => return None,
+    };
+    fits(l).then_some(l)
+}
+
 /// (panel, names, first slot, marker byte of a filled slot, first count, slots)
 const BAGS: [(&str, &[&str], usize, u8, usize, usize); 2] =
     [("Items", &ITEMS, 0x7980, 0x20, 0x7B80, 256), ("Accessories", &ACCESSORIES, 0x7CC0, 0x90, 0x7DC0, 128)];
@@ -47,44 +86,41 @@ fn crc16(d: &[u8]) -> u16 {
 }
 
 /// The checksum with `zero` bytes of its own place cleared.
-fn sum(d: &[u8], zero: usize) -> u16 {
-    let mut v = d[0x40..CRC_AT + 4].to_vec();
-    v[CRC_AT - 0x40..CRC_AT - 0x40 + zero].fill(0);
+fn sum(d: &[u8], l: &Layout, zero: usize) -> u16 {
+    let mut v = d[0x40..l.end].to_vec();
+    v[l.crc - 0x40..][..zero].fill(0);
     crc16(&v)
 }
 
-fn stored(d: &[u8]) -> u16 {
-    u16::from_le_bytes([d[CRC_AT], d[CRC_AT + 1]])
+fn stored(d: &[u8], l: &Layout) -> u16 {
+    u16::from_le_bytes([d[l.crc], d[l.crc + 1]])
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() >= CRC_AT + 4 && d.len() < 0x40000 && {
-        let s = stored(d);
-        (s == sum(d, 2) || s == sum(d, 4)) && d[0x1A..0x1C] == s.to_le_bytes()
-    }
+    layout(d).is_some()
 }
 
-fn fix(out: &mut Vec<u8>) {
+fn fix(out: &mut [u8], l: &Layout) {
     // As the game's own editor does: clear the whole 32-bit place, then store the 16-bit sum.
-    out[CRC_AT..CRC_AT + 4].fill(0);
-    let s = sum(out, 4).to_le_bytes();
-    out[CRC_AT..CRC_AT + 2].copy_from_slice(&s);
+    out[l.crc..l.crc + 4].fill(0);
+    let s = sum(out, l, 4).to_le_bytes();
+    out[l.crc..l.crc + 2].copy_from_slice(&s);
     out[0x1A..0x1C].copy_from_slice(&s);
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    if !looks(d) {
-        return Err("not a Final Fantasy X-2 save".into());
-    }
+    let l = layout(d).ok_or("not a Final Fantasy X-2 save")?;
     let mut b = Builder::new(d);
     b.ranged(&["Gullwings", "Gil"], GIL, Kind::I32, 0, 9_999_999);
     b.mirror(&["Gullwings", "Gil"], 0x14);
     for (c, who) in ["Yuna", "Rikku", "Paine"].into_iter().enumerate() {
-        let r = CHARS + 0x80 * c;
+        let r = l.chars + l.char_len * c;
         let mut f = |k: &str, off: usize, kind: Kind, lo: i64, hi: i64| {
             b.ranged(&["Party", who, k], r + off, kind, lo, hi);
         };
-        f("Level", 33, Kind::U8, 1, 99);
+        if !l.first {
+            f("Level", 33, Kind::U8, 1, 99);
+        }
         f("Experience", 0, Kind::U32, 0, 99_999_999);
         f("HP", 8, Kind::U32, 0, 99_999);
         f("Max HP", 16, Kind::U32, 1, 99_999);
@@ -93,9 +129,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         for (i, s) in ["Strength", "Defense", "Magic", "Magic defense", "Agility", "Accuracy", "Evasion", "Luck"].into_iter().enumerate() {
             f(s, 25 + i, Kind::U8, 0, 255);
         }
-        for (dress, _, list) in ABILITIES.iter().filter(|a| a.1 == 0 || usize::from(a.1) == c + 1) {
+        let learns = |a: &&(&str, u8, &[_])| (a.1 == 0 || usize::from(a.1) == c + 1) && !(l.first && LATER.contains(&a.0));
+        for (dress, _, list) in ABILITIES.iter().filter(learns) {
             for (off, name, cost) in *list {
-                let at = AP + AP_LEN * c + off;
+                let at = l.ap + AP_LEN * c + off;
                 // A save that somehow holds more than the cost keeps what it has.
                 let held = i64::from(u16::from_le_bytes([d[at], d[at + 1]]));
                 b.ranged(&["Abilities", who, dress, name], at, Kind::U16, 0, held.max(i64::from(*cost)));
@@ -103,6 +140,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     for (group, names, slots, marker, counts, n) in BAGS {
+        let (slots, counts) = (slots - l.bags, counts - l.bags);
         let mut seen = std::collections::HashSet::new();
         for i in 0..n {
             let (id, mark) = (d[slots + 2 * i] as usize, d[slots + 2 * i + 1]);
@@ -111,7 +149,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    for (i, name) in DRESSPHERES {
+    for (i, name) in DRESSPHERES.into_iter().filter(|s| !(l.first && LATER.contains(&s.1))) {
         // One already held may be worn, so it can't be taken away.
         let lowest = i64::from(d[DRESS + i] > 0);
         b.ranged(&["Dresspheres", name], DRESS + i, Kind::U8, lowest, 99);
@@ -119,7 +157,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, name) in GARMENT_GRIDS.iter().enumerate() {
         b.bits(&["Garment grids", name], GRIDS + i / 8, Kind::U8, (i % 8) as u32, 1, 0, 0, 1);
     }
-    Ok(b.finish("Final Fantasy X-2 save", Checksum::Custom(fix)).with_note(
+    let seal: fn(&mut Vec<u8>) = match l.end {
+        PS2_US_LEN => |o| fix(o, &PS2_US),
+        PS2_LEN => |o| fix(o, &PS2),
+        _ => |o| fix(o, &PC),
+    };
+    Ok(b.finish("Final Fantasy X-2 save", Checksum::Custom(seal)).with_note(
         crate::i18n::tx("Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP, base stats and abilities."),
     ))
 }
@@ -346,10 +389,10 @@ mod tests {
 
     #[test]
     fn edit_and_checksum() {
-        let mut d = vec![0u8; CRC_AT + 0x100];
+        let mut d = vec![0u8; PC.crc + 0x100];
         d[GIL..GIL + 4].copy_from_slice(&1500i32.to_le_bytes());
-        d[CHARS + 33] = 7;
-        fix(&mut d);
+        d[PC.chars + 33] = 7;
+        fix(&mut d, &PC);
         assert!(looks(&d));
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.view.pointer("/Gullwings/Gil").unwrap(), 1500);
@@ -362,15 +405,38 @@ mod tests {
     }
 
     #[test]
+    fn playstation_2_layouts() {
+        for l in [&PS2, &PS2_US] {
+            let mut d = vec![0u8; l.end];
+            d[l.chars + l.char_len + 8] = 200;
+            d[0x7980 - l.bags..][..2].copy_from_slice(&[4, 0x20]);
+            d[0x7B80 - l.bags] = 5;
+            d[l.ap + 0x66] = 7;
+            fix(&mut d, l);
+            let mut doc = parse(&d).unwrap();
+            assert_eq!(doc.to_bytes().unwrap(), d);
+            assert_eq!(doc.view.pointer("/Party/Rikku/HP").unwrap(), 200);
+            assert_eq!(doc.view.pointer("/Party/Rikku/Level").is_some(), !l.first);
+            assert_eq!(doc.view.pointer("/Dresspheres/Psychic").is_some(), !l.first);
+            assert_eq!(doc.view.pointer("/Abilities/Paine/Psychic").is_some(), !l.first);
+            assert_eq!(doc.view.pointer("/Abilities/Yuna/Gunner/Potshot").unwrap(), 7);
+            doc.set("/Items/Ether", serde_json::Value::from(50)).unwrap();
+            let out = doc.to_bytes().unwrap();
+            assert!(looks(&out));
+            assert_eq!(out[0x7B80 - l.bags], 50);
+        }
+    }
+
+    #[test]
     fn inventory_edits_only_what_is_held() {
-        let mut d = vec![0u8; CRC_AT + 0x100];
+        let mut d = vec![0u8; PC.crc + 0x100];
         // Slot 3 holds 5 Ethers (id 4); slot 0 is empty; accessory slot 1 holds a Ribbon.
         d[0x7980 + 6..0x7980 + 8].copy_from_slice(&[4, 0x20]);
         d[0x7B80 + 3] = 5;
         d[0x7CC0 + 2..0x7CC0 + 4].copy_from_slice(&[86, 0x90]);
         d[0x7DC0 + 1] = 1;
         d[GRIDS] = 0b1;
-        fix(&mut d);
+        fix(&mut d, &PC);
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.view.pointer("/Items").unwrap().as_object().unwrap().len(), 1);
         assert_eq!(doc.view.pointer("/Accessories/Ribbon").unwrap(), 1);
@@ -388,9 +454,9 @@ mod tests {
 
     #[test]
     fn ability_points_stop_at_the_cost() {
-        let mut d = vec![0u8; CRC_AT + 0x100];
-        d[AP + AP_LEN + 0x66] = 7;
-        fix(&mut d);
+        let mut d = vec![0u8; PC.crc + 0x100];
+        d[PC.ap + AP_LEN + 0x66] = 7;
+        fix(&mut d, &PC);
         let mut t = parse(&d).unwrap();
         assert_eq!(t.to_bytes().unwrap(), d);
         assert_eq!(t.view.pointer("/Abilities/Rikku/Gunner/Potshot").unwrap(), 7);
@@ -398,7 +464,7 @@ mod tests {
         t.set("/Abilities/Rikku/Gunner/Potshot", 20.into()).unwrap();
         let out = t.to_bytes().unwrap();
         assert!(looks(&out));
-        assert_eq!(out[AP + AP_LEN + 0x66], 20);
+        assert_eq!(out[PC.ap + AP_LEN + 0x66], 20);
         // The special dresspheres belong to one character each, and no two abilities share a place.
         let abilities = t.view["Abilities"].as_object().unwrap();
         assert!(abilities["Yuna"].get("Festivalist").is_some());

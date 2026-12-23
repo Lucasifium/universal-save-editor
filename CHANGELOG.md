@@ -2,6 +2,53 @@
 
 ## Unreleased
 
+- Baldur's Gate, Baldur's Gate II and Icewind Dale: the original releases now have their own places in the games list.
+- Crash Bandicoot N. Sane Trilogy: new screen for lives in all three games, and for gems, relics and super powers in Crash 3.
+- The Evil Within 2: new screen for gel, weapon parts, crafting materials and ammo.
+- Lost Planet 3: new screen for T-Energy and ammo.
+- Codename: Panzers, Phase Two: new screen for prestige and the experience of your units.
+- Codename: Panzers, Phase One: new screen for prestige and the experience of your units.
+- The Lord of the Rings: The Battle for Middle-earth: new screen for the level, experience and kills of your campaign armies.
+- Ghost Master: new screen for gold plasm, open hauntings and scores.
+- The Bureau: XCOM Declassified: new screen for the experience and kills of every agent.
+- Mount & Blade (2008): new screen for gold, experience, attributes, skills, companions and troops.
+- Mount & Blade: Warband: saves with captured lords among the prisoners open.
+- Arcanum: new screen for gold, experience, attributes, skills, magick and technology.
+- F.E.A.R., Extraction Point and Perseus Mandate: new screen for health, armor, slow motion, medkits and ammo.
+- WEBFISHING: tick the lures, bait, clothes, looks and titles you own.
+- Neon White: medals, gifts and best times for every level and side quest, plus missions and level rushes.
+- My Time at Sandrock: knowledge points and friendships.
+- Voidtrain: items stored on the train and at the depot.
+- The Tenants: helpers, gifts, services and sabotage, and each tenant's needs.
+- Startup Company: salary, speed and mood of every employee.
+- Bloons TD 5: medals and highest round for each map.
+- Hot Wheels Unleashed: unlock tracks.
+- Bastion: building levels.
+- Volcanoids: everything stored in your drillship, by name.
+- Gothic: critical hit chance with each kind of weapon, lockpicking and pickpocketing risk, and magic circle. Gothic II: weapon skills and magic circle.
+- Gothic 3: protection against weapons and elements.
+- Subsistence: the power and mass of each base.
+- Saloon Simulator: new screen for money, bottles, spices, storage and furniture.
+- Snow Plowing Simulator: new screen for money, calories, body temperature and vehicles.
+- Iratus: Lord of the Dead: new screen for level, mana, diggers' souls, minions and body parts.
+- Lost Ruins: new screen for gold, health, mana and items.
+- Contraband Police: new screen for money, experience, items and vehicles.
+- Encased: new screen for combonds, crafting materials, ammunition and other stacks.
+- City of Gangsters: new screen for cash, goods and the crew's actions.
+- The Alters: new screen for the resources and items in storage.
+- The Dungeon of Naheulbeuk: The Amulet of Chaos: new screen for gold, every hero's experience, points, health and astral energy, and the backpack.
+- Pacific Drive: new screen for anchor energy, fuel, car parts and tools.
+- Dungeon Siege II: new screen for the skill and power ranks of everyone in the party.
+- Rise of the Tomb Raider: new screen for experience, skill points, Byzantine coins, materials and ammo.
+- Shadow of the Tomb Raider: new screen for experience, skill points, gold pieces, materials and ammo.
+- Tomb Raider (2013): new screen for experience, skill points, salvage and ammo.
+- Divinity II: Developer's Cut: new screen for gold, experience, unspent points and attributes.
+- Divine Divinity: new screens for experience and attributes, and for the gold you carry.
+- Dark Cloud: new screen for gilda, characters, items and weapons (PlayStation 2).
+- God of War II: new screen for red orbs, health, magic and upgrades (PlayStation 2).
+- God of War (2005): new screen for red orbs, health, magic, rage and upgrades (PlayStation 2).
+- Metal Gear Solid: new screen for health, weapons, ammo, rations and gear (PlayStation).
+- Xenogears: new screen for gold and the level, HP, EP and stats of the whole party (PlayStation).
 - Tony Hawk's Pro Skater 2 (PC): new screen for every pro's cash and stats.
 - Duke Nukem Forever: new screen for ego and ammo.
 - Resident Evil 4 (2007): new screen for pesetas, health and ammo in every slot.
@@ -170,6 +217,8 @@
 - Star Wars Jedi Knight: Dark Forces II, Mysteries of the Sith, Carmageddon, X-Blades and Painkiller: Overdose: new screens.
 - Dark Envoy and Bombshell: new screens.
 - New look: dark navy panels with gold headings, square corners and the Nunito Sans typeface. The light theme follows the same style.
+- Many game screens read better: items and characters have proper names instead of internal ones, yes/no values are switches, and squeezed or stray columns are fixed. Among them are The Sims 2, Warriors All-Stars, S.T.A.L.K.E.R., Escape from Tarkov single player, Torchlight III, Slime Rancher, Tooth and Tail, Voidtrain and Valheim.
+- Warhammer 40,000: Rogue Trader saves open on their own screen again.
 - Elden Ring: change equipped weapons, ammunition, armor and talismans, and hand in the Shadow of the Erdtree bell bearings. Characters last saved on an early patch can now be given weapons, armor and Ashes of War too.
 - Dark Souls: pick which bonfires you can warp to. In Dark Souls Remastered you can also change your attuned spells.
 - Dark Souls II: Scholar of the First Sin: light any bonfire, DLC included.
@@ -569,6 +618,7 @@
 - Sega Saturn saves on a backup RAM cartridge (`.bcr`) open as well as the console's own memory.
 - Castlevania and Quest 64 (Nintendo 64), Sonic 3 & Knuckles, Soleil (Crusader of Centy) and Tales of Phantasia (PlayStation): new screens for emulator saves.
 - Nintendo 64 Controller Pak saves from a DexDrive (`.n64`) open too.
+- A Nintendo 64 Controller Pak that holds saves of several games lists all of them, and the cartridge saves a DexDrive keeps on it open too.
 - Pokémon Mystery Dungeon: Red and Blue Rescue Team, Explorers of Time, Darkness and Sky: new screens for emulator saves, with money, every Pokémon that joined, their moves, the bag and the storage.
 - PlayStation memory cards from a DexDrive (`.gme`) that were cut after the last save open too.
 - 3D Dot Game Heroes: new screen for PlayStation 3 saves, with gold, life, magic, potions, tools, every sword and the bestiary.
@@ -590,6 +640,26 @@
 - LEGO Star Wars: The Complete Saga: minikits, red bricks, True Jedi, characters, extras, bounty hunter missions and bonus levels.
 - Dragon Ball Xenoverse 2: items, capsules, Super Souls, clothes and skills by name.
 - X4: Foundations: faction standing, the pilot's inventory and crew skills. Late-game saves open faster.
+- Final Fantasy XII: saves from the PlayStation 2 now open, both the first release and the International Zodiac Job System one, with the same gear, licenses, gambits and item lists as on PC.
+- Final Fantasy X-2: PlayStation 2 saves now open with gil, items, dresspheres, garment grids and the party's stats and abilities.
+- Persona 4: PlayStation 2 saves now open with yen, social stats, Social Links, Personas, the compendium, items and the party's levels, stats and skills.
+- Grand Theft Auto III and Vice City: PlayStation 2 saves now open with money, weapons, ammunition and statistics.
+- .hack//G.U. Vol. 1, 2 and 3: new screen for the level, experience, GP, HP, SP and stats of Haseo and the rest of the party (PlayStation 2).
+- Grand Theft Auto: Liberty City Stories: new screen for money, the clock, hidden packages, mission rewards and statistics (PlayStation 2).
+- Grand Theft Auto: Vice City Stories: new screen for money, the clock and statistics (PlayStation 2).
+- James Bond 007: Agent Under Fire: new screen for the current mission, high scores, medals and rewards (GameCube and PlayStation 2).
+- Konami Krazy Racers: new screen for coins, class, cups, characters and courses (Game Boy Advance).
+- Marvel vs. Capcom 2: new screen for points, level, and the characters and colors in the shop (Dreamcast and PlayStation 2).
+- Rayman 2: The Great Escape: new screen for levels, cages, masks and power fists (Nintendo 64).
+- SoulCalibur II: new screen for characters, weapons, modes, stages and Weapon Master gold (GameCube and PlayStation 2).
+- Tomb Raider II: new screen for the weapons, ammunition, medi packs and secrets of every level (PlayStation).
+- Resident Evil 2 (1998): new screen for health, the inventory and the item box (PlayStation).
+- Resident Evil 3: Nemesis: new screen for health, the inventory and the item box (PlayStation).
+- Resident Evil 4 (2005): new screen for pesetas, health, weapon levels, ammo and treasures (GameCube and PlayStation 2).
+- Devil May Cry 3 (2005): new screen for red orbs, items, health and style levels (PlayStation 2).
+- Saves exported from cheat cartridges for the Game Boy Advance and GameCube (.sps, .xps, .gsv, .gcs, .sav) and PSP and Vita memory cards for PlayStation games (.vmp) now open and are written back in the same format.
+- Memory cards and save archives with several saves now start on the first one that has a screen.
+- Tekken, Rayman, Dead or Alive 2, Luigi's Mansion, The Wind Waker and Silent Hill: more regions and more kinds of saves open on their screens.
 
 ## 0.9.16
 
