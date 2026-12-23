@@ -66487,3 +66487,90 @@ A ticked entry counts as found. What was ticked when the save was opened stays.
 
 Already in the save: it stays.
 = 이미 세이브에 있으므로 그대로 유지됩니다.
+
+0000.bin and the other numbered saves, from the PC version (the encryption is handled) or the Switch. Yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods you own, for both stories.
+= PC판(암호화는 자동으로 처리됩니다) 또는 Switch판의 0000.bin 등 번호가 붙은 세이브. 두 스토리의 엔, 파티 메모리, 파티 디지몬의 ABI, CAM, 성격, 보유한 소모품, 장비, 농장 용품.
+
+A ys6_NN.nacci save (the cipher and both checksums are handled). Gold and HP.
+= ys6_NN.nacci 세이브(암호화와 체크섬 두 개는 자동으로 처리됩니다). 골드와 HP.
+
+A yso_NN.bin save from the PC or Switch version (the cipher and both checksums are handled). The SP you spend on blessings.
+= PC판 또는 Switch판의 yso_NN.bin 세이브(암호화와 체크섬 두 개는 자동으로 처리됩니다). 축복에 쓰는 SP.
+
+ABI
+= ABI
+
+CAM (%)
+= CAM (%)
+
+Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten.
+= 먼저 게임을 종료하고 Steam 클라우드 세이브를 끄십시오. 게임의 체크섬 두 개가 다시 기록됩니다.
+
+Close the game and turn off Steam cloud saves first. The save's encryption and checksum are handled.
+= 먼저 게임을 종료하고 Steam 클라우드 세이브를 끄십시오. 세이브의 암호화와 체크섬은 자동으로 처리됩니다.
+
+Closet Key
+= 옷장 열쇠
+
+Game screen: Adol's gold, HP and maximum HP; the save's two cipher layers and checksums are handled
+= 게임 화면: 아돌의 골드, HP, 최대 HP. 세이브의 두 겹 암호화와 체크섬은 자동으로 처리됩니다
+
+Game screen: difficulty, unlocked rewards, and what Rebecca and Billy carry, for every save in the file; the encryption and checksum are handled
+= 게임 화면: 파일에 있는 각 세이브의 난이도, 해금한 보상, 레베카와 빌리의 소지품. 암호화와 체크섬은 자동으로 처리됩니다
+
+Game screen: karma tokens and all the gear your goat can own; the save's encryption is handled
+= 게임 화면: 카르마 토큰과 염소가 가질 수 있는 모든 장비. 세이브의 암호화는 자동으로 처리됩니다
+
+Game screen: the SP you spend on blessings; the save's two cipher layers and checksums are handled
+= 게임 화면: 축복에 쓰는 SP. 세이브의 두 겹 암호화와 체크섬은 자동으로 처리됩니다
+
+Game screen: the ammo, herbs, sprays, ink ribbons and defense items carried or kept in the item box, for every save in the file; the encryption and checksum are handled
+= 게임 화면: 파일에 있는 각 세이브에서 소지하거나 아이템 상자에 보관한 탄약, 허브, 스프레이, 잉크 리본, 방어 아이템. 암호화와 체크섬은 자동으로 처리됩니다
+
+Game screen: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods, for both stories; the PC version's encryption is handled, and Switch saves open too
+= 게임 화면: 두 스토리의 엔, 파티 메모리, 파티 디지몬의 ABI, CAM, 성격, 소모품, 장비, 농장 용품. PC판의 암호화는 자동으로 처리되며 Switch 세이브도 열립니다
+
+Hacker rank
+= 해커 랭크
+
+Infinite Handgun ammo
+= 핸드건 탄약 무한
+
+Infinite Hunting Gun ammo
+= 사냥총 탄약 무한
+
+Items (Cyber Sleuth)
+= 아이템 (Cyber Sleuth)
+
+Items (Hacker's Memory)
+= 아이템 (Hacker's Memory)
+
+Leech Hunter
+= 리치 헌터
+
+Magnum Revolver
+= 매그넘 리볼버
+
+Party memory
+= 파티 메모리
+
+PlayerGoatSave.sav from AppData\\Local\\Goat2\\Saved\\SaveGames (the encryption is handled). Karma tokens and the gear your goat owns.
+= AppData\\Local\\Goat2\\Saved\\SaveGames의 PlayerGoatSave.sav(암호화는 자동으로 처리됩니다). 카르마 토큰과 염소가 가진 장비.
+
+Stories
+= 스토리
+
+Sub-Machinegun
+= 서브머신건
+
+Sub-Machinegun ammo
+= 서브머신건 탄약
+
+This save can take new entries here, but not lose any.
+= 이 세이브는 여기에 새 항목을 추가할 수 있지만 뺄 수는 없습니다.
+
+biodata.bin from Steam\\userdata\\<account>\\304240\\remote (the encryption and checksum are handled). The ammo, herbs, sprays, ink ribbons and defense items you carry or keep in the item box, for every save in the file.
+= Steam\\userdata\\<account>\\304240\\remote의 biodata.bin(암호화와 체크섬은 자동으로 처리됩니다). 파일에 있는 각 세이브에서 소지하거나 아이템 상자에 보관한 탄약, 허브, 스프레이, 잉크 리본, 방어 아이템.
+
+data0.bin from Steam\\userdata\\<account>\\339340\\remote (the encryption and checksum are handled). For every save in the file: the difficulty, the rewards, and what Rebecca and Billy carry.
+= Steam\\userdata\\<account>\\339340\\remote의 data0.bin(암호화와 체크섬은 자동으로 처리됩니다). 파일에 있는 각 세이브의 난이도, 보상, 레베카와 빌리의 소지품.

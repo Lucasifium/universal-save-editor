@@ -66521,3 +66521,90 @@ A ticked entry counts as found. What was ticked when the save was opened stays.
 
 Already in the save: it stays.
 = Już w zapisie: zostaje.
+
+0000.bin and the other numbered saves, from the PC version (the encryption is handled) or the Switch. Yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods you own, for both stories.
+= 0000.bin i inne numerowane zapisy z wersji PC (szyfrowanie jest obsługiwane) albo ze Switcha. Jeny, pamięć drużyny, ABI, CAM i osobowość Digimonów w drużynie oraz posiadane zapasy, wyposażenie i towary na farmę, dla obu historii.
+
+A ys6_NN.nacci save (the cipher and both checksums are handled). Gold and HP.
+= Zapis ys6_NN.nacci (szyfrowanie i obie sumy kontrolne są obsługiwane). Złoto i PŻ.
+
+A yso_NN.bin save from the PC or Switch version (the cipher and both checksums are handled). The SP you spend on blessings.
+= Zapis yso_NN.bin z wersji PC albo Switch (szyfrowanie i obie sumy kontrolne są obsługiwane). SP wydawane na błogosławieństwa.
+
+ABI
+= ABI
+
+CAM (%)
+= CAM (%)
+
+Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten.
+= Najpierw zamknij grę i wyłącz zapisy w chmurze Steam. Dwie sumy kontrolne gry są zapisywane ponownie.
+
+Close the game and turn off Steam cloud saves first. The save's encryption and checksum are handled.
+= Najpierw zamknij grę i wyłącz zapisy w chmurze Steam. Szyfrowanie i suma kontrolna zapisu są obsługiwane.
+
+Closet Key
+= Klucz do szafy
+
+Game screen: Adol's gold, HP and maximum HP; the save's two cipher layers and checksums are handled
+= Ekran gry: złoto, PŻ i maksymalne PŻ Adola; obie warstwy szyfrowania i sumy kontrolne zapisu są obsługiwane
+
+Game screen: difficulty, unlocked rewards, and what Rebecca and Billy carry, for every save in the file; the encryption and checksum are handled
+= Ekran gry: poziom trudności, odblokowane nagrody i to, co niosą Rebecca i Billy, dla każdego zapisu w pliku; szyfrowanie i suma kontrolna są obsługiwane
+
+Game screen: karma tokens and all the gear your goat can own; the save's encryption is handled
+= Ekran gry: żetony karmy i cały sprzęt, który może mieć twoja koza; szyfrowanie zapisu jest obsługiwane
+
+Game screen: the SP you spend on blessings; the save's two cipher layers and checksums are handled
+= Ekran gry: SP wydawane na błogosławieństwa; obie warstwy szyfrowania i sumy kontrolne zapisu są obsługiwane
+
+Game screen: the ammo, herbs, sprays, ink ribbons and defense items carried or kept in the item box, for every save in the file; the encryption and checksum are handled
+= Ekran gry: amunicja, zioła, spraye, taśmy do maszyny i przedmioty obronne niesione albo trzymane w skrzyni na przedmioty, dla każdego zapisu w pliku; szyfrowanie i suma kontrolna są obsługiwane
+
+Game screen: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods, for both stories; the PC version's encryption is handled, and Switch saves open too
+= Ekran gry: jeny, pamięć drużyny, ABI, CAM i osobowość Digimonów w drużynie oraz zapasy, wyposażenie i towary na farmę, dla obu historii; szyfrowanie wersji PC jest obsługiwane, a zapisy ze Switcha też się otwierają
+
+Hacker rank
+= Ranga hakera
+
+Infinite Handgun ammo
+= Nieskończona amunicja do pistoletu
+
+Infinite Hunting Gun ammo
+= Nieskończona amunicja do strzelby myśliwskiej
+
+Items (Cyber Sleuth)
+= Przedmioty (Cyber Sleuth)
+
+Items (Hacker's Memory)
+= Przedmioty (Hacker's Memory)
+
+Leech Hunter
+= Leech Hunter
+
+Magnum Revolver
+= Rewolwer Magnum
+
+Party memory
+= Pamięć drużyny
+
+PlayerGoatSave.sav from AppData\\Local\\Goat2\\Saved\\SaveGames (the encryption is handled). Karma tokens and the gear your goat owns.
+= PlayerGoatSave.sav z AppData\\Local\\Goat2\\Saved\\SaveGames (szyfrowanie jest obsługiwane). Żetony karmy i sprzęt, który ma twoja koza.
+
+Stories
+= Historie
+
+Sub-Machinegun
+= Pistolet maszynowy
+
+Sub-Machinegun ammo
+= Amunicja do pistoletu maszynowego
+
+This save can take new entries here, but not lose any.
+= Ten zapis może tu przyjąć nowe wpisy, ale nie może żadnego stracić.
+
+biodata.bin from Steam\\userdata\\<account>\\304240\\remote (the encryption and checksum are handled). The ammo, herbs, sprays, ink ribbons and defense items you carry or keep in the item box, for every save in the file.
+= biodata.bin z Steam\\userdata\\<account>\\304240\\remote (szyfrowanie i suma kontrolna są obsługiwane). Amunicja, zioła, spraye, taśmy do maszyny i przedmioty obronne, które niesiesz albo trzymasz w skrzyni na przedmioty, dla każdego zapisu w pliku.
+
+data0.bin from Steam\\userdata\\<account>\\339340\\remote (the encryption and checksum are handled). For every save in the file: the difficulty, the rewards, and what Rebecca and Billy carry.
+= data0.bin z Steam\\userdata\\<account>\\339340\\remote (szyfrowanie i suma kontrolna są obsługiwane). Dla każdego zapisu w pliku: poziom trudności, nagrody i to, co niosą Rebecca i Billy.

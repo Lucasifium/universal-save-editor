@@ -267,6 +267,7 @@ pub struct NameRule {
 type NameList = (&'static str, &'static str, &'static [(&'static str, &'static str)]);
 
 const NAME_RULES: &[NameRule] = &[
+    NameRule { class: "GGSaveGame", lists: &[("/UnlockedGoatGear", tx("Gear"), super::gvas_items::GOAT_SIMULATOR_3_GEAR)] },
     NameRule {
         class: "SaveData",
         lists: &[

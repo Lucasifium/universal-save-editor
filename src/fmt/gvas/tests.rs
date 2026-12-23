@@ -294,6 +294,27 @@ fn names_join_their_lists() {
     assert!(parse(&other).unwrap().view.get("Add items").is_none());
 }
 
+/// A Goat Simulator 3 save that owns this gear.
+pub(crate) fn goat(gear: &[&str]) -> Vec<u8> {
+    let mut save = header("/Script/Goat2.GGSaveGame");
+    let mut v = (gear.len() as i32).to_le_bytes().to_vec();
+    v.extend(gear.iter().flat_map(|g| fs(g)));
+    save.extend(prop("UnlockedGoatGear", "ArrayProperty", &fs("StrProperty"), &v, false));
+    save.extend(fs("None"));
+    save.extend(0i32.to_le_bytes());
+    save
+}
+
+#[test]
+fn goat_gear_joins_its_list() {
+    let save = goat(&["gear_back_batwings"]);
+    let mut t = parse(&save).unwrap();
+    assert!(t.view.pointer("/Add items/Gear/Back: bat wings").is_none());
+    t.set("/Add items/Gear/Back: bindle", Value::Bool(true)).unwrap();
+    let back = parse(&t.to_bytes().unwrap()).unwrap();
+    assert_eq!(back.view.pointer("/UnlockedGoatGear"), Some(&serde_json::json!(["gear_back_batwings", "gear_back_bindle"])));
+}
+
 /// One world character's map entry: `player` or a Pal, with the parts a real one carries that
 /// the world screen never shows (moves, health, a block of other data `blob` bytes long).
 fn world_character(i: usize, player: bool, blob: usize) -> Vec<u8> {

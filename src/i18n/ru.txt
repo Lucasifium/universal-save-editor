@@ -66517,3 +66517,90 @@ A ticked entry counts as found. What was ticked when the save was opened stays.
 
 Already in the save: it stays.
 = Уже есть в сохранении: остаётся.
+
+0000.bin and the other numbered saves, from the PC version (the encryption is handled) or the Switch. Yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods you own, for both stories.
+= 0000.bin и другие пронумерованные сохранения из версии для ПК (шифрование обрабатывается) или Switch. Иены, память отряда, ABI, CAM и характер дигимонов в отряде, а также ваши припасы, снаряжение и товары для фермы, для обеих историй.
+
+A ys6_NN.nacci save (the cipher and both checksums are handled). Gold and HP.
+= Сохранение ys6_NN.nacci (шифрование и обе контрольные суммы обрабатываются). Золото и здоровье.
+
+A yso_NN.bin save from the PC or Switch version (the cipher and both checksums are handled). The SP you spend on blessings.
+= Сохранение yso_NN.bin из версии для ПК или Switch (шифрование и обе контрольные суммы обрабатываются). SP, которые вы тратите на благословения.
+
+ABI
+= ABI
+
+CAM (%)
+= CAM (%)
+
+Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten.
+= Сначала закройте игру и отключите облачные сохранения Steam. Обе контрольные суммы игры перезаписываются.
+
+Close the game and turn off Steam cloud saves first. The save's encryption and checksum are handled.
+= Сначала закройте игру и отключите облачные сохранения Steam. Шифрование и контрольная сумма сохранения обрабатываются.
+
+Closet Key
+= Ключ от гардеробной
+
+Game screen: Adol's gold, HP and maximum HP; the save's two cipher layers and checksums are handled
+= Экран игры: золото, здоровье и максимальное здоровье Адола; оба слоя шифрования и контрольные суммы сохранения обрабатываются
+
+Game screen: difficulty, unlocked rewards, and what Rebecca and Billy carry, for every save in the file; the encryption and checksum are handled
+= Экран игры: сложность, открытые награды и то, что несут Ребекка и Билли, для каждого сохранения в файле; шифрование и контрольная сумма обрабатываются
+
+Game screen: karma tokens and all the gear your goat can own; the save's encryption is handled
+= Экран игры: жетоны кармы и всё снаряжение, которое может быть у вашей козы; шифрование сохранения обрабатывается
+
+Game screen: the SP you spend on blessings; the save's two cipher layers and checksums are handled
+= Экран игры: SP, которые вы тратите на благословения; оба слоя шифрования и контрольные суммы сохранения обрабатываются
+
+Game screen: the ammo, herbs, sprays, ink ribbons and defense items carried or kept in the item box, for every save in the file; the encryption and checksum are handled
+= Экран игры: боеприпасы, травы, спреи, чернильные ленты и предметы защиты при себе или в ящике для предметов, для каждого сохранения в файле; шифрование и контрольная сумма обрабатываются
+
+Game screen: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods, for both stories; the PC version's encryption is handled, and Switch saves open too
+= Экран игры: иены, память отряда, ABI, CAM и характер дигимонов в отряде, а также припасы, снаряжение и товары для фермы, для обеих историй; шифрование версии для ПК обрабатывается, сохранения Switch тоже открываются
+
+Hacker rank
+= Ранг хакера
+
+Infinite Handgun ammo
+= Бесконечные патроны для пистолета
+
+Infinite Hunting Gun ammo
+= Бесконечные патроны для охотничьего ружья
+
+Items (Cyber Sleuth)
+= Предметы (Cyber Sleuth)
+
+Items (Hacker's Memory)
+= Предметы (Hacker's Memory)
+
+Leech Hunter
+= Leech Hunter
+
+Magnum Revolver
+= Револьвер «Магнум»
+
+Party memory
+= Память отряда
+
+PlayerGoatSave.sav from AppData\\Local\\Goat2\\Saved\\SaveGames (the encryption is handled). Karma tokens and the gear your goat owns.
+= PlayerGoatSave.sav из AppData\\Local\\Goat2\\Saved\\SaveGames (шифрование обрабатывается). Жетоны кармы и снаряжение вашей козы.
+
+Stories
+= Истории
+
+Sub-Machinegun
+= Пистолет-пулемёт
+
+Sub-Machinegun ammo
+= Патроны для пистолета-пулемёта
+
+This save can take new entries here, but not lose any.
+= В это сохранение здесь можно добавлять новые записи, но нельзя убирать имеющиеся.
+
+biodata.bin from Steam\\userdata\\<account>\\304240\\remote (the encryption and checksum are handled). The ammo, herbs, sprays, ink ribbons and defense items you carry or keep in the item box, for every save in the file.
+= biodata.bin из Steam\\userdata\\<account>\\304240\\remote (шифрование и контрольная сумма обрабатываются). Боеприпасы, травы, спреи, чернильные ленты и предметы защиты, которые вы несёте или храните в ящике для предметов, для каждого сохранения в файле.
+
+data0.bin from Steam\\userdata\\<account>\\339340\\remote (the encryption and checksum are handled). For every save in the file: the difficulty, the rewards, and what Rebecca and Billy carry.
+= data0.bin из Steam\\userdata\\<account>\\339340\\remote (шифрование и контрольная сумма обрабатываются). Для каждого сохранения в файле: сложность, награды и то, что несут Ребекка и Билли.

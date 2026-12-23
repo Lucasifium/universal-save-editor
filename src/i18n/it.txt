@@ -66523,3 +66523,90 @@ A ticked entry counts as found. What was ticked when the save was opened stays.
 
 Already in the save: it stays.
 = Già nel salvataggio: resta.
+
+0000.bin and the other numbered saves, from the PC version (the encryption is handled) or the Switch. Yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods you own, for both stories.
+= 0000.bin e gli altri salvataggi numerati, dalla versione PC (la cifratura è gestita) o da Switch. Yen, memoria della squadra, ABI, CAM e personalità dei Digimon in squadra, oltre a provviste, equipaggiamento e articoli della fattoria che possiedi, per entrambe le storie.
+
+A ys6_NN.nacci save (the cipher and both checksums are handled). Gold and HP.
+= Un salvataggio ys6_NN.nacci (la cifratura e i due checksum sono gestiti). Oro e PV.
+
+A yso_NN.bin save from the PC or Switch version (the cipher and both checksums are handled). The SP you spend on blessings.
+= Un salvataggio yso_NN.bin della versione PC o Switch (la cifratura e i due checksum sono gestiti). Gli SP che spendi in benedizioni.
+
+ABI
+= ABI
+
+CAM (%)
+= CAM (%)
+
+Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten.
+= Chiudi prima il gioco e disattiva i salvataggi cloud di Steam. I due checksum del gioco vengono riscritti.
+
+Close the game and turn off Steam cloud saves first. The save's encryption and checksum are handled.
+= Chiudi prima il gioco e disattiva i salvataggi cloud di Steam. La cifratura e il checksum del salvataggio sono gestiti.
+
+Closet Key
+= Chiave dell'armadio
+
+Game screen: Adol's gold, HP and maximum HP; the save's two cipher layers and checksums are handled
+= Schermata di gioco: oro, PV e PV massimi di Adol; i due strati di cifratura e i checksum del salvataggio sono gestiti
+
+Game screen: difficulty, unlocked rewards, and what Rebecca and Billy carry, for every save in the file; the encryption and checksum are handled
+= Schermata di gioco: difficoltà, ricompense sbloccate e ciò che portano Rebecca e Billy, per ogni salvataggio nel file; la cifratura e il checksum sono gestiti
+
+Game screen: karma tokens and all the gear your goat can own; the save's encryption is handled
+= Schermata di gioco: gettoni karma e tutto l'equipaggiamento che la tua capra può possedere; la cifratura del salvataggio è gestita
+
+Game screen: the SP you spend on blessings; the save's two cipher layers and checksums are handled
+= Schermata di gioco: gli SP che spendi in benedizioni; i due strati di cifratura e i checksum del salvataggio sono gestiti
+
+Game screen: the ammo, herbs, sprays, ink ribbons and defense items carried or kept in the item box, for every save in the file; the encryption and checksum are handled
+= Schermata di gioco: munizioni, erbe, spray, nastri d'inchiostro e oggetti di difesa trasportati o tenuti nel baule oggetti, per ogni salvataggio nel file; la cifratura e il checksum sono gestiti
+
+Game screen: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods, for both stories; the PC version's encryption is handled, and Switch saves open too
+= Schermata di gioco: yen, memoria della squadra, ABI, CAM e personalità dei Digimon in squadra, oltre a provviste, equipaggiamento e articoli della fattoria, per entrambe le storie; la cifratura della versione PC è gestita e si aprono anche i salvataggi Switch
+
+Hacker rank
+= Grado hacker
+
+Infinite Handgun ammo
+= Munizioni pistola infinite
+
+Infinite Hunting Gun ammo
+= Munizioni fucile da caccia infinite
+
+Items (Cyber Sleuth)
+= Oggetti (Cyber Sleuth)
+
+Items (Hacker's Memory)
+= Oggetti (Hacker's Memory)
+
+Leech Hunter
+= Leech Hunter
+
+Magnum Revolver
+= Revolver Magnum
+
+Party memory
+= Memoria della squadra
+
+PlayerGoatSave.sav from AppData\\Local\\Goat2\\Saved\\SaveGames (the encryption is handled). Karma tokens and the gear your goat owns.
+= PlayerGoatSave.sav da AppData\\Local\\Goat2\\Saved\\SaveGames (la cifratura è gestita). Gettoni karma e l'equipaggiamento posseduto dalla tua capra.
+
+Stories
+= Storie
+
+Sub-Machinegun
+= Mitraglietta
+
+Sub-Machinegun ammo
+= Munizioni mitraglietta
+
+This save can take new entries here, but not lose any.
+= Questo salvataggio può ricevere nuove voci qui, ma non perderne.
+
+biodata.bin from Steam\\userdata\\<account>\\304240\\remote (the encryption and checksum are handled). The ammo, herbs, sprays, ink ribbons and defense items you carry or keep in the item box, for every save in the file.
+= biodata.bin da Steam\\userdata\\<account>\\304240\\remote (la cifratura e il checksum sono gestiti). Le munizioni, le erbe, gli spray, i nastri d'inchiostro e gli oggetti di difesa che porti o tieni nel baule oggetti, per ogni salvataggio nel file.
+
+data0.bin from Steam\\userdata\\<account>\\339340\\remote (the encryption and checksum are handled). For every save in the file: the difficulty, the rewards, and what Rebecca and Billy carry.
+= data0.bin da Steam\\userdata\\<account>\\339340\\remote (la cifratura e il checksum sono gestiti). Per ogni salvataggio nel file: la difficoltà, le ricompense e ciò che portano Rebecca e Billy.

@@ -214,6 +214,8 @@ fn gzip() { roundtrip(&[Layer::Gzip]); }
 #[test]
 fn bloons() { roundtrip(&[Layer::Bloons]); }
 #[test]
+fn goat3() { roundtrip(&[Layer::Goat3]); }
+#[test]
 fn padded_gzip() {
     roundtrip(&[Layer::PaddedGzip(4096)]);
     let big = Content::Json { value: serde_json::json!({ "gold": 5 }).into(), layout: Layout::Compact };

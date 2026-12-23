@@ -55,6 +55,14 @@ pub(super) struct Row {
     pub name: String,
     pub owned: bool,
     pub locked: &'static str,
+    /// The switch that adds it, in a save that can take new entries but not lose any.
+    pub add: Option<String>,
+}
+
+/// Where a save that can only add entries keeps the switches for `l` (see `fmt::gvas_add`).
+fn adding(cx: &GameCtx, l: &List) -> Option<String> {
+    let p = resolve(cx.root, &format!("/Add items/{}", l.title));
+    cx.get(&p).is_some_and(Value::is_object).then_some(p)
 }
 
 /// The rows of an owned-ids list: every owned id, then the free ids not owned (when the save
@@ -66,7 +74,10 @@ pub(super) fn rows(cx: &GameCtx, l: &List) -> Option<Vec<Row>> {
     let worn: HashSet<String> = keep.iter().flat_map(|k| worn_ids(cx.get(&resolve(cx.root, k)))).collect();
     let stays: HashSet<String> = if keep.contains(&OPENED) { ids_of(cx.baseline.pointer(&path)).unwrap_or_default().into_iter().collect() } else { HashSet::new() };
     let growable = cx.tree.is_none() || cx.can_edit(&path);
-    let name = |id: &str| l.names.iter().find(|(i, _)| *i == id).map(|(_, n)| n.to_string());
+    let adding = adding(cx, l);
+    // The saves that only take entries (Unreal) mix capitals in their ids.
+    let same = |a: &str, b: &str| a == b || (adding.is_some() && a.eq_ignore_ascii_case(b));
+    let name = |id: &str| l.names.iter().find(|(i, _)| same(i, id)).map(|(_, n)| n.to_string());
     let mut seen = HashSet::new();
     let mut out: Vec<Row> = owned
         .iter()
@@ -75,7 +86,10 @@ pub(super) fn rows(cx: &GameCtx, l: &List) -> Option<Vec<Row>> {
             id: id.clone(),
             name: name(id).unwrap_or_else(|| super::in_words(id)),
             owned: true,
-            locked: if !growable {
+            add: None,
+            locked: if !growable && adding.is_some() {
+                tr("This save can take new entries here, but not lose any.")
+            } else if !growable {
                 tr("This save can't add or remove entries here.")
             } else if !free.contains(&id.as_str()) {
                 tr("A story or quest item: shown only, as adding or removing it can break the game.")
@@ -90,10 +104,18 @@ pub(super) fn rows(cx: &GameCtx, l: &List) -> Option<Vec<Row>> {
         .collect();
     if growable {
         for id in free.iter().filter(|id| !seen.contains(**id)) {
-            out.push(Row { id: id.to_string(), name: name(id).unwrap_or_else(|| super::in_words(id)), owned: false, locked: "" });
+            out.push(Row { id: id.to_string(), name: name(id).unwrap_or_else(|| super::in_words(id)), owned: false, locked: "", add: None });
+        }
+    } else if let Some(group) = &adding {
+        for id in free.iter().filter(|id| !owned.iter().any(|o| same(o, id))) {
+            let Some(name) = name(id) else { continue };
+            let at = crate::tree::child(group, &name);
+            if let Some(on) = cx.get(&at).and_then(Value::as_bool).filter(|_| cx.can_edit(&at)) {
+                out.push(Row { id: id.to_string(), name, owned: on, locked: "", add: Some(at) });
+            }
         }
     }
-    let unnamed = |r: &Row| !l.names.iter().any(|(i, _)| *i == r.id);
+    let unnamed = |r: &Row| !l.names.iter().any(|(i, _)| same(i, &r.id));
     out.sort_by(|a, b| unnamed(a).cmp(&unnamed(b)).then_with(|| natural_cmp(&a.name, &b.name)));
     Some(out)
 }
@@ -108,12 +130,16 @@ pub(super) fn show(ui: &mut Ui, cx: &mut GameCtx, i: u16, li: usize, l: &List) {
     let missing: Vec<&Row> = rows.iter().filter(|r| !r.owned && r.locked.is_empty()).collect();
     super::super::panel(ui, &format!("{title} ({have})"), |ui| {
         if !missing.is_empty() && quick_button(ui, crate::i18n::labelled(tr("Add all missing"), &title), tr("Adds the ones you don't have yet; story and quest items are left out.")) {
-            if let Some(Value::Array(a)) = cx.get(&path).cloned() {
+            let switches: Vec<&String> = missing.iter().filter_map(|r| r.add.as_ref()).collect();
+            for at in &switches {
+                cx.set(at, Value::Bool(true));
+            }
+            if let Some(Value::Array(a)) = cx.get(&path).filter(|_| switches.is_empty()).cloned() {
                 let all = missing.iter().fold(a, |acc, r| toggled(&acc, &r.id, true));
                 cx.set(&path, Value::Array(all));
             }
         }
-        if cx.modified(&path) {
+        if cx.modified(&path) || rows.iter().any(|r| r.add.is_some() && r.owned) {
             note_edited(ui);
         }
         let q = super::filter(ui, &format!("{i}/{li}"), rows.len());
@@ -127,7 +153,9 @@ pub(super) fn show(ui: &mut Ui, cx: &mut GameCtx, i: u16, li: usize, l: &List) {
                     let resp = ui.add_enabled_ui(r.locked.is_empty(), |ui| crate::widgets::checkbox(ui, &mut on, text)).inner;
                     let resp = if r.locked.is_empty() { resp } else { resp.on_disabled_hover_text(r.locked) };
                     if resp.changed() {
-                        if let Some(Value::Array(a)) = cx.get(&path) {
+                        if let Some(at) = &r.add {
+                            cx.set(at, Value::Bool(on));
+                        } else if let Some(Value::Array(a)) = cx.get(&path) {
                             let next = toggled(a, &r.id, on);
                             // Back to what the save held: the save's own order too, so it reads unchanged.
                             let held = |v: &[Value]| v.iter().filter_map(id_text).collect::<HashSet<String>>();
@@ -145,10 +173,13 @@ pub(super) fn show(ui: &mut Ui, cx: &mut GameCtx, i: u16, li: usize, l: &List) {
         let locked = rows.first().map_or("", |r| r.locked);
         let shown_only = !locked.is_empty() && rows.iter().all(|r| r.locked == locked);
         let stays = matches!(&l.shape, Shape::Ids { keep, .. } if keep.contains(&OPENED));
+        let adds = rows.iter().any(|r| r.add.is_some());
         ui.weak(if shown_only {
             locked
         } else if stays {
             tr("A ticked entry counts as found. What was ticked when the save was opened stays.")
+        } else if adds {
+            tr("This save can take new entries here, but not lose any.")
         } else {
             tr("A ticked entry is owned. Ticking adds it as if just found; unticking takes it out of the save.")
         });
@@ -181,6 +212,22 @@ mod tests {
         assert_eq!(toggled(&a, "Z9", false), a, "not owned: unchanged");
         assert_eq!(toggled(&[json!(97)], "3", true), vec![json!(97), json!(3)], "numbers stay numbers");
         assert_eq!(toggled(&[json!(97), json!(3)], "97", false), vec![json!(3)]);
+    }
+
+    #[test]
+    fn a_save_that_only_grows_offers_its_switches() {
+        let save = crate::fmt::gvas::tests::goat(&["Gear_Back_batwings"]);
+        let t = crate::fmt::gvas::parse(&save).unwrap();
+        let cx = GameCtx { root: &t.view, baseline: &t.view, tree: Some(&t), edits: vec![], archive: None, open_entry: None };
+        let gear = List {
+            title: "Gear",
+            path: "/UnlockedGoatGear",
+            shape: Shape::Ids { free: &["gear_back_batwings", "gear_back_bindle"], keep: &[] },
+            names: &[("gear_back_batwings", "Back: bat wings"), ("gear_back_bindle", "Back: bindle")],
+            max: None,
+        };
+        let r = rows(&cx, &gear).unwrap();
+        assert_eq!(r.iter().map(|r| (r.owned, r.locked.is_empty(), r.add.as_deref())).collect::<Vec<_>>(), [(true, false, None), (false, true, Some("/Add items/Gear/Back: bindle"))]);
     }
 
     #[test]
