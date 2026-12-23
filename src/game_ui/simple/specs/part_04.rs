@@ -255,7 +255,7 @@ pub(super) const HEROES3: Spec = Spec {
     accent: (196, 156, 62),
     kind: Some(crate::fmt::heroes3::KIND),
     markers: &["/Heroes"],
-    subtitle: "A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+). Each player's resources, and each hero's level, experience, attributes, spell points, movement, army and the skills they already have.",
+    subtitle: "A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+).",
     tiles: &[],
     sections: &[],
     lists: &[],
@@ -280,7 +280,15 @@ pub(super) const HEROES3: Spec = Spec {
             names: &[],
         },
         Table { title: "Armies", path: "/Army", name: &[], only: &[], cols: &[("Creature", "/Creature"), ("Count", "/Count")], names: &[] },
-        Table { title: "Skills", path: "/Skills", name: &[], only: &[], cols: &[("Level", "/Level")], names: &[] },
+        Table { title: tx("Town garrisons"), path: "/Garrison", name: &[], only: &[], cols: &[("Creature", "/Creature"), ("Count", "/Count")], names: &[] },
+        Table {
+            title: tx("War machines and spell books"),
+            path: "/Heroes",
+            name: &[],
+            only: &[],
+            cols: &[(tx("Spell book"), "/Spell book"), ("Ballista", "/Ballista"), (tx("Ammo cart"), "/Ammo cart"), (tx("First aid tent"), "/First aid tent")],
+            names: &[],
+        },
     ],
 };
 

@@ -1,5 +1,164 @@
 # src/app.rs
 
+Ballista
+= 弩車
+
+Game screen: every player's gold and resources, and every hero's level, experience, attributes, spell points, movement, army, war machines, skills, spells and backpack, and the garrisons of the towns. Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8 or newer
+= 遊戲介面：每位玩家的金幣和資源，每位英雄的等級、經驗、屬性、魔法值、移動力、軍隊、戰爭機器、技能、法術和揹包，以及城鎮的駐軍。支援 Shadow of Death、Armageddon's Blade 和 Horn of the Abyss 1.8 或更新版本
+
+Game screen: gold, runs, wins, streaks, play time and the bonuses on worn, carried and stashed gear
+= 遊戲介面：金幣、局數、勝利、連勝、遊戲時間，以及已裝備、攜帶和倉庫中裝備的加成
+
+Game screen: money, bounty and offenses (PC and PlayStation 2). On PC also every car's bounty, heat level, upgrades and Junkman parts, and the reward markers
+= 遊戲介面：金錢、懸賞和違章（PC 和 PlayStation 2）。PC 版還包括每輛車的懸賞、通緝等級、升級和 Junkman 零件，以及獎勵標記
+
+Close the game first. Level and experience are separate numbers in the save: change them together. Heroes 'not hired' are the unused pool.
+= 請先關閉遊戲。等級和經驗是存檔中各自獨立的數字：請一起更改。“not hired”的英雄是未使用的備選池。
+
+A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+).
+= 來自遊戲 Games 資料夾的 .GM1、.CGM 或 .GM2 存檔（Shadow of Death、Armageddon's Blade 和 Horn of the Abyss 1.8+）。
+
+Basic skill
+= 初級
+
+Advanced skill
+= 中級
+
+Expert skill
+= 高階
+
+A 2005 profile. The PC version also shows the cars, their upgrades and the reward markers.
+= 2005 年版的檔案。PC 版還會顯示車輛、改裝等級和獎勵標記。
+
+Total bounty
+= 總懸賞金
+
+Bounty of past cars
+= 已出售車輛的懸賞金
+
+Blacklist rival
+= 黑名單對手
+
+Reward markers
+= 獎勵標記
+
+Offenses of past cars
+= 已出售車輛的違規記錄
+
+Heat level
+= 通緝等級
+
+Police escapes
+= 擺脫警察次數
+
+Car upgrades
+= 車輛升級
+
+Junkman parts
+= Junkman 部件
+
+Offenses
+= 違規記錄
+
+Speeding
+= 超速
+
+Excessive speeding
+= 嚴重超速
+
+Reckless driving
+= 危險駕駛
+
+Ramming a police vehicle
+= 撞擊警車
+
+Hit and run
+= 肇事逃逸
+
+Damage to property
+= 損壞財物
+
+Resisting arrest
+= 拒捕
+
+Driving off roadway
+= 駛離道路
+
+My Cars upgrades
+= “我的車輛”升級
+
+My Cars Junkman parts
+= “我的車輛”Junkman 部件
+
+Nitrous
+= 氮氣
+
+Town garrisons
+= 城鎮駐軍
+
+War machines and spell books
+= 戰爭機器與魔法書
+
+Spell book
+= 魔法書
+
+Ammo cart
+= 彈藥車
+
+First aid tent
+= 急救帳篷
+
+Epic
+= 史詩
+
+Mythic
+= 神話
+
+Immortal
+= 不朽
+
+Hands
+= 手部
+
+Waist
+= 腰部
+
+Ring
+= 戒指
+
+Gear bonuses
+= 裝備加成
+
+Unique items aren't listed: the game always gives them the same bonuses.
+= 獨特物品不在列表中：遊戲始終賦予它們相同的加成。
+
+Raises every part to the best level the car can have and fits the Junkman's version of it.
+= 將每個部件提升到該車可達的最高等級，並裝上其 Junkman 版本。
+
+Max upgrades
+= 升級全滿
+
+Every car already has the best parts.
+= 所有車輛都已裝上最好的部件。
+
+Spells in the book
+= 魔法書中的魔法
+
+Learn every spell
+= 學會所有魔法
+
+Writes every spell into this hero's spell book.
+= 將所有魔法寫入該英雄的魔法書。
+
+Secondary skills
+= 次要技能
+
+A hero can have eight secondary skills.
+= 一名英雄最多擁有八項次要技能。
+
+Artifacts go into the backpack. Put them on in the game, which then adds their bonuses.
+= 寶物會放入揹包。請在遊戲中穿戴，遊戲會自動加上其加成。
+
 Game screen: Zeni, TP medals, items, capsules, Super Souls and clothes by name, the skills you have learned, and each custom character's level, experience and attributes. Edit offline only
 = 遊戲介面：索尼、TP 獎牌、按名稱列出的物品、膠囊、超級魂和服裝，已學會的技能，以及每個自創角色的等級、經驗和屬性。僅限離線編輯
 
@@ -14876,14 +15035,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 A
 = A
 
-A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+). Each player's resources, and each hero's level, experience, attributes, spell points, movement, army and the skills they already have.
-= 遊戲Games資料夾中的.GM1、.CGM或.GM2存檔（Shadow of Death、Armageddon's Blade和Horn of the Abyss 1.8+）。每位玩家的資源，以及每位英雄的等級、經驗、屬性、法術點、移動力、軍隊和已有技能。
-
 A .prison save. The bank balance, the top-level settings and the bureaucracy research (each item's progress, 0 not started to 1 done) are shown; the rest of the file is left byte for byte as it was. Finishing research here doesn't spend money or staff time.
 = .prison 存檔。顯示銀行餘額、主要設定和行政研究（每項的進度，0 為未開始，1 為完成）；檔案其餘部分逐位元組保持不變。在這裡完成研究不會花費金錢或員工時間。
-
-A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
-= 2005年的配置檔案（PC或PlayStation 2）；儲存時會重新生成檔案的MD5
 
 A decrypted 3DS save (ML4_001.sav). Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans.
 = 已解密的 3DS 存檔（ML4_001.sav）。硬幣、兩兄弟的等級、經驗和屬性，以及恢復道具、戰鬥道具和豆子的數量。
@@ -20153,9 +20306,6 @@ Purple key (94)
 
 Purse
 = 錢包
-
-Pursuit bounty
-= 追捕賞金
 
 Puzzle mode unlocked (1 = yes)
 = 已解鎖解謎模式 (1 = 是)
@@ -37682,9 +37832,6 @@ Game screen: Kiryu's money and each character's HP and heat; the MessagePack sav
 Game screen: Kiryu's money, the hostess club's money and his experience. The save has no checksum
 = 遊戲畫面：Kiryu 的金錢、女公關俱樂部的資金以及他的經驗。該存檔沒有總和檢查碼
 
-Game screen: LV, EXP, gold, HP and the other stats, equipment names, the eight item slots and play time from the save file
-= 遊戲畫面：存檔檔案中的 LV、EXP、金幣、HP 及其他屬性、裝備名稱、八個物品欄位和遊戲時間
-
 Game screen: Lunar coins, coins collected, runs and play time of a profile XML. Unlocks and logbook lists are in the Tree
 = 遊戲畫面：個人資料 XML 中的 Lunar coins、已收集的硬幣、遊玩次數和遊戲時間。解鎖項和日誌清單在樹狀檢視中
 
@@ -37709,9 +37856,6 @@ Game screen: Will's gold, days passed, the banker's invested money, and the back
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree
 = 遊戲畫面：Yagami 的金錢和 HP；會用遊戲的金鑰解密並保持總和檢查碼正確，其他所有數值都在樹狀檢視中
 
-Game screen: account level and experience, rank, difficulty, and the level and experience of every class and weapon. The game writes every byte of the save one lower; that is undone and redone, and the rest (cosmetics, mods, challenge counters) opens for Tree editing
-= 遊戲畫面：帳戶等級和經驗、軍銜、難度，以及每個職業和武器的等級和經驗。遊戲會將存檔的每個位元組寫成低 1 的值；這一處理會被還原並在儲存時重新應用，其餘內容（外觀、模組、挑戰計數器）可在樹狀檢視中編輯
-
 Game screen: antimatter, infinity points, eternity points, reality machines and the counters behind them (galaxies, boosts, replicanti, dilation, perk points). Opens the text from Options > Saving > Export save as file (PC and mobile formats)
 = 遊戲畫面：antimatter、infinity points、eternity points、reality machines 及其背後的計數器（galaxies、boosts、replicanti、dilation、perk points）。可開啟透過 Options > Saving > Export save as file 匯出的文字（PC 和手機格式）
 
@@ -37720,9 +37864,6 @@ Game screen: apple gems and the red, blue, yellow and rare shards
 
 Game screen: apple gems, the four kinds of shards and the profile's counters
 = 遊戲畫面：蘋果寶石、四種碎片以及個人資料的計數器
-
-Game screen: berries, rank, experience, TP, MP, inventory and storage sizes, play time, and the HP, attack and defense of every party member; the save's XOR encoding is undone and applied again and every other value is kept
-= 遊戲畫面：漿果、等級、經驗、TP、MP、物品欄和倉庫容量、遊戲時間，以及每位隊伍成員的 HP、攻擊和防禦；存檔的 XOR 編碼會被還原並在儲存時重新應用，其他所有數值保持不變
 
 Game screen: both heroes' levels, experience, health, energy and core stats, plus playtime, deaths and kills
 = 遊戲畫面：兩位英雄的等級、經驗、生命值、能量和核心屬性，以及遊戲時間、死亡次數和擊殺數
@@ -37741,9 +37882,6 @@ Game screen: cash, Eridium, level and experience, specialization, skill points t
 
 Game screen: cash, every tool's ammunition and range, damage and size upgrades
 = 遊戲畫面：現金、每件工具的彈藥、射程、傷害和尺寸升級
-
-Game screen: cash, fuel, ammunition, supplies and the day of the expedition
-= 遊戲畫面：現金、燃料、彈藥、補給和遠征的天數
 
 Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
 = 遊戲畫面：個人資料的現金、等級、XP 以及技能點和特技點，讀取自 ADF 檔案自帶的型別定義並就地編輯
@@ -37798,9 +37936,6 @@ Game screen: credits, days, every licence test medal and the result of every lea
 
 Game screen: credits, level, experience and device upgrade tokens, and the crafting resources by name. The packed save is unpacked and packed again for you; ships and items are in the Tree
 = 遊戲畫面：credits、等級、經驗和裝置升級代幣，以及按名稱列出的製作資源。打包的存檔會為你解包並重新打包；飛船和物品在樹狀檢視中
-
-Game screen: credits, level, experience and each faction's reputation experience
-= 遊戲畫面：credits、等級、經驗以及每個派系的聲望經驗
 
 Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP and retirements, and the minerals and brewing ingredients
 = 遊戲畫面：credits、特技點、vanity mastery 和鍛造 XP、每位矮人的 XP 和退役次數，以及礦物和釀造原料
@@ -37861,9 +37996,6 @@ Game screen: every file in the flash with its coins, each party member's level, 
 
 Game screen: every party member's level, experience, attributes, skills and free points, and each inventory (rubles are the Money item). The save's gzip packing is opened and closed for you
 = 遊戲畫面：每位隊伍成員的等級、經驗、屬性、技能和未分配點數，以及每個物品欄（盧布即 Money 物品）。存檔的 gzip 壓縮會為你解開並重新壓縮
-
-Game screen: every player's gold and resources, and every hero's level, experience, attributes, spell points, movement, army (creature and count) and the skills they already have. Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8 or newer; the save's gzip packing is opened and closed for you
-= 遊戲畫面：每位玩家的金幣和資源，以及每位英雄的等級、經驗、屬性、法術點、移動力、軍隊（生物及數量）和已掌握的技能。適用於 Shadow of Death、Armageddon's Blade 以及 Horn of the Abyss 1.8 或更新版本；存檔的 gzip 壓縮會為你解開並重新壓縮
 
 Game screen: every save slot's difficulty (Normal, Easy, Hard), health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo; equipment, items and the stage are shown. The freeware Cave Story's Profile.dat opens too
 = 遊戲畫面：每個存檔位的難度（Normal、Easy、Hard）、生命值、最大生命值和 Whimsical Stars，以及每件武器的型別、等級、能量和彈藥；會顯示裝備、物品和關卡。免費版 Cave Story 的 Profile.dat 同樣可以開啟
@@ -37979,20 +38111,11 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right
 = 遊戲畫面：金幣、寶石、設施和武器材料，以及每位武將的攻擊、防禦、生命和武器適性星級。加密的存檔會被開啟，並保持兩個總和檢查碼正確
 
-Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON
-= 遊戲畫面：金幣、鐵、鋼、血、jotunjarn、礦石和 bloodstone、已發現的秘密以及已完成的遊玩次數。純 JSON
-
 Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seven gems, the abilities and keys, and the shop counters. The save's base64 lines are opened as one list of 1,000 values and written back the same way
 = 遊戲畫面：金幣、等級、經驗、HP、MP、飛刀和時鐘升級、七顆寶石、能力和鑰匙，以及商店計數器。存檔中的 base64 行會作為一個包含 1,000 個數值的清單開啟，並以相同方式寫回
 
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save
 = 遊戲畫面：金幣、人氣、業力、經驗和整個物品欄（原料、已製作的藥水）。.pcsave 會被解碼為 JSON，並在儲存時重新編碼
-
-Game screen: gold, relic dust, soul, spire shards and every hero's level, experience and skill points. The save container is opened and packed again
-= 遊戲畫面：金幣、relic dust、soul、spire shards 以及每位英雄的等級、經驗和技能點。存檔容器會被開啟並重新打包
-
-Game screen: gold, runs, wins, streaks and play time. The JSON held inside the save's strings is opened and written back as strings
-= 遊戲畫面：金幣、遊玩次數、勝場、連勝和遊戲時間。存檔字串中包含的 JSON 會被開啟，並以字串形式寫回
 
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = 遊戲畫面：金幣、Dojo 的庫存 EXP、共享技能點和庫存武器熟練度，以及城堡的木材、礦物和布料；使用你的 Steam 帳號解密，並在儲存時重新加密
@@ -38041,9 +38164,6 @@ Game screen: level, experience, ability points, life and energy cells, keystones
 
 Game screen: level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks; scrambled again with its checksum. Saves in the older 0x40 format aren't supported.
 = 遊戲畫面：等級、經驗、名望、金幣、未分配點數、四項屬性、生命值、法力值和物品堆疊；會連同總和檢查碼重新混淆。不支援較舊的 0x40 格式存檔。
-
-Game screen: level, experience, money, crystal points, perk points, health, mana, rage and every kind of ammunition; weapons and upgrades are in the Tree. Each .bin is a zip whose text is opened and packed again for you
-= 遊戲畫面：等級、經驗、金錢、水晶點數、特技點、生命值、法力值、怒氣以及每種彈藥；武器和升級在樹狀檢視中。每個 .bin 都是一個 zip，其中的文字會為你開啟並重新打包
 
 Game screen: level, hit points, skill points and difficulty, and the level and quantity of every carried item, consumable and pet item. The Unreal save holds the character as JSON text, which is opened and written back as that string
 = 遊戲畫面：等級、生命值、技能點和難度，以及每件攜帶物品、消耗品和寵物物品的等級和數量。Unreal 存檔將角色儲存為 JSON 文字，該文字會被開啟並以字串形式寫回
@@ -38159,9 +38279,6 @@ Game screen: munny, difficulty, magic levels, the ten party members' level, expe
 Game screen: munny, difficulty, magic levels, the ten party members' level, experience, HP, MP, AP, strength, defense and weapon, and the stock of every item, weapon, accessory, key item and synthesis material, with a Max crafting materials button for the synthesis materials (original and Final Mix saves)
 = 遊戲畫面：munny、難度、魔法等級、十位隊伍成員的等級、經驗、HP、MP、AP、力量、防禦和武器，以及每件物品、武器、飾品、關鍵道具和合成材料的庫存，並帶有針對合成材料的「製作材料拉滿」按鈕（原版和 Final Mix 存檔）
 
-Game screen: name, gold, experience, play time, party members and the item, weapon and armor ids; the save's .NET BinaryFormatter data is opened and written back
-= 遊戲畫面：名稱、金幣、經驗、遊戲時間、隊伍成員以及物品、武器和護甲的 ID；存檔的 .NET BinaryFormatter 資料會被開啟並寫回
-
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost
 = 遊戲畫面：nuggets、勝場、死亡次數和遊戲局數，以及每個 agent、物品、特質和樓層的解鎖狀態及其花費
 
@@ -38183,9 +38300,6 @@ Game screen: per slot ryo, play time, food, headwear and bodywear, fortune doll 
 Game screen: per slot the location, ryo, armour, weapon level, item, the money given to Kenzo and Kensuke, the Chain Pipe and Underwater Device, plus the language and sound options. The CRC of each block is made again on save; Controller Pak saves (.mpk, .srm) and the Japanese .sra both open
 = 遊戲畫面：每個存檔位的地點、ryo、護甲、武器等級、物品、給予 Kenzo 和 Kensuke 的金錢、Chain Pipe 和 Underwater Device，以及語言和聲音選項。儲存時會重新生成每個區塊的 CRC；Controller Pak 存檔（.mpk、.srm）和日版 .sra 均可開啟
 
-Game screen: permanent upgrade ranks, kills, wins and XP carried over. Plain XML
-= 遊戲畫面：永久升級等級、擊殺數、勝場和繼承的 XP。純 XML
-
 Game screen: pg (money), the difficulty, each party member's level, experience, HP and MP, special ability points and the character stat raises, and how many of each item is in the bag; the SAVE header and zlib packing are handled
 = 遊戲畫面：pg（金錢）、難度、每位隊伍成員的等級、經驗、HP 和 MP、特殊能力點和角色屬性提升，以及背包中每種物品的數量；SAVE 頭部和 zlib 壓縮會被處理
 
@@ -38206,9 +38320,6 @@ Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max cra
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition
 = 遊戲畫面：得分、生命數、等級、生命值、法力值、四項屬性、可用點數以及每件武器的彈藥
-
-Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, population and levels, the squad level, and each squad member's level, XP, health, sanity and mutation points
-= 遊戲畫面：scrap、武器部件和醫療包、Ark 的神器點數、人口和等級、小隊等級，以及每位小隊成員的等級、XP、生命值、理智和變異點數
 
 Game screen: scrap. The save's scrambling is undone and redone and its check value is kept valid (both copies of the value are written); the rest of the save is kept. Steam Cloud restores old saves over edited ones, so switch it off for the game
 = 遊戲畫面：scrap。存檔的混淆會被還原並重新應用，其校驗值會保持有效（該值的兩份副本都會寫入）；存檔的其餘部分保持不變。Steam 雲存檔會用舊存檔覆蓋已編輯的存檔，因此請為該遊戲關閉它
@@ -38263,12 +38374,6 @@ Game screen: the driver's health, food, water and sleep, the distance driven and
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not
 = 遊戲畫面：全部解鎖開關、VS 和聲音選項、每個盃賽的大獎賽進度、在每個級別中使用全部三十臺機體贏得的杯賽、全部二十四條賽道的計時賽成績（前五名和最佳圈速）以及 Death Race 時間。儲存時會重新生成每個區塊的總和檢查碼；模擬器的 .sra 和 .srm 存檔無論字序是否交換均可開啟
-
-Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet
-= 遊戲畫面：存檔位資料夾（GAME_1 至 GAME_10）中 LIGLOB.DAT 裡的資金；其他 .DAT 檔案暫不支援編輯
-
-Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet.
-= 遊戲畫面：存檔位資料夾（GAME_1 至 GAME_10）中 LIGLOB.DAT 裡的資金；其他 .DAT 檔案暫不支援編輯。
 
 Game screen: the gold and the materials you own in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten
 = 遊戲畫面：九個戰役存檔位各自的金幣和你擁有的材料；所有加密區塊及其種子都會重新寫入
@@ -38351,9 +38456,6 @@ Game screen: your country's treasury, prestige, stability, manpower, inflation, 
 Game screen: your credits and name from the save. Large files take a few seconds to open
 = 遊戲畫面：存檔中你的 credits 和名稱。大檔案需要幾秒鐘才能開啟
 
-Game screen: your funds and the researcher, scientist, doctor and kill counters
-= 遊戲畫面：你的資金以及研究員、科學家、醫生和擊殺計數器
-
 Game screen: your gold, each character's HP, stats and equipment, and every inventory slot (materials, weapons, armor, accessories) and element slot. The save's packed data and checksum are written again
 = 遊戲畫面：你的金幣、每位角色的 HP、屬性和裝備，以及每個物品欄位（材料、武器、護甲、飾品）和元素欄位。存檔的打包資料和總和檢查碼會重新寫入
 
@@ -38401,9 +38503,6 @@ LBAL.save (the run in progress)
 
 LCSaveFile1 … LCSaveFile3 (one per save slot), LCGeneralSaveData
 = LCSaveFile1 … LCSaveFile3（每個存檔位一個）、LCGeneralSaveData
-
-LIGLOB.DAT (and the other .DAT files)
-= LIGLOB.DAT（以及其他 .DAT 檔案）
 
 Meta.sav (with SaveState.sav beside it)
 = Meta.sav（旁邊還有 SaveState.sav）
@@ -39443,9 +39542,6 @@ Close the game first. Edit one checkpoint at a time; the game reads Checkpoints\
 Close the game first. Item counts go up to 20; key items are single items. Techs, titles, recipes and the Collector's Book are not shown.
 = 請先關閉遊戲。物品數量最多 20；關鍵物品為單件。科技、稱號、配方和收藏家手冊不顯示。
 
-Close the game first. Level and experience are separate numbers in the save: change them together. Skills that a hero already has can change level; heroes 'not hired' are the unused pool.
-= 請先關閉遊戲。等級和經驗是存檔中各自獨立的數字：請一起更改。英雄已有的技能可以改變等級；「未僱傭」的英雄是未使用的備選池。
-
 Close the game first. Life counts quarters: 4 is one cell (the game's most is 15 cells, 60). The load menu's copy of life and energy is written again for you.
 = 請先關閉遊戲。生命以四分之一計：4 為一格（遊戲最多 15 格，即 60）。讀取選單中的生命和能量副本會自動為你重寫。
 
@@ -39898,9 +39994,6 @@ autosave1.dat, manualsave0.dat, quicksave0.dat ... (the profile file next to the
 
 Raises common and uncommon resources to 200, rare ones to 35 and very rare ones to 15, the largest Resource Pouch capacities the Horizon wiki lists. Legendary resources, food, ammunition, outfits and key items are left alone.
 = 將普通和不常見資源提高到 200，稀有資源提高到 35，非常稀有資源提高到 15，這是 Horizon 維基列出的資源袋最大容量。傳奇資源、食物、彈藥、服裝和關鍵物品保持不變。
-
-Game screen: money and pursuit bounty of a profile file (PC and PlayStation 2 layouts); the file's MD5 is made again on save
-= 遊戲畫面：配置檔案的金錢和追捕懸賞（PC 和 PlayStation 2 格式）；儲存時重新計算檔案的 MD5。
 
 # src/app.rs and src/formats.rs (opening progress)
 Reading the file
@@ -40570,9 +40663,6 @@ Game screen: each company's money, loan and maximum loan. The packing (zlib, xz 
 Game screen: each party member's health and energy (current and maximum), strength, dexterity, vitality and willpower, unused skill points and every skill's level, with the class, level and experience shown. The GRIM header and zlib data are unpacked and packed again
 = 遊戲畫面:每位隊伍成員的生命值和能量(目前值和最大值)、力量、靈巧、體質和意志力、未使用的技能點以及每項技能的等級，並顯示職業、等級和經驗。GRIM 檔案頭和 zlib 資料會解開並重新封裝
 
-Game screen: experience, games played and campaigns in the profile, and each save slot's credits, day, hours used, missions played and rewinds left. The Lua text from the game's serializer is edited in place
-= 遊戲畫面:配置檔案中的經驗、遊戲次數和戰役，以及每個存檔位的點數、天數、已用小時數、已進行的任務數和剩餘倒帶次數。遊戲序列化器生成的 Lua 文字會就地編輯
-
 Game screen: experience, level and the unspent attribute, skill, feat and specialization points of the character in global.dat. The 24-byte header and gzip layer are kept and packed again; the .NET data is edited in place
 = 遊戲畫面:global.dat 中角色的經驗、等級，以及未使用的屬性點、技能點、專長點和專精點。24 位元組的檔案頭和 gzip 層會保留並重新封裝;.NET 資料會就地編輯
 
@@ -41083,9 +41173,6 @@ Effect damage
 
 Fusion Summons
 = 融合召喚
-
-Game screen: duel points and the game's statistics (games, wins, summons, damage, cards earned). The save's CRC-32 signature is written again; cards, decks and unlocks are not edited
-= 遊戲畫面:決鬥點數和遊戲統計(對局、勝場、召喚、傷害、獲得卡片)。存檔的CRC-32簽名會被重新寫入；卡片、卡組和解鎖內容不會被編輯
 
 Games and wins
 = 對局與勝場
@@ -64537,3 +64624,51 @@ Agent {0}
 
 Duel {0}
 = 第 {0} 場決鬥
+
+Game screen: LV, EXP, gold, HP and the other stats, equipment, the eight item slots, the Dimensional Box, the route, kills left in each area and play time
+= 遊戲畫面：LV、EXP、金幣、HP 和其他屬性、裝備、八個物品欄位、次元箱、路線、各區域剩餘擊殺數以及遊戲時間
+
+Game screen: account level and experience, rank, difficulty, money, and the level and experience of every class and weapon by name
+= 遊戲畫面：帳戶等級和經驗、軍銜、難度、金錢，以及每個職業和武器的等級和經驗（按名稱顯示）
+
+Game screen: berries, rank, experience, TP, MP and play time, the HP, attack and defense of Vi, Kabbu and Leif, the items you carry and store, key items, medals, recipes and discoveries
+= 遊戲畫面：漿果、等級、經驗、TP、MP 和遊戲時間，Vi、Kabbu 和 Leif 的 HP、攻擊和防禦，攜帶和存放的物品、關鍵物品、勳章、食譜和發現
+
+Game screen: cash, fuel, ammunition, supplies and the day of the expedition, and each party member's level, experience, health, bravery and armor
+= 遊戲畫面：現金、燃料、彈藥、補給和遠征天數，以及每位隊伍成員的等級、經驗、生命值、勇氣和護甲
+
+Game screen: credits, level, experience, stimms, grenades, augmetics and their modules, and each faction's reputation
+= 遊戲畫面：credits、等級、經驗、興奮劑、手榴彈、強化義體及其模組，以及每個派系的聲望
+
+Game screen: duel points, three copies of every card, card packs, avatars, deck recipes, the shop and challenges, every campaign duel, and the statistics, from Legacy of the Duelist or Link Evolution
+= 遊戲畫面：決鬥點數、每張卡片各三張、卡包、頭像、牌組配方、商店和挑戰、戰役中的每場決鬥以及統計資料，適用於 Legacy of the Duelist 或 Link Evolution
+
+Game screen: experience, games played, campaigns and story wins in the profile savegame.lua, and each save slot's credits, day, hours used, rewinds left, difficulty settings and agent skills
+= 遊戲畫面：檔案 savegame.lua 中的經驗、遊戲局數、戰役和劇情勝利次數，以及每個存檔位的 credits、天數、已用小時數、剩餘回溯次數、難度設定和特工技能
+
+Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, level, skill points, difficulty, village buildings and trophies
+= 遊戲畫面：金幣、鐵、鋼、血、jotunjarn、礦石和 bloodstone、等級、技能點、難度、村莊建築和戰利品
+
+Game screen: gold, relic dust, soul, spire shards, morality and faith, Camelot's buildings, and every hero's level, experience, skill points and loyalty
+= 遊戲畫面：金幣、relic dust、soul、spire shards、道德與信仰、卡美洛的建築，以及每位英雄的等級、經驗、技能點和忠誠度
+
+Game screen: level, experience, money, crystal points, perk points, health, mana, rage, every kind of ammunition and the level of 36 skills. Weapons and upgrades are in the Tree
+= 遊戲畫面：等級、經驗、金錢、水晶點數、特技點、生命值、法力值、怒氣、每種彈藥以及 36 項技能的等級。武器和升級在樹狀檢視中
+
+Game screen: name, gold, experience, play time and party members, and the items, weapons and armor by name
+= 遊戲畫面：名字、金幣、經驗、遊戲時間和隊伍成員，以及按名稱顯示的物品、武器和護甲
+
+Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, population and levels, the squad level, each squad member's level, health, sanity and mutation points, and the places on the map you know and can travel to
+= 遊戲畫面：scrap、武器部件和醫療包、Ark 的神器點數、人口和等級、小隊等級，每位小隊成員的等級、生命值、理智和變異點數，以及地圖上已知和可前往的地點
+
+Game screen: the money from LIGLOB.DAT, every aquanaut's rank, stats and armor from SOLDIER.DAT, and the stores, staff and unfinished buildings of each base from BASE.DAT, in a save slot folder of the original game
+= 遊戲畫面：原版遊戲存檔位資料夾中 LIGLOB.DAT 裡的資金，SOLDIER.DAT 裡每位潛航員的軍銜、屬性和護甲，以及 BASE.DAT 裡每個基地的倉庫、人員和未完工的建築
+
+Game screen: the money from LIGLOB.DAT, every soldier's rank, stats and armor from SOLDIER.DAT, and the stores, staff and unfinished buildings of each base from BASE.DAT, in a save slot folder (GAME_1 to GAME_10) of the original game
+= 遊戲畫面：原版遊戲存檔位資料夾（GAME_1 至 GAME_10）中 LIGLOB.DAT 裡的資金，SOLDIER.DAT 裡每位士兵的軍銜、屬性和護甲，以及 BASE.DAT 裡每個基地的倉庫、人員和未完工的建築
+
+Game screen: the permanent upgrade ranks, unlocks, bikes and armor, kills, wins and the XP carried over
+= 遊戲畫面：永久升級等級、解鎖內容、機車和護甲、擊殺數、勝場以及繼承的 XP
+
+Game screen: your funds, each agent's level, experience and skill points, and the researcher, scientist, doctor and kill counters
+= 遊戲畫面：你的資金，每位特工的等級、經驗和技能點，以及研究員、科學家、醫生和擊殺計數器

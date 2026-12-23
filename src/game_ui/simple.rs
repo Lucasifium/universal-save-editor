@@ -1301,6 +1301,9 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     if s.name == "X4: Foundations" {
                         super::x4::max_skills(ui, cx, t_path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
                     }
+                    if t.title == "Car upgrades" || t.title == "My Cars upgrades" {
+                        super::nfsmw::max_upgrades(ui, cx, t.title, t_path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
+                    }
                     if lists_first && t.path == "/Camaraderie unlock" {
                         unlock_all_soldiers(ui, cx, t_path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
                     }
@@ -1312,9 +1315,7 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     }
                     let q = filter(ui, &format!("t{i}/{ti}"), n);
                     // A table wider than the window scrolls sideways; a solid bar (only when it overflows) shows that more is there.
-                    ui.style_mut().spacing.scroll = egui::style::ScrollStyle::solid();
-                    // The handle in the text colour: the button colour is too close to the track.
-                    ui.style_mut().spacing.scroll.foreground_color = true;
+                    ui.style_mut().spacing.scroll = crate::widgets::solid_bar();
                     // Small numbers get −/+ and big ones don't. A column with both gets none, so its
                     // boxes line up, and neither do its sisters with the same limit (six skills up to 20,000).
                     let kinds: Vec<(bool, Option<String>)> = t
@@ -1568,6 +1569,12 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.name == into_the_breach_ids::PROFILE {
         super::into_the_breach::profile(ui, cx);
     }
+    if s.name == "Death Must Die" {
+        super::death_must_die::show(ui, cx);
+    }
+    if s.name == "Heroes of Might and Magic III" {
+        super::heroes3::show(ui, cx);
+    }
     if s.name == "Hellpoint" {
         super::hellpoint::show(ui, cx);
     }
@@ -1777,6 +1784,7 @@ pub(crate) mod tests {
         assert_eq!(short_item_name("R.O.B."), "R.O.B.");
         assert_eq!(short_item_name("Battle Scene / Final Boss"), "Battle Scene / Final Boss");
         assert_eq!(short_item_name("/Game/x/BP_Item.BP_Item_C"), "Item");
+        assert_eq!(short_item_name("Quest.Main.LostKey"), "Lost Key");
     }
 
     #[test]
@@ -2516,7 +2524,9 @@ fn short_item_name(name: &str) -> String {
         return letters.next().map_or_else(|| name.to_string(), |c| c.to_uppercase().chain(letters).collect());
     }
     let last = name.rsplit('/').next().unwrap_or(name);
-    let last = last.split('.').next().unwrap_or(last);
+    // A tag of several parts ends in what it names: "Quest.Main.LostKey". A class path repeats itself after its one dot.
+    let tag = !name.contains('/') && name.matches('.').count() > 1;
+    let last = if tag { last.rsplit('.').next() } else { last.split('.').next() }.unwrap_or(last);
     if last.is_empty() { name.to_string() } else { in_words(last) }
 }
 

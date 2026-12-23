@@ -106,7 +106,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Grandia.SGE (Grandia HD Remaster save offsets, used to confirm the PC save keeps the PlayStation layout; facts only, no code)](https://github.com/Bappsack/Grandia.SGE) | Bappsack | GPL-3.0 |
 | [PWAATeditor (Ace Attorney Trilogy systemdata positions of the episode unlocks and options; facts only, no code)](https://github.com/emiyl/PWAATeditor) | emiyl | GPL-3.0 |
 | [Kingdom-Hearts-1FM-Completion-Check (layout of the save archive inside KHFM_WW.png: directory records, XORed directory start, entry stride, also used for KHIIFM_WW.png; facts only, no code)](https://github.com/Alba6rek/Kingdom-Hearts-1FM-Completion-Check) | Alba6rek | GPL-3.0 |
-| [h3sed (Heroes of Might and Magic III save layout, creature ids and names; the shapes of the hero and player records)](https://github.com/suurjaak/h3sed) | Erki Suurjaak | MIT |
+| [h3sed (Heroes of Might and Magic III save layout, creature, artifact and spell ids and names; the shapes of the hero, town and player records)](https://github.com/suurjaak/h3sed) | Erki Suurjaak | MIT |
 | [OpenOrion2 (Master of Orion II save layout: player, colony, planet and star records; format notes only, no code copied)](https://github.com/openorion2/openorion2) | OpenOrion2 contributors | GPL-3.0 |
 | [ftl-editor and FTL Profile Editor (FTL continue.sav layout up to the ship's systems with the most each can hold, and the ae_prof.sav layout with its ship and achievement ids; facts only, no code; the fixture saves were used for checks only, not included)](https://github.com/enoy19/ftl-editor) | enoy19 and Vhati | GPL-3.0 |
 | [shadow-of-war-save-converter (Shadow of War save header, key construction and AES-256-CBC layer; the statistics were matched by CRC-32 of their names)](https://github.com/SystematicSkid/shadow-of-war-save-converter) | SystematicSkid | MIT |
@@ -213,7 +213,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [drg-editor (Deep Rock Galactic resource and dwarf ids, XP table; sample saves used for checks only, not included)](https://github.com/MrMarble/drg-editor) | MrMarble | MIT |
 | [schedule-one-editor and Schedule-1-Save-File-Editor (Schedule I save file names and fields; sample saves used for checks only, not included)](https://github.com/Rainnny7/schedule-one-editor) | Rainnny7 | MIT |
 | [SOTFEdit (Sons of the Forest item names and carrying limits; sample saves used for checks only, not included)](https://github.com/codengine/SOTFEdit) | codengine | MIT |
-| [DeathMustDieSaveEditor (Death Must Die save layout; sample save used for checks only, not included)](https://github.com/DenislavLitsov/DeathMustDieSaveEditor) | Denislav Litsov | Apache-2.0 |
+| [DeathMustDieSaveEditor (Death Must Die save layout and names of the gear bonuses; sample save used for checks only, not included)](https://github.com/DenislavLitsov/DeathMustDieSaveEditor) | Denislav Litsov | Apache-2.0 |
 | [DrKahls-Time-Machine (Cuphead save field names; sample save used for checks only, not included)](https://github.com/GeopJr/DrKahls-Time-Machine) | GeopJr | Unlicense |
 | [Antimatter-Dimensions-Save-Editor (export text layout and save field names; sample saves used for checks only, not included)](https://github.com/Sato-Isolated/Antimatter-Dimensions-Save-Editor) | Sato-Isolated | MIT |
 | [uesave-rs (Unreal property-tag save layout)](https://github.com/trumank/uesave-rs) | trumank | MIT; file layout facts only, no code copied, credited |
@@ -469,6 +469,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Archipelago-TCS (LEGO Star Wars: The Complete Saga chapter, character and extra numbers and names)](https://github.com/Mysteryem/Archipelago-TCS) | Thomas Barlow | MIT |
 | [XV2-Tools (Dragon Ball Xenoverse 2 inventory and skill layout)](https://github.com/LazyBone152/XV2-Tools) | LazyBone152 | MIT |
 | [XV2-Save-Editor (Dragon Ball Xenoverse 2 item and skill names, read for facts)](https://github.com/MuazShafiq/XV2-Save-Editor) | MuazShafiq | no licence, facts only |
+| [H3SaveEditor (Heroes of Might and Magic III town records, artifact and spell ids)](https://github.com/supercloud76/H3SaveEditor) | supercloud | MIT |
+| [nfsmw-studio (Need for Speed: Most Wanted car list, upgrade limits, reward markers and header checksums)](https://github.com/xDomoKun/nfsmw-studio) | xDomoKun | GPL-3.0 |
 | [X4SaveEditor (X4: Foundations faction, crew and inventory elements and limits)](https://github.com/Tartarshia/X4SaveEditor) | X4SaveEditor contributors | MIT |
 | [Penumbra: Overture source (limits of health and battery, read for facts)](https://github.com/FrictionalGames/PenumbraOverture) | Frictional Games | GPL-3.0 |
 | [GenomeSDK-R (Risen skill order and stack kinds, read for facts)](https://github.com/AdanosGotoman/GenomeSDK-R) | AdanosGotoman | no licence, facts only |
@@ -576,6 +578,8 @@ Copyright notices of the projects above whose code or tables were used:
 - legosw-tsc-saves (LEGO Star Wars: The Complete Saga save layout): Copyright (c) 2024 Polly May. Licensed under MIT.
 - Archipelago-TCS (LEGO Star Wars: The Complete Saga chapter, character and extra numbers and names): Copyright (c) 2025 Thomas Barlow. Licensed under MIT.
 - XV2-Tools (Dragon Ball Xenoverse 2 inventory and skill layout): Copyright (c) 2024 LazyBone152. Licensed under MIT.
+- H3SaveEditor (Heroes of Might and Magic III town records, artifact and spell ids): Copyright (c) 2026 supercloud. Licensed under MIT.
+- nfsmw-studio (Need for Speed: Most Wanted car list, upgrade limits, reward markers and header checksums): Copyright (c) 2026 xDomoKun. Licensed under GPL-3.0.
 - X4SaveEditor (X4: Foundations faction, crew and inventory elements and limits): Copyright (c) 2026 X4SaveEditor contributors. Licensed under MIT.
 - game-tools-collection (Advance Wars save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (save layouts, names and sums of The Legend of Zelda: Link's Awakening, Donkey Kong Country 1 to 3, Wario Land 1 to 4, Sonic Advance 1 to 3, Kirby's Adventure, Skies of Arcadia Legends, Resident Evil Zero, Super Smash Bros. Brawl, Mario Party 1 and 2, Shining Force, Diddy Kong Racing and Pokémon Trading Card Game): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.

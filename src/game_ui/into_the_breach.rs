@@ -7,6 +7,7 @@ use crate::i18n::tr;
 use crate::widgets::{choice_editor_named, ListBox as _};
 use eframe::egui::{self, Ui};
 use serde_json::{json, Map, Value};
+use crate::widgets::ScrollLock;
 
 const SQUAD: &str = "/SquadData";
 const FOUND: &str = "/pilots";
@@ -80,7 +81,7 @@ fn pilots(ui: &mut Ui, cx: &mut GameCtx) {
             return;
         }
         let skills = [tr("+2 Mech HP"), tr("+1 Mech Move"), tr("+3 Grid DEF"), tr("+1 Mech Reactor")].map(str::to_string);
-        egui::ScrollArea::horizontal().id_salt("breach_pilots").show(ui, |ui| {
+        egui::ScrollArea::horizontal().id_salt("breach_pilots").show_wide(ui, |ui| {
             egui::Grid::new("breach_pilots").num_columns(6).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
                 for head in [tr("Mech"), tr("Pilot"), tr("Level"), tr("XP"), tr("First skill"), tr("Second skill")] {
                     ui.strong(head); // i18n-ok: translated above
