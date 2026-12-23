@@ -1,0 +1,19 @@
+name = "Painkiller: Overdose"
+tab = "Belial"
+accent = [170, 60, 40]
+kind = "Painkiller: Overdose save"
+markers = ["/Belial/Gold"]
+subtitle = '''A .OverdoseSave file from the Saves folder. Gold. Close the game first.'''
+tiles = [
+    ["Gold", "/Belial/Gold"],
+    ["Chapter", "/Belial/Chapter"],
+    ["Level", "/Belial/Level"],
+    ["Tarot cards", "/Belial/Tarot cards"],
+]
+
+[[sections]]
+title = "Belial"
+rows = [
+    ["Gold", "/Belial/Gold"],
+    ["Weapons", "/Belial/Weapons"],
+]

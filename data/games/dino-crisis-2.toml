@@ -1,0 +1,25 @@
+name = "Dino Crisis 2"
+tab = "Player"
+accent = [150, 60, 40]
+kind = "Dino Crisis 2 save"
+markers = ["/Player/Extinction points"]
+subtitle = '''A SAVE file from the game folder. Health, extinction points, ammo and items. Close the game first.'''
+tiles = [
+    ["Play time", "/Save/Play time"],
+    ["Extinction points", "/Player/Extinction points"],
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

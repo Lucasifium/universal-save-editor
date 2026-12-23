@@ -1,0 +1,30 @@
+name = "Kingpin: Life of Crime"
+tab = "Player"
+accent = [150, 110, 40]
+kind = "Kingpin: Life of Crime save"
+markers = ["/Player/Cash"]
+subtitle = '''The game.ssv file from the folder of a save. Cash, ammo, armor and weapons. Close the game first.'''
+tiles = [
+    ["Cash", "/Player/Cash"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Cash", "/Player/Cash"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
+
+[[lists]]
+title = "Armor"
+path = "/Armor"
+shape = "map"
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Owned", "/Owned"]]
