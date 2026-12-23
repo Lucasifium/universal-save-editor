@@ -4,6 +4,7 @@
 //! copy. The stud wallet is `StudCollectables` / `MainTotal` / `TotalValue`, a 64-bit
 //! `UInt64Val`; both copies are written. The file has no checksum and its size doesn't change.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -17,10 +18,6 @@ fn str32(name: &str) -> Vec<u8> {
     v.extend_from_slice(name.as_bytes());
     v.push(0);
     v
-}
-
-fn u32at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -39,7 +36,7 @@ fn u64_value(d: &[u8], at: usize) -> Option<(usize, usize)> {
         return None;
     }
     let block = at + name.len() + 5;
-    if u32at(d, block)? != 0x19 || d.get(block + 4..block + 13)? != str32("MOBJ").as_slice() {
+    if u32_at(d, block)? != 0x19 || d.get(block + 4..block + 13)? != str32("MOBJ").as_slice() {
         return None;
     }
     Some((block + 0x11, block + 0x19))

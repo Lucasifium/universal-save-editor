@@ -7,14 +7,11 @@
 //! the code here is new.
 
 use std::io::{Read, Write};
+use super::bytes::le32;
 
 pub const FILE_SIZE: usize = 524_288;
 const HEAD: usize = 32;
 const MARKS: [(usize, u32); 4] = [(12, 860_693_325), (16, 0), (20, 860_700_740), (28, 1_079_398_965)];
-
-fn word(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
 
 /// `crc32(packed) ^ 0xFFFFFFFF`, which is how the game stores it.
 fn sum(packed: &[u8]) -> u32 {
@@ -25,15 +22,15 @@ fn sum(packed: &[u8]) -> u32 {
 
 /// The XML text of a save, only when the header, both sizes and the checksum all agree.
 pub fn open(data: &[u8]) -> Option<Vec<u8>> {
-    if data.len() != FILE_SIZE || word(data, 0) != 21 || MARKS.iter().any(|&(at, v)| word(data, at) != v) {
+    if data.len() != FILE_SIZE || le32(data, 0) != 21 || MARKS.iter().any(|&(at, v)| le32(data, at) != v) {
         return None;
     }
-    let (raw, packed) = (word(data, 4) as usize, word(data, 8) as usize);
+    let (raw, packed) = (le32(data, 4) as usize, le32(data, 8) as usize);
     if packed == 0 || packed > FILE_SIZE - HEAD || raw == 0 || raw > (1 << 28) {
         return None;
     }
     let stream = &data[HEAD..HEAD + packed];
-    if sum(stream) != word(data, 24) {
+    if sum(stream) != le32(data, 24) {
         return None;
     }
     // The unpacked size isn't covered by the checksum: room is made for what zlib can give at

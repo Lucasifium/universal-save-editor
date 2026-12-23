@@ -3,6 +3,7 @@
 //! and the head of the file has a copy of all the amounts for the list of saves. Field order from
 //! OpenJKDF2.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -109,10 +110,6 @@ fn held(which: usize) -> u32 {
         21..=39 => 12,
         _ => 5,
     }
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 fn real(d: &[u8], at: usize) -> Option<f32> {

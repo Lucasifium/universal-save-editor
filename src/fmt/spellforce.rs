@@ -4,6 +4,7 @@
 //! as parts, `DB.sav` among them, which is such a list again and has the hero in part 2000.
 //! No checksum. Where the hero's values are: facts from the SpellForce Freegame Save Editor.
 
+use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -24,10 +25,6 @@ struct Part {
     at: usize,
     len: usize,
     size: usize,
-}
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 fn parts(d: &[u8]) -> Option<Vec<Part>> {

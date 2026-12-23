@@ -10,6 +10,7 @@
 //! (u8, at most 100), a mark set once the item was found (u8), its place in the bag's order of finding (u16) and
 //! an unused u32. An item found for the first time gets the mark and the next free place among its kind.
 
+use super::bytes::le16;
 use super::fields::{Builder, Checksum, Kind};
 use super::lastremnant_items::ITEMS;
 use crate::tree::TreeDoc;
@@ -36,10 +37,6 @@ fn kind_of(row: usize) -> usize {
     KINDS.iter().rposition(|k| k.0 <= row).unwrap_or(0)
 }
 
-fn u16_at(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
 /// Whether every record of the table holds the id it should.
 fn table_fits(d: &[u8]) -> bool {
     (0..RECORDS).all(|row| {
@@ -55,10 +52,10 @@ fn set_items(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), Strin
         let row: usize = row.parse().map_err(|_| "This item isn't in the save")?;
         let n: u8 = n.parse().map_err(|_| "This value is out of range")?;
         let at = TABLE + row * RECORD;
-        if n > 0 && (d[at + 5] == 0 || u16_at(d, at + 6) == u16::MAX) {
+        if n > 0 && (d[at + 5] == 0 || le16(d, at + 6) == u16::MAX) {
             let kind = kind_of(row);
             let end = KINDS.get(kind + 1).map_or(RECORDS, |k| k.0);
-            let place = (KINDS[kind].0..end).map(|r| u16_at(d, TABLE + r * RECORD + 6)).filter(|p| *p < PLACES).max().map_or(0, |p| p + 1);
+            let place = (KINDS[kind].0..end).map(|r| le16(d, TABLE + r * RECORD + 6)).filter(|p| *p < PLACES).max().map_or(0, |p| p + 1);
             d[at + 5] |= 1;
             d[at + 6..at + 8].copy_from_slice(&place.to_le_bytes());
         }

@@ -8,6 +8,7 @@
 //! patched in place. Skills, abilities and cosmetics are lists of names, so ticking one
 //! changes the size of every block around it (see `splice`).
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::wasteland3_add::spaced;
 use crate::tree::TreeDoc;
@@ -36,10 +37,6 @@ fn fstring(name: &str) -> Vec<u8> {
 
 fn find(d: &[u8], what: &[u8], from: usize) -> Option<usize> {
     d.get(from..)?.windows(what.len()).position(|w| w == what).map(|i| i + from)
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 /// The inflated actor records behind the GVAS header.

@@ -12,6 +12,8 @@
 //! are stored uncompressed and dropped from `DIR` (the way SimPE writes them), and the index
 //! is written again after the data.
 
+use super::bytes::u32_at;
+
 pub const DIR_TYPE: u32 = 0xE86B_1EEF;
 const HEAD: usize = 96;
 const FLAT: &[u8; 4] = b"S2FL";
@@ -21,10 +23,6 @@ pub struct Entry {
     pub key: [u32; 4],
     pub offset: u32,
     pub size: u32,
-}
-
-fn u32_at(d: &[u8], o: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(o..o + 4)?.try_into().ok()?))
 }
 
 /// How many numbers a resource's key has in this package's index (`None`: another format).

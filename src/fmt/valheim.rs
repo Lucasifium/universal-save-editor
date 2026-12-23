@@ -22,6 +22,7 @@
 //! version gates, the packed item record and its item-name list), checked against sample
 //! characters of profile versions 36 to 46.
 
+use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use serde_json::{Map, Value};
@@ -199,10 +200,6 @@ fn item_for_hash(h: i32) -> Option<&'static str> {
     })
     .get(&h)
     .copied()
-}
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 pub fn looks(d: &[u8]) -> bool {

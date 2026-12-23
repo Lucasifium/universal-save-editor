@@ -13,6 +13,7 @@ use serde_json::{Map, Value};
 use std::collections::HashMap;
 use std::io::{Read, Write};
 use std::sync::Arc;
+use super::bytes::u32_at;
 
 pub const KIND: &str = "Legend of Grimrock II save";
 const MAX_INNER: u64 = 400 << 20;
@@ -22,10 +23,6 @@ pub struct Packed {
     version: u32,
     original: Arc<Vec<u8>>,
     file: Arc<Vec<u8>>,
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
 }
 
 pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {

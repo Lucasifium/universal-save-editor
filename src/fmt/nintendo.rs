@@ -5,6 +5,7 @@
 //! and Team Kirby Clash Deluxe `savedata.dat` (3DS, 8,464 bytes).
 
 
+use super::bytes::le32;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -34,7 +35,7 @@ const FIGHTERS: &[(usize, &str)] = &[
 
 pub fn smash_looks(d: &[u8]) -> bool {
     // Other files can have this size, so the amounts must be ones the game allows.
-    d.len() == SMASH_SIZE && d[0x5506cc] <= 99 && d[0x555e5c] <= 9 && ki_u32(d, 0x5506dc) <= 999_999 && ki_u32(d, 0x4831e4) <= 999_999
+    d.len() == SMASH_SIZE && d[0x5506cc] <= 99 && d[0x555e5c] <= 9 && le32(d, 0x5506dc) <= 999_999 && le32(d, 0x4831e4) <= 999_999
 }
 pub fn mk7_looks(d: &[u8]) -> bool {
     d.len() == MK7_SIZE && crc32(&d[..MK7_SIZE - 4]).to_le_bytes() == d[MK7_SIZE - 4..]
@@ -42,7 +43,7 @@ pub fn mk7_looks(d: &[u8]) -> bool {
 pub fn skc_looks(d: &[u8]) -> bool {
     // Other files can have this size, so the amounts must be ones the game allows.
     let shards = |at: usize| u16::from_le_bytes([d[at], d[at + 1]]) <= 9999;
-    d.len() == SKC_SIZE && ki_u32(d, 0x3ef0) <= 99_999 && [0x3f20, 0x3f24, 0x3f28, 0x3f2c].into_iter().all(shards)
+    d.len() == SKC_SIZE && le32(d, 0x3ef0) <= 99_999 && [0x3f20, 0x3f24, 0x3f28, 0x3f2c].into_iter().all(shards)
 }
 
 fn crc32(d: &[u8]) -> u32 {
@@ -149,18 +150,14 @@ const KI_WEAPON_SIZE: usize = 0x20;
 /// The hearts and the offerings stop at 9,999,999 in the game.
 const KI_HEART_CAP: u32 = 9_999_999;
 
-fn ki_u32(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
-
 /// A decrypted Kid Icarus: Uprising save: the size alone is shared by any file, so the hearts
 /// must be within the game's cap, the solo play time within the total play time, and every
 /// weapon in the list a weapon the game has.
 pub fn ki_looks(d: &[u8]) -> bool {
-    if d.len() != KI_SIZE || [0x1e8, 0x1ec, 0x1f0].iter().any(|&at| ki_u32(d, at) > KI_HEART_CAP) {
+    if d.len() != KI_SIZE || [0x1e8, 0x1ec, 0x1f0].iter().any(|&at| le32(d, at) > KI_HEART_CAP) {
         return false;
     }
-    if ki_u32(d, 0x101b8 + 2 * 4) > ki_u32(d, 0x101b8 + 4) {
+    if le32(d, 0x101b8 + 2 * 4) > le32(d, 0x101b8 + 4) {
         return false;
     }
     // KIUEdit reads at most 999 entries; a list that long is taken as full.

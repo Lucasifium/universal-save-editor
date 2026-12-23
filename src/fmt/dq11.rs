@@ -8,6 +8,7 @@
 //! Layout facts and the key follow turtle-insect/DQ11_NS (GPL-3.0). Item names are in
 //! `dq11_items.rs`.
 
+use super::bytes::u32_at;
 use super::dq11_items::ITEMS;
 use crate::i18n::tx;
 use crate::tree::{esc, int_in, insert_unique, Backend, TreeDoc};
@@ -29,10 +30,6 @@ fn crc32(d: &[u8]) -> u32 {
         }
     }
     !c
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 fn crc_ok(plain: &[u8]) -> bool {

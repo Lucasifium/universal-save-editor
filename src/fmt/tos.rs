@@ -7,6 +7,7 @@
 //! Presea, Regal, Kratos), the party at 0x111D, one byte per item from 0x112E, and the grade
 //! points (× 100) at 0x1D84.
 
+use super::bytes::le32_or_0;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -17,18 +18,14 @@ const STRIDE: usize = 0x118;
 const ITEMS: usize = 0x112E;
 const NAMES: [&str; 9] = ["Lloyd", "Colette", "Genis", "Raine", "Sheena", "Zelos", "Presea", "Regal", "Kratos"];
 
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    d.get(at..at + 4).map_or(0, |b| u32::from_le_bytes(b.try_into().unwrap()))
-}
-
 /// 10,240 bytes, nine characters with levels up to 250 and plausible gald and play time.
 pub fn looks(d: &[u8]) -> bool {
     if d.len() != SIZE {
         return false;
     }
     let levels_ok = (0..9).all(|i| (1..=250).contains(&d[CHARS + i * STRIDE]));
-    let exp_ok = (0..9).all(|i| u32_at(d, CHARS + i * STRIDE + 8) <= 99_999_999);
-    levels_ok && exp_ok && u32_at(d, 0x14) <= 99_999_999 && u32_at(d, 0x14) == u32_at(d, 0x1D0)
+    let exp_ok = (0..9).all(|i| le32_or_0(d, CHARS + i * STRIDE + 8) <= 99_999_999);
+    levels_ok && exp_ok && le32_or_0(d, 0x14) <= 99_999_999 && le32_or_0(d, 0x14) == le32_or_0(d, 0x1D0)
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -629,8 +626,8 @@ mod tests {
         doc.set("/Party/Gald", Value::from(123_456)).unwrap();
         doc.set("/Characters/Lloyd/Level", Value::from(200)).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!(u32_at(&out, 0x14), 123_456);
-        assert_eq!(u32_at(&out, 0x1D0), 123_456, "the copy follows");
+        assert_eq!(le32_or_0(&out, 0x14), 123_456);
+        assert_eq!(le32_or_0(&out, 0x1D0), 123_456, "the copy follows");
         assert_eq!(out[CHARS], 200);
         assert_eq!(out.len(), SIZE);
     }

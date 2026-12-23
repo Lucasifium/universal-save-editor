@@ -6,6 +6,7 @@
 //!
 //! Layout after RyudoSynbios/game-tools-collection (MIT; see THIRD_PARTY_NOTICES.md).
 
+use super::bytes::be32;
 use super::fields::{Builder, Checksum};
 use super::n64data::{add, dk, swap32};
 use crate::tree::TreeDoc;
@@ -28,12 +29,8 @@ fn crc32(d: &[u8]) -> u32 {
     !crc
 }
 
-fn be(d: &[u8], at: usize) -> u32 {
-    u32::from_be_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
-
 pub fn looks(d: &[u8]) -> bool {
-    matches!(d.len(), 2048 | 296_960) && be(d, GLOBAL_SUM) == crc32(&d[GLOBAL..GLOBAL_SUM])
+    matches!(d.len(), 2048 | 296_960) && be32(d, GLOBAL_SUM) == crc32(&d[GLOBAL..GLOBAL_SUM])
 }
 
 fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
@@ -47,7 +44,7 @@ fn record(p: &[u8], slot: u8) -> Option<usize> {
     (0..4)
         .map(|i| i * REC)
         .filter(|&r| p[r + 0x19e] & 8 != 0 && (p[r + 0x1a0] >> 2) & 3 == slot)
-        .max_by_key(|&r| (be(p, r + 0x1a0) >> 2) & 0xff_ffff)
+        .max_by_key(|&r| (be32(p, r + 0x1a0) >> 2) & 0xff_ffff)
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -139,7 +136,7 @@ mod tests {
         };
         assert_eq!((merged(r + 0x1a3, 4) >> 4) & 0x3f_ffff, 3600);
         assert_eq!((merged(r + 0x14f, 2) >> 1) & 0xff, 50);
-        assert_eq!(be(&out, r + SUM), crc32(&out[r..r + SUM]));
+        assert_eq!(be32(&out, r + SUM), crc32(&out[r..r + SUM]));
         let s = swap32(&out);
         assert_eq!(u16::from_le_bytes([s[r + gb.0], s[r + gb.0 + 1]]) >> gb.1 & 7, 1, "the count follows the flag");
         assert!(looks(&out));

@@ -4,6 +4,7 @@
 //! it is there twice, once for now and once for the last checkpoint, and further on again for
 //! every chapter. Things go by the FNV-1a hash of the game's own name for them.
 
+use super::bytes::u64_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::spans::u32_at;
 use super::wreckfest::crc32c;
@@ -93,10 +94,6 @@ const WEAPONS: &[(&str, &str)] = &[
 /// Whether `code` is the game's `name`, or the same with the front Part I puts there.
 fn is(code: u64, name: &str) -> bool {
     code == hash(name) || code == hash(&format!("t1x-{name}"))
-}
-
-fn u64_at(d: &[u8], at: usize) -> Option<u64> {
-    Some(u64::from_le_bytes(d.get(at..at.checked_add(8)?)?.try_into().ok()?))
 }
 
 /// Where the block with a CRC-32C ends.

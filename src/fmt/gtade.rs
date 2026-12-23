@@ -10,6 +10,7 @@
 //! Layout, offsets and mission counters from the GTA DE Save Editor (MIT, GTA DE Save Editor
 //! contributors).
 
+use super::bytes::{size_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::{Rules, TreeDoc};
 use serde_json::Value;
@@ -32,14 +33,6 @@ enum Game {
     Three,
     Vice,
     Andreas,
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
-
-fn size_at(d: &[u8], at: usize) -> Option<usize> {
-    u32_at(d, at).map(|n| n as usize)
 }
 
 fn long_at(d: &[u8], at: usize) -> Option<usize> {

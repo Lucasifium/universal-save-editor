@@ -7,6 +7,7 @@
 //!
 //! The layout and the rules for Crash 3 follow `nsane-save-editor` by blubster (MIT).
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -134,10 +135,6 @@ impl<'a> Reader<'a> {
     fn ends(&self, start: usize, size: u32) -> Option<()> {
         (self.at - start == size as usize).then_some(())
     }
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
 }
 
 fn word(d: &[u8], at: usize) -> u32 {

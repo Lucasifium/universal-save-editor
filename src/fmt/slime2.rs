@@ -22,6 +22,7 @@ use crate::tree::{esc, int_in, Backend, Patches, TreeDoc};
 use serde_json::{json, Map, Value};
 use std::collections::HashMap;
 use std::sync::Arc;
+use super::bytes::i32_at;
 
 pub const KIND: &str = "Slime Rancher 2 save";
 const LOOKUP: &[u8] = b"\x0bINDXTBLLKUP\x01\x00\x00\x00\x00\x30";
@@ -68,10 +69,6 @@ const PLOTS: &[(i32, &str, &[(i32, &str)])] = &[
 const SILO: i32 = 5;
 const BIG_SILO: i32 = 20;
 
-fn i32at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
-
 /// Reads forward through the save; every read says no at the end of the data.
 pub(super) struct Cursor<'a> {
     pub d: &'a [u8],
@@ -88,7 +85,7 @@ impl<'a> Cursor<'a> {
         (self.take(want.len())? == want).then_some(())
     }
     pub fn i32(&mut self) -> Option<i32> {
-        let v = i32at(self.d, self.at)?;
+        let v = i32_at(self.d, self.at)?;
         self.at += 4;
         Some(v)
     }
@@ -223,7 +220,7 @@ impl Slot {
         b[at + 4..at + 8].copy_from_slice(&count.to_le_bytes());
         b[at + 8..at + 12].fill(0);
         let feelings = at + 12 + 6 + 4 + 2;
-        let n = i32at(&b, feelings).unwrap_or(0) as usize;
+        let n = i32_at(&b, feelings).unwrap_or(0) as usize;
         for i in 0..n {
             b[feelings + 8 + 8 * i..feelings + 12 + 8 * i].fill(0);
         }
@@ -342,7 +339,7 @@ fn open(d: &[u8]) -> Option<Save> {
         let mut s = Cursor { d, at: find(d, b"\x07SRGSUMM", c.at)? };
         s.open("SRGSUMM")?;
         let version = s.text()?.to_string();
-        let summary = vec![Purse { id: 1, amount: i32at(d, s.at)?, at: s.at }];
+        let summary = vec![Purse { id: 1, amount: i32_at(d, s.at)?, at: s.at }];
         (version, summary, at)
     } else {
         // The summary's money follows the game version; the player's is the next.
@@ -816,7 +813,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         }
     }
     for (i, name) in ["Health", "Energy", "Radiation"].iter().enumerate() {
-        b.put("Player", &mut m, name, i32at(d, s.vitals + 4 * i)?, Leaf::Vital(i));
+        b.put("Player", &mut m, name, i32_at(d, s.vitals + 4 * i)?, Leaf::Vital(i));
     }
     root.insert("Player".into(), m.into());
 

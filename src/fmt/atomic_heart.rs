@@ -147,6 +147,7 @@ pub fn pack(l: &Layout, stream: &[u8]) -> Result<Vec<u8>, String> {
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
+use super::bytes::i32_at;
 
 pub const KIND: &str = "Atomic Heart save";
 
@@ -156,10 +157,6 @@ pub fn stream_looks(d: &[u8]) -> bool {
         && i32_at(d, 0) == Some(d.len() as i32 - 4)
         && d[4..].starts_with(b"\x04\x00\x00\x00Map\x00\x0d\x00\x00\x00NameProperty\x00")
         && d.windows(22).take(65536).any(|w| w == b"/Script/AtomicHeart.AH")
-}
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 /// The inventory lists of the player (the first set that follows `BP_PlayerInventory_C`):

@@ -6,6 +6,8 @@
 //! Parrino), after ps3-psvresigner (dots-tb), CheatDevicePS2 (root670) and PSV-Exporter
 //! (PMStanley).
 
+use super::bytes::{put32, u32_at};
+
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Kind {
     Mcs,
@@ -38,14 +40,6 @@ impl Kind {
 pub struct Entry {
     pub name: String,
     pub data: Vec<u8>,
-}
-
-fn le32(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
-fn put32(d: &mut [u8], at: usize, v: u32) {
-    d[at..at + 4].copy_from_slice(&v.to_le_bytes());
 }
 
 fn cstr(b: &[u8]) -> String {
@@ -105,7 +99,7 @@ pub fn open(d: &[u8], ext: &str) -> Option<(Kind, Vec<Entry>)> {
 }
 
 fn psv2_files(d: &[u8]) -> Option<Vec<Entry>> {
-    let n = le32(d, 0x64)? as usize;
+    let n = u32_at(d, 0x64)? as usize;
     let dir = cstr(d.get(0x68 + 24..0x68 + 56)?);
     if n == 0 || n > 4096 {
         return None;
@@ -113,8 +107,8 @@ fn psv2_files(d: &[u8]) -> Option<Vec<Entry>> {
     (0..n)
         .map(|i| {
             let at = 0xA0 + i * 0x3C;
-            let size = le32(d, at + 16)? as usize;
-            let pos = le32(d, at + 56)? as usize;
+            let size = u32_at(d, at + 16)? as usize;
+            let pos = u32_at(d, at + 56)? as usize;
             Some(Entry { name: join(&dir, &cstr(d.get(at + 24..at + 56)?)), data: d.get(pos..pos.checked_add(size)?)?.to_vec() })
         })
         .collect()
@@ -129,11 +123,11 @@ fn psu_files(d: &[u8]) -> Option<Vec<Entry>> {
         return None;
     }
     let dir = cstr(&d[64..96]);
-    let count = le32(d, 4)?.checked_sub(2)? as usize;
+    let count = u32_at(d, 4)?.checked_sub(2)? as usize;
     let mut at = 3 * PSU_ENTRY;
     let mut out = vec![];
     for _ in 0..count {
-        let len = le32(d, at + 4)? as usize;
+        let len = u32_at(d, at + 4)? as usize;
         let name = cstr(d.get(at + 64..at + 96)?);
         at += PSU_ENTRY;
         out.push(Entry { name: join(&dir, &name), data: d.get(at..at.checked_add(len)?)?.to_vec() });
@@ -151,12 +145,12 @@ fn max_files(d: &[u8]) -> Option<Vec<Entry>> {
         return None;
     }
     let dir = cstr(&d[16..48]);
-    let n = le32(d, 0x54)? as usize;
+    let n = u32_at(d, 0x54)? as usize;
     let raw = super::lzari::decompress(&d[MAX_HEADER - 4..])?;
     let mut at = 0;
     let mut out = vec![];
     for _ in 0..n {
-        let len = le32(&raw, at)? as usize;
+        let len = u32_at(&raw, at)? as usize;
         let name = cstr(raw.get(at + 4..at + 36)?);
         at += 36;
         out.push(Entry { name: join(&dir, &name), data: raw.get(at..at.checked_add(len)?)?.to_vec() });
@@ -195,7 +189,7 @@ fn cbs_files(d: &[u8]) -> Option<Vec<Entry>> {
         return None;
     }
     let dir = cstr(&d[0x14..0x34]);
-    let start = le32(d, 8)? as usize;
+    let start = u32_at(d, 8)? as usize;
     let mut z = d.get(start..)?.to_vec();
     rc4(&mut z);
     let mut raw = vec![];
@@ -203,7 +197,7 @@ fn cbs_files(d: &[u8]) -> Option<Vec<Entry>> {
     let mut at = 0;
     let mut out = vec![];
     while at + CBS_ENTRY <= raw.len() {
-        let len = le32(&raw, at + 16)? as usize;
+        let len = u32_at(&raw, at + 16)? as usize;
         let name = cstr(&raw[at + 32..at + 64]);
         at += CBS_ENTRY;
         out.push(Entry { name: join(&dir, &name), data: raw.get(at..at.checked_add(len)?)?.to_vec() });
@@ -216,7 +210,7 @@ fn cbs_files(d: &[u8]) -> Option<Vec<Entry>> {
 fn xps_body(d: &[u8]) -> Option<usize> {
     let mut at: usize = 0x15;
     for _ in 0..3 {
-        at = at.checked_add(4 + le32(d, at)? as usize)?;
+        at = at.checked_add(4 + u32_at(d, at)? as usize)?;
     }
     Some(at + 4)
 }
@@ -235,12 +229,12 @@ fn xps_files(d: &[u8]) -> Option<(Vec<Entry>, usize)> {
     let body = xps_body(d)?;
     let dir_entry = xps_entry(d, body)?;
     let dir = cstr(&dir_entry[2..66]);
-    let count = le32(dir_entry, 66)?.checked_sub(2)? as usize;
+    let count = u32_at(dir_entry, 66)?.checked_sub(2)? as usize;
     let mut at = body + dir_entry.len();
     let mut out = vec![];
     for _ in 0..count {
         let e = xps_entry(d, at)?;
-        let len = le32(e, 66)? as usize;
+        let len = u32_at(e, 66)? as usize;
         at += e.len();
         out.push(Entry { name: join(&dir, &cstr(&e[2..66])), data: d.get(at..at.checked_add(len)?)?.to_vec() });
         at += len;
@@ -288,9 +282,9 @@ pub fn save(kind: Kind, original: &[u8], name: &str, data: &[u8]) -> Result<Vec<
             let mut h = original[..0x80].to_vec();
             if !same {
                 // The size sits at 0x04, and some writers repeat it at 0x38.
-                let old = le32(&h, 4);
+                let old = u32_at(&h, 4);
                 put32(&mut h, 4, data.len() as u32);
-                if le32(&h, 0x38) == old {
+                if u32_at(&h, 0x38) == old {
                     put32(&mut h, 0x38, data.len() as u32);
                 }
                 h[0x7F] = h[..0x7F].iter().fold(0, |a, b| a ^ b);
@@ -301,9 +295,9 @@ pub fn save(kind: Kind, original: &[u8], name: &str, data: &[u8]) -> Result<Vec<
         Kind::Psv1 => {
             let mut out = [&original[..0x84], data].concat();
             if !same {
-                let old = le32(&out, 0x40);
+                let old = u32_at(&out, 0x40);
                 put32(&mut out, 0x40, data.len() as u32);
-                if le32(&out, 0x5C) == old {
+                if u32_at(&out, 0x5C) == old {
                     put32(&mut out, 0x5C, data.len() as u32);
                 }
             }
@@ -313,7 +307,7 @@ pub fn save(kind: Kind, original: &[u8], name: &str, data: &[u8]) -> Result<Vec<
         Kind::Psv2 => {
             let mut out = if same && !other_changed {
                 let at = 0xA0 + idx * 0x3C;
-                let pos = le32(original, at + 56).unwrap_or_default() as usize;
+                let pos = u32_at(original, at + 56).unwrap_or_default() as usize;
                 let mut o = original.to_vec();
                 o[pos..pos + data.len()].copy_from_slice(data);
                 o
@@ -328,7 +322,7 @@ pub fn save(kind: Kind, original: &[u8], name: &str, data: &[u8]) -> Result<Vec<
             let mut at = 3 * PSU_ENTRY;
             for f in &files {
                 let mut e = original[at..at + PSU_ENTRY].to_vec();
-                let old = le32(&e, 4).unwrap_or_default() as usize;
+                let old = u32_at(&e, 4).unwrap_or_default() as usize;
                 put32(&mut e, 4, f.data.len() as u32);
                 out.extend(e);
                 out.extend(&f.data);
@@ -340,12 +334,12 @@ pub fn save(kind: Kind, original: &[u8], name: &str, data: &[u8]) -> Result<Vec<
             out
         }
         Kind::Max => {
-            let n = le32(original, 0x54).unwrap_or_default() as usize;
+            let n = u32_at(original, 0x54).unwrap_or_default() as usize;
             let raw = super::lzari::decompress(&original[MAX_HEADER - 4..]).ok_or("the save's packed data no longer reads")?;
             let mut packed = vec![];
             let mut at = 0;
             for f in files.iter().take(n) {
-                let len = le32(&raw, at).unwrap_or_default() as usize;
+                let len = u32_at(&raw, at).unwrap_or_default() as usize;
                 packed.extend((f.data.len() as u32).to_le_bytes());
                 packed.extend(&raw[at + 4..at + 36]);
                 packed.extend(&f.data);
@@ -354,11 +348,11 @@ pub fn save(kind: Kind, original: &[u8], name: &str, data: &[u8]) -> Result<Vec<
             }
             let stream = super::lzari::compress(&packed);
             let old_stream = original.len() - (MAX_HEADER - 4);
-            let old_size = le32(original, 0x50).unwrap_or_default() as usize;
+            let old_size = u32_at(original, 0x50).unwrap_or_default() as usize;
             let mut out = original[..MAX_HEADER - 4].to_vec();
             put32(&mut out, 0x50, (old_size + stream.len()).saturating_sub(old_stream) as u32);
             out.extend(stream);
-            if le32(original, 12) != Some(0) {
+            if u32_at(original, 12) != Some(0) {
                 put32(&mut out, 12, 0);
                 let c = crc32(&out);
                 put32(&mut out, 12, c);
@@ -366,7 +360,7 @@ pub fn save(kind: Kind, original: &[u8], name: &str, data: &[u8]) -> Result<Vec<
             out
         }
         Kind::Cbs => {
-            let start = le32(original, 8).unwrap_or_default() as usize;
+            let start = u32_at(original, 8).unwrap_or_default() as usize;
             let mut z = original[start..].to_vec();
             rc4(&mut z);
             let mut old = vec![];
@@ -375,7 +369,7 @@ pub fn save(kind: Kind, original: &[u8], name: &str, data: &[u8]) -> Result<Vec<
             let mut at = 0;
             for f in &files {
                 let mut e = old[at..at + CBS_ENTRY].to_vec();
-                let len = le32(&e, 16).unwrap_or_default() as usize;
+                let len = u32_at(&e, 16).unwrap_or_default() as usize;
                 put32(&mut e, 16, f.data.len() as u32);
                 raw.extend(e);
                 raw.extend(&f.data);
@@ -399,7 +393,7 @@ pub fn save(kind: Kind, original: &[u8], name: &str, data: &[u8]) -> Result<Vec<
             let mut at = body + first;
             for f in &files {
                 let mut e = xps_entry(original, at).ok_or("the save's files no longer read")?.to_vec();
-                let (n, len) = (e.len(), le32(&e, 66).unwrap_or_default() as usize);
+                let (n, len) = (e.len(), u32_at(&e, 66).unwrap_or_default() as usize);
                 put32(&mut e, 66, f.data.len() as u32);
                 out.extend(e);
                 out.extend(&f.data);
@@ -409,7 +403,7 @@ pub fn save(kind: Kind, original: &[u8], name: &str, data: &[u8]) -> Result<Vec<
             put32(&mut out, body - 4, body_len);
             // The optional trailer: a sum of the body, or zero when the writer left it alone.
             if original.len() == end + 4 {
-                let stored = le32(original, end).unwrap_or_default();
+                let stored = u32_at(original, end).unwrap_or_default();
                 let sum = if stored == 0 { 0 } else { xps_sum(&out[body..]) };
                 out.extend(sum.to_le_bytes());
             }
@@ -423,7 +417,7 @@ fn psv2_rebuild(original: &[u8], files: &[Entry]) -> Vec<u8> {
     let mut head = original[..0xA0 + n * 0x3C].to_vec();
     let mut pos = head.len();
     let olds: Vec<(usize, usize)> = (0..n)
-        .map(|i| (le32(original, 0xA0 + i * 0x3C + 56).unwrap_or_default() as usize, le32(original, 0xA0 + i * 0x3C + 16).unwrap_or_default() as usize))
+        .map(|i| (u32_at(original, 0xA0 + i * 0x3C + 56).unwrap_or_default() as usize, u32_at(original, 0xA0 + i * 0x3C + 16).unwrap_or_default() as usize))
         .collect();
     let mut news = vec![];
     for (i, f) in files.iter().enumerate() {
@@ -437,7 +431,7 @@ fn psv2_rebuild(original: &[u8], files: &[Entry]) -> Vec<u8> {
     // icon.sys and the three icons: (position, size) pairs after the display size.
     for k in 0..4 {
         let at = 0x44 + k * 8;
-        let old = le32(original, at).unwrap_or_default() as usize;
+        let old = u32_at(original, at).unwrap_or_default() as usize;
         if let Some(i) = olds.iter().position(|o| o.0 == old && o.1 > 0) {
             put32(&mut head, at, news[i].0 as u32);
             put32(&mut head, at + 4, news[i].1 as u32);

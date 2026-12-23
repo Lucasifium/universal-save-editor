@@ -12,6 +12,7 @@
 //!
 //! Values are edited in place; the map file is then packed again and written back into the container.
 
+use super::bytes::{size16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use flate2::read::ZlibDecoder;
@@ -33,16 +34,8 @@ struct Ent {
     size: usize,
 }
 
-fn u32le(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
-fn u16le(d: &[u8], at: usize) -> Option<usize> {
-    Some(u16::from_le_bytes(d.get(at..at + 2)?.try_into().ok()?) as usize)
-}
-
 pub fn looks(d: &[u8]) -> bool {
-    d.len() > FIRST + 268 && d.starts_with(b"JSAV") && u32le(d, 4) == Some(117)
+    d.len() > FIRST + 268 && d.starts_with(b"JSAV") && u32_at(d, 4) == Some(117)
 }
 
 /// Every map file in the container, when the entries add up to exactly the file.
@@ -56,13 +49,13 @@ fn entries(d: &[u8]) -> Option<Vec<Ent>> {
             return None;
         }
         let name = String::from_utf8_lossy(&raw[..n]).into_owned();
-        let size = u32le(d, p + 260)? as usize;
-        let first = u32le(d, p + 264)? as usize;
+        let size = u32_at(d, p + 260)? as usize;
+        let first = u32_at(d, p + 264)? as usize;
         let mut q = p.checked_add(268)?.checked_add(first)?;
         d.get(p + 268..q)?;
         let mut left = size.saturating_sub(CHUNK);
         while left > 0 {
-            let n = u32le(d, q)? as usize;
+            let n = u32_at(d, q)? as usize;
             q = q.checked_add(4)?.checked_add(n)?;
             d.get(..q)?;
             left = left.saturating_sub(CHUNK);
@@ -81,12 +74,12 @@ fn unzlib(b: &[u8], limit: usize) -> Option<Vec<u8>> {
 }
 
 fn inflate(d: &[u8], e: &Ent) -> Option<Vec<u8>> {
-    let first = u32le(d, e.at + 264)? as usize;
+    let first = u32_at(d, e.at + 264)? as usize;
     let mut q = e.at + 268;
     let mut out = unzlib(d.get(q..q + first)?, CHUNK.min(e.size))?;
     q += first;
     while out.len() < e.size {
-        let n = u32le(d, q)? as usize;
+        let n = u32_at(d, q)? as usize;
         out.extend(unzlib(d.get(q + 4..q + 4 + n)?, CHUNK.min(e.size - out.len()))?);
         q += 4 + n;
     }
@@ -146,11 +139,11 @@ struct Valv<'a> {
 
 impl<'a> Valv<'a> {
     fn new(d: &'a [u8]) -> Option<Self> {
-        if u32le(d, 0)? != VALV || u32le(d, 4)? != 117 {
+        if u32_at(d, 0)? != VALV || u32_at(d, 4)? != 117 {
             return None;
         }
-        let tsz = u32le(d, 8)? as usize;
-        let count = u32le(d, 12)? as usize;
+        let tsz = u32_at(d, 8)? as usize;
+        let count = u32_at(d, 12)? as usize;
         let table = d.get(24..24usize.checked_add(tsz)?)?;
         let toks: Vec<&[u8]> = table.split(|&b| b == 0).take(count).collect();
         (toks.len() == count && count > 0).then_some(Self { d, toks, base: 24 + tsz })
@@ -162,8 +155,8 @@ impl<'a> Valv<'a> {
 
     /// The record at `p` (offset in the records): its token and size.
     fn rec(&self, p: usize) -> Option<(usize, usize)> {
-        let size = u16le(self.d, self.base + p)?;
-        let tok = u16le(self.d, self.base + p + 2)?;
+        let size = size16_at(self.d, self.base + p)?;
+        let tok = size16_at(self.d, self.base + p + 2)?;
         (size <= 0x2000 && self.toks.get(tok).is_some_and(|t| !t.is_empty()) && self.base + p + 4 + size <= self.d.len()).then_some((tok, size))
     }
 

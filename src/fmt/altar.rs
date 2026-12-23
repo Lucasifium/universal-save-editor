@@ -11,6 +11,7 @@ use std::collections::HashMap;
 use std::io::{Read, Write};
 use std::ops::Range;
 use std::sync::Arc;
+use super::bytes::size_at;
 
 pub const AFTERMATH: &str = "UFO: Aftermath save";
 pub const AFTERSHOCK: &str = "UFO: Aftershock save";
@@ -27,10 +28,6 @@ const BLOCKS: usize = USED + 4;
 const ENTRY: usize = 88;
 /// The most a file may unpack to.
 const MOST: usize = 1 << 28;
-
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    super::spans::u32_at(d, at).map(|n| n as usize)
-}
 
 #[derive(Clone, Debug)]
 struct File {
@@ -52,8 +49,8 @@ struct Disk {
 
 /// Reads the list of files. They have to follow each other without a gap up to the end.
 fn disk(d: &[u8]) -> Option<Disk> {
-    (d.starts_with(MAGIC) && u32_at(d, 0x18)? == PIECE).then_some(())?;
-    let (block, room, entries) = (u32_at(d, 4)?, u32_at(d, 8)?, u32_at(d, 12)?);
+    (d.starts_with(MAGIC) && size_at(d, 0x18)? == PIECE).then_some(())?;
+    let (block, room, entries) = (size_at(d, 4)?, size_at(d, 8)?, size_at(d, 12)?);
     ((16..=1 << 20).contains(&block) && (1..=1 << 20).contains(&room) && (1..=1 << 12).contains(&entries)).then_some(())?;
     let list = BLOCKS + 8 * room;
     let start = list + ENTRY * entries;
@@ -64,7 +61,7 @@ fn disk(d: &[u8]) -> Option<Disk> {
             continue;
         }
         let name = std::str::from_utf8(bytes[..64].split(|b| *b == 0).next()?).ok()?;
-        let (first, size) = (u32_at(d, entry + 76)?, u32_at(d, entry + 80)?);
+        let (first, size) = (size_at(d, entry + 76)?, size_at(d, entry + 80)?);
         let blocks = size.div_ceil(block).max(1);
         (first == next + 1 && next + blocks <= room).then_some(())?;
         let at = start + next * block;
@@ -72,7 +69,7 @@ fn disk(d: &[u8]) -> Option<Disk> {
         files.push(File { name: name.into(), entry, data: at..at + size });
         next += blocks;
     }
-    (u32_at(d, USED)? == next && d.len() == start + next * block).then_some(Disk { block, room, start, files })
+    (size_at(d, USED)? == next && d.len() == start + next * block).then_some(Disk { block, room, start, files })
 }
 
 /// The file that holds the values, by the name it has in either game.
@@ -93,7 +90,7 @@ pub fn looks(d: &[u8]) -> bool {
 fn unpack(mut d: &[u8]) -> Option<Vec<u8>> {
     let mut out = vec![];
     while !d.is_empty() {
-        let size = u32_at(d, 0)?;
+        let size = size_at(d, 0)?;
         let piece = d.get(4..size.checked_add(4)?)?;
         let before = out.len();
         ZlibDecoder::new(piece).take(PIECE as u64 + 1).read_to_end(&mut out).ok()?;

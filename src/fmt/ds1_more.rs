@@ -14,6 +14,7 @@
 //! Twelve attuned spells (goods id, uses left) are followed by the selected one's place. The
 //! game keeps no gap between them and refills them at a bonfire.
 
+use super::bytes::{le32_or_0, put32};
 use super::ds1_inv::{estus_name, is_estus, spells};
 use super::sekiro_inv::EMPTY;
 use crate::tree::int_in;
@@ -139,14 +140,6 @@ const MAX_FLASK: i128 = 7;
 /// "Estus Flask +1 obtained", then one for every further level.
 const FLASK_FLAGS: u32 = 8131;
 
-fn u32_at(d: &[u8], o: usize) -> u32 {
-    d.get(o..o + 4).map_or(0, |b| u32::from_le_bytes(b.try_into().unwrap()))
-}
-
-fn put(d: &mut [u8], o: usize, v: u32) {
-    d[o..o + 4].copy_from_slice(&v.to_le_bytes());
-}
-
 /// Byte (from the start of the flags) and bit of an event flag.
 fn flag_at(flag: u32) -> Option<(usize, u8)> {
     let group = FLAG_GROUPS.iter().find(|g| g.0 == flag / 10_000_000)?.1;
@@ -180,7 +173,7 @@ fn spell_name(id: u32) -> Option<&'static str> {
 
 /// The attuned spells' names, if they are all ones that can be put back.
 fn read_spells(d: &[u8]) -> Option<Vec<&'static str>> {
-    let ids: Vec<u32> = d.get(ATTUNED..ATTUNED + SPELL_SLOTS * 8)?.chunks_exact(8).map(|c| u32_at(c, 0)).collect();
+    let ids: Vec<u32> = d.get(ATTUNED..ATTUNED + SPELL_SLOTS * 8)?.chunks_exact(8).map(|c| le32_or_0(c, 0)).collect();
     let used = ids.iter().position(|&id| id == u32::MAX).unwrap_or(SPELL_SLOTS);
     ids[used..].iter().all(|&id| id == u32::MAX).then(|| ids[..used].iter().map(|&id| spell_name(id)).collect())?
 }
@@ -236,12 +229,12 @@ pub fn build(d: &[u8], ptde: bool, mut flasks: Vec<Flask>, first_leaf: usize, ro
     }
     let flask = if flasks.len() == 1 { flasks.pop() } else { None };
     if let Some(f) = &flask {
-        add("Flasks", "Flask level", Value::from((u32_at(d, f.off + 4) - 200) / 2), What::FlaskLevel);
+        add("Flasks", "Flask level", Value::from((le32_or_0(d, f.off + 4) - 200) / 2), What::FlaskLevel);
     }
     let flags = flags_start(d);
     if let Some(start) = flags {
         let at = start - CYCLE_BEFORE_FLAGS;
-        let cycle = u32_at(d, at);
+        let cycle = le32_or_0(d, at);
         if cycle < 100 {
             add("Character", "New Game+ cycle", Value::from(cycle), What::Cycle { at, max: MAX_CYCLE.max(cycle as i128) });
         }
@@ -249,8 +242,8 @@ pub fn build(d: &[u8], ptde: bool, mut flasks: Vec<Flask>, first_leaf: usize, ro
         let objects = start + FLAGS_LEN;
         let mut found: HashMap<u32, Vec<usize>> = HashMap::new();
         for o in RECORD.start..d.len().saturating_sub(12) {
-            if d[o] == 11 && u32_at(d, o) == 11 && !(start..objects).contains(&o) {
-                found.entry(u32_at(d, o + 4)).or_default().push(o + 8);
+            if d[o] == 11 && le32_or_0(d, o) == 11 && !(start..objects).contains(&o) {
+                found.entry(le32_or_0(d, o + 4)).or_default().push(o + 8);
             }
         }
         for (id, name) in BONFIRES {
@@ -361,20 +354,20 @@ impl More {
 
     /// Spells keep the uses they have left; new ones are filled by resting.
     fn write_spells(out: &mut [u8], names: &[&str]) -> Result<(), String> {
-        let mut had: Vec<(u32, u32)> = (0..SPELL_SLOTS).map(|i| (u32_at(out, ATTUNED + i * 8), u32_at(out, ATTUNED + i * 8 + 4))).collect();
+        let mut had: Vec<(u32, u32)> = (0..SPELL_SLOTS).map(|i| (le32_or_0(out, ATTUNED + i * 8), le32_or_0(out, ATTUNED + i * 8 + 4))).collect();
         for i in 0..SPELL_SLOTS {
             let id = match names.get(i) {
                 Some(n) => spells().iter().find(|s| s.0 == *n).ok_or("pick a spell from the list")?.1,
                 None => u32::MAX,
             };
             let uses = had.iter().position(|h| h.0 == id).map_or(0, |at| had.remove(at).1);
-            put(out, ATTUNED + i * 8, id);
-            put(out, ATTUNED + i * 8 + 4, uses);
+            put32(out, ATTUNED + i * 8, id);
+            put32(out, ATTUNED + i * 8 + 4, uses);
         }
         // The selected spell: none without spells, else one that's there.
         let at = ATTUNED + SPELL_SLOTS * 8;
-        let selected = u32_at(out, at);
-        put(out, at, if names.is_empty() { u32::MAX } else if (selected as usize) < names.len() { selected } else { 0 });
+        let selected = le32_or_0(out, at);
+        put32(out, at, if names.is_empty() { u32::MAX } else if (selected as usize) < names.len() { selected } else { 0 });
         Ok(())
     }
 
@@ -397,7 +390,7 @@ impl More {
                     }
                 }
                 What::Spell(_) => {}
-                What::Cycle { at, max } => put(out, *at, int_in(v, 0, *max, "New Game+ cycle")? as u32),
+                What::Cycle { at, max } => put32(out, *at, int_in(v, 0, *max, "New Game+ cycle")? as u32),
                 What::Kindled { at, was } => {
                     let level = int_in(v, *was as i128, 3, "Kindling")? as u8 + 1;
                     out[*at] = level * 10;
@@ -410,12 +403,12 @@ impl More {
                 What::FlaskLevel => {
                     let level = int_in(v, 0, MAX_FLASK, "Flask level")? as u32;
                     let Some(f) = &self.flask else { continue };
-                    let id = Self::flask_id(u32_at(out, f.off + 4), level);
+                    let id = Self::flask_id(le32_or_0(out, f.off + 4), level);
                     if !is_estus(id) {
                         return Err("this isn't an Estus Flask".into());
                     }
                     for at in f.copies.iter().copied().chain([f.off + 4]) {
-                        put(out, at, id);
+                        put32(out, at, id);
                     }
                     for n in 0..MAX_FLASK as u32 {
                         if let Some((at, m)) = self.flags.zip(flag_at(FLASK_FLAGS + n)).map(|(s, (at, m))| (s + at, m)) {

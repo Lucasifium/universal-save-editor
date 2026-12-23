@@ -5,6 +5,7 @@
 //! all are written again. Envelope, section sums and field offsets follow the Universal Koei
 //! Tecmo Save Editor by Sanrenan (MIT), checked on a public save.
 
+use super::bytes::{le16, le32};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -12,14 +13,6 @@ pub const KIND: &str = "Samurai Warriors 4-II save";
 const SIZE: usize = 0xC8210;
 const CK: usize = 0x20C;
 const P: usize = 0x210; // payload start in the file
-
-fn w16(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
-fn w32(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
 
 fn xor_stream(payload: &mut [u8], seed: u32) {
     let mut st = seed;
@@ -54,13 +47,13 @@ fn unpack(d: &[u8]) -> Option<Vec<u8>> {
         return None;
     }
     let mut p = d.to_vec();
-    let seed = u32::from(w16(d, CK + 2));
+    let seed = u32::from(le16(d, CK + 2));
     xor_stream(&mut p[P..], seed);
-    if word_sum(&p[P..]) != w16(d, CK) {
+    if word_sum(&p[P..]) != le16(d, CK) {
         return None;
     }
     let s = sections(&p[P..]);
-    if SECTION_AT.iter().zip(s).any(|(&at, v)| w32(&p, P + at) != v) {
+    if SECTION_AT.iter().zip(s).any(|(&at, v)| le32(&p, P + at) != v) {
         return None;
     }
     Some(p)
@@ -76,12 +69,12 @@ fn pack(p: &mut Vec<u8>) {
     }
     let ck = word_sum(&p[P..]);
     p[CK..CK + 2].copy_from_slice(&ck.to_le_bytes());
-    let seed = u32::from(w16(p, CK + 2));
+    let seed = u32::from(le16(p, CK + 2));
     xor_stream(&mut p[P..], seed);
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == SIZE && unpack(d).is_some_and(|p| w32(&p, P) != 0 || w32(&p, P + 0x1052) != 0)
+    d.len() == SIZE && unpack(d).is_some_and(|p| le32(&p, P) != 0 || le32(&p, P + 0x1052) != 0)
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -93,13 +86,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     for i in 0..56usize {
         let at = P + 0x1052 + i * 0x8C;
-        let level = w32(&p, at + 0xC);
+        let level = le32(&p, at + 0xC);
         if !(1..=50).contains(&level) {
             continue;
         }
         let n = format!("Officer {}", i + 1);
         b.info(&["Officers", &n, "Level"], i64::from(level));
-        b.info(&["Officers", &n, "Experience"], i64::from(w32(&p, at + 8)));
+        b.info(&["Officers", &n, "Experience"], i64::from(le32(&p, at + 8)));
         for (k, stat) in ["Health", "Attack", "Defense", "Riding", "Speed"].iter().enumerate() {
             b.ranged(&["Officers", &n, stat], at + 0x20 + 2 * k, Kind::U16, 0, 1000);
         }

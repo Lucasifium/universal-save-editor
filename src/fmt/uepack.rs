@@ -11,13 +11,10 @@
 //!   (etothepii4, MIT) and lib.remnant2.saves (AndrewSav, MIT).
 
 use std::io::{Read, Write};
+use super::bytes::u32_at;
 
 const ASTRO_MAGIC: [u8; 8] = [0xBE, 0x40, 0x37, 0x4A, 0xEE, 0x0B, 0x74, 0xA3];
 const SAT_TAG: [u8; 4] = [0xC1, 0x83, 0x2A, 0x9E];
-
-fn u32le(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 fn adler32(d: &[u8]) -> u32 {
     let (mut a, mut b) = (1u32, 0u32);
@@ -35,10 +32,10 @@ fn adler32(d: &[u8]) -> u32 {
 // ------------------------------------------------------------------ Astroneer
 
 pub fn astro_open(d: &[u8]) -> Option<Vec<u8>> {
-    if d.len() < 20 || d[..8] != ASTRO_MAGIC || u32le(d, 8)? != 1 {
+    if d.len() < 20 || d[..8] != ASTRO_MAGIC || u32_at(d, 8)? != 1 {
         return None;
     }
-    let want = u32le(d, 12)? as usize;
+    let want = u32_at(d, 12)? as usize;
     let mut out = Vec::with_capacity(want);
     let mut pos = 16;
     while pos < d.len() && out.len() < want {
@@ -98,11 +95,11 @@ pub fn sat_open(d: &[u8]) -> Option<(SatInfo, Vec<u8>)> {
     if first > HEAD_MAX {
         return None;
     }
-    let version = u32le(d, first + 4)?;
+    let version = u32_at(d, first + 4)?;
     if version != 0 && version != 0x2222_2222 {
         return None;
     }
-    let max = u32le(d, first + 8)?;
+    let max = u32_at(d, first + 8)?;
     if max == 0 || max > 1 << 24 {
         return None;
     }
@@ -114,8 +111,8 @@ pub fn sat_open(d: &[u8]) -> Option<(SatInfo, Vec<u8>)> {
         if d.get(pos..pos + 4)? != SAT_TAG {
             return None;
         }
-        let clen = u32le(d, pos + cl_at)? as usize;
-        let ulen = u32le(d, pos + ul_at)? as usize;
+        let clen = u32_at(d, pos + cl_at)? as usize;
+        let ulen = u32_at(d, pos + ul_at)? as usize;
         let z = d.get(pos + hs..pos + hs + clen)?;
         let before = body.len();
         flate2::read::ZlibDecoder::new(z).read_to_end(&mut body).ok()?;
@@ -125,7 +122,7 @@ pub fn sat_open(d: &[u8]) -> Option<(SatInfo, Vec<u8>)> {
         pos += hs + clen;
     }
     // Remnant 2: CRC-32, unpacked size and save version in front of the chunks.
-    let r2 = first == 12 && version == 0x2222_2222 && u32le(d, 4).is_some_and(|n| n as usize == body.len() + 8);
+    let r2 = first == 12 && version == 0x2222_2222 && u32_at(d, 4).is_some_and(|n| n as usize == body.len() + 8);
     Some((SatInfo { header: d[..first].to_vec(), r2, version, max }, body))
 }
 

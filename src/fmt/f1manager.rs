@@ -8,6 +8,7 @@
 //! the main database, which is then packed again. The two backups are left as they are.
 //! Checked on an F1 Manager 22 save.
 
+use super::bytes::size_at;
 use super::sqlite::Temp;
 use crate::tree::{int_in, Backend, TreeDoc};
 use flate2::{bufread::ZlibDecoder, write::ZlibEncoder, Compression};
@@ -28,18 +29,14 @@ struct Parts {
     db: Vec<u8>,
 }
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
-}
-
 fn split(d: &[u8]) -> Option<Parts> {
     if !d.starts_with(b"GVAS") {
         return None;
     }
     let at = crate::fmt::find_bytes(d, MARKER)?;
     let head = at + MARKER.len() + 4;
-    let zlen = u32_at(d, head)?;
-    let sizes = [u32_at(d, head + 4)?, u32_at(d, head + 8)?, u32_at(d, head + 12)?];
+    let zlen = size_at(d, head)?;
+    let sizes = [size_at(d, head + 4)?, size_at(d, head + 8)?, size_at(d, head + 12)?];
     let stream = d.get(head + 16..)?;
     if stream.len() != zlen || stream.first() != Some(&0x78) {
         return None;

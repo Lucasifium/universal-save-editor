@@ -5,6 +5,7 @@
 //! (kwsch) and contributors (GPL-3.0). The per-save wrappers (`pkm_nds`, `pkm_3ds`, `pkm_switch`)
 //! find where things sit in each kind of save file and hand the rest to this module.
 
+use super::bytes::{le16, le32};
 use super::pkm_dex::{Dex, STATES};
 use super::pkm_lgpe as lgpe;
 use super::pkm_rules::{form_name, form_number, rules, Edition, Rules};
@@ -397,20 +398,13 @@ fn shuffle(g: Gen, body: &[u8], sv: usize, inverse: bool) -> Vec<u8> {
     out
 }
 
-fn rd16(d: &[u8], o: usize) -> u16 {
-    u16::from_le_bytes([d[o], d[o + 1]])
-}
-fn rd32(d: &[u8], o: usize) -> u32 {
-    u32::from_le_bytes(d[o..o + 4].try_into().unwrap())
-}
-
 /// Decrypted record (stored or party length).
 pub fn decrypt(g: Gen, enc: &[u8]) -> Vec<u8> {
     let st = g.stored();
     let mut out = enc.to_vec();
-    let pv = rd32(enc, 0);
+    let pv = le32(enc, 0);
     let sv = ((pv >> 13) & 31) as usize;
-    let seed = if matches!(g, Gen::G4 | Gen::G5) { rd16(enc, 6) as u32 } else { pv };
+    let seed = if matches!(g, Gen::G4 | Gen::G5) { le16(enc, 6) as u32 } else { pv };
     let mut body = enc[8..st].to_vec();
     crypt(&mut body, seed);
     let body = shuffle(g, &body, sv, false);
@@ -425,9 +419,9 @@ pub fn decrypt(g: Gen, enc: &[u8]) -> Vec<u8> {
 pub fn encrypt(g: Gen, dec: &[u8]) -> Vec<u8> {
     let st = g.stored();
     let mut out = dec.to_vec();
-    let pv = rd32(dec, 0);
+    let pv = le32(dec, 0);
     let sv = ((pv >> 13) & 31) as usize;
-    let seed = if matches!(g, Gen::G4 | Gen::G5) { rd16(dec, 6) as u32 } else { pv };
+    let seed = if matches!(g, Gen::G4 | Gen::G5) { le16(dec, 6) as u32 } else { pv };
     let mut body = shuffle(g, &dec[8..st], sv, true);
     crypt(&mut body, seed);
     out[8..st].copy_from_slice(&body);
@@ -511,10 +505,10 @@ impl Pk {
         self.d[o] as u32
     }
     pub fn u16(&self, o: usize) -> u32 {
-        rd16(&self.d, o) as u32
+        le16(&self.d, o) as u32
     }
     pub fn u32(&self, o: usize) -> u32 {
-        rd32(&self.d, o)
+        le32(&self.d, o)
     }
     pub fn put(&mut self, o: usize, size: usize, v: u32) {
         self.d[o..o + size].copy_from_slice(&v.to_le_bytes()[..size]);
@@ -523,7 +517,7 @@ impl Pk {
         self.u32(lay(self.g).pid)
     }
     pub fn checksum_ok(&self) -> bool {
-        rd16(&self.d, 6) == record_checksum(&self.d, self.g)
+        le16(&self.d, 6) == record_checksum(&self.d, self.g)
     }
     pub fn species(&self) -> usize {
         let raw = self.u16(lay(self.g).species) as usize;
@@ -874,17 +868,17 @@ fn num_at(view: &Value, ptr: &str) -> u32 {
 
 fn slot_get(raw: &[u8], off: usize, slot: Slot) -> (usize, u32) {
     match slot {
-        Slot::Pair => (rd16(raw, off) as usize, rd16(raw, off + 2) as u32),
+        Slot::Pair => (le16(raw, off) as usize, le16(raw, off + 2) as u32),
         Slot::Packed10 | Slot::Packed7 => {
-            let v = rd32(raw, off);
+            let v = le32(raw, off);
             ((v & 0x3FF) as usize, (v >> 10) & 0x3FF)
         }
         Slot::Swsh => {
-            let v = rd32(raw, off);
+            let v = le32(raw, off);
             ((v & 0x7FF) as usize, (v >> 15) & 0x3FF)
         }
-        Slot::Sv(_) => (0, rd32(raw, off + 4)),
-        Slot::Bdsp => (0, rd32(raw, off)),
+        Slot::Sv(_) => (0, le32(raw, off + 4)),
+        Slot::Bdsp => (0, le32(raw, off)),
     }
 }
 
@@ -899,7 +893,7 @@ fn slot_put(raw: &mut [u8], off: usize, slot: Slot, id: Option<usize>, count: Op
             }
         }
         Slot::Swsh => {
-            let mut v = rd32(raw, off);
+            let mut v = le32(raw, off);
             if let Some(i) = id {
                 v = v & !0x7FF | (i as u32 & 0x7FF);
             }
@@ -911,7 +905,7 @@ fn slot_put(raw: &mut [u8], off: usize, slot: Slot, id: Option<usize>, count: Op
         Slot::Sv(pouch) => {
             if let Some(c) = count {
                 raw[off + 4..off + 8].copy_from_slice(&c.to_le_bytes());
-                let flags = rd32(raw, off + 8);
+                let flags = le32(raw, off + 8);
                 // An item you never had is new, and goes in its pouch now.
                 if c > 0 && flags & 4 == 0 {
                     raw[off..off + 4].copy_from_slice(&(pouch as u32).to_le_bytes());
@@ -925,7 +919,7 @@ fn slot_put(raw: &mut [u8], off: usize, slot: Slot, id: Option<usize>, count: Op
             }
         }
         Slot::Packed10 | Slot::Packed7 => {
-            let mut v = rd32(raw, off);
+            let mut v = le32(raw, off);
             if let Some(i) = id {
                 v = v & !0x3FF | (i as u32 & 0x3FF);
             }
@@ -1247,11 +1241,11 @@ impl Backend for PkBackend {
                 Field::ItemQty { off, slot, max, id } => {
                     let c = int_in(v, 0, *max as i128, "This value")? as u32;
                     slot_put(&mut out, *off, *slot, None, Some(c));
-                    if let (Slot::Bdsp, Some(r), true) = (*slot, self.rules, c > 0 && rd16(&out, *off + 12) == 0) {
+                    if let (Slot::Bdsp, Some(r), true) = (*slot, self.rules, c > 0 && le16(&out, *off + 12) == 0) {
                         // An item you never had goes last in its pocket.
                         let start = *off - *id * 16;
                         let pocket = r.pockets.iter().find(|p| p.items.has(*id)).ok_or("unknown item")?;
-                        let last = pocket.items.iter().map(|i| rd16(&out, start + i * 16 + 12)).max().unwrap_or(0);
+                        let last = pocket.items.iter().map(|i| le16(&out, start + i * 16 + 12)).max().unwrap_or(0);
                         out[*off + 12..*off + 14].copy_from_slice(&last.saturating_add(1).to_le_bytes());
                     }
                 }

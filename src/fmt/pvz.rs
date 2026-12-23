@@ -8,6 +8,7 @@
 //! (plant count at 0x330, 88-byte records from 0x334). Layout from the Plants vs. Zombies
 //! wiki's "User file format" page (facts), checked on a public save.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -15,10 +16,6 @@ pub const KIND: &str = "Plants vs. Zombies profile";
 const PLANTS: usize = 0x330;
 const RECORDS: usize = 0x334;
 const RECORD: usize = 0x58;
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 pub fn looks(d: &[u8]) -> bool {
     let (Some(v), Some(n)) = (u32_at(d, 0), u32_at(d, PLANTS)) else { return false };

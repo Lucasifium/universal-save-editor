@@ -20,6 +20,7 @@ use flate2::Compression;
 use md5::{Digest, Md5};
 use std::io::{Read, Write};
 use std::sync::Arc;
+use super::bytes::size_at;
 
 const PIECE: usize = 0x8000;
 const TRAILER: usize = 64;
@@ -57,16 +58,12 @@ fn file_md5(file: &[u8]) -> [u8; 16] {
     h.finalize().into()
 }
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
-}
-
 /// Length of the second game's description block in front of the pieces (0 when there is none).
 fn head_len(d: &[u8]) -> usize {
     if !d.starts_with(&[0xFF; 4]) {
         return 0;
     }
-    match u32_at(d, 4) {
+    match size_at(d, 4) {
         Some(n) if n <= MAX_HEAD && d.get(8..).is_some_and(|x| x.starts_with(b"<C_SaveGameDescription")) && 8 + n < d.len() => 8 + n,
         _ => 0,
     }
@@ -74,7 +71,7 @@ fn head_len(d: &[u8]) -> usize {
 
 pub fn maybe(d: &[u8]) -> bool {
     let b = &d[head_len(d)..];
-    b.len() > TRAILER + 10 && b[b.len() - TRAILER..].starts_with(b"0XBP") && u32_at(b, 4).is_some_and(|u| (1..=PIECE).contains(&u)) && (b.get(8) == Some(&0x78) || u32_at(b, 0) == Some(RAW))
+    b.len() > TRAILER + 10 && b[b.len() - TRAILER..].starts_with(b"0XBP") && size_at(b, 4).is_some_and(|u| (1..=PIECE).contains(&u)) && (b.get(8) == Some(&0x78) || size_at(b, 0) == Some(RAW))
 }
 
 pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
@@ -87,7 +84,7 @@ pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
     let mut p = start;
     let mut raw_seen = false;
     while p < end {
-        let (c, u) = (u32_at(d, p)?, u32_at(d, p + 4)?);
+        let (c, u) = (size_at(d, p)?, size_at(d, p + 4)?);
         if u == 0 || u > PIECE {
             return None;
         }
@@ -255,7 +252,7 @@ mod tests {
     fn the_first_games_pieces_stay_zlib() {
         let data = incompressible();
         let d = save(&data);
-        assert_ne!(u32_at(&d, 0), Some(RAW));
+        assert_ne!(size_at(&d, 0), Some(RAW));
         assert_eq!(d.get(8), Some(&0x78), "zlib even where it doesn't shrink");
         let (p, inner) = open(&d).unwrap();
         assert_eq!(inner, data);
@@ -271,7 +268,7 @@ mod tests {
         let data = incompressible();
         let d = save_with(&description(), &data);
         let at = description().len();
-        assert_eq!(u32_at(&d, at), Some(RAW), "the first piece is stored as it is");
+        assert_eq!(size_at(&d, at), Some(RAW), "the first piece is stored as it is");
         let (p, inner) = open(&d).unwrap();
         assert_eq!(inner, data);
         assert_eq!(close(&p, &inner).unwrap(), d);

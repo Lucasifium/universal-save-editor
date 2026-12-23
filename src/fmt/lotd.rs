@@ -1,6 +1,7 @@
 //! Yu-Gi-Oh! Legacy of the Duelist (and Link Evolution): savegame.dat, a fixed-layout binary file
 //! with a CRC-32 signature at offset 12 and a save counter at offset 16.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -55,10 +56,6 @@ const STAT_NAMES: [&str; 43] = [
     "Decks created",
     "Cards earned",
 ];
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 /// The version's file length and the offset of the duel points, from the header.
 fn layout(d: &[u8]) -> Option<(usize, usize)> {

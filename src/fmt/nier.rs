@@ -21,6 +21,7 @@ use crate::tree::{esc, int_in, insert_unique, Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
 use std::sync::Arc;
+use super::bytes::le32;
 
 pub const KIND: &str = "NieR:Automata save";
 pub const SIZE: usize = 0x399CC;
@@ -156,12 +157,8 @@ fn found(id: u32) -> bool {
     !matches!(id, 0x42E | 0x42F | 0x438 | 0x4EC | 0x4ED | 0x5BE | 0x5BF | 0x654 | 0x655)
 }
 
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes(d[at..at + 4].try_into().unwrap())
-}
-
 fn i32_at(d: &[u8], at: usize) -> i32 {
-    u32_at(d, at) as i32
+    le32(d, at) as i32
 }
 
 fn put(d: &mut [u8], at: usize, v: i64) {
@@ -263,7 +260,7 @@ impl Slot {
     }
 
     fn add_item(d: &mut [u8], id: u32, count: i64) -> Result<(), String> {
-        let slot = (0..256).find(|s| u32_at(d, ITEMS + s * 12) == u32::MAX).ok_or("The bag has no free slot.")?;
+        let slot = (0..256).find(|s| le32(d, ITEMS + s * 12) == u32::MAX).ok_or("The bag has no free slot.")?;
         let at = ITEMS + slot * 12;
         put(d, at, id.into());
         put(d, at + 4, USED.into());
@@ -501,7 +498,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut save = Map::new();
     let name: Vec<u16> = d[0x34..0x34 + 70].chunks(2).map(|c| u16::from_le_bytes([c[0], c[1]])).take_while(|&c| c != 0).collect();
     save.insert("Name".into(), Value::from(String::from_utf16_lossy(&name)));
-    let secs = u32_at(d, 0x24);
+    let secs = le32(d, 0x24);
     save.insert("Play time".into(), Value::from(format!("{}:{:02}:{:02}", secs / 3600, secs / 60 % 60, secs % 60)));
     let chapter = i32_at(d, 0x2C);
     if chapter >= 0 {
@@ -510,22 +507,22 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     root.insert("Save".into(), Value::Object(save));
 
     let mut player = Map::new();
-    b.add(&mut player, "Player", "Money", Value::from(u32_at(d, MONEY)), Leaf::Num(MONEY, 0, 9_999_999));
-    b.add(&mut player, "Player", "Experience", Value::from(u32_at(d, XP)), Leaf::Num(XP, 0, 9_999_999));
-    player.insert("Level".into(), Value::from(level_for(u32_at(d, XP).into())));
+    b.add(&mut player, "Player", "Money", Value::from(le32(d, MONEY)), Leaf::Num(MONEY, 0, 9_999_999));
+    b.add(&mut player, "Player", "Experience", Value::from(le32(d, XP)), Leaf::Num(XP, 0, 9_999_999));
+    player.insert("Level".into(), Value::from(level_for(le32(d, XP).into())));
     root.insert("Player".into(), Value::Object(player));
 
     let (mut items, mut materials) = (Map::new(), Map::new());
     let mut have = HashMap::new();
     for slot in 0..256 {
         let at = ITEMS + slot * 12;
-        if u32_at(d, at + 4) == USED {
-            *have.entry(u32_at(d, at)).or_insert(0) += 1;
+        if le32(d, at + 4) == USED {
+            *have.entry(le32(d, at)).or_insert(0) += 1;
         }
     }
     for slot in 0..256 {
         let at = ITEMS + slot * 12;
-        let (id, status) = (u32_at(d, at), u32_at(d, at + 4));
+        let (id, status) = (le32(d, at), le32(d, at + 4));
         if id == u32::MAX || status != USED {
             continue;
         }
@@ -537,7 +534,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         // Used up only where the item is still listed afterwards, under the same name.
         let spend = plain(id) && have[&id] == 1 && ITEM_NAMES.iter().any(|(i, _)| *i == id);
-        b.add(m, group, &name, Value::from(u32_at(d, at + 8)), Leaf::Item(at, spend));
+        b.add(m, group, &name, Value::from(le32(d, at + 8)), Leaf::Item(at, spend));
     }
     for (id, name) in ITEM_NAMES.iter().filter(|(id, _)| plain(*id) && !have.contains_key(id)) {
         let (m, group) = if MATERIALS.contains(id) { (&mut materials, "Materials") } else { (&mut items, "Items") };
@@ -549,9 +546,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut weapons = Map::new();
     for (i, (id, name)) in WEAPON_NAMES.iter().enumerate() {
         let at = WEAPONS + i * 20;
-        if u32_at(d, at) == *id {
-            b.add(&mut weapons, "Weapons", name, Value::from(u32_at(d, at + 4)), Leaf::Num(at + 4, 1, 4));
-        } else if u32_at(d, at) == u32::MAX && found(*id) {
+        if le32(d, at) == *id {
+            b.add(&mut weapons, "Weapons", name, Value::from(le32(d, at + 4)), Leaf::Num(at + 4, 1, 4));
+        } else if le32(d, at) == u32::MAX && found(*id) {
             b.add(&mut weapons, "Weapons", name, Value::from(0), Leaf::NewWeapon(i));
         }
     }
@@ -704,7 +701,7 @@ pub(crate) mod tests {
         assert!(doc.set("/Items/Machine Core", Value::from(0)).is_err(), "a key item stays");
         assert_eq!(doc.view.pointer("/Weapons/Cruel Oath"), None);
         let out = saved(&doc);
-        let ids: Vec<u32> = (0..5).map(|s| u32_at(&out, ITEMS + s * 12)).collect();
+        let ids: Vec<u32> = (0..5).map(|s| le32(&out, ITEMS + s * 12)).collect();
         assert_eq!(ids.iter().filter(|&&i| i == 400 || i == 686).count(), 2);
         assert!(!ids.contains(&0));
         let back = parse(&out).unwrap();

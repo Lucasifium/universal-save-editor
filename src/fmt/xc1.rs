@@ -7,6 +7,7 @@
 //! checked against public saves. An item record starts with its place and kind, its id and kind
 //! again, the amount, then its serial number at 0x0c and at 0x10 whether the place is used.
 
+use super::bytes::{le16, le32, put16, put32};
 use super::xc1_tables::{Gear, ARMS, ARTS, ART_MANUALS, BRANCHES, COLLECTABLES, FEET, HEAD, LEGS, MATERIALS, TORSO, WEAPONS};
 use crate::i18n::tx;
 use crate::tree::{esc, insert_unique, int_in, Backend, TreeDoc};
@@ -62,22 +63,6 @@ fn stack_bag(kind: u16) -> Bag {
 
 fn gear_bag(slot: usize) -> Bag {
     Bag { kind: GEARS[slot].1, at: GEAR + slot * 0x5dc0, size: 0x30 }
-}
-
-fn le16(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
-fn le32(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
-
-fn put16(d: &mut [u8], at: usize, v: u16) {
-    d[at..at + 2].copy_from_slice(&v.to_le_bytes());
-}
-
-fn put32(d: &mut [u8], at: usize, v: u32) {
-    d[at..at + 4].copy_from_slice(&v.to_le_bytes());
 }
 
 impl Bag {

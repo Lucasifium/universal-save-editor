@@ -3,6 +3,7 @@
 //! and the sum of their complements. Layout facts follow turtle-insect/YS8 (GPL-3.0) and
 //! hsuanpai/Ys8SaveEditor; the strength, defense and experience fields were read off public saves.
 
+use super::bytes::le16;
 use super::fields::{Builder, Checksum, Choices, Kind};
 use super::ys8_items as items;
 use crate::tree::TreeDoc;
@@ -21,10 +22,6 @@ const EQUIP_STRIDE: usize = 412;
 
 const NOTHING: u16 = 0xFFFF;
 const BAIT: u16 = 628;
-
-fn rd(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
 
 fn sums(d: &[u8]) -> (u32, u32) {
     let (mut a, mut b) = (0u32, 0u32);
@@ -53,8 +50,8 @@ fn fix(d: &mut Vec<u8>, touched: &[usize]) {
     for &at in touched {
         let equipped = (0..items::PARTY.len()).any(|i| (EQUIP + i * EQUIP_STRIDE..EQUIP + i * EQUIP_STRIDE + 10).contains(&at));
         let id = if equipped {
-            rd(d, at)
-        } else if (ITEMS..ITEMS + 2 * ITEM_SLOTS).contains(&at) && rd(d, at) > 0 {
+            le16(d, at)
+        } else if (ITEMS..ITEMS + 2 * ITEM_SLOTS).contains(&at) && le16(d, at) > 0 {
             ((at - ITEMS) / 2) as u16
         } else {
             continue;
@@ -112,7 +109,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let at = EQUIP + i * EQUIP_STRIDE;
         for (k, (slot, from)) in [("Weapon", &weapons), ("Body", &body), ("Arms", &arms), ("Accessory 1", &accessories), ("Accessory 2", &accessories)].into_iter().enumerate() {
             if b.pick_from(&["Party", who, slot], at + 2 * k, Kind::U16, from).is_none() {
-                b.info(&["Party", who, slot], rd(d, at + 2 * k));
+                b.info(&["Party", who, slot], le16(d, at + 2 * k));
             }
         }
     }
@@ -143,8 +140,8 @@ mod tests {
         t.set("/Party/Adol/Strength", 500.into()).unwrap();
         let out = t.to_bytes().unwrap();
         assert!(looks(&out));
-        assert_eq!((rd(&out, ITEMS + 2 * 316), out[OWNED + 316 / 4] & 1), (999, 1));
-        assert_eq!((rd(&out, EQUIP), out[OWNED + 2] & 0b1100), (9, 0b0100));
+        assert_eq!((le16(&out, ITEMS + 2 * 316), out[OWNED + 316 / 4] & 1), (999, 1));
+        assert_eq!((le16(&out, EQUIP), out[OWNED + 2] & 0b1100), (9, 0b0100));
         assert_eq!(out[STATS + 12..STATS + 16], 500f32.to_le_bytes());
     }
 

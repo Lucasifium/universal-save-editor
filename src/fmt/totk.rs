@@ -7,6 +7,7 @@
 //! Hashes (MurmurHash3 of the variable's name), item ids, English names and limits after
 //! marcrobledo/savegame-editors (MIT; see THIRD_PARTY_NOTICES.md).
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::totk_armour;
 use super::totk_names::name as item_label;
@@ -76,10 +77,6 @@ const GEAR: [Gear; 3] = [
         bonuses: &[NO_BONUS, DURABILITY_UP, DURABILITY_UP_PLUS, (tx("Block up"), 0x37ea_e30f), (tx("Block up plus"), 0x0b3c_94e5)],
     },
 ];
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 /// Where each hash's value sits, for every pair of the table; None if the file is not a
 /// Tears of the Kingdom save.

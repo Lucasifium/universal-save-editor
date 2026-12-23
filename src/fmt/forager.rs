@@ -12,6 +12,7 @@ use std::collections::HashMap;
 use std::io::{Read, Write};
 use std::ops::Range;
 use std::sync::Arc;
+use super::bytes::size_at;
 
 pub const KIND: &str = "Forager save";
 /// Above any amount a long game reaches, and well inside what the game's numbers hold.
@@ -117,10 +118,6 @@ impl Reader<'_> {
     }
 }
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
-}
-
 fn parts(d: &[u8]) -> Option<Vec<([u8; 4], Part)>> {
     let n = u16::from_le_bytes(d.strip_prefix(b"cndr")?.get(2..4)?.try_into().ok()?);
     let mut end = 10 + 12 * usize::from(n);
@@ -129,7 +126,7 @@ fn parts(d: &[u8]) -> Option<Vec<([u8; 4], Part)>> {
     (0..usize::from(n))
         .map(|i| {
             let entry = 10 + 12 * i;
-            let (size, at) = (u32_at(d, entry + 4)?, u32_at(d, entry + 8)?);
+            let (size, at) = (size_at(d, entry + 4)?, size_at(d, entry + 8)?);
             // The parts follow one another with nothing in between.
             if at != end {
                 return None;
@@ -152,7 +149,7 @@ fn parts(d: &[u8]) -> Option<Vec<([u8; 4], Part)>> {
 
 fn keys(d: &[u8]) -> Option<Vec<(String, u8)>> {
     let mut r = Reader { d, p: 4, keys: &[] };
-    (0..u32_at(d, 0)?)
+    (0..size_at(d, 0)?)
         .map(|_| match r.value(11, 0)?.value {
             Kept::Text(name) if name.len() <= 256 => Some((name, r.u8()?)),
             _ => None,

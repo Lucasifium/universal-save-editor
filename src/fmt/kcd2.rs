@@ -32,13 +32,9 @@ const MAX_STACK: i64 = 9_999;
 /// keys and other single items keep their count.
 const COUNTED: [&str; 4] = ["Ammunition", "Herbs", "Food and potions", "Crafting materials"];
 
-pub(super) fn u16_at(d: &[u8], at: usize) -> Option<u16> {
-    Some(u16::from_le_bytes(d.get(at..at.checked_add(2)?)?.try_into().ok()?))
-}
+pub(super) use super::bytes::u16_at;
 
-pub(super) fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
+pub(super) use super::bytes::u32_at;
 
 /// The records in `d[a..b]` as (id, payload start, payload end); None unless they fill it exactly.
 pub(super) fn records(d: &[u8], a: usize, b: usize) -> Option<Vec<(u16, usize, usize)>> {

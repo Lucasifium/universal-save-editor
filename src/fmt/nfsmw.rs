@@ -8,6 +8,7 @@ use crate::tree::{Backend, Patches, TreeDoc};
 use md5::{Digest, Md5};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
+use super::bytes::le32;
 
 pub const KIND: &str = "Need for Speed: Most Wanted save";
 const PC: usize = 63596;
@@ -60,10 +61,6 @@ impl Backend for B {
     }
 }
 
-fn u32at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes(d[at..at + 4].try_into().unwrap())
-}
-
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     if !looks(d) {
         return None;
@@ -71,8 +68,8 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let name: String = d[NAME..NAME + 8].iter().take_while(|b| **b != 0).map(|b| *b as char).collect();
     let mut m = Map::new();
     m.insert("Profile name".into(), Value::String(name));
-    m.insert("Money".into(), Value::from(u32at(d, MONEY)));
-    m.insert("Pursuit bounty".into(), Value::from(u32at(d, bounty_at(d.len()))));
+    m.insert("Money".into(), Value::from(le32(d, MONEY)));
+    m.insert("Pursuit bounty".into(), Value::from(le32(d, bounty_at(d.len()))));
     let mut root = Map::new();
     root.insert("Profile".into(), Value::Object(m));
     let edit = HashMap::from([("/Profile/Money".to_string(), 0usize), ("/Profile/Pursuit bounty".to_string(), 1)]);
@@ -97,6 +94,6 @@ mod tests {
         doc.set("/Profile/Money", Value::from(9_999_999u32)).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(looks(&out));
-        assert_eq!(u32at(&out, MONEY), 9_999_999);
+        assert_eq!(le32(&out, MONEY), 9_999_999);
     }
 }

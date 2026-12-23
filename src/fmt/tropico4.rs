@@ -20,9 +20,7 @@ pub(super) const BLOCK: usize = 0x1_0000;
 const MAX_INNER: usize = 400 << 20;
 pub(super) const MOST: i64 = 999_999_999;
 
-pub(super) fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
+pub(super) use super::bytes::u32_at;
 
 /// Where each packed block starts, and the end of the file.
 pub(super) fn blocks(d: &[u8]) -> Option<Vec<usize>> {

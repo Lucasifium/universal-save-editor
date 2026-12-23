@@ -8,6 +8,7 @@
 //! (strength, dexterity, intelligence, health, energy). Layout facts from TQVaultAE
 //! (MIT) and tqrespec (facts only). Every number is changed in place.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::grimdawn::record_name;
 use crate::tree::TreeDoc;
@@ -27,10 +28,6 @@ struct Tok<'a> {
     at: usize,
     len: usize,
     ty: Ty,
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 /// Is there a key at `p` (or the end of the file)?

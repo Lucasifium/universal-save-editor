@@ -6,6 +6,7 @@
 //! offsets follow the Universal Koei Tecmo Save Editor by Sanrenan (MIT), checked on public
 //! saves of both editions.
 
+use super::bytes::le32;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use aes::cipher::{block_padding::NoPadding, BlockDecryptMut, BlockEncryptMut, KeyIvInit};
@@ -34,10 +35,6 @@ fn key_iv(block: u32, seed: u32) -> ([u8; 16], [u8; 16]) {
         *v = (t >> 16) as u8;
     }
     (key, iv)
-}
-
-fn le32(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
 }
 
 fn le16(d: &[u8], at: usize) -> u32 {

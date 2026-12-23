@@ -7,6 +7,7 @@
 //! What the game doesn't have yet (Personas, items and skills added in Golden) was told apart by what turns
 //! up in public saves, several of them finished more than once.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::p4g::{persona_exp, persona_name, settle_at, u16_at, LINK_NAMES, PARTY, PERSONA_SIZE, STOCK};
 use super::p4g_forms::FORMS;
@@ -48,10 +49,6 @@ fn skills() -> &'static [(u16, &'static str)] {
 /// The experience the protagonist's and the party's levels start at.
 fn party_exp(level: i64) -> i64 {
     if level < 2 { 0 } else { level * level * level * 14 / 10 + 10 }
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 /// Where each part's data starts, by number and size.

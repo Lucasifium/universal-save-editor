@@ -9,6 +9,8 @@
 //!
 //! Layouts after the documentation of mGBA and Dolphin, checked on real files.
 
+use super::bytes::{put32, u32_at};
+
 /// Which file it is; for the GBA one, whether its sum takes the bytes as signed.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Kind {
@@ -46,14 +48,6 @@ impl Kind {
     }
 }
 
-fn le32(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
-fn put32(d: &mut [u8], at: usize, v: u32) {
-    d[at..at + 4].copy_from_slice(&v.to_le_bytes());
-}
-
 fn sharkport_sum(d: &[u8], signed: bool) -> u32 {
     d.iter().fold(0u32, |s, &b| {
         let v = if signed { b as i8 as u32 } else { u32::from(b) };
@@ -73,15 +67,15 @@ fn sharkport(d: &[u8]) -> Option<Kind> {
     }
     let mut at = 21usize;
     for _ in 0..3 {
-        at = (at + 4).checked_add(le32(d, at)? as usize).filter(|&a| a < d.len())?;
+        at = (at + 4).checked_add(u32_at(d, at)? as usize).filter(|&a| a < d.len())?;
     }
-    let size = le32(d, at)? as usize;
+    let size = u32_at(d, at)? as usize;
     let body = d.get(at + 4..(at + 4).checked_add(size)?)?;
     let data = at + 4 + CARTRIDGE;
     if size <= CARTRIDGE || d.len() != at + 8 + size {
         return None;
     }
-    let sum = le32(d, at + 4 + size)?;
+    let sum = u32_at(d, at + 4 + size)?;
     [true, false].into_iter().find(|&s| sharkport_sum(body, s) == sum).map(|signed| Kind::SharkPort { data, signed })
 }
 
@@ -89,7 +83,7 @@ fn kind(d: &[u8]) -> Option<Kind> {
     if let Some(k) = sharkport(d) {
         return Some(k);
     }
-    if d.starts_with(b"ADVSAVEG") && d.len() > GSV_HEADER && le32(d, 0x20) == Some(crc16(&d[GSV_HEADER..])) {
+    if d.starts_with(b"ADVSAVEG") && d.len() > GSV_HEADER && u32_at(d, 0x20) == Some(crc16(&d[GSV_HEADER..])) {
         return Some(Kind::GameSharkSp);
     }
     let card = |header: usize| d.len() > header + ENTRY && (d.len() - header - ENTRY) % GC_BLOCK == 0;

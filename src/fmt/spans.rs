@@ -109,9 +109,7 @@ impl Backend for Spans {
     }
 }
 
-pub fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
+pub use super::bytes::u32_at;
 
 /// The value in these bytes when they hold one of this kind, written the way we write it.
 pub fn read(text: &[u8], kind: Kind) -> Option<Value> {

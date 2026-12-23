@@ -8,6 +8,7 @@
 //! (unknownv2/save-editor-tools, Unlicense); checked on public PC saves where the table matches the
 //! header. Values are written in place, both copies together.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -15,26 +16,22 @@ pub const KIND: &str = "Just Cause 2 save";
 const TABLE: usize = 0x39a00;
 const REGION: usize = 0x2000;
 
-fn u32le(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
 /// Where the value of each of the five records sits, when keys 0 to 4 follow each other.
 fn table(d: &[u8]) -> Option<[usize; 5]> {
     (TABLE..(TABLE + REGION).min(d.len().saturating_sub(50))).find_map(|p| {
         let rec = |n: usize| {
             let at = p + n * 10;
-            (d[at] as usize == n && d[at + 1] == 0 && u32le(d, at + 2) == Some(4)).then_some(at + 6)
+            (d[at] as usize == n && d[at + 1] == 0 && u32_at(d, at + 2) == Some(4)).then_some(at + 6)
         };
         Some([rec(0)?, rec(1)?, rec(2)?, rec(3)?, rec(4)?])
     })
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    if d.len() < TABLE + REGION || u32le(d, 0) != Some(7) || u32le(d, 4) != Some(0) {
+    if d.len() < TABLE + REGION || u32_at(d, 0) != Some(7) || u32_at(d, 4) != Some(0) {
         return false;
     }
-    table(d).is_some_and(|t| u32le(d, t[4]) == u32le(d, 8) && u32le(d, t[3]) == u32le(d, 12))
+    table(d).is_some_and(|t| u32_at(d, t[4]) == u32_at(d, 8) && u32_at(d, t[3]) == u32_at(d, 12))
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -81,8 +78,8 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/Money", serde_json::Value::from(777)).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!(u32le(&out, 12), Some(777));
-        assert_eq!(u32le(&out, TABLE + 0x30 + 36), Some(777));
+        assert_eq!(u32_at(&out, 12), Some(777));
+        assert_eq!(u32_at(&out, TABLE + 0x30 + 36), Some(777));
         assert_eq!(out.len(), d.len());
     }
 

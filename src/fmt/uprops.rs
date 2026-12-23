@@ -1,9 +1,7 @@
 //! The property lists of Unreal 5.4+ saves (and, in `props4`, those of Unreal 4), read for where each value sits, so a save too large or
 //! too nested for the full reader can still have a few values changed in place.
 
-pub fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
+pub use super::bytes::size_at as u32_at;
 
 /// A length-prefixed text at `at`, and where it ends.
 pub fn text(d: &[u8], at: usize) -> Option<(String, usize)> {

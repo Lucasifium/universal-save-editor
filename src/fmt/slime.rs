@@ -21,6 +21,7 @@
 //! some, all of things a refinery takes. The world record (`SRW` version 22) starts with the
 //! plort market: how flooded it is with each plort, 0 for the full price.
 
+use super::bytes::i32_at;
 use super::slime2::{count_fits, Cursor, Dict, PAIR};
 use super::slime_items::ITEMS;
 use crate::tree::{int_in, num, round_f32, Backend, Patches, TreeDoc};
@@ -227,10 +228,6 @@ fn since_1_4(id: i32) -> bool {
 /// The most a slot can hold with every tank upgrade.
 pub const MAX_COUNT: i64 = 100;
 
-fn i32at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
 fn find_once(d: &[u8], pat: &[u8]) -> Option<usize> {
     let mut it = d.windows(pat.len()).enumerate().filter(|(_, w)| *w == pat).map(|(i, _)| i);
     let first = it.next()?;
@@ -258,7 +255,7 @@ fn slot_at(d: &[u8], at: usize) -> Option<(Slot, usize)> {
         return None;
     }
     let body = sed + EMOTIONS.len();
-    let n = usize::try_from(i32at(d, body)?).ok().filter(|n| *n <= 64)?;
+    let n = usize::try_from(i32_at(d, body)?).ok().filter(|n| *n <= 64)?;
     let end = body + 4 + 8 * n;
     // The emotion record, then the slot, each closed by 00 40.
     (d.get(end..end + 4)? == [0, 0x40, 0, 0x40]).then_some(())?;
@@ -384,12 +381,12 @@ fn player_lists(d: &[u8], player: usize) -> Option<Lists> {
         (d.get(at..at + 2)? == [0, 0x40]).then_some(())?;
         at += 2;
     }
-    let n = usize::try_from(i32at(d, at)?).ok().filter(|n| *n <= 64)?;
-    let ids: Vec<i32> = (0..n).map(|i| i32at(d, at + 4 + 4 * i)).collect::<Option<_>>()?;
+    let n = usize::try_from(i32_at(d, at)?).ok().filter(|n| *n <= 64)?;
+    let ids: Vec<i32> = (0..n).map(|i| i32_at(d, at + 4 + 4 * i)).collect::<Option<_>>()?;
     let end = at + 4 + 4 * n;
     let (blueprints, refinery) = science(d, end).unzip();
     let refinery = refinery.filter(|r| !r.pairs.is_empty() && r.pairs.iter().all(|(id, n, _)| refined(*id) && *n >= 0));
-    let slots = usize::try_from(i32at(d, end + 8)?).ok().filter(|n| (1..=16).contains(n))?;
+    let slots = usize::try_from(i32_at(d, end + 8)?).ok().filter(|n| (1..=16).contains(n))?;
     let mut at = end + 12;
     let mut pack = vec![];
     for _ in 0..slots {
@@ -427,14 +424,14 @@ fn open(d: &[u8]) -> Option<Save> {
         return None;
     }
     let player = find_once(d, PLAYER).or_else(|| find_once(d, PLAYER_1_3))? + PLAYER.len();
-    i32at(d, player + 20)?;
+    i32_at(d, player + 20)?;
     let summary_money = find_once(d, SUMMARY).and_then(|s| {
         let at = s + SUMMARY.len();
         let n = *d.get(at)? as usize;
         (n < 0x80).then_some(at + 1 + n + 8)
     });
     // The summary's copy only counts when it agrees with the player's.
-    let summary_money = summary_money.filter(|&at| i32at(d, at) == i32at(d, player + 12));
+    let summary_money = summary_money.filter(|&at| i32_at(d, at) == i32_at(d, player + 12));
     let (upgrades, pack, blueprints, refinery) = match player_lists(d, player) {
         Some((u, p, b, r)) => (Some(u), p, b, r),
         None => (None, vec![], None, None),
@@ -500,7 +497,7 @@ impl B {
 
     /// The gadgets this save's version of the game has.
     fn buildable(&self) -> impl Iterator<Item = &'static (i32, &'static str)> {
-        let old = i32at(&self.0.raw, self.0.player - 6) == Some(13);
+        let old = i32_at(&self.0.raw, self.0.player - 6) == Some(13);
         GADGETS.iter().filter(move |g| !(old && since_1_4(g.0)))
     }
 
@@ -579,7 +576,7 @@ impl Backend for B {
             if id == 0 || count == 0 {
                 (id, count) = (0, 0);
             }
-            let old_id = i32at(&self.0.raw, s.id).unwrap_or(0);
+            let old_id = i32_at(&self.0.raw, s.id).unwrap_or(0);
             p.add(s.id, s.id + 4, id.to_le_bytes().to_vec());
             p.add(s.count, s.count + 4, count.to_le_bytes().to_vec());
             if id != old_id {
@@ -601,7 +598,7 @@ impl Backend for B {
             Leaf::Blueprints => self.gadgets(v).map(|_| ()),
             Leaf::Upgrade(_) => v.as_bool().map(|_| ()).ok_or_else(|| "Must be on or off".to_string()),
             Leaf::Item(st, i) => {
-                let own = i32at(&self.0.raw, self.slot(st, i).id).map(shown);
+                let own = i32_at(&self.0.raw, self.slot(st, i).id).map(shown);
                 match v.as_str() {
                     Some(n) if own.as_deref() == Some(n) || ITEMS.iter().any(|(_, name)| *name == n) => Ok(()),
                     _ => Err("Not an item the vacpack can hold".to_string()),
@@ -626,7 +623,7 @@ impl Backend for B {
         self.check(leaf, v)?;
         let Leaf::Count(st, i) = self.1[leaf] else { return Ok(()) };
         let item = view.pointer(&format!("/{}/{i}/Item", if st { "Storage" } else { "Pack" })).and_then(Value::as_str);
-        let own = i32at(&self.0.raw, self.slot(st, i).count).unwrap_or(0);
+        let own = i32_at(&self.0.raw, self.slot(st, i).count).unwrap_or(0);
         count_fits(item.and_then(id_of) == Some(0), v, own.into())
     }
     fn choices(&self, leaf: usize, _view: &Value) -> Option<Arc<Vec<String>>> {
@@ -662,7 +659,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let mut edit = HashMap::new();
     let mut player = Map::new();
     for (i, (label, off, _)) in FIELDS.iter().enumerate() {
-        player.insert(label.to_string(), Value::from(i32at(d, s.player + off)?));
+        player.insert(label.to_string(), Value::from(i32_at(d, s.player + off)?));
         edit.insert(format!("/Player/{label}"), leaves.len());
         leaves.push(Leaf::Field(i));
     }
@@ -688,7 +685,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         }
         let mut rows = vec![];
         for (i, slot) in slots.iter().enumerate() {
-            rows.push(json!({ "Item": shown(i32at(d, slot.id)?), "Count": i32at(d, slot.count)? }));
+            rows.push(json!({ "Item": shown(i32_at(d, slot.id)?), "Count": i32_at(d, slot.count)? }));
             edit.insert(format!("/{key}/{i}/Item"), leaves.len());
             leaves.push(Leaf::Item(storage, i));
             edit.insert(format!("/{key}/{i}/Count"), leaves.len());
@@ -814,7 +811,7 @@ mod tests {
         let back = parse(&out).unwrap();
         assert_eq!(back.view.pointer("/Player/Newbucks").unwrap(), 500_000);
         let s = out.windows(SUMMARY.len()).position(|w| w == SUMMARY).unwrap() + SUMMARY.len() + 15;
-        assert_eq!(i32at(&out, s), Some(500_000));
+        assert_eq!(i32_at(&out, s), Some(500_000));
     }
 
     #[test]

@@ -8,6 +8,7 @@
 use std::collections::{HashMap, HashSet};
 use std::io::{Read, Write};
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::unreal_package::{cidx, u32_at, MAGIC};
 use crate::i18n::tx;
@@ -126,13 +127,9 @@ fn write_cidx(mut v: usize) -> Vec<u8> {
     out
 }
 
-fn usize_at(d: &[u8], at: usize) -> Option<usize> {
-    u32_at(d, at).map(|v| v as usize)
-}
-
 /// The size of the packed data at `at`, when it starts like zlib and is inside the file.
-fn packed(d: &[u8], size_at: usize, at: usize) -> Option<usize> {
-    let len = usize_at(d, size_at)?;
+fn packed(d: &[u8], len_at: usize, at: usize) -> Option<usize> {
+    let len = size_at(d, len_at)?;
     (d.get(at) == Some(&0x78) && len > 6 && at.checked_add(len)? <= d.len()).then_some(len)
 }
 
@@ -150,19 +147,19 @@ fn level(d: &[u8]) -> Option<Level> {
     };
     let mut blocks = Vec::new();
     if second {
-        let n = usize_at(d, at + HEAD)?;
+        let n = size_at(d, at + HEAD)?;
         if n == 0 || n > LARGEST / BLOCK {
             return None;
         }
         let mut next = HEAD + 4 + 4 * n;
         for i in 0..n {
-            let from = usize_at(d, at + HEAD + 4 + 4 * i)?;
+            let from = size_at(d, at + HEAD + 4 + 4 * i)?;
             if from != next {
                 return None;
             }
             let start = at.checked_add(from)?;
             let len = packed(d, start, start + 8)?;
-            let raw = usize_at(d, start + 4)?;
+            let raw = size_at(d, start + 4)?;
             blocks.push(Block { at: start + 8, len, raw });
             next = from + 8 + len;
         }
@@ -259,7 +256,7 @@ struct Package<'a> {
 
 impl<'a> Package<'a> {
     fn read(head: &[u8], d: &'a [u8]) -> Option<Self> {
-        let n = |i: usize| usize_at(head, 12 + 4 * i);
+        let n = |i: usize| size_at(head, 12 + 4 * i);
         let (name_count, names_at, object_count, objects_at, import_count, imports_at) = (n(0)?, n(1)?, n(2)?, n(3)?, n(4)?, n(5)?);
         if [name_count, object_count, import_count].iter().any(|n| *n > d.len() / 8) {
             return None;
@@ -334,7 +331,7 @@ impl<'a> Package<'a> {
             }
             _ => {
                 at += 4;
-                usize_at(d, at - 4)?
+                size_at(d, at - 4)?
             }
         };
         if kind == 3 {

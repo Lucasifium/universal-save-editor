@@ -10,6 +10,7 @@
 //! There is no checksum. Layout facts from sf-save-reader's format notes (MIT), checked on
 //! saves of versions 104, 143 and 153. Item names and form ids from starfield-item-ids (MIT).
 
+use super::bytes::{size16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::{HashMap, HashSet};
@@ -39,14 +40,6 @@ const MONEY_MAX: i64 = 999_999_999;
 
 pub fn looks(d: &[u8]) -> bool {
     d.starts_with(MAGIC) && d.get(0x44..0x48) == Some(b"ZIP ")
-}
-
-fn u16_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u16::from_le_bytes(d.get(at..at.checked_add(2)?)?.try_into().ok()?) as usize)
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
 }
 
 fn u64_at(d: &[u8], at: usize) -> Option<usize> {
@@ -136,7 +129,7 @@ impl Cur<'_> {
     }
     fn u16(&mut self) -> Option<usize> {
         self.o += 2;
-        u16_at(self.d, self.o - 2)
+        size16_at(self.d, self.o - 2)
     }
     fn u32(&mut self) -> Option<u32> {
         self.o += 4;

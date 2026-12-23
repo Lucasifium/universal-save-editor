@@ -27,6 +27,7 @@
 //! (also named `BALDUR.gam`), checked on real PST:EE saves. It is told apart by the
 //! protagonist's death variable `Nameless`, and its creatures use PST's own RACE.IDS.
 
+use super::bytes::{u16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -45,14 +46,6 @@ const NPC_SIZE_IWD: usize = 0x180;
 const CRE_V9_SHIFT: usize = 0x68;
 const VAR_SIZE: usize = 0x54;
 const ITEM_SIZE: usize = 0x14;
-
-fn u16_at(d: &[u8], at: usize) -> Option<u16> {
-    Some(u16::from_le_bytes(d.get(at..at + 2)?.try_into().ok()?))
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 /// A NUL-padded text field.
 fn text(d: &[u8], at: usize, n: usize) -> String {

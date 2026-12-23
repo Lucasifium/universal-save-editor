@@ -8,19 +8,13 @@
 //! 0x0c = string (u16 length), 0x0e = vector (3×f32), 0x14 = enum (u32 + its name),
 //! 0x55 = object reference, 0x56 = list of references, 0x1e = list of strings.
 
+use super::bytes::{size16_at, size_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 
-fn u16_at(d: &[u8], o: usize) -> Option<usize> {
-    Some(u16::from_le_bytes(d.get(o..o + 2)?.try_into().ok()?) as usize)
-}
-fn u32_at(d: &[u8], o: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(o..o + 4)?.try_into().ok()?) as usize)
-}
-
 fn string(d: &[u8], o: usize) -> Option<(String, usize)> {
-    let n = u16_at(d, o)?;
+    let n = size16_at(d, o)?;
     let s = d.get(o + 2..o + 2 + n)?;
     Some((String::from_utf8_lossy(s).into_owned(), o + 2 + n))
 }
@@ -55,9 +49,9 @@ fn field(d: &[u8], ty: u16, o: usize) -> Option<(Val, usize)> {
             (Val::Text(s), e)
         }
         0x55 => (Val::Skip, o + 8),
-        0x56 => (Val::Skip, o + 4 + 8 * u32_at(d, o)?),
+        0x56 => (Val::Skip, o + 4 + 8 * size_at(d, o)?),
         0x1e => {
-            let n = u32_at(d, o)?;
+            let n = size_at(d, o)?;
             let mut e = o + 4;
             for _ in 0..n {
                 e = string(d, e)?.1;
@@ -81,21 +75,21 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     while let Some(i) = crate::fmt::find_bytes(&d[p..], b"SGD").map(|i| i + p) {
         p = i + 4;
         let tag = d.get(i + 3).copied();
-        let (Some(size), Some(body)) = (u32_at(d, i + 8), Some(i + 12)) else { continue };
+        let (Some(size), Some(body)) = (size_at(d, i + 8), Some(i + 12)) else { continue };
         let end = body + size;
         if end > d.len() {
             continue;
         }
         match tag {
             Some(b'd') => {
-                let Some(idx) = u32_at(d, i + 12) else { continue };
+                let Some(idx) = size_at(d, i + 12) else { continue };
                 let Some((name, mut q)) = string(d, i + 24) else { continue };
-                let Some(n) = u32_at(d, q) else { continue };
+                let Some(n) = size_at(d, q) else { continue };
                 q += 4;
                 let mut fields = vec![];
                 for _ in 0..n {
                     let Some((f, e)) = string(d, q) else { break };
-                    let Some(t) = u16_at(d, e) else { break };
+                    let Some(t) = size16_at(d, e) else { break };
                     fields.push((f, t as u16));
                     q = e + 2;
                 }
@@ -107,7 +101,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 p = end;
             }
             Some(b's') => {
-                let Some(c) = u32_at(d, body + 8) else { continue };
+                let Some(c) = size_at(d, body + 8) else { continue };
                 let Some((cname, fields)) = classes.get(&c) else { continue };
                 // Objects with a name (skills, buffs, items) are listed under it.
                 let mut q = body + 16;

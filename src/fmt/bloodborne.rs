@@ -14,6 +14,7 @@
 //! Health and stamina are shown but not edited: the game keeps current, maximum and base values that include
 //! rune bonuses, and the base would have to be written together with the other two.
 
+use super::bytes::le32_or_0;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -45,10 +46,6 @@ fn name_at(d: &[u8]) -> Option<usize> {
     (name + NAME_TO_AOB + 364 <= d.len() && name + BOXES[1].1 + 4 <= d.len() && name >= 160).then_some(name)
 }
 
-fn word(d: &[u8], at: usize) -> u32 {
-    d.get(at..at + 4).map_or(0, |b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]))
-}
-
 fn text(d: &[u8], name: usize) -> Option<String> {
     let mut s = String::new();
     for i in 0..16 {
@@ -67,7 +64,7 @@ fn text(d: &[u8], name: usize) -> Option<String> {
 /// The six attributes (vitality to arcane) must each be 1 to 99 and the level at least as large as the
 /// lowest possible one; the name must read as text.
 fn stats_ok(d: &[u8], name: usize) -> bool {
-    let at = |rel: isize| word(d, (name as isize + rel) as usize);
+    let at = |rel: isize| le32_or_0(d, (name as isize + rel) as usize);
     [-103, -95, -79, -71, -63, -55].iter().all(|&r| (1..=99).contains(&at(r))) && (1..=9999).contains(&at(-23)) && text(d, name).is_some()
 }
 
@@ -84,12 +81,12 @@ fn put(d: &mut [u8], at: usize, v: u32) {
 /// Where the entries in use of a box start.
 fn entries(d: &[u8], name: usize, place: usize) -> impl Iterator<Item = usize> + '_ {
     let first = name + BOXES[place].0 + 4;
-    (0..SLOTS).map(move |i| first + i * 16).filter(|&at| word(d, at) != 0)
+    (0..SLOTS).map(move |i| first + i * 16).filter(|&at| le32_or_0(d, at) != 0)
 }
 
 /// The consumables and materials of a box: (entry start, item id).
 fn slots(d: &[u8], name: usize, place: usize) -> Vec<(usize, u32)> {
-    entries(d, name, place).filter(|&at| word(d, at) >> 24 == 0xB0 && word(d, at + 4) >> 24 == 0x40).map(|at| (at, word(d, at + 4) & 0xFF_FFFF)).collect()
+    entries(d, name, place).filter(|&at| le32_or_0(d, at) >> 24 == 0xB0 && le32_or_0(d, at + 4) >> 24 == 0x40).map(|at| (at, le32_or_0(d, at + 4) & 0xFF_FFFF)).collect()
 }
 
 struct Addable {
@@ -113,7 +110,7 @@ fn weapon_records(d: &[u8]) -> std::collections::HashMap<u32, usize> {
     let mut out = std::collections::HashMap::new();
     let mut at = RECORDS;
     for _ in 0..4096 {
-        let handle = word(d, at);
+        let handle = le32_or_0(d, at);
         at += match handle >> 24 {
             0x80 => {
                 out.insert(handle, at);
@@ -145,14 +142,14 @@ fn weapon(id: u32) -> Option<(&'static str, [u32; 3])> {
 fn add_item(out: &mut [u8], name: usize, place: usize, id: u32, count: u32) -> Result<(), String> {
     let (counter, last) = (name + BOXES[place].0, name + BOXES[place].1);
     let first = counter + 4;
-    let order = word(out, last).saturating_add(1);
+    let order = le32_or_0(out, last).saturating_add(1);
     let sort = addable().find(|a| a.id == id).ok_or("This item can't be added.")?.sort;
-    let at = (0..SLOTS).map(|i| first + i * 16).find(|&at| word(out, at) == 0 && word(out, at + 4) == u32::MAX);
+    let at = (0..SLOTS).map(|i| first + i * 16).find(|&at| le32_or_0(out, at) == 0 && le32_or_0(out, at + 4) == u32::MAX);
     let Some(at) = at.filter(|_| order < 0x1000) else { return Err("There's no room for another item.".into()) };
     for (i, v) in [0xB000_0000 | id, 0x4000_0000 | id, count, sort << 12 | order].into_iter().enumerate() {
         put(out, at + 4 * i, v);
     }
-    let held = word(out, counter).saturating_add(1);
+    let held = le32_or_0(out, counter).saturating_add(1);
     put(out, counter, held);
     put(out, last, order);
     Ok(())
@@ -160,8 +157,8 @@ fn add_item(out: &mut [u8], name: usize, place: usize, id: u32, count: u32) -> R
 
 fn set_level(out: &mut [u8], at: usize, level: u32) -> Result<(), String> {
     let wrong = "This weapon can't be changed.";
-    let record = *weapon_records(out).get(&word(out, at)).ok_or(wrong)?;
-    let id = word(out, at + 4);
+    let record = *weapon_records(out).get(&le32_or_0(out, at)).ok_or(wrong)?;
+    let id = le32_or_0(out, at + 4);
     let (_, shapes) = weapon(id).ok_or(wrong)?;
     let id = id / 10_000 * 10_000 + level * 100;
     put(out, at + 4, id);
@@ -169,7 +166,7 @@ fn set_level(out: &mut [u8], at: usize, level: u32) -> Result<(), String> {
     // A slot that is open stays open: it may hold a gem.
     for (i, (shape, from)) in shapes.into_iter().zip([1, 3, 6]).enumerate() {
         let slot = record + 20 + 8 * i;
-        if level >= from && word(out, slot) == CLOSED {
+        if level >= from && le32_or_0(out, slot) == CLOSED {
             put(out, slot, shape);
         }
     }
@@ -210,13 +207,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Hunter", "Blood Echoes"], at(-19), Kind::U32, 0, 4_000_000_000);
     b.ranged(&["Hunter", "Insight"], at(-35), Kind::U32, 0, 9999);
     // Current, maximum and base values: the base one is the character's own.
-    b.info(&["Hunter", "Health"], word(d, at(-139)));
-    b.info(&["Hunter", "Stamina"], word(d, at(-111)));
+    b.info(&["Hunter", "Health"], le32_or_0(d, at(-139)));
+    b.info(&["Hunter", "Stamina"], le32_or_0(d, at(-111)));
     for (n, rel) in [("Vitality", -103), ("Endurance", -95), ("Strength", -79), ("Skill", -71), ("Bloodtinge", -63), ("Arcane", -55)] {
         b.ranged(&["Attributes", n], at(rel), Kind::U32, 1, 99);
     }
-    b.info(&["Hunter", "Play time (hours)"], (word(d, 8) as f64 / 3_600_000.0 * 100.0).round() / 100.0);
-    b.info(&["Hunter", "Deaths"], word(d, name + NAME_TO_AOB + 360));
+    b.info(&["Hunter", "Play time (hours)"], (le32_or_0(d, 8) as f64 / 3_600_000.0 * 100.0).round() / 100.0);
+    b.info(&["Hunter", "Deaths"], le32_or_0(d, name + NAME_TO_AOB + 360));
     if d.get(name + NG).is_some_and(|&v| v <= 7) {
         b.ranged(&["Hunter", "New Game cycle"], name + NG, Kind::U8, 0, 7);
     }
@@ -236,7 +233,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             };
             // One entry per item id: a second slot of the same item is left alone.
             if seen.insert(id) {
-                b.ranged(&[title, label], at + 8, Kind::U32, 0, i64::from(most.max(word(d, at + 8))));
+                b.ranged(&[title, label], at + 8, Kind::U32, 0, i64::from(most.max(le32_or_0(d, at + 8))));
             }
         }
         for a in addable().filter(|a| a.most[place] > 0 && !seen.contains(&a.id)) {
@@ -250,8 +247,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut names = std::collections::HashMap::new();
     for (place, kept) in ["Carried", "Storage"].into_iter().enumerate() {
         for at in entries(d, name, place) {
-            let id = word(d, at + 4);
-            if !records.get(&word(d, at)).is_some_and(|&r| word(d, r + 4) == id) {
+            let id = le32_or_0(d, at + 4);
+            if !records.get(&le32_or_0(d, at)).is_some_and(|&r| le32_or_0(d, r + 4) == id) {
                 continue;
             }
             let Some((label, _)) = weapon(id).filter(|_| id % 100 == 0 && id % 10_000 <= 1000) else { continue };
@@ -347,14 +344,14 @@ mod tests {
         doc.set("/Weapons/Hunter Axe/Level", serde_json::Value::from(6)).unwrap();
         let out = doc.to_bytes().unwrap();
         // The second entry was free.
-        let entry = |at: usize| [0, 4, 8, 12].map(|i| word(&out, name + at + i));
+        let entry = |at: usize| [0, 4, 8, 12].map(|i| le32_or_0(&out, name + at + i));
         assert_eq!(entry(473), [0xB000_0BD6, 0x4000_0BD6, 9, 0x138A8 << 12 | 66]);
-        assert_eq!([word(&out, name + 453), word(&out, name + 34257)], [3, 66]);
+        assert_eq!([le32_or_0(&out, name + 453), le32_or_0(&out, name + 34257)], [3, 66]);
         assert_eq!(entry(34741), [0xB000_03E8, 0x4000_03E8, 600, 0x2710 << 12 | 1]);
-        assert_eq!([word(&out, name + 34737), word(&out, name + 68541)], [1, 1]);
+        assert_eq!([le32_or_0(&out, name + 34737), le32_or_0(&out, name + 68541)], [1, 1]);
         // The axe gains its two missing slots, in both places its id is kept.
-        assert_eq!([word(&out, 88), word(&out, name + 461)], [5_000_600, 5_000_600]);
-        assert_eq!([word(&out, 104), word(&out, 112), word(&out, 120)], [1, 1, 2]);
+        assert_eq!([le32_or_0(&out, 88), le32_or_0(&out, name + 461)], [5_000_600, 5_000_600]);
+        assert_eq!([le32_or_0(&out, 104), le32_or_0(&out, 112), le32_or_0(&out, 120)], [1, 1, 2]);
         let again = parse(&out).unwrap();
         assert_eq!(again.view, doc.view);
         assert_eq!(out.len(), d.len());

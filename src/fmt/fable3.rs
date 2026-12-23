@@ -3,6 +3,7 @@
 //! `*_checksumsave.bin` beside it holds the size of all the files of the save together. A copy
 //! made with Games for Windows - Live keeps the CRC-32 locked to the account, so it is only shown.
 
+use super::bytes::size_be_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::io::{Read as _, Write as _};
@@ -35,17 +36,13 @@ fn crc(d: &[u8]) -> u32 {
     })
 }
 
-fn u32_be(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_be_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
-
 /// The unpacked tree, where the blocks end, and whether the CRC-32 is one we can write.
 fn unpack(d: &[u8]) -> Option<(Vec<u8>, usize, bool)> {
     let foot = u32::from_le_bytes(d.get(d.len().checked_sub(4)?..)?.try_into().ok()?) as usize;
     let end = d.len().checked_sub(foot.checked_add(4)?)?;
     let (mut stream, mut total, mut at) = (Vec::new(), 0, 0);
     while at < end {
-        let (packed, size) = (u32_be(d, at)?, u32_be(d, at + 4)?);
+        let (packed, size) = (size_be_at(d, at)?, size_be_at(d, at + 4)?);
         let body = d[..end].get(at + 8..(at + 8).checked_add(packed)?)?;
         total += size;
         if size == 0 || size > BLOCK || total > LIMIT {
@@ -87,7 +84,7 @@ fn pack(_: &[u8], new: &[u8]) -> Vec<u8> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    let size = |at| u32_be(d, at).unwrap_or(0);
+    let size = |at| size_be_at(d, at).unwrap_or(0);
     if d.len() < 64 || d[8..10] != [0x78, 0xDA] || size(0) + 8 > d.len() || !(1..=BLOCK).contains(&size(4)) {
         return false;
     }
@@ -113,7 +110,7 @@ impl<'a> Walk<'a> {
     fn name(&mut self) -> Option<&'a [u8]> {
         let n = usize::from(u16::from_be_bytes(self.take(2)?.try_into().ok()?));
         if n == self.names.len() {
-            let len = u32_be(self.take(4)?, 0)?;
+            let len = size_be_at(self.take(4)?, 0)?;
             let s = self.take(len)?.strip_suffix(b"\0")?;
             self.names.push(s);
         }

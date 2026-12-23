@@ -3,6 +3,7 @@
 //! no shorter. The first section says what the game was, the second who plays, and the third is
 //! the state of the game, which starts with everyone's minerals and gas.
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::implode::{explode, implode};
 use crate::tree::TreeDoc;
@@ -15,10 +16,6 @@ const STATE: usize = 96_000;
 const MOST: i64 = 1_000_000;
 const RACES: [&str; 3] = ["Zerg", "Terran", "Protoss"];
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
-
 /// The checksum here is a CRC-32 without the last step, which turns all its bits over.
 fn sum(d: &[u8]) -> u32 {
     let mut c = flate2::Crc::new();
@@ -28,14 +25,14 @@ fn sum(d: &[u8]) -> u32 {
 
 /// The section at `at`, which holds `size` bytes, and where it ends.
 fn section(d: &[u8], at: usize, size: usize) -> Option<(Vec<u8>, usize)> {
-    if u32_at(d, at + 4)? != size.div_ceil(BLOCK) {
+    if size_at(d, at + 4)? != size.div_ceil(BLOCK) {
         return None;
     }
     let mut out = vec![];
     let mut from = at + 8;
     while out.len() < size {
         let whole = (size - out.len()).min(BLOCK);
-        let len = u32_at(d, from)?;
+        let len = size_at(d, from)?;
         let block = d.get(from + 4..(from + 4).checked_add(len)?)?;
         if len == whole {
             out.extend(block);
@@ -44,7 +41,7 @@ fn section(d: &[u8], at: usize, size: usize) -> Option<(Vec<u8>, usize)> {
         }
         from += 4 + len;
     }
-    (u32_at(d, at)? == sum(&out) as usize).then_some((out, from))
+    (size_at(d, at)? == sum(&out) as usize).then_some((out, from))
 }
 
 /// What the save says about the players, the state, and where the state is in the file.

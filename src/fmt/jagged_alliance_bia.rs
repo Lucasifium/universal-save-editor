@@ -3,6 +3,7 @@
 //! holds the name, the health and stamina left, ten attributes and skills, and further on the level
 //! and the experience. Tags are four letters, stored backwards.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::HashSet;
@@ -19,10 +20,6 @@ const GEAR: usize = 400;
 const CROSSFIRE: &[u8] = b"rahc\x02\0\x03\0\0\0Flo";
 const ATTRIBUTES: [&str; 5] = ["Agility", "Dexterity", "Strength", "Intelligence", "Perception"];
 const SKILLS: [&str; 5] = ["Medical", "Explosives", "Marksmanship", "Stealth", "Mechanical"];
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 pub fn looks(d: &[u8]) -> bool {
     d.starts_with(&[1, 1, 5]) && [(21, b"dlrw"), (32, b"cnfw"), (LEDGER, b"tcrt")].iter().all(|(at, tag)| d.get(*at..at + 4) == Some(&tag[..]))

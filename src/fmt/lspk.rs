@@ -13,6 +13,7 @@
 use md5::{Digest, Md5};
 use std::collections::HashMap;
 use std::io::{Read, Write};
+use super::bytes::{u16_at, u32_at, u64_at};
 
 #[derive(Clone, Debug)]
 pub struct Entry {
@@ -34,18 +35,6 @@ pub struct Package {
     /// The header's checksum (checked by tests; always rewritten on save).
     #[cfg_attr(not(test), allow(dead_code))]
     pub md5: [u8; 16],
-}
-
-fn u16_at(d: &[u8], at: usize) -> Option<u16> {
-    Some(u16::from_le_bytes(d.get(at..at + 2)?.try_into().ok()?))
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
-fn u64_at(d: &[u8], at: usize) -> Option<u64> {
-    Some(u64::from_le_bytes(d.get(at..at + 8)?.try_into().ok()?))
 }
 
 fn entry_size(version: u32) -> Option<usize> {

@@ -9,6 +9,7 @@
 //! out), and they're changed in place, so nothing moves.
 
 use crate::i18n::tx;
+use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use serde_json::{json, Value};
@@ -26,10 +27,6 @@ pub const RESOURCES: [(&str, &str); 6] = [
     ("EleriumCore", "Elerium Cores"),
     ("AbilityPoint", "Ability Points"),
 ];
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 fn fstring(d: &[u8], at: usize) -> Option<(String, usize)> {
     let n = i32_at(d, at)?;

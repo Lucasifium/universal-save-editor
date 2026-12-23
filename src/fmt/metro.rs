@@ -14,12 +14,9 @@
 //! counts follow its class id (see `CLASSES`): the magazine size twice, then the rounds
 //! carried.
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
-
-fn u32_at(d: &[u8], o: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(o..o + 4)?.try_into().ok()?) as usize)
-}
 
 fn crc_ok(d: &[u8]) -> bool {
     d.len() > 8 && {
@@ -44,8 +41,8 @@ pub fn unpack_player(d: &[u8]) -> Option<(Vec<u8>, Vec<u8>)> {
     let h = 4 + d.get(4..64)?.iter().position(|&b| b == 0)? + 1;
     // The packed size (counting the unpacked size after it and the CRC) is followed by the
     // unpacked size and the LZ4 block; Exodus has a few more fields before it.
-    let at = (h..h + 32).find(|&p| u32_at(d, p) == Some(d.len().wrapping_sub(p + 4)))?;
-    let raw = u32_at(d, at + 4)?;
+    let at = (h..h + 32).find(|&p| size_at(d, p) == Some(d.len().wrapping_sub(p + 4)))?;
+    let raw = size_at(d, at + 4)?;
     let data = super::lz4_block(d.get(at + 8..d.len() - 4)?, raw)?;
     (data.len() == raw).then(|| (d[..at].to_vec(), data))
 }
@@ -80,7 +77,7 @@ fn unpack_dezp_at(d: &[u8], table: usize) -> Option<(Dezp, Vec<u8>)> {
     let mut p: usize = table + 36;
     for s in 0..3 {
         let e = table + 12 * s;
-        let (raw, id, packed) = (u32_at(d, e)?, u32_at(d, e + 4)? as u32, u32_at(d, e + 8)?);
+        let (raw, id, packed) = (size_at(d, e)?, size_at(d, e + 4)? as u32, size_at(d, e + 8)?);
         let end = p.checked_add(packed)?;
         if end > d.len() - 4 {
             return None;
@@ -88,7 +85,7 @@ fn unpack_dezp_at(d: &[u8], table: usize) -> Option<(Dezp, Vec<u8>)> {
         let start = out.len();
         let mut blocks = vec![];
         while p < end {
-            let (n, r) = (u32_at(d, p)?, u32_at(d, p + 4)?);
+            let (n, r) = (size_at(d, p)?, size_at(d, p + 4)?);
             if n < 8 || p.saturating_add(n) > end {
                 return None;
             }

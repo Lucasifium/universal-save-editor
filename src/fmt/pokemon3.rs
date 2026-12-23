@@ -7,6 +7,7 @@
 //! money / bag quantities are XORed with a per-save security key. All of that is
 //! redone on save, so the game accepts the file.
 
+use super::bytes::le32;
 use super::pkm_dex::STATES;
 use crate::tree::{int_in, Backend, TreeDoc};
 use serde_json::{Map, Value};
@@ -302,10 +303,6 @@ fn checksum(b: &[u8], n: usize) -> u16 {
     ((s >> 16) as u16).wrapping_add(s as u16)
 }
 
-fn rd32(d: &[u8], o: usize) -> u32 {
-    u32::from_le_bytes(d[o..o + 4].try_into().unwrap())
-}
-
 /// Section map of one block if every section is present with a valid signature and checksum.
 fn block(d: &[u8], base: usize) -> Option<([usize; 14], u32)> {
     let mut sec = [usize::MAX; 14];
@@ -313,14 +310,14 @@ fn block(d: &[u8], base: usize) -> Option<([usize; 14], u32)> {
     for i in 0..14 {
         let o = base + i * SECTION;
         let id = u16::from_le_bytes([d[o + 0xFF4], d[o + 0xFF5]]) as usize;
-        if id >= 14 || rd32(d, o + 0xFF8) != SIGNATURE || sec[id] != usize::MAX {
+        if id >= 14 || le32(d, o + 0xFF8) != SIGNATURE || sec[id] != usize::MAX {
             return None;
         }
         if checksum(&d[o..], SIZES[id]) != u16::from_le_bytes([d[o + 0xFF6], d[o + 0xFF7]]) {
             return None;
         }
         sec[id] = o;
-        index = rd32(d, o + 0xFFC);
+        index = le32(d, o + 0xFFC);
     }
     Some((sec, index))
 }
@@ -342,13 +339,13 @@ fn layout(d: &[u8]) -> Option<Layout> {
     };
     let s0 = sec[0];
     let s1 = sec[1];
-    let game_code = rd32(d, s0 + 0xAC);
-    let plausible = |money: u32, team_off: usize| money <= 999_999 && rd32(d, s1 + team_off) <= 6;
+    let game_code = le32(d, s0 + 0xAC);
+    let plausible = |money: u32, team_off: usize| money <= 999_999 && le32(d, s1 + team_off) <= 6;
     let game = if game_code == 1 {
         Game::FireRedLeafGreen
-    } else if game_code != 0 && plausible(rd32(d, s1 + 0x490) ^ game_code, 0x234) {
+    } else if game_code != 0 && plausible(le32(d, s1 + 0x490) ^ game_code, 0x234) {
         Game::Emerald
-    } else if plausible(rd32(d, s1 + 0x490), 0x234) {
+    } else if plausible(le32(d, s1 + 0x490), 0x234) {
         Game::RubySapphire
     } else {
         return None;
@@ -356,7 +353,7 @@ fn layout(d: &[u8]) -> Option<Layout> {
     let key = match game {
         Game::RubySapphire => 0,
         Game::Emerald => game_code,
-        Game::FireRedLeafGreen => rd32(d, s0 + 0xF20),
+        Game::FireRedLeafGreen => le32(d, s0 + 0xF20),
     };
     Some(Layout { sec, game, key })
 }
@@ -434,17 +431,17 @@ struct MonData {
 impl MonData {
     fn read(l: &Layout, d: &[u8], addr: usize, party: bool) -> Self {
         let head = l.read(d, addr, if party { 100 } else { 80 });
-        let pid = rd32(&head, 0);
-        let k = pid ^ rd32(&head, 4);
+        let pid = le32(&head, 0);
+        let k = pid ^ le32(&head, 4);
         let mut data = [0u8; 48];
         for i in 0..12 {
-            let w = rd32(&head, 32 + i * 4) ^ k;
+            let w = le32(&head, 32 + i * 4) ^ k;
             data[i * 4..i * 4 + 4].copy_from_slice(&w.to_le_bytes());
         }
         Self { head, data }
     }
     fn pid(&self) -> u32 {
-        rd32(&self.head, 0)
+        le32(&self.head, 0)
     }
     fn get(&self, sub: usize, off: usize, size: usize) -> u32 {
         let o = sub_offset(self.pid(), sub) + off;
@@ -464,9 +461,9 @@ impl MonData {
     fn seal(&mut self) {
         let sum = self.calc_checksum();
         self.head[28..30].copy_from_slice(&sum.to_le_bytes());
-        let k = self.pid() ^ rd32(&self.head, 4);
+        let k = self.pid() ^ le32(&self.head, 4);
         for i in 0..12 {
-            let w = rd32(&self.data, i * 4) ^ k;
+            let w = le32(&self.data, i * 4) ^ k;
             self.head[32 + i * 4..36 + i * 4].copy_from_slice(&w.to_le_bytes());
         }
     }
@@ -477,7 +474,7 @@ impl MonData {
         (self.pid() % 25) as usize
     }
     fn shines(&self, pid: u32) -> bool {
-        let t = rd32(&self.head, 4);
+        let t = le32(&self.head, 4);
         (t >> 16 ^ t & 0xFFFF ^ pid >> 16 ^ pid & 0xFFFF) < 8
     }
     /// Gives the Pokémon another personality value; the order of its data depends on it.
@@ -492,7 +489,7 @@ impl MonData {
     /// A personality value with this nature that is shiny or not. Its low byte, which has the
     /// gender and the ability, stays, and so does an Unown's letter.
     fn find_pid(&self, nature: usize, shiny: bool) -> Option<u32> {
-        let (pid, t) = (self.pid(), rd32(&self.head, 4));
+        let (pid, t) = (self.pid(), le32(&self.head, 4));
         let letter = |p: u32| (p >> 24 & 3) << 6 | (p >> 16 & 3) << 4 | (p >> 8 & 3) << 2 | p & 3;
         let unown = self.species() == 201;
         let fits = |p: &u32| (p % 25) as usize == nature && self.shines(*p) == shiny && (!unown || letter(*p) % 28 == letter(pid) % 28);
@@ -794,7 +791,7 @@ fn mon_view(b: &mut Builder, l: &Layout, d: &[u8], addr: usize, party: bool, ptr
     let t = tables();
     let md = MonData::read(l, d, addr, party);
     let species = md.species();
-    if species == 0 || md.pid() == 0 && rd32(&md.head, 4) == 0 {
+    if species == 0 || md.pid() == 0 && le32(&md.head, 4) == 0 {
         return None;
     }
     let ok = md.checksum_ok();

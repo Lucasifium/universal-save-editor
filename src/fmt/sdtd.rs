@@ -12,6 +12,7 @@
 //! Layout facts from 7daystodie-SaveDoctor by gamerpaddy (Unlicense) and 7D2DProfileEditor by
 //! RussDev7 (GPL-3.0); the code here is written fresh.
 
+use super::bytes::{i32_at, u16_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use serde_json::Value;
@@ -28,14 +29,6 @@ const ATTRIBUTES: [(&str, &str); 5] =
     [("attperception", "Perception"), ("attstrength", "Strength"), ("attfortitude", "Fortitude"), ("attagility", "Agility"), ("attintellect", "Intellect")];
 /// Highest player level the game allows.
 pub const MAX_LEVEL: i64 = 300;
-
-fn u16_at(d: &[u8], o: usize) -> Option<u16> {
-    d.get(o..o + 2).map(|b| u16::from_le_bytes([b[0], b[1]]))
-}
-
-fn i32_at(d: &[u8], o: usize) -> Option<i32> {
-    d.get(o..o + 4).map(|b| i32::from_le_bytes([b[0], b[1], b[2], b[3]]))
-}
 
 fn read7(d: &[u8], mut p: usize) -> Option<(usize, usize)> {
     let mut v = 0usize;

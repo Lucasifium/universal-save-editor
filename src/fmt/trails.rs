@@ -10,6 +10,7 @@
 //! Field positions follow the notes of Trails Save Editor (Kolendi, MIT) and TrailsintheSky1stChapter
 //! (turtle-insect, GPL-3.0).
 
+use super::bytes::le32;
 use super::fields::{Builder, Checksum, Kind};
 use super::trails_items::{DAYBREAK as DAYBREAK_ITEMS, DAYBREAK_2 as DAYBREAK_2_ITEMS, HORIZON as HORIZON_ITEMS, SKY_1ST as SKY_ITEMS, SKY_2ND as SKY_2ND_ITEMS};
 use crate::tree::TreeDoc;
@@ -168,16 +169,12 @@ fn pack_2nd(file: &[u8], plain: &[u8]) -> Vec<u8> {
     out
 }
 
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes(d[at..at + 4].try_into().unwrap())
-}
-
 fn crc(d: &[u8]) -> u32 {
     super::crc32_raw((d.len() - 12) as u32, &d[12..])
 }
 
 fn game(d: &[u8]) -> Option<&'static Game> {
-    GAMES.iter().find(|g| d.len() == g.size && u32_at(d, 8) == crc(d))
+    GAMES.iter().find(|g| d.len() == g.size && le32(d, 8) == crc(d))
 }
 
 #[cfg(test)]
@@ -218,7 +215,7 @@ fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
         // The game hands this holo core over when level 3 is reached; one in use has a count of 0 and its marks.
         let (_, _, third, core) = ALIGNMENT[i];
         let at = g.items + core * 4;
-        if u32::from(n) >= third && u32_at(d, at) == 0 {
+        if u32::from(n) >= third && le32(d, at) == 0 {
             (d[at], d[at + 1]) = (1, 2);
         }
     }
@@ -237,7 +234,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Party", "Mira"], g.sepith + 0x20, Kind::U32, 0, MIRA_CAP);
     for &(name, at, most) in g.coins {
         // Some saves hold more than the limit here, which is only what is known to be safe.
-        b.ranged(&["Party", name], g.sepith + at, Kind::U32, 0, most.max(u32_at(d, g.sepith + at).into()));
+        b.ranged(&["Party", name], g.sepith + at, Kind::U32, 0, most.max(le32(d, g.sepith + at).into()));
     }
     b.named(&["Party", "Difficulty"], g.difficulty, Kind::U8, if g.kind == SKY_2ND { DIFFICULTY_2ND } else { DIFFICULTY });
     if ![SKY_1ST, SKY_2ND].contains(&g.kind) {
@@ -246,7 +243,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
     }
     if daybreak {
         for (i, (name, most, _, _)) in ALIGNMENT.into_iter().enumerate() {
-            let now = u32_at(d, ALIGNMENT_AT + i * 4);
+            let now = le32(d, ALIGNMENT_AT + i * 4);
             if now >> 16 == 0x4000 {
                 b.count(&["Alignment", name], i64::from(now & 0xFFFF), 0, most, format!("L{i}"));
             }
@@ -265,7 +262,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
         if d[at] == 0 {
             continue;
         }
-        let v = |i: usize| i64::from(u32_at(d, at + i * 4));
+        let v = |i: usize| i64::from(le32(d, at + i * 4));
         b.info(&["Characters", name, "Level"], v(0));
         b.ranged(&["Characters", name, "Experience"], at + 4, Kind::U32, 0, top * (top + 3) * rate);
         b.ranged(&["Characters", name, "HP"], at + 8, Kind::U32, 0, v(3));
@@ -368,9 +365,9 @@ mod tests {
             assert!(doc.set("/Items/Supplies/Tear Balm", Value::from(100)).is_err());
             assert!(doc.set(&format!("/Characters/{first}/HP"), Value::from(701)).is_err());
             let out = doc.to_bytes().unwrap();
-            assert_eq!((out.len(), u32_at(&out, 8)), (g.size, crc(&out)));
-            assert_eq!(u32_at(&out, g.difficulty), if g.kind == SKY_2ND { 0x4000_0005 } else { 0x4000_0004 });
-            assert_eq!(u32_at(&out, g.items + 6 * 4), if daybreak { 0x0208 } else { 0x1_0008 }, "marked as known");
+            assert_eq!((out.len(), le32(&out, 8)), (g.size, crc(&out)));
+            assert_eq!(le32(&out, g.difficulty), if g.kind == SKY_2ND { 0x4000_0005 } else { 0x4000_0004 });
+            assert_eq!(le32(&out, g.items + 6 * 4), if daybreak { 0x0208 } else { 0x1_0008 }, "marked as known");
             assert_eq!(*parse(&out).unwrap().view, *doc.view);
         }
     }
@@ -393,7 +390,7 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert!(out.ends_with(b"picturetext"));
         let again = unpack_2nd(&out).unwrap();
-        assert_eq!((again.len(), u32_at(&again, 8)), (plain.len(), crc(&again)));
+        assert_eq!((again.len(), le32(&again, 8)), (plain.len(), crc(&again)));
         assert_eq!(*parse(&out).unwrap().view, *doc.view);
         file[16] ^= 1;
         assert!(parse(&file).is_err());
@@ -408,14 +405,14 @@ mod tests {
         doc.set("/Alignment/Chaos", 30.into()).unwrap();
         assert!(doc.set("/Alignment/Chaos", 76.into()).is_err());
         let out = doc.to_bytes().unwrap();
-        assert_eq!(u32_at(&out, ALIGNMENT_AT), 0x4000_003B);
-        assert_eq!((u32_at(&out, g.items + 3301 * 4), u32_at(&out, g.items + 3303 * 4)), (0, 0x0201));
+        assert_eq!(le32(&out, ALIGNMENT_AT), 0x4000_003B);
+        assert_eq!((le32(&out, g.items + 3301 * 4), le32(&out, g.items + 3303 * 4)), (0, 0x0201));
         let mut d = sample(g);
         d[g.items + 3303 * 4 + 1] = 2;
         fix(&mut d);
         let mut doc = parse(&d).unwrap();
         doc.set("/Alignment/Chaos", 60.into()).unwrap();
-        assert_eq!(u32_at(&doc.to_bytes().unwrap(), g.items + 3303 * 4), 0x0200, "in use already");
+        assert_eq!(le32(&doc.to_bytes().unwrap(), g.items + 3303 * 4), 0x0200, "in use already");
     }
 
     #[test]

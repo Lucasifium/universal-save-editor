@@ -9,15 +9,8 @@
 //!
 //! Layout ported from LSLib (Norbyte, MIT): `LSFCommon.cs`, `LSFReader.cs`.
 
+use super::bytes::{i32_at, u32_at};
 use super::lspk;
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    u32_at(d, at).map(|v| v as i32)
-}
 
 /// Header facts: where the size pairs are and how long the header is.
 struct Head {

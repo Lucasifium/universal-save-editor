@@ -35,6 +35,7 @@
 //! protobuf (every length around them is written again). The save is then stored uncompressed
 //! in the package; every other resource is copied unchanged.
 
+use super::bytes::u32_at;
 use super::dbpf::qfs;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
@@ -432,10 +433,6 @@ fn put_skills(body: &[u8], learnt: &HashMap<usize, Vec<(u64, u8)>>) -> Option<Ve
 /// The level a skill is at with `points` (1 to 10).
 pub fn level(points: f32) -> u8 {
     LEVELS.iter().filter(|&&t| points >= t).count().max(1) as u8
-}
-
-fn u32_at(d: &[u8], o: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(o..o.checked_add(4)?)?.try_into().ok()?))
 }
 
 struct Entry {

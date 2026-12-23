@@ -12,6 +12,7 @@
 //! definitions (facts only), checked on real Fallout 3 and New Vegas saves.
 
 use super::bethesda::HeaderText;
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
@@ -48,10 +49,6 @@ pub const SKILLS_FO3: &[(usize, &str)] = &[
 
 pub fn looks(d: &[u8]) -> bool {
     d.starts_with(MAGIC)
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
 }
 
 /// A cursor over the `|`-separated header fields.

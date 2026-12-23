@@ -11,6 +11,7 @@
 //!
 //! The opened data is the header followed by the decompressed stream.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -83,22 +84,18 @@ fn lz4_into(out: &mut Vec<u8>, src: &[u8]) -> Option<()> {
     Some(())
 }
 
-fn u32at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
 /// The header and the decompressed stream of a career file, checked block by block.
 pub fn open(data: &[u8]) -> Option<Vec<u8>> {
-    if data.len() < 12 || !matches!(u32at(data, 0)?, 4 | 7) || ![CAREER_TAG, GARAGE_TAG].iter().any(|t| data[4..8] == t[..]) {
+    if data.len() < 12 || !matches!(u32_at(data, 0)?, 4 | 7) || ![CAREER_TAG, GARAGE_TAG].iter().any(|t| data[4..8] == t[..]) {
         return None;
     }
     let mut out = data[..12].to_vec();
-    let checked = u32at(data, 0)? == 7;
+    let checked = u32_at(data, 0)? == 7;
     let mut stream = Vec::new();
     let mut p = 12;
     while p < data.len() {
-        let csize = u32at(data, p)? as usize;
-        let crc = if checked { Some(u32at(data, p + 4)?) } else { None };
+        let csize = u32_at(data, p)? as usize;
+        let crc = if checked { Some(u32_at(data, p + 4)?) } else { None };
         p += if checked { 8 } else { 4 };
         let before = stream.len();
         lz4_into(&mut stream, data.get(p..p + csize)?)?;
@@ -115,7 +112,7 @@ pub fn open(data: &[u8]) -> Option<Vec<u8>> {
 pub fn pack(plain: &[u8]) -> Result<Vec<u8>, String> {
     let (head, stream) = plain.split_at(12.min(plain.len()));
     let mut out = head.to_vec();
-    let checked = u32at(head, 0) != Some(4);
+    let checked = u32_at(head, 0) != Some(4);
     for chunk in stream.chunks(BLOCK) {
         let comp = lz4_flex::block::compress(chunk);
         out.extend_from_slice(&(comp.len() as u32).to_le_bytes());
@@ -128,7 +125,7 @@ pub fn pack(plain: &[u8]) -> Result<Vec<u8>, String> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() > 20 && matches!(u32at(d, 0), Some(4 | 7)) && (d.get(4..8) == Some(CAREER_TAG) || d.get(4..8) == Some(GARAGE_TAG))
+    d.len() > 20 && matches!(u32_at(d, 0), Some(4 | 7)) && (d.get(4..8) == Some(CAREER_TAG) || d.get(4..8) == Some(GARAGE_TAG))
 }
 
 fn fame_at(d: &[u8]) -> Option<usize> {
@@ -147,7 +144,7 @@ fn fame_at(d: &[u8]) -> Option<usize> {
 fn garage(d: &[u8]) -> Result<TreeDoc, String> {
     let find = |what: &[u8], from: usize, to: usize| d.get(from..to)?.windows(what.len()).position(|w| w == what).map(|i| from + i);
     let text = |at: usize| {
-        let n = u32at(d, at)? as usize;
+        let n = u32_at(d, at)? as usize;
         Some((String::from_utf8_lossy(d.get(at + 4..(at + 4).checked_add(n)?)?).to_string(), at + 4 + n))
     };
     let mut b = Builder::new(d);
@@ -188,7 +185,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return garage(d);
     }
     let bad = || "unexpected Wreckfest career layout".to_string();
-    let n = u32at(d, 12).ok_or_else(bad)? as usize;
+    let n = u32_at(d, 12).ok_or_else(bad)? as usize;
     let name = String::from_utf8_lossy(d.get(16..16 + n).ok_or_else(bad)?).to_string();
     let p = 16 + n;
     let mut b = Builder::new(d);
@@ -234,7 +231,7 @@ mod tests {
         t.set("/Driver/Credits", serde_json::Value::from(99_999_999)).unwrap();
         let out = pack(&t.to_bytes().unwrap()).unwrap();
         let again = open(&out).unwrap();
-        assert_eq!(u32at(&again, 16 + 6), Some(99_999_999));
+        assert_eq!(u32_at(&again, 16 + 6), Some(99_999_999));
     }
 
     #[test]
@@ -243,12 +240,12 @@ mod tests {
         let mut plain = open(&file).unwrap();
         plain[0] = 4;
         let old = pack(&plain).unwrap();
-        assert_eq!(u32at(&old, 12).unwrap() as usize, old.len() - 16, "one block, no checksum");
+        assert_eq!(u32_at(&old, 12).unwrap() as usize, old.len() - 16, "one block, no checksum");
         assert_eq!(open(&old).unwrap(), plain);
         let mut t = parse(&plain).unwrap();
         t.set("/Driver/Credits", serde_json::Value::from(1_234_567)).unwrap();
         let again = open(&pack(&t.to_bytes().unwrap()).unwrap()).unwrap();
-        assert_eq!(u32at(&again, 16 + 6), Some(1_234_567));
+        assert_eq!(u32_at(&again, 16 + 6), Some(1_234_567));
         let mut cut = old.clone();
         cut.pop();
         assert!(open(&cut).is_none());

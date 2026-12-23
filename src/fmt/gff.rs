@@ -14,12 +14,9 @@
 //! bigger values in the field data block at the slot's offset, a struct is its index and a
 //! list is an offset into the list indices (a count and struct indices).
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Kind};
 use serde_json::Value;
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 /// One GFF inside a file (`base` is where it starts; all offsets below are absolute).
 #[derive(Clone, Copy)]

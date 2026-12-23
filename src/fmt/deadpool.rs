@@ -2,6 +2,7 @@
 //! each behind a SHA-1 of what it holds, and in the inner one the numbered settings of an Unreal
 //! Engine 3 profile. One setting is the points to spend, another lists everything bought by name.
 
+use super::bytes::{size_at, u32_be_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -75,28 +76,20 @@ const ABILITIES: [(&str, &str); 20] = [
 
 const SPECIAL: [(&str, &str); 2] = [(tx("Flaming pistol shots"), "WuPistolFlamingShots"), (tx("Charged pulse rifle shots"), "WuPulseRifleChargeActivate")];
 
-fn little(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
-
-fn big(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_be_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
-
 fn unpack(d: &[u8], size: usize) -> Option<Vec<u8>> {
     super::lzo1x::decompress(d, size).filter(|out| size <= MOST && out.len() == size)
 }
 
 /// The settings, out of both packings.
 fn open(d: &[u8]) -> Option<Vec<u8>> {
-    if d.len() > MOST || little(d, SUM + 4)? != d.len().checked_sub(OUTER)? {
+    if d.len() > MOST || size_at(d, SUM + 4)? != d.len().checked_sub(OUTER)? {
         return None;
     }
-    let inner = unpack(&d[OUTER..], little(d, SUM).filter(|n| (INNER..=MOST).contains(n))?)?;
+    let inner = unpack(&d[OUTER..], size_at(d, SUM).filter(|n| (INNER..=MOST).contains(n))?)?;
     if Sha1::digest(&inner)[..] != d[..SUM] || Sha1::digest(&inner[SUM..])[..] != inner[..SUM] {
         return None;
     }
-    unpack(&inner[INNER..], big(&inner, SUM).map(|n| n as usize).filter(|n| *n <= MOST)?)
+    unpack(&inner[INNER..], u32_be_at(&inner, SUM).map(|n| n as usize).filter(|n| *n <= MOST)?)
 }
 
 fn pack(d: &[u8]) -> Option<Vec<u8>> {
@@ -115,14 +108,14 @@ fn close(open: &[u8]) -> Option<Vec<u8>> {
 fn settings(d: &[u8]) -> Option<Vec<(u32, u8, Range<usize>)>> {
     let mut at = 4;
     let mut out = vec![];
-    for _ in 0..big(d, 0)? {
-        let (id, kind) = (big(d, at + 1)?, *d.get(at + 5)?);
+    for _ in 0..u32_be_at(d, 0)? {
+        let (id, kind) = (u32_be_at(d, at + 1)?, *d.get(at + 5)?);
         let start = at + 6;
         let value = match kind {
             0 => start..start,
             1 | 5 | 7 => start..start + 4,
             2 | 3 => start..start + 8,
-            4 => start + 4..(start + 4).checked_add(big(d, start)? as usize)?,
+            4 => start + 4..(start + 4).checked_add(u32_be_at(d, start)? as usize)?,
             _ => return None,
         };
         // Who may see the setting stands behind it.
@@ -243,7 +236,7 @@ mod tests {
         assert_eq!(have[..4], ["WuKatanasDamageIncrease1", "SomethingElse", "WeaponDpSai", "WuSaiEffectIncrease1"]);
         have.sort_unstable();
         assert_eq!(have, ["SomethingElse", "WeaponDpSai", "WeaponDpShotgun", "WuKatanasDamageIncrease1", "WuKatanasDamageIncrease2", "WuSaiEffectIncrease1"]);
-        assert_eq!(big(&out, places(&out).unwrap().0).map(f32::from_bits), Some(20_000.0));
+        assert_eq!(u32_be_at(&out, places(&out).unwrap().0).map(f32::from_bits), Some(20_000.0));
         assert_eq!(settings(&out).unwrap().last().unwrap().2, out.len() - 5..out.len() - 1);
     }
 

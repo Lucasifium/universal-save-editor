@@ -2,6 +2,7 @@
 //! `.packed_data.bin`, holds thousands of small text files, one for every object of the world:
 //! the count, then a name with its length, a size and the text. One of them is the player.
 
+use super::bytes::size16_at;
 use super::text_values::{between, TextValues};
 use super::uprops::u32_at;
 use crate::i18n::tx;
@@ -28,10 +29,6 @@ struct Entry {
     data: Range<usize>,
 }
 
-fn u16_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u16::from_le_bytes(d.get(at..at + 2)?.try_into().ok()?) as usize)
-}
-
 /// Where the closing directory describes the part at `head`, counted from the directory's start.
 fn listed(tail: &[u8], head: usize) -> Option<usize> {
     let mut at = 0;
@@ -39,7 +36,7 @@ fn listed(tail: &[u8], head: usize) -> Option<usize> {
         if u32_at(tail, at + 42)? == head {
             return Some(at);
         }
-        at += 46 + u16_at(tail, at + 28)? + u16_at(tail, at + 30)? + u16_at(tail, at + 32)?;
+        at += 46 + size16_at(tail, at + 28)? + size16_at(tail, at + 30)? + size16_at(tail, at + 32)?;
     }
     None
 }
@@ -48,11 +45,11 @@ fn listed(tail: &[u8], head: usize) -> Option<usize> {
 fn world(d: &[u8]) -> Option<Entry> {
     let mut at = 0;
     while d.get(at..at + 4)? == b"PK\x03\x04" {
-        let start = at.checked_add(LOCAL + u16_at(d, at + 26)? + u16_at(d, at + 28)?)?;
+        let start = at.checked_add(LOCAL + size16_at(d, at + 26)? + size16_at(d, at + 28)?)?;
         let end = start.checked_add(u32_at(d, at + 18)?).filter(|e| *e <= d.len())?;
         if d.get(at + LOCAL..at + LOCAL + PART.len()) == Some(PART) {
             // Packed the usual way, with the sizes in front.
-            let plain = u16_at(d, at + 6)? & 9 == 0 && u16_at(d, at + 8) == Some(8);
+            let plain = size16_at(d, at + 6)? & 9 == 0 && size16_at(d, at + 8) == Some(8);
             let tail = &d[end..];
             let close = tail.len().checked_sub(CLOSE)?;
             let whole = tail[close..].starts_with(b"PK\x05\x06") && u32_at(tail, close + 16) == Some(end);

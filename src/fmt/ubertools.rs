@@ -7,6 +7,7 @@
 //! Medal of Honor puts a kind in front of every value too, and packs the file with LZO behind
 //! the letters `CSVG` and the unpacked size.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -77,10 +78,6 @@ const MEDAL_AMMO: [(&str, &str); 11] = [
     ("asmokegrenade", tx("German smoke grenades")),
     ("riflegrenade", tx("Rifle grenades")),
 ];
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 fn float(d: &[u8], at: usize) -> Option<f32> {
     u32_at(d, at).map(f32::from_bits).filter(|v| (0.0..=9999.0).contains(v))

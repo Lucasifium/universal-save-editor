@@ -13,6 +13,7 @@
 //! 0x8E, aspiration score at 0x14C. Offsets from the ModTheSims wiki and SimPE (GPL-2.0-or-later),
 //! checked on a public neighbourhood. Sim names are in other files, so Sims are listed by id.
 
+use super::bytes::{i32_at, u16_at};
 use super::dbpf::{self, flat_entries};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -48,14 +49,6 @@ pub fn flatten(d: &[u8]) -> Option<Vec<u8>> {
 
 pub fn looks(d: &[u8]) -> bool {
     flat_entries(d).is_some_and(|e| e.iter().any(|f| f.key[0] == FAMI))
-}
-
-fn u16_at(d: &[u8], o: usize) -> Option<u16> {
-    Some(u16::from_le_bytes(d.get(o..o + 2)?.try_into().ok()?))
-}
-
-fn i32_at(d: &[u8], o: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(o..o + 4)?.try_into().ok()?))
 }
 
 /// The family's name: after the 64-byte file name, `FD FF`, a count, then per string a language

@@ -12,6 +12,7 @@ use serde_json::{Map, Value};
 use std::collections::HashMap;
 use std::io::{Read, Write};
 use std::sync::Arc;
+use super::bytes::u32_at;
 
 pub const KIND: &str = "Legend of Grimrock save";
 
@@ -24,10 +25,6 @@ pub struct Packed {
 
 pub fn maybe(d: &[u8]) -> bool {
     d.len() > 64 && d.starts_with(b"GRIM")
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 fn f64_at(d: &[u8], at: usize) -> Option<f64> {

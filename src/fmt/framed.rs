@@ -21,6 +21,7 @@
 //! - Disney Infinity, Mercenaries 2, Neverend, Deep Sky Derelicts: see the modules named after them.
 //! - Punch Club 2: XOR with a key text over a tree of values (see `gk`).
 
+use super::bytes::size_at;
 use super::wasteland3::{lzf_compress, lzf_inflate};
 use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};
 use md5::{Digest, Md5};
@@ -222,20 +223,16 @@ struct Parts {
     part: std::ops::Range<usize>,
 }
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    super::spans::u32_at(d, at).map(|n| n as usize)
-}
-
 fn gotham_parts(d: &[u8]) -> Option<Parts> {
     let first = memchr::memmem::find(d.get(..1 << 16).unwrap_or(d), HEROES)?;
     let table = first.checked_sub(4).filter(|t| *t > 8)?;
     let (mut at, mut heroes, mut sizes) = (first, None, vec![]);
-    for _ in 0..u32_at(d, table).filter(|n| (1..100).contains(n))? {
-        let end = at.checked_add(4 + u32_at(d, at)?)?;
+    for _ in 0..size_at(d, table).filter(|n| (1..100).contains(n))? {
+        let end = at.checked_add(4 + size_at(d, at)?)?;
         if d.get(at..end)? == HEROES {
             heroes = Some((sizes.len(), end));
         }
-        sizes.push(u32_at(d, end).filter(|n| *n <= d.len())?);
+        sizes.push(size_at(d, end).filter(|n| *n <= d.len())?);
         at = end + 4;
     }
     let (nth, size_at) = heroes?;

@@ -3,6 +3,7 @@
 //! a whole number takes only as many bytes as it needs, so every number is widened for editing and
 //! packed again on save. The rest of the file, which never changes its size, is filled with "i".
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -22,10 +23,6 @@ fn crc(parts: &[&[u8]]) -> u32 {
 
 fn id(name: &str) -> u32 {
     crc(&[name.as_bytes()])
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
 }
 
 /// The size of everything before the filling.

@@ -2,6 +2,7 @@
 //! and the name of their model come first, so everything after them moves with their length.
 //! Places, names and limits from game-tools-collection (MIT).
 
+use super::bytes::size_be_at;
 use super::fields::{Builder, Checksum, Choices, Kind};
 use crate::tree::TreeDoc;
 use std::sync::{Arc, OnceLock};
@@ -71,13 +72,9 @@ struct Head {
     base: usize,
 }
 
-fn long(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_be_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
-}
-
 fn head(d: &[u8]) -> Option<Head> {
-    let first = long(d, 0).filter(|n| *n <= 256)?;
-    let second = long(d, first + 0x10).filter(|n| *n <= 256)?;
+    let first = size_be_at(d, 0).filter(|n| *n <= 256)?;
+    let second = size_be_at(d, first + 0x10).filter(|n| *n <= 256)?;
     let base = first + second;
     if d.len() != REST + base {
         return None;
@@ -87,15 +84,15 @@ fn head(d: &[u8]) -> Option<Head> {
     let text = |at: usize, n: usize| std::str::from_utf8(&d[at..at + n]).ok().map(|s| s.chars().map(plain).collect());
     let h = Head { name: text(4, first)?, model: text(first + 0x14, second)?, looks: first, base };
     let swords = (0..SWORDS.len()).all(|i| d[base + SWORD + i * SWORD_SIZE] <= 1);
-    (swords && long(d, first + 8)? <= 1 && long(d, first + 12)? <= 5 && long(d, base + 0x38)? <= 2).then_some(h)
+    (swords && size_be_at(d, first + 8)? <= 1 && size_be_at(d, first + 12)? <= 5 && size_be_at(d, base + 0x38)? <= 2).then_some(h)
 }
 
 /// The hearts and magic a class has on top of what the save counts.
 fn extra(d: &[u8], h: &Head) -> (i64, i64) {
-    if long(d, h.base + 0x38) == Some(2) {
+    if size_be_at(d, h.base + 0x38) == Some(2) {
         return (0, 0);
     }
-    match long(d, h.looks + 12).unwrap_or(0) / 2 {
+    match size_be_at(d, h.looks + 12).unwrap_or(0) / 2 {
         0 => (2, 0),
         1 => (1, 1),
         _ => (0, 2),
@@ -108,7 +105,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let byte = |off: usize| i64::from(d[at(off)]);
     let mut b = Builder::new(d);
     b.big_endian = true;
-    let kind = long(d, h.looks + 12)?;
+    let kind = size_be_at(d, h.looks + 12)?;
     b.info(&["Status", "Name"], h.name.clone());
     if !h.model.is_empty() {
         b.info(&["Status", "Model"], h.model.clone());

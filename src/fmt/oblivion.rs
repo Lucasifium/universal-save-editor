@@ -18,6 +18,7 @@
 //! 0x0000000F. The record layout of the NPC change record follows the community documentation
 //! of the format (Wrye Bash, GPL-3.0); the gold entry was found on public saves.
 
+use super::bytes::{u16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::{HashMap, HashSet};
@@ -357,14 +358,6 @@ struct Bag {
     stacks: Vec<Stack>,
     count_at: usize,
     end: usize,
-}
-
-fn u16_at(d: &[u8], i: usize) -> Option<u16> {
-    d.get(i..i + 2).map(|b| u16::from_le_bytes([b[0], b[1]]))
-}
-
-fn u32_at(d: &[u8], i: usize) -> Option<u32> {
-    d.get(i..i + 4).map(|b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]))
 }
 
 /// Reads one properties list (a u16 count of flagged values). Returns how many items it

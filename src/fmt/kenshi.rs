@@ -7,6 +7,7 @@ mod world;
 pub use bags::left_over;
 pub use world::{subjects, Subject};
 
+use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
@@ -231,10 +232,6 @@ fn by_id(recs: &[Rec]) -> Ids<'_> {
 fn platoon(d: &[u8]) -> Option<Vec<Rec>> {
     let (recs, end) = records(d)?;
     (end == d.len() && recs.iter().any(|x| x.kind == SQUAD)).then_some(recs)
-}
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
 }
 
 /// A text as the file keeps it.

@@ -10,6 +10,7 @@
 //! The player is in the level that never unloads ("persistent"), once for each city visited.
 //! The numbers are changed in place. A copy in another city follows when it held the same value.
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};
@@ -22,13 +23,9 @@ const MAGIC: &[u8] = b"GEVASEND";
 /// Real saves unpack to 8 MB at the end of the game.
 const MAX_SIZE: usize = 256 << 20;
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
-
 /// An 8-bit Unreal string at `at`, and where the next value starts. (A wide one reads as "".)
 fn text(d: &[u8], at: usize) -> Option<(&str, usize)> {
-    let n = u32_at(d, at)? as u32 as i32;
+    let n = size_at(d, at)? as u32 as i32;
     if n < 0 {
         let end = (at + 4).checked_add((n.unsigned_abs() as usize).saturating_mul(2))?;
         return (end <= d.len()).then_some(("", end));
@@ -45,7 +42,7 @@ fn header(d: &[u8]) -> Option<(usize, usize)> {
     }
     let (engine, at) = text(d, 26)?;
     engine.starts_with("++UE4").then_some(())?;
-    Some((at + 4, u32_at(d, at)?))
+    Some((at + 4, size_at(d, at)?))
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -95,7 +92,7 @@ fn tag(d: &[u8], at: usize) -> Option<Tag<'_>> {
         return None;
     }
     let (kind, at) = text(d, at)?;
-    let size = u32_at(d, at)?;
+    let size = size_at(d, at)?;
     let mut at = at + 8;
     let mut inner = "";
     match kind {
@@ -144,7 +141,7 @@ fn structs(d: &[u8], t: Tag) -> Vec<usize> {
     // The array has one tag of its own for all its structures.
     let Some(all) = tag(d, t.at + 4) else { return out };
     let mut at = all.at;
-    for _ in 0..u32_at(d, t.at).unwrap_or(0) {
+    for _ in 0..size_at(d, t.at).unwrap_or(0) {
         let Some(next) = past(d, at).filter(|&n| n <= t.end) else { break };
         out.push(at);
         at = next;
@@ -155,8 +152,8 @@ fn structs(d: &[u8], t: Tag) -> Vec<usize> {
 /// An object kept inside a value: its number in the level's list, where its properties start
 /// when they are there, and where it ends.
 fn object(d: &[u8], at: usize) -> Option<(usize, Option<usize>, usize)> {
-    let id = u32_at(d, at)?;
-    match u32_at(d, at + 4)? {
+    let id = size_at(d, at)?;
+    match size_at(d, at + 4)? {
         0 => Some((id, None, at + 8)),
         // The size after it isn't always this object's own, so the end is read.
         1 => Some((id, Some(at + 12), past(d, at + 12)?)),
@@ -192,7 +189,7 @@ fn levels(d: &[u8]) -> Option<(&str, Vec<Level<'_>>)> {
     let set = find(d, top, "LevelsData").filter(|t| t.kind == "SetProperty")?;
     let mut at = set.at + 8;
     let mut out = vec![];
-    for _ in 0..u32_at(d, set.at + 4)? {
+    for _ in 0..size_at(d, set.at + 4)? {
         if at >= set.end {
             break;
         }
@@ -295,7 +292,7 @@ fn player(d: &[u8], level: &Level) -> Option<Vec<Found>> {
             continue;
         }
         let mut at = list.at + 4;
-        for _ in 0..u32_at(d, list.at).unwrap_or(0) {
+        for _ in 0..size_at(d, list.at).unwrap_or(0) {
             let Some((id, props, end)) = object(d, at) else { break };
             if end > list.end {
                 break;
@@ -335,7 +332,7 @@ pub fn parse(original: &[u8]) -> Result<TreeDoc, String> {
         }
         let top = match p[1] {
             "Level" => {
-                b.info(&p, u32_at(&d, *at).unwrap_or(0) as u64);
+                b.info(&p, size_at(&d, *at).unwrap_or(0) as u64);
                 continue;
             }
             "XP to spend" | "Shillings" => 999_999_999,
@@ -438,7 +435,7 @@ mod tests {
         assert_eq!(parse(&out).unwrap().view, doc.view);
         let d = unpack(&out).unwrap();
         let (_, all) = levels(&d).unwrap();
-        let value = |l: &Level, name: &str| player(&d, l).unwrap().iter().find(|f| f.path[1] == name).map(|f| u32_at(&d, f.at).unwrap());
+        let value = |l: &Level, name: &str| player(&d, l).unwrap().iter().find(|f| f.path[1] == name).map(|f| size_at(&d, f.at).unwrap());
         assert_eq!(all.iter().map(|l| (value(l, "Shillings"), value(l, "White Phosphorus"))).collect::<Vec<_>>(), [(Some(900), Some(50)), (Some(900), Some(8))]);
     }
 

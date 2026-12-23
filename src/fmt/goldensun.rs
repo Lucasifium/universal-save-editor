@@ -12,6 +12,7 @@
 //! tools (MIT); name tables from obababot's data; story event flags from Dyrati's Golden Sun
 //! password transfer script (MIT). Checked against sample saves.
 
+use super::bytes::{le16, le32};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use serde_json::Value;
@@ -98,14 +99,6 @@ pub struct Slot {
     pub date: u16,
 }
 
-fn u16_at(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
-
 /// Sum of the block's bytes after its header, as stored at offset 8.
 pub fn block_sum(d: &[u8], at: usize, size: usize) -> u16 {
     d[at + 16..at + size].iter().fold(0u16, |s, &b| s.wrapping_add(u16::from(b)))
@@ -117,9 +110,9 @@ fn slots_of(d: &[u8], g: Game) -> Vec<Slot> {
     let mut at = 0;
     while at + size <= g.end() {
         let h = &d[at..at + 16];
-        let date = u16_at(d, at + 0x36) & 0x7FFF;
-        if &h[..7] == b"CAMELOT" && h[7] <= 2 && u16_at(d, at + 8) == block_sum(d, at, size) && g.dates().iter().any(|x| x.0 == date) {
-            let s = Slot { file: h[7], at, count: u16_at(d, at + 10), date };
+        let date = le16(d, at + 0x36) & 0x7FFF;
+        if &h[..7] == b"CAMELOT" && h[7] <= 2 && le16(d, at + 8) == block_sum(d, at, size) && g.dates().iter().any(|x| x.0 == date) {
+            let s = Slot { file: h[7], at, count: le16(d, at + 10), date };
             match best.iter_mut().find(|b| b.file == s.file) {
                 Some(b) if b.count < s.count => *b = s,
                 Some(_) => {}
@@ -293,9 +286,9 @@ fn fix_djinn(out: &mut [u8], touched: &[usize], g: Game, size: usize) {
         for p in 0..g.members() {
             let r = party + PC * p;
             for e in 0..4 {
-                let owned = u32_at(out, r + 0xF8 + 4 * e);
+                let owned = le32(out, r + 0xF8 + 4 * e);
                 // A Djinni that isn't owned can't be set.
-                let set = u32_at(out, r + 0x108 + 4 * e) & owned;
+                let set = le32(out, r + 0x108 + 4 * e) & owned;
                 out[r + 0x108 + 4 * e..r + 0x10C + 4 * e].copy_from_slice(&set.to_le_bytes());
                 out[r + 0x118 + e] = owned.count_ones() as u8;
                 out[r + 0x11C + e] = set.count_ones() as u8;
@@ -307,7 +300,7 @@ fn fix_djinn(out: &mut [u8], touched: &[usize], g: Game, size: usize) {
             let who = out[base + 0x438 + g.shift() + j] as usize;
             if who < g.members() {
                 for (e, a) in all.iter_mut().enumerate() {
-                    *a |= u32_at(out, party + PC * who + 0xF8 + 4 * e);
+                    *a |= le32(out, party + PC * who + 0xF8 + 4 * e);
                 }
             }
         }
@@ -339,7 +332,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&[f, "Version"], lang);
         b.info(&[f, "Leader"], text(&d[base..base + 12], japanese));
         b.info(&[f, "Save count"], s.count);
-        let secs = u32_at(d, base + 0x244) / 60;
+        let secs = le32(d, base + 0x244) / 60;
         b.info(&[f, "Play time"], format!("{}:{:02}:{:02}", secs / 3600, secs / 60 % 60, secs % 60));
         b.ranged(&[f, "Coins"], base + 0x250, Kind::U32, 0, 99_999_999);
         if g == Game::GoldenSun {
@@ -368,7 +361,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.info(&path("Class"), class_name(g, d[r + 0x129]));
             b.ranged(&path("Level"), r + 0xF, Kind::U8, 1, 99);
             b.field(&path("Experience"), r + 0x124, Kind::U32);
-            let (max_hp, max_pp) = (u16_at(d, r + 0x34), u16_at(d, r + 0x36));
+            let (max_hp, max_pp) = (le16(d, r + 0x34), le16(d, r + 0x36));
             b.ranged(&path("HP"), r + 0x38, Kind::U16, 0, i64::from(max_hp));
             b.info(&path("Max HP"), max_hp);
             b.ranged(&path("PP"), r + 0x3A, Kind::U16, 0, i64::from(max_pp));
@@ -384,7 +377,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 b.ranged(&[f, "Party", m, "Base stats", k], r + off, kind, lo, hi);
             }
             for (k, off) in [("Attack", 0x3C), ("Defense", 0x3E), ("Agility", 0x40)] {
-                b.info(&[f, "Party", m, "Stats", k], u16_at(d, r + off));
+                b.info(&[f, "Party", m, "Stats", k], le16(d, r + off));
             }
             b.info(&[f, "Party", m, "Stats", "Luck"], d[r + 0x42]);
 
@@ -400,7 +393,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             // Items: the list has no gaps, so only the first empty place takes a new item.
             for j in 0..15 {
                 let at = r + 0xD8 + 2 * j;
-                let v = u16_at(d, at);
+                let v = le16(d, at);
                 let id = v & 0x1FF;
                 let key = format!("Slot {:02}", j + 1);
                 let ip = |k: &'static str| -> [&str; 6] { [f, "Party", m, "Items", key.as_str(), k] };
@@ -506,7 +499,7 @@ mod tests {
         doc.set("/File 1/Story/Beat Colosso", Value::from(1)).unwrap();
         doc.set("/File 1/Story/Hsu died", Value::from(0)).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!(u16_at(&out, at + 8), block_sum(&out, at, 0x1000));
+        assert_eq!(le16(&out, at + 8), block_sum(&out, at, 0x1000));
         // Beat Colosso (0x951): bit 1 of byte 0x40 + 0x12A; the party bits next to it untouched.
         assert_eq!(out[at + 0x10 + 0x40 + 0x12A], d[at + 0x10 + 0x40 + 0x12A] | 2);
         assert_eq!(out[at + 0x10 + 0x40 + 0x116], d[at + 0x10 + 0x40 + 0x116] & !(1 << 3));
@@ -550,12 +543,12 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
         let at = 3 * 0x1000;
-        assert_eq!(u16_at(&out, at + 8), block_sum(&out, at, 0x1000));
-        assert_eq!(u32_at(&out, at + 0x10 + 0x250), 1235);
+        assert_eq!(le16(&out, at + 8), block_sum(&out, at, 0x1000));
+        assert_eq!(le32(&out, at + 0x10 + 0x250), 1235);
         let r = at + 0x10 + 0x500;
-        assert_eq!(u16_at(&out, r + 0x18), 60);
-        assert_eq!(u16_at(&out, r + 0xDA), 181 | 29 << 11);
-        assert_eq!(u16_at(&out, r + 0xDC), 2);
+        assert_eq!(le16(&out, r + 0x18), 60);
+        assert_eq!(le16(&out, r + 0xDA), 181 | 29 << 11);
+        assert_eq!(le16(&out, r + 0xDC), 2);
         // Only the edited block changed.
         let changed: Vec<usize> = (0..out.len()).filter(|&i| out[i] != d[i]).collect();
         assert!(changed.iter().all(|&i| (at..at + 0x1000).contains(&i)));
@@ -568,12 +561,12 @@ mod tests {
         doc.set("/File 1/Party/Isaac/Djinn/Venus/Granite/Set", Value::from(1)).unwrap();
         doc.set("/File 1/Party/Isaac/Djinn/Mars/Forge/Set", Value::from(1)).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!(u32_at(&out, r + 0xF8), 0b111);
-        assert_eq!(u32_at(&out, r + 0x108), 0b011);
-        assert_eq!(u32_at(&out, r + 0x108 + 8), 0, "a Djinni that isn't owned stays unset");
+        assert_eq!(le32(&out, r + 0xF8), 0b111);
+        assert_eq!(le32(&out, r + 0x108), 0b011);
+        assert_eq!(le32(&out, r + 0x108 + 8), 0, "a Djinni that isn't owned stays unset");
         assert_eq!((out[r + 0x118], out[r + 0x11C], out[r + 0x11C + 2]), (3, 2, 0));
         assert_eq!(out[at + 0x10 + 0x18], 3);
-        assert_eq!(u16_at(&out, at + 8), block_sum(&out, at, 0x1000));
+        assert_eq!(le16(&out, at + 8), block_sum(&out, at, 0x1000));
     }
 
     #[test]
@@ -592,7 +585,7 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         let at = 4 * 0x3000;
         assert_eq!(out[at + 0x10 + 0x520 + PC * 4 + 0xF], 13);
-        assert_eq!(u16_at(&out, at + 8), block_sum(&out, at, 0x3000));
+        assert_eq!(le16(&out, at + 8), block_sum(&out, at, 0x3000));
         // A broken checksum hides that copy; other data isn't a Golden Sun save.
         d[at + 0x100] ^= 1;
         assert_eq!(scan(&d).unwrap().1.len(), 1);
@@ -653,7 +646,7 @@ mod tests {
             assert_eq!(g2, g);
             assert_eq!(slots2.len(), slots.len(), "{}", p.display());
             let size = g.block();
-            assert_eq!(u16_at(&out, s.at + 8), block_sum(&out, s.at, size));
+            assert_eq!(le16(&out, s.at + 8), block_sum(&out, s.at, size));
             assert!((0..out.len()).filter(|&i| out[i] != d[i]).all(|i| (s.at..s.at + size).contains(&i)), "{}", p.display());
             let back = parse(&out).unwrap();
             assert_eq!(back.view.pointer(&format!("{f}/Coins")).and_then(Value::as_u64), Some(new_coins));

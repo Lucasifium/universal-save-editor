@@ -14,6 +14,7 @@
 //! Mars: War Logs, Bound by Flame and The Technomancer are older games on the same engine. The
 //! first two have a header of 160 bytes, and all three keep the experience in `CharacterState`.
 
+use super::bytes::size_be_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use flate2::{read::GzDecoder, write::GzEncoder, Compression};
@@ -47,17 +48,13 @@ pub struct Packed {
     file: Arc<Vec<u8>>,
 }
 
-fn be32(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_be_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
-}
-
 pub fn maybe(d: &[u8]) -> bool {
     layout(d).is_some()
 }
 
 pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
     let (gz, len_at) = layout(d)?;
-    let end = gz.checked_add(be32(d, len_at)?)?;
+    let end = gz.checked_add(size_be_at(d, len_at)?)?;
     if end > d.len() {
         return None;
     }
@@ -106,24 +103,24 @@ struct Pssg<'a> {
 
 impl<'a> Pssg<'a> {
     fn open(d: &'a [u8]) -> Option<Self> {
-        let n_nodes = be32(d, 12)?;
+        let n_nodes = size_be_at(d, 12)?;
         if n_nodes > 4096 {
             return None;
         }
         let (mut nodes, mut attrs) = (HashMap::new(), HashMap::new());
         let mut p = 16;
         let name = |p: usize| -> Option<(&'a str, usize)> {
-            let n = be32(d, p + 4)?;
+            let n = size_be_at(d, p + 4)?;
             Some((std::str::from_utf8(d.get(p + 8..p + 8 + n)?).ok()?, p + 8 + n))
         };
         for _ in 0..n_nodes {
-            let id = be32(d, p)? as u32;
+            let id = size_be_at(d, p)? as u32;
             let (nm, q) = name(p)?;
             nodes.insert(id, nm);
-            let ac = be32(d, q)?;
+            let ac = size_be_at(d, q)?;
             p = q + 4;
             for _ in 0..ac.min(4096) {
-                let aid = be32(d, p)? as u32;
+                let aid = size_be_at(d, p)? as u32;
                 let (an, q) = name(p)?;
                 attrs.insert(aid, an);
                 p = q;
@@ -133,9 +130,9 @@ impl<'a> Pssg<'a> {
     }
 
     fn node(&self, at: usize, limit: usize) -> Option<Node> {
-        let id = be32(self.d, at)? as u32;
-        let size = be32(self.d, at + 4)?;
-        let ah = be32(self.d, at + 8)?;
+        let id = size_be_at(self.d, at)? as u32;
+        let size = size_be_at(self.d, at + 4)?;
+        let ah = size_be_at(self.d, at + 8)?;
         let end = (at + 8).checked_add(size)?;
         let attrs_end = (at + 12).checked_add(ah)?;
         if !self.nodes.contains_key(&id) || end > limit || attrs_end > end {
@@ -163,8 +160,8 @@ impl<'a> Pssg<'a> {
     fn attr(&self, n: Node, want: &str) -> Option<&'a [u8]> {
         let mut p = n.at + 12;
         while p + 8 <= n.attrs_end {
-            let aid = be32(self.d, p)? as u32;
-            let size = be32(self.d, p + 4)?;
+            let aid = size_be_at(self.d, p)? as u32;
+            let size = size_be_at(self.d, p + 4)?;
             let v = self.d.get(p + 8..p + 8 + size)?;
             if self.attrs.get(&aid).copied() == Some(want) {
                 return Some(v);
@@ -370,7 +367,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
     if let Some(g) = state.and_then(|s| p.kids(s).into_iter().find(|k| p.name(*k) == "GAMEACTOR")) {
         let (lv, strings) = leaves(&p, g);
-        let version = lv.iter().find(|l| l.0 == "GameStateClassVersion").and_then(|l| be32(d, l.2));
+        let version = lv.iter().find(|l| l.0 == "GameStateClassVersion").and_then(|l| size_be_at(d, l.2));
         older = version.and_then(|v| OLDER.iter().find(|o| v <= o.0 as usize)).map(|o| o.1);
         if let Some((_, k)) = strings.iter().find(|s| s.0 == "LevelName") {
             if let Some(a) = p.text(*k, "Value") {

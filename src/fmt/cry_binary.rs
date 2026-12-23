@@ -16,6 +16,7 @@
 //! The Sniper Ghost Warrior games from the third on write a longer child count as a plain u16.
 //! Distances count nodes, so a node may change its size without touching any other.
 
+use super::bytes::size16_at;
 use super::spans::u32_at;
 use crate::tree::{round_f32, Backend, TreeDoc};
 use serde_json::{json, Map, Value};
@@ -38,10 +39,6 @@ const FAR_SET: usize = 1023;
 const ZERO: u8 = 19;
 const NONE: u32 = u32::MAX;
 const LONGEST: usize = 256;
-
-fn u16_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u16::from_le_bytes(d.get(at..at.checked_add(2)?)?.try_into().ok()?) as usize)
-}
 
 /// Does the trailer begin as it should? Mooncrash and later versions of Prey write 1, not 0.
 pub fn marked(trailer: &[u8]) -> bool {
@@ -126,7 +123,7 @@ fn number(d: &[u8], at: &mut usize) -> Option<usize> {
         }
         _ => {
             *at += 2;
-            (b & 63) << 16 | u16_at(d, *at - 2)?
+            (b & 63) << 16 | size16_at(d, *at - 2)?
         }
     })
 }
@@ -158,8 +155,8 @@ impl Doc {
         let texts = texts(body, &mut at, n[4], n[5])?;
         let entries = at + 3 * n[6];
         let set = |i: usize| {
-            let from = u16_at(body, at + n[6] + 2 * i)?;
-            let entry = |k| u16_at(body, entries + from + 2 * k).filter(|e| e >> 6 < names.len()).map(|e| ((e >> 6) as u16, (e & 63) as u8));
+            let from = size16_at(body, at + n[6] + 2 * i)?;
+            let entry = |k| size16_at(body, entries + from + 2 * k).filter(|e| e >> 6 < names.len()).map(|e| ((e >> 6) as u16, (e & 63) as u8));
             (0..body[at + i] as usize).map(entry).collect::<Option<Vec<_>>>()
         };
         let sets = (0..n[6]).map(set).collect::<Option<Vec<_>>>()?;
@@ -226,7 +223,7 @@ impl Doc {
 
     fn word(&self, i: usize, name: &str) -> Option<&str> {
         let (kind, at) = self.value(i, name)?;
-        (kind == 0).then(|| u16_at(&self.data, at.start).and_then(|t| self.texts.get(t))).flatten().map(|r| self.text(r))
+        (kind == 0).then(|| size16_at(&self.data, at.start).and_then(|t| self.texts.get(t))).flatten().map(|r| self.text(r))
     }
 
     /// A number, whatever type the game packed it as. One that is left out is 0.
@@ -264,7 +261,7 @@ impl Doc {
                 self.sets.len() + added.len() - 1
             });
             out.extend(&self.data[copied..node.at]);
-            let head = u16_at(&self.data, node.at).ok_or(BIG)? as u16 & 0x73FF;
+            let head = size16_at(&self.data, node.at).ok_or(BIG)? as u16 & 0x73FF;
             let short = set.min(FAR_SET);
             out.extend((head | 0x8000 | (short as u16 >> 8) << 10).to_le_bytes());
             let set_bytes = match node.set {
@@ -316,7 +313,7 @@ fn nodes(d: &[u8], count: usize, tags: usize, sets: &[Vec<(u16, u8)>], plain: bo
     while at < d.len() {
         let i = out.len();
         let start = at;
-        let head = u16_at(d, at)?;
+        let head = size16_at(d, at)?;
         at += 2;
         let right_before = head >> 14 & 1 == 1;
         let mut children = head >> 12 & 3;
@@ -324,7 +321,7 @@ fn nodes(d: &[u8], count: usize, tags: usize, sets: &[Vec<(u16, u8)>], plain: bo
         if children == 3 {
             let b = *d.get(at)?;
             if plain {
-                children = u16_at(d, at)?;
+                children = size16_at(d, at)?;
                 at += 2;
             } else if !right_before && b >> 6 == 1 {
                 // A few children and a short distance in one byte.
@@ -340,7 +337,7 @@ fn nodes(d: &[u8], count: usize, tags: usize, sets: &[Vec<(u16, u8)>], plain: bo
             let mut s = *d.get(at)? as usize | (head >> 10 & 3) << 8;
             at += 1;
             if s == FAR_SET {
-                s = u16_at(d, at).filter(|s| *s >= FAR_SET)?;
+                s = size16_at(d, at).filter(|s| *s >= FAR_SET)?;
                 at += 2;
             }
             set = s as u32;
@@ -374,7 +371,7 @@ fn nodes(d: &[u8], count: usize, tags: usize, sets: &[Vec<(u16, u8)>], plain: bo
 }
 
 fn to_number(kind: u8, b: &[u8]) -> Option<f64> {
-    let short = || u16_at(b, 0).map(|n| n as f64);
+    let short = || size16_at(b, 0).map(|n| n as f64);
     Some(match kind {
         1 => i32::from_le_bytes(b.try_into().ok()?).into(),
         2 => {

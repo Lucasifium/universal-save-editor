@@ -15,6 +15,7 @@ pub mod bladerunner;
 pub mod blood;
 pub mod brotato_names;
 pub mod bureau;
+pub(crate) mod bytes;
 pub mod command_conquer;
 pub mod crash_nsane;
 pub mod deadpool;

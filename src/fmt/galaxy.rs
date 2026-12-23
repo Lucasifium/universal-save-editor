@@ -7,6 +7,7 @@
 //!
 //! Layout after RyudoSynbios/game-tools-collection (MIT; see THIRD_PARTY_NOTICES.md).
 
+use super::bytes::size_be_at;
 use super::fields::{Builder, Checksum};
 use super::n64data::{add, galaxy as g, F};
 use crate::tree::TreeDoc;
@@ -18,10 +19,6 @@ const SIZE2: usize = 0x30a0;
 
 type Blocks = Vec<(String, Vec<([u8; 4], usize)>)>;
 
-fn be32(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_be_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
-}
-
 /// The block table: every block's name and where each of its sections starts.
 fn table(d: &[u8], count: usize) -> Option<Blocks> {
     let mut out = vec![];
@@ -29,13 +26,13 @@ fn table(d: &[u8], count: usize) -> Option<Blocks> {
         let e = 0x10 + i * 0x10;
         let name = d.get(e..e + 12)?;
         let name = String::from_utf8_lossy(&name[..name.iter().position(|&b| b == 0).unwrap_or(12)]).into_owned();
-        let off = be32(d, e + 12)?;
+        let off = size_be_at(d, e + 12)?;
         let n = usize::from(*d.get(off + 1)?);
         let mut o = off + 4;
         let mut secs = vec![];
         for _ in 0..n {
             let tag: [u8; 4] = d.get(o..o + 4)?.try_into().ok()?;
-            let size = be32(d, o + 8)?;
+            let size = size_be_at(d, o + 8)?;
             if size < 12 || o.saturating_add(size) > d.len() {
                 return None;
             }

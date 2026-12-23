@@ -8,17 +8,11 @@
 //! (name hash, type hash, offset, size, name index) and each struct member is (name index u64,
 //! type hash, size, offset, default). Names are length-prefixed in one table.
 
+use super::bytes::{u32_at, u64_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "theHunter: Call of the Wild profile";
-
-fn u32at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-fn u64at(d: &[u8], at: usize) -> Option<u64> {
-    Some(u64::from_le_bytes(d.get(at..at + 8)?.try_into().ok()?))
-}
 
 /// Where the ADF header starts (the magic is " FDA" in the file).
 fn base(d: &[u8]) -> Option<usize> {
@@ -29,10 +23,10 @@ fn base(d: &[u8]) -> Option<usize> {
 /// profile's data starts in the file.
 fn members(d: &[u8]) -> Option<(Vec<(String, usize, usize)>, usize)> {
     let b = base(d)?;
-    if u32at(d, b + 4)? != 4 {
+    if u32_at(d, b + 4)? != 4 {
         return None;
     }
-    let (ic, io, tc, to, nc, no) = (u32at(d, b + 8)?, u32at(d, b + 12)?, u32at(d, b + 16)?, u32at(d, b + 20)?, u32at(d, b + 32)?, u32at(d, b + 36)?);
+    let (ic, io, tc, to, nc, no) = (u32_at(d, b + 8)?, u32_at(d, b + 12)?, u32_at(d, b + 16)?, u32_at(d, b + 20)?, u32_at(d, b + 32)?, u32_at(d, b + 36)?);
     if ic == 0 || tc == 0 || nc > 4096 {
         return None;
     }
@@ -45,21 +39,21 @@ fn members(d: &[u8]) -> Option<(Vec<(String, usize, usize)>, usize)> {
         p += l as usize + 1;
     }
     let inst = b + io as usize;
-    let type_hash = u32at(d, inst + 4)?;
-    let data_at = b + u32at(d, inst + 8)? as usize;
+    let type_hash = u32_at(d, inst + 4)?;
+    let data_at = b + u32_at(d, inst + 8)? as usize;
     // Walk the type definitions (36 bytes each, then a struct's members, 32 bytes each).
     let mut p = b + to as usize;
     for _ in 0..tc {
-        let (ty, hash, name_ix) = (u32at(d, p)?, u32at(d, p + 12)?, u64at(d, p + 16)?);
+        let (ty, hash, name_ix) = (u32_at(d, p)?, u32_at(d, p + 12)?, u64_at(d, p + 16)?);
         let _ = name_ix;
         p += 36;
         match ty {
             1 => {
-                let mc = u32at(d, p)? as usize;
+                let mc = u32_at(d, p)? as usize;
                 p += 4;
                 let mut out = vec![];
                 for _ in 0..mc {
-                    let (ni, size, off) = (u64at(d, p)? as usize, u32at(d, p + 12)? as usize, u32at(d, p + 16)? as usize & 0xFF_FFFF);
+                    let (ni, size, off) = (u64_at(d, p)? as usize, u32_at(d, p + 12)? as usize, u32_at(d, p + 16)? as usize & 0xFF_FFFF);
                     out.push((names.get(ni)?.clone(), off, size));
                     p += 32;
                 }

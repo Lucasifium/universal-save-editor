@@ -5,16 +5,13 @@
 //! respect inside the current level and the level, in that order (the same order Saints Row:
 //! The Third uses). Worked out from public practice saves taken across the whole story.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Saints Row IV save";
 const MAGIC: u32 = 0x050C_0914;
 const PLAYER: u32 = 0x0C;
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 fn crc(d: &[u8]) -> u32 {
     super::crc32_raw(0, &d[12..])

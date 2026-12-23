@@ -21,6 +21,7 @@
 //! * The games after those (The Hobbit, Jurassic World, Batman 3, Marvel's Avengers, The Force Awakens, The
 //!   Incredibles, DC Super-Villains, Marvel Super Heroes 2) drop the header; see `BARE`.
 
+use super::bytes::le32;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::path::{Path, PathBuf};
@@ -86,21 +87,17 @@ fn words_sum(d: &[u8]) -> u32 {
     d.chunks_exact(4).fold(0u32, |a, c| a.wrapping_add(u32::from_le_bytes(c.try_into().unwrap())))
 }
 
-fn u32at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes(d[at..at + 4].try_into().unwrap())
-}
-
 fn hmgr_game(d: &[u8]) -> Option<(&'static str, usize)> {
-    if d.len() < HEADER + 16 || !d.starts_with(b"HMGR") || u32at(d, 8) as usize != HEADER {
+    if d.len() < HEADER + 16 || !d.starts_with(b"HMGR") || le32(d, 8) as usize != HEADER {
         return None;
     }
     let g = GAMES.iter().find(|g| g.1 == d.len())?;
     let n = d.len();
     let sum = words_sum(&d[HEADER..n - 8]).wrapping_add(SEED);
     // The checksum matches, and the completion points follow the stud counter.
-    let completion = u32at(d, n - 4);
+    let completion = le32(d, n - 4);
     let at = g.2;
-    (u32at(d, n - 8) == sum && u32::from(u16::from_le_bytes([d[at + g.3], d[at + g.3 + 1]])) == completion).then_some((g.0, at))
+    (le32(d, n - 8) == sum && u32::from(u16::from_le_bytes([d[at + g.3], d[at + g.3 + 1]])) == completion).then_some((g.0, at))
 }
 
 fn header_title(d: &[u8]) -> String {
@@ -109,7 +106,7 @@ fn header_title(d: &[u8]) -> String {
 }
 
 fn newer_game(d: &[u8]) -> Option<&'static Newer> {
-    if d.len() < HEADER + 16 || !d.starts_with(b"HMGR") || u32at(d, 8) as usize != HEADER {
+    if d.len() < HEADER + 16 || !d.starts_with(b"HMGR") || le32(d, 8) as usize != HEADER {
         return None;
     }
     // The title in the header is UTF-16 and starts with "LEGO".
@@ -148,11 +145,11 @@ fn bare_game(d: &[u8]) -> Option<(&'static str, Vec<usize>)> {
 }
 
 fn is_lsw1(d: &[u8]) -> bool {
-    d.len() == LSW1_LEN && u32at(d, LSW1_LEN - 4) == words_sum(&d[..LSW1_LEN - 4]) && u32at(d, LSW1_STUDS) <= LSW1_MAX_STUDS as u32
+    d.len() == LSW1_LEN && le32(d, LSW1_LEN - 4) == words_sum(&d[..LSW1_LEN - 4]) && le32(d, LSW1_STUDS) <= LSW1_MAX_STUDS as u32
 }
 
 fn is_lsw2(d: &[u8]) -> bool {
-    d.len() == LSW2_LEN && u32at(d, LSW2_LEN - 4) == words_sum(&d[..LSW2_LEN - 4])
+    d.len() == LSW2_LEN && le32(d, LSW2_LEN - 4) == words_sum(&d[..LSW2_LEN - 4])
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -176,7 +173,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if let Some((title, at)) = hmgr_game(d) {
         b.ranged(&["Studs"], at, Kind::U32, 0, MAX_STUDS);
         b.info(&["Game"], title);
-        b.info(&["Completion points"], u32at(d, d.len() - 4));
+        b.info(&["Completion points"], le32(d, d.len() - 4));
         return Ok(b.finish(KIND, Checksum::Custom(fix_hmgr)).with_note(
             crate::i18n::tx("Close the game first."),
         ));
@@ -253,8 +250,8 @@ mod tests {
             assert_eq!(doc.to_bytes().unwrap(), d);
             doc.set("/Studs", Value::from(4_000_000_000u64)).unwrap();
             let out = doc.to_bytes().unwrap();
-            assert_eq!(u32at(&out, at), 4_000_000_000);
-            assert_eq!(u32at(&out, len - 8), words_sum(&out[HEADER..len - 8]).wrapping_add(SEED));
+            assert_eq!(le32(&out, at), 4_000_000_000);
+            assert_eq!(le32(&out, len - 8), words_sum(&out[HEADER..len - 8]).wrapping_add(SEED));
             assert!(doc.set("/Studs", Value::from(5_000_000_000u64)).is_err());
         }
         let mut bad = hmgr(GAMES[0].1, GAMES[0].2, 4, 5);
@@ -340,9 +337,9 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/Studs", Value::from(4_000_000_000u64)).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!(u32at(&out, LSW2_STUDS), 4_000_000_000);
+        assert_eq!(le32(&out, LSW2_STUDS), 4_000_000_000);
         assert_eq!(out[0x388], 0xa2);
-        assert_eq!(u32at(&out, LSW2_LEN - 4), words_sum(&out[..LSW2_LEN - 4]));
+        assert_eq!(le32(&out, LSW2_LEN - 4), words_sum(&out[..LSW2_LEN - 4]));
         assert!(companions(std::path::Path::new("savegame.bin"), &out).is_empty());
         d[0x10] ^= 1;
         assert!(!looks(&d));
@@ -359,8 +356,8 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         doc.set("/Studs", Value::from(9_999_999)).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!(u32at(&out, LSW1_STUDS), 9_999_999);
-        assert_eq!(u32at(&out, LSW1_LEN - 4), words_sum(&out[..LSW1_LEN - 4]));
+        assert_eq!(le32(&out, LSW1_STUDS), 9_999_999);
+        assert_eq!(le32(&out, LSW1_LEN - 4), words_sum(&out[..LSW1_LEN - 4]));
         assert!(doc.set("/Studs", Value::from(10_000_000)).is_err());
 
         let dir = std::env::temp_dir().join(format!("lego_lsw1_{}", std::process::id()));

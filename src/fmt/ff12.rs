@@ -12,6 +12,7 @@
 //! sit 0xA0 bytes earlier. Things added by the International Zodiac Job System release are left
 //! out for the first release, as no save of it holds them.
 
+use super::bytes::{le16, le32, put16, put32};
 use super::ff12_tables::{EQUIPMENT, GAMBITS, ITEMS, KEY_ITEMS, KINDS, LICENSES, LOOT, MAGICKS, TECHNICKS};
 use super::fields::{read, Kind};
 use crate::i18n::tx;
@@ -137,22 +138,6 @@ fn action_name(a: u16) -> &'static str {
     }
 }
 
-fn u16_at(d: &[u8], o: usize) -> u16 {
-    u16::from_le_bytes([d[o], d[o + 1]])
-}
-
-fn put16(d: &mut [u8], o: usize, v: u16) {
-    d[o..o + 2].copy_from_slice(&v.to_le_bytes());
-}
-
-fn put32(d: &mut [u8], o: usize, v: u32) {
-    d[o..o + 4].copy_from_slice(&v.to_le_bytes());
-}
-
-fn u32_at(d: &[u8], o: usize) -> u32 {
-    u32::from_le_bytes(d[o..o + 4].try_into().unwrap())
-}
-
 fn bit(d: &[u8], o: usize, n: usize) -> bool {
     d[o + n / 8] >> (n % 8) & 1 != 0
 }
@@ -187,7 +172,7 @@ fn earlier(d: &[u8]) -> usize {
 /// Whether this is the first release, without jobs: it leaves zeros where the later one has a
 /// character's job and license points.
 fn first_release(d: &[u8]) -> bool {
-    is_ps2(d) && (0..PARTY.len()).all(|c| d[level_at(d, c) + 1] == 0 && u16_at(d, record(d, c) + 0x1C2) == 0)
+    is_ps2(d) && (0..PARTY.len()).all(|c| d[level_at(d, c) + 1] == 0 && le16(d, record(d, c) + 0x1C2) == 0)
 }
 
 /// Things the first release doesn't have.
@@ -209,15 +194,15 @@ fn qty_at(d: &[u8], id: u16) -> Option<usize> {
 /// How many are owned, worn ones included. The top six bits hold the worn count (gear) or a
 /// mark of the game's (loot).
 fn quantity(d: &[u8], id: u16) -> u16 {
-    qty_at(d, id).map_or(0, |o| u16_at(d, o) & 0x3FF)
+    qty_at(d, id).map_or(0, |o| le16(d, o) & 0x3FF)
 }
 
 fn worn(d: &[u8], id: u16) -> u16 {
-    if is_gear(id) { u16_at(d, qty_at(d, id).unwrap()) >> 10 } else { 0 }
+    if is_gear(id) { le16(d, qty_at(d, id).unwrap()) >> 10 } else { 0 }
 }
 
 fn listed(d: &[u8], l: &Kept) -> Vec<u16> {
-    (0..l.room).map(|i| u16_at(d, l.list + 2 * i)).take_while(|&v| v != NONE).collect()
+    (0..l.room).map(|i| le16(d, l.list + 2 * i)).take_while(|&v| v != NONE).collect()
 }
 
 /// Puts an id at the end of its list, as the game does, or takes it out.
@@ -247,7 +232,7 @@ fn set_quantity(d: &mut [u8], id: u16, n: u16) -> Result<(), String> {
     if n < worn(d, id) {
         return Err("Someone is wearing this. Take it off first.".into());
     }
-    let marks = u16_at(d, o) & !0x3FF;
+    let marks = le16(d, o) & !0x3FF;
     put16(d, o, marks | n);
     set_listed(d, id, n > 0)
 }
@@ -270,19 +255,19 @@ fn counts_worn(id: u16) -> bool {
 
 fn wear(d: &mut [u8], c: usize, slot: usize, id: u16) -> Result<(), String> {
     let at = record(d, c) + GEAR + 2 * slot;
-    let old = u16_at(d, at);
+    let old = le16(d, at);
     if old == id {
         return Ok(());
     }
     if joined(d, c) {
         if counts_worn(old) && worn(d, old) > 0 {
             let o = qty_at(d, old).unwrap();
-            let v = u16_at(d, o);
+            let v = le16(d, o);
             put16(d, o, v - 0x400);
         }
         if counts_worn(id) {
             let o = qty_at(d, id).unwrap();
-            let v = u16_at(d, o);
+            let v = le16(d, o);
             let n = (v >> 10) + 1;
             put16(d, o, n << 10 | (v & 0x3FF).max(n));
             set_listed(d, id, true)?;
@@ -319,7 +304,7 @@ pub fn unpack(d: &[u8]) -> Option<(u32, Vec<u8>)> {
     if d.len() < 14 || !d.starts_with(b"SAFH") {
         return None;
     }
-    let (size, turn) = (u32_at(d, 4) as usize, u32_at(d, 8));
+    let (size, turn) = (le32(d, 4) as usize, le32(d, 8));
     if turn >= 32 || !SIZES.contains(&size) {
         return None;
     }
@@ -349,7 +334,7 @@ fn checksum(d: &[u8]) -> u32 {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    (is_ps2(d) || SIZES.contains(&d.len())) && u32_at(d, 4) == 1 && u32_at(d, 0) == u32_at(d, CRC_END) && LISTS.iter().all(|l| listed(d, l).iter().all(|id| (l.first..=l.last).contains(id)))
+    (is_ps2(d) || SIZES.contains(&d.len())) && le32(d, 4) == 1 && le32(d, 0) == le32(d, CRC_END) && LISTS.iter().all(|l| listed(d, l).iter().all(|id| (l.first..=l.last).contains(id)))
 }
 
 #[derive(Clone, Copy, Debug)]
@@ -434,7 +419,7 @@ impl Party {
     }
 
     fn as_read(&self, c: usize, slot: usize) -> u16 {
-        u16_at(&self.data, record(&self.data, c) + GEAR + 2 * slot)
+        le16(&self.data, record(&self.data, c) + GEAR + 2 * slot)
     }
 
     fn fits(&self, view: &Value, c: usize, slot: usize, id: u16) -> bool {
@@ -495,7 +480,7 @@ impl Party {
             }
             Leaf::Clan => {
                 let n = whole(0, 99_999_999)? as u32;
-                if u32_at(d, CLAN) == u32_at(d, CLAN_COPY) {
+                if le32(d, CLAN) == le32(d, CLAN_COPY) {
                     put32(d, CLAN_COPY, n);
                 }
                 put32(d, CLAN, n);
@@ -712,7 +697,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Final Fantasy XII save".into());
     }
     // The autosave's checksum isn't made from the data as it is written, so it is shown only.
-    let locked = checksum(d) != u32_at(d, 0);
+    let locked = checksum(d) != le32(d, 0);
     let first = first_release(d);
     let names = Arc::new(gear_names());
     let mut b = Build { d, leaves: vec![], editable: HashMap::new(), locked };
@@ -720,7 +705,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
     let mut party = Map::new();
     b.num(&mut party, "/Party", "Gil", GIL, Kind::U32, 0, 99_999_999);
-    b.add(&mut party, "/Party", "Clan points", Value::from(u32_at(d, CLAN)), Leaf::Clan);
+    b.add(&mut party, "/Party", "Clan points", Value::from(le32(d, CLAN)), Leaf::Clan);
     root.insert("Party".into(), Value::Object(party));
 
     let gear_name = |id: u16| names.by_id.get(&id).cloned().unwrap_or_else(|| if id == NONE { EMPTY.into() } else { format!("#{id:04X}") });
@@ -750,7 +735,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
         for (slot, k) in SLOTS.iter().enumerate() {
-            let id = u16_at(d, r + GEAR + 2 * slot);
+            let id = le16(d, r + GEAR + 2 * slot);
             let v = Value::from(gear_name(id));
             if is_gear(id) || id == NONE {
                 b.add(&mut m, &path, k, v, Leaf::Gear(c, slot));
@@ -773,7 +758,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         for n in 0..12 {
             let row = format!("{:02}", n + 1);
             let gp = format!("{path}/Gambits/{row}");
-            let (t, a) = (u16_at(d, r + GAMBIT + 4 * n), u16_at(d, r + GAMBIT + 4 * n + 2));
+            let (t, a) = (le16(d, r + GAMBIT + 4 * n), le16(d, r + GAMBIT + 4 * n + 2));
             let named = |id: u16, name: &'static str| if id == NONE { Some(EMPTY) } else { Some(name).filter(|n| !n.is_empty()) };
             let mut g = Map::new();
             let (Some(tn), Some(an)) = (named(t, name_of(t)), named(a, action_name(a))) else { continue };
@@ -976,10 +961,10 @@ mod tests {
         doc.set("/Magicks/Cure", Value::from(true)).unwrap();
         assert!(doc.set("/Loot/Fire Stone", Value::from(100)).is_err());
         let out = doc.to_bytes().unwrap();
-        assert!(looks(&out) && checksum(&out) == u32_at(&out, 0));
+        assert!(looks(&out) && checksum(&out) == le32(&out, 0));
         for (l, n) in [(0, 1), (5, 1), (6, 1), (7, 0)] {
             assert_eq!(listed(&out, &LISTS[l]).len(), n, "{}", LISTS[l].title);
-            assert_eq!(u32_at(&out, LISTS[l].count), n as u32);
+            assert_eq!(le32(&out, LISTS[l].count), n as u32);
         }
         assert_eq!(out[ITEM_QTY..0x7180], out[ITEM_QTY + COPY..0x7180 + COPY]);
         let mut doc = parse(&out).unwrap();
@@ -1045,10 +1030,10 @@ mod tests {
         let r = CHARS;
         assert_eq!(out[r + JOB..r + JOB + 3], [4, 1, 4]);
         assert!(bit(&out, r + LICENSE, SECOND_BOARD));
-        assert_eq!((u16_at(&out, r + GAMBIT + 4), u16_at(&out, r + GAMBIT + 6)), (0x6000, 0));
+        assert_eq!((le16(&out, r + GAMBIT + 4), le16(&out, r + GAMBIT + 6)), (0x6000, 0));
         assert!(bit(&out, 0x7110, 0) && bit(&out, 0x7120, 0), "Cure and the condition are the party's now");
         doc.set("/Characters/Vaan/Gambits/02/Condition", Value::from(EMPTY)).unwrap();
-        assert_eq!(u16_at(&doc.to_bytes().unwrap(), r + GAMBIT + 6), NONE);
+        assert_eq!(le16(&doc.to_bytes().unwrap(), r + GAMBIT + 6), NONE);
     }
 
     #[test]

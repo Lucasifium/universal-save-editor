@@ -14,6 +14,7 @@
 //! same kind of save, the target slot holds exactly the source slot's data, and every other
 //! slot is byte for byte as it was.
 
+use super::bytes::{be16_or_0, le16_or_0};
 use super::containers::{bnd4_entries, bnd4_open, bnd4_replace, Bnd4Entry};
 use super::{chronotrigger as ct, ff6snes as ff6, ff7, sm64, supermetroid as smetroid, zelda64 as oot, zelda_lttp as lttp};
 use crate::i18n::{tr, trf};
@@ -94,14 +95,6 @@ fn verify(f: &Family, before: &[u8], out: &[u8], from: usize, to: usize) -> Resu
         }
     }
     Ok(())
-}
-
-fn u16le(d: &[u8], o: usize) -> u16 {
-    d.get(o..o + 2).map_or(0, |b| u16::from_le_bytes([b[0], b[1]]))
-}
-
-fn u16be(d: &[u8], o: usize) -> u16 {
-    d.get(o..o + 2).map_or(0, |b| u16::from_be_bytes([b[0], b[1]]))
 }
 
 fn clock(h: u32, m: u32) -> String {
@@ -275,7 +268,7 @@ fn oot_slots(d: &[u8]) -> Vec<Slot> {
                 return if oot::file_ok(&s, b + oot::BACKUP) { Slot { used: true, label: tr("only its backup copy reads").into() } } else { unused() };
             }
             // Max health is in sixteenths of a heart.
-            Slot { used: true, label: trf("{0} hearts", &[&(u16be(&s, b + 0x4e) / 16)]) }
+            Slot { used: true, label: trf("{0} hearts", &[&(be16_or_0(&s, b + 0x4e) / 16)]) }
         })
         .collect()
 }
@@ -356,7 +349,7 @@ fn smetroid_slots(d: &[u8]) -> Vec<Slot> {
                 return unused();
             }
             let s = n * smetroid::SLOT;
-            Slot { used: true, label: trf("{0}, {1} energy", &[&clock(u16le(d, s + 0x4e) as u32, u16le(d, s + 0x4c) as u32), &u16le(d, s + 0x32)]) }
+            Slot { used: true, label: trf("{0}, {1} energy", &[&clock(le16_or_0(d, s + 0x4e) as u32, le16_or_0(d, s + 0x4c) as u32), &le16_or_0(d, s + 0x32)]) }
         })
         .collect()
 }
@@ -532,8 +525,8 @@ pub(crate) mod tests {
         let out = check_copy(&d, 0, 2);
         assert_eq!(slots(&out).unwrap().1[2].label, "2:07, 299 energy");
         let sum = out[smetroid_at(2)..smetroid_at(2) + smetroid::SLOT].chunks(2).fold(0u16, |a, w| a.wrapping_add(u16::from_le_bytes([w[0], w[1]])));
-        assert_eq!(u16le(&out, 4), sum);
-        assert_eq!(u16le(&out, 0x1ff0 + 12), sum ^ 0xffff);
+        assert_eq!(le16_or_0(&out, 4), sum);
+        assert_eq!(le16_or_0(&out, 0x1ff0 + 12), sum ^ 0xffff);
     }
 
     #[test]

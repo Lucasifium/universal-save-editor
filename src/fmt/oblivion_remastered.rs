@@ -20,6 +20,8 @@
 //! off until a real save has been checked with the `real_save` test. The layout follows the public format notes of ORSE (MIT) and Nickeno's Oblivion
 //! Converter (GPL-3.0); no code was taken from either.
 
+use super::bytes::u32_at;
+
 const TAG: u64 = 0x2222_2222_9E2A_83C1;
 const CHUNK: usize = 0x20000;
 const OODLE: u8 = 2;
@@ -53,10 +55,6 @@ fn fstring(s: &str) -> Vec<u8> {
     v.extend(s.as_bytes());
     v.push(0);
     v
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
 }
 
 fn i64_at(d: &[u8], at: usize) -> Option<i64> {

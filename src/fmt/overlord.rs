@@ -6,6 +6,7 @@
 //! 0x14, and the most minions the player may lead is value 0x1C. The layout was worked out
 //! from public saves.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};
@@ -16,10 +17,6 @@ pub const KIND: &str = "Overlord save";
 pub const KIND2: &str = "Overlord II save";
 const HEAD: &[u8] = &[0, 0, 0, 1, b'O', b'S', b'G', 0, 0, 0x46, 0, 0x37];
 const MAX_INNER: usize = 64 << 20;
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 fn unpack(d: &[u8]) -> Option<Vec<u8>> {
     let size = u32_at(d, 0)? as usize;

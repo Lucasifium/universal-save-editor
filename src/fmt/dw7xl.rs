@@ -5,6 +5,7 @@
 //! without its final byte. Envelope and field offsets follow the Universal Koei Tecmo Save
 //! Editor by Sanrenan (MIT), checked on a public save.
 
+use super::bytes::le16;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -12,10 +13,6 @@ pub const KIND: &str = "Dynasty Warriors 7: Xtreme Legends save";
 const SIZE: usize = 0x72D23;
 const P: usize = 4; // payload start in the file
 const MAGIC: [u8; 4] = [0x00, 0x02, 0x08, 0x11];
-
-fn w16(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
 
 fn stream(payload: &mut [u8], seed: u32) {
     let end = payload.len() - payload.len() % 4;
@@ -43,8 +40,8 @@ fn unpack(d: &[u8]) -> Option<Vec<u8>> {
         return None;
     }
     let mut p = d.to_vec();
-    stream(&mut p[P..], u32::from(w16(d, 2)));
-    (word_sum(&p[P..]) == w16(d, 0) && p[P..P + 4] == MAGIC).then_some(p)
+    stream(&mut p[P..], u32::from(le16(d, 2)));
+    (word_sum(&p[P..]) == le16(d, 0) && p[P..P + 4] == MAGIC).then_some(p)
 }
 
 fn pack(p: &mut Vec<u8>) {
@@ -53,7 +50,7 @@ fn pack(p: &mut Vec<u8>) {
     }
     let ck = word_sum(&p[P..]);
     p[..2].copy_from_slice(&ck.to_le_bytes());
-    let seed = u32::from(w16(p, 2));
+    let seed = u32::from(le16(p, 2));
     stream(&mut p[P..], seed);
 }
 
@@ -67,7 +64,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Army", "Gold"], P + 0xC7C, Kind::U32, 0, 999_999);
     for i in 0..65usize {
         let at = P + 0x2039 + i * 0x80;
-        if w16(&p, at + 6) == 0 {
+        if le16(&p, at + 6) == 0 {
             continue;
         }
         let n = format!("Officer {:02}", i + 1);

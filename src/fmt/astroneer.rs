@@ -7,6 +7,7 @@
 //! before 2021 keep it with everything else. Research is inside a block of the game's own, found
 //! by its properties. All edits keep the length. Layout from astroneer-viewer (GPL-3.0).
 
+use super::bytes::i32_at;
 use super::fields::{read, Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use serde_json::Value;
@@ -301,10 +302,6 @@ fn items(d: &[u8], l: &Level) -> Vec<Item> {
         Some(Item { name: listed(NAMES, key)?.to_string(), holds: Some(material_name(holds)), material: true, at, amount, most })
     };
     l.objects.iter().filter(|o| class(o)).filter_map(one).collect()
-}
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
 }
 
 /// The player's research: where the unspent bytes are and how they're kept, and how many

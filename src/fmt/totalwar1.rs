@@ -11,19 +11,14 @@
 use crate::tree::{int_in, Backend, Patches, TreeDoc};
 use serde_json::{json, Map, Value};
 use std::collections::HashMap;
+use super::bytes::{size16_at, size_at};
 
 pub const EMPIRE: &str = "Empire: Total War campaign";
 pub const NAPOLEON: &str = "Napoleon: Total War campaign";
 const HEADER: usize = 16;
 
-fn u16_at(d: &[u8], p: usize) -> Option<usize> {
-    Some(u16::from_le_bytes(d.get(p..p.checked_add(2)?)?.try_into().ok()?) as usize)
-}
-fn u32_at(d: &[u8], p: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(p..p.checked_add(4)?)?.try_into().ok()?) as usize)
-}
 fn i32_at(d: &[u8], p: usize) -> Option<i32> {
-    u32_at(d, p).map(|n| n as u32 as i32)
+    size_at(d, p).map(|n| n as u32 as i32)
 }
 
 #[derive(Clone, Copy, Debug, PartialEq)]
@@ -47,11 +42,11 @@ struct Esf<'a> {
 
 impl<'a> Esf<'a> {
     fn open(d: &'a [u8]) -> Option<Self> {
-        let end = u32_at(d, 12)?;
-        let (count, mut p) = (u16_at(d, end)?, end + 2);
+        let end = size_at(d, 12)?;
+        let (count, mut p) = (size16_at(d, end)?, end + 2);
         let mut names = Vec::with_capacity(count);
         for _ in 0..count {
-            let len = u16_at(d, p)?;
+            let len = size16_at(d, p)?;
             names.push(std::str::from_utf8(d.get(p + 2..p + 2 + len)?).ok()?);
             p += 2 + len;
         }
@@ -63,13 +58,13 @@ impl<'a> Esf<'a> {
         let at = p + 1;
         let (node, next) = match *self.d.get(p)? {
             t @ (0x80 | 0x81) => {
-                let name = self.names.get(u16_at(self.d, at)?)?;
-                let (body, stop) = (p + 8, u32_at(self.d, p + 4)?);
+                let name = self.names.get(size16_at(self.d, at)?)?;
+                let (body, stop) = (p + 8, size_at(self.d, p + 4)?);
                 (if t == 0x80 { Node::Record(name, body, stop) } else { Node::Block(name, body, stop) }, stop)
             }
-            0x41..=0x50 => (Node::Other, u32_at(self.d, at)?),
-            0x0e => (Node::Text(at), at + 2 + 2 * u16_at(self.d, at)?),
-            0x0f => (Node::Other, at + 2 + u16_at(self.d, at)?),
+            0x41..=0x50 => (Node::Other, size_at(self.d, at)?),
+            0x0e => (Node::Text(at), at + 2 + 2 * size16_at(self.d, at)?),
+            0x0f => (Node::Other, at + 2 + size16_at(self.d, at)?),
             0x06 => (Node::Byte(at), at + 1),
             0x01 | 0x02 => (Node::Other, at + 1),
             0x03 | 0x07 | 0x10 => (Node::Other, at + 2),
@@ -92,10 +87,10 @@ impl<'a> Esf<'a> {
     }
 
     fn entries(&self, body: usize, end: usize) -> impl Iterator<Item = (usize, usize)> + '_ {
-        let (mut left, mut p) = (u32_at(self.d, body).unwrap_or(0), body + 4);
+        let (mut left, mut p) = (size_at(self.d, body).unwrap_or(0), body + 4);
         std::iter::from_fn(move || {
             left = left.checked_sub(1)?;
-            let stop = u32_at(self.d, p).filter(|&n| n > p && n <= end)?;
+            let stop = size_at(self.d, p).filter(|&n| n > p && n <= end)?;
             let entry = (p + 4, stop);
             p = stop;
             Some(entry)
@@ -114,7 +109,7 @@ impl<'a> Esf<'a> {
     }
 
     fn text(&self, p: usize) -> String {
-        let n = u16_at(self.d, p).unwrap_or(0);
+        let n = size16_at(self.d, p).unwrap_or(0);
         let units: Vec<u16> = self.d.get(p + 2..p + 2 + 2 * n).unwrap_or_default().chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).collect();
         String::from_utf16_lossy(&units)
     }
@@ -242,7 +237,7 @@ fn technologies(esf: &Esf, faction: (usize, usize), found: &mut Found) -> Vec<Va
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    u32_at(d, 0) == Some(0xABCE) && d.get(16) == Some(&0x80)
+    size_at(d, 0) == Some(0xABCE) && d.get(16) == Some(&0x80)
 }
 
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {

@@ -26,6 +26,7 @@
 //! script-global locations follow Universal Save Editor by DanCarrillo11 (GPL-3.0),
 //! cross-checked against Dxian998's RDR Save Crypto (MIT) and real saves.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::rdr2_labels::item as item_name;
 use crate::apollo::hash::jenkins_oaat;
@@ -46,13 +47,7 @@ const KEY_1: [u8; 32] = [
 const HEAD_1: usize = 0x538;
 const BODY_1: usize = HEAD_1 + 8;
 
-fn le32(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
-pub(super) fn be32(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_be_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
+pub(super) use super::bytes::u32_be_at as be32;
 
 fn crc32(d: &[u8]) -> u32 {
     let mut c = flate2::Crc::new();
@@ -62,7 +57,7 @@ fn crc32(d: &[u8]) -> u32 {
 
 /// The PC/PS4/Switch container (encrypted or not).
 pub fn looks_1(d: &[u8]) -> bool {
-    d.len() > BODY_1 + 16 && le32(d, 0) == Some(1) && &d[0x20..0x28] == b"METAXTR\0" && le32(d, 8) == Some((d.len() - 0x20) as u32)
+    d.len() > BODY_1 + 16 && u32_at(d, 0) == Some(1) && &d[0x20..0x28] == b"METAXTR\0" && u32_at(d, 8) == Some((d.len() - 0x20) as u32)
 }
 
 fn rounds_1(body: &mut [u8], encrypt: bool) {
@@ -91,11 +86,11 @@ fn records_1(d: &[u8]) -> Option<Vec<Rec>> {
     if !looks_1(d) {
         return None;
     }
-    let want = le32(d, HEAD_1 + 4)? as usize;
+    let want = u32_at(d, HEAD_1 + 4)? as usize;
     let mut o = BODY_1;
     let mut out = Vec::new();
     while o < d.len() {
-        let n = le32(d, o)? as usize;
+        let n = u32_at(d, o)? as usize;
         if !(1..=128).contains(&n) || out.len() >= want {
             return None;
         }
@@ -103,7 +98,7 @@ fn records_1(d: &[u8]) -> Option<Vec<Rec>> {
         if !name.iter().all(|c| c.is_ascii_graphic()) || *d.get(o + 4 + n)? > 16 {
             return None;
         }
-        let size = le32(d, o + 5 + n)? as usize;
+        let size = u32_at(d, o + 5 + n)? as usize;
         let at = o + 9 + n;
         if at.saturating_add(size) > d.len() {
             return None;
@@ -116,7 +111,7 @@ fn records_1(d: &[u8]) -> Option<Vec<Rec>> {
 
 /// Decrypts a Red Dead Redemption save (None if it isn't one or is already plain).
 pub fn unpack_1(d: &[u8]) -> Option<Vec<u8>> {
-    if !looks_1(d) || records_1(d).is_some() || le32(d, 4) != Some(crc32(&d[0x20..])) {
+    if !looks_1(d) || records_1(d).is_some() || u32_at(d, 4) != Some(crc32(&d[0x20..])) {
         return None;
     }
     let mut p = d.to_vec();
@@ -255,7 +250,7 @@ pub fn parse_1(d: &[u8]) -> Option<TreeDoc> {
     let recs = records_1(d)?;
     let mut b = Builder::new(d);
     let mut any = false;
-    if let Some(s) = find(&recs, "gRDR2_Stats").filter(|s| s.size >= 40 && le32(d, s.at) >= Some(5)) {
+    if let Some(s) = find(&recs, "gRDR2_Stats").filter(|s| s.size >= 40 && u32_at(d, s.at) >= Some(5)) {
         let f = |c: usize| f32::from_le_bytes(d[s.at + c * 8..s.at + c * 8 + 4].try_into().unwrap());
         // Undead Nightmare leaves these at -1: they aren't used there.
         if f(1) >= 0.0 {
@@ -271,18 +266,18 @@ pub fn parse_1(d: &[u8]) -> Option<TreeDoc> {
         }
     }
     if let Some(r) = find(&recs, "gInventory") {
-        let cap = le32(d, r.at + 0x5C).unwrap_or(0) as usize;
+        let cap = u32_at(d, r.at + 0x5C).unwrap_or(0) as usize;
         let start = r.at + 0x64;
         if (1..=1000).contains(&cap) && start + cap * 8 + 4 <= r.at + r.size {
-            let used = le32(d, start + cap * 8).unwrap_or(u32::MAX) as usize;
-            let filled = (0..cap).take_while(|i| le32(d, start + i * 8) != Some(0)).count();
+            let used = u32_at(d, start + cap * 8).unwrap_or(u32::MAX) as usize;
+            let filled = (0..cap).take_while(|i| u32_at(d, start + i * 8) != Some(0)).count();
             if used == filled {
                 let supplies: HashMap<u32, &str> = RDR1_SUPPLIES.iter().map(|(n, l)| (name_hash(n), *l)).collect();
                 let owned: HashMap<u32, &str> = RDR1_OWNED.iter().map(|(n, l)| (name_hash(n), *l)).collect();
                 for i in 0..used {
                     let at = start + i * 8;
-                    let h = le32(d, at)?;
-                    let n = le32(d, at + 4)?;
+                    let h = u32_at(d, at)?;
+                    let n = u32_at(d, at + 4)?;
                     if let Some(l) = supplies.get(&h) {
                         if i64::from(n) <= RDR1_SUPPLY_MAX {
                             b.ranged(&["Supplies", l], at + 4, Kind::U32, 0, RDR1_SUPPLY_MAX);
@@ -297,7 +292,7 @@ pub fn parse_1(d: &[u8]) -> Option<TreeDoc> {
         }
     }
     if let Some(r) = find(&recs, "geLastMission").filter(|r| r.size == 4) {
-        b.info(&["Save", "Last mission"], format!("{:08X}", le32(d, r.at)?));
+        b.info(&["Save", "Last mission"], format!("{:08X}", u32_at(d, r.at)?));
     }
     let title: String = {
         let u: Vec<u16> = d[0x38..0x138].chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).take_while(|&c| c != 0).collect();
@@ -538,7 +533,7 @@ impl Save2<'_> {
     fn pointer(&self, f: &Frame, at: usize, need: usize) -> Option<(u32, usize, usize)> {
         let w = be32(self.p, at)?;
         let block = (w & 0xFFF) as usize;
-        let off = (w >> 20) as usize | ((le32(self.p, at + 4)? as usize) << 12);
+        let off = (w >> 20) as usize | ((u32_at(self.p, at + 4)? as usize) << 12);
         if w & 0xFF000 != 0 || block == 0 || block > f.blocks.len() {
             return None;
         }
@@ -724,7 +719,7 @@ impl Save2<'_> {
         }
         let w = be32(p, array_at)?;
         let ref_block = (w & 0xFFF) as usize;
-        let ref_offset = (w >> 20) as usize | ((le32(p, array_at + 4)? as usize) << 12);
+        let ref_offset = (w >> 20) as usize | ((u32_at(p, array_at + 4)? as usize) << 12);
         let one = |pred: &dyn Fn(&(u32, usize, usize)) -> bool| -> Option<usize> {
             let v: Vec<usize> = f.blocks.iter().enumerate().filter(|(_, b)| pred(b)).map(|(i, _)| i + 1).collect();
             match v[..] {
@@ -768,17 +763,17 @@ fn directory(p: &[u8], frames: &[(usize, usize)]) -> Option<Vec<(Option<usize>, 
     if p.get(s..s + 4)? != b"RSAV" {
         return None;
     }
-    let (version, offset, length, count) = (le32(p, s + 4)?, le32(p, s + 8)? as usize, le32(p, s + 12)? as usize, le32(p, s + 16)? as usize);
+    let (version, offset, length, count) = (u32_at(p, s + 4)?, u32_at(p, s + 8)? as usize, u32_at(p, s + 12)? as usize, u32_at(p, s + 16)? as usize);
     if version != 3 || count > 64 || 20 + count * 16 > offset || offset % 16 != 0 || frames.len() != count + 1 {
         return None;
     }
     let mut chunks = vec![(None, offset, length)];
     for n in 0..count {
         let slot = s + 20 + n * 16;
-        if le32(p, slot + 4)? != 0 {
+        if u32_at(p, slot + 4)? != 0 {
             return None;
         }
-        chunks.push((Some(slot + 8), le32(p, slot + 8)? as usize, le32(p, slot + 12)? as usize));
+        chunks.push((Some(slot + 8), u32_at(p, slot + 8)? as usize, u32_at(p, slot + 12)? as usize));
     }
     let mut out = Vec::new();
     let mut previous: Option<usize> = None;
@@ -846,11 +841,11 @@ fn replace_blocks(p: &[u8], new: &[(usize, Vec<u8>)]) -> Option<Vec<u8>> {
     out.extend_from_slice(&body);
     out.extend_from_slice(&check);
     out.extend_from_slice(&p[fc + 20..]);
-    let code_len = le32(p, HEAD_2 + 12)? as usize;
+    let code_len = u32_at(p, HEAD_2 + 12)? as usize;
     out[HEAD_2 + 12..HEAD_2 + 16].copy_from_slice(&((code_len + delta) as u32).to_le_bytes());
     for (slot, _, _) in &dir[1..] {
         let slot = (*slot)?;
-        let v = le32(p, slot)? as usize + delta;
+        let v = u32_at(p, slot)? as usize + delta;
         out[slot..slot + 4].copy_from_slice(&(v as u32).to_le_bytes());
     }
     // Fresh checksums, then check the result reads back: same blocks (new contents where

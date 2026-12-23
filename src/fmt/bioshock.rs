@@ -6,20 +6,17 @@
 
 use md5::Digest;
 use std::io::{Read, Write};
+use super::bytes::size_at;
 
 const MAGIC: [u8; 4] = [0xC1, 0x83, 0x2A, 0x9E];
-
-fn u32_at(d: &[u8], o: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(o..o + 4)?.try_into().ok()?) as usize)
-}
 
 /// Where each chunk sits in the unpacked view: (start, unpacked size, block size).
 pub type Chunks = Vec<(usize, usize, usize)>;
 
 /// One chunk at `i` (its magic), with the length field before it: (unpacked, block size, end).
 fn chunk(d: &[u8], i: usize) -> Option<(Vec<u8>, usize, usize)> {
-    let len = u32_at(d, i.checked_sub(4)?)?;
-    let (bs, packed, raw) = (u32_at(d, i + 4)?, u32_at(d, i + 8)?, u32_at(d, i + 12)?);
+    let len = size_at(d, i.checked_sub(4)?)?;
+    let (bs, packed, raw) = (size_at(d, i + 4)?, size_at(d, i + 8)?, size_at(d, i + 12)?);
     if bs == 0 || raw > 64 << 20 {
         return None;
     }
@@ -30,7 +27,7 @@ fn chunk(d: &[u8], i: usize) -> Option<(Vec<u8>, usize, usize)> {
     let mut q = i + 16 + 8 * n;
     let mut out = Vec::with_capacity(raw);
     for k in 0..n {
-        let (c, r) = (u32_at(d, i + 16 + 8 * k)?, u32_at(d, i + 20 + 8 * k)?);
+        let (c, r) = (size_at(d, i + 16 + 8 * k)?, size_at(d, i + 20 + 8 * k)?);
         let before = out.len();
         flate2::read::ZlibDecoder::new(d.get(q..q + c)?).read_to_end(&mut out).ok()?;
         if out.len() - before != r {

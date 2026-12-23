@@ -1,6 +1,7 @@
 //! Bastion `Profile1.sav`: an Adler-32, then lists written by .NET's BinaryWriter in a file padded
 //! to a fixed size. The counters sit in named groups; each is a name, a number and a date.
 
+use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::luabins::adler32;
 use crate::tree::TreeDoc;
@@ -46,10 +47,6 @@ struct Counter<'a> {
     value: i64,
 }
 
-fn int(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
-
 fn text<'a>(d: &'a [u8], at: &mut usize) -> Option<&'a str> {
     let mut len = 0usize;
     for shift in [0, 7, 14] {
@@ -66,7 +63,7 @@ fn text<'a>(d: &'a [u8], at: &mut usize) -> Option<&'a str> {
 }
 
 fn size(d: &[u8], at: &mut usize, most: usize) -> Option<usize> {
-    let n = usize::try_from(int(d, *at)?).ok().filter(|n| *n <= most)?;
+    let n = usize::try_from(i32_at(d, *at)?).ok().filter(|n| *n <= most)?;
     *at += 4;
     Some(n)
 }
@@ -81,7 +78,7 @@ fn counters(d: &[u8]) -> Option<Vec<Counter<'_>>> {
         let group = text(d, &mut at)?;
         for _ in 0..size(d, &mut at, MOST_COUNTERS)? {
             let name = text(d, &mut at)?;
-            all.push(Counter { group, name, at, value: int(d, at)?.into() });
+            all.push(Counter { group, name, at, value: i32_at(d, at)?.into() });
             at += 4 + DATE;
         }
     }
@@ -94,7 +91,7 @@ fn seal(d: &mut Vec<u8>) {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.get(4..8) == Some(VERSION) && crate::fmt::find_bytes(d, GENERAL).is_some() && int(d, 0) == Some(adler32(&d[4..]) as i32)
+    d.get(4..8) == Some(VERSION) && crate::fmt::find_bytes(d, GENERAL).is_some() && i32_at(d, 0) == Some(adler32(&d[4..]) as i32)
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {

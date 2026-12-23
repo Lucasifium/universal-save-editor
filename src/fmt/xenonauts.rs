@@ -16,6 +16,7 @@
 use crate::tree::{int_in, Backend, Patches, TreeDoc};
 use serde_json::{json, Map, Value};
 use std::collections::HashMap;
+use super::bytes::{i32_at, u32_at};
 
 pub const KIND: &str = "Xenonauts save";
 
@@ -27,14 +28,6 @@ const ORG_TAG: &[u8] = b"\x09\x00\x00\x00Xenonauts";
 const STATS: [&str; 6] = ["Health", "Strength", "Accuracy", "Reflexes", "Bravery", "Time units"];
 const STAT_MAX: i128 = 100;
 const FUNDS_MAX: i128 = 2_000_000_000;
-
-fn u32_at(d: &[u8], p: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(p..p + 4)?.try_into().ok()?))
-}
-
-fn i32_at(d: &[u8], p: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(p..p + 4)?.try_into().ok()?))
-}
 
 /// A length-prefixed string at `p` (at most `max` bytes, no control characters): its text
 /// and where it ends.

@@ -8,6 +8,7 @@
 //! meaning come from public cheat code lists (facts) and were checked on public saves of all three games. The
 //! character Grein never plays, so his level tells which volume a save is from.
 
+use super::bytes::le16;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -39,15 +40,11 @@ const VOLUMES: [Volume; 3] = [
     Volume { name: "Vol. 3: Redemption", mark: 119, top: 150, party: &[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 22, 24, 27, 28, 29] },
 ];
 
-fn u16_at(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
 fn volume(d: &[u8]) -> Option<&'static Volume> {
     if d.len() != LEN || d[..8] != [0xA4, 0xBA, 0x83, 0x77, 0x08, 0xF9, 0, 0] {
         return None;
     }
-    let level = |who: usize| u16_at(d, RECORDS + RECORD * who);
+    let level = |who: usize| le16(d, RECORDS + RECORD * who);
     VOLUMES.iter().find(|v| v.mark == level(NAMES.len() - 1) && (1..=v.top).contains(&i64::from(level(0))))
 }
 
@@ -96,7 +93,7 @@ pub fn system_after(k: usize, sys: &[u8], slot: &[u8]) -> Option<Vec<u8>> {
     if out[e] != 0 && looks(slot) {
         let sum = slot.iter().fold(0u16, |a, b| a.wrapping_add(u16::from(*b)));
         out[e + 2..e + 4].copy_from_slice(&sum.to_le_bytes());
-        out[e + 20..e + 24].copy_from_slice(&u32::from(u16_at(slot, RECORDS)).to_le_bytes());
+        out[e + 20..e + 24].copy_from_slice(&u32::from(le16(slot, RECORDS)).to_le_bytes());
     }
     Some(out)
 }
@@ -129,7 +126,7 @@ mod tests {
             sys[ENTRY] = 1;
             let new = system_after(2, &sys, &out).unwrap();
             assert_eq!(i64::from(new[ENTRY + 20]), v.top);
-            assert_eq!(u32::from(u16_at(&new, ENTRY + 2)), out.iter().map(|&b| u32::from(b)).sum::<u32>() & 0xFFFF);
+            assert_eq!(u32::from(le16(&new, ENTRY + 2)), out.iter().map(|&b| u32::from(b)).sum::<u32>() & 0xFFFF);
         }
         assert!(!looks(&[0; LEN]));
         assert_eq!((slot_number("BASLUS-21258HACKGU1/data03"), slot_number("BASLUS-21258HACKGU1/data08"), slot_number("X/data01")), (Some(3), None, None));

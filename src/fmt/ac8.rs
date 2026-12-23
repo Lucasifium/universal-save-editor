@@ -8,6 +8,7 @@
 //! list as "Section n"; on save they go back into the array with its sizes and checksum.
 
 use std::sync::Arc;
+use super::bytes::u32_at;
 
 const SALT: &str = "XnMVqmFJnH!2";
 
@@ -50,10 +51,6 @@ fn fstring(name: &str) -> Vec<u8> {
 
 fn find(d: &[u8], what: &[u8], from: usize) -> Option<usize> {
     d.get(from..)?.windows(what.len()).position(|w| w == what).map(|i| i + from)
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 /// The packed bytes behind the GVAS header, when the stored checksum matches.

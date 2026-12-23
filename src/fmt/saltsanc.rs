@@ -8,14 +8,11 @@
 //! described by the public editors of this game; everything is read in place and edited in
 //! place.
 
+use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Salt and Sanctuary character";
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 /// A .NET string at `at`: (text, position after it).
 fn net_string(d: &[u8], at: usize) -> Option<(String, usize)> {

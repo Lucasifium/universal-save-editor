@@ -4,16 +4,13 @@
 //! bytes are zeros that aren't written to the file) are from the MIT-licensed
 //! IdolRecomp-Saints-Row-The-Third save format notes, and were checked against public saves.
 
+use super::bytes::le32;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Saints Row: The Third save";
 const SIZE: usize = 0x1A8E8;
 const BUFFER: usize = 0x1AA00;
-
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes(d[at..at + 4].try_into().unwrap())
-}
 
 fn crc(d: &[u8]) -> u32 {
     let mut c = 0u32;
@@ -29,7 +26,7 @@ fn crc(d: &[u8]) -> u32 {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == SIZE && u32_at(d, 0) == crc(d) && u32_at(d, 4) == 0
+    d.len() == SIZE && le32(d, 0) == crc(d) && le32(d, 4) == 0
 }
 
 fn fix(d: &mut Vec<u8>) {
@@ -69,7 +66,7 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         doc.set("/Player/Cash (in cents)", Value::from(123_400_000u64)).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!(u32_at(&out, 0x4A70), 123_400_000);
+        assert_eq!(le32(&out, 0x4A70), 123_400_000);
         assert!(looks(&out));
     }
 

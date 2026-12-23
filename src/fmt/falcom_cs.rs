@@ -7,6 +7,7 @@
 //! The bags and the checksum follow the public Cold Steel II, III and IV inventory editors (MIT) and the SenPatcher
 //! checksum tool; the code here is written for this editor.
 
+use super::bytes::{le16, le32};
 use super::falcom_bag::Records;
 use super::falcom_cs_items::{CS2, CS3, CS4};
 use super::fields::{Builder, Checksum, Kind};
@@ -95,14 +96,6 @@ const GAMES: [Game; 3] = [
     },
 ];
 
-fn u16at(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
-fn u32at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
-
 /// Falcom's checksum: CRC-32 over `d[16..]` with the body length as the starting value
 /// and no final complement.
 pub fn checksum(d: &[u8]) -> u32 {
@@ -135,8 +128,8 @@ impl Game {
 fn game(d: &[u8]) -> Option<&'static Game> {
     GAMES.iter().find(|g| {
         d.len() == g.size
-            && g.headers.iter().any(|h| h.iter().enumerate().all(|(i, v)| u32at(d, i * 4) == *v))
-            && (g.kind != KIND_CS4 || u32at(d, 12) == checksum(d))
+            && g.headers.iter().any(|h| h.iter().enumerate().all(|(i, v)| le32(d, i * 4) == *v))
+            && (g.kind != KIND_CS4 || le32(d, 12) == checksum(d))
             && BAG.held(&d[g.bag()]).is_some()
     })
 }
@@ -182,23 +175,23 @@ fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let g = game(d).ok_or("not a Trails of Cold Steel II, III or IV save")?;
     let mut b = Builder::new(d);
-    let mira = i64::from(u32at(d, g.mira));
+    let mira = i64::from(le32(d, g.mira));
     b.ranged(&["Party", "Mira"], g.mira, Kind::U32, 0, mira.max(9_999_999));
     for (i, name) in ["Earth", "Water", "Fire", "Wind", "Time", "Space", "Mirage", "Mass"].iter().enumerate() {
         let at = g.sepith + 4 * i;
-        b.ranged(&["Sepith", name], at, Kind::U32, 0, i64::from(u32at(d, at)).max(99_999));
+        b.ranged(&["Sepith", name], at, Kind::U32, 0, i64::from(le32(d, at)).max(99_999));
     }
     for (i, name) in CLASS_VII.iter().chain(g.names).enumerate() {
         let at = g.characters + i * g.stride;
-        let level = i64::from(u16at(d, at + g.level));
+        let level = i64::from(le16(d, at + g.level));
         // Those who aren't in the story yet, or not any more, have no health or are at level 1.
-        if name.is_empty() || u32at(d, at + 4) == 0 || !(2..=g.top_level).contains(&level) {
+        if name.is_empty() || le32(d, at + 4) == 0 || !(2..=g.top_level).contains(&level) {
             continue;
         }
         b.count(&["Characters", name, "Level"], level, 2, g.top_level, format!("level{i}"));
-        b.ranged(&["Characters", name, "HP"], at, Kind::U32, 1, u32at(d, at + 4).into());
-        b.ranged(&["Characters", name, "EP"], at + 8, Kind::U16, 0, u16at(d, at + 10).into());
-        b.ranged(&["Characters", name, "CP"], at + 12, Kind::U16, 0, u16at(d, at + 14).into());
+        b.ranged(&["Characters", name, "HP"], at, Kind::U32, 1, le32(d, at + 4).into());
+        b.ranged(&["Characters", name, "EP"], at + 8, Kind::U16, 0, le16(d, at + 10).into());
+        b.ranged(&["Characters", name, "CP"], at + 12, Kind::U16, 0, le16(d, at + 14).into());
     }
     BAG.offer(&mut b, &d[g.bag()], g.items, |id, _| if id == g.u_material.0 { g.u_material.1 } else { 99 });
     let sum = if g.kind == KIND_CS4 { Checksum::Custom(fix_cs4) } else { Checksum::None };
@@ -262,7 +255,7 @@ mod tests {
             let held: Vec<_> = BAG.held(&out[g.bag()]).unwrap().iter().map(|r| (number(r), number(&r[2..]))).collect();
             assert_eq!(held, [(g.u_material.0, most as u16), (152, 1), (1, 7)]);
             let at = g.characters;
-            assert_eq!((u16at(&out, at + g.level), u32at(&out, at + g.experience), u32at(&out, g.mira)), (60, 378_000, 5));
+            assert_eq!((le16(&out, at + g.level), le32(&out, at + g.experience), le32(&out, g.mira)), (60, 378_000, 5));
             assert_eq!(*parse(&out).unwrap().view, *t.view);
             // Everything else stays as it was.
             let mut back = out;

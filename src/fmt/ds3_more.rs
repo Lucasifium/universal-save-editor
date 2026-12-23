@@ -10,6 +10,7 @@
 //! the carried items (goods id, 0xFFFFFFFF; unused 0xFFFFFFFF, 0), packed from the first,
 //! then the selected one. Checked against a run of public saves of one playthrough.
 
+use super::bytes::{le32_or_0, put32};
 use super::ds3_data::BONFIRES;
 use super::ds3_flags::BOSSES;
 use super::sekiro_inv::EMPTY;
@@ -83,14 +84,6 @@ const BOSSES_BEFORE_FLAGS: usize = 111;
 const MAX_ESTUS: i128 = 15;
 const MAX_FLASK: i128 = 10;
 
-fn u32_at(d: &[u8], o: usize) -> u32 {
-    d.get(o..o + 4).map_or(0, |b| u32::from_le_bytes(b.try_into().unwrap()))
-}
-
-fn put(d: &mut [u8], o: usize, v: u32) {
-    d[o..o + 4].copy_from_slice(&v.to_le_bytes());
-}
-
 /// Byte (from the start of the flags) and bit of an event flag.
 fn flag_at(flag: u32) -> Option<(usize, u8)> {
     let block = if flag < 10_000 { 0 } else { FLAG_BLOCKS.iter().find(|b| b.0 == flag / 10_000)?.1 };
@@ -109,7 +102,7 @@ const PAIRS: [usize; 9] = [0x10, 0x18, 0x28, 0x30, 0x38, 0x40, 0x48, 0x50, 0x58]
 impl Sections {
     /// `None` unless every section is where the one before it ends.
     pub fn read(d: &[u8]) -> Option<Sections> {
-        let p: Vec<(usize, usize, usize)> = PAIRS.iter().map(|&at| (at, u32_at(d, at) as usize, u32_at(d, at + 4) as usize)).collect();
+        let p: Vec<(usize, usize, usize)> = PAIRS.iter().map(|&at| (at, le32_or_0(d, at) as usize, le32_or_0(d, at + 4) as usize)).collect();
         if p.iter().any(|&(_, o, n)| o > d.len() || n > d.len()) {
             return None;
         }
@@ -133,8 +126,8 @@ impl Sections {
     pub fn grow(&self, d: &mut [u8], by: i64) {
         for (i, &(at, o, n)) in self.0.iter().enumerate() {
             let (o, n) = if i < 2 { (o as i64, n as i64 + by) } else { (o as i64 + by, n as i64) };
-            put(d, at, o as u32);
-            put(d, at + 4, n as u32);
+            put32(d, at, o as u32);
+            put32(d, at + 4, n as u32);
         }
     }
 }
@@ -229,7 +222,7 @@ pub fn build(d: &[u8], sections: Option<&Sections>, p: Places, first_leaf: usize
         let flags = s.range(0x38);
         let bit = |f: u32| flag_at(f).map(|(at, m)| (flags.start + at, m)).filter(|b| b.0 < flags.end);
         let ng = s.range(0x30).end - 4;
-        let cycle = u32_at(d, ng);
+        let cycle = le32_or_0(d, ng);
         if cycle <= 7 {
             let laps: Option<Vec<(usize, u8)>> = (50..57).map(bit).collect();
             let laps = laps.and_then(|l| <[(usize, u8); 7]>::try_from(l).ok()).filter(|l| l.iter().enumerate().all(|(i, b)| is_set(d, &[*b], true) == (i == cycle.min(6) as usize)));
@@ -253,7 +246,7 @@ pub fn build(d: &[u8], sections: Option<&Sections>, p: Places, first_leaf: usize
         }
     }
     if let Some(at) = p.gestures {
-        let words: Vec<(u32, u32)> = (0..41).map(|k| u32_at(d, at + k * 4)).map(|w| (w & 0xFFFF, w >> 16)).collect();
+        let words: Vec<(u32, u32)> = (0..41).map(|k| le32_or_0(d, at + k * 4)).map(|w| (w & 0xFFFF, w >> 16)).collect();
         if words.iter().enumerate().all(|(k, w)| w.0 >> 1 == k as u32 + 1 && w.1 == k as u32) {
             for (k, name) in GESTURES.iter().enumerate() {
                 let bits = vec![(at + k * 4, 1)];
@@ -269,12 +262,12 @@ pub fn build(d: &[u8], sections: Option<&Sections>, p: Places, first_leaf: usize
         for i in 0..2 {
             add(root, "Flasks", KEYS[i], Value::from(uses[i]), What::Uses { at: at + i, other: format!("/Flasks/{}", KEYS[1 - i]) });
         }
-        let level = |i: usize| (u32_at(d, out.flasks[i].0 + 4) & 0xFFF).saturating_sub(if i == 0 { 150 } else { 190 }) / 2;
+        let level = |i: usize| (le32_or_0(d, out.flasks[i].0 + 4) & 0xFFF).saturating_sub(if i == 0 { 150 } else { 190 }) / 2;
         if level(0) == level(1) {
             add(root, "Flasks", "Flask level", Value::from(level(0)), What::FlaskLevel);
         }
     }
-    let records: Vec<(u32, u32)> = (0..SPELL_SLOTS).map(|i| (u32_at(d, out.spells + i * 8), u32_at(d, out.spells + i * 8 + 4))).collect();
+    let records: Vec<(u32, u32)> = (0..SPELL_SLOTS).map(|i| (le32_or_0(d, out.spells + i * 8), le32_or_0(d, out.spells + i * 8 + 4))).collect();
     let used = records.iter().take_while(|r| r.0 != u32::MAX).count();
     let packed = records.iter().enumerate().all(|(i, r)| if i < used { r.1 == u32::MAX && out.known.iter().any(|k| k.1 == r.0) } else { *r == (u32::MAX, 0) });
     if packed {
@@ -387,7 +380,7 @@ impl More {
                 }
                 What::Cycle { at, laps } => {
                     let n = int_in(v, 0, 7, "New Game+ cycle")? as u32;
-                    put(out, *at, n);
+                    put32(out, *at, n);
                     for (i, &(at, m)) in laps.iter().flatten().enumerate() {
                         out[at] = if i == n.min(6) as usize { out[at] | m } else { out[at] & !m };
                     }
@@ -397,13 +390,13 @@ impl More {
                     let n = int_in(v, 0, MAX_FLASK, "Flask level")? as u32;
                     for (i, &(at, _)) in self.flasks.iter().enumerate() {
                         // Even ids are the empty flask of a level, odd ones the filled flask.
-                        let was = u32_at(out, at + 4) & 0xFFF;
+                        let was = le32_or_0(out, at + 4) & 0xFFF;
                         let id = [150, 190][i] + n * 2 + (was & 1);
-                        put(out, at, 0xB000_0000 | id);
-                        put(out, at + 4, 0x4000_0000 | id);
+                        put32(out, at, 0xB000_0000 | id);
+                        put32(out, at + 4, 0x4000_0000 | id);
                         for o in self.quick_ids.clone().into_iter().flatten().step_by(4) {
-                            if u32_at(out, o) == 0x4000_0000 | was {
-                                put(out, o, 0x4000_0000 | id);
+                            if le32_or_0(out, o) == 0x4000_0000 | was {
+                                put32(out, o, 0x4000_0000 | id);
                             }
                         }
                     }
@@ -418,13 +411,13 @@ impl More {
         if spells {
             for i in 0..SPELL_SLOTS {
                 let id = names.get(i).and_then(|n| self.known.iter().find(|k| k.0 == *n)).map(|k| k.1);
-                put(out, self.spells + i * 8, id.unwrap_or(u32::MAX));
-                put(out, self.spells + i * 8 + 4, if id.is_some() { u32::MAX } else { 0 });
+                put32(out, self.spells + i * 8, id.unwrap_or(u32::MAX));
+                put32(out, self.spells + i * 8 + 4, if id.is_some() { u32::MAX } else { 0 });
             }
             // The selected spell: none without spells, else one that's there.
             let at = self.spells + SPELL_SLOTS * 8;
-            let selected = u32_at(out, at) as usize;
-            put(out, at, if names.is_empty() { u32::MAX } else if selected < names.len() { selected as u32 } else { 0 });
+            let selected = le32_or_0(out, at) as usize;
+            put32(out, at, if names.is_empty() { u32::MAX } else if selected < names.len() { selected as u32 } else { 0 });
         }
         Ok(())
     }

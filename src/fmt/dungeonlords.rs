@@ -3,6 +3,7 @@
 //! copies of it are left alone. The Steam Edition keeps some values a little further on.
 //! Offsets from the Dungeon Lords Save Editor (MIT).
 
+use super::bytes::le16_or_0;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -31,10 +32,6 @@ const SKILLS: [(&str, usize); 43] = [
     ("Hawkeye", 559), ("Spellfire", 567), ("Drain Life", 575),
 ];
 
-fn u16_at(d: &[u8], at: usize) -> u16 {
-    d.get(at..at + 2).map_or(0, |b| u16::from_le_bytes([b[0], b[1]]))
-}
-
 /// Where the hero's record starts, and how far the later values moved.
 fn hero(d: &[u8]) -> Option<(usize, usize)> {
     let version = u32::from_le_bytes(d.get(..4)?.try_into().ok()?);
@@ -46,7 +43,7 @@ fn hero(d: &[u8]) -> Option<(usize, usize)> {
     let from = d.len().checked_sub(TAIL)?;
     let at = from + d[from..].windows(name.len()).rposition(|w| w == name)?;
     // Six attributes and life, each twice.
-    let real = d.len() - at > RECORD && (0..14).all(|i| (1..=9999).contains(&u16_at(d, at + 59 + 2 * i)));
+    let real = d.len() - at > RECORD && (0..14).all(|i| (1..=9999).contains(&le16_or_0(d, at + 59 + 2 * i)));
     real.then_some((at, shift))
 }
 
@@ -68,7 +65,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut pair = |group: &str, name: &str, own: usize, hi: i64| {
         let path = [group, name];
         b.ranged(&path, own, Kind::U16, 1, hi);
-        let (is, now) = (u16_at(d, own), u16_at(d, own + 2));
+        let (is, now) = (le16_or_0(d, own), le16_or_0(d, own + 2));
         if is == now {
             b.mirror(&path, own + 2);
         }

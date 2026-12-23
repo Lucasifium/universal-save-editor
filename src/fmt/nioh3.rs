@@ -4,6 +4,7 @@
 //! (Apache-2.0). The game's updates moved them, so each known layout is tried and the first one
 //! whose attributes and gear list read sensibly is used.
 
+use super::bytes::{le16, le32, le64};
 use super::fields::{Builder, Checksum, Kind};
 use super::nioh3_items::{ITEMS, KINDS};
 use crate::tree::TreeDoc;
@@ -55,7 +56,7 @@ const SEED_AT: usize = 0x900190 - HEADER;
 const SUM_AT: usize = 0x900194 - HEADER;
 
 fn data_sum(d: &[u8]) -> u32 {
-    let seed = u64::from(u32at(d, SEED_AT));
+    let seed = u64::from(le32(d, SEED_AT));
     let mut total = 0u64;
     for block in d[SUM_FROM..SUM_FROM + SUM_LEN].chunks_exact(0x400) {
         let mut a = 0u64;
@@ -74,18 +75,6 @@ fn fix_sum(d: &mut Vec<u8>) {
     }
 }
 
-fn u16at(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
-fn u32at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
-
-fn u64at(d: &[u8], at: usize) -> u64 {
-    u64::from_le_bytes(d[at..at + 8].try_into().unwrap())
-}
-
 fn item(id: u16) -> Option<(&'static str, &'static str)> {
     ITEMS.binary_search_by_key(&id, |e| e.0).ok().map(|i| (ITEMS[i].1, KINDS[usize::from(ITEMS[i].2)]))
 }
@@ -94,15 +83,15 @@ fn item(id: u16) -> Option<(&'static str, &'static str)> {
 /// mostly ids the item list knows (and at least one).
 fn fits(d: &[u8], l: &Layout) -> bool {
     let at = |o: usize| o - HEADER;
-    if (0..7).any(|i| !(1..=999).contains(&u32at(d, at(l.attrs) + 4 * i))) {
+    if (0..7).any(|i| !(1..=999).contains(&le32(d, at(l.attrs) + 4 * i))) {
         return false;
     }
-    if u64at(d, at(l.amrita)) > 9_999_999_999_999 || u64at(d, at(l.gold)) > 9_999_999_999_999 {
+    if le64(d, at(l.amrita)) > 9_999_999_999_999 || le64(d, at(l.gold)) > 9_999_999_999_999 {
         return false;
     }
     let (mut filled, mut known) = (0, 0);
     for s in 0..GEAR_SLOTS {
-        let id = u16at(d, at(l.gear) + s * GEAR_SIZE);
+        let id = le16(d, at(l.gear) + s * GEAR_SIZE);
         if id == 0 || id == 0xFFFF {
             continue;
         }
@@ -150,7 +139,7 @@ fn label(seen: &mut Seen, grp: &'static str, name: String) -> String {
 fn gear(b: &mut Builder, d: &[u8], seen: &mut Seen, at: usize) {
     for s in 0..GEAR_SLOTS {
         let o = at + s * GEAR_SIZE;
-        let id = u16at(d, o);
+        let id = le16(d, o);
         if id == 0 || id == 0xFFFF {
             continue;
         }
@@ -159,7 +148,7 @@ fn gear(b: &mut Builder, d: &[u8], seen: &mut Seen, at: usize) {
             None => (format!("Item {:02X}{:02X}", d[o], d[o + 1]), "Other gear"),
         };
         let l = label(seen, grp, name);
-        b.info(&["Gear", grp, &l], serde_json::Value::from(u16at(d, o + 6)));
+        b.info(&["Gear", grp, &l], serde_json::Value::from(le16(d, o + 6)));
     }
 }
 
@@ -168,11 +157,11 @@ fn gear(b: &mut Builder, d: &[u8], seen: &mut Seen, at: usize) {
 fn stacks(b: &mut Builder, d: &[u8], seen: &mut Seen, at: usize, count: usize, grp: &'static str) {
     for s in 0..count {
         let o = at + s * ITEM_SIZE;
-        let id = u16at(d, o);
+        let id = le16(d, o);
         if id == 0 || id == 0xFFFF {
             continue;
         }
-        let n = u16at(d, o + 4);
+        let n = le16(d, o + 4);
         let (name, edit) = match item(id) {
             Some((name, "item")) => (name.to_string(), !ONCE.iter().any(|w| name.contains(w))),
             Some((name, _)) => (name.to_string(), false),
@@ -196,10 +185,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Character", "Gold"], at(l.gold), Kind::U64, 0, 9_999_999_999_999);
     for (i, n) in ATTRS.iter().enumerate() {
         let o = at(l.attrs) + 4 * i;
-        if u32at(d, o) <= 99 {
+        if le32(d, o) <= 99 {
             b.ranged(&["Attributes", n], o, Kind::U32, 1, 99);
         } else {
-            b.info(&["Attributes", n], serde_json::Value::from(u32at(d, o)));
+            b.info(&["Attributes", n], serde_json::Value::from(le32(d, o)));
         }
     }
     let mut seen = Seen::new();
@@ -263,8 +252,8 @@ mod tests {
         let back = parse(&out).unwrap();
         assert_eq!(back.view["Items"]["Carried"]["Elixir"], 99);
         assert_eq!(back.view["Attributes"]["Magic"], 40);
-        assert_eq!(u32at(&out, SUM_AT), data_sum(&out));
-        assert_ne!(u32at(&out, SUM_AT), u32at(&d, SUM_AT));
+        assert_eq!(le32(&out, SUM_AT), data_sum(&out));
+        assert_ne!(le32(&out, SUM_AT), le32(&d, SUM_AT));
     }
 
     #[test]
@@ -285,7 +274,7 @@ mod tests {
     fn real_save() {
         let file = std::fs::read(std::env::var("SAVE_EDITOR_NIOH3").unwrap()).unwrap();
         let d = &file[HEADER..];
-        assert_eq!(u32at(d, SUM_AT), data_sum(d), "checksum as the game made it");
+        assert_eq!(le32(d, SUM_AT), data_sum(d), "checksum as the game made it");
         let mut doc = parse(d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(crate::fmt::parse_binary(d).unwrap().kind_name, KIND, "the data opens on this screen");
@@ -302,7 +291,7 @@ mod tests {
         let first = doc.editable.keys().find(|k| k.starts_with("/Items/")).unwrap().clone();
         doc.set(&first, serde_json::Value::from(3)).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!(u32at(&out, SUM_AT), data_sum(&out));
+        assert_eq!(le32(&out, SUM_AT), data_sum(&out));
         assert_eq!(parse(&out).unwrap().view.pointer(&first).unwrap(), 3);
     }
 

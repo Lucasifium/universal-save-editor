@@ -19,6 +19,7 @@
 use std::io::{Read, Write};
 use std::path::PathBuf;
 use std::sync::Mutex;
+use super::bytes::{le32, u32_at, u64_at};
 
 pub const CHUNK: [u8; 4] = *b"faTh";
 const MAGIC: &[u8; 4] = b"UMIF";
@@ -52,14 +53,6 @@ pub struct Entry {
     pub data: Vec<u8>,
     /// The stored name bytes (XORed), kept as they were.
     name_raw: Vec<u8>,
-}
-
-fn u32_at(d: &[u8], p: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(p..p + 4)?.try_into().ok()?))
-}
-
-fn u64_at(d: &[u8], p: usize) -> Option<u64> {
-    Some(u64::from_le_bytes(d.get(p..p + 8)?.try_into().ok()?))
 }
 
 pub fn looks_archive(c: &[u8]) -> bool {
@@ -435,10 +428,6 @@ pub const MATERIALS: &[(u32, &str, i64)] = &[
 /// The stack size of the material called `name`.
 pub fn material_cap(name: &str) -> Option<i64> {
     MATERIALS.iter().find(|m| m.1 == name).map(|m| m.2)
-}
-
-fn le32(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes(d[at..at + 4].try_into().unwrap())
 }
 
 /// The game save inside a slot picture (after `unpack`).

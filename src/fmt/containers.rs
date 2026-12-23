@@ -9,6 +9,7 @@
 use aes::cipher::{block_padding::NoPadding, BlockDecryptMut, BlockEncryptMut, KeyIvInit};
 use md5::{Digest, Md5};
 use std::io::{Read, Write};
+use super::bytes::u32_at;
 
 // ------------------------------------------------------------------ BND4
 
@@ -23,16 +24,12 @@ pub struct Bnd4Entry {
     pub size: usize,
 }
 
-fn le32(d: &[u8], o: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(o..o + 4)?.try_into().ok()?))
-}
-
 pub fn bnd4_entries(d: &[u8]) -> Option<Vec<Bnd4Entry>> {
     if !d.starts_with(b"BND4") || d.len() < 0x40 {
         return None;
     }
-    let count = le32(d, 0x0C)? as usize;
-    let header_size = le32(d, 0x20)? as usize;
+    let count = u32_at(d, 0x0C)? as usize;
+    let header_size = u32_at(d, 0x20)? as usize;
     // Saves use 0x20-byte entry headers with sizes, offsets and UTF-16 names.
     if header_size != 0x20 || d[0x30] != 1 || count == 0 || count > 1000 {
         return None;
@@ -41,8 +38,8 @@ pub fn bnd4_entries(d: &[u8]) -> Option<Vec<Bnd4Entry>> {
     for i in 0..count {
         let h = 0x40 + i * header_size;
         let size = u64::from_le_bytes(d.get(h + 8..h + 16)?.try_into().ok()?) as usize;
-        let offset = le32(d, h + 0x10)? as usize;
-        let name_off = le32(d, h + 0x14)? as usize;
+        let offset = u32_at(d, h + 0x10)? as usize;
+        let name_off = u32_at(d, h + 0x14)? as usize;
         if offset.checked_add(size)? > d.len() || size < 16 {
             return None;
         }

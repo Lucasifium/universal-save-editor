@@ -2,6 +2,7 @@
 //! White 2 (Nintendo DS) saves: 512 KiB `.sav` files, also the DeSmuME `.dsv` flavour with its
 //! footer. Record and block layouts follow PKHeX (GPL-3.0).
 
+use super::bytes::le32;
 use super::pkm::{crc16_ccitt, Builder, Finish, Gen, Slot, Txt};
 use super::pkm_dex::Dex;
 use super::pkm_rules::Edition;
@@ -10,10 +11,6 @@ use serde_json::{Map, Value};
 
 const SIZE: usize = 0x80000;
 const PART: usize = 0x40000;
-
-fn rd32(d: &[u8], o: usize) -> u32 {
-    u32::from_le_bytes(d[o..o + 4].try_into().unwrap())
-}
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 enum Game {
@@ -71,12 +68,12 @@ fn active(d: &[u8], begin: usize, len: usize) -> usize {
             _ => None,
         }
     };
-    cmp(rd32(d, o), rd32(d, o + PART)).unwrap_or_else(|| usize::from(cmp(rd32(d, o + 4), rd32(d, o + 4 + PART)) == Some(1)))
+    cmp(le32(d, o), le32(d, o + PART)).unwrap_or_else(|| usize::from(cmp(le32(d, o + 4), le32(d, o + 4 + PART)) == Some(1)))
 }
 
 fn valid_general(d: &[u8], len: usize) -> bool {
     let g = &d[PART..PART + len];
-    rd32(g, len - 0xC) as usize == len && matches!(rd32(g, len - 8), 0x2006_0623 | 0x2007_0903)
+    le32(g, len - 0xC) as usize == len && matches!(le32(g, len - 8), 0x2006_0623 | 0x2007_0903)
 }
 
 fn detect4(d: &[u8]) -> Option<Game> {

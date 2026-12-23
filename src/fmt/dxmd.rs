@@ -26,6 +26,7 @@ use crate::tree::{Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
 use std::io::{Read, Write};
+use super::bytes::{u16_at, u32_at, u64_at};
 
 pub const KIND: &str = "Deus Ex: Mankind Divided save";
 
@@ -45,16 +46,6 @@ pub const PARTS_CAP: i64 = 999;
 const CREDITS_MAX: i64 = 999_999_999;
 const PRAXIS_MAX: i64 = 999;
 const AMMO_MAX: i64 = 9_999;
-
-fn u16_at(d: &[u8], o: usize) -> Option<u16> {
-    Some(u16::from_le_bytes(d.get(o..o + 2)?.try_into().ok()?))
-}
-fn u32_at(d: &[u8], o: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(o..o + 4)?.try_into().ok()?))
-}
-fn u64_at(d: &[u8], o: usize) -> Option<u64> {
-    Some(u64::from_le_bytes(d.get(o..o + 8)?.try_into().ok()?))
-}
 
 pub fn looks(d: &[u8]) -> bool {
     d.len() > 12 + 24 * 5 && d.starts_with(b"SGD6\x01\x00")

@@ -9,6 +9,7 @@
 //! scrambled again on save. Chunk layout, the scrambling and the field positions follow
 //! OpenRCT2 (GPL-3.0); see THIRD_PARTY_NOTICES.md.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::sync::Arc;
@@ -139,10 +140,6 @@ pub(super) fn rle_encode(s: &[u8]) -> Vec<u8> {
 
 pub(super) fn sum(d: &[u8]) -> u32 {
     d.iter().fold(0u32, |a, &b| a.wrapping_add(b as u32))
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 fn unscramble(x: u32) -> u32 {

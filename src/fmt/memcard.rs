@@ -8,6 +8,8 @@
 //! Format"). DexDrive and VGS images carry an extra header in front of the raw card, and so do the
 //! PSP's and Vita's `.vmp`, signed the way the PS3's `.psv` saves are.
 
+use super::bytes::le32;
+
 pub const PS1_CARD: usize = 128 * 1024;
 const BLOCK: usize = 8192;
 const FRAME: usize = 128;
@@ -146,10 +148,6 @@ pub struct Ps2File {
     pub name: String,
     pub cluster: u32,
     pub len: usize,
-}
-
-fn le32(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes(d[at..at + 4].try_into().unwrap())
 }
 
 fn parity(b: u8) -> u8 {

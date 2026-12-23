@@ -3,6 +3,7 @@
 //! implode and inverts every other byte; Arx Libertatis uses deflate.
 //! The layout and the rules for levels are from Arx Libertatis (GPL-3.0-or-later).
 
+use super::bytes::{f32_at, i32_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use super::implode::{explode, implode};
 use crate::tree::{unique_key, TreeDoc};
@@ -137,18 +138,6 @@ impl<'a> Save<'a> {
         body.extend(table);
         Some(body)
     }
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    u32_at(d, at).map(|v| v as i32)
-}
-
-fn f32_at(d: &[u8], at: usize) -> Option<f32> {
-    u32_at(d, at).map(f32::from_bits)
 }
 
 fn word(d: &[u8], at: usize, len: usize) -> Option<String> {
