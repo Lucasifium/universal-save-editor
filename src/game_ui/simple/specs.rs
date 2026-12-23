@@ -6,6 +6,7 @@ use super::ps_specs::*;
 use super::ps2_specs::*;
 use super::new_specs::*;
 use super::retro_specs::*;
+use super::layout_specs::*;
 use super::n64_specs::*;
 use super::Spec;
 
@@ -386,6 +387,13 @@ pub static SPECS: &[Spec] = &[
     ALIENS_FE,
     DOT_HACK,
     DOT_HACK_GU,
+    KRAZY_RACERS_SPEC,
+    SONIC_RUSH_SPEC,
+    MVC2_SPEC,
+    TOMB_RAIDER_2_SPEC,
+    RAYMAN_2_SPEC,
+    SOULCALIBUR_2_SPEC,
+    AGENT_UNDER_FIRE_SPEC,
     MAD_MAX,
     RAFT,
     RAFT_PLAYER,

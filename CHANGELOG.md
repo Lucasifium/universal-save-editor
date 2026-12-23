@@ -438,6 +438,13 @@
 - .hack//G.U. Vol. 1, 2 and 3: new screen for the level, experience, GP, HP, SP and stats of Haseo and the rest of the party (PlayStation 2).
 - Grand Theft Auto: Liberty City Stories: new screen for money, the clock, hidden packages, mission rewards and statistics (PlayStation 2).
 - Grand Theft Auto: Vice City Stories: new screen for money, the clock and statistics (PlayStation 2).
+- James Bond 007: Agent Under Fire: new screen for the current mission, high scores, medals and rewards (GameCube and PlayStation 2).
+- Konami Krazy Racers: new screen for coins, class, cups, characters and courses (Game Boy Advance).
+- Marvel vs. Capcom 2: new screen for points, level, and the characters and colors in the shop (Dreamcast and PlayStation 2).
+- Rayman 2: The Great Escape: new screen for levels, cages, masks and power fists (Nintendo 64).
+- Sonic Rush: new screen for lives, story progress, Chaos Emeralds and scores (Nintendo DS).
+- SoulCalibur II: new screen for characters, weapons, modes, stages and Weapon Master gold (GameCube and PlayStation 2).
+- Tomb Raider II: new screen for the weapons, ammunition, medi packs and secrets of every level (PlayStation).
 - Saves exported from cheat cartridges for the Game Boy Advance, GameCube and Nintendo 64 (.sps, .xps, .gsv, .gcs, .sav, .n64) and PSP and Vita memory cards for PlayStation games (.vmp) now open and are written back in the same format.
 - Memory cards and save archives with several saves now start on the first one that has a screen.
 - Tekken, Rayman, Dead or Alive 2, Luigi's Mansion, The Wind Waker and Silent Hill: more regions and more kinds of saves open on their screens.

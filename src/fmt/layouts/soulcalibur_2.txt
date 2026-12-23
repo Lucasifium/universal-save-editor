@@ -1,0 +1,299 @@
+@difficulties|0=Easy|1=Normal|2=Hard|3=Very Hard|4=Ultra Hard|5=Extremely Hard
+@fight1pRounds|0=1|1=2|2=3|3=4|4=5
+@fightVsRounds|0=1|1=2|2=3|3=4|4=5|5=∞
+@lifeGauges|0=90%|1=100%|2=110%|3=120%|4=130%
+@roundTimes|0=30|1=35|2=40|3=45|4=50|5=55|6=60|7=∞
+@optionBoolean|0=Off|1=On
+@screenRatios|0=Normal (4:3)|1=Wide (16:9)
+@speakers|0=Mono|1=Stereo|2=Surround
+@languages|0=English|1=Japanese
+General>General>Extra Modes>Extra Arcade|2c|b5
+General>General>Extra Modes>Extra VS Battle|2c|b7
+General>General>Extra Modes>Extra Time Attack (Standard)|2d|b1
+General>General>Extra Modes>Extra Time Attack (Alternative)|2d|b3
+General>General>Extra Modes>Extra Time Attack (Extreme)|2d|b5
+General>General>Extra Modes>Extra Survival (Standard)|2d|b7
+General>General>Extra Modes>Extra Survival (Death Match)|2e|b1
+General>General>Extra Modes>Extra Survival (No Recovery)|2e|b3
+General>General>Extra Modes>Extra Team Battle|2e|b5
+General>General>Extra Modes>Extra VS Team Battle|2e|b7
+General>General>Extra Modes>Extra Practice|2f|b1
+General>General>Museum>Art Gallery (Hi-Res)|2f|b3
+General>General>Museum>Art Gallery (Illustrations)|2f|b5
+General>General>Museum>Art Gallery (Special)|2f|b7
+General>General>Museum>Battle Theater|30|b1
+General>General>Museum>Weapon Gallery|30|b3
+General>General>Museum>Weapon Master Opening|30|b5
+General>General>Museum>Weapon Master Ending|30|b7
+General>General>Museum>Opening (Home Ver.)|31|b1
+General>General>Museum>Opening (Arcade Ver.)|31|b3
+General>General>Museum>Ending (Arcade Ver.)|31|b5
+General>General>Stages>Hwangseo Palace/Phoenix Court|31|b7
+General>General>Stages>Lakeside Coliseum|32|b1
+General>General>Stages>Money Pit/Top Tier|32|b3
+General>General>Stages>Egyptian Crypt|32|b5
+General>General>Stages>Labyrinth|32|b7
+General>Characters>Characters>Sophitia|1d|b1
+General>Characters>Characters>Seung Mina|1d|b3
+General>Characters>Characters>Yoshimitsu|1d|b5
+General>Characters>Characters>Charade|1d|b7
+General>Characters>Characters>Cervantes|1e|b1
+General>Characters>Characters>Lizardman|1e|b3
+General>Characters>Characters>Assassin|1e|b5
+General>Characters>Characters>Berserker|1e|b7
+General>Characters>Profiles>Raphael|1f|b1
+General>Characters>Profiles>Talim|1f|b7
+General>Characters>Profiles>Yunsung|20|b5
+General>Characters>Profiles>Cassandra|21|b1
+General>Characters>Profiles>Mitsurugi|21|b7
+General>Characters>Profiles>Taki|22|b5
+General>Characters>Profiles>Voldo|23|b3
+General>Characters>Profiles>Nightmare|24|b1
+General>Characters>Profiles>Astaroth|24|b7
+General>Characters>Profiles>Ivy|25|b5
+General>Characters>Profiles>Kilik|26|b3
+General>Characters>Profiles>Xianghua|26|b7
+General>Characters>Profiles>Maxi|27|b5
+General>Characters>Profiles>Necrid|28|b1
+General>Characters>Profiles>Sophitia|29|b5
+General>Characters>Profiles>Seung Mina|2a|b3
+General>Characters>Profiles>Yoshimitsu|2b|b1
+General>Characters>Profiles>Charade|2b|b5
+General>Characters>Profiles>Cervantes|2c|b1
+General>Characters>Weapon Demonstrations>Raphael|1f|b3
+General>Characters>Weapon Demonstrations>Talim|20|b1
+General>Characters>Weapon Demonstrations>Yunsung|20|b7
+General>Characters>Weapon Demonstrations>Cassandra|21|b3
+General>Characters>Weapon Demonstrations>Mitsurugi|22|b1
+General>Characters>Weapon Demonstrations>Taki|22|b7
+General>Characters>Weapon Demonstrations>Voldo|23|b5
+General>Characters>Weapon Demonstrations>Nightmare|24|b3
+General>Characters>Weapon Demonstrations>Astaroth|25|b1
+General>Characters>Weapon Demonstrations>Ivy|25|b7
+General>Characters>Weapon Demonstrations>Kilik|26|b5
+General>Characters>Weapon Demonstrations>Xianghua|27|b1
+General>Characters>Weapon Demonstrations>Maxi|27|b7
+General>Characters>Weapon Demonstrations>Necrid|28|b3
+General>Characters>Weapon Demonstrations>Sophitia|29|b7
+General>Characters>Weapon Demonstrations>Seung Mina|2a|b5
+General>Characters>Weapon Demonstrations>Yoshimitsu|2b|b3
+General>Characters>Weapon Demonstrations>Charade|2b|b7
+General>Characters>Weapon Demonstrations>Cervantes|2c|b3
+General>Characters>Costumes>Raphael|1f|b5
+General>Characters>Costumes>Talim|20|b3
+General>Characters>Costumes>Cassandra|21|b5
+General>Characters>Costumes>Mitsurugi|22|b3
+General>Characters>Costumes>Taki|23|b1
+General>Characters>Costumes>Voldo|23|b7
+General>Characters>Costumes>Nightmare|24|b5
+General>Characters>Costumes>Astaroth|25|b3
+General>Characters>Costumes>Ivy|26|b1
+General>Characters>Costumes>Xianghua|27|b3
+General>Characters>Costumes>Sophitia|2a|b1
+General>Characters>Costumes>Seung Mina|2a|b7
+General>Weapons>Raphael>Epee|33|b1
+General>Weapons>Raphael>Stiletto|33|b3
+General>Weapons>Raphael>Reiterpallasch|33|b5
+General>Weapons>Raphael>Wo Dao|33|b7
+General>Weapons>Raphael>Schweizer|34|b1
+General>Weapons>Raphael>Holy Antler|34|b3
+General>Weapons>Raphael>Estoc|34|b5
+General>Weapons>Raphael>Soul Edge (Complete)|34|b7
+General>Weapons>Raphael>Queen's Guard|35|b1
+General>Weapons>Raphael>Cane|35|b3
+General>Weapons>Talim>Wind Guide|35|b5
+General>Weapons>Talim>Tonfa|35|b7
+General>Weapons>Talim>Side Harpe|36|b1
+General>Weapons>Talim>Double Crescent Blade|36|b3
+General>Weapons>Talim>Chaqu|36|b5
+General>Weapons>Talim>Cao Ankana|36|b7
+General>Weapons>Talim>Maila Kari|37|b1
+General>Weapons>Talim>Soul Edge (Complete)|37|b3
+General>Weapons>Talim>Soul Calibur|37|b5
+General>Weapons>Talim>Weight|37|b7
+General>Weapons>Yunsung>Machete|38|b1
+General>Weapons>Yunsung>Khanjar|38|b3
+General>Weapons>Yunsung>Xiao Lian|38|b5
+General>Weapons>Yunsung>Giant Butcher Knife|38|b7
+General>Weapons>Yunsung>Cheng Ying|39|b1
+General>Weapons>Yunsung>Ramdao|39|b3
+General>Weapons>Yunsung>Blue Thunder|39|b5
+General>Weapons>Yunsung>Soul Edge (Complete)|39|b7
+General>Weapons>Yunsung>Han Guang|3a|b1
+General>Weapons>Yunsung>Child's Sword|3a|b3
+General>Weapons>Cassandra>Spiked Shield|3a|b5
+General>Weapons>Cassandra>Dark Blade|3a|b7
+General>Weapons>Cassandra>Metesashi|3b|b1
+General>Weapons>Cassandra>Spine Blade|3b|b3
+General>Weapons>Cassandra>Katzbalger|3b|b5
+General>Weapons>Cassandra>Red Crystal Rod & Red L...|3b|b7
+General>Weapons>Cassandra>Ivan the Terrible|3c|b1
+General>Weapons>Cassandra>Soul Edge (Complete)|3c|b3
+General>Weapons>Cassandra>Valkyrie|3c|b5
+General>Weapons>Cassandra>Keepsake|3c|b7
+General>Weapons>Mitsurugi>Korefuji|3d|b1
+General>Weapons>Mitsurugi>Two-Handed Sword|3d|b3
+General>Weapons>Mitsurugi>Shamshir|3d|b5
+General>Weapons>Mitsurugi>Basilard|3d|b7
+General>Weapons>Mitsurugi>Gassan|3e|b1
+General>Weapons>Mitsurugi>Tulwar|3e|b3
+General>Weapons>Mitsurugi>Masamune|3e|b5
+General>Weapons>Mitsurugi>Soul Edge (Complete)|3e|b7
+General>Weapons>Mitsurugi>Damascus Sword|3f|b1
+General>Weapons>Mitsurugi>Souvenir Gift|3f|b3
+General>Weapons>Taki>Kunai|3f|b5
+General>Weapons>Taki>Slicer|3f|b7
+General>Weapons>Taki>Kagekiri|40|b1
+General>Weapons>Taki>Yoroitoshi|40|b3
+General>Weapons>Taki>Fumakugi|40|b5
+General>Weapons>Taki>Silent Edge|40|b7
+General>Weapons>Taki>Kamizoroe|41|b1
+General>Weapons>Taki>Soul Edge (Complete)|41|b3
+General>Weapons>Taki>Kris Naga|41|b5
+General>Weapons>Taki>Tobacco Pipes|41|b7
+General>Weapons>Voldo>Cat Claws|42|b1
+General>Weapons>Voldo>Tofana Scissors|42|b3
+General>Weapons>Voldo>Shame & Blame|42|b5
+General>Weapons>Voldo>Iron Ram|42|b7
+General>Weapons>Voldo>Heavy Jur|43|b1
+General>Weapons>Voldo>Karma & Mara|43|b3
+General>Weapons>Voldo>Full Moon|43|b5
+General>Weapons>Voldo>Soul Edge (Complete)|43|b7
+General>Weapons>Voldo>Guillotine|44|b1
+General>Weapons>Voldo>Tambourines|44|b3
+General>Weapons>Nightmare>Flamberge|44|b5
+General>Weapons>Nightmare>Great Blade|44|b7
+General>Weapons>Nightmare>Steel Paddle|45|b1
+General>Weapons>Nightmare>Glam|45|b3
+General>Weapons>Nightmare>Requiem|45|b5
+General>Weapons>Nightmare>Faust|45|b7
+General>Weapons>Nightmare>Soul Edge (Growth)|46|b1
+General>Weapons>Nightmare>Soul Edge (Complete)|46|b3
+General>Weapons>Nightmare>Soul Calibur|46|b5
+General>Weapons>Nightmare>Galley Oar|46|b7
+General>Weapons>Astaroth>War Hammer|47|b1
+General>Weapons>Astaroth>Terror Moon|47|b3
+General>Weapons>Astaroth>Battle Ax|47|b5
+General>Weapons>Astaroth>Great Maul|47|b7
+General>Weapons>Astaroth>Tabar|48|b1
+General>Weapons>Astaroth>Nanbanfu|48|b3
+General>Weapons>Astaroth>Bulova|48|b5
+General>Weapons>Astaroth>Soul Edge (Complete)|48|b7
+General>Weapons>Astaroth>Thanatos|49|b1
+General>Weapons>Astaroth>Rock|49|b3
+General>Weapons>Ivy>Mirage Blade|49|b5
+General>Weapons>Ivy>Wiseman Mace|49|b7
+General>Weapons>Ivy>Dream Blade|4a|b1
+General>Weapons>Ivy>Chained Flail|4a|b3
+General>Weapons>Ivy>Viper Edge|4a|b5
+General>Weapons>Ivy>Alraune|4a|b7
+General>Weapons>Ivy>Demon Tail|4b|b1
+General>Weapons>Ivy>Soul Edge (Complete)|4b|b3
+General>Weapons>Ivy>Kaleidoscope|4b|b5
+General>Weapons>Ivy>Prototype Ivy Blade|4b|b7
+General>Weapons>Kilik>Quarterstaff|4c|b1
+General>Weapons>Kilik>Ling-Sheng Su Bo|4c|b3
+General>Weapons>Kilik>Iron Staff|4c|b5
+General>Weapons>Kilik>Kunlun Bamboo|4c|b7
+General>Weapons>Kilik>Rokushakuboh|4d|b1
+General>Weapons>Kilik>Amud|4d|b3
+General>Weapons>Kilik>Duel Rod|4d|b5
+General>Weapons>Kilik>Soul Edge (Complete)|4d|b7
+General>Weapons>Kilik>Jingu Staff|4e|b1
+General>Weapons>Kilik>Bamboo Staff|4e|b3
+General>Weapons>Xianghua>Kard|4e|b5
+General>Weapons>Xianghua>Northern Star|4e|b7
+General>Weapons>Xianghua>Soul Calibur (Evil)|4f|b1
+General>Weapons>Xianghua>Kopis|4f|b3
+General>Weapons>Xianghua>Qi Xing Sword|4f|b5
+General>Weapons>Xianghua>Krita-Yuga|4f|b7
+General>Weapons>Xianghua>Blue Storm|50|b1
+General>Weapons>Xianghua>Soul Edge (Complete)|50|b3
+General>Weapons>Xianghua>Soul Calibur|50|b5
+General>Weapons>Xianghua>Calligraphy Brush|50|b7
+General>Weapons>Maxi>Tetsuryu|51|b1
+General>Weapons>Maxi>Chained Kozuka|51|b3
+General>Weapons>Maxi>Fatibal|51|b5
+General>Weapons>Maxi>Raimei|51|b7
+General>Weapons>Maxi>Fuzoroi|52|b1
+General>Weapons>Maxi>Modified Flail|52|b3
+General>Weapons>Maxi>Falcon|52|b5
+General>Weapons>Maxi>Soul Edge (Complete)|52|b7
+General>Weapons>Maxi>Vajra|53|b1
+General>Weapons>Maxi>Termite Snack|53|b3
+General>Weapons>Necrid>Lemures|53|b5
+General>Weapons>Necrid>Morphos|53|b7
+General>Weapons>Necrid>Orcus Claw|54|b1
+General>Weapons>Necrid>Ignis Fatuus|54|b3
+General>Weapons>Necrid>Lambent Viper|54|b5
+General>Weapons>Necrid>Hex Luminae|54|b7
+General>Weapons>Necrid>Infernal Edge|55|b1
+General>Weapons>Necrid>Soul Edge (Complete)|55|b3
+General>Weapons>Necrid>Chaos|55|b5
+General>Weapons>Necrid>Ethereal Edge|55|b7
+General>Weapons>Sophitia>Swordbreaker|58|b5
+General>Weapons>Sophitia>Xi Sword|58|b7
+General>Weapons>Sophitia>Owl Shield|59|b1
+General>Weapons>Sophitia>Blue Crystal Rod|59|b3
+General>Weapons>Sophitia>Fire Blade|59|b5
+General>Weapons>Sophitia>Gladius|59|b7
+General>Weapons>Sophitia>Synval|5a|b1
+General>Weapons>Sophitia>Soul Edge (Complete)|5a|b3
+General>Weapons>Sophitia>Orichalcum|5a|b5
+General>Weapons>Sophitia>Memento|5a|b7
+General>Weapons>Seung Mina>Defender|5b|b1
+General>Weapons>Seung Mina>Hyup Do|5b|b3
+General>Weapons>Seung Mina>Naginata|5b|b5
+General>Weapons>Seung Mina>Couse|5b|b7
+General>Weapons>Seung Mina>Bardiche|5c|b1
+General>Weapons>Seung Mina>Halberd|5c|b3
+General>Weapons>Seung Mina>Ambassador|5c|b5
+General>Weapons>Seung Mina>Soul Edge (Complete)|5c|b7
+General>Weapons>Seung Mina>Hraesvelgr|5d|b1
+General>Weapons>Seung Mina>Feather Broom|5d|b3
+General>Weapons>Yoshimitsu>Shiranui|5d|b5
+General>Weapons>Yoshimitsu>Kastane|5d|b7
+General>Weapons>Yoshimitsu>Zantetsuken|5e|b1
+General>Weapons>Yoshimitsu>Dha|5e|b3
+General>Weapons>Yoshimitsu>Kagekiyo|5e|b5
+General>Weapons>Yoshimitsu>Pakayun|5e|b7
+General>Weapons>Yoshimitsu>Monohoshizao|5f|b1
+General>Weapons>Yoshimitsu>Soul Edge (Complete)|5f|b3
+General>Weapons>Yoshimitsu>Hihiirokane|5f|b5
+General>Weapons>Yoshimitsu>Shepherd's Crook|5f|b7
+General>Weapons>Cervantes>Falchion|60|b1
+General>Weapons>Cervantes>Firangi|60|b3
+General>Weapons>Cervantes>Erlang's Blade|60|b5
+General>Weapons>Cervantes>Acheron|60|b7
+General>Weapons>Cervantes>Phlegethon|61|b1
+General>Weapons>Cervantes>Cocytus|61|b3
+General>Weapons>Cervantes>Styx|61|b5
+General>Weapons>Cervantes>Soul Edge (Complete)|61|b7
+General>Weapons>Cervantes>Lethe|62|b1
+General>Weapons>Cervantes>Imitation Sword|62|b3
+Weapon Master>General>Clear Count|287|u32|0..99999999
+Weapon Master>General>Experience|9f|u32|0..99999900
+Weapon Master>General>Gold|283|u32|0..99999900
+Options>Game Settings>Difficulty Level|=4|u8|@difficulties
+Options>Game Settings>Fight Count <1P Game›|=5|u8|@fight1pRounds
+Options>Game Settings>Fight Count <VS Game›|=6|u8|@fightVsRounds
+Options>Game Settings>Life Gauge <1P Game›|=7|u8|@lifeGauges
+Options>Game Settings>Round Time <1P Game›|=8|u8|@roundTimes
+Options>Game Settings>Round Time <VS Game›|=9|u8|@roundTimes
+Options>Game Settings>Character Change at Continue|=a|u8|@optionBoolean
+Options>Game Settings>Stage Selection|=b|u8|@optionBoolean
+Options>Game Settings>Neutral Guard|=c|u8|@optionBoolean
+Options>Game Settings>Help Messages|=d|u8|@optionBoolean
+Options>Game Settings>Subtitle|=1b|u8|@optionBoolean
+Options>Game Settings>Auto Save Data|=1a|u8|@optionBoolean
+Options>Display Settings>Upper Display Position X|=e|u8|0..64
+Options>Display Settings>Upper Display Position Y|=f|u8|0..48
+Options>Display Settings>Lower Display Position X|=10|u8|0..64
+Options>Display Settings>Lower Display Position Y|=11|u8|0..48
+Options>Display Settings>Brightness|=12|u8|0..7
+Options>Display Settings>Screen Ratio|=13|u8|@screenRatios
+Options>Sound Settings>Speaker Type|=15|u8|@speakers
+Options>Sound Settings>BGM Volume|=16|u8|0..15
+Options>Sound Settings>SE Volume|=17|u8|0..15
+Options>Sound Settings>Voice Volume|=18|u8|0..15
+Options>Sound Settings>Language Settings|=19|u8|@languages

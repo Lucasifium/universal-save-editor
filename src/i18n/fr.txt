@@ -56404,3 +56404,24 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Écran de jeu : cristaux, Rot, améliorations de santé, capacités et chapeaux
+
+An emulator's .sav file of the Game Boy Advance game. Coins, class, cups, and the characters, courses and tests of each save slot.
+= Un fichier .sav d'émulateur du jeu Game Boy Advance. Pièces, classe, coupes, et les personnages, circuits et épreuves de chaque emplacement.
+
+An emulator's .sav file of the Nintendo DS game. Lives, story progress, Chaos Emeralds and the best score of every act for Sonic and Blaze.
+= Un fichier .sav d'émulateur du jeu Nintendo DS. Vies, progression de l'histoire, Chaos Emeralds et meilleur score de chaque acte pour Sonic et Blaze.
+
+A Dreamcast (.vms, .dci) or PlayStation 2 save. Level, experience, points, and every character and color bought in the shop.
+= Une sauvegarde Dreamcast (.vms, .dci) ou PlayStation 2. Niveau, expérience, points, et chaque personnage et couleur achetés en boutique.
+
+A PlayStation save (memory card, .mcs, .psx or .psv). The levels you have reached, and the weapons, ammunition, medi packs, secrets and statistics of each one.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). Les niveaux atteints, avec les armes, munitions, trousses de soin, secrets et statistiques de chacun.
+
+An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level, power fists, masks, silver lums, cages and story events of each save slot. Broken cages lengthen the health bar.
+= Un fichier Controller Pak (.mpk) d'émulateur du jeu Nintendo 64. Niveau actuel, poings magiques, masques, Lums argentés, cages et événements de chaque emplacement. Les cages brisées allongent la barre de vie.
+
+A GameCube .gci or PlayStation 2 save. The modes, characters, costumes, stages and weapons unlocked, the gold and experience of Weapon Master mode, and the options.
+= Une sauvegarde GameCube (.gci) ou PlayStation 2. Les modes, personnages, costumes, arènes et armes débloqués, l'or et l'expérience du mode Weapon Master, et les options.
+
+A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
+= Une sauvegarde GameCube (.gci) ou PlayStation 2. Mission en cours, meilleur score et médaille de chaque mission, et récompenses d'or et de platine de chaque emplacement.

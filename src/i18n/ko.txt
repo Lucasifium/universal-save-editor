@@ -56408,3 +56408,24 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = 게임 화면: 크리스탈, Rot, 체력 강화, 능력, 모자
+
+An emulator's .sav file of the Game Boy Advance game. Coins, class, cups, and the characters, courses and tests of each save slot.
+= 게임보이 어드밴스판의 에뮬레이터 .sav 파일입니다. 슬롯별 코인, 클래스, 컵, 캐릭터, 코스, 테스트를 다룹니다.
+
+An emulator's .sav file of the Nintendo DS game. Lives, story progress, Chaos Emeralds and the best score of every act for Sonic and Blaze.
+= 닌텐도 DS판의 에뮬레이터 .sav 파일입니다. 소닉과 블레이즈의 목숨, 스토리 진행, 카오스 에메랄드, 액트별 최고 점수를 다룹니다.
+
+A Dreamcast (.vms, .dci) or PlayStation 2 save. Level, experience, points, and every character and color bought in the shop.
+= 드림캐스트(.vms, .dci) 또는 PlayStation 2 세이브입니다. 레벨, 경험치, 포인트와 상점에서 산 캐릭터와 색상을 다룹니다.
+
+A PlayStation save (memory card, .mcs, .psx or .psv). The levels you have reached, and the weapons, ammunition, medi packs, secrets and statistics of each one.
+= PlayStation 세이브(메모리 카드, .mcs, .psx, .psv)입니다. 도달한 레벨과 레벨별 무기, 탄약, 구급상자, 비밀, 통계를 다룹니다.
+
+An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level, power fists, masks, silver lums, cages and story events of each save slot. Broken cages lengthen the health bar.
+= 닌텐도 64판의 에뮬레이터 컨트롤러 팩 파일(.mpk)입니다. 슬롯별 현재 레벨, 파워 주먹, 가면, 실버 럼, 우리, 스토리 이벤트를 다룹니다. 부순 우리만큼 체력 바가 늘어납니다.
+
+A GameCube .gci or PlayStation 2 save. The modes, characters, costumes, stages and weapons unlocked, the gold and experience of Weapon Master mode, and the options.
+= 게임큐브(.gci) 또는 PlayStation 2 세이브입니다. 해금한 모드, 캐릭터, 의상, 스테이지, 무기, 웨폰 마스터 모드의 골드와 경험치, 옵션을 다룹니다.
+
+A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
+= 게임큐브(.gci) 또는 PlayStation 2 세이브입니다. 슬롯별 현재 임무, 임무마다의 최고 점수와 메달, 골드 및 플래티넘 보상을 다룹니다.

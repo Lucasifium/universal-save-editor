@@ -437,6 +437,7 @@ pub mod dmcps2;
 pub mod kagero;
 pub mod dothack;
 pub mod hackgu;
+pub mod layouts;
 pub mod dq8;
 pub mod bouncer;
 pub mod doa2;
@@ -973,6 +974,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if dq8::looks(d) {
         if let Ok(t) = dq8::parse(d) {
+            return Some(t);
+        }
+    }
+    if let Some(l) = layouts::LAYOUTS.iter().find(|l| l.looks(d)) {
+        if let Ok(t) = l.parse(d) {
             return Some(t);
         }
     }

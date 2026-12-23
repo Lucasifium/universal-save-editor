@@ -1,0 +1,275 @@
+@netRanks|0=G|1=F|2=E|3=D|4=C|5=B|6=A|7=S
+@characters|0=Ryu|1=Zangief|2=Guile|3=Morrigan|4=Anakaris|5=Strider Hiryu|6=Cyclops|7=Wolverine|8=Psylocke|9=Iceman|10=Rogue|11=Captain America|12=Spider-Man|13=Hulk|14=Venom|15=Doctor Doom|16=T.Bonne|17=Jill|18=Hayato|19=Ruby Heart|20=Sonson|21=Amingo|22=Marrow|23=Cable|27=Chun-Li|28=Megaman|29=Roll|30=Akuma|31=B.B.Hood|32=Felicia|33=Charlie|34=Sakura|35=Dan|36=Cammy|37=Dhalsim|38=M.Bison|39=Ken|40=Gambit|41=Juggernaut|42=Storm|43=Sabretooth|44=Magneto|45=Shuma-Gorath|46=War Machine|47=Silver Samurai|48=Omega Red|49=Spiral|50=Colossus|51=Iron Man|52=Sentinel|53=Blackheart|54=Thanos|55=Jin|56=Captain Commando|57=Wolverine|58=Servbot
+@assists|0=α|1=β|2=γ
+@booleanCleared|0=-|1=Cleared
+@times|0=30|1=60|2=99|3=∞
+@speeds|0=Free|1=Turbo|2=Turbo2
+@displayAdjusts|0=0|16256=+1|16384=+2|16448=+3|16512=+4|16544=+5|16576=+6|16608=+7|16640=+8|16656=+9|16672=+10|49024=-1|49152=-2|49216=-3|49280=-4|49312=-5|49344=-6|49376=-7|49408=-8|49424=-9|49440=-10
+General>Level|28c|u8|1..99
+General>Experience|28d|u8|0..99
+General>Points>D-pts.|28e|u16|0..9999
+General>Points>N-pts.|290|u16|0..9999
+General>Points>V-pts.|292|u16|0..9999
+General>Net Rank>Win|2a8|u16|0..9999
+General>Net Rank>Lose|2aa|u16|0..9999
+General>Net Rank>Draw|2ad|u8|0..99
+General>Net Rank>Rank|2ac|u8|@netRanks
+Characters>Cable|296|b7
+Characters>Marrow|296|b6
+Characters>Cyclops|294|b6
+Characters>Captain America|295|b3
+Characters>Psylocke|295|b0
+Characters>Rogue|295|b2
+Characters>Doctor Doom|295|b7
+Characters>Wolverine|29b|b1
+Characters>Iceman|295|b1
+Characters>Spider-Man|295|b4
+Characters>Hulk|295|b5
+Characters>Venom|295|b6
+Characters>Jill|296|b1
+Characters>T.Bonne|296|b0
+Characters>Ruby Heart|296|b3
+Characters>Sonson|296|b4
+Characters>Amingo|296|b5
+Characters>Hayato|296|b2
+Characters>Sakura|298|b2
+Characters>Strider Hiryu|294|b5
+Characters>Guile|294|b2
+Characters>Ryu|294|b0
+Characters>Zangief|294|b1
+Characters>Anakaris|294|b4
+Characters>Silver Samurai|299|b7
+Characters>Gambit|299|b0
+Characters>Juggernaut|299|b1
+Characters>Magneto|299|b4
+Characters>Shuma-Gorath|299|b5
+Characters>Storm|299|b2
+Characters>Wolverine (2)|294|b7
+Characters>Omega Red|29a|b0
+Characters>B.B.Hood|297|b7
+Characters>Akuma|297|b6
+Characters>Jin|29a|b7
+Characters>Morrigan|294|b3
+Characters>Megaman|297|b4
+Characters>Roll|297|b5
+Characters>Captain Commando|29b|b0
+Characters>Chun-Li|297|b3
+Characters>Sabretooth|299|b3
+Characters>Blackheart|29a|b5
+Characters>Spiral|29a|b1
+Characters>Colossus|29a|b2
+Characters>War Machine|299|b6
+Characters>Iron Man|29a|b3
+Characters>Thanos|29a|b6
+Characters>Sentinel|29a|b4
+Characters>Ken|298|b7
+Characters>Charlie|298|b1
+Characters>Dhalsim|298|b5
+Characters>M.Bison|298|b6
+Characters>Dan|298|b3
+Characters>Cammy|298|b4
+Characters>Felicia|298|b0
+Characters>Servbot|29b|b2
+New Colors>Cable|29e|b7
+New Colors>Marrow|29e|b6
+New Colors>Cyclops|29c|b6
+New Colors>Captain America|29d|b3
+New Colors>Psylocke|29d|b0
+New Colors>Rogue|29d|b2
+New Colors>Doctor Doom|29d|b7
+New Colors>Wolverine|2a3|b1
+New Colors>Iceman|29d|b1
+New Colors>Spider-Man|29d|b4
+New Colors>Hulk|29d|b5
+New Colors>Venom|29d|b6
+New Colors>Jill|29e|b1
+New Colors>T.Bonne|29e|b0
+New Colors>Ruby Heart|29e|b3
+New Colors>Sonson|29e|b4
+New Colors>Amingo|29e|b5
+New Colors>Hayato|29e|b2
+New Colors>Sakura|2a0|b2
+New Colors>Strider Hiryu|29c|b5
+New Colors>Guile|29c|b2
+New Colors>Ryu|29c|b0
+New Colors>Zangief|29c|b1
+New Colors>Anakaris|29c|b4
+New Colors>Silver Samurai|2a1|b7
+New Colors>Gambit|2a1|b0
+New Colors>Juggernaut|2a1|b1
+New Colors>Magneto|2a1|b4
+New Colors>Shuma-Gorath|2a1|b5
+New Colors>Storm|2a1|b2
+New Colors>Wolverine (2)|29c|b7
+New Colors>Omega Red|2a2|b0
+New Colors>B.B.Hood|29f|b7
+New Colors>Akuma|29f|b6
+New Colors>Jin|2a2|b7
+New Colors>Morrigan|29c|b3
+New Colors>Megaman|29f|b4
+New Colors>Roll|29f|b5
+New Colors>Captain Commando|2a3|b0
+New Colors>Chun-Li|29f|b3
+New Colors>Sabretooth|2a1|b3
+New Colors>Blackheart|2a2|b5
+New Colors>Spiral|2a2|b1
+New Colors>Colossus|2a2|b2
+New Colors>War Machine|2a1|b6
+New Colors>Iron Man|2a2|b3
+New Colors>Thanos|2a2|b6
+New Colors>Sentinel|2a2|b4
+New Colors>Ken|2a0|b7
+New Colors>Charlie|2a0|b1
+New Colors>Dhalsim|2a0|b5
+New Colors>M.Bison|2a0|b6
+New Colors>Dan|2a0|b3
+New Colors>Cammy|2a0|b4
+New Colors>Felicia|2a0|b0
+New Colors>Servbot|2a3|b2
+Stages|2a4|u8|0..7
+Arcade Mode Ranking>1st Place>Character 1|2b8|u8|@characters
+Arcade Mode Ranking>1st Place>Assist 1|2bb|u8|@assists
+Arcade Mode Ranking>1st Place>Character 2|2b9|u8|@characters
+Arcade Mode Ranking>1st Place>Assist 2|2bc|u8|@assists
+Arcade Mode Ranking>1st Place>Character 3|2ba|u8|@characters
+Arcade Mode Ranking>1st Place>Assist 3|2bd|u8|@assists
+Arcade Mode Ranking>1st Place>Progression|2bf|u8|@booleanCleared
+Arcade Mode Ranking>2nd Place>Character 1|2d0|u8|@characters
+Arcade Mode Ranking>2nd Place>Assist 1|2d3|u8|@assists
+Arcade Mode Ranking>2nd Place>Character 2|2d1|u8|@characters
+Arcade Mode Ranking>2nd Place>Assist 2|2d4|u8|@assists
+Arcade Mode Ranking>2nd Place>Character 3|2d2|u8|@characters
+Arcade Mode Ranking>2nd Place>Assist 3|2d5|u8|@assists
+Arcade Mode Ranking>2nd Place>Progression|2d7|u8|@booleanCleared
+Arcade Mode Ranking>3rd Place>Character 1|2e8|u8|@characters
+Arcade Mode Ranking>3rd Place>Assist 1|2eb|u8|@assists
+Arcade Mode Ranking>3rd Place>Character 2|2e9|u8|@characters
+Arcade Mode Ranking>3rd Place>Assist 2|2ec|u8|@assists
+Arcade Mode Ranking>3rd Place>Character 3|2ea|u8|@characters
+Arcade Mode Ranking>3rd Place>Assist 3|2ed|u8|@assists
+Arcade Mode Ranking>3rd Place>Progression|2ef|u8|@booleanCleared
+Arcade Mode Ranking>4th Place>Character 1|300|u8|@characters
+Arcade Mode Ranking>4th Place>Assist 1|303|u8|@assists
+Arcade Mode Ranking>4th Place>Character 2|301|u8|@characters
+Arcade Mode Ranking>4th Place>Assist 2|304|u8|@assists
+Arcade Mode Ranking>4th Place>Character 3|302|u8|@characters
+Arcade Mode Ranking>4th Place>Assist 3|305|u8|@assists
+Arcade Mode Ranking>4th Place>Progression|307|u8|@booleanCleared
+Arcade Mode Ranking>5th Place>Character 1|318|u8|@characters
+Arcade Mode Ranking>5th Place>Assist 1|31b|u8|@assists
+Arcade Mode Ranking>5th Place>Character 2|319|u8|@characters
+Arcade Mode Ranking>5th Place>Assist 2|31c|u8|@assists
+Arcade Mode Ranking>5th Place>Character 3|31a|u8|@characters
+Arcade Mode Ranking>5th Place>Assist 3|31d|u8|@assists
+Arcade Mode Ranking>5th Place>Progression|31f|u8|@booleanCleared
+Arcade Mode Ranking>6th Place>Character 1|330|u8|@characters
+Arcade Mode Ranking>6th Place>Assist 1|333|u8|@assists
+Arcade Mode Ranking>6th Place>Character 2|331|u8|@characters
+Arcade Mode Ranking>6th Place>Assist 2|334|u8|@assists
+Arcade Mode Ranking>6th Place>Character 3|332|u8|@characters
+Arcade Mode Ranking>6th Place>Assist 3|335|u8|@assists
+Arcade Mode Ranking>6th Place>Progression|337|u8|@booleanCleared
+Arcade Mode Ranking>7th Place>Character 1|348|u8|@characters
+Arcade Mode Ranking>7th Place>Assist 1|34b|u8|@assists
+Arcade Mode Ranking>7th Place>Character 2|349|u8|@characters
+Arcade Mode Ranking>7th Place>Assist 2|34c|u8|@assists
+Arcade Mode Ranking>7th Place>Character 3|34a|u8|@characters
+Arcade Mode Ranking>7th Place>Assist 3|34d|u8|@assists
+Arcade Mode Ranking>7th Place>Progression|34f|u8|@booleanCleared
+Arcade Mode Ranking>8th Place>Character 1|360|u8|@characters
+Arcade Mode Ranking>8th Place>Assist 1|363|u8|@assists
+Arcade Mode Ranking>8th Place>Character 2|361|u8|@characters
+Arcade Mode Ranking>8th Place>Assist 2|364|u8|@assists
+Arcade Mode Ranking>8th Place>Character 3|362|u8|@characters
+Arcade Mode Ranking>8th Place>Assist 3|365|u8|@assists
+Arcade Mode Ranking>8th Place>Progression|367|u8|@booleanCleared
+Arcade Mode Ranking>9th Place>Character 1|378|u8|@characters
+Arcade Mode Ranking>9th Place>Assist 1|37b|u8|@assists
+Arcade Mode Ranking>9th Place>Character 2|379|u8|@characters
+Arcade Mode Ranking>9th Place>Assist 2|37c|u8|@assists
+Arcade Mode Ranking>9th Place>Character 3|37a|u8|@characters
+Arcade Mode Ranking>9th Place>Assist 3|37d|u8|@assists
+Arcade Mode Ranking>9th Place>Progression|37f|u8|@booleanCleared
+Arcade Mode Ranking>10th Place>Character 1|390|u8|@characters
+Arcade Mode Ranking>10th Place>Assist 1|393|u8|@assists
+Arcade Mode Ranking>10th Place>Character 2|391|u8|@characters
+Arcade Mode Ranking>10th Place>Assist 2|394|u8|@assists
+Arcade Mode Ranking>10th Place>Character 3|392|u8|@characters
+Arcade Mode Ranking>10th Place>Assist 3|395|u8|@assists
+Arcade Mode Ranking>10th Place>Progression|397|u8|@booleanCleared
+Arcade Mode Ranking>11th Place>Character 1|3a8|u8|@characters
+Arcade Mode Ranking>11th Place>Assist 1|3ab|u8|@assists
+Arcade Mode Ranking>11th Place>Character 2|3a9|u8|@characters
+Arcade Mode Ranking>11th Place>Assist 2|3ac|u8|@assists
+Arcade Mode Ranking>11th Place>Character 3|3aa|u8|@characters
+Arcade Mode Ranking>11th Place>Assist 3|3ad|u8|@assists
+Arcade Mode Ranking>11th Place>Progression|3af|u8|@booleanCleared
+Arcade Mode Ranking>12th Place>Character 1|3c0|u8|@characters
+Arcade Mode Ranking>12th Place>Assist 1|3c3|u8|@assists
+Arcade Mode Ranking>12th Place>Character 2|3c1|u8|@characters
+Arcade Mode Ranking>12th Place>Assist 2|3c4|u8|@assists
+Arcade Mode Ranking>12th Place>Character 3|3c2|u8|@characters
+Arcade Mode Ranking>12th Place>Assist 3|3c5|u8|@assists
+Arcade Mode Ranking>12th Place>Progression|3c7|u8|@booleanCleared
+Arcade Mode Ranking>13th Place>Character 1|3d8|u8|@characters
+Arcade Mode Ranking>13th Place>Assist 1|3db|u8|@assists
+Arcade Mode Ranking>13th Place>Character 2|3d9|u8|@characters
+Arcade Mode Ranking>13th Place>Assist 2|3dc|u8|@assists
+Arcade Mode Ranking>13th Place>Character 3|3da|u8|@characters
+Arcade Mode Ranking>13th Place>Assist 3|3dd|u8|@assists
+Arcade Mode Ranking>13th Place>Progression|3df|u8|@booleanCleared
+Arcade Mode Ranking>14th Place>Character 1|3f0|u8|@characters
+Arcade Mode Ranking>14th Place>Assist 1|3f3|u8|@assists
+Arcade Mode Ranking>14th Place>Character 2|3f1|u8|@characters
+Arcade Mode Ranking>14th Place>Assist 2|3f4|u8|@assists
+Arcade Mode Ranking>14th Place>Character 3|3f2|u8|@characters
+Arcade Mode Ranking>14th Place>Assist 3|3f5|u8|@assists
+Arcade Mode Ranking>14th Place>Progression|3f7|u8|@booleanCleared
+Arcade Mode Ranking>15th Place>Character 1|408|u8|@characters
+Arcade Mode Ranking>15th Place>Assist 1|40b|u8|@assists
+Arcade Mode Ranking>15th Place>Character 2|409|u8|@characters
+Arcade Mode Ranking>15th Place>Assist 2|40c|u8|@assists
+Arcade Mode Ranking>15th Place>Character 3|40a|u8|@characters
+Arcade Mode Ranking>15th Place>Assist 3|40d|u8|@assists
+Arcade Mode Ranking>15th Place>Progression|40f|u8|@booleanCleared
+Arcade Mode Ranking>16th Place>Character 1|420|u8|@characters
+Arcade Mode Ranking>16th Place>Assist 1|423|u8|@assists
+Arcade Mode Ranking>16th Place>Character 2|421|u8|@characters
+Arcade Mode Ranking>16th Place>Assist 2|424|u8|@assists
+Arcade Mode Ranking>16th Place>Character 3|422|u8|@characters
+Arcade Mode Ranking>16th Place>Assist 3|425|u8|@assists
+Arcade Mode Ranking>16th Place>Progression|427|u8|@booleanCleared
+Arcade Mode Ranking>17th Place>Character 1|438|u8|@characters
+Arcade Mode Ranking>17th Place>Assist 1|43b|u8|@assists
+Arcade Mode Ranking>17th Place>Character 2|439|u8|@characters
+Arcade Mode Ranking>17th Place>Assist 2|43c|u8|@assists
+Arcade Mode Ranking>17th Place>Character 3|43a|u8|@characters
+Arcade Mode Ranking>17th Place>Assist 3|43d|u8|@assists
+Arcade Mode Ranking>17th Place>Progression|43f|u8|@booleanCleared
+Arcade Mode Ranking>18th Place>Character 1|450|u8|@characters
+Arcade Mode Ranking>18th Place>Assist 1|453|u8|@assists
+Arcade Mode Ranking>18th Place>Character 2|451|u8|@characters
+Arcade Mode Ranking>18th Place>Assist 2|454|u8|@assists
+Arcade Mode Ranking>18th Place>Character 3|452|u8|@characters
+Arcade Mode Ranking>18th Place>Assist 3|455|u8|@assists
+Arcade Mode Ranking>18th Place>Progression|457|u8|@booleanCleared
+Arcade Mode Ranking>19th Place>Character 1|468|u8|@characters
+Arcade Mode Ranking>19th Place>Assist 1|46b|u8|@assists
+Arcade Mode Ranking>19th Place>Character 2|469|u8|@characters
+Arcade Mode Ranking>19th Place>Assist 2|46c|u8|@assists
+Arcade Mode Ranking>19th Place>Character 3|46a|u8|@characters
+Arcade Mode Ranking>19th Place>Assist 3|46d|u8|@assists
+Arcade Mode Ranking>19th Place>Progression|46f|u8|@booleanCleared
+Arcade Mode Ranking>20th Place>Character 1|480|u8|@characters
+Arcade Mode Ranking>20th Place>Assist 1|483|u8|@assists
+Arcade Mode Ranking>20th Place>Character 2|481|u8|@characters
+Arcade Mode Ranking>20th Place>Assist 2|484|u8|@assists
+Arcade Mode Ranking>20th Place>Character 3|482|u8|@characters
+Arcade Mode Ranking>20th Place>Assist 3|485|u8|@assists
+Arcade Mode Ranking>20th Place>Progression|487|u8|@booleanCleared
+Options>Game Option>Difficulty|970|u8+1|1..8
+Options>Game Option>Time|971|u8|@times
+Options>Game Option>Damage|972|u8+1|1..4
+Options>Game Option>Speed|973|u8|@speeds
+Options>Display>Display Adjust X|982|u16|@displayAdjusts
+Options>Display>Display Adjust Y|986|u16|@displayAdjusts

@@ -56401,3 +56401,24 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = 遊戲畫面：水晶、Rot、生命值升級、能力和帽子
+
+An emulator's .sav file of the Game Boy Advance game. Coins, class, cups, and the characters, courses and tests of each save slot.
+= Game Boy Advance 版的模擬器 .sav 檔案。包括每個存檔位的金幣、等級、獎盃、角色、賽道和測試。
+
+An emulator's .sav file of the Nintendo DS game. Lives, story progress, Chaos Emeralds and the best score of every act for Sonic and Blaze.
+= Nintendo DS 版的模擬器 .sav 檔案。包括 Sonic 和 Blaze 的命數、劇情進度、混沌翡翠以及每一幕的最高分。
+
+A Dreamcast (.vms, .dci) or PlayStation 2 save. Level, experience, points, and every character and color bought in the shop.
+= Dreamcast(.vms、.dci)或 PlayStation 2 存檔。包括等級、經驗、點數,以及在商店購買的每個角色和配色。
+
+A PlayStation save (memory card, .mcs, .psx or .psv). The levels you have reached, and the weapons, ammunition, medi packs, secrets and statistics of each one.
+= PlayStation 存檔(記憶卡、.mcs、.psx 或 .psv)。包括已到達的關卡,以及每一關的武器、彈藥、醫療包、秘密和統計。
+
+An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level, power fists, masks, silver lums, cages and story events of each save slot. Broken cages lengthen the health bar.
+= Nintendo 64 版的模擬器 Controller Pak 檔案(.mpk)。包括每個存檔位的目前關卡、力量拳、面具、銀色 Lum、籠子和劇情事件。打破的籠子會延長生命條。
+
+A GameCube .gci or PlayStation 2 save. The modes, characters, costumes, stages and weapons unlocked, the gold and experience of Weapon Master mode, and the options.
+= GameCube(.gci)或 PlayStation 2 存檔。包括已解鎖的模式、角色、服裝、場景和武器,武器大師模式的金幣和經驗,以及選項。
+
+A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
+= GameCube(.gci)或 PlayStation 2 存檔。包括每個存檔位的目前任務、各任務的最高分和獎牌,以及黃金和白金獎勵。

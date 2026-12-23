@@ -3,7 +3,11 @@
 .hack	sample	public fixture from the game-tools-collection repository
 .hack//G.U.	sample	public saves from the GameFAQs archive on the Internet Archive
 Diddy Kong Racing	sample	public fixtures from the game-tools-collection repository
+James Bond 007: Agent Under Fire	sample	public saves from the GameFAQs archive on the Internet Archive
+Konami Krazy Racers	sample	public saves from the GameFAQs archive on the Internet Archive
+Marvel vs. Capcom 2	sample	public saves from the GameFAQs archive on the Internet Archive
 Pokémon Trading Card Game	sample	public fixtures from the game-tools-collection repository
+Rayman 2: The Great Escape	sample	public saves from the GameFAQs archive on the Internet Archive
 SevenDays	sample	public player files of game versions 1.0 to 2.x from server backup repositories (file versions 55 and 57)
 9 Kings	sample	public starter save from its author's site
 ASTLIBRA Revision	none	no public save of the current game version found (public saves of an older version open on the older-version screen)
@@ -429,11 +433,13 @@ Sonic Advance 2	sample	public fixtures from the game-tools-collection repository
 Sonic Advance 3	sample	public fixtures from the game-tools-collection repository
 Sonic Adventure 2	sample	public save files from a save-sharing site
 Sonic Mania	sample	public fixture from the sonic-mania-save-editor repository
+Sonic Rush	sample	public saves from the GameFAQs archive on the Internet Archive
 Sons of the Forest: companions	sample	public save folders from two GitHub repositories
 Sons of the Forest: game clock	sample	public fixture from the ZTest repository
 Sons of the Forest: inventory	sample	public fixture from the ZTest repository
 Sons of the Forest: player	sample	public fixture from the ZTest repository
 Sons of the Forest: weather	sample	public weather save files from two GitHub repositories
+SoulCalibur II	sample	public saves from the GameFAQs archive on the Internet Archive
 Space Engineers	sample	public worlds from an LGPL-3.0 test-fixture repository (Sandbox.sbc of modern worlds)
 Space Haven	sample	public sample games from the MIT-licensed Space-Haven-Save-Game-Editor repository (two saves, 1.7 MB each)
 Split Fiction	sample	public saves from savegame.pro
@@ -506,6 +512,7 @@ Thymesia	sample	public 100% save from a save-sharing site
 Timberborn	sample	public settlement files (world.json of two 2021-era settlements, re-zipped) from an open-source repository; no current-version save found
 TitanQuest	sample	public fixture from the tqrespec repository
 Tokyo Xtreme Racer (2025)	sample	public practice/speedrun save pack
+Tomb Raider II	sample	public saves from the GameFAQs archive on the Internet Archive
 Tony Hawk's Skateboarding	sample	public fixture from the game-tools-collection repository
 Tooth and Tail	sample	public save from a save-sharing site
 Torchlight III	sample	public save from a save-sharing site

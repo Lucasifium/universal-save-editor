@@ -56404,3 +56404,24 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Экран игры: кристаллы, Rot, улучшения здоровья, способности и шляпы
+
+An emulator's .sav file of the Game Boy Advance game. Coins, class, cups, and the characters, courses and tests of each save slot.
+= Файл .sav эмулятора игры для Game Boy Advance. Монеты, класс, кубки, а также персонажи, трассы и испытания каждого слота.
+
+An emulator's .sav file of the Nintendo DS game. Lives, story progress, Chaos Emeralds and the best score of every act for Sonic and Blaze.
+= Файл .sav эмулятора игры для Nintendo DS. Жизни, прогресс сюжета, Изумруды Хаоса и лучший счёт каждого акта для Соника и Блейз.
+
+A Dreamcast (.vms, .dci) or PlayStation 2 save. Level, experience, points, and every character and color bought in the shop.
+= Сохранение Dreamcast (.vms, .dci) или PlayStation 2. Уровень, опыт, очки и все персонажи и расцветки, купленные в магазине.
+
+A PlayStation save (memory card, .mcs, .psx or .psv). The levels you have reached, and the weapons, ammunition, medi packs, secrets and statistics of each one.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Открытые уровни, а для каждого оружие, боеприпасы, аптечки, секреты и статистика.
+
+An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level, power fists, masks, silver lums, cages and story events of each save slot. Broken cages lengthen the health bar.
+= Файл Controller Pak (.mpk) эмулятора игры для Nintendo 64. Текущий уровень, сила кулака, маски, серебряные Lums, клетки и события каждого слота. Разбитые клетки удлиняют полосу здоровья.
+
+A GameCube .gci or PlayStation 2 save. The modes, characters, costumes, stages and weapons unlocked, the gold and experience of Weapon Master mode, and the options.
+= Сохранение GameCube (.gci) или PlayStation 2. Открытые режимы, персонажи, костюмы, арены и оружие, золото и опыт режима Weapon Master и настройки.
+
+A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
+= Сохранение GameCube (.gci) или PlayStation 2. Текущая миссия, лучший счёт и медаль каждой миссии, золотые и платиновые награды каждого слота.

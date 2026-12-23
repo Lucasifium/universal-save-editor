@@ -1,0 +1,63 @@
+@gameProgressions|0=-|1=All Clear
+@sonicProgressions|0=Zone 1|1=Zone 1 VS Boss|2=Zone 1 Clear|3=Zone 2|4=Zone 2 VS Boss|5=Zone 2 Clear|7=Zone 3|8=Zone 3 VS Boss|9=Zone 3 Clear|11=Zone 4|12=Zone 4 VS Boss|13=Zone 4 Clear|14=Cutscene 1|15=Zone 5|16=Zone 5 VS Boss|17=Zone 5 Clear|18=Cutscene 2|19=Zone 6|20=Zone 6 VS Boss|21=Zone 6 Clear|22=Zone 7|23=Zone 7 VS Boss|24=Zone 7 Clear|25=Final Zone|26=Final Zone Clear
+@blazeProgressions|0=Cutscene 1|1=Zone 1|2=Zone 1 VS Boss|3=Zone 1 Clear|5=Zone 2|6=Zone 2 VS Boss|7=Zone 2 Clear|8=Zone 3|9=Zone 3 VS Boss|10=Zone 3 Clear|11=Cutscene 2|12=Zone 4|13=Zone 4 VS Boss|14=Zone 4 Clear|15=Cutscene 3|16=Zone 5|17=Zone 5 VS Boss|18=Zone 5 Clear|19=Cutscene 4|20=Zone 6|21=Zone 6 VS Boss|22=Zone 6 Clear|23=Cutscene 5|24=Zone 7|25=Zone 7 VS Boss|26=Zone 7 Clear|27=Final Zone|28=Final Zone Clear
+@difficulties|0=Normal|1=Easy
+@optionBooleanReversed|0=On|1=Off
+General>Progression|15|u8:4:1|@gameProgressions
+General>Unlocked Menus>Time Attack|15|b0
+General>Unlocked Menus>Sound Test|15|b1
+Sonic the Hedgehog>Zone 1: Leaf Storm>Act 1|1c|u32|0..999999
+Sonic the Hedgehog>Zone 1: Leaf Storm>Act 2|20|u32|0..999999
+Sonic the Hedgehog>Zone 1: Leaf Storm>VS Boss|24|u32|0..999999
+Sonic the Hedgehog>Zone 2: Water Palace>Act 1|28|u32|0..999999
+Sonic the Hedgehog>Zone 2: Water Palace>Act 2|2c|u32|0..999999
+Sonic the Hedgehog>Zone 2: Water Palace>VS Boss|30|u32|0..999999
+Sonic the Hedgehog>Zone 3: Mirage Road>Act 1|34|u32|0..999999
+Sonic the Hedgehog>Zone 3: Mirage Road>Act 2|38|u32|0..999999
+Sonic the Hedgehog>Zone 3: Mirage Road>VS Boss|3c|u32|0..999999
+Sonic the Hedgehog>Zone 4: Night Carnival>Act 1|40|u32|0..999999
+Sonic the Hedgehog>Zone 4: Night Carnival>Act 2|44|u32|0..999999
+Sonic the Hedgehog>Zone 4: Night Carnival>VS Boss|48|u32|0..999999
+Sonic the Hedgehog>Zone 5: Huge Crisis>Act 1|4c|u32|0..999999
+Sonic the Hedgehog>Zone 5: Huge Crisis>Act 2|50|u32|0..999999
+Sonic the Hedgehog>Zone 5: Huge Crisis>VS Boss|54|u32|0..999999
+Sonic the Hedgehog>Zone 6: Altitude Limit>Act 1|58|u32|0..999999
+Sonic the Hedgehog>Zone 6: Altitude Limit>Act 2|5c|u32|0..999999
+Sonic the Hedgehog>Zone 6: Altitude Limit>VS Boss|60|u32|0..999999
+Sonic the Hedgehog>Zone 7: Dead Line>Act 1|64|u32|0..999999
+Sonic the Hedgehog>Zone 7: Dead Line>Act 2|68|u32|0..999999
+Sonic the Hedgehog>Zone 7: Dead Line>VS Boss|6c|u32|0..999999
+Sonic the Hedgehog>General>Progression|18|u16|@sonicProgressions
+Sonic the Hedgehog>General>Lives|1a|u8|0..99
+Sonic the Hedgehog>General>Chaos Emeralds>Red|1b|b0
+Sonic the Hedgehog>General>Chaos Emeralds>Blue|1b|b1
+Sonic the Hedgehog>General>Chaos Emeralds>Yellow|1b|b2
+Sonic the Hedgehog>General>Chaos Emeralds>Green|1b|b3
+Sonic the Hedgehog>General>Chaos Emeralds>White|1b|b4
+Sonic the Hedgehog>General>Chaos Emeralds>Cyan|1b|b5
+Sonic the Hedgehog>General>Chaos Emeralds>Purple|1b|b6
+Blaze the Cat>Zone 1: Night Carnival>Act 1|74|u32|0..999999
+Blaze the Cat>Zone 1: Night Carnival>Act 2|78|u32|0..999999
+Blaze the Cat>Zone 1: Night Carnival>VS Boss|7c|u32|0..999999
+Blaze the Cat>Zone 2: Leaf Storm>Act 1|80|u32|0..999999
+Blaze the Cat>Zone 2: Leaf Storm>Act 2|84|u32|0..999999
+Blaze the Cat>Zone 2: Leaf Storm>VS Boss|88|u32|0..999999
+Blaze the Cat>Zone 3: Mirage Road>Act 1|8c|u32|0..999999
+Blaze the Cat>Zone 3: Mirage Road>Act 2|90|u32|0..999999
+Blaze the Cat>Zone 3: Mirage Road>VS Boss|94|u32|0..999999
+Blaze the Cat>Zone 4: Water Palace>Act 1|98|u32|0..999999
+Blaze the Cat>Zone 4: Water Palace>Act 2|9c|u32|0..999999
+Blaze the Cat>Zone 4: Water Palace>VS Boss|a0|u32|0..999999
+Blaze the Cat>Zone 5: Altitude Limit>Act 1|a4|u32|0..999999
+Blaze the Cat>Zone 5: Altitude Limit>Act 2|a8|u32|0..999999
+Blaze the Cat>Zone 5: Altitude Limit>VS Boss|ac|u32|0..999999
+Blaze the Cat>Zone 6: Huge Crisis>Act 1|b0|u32|0..999999
+Blaze the Cat>Zone 6: Huge Crisis>Act 2|b4|u32|0..999999
+Blaze the Cat>Zone 6: Huge Crisis>VS Boss|b8|u32|0..999999
+Blaze the Cat>Zone 7: Dead Line>Act 1|bc|u32|0..999999
+Blaze the Cat>Zone 7: Dead Line>Act 2|c0|u32|0..999999
+Blaze the Cat>Zone 7: Dead Line>VS Boss|c4|u32|0..999999
+Blaze the Cat>General>Progression|70|u16|@blazeProgressions
+Blaze the Cat>General>Lives|72|u8|0..99
+Options>Difficulty|14|u8:0:1|@difficulties
+Options>Time Limit|14|u8:1:1|@optionBooleanReversed

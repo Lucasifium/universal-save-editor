@@ -56407,3 +56407,24 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Spielansicht: Kristalle, Rott, Gesundheitsverbesserungen, Fähigkeiten und Hüte
+
+An emulator's .sav file of the Game Boy Advance game. Coins, class, cups, and the characters, courses and tests of each save slot.
+= Eine .sav-Datei eines Emulators vom Game-Boy-Advance-Spiel. Münzen, Klasse, Pokale sowie die Figuren, Strecken und Prüfungen jedes Speicherplatzes.
+
+An emulator's .sav file of the Nintendo DS game. Lives, story progress, Chaos Emeralds and the best score of every act for Sonic and Blaze.
+= Eine .sav-Datei eines Emulators vom Nintendo-DS-Spiel. Leben, Fortschritt der Geschichte, Chaos Emeralds und die Bestpunktzahl jedes Akts für Sonic und Blaze.
+
+A Dreamcast (.vms, .dci) or PlayStation 2 save. Level, experience, points, and every character and color bought in the shop.
+= Ein Spielstand der Dreamcast (.vms, .dci) oder PlayStation 2. Level, Erfahrung, Punkte und jede im Shop gekaufte Figur und Farbe.
+
+A PlayStation save (memory card, .mcs, .psx or .psv). The levels you have reached, and the weapons, ammunition, medi packs, secrets and statistics of each one.
+= Ein PlayStation-Spielstand (Memory Card, .mcs, .psx oder .psv). Die erreichten Level und zu jedem die Waffen, Munition, Medi-Packs, Geheimnisse und Statistiken.
+
+An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level, power fists, masks, silver lums, cages and story events of each save slot. Broken cages lengthen the health bar.
+= Eine Controller-Pak-Datei (.mpk) eines Emulators vom Nintendo-64-Spiel. Aktuelles Level, Zauberfäuste, Masken, silberne Lums, Käfige und Ereignisse jedes Speicherplatzes. Zerbrochene Käfige verlängern die Lebensleiste.
+
+A GameCube .gci or PlayStation 2 save. The modes, characters, costumes, stages and weapons unlocked, the gold and experience of Weapon Master mode, and the options.
+= Ein GameCube-Spielstand (.gci) oder ein Spielstand der PlayStation 2. Freigeschaltete Modi, Figuren, Kostüme, Arenen und Waffen, Gold und Erfahrung im Waffenmeister-Modus und die Optionen.
+
+A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
+= Ein GameCube-Spielstand (.gci) oder ein Spielstand der PlayStation 2. Aktuelle Mission, Bestpunktzahl und Medaille jeder Mission sowie die Gold- und Platinbelohnungen jedes Speicherplatzes.

@@ -17,8 +17,9 @@ pub fn base(d: &[u8]) -> Option<usize> {
     };
     let o = b + 0x20;
     let s = (0..0x1c).step_by(2).map(|i| u32::from(u16::from_be_bytes([d[o + i], d[o + i + 1]]))).sum::<u32>() & 0xffff;
-    let want = (s << 16) | (0xfff2u32.wrapping_sub(s) & 0xffff);
-    (u32::from_be_bytes(d[o + 0x1c..o + 0x20].try_into().ok()?) == want).then_some(b)
+    let check = d[o + 0x1c..o + 0x20].try_into().map(u32::from_be_bytes).ok()?;
+    // DexDrive cards count the second half from 0xFFFE.
+    [0xfff2u32, 0xfffe].iter().any(|n| check == (s << 16) | (n.wrapping_sub(s) & 0xffff)).then_some(b)
 }
 
 /// One note: its game code and the pages it is spread over, in order.

@@ -56401,3 +56401,24 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = ゲーム画面: クリスタル、Rot、体力の強化、アビリティ、帽子
+
+An emulator's .sav file of the Game Boy Advance game. Coins, class, cups, and the characters, courses and tests of each save slot.
+= エミュレーターの.savファイル(ゲームボーイアドバンス版)。セーブスロットごとのコイン、クラス、カップ、キャラクター、コース、テストを編集できます。
+
+An emulator's .sav file of the Nintendo DS game. Lives, story progress, Chaos Emeralds and the best score of every act for Sonic and Blaze.
+= エミュレーターの.savファイル(ニンテンドーDS版)。ソニックとブレイズの残機、ストーリーの進行、カオスエメラルド、各アクトのベストスコアを編集できます。
+
+A Dreamcast (.vms, .dci) or PlayStation 2 save. Level, experience, points, and every character and color bought in the shop.
+= ドリームキャスト(.vms、.dci)またはPlayStation 2のセーブ。レベル、経験値、ポイント、ショップで買ったキャラクターとカラーを編集できます。
+
+A PlayStation save (memory card, .mcs, .psx or .psv). The levels you have reached, and the weapons, ammunition, medi packs, secrets and statistics of each one.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。到達したレベルと、レベルごとの武器、弾薬、メディパック、シークレット、統計を編集できます。
+
+An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level, power fists, masks, silver lums, cages and story events of each save slot. Broken cages lengthen the health bar.
+= エミュレーターのコントローラパックファイル(.mpk、NINTENDO 64版)。セーブスロットごとの現在のレベル、パワーフィスト、マスク、シルバーラム、檻、ストーリーの出来事を編集できます。檻を壊すと体力ゲージが伸びます。
+
+A GameCube .gci or PlayStation 2 save. The modes, characters, costumes, stages and weapons unlocked, the gold and experience of Weapon Master mode, and the options.
+= ゲームキューブ(.gci)またはPlayStation 2のセーブ。解放済みのモード、キャラクター、コスチューム、ステージ、武器、ウェポンマスターモードのゴールドと経験値、オプションを編集できます。
+
+A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
+= ゲームキューブ(.gci)またはPlayStation 2のセーブ。セーブスロットごとの現在のミッション、各ミッションのハイスコアとメダル、ゴールドとプラチナの報酬を編集できます。
