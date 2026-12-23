@@ -1,6 +1,7 @@
 //! Need for Speed: Underground (2003) profiles (`.ugd`, 63,123 bytes): a short head with the save's
 //! name and time, then the profile, closed by its Adler-32. The bank account is three numbers: the
 //! money in hand, everything earned and everything spent, and the first is the second less the third.
+//! Profiles changed with a trainer hold three that disagree, so only the money is written.
 
 use super::fields::{Builder, Checksum, Kind};
 use super::luabins::adler32;

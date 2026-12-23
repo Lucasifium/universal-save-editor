@@ -2,6 +2,7 @@
 //! Speed use) with a header of 0x160 bytes and 128 KiB of body, both summed. The body holds
 //! blocks of `id, 0, size, data`. One keeps the books: money spent, how many bookings follow,
 //! money earned, and the money in hand, which is what was earned less what was spent.
+//! Saves changed with a trainer hold three that disagree, so only the money is written.
 
 use super::deadspace2::mc02_sum;
 use super::fields::{Builder, Checksum, Kind};
@@ -29,10 +30,7 @@ pub fn looks(d: &[u8]) -> bool {
 fn block(d: &[u8], id: u32) -> Option<(usize, usize)> {
     let mut at = BODY + 4;
     while let (Some(found @ 1..), Some(0), Some(size)) = (u32_at(d, at), u32_at(d, at + 4), u32_at(d, at + 8)) {
-        let next = at + 12 + size as usize;
-        if next > d.len() {
-            break;
-        }
+        let Some(next) = (at + 12).checked_add(size as usize).filter(|n| *n <= d.len()) else { break };
         if found == id {
             return Some((at + 12, size as usize));
         }
@@ -51,7 +49,7 @@ fn sums(d: &mut Vec<u8>) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (books, size) = block(d, BOOKS).filter(|b| b.1 >= 16 && looks(d)).ok_or("This is not a save of The Godfather: The Game.")?;
-    if size != 28 + 12 * u32_at(d, books + 4).unwrap_or(0) as usize {
+    if u64::from(u32_at(d, books + 4).unwrap_or(0)) * 12 + 28 != size as u64 {
         return Err("The money records of this save are laid out in a way this editor doesn't know.".into());
     }
     let mut whole = d.to_vec();
