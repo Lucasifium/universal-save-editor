@@ -665,6 +665,24 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
     })
 }
 
+/// Every screen this save fits, the likeliest first. Saves of two games built the same way can
+/// fit both; `path` tells them apart when the file is in one game's save folder.
+pub fn fitting(kind: &str, root: &Value, path: &std::path::Path) -> Vec<Game> {
+    let Some(first) = detect(kind, root) else { return vec![] };
+    let mut out = vec![first];
+    if let Game::Simple(i) = first {
+        out.extend(simple::others(kind, root, i).into_iter().map(Game::Simple));
+    }
+    if out.len() > 1 {
+        let words = |s: &str| crate::game_search::fold(s.split('(').next().unwrap_or(s));
+        if let Some(here) = crate::game_match::by_path(path).map(|g| words(g.name)) {
+            // Stable: the others keep their order.
+            out.sort_by_key(|g| g.name().map(words) != Some(here.clone()));
+        }
+    }
+    out
+}
+
 /// One save-wide action offered in the strip at the top of a screen.
 #[derive(Clone, PartialEq)]
 struct QuickAction {
@@ -1425,7 +1443,7 @@ impl GameCtx<'_> {
             // A value that is only shown is as tall as one with a box, so the rows keep their pace.
             ui.set_min_height(ui.spacing().interact_size.y);
             let c = if self.modified(p) { theme::fg(ui, theme::MODIFIED) } else { ui.visuals().text_color() };
-            ui.allocate_ui_with_layout(egui::vec2(label_w, 22.0), egui::Layout::left_to_right(egui::Align::Center), |ui| {
+            ui.allocate_ui_with_layout(egui::vec2(label_w, ui.spacing().interact_size.y), egui::Layout::left_to_right(egui::Align::Center), |ui| {
                 ui.set_width(label_w);
                 let r = ui.add(egui::Label::new(RichText::new(label).color(c)).truncate());
                 find_mark(ui, r.rect, label);
@@ -1553,7 +1571,7 @@ impl GameCtx<'_> {
             let box_w = own.max(before);
             // A bar takes at least 38 px after the box, so the name leaves room for it too.
             let label_w = attribute_label_width(ui, group, name, box_w + if cap.is_some() { 38.0 } else { 0.0 });
-            ui.allocate_ui_with_layout(egui::vec2(label_w, 24.0), egui::Layout::left_to_right(egui::Align::Center), |ui| {
+            ui.allocate_ui_with_layout(egui::vec2(label_w, ui.spacing().interact_size.y), egui::Layout::left_to_right(egui::Align::Center), |ui| {
                 ui.set_width(label_w);
                 let r = ui.add(egui::Label::new(RichText::new(name).color(c)).truncate());
                 find_mark(ui, r.rect, name);
@@ -1827,7 +1845,7 @@ pub fn panel(ui: &mut Ui, title: &str, add: impl FnOnce(&mut Ui)) {
     tab_body(ui, title, |ui| {
         theme::card(ui, |ui| {
             let r = ui.add(egui::Label::new(theme::heading(ui, title)).truncate());
-            theme::diamond(ui, egui::pos2(r.rect.left() - 6.5, r.rect.center().y));
+            theme::diamond(ui, egui::pos2(r.rect.left() - 7.0, r.rect.center().y));
             find_mark(ui, r.rect, title);
             ui.add_space(4.0);
             add(ui);
@@ -2293,6 +2311,22 @@ fn tabs_shown(ui: &mut Ui, id: &str, names: &[String], show: fn(&str) -> &str) -
 mod tests {
     use super::*;
     use serde_json::json;
+
+    #[test]
+    fn a_save_two_games_fit_offers_both_and_the_folder_decides() {
+        let kind = "Unreal Engine save (AfrPersistentUser)";
+        let racers = json!({"ShopData": {"AvailableCoins": 5}, "PlayerStats": {"ChampionshipWon": 1, "QuickRaceWon": 2, "RacesWon": 3, "RacesPlayed": 4}, "CareerProgression": [{"bLocked": false}]});
+        let names = |path: &str| fitting(kind, &racers, std::path::Path::new(path)).iter().filter_map(|g| g.name()).collect::<Vec<_>>();
+        let (spy, xenon) = ("Fast & Furious Spy Racers: Rise of SH1FT3R", "Xenon Racer");
+        // Nothing in the path to go by: the screen the save has always opened on.
+        let plain = names("GameProgression.sav");
+        assert_eq!(plain.len(), 2, "{plain:?}");
+        assert!(plain.contains(&spy) && plain.contains(&xenon));
+        assert_eq!(names("C:/Users/user/AppData/Local/3DClouds/XenonRacer/Saved/SaveGames/GameProgression.sav"), [xenon, spy]);
+        assert_eq!(names("C:/Users/user/AppData/Local/3DClouds/FF/Saved/SaveGames/GameProgression.sav"), [spy, xenon]);
+        // A save only one screen fits offers no choice.
+        assert_eq!(fitting(kind, &json!({"PlayerStats": {"RacesWon": 3}, "CareerProgression": [{"bLocked": false}]}), std::path::Path::new("a.sav")).len(), 1);
+    }
 
     /// A bar means "this far toward the game's own limit". `capped_attribute` calls must say
     /// where the limit comes from (`// cap: ..` on the line above); a value that can go higher,

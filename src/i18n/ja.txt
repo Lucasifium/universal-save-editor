@@ -36777,9 +36777,6 @@ none found
 {0} {1} not changed, the save can't hold that: {2}
 = {0} {1} 件は変更されませんでした（セーブデータに入らない値です）：{2}
 
-Words in any order work ("witcher 3" or "3 witcher"), and so do short names made from the initials of the name with its numbers, such as bg3, gta5 or ff7.
-= 単語は順序を問わず入力できます(「witcher 3」でも「3 witcher」でも可)。名前の頭文字と数字を並べた短い名前(bg3、gta5、ff7 など)も使えます。
-
 Show all {0}
 = {0} 件すべて表示
 
@@ -41628,9 +41625,6 @@ Click a save to open it. Nothing is written until you save, and the file on disk
 
 The badge beside each game says how far editing goes: Screen (a screen of its own), Values (every value by name) or Hex (find a number you know, then change it).
 = 各ゲームの横のバッジは編集できる範囲を示します：画面（専用の画面）、値（すべての値を名前で表示）、16進（知っている数値を探して変更）。
-
-Type part of a name, or short names such as bg3 or ff7; the letters holding a match open by themselves.
-= 名前の一部や bg3、ff7 のような略称を入力すると、該当する文字のグループが自動で開きます。
 
 Look through all the usual places on this computer again, for games added since.
 = このコンピューターのいつもの場所をもう一度すべて探し、その後に追加されたゲームを見つけます。
@@ -62719,3 +62713,36 @@ Abilities (slot 3)
 
 Keys (slot 3)
 = 鍵（スロット3）
+
+A to Z
+= 名前順
+
+By series
+= シリーズ別
+
+By genre
+= ジャンル別
+
+Other games
+= その他のゲーム
+
+How the list is grouped while no name is typed
+= 名前を入力していないときの一覧の並べ方
+
+Part of a name is enough, in any order and with small typos. Short names work too, such as bg3, gta 5 or re4 remake. Enter picks the first game.
+= 名前の一部だけで探せます。順番は自由で、少しの打ち間違いも大丈夫です。bg3、gta 5、re4 remake のような略称も使えます。Enter で先頭のゲームを選びます。
+
+No name matches exactly. Did you mean:
+= 完全に一致する名前はありません。もしかして:
+
+Games found: {0}
+= 見つかったゲーム: {0}
+
+Type part of a name, or a short name such as bg3 or ff7. The closest match comes first.
+= 名前の一部か、bg3 や ff7 のような略称を入力してください。近いものから順に並びます。
+
+This save fits more than one game:
+= このセーブは複数のゲームに当てはまります:
+
+These games keep their saves the same way. Pick the one you play.
+= これらのゲームはセーブの形式が同じです。遊んでいるゲームを選んでください。

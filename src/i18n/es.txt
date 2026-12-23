@@ -36780,9 +36780,6 @@ none found
 {0} {1} not changed, the save can't hold that: {2}
 = {0} {1} sin cambiar, la partida no admite ese valor: {2}
 
-Words in any order work ("witcher 3" or "3 witcher"), and so do short names made from the initials of the name with its numbers, such as bg3, gta5 or ff7.
-= Funcionan las palabras en cualquier orden ("witcher 3" o "3 witcher") y también los nombres cortos formados por las iniciales del nombre con sus números, como bg3, gta5 o ff7.
-
 Show all {0}
 = Mostrar los {0}
 
@@ -41631,9 +41628,6 @@ Click a save to open it. Nothing is written until you save, and the file on disk
 
 The badge beside each game says how far editing goes: Screen (a screen of its own), Values (every value by name) or Hex (find a number you know, then change it).
 = La etiqueta junto a cada juego indica hasta dónde llega la edición: Pantalla (una pantalla propia), Valores (cada valor por nombre) o Hex (busca un número que conozcas y cámbialo).
-
-Type part of a name, or short names such as bg3 or ff7; the letters holding a match open by themselves.
-= Escribe parte de un nombre, o nombres cortos como bg3 o ff7; las letras con coincidencias se abren solas.
 
 Look through all the usual places on this computer again, for games added since.
 = Volver a buscar en todos los sitios habituales de este ordenador, por si hay juegos nuevos.
@@ -62722,3 +62716,36 @@ Abilities (slot 3)
 
 Keys (slot 3)
 = Llaves (ranura 3)
+
+A to Z
+= De la A a la Z
+
+By series
+= Por serie
+
+By genre
+= Por género
+
+Other games
+= Otros juegos
+
+How the list is grouped while no name is typed
+= Cómo se agrupa la lista mientras no escribes un nombre
+
+Part of a name is enough, in any order and with small typos. Short names work too, such as bg3, gta 5 or re4 remake. Enter picks the first game.
+= Basta con parte del nombre, en cualquier orden y con pequeñas erratas. También valen nombres cortos como bg3, gta 5 o re4 remake. Intro elige el primer juego.
+
+No name matches exactly. Did you mean:
+= Ningún nombre coincide del todo. Quizá quisiste decir:
+
+Games found: {0}
+= Juegos encontrados: {0}
+
+Type part of a name, or a short name such as bg3 or ff7. The closest match comes first.
+= Escribe parte de un nombre o un nombre corto como bg3 o ff7. El más parecido sale primero.
+
+This save fits more than one game:
+= Esta partida encaja con más de un juego:
+
+These games keep their saves the same way. Pick the one you play.
+= Estos juegos guardan las partidas de la misma forma. Elige el que juegas.

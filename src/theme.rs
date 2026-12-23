@@ -537,7 +537,7 @@ pub fn focus_ring(ctx: &egui::Context) {
 pub fn card<R>(ui: &mut egui::Ui, add: impl FnOnce(&mut egui::Ui) -> R) -> R {
     // The window colour, so striped rows (drawn in the faint colour) show inside a card.
     let fill = ui.visuals().window_fill;
-    let out = egui::Frame::none().fill(fill).inner_margin(egui::Margin::same(14.0)).show(ui, |ui| {
+    let out = egui::Frame::none().fill(fill).inner_margin(egui::Margin::same(16.0)).show(ui, |ui| {
         ui.set_width(ui.available_width());
         // Not justified, even inside `ui.columns` (whose columns are): a justified label
         // spreads its wrapped lines across the width.

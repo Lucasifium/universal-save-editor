@@ -10,6 +10,10 @@
 - Thief (2014): new screen for gold, focus points, arrows, food and poppies.
 - Carnivores 2: new screen for the points that pay for weapons, areas and dinosaurs.
 - Disney Epic Mickey: Rebrushed: new screen for e-tickets, health, paint, thinner, guardians and sketches.
+- Game search takes short names and numbers either way (bg3, gta 5, dark souls iii), other names a game is known by, and small typos. The closest match comes first.
+- The game list can be grouped by series or genre.
+- When a save fits more than one game, you can switch between their screens.
+- Find my game's saves also looks where Unreal, Ren'Py and Flash games save on Linux and macOS, in games installed inside Wine and Proton prefixes, and in the folder Windows uses for old games installed under Program Files.
 - Faint text, chips and dialogs are easier to read in both themes, maps can be moved and zoomed from the keyboard, and screen readers now name the items in inventory grids.
 - Narita Boy: new screen for health, abilities and keys.
 - Tunche: new screen for shards, charges and every hero's coins and experience.

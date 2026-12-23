@@ -36769,9 +36769,6 @@ none found
 {0} {1} not changed, the save can't hold that: {2}
 = {0} {1} nie zmieniono, zapis nie może tego pomieścić: {2}
 
-Words in any order work ("witcher 3" or "3 witcher"), and so do short names made from the initials of the name with its numbers, such as bg3, gta5 or ff7.
-= Słowa działają w dowolnej kolejności („witcher 3” lub „3 witcher”), podobnie jak krótkie nazwy utworzone z inicjałów nazwy wraz z jej numerami, takie jak bg3, gta5 czy ff7.
-
 Show all {0}
 = Pokaż wszystkie: {0}
 
@@ -41630,9 +41627,6 @@ The badge beside each game says how far editing goes: Screen (a screen of its ow
 
 The most this field takes. Click to set it to {0}.
 = Maksimum, jakie przyjmuje to pole. Kliknij, aby ustawić {0}.
-
-Type part of a name, or short names such as bg3 or ff7; the letters holding a match open by themselves.
-= Wpisz część nazwy lub krótkie nazwy, takie jak bg3 lub ff7; litery zawierające dopasowanie otwierają się same.
 
 What can it open?
 = Co może otworzyć?
@@ -62803,3 +62797,36 @@ Abilities (slot 3)
 
 Keys (slot 3)
 = Klucze (miejsce 3)
+
+A to Z
+= Od A do Z
+
+By series
+= Według serii
+
+By genre
+= Według gatunku
+
+Other games
+= Inne gry
+
+How the list is grouped while no name is typed
+= Jak pogrupowana jest lista, gdy nie wpisano nazwy
+
+Part of a name is enough, in any order and with small typos. Short names work too, such as bg3, gta 5 or re4 remake. Enter picks the first game.
+= Wystarczy część nazwy, w dowolnej kolejności, także z drobną literówką. Działają też skróty, na przykład bg3, gta 5 lub re4 remake. Enter wybiera pierwszą grę.
+
+No name matches exactly. Did you mean:
+= Żadna nazwa nie pasuje dokładnie. Może chodziło o:
+
+Games found: {0}
+= Znalezione gry: {0}
+
+Type part of a name, or a short name such as bg3 or ff7. The closest match comes first.
+= Wpisz część nazwy albo skrót, na przykład bg3 lub ff7. Najlepsze trafienie jest pierwsze.
+
+This save fits more than one game:
+= Ten zapis pasuje do więcej niż jednej gry:
+
+These games keep their saves the same way. Pick the one you play.
+= Te gry zapisują stan w ten sam sposób. Wybierz tę, w którą grasz.

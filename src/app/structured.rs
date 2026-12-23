@@ -22,6 +22,8 @@ impl App {
             }
         };
         let old = self.tab;
+        self.screen_choice(ui);
+        let game = self.doc.as_ref().and_then(|d| d.game).or(game);
         if let Some(g) = game {
             // Many tabs wrap onto more lines rather than running past the window's edge.
             ui.horizontal_wrapped(|ui| {
@@ -122,6 +124,42 @@ impl App {
         }
         ui.add_space(4.0);
         self.structured_body(ui, now);
+    }
+
+    /// For a save that fits the screens of more than one game: which game it is.
+    fn screen_choice(&mut self, ui: &mut egui::Ui) {
+        let Some(d) = self.doc.as_ref().filter(|d| d.screens.len() > 1) else { return };
+        let mut pick = None;
+        ui.horizontal_wrapped(|ui| {
+            ui.weak(tr("This save fits more than one game:")).on_hover_text(tr("These games keep their saves the same way. Pick the one you play."));
+            for &g in &d.screens {
+                let on = d.game == Some(g);
+                let r = ui.selectable_label(on, g.name().unwrap_or_default());
+                theme::mark_selected(ui, &r, on);
+                if r.clicked() && !on {
+                    pick = Some(g);
+                }
+            }
+        });
+        if let Some(g) = pick {
+            self.pick_screen(g);
+        }
+    }
+
+    /// Shows the save on another of the screens it fits. The save and its changes stay as they are.
+    pub(super) fn pick_screen(&mut self, g: crate::game_ui::Game) {
+        // Text typed into Raw JSON is taken over first; while it has a mistake the tab stays open.
+        if !self.commit_raw() {
+            return;
+        }
+        let Some(d) = &mut self.doc else { return };
+        d.game = Some(g);
+        d.opts.screen = Some(g);
+        self.tab = Tab::Game;
+        self.game_section.clear();
+        if let Some(n) = g.name().filter(|n| crate::games::GAMES.iter().any(|g| g.name == *n)) {
+            self.settings.push_recent_game(n);
+        }
     }
 
     /// The tabs of a game's screen: one per section of the screen, then Advanced (the Values and
