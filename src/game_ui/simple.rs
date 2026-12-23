@@ -36,7 +36,7 @@ mod defs;
 mod new_game_tests;
 mod new_specs;
 mod owned;
-mod sts2_ids;
+pub(crate) mod sts2_ids;
 mod hardpc_specs;
 mod ps_specs;
 mod ps2_specs;
@@ -572,7 +572,7 @@ fn name_of(l: &List, id: &str) -> String {
 
 /// Compares names the way a person sorts them: letters without regard to case, and runs of
 /// digits by their value ("Slot 2" before "Slot 10").
-pub(super) fn natural_cmp(a: &str, b: &str) -> std::cmp::Ordering {
+pub(crate) fn natural_cmp(a: &str, b: &str) -> std::cmp::Ordering {
     let (mut x, mut y) = (a.chars().peekable(), b.chars().peekable());
     loop {
         match (x.peek().copied(), y.peek().copied()) {
@@ -827,6 +827,12 @@ fn tr_text(s: &str) -> String {
     s.to_string()
 }
 
+/// A label for a widget that translates what it is given: only one the catalogue doesn't know
+/// needs help first. Translated twice, the German for "Victories" became the German for "Siege".
+fn label_text(s: &str) -> String {
+    if tr_any(s) != s { s.to_string() } else { tr_text(s) }
+}
+
 /// The second places where the game of screen `i` keeps the value at `ptr`.
 pub fn copies(i: u16, root: &Value, ptr: &str) -> Vec<String> {
     let name = &all()[i as usize].name;
@@ -845,7 +851,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     hero(ui, accent, &title, &tr_text(s.subtitle), |ui| {
         for (cap, p) in &tiles {
             if cx.get(p).is_some() {
-                cx.tile(ui, &tr_text(cap), p, accent);
+                cx.tile(ui, &label_text(cap), p, accent);
             }
         }
     });
@@ -854,7 +860,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
         panel(ui, &tr("Difficulty"), |ui| {
             for c in &picks {
                 let levels: Vec<(&str, Value)> = c.levels.iter().map(|(n, v)| (tr(n), Value::from(*v))).collect();
-                cx.difficulty(ui, &tr_text(c.caption), &resolve(cx.root, c.ptr), &levels);
+                cx.difficulty(ui, &label_text(c.caption), &resolve(cx.root, c.ptr), &levels);
             }
         });
     }
@@ -870,17 +876,14 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
             });
         });
     }
-    let rows_of = |sec: &Section| -> Vec<(&'static str, String)> { sec.rows.iter().map(|(l, p)| (tr(l), resolve(cx.root, p))).collect() };
+    let rows_of = |sec: &Section| -> Vec<(&'static str, String)> { sec.rows.iter().map(|(l, p)| (*l, resolve(cx.root, p))).collect() };
     // A list or a group (upgrades nobody bought yet) is no single value to show.
     let single = |p: &String| cx.get(p).is_some_and(|v| !v.is_object() && !v.is_array());
     let visible: Vec<(&Section, Vec<(&str, String)>)> =
         s.sections.iter().map(|sec| (sec, rows_of(sec))).filter(|(_, rows)| rows.iter().any(|(_, p)| single(p))).collect();
     columns(ui, 360.0, visible.len(), |ui, k| {
         let (sec, rows) = &visible[k];
-        // `panel` translates the title itself; only a "Name: rest" title needs help here. (Twice
-        // turned the German for "Attributes" into the German for "Attribute".)
-        let known = crate::i18n::tr_any(sec.title) != sec.title;
-        panel(ui, if known { sec.title.to_string() } else { tr_text(sec.title) }.as_str(), |ui| {
+        panel(ui, &label_text(sec.title), |ui| {
             let shown: Vec<&(&str, String)> = rows.iter().filter(|(_, p)| cx.get(p).is_some_and(|v| !v.is_object() && !v.is_array())).collect();
             // In columns where the window is wide, so a long panel doesn't leave most of it empty.
             super::row_columns(ui, 380.0, shown.len(), |ui, range, col| {
@@ -891,7 +894,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                 let grid = egui::Grid::new(("simple_grid", i, k, col)).num_columns(2).spacing([14.0, 5.0]).max_col_width((ui.available_width() - 110.0 - 14.0 - steppers).max(90.0));
                 grid.show(ui, |ui| {
                     for (label, p) in &shown[range] {
-                        cx.grid_row(ui, &tr_text(label), p, 110.0);
+                        cx.grid_row(ui, &label_text(label), p, 110.0);
                     }
                 });
             });
@@ -1081,6 +1084,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
             if s.name == "Sons of the Forest: companions" {
                 super::sotf::companions(ui, cx);
             }
+            if s.name == "Slime Rancher" {
+                super::slime::blueprints(ui, cx);
+            }
             if s.name == "No Man's Sky" {
                 super::nms::show(ui, cx);
             }
@@ -1160,6 +1166,30 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                 });
             }
         }
+    }
+    if s.name == "SnowRunner" {
+        super::roads::snowrunner(ui, cx);
+    }
+    if s.name == "BeamNG.drive" {
+        super::roads::beamng(ui, cx);
+    }
+    match s.name {
+        "Car Mechanic Simulator 2021" => super::workshop::cars_2021(ui, cx),
+        "Car Mechanic Simulator 2018 upgrades" => super::workshop::cars_2018(ui, cx),
+        "House Flipper" => super::workshop::house_flipper(ui, cx),
+        "PC Building Simulator" => super::workshop::pc_building(ui, cx),
+        "Tavern Master" => super::workshop::tavern_master(ui, cx),
+        "FTL: Faster Than Light" => super::ftl::run(ui, cx),
+        "FTL: Faster Than Light profile" => super::ftl::profile(ui, cx),
+        "Slay the Spire 2 run" => super::spire2::show(ui, cx),
+        "Thief Simulator" => super::workshop::thief_simulator(ui, cx),
+        "Space Haven" => super::space::space_haven(ui, cx),
+        "WorldBox - God Simulator" => super::worldbox::show(ui, cx),
+        "Kerbal Space Program" => super::space::kerbal(ui, cx),
+        _ => {}
+    }
+    if s.name == "Fallout Shelter" {
+        super::fallout_shelter::show(ui, cx);
     }
     if s.name == COTL {
         super::cult::show(ui, cx);

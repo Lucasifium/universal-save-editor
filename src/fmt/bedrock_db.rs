@@ -3,12 +3,19 @@
 //! little-endian NBT. The database is loaded into memory (Mojang's tables compress blocks with
 //! zlib, id 2, or raw deflate, id 4), the player is read or written there, and the database's
 //! files replace the old `db/` set in a new archive, which is read back before it is used.
+//!
+//! In a world's own folder the player opens from the database's log (`db/<number>.log`), the
+//! file the game's last writes are in. The database reads that log again whenever it opens, so
+//! one more record at its end replaces the player and no other file has to change.
 
 use rusty_leveldb::env::{Env, FileLock, Logger, RandomAccess};
-use rusty_leveldb::{Compressor, CompressorList, MemEnv, Options, Status, StatusCode, DB};
+use rusty_leveldb::{Compressor, CompressorList, LdbIterator, MemEnv, Options, Status, StatusCode, DB};
 use std::io::{Cursor, Read, Write};
 use std::path::{Path, PathBuf};
 use std::rc::Rc;
+use std::sync::Arc;
+
+use super::sumfind::Algo;
 
 /// The archive entry the player is shown under (it is not a file of the archive).
 pub const PLAYER: &str = "db/~local_player";
@@ -60,8 +67,7 @@ fn open(archive: &[u8]) -> Result<(DB, Rc<Box<dyn Env>>), String> {
         return Err("the world is too big to open".into());
     }
     let mut zip = zip::ZipArchive::new(Cursor::new(archive)).map_err(|e| e.to_string())?;
-    let env: Rc<Box<dyn Env>> = Rc::new(Box::new(Clocked(MemEnv::new())));
-    env.mkdir(Path::new("db")).map_err(|e| e.to_string())?;
+    let mut files = vec![];
     let mut total = 0usize;
     for i in 0..zip.len() {
         let mut f = zip.by_index(i).map_err(|e| e.to_string())?;
@@ -80,6 +86,24 @@ fn open(archive: &[u8]) -> Result<(DB, Rc<Box<dyn Env>>), String> {
         if total > MAX {
             return Err("the world's database is too big to open".into());
         }
+        files.push((name, b));
+    }
+    open_files(files)
+}
+
+/// The player's record. `DB::get` misses a key whose newest write ends a table block, which is
+/// where a player written last lands, so it is looked up with an iterator.
+fn player_of(db: &mut DB) -> Option<Vec<u8>> {
+    let mut it = db.new_iter().ok()?;
+    it.seek(KEY);
+    it.current().filter(|(k, _)| k[..] == *KEY).map(|(_, v)| v.to_vec())
+}
+
+/// The database made of `files` (each named `db/…`), opened in memory.
+fn open_files(files: Vec<(String, Vec<u8>)>) -> Result<(DB, Rc<Box<dyn Env>>), String> {
+    let env: Rc<Box<dyn Env>> = Rc::new(Box::new(Clocked(MemEnv::new())));
+    env.mkdir(Path::new("db")).map_err(|e| e.to_string())?;
+    for (name, b) in files {
         let mut w = env.open_writable_file(Path::new(&name)).map_err(|e| e.to_string())?;
         w.write_all(&b).map_err(|e| e.to_string())?;
     }
@@ -159,7 +183,7 @@ pub fn read_player(archive: &[u8]) -> Option<Vec<u8>> {
 
 fn read_player_inner(archive: &[u8]) -> Option<Vec<u8>> {
     let (mut db, _) = open(archive).ok()?;
-    db.get(KEY).map(|b| b.to_vec())
+    player_of(&mut db)
 }
 
 /// The world archive with the local player replaced by `player`: every entry outside `db/` is
@@ -175,7 +199,7 @@ fn write_player_inner(archive: &[u8], player: &[u8]) -> Result<Vec<u8>, String> 
         return Ok(archive.to_vec());
     }
     let (mut db, env) = open(archive)?;
-    if db.get(KEY).is_none() {
+    if player_of(&mut db).is_none() {
         return Err("the world has no local player".into());
     }
     db.put(KEY, player).map_err(|e| e.to_string())?;
@@ -225,9 +249,318 @@ fn write_player_inner(archive: &[u8], player: &[u8]) -> Result<Vec<u8>, String> 
     Ok(new)
 }
 
+/// A world folder's database log, with what it takes to add the player to it.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Log {
+    data: Arc<Vec<u8>>,
+    player: Arc<Vec<u8>>,
+    /// The number the database gives its next write.
+    next: u64,
+}
+
+/// LevelDB logs are blocks of this size, holding records with a header of `HEAD` bytes (masked
+/// CRC-32C, length, kind). A record too long for its block goes on in the next one.
+const BLOCK: usize = 32 << 10;
+const HEAD: usize = 7;
+
+fn number(name: &str, ext: &str) -> Option<u64> {
+    name.strip_suffix(ext).filter(|n| n.bytes().all(|b| b.is_ascii_digit())).and_then(|n| n.parse().ok())
+}
+
+fn sum(kind: u8, part: &[u8]) -> u32 {
+    let c = Algo::Crc32c.value(&[&[kind], part].concat()) as u32;
+    c.rotate_right(15).wrapping_add(0xa282_ead8)
+}
+
+/// The records of a log; `None` when it doesn't end cleanly after one.
+fn records(log: &[u8]) -> Option<Vec<Vec<u8>>> {
+    let mut out = vec![];
+    let mut part: Option<Vec<u8>> = None;
+    for block in log.chunks(BLOCK) {
+        let mut at = 0;
+        while block.len() - at >= HEAD {
+            let h = &block[at..at + HEAD];
+            let (crc, len, kind) = (u32::from_le_bytes(h[..4].try_into().ok()?), usize::from(u16::from_le_bytes([h[4], h[5]])), h[6]);
+            let body = block.get(at + HEAD..at + HEAD + len)?;
+            if crc != sum(kind, body) {
+                return None;
+            }
+            at += HEAD + len;
+            match (kind, &mut part) {
+                (1, None) => out.push(body.to_vec()),
+                (2, None) => part = Some(body.to_vec()),
+                (3, Some(p)) => p.extend_from_slice(body),
+                (4, Some(p)) => {
+                    p.extend_from_slice(body);
+                    out.extend(part.take());
+                }
+                _ => return None,
+            }
+        }
+        // The few bytes left at the end of a block are zeros.
+        if block[at..].iter().any(|b| *b != 0) || (at < block.len() && block.len() < BLOCK) {
+            return None;
+        }
+    }
+    part.is_none().then_some(out)
+}
+
+/// `log` with one more record.
+fn with_record(log: &[u8], record: &[u8]) -> Vec<u8> {
+    let mut out = log.to_vec();
+    let mut rest = record;
+    let mut first = true;
+    loop {
+        let mut room = BLOCK - out.len() % BLOCK;
+        if room < HEAD {
+            out.resize(out.len() + room, 0);
+            room = BLOCK;
+        }
+        let (part, after) = rest.split_at(rest.len().min(room - HEAD));
+        let kind = match (first, after.is_empty()) {
+            (true, true) => 1,
+            (true, false) => 2,
+            (false, false) => 3,
+            (false, true) => 4,
+        };
+        out.extend(sum(kind, part).to_le_bytes());
+        out.extend((part.len() as u16).to_le_bytes());
+        out.push(kind);
+        out.extend_from_slice(part);
+        (rest, first) = (after, false);
+        if rest.is_empty() {
+            return out;
+        }
+    }
+}
+
+fn varint(d: &mut &[u8]) -> Option<u64> {
+    let mut n = 0u64;
+    for shift in (0..64).step_by(7) {
+        let (b, rest) = d.split_first()?;
+        *d = rest;
+        n |= u64::from(b & 0x7f) << shift;
+        if b & 0x80 == 0 {
+            return Some(n);
+        }
+    }
+    None
+}
+
+/// The first log still in use and the last write number a database's manifest gives.
+fn manifest(data: &[u8]) -> Option<(u64, u64)> {
+    let (mut log, mut last) = (0, 0);
+    for r in records(data)? {
+        let mut d = &r[..];
+        let text = |d: &mut &[u8]| -> Option<()> {
+            let n = usize::try_from(varint(d)?).ok()?;
+            *d = d.get(n..)?;
+            Some(())
+        };
+        while !d.is_empty() {
+            match varint(&mut d)? {
+                1 => text(&mut d)?,
+                2 => log = varint(&mut d)?,
+                4 => last = varint(&mut d)?,
+                3 | 9 => {
+                    varint(&mut d)?;
+                }
+                5 => {
+                    varint(&mut d)?;
+                    text(&mut d)?;
+                }
+                6 => {
+                    varint(&mut d)?;
+                    varint(&mut d)?;
+                }
+                7 => {
+                    (0..3).try_for_each(|_| varint(&mut d).map(|_| ()))?;
+                    text(&mut d)?;
+                    text(&mut d)?;
+                }
+                _ => return None,
+            }
+        }
+    }
+    Some((log, last))
+}
+
+/// Opens the log `data` of the database it is in (`path`), when it is the newest one and the
+/// world has a local player.
+pub fn open_log(data: &[u8], path: Option<&Path>) -> Option<(Log, Vec<u8>)> {
+    let path = path?;
+    let name = path.file_name()?.to_str()?;
+    let this = number(name, ".log")?;
+    let dir = path.parent()?;
+    if data.len() > MAX || !dir.join("CURRENT").is_file() || !dir.parent()?.join("level.dat").is_file() {
+        return None;
+    }
+    records(data)?;
+    let mut files = vec![(format!("db/{name}"), data.to_vec())];
+    let mut total = data.len();
+    for e in std::fs::read_dir(dir).ok()?.flatten() {
+        let Ok(n) = e.file_name().into_string() else { continue };
+        // A database in use has only this log, or a newer one the game writes to.
+        if number(&n, ".log").is_some_and(|other| other > this) {
+            return None;
+        }
+        let part = n == "CURRENT" || n.starts_with("MANIFEST-") || [".ldb", ".sst", ".log"].iter().any(|x| number(&n, x).is_some());
+        if n == name || !part {
+            continue;
+        }
+        total = total.saturating_add(usize::try_from(e.metadata().ok()?.len()).ok()?);
+        if total > MAX {
+            return None;
+        }
+        files.push((format!("db/{n}"), std::fs::read(e.path()).ok()?));
+    }
+    let find = |n: &str| files.iter().find(|f| f.0 == n).map(|f| &f.1[..]);
+    let current = std::str::from_utf8(find("db/CURRENT")?).ok()?.trim_end();
+    let (first, last) = manifest(find(&format!("db/{current}"))?)?;
+    if this < first {
+        return None;
+    }
+    let mut next = last + 1;
+    for (_, log) in files.iter().filter(|(n, _)| n.ends_with(".log")) {
+        for r in records(log)? {
+            let (seq, count) = (u64::from_le_bytes(r.get(..8)?.try_into().ok()?), u32::from_le_bytes(r.get(8..12)?.try_into().ok()?));
+            next = next.max(seq.checked_add(u64::from(count))?);
+        }
+    }
+    let player = std::panic::catch_unwind(move || player_of(&mut open_files(files).ok()?.0)).ok()??;
+    Some((Log { data: Arc::new(data.to_vec()), player: Arc::new(player.clone()), next }, player))
+}
+
+/// The log with `player` written at its end; as it was when the player didn't change.
+pub fn write_log(log: &Log, player: &[u8]) -> Vec<u8> {
+    if player == &log.player[..] {
+        return log.data.to_vec();
+    }
+    // One write: its number, how many keys, then kind (1 puts), key and value.
+    let mut r = log.next.to_le_bytes().to_vec();
+    r.extend(1u32.to_le_bytes());
+    r.push(1);
+    for part in [KEY, player] {
+        let mut n = part.len();
+        while n >= 0x80 {
+            r.push(n as u8 | 0x80);
+            n >>= 7;
+        }
+        r.push(n as u8);
+        r.extend_from_slice(part);
+    }
+    with_record(&log.data, &r)
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    /// The files of `world(player)` in a folder, with the path of its newest log.
+    fn folder(name: &str, archive: &[u8]) -> PathBuf {
+        let dir = std::env::temp_dir().join(format!("bedrock_{name}_{}", std::process::id()));
+        std::fs::create_dir_all(dir.join("db")).unwrap();
+        let mut z = zip::ZipArchive::new(Cursor::new(archive)).unwrap();
+        for i in 0..z.len() {
+            let mut f = z.by_index(i).unwrap();
+            let Some(p) = f.enclosed_name().filter(|_| f.is_file()) else { continue };
+            std::fs::create_dir_all(dir.join(&p).parent().unwrap()).unwrap();
+            let mut b = vec![];
+            f.read_to_end(&mut b).unwrap();
+            std::fs::write(dir.join(p), b).unwrap();
+        }
+        dir
+    }
+
+    fn newest_log(dir: &Path) -> PathBuf {
+        find_log(dir).expect("a log")
+    }
+
+    fn find_log(dir: &Path) -> Option<PathBuf> {
+        let logs = std::fs::read_dir(dir.join("db")).unwrap().flatten().filter_map(|e| Some((number(e.file_name().to_str()?, ".log")?, e.path())));
+        Some(logs.max()?.1)
+    }
+
+    #[test]
+    fn records_cross_blocks() {
+        let mut log = vec![];
+        let all: Vec<Vec<u8>> = [0usize, 5, BLOCK - 40, 3, 100_000, BLOCK - HEAD, 1].iter().map(|n| vec![*n as u8; *n]).collect();
+        for r in &all {
+            log = with_record(&log, r);
+        }
+        assert_eq!(records(&log).unwrap(), all);
+        assert!(records(&log[..log.len() - 1]).is_none());
+        log[HEAD * 2 + 1] ^= 1;
+        assert!(records(&log).is_none());
+    }
+
+    #[test]
+    fn the_player_is_written_at_the_end_of_the_log() {
+        let dir = folder("log", &world(b"old player"));
+        let path = newest_log(&dir);
+        let raw = std::fs::read(&path).unwrap();
+        let (log, player) = open_log(&raw, Some(&path)).unwrap();
+        assert_eq!(player, b"old player");
+        assert_eq!(write_log(&log, &player), raw);
+        // Twice, the second time on top of the first and longer than a block.
+        let mut raw = raw;
+        for new in [b"new player".to_vec(), vec![9; 70_000]] {
+            let (log, _) = open_log(&raw, Some(&path)).unwrap();
+            raw = write_log(&log, &new);
+            std::fs::write(&path, &raw).unwrap();
+            let (_, player) = open_log(&raw, Some(&path)).unwrap();
+            assert_eq!(player, new);
+        }
+        // A log cut short, an older one, or one that isn't in a world.
+        assert!(open_log(&raw[..raw.len() - 3], Some(&path)).is_none());
+        assert!(open_log(&raw, Some(Path::new("C:/Users/user/000003.log"))).is_none());
+        std::fs::write(path.with_file_name("999999.log"), b"").unwrap();
+        assert!(open_log(&raw, Some(&path)).is_none());
+        std::fs::remove_dir_all(dir).unwrap();
+    }
+
+    /// Research aid: the worlds of SAVE_EDITOR_MCWORLD as folders. The player is changed in the
+    /// log and every other key must stay as it was.
+    #[test]
+    #[ignore]
+    fn real_folders() {
+        for (i, p) in std::env::var("SAVE_EDITOR_MCWORLD").unwrap().split('|').filter(|s| !s.is_empty()).enumerate() {
+            let archive = std::fs::read(p).unwrap();
+            let dir = folder(&format!("real{i}"), &archive);
+            let Some(path) = find_log(&dir) else {
+                println!("{p}: no log");
+                std::fs::remove_dir_all(dir).unwrap();
+                continue;
+            };
+            let raw = std::fs::read(&path).unwrap();
+            let Some((log, player)) = open_log(&raw, Some(&path)) else {
+                println!("{p}: not opened ({} bytes of log)", raw.len());
+                std::fs::remove_dir_all(dir).unwrap();
+                continue;
+            };
+            assert_eq!(read_player(&archive).as_deref(), Some(&player[..]));
+            let mut new = player.clone();
+            new.extend(b"changed");
+            let out = write_log(&log, &new);
+            assert!(out.starts_with(&raw));
+            assert_eq!(open_log(&out, Some(&path)).unwrap().1, new);
+            std::fs::write(&path, &out).unwrap();
+            // The folder as an archive again, to list every key.
+            use zip::write::SimpleFileOptions;
+            let mut z = zip::ZipWriter::new(Cursor::new(Vec::new()));
+            for e in std::fs::read_dir(dir.join("db")).unwrap().flatten().filter(|e| e.path().is_file()) {
+                z.start_file(format!("db/{}", e.file_name().to_string_lossy()), SimpleFileOptions::default()).unwrap();
+                z.write_all(&std::fs::read(e.path()).unwrap()).unwrap();
+            }
+            let again = z.finish().unwrap().into_inner();
+            let (a, b) = (all(&archive), all(&again));
+            assert_eq!(a.len(), b.len());
+            let differ: Vec<_> = a.iter().zip(&b).filter(|(x, y)| x != y).map(|(x, _)| x.0.clone()).collect();
+            assert_eq!(differ, [KEY.to_vec()]);
+            println!("{p}: {} keys, next write {}", a.len(), log.next);
+            std::fs::remove_dir_all(dir).unwrap();
+        }
+    }
 
     /// A world archive made here: level.dat, a database holding the player and one other key,
     /// and a file outside `db/`.
@@ -296,7 +629,6 @@ mod tests {
 
     /// Every key and value of a world's database.
     fn all(archive: &[u8]) -> Vec<(Vec<u8>, Vec<u8>)> {
-        use rusty_leveldb::LdbIterator;
         let (mut db, _) = open(archive).unwrap();
         let mut it = db.new_iter().unwrap();
         let mut out = vec![];

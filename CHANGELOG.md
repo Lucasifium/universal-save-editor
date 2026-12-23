@@ -2,6 +2,50 @@
 
 ## Unreleased
 
+- Hammerwatch: new screen for each player's class, money, lives, health, mana and potion, the difficulty and the modifiers.
+- Jagged Alliance: new screen for money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in.
+- The Elder Scrolls Adventures: Redguard: new screen for gold, potions and other supplies, and which items Cyrus carries.
+- Jagged Alliance: Back in Action: new screen for money, and the level, experience, attributes and skills of your team and of every other mercenary.
+- Jagged Alliance: Crossfire: new screen for money, and the level, experience, attributes and skills of your team and of every other mercenary.
+- Enclave: new screen for gold, the gold found in each mission, and what each character carries.
+- Knights of the Temple: Infernal Crusade: new screen for health, mana, the weapon of each kind, arrows, armour, divine powers, combos and special attacks.
+- Disciples III: Renaissance: new screen for gold, stone and mana, and your units' HP and attributes, skill points, runes and other items.
+- Omega Quintet: new screen for money, each character's level, experience, HP and SP, and the count of the items, materials, weapons and equipment you carry.
+- ZanZarah: The Hidden Portal: new screen for gold, potions and orbs, and each fairy's level and experience.
+- Warhammer 40,000: Dawn of War II: new screen for the experience and the four traits (stamina, strength, ranged and will) of the Force Commander and every squad.
+- Warhammer 40,000: Dawn of War II - Chaos Rising: new screen for the experience and the four traits (stamina, strength, ranged and will) of the Force Commander and every squad, and their corruption.
+- Rise of the Argonauts: new screen for every power of Ares, Hermes, Apollo and Athena, and the weapons, shields and armour you own.
+- Agarest: Generations of War: new screen for gold, TP, EP, and each character's level, experience, HP and stats.
+- Dungeon Rats: new screen for level, health, skill points, stats and skills of yourself, your companions and the other living fighters.
+- Gothic 3: new screen for gold, level, experience, learning points, life energy, endurance, mana and attributes, also for Forsaken Gods.
+- The Fall: Last Days of Gaia: new screen for each party member's experience, attributes, skills and unspent points, rounds in ammo packs, and weapon and armor condition.
+- MechCommander 2: new screen for C-Bills, and each pilot's rank, gunnery, piloting and kills.
+- The Last Hero of Nostalgaia: new screen for Memory, stats, and the count of each item you carry.
+- Return to Krondor: new screen for each party member's level, experience, advancement points, health and spell points, and the items they carry.
+- Immortal: Unchained: new screen for Bits, attributes, and the count of each item you carry.
+- The Disappearing of Gensokyo: new screen for points, each character's level and experience, and Kogasa's upgrades.
+- Breath of Fire IV: new screen for Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag.
+- Dungeon Lords: new screen for gold, experience, advancement points, attributes, protections and all 43 skills.
+- Shining Resonance Refrain: new screen for money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button.
+- SpellForce: The Order of Dawn: new screen for level, experience, free points, money, attributes and schools, also for The Breath of Winter and Shadow of the Phoenix.
+- Way of the Samurai 4: new screen for money, samurai points, health and vitality, items, and every weapon's attack, durability and quality.
+- FTL: Faster Than Light: the reactor, every system and crew skills. Your profile has a screen too, to unlock ships and their layouts.
+- WorldBox: world laws and ages, the traits of every creature, and every village's storage.
+- Travellers Rest: reputation, skill points, names and the calendar.
+- Slay the Spire 2: a screen for the run in progress, with gold, HP, deck, upgrades, relics and potions.
+- Kerbal Space Program: Space Center building levels, repairs, crew training and jobs, and bringing back lost kerbals.
+- Space Haven: the items in your ships' storage.
+- Thief Simulator: skills, and the tips and routines of every house.
+- Stranded Deep: crafting recipes.
+- Fallout Shelter: weapons, outfits and junk by name, what each dweller wears, crafting recipes, and the boxes waiting to be opened.
+- SnowRunner: a Maps tab to open garages, reveal watchtowers and collect hidden upgrades.
+- The Planet Crafter: every backpack item by name, and blueprints to unlock.
+- Car Mechanic Simulator 2021: repair your cars and parts in one click, set mileage and number plates, and unlock skills and garage upgrades. The 2018 game's upgrades.dat now has a screen too.
+- PC Building Simulator: clean and fix every part you own, and change rent and bills. Changing cash or kudos now reaches the career itself, where before only the number on the load screen changed.
+- House Flipper: every perk.
+- Tavern Master: train staff and guards, fill barrels and crates, and edit the winter and beach taverns.
+- Supermarket Simulator: store name, equipment, unpaid bills and rent.
+- BeamNG.drive: career skills and reputation.
 - Pokémon Colosseum and Pokémon XD: Gale of Darkness: new screens for money, the bag and every Pokémon in the party and the PC, with levels, moves, IVs, EVs and a Shadow Pokémon's heart gauge.
 - Animal Crossing: New Leaf: new screen for each resident's Bells, medals and items, turnip prices, native fruit and the villagers.
 - LEGO Batman: Legacy of the Dark Knight: current saves open on the game screen, with studs and WayneTech Chips.
@@ -21,6 +65,15 @@
 - Two Point Campus: new screen for money, loans, salaries, energy and happiness, and for Kudosh.
 - Two Point Hospital: new screen for money, loans, staff ranks, experience, salaries, energy and happiness, and for Kudosh.
 - New look: dark navy panels with gold headings, square corners and the Nunito Sans typeface. The light theme follows the same style.
+- Elden Ring: change equipped weapons, ammunition, armor and talismans, and hand in the Shadow of the Erdtree bell bearings. Characters last saved on an early patch can now be given weapons, armor and Ashes of War too.
+- Dark Souls: pick which bonfires you can warp to. In Dark Souls Remastered you can also change your attuned spells.
+- Dark Souls II: Scholar of the First Sin: light any bonfire, DLC included.
+- Monster Hunter Rise: add layered armour for your hunter and buddies, and change what your item sets hold.
+- Persona 5 Royal: decrypted PS4 saves open on the same screen as PC ones.
+- Persona 4 Golden: change HP and SP for everyone in the party.
+- Slime Rancher: learn any gadget blueprint.
+- Minecraft: choose which potion a bottle or tipped arrow is, add items in Java 1.8 to 1.12 worlds, and change the player of a Bedrock world straight from its folder.
+- Pokémon Sword, Shield, Scarlet and Violet: mark Pokémon as seen or caught in the Pokédex.
 - Tables now fit the window, scroll with their headings in view, and leave out rows and gaps with nothing in them. Very large numbers show in full instead of as 3.1838e+006.
 - Item codes read as words in more games (Potion Craft, Minecraft mods, Grim Dawn, No Man's Sky). Monster Hunter Wilds no longer lists empty decoration slots, and NieR's item lists scroll in their own box.
 - Phasmophobia: one row of tabs instead of two.

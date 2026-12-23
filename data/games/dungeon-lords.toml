@@ -1,0 +1,46 @@
+name = "Dungeon Lords"
+tab = "Hero"
+accent = [150, 110, 60]
+kind = "Dungeon Lords save"
+markers = ["/Hero/Gold", "/Hero/Advancement points"]
+subtitle = '''game<NN>.sav from the save folder in the game's folder, for the first release, the Collector's Edition and the Steam Edition. Gold, experience, advancement points, attributes, protections and all 43 skills. Close the game first.'''
+tiles = [
+    ["Gold", "/Hero/Gold"],
+    ["Advancement points", "/Hero/Advancement points"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Gold", "/Hero/Gold"],
+    ["Experience", "/Hero/Experience"],
+    ["Advancement points", "/Hero/Advancement points"],
+    ["Life", "/Hero/Life"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Strength", "/Attributes/Strength"],
+    ["Intelligence", "/Attributes/Intelligence"],
+    ["Dexterity", "/Attributes/Dexterity"],
+    ["Agility", "/Attributes/Agility"],
+    ["Vitality", "/Attributes/Vitality"],
+    ["Honor", "/Attributes/Honor"],
+]
+
+[[sections]]
+title = "Protection"
+rows = [
+    ["Magic", "/Protection/Magic"],
+    ["Fire", "/Protection/Fire"],
+    ["Petrification", "/Protection/Petrification"],
+    ["Poison", "/Protection/Poison"],
+    ["Ice", "/Protection/Ice"],
+    ["Gas", "/Protection/Gas"],
+]
+
+[[lists]]
+title = "Skills"
+path = "/Skills"
+shape = "map"

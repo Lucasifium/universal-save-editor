@@ -1,0 +1,56 @@
+name = "Dungeon Rats"
+tab = "Fighters"
+accent = [140, 105, 70]
+kind = "Dungeon Rats save"
+markers = ["/Fighters", "/Skills"]
+subtitle = '''Saves (.sav) from Documents\My Games\Dungeon Rats. Level, health, skill points, stats and skills of yourself, your companions and the other living fighters. Close the game first.'''
+
+[[tables]]
+title = "Fighters"
+path = "/Fighters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Health", "/Health"],
+    ["Skill points", "/Skill points"],
+]
+
+[[tables]]
+title = "Stats"
+path = "/Stats"
+name = []
+cols = [
+    ["Strength", "/Strength"],
+    ["Dexterity", "/Dexterity"],
+    ["Constitution", "/Constitution"],
+    ["Perception", "/Perception"],
+    ["Intelligence", "/Intelligence"],
+    ["Charisma", "/Charisma"],
+]
+
+[[tables]]
+title = "Weapon skills"
+path = "/Skills"
+name = []
+cols = [
+    ["Dagger", "/Dagger"],
+    ["Sword", "/Sword"],
+    ["Axe", "/Axe"],
+    ["Hammer", "/Hammer"],
+    ["Spear", "/Spear"],
+    ["Bow", "/Bow"],
+    ["Crossbow", "/Crossbow"],
+    ["Throwing", "/Throwing"],
+]
+
+[[tables]]
+title = "Other skills"
+path = "/Skills"
+name = []
+cols = [
+    ["Dodge", "/Dodge"],
+    ["Block", "/Block"],
+    ["Critical strike", "/Critical strike"],
+    ["Crafting", "/Crafting"],
+    ["Alchemy", "/Alchemy"],
+]

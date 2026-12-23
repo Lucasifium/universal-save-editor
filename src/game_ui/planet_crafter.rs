@@ -1,9 +1,10 @@
 //! The Planet Crafter: Terra tokens, terraformation levels, your gauges, the game's
-//! settings and the raw materials in the backpack.
+//! settings, the blueprints and what is in the backpack.
 
-use crate::i18n::{tr};
+use crate::i18n::tr;
 use super::{fact, hero, panel, GameCtx};
-use crate::fmt::planet_crafter::{free_slots, MATERIALS};
+use super::catalog::{self, Catalog, Row};
+use crate::fmt::planet_crafter::{free_slots, items, GROUPS, MATERIALS};
 use eframe::egui::{Color32, Ui};
 use serde_json::Value;
 
@@ -65,14 +66,24 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
     });
-    panel(ui, "Backpack materials", |ui| {
+    panel(ui, tr("Backpack"), |ui| {
         let free = cx.get("").map_or(0, free_slots);
         ui.weak(crate::i18n::trf(
             "{0} slots, {1} carried, {2} free. Raising a count adds items to the backpack; lowering it removes some.",
             &[&cx.int("/Backpack/Slots").unwrap_or(0), &cx.int("/Backpack/Items carried").unwrap_or(0), &free],
         ));
-        for (_, name) in MATERIALS {
-            cx.row_fixed(ui, name, &format!("/Backpack/{name}"), 120.0, 80.0);
+        let known: Vec<_> = items().iter().filter_map(|i| Some((i.name, i.group?))).collect();
+        let rows: Vec<Row> = known
+            .iter()
+            .map(|(name, group)| {
+                let p = format!("/Backpack/{name}");
+                let count = cx.int(&p).unwrap_or(0);
+                let was = cx.baseline.pointer(&p).and_then(Value::as_i64).unwrap_or(0);
+                Row { name: (*name).into(), group: *group, count, was, free: true, most: count + free.max(0) }
+            })
+            .collect();
+        if let Some((i, n)) = catalog::show(ui, &Catalog { id: "pc_pack", groups: &GROUPS, rows: &rows, note: "" }) {
+            cx.set(&format!("/Backpack/{}", known[i].0), n.into());
         }
         let enabled = free >= MATERIALS.len() as i64 && MATERIALS.iter().all(|(_, n)| cx.can_edit(&format!("/Backpack/{n}")));
         if ui.add_enabled(enabled, eframe::egui::Button::new(tr("Max crafting materials"))).on_hover_text(ABOUT).clicked() {
@@ -87,4 +98,30 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Free at least one backpack slot per material to use the button."));
         }
     });
+    let plans: Vec<&str> = items().iter().filter(|i| i.blueprint).map(|i| i.name).filter(|n| cx.get(&format!("/Blueprints/{n}")).is_some()).collect();
+    if !plans.is_empty() {
+        panel(ui, tr("Blueprints"), |ui| {
+            let missing: Vec<&str> = plans.iter().copied().filter(|n| !cx.flag(&format!("/Blueprints/{n}"))).collect();
+            ui.label(crate::i18n::trf("{0} of {1}", &[&(plans.len() - missing.len()), &plans.len()]));
+            let q = super::simple::filter(ui, "pc_plans", plans.len());
+            let mut shown: Vec<&str> = plans.iter().copied().filter(|n| q.is_empty() || n.to_lowercase().contains(&q)).collect();
+            shown.sort_by(|a, b| super::simple::natural_cmp(a, b));
+            super::row_columns(ui, 300.0, shown.len(), |ui, range, _| {
+                for n in &shown[range] {
+                    let p = format!("/Blueprints/{n}");
+                    let mut on = cx.flag(&p);
+                    let text = eframe::egui::RichText::new(*n); // i18n-ok: the game's own name
+                    let text = if cx.modified(&p) { text.color(crate::theme::fg(ui, crate::theme::MODIFIED)) } else { text };
+                    if ui.checkbox(&mut on, text).changed() {
+                        cx.set(&p, on.into());
+                    }
+                }
+            });
+            if super::quick_action(ui, tr("Unlock every blueprint"), tr("Unlocks the blueprints on this list, as if you had found a microchip for each."), !missing.is_empty(), tr("There is nothing left to change.")) {
+                for n in missing {
+                    cx.set(&format!("/Blueprints/{n}"), true.into());
+                }
+            }
+        });
+    }
 }

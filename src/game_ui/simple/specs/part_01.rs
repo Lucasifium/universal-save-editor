@@ -52,16 +52,13 @@ pub(super) const FALLOUT_SHELTER: Spec = Spec {
     kind: None,
     markers: &["/vault/storage/resources/Nuka", "/dwellers/dwellers"],
     subtitle: "",
-    tiles: &[("Caps", "/vault/storage/resources/Nuka"), ("Nuka-Cola Quantum", "/vault/storage/resources/NukaColaQuantum"), ("Lunchboxes", "/vault/storage/resources/Lunchbox")],
+    tiles: &[("Caps", "/vault/storage/resources/Nuka"), ("Nuka-Cola Quantum", "/vault/storage/resources/NukaColaQuantum")],
     sections: &[Section {
         title: "Vault resources",
         rows: &[
             ("Caps", "/vault/storage/resources/Nuka"), ("Food", "/vault/storage/resources/Food"), ("Power", "/vault/storage/resources/Energy"),
             ("Water", "/vault/storage/resources/Water"), ("Stimpaks", "/vault/storage/resources/StimPack"), ("RadAway", "/vault/storage/resources/RadAway"),
-            ("Lunchboxes", "/vault/storage/resources/Lunchbox"), ("Mr. Handy", "/vault/storage/resources/MrHandy"),
-            ("Pet carriers", "/vault/storage/resources/PetCarrier"), ("Nuka-Cola Quantum", "/vault/storage/resources/NukaColaQuantum"),
-            ("Crafted outfits", "/vault/storage/resources/CraftedOutfit"), ("Crafted weapons", "/vault/storage/resources/CraftedWeapon"),
-            ("Crafted themes", "/vault/storage/resources/CraftedTheme"),
+            ("Nuka-Cola Quantum", "/vault/storage/resources/NukaColaQuantum"),
         ],
     }],
     lists: &[],
