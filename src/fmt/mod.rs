@@ -62,6 +62,9 @@ pub mod might_magic9;
 pub mod robin_hood;
 pub mod nox;
 pub mod rogue2_names;
+pub mod holocure_names;
+pub mod my_summer_car_names;
+pub mod rogue_trader_names;
 pub mod ultima123;
 pub mod ultima4;
 pub mod ultima8;
@@ -402,6 +405,8 @@ pub mod pbz;
 pub mod veilguard;
 pub mod tunic;
 pub mod tunic_names;
+pub mod outer_wilds_names;
+pub mod kingdom_rush_names;
 pub mod xenonauts;
 pub mod khcom;
 pub mod fe7;
@@ -521,6 +526,8 @@ pub mod cave_story;
 pub mod ori;
 pub mod lego_tss;
 pub mod lego_classic;
+pub mod lego_tcs;
+pub mod lego_tcs_names;
 pub mod retro;
 pub mod ps1;
 pub mod sotn;
@@ -3278,6 +3285,12 @@ pub fn parse_json_game(text: &str) -> Option<TreeDoc> {
 
 /// Text formats. Ambiguous ones (YAML, TOML) are only trusted by file extension.
 pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
+    // First, since these are up to 150 MB and every other check would read them through.
+    if x4::looks(text) {
+        if let Ok(doc) = x4::parse(text) {
+            return Some(doc);
+        }
+    }
     if let Some(doc) = gamemaker::parse(text).or_else(|| kirikiri::parse(text)).or_else(|| adventure_creator::parse(text)) {
         return Some(doc);
     }
@@ -3393,12 +3406,6 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
         }
         return match xml::parse(text) {
             Ok(doc) => Some(doc),
-            // A late-game X4 save too big for the tree: its credits alone.
-            Err(e) if e == xml::TOO_BIG && x4::looks(text) => {
-                let doc = x4::parse(text).ok()?;
-                let _ = crate::progress::take_too_big();
-                Some(doc)
-            }
             Err(_) => None,
         };
     }

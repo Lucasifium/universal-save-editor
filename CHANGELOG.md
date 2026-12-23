@@ -693,6 +693,23 @@
 - PlayStation memory cards from a DexDrive (`.gme`) that were cut after the last save, or whose header is damaged, open too.
 - 3D Dot Game Heroes: new screen for PlayStation 3 saves, with gold, life, magic, potions, tools, every sword and the bestiary.
 - Theatrhythm Final Fantasy: Curtain Call: new screen for 3DS saves, with Rhythmia, every character, items, scrolls and CollectaCards.
+- Outer Wilds: fill the ship log by place, and learn the signals of the signalscope.
+- Kingdom Rush games: the stars on each level. Frontiers, Origins, Alliance and Vengeance also have hero skills, and Alliance and Vengeance a list of upgrades to tick.
+- Darksiders Genesis: creature cores, weapons and gadgets.
+- Wolcen: the level and experience of each skill.
+- Bitburner: the home computer, the stock market and the reputation of each faction.
+- Police Simulator: conduct points, handcuffs, taser cartridges and ammo, with the districts by name.
+- Dead Island: weapon condition and upgrades, loaded rounds, crafting parts and supplies.
+- High on Life: Warp Crystals.
+- Warhammer 40,000: Rogue Trader: characteristics, skills and experience of each companion, colony resources, medikits, grenades and drugs.
+- My Summer Car: fill the fluids, renew worn parts, tune the engine and tighten every bolt.
+- Clicker Heroes: ancients, relics and mercenaries, and current versions' exported saves can be edited.
+- HoloCure: G ranks, stages, weapons, items and outfits.
+- Mon Bazou: every vehicle's fuel, distance and plate, the sugar shack and the bills.
+- Sonic Mania: each Chaos Emerald, Debug Mode and the other options, and the Blue Spheres medallions.
+- LEGO Star Wars: The Complete Saga: minikits, red bricks, True Jedi, characters, extras, bounty hunter missions and bonus levels.
+- Dragon Ball Xenoverse 2: items, capsules, Super Souls, clothes and skills by name.
+- X4: Foundations: faction standing, the pilot's inventory and crew skills. Late-game saves open faster.
 - Cryptark: new screen for money, wave, total revenue, kills and deaths.
 - Ghostrunner 2: new screen for data, shards, and the best and last deaths and times of every level.
 - Hell is Other Demons: new screen for gems, kills and equipment load.

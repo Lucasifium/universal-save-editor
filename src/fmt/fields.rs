@@ -152,6 +152,9 @@ pub enum Checksum {
     /// Like `Custom`, also given the offset of every value that was written (so only the
     /// blocks that changed get a new checksum).
     Touched(fn(&mut Vec<u8>, &[usize])),
+    /// Like `Custom`, also given the file as it was before the changes, for totals that move
+    /// with them.
+    Against(fn(&mut Vec<u8>, &[u8])),
     /// For saves read from an unpacked copy: puts the file's packing back, always (even when
     /// nothing was changed), so the bytes written are the game's own format.
     Repack(fn(&mut Vec<u8>)),
@@ -541,6 +544,7 @@ impl Backend for FieldsBackend {
                 }
                 Checksum::Custom(f) => f(&mut out),
                 Checksum::Touched(f) => f(&mut out, &touched),
+                Checksum::Against(f) => f(&mut out, &self.data),
                 Checksum::Repack(_) => {}
             }
         }
