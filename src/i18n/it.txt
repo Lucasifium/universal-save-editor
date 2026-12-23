@@ -124,7 +124,7 @@ Sets the reliability of every ride and stall to 100.
 = Porta l'affidabilità di ogni attrazione e chiosco a 100.
 
 Game screen: a saved park's cash, loan, prices, rules, goal and research, how every guest feels, and the price and reliability of every ride
-= Schermata del gioco: contanti, prestito, prezzi, regole, obiettivo e ricerca di un parco salvato, lo stato di ogni visitatore, e prezzo e affidabilità di ogni attrazione
+= Schermata di gioco: contanti, prestito, prezzi, regole, obiettivo e ricerca di un parco salvato, lo stato di ogni visitatore, e prezzo e affidabilità di ogni attrazione
 
 Own engine
 = Motore originale
@@ -157,7 +157,7 @@ Raises every part of every car to the best level the shop sells.
 = Porta ogni componente di ogni auto al livello migliore venduto dal negozio.
 
 Game screen: CP (money) and its limit, PP, garage size, every car's model, engine, distance and tuning, and the race records
-= Schermata del gioco: CP (denaro) e il loro limite, PP, dimensione del garage, modello, motore, distanza ed elaborazione di ogni auto, e i record di gara
+= Schermata di gioco: CP (denaro) e il loro limite, PP, dimensione del garage, modello, motore, distanza ed elaborazione di ogni auto, e i record di gara
 
 Ballista
 = Balista
