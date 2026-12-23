@@ -58230,8 +58230,8 @@ User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health,
 Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
 = 游戏界面：学识，队伍的生命值、专注和行动点，以及每个人携带的金币、经验和物品
 
-Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
-= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save 中的 Macro。信用点、已解锁的角色和武器、装备组合、声望和代币。请先关闭游戏。
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Marco, Eri and Fio are there from the start and show as Off. Close the game first.
+= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save 中的 Macro。信用点、已解锁的角色和武器、装备组合、声望和代币。马可、艾莉和菲奥一开始就能用，显示为“关”。请先关闭游戏。
 
 Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
 = 游戏界面：信用点、已解锁的角色和武器、装备组合、声望和代币
