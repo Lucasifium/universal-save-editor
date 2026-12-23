@@ -10,10 +10,27 @@ use serde_json::Value;
 
 pub(super) fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
     flasks(ui, cx);
-    spells(ui, cx);
+    spells(g, ui, cx);
     covenants(ui, cx);
     kindling(ui, cx);
     progress(g, ui, cx);
+    if g == Game::DarkSouls2 {
+        panel(ui, "Bonfires", |ui| {
+            other_entry(ui, cx, tr("Show this character's bonfires"), 10);
+            ui.weak(tr("The save keeps them apart from the character, so save or revert your changes first."));
+        });
+    }
+}
+
+/// Dark Souls II: a button for the entry `ahead` places after this one.
+pub(super) fn other_entry(ui: &mut Ui, cx: &mut GameCtx, label: &str, ahead: i32) {
+    let other = cx.archive.and_then(|(now, all, _)| {
+        let n: i32 = now.strip_prefix("USER_DATA")?.parse().ok()?;
+        all.iter().find(|e| **e == format!("USER_DATA{:03}", n + ahead))
+    });
+    if ui.add_enabled(other.is_some(), egui::Button::new(label)).clicked() {
+        cx.open_entry = other.cloned();
+    }
 }
 
 /// Labels and values, one per row; a long label wraps instead of pushing the value off a phone.
@@ -43,9 +60,10 @@ fn flasks(ui: &mut Ui, cx: &mut GameCtx) {
 }
 
 /// Attunement slots the character has, and any that hold a spell.
-fn spells(ui: &mut Ui, cx: &mut GameCtx) {
+fn spells(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
     let Some(Value::Object(m)) = cx.get("/Attuned spells").cloned() else { return };
-    let open = cx.int("/Attributes/Attunement").map_or(0, |a| crate::fmt::ds3_more::attunement_slots(a.max(0) as u64));
+    let slots = if g == Game::DarkSouls1 { crate::fmt::ds1_more::attunement_slots } else { crate::fmt::ds3_more::attunement_slots };
+    let open = cx.int("/Attributes/Attunement").map_or(0, |a| slots(a.max(0) as u64));
     let used = m.values().rposition(|v| v.as_str() != Some(crate::fmt::sekiro_inv::EMPTY)).map_or(0, |i| i + 1);
     panel(ui, "Attuned spells", |ui| {
         let rows: Vec<(String, String)> =
@@ -56,6 +74,9 @@ fn spells(ui: &mut Ui, cx: &mut GameCtx) {
         }
         grid(ui, cx, "spells", 260.0, &rows);
         ui.weak(tr("Pick from the spells you carry. Your Attunement decides how many slots you have. A spell stays in your items while it is attuned."));
+        if g == Game::DarkSouls1 {
+            ui.weak(tr("A newly attuned spell has no uses until you rest at a bonfire. Spells that fill two slots have to be attuned in the game."));
+        }
     });
 }
 
@@ -67,7 +88,7 @@ fn covenants(ui: &mut Ui, cx: &mut GameCtx) {
         ui.add_space(6.0);
         ui.label(RichText::new(tr("Offerings")).strong());
         let rows: Vec<(String, String)> = m.keys().filter(|k| *k != "Covenant").map(|k| (k.clone(), format!("/Covenants/{}", pointer_escape(k)))).collect();
-        grid(ui, cx, "offerings", 100.0, &rows);
+        super::fit_rows(ui, cx, "offerings", &rows, 100.0, 84.0);
         ui.weak(tr("What you have offered to each covenant decides your rank in it. Rewards for a rank are still given by the covenant in the game."));
     });
 }
@@ -82,7 +103,7 @@ fn kindling(ui: &mut Ui, cx: &mut GameCtx) {
                 cx.set(p, Value::from(3));
             }
         }
-        egui::ScrollArea::vertical().show_list(ui, "souls_kindling", 320.0, |ui| grid(ui, cx, "kindling", 100.0, &rows));
+        egui::ScrollArea::vertical().show_list(ui, "souls_kindling", 320.0, |ui| super::fit_rows(ui, cx, "kindling", &rows, 100.0, 84.0));
         ui.weak(tr("The bonfires you have lit in the maps you have been to. 0 is lit (5 Estus) and 3 is kindled as far as it goes (20 Estus)."));
     });
 }
@@ -115,12 +136,24 @@ fn lists(g: Game) -> Vec<List> {
             bosses(),
             List { key: "Gestures", note: tr("A ticked gesture is unlocked, so you can pick it in the gesture menu."), buttons: vec![(tr("Unlock every gesture"), "", |_| true)] },
         ],
-        Game::DarkSouls1 => vec![bosses()],
+        Game::DarkSouls2 => vec![List {
+            key: "Bonfires",
+            note: tr("A ticked bonfire is lit, so you can warp to it. The one last rested at stays lit. Areas marked (DLC) need the DLC."),
+            buttons: vec![(tr("Unlock base game bonfires"), "", base), (tr("Unlock DLC bonfires"), tr("Only useful if you own the DLC"), dlc)],
+        }],
+        Game::DarkSouls1 => vec![
+            List {
+                key: "Bonfire warps",
+                note: tr("A ticked bonfire is in the list you can warp to. Warping itself starts once you have the Lordvessel. Areas marked (DLC) need the DLC."),
+                buttons: vec![(tr("Unlock base game bonfires"), "", base), (tr("Unlock DLC bonfires"), tr("Only useful if you own the DLC"), dlc)],
+            },
+            bosses(),
+        ],
         _ => vec![],
     }
 }
 
-fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
+pub(super) fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
     let lists: Vec<List> = lists(g).into_iter().filter(|l| cx.get(&format!("/{}", pointer_escape(l.key))).is_some()).collect();
     if lists.is_empty() {
         return;
@@ -135,21 +168,27 @@ fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
             ui.label(trf("{0} of {1}", &[&on, &m.len()]));
             for (label, tip, pick) in &l.buttons {
                 if quick_button(ui, label, tip) {
-                    for k in m.keys().filter(|k| pick(k)) {
-                        cx.set(&format!("{base}/{}", pointer_escape(k)), Value::Bool(true));
+                    for p in m.keys().filter(|k| pick(k)).map(|k| format!("{base}/{}", pointer_escape(k))) {
+                        if cx.can_edit(&p) {
+                            cx.set(&p, Value::Bool(true));
+                        }
                     }
                 }
             }
         });
         egui::ScrollArea::vertical().show_list(ui, ("souls_progress", l.key), 320.0, |ui| {
-            for (k, v) in &m {
-                let p = format!("{base}/{}", pointer_escape(k));
-                let mut b = v.as_bool().unwrap_or(false);
-                let text = if cx.modified(&p) { RichText::new(k).color(crate::theme::fg(ui, crate::theme::MODIFIED)) } else { RichText::new(k) };
-                if crate::widgets::checkbox(ui, &mut b, text).changed() {
-                    cx.set(&p, Value::Bool(b));
+            let rows: Vec<(&String, &Value)> = m.iter().collect();
+            super::row_columns(ui, 300.0, rows.len(), |ui, range, _| {
+                for (k, v) in &rows[range] {
+                    let p = format!("{base}/{}", pointer_escape(k));
+                    let mut b = v.as_bool().unwrap_or(false);
+                    let text = if cx.modified(&p) { RichText::new(k.as_str()).color(crate::theme::fg(ui, crate::theme::MODIFIED)) } else { RichText::new(k.as_str()) };
+                    let edit = cx.can_edit(&p);
+                    if ui.add_enabled_ui(edit, |ui| crate::widgets::checkbox(ui, &mut b, text)).inner.changed() {
+                        cx.set(&p, Value::Bool(b));
+                    }
                 }
-            }
+            });
         });
         ui.weak(l.note);
     });

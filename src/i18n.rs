@@ -166,6 +166,19 @@ pub fn tr_any(s: &str) -> &str {
     table(i).and_then(|t| t.get(&pack::text_id(s)).copied()).unwrap_or(s)
 }
 
+/// Whether at least half of these names are in the catalog of the language in use. A list of a
+/// game's own item names has only a few that match a word of the editor, and keeps the names the
+/// game uses rather than mixing two languages.
+pub fn mostly_known<'a>(names: impl IntoIterator<Item = &'a str>) -> bool {
+    let Some(t) = table(CURRENT.load(Ordering::Relaxed)) else { return false };
+    let (mut known, mut all) = (0, 0);
+    for n in names {
+        all += 1;
+        known += usize::from(t.contains_key(n));
+    }
+    known > 0 && known * 2 >= all
+}
+
 /// Marks a text of a data-driven game screen as translatable (the screen shows it through `tr_any`).
 pub const fn tx(s: &'static str) -> &'static str {
     s

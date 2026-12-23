@@ -46,6 +46,33 @@ pub struct Armor {
     pub name: &'static str,
 }
 
+/// A piece of layered armour, for hunters or (ids from `BUDDY_LAYERED` on) for buddies.
+#[derive(Clone, Copy, Debug)]
+pub struct Layered {
+    pub id: u32,
+    /// 0 when it isn't made at the smithy (paid extras, event rewards), 2 when it takes Sunbreak.
+    pub made: u8,
+    pub name: &'static str,
+}
+
+/// `snow.data.DataDef.OtArmorId` of the first piece for a Palico's head.
+pub const BUDDY_LAYERED: u32 = 0x2010_0000;
+
+/// By id. Hunter ids are the piece's number, with its place (head, chest, arms, waist, legs) in the
+/// bits from the 13th up.
+pub fn layered() -> &'static [Layered] {
+    static LAYERED: OnceLock<Vec<Layered>> = OnceLock::new();
+    LAYERED.get_or_init(|| {
+        include_str!("data/mhrise_layered.tsv")
+            .lines()
+            .filter_map(|l| {
+                let mut c = l.split('\t');
+                Some(Layered { id: c.next()?.parse().ok()?, made: c.next()?.parse().ok()?, name: c.next()? })
+            })
+            .collect()
+    })
+}
+
 pub fn armor(id: i64) -> Option<Armor> {
     static ARMOR: OnceLock<HashMap<i64, Armor>> = OnceLock::new();
     ARMOR

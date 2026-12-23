@@ -191,6 +191,12 @@ fn personal(g: Gen) -> &'static Vec<Base> {
     })[g.index()]
 }
 
+/// The number Scarlet and Violet store for a species.
+pub fn sv_number(species: usize) -> usize {
+    let shift = species.checked_sub(917).and_then(|i| names().s9n.get(i)).copied().unwrap_or(0);
+    (species as i32 + shift) as usize
+}
+
 /// Base stats of a species and form in a generation's games.
 pub fn base_for(g: Gen, species: usize, form: usize) -> Option<Base> {
     let t = personal(g);
@@ -532,14 +538,8 @@ impl Pk {
         raw
     }
     pub fn set_species(&mut self, nat: usize) {
-        let mut raw = nat as i32;
-        if self.g == Gen::G9 && nat >= 917 {
-            if let Some(&d) = names().s9n.get(nat - 917) {
-                raw += d;
-            }
-        }
-        let l = lay(self.g);
-        self.put(l.species, 2, raw as u32);
+        let raw = if self.g == Gen::G9 { sv_number(nat) } else { nat };
+        self.put(lay(self.g).species, 2, raw as u32);
     }
     pub fn form(&self) -> usize {
         let l = lay(self.g);
@@ -1803,7 +1803,7 @@ impl Builder {
     pub fn pokedex(&mut self, root: &mut Map<String, Value>, raw: &[u8], dex: Dex) {
         let Some(r) = self.rules else { return };
         let mut m = Map::new();
-        for species in r.species() {
+        for species in r.species().filter(|&s| dex.lists(s)) {
             self.add(&mut m, "/Pokédex", &names().species[species], STATES[dex.state(raw, species)].into(), Some(Field::Dex { species }));
         }
         root.insert("Pokédex".into(), Value::Object(m));

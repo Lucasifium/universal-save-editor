@@ -8,6 +8,7 @@
 mod arpg;
 mod borderlands;
 mod cult;
+mod catalog;
 mod cuphead;
 mod balatro;
 mod brotato;
@@ -16,7 +17,11 @@ mod noita;
 mod unlocks;
 mod vampire;
 mod isaac;
+mod ftl;
+mod space;
+mod worldbox;
 mod spire;
+mod spire2;
 mod gungeon;
 mod hades;
 mod team_cherry;
@@ -34,6 +39,7 @@ pub mod stardew;
 mod deus_ex;
 mod dragon_age;
 mod fallout12;
+mod fallout_shelter;
 mod fromsoft;
 mod souls;
 pub mod minecraft;
@@ -77,6 +83,7 @@ mod nier;
 mod nioh2;
 mod nightreign;
 mod sims;
+mod slime;
 mod sotf;
 mod screens2;
 pub mod stellaris;
@@ -191,8 +198,10 @@ mod mortal_shell_2;
 mod schedule1;
 mod mhwilds;
 mod ffpr;
+mod roads;
 pub mod rpgmaker;
 mod woh;
+mod workshop;
 mod xc3;
 mod yakuza7;
 #[cfg(not(target_arch = "wasm32"))]
@@ -504,7 +513,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
     Some(match kind {
         "Elden Ring character" => Game::EldenRing,
         "Dark Souls III character" => Game::DarkSouls3,
-        "Dark Souls II character" => Game::DarkSouls2,
+        "Dark Souls II character" | crate::fmt::ds2_world::KIND => Game::DarkSouls2,
         "Dark Souls character" => Game::DarkSouls1,
         "Sekiro character" => Game::Sekiro,
         "Terraria player" => Game::Terraria,
@@ -890,6 +899,12 @@ pub fn open_tab_is_none_of(ui: &Ui, titles: &[&str]) -> bool {
     open_tab(ui).map_or(true, |open| !titles.iter().any(|t| same_tab(&open, t) || same_tab(&open, tr_any(t))))
 }
 
+/// Whether the panel titled `title` (in English) is on view: its tab is the open one, or the
+/// screen shows every panel. For a line under the panels that is about one of them.
+pub fn panel_on_view(ui: &Ui, title: &str) -> bool {
+    open_tab(ui).map_or(true, |open| same_tab(&open, title) || same_tab(&open, tr_any(title)))
+}
+
 /// The title (as drawn) of the game screen's open tab, as [`tab_body`] picks it; `None` outside
 /// a game screen, where every panel shows.
 fn open_tab(ui: &Ui) -> Option<String> {
@@ -1170,7 +1185,7 @@ pub struct GameCtx<'a> {
     /// where every value can be edited.
     pub tree: Option<&'a TreeDoc>,
     pub edits: Vec<(String, Value)>,
-    /// For saves inside an archive (a Cairn slot pack): the entry open now and all entries.
+    /// For saves inside an archive (a Cairn slot pack, a FromSoftware save): the entry open now and all entries.
     /// The third item is the entry the game itself would load (Cairn: the newest save).
     pub archive: Option<(&'a str, &'a [String], Option<&'a str>)>,
     /// An entry of that archive the screen asked to open instead.
@@ -1246,6 +1261,23 @@ impl GameCtx<'_> {
         Some((widest + sp.icon_width + sp.icon_spacing + 2.0 * sp.button_padding.x + 4.0).ceil())
     }
 
+    /// The width a column of number and text boxes needs so that all of them line up: that of the
+    /// longest value at `paths` that can be edited, within reason.
+    pub fn box_width<'p>(&self, ui: &Ui, paths: impl IntoIterator<Item = &'p str>) -> f32 {
+        let font = egui::TextStyle::Body.resolve(ui.style());
+        let longest = paths
+            .into_iter()
+            .filter(|p| self.can_edit(p))
+            .filter_map(|p| match self.get(p)? {
+                Value::Number(n) => Some(widgets::number_shown(n)),
+                Value::String(s) => Some(s.chars().take(40).collect()),
+                _ => None,
+            })
+            .map(|t| ui.fonts(|f| f.layout_no_wrap(t, font.clone(), Color32::WHITE).size().x))
+            .fold(0.0, f32::max);
+        (longest + 20.0).ceil().min(160.0)
+    }
+
     /// `editor`, whose controls are named `name` for a screen reader.
     pub fn editor_named(&mut self, ui: &mut Ui, p: &str, width: f32, name: &str) {
         self.editor_as(ui, p, width, name, true);
@@ -1259,7 +1291,7 @@ impl GameCtx<'_> {
         let editable = self.can_edit(p);
         let choices = if editable { self.tree.and_then(|t| t.choices(p)) } else { None };
         // One group, so a number's box and its −/+ stay in one cell of a grid.
-        let opts = widgets::EditOpts { tree: self.tree, baseline: Some(self.baseline), name: Some(name).filter(|n| copyable && !n.is_empty()), spoken: Some(name), kind: self.tree.map(|t| t.kind_name.as_str()), show_in_tree: true, reset_button: true };
+        let opts = widgets::EditOpts { tree: self.tree, baseline: Some(self.baseline).filter(|_| self.modified(p)), name: Some(name).filter(|n| copyable && !n.is_empty()), spoken: Some(name), kind: self.tree.map(|t| t.kind_name.as_str()), show_in_tree: true, reset_button: true };
         // A value shown twice on one screen (a hero tile and its panel row) got the same widget
         // ids for both boxes: they shared focus and the debug build painted ID-clash warnings.
         // The first box keeps its ids; later ones this frame are told apart by their count.
@@ -1330,7 +1362,11 @@ impl GameCtx<'_> {
 
     /// "Label [editor]" with the label cut to `label_w`, so columns of them line up.
     pub fn row_fixed(&mut self, ui: &mut Ui, label: &str, p: &str, label_w: f32, width: f32) {
-        let label = tr_any(label);
+        self.row_fixed_as_is(ui, tr_any(label), p, label_w, width);
+    }
+
+    /// `row_fixed` for a name that is never translated.
+    fn row_fixed_as_is(&mut self, ui: &mut Ui, label: &str, p: &str, label_w: f32, width: f32) {
         if self.get(p).is_none() {
             return;
         }
@@ -1341,6 +1377,8 @@ impl GameCtx<'_> {
         let text_w = ui.fonts(|f| f.layout_no_wrap(label.to_string(), egui::TextStyle::Body.resolve(ui.style()), Color32::WHITE).size().x);
         let label_w = label_w.max(text_w.ceil() + 2.0).min(room);
         ui.horizontal(|ui| {
+            // A value that is only shown is as tall as one with a box, so the rows keep their pace.
+            ui.set_min_height(ui.spacing().interact_size.y);
             let c = if self.modified(p) { theme::fg(ui, theme::MODIFIED) } else { ui.visuals().text_color() };
             ui.allocate_ui_with_layout(egui::vec2(label_w, 22.0), egui::Layout::left_to_right(egui::Align::Center), |ui| {
                 ui.set_width(label_w);
@@ -1463,8 +1501,11 @@ impl GameCtx<'_> {
                 find_mark(ui, r.rect, name);
             });
             // Decimals need a wider box than whole numbers. The line has room for −/+ on a phone.
+            // A value that is only shown keeps that width too, so the bars start in line.
+            let left = ui.cursor().left();
             widgets::with_steppers(|| self.editor_as(ui, p, box_w, name, false));
             if let Some((max, color)) = cap {
+                ui.add_space((left + box_w - ui.cursor().left()).max(0.0));
                 let w = (ui.available_width() - 8.0).max(30.0);
                 bar(ui, w, (n / max) as f32, color, None);
             }
@@ -1477,6 +1518,7 @@ impl GameCtx<'_> {
         let caption = tr_any(caption);
         let Some(cur) = self.get(p).cloned() else { return };
         let editable = self.can_edit(p);
+        let levels = levels_as_saved(&cur, levels);
         let same = |a: &Value, b: &Value| match (a.as_f64(), b.as_f64()) {
             (Some(x), Some(y)) => x == y,
             _ => a == b,
@@ -1490,7 +1532,7 @@ impl GameCtx<'_> {
             let c = if modified { theme::fg(ui, theme::MODIFIED) } else { ui.visuals().text_color() };
             let r = ui.label(RichText::new(caption).color(c));
             find_mark(ui, r.rect, caption);
-            for (name, v) in levels {
+            for (name, v) in &levels {
                 let on = same(&cur, v);
                 if ui.add_enabled(editable, egui::SelectableLabel::new(on, tr_any(name))).clicked() && !on {
                     pick = Some(v.clone());
@@ -1590,9 +1632,9 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
     let facts: Vec<_> = header_facts(ui).into_iter().filter(|(c, _, _)| !(tiles_have_time && c == play_time)).collect();
     // The play time shown at the right isn't repeated in the subtitle ("5.9 hours played").
     let subtitle = if facts.iter().any(|(c, _, _)| *c == play_time) { without_hours_played(subtitle) } else { subtitle.to_string() };
-    // A short subtitle (class, difficulty) is drawn in the screen's colour; a longer one is a
-    // description of the screen, easier to read in the normal text colour.
-    let long_subtitle = subtitle.chars().count() > 120;
+    // A short subtitle (class, difficulty) is drawn in the screen's colour; a longer one or a
+    // full sentence describes the screen, easier to read in the normal text colour.
+    let long_subtitle = subtitle.chars().count() > 120 || subtitle.trim_end().ends_with(['.', '\u{3002}']);
     let fill = blend(ui.visuals().window_fill, accent, 0.08);
     let resp = egui::Frame::none().fill(fill).inner_margin(egui::Margin::symmetric(18.0, 14.0)).show(ui, |ui| {
         ui.set_width(ui.available_width());
@@ -1939,14 +1981,15 @@ pub fn row_columns(ui: &mut Ui, min_w: f32, n: usize, mut add: impl FnMut(&mut U
 }
 
 pub fn fmt_num(n: f64) -> String {
+    let loc = crate::number_input::locale();
     if n.fract().abs() > 1e-9 {
-        return format!("{n:.1}");
+        return format!("{n:.1}").replace('.', &loc.decimal.to_string());
     }
     let s = (n.abs() as u64).to_string();
     let mut out = String::new();
     for (i, c) in s.chars().enumerate() {
         if i > 0 && (s.len() - i) % 3 == 0 {
-            out.push(',');
+            out.push(loc.group);
         }
         out.push(c);
     }
@@ -2426,6 +2469,8 @@ mod tests {
 
     #[test]
     fn friendly_words() {
+        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        crate::i18n::set(Some("en"));
         assert_eq!(words("MetaCardPointsCommon"), "Meta card points common");
         assert_eq!(words("current_health"), "Current health");
         assert_eq!(fmt_num(1234567.0), "1,234,567");
@@ -2460,7 +2505,26 @@ pub(super) fn sort_by_name(rows: &mut [(String, String)]) {
     // starts with a digit ("10mm pistol") sorts with the other names.
     let numbered = |k: &str| k.starts_with(|c: char| c.is_ascii_digit()) && k.chars().all(|c| c.is_ascii_hexdigit());
     // By the name as shown, which may be translated (Fallout's item names are).
-    rows.sort_by(|(a, _), (b, _)| numbered(a).cmp(&numbered(b)).then_with(|| simple::natural_cmp(tr_any(a), tr_any(b))));
+    let translated = crate::i18n::mostly_known(rows.iter().map(|(n, _)| n.as_str()));
+    let shown = |n: &str| if translated { tr_any(n).to_string() } else { n.to_string() };
+    rows.sort_by(|(a, _), (b, _)| numbered(a).cmp(&numbered(b)).then_with(|| simple::natural_cmp(&shown(a), &shown(b))));
+}
+
+/// The levels of a selector as this save keeps them. A game may move from numbers to the level's
+/// name in a later version ("EASY"): then the names are what is compared and written, in the same
+/// letter case. Selectors that already give texts are left as they are.
+fn levels_as_saved<'a>(cur: &Value, levels: &[(&'a str, Value)]) -> Vec<(&'a str, Value)> {
+    let named = cur
+        .as_str()
+        .filter(|_| levels.iter().all(|(_, v)| v.is_number()))
+        .filter(|s| levels.iter().any(|(n, _)| n.eq_ignore_ascii_case(s)));
+    let Some(now) = named else { return levels.to_vec() };
+    let as_now = |n: &str| match now {
+        s if s.chars().all(|c| !c.is_lowercase()) => n.to_uppercase(),
+        s if s.chars().all(|c| !c.is_uppercase()) => n.to_lowercase(),
+        _ => n.to_string(),
+    };
+    levels.iter().map(|(n, _)| (*n, Value::String(as_now(n)))).collect()
 }
 
 /// Item rows (name, then its editor of `width`; `extra` is room for buttons beside it) in as many
@@ -2468,13 +2532,24 @@ pub(super) fn sort_by_name(rows: &mut [(String, String)]) {
 /// Only when even one column is too narrow (a phone) is a name shortened, and its full text shows
 /// on hover.
 pub(super) fn fit_rows(ui: &mut Ui, cx: &mut GameCtx, id: impl std::hash::Hash + Copy, rows: &[(String, String)], width: f32, extra: f32) {
-    let rows: Vec<&(String, String)> = rows.iter().filter(|(_, p)| cx.get(p).is_some()).collect();
+    // Decided on the longest list shown here, so typing in a filter doesn't change the language of
+    // the rows that stay.
+    let memo = ui.id().with((id, "translated", crate::i18n::current_index()));
+    let translated = match ui.data(|d| d.get_temp::<(usize, bool)>(memo)) {
+        Some((longest, t)) if longest > rows.len() => t,
+        _ => {
+            let t = crate::i18n::mostly_known(rows.iter().map(|(l, _)| l.as_str()));
+            ui.data_mut(|d| d.insert_temp(memo, (rows.len(), t)));
+            t
+        }
+    };
+    let rows: Vec<(&str, &str)> = rows.iter().filter(|(_, p)| cx.get(p).is_some()).map(|(l, p)| (if translated { tr_any(l) } else { l.as_str() }, p.as_str())).collect();
     if rows.is_empty() {
         return;
     }
     let font = egui::TextStyle::Body.resolve(ui.style());
     let color = ui.visuals().text_color();
-    let widest = rows.iter().map(|(l, _)| ui.fonts(|f| f.layout_no_wrap(tr_any(l).to_string(), font.clone(), color).size().x)).fold(0.0_f32, f32::max);
+    let widest = rows.iter().map(|(l, _)| ui.fonts(|f| f.layout_no_wrap(l.to_string(), font.clone(), color).size().x)).fold(0.0_f32, f32::max);
     let gap = ui.spacing().item_spacing.x;
     let label_w = widest.ceil() + 4.0;
     // The faint limit after a box ("/ 99") takes room too, or it runs into the next column's names.
@@ -2483,6 +2558,8 @@ pub(super) fn fit_rows(ui: &mut Ui, cx: &mut GameCtx, id: impl std::hash::Hash +
         .filter_map(|(_, p)| widgets::cap_shown(cx.tree, p))
         .map(|(_, t)| ui.fonts(|f| f.layout_no_wrap(format!("/ {t}"), font.clone(), color).size().x) + gap + 8.0)
         .fold(0.0_f32, f32::max);
+    // Drop-downs are as wide as the widest choice in them, so they line up.
+    let width = cx.choice_width(ui, rows.iter().map(|(_, p)| *p)).map_or(width, |w| w.max(width));
     let need = label_w + width + extra + cap_w + gap * 2.0 + 16.0;
     let avail = ui.available_width();
     let cols = ((avail / need).floor() as usize).clamp(1, rows.len().min(3));
@@ -2492,7 +2569,7 @@ pub(super) fn fit_rows(ui: &mut Ui, cx: &mut GameCtx, id: impl std::hash::Hash +
             let ui = &mut cs[c];
             ui.push_id((id, c), |ui| {
                 for (label, p) in chunk {
-                    cx.row_fixed(ui, label, p, label_w, width);
+                    cx.row_fixed_as_is(ui, label, p, label_w, width);
                 }
             });
         }
@@ -2522,5 +2599,24 @@ mod gamemaker_number_tests {
         assert_eq!(super::gamemaker_number("1.0000000"), None);
         assert_eq!(super::gamemaker_number("v1.000000"), None);
         assert_eq!(super::gamemaker_number(".600000"), None);
+    }
+}
+
+#[cfg(test)]
+mod level_name_tests {
+    use super::{levels_as_saved, Value};
+    use serde_json::json;
+
+    #[test]
+    fn a_level_kept_by_name_is_written_by_name() {
+        let numbers = [("Easy", json!(1)), ("Hard", json!(3))];
+        let values = |cur: Value, levels: &[(&str, Value)]| levels_as_saved(&cur, levels).into_iter().map(|(_, v)| v).collect::<Vec<_>>();
+        assert_eq!(values(json!("EASY"), &numbers), [json!("EASY"), json!("HARD")]);
+        assert_eq!(values(json!("easy"), &numbers), [json!("easy"), json!("hard")]);
+        assert_eq!(values(json!(1), &numbers), [json!(1), json!(3)]);
+        assert_eq!(values(json!("1"), &numbers), [json!(1), json!(3)]);
+        // A selector with its own texts keeps them.
+        let texts = [("Easy", json!("easy")), ("Hard", json!("hard"))];
+        assert_eq!(values(json!("easy"), &texts), [json!("easy"), json!("hard")]);
     }
 }

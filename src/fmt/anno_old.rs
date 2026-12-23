@@ -424,6 +424,11 @@ impl Backend for Anno {
         }
     }
 
+    // The room shown is worked out from the goods too.
+    fn sums_up(&self) -> bool {
+        true
+    }
+
     fn clone_box(&self) -> Box<dyn Backend> {
         Box::new(self.clone())
     }
@@ -689,5 +694,11 @@ mod tests {
         let at = files(&d).unwrap()[2].1.start + 4;
         bad[at] ^= 1;
         assert!(looks(&bad) && parse(&bad).is_err());
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("old", &old(), 30);
     }
 }

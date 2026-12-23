@@ -382,4 +382,10 @@ mod tests {
             assert!(doc.reshaped() && doc.agrees_with(&again), "{xml}");
         }
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("SAVE", SAVE.as_bytes(), 30);
+    }
 }

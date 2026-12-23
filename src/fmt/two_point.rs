@@ -450,4 +450,10 @@ mod tests {
         assert_eq!(head_of(&new)[2], map(9));
         assert!(pack(&old, &bytes(&map(3_000_000_000))).is_err());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("hospital", &hospital(), 30);
+    }
 }

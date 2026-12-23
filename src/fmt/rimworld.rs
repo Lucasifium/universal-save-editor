@@ -758,4 +758,11 @@ mod tests {
         assert_eq!(b["Health"].as_object().unwrap().len(), had.1.saturating_sub(1));
         println!("edit ok, {} -> {} bytes", d.len(), out.len());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("SAMPLE", SAMPLE.as_bytes(), 30);
+        crate::edit_fuzz::edits_hold("PAWN_EXTRAS", PAWN_EXTRAS.as_bytes(), 30);
+    }
 }

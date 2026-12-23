@@ -1062,6 +1062,77 @@ mod tests {
         assert_eq!(refills(&out, moved), [(0, 0), (50_000_000, 1), (0x4000_0000 | 1700, 1)]);
     }
 
+    /// Changing equipment, on a character last saved on an early patch.
+    #[test]
+    fn elden_ring_equipment() {
+        use crate::fmt::er_equip::ARMOR;
+        use crate::fmt::er_inv::tests::{add_handle, blank, equip, equipped, mark_end, with_table};
+        let mut d = vec![0u8; ER_SLOT];
+        put32(&mut d, 0, 70);
+        const FIST: u32 = 110_000;
+        const BODY: u32 = 0x1000_0000;
+        // Bare hands and body, two weapons and a helmet.
+        let helmet = ARMOR.iter().find(|a| (a.0 % 1000) / 100 == 0 && a.0 > 20_000).unwrap();
+        let mut table = vec![(0x8080_0000, FIST), (0x8080_0001, 2_000_000), (0x8080_0002, 1_000_000)];
+        table.extend((0..4).map(|i| (0x9080_0003 + i, BODY | (10_000 + i * 100))));
+        table.push((0x9080_0007, BODY | helmet.0));
+        let base = with_table(&mut d, &table);
+        for i in 0..8 {
+            put32(&mut d, base + i * 4, 10);
+        }
+        put32(&mut d, base + 0x2C, 1);
+        put_name(&mut d, base + 0x60, "Tarnished");
+        blank(&mut d, base, 0);
+        for (slot, &(handle, _)) in table.iter().enumerate() {
+            add_handle(&mut d, base, 0, slot, handle, 1);
+        }
+        for place in 0..6 {
+            equip(&mut d, base, place, 0, FIST);
+        }
+        equip(&mut d, base, 1, 1, 2_000_000);
+        for i in 0..4 {
+            equip(&mut d, base, 12 + i, 3 + i, table[3 + i].1);
+        }
+        mark_end(&mut d, base);
+
+        let mut doc = parse(&d).unwrap();
+        let v = |doc: &TreeDoc, p: &str| doc.view.pointer(p).cloned().unwrap_or(Value::Null);
+        assert_eq!(v(&doc, "/Equipment/Right hand 1"), "Longsword");
+        assert_eq!(v(&doc, "/Equipment/Left hand 1"), sekiro_inv::EMPTY);
+        assert_eq!(v(&doc, "/Equipment/Head"), sekiro_inv::EMPTY);
+        assert!(!doc.view.pointer("/Armor").unwrap().to_string().contains("#10000"), "bare skin isn't listed");
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        assert!(doc.set("/Equipment/Left hand 1", Value::from("Longsword")).is_err(), "in the other hand");
+        assert!(doc.set("/Equipment/Head", Value::from("Dagger")).is_err());
+
+        doc.set("/Equipment/Right hand 1", Value::from("Dagger")).unwrap();
+        doc.set("/Equipment/Left hand 1", Value::from("Longsword")).unwrap();
+        doc.set("/Equipment/Head", Value::from(helmet.1)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        let mut back = parse(&out).unwrap();
+        assert!(doc.agrees_with(&back));
+        assert_eq!(super::find_er(&out), Some(base));
+        assert_eq!(equipped(&out, base, 1), [0x180 + 2, 1_000_000, 0x8080_0002, 1_000_000]);
+        assert_eq!(equipped(&out, base, 0), [0x180 + 1, 2_000_000, 0x8080_0001, 2_000_000]);
+        assert_eq!(equipped(&out, base, 12), [0x180 + 7, helmet.0, 0x9080_0007, BODY | helmet.0]);
+
+        // Raising only the level of an equipped weapon changes its equipment slot too.
+        let mut doc = parse(&out).unwrap();
+        doc.set("/Weapons/Slot 3/Level", Value::from(3)).unwrap();
+        let raised = doc.to_bytes().unwrap();
+        assert!(doc.reshaped() && doc.agrees_with(&parse(&raised).unwrap()));
+        assert_eq!(equipped(&raised, base, 1), [0x180 + 2, 1_000_003, 0x8080_0002, 1_000_003]);
+        assert_eq!(v(&parse(&raised).unwrap(), "/Equipment/Right hand 1"), "Dagger +3");
+
+        // Taking everything off again puts the bare hands and the bare head back.
+        back.set("/Equipment/Right hand 1", Value::from(sekiro_inv::EMPTY)).unwrap();
+        back.set("/Equipment/Left hand 1", Value::from(sekiro_inv::EMPTY)).unwrap();
+        back.set("/Equipment/Head", Value::from(sekiro_inv::EMPTY)).unwrap();
+        let bare = back.to_bytes().unwrap();
+        assert_eq!(equipped(&bare, base, 1), equipped(&d, base, 0));
+        assert_eq!(equipped(&bare, base, 12), equipped(&d, base, 12));
+    }
+
     /// Flasks, physick tears, the Great Rune, talisman pouches and fitting an Ash of War.
     #[test]
     fn elden_ring_flasks_tears_runes_and_ashes() {
@@ -1533,6 +1604,67 @@ mod tests {
         let mut twice = d.clone();
         twice[0x1E100..0x1E10A].copy_from_slice(&[0xFF, 0xFF, 0xFF, 0xFF, 1, 2, 3, 0, 0, 8]);
         assert_eq!(v(&parse(&twice).unwrap(), "/Bosses defeated"), Value::Null);
+    }
+
+    #[test]
+    fn dark_souls_1_spells_and_warps() {
+        use crate::fmt::ds1_inv::tests::{add, blank};
+        let mut d = vec![0u8; DS1_SLOT];
+        blank(&mut d);
+        for ((_, o), v) in DS1_ATTRS.iter().zip([14u8, 14, 10, 11, 11, 10, 9, 11]) {
+            d[*o] = v;
+        }
+        d[0x11E] = 1;
+        d[0xE0] = 9;
+        put_name(&mut d, 0xF8, "Oscar");
+        for (i, id) in [4010, 5040, 5500, 3000, 4510].into_iter().enumerate() {
+            add(&mut d, 64 + i, 4, id, 1);
+        }
+        let spells = 0xE364;
+        for i in 0..12 {
+            put32(&mut d, spells + i * 8, u32::MAX);
+        }
+        for (i, v) in [4010, 11, 5040, 6].into_iter().enumerate() {
+            put32(&mut d, spells + i * 4, v);
+        }
+        put32(&mut d, spells + 96, 1);
+        let flags = ds1_flags(&mut d);
+        // Flags 200 (Firelink Shrine) and 205 (Sunlight Altar): fifth word's bits 8 and 13.
+        d[flags + 26] = 0x80;
+        let doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        let v = |doc: &TreeDoc, p: &str| doc.view.pointer(p).cloned().unwrap_or(Value::Null);
+        let slots = |d: &[u8]| (0..4).map(|i| u32_at(d, spells + i * 4)).collect::<Vec<u32>>();
+        assert_eq!(v(&doc, "/Attuned spells/Slot 2"), "Miracle: Replenishment");
+        assert_eq!([v(&doc, "/Bonfire warps/Firelink Shrine"), v(&doc, "/Bonfire warps/Undead Burg: Sunlight Altar")], [true, false]);
+
+        let mut doc = parse(&d).unwrap();
+        let pick = |doc: &mut TreeDoc, n: u8, s: &str| doc.set(&format!("/Attuned spells/Slot {n}"), Value::from(s));
+        assert!(pick(&mut doc, 1, "Miracle: Heal").is_err(), "not carried");
+        assert!(pick(&mut doc, 1, "Miracle: Replenishment").is_err(), "attuned already");
+        assert!(pick(&mut doc, 1, "Pyromancy: Chaos Storm").is_err(), "fills two slots");
+        assert!(!doc.choices("/Attuned spells/Slot 1").unwrap().contains(&"Pyromancy: Chaos Storm".to_string()));
+        pick(&mut doc, 3, "Miracle: Lightning Spear").unwrap();
+        assert!(pick(&mut doc, 4, "Sorcery: Soul Arrow").is_err(), "three slots at 14");
+        let heal = doc.view.pointer("/Items").and_then(Value::as_object).unwrap().iter().find(|(_, r)| r["Item"] == "Miracle: Replenishment").unwrap().0;
+        let heal = format!("/Items/{heal}/Item");
+        assert!(doc.set(&heal, Value::from("(empty)")).is_err(), "attuned");
+        // Taking the first one out moves the others up, with the uses they have left.
+        pick(&mut doc, 1, "(empty)").unwrap();
+        doc.set("/Bonfire warps/Undead Burg: Sunlight Altar", Value::from(true)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(parse(&out).unwrap().view, doc.view);
+        assert_eq!(slots(&out), [5040, 6, 5500, 0]);
+        assert_eq!([u32_at(&out, spells + 16), u32_at(&out, spells + 96)], [u32::MAX, 1]);
+        assert_eq!(out[flags + 26], 0x84);
+        for _ in 0..2 {
+            pick(&mut doc, 1, "(empty)").unwrap();
+        }
+        assert_eq!(u32_at(&doc.to_bytes().unwrap(), spells + 96), u32::MAX, "none selected");
+
+        // An attuned spell has to stay among the items, and one that fills two slots locks the list.
+        put32(&mut d, spells + 8, 4510);
+        assert_eq!(v(&parse(&d).unwrap(), "/Attuned spells"), Value::Null);
     }
 
     #[test]

@@ -25,7 +25,13 @@ const PLAY_TIME: &[(&str, f64)] = &[("Play time (seconds)", 1.0), ("Play time (m
 
 /// The save's play time, when one of the top two levels holds it under a key that says its unit.
 fn play_time(root: &Value) -> Option<String> {
-    let at = |o: &serde_json::Map<String, Value>| PLAY_TIME.iter().find_map(|(k, unit)| o.get(*k).and_then(Value::as_f64).map(|n| n * unit));
+    let at = |o: &serde_json::Map<String, Value>| {
+        let parts: Vec<(f64, f64)> = PLAY_TIME.iter().filter_map(|(k, unit)| Some((o.get(*k)?.as_f64()?, *unit))).collect();
+        // Hours, minutes and seconds as three values add up; otherwise each says the whole time.
+        let split = parts.iter().all(|(n, unit)| *unit == 3600.0 || *n < 60.0);
+        let first = parts.first()?;
+        Some(if split { parts.iter().map(|(n, unit)| n * unit).sum() } else { first.0 * first.1 })
+    };
     let obj = root.as_object()?;
     let secs = at(obj).or_else(|| obj.values().filter_map(Value::as_object).find_map(at))?;
     if !(0.0..1e10).contains(&secs) || secs < 1.0 {
@@ -46,6 +52,8 @@ mod tests {
         assert_eq!(play_time(&json!({"Run": {"Play time (seconds)": 7380}})), Some("2 h 03 min".into()));
         assert_eq!(play_time(&json!({"Character": {"Play time (hours)": 0.5}})), Some("30 min".into()));
         assert_eq!(play_time(&json!({"Play time (minutes)": 90})), Some("1 h 30 min".into()));
+        assert_eq!(play_time(&json!({"Trainer": {"Play time (hours)": 7, "Play time (minutes)": 48, "Play time (seconds)": 35}})), Some("7 h 49 min".into()));
+        assert_eq!(play_time(&json!({"Play time (hours)": 2.05, "Play time (seconds)": 7380})), Some("2 h 03 min".into()));
         // A bare "playTime" could be seconds, frames or ticks: not shown.
         assert_eq!(play_time(&json!({"playTime": 7200})), None);
         assert_eq!(play_time(&json!({"a": {"b": {"Play time (seconds)": 50}}})), None, "only the top two levels");

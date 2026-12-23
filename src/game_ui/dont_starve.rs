@@ -84,7 +84,7 @@ fn items() -> &'static HashMap<&'static str, Item> {
 }
 
 fn name_of(id: &str) -> String {
-    items().get(id).map_or_else(|| id.to_string(), |i| tr_any(i.name).to_string())
+    items().get(id).map_or_else(|| super::words(id), |i| tr_any(i.name).to_string())
 }
 
 /// Which game the save is from.

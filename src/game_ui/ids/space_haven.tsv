@@ -1,0 +1,185 @@
+# item: id, name
+item	3196	Advanced Power
+item	4025	Alien Enzyme
+item	3712	Alien Hive Core Remains
+item	4027	Alien Organs
+item	4078	Alien Parasite Corpse
+item	1956	Android Corpse
+item	3384	Armored Vest
+item	707	Artificial meat
+item	3419	Augmentation Parts
+item	4007	Bandage
+item	157	Base Metals
+item	3513	Basic ore
+item	3968	Basic scope
+item	71	Bio Matter
+item	3963	Broken Weapon Attachment
+item	3621	Broken armor
+item	3620	Broken weapon
+item	1445	Building tools
+item	3383	Bulletproof Vest
+item	64	CO2
+item	4022	CSP
+item	170	Carbon
+item	3525	Cargo manifest
+item	176	Chemicals
+item	3713	Chimp (Walkerbot) rubble
+item	2419	Cleaning Tool
+item	1435	Cocooned
+item	3670	Cocooned
+item	3728	Code fragment
+item	4530	Combat Robot
+item	4531	Combat Robot rubble
+item	4006	Combat Stimulant
+item	1494	Construction gun
+item	1495	Construction gun
+item	3702	Construction gun
+item	1955	Crawler Corpse
+item	1858	Credits
+item	1856	Credits
+item	1819	Data log
+item	4146	Eden Clue
+item	173	Electronics Component
+item	158	Energium
+item	1926	Energy Cell
+item	1947	Energy Scrap
+item	1919	Energy block
+item	174	Energy rod
+item	3527	Enslavement log
+item	3711	Evolving Alien Core Remains
+item	3512	Exotic ore
+item	3967	Explosive Grenade Launcher
+item	2715	Explosive ammunition
+item	2714	Explosive ammunition
+item	177	Fabrics
+item	2475	Fertilizer
+item	1932	Fibers
+item	1733	Fire Extinguisher
+item	3960	Flamethrower
+item	1397	Food group
+item	706	Fruits
+item	3378	Grains and Hops
+item	746	Grenade
+item	3714	Hamster (Flybot) rubble
+item	481	Hat
+item	3077	Hauler Corpse
+item	3081	Hauler Corpse
+item	3782	Hauler Corpse
+item	971	Hazardous Gas
+item	73	Heat
+item	1759	Hull Block
+item	1886	Hull Scrap
+item	121	Human Corpse
+item	1954	Human Corpse
+item	2774	Human Corpse
+item	2775	Human Corpse
+item	3079	Human Corpse (player)
+item	4028	Human Organs
+item	985	Human meat
+item	178	Hyperfuel
+item	172	Hyperium
+item	3529	Hypersleep log
+item	3925	ISP
+item	2058	IV Fluid
+item	40	Ice
+item	4076	Incendiary Grenade Launcher
+item	4106	Infester Corpse
+item	1873	Infra Scrap
+item	162	Infrablock
+item	3070	Laser Pistol
+item	3658	Laser Pistol
+item	3069	Laser Rifle
+item	2884	Logistics Robot
+item	2883	Logistics bot rubble
+item	2053	Medical Supplies
+item	3526	Medical log
+item	3366	Mild Alcohol
+item	984	Monster meat
+item	4020	Mood Stimulant
+item	4030	Nano Wound Dressing
+item	169	Noble Metals
+item	2657	Nuts and seeds
+item	1924	Optronics Component
+item	63	Oxygen
+item	3388	Oxygen Tank
+item	3387	Oxygen generator
+item	4005	Painkillers
+item	4145	Pathfinder Beacon
+item	760	Pistol
+item	3071	Plasma Clustergun
+item	3072	Plasma Rifle
+item	175	Plastics
+item	4104	Pony (Dropship) rubble
+item	34	Power
+item	3528	Prisoner log
+item	179	Processed Food
+item	1925	Quantronics Component
+item	171	Raw Chemicals
+item	3386	Remote Control
+item	3524	Research log
+item	725	Rifle
+item	4101	Rogue bot Attack Drone rubble
+item	4103	Rogue bot Scout rubble
+item	4102	Rogue bot Sentry Drone rubble
+item	15	Root vegetables
+item	127	Rubble
+item	728	SMG
+item	3956	SMG
+item	4533	SMG
+item	2900	Salvage robot
+item	2899	Salvage robot rubble
+item	4035	Sedative Syringe
+item	1152	Sentry gun X1
+item	3523	Ship log
+item	729	Shotgun
+item	3975	Shotgun Autoloader
+item	2797	Slave collar
+item	4040	Small Breaching Charge
+item	77	Smoke
+item	1021	Sniper rifle
+item	1874	Soft Scrap
+item	1921	Soft block
+item	4065	Space Suit Oxygen Extender
+item	712	Space food
+item	3522	Station log
+item	1922	Steel Plates
+item	3962	Stun Pistol
+item	3961	Stun Rifle
+item	488	Sunglasses
+item	1920	Superblock
+item	3969	Tactical Grip
+item	1946	Tech Scrap
+item	930	Techblock
+item	16	Water
+item	2452	Water Vapor
+# box: storage module, how much it holds
+box	23	50
+box	82	50
+box	469	5
+box	789	250
+box	2271	5
+box	2707	5
+box	2782	5
+box	3063	20
+box	3065	20
+box	3636	5
+box	3923	8
+box	3978	1
+box	3982	1
+box	4304	5
+box	4365	50
+box	4367	250
+box	4630	5
+# room: module, place in it, the storage module there
+room	470	1	469
+room	632	3	789
+room	1073	3	789
+room	2242	4	2271
+room	2708	4	2707
+room	2783	0	2782
+room	3062	3	3063
+room	3068	1	3065
+room	3638	0	3636
+room	4306	0	4304
+room	4366	3	4367
+room	4629	0	4630

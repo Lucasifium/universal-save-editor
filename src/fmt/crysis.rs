@@ -17,7 +17,7 @@ const PICTURE_SIZE: usize = 20;
 const MOST: u32 = 128 << 20;
 const SUIT_ENERGY: f64 = 200.0;
 
-const AMMO: [(&str, &str); 25] = [
+const AMMO: [(&str, &str); 26] = [
     ("bullet", tx("SCAR ammo")),
     ("fybullet", tx("FY71 ammo")),
     ("incendiarybullet", tx("Incendiary ammo")),
@@ -41,6 +41,7 @@ const AMMO: [(&str, &str); 25] = [
     ("avexplosive", tx("Anti-vehicle mines")),
     ("c4explosive", tx("C4 charges")),
     ("tacgunprojectile", tx("TAC launcher rounds")),
+    ("tacgunprojectile_xp", tx("TAC launcher rounds")),
     ("fgl40fraggrenade", tx("FGL40 frag grenades")),
     ("fgl40empgrenade", tx("FGL40 EMP grenades")),
 ];
