@@ -48,6 +48,7 @@ pub mod keyed;
 pub mod kirikiri;
 pub mod ksp;
 pub mod acnh;
+pub mod acnl;
 pub mod fe_engage;
 pub mod adf;
 pub mod forest;
@@ -508,6 +509,9 @@ pub mod xenoverse2;
 pub mod megadimension;
 pub mod neptunia;
 pub mod tropico4;
+pub mod two_point;
+pub mod named_records;
+pub mod wrath;
 pub mod spans;
 pub mod hotline2;
 pub mod brutal_legend;
@@ -563,6 +567,7 @@ pub mod dw7xl;
 pub mod wo3u;
 pub mod sw5;
 pub mod sow;
+pub mod starfield;
 pub mod stars;
 pub mod wo1;
 pub mod sw2;
@@ -716,6 +721,7 @@ pub mod pkm_nds;
 pub mod pkm_rules;
 pub mod pkm_switch;
 pub mod pokemon3;
+pub mod pokemon_gc;
 #[cfg(not(target_arch = "wasm32"))]
 pub mod sqlite;
 #[cfg(not(target_arch = "wasm32"))]
@@ -1209,6 +1215,16 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if acnl::looks(d) {
+        if let Ok(t) = acnl::parse(d) {
+            return Some(t);
+        }
+    }
+    if pokemon_gc::looks(d) {
+        if let Ok(t) = pokemon_gc::parse(d) {
+            return Some(t);
+        }
+    }
     if pkm_bdsp::looks(d) {
         if let Ok(t) = pkm_bdsp::parse(d) {
             return Some(t);
@@ -1296,6 +1312,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if morrowind::looks(d) {
         if let Ok(t) = morrowind::parse(d) {
+            return Some(t);
+        }
+    }
+    if starfield::looks(d) {
+        if let Ok(t) = starfield::parse(d) {
             return Some(t);
         }
     }
@@ -1818,6 +1839,21 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if altar::looks(d) {
         if let Ok(t) = altar::parse(d) {
+            return Some(t);
+        }
+    }
+    if two_point::looks(d) {
+        if let Ok(t) = two_point::parse(d) {
+            return Some(t);
+        }
+    }
+    if named_records::looks(d) {
+        if let Ok(t) = named_records::parse(d) {
+            return Some(t);
+        }
+    }
+    if wrath::looks(d) {
+        if let Ok(t) = wrath::parse(d) {
             return Some(t);
         }
     }

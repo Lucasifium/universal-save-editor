@@ -55,7 +55,7 @@ impl App {
         // Kept inside the window: the menu bar's items sit at its very top.
         let screen = ui.ctx().screen_rect();
         let ring = r.expand(3.0).intersect(screen.shrink(1.0));
-        p.rect_stroke(ring, egui::Rounding::same(7.0), egui::Stroke::new(2.0_f32, c));
+        p.rect_stroke(ring, egui::Rounding::ZERO, egui::Stroke::new(2.0_f32, c));
         badge_with(&p, ui, egui::pos2(r.right() - 2.0, r.top().max(screen.top() + BADGE + 1.0)), n);
     }
 }

@@ -290,7 +290,7 @@ fn difficulty(ui: &mut Ui, cx: &mut GameCtx) {
 fn mon_card(ui: &mut Ui, cx: &mut GameCtx, info: Option<&Info>, m: &str, id: &str) {
     let fusion = info.and_then(|i| i.fusion);
     let f = |k: &str| format!("{m}/{k}");
-    egui::Frame::none().fill(super::inset_fill(ui, ACCENT)).rounding(10.0).inner_margin(10.0).show(ui, |ui| {
+    egui::Frame::none().fill(super::inset_fill(ui, ACCENT)).inner_margin(10.0).show(ui, |ui| {
         ui.set_width(ui.available_width());
         let (sp, parts) = species(cx, m);
         let nick = cx.text(&f("@name")).filter(|s| !s.is_empty());

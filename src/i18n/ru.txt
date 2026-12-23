@@ -12317,8 +12317,8 @@ LBAL.save (the run in progress). The save is one JSON object per line; each node
 gameN.sav is a list of 1,000 values, one per line (stored as base64 text); the screen names the lines worked out by the Luna Nights save editor. Abilities and keys are owned when the value equals their line number (80 to 84, 90 to 94) and 0 when not.
 = gameN.sav — это список из 1000 значений, по одному в строке (хранятся как текст base64); на экране показаны названия строк, выясненные редактором сохранений Luna Nights. Способности и ключи есть у вас, когда значение равно номеру их строки (80–84, 90–94), и 0, когда их нет.
 
-r_profile<id>.json in the QuickSave folder. Stardust is the meta currency; the unlocked items live in r_items.json, which the game encrypts (not opened). Mastery and records are in the r_stats file.
-= r_profile<id>.json в папке QuickSave. Звёздная пыль — метавалюта; открытые предметы хранятся в r_items.json, который игра шифрует (не открывается). Мастерство и рекорды находятся в файле r_stats.
+r_profile<id>.json in the QuickSave folder: Stardust, reveries and preferences. Mastery and records are in the r_stats file.
+= r_profile<id>.json в папке QuickSave: звёздная пыль, грёзы и настройки. Мастерство и рекорды — в файле r_stats.
 
 r_stats<id>.json in the QuickSave folder: mastery and the record of every traveler.
 = r_stats<id>.json в папке QuickSave: мастерство и рекорды каждого путешественника.
@@ -14248,9 +14248,6 @@ Coins, player 2
 Cold
 = Холод
 
-Collectible counters (gold bricks, chips, tokens) count entries in the save, not their state, so they are in the Tree. Save slot files come with a BackupCopy file; edit both.
-= Счётчики коллекционных предметов (золотые кирпичи, фишки, жетоны) считают записи в сохранении, а не их состояние, поэтому они находятся в «Дереве». Файлы слотов сохранения идут вместе с файлом BackupCopy; редактируйте оба.
-
 Collectibles
 = Коллекционные предметы
 
@@ -14346,9 +14343,6 @@ Cop XP
 
 Coppers
 = Медяки
-
-Copy the first value to every wallet field
-= Скопировать первое значение во все поля кошелька
 
 Core Eject
 = Core Eject
@@ -18118,8 +18112,8 @@ Profile.dat next to CaveStory+.exe: up to three save slots. Equipment, items and
 Profile.dat of the freeware release: one save.
 = Profile.dat бесплатной версии: одно сохранение.
 
-Profit Factor
-= Profit Factor
+Base Profit Factor
+= Базовый Profit Factor
 
 Profit quota
 = План по прибыли
@@ -19743,9 +19737,6 @@ Studs
 Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
 = Studs в LEGO Star Wars (2005), The Complete Saga, Batman и Indiana Jones.
 
-Studs now: {1}. The game keeps the wallet in {0} places; the buttons write all of them.
-= Studs сейчас: {1}. Игра хранит кошелёк в стольких местах: {0}; кнопки записывают во все.
-
 Stuns
 = Оглушения
 
@@ -20694,9 +20685,6 @@ Wall:
 Wallet
 = Кошелёк
 
-Wallet fields
-= Поля кошелька
-
 Wanderers beaten
 = Побеждено скитальцев
 
@@ -21003,8 +20991,8 @@ count
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt (items.txt содержит предметы магазина). Деньги указаны в марках. Потребности меняются от 0 (в порядке) до 100 (потеря сознания); голод, жажду и остальное лучше установить низкими.
 
-drgs.dat. Plain JSON; close the game before editing.
-= drgs.dat. Обычный JSON; закройте игру перед редактированием.
+The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one. Close the game first.
+= Игра хранит по четыре сменяющихся файла на слот (drg_save_slot<n>_0 — _3): правьте самый новый. Сначала закройте игру.
 
 e.g. Smithing
 = напр., Smithing
@@ -36498,17 +36486,14 @@ Game screen: souls, coins, keys, health potions, the horsemen's powers, and the 
 Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you
 = Экран игры: наличные, офшорный счёт, уровень, ранг и очки дурной славы, очки навыков, неизрасходованные очки перков и монеты Континенталя. XOR-шифрование сохранения, контрольные суммы блоков и итоговый хеш обрабатываются за вас
 
-Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file. The unlocked items are in an encrypted file that is not opened
-= Экран игры: звёздная пыль, потраченная звёздная пыль, завершённые грёзы, а также предпочитаемый путешественник и сложность из файла профиля, уровень мастерства, очки мастерства и рекорд каждого путешественника из файла статистики. Разблокированные предметы хранятся в зашифрованном файле, который редактор не открывает
+Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file
+= Экран игры: звёздная пыль, потраченная звёздная пыль, завершённые грёзы, а также предпочитаемый путешественник и сложность из файла профиля, уровень мастерства, очки мастерства и рекорд каждого путешественника из файла статистики
 
 Game screen: stats, gold, EXP, items, phone and equipment (by name), and the route record (kills per area, Genocide and Pacifist flags, boss outcomes); every line of the file can be edited.
 = Экран игры: характеристики, золото, EXP, предметы, телефон и снаряжение (по названию), а также запись маршрута (убийства по областям, флаги Геноцида и Пацифиста, исходы боссов); можно редактировать каждую строку файла.
 
 Game screen: strawberries, deaths and other totals, chapters unlocked, the assist options, and each chapter's cassette, completion, full clear and heart for the A, B and C sides
 = Экран игры: клубника, смерти и другие итоги, открытые главы, параметры помощи, а также кассета, прохождение, полное прохождение и сердце каждой главы для сторон A, B и C
-
-Game screen: studs (every wallet field written together) and play time; the encryption is handled for you and everything else is in the Tree.
-= Экран игры: шипы (все поля кошелька записываются вместе) и время игры; шифрование обрабатывается за вас, а все остальное — в Дереве.
 
 Game screen: supplies, flowers, Ghost Flowers, bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides with a Max crafting materials button, and technique points to spend; the legend earned on Tsushima and Iki Island is shown
 = Экран игры: припасы, цветы, призрачные цветы, бамбук, тис, восковое дерево, железо, сталь, золото, лён, кожа, шёлк и шкуры хищников с кнопкой «Максимум материалов для крафта», а также очки техник для распределения; показывается легенда, заработанная на Цусиме и острове Ики
@@ -49094,9 +49079,6 @@ Mastery points: {0}
 {0}:{1} played
 = Время игры {0}:{1}
 
-{0} in this save
-= {0} в этом сохранении
-
 1 item
 = 1 предмет
 
@@ -55074,3 +55056,305 @@ Chaingun rounds
 
 Shurikens
 = Сюрикены
+
+Air jump
+= Прыжок в воздухе
+
+Bond
+= Связь
+
+Campus
+= Кампус
+
+Can jump attack
+= Может атаковать в прыжке
+
+Can spin attack
+= Может атаковать с вращением
+
+Can throw the sword
+= Может метать меч
+
+Cannon slag
+= Шлак для пушки
+
+Chainsaw Blaster rounds
+= Заряды бластера-бензопилы
+
+Christopher's items
+= Предметы Кристофера
+
+Crow skulls spent
+= Потрачено вороньих черепов
+
+Dark armor
+= Тёмная броня
+
+Dashes in the air
+= Рывки в воздухе
+
+Heals left
+= Осталось лечений
+
+Jumps in the air
+= Прыжки в воздухе
+
+Kudosh
+= Kudosh
+
+Lances
+= Копья
+
+Left to pay
+= Осталось выплатить
+
+Levels unlocked
+= Открыто уровней
+
+Life restored by a heal
+= Здоровья за одно лечение
+
+Light bulbs
+= Лампочки
+
+Loaded rounds
+= Патроны в оружии
+
+Loans
+= Кредиты
+
+Lollipops
+= Леденцы
+
+Megabeam
+= Мегалуч
+
+Most heals
+= Максимум лечений
+
+Most life
+= Максимум жизни
+
+Nick tickets
+= Билеты Ника
+
+People on campus
+= Люди в кампусе
+
+Platinum medals
+= Платиновые медали
+
+Ranking mode
+= Рейтинговый режим
+
+Recompile
+= Перекомпиляция
+
+Respawn
+= Возрождение
+
+Retcher cysts
+= Цисты рвотника
+
+Roberto's items
+= Предметы Роберто
+
+Roberto's storage box
+= Сундук Роберто
+
+Slow time
+= Замедление времени
+
+Spin attack level
+= Уровень атаки с вращением
+
+Spitter fangs
+= Клыки плевателя
+
+Story mode
+= Режим истории
+
+Sword throw level
+= Уровень броска меча
+
+Weapons unlocked
+= Открыто оружия
+
+Zombie medals
+= Зомби-медали
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Money, loans, and every staff member's rank, experience, salary, energy and happiness. Close the game first.
+= <number>.sav из %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Деньги, кредиты, а также ранг, опыт, зарплата, энергия и счастье каждого сотрудника. Сначала закройте игру.
+
+Game screen: money, loans, and every staff member's rank, experience, salary, energy and happiness
+= Экран игры: деньги, кредиты, а также ранг, опыт, зарплата, энергия и счастье каждого сотрудника
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Money, loans, salaries, and the energy and happiness of everyone on campus. Close the game first.
+= <number>.sav из %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Деньги, кредиты, зарплаты, а также энергия и счастье всех в кампусе. Сначала закройте игру.
+
+Game screen: money, loans, salaries, and the energy and happiness of everyone on campus
+= Экран игры: деньги, кредиты, зарплаты, а также энергия и счастье всех в кампусе
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. The Kudosh you spend on new items. Close the game first.
+= career.csav из %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Kudosh, которые тратятся на новые предметы. Сначала закройте игру.
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. The Kudosh you spend on new items. Close the game first.
+= career.csav из %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Kudosh, которые тратятся на новые предметы. Сначала закройте игру.
+
+<map>.sav from <Steam>\steamapps\common\WRATH\kp1\data\profiles. Health, armor and the ammunition of every weapon. Close the game first.
+= <map>.sav из <Steam>\steamapps\common\WRATH\kp1\data\profiles. Здоровье, броня и патроны каждого оружия. Сначала закройте игру.
+
+Game screen: health, armor and the ammunition of every weapon
+= Экран игры: здоровье, броня и патроны каждого оружия
+
+Recompile.sav from %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bits, abilities, weapons, and jumps and dashes in the air. Close the game first.
+= Recompile.sav из %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Биты, способности, оружие, а также прыжки и рывки в воздухе. Сначала закройте игру.
+
+Game screen: bits, abilities, weapons, and jumps and dashes in the air
+= Экран игры: биты, способности, оружие, а также прыжки и рывки в воздухе
+
+slot1.sav from %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Money, life, stamina and heals. Close the game first.
+= slot1.sav из %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Деньги, жизнь, выносливость и лечения. Сначала закройте игру.
+
+Game screen: money, life, stamina and heals
+= Экран игры: деньги, жизнь, выносливость и лечения
+
+PlayerSlot<n>.sav from %LOCALAPPDATA%\Storybook\Saved\SaveGames. Light bulbs, moves and sword upgrades. Close the game first.
+= PlayerSlot<n>.sav из %LOCALAPPDATA%\Storybook\Saved\SaveGames. Лампочки, приёмы и улучшения меча. Сначала закройте игру.
+
+Game screen: light bulbs, moves and sword upgrades
+= Экран игры: лампочки, приёмы и улучшения меча
+
+lollipop.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode. Close the game first.
+= lollipop.sav из %LOCALAPPDATA%\<game>\Saved\SaveGames. Медали, здоровье, леденцы, заряды бластера-бензопилы и билеты Ника, в режиме истории и рейтинговом режиме. Сначала закройте игру.
+
+Game screen: medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode
+= Экран игры: медали, здоровье, леденцы, заряды бластера-бензопилы и билеты Ника, в режиме истории и рейтинговом режиме
+
+GameSave.sav from %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames. The crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked. Close the game first.
+= GameSave.sav из %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames. Потраченные вороньи черепа (уменьшите число, чтобы потратить их снова), открытые оружие и уровни. Сначала закройте игру.
+
+Game screen: the crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked
+= Экран игры: потраченные вороньи черепа (уменьшите число, чтобы потратить их снова), открытые оружие и уровни
+
+FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box. Close the game first.
+= FobiaSave<n>.sav из %LOCALAPPDATA%\Fobia\Saved\SaveGames. Здоровье, очки улучшений, патроны в оружии и количество каждого предмета с собой и в сундуке. Сначала закройте игру.
+
+Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
+= Экран игры: здоровье, очки улучшений, патроны в оружии и количество каждого предмета с собой и в сундуке
+
+# Starfield
+A Starfield .sfs save: credits, digipicks and the carried resources, ammo, aid, food and other items. Resources, ammo, aid and food can be added.
+= Сохранение Starfield (.sfs): кредиты, цифровые отмычки и носимые ресурсы, боеприпасы, медикаменты, еда и другие предметы. Ресурсы, боеприпасы, медикаменты и еду можно добавлять.
+
+How many of each item the character carries. Weapons, apparel, books, keys, quest items and items from mods are shown but can't be changed.
+= Сколько штук каждого предмета несёт персонаж. Оружие, одежда, книги, ключи, предметы заданий и предметы из модов показаны, но изменить их нельзя.
+
+Digipicks
+= Цифровые отмычки
+
+Game screen: credits, digipicks and the count of every carried resource, ammo, aid, food and junk item by name. Resources, ammo, aid and food can be added
+= Экран игры: кредиты, цифровые отмычки и количество всех носимых ресурсов, боеприпасов, медикаментов, еды и хлама по названиям. Ресурсы, боеприпасы, медикаменты и еду можно добавлять
+
+# Monster Hunter Stories 3
+Monsties
+= Монсти
+
+Growth items
+= Предметы развития
+
+Bronze Points
+= Бронзовые очки
+
+Silver Points
+= Серебряные очки
+
+Gold Points
+= Золотые очки
+
+data001Slot.bin from Steam\\userdata\\<account>\\2852190\\remote\\win64_save (opened with your Steam account and encrypted again on save). The rider's experience, trade points, items, and every Monstie's experience and friendship. Close the game first.
+= data001Slot.bin из Steam\\userdata\\<account>\\2852190\\remote\\win64_save (открывается с вашей учётной записью Steam и снова шифруется при сохранении). Опыт наездника, очки обмена, предметы, а также опыт и дружба каждого монсти. Сначала закройте игру.
+
+Raises every material to 999, the most the game stores. Recipes, trade goods and story items are left alone.
+= Поднимает все материалы до 999, максимума, который хранит игра. Рецепты, товары для обмена и сюжетные предметы не меняются.
+
+Game screen: the rider's experience, Bronze, Silver and Gold Points, battle items, materials and trade goods by name, and every Monstie's experience and friendship
+= Экран игры: опыт наездника, бронзовые, серебряные и золотые очки, боевые предметы, материалы и товары для обмена по названиям, а также опыт и дружба каждого монсти
+
+MEOW Coupons
+= Купоны MEOW
+
+Island box
+= Ящик на острове
+
+Dressers
+= Шкафы
+
+Secret storage
+= Тайная кладовая
+
+garden.dat, or garden_plus.dat after the Welcome amiibo update. Each resident's Bells, medals and items, turnip prices and the villagers.
+= garden.dat или garden_plus.dat после обновления Welcome amiibo. Колокольчики, медали и вещи каждого игрока, цены на репу и жители.
+
+Close the game first. Wrapped presents and event items are shown but not changed.
+= Сначала закройте игру. Завёрнутые подарки и предметы событий показаны, но не меняются.
+
+Game screen: each resident's Bells, medals, MEOW Coupons, pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers
+= Экран игры: колокольчики, медали, купоны MEOW, карманы, ящик на острове, шкафы и тайная кладовая каждого игрока, цены на репу, местный фрукт и жители
+
+Poké Coupons
+= Покекупоны
+
+Heart gauge
+= Шкала сердца
+
+Scents
+= Ароматы
+
+Battle CDs
+= Боевые диски
+
+Shadow move
+= Тёмный приём
+
+IVs
+= IV
+
+EVs
+= EV
+
+Move 1
+= Приём 1
+
+Move 2
+= Приём 2
+
+Move 3
+= Приём 3
+
+Move 4
+= Приём 4
+
+{0}: this pocket has room for {1} different items
+= {0}: в этом кармане помещается {1} разных предметов
+
+{0}: all EVs together can be at most 510
+= {0}: сумма всех EV не может быть больше 510
+
+A .gci file from Dolphin or a memory card. Money, the bag and every Pokémon in the party and the PC, from the newest save in the file.
+= Файл .gci из Dolphin или с карты памяти. Деньги, сумка и все покемоны в команде и на ПК из самого нового сохранения в файле.
+
+A .gci file from Dolphin or a memory card. Money, the bag, Battle CDs and every Pokémon in the party and the PC, from the newest save in the file.
+= Файл .gci из Dolphin или с карты памяти. Деньги, сумка, боевые диски и все покемоны в команде и на ПК из самого нового сохранения в файле.
+
+Game screen: money, Poké Coupons, the bag, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge
+= Экран игры: деньги, покекупоны, сумка и все покемоны в команде и на ПК: уровень, приёмы, предмет, дружба, IV, EV и шкала сердца тёмных покемонов
+
+Pokémon
+= Покемоны
+
+WayneTech Chips
+= Чипы WayneTech
+
+Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
+= Экран игры: студы, чипы WayneTech и время игры; шифрование выполняется за вас, всё остальное — в Дереве.

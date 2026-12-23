@@ -114,6 +114,12 @@ pub(super) fn elder_scrolls(ui: &mut Ui, cx: &mut GameCtx, morrowind: bool) {
     });
 }
 
+/// Starfield: the carried items and the ones that can be added.
+pub(super) fn starfield(ui: &mut Ui, cx: &mut GameCtx) {
+    grouped(ui, cx, tr("Inventory"), "/Items", tr("How many of each item the character carries. Weapons, apparel, books, keys, quest items and items from mods are shown but can't be changed."));
+    grouped(ui, cx, tr("Add items"), "/Add items", tr("Base-game items the character doesn't carry. Set a count and save; the items join the inventory."));
+}
+
 /// Every scalar value of an object, as a grid spread over columns.
 fn object_columns(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, label: impl Fn(&str) -> String) {
     let ks: Vec<String> = keys(cx, base).into_iter().filter(|k| !matches!(cx.get(&join(base, k)), Some(Value::Object(_) | Value::Array(_)))).collect();
@@ -1011,7 +1017,7 @@ fn onimusha_add_material(ui: &mut Ui, cx: &mut GameCtx, items: &str, slot: usize
                 ui.selectable_value(&mut pick, *m, *n);
             }
         });
-        ui.add(egui::DragValue::new(&mut count).range(1..=ONIMUSHA_CAP));
+        crate::widgets::drag(ui, egui::DragValue::new(&mut count).range(1..=ONIMUSHA_CAP));
         add = ui
             .add_enabled(!free.is_empty(), egui::Button::new(tr("Add")))
             .on_hover_text(tr("Adds it on hand, in the next unused entry of the item list, as if just picked up."))
@@ -1048,7 +1054,7 @@ fn percent_box(ui: &mut Ui, cx: &mut GameCtx, p: &str, name: &str) {
         ui.scope(|ui| {
             ui.visuals_mut().override_text_color = Some(color);
             let drag = egui::DragValue::new(&mut pct).range(0.0..=100.0).clamp_existing_to_range(false).max_decimals(1).suffix("%");
-            let r = ui.add_enabled(editable, drag);
+            let r = ui.add_enabled_ui(editable, |ui| crate::widgets::drag(ui, drag)).inner;
             r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, editable, name));
             if r.changed() && percent_changed(v, pct) {
                 cx.set(p, Value::from(pct.clamp(0.0, 100.0) / 100.0));

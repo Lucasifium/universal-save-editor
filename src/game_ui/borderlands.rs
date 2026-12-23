@@ -36,7 +36,6 @@ fn banner(ui: &mut Ui, title: &str, subtitle: &str, add: impl FnOnce(&mut Ui)) {
     let resp = egui::Frame::none()
         .fill(plate)
         .stroke(egui::Stroke::new(1.5_f32, YELLOW.gamma_multiply(0.8)))
-        .rounding(6.0)
         .inner_margin(egui::Margin { left: 22.0, right: 16.0, top: 18.0, bottom: 12.0 })
         .show(ui, |ui| {
             ui.set_width(ui.available_width());
@@ -50,7 +49,7 @@ fn banner(ui: &mut Ui, title: &str, subtitle: &str, add: impl FnOnce(&mut Ui)) {
     let r = resp.response.rect;
     let p = ui.painter().with_clip_rect(r.shrink(1.0));
     // Yellow edge on the left and hazard stripes along the top right.
-    p.rect_filled(egui::Rect::from_min_size(r.min, egui::vec2(8.0, r.height())), egui::Rounding { nw: 6.0, sw: 6.0, ne: 0.0, se: 0.0 }, YELLOW);
+    p.rect_filled(egui::Rect::from_min_size(r.min, egui::vec2(8.0, r.height())), egui::Rounding::ZERO, YELLOW);
     let band = egui::Rect::from_min_max(egui::pos2(r.max.x - r.width().min(260.0), r.min.y), egui::pos2(r.max.x, r.min.y + 9.0));
     p.rect_filled(band, 0.0, YELLOW);
     let stripe = Color32::from_rgb(28, 27, 24);

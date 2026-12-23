@@ -6,7 +6,7 @@ use super::{fit, modal, safe_choice, App};
 use crate::i18n::{tr, trf};
 use crate::theme;
 use crate::xbox_steam::{self, Source};
-use eframe::egui::{self, Color32, RichText, TextEdit};
+use eframe::egui::{self, RichText, TextEdit};
 use std::path::PathBuf;
 
 pub struct XboxSteam {

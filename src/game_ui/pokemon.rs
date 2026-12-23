@@ -200,7 +200,7 @@ fn has_forms(cx: &GameCtx, p: &str) -> bool {
 fn mon_card(ui: &mut Ui, cx: &mut GameCtx, p: &str, id: &str) {
     let sub = |k: &str| format!("{p}/{}", pointer_escape(k));
     let sub2 = |a: &str, b: &str| format!("{p}/{}/{}", pointer_escape(a), pointer_escape(b));
-    egui::Frame::none().fill(super::inset_fill(ui, ACCENT)).rounding(10.0).inner_margin(10.0).show(ui, |ui| {
+    egui::Frame::none().fill(super::inset_fill(ui, ACCENT)).inner_margin(10.0).show(ui, |ui| {
         ui.set_width(ui.available_width());
         if mon_empty(cx, p) {
             ui.weak(tr("(empty slot)"));

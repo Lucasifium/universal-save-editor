@@ -97,7 +97,7 @@ fn items(ui: &mut Ui, cx: &mut GameCtx, layout: &Layout, ranger: &str) {
                     let was = cx.int(at).unwrap_or(1);
                     let mut now = was;
                     let r = ui.add_enabled_ui(*stack && cx.can_edit(at), |ui| {
-                        ui.add_sized([70.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut now).range(1..=MOST).clamp_existing_to_range(false))
+                        crate::widgets::drag_sized(ui, [70.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut now).range(1..=MOST).clamp_existing_to_range(false))
                     });
                     r.inner.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, name));
                     if now != was && !super::only_left(&r.inner, was as f64, now as f64, MOST as f64, 0) {

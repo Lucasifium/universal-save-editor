@@ -1140,6 +1140,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.kind.is_some_and(|k| [crate::fmt::morrowind::KIND, crate::fmt::oblivion::KIND, crate::fmt::oblivion::KIND_REMASTERED].contains(&k)) {
         super::dashboards::elder_scrolls(ui, cx, s.kind == Some(crate::fmt::morrowind::KIND));
     }
+    if s.kind == Some(crate::fmt::starfield::KIND) {
+        super::dashboards::starfield(ui, cx);
+    }
     if s.name == "Slime Rancher" {
         full_plort_prices(ui, cx);
     }
@@ -1420,10 +1423,13 @@ pub(crate) mod tests {
                 }
                 Shape::Slots { .. } => unreachable!("only tables have slots"),
                 Shape::Records { qty_key } => {
-                    let o: serde_json::Map<String, Value> = ids
+                    let rows: serde_json::Map<String, Value> = ids
                         .iter()
                         .map(|id| (id.to_string(), json!({ *qty_key: if l.max.as_ref().is_some_and(|m| m.takes(id)) { 0 } else { 3 }, "MaxAmount": 9999 })))
                         .collect();
+                    // Several lists can show parts of the same records.
+                    let mut o = root.pointer(l.path).and_then(Value::as_object).cloned().unwrap_or_default();
+                    o.extend(rows);
                     set_path(&mut root, l.path, Value::Object(o));
                 }
                 // The first free id owned, and a story id; the rest are left to tick.

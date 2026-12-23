@@ -1,0 +1,20 @@
+name = "Itorah"
+tab = "Player"
+accent = [220, 90, 110]
+kind = "Itorah save"
+markers = ["/Player/Life"]
+subtitle = '''slot1.sav from %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Money, life, stamina and heals. Close the game first.'''
+tiles = [["Money", "/Player/Money"], ["Life", "/Player/Life"]]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Money", "/Player/Money"],
+    ["Life", "/Player/Life"],
+    ["Most life", "/Player/Most life"],
+    ["Stamina", "/Player/Stamina"],
+    ["Most stamina", "/Player/Most stamina"],
+    ["Heals left", "/Player/Heals left"],
+    ["Most heals", "/Player/Most heals"],
+    ["Life restored by a heal", "/Player/Life restored by a heal"],
+]
