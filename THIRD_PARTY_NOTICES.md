@@ -275,6 +275,13 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [game-tools-collection (Persona 3 and Persona 3 FES save layouts and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Advance Wars save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (save layouts, names and sums of The Legend of Zelda: Link's Awakening, Donkey Kong Country 1 to 3, Wario Land 1 to 4, Sonic Advance 1 to 3, Kirby's Adventure, Skies of Arcadia Legends, Resident Evil Zero, Super Smash Bros. Brawl, Mario Party 1 and 2, Shining Force, Diddy Kong Racing and Pokémon Trading Card Game)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [game-tools-collection (save layouts, names and sums of Final Fantasy, Phantasy Star, Super Mario Kart, Super Punch-Out!!, Yoshi's Story, Pokémon Snap and Sonic Rush)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [game-tools-collection (save layouts, names and sums of Solatorobo, Muramasa and Sonic Adventure 2)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [game-tools-collection (save layouts, names and sums of Shining Force III, Shining the Holy Ark, ActRaiser and Golden Axe Warrior)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [game-tools-collection (save layouts, names and sums of Castlevania (Nintendo 64), Quest 64, Sonic 3 & Knuckles, Soleil and Tales of Phantasia)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [sky-save (Pokémon Mystery Dungeon: Explorers of Sky save layout)](https://github.com/AregevDev/sky-save) | AregevDev | Apache-2.0 |
+| [SkyTemple Randomizer (Pokémon Mystery Dungeon species list)](https://github.com/SkyTemple/skytemple-randomizer) | Capypara and the SkyTemple Contributors | GPL-3.0-or-later |
+| [game-tools-collection (save layouts, names and sums of 3D Dot Game Heroes and Theatrhythm Final Fantasy: Curtain Call)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Castlevania: Circle of the Moon, Harmony of Dissonance, Aria of Sorrow, Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia save layouts, names and sums; the Castlevania collections)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Paper Mario: The Thousand-Year Door save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Super Mario RPG save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
@@ -528,6 +535,13 @@ Copyright notices of the projects above whose code or tables were used:
 - game-tools-collection (Persona 3 and Persona 3 FES save layouts and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Advance Wars save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (save layouts, names and sums of The Legend of Zelda: Link's Awakening, Donkey Kong Country 1 to 3, Wario Land 1 to 4, Sonic Advance 1 to 3, Kirby's Adventure, Skies of Arcadia Legends, Resident Evil Zero, Super Smash Bros. Brawl, Mario Party 1 and 2, Shining Force, Diddy Kong Racing and Pokémon Trading Card Game): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- game-tools-collection (save layouts, names and sums of Final Fantasy, Phantasy Star, Super Mario Kart, Super Punch-Out!!, Yoshi's Story, Pokémon Snap and Sonic Rush): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- game-tools-collection (save layouts, names and sums of Solatorobo, Muramasa and Sonic Adventure 2): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- game-tools-collection (save layouts, names and sums of Shining Force III, Shining the Holy Ark, ActRaiser and Golden Axe Warrior): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- game-tools-collection (save layouts, names and sums of Castlevania (Nintendo 64), Quest 64, Sonic 3 & Knuckles, Soleil and Tales of Phantasia): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- sky-save (Pokémon Mystery Dungeon: Explorers of Sky save layout): Copyright AregevDev. Licensed under Apache-2.0.
+- SkyTemple Randomizer (Pokémon Mystery Dungeon species list): Copyright (c) 2020-2024 Capypara and the SkyTemple Contributors. Licensed under GPL-3.0-or-later.
+- game-tools-collection (save layouts, names and sums of 3D Dot Game Heroes and Theatrhythm Final Fantasy: Curtain Call): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Castlevania: Circle of the Moon, Harmony of Dissonance, Aria of Sorrow, Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia save layouts, names and sums; the Castlevania collections): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Paper Mario: The Thousand-Year Door save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Super Mario RPG save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.

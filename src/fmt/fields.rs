@@ -586,6 +586,11 @@ impl Choices {
         Choices { names: Arc::new(options.iter().map(|(n, _)| n.clone()).collect()), values: Arc::new(options.iter().map(|(_, v)| *v).collect()) }
     }
 
+    /// What `v` is called.
+    pub fn name(&self, v: u64) -> Option<&str> {
+        self.values.iter().position(|x| *x == v).map(|i| self.names[i].as_str())
+    }
+
     pub fn has(&self, v: u64) -> bool {
         self.values.contains(&v)
     }
