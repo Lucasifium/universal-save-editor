@@ -101,7 +101,7 @@ pub(super) fn show(ui: &mut Ui, cx: &mut GameCtx, i: u16, li: usize, l: &List) {
     let title = tr_text(l.title);
     let missing: Vec<&Row> = rows.iter().filter(|r| !r.owned && r.locked.is_empty()).collect();
     super::super::panel(ui, &format!("{title} ({have})"), |ui| {
-        if !missing.is_empty() && quick_button(ui, format!("{}: {}", tr("Add all missing"), title), tr("Adds the ones you don't have yet; story and quest items are left out.")) {
+        if !missing.is_empty() && quick_button(ui, crate::i18n::labelled(tr("Add all missing"), &title), tr("Adds the ones you don't have yet; story and quest items are left out.")) {
             if let Some(Value::Array(a)) = cx.get(&path).cloned() {
                 let all = missing.iter().fold(a, |acc, r| toggled(&acc, &r.id, true));
                 cx.set(&path, Value::Array(all));

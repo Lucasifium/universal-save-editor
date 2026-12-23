@@ -54096,7 +54096,7 @@ Game screen: the dynasty's Swiss bank account, with the treasury, population and
 Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
 = 먼저 게임이나 에뮬레이터를 종료하세요. 체크한 문은 오디세이호에 넣어야 합니다. 왕국의 스토리를 진행시키는 문은 게임에서 직접 모아야 합니다. 이름은 영어로 표시됩니다.
 
-File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.
+File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, hats, souvenirs and stickers.
 = Switch 게임의 File1.bin~File5.bin: 코인, 왕국별 파워 문, 의상, 모자, 기념품, 스티커.
 
 Moons collected
@@ -54126,7 +54126,7 @@ Souvenirs
 there is no free slot left
 = 남은 빈 칸이 없습니다
 
-Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, caps, souvenirs and stickers Mario owns
+Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, hats, souvenirs and stickers Mario owns
 = 게임 화면: 코인, 라이프 업 하트, 도우미 모드, 미니게임 기록 두 가지, 왕국별 모든 파워 문, 마리오가 가진 의상, 모자, 기념품, 스티커
 
 File1.bin to File5.bin (title id 0100000000010000)
@@ -66309,7 +66309,7 @@ Omnitrix
 save0.ini to save2.ini from %LOCALAPPDATA%\\GatoRoboto_patch_1_1\\default. Maximum health and palettes. Close the game first.
 = %LOCALAPPDATA%\GatoRoboto_patch_1_1\default의 save0.ini~save2.ini. 최대 체력, 팔레트. 먼저 게임을 종료하세요.
 Game screen: maximum health and palettes
-= L최대 체력, 팔레트
+= 게임 화면: 최대 체력, 팔레트
 Palette 2
 = 팔레트 2
 Palette 3
@@ -66429,7 +66429,7 @@ Dark Shrine weapons
 Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
 = %APPDATA%\Disney Interactive Studios\Disney Bolt\storage의 Saved Game 파일. 체력 강화, 파워 강화, 미니게임. 먼저 게임을 종료하세요.
 Game screen: health upgrades, power upgrades and mini-games
-= A체력 강화, 파워 강화, 미니게임
+= 게임 화면: 체력 강화, 파워 강화, 미니게임
 Power upgrades (Bolt)
 = 파워 강화(볼트)
 Power upgrades (Penny)
@@ -66440,7 +66440,7 @@ Power upgrades (Penny)
 SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
 = Documents\Activision\Spider-Man FoF\Saved Games의 SavedGame 파일. 기술 토큰, 동료 강화. 먼저 게임을 종료하세요.
 Game screen: tech tokens and sidekick upgrades
-= e기술 토큰, 동료 강화
+= 게임 화면: 기술 토큰, 동료 강화
 Tech tokens
 = 기술 토큰
 Sidekicks
