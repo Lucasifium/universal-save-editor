@@ -1341,7 +1341,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mystical Ninja Starring Goemon | *Goemon* (N64 emulator Controller Pak `.mpk` or `.srm` saves): per slot ryo, play time, food, armour, fortune doll pieces, fish, keys, each character's unlock, weapon level and items, the key and miracle items, and every castle's map and boss. |
 | Paper Mario | *Paper Mario* (N64 emulator `.fla` or `.srm` saves): per file coins, Star Pieces, Star Points, level, HP, FP and BP with their maximums, Star Spirits and Star Energy, boots and hammer, the bag items, partners and their ranks, and the battle records. Badges, stored and key items, recipes and found star pieces are in the Tree. The newest save of each file is the one edited. |
 | Pokémon Snap | Open courses, Pokémon Food, Pester Balls, the Poké Flute and the Dash Engine, the Challenge Scores, and the score of every photo in the Pokémon Report. |
-| Quest 64 (Holy Magic Century) | For every save on the Controller Pak: HP, MP, agility, defense, the level of each element, and how many of each food, potion, wing and amulet the bag holds. |
+| Quest 64 | Also known as Holy Magic Century. For every save on the Controller Pak: HP, MP, agility, defense, the level of each element, and how many of each food, potion, wing and amulet the bag holds. |
 | Super Mario 64 | *Files* (N64 emulator `.eep` saves): for each of the four files the cap, key and switch flags, secret stars, every course's six stars, 100-coin star, cannon and coin record. |
 | Super Smash Bros. | *Fighters* (N64 emulator `.sra` or `.srm` saves): unlocked fighters and stage, every fighter's 1P records and 2P records, and the options. |
 | The Legend of Zelda: Majora's Mask | *Majora* (N64 `.fla` or `.srm` and GameCube `.gci` saves): per slot rupees and wallet, health, heart pieces, magic, double defense, the sword, shield, quiver and bomb bag with all ammunition, every item, mask, song and boss remains, each temple's stray fairies, keys, map, compass and boss key, and the owl statues. The Bombers' Notebook and other events are in the Tree. |
@@ -1433,7 +1433,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Golden Sun | *Party*: every file in the flash with its coins, and each party member's level, experience, HP / PP, base stats and items. The Djinn grid lets you give each Djinni to a character (set or on standby) or take it away. A *Story* panel holds the choices the password carries into The Lost Age (saved Hammet, beat Colosso, Hsu died, beat Deadbeard, returned to Vale or to the Vault). |
 | Golden Sun: The Lost Age | *Party*: every file in the flash with its coins, and each party member's level, experience, HP / PP, base stats and items. All 72 Djinn, each to give to a character (set or on standby) or take away. A **Max crafting materials** button raises the forging materials the party holds to 30. |
 | Kingdom Hearts: Chain of Memories | *Slots* (GBA emulator `.sav` saves): level, experience, HP, Sora's CP and Moogle Points and Riku's Attack and Dark Points of each used slot. |
-| Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team (also DS) | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon in your friend areas, the bag, and how many of each item the storage holds. |
+| Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon in your friend areas, the bag, and how many of each item the storage holds. |
 | Sonic Advance | How far each character has come, the Chaos Emeralds, versus wins and losses, and the rings for the Tiny Chao Garden. |
 | Sonic Advance 2 | Unlocked characters and modes, each character's Chaos Emeralds, versus records and the rings for the Tiny Chao Garden. |
 | Sonic Advance 3 | Cleared acts and medals, the Chao of every zone, special keys, unlocked characters and extras, and versus records. |
@@ -1451,7 +1451,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Castlevania: Order of Ecclesia | *Slots* (`.sav`, DeSmuME `.dsv` or Action Replay `.duc`): level with its experience, gold, HP, MP, hearts, the glyphs of all four sets and what is worn. Every glyph and relic, the *Inventory* by name and the extra modes. |
 | Castlevania: Portrait of Ruin | *Slots* (`.sav`, DeSmuME `.dsv` or Action Replay `.duc`): level with its experience, gold, HP, MP and the gear of Jonathan and Charlotte. *Inventory* by name, every skill and relic, the points toward mastering a skill and the extra modes. |
 | Pokémon Mystery Dungeon: Explorers of Sky | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon that joined, the bag, and every item in the storage. |
-| Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon that joined, the bag, and every item in the storage. |
+| Pokémon Mystery Dungeon: Explorers of Time and Darkness | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon that joined, the bag, and every item in the storage. |
 | Solatorobo: Red the Hunter | Level, rings, P Crystals, Hunter Rank and quest points, every robot part, fuselage and racing craft, all quests, songs and theater scenes, and the library's counters. |
 | Sonic Rush | How far Sonic and Blaze have come, their lives, the Chaos Emeralds, Time Attack, the sound test and the best score of every act. |
 
@@ -1488,7 +1488,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Game | Screen |
 |---|---|
 | Shining Force | Gold, who has joined and who is in the squad, every character's level, HP, MP and stats, and the four items and four spells each one carries, for all three slots. |
-| Soleil (Crusader of Centy) | For all four slots: health, Malins, the five abilities, the animals that joined, and the items. |
+| Soleil | Also known as Crusader of Centy. For all four slots: health, Malins, the five abilities, the animals that joined, and the items. |
 | Sonic 3 & Knuckles | Character, zone, lives and continues of all eight slots, and for Sonic 3 on its own the character, zone, next special stage and Chaos Emeralds of all six. |
 
 </details>
