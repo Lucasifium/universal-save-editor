@@ -66365,3 +66365,93 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, expe
 
 Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
 = Oyun ekranı: lucre ile kahramanın, yoldaşın ve evcil hayvanın seviyesi, deneyimi, HP ve özellikleri
+
+0000.bin and the other numbered saves, from the PC version (the encryption is handled) or the Switch. Yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods you own, for both stories.
+= PC sürümünden (şifreleme halledilir) veya Switch'ten 0000.bin ve diğer numaralı kayıtlar. Her iki hikâye için yen, takım belleği, takımdaki Digimon'ların ABI, CAM ve kişilikleri ile sahip olduğunuz malzemeler, donanım ve çiftlik eşyaları.
+
+A ys6_NN.nacci save (the cipher and both checksums are handled). Gold and HP.
+= Bir ys6_NN.nacci kaydı (şifreleme ve iki sağlama toplamı halledilir). Altın ve can.
+
+A yso_NN.bin save from the PC or Switch version (the cipher and both checksums are handled). The SP you spend on blessings.
+= PC veya Switch sürümünden bir yso_NN.bin kaydı (şifreleme ve iki sağlama toplamı halledilir). Kutsamalara harcadığınız SP.
+
+ABI
+= ABI
+
+CAM (%)
+= CAM (%)
+
+Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten.
+= Önce oyunu kapatın ve Steam bulut kayıtlarını devre dışı bırakın. Oyunun iki sağlama toplamı yeniden yazılır.
+
+Close the game and turn off Steam cloud saves first. The save's encryption and checksum are handled.
+= Önce oyunu kapatın ve Steam bulut kayıtlarını devre dışı bırakın. Kaydın şifrelemesi ve sağlama toplamı halledilir.
+
+Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= Önce oyunu kapatın ve Steam bulut kayıtlarını devre dışı bırakın. Kaydın şifrelemesi halledilir.
+
+Closet Key
+= Dolap anahtarı
+
+Game screen: Adol's gold, HP and maximum HP; the save's two cipher layers and checksums are handled
+= Oyun ekranı: Adol'un altını, canı ve azami canı; kaydın iki şifreleme katmanı ve sağlama toplamları halledilir
+
+Game screen: difficulty, unlocked rewards, and what Rebecca and Billy carry, for every save in the file; the encryption and checksum are handled
+= Oyun ekranı: dosyadaki her kayıt için zorluk, açılan ödüller ve Rebecca ile Billy'nin taşıdıkları; şifreleme ve sağlama toplamı halledilir
+
+Game screen: karma tokens and all the gear your goat can own; the save's encryption is handled
+= Oyun ekranı: karma jetonları ve keçinizin sahip olabileceği tüm donanım; kaydın şifrelemesi halledilir
+
+Game screen: the SP you spend on blessings; the save's two cipher layers and checksums are handled
+= Oyun ekranı: kutsamalara harcadığınız SP; kaydın iki şifreleme katmanı ve sağlama toplamları halledilir
+
+Game screen: the ammo, herbs, sprays, ink ribbons and defense items carried or kept in the item box, for every save in the file; the encryption and checksum are handled
+= Oyun ekranı: dosyadaki her kayıt için taşınan veya eşya sandığında tutulan mühimmat, otlar, spreyler, mürekkep şeritleri ve savunma eşyaları; şifreleme ve sağlama toplamı halledilir
+
+Game screen: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods, for both stories; the PC version's encryption is handled, and Switch saves open too
+= Oyun ekranı: her iki hikâye için yen, takım belleği, takımdaki Digimon'ların ABI, CAM ve kişilikleri ile malzemeler, donanım ve çiftlik eşyaları; PC sürümünün şifrelemesi halledilir, Switch kayıtları da açılır
+
+Hacker rank
+= Hacker rütbesi
+
+Infinite Handgun ammo
+= Sınırsız tabanca mermisi
+
+Infinite Hunting Gun ammo
+= Sınırsız av tüfeği mermisi
+
+Items (Cyber Sleuth)
+= Eşyalar (Cyber Sleuth)
+
+Items (Hacker's Memory)
+= Eşyalar (Hacker's Memory)
+
+Leech Hunter
+= Leech Hunter
+
+Magnum Revolver
+= Magnum revolver
+
+Party memory
+= Takım belleği
+
+PlayerGoatSave.sav from AppData\\Local\\Goat2\\Saved\\SaveGames (the encryption is handled). Karma tokens and the gear your goat owns.
+= AppData\\Local\\Goat2\\Saved\\SaveGames klasöründen PlayerGoatSave.sav (şifreleme halledilir). Karma jetonları ve keçinizin sahip olduğu donanım.
+
+Stories
+= Hikâyeler
+
+Sub-Machinegun
+= Hafif makineli tüfek
+
+Sub-Machinegun ammo
+= Hafif makineli tüfek mermisi
+
+This save can take new entries here, but not lose any.
+= Bu kayıt burada yeni girişler alabilir ama hiçbirini çıkaramaz.
+
+biodata.bin from Steam\\userdata\\<account>\\304240\\remote (the encryption and checksum are handled). The ammo, herbs, sprays, ink ribbons and defense items you carry or keep in the item box, for every save in the file.
+= Steam\\userdata\\<account>\\304240\\remote klasöründen biodata.bin (şifreleme ve sağlama toplamı halledilir). Dosyadaki her kayıt için taşıdığınız veya eşya sandığında tuttuğunuz mühimmat, otlar, spreyler, mürekkep şeritleri ve savunma eşyaları.
+
+data0.bin from Steam\\userdata\\<account>\\339340\\remote (the encryption and checksum are handled). For every save in the file: the difficulty, the rewards, and what Rebecca and Billy carry.
+= Steam\\userdata\\<account>\\339340\\remote klasöründen data0.bin (şifreleme ve sağlama toplamı halledilir). Dosyadaki her kayıt için zorluk, ödüller ve Rebecca ile Billy'nin taşıdıkları.

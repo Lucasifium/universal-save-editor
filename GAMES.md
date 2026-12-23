@@ -246,7 +246,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (113)</summary>
+<summary><strong>D</strong> (114)</summary>
 
 | Game | Screen |
 |---|---|
@@ -309,6 +309,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Devil's Hunt | *Desmond*: souls, fury, and whether fury is unlocked. |
 | Diablo | *Character*: gold, experience, points to spend, attributes, life and mana, the level of every spell, and the durability and charges of items (original game and DevilutionX) |
 | Diablo II, Diablo II: Resurrected | *Character*: level, experience, gold and stash gold, the four attributes, stat and skill points, life, mana and stamina (base values), and points in every skill. *Items*: everything worn, carried, in the stash, the Horadric Cube and the belt, the mercenary's and the corpse's, with names and properties, and item level, stack size and empty sockets to change. *Quests*: every quest in Normal, Nightmare and Hell marked done or not, with Nightmare and Hell unlocking. *Waypoints*: every waypoint in each difficulty, with an open-all button. *Shared stash* (Resurrected, `SharedStash*.d2i`): the shared gold and every tab's items. Works on saves up to version 105 (Reign of the Warlock). |
+| Digimon Story Cyber Sleuth: Complete Edition | *Sleuth*: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods, for Cyber Sleuth and Hacker's Memory. PC and Switch saves. |
 | Dino Crisis 2 | *Regina and Dylan*: health, extinction points, ammo and items, with the play time shown |
 | Disciples III: Renaissance | *Army*: gold, stone and mana, and your units' HP and attributes, skill points, runes and other items. |
 | Disciples: Liberation | *Party*: Avyanna's level and skill points, gold, and every unit's level and experience. |
@@ -478,7 +479,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>G</strong> (51)</summary>
+<summary><strong>G</strong> (52)</summary>
 
 | Game | Screen |
 |---|---|
@@ -504,6 +505,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Ghostrunner 2 | *Progress*: data, shards, and the best and last deaths and times of every level. |
 | Gladiator Guild Manager | *Guild*: gold, wood, iron, stone, mana crystals, loan and the day. |
 | Gloomhaven | *Party*: each mercenary's gold, experience, level and perk points, the prosperity, reputation and party gold. |
+| Goat Simulator 3 | *Goat*: karma tokens and the gear your goat owns, with a tick to add each missing piece, from `PlayerGoatSave.sav`. |
 | God of War (2018) | *Kratos*: every save in `game.sav` (newest first, by title and date): XP, hacksilver, every resource and Yggdrasil's dew, and the equipment each save owns. Armour, pommels and talismans it doesn't have yet can be added at their base level. |
 | God of War Ragnarök | *Kratos*: XP for Kratos, Atreus and Freya, hacksilver and divine ashes, resources, Yggdrasil's dew, health and rage, and the level of every weapon, armour piece, attachment, shield and relic. New armour, shields and attachments can be added at any level, using a piece of the same type you own as the model. Campaign saves only. |
 | Gods Will Fall | *Warriors*: vigour, speed and throwing damage of every warrior. |
@@ -987,7 +989,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>R</strong> (66)</summary>
+<summary><strong>R</strong> (68)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1010,6 +1012,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Remnant: From the Ashes | *Traits* you have learnt up to 20, with the trait rank kept in step. *Materials*: scrap, iron, lumenite crystals, simulacrums and glowing fragments. *Consumables*, and *Gear* levels up to 20, or 10 for boss weapons. Reads every character in the profile. `profile.sav` |
 | Ren'Py visual novels | *Story*: the game's numbers, flags, text variables and lists with a filter, money and the like up front. *Shared file (`persistent`)*: gallery, ending and achievement flags one by one or all at once. |
 | Rescue 2013: Everyday Heroes | *Crew*: funds, and the fitness, skill, missions and morale of every crew member. |
+| Resident Evil 0 HD Remaster | *Survival*: for every save in the file, the difficulty, the unlocked rewards, and the items and ammo Rebecca and Billy carry. |
 | Resident Evil 2 (2019) | *Records*: times saved, play time, rank and rank points, enemies killed, shots fired and hit, item box opened, healing and special weapons used, times hurt, counterattacks and steps. The counts in both inventory lists and the item box, with item and weapon names (an id without a known name shows as "Item <id>"). From `data000.bin` and `dataNNNslot.bin`. |
 | Resident Evil 3 (2020) | *Records*: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths, shots fired and hit, item box opened, healing and special weapons used, times hurt, counterattacks and steps. The counts in both inventory lists and the item box, with item and weapon names, and herbs, ammo, gunpowder and weapon parts to add to the box. From `data000.bin` and `dataNNNSlot.bin`. |
 | Resident Evil 4 (2007) | *Slots*: pesetas, health and Ashley's health in all 20 slots. *Ammo*: the ammo in the attaché case. The 2007 PC version |
@@ -1017,6 +1020,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Resident Evil 5 | *BSAA*: money, exchange points and the Bonus Features bought: costumes, screen filters, infinite ammo per weapon and library files (Steam `savedata.bin`). |
 | Resident Evil 6 | *Skills*: skill points. |
 | Resident Evil 7: Biohazard | *Ethan*: rank points, restarts, play time and Ethan's health, plus the counts of the items Ethan and Mia carry and of the item box, by the game's item names. From `data000.bin` and `dataNNNslot.bin`. |
+| Resident Evil HD Remaster | *Items*: the ammo, herbs, sprays, ink ribbons and defense items you carry or keep in the item box, for every save in the file. |
 | Resident Evil Requiem (and RE Engine games with the same layout) | *Slot*: health of the player and other characters, money, every item by name with its count (and the ammo or contents it holds) and save count. |
 | Resident Evil Village | *Ethan*: lei, rank points, health, deaths, lei spent, items crafted and the stack size of every inventory item, all by name (`data000.bin` and `dataNNNSlot.bin`). A second *CP* screen for `data00-1.bin` shows CP and the number of clears. |
 | Retail Hell | *Shop*: money, bread, sausages, coffee and window damage of every day. |
@@ -1500,7 +1504,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Y</strong> (18)</summary>
+<summary><strong>Y</strong> (20)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1518,6 +1522,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Yooka-Laylee | *Player*: unspent Pagies, the quills paid to Trowzer, Butterfly Boosters, Power Extenders and Play Coins found, and casino chips spent, from `slot0.dat`. |
 | Yooka-Laylee and the Impossible Lair | *Player*: quills, T.W.I.T. Coins, butterflies and tonic ingredients, from `slot-patch-0.dat`. |
 | Youtubers Life | *Youtuber*: money, house, work hours, your channel (subscribers, views, status) and every youtuber's needs, skills, levels and experience. |
+| Ys Origin | *Tower*: the SP you spend on blessings. PC and Switch saves. |
+| Ys VI: The Ark of Napishtim | *Adol*: gold, HP and maximum HP. |
 | Ys VIII: Lacrimosa of DANA | *Party*: level, experience, strength, defense, weapon, armor and accessories of all six members. *Items*: crafting materials, medicine, food, ingredients, fish, armor and accessories by name, including ones you don't have yet. **Max crafting materials** sets each material to 999. Play time is under Advanced. |
 | Ys: The Oath in Felghana | *Adol*: level, maximum HP, experience, gold and the difficulty (all six levels). |
 | Yu-Gi-Oh! Legacy of the Duelist | *Duelist*: duel points, three copies of every card, card packs, avatars, deck recipes, the shop and challenges, every campaign duel, and the statistics. Also opens Link Evolution. |

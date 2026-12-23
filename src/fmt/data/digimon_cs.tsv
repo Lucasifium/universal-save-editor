@@ -1,0 +1,617 @@
+D	2	Lunamon
+D	3	Lekismon
+D	4	Crescemon
+D	5	Golemon
+D	6	SkullSatamon
+D	9	Hagurumon
+D	10	Meramon
+D	11	Airdramon
+D	12	Garurumon
+D	13	Bakemon
+D	14	Starmon
+D	15	Aquilamon
+D	16	Strikedramon
+D	19	Dorugoramon
+D	20	Chuumon
+D	21	Whamon
+D	22	Hudiemon
+D	23	Dinobeemon
+D	24	MarineAngemon
+D	25	Raptordramon
+D	26	Grademon
+D	27	WarGreymon
+D	30	Sangloupmon
+D	31	Matadormon
+D	32	GranDracmon
+D	33	Triceramon
+D	34	Lilithmon
+D	35	Beelzemon
+D	36	Barbamon
+D	37	Leviamon
+D	38	Creepymon
+D	39	Lucemon FM
+D	40	Belphemon RM
+D	41	Pandamon
+D	42	FanBeemon
+D	43	BlackGatomon
+D	44	CatchMamemon
+D	47	Megidramon
+D	48	Goldramon
+D	49	BanchoLeomon
+D	50	Agumon
+D	53	Kudamon
+D	54	GeoGreymon
+D	55	Gaomon
+D	56	Lalamon
+D	57	Rosemon
+D	58	Sunflowmon
+D	59	Volcanomon
+D	60	PileVolcamon
+D	61	Monzaemon
+D	62	Arcadiamon In-Tr.
+D	63	Arcadiamon Rookie
+D	64	Arcadiamon Champion
+D	65	Arcadiamon Ultimate
+D	66	Arcadiamon Mega
+D	67	Arcadiamon Ultra
+D	68	GaoGamon
+D	69	PlatinumNumemon
+D	70	Numemon
+D	71	RizeGreymon
+D	72	Leomon
+D	73	Lilamon
+D	74	MachGaogamon
+D	75	Neptunemon
+D	77	Reppamon
+D	78	Growlmon
+D	79	SuperStarmon
+D	80	Merukimon
+D	81	Impmon
+D	82	HippoGryphonmon
+D	83	Gryphonmon
+D	84	Chirinmon
+D	85	Myotismon
+D	86	Kentaurosmon
+D	87	Angemon
+D	88	Omnimon
+D	90	Guilmon
+D	91	Stingmon
+D	92	Gatomon
+D	93	Devimon
+D	94	ShineGreymon
+D	95	MirageGaogamon
+D	96	Patamon
+D	97	DemiDevimon
+D	101	MagnaAngemon
+D	102	Turuiemon
+D	104	Susanomon
+D	105	Gallantmon CM
+D	106	Armageddemon
+D	107	LadyDevimon
+D	111	Goblimon
+D	112	Dorumon
+D	113	GoldNumemon
+D	114	Veemon
+D	115	BaoHuckmon
+D	116	SaviorHuckmon
+D	117	Varodurumon
+D	118	Chaosmon VA
+D	126	Gallantmon
+D	127	KingEtemon
+D	128	TyrantKabuterimon
+D	129	Dragomon
+D	130	Coelamon
+D	132	MegaSeadramon
+D	134	WarGrowlmon
+D	135	MetalGarurumon
+D	140	WereGarurumon
+D	143	Agumon (Black)
+D	148	Angewomon
+D	150	ChaosGallantmon
+D	151	Gabumon
+D	175	BlackWarGreymon
+D	177	BlueMeramon
+D	182	MetalGarurumon (Black)
+D	190	Ryudamon
+D	191	Ginryumon
+D	192	Hisyaryumon
+D	193	Ouryumon
+D	208	Dracomon
+D	209	Coredramon (Green)
+D	210	Wingdramon
+D	211	Groundramon
+D	213	Slayerdramon
+D	214	Brakedramon
+D	215	Examon
+D	218	Coredramon (Blue)
+D	301	Megadramon
+D	302	MetalGreymon
+D	303	Tentomon
+D	304	Kabuterimon
+D	305	MegaKabuterimon
+D	306	HerculesKabuterimon
+D	307	Biyomon
+D	308	Birdramon
+D	309	Garudamon
+D	310	Hououmon
+D	311	Etemon
+D	312	MetalEtemon
+D	313	Sukamon
+D	314	Vegiemon
+D	315	Seraphimon
+D	317	Botamon
+D	320	Poyomon
+D	321	Wanyamon
+D	322	Koromon
+D	325	Tokomon
+D	326	Greymon
+D	327	MetalGreymon (Blue)
+D	328	Apocalymon
+D	341	Guardromon
+D	342	Andromon
+D	343	Gomamon
+D	344	Ikkakumon
+D	345	Zudomon
+D	346	Vikemon
+D	347	Seadramon
+D	348	Palmon
+D	349	Togemon
+D	359	Lillymon
+D	361	Salamon
+D	363	Tyrannomon
+D	364	MetalTyrannomon
+D	365	ExVeemon
+D	367	Kuwagamon
+D	369	Monochromon
+D	370	Frigimon
+D	374	Digitamamon
+D	375	Nanimon
+D	376	ShogunGekomon
+D	377	Wizardmon
+D	379	Cherrymon
+D	382	Magnamon
+D	383	RustTyranomon
+D	385	Machinedramon
+D	387	Pabumon
+D	388	Motimon
+D	389	Betamon
+D	390	Lucemon
+D	391	Renamon
+D	392	Wormmon
+D	393	Woodmon
+D	394	Ogremon
+D	395	Kyubimon
+D	396	Dorugamon
+D	397	Veedramon
+D	398	Clockmon
+D	399	Gekomon
+D	400	AeroVeedramon
+D	401	Okuwamon
+D	402	Gigadramon
+D	403	GrapLeomon
+D	404	SkullGreymon
+D	405	Taomon
+D	406	SkullMeramon
+D	407	DoruGreymon
+D	408	Paildramon
+D	409	Panjyamon
+D	410	Piximon
+D	411	Vademon
+D	412	Mamemon
+D	413	MetalMamemon
+D	416	Alphamon
+D	417	UlforceVeedramon
+D	419	Imperialdramon FM
+D	420	Imperialdramon PM
+D	421	Ophanimon
+D	422	Chaosdramon
+D	423	GranKuwagamon
+D	424	SaberLeomon
+D	425	Sakuyamon
+D	426	HiAndromon
+D	427	Piedmon
+D	428	Puppetmon
+D	429	PrinceMamemon
+D	431	Boltmon
+D	434	MetalSeadramon
+D	435	Lucemon SM
+D	437	Punimon
+D	438	Tsunomon
+D	439	Belphemon SM
+D	440	Titamon
+D	450	Plesiomon
+D	451	Ebemon
+D	452	Cyclonemon
+D	453	Magnadramon
+D	454	Waspmon
+D	455	ShellNumemon
+D	457	Dracmon
+D	458	Monodramon
+D	510	Yokomon
+D	512	Tanemon
+D	514	Bukamon
+D	515	Nyaromon
+D	548	Unimon
+D	564	Elecmon
+D	567	Pagumon
+D	569	Gazimon
+D	576	Datamon
+D	582	Otamamon
+D	584	Phantomon
+D	590	Raremon
+D	595	Gotsumon
+D	596	Pumpkinmon
+D	600	VenomMyotismon
+D	607	Mushroomon
+D	621	Tankmon
+D	626	Keramon
+D	627	Infermon
+D	629	Kuramon
+D	630	Kurisarimon
+D	631	Tsumemon
+D	632	Diaboromon
+D	675	MagnaGarurumon (SV)
+D	676	Agunimon
+D	677	KaiserGreymon
+D	678	MagnaGarurumon
+D	679	BurningGreymon
+D	680	Lobomon
+D	681	KendoGarurumon
+D	682	Shoutmon
+D	683	OmniShoutmon
+D	687	Hackmon
+D	688	Gankoomon
+D	697	Zubamon
+D	698	ZubaEagermon
+D	699	Duramon
+D	700	Durandamon
+D	701	Terriermon
+D	702	Peckmon
+D	703	Crusadermon
+D	704	GroundLocomon
+D	705	Falcomon
+D	706	Hawkmon
+D	707	Armadillomon
+D	708	ToyAgumon
+D	709	Syakomon
+D	710	Gargomon
+D	711	Ankylomon
+D	712	Greymon (Blue)
+D	713	Gabumon (Black)
+D	714	Garurumon (Black)
+D	715	WereGarurumon (Black)
+D	716	Flamedramon
+D	718	Knightmon
+D	719	Cyberdramon
+D	720	Silphymon
+D	721	Crowmon
+D	722	Rapidmon
+D	723	Shakkoumon
+D	726	Wisemon
+D	727	CannonBeemon
+D	728	Solarmon
+D	729	Geremon
+D	730	IceDevimon
+D	731	Antylamon
+D	732	Imperialdramon DM
+D	733	Dianamon
+D	734	Craniamon
+D	735	Kerpymon (Good)
+D	737	Justimon
+D	738	Dynasmon
+D	739	Leopardmon
+D	740	Ravemon
+D	741	MegaGargomon
+D	742	Lotosmon
+D	743	Leopardmon LM
+D	744	Gaiomon
+D	745	TigerVespamon
+D	747	Minervamon
+D	748	Mastemon
+D	749	Jesmon
+D	750	Lopmon
+D	751	Rapidmon (Armor)
+D	752	PlatinumSukamon
+D	753	BlackKingNumemon
+D	754	Kuzuhamon
+D	755	Socerimon
+D	756	Meteormon
+D	757	Omnimon Zwart
+D	758	Icemon
+D	759	MudFrigimon
+D	760	Guardromon (Gold)
+D	761	Agumon BK (DLC)
+D	762	Agumon YL (DLC)
+D	763	Agumon Taichi (DLC)
+D	764	Agumon ??? (DLC)
+D	765	Agumon Shibuya (DLC)
+D	766	Alphamon Ouryuken
+D	771	Darkdramon
+D	772	Chaosmon
+D	773	Valkyrimon
+D	774	Kerpymon (Black)
+D	775	Beelzemon BM
+D	776	ShineGreymon BM
+D	777	MirageGaogamon BM
+D	778	Ravemon BM
+D	779	Rosemon BM
+D	781	Sistermon Blanc
+D	782	Sistermon B (Awakened)
+D	783	Sistermon Ciel
+D	784	Sistermon C (Awakened)
+D	800	Eater (Purebred Mode)
+D	801	Eater (Humanoid Mode)
+D	802	Eater (Eve)
+D	803	Eater (Adam)
+D	804	Eater (Mother)
+D	805	Eater (Arata)
+D	806	Eater (Right Hand)
+D	807	Eater (Body)
+D	808	Eater (Left Hand)
+D	809	Eater (Right Wings)
+D	810	Eater (Left Wings)
+D	811	Eater (Eye?)
+D	814	Eater (Big Eye?)
+D	815	Eater (Purebred and Mishima Erika)
+D	816	Eater (EDEN)
+D	901	Alphamon NX
+D	902	Crusadermon NX
+D	903	Leopardmon NX
+D	904	Omnimon NX
+D	905	Gallantmon NX
+D	910	Arkadimon (Perfect) (Giant)
+D	911	Arkadimon (Ultimate) (Giant)
+D	912	Arkadimon (Super Ultimate) (Giant)
+I	1	HP Capsule C
+I	2	HP Capsule B
+I	3	HP Capsule A
+I	4	HP Spray C
+I	5	HP Spray B
+I	6	HP Spray A
+I	7	SP Capsule C
+I	8	SP Capsule B
+I	9	SP Capsule A
+I	10	SP Spray B
+I	11	SP Spray A
+I	12	Medical Spray
+I	13	Medical Spray DX
+I	14	Poison Recovery
+I	15	Panic Recovery
+I	16	Paralysis Recovery
+I	17	Sleep Recovery
+I	18	Stun Recovery
+I	19	Sprite Recovery
+I	20	Bug Recovery
+I	21	Multi-Recovery
+I	22	Multi-Recovery DX
+I	23	Revival Capsule
+I	24	Revival Capsule DX
+I	25	Full Revival Spray
+I	26	ATK Boost
+I	27	DEF Boost
+I	28	INT Boost
+I	29	SPD Boost
+I	30	HIT Boost
+I	31	AGL Boost
+I	32	CRT Boost
+I	33	Escape Gate
+I	50	Brave Point E
+I	51	Brave Point D
+I	52	Brave Point C
+I	53	Brave Point B
+I	54	Brave Point A
+I	55	Friendship
+I	56	Friendship DX
+I	57	Home Gate
+I	58	Export
+I	60	Digi-Egg of Courage
+I	61	Digi-Egg of Miracles
+I	62	Digi-Egg of Destiny
+I	63	Omni Sword
+I	64	Human Spirit of Flame
+I	65	Beast Spirit of Flame
+I	66	Human Spirit of Light
+I	67	Beast Spirit of Light
+I	68	Digivolution Item 9
+I	69	Digivolution Item 10
+I	70	Topaz
+I	71	Pearl
+I	72	Aquamarine
+I	73	Jade
+I	74	Alexandrite
+I	75	Ruby
+I	76	Sapphire
+I	77	Emerald
+I	78	Diamond
+I	79	Chrome Digizoid
+I	90	Memory UP
+I	91	Memory UP DX
+I	100	Durability Patch
+I	101	Lively Patch
+I	102	Fighter Patch
+I	103	Defender Patch
+I	104	Brainy Patch
+I	105	Nimble Patch
+I	106	Development Patch
+I	107	Searcher Patch
+I	110	HP Restraint Chip C
+I	111	HP Restraint Chip B
+I	112	HP Restraint Chip A
+I	113	SP Restraint Chip C
+I	114	SP Restraint Chip B
+I	115	SP Restraint Chip A
+I	116	ATK Restraint Chip C
+I	117	ATK Restraint Chip B
+I	118	ATK Restraint Chip A
+I	119	DEF Restraint Chip C
+I	120	DEF Restraint Chip B
+I	121	DEF Restraint Chip A
+I	122	INT Restraint Chip C
+I	123	INT Restraint Chip B
+I	124	INT Restraint Chip A
+I	125	SPD Restraint Chip C
+I	126	SPD Restraint Chip B
+I	127	SPD Restraint Chip A
+I	200	Exciting Meat
+I	201	Best Meat
+I	202	Vigor Mushroom
+I	203	Mental Melon
+I	204	Power Pine
+I	205	Aegis Apple
+I	206	Clever Carrot
+I	207	Boost Banana
+I	208	Miracle Meat
+I	209	Kyoko's Coffee (Rainbow)
+I	210	Nokia's Strange Candy
+I	211	Arata's Prized Comic
+I	212	Yuuko's Grand Feast
+I	213	DVD: Gangster Girls
+I	214	Popular Guy's Guide
+I	215	Vanguard K's Mask
+I	216	Erika's Tarte Tatin
+I	217	Ryuji's Bento
+I	218	Chitose's Cookie
+I	219	Yu's Chocolate Cake
+I	220	Yuuko's Omelet
+I	221	Fei's Warabimochi
+I	222	Date's Bun
+I	223	Matayoshi's Milk
+I	224	Nokia's Kuzumochi
+I	225	Agumon and Gabumon's Meat
+I	226	Arata's Muffin
+I	227	Lillymon's Meat
+I	228	Renamon's Meat
+I	229	Beelzemon's Meat
+I	230	Leomon's Meat
+I	301	HP Attach E
+I	302	HP Attach D
+I	303	HP Attach C
+I	304	HP Attach B
+I	305	HP Attach A
+I	306	SP Attach E
+I	307	SP Attach D
+I	308	SP Attach C
+I	309	SP Attach B
+I	310	SP Attach A
+I	311	ATK Attach E
+I	312	ATK Attach D
+I	313	ATK Attach C
+I	314	ATK Attach B
+I	315	ATK Attach A
+I	316	DEF Attach E
+I	317	DEF Attach D
+I	318	DEF Attach C
+I	319	DEF Attach B
+I	320	DEF Attach A
+I	321	INT Attach E
+I	322	INT Attach D
+I	323	INT Attach C
+I	324	INT Attach B
+I	325	INT Attach A
+I	326	SPD Attach E
+I	327	SPD Attach D
+I	328	SPD Attach C
+I	329	SPD Attach B
+I	330	SPD Attach A
+I	331	HIT Attach C
+I	332	HIT Attach B
+I	333	HIT Attach A
+I	334	AGL Attach C
+I	335	AGL Attach B
+I	336	AGL Attach A
+I	337	CRT Attach C
+I	338	CRT Attach B
+I	339	CRT Attach A
+I	340	Energy Disk
+I	341	Cheerful Disk
+I	342	Tough Disk
+I	343	Soul Disk
+I	344	Charge Disk
+I	345	Oracle Disk
+I	346	Mind Disk
+I	347	Mage Disk
+I	348	Thief Disk
+I	349	Fighter Disk
+I	350	Sage Disk
+I	351	Assassin Disk
+I	352	Bishop Disk
+I	353	Monk Disk
+I	354	Spirit Disk
+I	355	Ranger Disk
+I	356	Feather Disk
+I	357	Gladiator Disk
+I	358	Master Disk
+I	359	Flare Guard
+I	360	Flare Guard DX
+I	361	Aqua Guard
+I	362	Aqua Guard DX
+I	363	Plant Guard
+I	364	Plant Guard DX
+I	365	Electric Guard
+I	366	Electric Guard DX
+I	367	Sand Guard
+I	368	Sand Guard DX
+I	369	Wind Guard
+I	370	Wind Guard DX
+I	371	Shine Guard
+I	372	Shine Guard DX
+I	373	Dark Guard
+I	374	Dark Guard DX
+I	375	Noise Guard
+I	376	Noise Guard DX
+I	377	Master Guard
+I	378	Poison Barrier
+I	379	Poison Barrier DX
+I	380	Panic Barrier
+I	381	Panic Barrier DX
+I	382	Paralysis Barrier
+I	383	Paralysis Barrier DX
+I	384	Sleep Barrier
+I	385	Sleep Barrier DX
+I	386	Stun Barrier
+I	387	Stun Barrier DX
+I	388	Pixel Barrier
+I	389	Pixel Barrier DX
+I	390	Bug Barrier
+I	391	Bug Barrier DX
+I	392	Death Barrier
+I	393	Death Barrier DX
+I	394	Master Barrier
+I	395	CAM USB
+I	396	Ninja USB
+I	397	Tactician USB
+I	398	Billionaire USB
+I	399	Large Capacity USB
+I	400	Researcher USB
+I	401	Yuugo Special Program
+I	402	Memetan Replica
+I	403	Pen Block
+I	501	Flame Symbol
+I	502	Water Symbol
+I	503	Wood Symbol
+I	504	Earth Symbol
+I	505	Electric Symbol
+I	506	Wind Symbol
+I	507	Sacred Symbol
+I	508	Dark Night Symbol
+I	509	Void Symbol
+I	520	Developer Know-How
+I	521	Sleuth's Secret
+I	522	HP Generator
+I	523	SP Generator
+I	524	Sandbag
+I	525	Punch Bag
+I	526	Study Room
+I	527	Treadmill
+I	528	Mega HP Generator
+I	529	Mega SP Generator
+I	530	Top Sandbag
+I	531	Top Punch Bag
+I	532	Top Study Room
+I	533	Top Treadmill
+I	534	Giga HP Generator
+I	535	Giga SP Generator
+I	536	Best Sandbag
+I	537	Best Punch Bag
+I	538	Best Study Room
+I	539	Best Treadmill

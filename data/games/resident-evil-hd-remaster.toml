@@ -1,0 +1,12 @@
+name = "Resident Evil HD Remaster"
+tab = "Items"
+accent = [140, 40, 40]
+kind = "Resident Evil HD Remaster save"
+markers = ["/Items"]
+subtitle = '''biodata.bin from Steam\userdata\<account>\304240\remote (the encryption and checksum are handled). The ammo, herbs, sprays, ink ribbons and defense items you carry or keep in the item box, for every save in the file.'''
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = []
+cols = [["Item", "/Item"], ["Count", "/Count"]]
