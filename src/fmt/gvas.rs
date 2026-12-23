@@ -1548,6 +1548,9 @@ impl Backend for GvasBackend {
         matches!(self.leaves[leaf].kind, Kind::Add(_) | Kind::AddName(_))
     }
 
+    fn offered(&self) -> Vec<String> {
+        vec![add::VIEW.to_string()]
+    }
     fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
         if let Some(a) = &self.name_adder {
             let adds = changes.iter().filter_map(|(id, v)| match self.leaves[*id].kind {

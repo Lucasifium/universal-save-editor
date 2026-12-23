@@ -37,7 +37,7 @@ const TAMED_POINTS: &str = "NumberOfLevelUpPointsAppliedTamed";
 const KEPT: &str = "CharacterStatusComponent_";
 
 /// The stats by their number, without torpor and temperature.
-const STATS: &[(i32, &str)] = &[(0, "Health"), (1, "Stamina"), (3, "Oxygen"), (4, "Food"), (5, "Water"), (7, "Weight"), (8, "Melee Damage"), (9, "Movement Speed"), (10, "Fortitude"), (11, "Crafting Skill")];
+const STATS: &[(i32, &str)] = &[(0, "Health"), (1, "Stamina"), (3, "Oxygen"), (4, "Food"), (5, "Water"), (7, "Weight"), (8, "Melee Damage"), (9, crate::i18n::tx("Movement Speed")), (10, "Fortitude"), (11, crate::i18n::tx("Crafting Skill"))];
 
 /// The ones a creature has.
 fn creature_stat(n: i32) -> bool {

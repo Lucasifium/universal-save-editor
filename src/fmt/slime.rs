@@ -219,6 +219,11 @@ pub const GADGETS: &[(i32, &str)] = &[
     (19007, "Meat Slime Bait"),
 ];
 
+/// Gadgets that came with the updates after version 1.3.
+fn since_1_4(id: i32) -> bool {
+    matches!(id, 609..=611 | 17100..=17105 | 18001 | 19000..=19007)
+}
+
 /// The most a slot can hold with every tank upgrade.
 pub const MAX_COUNT: i64 = 100;
 
@@ -338,8 +343,12 @@ fn science(d: &[u8], at: usize) -> Option<(Ids, Dict)> {
     if c.flag()? {
         c.take(8)?;
     }
-    c.flag()?;
-    c.is(DECORATIONS)?;
+    // Version 1.3 closes here; later ones have one more flag and the decorizer.
+    if d.get(c.at + 1..)?.starts_with(DECORATIONS) {
+        c.flag()?;
+    } else {
+        c.close()?;
+    }
     Some((blueprints, counts))
 }
 
@@ -489,12 +498,18 @@ impl B {
         if storage { &self.0.storage[i] } else { &self.0.pack[i] }
     }
 
+    /// The gadgets this save's version of the game has.
+    fn buildable(&self) -> impl Iterator<Item = &'static (i32, &'static str)> {
+        let old = i32at(&self.0.raw, self.0.player - 6) == Some(13);
+        GADGETS.iter().filter(move |g| !(old && since_1_4(g.0)))
+    }
+
     /// The ids of a list of blueprints: gadgets by name, each once, or what the file had.
     fn gadgets(&self, v: &Value) -> Result<Vec<i32>, String> {
         let own = self.0.blueprints.as_ref().map_or(&[][..], |b| &b.2);
         let mut ids: Vec<i32> = vec![];
         for name in v.as_array().ok_or("Must be a list")? {
-            let id = own.iter().copied().chain(GADGETS.iter().map(|g| g.0)).find(|&id| Some(gadget(id).as_str()) == name.as_str());
+            let id = own.iter().copied().chain(self.buildable().map(|g| g.0)).find(|&id| Some(gadget(id).as_str()) == name.as_str());
             let id = id.ok_or("Not a gadget that has a blueprint")?;
             if ids.contains(&id) && own.iter().filter(|x| **x == id).count() < 2 {
                 return Err("A blueprint is known once".into());
@@ -615,7 +630,11 @@ impl Backend for B {
         count_fits(item.and_then(id_of) == Some(0), v, own.into())
     }
     fn choices(&self, leaf: usize, _view: &Value) -> Option<Arc<Vec<String>>> {
-        matches!(self.1[leaf], Leaf::Item(..)).then(names)
+        match self.1[leaf] {
+            Leaf::Item(..) => Some(names()),
+            Leaf::Blueprints => Some(Arc::new(self.buildable().map(|g| g.1.to_string()).collect())),
+            _ => None,
+        }
     }
     /// An item put in an empty slot starts at one; an emptied slot holds none.
     fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
@@ -805,8 +824,16 @@ mod tests {
             let at = find_once(&d, new).unwrap();
             d[at..at + old.len()].copy_from_slice(old);
         }
+        // The decorizer came later, with a flag.
+        let at = find_once(&d, DECORATIONS).unwrap();
+        d.drain(at - 1..at + DECORATIONS.len() + 2);
         let mut doc = parse(&d).unwrap();
-        assert_eq!(doc.view, parse(&sample()).unwrap().view);
+        let now = parse(&sample()).unwrap();
+        assert_eq!(doc.view, now.view);
+        // Gadgets that came later aren't offered.
+        assert_eq!([&doc, &now].map(|d| d.choices("/Blueprints").unwrap().len()), [111, 128]);
+        assert!(doc.set("/Blueprints", json!(["Drone", "Chicken Cloner"])).is_err());
+        doc.set("/Blueprints", json!(["Drone"])).unwrap();
         doc.set("/Player/Newbucks", Value::from(7)).unwrap();
         assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Player"]["Newbucks"], 7);
     }

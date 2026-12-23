@@ -115,4 +115,10 @@ mod tests {
         let new = crate::formats::encode(&file.layers, &crate::formats::Content::Tree(doc)).unwrap();
         assert_eq!(new, wide(&save.replace("] 8\r", "] 77\r")));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("SAVE", SAVE.as_bytes(), 30);
+    }
 }

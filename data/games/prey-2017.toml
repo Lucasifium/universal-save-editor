@@ -1,0 +1,36 @@
+name = "Prey (2017)"
+tab = "Prey"
+accent = [200, 60, 50]
+kind = "Prey save"
+markers = ["/Player/Health", "/Items"]
+subtitle = '''save.CSF from %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames. Health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon. Close the game first.'''
+tiles = [["Health", "/Player/Health"], ["Psi points", "/Player/Psi points"]]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Most health", "/Player/Most health"],
+    ["Psi points", "/Player/Psi points"],
+    ["Most psi points", "/Player/Most psi points"],
+    ["Oxygen", "/Player/Oxygen"],
+    ["Sim points", "/Player/Sim points"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = ["/Item"]
+cols = [["Count", "/Count"]]
+
+[[tables]]
+title = "Materials"
+path = "/Materials"
+name = ["/Material"]
+cols = [["Amount", "/Amount"]]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+name = ["/Weapon"]
+cols = [["Loaded", "/Loaded"], ["Condition", "/Condition"]]
