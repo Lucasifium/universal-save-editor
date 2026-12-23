@@ -445,6 +445,7 @@ mod jade_names;
 pub mod rdr;
 mod rdr2_names;
 mod rdr2_compendium;
+mod rdr2_labels;
 pub mod xcom_eu;
 pub mod ff7;
 pub mod ff7_tables;
@@ -901,6 +902,7 @@ pub mod undertale;
 pub mod vampire;
 pub mod valheim;
 pub mod wasteland3;
+pub mod wasteland3_add;
 pub mod xml;
 #[cfg(not(target_arch = "wasm32"))]
 pub mod zomboid;
