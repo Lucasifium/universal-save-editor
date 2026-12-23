@@ -61,6 +61,8 @@ enum Dialect {
     Milestone,
     /// Unreal Engine 3 save objects: tags without GUIDs, lists without the type of what they hold.
     Unreal3,
+    /// Tempest Rising: a byte behind an object's path.
+    Tempest,
 }
 
 /// A property's complete type as UE 5.4+ writes it: a name and its parameters.
@@ -150,7 +152,12 @@ struct P<'a> {
     dialect: Dialect,
     /// Property lists being read inside one another.
     depth: usize,
+    /// Byte arrays that hold a property list are read as one (`NESTED`).
+    nested: bool,
 }
+
+/// The save classes that keep whole objects as byte arrays: Alaskan Road Truckers and Dispatch.
+const NESTED: &[&str] = &["ATSSaveGame", "AdHocSaveGameV2"];
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 enum Stop {
@@ -173,7 +180,7 @@ const NATIVE: &[(&str, &str, usize)] = &[
 
 impl<'a> P<'a> {
     fn new(d: &'a [u8], pos: usize, stopped: &'a std::cell::Cell<Option<Stop>>) -> Self {
-        P { d, pos, leaves: vec![], editable: Vec::new(), names: Vec::new(), full_types: false, lwc: false, stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]), dialect: Dialect::Plain, depth: 0, spots: HashMap::new() }
+        P { d, pos, leaves: vec![], editable: Vec::new(), names: Vec::new(), full_types: false, lwc: false, stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]), dialect: Dialect::Plain, depth: 0, nested: false, spots: HashMap::new() }
     }
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
         if self.stopped.get().is_some() {
@@ -726,6 +733,14 @@ impl<'a> P<'a> {
             }
             "BoolProperty" => self.scalar(Kind::Bool, ptr, sizes),
             "ByteProperty" if ty.inner.is_empty() => self.scalar(Kind::U8, ptr, sizes),
+            // Shown, not editable: the game loads whatever it names.
+            "ObjectProperty" if self.dialect == Dialect::Tempest => {
+                let path = self.fstring()?;
+                match self.u8()? {
+                    0 => Ok(Value::String(path)),
+                    _ => Err("an object with more behind its path".into()),
+                }
+            }
             "ByteProperty" | "EnumProperty" | "NameProperty" | "ObjectProperty" | "ClassProperty" | "InterfaceProperty" => self.name(ptr, sizes),
             "TextProperty" => self.text(ptr, sizes),
             "SoftObjectProperty" | "SoftClassProperty" => {
@@ -1076,6 +1091,26 @@ impl<'a> P<'a> {
         self.pos = at;
         ok
     }
+    /// The property list that fills a byte array up to `end` (four zeros can follow it), or `None`
+    /// with nothing read when the bytes are something else.
+    fn packed_list(&mut self, end: usize, ptr: &str, sizes: &[usize], count_at: usize) -> Option<Map<String, Value>> {
+        let (start, leaves, limit) = (self.pos, self.leaves.len(), self.limit);
+        if !starts_with_property(self.d.get(start..end)?) {
+            return None;
+        }
+        self.limit = end;
+        let chain = [sizes, &[count_at]].concat();
+        let m = self.props(ptr, &chain, Some(end)).ok();
+        self.limit = limit;
+        let whole = self.pos <= end && end - self.pos <= 4 && self.d[self.pos..end].iter().all(|&b| b == 0);
+        if m.is_none() || !whole {
+            self.pos = start;
+            self.drop_leaves_from(leaves);
+            return None;
+        }
+        self.pos = end;
+        m
+    }
     fn array(&mut self, inner: &str, end: usize, ptr: &str, sizes: &[usize]) -> Result<Value, String> {
         let count_at = self.pos;
         let n = self.i32()?;
@@ -1094,6 +1129,11 @@ impl<'a> P<'a> {
         if inner == "ByteProperty" && self.pal && n > 256 && end.checked_sub(self.pos) == Some(n) {
             self.pos = end;
             return Ok(Value::String(format!("<{n} bytes>")));
+        }
+        if inner == "ByteProperty" && self.nested && end.checked_sub(self.pos) == Some(n) {
+            if let Some(m) = self.packed_list(end, ptr, sizes, count_at) {
+                return Ok(Value::Object(m));
+            }
         }
         let item = |i: usize| format!("{ptr}/{i}");
         let mut out = Vec::new();
@@ -1745,6 +1785,54 @@ pub fn parse_bare(d: &[u8]) -> Result<TreeDoc, String> {
     Ok(document(p, props, name.to_string(), Arc::new(d.to_vec()), None, None))
 }
 
+/// Saves with a head of their own instead of `GVAS`: Banishers: Ghosts of New Eden and Tempest Rising.
+pub fn parse_headed(d: &[u8]) -> Result<TreeDoc, String> {
+    let stopped = std::cell::Cell::new(None);
+    let mut p = P::new(d, 0, &stopped);
+    // The kind of save, the version and the engine; the property list follows.
+    if d.starts_with(b"@DNESAV@\x04\0\0\0\0\0\0\0") {
+        p.pos = 16;
+        let class = p.fstring()?;
+        p.take(4)?;
+        if !p.fstring()?.starts_with("5.0") {
+            return Err("a different engine".into());
+        }
+        p.lwc = true;
+        let props = p.props("", &[], None)?;
+        if props.is_empty() || d[p.pos..] != [0; 4] {
+            return Err("unexpected data after properties".into());
+        }
+        return Ok(document(p, props, format!("Unreal Engine save ({class})"), Arc::new(d.to_vec()), None, None));
+    }
+    // Versions like those of `GVAS`, then the profile's class, size and properties.
+    if d.starts_with(b"GDVS\x01\0\0\0") {
+        p.pos = 16;
+        let engine = p.take(10)?;
+        p.full_types = (engine[0], engine[2]) >= (5, 4);
+        p.lwc = true;
+        if !p.full_types || p.fstring()? != "UE5" || p.i32()? != 3 {
+            return Err("a different engine".into());
+        }
+        p.dialect = Dialect::Tempest;
+        let versions = p.count()?;
+        p.take(versions.saturating_mul(20))?;
+        let class = p.fstring()?;
+        let size_at = p.pos;
+        let size = p.count()?;
+        let end = p.pos.checked_add(size).filter(|&e| e <= d.len()).ok_or("the properties run past the end")?;
+        if p.u8()? != 0 {
+            return Err("a different layout".into());
+        }
+        let props = p.props("", &[size_at], Some(end))?;
+        if props.is_empty() || p.pos > end || d[p.pos..] != [0; 8] || end != d.len() - 4 {
+            return Err("unexpected data after properties".into());
+        }
+        let short = class.rsplit('.').next().unwrap_or_default().to_string();
+        return Ok(document(p, props, format!("Unreal Engine save ({short})"), Arc::new(d.to_vec()), None, None));
+    }
+    Err("no such head".into())
+}
+
 /// `Player.sav` of the Easy Multi Save plugin (Of Ash and Steel): the size of all that follows,
 /// where the player stands and looks, the player's property list behind its size, then the
 /// character's components (a name with every letter moved down by one, a transform, the size and
@@ -1828,6 +1916,7 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
     p.pal = class.starts_with("/Script/Pal.") && PAL_CHARACTERS.with(|c| c.get());
     p.pal_world = class == "/Script/Pal.PalWorldSaveGame";
     let short = class.rsplit('.').next().unwrap_or(&class).to_string();
+    p.nested = NESTED.contains(&short.as_str());
     let rule = add::rule(&short).filter(|_| !p.full_types);
     if let Some(r) = rule {
         p.spots = std::iter::once(r.list).chain(r.seen).map(|l| (l, None)).collect();

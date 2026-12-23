@@ -1,0 +1,2350 @@
+i	Gold	Krowns
+i	ActionPoint	Valour Point
+i	Dummy	Remnants
+i	StartWanted	Suspicion
+i	StartXP	Companions' Experience
+i	StartTire	Fatigue
+i	SeaLordsReputation	Reputation
+i	PitToken	Fame
+i	E2Manpower	Military Manpower
+i	E2Materials	Construction Materials
+i	E2Supply	Rations
+i	DaggerStart	Rusty Shiv
+i	DaggerCommonCivilian	Shiv
+i	DaggerCommonOutlaws	Damaged Dagger
+i	DaggerCommonPirates	Pirate Machete
+i	DaggerCommonBelerion	Ihrian Khanjar
+i	DaggerRarePit1	Pit Dagger
+i	DaggerArena	Arena Dagger
+i	DaggerUncoCraftT1	Iron Dagger
+i	DaggerUncoCraftT2	Ghost Billhook
+i	DaggerUncoCraftT3	Rimesteel Ballsy Blade
+i	DaggerUncoCraftT4	Akhedian Steel Stiletto
+i	DaggerRareCraftT5	Vairmeil Dagger
+i	DaggerUncoGuard	Tactician's Dagger
+i	DaggerUncoInquisition	Inquisition Pugio
+i	DaggerUncoTrackers	Harag Billhook
+i	DaggerUncoSkelmar	Skelmar Knife
+i	DaggerRareOutlaws	Ringleader's Dagger
+i	DaggerRareFugitive09	The Ogress
+i	DaggerRareFugitive16	Elderguard
+i	DaggerRareDeserters	Looter's Dagger
+i	DaggerRareTraitor	Traitor's Dagger
+i	DaggerLegendaryRuinG2	Behedite's Kris
+i	DaggerCrook	Kruppe's Saex
+i	DaggerLegendaryArenaIR1	Fighter's Cinquedea
+i	DaggerLegendaryCraftIR2	Beast's Dagger
+i	DaggerUncoThief	Wrongdoer's Knife
+i	DaggerCommonNobleGuard	Noble Guard Dagger
+i	MaceStart	Old Club
+i	MaceCommonCivilian	Club
+i	MaceCommonGuard	Bec de Corbin of the Guard
+i	MaceCommonInquisition	Inquisition Flanged Mace
+i	MaceRarePit1	Studded Pit Mace
+i	MaceArena	Arena Spiked Mace
+i	MaceUncoAlazar	Alazarian Flanged Mace
+i	MaceUncoCraftT1	Iron Studded Mace
+i	MaceUncoCraftT2	Ghost Mace
+i	MaceUncoCraftT3	Rimesteel Flanged Mace
+i	MaceUncoCraftT4	Akhedian Steel Morning Star
+i	MaceRareCraftT5	Vairmeil Morning Star
+i	MaceUncoBandits	Crook's Studded Mace
+i	MaceUncoRoyalKnights	Fine Bec de Corbin
+i	MaceRareDeserters	Fugitive's Hammer
+i	MaceRareFugitive03	Misery
+i	MaceRareFugitive10	Purgatory
+i	MaceRareFugitive17	Basher
+i	MaceRareLegion	Hothead's Mace
+i	MaceLegendaryRuin	Erkeshet's Mace
+i	MaceLegendaryArena1A1	Iceward
+i	MaceLegendaryArena1E1	Stubby
+i	MaceLegendaryCraftIR2	Beast's Studded Mace
+i	MaceUncoThief	Wrongdoer's Hammer
+i	Mace2HStart	Rusty Two-handed Hammer
+i	Mace2HCommonDeserters	Deserters' Two-handed Hammer
+i	Mace2HCommonSkelmar	Skelmar Mjöllnir
+i	Mace2HRarePit1	Large Studded Pit Mace
+i	Mace2HUncoPirates	Pirate's Two-handed Mace
+i	Mace2HUncoGuard	Two-handed Hammer of the Guard
+i	Mace2HUncoInquisition	Inquisition Hammer
+i	Mace2HUncoCraftT1	Iron Two-handed Hammer
+i	Mace2HUncoCraftT2	Ghost Two-Handed Mace
+i	Mace2HUncoCraftT3	Rimesteel Flanged Great Mace
+i	Mace2HUncoCraftT4	Akhedian Steel Two-handed Morning Star
+i	Mace2HRareCraftT5	Vairmeil Two-Handed Morning Star
+i	Mace2HRareCompanions	Goon's Two-Handed Mace
+i	Mace2HRareAlazar	Colossal Flanged Mace
+i	Mace2HRareFugitive01	Rogue
+i	Mace2HRareFugitive15	Hope-Slayer
+i	Mace2HRareRoyalKnights	Gallant Knight's Large Flanged Mace
+i	Mace2HLegendaryColonel	Colonel's Hammer
+i	Mace2HLegendaryInquisition1	High Inquisitor's Hammer
+i	Mace2HInsect	Bog Thunder
+i	Mace2HLegendaryRuinS1	Dagan's Hammer
+i	Mace2HLegendaryArenaIR1	Fighter's Two-Handed Mace
+i	Mace2HLegendaryCraftIR2	Beast's Large Studded Mace
+i	Mace2HLegendaryChampion22	Macabre
+i	Mace2HLegendaryE3Tavern	Broom
+i	Mace2HUncoThief	Wrongdoer's Heavy Mace
+i	Mace2HUncoNobleGuard	Noble Guard Hammer
+i	AxeStart	Rusty Felling Axe
+i	AxeCommonDeserters	Chipped Axe
+i	AxeCommonTrackers	Trackers' Axe
+i	AxeCommonSkelmar	Skelmar Axe
+i	AxeRarePit1	Pit Cleaver
+i	AxeUncoPirates	Pirate's Axe
+i	AxeRareBelerion	Ihrian Bardiche
+i	AxeUncoTrackers	Hunter's Axe
+i	AxeUncoInquisition	Inquisition Axe
+i	AxeArena	Arena Axe
+i	AxeUncoCraftT1	Iron Axe
+i	AxeUncoCraftT2	Ghost Axe
+i	AxeUncoCraftT3	Rimesteel Axe
+i	AxeUncoCraftT4	Akhedian Steel Axe
+i	AxeRareCraftT5	Vairmeil Axe
+i	AxeRareFugitive07	Joras
+i	AxeRareFugitive18	Traitor's Axe
+i	AxeRareCompanion	Peacebearer's Axe
+i	AxeLegendaryHarag	Devotion
+i	AxeLegendaryArena2G2	Victorious
+i	AxeLegendaryRuins	Nepti’s Axe
+i	AxeLegendaryCraftIR2	Beast's Axe
+i	AxeUncoThief	Wrongdoer's Axe
+i	AxeCommonNobleGuard	Noble Guard Axe
+i	Axe2HStart	Old Two-handed Axe
+i	Axe2HCommonCompanions	Brotherhood Two-handed Axe
+i	Axe2HCommonTrackers	Trackers' Great Axe
+i	Axe2HRarePit1	Pit Great Axe
+i	Axe2HUncoCraftT1	Iron Two-Handed Axe
+i	Axe2HUncoCraftT2	Ghost Great Axe
+i	Axe2HUncoCraftT3	Rimesteel Great Axe
+i	Axe2HUncoCraftT4	Akhedian Steel Battle Axe
+i	Axe2HRareCraftT5	Vairmeil Great Axe
+i	Axe2HUncoOutlaws	Great Pig Iron
+i	Axe2HUncoInquisition	Two-handed Axe of the Eye
+i	Axe2HUncoRoyalKnights	Large Fine Double-Edged Axe
+i	Axe2HRareFugitive08	Mutiny
+i	Axe2HRareFugitive11	Judgement
+i	Axe2HRareSkelmar	Haersir's Two-handed Axe
+i	Axe2HLegendaryRuin8	Enlil's Great Axe
+i	Axe2HLegendaryChampion19	Yrsa
+i	Axe2HLegendaryCraftIR2	Beast's Great Axe
+i	Axe2HLegendaryLegion	Triumph
+i	Axe2HLegendaryInquisition	Virtue
+i	Axe2HUncoThief	Wrongdoer's Two-handed Axe
+i	SwordStart	Rusty Gladius
+i	SwordCommonAlazar	Alazarian Straight Sword
+i	SwordCommonLegion	Legionary's Gladius
+i	SwordRarePit1	Pit Straight Sword
+i	SwordRarePirates	Privateer's Boarding Cutlass
+i	SwordCommonLuth	Lute
+i	SwordUncoCompanion	Brotherhood Knight's Sword
+i	SwordUncoCraftT1	Iron Falchion
+i	SwordUncoCraftT2	Ghost Gladius
+i	SwordUncoCraftT3	Rimesteel Straight Sword
+i	SwordUncoCraftT4	Akhedian Steel Katzbalger
+i	SwordRareCraftT5	Vairmeil Straight Sword
+i	SwordRareInquisition	Gladius of the Eye
+i	SwordRareFugitive02	Fervour
+i	SwordRareFugitive19	Strongblade
+i	SwordRareGuard	Defender's Falchion
+i	SwordRareSkelmar	Ulfark's Ulfberht
+i	SwordLegendaryRuin	Mehyt's Kopis
+i	SwordLegendaryArena1G2	Glory
+i	SwordLegendaryEvoland	Clink's Sword
+i	SwordLegendaryChampion11	Maelstrom
+i	SwordLegendarySealord	Groac'h
+i	SwordLegendaryCraftIR2	Beast's Falchion
+i	SwordLegendaryEdor	General Edor's Sword
+i	SwordUncoThief	Wrongdoer's Ulfberht
+i	SwordRareNobleGuard	Noble Guard Sword
+i	Sword2HStart	Old Longsword
+i	Sword2HCommonCompanions	Brotherhood Knight's Greatsword
+i	Sword2HCommonInquisition	Inquisition Spatha
+i	Sword2HCommonRoyalKnights	Knight's Flamberge
+i	Sword2HRarePit1	Pit Longsword
+i	Sword2HUncoBelerion	Ihrian Great Shamshir
+i	Sword2HArena	Arena Great Falchion
+i	Sword2HUncoCraftT1	Iron Great Falchion
+i	Sword2HUncoCraftT2	Ghost Great Gladius
+i	Sword2HUncoCraftT3	Rimesteel Flamberge
+i	Sword2HUncoLegion	Legionary's Spatha
+i	Sword2HRareAlazar	Brigadier's Flamberge
+i	Sword2HUncoCraftT4	Akhedian Steel Zweihänder
+i	Sword2HRareCraftT5	Vairmeil Claymore
+i	Sword2HRareFugitive05	Fredegund
+i	Sword2HRareFugitive13	Claret
+i	Sword2HRareOutlaws	Criminal's Claymore
+i	Sword2HLegendaryArena1G2	Prosperity
+i	Sword2HLegendaryArenaIR1	Fighter's Greatsword
+i	Sword2HLegendaryChampion20	Despair
+i	Sword2HLegendaryRuinIR2	Urashu Great Kopis
+i	Sword2HLegendaryCraftIR2	Beast's Great Falchion
+i	Sword2HUncoThief	Wrongdoer's Claymore
+i	Sword2HRareNobleGuard	Noble Guard Claymore
+i	PolearmStart	Farmer's Pitchfork
+i	PolearmCommonCivilian	Rancher's Pitchfork
+i	PolearmCommonGuard	Watcher's Spear
+i	PolearmCommonBelerion	Ihrian Spear
+i	PolearmRarePit1	Pit Pike
+i	PolearmArena	Arena Spear
+i	PolearmUncoAlazar	Alazarian Halberd
+i	PolearmUncoCraftT1	Iron Spear
+i	PolearmUncoCraftT2	Ghost Pike
+i	PolearmUncoCraftT3	Rimesteel Halberd
+i	PolearmUncoCraftT4	Akhedian Steel Corseque
+i	PolearmRareCraftT5	Vairmeil Partisan
+i	PolearmUncoDeserters	Deserters' Spear
+i	PolearmUncoLegion	Legion Pilum
+i	PolearmUncoInquisition	Inquisition Pilum
+i	PolearmRareLegion	Officer's Pilum
+i	PolearmRareFugitive04	Corseque of Remembrance
+i	PolearmRareFugitive14	Crocsting
+i	PolearmRareTrackers	Pursuer's Pike
+i	PolearmRareRoyalKnights	Gentleman's Partisan
+i	PolearmLegendaryRuinH1	Horoun's Partisan
+i	PolearmLegendaryGrinmeer	Liberator
+i	PolearmLegendaryPathKnowledge	Jeru's Spear
+i	PolearmLegendaryBelerion	Belerion's Spear
+i	PolearmLegendaryCraftIR2	Beast's Hunting Spear
+i	PolearmLegendaryChampion23	Sovereign
+i	PolearmUncoThief	Wrongdoer's Spear
+i	BowStart	Improvised Bow
+i	BowCommonAlazar	Alazarian Bow
+i	BowCommonOutlaws	Raider's Bow
+i	BowCommonLegion	Legion Bow
+i	BowRarePit	Pit Bow
+i	BowRarePirates	Pirate's Bow
+i	BowRareBelerion	Ihrian Bow
+i	BowArena	Arena Bow
+i	BowUncoDeserters	Fugitive's Bow
+i	BowUncoCompanions	Brotherhood Bow
+i	BowUncoCraftT1	Longbow
+i	BowUncoCraftT2	Ghostly Bow
+i	BowUncoCraftT3	Rimesteel Bow
+i	BowUncoCraftT4	Akhedian Steel Bow
+i	BowRareCraftT5	Vairmeil Bow
+i	BowRareGuard	War Bow
+i	BowRareTrackers	Hunter's Bow
+i	BowRareFugitive06	Liberator
+i	BowRareFugitive12	Avenger
+i	BowRareInquisition	Herald of the Eye
+i	BowLegendaryEliteWorld	The Indomitable One
+i	BowLegendaryRuinH1	Narses' Bow
+i	BowLegendaryArenaH1	Sleuth
+i	BowLegendaryArenaIR1	Fighter's Bow
+i	BowLegendaryCraftIR2	Beast's Bow
+i	BowUncoThief	Wrongdoer's Bow
+i	FistStart	Thug's Katar
+i	FistRarePit1	Pit Claw
+i	FistUncoCraftT1	Iron Katar
+i	FistUncoCraftT2	Ghost Claw
+i	FistUncoCraftT3	Rimesteel Cestus
+i	FistUncoCraftT4	Akhedian Steel Katar
+i	FistRareCraftT5	Vairmeil Cestus
+i	FistArena	Arena Katar
+i	FistCommonPirates	Pirate's Cestus
+i	FistUncoBelerion	Ihrian Katar
+i	FistUncoTrackers	Tracker's Claw
+i	FistUncoDeserters	Deserter's Katar
+i	FistUncoOutlaws	Bandit's Katar
+i	FistUncoCompanions	Brotherhood Cestus
+i	FistUncoSkelmar	Skelmar Katar
+i	FistLegendaryArenaB1	Ripper
+i	FistLegendaryRuinB1	Sippur Katar
+i	FistLegendaryCraftIR2	Beast's Claw
+i	FistUncoThief	Wrongdoer's Katar
+i	CrossbowStart	Rusty Crossbow
+i	CrossbowCommonRoyalKnights	Knight's Crossbow
+i	CrossbowUncoGuard	Guard Crossbow
+i	CrossbowUncoLegion	Legion Crossbow
+i	CrossbowUncoInquisition	Inquisition Crossbow
+i	CrossbowUncoAlazar	Alazar Crossbow
+i	CrossbowUncoSkelmar	Skelmar Crossbow
+i	CrossbowUncoPirate	Pirate Crossbow
+i	CrossbowUncoCraftT1	Iron Crossbow
+i	CrossbowArena	Arena Crossbow
+i	CrossbowUncoCraftT2	Ghost Crossbow
+i	CrossbowUncoCraftT3	Rimesteel Crossbow
+i	CrossbowUncoCraftT4	Akhedian Steel Crossbow
+i	CrossbowRareCraftT5	Vairmeil Crossbow
+i	CrossbowLegendaryArenaE2	Revenge (Doctored)
+i	CrossbowLegendaryArenaE2Legal	Revenge
+i	CrossbowLegendaryChampion21	Ravager
+i	CrossbowLegendaryCraftIR2	Beast's Crossbow
+i	CrossbowUncoThief	Wrongdoer's Crossbow
+i	CrossbowUncoNobleGuard	Noble Guard Crossbow
+i	CenserStart	Clay Censer
+i	CenserUncoCraftT1	Stoneware Censer
+i	CenserUncoCraftT2	Ghost Censer
+i	CenserUncoCraftT3	Rimesteel Censer
+i	CenserRareCraftT4	Akhedian Steel Censer
+i	CenserRareCraftT5	Vairmeil Censer
+i	CenserCommonOutlaws	Bandit's Censer
+i	CenserCommonLoot	Contraband Censer
+i	CenserCommonAlazar	Alazarian Censer
+i	CenserUncoInquisition	Inquisition Censer
+i	CenserUncoCompanions	Brotherhood Censer
+i	CenserUncoRoyalKnights	Fine Censer
+i	CenserRareTrackers	Tracker's Censer
+i	CenserLegendaryArenaA2	Perseverance
+i	CenserLegendaryRuinsA2	Belit's Censer
+i	CenserUncoThief	Wrongdoer's Censer
+i	CenserUncoNobleGuard	Noble Guard Censer
+i	LanceStart	Carved Stick
+i	LanceUncoT1	Iron Lance
+i	LanceUncoT2	Ghost Lance
+i	LanceUncoT3	Rimesteel Lance
+i	LanceRareT4	Akhedian Lance
+i	LanceRareT5	Vairmeil Lance
+i	LanceUncoGuard	Guard Lance
+i	LanceUncoBandit	Bandit Lance
+i	LanceUncoInquisition	Inquisition Lance
+i	LanceUncoAlazar	Alazarian Lance
+i	LanceUncoCompanions	Brotherhood Lance
+i	LanceUncoNobleGuard	Noble Lance
+i	LanceLegendaryOrderKnight	True Order
+i	LanceLegendaryGreenKnight	Judge Temptress
+i	LanceLegendaryRuinsG3	Ekis Lance
+i	LanceLegendaryChampionG3	Victory at Any Cost
+i	LanceLegendaryArenaG3	Rising Fury
+i	ShieldStart	Barrel Lid
+i	ShieldCommonGeneric	Training Buckler
+i	ShieldCommonGuard	Buckler of the Guard
+i	ShieldCommonLegionary	Legion Buckler
+i	ShieldCommonAlazar	Alazarian Buckler
+i	ShieldCommonSkelmar	Skelmar Kite Shield
+i	ShieldCommonCraftT1	Targe
+i	ShieldUncoAlazar	Alazarian Heater Shield
+i	ShieldArena	Arena Heater Shield
+i	ShieldUncoGeneric	Reinforced Training Buckler
+i	ShieldUncoSmugglers	Smuggler's Buckler
+i	ShieldUncoCompanions	Brotherhood Buckler
+i	ShieldUncoCraftT1	Reinforced Buckler
+i	ShieldUncoCraftT2	Ghost Buckler
+i	ShieldUncoCraftT3	Rimesteel Heater Shield
+i	ShieldUncoCraftT4	Akhedian Steel Heavy Heater Shield
+i	ShieldRareCraftT5	Vairmeil Shield
+i	ShieldBanner	Emblazoned Buckler
+i	ShieldUncoBandits	Bandit Heater Shield
+i	ShieldUncoTrackers	Trackers' Buckler
+i	ShieldUncoRoyalKnights	Knight's Shield
+i	ShieldRarePit1	Standard Heater Shield
+i	ShieldRareGeneric	Veteran Roundel
+i	ShieldRareDeserter	Corporal's Roundel
+i	ShieldRareInquisition	Paladin’s Scutum
+i	ShieldRareLegion	Hothead's Scutum
+i	ShieldRareGuard	Defender's Roundel
+i	ShieldRarePirates	Privateer's Roundel
+i	ShieldRareBelerion	Solar Aspis
+i	ShieldRareCompanion	Peacebearer's Roundel
+i	ShieldRareSkelmar	Ulfark's Kite Shield
+i	ShieldThorn	Bloodthirsty Heater Shield
+i	ShieldGuardian	Guardian's Heater Shield
+i	ShieldLegendaryArenaE1	Rampart
+i	ShieldLegendaryArenaIR1	Saga
+i	ShieldLegendaryRuinE2	Dumuzi's Aspis
+i	ShieldLegendaryCraftIR2	Beast's Targe
+i	ShieldUncoThief	Wrongdoer's Heater Shield
+i	ShieldRareNobleGuard	Noble Guard Heater Shield
+i	RagePowder	Powdered Rage
+i	OdorousPowder	Pungent Powder
+i	ConfusingPowder	Confusion Powder
+i	E3Powder	Flammable Powder
+i	HandHeldFrag	Hand Bomblet
+i	HandRecoil	Recoil Bomblet
+i	BeeBomb	Bee Bomblet
+i	CorrosiveBomb	Corrosive Bomblet
+i	BeastSplashBomb	Beast's Flask
+i	PoisonedFlask	Poison Flask
+i	LycanBomb	Wolfkiller Bomblet
+i	WaterBomb	Water Bomblet
+i	PerfumedBomb	Scented Bomb
+i	TorchRuins	Looter's Torch
+i	Grapple	Grappling Hook
+i	GrapplePirates	Brutish Grapnel
+i	GrappleBelerion	Boarding Grapnel
+i	SeaHorn	Foghorn
+i	ThrowingAxe	Throwing Hatchet
+i	ThrowingAxeT2	Ghost Throwing Hatchet
+i	ThrowingAxeT3	Rimesteel Throwing Hatchet
+i	ThrowingAxeT4	Akhedian Steel Throwing Hatchet
+i	ThrowingAxeT5	Vairmeil Throwing Hatchet
+i	PowerfulThrowingAxe	Throwing Axe
+i	PowerfulThrowingAxeT2	Ghost Throwing Axe
+i	PowerfulThrowingAxeT3	Rimesteel Throwing Axe
+i	PowerfulThrowingAxeT4	Akhedian Steel Throwing Axe
+i	PowerfulThrowingAxeT5	Vairmeil Throwing Axe
+i	PoisonedThrowingKnifeT2	Poisoned Ghost Throwing Knife
+i	PoisonedThrowingKnifeT3	Poisoned Rimesteel Throwing Knife
+i	PoisonedThrowingKnifeT4	Poisoned Akhedian Steel Throwing Knife
+i	PoisonedThrowingKnifeT5	Poisoned Vairmeil Throwing Knife
+i	ThrowingKnifeIR2	Beast's Throwing Knife
+i	ThrowingKnifeT2	Ghost Throwing Knife
+i	ThrowingKnifeT3	Rimesteel Throwing Knife
+i	ThrowingKnifeT4	Akhedian Steel Throwing Knife
+i	ThrowingKnifeT5	Vairmeil Throwing Knife
+i	ThrowingSickleT2	Ghost Throwing Sickle
+i	ThrowingSickleT3	Rimesteel Throwing Sickle
+i	ThrowingSickleT4	Akhedian Steel Throwing Sickle
+i	ThrowingSickleT5	Vairmeil Throwing Sickle
+i	ThrowingSicklePetrifying	Petrifying Throwing Sickle
+i	ThrowingSicklePetrifyingT2	Petrifying Ghost Throwing Sickle
+i	ThrowingSicklePetrifyingT3	Petrifying Rimesteel Throwing Sickle
+i	ThrowingSicklePetrifyingT4	Petrifying Akhedian Steel Throwing Sickle
+i	ThrowingSicklePetrifyingT5	Petrifying Vairmeil Throwing Sickle
+i	ThrowingLegendaryArenaA1	Faithless
+i	ThrowingAxeLegendary01	Solar
+i	ThrowingAxeLegendary02	Progress
+i	BundleOneHandedSwordAxeMaceT1	Apprentice Blacksmith Set - Weapons I
+i	BundleTwoHandedSwordAxeMaceT1	Apprentice Blacksmith Set - Weapons II
+i	BundleBowDaggerPolearmT1	Apprentice Blacksmith Set - Weapons III
+i	BundleDaggerFistT1	Apprentice Blacksmith Set - Weapons IV
+i	BundleArmorT1	Apprentice Blacksmith Set - Armour
+i	BundleHorseArmorT1	Blacksmith Set – Horse Armour
+i	BundleHelmetT1	Apprentice Blacksmith Set - Helmets
+i	BundleThrowingLeftHandT1	Apprentice Blacksmith Set - Left Hand
+i	BundleThrowingLeftHandSpecialT1	Apprentice Alchemist Set - I
+i	BundleOneHandedSwordAxeMaceT2	Experienced Blacksmith Set - Weapons I
+i	BundleTwoHandedSwordAxeMaceT2	Experienced Blacksmith Set - Weapons II
+i	BundleBowDaggerPolearmT2	Experienced Blacksmith Set - Weapons III
+i	BundleDaggerFistT2	Experienced Blacksmith Set - Weapons IV
+i	BundleArmorT2	Experienced Blacksmith Set - Armour
+i	BundleHelmetT2	Experienced Blacksmith Set - Helmets
+i	BundleThrowingLeftHandT2	Experienced Blacksmith Set - Left Hand
+i	BundleThrowingLeftHandSpecialT2	Experienced Alchemist Set - I
+i	BundleOneHandedSwordAxeMaceT3	Journeyman Blacksmith Set - Weapons I
+i	BundleTwoHandedSwordAxeMaceT3	Journeyman Blacksmith Set - Weapons II
+i	BundleBowDaggerPolearmT3	Journeyman Blacksmith Set - Weapons III
+i	BundleDaggerFistT3	Journeyman Blacksmith Set - Weapons IV
+i	BundleArmorT3	Journeyman Blacksmith Set - Armour
+i	BundleHelmetT3	Journeyman Blacksmith Set - Helmets
+i	BundleThrowingLeftHandT3	Journeyman Blacksmith Set - Left Hand
+i	BundleThrowingLeftHandSpecialT3	Journeyman Alchemist Set - I
+i	BundleOneHandedSwordAxeMaceT4	Master Blacksmith Set - Weapons I
+i	BundleTwoHandedSwordAxeMaceT4	Master Blacksmith Set - Weapons II
+i	BundleBowDaggerPolearmT4	Master Blacksmith Set - Weapons III
+i	BundleDaggerFistT4	Master Blacksmith Set - Weapons IV
+i	BundleArmorT4	Master Blacksmith Set - Armour
+i	BundleHelmetT4	Master Blacksmith Set - Helmets
+i	BundleThrowingLeftHandT4	Master Blacksmith Set - Left Hand
+i	BundleThrowingLeftHandSpecialT4	Master Alchemist Set - I
+i	BundleOneHandedSwordAxeMaceT5	Second Master Blacksmith Set - Weapons I
+i	BundleTwoHandedSwordAxeMaceT5	Second Master Blacksmith Set - Weapons II
+i	BundleBowDaggerPolearmT5	Second Master Blacksmith Set - Weapons III
+i	BundleDaggerFistT5	Second Master Blacksmith Set - Weapons IV
+i	BundleArmorT5	Second Master Blacksmith Set - Armour
+i	BundleHelmetT5	Second Master Blacksmith Set - Helmets
+i	BundleThrowingLeftHandT5	Second Master Blacksmith Set - Left Hand
+i	BundleThrowingLeftHandSpecialT5	Second Master Alchemist Set - I
+i	BundleOneHandedSwordAxeMaceIR2	Beast Blacksmith Set - Weapons I
+i	BundleTwoHandedSwordAxeMaceIR2	Beast Blacksmith Set - Weapons II
+i	BundleBowDaggerPolearmIR2	Beast Blacksmith Set - Weapons III
+i	BundleDaggerFistIR2	Beast Blacksmith Set - Weapons IV
+i	BundleAccessoriesSpecialIR2	Beast Accessories
+i	HeavyArmorCommonGeneric	Battleplate
+i	HeavyArmorCommonLegion	Legion Segmenta
+i	HeavyArmorCommonDeserters	Deserter's Plate Armour
+i	HeavyArmorCommonGuard	Guard Battleplate
+i	HeavyArmorCommonAlazar	Alazarian Battleplate
+i	HeavyArmorCommonSkelmar	Skelmar Breastplate
+i	HeavyArmorUncoMilitia	Militia Breastplate
+i	HeavyArmorCommonRoyalKnights	Knight's Battleplate
+i	HeavyArmorRareSkelmar	Haersir's Breastplate
+i	HeavyArmorUncoAlazar	Valuable Alazarian Battleplate
+i	HeavyArmorCommonInquisition	Inquisition Segmenta
+i	HeavyArmorCommonPit1	Pit Segmenta
+i	HeavyArmorCommonPit2	Pit Battleplate
+i	HeavyArmorUncoGeneric	Full Battleplate
+i	HeavyArmorUncoCraftT1	Reinforced Plate Armour
+i	HeavyArmorUncoCraftT2	Ghost Breastplate
+i	HeavyArmorUncoCraftT3	Rimesteel Battleplate
+i	HeavyArmorUncoCraftT4	Akhedian Steel Battleplate
+i	HeavyArmorRareCraftT5	Vairmeil Plate Armour
+i	HeavyArmorArena	Arena Breastplate
+i	HeavyArmorUncoCompanions	Brotherhood Battleplate
+i	HeavyArmorUncoOutlaws	Outlaw's Breastplate
+i	HeavyArmorUncoSmugglers	Smuggler's Breastplate
+i	HeavyArmorUncoLegion	Officer's Segmenta
+i	HeavyArmorUncoTrackers	Trackers' Breastplate
+i	HeavyArmorUncoPirates	Pirate's Armour
+i	HeavyArmorUncoRoyalKnights	Fine Battleplate
+i	HeavyArmorRareGeneric	Master Battleplate
+i	HeavyArmorRareDeserters	Corporal's Plate Armour
+i	HeavyArmorRareInquisition	Paladin's Segmenta
+i	HeavyArmorRarePirates	Privateer's Plate Armour
+i	HeavyArmorCommonBelerion	Ihrian Breastplate
+i	HeavyArmorRareBelerion	Admiral's Breastplate
+i	HeavyArmorRareFugitiveOutlaws	Fugitive's Breastplate
+i	HeavyArmorRareFugitiveDeserters	Fugitive's Plate Armour
+i	HeavyArmorRareFugitiveGuard	Fugitive's Battleplate
+i	HeavyArmorRareFugitiveLegion	Fugitive's Segmenta
+i	HeavyArmorRareFugitiveCompanions	Fugitive's Battleplate
+i	HeavyArmorRareFugitiveInquisition	Fugitive's Segmenta
+i	HeavyArmorRareFugitiveTrackers	Fugitive's Breastplate
+i	HeavyArmorRareLegion	Hothead's Segmenta
+i	HeavyArmorRareCompanion	Peacebearer's Segmenta
+i	HeavyArmorRareFugitiveAlazarSoldiers	Fugitive's Battleplate
+i	HeavyArmorRareGuard	Defender's Battleplate
+i	HeavyArmorRareFiefCaptain	Militia Captain Armour
+i	HeavyArmorUncoCaptain	Militia Captain's Plate Armour
+i	HeavyArmorLegendaryChampionArenaE1	Kriskhed's Plate Armour
+i	HeavyArmorLegendaryChampionArenaIR1	Commander's Battleplate
+i	HeavyArmorLegendaryChampionArenaB1	Oris's Breastplate
+i	LightArmorLegendaryChampionE2	Attia's Battleplate
+i	HeavyArmorLegendaryChampion20	High Jarl's Breastplate
+i	HeavyArmorLegendaryChampion22	Llyr's Armour
+i	HeavyArmorLegendaryChampion23	Adelbarth's Armour
+i	HeavyArmorLegendaryOrderKnight	Knight of the Order's Armour
+i	HeavyArmorLegendaryGreenKnight	Green Knight's Armour
+i	HeavyArmorLegendaryG3Champion	Gwenna's Armour
+i	HeavyArmorLegendaryG3Arena	Salaman's Battleplate
+i	HeavyArmorHorseKnight	Noble Guard Armour
+i	MediumArmorCommonGeneric	Gambeson
+i	MediumArmorCommonDeserters	Deserter's Brigandine
+i	MediumArmorCommonCompanions	Brotherhood Spaulder
+i	MediumArmorUncoCompanions	Brotherhood Spaulder
+i	MediumArmorCommonGuard	Guard Gambeson
+i	MediumArmorCommonAlazar	Alazarian Gambeson
+i	MediumArmorCommonInquisition	Inquisition Hamata
+i	MediumArmorCommonTrackers	Trackers' Spaulder
+i	MediumArmorUncoTrackers	Tule Spaulder
+i	MediumArmorCommonBelerion	Ihrian Chain Mail
+i	MediumArmorCommonOutlaws	Outlaw's Lamellar Armour
+i	MediumArmorCommonSmugglers	Smuggler’s Lamellar Armour
+i	MediumArmorCommonPirates	Pirate's Chestpiece
+i	MediumArmorCommonPit1	Pit Layered Armour
+i	MediumArmorCommonPit2	Pit Gambeson
+i	MediumArmorCommonSkelmars	Skelmar Layered Armour
+i	MediumArmorUncoSkelmars	World's Edge Layered Armour
+i	MediumArmorRareSkelmars	Ulfark's Layered Armour
+i	MediumArmorUncoGeneric	Valuable Gambeson
+i	MediumArmorUncoCraftT1	Padded Brigandine
+i	MediumArmorUncoCraftT2	Ghost Spaulder
+i	MediumArmorUncoCraftT3	Rimesteel Gambeson
+i	MediumArmorUncoCraftT4	Akhedian Steel Spaulder
+i	MediumArmorRareCraftT5	Vairmeil Gambeson
+i	MediumArmorArena	Arena Layered Armour
+i	MediumArmorUncoGuard	Lieutenant's Gambeson
+i	MediumArmorUncoAlazar	Valuable Alazarian Gambeson
+i	MediumArmorUncoOutlaws	Outlaw's Layered Armour
+i	MediumArmorUncoSmugglers	Smuggler's Layered Armour
+i	MediumArmorUncoLegion	Swordsman's Hamata
+i	MediumArmorUncoInquisition	Purifier's Hamata
+i	MediumArmorUncoDeserters	Renegade's Brigandine
+i	MediumArmorUncoBelerion	Solar Chain Mail
+i	MediumArmorUncoPirates	Helmsman's Chestpiece
+i	MediumArmorUncoRoyalKnights	Fine Gambeson
+i	MediumArmorRareGeneric	Reinforced Gambeson
+i	MediumArmorRareAlazar	Colossus' Gambeson
+i	MediumArmorRareLegion	Commander's Hamata
+i	MediumArmorRareCompanions	Goon's Spaulder
+i	MediumArmorRareFugitiveOutlaws	Fugitive's Layered Armour
+i	MediumArmorRareFugitiveDeserters	Fugitive's Brigandine
+i	MediumArmorRareFugitiveGuard	Fugitive's Gambeson
+i	MediumArmorRareFugitiveLegion	Fugitive's Hamata
+i	MediumArmorRareFugitiveCompanions	Fugitive's Spaulder
+i	MediumArmorRareFugitiveInquisition	Fugitive's Hamata
+i	MediumArmorRareFugitiveTrackers	Fugitive's Spaulder
+i	MediumArmorRareFugitiveAlazarSoldiers	Fugitive's Gambeson
+i	MediumArmorRareOutlaws	Criminal's Layered Armour
+i	MediumArmorRareSmugglers	Counterfeiter's Layered Armour
+i	MediumArmorRareTrackers	Pursuer's Spaulder
+i	MediumArmorRareFiefInstructor	Master-at-Arms Armour
+i	MediumArmorUncoTrainer	Master-at-Arms' Brigandine
+i	MediumArmorRareRoyalKnights	Gallant Knight's Gambeson
+i	MediumArmorLegendaryChampionHarag	Bionn's Spaulder
+i	MediumArmorLegendaryChampion	Matthias' Layered Armour
+i	MediumArmorLegendaryChampion2	Alexa's Hamata
+i	MediumArmorLegendaryChampion6	Fenris' Layered Armour
+i	MediumArmorLegendaryChampion7	Trivetta's Gambeson
+i	MediumArmorLegendaryChampion8	Kogo's Brigandine
+i	MediumArmorLegendaryChampion9	Toro's Brigandine
+i	MediumArmorLegendaryChampionArenaA1	Lisbeth's Waistcoat
+i	MediumArmorLegendaryArenaIR1	Fighter's Spaulder
+i	MediumArmorLegendaryChampion11	Eokeld's Armour
+i	MediumArmorLegendaryChampion19	Kraven's Layered Armour
+i	MediumArmorLegendaryChampionArenaA2	Alfrid's Gambeson
+i	MediumArmorLegendaryChampion23	Adelbarth's Gambeson
+i	MediumArmorHorseKnight	Noble Guard Brigandine
+i	LightArmorCommonGeneric	Jacket
+i	LightArmorUncoGeneric	Valuable Jacket
+i	LightArmorRareGeneric	Master's Jacket
+i	LightArmorCommonOutlaws	Outlaw's Tabard
+i	LightArmorCommonSmugglers	Smuggler's Tabard
+i	LightArmorCommonLegion	Legion Tunic
+i	LightArmorUncoLegion	Officer's Tunic
+i	LightArmorCommonTrackers	Tracker's Cloak
+i	LightArmorCommonAlazar	Alazarian Waistcoat
+i	LightArmorCommonBelerion	Ihrian Doublet
+i	LightArmorCommonPirates	Pirate's Outfit
+i	LightArmorCommonPit1	Pit Cloak
+i	LightArmorCommonPit2	Pit Waistcoat
+i	LightArmorCommonRoyalKnights	Knight's Waistcoat
+i	LightArmorUncoBelerion	Solar Doublet
+i	LightArmorUncoSkelmars	World's Edge Tunic
+i	LightArmorUncoCraftT1	Padded Jacket
+i	LightArmorUncoCraftT2	Ghost Cloak
+i	LightArmorUncoCraftT3	Rimesteel Waistcoat
+i	LightArmorUncoCraftT4	Akhedian Steel Waistcoat
+i	LightArmorRareCraftT5	Vairmeil Doublet
+i	LightArmorUncoOutlaws	Outlaw's Ornate Tabard
+i	LightArmorUncoGuard	Tactician's Doublet
+i	LightArmorUncoAlazar	Alazarian Padded Waistcoat
+i	LightArmorUncoCompanions	Archer's Waistcoat
+i	LightArmorUncoInquisition	Worshipper's Tunic
+i	LightArmorUncoTrackers	Hunter's Cloak
+i	LightArmorArena	Arena Tabard
+i	LightArmorRareOutlaws	Ringleader's Tabard
+i	LightArmorRareSmugglers	Tailored Tabard
+i	LightArmorRareGuard	Captain's Doublet
+i	LightArmorRareAlazar	Alazarian Captain's Waistcoat
+i	LightArmorRareTrackers	Trapper's Cloak
+i	LightArmorRareBelerion	Quartermaster's Doublet
+i	LightArmorUncoPirates	Hodgepodge Outfit
+i	LightArmorRarePirates	Rover's Outfit
+i	LightArmorRareFugitiveOutlaws	Fugitive's Tabard
+i	LightArmorRareFugitiveDeserters	Fugitive's Jacket
+i	LightArmorRareFugitiveGuard	Fugitive's Doublet
+i	LightArmorRareFugitiveLegion	Fugitive's Tunic
+i	LightArmorRareFugitiveCompanions	Fugitive's Waistcoat
+i	LightArmorRareFugitiveInquisition	Fugitive's Tunic
+i	LightArmorRareFugitiveTrackers	Fugitive's Cloak
+i	LightArmorRareFugitiveAlazarSoldiers	Fugitive's Waistcoat
+i	LightArmorRareDeserters	Looter's Jacket
+i	LightArmorRareRoyalKnights	Gentleman's Waistcoat
+i	LightArmorLegendaryChampion1	Smot's Tabard
+i	LightArmorLegendaryChampion2	Kaghal's Cloak
+i	LightArmorRareInquisition	Messenger's Tunic
+i	LightArmorLegendaryChampion10	Kristoff Kruppe's Tabard
+i	LightArmorLegendaryChampionArenaH1	Nairolf's Cloak
+i	LightArmorLegendaryArenaIR1	Fighter's Waistcoat
+i	LightArmorLegendaryChampion21	Valandi's Tunic
+i	LightArmorHorseKnight	Noble Guard Tunic
+i	BaseArmorStart1	Farmer's Rags
+i	BaseArmorStart2	Angler's Rags
+i	BaseArmorCommonCraft	Rags
+i	BaseArmorCommonBelerion1	Ihrian Rags
+i	BaseArmorCommonBelerion2	Ihrian Rags
+i	BaseArmorFarmer	Rancher Outfit
+i	PeasantTunic	Farmer Clothes
+i	PeasantClothes	Peasant Breeches
+i	PeasantClothes2	Peasant's Outfit
+i	PeasantClothes3	Peasant's Outfit
+i	PeasantClothes4	Peasant's Outfit
+i	PeasantClothes5	Peasant's Outfit
+i	BaseArmorMerchant	Merchant Outfit
+i	ApothecaryBelerionClothes	Apothecary's Outfit
+i	BlacksmithClothes	Blacksmith Outfit
+i	BlacksmithBelerionClothes	Blacksmith Outfit
+i	TraderTunic	Merchant Attire
+i	TavernKeeperClothes	Innkeeper Outfit
+i	TavernKeeperBelerionClothes	Innkeeper Outfit
+i	NobleClothes	Noble's Attire
+i	BaronClothes	Baron's Outfit
+i	DihyaClothes1	Dihya's Garment
+i	DihyaClothes2	Dihya's Garment
+i	DihyaClothes3	Dihya's Garment
+i	PriestClothes	Priest's Vestments
+i	PriestHessuraClothes	Priest's Vestments
+i	PriestMihrClothes	Priest's Vestments
+i	JudgeClothes	Judge's Attire
+i	RagsClothes	Rags
+i	TumblerClothes	Theatrical Costume
+i	PuzzleManClothes	The Great Solveriser's Attire
+i	ScholarClothes	Scholar's Garb
+i	ScholarBelerionClothes	Scholar's Outfit
+i	NobleNegociant	Broker Outfit
+i	Townspeople	Citizen Outfit
+i	TownspeopleBelerionClothes	Elegant Garment
+i	TraderTunic2	Merchant Outfit
+i	Prostitute	Prostitute Attire
+i	Sportswear	Sports Attire
+i	SportswearGosenberg	Sports Attire
+i	PurifierClothes	Purifier's Outfit
+i	FiefIntendantClothes	Steward Vothier's Outfit
+i	FiefExecutionerClothes	Executioner's Uniform
+i	FiefProfessorClothes	Professor Adella's Outfit
+i	FiefTaxCollectorClothes	Alderman's Outfit
+i	FiefBarberClothes	Barber's Apron
+i	FiefGroomClothes	Stable Girl's Outfit
+i	CardinalClothes	Mystagogue's Cassock
+i	PopeClothes	Hierophant's Chasuble
+i	GeneralClothes	Ceremonial Attire
+i	DeanClothes	Dean's Mantle
+i	Townspeople2	City Dweller's Garment
+i	Townspeople3	Villein's Attire
+i	InventorClothes	Inventor's Outfit
+i	HeavyHelmetCommonDeserters	Deserter's Bascinet
+i	HeavyHelmetRareDeserters	Corporal's Bascinet
+i	HeavyHelmetRareFugitiveDeserters	Fugitive's Bascinet
+i	HeavyHelmetCommonGuard	Guard Helm
+i	HeavyHelmetCommonSkelmars	Skelmar Hjálmr
+i	HeavyHelmetRareSkelmars	Haersir's Hjálmr
+i	HeavyHelmetCommonBelerion	Ihrian Helm
+i	HeavyHelmetRareBelerion	Admiral's Helm
+i	HeavyHelmetUncoPirates	Pirate's Galea
+i	HeavyHelmetRarePirates	Privateer's Galea
+i	HeavyHelmetRareGuard	Defender's Helm
+i	HeavyHelmetRareFugitiveGuard	Fugitive's Helm
+i	HeavyHelmetUncoCompanions	Stylish Sallet
+i	HeavyHelmetRareCompanion	Peacebearer's Sallet
+i	HeavyHelmetRareFugitiveCompanion	Fugitive's Sallet
+i	HeavyHelmetUncoTrackers	Trackers' Ursine Helm
+i	HeavyHelmetUncoBeast	Tracker's Helm
+i	HeavyHelmetRareFugitiveTrackers	Fugitive's Ursine Helm
+i	HeavyHelmetUncoOutlaws	Outlaw's Helm
+i	HeavyHelmetUncoSmugglers	Smuggler's Helm
+i	HeavyHelmetRareFugitiveOutlaws	Fugitive's Helm
+i	HeavyHelmetCommonLegion	Legion Galea
+i	HeavyHelmetUncoLegion	Officer's Galea
+i	HeavyHelmetRareLegion	Hothead's Galea
+i	HeavyHelmetRareFugitiveLegion	Fugitive's Galea
+i	HeavyHelmetCommonInquisition	Inquisition Galea
+i	HeavyHelmetRareInquisition	Paladin's Galea
+i	HeavyHelmetRareFugitiveInquisition	Fugitive's Galea
+i	HeavyHelmetCommonAlazar	Alazarian Armet
+i	HeavyHelmetUncoAlazar	Valuable Alazarian Armet
+i	HeavyHelmetRareFugitiveAlazar	Fugitive's Armet
+i	HeavyHelmetCommonRoyalKnights	Knight's Galea
+i	HeavyHelmetUncoRoyalKnights	Fine Galea
+i	HeavyHelmetCommonPit1	Pit Galea
+i	HeavyHelmetCommonPit2	Pit Helm
+i	HeavyHelmetUncoCraftT1	Iron Bascinet
+i	HeavyHelmetUncoCraftT2	Ghost Ursine Helm
+i	HeavyHelmetUncoCraftT3	Rimesteel Armet
+i	HeavyHelmetUncoCraftT4	Akhedian Steel Sallet
+i	HeavyHelmetRareCraftT5	Vairmeil Sallet
+i	HeavyHelmetUncoCaptain	Vairmeil Sallet
+i	HeavyHelmetArena	Arena Helm
+i	HeavyHelmetUncoMilitia	Militia Sallet
+i	HeavyHelmetLegendaryChampionArenaE1	Kriskhed's Bascinet
+i	HeavyHelmetLegendaryPathMight	Helm of Legends
+i	HeavyHelmetLegendaryArenaIR1	Commander's Sallet
+i	HeavyHelmetLegendaryPit1	Mythical Sallet
+i	LightHelmetLegendaryChampionE2	Attia's Helm
+i	HeavyHelmetLegendaryChampion20	High Jarl's Hjálmr
+i	HeavyHelmetLegendaryBeast	Hunt Helm
+i	HeavyHelmetLegendaryChampion23	Adelbarth's Helm
+i	HeavyHelmetLegendaryOrderKnight	Knight of the Order's Helm
+i	HeavyHelmetLegendaryGreenKnight	Green Knight's Helm
+i	HeavyHelmetLegendaryG3Champion	Gwenna's Helm
+i	HeavyHelmetLegendaryG3Arena	Salaman's Helm
+i	HeavyHelmetHorseKnight	Noble Guard Helm
+i	MediumHelmetCommonDeserters	Deserter's Barbute
+i	MediumHelmetCommonSkelmars	Skelmar Intercisa
+i	MediumHelmetUncoSkelmars	World's Edge Intercisa
+i	MediumHelmetRareSkelmars	Ulfark's Intercisa
+i	MediumHelmetUncoDeserters	Renegade's Barbute
+i	MediumHelmetRareFugitiveDeserters	Fugitive's Barbute
+i	MediumHelmetCommonGuard	Guard Spangenhelm
+i	MediumHelmetCommonBelerion	Ihrian Cabasset
+i	MediumHelmetUncoBelerion	Solar Cabasset
+i	MediumHelmetCommonPirates	Pirate's Intercisa
+i	MediumHelmetUncoPirates	Reinforced Intercisa
+i	MediumHelmetUncoGuard	Lieutenant's Spangenhelm
+i	MediumHelmetRareFugitiveGuard	Fugitive's Spangenhelm
+i	MediumHelmetCommonCompanions	Brotherhood Kettle Hat
+i	MediumHelmetUncoCompanions	Brotherhood Kettle Hat
+i	MediumHelmetRareCompanions	Goon's Kettle Hat
+i	MediumHelmetRareFugitiveCompanions	Fugitive's Kettle Hat
+i	MediumHelmetCommonTrackers	Trackers' Crocswine Helm
+i	MediumHelmetUncoTrackers	Prestigious Crocswine Helm
+i	MediumHelmetRareTrackers	Pursuer's Crocswine Helm
+i	MediumHelmetCommonBeast	Tracker's Intercisa
+i	MediumHelmetUncoBeast	Prestigious Intercisa
+i	MediumHelmetRareBeast	Pursuer's Intercisa
+i	MediumHelmetRareFugitiveTrackers	Fugitive's Crocswine Helm
+i	MediumHelmetCommonOutlaws	Outlaw's Barbute
+i	MediumHelmetUncoOutlaws	Outlaw's Barbute
+i	MediumHelmetCommonSmugglers	Smuggler’s Barbute
+i	MediumHelmetUncoSmugglers	Smuggler's Barbute
+i	MediumHelmetRareOutlaws	Criminal's Barbute
+i	MediumHelmetRareSmugglers	Counterfeiter's Barbute
+i	MediumHelmetRareFugitiveOutlaws	Fugitive's Barbute
+i	MediumHelmetUncoLegion	Swordsman's Intercisa
+i	MediumHelmetRareLegion	Commander's Intercisa
+i	MediumHelmetRareFugitiveLegion	Fugitive's Intercisa
+i	MediumHelmetCommonInquisition	Inquisition Intercisa
+i	MediumHelmetUncoInquisition	Purifier's Intercisa
+i	MediumHelmetRareFugitiveInquisition	Fugitive's Intercisa
+i	MediumHelmetCommonAlazar	Alazarian Morion
+i	MediumHelmetUncoAlazar	Valuable Alazarian Morion
+i	MediumHelmetRareAlazar	Colossus' Morion
+i	MediumHelmetRareFugitiveAlazar	Fugitive's Morion
+i	MediumHelmetUncoRoyalKnights	Fine Morion
+i	MediumHelmetRareRoyalKnights	Gallant Knight's Morion
+i	MediumHelmetUncoCraftT1	Iron Barbute
+i	MediumHelmetUncoTrainer	Master-at-Arms' Helmet
+i	MediumHelmetUncoCraftT2	Ghost Boar Helm
+i	MediumHelmetUncoCraftT3	Rimesteel Morion
+i	MediumHelmetUncoCraftT4	Akhedian Steel Kettle Hat
+i	MediumHelmetRareCraftT5	Vairmeil Barbute
+i	MediumHelmetArena	Arena Barbute
+i	MediumHelmetCommonPit1	Pit Barbute
+i	MediumHelmetCommonPit2	Pit Morion
+i	MediumHelmetLegendaryBeast	Hunt Intercisa
+i	MediumHelmetTradePath	Broker's Morion
+i	MediumHelmetLegendaryChampionArenaA1	Lisbeth's Hat
+i	MediumHelmetLegendaryChampion9	Toro's Coif
+i	MediumHelmetLegendaryChampion8	Kogo's Coif
+i	MediumHelmetLegendaryChampion7	Trivette's Spangenhelm
+i	MediumHelmetLegendaryChampion6	Fenris' Barbute
+i	MediumHelmetLegendaryChampion	Matthias's Barbute
+i	MediumHelmetLegendaryChampion2	Alexa's Intercisa
+i	MediumHelmetLegendaryChampionHarag	Bionn's Crocswine Helm
+i	MediumHelmetLegendaryArenaIR1	Fighter's Kettle Hat
+i	MediumHelmetLegendaryChampion11	Eokeld's Helmet
+i	MediumHelmetLegendarySealord	Lord of the Seas Crown
+i	MediumHelmetLegendaryPit1	Titan's Barbute
+i	MediumHelmetLegendaryPit2	Traitor's Barbute
+i	MediumHelmetLegendaryChampion19	Kraven's Intercisa
+i	MediumHelmetLegendaryChampionA2	Alfrid's Morion
+i	MediumHelmetLegendaryGeneral	General's Helm
+i	MediumHelmetHorseKnight	Noble Guard Barbute
+i	LightHelmetRareDeserters	Looter's Hat
+i	LightHelmetRareFugitiveDeserters	Fugitive's Hat
+i	LightHelmetUncoGuard	Tactician's Bycocket
+i	LightHelmetRareGuard	Captain's Bycocket
+i	LightHelmetRareFugitiveGuard	Fugitive's Bycocket
+i	LightHelmetUncoCompanions	Archer's Beret
+i	LightHelmetRareFugitiveCompanions	Fugitive's Beret
+i	LightHelmetCommonTrackers	Trackers' Headband
+i	LightHelmetCommonBelerion	Ihrian Cap
+i	LightHelmetUncoBelerion	Solar Cap
+i	LightHelmetRareBelerion1	Quartermaster's Cap
+i	LightHelmetCommonPirates	Pirate's Turban
+i	LightHelmetUncoPirates	Helmsman's Turban
+i	LightHelmetRarePirates	Rover's Turban
+i	LightHelmetUncoTrackers	Hunter's Headband
+i	LightHelmetRareTrackers	Trapper's Headband
+i	LightHelmetCommonBeast	Tracker's Cap
+i	LightHelmetUncoBeast	Hunter's Cap
+i	LightHelmetRareBeast	Trapper's Cap
+i	LightHelmetRareFugitiveTrackers	Fugitive's Headband
+i	LightHelmetCommonOutlaws	Outlaw's Coif
+i	LightHelmetCommonSmugglers	Smugglers' Coif
+i	LightHelmetUncoOutlaws	Outlaw's Ornate Coif
+i	LightHelmetRareOutlaws	Ringleader's Coif
+i	LightHelmetRareSmugglers	Embroidered Coif
+i	LightHelmetRareFugitiveOutlaws	Fugitive's Coif
+i	LightHelmetCommonLegion	Legion Bycocket
+i	LightHelmetUncoLegion	Officer's Bycocket
+i	LightHelmetRareFugitiveLegion	Fugitive's Bycocket
+i	LightHelmetUncoInquisition	Worshipper's Headdress
+i	LightHelmetRareInquisition	Messenger's Headdress
+i	LightHelmetRareFugitiveInquisition	Fugitive's Headdress
+i	LightHelmetCommonAlazar	Alazarian Hat
+i	LightHelmetUncoAlazar	Alazarian Padded Hat
+i	LightHelmetRareAlazar	Captain's Hat
+i	LightHelmetRareFugitiveAlazar	Fugitive's Hat
+i	LightHelmetCommonRoyalKnights	Knight's Hood
+i	LightHelmetRareRoyalKnights	Gentleman's Hood
+i	LightHelmetUncoCraftT1	Hat
+i	LightHelmetUncoCraftT2	Ghost Headband
+i	LightHelmetUncoCraftT3	Rimesteel Hat
+i	LightHelmetUncoCraftT4	Akhedian Steel Beret
+i	LightHelmetRareCraftT5	Vairmeil Coif
+i	LightHelmetCommonPit1	Pit Headband
+i	LightHelmetCommonPit2	Pit Beret
+i	LightHelmetUncoSkelmars	World's Edge Cap
+i	LightHelmetSaintSeptime	Saint Septimus' Mask
+i	LightHelmetArena	Arena Coif
+i	LightHelmetLegendaryChampion1	Smot's Coif
+i	LightHelmetLegendaryChampion10	Kristoff Kruppe's Coif
+i	LightHelmetLegendaryChampion2	Kaghal's Headband
+i	LightHelmetLegendaryChampionArenaH1	Nairolf's Headband
+i	LightHelmetLegendaryHessura	Hessura's Crown
+i	LightHelmetLegendaryDihya	Dihya's Crown
+i	LightHelmetLegendaryArenaIR1	Fighter's Beret
+i	LightHelmetLegendaryChefHat	Golden Chef's Hat
+i	LightHelmetLegendaryChefHat2	Chef Brandon Lesley's Hat
+i	LightHelmetLegendaryPit1	Serpent's Hat
+i	LightHelmetLegendaryPit2	Flamboyant Headdress
+i	LightHelmetLegendaryChampion21	Valandi's Cap
+i	LightHelmetLegendaryBeast	Hunt Cap
+i	LightHelmetLegendaryHierophant	Hierophantic Mitre
+i	LightHelmetHorseKnight	Noble Guard Hat
+i	BlacksmithHat	Blacksmith's Scarf
+i	FarmerHat	Straw Hat
+i	FiefIntendantHat	Steward Vothier's Hat
+i	FiefExecutionerHat	Executioner's Hood
+i	CardinalHat	Mystagogue's Galero
+i	BeltAccPoisonExtra	Poison Vial
+i	BeltAccPoisonDmgBonus	Toxic Balm
+i	BeltAccPoisonResist	Antidote
+i	BeltAccBleedingCrit	Sharp Fang
+i	BeltAccBleedingResist	Poultice
+i	BeltAccHumanTorch	Fireproof Ointment
+i	BeltAccBurningResist	Anti-burn Ointment
+i	BeltAccRangeDmg	Quality Projectiles
+i	BeltAccRangeBonus	Light Feathers
+i	BeltAccRangePrecisionBonus	Ballast Stone
+i	BeltAccBackstabCritBonus	Whetstone
+i	BeltAccBackstabDmg	Whetstone Case
+i	BeltAccAutoHeal	Quid
+i	BeltAccGuardEngaged	Leather Straps
+i	BeltAccReduceOpportunityAttack	Tin Lucky Charm
+i	BeltAccBarbs	Mustard Tonic
+i	BeltAccBaseActionOnly	Small Gauntlet
+i	BeltAccCandy	Treats
+i	BeltAccSap	Ether
+i	BeltAccCritBonus	Stiletto
+i	BeltAccWillpowerBonus	Medallion
+i	BeltAccMovementBonus	Adjustable Straps
+i	BeltAccMovementMalusDmgBonus	Tule Horn
+i	BeltAccDmgCritBonus	Pocket Knife
+i	BeltAccMoraleBonus	Ancient Idol
+i	BeltAccGritEndTurn	Sewn Crest
+i	BeltAccGoldTeeth	Forceps
+i	BeltAccTerrorMax	Trackers’ Charm
+i	BeltAccTerrorReduceRound	Fetish of the Ancients
+i	BeltAccOilProcPoison	OilProcPoison1 Concentrate
+i	BeltAccOilProcBurning	OilProcBurning1 Concentrate
+i	BeltAccOilProcBleeding	OilProcBleeding1 Concentrate
+i	BeltAccOilProcTrueDmg	OilProcTrueDmg1 Concentrate
+i	BeltAccOilStrengthProc	OilStrengthProc1 Concentrate
+i	BeltAccOilDexterityProc	OilDexterityProc1 Concentrate
+i	BeltAccOilDamageTakenProc	OilDamageTakenProc1 Concentrate
+i	BeltAccOilSlowProc	OilSlowProc1 Concentrate
+i	BeltAccOilSelfHeal	OilSelfheal1 Concentrate
+i	BeltAccOilDotEffect	OilDotEffect1 Concentrate
+i	BeltAccOilCleave	OilCleave1 Concentrate
+i	BeltAccOilWindfury	OilWindfury1 Concentrate
+i	BeltAccOilHemorraghe	OilHemorraghe1 Concentrate
+i	BeltAccOilProcSolid	OilProcSolid Concentrate
+i	BeltAccOilSwipping	OilSwipping Concentrate
+i	BeltAccOilProcFever	OilProcFever Concentrate
+i	BeltAccOilBrave	OilBrave Concentrate
+i	BeltAccOilProcSlowReflexes	OilProcSlowReflexes Concentrate
+i	BeltAccOilPropulsion	OilPropulsion Concentrate
+i	BeltAccOilInitiative	OilInitiative Concentrate
+i	BeltAccRadiusVision	Belerion Talisman
+i	BeltAccBlindDay	Pewter Mirror
+i	LucillaLundPendant	Lucilla Lund's Medallion
+i	PurifierRing	Purifier's Ring
+i	BionnTorque	Bionn's Torque
+i	BeltAccBeastH1	Fur of the Beast
+i	BeltAccHoevendorp	Hoevendorp Seal
+i	BeltAccWeighted	Lead Belt
+i	BeltAccMudGuard	Mudguard
+i	BeltAccPushDistance	Back Brace
+i	BeltAccProtection1	Chestplate
+i	BeltAccPlague1	Alazarian Antidote
+i	BeltAccPrisonerTrust	Personal Cup
+i	BeltAccPrisonerPony	Pony Figurine
+i	BeltAccPrisonerWorkMeatDryer	Clean Rag
+i	BeltAccPrisonerWorkBrewBarrel	Dry Yeast
+i	BeltAccPrisonerWorkSkinDryingRack	Plant Tannin
+i	BeltAccPrisonerWorkBeeHive	Beekeeper Mask
+i	BeltPathTradeCorrupt	Loose Change
+i	BeltAccNoMovePenalty	Spare Buckles
+i	BeltAccLightArmorCrit	Needle
+i	BeltAccMagnifyingGlass	Collector's Magnifying Glass
+i	BeltAccGoldsmithPliers	Goldsmith's Pliers
+i	BeltAccLegendaryMysteriousEmblem	Mysterious Insignia
+i	BeltAccRareBestiary	Erudite Bestiary
+i	BeltAccThrowingGlove	Rod Left-Hand's Glove
+i	BeltAccKrownLoot	Pedlar's Ring
+i	BeltAccTrample	Hobnailed Treads
+i	BeltAccRescue	Portrait of Brutus the Dogged
+i	BeltAccBallista	Gunner's Winch
+i	BeltAccAntiBoarding	Small Spikes
+i	BeltAccCrowSkull	Crow Skull
+i	BeltAccLighter	Lighter
+i	BeltAccLegionOath	Legionary's Oath
+i	BeltAccUnwavering	Pirate's Crampons
+i	BeltAccSwordmanGloves	Protective Glove
+i	BeltAccMultipleHit	Ichtyan Amulet
+i	BeltAccSupport	Unbreakable Heart Medallion
+i	BeltAccIgnoreGuard	Powdered Mother-of-Pearl
+i	BeltAccBoarding	Sea Dog's Flask
+i	BeltAccRange	Spyglass
+i	BeltAccTroubled	Pirate's Smoke Pouch
+i	BeltAccDaganSong	Dagan's Tablature
+i	BeltAccAtlessHorn	Mehyt's Ivory Horn
+i	BeltAccNarsesNet	Narses' Net
+i	BeltAccHorounBox	Horoun's Soundbox
+i	BeltAccEnlilKey	Enlil's Wrench
+i	BeltAccLegendaryFighterbuckle	Champion's Buckle
+i	BeltAccLegendaryArenaTrophy	Trophy of Legends
+i	BeltAccSeaSerpent	Sea Serpent Scale
+i	BeltAccPit	Hangman's Rope
+i	BeltAccPit1	Homemade Tonic
+i	BeltAccPit2	Crocswine Musk
+i	BeltAccPit3	Prayer to the Protector
+i	BeltAccPit4	Sooty Scarf
+i	BeltAccBlockTerror	Tules' Finest
+i	BeltAccHealTerror	Soothing Concoction
+i	BeltAccTrapperBook	The Huntsman's Handiwork
+i	BeltAccTrapperBookSmilodon	The Skelmar Huntsman's Handiwork
+i	BeltAccTrapperBookSaurian	The Pirate Huntsman's Handiwork
+i	BeltAccAllyAdjacent	Belit's Acolyte
+i	BeltAccRangeThrow	Catapult
+i	BeltAccLycanDetransform	Soothing Potpourri
+i	BeltAccLycanTransform	Weald Grasses
+i	BeltAccLycanTransformExplosive	Explosive Transformation Solution
+i	BeltAccLycanStayTransformed	Braided Amulet
+i	BeltAccLightBox	Tinderbox of the Light
+i	BeltAccStuffedBird	Stuffed Bird
+i	BeltAccOutlawsBook	The Art of Banditry
+i	BeltAccStitchKit	Suture Kit
+i	BeltAccCloseOther	The Art of Battle
+i	BeltHorseStability	Set of Bells
+i	BeltHorseMomentum	Pheasant Feather
+i	BeltFeverRage	Suspicious Mushroom
+i	BackAccMiningGemsChance	Sieve
+i	BackAccMiningGemsQuality	Master Pickaxe
+i	BackAccMiningOresBonus	Pan
+i	BackAccMiningSandstone	Chisel
+i	BackAccMiningGreyMass	Miner's Pick
+i	BackAccMiningGoldenMetal	Pick
+i	BackAccProfessionXp	Labourer's Headband
+i	BackAccProfessionKnowledge	Punch
+i	BackAccSecondProfession	Saint Lenaid's Emblem
+i	BackAccThiefStealReduction	Bar of Soap
+i	BackAccThiefLockpickDuration	Velvet Pouch
+i	BackAccThiefLockpickEasy	Trumpet
+i	BackAccThiefStealNoPrison	Embroidered Handkerchief
+i	BackAccBlacksmithQuality	Swage
+i	BackAccBlacksmithResources	Forge Pincers
+i	BackAccAlchemyResources	Herbarium
+i	BackAccFishingNumber	Fly
+i	BackAccFishingCalamity	Sturdy Lure
+i	BackAccCookingNoSalt	Salt Scoop
+i	BackAccCookingResources	Cooking Ladle
+i	BackAccTinkererResources	Wooden Ruler
+i	BackAccMedicNoCost	Brace
+i	BackAccMedicDoubleInjury	Doctor's Mask
+i	BackAccMedicPlague	Alazar's Treatise
+i	BackAccScholarTime	Inkstand
+i	BackAccScholarKnowledgeRest	Pocketbook
+i	BackAccFishBonuses	Chum
+i	BackAccRousteBall	Rouste Trophy
+i	BackAccBushHammer	Bush Hammer
+i	BackAccRollingPin	Rolling Pin
+i	BackAccDrinkingHorn	Drinking Horn
+i	BackAccPillow	Soft Pillow
+i	BackAccYellowComfrey	Yellow Comfrey
+i	BackAccCraftsman	Master Craftsman Medal
+i	BackAccErkeshetTool	Erkeshet's Chisel
+i	BackAccNeptiAbacus	Nepti's Abacus
+i	BackAccBehediteCompass	Behedite's Compass
+i	BackAccDumuziNecklace	Dumuzi's Half-Necklace
+i	BackAccUrashuNecklace	Urashu's Bestiary
+i	BackAccSanity	St. John's Wort Crown
+i	BackAccFlower	Gardener's Glove
+i	BackAccWritingKit	Chronicler's Kit
+i	BackAccCryptHorse	Equine Ancestor Fossil
+i	BackAccTorch	Modified Torch Oil
+i	BackAccAnimalDmg	Hunter's Guide
+i	BackAccPrisonerPrice	Slave Contract
+i	BackAccNegotiationCost	Metal Quill
+i	BackAccEasyForge	Fireproof Gloves
+i	BackAccFoodLoot	Harvester's Billhook
+i	BackAccFishingTreasure	Magnetic Lure
+i	BackAccWoodCuttingTreasure	Master Axe
+i	BackAccAntiquityPrice	Archaeologist's Hat
+i	BackAccRareBestiaryRare	Erudite Bestiary, Part Two
+i	BackAccThiefLockpickEasyRare	Improved Trumpet
+i	BackAccProfessionXpRare	Improved Labourer's Headband
+i	BackAccMiningGemsQualityRare	Improved Master Pickaxe
+i	BackAccScholarTimeRare	Improved Inkstand
+i	AnimAccAnimalWalkSpeed	Pony Horseshoe
+i	AnimAccCarriage	Saddlebags
+i	AnimAccFriendship	Friendship Necklace
+i	AnimAccExperience	Ear Net
+i	AnimAccDiscretion	Halter
+i	AnimAccAllyMelee	Collar of Unity
+i	AnimAccNoAllyMelee	Collar of Solitude
+i	AnimAccCritDmg	Tooth Collar
+i	AnimAccGritIfKill	Collar of Loyalty
+i	AnimAccBerserkProc	Spiked Collar
+i	AnimAccRegen	Infused Collar
+i	AnimAccSecondLife	Protective Collar
+i	AnimAccObey	Bacon-bound Collar
+i	AnimAccGuard	Guard Collar
+i	AnimAccDomination	Training Collar
+i	AnimAccSwiftness	Feathered Collar
+i	AnimAccPoison	Poisoned Collar
+i	AnimAccFire	Burning Collar
+i	AnimAccRedoBaseAction	Juggler's Collar
+i	AnimAccCorrosion	Corrosive Collar
+i	AnimAccSauvage	Wild Collar
+i	AnimAccSacrifice	Sacrificial Collar
+i	ArmorPlatePonyT2	Light Pony Plate
+i	ArmorPlatePonyT3	Medium Pony Plate
+i	ArmorPlatePonyT4	Heavy Pony Plate
+i	AnimAccBeastResist	Hunt Collar
+i	AnimAccBeastDamage	Pack Collar
+i	AnimAccBeastRiposte	Herald Collar
+i	AnimAccBeastDefense	Beast Collar
+i	MouAccBreedSkinPlus	Eccentricity Talisman
+i	MouAccBreedSkinMin	Purity Talisman
+i	MouAccCrit	Riding Crop
+i	MouAccStability	Blinders
+i	MouAccStabRegen	Horse Relaxant
+i	MouAccRelationPlus	Horse Mane Knot
+i	MouAccRelationMin	Spiked Riding Crop
+i	MouAccStabAndRegen	Decorated Blinders
+i	MouAccMomBleed	Vial of Scented Blood
+i	MouAccMomBurn	Floral Incense
+i	MouAccBleedPlus	Muzzle
+i	MouAccCharge	Front Spike
+i	MouAccLance	Spear Carrier
+i	MouAccDegStab	Horse Stimulant
+i	MouAccAlone	Symbol of Solitude
+i	HorseLightArmorUncoCraftT1	Harness
+i	HorseMediumArmorUncoCraftT1	Caparison
+i	HorseHeavyArmorUncoCraftT1	Bard
+i	ArmorHorseHeavyLegendaryG3Champion	Hulyss's Rusted Bard
+i	ArmorHorseHeavyLegendaryG3Arena	Kahne's Dark Bard
+i	ArmorHorseOrderKnight	Bard of the Order
+i	ArmorHorseGreenKnight	Green Knight's Bard
+i	LayerCommonArmor	Defender's Reinforced Layer
+i	LayerCommonGuard	Tracker's Reinforced Layer
+i	LayerCommonDexterity	Hunter's Reinforced Layer
+i	LayerCommonStrength	Warrior's Reinforced Layer
+i	LayerCommonCritical	Bard's Reinforced Layer
+i	LayerCommonMovement	Sage's Reinforced Layer
+i	LayerUncoArmor	Reinforced Layer of the Boar
+i	LayerUncoGuard	Reinforced Layer of the Bear
+i	LayerUncoDexterity	Reinforced Layer of the Eagle
+i	LayerUncoStrength	Reinforced Layer of the Wolf
+i	LayerUncoCritical	Reinforced Layer of the Lynx
+i	LayerUncoMovement	Reinforced Layer of the Fox
+i	LayerUncoArmorGuard	Reinforced Layer of the Ox
+i	LayerUncoArmorStrength	Reinforced Layer of the Stag
+i	LayerUncoGuardStrength	Reinforced Layer of the Horse
+i	LayerUncoDexterityCritical	Reinforced Layer of the Falcon
+i	LayerUncoDexterityMovement	Reinforced Layer of the Ermine
+i	LayerUncoDexterity2Movement	Scholars' Armour Layer
+i	LayerUncoStrengthCritical	Reinforced Layer of the Serpent
+i	LayerUncoCriticalMovement	Reinforced Layer of the Rat
+i	LayerUncoGuardMovement	Lycanthrope Reinforced Layer
+i	LayerUncoStrengthConstitution	Steed Reinforced Layer
+i	LayerRareMovement	Colossal Reinforced Layer of the Fox
+i	LayerRareArmor	Reinforced Layer of Earth
+i	LayerRareGuard	Reinforced Layer of the Mountain
+i	LayerRareDexterity	Reinforced Layer of Wind
+i	LayerRareStrength	Reinforced Layer of Fire
+i	LayerRareCritical	Reinforced Layer of Lightning
+i	LayerRareArmorGuard	Colossal Reinforced Layer of the Ox
+i	LayerRareArmorStrength	Colossal Reinforced Layer of the Stag
+i	LayerRareGuardStrength	Colossal Reinforced Layer of the Horse
+i	LayerRareDexterityCritical	Colossal Reinforced Layer of the Falcon
+i	LayerRareDexterityMovement	Colossal Reinforced Layer of the Ermine
+i	LayerRareStrengthCritical	Colossal Reinforced Layer of the Serpent
+i	LayerRareCriticalMovement	Colossal Reinforced Layer of the Rat
+i	LayerRareCrit	Colossal Lycanthrope Reinforced Layer
+i	LayerRareStrengthConstitution	Colossal Steed Reinforced Layer
+i	LayerRareGuardNoCritical	Saurian Brooch
+i	LayerRareCriticalNoMovement	Mihr Brooch
+i	LayerRareDexterityNoArmor	Siren Brooch
+i	LayerRareStrengthNoArmor	Hessura Brooch
+i	LayerRareMoveNoArmor	Aeda Brooch
+i	LayerRareCritNoGuard	Sabretooth Brooch
+i	LayerRareGuardEdoran3	Guard Brooch
+i	LayerLegendaryStrength	Beast's Reinforced Layer
+i	LayerLegendaryDexterity	Tules' Reinforced Layer
+i	LayerLegendaryGuard	Saint Eleor's Reinforced Layer
+i	LayerLegendaryCritical	Sea Serpent's Reinforced Layer
+i	LayerLegendaryGuardCrit	Original Lycanthrope Reinforced Layer
+i	Remedy	Medicine
+i	EstantRemedy	Ihrian Remedy
+i	FakeRemedy	Hairpusher
+i	ApprenticeRemedy	Flawed Remedy
+i	PlagueRemedy	Cure for the plague
+i	BeastRemedy	Remedy of the Ancients
+i	LockPick	Lockpick
+i	GhostPackChain	Alazar's Chains
+i	E1TrackerMap	Arthesian Hunt
+i	S1TrackerMap	Tiltren Hunt
+i	G1TrackerMap	Vertruse Hunt
+i	H1TrackerMap	Ludern Hunt
+i	G2TrackerMap	Grinmeer Hunt
+i	A1TrackerMap	Drombach Hunt
+i	B1TrackerMap1	Belerion Hunt
+i	E2TrackerMap	Ormance Hunt
+i	IR2TrackerMap1	Herald of the Beast Hunt I
+i	IR2TrackerMap2	Herald of the Beast Hunt II
+i	IR2TrackerMap3	Herald of the Beast Hunt III
+i	A2TrackerMap	Rigel Hunt
+i	HideoutMap	Lair Location
+i	E1TreasureMap	Mercenary's Treasure
+i	G1BourgomasterTreasure	Lady Mayoress' Documents
+i	G1ApothecaryMap	Apothecary's Meeting Place
+i	E1KnowledgePath1	Inquisitor Rendezvous Point
+i	H1TreasureMap	Colonel Deteore's Treasure
+i	H1GhostPackMap	Winfrith's Map
+i	G2BanditTreasure	Bandits' Map
+i	A1TreasureMap	Drombach Bandits' Treasure
+i	B1SmugglersMap	The Albatross' Route
+i	B1PiratesDihya	Pirate Map
+i	B1SmallTreasureMap1	Treasure Map – I
+i	B1SealordMap1	Sinan's Map
+i	B1SealordMap2	Adelwis's Map
+i	B1SealordMap3	Drest's Map
+i	B1SealordMap4	Hana and Meryem's Map
+i	B1SealordMap6	Loderans's Map
+i	B1SealordMap7	Danzir's Map
+i	B1SealordMap8	Isha's Map
+i	B1SealordMap9	Rodolbert's Map
+i	B1SealordMap10	Ganne's Map
+i	B1SealordMap11	Kjerti's Map
+i	E2R6Map	Sigurdr's Map
+i	E2TreasureMap	Bandits' Map
+i	IR2TreasureMap	Fragam Clan Map
+i	A2TreasureMap	Reclusive Prince's Treasure
+i	E3TrackerKillers	Assassins' Map
+i	E3TreasureMap	Bandits’ Map
+i	E3InquisitionMap	High Inquisitor's Map
+i	WroughtKey	Ornate Key
+i	CoarseKey	Crude Key
+i	CryptKey	Ivory Key
+i	CrimePathKey1	Noble's Key
+i	CrimePathKey2	Broker's Key
+i	CrimePathKey3	Smuggler's Key
+i	CrimePathKey4	Holy Key
+i	CrimePathKey5	Scholar's Key
+i	DaggerKey	Sword Key
+i	LysKey	Fleur-de-Lys Key
+i	VineyardKey	Vineyard Cellar Key
+i	RuinsKey0	Blessing of the Ancients
+i	RuinsKey1	Stone Seal
+i	RuinsKey2	Copper Seal
+i	RuinsKey3	Steel Seal
+i	RuinsKeyHalf2	Copper Seal Half
+i	KingCryptKey	Royal Tomb Seal
+i	knightCryptKey	Knight's Tomb Seal
+i	ForgottenCryptKey	Lion's Tomb Seal
+i	ShieldCryptKey	Shield Tomb Seal
+i	HorseCryptKey	Horse's Tomb Seal
+i	RuinsLever	Lever Shaft
+i	Pass	Border Pass
+i	Tip	Information
+i	G2Letter	Information
+i	G2Mountain	Information
+i	G2Hoevendorp	Sales Contract
+i	G2RookInstructions	Anonymous Letter
+i	A1AstronomerLetter	Astronomer's Letter
+i	FV5EdoranCode	Legion Letter
+i	B1StartPoeme	Awkward Poem
+i	E3RansomList	List of Names
+i	PathCrimeAdverting	Inventor's Instructions
+i	PathMight4Paper	Deed
+i	Fangs	Pristine Fang
+i	Fishhook	Fish Hook
+i	SolidFishhook	Sturdy Fish Hook
+i	ExpertFishhook	Expert Fish Hook
+i	GoldenTooth	Gold Tooth
+i	WeedKillingPotion	Weeding Potion
+i	AbilityExcellence1	Lord of the Seas’ Secret Manual
+i	HorseRidingBook	Horse-Riding Manual
+i	PestTreatise	Treatise on the Plague
+i	EdoranChronicles	Chronicles of Edoran
+i	TraderManual	Merchant Manual
+i	MedecineEncyclopedia	Medical Encyclopaedia
+i	GhostPackMemories	Tales of the Ghost Pack
+i	FrostReport	Compendium of Frost
+i	CraftedBook	Reconstituted Book
+i	SongPirates	Pirate Sheet Music
+i	SongEdoran2	Skelmar Sheet Music
+i	SongAlazar2	Weald Sheet Music
+i	SongEdoran3	Partisan Sheet Music
+i	SongGosenberg3	Noble Sheet Music
+i	BoatConstructionBook	Builder's Blueprints
+i	OilStrengthProcWeak	Energising Oil
+i	OilDexterityProcWeak	Invigorating Oil
+i	OilDamageTakenProcWeak	Defensive Oil
+i	OilProcPoison1	Poisonous Oil I
+i	OilProcBurning1	Acidic Oil I
+i	OilProcBleeding1	Whetting Oil I
+i	OilProcTrueDmg1	Misty Oil I
+i	OilStrengthProc1	Strength Oil I
+i	OilDexterityProc1	Swiftness Oil I
+i	OilDamageTakenProc1	Shielding Oil I
+i	OilIgnoreGuard1	Perforating Oil I
+i	OilSlowProc1	Paralysing Oil I
+i	OilAnimalsDmg1	Animal Essence Oil I
+i	OilSelfheal1	Conversion Oil I
+i	OilPlagueDmg1	Plague Essence Oil I
+i	OilDotEffect1	Infectious Oil I
+i	OilCleave1	Explosive Oil I
+i	OilWindfury1	Unstable Oil I
+i	OilOpportunityAttack1	Alertness Oil I
+i	OilCrit1	Sharpening Oil I
+i	OilHemorraghe1	Bleeding Oil I
+i	OilProcSolid	Hardening Oil I
+i	OilSwipping	Immunity Oil I
+i	OilProcFever	Putrid Oil I
+i	OilBrave	The Brave's Oil I
+i	OilProcSlowReflexes	Exhausting Oil I
+i	OilSticky1	Sticky Oil I
+i	OilProtection1	Protection Oil I
+i	OilPlague1	Plague-ridden Oil I
+i	OilPropulsion	Propulsion Oil I
+i	OilInitiative	Initiative Oil I
+i	OilAppease	Soothing Oil I
+i	OilRegeneration	Regeneration Oil I
+i	OilBonusBurning	Inquisition Oil I
+i	OilBonusBleeding	Briny Oil I
+i	OilBonusPoison	Infected Oil I
+i	OilRancour	Spite Oil I
+i	OilSkelmar	Skelmar Oil I
+i	OilCloudy	Murky Oil I
+i	OilApothecary	Apothecary Oil I
+i	OilPiercing	Excoriating Oil I
+i	OilCharcoal	Scorching Oil I
+i	OilAntiHorse	Anti-Horse Oil I
+i	OilMomentumStrike	Charge Oil I
+i	TailplaneProjectile	Fletched Projectile
+i	IgnitedProjectile	Flaming Projectile
+i	LanternOilWeak	Lantern Oil
+i	LanternOilMedium	Refined Fuel
+i	LanternOil	Stabilised Fuel
+i	FertilityInjection	Fertility Restorer
+i	Charcoal	Coal
+i	Fat	Grease
+i	Flask	Vial
+i	Tanbark	Carmine Tanbark
+i	SnowWillow	Mountain Willow
+i	GreyMass	Grey Cluster
+i	Etherit	Etherite
+i	GoldMineral	Akhedian Steel
+i	BeastMaterial	Bone of the Beast
+i	BeastSpawnMaterial	Herald's Horn
+i	Cowbane	Marsh Parsley
+i	Starflower	Immortal Bloom
+i	StrangeRoot	Strange Tuber
+i	WhitePaw	Colossal Paw
+i	AlazarPowder	Alazarian Powder
+i	AlchemicResidue	Alchemical Residue
+i	PestiferousGrowthSample	Plague-ridden Sample
+i	VirginEssence	Pristine Essence
+i	MosquitoPiece	Mosquito Proboscis
+i	CrocoporkScale	Crocswine Scale
+i	DragonScale	Saurian Scale
+i	SmilodonHairs	Tuft of Fur
+i	MarineBoard	Wooden Plank
+i	HempSail	Hemp Burlap
+i	ImpermeableCoating	Waterproof Sealant
+i	Mutagen1	Lycanthrope Bile
+i	Mutagen2	Lycanthrope Tumour
+i	Mutagen3	Weald Spores
+i	Mutagen4	Glow-Worm Larva
+i	Colza	Hosberg Nut
+i	Hypericum	St. John's Wort
+i	CharredRemains	Charred Debris
+i	Lys	Lily
+i	SmallItemFragments	Fragments of a Small Item
+i	Antiquity1	Piece of Pottery
+i	Antiquity2	Tarnished Necklace
+i	Antiquity3	Belt Buckle
+i	Antiquity4	Figurine of a Man
+i	Antiquity5	Coral Bracelet
+i	Antiquity6	Glass Lens
+i	Antiquity7	Bone Rattle
+i	Antiquity8	Coin
+i	BigItemFragments	Fragments of a Precious Item
+i	Antiquity9	Silver Statuette
+i	Antiquity10	Hand Mirror
+i	Antiquity11	Military Medal
+i	Antiquity12	Engraved Chalice
+i	Antiquity13	Unaltered Coat
+i	Antiquity14	Smooth Tablet
+i	Antiquity15	Guardian Figurine
+i	Antiquity16	Valuable Box
+i	FakeAntiquity1	Corkscrew
+i	RareAntiquityCristalSkull	Ancient Fragments
+i	LegendaryMaceRuinAntiquity	Treasure of the Ancients
+i	LegendaryShieldRuinE2	Treasure of the Ancients
+i	CommonFakeAntiquity1	Treasure of the Ancients
+i	LegendaryRecipeRuinB1	Stone Tablet
+i	PathKnowledge1Item	Puzzle Piece
+i	DragonBones1	Dragon Bones - I
+i	DragonBones2	Dragon Bones - II
+i	DragonBones3	Dragon Bones - III
+i	PrayerCollection	Prayer Book
+i	OokStatuette	Wooden Statuette
+i	TuleStatuette	Tule Effigy
+i	GoldenEarrings	Gold Earrings
+i	MasterPiece	Masterpiece
+i	PoetryCollection	Poetry Book
+i	SilverPin	Silver Brooch
+i	AnatomyBook	Anatomy Manual
+i	Lancet	Scalpel
+i	PreservationBowl	Preserving Jar
+i	TeacherHourglass	Professor's Hourglass
+i	Lorgnon	Spectacles
+i	BirdCall	Bird Whistle
+i	HuntTrophy	Hunting Trophy
+i	ExcellentHairbrush	Amazing Hairbrush
+i	BoatModel	Model Boat
+i	Logbook	Ship's Log
+i	PlayingCard	Playing Cards
+i	MerchantPen	Merchant Quill
+i	ChewedRousteBall	Chewed-Up Ball
+i	LydericLetter	Love Letter
+i	SinisterIngredient	Puzzle
+i	Sulfur	Horn
+i	RunsBag	Bag of Bones
+i	HairyStatue	Miniature Aurochs
+i	VillagerShoe	Villagers’ Clogs
+i	Sequin	Banquelet
+i	AlumniSeal	Alazar Student's Seal
+i	WoodLegionary	Wooden Legionary
+i	AltarCandle	Prayer Candle
+i	WoodGobelet	Wooden Cup
+i	DestroyedGun	Destroyed Prototype
+i	GunStock	Carved Wood
+i	GunPowder	Bag of Powder
+i	GunCannon	Strange Tube
+i	DestroyedSword	Broken Knight's Sword
+i	RepairedSword	Reforged Knight's Sword
+i	KingBanditProof	Bandit King's Crown
+i	Navigation	Sailing
+i	SquareRig	Square Sail
+i	SquareRigT2	Improved Square Sail
+i	LateenRig	Triangular Sail
+i	LateenRigT2	Improved Triangular Sail
+i	AuriqueRig	Spanker Sail
+i	AuriqueRigT2	Improved Spanker Sail
+i	FlatHull	Flat-Bottomed Hull
+i	FlatHullT2	Improved Flat-Bottomed Hull
+i	RoundedHullT2	Improved Rounded Hull
+i	PointedHull	Sharp Hull
+i	PointedHullT2	Improved Sharp Hull
+i	SunGod	Steel Hessura Figurehead
+i	SunGodT2	Akhedian Steel Hessura Figurehead
+i	Siren	Steel Siren
+i	SirenT2	Akhedian Steel Siren
+i	Ram	Steel Ram
+i	RamT2	Akhedian Steel Ram
+i	BallistaBelerion	Ancients' Ballista
+i	RopesKnowledge	Rigging Expertise
+i	SparsKnowledge	Spar Expertise
+i	StockManagement	Inventory Management
+i	BoatRegistration	Registration
+i	AlternatedRows	Alternating Rows
+i	Stretching	Stretches
+i	GeometryCalculation	Geometric Calculations
+i	RopesMaintenance	Rigging Maintenance
+i	KnowledgeOfTheSeas	Knowledge of the Seas
+i	DodgeManeuver	Well-Chosen Reinforcements
+i	SynchronizedOarsmens	Synchronisation
+i	Artimuse	Hatch Battening
+i	SurpriseAttack	Fast Boarding
+i	SmoothNavigation	Smooth Sailing
+i	ExiledTenacity	Exile's Tenacity
+i	CaptainConstancy	Captain's Constancy
+i	SeaLordExcellence	Supremacy of the Lord of the Seas
+i	RuneGeneric	Runes & Codices
+i	RuneWar	War
+i	RuneCity	Town
+i	RuneBuilding	Building
+i	RuneKnowledge	Knowledge
+i	RuneRiver	River
+i	RuneMountain	Mountain
+i	RuneForest	Campaign
+i	RuneLake	Lake
+i	RuneCelebration	Performance
+i	RuneTravel	Travel
+i	RuneDeath	Death
+i	RuneDestruction	Destruction
+i	RuneMystery	Mystery
+i	RuneBad	Terrible
+i	RuneShore	Shoreline
+i	RunePeople	People
+i	RuneSea	Sea
+i	RuneWealth	Prosperity
+i	RuneLeader	Chief
+i	RuneSnake	Serpent
+i	RuneBoat	Ship
+i	RuneTime	Time
+i	RuneCitizen	Citizen
+i	RuneNeighbor	Neighbour
+i	RuneMaker	Maker
+i	RuneBeast	Beast
+i	RuneDevice	Machine
+i	RuneWoodlands	Forest
+i	RuneSolitude	Solitude
+i	RuneWall	Wall
+i	RuneHorse	Horse
+i	RuneIsland	Island
+i	RuneHorseman	Horseman
+i	BuilderCodex1	Builder's Codex - Chapter I
+i	BuilderCodex2	Builder's Codex - Chapter II
+i	BuilderCodex3	Builder's Codex - Chapter III
+i	FightersCodex1	Combatant's Codex - Chapter I
+i	FightersCodex2	Combatant's Codex - Chapter II
+i	FightersCodex3	Combatant's Codex - Chapter III
+i	ArtistCodex1	Artist's Codex - Chapter I
+i	ArtistCodex2	Artist's Codex - Chapter II
+i	ArtistCodex3	Artist's Codex - Chapter III
+i	ExploratorCodex1	Explorer's Codex - Chapter I
+i	ExploratorCodex2	Explorer's Codex - Chapter II
+i	ExploratorCodex3	Explorer's Codex - Chapter III
+i	GeneralCodex1	General's Codex - Chapter I
+i	GeneralCodex2	General's Codex - Chapter II
+i	GeneralCodex3	General's Codex - Chapter III
+i	MerchantCodex1	Merchant's Codex - Chapter I
+i	MerchantCodex2	Merchant's Codex - Chapter II
+i	MerchantCodex3	Merchant's Codex - Chapter III
+i	AdmiralCodex1	Admiral's Codex - Chapter I
+i	AdmiralCodex2	Admiral's Codex - Chapter II
+i	AdmiralCodex3	Admiral's Codex - Chapter III
+i	CitizenCodex1	Citizen's Codex - Chapter I
+i	CitizenCodex2	Citizen's Codex - Chapter II
+i	CitizenCodex3	Citizen's Codex - Chapter III
+i	MakerCodex1	Maker's Codex - Chapter I
+i	MakerCodex2	Maker's Codex - Chapter II
+i	MakerCodex3	Maker's Codex - Chapter III
+i	HermitCodex1	Hermit's Codex - Chapter I
+i	HermitCodex2	Hermit's Codex - Chapter II
+i	HermitCodex3	Hermit's Codex - Chapter III
+i	HorsemanCodex1	Horseman's Codex – Chapter I
+i	HorsemanCodex2	Horseman's Codex – Chapter II
+i	HorsemanCodex3	Horseman's Codex – Chapter III
+i	PathKnowledgePage1	Chronicler Erius' Journal - I
+i	PathKnowledgePage2	Chronicler Erius' Journal - II
+i	PathKnowledgePage3	Chronicler Erius' Journal - III
+i	PathKnowledgePage4	Chronicler Erius' Journal - IV
+i	PathKnowledgePage5	Chronicler Erius' Journal - V
+i	Corpse	Human Remains
+i	PigCorpse	Pig Carcass
+i	AnimalCorpse	Carcass
+i	SpectralAnimalCorpse	Ghost Carcass
+i	Crocopork	Crocswine
+i	Sheep	Mutton
+i	GameMeat	Venison
+i	SmilodonMeat	Stringy Meat
+i	DriedMeat	Cured Meat
+i	RabbitMeat	Rabbit
+i	SeaBream	Bream
+i	Shrimps	Prawns
+i	Tuna	Tuna Fillet
+i	Shark	Shark Fillet
+i	Apple	Apples
+i	Cherry	Cherries
+i	Carrot	Carrots
+i	Rhum	Rum
+i	Genepi	Genepy
+i	Hypocras	Hippocras
+i	Absinth	Absinthe
+i	Glogg	Glögg
+i	WolfSausages	Wolf Sausage
+i	MediumCookedSheep	Medium-rare Mutton
+i	CookedRabbit	Roast Rabbit
+i	GameSkewers	Venison Skewers
+i	RostedBass	Roasted Bass
+i	SoupPike	Pike Soup
+i	BrothPerch	Perch Broth
+i	SimpleTuna	Potted Tuna
+i	SimpleRay	Steamed Ray Fin
+i	SimpleShrimp	Sautéed Prawns
+i	SimpleBream	Fried Bream
+i	SimpleShark	Salted Shark
+i	FakeMedecine	Homeopills
+i	ToothPaste	Toothpaste
+i	BlueberriesTisane	Blueberry Tea
+i	MintTisane	Hemp Tea
+i	AppleMatefaim	Apple Pancake
+i	EelBrouet	Eel Soup
+i	SheepHericoq	Mutton Stew
+i	TrapperFondue	Trapper's Fondue
+i	SurfAndTurfSkewer	Surf and Turf on a Stick
+i	CandiedFruits	Candied Fruit
+i	Oatmeal	Porridge
+i	BeerBastedWolfRibs	Beer-infused Wolf Ribs
+i	MintPork	Seed Sausage
+i	HerbalBass	Sea Bass Marinated in Hemp Oil
+i	PerchCabbage	Cabbage Perch
+i	FlamedCrocopork	Flambéed Crocswine
+i	MintCake	Seed Biscuits
+i	HumanMixture	Traveller's Soup
+i	HumanStew	"Beef" Bourguignon
+i	CheeseSheep	Mutton au Gratin
+i	BeanBears	Mountaineer's Hotpot
+i	BlueberriesChicken	Roasted Chicken in Blue Sauce
+i	OliveTuna	Tuna with Olives
+i	FlamedRay	Ray Fin Flambé
+i	ShrimpCurry	Prawn Curry
+i	SharkMeal	Shark Touffé
+i	LavenderBiscuits	Lavender Syrup Biscuits
+i	IhraApricots	Pirate-Style Apricots
+i	ChiefSpecialty	Chef's Platter
+i	RiparianTerrine	Lake Fish Terrine
+i	MushroomGratin	Wolf and Mushroom Gratin
+i	Clafoutis	Clafouti
+i	VineyardChops	Vineyard Cutlets
+i	FishTartare	Two-Fish Tartare
+i	StuffedMushroom	Stuffed Mushrooms
+i	CrustyCrocopork	Crocswine Pie
+i	FriedCherry	Cherry Fritters
+i	TiltrenFeast	Culture Shock
+i	EdoranFeast	Creature Comforts
+i	GosenbergFeast	Hill Delights
+i	GosenbergFeastTwo	The Broker's Table
+i	HaragFeast	The Tale of the Wolf and the Hop
+i	AlazarFeast	The King's Feast
+i	BelerionFeast	Souvenirs from Akhed
+i	BelerionFeast2	Captain's Booty
+i	TavernFeast	Feast of Five Kingdoms
+i	Edoran2Feast	Sabretooth Smorgasbord
+i	CremeBrulee	Alchemist's Crème Brûlée
+i	Ratatouille	North Country Ratatouille
+i	Bouillabaisse	Lake Fish Bouillabaisse
+i	Bourguignon	Swamp Bourguignon
+i	Macaron	Cheesy Macaron
+i	SurveyorsSnack	Breaded Sausage
+i	StrangeStew	Gladiator's Stew
+i	SmilodonMeatBalls	Sabretooth Meatballs
+i	SmilodonKalops	Sabretooth Kalops
+i	LegOfSmilodon	Sabretooth Haunch
+i	A2Feast	Weald Platter
+i	HypericumTisane	St. John's Wort Tea
+i	ForestSaute	Apple Crumble
+i	ChickenPie	Chicken Pot Pie
+i	HorseLasagna	Horse au Gratin with Noodles
+i	PoppyTisane	Poppy Infusion
+i	FardensaWine	Fardensan Wine
+i	GrilledHorse	Grilled Horse Meat
+i	SturgeonMeal	Steamed Sturgeon in Red Wine
+i	Gosenberg3Feast	Fardensan Feast
+i	AbilityStretching	Galley Rower's Secret Manual
+i	AbilityRopes	Ropemaker's Secret Manual
+i	AbilitySecurity	Gunner's Secret Manual
+i	AbilityKnowledge	Fisherman's Secret Manual
+i	AbilitySynchronized	Mercenary's Secret Manual
+i	AbilityArtimuse	Commander's Secret Manual
+i	AbilityTraining	Deserter's Secret Manual
+i	AbilityCohesion	Rioters' Secret Manual
+i	AbilityDodge	Swashbuckler's Secret Manual
+i	AbilitySurprise	Traitor's Secret Manual
+i	AbilitySmooth	Veteran's Secret Manual
+i	AbilityTenacity	Exile's Secret Manual
+i	AbilityConstancy	Captain's Secret Manual
+i	AbilityExcellence	Lord of the Seas' Secret Manual
+i	Firecamp	Campfire
+i	FirecampT2	Campfire
+i	FirecampT3	Campfire
+i	WorkshopT2	Workshop
+i	WorkshopT3	Workshop
+i	TentT2	Tent
+i	TentT3	Tent
+i	PonyAuge	Pony Trough
+i	PonyAugeT2	Pony Trough
+i	PonyAugeT3	Pony Trough
+i	CookingPotT2	Cooking Pot
+i	CookingPotT3	Cooking Pot
+i	Stretcher	Gurney
+i	StretcherT2	Gurney
+i	StretcherT3	Gurney
+i	TrainingDummyT2	Training Dummy
+i	TrainingDummyT3	Training Dummy
+i	MeatDryer	Meat Drying Rack
+i	MeatDryerT2	Meat Drying Rack
+i	MeatDryerT3	Meat Drying Rack
+i	SkinDryingRack	Tanning Rack
+i	SkinDryingRackT2	Tanning Rack
+i	SkinDryingRackT3	Tanning Rack
+i	LecternT2	Lectern
+i	LecternT3	Lectern
+i	StrategyTableT2	Strategy Table
+i	StrategyTableT3	Strategy Table
+i	PilloryT2	Pillory
+i	PilloryT3	Pillory
+i	Stake	Impaling Stake
+i	StakeT2	Impaling Stake
+i	StakeT3	Impaling Stake
+i	Snare	Hunting Gear
+i	SnareT2	Hunting Gear
+i	SnareT3	Hunting Gear
+i	Chest	Camp Chest
+i	BrewBarrel	Brewing Vat
+i	BrewBarrelT2	Brewing Vat
+i	BrewBarrelT3	Brewing Vat
+i	WatchStool	Watchkeeping Stool
+i	DiceGame	Dice
+i	CristalSkull	Crystal Skull
+i	SoulCradle	Cradle of Souls
+i	CelestialInstrument	Astral Instrument
+i	Automaton	Musical Automaton
+i	EyeAltar	Altar of the Eye
+i	FieldsVines	Vine
+i	RabbitHole	Burrow
+i	Track	Trail
+i	RuinMonolith	Bookshelf
+i	PlainMonolith	Monolith
+i	FishingDeck	Edge of the Bridge
+i	OliveTree	Dwarf Olive Tree
+i	BoatChest	Hold
+i	WerewolvesLab	Field Laboratory
+i	WerewolvesLabT2	Field Laboratory
+i	WerewolvesLabT3	Field Laboratory
+i	G3OrderKnightTool	Cup of the Valiant
+i	G3HorsemanTool	Mechanical Horse
+i	G3HorsemanToolT2	Mechanical Horse
+i	G3HorsemanToolT3	Mechanical Horse
+i	G3HorseTool	Hitching Post
+i	G3HorseToolT2	Hitching Post
+i	G3HorseToolT3	Hitching Post
+i	Tavern_CounterT1	Countertop
+i	Tavern_CounterT2	Improved Countertop
+i	Tavern_CounterT3	Perfect Countertop
+i	Tavern_FurnaceT1	Oven
+i	Tavern_FurnaceT2	Improved Oven
+i	Tavern_FurnaceT3	Perfect Oven
+i	Tavern_Cave	Cellar
+i	Tavern_TableT1	Tavern Table
+i	Tavern_TableT2	Improved Tavern Table
+i	Tavern_RoundTableT1	Round Table
+i	Tavern_RoundTableT2	Improved Round Table
+i	Tavern_FeastTableT1	Banquet Table
+i	Tavern_FeastTableT2	Improved Banquet Table
+i	Tavern_DiceGameT1	Games Table
+i	Tavern_DiceGameT2	Improved Games Table
+i	Tavern_WrestlingGame	Ihrian Game
+i	Tavern_BarrelT1	Tavern Barrel
+i	Tavern_BarrelT2	Upgraded Tavern Barrel
+i	Tavern_LuthT1	Tavern Lute
+i	Tavern_LuthT2	Improved Tavern Lute
+i	Tavern_BountyBoard	List of Bounties
+i	Tavern_Menu	Menu
+i	Tavern_MenuT2	Revised Menu
+i	Tavern_FoodSafeT1	Larder
+i	Tavern_CandelstickT1	Candlestick
+i	Tavern_CandelstickT2	Improved Candlestick
+i	Tavern_AltarEyeT1	Altar of the Eye
+i	Tavern_AltarEyeT2	Improved Altar of the Eye
+i	Tavern_FireT1	Brazier
+i	Tavern_FireT2	Improved Brazier
+i	Tavern_BookshelfT1	Bookshelf
+i	Tavern_BookshelfT2	Improved Bookshelf
+i	Tavern_Cat	Cat
+i	Tavern_Chicken	Chicken
+i	Tavern_TorchT1	Wall Torch
+i	Tavern_TorchT2	Improved Wall Torch
+i	Tavern_LandscapePaintingT1	Landscape Painting
+i	Tavern_LandscapePaintingT2	Improved Landscape Painting
+i	Tavern_ScaryEmblemsT1	Intimidating Insignia
+i	Tavern_ScaryEmblemsT2	Improved Intimidating Insignia
+i	Tavern_BannerT1	Troop Banner
+i	Tavern_BannerT2	Improved Troop Banner
+i	Tavern_WeaponDisplayT1	Weapon Display
+i	Tavern_WeaponDisplayT2	Improved Weapon Display
+i	Tavern_PuzzleManTavern	Portrait of Solvius, the Great Solveriser
+i	Tavern_Rock	The Great Scholar of Alazar's Stone
+i	Tavern_HuntingTrophy	Hunting Trophy
+i	Tavern_GoatSkull	Goat Skull
+i	Tavern_DeerSkull	Stag Skull
+i	Tavern_Tapestry	Tapestry
+i	Tavern_Harp	Harp
+i	Tavern_Divan	Couch
+i	Tavern_Guestbook	Guestbook
+i	Tavern_GosenbergWheel	Gosenberg Wheel
+i	Tavern_SharkHead	Shark Head
+i	Tavern_ArmorStandGuard	Armour Stand – Guard
+i	Tavern_ArmorStandTrackers	Armour Stand – Trackers
+i	Tavern_ArmorStandLegion	Armour Stand – Legion
+i	Tavern_ArmorStandAlazar	Armour Stand – Alazar
+i	Tavern_ArmorStandInquisition	Armour Stand – Inquisition
+i	Tavern_ArmorStandCompanions	Armour Stand – Brotherhood
+i	Tavern_ArmorStandPirate	Armour Stand – Pirates
+i	TavernBasicWall	Basic Wall
+i	TavernBasicGround	Basic Floor
+i	TavernRusticWall	Rustic Wall
+i	TavernRusticGround	Rustic Floor
+i	TavernFancyWall	Stylish Wall
+i	TavernFancyGround	Stylish Floor
+i	Furs	Pelts
+i	Parchment	Scrolls
+i	Linen	Woollen Cloth
+i	Incense	Marble
+i	TGPlagueRemedy	Plague Remedies
+i	PathMightKnowledge	Knowledge: Power and Justice
+i	PathTradeKnowledge	Knowledge: Trade and Craftsmanship
+i	PathCrimeKnowledge	Knowledge: Crime and Chaos
+i	PathMysteryKnowledge	Knowledge: Mysteries and Wisdom
+i	RunAbility	Run
+i	CareerPlan	Career Plans
+i	Restauration	Restoration
+i	WeightTraining	Weighted Training
+i	ActionPointBonus1	Feat Makers
+i	FightForGold	For Money!
+i	BidHunters	Offer Hunters
+i	BountiesStream	Bountiful Bounties
+i	Orientation	Location Markers
+i	HumanTannery	Miscellaneous Tanning
+i	Cunning	Artful Dodgers
+i	RecruitCostReduced	Smooth Talk
+i	SpeedupRecruit	Fast Training
+i	WhipToDeath	Make an example of them!
+i	DrinkMate	Drinking Buddies
+i	ImprovedOrientation	Methodical Exploration
+i	MasteringBullying	Intimidation
+i	MoralStrength	Fortitude
+i	InveterateTravellers	Seasoned Travellers
+i	SpecialisedApprenticeships	Specialised Training
+i	AdjustedEquipment	Optimised Gear
+i	HealthyCommunication	Good Communication
+i	SkilfulGatherers	Experienced Gatherers
+i	RestaurationForgeGosenberg	Gosenberg Restoration
+i	RestaurationForgeEdoran	Edoranian Restoration
+i	RestaurationForgeHarag	Harag Restoration
+i	RestaurationForgeTiltren	Tiltren Restoration
+i	RestaurationForgeAlazar	Alazar Restoration
+i	RestaurationForgeBelerion	Belerian Restoration
+i	Rationning2	Strict Rationing
+i	ImprovedRestauration	Improved Restoration
+i	FightForRenown	For Glory!
+i	FightForPower	For power!
+i	ActionPointBonus2	Bravest of the Brave
+i	Opportunism	Opportunists
+i	MoreLayers	Champion Craftsmen
+i	NonDestroyedLayers	Careful Salvagers
+i	Forgecraft	Art of the Forge
+i	ForgeTrade	Trade of Forged Goods
+i	LeftHandedSpecialist	Left-hand Specialists
+i	PathRunners	Long Distance Running
+i	Carrier	Transporters
+i	Negociator	Negotiators
+i	MissionGold	Valued Mercenaries
+i	PrestigiousMercenaries	Reputable Mercenaries
+i	TradeGoodsBought	Suppliers
+i	TradeMissionDone	Skilful Merchants
+i	MasterFollower	Masters and Disciples
+i	LuxuriesSold	Goldsmiths
+i	PrisonnersGiven	Untouchables
+i	MerchantFought	Highwaymen
+i	AmbushDone	Unprincipled
+i	Backstabs	Backstabbing
+i	NonLetal	Non-lethal
+i	Bandits	Ruffians
+i	AssassinApprentice	Assassins in the Making
+i	StolenItemsCount	Nimble Fingers
+i	WantedDuration	Innocents
+i	Awareness	Vigilant
+i	SoldStolenItemsCount	Regular Customers
+i	Parley	Negotiate
+i	Scapegoat	Scapegoats
+i	RunLonger	Endurance Run
+i	Ascetism	Asceticism
+i	Encyclopedist	Archivist
+i	Archaeologist	Archaeologists
+i	LegendCollectors	Restorers of Legends
+i	PestControl	Exterminators
+i	Cleaner	Cleaners
+i	LessWounds	Just a Scratch
+i	TrackersLanguage	Trackers’ Language
+i	MoreLights	Enlightened Opinions
+i	BeastKnowledge	Knowledge of the Beast
+i	BeastKnowledgeTracking	Search Area
+i	BeastKnowledgeTerrorResist	Unflappable
+i	BeastKnowledgeInfluencePower	Ghostly Ferocity
+i	BeastKnowledgeTrackerTrade	Negotiation
+i	ResolutionMoreTransport	Expected Profits
+i	ResolutionMoreXp	Swift Progress
+i	ResolutionMoreGather	Coordinated Gathering
+i	ResolutionMoreKnowledge	Thirst for Knowledge
+i	ResolutionMoreLoot	Respect for the Enemy
+i	ResolutionSellPriceCraftedItems	Trade Fair
+i	ResolutionNoWanted	Faking Innocence
+i	ResolutionForcedMarch	Overflowing Motivation
+i	ResolutionFreeVP	Vow of Valour
+i	PoneyItem	Pony
+i	PitFoeWeaponSword	Pit Straight Sword
+i	PitFoeWeaponShield	Standard Heater Shield
+i	PitFoeWeaponMace	Studded Pit Mace
+i	PitFoeWeaponDagger	Pit Dagger
+i	PitFoeWeaponBomb	Frag Bomblet
+i	PitFoeWeaponKnife	Pit Knife
+i	PitFoeWeaponFist	Pit Claw
+i	PitFoeWeapon2HSword	Pit Longsword
+i	PitFoeWeapon2HMace	Large Studded Pit Mace
+i	PitFoeWeaponPolearm	Pit Pike
+i	PitFoeWeapon2HAxe	Pit Great Axe
+i	PitFoeWeaponBow	Pit Bow
+i	PitFoeWeaponAxe	Pit Cleaver
+i	FiefArmor	Militiaman's Armour
+i	Dice	Wooden Dice
+i	PlayTokens	Game Tokens
+i	SongFief	Musical Compositions
+i	FiefArmorRenfort	Militiaman's Armour Layer
+i	AlazarLantern	Lantern
+i	AlazarLanternT2	Radiant Lantern
+i	AlazarLanternT3	Blazing Lantern
+i	A2IntroLabResearch	Initial Research
+i	A2LabResearch	Basic
+i	A2MajorLabResearch	Advanced
+i	ResearchSanityProtection	At Home in the Dark
+i	ResearchLightLowSanity	Nocturnal Focus
+i	ResearchBattleEngagedFury	Deviant Behaviour
+i	ResearchSanityNoWounds	Flight Training
+i	ResearchSanityRest	Soothing Warmth
+i	ResearchSanityLightReduceLoss	Reassuring Light
+i	ResearchLightSurprised	Keen Hearing
+i	ResearchLightMotivation	Blazing Motivation
+i	ResearchLightBonusWerewolf	Night Vision
+i	ResearchShowDanger	Battlefield Analysis
+i	ResearchSanityMax1	Mental Strength
+i	ResearchLightRangeBonus	Improved Wick
+i	ResearchLightConsumptionReduce	Fuel Management
+i	ResearchWerewolfSanityRest	Lycan Behaviourism
+i	ResearchWerewolfTerror	Phobia Booster
+i	ResearchGainMutagen	Refined Methodology
+i	ResearchLightRefillBonus	Optimised Extraction
+i	ResearchLightSpeedIncrease	Adrenaline Rush
+i	ResearchSanityMax2	Mental Entrenchment
+i	ResearchForestSpeed	Woodland Agility
+i	ResearchBattleNoTerror	Lycanthropic Studies
+i	ResearchSanitySecondWind	Emotional Suppression
+i	ResearchLightBright	Improved Combustion
+i	InjectionGamma	Lycanthrope Elixir
+i	InjectionBeta	Hypertrophic Lycanthrope Elixir
+i	InjectionPackInstinct	Pack Instinct Injection
+i	InjectionCorrosiveBite	Corrosive Bite Injection
+i	InjectionInfecting	Infectious Injection
+i	InjectionMetabolic	Metabolic Injection
+i	MutationCurative	Healing Mutation
+i	MutationHuntInstinct	Hunter’s Instinct Mutation
+i	MutationPackValor	Herd Instinct Mutation
+i	MutationGlowingIris	Glowing Iris Mutation
+i	MutationGoodHearing	Hypersensitive Hearing Mutation
+i	MutationTacticTearing	Bone Strength Mutation
+i	MutationChillingHowl	Vocal Cord Mutation
+i	MutationValorVoracity	Digestive Mutation
+i	MutationHungryBite	Hypothalamus Mutation
+i	MutationVitalizedCharge	Synapse Mutation
+i	MuscleStimulator	Muscle Stimulant
+i	WerewolfPartialRemedy	Partial Lycanthropic Remedy
+i	WerewolfRemedy	Lycanthropic Remedy
+c	Civil	Civilian
+c	CivilFarmer	Civilian
+c	SportPlayerStrength	Player
+c	SportPlayerDexterity	Player
+c	TavernCivil	Civilian
+c	E3Civil	Civilian
+c	Swordman	Swordsman
+c	MasteringSword	Swordsman
+c	Bowman	Archer
+c	BeastMaster	Beastmaster
+c	Skirmisher	Infantryman
+c	MasteringBow	Virtuoso
+c	Rogue	Ranger
+c	MasteringDagger	Demon
+c	MasteringPolearm	Standard Bearer
+c	Axeman	Warrior
+c	MasteringAxe	Hero
+c	MasteringMace	Titan
+c	Bully	Tyrant
+c	MasteringFist	Scourge
+c	Arbalist	Crossbowman
+c	ArbalistSpe01	Scorpion
+c	ArbalistSpe02	Gunner
+c	ArbalistSpe03	Cannoneer
+c	ArbalistSpe04	Machinist
+c	MasteringCrossbow	Engineer
+c	ThaumaturgeSpe01	Coordinator
+c	ThaumaturgeSpe02	Healer
+c	ThaumaturgeSpe04	Mixologist
+c	ThaumaturgeSpe03	Agitator
+c	MasteringThaumaturge	Fumigator
+c	Mobster	Hoodlum
+c	Scab	Scoundrel
+c	MischiefMaker	Wrongdoer
+c	RoughneckSoldier	Henchman
+c	Fireworks	Bomber
+c	RioterAxe	Henchman
+c	RioterMace	Raider
+c	RioterBow	Bomber
+c	RioterFist	Saboteur
+c	RioterPolearm	Renegade
+c	RioterDagger	Looter
+c	RioterLeader	Corporal
+c	Infantryman	Foot Soldier
+c	Phalange	Phalanx Soldier
+c	GuardCrossbow	Vigilante
+c	Spadassin	Duellist
+c	LegionCrossbow	Legate
+c	Hitman	Hired killer
+c	Abrader	Scraper
+c	Crewman	Crewmate
+c	Peacekeeper	Peacebearer
+c	Stipendiary	Hired goon
+c	Purgater	Redeemer
+c	InquisitionCrossbow	Exorcist
+c	Sleuth	Tracker
+c	Vate	Ovate
+c	Henchman	Mace-bearer
+c	AlazarCrossbow	Technologist
+c	Colosse	Colossus
+c	Sailor	Trimmer
+c	Swabber	Mariner
+c	Filibuster	Corsair
+c	PirateCrossbow	Shipwrecker
+c	Hersir	Haersir
+c	A2Sword2H	Squireling
+c	A2Crossbow	Squire
+c	A2Thaumaturge	Schoolmaster
+c	A2Mace	Vassal
+c	A2Axe2H	Liege
+c	A2Polearm	Gentleman
+c	A2Mace2H	Gallant Knight
+c	G3Axe	Sweeper
+c	G3Dagger	Message Bearer
+c	G3Crossbow	Crowd-Stopper
+c	G3Mace2H	Law enforcer
+c	G3Thaumaturge	Court Physician
+c	G3Sword	Petty Noble
+c	G3Sword2H	First-Born
+c	CapturableMerchant	Merchant
+c	Erudit	Scholar
+c	CelestiumConsole	Relic Console
+c	FoeWarHorseLight	Light Steed
+c	FoeWarHorseMedium	Striker Steed
+c	FoeWarHorseHeavy	Heavy Steed
+c	SnowWolf	Polar Wolf
+c	WolfFierce	Ferocious Wolf
+c	SnowAlpha	Polar Alpha
+c	BoarFierce	Ferocious Boar
+c	Mosquito	Cardinal Mosquito
+c	MosquitoFierce	Tiger Mosquito
+c	Swamoar	Crocswine
+c	BearFierce	Ferocious Bear
+c	SaurianAlpha	Dragon
+c	SaurianFierce	Ferocious Saurian
+c	Smilodon	Sabretooth
+c	SmilodonAlpha	Alpha Sabretooth
+c	SmilodonFierce	Ferocious Sabretooth
+c	CivilSylve	Civilian
+c	Werewolf	Lycanthrope
+c	WerewolfBear	Hypertrophied Lycanthrope
+c	TrackerBears	Bear
+c	GhostMoleRat	Ghost Mole-rat
+c	GhostSmilodon	Ghost Sabretooth
+c	BeastSpawnInfected	Infected Herald
+c	BeastSpawnLeader	Belligerent Herald
+c	BeastSpawnFamished	Famished Herald
+c	H2TheBeast	The Beast
+c	H2TheBeastRuin	The Beast
+c	BeastTrap	Elite Trap
+c	SeaSnake	Sea Serpent
+c	SeaTentacle	Tentacle
+c	RatNest	Plague-infected Outgrowth
+c	Matriarch	Broodmother
+c	Plagueridden	Plague-ridden
+c	Crawler	Creeper
+c	SnowCrawler	Snow Creeper
+c	SeaCrawler	Siren
+c	Molerat	Mole-rat
+c	CrawlerChampion	Creeper King
+c	Alexa	Alexa Grathan
+c	KaghalBoar	Kaghal's brother in arms
+c	KaghalWolf	Kaghal's brother in arms
+c	BionnZombie	Bionn
+c	Fenris	Fenris Dredd
+c	FenrisFleeing	Fenris Dredd
+c	PuzzleMan	Solvius, the Great Solveriser
+c	TrivetteRagnol	Trivetta Raniel
+c	ChristophGluck	Kristoff Kruppe
+c	FinalChampion1	Sergeant Ada
+c	FinalChampion2	Lieutenant Loderans
+c	FinalChampion3	Lieutenant Merin
+c	FinalChampion4	Captain Remacle
+c	Hiltrerd	Commander Hiltrerd
+c	Erymanthe	Erymanthos
+c	Sven	High Jarl Sven
+c	Kraven	Jarl Kraven
+c	Champion21	Jarl Valandi
+c	IR2Champion	Llyr
+c	Adelbarth	Adelbarth Adr Alazar
+c	E3ChampionInquisition	High Inquisitor Daphne
+c	E3ChampionLegion	Colonel Marcus
+c	AdelbarthRat	Adelbarth's Servant
+c	WerewolfOmega	Original Lycanthrope
+c	A2SettingEndCivil	Civilian
+c	GwennaHorse	Hulyss
+c	Whayne	Salaman
+c	WhayneHorse	Kahne
+c	WhayneNeutralUnit	Salaman's Squire
+c	WeeklyBountyLight	Fugitive
+c	WeeklyBountyMedium	Fugitive
+c	WeeklyBountyHeavy	Fugitive
+c	ArcherTower	Defence Tower
+c	MainFamilyBanner	Family Banner
+c	SecondaryFamilyBanner	Family Banner
+c	SettingHorseman	Knight of the Order
+c	WarHorse	Horse
+c	WarHorseLight	Light Steed
+c	WarHorseMedium	Striker Steed
+c	WarHorseHeavy	Heavy Steed
+c	SettingWarHorse	Horse
+c	Hussard	Hussar
+c	DarkKnight	Black Knight
+c	InsaneNoble	Mad Noble
+c	PitE1BossUnit	Venonce
+c	PitG1BossUnit	Merel
+c	PitS1BossUnit	Bayan
+c	PitH1BossUnit	Suelta
+c	PitG2BossUnit	Huybert
+c	Pit000	Jouster
+c	Pit010	Gladiator
+c	Pit011	Traitor
+c	Pit030	Brawler
+c	Pit031	Cheater
+c	Pit032	Hero
+c	Pit200	Stunner
+c	Pit201	Impaler
+c	Pit210	Butcher
+c	Pit211	Perjurer
+c	Pit212	Villain
+c	Pit220	Summoner
+c	Pit100	Fire Starter
+c	Pit101	Crook
+c	Pit110	Ogre
+c	Pit111	Enforcer
+c	Pit120	Reaper
+c	Pit121	Henchman
+c	Pit130	Scoundrel
+c	Pit131	Vandal
+c	Pit300	Skinner
+c	Pit302	Serpent
+c	Pit303	Debaucher
+c	Pit310	Ransacker
+c	Pit311	Robber
+c	Pit312	Smasher
+c	Pit320	Typhoon
+c	Pit321	Fence
+c	Pit330	Sadist
+c	Pit400	Shadow
+c	Pit401	Stooge
+c	Pit410	Fanatic
+c	Pit411	Whisperer
+c	Pit420	Backstabber
+c	Pit421	Strangler
+c	Pit430	Pyromaniac
+c	Pit431	Snitch
+c	Pit432	Raptor
+c	Pit230	Cleansing Rat
+c	PitRat	Plagued Rat
+c	PitPlagueRidden	Plague-ridden
+c	PitCrawler	Creeper
+c	PitMolerat	Mole-rat
+c	PitRecruit1	Slayer
+c	PitRecruit2	Berserker
+c	PitRecruit3	Destroyer
+c	PitRecruit4	Master at Arms
+c	PitRecruit5	Fighter
+c	PitRecruit6	Cutthroat
+c	PitRecruit7	Herald
+c	PitRecruit8	Infantryman
+t	Glouton	Glutton
+t	Pretending	Lazy
+t	Bootleg	Club-footed
+t	Sickly	Scrawny
+t	Slacker	Loafer
+t	Depressive	Depressed
+t	Alcoholic	Drunkard
+t	Robust	Brawny
+t	Worker	Hard-working
+t	Smart	Clever
+t	Fast	Quick
+t	HardSkin	Thick-skinned
+t	Laborious	Stocky
+t	Colossus	Giant
+t	Vivid	Lively
+t	ShieldLover	Shield connoisseur
+t	EyesBack	Eyes in the back of their head
+t	LeaderSoul	Natural Born Leader
+t	Enduring	Tough
+t	Opportunist	Opportunistic
+t	EagleEyed	Eagle Eye
+t	Humanist	Altruistic
+t	Nyctalope	Night vision
+t	Squinting	Cross-Eyed
+t	BadLoser	Sore Loser
+t	Camaraderie	Comrade
+t	Savior	Saviour
+t	ImaginativeTinker	Crafty Tinkerer
+t	Addict	Addicted
+t	Destroyer	Demolisher
+t	Sniper	Sharpshooter
+t	SkelmarHate	Skelmar Slayer
+t	NimbleFoot	Fleet of Foot
+t	HeavySleep	Heavy Sleeper
+t	BoarRaised	Raised by Boars
+t	Lone	Solitary
+t	Coward	Cowardly
+t	RawFood	Raw Eater
+t	GosenbergLover	Gosenberg Enthusiast
+t	AlazarLover	Alazar Enthusiast
+t	EdoranLover	Edoran Enthusiast
+t	HaragLover	Harag Enthusiast
+t	Heartless	Ruthless
+t	Intrepid	Audacious
+t	Gourmand	Big Eater
+t	Methodic	Methodical
+t	HotTempered	Blood Rush
+t	Tamer	Beastmaster
+t	TwoHandedSpecialist	Tormentor
+t	OneHandedSpecialist	Duellist
+t	Bellicose	Warmonger
+t	Trader	Broker
+t	Incongruous	Malefactor
+t	Educated	Knowledgeable
+t	Depressed	Dejected
+t	Watching	Guard Duty
+t	Protected	Second Line
+t	RiskPremium	Risk Bonus
+t	Relationship	Couple
+t	AnimalOwner	Owner
+t	Unwavering	Immovable
+t	Cold	Angry
+t	Horsy	Like a Horse
+t	Spendthrift	Big spender
+t	GreatVitality	Enhanced Vitality
+t	Freed	Freed Prisoner
+t	Cautious	Reckless
+t	Collector	Cautious
+t	EnemyBurned	Mortal Enemy
+t	Sociopathe	Sociopath
+t	Werewolf	Lycanthrope
+t	WerewolfEasyTransform	Lupine Enthusiast
+t	Agoraphobic	Agoraphobia
+t	LycanLiker	Lycophilia
+t	LycanHater	Lycophobia
+t	Nyctophobic	Nyctophobia
+t	TrainingMastery	Assiduous
+t	ArenaMaster	Arena Champion
+t	PrisonerGuard	Torturer
+t	NewPony	Sturdy
+t	BetterLaunder	Secretive
+t	TavernSleeper	Pampered Tastes
+t	Twin	Fated Twin
+t	RobustHorse	Robust
+t	Volatile	Quick Start
+t	WarmUp	Warmup
+t	VigorousHorse	Vigorous
+t	AgileHorse	Nimble
+t	TenaciousHorse	Tenacious
+t	SkillfulHorse	Steady
+t	HorseCharismatic	Charismatic
+t	ToughLeather	Thick-Skinned
+t	Breathless	Out of Breath
+t	Unpredictable	Indecisive
+t	HorseCarnivorous	Carnivorous
+t	Capricious	Temperamental
+t	Lumbering	Heavy
+t	Afflicted	Overwhelmed
+t	HorseGlouton	Gluttonous Steed
+t	HorseAlcohol	Drunken Steed
+t	BoldHero	Bold Heroics
+t	FreeSpirit	Unchained Heart
+t	MythicalConstitution	Legendary Constitution
+t	ExceptionalPhysique	Extraordinary Physique
+t	MiraculousCicatrisation	Healing Factor
+t	MiraculousRegeneration	Regeneration Factor
+t	Fierce	Feral
+t	Maneater	Man-Eater
+t	AncientMistery	Ancient Mystery
+t	PersCompassionate	Empathetic
+t	PersAggressive	Aggressive
+t	PersPragmatic	Pragmatic
+t	PersOptimist	Optimistic
+t	HelethEnemy	Heleth's Enemy
+t	GunbaldEnemy	Gunbald's Enemy
+t	HelethSoulmate	Heleth's Soulmate
+t	GunbaldSoulmate	Gunbald's Soulmate
+t	FreeFromHeleth	Heleth's Ex
+t	FreeFromGunbald	Gunbald's Ex
+t	RogueApothecary	Wandering Apothecary
+t	BardBorn	Natural-Born Bard
+t	WarBard	Bard of War
+t	PeopleProtector	People's Protector
+t	SonOfTrader	Broker's Son
+t	FormerIncompetent	Former Good-for-Nothing
+t	Orthodoxe	Orthodox Believer
+t	Apostat	Apostate
+t	LuckyBandit	Lucky Devil
+t	ReformedCharacter	Reformed Criminal
+t	PeopleHero	Hero of the People
+t	MasterExterminator	Chief Exterminator
+t	SisbertBereaved	Bereaved
+t	BaneOfSeas	Scourge of the Seas
+t	DeadDrunk	Liquid Courage
+t	DeathDefying	Cheating Death
+t	EsmaSecond	Esma's Right Hand
+t	EsmaDamnedSoul	Esma's Damned Soul
+t	Bitter	Vicious
+t	CareerChange	Career-Minded
+t	OrderKnight	Knight of the Order
+t	Fisherman	Angler
+t	Trapper	Huntsman
+t	Pilot	Helmsman
+t	Watchman	Lookout
+t	OarsmenChief	Drummer
+t	CrewFisherman	Fisherman
+t	Inkeeper	Tavern Keeper
+t	TavernGuard	Bouncer
+t	TavernUnassigned	Unassigned
+t	TavernInkeeperStrength	Robust Service
+t	TavernInkeeperDexterity	Thoughtful Service
+t	TavernInkeeperMovement	Effectiveness
+t	TavernInkeeperConstitution	Imposing Presence
+t	TavernInkeeperTransport	Loaded Trays
+t	TavernInkeeperWillpower	Negotiation
+t	TavernCharism	Charisma
+t	TavernMaitreDhotel	Butler
+t	TavernBouncer	Bouncer
+t	TavernArtisan	Artisan
+t	TavernMC	Entertainer
+t	TavernGuardStrength	Muscle
+t	TavernGuardDexterity	De-escalation
+t	TavernGuardMovement	Cleaner
+t	TavernGuardConstitution	Thick-skinned
+t	TavernGuardTransport	Stretcher Bearer
+t	TavernGuardWillpower	Persuasion
+t	TavernReinforcements	Reinforcements
+t	TavernManipulator	Smooth Talker
+t	TavernAgitator	Agitator
+t	TavernPrestance	Presence
+t	TavernTip	Gratuity
+t	TavernBoar	Mascot
+t	TavernWolf	Watchdog
+t	TavernBear	Colossal Stature
+t	TavernSaurian	Exotic Curiosity
+t	TavernMosquito	Buzzing
+t	TavernRat	Vermin
+t	TavernHorse	Muse
+t	TavernBrewerStrength	Steady Hand
+t	TavernBrewerDexterity	Knowhow
+t	TavernSpeed	Alacrity
+t	TavernConstancy	Consistency
+t	TavernPatience	Patience
+t	TavernChemist	Chemist
+t	TavernVersatility	Versatility
+t	TavernCookStrength	Big Batches
+t	TavernCookDexterity	Mastery
+t	TavernBaker	Pastry Chef
+t	TavernButcher	Butcher
+t	TavernSaucier	Saucier
+t	TavernChef	Chef
+t	TavernJackOfAllTrades	Jack-of-all-trades
+t	TavernBardStrength	Vigorous Game
+t	TavernBardDexterity	Delicate Game
+t	TavernCelebrity	Celebrity
+t	TavernEncouragement	Encouragement
+t	TavernAppeasement	Ease Tensions
+t	TavernTalent	Exceptional Talent
+t	TavernOrchestra	Orchestra
+t	TavernThiefStrength	Perseverance
+t	TavernThiefDexterity	Discretion
+t	TavernConnoisseur	Connoisseur
+t	TavernTraveler	Traveller
+t	TavernSmoothTalker	Silver Tongue
+t	TavernAmability	Cordiality
+t	TavernPrudence	Caution
+t	TavernPrisoner	Prisoner
+t	TavernPlague	Plague-ridden

@@ -111,7 +111,18 @@ pub const NAME_LOOKUPS: &[(&str, &str, &[(&str, &str, &str)])] = &[(
         ("/MyObjectBuilder_Checkpoint/Identities/MyObjectBuilder_Identity", "/IdentityId", "/DisplayName"),
         ("/MyObjectBuilder_Checkpoint/Factions/Factions/MyObjectBuilder_Faction", "/FactionId", "/Name"),
     ],
+), (
+    // Asterigos keeps an item's number and its name in two lists under the same key.
+    ASTERIGOS,
+    "/SaveGameDataBase/=?GroupName=Internal_PlayerItem_StackCount/Data",
+    &[("/SaveGameDataBase/=?GroupName=Internal_PlayerItem_DataName/Data", "/Key", "/Value")],
+), (
+    ASTERIGOS,
+    "/SaveGameDataBase/=?GroupName=Internal_StorageItem_StackCount/Data",
+    &[("/SaveGameDataBase/=?GroupName=Internal_StorageItem_DataName/Data", "/Key", "/Value")],
 )];
+
+const ASTERIGOS: &str = "Asterigos: Curse of the Stars";
 
 /// `ron_gas_barricadedsuspects_core` is the gas station in the Barricaded Suspects mode.
 fn ready_or_not_mission(id: &str) -> Option<String> {

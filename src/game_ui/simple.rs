@@ -220,7 +220,8 @@ static HASH_KEYS: [&str; 2] = ["_Hash", "Hash"];
 ///   `SaveGuid`) is that name or number; `=?name=value` looks at the field `name` instead.
 ///   On an object `=?name=value` stays where it is, and leads nowhere when the field differs.
 /// - `$`: the last entry (a save that keeps every finished day). An XML list of one reads as
-///   the entry itself, so on an object the step is skipped.
+///   the entry itself, so on an object the step is skipped. `$?name` is the last entry that
+///   holds `name` (`$?a~1b`: `b` inside its `a`), for a save that notes only what changed.
 /// - `+1`: the entry after the one just found (`/=?key=gold/+1` in a list that puts a name and
 ///   its number in two entries).
 /// - `**`: the first object at any depth below (depth first, in file order) that holds the
@@ -229,7 +230,7 @@ static HASH_KEYS: [&str; 2] = ["_Hash", "Hash"];
 ///   nesting differ between games, versions and saves; a field with a distinctive name is
 ///   found wherever it is.
 pub fn resolve(root: &Value, p: &str) -> String {
-    if !p.contains("/@") && !p.contains("/=") && !p.contains("/**/") && !p.contains("/^") && !p.contains("/$/") && !p.ends_with("/$") {
+    if !p.contains("/@") && !p.contains("/=") && !p.contains("/**/") && !p.contains("/^") && !p.contains("/$/") && !p.contains("/$?") && !p.ends_with("/$") {
         return p.to_string();
     }
     if p.contains("/**/") {
@@ -302,6 +303,13 @@ fn resolve_steps(root: &Value, p: &str) -> String {
                 0 => return "/\u{0}no such entry".to_string(),
                 n => (n - 1).to_string(),
             },
+            (None, Some(Value::Array(a))) if seg.starts_with("$?") => {
+                let holds = format!("/{}", seg[2..].replace("~1", "/"));
+                match a.iter().rposition(|e| e.pointer(&holds).is_some()) {
+                    Some(i) => i.to_string(),
+                    None => return "/\u{0}no such entry".to_string(),
+                }
+            }
             (Some(h), Some(Value::Array(a))) => match a.iter().position(|e| HASH_KEYS.iter().any(|k| e.get(*k).and_then(Value::as_u64) == Some(h))) {
                 Some(i) => i.to_string(),
                 None => return "/\u{0}no such entry".to_string(),
@@ -2040,6 +2048,9 @@ pub(crate) mod tests {
         assert_eq!(resolve(&one, "/days/$/cash"), "/days/cash");
         assert!(json!({"days": []}).pointer(&resolve(&json!({"days": []}), "/days/$/cash")).is_none());
         assert_eq!(resolve(&json!({"$type": 1}), "/$type"), "/$type");
+        let log = json!({"log": [{"d": {"a": 1}}, {"d": {"a": 2, "b": 5}}, {"d": {"c": 3}}]});
+        assert_eq!(resolve(&log, "/log/$?d~1a/d/a"), "/log/1/d/a");
+        assert!(log.pointer(&resolve(&log, "/log/$?d~1z/d/z")).is_none());
     }
 
     /// Resident Evil 2 names its items ("id -1") and weapons ("0 id"); an id without a name

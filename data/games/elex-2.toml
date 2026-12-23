@@ -1,0 +1,27 @@
+name = "ELEX II"
+tab = "Jax"
+accent = [70, 160, 170]
+kind = "ELEX II save"
+markers = ["/Hero/Experience"]
+subtitle = '''SaveData_<number>.save in %USERPROFILE%\Saved Games\ELEX2\SaveGames. Elexit, experience, points to spend, Cold and the five attributes, without the bonuses of what Jax wears. Close the game first.'''
+tiles = [["Elexit", "/Hero/Elexit"], ["Learning points", "/Hero/Learning points"], ["Attribute points", "/Hero/Attribute points"]]
+
+[[sections]]
+title = "Jax"
+rows = [
+    ["Elexit", "/Hero/Elexit"],
+    ["Experience", "/Hero/Experience"],
+    ["Attribute points", "/Hero/Attribute points"],
+    ["Learning points", "/Hero/Learning points"],
+    ["Cold", "/Hero/Cold"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Strength", "/Attributes/Strength"],
+    ["Constitution", "/Attributes/Constitution"],
+    ["Dexterity", "/Attributes/Dexterity"],
+    ["Intelligence", "/Attributes/Intelligence"],
+    ["Cunning", "/Attributes/Cunning"],
+]

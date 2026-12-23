@@ -1353,4 +1353,86 @@ fn runs_of_edits_hold() {
     crate::edit_fuzz::edits_hold("sample", &sample(), 30);
     crate::edit_fuzz::edits_hold("sample5", &sample5(), 30);
     crate::edit_fuzz::edits_hold("tt_save", &tt_save(76, 4), 30);
+    crate::edit_fuzz::edits_hold("nested", &nested(), 30);
+    crate::edit_fuzz::edits_hold("banishers", &banishers(), 30);
+    crate::edit_fuzz::edits_hold("tempest", &tempest(), 30);
+}
+
+/// Alaskan Road Truckers: whole objects kept as byte arrays, and plain bytes beside them.
+fn nested() -> Vec<u8> {
+    let mut d = b"GVAS".to_vec();
+    d.extend(2i32.to_le_bytes());
+    d.extend(522i32.to_le_bytes());
+    d.extend([4, 0, 27, 0, 2, 0, 1, 2, 3, 4]);
+    d.extend(fs("++UE4+Release-4.27"));
+    d.extend(3i32.to_le_bytes());
+    d.extend(0i32.to_le_bytes());
+    d.extend(fs("/Script/ATS.ATSSaveGame"));
+    let object = [prop("Money", "IntProperty", &[], &250i32.to_le_bytes(), false), prop("Name", "StrProperty", &[], &fs("Ada"), false), fs("None"), vec![0; 4]].concat();
+    // It starts like a list and breaks off, so it stays bytes.
+    let broken = [prop("Money", "IntProperty", &[], &250i32.to_le_bytes(), false), vec![9; 12]].concat();
+    for (name, body) in [("Player", object), ("Other", broken), ("Raw", vec![1, 2, 3])] {
+        let list = [&(body.len() as u32).to_le_bytes()[..], &body].concat();
+        d.extend(prop(name, "ArrayProperty", &fs("ByteProperty"), &list, false));
+    }
+    d.extend(fs("None"));
+    d.extend(0i32.to_le_bytes());
+    d
+}
+
+#[test]
+fn objects_in_byte_arrays_are_read() {
+    let d = nested();
+    let mut t = parse(&d).unwrap();
+    assert_eq!(t.view["Player"], json!({"Money": 250, "Name": "Ada"}));
+    assert!(!t.view["Other"].is_object());
+    assert_eq!(t.to_bytes().unwrap(), d);
+    t.set("/Player/Money", json!(9000)).unwrap();
+    t.set("/Player/Name", json!("Ada Lovelace")).unwrap();
+    let out = t.to_bytes().unwrap();
+    let back = parse(&out).unwrap();
+    assert_eq!(out.len(), d.len() + 9);
+    assert_eq!(back.view, t.view);
+}
+
+fn banishers() -> Vec<u8> {
+    let props = [prop("Money", "IntProperty", &[], &70i32.to_le_bytes(), false), prop("Name", "StrProperty", &[], &fs("Red"), false), fs("None")].concat();
+    [b"@DNESAV@\x04\0\0\0\0\0\0\0".to_vec(), fs("Slot"), vec![1, 0, 0, 0], fs("5.0.3-0+++UE5"), props, vec![0; 4]].concat()
+}
+
+fn tempest() -> Vec<u8> {
+    let mut d = b"GDVS\x01\0\0\0".to_vec();
+    d.extend([0; 8]);
+    d.extend([5, 0, 4, 0, 4, 0, 1, 2, 3, 4]);
+    d.extend(fs("UE5"));
+    d.extend(3i32.to_le_bytes());
+    d.extend(1i32.to_le_bytes());
+    d.extend([7; 20]);
+    d.extend(fs("/Script/Tempest.TempestProfile"));
+    let props = [vec![0], prop5("Credits", tn("IntProperty", &[]), 0, &70i32.to_le_bytes()), prop5("Name", tn("StrProperty", &[]), 0, &fs("Red")), prop5("Map", tn("ObjectProperty", &[]), 0, &[fs("/Game/One.One"), vec![0]].concat()), fs("None"), vec![0; 4]].concat();
+    d.extend((props.len() as u32).to_le_bytes());
+    d.extend(props);
+    d.extend([0; 4]);
+    d
+}
+
+#[test]
+fn saves_with_a_head_of_their_own() {
+    for (d, kind, number) in [(banishers(), "Unreal Engine save (Slot)", "/Money"), (tempest(), "Unreal Engine save (TempestProfile)", "/Credits")] {
+        let mut t = parse_headed(&d).unwrap();
+        assert_eq!((t.kind_name.as_str(), t.view.pointer(number)), (kind, Some(&json!(70))));
+        assert_eq!(t.to_bytes().unwrap(), d);
+        assert_eq!(t.view.get("Map").and_then(Value::as_str), (number == "/Credits").then_some("/Game/One.One"));
+        t.set(number, json!(12_345)).unwrap();
+        t.set("/Name", json!("Red mac Raith")).unwrap();
+        let out = t.to_bytes().unwrap();
+        assert_eq!(out.len(), d.len() + 10);
+        assert_eq!(parse_headed(&out).unwrap().view, t.view);
+        for i in 0..d.len() {
+            assert!(parse_headed(&d[..i]).is_err());
+            let mut bad = d.clone();
+            bad[i] ^= 0x41;
+            let _ = parse_headed(&bad);
+        }
+    }
 }

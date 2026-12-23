@@ -151,6 +151,8 @@ pub enum Layer {
     Lotf(fmt::lotf::Packed),
     /// Crime Boss: Rockay City: JSON in a zlib stream inside an Unreal save.
     CrimeBoss(fmt::crime_boss::Packed),
+    CoralIsland(fmt::coral_island::Packed),
+    CashCleaner(fmt::cash_cleaner::Packed),
     Wuchang(fmt::wuchang::Packed),
     /// Lost Eidolons: JSON whose CRC-32 is in the file's name, so it stays the same.
     KeptCrc(fmt::kept_crc::Packed),
@@ -564,6 +566,8 @@ impl Layer {
             Layer::SaveZlib => "SAVE header with zlib".into(),
             Layer::Prey(_) => "Prey save (RC4, zlib chunks, MD5 written again)".into(),
             Layer::CrimeBoss(_) => "Unreal Engine save with packed JSON".into(),
+            Layer::CoralIsland(_) => "Unreal Engine save packed inside another".into(),
+            Layer::CashCleaner(_) => "Unreal Engine save packed twice".into(),
             Layer::Wuchang(_) => "packed Unreal archive with JSON".into(),
             Layer::KeptCrc(_) => "text that keeps its CRC-32".into(),
             Layer::Lotf(_) => "Lords of the Fallen save (zlib chunks, CRC-32 written again)".into(),
@@ -1527,6 +1531,8 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Prey(p) => fmt::prey::close(p, &data)?,
         Layer::Lotf(p) => fmt::lotf::close(p, &data)?,
         Layer::CrimeBoss(p) => fmt::crime_boss::close(p, &data)?,
+        Layer::CoralIsland(p) => fmt::coral_island::close(p, &data)?,
+        Layer::CashCleaner(p) => fmt::cash_cleaner::close(p, &data)?,
         Layer::Wuchang(p) => fmt::wuchang::close(p, &data)?,
         Layer::KeptCrc(p) => fmt::kept_crc::close(p, &data),
         Layer::SizedZlib => {
@@ -2162,6 +2168,12 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         if let Some((p, inner)) = fmt::crime_boss::open(data) {
             return Some((Layer::CrimeBoss(p), inner));
         }
+        if let Some((p, inner)) = fmt::coral_island::open(data) {
+            return Some((Layer::CoralIsland(p), inner));
+        }
+    }
+    if let Some((p, inner)) = fmt::cash_cleaner::open(data) {
+        return Some((Layer::CashCleaner(p), inner));
     }
     if let Some((p, inner)) = fmt::kept_crc::open(data) {
         return Some((Layer::KeptCrc(p), inner));

@@ -1,0 +1,14 @@
+name = "Gold Mining Simulator"
+tab = "Claim"
+accent = [220, 180, 60]
+kind = "XML"
+markers = ["/XmlData/GameObjects/GameObject/=?@Name=GameManager/Components/Component/=?@Name=GoldDigger.GameStateManager/Keys/Key/=?@Key=Cash/FloatValue", "/XmlData/GameObjects/GameObject/=?@Name=GameManager/Components/Component/=?@Name=GoldDigger.GameStateManager/Keys/Key/=?@Key=Gold/FloatValue"]
+subtitle = '''CheckpointData.sav in the folder of your save, in %USERPROFILE%\AppData\LocalLow\CodeHorizon. Your cash and gold. Close the game first.'''
+tiles = [["Cash", "/XmlData/GameObjects/GameObject/=?@Name=GameManager/Components/Component/=?@Name=GoldDigger.GameStateManager/Keys/Key/=?@Key=Cash/FloatValue"], ["Gold", "/XmlData/GameObjects/GameObject/=?@Name=GameManager/Components/Component/=?@Name=GoldDigger.GameStateManager/Keys/Key/=?@Key=Gold/FloatValue"]]
+
+[[sections]]
+title = "Claim"
+rows = [
+    ["Cash", "/XmlData/GameObjects/GameObject/=?@Name=GameManager/Components/Component/=?@Name=GoldDigger.GameStateManager/Keys/Key/=?@Key=Cash/FloatValue"],
+    ["Gold", "/XmlData/GameObjects/GameObject/=?@Name=GameManager/Components/Component/=?@Name=GoldDigger.GameStateManager/Keys/Key/=?@Key=Gold/FloatValue"],
+]

@@ -66372,6 +66372,447 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, expe
 Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
 = Oyun ekranı: lucre ile kahramanın, yoldaşın ve evcil hayvanın seviyesi, deneyimi, HP ve özellikleri
 
+<number>.msav or sector-<planet>-<number>.msav in %APPDATA%\\Mindustry\\saves, or in the saves folder of the Steam version. The items your team's core holds. A core keeps no more of an item than it has room for. Close the game first.
+= %APPDATA%\\Mindustry\\saves içindeki veya Steam sürümünün saves klasöründeki <number>.msav ya da sector-<planet>-<number>.msav. Takımınızın çekirdeğindeki eşyalar. Çekirdek, bir eşyadan alabileceğinden fazlasını tutmaz. Önce oyunu kapatın.
+
+<profile>.profile in %LOCALAPPDATA%\\Tempest\\Saved\\SaveGames. Which missions of the campaign played last are open and finished, and how many resets of doctrines and equipment each has used. Close the game first.
+= %LOCALAPPDATA%\\Tempest\\Saved\\SaveGames içindeki <profile>.profile. Son oynanan seferin hangi görevlerinin açık ve bitmiş olduğu ile her birinde kaç doktrin ve ekipman sıfırlaması kullanıldığı. Önce oyunu kapatın.
+
+Alarm raised
+= Alarm verildi
+
+All enemies killed
+= Tüm düşmanlar öldürüldü
+
+Arcade tickets
+= Atari salonu biletleri
+
+Attribute bonuses
+= Özellik bonusları
+
+BNS<date>.sav in %LOCALAPPDATA%\\Banishers Ghosts of New Eden\\Saved\\SaveGames. Gold, witch coins, experience, skill points and materials. A value you have none of yet is not in the save, so it is not shown. Close the game first.
+= %LOCALAPPDATA%\\Banishers Ghosts of New Eden\\Saved\\SaveGames içindeki BNS<date>.sav. Altın, cadı paraları, deneyim, yetenek puanları ve malzemeler. Henüz sahip olmadıklarınız kayıtta yer almaz, bu yüzden gösterilmez. Önce oyunu kapatın.
+
+Bachglotz
+= Bachglotz
+
+Bank (mk)
+= Banka (mk)
+
+Benny
+= Benny
+
+Blood elixirs
+= Kan iksirleri
+
+Blood elixirs (Fabien)
+= Kan iksirleri (Fabien)
+
+Boss remains
+= Patron kalıntıları
+
+Brujah elixirs
+= Brujah iksirleri
+
+Cabinet
+= Dolap
+
+CheckpointData.sav in the folder of your save, in %USERPROFILE%\\AppData\\LocalLow\\CodeHorizon. Your cash and gold. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\CodeHorizon altındaki kayıt klasörünüzdeki CheckpointData.sav. Paranız ve altınınız. Önce oyunu kapatın.
+
+Choleric
+= Kolerik
+
+Cigarettes
+= Sigaralar
+
+Claim
+= Maden sahası
+
+Coin piles
+= Para yığınları
+
+Condition (1 is new)
+= Durum (1 yeni demek)
+
+Construction materials
+= İnşaat malzemeleri
+
+Core items
+= Çekirdekteki eşyalar
+
+Corpse remains
+= Ceset kalıntıları
+
+Coupé
+= Coupé
+
+DailySave_<number>.sav from %LOCALAPPDATA%\\ProjectCoral\\Saved\\SaveGames, or a SaveBackup file from its Backup folder. Coins, merits, stamina, health, masteries, friendships and the backpack. Close the game first.
+= %LOCALAPPDATA%\\ProjectCoral\\Saved\\SaveGames içindeki DailySave_<number>.sav. Backup klasöründeki bir SaveBackup dosyası da olur. Paralar, liyakat puanları, dayanıklılık, sağlık, ustalıklar, dostluklar ve sırt çantası. Önce oyunu kapatın.
+
+Discovery
+= Keşif
+
+Dispatcher
+= Operatör
+
+Dispatcher rank
+= Operatör rütbesi
+
+Doctrine resets used
+= Kullanılan doktrin sıfırlamaları
+
+Elexit
+= Elexit
+
+Elite gems
+= Seçkin mücevherler
+
+Equipment resets used
+= Kullanılan ekipman sıfırlamaları
+
+Every trap used
+= Tüm tuzaklar kullanıldı
+
+Fabien
+= Fabien
+
+Fame experience
+= Ün deneyimi
+
+Farmer
+= Çiftçi
+
+Flambae
+= Flambae
+
+Fuel (1 is full)
+= Yakıt (1 dolu demek)
+
+Game screen: Elexit, experience, attribute and learning points, Cold and the five attributes
+= Oyun ekranı: elexit, deneyim, özellik ve öğrenme puanları, soğukluk ve beş özellik
+
+Game screen: PMP and Nilin's health
+= Oyun ekranı: PMP ve Nilin'in sağlığı
+
+Game screen: Stardust, level, attributes and points, and the number of every item carried or stored
+= Oyun ekranı: yıldız tozu, seviye, özellikler ve puanlar ile taşınan veya saklanan her eşyanın sayısı
+
+Game screen: ability points, experience, resonance, elixirs and relationships
+= Oyun ekranı: yetenek puanları, deneyim, rezonans, iksirler ve ilişkiler
+
+Game screen: cash and gold
+= Oyun ekranı: para ve altın
+
+Game screen: coins, merits, stamina, health, masteries, friendships and the backpack
+= Oyun ekranı: paralar, liyakat puanları, dayanıklılık, sağlık, ustalıklar, dostluklar ve sırt çantası
+
+Game screen: crypto, reputation level and reputation points
+= Oyun ekranı: kripto para, itibar seviyesi ve itibar puanları
+
+Game screen: each hero's level, experience, skill points and stats, your dispatcher rank and hacking lives
+= Oyun ekranı: her kahramanın seviyesi, deneyimi, yetenek puanları ve değerleri, operatör rütbeniz ve hack canları
+
+Game screen: gold, glory, soul and seven attributes
+= Oyun ekranı: altın, şan, ruh ve yedi özellik
+
+Game screen: gold, witch coins, experience, skill points and materials
+= Oyun ekranı: altın, cadı paraları, deneyim, yetenek puanları ve malzemeler
+
+Game screen: krowns, influence, happiness, valour points, companions, professions, paths, gear and items
+= Oyun ekranı: krowns, etki, mutluluk, yiğitlik puanları, yoldaşlar, meslekler, yollar, ekipman ve eşyalar
+
+Game screen: money, bank account, hunger, thirst, fatigue, bills and fuel
+= Oyun ekranı: para, banka hesabı, açlık, susuzluk, yorgunluk, faturalar ve yakıt
+
+Game screen: money, loan, reputation, levels and skill points, hunger, sleep and warmth, each truck's fuel and what you carry
+= Oyun ekranı: para, kredi, itibar, seviyeler ve yetenek puanları, açlık, uyku ve sıcaklık, her kamyonun yakıtı ve taşıdıklarınız
+
+Game screen: the best time and the feats of every finished mission
+= Oyun ekranı: biten her görevin en iyi süresi ve başarıları
+
+Game screen: the company's money and fame, and the level and experience of each player
+= Oyun ekranı: şirketin parası ve ünü ile her oyuncunun seviyesi ve deneyimi
+
+Game screen: the items your team's core holds
+= Oyun ekranı: takımınızın çekirdeğindeki eşyalar
+
+Game screen: the worth of the piles of coins lying in the world, and the fuel and dirt of your vehicles
+= Oyun ekranı: dünyada duran para yığınlarının değeri ile araçlarınızın yakıtı ve kiri
+
+Game screen: which campaign missions are open and finished, and the resets of doctrines and equipment used
+= Oyun ekranı: hangi sefer görevlerinin açık ve bitmiş olduğu ile kullanılan doktrin ve ekipman sıfırlamaları
+
+Gifts this week
+= Bu haftaki hediyeler
+
+Gifu
+= Gifu
+
+Golem
+= Golem
+
+Hacking lives
+= Hack canları
+
+Health elixirs
+= Sağlık iksirleri
+
+Heart points
+= Kalp puanları
+
+Hilda
+= Hilda
+
+Home electricity
+= Ev elektriği
+
+HydroSave<number>.sav from %LOCALAPPDATA%\\Mining\\Saved\\SaveGames. The worth of the piles of coins lying in the world, and the fuel and dirt of your vehicles. Close the game first.
+= %LOCALAPPDATA%\\Mining\\Saved\\SaveGames içindeki HydroSave<number>.sav. Dünyada duran para yığınlarının değeri ile araçlarınızın yakıtı ve kiri. Önce oyunu kapatın.
+
+Invisigal
+= Invisigal
+
+Jax
+= Jax
+
+Katsumi
+= Katsumi
+
+Krowns
+= Krowns
+
+Lead
+= Kurşun
+
+Level.sav in the folder named after your town in %LOCALAPPDATA%\\ContractVille\\Saved\\SaveGames. The money and fame of the company, and the level and experience of its players. Close the game first.
+= %LOCALAPPDATA%\\ContractVille\\Saved\\SaveGames altında kasabanızın adını taşıyan klasördeki Level.sav. Şirketin parası ve ünü ile oyuncularının seviyesi ve deneyimi. Önce oyunu kapatın.
+
+Lou
+= Lou
+
+MainSave[<number>].sav from %USERPROFILE%\\Saved Games\\AcmeGS\\Asterigos\\Saved\\SaveGames. Stardust, level, attributes, points and the number of every item carried or stored. The game keeps its numbers as text, so type digits only. Close the game first.
+= %USERPROFILE%\\Saved Games\\AcmeGS\\Asterigos\\Saved\\SaveGames içindeki MainSave[<number>].sav. Yıldız tozu, seviye, özellikler, puanlar ve taşınan veya saklanan her eşyanın sayısı. Oyun sayılarını metin olarak tutar, bu yüzden yalnızca rakam yazın. Önce oyunu kapatın.
+
+Malevola
+= Malevola
+
+Materials: region 1
+= Malzemeler: 1. bölge
+
+Materials: region 2
+= Malzemeler: 2. bölge
+
+Materials: region 3
+= Malzemeler: 3. bölge
+
+Materials: region 5
+= Malzemeler: 5. bölge
+
+Maxx
+= Maxx
+
+Mechanic experience
+= Tamirci deneyimi
+
+Mechanic level
+= Tamirci seviyesi
+
+Mechanic skill points
+= Tamirci yetenek puanları
+
+Melancholic
+= Melankolik
+
+Merits
+= Liyakat puanları
+
+Mnesist memories found
+= Bulunan Mnesist anıları
+
+Mushroom 1
+= Mantar 1
+
+Mushroom 2
+= Mantar 2
+
+Nest silt
+= Yuva balçığı
+
+New home electricity
+= Yeni evin elektriği
+
+Nilin
+= Nilin
+
+No enemy killed
+= Hiç düşman öldürülmedi
+
+Open savefile.txt in %USERPROFILE%\\AppData\\LocalLow\\Amistech\\My Winter Car. Money is in marks. The needs run from 0 (fine) to 100 (passing out). Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Amistech\\My Winter Car içindeki savefile.txt. Para birimi marktır. İhtiyaçlar 0 (iyi) ile 100 (bayılma) arasındadır. Önce oyunu kapatın.
+
+Ore 1
+= Cevher 1
+
+Ore 2
+= Cevher 2
+
+PMP
+= PMP
+
+Paths
+= Yollar
+
+Phenomaman
+= Phenomaman
+
+Phoenix Up ready
+= Phoenix Up hazır
+
+Phone 1
+= Telefon 1
+
+Phone 2
+= Telefon 2
+
+Phyre
+= Phyre
+
+Pile {0}
+= Yığın {0}
+
+Pit fame
+= Arena ünü
+
+Plant 1
+= Bitki 1
+
+Plant 2
+= Bitki 2
+
+Player experience
+= Oyuncu deneyimi
+
+Player skill points
+= Oyuncu yetenek puanları
+
+PlayerDataSlot<number>.sav in %LOCALAPPDATA%\\CashCleanerSimulator\\Saved\\SaveGames. Your crypto and reputation. The cash lying in the building is not changed. Close the game first.
+= %LOCALAPPDATA%\\CashCleanerSimulator\\Saved\\SaveGames içindeki PlayerDataSlot<number>.sav. Kripto paranız ve itibarınız. Binada duran nakit para değiştirilmez. Önce oyunu kapatın.
+
+Punch Up
+= Punch Up
+
+Rank progress
+= Rütbe ilerlemesi
+
+Rare materials
+= Nadir malzemeler
+
+Red and Antea
+= Red ve Antea
+
+Rent owed
+= Ödenmemiş kira
+
+Resonance
+= Rezonans
+
+Ryong
+= Ryong
+
+Sanguine
+= Sangvinik
+
+Save<number>.sav from the profile folder in %LOCALAPPDATA%\\ATS\\Saved\\SaveGames. Money, loan, reputation, levels, skill points, needs, the trucks and what you carry. Close the game first.
+= %LOCALAPPDATA%\\ATS\\Saved\\SaveGames altındaki profil klasöründeki Save<number>.sav. Para, kredi, itibar, seviyeler, yetenek puanları, ihtiyaçlar, kamyonlar ve taşıdıklarınız. Önce oyunu kapatın.
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\ELEX2\\SaveGames. Elexit, experience, points to spend, Cold and the five attributes, without the bonuses of what Jax wears. Close the game first.
+= %USERPROFILE%\\Saved Games\\ELEX2\\SaveGames içindeki SaveData_<number>.save. Elexit, deneyim, harcanacak puanlar, soğukluk ve beş özellik; Jax'ın giydiklerinin bonusları hariç. Önce oyunu kapatın.
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\ELEX\\SaveGames. Elexit, experience, points to spend, Cold and the five attributes, without the bonuses of what Jax wears. Close the game first.
+= %USERPROFILE%\\Saved Games\\ELEX\\SaveGames içindeki SaveData_<number>.save. Elexit, deneyim, harcanacak puanlar, soğukluk ve beş özellik; Jax'ın giydiklerinin bonusları hariç. Önce oyunu kapatın.
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\Risen3\\SaveGames. Gold, glory, soul and the attributes, without the bonuses of what the hero wears. Close the game first.
+= %USERPROFILE%\\Saved Games\\Risen3\\SaveGames içindeki SaveData_<number>.save. Altın, şan, ruh ve özellikler; kahramanın giydiklerinin bonusları hariç. Önce oyunu kapatın.
+
+SaveSlot<number>.sav from %LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames. The level, experience, skill points and stats of every hero, your dispatcher rank and hacking lives, as they are in the newest scene that has them. Close the game first.
+= %LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames içindeki SaveSlot<number>.sav. Her kahramanın seviyesi, deneyimi, yetenek puanları ve değerleri, operatör rütbeniz ve hack canları; bunları içeren en yeni sahnedeki hâlleriyle. Önce oyunu kapatın.
+
+Scaramechs found
+= Bulunan Scaramech'ler
+
+Sea reputation
+= Deniz itibarı
+
+Sonar
+= Sonar
+
+Sorbett
+= Sorbett
+
+Spectre remains
+= Hayalet kalıntıları
+
+StatTrackingGlobal.sav in %LOCALAPPDATA%\\Commandos\\Saved\\SaveGames. The best time and the feats of every mission you have finished. Close the game first.
+= %LOCALAPPDATA%\\Commandos\\Saved\\SaveGames içindeki StatTrackingGlobal.sav. Bitirdiğiniz her görevin en iyi süresi ve başarıları. Önce oyunu kapatın.
+
+Telekinesis elixirs
+= Telekinezi iksirleri
+
+The long-named .sav files in the numbered folders of %LOCALAPPDATA%\\Bloodlines2\\Steam\\Saved\\SaveGames. Ability points, experience, resonance and elixirs. Every save slot has its own file, so open the one you will load. Close the game first.
+= %LOCALAPPDATA%\\Bloodlines2\\Steam\\Saved\\SaveGames altındaki numaralı klasörlerdeki uzun adlı .sav dosyaları. Yetenek puanları, deneyim, rezonans ve iksirler. Her kayıt yuvasının kendi dosyası vardır, bu yüzden yükleyeceğiniz dosyayı açın. Önce oyunu kapatın.
+
+Titanium
+= Titanyum
+
+Tolly
+= Tolly
+
+Tractor
+= Traktör
+
+Trucker experience
+= Kamyoncu deneyimi
+
+Trucker level
+= Kamyoncu seviyesi
+
+Trucker skill points
+= Kamyoncu yetenek puanları
+
+Trucks
+= Kamyonlar
+
+Valour points
+= Yiğitlik puanları
+
+Ventrue elixirs
+= Ventrue iksirleri
+
+Void remains
+= Boşluk kalıntıları
+
+Wage
+= Ücret
+
+Wardrobe
+= Gardırop
+
+Warmth
+= Sıcaklık
+
+Waterboy
+= Waterboy
+
+Witch coins
+= Cadı paraları
+
+checkpoint.sav in RememberMeSave<number>, in Steam\\userdata\\<number>\\228300\\remote. PMP, the points that unlock Pressens, and Nilin's health. Close the game first.
+= RememberMeSave<number> (Steam\\userdata\\<number>\\228300\\remote) içindeki checkpoint.sav. Pressen'leri açan PMP puanları ve Nilin'in sağlığı. Önce oyunu kapatın.
+
+save*.dat from the save folder in the game's Steam folder. Krowns, influence, happiness, valour points, companions, professions, paths, gear and items. Close the game first.
+= Oyunun Steam klasöründeki save klasöründeki save*.dat. Krowns, etki, mutluluk, yiğitlik puanları, yoldaşlar, meslekler, yollar, ekipman ve eşyalar. Önce oyunu kapatın.
+
 Close the game and turn off Steam cloud saves first.
 = Önce oyunu kapatın ve Steam bulut kayıtlarını devre dışı bırakın.
 

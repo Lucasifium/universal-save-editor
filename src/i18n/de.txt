@@ -66375,6 +66375,447 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, expe
 Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
 = Spielansicht: Lucre, dazu Stufe, Erfahrung, HP und Werte des Helden, des Begleiters und des Haustiers
 
+<number>.msav or sector-<planet>-<number>.msav in %APPDATA%\\Mindustry\\saves, or in the saves folder of the Steam version. The items your team's core holds. A core keeps no more of an item than it has room for. Close the game first.
+= <number>.msav oder sector-<planet>-<number>.msav aus %APPDATA%\\Mindustry\\saves oder aus dem Ordner saves der Steam-Version. Die Gegenstände im Kern deines Teams. Ein Kern behält von einem Gegenstand nie mehr, als er Platz hat. Schließe zuerst das Spiel.
+
+<profile>.profile in %LOCALAPPDATA%\\Tempest\\Saved\\SaveGames. Which missions of the campaign played last are open and finished, and how many resets of doctrines and equipment each has used. Close the game first.
+= <profile>.profile aus %LOCALAPPDATA%\\Tempest\\Saved\\SaveGames. Welche Missionen der zuletzt gespielten Kampagne offen und abgeschlossen sind und wie viele Rücksetzungen von Doktrinen und Ausrüstung jede verbraucht hat. Schließe zuerst das Spiel.
+
+Alarm raised
+= Alarm ausgelöst
+
+All enemies killed
+= Alle Gegner getötet
+
+Arcade tickets
+= Spielhallentickets
+
+Attribute bonuses
+= Attributsboni
+
+BNS<date>.sav in %LOCALAPPDATA%\\Banishers Ghosts of New Eden\\Saved\\SaveGames. Gold, witch coins, experience, skill points and materials. A value you have none of yet is not in the save, so it is not shown. Close the game first.
+= BNS<date>.sav aus %LOCALAPPDATA%\\Banishers Ghosts of New Eden\\Saved\\SaveGames. Gold, Hexenmünzen, Erfahrung, Fertigkeitspunkte und Materialien. Wovon du noch nichts hast, steht nicht im Spielstand und wird daher nicht gezeigt. Schließe zuerst das Spiel.
+
+Bachglotz
+= Bachglotz
+
+Bank (mk)
+= Bank (mk)
+
+Benny
+= Benny
+
+Blood elixirs
+= Blutelixiere
+
+Blood elixirs (Fabien)
+= Blutelixiere (Fabien)
+
+Boss remains
+= Bossüberreste
+
+Brujah elixirs
+= Brujah-Elixiere
+
+Cabinet
+= Schrank
+
+CheckpointData.sav in the folder of your save, in %USERPROFILE%\\AppData\\LocalLow\\CodeHorizon. Your cash and gold. Close the game first.
+= CheckpointData.sav aus dem Ordner deines Spielstands in %USERPROFILE%\\AppData\\LocalLow\\CodeHorizon. Dein Geld und dein Gold. Schließe zuerst das Spiel.
+
+Choleric
+= Cholerisch
+
+Cigarettes
+= Zigaretten
+
+Claim
+= Claim
+
+Coin piles
+= Münzhaufen
+
+Condition (1 is new)
+= Zustand (1 ist neu)
+
+Construction materials
+= Baumaterial
+
+Core items
+= Gegenstände im Kern
+
+Corpse remains
+= Leichenreste
+
+Coupé
+= Coupé
+
+DailySave_<number>.sav from %LOCALAPPDATA%\\ProjectCoral\\Saved\\SaveGames, or a SaveBackup file from its Backup folder. Coins, merits, stamina, health, masteries, friendships and the backpack. Close the game first.
+= DailySave_<number>.sav aus %LOCALAPPDATA%\\ProjectCoral\\Saved\\SaveGames. Auch eine SaveBackup-Datei aus dem Ordner Backup geht. Münzen, Verdienste, Ausdauer, Gesundheit, Meisterschaften, Freundschaften und der Rucksack. Schließe zuerst das Spiel.
+
+Discovery
+= Entdeckung
+
+Dispatcher
+= Einsatzleiter
+
+Dispatcher rank
+= Rang als Einsatzleiter
+
+Doctrine resets used
+= Benutzte Doktrin-Rücksetzungen
+
+Elexit
+= Elexit
+
+Elite gems
+= Elite-Edelsteine
+
+Equipment resets used
+= Benutzte Ausrüstungs-Rücksetzungen
+
+Every trap used
+= Alle Fallen benutzt
+
+Fabien
+= Fabien
+
+Fame experience
+= Ruhm-Erfahrung
+
+Farmer
+= Farmer
+
+Flambae
+= Flambae
+
+Fuel (1 is full)
+= Kraftstoff (1 ist voll)
+
+Game screen: Elexit, experience, attribute and learning points, Cold and the five attributes
+= Spielansicht: Elexit, Erfahrung, Attributs- und Lernpunkte, Kälte und die fünf Attribute
+
+Game screen: PMP and Nilin's health
+= Spielansicht: PMP und Nilins Gesundheit
+
+Game screen: Stardust, level, attributes and points, and the number of every item carried or stored
+= Spielansicht: Sternenstaub, Stufe, Attribute und Punkte sowie die Anzahl jedes mitgeführten oder gelagerten Gegenstands
+
+Game screen: ability points, experience, resonance, elixirs and relationships
+= Spielansicht: Fähigkeitspunkte, Erfahrung, Resonanz, Elixiere und Beziehungen
+
+Game screen: cash and gold
+= Spielansicht: Geld und Gold
+
+Game screen: coins, merits, stamina, health, masteries, friendships and the backpack
+= Spielansicht: Münzen, Verdienste, Ausdauer, Gesundheit, Meisterschaften, Freundschaften und der Rucksack
+
+Game screen: crypto, reputation level and reputation points
+= Spielansicht: Kryptogeld, Rufstufe und Rufpunkte
+
+Game screen: each hero's level, experience, skill points and stats, your dispatcher rank and hacking lives
+= Spielansicht: Stufe, Erfahrung, Fertigkeitspunkte und Werte jedes Helden, dein Rang als Einsatzleiter und die Hacking-Leben
+
+Game screen: gold, glory, soul and seven attributes
+= Spielansicht: Gold, Ruhm, Seele und sieben Attribute
+
+Game screen: gold, witch coins, experience, skill points and materials
+= Spielansicht: Gold, Hexenmünzen, Erfahrung, Fertigkeitspunkte und Materialien
+
+Game screen: krowns, influence, happiness, valour points, companions, professions, paths, gear and items
+= Spielansicht: Krowns, Einfluss, Zufriedenheit, Tapferkeitspunkte, Gefährten, Berufe, Pfade, Ausrüstung und Gegenstände
+
+Game screen: money, bank account, hunger, thirst, fatigue, bills and fuel
+= Spielansicht: Geld, Bankkonto, Hunger, Durst, Müdigkeit, Rechnungen und Kraftstoff
+
+Game screen: money, loan, reputation, levels and skill points, hunger, sleep and warmth, each truck's fuel and what you carry
+= Spielansicht: Geld, Kredit, Ruf, Stufen und Fertigkeitspunkte, Hunger, Schlaf und Wärme, der Kraftstoff jedes Lkw und dein Gepäck
+
+Game screen: the best time and the feats of every finished mission
+= Spielansicht: Bestzeit und Leistungen jeder abgeschlossenen Mission
+
+Game screen: the company's money and fame, and the level and experience of each player
+= Spielansicht: Geld und Ruhm der Firma sowie Stufe und Erfahrung jedes Spielers
+
+Game screen: the items your team's core holds
+= Spielansicht: die Gegenstände im Kern deines Teams
+
+Game screen: the worth of the piles of coins lying in the world, and the fuel and dirt of your vehicles
+= Spielansicht: der Wert der Münzhaufen, die in der Welt liegen, sowie Kraftstoff und Schmutz deiner Fahrzeuge
+
+Game screen: which campaign missions are open and finished, and the resets of doctrines and equipment used
+= Spielansicht: welche Kampagnenmissionen offen und abgeschlossen sind sowie die benutzten Rücksetzungen von Doktrinen und Ausrüstung
+
+Gifts this week
+= Geschenke diese Woche
+
+Gifu
+= Gifu
+
+Golem
+= Golem
+
+Hacking lives
+= Hacking-Leben
+
+Health elixirs
+= Gesundheitselixiere
+
+Heart points
+= Herzpunkte
+
+Hilda
+= Hilda
+
+Home electricity
+= Strom zu Hause
+
+HydroSave<number>.sav from %LOCALAPPDATA%\\Mining\\Saved\\SaveGames. The worth of the piles of coins lying in the world, and the fuel and dirt of your vehicles. Close the game first.
+= HydroSave<number>.sav aus %LOCALAPPDATA%\\Mining\\Saved\\SaveGames. Der Wert der Münzhaufen, die in der Welt liegen, sowie Kraftstoff und Schmutz deiner Fahrzeuge. Schließe zuerst das Spiel.
+
+Invisigal
+= Invisigal
+
+Jax
+= Jax
+
+Katsumi
+= Katsumi
+
+Krowns
+= Krowns
+
+Lead
+= Blei
+
+Level.sav in the folder named after your town in %LOCALAPPDATA%\\ContractVille\\Saved\\SaveGames. The money and fame of the company, and the level and experience of its players. Close the game first.
+= Level.sav aus dem nach deiner Stadt benannten Ordner in %LOCALAPPDATA%\\ContractVille\\Saved\\SaveGames. Geld und Ruhm der Firma sowie Stufe und Erfahrung ihrer Spieler. Schließe zuerst das Spiel.
+
+Lou
+= Lou
+
+MainSave[<number>].sav from %USERPROFILE%\\Saved Games\\AcmeGS\\Asterigos\\Saved\\SaveGames. Stardust, level, attributes, points and the number of every item carried or stored. The game keeps its numbers as text, so type digits only. Close the game first.
+= MainSave[<number>].sav aus %USERPROFILE%\\Saved Games\\AcmeGS\\Asterigos\\Saved\\SaveGames. Sternenstaub, Stufe, Attribute, Punkte und die Anzahl jedes mitgeführten oder gelagerten Gegenstands. Das Spiel speichert seine Zahlen als Text, gib also nur Ziffern ein. Schließe zuerst das Spiel.
+
+Malevola
+= Malevola
+
+Materials: region 1
+= Materialien: Gebiet 1
+
+Materials: region 2
+= Materialien: Gebiet 2
+
+Materials: region 3
+= Materialien: Gebiet 3
+
+Materials: region 5
+= Materialien: Gebiet 5
+
+Maxx
+= Maxx
+
+Mechanic experience
+= Mechaniker-Erfahrung
+
+Mechanic level
+= Mechaniker-Stufe
+
+Mechanic skill points
+= Mechaniker-Fertigkeitspunkte
+
+Melancholic
+= Melancholisch
+
+Merits
+= Verdienste
+
+Mnesist memories found
+= Gefundene Mnesist-Erinnerungen
+
+Mushroom 1
+= Pilz 1
+
+Mushroom 2
+= Pilz 2
+
+Nest silt
+= Nestschlick
+
+New home electricity
+= Strom im neuen Haus
+
+Nilin
+= Nilin
+
+No enemy killed
+= Kein Gegner getötet
+
+Open savefile.txt in %USERPROFILE%\\AppData\\LocalLow\\Amistech\\My Winter Car. Money is in marks. The needs run from 0 (fine) to 100 (passing out). Close the game first.
+= savefile.txt aus %USERPROFILE%\\AppData\\LocalLow\\Amistech\\My Winter Car. Geld in Mark. Die Bedürfnisse gehen von 0 (alles gut) bis 100 (Ohnmacht). Schließe zuerst das Spiel.
+
+Ore 1
+= Erz 1
+
+Ore 2
+= Erz 2
+
+PMP
+= PMP
+
+Paths
+= Pfade
+
+Phenomaman
+= Phenomaman
+
+Phoenix Up ready
+= Phoenix Up bereit
+
+Phone 1
+= Telefon 1
+
+Phone 2
+= Telefon 2
+
+Phyre
+= Phyre
+
+Pile {0}
+= Haufen {0}
+
+Pit fame
+= Arenaruhm
+
+Plant 1
+= Pflanze 1
+
+Plant 2
+= Pflanze 2
+
+Player experience
+= Spielererfahrung
+
+Player skill points
+= Spieler-Fertigkeitspunkte
+
+PlayerDataSlot<number>.sav in %LOCALAPPDATA%\\CashCleanerSimulator\\Saved\\SaveGames. Your crypto and reputation. The cash lying in the building is not changed. Close the game first.
+= PlayerDataSlot<number>.sav aus %LOCALAPPDATA%\\CashCleanerSimulator\\Saved\\SaveGames. Dein Kryptogeld und dein Ruf. Das Bargeld, das im Gebäude liegt, wird nicht verändert. Schließe zuerst das Spiel.
+
+Punch Up
+= Punch Up
+
+Rank progress
+= Rangfortschritt
+
+Rare materials
+= Seltene Materialien
+
+Red and Antea
+= Red und Antea
+
+Rent owed
+= Mietschulden
+
+Resonance
+= Resonanz
+
+Ryong
+= Ryong
+
+Sanguine
+= Sanguinisch
+
+Save<number>.sav from the profile folder in %LOCALAPPDATA%\\ATS\\Saved\\SaveGames. Money, loan, reputation, levels, skill points, needs, the trucks and what you carry. Close the game first.
+= Save<number>.sav aus dem Profilordner in %LOCALAPPDATA%\\ATS\\Saved\\SaveGames. Geld, Kredit, Ruf, Stufen, Fertigkeitspunkte, Bedürfnisse, die Lkw und dein Gepäck. Schließe zuerst das Spiel.
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\ELEX2\\SaveGames. Elexit, experience, points to spend, Cold and the five attributes, without the bonuses of what Jax wears. Close the game first.
+= SaveData_<number>.save aus %USERPROFILE%\\Saved Games\\ELEX2\\SaveGames. Elexit, Erfahrung, Punkte zum Verteilen, Kälte und die fünf Attribute, ohne die Boni von Jax' Ausrüstung. Schließe zuerst das Spiel.
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\ELEX\\SaveGames. Elexit, experience, points to spend, Cold and the five attributes, without the bonuses of what Jax wears. Close the game first.
+= SaveData_<number>.save aus %USERPROFILE%\\Saved Games\\ELEX\\SaveGames. Elexit, Erfahrung, Punkte zum Verteilen, Kälte und die fünf Attribute, ohne die Boni von Jax' Ausrüstung. Schließe zuerst das Spiel.
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\Risen3\\SaveGames. Gold, glory, soul and the attributes, without the bonuses of what the hero wears. Close the game first.
+= SaveData_<number>.save aus %USERPROFILE%\\Saved Games\\Risen3\\SaveGames. Gold, Ruhm, Seele und die Attribute, ohne die Boni der Ausrüstung des Helden. Schließe zuerst das Spiel.
+
+SaveSlot<number>.sav from %LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames. The level, experience, skill points and stats of every hero, your dispatcher rank and hacking lives, as they are in the newest scene that has them. Close the game first.
+= SaveSlot<number>.sav aus %LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames. Stufe, Erfahrung, Fertigkeitspunkte und Werte jedes Helden, dein Rang als Einsatzleiter und die Hacking-Leben, so wie sie in der neuesten Szene stehen, die sie enthält. Schließe zuerst das Spiel.
+
+Scaramechs found
+= Gefundene Scaramechs
+
+Sea reputation
+= Ansehen auf See
+
+Sonar
+= Sonar
+
+Sorbett
+= Sorbett
+
+Spectre remains
+= Schemenüberreste
+
+StatTrackingGlobal.sav in %LOCALAPPDATA%\\Commandos\\Saved\\SaveGames. The best time and the feats of every mission you have finished. Close the game first.
+= StatTrackingGlobal.sav aus %LOCALAPPDATA%\\Commandos\\Saved\\SaveGames. Bestzeit und Leistungen jeder abgeschlossenen Mission. Schließe zuerst das Spiel.
+
+Telekinesis elixirs
+= Telekinese-Elixiere
+
+The long-named .sav files in the numbered folders of %LOCALAPPDATA%\\Bloodlines2\\Steam\\Saved\\SaveGames. Ability points, experience, resonance and elixirs. Every save slot has its own file, so open the one you will load. Close the game first.
+= Die .sav-Dateien mit langem Namen aus den nummerierten Ordnern in %LOCALAPPDATA%\\Bloodlines2\\Steam\\Saved\\SaveGames. Fähigkeitspunkte, Erfahrung, Resonanz und Elixiere. Jeder Speicherplatz hat seine eigene Datei, öffne also die, die du laden wirst. Schließe zuerst das Spiel.
+
+Titanium
+= Titan
+
+Tolly
+= Tolly
+
+Tractor
+= Traktor
+
+Trucker experience
+= Trucker-Erfahrung
+
+Trucker level
+= Trucker-Stufe
+
+Trucker skill points
+= Trucker-Fertigkeitspunkte
+
+Trucks
+= Lkw
+
+Valour points
+= Tapferkeitspunkte
+
+Ventrue elixirs
+= Ventrue-Elixiere
+
+Void remains
+= Überreste der Leere
+
+Wage
+= Lohn
+
+Wardrobe
+= Kleiderschrank
+
+Warmth
+= Wärme
+
+Waterboy
+= Waterboy
+
+Witch coins
+= Hexenmünzen
+
+checkpoint.sav in RememberMeSave<number>, in Steam\\userdata\\<number>\\228300\\remote. PMP, the points that unlock Pressens, and Nilin's health. Close the game first.
+= checkpoint.sav aus RememberMeSave<number> (Steam\\userdata\\<number>\\228300\\remote). PMP, die Punkte, die Pressens freischalten, und Nilins Gesundheit. Schließe zuerst das Spiel.
+
+save*.dat from the save folder in the game's Steam folder. Krowns, influence, happiness, valour points, companions, professions, paths, gear and items. Close the game first.
+= save*.dat aus dem Ordner save im Steam-Ordner des Spiels. Krowns, Einfluss, Zufriedenheit, Tapferkeitspunkte, Gefährten, Berufe, Pfade, Ausrüstung und Gegenstände. Schließe zuerst das Spiel.
+
 Close the game and turn off Steam cloud saves first.
 = Schließe zuerst das Spiel und schalte die Steam-Cloud-Speicherung aus.
 

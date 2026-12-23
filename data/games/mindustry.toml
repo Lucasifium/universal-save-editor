@@ -1,0 +1,19 @@
+name = "Mindustry"
+tab = "Core"
+accent = [250, 190, 70]
+kind = "Mindustry save"
+markers = ["/Core"]
+subtitle = '''<number>.msav or sector-<planet>-<number>.msav in %APPDATA%\Mindustry\saves, or in the saves folder of the Steam version. The items your team's core holds. A core keeps no more of an item than it has room for. Close the game first.'''
+tiles = [["Copper", "/Core/Copper"], ["Lead", "/Core/Lead"], ["Titanium", "/Core/Titanium"], ["Silicon", "/Core/Silicon"]]
+
+[[sections]]
+title = "Saved game"
+rows = [
+    ["Map", "/Save/Map"],
+    ["Wave", "/Save/Wave"],
+]
+
+[[lists]]
+title = "Core items"
+path = "/Core"
+shape = "map"
