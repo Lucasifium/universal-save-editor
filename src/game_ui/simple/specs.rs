@@ -103,6 +103,7 @@ pub static SPECS: &[Spec] = &[
     ENDER_LILIES,
     ES2,
     MOONLIGHTER,
+    MOONLIGHTER_SWITCH,
     WASTELAND2,
     ATOM,
     MORTAL_SHELL,
