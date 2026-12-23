@@ -5,6 +5,7 @@
 //! vault) and edit those fields in place, then on to the angler quest count and the golf score
 //! when what follows reads as it should. Everything after stays untouched.
 
+use crate::i18n::tx;
 use crate::tree::{esc, int_in, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
@@ -444,18 +445,18 @@ fn parse_layout(d: &[u8], new: bool) -> Result<TreeDoc, String> {
         }
         Ok(())
     };
-    flag(&mut b, &mut r, &mut upgrades, Some("Extra accessory slot (Demon Heart)"))?;
-    flag(&mut b, &mut r, &mut upgrades, Some("Torch God's Favor"))?;
+    flag(&mut b, &mut r, &mut upgrades, Some(tx("Extra accessory slot (Demon Heart)")))?;
+    flag(&mut b, &mut r, &mut upgrades, Some(tx("Torch God's Favor")))?;
     flag(&mut b, &mut r, &mut upgrades, None)?; // using biome torches (unused copy)
     if v >= 256 {
-        flag(&mut b, &mut r, &mut upgrades, Some("Artisan Loaf eaten"))?;
+        flag(&mut b, &mut r, &mut upgrades, Some(tx("Artisan Loaf eaten")))?;
     }
     if v >= 260 {
-        for k in ["Vital Crystal used", "Aegis Fruit used", "Arcane Crystal used", "Galaxy Pearl used", "Gummy Worm used", "Ambrosia used"] {
+        for k in [tx("Vital Crystal used"), tx("Aegis Fruit used"), tx("Arcane Crystal used"), tx("Galaxy Pearl used"), tx("Gummy Worm used"), tx("Ambrosia used")] {
             flag(&mut b, &mut r, &mut upgrades, Some(k))?;
         }
     }
-    flag(&mut b, &mut r, &mut upgrades, Some("Old One's Army defeated"))?;
+    flag(&mut b, &mut r, &mut upgrades, Some(tx("Old One's Army defeated")))?;
     // Terraria 1.4.5 (file version 319+) adds a byte around here; which side of the
     // tax field it's on isn't known, so tax is only editable in older files.
     if new {

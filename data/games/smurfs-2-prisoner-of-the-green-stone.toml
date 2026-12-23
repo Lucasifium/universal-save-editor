@@ -16,3 +16,6 @@ cols = [
     ["Health", "/PlayerSave/HealthPoints"],
     ["Seconds played", "/Time"],
 ]
+names = [
+    ["#", "Slot {0}"],
+]

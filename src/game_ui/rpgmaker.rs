@@ -373,7 +373,7 @@ fn carried(ui: &mut Ui, cx: &mut GameCtx, l: &Layout, db: Option<&Db>, title: &s
         if rows.is_empty() {
             ui.weak(tr("Nothing carried."));
         } else {
-            let q = if rows.len() > 12 { filter_box(ui, at, "") } else { String::new() };
+            let q = if rows.len() > 12 { filter_box(ui, at, tr("Type to filter…")) } else { String::new() };
             let shown: Vec<&(bool, String, i64)> = rows.iter().filter(|r| q.is_empty() || r.1.to_lowercase().contains(&q)).collect();
             egui::ScrollArea::vertical().show_list(ui, ("rm_bag", at), 420.0, |ui| {
                 row_columns(ui, 300.0, shown.len(), |ui, range, col| {

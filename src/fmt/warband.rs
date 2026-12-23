@@ -6,9 +6,9 @@
 //! the last record does, or the save isn't opened.
 //!
 //! One part needs the troops before they are read: the player party's extra data has an
-//! entry only for stacks of regular (non-hero) troops. The reader tries each number of hero
-//! stacks at the top of the party (heroes are listed first) and keeps the one where the
-//! file then ends exactly and the troops' own hero flags agree.
+//! entry only for stacks of regular (non-hero) troops. The reader tries each possible
+//! size of it and keeps the one where the file then ends exactly and the troops' own hero
+//! flags agree. Heroes can be anywhere in the party: captured lords come after other prisoners.
 //!
 //! The screen edits fixed-size numbers in place: the player's and the party heroes' gold,
 //! experience, unspent points, attributes, weapon proficiencies and skills (4 bits each), the
@@ -25,6 +25,12 @@
 //! With Fire & Sword (`sg00.sav`, game version 1143) writes the same record list with three
 //! differences, worked out on public saves: each party has one more number, only the player's
 //! own stack goes without extra data, and every troop has gold and an inventory, not just heroes.
+//!
+//! The first Mount & Blade (game versions 1003 and 1011) is the oldest form, worked out on
+//! public saves: eight notes of a shorter shape instead of sixteen, no info pages or troop
+//! classes, less in each party, and every troop with gold and an inventory, its unspent
+//! points after the gold and its notes last. Its items and troops have lists of their own, so
+//! troops go by number and the inventory is left alone.
 
 use crate::tree::{int_in, round_f32, Backend, Patches, TreeDoc};
 use serde_json::{json, Map, Value};
@@ -35,6 +41,14 @@ use super::warband_names::{ITEMS, TROOPS};
 
 pub const KIND: &str = "Mount & Blade: Warband save";
 pub const KIND_FIRE: &str = "Mount & Blade: With Fire & Sword save";
+pub const KIND_FIRST: &str = "Mount & Blade (2008) save";
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+enum Game {
+    First,
+    Warband,
+    Fire,
+}
 
 const TF_HERO: u64 = 0x10;
 
@@ -74,11 +88,19 @@ const COMPANIONS: [&str; 16] = [
     "Borcha", "Marnid", "Ymira", "Rolf", "Baheshtur", "Firentis", "Deshavi", "Matheld", "Alayen", "Bunduk", "Katrina", "Lezalit", "Artimenner", "Jeremus", "Nizar", "Klethi",
 ];
 const FIRST_COMPANION: usize = 194;
+/// Where the same sixteen are in the first game.
+const FIRST_COMPANION_2008: usize = 164;
 const INV_SLOTS: usize = 96;
 /// Game versions of With Fire & Sword.
 const WFAS_VERSIONS: std::ops::Range<i32> = 1130..1150;
+/// Game versions of the first Mount & Blade (its last was 1.011).
+const FIRST_VERSIONS: std::ops::Range<i32> = 1000..1020;
 /// Party stack flag: the stack is prisoners.
 const PMF_PRISONER: i32 = 1;
+/// More stacks than a party has.
+const MAX_STACKS: usize = 512;
+/// More map events than a campaign has at once.
+const MAX_EVENTS: usize = 10_000;
 /// Largest troop count the screen sets in one stack.
 const MAX_STACK: i64 = 999;
 
@@ -118,10 +140,11 @@ impl<'a> Cur<'a> {
         let n = self.count(1)?;
         self.skip(n)
     }
-    fn notes(&mut self) -> Option<()> {
-        for _ in 0..16 {
+    fn notes(&mut self, game: Game) -> Option<()> {
+        let (n, rest) = if game == Game::First { (8, 4 + 4) } else { (16, 4 + 4 + 1) };
+        for _ in 0..n {
             self.skip_text()?;
-            self.skip(4 + 4 + 1)?;
+            self.skip(rest)?;
         }
         Some(())
     }
@@ -143,7 +166,7 @@ struct Troop {
     attrs: usize,
     /// Offset of skill points, attribute points, proficiency points, level.
     points: usize,
-    /// Offset of gold, experience, health (heroes only, except in With Fire & Sword).
+    /// Offset of gold, experience, health (heroes only in Warband).
     gold: Option<usize>,
     name: Option<String>,
 }
@@ -161,13 +184,21 @@ struct Save {
     version: i32,
     name: String,
     player: String,
-    /// Troop ids of the player party's stacks.
-    party: Vec<i32>,
+    /// The player party's stacks.
     stacks: Vec<Stack>,
     troops: Vec<Troop>,
     items: usize,
-    /// A With Fire & Sword save.
-    fire: bool,
+    game: Game,
+}
+
+/// The save up to the end of the party list.
+struct Head {
+    version: i32,
+    name: String,
+    player: String,
+    stacks: Vec<Stack>,
+    /// Where the extra data of the player's stacks starts.
+    end: usize,
 }
 
 fn header(c: &mut Cur) -> Option<(i32, String, String)> {
@@ -189,9 +220,8 @@ pub fn looks(d: &[u8]) -> bool {
     d.len() > 4096 && header(&mut Cur { d, p: 0 }).is_some()
 }
 
-/// Walks the whole save, taking the first `heroes` stacks of the player party as heroes, in the
-/// layout of With Fire & Sword (`fire`) or Warband.
-fn walk(d: &[u8], heroes: usize, fire: bool) -> Option<Save> {
+fn walk_head(d: &[u8], game: Game) -> Option<Head> {
+    let first = game == Game::First;
     let mut c = Cur { d, p: 0 };
     let (version, name, player) = header(&mut c)?;
     c.skip(8 + 4 + 4)?;
@@ -203,8 +233,10 @@ fn walk(d: &[u8], heroes: usize, fire: bool) -> Option<Save> {
     c.skip(1 + 10 * 4)?;
     c.skip_text()?;
     c.skip(6 * 4 + 8 + 4 + 3 * 4)?;
-    for _ in 0..9 {
-        c.skip_text()?;
+    if !first {
+        for _ in 0..9 {
+            c.skip_text()?;
+        }
     }
     let n = c.count(8)?; // global variables
     c.skip(8 * n)?;
@@ -218,11 +250,13 @@ fn walk(d: &[u8], heroes: usize, fire: bool) -> Option<Save> {
         for _ in 0..3 {
             c.skip_text()?;
         }
-        c.notes()?;
+        c.notes(game)?;
         c.slots()?;
     }
-    for _ in 0..c.count(16)? {
-        c.notes()?; // info pages
+    if !first {
+        for _ in 0..c.count(16)? {
+            c.notes(game)?; // info pages
+        }
     }
     for _ in 0..c.count(4)? {
         c.slots()?; // sites
@@ -233,7 +267,7 @@ fn walk(d: &[u8], heroes: usize, fire: bool) -> Option<Save> {
         c.skip(4 * factions)?;
         c.skip_text()?;
         c.skip(1 + 4 + 4)?;
-        c.notes()?;
+        c.notes(game)?;
     }
     let n = c.count(24)?; // map tracks
     c.skip(24 * n)?;
@@ -243,7 +277,7 @@ fn walk(d: &[u8], heroes: usize, fire: bool) -> Option<Save> {
     }
     let parties = c.count(4)?;
     c.skip(4)?;
-    let mut party = None;
+    let mut player_party = None;
     for i in 0..parties {
         if c.i32()? == 0 {
             if i == 0 {
@@ -256,11 +290,9 @@ fn walk(d: &[u8], heroes: usize, fire: bool) -> Option<Save> {
         c.skip_text()?;
         c.skip(8 + 8 * 4 + 7 * 4)?;
         let stacks = c.count(16)?;
-        let mut ids = Vec::with_capacity(stacks);
         let mut st = Vec::with_capacity(stacks);
         for _ in 0..stacks {
             let id = c.i32()?;
-            ids.push(id);
             let count = c.p;
             c.skip(8)?;
             st.push(Stack { id, count, flags: c.i32()?, upgradeable: None });
@@ -275,30 +307,31 @@ fn walk(d: &[u8], heroes: usize, fire: bool) -> Option<Save> {
         if version > 1136 {
             c.skip(20)?;
         }
-        c.skip(4)?;
-        if version > 1161 || fire {
+        if !first {
+            c.skip(4)?;
+        }
+        if version > 1161 || game == Game::Fire {
             c.skip(4)?;
         }
         c.skip(1)?;
-        let n = c.count(4)?;
-        c.skip(4 * n)?;
-        let n = c.count(4)?;
-        c.skip(4 * n)?;
-        c.notes()?;
+        for _ in 0..2 {
+            let n = c.count(4)?;
+            c.skip(4 * n)?;
+        }
+        c.notes(game)?;
         c.slots()?;
         if i == 0 {
-            party = Some((ids, st));
+            player_party = Some(st);
         }
     }
-    let (party, mut stacks) = party?;
-    if heroes > party.len() {
-        return None;
-    }
-    for (i, st) in stacks.iter_mut().enumerate().skip(heroes) {
-        st.upgradeable = Some(c.p + 4);
-        c.skip(8 + if i < 32 { 128 } else { 0 })?;
-    }
-    let events = c.count(4)?;
+    Some(Head { version, name, player, stacks: player_party?, end: c.p })
+}
+
+/// The troops and the number of item kinds, when what follows the extra data of the player's
+/// stacks (from `start`) ends where the file does.
+fn walk_tail(d: &[u8], start: usize, game: Game) -> Option<(Vec<Troop>, usize)> {
+    let mut c = Cur { d, p: start };
+    let events = c.count(4).filter(|&n| n <= MAX_EVENTS)?;
     c.skip(4)?;
     for _ in 0..events {
         if c.i32()? == 0 {
@@ -314,13 +347,22 @@ fn walk(d: &[u8], heroes: usize, fire: bool) -> Option<Save> {
         c.slots()?;
         let attrs = c.p;
         c.skip(16 + 28 + 24)?;
-        c.notes()?;
+        if game == Game::First {
+            let flags = c.u64()?;
+            c.skip(4)?;
+            let gold = c.p;
+            c.skip(16 + 16 + 96 * 8 + 10 * 8 + 4 * 8)?;
+            c.notes(game)?;
+            troops.push(Troop { flags, attrs, points: gold + 16, gold: Some(gold), name: None });
+            continue;
+        }
+        c.notes(game)?;
         let flags = c.u64()?;
         c.skip(4)?;
         let points = c.p;
         c.skip(16)?;
         let mut t = Troop { flags, attrs, points, gold: None, name: None };
-        if fire || flags & TF_HERO != 0 {
+        if game == Game::Fire || flags & TF_HERO != 0 {
             t.gold = Some(c.p);
             c.skip(16 + 96 * 8 + 10 * 8 + 4 * 8)?;
             if c.u8()? != 0 {
@@ -337,20 +379,35 @@ fn walk(d: &[u8], heroes: usize, fire: bool) -> Option<Save> {
         c.slots()?; // item kinds
     }
     c.skip(16 + 16)?;
-    (c.p == d.len()).then_some(Save { version, name, player, party, stacks, troops, items, fire })
+    (c.p == d.len()).then_some((troops, items))
+}
+
+/// Which stacks have extra data depends on their troops, which come after it: try each amount,
+/// and keep the one that ends at the end of the file and agrees with the troops. Stacks past
+/// the 32nd have 8 bytes of it, the others 136.
+fn walk(d: &[u8], game: Game) -> Option<Save> {
+    let Head { version, name, player, mut stacks, end } = walk_head(d, game)?;
+    let most = stacks.len().min(MAX_STACKS);
+    (0..=17 * most.min(32) + most.saturating_sub(32)).find_map(|n| {
+        let start = end + 8 * n;
+        let (troops, items) = walk_tail(d, start, game)?;
+        let hero = |id: i32| usize::try_from(id).ok().and_then(|i| troops.get(i)).is_some_and(|t| t.flags & TF_HERO != 0);
+        let extra = |i: usize, id: i32| if game == Game::Fire { i > 0 } else { !hero(id) };
+        let mut at = end;
+        for (i, st) in stacks.iter_mut().enumerate() {
+            st.upgradeable = extra(i, st.id).then_some(at + 4);
+            at += if st.upgradeable.is_none() { 0 } else if i < 32 { 136 } else { 8 };
+        }
+        (at == start).then(|| Save { version, name: name.clone(), player: player.clone(), stacks: std::mem::take(&mut stacks), troops, items, game })
+    })
 }
 
 fn read(d: &[u8]) -> Option<Save> {
-    // The party has at most a few hundred stacks; a wrong guess fails to end at the file's end.
-    if let Some(s) = (WFAS_VERSIONS.contains(&i32_at(d, 4))).then(|| walk(d, 1, true)).flatten() {
-        return Some(s);
+    let version = i32_at(d, 4);
+    if FIRST_VERSIONS.contains(&version) {
+        return walk(d, Game::First);
     }
-    (0..=512).find_map(|heroes| {
-        let s = walk(d, heroes, false)?;
-        let hero = |id: i32| usize::try_from(id).ok().and_then(|i| s.troops.get(i)).is_some_and(|t| t.flags & TF_HERO != 0);
-        let agrees = s.party.iter().enumerate().all(|(i, &id)| hero(id) == (i < heroes));
-        agrees.then_some(s)
-    })
+    WFAS_VERSIONS.contains(&version).then(|| walk(d, Game::Fire)).flatten().or_else(|| walk(d, Game::Warband))
 }
 
 #[derive(Clone, Copy, Debug)]
@@ -567,12 +624,12 @@ fn f32_at(d: &[u8], p: usize) -> f32 {
     d.get(p..p + 4).and_then(|b| b.try_into().ok()).map_or(0.0, f32::from_le_bytes)
 }
 
-/// Do troops 194 to 209 look like Native's companions (heroes, women where Native has them)?
-fn native_companions(troops: &[Troop]) -> bool {
+/// Do the sixteen troops from `first` on look like Native's companions (heroes, women where Native has them)?
+fn native_companions(troops: &[Troop], first: usize) -> bool {
     const WOMEN: [usize; 5] = [2, 6, 7, 10, 15];
-    troops.len() >= FIRST_COMPANION + 16
+    troops.len() >= first + 16
         && (0..16).all(|k| {
-            let f = troops[FIRST_COMPANION + k].flags;
+            let f = troops[first + k].flags;
             f & TF_HERO != 0 && (f & 1 != 0) == WOMEN.contains(&k)
         })
 }
@@ -589,7 +646,8 @@ impl Builder<'_> {
         self.fields.push(f);
     }
 
-    fn troop(&mut self, t: &Troop, base: &str, name: &str, fire: bool) -> Value {
+    fn troop(&mut self, t: &Troop, base: &str, name: &str, game: Game) -> Value {
+        let fire = game == Game::Fire;
         let d = self.d;
         let mut o = Map::new();
         o.insert("Name".into(), json!(name));
@@ -609,7 +667,11 @@ impl Builder<'_> {
             self.add(format!("{base}/{a}"), Field::Int { at: t.attrs + 4 * k, min: 0, max: 63 });
         }
         let mut prof = Map::new();
-        let profs: &[&str] = if fire { &FIRE_PROFS } else { &PROFS };
+        let profs: &[&str] = match game {
+            Game::First => &PROFS[..6],
+            Game::Warband => &PROFS,
+            Game::Fire => &FIRE_PROFS,
+        };
         for (k, w) in profs.iter().enumerate() {
             let at = t.attrs + 16 + 4 * k;
             prof.insert((*w).into(), crate::tree::f32_value(f32_at(d, at)));
@@ -645,33 +707,34 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut view = Map::new();
     view.insert("Save name".into(), json!(s.name));
     view.insert("Game version".into(), json!(s.version));
-    let player = b.troop(player_troop, "/Player", &s.player, s.fire);
+    let player = b.troop(player_troop, "/Player", &s.player, s.game);
     view.insert("Player".into(), player);
     // Native's lists: game versions up to 1.168 (603 items, 930 troops) and later ones.
-    let lists = match (s.fire, s.items, s.troops.len()) {
-        (false, 603, 930) | (false, 620, 1072) => Lists { items: &ITEMS, troops: &TROOPS },
-        (true, 922, 1411) => Lists { items: &FIRE_ITEMS, troops: &FIRE_TROOPS },
+    let lists = match (s.game, s.items, s.troops.len()) {
+        (Game::Warband, 603, 930) | (Game::Warband, 620, 1072) => Lists { items: &ITEMS, troops: &TROOPS },
+        (Game::Fire, 922, 1411) => Lists { items: &FIRE_ITEMS, troops: &FIRE_TROOPS },
         _ => Lists::default(),
     };
     let known = !lists.items.is_empty();
-    let named = !s.fire && native_companions(&s.troops);
+    let first_companion = if s.game == Game::First { FIRST_COMPANION_2008 } else { FIRST_COMPANION };
+    let named = s.game != Game::Fire && native_companions(&s.troops, first_companion);
     let troop_name = |id: i32| match usize::try_from(id).ok().and_then(|i| lists.troops.get(i)).filter(|n| !n.is_empty()) {
         Some(n) => (*n).to_string(),
         None => format!("Troop {id}"),
     };
     let mut heroes = vec![];
-    for &id in s.party.iter().skip(1) {
+    for id in s.stacks.iter().skip(1).filter(|st| st.flags & PMF_PRISONER == 0).map(|st| st.id) {
         let Some(t) = usize::try_from(id).ok().and_then(|i| s.troops.get(i)) else { continue };
         if t.flags & TF_HERO == 0 || t.gold.is_none() {
             continue;
         }
         let i = id as usize;
-        let name = t.name.clone().unwrap_or_else(|| match i.checked_sub(FIRST_COMPANION) {
+        let name = t.name.clone().unwrap_or_else(|| match i.checked_sub(first_companion) {
             Some(k) if named && k < 16 => COMPANIONS[k].to_string(),
-            _ if s.fire => troop_name(id),
+            _ if s.game == Game::Fire => troop_name(id),
             _ => format!("Troop {i}"),
         });
-        let row = b.troop(t, &format!("/Companions/{}", heroes.len()), &name, s.fire);
+        let row = b.troop(t, &format!("/Companions/{}", heroes.len()), &name, s.game);
         heroes.push(row);
     }
     view.insert("Companions".into(), Value::Array(heroes));
@@ -679,7 +742,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for st in &s.stacks {
         let Some(upgradeable) = st.upgradeable else { continue };
         // With Fire & Sword keeps extra data for companions too; they are in their own list.
-        if s.fire && usize::try_from(st.id).ok().and_then(|i| s.troops.get(i)).is_some_and(|t| t.flags & TF_HERO != 0) {
+        if s.game == Game::Fire && usize::try_from(st.id).ok().and_then(|i| s.troops.get(i)).is_some_and(|t| t.flags & TF_HERO != 0) {
             continue;
         }
         let prisoner = st.flags & PMF_PRISONER != 0;
@@ -691,7 +754,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     view.insert("Troops".into(), Value::Array(troops));
     view.insert("Prisoners".into(), Value::Array(prisoners));
-    let inventory = player_troop.gold.map(|g| {
+    let inventory = player_troop.gold.filter(|_| s.game != Game::First).map(|g| {
         // Inventory Management is skill slot 12, the low half of the skills' seventh byte.
         let im = usize::from(d[player_troop.attrs + 44 + 6] & 0x0f);
         Inventory { at: g + 16, usable: (36 + 6 * im).min(INV_SLOTS), items: lists.items }
@@ -724,7 +787,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         view.insert("Free inventory slots".into(), json!((0..inv.usable).filter(|&k| held[k] < 0).count()));
     }
     let backend = WbBackend { raw: d.to_vec(), fields: b.fields, inventory };
-    Ok(TreeDoc::new(Value::Object(view), b.editable, if s.fire { KIND_FIRE } else { KIND }, Box::new(backend)))
+    Ok(TreeDoc::new(Value::Object(view), b.editable, match s.game {
+        Game::First => KIND_FIRST,
+        Game::Warband => KIND,
+        Game::Fire => KIND_FIRE,
+    }, Box::new(backend)))
 }
 
 #[cfg(test)]
@@ -746,9 +813,9 @@ pub(crate) mod tests {
             self.0.extend_from_slice(t.as_bytes());
             self
         }
-        fn notes(&mut self) -> &mut Self {
-            for _ in 0..16 {
-                self.s("").z(9);
+        fn notes(&mut self, game: Game) -> &mut Self {
+            for _ in 0..if game == Game::First { 8 } else { 16 } {
+                self.s("").z(if game == Game::First { 8 } else { 9 });
             }
             self
         }
@@ -761,23 +828,32 @@ pub(crate) mod tests {
     /// two factions, a player party of the player, one companion and one regular stack, and
     /// 210 troops of which 0 and 194..=209 are heroes.
     pub fn sample() -> Vec<u8> {
-        made_up(false)
+        made_up(Game::Warband)
     }
 
-    fn made_up(fire: bool) -> Vec<u8> {
+    fn made_up(game: Game) -> Vec<u8> {
+        let (fire, first) = (game == Game::Fire, game == Game::First);
+        let companions = if first { FIRST_COMPANION_2008 } else { FIRST_COMPANION };
         let mut w = W(b"WRDR".to_vec());
-        w.i(if fire { 1143 } else { 1172 }).i(1).s("Player save").s("Player").i(44).z(4);
-        w.z(8 + 4 + 4 + 20 + 8 + 24 + 16).s("").z(1 + 40).s("log").z(24 + 8 + 4 + 12);
-        for _ in 0..9 {
+        w.i(match game {
+            Game::First => 1011,
+            Game::Warband => 1172,
+            Game::Fire => 1143,
+        })
+        .i(1).s("Player save").s("Player").i(44).z(4);
+        w.z(8 + 4 + 4 + if first { 0 } else { 20 } + 8 + 24 + 16).s("").z(1 + 40).s("log").z(24 + 8 + 4 + 12);
+        for _ in 0..if first { 0 } else { 9 } {
             w.s("class");
         }
         w.i(2).z(16).i(1).z(28).i(1).z(8);
-        w.i(1).z(16).s("t").s("x").s("g").notes().slots(3);
-        w.i(1).notes();
+        w.i(1).z(16).s("t").s("x").s("g").notes(game).slots(3);
+        if !first {
+            w.i(1).notes(game);
+        }
         w.i(2).slots(0).slots(1);
         w.i(2);
         for f in ["Commoners", "Player Faction"] {
-            w.slots(2).z(8).s(f).z(9).notes();
+            w.slots(2).z(8).s(f).z(9).notes(game);
         }
         w.i(1).z(24);
         w.i(1).z(12).slots(0);
@@ -785,17 +861,17 @@ pub(crate) mod tests {
         w.i(2).i(2).i(1).z(8).s("p_main_party").s("Player").z(8 + 32 + 28);
         // The player, a companion, 12 troops of 7 (3 wounded, 5 upgradeable), 2 prisoners of 8.
         w.i(4);
-        for (id, n, hurt, flags) in [(0, 1, 0, 0), (194, 1, 0, 0), (7, 12, 3, 0), (8, 2, 0, 1)] {
+        for (id, n, hurt, flags) in [(0, 1, 0, 0), (companions as i32, 1, 0, 0), (7, 12, 3, 0), (8, 2, 0, 1)] {
             w.i(id).i(n).i(hurt).i(flags);
         }
-        w.z(5).s("").z(32).z(4).z(12).z(20).z(4).z(4).z(1).i(0).i(0).notes().slots(1);
+        w.z(5).s("").z(32).z(if first { 12 + 1 + 4 + 4 } else { 4 + 12 + 20 + 4 + 4 + 1 + 4 + 4 }).notes(game).slots(1);
         w.i(0);
         // Extra data for the two regular stacks (index < 32: with 32 face codes).
         w.z(if fire { 8 + 128 } else { 0 }).z(4).i(5).z(128).z(8 + 128);
         w.i(1).i(1).i(1).i(0).s("battle").z(48);
         w.i(210);
         for t in 0..210usize {
-            let hero = t == 0 || (194..210).contains(&t);
+            let hero = t == 0 || (companions..companions + 16).contains(&t);
             w.slots(1);
             let (a, sk) = if t == 0 { ([12, 9, 6, 7], 0x31u8) } else if t == 195 { ([15, 14, 13, 12], 0x02) } else { ([5, 5, 4, 4], 0) };
             for v in a {
@@ -805,15 +881,25 @@ pub(crate) mod tests {
                 w.0.extend_from_slice(&(10.0f32 * (k + 1) as f32).to_le_bytes());
             }
             w.0.push(sk);
-            w.z(23).notes();
+            w.z(23);
+            if !first {
+                w.notes(game);
+            }
             let mut flags = if hero { TF_HERO } else { 0 };
-            if [196, 200, 201, 204, 209].contains(&t) {
+            if [2, 6, 7, 10, 15].iter().any(|k| companions + k == t) {
                 flags |= 1;
             }
             w.0.extend_from_slice(&flags.to_le_bytes());
-            w.z(4).i(2).i(3).i(4).i(if t == 0 { 12 } else { 5 });
-            if hero || fire {
-                w.i(if t == 0 { 2500 } else { 0 }).i(9000).z(8);
+            w.z(4);
+            let gold = if t == 0 { 2500 } else { 0 };
+            if first {
+                w.i(gold).i(9000).z(8);
+            }
+            w.i(2).i(3).i(4).i(if t == 0 { 12 } else { 5 });
+            if hero || game != Game::Warband {
+                if !first {
+                    w.i(gold).i(9000).z(8);
+                }
                 // Inventory: the player has item 5 in slot 0 and item 9 in slot 3.
                 for k in 0..96 {
                     match (t, k) {
@@ -822,9 +908,13 @@ pub(crate) mod tests {
                         _ => w.i(-1).z(4),
                     };
                 }
-                w.z(80 + 32).z(1);
+                w.z(80 + 32).z(if first { 0 } else { 1 });
             }
-            w.z(4);
+            if first {
+                w.notes(game);
+            } else {
+                w.z(4);
+            }
         }
         w.z(42 * 4).i(2).slots(0).slots(0).z(32);
         w.0
@@ -882,8 +972,8 @@ pub(crate) mod tests {
 
     #[test]
     fn with_fire_and_sword_keeps_an_inventory_for_every_troop() {
-        let raw = made_up(true);
-        assert!(walk(&raw, 1, false).is_none());
+        let raw = made_up(Game::Fire);
+        assert!(walk(&raw, Game::Warband).is_none());
         let mut doc = parse(&raw).unwrap();
         assert_eq!(doc.kind_name, KIND_FIRE);
         assert_eq!(doc.to_bytes().unwrap(), raw);
@@ -901,6 +991,47 @@ pub(crate) mod tests {
         assert_eq!(parse(&out).unwrap().view.pointer("/Inventory/Item 9"), Some(&json!(2)));
         assert_eq!((FIRE_ITEMS[126].0, FIRE_ITEMS[604].0, FIRE_TROOPS[339]), ("Bread", "Pistol", "Prince Yuri Boryatinsky"));
         assert_eq!(FIRE_ITEMS[149], ("Saddle Horse", 110, true));
+    }
+
+    #[test]
+    fn the_first_game_has_points_after_gold_and_no_item_list() {
+        let raw = made_up(Game::First);
+        let mut doc = parse(&raw).unwrap();
+        assert_eq!(doc.kind_name, KIND_FIRST);
+        assert_eq!(doc.to_bytes().unwrap(), raw);
+        let v = &doc.view;
+        for (path, want) in [("/Player/Gold", 2500), ("/Player/Experience", 9000), ("/Player/Level", 12), ("/Player/Skill points", 2), ("/Player/Skills/Leadership", 3)] {
+            assert_eq!(v.pointer(path), Some(&json!(want)), "{path}");
+        }
+        assert_eq!(v.pointer("/Companions/0/Name"), Some(&json!("Borcha")));
+        assert_eq!(v.pointer("/Troops/0/Troops"), Some(&json!(12)));
+        assert!(v.get("Inventory").is_none() && v.pointer("/Player/Weapon proficiencies/Firearms").is_none());
+        doc.set("/Player/Gold", json!(100_000)).unwrap();
+        doc.set("/Player/Skills/Inventory Management", json!(10)).unwrap();
+        doc.set("/Troops/0/Troops", json!(4)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), raw.len());
+        assert_eq!(parse(&out).unwrap().view.pointer("/Player/Gold"), Some(&json!(100_000)));
+        assert_eq!(i32_at(&out, read(&out).unwrap().stacks[2].upgradeable.unwrap()), 4);
+        crate::edit_fuzz::edits_hold("sg00.sav", &raw, 20);
+    }
+
+    #[test]
+    fn captured_lords_between_other_prisoners_have_no_extra_data() {
+        // Troop 7 becomes a hero, so of the four stacks only the last has extra data.
+        let mut raw = sample();
+        let s = read(&raw).unwrap();
+        let flags = s.troops[7].points - 12;
+        raw[flags] |= TF_HERO as u8;
+        assert!(read(&raw).is_none(), "the extra data no longer agrees with the troops");
+        let at = s.stacks[2].upgradeable.unwrap() - 4;
+        let end = s.stacks[2].count;
+        raw.drain(at..at + 136);
+        // A hero also has gold and an inventory.
+        let hero = s.troops[7].points + 16 - 136;
+        raw.splice(hero..hero, [vec![0; 16 + 96 * 8 + 80 + 32], vec![0]].concat());
+        let s = read(&raw).unwrap();
+        assert_eq!((s.stacks[2].count, s.stacks[2].upgradeable, s.stacks[3].upgradeable), (end, None, Some(at + 4)));
     }
 
     #[test]
@@ -1034,7 +1165,7 @@ pub(crate) mod tests {
     #[test]
     fn runs_of_edits_hold() {
         crate::edit_fuzz::edits_hold("sample", &sample(), 30);
-        crate::edit_fuzz::edits_hold("made_up", &made_up(true), 30);
-        crate::edit_fuzz::edits_hold("made_up", &made_up(false), 30);
+        crate::edit_fuzz::edits_hold("made_up", &made_up(Game::Fire), 30);
+        crate::edit_fuzz::edits_hold("made_up", &made_up(Game::Warband), 30);
     }
 }

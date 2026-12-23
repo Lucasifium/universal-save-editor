@@ -300,7 +300,7 @@ pub const BRAWL: Spec = Spec {
     kind: Some(crate::fmt::classics::BRAWL),
     markers: &[],
     subtitle: "The autosv0.bin file of a Wii save, as copied off the console or out of an emulator.",
-    tiles: &[],
+    tiles: &[("Golden Hammers", "/Status/Golden Hammers/Value"), ("Coins", "/Status/Coins/Value")],
     sections: &[
         Section { title: "Status", rows: &[("Golden Hammers", "/Status/Golden Hammers/Value"), ("Coins", "/Status/Coins/Value")] },
         Section { title: "Records", rows: &[("Times turned on", "/Records/Times turned on/Value"), ("Matches watched", "/Records/Matches watched/Value"), ("Time matches", "/Records/Time matches/Value"), ("Stock matches", "/Records/Stock matches/Value"), ("Coin matches", "/Records/Coin matches/Value"), ("Other matches", "/Records/Other matches/Value"), ("Fighters in versus matches", "/Records/Fighters in versus matches/Value"), ("Matches reset", "/Records/Matches reset/Value"), ("Damage dealt", "/Records/Damage dealt/Value"), ("KOs", "/Records/KOs/Value"), ("Self-destructs", "/Records/Self-destructs/Value")] },
