@@ -775,7 +775,7 @@ pub fn same_layers(a: &[Layer], b: &[Layer]) -> bool {
 /// and after a count is set to 0, everything but the entry that is now empty.
 pub fn verified(check: &Content, edited: &Content) -> bool {
     same_data(check, edited)
-        || matches!((check, edited), (Content::Tree(c), Content::Tree(e)) if e.compared_by_values() && e.agrees_with(c) || e.emptied_in(c))
+        || matches!((check, edited), (Content::Tree(c), Content::Tree(e)) if e.compared_by_values() && e.agrees_with(c) || e.emptied_in(c) || e.differs_in_offers(c))
 }
 
 /// Do two decoded contents carry the same data? Used to verify a save before writing it.
@@ -795,7 +795,7 @@ pub fn same_data(a: &Content, b: &Content) -> bool {
 
 /// Is it the same JSON when a whole number may be kept as a decimal one (`1e18` for
 /// 1000000000000000000), as the saves of web games do?
-fn same_json(a: &Value, b: &Value) -> bool {
+pub fn same_json(a: &Value, b: &Value) -> bool {
     match (a, b) {
         (Value::Object(x), Value::Object(y)) => x.len() == y.len() && x.iter().all(|(k, v)| y.get(k).is_some_and(|w| same_json(v, w))),
         (Value::Array(x), Value::Array(y)) => x.len() == y.len() && x.iter().zip(y).all(|(v, w)| same_json(v, w)),
@@ -1218,6 +1218,8 @@ fn generic_unzip(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
         None if names.iter().any(|n| n == fmt::pillars2::ENTRY) && names.iter().any(|n| n == "gameglobalobjects.lvl") => fmt::pillars2::ENTRY.to_string(),
         // Star Wars: Zero Company keeps the campaign in one entry among several Unreal ones.
         None if names.iter().any(|n| n == fmt::zero_company::ENTRY) && fmt::zero_company::BESIDE.iter().all(|b| names.iter().any(|n| n == b)) => fmt::zero_company::ENTRY.to_string(),
+        // The Fall: the party is in the area it stands in, and the other areas can be as big.
+        None if fmt::fall_gaia::BESIDE.iter().chain([&fmt::fall_gaia::ENTRY]).all(|b| names.iter().any(|n| n == b)) => fmt::fall_gaia::ENTRY.to_string(),
         None => {
             // The likeliest first (by name, then by size), so that only entries up to the first
             // one that can be edited are decoded.
@@ -4923,6 +4925,17 @@ mod tests {
         let state = doc.to_bytes().unwrap();
         assert_eq!(&out[h.len..h.len + h.meta_len], &state[..h.meta_len]);
         assert_eq!(&out[h.len + h.meta_len..h.len + h.meta_len + 4], b"PK\x03\x04");
+    }
+
+    #[test]
+    fn the_fall_opens_the_area_the_party_is_in() {
+        let mut w = zip::ZipWriter::new(Cursor::new(Vec::new()));
+        for (name, len) in [("info", 9), ("preview.png", 9), ("act_mission", 50), ("old_mission", 90_000)] {
+            w.start_file(name, zip::write::SimpleFileOptions::default()).unwrap();
+            w.write_all(&vec![b'x'; len]).unwrap();
+        }
+        let zip = w.finish().unwrap().into_inner();
+        assert_eq!(generic_unzip(&zip, &mut Ctx { opts: &Options::default(), zip_entries: vec![], hint: None }).unwrap().1.len(), 50);
     }
 
     #[test]
