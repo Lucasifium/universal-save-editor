@@ -30,6 +30,7 @@ pub mod fear;
 pub mod ghost_master;
 pub mod gta2;
 pub mod halo1;
+pub mod lost_crown;
 pub mod kaze;
 pub mod lost_planet3;
 pub mod manhunt;
@@ -146,6 +147,8 @@ pub mod acnh;
 pub mod acnl;
 pub mod fe_engage;
 pub mod adf;
+pub mod adf_pop;
+pub mod cotw_species;
 pub mod forest;
 pub mod forest_items;
 pub mod mechanicus;
@@ -297,6 +300,7 @@ pub mod larian_add;
 pub mod bg3_add;
 pub mod lsf;
 pub mod lsmf;
+pub mod ori_wisps;
 pub mod osiris;
 pub mod bg3_flags;
 pub mod lspk;
@@ -762,6 +766,7 @@ pub mod sky;
 mod sky_items;
 pub mod mm7;
 pub mod kbii;
+pub mod muse_dash;
 pub mod mw5;
 pub mod psychonauts2;
 pub mod divine_divinity;
@@ -805,6 +810,7 @@ pub mod sacred2;
 pub mod space_siege;
 pub mod lba2;
 pub mod painkiller;
+pub mod we_happy_few;
 pub mod weird_west;
 pub mod lionheart;
 pub mod dark_sector;
@@ -963,6 +969,7 @@ pub mod zomboid;
 #[cfg(not(target_arch = "wasm32"))]
 pub mod vintagestory;
 pub mod necesse;
+pub mod necesse_items;
 pub mod bloodmoney;
 pub mod kcd1;
 pub mod kcd2;
@@ -1062,6 +1069,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if gunfire::looks(d) {
         if let Ok(t) = gunfire::parse(d) {
+            return Some(t);
+        }
+    }
+    if muse_dash::looks(d) {
+        if let Ok(t) = muse_dash::parse(d) {
             return Some(t);
         }
     }
@@ -2275,6 +2287,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if ori_wisps::looks(d) {
+        if let Ok(t) = ori_wisps::parse(d) {
+            return Some(t);
+        }
+    }
     if naheulbeuk::looks(d) {
         if let Ok(t) = naheulbeuk::parse(d) {
             return Some(t);
@@ -2322,6 +2339,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if system_shock_2023::looks(d) {
         if let Ok(t) = system_shock_2023::parse(d) {
+            return Some(t);
+        }
+    }
+    if we_happy_few::looks(d) {
+        if let Ok(t) = we_happy_few::parse(d) {
             return Some(t);
         }
     }
@@ -2685,6 +2707,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if forest::looks(d) {
         if let Ok(t) = forest::parse(d) {
+            return Some(t);
+        }
+    }
+    if adf_pop::looks(d) {
+        if let Ok(t) = adf_pop::parse(d) {
             return Some(t);
         }
     }

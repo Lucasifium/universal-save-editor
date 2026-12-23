@@ -5573,6 +5573,196 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 勾选后保存，露娜伊斯便会拥有它。只列出你还没有的东西，法术和戒指需要先有对应的法球。物品和装备从一件开始。门禁卡和剧情物品不在此列。
 
+# src/game_ui/rain_world.rs
+
+Slugcat
+= 蛞蝓猫
+
+thp_player_profile_adf, animal_population_* (also in each slots folder)
+= thp_player_profile_adf、animal_population_*（每个 slots 文件夹中也有）
+
+# src/game_ui/cotw.rs
+
+Raises every crafting part, infected trophy and herb in the backpack to 999, the most one stack holds. UV shrooms and the stash are left alone.
+= 将背包中的所有制作零件、感染者战利品和草药提高到 999，即一组的上限。UV 蘑菇和储藏箱保持不变。
+
+Game screen: a character's health and mana, everything they carry by name with its amount, and items to add
+= 游戏界面：角色的生命和魔力、携带的所有物品名称与数量，以及可添加的物品
+
+Game screen: cash, level, XP and the skill and perk points of the profile; every animal of a reserve with its weight, trophy score and medal, Great Ones, and hunting pressure
+= 游戏界面：档案的现金、等级、经验、技能点和特长点；保护区中每只动物的体重、战利品评分和奖牌、传奇巨兽以及狩猎压力
+
+Game screen: cash, the tools you own with their ammunition and upgrades, mission scores, characters and valuables
+= 游戏界面：现金、拥有的工具及其弹药和升级、任务得分、角色和贵重物品
+
+Game screen: each slugcat's cycle, food, karma, passages, echoes and reputation, and the unlocked arenas, creatures and safari regions
+= 游戏界面：每只蛞蝓猫的循环、食物、业力、通道、回响和声望，以及已解锁的竞技场、生物和游猎区域
+
+# src/game_ui/necesse.rs
+
+Seeds and saplings
+= 种子与树苗
+
+Void bag
+= 虚空袋
+
+Party supplies
+= 队伍补给
+
+Held on the cursor
+= 光标拿着的物品
+
+The most is {0}, before what the gear adds.
+= 上限为 {0}，不含装备加成。
+
+Each item has its own stack size in the game, so stay near the amounts you normally see.
+= 游戏中每种物品的堆叠上限不同，请保持在平时常见的数量附近。
+
+Set how many you want. New items go into free slots of the inventory.
+= 设置想要的数量。新物品会放进物品栏的空位。
+
+The inventory only has {0} free slots.
+= 物品栏只有 {0} 个空位。
+
+# src/game_ui/rain_world.rs
+
+Mark of communication
+= 交流印记
+
+Neuron glow
+= 神经元微光
+
+Citizen ID drone
+= 公民身份无人机
+
+Cycles survived
+= 存活周期数
+
+Seconds alive
+= 存活秒数
+
+Passages
+= 通行成就
+
+Last shelter: {0}
+= 最近的避难所：{0}
+
+Hunter only has about 20 cycles to finish the story, so a lower cycle gives more time.
+= Hunter 只有大约 20 个周期来完成故事，调低周期就能多出时间。
+
+A completed passage lets you travel to a shelter once. Set a used one back to Complete to travel again.
+= 完成的通行成就可以让你前往避难所一次。把用过的改回已完成，就能再用一次。
+
+Meeting an echo raises the karma cap. Set that above; this only decides whether the echo is still there.
+= 遇见回响会提高业力上限，上限在上方设置。这里只决定回响是否还在原地。
+
+Make them friendly everywhere
+= 让它们在各地都友好
+
+Sets the reputation with this kind of creature to 1 in every region.
+= 将你在各区域对这类生物的声望设为 1。
+
+They already like you as much as they can.
+= 它们对你的好感已经最高。
+
+From -1 (they attack on sight) to 1 (friends).
+= 从 -1（见面就攻击）到 1（朋友）。
+
+Finishing a campaign opens the next ones in the menu.
+= 通关一个战役后，菜单中会开放后续战役。
+
+Unlock everything in this list
+= 解锁此列表中的全部内容
+
+As if you had found the token of each.
+= 相当于你已找到每一项的代币。
+
+Everywhere
+= 各处
+
+Safari regions
+= 观光区域
+
+Finished campaigns
+= 已通关的战役
+
+In progress
+= 进行中
+
+Used
+= 已使用
+
+Not used
+= 未使用
+
+Not met
+= 未遇见
+
+# src/game_ui/cotw.rs
+
+Clear hunting pressure
+= 清除狩猎压力
+
+Kills in one place make animals leave it. This clears the marks on the whole map.
+= 在同一地点频繁猎杀会赶走动物。此操作会清除整张地图上的痕迹。
+
+There is no hunting pressure in this reserve.
+= 这个保护区没有狩猎压力。
+
+{0} animals
+= {0} 只动物
+
+Animals: {0}, diamonds: {1}, Great Ones: {2}
+= {0} 只动物，{1} 只钻石级，{2} 只传奇巨兽
+
+The weights and scores of this species are not known yet, so it is only counted.
+= 该物种的体重和评分尚不清楚，因此只显示数量。
+
+Make them all diamonds
+= 全部设为钻石级
+
+Raises the weight and trophy score of every animal of this species that can be one. Great Ones stay as they are.
+= 提高该物种中所有可成为钻石级的动物的体重和战利品评分。传奇巨兽保持不变。
+
+Every animal that can be a diamond is one already.
+= 所有可成为钻石级的动物都已经是钻石级。
+
+Picking a medal sets a weight and a score that earn it. Females without a trophy can't have one.
+= 选择奖牌会设定相应的体重和评分。没有战利品的雌性无法获得奖牌。
+
+Only males can be Great Ones.
+= 只有雄性才能成为传奇巨兽。
+
+Trophy score
+= 战利品评分
+
+Great One
+= 传奇巨兽
+
+Spots under hunting pressure
+= 有狩猎压力的地点
+
+Close the game first. The number in the file's name is the reserve, starting with 0 for Hirschfelden.
+= 请先关闭游戏。文件名中的数字是保护区编号，0 为赫希费尔登。
+
+animal_population_0 and the files after it in your Saves folder, one for each reserve. Every animal with its weight, trophy score and medal, and the hunting pressure on the map. Close the game first.
+= Saves 文件夹中的 animal_population_0 及其后的文件，每个保护区一个。包含每只动物的体重、战利品评分和奖牌，以及地图上的狩猎压力。请先关闭游戏。
+
+Stretch
+= 伸展
+
+1 means learned.
+= 1 表示已学会。
+
+savegame.xml from Documents\\Teardown. Cash, the tools you own with their ammunition and upgrades, mission scores, characters and the valuables you have found. Upgrades beyond what the shop sells can look odd in the game.
+= 来自 Documents\Teardown的 savegame.xml。包含现金、拥有的工具及其弹药和升级、任务得分、角色以及找到的贵重物品。超出商店出售范围的升级在游戏中可能显得奇怪。
+
+A character from saves\\characters, or players\\<steam id>.dat inside a world's save folder. Health, mana, everything the character carries, and items to add. Close the game first.
+= saves\characters 中的角色，或世界存档文件夹内的 players\<steam id>.dat。包含生命、魔力、角色携带的所有物品以及可添加的物品。请先关闭游戏。
+
+sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. Every slugcat's campaign with its karma, passages, echoes and reputation, and what you have unlocked. Close the game first.
+= 来自 %USERPROFILE%\AppData\LocalLow\Videocult\Rain World 的 sav。包含每只蛞蝓猫战役的业力、通道、回响和声望，以及已解锁的内容。请先关闭游戏。
+
 # src/game_ui/Dying Light
 
 Agility, Power and Survivor go up to 24–25 (Legend higher). The game may work a level out again from the experience, so raise both.
@@ -15667,9 +15857,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 0–100. Skills never trained sit a little below zero; the game levels them up from there.
 = 0–100。从未训练过的技能略低于零，游戏会从该值开始为其升级。
 
-1 means learned. Everything else in the save (items, map, quests) is in the Values tab.
-= 1表示已学会。存档中的其他内容（物品、地图、任务）在“数值”选项卡中。
-
 1-Up Deluxe
 = 1-Up Deluxe
 
@@ -16728,9 +16915,6 @@ Block
 Block:
 = 格挡:
 
-Blowtorch
-= 喷灯
-
 Blue
 = 蓝色
 
@@ -16781,9 +16965,6 @@ Bomb Bag
 
 Bomb capacity upgrades (0-7)
 = 炸弹容量升级(0-7)
-
-Bomb damage
-= 炸弹伤害
 
 Bombchu
 = 炸弹鼠
@@ -18933,12 +19114,6 @@ Gullwings
 Gun
 = 枪
 
-Gun damage
-= 枪械伤害
-
-Gun range
-= 枪械射程
-
 Gungeoneers
 = Gungeoneers
 
@@ -20840,12 +21015,6 @@ Piloting
 Pineapple Beach
 = Pineapple Beach
 
-Pipe bomb
-= 土制炸弹
-
-Pipe bomb damage
-= 土制炸弹伤害
-
 Piton belt
 = 岩钉腰带
 
@@ -20854,15 +21023,6 @@ Pixels
 
 Place
 = 地点
-
-Plank
-= 木板
-
-Plank length
-= 木板长度
-
-Plank width
-= 木板宽度
 
 Plasma
 = 等离子
@@ -21194,9 +21354,6 @@ Raises the count of each item you already hold to 99.
 Raises the six nano-element and polymer crafting materials you already have to 1,000, the stack size the game's materials database lists. Gold, cores, bait, grenades, potions, gear and key items are left alone.
 = 将已拥有的六种纳米元素和聚合物制作材料提升到 1,000,即游戏材料数据库列出的堆叠数。金币、核心、鱼饵、手雷、药水、装备和关键物品不受影响。
 
-Range, damage and size upgrades
-= 射程、伤害和体型升级
-
 Ranger
 = 游侠
 
@@ -21445,9 +21602,6 @@ Ring of Vlad
 
 Rivals beaten
 = 击败的对手
-
-Rocket
-= 火箭
 
 Rocket damage
 = 火箭伤害
@@ -21871,12 +22025,6 @@ Short blade
 
 Shotgun
 = 霰弹枪
-
-Shotgun damage
-= 霰弹枪伤害
-
-Shotgun range
-= 霰弹枪射程
 
 Shovel / flute
 = 铲子 / 笛子
@@ -24010,9 +24158,6 @@ file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Hea
 
 save.dloop in Saved Games\\Arkane Studios\\Deathloop\\base\\savegame\\<Steam id>\\SLOT01. The save's compressed data is unpacked and packed again with the compression library of any game on this PC (the game's own works), and the file's checksum is made again. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. Weapons, trinkets and slabs are stored as numbers and are not listed.
 = Saved Games\Arkane Studios\Deathloop\base\savegame\<Steam id>\SLOT01 中的 save.dloop。存档的 压缩数据会被解包，并用本机任意游戏的 压缩库（游戏自带的即可）重新打包，同时重新生成文件校验和。请先关闭游戏并为其关闭 Steam 云，否则 Steam 可能会恢复旧存档。武器、饰品和石板以数字形式存储，不会列出。
-
-savegame.xml from Documents\\Teardown (inside the game's data folder). Cash, tool ammunition and tool upgrades, and each mission's score. Upgrades beyond what the shop sells can look odd in the game.
-= Documents\Teardown（游戏数据文件夹内）中的 savegame.xml。现金、工具弹药和升级，以及每个任务的分数。超出商店出售范围的升级在游戏中可能显得异常。
 
 savegame\\SLOT<n>\\checkpoint.dat: Raw Whalebone, runes and ammo. Each ammo count goes up to what the save says the player can carry. The save is unpacked and packed again, with its check value, on save.
 = savegame\SLOT<n>\checkpoint.dat：生鲸骨、符文和弹药。每种弹药数量最高到存档所示的玩家携带上限。保存时会解包存档并连同校验值重新打包。
@@ -38698,14 +38843,8 @@ Game screen: cash and the crib stash (in cents), respect level and respect, stun
 Game screen: cash, Eridium, level and experience, specialization, skill points to spend, play time and ammunition for each character save, and every piece of gear in the backpack, the lost loot machine and the bank by its kind and level, with the level to change (equipped gear in both places the save keeps it) and the item code to copy or replace. The save is unlocked with the Steam account found in its folder and packed again when you save
 = 游戏界面：每个角色存档的现金、Eridium、等级和经验、专精、可用技能点、游戏时间和弹药。另外列出背包、遗失战利品机和银行中的每件装备的种类和等级，可修改等级（已装备的物品在存档的两处同时修改），并可复制或替换物品代码。存档会使用其文件夹中找到的 Steam 账户解锁，并在保存时重新打包
 
-Game screen: cash, every tool's ammunition and range, damage and size upgrades
-= 游戏界面：现金、每件工具的弹药、射程、伤害和尺寸升级
-
 Game screen: cash, fuel, ammunition, supplies and the day of the expedition
 = 游戏界面：现金、燃料、弹药、补给和远征的天数
-
-Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
-= 游戏界面：个人资料的现金、等级、XP 以及技能点和特技点，读取自 ADF 文件自带的类型定义并就地编辑
 
 Game screen: cash
 = 游戏界面：现金
@@ -39651,9 +39790,6 @@ the exported save .txt
 
 the folder the game writes SAVE0.sav to (a Deltatraveler folder under LocalLow is searched; otherwise open the file with the file browser)
 = 游戏写入 SAVE0.sav 的文件夹（会在 LocalLow 下搜索 Deltatraveler 文件夹；否则请用文件浏览器打开文件）
-
-thp_player_profile_adf (also in each slots folder)
-= thp_player_profile_adf（每个 slots 文件夹中也有）
 
 user1.dat, user2.dat … (users.dat lists the profiles)
 = user1.dat、user2.dat …（users.dat 列出各个个人资料）
@@ -43596,12 +43732,6 @@ Karma cap (0 to 9)
 Karma flower (0 or 1)
 = 业力之花（0 或 1）
 
-Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's salted checksum is made again and the file keeps its size
-= 游戏界面：每只蛞蝓猫战役的轮回、食物、业力、业力上限和业力之花；存档的加盐校验和会重新计算，文件大小保持不变
-
-sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
-= %USERPROFILE%\AppData\LocalLow\Videocult\Rain World 中的 sav。每只蛞蝓猫战役的轮回、食物、业力、业力上限和业力之花。只修改主副本（同一文件中的备份副本保留旧值）。请先关闭游戏。
-
 # Don't Starve Together screen
 Days into the season
 = 本季已过天数
@@ -47467,12 +47597,6 @@ Game screen: the first player's health and food, and the size of every stack in 
 = 游戏界面：第一位玩家的生命值和食物，以及快捷栏和背包（含包袋）中每个堆叠的数量（名称来自世界自带的物品列表）。带有“制作材料拉满”按钮
 
 # Necesse
-players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
-= 世界存档文件夹中的 players/<Steam ID>.dat。角色的生命值和魔力，以及主物品栏中每个堆叠的数量（堆叠上限因物品而异，请保持在游戏允许的范围内）。请先关闭游戏。
-
-Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place)
-= 游戏界面：从世界的玩家文件（纯文本，原位修改）读取角色的生命值和魔力，以及主物品栏中每个堆叠的数量
-
 # F1 Manager 2022
 Manager
 = 经理
@@ -65138,3 +65262,114 @@ Sanity upgrades
 
 Dark Shrine weapons
 = 暗之神社武器
+
+*.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious 中的 *.savegame。现金、生命值、护甲、制作材料，以及背包和武器中的弹药。请先关闭游戏。
+
+Game screen: cash, health, armor, crafting materials, and the ammo in your bag and in your weapons
+= 游戏界面：现金、生命值、护甲、制作材料，以及背包和武器中的弹药
+
+PopSaveGame*.AlkSave from Documents\My Games\Prince Of Persia The Lost Crown\Saves. Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades. Close the game first.
+= Documents\My Games\Prince Of Persia The Lost Crown\Saves 中的 PopSaveGame*.AlkSave。时间水晶、薛西斯硬币、箭矢、治疗药水、护符栏位和升级。请先关闭游戏。
+
+Game screen: Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades
+= 游戏界面：时间水晶、薛西斯硬币、箭矢、治疗药水、护符栏位和升级
+
+AutoSave.sav from Documents\We Happy Few\SaveGames\<slot>. The amount and condition of everything you carry or keep in the stash, and the skills you have learned. Close the game first.
+= Documents\We Happy Few\SaveGames\<slot> 中的 AutoSave.sav。你携带或存放在储物处的所有物品的数量和状态，以及已学会的技能。请先关闭游戏。
+
+Game screen: the amount and condition of everything you carry or keep in the stash, and the skills you have learned
+= 游戏界面：你携带或存放在储物处的所有物品的数量和状态，以及已学会的技能
+
+Rounds loaded, primary weapon
+= 已装填子弹，主武器
+
+Condition, primary weapon
+= 状态，主武器
+
+Rounds loaded, sidearm
+= 已装填子弹，副武器
+
+Condition, sidearm
+= 状态，副武器
+
+Sargon
+= 萨尔贡
+
+Time Crystals
+= 时间水晶
+
+Xerxes Coins
+= 薛西斯硬币
+
+Azure Damascus Ingots
+= 蔚蓝大马士革钢锭
+
+Soma Tree Petals
+= 苏摩树花瓣
+
+Sword upgrades
+= 剑升级
+
+Bow upgrades
+= 弓升级
+
+Quiver upgrades
+= 箭袋升级
+
+Healing potion upgrades
+= 治疗药水升级
+
+Healing effect upgrades
+= 治疗效果升级
+
+Amulet slots
+= 护符栏位
+
+Holster
+= 枪套
+
+Pneumatic Stash
+= 气动储物处
+
+*MuseDashSaves.sav from %LOCALAPPDATA%\Steam\MuseDash. Experience and the pieces won for every character and elfin. Close the game first.
+= %LOCALAPPDATA%\Steam\MuseDash 中的 *MuseDashSaves.sav。经验值，以及每个角色和精灵已获得的碎片。请先关闭游戏。
+
+Game screen: experience and the pieces won for every character and elfin
+= 游戏界面：经验值，以及每个角色和精灵已获得的碎片
+
+Elfins
+= 精灵
+
+saveFile*.uberstate from %LOCALAPPDATA%\Ori and the Will of The Wisps. Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards. Close the game first.
+= %LOCALAPPDATA%\Ori and the Will of The Wisps 中的 saveFile*.uberstate。精神之光、戈列克矿石、钥匙石、生命值、能量、难度、能力和精神碎片。请先关闭游戏。
+
+Game screen: Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards
+= 游戏界面：精神之光、戈列克矿石、钥匙石、生命值、能量、难度、能力和精神碎片
+
+Spirit Light
+= 精神之光
+
+Gorlek Ore
+= 戈列克矿石
+
+Shard slots
+= 碎片栏位
+
+DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id> 中的 DATA。每名战士的活力、力量、速度和投掷伤害。请先关闭游戏。
+
+Game screen: vigour, strength, speed and throwing damage of every warrior
+= 游戏界面：每名战士的活力、力量、速度和投掷伤害
+
+Warriors
+= 战士
+
+Vigour
+= 活力
+
+Throw damage
+= 投掷伤害
+
+%LOCALAPPDATA%\Ori and the Will of The Wisps
+= %LOCALAPPDATA%\Ori and the Will of The Wisps

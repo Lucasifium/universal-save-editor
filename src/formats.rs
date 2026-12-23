@@ -289,6 +289,8 @@ pub enum Layer {
     Ds1(Arc<fmt::ds1::Wrap>),
     /// Control (Remedy): two u32 versions, then a CRC-32 of the rest.
     RemedyCrc { head: [u8; 8] },
+    /// Prince of Persia: The Lost Crown: a head, then a name and a JSON text in gzip.
+    LostCrown(fmt::lost_crown::Wrap),
     /// Yakuza (Dragon Engine): XORed JSON and a check of it at the end.
     Rgg(fmt::rgg::Wrap),
     /// BioShock Remastered: zlib blocks unpacked in place, packed back into the same space.
@@ -614,6 +616,7 @@ impl Layer {
             Layer::MetroPlayer { .. } => "Metro level save (LZ4)".into(),
             Layer::Rgmh { blocks, .. } => format!("BioShock Remastered save ({} zlib blocks)", blocks.len()),
             Layer::RemedyCrc { .. } => "Control save (CRC-32)".into(),
+            Layer::LostCrown(_) => "Prince of Persia: The Lost Crown save (gzip)".into(),
             Layer::Ffxv { .. } => "Final Fantasy XV save encryption".into(),
             Layer::Ao { kai } => if kai.is_some() { "Zero or Ao no Kiseki KAI save encryption (AES)".into() } else { "Trails from Zero or to Azure save (zstd)".into() },
             Layer::Forspoken { .. } => "Forspoken save encryption (AES, MD5)".into(),
@@ -1700,6 +1703,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Bioshock { chunks } => fmt::bioshock::pack(chunks, &data)?,
         Layer::Ue3Pkg(l) => fmt::ue3pkg::pack(l, &data)?,
         Layer::Rgg(w) => fmt::rgg::encrypt(w, &data),
+        Layer::LostCrown(w) => fmt::lost_crown::pack(w, &data)?,
         Layer::RemedyCrc { head } => {
             let mut h = flate2::Crc::new();
             h.update(&data);
@@ -2779,6 +2783,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return Some((Layer::RemedyCrc { head: data[..8].try_into().unwrap() }, data[12..].to_vec()));
         }
     }
+    if let Some((w, p)) = fmt::lost_crown::unpack(data) {
+        return Some((Layer::LostCrown(w), p));
+    }
     if let Some((w, p)) = fmt::rgg::decrypt(data) {
         return Some((Layer::Rgg(w), p));
     }
@@ -3554,6 +3561,13 @@ fn peel_header(data: &[u8]) -> Option<(Vec<u8>, &'static str, &'static str, Vec<
             && std::str::from_utf8(&quoted).is_ok_and(|t| parse_json(t.trim()).is_some())
         {
             return Some((data[..at].to_vec(), GUNGEON_KEY, EXIT_GUNGEON, quoted));
+        }
+    }
+    // Gods Will Fall puts the version of its data in one byte before the .NET part.
+    if let Some((_, net)) = data.split_first().filter(|(_, net)| fmt::nrbf::looks(net)) {
+        let has = |name: &[u8]| net[..net.len().min(800)].windows(name.len()).any(|w| w == name);
+        if has(b"\x09GameState") && has(b"HagsVisited") {
+            return Some((data[..1].to_vec(), "", "Gods Will Fall save", net.to_vec()));
         }
     }
     None
