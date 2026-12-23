@@ -1,0 +1,22 @@
+name = "Yuppie Psycho"
+tab = "Brian"
+accent = [190, 70, 70]
+kind = "Yuppie Psycho save"
+markers = ["/Credits"]
+subtitle = '''save_<time> (one file per save, named after it) from <game folder>\saves. Credits, and how many of each item you carry. Close the game first.'''
+tiles = [
+    ["Credits", "/Credits"],
+    ["Place", "/Place"],
+]
+
+[[sections]]
+title = "Brian"
+rows = [
+    ["Credits", "/Credits"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = ["/Item"]
+cols = [["Count", "/Count"]]

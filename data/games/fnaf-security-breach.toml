@@ -1,0 +1,38 @@
+name = "Five Nights at Freddy's: Security Breach"
+tab = "Gregory"
+accent = [90, 150, 220]
+kind = "Unreal Engine save (FNAFSaveData)"
+markers = ["/InventorySaveData/SecurityLevel", "/FreddyUpgrades"]
+subtitle = '''SaveGameSlot<n>.sav (one file per slot) from %LOCALAPPDATA%\fnaf9\Saved\SaveGames. Security level, flash charges, Fazwatch and Freddy power, Freddy's upgrades and arcade high scores. Close the game first.'''
+tiles = [
+    ["Hour", "/Hour"],
+    ["Security level", "/InventorySaveData/SecurityLevel"],
+]
+
+[[sections]]
+title = "Gregory"
+rows = [
+    ["Security level", "/InventorySaveData/SecurityLevel"],
+    ["Party passes used", "/InventorySaveData/UsedPartyPassCount"],
+    ["Flash charges", "/InventorySaveData/NumFlashCharges"],
+    ["Fazwatch power", "/FazwatchPowerSaveData/PowerLevel"],
+    ["Most Fazwatch power", "/FazwatchPowerSaveData/MaxPowerLevel"],
+]
+
+[[sections]]
+title = "Freddy"
+rows = [
+    ["Power", "/FreddyPowerSaveData/PowerLevel"],
+    ["Most power", "/FreddyPowerSaveData/MaxPowerLevel"],
+    ["Power upgrade", "/FreddyUpgrades/HasPowerUpgrade"],
+    ["Chica's beak", "/FreddyUpgrades/HasChicaBeak"],
+    ["Monty's claws", "/FreddyUpgrades/HasMontyClaws"],
+    ["Roxy's eyes", "/FreddyUpgrades/HasRoxyEyes"],
+]
+
+[[sections]]
+title = "Arcade high scores"
+rows = [
+    ["Balloon World", "/ArcadeSaveData/BalloonWorld/HighScore"],
+    ["Monty Golf", "/ArcadeSaveData/MinigolfOne/HighScore"],
+]

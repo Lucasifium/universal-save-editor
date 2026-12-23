@@ -1,0 +1,15 @@
+name = "Just Die Already"
+tab = "Retirement"
+accent = [200, 120, 60]
+kind = "JSON"
+markers = ["/JDPlayerResourceSystem/properties"]
+subtitle = '''DMSaveGameData_0.sav from %LOCALAPPDATA%\JDGame\Saved\SaveGames. The tickets you hold. Close the game first.'''
+tiles = [
+    ["Tickets", "/JDPlayerResourceSystem/properties/CurrentPlayerTickets"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Tickets", "/JDPlayerResourceSystem/properties/CurrentPlayerTickets"],
+]

@@ -16,16 +16,16 @@ use std::io::{Read, Write};
 use std::sync::Arc;
 
 pub const KIND: &str = "Tropico 4 save";
-const BLOCK: usize = 0x1_0000;
+pub(super) const BLOCK: usize = 0x1_0000;
 const MAX_INNER: usize = 400 << 20;
-const MOST: i64 = 999_999_999;
+pub(super) const MOST: i64 = 999_999_999;
 
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
+pub(super) fn u32_at(d: &[u8], at: usize) -> Option<u32> {
     Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
 }
 
 /// Where each packed block starts, and the end of the file.
-fn blocks(d: &[u8]) -> Option<Vec<usize>> {
+pub(super) fn blocks(d: &[u8]) -> Option<Vec<usize>> {
     let first = u32_at(d, 12)? as usize;
     let size = u32_at(d, 4)? as usize;
     if !d.starts_with(b"ZLIB") || u32_at(d, 8)? as usize != BLOCK || size > MAX_INNER {
@@ -45,7 +45,7 @@ fn unpack(packed: &[u8]) -> Option<Vec<u8>> {
     (out.len() <= BLOCK).then_some(out)
 }
 
-fn unpack_all(d: &[u8]) -> Option<Vec<u8>> {
+pub(super) fn unpack_all(d: &[u8]) -> Option<Vec<u8>> {
     let at = blocks(d)?;
     let mut out = Vec::with_capacity(u32_at(d, 4)? as usize);
     for w in at.windows(2) {
@@ -120,7 +120,7 @@ fn new_menu(text: &[u8], n: i64) -> Option<Vec<u8>> {
 }
 
 /// The id of the text object `key`.
-fn text_ids(d: &[u8], key: &str) -> Vec<[u8; 4]> {
+pub(super) fn text_ids(d: &[u8], key: &str) -> Vec<[u8; 4]> {
     let mark = [&4u32.to_le_bytes()[..], &(key.len() as u32).to_le_bytes(), key.as_bytes()].concat();
     let mut out = vec![];
     let mut from = 0;
@@ -135,7 +135,7 @@ fn text_ids(d: &[u8], key: &str) -> Vec<[u8; 4]> {
 }
 
 /// Numbers of their own stored under `key` between two places: where the value is.
-fn numbers(d: &[u8], key: &str, from: usize, to: usize) -> Vec<usize> {
+pub(super) fn numbers(d: &[u8], key: &str, from: usize, to: usize) -> Vec<usize> {
     let ids = text_ids(d, key);
     // A save keeps each text once.
     if ids.len() > 64 {
@@ -156,6 +156,25 @@ fn numbers(d: &[u8], key: &str, from: usize, to: usize) -> Vec<usize> {
         }
     }
     out
+}
+
+/// `file` with `data` in place of `before`: only the blocks that differ are packed again.
+pub(super) fn repack(file: &[u8], before: &[u8], data: &[u8]) -> Result<Vec<u8>, String> {
+    let at = blocks(file).ok_or("not a packed save")?;
+    let mut out = file[..at[0]].to_vec();
+    for (i, w) in at.windows(2).enumerate() {
+        let here = i * BLOCK..((i + 1) * BLOCK).min(data.len());
+        let start = u32::try_from(out.len()).map_err(|e| e.to_string())?;
+        out[12 + 4 * i..16 + 4 * i].copy_from_slice(&start.to_le_bytes());
+        if data[here.clone()] == before[here.clone()] {
+            out.extend_from_slice(&file[w[0]..w[1]]);
+        } else {
+            let mut z = ZlibEncoder::new(out, Compression::default());
+            z.write_all(&data[here]).map_err(|e| e.to_string())?;
+            out = z.finish().map_err(|e| e.to_string())?;
+        }
+    }
+    Ok(out)
 }
 
 #[derive(Clone, Debug)]
@@ -181,21 +200,7 @@ impl Backend for Tropico {
                 data[a..b].copy_from_slice(&text);
             }
         }
-        let at = blocks(&self.file).ok_or("not a Tropico 4 save")?;
-        let mut out = self.file[..at[0]].to_vec();
-        for (i, w) in at.windows(2).enumerate() {
-            let here = i * BLOCK..((i + 1) * BLOCK).min(data.len());
-            let start = u32::try_from(out.len()).map_err(|e| e.to_string())?;
-            out[12 + 4 * i..16 + 4 * i].copy_from_slice(&start.to_le_bytes());
-            if data[here.clone()] == self.data[here.clone()] {
-                out.extend_from_slice(&self.file[w[0]..w[1]]);
-            } else {
-                let mut z = ZlibEncoder::new(out, Compression::default());
-                z.write_all(&data[here]).map_err(|e| e.to_string())?;
-                out = z.finish().map_err(|e| e.to_string())?;
-            }
-        }
-        Ok(out)
+        repack(&self.file, &self.data, &data)
     }
 
     fn check(&self, _leaf: usize, v: &Value) -> Result<(), String> {
@@ -235,14 +240,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 }
 
 #[cfg(test)]
-mod tests {
+pub(super) mod tests {
     use super::*;
 
-    fn text(id: u32, s: &str) -> Vec<u8> {
+    pub fn text(id: u32, s: &str) -> Vec<u8> {
         [&1u32.to_le_bytes()[..], &id.to_le_bytes(), &4u32.to_le_bytes(), &(s.len() as u32).to_le_bytes(), s.as_bytes()].concat()
     }
 
-    fn number(id: u32, n: i32) -> Vec<u8> {
+    pub fn number(id: u32, n: i32) -> Vec<u8> {
         [&1u32.to_le_bytes()[..], &id.to_le_bytes(), &3u32.to_le_bytes(), &n.to_le_bytes()].concat()
     }
 
@@ -258,7 +263,7 @@ mod tests {
         d
     }
 
-    fn pack(d: &[u8]) -> Vec<u8> {
+    pub fn pack(d: &[u8]) -> Vec<u8> {
         let parts: Vec<Vec<u8>> = d
             .chunks(BLOCK)
             .map(|b| {

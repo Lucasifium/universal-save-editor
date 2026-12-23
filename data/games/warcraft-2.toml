@@ -1,0 +1,15 @@
+name = "Warcraft II: Battle.net Edition"
+tab = "Players"
+accent = [110, 130, 70]
+kind = "Warcraft II save"
+markers = ["/Players/Red/Gold", "/Name"]
+subtitle = '''<save name>.sav (one file per save, named after it) from <game folder>\Save. Gold, lumber and oil of every player. Close the game first.'''
+tiles = [
+    ["Name", "/Name"],
+]
+
+[[tables]]
+title = "Players"
+path = "/Players"
+cols = [["Gold", "/Gold"], ["Lumber", "/Lumber"], ["Oil", "/Oil"], ["Gold mined", "/Gold mined"], ["Lumber cut", "/Lumber cut"], ["Oil pumped", "/Oil pumped"]]
+names = [["Red", "Red"], ["Blue", "Blue"], ["Green", "Green"], ["Purple", "Purple"], ["Orange", "Orange"], ["Black", "Black"], ["White", "White"], ["Yellow", "Yellow"]]
