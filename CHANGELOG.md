@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+- WEBFISHING: tick the lures, bait, clothes, looks and titles you own.
+- Neon White: medals, gifts and best times for every level and side quest, plus missions and level rushes.
+- My Time at Sandrock: knowledge points and friendships.
+- Voidtrain: items stored on the train and at the depot.
+- The Tenants: helpers, gifts, services and sabotage, and each tenant's needs.
+- Startup Company: salary, speed and mood of every employee.
+- Bloons TD 5: medals and highest round for each map.
+- Hot Wheels Unleashed: unlock tracks.
+- Bastion: building levels.
+- Volcanoids: everything stored in your drillship, by name.
+- Gothic: critical hit chance with each kind of weapon, lockpicking and pickpocketing risk, and magic circle. Gothic II: weapon skills and magic circle.
+- Gothic 3: protection against weapons and elements.
+- Subsistence: the power and mass of each base.
 - Saloon Simulator: new screen for money, bottles, spices, storage and furniture.
 - Snow Plowing Simulator: new screen for money, calories, body temperature and vehicles.
 - Iratus: Lord of the Dead: new screen for level, mana, diggers' souls, minions and body parts.

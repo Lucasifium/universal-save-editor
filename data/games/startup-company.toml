@@ -2,7 +2,7 @@ name = "Startup Company"
 tab = "Company"
 accent = [60, 150, 210]
 markers = ["/balance", "/researchPoints", "/office/workstations", "/inventory"]
-subtitle = 'sg_<company>.json from Saved Games\Startup Company. Cash, experience, research points and the components and modules in stock. Close the game first.'
+subtitle = 'sg_<company>.json from Saved Games\Startup Company. Cash, experience, research points, your employees, and the components and modules in stock. Close the game first.'
 tiles = [
     ["Cash", "/balance"],
     ["Experience", "/xp"],
@@ -73,4 +73,27 @@ names = [
     ["VirtualContainer", "Virtual Container"],
     ["Cluster", "Cluster"],
     ["SwarmManagement", "Swarm Management"],
+]
+
+[[tables]]
+title = "Employees at a desk"
+path = "/office/workstations"
+name = ["/employee/name", "/employee/employeeTypeName"]
+cols = [
+    ["Salary", "/employee/salary"],
+    ["Speed", "/employee/speed"],
+    ["Top speed", "/employee/maxSpeed"],
+    ["Mood", "/employee/mood"],
+]
+only = ["!"]
+
+[[tables]]
+title = "Employees without a desk"
+path = "/unassignedEmployees"
+name = ["/name", "/employeeTypeName"]
+cols = [
+    ["Salary", "/salary"],
+    ["Speed", "/speed"],
+    ["Top speed", "/maxSpeed"],
+    ["Mood", "/mood"],
 ]

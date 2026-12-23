@@ -1,5 +1,230 @@
 # src/app.rs
 
+Against blades
+= 斬撃に対して
+
+Against blunt weapons
+= 打撃に対して
+
+Against arrows
+= 矢に対して
+
+Against fire
+= 火に対して
+
+Against ice
+= 氷に対して
+
+Against lightning
+= 雷に対して
+
+Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana, the six attributes and protection, also for Forsaken Gods. Close the game first.
+= Documents\\gothic3 のセーブ（.g3savcpdat、.g3savcpxdat、.g3savdat）。Forsaken Gods は Documents\\Gothic3ForsakenGods。同じ名前の小さなファイルにはロード画面の画像しか入っていません。ゴールド、レベル、経験値、学習ポイント、生命力、持久力、マナ、6つの能力値、防御。Forsaken Gods にも対応。先にゲームを終了してください。
+
+Module storage
+= モジュールの保管庫
+
+Wagon storage
+= 車両の保管庫
+
+Magic circle
+= 魔法陣の位階
+
+Lockpick breaks (%)
+= ピックが折れる確率（%）
+
+Caught pickpocketing (%)
+= スリが見つかる確率（%）
+
+A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, the health and inventory of the first player, and what is stored in your drillship. Close the game first.
+= AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves の *.sav。ワールドの難易度設定、1人目のプレイヤーの体力と持ち物、ドリルシップの倉庫の中身。先にゲームを終了してください。
+
+saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables, and the power and mass stored in each of your bases. Close the game first.
+= <ゲームのインストールフォルダー>\\Binaries\\Win32 の saveGame1.sav（スロットごとに1ファイル）。日数、時刻、体力、力、空腹、水分、たんぱく質、野菜、各拠点の電力と質量。先にゲームを終了してください。
+
+The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points, critical hits and items. A new fighting stance still takes a lesson from a teacher. Close the game first.
+= セーブフォルダーにある、今いるワールドのファイル (WORLD.SAV など)。能力値、学習ポイント、クリティカル、アイテム。新しい構えは師匠から習う必要があります。先にゲームを終了してください。
+
+The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points, weapon skills and items. A new fighting stance still takes a lesson from a teacher. Close the game first.
+= セーブフォルダーにある、今いるワールドのファイル (NEWWORLD.SAV など)。能力値、学習ポイント、武器スキル、アイテム。新しい構えは師匠から習う必要があります。先にゲームを終了してください。
+
+Bait unlocked
+= 解放したエサ
+
+Best time (microseconds)
+= ベストタイム（マイクロ秒）
+
+Book gifts
+= 本のプレゼント
+
+Buildings
+= 建物
+
+Chef
+= シェフ
+
+Clothes, looks and titles
+= 服、見た目、称号
+
+Depot storage
+= デポの保管庫
+
+Employees at a desk
+= 席のある社員
+
+Employees without a desk
+= 席のない社員
+
+Evil clown
+= 邪悪なピエロ
+
+Medium cleaner
+= 清掃員（中級）
+
+Medium handyman
+= 便利屋（中級）
+
+Medium repairman
+= 修理工（中級）
+
+Expert cleaner
+= 清掃員（上級）
+
+Expert handyman
+= 便利屋（上級）
+
+Expert repairman
+= 修理工（上級）
+
+Master cleaner
+= 清掃員（達人級）
+
+Fake gift
+= 偽のプレゼント
+
+Fire dancer
+= ファイヤーダンサー
+
+Food gifts
+= 食べ物のプレゼント
+
+Gift found
+= ギフト発見
+
+Gifts and services for tenants
+= 入居者へのプレゼントとサービス
+
+Heaven Rush open
+= Heaven Rush 解放
+
+Hell Rush open
+= Hell Rush 解放
+
+Helpers
+= ヘルパー
+
+Hired clown
+= 雇われピエロ
+
+Impoppable
+= 割れない（Impoppable）
+
+Insight earned
+= 獲得した洞察
+
+Level rushes
+= レベルラッシュ
+
+Lures
+= ルアー
+
+Make-up artist
+= メイクアップアーティスト
+
+Manicure
+= ネイル
+
+Map medals
+= マップのメダル
+
+Masseur
+= マッサージ師
+
+Medal (0 none to 4 ace)
+= メダル（0 なし～4 エース）
+
+More food gifts
+= 食べ物のプレゼント（追加）
+
+Movie gifts
+= 映画のプレゼント
+
+Open in the archive
+= アーカイブで解放
+
+Other gifts
+= その他のプレゼント
+
+Plant gifts
+= 植物のプレゼント
+
+Press gifts
+= 雑誌のプレゼント
+
+Reverse
+= リバース
+
+Sabotage
+= 妨害工作
+
+Side quests
+= サイドクエスト
+
+Skunk
+= スカンク
+
+Spiced cookies
+= 激辛クッキー
+
+Still to buy
+= 未購入
+
+Tenants
+= 入居者
+
+Tough pals
+= 強面の仲間
+
+Train storage
+= 列車の保管庫
+
+Tuba player
+= チューバ奏者
+
+Video game gifts
+= ゲームのプレゼント
+
+A .save file. Gols, the points to spend in each knowledge tree, friendships up to the edge of the next relationship, and the counts of materials, food and ammo in the bag. Close the game first.
+= .save ファイル。ゴル、各知識ツリーで使えるポイント、次の関係になる手前までの友好度、バッグ内の素材・食べ物・弾薬の数を編集できます。先にゲームを終了してください。
+
+PlayerProfile.sav from AppData\\Local\\hotwheels\\Saved\\SaveGames. Coins, gears, blind boxes and which tracks are open. Close the game first.
+= AppData\\Local\\hotwheels\\Saved\\SaveGames の PlayerProfile.sav。コイン、ギア、ブラインドボックス、解放済みのコースを編集できます。先にゲームを終了してください。
+
+Profile.save from Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings, the monkey lab and map medals. Close the game first.
+= Steam\\userdata\\<account>\\306020\\local\\Data\\Docs の Profile.save。モンキーマネー、トークン、ランク、タワー経験値、特殊エージェント、専門施設、モンキーラボ、マップのメダルを編集できます。先にゲームを終了してください。
+
+save0.sav (one file per slot) from AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files. Money, level, experience, skill points and the leases, helpers, gifts and sabotage you unlocked, with how each tenant feels. Close the game first.
+= AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files の save0.sav（スロットごとに1ファイル）。お金、レベル、経験値、スキルポイント、解放した賃貸契約・ヘルパー・プレゼント・妨害工作、各入居者の状態を編集できます。先にゲームを終了してください。
+
+savedata.dat from AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Insight with every character, the gifts you can give them, and the medals and gifts of every level. Close the game first.
+= AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id> の savedata.dat。各キャラクターの洞察、渡せるギフト、全レベルのメダルとギフトを編集できます。先にゲームを終了してください。
+
+sg_<company>.json from Saved Games\\Startup Company. Cash, experience, research points, your employees, and the components and modules in stock. Close the game first.
+= Saved Games\\Startup Company の sg_<company>.json。資金、経験値、研究ポイント、社員、在庫のコンポーネントとモジュールを編集できます。先にゲームを終了してください。
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\\VoidTrain\\Saved\\SaveGames. Research points, ammo, and the items in your backpack, on the train and at the depot. Close the game first.
+= %LOCALAPPDATA%\\VoidTrain\\Saved\\SaveGames の SaveSlot または Autosave フォルダーにある world.sav。研究ポイント、弾薬、バックパック・列車・デポのアイテムを編集できます。先にゲームを終了してください。
+
 large — may take a while to open
 = 大きいファイル — 開くのに時間がかかる場合があります
 
@@ -2563,9 +2788,6 @@ neoverse_data from Steam\\userdata\\<account>\\994220\\remote. NEO coins, and th
 player.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. The coins you spend on skins and accessories. Close the game first.
 = %LOCALAPPDATA%\Override\Saved\SaveGames の player.sav。スキンとアクセサリーに使うコイン。先にゲームを終了してください。
 
-savedata.dat from AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Insight with every character and the gifts you can give them. Close the game first.
-= AppData\LocalLow\Little Flag Software, LLC\Neon White\<user id> の savedata.dat。各キャラクターとのインサイトと渡せる贈り物。先にゲームを終了してください。
-
 savegame.sav from Documents\\SavedGames\\Bleed\\Bleed\\AllPlayers. Money, health and energy bars, and the turbo charger. Close the game first.
 = Documents\SavedGames\Bleed\Bleed\AllPlayers の savegame.sav。所持金、体力とエネルギーのバー、ターボチャージャー。先にゲームを終了してください。
 
@@ -2935,9 +3157,6 @@ PlayerProfile00.sav from AppData\\Local\\Daedalic Entertainment GmbH\\Caravan. M
 
 PlayerSaveFile_1.json (one file per slot) from AppData\\LocalLow\\Eat Pant Games\\Teeto. Points, acts, costumes and the finds in every level. Close the game first.
 = AppData\LocalLow\Eat Pant Games\Teeto の PlayerSaveFile_1.json（スロットごとに1ファイル）。ポイント、アクト、コスチューム、各レベルの発見物。先にゲームを終了してください。
-
-Profile.save from Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings and the monkey lab. Close the game first.
-= Steam\userdata\<account>\306020\local\Data\Docs の Profile.save。モンキーマネー、トークン、ランク、タワー経験値、スペシャルエージェント、専門施設、モンキーラボ。先にゲームを終了してください。
 
 Rank experience
 = ランク経験値
@@ -6909,9 +7128,6 @@ Parts repaired
 Pets waiting for a home
 = 里親を待つペット
 
-PlayerProfile.sav from AppData\\Local\\hotwheels\\Saved\\SaveGames. Coins, gears and blind boxes. Close the game first.
-= AppData\Local\hotwheels\Saved\SaveGames の PlayerProfile.sav。コイン、ギア、ブラインドボックス。先にゲームを終了してください。
-
 PlayerProfile.sav from AppData\\Local\\motogp20\\Saved\\SaveGames. Historic mode money and races won. Close the game first.
 = AppData\Local\motogp20\Saved\SaveGames の PlayerProfile.sav。ヒストリックモードのお金と勝利レース数。先にゲームを終了してください。
 
@@ -6989,9 +7205,6 @@ global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechani
 
 profiles2.json from AppData\\Local\\Quadriga Games\\Police Force 2. Score, shift and approval of every profile. Close the game first.
 = AppData\Local\Quadriga Games\Police Force 2 の profiles2.json。各プロフィールのスコア、シフト、支持率。先にゲームを終了してください。
-
-saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables. Close the game first.
-= <ゲームのインストールフォルダー>\Binaries\Win32 の saveGame1.sav（スロットごとに1ファイル）。日数、時刻、体力、力、空腹、水分、たんぱく質、野菜。先にゲームを終了してください。
 
 savedata.json from AppData\\LocalLow\\Outright Games Ltd\\DC League of Super Pets\\saves. Ability points, ability levels and pet adoption. Close the game first.
 = AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves の savedata.json。アビリティポイント、アビリティレベル、ペットの里親探し。先にゲームを終了してください。
@@ -8069,9 +8282,6 @@ tf_saveData from the game's install folder. The towers and archers you unlocked,
 0.save (1, 2) from Steam\\userdata\\<account>\\334940\\remote, or AppData\\Roaming\\Villa Gorilla\\Yoku's Island Express. Fruit and the collected totals. Close the game first.
 = Steam\userdata\<account>\334940\remoteまたはAppData\Roaming\Villa Gorilla\Yoku's Island Express の 0.save（1、2）。果物と収集物の合計。先にゲームを終了してください。
 
-A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, and the health and inventory of the first player. The drillship's storage stays in the Tree. Close the game first.
-= AppData\LocalLow\Volcanoid\Volcanoids\Saves の *.sav。ワールドの難易度設定と、1人目のプレイヤーの体力と持ち物。ドリルシップの倉庫は「ツリー」に残ります。先にゲームを終了してください。
-
 Acolyte
 = Acolyte
 
@@ -8660,9 +8870,6 @@ persistencesaveslot from Steam\\userdata\\<account>\\1140100\\remote. FAB chips,
 profile0.msav (one file per slot) from AppData\\Local\\Morbid\\savegame. Experience, skill points, sanity, potions and the level of every blessing. Close the game first.
 = AppData\Local\Morbid\savegame の profile0.msav（スロットごとに1ファイル）。経験値、スキルポイント、正気度、ポーション、全祝福のレベル。先にゲームを終了してください。
 
-save0.sav (one file per slot) from AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files. Money, level, experience, skill points and the leases, bank offers and storage you unlocked. Close the game first.
-= AppData\LocalLow\Ancient Forge Studio\The Tenants\Save Files の save0.sav（スロットごとに1ファイル）。所持金、レベル、経験値、スキルポイント、解放済みの賃貸契約・銀行の融資・保管庫。先にゲームを終了してください。
-
 save0.sav (one file per slot) from AppData\\LocalLow\\BOMBSERVICE\\Minoria\\saves. Money, level, experience, maximum health and the attack and defense figures. Items are kept as numbers and stay in the Tree. Close the game first.
 = AppData\LocalLow\BOMBSERVICE\Minoria\saves の save0.sav（スロットごとに1ファイル）。所持金、レベル、経験値、最大体力、攻撃と防御の値。アイテムは番号で保存されているため、「ツリー」に残ります。先にゲームを終了してください。
 
@@ -8671,9 +8878,6 @@ save_file1.dat (one file per slot) from Documents\\Cat Quest II. Level, experien
 
 savedata.bin from AppData\\Roaming\\Yacht Club Games\\Shovel Knight. Gold and the health and magic upgrades of the first ten save slots, and the gems of Shovel Knight Showdown. Close the game first.
 = AppData\Roaming\Yacht Club Games\Shovel Knight の savedata.bin。最初の10個のセーブスロットのゴールドと体力・魔法の強化、Showdown のジェム。先にゲームを終了してください。
-
-sg_<company>.json from Saved Games\\Startup Company. Cash, experience, research points and the components and modules in stock. Close the game first.
-= Saved Games\Startup Company の sg_<company>.json。所持金、経験値、研究ポイント、在庫にある全コンポーネントとモジュール。先にゲームを終了してください。
 
 slot-patch-0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair. Quills, T.W.I.T. Coins, butterflies and tonic ingredients. Close the game first.
 = AppData\LocalLow\Playtonic Ltd\Yooka-Laylee and the Impossible Lair の slot-patch-0.dat（1、2）。羽ペン、T.W.I.T. Coins、チョウ、トニックの材料。先にゲームを終了してください。
@@ -10461,9 +10665,6 @@ Stamina drain rate
 
 Carried items
 = 所持アイテム
-
-world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
-= %LOCALAPPDATA%\VoidTrain\Saved\SaveGames の SaveSlot または Autosave フォルダーにある world.sav。研究ポイント、弾薬、バックパックのアイテムを編集できます。先にゲームを終了してください。
 
 Maps completed
 = クリアしたマップ
@@ -54542,9 +54743,6 @@ Shadow coins
 Game screen: gols and the counts of materials, food and ammo in the bag
 = ゲーム画面: ゴルと、バッグの素材・食べ物・弾薬の数
 
-A .save file. Gols and the counts of materials, food and ammo in the bag. Close the game first.
-= .save ファイル。ゴルと、バッグの素材・食べ物・弾薬の数。先にゲームを閉じてください。
-
 Gols
 = ゴル
 
@@ -55852,9 +56050,6 @@ Expertise
 Kogasa's upgrades
 = 小傘の強化
 
-Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods. Close the game first.
-= Documents\gothic3 のセーブ（.g3savcpdat、.g3savcpxdat、.g3savdat）。Forsaken Gods は Documents\Gothic3ForsakenGods。同じ名前の小さなファイルにはロード画面の画像しか入っていません。ゴールド、レベル、経験値、学習ポイント、生命力、持久力、マナ、6つの能力値。Forsaken Gods にも対応。先にゲームを終了してください。
-
 Game screen: gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods
 = ゲーム画面：ゴールド、レベル、経験値、学習ポイント、生命力、持久力、マナ、6つの能力値。Forsaken Gods にも対応
 
@@ -56112,9 +56307,6 @@ The game.ssv file from the folder of a save. Cash, ammo, armor and weapons. Clos
 = セーブフォルダーの game.ssv ファイル。現金、弾薬、アーマー、武器。先にゲームを閉じてください。
 
 # Gothic
-
-The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= セーブフォルダーにある、今いるワールドのファイル (WORLD.SAV など)。能力値、学習ポイント、アイテム。先にゲームを終了してください。
 
 # Miasmata
 
@@ -60081,9 +60273,6 @@ the world file and SAVEDAT.SAV in the folder of each save
 
 Torches
 = たいまつ
-
-The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= セーブフォルダーにある、今いるワールドのファイル (NEWWORLD.SAV など)。能力値、学習ポイント、アイテム。先にゲームを終了してください。
 
 Game screen: needs, medicine and the canteen in every save
 = ゲーム画面: 欲求、薬、各セーブの水筒
