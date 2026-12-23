@@ -275,13 +275,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     let mut times: HashMap<&str, usize> = HashMap::new();
-    for (name, ..) in &found {
-        *times.entry(name).or_default() += 1;
-    }
     for (name, count, most, tag) in &found {
-        if name.is_empty() || times[name.as_str()] > 1 {
+        if name.is_empty() {
             continue;
         }
+        let n = times.entry(name).or_default();
+        *n += 1;
+        let name = &if *n > 1 { format!("{name} ({n})") } else { name.clone() };
         if room {
             b.count(&["Items", name], *count, 1.min(*count), *most, tag.clone());
         } else {
