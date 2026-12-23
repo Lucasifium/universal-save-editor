@@ -14457,7 +14457,7 @@ Charisma
 = 魅力
 
 Charm
-= 護符
+= 魅力
 
 Charms
 = 護符
@@ -17928,9 +17928,6 @@ Obtained: Yellow Mystery Egg
 
 Ocarina
 = 陶笛
-
-Octopath Traveler (2018): these values are read from the save as it is.
-= Octopath Traveler（2018）：這些數值按存檔原樣讀取。
 
 Officers
 = 軍官
@@ -27340,7 +27337,7 @@ ChuChu
 = ChuChu
 
 Cleared
-= Cleared
+= 已通關
 
 Close the emulator first. Health is in quarter hearts, so 12 is three hearts. Changing the sword, shield or bracelets also sets the matching equipped flag. Each edited slot's sum is made again.
 = 請先關閉模擬器。體力以四分之一顆心為單位，所以 12 就是三顆心。更改劍、盾或手鐲時，對應的裝備標記也會同步設定。每個已編輯存檔位的總和檢查碼會重新計算。
@@ -49159,9 +49156,6 @@ savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange poi
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = 遊戲畫面：金錢、交換點數和已購買的特典（服裝、畫面濾鏡、無限彈藥、資料庫檔案）（Steam 版）；存檔會被解密並重新計算校驗和。不支援舊的 Games for Windows Live 存檔
 
-Research (0 not started, 1 done)
-= 研究（0 為未開始，1 為完成）
-
 Finish all research
 = 完成全部研究
 
@@ -58333,6 +58327,30 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = 遊戲畫面：水晶、Rot、生命值升級、能力和帽子
+
+Two-handed melee
+= 雙手近戰
+
+One-handed melee
+= 單手近戰
+
+Find traps and secret doors
+= 發現陷阱和暗門
+
+Lockpick and disarm traps
+= 開鎖和拆除陷阱
+
+Divine Favor
+= 神恩
+
+Smite
+= 懲擊
+
+Wounding
+= 致傷
+
+Equipped charm
+= 已裝備的護符
 
 Ready to use
 = 可直接使用

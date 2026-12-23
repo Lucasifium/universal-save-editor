@@ -14457,7 +14457,7 @@ Charisma
 = 카리스마
 
 Charm
-= 부적
+= 매력
 
 Charms
 = 부적
@@ -17940,9 +17940,6 @@ Obtained: Yellow Mystery Egg
 
 Ocarina
 = Ocarina
-
-Octopath Traveler (2018): these values are read from the save as it is.
-= Octopath Traveler (2018): 이 값들은 세이브에서 그대로 읽습니다.
 
 Officers
 = 장교
@@ -22847,7 +22844,7 @@ Grubsong
 = Grubsong
 
 Gryffindor
-= Gryffindor
+= 그리핀도르
 
 Guck
 = Guck
@@ -22969,7 +22966,7 @@ Howling Wraiths / Abyss Shriek (0 to 2)
 = Howling Wraiths / Abyss Shriek (0~2)
 
 Hufflepuff
-= Hufflepuff
+= 후플푸프
 
 Human Bone Shard
 = Human Bone Shard
@@ -49165,9 +49162,6 @@ savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange poi
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = 게임 화면: 돈, 교환 포인트, 구매한 보너스 특전(의상, 화면 필터, 무한 탄약, 라이브러리 파일)(Steam판). 세이브는 복호화되고 체크섬이 다시 계산됩니다. 예전 Games for Windows Live 세이브는 지원하지 않습니다
 
-Research (0 not started, 1 done)
-= 연구 (0 시작 안 함, 1 완료)
-
 Finish all research
 = 모든 연구 완료
 
@@ -58342,6 +58336,30 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = 게임 화면: 크리스탈, Rot, 체력 강화, 능력, 모자
+
+Two-handed melee
+= 양손 근접
+
+One-handed melee
+= 한손 근접
+
+Find traps and secret doors
+= 함정과 비밀문 찾기
+
+Lockpick and disarm traps
+= 자물쇠 따기와 함정 해제
+
+Divine Favor
+= 신의 은총
+
+Smite
+= 강타
+
+Wounding
+= 상처
+
+Equipped charm
+= 장착한 부적
 
 Ready to use
 = 바로 사용 가능

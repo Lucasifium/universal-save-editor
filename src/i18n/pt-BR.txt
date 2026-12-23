@@ -14457,7 +14457,7 @@ Charisma
 = Carisma
 
 Charm
-= Amuleto
+= Charme
 
 Charms
 = Amuletos
@@ -17960,9 +17960,6 @@ Obtained: Yellow Mystery Egg
 
 Ocarina
 = Ocarina
-
-Octopath Traveler (2018): these values are read from the save as it is.
-= Octopath Traveler (2018): esses valores são lidos do save como estão.
 
 Officers
 = Oficiais
@@ -27349,7 +27346,7 @@ ChuChu
 = ChuChu
 
 Cleared
-= Cleared
+= Concluído
 
 Close the emulator first. Health is in quarter hearts, so 12 is three hearts. Changing the sword, shield or bracelets also sets the matching equipped flag. Each edited slot's sum is made again.
 = Feche o emulador antes. A saúde é em quartos de coração, então 12 são três corações. Trocar a espada, o escudo ou os braceletes também ajusta a marca de equipado correspondente. A soma de cada slot editado é refeita.
@@ -49164,9 +49161,6 @@ savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange poi
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = Tela do jogo: dinheiro, pontos de troca e os extras comprados (trajes, filtros de tela, munição infinita, arquivos da biblioteca) (edição Steam); o save é descriptografado e sua soma de verificação refeita. O antigo save do Games for Windows Live não é suportado
 
-Research (0 not started, 1 done)
-= Pesquisa (0 não iniciada, 1 concluída)
-
 Finish all research
 = Concluir todas as pesquisas
 
@@ -58350,6 +58344,30 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Tela do jogo: cristais, Rot, melhorias de vida, habilidades e chapéus
+
+Two-handed melee
+= Corpo a corpo com duas mãos
+
+One-handed melee
+= Corpo a corpo com uma mão
+
+Find traps and secret doors
+= Achar armadilhas e portas secretas
+
+Lockpick and disarm traps
+= Arrombar e desarmar armadilhas
+
+Divine Favor
+= Favor divino
+
+Smite
+= Castigo
+
+Wounding
+= Ferimento
+
+Equipped charm
+= Amuleto equipado
 
 Ready to use
 = Pronto para usar

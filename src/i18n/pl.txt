@@ -14457,7 +14457,7 @@ Charisma
 = Charyzma
 
 Charm
-= Amulet
+= Urok
 
 Charms
 = Amulety
@@ -17940,9 +17940,6 @@ Obtained: Yellow Mystery Egg
 
 Ocarina
 = Ocarina
-
-Octopath Traveler (2018): these values are read from the save as it is.
-= Octopath Traveler (2018): te wartości są odczytywane z zapisu w niezmienionej postaci.
 
 Officers
 = Oficerowie
@@ -27343,7 +27340,7 @@ ChuChu
 = ChuChu
 
 Cleared
-= Ukończono
+= Ukończone
 
 Close the emulator first. Health is in quarter hearts, so 12 is three hearts. Changing the sword, shield or bracelets also sets the matching equipped flag. Each edited slot's sum is made again.
 = Najpierw zamknij emulator. Zdrowie jest liczone w ćwierciach serca, więc 12 to trzy serca. Zmiana miecza, tarczy lub bransolet ustawia też odpowiednią flagę wyposażenia. Suma kontrolna każdego edytowanego slotu jest obliczana na nowo.
@@ -49165,9 +49162,6 @@ savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange poi
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = Ekran gry: pieniądze, punkty wymiany i kupione dodatki (kostiumy, filtry ekranu, nieskończona amunicja, akta biblioteki) (wersja Steam); zapis jest odszyfrowywany, a jego suma kontrolna liczona od nowa. Stary zapis Games for Windows Live nie jest obsługiwany
 
-Research (0 not started, 1 done)
-= Badania (0 nierozpoczęte, 1 ukończone)
-
 Finish all research
 = Ukończ wszystkie badania
 
@@ -58339,6 +58333,30 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Ekran gry: kryształy, Rot, ulepszenia zdrowia, umiejętności i kapelusze
+
+Two-handed melee
+= Walka wręcz bronią dwuręczną
+
+One-handed melee
+= Walka wręcz bronią jednoręczną
+
+Find traps and secret doors
+= Wykrywanie pułapek i ukrytych drzwi
+
+Lockpick and disarm traps
+= Otwieranie zamków i rozbrajanie pułapek
+
+Divine Favor
+= Boska łaska
+
+Smite
+= Porażenie
+
+Wounding
+= Ranienie
+
+Equipped charm
+= Założony amulet
 
 Ready to use
 = Gotowe do użycia
