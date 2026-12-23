@@ -57615,8 +57615,8 @@ Creativity
 Aspiration score
 = 열망 점수
 
-The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
-= 세이브 폴더에 있는, 레벨 이름이 붙은 .sav 파일. 체력, 방어구, 탄약. 먼저 게임을 종료하세요.
+The .sav file of the level you are in, from the folder of a save. Health, armor and ammo. Close the game first.
+= 세이브 폴더에 있는, 지금 있는 레벨의 .sav 파일. 체력, 방어구, 탄약. 먼저 게임을 종료하세요.
 
 10mm bullets
 = 10mm 탄약
@@ -59901,8 +59901,8 @@ User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health,
 Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
 = 게임 화면: 전승, 파티의 체력, 집중력, 행동 포인트, 각자가 가진 골드, 경험치, 아이템
 
-Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
-= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save의 Macro. 크레딧, 잠금 해제된 캐릭터와 무기, 장비 구성, 프레스티지, 토큰. 먼저 게임을 종료하세요.
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Marco, Eri and Fio are there from the start and show as Off. Close the game first.
+= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save의 Macro. 크레딧, 잠금 해제된 캐릭터와 무기, 장비 구성, 프레스티지, 토큰. 마르코, 에리, 피오는 처음부터 쓸 수 있어 "끔"(으)로 표시됩니다. 먼저 게임을 종료하세요.
 
 Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
 = 게임 화면: 크레딧, 잠금 해제된 캐릭터와 무기, 장비 구성, 프레스티지, 토큰
