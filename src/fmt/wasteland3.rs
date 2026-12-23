@@ -50,11 +50,13 @@ pub fn lzf_inflate(src: &[u8], size: usize) -> Result<Vec<u8>, String> {
             if dist > out.len() {
                 return Err("LZF back-reference before the start of the data".into());
             }
-            let mut at = out.len() - dist;
-            for _ in 0..n + 2 {
-                let b = out[at];
-                out.push(b);
-                at += 1;
+            let at = out.len() - dist;
+            if dist >= n + 2 {
+                out.extend_from_within(at..at + n + 2);
+            } else {
+                for i in at..at + n + 2 {
+                    out.push(out[i]);
+                }
             }
         }
         if out.len() > size {
