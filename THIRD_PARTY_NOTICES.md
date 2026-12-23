@@ -91,6 +91,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [OpenLoco (Locomotion saved game layout: date, companies and text places; no code copied)](https://github.com/OpenLoco/OpenLoco) | OpenLoco developers | MIT |
 | [OpenXcom (save layout: funds, soldiers, base stores)](https://github.com/OpenXcom/OpenXcom) and [openxcom-save-editor (field names)](https://github.com/aaronjacobs-chelt/openxcom-save-editor) | OpenXcom developers; OpenXCom Save Editor contributors | GPL-3.0; MIT |
 | [xcom2edi (X-COM saved game file layouts, funds in LIGLOB.DAT)](https://github.com/bovine/xcom2edi) | Jeff Lawson | BSD-3-Clause |
+| [Lotd (Yu-Gi-Oh! Legacy of the Duelist save layout: unlocks, campaign and card list; facts only, no code)](https://github.com/pixeltris/Lotd) | pixeltris | facts only |
 | [UFOpaedia (X-COM soldier and base record layouts; facts only, no text copied)](https://www.ufopaedia.org) | UFOpaedia contributors | facts only |
 | [Dragon-Age-Inquisition-Save-Format (Dragon Age: Inquisition save layout: file blocks, section order and the inventory, party and plot records, ported)](https://github.com/Jappi88/Dragon-Age-Inquisition-Save-Format) | Jappi88 | GPL-3.0 |
 | Assassin's Creed save layout (wrapper, key, block container, checksum, money and item ids; worked out from save files, with ACSaveLib and apollo-patches quick codes as facts only, no code) | TpRedNinja (ACSaveLib), bucanero (apollo-patches) | facts only (file layouts, ids and names), credited |
