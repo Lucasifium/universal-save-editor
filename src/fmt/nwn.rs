@@ -7,6 +7,8 @@
 //! copied into `player.bic` beside it (see `companions`). Every value is a number edited in
 //! place (see `gff.rs`). Field labels follow the public BioWare creature format and were
 //! checked on sample NWN:EE saves and server-vault characters.
+//!
+//! Neverwinter Nights 2 keeps its characters the same way, with three skills gone and two new.
 
 use super::fields::{Builder, Checksum};
 use super::gff::{entry_gff, erf_entries, is_erf, At, Gff, T_IFO, T_SAV};
@@ -21,6 +23,10 @@ const SKILLS: [&str; 28] = [
     "Parry", "Perform", "Persuade", "Pick Pocket", "Search", "Set Trap", "Spellcraft", "Spot", "Taunt", "Use Magic Device", "Appraise",
     "Tumble", "Craft Trap", "Bluff", "Intimidate", "Craft Armor", "Craft Weapon", "Ride",
 ];
+
+/// The rows Neverwinter Nights 2 has in their place; the empty ones are not in the game.
+const SKILLS2: [(usize, &str); 8] =
+    [(0, ""), (2, "Disable Device"), (3, ""), (12, "Diplomacy"), (13, "Sleight of Hand"), (27, "Craft Alchemy"), (28, ""), (29, "Survival")];
 
 /// The base classes (classes.2da rows 0–10); later rows are monster and prestige classes.
 const CLASSES: [&str; 11] = ["Barbarian", "Bard", "Cleric", "Druid", "Fighter", "Monk", "Paladin", "Ranger", "Rogue", "Sorcerer", "Wizard"];
@@ -74,6 +80,11 @@ const NUMBERS: [(&str, &[&str], i64, i64); 14] = [
     ("HitPoints", &["Health", "Base HP"], 0, i16::MAX as i64),
 ];
 
+/// A character of the second game: its heads have facial hair of their own.
+fn second(c: At) -> bool {
+    c.has("Appearance_FHair") && c.has("Appearance_Hair")
+}
+
 fn character(b: &mut Builder, c: At) {
     let first = c.text("FirstName").unwrap_or_default();
     let last = c.text("LastName").unwrap_or_default();
@@ -83,7 +94,7 @@ fn character(b: &mut Builder, c: At) {
     }
     let classes: Vec<(i64, i64)> = c.list("ClassList").iter().filter_map(|x| Some((x.int("Class")?, x.int("ClassLevel")?))).collect();
     if !classes.is_empty() {
-        let text: Vec<String> = classes.iter().map(|(k, l)| format!("{} {l}", pick(&CLASSES, *k, "Class"))).collect();
+        let text: Vec<String> = classes.iter().map(|(k, l)| if second(c) && *k == 39 { format!("Warlock {l}") } else { format!("{} {l}", pick(&CLASSES, *k, "Class")) }).collect();
         b.info(&["Character", "Classes"], text.join(" / "));
         b.info(&["Character", "Level"], classes.iter().map(|x| x.1).sum::<i64>());
     }
@@ -92,7 +103,11 @@ fn character(b: &mut Builder, c: At) {
         c.edit(b, &path, label, *lo, *hi, &[]);
     }
     for (i, s) in c.list("SkillList").iter().enumerate() {
-        let name = SKILLS.get(i).map_or_else(|| format!("Skill {i}"), |s| s.to_string());
+        let other = SKILLS2.iter().find(|s| second(c) && s.0 == i).map(|s| s.1);
+        if other == Some("") {
+            continue;
+        }
+        let name = other.or(SKILLS.get(i).copied()).map_or_else(|| format!("Skill {i}"), |s| s.to_string());
         s.edit(b, &["Character", "Skills", &name], "Rank", 0, 127, &[]);
     }
     let mut seen: Vec<(String, i64)> = vec![];
@@ -114,6 +129,13 @@ fn character(b: &mut Builder, c: At) {
 
 pub fn parse(d: &[u8], path: Option<&Path>) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
+    if let Some(pc) = bic(d).filter(|c| second(*c)) {
+        b.info(&["Save", "Game"], "Neverwinter Nights 2");
+        character(&mut b, pc);
+        return Ok(b.finish("Neverwinter Nights character", Checksum::None).with_note(
+            crate::i18n::tx("A Neverwinter Nights 2 character, for new games and playing online. A saved game keeps its own copy of the player."),
+        ));
+    }
     b.info(&["Save", "Game"], "Neverwinter Nights");
     if is_erf(d, 0) {
         let pc = save_player(d).ok_or("no player in this save")?;
@@ -250,6 +272,22 @@ pub(crate) mod tests {
         assert_eq!(b.view.pointer("/Character/Skills/Lore"), Some(&Value::from(9)));
         assert_eq!(b.view.pointer("/Character/Skills/Heal"), Some(&Value::from(4)));
         let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn a_character_of_the_second_game() {
+        let mut c = pc();
+        c.retain(|f| f.0 != "SkillList");
+        c.extend([("Appearance_FHair", V::Byte(0)), ("Appearance_Hair", V::Byte(3))]);
+        c.push(("SkillList", V::List((0..30).map(|i| (0, vec![("Rank", V::Byte(i))])).collect())));
+        let d = gff("BIC ", c);
+        let mut doc = parse(&d, None).unwrap();
+        let skills = doc.view.pointer("/Character/Skills").unwrap().as_object().unwrap().clone();
+        assert_eq!(skills.len(), 27);
+        assert_eq!((&skills["Diplomacy"], &skills["Survival"], &skills["Tumble"]), (&Value::from(12), &Value::from(29), &Value::from(21)));
+        doc.set("/Character/Skills/Survival", Value::from(5)).unwrap();
+        assert_eq!(parse(&doc.to_bytes().unwrap(), None).unwrap().view, doc.view);
+        crate::edit_fuzz::edits_hold("razyel.bic", &d, 20);
     }
 
     /// Research aid: SAVE_EDITOR_NWN = .sav and .bic files separated by `|`.

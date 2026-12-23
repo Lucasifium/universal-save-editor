@@ -43652,11 +43652,11 @@ Badtides (days)
 = Kötü gelgitler (gün)
 
 # Geometry Dash screen
-Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers
-= Oyun ekranı: yıldızlar, aylar, paralar, küreler, elmaslar, anahtarlar, parçalar ve oyun sayaçları. XOR, base64 ve gzip katmanları kaydederken açılır ve yeniden uygulanır. Düzenlemeler yalnızca çevrimdışı geçerlidir: çevrimiçi hesap kendi sayılarını tutar
+Game screen: stars, moons, coins, orbs, diamonds, keys, shards, play counts and unlocked icons. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers
+= Oyun ekranı: yıldızlar, aylar, paralar, küreler, elmaslar, anahtarlar, parçalar, oyun sayaçları ve açılan simgeler. XOR, base64 ve gzip katmanları kaydederken açılır ve yeniden uygulanır. Düzenlemeler yalnızca çevrimdışı geçerlidir: çevrimiçi hesap kendi sayılarını tutar
 
-CCGameManager.dat from %LOCALAPPDATA%\\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards and play counts. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
-= %LOCALAPPDATA%\GeometryDash içindeki CCGameManager.dat (XOR, base64 ve gzip katmanları sizin için açılır ve yeniden uygulanır). Yıldızlar, aylar, paralar, küreler, elmaslar, anahtarlar, parçalar ve oyun sayaçları. Düzenlemeler yalnızca çevrimdışı geçerlidir: çevrimiçi hesabınız kendi sayılarını tutar, oyun ayarlarında hesabı kaydetmek veya yüklemek bu değerlerin üzerine yazabilir ve sıralamalar yıldızı veya parası değiştirilmiş hesapları kaldırabilir. Önce oyunu kapatın.
+CCGameManager.dat from %LOCALAPPDATA%\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards, play counts and the icons you have unlocked. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
+= %LOCALAPPDATA%\GeometryDash içindeki CCGameManager.dat (XOR, base64 ve gzip katmanları sizin için açılır ve yeniden uygulanır). Yıldızlar, aylar, paralar, küreler, elmaslar, anahtarlar, parçalar, oyun sayaçları ve açtığınız simgeler. Düzenlemeler yalnızca çevrimdışı geçerlidir: çevrimiçi hesabınız kendi sayılarını tutar, oyun ayarlarında hesabı kaydetmek veya yüklemek bu değerlerin üzerine yazabilir ve sıralamalar yıldızı veya parası değiştirilmiş hesapları kaldırabilir. Önce oyunu kapatın.
 
 Moons
 = Aylar
@@ -66430,3 +66430,147 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, expe
 
 Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
 = Oyun ekranı: lucre ile kahramanın, yoldaşın ve evcil hayvanın seviyesi, deneyimi, HP ve özellikleri
+
+Close the game and turn off Steam cloud saves first.
+= Önce oyunu kapatın ve Steam bulut kayıtlarını devre dışı bırakın.
+
+Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= Önce oyunu kapatın ve Steam bulut kayıtlarını devre dışı bırakın. Kaydın şifrelemesiyle program ilgilenir.
+
+Bleake Island
+= Bleake Island
+
+Miagani Island
+= Miagani Island
+
+Founders' Island
+= Founders' Island
+
+Stagg Airships
+= Stagg Airships
+
+Panessa Studios
+= Panessa Studios
+
+Arkham Knight HQ
+= Arkham Knight HQ
+
+Skul
+= Skul
+
+Riddler
+= Riddler
+
+BAK1Save<n>x<m>.sgd. Tick a Riddler Trophy, riddle, breakable object or bomb rioter to count it as done; what is already done stays done. An area shows up once you have been there. Leave one for yourself: the achievement comes with the last one found in the game. Close the game and turn off Steam cloud saves first.
+= BAK1Save<n>x<m>.sgd. Bir Riddler Kupasını, bilmeceyi, kırılabilir nesneyi veya bombalı isyancıyı işaretlerseniz tamamlanmış sayılır; zaten tamamlananlar öyle kalır. Bir bölge, oraya bir kez gittikten sonra görünür. Birini kendinize bırakın: başarım, oyunda bulunan sonuncusuyla gelir. Önce oyunu kapatın ve Steam bulut kayıtlarını devre dışı bırakın.
+
+The resources, the items in the inventory and the storage, and the refinement of the gear you have. Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= Kaynaklar, envanterdeki ve depodaki eşyalar ve sahip olduğunuz ekipmanın geliştirme seviyesi. Önce oyunu kapatın ve Steam bulut kayıtlarını devre dışı bırakın. Kaydın şifrelemesiyle program ilgilenir.
+
+Sets every crafting and refinement material in the inventory to a full stack, up to 100 each.
+= Envanterdeki her üretim ve geliştirme malzemesini tam yığına ayarlar, her biri en çok 100.
+
+Refinement
+= Geliştirme
+
+dmc3.sav of the HD Collection or save0.sav of the 2006 release. Red orbs, health, items and the level and experience of every style, for each save slot. Close the game and turn off Steam cloud saves first.
+= HD Collection'ın dmc3.sav dosyası veya 2006 sürümünün save0.sav dosyası. Her kayıt yuvası için kırmızı küreler, sağlık, eşyalar ve her stilin seviyesi ile deneyimi. Önce oyunu kapatın ve Steam bulut kayıtlarını devre dışı bırakın.
+
+Money, Anomaly Points, items and the talent, bond and personality of every Digimon you own. Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= Para, anomali puanları, eşyalar ve sahip olduğunuz her Digimon'un yeteneği, bağı ve kişiliği. Önce oyunu kapatın ve Steam bulut kayıtlarını devre dışı bırakın. Kaydın şifrelemesiyle program ilgilenir.
+
+Anomaly Points
+= Anomali puanları
+
+Agent rank
+= Ajan rütbesi
+
+Digimon
+= Digimon
+
+Box
+= Kutu
+
+Campaign saves (.sav). The squad where the game was saved: health, experience, skill points, perks to take, S.P.E.C.I.A.L. and the things each one carries. Close the game first.
+= Sefer kayıtları (.sav). Oyunun kaydedildiği yerdeki manga: sağlık, deneyim, beceri puanları, seçilecek avantajlar, S.P.E.C.I.A.L. ve her birinin taşıdıkları. Önce oyunu kapatın.
+
+Perks to take
+= Seçilecek avantajlar
+
+gruntRushSaveFile. Dark Quartz, the people rescued and play counts. Close the game first.
+= gruntRushSaveFile. Kara Kuvars, kurtarılan kişiler ve oyun sayaçları. Önce oyunu kapatın.
+
+Dark Quartz
+= Kara Kuvars
+
+Druid
+= Druid
+
+Death Knight
+= Ölüm Şövalyesi
+
+Elite kills
+= Öldürülen seçkinler
+
+Adventurers defeated
+= Yenilen maceracılar
+
+Slot<n>.sav and Autosave.sav. The ammunition carried for each weapon you have found, up to what the game lets you carry. Close the game first.
+= Slot<n>.sav ve Autosave.sav. Bulduğunuz her silah için taşınan cephane, oyunun izin verdiği kadar. Önce oyunu kapatın.
+
+Republic
+= Cumhuriyet
+
+header.bin in a save's folder. The republic's rubles, dollars and date. Close the game first.
+= Bir kaydın klasöründeki header.bin. Cumhuriyetin rubleleri, dolarları ve tarihi. Önce oyunu kapatın.
+
+Dollars
+= Dolar
+
+Balls
+= Toplar
+
+UFOs
+= UFO'lar
+
+Waves
+= Dalgalar
+
+Robots
+= Robotlar
+
+Spiders
+= Örümcekler
+
+Swings
+= Swingler
+
+Jetpacks
+= Jetpackler
+
+A Neverwinter Nights 2 character, for new games and playing online. A saved game keeps its own copy of the player.
+= Yeni oyunlar ve çevrimiçi oyun için bir Neverwinter Nights 2 karakteri. Kayıtlı oyun, oyuncunun kendi kopyasını tutar.
+
+Game screen: tick the Riddler Trophies, riddles, breakable objects and bomb rioters of every area you have been to as done
+= Oyun ekranı: gittiğiniz her bölgenin Riddler Kupalarını, bilmecelerini, kırılabilir nesnelerini ve bombalı isyancılarını tamamlandı olarak işaretleyin
+
+Game screen: the resources, the items in the inventory and in storage, and the refinement of the gear you have, with a Max crafting materials button. The save is decrypted and packed again on save
+= Oyun ekranı: kaynaklar, envanterdeki ve depodaki eşyalar ve ekipmanınızın geliştirme seviyesi, üretim malzemelerini en fazlaya çıkaran bir düğmeyle. Kayıt çözülür ve kaydederken yeniden paketlenir
+
+Game screen: yen, Anomaly Points, items, and the talent, bond and personality of every Digimon you own. The save is decrypted and encrypted again on save
+= Oyun ekranı: yen, anomali puanları, eşyalar ve sahip olduğunuz her Digimon'un yeteneği, bağı ve kişiliği. Kayıt çözülür ve kaydederken yeniden şifrelenir
+
+Game screen: health, experience, skill points, perks to take and SPECIAL of every squad member, and the ammo and other stacks they carry
+= Oyun ekranı: her manga üyesinin sağlığı, deneyimi, beceri puanları, seçilecek avantajları ve SPECIAL değerleri ile taşıdıkları cephane ve diğer yığınlar
+
+Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of a character file, for new games and playing online. A saved game keeps its own copy of the character
+= Oyun ekranı: yeni oyunlar ve çevrimiçi oyun için bir karakter dosyasının altını, deneyimi, yetenek puanları, can puanları, yönelimi, becerileri ve eşya yığın boyutları. Kayıtlı oyun, karakterin kendi kopyasını tutar
+
+Game screen: the ammunition carried for every weapon you have found
+= Oyun ekranı: bulduğunuz her silah için taşınan cephane
+
+Game screen: the republic's rubles and dollars, and the date
+= Oyun ekranı: cumhuriyetin rubleleri ve dolarları ile tarih
+
+Game screen: Dark Quartz, the people rescued and play counts
+= Oyun ekranı: Kara Kuvars, kurtarılan kişiler ve oyun sayaçları

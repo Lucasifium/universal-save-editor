@@ -1,0 +1,88 @@
+name = "Crimson Desert"
+tab = "Inventory"
+accent = [170, 50, 45]
+kind = "Crimson Desert save"
+markers = ["/Inventory"]
+subtitle = '''The resources, the items in the inventory and the storage, and the refinement of the gear you have. Close the game and turn off Steam cloud saves first. The save's encryption is handled.'''
+tiles = [
+]
+
+[[lists]]
+title = "Resources"
+path = "/Resources"
+shape = "map"
+
+[[lists]]
+title = "Inventory"
+path = "/Inventory"
+shape = "map"
+
+[lists.max]
+ids = [
+    "Cloth Piece",
+    "Timber",
+    "Iron Ore",
+    "Silver Ore",
+    "Gold Ore",
+    "Copper Ore",
+    "Bismuth Ore",
+    "Garnet",
+    "Epidote",
+    "Azurite",
+    "Diamond",
+    "Bloodstone",
+    "Scolecite Ore",
+    "Thin Hide",
+    "Short Hair Hide",
+    "Long Hair Hide",
+    "Thick Hide",
+    "Sturdy Hide",
+    "Spider Web",
+    "Small Bone",
+    "Fine Timber",
+    "Harpy Feather",
+    "Flawless Timber",
+    "Brimstone",
+    "Stalactite",
+    "Mercury",
+    "Rubber",
+    "Fine Stone",
+    "Flawless Stone",
+    "Feather",
+    "Large Bone",
+    "Ivory",
+    "Stone",
+    "Fang",
+    "Fleece",
+    "Rough Tree Branch",
+    "Rough and Sturdy Tree Branch",
+    "Rough Bamboo Stalk",
+    "Rough and Sturdy Bamboo Stalk",
+    "Divine Tree Branch",
+    "Shiny Ore",
+    "Malachite",
+    "Manganese",
+    "Ambergris",
+    "Hydrothermal Mineral Deposit",
+    "Sea Fan Coral",
+    "Golden Coral",
+    "Giant Hydrothermal Salamander Hide",
+    "Giant Jellyfish Skin",
+    "Obsidian",
+]
+cap = 100
+caps = [["Divine Tree Branch", 50]]
+estimate = false
+about = "Sets every crafting and refinement material in the inventory to a full stack, up to 100 each."
+
+[[lists]]
+title = "Storage"
+path = "/Storage"
+shape = "map"
+
+[[tables]]
+title = "Gear"
+path = "/Gear"
+cols = [
+    ["Refinement", "/Refinement"],
+]

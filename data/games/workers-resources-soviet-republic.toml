@@ -1,0 +1,20 @@
+name = "Workers & Resources: Soviet Republic"
+tab = "Republic"
+accent = [180, 50, 45]
+kind = "Soviet Republic save"
+markers = ["/Republic/Rubles", "/Republic/Dollars"]
+subtitle = '''header.bin in a save's folder. The republic's rubles, dollars and date. Close the game first.'''
+tiles = [
+    ["Rubles", "/Republic/Rubles"],
+    ["Dollars", "/Republic/Dollars"],
+]
+
+[[sections]]
+title = "Republic"
+rows = [
+    ["Name", "/Republic/Name"],
+    ["Rubles", "/Republic/Rubles"],
+    ["Dollars", "/Republic/Dollars"],
+    ["Year", "/Republic/Year"],
+    ["Day", "/Republic/Day"],
+]

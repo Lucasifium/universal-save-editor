@@ -43646,11 +43646,11 @@ Badtides (days)
 = Плохие приливы (дни)
 
 # Geometry Dash screen
-Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers
-= Экран игры: звёзды, луны, монеты, сферы, алмазы, ключи, осколки и счётчики игры. Слои XOR, base64 и gzip снимаются и накладываются снова при сохранении. Правки действуют только офлайн: онлайн-аккаунт хранит свои числа
+Game screen: stars, moons, coins, orbs, diamonds, keys, shards, play counts and unlocked icons. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers
+= Экран игры: звёзды, луны, монеты, сферы, алмазы, ключи, осколки, счётчики игры и открытые иконки. Слои XOR, base64 и gzip снимаются и накладываются снова при сохранении. Правки действуют только офлайн: онлайн-аккаунт хранит свои числа
 
-CCGameManager.dat from %LOCALAPPDATA%\\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards and play counts. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
-= CCGameManager.dat из %LOCALAPPDATA%\GeometryDash (слои XOR, base64 и gzip снимаются и накладываются снова за вас). Звёзды, луны, монеты, сферы, алмазы, ключи, осколки и счётчики игры. Правки действуют только офлайн: ваш онлайн-аккаунт хранит свои числа, сохранение или загрузка аккаунта в настройках игры может перезаписать эти значения, а таблицы лидеров могут удалять аккаунты с изменёнными звёздами или монетами. Сначала закройте игру.
+CCGameManager.dat from %LOCALAPPDATA%\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards, play counts and the icons you have unlocked. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
+= CCGameManager.dat из %LOCALAPPDATA%\GeometryDash (слои XOR, base64 и gzip снимаются и накладываются снова за вас). Звёзды, луны, монеты, сферы, алмазы, ключи, осколки, счётчики игры и открытые иконки. Правки действуют только офлайн: ваш онлайн-аккаунт хранит свои числа, сохранение или загрузка аккаунта в настройках игры может перезаписать эти значения, а таблицы лидеров могут удалять аккаунты с изменёнными звёздами или монетами. Сначала закройте игру.
 
 Moons
 = Луны
@@ -66509,3 +66509,147 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, expe
 
 Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
 = Экран игры: лукры, а также уровень, опыт, HP и характеристики героя, спутника и питомца
+
+Close the game and turn off Steam cloud saves first.
+= Сначала закройте игру и отключите облачные сохранения Steam.
+
+Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= Сначала закройте игру и отключите облачные сохранения Steam. Шифрованием сохранения занимается программа.
+
+Bleake Island
+= Bleake Island
+
+Miagani Island
+= Miagani Island
+
+Founders' Island
+= Founders' Island
+
+Stagg Airships
+= Stagg Airships
+
+Panessa Studios
+= Panessa Studios
+
+Arkham Knight HQ
+= Arkham Knight HQ
+
+Skul
+= Skul
+
+Riddler
+= Загадочник
+
+BAK1Save<n>x<m>.sgd. Tick a Riddler Trophy, riddle, breakable object or bomb rioter to count it as done; what is already done stays done. An area shows up once you have been there. Leave one for yourself: the achievement comes with the last one found in the game. Close the game and turn off Steam cloud saves first.
+= BAK1Save<n>x<m>.sgd. Отметьте трофей Загадочника, загадку, разрушаемый предмет или бунтаря с бомбой, чтобы засчитать их; уже засчитанное остаётся. Район появляется, когда вы там побывали. Оставьте один себе: достижение даётся за последний, найденный в игре. Сначала закройте игру и отключите облачные сохранения Steam.
+
+The resources, the items in the inventory and the storage, and the refinement of the gear you have. Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= Ресурсы, предметы в инвентаре и на складе и уровень улучшения вашего снаряжения. Сначала закройте игру и отключите облачные сохранения Steam. Шифрованием сохранения занимается программа.
+
+Sets every crafting and refinement material in the inventory to a full stack, up to 100 each.
+= Задаёт каждому материалу для ремесла и улучшения в инвентаре полную стопку, до 100 штук.
+
+Refinement
+= Улучшение
+
+dmc3.sav of the HD Collection or save0.sav of the 2006 release. Red orbs, health, items and the level and experience of every style, for each save slot. Close the game and turn off Steam cloud saves first.
+= dmc3.sav из HD Collection или save0.sav из издания 2006 года. Красные сферы, здоровье, предметы, уровень и опыт каждого стиля в каждой ячейке. Сначала закройте игру и отключите облачные сохранения Steam.
+
+Money, Anomaly Points, items and the talent, bond and personality of every Digimon you own. Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= Деньги, очки аномалий, предметы, а также талант, связь и характер каждого вашего дигимона. Сначала закройте игру и отключите облачные сохранения Steam. Шифрованием сохранения занимается программа.
+
+Anomaly Points
+= Очки аномалий
+
+Agent rank
+= Ранг агента
+
+Digimon
+= Дигимон
+
+Box
+= Хранилище
+
+Campaign saves (.sav). The squad where the game was saved: health, experience, skill points, perks to take, S.P.E.C.I.A.L. and the things each one carries. Close the game first.
+= Сохранения кампании (.sav). Отряд в месте сохранения: здоровье, опыт, очки навыков, невыбранные перки, S.P.E.C.I.A.L. и вещи каждого бойца. Сначала закройте игру.
+
+Perks to take
+= Невыбранные перки
+
+gruntRushSaveFile. Dark Quartz, the people rescued and play counts. Close the game first.
+= gruntRushSaveFile. Тёмный кварц, спасённые персонажи и счётчики игры. Сначала закройте игру.
+
+Dark Quartz
+= Тёмный кварц
+
+Druid
+= Друид
+
+Death Knight
+= Рыцарь смерти
+
+Elite kills
+= Побеждённые элитные враги
+
+Adventurers defeated
+= Побеждённые искатели приключений
+
+Slot<n>.sav and Autosave.sav. The ammunition carried for each weapon you have found, up to what the game lets you carry. Close the game first.
+= Slot<n>.sav и Autosave.sav. Носимые боеприпасы для каждого найденного оружия, до предела игры. Сначала закройте игру.
+
+Republic
+= Республика
+
+header.bin in a save's folder. The republic's rubles, dollars and date. Close the game first.
+= header.bin в папке сохранения. Рубли, доллары и дата республики. Сначала закройте игру.
+
+Dollars
+= Доллары
+
+Balls
+= Шары
+
+UFOs
+= НЛО
+
+Waves
+= Волны
+
+Robots
+= Роботы
+
+Spiders
+= Пауки
+
+Swings
+= Свинги
+
+Jetpacks
+= Джетпаки
+
+A Neverwinter Nights 2 character, for new games and playing online. A saved game keeps its own copy of the player.
+= Персонаж Neverwinter Nights 2 для новых игр и игры по сети. Сохранённая игра хранит свою копию игрока.
+
+Game screen: tick the Riddler Trophies, riddles, breakable objects and bomb rioters of every area you have been to as done
+= Экран игры: отметьте трофеи Загадочника, загадки, разрушаемые предметы и бунтарей с бомбами каждого посещённого района как найденные
+
+Game screen: the resources, the items in the inventory and in storage, and the refinement of the gear you have, with a Max crafting materials button. The save is decrypted and packed again on save
+= Экран игры: ресурсы, предметы в инвентаре и на складе и уровень улучшения снаряжения, с кнопкой максимума материалов для ремесла. Сохранение расшифровывается и при записи снова упаковывается
+
+Game screen: yen, Anomaly Points, items, and the talent, bond and personality of every Digimon you own. The save is decrypted and encrypted again on save
+= Экран игры: иены, очки аномалий, предметы, а также талант, связь и характер каждого вашего дигимона. Сохранение расшифровывается и при записи снова шифруется
+
+Game screen: health, experience, skill points, perks to take and SPECIAL of every squad member, and the ammo and other stacks they carry
+= Экран игры: здоровье, опыт, очки навыков, невыбранные перки и SPECIAL каждого бойца отряда, а также боеприпасы и другие стопки, которые они несут
+
+Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of a character file, for new games and playing online. A saved game keeps its own copy of the character
+= Экран игры: золото, опыт, характеристики, очки здоровья, мировоззрение, навыки и размеры стопок предметов из файла персонажа, для новых игр и игры по сети. Сохранённая игра хранит свою копию персонажа
+
+Game screen: the ammunition carried for every weapon you have found
+= Экран игры: носимые боеприпасы для каждого найденного оружия
+
+Game screen: the republic's rubles and dollars, and the date
+= Экран игры: рубли и доллары республики и дата
+
+Game screen: Dark Quartz, the people rescued and play counts
+= Экран игры: тёмный кварц, спасённые персонажи и счётчики игры

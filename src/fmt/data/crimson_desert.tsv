@@ -1,0 +1,4607 @@
+1	Copper	100000	0
+11	Camp Funds	999999999	0
+12	Camp Food	999999999	0
+13	Camp Timber	999999999	0
+14	Camp Stone	999999999	0
+15	Camp Weapons	999999999	0
+101	Modest Copper Pouch	100	0
+102	Full Copper Pouch	100	0
+103	Light Copper Pouch	100	0
+104	Full Silver Pouch	100	0
+105	Overflowing Silver Pouch	100	0
+2200	Stub Arrow	100	0
+6001	Small Bag	100	0
+6002	Medium Bag	100	0
+6003	Extra Large Bag	100	0
+6005	Large Bag	100	0
+8501	White Horn's Ring	1	10
+8502	Ring of Lightning	1	10
+8504	Earring of Dark Magic	1	10
+8505	Ogre's Ring	1	10
+8506	Witch's Ring	1	10
+8509	Flower Petal Earring	1	10
+8700	Crimson Chaser Mail	1	10
+8801	Blizzard Crystal Necklace	1	10
+9102	Hernandian Honor Guard Armor	1	10
+9103	Tariv Cloth Attire	1	10
+9201	Tariv Cloth Boots	1	10
+9302	Tariv Cloth Gloves	1	10
+9401	Skyblazer Cloth Helm	1	10
+9402	St. Halssius Priest's Hat	1	10
+9501	Marni Tank Blaster	1	10
+9502	Mechanical Clockwork Blaster	1	10
+9507	Blaster No. 8	1	10
+9508	Wyvern Blaster	1	10
+10033	Honey	100	0
+12205	Vildyne Leather Armor	1	10
+12217	Hungering Fang Leather Armor	1	10
+12218	Helfryn Leather Armor	1	10
+12219	Weasel Leather Armor	1	10
+12306	Hungering Fang Leather Boots	1	10
+12307	Carta Plate Boots	1	10
+12308	Hernandian Honor Guard Boots	1	10
+12309	Weasel Leather Boots	1	10
+12310	Scholastone Boots	1	10
+12311	Hernandian Leather Boots	1	10
+12312	Beekeeping Boots	1	10
+12406	Blackwing Leather Gloves	1	10
+12407	Skyblazer Leather Gloves	1	10
+12408	Hungering Fang Leather Gloves	1	10
+12409	Hernandian Honor Guard Gloves	1	10
+12410	Helfryn Leather Gloves	1	10
+12411	Weasel Leather Gloves	1	10
+12412	Carta Leather Gloves	1	10
+12413	Beekeeping Gloves	1	10
+12414	Bollin Leather Gloves	1	10
+12506	Silver Fang Helm	1	10
+12600	Double-Headed Axe of Greed	1	10
+12701	Divine Echoes Bow	1	10
+12702	Noble Man's Bow	1	10
+12900	Goblin King's Treasure Dagger	1	10
+13200	Mace of the Fleeting	1	10
+13201	Marni Devotee's Mace	1	10
+13202	Mace of Resolve	1	10
+13301	Marni Musket	1	10
+13304	Demenissian Hero's Musket	1	10
+13500	Royal Oath	1	10
+13600	Shell of the Fleeting	1	10
+13604	Balgran Shield	1	10
+13605	Delesyian Ornamental Shield	1	10
+13809	Nazk Sword	1	10
+13810	Chillfallen Sword	1	10
+13811	Aeserion Sword	1	10
+13812	Sword of the Fleeting	1	10
+13901	Frostbone Shield	1	10
+14101	Plate Armor of Cursed Soul	1	10
+14109	Frozen Heart Plate Armor	1	10
+14200	Executioner of Darkness Plate Boots	1	10
+14201	Plate Boots of Cursed Soul	1	10
+14202	Frostcursed Plate Boots	1	10
+14300	Executioner of Darkness Plate Gloves	1	10
+14301	Plate Gloves of Cursed Soul	1	10
+14302	Crimson Chaser Chain Gloves	1	10
+14304	Frozen Heart Plate Gloves	1	10
+14305	Brass Warden's Plate Gloves	1	10
+14306	Pailunese Gloves	1	10
+14400	Wanderer of Faith's Plate Helm	1	10
+14401	Plate Helm of Cursed Soul	1	10
+14402	Red Rider's Plate Helm	1	10
+14405	Crimson Chaser Plate Helm	1	10
+14415	Blackwing Mask	1	10
+14416	Frostcursed Plate Helm	1	10
+14417	Carta Plate Helm	1	10
+14500	Alpha Wolf Helm	1	10
+14501	Boss Bear Hat	1	10
+14507	Black Bear Gas Mask	1	10
+14510	Visione	1	10
+14511	Bespoke Visione	1	10
+14703	Aeserion Greathammer	1	10
+14705	Darkbringer	1	10
+14706	Wheel of the Last Toll	1	10
+15000	Aeserion Halberd	1	10
+15100	Earthsplitter	1	10
+15200	Finest Rhinard Cannon	1	10
+15202	Alpha Barrel Cannon	1	10
+15204	Gamma Barrel Cannon	1	10
+15500	Rune-Engraved Rock	1	10
+15700	Aeserion Spear	1	10
+15701	Reckoning	1	10
+15702	Grasping Moon	1	10
+15703	Frostfang	1	10
+15704	Spear of the Fleeting	1	10
+15706	Diverging Moon	1	10
+15707	Circling Moon	1	10
+15901	Frozen Anguish	1	10
+15902	Hound	1	10
+15903	Twisted Verdict	1	10
+16001	Ashen Execution	1	10
+16003	Sanguine Knell	1	10
+19994	Breath of the Abyss	5	0
+19995	Spirit of the Abyss	5	0
+19996	Vitality of the Abyss	5	0
+21018	Milk	100	0
+21019	Fine Jerky	50	0
+22006	Wine	50	0
+22007	Beer	50	0
+22008	Water	100	0
+22009	Holy Water	100	0
+25913	Bird Soup	50	0
+25914	Longhorn Soup	50	0
+25921	Antler Tea	50	0
+25922	Fruit Juice	50	0
+26011	Coral Mushroom Tea	50	0
+26015	Pine Mushroom Tea	50	0
+26016	Oakwood Mushroom Tea	50	0
+26034	Honey Tea	50	0
+27932	Salt-Roasted Bird Meat	50	0
+28080	Salt-Roasted Fish	50	0
+28901	Bread	50	0
+28917	Fruit Bread	50	0
+29501	Paddlefish	100	0
+29502	Broadnose Sevengill Shark	100	0
+29503	Giant Red Seabream	100	0
+29504	Crimson Opaleye	100	0
+29505	Giant Pond Loach	100	0
+29506	Sailfish	100	0
+29507	Golden Tench	100	0
+29508	Coelacanth	100	0
+29509	Golden Carp	100	0
+29511	Anglerfish	100	0
+29513	Electric Eel	100	0
+29601	Red Tonguesole	100	0
+29602	Red Seabream	100	0
+29603	Salmon	100	0
+29604	Sturgeon	100	0
+29605	Sockeye Salmon	100	0
+29606	Blackhead Seabream	100	0
+29607	Opaleye	100	0
+29608	Barred Knifejaw	100	0
+29609	Mackerel	100	0
+29612	Striped Marlin	100	0
+29613	Seahorse	100	0
+29615	Starfish	100	0
+29616	Squid	100	0
+29617	Saw-Edged Perch	100	0
+29801	Small Blackbrow Bleak	100	0
+29802	Small Minnow	100	0
+29803	Small Spirlin	100	0
+29804	Small Gudgeon	100	0
+29805	Small Rasbora	100	0
+29806	Northern Pike	100	0
+29807	Trout	100	0
+29808	Carp	100	0
+29809	Tench	100	0
+29810	Pond Loach	100	0
+29811	Catfish	100	0
+29812	Lenok	100	0
+29813	Burbot	100	0
+29814	Freshwater Eel	100	0
+29815	Perch	100	0
+29816	Bass	100	0
+29817	Yellow Bass	100	0
+29818	Leopard Perch	100	0
+29819	Crucian Carp	100	0
+29820	Clockwork Fish	100	0
+29821	Crayfish	100	0
+30010	Gunpowder	100	0
+30016	Delesyian Wine	50	0
+30022	Lubricant	999999999	0
+30041	Key	20	0
+30059	Iron Gate Key	20	0
+30064	Prison Key	20	0
+50001	Arrow	100	0
+50003	Poison Arrow	100	0
+50011	Whistling Arrow	100	0
+50057	Bundle of Arrows	10	0
+52006	Goldleaf Censer	10	0
+52007	Oil Canister	10	0
+53001	Apple Seed	50	0
+53016	Kuku Pot	10	0
+53032	Sticky Bomb	50	0
+53034	Time Bomb	50	0
+75001	Abyss Artifact	10	0
+75002	Faded Abyss Artifact	10	0
+80001	Recipe: Boiled Meat	5	0
+80003	Recipe: Fruit Tea	5	0
+80406	Recipe: Bird Soup	5	0
+80412	Recipe: Antler Tea	5	0
+80413	Recipe: Fruit Juice	5	0
+80505	Recipe: Coral Mushroom Tea	5	0
+80509	Recipe: Pine Mushroom Tea	5	0
+80510	Recipe: Oakwood Mushroom Tea	5	0
+80529	Recipe: Honey Tea	5	0
+80812	Recipe: Salt-Roasted Bird Meat	5	0
+101001	Baltheon Plate Helm	1	10
+101002	Bolton Plate Helm	1	10
+101003	Unyielding Hero's Plate Helm	1	10
+101008	Icewing Plate Helm	1	10
+101009	Ator's Will Helm	1	10
+101011	Ferman Plate Helm	1	10
+101014	Grace Plate Helm	1	10
+101046	The Ashen's Plate Helm	1	10
+101048	Musket Border Guard Standard Helm	1	10
+101053	Black Bears' Leather Helm	1	10
+101054	Chelcia Plate Helm	1	10
+101056	Scorchflame Plate Helm	1	10
+101078	Goldbranch Plate Crown	1	10
+101090	Bedure Plate Helm	1	10
+101101	Ashad Plate Helm	1	10
+101102	Solas Plate Helm	1	10
+101111	The Faceless's Plate Helm	1	10
+101117	Northern Fighter's Plate Helm	1	10
+101122	Canta Plate Helm	1	10
+101138	Unyielding Warrior's Plate Helm	1	10
+103023	Leather Helm of the Fallen Kingdom	1	10
+103029	Schtump Plate Helm	1	10
+103035	Helm of Loyal Friendship	1	10
+103094	Arkhan Leather Helm	1	10
+103112	Scholastone Cap	1	10
+104015	Radein Cloth Cap	1	10
+104028	Rueconec Cloth Cap	1	10
+104106	Wyvernflame Cloth Helm	1	10
+104132	Dark Ringleader's Cloth Helm	1	10
+104139	Drish Cloth Cap	1	10
+104169	Pailunese Hat	1	10
+104175	Jester Leather Mask	1	10
+104176	Rabbit Leather Mask	1	10
+104184	Dragon Flame Helm	1	10
+111039	The Ashen's Plate Armor	1	10
+111050	Grey Wolf Leather Armor	1	10
+111108	Schtump Cloth Armor	1	10
+111147	Demeniss Honor Armor	1	10
+111151	The Faceless's Cloth Armor	1	10
+111165	Bolton Plate Armor	1	10
+111168	Ashad Plate Armor	1	10
+111169	Solas Plate Armor	1	10
+111187	Flame Knights Plate Armor	1	10
+111210	Armor of Loyal Friendship	1	10
+111214	Carta Plate Armor	1	10
+111253	Golden Greed Plate Armor	1	10
+111254	Unyielding Hero's Plate Armor	1	10
+111255	Sahazhad Plate Armor	1	10
+111257	Icewing Plate Armor	1	10
+112078	Dragon Flame Armor	1	10
+113023	Blackwing Leather Armor	1	10
+113460	White Bloodwind Leather Armor	1	10
+113524	Dewhaven Standard Leather Armor	1	10
+113561	Leather Armor of the Fallen Kingdom	1	10
+113665	Greymane Light Armor	1	10
+113672	Matana Leather Armor	1	10
+113696	Unyielding Warrior's Plate Armor	1	10
+113717	Huskall Leather Armor	1	10
+113742	Sunset Reed Leather Armor	1	10
+114300	Ator's Will Cloth Armor	1	10
+114326	Wyvernflames Cloth Armor	1	10
+114354	Gael Cloth Armor	1	10
+114521	Bedure Chain Mail	1	10
+114590	Skyblazer Cloth Armor	1	10
+114595	The Masked Liberator's Cloth Armor	1	10
+114600	Pailunese Attire	1	10
+114606	Delesyian Cloth Attire	1	10
+114623	Rabbit Leather Coat	1	10
+114624	Jester Leather Coat	1	10
+114629	Chelcia Plate Armor	1	10
+114640	Scarlet Blades Cloth Armor	1	10
+121013	Canta Plate Gloves	1	10
+121017	Frostcursed Plate Gloves	1	10
+121025	The Ashen's Plate Gloves	1	10
+121026	Scorchflame Plate Gloves	1	10
+121033	Ashad Plate Gloves	1	10
+121034	Solas Plate Gloves	1	10
+121042	Pernicia Plate Gloves	1	10
+121043	Ferman Plate Gloves	1	10
+121050	Grey Wolf Leather Gloves	1	10
+121054	Knight of Carnage Plate Gloves	1	10
+121060	Unyielding Hero's Plate Gloves	1	10
+121069	Icewing Plate Gloves	1	10
+121070	Demenissian Elite Plate Gloves	1	10
+121071	Golden Greed Plate Gloves	1	10
+121081	Plate Gloves of the Fallen Kingdom	1	10
+123036	Melvin Leather Gloves	1	10
+123041	Pavis Leather Gloves	1	10
+123137	Ironwilled Guardian's Leather Gloves	1	10
+123240	The Masked Liberator's Leather Gloves	1	10
+123279	Dark Ringleader's Leather Gloves	1	10
+123320	Grey Wolf Cloth Gloves	1	10
+123324	Silverwolf Leather Gloves	1	10
+123329	Duskfang Leather Gloves	1	10
+123370	Dallaban Leather Gloves	1	10
+124067	Sunset Reed Cloth Gloves	1	10
+124069	Jester Leather Gloves	1	10
+124071	Ator's Will Leather Gloves	1	10
+124074	Dulone Plate Gloves	1	10
+131001	Unyielding Warrior's Plate Boots	1	10
+131002	Golden Greed Plate Boots	1	10
+131007	Icewing Plate Boots	1	10
+131013	Canta Plate Boots	1	10
+131022	Chelcia Plate Boots	1	10
+131023	Ashad Plate Boots	1	10
+131024	Solas Plate Boots	1	10
+131039	Unyielding Hero's Plate Boots	1	10
+131040	Dulone Plate Boots	1	10
+131041	Sahazhad Plate Boots	1	10
+131042	Demenissian Plate Boots	1	10
+131046	Plate Boots of the Fallen Kingdom	1	10
+131050	Grey Wolf Leather Boots	1	10
+133009	Bollin Leather Boots	1	10
+133011	Helfryn Leather Boots	1	10
+133020	St. Halssius Priest's Leather Boots	1	10
+133034	Silverwolf Leather Boots	1	10
+133043	Tesslit Leather Boots	1	10
+133044	Rhonda Leather Boots	1	10
+133072	Ashen Wolf's Leather Boots	1	10
+133076	Ironwilled Guardian's Leather Boots	1	10
+133097	Bolton Leather Boots	1	10
+133117	Nagmore Leather Boots	1	10
+133121	Woodbrock Leather Boots	1	10
+133128	Meadows Leather Boots	1	10
+133164	The Ashen's Leather Boots	1	10
+133172	The Masked Liberator's Leather Boots	1	10
+133178	Scorchflame Leather Boots	1	10
+133192	Pavis Leather Boots	1	10
+133201	Dutrat Leather Boots	1	10
+133203	Lascaux Leather Boots	1	10
+133237	Isilon Leather Boots	1	10
+133269	Ator's Will Leather Boots	1	10
+133346	Sein Leather Boots	1	10
+133348	Blackwing Leather Boots	1	10
+134011	Pailunese Boots	1	10
+134056	Sunset Reed Cloth Boots	1	10
+134057	Rabbit Cloth Boots	1	10
+200001	Grey Wolf's Sword	1	10
+200021	Glenmore Sword	1	10
+200024	Sydmon Sword	1	10
+200035	Wells Sword	1	10
+200049	Alabaster Curved Sword	1	10
+200051	Varnian Sword	1	10
+200052	Knightlord's Sword	1	10
+200053	Fallen Kingdom's Sword	1	10
+200072	Melted Ambition	1	10
+200077	Volono Sword	1	10
+200078	Peltree Sword	1	10
+200901	White Wind Rapier	1	10
+200902	Hollow Visage	1	10
+200904	Dekarr Sword	1	10
+200914	Sword of the Lord	1	10
+200917	Spada Sword	1	10
+200919	Acria Sword	1	10
+200921	Legionary's Gladius	1	10
+200922	Survivor's Solitude	1	10
+200924	Shackle of Might	1	10
+200997	TestSword	1	5
+201003	Inquisitor's Rapier	1	10
+201004	Grace Rapier	1	10
+201005	Leonne Rapier	1	10
+201006	Brass Rose Rapier	1	10
+201007	Fallen Noble's Rapier	1	10
+201008	Volono Rapier	1	10
+201009	Fallen Kingdom's Rapier	1	10
+201010	Elemore Rapier	1	10
+201011	Dueling Rapier	1	10
+201012	Gilliam Rapier	1	10
+201013	Lambert Rapier	1	10
+201014	Rapier of Amity	1	10
+201015	Elenore Rapier	1	10
+201019	Liberre Rapier	1	10
+210003	Bekker Axe	1	10
+210009	Lanford Axe	1	10
+210011	Lambert Axe	1	10
+210013	Gilliam Axe	1	10
+210023	Maeve Axe	1	10
+210029	Rhias's Axe	1	10
+210035	Kylus Axe	1	10
+210045	Tardik Axe	1	10
+210051	Delonde Axe	1	10
+210057	Leofric Double-Headed Axe	1	10
+210059	Black Iron Axe	1	10
+210071	Timberham Axe	1	10
+210075	Crow Brothers Axe	1	10
+210077	Parashu Axe	1	10
+210079	Ring of the Earth	1	10
+210080	Silverwolf Axe	1	10
+220002	Kadel Mace	1	10
+220004	Kordaav Mace	1	10
+220006	Marching Baton	1	10
+220007	Lanford Mace	1	10
+220008	Frozen Soul	1	10
+220012	Octarr's Legacy	1	10
+220014	Rogue's Mace	1	10
+220018	Wells Mace	1	10
+220019	Bonepit Mace	1	10
+220021	Alabaster Mace	1	10
+220022	Balton Mace	1	10
+220023	Iris Mace	1	10
+221000	Aeserion Mace	1	10
+230003	Varnian Dagger	1	10
+230029	Bekker Dagger	1	10
+230059	Alabaster Dagger	1	10
+230063	Dagger of Dark Pursuit	1	10
+230065	Crow Brothers Dagger	1	10
+230073	Ator's Finger	1	10
+230901	Kylus Dagger	1	10
+230905	Sydmon Dagger	1	10
+230909	Delesyian Dagger	1	10
+230911	Dekarr Dagger	1	10
+230917	Pailunese Riteblade	1	10
+231000	Aeserion Dagger	1	10
+240001	Tardik Longsword	1	10
+240016	Savage Longsword	1	10
+240018	Balton Longsword	1	10
+240019	Dewhaven Longsword	1	10
+240020	Thalwynd Longsword	1	10
+240023	Iris Longsword	1	10
+240026	Rhett's Longsword	1	10
+240029	Vessel of Dark Pursuit	1	10
+240030	Righteous Verdict	1	10
+240031	Absolute Justice Greatsword	1	10
+240034	Sydmon Longsword	1	10
+240042	Ignir	1	10
+240043	Delesyian Longsword	1	10
+241000	Aeserion Longsword	1	10
+241002	Dandelion Longsword	1	10
+250014	Incomplete Masterpiece	1	10
+250015	Tardik Greataxe	1	10
+250016	Iris Greataxe	1	10
+250017	Gorthak Greataxe	1	10
+250019	Troll Hook Greataxe	1	10
+250020	Kylus Greataxe	1	10
+250021	Bonepit Greataxe	1	10
+250022	Fan-Blade Greataxe	1	10
+250024	Horseshoe-Blade Greataxe	1	10
+250025	Hellhounds Chopping Axe	1	10
+250026	Pailunese Logging Axe	1	10
+250028	Sigremon Greataxe	1	10
+250994	Bekker Greataxe	1	10
+250995	Dekarr Greataxe	1	10
+251000	Aeserion Greataxe	1	10
+260007	Bekker Warhammer	1	10
+260008	Saltroad Warhammer	1	10
+260013	Bonepit Warhammer	1	10
+260014	Thalwynd Warhammer	1	10
+260015	Cactus Warhammer	1	10
+260018	Arlem Warhammer	1	10
+260019	Arlen Warhammer	1	10
+260020	Zargan Warhammer	1	10
+260026	Tardik Warhammer	1	10
+260028	Iris Warhammer	1	10
+260030	Gorthak Warhammer	1	10
+261000	Aeserion Warhammer	1	10
+265001	Marauder's Halberd	1	10
+265002	Alabaster Halberd	1	10
+265003	Iris Halberd	1	10
+265004	Lambert Halberd	1	10
+265005	Gilliam Halberd	1	10
+265006	Bonepit Halberd	1	10
+265007	Freesword Halberd	1	10
+265008	Bekker Halberd	1	10
+265010	Celeste Halberd	1	10
+265011	Golden Vanguard	1	10
+270001	Rosemond Pistol	1	10
+270002	Jemel Pistol	1	10
+270003	Falconne Pistol	1	10
+270004	Vilancia Pistol	1	10
+270011	Shadow of the Past Pistol	1	10
+270013	Caliburn's Mercy Pistol	1	10
+280001	Arlen Musket	1	10
+280002	Bekker Musket	1	10
+280003	Delesyian Musket	1	10
+280004	Wells Musket	1	10
+280005	Leofric Musket	1	10
+280017	Helms Musket	1	10
+280018	Pailunese Musket	1	10
+280019	Gustav Musket	1	10
+290001	Balton Shield	1	10
+290014	Iris Shield	1	10
+290017	Sydmon Round Shield	1	10
+290020	Mirror of Night	1	10
+290021	Drake Shield	1	10
+290023	Rising Arrow Shield	1	10
+290026	Staglord's Shield	1	10
+290057	Dekarr Shield	1	10
+290058	Sydmon Kite Shield	1	10
+290090	Tardik Shield	1	10
+290091	Dewhaven Shield	1	10
+290113	Shield of a Blossoming Spring Day	1	10
+290114	Demenissian Shield of Valor	1	10
+290115	Demenissian Shield of Loyalty	1	10
+290116	Demenissian Shield of Obedience	1	10
+290502	Gilliam Large Shield	1	10
+290503	Lifsoth Large Shield	1	10
+290504	Reinforced Warspike Large Shield	1	10
+290506	Thalwynd Large Shield	1	10
+290508	Lucon Large Shield	1	10
+290509	Rhonid Large Shield	1	10
+290510	Balton Large Shield	1	10
+290511	Rekel Large Shield	1	10
+290515	Lanford Large Shield	1	10
+290516	The Laughing Marionette Shield	1	10
+290523	Bekker Large Shield	1	10
+290526	Mass-Produced Large Rekel Shield	1	10
+290531	Rekel Large Spiked Shield	1	10
+290532	Thorny Warspike Large Shield	1	10
+290533	Demenissian Soldier's Large Shield	1	10
+290997	Legion Spearmen's Large Shield	1	10
+300001	Golden-Knotted Ancestral Bow	1	10
+300002	Dekarr Bow	1	10
+300003	Bekker Bow	1	10
+300004	Twilight Messengers' Bow	1	10
+300012	Tardik Bow	1	10
+300013	Kylus Bow	1	10
+300014	Sydmon Bow	1	10
+300015	Bloodsteel Bow	1	10
+300018	Tommasoan Bow	1	10
+300019	Warspike Bow	1	10
+300023	Tormented Soul Bow	1	10
+300050	White Wood Bow	1	10
+301000	Aeserion Bow	1	10
+301001	Crimson Warden's Bow	1	10
+310008	Sydmon Spear	1	10
+310009	Alfonso Spear	1	10
+310012	Kylus Spear	1	10
+310013	Alabaster Spear	1	10
+310018	Warspike Spear	1	10
+310023	Cog Destroyer Spear	1	10
+310024	Spear of Righteousness	1	10
+310025	Valgash's Incomplete Work	1	10
+310028	Thorn of Dark Pursuit	1	10
+310031	North Wind Trident	1	10
+310035	Traitor's Spear	1	10
+310039	Staff of the Fleeting	1	10
+330001	Rhinard Cannon	1	10
+370001	Pailunese Shotgun	1	10
+370002	Dewhaven Shotgun	1	10
+370003	Mortimer Shotgun	1	10
+370004	Metilbahm Shotgun	1	10
+370005	Delesyian Shotgun	1	10
+370006	Bleed Shotgun	1	10
+370007	Dane Shotgun	1	10
+400000	Bekker Greathammer	1	10
+400001	Golden Dragon's Claw	1	10
+400002	Greathammer of Fire	1	10
+400003	Helms Greathammer	1	10
+400004	Lanford Greathammer	1	10
+400005	Bonepit Greathammer	1	10
+410002	Volcanic Blaster	1	10
+500001	Inquisitor's Greataxe	1	10
+500005	Patterned Stone Greataxe	1	10
+600001	Engraved Copper Earring	1	10
+600002	Engraved Silver Earring	1	10
+600003	Engraved Gold Earring	1	10
+600005	Golden Deer's Tear	1	10
+610002	Engraved Silver Necklace	1	10
+610004	Engraved Copper Necklace	1	10
+610014	Finely Crafted Gold Necklace	1	10
+610015	Stardust Necklace	1	10
+620002	Ancient Shell Ring	1	10
+620004	Crude Blue Ring	1	10
+620010	Rough Bluestone Ring	1	10
+620011	Finely Crafted Gold Ring	1	10
+700001	Cloth Piece	100	0
+710001	Timber	100	0
+720001	Iron Ore	100	0
+720002	Silver Ore	100	0
+720003	Gold Ore	100	0
+720004	Copper Ore	100	0
+720010	Bismuth Ore	100	0
+721501	Garnet	100	0
+721502	Epidote	100	0
+721503	Azurite	100	0
+721504	Diamond	100	0
+721505	Bloodstone	100	0
+721506	Scolecite Ore	100	0
+740001	Thin Hide	100	0
+740002	Short Hair Hide	100	0
+740003	Long Hair Hide	100	0
+740004	Thick Hide	100	0
+740005	Sturdy Hide	100	0
+749003	Hay	50	0
+749007	Sugar Beet	50	0
+749101	Sugar Cubes	50	0
+749201	Horse Tonic	50	0
+749203	Horse Stimulant	50	0
+750002	Wheat	100	0
+750003	Carrot	100	0
+750004	Beans	100	0
+750006	Apple	100	0
+750008	Grape	100	0
+750009	Acorn	100	0
+750018	Oats	100	0
+750019	Corn	100	0
+750024	Onion	100	0
+750025	Orange	100	0
+750030	Peach	100	0
+750035	Tomato	100	0
+750040	Wild Honey	100	0
+750041	Wild Rock Honey	100	0
+750049	Cheese	100	0
+751004	Coral Mushroom	100	0
+751103	Rosemary	100	0
+751104	Pink Rosemary	100	0
+751105	White Rosemary	100	0
+751106	Yellow Rosemary	100	0
+751107	Lavender	100	0
+751108	Blue Lavender	100	0
+751109	White Lavender	100	0
+751110	Yellow Lavender	100	0
+751111	Garlic	100	0
+751112	Flax	100	0
+751118	Desert Melon	100	0
+751122	Croton	100	0
+751123	Red Croton	100	0
+751127	Blueberry	100	0
+751128	Raspberry	100	0
+751132	Potato	100	0
+751133	Sweet Potato	100	0
+751134	Blackberry	100	0
+752001	Salt	100	0
+752003	Sugar	100	0
+752005	Cooking Oil	100	0
+752021	Tough Meat	100	0
+752751	Manure	100	0
+754004	Poison	99	0
+754006	Spider Web	100	0
+754062	Acid Spider Venom	100	0
+755015	Egg	100	0
+756512	Beehive	100	0
+756513	Wild Ginseng	100	0
+756518	Long Horn	100	0
+756601	Pine Mushroom	100	0
+756604	Oakwood Mushroom	100	0
+756701	Grisette Mushroom	100	0
+756703	Poison Fire Coral Mushroom	100	0
+756802	Shrubby Sophora	100	0
+756803	False Starwort	100	0
+756804	Satintail Root	100	0
+756901	False Hellebore	100	0
+757002	Marigold	100	0
+757004	Snapdragon	100	0
+757006	Peony	100	0
+757007	Begonia	100	0
+757009	Pansy	100	0
+757010	Lily of the Valley	100	0
+757011	Dunbaria	100	0
+757012	Cotton	100	0
+757013	Dendrobium Orchid	100	0
+777001	Golden Apple	100	0
+790002	Empty Bottle	100	0
+795009	Small Bone	100	0
+795041	Worn Necklace	1	10
+795042	Tarnished Necklace	1	10
+795052	Worn Ring	1	10
+795053	Tarnished Ring	1	10
+950001	Broom	1	10
+950002	Logging Axe	1	10
+950003	Shovel	1	10
+950004	Pickaxe	1	10
+950005	Pitchfork	1	10
+950006	Rake	1	10
+950007	Hoe	1	10
+950008	Large Farming Scythe	1	10
+950010	Mallet	1	10
+1000000	Health Amplification	5	0
+1000001	Spirit Amplification	5	0
+1000002	Stamina Amplification	5	0
+1000003	Increased Attack Speed	5	0
+1000004	Increased Movement Speed	5	0
+1000005	Counterweight Leather Gloves	1	10
+1000007	Desert Marauder's Plate Helm	1	10
+1000008	Autumn Banquet Leather Armor	1	10
+1000009	Leather Armor of Earth's Honor	1	10
+1000010	Official Knight's Leather Gloves	1	10
+1000011	Autumn Banquet Leather Boots	1	10
+1000012	Official Knight's Leather Boots	1	10
+1000013	Official Knight's Plate Armor	1	10
+1000015	Grilled Meat Patties	50	0
+1000017	Crude Itano Cannonball	50	0
+1000018	Crude Bismuth Cannonball	50	0
+1000019	TestTwoHandAxe	1	5
+1000020	Swallowtail	100	0
+1000021	St. Halssius Priest Attire	1	10
+1000023	[QA] Profiling (Hernand-Pailune 2.5)	100	0
+1000025	Ornythion Swallowtail Butterfly	100	0
+1000026	Bundle of Bullets	10	0
+1000027	Kite Shield	1	10
+1000028	Freya's Lesser Elixir	50	0
+1000029	Hearty Toasted Grains	50	0
+1000030	Apollonia's Lesser Elixir	50	0
+1000031	Leather Boots of Earth's Honor	1	10
+1000032	Pororin Cloth Cloak	1	10
+1000034	Meliara's Lesser Elixir	50	0
+1000035	Spicebush Swallowtail Butterfly	100	0
+1000037	Helm of Knowledge	1	10
+1000038	Recipe: Grilled Meat and Fish	5	0
+1000040	Bobfett Plate Helm	1	10
+1000042	Pipevine Swallowtail Butterfly	100	0
+1000043	Leather Gloves of Earth's Honor	1	10
+1000049	Crude Club	1	10
+1000050	Spine of the Earth	1	10
+1000051	Odeck's Protector Plate Helm	1	10
+1000052	Odeck's Protector Plate Armor	1	10
+1000053	Odeck's Protector Plate Gloves	1	10
+1000054	Odeck's Protector Plate Boots	1	10
+1000055	Polydamas Swallowtail Butterfly	100	0
+1000056	Zebra Swallowtail	100	0
+1000057	Dark Marksman's Plate Armor	1	10
+1000058	Dark Marksman's Plate Gloves	1	10
+1000059	Dark Marksman's Plate Boots	1	10
+1000062	Fake Silver Pouch	50	0
+1000063	Bundle of Cannonballs	10	0
+1000070	Sleep Arrow	100	0
+1000071	Recipe: Meat Skewers	5	0
+1000072	Recipe: Braised Meat	5	0
+1000075	Checkered White Butterfly	100	0
+1000076	Recipe: Clear Soup	5	0
+1000078	Bounty Hunter's Leather Armor	1	10
+1000079	Orange-Barred Sulphur Butterfly	100	0
+1000080	Hwando	1	10
+1000081	Fine Timber	100	0
+1000082	Derictus Spear	1	10
+1000083	Sielos Longsword	1	10
+1000084	Adventurer's Cooking Inventory Type A	5	0
+1000085	Haiden's Lesser Elixir	50	0
+1000086	Shield of Conviction	1	10
+1000087	Recipe: Battered Meat	5	0
+1000089	Sticky Flower Bomb	50	0
+1000090	Rattan Shield	1	10
+1000102	Constellation Helm	1	10
+1000106	Silver Visione Stand	1	10
+1000107	Autumn Banquet Leather Gloves	1	10
+1000108	Low-Heeled Leather Boots	1	10
+1000110	Radiant Plate Boots	1	10
+1000111	Fluttering Radiance Plate Boots	1	10
+1000112	Astrid's Lesser Elixir	50	0
+1000119	Sleepy Scarlet Butterfly	100	0
+1000120	Satisfying Toasted Grains	50	0
+1000121	Flames of Judgment	50	0
+1000122	Recipe: Fish Skewers	5	0
+1000123	Deployable Explosive	10	0
+1000126	Scarlet Leafwing Butterfly	100	0
+1000127	Light of the Battlefield Cloth Cloak	1	10
+1000141	Recipe: Braised Fish	5	0
+1000142	Ginseng	100	0
+1000143	Miner's Lantern Hat	1	10
+1000144	Small Grilled Fish	50	0
+1000145	White Streaked butterfly	100	0
+1000146	Old Kuku Bird's Egg	50	0
+1000147	Great Purple Hairstreak Butterfly	100	0
+1000149	Wooden Rake	1	10
+1000150	Recipe: Fish Porridge	5	0
+1000154	Recipe: Battered Fish	5	0
+1000155	Fine Logging Axe	1	10
+1000156	Eastern Witch's Fan	1	10
+1000158	Recipe: Pickled Vegetables	5	0
+1000164	Dancing Catfish Cloth Armor	1	10
+1000169	Recipe: Vegetable Porridge	5	0
+1000171	Demenissian Chainsaw	1	10
+1000172	Buckeye Butterfly	100	0
+1000174	Freya's Elixir	50	0
+1000175	Apollonia's Elixir	50	0
+1000177	Grilled Seafood	50	0
+1000178	Pailunese Contribution Banner Pike	1	10
+1000179	Wolf Tracker Cloth Armor	1	10
+1000181	Wolf Tracker Leather Boots	1	10
+1000182	Kutum Shield	1	10
+1000183	Freesword's Shield	1	10
+1000184	Artisan's Hand	1	10
+1000185	Flame-Bordered Butterfly	100	0
+1000187	Nibrak Cloth Armor	1	10
+1000190	Gear Blueprint: Vigor	5	0
+1000199	Recipe: Battered Vegetables	5	0
+1000200	Wolf Tracker Helm	1	10
+1000201	Runewalker Shield	1	10
+1000202	Circuit Hijacking Helm	1	10
+1000203	Beighen Cloth Cloak	1	10
+1000213	Yellow Comma Butterfly	100	0
+1000221	Tech Hat	1	10
+1000222	Red Lycaenid Butterfly	100	0
+1000223	Blue Lycaenid Butterfly	100	0
+1000224	Bundle of Arrows	10	0
+1000225	Plate Armor of the Shadows	1	10
+1000226	Grizzled Skipper Butterfly	100	0
+1000227	Blue Tailed Butterfly	100	0
+1000228	Meliara's Elixir	50	0
+1000229	Haiden's Elixir	50	0
+1000230	Astrid's Elixir	50	0
+1000231	Guard Visione	1	10
+1000232	Military Visione	1	10
+1000233	Prototype Visione	1	10
+1000234	Mask of the Devil of the Reed Field	50	0
+1000235	Recipe: Fruit Punch	5	0
+1000236	Helm of Ignition	1	10
+1000237	Mace of Betrayal	1	10
+1000238	Desert Hammer	1	10
+1000239	Awakened Spirit	1	10
+1000242	Saint's Blessing	1	10
+1000244	Recipe: Pickled Fruit	5	0
+1000245	Reventine Priest's Spear	1	10
+1000246	Riding Attire	1	10
+1000247	Leather Riding Hat	1	10
+1000248	Master Trainer's Touch	1	10
+1000249	Riding Boots	1	10
+1000252	Gilded Shield	1	10
+1000253	Large Gilded Shield	1	10
+1000254	Theona Checkerspot Butterfly	100	0
+1000255	Light of the Battlefield Plate Boots	1	10
+1000256	Adventurer's Cooking Inventory Type B	5	0
+1000257	Recipe: Battered Grains	5	0
+1000259	Vaporwalker	1	10
+1000263	Straw Bale Helm	1	10
+1000264	Pumpkin Head	1	10
+1000265	Harpy Feather	100	0
+1000266	Ancient Shield	1	10
+1000268	Bedure Chain Cloak	1	10
+1000269	Dev Speed Ring	1	10
+1000270	Blackwing Leather Cloak	1	10
+1000271	Memory of the Kidnapped Witch	5	0
+1000272	Hernandian Honor Guard Cloak	1	10
+1000273	Dark Ringleader's Cloth Cloak	1	10
+1000274	Riding Cloak	1	10
+1000275	Tariv Cloth Cloak	1	10
+1000276	Skyblazer Cloth Cloak	1	10
+1000277	Pailunese Cloak	1	10
+1000278	Delesyian Cloth Cloak	1	10
+1000279	The Masked Liberator's Cloth Cloak	1	10
+1000281	Adventurer's Cooking Inventory Type C	5	0
+1000282	Unicorn Glass Art	10	0
+1000285	Northern Fighter's Chain Cloak	1	10
+1000286	Dragon Flame Cloak	1	10
+1000287	Crimson Chaser Chain Cloak	1	10
+1000288	Dolphin Glass Art	10	0
+1000289	Hungering Fang Leather Cloak	1	10
+1000290	Leather Cloak of the Fallen Kingdom	1	10
+1000291	Helfryn Leather Cloak	1	10
+1000292	Sunset Reed Leather Cloak	1	10
+1000293	Duskfang Leather Cloak	1	10
+1000294	Grey Wolf Leather Cloak	1	10
+1000295	Weasel Leather Cloak	1	10
+1000296	Ynitium Leather Cloak	1	10
+1000297	Jester Leather Cloak	1	10
+1000299	Frozen Heart Plate Cloak	1	10
+1000300	Scorchflame Plate Cloak	1	10
+1000301	Golden Greed Plate Cloak	1	10
+1000302	Unyielding Hero's Plate Cloak	1	10
+1000303	Grotevant Cloak	1	10
+1000304	Freya's Greater Elixir	50	0
+1000305	Frostcursed Plate Cloak	1	10
+1000306	Ferman Plate Cloak	1	10
+1000307	Chelcia Plate Cloak	1	10
+1000308	Bolton Plate Cloak	1	10
+1000309	Dimensional Fusion Experimental Power Core	10	0
+1000310	Dark Marksman's Plate Cloak	1	10
+1000311	Icewing Plate Cloak	1	10
+1000312	Unyielding Warrior's Plate Cloak	1	10
+1000313	Canta Plate Cloak	1	10
+1000314	Sahazhad Plate Cloak	1	10
+1000315	Plate Cloak of Cursed Soul	1	10
+1000316	Kuku Rishi's Boots	1	10
+1000317	Cloak of Loyal Friendship	1	10
+1000318	Desert Marauder's Cloak	1	10
+1000319	Martial Monk's Cloth Robe	1	10
+1000320	Apollonia's Greater Elixir	50	0
+1000321	Beekeeping Cloak	1	10
+1000323	Demeniss Ceremonial Cloak	1	10
+1000324	Disguise Cloak	1	10
+1000325	St. Halssius Priest's Cloak	1	10
+1000326	Hernandian Cloak	1	10
+1000327	Corn Seed	50	0
+1000328	Tommaso Guard's Dagger-Tipped Spear	1	10
+1000330	Lauques Cloth Cloak	1	10
+1000331	Shadowleaf Cloak	1	10
+1000335	Scarecrow Cloak	1	10
+1000337	Scholastone Cloak	1	10
+1000338	Recipe: Meat and Fish Skewers	5	0
+1000340	Deer Hat	1	10
+1000341	Raccoon Cloth Hat	1	10
+1000342	Ironwilled Guardian's Leather Cloak	1	10
+1000343	Boar Cloak	1	10
+1000344	White Horn Leather Helm	1	10
+1000348	Grave Robber's Leather Armor	1	10
+1000349	Jackals' Leather Helm	1	10
+1000366	Slave Gladiator Branding Spear	1	10
+1000372	Bullet	100	0
+1000377	Meliara's Greater Elixir	50	0
+1000379	Vow of the Dead King	1	10
+1000380	Plate Helm of the Shadows	1	10
+1000381	Plate Gloves of the Shadows	1	10
+1000382	Plate Boots of the Shadows	1	10
+1000383	Plate Cloak of the Shadows	1	10
+1000386	Missing Cows	5	0
+1000387	Hornless Goats	5	0
+1000388	Lair of Animal Thieves	5	0
+1000392	Haiden's Greater Elixir	50	0
+1000394	Demeniss Royal Guard Shield	1	10
+1000395	Demenissian Silver-Decorated Shield	1	10
+1000396	Enset	100	0
+1000397	Prickly Pear	100	0
+1000398	Chaya	100	0
+1000400	Amaranth	100	0
+1000412	Tarnished Earring	1	10
+1000426	Gear Blueprint: Shatter	5	0
+1000431	Freshwater Clam	100	0
+1000438	Lizard Leather Helm	1	10
+1000441	Recipe: Braised Meat and Fish	5	0
+1000444	Wolf Cloak	1	10
+1000445	Recipe: Meat and Fish Porridge	5	0
+1000448	Astrid's Greater Elixir	50	0
+1000449	Equestrian II	50	0
+1000450	Recipe: Battered Meat and Fish	5	0
+1000452	Recipe: Braised Ribs	5	0
+1000453	Recipe: Meat and Vegetable Porridge	5	0
+1000454	Grilled Bird Meat	50	0
+1000455	Recipe: Steamed Eggs	5	0
+1000460	Drakhan Hammer	1	10
+1000461	Lanford Hammer	1	10
+1000462	Competition Shield	1	10
+1000463	Large Grilled Fish	50	0
+1000465	Sorcerer's Massage Stick	1	10
+1000469	Buckwheat	100	0
+1000470	Filling Toasted Grains	50	0
+1000472	Martial Monk's Cloth Boots	1	10
+1000474	Wooden Mask of Lost Justice	1	10
+1000476	Solumen's Holy Water	100	0
+1000478	Greymane's Earring	1	10
+1000480	Recipe: Pan-Fried Marinated Meat	5	0
+1000483	Recipe: Marinated Meat	5	0
+1000484	Worn Earring	1	10
+1000485	Clockwork Insect	999999999	0
+1000489	Flawless Timber	100	0
+1000490	Sydmon Hammer	1	10
+1000492	Recipe: Meat Soup	5	0
+1000493	Secret of the Helm	5	0
+1000494	Entwined Red Thread Hammer	1	10
+1000498	Musket Shield	1	10
+1000499	Royal Guard Shield	1	10
+1000500	Flame Knights Shield	1	10
+1000501	Recipe: Braised Fish and Vegetables	5	0
+1000502	Recipe: Vegetable and Seafood Porridge	5	0
+1000503	Recipe: Battered Seafood	5	0
+1000504	Recipe: Steamed Fish	5	0
+1000505	Recipe: Seafood Stew	5	0
+1000506	Recipe: Fishball Soup	5	0
+1000507	Recipe: Harvest Roll	5	0
+1000508	Recipe: Vegetable Rice Cake	5	0
+1000509	Leather Hat of Enlightenment	1	10
+1000510	Recipe: Grain Soup	5	0
+1000511	Thalwynd Hammer	1	10
+1000512	Dekarr Hammer	1	10
+1000513	Balton Hammer	1	10
+1000515	Bekker Hammer	1	10
+1000516	Skyroot Seed	50	0
+1000517	Purple Flower-Shaped Cactus Pot	50	0
+1000518	Razor Clam	100	0
+1000519	City Guard's Shield	1	10
+1000521	Kairos Plate Helm	1	10
+1000522	Shiny Rock	10	0
+1000523	Recipe: Chewy Rice Cakes	5	0
+1000524	Kairos Plate Armor	1	10
+1000527	Recipe: Assorted Meat and Fish Skewers	5	0
+1000531	Equestrian III	50	0
+1000532	Humpback Whale Glass Art	10	0
+1000538	Brimstone	100	0
+1000541	Stalactite	100	0
+1000543	Mercury	100	0
+1000544	Rubber	100	0
+1000545	Bringer of Balance	1	10
+1000546	Kairos Cloak	1	10
+1000547	Cogwheel	999999999	0
+1000548	Leafy Pot	50	0
+1000549	Dwarf Necklace	1	10
+1000551	Red Flower Pot	50	0
+1000554	Small Plant Pot	50	0
+1000555	Fine Stone	100	0
+1000556	Hernandian Contribution Banner Pike	1	10
+1000557	Recipe: Grilled Meat Steak	5	0
+1000560	Kairos Plate Gloves	1	10
+1000561	Little Metalmark Butterfly	100	0
+1000562	Rubber Tree Seed	50	0
+1000564	Cabbage	100	0
+1000565	Pumpkin	100	0
+1000566	Bloodied Hills	5	0
+1000567	Kairos Plate Boots	1	10
+1000568	Replica - Poverty Amidst Plenty	10	0
+1000569	Study - Fields of Color	10	0
+1000570	Study - Poverty Amidst Plenty	10	0
+1000571	Study - Golden Lands	10	0
+1000572	Acclaimed - Idle Hands	10	0
+1000573	Acclaimed - Abundance	10	0
+1000574	Acclaimed - Prelude to War	10	0
+1000575	Notable - Poverty Amidst Plenty	10	0
+1000576	Jackal's Cloth Cloak	1	10
+1000578	Fated Shadow	1	10
+1000579	Bear's Gallbladder	100	0
+1000582	Yellow Garden Spider	100	0
+1000583	Golden Silk Spider	100	0
+1000585	Recipe: Meatball Soup	5	0
+1000596	Glass	50	0
+1000597	Carpet	50	0
+1000598	Calligraphic Paintings	50	0
+1000600	Silk	50	0
+1000602	Richly Flavored Sugar	50	0
+1000603	Honey	50	0
+1000607	Tobacco	50	0
+1000608	Pepper	50	0
+1000610	Flawless Stone	100	0
+1000612	Brimstone	50	0
+1000615	High-Purity Gunpowder	50	0
+1000616	Recipe: Mixed Skewers	5	0
+1000617	Recipe: Harvest Soup	5	0
+1000618	Gun	50	0
+1000619	Ceramic	50	0
+1000620	Recipe: Pan-Fried Rice Cakes	5	0
+1000622	Recipe: Meat Stew	5	0
+1000623	Boiled Meat	50	0
+1000624	Golden Free Company's Plate Helm	1	10
+1000627	Fruit Tea	50	0
+1000628	Chalice Bush Pot	50	0
+1000629	Silver Pouch	100	0
+1000631	Eastern Wanderer's Shield	1	10
+1000632	Calphadean Contribution Banner Pike	1	10
+1000633	Lean Bird Meat	100	0
+1000634	Refined Palmar Pill	10	0
+1000636	Recipe: Grilled Meat Patties	5	0
+1000637	Roar of the Black Bear	1	10
+1000638	Nacre Lacquer	50	0
+1000642	Red Seaweed	100	0
+1000643	Pelt	50	0
+1000644	Grilled Meat	50	0
+1000645	Grilled Fish	50	0
+1000646	Flour	50	0
+1000647	Fragrant Wine	50	0
+1000648	Finely Ground Salt	50	0
+1000649	Grilled Vegetables	50	0
+1000650	Grilled Fruit	50	0
+1000651	Toasted Grains	50	0
+1000652	Smoked Egg	50	0
+1000653	Grilled Meat and Fish	50	0
+1000654	Meat Skewers	50	0
+1000655	Braised Meat	50	0
+1000656	Clear Soup	50	0
+1000657	Artisan's Ornamented Shield	1	10
+1000658	Greymane Contribution	999999999	0
+1000659	Feather	100	0
+1000660	Large Bone	100	0
+1000661	Wool	50	0
+1000662	Ivory	100	0
+1000663	Short Horn	100	0
+1000664	Packaged Field Cloth Armor	100	0
+1000665	Packaged Field Chain Mail	100	0
+1000666	Red Ginseng	50	0
+1000667	Well-Aged Cheese	50	0
+1000668	Fish Meat	50	0
+1000669	Mysterious Dish	100	0
+1000670	Finely Crafted Ivory	50	0
+1000671	Ceremonial Sword	50	0
+1000672	Ceremonial Armor	50	0
+1000673	Recipe: Mixed Harvest Bowl	5	0
+1000674	Jade	50	0
+1000678	Ashen Wolf's Leather Cloak	1	10
+1000679	Leather Cloak of Earth's Honor	1	10
+1000680	Grasshopper	100	0
+1000681	Ashad Plate Cloak	1	10
+1000682	Solas Plate Cloak	1	10
+1000683	Demenissian Gold-Decorated Shield	1	10
+1000684	Grilled Pincers	50	0
+1000685	Goldlight Plate Cloak	1	10
+1000686	Executioner of Darkness Plate Cloak	1	10
+1000687	Recipe: Battered Harvest Roll	5	0
+1000688	Demenissian Contribution Banner Pike	1	10
+1000689	Stone	100	0
+1000692	Small Cannonball	50	0
+1000694	Zebra Longwing Butterfly	100	0
+1000701	Recipe: Mixed Stew	5	0
+1000702	Field Cloth Armor	50	0
+1000703	Field Chain Mail	50	0
+1000704	Recipe: Pan-Fried Marinated Fish	5	0
+1000705	Recipe: Fish Stew	5	0
+1000709	Mysterious Liquid	100	0
+1000715	Reindeer Cloak	1	10
+1000717	Bird Meat	100	0
+1000719	Recipe: Assorted Braised Fish	5	0
+1000722	Enset Seed	50	0
+1000724	Prickly Pear Seed	50	0
+1000725	Taro Seed	50	0
+1000727	Cast Iron Pan	50	0
+1000729	Golden Greathammer	1	10
+1000730	Fish Fillet	100	0
+1000731	Chaya Seed	50	0
+1000732	Beltran Plate Helm	1	10
+1000733	Gear Blueprint: Frost Hail	5	0
+1000734	Gear Blueprint: Volcanic Eruption	5	0
+1000737	Olvald's Logging Axe	1	10
+1000738	Tauria Curved Sword	1	10
+1000739	Hernand Encampment	5	0
+1000740	Ivynook	5	0
+1000741	Guardian Deity Altar	5	0
+1000742	Red Rage	1	10
+1000747	Lightningblade of Greed	1	10
+1000748	Petrified Humans	5	0
+1000749	Bloody Farmhouse	5	0
+1000750	Skyroot	100	0
+1000754	Shrimp	100	0
+1000756	King's Dagger	1	10
+1000761	Shield of Betrayal	1	10
+1000764	The Skull Collector's Wagon	5	0
+1000765	An Experiment to Reach Marni	5	0
+1000766	Shadowleaf Bow	1	10
+1000767	Abandoned Bell	5	0
+1000769	Autumn Banquet Plate Helm	1	10
+1000770	Delesyian Contribution Banner Pike	1	10
+1000771	Pirate King Hat	1	10
+1000772	Crashed Cloudcart	5	0
+1000775	Recipe: Pan-Fried Vegetables	5	0
+1000796	Bow of the Fleeting	1	10
+1000797	Tiger Mimic Queen Butterfly	100	0
+1000802	Official Knight's Plate Helm	1	10
+1000803	Smoke Bomb	50	0
+1000804	Battered Meat	50	0
+1000805	Light of the Battlefield Plate Helm	1	10
+1000807	Fish Skewers	50	0
+1000818	Knight of Carnage Plate Cloak	1	10
+1000819	Recipe: Grand Meal	5	0
+1000837	Timeworn Graves	5	0
+1000839	Demenissian Grand General Plate Armor	1	10
+1000840	Eclipsed Solas Plate Gloves	1	10
+1000842	Executioner of Darkness Plate Helm	1	10
+1000843	Guidance of Dark Pursuit	1	10
+1000844	Crow Brothers Warhammer	1	10
+1000846	Black Bears' Cloth Cloak	1	10
+1000853	Fang	100	0
+1000854	[QA] Repeated movement within Hernand (Speed 15)	100	0
+1000859	Reventine Monastery Exclusive Document	50	0
+1000860	Recipe: Extravagant Meal	5	0
+1000861	Companionship II	50	0
+1000872	Valortread Plate Boots	1	10
+1000874	Belkandor Plate Boots	1	10
+1000875	Blue Crab	100	0
+1000876	Titan's Spear	10	0
+1000877	Smoke Bomb	10	0
+1000878	Flower Basket	50	0
+1000880	Caltrop Explosive	10	0
+1000881	Recipe: Lavish Meal	5	0
+1000882	Ziggurat Leather Armor	1	10
+1000883	Regal Fritillary Butterfly	100	0
+1000884	Elegant Carmine Leather Armor	1	10
+1000885	Elegant Carmine Leather Cloak	1	10
+1000886	Elegant Carmine Plate Gloves	1	10
+1000887	Elegant Carmine Plate Boots	1	10
+1000890	Companionship III	50	0
+1000891	Elegant Carmine Plate Helm	1	10
+1000892	Wanderer of Faith Leather Armor	1	10
+1000893	Wanderer of Faith Leather Cloak	1	10
+1000894	Wanderer of Faith Leather Gloves	1	10
+1000895	Wanderer of Faith Leather Boots	1	10
+1000900	Frozen Heart Plate Boots	1	10
+1000906	Golden Greed Plate Helm	1	10
+1000952	Paltry Copper Pouch	100	0
+1000953	Valortread Plate Armor	1	10
+1000954	Recipe: Longhorn Soup	5	0
+1000955	Wide Roots Hideout	5	0
+1000956	Recipe: Fine Meal	5	0
+1000957	Electro-Mecha Spear	1	10
+1000963	Lean Meat	100	0
+1000964	Fine Meat	100	0
+1000965	Tender Meat	100	0
+1000966	Marbled Meat	100	0
+1000968	Recipe: Special Meal	5	0
+1000971	Cow Cloak	1	10
+1000972	Saint's Necklace	1	10
+1000974	Jerky	50	0
+1000976	Recipe: Wine	5	0
+1000977	Recipe: Delesyian Wine	5	0
+1000978	Belkandor Plate Armor	1	10
+1000979	Fine Dress Doll	50	0
+1000981	Valortread Plate Cloak	1	10
+1000982	Belkandor Plate Cloak	1	10
+1000985	Valortread Plate Gloves	1	10
+1000986	Recipe: Salt-Roasted Fish	5	0
+1000987	Belkandor Plate Gloves	1	10
+1000991	Hearty Smoked Eggs	50	0
+1000992	Valortread Plate Helm	1	10
+1000993	Belkandor Plate Helm	1	10
+1001000	Reins of Open Sky	1	10
+1001003	Diana Fritillary Butterfly	100	0
+1001004	Crimson Patch Butterfly	100	0
+1001005	White Peacock Butterfly	100	0
+1001006	Banded Peacock Butterfly	100	0
+1001007	Malachite Butterfly	100	0
+1001008	Rusty Tipped Page Butterfly	100	0
+1001009	Tech Gloves	1	10
+1001019	Savage Sawblade	1	10
+1001027	Golden Kerria Shield	1	10
+1001039	Sior Blaster	1	10
+1001055	Red Needle	1	10
+1001060	Recipe: Meal	5	0
+1001061	Blinding Arrow's Cloth Cloak	1	10
+1001062	Electro-Mecha Longsword	1	10
+1001063	Saltroad Mace	1	10
+1001064	Shield of Radiance	1	10
+1001065	Painted Lady Butterfly	100	0
+1001067	Relentless	50	0
+1001071	TestShield	1	4
+1001072	Testarmor	1	5
+1001073	Twisted Thorns	1	10
+1001074	Abandoned Anchor	5	0
+1001075	The Traitor's End	5	0
+1001076	Dungeon	5	0
+1001077	Recipe: Seafood Soup	5	0
+1001078	Someone Living Under a Bridge	5	0
+1001079	Pororin Cave	5	0
+1001080	Roofless House	5	0
+1001081	Desolate Monolith Altar	5	0
+1001089	Wildlife Park Passageway	5	0
+1001090	Adventurer's Cooking Inventory Type D	5	0
+1001092	Flower-Decorated Cactus Pot	50	0
+1001093	Purple Cactus Pot	50	0
+1001097	Surreal Necklace	1	10
+1001099	Varantin Necklace	1	10
+1001100	Tarivian Necklace	1	10
+1001101	Crossroads Necklace	1	10
+1001103	Helfryn Necklace	1	10
+1001104	Crimson Warden's Necklace	1	10
+1001117	Fleece	100	0
+1001118	Hernandian Signet	1	10
+1001120	Hernandian Noble's Cloak	1	10
+1001121	Flower Basket	50	0
+1001122	Daisy Flower Basket	50	0
+1001124	Demenissian Noble's Cloak	1	10
+1001126	Delesyian Noble's Cloak	1	10
+1001128	Varnian Noble's Cloak	1	10
+1001130	Recipe: Steamed Seafood	5	0
+1001131	Autumn Banquet Cloth Cloak	1	10
+1001132	Yellow Blue-Eyed Grass Basket	50	0
+1001133	Official Knight's Cloth Cloak	1	10
+1001134	Scorpion	100	0
+1001135	Centipede	100	0
+1001136	Mace of Ambition	1	10
+1001139	Pomegranate Seed	50	0
+1001140	Fig Seed	50	0
+1001143	Devan's Cloth Armor	1	10
+1001145	Stirrups of the Open Sky	1	10
+1001146	Acorn Mace	1	10
+1001147	Grey Wolf Wooden Shield	1	10
+1001148	The Grove's Thorn	1	10
+1001149	Odeck Wooden Club Mace	1	10
+1001150	Savage Woodland Spirit Killer	1	10
+1001153	Pot	50	0
+1001154	Poison Frog	100	0
+1001155	Tree Frog	100	0
+1001156	Toad	100	0
+1001157	Burrowing Toad	100	0
+1001158	Satisfying Smoked Eggs	50	0
+1001159	Filling Smoked Eggs	50	0
+1001160	Hearty Grilled Meat	50	0
+1001161	Satisfying Grilled Meat	50	0
+1001165	Filling Grilled Meat	50	0
+1001166	Greymane Signet	1	10
+1001167	Demenissian Signet	1	10
+1001168	Delesyian Signet	1	10
+1001170	Golden Sword	50	0
+1001173	Peach Seed	50	0
+1001175	Pure White Dye	50	0
+1001177	Musket Border Guard Standard Armor	1	10
+1001182	Rainstorm Necklace	1	10
+1001184	Herald of Six O'Clock	1	10
+1001187	Asparagus	100	0
+1001188	Soul Spear	1	10
+1001190	Wild Garlic	100	0
+1001198	Camel Cricket	100	0
+1001199	Giant's Boots	1	10
+1001200	Sorcerer's Staff	1	10
+1001201	Ancient Wood Pole	1	10
+1001202	Antumbra's Eye	1	10
+1001203	Dark Worshiper's Staff	1	10
+1001204	Ceremonial Warhammer	1	10
+1001205	Shadowleaf Soul Branch	1	10
+1001206	Gilded Mirror	50	0
+1001207	Crow Whisperer	1	10
+1001208	Oblivion of the Past	1	10
+1001209	Shaman's Staff	1	10
+1001210	Sword of Greed	1	10
+1001211	Black Sun	1	10
+1001213	Braised Fish	50	0
+1001214	Fish Porridge	50	0
+1001215	Battered Fish	50	0
+1001216	Pickled Vegetables	50	0
+1001217	Vegetable Porridge	50	0
+1001218	Battered Vegetables	50	0
+1001219	Fruit Punch	50	0
+1001220	Pickled Fruit	50	0
+1001221	Battered Grains	50	0
+1001222	Meat and Fish Skewers	50	0
+1001223	Braised Meat and Fish	50	0
+1001224	Meat and Fish Porridge	50	0
+1001225	Battered Meat and Fish	50	0
+1001226	Braised Ribs	50	0
+1001227	Meat and Vegetable Porridge	50	0
+1001228	Steamed Eggs	50	0
+1001229	Pan-Fried Marinated Meat	50	0
+1001230	Marinated Meat	50	0
+1001231	House Centipede	100	0
+1001233	Black Centipede	100	0
+1001235	Tomato Seed	50	0
+1001236	Health Detection Device	1	10
+1001237	Meadow Butterfly	100	0
+1001238	Fruit Fly	100	0
+1001239	Cockroach	100	0
+1001240	Camp Food	50	0
+1001241	Ricefish	100	0
+1001242	Freshwater Crab	100	0
+1001243	Wharf Roach	100	0
+1001244	Mountain Moth	100	0
+1001245	Dragonfly	100	0
+1001246	Golden Shield	1	10
+1001247	Grape Seed	50	0
+1001250	Great Thief's Gloves	1	10
+1001252	Golden Goose Egg	100	0
+1001253	Commander Butterfly	100	0
+1001254	Monarch Butterfly	100	0
+1001258	Catfish Plate Helm	1	10
+1001259	White Bloodwind Cloth Cloak	1	10
+1001260	Bright Grey Dye	50	0
+1001292	Firefly	100	0
+1001293	Golden Coelacanth	100	0
+1001294	Mining Knuckledrill	1	10
+1001295	Wolf's Fang	1	10
+1001297	Red Spice Bowl	50	0
+1001298	Chameleon	100	0
+1001299	Kuku Breeze-Step Boots	1	10
+1001307	Palmar Beetle	100	0
+1001308	Silver Grey Dye	50	0
+1001312	Spider	100	0
+1001314	Chill Arrow	100	0
+1001315	Blitz Arrow	100	0
+1001316	Fire Arrow	100	0
+1001320	Buckshot Bullet	100	0
+1001321	Explosive Arrow	100	0
+1001323	Medium Fly	100	0
+1001324	Medium Grey Dye	50	0
+1001325	Lightning Bolt Plate Helm	1	10
+1001327	Lightning Bolt Plate Gloves	1	10
+1001328	Lightning Bolt Plate Boots	1	10
+1001329	Kinetic Counterweight	10	0
+1001330	Palmar Leaf	100	0
+1001331	Meat Soup	50	0
+1001332	Braised Fish and Vegetables	50	0
+1001333	Vegetable and Seafood Porridge	50	0
+1001334	Battered Seafood	50	0
+1001335	Rat	100	0
+1001336	Grey Dye	50	0
+1001338	Muskrat	100	0
+1001339	Masterpiece - Poverty Amidst Plenty	10	0
+1001340	Study - Hiding the Evidence	10	0
+1001341	Study - Hernand Castle	10	0
+1001342	Study - Saint Grein	10	0
+1001343	Study - The Blessed Queen	10	0
+1001344	Magnum Opus - Saint Bartali	10	0
+1001345	Notable - Saint Reventine	10	0
+1001346	Notable - Nameless	10	0
+1001347	Replica - Idle Hands	10	0
+1001348	Replica - Prelude to War	10	0
+1001349	Notable - Those Who Celebrate the Harvest Festival	10	0
+1001350	Notable - Those Headed to the Chapel	10	0
+1001351	Acclaimed - Silence of Dawn	10	0
+1001352	Masterpiece - Silence of Dawn	10	0
+1001353	Study - Delesyia	10	0
+1001354	Notable - Glory of Days Past	10	0
+1001355	Study - Eghod the Great	10	0
+1001356	Notable - Duel Between Rivals	10	0
+1001357	Acclaimed - Golden Lands	10	0
+1001358	Notable - Duel - Echoes of the Battlefield	10	0
+1001359	Notable - Execution	10	0
+1001360	Notable - Fields of Color	10	0
+1001361	Acclaimed - Poverty Amidst Plenty	10	0
+1001362	Study - The Cat and the Bird	10	0
+1001363	Study - Blooming Rabbit	10	0
+1001364	Study - The Rat's Roll	10	0
+1001365	Acclaimed - Bighorn Sheep	10	0
+1001366	Masterpiece - Bighorn Sheep	10	0
+1001367	Acclaimed - The Lamb	10	0
+1001368	Acclaimed - Gatekeeper of Death	10	0
+1001369	Masterpiece - Gatekeeper of Death	10	0
+1001370	Acclaimed - Dawnbreak	10	0
+1001371	Masterpiece - Dawnbreak	10	0
+1001372	Acclaimed - A Dairy Cow	10	0
+1001373	Masterpiece - A Dairy Cow	10	0
+1001374	Acclaimed - Man's Best Friend	10	0
+1001375	Masterpiece - Man's Best Friend	10	0
+1001376	Acclaimed - Lion's Majesty	10	0
+1001377	Study - A Sheep with Horns	10	0
+1001378	Study - The Hound	10	0
+1001379	Masterpiece - King of Death	10	0
+1001380	Study - Red Bighorn Sheep	10	0
+1001381	Notable - King of Hens	10	0
+1001382	Magnum Opus - Priest of Bulls	10	0
+1001383	Magnum Opus - The Tiger General	10	0
+1001384	Notable - Winged Fox	10	0
+1001385	Study - My Beloved Steed	10	0
+1001386	Study - Bighorn Sheep	10	0
+1001387	Notable - The Fox	10	0
+1001388	Notable - Snowfield Fox	10	0
+1001389	Masterpiece - Crown Prince Edward Thorel	10	0
+1001390	Notable - Marni's Portrait	10	0
+1001391	Study - Dignified Genius	10	0
+1001392	Study - Marni's Room	10	0
+1001393	Acclaimed - Fields of Color	10	0
+1001394	Notable - Golden Lands	10	0
+1001395	Notable - Nameless	10	0
+1001396	Study - Emptiness	10	0
+1001397	Orange Seed	50	0
+1001398	Coffee Cherry Seed	50	0
+1001399	Cacao Seed	50	0
+1001402	Sungrove Standard Plate Armor	1	10
+1001411	Opossum	100	0
+1001413	Windmere Standard Plate Armor	1	10
+1001416	Chipmunk	100	0
+1001417	North Wind Shield	1	10
+1001421	Rhinoceros Beetle	100	0
+1001422	Khaled Shield	1	10
+1001423	Gear Blueprint: Groundsurge	5	0
+1001424	Flameward I	50	0
+1001425	Flameward II	50	0
+1001426	Flameward III	50	0
+1001427	Shield of Sacrifice	1	10
+1001428	Shield of the Phantom	1	10
+1001431	Snowfield Chipmunk	100	0
+1001432	Red Squirrel	100	0
+1001433	Shadow Grey Dye	50	0
+1001434	Flying Squirrel	100	0
+1001436	Gear Blueprint: Rend	5	0
+1001438	Red Rose Flower Pot	50	0
+1001439	Yellow Rose Flower Pot	50	0
+1001440	Alocasia Pot	50	0
+1001441	Colorful Gerbera Pot	50	0
+1001442	Violet Flower Pot	50	0
+1001443	Purple Gerbera Flower Pot	50	0
+1001444	Dark Brown Gerbera Flower Pot	50	0
+1001445	Light Brown Gerbera Flower Pot	50	0
+1001446	Flower-Shaped Marigold Pot	50	0
+1001447	Chalice Flower Pot	50	0
+1001448	White Flower-Shaped Marigold Pot	50	0
+1001449	Crimson Glass Container	50	0
+1001450	Wooden Container	50	0
+1001451	Portable Wooden Container	50	0
+1001452	Blue Round Water Bottle	50	0
+1001453	Ceramic Container	50	0
+1001454	Short-Necked Ceramic Container	50	0
+1001455	Liquor Bottle	50	0
+1001456	Sturdy Clay Container	50	0
+1001457	Tin Water Bottle	50	0
+1001458	Round Blue Container	50	0
+1001459	Round Blue Container	50	0
+1001460	Slim Indigo Glass Bottle	50	0
+1001461	Gourd Bottle	50	0
+1001462	Pale Blue Container	50	0
+1001463	Waterskin	50	0
+1001464	Portable Blue Water Bottle	50	0
+1001465	Water Bottle for Patients	50	0
+1001466	White-Handled Water Bottle	50	0
+1001467	Purple-Handled Water Bottle	50	0
+1001468	Iron Distiller	50	0
+1001469	Rusty Iron Water Bottle	50	0
+1001470	Copper Water Bottle	50	0
+1001471	Brass Container	50	0
+1001472	Clay Container	50	0
+1001473	Iron Container	50	0
+1001474	Decorative Iron Water Bottle	50	0
+1001475	Decorative Brass Water Bottle	50	0
+1001476	Two-Handled Iron Water Bottle	50	0
+1001477	Old Two-Handled Iron Water Bottle	50	0
+1001478	Two-Handled Brass Container	50	0
+1001479	Water Bottle of the Agonized	50	0
+1001480	Distiller	50	0
+1001481	Blue Jar-Shaped Water Bottle	50	0
+1001482	White Jar-Shaped Water Bottle	50	0
+1001483	Green Jar-Shaped Water Bottle	50	0
+1001484	Long Red Water Bottle	50	0
+1001485	Long White Water Bottle	50	0
+1001486	Long Yellow Water Bottle	50	0
+1001487	Long Blue Water Bottle	50	0
+1001488	Mole	100	0
+1001489	Blue Patterned Ceramic	50	0
+1001490	Slim Celadon Bottle	50	0
+1001491	Freshly Fired Celadon Vase	50	0
+1001492	Ceramic for Medicinal Use	50	0
+1001493	Multipurpose Jar	50	0
+1001494	Medicine Jar	50	0
+1001495	Round Jar	50	0
+1001496	Worn Two-Handled Jar	50	0
+1001497	Shiny Ceramic Vase	50	0
+1001498	Gray Two-Handled Jar	50	0
+1001499	Brown Two-Handled Jar	50	0
+1001500	Red One-Handled Jar	50	0
+1001501	Gray Jar	50	0
+1001502	Red Clay Jar	50	0
+1001503	Small Storage Jar	50	0
+1001504	Large Medicine Jar	50	0
+1001505	Cylindrical Jar	50	0
+1001506	Ornate Tree Pattern Vase	50	0
+1001507	Water Pot	50	0
+1001508	Grain Jar	50	0
+1001512	Gilded Slim Bottle	50	0
+1001513	Water Jug	50	0
+1001514	Wide White Jar	50	0
+1001515	Wide Jar	50	0
+1001516	Dark Brown Jar	50	0
+1001517	Silver Carafe	50	0
+1001518	Golden Carafe	50	0
+1001519	Storage Jar	50	0
+1001520	Gilded Vase	50	0
+1001524	Golden Sword	1	10
+1001525	Blueprint: Faded Abyss Artifact	5	0
+1001529	The Blood Coronation	5	0
+1001531	Bear Hide Cloak	1	10
+1001532	Demenissian Elite Uniform Leather Armor	1	10
+1001533	Golden Goblet	50	0
+1001534	Silver Goblet	50	0
+1001535	Bronze Goblet	50	0
+1001536	Wooden Mug	50	0
+1001537	Brass Goblet	50	0
+1001538	Sturdy Wooden Beer Mug	50	0
+1001539	Worn Wooden Beer Mug	50	0
+1001540	Old Wooden Beer Mug	50	0
+1001541	Decorative Silver Mug	50	0
+1001542	Decorative Brass Goblet	50	0
+1001543	Large Decorative Goblet	50	0
+1001544	Worn Decorative Silver Goblet	50	0
+1001545	Large Multipurpose Vessel	50	0
+1001546	Fine Gold Goblet	50	0
+1001547	Artisan's Metal Goblet	50	0
+1001548	Ornate Gold Goblet	50	0
+1001549	Plain Wooden Beer Mug	50	0
+1001551	Bread Plate	50	0
+1001552	Deep Bowl	50	0
+1001553	Storage Bowl	50	0
+1001554	Wide Bowl	50	0
+1001555	Nut Bowl	50	0
+1001556	Grain Bowl	50	0
+1001557	Demeniss Elite Uniform Leather Boots	1	10
+1001558	Cheese Plate	50	0
+1001559	Demenissian Uniform Leather Armor	1	10
+1001560	Demenissian Uniform Leather Cloak	1	10
+1001561	Small Mortar Bowl	50	0
+1001562	Herb Mortar Bowl	50	0
+1001563	Damaged Bowl	50	0
+1001564	Iron Bowl	50	0
+1001565	Golden Bowl	50	0
+1001566	Cucumber	100	0
+1001567	Turnip	100	0
+1001568	Beet	100	0
+1001569	Lentils	100	0
+1001570	Parsley	100	0
+1001571	Blue Dragon Scale Decorative Stone	10	0
+1001572	Ancient's Decorative Stone	10	0
+1001573	Red Fire Decorative Stone	10	0
+1001574	Dewhaven Standard Cloth Cloak	1	10
+1001575	Large Wooden Plate	50	0
+1001576	Bright Wooden Plate	50	0
+1001577	Concave Wooden Plate	50	0
+1001578	Sturdy Wooden Plate	50	0
+1001579	Demenissian Uniform Leather Boots	1	10
+1001580	Deep Wooden Plate	50	0
+1001581	Soft Wooden Plate	50	0
+1001582	Dark Wooden Plate	50	0
+1001583	Thinly Carved Wooden Plate	50	0
+1001584	Brass Bowl	50	0
+1001585	Ritual Copper Plate	50	0
+1001586	Square Tray	50	0
+1001587	Decorative Plate	50	0
+1001588	Ceramic Bowl	50	0
+1001589	Fruit Bowl	50	0
+1001590	Deep Iron Plate	50	0
+1001591	Wide Iron Plate	50	0
+1001592	Round Iron Plate	50	0
+1001593	Twin Candles	50	0
+1001594	Candle	50	0
+1001595	Plain Candle	50	0
+1001596	Five-Candle Candelabra	50	0
+1001597	Copper Candlestick	50	0
+1001598	Three-Candle Candelabra	50	0
+1001599	Iron Cup Candle	50	0
+1001600	Iron Candle	50	0
+1001601	Tripod Candle	50	0
+1001602	Four-Candle Candelabra	50	0
+1001603	Tarnished Four-Candle Candelabra	50	0
+1001606	Green Spice Bowl	50	0
+1001607	Blue Spice Bowl	50	0
+1001608	Ashen Spice Bowl	50	0
+1001609	Glazed Mortar	50	0
+1001610	Glazed Bowl	50	0
+1001611	Stacked Glazed Bowls	50	0
+1001612	Wooden Beaker	50	0
+1001613	Oak Beaker	50	0
+1001614	Two-Handled Bronze Cup	50	0
+1001615	Bright Red Dye	50	0
+1001616	Rich Red Dye	50	0
+1001617	Red Dye	50	0
+1001618	Dark Red Dye	50	0
+1001619	Deep Red Dye	50	0
+1001620	Bright Violet Dye	50	0
+1001621	Rich Violet Dye	50	0
+1001622	Violet Dye	50	0
+1001623	Dark Violet Dye	50	0
+1001624	Deep Violet Dye	50	0
+1001625	Bright Purple Dye	50	0
+1001626	Rich Purple Dye	50	0
+1001627	Purple Dye	50	0
+1001628	Dark Purple Dye	50	0
+1001629	Deep Purple Dye	50	0
+1001630	Bright Blue Dye	50	0
+1001631	Rich Blue Dye	50	0
+1001632	Blue Dye	50	0
+1001633	Dark Blue Dye	50	0
+1001634	Deep Blue Dye	50	0
+1001635	Bright Sky Blue Dye	50	0
+1001636	Rich Sky Blue Dye	50	0
+1001637	Sky Blue Dye	50	0
+1001638	Dark Sky Blue Dye	50	0
+1001639	Deep Sky Blue Dye	50	0
+1001640	Bright Teal Dye	50	0
+1001641	Rich Teal Dye	50	0
+1001642	Teal Dye	50	0
+1001643	Dark Teal Dye	50	0
+1001644	Deep Teal Dye	50	0
+1001645	Bright Green Dye	50	0
+1001646	Rich Green Dye	50	0
+1001647	Green Dye	50	0
+1001648	Dark Green Dye	50	0
+1001649	Deep Green Dye	50	0
+1001650	Bright Spring Green Dye	50	0
+1001651	Rich Spring Green Dye	50	0
+1001652	Spring Green Dye	50	0
+1001653	Dark Spring Green Dye	50	0
+1001654	Deep Spring Green Dye	50	0
+1001655	Bright Yellow Dye	50	0
+1001656	Rich Yellow Dye	50	0
+1001657	Yellow Dye	50	0
+1001658	Dark Yellow Dye	50	0
+1001659	Deep Yellow Dye	50	0
+1001660	Bright Orange Dye	50	0
+1001661	Rich Orange Dye	50	0
+1001662	Orange Dye	50	0
+1001663	Dark Orange Dye	50	0
+1001664	Deep Orange Dye	50	0
+1001665	Broken Bismuth Ornament	10	0
+1001666	Angular Bismuth Ornament	10	0
+1001667	Round Bismuth Ornament	10	0
+1001668	Fennel	100	0
+1001669	Split Tooth	1	10
+1001670	Barley	100	0
+1001671	Strawberry	100	0
+1001672	Elderberry	100	0
+1001673	Pomegranate	100	0
+1001674	Fig	100	0
+1001675	Pineapple	100	0
+1001676	Coffee Cherry	100	0
+1001677	Cacao	100	0
+1001678	Silver-Decorated Water Bottle	50	0
+1001679	Wide-Mouthed Water Bottle	50	0
+1001680	Small Pot for Boiling	50	0
+1001681	White Iron Water Bottle	50	0
+1001682	Black Ceramic Water Bottle	50	0
+1001683	Fine Pickaxe	1	10
+1001684	Yellow-Glazed Water Bottle	50	0
+1001685	White-Glazed Water Bottle	50	0
+1001686	Clay-Handled Water Bottle	50	0
+1001687	Pot	50	0
+1001690	Teapot	50	0
+1001691	Iron Basin	50	0
+1001692	Hourglass	50	0
+1001693	Ornate Magnifying Glass	50	0
+1001694	Magnifying Glass	50	0
+1001695	Scales	50	0
+1001696	Strongbox	10	0
+1001697	Document Storage	10	0
+1001698	Sturdy Wooden Box	10	0
+1001699	Wooden Box	10	0
+1001700	Engraved Wooden Box	10	0
+1001701	Iron-Adorned Storage	10	0
+1001702	Jewelry Storage	10	0
+1001703	Jewel Box	10	0
+1001704	Multipurpose Wooden Box	10	0
+1001705	Rosebay	100	0
+1001706	Peas	100	0
+1001708	Indigo Bottle	50	0
+1001709	Wide-Bottomed Water Bottle	50	0
+1001710	Decorative Water Bottle with Lid	50	0
+1001711	Glazed Clay Water Bottle	50	0
+1001712	Cloud Grey Dye	50	0
+1001713	Pile of Clothing Materials	50	0
+1001714	Pile of Cloth	50	0
+1001715	Packaged Ceramic	100	0
+1001716	Packaged Glass	100	0
+1001717	Packaged Carpets	100	0
+1001718	Packaged Wool	100	0
+1001719	Packaged Silk	100	0
+1001720	Packaged Wine	100	0
+1001721	Packaged Tobacco	100	0
+1001722	Packaged Ivory	100	0
+1001723	Packaged Jade	100	0
+1001724	Packaged Gunpowder	100	0
+1001725	Packaged Cheese	100	0
+1001726	Packaged Fish Meat	100	0
+1001727	Packaged Calligraphic Paintings	100	0
+1001728	Packaged Red Ginseng	100	0
+1001729	Packaged Ceremonial Sword	100	0
+1001730	Packaged Ceremonial Armor	100	0
+1001731	Packaged Gun	100	0
+1001732	Packaged Nacre Lacquer	100	0
+1001733	Packaged Pelt	100	0
+1001734	Packaged Sugar	100	0
+1001735	Packaged Honey	100	0
+1001736	Packaged Flour	100	0
+1001737	Packaged Salt	100	0
+1001738	Packaged Black Pepper	100	0
+1001739	Packaged Brimstone	100	0
+1001741	Snail	100	0
+1001744	Silver Water Pot	50	0
+1001747	Spencer Pistol	1	10
+1001748	Steamed Fish	50	0
+1001749	Deep Grey Dye	50	0
+1001753	Demenissian Contribution	999999999	0
+1001754	Hernandian Contribution	999999999	0
+1001755	Pailunese Contribution	999999999	0
+1001759	Delesyian Contribution	999999999	0
+1001763	Long-Necked Silver Jar	50	0
+1001769	Marni Drill Component	50	0
+1001772	Varnian Contribution Banner Pike	1	10
+1001773	Disruptor Cannonball	50	0
+1001775	Blue Jay	100	0
+1001777	Shineberry	50	0
+1001779	Sparrow	100	0
+1001780	Black-Naped Oriole	100	0
+1001781	Kentish Plover	100	0
+1001782	Meadow Bunting	100	0
+1001783	Vegetable Juice	50	0
+1001784	Baby Hedgehog	100	0
+1001785	Ornate Silver Conical Jar	50	0
+1001789	Dark Grey Dye	50	0
+1001794	Water Strider	100	0
+1001799	Camp Timber	50	0
+1001801	Camp Stone	50	0
+1001802	Camp Weapons	50	0
+1001803	Warning of Judgment	50	0
+1001804	Tommasoan Contribution Banner Pike	1	10
+1001805	Bomb	10	0
+1001808	Seafood Soup	50	0
+1001810	Hartmann Plate Helm	1	10
+1001811	Steamed Seafood	50	0
+1001814	Mild Herbal Tea	50	0
+1001815	Crow Bomb	10	0
+1001816	Greymane Necklace	1	10
+1001817	Hearty Grilled Bird Meat	50	0
+1001819	Perwin Explosive	10	0
+1001836	Pear Tree Seed	50	0
+1001837	Wild Ginseng Seed	50	0
+1001839	Abyssal Seed	50	0
+1001840	Luminous Seed	50	0
+1001841	Brimstone Bomb	10	0
+1001842	Water Bomb	10	0
+1001843	Pear	100	0
+1001844	Vine Bomb	10	0
+1001850	Meerkat	100	0
+1001851	Desert Wheatear	100	0
+1001852	Yellow-Billed Oxpecker	100	0
+1001854	Recipe: Vegetable Juice	5	0
+1001855	Three-Toed Woodpecker	100	0
+1001856	White-Winged Redstart	100	0
+1001858	Black Dye	50	0
+1001859	Honeybee	100	0
+1001860	Hornet	100	0
+1001861	Bumblebee	100	0
+1001865	Burrowing Salamander	100	0
+1001866	Salamander	100	0
+1001867	Axolotl	100	0
+1001868	Goanna	100	0
+1001869	Iguana	100	0
+1001870	Heloderma Lizard	100	0
+1001872	Frilled-Neck Lizard	100	0
+1001875	Eternal Darkness	1	10
+1001877	Satisfying Grilled Bird Meat	50	0
+1001882	Red-Spotted Purple Butterfly	100	0
+1001884	Mine Spider Cannonball	50	0
+1001885	Recipe: Mild Herbal Tea	5	0
+1001892	Chocolate	100	0
+1001893	Rising Torrent	50	0
+1001913	Ruddy Daggerwing Butterfly	100	0
+1001914	Little Wood Satyr Butterfly	100	0
+1001915	Guava Skipper Butterfly	100	0
+1001916	Decoy Summon Ball	50	0
+1001917	Purple Emperor Butterfly	100	0
+1001918	Southern Blue Peacock Butterfly	100	0
+1001919	Nawab Butterfly	100	0
+1001920	Green Birdwing Butterfly	100	0
+1001921	Eighty-eight Butterfly	100	0
+1001927	Elite Flame Knights Plate Helm	1	10
+1001928	White Butterfly	100	0
+1001929	Green Sulphur Butterfly	100	0
+1001930	Violet Hairstreak Butterfly	100	0
+1001931	Spotted Lycaenid Butterfly	100	0
+1001932	Bluewing Butterfly	100	0
+1001933	Orange Oakleaf Butterfly	100	0
+1001934	Trap Bomb	10	0
+1001935	Itano Cannonball	50	0
+1001936	Green Coral Reef Earring	1	10
+1001940	Schtump Cloth Cloak	1	10
+1001947	Leather Strap Gourd Bottle	50	0
+1001948	Plaid Gourd Bottle	50	0
+1001949	Champion's Plate Gloves	1	10
+1001951	Mistcloaked Owl Plate Helm	1	10
+1001952	Hexe Earthen Fish	100	0
+1001953	Kuku Bismuth Spear	1	10
+1001957	Dried Fish	50	0
+1001959	Palmar Pill	10	0
+1002050	Seafood Stew	50	0
+1002051	Fishball Soup	50	0
+1002052	Harvest Roll	50	0
+1002053	Vegetable Rice Cake	50	0
+1002054	Grain Soup	50	0
+1002055	Chewy Rice Cakes	50	0
+1002056	Assorted Meat and Fish Skewers	50	0
+1002057	Grilled Meat Steak	50	0
+1002058	Meatball Soup	50	0
+1002059	Mixed Skewers	50	0
+1002060	Harvest Soup	50	0
+1002061	Pan-Fried Rice Cakes	50	0
+1002062	Meat Stew	50	0
+1002063	Abyss Cell	50	0
+1002064	Mixed Harvest Bowl	50	0
+1002065	Battered Harvest Roll	50	0
+1002066	Mixed Stew	50	0
+1002067	Pan-Fried Marinated Fish	50	0
+1002068	Fish Stew	50	0
+1002069	Assorted Braised Fish	50	0
+1002070	Pan-Fried Vegetables	50	0
+1002071	Grand Meal	50	0
+1002072	Extravagant Meal	50	0
+1002073	Lavish Meal	50	0
+1002074	Fine Meal	50	0
+1002075	Special Meal	50	0
+1002076	Meal	50	0
+1002077	Unidentified Abyss Gear	5	0
+1002080	Green Algae	100	0
+1002081	Stag Beetle	100	0
+1002082	Silkworm Moth	100	0
+1002083	Wild Silkworm Moth	100	0
+1002084	Longhorn Beetle	100	0
+1002085	Jewel Beetle	100	0
+1002090	Taro	100	0
+1002092	Besnet Plate Helm	1	10
+1002093	Wooden Pitchfork	1	10
+1002094	Large Farming Rake Scythe	1	10
+1002095	Beetle	100	0
+1002100	Large Water Bottle	50	0
+1002101	Ashen Wolf's Leather Gloves	1	10
+1002102	Serdin Greatsword	1	10
+1002103	Parvel Greatsword	1	10
+1002104	Arben Greatsword	1	10
+1002105	Lusec Greatsword	1	10
+1002106	Verak Greatsword	1	10
+1002110	Threeline Grunt	100	0
+1002112	Simple Dress Doll	50	0
+1002113	Fine Blue Bonnet Doll	50	0
+1002114	Simple Brown Bonnet Doll	50	0
+1002115	Beige Bandana Doll	50	0
+1002116	Brown Dress Doll	50	0
+1002117	Doll Wearing Brown Bonnet	50	0
+1002118	Bismuth Cannon	1	10
+1002122	Deceiver's Fedora	1	10
+1002123	Elite Vanguard	1	10
+1002124	Bamboo Spear	1	10
+1002125	Silver Bullet	100	0
+1002133	Blue Fang Necklace	1	10
+1002134	Tiorant Cloth Armor	1	10
+1002135	Tiorant Cloth Cloak	1	10
+1002143	Flame Knights Plate Helm	1	10
+1002155	Mysterious Gift	50	0
+1002167	Frostward I	50	0
+1002174	Memory of a Fallen Kingdom	10	0
+1002175	Kuku Lightning Spear	1	10
+1002176	Kuku Flame Spear	1	10
+1002177	Kuku Propeller Spear	1	10
+1002178	Kuku Disruptor Spear	1	10
+1002179	Kuku Laser Cannon Spear	1	10
+1002182	Enhanced Kuku Pot	10	0
+1002183	Right Hand Boulder	5	0
+1002184	[QA] Profiling (Hernand-Pailune 20)	100	0
+1002185	Creaky Fishing Dock	5	0
+1002198	Small Battery	999999999	0
+1002218	Suspicious Religion	5	0
+1002252	Marni Laser Component	50	0
+1002253	Radiant Necklace	1	10
+1002254	Kinetic Dolphin Family	10	0
+1002255	Kinetic Dolphin	10	0
+1002256	Kinetic Boat	10	0
+1002257	Kinetic Circle	10	0
+1002259	Shipwreck in Silence	5	0
+1002262	Packaged Provisions	100	0
+1002263	Packaged Timber	100	0
+1002264	Packaged Stone	100	0
+1002265	Packaged Arms	100	0
+1002266	Cylindrical Wooden Box	10	0
+1002268	Bandit Cloth Armor	1	10
+1002270	Delegation Leather Hat	1	10
+1002282	Yrkabel Leather Armor	1	10
+1002283	Odeck's Protector Plate Cloak	1	10
+1002284	Kuku Marni Laser Helm	1	10
+1002285	Kuku Lightning-Resistant Armor	1	10
+1002286	Kuku Flame-Resistant Armor	1	10
+1002287	Kuku Ice-Resistant Armor	1	10
+1002289	Hidden Treasure	5	0
+1002290	Statue of the Goddess of Justice	5	0
+1002291	Light of the Battlefield Earring	1	10
+1002293	Trumpet Shotgun	1	10
+1002294	Master Key	20	0
+1002295	The Beginning of Greed	5	0
+1002297	Demenissian Uniform Leather Gloves	1	10
+1002299	Cylindrical Red Clay Jar	50	0
+1002300	Cylindrical Clay Jar	50	0
+1002301	Old Round Jar	50	0
+1002302	Brown Round Jar	50	0
+1002303	Old Water Pot	50	0
+1002304	Light Brown Water Pot	50	0
+1002306	Travel Flask	50	0
+1002312	Adventurer's Cooking Inventory Type E	5	0
+1002313	Unidentified Corpse	5	0
+1002314	Birch Forest Grave	5	0
+1002315	Treetop Wagon	5	0
+1002316	Abandoned House	5	0
+1002317	A Strange Skull	5	0
+1002318	A Suspicious Sculptor	5	0
+1002319	H.A.L.L.	5	0
+1002320	Upper Nas River Dam	5	0
+1002321	Hernand Gallows	5	0
+1002323	The Crow and the Lunatic	5	0
+1002324	Boulder Crash Site	5	0
+1002325	Abandoned House on the Water	5	0
+1002326	Dyer on the Water	5	0
+1002327	Sky Galleon	5	0
+1002328	Communal Ritual	5	0
+1002329	Bell of Delesyia	5	0
+1002330	Mental Reconditioning	5	0
+1002331	Vat'nholl Camp	5	0
+1002332	Five-Finger Mountain	5	0
+1002333	The Sword's Grave and Throne	5	0
+1002334	Remains of the Giants	5	0
+1002335	Broken Watermill	5	0
+1002336	Giant Ballista	5	0
+1002337	Axe-Studded Tree	5	0
+1002338	Mushroom Cave	5	0
+1002339	Bones of the Bandits' Victims	5	0
+1002340	Sinkhole	5	0
+1002341	Adventurer's Refinement Inventory Type A	5	0
+1002342	Mysterious Cave Entrance	5	0
+1002343	Lightning-Struck Tree	5	0
+1002344	Corrupted Feral Dog	5	0
+1002345	Adventurer's Refinement Inventory Type B	5	0
+1002346	Unknown Cave	5	0
+1002347	Ominous Prophecy	5	0
+1002348	Mother and Son	5	0
+1002349	Abandoned Ranch	5	0
+1002350	Old King of the Sea	5	0
+1002351	Stranded Merchant Vessel	5	0
+1002352	Settlement Beneath the Cliff	5	0
+1002353	Bounty's Net	5	0
+1002354	Empty Coffin	5	0
+1002355	Adventurer's Refinement Inventory Type C	5	0
+1002356	Halssius Apothecary	5	0
+1002357	Castle Ruins Encampment	5	0
+1002358	Mistcloaked Owl Leather Armor	1	10
+1002361	A House Between Rocks	5	0
+1002362	Dire Situation	5	0
+1002363	Freesword Dwelling	5	0
+1002364	News of War	5	0
+1002370	Desert Shipwreck	5	0
+1002371	Adventurer's Refinement Inventory Type D	5	0
+1002372	Oasis Headstone	5	0
+1002373	Adventurer's Refinement Inventory Type E	5	0
+1002374	Pit of Death	5	0
+1002375	Oasis Hearth	5	0
+1002376	Sand Dunes	5	0
+1002377	Ashen Rift	5	0
+1002381	Unstable Rock	5	0
+1002382	Mushroom Rock	5	0
+1002383	Garden of the Gods	5	0
+1002384	Turquoise Rock Pools	5	0
+1002385	Adventurer's Refinement Inventory Type F	5	0
+1002388	Gear Blueprint: Spirit's Judgment	5	0
+1002389	Frostward II	50	0
+1002390	Gear Blueprint: Crow's Pursuit	5	0
+1002391	Old Quarry	5	0
+1002392	Signs of Misfortune	5	0
+1002393	Beginning of the Hunt	5	0
+1002394	Day of the Longleaf Tribe	5	0
+1002396	Unidentified Abyss Gear	5	0
+1002397	A Painter's Regret	5	0
+1002398	Wings of Steel	5	0
+1002399	Snowy Plains Hearth	5	0
+1002400	Empty Grave	5	0
+1002401	Dead Tree	5	0
+1002402	Square Rock	5	0
+1002403	Ruins Excavation	5	0
+1002404	Iguana Hatchery	5	0
+1002405	Barrick's Hideout	5	0
+1002407	Dolmen	5	0
+1002408	Timberdale Cabin	5	0
+1002409	Rockshard Valley Ruins	5	0
+1002410	Withered Path	5	0
+1002411	Empty House of Arcosa	5	0
+1002412	Old Battlefield	5	0
+1002413	Blood-Soaked Gravestone	5	0
+1002414	Clifftop Coffin	5	0
+1002417	Giant Bone Pile	5	0
+1002418	Path of Giant Bones	5	0
+1002419	Remote Ruins	5	0
+1002420	Burial Mound	5	0
+1002421	Shipwreck Oak Barrel	5	0
+1002422	Silverbrook Ruins	5	0
+1002423	Wooden Pavilion	5	0
+1002424	Forest Memorial Stone	5	0
+1002425	Volstein Ruins	5	0
+1002426	Vanished Statue	5	0
+1002427	Abandoned House	5	0
+1002428	Ironcrawler Thief's Hideout	5	0
+1002429	Pailune Secret Vault	5	0
+1002430	Eerie Pit	5	0
+1002431	Hunters of Odeck	5	0
+1002432	Mossy Generator	5	0
+1002433	Unidentified Abyss Gear	5	0
+1002434	Mistwood Hunters' Hideout	5	0
+1002435	Ridgehunter Tannery	5	0
+1002436	Unidentified Abyss Gear	5	0
+1002437	Coast Windmill Shipwreck	5	0
+1002438	Stonemire Ruins	5	0
+1002439	Cliff Edge Altar	5	0
+1002440	Smugglers' Dock	5	0
+1002441	Meteorite	5	0
+1002442	Helmara Scrap Graveyard	5	0
+1002443	Shattered Token	5	0
+1002444	Unidentifiable Corpse	5	0
+1002445	Ruins by the Saltroad Camp	5	0
+1002446	Desert Swamp	5	0
+1002447	Sacred Chalice	5	0
+1002448	Well of Enlightenment	5	0
+1002449	Bloodstained Street	5	0
+1002450	Verheim Ruins	5	0
+1002451	Rocking Boulder	5	0
+1002452	Shipyard Wood Knot	5	0
+1002453	A Well with a Story	5	0
+1002454	Branch of Birds	5	0
+1002455	Hayroof Farm Fireflies	5	0
+1002456	Unidentified Abyss Gear	5	0
+1002457	Demeniss Cabin	5	0
+1002458	Gorgerock Watchtower	5	0
+1002459	Savage Fangs Monument	5	0
+1002460	Jungle Ruins	5	0
+1002461	Rockveil Ruins	5	0
+1002462	Weeping Rocks	5	0
+1002463	Grave of Warriors' Axes	5	0
+1002464	Inside of the Delesyian Institute	5	0
+1002465	Eldertree Research Camp	5	0
+1002466	The Forbidden Call	5	0
+1002467	Frostward III	50	0
+1002468	Corpse of an Adventurer	5	0
+1002469	Hollow Tree	5	0
+1002470	Painted Cavern	5	0
+1002471	Study - Gathering Genius	10	0
+1002472	Study - Discovering Genius	10	0
+1002473	Study - Contemplative Genius	10	0
+1002474	Unidentified Abyss Gear	5	0
+1002477	Skull and Sword	5	0
+1002478	Gear Blueprint: Slashing Reeds	5	0
+1002479	Gear Blueprint: Wind Slash	5	0
+1002480	Gear Blueprint: Storm Fang	5	0
+1002481	Gear Blueprint: Karmic Pulse	5	0
+1002483	Gear Blueprint: Hound's Claws	5	0
+1002484	Sungrove Standard Plate Helm	1	10
+1002486	Dante and the Bleed	5	0
+1002487	Lioncrest Watchtower	5	0
+1002488	Broken Raft	5	0
+1002489	Gear Blueprint: Crow Storm	5	0
+1002490	Gear Blueprint: Abyssal Rays	5	0
+1002492	Demian Fabric Cloak V	1	10
+1002494	Gear Blueprint: Piercing Bloom	5	0
+1002495	Cacao Snack	50	0
+1002496	Lightning God's Affliction	50	0
+1002497	Shockward I	50	0
+1002498	Shockward II	50	0
+1002499	Shockward III	50	0
+1002505	White Bear Helm	1	10
+1002506	Antumbra's Ritual Site	5	0
+1002507	Vellua Hill Archery Range	5	0
+1002508	Stories of the Maids	5	0
+1002509	Groundsurge	50	0
+1002510	The Showstopper	50	0
+1002519	Abyss Artifact Fabricator	10	0
+1002520	Solidarity I	50	0
+1002521	Solidarity II	50	0
+1002522	Solidarity III	50	0
+1002523	Spirit's Judgment	50	0
+1002525	Gear Blueprint: Surge	5	0
+1002527	Alchemy Formula: Refined Palmar Pill	5	0
+1002528	Gear Blueprint: Flameward	5	0
+1002529	Gear Blueprint: Frostward	5	0
+1002530	Gear Blueprint: Shockward	5	0
+1002531	Gear Blueprint: Arrow Rain	5	0
+1002532	Gear Blueprint: Kinetic Burst	5	0
+1002533	Wrecked Trading Ship	5	0
+1002534	Gear Blueprint: Ator's Orb	5	0
+1002538	Companionship I	50	0
+1002539	Crow's Pursuit	50	0
+1002540	Unidentified Abyss Gear	5	0
+1002541	Gear Blueprint: Abyssal Assimilation	5	0
+1002542	Pillar of Wind	50	0
+1002544	Gear Blueprint: Heart of the Serpent	5	0
+1002545	Gear Blueprint: Heart of Stone	5	0
+1002546	Gear Blueprint: Momentum	5	0
+1002548	Slashing Reeds	50	0
+1002551	Alchemy Formula: Palmar Pill	5	0
+1002552	Warden of Darkness	50	0
+1002554	Ancient Reckoning	50	0
+1002555	Purple Scout Earring	1	10
+1002557	Replenishing Arrows	100	0
+1002558	Gear Blueprint: Orbs of Lightning	5	0
+1002561	Reventine Winery	5	0
+1002562	Hayroof Farm Windmill	5	0
+1002563	Horseshoe Lake Burrow	5	0
+1002564	Cabin by the Waterfall	5	0
+1002565	Restricted Area	5	0
+1002568	Gear Blueprint: Steelbane	5	0
+1002569	Wind Slash	50	0
+1002570	Gear Blueprint: Hexebane	5	0
+1002571	Gear Blueprint: Bloodbane	5	0
+1002572	Bountiful Harvest	5	0
+1002573	Brookfield Manor	5	0
+1002574	Gear Blueprint: Primalbane	5	0
+1002575	Lioncrest Manor	5	0
+1002578	Storm Fang	50	0
+1002579	Gear Blueprint: Malicebane	5	0
+1002580	Wound of Darkness	50	0
+1002583	Karmic Pulse	50	0
+1002591	The Alchemist's Chamber	5	0
+1002592	Hound's Claws	50	0
+1002594	Gear Blueprint: Fortune	5	0
+1002595	Sword of the Cursed	5	0
+1002596	Gear Blueprint: Wound of Darkness	5	0
+1002598	Serkis's Study	5	0
+1002599	Bernor's Pickaxe	1	10
+1002601	St. Halssius's House of Healing	5	0
+1002602	Crow Storm	50	0
+1002605	Glenbright Manor Storage	5	0
+1002606	Abyssal Rays	50	0
+1002607	Fireside Story	5	0
+1002612	Breezeblown Knoll Cave	5	0
+1002613	Keglord Garnier Mk. XXIII	5	0
+1002614	Abandoned Mining Village	5	0
+1002617	Report on Roothold	5	0
+1002618	Riverward Outpost Dispatch	5	0
+1002619	Future of Demeniss	5	0
+1002620	The Life-Devouring Rock	5	0
+1002621	Blocked Supply Route	5	0
+1002622	Goblins of Fort Hellwood	5	0
+1002623	Oakenshield Manor Reception Room	5	0
+1002624	Bluemont Manor Alley	5	0
+1002630	Mysterious Giant Tower	5	0
+1002631	Dragon Claw Horn	20	0
+1002632	A.T.A.G. Emergency Power Device	20	0
+1002633	Stone Lantern Keeper's Patrol	5	0
+1002635	Ruler of the Oasis	5	0
+1002638	Glenbright Manor	5	0
+1002639	Gear Blueprint: Judgment of the Soul	5	0
+1002641	Pot Artisans	5	0
+1002642	Gear Blueprint: Colossal Might	5	0
+1002643	Gear Blueprint: Infinite Arrows	5	0
+1002644	Gear Blueprint: Gourmet	5	0
+1002645	Gear Blueprint: Efficiency	5	0
+1002648	Gear Blueprint: Rising Torrent	5	0
+1002649	Gear Blueprint: Pillar of Wind	5	0
+1002650	Gear Blueprint: Ancient Reckoning	5	0
+1002651	Gear Blueprint: The Showstopper	5	0
+1002653	Gear Blueprint: Blessing of the Forest	5	0
+1002654	Gear Blueprint: Solidarity	5	0
+1002656	Filling Grilled Bird Meat	50	0
+1002657	Hearty Grilled Pincers	50	0
+1002658	Crescent Moon Slash	50	0
+1002659	Half Moon Slash	50	0
+1002660	Fullmoon Slash	50	0
+1002662	Equestrian I	50	0
+1002663	Scholastone Celestial Telescope	5	0
+1002664	Hernand Banquet Hall	5	0
+1002665	Demeniss Orphanage	5	0
+1002666	Crow's Ambush	5	0
+1002667	Hernand Office	5	0
+1002668	Old Tree	5	0
+1002669	Myurdin and Ludvig	5	0
+1002670	Runaway	5	0
+1002671	Azerian Manor	5	0
+1002672	Icy White Glass Lamp	50	0
+1002673	Twilight Glass Lamp	50	0
+1002674	Lilac Glass Lamp	50	0
+1002675	Icy White Glass Pavilion Lamp	50	0
+1002676	Twilight Glass Pavilion Lamp	50	0
+1002677	Lilac Glass Pavilion Lamp	50	0
+1002678	Icy White Glass Watchtower Lamp	50	0
+1002679	Twilight Glass Watchtower Lamp	50	0
+1002680	Lilac Glass Watchtower Lamp	50	0
+1002681	Icy White Hexagonal Lamp	50	0
+1002682	Twilight Hexagonal Lamp	50	0
+1002683	Lilac Hexagonal Lamp	50	0
+1002684	Icy White Crystal	50	0
+1002685	Twilight Crystal	50	0
+1002686	Lilac Crystal	50	0
+1002687	Icy White Processed Crystal	50	0
+1002688	Twilight Processed Crystal	50	0
+1002689	Lilac Processed Crystal	50	0
+1002690	Gorthak	5	0
+1002691	Marni's Secret Laboratory	5	0
+1002710	[QA] Profiling (Hernand)	100	0
+1002711	[QA] Profiling (Hernand-Demeniss 60)	100	0
+1002712	Gear Blueprint: Destruction	5	0
+1002714	Gear Blueprint: Insight	5	0
+1002716	[QA] Profiling (Hernand-Demeniss 20)	100	0
+1002717	[QA] Profiling (Hernand-Demeniss 2.5)	100	0
+1002731	Throne of the White Night	10	0
+1002732	Aged Branch	10	0
+1002735	Lamp of Crossed Dreams	10	0
+1002736	Beckoning Forest	10	0
+1002738	The Beholder	10	0
+1002739	Chalice of Devouring	10	0
+1002742	Yrkabel Cloth Cloak	1	10
+1002746	Gear Blueprint: Composure	5	0
+1002747	Vigor I	50	0
+1002748	Vigor II	50	0
+1002749	White King's Candlestick	10	0
+1002750	Nightmare Burner	10	0
+1002751	Vigor III	50	0
+1002752	Composure I	50	0
+1002753	Composure II	50	0
+1002754	Composure III	50	0
+1002755	Small Livestock Capacity Increase	100	0
+1002756	Medium Livestock Capacity Increase	100	0
+1002760	Golden Freesword Light Armor	1	10
+1002761	Golden Free Company's Plate Armor	1	10
+1002762	Gear Blueprint: Warden of Darkness	5	0
+1002764	Frost Hail	50	0
+1002766	Volcanic Eruption	50	0
+1002768	Condemner's Plate Helm	1	10
+1002769	Gear Blueprint: Tempest of Destruction	5	0
+1002772	Circus Machine Sphere	10	0
+1002773	Gear Blueprint: Fortification	5	0
+1002774	Gear Blueprint: Aegis	5	0
+1002775	Gear Blueprint: Fortitude	5	0
+1002776	Gear Blueprint: Swift	5	0
+1002777	Gear Blueprint: Haste	5	0
+1002778	Gear Blueprint: Ascent	5	0
+1002779	Large Livestock Capacity Increase	100	0
+1002780	Gear Blueprint: Vitality	5	0
+1002782	Abyss Cell: No. 1	10	0
+1002783	Abyss Cell: No. 2	10	0
+1002784	Power Core - Gate of Collapse	10	0
+1002785	Destruction I	50	0
+1002786	Destruction II	50	0
+1002787	Destruction III	50	0
+1002791	Insight I	50	0
+1002792	Insight II	50	0
+1002793	Insight III	50	0
+1002794	Fortification I	50	0
+1002795	Fortification II	50	0
+1002796	Fortification III	50	0
+1002797	Aegis I	50	0
+1002798	Aegis II	50	0
+1002799	Aegis III	50	0
+1002800	Grey Wolf Cloth Cloak	1	10
+1002803	Gear Blueprint: Frost Spike	5	0
+1002804	Gear Blueprint: Shattering Frost	5	0
+1002805	Tempest of Destruction	50	0
+1002807	Fortitude I	50	0
+1002808	Fortitude II	50	0
+1002809	Fortitude III	50	0
+1002810	Swift I	50	0
+1002811	Swift II	50	0
+1002812	Swift III	50	0
+1002813	Haste I	50	0
+1002814	Haste II	50	0
+1002815	Haste III	50	0
+1002816	Ascent I	50	0
+1002817	Ascent II	50	0
+1002818	Ascent III	50	0
+1002819	Power Core - Ore of Resipiscence	10	0
+1002820	Power Core - Casket of Illusions	10	0
+1002821	Power Core - Crown of Shadows	10	0
+1002822	Vitality I	50	0
+1002823	Vitality II	50	0
+1002824	Vitality III	50	0
+1002825	Power Core - Spire of Defiance	10	0
+1002826	Power Core - Verse of Sowing	10	0
+1002827	Core of Penitence	10	0
+1002828	Core of Renunciation	10	0
+1002829	Core of Expiation	10	0
+1002830	Core of Oblation	10	0
+1002831	Core of Mortification	10	0
+1002832	Core of Faith	10	0
+1002833	Core of Benediction	10	0
+1002834	Core of Absolution	10	0
+1002835	Core of Solace	10	0
+1002836	Core of Revelation	10	0
+1002837	Surge I	50	0
+1002838	Surge II	50	0
+1002839	Surge III	50	0
+1002841	Greysoul Howling	50	0
+1002842	Blazing Shield	1	10
+1002843	Frost Spike	50	0
+1002844	Black Oath Shield	1	10
+1002845	Shattering Frost	50	0
+1002846	Odeck Hardwood Shield	1	10
+1002847	Oath Ring Shield	1	10
+1002848	Orbs of Lightning	50	0
+1002849	Piercing Bloom	50	0
+1002852	Arrow Rain	50	0
+1002853	Long-Tailed Tit	100	0
+1002855	Kinetic Burst	50	0
+1002856	Gear Blueprint: Crescent Moon Slash	5	0
+1002858	Ator's Orb	50	0
+1002859	Gear Blueprint: Half Moon Slash	5	0
+1002863	Abyssal Assimilation	50	0
+1002865	Heart of the Serpent	50	0
+1002866	Heart of Stone	50	0
+1002867	Momentum	50	0
+1002870	Platinum	100	0
+1002877	Gear Blueprint: Fullmoon Slash	5	0
+1002878	Gear Blueprint: Order from Above	5	0
+1002880	Satisfying Grilled Pincers	50	0
+1002881	Filling Grilled Pincers	50	0
+1002883	Hearty Small Grilled Fish	50	0
+1002884	Satisfying Small Grilled Fish	50	0
+1002885	Filling Small Grilled Fish	50	0
+1002886	Hearty Salt-Roasted Fish	50	0
+1002887	Earthrending Strike	50	0
+1002890	Gear Blueprint: Dark Crescent	5	0
+1002891	Gear Blueprint: Earthrending Strike	5	0
+1002892	Satisfying Salt-Roasted Fish	50	0
+1002893	Filling Salt-Roasted Fish	50	0
+1002894	Hearty Grilled Vegetables	50	0
+1002896	Steelbane I	50	0
+1002897	Steelbane II	50	0
+1002898	Steelbane III	50	0
+1002899	Hexebane I	50	0
+1002900	Hexebane II	50	0
+1002901	Hexebane III	50	0
+1002902	Bloodbane I	50	0
+1002903	Bloodbane II	50	0
+1002904	Bloodbane III	50	0
+1002905	Primalbane I	50	0
+1002906	Primalbane II	50	0
+1002907	Primalbane III	50	0
+1002908	Malicebane I	50	0
+1002909	Malicebane II	50	0
+1002910	Malicebane III	50	0
+1002911	Beastbane I	50	0
+1002912	Beastbane II	50	0
+1002913	Beastbane III	50	0
+1002914	Abyssbane I	50	0
+1002915	Abyssbane II	50	0
+1002916	Abyssbane III	50	0
+1002920	Fortune I	50	0
+1002921	Fortune II	50	0
+1002922	Fortune III	50	0
+1002923	Infinite Arrows I	50	0
+1002924	Infinite Arrows II	50	0
+1002925	Infinite Arrows III	50	0
+1002926	Gourmet I	50	0
+1002927	Gourmet II	50	0
+1002928	Gourmet III	50	0
+1002929	Efficiency I	50	0
+1002930	Efficiency II	50	0
+1002931	Efficiency III	50	0
+1002932	Legerdemain I	50	0
+1002933	Legerdemain II	50	0
+1002934	Legerdemain III	50	0
+1002935	Blessing of the Earth I	50	0
+1002936	Blessing of the Earth II	50	0
+1002937	Blessing of the Earth III	50	0
+1002938	Blessing of Nature I	50	0
+1002939	Blessing of Nature II	50	0
+1002940	Blessing of Nature III	50	0
+1002941	Blessing of the Beast I	50	0
+1002942	Blessing of the Beast II	50	0
+1002943	Blessing of the Beast III	50	0
+1002944	Blessing of the Forest I	50	0
+1002945	Blessing of the Forest II	50	0
+1002946	Blessing of the Forest III	50	0
+1002947	Service I	50	0
+1002948	Service II	50	0
+1002949	Service III	50	0
+1002950	Aptitude I	50	0
+1002951	Aptitude II	50	0
+1002952	Aptitude III	50	0
+1002953	Energy Drain I	50	0
+1002954	Energy Drain II	50	0
+1002955	Energy Drain III	50	0
+1002971	Cogwheel	5	0
+1002989	Hidden Space - 0001	5	0
+1002990	Hidden Space - 0002	5	0
+1002991	Hidden Space - 0003	5	0
+1002992	Hidden Space - 0004	5	0
+1002993	Hidden Space - 0005	5	0
+1002994	Hidden Space - 0006	5	0
+1002995	Hidden Space - 0007	5	0
+1002996	Hidden Space - 0008	5	0
+1002997	Hidden Space - 0009	5	0
+1002998	Hidden Space - 0010	5	0
+1002999	Hidden Space - 0011	5	0
+1003000	Hidden Space - 0012	5	0
+1003001	Hidden Space - 0013	5	0
+1003002	Hidden Space - 0014	5	0
+1003003	Hidden Space - 0015	5	0
+1003004	Hidden Space - 0016	5	0
+1003005	Hidden Space - 0017	5	0
+1003006	Hidden Space - 0018	5	0
+1003007	Hidden Space - 0019	5	0
+1003008	Hidden Space - 0020	5	0
+1003009	Hidden Space - 0021	5	0
+1003010	Hidden Space - 0022	5	0
+1003011	Hidden Space - 0023	5	0
+1003012	Hidden Space - 0024	5	0
+1003013	Hidden Space - 0025	5	0
+1003014	Hidden Space - 0026	5	0
+1003015	Hidden Space - 0027	5	0
+1003016	Hidden Space - 0028	5	0
+1003017	Hidden Space - 0029	5	0
+1003018	Hidden Space - 0030	5	0
+1003019	Hidden Space - 0031	5	0
+1003020	Hidden Space - 0032	5	0
+1003021	Hidden Space - 0033	5	0
+1003022	Hidden Space - 0034	5	0
+1003023	Hidden Space - 0035	5	0
+1003024	Hidden Space - 0036	5	0
+1003025	Hidden Space - 0037	5	0
+1003026	Hidden Space - 0038	5	0
+1003027	Hidden Space - 0039	5	0
+1003028	Hidden Space - 0040	5	0
+1003029	Hidden Space - 0041	5	0
+1003030	Hidden Space - 0042	5	0
+1003031	Hidden Space - 0043	5	0
+1003032	Hidden Space - 0044	5	0
+1003033	Hidden Space - 0045	5	0
+1003034	Hidden Space - 0046	5	0
+1003035	Hidden Space - 0047	5	0
+1003036	Hidden Space - 0048	5	0
+1003037	Hidden Space - 0049	5	0
+1003038	Hidden Space - 0050	5	0
+1003039	Hidden Space - 0051	5	0
+1003040	Hidden Space - 0052	5	0
+1003041	Hidden Space - 0053	5	0
+1003042	Hidden Space - 0054	5	0
+1003043	Hidden Space - 0055	5	0
+1003044	Hidden Space - 0056	5	0
+1003045	Hidden Space - 0057	5	0
+1003046	Hidden Space - 0058	5	0
+1003047	Hidden Space - 0059	5	0
+1003048	Hidden Space - 0060	5	0
+1003049	Hidden Space - 0061	5	0
+1003050	Hidden Space - 0062	5	0
+1003051	Hidden Space - 0063	5	0
+1003052	Hidden Space - 0064	5	0
+1003053	Hidden Space - 0065	5	0
+1003054	Hidden Space - 0066	5	0
+1003055	Hidden Space - 0067	5	0
+1003056	Hidden Space - 0068	5	0
+1003057	Hidden Space - 0069	5	0
+1003058	Hidden Space - 0070	5	0
+1003059	Hidden Space - 0071	5	0
+1003060	Hidden Space - 0072	5	0
+1003061	Hidden Space - 0073	5	0
+1003062	Hidden Space - 0074	5	0
+1003063	Hidden Space - 0075	5	0
+1003064	Hidden Space - 0076	5	0
+1003065	Hidden Space - 0077	5	0
+1003066	Hidden Space - 0078	5	0
+1003067	Hidden Space - 0079	5	0
+1003068	Hidden Space - 0080	5	0
+1003069	Hidden Space - 0081	5	0
+1003070	Hidden Space - 0082	5	0
+1003071	Hidden Space - 0083	5	0
+1003072	Hidden Space - 0084	5	0
+1003073	Hidden Space - 0085	5	0
+1003074	Hidden Space - 0086	5	0
+1003075	Hidden Space - 0087	5	0
+1003076	Hidden Space - 0088	5	0
+1003077	Hidden Space - 0089	5	0
+1003078	Hidden Space - 0090	5	0
+1003079	Hidden Space - 0091	5	0
+1003080	Hidden Space - 0092	5	0
+1003081	Hidden Space - 0093	5	0
+1003082	Hidden Space - 0094	5	0
+1003083	Hidden Space - 0095	5	0
+1003084	Hidden Space - 0096	5	0
+1003085	Hidden Space - 0097	5	0
+1003086	Hidden Space - 0098	5	0
+1003087	Hidden Space - 0099	5	0
+1003088	Hidden Space - 0100	5	0
+1003089	Hidden Space - 0101	5	0
+1003090	Hidden Space - 0102	5	0
+1003091	Hidden Space - 0103	5	0
+1003092	Hidden Space - 0104	5	0
+1003093	Hidden Space - 0105	5	0
+1003094	Hidden Space - 0106	5	0
+1003095	Hidden Space - 0107	5	0
+1003096	Hidden Space - 0108	5	0
+1003097	Hidden Space - 0109	5	0
+1003098	Hidden Space - 0110	5	0
+1003099	Hidden Space - 0111	5	0
+1003100	Hidden Space - 0112	5	0
+1003101	Hidden Space - 0113	5	0
+1003102	Hidden Space - 0114	5	0
+1003103	Hidden Space - 0115	5	0
+1003104	Hidden Space - 0116	5	0
+1003105	Hidden Space - 0117	5	0
+1003106	Hidden Space - 0118	5	0
+1003107	Hidden Space - 0119	5	0
+1003108	Hidden Space - 0120	5	0
+1003109	Hidden Space - 0121	5	0
+1003110	Hidden Space - 0122	5	0
+1003111	Hidden Space - 0123	5	0
+1003112	Hidden Space - 0124	5	0
+1003113	Hidden Space - 0125	5	0
+1003114	Hidden Space - 0126	5	0
+1003115	Hidden Space - 0127	5	0
+1003116	Hidden Space - 0128	5	0
+1003117	Hidden Space - 0129	5	0
+1003118	Hidden Space - 0130	5	0
+1003119	Hidden Space - 0131	5	0
+1003120	Hidden Space - 0132	5	0
+1003121	Hidden Space - 0133	5	0
+1003122	Hidden Space - 0134	5	0
+1003123	Hidden Space - 0135	5	0
+1003124	Hidden Space - 0136	5	0
+1003125	Hidden Space - 0137	5	0
+1003126	Hidden Space - 0138	5	0
+1003127	Hidden Space - 0139	5	0
+1003128	Hidden Space - 0140	5	0
+1003129	Hidden Space - 0141	5	0
+1003130	Hidden Space - 0142	5	0
+1003131	Hidden Space - 0143	5	0
+1003132	Hidden Space - 0144	5	0
+1003133	Hidden Space - 0145	5	0
+1003134	Hidden Space - 0146	5	0
+1003135	Hidden Space - 0147	5	0
+1003136	Hidden Space - 0148	5	0
+1003137	Hidden Space - 0149	5	0
+1003138	Hidden Space - 0150	5	0
+1003139	Hidden Space - 0151	5	0
+1003140	Hidden Space - 0152	5	0
+1003141	Hidden Space - 0153	5	0
+1003142	Hidden Space - 0154	5	0
+1003143	Hidden Space - 0155	5	0
+1003144	Hidden Space - 0156	5	0
+1003188	Purple Scout Necklace	1	10
+1003189	Purple Scout Ring	1	10
+1003191	Purple Scout Hat	1	10
+1003192	Purple Scout Armor	1	10
+1003193	Purple Scout Cloak	1	10
+1003194	Purple Scout Shield	1	10
+1003198	Blue Scout Earring	1	10
+1003199	Blue Scout Necklace	1	10
+1003200	Blue Scout Ring	1	10
+1003202	Blue Scout Hat	1	10
+1003203	Blue Scout Armor	1	10
+1003204	Blue Scout Cloak	1	10
+1003205	Blue Scout Shield	1	10
+1003209	[QA] Profiling (Demeniss-Delesyia 2.5)	100	0
+1003210	[QA] Profiling (Demeniss-Delesyia 20)	100	0
+1003211	Dewhaven Standard Plate Helm	1	10
+1003220	Tigerfang Ring	1	10
+1003221	White Lion Necklace	1	10
+1003222	Black Lion Earring	1	10
+1003223	Pale Predator's Leather Gloves	1	10
+1003224	Letter of Fortune	50	0
+1003225	Note with a Suspicious Symbol	50	0
+1003226	Decorative Iron Plate	50	0
+1003227	Large Ceremonial Bowl	10	0
+1003228	Gear Blueprint: Disarm	5	0
+1003229	Disarm I	50	0
+1003230	Disarm II	50	0
+1003231	Disarm III	50	0
+1003232	Zesty Fine Meal	50	0
+1003233	Refreshing Fine Meal	50	0
+1003234	Satisfying Extravagant Meal	50	0
+1003235	Energizing Extravagant Meal	50	0
+1003236	Hearty Lavish Meal	50	0
+1003237	Piquant Lavish Meal	50	0
+1003238	Refreshing Grand Meal	50	0
+1003239	Aromatic Grand Meal	50	0
+1003240	Tart Special Meal	50	0
+1003241	Herby Special Meal	50	0
+1003242	Fancy Meal	50	0
+1003243	Fluffy Meal	50	0
+1003244	Competition Sword	1	10
+1003245	Competition Wooden Bow	1	10
+1003246	Competition Musket	1	10
+1003247	Competition Spear	1	10
+1003265	Grey Wolf Bow	1	10
+1003266	Alchemy Formula: Freya's Lesser Elixir	5	0
+1003267	Alchemy Formula: Freya's Elixir	5	0
+1003268	Alchemy Formula: Freya's Greater Elixir	5	0
+1003269	Alchemy Formula: Apollonia's Lesser Elixir	5	0
+1003270	Alchemy Formula: Apollonia's Elixir	5	0
+1003271	Alchemy Formula: Apollonia's Greater Elixir	5	0
+1003272	Alchemy Formula: Meliara's Lesser Elixir	5	0
+1003273	Alchemy Formula: Meliara's Elixir	5	0
+1003274	Alchemy Formula: Meliara's Greater Elixir	5	0
+1003275	Alchemy Formula: Haiden's Lesser Elixir	5	0
+1003276	Alchemy Formula: Haiden's Elixir	5	0
+1003277	Alchemy Formula: Haiden's Greater Elixir	5	0
+1003278	Alchemy Formula: Astrid's Lesser Elixir	5	0
+1003279	Alchemy Formula: Astrid's Elixir	5	0
+1003280	Alchemy Formula: Astrid's Greater Elixir	5	0
+1003281	Life Transference	50	0
+1003284	Lizard Leather Cloak	1	10
+1003286	Wolf Tracker Cloth Cloak	1	10
+1003290	Spirit Transference	50	0
+1003291	Stamina Transference	50	0
+1003360	Alchemy Formula: Platinum	5	0
+1003361	Alchemy Formula: Gold Bar	5	0
+1003362	Satisfying Grilled Vegetables	50	0
+1003364	Filling Grilled Vegetables	50	0
+1003365	Hearty Grilled Fruit	50	0
+1003366	Satisfying Grilled Fruit	50	0
+1003367	Filling Grilled Fruit	50	0
+1003368	Hearty Grilled Seafood	50	0
+1003369	Satisfying Grilled Seafood	50	0
+1003370	Filling Grilled Seafood	50	0
+1003371	Hearty Grilled Fish	50	0
+1003372	Satisfying Grilled Fish	50	0
+1003373	Filling Grilled Fish	50	0
+1003374	Hearty Large Grilled Fish	50	0
+1003375	Satisfying Large Grilled Fish	50	0
+1003376	Filling Large Grilled Fish	50	0
+1003377	Hearty Battered Grains	50	0
+1003378	Satisfying Battered Grains	50	0
+1003379	Filling Battered Grains	50	0
+1003380	Hearty Meat Skewers	50	0
+1003381	Satisfying Meat Skewers	50	0
+1003382	Filling Meat Skewers	50	0
+1003383	Hearty Braised Meat	50	0
+1003384	Satisfying Braised Meat	50	0
+1003385	Filling Braised Meat	50	0
+1003386	Hearty Battered Meat	50	0
+1003387	Satisfying Battered Meat	50	0
+1003388	Filling Battered Meat	50	0
+1003389	Hearty Pickled Fruit	50	0
+1003390	Satisfying Pickled Fruit	50	0
+1003391	Filling Pickled Fruit	50	0
+1003392	Hearty Battered Vegetables	50	0
+1003393	Satisfying Battered Vegetables	50	0
+1003394	Filling Battered Vegetables	50	0
+1003395	Hearty Pickled Vegetables	50	0
+1003396	Satisfying Pickled Vegetables	50	0
+1003397	Filling Pickled Vegetables	50	0
+1003398	Hearty Salt-Roasted Bird Meat	50	0
+1003399	Satisfying Salt-Roasted Bird Meat	50	0
+1003400	Filling Salt-Roasted Bird Meat	50	0
+1003401	Hearty Clear Soup	50	0
+1003402	Satisfying Clear Soup	50	0
+1003403	Filling Clear Soup	50	0
+1003404	Hearty Vegetable Porridge	50	0
+1003405	Satisfying Vegetable Porridge	50	0
+1003406	Filling Vegetable Porridge	50	0
+1003407	Hearty Fruit Punch	50	0
+1003408	Satisfying Fruit Punch	50	0
+1003409	Filling Fruit Punch	50	0
+1003410	Hearty Vegetable Rice Cake	50	0
+1003411	Satisfying Vegetable Rice Cake	50	0
+1003412	Filling Vegetable Rice Cake	50	0
+1003413	Hearty Chewy Rice Cakes	50	0
+1003414	Satisfying Chewy Rice Cakes	50	0
+1003415	Filling Chewy Rice Cakes	50	0
+1003416	Hearty Harvest Roll	50	0
+1003417	Satisfying Harvest Roll	50	0
+1003418	Filling Harvest Roll	50	0
+1003419	Hearty Pan-Fried Marinated Meat	50	0
+1003420	Satisfying Pan-Fried Marinated Meat	50	0
+1003421	Filling Pan-Fried Marinated Meat	50	0
+1003422	Hearty Fish Skewers	50	0
+1003423	Satisfying Fish Skewers	50	0
+1003424	Filling Fish Skewers	50	0
+1003425	Hearty Braised Fish	50	0
+1003426	Satisfying Braised Fish	50	0
+1003427	Filling Braised Fish	50	0
+1003428	Hearty Marinated Meat	50	0
+1003429	Satisfying Marinated Meat	50	0
+1003430	Filling Marinated Meat	50	0
+1003431	Hearty Battered Fish	50	0
+1003432	Satisfying Battered Fish	50	0
+1003433	Filling Battered Fish	50	0
+1003434	Hearty Grilled Meat and Fish	50	0
+1003435	Satisfying Grilled Meat and Fish	50	0
+1003436	Filling Grilled Meat and Fish	50	0
+1003437	Hearty Pan-Fried Vegetables	50	0
+1003438	Satisfying Pan-Fried Vegetables	50	0
+1003439	Filling Pan-Fried Vegetables	50	0
+1003440	Hearty Braised Meat and Fish	50	0
+1003441	Satisfying Braised Meat and Fish	50	0
+1003442	Filling Braised Meat and Fish	50	0
+1003443	Hearty Battered Seafood	50	0
+1003444	Satisfying Battered Seafood	50	0
+1003445	Filling Battered Seafood	50	0
+1003446	Hearty Battered Meat and Fish	50	0
+1003447	Satisfying Battered Meat and Fish	50	0
+1003448	Filling Battered Meat and Fish	50	0
+1003449	Hearty Meat and Fish Skewers	50	0
+1003450	Satisfying Meat and Fish Skewers	50	0
+1003451	Filling Meat and Fish Skewers	50	0
+1003452	Hearty Grain Soup	50	0
+1003453	Satisfying Grain Soup	50	0
+1003454	Filling Grain Soup	50	0
+1003455	Hearty Steamed Eggs	50	0
+1003456	Satisfying Steamed Eggs	50	0
+1003457	Filling Steamed Eggs	50	0
+1003458	Hearty Meat Soup	50	0
+1003459	Satisfying Meat Soup	50	0
+1003460	Filling Meat Soup	50	0
+1003461	Hearty Braised Ribs	50	0
+1003462	Satisfying Braised Ribs	50	0
+1003463	Filling Braised Ribs	50	0
+1003464	Hearty Fish Porridge	50	0
+1003465	Satisfying Fish Porridge	50	0
+1003466	Filling Fish Porridge	50	0
+1003467	Hearty Meat and Vegetable Porridge	50	0
+1003468	Satisfying Meat and Vegetable Porridge	50	0
+1003469	Filling Meat and Vegetable Porridge	50	0
+1003470	Hearty Meat and Fish Porridge	50	0
+1003471	Satisfying Meat and Fish Porridge	50	0
+1003472	Filling Meat and Fish Porridge	50	0
+1003473	Hearty Fishball Soup	50	0
+1003474	Satisfying Fishball Soup	50	0
+1003475	Filling Fishball Soup	50	0
+1003476	Hearty Seafood Soup	50	0
+1003477	Satisfying Seafood Soup	50	0
+1003478	Filling Seafood Soup	50	0
+1003479	Hearty Vegetable and Seafood Porridge	50	0
+1003480	Satisfying Vegetable and Seafood Porridge	50	0
+1003481	Filling Vegetable and Seafood Porridge	50	0
+1003482	Hearty Longhorn Soup	50	0
+1003483	Satisfying Longhorn Soup	50	0
+1003484	Filling Longhorn Soup	50	0
+1003485	Hearty Pan-Fried Rice Cakes	50	0
+1003486	Satisfying Pan-Fried Rice Cakes	50	0
+1003487	Filling Pan-Fried Rice Cakes	50	0
+1003488	Hearty Grilled Meat Patties	50	0
+1003489	Satisfying Grilled Meat Patties	50	0
+1003490	Filling Grilled Meat Patties	50	0
+1003491	Hearty Mixed Harvest Bowl	50	0
+1003492	Satisfying Mixed Harvest Bowl	50	0
+1003493	Filling Mixed Harvest Bowl	50	0
+1003494	Hearty Braised Fish and Vegetables	50	0
+1003495	Satisfying Braised Fish and Vegetables	50	0
+1003496	Filling Braised Fish and Vegetables	50	0
+1003497	Hearty Pan-Fried Marinated Fish	50	0
+1003498	Satisfying Pan-Fried Marinated Fish	50	0
+1003499	Filling Pan-Fried Marinated Fish	50	0
+1003500	Hearty Assorted Braised Fish	50	0
+1003501	Satisfying Assorted Braised Fish	50	0
+1003502	Filling Assorted Braised Fish	50	0
+1003503	Hearty Battered Harvest Roll	50	0
+1003504	Satisfying Battered Harvest Roll	50	0
+1003505	Filling Battered Harvest Roll	50	0
+1003506	Hearty Grilled Meat Steak	50	0
+1003507	Satisfying Grilled Meat Steak	50	0
+1003508	Filling Grilled Meat Steak	50	0
+1003509	Hearty Mixed Skewers	50	0
+1003510	Satisfying Mixed Skewers	50	0
+1003511	Filling Mixed Skewers	50	0
+1003512	Hearty Assorted Meat and Fish Skewers	50	0
+1003513	Satisfying Assorted Meat and Fish Skewers	50	0
+1003514	Filling Assorted Meat and Fish Skewers	50	0
+1003515	Hearty Meat Stew	50	0
+1003516	Satisfying Meat Stew	50	0
+1003517	Filling Meat Stew	50	0
+1003518	Hearty Boiled Meat	50	0
+1003519	Satisfying Boiled Meat	50	0
+1003520	Filling Boiled Meat	50	0
+1003521	Hearty Steamed Fish	50	0
+1003522	Satisfying Steamed Fish	50	0
+1003523	Filling Steamed Fish	50	0
+1003524	Hearty Seafood Stew	50	0
+1003525	Satisfying Seafood Stew	50	0
+1003526	Filling Seafood Stew	50	0
+1003527	Hearty Steamed Seafood	50	0
+1003528	Satisfying Steamed Seafood	50	0
+1003529	Filling Steamed Seafood	50	0
+1003530	Hearty Meatball Soup	50	0
+1003531	Satisfying Meatball Soup	50	0
+1003532	Filling Meatball Soup	50	0
+1003533	Hearty Harvest Soup	50	0
+1003534	Satisfying Harvest Soup	50	0
+1003535	Filling Harvest Soup	50	0
+1003536	Hearty Fish Stew	50	0
+1003537	Satisfying Fish Stew	50	0
+1003538	Filling Fish Stew	50	0
+1003539	Hearty Mixed Stew	50	0
+1003540	Satisfying Mixed Stew	50	0
+1003541	Filling Mixed Stew	50	0
+1003542	Hearty Bird Soup	50	0
+1003543	Satisfying Bird Soup	50	0
+1003544	Filling Bird Soup	50	0
+1003545	Woman Holding a Water Bottle	50	0
+1003546	Priest in a Mask	50	0
+1003547	Core of Temperance	10	0
+1003548	Core of Atonement	10	0
+1003549	Core of Deliverance	10	0
+1003550	Core of Exaltation	10	0
+1003551	Core of Veneration	10	0
+1003552	Core of Devotion	10	0
+1003553	Kharonso Ruins Pillar: No. 1	10	0
+1003554	Kharonso Ruins Pillar: No. 2	10	0
+1003555	Kharonso Ruins Pillar: No. 3	10	0
+1003556	Kharonso Ruins Pillar: No. 4	10	0
+1003557	Sanctum of Penitence Fusion Reactor Core	10	0
+1003558	Sanctum of Temperance Fusion Reactor Core	10	0
+1003559	Sanctum of Atonement Fusion Reactor Core	10	0
+1003560	Sanctum of Deliverance Fusion Reactor Core	10	0
+1003561	Sanctum of Benediction Fusion Reactor Core	10	0
+1003562	Sanctum of Absolution Fusion Reactor Core	10	0
+1003563	Sanctum of Expiation Fusion Reactor Core	10	0
+1003564	Sanctum of Mortification Fusion Reactor Core	10	0
+1003565	Sanctum of Revelation Fusion Reactor Core	10	0
+1003566	Sanctum of Renunciation Fusion Reactor Core	10	0
+1003567	Sanctum of Faith Fusion Reactor Core	10	0
+1003568	Sanctum of Oblation Fusion Reactor Core	10	0
+1003569	Sanctum of Veneration Fusion Reactor Core	10	0
+1003570	Sanctum of Devotion Fusion Reactor Core	10	0
+1003571	Sanctum of Solace Fusion Reactor Core	10	0
+1003572	Sanctum of Exaltation Fusion Reactor Core	10	0
+1003573	Sanctum of Penitence Fusion Reactor Core	10	0
+1003574	Sanctum of Penitence Fusion Reactor Core	10	0
+1003575	Sanctum of Penitence Fusion Reactor Core	10	0
+1003576	Sanctum of Penitence Fusion Reactor Core	10	0
+1003577	Sanctum of Expiation Fusion Reactor Core	10	0
+1003578	Sanctum of Expiation Fusion Reactor Core	10	0
+1003579	Sanctum of Expiation Fusion Reactor Core	10	0
+1003580	Sanctum of Expiation Fusion Reactor Core	10	0
+1003581	Sanctum of Renunciation Fusion Reactor Core	10	0
+1003582	Sanctum of Renunciation Fusion Reactor Core	10	0
+1003583	Sanctum of Renunciation Fusion Reactor Core	10	0
+1003584	Sanctum of Renunciation Fusion Reactor Core	10	0
+1003585	Sanctum of Oblation Fusion Reactor Core	10	0
+1003586	Sanctum of Oblation Fusion Reactor Core	10	0
+1003587	Sanctum of Oblation Fusion Reactor Core	10	0
+1003588	Sanctum of Oblation Fusion Reactor Core	10	0
+1003589	Sanctum of Benediction Fusion Reactor Core	10	0
+1003590	Sanctum of Benediction Fusion Reactor Core	10	0
+1003591	Sanctum of Benediction Fusion Reactor Core	10	0
+1003592	Sanctum of Benediction Fusion Reactor Core	10	0
+1003593	Sanctum of Absolution Fusion Reactor Core	10	0
+1003594	Sanctum of Absolution Fusion Reactor Core	10	0
+1003595	Sanctum of Absolution Fusion Reactor Core	10	0
+1003596	Sanctum of Absolution Fusion Reactor Core	10	0
+1003597	Sanctum of Mortification Fusion Reactor Core	10	0
+1003598	Sanctum of Mortification Fusion Reactor Core	10	0
+1003599	Sanctum of Mortification Fusion Reactor Core	10	0
+1003600	Sanctum of Mortification Fusion Reactor Core	10	0
+1003601	Sanctum of Temperance Fusion Reactor Core	10	0
+1003602	Sanctum of Temperance Fusion Reactor Core	10	0
+1003603	Sanctum of Temperance Fusion Reactor Core	10	0
+1003604	Sanctum of Temperance Fusion Reactor Core	10	0
+1003605	Sanctum of Solace Fusion Reactor Core	10	0
+1003606	Sanctum of Solace Fusion Reactor Core	10	0
+1003607	Sanctum of Solace Fusion Reactor Core	10	0
+1003608	Sanctum of Solace Fusion Reactor Core	10	0
+1003609	Sanctum of Faith Fusion Reactor Core	10	0
+1003610	Sanctum of Faith Fusion Reactor Core	10	0
+1003611	Sanctum of Faith Fusion Reactor Core	10	0
+1003612	Sanctum of Faith Fusion Reactor Core	10	0
+1003613	Sanctum of Revelation Fusion Reactor Core	10	0
+1003614	Sanctum of Revelation Fusion Reactor Core	10	0
+1003615	Sanctum of Revelation Fusion Reactor Core	10	0
+1003616	Sanctum of Revelation Fusion Reactor Core	10	0
+1003617	Sanctum of Atonement Fusion Reactor Core	10	0
+1003618	Sanctum of Atonement Fusion Reactor Core	10	0
+1003619	Sanctum of Atonement Fusion Reactor Core	10	0
+1003620	Sanctum of Atonement Fusion Reactor Core	10	0
+1003621	Sanctum of Exaltation Fusion Reactor Core	10	0
+1003622	Sanctum of Exaltation Fusion Reactor Core	10	0
+1003623	Sanctum of Exaltation Fusion Reactor Core	10	0
+1003624	Sanctum of Exaltation Fusion Reactor Core	10	0
+1003625	Sanctum of Devotion Fusion Reactor Core	10	0
+1003626	Sanctum of Devotion Fusion Reactor Core	10	0
+1003627	Sanctum of Devotion Fusion Reactor Core	10	0
+1003628	Sanctum of Devotion Fusion Reactor Core	10	0
+1003629	Sanctum of Deliverance Fusion Reactor Core	10	0
+1003630	Sanctum of Deliverance Fusion Reactor Core	10	0
+1003631	Sanctum of Deliverance Fusion Reactor Core	10	0
+1003632	Sanctum of Deliverance Fusion Reactor Core	10	0
+1003633	Electrical Component	50	0
+1003634	Aeserion's Scale	50	0
+1003635	Marni's Mecha Leap Pack	10	0
+1003636	Marni's Mecha Laser Pack	10	0
+1003637	Marni's Mecha Blade Pack	10	0
+1003638	Marni's Mecha Rocket Pack	10	0
+1003639	Marni's Mecha Booster Pack	10	0
+1003640	Dreadnought Booster Pack	10	0
+1003641	Dreadnought Missile Pack	10	0
+1003643	[QA] Profiling (Demeniss-Varnia 2.5)	100	0
+1003649	[QA] Profiling (Demeniss-Varnia 20)	100	0
+1003650	Abyss Transporter	10	0
+1003651	Tenebrum Magnetic Core	10	0
+1003653	Bundle of Bullets	10	0
+1003654	Bundle of Cannonballs	10	0
+1003658	Countess Azerian's Whereabouts	5	0
+1003659	Bastier's Co-conspirators	5	0
+1003660	Memory of Byron's Manor	5	0
+1003668	Colossal Might	50	0
+1003672	Demeniss Cathedral Ring	1	10
+1003673	Demeniss Cathedral Necklace	1	10
+1003674	Condemner's Plate Cloak	1	10
+1003675	Bandit Cloth Cloak	1	10
+1003678	Kinetic Knight	10	0
+1003679	Large Grain Bowl	50	0
+1003685	Order from Above	50	0
+1003686	Dark Crescent	50	0
+1003691	Queen's Fangs	50	0
+1003692	Putrid Touch	50	0
+1003696	Gear Blueprint: Flames of Judgment	5	0
+1003698	Demeniss Earring	1	10
+1003699	Shadow Claw	50	0
+1003700	Parting Gift	50	0
+1003702	Ancient Retribution	50	0
+1003714	Howling of Chaos	50	0
+1003715	Judgment of the Soul	50	0
+1003718	Ancient Wrath	50	0
+1003719	Gear Blueprint: Greysoul Howling	5	0
+1003720	Gear Blueprint: Shadow Claw	5	0
+1003721	Gear Blueprint: Queen's Fangs	5	0
+1003722	Gear Blueprint: Ancient Wrath	5	0
+1003723	Gear Blueprint: Ancient Retribution	5	0
+1003724	Gear Blueprint: Putrid Touch	5	0
+1003725	Gear Blueprint: Parting Gift	5	0
+1003726	Gear Blueprint: Howling of Chaos	5	0
+1003727	Gear Blueprint: Lightning God's Affliction	5	0
+1003728	Gear Blueprint: Beastbane	5	0
+1003729	Gear Blueprint: Abyssbane	5	0
+1003730	Gear Blueprint: Energy Drain	5	0
+1003731	Gear Blueprint: Life Transference	5	0
+1003732	Gear Blueprint: Spirit Transference	5	0
+1003733	Gear Blueprint: Stamina Transference	5	0
+1003734	Gear Blueprint: Relentless	5	0
+1003735	Small Battery	5	0
+1003736	Gear Blueprint: Legerdemain	5	0
+1003737	Gear Blueprint: Blessing of the Earth	5	0
+1003738	Gear Blueprint: Blessing of Nature	5	0
+1003739	Gear Blueprint: Blessing of the Beast	5	0
+1003740	Gear Blueprint: Service	5	0
+1003741	Gear Blueprint: Aptitude	5	0
+1003742	Gear Blueprint: Equestrian	5	0
+1003743	Gear Blueprint: Companionship	5	0
+1003744	Memories of the Disconnected Truth	5	0
+1003745	Shadows Within the Ether Fragment	5	0
+1003746	Memories of the Loop of Life	5	0
+1003749	Tashkalp Contribution	999999999	0
+1003752	Replenishing Cannonballs	50	0
+1003753	Replenishing Bullets	100	0
+1003754	Tashkalpian Signet	1	10
+1003756	Lubricant	5	0
+1003758	Gear Blueprint: Shred	5	0
+1003759	Shatter I	50	0
+1003760	Shatter II	50	0
+1003761	Shatter III	50	0
+1003762	Rend I	50	0
+1003763	Rend II	50	0
+1003764	Rend III	50	0
+1003765	Shred I	50	0
+1003766	Shred II	50	0
+1003767	Shred III	50	0
+1003768	Recipe: Chocolate	5	0
+1003769	Labrak Cloth Cap	1	10
+1003770	Rivellon Cloth Cap	1	10
+1003771	Boren Leather Helm	1	10
+1003772	Narima's Horn	20	0
+1003773	A.T.A.G. Power Module	20	0
+1003774	Enhanced Kuku Cooler	10	0
+1003776	Sword of Starlight	1	10
+1003819	Blue Gilded Handle Ceramic	50	0
+1003820	Blue Ceramic Container	50	0
+1003821	The Blue Mirage	50	0
+1003822	Flower Bird Glass Pottery	50	0
+1003823	Sturdy Gatherables Chest	10	0
+1003824	Collectibles Chest	10	0
+1003825	Kuku Cooler	10	0
+1003827	Abyss Cell: No. 0	10	0
+1003828	Hernand Refinement Token	10	0
+1003830	Demeniss Refinement Token	10	0
+1003831	Delesyia Refinement Token	10	0
+1003832	Pailune Refinement Token	10	0
+1003833	Beighen Refinement Token	10	0
+1003834	Tommaso Refinement Token	10	0
+1003835	Small Bag	50	0
+1003849	Tree Branch	1	10
+1003850	Sturdy Tree Branch	1	10
+1003851	Varnia Refinement Token	10	0
+1003852	Medium Bag	50	0
+1003853	Large Bag	50	0
+1003854	Extra Large Bag	50	0
+1003908	Bamboo Stalk	1	10
+1003916	Greymane Cloth Armor	1	10
+1003927	Pailunese Chalice of Oaths	10	0
+1003928	Greymane Cloth Cloak	1	10
+1003930	Ocher Jar	10	0
+1003931	Milky White Jar	10	0
+1003932	Patterned Long-Necked Jar	10	0
+1003933	Dark Earthen Jar	10	0
+1003934	Patterned Jar	10	0
+1003935	String-Wrapped Jar	10	0
+1003936	Bright Flat Jar	10	0
+1003937	Dark Flat Jar	10	0
+1003938	Round-Handled Jar	10	0
+1003939	Reddish-Brown Jar	10	0
+1003940	Earth-Colored Jar	10	0
+1003941	Book	10	0
+1003942	Intricate Floral Vine Cabinet	10	0
+1003943	Brave Warrior's Storage	10	0
+1003944	Whitesand Storage	10	0
+1003945	Dark Crest Triangular Cabinet	10	0
+1003946	Bright Crest Triangular Cabinet	10	0
+1003947	Dark Crest Display Cabinet	10	0
+1003948	Bright Crest Display Cabinet	10	0
+1003949	Whitesand Display Cabinet	10	0
+1003950	Small Dark Timberton Cabinet	10	0
+1003951	Small Bright Timberton Cabinet	10	0
+1003952	Small Dark Crest Cabinet	10	0
+1003953	Small Bright Crest Cabinet	10	0
+1003954	Small Whitesand Cabinet	10	0
+1003955	Full Bloom Cabinet	10	0
+1003956	Delesyian Metal Lock Cabinet	10	0
+1003957	Royal Gold Display Cabinet	10	0
+1003958	Sacred Gold Display Cabinet	10	0
+1003959	Whitesand Gold Display Cabinet	10	0
+1003960	Small Crest Drawer	10	0
+1003961	Crest Drawer	10	0
+1003962	Timberton Drawer	10	0
+1003963	Whitesand Drawer	10	0
+1003964	Dark Timberton Cabinet	10	0
+1003965	Bright Timberton Cabinet	10	0
+1003966	Timberham Drawer	10	0
+1003967	Dark Timberton Bookshelf	10	0
+1003968	Bright Timberton Bookshelf	10	0
+1003969	Whitesand Bookshelf	10	0
+1003970	Crimson Bed	10	0
+1003971	White Bed	10	0
+1003972	Lord's Bed	10	0
+1003973	Dark Timberham Bed	10	0
+1003974	Bright Timberham Bed	10	0
+1003975	Cozy Bed	10	0
+1003976	Large Dark Timberton Wardrobe	10	0
+1003977	Large Bright Timberton Wardrobe	10	0
+1003978	Large Timberton Wardrobe	10	0
+1003979	Timberham Wardrobe	10	0
+1003980	Icy White Lampshade	10	0
+1003981	Twilight Lampshade	10	0
+1003982	Lilac Lampshade	10	0
+1003983	Icy White Drop Light	10	0
+1003984	Twilight Drop Light	10	0
+1003985	Lilac Drop Light	10	0
+1003986	Icy White Wall Lantern	10	0
+1003987	Twilight Wall Lantern	10	0
+1003988	Lilac Wall Lantern	10	0
+1003989	Icy White Starcluster Light	10	0
+1003990	Twilight Starcluster Light	10	0
+1003991	Lilac Starcluster Light	10	0
+1003992	Twisted Nightmare Lamp	10	0
+1003993	Mechanical Cogwheel Chair	10	0
+1003994	Luxurious Gilded Sofa	10	0
+1003995	Luxurious Gilded Side Chair	10	0
+1003996	Lion-Crested Chair	10	0
+1003997	Large Arched Chair	10	0
+1003998	Antler Chair	10	0
+1003999	Palm Tree Pot	10	0
+1004000	Large Alocasia Pot	10	0
+1004001	Apple Tree Pot	10	0
+1004002	Small Potted Tree	10	0
+1004003	Desert Cactus Pot	10	0
+1004004	Laurel Pot	10	0
+1004005	Luxurious Red Leather Sofa	10	0
+1004006	Gilded Red Fabric Chair	10	0
+1004007	Arched Chair	10	0
+1004008	Decorative Spire Chair	10	0
+1004009	Double-Patterned Chair	10	0
+1004010	Double-Patterned Whitesand Chair	10	0
+1004011	Crown-Adorned Chair	10	0
+1004012	Blue Fabric Chair	10	0
+1004013	Round-Legged Chair	10	0
+1004014	Red Fabric Chair	10	0
+1004015	Medium Rotating Globe	10	0
+1004016	Large Rotating Globe	10	0
+1004017	Small Timberton Table	10	0
+1004018	Small Bright Timberton Table	10	0
+1004019	Book Stand	10	0
+1004020	Whitesand Fabric Chair	10	0
+1004021	Premium Whitesand Bench	10	0
+1004022	Small Whitesand Table	10	0
+1004023	Adorned Storage	10	0
+1004024	Arched Corridor Table	10	0
+1004025	Whitesand Arched Corridor Table	10	0
+1004026	Dark Lion Head Table	10	0
+1004027	Wooden Dressing Table	10	0
+1004028	Whitesand Dressing Table	10	0
+1004029	Luxurious Gilded Table	10	0
+1004030	Round Red Fabric Table	10	0
+1004031	Large Round Red Fabric Table	10	0
+1004032	Side Table	10	0
+1004033	Whitesand Side Table	10	0
+1004034	Dark Pillared Side Table	10	0
+1004035	Timber Nightstand	10	0
+1004036	Large Whitesand Fabric Table	10	0
+1004037	Whitesand Arched Table	10	0
+1004038	Large Bright Table	10	0
+1004039	Luxurious Whitesand Table	10	0
+1004040	Bright Pillared Side Table	10	0
+1004041	Bright Lion Head Table	10	0
+1004042	Round Table	10	0
+1004043	Cooking Pot	10	0
+1004044	Cooking Griddle	10	0
+1004045	Cauldron	10	0
+1004047	Baltheon Plate Armor	1	10
+1004048	Baltheon Plate Gloves	1	10
+1004049	The Sitting Lion	50	0
+1004050	Whitesand Bed	10	0
+1004108	Sturdy Bamboo Stalk	1	10
+1004109	Private Storage	10	0
+1004112	Tumbleweed	50	0
+1004114	Acclaimed - Stefan Lanford	10	0
+1004115	Icy White Octagonal Lantern	10	0
+1004116	Twilight Octagonal Lantern	10	0
+1004117	Lilac Octagonal Lantern	10	0
+1004118	Icy White Twin Wall Lamp	10	0
+1004119	Twilight Twin Wall Lamp	10	0
+1004120	Lilac Twin Wall Lamp	10	0
+1004121	Icy White Twin Octagonal Lanterns	10	0
+1004122	Twilight Twin Octagonal Lantern	10	0
+1004123	Lilac Twin Octagonal Lanterns	10	0
+1004124	Icy White Candlestick Lamp	10	0
+1004125	Twilight Candlestick Lamp	10	0
+1004126	Lilac Candlestick Lamp	10	0
+1004201	The Mask of Liberation	1	10
+1004203	Solar Transference	50	0
+1004205	Celestial Transference	50	0
+1004206	Acclaimed - The Great Delesyia	10	0
+1004207	Notable - Crescent Moon	10	0
+1004208	Notable - Crescent Moon	10	0
+1004209	Notable - Full Moon	10	0
+1004210	Notable - Crescent Moon	10	0
+1004211	Notable - The Three Moons	10	0
+1004316	Lumen Sword	1	10
+1004317	Lumen Longsword	1	10
+1004318	Marni Token	10000	0
+1004319	Archive Entry #1	5	0
+1004320	Archive Entry #2	5	0
+1004321	Archive Entry #3	5	0
+1004322	Archive Entry #4	5	0
+1004323	Archive Entry #5	5	0
+1004324	Archive Entry #7	5	0
+1004325	Archive Entry #8	5	0
+1004326	Archive Entry #16	5	0
+1004327	Archive Entry #17	5	0
+1004328	Archive Entry #18	5	0
+1004329	Archive Entry #19	5	0
+1004330	Archive Entry #25	5	0
+1004331	Archive Entry #26	5	0
+1004332	Archive Entry #35	5	0
+1004333	Archive Entry #36	5	0
+1004334	Archive Entry #38	5	0
+1004335	Archive Entry #39	5	0
+1004336	Archive Entry #45	5	0
+1004337	Archive Entry #46	5	0
+1004338	Archive Entry #47	5	0
+1004339	Archive Entry #48	5	0
+1004340	Archive Entry #53	5	0
+1004341	Archive Entry #54	5	0
+1004342	Archive Entry #59	5	0
+1004343	Archive Entry #60	5	0
+1004344	Archive Entry #61	5	0
+1004345	Archive Entry #62	5	0
+1004346	Archive Entry #66	5	0
+1004347	Archive Entry #67	5	0
+1004348	Archive Entry #71	5	0
+1004349	Archive Entry #72	5	0
+1004350	Archive Entry #77	5	0
+1004351	Archive Entry #78	5	0
+1004352	Archive Entry #82	5	0
+1004353	Archive Entry #83	5	0
+1004354	Archive Entry #89	5	0
+1004355	Archive Entry #90	5	0
+1004356	Archive Entry #98	5	0
+1004357	Archive Entry #99	5	0
+1004358	Archive Entry #100	5	0
+1004359	Archive Entry #106	5	0
+1004360	Archive Entry #107	5	0
+1004364	Acclaimed - The Mighty Delesyia	10	0
+1004372	Acclaimed - Demeniss Soldiers	10	0
+1004379	Unidentified Abyss Gear Blueprint	5	0
+1004380	Unidentified Abyss Gear Blueprint	5	0
+1004381	Unidentified Abyss Gear Blueprint	5	0
+1004382	Unidentified Abyss Gear Blueprint	5	0
+1004383	Unidentified Abyss Gear Blueprint	5	0
+1004384	Unidentified Abyss Gear Blueprint	5	0
+1004388	Kuku Bird's Egg	10	0
+1004389	Wyvern Egg	10	0
+1004390	Cook's Cloth Uniform	1	10
+1004391	Cook's Cloth Hat	1	10
+1004392	Cook's Leather Gloves	1	10
+1004408	Marni's Machina Knight Headgear	1	10
+1004411	Round Twilight Floral Carpet	10	0
+1004412	Mist-woven Carpet	10	0
+1004413	Frost-woven Carpet	10	0
+1004414	Moonlit Garden Carpet	10	0
+1004415	Rhombic Vermillion Carpet	10	0
+1004416	Large Twilight Floral Carpet	10	0
+1004417	Large Moonlit Garden Carpet	10	0
+1004418	Large Stone Knotted Carpet	10	0
+1004419	Sunset Plaid Carpet	10	0
+1004420	Double Mist-woven Carpet	10	0
+1004421	Large Rosy Dragonscale Carpet	10	0
+1004422	Wide Sunset Plaid Carpet	10	0
+1004423	Wide Hushed Earth Carpet	10	0
+1004424	Wide Sunlit Garden Carpet	10	0
+1004425	Wide Mist-woven Carpet	10	0
+1004426	Long Sunset Plaid Carpet	10	0
+1004427	Long Mist-woven Carpet	10	0
+1004430	Circus Jester Hat	1	10
+1004433	Jar Lid	1	10
+1004457	Crude Saw	10	0
+1004458	Sharp Saw	10	0
+1004459	Rough Tree Branch	100	0
+1004460	Rough and Sturdy Tree Branch	100	0
+1004461	Rough Bamboo Stalk	100	0
+1004462	Rough and Sturdy Bamboo Stalk	100	0
+1004463	Divine Tree Branch	50	0
+1004464	Sprout Branch	1	10
+1004465	Sapling Branch	1	10
+1004466	Perennial Branch	1	10
+1004467	Mature Tree Branch	1	10
+1004468	Giant Tree Branch	1	10
+1004469	Ancient Tree Branch	1	10
+1004470	Spirit Tree Branch	1	10
+1004471	Sacred Tree Branch	1	10
+1004472	World Tree Branch	1	10
+1004473	Sturdy Sprout Branch	1	10
+1004474	Sturdy Sapling Branch	1	10
+1004475	Sturdy Perennial Branch	1	10
+1004476	Sturdy Mature Tree Branch	1	10
+1004477	Sturdy Giant Tree Branch	1	10
+1004478	Sturdy Ancient Tree Branch	1	10
+1004479	Sturdy Spirit Tree Branch	1	10
+1004480	Sturdy Sacred Tree Branch	1	10
+1004481	Sturdy World Tree Branch	1	10
+1004482	Bamboo Shoot	1	10
+1004483	Bamboo Sapling Stalk	1	10
+1004484	Perennial Bamboo Stalk	1	10
+1004485	Mature Bamboo Stalk	1	10
+1004486	Giant Bamboo Stalk	1	10
+1004487	Ancient Bamboo Stalk	1	10
+1004488	Spirit Bamboo Stalk	1	10
+1004489	Sacred Bamboo Stalk	1	10
+1004490	World Bamboo Stalk	1	10
+1004491	Sturdy Bamboo Shoot	1	10
+1004492	Sturdy Bamboo Sapling Stalk	1	10
+1004493	Sturdy Perennial Bamboo Stalk	1	10
+1004494	Sturdy Mature Bamboo Stalk	1	10
+1004495	Sturdy Giant Bamboo Stalk	1	10
+1004496	Sturdy Ancient Bamboo Stalk	1	10
+1004497	Sturdy Spirit Bamboo Stalk	1	10
+1004498	Sturdy Sacred Bamboo Stalk	1	10
+1004499	Sturdy World Bamboo Stalk	1	10
+1004500	Demenissian Council Robes	1	10
+1004503	Unstable Artifact Chest	10	0
+1004504	Small Artifact Chest	10	0
+1004505	Medium Artifact Chest	10	0
+1004506	Box of Fortune	100	0
+1004517	Soul Sword	1	10
+1004519	Demenissian Council Cloak	1	10
+1004520	Demenissian Council Boots	1	10
+1004521	Demenissian Council Gloves	1	10
+1004522	Novice Cook's Jar Lid	1	10
+1004523	Apprentice Cook's Jar Lid	1	10
+1004524	Skilled Cook's Jar Lid	1	10
+1004525	Expert Cook's Jar Lid	1	10
+1004526	Sous-Chef's Jar Lid	1	10
+1004527	Head Chef's Jar Lid	1	10
+1004528	Grandmaster's Jar Lid	1	10
+1004529	Maestro's Jar Lid	1	10
+1004530	Master's Jar Lid	1	10
+1004537	Clanging Little Knight	50	0
+1004538	Clanging Red Jester	50	0
+1004539	Clanging King	50	0
+1004540	VZ-O and Z-One	50	0
+1004541	Greymane Apprentice Combat Armor	1	10
+1004542	Frying Pan	1	10
+1004543	Frying Pan Lid	1	10
+1004544	Ladle	1	10
+1004545	Kitchen Knife	1	10
+1004560	Grindstone	10	0
+1004564	Honorary Greymane Cloth Gloves	1	10
+1004595	Anvil	10	0
+1004596	Field Pot	10	0
+1004597	Bonfire	10	0
+1004605	Silverwolf Leather Cloak	1	10
+1004608	Animal Spirit	1	10
+1004610	Moonlit Frost Unicorn Statue	10	0
+1004611	Noonday Radiance Dolphin Statue	10	0
+1004612	Dawnstill Dolphin Statue	10	0
+1004614	Faded Past Blue Whale Statue	10	0
+1004615	Kinetic Legendary Fisherman of Time	10	0
+1004620	Chalice of Moondrop	10	0
+1004623	Tripod Brazier	10	0
+1004624	Tall Quad-Base Brazier	10	0
+1004625	Short Quad-Base Brazier	10	0
+1004626	Wind-Guarded Quad-Base Brazier	10	0
+1004627	Hexagonal Brazier	10	0
+1004628	Quad-Base Crown of Thorns Brazier	10	0
+1004629	Tripod Guide Torch	10	0
+1004630	Tripod Guardian Torch	10	0
+1004631	Demenissian Grand General Plate Cloak	1	10
+1004632	The Ashen's Leather Cloak	1	10
+1004634	Naval Officer's Hat	1	10
+1004635	Naval Officer's Armor	1	10
+1004637	Wide Dawndrop Garden Carpet	10	0
+1004638	Round Wide Mist-woven Carpet	10	0
+1004639	Wide Multicolor Knotted Carpet	10	0
+1004640	Round Wide Moonlit Garden Carpet	10	0
+1004641	Blueprint: Grindstone	5	0
+1004642	Blueprint: Anvil	5	0
+1004643	Blueprint: Field Pot	5	0
+1004644	Blueprint: Bonfire	5	0
+1004645	Blueprint: Tripod Brazier	5	0
+1004646	Blueprint: Tall Quad-Base Brazier	5	0
+1004647	Blueprint: Short Quad-Base Brazier	5	0
+1004648	Blueprint: Wind-Guarded Quad-Base Brazier	5	0
+1004649	Blueprint: Hexagonal Brazier	5	0
+1004650	Blueprint: Quad-Base Crown of Thorns Brazier	5	0
+1004651	Blueprint: Tripod Guide Torch	5	0
+1004652	Blueprint: Tripod Guardian Torch	5	0
+1004653	Blueprint: Rope Sotdae	5	0
+1004654	Blueprint: Pheasant Sotdae	5	0
+1004655	Blueprint: Four-Way Sotdae	5	0
+1004656	Blueprint: Duck Sotdae	5	0
+1004657	Blueprint: Crow Sotdae	5	0
+1004658	Blueprint: Stone Duck Sotdae	5	0
+1004659	Blueprint: Red-Crowned Crane Sotdae	5	0
+1004660	Blueprint: Stone Nest Sotdae	5	0
+1004661	Blueprint: Sotdae	5	0
+1004662	Blueprint: Twin-Branched Sotdae	5	0
+1004663	Blueprint: Wooden Streetlight	5	0
+1004664	Blueprint: Red Wooden Streetlight	5	0
+1004665	Blueprint: Bright Wooden Streetlight	5	0
+1004666	Blueprint: Cold Streetlight	5	0
+1004667	Blueprint: Warm Streetlight	5	0
+1004668	Blueprint: Soft Streetlight	5	0
+1004669	Blueprint: Wooden Gerbera Hanging Planter	5	0
+1004670	Blueprint: Wooden Violet Hanging Planter	5	0
+1004671	Blueprint: Wooden Purple Gerbera Hanging Planter	5	0
+1004672	Blueprint: Redtree Violet Hanging Planter	5	0
+1004673	Blueprint: Wooden Pororin Hanging Planter	5	0
+1004674	Blueprint: Wooden Florindale Hanging Planter	5	0
+1004675	Blueprint: Wooden Roof Well	5	0
+1004676	Blueprint: Red Wooden Roof Well	5	0
+1004677	Blueprint: Brick Roof Well	5	0
+1004678	Blueprint: Thatched Roof Well	5	0
+1004679	Blueprint: Well	5	0
+1004680	Blueprint: Redsand Well	5	0
+1004681	Blueprint: Brookfield Fountain	5	0
+1004682	Blueprint: Lion Head Fountain	5	0
+1004683	Blueprint: Leaf Fountain	5	0
+1004684	Blueprint: Stone Pagoda Fountain	5	0
+1004685	Blueprint: Redsand Stone Pagoda Fountain	5	0
+1004686	Blueprint: Silent Gazer Fountain	5	0
+1004687	Blueprint: Sculpted Fish Fountain	5	0
+1004688	Blueprint: Small Pororin Cat Watchtower	5	0
+1004689	Blueprint: Small Marni Cat Watchtower	5	0
+1004690	Blueprint: Small Cat Watchtower	5	0
+1004691	Blueprint: Pororin Cat Haven	5	0
+1004692	Blueprint: Medium Cat Watchtower	5	0
+1004693	Blueprint: Large Cat Watchtower	5	0
+1004694	Blueprint: Cat Watchtower	5	0
+1004695	Blueprint: Pororin Cat Wheel	5	0
+1004696	Blueprint: Marni Cat Wheel	5	0
+1004697	Blueprint: Clanging Little Knight	5	0
+1004698	Blueprint: Clanging Red Jester	5	0
+1004699	Blueprint: Clanging King	5	0
+1004700	Blueprint: VZ-O and Z-One	5	0
+1004701	Blueprint: Round Twilight Floral Carpet	5	0
+1004702	Blueprint: Mist-woven Carpet	5	0
+1004703	Blueprint: Frost-woven Carpet	5	0
+1004704	Blueprint: Moonlit Garden Carpet	5	0
+1004705	Blueprint: Rhombic Vermillion Carpet	5	0
+1004706	Blueprint: Large Twilight Floral Carpet	5	0
+1004707	Blueprint: Large Moonlit Garden Carpet	5	0
+1004708	Blueprint: Large Stone Knotted Carpet	5	0
+1004709	Blueprint: Sunset Plaid Carpet	5	0
+1004710	Blueprint: Double Mist-woven Carpet	5	0
+1004711	Blueprint: Large Rosy Dragonscale Carpet	5	0
+1004718	Small Haven for Pets	100	0
+1004720	Large Haven for Pets	100	0
+1004723	Lullaby of Waves Puppy Cushion	10	0
+1004724	Lotus Leaf Fragrance Puppy Cushion	10	0
+1004725	Small Haven for Pets	100	0
+1004726	Small Haven for Pets	100	0
+1004727	Novice Cook's Frying Pan	1	10
+1004728	Apprentice Cook's Frying Pan	1	10
+1004729	Skilled Cook's Frying Pan	1	10
+1004730	Expert Cook's Frying Pan	1	10
+1004731	Sous-Chef's Frying Pan	1	10
+1004732	Head Chef's Frying Pan	1	10
+1004733	Grandmaster's Frying Pan	1	10
+1004734	Maestro's Frying Pan	1	10
+1004735	Master's Frying Pan	1	10
+1004736	Novice Cook's Frying Pan Lid	1	10
+1004737	Apprentice Cook's Frying Pan	1	10
+1004738	Skilled Cook's Frying Pan Lid	1	10
+1004739	Expert Cook's Frying Pan Lid	1	10
+1004740	Sous-Chef's Frying Pan Lid	1	10
+1004741	Head Chef's Frying Pan Lid	1	10
+1004742	Grandmaster's Frying Pan Lid	1	10
+1004743	Maestro's Frying Pan Lid	1	10
+1004744	Master's Frying Pan Lid	1	10
+1004745	Novice Cook's Ladle	1	10
+1004746	Apprentice Cook's Ladle	1	10
+1004747	Skilled Cook's Ladle	1	10
+1004748	Expert Cook's Ladle	1	10
+1004749	Sous-Chef's Ladle	1	10
+1004750	Head Chef's Ladle	1	10
+1004751	Grandmaster's Ladle	1	10
+1004752	Maestro's Ladle	1	10
+1004753	Master's Ladle	1	10
+1004754	Novice Cook's Kitchen Knife	1	10
+1004755	Apprentice Cook's Kitchen Knife	1	10
+1004756	Skilled Cook's Kitchen Knife	1	10
+1004757	Expert Cook's Kitchen Knife	1	10
+1004758	Sous-Chef's Kitchen Knife	1	10
+1004759	Head Chef's Kitchen Knife	1	10
+1004760	Grandmaster's Kitchen Knife	1	10
+1004761	Maestro's Kitchen Knife	1	10
+1004762	Master's Kitchen Knife	1	10
+1004763	Haven for Pets	100	0
+1004764	Haven for Pets	100	0
+1004765	Haven for Pets	100	0
+1004772	Sentinel of Trust Helm	1	10
+1004773	Feral Sentinel Helm	1	10
+1004774	Sentinel of Tenacity Helm	1	10
+1004775	Silent Conqueror Plate Helm	1	10
+1004776	Steelmaw Plate Helm	1	10
+1004777	Small Haven for Pets	100	0
+1004780	Martial Artist's Cloth Garb	1	10
+1004783	Plate Helm of Void	1	10
+1004784	Plate Armor of Void	1	10
+1004785	Plate Cloak of Void	1	10
+1004786	Plate Gloves of Void	1	10
+1004787	Plate Boots of Void	1	10
+1004788	Conch	100	0
+1004789	Scallop	100	0
+1004790	Mussel	100	0
+1004791	Abalone	100	0
+1004792	Clams	100	0
+1004794	Seaweed	100	0
+1004795	Kelp	100	0
+1004796	Red Sea Algae	100	0
+1004800	Sermena Cloth Armor	1	10
+1004801	Rovenia Cloth Armor	1	10
+1004802	Dark Executioner Leather Armor	1	10
+1004803	Frenoa Plate Armor	1	10
+1004804	Rivenheim Cloth Armor	1	10
+1004805	Duskmoon Cloth Armor	1	10
+1004810	Lonely Bomb Leather Armor	1	10
+1004811	Oak Barrel Leather Armor	1	10
+1004812	Blacksmith's Leather Armor	1	10
+1004818	Valnos Leather Armor	1	10
+1004820	Mardain Leather Armor	1	10
+1004821	Stein Leather Armor	1	10
+1004822	Enhanced Fatum Blaster	1	10
+1004828	Blueprint: Faust's Music Box	5	0
+1004830	Yellow Tang	100	0
+1004831	Blue Tang	100	0
+1004832	Dawnwave Blue Tang	100	0
+1004833	Discus	100	0
+1004834	Shark	100	0
+1004835	Orca	100	0
+1004836	Sunfish	100	0
+1004837	Manta Ray	100	0
+1004838	Small Explosive	10	0
+1004841	Ancient Tree's Breath Puppy Cushion	10	0
+1004842	Lavender Remembrance Puppy Cushion	10	0
+1004843	Sunset-Touched Puppy Cushion	10	0
+1004844	Dewlit Vineyard Puppy Cushion	10	0
+1004845	Golden Butterfly	100	0
+1004846	Golden Jewel Beetle	100	0
+1004847	Golden Rhinoceros Beetle	100	0
+1004858	Blueprint: Wide Dawndrop Garden Carpet	5	0
+1004859	Blueprint: Round Wide Mist-woven Carpet	5	0
+1004860	Blueprint: Wide Multicolor Knotted Carpet	5	0
+1004861	Blueprint: Round Wide Moonlit Garden Carpet	5	0
+1004862	Blueprint: Ancient Tree's Breath Puppy Cushion	5	0
+1004863	Blueprint: Lavender Remembrance Puppy Cushion	5	0
+1004864	Blueprint: Lullaby of Waves Puppy Cushion	5	0
+1004865	Blueprint: Lotus Leaf Fragrance Puppy Cushion	5	0
+1004866	Blueprint: Sunset-Touched Puppy Cushion	5	0
+1004867	Blueprint: Dewlit Vineyard Puppy Cushion	5	0
+1004868	Satyros Spear	1	10
+1004869	Spiral Spear	1	10
+1004879	Faded Deer Antler	1	10
+1004880	Firefly Colony	5	0
+1004882	Martial Monk's Cloth Gloves	1	10
+1004883	Red Rider's Plate Armor	1	10
+1004884	Longsword of Void	1	10
+1004893	Blueprint: Lightning Bolt Plate Armor	5	0
+1004894	Blueprint: Scorchflame Plate Armor	5	0
+1004895	Blueprint: Frostcursed Plate Armor	5	0
+1004910	Hernand Bond	100	0
+1004921	Multipurpose Cooking Pot	10	0
+1004922	Makeshift Watchtower	50	0
+1004932	Round Ponytail Watchtower	50	0
+1004933	Ponytail Watchtower	50	0
+1004934	Straight Ponytail Watchtower	50	0
+1004935	Covered Garrison Watchtower	50	0
+1004936	Round Ponytail Watchtower	50	0
+1004937	Supported Palisade Outpost Watchtower	50	0
+1004938	Small Sotdae Watchtower	50	0
+1004939	Sotdae Watchtower	50	0
+1004940	Large Sotdae Watchtower	50	0
+1004941	Small Sentry Watchtower	50	0
+1004942	Sentry Watchtower	50	0
+1004943	Large Sentry Watchtower	50	0
+1004944	Small Cylindrical Watchtower	50	0
+1004945	Large Dark Brown Sentry Watchtower	50	0
+1004946	Cylindrical Watchtower	50	0
+1004947	Large Cylindrical Watchtower	50	0
+1004948	Sparrow Watchtower	50	0
+1004949	Anvil Hill Watchtower	50	0
+1004950	Light Dark Brown Sparrow Watchtower	50	0
+1004951	Dark Brown Sparrow Watchtower	50	0
+1004952	Dark Sparrow Watchtower	50	0
+1004953	Dark Umber Light Watchtower	50	0
+1004954	Pointed-Roof Watchtower	50	0
+1004955	Ventilated Roof Watchtower	50	0
+1004956	Small Sparrow Watchtower	50	0
+1004957	Guard Post	50	0
+1004958	Dark Guard Post	50	0
+1004959	Sharp Pointed-Roof Watchtower	50	0
+1004960	Octagonal Watchtower	50	0
+1004961	Ivy Octagonal Watchtower	50	0
+1004962	Dark Ventilated Watchtower	50	0
+1004963	Dark Brown Ventilated Watchtower	50	0
+1004964	Red Ventilated Watchtower	50	0
+1004965	Red Tent Watchtower	50	0
+1004967	Dark Sparrow Watchtower	50	0
+1004968	Dark Umber Sparrow Watchtower	50	0
+1004969	Yellow Tent Watchtower	50	0
+1004970	Sunglow Lions' Watchtower	50	0
+1004971	Bright Yellow Moon Hounds' Watchtower	50	0
+1004972	Blue Crystal Birds' Watchtower	50	0
+1004974	Artillery Watchtower	50	0
+1004975	Reworked Artillery Watchtower	50	0
+1004976	Defender's Spire	50	0
+1004977	Reworked Defender's Spire	50	0
+1004980	Ballista Watchtower	50	0
+1004981	Reworked Ballista Watchtower	50	0
+1004982	Windmill Watchtower	50	0
+1004983	Yellow Canopied Watchtower	50	0
+1004984	Bird's Nest Watchtower	50	0
+1004988	Flamespitter Watchtower	50	0
+1004990	Dark Ballista Defender's Watchtower	50	0
+1004991	Red Ballista Defender's Watchtower	50	0
+1004992	Ballista Defender's Watchtower	50	0
+1004994	Windmill Watchtower	50	0
+1004995	Deer Antler Watchtower	50	0
+1004996	Ballista Watchtower	50	0
+1004997	Dark Northern Ventilated Watchtower	50	0
+1004998	Red Northern Ventilated Watchtower	50	0
+1005001	Large Dark Northern Ventilated Watchtower	50	0
+1005004	Dark Northern Sentry Watchtower	50	0
+1005005	Red Northern Sentry Watchtower	50	0
+1005006	Red Northern Hanging Watchtower	50	0
+1005007	Northern Hanging Watchtower	50	0
+1005008	Dark Northern Hanging Watchtower	50	0
+1005009	Northern Ventilation Watchtower	50	0
+1005011	Large Northern Ventilated Watchtower	50	0
+1005013	Northern Sentry Watchtower	50	0
+1005014	Northern Guillotine Watchtower	50	0
+1005015	Northern Hanging Sentry Watchtower	50	0
+1005016	Reworked Power Watchtower	50	0
+1005017	Power Watchtower	50	0
+1005018	Makeshift Power Watchtower	50	0
+1005019	Light Yellow Canopied Watchtower	50	0
+1005020	Sturdy Yellow Canopied Watchtower	50	0
+1005022	Stone Garrison Watchtower	50	0
+1005023	Reworked Castle Wall Defender's Watchtower	50	0
+1005024	Large Stone Garrison Watchtower	50	0
+1005025	Reworked Large Stone Garrison Watchtower	50	0
+1005027	Sturdy Northern Sentry Watchtower	50	0
+1005029	Multipurpose Square Watchtower	50	0
+1005030	Power Defender's Watchtower	50	0
+1005031	Reworked Power Defender's Watchtower	50	0
+1005034	Iron Wall Ballista Arrow Watchtower	50	0
+1005035	Watcher's Watchtower	50	0
+1005036	Sunforged Shade Armor	1	10
+1005043	Blue Lobster	100	0
+1005044	King Crab	100	0
+1005045	Snow Crab	100	0
+1005046	Eversnow Root	5	0
+1005047	Queen Bee Honey Extract	5	0
+1005048	Divine Mushroom	5	0
+1005049	The Code of Solumen	5	0
+1005050	Glowing Mushroom	5	0
+1005051	White Deer Hide	5	0
+1005052	Telescope	5	0
+1005053	Horseshoe	50	0
+1005054	Nutritious Jerky	50	0
+1005055	Cannon Powder	50	0
+1005056	Compass	5	0
+1005057	Flint Kit	50	0
+1005058	Freezing Stone	5	0
+1005059	Frost Ghost's Tear	5	0
+1005060	Brimstone Crystal	5	0
+1005061	Lightning-Struck Jujube Tree	5	0
+1005062	Resin	5	0
+1005063	Rock Salt	5	0
+1005064	Wind-up Table Clock	5	0
+1005065	Pearl	5	0
+1005066	Coolant	5	0
+1005067	Premium Tool Bundle	5	0
+1005068	Premium Lubricant	5	0
+1005069	Bottled Ship	5	0
+1005070	Prickly Pear Chocolate	5	0
+1005071	Scorpion in Amber	5	0
+1005072	Varnian Water	5	0
+1005073	Ceremonial Bowl	5	0
+1005074	Packaged Eversnow Root	10	0
+1005075	Packaged Queen Bee Honey Extract	10	0
+1005076	Packaged Divine Mushrooms	10	0
+1005077	Packaged Code of Solumen	10	0
+1005078	Packaged Glowing Mushroom	10	0
+1005079	Packaged White Deer Hide	10	0
+1005080	Packaged Telescope	10	0
+1005081	Packaged Horseshoe	100	0
+1005082	Packaged Nutritious Jerky	100	0
+1005083	Packaged Cannon Powder	100	0
+1005084	Packaged Compass	10	0
+1005085	Packaged Flint Kit	100	0
+1005086	Packaged Freezing Stone	10	0
+1005087	Packaged Frost Ghost's Tear	10	0
+1005088	Packaged Brimstone Crystal	10	0
+1005089	Packaged Lightning-Struck Jujube Tree	10	0
+1005090	Packaged Resin	10	0
+1005091	Packaged Rock Salt	10	0
+1005092	Packaged Wind-up Table Clock	10	0
+1005093	Packaged Pearl	10	0
+1005094	Packaged Coolant	10	0
+1005095	Packaged Premium Tool Bundle	10	0
+1005096	Packaged Premium Lubricant	10	0
+1005097	Packaged Bottled Ship	10	0
+1005098	Packaged Prickly Pear Chocolate	10	0
+1005099	Packaged Scorpion in Amber	10	0
+1005100	Packaged Varnian Water	10	0
+1005101	Packaged Ceremonial Bowl	10	0
+1005102	Pirate's Sword	1	10
+1005214	Round White Tent	50	0
+1005215	Teal Striped Tent	50	0
+1005216	Command Post Tent	50	0
+1005217	Patterned Red Garrison Tent	50	0
+1005225	Red Encampment Tent	50	0
+1005229	Merchant Makeshift Tent	50	0
+1005231	Patterned Desert Merchant Guild Tent	50	0
+1005233	Circular Desert Freesword Tent	50	0
+1005234	Desert Freesword Tent	50	0
+1005235	Fancy Purple Tent	50	0
+1005237	Teal-Patterned Trading Tent	50	0
+1005238	Golden-Patterned Trader's Tent	50	0
+1005239	Jade-Patterned Trading Tent	50	0
+1005240	Gold-Embroidered Trading Tent	50	0
+1005241	Gold-Embroidered Round Tent	50	0
+1005243	Yellow Brown Round Tent	50	0
+1005244	Calphade Tent	50	0
+1005245	Circular Yellow Brown Field Tent	50	0
+1005246	Greymane Dwelling Tent	50	0
+1005248	Large Greymane Tent	50	0
+1005249	Large Patterned Greymane Tent	50	0
+1005250	Large Bright Greymane Patterned Tent	50	0
+1005251	Large Greymane Encampment Tent	50	0
+1005252	Greymane Field Tent	50	0
+1005253	Patterned Greymane Field Tent	50	0
+1005260	Greymane Encampment Tent	50	0
+1005261	Patterned Greymane Encampment Tent	50	0
+1005266	Greymane Makeshift Tent	50	0
+1005267	Greymane Makeshift Patterned Tent	50	0
+1005271	Striped Teal Wooden Stage	50	0
+1005272	Striped Red Wooden Stage	50	0
+1005274	Firecracker	50	0
+1005275	Barbecue Meat Box	50	0
+1005276	Barbecue Grill Set	50	0
+1005277	Oak Beer Barrel	50	0
+1005278	Supply Storage	50	0
+1005279	Portable Wooden Toilet	50	0
+1005282	Charter's Diving Helm	1	10
+1005283	Charter's Diving Suit	1	10
+1005284	Charter's Diving Gloves	1	10
+1005285	Charter's Diving Boots	1	10
+1005286	Charter's Light Diving Helm	1	10
+1005287	Charter's Light Diving Suit	1	10
+1005288	Charter's Light Diving Gloves	1	10
+1005289	Charter's Light Diving Boots	1	10
+1005295	Desert Merchant Guild Tent	50	0
+1005297	Large Greymane Banner Pike	50	0
+1005298	High Greymane Banner Pike	50	0
+1005299	Greymane Tripod Pole Banner Pike	50	0
+1005300	Patterned Greymane Banner Pike	50	0
+1005301	Small Patterned Greymane Banner Pike	50	0
+1005302	Harkan's Spear	1	10
+1005303	Booster Boots	1	10
+1005307	Guide Stone Lantern	50	0
+1005308	Icy White Crystal Light	50	0
+1005309	Beacon of Knowledge	50	0
+1005310	Camp Wagon	50	0
+1005311	Wooden Wheelbarrow	50	0
+1005312	Fence Wheelbarrow	50	0
+1005313	Open Wheelbarrow	50	0
+1005314	Woven Wheelbarrow	50	0
+1005315	Medium Cargo Wheelbarrow	50	0
+1005316	Small Cargo Wheelbarrow	50	0
+1005317	Medium Cargo Wagon	50	0
+1005318	Square Wheelbarrow	50	0
+1005319	Banquet Carriage	50	0
+1005320	Small Cargo Wagon	50	0
+1005321	Small Water Supply Wagon	50	0
+1005322	Medium Water Supply Wagon	50	0
+1005323	Church Water Supply Wagon	50	0
+1005324	Wooden Transport Wagon	50	0
+1005325	Mountain Wagon	50	0
+1005326	Long-Distance Wagon	50	0
+1005327	Long-Distance Covered Wagon	50	0
+1005328	Large-Wheeled Freight Wagon	50	0
+1005329	Continent of Pywel Map Holder	50	0
+1005330	Map Storage Box	50	0
+1005342	Thirteen-Candle Candelabra	50	0
+1005343	Candle Arrangement	50	0
+1005344	Five-Candle Candelabra	50	0
+1005345	Stone Candle Holder	50	0
+1005346	Stone Melted Candle Holder	50	0
+1005347	Iron Candle Lamp	50	0
+1005348	Net Lamp	50	0
+1005349	Wooden Melted Candle Holder	50	0
+1005350	Wooden Candle Lamp	50	0
+1005351	Bright Wooden Candle Lamp	50	0
+1005352	Iron Lamp	50	0
+1005353	Silver Candlestick	50	0
+1005354	Golden Candlestick	50	0
+1005355	Sea Reaver's Hat	1	10
+1005356	Sea Reaver's Combat Suit	1	10
+1005357	Stormlord Hat	1	10
+1005358	Stormlord Combat Suit	1	10
+1005416	Satyros Watchtower	50	0
+1005417	Covered Satyros Watchtower	50	0
+1005418	Greymane Totem	10	0
+1005419	Oceanic Anglerfish	100	0
+1005421	Architect's Cloth Workwear	1	10
+1005422	Fisherman's Cloth Attire	1	10
+1005423	Fisherman's Cloth Cloak	1	10
+1005424	Architect's Cloth Hat	1	10
+1005425	Fisherman's Cloth Hat	1	10
+1005432	Architect's Leather Boots	1	10
+1005433	Fisherman's Leather Boots	1	10
+1005434	Architect's Leather Gloves	1	10
+1005444	Azurewater Shield	1	10
+1005445	Stormforged Shield	1	10
+1005446	Greymane Cloth Cloak	1	10
+1005447	Harpoon Gun	1	10
+1005448	Shiny Ore	100	0
+1005449	Oceanic Barred Knifejaw	100	0
+1005450	Golden Striped Marlin	100	0
+1005451	Red Sailfish	100	0
+1005457	Sea Pineapple	100	0
+1005471	Marine Charter's Diving Helm	1	10
+1005472	Marine Charter's Diving Suit	1	10
+1005473	Marine Charter's Diving Gloves	1	10
+1005474	Marine Charter's Diving Boots	1	10
+1005475	Marine Charter's Light Diving Helm	1	10
+1005476	Marine Charter's Light Diving Suit	1	10
+1005477	Marine Charter's Light Diving Gloves	1	10
+1005478	Marine Charter's Light Diving Boots	1	10
+1005483	Soulmate Ring	1	10
+1005484	Blue Gem Ring	1	10
+1005485	Ornate Green Jade Ring	1	10
+1005487	Blazing Ring	1	10
+1005488	Elegant Black Amber Earring	1	10
+1005489	Earring of Sacred Oath	1	10
+1005490	Warrior's Axe Earring	1	10
+1005491	Ornate Brass Earring	1	10
+1005492	Faded Guardian's Necklace	1	10
+1005493	Ancient Relic	10000	0
+1005497	Moonstone Ring	1	10
+1005498	Octopus-legged Candlestick	50	0
+1005499	Jellyfish Bell	100	0
+1005500	Shocking Jellyfish Bell	100	0
+1005501	Bitter Jellyfish Bell	100	0
+1005511	Malachite	100	0
+1005529	The Greymanes' Bounty Notice	50	0
+1005530	The Greymanes' Bounty Notice	50	0
+1005531	The Greymanes' Bounty Notice	50	0
+1005532	The Greymanes' Bounty Notice	50	0
+1005533	The Greymanes' Bounty Notice	50	0
+1005534	The Greymanes' Bounty Notice	50	0
+1005538	Greymane Tracking Map	50	0
+1005539	Rustic Wood Table	10	0
+1005540	Slim-Legged Table	10	0
+1005541	Thorny Juniper	50	0
+1005542	Lush Thorny Juniper	50	0
+1005543	White Downy Tree	50	0
+1005544	Yellow Downy Tree	50	0
+1005545	Purple Mist Tree	50	0
+1005546	Dappled Willow	50	0
+1005547	Redleaf Tree	50	0
+1005548	Pignut Hickory	50	0
+1005549	Red Maple Tree	50	0
+1005550	White Oak	50	0
+1005551	Juniper	50	0
+1005552	Long Juniper	50	0
+1005553	Evergreen Tree	50	0
+1005554	Rose	50	0
+1005555	White Dogwood	50	0
+1005556	Large-Bladed Pinwheel	50	0
+1005557	Small-Bladed Pinwheel	50	0
+1005558	Wooden Pinwheel	50	0
+1005559	Rolling Mantlet	50	0
+1005560	Rolling Siege Mantlet	50	0
+1005561	Stationary Siege Mantlet	50	0
+1005562	Log Palisade Wall	50	0
+1005563	Long Palisade Wall	50	0
+1005564	Iron Bar Palisade Wall	50	0
+1005565	Wooden Palisade Wall	50	0
+1005599	Veyrfin Sword	1	10
+1005600	Wooden Book Stand	10	0
+1005601	Antique Book Stand	10	0
+1005602	Castle Log Watchtower	50	0
+1005603	Neat Bundle of Hay	50	0
+1005604	Pile of Hay	50	0
+1005605	Bundle of Hay Pile	50	0
+1005606	Neat Pile of Hay	50	0
+1005607	Bundle of Hay	50	0
+1005608	Large Bundle of Hay	50	0
+1005609	Bundled Hay Bale	50	0
+1005610	Hay Drying Rack	50	0
+1005611	Multipurpose Storage Box	50	0
+1005612	Ballista Arrows	50	0
+1005613	Decorative Armor	50	0
+1005614	Decorative Breastplate	50	0
+1005615	Hay Feeder	50	0
+1005616	Iron Armor Training Scarecrow	50	0
+1005617	Training Burlap Sack Scarecrow	50	0
+1005618	Training Oak Barrel Scarecrow	50	0
+1005619	Dark Training Burlap Sack Scarecrow	50	0
+1005620	Training Mechanical Dummy	50	0
+1005621	Training Sack Scarecrow	50	0
+1005622	Archery Target	50	0
+1005623	Depthbinder Rapier	1	10
+1005624	Rampart Tortoiseshell	1	10
+1005625	Natural Pearl	100	0
+1005652	Harpoon Spear	1	10
+1005653	Wailing Sea Greathammer	1	10
+1005654	Captain's Carpet of Dignity	10	0
+1005655	Pearl Remembrance Lamp	50	0
+1005656	Blue Coral Lamp	50	0
+1005657	Moonshell Cluster	50	0
+1005658	Rowboat Bookshelf	10	0
+1005659	Captain's Bed of Dignity	10	0
+1005660	Oak Barrel Stool	10	0
+1005661	Captain's Chair of Dignity	10	0
+1005662	Shoreline Memories Table	10	0
+1005663	Seahorse Statue	50	0
+1005664	Fisherman's Pride	50	0
+1005665	Fancy Gilded Ship's Wheel	50	0
+1005666	Fancy Gilded Anchor	50	0
+1005667	Golden Bottled Ship	50	0
+1005669	Hearty Assorted Parboiled Seafood	50	0
+1005670	Hearty Abalone Porridge	50	0
+1005671	Hearty Grilled Clams	50	0
+1005672	Hearty Grilled Cheese Clams	50	0
+1005673	Hearty Mussel Soup	50	0
+1005674	Hearty Knife-Cut Clam Noodles	50	0
+1005675	Hearty Sea Pineapple Rice Bowl	50	0
+1005676	Hearty Seaweed Soup	50	0
+1005677	Hearty Seasoned Red Sea Algae	50	0
+1005678	Hearty Jellyfish Salad	50	0
+1005679	Satisfying Assorted Parboiled Seafood	50	0
+1005680	Satisfying Abalone Porridge	50	0
+1005681	Satisfying Grilled Clams	50	0
+1005682	Satisfying Grilled Cheese Clams	50	0
+1005683	Satisfying Mussel Soup	50	0
+1005684	Satisfying Knife-Cut Clam Noodles	50	0
+1005685	Satisfying Sea Pineapple Rice Bowl	50	0
+1005686	Satisfying Seaweed Soup	50	0
+1005687	Satisfying Seasoned Red Sea Algae	50	0
+1005688	Satisfying Jellyfish Salad	50	0
+1005689	Filling Assorted Parboiled Seafood	50	0
+1005690	Filling Abalone Porridge	50	0
+1005691	Filling Grilled Clams	50	0
+1005692	Filling Grilled Cheese Clams	50	0
+1005693	Filling Mussel Soup	50	0
+1005694	Filling Knife-Cut Clam Noodles	50	0
+1005695	Filling Sea Pineapple Rice Bowl	50	0
+1005696	Filling Seaweed Soup	50	0
+1005697	Filling Seasoned Red Sea Algae	50	0
+1005698	Filling Jellyfish Salad	50	0
+1005699	Assorted Parboiled Seafood	50	0
+1005700	Abalone Porridge	50	0
+1005701	Grilled Clams	50	0
+1005702	Grilled Cheese Clams	50	0
+1005703	Mussel Soup	50	0
+1005704	Knife-Cut Clam Noodles	50	0
+1005705	Sea Pineapple Rice Bowl	50	0
+1005706	Seaweed Soup	50	0
+1005707	Seasoned Red Sea Algae	50	0
+1005708	Jellyfish Salad	50	0
+1005709	Recipe: Assorted Parboiled Seafood	5	0
+1005710	Recipe: Abalone Porridge	5	0
+1005711	Recipe: Grilled Clams	5	0
+1005712	Recipe: Grilled Cheese Clams	5	0
+1005713	Recipe: Mussel Soup	5	0
+1005714	Recipe: Knife-Cut Clam Noodles	5	0
+1005715	Recipe: Sea Pineapple Rice Bowl	5	0
+1005716	Recipe: Seaweed Soup	5	0
+1005717	Recipe: Seasoned Red Sea Algae	5	0
+1005718	Recipe: Jellyfish Salad	5	0
+1005719	Deepwater Carapace Helm	1	10
+1005720	Chain Anchor Mace	1	10
+1005721	Blueprint: Wandering Merchant's Cargo Hold	5	0
+1005722	Blueprint: Meticulous Carpenter's Cargo Hold	5	0
+1005723	Blueprint: Seasoned Comrade's Cargo Hold	5	0
+1005724	Blueprint: Rugged Traveler's Cargo Hold	5	0
+1005725	Blueprint: The Laughing Marionette's Cargo Hold	5	0
+1005726	Blueprint: Renowned Magnate's Cargo Hold	5	0
+1005727	Blueprint: Elegant Noble's Cargo Hold	5	0
+1005728	Blueprint: Noble Delegation's Cargo Hold	5	0
+1005729	Blueprint: The Laughing Marionette's Wagon Seat	5	0
+1005730	Blueprint: Seasoned Comrade's Wagon Seat	5	0
+1005731	Blueprint: Noble Delegation's Wagon Seat	5	0
+1005732	Blueprint: Wandering Merchant's Wagon Seat	5	0
+1005733	Blueprint: Renowned Magnate's Wagon Seat	5	0
+1005734	Blueprint: Eccentric Doctor's Wagon Seat	5	0
+1005735	Blueprint: Eccentric Lord's Wagon Seat	5	0
+1005736	Blueprint: Elegant Noble's Wagon Seat	5	0
+1005737	Blueprint: Seasoned Comrade's Wheel	5	0
+1005738	Blueprint: Meticulous Carpenter's Wheel	5	0
+1005739	Blueprint: The Laughing Marionette's Wheel	5	0
+1005740	Blueprint: Renowned Magnate's Wheel	5	0
+1005741	Blueprint: Wandering Merchant's Wheel	5	0
+1005742	Blueprint: Elegant Noble's Wheel	5	0
+1005743	Blueprint: Noble Delegation's Wheel	5	0
+1005744	Blueprint: Wagon Lantern	5	0
+1005752	Blueprint: Pearlescent Voyage Sail	5	0
+1005755	Blueprint: Windborne Sail	5	0
+1005759	Blueprint: Large Deathbound Sail	5	0
+1005763	Blueprint: Skyborne Beast Figurehead	5	0
+1005764	Blueprint: Steam and Clockwork Figurehead	5	0
+1005765	Blueprint: Chain-Breaking Wolf Figurehead	5	0
+1005769	Blueprint: Skyborne Beast Stern	5	0
+1005770	Blueprint: Steam and Clockwork Stern	5	0
+1005801	Blueprint: Meticulous Carpenter's Wagon Seat	5	0
+1005803	Forsaken Oath Plate Armor	1	10
+1005804	Forsaken Oath Plate Boots	1	10
+1005805	Forsaken Oath Plate Gloves	1	10
+1005806	Forsaken Oath Plate Helm	1	10
+1005808	Wooden Interior Door	10	0
+1005809	Iron Nail Interior Door	10	0
+1005810	Iron Interior Wooden Door	10	0
+1005811	Bright Plank Interior Door	10	0
+1005812	Dark Plank Interior Door	10	0
+1005813	Palatial Wooden Interior Door	10	0
+1005814	Palatial Wooden Front Door	10	0
+1005815	Dark Wooden Front Door	10	0
+1005816	Church Wooden Front Door	10	0
+1005817	Dark Log Side Door	10	0
+1005818	Bright Log Side Door	10	0
+1005819	Sun Crest Wooden Side Door	10	0
+1005820	Wooden Mesh Side Door	10	0
+1005821	Wooden Windowed Side Door	10	0
+1005822	Iron-Windowed Side Door	10	0
+1005823	Bright Wooden Side Door	10	0
+1005824	Red Wooden Side Door	10	0
+1005825	Rustic Wood Side Door	10	0
+1005826	Iron Side Door	10	0
+1005827	Iron Lattice Side Door	10	0
+1005828	Large Church Main Gate	10	0
+1005829	Large Palatial Main Gate	10	0
+1005830	Large Manor Main Gate	10	0
+1005831	Wooden Manor Window	10	0
+1005832	Green Wooden Manor Window	10	0
+1005833	Iron Manor Window	10	0
+1005834	Bright Church Glass Window	10	0
+1005835	Dark Church Glass Window	10	0
+1005836	Arched Bright Wooden Window	10	0
+1005837	Arched Dark Wooden Window	10	0
+1005838	Arched Iron-Barred Window	10	0
+1005839	Star-Decorated Wooden Window	10	0
+1005840	Bright Wooden Window	10	0
+1005841	Dark Wooden Window	10	0
+1005842	Bright Plank Window	10	0
+1005843	Dark Plank Window	10	0
+1005844	Paned Wooden Window	10	0
+1005845	Bright Wooden Lattice Window	10	0
+1005846	Dark Wooden Lattice Window	10	0
+1005847	Paned Wooden Manor Window	10	0
+1005848	Wooden Manor Square Window	10	0
+1005849	Iron Manor Glass Window	10	0
+1005850	Large Church Glass Window	10	0
+1005852	Wayfarer's Silver Pouch	100	0
+1005874	Leviakan Scale	50	0
+1005913	Suspicious Traces	5	0
+1005914	Clownfish	100	0
+1005915	Blueprint: Gilded Naval Cannon	5	0
+1005917	Blueprint: Sea King's Naval Cannon	5	0
+1005923	Battlefield Feast - Restores Health and Spirit	50	0
+1006013	Island Storage	10	0
+1006018	Blueprint: Charter Assistant's Diving Helm	5	0
+1006019	Blueprint: Charter Assistant's Diving Suit	5	0
+1006028	TEMP	100	0
+1006029	TEMP	100	0
+1006030	TEMP	100	0
+1006037	Lost Bundle of Ingredients	5	0
+1006038	Lost Bundle of Textiles	5	0
+1006039	Lost Bundle of Statues	5	0
+1006040	Lost Bundle of Meat	5	0
+1006041	Lost Bundle of Spices	5	0
+1006042	Lost Bundle of Processed Food	5	0
+1006043	Lost Bundle of Luxury Goods	5	0
+1006044	Lost Bundle of Fine Goods	5	0
+1006045	Lost Bundle of Luxury Goods	5	0
+1006046	Lost Bundle of Artwork	5	0
+1006047	Lost Bundle of Armor	5	0
+1006048	Lost Bundle of Military Supplies	5	0
+1006049	Red Sea Algae Bundle	5	0
+1006050	Kelp Bundle	5	0
+1006051	Special Abalone	5	0
+1006052	Premium Mussels	5	0
+1006053	Premium Sea Pineapples	5	0
+1006054	Premium Scallops	5	0
+1006055	Packaged Red Sea Algae Bundle	10	0
+1006056	Packaged Kelp Bundle	10	0
+1006057	Packaged Special Abalone	10	0
+1006058	Packaged Premium Mussels	10	0
+1006059	Packaged Premium Sea Pineapples	10	0
+1006060	Packaged Premium Scallops	10	0
+1006089	Manganese	100	0
+1006090	Gear Blueprint: Eclipsed Thorn	5	0
+1006091	Gear Blueprint: Writhebolt	5	0
+1006092	Gear Blueprint: Revelation's End	5	0
+1006093	Gear Blueprint: Magnetic Burst	5	0
+1006094	Gear Blueprint: Judicator of Ruin	5	0
+1006095	Gear Blueprint: Ashen Blitz	5	0
+1006096	Gear Blueprint: Radiant Flash	5	0
+1006097	Gear Blueprint: Power Overload	5	0
+1006098	Gear Blueprint: Venomous Fangs	5	0
+1006099	Gear Blueprint: Trial by Fire	5	0
+1006100	Gear Blueprint: Focus Fire	5	0
+1006101	Gear Blueprint: Rushing Wind	5	0
+1006102	Gear Blueprint: Unfurled Feathers	5	0
+1006103	Gear Blueprint: Guardian's Gaze	5	0
+1006104	Gear Blueprint: Mirage Cascade	5	0
+1006105	Gear Blueprint: Ascended Incarnate	5	0
+1006106	Gear Blueprint: Earthen Wedge	5	0
+1006107	Gear Blueprint: Storm's Echo	5	0
+1006108	Eclipsed Thorn	50	0
+1006109	Writhebolt	50	0
+1006110	Revelation's End	50	0
+1006111	Magnetic Burst	50	0
+1006112	Judicator of Ruin	50	0
+1006113	Ashen Blitz	50	0
+1006114	Radiant Flash	50	0
+1006115	Power Overload	50	0
+1006116	Venomous Fangs	50	0
+1006117	Trial by Fire	50	0
+1006118	Focus Fire	50	0
+1006119	Rushing Wind	50	0
+1006120	Unfurled Feathers	50	0
+1006121	Guardian's Gaze	50	0
+1006122	Mirage Cascade	50	0
+1006123	Ascended Incarnate	50	0
+1006124	Earthen Wedge	50	0
+1006125	Storm's Echo	50	0
+1006126	Lost Bundle of Trade Goods	5	0
+1006127	Manganese Nodule	5	0
+1006136	Golden Shark	100	0
+1006137	Pink Manta Ray	100	0
+1006138	Blueprint: Octopus-legged Candlestick	5	0
+1006157	Sea Urchin Roe	100	0
+1006159	Dolphin	100	0
+1006160	Pink Dolphin	100	0
+1006163	Woodworking Artisan's Seal	10	0
+1006164	Master's Secret to Managing Ingredients	10	0
+1006165	Precision Forging Handbook	10	0
+1006166	Golden Scissors Medal	10	0
+1006180	TEMP	100	0
+1006181	TEMP	100	0
+1006182	TEMP	100	0
+1006183	TEMP	100	0
+1006184	TEMP	100	0
+1006185	TEMP	100	0
+1006186	TEMP	100	0
+1006187	TEMP	100	0
+1006188	TEMP	100	0
+1006189	Ambergris	100	0
+1006190	Scaly-Foot Snail	100	0
+1006191	Blobfish	100	0
+1006192	Angel Shark	100	0
+1006193	Electric Ray	100	0
+1006194	Pearl Octopus	100	0
+1006197	Hydrothermal Mineral Deposit	100	0
+1006202	Blueprint: Pearl Remembrance Lamp	5	0
+1006203	Blueprint: Blue Coral Lamp	5	0
+1006204	Blueprint: Moonshell Cluster	5	0
+1006205	Blueprint: Rowboat Bookshelf	5	0
+1006206	Blueprint: Captain's Bed of Dignity	5	0
+1006207	Blueprint: Oak Barrel Stool	5	0
+1006208	Blueprint: Captain's Chair of Dignity	5	0
+1006209	Blueprint: Shoreline Memories Table	5	0
+1006210	Blueprint: Seahorse Statue	5	0
+1006211	Blueprint: Fisherman's Pride	5	0
+1006212	Blueprint: Fancy Gilded Ship's Wheel	5	0
+1006213	Blueprint: Fancy Gilded Anchor	5	0
+1006214	Blueprint: Golden Bottled Ship	5	0
+1006231	Blueprint: Captain's Carpet of Dignity	5	0
+1006237	Sea Fan Coral	100	0
+1006238	Golden Coral	100	0
+1006239	Large Stone Staircase	50	0
+1006241	Stable	10	0
+1006247	Lionfish	100	0
+1006248	Parrotfish	100	0
+1006249	Honeycomb Grouper	100	0
+1006251	Hammerhead Shark	100	0
+1006252	Megalodon	100	0
+1006253	Eagle Ray	100	0
+1006273	Large Fort Main Gate	10	0
+1006274	Small Square Window	10	0
+1006275	Rustic Wood Window	10	0
+1006276	Red Wooden Window	10	0
+1006277	Rustic Wooden Lattice Window	10	0
+1006278	Red Wooden Lattice Window	10	0
+1006279	Red Wooden Awning Window	10	0
+1006280	Red Wooden Arcade Window	10	0
+1006281	Giant Hydrothermal Salamander Hide	100	0
+1006282	Giant Jellyfish Skin	100	0
+1006283	Smithy	10	0
+1006284	Lapidarist	10	0
+1006285	Tailor's Shop	10	0
+1006286	Barber Shops	10	0
+1006287	Wagonmaster	10	0
+1006288	Equipment Shop	10	0
+1006289	Cook	10	0
+1006290	Dyehouse	10	0
+1006291	Provisioner's Shop	10	0
+1006292	Facilities Shop	10	0
+1006293	Throne of the Northern Warrior	10	0
+1006294	Arched Rustic Wooden Lattice Window	10	0
+1006295	Arched Red Wooden Lattice Window	10	0
+1006301	Gilded Blue Cover	50	0
+1006302	Colorful Double Cover	50	0
+1006303	Crude Double Tent	50	0
+1006324	Chieftain's Mace	1	10
+1006325	Guardian's Horn	1	10
+1006327	Silverbreaker Mace	1	10
+1006328	Priest's Ceremonial Sword	1	10
+1006329	Swordbreaker	1	10
+1006330	Black Fang Sword	1	10
+1006331	Seahorse Staff	1	10
+1006332	Tempest Warhammer	1	10
+1006333	Fang of the Depths	1	10
+1006334	Blackwave Spear	1	10
+1006335	Gatekeeper's Longsword	1	10
+1006336	Feral Claw	1	10
+1006337	Silverwave Longsword	1	10
+1006338	Sunken Azuretide Plate Armor	1	10
+1006339	Sunken Azuretide Plate Gloves	1	10
+1006340	Sunken Azuretide Plate Helm	1	10
+1006341	Sunken Azuretide Plate Boots	1	10
+1006342	Rustic Plank Bench	10	0
+1006343	Weathered Plank Bench	10	0
+1006344	Rustic Wooden Armchair	10	0
+1006345	Weathered Wooden Armchair	10	0
+1006346	Patterned Stone Bench	10	0
+1006347	Darkly Patterned Stone Bench	10	0
+1006348	Crude Wooden Table	10	0
+1006349	Rugged Wooden Table	10	0
+1006358	Sturdy Stone Hearth	50	0
+1006359	Dark Sturdy Stone Hearth	50	0
+1006360	Lovingly Carved Wooden Horse	50	0
+1006361	Lovingly Carved Dark Wooden Horse	50	0
+1006362	Reverent Stone Shrine	50	0
+1006363	Reverent Dark Stone Shrine	50	0
+1006364	Low Wooden Brazier	50	0
+1006365	Low Dark Wooden Brazier	50	0
+1006366	Rough Tree Branch Clothesline	50	0
+1006367	Rugged Tree Branch Clothesline	50	0
+1006368	Roofed Rough Wooden Door	50	0
+1006369	Roofed Rugged Wooden Door	50	0
+1006375	Crude Wooden Bench	10	0
+1006376	Rugged Wooden Bench	10	0
+1006377	Large Crude Wooden Bench	10	0
+1006378	Large Rugged Wooden Bench	10	0
+1006379	Ancient Runic Stone Sconce	10	0
+1006385	Large Urdavah Spiral Windmill	50	0
+1006386	Urdavah Spiral Windmill	50	0
+1006387	Small Urdavah Spiral Windmill	50	0
+1006388	Giant Urdavah Windmill Tower	50	0
+1006389	Wooden Cabin Windmill	50	0
+1006390	Dark Wooden Cabin Windmill	50	0
+1006392	Clanging Mischievous Monkey	50	0
+1006393	Wood and Leather Bellows	50	0
+1006394	Dark Wood and Leather Bellows	50	0
+1006395	Palm Tree	50	0
+1006396	Longfin Batfish	100	0
+1006417	Round Stone Brazier	10	0
+1006418	Round Dark Stone Brazier	10	0
+1006421	Net-Suspended Wooden Barrel	50	0
+1006422	Net-Suspended Dark Wooden Barrel	50	0
+1006423	White Stone Pavilion	50	0
+1006424	Black Stone Pavilion	50	0
+1006425	Carved White Stone Pillar	50	0
+1006426	Carved Black Stone Pillar	50	0
+1006427	Sturdy Ballista	50	0
+1006428	Dark Ancient Runic Stone Sconce	10	0
+1006429	Marni Side Streetlight	10	0
+1006430	Solid Wood Bookshelf	10	0
+1006431	Grey Stone Brazier	10	0
+1006432	Sandstone Brazier	10	0
+1006433	Blackstone Brazier	10	0
+1006434	Small Rusty Metal Windmill	50	0
+1006435	Rusty Metal Windmill	50	0
+1006436	Large Rusty Metal Windmill	50	0
+1006437	Firefly Lantern	50	0
+1006438	Firefly Jar Lantern	50	0
+1006441	Market Stall Canopy	50	0
+1006442	Dark Market Stall Canopy	50	0
+1006443	Crimson Desert Pole Tent	50	0
+1006444	Dark Crimson Desert Pole Tent	50	0
+1006445	Desert Pole Shade Tent	50	0
+1006446	Branched Totem	50	0
+1006447	Long Branch Totem	50	0
+1006448	Iron Prison Cell	50	0
+1006449	Mechanical Surveillance Device	50	0
+1006450	Transport Cart Frame	50	0
+1006460	Lush Yellow Flowerbed	50	0
+1006461	Mystical Blue Flowerbed	50	0
+1006462	Narrow Lush Yellow Flowerbed	50	0
+1006463	Narrow Mystical Blue Flowerbed	50	0
+1006464	Small Lush Yellow Flowerbed	50	0
+1006465	Small Mystical Blue Flowerbed	50	0
+1006466	Lush Yellow Corner Flowerbed	50	0
+1006467	Mystical Blue Corner Flowerbed	50	0
+1006468	Lush Yellow Edge Flowerbed	50	0
+1006469	Mystical Blue Edge Flowerbed	50	0
+1006470	Wide Lush Yellow Edge Flowerbed	50	0
+1006471	Wide Mystical Blue Edge Flowerbed	50	0
+1006477	Old Navy Hat	1	10
+1006478	Scorpionfly	100	0
+1006479	Great Horned Rhinoceros Beetle	100	0
+1006480	Five-Horned Rhinoceros Beetle	100	0
+1006481	Vibrant Red Flowerbed	50	0
+1006482	Narrow Vibrant Red Flowerbed	50	0
+1006483	Small Vibrant Red Flowerbed	50	0
+1006484	Vibrant Red Corner Flowerbed	50	0
+1006485	Vibrant Red Edge Flowerbed	50	0
+1006486	Wide Vibrant Red Edge Flowerbed	50	0
+1006487	Opulent Yellow Flowerbed	50	0
+1006488	Dusky Blue Flowerbed	50	0
+1006489	Lavish Red Flowerbed	50	0
+1006490	Narrow Opulent Yellow Flowerbed	50	0
+1006491	Narrow Dusky Blue Flowerbed	50	0
+1006492	Narrow Lavish Red Flowerbed	50	0
+1006493	Small Opulent Yellow Flowerbed	50	0
+1006494	Small Dusky Blue Flowerbed	50	0
+1006495	Small Lavish Red Flowerbed	50	0
+1006496	Opulent Yellow Corner Flowerbed	50	0
+1006497	Dusky Blue Corner Flowerbed	50	0
+1006498	Lavish Red Corner Flowerbed	50	0
+1006499	Opulent Yellow Edge Flowerbed	50	0
+1006500	Dusky Blue Edge Flowerbed	50	0
+1006501	Lavish Red Edge Flowerbed	50	0
+1006502	Wide Opulent Yellow Edge Flowerbed	50	0
+1006503	Wide Dusky Blue Edge Flowerbed	50	0
+1006504	Wide Lavish Red Edge Flowerbed	50	0
+1006505	Lush Sunkissed Yellow Flowerbed	50	0
+1006506	Mystical Sunkissed Blue Flowerbed	50	0
+1006507	Vibrant Sunkissed Red Flowerbed	50	0
+1006508	Narrow Lush Sunkissed Yellow Flowerbed	50	0
+1006509	Narrow Mystical Sunkissed Blue Flowerbed	50	0
+1006510	Narrow Vibrant Sunkissed Red Flowerbed	50	0
+1006511	Small Lush Sunkissed Yellow Flowerbed	50	0
+1006512	Small Mystical Sunkissed Blue Flowerbed	50	0
+1006513	Small Vibrant Sunkissed Red Flowerbed	50	0
+1006514	Lush Sunkissed Yellow Corner Flowerbed	50	0
+1006515	Mystical Sunkissed Blue Corner Flowerbed	50	0
+1006516	Vibrant Sunkissed Red Corner Flowerbed	50	0
+1006517	Lush Sunkissed Yellow Edge Flowerbed	50	0
+1006518	Mystical Sunkissed Blue Edge Flowerbed	50	0
+1006519	Vibrant Sunkissed Red Edge Flowerbed	50	0
+1006520	Wide Lush Sunkissed Corner Flowerbed	50	0
+1006521	Wide Mystical Sunkissed Blue Corner Flowerbed	50	0
+1006522	Wide Vibrant Sunkissed Red Corner Flowerbed	50	0
+1006528	Giant Manta Ray	100	0
+1006531	Giant Abalone	100	0
+1006532	Giant Conch	100	0
+1006533	Giant Starfish	100	0
+1006534	Giant Pen Shell	100	0
+1006535	Giant Sea Cucumber	100	0
+1006536	Giant Sea Pineapple	100	0
+1006537	Giant Stalked Sea Squirt	100	0
+1006543	Fedora of Fate	1	10
+1006556	Blueprint: Clanging Mischievous Monkey	5	0
+1006557	Blueprint: Ancient Runic Stone Sconce	5	0
+1006558	Blueprint: Dark Ancient Runic Stone Sconce	5	0
+1006559	Blueprint: Throne of the Northern Warrior	5	0
+1006560	Blueprint: Helms Iron Streetlight	5	0
+1006561	Blueprint: Dark Helms Iron Streetlight	5	0
+1006562	Blueprint: Marni's Streetlight	5	0
+1006563	Blueprint: Marni's Dark Streetlight	5	0
+1006564	Blueprint: Marni's Battery Streetlight	5	0
+1006565	Blueprint: Marni's Dark Battery Streetlight	5	0
+1006566	Blueprint: Striped Tent Carousel	5	0
+1006567	Blueprint: Tricolor Ferris Wheel	5	0
+1006608	Wooden Crane	50	0
+1006609	Sturdy Wooden Crane	50	0
+1006610	Glowing Seed	50	0
+1006622	Blueprint: Ship Teleportation Device	5	0
+1006623	Cylindrical Wooden Box	10	0
+1006629	Red Tang	100	0
+1006630	Dewleaf Green Tang	100	0
+1006631	Purple Tang	100	0
+1006681	Blueprint: Long-Horned Fish Figurehead	5	0
+1006683	Blueprint: Long-Horned Fish Stern	5	0
+1006738	A Rest in the Shade	5	0
+1006739	Shade Stronger Than Rainstorms	5	0
+1006740	Nature's Humble Shade	5	0
+1006741	Stone That Weathers the Ages	5	0
+1006784	Meeting Marni in Another Dimension	5	0
+1006785	Blueprint: Gently Curved Sail	5	0
+1006786	Blueprint: Pirates' Sail	5	0
+1006787	Blueprint: Red Checkered Sail	5	0
+1006788	Blueprint: Silver Crescent Sail	5	0
+1006789	Blueprint: Greymane Sail	5	0
+1006790	Blueprint: Hernandian Sail	5	0
+1006793	A blueprint for the Siren's Cry's Small Sail.	5	0
+1006794	Blueprint: The Sea Claw's Small Sail	5	0
+1006795	Blueprint: The Death Blossom's Medium Sail	5	0
+1006796	Blueprint: The Twin Vengeances' Medium Sail	5	0
+1006797	Blueprint: The Black Bloom's Large Sail	5	0
+1006798	Blueprint: The Crimson Shield's Large Sail	5	0
+1006799	Blueprint: The Avengers Pirates' Large Sail	5	0
+1006800	Blueprint: Faunus Pirates' Large Sail	5	0
+1006801	Blueprint: The Grim Wind Pirates' Large Sail	5	0
+1006802	Blueprint: The Scarlet Widow Pirates' Large Sail	5	0
+1006803	Blueprint: The Bloodied Stakes Pirates' Large Sail	5	0
+1006804	Blueprint: The Devils' Plunder Pirates' Large Sail	5	0
+1006805	Blueprint: The Black Curved Blades Pirates' Large Sail	5	0
+1006806	Blueprint: Large Delesyian Naval Sail	5	0
+1006807	Blueprint: Large Wraithdrift Sail	5	0
+1006810	A Sparrow's Perch	5	0
+1006811	For the Lone Watch	5	0
+1006812	Shielded Watchtower	5	0
+1006813	Shelter Under a Canopy	5	0
+1006814	High-Nesting Birds	5	0
+1006815	The Windwatch Tower	5	0
+1006816	Watchtowers of Three Factions	5	0
+1006817	The Stone Sentinel	5	0
+1006818	Take Aim from Above	5	0
+1006819	Strength from Earth and Wind	5	0
+1006820	A Night Anywhere	5	0
+1006821	Greymanes' Camp	5	0
+1006822	The Tent Behind the Front	5	0
+1006823	Shade on the Sand	5	0
+1006824	Drawn to the Tent	5	0
+1006825	The First Bulwark	5	0
+1006826	The Wind's Passing	5	0
+1006827	Homes Without Dead Ends	5	0
+1006839	Golden Front Yard	5	0
+1006840	Garden of Morning Dew	5	0
+1006841	Flowerbeds of Sunsets	5	0
+1006842	Sunflower-Lined Path	5	0
+1006843	Flowers Along the Waters	5	0
+1006844	A Red-Blossomed Path	5	0
+1006845	Sunlit Plot of Land	5	0
+1006846	Small Garden Beneath the Giant Tree	5	0
+1006847	Beside the Tall Tree	5	0
+1006848	Corner-Brightening Blooms	5	0
+1006849	Everblue Corners	5	0
+1006850	Thorned Corners	5	0
+1006851	Sunlight Around the Bend	5	0
+1006852	A Sea of Blooms	5	0
+1006853	Sunset at the Edges	5	0
+1006854	Golden Colony	5	0
+1006855	Waves in the Wind	5	0
+1006856	A Blaze of Red Blossoms	5	0
+1006859	Reinforced Wooden Fence	50	0
+1006860	Long Woven Wooden Fence	50	0
+1006861	Neat Plank Fence	50	0
+1006874	Great Ocean of Pywel Map Holder	50	0
+1006875	An Unbreakable Will	5	0
+1006876	Easing Daily Life	5	0
+1006877	Reliable Porter	5	0
+1006878	Sun-Dried Fodder	5	0
+1006879	Flower-Scented Grass	5	0
+1006880	Where the Honey Mead Matures	5	0
+1006881	Barren Hill Honeybee Shelter	5	0
+1006882	Where Only the Wind Lingers	5	0
+1006883	Crimson Wasteland's Rusted Pillars	5	0
+1006884	Mysterious Old Blueprint Box	5	0
+1006885	Rare Ocean Relic	5	0
+1006886	Uninvited Guest	5	0
+1006895	Unidentified Box	5	0
+1006896	Unidentified Box	5	0
+1006899	Unidentified Box	5	0
+1006900	Unidentified Box	5	0
+1006901	Unidentified Box	5	0
+1006902	Unidentified Box	5	0
+1006913	Spiked Thatched Watchtower	50	0
+1006917	Upgraded Marni Laser Component	50	0
+1006918	Smelted Iron Ore	50	0
+1006919	Dense Abyss Cell	50	0
+1006920	Blended Gunpowder	50	0
+1006921	Refined Platinum	50	0
+1006929	Pointed Plank Fence	50	0
+1006934	Blueprint: Propulsion Breathing Device	5	0
+1006935	Blueprint: Enhanced Propulsion Breathing Device	5	0
+1006936	Unidentified Abyss Gear Blueprint	5	0
+1006942	Tree Branch	1	10
+1006949	Pirate's Loot	5	0
+1006951	Sturdy Roof Brick Fence	50	0
+1006952	Timber-Framed Roofed Stone Fence	50	0
+1006953	Lattice Timber Fence	50	0
+1006954	Round-Cover Stone Fence	50	0
+1006955	Timber-Reinforced Stone Fence	50	0
+1006956	Timber-Framed Roofed Stone Fence Pillar	50	0
+1006957	Sturdy Roofed Brick Fence Pillar	50	0
+1006958	Round Covered Stone Fence Pillar	50	0
+1006974	Obsidian	100	0
+1006975	Luftis's Lesser Elixir	50	0
+1006976	Fluva's Lesser Elixir	50	0
+1006977	Lucaris's Lesser Elixir	50	0
+1006978	Luftis's Elixir	50	0
+1006979	Fluva's Elixir	50	0
+1006980	Lucaris's Elixir	50	0
+1006981	Luftis's Greater Elixir	50	0
+1006982	Fluva's Greater Elixir	50	0
+1006983	Lucaris's Greater Elixir	50	0
+1006984	Blueprint: Admiral's Bow Cannon	5	0
+1006991	Blueprint: Dragon Head Prow Cannon	5	0
+1006993	Blueprint: Giant Golden Compass Sail	5	0
+1006997	Blueprint: Bluewake Sail	5	0
+1006998	Blueprint: Four Taegeuk Sail	5	0
+1007000	Shattered Ancient Relic	100	0
+1007001	Blueprint: Explorer's Breathing Device	5	0
+1007002	Alchemy Formula: Luftis's Lesser Elixir	5	0
+1007003	Alchemy Formula: Luftis's Elixir	5	0
+1007004	Alchemy Formula: Luftis's Greater Elixir	5	0
+1007005	Alchemy Formula: Fluva's Lesser Elixir	5	0
+1007006	Alchemy Formula: Fluva's Elixir	5	0
+1007007	Alchemy Formula: Fluva's Greater Elixir	5	0
+1007008	Alchemy Formula: Lucaris's Lesser Elixir	5	0
+1007009	Alchemy Formula: Lucaris's Elixir	5	0
+1007010	Alchemy Formula: Lucaris's Greater Elixir	5	0
+1007011	Blueprint: Large Tidewish Sail	5	0
+1007018	Red Ancient Runic Stone Sconce	10	0
+1007019	Red Patterned Stone Bench	10	0
+1007020	Red Round Stone Brazier	10	0
+1007021	Red Sturdy Stone Hearth	50	0
+1007022	Large Urdavah Sandstone Spiral Windmill	50	0
+1007023	Urdavah Sandstone Spiral Windmill	50	0
+1007024	Small Urdavah Sandstone Spiral Windmill	50	0
+1007025	Sandstone Guide Stone Lantern	50	0
+1007026	Sandstone Icy White Crystal Light	50	0
+1007027	Sandstone Beacon of Knowledge	50	0
+1007028	Red Reverent Stone Shrine	50	0
+1007029	Sandstone Sculpted Pillar	50	0
+1007041	Reinforced Dark Wooden Fence	50	0
+1007042	Long Woven Dark Wooden Fence	50	0
+1007043	Neat Dark Plank Fence	50	0
+1007044	Pointed Dark Plank Fence	50	0
+1007045	Sturdy Red Roofed Brick Fence	50	0
+1007046	Timber-Framed Roofed Sandstone Fence	50	0
+1007047	Slatted Dark Wooden Fence	50	0
+1007048	Round-Cover Sandstone Fence	50	0
+1007049	Reinforced Wooden Sandstone Fence	50	0
+1007050	Timber-Framed Roofed Sandstone Fence Pillar	50	0
+1007051	Sturdy Red Roofed Brick Fence Pillar	50	0
+1007052	Round-Cover Sandstone Fence Pillar	50	0
+1007053	Blueprint: Red Ancient Runic Stone Sconce	5	0
+1007054	Ranek Cloth Cap	1	10
+1007055	Devron Cloth Cap	1	10
+1007074	Large Red Stone Staircase	50	0
+1007079	Nibrak Cloth Armor	1	10
+1007081	Drifting Cargo Box	10	0
+1007082	Cozy Winter Festival Tree	50	0
+1007083	Dazzling Winter Festival Tree	50	0
+1007084	Cozy Winter Festival Gift	50	0
+1007085	Generous Winter Festival Gifts	50	0
+1007086	Lavish Winter Festival Gifts	50	0
+1163002	Hernandian Attire	1	10
+1163042	Sword of the Wolf	1	10
+1163043	Bekker Shield	1	10
+1163044	Ynitium Leather Armor	1	10
+1163045	Ynitium Leather Gloves	1	10
+1163046	Ynitium Leather Boots	1	10
+1163051	Silverwolf Leather Armor	1	10
+1163251	Ashen Wolf's Leather Armor	1	10
+1163503	Knight of Carnage Plate Boots	1	10
+1163551	Ironwilled Guardian's Leather Armor	1	10
+1163804	Demeniss Ceremonial Plate Armor	1	10
+1163809	Camouflage Outfit	1	10
+1164002	Beekeeping Suit	1	10
+1164512	Northern Fighter's Chain Mail	1	10
+1165010	Scholastone Uniform	1	10
+1165011	Pororin Cloth Attire	1	10
+2101010	Knight of Carnage Plate Helm	1	10
+2101011	Witters Plate Helm	1	10
+2101016	Mortain Plate Helm	1	10
+2101021	Demenissian Soldier Plate Helm	1	10
+2101033	Lauques Plate Helm	1	10
+2101035	Demeniss Ceremonial Plate Helm	1	10
+2101037	Sahazhad Plate Helm	1	10
+2111053	Knight of Carnage Plate Armor	1	10
+2111099	Ferman Plate Armor	1	10
+2111103	Canta Plate Armor	1	10
+2113163	Ashclaw Leather Armor	1	10
+2113196	Ruschar Leather Armor	1	10
+2113205	Buellen Leather Armor	1	10
+2113206	Dark Ringleader's Cloth Armor	1	10
+2113210	Doventry Leather Armor	1	10
+2113218	Duskfang Leather Armor	1	10
+2114004	Leddic Cloth Armor	1	10
+2114049	Besnet Cloth Armor	1	10
+2114057	Mortain Chain Mail	1	10
+2114095	Lauques Cloth Armor	1	10
+2131006	Tidebreaker Boots	1	10
+2131008	Northern Fighter's Leather Boots	1	10
+2133023	Ferman Leather Boots	1	10
+2133045	Lauques Leather Boots	1	10
+2133055	Desert Marauder's Plate Armor	1	10
+2133058	Helms Plate Gloves	1	10
+2133059	Helms Leather Boots	1	10
+2133099	Blinding Arrow's Light Leather Armor	1	10
+2133101	Blinding Arrow's Leather Armor	1	10
+2133137	Ziggurat Cloth Helm	1	10
+2133150	Northern Fighter's Leather Gloves	1	10
+2133151	Blinding Arrow's Mask	1	10
+2133173	Jackals' Leather Armor	1	10
+2133182	Hyena Helm	1	10
+2133190	Insulated Gloves	1	10
+2133205	Shadowleaf Outfit	1	10
+2133206	Shadowleaf Helm	1	10
+2133207	Shadowleaf Gloves	1	10
+2133208	Shadowleaf Boots	1	10
+2600012	Light of the Battlefield Plate Armor	1	10
+2600019	White Bloodwind Plate Helm	1	10
+2600030	White Bloodwind Plate Gloves	1	10
+2600031	Fluttering Radiance Plate Gloves	1	10
+2600032	Light of the Battlefield Plate Gloves	1	10
+2600036	White Bloodwind Leather Boots	1	10
+2600043	Goldlight Plate Gloves	1	10
+2600045	Goldlight Plate Helm	1	10
+2600046	Goldlight Plate Boots	1	10
+10021720	Crude Gold Bar	100	0
+333963940	Scarlet Blades Gas Mask	1	10
+356742259	Pororin Petal Hat	1	10
+391518521	White Horn's Earring	1	10
+391518523	Necklace of Lightning	1	10
+391518535	Oath of Darkness	1	10
+391518536	Mark of Darkness	1	10
+391518537	Relic of Darkness	1	10
+391518539	Karanda's Necklace	1	10
+391518540	Witch's Earring	1	10
+391518541	Seal of Pitch-Black Darkness	1	10
+391518544	Ancient Earring	1	10
+391518545	Ancient Ring	1	10
+391518546	Ancient's Necklace	1	10
+697368607	Grotevant Plate Boots	1	10
+1473348912	Grotevant Plate Armor	1	10
+1578535467	Golden Fire	1	10
+1675016612	Orc Blaster	1	10
+1675016613	Steel Blaster	1	10
+1675016614	Reinforced Steel Blaster	1	10
+1918672776	Demenissian Soldiers' Brimstone Gas Mask	1	10
+1955057078	Grotevant Plate Helm	1	10
+2062522806	Condemner's Plate Armor	1	10
+2094675372	Grotevant Plate Gloves	1	10

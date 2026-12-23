@@ -43649,11 +43649,11 @@ Badtides (days)
 = 배드타이드(일)
 
 # Geometry Dash screen
-Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers
-= 게임 화면: 스타, 문, 코인, 오브, 다이아몬드, 열쇠, 샤드, 플레이 횟수. XOR, base64, gzip 계층은 저장할 때 풀었다가 다시 씌웁니다. 편집은 오프라인에서만 유효하며 온라인 계정은 자체 수치를 유지합니다
+Game screen: stars, moons, coins, orbs, diamonds, keys, shards, play counts and unlocked icons. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers
+= 게임 화면: 스타, 문, 코인, 오브, 다이아몬드, 열쇠, 샤드, 플레이 횟수, 잠금 해제한 아이콘. XOR, base64, gzip 계층은 저장할 때 풀었다가 다시 씌웁니다. 편집은 오프라인에서만 유효하며 온라인 계정은 자체 수치를 유지합니다
 
-CCGameManager.dat from %LOCALAPPDATA%\\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards and play counts. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
-= %LOCALAPPDATA%\GeometryDash 의 CCGameManager.dat (XOR, base64, gzip 계층은 자동으로 풀고 다시 씌웁니다). 스타, 문, 코인, 오브, 다이아몬드, 열쇠, 샤드, 플레이 횟수. 편집은 오프라인에서만 유효합니다. 온라인 계정은 자체 수치를 유지하며, 게임 설정에서 계정을 저장하거나 불러오면 이 값이 덮어써질 수 있고, 스타나 코인을 바꾼 계정은 순위표에서 제거될 수 있습니다. 먼저 게임을 닫으세요.
+CCGameManager.dat from %LOCALAPPDATA%\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards, play counts and the icons you have unlocked. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
+= %LOCALAPPDATA%\GeometryDash 의 CCGameManager.dat (XOR, base64, gzip 계층은 자동으로 풀고 다시 씌웁니다). 스타, 문, 코인, 오브, 다이아몬드, 열쇠, 샤드, 플레이 횟수, 잠금 해제한 아이콘. 편집은 오프라인에서만 유효합니다. 온라인 계정은 자체 수치를 유지하며, 게임 설정에서 계정을 저장하거나 불러오면 이 값이 덮어써질 수 있고, 스타나 코인을 바꾼 계정은 순위표에서 제거될 수 있습니다. 먼저 게임을 닫으세요.
 
 Moons
 = 문
@@ -67587,3 +67587,147 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, expe
 
 Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
 = 게임 화면: 루크와 주인공, 동료, 펫의 레벨, 경험치, HP, 능력치
+
+Close the game and turn off Steam cloud saves first.
+= 먼저 게임을 종료하고 Steam 클라우드 세이브를 끄세요.
+
+Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= 먼저 게임을 종료하고 Steam 클라우드 세이브를 끄세요. 세이브 암호화는 자동으로 처리됩니다.
+
+Bleake Island
+= Bleake Island
+
+Miagani Island
+= Miagani Island
+
+Founders' Island
+= Founders' Island
+
+Stagg Airships
+= Stagg Airships
+
+Panessa Studios
+= Panessa Studios
+
+Arkham Knight HQ
+= Arkham Knight HQ
+
+Skul
+= Skul
+
+Riddler
+= 리들러
+
+BAK1Save<n>x<m>.sgd. Tick a Riddler Trophy, riddle, breakable object or bomb rioter to count it as done; what is already done stays done. An area shows up once you have been there. Leave one for yourself: the achievement comes with the last one found in the game. Close the game and turn off Steam cloud saves first.
+= BAK1Save<n>x<m>.sgd. 리들러 트로피, 수수께끼, 부술 수 있는 물건, 폭탄 폭도를 선택하면 완료로 처리됩니다. 이미 완료한 것은 그대로 남습니다. 지역은 한 번 방문한 뒤에 나타납니다. 하나는 남겨 두세요. 도전 과제는 게임에서 마지막 하나를 찾을 때 달성됩니다. 먼저 게임을 종료하고 Steam 클라우드 세이브를 끄세요.
+
+The resources, the items in the inventory and the storage, and the refinement of the gear you have. Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= 자원, 인벤토리와 보관함의 아이템, 가지고 있는 장비의 제련 단계. 먼저 게임을 종료하고 Steam 클라우드 세이브를 끄세요. 세이브 암호화는 자동으로 처리됩니다.
+
+Sets every crafting and refinement material in the inventory to a full stack, up to 100 each.
+= 인벤토리의 모든 제작 및 제련 재료를 최대 묶음(각각 최대 100개)으로 설정합니다.
+
+Refinement
+= 제련
+
+dmc3.sav of the HD Collection or save0.sav of the 2006 release. Red orbs, health, items and the level and experience of every style, for each save slot. Close the game and turn off Steam cloud saves first.
+= HD Collection의 dmc3.sav 또는 2006년판의 save0.sav. 슬롯마다 붉은 오브, 체력, 아이템, 각 스타일의 레벨과 경험치를 다룹니다. 먼저 게임을 종료하고 Steam 클라우드 세이브를 끄세요.
+
+Money, Anomaly Points, items and the talent, bond and personality of every Digimon you own. Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= 돈, 이상 포인트, 아이템, 그리고 가지고 있는 모든 디지몬의 재능, 유대, 성격. 먼저 게임을 종료하고 Steam 클라우드 세이브를 끄세요. 세이브 암호화는 자동으로 처리됩니다.
+
+Anomaly Points
+= 이상 포인트
+
+Agent rank
+= 에이전트 랭크
+
+Digimon
+= 디지몬
+
+Box
+= 박스
+
+Campaign saves (.sav). The squad where the game was saved: health, experience, skill points, perks to take, S.P.E.C.I.A.L. and the things each one carries. Close the game first.
+= 캠페인 세이브(.sav). 저장한 곳에 있는 분대의 체력, 경험치, 기술 포인트, 고를 수 있는 퍽, S.P.E.C.I.A.L., 각자가 가진 물건. 먼저 게임을 종료하세요.
+
+Perks to take
+= 고를 수 있는 퍽
+
+gruntRushSaveFile. Dark Quartz, the people rescued and play counts. Close the game first.
+= gruntRushSaveFile. 마석, 구출한 인물, 플레이 기록. 먼저 게임을 종료하세요.
+
+Dark Quartz
+= 마석
+
+Druid
+= 드루이드
+
+Death Knight
+= 죽음의 기사
+
+Elite kills
+= 정예 처치 수
+
+Adventurers defeated
+= 모험가 처치 수
+
+Slot<n>.sav and Autosave.sav. The ammunition carried for each weapon you have found, up to what the game lets you carry. Close the game first.
+= Slot<n>.sav와 Autosave.sav. 찾은 무기마다 가지고 있는 탄약(게임의 소지 한도까지). 먼저 게임을 종료하세요.
+
+Republic
+= 공화국
+
+header.bin in a save's folder. The republic's rubles, dollars and date. Close the game first.
+= 세이브 폴더의 header.bin. 공화국의 루블, 달러, 날짜. 먼저 게임을 종료하세요.
+
+Dollars
+= 달러
+
+Balls
+= 볼
+
+UFOs
+= UFO
+
+Waves
+= 웨이브
+
+Robots
+= 로봇
+
+Spiders
+= 스파이더
+
+Swings
+= 스윙
+
+Jetpacks
+= 제트팩
+
+A Neverwinter Nights 2 character, for new games and playing online. A saved game keeps its own copy of the player.
+= Neverwinter Nights 2 캐릭터입니다. 새 게임과 온라인 플레이에 쓰입니다. 저장된 게임은 플레이어의 사본을 따로 가지고 있습니다.
+
+Game screen: tick the Riddler Trophies, riddles, breakable objects and bomb rioters of every area you have been to as done
+= 게임 화면: 방문한 모든 지역의 리들러 트로피, 수수께끼, 부술 수 있는 물건, 폭탄 폭도를 완료로 표시
+
+Game screen: the resources, the items in the inventory and in storage, and the refinement of the gear you have, with a Max crafting materials button. The save is decrypted and packed again on save
+= 게임 화면: 자원, 인벤토리와 보관함의 아이템, 가진 장비의 제련 단계, 제작 재료 최대화 버튼. 세이브는 복호화되고 저장할 때 다시 압축됩니다
+
+Game screen: yen, Anomaly Points, items, and the talent, bond and personality of every Digimon you own. The save is decrypted and encrypted again on save
+= 게임 화면: 엔, 이상 포인트, 아이템, 가지고 있는 모든 디지몬의 재능, 유대, 성격. 세이브는 복호화되고 저장할 때 다시 암호화됩니다
+
+Game screen: health, experience, skill points, perks to take and SPECIAL of every squad member, and the ammo and other stacks they carry
+= 게임 화면: 모든 분대원의 체력, 경험치, 기술 포인트, 고를 수 있는 퍽, SPECIAL, 가지고 있는 탄약과 기타 묶음
+
+Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of a character file, for new games and playing online. A saved game keeps its own copy of the character
+= 게임 화면: 캐릭터 파일의 골드, 경험치, 능력치, 히트 포인트, 성향, 기술, 아이템 묶음 수. 새 게임과 온라인 플레이에 쓰입니다. 저장된 게임은 캐릭터의 사본을 따로 가지고 있습니다
+
+Game screen: the ammunition carried for every weapon you have found
+= 게임 화면: 찾은 무기마다 가지고 있는 탄약
+
+Game screen: the republic's rubles and dollars, and the date
+= 게임 화면: 공화국의 루블과 달러, 날짜
+
+Game screen: Dark Quartz, the people rescued and play counts
+= 게임 화면: 마석, 구출한 인물, 플레이 기록

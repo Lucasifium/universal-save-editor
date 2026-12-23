@@ -1,0 +1,56 @@
+name = "Devil May Cry 3"
+tab = "Orbs"
+accent = [170, 40, 50]
+kind = "Devil May Cry 3 save"
+markers = ["/Slots"]
+subtitle = '''dmc3.sav of the HD Collection or save0.sav of the 2006 release. Red orbs, health, items and the level and experience of every style, for each save slot. Close the game and turn off Steam cloud saves first.'''
+tiles = [
+]
+
+[[tables]]
+title = "Save slots"
+path = "/Slots"
+cols = [
+    ["Character", "/Character"],
+    ["Red orbs", "/Red orbs"],
+    ["Health", "/Health"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Slots"
+cols = [
+    ["Gold orbs", "/Items/Gold orbs"],
+    ["Yellow orbs", "/Items/Yellow orbs"],
+    ["Blue orbs", "/Items/Blue orbs"],
+    ["Purple orbs", "/Items/Purple orbs"],
+    ["Blue orb fragments", "/Items/Blue orb fragments"],
+    ["Large vital stars", "/Items/Large vital stars"],
+    ["Small vital stars", "/Items/Small vital stars"],
+    ["Devil stars", "/Items/Devil stars"],
+    ["Holy water", "/Items/Holy water"],
+]
+
+[[tables]]
+title = "Style levels"
+path = "/Slots"
+cols = [
+    ["Swordmaster", "/Style levels/Swordmaster"],
+    ["Gunslinger", "/Style levels/Gunslinger"],
+    ["Trickster", "/Style levels/Trickster"],
+    ["Royalguard", "/Style levels/Royalguard"],
+    ["Quicksilver", "/Style levels/Quicksilver"],
+    ["Doppelganger", "/Style levels/Doppelganger"],
+]
+
+[[tables]]
+title = "Style experience"
+path = "/Slots"
+cols = [
+    ["Swordmaster", "/Style experience/Swordmaster"],
+    ["Gunslinger", "/Style experience/Gunslinger"],
+    ["Trickster", "/Style experience/Trickster"],
+    ["Royalguard", "/Style experience/Royalguard"],
+    ["Quicksilver", "/Style experience/Quicksilver"],
+    ["Doppelganger", "/Style experience/Doppelganger"],
+]

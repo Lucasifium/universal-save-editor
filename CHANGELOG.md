@@ -1,5 +1,18 @@
 # Changelog
 
+## Unreleased
+
+- Batman: Arkham Knight: tick off Riddler Trophies, riddles, breakable objects and bomb rioters.
+- Crimson Desert: change your resources, inventory, storage and gear refinement, with a Max crafting materials button.
+- Devil May Cry 3 on PC: red orbs, health, items and styles, for the HD Collection and the 2006 release.
+- Digimon Story: Time Stranger: change yen, Anomaly Points and items, and the talent, bond and personality of your Digimon.
+- Fallout Tactics: heal and train your squad, set S.P.E.C.I.A.L. and change what they carry.
+- Neverwinter Nights 2: character files show their skills with the right names.
+- Skul: The Hero Slayer (Switch): Dark Quartz and rescued characters.
+- The Thing: Remastered: ammunition for every weapon.
+- Workers & Resources: Soviet Republic: rubles, dollars and the date.
+- Geometry Dash: unlock icons.
+
 ## 0.9.17
 
 > Over 600 new game screens, a new look, easier game search
