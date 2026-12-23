@@ -1,0 +1,15 @@
+name = "Divine Divinity (gold)"
+tab = "Gold"
+accent = [150, 110, 60]
+kind = "Divine Divinity inventory"
+markers = ["/Inventory/Gold"]
+subtitle = '''inv.b0 from the save's folder. The gold your hero carries, up to 32,767. Carry some gold before you save. Experience and attributes are in data.000, in the same folder. Close the game first.'''
+tiles = [
+    ["Gold", "/Inventory/Gold"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Gold", "/Inventory/Gold"],
+]

@@ -2,6 +2,48 @@
 
 ## Unreleased
 
+- Baldur's Gate, Baldur's Gate II and Icewind Dale: the original releases now have their own places in the games list.
+- Crash Bandicoot N. Sane Trilogy: new screen for lives in all three games, and for gems, relics and super powers in Crash 3.
+- The Evil Within 2: new screen for gel, weapon parts, crafting materials and ammo.
+- Lost Planet 3: new screen for T-Energy and ammo.
+- Codename: Panzers, Phase Two: new screen for prestige and the experience of your units.
+- Codename: Panzers, Phase One: new screen for prestige and the experience of your units.
+- The Lord of the Rings: The Battle for Middle-earth: new screen for the level, experience and kills of your campaign armies.
+- Ghost Master: new screen for gold plasm, open hauntings and scores.
+- The Bureau: XCOM Declassified: new screen for the experience and kills of every agent.
+- Mount & Blade (2008): new screen for gold, experience, attributes, skills, companions and troops.
+- Mount & Blade: Warband: saves with captured lords among the prisoners open.
+- Arcanum: new screen for gold, experience, attributes, skills, magick and technology.
+- F.E.A.R., Extraction Point and Perseus Mandate: new screen for health, armor, slow motion, medkits and ammo.
+- WEBFISHING: tick the lures, bait, clothes, looks and titles you own.
+- Neon White: medals, gifts and best times for every level and side quest, plus missions and level rushes.
+- My Time at Sandrock: knowledge points and friendships.
+- Voidtrain: items stored on the train and at the depot.
+- The Tenants: helpers, gifts, services and sabotage, and each tenant's needs.
+- Startup Company: salary, speed and mood of every employee.
+- Bloons TD 5: medals and highest round for each map.
+- Hot Wheels Unleashed: unlock tracks.
+- Bastion: building levels.
+- Volcanoids: everything stored in your drillship, by name.
+- Gothic: critical hit chance with each kind of weapon, lockpicking and pickpocketing risk, and magic circle. Gothic II: weapon skills and magic circle.
+- Gothic 3: protection against weapons and elements.
+- Subsistence: the power and mass of each base.
+- Saloon Simulator: new screen for money, bottles, spices, storage and furniture.
+- Snow Plowing Simulator: new screen for money, calories, body temperature and vehicles.
+- Iratus: Lord of the Dead: new screen for level, mana, diggers' souls, minions and body parts.
+- Lost Ruins: new screen for gold, health, mana and items.
+- Contraband Police: new screen for money, experience, items and vehicles.
+- Encased: new screen for combonds, crafting materials, ammunition and other stacks.
+- City of Gangsters: new screen for cash, goods and the crew's actions.
+- The Alters: new screen for the resources and items in storage.
+- The Dungeon of Naheulbeuk: The Amulet of Chaos: new screen for gold, every hero's experience, points, health and astral energy, and the backpack.
+- Pacific Drive: new screen for anchor energy, fuel, car parts and tools.
+- Dungeon Siege II: new screen for the skill and power ranks of everyone in the party.
+- Rise of the Tomb Raider: new screen for experience, skill points, Byzantine coins, materials and ammo.
+- Shadow of the Tomb Raider: new screen for experience, skill points, gold pieces, materials and ammo.
+- Tomb Raider (2013): new screen for experience, skill points, salvage and ammo.
+- Divinity II: Developer's Cut: new screen for gold, experience, unspent points and attributes.
+- Divine Divinity: new screens for experience and attributes, and for the gold you carry.
 - Dark Cloud: new screen for gilda, characters, items and weapons (PlayStation 2).
 - God of War II: new screen for red orbs, health, magic and upgrades (PlayStation 2).
 - God of War (2005): new screen for red orbs, health, magic, rage and upgrades (PlayStation 2).
@@ -175,6 +217,8 @@
 - Star Wars Jedi Knight: Dark Forces II, Mysteries of the Sith, Carmageddon, X-Blades and Painkiller: Overdose: new screens.
 - Dark Envoy and Bombshell: new screens.
 - New look: dark navy panels with gold headings, square corners and the Nunito Sans typeface. The light theme follows the same style.
+- Many game screens read better: items and characters have proper names instead of internal ones, yes/no values are switches, and squeezed or stray columns are fixed. Among them are The Sims 2, Warriors All-Stars, S.T.A.L.K.E.R., Escape from Tarkov single player, Torchlight III, Slime Rancher, Tooth and Tail, Voidtrain and Valheim.
+- Warhammer 40,000: Rogue Trader saves open on their own screen again.
 - Elden Ring: change equipped weapons, ammunition, armor and talismans, and hand in the Shadow of the Erdtree bell bearings. Characters last saved on an early patch can now be given weapons, armor and Ashes of War too.
 - Dark Souls: pick which bonfires you can warp to. In Dark Souls Remastered you can also change your attuned spells.
 - Dark Souls II: Scholar of the First Sin: light any bonfire, DLC included.

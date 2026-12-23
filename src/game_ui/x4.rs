@@ -53,7 +53,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let name = cx.text("/savegame/info/player/@name").unwrap_or_default();
     let sub = cx.text("/savegame/info/save/@name").unwrap_or_default();
     hero(ui, ACCENT, if name.is_empty() { "X4: Foundations" } else { &name }, &sub, |ui| {
-        cx.tile(ui, "Credits (info line)", "/savegame/info/player/@money", ACCENT);
+        cx.tile(ui, "Credits", "/savegame/info/player/@money", ACCENT);
         if let Some(b) = cx.text("/savegame/info/game/@version") {
             fact(ui, "Game version", &b, ACCENT);
         }
@@ -77,10 +77,11 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         ui.memory_mut(|m| m.data.insert_temp(ui.id().with("x4money"), buf));
         for p in paths.iter().skip(1) {
             ui.horizontal(|ui| {
-                ui.label(p.trim_start_matches("/savegame/"));
-                cx.editor_named(ui, p, 120.0, p.trim_start_matches("/savegame/"));
+                let of = if p.contains("/faction") { tr("Your faction's account") } else { tr("Statistics") };
+                ui.label(of); // i18n-ok: translated above
+                cx.editor_named(ui, p, 120.0, of);
             });
         }
-        ui.weak(tr("Everything else (ships, stations, wares) is in the Tree."));
+        ui.weak(tr("Ships, stations and wares are in the Advanced tab."));
     });
 }

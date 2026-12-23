@@ -53,21 +53,43 @@ fn weight(c: u8) -> i32 {
 /// Guesses kept for each key byte: with little text the right one isn't always the first.
 const GUESSES: usize = 4;
 
+/// The Walsh-Hadamard transform. Twice gives the values back, times 256.
+fn hadamard(v: &mut [i64; 256]) {
+    let mut half = 128;
+    while half > 0 {
+        for block in v.chunks_exact_mut(2 * half) {
+            let (a, b) = block.split_at_mut(half);
+            for (x, y) in a.iter_mut().zip(b) {
+                (*x, *y) = (*x + *y, *x - *y);
+            }
+        }
+        half /= 2;
+    }
+}
+
 /// The likeliest bytes for each place of a key of `len` bytes, best first, with how text-like the
-/// sample is under the best ones, per character.
-fn best_key(sample: &[u16], len: usize, weights: &[i32; 256]) -> Option<(f64, Vec<Vec<u8>>)> {
+/// sample is under the best ones, per character. `weights` are the transformed character weights.
+fn best_key(sample: &[u16], len: usize, weights: &[i64; 256]) -> Option<(f64, Vec<Vec<u8>>)> {
     let mut key = Vec::with_capacity(len);
     let mut total = 0i64;
     for col in 0..len {
-        let mut counts = [0i32; 256];
+        let mut counts = [0i64; 256];
         for &s in sample[col..].iter().step_by(len) {
             if s < 256 {
                 counts[usize::from(s)] += 1;
             }
         }
-        let used: Vec<(usize, i32)> = counts.iter().enumerate().filter(|(_, c)| **c > 0).map(|(b, c)| (b, *c)).collect();
-        let mut ranked: Vec<(i64, u8)> = (0..=255u8).map(|k| (used.iter().map(|&(b, c)| i64::from(weights[b ^ usize::from(k)] * c)).sum(), k)).collect();
-        ranked.sort_unstable_by_key(|&(s, k)| (std::cmp::Reverse(s), k));
+        // The score of byte k is the sum of counts[b] * weights[b ^ k] over all b: a product once
+        // both are transformed.
+        hadamard(&mut counts);
+        for (c, w) in counts.iter_mut().zip(weights) {
+            *c *= w;
+        }
+        hadamard(&mut counts);
+        let mut ranked: Vec<(i64, u8)> = counts.iter().zip(0..=255u8).map(|(&s, k)| (s / 256, k)).collect();
+        let order = |&(s, k): &(i64, u8)| (std::cmp::Reverse(s), k);
+        ranked.select_nth_unstable_by_key(GUESSES, order);
+        ranked[..GUESSES].sort_unstable_by_key(order);
         if ranked[0].0 <= 0 {
             return None;
         }
@@ -90,9 +112,18 @@ pub fn open(d: &[u8], readable: impl Fn(&str) -> bool) -> Option<(Key, Vec<u8>)>
         Some(t) => t.encode_utf16().take(SAMPLE).collect(),
         None => d.iter().take(SAMPLE).map(|&b| b.into()).collect(),
     };
-    let mut weights = [0i32; 256];
+    let mut weights = [0i64; 256];
     for (c, w) in weights.iter_mut().enumerate() {
-        *w = weight(c as u8);
+        *w = weight(c as u8).into();
+    }
+    hadamard(&mut weights);
+    // Nearly all one byte: empty space in a binary file, not text.
+    let mut counts = [0usize; 256];
+    for &s in &sample {
+        counts[usize::from(s as u8)] += 1;
+    }
+    if counts.iter().any(|&c| c > sample.len() * 3 / 4) {
+        return None;
     }
     // Text gone through a short key still repeats bytes far more often than chance; data that
     // is packed or properly encrypted doesn't, and is left alone here.
@@ -151,6 +182,23 @@ mod tests {
 
     fn json(t: &str) -> bool {
         crate::formats::parse_json(t).is_some()
+    }
+
+    #[test]
+    fn scores_match_adding_up_the_weights() {
+        let sample: Vec<u16> = (0..4000u32).map(|i| (i.wrapping_mul(2_654_435_761) >> 21) as u16 % 200).collect();
+        let mut weights: [i64; 256] = std::array::from_fn(|c| weight(c as u8).into());
+        let mut score: Vec<(i64, u8)> = (0..=255u8).map(|k| (sample.iter().map(|&s| weights[usize::from(s as u8 ^ k)]).sum(), k)).collect();
+        score.sort_by_key(|&(s, k)| (std::cmp::Reverse(s), k));
+        let best: Vec<u8> = score[..GUESSES].iter().filter(|r| r.0 > 0).map(|r| r.1).collect();
+        hadamard(&mut weights);
+        match best_key(&sample, 1, &weights) {
+            Some((per_character, key)) => assert_eq!((per_character, key), (score[0].0 as f64 / 4000.0, vec![best])),
+            None => assert!(score[0].0 <= 0),
+        }
+        // Text gives scores above zero.
+        let text: Vec<u16> = "{\"coins\": 1250, \"name\": \"Ash\"}".repeat(9).bytes().map(|b| u16::from(b ^ 0x5A)).collect();
+        assert_eq!(best_key(&text, 1, &weights).unwrap().1[0][0], 0x5A);
     }
 
     #[test]

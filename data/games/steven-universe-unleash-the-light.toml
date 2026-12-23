@@ -25,6 +25,7 @@ rows = [
 [[tables]]
 title = "Characters, save slot 1"
 path = "/StringData/=?Key=PlayerData_Slot1/Value/characters"
+names = [["#", "Character {0}"]]
 cols = [
     ["Level", "/level"],
     ["Experience", "/xp"],
@@ -35,6 +36,7 @@ cols = [
 [[tables]]
 title = "Characters, save slot 2"
 path = "/StringData/=?Key=PlayerData_Slot2/Value/characters"
+names = [["#", "Character {0}"]]
 cols = [
     ["Level", "/level"],
     ["Experience", "/xp"],
@@ -45,6 +47,7 @@ cols = [
 [[tables]]
 title = "Characters, save slot 3"
 path = "/StringData/=?Key=PlayerData_Slot3/Value/characters"
+names = [["#", "Character {0}"]]
 cols = [
     ["Level", "/level"],
     ["Experience", "/xp"],

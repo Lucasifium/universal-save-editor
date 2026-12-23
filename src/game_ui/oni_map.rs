@@ -275,7 +275,7 @@ pub fn map_tab(ui: &mut Ui, cx: &mut GameCtx) {
     // Tools.
     ui.horizontal_wrapped(|ui| {
         for (t, label) in TOOLS {
-            if ui.selectable_label(v.tool == t, label).clicked() {
+            if ui.selectable_label(v.tool == t, crate::i18n::tr_any(label)).clicked() {
                 v.tool = t;
             }
         }

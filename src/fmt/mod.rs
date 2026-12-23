@@ -3,21 +3,30 @@
 pub mod abe;
 pub mod adventure_creator;
 pub mod alpha_prime;
+pub mod arcanum;
 pub mod arx;
 pub mod alien_shooter;
 pub mod bedrock_db;
 pub mod balatro_cards;
+pub mod bfme;
 pub mod bge;
 pub mod bladerunner;
 pub mod blood;
 pub mod brotato_names;
+pub mod bureau;
 pub mod command_conquer;
+pub mod crash_nsane;
 pub mod deadpool;
 pub mod duke_forever;
 pub mod dune2;
+pub mod evil_within2;
+pub mod fear;
+pub mod ghost_master;
 pub mod halo1;
+pub mod lost_planet3;
 pub mod manhunt;
 pub mod ninja_gaiden;
+pub mod panzers;
 pub mod pro_skater2;
 pub mod redemption;
 pub mod renegade;
@@ -90,6 +99,15 @@ pub mod saturn;
 pub mod keyed;
 pub mod khazan;
 pub mod dead_island_2;
+pub mod pacific_drive;
+pub mod ue_pieces;
+pub mod the_alters;
+pub mod encased;
+pub mod snow_plowing;
+pub mod saloon_simulator;
+pub mod lost_ruins;
+pub mod city_of_gangsters;
+pub mod naheulbeuk;
 pub mod kirikiri;
 pub mod ksp;
 pub mod acnh;
@@ -690,7 +708,11 @@ pub mod mm7;
 pub mod kbii;
 pub mod mw5;
 pub mod psychonauts2;
+pub mod divine_divinity;
+pub mod divinity2;
+pub mod tomb_raider_reboot;
 pub mod dungeon_siege;
+pub mod dungeon_siege2;
 pub mod gunfire_games;
 pub mod implode;
 pub mod phoenix_point;
@@ -1841,7 +1863,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    for (looks, parse) in [(arx::looks as fn(&[u8]) -> bool, arx::parse as fn(&[u8]) -> Result<TreeDoc, String>), (dungeon_siege::looks, dungeon_siege::parse), (darksiders2::looks, darksiders2::parse), (darksiders::looks, darksiders::parse), (bastion::looks, bastion::parse), (simpsons::looks, simpsons::parse), (wizardry8::looks, wizardry8::parse), (pirates::looks, pirates::parse), (hat_in_time::looks, hat_in_time::parse), (risen::looks, risen::parse), (risen2::looks, risen2::parse), (outer_worlds::looks, outer_worlds::parse), (fable3::looks, fable3::parse), (ruined_king::looks, ruined_king::parse), (sandrock::looks, sandrock::parse), (sudeki::looks, sudeki::parse), (arkham_asylum::looks, arkham_asylum::parse), (psychonauts::looks, psychonauts::parse), (silverfall::looks, silverfall::parse), (anachronox::looks, anachronox::parse), (far_cry2::looks, far_cry2::parse), (aquaria::looks, aquaria::parse), (galaxy_on_fire2::looks, galaxy_on_fire2::parse), (doom::looks, doom::parse), (hexen::looks, hexen::parse), (idtech4::looks, idtech4::parse), (quake::looks, quake::parse), (ittle_dew2::looks, ittle_dew2::parse), (jagged_alliance2::looks, jagged_alliance2::parse), (amid_evil::looks, amid_evil::parse), (sacred2::looks, sacred2::parse), (space_siege::looks, space_siege::parse), (lba2::looks, lba2::parse), (sinking_city::looks, sinking_city::parse), (painkiller::looks, painkiller::parse), (weird_west::looks, weird_west::parse), (lionheart::looks, lionheart::parse), (dark_sector::looks, dark_sector::parse), (forgive_me_father::looks, forgive_me_father::parse), (terminator_resistance::looks, terminator_resistance::parse), (neversoft::looks, neversoft::parse), (gunslinger::looks, gunslinger::parse), (classic_unreal::looks, classic_unreal::parse), (crysis::looks, crysis::parse), (serious_sam::looks, serious_sam::parse), (theme_hospital::looks, theme_hospital::parse), (true_crime::looks, true_crime::parse), (quake2::looks, quake2::parse), (raven::looks, raven::parse), (rtcw::looks, rtcw::parse), (sof2::looks, sof2::parse), (scrapland::looks, scrapland::parse), (shadowgrounds::looks, shadowgrounds::parse), (spaceforce::looks, spaceforce::parse), (spelunky::looks, spelunky::parse), (spelunky2::looks, spelunky2::parse), (system_shock::looks, system_shock::parse), (tomb_raider::looks, tomb_raider::parse), (gunfire_games::looks as fn(&[u8]) -> bool, gunfire_games::parse as fn(&[u8]) -> Result<TreeDoc, String>), (phoenix_point::looks, phoenix_point::parse), (pyre::looks as fn(&[u8]) -> bool, pyre::parse as fn(&[u8]) -> Result<TreeDoc, String>), (state_of_decay2::looks, state_of_decay2::parse), (dark_envoy::looks, dark_envoy::parse), (dark_forces2::looks, dark_forces2::parse), (carmageddon::looks, carmageddon::parse), (enslaved::looks, enslaved::parse), (men_of_valor::looks, men_of_valor::parse), (omikron::looks, omikron::parse), (descent3::looks, descent3::parse), (duke3d::looks, duke3d::parse), (shadow_warrior::looks, shadow_warrior::parse), (bioshock_player::looks, bioshock_player::parse), (dino_crisis2::looks, dino_crisis2::parse), (warcraft2_dos::looks, warcraft2_dos::parse), (pro_skater2::looks, pro_skater2::parse), (duke_forever::looks, duke_forever::parse), (resident_evil_4::looks, resident_evil_4::parse), (ninja_gaiden::looks, ninja_gaiden::parse), (manhunt::looks, manhunt::parse), (deadpool::looks, deadpool::parse), (renegade::looks, renegade::parse), (redemption::looks, redemption::parse), (bge::looks, bge::parse), (bladerunner::looks, bladerunner::parse), (abe::looks, abe::parse), (blood::looks, blood::parse), (thief::looks, thief::parse), (halo1::looks, halo1::parse), (mafia1::looks, mafia1::parse), (ubertools::looks, ubertools::parse), (wizardry6::looks, wizardry6::parse), (dune2::looks, dune2::parse), (alpha_prime::looks, alpha_prime::parse), (homecoming::looks, homecoming::parse), (silenthill4::looks, silenthill4::parse), (sin::looks, sin::parse), (flatout2::looks, flatout2::parse), (godfather::looks, godfather::parse), (nfs_underground::looks, nfs_underground::parse), (binary_domain::looks, binary_domain::parse), (kingpin::looks, kingpin::parse), (heretic2::looks, heretic2::parse), (gothic_world::looks, gothic_world::parse), (miasmata::looks, miasmata::parse), (x_blades::looks, x_blades::parse), (sonic_adventure_dx::looks, sonic_adventure_dx::parse), (worms_xom::looks, worms_xom::parse), (bombshell::looks, bombshell::parse), (tomb_raider_classic::looks, tomb_raider_classic::parse), (diesel::looks, diesel::parse), (fall_gaia::looks, fall_gaia::parse), (immortal_unchained::looks, immortal_unchained::parse), (gothic3::looks, gothic3::parse), (xrg::looks, xrg::parse), (disciples3::looks, disciples3::parse), (jagged_alliance_bia::looks, jagged_alliance_bia::parse), (redguard::looks, redguard::parse), (hammerwatch::looks, hammerwatch::parse), (jagged_alliance1::looks, jagged_alliance1::parse), (argonauts::looks, argonauts::parse), (dawn_of_war2::looks, dawn_of_war2::parse), (omega_quintet::looks, omega_quintet::parse), (zanzarah::looks, zanzarah::parse), (agarest::looks, agarest::parse), (dungeon_rats::looks, dungeon_rats::parse), (krondor::looks, krondor::parse), (mechcommander2::looks, mechcommander2::parse), (nostalgaia::looks, nostalgaia::parse)] {
+    for (looks, parse) in [(arx::looks as fn(&[u8]) -> bool, arx::parse as fn(&[u8]) -> Result<TreeDoc, String>), (dungeon_siege::looks, dungeon_siege::parse), (dungeon_siege2::looks, dungeon_siege2::parse), (divinity2::looks, divinity2::parse), (divine_divinity::looks, divine_divinity::parse), (divine_divinity::looks_inventory, divine_divinity::parse_inventory), (tomb_raider_reboot::looks, tomb_raider_reboot::parse), (darksiders2::looks, darksiders2::parse), (darksiders::looks, darksiders::parse), (bastion::looks, bastion::parse), (simpsons::looks, simpsons::parse), (wizardry8::looks, wizardry8::parse), (pirates::looks, pirates::parse), (hat_in_time::looks, hat_in_time::parse), (risen::looks, risen::parse), (risen2::looks, risen2::parse), (outer_worlds::looks, outer_worlds::parse), (fable3::looks, fable3::parse), (ruined_king::looks, ruined_king::parse), (sandrock::looks, sandrock::parse), (sudeki::looks, sudeki::parse), (arkham_asylum::looks, arkham_asylum::parse), (psychonauts::looks, psychonauts::parse), (silverfall::looks, silverfall::parse), (anachronox::looks, anachronox::parse), (far_cry2::looks, far_cry2::parse), (aquaria::looks, aquaria::parse), (galaxy_on_fire2::looks, galaxy_on_fire2::parse), (doom::looks, doom::parse), (hexen::looks, hexen::parse), (idtech4::looks, idtech4::parse), (quake::looks, quake::parse), (ittle_dew2::looks, ittle_dew2::parse), (jagged_alliance2::looks, jagged_alliance2::parse), (amid_evil::looks, amid_evil::parse), (sacred2::looks, sacred2::parse), (space_siege::looks, space_siege::parse), (lba2::looks, lba2::parse), (sinking_city::looks, sinking_city::parse), (painkiller::looks, painkiller::parse), (weird_west::looks, weird_west::parse), (lionheart::looks, lionheart::parse), (dark_sector::looks, dark_sector::parse), (forgive_me_father::looks, forgive_me_father::parse), (terminator_resistance::looks, terminator_resistance::parse), (neversoft::looks, neversoft::parse), (gunslinger::looks, gunslinger::parse), (classic_unreal::looks, classic_unreal::parse), (crysis::looks, crysis::parse), (serious_sam::looks, serious_sam::parse), (theme_hospital::looks, theme_hospital::parse), (true_crime::looks, true_crime::parse), (quake2::looks, quake2::parse), (raven::looks, raven::parse), (rtcw::looks, rtcw::parse), (sof2::looks, sof2::parse), (scrapland::looks, scrapland::parse), (shadowgrounds::looks, shadowgrounds::parse), (spaceforce::looks, spaceforce::parse), (spelunky::looks, spelunky::parse), (spelunky2::looks, spelunky2::parse), (system_shock::looks, system_shock::parse), (tomb_raider::looks, tomb_raider::parse), (gunfire_games::looks as fn(&[u8]) -> bool, gunfire_games::parse as fn(&[u8]) -> Result<TreeDoc, String>), (phoenix_point::looks, phoenix_point::parse), (pyre::looks as fn(&[u8]) -> bool, pyre::parse as fn(&[u8]) -> Result<TreeDoc, String>), (state_of_decay2::looks, state_of_decay2::parse), (dark_envoy::looks, dark_envoy::parse), (dark_forces2::looks, dark_forces2::parse), (carmageddon::looks, carmageddon::parse), (enslaved::looks, enslaved::parse), (men_of_valor::looks, men_of_valor::parse), (omikron::looks, omikron::parse), (descent3::looks, descent3::parse), (duke3d::looks, duke3d::parse), (shadow_warrior::looks, shadow_warrior::parse), (bioshock_player::looks, bioshock_player::parse), (dino_crisis2::looks, dino_crisis2::parse), (warcraft2_dos::looks, warcraft2_dos::parse), (pro_skater2::looks, pro_skater2::parse), (duke_forever::looks, duke_forever::parse), (resident_evil_4::looks, resident_evil_4::parse), (ninja_gaiden::looks, ninja_gaiden::parse), (manhunt::looks, manhunt::parse), (deadpool::looks, deadpool::parse), (renegade::looks, renegade::parse), (redemption::looks, redemption::parse), (bge::looks, bge::parse), (bladerunner::looks, bladerunner::parse), (abe::looks, abe::parse), (blood::looks, blood::parse), (thief::looks, thief::parse), (halo1::looks, halo1::parse), (mafia1::looks, mafia1::parse), (ubertools::looks, ubertools::parse), (wizardry6::looks, wizardry6::parse), (dune2::looks, dune2::parse), (alpha_prime::looks, alpha_prime::parse), (homecoming::looks, homecoming::parse), (silenthill4::looks, silenthill4::parse), (sin::looks, sin::parse), (flatout2::looks, flatout2::parse), (godfather::looks, godfather::parse), (nfs_underground::looks, nfs_underground::parse), (binary_domain::looks, binary_domain::parse), (kingpin::looks, kingpin::parse), (heretic2::looks, heretic2::parse), (gothic_world::looks, gothic_world::parse), (miasmata::looks, miasmata::parse), (x_blades::looks, x_blades::parse), (sonic_adventure_dx::looks, sonic_adventure_dx::parse), (worms_xom::looks, worms_xom::parse), (bombshell::looks, bombshell::parse), (tomb_raider_classic::looks, tomb_raider_classic::parse), (diesel::looks, diesel::parse), (fall_gaia::looks, fall_gaia::parse), (immortal_unchained::looks, immortal_unchained::parse), (gothic3::looks, gothic3::parse), (xrg::looks, xrg::parse), (disciples3::looks, disciples3::parse), (jagged_alliance_bia::looks, jagged_alliance_bia::parse), (redguard::looks, redguard::parse), (hammerwatch::looks, hammerwatch::parse), (jagged_alliance1::looks, jagged_alliance1::parse), (argonauts::looks, argonauts::parse), (dawn_of_war2::looks, dawn_of_war2::parse), (omega_quintet::looks, omega_quintet::parse), (zanzarah::looks, zanzarah::parse), (agarest::looks, agarest::parse), (dungeon_rats::looks, dungeon_rats::parse), (krondor::looks, krondor::parse), (mechcommander2::looks, mechcommander2::parse), (nostalgaia::looks, nostalgaia::parse), (crash_nsane::looks, crash_nsane::parse), (evil_within2::looks, evil_within2::parse), (lost_planet3::looks, lost_planet3::parse), (panzers::looks, panzers::parse), (bfme::looks, bfme::parse), (ghost_master::looks, ghost_master::parse), (bureau::looks, bureau::parse), (arcanum::looks, arcanum::parse), (fear::looks, fear::parse)] {
         if looks(d) {
             if let Ok(t) = parse(d) {
                 return Some(t);
@@ -2130,6 +2152,46 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if dead_island_2::looks(d) {
         if let Ok(t) = dead_island_2::parse(d) {
+            return Some(t);
+        }
+    }
+    if pacific_drive::looks(d) {
+        if let Ok(t) = pacific_drive::parse(d) {
+            return Some(t);
+        }
+    }
+    if naheulbeuk::looks(d) {
+        if let Ok(t) = naheulbeuk::parse(d) {
+            return Some(t);
+        }
+    }
+    if the_alters::looks(d) {
+        if let Ok(t) = the_alters::parse(d) {
+            return Some(t);
+        }
+    }
+    if city_of_gangsters::looks(d) {
+        if let Ok(t) = city_of_gangsters::parse(d) {
+            return Some(t);
+        }
+    }
+    if encased::looks(d) {
+        if let Ok(t) = encased::parse(d) {
+            return Some(t);
+        }
+    }
+    if saloon_simulator::looks(d) {
+        if let Ok(t) = saloon_simulator::parse(d) {
+            return Some(t);
+        }
+    }
+    if snow_plowing::looks(d) {
+        if let Ok(t) = snow_plowing::parse(d) {
+            return Some(t);
+        }
+    }
+    if lost_ruins::looks(d) {
+        if let Ok(t) = lost_ruins::parse(d) {
             return Some(t);
         }
     }
@@ -3365,38 +3427,10 @@ pub(crate) fn crc32_raw(mut c: u32, d: &[u8]) -> u32 {
     c
 }
 
-/// Where `needle` first appears in `hay`: `hay.windows(needle.len()).position(|w| w == needle)`,
-/// skipping eight positions at a time where the needle's first two bytes can't start.
+/// Where `needle` first appears in `hay`: `hay.windows(needle.len()).position(|w| w == needle)`, but faster.
 pub(crate) fn find_bytes(hay: &[u8], needle: &[u8]) -> Option<usize> {
-    let n = needle.len();
-    assert!(n > 0, "window size must be non-zero");
-    let last = hay.len().checked_sub(n)?;
-    let first = needle[0];
-    let second = needle.get(1).copied();
-    // A lane of `x` that is zero gets its top bit set here (other lanes may too, but no zero
-    // lane is missed).
-    let zeros = |x: u64| x.wrapping_sub(0x0101_0101_0101_0101) & !x & 0x8080_8080_8080_8080;
-    let word = |at: usize| hay.get(at..at + 8).map(|w| u64::from_le_bytes(w.try_into().unwrap()));
-    let mut i = 0;
-    while i <= last {
-        let a = word(i).map(|w| zeros(w ^ u64::from_ne_bytes([first; 8])));
-        let b = match second {
-            Some(s) => word(i + 1).map(|w| zeros(w ^ u64::from_ne_bytes([s; 8]))),
-            None => Some(u64::MAX),
-        };
-        if let (Some(a), Some(b)) = (a, b) {
-            if a & b == 0 {
-                i += 8;
-                continue;
-            }
-        }
-        let end = (i + 8).min(last + 1);
-        if let Some(j) = (i..end).find(|&j| hay[j] == first && &hay[j..j + n] == needle) {
-            return Some(j);
-        }
-        i = end;
-    }
-    None
+    assert!(!needle.is_empty(), "nothing to search for");
+    memchr::memmem::find(hay, needle)
 }
 
 #[cfg(test)]

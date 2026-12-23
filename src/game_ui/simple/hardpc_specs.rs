@@ -150,7 +150,7 @@ pub const SOM2018: Spec = Spec {
     accent: (90, 170, 90),
     kind: Some(crate::fmt::som2018::KIND),
     markers: &["/Game/Money"],
-    subtitle: tx("slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills."),
+    subtitle: tx("slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills. Each skill level takes 100 points."),
     tiles: &[(tx("Money"), "/Game/Money")],
     sections: &[
     Section { title: tx("Items"), rows: &[
@@ -161,8 +161,8 @@ pub const SOM2018: Spec = Spec {
     lists: &[],
     tables: &[
     Table { title: tx("Party"), path: "/Party", name: &[], cols: &[(tx("Level"), "/Level"), (tx("Experience"), "/Experience"), (tx("HP"), "/HP"), (tx("MP"), "/MP")], only: &[], names: &[] },
-    Table { title: tx("Weapon skills (100 per level)"), path: "/Weapons", name: &[], cols: &[(tx("Weapon level"), "/Level"), ("Randi", "/Randi"), ("Primm", "/Primm"), ("Popoi", "/Popoi")], only: &[], names: &[] },
-    Table { title: tx("Magic (100 per level)"), path: "/Magic", name: &[], cols: &[("Primm", "/Primm"), ("Popoi", "/Popoi")], only: &[], names: &[] },
+    Table { title: tx("Weapon skills"), path: "/Weapons", name: &[], cols: &[(tx("Weapon level"), "/Level"), ("Randi", "/Randi"), ("Primm", "/Primm"), ("Popoi", "/Popoi")], only: &[], names: &[] },
+    Table { title: tx("Magic"), path: "/Magic", name: &[], cols: &[("Primm", "/Primm"), ("Popoi", "/Popoi")], only: &[], names: &[] },
     ],
 };
 
@@ -437,11 +437,18 @@ pub const SPT: Spec = Spec {
     tables: &[
     Table { title: tx("Currency stacks"), path: "/characters/pmc/Inventory/items", name: &["/_tpl"], cols: &[(tx("Amount"), "/upd/StackObjectsCount")], only: &["Roubles", "Dollars", "Euros"],
         names: &[("5449016a4bdc2d6f028b456f", "Roubles"), ("5696686a4bdc2da3298b456a", "Dollars"), ("569668774bdc2da2298b4568", "Euros")] },
-    Table { title: tx("Skills"), path: "/characters/pmc/Skills/Common", name: &["/Id"], cols: &[(tx("Progress"), "/Progress")], only: &[], names: &[] },
+    Table { title: tx("Skills"), path: "/characters/pmc/Skills/Common", name: &["/Id"], cols: &[(tx("Progress"), "/Progress")], only: &[],
+        names: &[("BotReload", "Bot Reload"), ("BotSound", "Bot Sound"), ("StressResistance", "Stress Resistance"), ("AttachedLauncher", "Underbarrel Launchers"),
+            ("RecoilControl", "Recoil Control"), ("AimDrills", "Aim Drills"), ("TroubleShooting", "Troubleshooting"), ("CovertMovement", "Covert Movement"), ("MagDrills", "Mag Drills"),
+            ("ProneMovement", "Prone Movement"), ("FieldMedicine", "Field Medicine"), ("FirstAid", "First Aid"), ("LightVests", "Light Vests"), ("HeavyVests", "Heavy Vests"),
+            ("WeaponModding", "Weapon Modding"), ("AdvancedModding", "Advanced Modding"), ("NightOps", "Night Ops"), ("SilentOps", "Silent Ops"), ("WeaponTreatment", "Weapon Maintenance"),
+            ("Cleanoperations", "Clean Operations"), ("Shadowconnections", "Shadow Connections"), ("Taskperformance", "Task Performance"), ("HideoutManagement", "Hideout Management")] },
     Table { title: tx("Trader standing"), path: "/characters/pmc/TradersInfo", name: &[], cols: &[(tx("Standing"), "/standing"), (tx("Loyalty level"), "/loyaltyLevel"), (tx("Sales sum"), "/salesSum"), (tx("Unlocked"), "/unlocked")], only: &[],
         names: &[("54cb50c76803fa8b248b4571", "Prapor"), ("54cb57776803fa99248b456e", "Therapist"), ("579dc571d53a0658a154fbec", "Fence"), ("58330581ace78e27b8b10cee", "Skier"),
-            ("5935c25fb3acc3127c3d8cd9", "Peacekeeper"), ("5a7c2eca46aef81a7ca2145d", "Mechanic"), ("5ac3b934156ae10c4430e83c", "Ragman"), ("5c0647fdd443bc2504c2d371", "Jaeger")] },
-    Table { title: tx("Health"), path: "/characters/pmc/Health/BodyParts", name: &[], cols: &[(tx("Current"), "/Health/Current"), (tx("Maximum"), "/Health/Maximum")], only: &[], names: &[] },
+            ("5935c25fb3acc3127c3d8cd9", "Peacekeeper"), ("5a7c2eca46aef81a7ca2145d", "Mechanic"), ("5ac3b934156ae10c4430e83c", "Ragman"), ("5c0647fdd443bc2504c2d371", "Jaeger"),
+            ("638f541a29ffd1183d187f57", "Lightkeeper"), ("ragfair", "Flea market")] },
+    Table { title: tx("Health"), path: "/characters/pmc/Health/BodyParts", name: &[], cols: &[(tx("Current"), "/Health/Current"), (tx("Maximum"), "/Health/Maximum")], only: &[],
+        names: &[("LeftArm", "Left arm"), ("RightArm", "Right arm"), ("LeftLeg", "Left leg"), ("RightLeg", "Right leg")] },
     ],
 };
 

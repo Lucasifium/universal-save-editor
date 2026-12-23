@@ -1448,7 +1448,7 @@ pub(super) const SPACE_HAVEN: Spec = Spec {
     accent: (64, 160, 200),
     kind: Some("XML"),
     markers: &["/game/playerBank/@ca", "/game/ships", "/game/clock"],
-    subtitle: "Skills run 0 to 8 and attributes 0 to 10. A skill can only be trained up to its own limit, so raising a level here past what a crew member could reach is kept as typed",
+    subtitle: "Skills run 0 to 8 and attributes 0 to 10. A skill can only be trained up to its own limit, so raising a level here past what a crew member could reach is kept as typed.",
     tiles: &[("Credits", "/game/playerBank/@ca"), ("Day", "/game/clock/@days"), ("Hour", "/game/clock/@hours")],
     sections: &[
         Section {

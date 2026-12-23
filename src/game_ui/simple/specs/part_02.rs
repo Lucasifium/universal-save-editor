@@ -464,7 +464,7 @@ pub(super) const ORI: Spec = Spec {
                 ("Rapid Flame", "/Ability tree/Rapid Flame"),
             ],
         },
-        Section { title: "This save", rows: &[("Area", "/Save/Area"), ("Completion (%)", "/Save/Completion (%)"), ("Play time", "/Save/Play time")] },
+        Section { title: "Saved game", rows: &[("Area", "/Save/Area"), ("Completion (%)", "/Save/Completion (%)"), ("Play time", "/Save/Play time")] },
     ],
     lists: &[],
     tables: &[],
@@ -1262,7 +1262,7 @@ pub(super) const TYRANNY: Spec = Spec {
             ("Light armor", "/LightArmorSkill"), ("Heavy armor", "/HeavyArmorSkill"), ("Parry", "/ParrySkill"), ("Dodge", "/DodgeSkill"),
             ("Engagement", "/EngagementSkill"), ("Protection", "/ProtectionSkill"),
         ],
-        names: &[("Player_NewCharacter(Clone)_0", "Player character")],
+        names: &[("Player_NewCharacter(Clone)_0", "Player character"), ("Comp_Historian", "Lantry"), ("Comp_RangedMagic", "Eb")],
     }],
 };
 
@@ -1392,12 +1392,12 @@ pub(super) const WANDERING_SWORD: Spec = Spec {
     accent: (176, 64, 48),
     kind: Some("Unreal Engine save (JHSaveGame)"),
     markers: &["/Money", "/MapName"],
-    subtitle: "<n>.sav: your money; the map, mount and play time are shown for reference. Characters and items are kept in the game's own records after the save's properties and are left as they are.",
+    subtitle: "<n>.sav, one file per save. Your money and play time. Close the game first.",
     tiles: &[("Money", "/Money")],
     sections: &[Section {
-        title: "This save",
+        title: "Saved game",
         rows: &[
-            ("Money", "/Money"), ("Map", "/MapName"), ("Mount", "/SelectedMountId"),
+            ("Money", "/Money"),
             ("Play time (seconds)", "/SaveGameTime"), ("Difficulty", "/DifficultyMode"),
         ],
     }],
@@ -1607,7 +1607,7 @@ pub(super) const SLIME_RANCHER: Spec = Spec {
             name: &[],
             only: &[],
             cols: &[("Item", "/Item"), ("Count", "/Count")],
-            names: &[],
+            names: &[("#", "Inventory slot {0}")],
         },
         Table {
             title: "Ranch storage slots",
@@ -1670,7 +1670,7 @@ pub(super) const SLIME_RANCHER_2: Spec = Spec {
             name: &[],
             only: &[],
             cols: &[("Item", "/Item"), ("Count", "/Count")],
-            names: &[],
+            names: &[("#", "Inventory slot {0}")],
         },
         Table {
             title: "Silos and feeders",
@@ -1686,7 +1686,7 @@ pub(super) const SLIME_RANCHER_2: Spec = Spec {
             name: &[],
             only: &[],
             cols: &[("High Walls", "/High Walls"), ("Air Net", "/Air Net"), ("Solar Shield", "/Solar Shield"), ("Music Box", "/Music Box")],
-            names: &[],
+            names: &[("#", "Corral {0}")],
         },
         Table {
             title: "Coop upgrades",
@@ -1694,7 +1694,7 @@ pub(super) const SLIME_RANCHER_2: Spec = Spec {
             name: &[],
             only: &[],
             cols: &[("High Walls", "/High Walls"), ("Vitamizer", "/Vitamizer")],
-            names: &[],
+            names: &[("#", "Coop {0}")],
         },
         Table {
             title: "Garden upgrades",
@@ -1702,7 +1702,7 @@ pub(super) const SLIME_RANCHER_2: Spec = Spec {
             name: &[],
             only: &[],
             cols: &[("Sprinkler", "/Sprinkler"), ("Scareslime", "/Scareslime")],
-            names: &[],
+            names: &[("#", "Garden {0}")],
         },
         Table {
             title: "Silo upgrades",
@@ -1710,7 +1710,7 @@ pub(super) const SLIME_RANCHER_2: Spec = Spec {
             name: &[],
             only: &[],
             cols: &[("Storage 2", "/Storage 2"), ("Storage 3", "/Storage 3"), ("Storage 4", "/Storage 4"), ("Improved Storage Capacity", "/Improved Storage Capacity")],
-            names: &[],
+            names: &[("#", "Silo {0}")],
         },
     ],
 };

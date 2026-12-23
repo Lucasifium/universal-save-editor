@@ -3,7 +3,7 @@ tab = "Hero"
 accent = [70, 90, 120]
 kind = "Gothic II hero save"
 markers = ["/Hero/Learning points"]
-subtitle = '''The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.'''
+subtitle = '''The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points, weapon skills and items. A new fighting stance still takes a lesson from a teacher. Close the game first.'''
 tiles = [
     ["Level", "/Hero/Level"],
     ["Learning points", "/Hero/Learning points"],
@@ -24,6 +24,11 @@ rows = [
     ["Strength", "/Hero/Strength"],
     ["Dexterity", "/Hero/Dexterity"],
 ]
+
+[[lists]]
+title = "Weapon skills"
+path = "/Weapon skills"
+shape = "map"
 
 [[lists]]
 title = "Skills"

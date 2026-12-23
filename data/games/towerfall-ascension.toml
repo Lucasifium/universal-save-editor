@@ -36,6 +36,9 @@ cols = [
     ["Attempts", "/TotalAttempts"],
     ["Deaths", "/TotalDeaths"],
 ]
+names = [
+    ["#", "Tower {0}"],
+]
 
 [[tables]]
 title = "Dark World towers"
@@ -47,4 +50,7 @@ cols = [
     ["Legendary", "/CompletedLegendary"],
     ["Attempts", "/Attempts"],
     ["Deaths", "/Deaths"],
+]
+names = [
+    ["#", "Tower {0}"],
 ]

@@ -157,7 +157,13 @@ const TOOL_KINDS: [(&str, &str); 4] = [("Skill", tx("Silk skills")), ("Red", tx(
 
 /// An item's name in the game, from its id.
 pub fn item_name(id: &str) -> String {
-    SS_ITEMS.iter().find(|i| i.0 == id).map_or_else(|| id.replace('_', " "), |i| i.1.to_string())
+    SS_ITEMS.iter().find(|i| i.0 == id).map_or_else(|| spelled_item(id), |i| i.1.to_string())
+}
+
+/// An item id without its underscores and the endings the game files it under.
+fn spelled_item(id: &str) -> String {
+    let id = id.replace('_', " ").replace('&', " & ");
+    id.strip_suffix(" Item").or_else(|| id.strip_suffix(" Inv")).unwrap_or(&id).to_string()
 }
 
 /// A tool's name in the game, from its id.
@@ -364,7 +370,8 @@ mod tests {
         let new = with(&have, "Silk Grub", json!({"Amount": 1}));
         assert_eq!(new, json!([{"Data": {"Amount": 2}, "Name": "Mossberry"}, {"Data": {"Amount": 1}, "Name": "Silk Grub"}]));
         assert_eq!(item_name("Silk Grub"), "Silkeater");
-        assert_eq!(item_name("Rock_Roller Item"), "Rock Roller Item");
+        assert_eq!(item_name("Rock_Roller Item"), "Rock Roller");
+        assert_eq!(item_name("Tool Pouch&Kit Inv"), "Tool Pouch & Kit");
     }
 
     #[test]

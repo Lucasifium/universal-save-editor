@@ -10,3 +10,6 @@ path = "/m_UserSlotStates"
 cols = [
     ["Sea shards", "/m_UserState/m_PlayerMetaState/m_Currency"],
 ]
+names = [
+    ["#", "Slot {0}"],
+]
