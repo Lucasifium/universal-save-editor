@@ -1,0 +1,33 @@
+name = "Silent Hill 4: The Room"
+tab = "Saves"
+accent = [110, 60, 50]
+kind = "Silent Hill 4 save"
+markers = ["/Health"]
+subtitle = '''The sh4.sav file from the game's save folder. Health, ammo and supplies. Close the game first.'''
+
+[[tables]]
+title = "Health"
+path = "/Health"
+cols = [
+    ["Henry", "/Henry"],
+    ["Eileen", "/Eileen"],
+]
+
+[[tables]]
+title = "Ammo"
+path = "/Ammo"
+cols = [
+    ["Pistol bullets", "/Pistol bullets"],
+    ["Revolver bullets", "/Revolver bullets"],
+    ["Silver bullets", "/Silver bullets"],
+]
+
+[[tables]]
+title = "Supplies"
+path = "/Supplies"
+cols = [
+    ["Holy candles", "/Holy candles"],
+    ["Nutrition drinks", "/Nutrition drinks"],
+    ["Ampoules", "/Ampoules"],
+    ["Portable medical kits", "/Portable medical kits"],
+]

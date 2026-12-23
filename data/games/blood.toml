@@ -1,0 +1,30 @@
+name = "Blood"
+tab = "Player"
+accent = [150, 34, 34]
+kind = "Blood save"
+markers = ["/Player/Health"]
+subtitle = '''GAME0000.SAV or the like, from the game folder. Saves from the unpatched first release and from newer ports of the game can't be opened. Health, armor, ammo, weapons and items. Close the game first.'''
+tiles = [
+    ["Health", "/Player/Health"],
+    ["Body armor", "/Player/Body armor"],
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
+
+[[lists]]
+title = "Weapons"
+path = "/Weapons"
+shape = "map"
+
+[[lists]]
+title = "Inventory"
+path = "/Inventory"
+shape = "map"

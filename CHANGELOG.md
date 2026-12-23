@@ -15,6 +15,34 @@
 - Euro Truck Simulator: the odometer and fuel are shown when you pull a trailer too.
 - German Truck Simulator: money, reputation points, the truck's odometer and fuel, garages and visited cities.
 - Ultima I, II, III, IV and VIII, Albion, Might and Magic I, II and IX, Eye of the Beholder, Wolfenstein 3D with Spear of Destiny, Master of Orion (1993), Darklands, Nox, Robin Hood: The Legend of Sherwood and The Elder Scrolls: Arena: new screens.
+- Tony Hawk's Pro Skater 2 (PC): new screen for every pro's cash and stats.
+- Duke Nukem Forever: new screen for ego and ammo.
+- Resident Evil 4 (2007): new screen for pesetas, health and ammo in every slot.
+- Ninja Gaiden Sigma and Ninja Gaiden Sigma 2 (Master Collection): new screens for essence.
+- Manhunt (2003): new screen for health and the ammo carried into every scene.
+- Deadpool: new screen for Deadpool points, weapons and every upgrade.
+- Command & Conquer: Renegade: new screen for health, armor and ammo.
+- Vampire: The Masquerade - Redemption: new screen for money and each party member's experience, health, blood, humanity, strength, dexterity and stamina.
+- Beyond Good & Evil (2003): new screen for units.
+- Blade Runner (1997): new screen for chinyen, difficulty and special ammunition.
+- Oddworld: Abe's Oddysee and Abe's Exoddus: new screens for the Mudokons you rescued.
+- Blood (1997): new screen for health, armor, ammo, weapons and items.
+- Thief Gold, Thief: The Dark Project and Thief II: new screens for health, arrows, potions and bombs.
+- Halo: Combat Evolved (2003): new screen for health, shield, grenades and ammo.
+- Medal of Honor: Allied Assault and Spearhead: new screen for health, ammo and grenades.
+- American McGee's Alice: new screen for health and willpower.
+- Star Trek: Elite Force II: new screen for health and ammo.
+- Mafia (2002): new screen for health and ammo.
+- Heavy Metal: F.A.K.K. 2: new screen for health and ammo.
+- Wizardry: Bane of the Cosmic Forge: new screen for the party's experience, gold, hit points, attributes and spell points.
+- Shade: Wrath of Angels: new screen for health, daemon time, tears, sword level and ammo.
+- Dune II: new screen for credits.
+- Alpha Prime: new screen for health, oxygen, bullet time and spare ammo.
+- The Wheel of Time: new screen for health and the charges of your ter'angreal.
+- Star Trek: Deep Space Nine: The Fallen: new screen for health, ammo and hyposprays.
+- Silent Hill: Homecoming: new screen for health, healing items and spare ammo in every slot.
+- Silent Hill 4: The Room: new screen for health in every slot, and the ammo and supplies in the chest.
+- SiN and Wages of Sin: new screen for health, armor and ammo.
 - Dead Island 2: new screen for money, crafting materials, zombie parts, ammunition and weapon levels.
 - GRIME: new screen for Mass, Ardor, hunt points and Breath.
 - Car Dealer Simulator: new screen for money, reputation, bills and the condition of every car.
