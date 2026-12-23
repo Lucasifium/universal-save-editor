@@ -296,4 +296,10 @@ mod tests {
         *wrong.last_mut().unwrap() ^= 1;
         assert!(parse(&wrong).is_err());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

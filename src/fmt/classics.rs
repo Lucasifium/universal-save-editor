@@ -531,7 +531,11 @@ fn read_save(d: &[u8], outer: Option<(&[u8], super::fields::Wrap)>) -> Option<Tr
         }),
         _ => more::seal_of(key).unwrap_or(Checksum::Custom(seal_all)),
     };
-    Some(b.finish_with(kind, sums, Some(post)).with_note(crate::i18n::tx("Close the emulator first.")))
+    let mut doc = b.finish_with(kind, sums, Some(post));
+    if matches!(key, "sa2c") {
+        doc.rule(Arc::new(more::discs::Coats));
+    }
+    Some(doc.with_note(crate::i18n::tx("Close the emulator first.")))
 }
 
 fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
@@ -1021,6 +1025,8 @@ mod tests {
     /// Runs of edits, those that add or remove something included, save and read back.
     #[test]
     fn runs_of_edits_hold() {
-        crate::edit_fuzz::edits_hold("sample", &sample("dkr"), 30);
+        for (key, _) in GAMES {
+            crate::edit_fuzz::edits_hold(key, &sample(key), 12);
+        }
     }
 }
