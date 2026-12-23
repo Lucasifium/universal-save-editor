@@ -1787,8 +1787,6 @@ Crates collected
 DODO_SAVE.sav from %LOCALAPPDATA%\\DodoPeak\\Saved\\SaveGames. Coins, the highest level unlocked, and the stars and best time of every level. Close the game first.
 = DODO_SAVE.sav de %LOCALAPPDATA%\DodoPeak\Saved\SaveGames. Monedas, el nivel más alto desbloqueado, y las estrellas y el mejor tiempo de cada nivel. Cierra primero el juego.
 
-Damage to enemies
-= Daño a enemigos
 
 Deduction
 = Deducción
@@ -1802,8 +1800,6 @@ Enemies drowned
 Fullness
 = Saciedad
 
-Game screen: coins, and the kills, wins and other numbers of every worm
-= Pantalla del juego: monedas, y las bajas, victorias y demás números de cada gusano
 
 Game screen: coins, the highest level unlocked, and the stars and best time of every level
 = Pantalla del juego: monedas, el nivel más alto desbloqueado, y las estrellas y el mejor tiempo de cada nivel
@@ -1883,8 +1879,6 @@ Level 6 unlocked
 Level 7 unlocked
 = Nivel 7 desbloqueado
 
-MainData.dat from Steam\\userdata\\<account>\\200170\\remote. Coins, and the kills, wins and other numbers of every worm. Close the game first.
-= MainData.dat de Steam\userdata\<account>\200170\remote. Monedas, y las bajas, victorias y demás números de cada gusano. Cierra primero el juego.
 
 Minigun rounds
 = Munición de minigun
@@ -1907,8 +1901,6 @@ SaveData<number>.save from %USERPROFILE%\\AppData\\LocalLow\\Outright Games Ltd\
 Scanning
 = Escaneo
 
-Team kills
-= Bajas en el propio equipo
 
 Visitors
 = Visitantes
@@ -1927,8 +1919,6 @@ save<number>.txt from %USERPROFILE%\\AppData\\LocalLow\\Mediatonic\\Murder by Nu
 
 # data/games, indies 23
 
-*.fsav from Documents\\Of Orcs and Men. Experience, spent skill points and extra attributes of Arkail and Styx. Close the game first.
-= *.fsav de Documents\Of Orcs and Men. Experiencia, puntos de habilidad gastados y atributos extra de Arkail y Styx. Cierra primero el juego.
 
 *.sav from Saved Games\\Avowed. The six attributes, health, essence, the count of every stack in the bag and the quality of weapons and armor. Close the game first.
 = *.sav de Saved Games\Avowed. Los seis atributos, salud, esencia, la cantidad de cada montón de la bolsa y la calidad de armas y armaduras. Cierra primero el juego.
@@ -1957,8 +1947,6 @@ Anti-cubes
 April
 = April
 
-Arkail
-= Arkail
 
 Asphalt paved
 = Asfalto colocado
@@ -2182,8 +2170,6 @@ Game screen: company name, money, company experience, recovery coins of every ma
 Game screen: crystals, spirit and statistics
 = Pantalla del juego: cristales, espíritu y estadísticas
 
-Game screen: experience, spent skill points and extra attributes of Arkail and Styx
-= Pantalla del juego: experiencia, puntos de habilidad gastados y atributos extra de Arkail y Styx
 
 Game screen: glimmer, lightstones, erasers and health
 = Pantalla del juego: destellos, piedras de luz, gomas de borrar y salud
@@ -2456,8 +2442,6 @@ Stack overflow
 Starting credits
 = Créditos iniciales
 
-Styx
-= Styx
 
 Supply crate module
 = Módulo de cajas de suministros
@@ -2510,14 +2494,10 @@ XRP
 glSoloSave<number>.spook from %USERPROFILE%\\AppData\\LocalLow\\MrPink\\GoldenLight. Gold, golden keys, heart containers, golden amber, royal meat, lobotomizers, Halloween tickets, new game plus, kills and deaths. Close the game first.
 = glSoloSave<number>.spook de %USERPROFILE%\AppData\LocalLow\MrPink\GoldenLight. Oro, llaves doradas, contenedores de corazón, ámbar dorado, carne real, lobotomizadores, boletos de Halloween, nueva partida plus, bajas y muertes. Cierra primero el juego.
 
-gop
-= gop
 
 minit_v1.sav from %LOCALAPPDATA%\\minitGMS2\\minitSaves. Coins, extra hearts, tentacles, runs and new game plus of all three slots, and Mary's mode. Close the game first.
 = minit_v1.sav de %LOCALAPPDATA%\minitGMS2\minitSaves. Monedas, corazones extra, tentáculos, partidas y nueva partida plus de las tres ranuras, y el modo de Mary. Cierra primero el juego.
 
-orp
-= orp
 
 save-data.save from %USERPROFILE%\\AppData\\LocalLow\\<developer>\\ICS2. Money, tip box, cash registers, café rating, ability points, abilities, needs and coins. Close the game first.
 = save-data.save de %USERPROFILE%\AppData\LocalLow\<developer>\ICS2. Dinero, caja de propinas, cajas registradoras, valoración del café, puntos de habilidad, habilidades, necesidades y criptomonedas. Cierra primero el juego.

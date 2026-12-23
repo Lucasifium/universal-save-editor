@@ -1781,8 +1781,6 @@ Crates collected
 DODO_SAVE.sav from %LOCALAPPDATA%\\DodoPeak\\Saved\\SaveGames. Coins, the highest level unlocked, and the stars and best time of every level. Close the game first.
 = DODO_SAVE.sav z %LOCALAPPDATA%\DodoPeak\Saved\SaveGames. Monety, najwyższy odblokowany poziom oraz gwiazdki i najlepszy czas każdego poziomu. Najpierw zamknij grę.
 
-Damage to enemies
-= Obrażenia zadane wrogom
 
 Deduction
 = Dedukcja
@@ -1796,8 +1794,6 @@ Enemies drowned
 Fullness
 = Sytość
 
-Game screen: coins, and the kills, wins and other numbers of every worm
-= Ekran gry: monety oraz zabójstwa, zwycięstwa i inne liczby każdego robaka
 
 Game screen: coins, the highest level unlocked, and the stars and best time of every level
 = Ekran gry: monety, najwyższy odblokowany poziom oraz gwiazdki i najlepszy czas każdego poziomu
@@ -1877,8 +1873,6 @@ Level 6 unlocked
 Level 7 unlocked
 = Odblokowano poziom 7
 
-MainData.dat from Steam\\userdata\\<account>\\200170\\remote. Coins, and the kills, wins and other numbers of every worm. Close the game first.
-= MainData.dat z Steam\userdata\<account>\200170\remote. Monety oraz zabójstwa, zwycięstwa i inne liczby każdego robaka. Najpierw zamknij grę.
 
 Minigun rounds
 = Amunicja do miniguna
@@ -1901,8 +1895,6 @@ SaveData<number>.save from %USERPROFILE%\\AppData\\LocalLow\\Outright Games Ltd\
 Scanning
 = Skanowanie
 
-Team kills
-= Zabici z drużyny
 
 Visitors
 = Goście
@@ -1921,8 +1913,6 @@ save<number>.txt from %USERPROFILE%\\AppData\\LocalLow\\Mediatonic\\Murder by Nu
 
 # data/games, indies 23
 
-*.fsav from Documents\\Of Orcs and Men. Experience, spent skill points and extra attributes of Arkail and Styx. Close the game first.
-= *.fsav z Documents\Of Orcs and Men. Doświadczenie, wydane punkty umiejętności i dodatkowe atrybuty Arkaila i Styksa. Najpierw zamknij grę.
 
 *.sav from Saved Games\\Avowed. The six attributes, health, essence, the count of every stack in the bag and the quality of weapons and armor. Close the game first.
 = *.sav z Saved Games\Avowed. Sześć atrybutów, zdrowie, esencja, liczba każdego stosu w torbie oraz jakość broni i pancerzy. Najpierw zamknij grę.
@@ -1951,8 +1941,6 @@ Anti-cubes
 April
 = April
 
-Arkail
-= Arkail
 
 Asphalt paved
 = Położony asfalt
@@ -2176,8 +2164,6 @@ Game screen: company name, money, company experience, recovery coins of every ma
 Game screen: crystals, spirit and statistics
 = Ekran gry: kryształy, duch i statystyki
 
-Game screen: experience, spent skill points and extra attributes of Arkail and Styx
-= Ekran gry: doświadczenie, wydane punkty umiejętności i dodatkowe atrybuty Arkaila i Styksa
 
 Game screen: glimmer, lightstones, erasers and health
 = Ekran gry: migotki, kamienie światła, gumki i zdrowie
@@ -2450,8 +2436,6 @@ Stack overflow
 Starting credits
 = Kredyty na start
 
-Styx
-= Styx
 
 Supply crate module
 = Moduł skrzyń z zaopatrzeniem
@@ -2504,14 +2488,10 @@ XRP
 glSoloSave<number>.spook from %USERPROFILE%\\AppData\\LocalLow\\MrPink\\GoldenLight. Gold, golden keys, heart containers, golden amber, royal meat, lobotomizers, Halloween tickets, new game plus, kills and deaths. Close the game first.
 = glSoloSave<number>.spook z %USERPROFILE%\AppData\LocalLow\MrPink\GoldenLight. Złoto, złote klucze, pojemniki serca, złoty bursztyn, królewskie mięso, lobotomizery, bilety halloweenowe, nowa gra plus, zabójstwa i śmierci. Najpierw zamknij grę.
 
-gop
-= gop
 
 minit_v1.sav from %LOCALAPPDATA%\\minitGMS2\\minitSaves. Coins, extra hearts, tentacles, runs and new game plus of all three slots, and Mary's mode. Close the game first.
 = minit_v1.sav z %LOCALAPPDATA%\minitGMS2\minitSaves. Monety, dodatkowe serca, macki, podejścia i nowa gra plus we wszystkich trzech miejscach zapisu oraz tryb Mary. Najpierw zamknij grę.
 
-orp
-= orp
 
 save-data.save from %USERPROFILE%\\AppData\\LocalLow\\<developer>\\ICS2. Money, tip box, cash registers, café rating, ability points, abilities, needs and coins. Close the game first.
 = save-data.save z %USERPROFILE%\AppData\LocalLow\<developer>\ICS2. Pieniądze, słoik na napiwki, kasy, ocena kafejki, punkty zdolności, zdolności, potrzeby i kryptowaluty. Najpierw zamknij grę.

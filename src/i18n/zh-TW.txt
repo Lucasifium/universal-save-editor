@@ -1781,8 +1781,6 @@ Crates collected
 DODO_SAVE.sav from %LOCALAPPDATA%\\DodoPeak\\Saved\\SaveGames. Coins, the highest level unlocked, and the stars and best time of every level. Close the game first.
 = %LOCALAPPDATA%\DodoPeak\Saved\SaveGames 中的 DODO_SAVE.sav。金幣、已解鎖的最高關卡，以及每關的星星和最佳時間。請先關閉遊戲。
 
-Damage to enemies
-= 對敵傷害
 
 Deduction
 = 推理
@@ -1796,8 +1794,6 @@ Enemies drowned
 Fullness
 = 飽足度
 
-Game screen: coins, and the kills, wins and other numbers of every worm
-= 遊戲畫面：金幣，以及每隻蟲蟲的擊殺、勝利和其他數據
 
 Game screen: coins, the highest level unlocked, and the stars and best time of every level
 = 遊戲畫面：金幣、已解鎖的最高關卡，以及每關的星星和最佳時間
@@ -1877,8 +1873,6 @@ Level 6 unlocked
 Level 7 unlocked
 = 已解鎖關卡 7
 
-MainData.dat from Steam\\userdata\\<account>\\200170\\remote. Coins, and the kills, wins and other numbers of every worm. Close the game first.
-= Steam\userdata\<account>\200170\remote 中的 MainData.dat。金幣，以及每隻蟲蟲的擊殺、勝利和其他數據。請先關閉遊戲。
 
 Minigun rounds
 = 轉管機槍彈藥
@@ -1901,8 +1895,6 @@ SaveData<number>.save from %USERPROFILE%\\AppData\\LocalLow\\Outright Games Ltd\
 Scanning
 = 掃描
 
-Team kills
-= 擊殺隊友
 
 Visitors
 = 訪客
@@ -1921,8 +1913,6 @@ save<number>.txt from %USERPROFILE%\\AppData\\LocalLow\\Mediatonic\\Murder by Nu
 
 # data/games, indies 23
 
-*.fsav from Documents\\Of Orcs and Men. Experience, spent skill points and extra attributes of Arkail and Styx. Close the game first.
-= Documents\Of Orcs and Men 中的 *.fsav。Arkail 和 Styx 的經驗、已用技能點和額外屬性。請先關閉遊戲。
 
 *.sav from Saved Games\\Avowed. The six attributes, health, essence, the count of every stack in the bag and the quality of weapons and armor. Close the game first.
 = Saved Games\Avowed 中的 *.sav。六項屬性、生命值、精華、背包中每組物品的數量，以及武器和護甲的品質。請先關閉遊戲。
@@ -1951,8 +1941,6 @@ Anti-cubes
 April
 = 艾普莉
 
-Arkail
-= Arkail
 
 Asphalt paved
 = 鋪設的瀝青
@@ -2176,8 +2164,6 @@ Game screen: company name, money, company experience, recovery coins of every ma
 Game screen: crystals, spirit and statistics
 = 遊戲畫面：水晶、靈力和統計資料
 
-Game screen: experience, spent skill points and extra attributes of Arkail and Styx
-= 遊戲畫面：Arkail 和 Styx 的經驗、已用技能點和額外屬性
 
 Game screen: glimmer, lightstones, erasers and health
 = 遊戲畫面：微光、光石、橡皮擦和生命值
@@ -2450,8 +2436,6 @@ Stack overflow
 Starting credits
 = 初始點數
 
-Styx
-= Styx
 
 Supply crate module
 = 補給箱模組
@@ -2504,14 +2488,10 @@ XRP
 glSoloSave<number>.spook from %USERPROFILE%\\AppData\\LocalLow\\MrPink\\GoldenLight. Gold, golden keys, heart containers, golden amber, royal meat, lobotomizers, Halloween tickets, new game plus, kills and deaths. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\MrPink\GoldenLight 中的 glSoloSave<number>.spook。金幣、金鑰匙、心之容器、金琥珀、皇家肉、腦葉切除器、萬聖節票券、新遊戲+、擊殺數和死亡數。請先關閉遊戲。
 
-gop
-= gop
 
 minit_v1.sav from %LOCALAPPDATA%\\minitGMS2\\minitSaves. Coins, extra hearts, tentacles, runs and new game plus of all three slots, and Mary's mode. Close the game first.
 = %LOCALAPPDATA%\minitGMS2\minitSaves 中的 minit_v1.sav。三個存檔欄位的硬幣、額外紅心、觸手、輪次和新遊戲+，以及瑪麗模式。請先關閉遊戲。
 
-orp
-= orp
 
 save-data.save from %USERPROFILE%\\AppData\\LocalLow\\<developer>\\ICS2. Money, tip box, cash registers, café rating, ability points, abilities, needs and coins. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\<developer>\ICS2 中的 save-data.save。金錢、小費箱、收銀機、網咖評分、能力點、能力、需求和加密貨幣。請先關閉遊戲。

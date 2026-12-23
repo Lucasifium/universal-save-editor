@@ -1781,8 +1781,6 @@ Crates collected
 DODO_SAVE.sav from %LOCALAPPDATA%\\DodoPeak\\Saved\\SaveGames. Coins, the highest level unlocked, and the stars and best time of every level. Close the game first.
 = %LOCALAPPDATA%\DodoPeak\Saved\SaveGames의 DODO_SAVE.sav. 코인, 해금한 최고 레벨, 그리고 모든 레벨의 별과 최고 기록. 먼저 게임을 종료하세요.
 
-Damage to enemies
-= 적에게 준 피해
 
 Deduction
 = 추리
@@ -1796,8 +1794,6 @@ Enemies drowned
 Fullness
 = 포만감
 
-Game screen: coins, and the kills, wins and other numbers of every worm
-= 게임 화면: 코인, 그리고 모든 지렁이의 처치 수, 승리 수와 그 밖의 기록
 
 Game screen: coins, the highest level unlocked, and the stars and best time of every level
 = 게임 화면: 코인, 해금한 최고 레벨, 그리고 모든 레벨의 별과 최고 기록
@@ -1877,8 +1873,6 @@ Level 6 unlocked
 Level 7 unlocked
 = 레벨 7 해금
 
-MainData.dat from Steam\\userdata\\<account>\\200170\\remote. Coins, and the kills, wins and other numbers of every worm. Close the game first.
-= Steam\userdata\<account>\200170\remote의 MainData.dat. 코인, 그리고 모든 지렁이의 처치 수, 승리 수와 그 밖의 기록. 먼저 게임을 종료하세요.
 
 Minigun rounds
 = 미니건 탄약
@@ -1901,8 +1895,6 @@ SaveData<number>.save from %USERPROFILE%\\AppData\\LocalLow\\Outright Games Ltd\
 Scanning
 = 스캔
 
-Team kills
-= 아군 처치
 
 Visitors
 = 방문객
@@ -1921,8 +1913,6 @@ save<number>.txt from %USERPROFILE%\\AppData\\LocalLow\\Mediatonic\\Murder by Nu
 
 # data/games, indies 23
 
-*.fsav from Documents\\Of Orcs and Men. Experience, spent skill points and extra attributes of Arkail and Styx. Close the game first.
-= Documents\Of Orcs and Men의 *.fsav. Arkail과 Styx의 경험치, 사용한 스킬 포인트, 추가 능력치. 먼저 게임을 종료하세요.
 
 *.sav from Saved Games\\Avowed. The six attributes, health, essence, the count of every stack in the bag and the quality of weapons and armor. Close the game first.
 = Saved Games\Avowed의 *.sav. 여섯 가지 능력치, 체력, 정수, 가방 속 각 묶음의 개수, 무기와 방어구의 품질. 먼저 게임을 종료하세요.
@@ -1951,8 +1941,6 @@ Anti-cubes
 April
 = 에이프릴
 
-Arkail
-= Arkail
 
 Asphalt paved
 = 포장한 아스팔트
@@ -2176,8 +2164,6 @@ Game screen: company name, money, company experience, recovery coins of every ma
 Game screen: crystals, spirit and statistics
 = 게임 화면: 수정, 영혼, 통계
 
-Game screen: experience, spent skill points and extra attributes of Arkail and Styx
-= 게임 화면: Arkail과 Styx의 경험치, 사용한 스킬 포인트, 추가 능력치
 
 Game screen: glimmer, lightstones, erasers and health
 = 게임 화면: 글리머, 빛의 돌, 지우개, 체력
@@ -2450,8 +2436,6 @@ Stack overflow
 Starting credits
 = 시작 크레딧
 
-Styx
-= Styx
 
 Supply crate module
 = 보급 상자 모듈
@@ -2504,14 +2488,10 @@ XRP
 glSoloSave<number>.spook from %USERPROFILE%\\AppData\\LocalLow\\MrPink\\GoldenLight. Gold, golden keys, heart containers, golden amber, royal meat, lobotomizers, Halloween tickets, new game plus, kills and deaths. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\MrPink\GoldenLight의 glSoloSave<number>.spook. 골드, 황금 열쇠, 하트 그릇, 황금 호박, 왕실 고기, 로보토마이저, 할로윈 티켓, 새 게임 플러스, 처치 수, 사망 수. 먼저 게임을 종료하세요.
 
-gop
-= gop
 
 minit_v1.sav from %LOCALAPPDATA%\\minitGMS2\\minitSaves. Coins, extra hearts, tentacles, runs and new game plus of all three slots, and Mary's mode. Close the game first.
 = %LOCALAPPDATA%\minitGMS2\minitSaves의 minit_v1.sav. 세 슬롯의 동전, 추가 하트, 촉수, 플레이 횟수, 새 게임 플러스와 메리 모드. 먼저 게임을 종료하세요.
 
-orp
-= orp
 
 save-data.save from %USERPROFILE%\\AppData\\LocalLow\\<developer>\\ICS2. Money, tip box, cash registers, café rating, ability points, abilities, needs and coins. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\<developer>\ICS2의 save-data.save. 돈, 팁 상자, 계산대, 카페 평점, 능력 포인트, 능력, 욕구, 코인. 먼저 게임을 종료하세요.

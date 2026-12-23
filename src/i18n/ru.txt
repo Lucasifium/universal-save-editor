@@ -1781,8 +1781,6 @@ Crates collected
 DODO_SAVE.sav from %LOCALAPPDATA%\\DodoPeak\\Saved\\SaveGames. Coins, the highest level unlocked, and the stars and best time of every level. Close the game first.
 = DODO_SAVE.sav из %LOCALAPPDATA%\DodoPeak\Saved\SaveGames. Монеты, самый высокий открытый уровень, а также звёзды и лучшее время каждого уровня. Сначала закройте игру.
 
-Damage to enemies
-= Урон врагам
 
 Deduction
 = Дедукция
@@ -1796,8 +1794,6 @@ Enemies drowned
 Fullness
 = Сытость
 
-Game screen: coins, and the kills, wins and other numbers of every worm
-= Экран игры: монеты, а также убийства, победы и другие показатели каждого червяка
 
 Game screen: coins, the highest level unlocked, and the stars and best time of every level
 = Экран игры: монеты, самый высокий открытый уровень, а также звёзды и лучшее время каждого уровня
@@ -1877,8 +1873,6 @@ Level 6 unlocked
 Level 7 unlocked
 = Уровень 7 открыт
 
-MainData.dat from Steam\\userdata\\<account>\\200170\\remote. Coins, and the kills, wins and other numbers of every worm. Close the game first.
-= MainData.dat из Steam\userdata\<account>\200170\remote. Монеты, а также убийства, победы и другие показатели каждого червяка. Сначала закройте игру.
 
 Minigun rounds
 = Патроны для минигана
@@ -1901,8 +1895,6 @@ SaveData<number>.save from %USERPROFILE%\\AppData\\LocalLow\\Outright Games Ltd\
 Scanning
 = Сканирование
 
-Team kills
-= Убито своих
 
 Visitors
 = Гости
@@ -1921,8 +1913,6 @@ save<number>.txt from %USERPROFILE%\\AppData\\LocalLow\\Mediatonic\\Murder by Nu
 
 # data/games, indies 23
 
-*.fsav from Documents\\Of Orcs and Men. Experience, spent skill points and extra attributes of Arkail and Styx. Close the game first.
-= *.fsav из Documents\Of Orcs and Men. Опыт, потраченные очки навыков и дополнительные характеристики Аркаила и Стикса. Сначала закройте игру.
 
 *.sav from Saved Games\\Avowed. The six attributes, health, essence, the count of every stack in the bag and the quality of weapons and armor. Close the game first.
 = *.sav из Saved Games\Avowed. Шесть характеристик, здоровье, эссенция, количество каждого предмета в сумке и качество оружия и брони. Сначала закройте игру.
@@ -1951,8 +1941,6 @@ Anti-cubes
 April
 = Эйприл
 
-Arkail
-= Аркаил
 
 Asphalt paved
 = Уложено асфальта
@@ -2176,8 +2164,6 @@ Game screen: company name, money, company experience, recovery coins of every ma
 Game screen: crystals, spirit and statistics
 = Экран игры: кристаллы, дух и статистика
 
-Game screen: experience, spent skill points and extra attributes of Arkail and Styx
-= Экран игры: опыт, потраченные очки навыков и дополнительные характеристики Аркаила и Стикса
 
 Game screen: glimmer, lightstones, erasers and health
 = Экран игры: отблески, камни света, ластики и здоровье
@@ -2450,8 +2436,6 @@ Stack overflow
 Starting credits
 = Начальные кредиты
 
-Styx
-= Стикс
 
 Supply crate module
 = Модуль ящиков снабжения
@@ -2504,14 +2488,10 @@ XRP
 glSoloSave<number>.spook from %USERPROFILE%\\AppData\\LocalLow\\MrPink\\GoldenLight. Gold, golden keys, heart containers, golden amber, royal meat, lobotomizers, Halloween tickets, new game plus, kills and deaths. Close the game first.
 = glSoloSave<number>.spook из %USERPROFILE%\AppData\LocalLow\MrPink\GoldenLight. Золото, золотые ключи, контейнеры сердец, золотой янтарь, королевское мясо, лоботомайзеры, билеты Хэллоуина, новая игра плюс, убийства и смерти. Сначала закройте игру.
 
-gop
-= gop
 
 minit_v1.sav from %LOCALAPPDATA%\\minitGMS2\\minitSaves. Coins, extra hearts, tentacles, runs and new game plus of all three slots, and Mary's mode. Close the game first.
 = minit_v1.sav из %LOCALAPPDATA%\minitGMS2\minitSaves. Монеты, дополнительные сердца, щупальца, забеги и новая игра плюс всех трёх ячеек, а также режим Мэри. Сначала закройте игру.
 
-orp
-= orp
 
 save-data.save from %USERPROFILE%\\AppData\\LocalLow\\<developer>\\ICS2. Money, tip box, cash registers, café rating, ability points, abilities, needs and coins. Close the game first.
 = save-data.save из %USERPROFILE%\AppData\LocalLow\<developer>\ICS2. Деньги, коробка для чаевых, кассы, рейтинг кафе, очки способностей, способности, потребности и криптовалюта. Сначала закройте игру.

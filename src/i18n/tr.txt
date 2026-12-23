@@ -1787,8 +1787,6 @@ Crates collected
 DODO_SAVE.sav from %LOCALAPPDATA%\\DodoPeak\\Saved\\SaveGames. Coins, the highest level unlocked, and the stars and best time of every level. Close the game first.
 = %LOCALAPPDATA%\DodoPeak\Saved\SaveGames içindeki DODO_SAVE.sav. Altınlar, açılan en yüksek bölüm ve her bölümün yıldızları ile en iyi süresi. Önce oyunu kapat.
 
-Damage to enemies
-= Düşmana verilen hasar
 
 Deduction
 = Çıkarım
@@ -1802,8 +1800,6 @@ Enemies drowned
 Fullness
 = Tokluk
 
-Game screen: coins, and the kills, wins and other numbers of every worm
-= Oyun ekranı: altınlar ve her solucanın öldürme, galibiyet ve diğer sayıları
 
 Game screen: coins, the highest level unlocked, and the stars and best time of every level
 = Oyun ekranı: altınlar, açılan en yüksek bölüm ve her bölümün yıldızları ile en iyi süresi
@@ -1883,8 +1879,6 @@ Level 6 unlocked
 Level 7 unlocked
 = Bölüm 7 açıldı
 
-MainData.dat from Steam\\userdata\\<account>\\200170\\remote. Coins, and the kills, wins and other numbers of every worm. Close the game first.
-= Steam\userdata\<account>\200170\remote içindeki MainData.dat. Altınlar ve her solucanın öldürme, galibiyet ve diğer sayıları. Önce oyunu kapat.
 
 Minigun rounds
 = Minigun mermisi
@@ -1907,8 +1901,6 @@ SaveData<number>.save from %USERPROFILE%\\AppData\\LocalLow\\Outright Games Ltd\
 Scanning
 = Tarama
 
-Team kills
-= Takım arkadaşı öldürme
 
 Visitors
 = Ziyaretçiler
@@ -1927,8 +1919,6 @@ save<number>.txt from %USERPROFILE%\\AppData\\LocalLow\\Mediatonic\\Murder by Nu
 
 # data/games, indies 23
 
-*.fsav from Documents\\Of Orcs and Men. Experience, spent skill points and extra attributes of Arkail and Styx. Close the game first.
-= Documents\Of Orcs and Men içindeki *.fsav. Arkail ve Styx'in deneyimi, harcanan yetenek puanları ve ek nitelikleri. Önce oyunu kapat.
 
 *.sav from Saved Games\\Avowed. The six attributes, health, essence, the count of every stack in the bag and the quality of weapons and armor. Close the game first.
 = Saved Games\Avowed içindeki *.sav. Altı nitelik, sağlık, öz, çantadaki her yığının sayısı ve silah ile zırhların kalitesi. Önce oyunu kapat.
@@ -1957,8 +1947,6 @@ Anti-cubes
 April
 = April
 
-Arkail
-= Arkail
 
 Asphalt paved
 = Dökülen asfalt
@@ -2182,8 +2170,6 @@ Game screen: company name, money, company experience, recovery coins of every ma
 Game screen: crystals, spirit and statistics
 = Oyun ekranı: kristaller, ruh ve istatistikler
 
-Game screen: experience, spent skill points and extra attributes of Arkail and Styx
-= Oyun ekranı: Arkail ve Styx'in deneyimi, harcanan yetenek puanları ve ek nitelikleri
 
 Game screen: glimmer, lightstones, erasers and health
 = Oyun ekranı: ışıltı, ışık taşları, silgiler ve sağlık
@@ -2456,8 +2442,6 @@ Stack overflow
 Starting credits
 = Başlangıç kredisi
 
-Styx
-= Styx
 
 Supply crate module
 = Erzak sandığı modülü
@@ -2510,14 +2494,10 @@ XRP
 glSoloSave<number>.spook from %USERPROFILE%\\AppData\\LocalLow\\MrPink\\GoldenLight. Gold, golden keys, heart containers, golden amber, royal meat, lobotomizers, Halloween tickets, new game plus, kills and deaths. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\MrPink\GoldenLight içindeki glSoloSave<number>.spook. Altın, altın anahtarlar, kalp kapları, altın kehribar, kraliyet eti, lobotomi aletleri, Cadılar Bayramı biletleri, yeni oyun artı, öldürmeler ve ölümler. Önce oyunu kapat.
 
-gop
-= gop
 
 minit_v1.sav from %LOCALAPPDATA%\\minitGMS2\\minitSaves. Coins, extra hearts, tentacles, runs and new game plus of all three slots, and Mary's mode. Close the game first.
 = %LOCALAPPDATA%\minitGMS2\minitSaves içindeki minit_v1.sav. Üç kayıt yuvasının paraları, ek kalpleri, dokunaçları, denemeleri ve yeni oyun artı ayarı ile Mary modu. Önce oyunu kapat.
 
-orp
-= orp
 
 save-data.save from %USERPROFILE%\\AppData\\LocalLow\\<developer>\\ICS2. Money, tip box, cash registers, café rating, ability points, abilities, needs and coins. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\<developer>\ICS2 içindeki save-data.save. Para, bahşiş kutusu, yazar kasalar, kafe puanı, yetenek puanları, yetenekler, ihtiyaçlar ve kripto paralar. Önce oyunu kapat.
