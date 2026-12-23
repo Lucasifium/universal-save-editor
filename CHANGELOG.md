@@ -11,6 +11,7 @@
 - Sniper Ghost Warrior 3: new screen for money, crafting parts, skill points, skills and the stash.
 - Sniper: Ghost Warrior 2: new screen for health, ammo, grenades and medkits.
 - Prey (2017): new screen for health, psi points, oxygen, items, crafting materials and weapons, Mooncrash included.
+- Master of Magic, Might and Magic: World of Xeen, Sid Meier's Colonization, SimCity 2000, Imperialism II, Escape Velocity Nova and Star Wars: TIE Fighter: new screens.
 - Suikoden I & II HD Remaster: changes to characters, gear and bags can be saved again instead of being refused.
 - OpenXcom: bases can be renamed and soldiers moved from one base to another.
 - Depth Hunter 2: the profile's checksum is written again after a change.

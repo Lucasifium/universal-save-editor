@@ -55141,6 +55141,227 @@ Chaingun rounds
 Shurikens
 = Shurikeny
 
+# Classic PC games
+
+A .SC2 file from the CITIES folder. Money, taxes, demand, department funding and ordinances. Close the game first.
+= Plik .SC2 z folderu CITIES. Pieniądze, podatki, popyt, finansowanie wydziałów i rozporządzenia. Najpierw zamknij grę.
+
+A .TFR pilot file from the game's folder. Rank, secret order, score, battles, simulator missions and kills. Close the game first.
+= Plik pilota .TFR z folderu gry. Stopień, tajny zakon, wynik, bitwy, misje w symulatorze i zestrzelenia. Najpierw zamknij grę.
+
+A .plt pilot file from the Pilots folder (Windows version). Credits, combat rating, upgrades, licenses and ammunition. Plug-ins can give outfits other names. Close the game first.
+= Plik pilota .plt z folderu Pilots (wersja Windows). Kredyty, ocena bojowa, ulepszenia, licencje i amunicja. Wtyczki mogą nadawać wyposażeniu inne nazwy. Najpierw zamknij grę.
+
+A COLONY00.SAV to COLONY09.SAV file from the game's folder. Gold, the tax rate, the king's army, boycotts, and the goods and buildings of your colonies. Close the game first.
+= Plik od COLONY00.SAV do COLONY09.SAV z folderu gry. Złoto, stawka podatku, armia króla, bojkoty oraz towary i budynki twoich kolonii. Najpierw zamknij grę.
+
+A DARK or XEEN .SAV file from the game's folder, from Clouds of Xeen, Darkside of Xeen or both as World of Xeen. Gold, gems, food, and each character's level, attributes and things. Close the game first.
+= Plik .SAV DARK lub XEEN z folderu gry, z Clouds of Xeen, Darkside of Xeen lub obu jako World of Xeen. Złoto, klejnoty, żywność oraz poziom, atrybuty i przedmioty każdej postaci. Najpierw zamknij grę.
+
+A SAVE1.GAM to SAVE9.GAM file from the game's folder. Your wizard's gold, mana, fame, retorts and spells, and the people of your cities. Close the game first.
+= Plik od SAVE1.GAM do SAVE9.GAM z folderu gry. Złoto, mana, sława, zdolności i zaklęcia twojego czarodzieja oraz ludność twoich miast. Najpierw zamknij grę.
+
+A slot0.imp file from the game's folder. Your treasury and warehouse, and the money of the other great powers. Close the game first.
+= Plik slot0.imp z folderu gry. Twój skarbiec i magazyn oraz pieniądze innych mocarstw. Najpierw zamknij grę.
+
+Arcane spells
+= Zaklęcia tajemne
+
+Armory
+= Zbrojownia
+
+Boycotted
+= Bojkotowane
+
+Boycotts
+= Bojkoty
+
+Bridges
+= Mosty
+
+Captures
+= Przejęcia
+
+Casting skill points
+= Punkty umiejętności czarowania
+
+Cavalry
+= Kawaleria
+
+Chaos spells
+= Zaklęcia chaosu
+
+Church
+= Kościół
+
+Cigars
+= Cygara
+
+Coats
+= Płaszcze
+
+Colleges
+= Uczelnie
+
+Combat rating
+= Ocena bojowa
+
+Combat simulator
+= Symulator walki
+
+Commercial
+= Handel
+
+Conditions
+= Stany
+
+Craft lost
+= Utracone maszyny
+
+Crosses
+= Krzyże
+
+Crosses for the next immigrant
+= Krzyże do następnego imigranta
+
+Cursed
+= Przeklęte
+
+Custom House
+= Urząd celny
+
+Death spells
+= Zaklęcia śmierci
+
+Demand
+= Popyt
+
+Devices
+= Urządzenia
+
+Diseased
+= Choroba
+
+Docks
+= Doki
+
+Eradicated
+= Unicestwienie
+
+Finished goods
+= Wyroby gotowe
+
+Flight record
+= Dziennik lotów
+
+Funding (%)
+= Finansowanie (%)
+
+Furs
+= Futra
+
+Game screen: credits, combat rating, ship upgrades, licenses and ammunition
+= Ekran gry: kredyty, ocena bojowa, ulepszenia statku, licencje i amunicja
+
+Game screen: gold, gems, food, the bank, and each character's level, experience, attributes, conditions and items
+= Ekran gry: złoto, klejnoty, żywność, bank oraz poziom, doświadczenie, atrybuty, stany i przedmioty każdej postaci
+
+Game screen: gold, mana, fame, casting skill, retorts, every spell by name and the population of your cities
+= Ekran gry: złoto, mana, sława, umiejętność czarowania, zdolności, wszystkie zaklęcia z nazwami i ludność twoich miast
+
+Game screen: gold, tax rate, the king's army, boycotts, and the goods and buildings of every colony
+= Ekran gry: złoto, stawka podatku, armia króla, bojkoty oraz towary i budynki każdej kolonii
+
+Game screen: money, every good in the warehouse and the money of the other great powers
+= Ekran gry: pieniądze, wszystkie towary w magazynie i pieniądze innych mocarstw
+
+Game screen: money, tax rates, demand, department funding, ordinances and difficulty
+= Ekran gry: pieniądze, stawki podatkowe, popyt, finansowanie wydziałów, rozporządzenia i poziom trudności
+
+Game screen: rank, secret order, status, score, battle progress, combat simulator missions and kills
+= Ekran gry: stopień, tajny zakon, status, wynik, postęp bitew, misje w symulatorze walki i zestrzelenia
+
+Gems in the bank
+= Klejnoty w banku
+
+Highways
+= Autostrady
+
+In force
+= Obowiązuje
+
+Insane
+= Obłęd
+
+Kills by craft
+= Zestrzelenia według typu
+
+King's army
+= Armia króla
+
+Lasers fired
+= Wystrzelone lasery
+
+Lasers hit
+= Trafienia laserem
+
+Life spells
+= Zaklęcia życia
+
+Lumber
+= Drewno
+
+Men-O-War
+= Okręty wojenne
+
+Missions flown
+= Odbyte misje
+
+Money of the other powers
+= Pieniądze innych mocarstw
+
+Muskets
+= Muszkiety
+
+Nature spells
+= Zaklęcia natury
+
+No disasters
+= Bez katastrof
+
+Ordinances
+= Rozporządzenia
+
+Paralyzed
+= Paraliż
+
+Picked
+= Wybrane
+
+Poisoned
+= Zatrucie
+
+Police
+= Policja
+
+Rail
+= Kolej
+
+Raw goods
+= Surowce
+
+Regulars
+= Regularna piechota
+
+Residential
+= Mieszkania
+
+Retorts
+= Zdolności
+
+Roads
+= Drogi
+
 BOF4-<NN>.DAT (one file per slot) from the game's folder. Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag. Close the game first.
 = BOF4-<NN>.DAT (jeden plik na slot) z folderu gry. Zenny, poziom, doświadczenie, HP, AP i cechy każdej postaci oraz przedmioty, broń, pancerze i akcesoria w torbie. Najpierw zamknij grę.
 
@@ -55224,6 +55445,51 @@ Mind Magic
 
 Schools
 = Szkoły
+
+Secret Order
+= Tajny Zakon
+
+Sex
+= Płeć
+
+Sorcery spells
+= Zaklęcia czarnoksięstwa
+
+Stables
+= Stajnie
+
+Stoned
+= Skamienienie
+
+Subway
+= Metro
+
+Tax per citizen
+= Podatek na mieszkańca
+
+Tax rates
+= Stawki podatkowe
+
+Tour of duty
+= Służba
+
+Town buildings
+= Budynki miejskie
+
+Tunnels
+= Tunele
+
+Unconscious
+= Nieprzytomność
+
+Warheads fired
+= Wystrzelone głowice
+
+Warheads hit
+= Trafienia głowicami
+
+Workshops
+= Warsztaty
 
 Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4
 = Documents\My Games\Ghostlight Ltd\Way of the Samurai 4

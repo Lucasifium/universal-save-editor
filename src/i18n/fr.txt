@@ -55181,6 +55181,227 @@ Chaingun rounds
 Shurikens
 = Shurikens
 
+# Classic PC games
+
+A .SC2 file from the CITIES folder. Money, taxes, demand, department funding and ordinances. Close the game first.
+= Un fichier .SC2 du dossier CITIES. Argent, impôts, demande, financement des services et arrêtés. Fermez d'abord le jeu.
+
+A .TFR pilot file from the game's folder. Rank, secret order, score, battles, simulator missions and kills. Close the game first.
+= Un fichier de pilote .TFR du dossier du jeu. Grade, ordre secret, score, batailles, missions du simulateur et éliminations. Fermez d'abord le jeu.
+
+A .plt pilot file from the Pilots folder (Windows version). Credits, combat rating, upgrades, licenses and ammunition. Plug-ins can give outfits other names. Close the game first.
+= Un fichier de pilote .plt du dossier Pilots (version Windows). Crédits, cote de combat, améliorations, licences et munitions. Des extensions peuvent donner d'autres noms aux équipements. Fermez d'abord le jeu.
+
+A COLONY00.SAV to COLONY09.SAV file from the game's folder. Gold, the tax rate, the king's army, boycotts, and the goods and buildings of your colonies. Close the game first.
+= Un fichier COLONY00.SAV à COLONY09.SAV du dossier du jeu. Or, taux d'imposition, armée du roi, boycotts, et les marchandises et bâtiments de vos colonies. Fermez d'abord le jeu.
+
+A DARK or XEEN .SAV file from the game's folder, from Clouds of Xeen, Darkside of Xeen or both as World of Xeen. Gold, gems, food, and each character's level, attributes and things. Close the game first.
+= Un fichier .SAV DARK ou XEEN du dossier du jeu, de Clouds of Xeen, Darkside of Xeen ou des deux réunis dans World of Xeen. Or, gemmes, nourriture, et le niveau, les attributs et les objets de chaque personnage. Fermez d'abord le jeu.
+
+A SAVE1.GAM to SAVE9.GAM file from the game's folder. Your wizard's gold, mana, fame, retorts and spells, and the people of your cities. Close the game first.
+= Un fichier SAVE1.GAM à SAVE9.GAM du dossier du jeu. L'or, le mana, la renommée, les aptitudes et les sorts de votre magicien, et la population de vos villes. Fermez d'abord le jeu.
+
+A slot0.imp file from the game's folder. Your treasury and warehouse, and the money of the other great powers. Close the game first.
+= Un fichier slot0.imp du dossier du jeu. Votre trésor et votre entrepôt, et l'argent des autres grandes puissances. Fermez d'abord le jeu.
+
+Arcane spells
+= Sorts des arcanes
+
+Armory
+= Armurerie
+
+Boycotted
+= Boycotté
+
+Boycotts
+= Boycotts
+
+Bridges
+= Ponts
+
+Captures
+= Captures
+
+Casting skill points
+= Points de compétence magique
+
+Cavalry
+= Cavalerie
+
+Chaos spells
+= Sorts du chaos
+
+Church
+= Église
+
+Cigars
+= Cigares
+
+Coats
+= Manteaux
+
+Colleges
+= Universités
+
+Combat rating
+= Cote de combat
+
+Combat simulator
+= Simulateur de combat
+
+Commercial
+= Commerces
+
+Conditions
+= États
+
+Craft lost
+= Vaisseaux perdus
+
+Crosses
+= Croix
+
+Crosses for the next immigrant
+= Croix pour le prochain immigrant
+
+Cursed
+= Maudit
+
+Custom House
+= Douane
+
+Death spells
+= Sorts de mort
+
+Demand
+= Demande
+
+Devices
+= Dispositifs
+
+Diseased
+= Malade
+
+Docks
+= Quais
+
+Eradicated
+= Éradiqué
+
+Finished goods
+= Produits finis
+
+Flight record
+= Carnet de vol
+
+Funding (%)
+= Financement (%)
+
+Furs
+= Fourrures
+
+Game screen: credits, combat rating, ship upgrades, licenses and ammunition
+= Écran de jeu : crédits, cote de combat, améliorations du vaisseau, licences et munitions
+
+Game screen: gold, gems, food, the bank, and each character's level, experience, attributes, conditions and items
+= Écran de jeu : or, gemmes, nourriture, la banque, et le niveau, l'expérience, les attributs, les états et les objets de chaque personnage
+
+Game screen: gold, mana, fame, casting skill, retorts, every spell by name and the population of your cities
+= Écran de jeu : or, mana, renommée, compétence magique, aptitudes, chaque sort par son nom et la population de vos villes
+
+Game screen: gold, tax rate, the king's army, boycotts, and the goods and buildings of every colony
+= Écran de jeu : or, taux d'imposition, armée du roi, boycotts, et les marchandises et bâtiments de chaque colonie
+
+Game screen: money, every good in the warehouse and the money of the other great powers
+= Écran de jeu : argent, toutes les marchandises de l'entrepôt et l'argent des autres grandes puissances
+
+Game screen: money, tax rates, demand, department funding, ordinances and difficulty
+= Écran de jeu : argent, taux d'imposition, demande, financement des services, arrêtés et difficulté
+
+Game screen: rank, secret order, status, score, battle progress, combat simulator missions and kills
+= Écran de jeu : grade, ordre secret, statut, score, progression des batailles, missions du simulateur de combat et éliminations
+
+Gems in the bank
+= Gemmes à la banque
+
+Highways
+= Autoroutes
+
+In force
+= En vigueur
+
+Insane
+= Fou
+
+Kills by craft
+= Éliminations par type de vaisseau
+
+King's army
+= Armée du roi
+
+Lasers fired
+= Lasers tirés
+
+Lasers hit
+= Lasers au but
+
+Life spells
+= Sorts de vie
+
+Lumber
+= Bois de construction
+
+Men-O-War
+= Vaisseaux de guerre
+
+Missions flown
+= Missions effectuées
+
+Money of the other powers
+= Argent des autres puissances
+
+Muskets
+= Mousquets
+
+Nature spells
+= Sorts de la nature
+
+No disasters
+= Aucune catastrophe
+
+Ordinances
+= Arrêtés
+
+Paralyzed
+= Paralysé
+
+Picked
+= Choisi
+
+Poisoned
+= Empoisonné
+
+Police
+= Police
+
+Rail
+= Voies ferrées
+
+Raw goods
+= Matières premières
+
+Regulars
+= Infanterie régulière
+
+Residential
+= Résidentiel
+
+Retorts
+= Aptitudes
+
+Roads
+= Routes
+
 BOF4-<NN>.DAT (one file per slot) from the game's folder. Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag. Close the game first.
 = BOF4-<NN>.DAT (un fichier par emplacement) dans le dossier du jeu. Zenny, niveau, expérience, PV, PA et caractéristiques de chaque personnage, ainsi que les objets, armes, armures et accessoires du sac. Fermez d'abord le jeu.
 
@@ -55264,6 +55485,51 @@ Mind Magic
 
 Schools
 = Écoles
+
+Secret Order
+= Ordre secret
+
+Sex
+= Sexe
+
+Sorcery spells
+= Sorts de sorcellerie
+
+Stables
+= Écuries
+
+Stoned
+= Pétrifié
+
+Subway
+= Métro
+
+Tax per citizen
+= Impôt par citoyen
+
+Tax rates
+= Taux d'imposition
+
+Tour of duty
+= Tour de service
+
+Town buildings
+= Bâtiments de la ville
+
+Tunnels
+= Tunnels
+
+Unconscious
+= Inconscient
+
+Warheads fired
+= Ogives tirées
+
+Warheads hit
+= Ogives au but
+
+Workshops
+= Ateliers
 
 Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4
 = Documents\My Games\Ghostlight Ltd\Way of the Samurai 4

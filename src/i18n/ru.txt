@@ -55138,6 +55138,227 @@ Chaingun rounds
 Shurikens
 = Сюрикены
 
+# Classic PC games
+
+A .SC2 file from the CITIES folder. Money, taxes, demand, department funding and ordinances. Close the game first.
+= Файл .SC2 из папки CITIES. Деньги, налоги, спрос, финансирование служб и указы. Сначала закройте игру.
+
+A .TFR pilot file from the game's folder. Rank, secret order, score, battles, simulator missions and kills. Close the game first.
+= Файл пилота .TFR из папки игры. Звание, тайный орден, счёт, сражения, задания симулятора и сбитые корабли. Сначала закройте игру.
+
+A .plt pilot file from the Pilots folder (Windows version). Credits, combat rating, upgrades, licenses and ammunition. Plug-ins can give outfits other names. Close the game first.
+= Файл пилота .plt из папки Pilots (версия для Windows). Кредиты, боевой рейтинг, улучшения, лицензии и боеприпасы. Плагины могут давать снаряжению другие названия. Сначала закройте игру.
+
+A COLONY00.SAV to COLONY09.SAV file from the game's folder. Gold, the tax rate, the king's army, boycotts, and the goods and buildings of your colonies. Close the game first.
+= Файл от COLONY00.SAV до COLONY09.SAV из папки игры. Золото, ставка налога, армия короля, бойкоты, а также товары и здания ваших колоний. Сначала закройте игру.
+
+A DARK or XEEN .SAV file from the game's folder, from Clouds of Xeen, Darkside of Xeen or both as World of Xeen. Gold, gems, food, and each character's level, attributes and things. Close the game first.
+= Файл .SAV DARK или XEEN из папки игры: Clouds of Xeen, Darkside of Xeen или обе вместе как World of Xeen. Золото, самоцветы, еда, а также уровень, характеристики и вещи каждого персонажа. Сначала закройте игру.
+
+A SAVE1.GAM to SAVE9.GAM file from the game's folder. Your wizard's gold, mana, fame, retorts and spells, and the people of your cities. Close the game first.
+= Файл от SAVE1.GAM до SAVE9.GAM из папки игры. Золото, мана, слава, особенности и заклинания вашего волшебника и население ваших городов. Сначала закройте игру.
+
+A slot0.imp file from the game's folder. Your treasury and warehouse, and the money of the other great powers. Close the game first.
+= Файл slot0.imp из папки игры. Ваша казна и склад, а также деньги других великих держав. Сначала закройте игру.
+
+Arcane spells
+= Заклинания тайной магии
+
+Armory
+= Оружейная
+
+Boycotted
+= Под бойкотом
+
+Boycotts
+= Бойкоты
+
+Bridges
+= Мосты
+
+Captures
+= Захваты
+
+Casting skill points
+= Очки навыка колдовства
+
+Cavalry
+= Кавалерия
+
+Chaos spells
+= Заклинания хаоса
+
+Church
+= Церковь
+
+Cigars
+= Сигары
+
+Coats
+= Пальто
+
+Colleges
+= Колледжи
+
+Combat rating
+= Боевой рейтинг
+
+Combat simulator
+= Боевой симулятор
+
+Commercial
+= Коммерция
+
+Conditions
+= Состояния
+
+Craft lost
+= Потеряно кораблей
+
+Crosses
+= Кресты
+
+Crosses for the next immigrant
+= Кресты до следующего иммигранта
+
+Cursed
+= Проклято
+
+Custom House
+= Таможня
+
+Death spells
+= Заклинания смерти
+
+Demand
+= Спрос
+
+Devices
+= Устройства
+
+Diseased
+= Болезнь
+
+Docks
+= Доки
+
+Eradicated
+= Уничтожен
+
+Finished goods
+= Готовые товары
+
+Flight record
+= Лётная книжка
+
+Funding (%)
+= Финансирование (%)
+
+Furs
+= Меха
+
+Game screen: credits, combat rating, ship upgrades, licenses and ammunition
+= Экран игры: кредиты, боевой рейтинг, улучшения корабля, лицензии и боеприпасы
+
+Game screen: gold, gems, food, the bank, and each character's level, experience, attributes, conditions and items
+= Экран игры: золото, самоцветы, еда, банк, а также уровень, опыт, характеристики, состояния и предметы каждого персонажа
+
+Game screen: gold, mana, fame, casting skill, retorts, every spell by name and the population of your cities
+= Экран игры: золото, мана, слава, навык колдовства, особенности, все заклинания по названиям и население ваших городов
+
+Game screen: gold, tax rate, the king's army, boycotts, and the goods and buildings of every colony
+= Экран игры: золото, ставка налога, армия короля, бойкоты, а также товары и здания каждой колонии
+
+Game screen: money, every good in the warehouse and the money of the other great powers
+= Экран игры: деньги, все товары на складе и деньги других великих держав
+
+Game screen: money, tax rates, demand, department funding, ordinances and difficulty
+= Экран игры: деньги, налоговые ставки, спрос, финансирование служб, указы и сложность
+
+Game screen: rank, secret order, status, score, battle progress, combat simulator missions and kills
+= Экран игры: звание, тайный орден, статус, счёт, ход сражений, задания боевого симулятора и сбитые корабли
+
+Gems in the bank
+= Самоцветы в банке
+
+Highways
+= Автомагистрали
+
+In force
+= Действует
+
+Insane
+= Безумие
+
+Kills by craft
+= Сбито по типам кораблей
+
+King's army
+= Армия короля
+
+Lasers fired
+= Выстрелов из лазера
+
+Lasers hit
+= Попаданий из лазера
+
+Life spells
+= Заклинания жизни
+
+Lumber
+= Пиломатериалы
+
+Men-O-War
+= Военные корабли
+
+Missions flown
+= Выполнено вылетов
+
+Money of the other powers
+= Деньги других держав
+
+Muskets
+= Мушкеты
+
+Nature spells
+= Заклинания природы
+
+No disasters
+= Без бедствий
+
+Ordinances
+= Указы
+
+Paralyzed
+= Паралич
+
+Picked
+= Выбрано
+
+Poisoned
+= Отравление
+
+Police
+= Полиция
+
+Rail
+= Железные дороги
+
+Raw goods
+= Сырьё
+
+Regulars
+= Регулярная пехота
+
+Residential
+= Жильё
+
+Retorts
+= Особенности
+
+Roads
+= Дороги
+
 BOF4-<NN>.DAT (one file per slot) from the game's folder. Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag. Close the game first.
 = BOF4-<NN>.DAT (один файл на слот) из папки игры. Зенни, уровень, опыт, HP, AP и характеристики каждого персонажа, а также предметы, оружие, броня и аксессуары в сумке. Сначала закройте игру.
 
@@ -55221,6 +55442,51 @@ Mind Magic
 
 Schools
 = Школы
+
+Secret Order
+= Тайный орден
+
+Sex
+= Пол
+
+Sorcery spells
+= Заклинания волшебства
+
+Stables
+= Конюшни
+
+Stoned
+= Окаменение
+
+Subway
+= Метро
+
+Tax per citizen
+= Налог на жителя
+
+Tax rates
+= Налоговые ставки
+
+Tour of duty
+= Служба
+
+Town buildings
+= Городские здания
+
+Tunnels
+= Тоннели
+
+Unconscious
+= Без сознания
+
+Warheads fired
+= Выпущено боеголовок
+
+Warheads hit
+= Попаданий боеголовками
+
+Workshops
+= Мастерские
 
 Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4
 = Documents\My Games\Ghostlight Ltd\Way of the Samurai 4
