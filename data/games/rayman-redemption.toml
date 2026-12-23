@@ -1,0 +1,18 @@
+name = "Rayman Redemption"
+tab = "Rayman"
+accent = [140, 70, 200]
+kind = "GameMaker data"
+markers = ["/tings", "/healthmax", "/betillaupgrade"]
+subtitle = '''rayrede1.txt to rayrede3.txt from %LOCALAPPDATA%\RaymanRedemption, one file per slot. Tings, lives and health. Close the game first.'''
+tiles = [
+    ["Tings", "/tings"],
+    ["Lives", "/lives"],
+]
+
+[[sections]]
+title = "Rayman"
+rows = [
+    ["Tings", "/tings"],
+    ["Lives", "/lives"],
+    ["Health", "/healthmax"],
+]

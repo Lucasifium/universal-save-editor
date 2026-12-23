@@ -1,0 +1,33 @@
+name = "SILENT HILL f"
+tab = "Hinako"
+accent = [170, 50, 50]
+kind = "SILENT HILL f save"
+markers = ["/Hinako"]
+subtitle = '''SaveSlot*.sav from %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>. Faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings. Close the game first.'''
+tiles = [["Faith", "/Hinako/Faith"], ["Health upgrades", "/Hinako/Health upgrades"], ["Stamina upgrades", "/Hinako/Stamina upgrades"], ["Sanity upgrades", "/Hinako/Sanity upgrades"]]
+
+[[sections]]
+title = "Hinako"
+rows = [
+    ["Faith", "/Hinako/Faith"],
+    ["Health upgrades", "/Hinako/Health upgrades"],
+    ["Stamina upgrades", "/Hinako/Stamina upgrades"],
+    ["Sanity upgrades", "/Hinako/Sanity upgrades"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons in the fog"
+name = ["/Weapon"]
+cols = [["Durability", "/Durability"]]
+
+[[tables]]
+title = "Dark Shrine weapons"
+path = "/Weapons in the Dark Shrine"
+name = ["/Weapon"]
+cols = [["Durability", "/Durability"]]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

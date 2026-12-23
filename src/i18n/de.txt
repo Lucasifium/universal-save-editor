@@ -63600,6 +63600,115 @@ Emblems
 Lisa
 = Lisa
 
+# Disney Epic Mickey: Rebrushed
+
+Slot<n>_AutoSave<n>.sav, one set of files per slot. E-tickets, health, paint, thinner, guardians and sketches. Close the game first.
+= Slot<n>_AutoSave<n>.sav, ein Satz Dateien je Speicherplatz. E-Tickets, Gesundheit, Farbe, Verdünner, Wächter und Skizzen. Spiel vorher schließen.
+Game screen: e-tickets, health, paint, thinner, guardians and sketches
+= Spielansicht: E-Tickets, Gesundheit, Farbe, Verdünner, Wächter und Skizzen
+E-tickets
+= E-Tickets
+Thinner
+= Verdünner
+Guardians
+= Wächter
+Anvil sketches
+= Amboss-Skizzen
+TV sketches
+= Fernseher-Skizzen
+Watch sketches
+= Uhr-Skizzen
+What Mickey can hold
+= So viel kann Micky tragen
+
+# Carnivores 2
+
+trophy00.sav to trophy05.sav in the game's folder, one file per hunter. Points. Close the game first.
+= trophy00.sav bis trophy05.sav im Spielordner, eine Datei je Jäger. Punkte. Spiel vorher schließen.
+Game screen: points
+= Spielansicht: Punkte
+Shots
+= Schüsse
+
+# Thief (2014)
+
+Thief<slot>C.sav, the last checkpoint of the slot, or another Thief<slot> file next to it. Only supplies you have already found are listed. Gold, focus points, arrows, food and poppies. Close the game first.
+= Thief<slot>C.sav, der letzte Kontrollpunkt des Speicherplatzes, oder eine andere Thief<slot>-Datei daneben. Aufgeführt sind nur Vorräte, die du schon gefunden hast. Gold, Fokuspunkte, Pfeile, Nahrung und Mohnblumen. Spiel vorher schließen.
+Game screen: gold, focus points, arrows, food and poppies
+= Spielansicht: Gold, Fokuspunkte, Pfeile, Nahrung und Mohnblumen
+Focus points
+= Fokuspunkte
+Sawtooth arrows
+= Sägezahnpfeile
+Blunt arrows
+= Stumpfe Pfeile
+Blast arrows
+= Sprengpfeile
+Choke arrows
+= Würgepfeile
+Poppies
+= Mohnblumen
+
+Mickey
+= Micky
+
+# Agents of Mayhem
+
+aom_save.sf_pc, one file for the whole game. Cash, intel, dark matter and tech. Close the game first.
+= aom_save.sf_pc, eine Datei für das ganze Spiel. Geld, Informationen, Dunkle Materie und Technik. Spiel vorher schließen.
+Game screen: cash, intel, dark matter and tech
+= Spielansicht: Geld, Informationen, Dunkle Materie und Technik
+Agency
+= Agentur
+Dark matter cores
+= Dunkle-Materie-Kerne
+Dark matter shards
+= Dunkle-Materie-Splitter
+Common tech
+= Gewöhnliche Technik
+Rare tech A
+= Seltene Technik A
+Rare tech B
+= Seltene Technik B
+Rare tech C
+= Seltene Technik C
+
+# Grand Theft Auto 2
+
+plyslot0.svg to plyslot7.svg in the player folder, one file per player. Cash, lives, multiplier, health and ammo. Close the game first.
+= plyslot0.svg bis plyslot7.svg im Ordner player, eine Datei je Spieler. Geld, Leben, Multiplikator, Gesundheit und Munition. Spiel vorher schließen.
+Game screen: cash, lives, multiplier, health and ammo
+= Spielansicht: Geld, Leben, Multiplikator, Gesundheit und Munition
+Multiplier
+= Multiplikator
+Electro gun
+= Elektrogewehr
+Electro baton
+= Elektroschlagstock
+Silenced machine gun
+= Schallgedämpftes Maschinengewehr
+Dual pistols
+= Doppelpistolen
+
+# Worms 3D
+
+SaveGame.xom from the game's Data folder. Weapons, maps, challenges and voices. Close the game first.
+= SaveGame.xom aus dem Ordner Data des Spiels. Waffen, Karten, Herausforderungen und Stimmen. Spiel vorher schließen.
+Game screen: weapons, maps, challenges and voices
+= Spielansicht: Waffen, Karten, Herausforderungen und Stimmen
+Gravestones
+= Grabsteine
+Wormapedia
+= Wormapedia
+Fortapedia
+= Fortapedia
+
+# Worms Forts: Under Siege
+
+SaveGame.xom from the game's Data folder. Weapons, missions, maps, hats and flags. Close the game first.
+= SaveGame.xom aus dem Ordner Data des Spiels. Waffen, Missionen, Karten, Hüte und Flaggen. Spiel vorher schließen.
+Game screen: weapons, missions, maps, hats and flags
+= Spielansicht: Waffen, Missionen, Karten, Hüte und Flaggen
 Opened
 = Offen
 
@@ -63717,6 +63826,14 @@ Tower
 Defensive
 = Defensive
 
+# Rayman Redemption
+
+rayrede1.txt to rayrede3.txt from %LOCALAPPDATA%\\RaymanRedemption, one file per slot. Tings, lives and health. Close the game first.
+= rayrede1.txt bis rayrede3.txt aus %LOCALAPPDATA%\RaymanRedemption, eine Datei je Spielstand. Tings, Leben und Gesundheit. Spiel vorher schließen.
+Game screen: tings, lives and health
+= Spielansicht: Tings, Leben und Gesundheit
+Rayman
+= Rayman
 save.<n> from %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item. Close the game first.
 = save.<n> aus %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, die Vorräte der Saftbar, Level, Erfahrung, Mana, Karma und Grundwerte jeder Figur sowie die Werte jedes Gegenstands. Schließe zuerst das Spiel.
 
@@ -64019,3 +64136,81 @@ This save fits more than one game:
 
 These games keep their saves the same way. Pick the one you play.
 = Diese Spiele speichern auf die gleiche Weise. Wähle das, das du spielst.
+
+*.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
+= *.sav aus Documents\My Games\Amnesia Rebirth\Main\<user>. Die Menge von allem, was Tasi bei sich trägt: Streichholzheftchen, Öl, Laudanum und der Rest. Schließe zuerst das Spiel.
+
+Game screen: the amount of everything Tasi carries: matchbooks, oil, laudanum and the rest
+= Spielansicht: die Menge von allem, was Tasi bei sich trägt: Streichholzheftchen, Öl, Laudanum und der Rest
+
+*.sav from Documents\My Games\Amnesia The Bunker\Main\<user>. Health, generator fuel, and the amount of everything in your bag, ammunition included. Close the game first.
+= *.sav aus Documents\My Games\Amnesia The Bunker\Main\<user>. Gesundheit, Treibstoff des Generators und die Menge von allem in deiner Tasche, auch der Munition. Schließe zuerst das Spiel.
+
+Game screen: health, generator fuel, and the amount of everything in your bag, ammunition included
+= Spielansicht: Gesundheit, Treibstoff des Generators und die Menge von allem in deiner Tasche, auch der Munition
+
+SaveGameData_*.sav from %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Energy, crafting resources, loaded ammo, and every stack in your inventory and storage. Close the game first.
+= SaveGameData_*.sav aus %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Energie, Herstellungsmaterial, geladene Munition und jeder Stapel in Inventar und Lager. Schließe zuerst das Spiel.
+
+Game screen: energy, crafting resources, loaded ammo, and every stack in your inventory and storage
+= Spielansicht: Energie, Herstellungsmaterial, geladene Munition und jeder Stapel in Inventar und Lager
+
+AutoSave*.ism from %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Health, the pills taken, and ammo for every weapon. Close the game first.
+= AutoSave*.ism aus %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Gesundheit, die eingenommenen Pillen und Munition für jede Waffe. Schließe zuerst das Spiel.
+
+Game screen: health, the pills taken, and ammo for every weapon
+= Spielansicht: Gesundheit, die eingenommenen Pillen und Munition für jede Waffe
+
+SaveSlot*.sav from %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>. Faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings. Close the game first.
+= SaveSlot*.sav aus %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>. Glaube, die Verbesserungen für Gesundheit, Ausdauer und Verstand, Haltbarkeit der Waffen, Heilmittel und Opfergaben. Schließe zuerst das Spiel.
+
+Game screen: faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings
+= Spielansicht: Glaube, die Verbesserungen für Gesundheit, Ausdauer und Verstand, Haltbarkeit der Waffen, Heilmittel und Opfergaben
+
+Henri
+= Henri
+
+Hinako
+= Hinako
+
+Generator fuel
+= Treibstoff des Generators
+
+Chemicals or metal scraps (1)
+= Chemikalien oder Metallreste (1)
+
+Chemicals or metal scraps (2)
+= Chemikalien oder Metallreste (2)
+
+Health pills
+= Gesundheitspillen
+
+Stamina pills
+= Ausdauerpillen
+
+Speed pills
+= Tempopillen
+
+Stealth pills
+= Schleichpillen
+
+Loaded pistol rounds
+= Geladene Pistolenkugeln
+
+Loaded shotgun shells
+= Geladene Schrotpatronen
+
+Loaded flares
+= Geladene Leuchtkugeln
+
+Flashlight charge
+= Ladung der Taschenlampe
+
+Stamina upgrades
+= Ausdauer-Verbesserungen
+
+Sanity upgrades
+= Verstand-Verbesserungen
+
+Dark Shrine weapons
+= Waffen im Dunklen Schrein

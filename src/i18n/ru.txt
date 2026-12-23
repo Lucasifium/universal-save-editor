@@ -63667,6 +63667,115 @@ Emblems
 Lisa
 = Лиза
 
+# Disney Epic Mickey: Rebrushed
+
+Slot<n>_AutoSave<n>.sav, one set of files per slot. E-tickets, health, paint, thinner, guardians and sketches. Close the game first.
+= Slot<n>_AutoSave<n>.sav, отдельный набор файлов на каждый слот. E-билеты, здоровье, краска, растворитель, хранители и эскизы. Сначала закройте игру.
+Game screen: e-tickets, health, paint, thinner, guardians and sketches
+= Экран игры: e-билеты, здоровье, краска, растворитель, хранители и эскизы
+E-tickets
+= E-билеты
+Thinner
+= Растворитель
+Guardians
+= Хранители
+Anvil sketches
+= Эскизы наковальни
+TV sketches
+= Эскизы телевизора
+Watch sketches
+= Эскизы часов
+What Mickey can hold
+= Сколько может нести Микки
+
+# Carnivores 2
+
+trophy00.sav to trophy05.sav in the game's folder, one file per hunter. Points. Close the game first.
+= Файлы от trophy00.sav до trophy05.sav в папке игры, по одному на охотника. Очки. Сначала закройте игру.
+Game screen: points
+= Экран игры: очки
+Shots
+= Выстрелы
+
+# Thief (2014)
+
+Thief<slot>C.sav, the last checkpoint of the slot, or another Thief<slot> file next to it. Only supplies you have already found are listed. Gold, focus points, arrows, food and poppies. Close the game first.
+= Thief<slot>C.sav, последняя контрольная точка слота, или другой файл Thief<slot> рядом. Показаны только уже найденные припасы. Золото, очки концентрации, стрелы, еда и маки. Сначала закройте игру.
+Game screen: gold, focus points, arrows, food and poppies
+= Экран игры: золото, очки концентрации, стрелы, еда и маки
+Focus points
+= Очки концентрации
+Sawtooth arrows
+= Зазубренные стрелы
+Blunt arrows
+= Тупые стрелы
+Blast arrows
+= Взрывные стрелы
+Choke arrows
+= Удушающие стрелы
+Poppies
+= Маки
+
+Mickey
+= Микки
+
+# Agents of Mayhem
+
+aom_save.sf_pc, one file for the whole game. Cash, intel, dark matter and tech. Close the game first.
+= aom_save.sf_pc, один файл на всю игру. Деньги, сведения, тёмная материя и технологии. Сначала закройте игру.
+Game screen: cash, intel, dark matter and tech
+= Экран игры: деньги, сведения, тёмная материя и технологии
+Agency
+= Агентство
+Dark matter cores
+= Ядра тёмной материи
+Dark matter shards
+= Осколки тёмной материи
+Common tech
+= Обычные технологии
+Rare tech A
+= Редкие технологии A
+Rare tech B
+= Редкие технологии B
+Rare tech C
+= Редкие технологии C
+
+# Grand Theft Auto 2
+
+plyslot0.svg to plyslot7.svg in the player folder, one file per player. Cash, lives, multiplier, health and ammo. Close the game first.
+= От plyslot0.svg до plyslot7.svg в папке player, отдельный файл на каждого игрока. Деньги, жизни, множитель, здоровье и боеприпасы. Сначала закройте игру.
+Game screen: cash, lives, multiplier, health and ammo
+= Экран игры: деньги, жизни, множитель, здоровье и боеприпасы
+Multiplier
+= Множитель
+Electro gun
+= Электропушка
+Electro baton
+= Электродубинка
+Silenced machine gun
+= Пулемёт с глушителем
+Dual pistols
+= Парные пистолеты
+
+# Worms 3D
+
+SaveGame.xom from the game's Data folder. Weapons, maps, challenges and voices. Close the game first.
+= SaveGame.xom из папки Data игры. Оружие, карты, испытания и голоса. Сначала закройте игру.
+Game screen: weapons, maps, challenges and voices
+= Экран игры: оружие, карты, испытания и голоса
+Gravestones
+= Надгробия
+Wormapedia
+= Wormapedia
+Fortapedia
+= Fortapedia
+
+# Worms Forts: Under Siege
+
+SaveGame.xom from the game's Data folder. Weapons, missions, maps, hats and flags. Close the game first.
+= SaveGame.xom из папки Data игры. Оружие, миссии, карты, шляпы и флаги. Сначала закройте игру.
+Game screen: weapons, missions, maps, hats and flags
+= Экран игры: оружие, миссии, карты, шляпы и флаги
 Opened
 = Доступно
 
@@ -63784,6 +63893,14 @@ Tower
 Defensive
 = Защита
 
+# Rayman Redemption
+
+rayrede1.txt to rayrede3.txt from %LOCALAPPDATA%\\RaymanRedemption, one file per slot. Tings, lives and health. Close the game first.
+= От rayrede1.txt до rayrede3.txt из %LOCALAPPDATA%\RaymanRedemption, по файлу на слот. Tings, жизни и здоровье. Сначала закройте игру.
+Game screen: tings, lives and health
+= Экран игры: Tings, жизни и здоровье
+Rayman
+= Рэйман
 save.<n> from %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item. Close the game first.
 = save.<n> из %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, запасы сок-бара, уровень, опыт, мана, карма и базовые характеристики каждого персонажа, а также характеристики каждого предмета. Сначала закройте игру.
 
@@ -64086,3 +64203,81 @@ This save fits more than one game:
 
 These games keep their saves the same way. Pick the one you play.
 = Эти игры хранят сохранения одинаково. Выберите ту, в которую играете.
+
+*.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
+= *.sav из Documents\My Games\Amnesia Rebirth\Main\<user>. Количество всего, что несёт Таси: спички, масло, лауданум и остальное. Сначала закройте игру.
+
+Game screen: the amount of everything Tasi carries: matchbooks, oil, laudanum and the rest
+= Экран игры: количество всего, что несёт Таси: спички, масло, лауданум и остальное
+
+*.sav from Documents\My Games\Amnesia The Bunker\Main\<user>. Health, generator fuel, and the amount of everything in your bag, ammunition included. Close the game first.
+= *.sav из Documents\My Games\Amnesia The Bunker\Main\<user>. Здоровье, топливо генератора и количество всего в сумке, включая патроны. Сначала закройте игру.
+
+Game screen: health, generator fuel, and the amount of everything in your bag, ammunition included
+= Экран игры: здоровье, топливо генератора и количество всего в сумке, включая патроны
+
+SaveGameData_*.sav from %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Energy, crafting resources, loaded ammo, and every stack in your inventory and storage. Close the game first.
+= SaveGameData_*.sav из %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Энергия, ресурсы для создания, заряженные патроны и каждая стопка в инвентаре и хранилище. Сначала закройте игру.
+
+Game screen: energy, crafting resources, loaded ammo, and every stack in your inventory and storage
+= Экран игры: энергия, ресурсы для создания, заряженные патроны и каждая стопка в инвентаре и хранилище
+
+AutoSave*.ism from %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Health, the pills taken, and ammo for every weapon. Close the game first.
+= AutoSave*.ism из %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Здоровье, принятые таблетки и патроны для каждого оружия. Сначала закройте игру.
+
+Game screen: health, the pills taken, and ammo for every weapon
+= Экран игры: здоровье, принятые таблетки и патроны для каждого оружия
+
+SaveSlot*.sav from %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>. Faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings. Close the game first.
+= SaveSlot*.sav из %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>. Вера, улучшения здоровья, выносливости и рассудка, прочность оружия, лечебные предметы и подношения. Сначала закройте игру.
+
+Game screen: faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings
+= Экран игры: вера, улучшения здоровья, выносливости и рассудка, прочность оружия, лечебные предметы и подношения
+
+Henri
+= Анри
+
+Hinako
+= Хинако
+
+Generator fuel
+= Топливо генератора
+
+Chemicals or metal scraps (1)
+= Химикаты или металлолом (1)
+
+Chemicals or metal scraps (2)
+= Химикаты или металлолом (2)
+
+Health pills
+= Таблетки здоровья
+
+Stamina pills
+= Таблетки выносливости
+
+Speed pills
+= Таблетки скорости
+
+Stealth pills
+= Таблетки скрытности
+
+Loaded pistol rounds
+= Патроны в пистолете
+
+Loaded shotgun shells
+= Патроны в дробовике
+
+Loaded flares
+= Заряженные сигнальные ракеты
+
+Flashlight charge
+= Заряд фонарика
+
+Stamina upgrades
+= Улучшения выносливости
+
+Sanity upgrades
+= Улучшения рассудка
+
+Dark Shrine weapons
+= Оружие Тёмного святилища
