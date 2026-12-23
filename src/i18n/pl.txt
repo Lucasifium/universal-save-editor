@@ -31748,9 +31748,6 @@ Swim
 Stat levels
 = Poziomy statystyk
 
-The Chao garden file SONIC2B__ALF (the PC release). The level and the points of every stat for each Chao in the garden; the garden's checksum is rewritten.
-= Plik ogrodu Chao SONIC2B__ALF (wydanie na PC). Poziom i punkty każdej statystyki dla każdego Chao w ogrodzie; suma kontrolna ogrodu jest zapisywana ponownie.
-
 Add to
 = Dodaj do
 
@@ -35520,9 +35517,6 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set).
 = Ekran gry dla JC Dentona: kredyty, punkty umiejętności, energia bioelektryczna, zdrowie poszczególnych części ciała, amunicja, apteczki i ilości innych przedmiotów, poziomy umiejętności i augmentacji (wartości pominięte przez grę nie mogą być ustawione).
-
-Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet
-= Ekran gry dla pliku ogrodu Chao: poziom i punkty każdej statystyki (pływanie, latanie, bieg, siła, wytrzymałość, szczęście, inteligencja) każdego Chao; suma kontrolna ogrodu jest zapisywana ponownie. Główny zapis (pierścienie, emblematy) nie jest jeszcze edytowany
 
 Game screen for the level saves (.player); the auto save is unpacked for Value search. Metro Exodus has a Max crafting materials button that fills metal and chemicals to 300 (the Reader and Ranger Hardcore limit; Normal allows more)
 = Ekran gry dla zapisów poziomów (.player); zapis automatyczny jest rozpakowywany na potrzeby Wyszukiwania wartości. Metro Exodus ma przycisk Maksymalna liczba materiałów do wytwarzania, który uzupełnia metal i chemikalia do 300 (limit trybu Reader i Ranger Hardcore; Normal pozwala na więcej)
@@ -49087,8 +49081,6 @@ Bullets that hit
 = Celne strzały
 Businesses
 = Firmy
-Carried items
-= Niesione przedmioty
 Catalina's robberies
 = Napady Cataliny
 Chi
@@ -50424,8 +50416,6 @@ Game screen: level, experience, gold, difficulty, unspent points, the four stats
 = Ekran gry: poziom, doświadczenie, złoto, poziom trudności, niewydane punkty, cztery atrybuty, zdrowie, mana oraz noszone mikstury i zwoje.
 
 # Mass Effect 3
-Power upgrades
-= Ulepszenia mocy
 
 Rank {0}
 = Ranga {0}
@@ -53099,12 +53089,6 @@ Hats
 Turns taken
 = Rozegrane tury
 
-Antidotes
-= Antidota
-
-Island unlocked
-= Wyspa odblokowana
-
 Game screen: the hero's gold, morality, renown level, age, and the general, strength, skill and will experience left to spend
 = Ekran gry: złoto, moralność, poziom sławy i wiek bohatera oraz niewydane doświadczenie ogólne, siły, zręczności i woli
 
@@ -55427,9 +55411,6 @@ Game screen: money, and the level, experience, attributes and skills of your tea
 savegame<NNNN>.dat (one file per save) from C:\\Users\\Public\\Documents\\Jagged Alliance - Crossfire. Money, and the level, experience, attributes and skills of your team and of every other mercenary. Close the game first.
 = savegame<NNNN>.dat (jeden plik na zapis) z C:\Users\Public\Documents\Jagged Alliance - Crossfire. Pieniądze oraz poziom, doświadczenie, cechy i umiejętności twojej drużyny i wszystkich pozostałych najemników. Najpierw zamknij grę.
 
-Game screen: money, and the level, experience, attributes and skills of your team and of every other mercenary
-= Ekran gry: pieniądze oraz poziom, doświadczenie, cechy i umiejętności twojej drużyny i wszystkich pozostałych najemników
-
 gamestate.xrg from the save's folder under Sbz1\\Save in the game's folder. Gold, the gold found in each mission, and what each character carries. Close the game first.
 = gamestate.xrg z folderu zapisu w Sbz1\Save, w folderze gry. Złoto, złoto znalezione w każdej misji i to, co niesie każda postać. Najpierw zamknij grę.
 
@@ -56548,9 +56529,6 @@ A player001.sav file from the Savegame folder. Money. Close the game first.
 Game screen: each player's class, money, lives, health, mana and potion, the difficulty and the modifiers
 = Ekran gry: klasa, pieniądze, życia, zdrowie, mana i mikstura każdego gracza, poziom trudności i modyfikatory
 
-Potion
-= Mikstura
-
 Infinite lives
 = Nieskończone życia
 
@@ -56728,6 +56706,984 @@ Creativity
 
 Aspiration score
 = Punkty aspiracji
+
+100cc: Flower Cup
+= 100cc: Puchar Kwiatu
+
+100cc: Mushroom Cup
+= 100cc: Puchar Grzyba
+
+100cc: Special Cup
+= 100cc: Puchar Specjalny
+
+100cc: Star Cup
+= 100cc: Puchar Gwiazdy
+
+150cc: Flower Cup
+= 150cc: Puchar Kwiatu
+
+150cc: Mushroom Cup
+= 150cc: Puchar Grzyba
+
+150cc: Special Cup
+= 150cc: Puchar Specjalny
+
+150cc: Star Cup
+= 150cc: Puchar Gwiazdy
+
+50cc: Flower Cup
+= 50cc: Puchar Kwiatu
+
+50cc: Mushroom Cup
+= 50cc: Puchar Grzyba
+
+50cc: Star Cup
+= 50cc: Puchar Gwiazdy
+
+<ROM name>.sav or .dsv
+= <nazwa ROM-u>.sav lub .dsv
+
+Adamant
+= Adamant
+
+Air Orb lit
+= Kula powietrza zapalona
+
+Airship
+= Statek powietrzny
+
+Alis
+= Alis
+
+An emulator's save file. A Pokémon without a photo in the report has no score to change.
+= Zapis z emulatora. Pokémon bez zdjęcia w raporcie nie ma wyniku do zmiany.
+
+An emulator's save file. A weapon or armor that is worn is only shown: take it off in the game to change it here.
+= Zapis z emulatora. Założona broń i pancerz są tylko wyświetlane: zdejmij je w grze, aby zmienić je tutaj.
+
+An emulator's save file. Every slot in use has its own panel, and its own column in the lists. The whole party shares one bag with room for 24 items.
+= Zapis z emulatora. Każdy używany slot ma własny panel i własną kolumnę na listach. Cała drużyna dzieli jedną torbę na 24 przedmioty.
+
+An emulator's save file. Times are in hundredths of a second: 6000 is one minute.
+= Zapis z emulatora. Czasy są w setnych sekundy: 6000 to jedna minuta.
+
+Beach
+= Plaża
+
+Best times
+= Najlepsze czasy
+
+Black Yoshi
+= Czarny Yoshi
+
+Bottle
+= Bottle
+
+Canoe
+= Canoe
+
+Challenge Score
+= Challenge Score
+
+Challenge scores
+= Wyniki wyzwań
+
+Chime
+= Chime
+
+Courses
+= Trasy
+
+Crown
+= Crown
+
+Cube
+= Cube
+
+Cups
+= Puchary
+
+Dash Engine
+= Silnik turbo
+
+Earth Orb lit
+= Kula ziemi zapalona
+
+Fire Orb lit
+= Kula ognia zapalona
+
+Floater
+= Floater
+
+Game screen: Black and White Yoshi, the trial courses, and the best scores of the story and every course
+= Ekran gry: czarny i biały Yoshi, trasy próbne oraz najlepsze wyniki fabuły i każdej trasy
+
+Game screen: Meseta, the party's levels, HP, MP, stats and spells, and every item for all five slots
+= Ekran gry: Meseta, poziomy, PŻ, PM, statystyki i czary drużyny oraz każdy przedmiot ze wszystkich pięciu slotów
+
+Game screen: gil, every hero's class, level, stats, weapons, armor and spells, the orbs, items and key items
+= Ekran gry: gil, klasa, poziom, statystyki, broń, pancerz i czary każdego bohatera, kule, przedmioty i przedmioty kluczowe
+
+Game screen: how far Sonic and Blaze have come, lives, Chaos Emeralds, Time Attack, the sound test and the score of every act
+= Ekran gry: postępy Sonica i Blaze, życia, Szmaragdy Chaosu, próba czasowa, test dźwięku i wynik każdego aktu
+
+Game screen: open courses, food, Pester Balls, Poké Flute and Dash Engine, challenge scores and the score of every photo in the report
+= Ekran gry: otwarte trasy, karma, Pester Balle, Poké Flet i silnik turbo, wyniki wyzwań i wynik każdego zdjęcia w raporcie
+
+Game screen: the cups of all three classes and the best times and drivers of every track
+= Ekran gry: puchary wszystkich trzech klas oraz najlepsze czasy i kierowcy każdej trasy
+
+Game screen: the last opponent beaten, wins, losses, circuit scores and best times for all eight slots
+= Ekran gry: ostatni pokonany przeciwnik, wygrane, przegrane, wyniki lig i najlepsze czasy wszystkich ośmiu slotów
+
+Heal
+= Heal
+
+Herb
+= Herb
+
+Hero 1
+= Bohater 1
+
+Hero 2
+= Bohater 2
+
+Hero 3
+= Bohater 3
+
+Hero 4
+= Bohater 4
+
+Lives: Blaze
+= Życia: Blaze
+
+Lives: Sonic
+= Życia: Sonic
+
+Lute
+= Lute
+
+Myau
+= Myau
+
+Noah
+= Noah
+
+Odin
+= Odin
+
+Oxyale
+= Oxyale
+
+PKMN Report
+= PKMN Report
+
+Pester Balls
+= Pester Balle
+
+Place 1
+= Miejsce 1
+
+Place 2
+= Miejsce 2
+
+Place 3
+= Miejsce 3
+
+Place 4
+= Miejsce 4
+
+Place 5
+= Miejsce 5
+
+Poké Flute
+= Poké Flet
+
+Pokémon Food
+= Karma dla Pokémonów
+
+Progress: Blaze
+= Postęp: Blaze
+
+Progress: Sonic
+= Postęp: Sonic
+
+Pure
+= Pure
+
+Rainbow Cloud
+= Tęczowa chmura
+
+Report scores
+= Wyniki w raporcie
+
+River
+= Rzeka
+
+Rod
+= Rod
+
+Scores
+= Wyniki
+
+Slab
+= Slab
+
+Slot 5: party
+= Slot 5: drużyna
+
+Soft
+= Soft
+
+Spell charges
+= Ładunki czarów
+
+Story scores
+= Wyniki fabuły
+
+TNT
+= TNT
+
+Tail
+= Tail
+
+Tent
+= Tent
+
+The emulator's save folder: Kega Fusion keeps it next to the ROM or in its battery RAM folder, RetroArch in saves\\
+= Folder zapisów emulatora: Kega Fusion trzyma go obok ROM-u lub w folderze pamięci bateryjnej, RetroArch w saves\\
+
+There is no room left in this bag.
+= W tej torbie nie ma już miejsca.
+
+Time Attack
+= Próba czasowa
+
+Trial courses
+= Trasy próbne
+
+Trial scores
+= Wyniki tras próbnych
+
+Tunnel
+= Tunel
+
+Valley
+= Dolina
+
+Water Orb lit
+= Kula wody zapalona
+
+White Yoshi
+= Biały Yoshi
+
+Library
+= Biblioteka
+
+Fuselages
+= Kadłuby
+
+Theater
+= Teatr
+
+P Crystals
+= Kryształy P
+
+Quest Points
+= Punkty zadań
+
+Tune Points
+= Punkty strojenia
+
+Fishing Points
+= Punkty wędkarskie
+
+Customize menu
+= Menu modyfikacji
+
+Change Type menu
+= Menu zmiany typu
+
+Rings collected
+= Zebrane pierścienie
+
+Ships harpooned
+= Zaharpunowane statki
+
+Talks with people
+= Rozmowy z ludźmi
+
+A decrypted save.dat. Kisuke and Momohime each have a column for every slot in use. Experience follows the level.
+= Odszyfrowany plik save.dat. Kisuke i Momohime mają po jednej kolumnie na każdy używany slot. Doświadczenie dostosowuje się do poziomu.
+
+Slot 1: Kisuke
+= Slot 1: Kisuke
+
+Slot 1: Momohime
+= Slot 1: Momohime
+
+Slot 2: Kisuke
+= Slot 2: Kisuke
+
+Slot 2: Momohime
+= Slot 2: Momohime
+
+Slot 3: Kisuke
+= Slot 3: Kisuke
+
+Slot 3: Momohime
+= Slot 3: Momohime
+
+Slot 4: Kisuke
+= Slot 4: Kisuke
+
+Slot 4: Momohime
+= Slot 4: Momohime
+
+Slot 5: Kisuke
+= Slot 5: Kisuke
+
+Slot 5: Momohime
+= Slot 5: Momohime
+
+Progress and the Chao garden are two files, and both open here. Times are in hundredths of a second: 6000 is one minute.
+= Postępy i ogród Chao to dwa pliki i oba otwierają się tutaj. Czasy są w setnych sekundy: 6000 to jedna minuta.
+
+Boss attack
+= Atak na bossów
+
+Chao gardens
+= Ogrody Chao
+
+Chao races and karate
+= Wyścigi i karate Chao
+
+Kart racing
+= Wyścigi kartów
+
+Menu themes
+= Motywy menu
+
+Most rings
+= Najwięcej pierścieni
+
+Stat grades
+= Klasy atrybutów
+
+Animal parts
+= Części zwierząt
+
+Race medals
+= Medale wyścigowe
+
+Drawings
+= Rysunki
+
+Instruments
+= Instrumenty
+
+Dances
+= Tańce
+
+Total rings
+= Łącznie pierścieni
+
+Hero story
+= Historia bohaterów
+
+Dark story
+= Mroczna historia
+
+Last story
+= Ostatnia historia
+
+2P battles won: Player 1
+= Wygrane bitwy 2P: Gracz 1
+
+2P battles won: Player 2
+= Wygrane bitwy 2P: Gracz 2
+
+Green Hill Zone
+= Green Hill Zone
+
+Hero story bosses
+= Bossowie historii bohaterów
+
+Dark story bosses
+= Bossowie mrocznej historii
+
+All bosses
+= Wszyscy bossowie
+
+Eggman
+= Eggman
+
+Rouge
+= Rouge
+
+Chao Race: visited
+= Wyścig Chao: odwiedzone
+
+Chao Race: Beginner
+= Wyścig Chao: Początkujący
+
+Chao Race: Jewel
+= Wyścig Chao: Klejnot
+
+Chao Race: Challenge
+= Wyścig Chao: Wyzwanie
+
+Chao Race: Hero
+= Wyścig Chao: Bohater
+
+Chao Race: Dark
+= Wyścig Chao: Mrok
+
+Chao Karate: visited
+= Karate Chao: odwiedzone
+
+Chao Karate: Beginner
+= Karate Chao: Początkujący
+
+Chao Karate: Standard
+= Karate Chao: Standard
+
+Chao Karate: Expert
+= Karate Chao: Ekspert
+
+Chao Karate: Super
+= Karate Chao: Super
+
+Omochao
+= Omochao
+
+Eggrobo
+= Eggrobo
+
+Beginner: cleared
+= Początkujący: ukończone
+
+Beginner: best time
+= Początkujący: najlepszy czas
+
+Standard: cleared
+= Standard: ukończone
+
+Standard: best time
+= Standard: najlepszy czas
+
+Expert: cleared
+= Ekspert: ukończone
+
+Expert: best time
+= Ekspert: najlepszy czas
+
+Maria
+= Maria
+
+Secretary
+= Sekretarka
+
+Chao Kindergarten
+= Przedszkole Chao
+
+Hero Garden
+= Ogród: Bohater
+
+Dark Garden
+= Ogród: Mrok
+
+Beginner Race
+= Wyścig: Początkujący
+
+Jewel Race
+= Wyścig: Klejnot
+
+Challenge Race
+= Wyścig: Wyzwanie
+
+Hero Race
+= Wyścig: Bohater
+
+Dark Race
+= Wyścig: Mrok
+
+Party Race
+= Wyścig: Impreza
+
+Beginner: Crab Pool
+= Początkujący: Krabi staw
+
+Beginner: Stump Valley
+= Początkujący: Dolina pniaków
+
+Beginner: Mushroom Forest
+= Początkujący: Grzybowy las
+
+Beginner: Block Canyon
+= Początkujący: Kanion bloków
+
+Jewel: Aquamarine
+= Klejnot: Akwamaryn
+
+Jewel: Topaz
+= Klejnot: Topaz
+
+Jewel: Peridot
+= Klejnot: Oliwin
+
+Jewel: Garnet
+= Klejnot: Granat
+
+Jewel: Onyx
+= Klejnot: Onyks
+
+Jewel: Diamond
+= Klejnot: Diament
+
+Challenge
+= Wyzwanie
+
+Garden
+= Ogród
+
+Karate rank
+= Stopień karate
+
+Jewel
+= Klejnot
+
+Eyes
+= Oczy
+
+Mouth
+= Usta
+
+Emote ball
+= Kulka emocji
+
+Hat
+= Kapelusz
+
+Medal
+= Medal
+
+Ears
+= Uszy
+
+Forehead
+= Czoło
+
+Horns
+= Rogi
+
+Wings
+= Skrzydła
+
+Beginner
+= Początkujący
+
+Aquamarine
+= Akwamaryn
+
+Peridot
+= Oliwin
+
+Garnet
+= Granat
+
+Onyx
+= Onyks
+
+Drawing 1
+= Rysunek 1
+
+Drawing 2
+= Rysunek 2
+
+Drawing 3
+= Rysunek 3
+
+Drawing 4
+= Rysunek 4
+
+Drawing 5
+= Rysunek 5
+
+Song 1
+= Piosenka 1
+
+Song 2
+= Piosenka 2
+
+Song 3
+= Piosenka 3
+
+Song 4
+= Piosenka 4
+
+Song 5
+= Piosenka 5
+
+Bell
+= Dzwonek
+
+Castanets
+= Kastaniety
+
+Cymbals
+= Talerze
+
+Drum
+= Bęben
+
+Flute
+= Flet
+
+Maracas
+= Marakasy
+
+Trumpet
+= Trąbka
+
+Tambourine
+= Tamburyn
+
+Shake dance
+= Taniec trzęsący
+
+Spin dance
+= Taniec wirujący
+
+Step dance
+= Taniec krokowy
+
+Go go dance
+= Taniec go-go
+
+All three scenarios. New equipment goes in an empty place or in the headquarters, and is put on in the game.
+= Wszystkie trzy scenariusze. Nowy ekwipunek trafia na wolne miejsce lub do kwatery głównej i zakłada się go w grze.
+
+Headquarters: weapons
+= Kwatera główna: broń
+
+Headquarters: accessories
+= Kwatera główna: akcesoria
+
+Headquarters: items
+= Kwatera główna: przedmioty
+
+Battle difficulty
+= Trudność bitew
+
+Highest HP
+= Maks. HP
+
+Highest MP
+= Maks. MP
+
+Level 1
+= Poziom 1
+
+Level 2
+= Poziom 2
+
+Level 3
+= Poziom 3
+
+Level 4
+= Poziom 4
+
+Items someone wears can be changed once they are taken off in the game.
+= Założone przedmioty można zmienić po zdjęciu ich w grze.
+
+Pixies
+= Chochliki
+
+Melody
+= Melody
+
+Rodi
+= Rodi
+
+Basso
+= Basso
+
+Akane
+= Akane
+
+Doyle
+= Doyle
+
+An emulator's save file. Experience follows the level.
+= Plik zapisu z emulatora. Doświadczenie dostosowuje się do poziomu.
+
+Magic and items
+= Magia i przedmioty
+
+Areas
+= Obszary
+
+An emulator's save file. A full heart or magic pot is eight eighths.
+= Plik zapisu z emulatora. Pełne serce lub dzban magii to osiem ósmych.
+
+The emulator's save folder: Mednafen keeps <ROM name>.bkr (the console's memory) and .bcr (the cartridge) in sav\\, RetroArch in saves\\
+= Folder zapisów emulatora: Mednafen trzyma <ROM name>.bkr (pamięć konsoli) i .bcr (kartridż) w sav\\, RetroArch w saves\\
+
+<ROM name>.bkr or .bcr
+= <ROM name>.bkr or .bcr
+
+<game>.gci (progress and Chao garden are two files)
+= <game>.gci (postęp i ogród Chao to dwa pliki)
+
+A Controller Pak or an emulator's save file. A key counts as found once you hold it.
+= Controller Pak albo plik zapisu z emulatora. Klucz liczy się jako znaleziony, gdy go masz.
+
+A new level sets the experience, not the stats. Equipment is put on in the game.
+= Nowy poziom zmienia doświadczenie, a nie statystyki. Ekwipunek zakłada się w grze.
+
+Also sold as Crusader of Centy. The animals you add wait for you to pick them.
+= Gra wyszła też jako Crusader of Centy. Dodane zwierzęta czekają, aż je wybierzesz.
+
+Arche
+= Arche
+
+Chaos Blade
+= Chaos Blade
+
+Chester
+= Chester
+
+Claus
+= Claus
+
+Cress
+= Cress
+
+Cress's mastery
+= Biegłość Cressa
+
+Demon Fang
+= Demon Fang
+
+Distortion Blade
+= Distortion Blade
+
+Every save on the Controller Pak is a slot. The bag holds 150 things.
+= Każdy zapis na Controller Paku to osobny slot. Torba mieści 150 rzeczy.
+
+Game screen for all three scenarios: gold, difficulty, everyone's level, stats, items and spells, and the headquarters' weapons and items
+= Ekran gry dla wszystkich trzech scenariuszy: złoto, poziom trudności, poziom, statystyki, przedmioty i czary każdej postaci oraz broń i przedmioty w kwaterze
+
+Game screen: Gald, everyone's level, HP, TP and stats, sword arts mastery, and how many of each item, food, weapon and piece of armor you hold
+= Ekran gry: Gald, poziom, HP, TP i statystyki każdej postaci, biegłość w sztukach miecza oraz liczba każdego przedmiotu, jedzenia, broni i zbroi
+
+Game screen: HP, MP, agility, defense, the four elements and every healing item, wing and amulet in the bag
+= Ekran gry: HP, MP, zręczność, obrona, cztery żywioły oraz wszystkie leki, skrzydła i amulety w torbie
+
+Game screen: character, zone, lives and continues of every slot, and the Chaos Emeralds of Sonic 3 on its own
+= Ekran gry: postać, strefa, życia i kontynuacje w każdym slocie oraz Chaos Emeralds z samego Sonic 3
+
+Game screen: gold, everyone's level, experience, stats, items and spells, and the pixies found
+= Ekran gry: złoto, poziom, doświadczenie, statystyki, przedmioty i czary każdej postaci oraz znalezione chochliki
+
+Game screen: gold, red jewels, health, items, keys, subweapon, difficulty, endings and unlocks of every slot
+= Ekran gry: złoto, czerwone klejnoty, zdrowie, przedmioty, klucze, broń dodatkowa, poziom trudności, zakończenia i odblokowania w każdym slocie
+
+Game screen: health, Malins, abilities, animal friends and items of every slot
+= Ekran gry: zdrowie, Malins, zdolności, zwierzęcy przyjaciele i przedmioty w każdym slocie
+
+Game screen: horns, keys, life, magic, weapons, armor, items and crystals for all three slots
+= Ekran gry: rogi, klucze, życie, magia, broń, zbroje, przedmioty i kryształy we wszystkich trzech slotach
+
+Game screen: level, Mon, spirit, souls and every item, accessory and book of Kisuke and Momohime, and the difficulty, for all five slots
+= Ekran gry: poziom, mony, duch, dusze oraz wszystkie przedmioty, akcesoria i księgi Kisuke i Momohime, a także poziom trudności, we wszystkich pięciu slotach
+
+Game screen: level, lives, HP, SP, magic, items and the best scores
+= Ekran gry: poziom, życia, HP, SP, magia, przedmioty i najlepsze wyniki
+
+Game screen: level, rings, P Crystals, hunter rank, robot parts, fuselages, quests, songs and theater scenes
+= Ekran gry: poziom, pierścienie, kryształy P, ranga łowcy, części robota, kadłuby, zadania, piosenki i sceny z kina
+
+Game screen: story progress, ranks, scores, times, upgrades, lives and rings, and the Chao garden with every Chao's type, stats, looks and lessons
+= Ekran gry: postęp fabuły, rangi, wyniki, czasy, ulepszenia, życia i pierścienie oraz ogród Chao z typem, statystykami, wyglądem i lekcjami każdego Chao
+
+Light Spear
+= Light Spear
+
+Lightning Tiger Blade
+= Lightning Tiger Blade
+
+Mint
+= Mint
+
+Most hits in a combo
+= Najdłuższe kombo
+
+Rising Phoenix
+= Rising Phoenix
+
+Sonic 3
+= Sonic 3
+
+Sonic 3 & Knuckles
+= Sonic 3 & Knuckles
+
+Sonic 3 on its own and together with Sonic & Knuckles keep separate slots.
+= Sama gra Sonic 3 i ta połączona z Sonic & Knuckles mają osobne sloty.
+
+Suzu
+= Suzu
+
+Swallow Dance
+= Swallow Dance
+
+Sword Rain: Alpha
+= Sword Rain: Alpha
+
+Tiger Blade
+= Tiger Blade
+
+Void Shift
+= Void Shift
+
+Slot 10
+= Slot 10
+
+Slot 11
+= Slot 11
+
+Slot 12
+= Slot 12
+
+Slot 13
+= Slot 13
+
+Slot 14
+= Slot 14
+
+Slot 15
+= Slot 15
+
+Slot 16
+= Slot 16
+
+<ROM name>.sav, .dsv or .duc
+= <nazwa ROM-u>.sav, .dsv lub .duc
+
+A sword you tick starts out as the smithy hands it over. All potions share four bottles.
+= Zaznaczony miecz zaczyna bez ulepszeń. Wszystkie mikstury dzielą cztery butelki.
+
+Ability Scrolls
+= Zwoje umiejętności
+
+An emulator's save file. A new level doesn't change the stats. The items after the bag lie in the storage.
+= Plik zapisu z emulatora. Zmiana poziomu nie zmienia statystyk. Przedmioty za torbą leżą w magazynie.
+
+Bestiary
+= Bestiariusz
+
+Bonus Agility
+= Premia do zwinności
+
+Bonus CP
+= Premia do CP
+
+Bonus Stamina
+= Premia do wytrzymałości
+
+Bonus stats are those a character keeps from resets.
+= Premie to wartości, które postać zachowuje po resecie poziomu.
+
+Exclusive items
+= Przedmioty wyłączne
+
+Game screen: Rhythmia, every character with level, resets and bonus stats, items, shards, ability scrolls and CollectaCards of both slots
+= Ekran gry: Rhythmia, każda postać z poziomem, resetami i premiami, przedmioty, odłamki, zwoje umiejętności i CollectaCards z obu slotów
+
+Game screen: gold, life, magic, shield, bombs, arrows, potions, tools, every sword and how far it is forged, inns and bestiary
+= Ekran gry: złoto, życie, magia, tarcza, bomby, strzały, mikstury, narzędzia, każdy miecz i jego ulepszenia, gospody i bestiariusz
+
+Game screen: money, rank points, level, IQ, stats and moves of every Pokémon that joined, the bag and the storage
+= Ekran gry: pieniądze, punkty rangi, poziom, IQ, statystyki i ruchy każdego Pokémona w drużynie, torba i magazyn
+
+Gummis
+= Żelki
+
+Highest magic
+= Maksymalna magia
+
+IQ
+= IQ
+
+Length
+= Długość
+
+Life (half hearts)
+= Życie (połówki serc)
+
+Model
+= Model
+
+Pierce
+= Przebicie
+
+Poké
+= Poké
+
+Poké in the bank
+= Poké w banku
+
+Potential
+= Potencjał
+
+Premium
+= Premium
+
+Quest Medleys
+= Składanki zadań
+
+RPCS3 keeps it in dev_hdd0\\home\\00000001\\savedata, in a folder for each save slot
+= RPCS3 trzyma go w dev_hdd0\\home\\00000001\\savedata, w osobnym folderze dla każdego slotu
+
+Resets
+= Resety
+
+Slot 1 cards
+= Karty slotu 1
+
+Slot 1 characters
+= Postacie slotu 1
+
+Slot 2 cards
+= Karty slotu 2
+
+Slot 2 characters
+= Postacie slotu 2
+
+Spin
+= Obrót
+
+TMs and HMs
+= TM i HM
+
+Width
+= Szerokość
+
+There are only four bottles.
+= Są tylko cztery butelki.
+
+There is more life than the hearts hold.
+= Życia jest więcej, niż mieszczą serca.
+
+There is more magic than the highest magic allows.
+= Magii jest więcej niż maksymalnie.
+
+There is more in the bag than it holds.
+= W torbie jest więcej, niż się mieści.
+
+There is no room left in the storage.
+= W magazynie nie ma już miejsca.
 
 The Estate: its coffers and heirlooms
 = Posiadłość: skarbce i pamiątki rodowe

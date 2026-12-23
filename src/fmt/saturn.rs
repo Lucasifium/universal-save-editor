@@ -6,7 +6,8 @@
 //! backup RAM blocks).
 //!
 //! Whole images: the console's 32 KB backup RAM as emulators store it (Mednafen and Beetle `.bkr`,
-//! raw; Yabause and Kronos `bkram.bin`, every byte on an odd address), SAROO `SS_SAVE.BIN` (one
+//! raw; Yabause and Kronos `bkram.bin`, every byte on an odd address) and backup RAM cartridges the
+//! same way (512 KB `.bcr`, 4 MB), SAROO `SS_SAVE.BIN` (one
 //! 64 KB slot per game) and SAROO `SS_MEMS.BIN`. A save in an image is read through the list of
 //! file offsets its bytes live at, and written back to the same offsets, so the image is changed
 //! only where the save's data is.
@@ -38,7 +39,7 @@ impl Kind {
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Image {
-    /// Internal backup RAM; `true` when every byte sits on an odd address.
+    /// Internal backup RAM or a cartridge of it; `true` when every byte sits on an odd address.
     BackupRam(bool),
     Saroo,
     Mems,
@@ -234,13 +235,9 @@ pub fn save(kind: Kind, original: &[u8], data: &[u8]) -> Result<Vec<u8>, String>
 
 /// Lists the saves in a whole backup memory image.
 pub fn image(d: &[u8]) -> Option<(Image, Vec<Save>)> {
-    let kind = if d.len() == 0x10000 && d[1] == b'B' && d[3] == b'a' && d[5] == b'c' && d[7] == b'k' {
-        let s: Vec<u8> = (0..16).map(|i| d[i * 2 + 1]).collect();
-        if s != b"BackUpRam Format" {
-            return None;
-        }
+    let kind = if block_size(d.len() / 2).is_some() && d.iter().skip(1).step_by(2).take(16).eq(b"BackUpRam Format") {
         Image::BackupRam(true)
-    } else if d.len() == 0x8000 && d.starts_with(b"BackUpRam Format") {
+    } else if block_size(d.len()).is_some() && d.starts_with(b"BackUpRam Format") {
         Image::BackupRam(false)
     } else if d.len() >= 0x20000 && d.len() % 0x10000 == 0 && d.starts_with(b"Saroo Save File") {
         Image::Saroo
@@ -281,18 +278,34 @@ pub fn write(d: &[u8], s: &Save, data: &[u8]) -> Result<Vec<u8>, String> {
     Ok(out)
 }
 
+/// The size of a block in the console's own backup RAM (32 KB) and in a backup RAM cartridge.
+fn block_size(len: usize) -> Option<usize> {
+    match len {
+        0x8000 => Some(0x40),
+        0x80000 => Some(0x200),
+        0x400000 => Some(0x400),
+        _ => None,
+    }
+}
+
 fn backup_ram(d: &[u8], odd: bool) -> Option<Vec<Save>> {
-    const BS: usize = 64;
-    let m: Vec<u8> = if odd { (0..0x8000).map(|i| d[i * 2 + 1]).collect() } else { d.to_vec() };
+    let m: Vec<u8> = if odd { d.iter().skip(1).step_by(2).copied().collect() } else { d.to_vec() };
+    let bs = block_size(m.len())?;
+    let blocks = m.len() / bs;
     let file = |p: usize| if odd { p * 2 + 1 } else { p };
     let mut out = vec![];
-    for start in 2..512 {
-        let bp0 = start * BS;
+    // A block belongs to one save.
+    let mut taken = vec![false; blocks];
+    for start in 2..blocks {
+        let bp0 = start * bs;
         if be32(&m, bp0)? != 0x8000_0000 {
             continue;
         }
         let dsize = be32(&m, bp0 + 0x1e)?;
-        if dsize > 0x8000 {
+        if dsize > m.len() {
+            return None;
+        }
+        if std::mem::replace(&mut taken[start], true) {
             return None;
         }
         let mut list = vec![start];
@@ -306,31 +319,31 @@ fn backup_ram(d: &[u8], odd: bool) -> Option<Vec<Save>> {
                 if b == 0 {
                     break;
                 }
-                if !(2..512).contains(&b) || list.len() > 512 {
+                if !(2..blocks).contains(&b) || std::mem::replace(&mut taken[b], true) {
                     return None;
                 }
                 list.push(b);
                 dp += 2;
-                if dp == BS {
-                    bp = *list.get(nbp)? * BS;
+                if dp == bs {
+                    bp = *list.get(nbp)? * bs;
                     nbp += 1;
                     dp = 4;
                 }
             }
             dp += 2;
-            if dp == BS {
+            if dp == bs {
                 nbp += 1;
                 dp = 4;
             }
         }
-        let mut bp = *list.get(nbp - 1)? * BS;
+        let mut bp = *list.get(nbp - 1)? * bs;
         let mut at = Vec::with_capacity(dsize + 1);
         while at.len() < dsize {
             at.push(file(bp + dp));
             at.push(file(bp + dp + 1));
             dp += 2;
-            if dp == BS && at.len() < dsize {
-                bp = *list.get(nbp)? * BS;
+            if dp == bs && at.len() < dsize {
+                bp = *list.get(nbp)? * bs;
                 nbp += 1;
                 dp = 4;
             }
