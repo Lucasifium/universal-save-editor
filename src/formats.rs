@@ -145,6 +145,11 @@ pub enum Layer {
     Prey(fmt::prey::Packed),
     /// Lords of the Fallen (2023): zlib chunks behind an Unreal header, CRC-32 at the end.
     Lotf(fmt::lotf::Packed),
+    /// Crime Boss: Rockay City: JSON in a zlib stream inside an Unreal save.
+    CrimeBoss(fmt::crime_boss::Packed),
+    Wuchang(fmt::wuchang::Packed),
+    /// Lost Eidolons: JSON whose CRC-32 is in the file's name, so it stays the same.
+    KeptCrc(fmt::kept_crc::Packed),
     /// Ace Combat 8: the packed property lists inside the save, with their checksum.
     Ac8(fmt::ac8::Packed),
     /// RollerCoaster Tycoon 2 saved game: the park chunk, scrambled cash, file sum.
@@ -548,6 +553,9 @@ impl Layer {
             Layer::SizedZlib => "zlib with a size header".into(),
             Layer::SaveZlib => "SAVE header with zlib".into(),
             Layer::Prey(_) => "Prey save (RC4, zlib chunks, MD5 written again)".into(),
+            Layer::CrimeBoss(_) => "Unreal Engine save with packed JSON".into(),
+            Layer::Wuchang(_) => "packed Unreal archive with JSON".into(),
+            Layer::KeptCrc(_) => "text that keeps its CRC-32".into(),
             Layer::Lotf(_) => "Lords of the Fallen save (zlib chunks, CRC-32 written again)".into(),
             Layer::Ac8(_) => "Ace Combat 8 packed data (checksum written again)".into(),
             Layer::Sv6(_) => "RollerCoaster Tycoon 2 chunks (run-length packed, file sum written again)".into(),
@@ -1497,6 +1505,9 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::JediFo(p) => fmt::jedi::close(p, &data)?,
         Layer::Prey(p) => fmt::prey::close(p, &data)?,
         Layer::Lotf(p) => fmt::lotf::close(p, &data)?,
+        Layer::CrimeBoss(p) => fmt::crime_boss::close(p, &data)?,
+        Layer::Wuchang(p) => fmt::wuchang::close(p, &data)?,
+        Layer::KeptCrc(p) => fmt::kept_crc::close(p, &data),
         Layer::SizedZlib => {
             let packed = compress(ZlibEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?;
             let mut out = 12u32.to_le_bytes().to_vec();
@@ -2088,6 +2099,15 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         if let Some((p, inner)) = fmt::lotf::open(data) {
             return Some((Layer::Lotf(p), inner));
         }
+        if let Some((p, inner)) = fmt::crime_boss::open(data) {
+            return Some((Layer::CrimeBoss(p), inner));
+        }
+    }
+    if let Some((p, inner)) = fmt::kept_crc::open(data) {
+        return Some((Layer::KeptCrc(p), inner));
+    }
+    if let Some((p, inner)) = fmt::wuchang::open(data) {
+        return Some((Layer::Wuchang(p), inner));
     }
     if data.starts_with(b"CRY3SDK") {
         if let Some((p, inner)) = fmt::prey::open(data) {

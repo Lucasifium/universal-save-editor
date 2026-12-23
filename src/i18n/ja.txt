@@ -58860,3 +58860,687 @@ Wounding
 
 Equipped charm
 = 装備中のお守り
+
+Ready to use
+= すぐ使えるもの
+
+Four pieces of a crafting material make one.
+= クラフト素材は4つの欠片で1個になります。
+
+USR-DATA from %USERPROFILE%\Saved Games\The Last of Us Part I\users\<id>\savedata\SAVEFILE<slot>. Health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon. Close the game first.
+= %USERPROFILE%\Saved Games\The Last of Us Part I\users\<id>\savedata\SAVEFILE<slot> の USR-DATA。体力、サプリメント、部品、クラフト素材、完成品、弾薬、各武器に装填された弾。先にゲームを終了してください。
+
+Game screen: health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon
+= ゲーム画面: 体力、サプリメント、部品、クラフト素材、完成品、弾薬、各武器に装填された弾
+
+USR-DATA from Documents\The Last of Us Part II\<id>\savedata\SAVEFILE<slot>. Health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon. Close the game first.
+= Documents\The Last of Us Part II\<id>\savedata\SAVEFILE<slot> の USR-DATA。体力、サプリメント、部品、クラフト素材、完成品、弾薬、各武器に装填された弾。先にゲームを終了してください。
+
+Between cycles
+= サイクルをまたいで残るもの
+
+Suspended cycle
+= 中断したサイクル
+
+Ether
+= エーテル
+
+Obolites
+= オボライト
+
+Door keys
+= ドアの鍵
+
+Weapon traits
+= 武器特性
+
+SaveProfile.sav, SaveProfile.susres.sav from %LOCALAPPDATA%\Returnal\Steam\Saved\SaveGames. Ether and weapon trait levels in the first, and the obolites, keys, proficiency and weapon level of a suspended cycle in the second. Close the game first.
+= %LOCALAPPDATA%\Returnal\Steam\Saved\SaveGames の SaveProfile.sav, SaveProfile.susres.sav。前者にはエーテルと武器特性のレベル、後者には中断したサイクルのオボライト、鍵、熟練度、武器レベル。先にゲームを終了してください。
+
+Game screen: ether and weapon trait levels in the first, and the obolites, keys, proficiency and weapon level of a suspended cycle in the second
+= ゲーム画面: 前者にはエーテルと武器特性のレベル、後者には中断したサイクルのオボライト、鍵、熟練度、武器レベル
+
+Green leaves
+= 緑の葉
+
+Bio points
+= バイオポイント
+
+Syringes
+= 注射器
+
+BIOMUTANT_SaveGame<number>.sav from %LOCALAPPDATA%\Biomutant\Saved\SaveGames. Green leaves, level, experience, attributes, upgrade, Bio and Psi points, crafting resources and healing supplies. Close the game first.
+= %LOCALAPPDATA%\Biomutant\Saved\SaveGames の BIOMUTANT_SaveGame<number>.sav。緑の葉、レベル、経験値、能力値、強化・バイオ・サイポイント、クラフト素材、回復アイテム。先にゲームを終了してください。
+
+Game screen: green leaves, level, experience, attributes, upgrade, Bio and Psi points, crafting resources and healing supplies
+= ゲーム画面: 緑の葉、レベル、経験値、能力値、強化・バイオ・サイポイント、クラフト素材、回復アイテム
+
+Xeno samples
+= ゼノサンプル
+
+Physicians
+= 医師
+
+Sentry guns
+= セントリーガン
+
+Ammo clips
+= 弾倉
+
+Lost health
+= 失った体力
+
+The Otago or a mission from %LOCALAPPDATA%\ASF\Saved\SaveGames. Materials, xeno samples, engineers, physicians, tools, medikits, sentry guns, and each marine's experience and lost health. Close the game first.
+= %LOCALAPPDATA%\ASF\Saved\SaveGames の The Otago or a mission。資材、ゼノサンプル、技術者、医師、ツール、医療キット、セントリーガン、各マリーンの経験値と失った体力。先にゲームを終了してください。
+
+Game screen: materials, xeno samples, engineers, physicians, tools, medikits, sentry guns, and each marine's experience and lost health
+= ゲーム画面: 資材、ゼノサンプル、技術者、医師、ツール、医療キット、セントリーガン、各マリーンの経験値と失った体力
+
+Otago and mission saves (.sav)
+= オタゴとミッションのセーブ (.sav)
+
+sable_data_* from AppData\LocalLow\Shedworks\Sable\SaveData. Cuts and everything you carry, with how many. Close the game first.
+= AppData\LocalLow\Shedworks\Sable\SaveData の sable_data_*。カッツと、持ち物すべてとその数。先にゲームを終了してください。
+
+Game screen: Cuts and everything you carry, with how many
+= ゲーム画面: カッツと、持ち物すべてとその数
+
+Slot1.es3 from CrimeCleaner_Data\Saves\. Money, perk points, hazard money and points, and the score, time and pay of every finished mission. Close the game first.
+= CrimeCleaner_Data\Saves\ の Slot1.es3。所持金、パークポイント、ハザードのお金とポイント、終えた各ミッションの評価・時間・報酬。先にゲームを終了してください。
+
+Game screen: money, perk points, hazard money and points, and the score, time and pay of every finished mission
+= ゲーム画面: 所持金、パークポイント、ハザードのお金とポイント、終えた各ミッションの評価・時間・報酬
+
+Career0.sav from %LOCALAPPDATA%\TaxiLife\Saved\SaveGames. Money (in cents), experience, skill points and skill levels of every autosave and save in the career file. The first autosave is the newest. Close the game first.
+= %LOCALAPPDATA%\TaxiLife\Saved\SaveGames の Career0.sav。キャリアファイル内のすべてのオートセーブと手動セーブの所持金（セント単位）、経験値、スキルポイント、スキルレベル。最初のオートセーブが最新です。先にゲームを終了してください。
+
+Game screen: money (in cents), experience, skill points and skill levels of every autosave and save in the career file. The first autosave is the newest
+= ゲーム画面: キャリアファイル内のすべてのオートセーブと手動セーブの所持金（セント単位）、経験値、スキルポイント、スキルレベル。最初のオートセーブが最新です
+
+Save0.sav from %LOCALAPPDATA%\TrailOut\Saved\SaveGames. Money, fans, the cars you own and your records. Close the game first.
+= %LOCALAPPDATA%\TrailOut\Saved\SaveGames の Save0.sav。所持金、ファン、所有する車、記録。先にゲームを終了してください。
+
+Game screen: money, fans, the cars you own and your records
+= ゲーム画面: 所持金、ファン、所有する車、記録
+
+GameProgression.sav from %LOCALAPPDATA%\3DClouds\KOS\Saved\SaveGames. Gold, supplies, hull, crew and sails, level, experience, talent points, the bank and the save slots. The slot you play keeps its own copy: give it the same values. Close the game first.
+= %LOCALAPPDATA%\3DClouds\KOS\Saved\SaveGames の GameProgression.sav。金貨、物資、船体・乗組員・帆、レベル、経験値、タレントポイント、銀行、セーブスロット。遊んでいるスロットには別の控えがあるので、同じ値にしてください。先にゲームを終了してください。
+
+Game screen: gold, supplies, hull, crew and sails, level, experience, talent points, the bank and the save slots. The slot you play keeps its own copy: give it the same values
+= ゲーム画面: 金貨、物資、船体・乗組員・帆、レベル、経験値、タレントポイント、銀行、セーブスロット。遊んでいるスロットには別の控えがあるので、同じ値にしてください
+
+Campaign_*.dat from AppData\LocalLow\FlamingFowlStudios\Gloomhaven\GloomSaves. Each mercenary's gold, experience, level and perk points, the prosperity, reputation (from -20 to 20) and party gold. Close the game first.
+= AppData\LocalLow\FlamingFowlStudios\Gloomhaven\GloomSaves の Campaign_*.dat。各傭兵の金貨、経験値、レベル、パークポイント、繁栄度、名声（-20から20）、パーティーの金貨。先にゲームを終了してください。
+
+Game screen: each mercenary's gold, experience, level and perk points, the prosperity, reputation (from -20 to 20) and party gold
+= ゲーム画面: 各傭兵の金貨、経験値、レベル、パークポイント、繁栄度、名声（-20から20）、パーティーの金貨
+
+SaveData 0.sav from ZingangGame\Saved\SaveGames. Money, data disks, health and stamina. Close the game first.
+= ZingangGame\Saved\SaveGames の SaveData 0.sav。所持金、データディスク、体力、スタミナ。先にゲームを終了してください。
+
+Game screen: money, data disks, health and stamina
+= ゲーム画面: 所持金、データディスク、体力、スタミナ
+
+CristalesSaveData.csd from AppData\LocalLow\Dreams Uncorpored LLC\Cristales. The gold of every save slot, and the level, experience, HP and MP of everyone in the party. Close the game first.
+= AppData\LocalLow\Dreams Uncorpored LLC\Cristales の CristalesSaveData.csd。各セーブスロットのゴールドと、パーティー全員のレベル、経験値、HP、MP。先にゲームを終了してください。
+
+Game screen: the gold of every save slot, and the level, experience, HP and MP of everyone in the party
+= ゲーム画面: 各セーブスロットのゴールドと、パーティー全員のレベル、経験値、HP、MP
+
+SaveData_1.sav from AppData\LocalLow\Zoink Games\Lost In Random. The coins you carry. Close the game first.
+= AppData\LocalLow\Zoink Games\Lost In Random の SaveData_1.sav。持っているコイン。先にゲームを終了してください。
+
+Game screen: the coins you carry
+= ゲーム画面: 持っているコイン
+
+CareerSlot_SaveName.sav from %USERPROFILE%\Saved Games\CrimeBoss. Cash, soldiers, police investigation and heat, and the level, injuries, cut, jobs per day and upkeep of every heister. Close the game first.
+= %USERPROFILE%\Saved Games\CrimeBoss の CareerSlot_SaveName.sav。所持金、兵隊、警察の捜査と警戒度、各メンバーのレベル・負傷・取り分・1日の仕事数・維持費。先にゲームを終了してください。
+
+Game screen: cash, soldiers, police investigation and heat, and the level, injuries, cut, jobs per day and upkeep of every heister
+= ゲーム画面: 所持金、兵隊、警察の捜査と警戒度、各メンバーのレベル・負傷・取り分・1日の仕事数・維持費
+
+*.sav from AppData\LocalLow\Ocean Drive Studio\Lost Eidolons\Saves. Money, the level and experience of everyone in the company, weapon and magic masteries, and friendships. Close the game first.
+= AppData\LocalLow\Ocean Drive Studio\Lost Eidolons\Saves の *.sav。所持金、部隊全員のレベルと経験値、武器と魔法の熟練度、友好度。先にゲームを終了してください。
+
+Game screen: money, the level and experience of everyone in the company, weapon and magic masteries, and friendships
+= ゲーム画面: 所持金、部隊全員のレベルと経験値、武器と魔法の熟練度、友好度
+
+*.sav from %USERPROFILE%\Saved Games\Nightdive Studios\SystemShock\Saved\SaveGames. Health, energy, and how many of each item, patch and kind of ammunition you carry. Close the game first.
+= %USERPROFILE%\Saved Games\Nightdive Studios\SystemShock\Saved\SaveGames の *.sav。体力、エネルギー、持っているアイテム・パッチ・弾薬それぞれの数。先にゲームを終了してください。
+
+Game screen: health, energy, and how many of each item, patch and kind of ammunition you carry
+= ゲーム画面: 体力、エネルギー、持っているアイテム・パッチ・弾薬それぞれの数
+
+*.CRAB from AppData\LocalLow\Aggro Crab\AnotherCrabsTreasure. Microplastics, umami crystals, upgrades and stats, and how many of each item, stowaway, technique, shell and costume you have. Close the game first.
+= AppData\LocalLow\Aggro Crab\AnotherCrabsTreasure の *.CRAB。マイクロプラスチック、うま味クリスタル、強化とステータス、アイテム・ヒッチハイカー・技・殻・衣装それぞれの数。先にゲームを終了してください。
+
+Game screen: microplastics, umami crystals, upgrades and stats, and how many of each item, stowaway, technique, shell and costume you have
+= ゲーム画面: マイクロプラスチック、うま味クリスタル、強化とステータス、アイテム・ヒッチハイカー・技・殻・衣装それぞれの数
+
+savefile from AppData\LocalLow\Morteshka\Black Book\Saves. Money, experience, sins and the day of both autosaves, and how many of each item you carry. Close the game first.
+= AppData\LocalLow\Morteshka\Black Book\Saves の savefile。2つのオートセーブの所持金・経験値・罪・日付と、持っている各アイテムの数。先にゲームを終了してください。
+
+Game screen: money, experience, sins and the day of both autosaves, and how many of each item you carry
+= ゲーム画面: 2つのオートセーブの所持金・経験値・罪・日付と、持っている各アイテムの数
+
+LM_SaveGame_V1.0_0.sav from %LOCALAPPDATA%\Loopmancer\Saved\SaveGames. Cash, cores, element bottles, and the upgrade levels of weapons, guns, skill chips and gadgets. Close the game first.
+= %LOCALAPPDATA%\Loopmancer\Saved\SaveGames の LM_SaveGame_V1.0_0.sav。所持金、コア、エレメントボトル、武器・銃・スキルチップ・ガジェットの強化レベル。先にゲームを終了してください。
+
+Game screen: cash, cores, element bottles, and the upgrade levels of weapons, guns, skill chips and gadgets
+= ゲーム画面: 所持金、コア、エレメントボトル、武器・銃・スキルチップ・ガジェットの強化レベル
+
+AccountDataSlot.sav from %LOCALAPPDATA%\GunGraveGore\Saved\SaveGames. DNA points, the upgrades, skills and outfits you bought, and your records. Close the game first.
+= %LOCALAPPDATA%\GunGraveGore\Saved\SaveGames の AccountDataSlot.sav。DNAポイント、購入した強化・スキル・衣装、記録。先にゲームを終了してください。
+
+Game screen: DNA points, the upgrades, skills and outfits you bought, and your records
+= ゲーム画面: DNAポイント、購入した強化・スキル・衣装、記録
+
+PlayerProfile.sav from %LOCALAPPDATA%\hotwheels2\Saved\SaveGames. Coins, upgrade kits, skill points, spin tokens and totals. Close the game first.
+= %LOCALAPPDATA%\hotwheels2\Saved\SaveGames の PlayerProfile.sav。コイン、アップグレードキット、スキルポイント、スピントークン、合計。先にゲームを終了してください。
+
+Game screen: coins, upgrade kits, skill points, spin tokens and totals
+= ゲーム画面: コイン、アップグレードキット、スキルポイント、スピントークン、合計
+
+Slot1.sav from %LOCALAPPDATA%\DXM\Saved\SaveGames. Money, ice cream tokens, mercenary rank, and how many of each attachment you own. Close the game first.
+= %LOCALAPPDATA%\DXM\Saved\SaveGames の Slot1.sav。所持金、アイスクリームトークン、傭兵ランク、各アタッチメントの所持数。先にゲームを終了してください。
+
+Game screen: money, ice cream tokens, mercenary rank, and how many of each attachment you own
+= ゲーム画面: 所持金、アイスクリームトークン、傭兵ランク、各アタッチメントの所持数
+
+*.sav from %APPDATA%\RiseOfIndustry. Money, and unlimited money on or off. Close the game first.
+= %APPDATA%\RiseOfIndustry の *.sav。所持金と、無限の所持金のオン・オフ。先にゲームを終了してください。
+
+Game screen: money, and unlimited money on or off
+= ゲーム画面: 所持金と、無限の所持金のオン・オフ
+
+JDMSlot_S_b_*.sav from %LOCALAPPDATA%\JDM\Saved\SaveGames. Money, reputation and your driving records. Close the game first.
+= %LOCALAPPDATA%\JDM\Saved\SaveGames の JDMSlot_S_b_*.sav。所持金、評判、走行記録。先にゲームを終了してください。
+
+Game screen: money, reputation and your driving records
+= ゲーム画面: 所持金、評判、走行記録
+
+User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health, focus and action points of the party, and the gold, experience and items everyone carries. Close the game first.
+= AppData\LocalLow\IronOak Games\For The King II の User.ftk2。伝承、パーティーの体力・集中力・行動ポイント、各自のゴールド・経験値・アイテム。先にゲームを終了してください。
+
+Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
+= ゲーム画面: 伝承、パーティーの体力・集中力・行動ポイント、各自のゴールド・経験値・アイテム
+
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
+= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save の Macro。クレジット、解放済みのキャラクターと武器、装備セット、プレステージ、トークン。先にゲームを終了してください。
+
+Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
+= ゲーム画面: クレジット、解放済みのキャラクターと武器、装備セット、プレステージ、トークン
+
+AllManagers.dat.bson from AppData\LocalLow\Fallen Tree Games Ltd\The Precinct. Upgrade points and the ammunition for every weapon. Close the game first.
+= AppData\LocalLow\Fallen Tree Games Ltd\The Precinct の AllManagers.dat.bson。アップグレードポイントと各武器の弾薬。先にゲームを終了してください。
+
+Game screen: upgrade points and the ammunition for every weapon
+= ゲーム画面: アップグレードポイントと各武器の弾薬
+
+SteelSeed_Manual_1.sav from %LOCALAPPDATA%\SteelSeed\Saved\SaveGames. Glitch, gadget ammo and energy. Close the game first.
+= %LOCALAPPDATA%\SteelSeed\Saved\SaveGames の SteelSeed_Manual_1.sav。グリッチ、ガジェットの弾薬、エネルギー。先にゲームを終了してください。
+
+Game screen: Glitch, gadget ammo and energy
+= ゲーム画面: グリッチ、ガジェットの弾薬、エネルギー
+
+SaveGame00_Player.sav from %LOCALAPPDATA%\The First Berserker Khazan\Saved\SaveGames. Gold, Lacrima, skill points and attributes. Close the game first.
+= %LOCALAPPDATA%\The First Berserker Khazan\Saved\SaveGames の SaveGame00_Player.sav。ゴールド、ラクリマ、スキルポイント、能力値。先にゲームを終了してください。
+
+Game screen: gold, Lacrima, skill points and attributes
+= ゲーム画面: ゴールド、ラクリマ、スキルポイント、能力値
+
+maingame0.sav from %LOCALAPPDATA%\Project_Plague\Saved\<user ID>\GameSlots. Red Mercury, Red Mercury Essence, and every consumable and material carried or in storage. Close the game first.
+= %LOCALAPPDATA%\Project_Plague\Saved\<user ID>\GameSlots の maingame0.sav。赤水銀、赤水銀のエッセンス、所持中と保管中の消耗品と素材。先にゲームを終了してください。
+
+Game screen: Red Mercury, Red Mercury Essence, and every consumable and material carried or in storage
+= ゲーム画面: 赤水銀、赤水銀のエッセンス、所持中と保管中の消耗品と素材
+
+Save0 from %LOCALAPPDATA%\QZSim\Saved\SaveGames\<Steam ID>. Money, syringes, military and science points, and the food, fuel, medicine and ammunition of the base. Close the game first.
+= %LOCALAPPDATA%\QZSim\Saved\SaveGames\<Steam ID> の Save0。所持金、注射器、軍事ポイントと科学ポイント、基地の食料・燃料・医薬品・弾薬。先にゲームを終了してください。
+
+Game screen: money, syringes, military and science points, and the food, fuel, medicine and ammunition of the base
+= ゲーム画面: 所持金、注射器、軍事ポイントと科学ポイント、基地の食料・燃料・医薬品・弾薬
+
+Microplastics
+= マイクロプラスチック
+
+Umami crystals
+= うま味クリスタル
+
+Umami
+= うま味
+
+Shell health
+= 殻の耐久
+
+Fork
+= フォーク
+
+Heartkelp strength
+= ハートケルプの強さ
+
+Heartkelp pods
+= ハートケルプの個数
+
+Umami charges
+= うま味チャージ
+
+Barbed hooks carried
+= 所持できる釣り針
+
+Stowaways
+= ストアウェイ
+
+Umami techniques
+= うま味の技
+
+Home autosave
+= 自宅のオートセーブ
+
+Soldiers ready to fight
+= 戦える兵士
+
+Police investigation
+= 警察の捜査
+
+Cut (%)
+= 取り分 (%)
+
+Jobs per day
+= 1日の仕事数
+
+Upkeep
+= 維持費
+
+Hired heisters
+= 雇った強盗
+
+Hazard money
+= 危険手当
+
+Hazard points
+= 危険ポイント
+
+Finished missions
+= 完了したミッション
+
+Cleaning score
+= 清掃スコア
+
+Time (s)
+= 時間 (秒)
+
+Pay
+= 報酬
+
+Gold, first slot
+= ゴールド、スロット1
+
+Waiting
+= 待機中
+
+Ice cream tokens
+= アイスクリームトークン
+
+Mercenary rank
+= 傭兵ランク
+
+Attachments
+= アタッチメント
+
+Data disks
+= データディスク
+
+Belongings
+= 持ち物
+
+Belongings 1
+= 持ち物 1
+
+Belongings 2
+= 持ち物 2
+
+Belongings 3
+= 持ち物 3
+
+Belongings 4
+= 持ち物 4
+
+Gold donated to the temple
+= 神殿に寄付したゴールド
+
+Perk checks
+= パークのチェック
+
+Donations
+= 寄付
+
+DNA points
+= DNAポイント
+
+Laboratory
+= 研究所
+
+DNA points spent
+= 使ったDNAポイント
+
+Fury kills
+= フューリーキル
+
+Executions
+= 処刑
+
+Objects destroyed
+= 破壊した物
+
+Bursts
+= バースト
+
+Upgrades and skills bought
+= 購入した強化とスキル
+
+Upgrade kits
+= アップグレードキット
+
+Spin tokens
+= スピントークン
+
+Upgrade kits collected
+= 集めたアップグレードキット
+
+Skill points collected
+= 集めたスキルポイント
+
+Spin tokens collected
+= 集めたスピントークン
+
+Money won
+= 獲得した賞金
+
+Drift points
+= ドリフトポイント
+
+Best drift (points)
+= 最高ドリフト (ポイント)
+
+Longest drift (distance)
+= 最長ドリフト (距離)
+
+Longest drift (time)
+= 最長ドリフト (時間)
+
+Hold
+= 船倉
+
+Cores
+= コア
+
+Element bottles
+= 属性ボトル
+
+Combo hits
+= コンボヒット
+
+Gun upgrades
+= 銃の強化
+
+Skill chip upgrades
+= スキルチップの強化
+
+Gadget upgrades
+= ガジェットの強化
+
+Retreats
+= 撤退
+
+Weapons and armor
+= 武器と防具
+
+Cloth armor
+= 布防具
+
+Leather armor
+= 革防具
+
+Plate armor
+= 板金防具
+
+Riding and magic
+= 騎乗と魔法
+
+Elemental magic
+= 属性魔法
+
+Dark magic
+= 闇魔法
+
+Light magic
+= 光魔法
+
+Loadouts unlocked
+= 解放した装備セット
+
+Checkpoint
+= 検問所
+
+Military points
+= 軍事ポイント
+
+Quarantine medicine
+= 隔離用医薬品
+
+Unlimited money
+= 無限の所持金
+
+Cuts
+= カッツ
+
+Glitch
+= グリッチ
+
+Gadget ammo
+= ガジェットの弾薬
+
+Newest autosave
+= 最新のオートセーブ
+
+Autosaves
+= オートセーブ
+
+Your own saves
+= 手動セーブ
+
+Skill levels, autosaves
+= スキルレベル (オートセーブ)
+
+Ride hailing
+= 配車
+
+Law obedience
+= 法令順守
+
+Lacrima
+= ラクリマ
+
+Weapon mastery
+= 武器熟練度
+
+Attributes (names as in the save)
+= 能力値 (セーブ内の名前)
+
+Metal detector allowed
+= 金属探知機の使用許可
+
+Partner does the paperwork
+= 相棒が書類仕事をする
+
+Special handgun
+= 特殊ハンドガン
+
+9 mm submachine gun
+= 9mmサブマシンガン
+
+V80 MP
+= V80 MP
+
+ARM-16
+= ARM-16
+
+SV-47
+= SV-47
+
+Semi-automatic rifle
+= セミオートライフル
+
+Pump shotgun
+= ポンプショットガン
+
+Automatic shotgun
+= オートショットガン
+
+Sawed-off shotgun
+= ソードオフショットガン
+
+Stun gun
+= スタンガン
+
+Fire extinguisher
+= 消火器
+
+Top speed (km/h)
+= 最高速度 (km/h)
+
+Red Mercury
+= 赤水銀
+
+Red Mercury Essence
+= 赤水銀のエッセンス
+
+Madness
+= 狂気
+
+Red Mercury left where you fell
+= 倒れた場所に残した赤水銀
+
+Consumables in storage
+= 保管中の消耗品
+
+*_SaveSlot.hrs from %LOCALAPPDATA%\CarDealerSimulator\Saved. Money, reputation, bills, and the mileage and condition of every car. Close the game first.
+= %LOCALAPPDATA%\CarDealerSimulator\Saved の *_SaveSlot.hrs。所持金、評判、請求書、各車の走行距離と状態。先にゲームを終了してください。
+
+Game screen: money, reputation, bills, and the mileage and condition of every car
+= ゲーム画面: 所持金、評判、請求書、各車の走行距離と状態
+
+*.gd from AppData\LocalLow\Clover Bite\GRIME\Save Files. Mass, Ardor, hunt points and Breath. Close the game first.
+= AppData\LocalLow\Clover Bite\GRIME\Save Files の *.gd。質量、アルドール、ハントポイント、ブレス。先にゲームを終了してください。
+
+Game screen: Mass, Ardor, hunt points and Breath
+= ゲーム画面: 質量、アルドール、ハントポイント、ブレス
+
+Second repair machine
+= 2台目の修理機
+
+Electric tools
+= 電動工具
+
+Yours
+= 所有
+
+Cleaned (0 to 1)
+= 洗車度 (0〜1)
+
+Rust removed (0 to 1)
+= 除去したサビ (0〜1)
+
+Engine condition (0 to 1)
+= エンジンの状態 (0〜1)
+
+Ardor
+= アルドール
+
+Hunt points
+= ハントポイント
+
+Ardor on your last vessel
+= 前の器に残したアルドール
+
+Dealership
+= 販売店
+
+CrimeCleaner_Data\Saves in the game folder
+= ゲームフォルダーの CrimeCleaner_Data\Saves
+
+ZingangGame\Saved\SaveGames in the game folder or %LOCALAPPDATA%
+= ゲームフォルダーか %LOCALAPPDATA% の ZingangGame\Saved\SaveGames
+
+%USERPROFILE%\Saved Games\CrimeBoss\Steam\Saved\SaveGames (Epic instead of Steam for that version)
+= %USERPROFILE%\Saved Games\CrimeBoss\Steam\Saved\SaveGames (Epic版では Steam の代わりに Epic)
+
+%LOCALAPPDATA%\DXM\Saved\SaveGames (Saved_EOS for the Epic version)
+= %LOCALAPPDATA%\DXM\Saved\SaveGames (Epic版は Saved_EOS)
+
+Officer
+= 警官
+
+Hacker
+= ハッカー
+
+Kril
+= クリル
+
+Outer
+= アウター
+
+Rayton
+= レイトン
+
+Xiang Zixu
+= 向子緒
+
+Zoe
+= ゾーイ
+
+Khazan
+= カザン
+
+Wuchang
+= 無常
+
+DeadIsland2SaveGame.sav from %LOCALAPPDATA%\DeadIsland\Saved\SaveGames. Money, experience, medkits, fuses, crafting materials, zombie parts, ammunition, and the level of every weapon. Close the game first.
+= %LOCALAPPDATA%\DeadIsland\Saved\SaveGames の DeadIsland2SaveGame.sav。所持金、経験値、メディキット、ヒューズ、クラフト素材、ゾンビの部位、弾薬、各武器のレベル。先にゲームを終了してください。
+
+Game screen: money, experience, medkits, fuses, crafting materials, zombie parts, ammunition, and the level of every weapon
+= ゲーム画面: 所持金、経験値、メディキット、ヒューズ、クラフト素材、ゾンビの部位、弾薬、各武器のレベル
+
+Zombie parts
+= ゾンビの部位
+
+Fuses
+= ヒューズ
+
+The .dat file named after the campaign
+= キャンペーン名の .dat ファイル
+
+The file with SaveData and the slot number
+= SaveData とスロット番号が付いたファイル
+
+a .sav file named after the save
+= セーブ名の .sav ファイル
+
+a .sav file with a number and a code in its name
+= 名前に番号とコードが入った .sav ファイル
+
+sable_data_ and eight letters
+= sable_data_ と8文字
+
+savefile (no extension)
+= savefile (拡張子なし)
+
+Sets every material in this tab to 99, the most one character can carry.
+= このタブの素材をすべて99にします。1人のキャラクターが持てる上限です。
+
+Ellie
+= エリー
+
+Abby
+= アビー

@@ -1,0 +1,11 @@
+name = "GRIME"
+tab = "Vessel"
+accent = [170, 60, 50]
+kind = ".NET BinaryFormatter (SyncHandler+GeneralData)"
+markers = ["/playerDataJson/inventory/currencyAmount", "/playerStatus_ardor"]
+subtitle = '''*.gd from AppData\LocalLow\Clover Bite\GRIME\Save Files. Mass, Ardor, hunt points and Breath. Close the game first.'''
+tiles = [["Mass", "/playerDataJson/inventory/currencyAmount"], ["Ardor", "/playerStatus_ardor"], ["Level", "/playerStatus_level"]]
+
+[[sections]]
+title = "Vessel"
+rows = [["Mass", "/playerDataJson/inventory/currencyAmount"], ["Ardor", "/playerStatus_ardor"], ["Hunt points", "/playerDataJson/hunt/huntPoints"], ["Breath", "/playerStatus_breath"], ["Ardor on your last vessel", "/deadVessel_ardorAmount"]]

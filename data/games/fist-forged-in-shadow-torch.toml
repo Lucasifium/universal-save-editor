@@ -1,0 +1,15 @@
+name = "F.I.S.T.: Forged In Shadow Torch"
+tab = "Rayton"
+accent = [90, 140, 160]
+kind = "Unreal Engine save (ZingangGameProgress)"
+markers = ["/GameSlotSaveData/PlayerStorageData/Coins"]
+subtitle = '''SaveData 0.sav from ZingangGame\Saved\SaveGames. Money, data disks, health and stamina. Close the game first.'''
+tiles = [["Money", "/GameSlotSaveData/PlayerStorageData/Coins"], ["Data disks", "/GameSlotSaveData/PlayerStorageData/AbilityTreasuresTotal"]]
+
+[[sections]]
+title = "Money"
+rows = [["Money", "/GameSlotSaveData/PlayerStorageData/Coins"], ["Data disks", "/GameSlotSaveData/PlayerStorageData/AbilityTreasuresTotal"]]
+
+[[sections]]
+title = "Rayton"
+rows = [["Health", "/GameSlotSaveData/PlayerCharacterData/CurrentHealth"], ["Maximum health", "/GameSlotSaveData/PlayerCharacterData/MaxHealth"], ["Maximum stamina", "/GameSlotSaveData/PlayerCharacterData/MaxStamina"]]

@@ -25,7 +25,7 @@ const PAINT: &[u8] = b"sccv\x01\0\0\0\x01\0\0\0";
 /// The empty tournament-events chunk that ends the 'leot' block, right before the fame counter.
 const NEOT_EMPTY: &[u8] = b"neot\x06\x00\x00\x00\x00\x00\x00\x00";
 
-fn crc32c(d: &[u8]) -> u32 {
+pub fn crc32c(d: &[u8]) -> u32 {
     let mut crc = 0xFFFF_FFFFu32;
     for &b in d {
         crc ^= u32::from(b);
