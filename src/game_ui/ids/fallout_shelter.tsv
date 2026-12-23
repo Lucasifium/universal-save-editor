@@ -1,0 +1,492 @@
+# Fallout Shelter items: kind (W weapon, O outfit, J junk), id, name, who can wear it, number in the Survival Guide, has a recipe (r), may be added (+)
+W	032Pistol	.32 Pistol		0	r	+
+W	032Pistol_ArmorPiercing	Armor Piercing .32 Pistol		1	r	+
+W	032Pistol_Enhanced	Enhanced .32 Pistol		2	r	+
+W	032Pistol_Hardened	Hardened .32 Pistol		3	r	+
+W	032Pistol_Rusty	Rusty .32 Pistol		4	r	+
+W	032Pistol_WildBillsSidearm	Wild Bill's Sidearm		5	r	+
+W	50CalMachineGun	.50 Cal Machine Gun		238	r	+
+W	50CalMachineGun_ArmorPiercing	Armor Piercing .50 Cal Machine Gun		239	r	+
+W	50CalMachineGun_Enhanced	Enhanced .50 Cal Machine Gun		241	r	+
+W	50CalMachineGun_Hardened	Hardened .50 Cal Machine Gun		240	r	+
+W	50CalMachineGun_Rusty	Rusty .50 Cal Machine Gun		242	r	+
+W	AlienBlaster	Alien Blaster		6	r	+
+W	AlienBlaster_Amplified	Amplified Alien Blaster		7	r	+
+W	AlienBlaster_Destabilizer	Destabilizer		8	r	+
+W	AlienBlaster_Focused	Focused Alien Blaster		9	r	+
+W	AlienBlaster_Rusty	Rusty Alien Blaster		10	r	+
+W	AlienBlaster_Tuned	Tuned Alien Blaster		11	r	+
+W	AlienDisintegrator	Alien Disintegrator		191	r	+
+W	AlienDisintegrator_Enhanced	Enhanced Alien Disintegrator		198	r	+
+W	AlienDisintegrator_Hardened	Hardened Alien Disintegrator		197	r	+
+W	AlienDisintegrator_Rusty	Rusty Alien Disintegrator		199	r	+
+W	AmataPistol	Amata's Pistol		12		
+W	AssaultRifle	Assault Rifle		13	r	+
+W	AssaultRifle_ArmorPiercing	Armor Piercing Assault Rifle		14	r	+
+W	AssaultRifle_Enhanced	Enhanced Assault Rifle		15	r	+
+W	AssaultRifle_Hardened	Hardened Assault Rifle		16	r	+
+W	AssaultRifle_Infiltrator	Infiltrator		17	r	+
+W	AssaultRifle_Rusty	Rusty Assault Rifle		18	r	+
+W	AssaultronHead	Assaultron Head		193	r	+
+W	AssaultronHead_Enhanced	Enhanced Assaultron Head		216	r	+
+W	AssaultronHead_Hardened	Hardened Assaultron Head		215	r	+
+W	AssaultronHead_Rusty	Rusty Assaultron Head		217	r	+
+W	BBGun	BB Gun		19	r	+
+W	BBGun_ArmorPiercing	Armor Piercing BB Gun		20	r	+
+W	BBGun_Enhanced	Enhanced BB Gun		21	r	+
+W	BBGun_Hardened	Hardened BB Gun		22	r	+
+W	BBGun_RedRocket	Red Rocket		23	r	+
+W	BBGun_Rusty	Rusty BB Gun		24	r	+
+W	BOSAssaultRifle	BOS Assault Rifle		233	r	+
+W	BOSAssaultRifle_ArmorPiercing	Armor Piercing BOS Assault Rifle		229	r	+
+W	BOSAssaultRifle_Enhanced	Enhanced BOS Assault Rifle		230	r	+
+W	BOSAssaultRifle_Hardened	Hardened BOS Assault Rifle		231	r	+
+W	BOSAssaultRifle_Rusty	Rusty BOS Assault Rifle		232	r	+
+W	CombatShotgun	Combat Shotgun		26	r	+
+W	CombatShotgun_CharonsShotgun	Charon's Shotgun		27	r	+
+W	CombatShotgun_DoubleBarrelled	Double-Barrel Combat Shotgun		28	r	+
+W	CombatShotgun_Enhanced	Enhanced Combat Shotgun		29	r	+
+W	CombatShotgun_Hardened	Hardened Combat Shotgun		30	r	+
+W	CombatShotgun_Rusty	Rusty Combat Shotgun		31	r	+
+W	Cryolator	Cryolator		243		+
+W	EnclavePlasmaRifle	Enclave Plasma Rifle		252		+
+W	Fatman	Fat Man		32	r	+
+W	Fatman_Enhanced	Enhanced Fat Man		33	r	+
+W	Fatman_Guided	Guided Fat Man		34	r	+
+W	Fatman_Hardened	Hardened Fat Man		35	r	+
+W	Fatman_Mirv	MIRV		36	r	+
+W	Fatman_Rusty	Rusty Fat Man		37	r	+
+W	Fist	Fist		38		
+W	Flamer	Flamer		39	r	+
+W	Flamer_Burnmaster	Burnmaster		40	r	+
+W	Flamer_Enhanced	Enhanced Flamer		41	r	+
+W	Flamer_Hardened	Hardened Flamer		42	r	+
+W	Flamer_Pressurized	Pressurized Flamer		43	r	+
+W	Flamer_Rusty	Rusty Flamer		44	r	+
+W	GatlingLaser	Gatling Laser		45	r	+
+W	GatlingLaser_Amplified	Amplified Gatling Laser		46	r	+
+W	GatlingLaser_Focused	Focused Gatling Laser		47	r	+
+W	GatlingLaser_Rusty	Rusty Gatling Laser		48	r	+
+W	GatlingLaser_Tuned	Tuned Gatling Laser		49	r	+
+W	GatlingLaser_Vengeance	Vengeance		50	r	+
+W	GaussPistol_Enhanced	Enhanced Gauss Pistol		213	r	+
+W	GaussPistol_Focused	Focused Gauss Pistol		214	r	+
+W	GaussPistol_Hardened	Hardened Gauss Pistol		212	r	+
+W	GaussPistol_Rusty	Rusty Gauss Pistol		188	r	+
+W	GaussRifle	Gauss Rifle		51	r	+
+W	GaussRifle_Accelerated	Accelerated Gauss Rifle		190	r	+
+W	GaussRifle_Enhanced	Enhanced Gauss Rifle		53	r	+
+W	GaussRifle_Hardened	Hardened Gauss Rifle		54	r	+
+W	GaussRifle_Magnetro4000	Magnetron 4000		55	r	+
+W	GaussRifle_Rusty	Rusty Gauss Rifle		56	r	+
+W	GhoulRevolver	Ghoul Revolver		221	r	+
+W	GrognaksAxe	Grognak's Axe		194	r	+
+W	HuntingRifle	Hunting Rifle		57	r	+
+W	HuntingRifle_ArmorPiercing	Armor Piercing Hunting Rifle		58	r	+
+W	HuntingRifle_Enhanced	Enhanced Hunting Rifle		59	r	+
+W	HuntingRifle_Hardened	Hardened Hunting Rifle		60	r	+
+W	HuntingRifle_OlPainless	Ol' Painless		61	r	+
+W	HuntingRifle_Rusty	Rusty Hunting Rifle		62	r	+
+W	InstitutePistol	Institute Pistol		161	r	+
+W	InstitutePistol_Apotheosis	Apotheosis		166	r	+
+W	InstitutePistol_Improved	Improved Institute Pistol		163	r	+
+W	InstitutePistol_Incendiary	Incendiary Institute Pistol		162	r	+
+W	InstitutePistol_Scattered	Scattered Institute Pistol		165	r	+
+W	InstitutePistol_Scoped	Scoped Institute Pistol		164	r	+
+W	InstituteRifle	Institute Rifle		167	r	+
+W	InstituteRifle_Excited	Excited Institute Rifle		169	r	+
+W	InstituteRifle_Long	Long Institute Rifle		168	r	+
+W	InstituteRifle_NightVision	Night-Vision Institute Rifle		170	r	+
+W	InstituteRifle_Targeting	Targeting Institute Rifle		171	r	+
+W	InstituteRifle_VirgilsRifle	Virgil's Rifle		172	r	+
+W	JunkJet	Junk Jet		173	r	+
+W	JunkJet_Electrified	Electrified Junk Jet		176	r	+
+W	JunkJet_Flaming	Flaming Junk Jet		177	r	+
+W	JunkJet_RecoilCompensated	Recoil Compensated Junk Jet		174	r	+
+W	JunkJet_Tactical	Tactical Junk Jet		175	r	+
+W	JunkJet_TechniciansRevenge	Technician's Revenge		178	r	+
+W	KelloggsPistol	Kellogg's Pistol		253		+
+W	LaserMusket	Laser Musket		63	r	+
+W	LaserPistol	Laser Pistol		64	r	+
+W	LaserPistol_Amplified	Amplified Laser Pistol		65	r	+
+W	LaserPistol_Focused	Focused Laser Pistol		66	r	+
+W	LaserPistol_Rusty	Rusty Laser Pistol		67	r	+
+W	LaserPistol_SmugglersEnd	Smuggler's End		68	r	+
+W	LaserPistol_Tuned	Tuned Laser Pistol		69	r	+
+W	LaserRifle	Laser Rifle		70	r	+
+W	LaserRifle_Amplified	Amplified Laser Rifle		71	r	+
+W	LaserRifle_Focused	Focused Laser Rifle		72	r	+
+W	LaserRifle_Rusty	Rusty Laser Rifle		73	r	+
+W	LaserRifle_Tuned	Tuned Laser Rifle		74	r	+
+W	LaserRifle_WaserWifle	Wazer Wifle		75	r	+
+W	LeverActionRifle_Henrietta	Henrietta		179		+
+W	Magnum	Scoped .44		76	r	+
+W	Magnum_ArmorPiercing	Armor Piercing Scoped .44		77	r	+
+W	Magnum_Blackhawk	Blackhawk		78	r	+
+W	Magnum_Enhanced	Enhanced Scoped .44		79	r	+
+W	Magnum_Hardened	Hardened Scoped .44		80	r	+
+W	Magnum_Rusty	Rusty Scoped .44		81	r	+
+W	MaresLeg	Mare's Leg		218	r	+
+W	Melee_BaseballBat	Baseball Bat		182	r	+
+W	Melee_ButcherKnife	Butcher Knife		183	r	+
+W	Melee_FireHydrantBat	Fire Hydrant Bat		186	r	+
+W	Melee_KitchenKnife	Kitchen Knife		181	r	+
+W	Melee_Pickaxe	Pickaxe		184	r	+
+W	Melee_PoolCue	Pool Cue		180	r	+
+W	Melee_RaiderSword	Relentless Raider Sword		185	r	+
+W	Minigun	Minigun		82	r	+
+W	Minigun_ArmorPiercing	Armor Piercing Minigun		83	r	+
+W	Minigun_Enhanced	Enhanced Minigun		84	r	+
+W	Minigun_Hardened	Hardened Minigun		85	r	+
+W	Minigun_LeadBelcher	Lead Belcher		86	r	+
+W	Minigun_Rusty	Rusty Minigun		87	r	+
+W	MissilLauncher	Missile Launcher		88	r	+
+W	MissilLauncher_Enhanced	Enhanced Missile Launcher		89	r	+
+W	MissilLauncher_Guided	Guided Missile Launcher		90	r	+
+W	MissilLauncher_Hardened	Hardened Missile Launcher		91	r	+
+W	MissilLauncher_MissLauncher	Miss Launcher		92	r	+
+W	MissilLauncher_Rusty	Rusty Missile Launcher		93	r	+
+W	MountainMomma	Mountain Momma		196	r	+
+W	PipePistol	Pipe Pistol		144	r	+
+W	PipePistol_Auto	Auto Pipe Pistol		147	r	+
+W	PipePistol_HairTrigger	Hair Trigger Pipe Pistol		143	r	+
+W	PipePistol_Heavy	Heavy Pipe Pistol		145	r	+
+W	PipePistol_LittleBrother	Little Brother		148	r	+
+W	PipePistol_Scoped	Scoped Pipe Pistol		146	r	+
+W	PipeRifle	Pipe Rifle		149	r	+
+W	PipeRifle_Bayoneted	Bayoneted Pipe Rifle		153	r	+
+W	PipeRifle_BigSister	Big Sister		154	r	+
+W	PipeRifle_Calibrated	Calibrated Pipe Rifle		150	r	+
+W	PipeRifle_Long	Long Pipe Rifle		151	r	+
+W	PipeRifle_NightVision	Night-Vision Pipe Rifle		152	r	+
+W	Pistol	10mm Pistol		94	r	+
+W	Pistol_ArmorPiercing	Armor Piercing 10mm Pistol		95	r	+
+W	Pistol_Enhanced	Enhanced 10mm Pistol		96	r	+
+W	Pistol_Hardened	Hardened 10mm Pistol		97	r	+
+W	Pistol_LoneWanderer	Lone Wanderer		98	r	+
+W	Pistol_Rusty	Rusty 10mm Pistol		99	r	+
+W	PlasmaCaster	Plasma Caster		52	r	+
+W	PlasmaCaster_Enhanced	Enhanced Plasma Caster		207	r	+
+W	PlasmaCaster_Hardened	Hardened Plasma Caster		206	r	+
+W	PlasmaCaster_Rusty	Rusty Plasma Caster		208	r	+
+W	PlasmaPistol	Plasma Pistol		100	r	+
+W	PlasmaPistol_Amplified	Amplified Plasma Pistol		101	r	+
+W	PlasmaPistol_Focused	Focused Plasma Pistol		102	r	+
+W	PlasmaPistol_MPLXNovasurge	MPLX Novasurge		103	r	+
+W	PlasmaPistol_Rusty	Rusty Plasma Pistol		104	r	+
+W	PlasmaPistol_Tuned	Tuned Plasma Pistol		105	r	+
+W	PlasmaRifle	Plasma Rifle		106	r	+
+W	PlasmaRifle_Amplified	Amplified Plasma Rifle		107	r	+
+W	PlasmaRifle_Focused	Focused Plasma Rifle		108	r	+
+W	PlasmaRifle_MeanGreenMonster	Mean Green Monster		109	r	+
+W	PlasmaRifle_Rusty	Rusty Plasma Rifle		110	r	+
+W	PlasmaRifle_Tuned	Tuned Plasma Rifle		111	r	+
+W	PlasmaThrower	Plasma Thrower		155	r	+
+W	PlasmaThrower_Agitated	Agitated Plasma Thrower		156	r	+
+W	PlasmaThrower_Boosted	Boosted Plasma Thrower		158	r	+
+W	PlasmaThrower_DragonsMaw	Dragon's Maw		160	r	+
+W	PlasmaThrower_Overcharged	Overcharged Plasma Thrower		159	r	+
+W	PlasmaThrower_Tactical	Tactical Plasma Thrower		157	r	+
+W	PoliceBaton	Police Baton		112		
+W	PowerFist	Power Fist		189	r	+
+W	PowerFist_Enhanced	Enhanced Power Fist		210	r	+
+W	PowerFist_Hardened	Hardened Power Fist		209	r	+
+W	PowerFist_Rusty	Rusty Power Fist		211	r	+
+W	PowerFistEd	Ed's Custom Power Fist		195	r	+
+W	PulseRifle	Pulse Rifle		192	r	+
+W	PulseRifle_Enhanced	Enhanced Pulse Rifle		201	r	+
+W	PulseRifle_Hardened	Hardened Pulse Rifle		200	r	+
+W	PulseRifle_Rusty	Rusty Pulse Rifle		202	r	+
+W	RadiumRifle	Radium Rifle		245		+
+W	Railgun	Railway Rifle		113	r	+
+W	Railgun_Accelerated	Accelerated Railway Rifle		114	r	+
+W	Railgun_Enhanced	Enhanced Railway Rifle		115	r	+
+W	Railgun_Hardened	Hardened Railway Rifle		116	r	+
+W	Railgun_Railmaster	Railmaster		117	r	+
+W	Railgun_Rusty	Rusty Railway Rifle		118	r	+
+W	Rifle	Lever-Action Rifle		119	r	+
+W	Rifle_ArmorPiercing	Armor Piercing Lever-Action Rifle		120	r	+
+W	Rifle_Enhanced	Enhanced Lever-Action Rifle		121	r	+
+W	Rifle_Hardened	Hardened Lever-Action Rifle		122	r	+
+W	Rifle_LincolnsRepeater	Lincoln's Repeater		123	r	+
+W	Rifle_Rusty	Rusty Lever-Action Rifle		124	r	+
+W	Ripper	Ripper		187	r	+
+W	Ripper_Enhanced	Enhanced Ripper		204	r	+
+W	Ripper_Hardened	Hardened Ripper		203	r	+
+W	Ripper_Rusty	Rusty Ripper		205	r	+
+W	SawedOffShotgun	Sawed-Off Shotgun		125	r	+
+W	SawedOffShotgun_DoubleBarrelled	Double-Barrel Sawed-Off Shotgun		126	r	+
+W	SawedOffShotgun_Enhanced	Enhanced Sawed-Off Shotgun		127	r	+
+W	SawedOffShotgun_Hardened	Hardened Sawed-Off Shotgun		128	r	+
+W	SawedOffShotgun_Kneecapper	Kneecapper		129	r	+
+W	SawedOffShotgun_Rusty	Rusty Sawed-Off Shotgun		130	r	+
+W	Shotgun	Shotgun		131	r	+
+W	Shotgun_DoubleBarrelled	Double-Barrel Shotgun		132	r	+
+W	Shotgun_Enhanced	Enhanced Shotgun		133	r	+
+W	Shotgun_FarmersDaughter	Farmer's Daughter		134	r	+
+W	Shotgun_Hardened	Hardened Shotgun		135	r	+
+W	Shotgun_Rusty	Rusty Shotgun		136	r	+
+W	SniperRifle	Sniper Rifle		137	r	+
+W	SniperRifle_ArmorPiercing	Armor Piercing Sniper Rifle		138	r	+
+W	SniperRifle_Enhanced	Enhanced Sniper Rifle		139	r	+
+W	SniperRifle_Hardened	Hardened Sniper Rifle		140	r	+
+W	SniperRifle_Rusty	Rusty Sniper Rifle		141	r	+
+W	SniperRifle_VictoryRifle	Victory Rifle		142	r	+
+W	SuperSledge	Super Sledge		244		+
+W	SurgicalRipper	Surgical Ripper		235	r	+
+W	SurgicalRipper_Enhanced	Enhanced Surgical Ripper		236	r	+
+W	SurgicalRipper_Hardened	Hardened Surgical Ripper		237	r	+
+W	SurgicalRipper_Rusty	Rusty Surgical Ripper		234	r	+
+W	T60Pistol	T60 Pistol		219	r	+
+W	T60Pistol_ArmorPiercing	Armor Piercing T60 Pistol		225	r	+
+W	T60Pistol_Enhanced	Enhanced T60 Pistol		224	r	+
+W	T60Pistol_Hardened	Hardened T60 Pistol		223	r	+
+W	T60Pistol_Rusty	Rusty T60 Pistol		222	r	+
+W	TranqPistol	Tranq Gun		220	r	+
+W	TranqPistol_Enhanced	Enhanced Tranq Gun		228	r	+
+W	TranqPistol_Hardened	Hardened Tranq Gun		227	r	+
+W	TranqPistol_Rusty	Rusty Tranq Gun		226	r	+
+W	TriBeamLaserRifle	Tri-Beam Laser Rifle		25		+
+W	UltraciteGatling1	Ultracite Gatling Laser		248	r	+
+W	UltraciteGatling2	Maximized Ultracite Gatling Laser		247	r	+
+W	UltracitePlasma1	Ultracite Plasma Rifle		251	r	+
+W	UltracitePlasma2	Optimized Ultracite Plasma Rifle		246	r	+
+W	UltraciteSword1	Ultracite Sword		249	r	+
+W	UltraciteSword2	Ultracite Sword2		250	r	+
+O	AbrahamSpecial	Abraham's Relaxedwear	m	0	r	+
+O	ActionWeddingDress	Action Wedding Dress	f	180	r	+
+O	AlienSpaceSuit	Alien Space Suit		166		+
+O	AlienSpaceSuitEnemy	Alien Space Suit (enemy)	m	169		
+O	AlistairSpecial	Tenpenny's Suit	m	1	r	+
+O	AllNightware	Nightwear		2	r	+
+O	AllNightware_Lucky	Lucky Nightwear		3	r	+
+O	AllNightware_Naughty	Naughty Nightwear		4	r	+
+O	AmataSpecial	Amata's Jumpsuit	f	5		
+O	ArgyleSweater	Accountant Outfit	m	146		+
+O	BaseballUniform	Baseball Uniform		137	r	+
+O	BattleArmor	Battle Armor		6	r	+
+O	BattleArmor_Heavy	Heavy Battle Armor		7	r	+
+O	BattleArmor_Sturdy	Sturdy Battle Armor		8	r	+
+O	BishopSpecial	Clergy Outfit	m	9	r	+
+O	BittercupSpecial	Bittercup's Outfit	f	10	r	+
+O	BOSCasual	BOS Casual		176	r	+
+O	BOSUniform	BoS Uniform		134	r	+
+O	BOSUniform_Advanced	Advanced BoS Uniform		135	r	+
+O	BOSUniform_Expert	Expert BoS Uniform		136	r	+
+O	BowlingShirt	Drag Racer	m	139	r	+
+O	BusinessDress	Agent Provocateur	f	152		+
+O	BusinessSuit	Business Suit	m	148		+
+O	ButchSpecial	Tunnel Snakes' Outfit	m	11	r	+
+O	CaitsCorset	Cait's Corset	f	188		+
+O	CheckeredShirt	Spring Casualwear	m	128	r	+
+O	ColonelSpecial	Autumn's Uniform	m	12	r	+
+O	CombatArmor	Combat Armor		13	r	+
+O	CombatArmor_Heavy	Heavy Combat Armor		14	r	+
+O	CombatArmor_Sturdy	Sturdy Combat Armor		15	r	+
+O	ComedianSpecial	Comedian Outfit	m	16	r	+
+O	costume_01	Casual01		17		
+O	costume_02	Casual02		18		
+O	costume_03	Casual03		19		
+O	costume_04	Casual04		20		
+O	costume_05	Casual05		21		
+O	costume_06	Casual06		22		
+O	costume_07	Casual07		23		
+O	costume_08	Casual08		24		
+O	costume_09	Casual09		25		
+O	costume_10	Casual10		26		
+O	CourserUniform	Courser Uniform		211		+
+O	CromwellSpecial	Confessor Cromwell's Rags	m	27	r	+
+O	Detective	Detective Outfit	m	158		+
+O	DooWopOutfit	Doo-Wop Singer	f	145	r	+
+O	DrLiSpecial	Doctor Li's Outfit	f	28		
+O	ElderLyonsSpecial	Elder Lyon's Robe	m	29		
+O	EmpressSpecial	Republic Robes	f	30	r	+
+O	EnclaveOfficerUniform	Enclave Officer Uniform		201		+
+O	EnclaveOfficerUniform_Helmetless	Enclave Officer Uniform (no helmet)		206		+
+O	EnclavePowerArmor	Enclave Power Armor		199		+
+O	EnclaveSecurityOutfit	Enclave Security Outfit		184	r	+
+O	EnclaveSecurityOutfit_Helmetless	Enclave Security Outfit (no helmet)		205		+
+O	EngineerSpecial	Engineer Outfit	f	31	r	+
+O	EulogyJonesSpecial	Eulogy Jones' Suit	m	32	r	+
+O	FarHarborSpecial	Tattered Longcoat	m	155		+
+O	FlightSuit	Flight Suit		122	r	+
+O	FlightSuit_Advanced	Advanced Flight Suit		123	r	+
+O	FlightSuit_Expert	Expert Flight Suit		124	r	+
+O	FormalWear	Formal Wear		33	r	+
+O	FormalWear_Fancy	Fancy Formal Wear		34	r	+
+O	FormalWear_Lucky	Lucky Formal Wear		35	r	+
+O	Gen1Synth	Gen1 Synth	m	209		+
+O	Gen2SynthEnemy	Gen2 Synth Enemy	m	210		
+O	GreaserSpecial	Greaser Outfit	m	36	r	+
+O	HandymanJumpsuit	Handyman Jumpsuit		37	r	+
+O	HandymanJumpsuit_Advanced	Advanced Jumpsuit		38	r	+
+O	HandymanJumpsuit_Expert	Expert Jumpsuit		39	r	+
+O	HanksPowerArmor	Hank's Power Armor	m	190		+
+O	HarknessSpecial	Harkness' Security Uniform	m	40		
+O	HazmatSuit	Wasteland Gear		41	r	+
+O	HazmatSuit_Heavy	Heavy Wasteland Gear		42	r	+
+O	HazmatSuit_Sturdy	Sturdy Wasteland Gear		43	r	+
+O	Horseman_DeathJacket	Death's Jacket		163		+
+O	Horseman_FamineVestment	Famine's Vestment		160		+
+O	Horseman_PestilencePlating	Pestilence's Plating		161		+
+O	Horseman_WarArmor	War's Armor		162		+
+O	HunterGear_Bounty	Bounty Hunter Gear		120	r	+
+O	HunterGear_Mutant	Mutant Hunter Gear		121	r	+
+O	HunterGear_Treasure	Treasure Hunter Gear		119	r	+
+O	Incognito	Incognito Leisurewear		170	r	+
+O	InstituteJumper_Advanced	Advanced Institute Jumper		132	r	+
+O	InstituteJumper_Expert	Expert Institute Jumper		133	r	+
+O	JacketTshirt	Motorcycle Jacket		150		+
+O	JailhouseRocker	Jailhouse Rocker	m	194		+
+O	JamesSpecial	Dad's Lab Uniform	m	44		
+O	JerichoSpecial	Jericho's Leather Armor	m	45		
+O	JobinsonsJersey	Rackie Jobinson's Jersey		157		+
+O	jumpsuit	Vault Suit		46		+
+O	KelloggsOutfit	Kellogg's Armor	m	213		+
+O	KingSpecial	Medieval Ruler Outfit	m	47	r	+
+O	KnightSpecial	Knight Armor	m	48	r	+
+O	LabCoat	Lab Coat		49	r	+
+O	LabCoat_Advanced	Advanced Lab Coat		50	r	+
+O	LabCoat_Expert	Expert Lab Coat		51	r	+
+O	LegatesArmor	Legate's Armor	m	195		+
+O	LibrarianSpecial	Librarian Outfit	f	52	r	+
+O	LifeguardOutfit	Lifeguard Outfit		138	r	+
+O	LoungeShirt	Bowling Shirt	m	149		+
+O	LucasSpecial	Sheriff's Duster	m	53	r	+
+O	LucysVaultSuit	Lucy's Vault Suit		172	r	+
+O	LucysYellowDress	Lucy's Yellow Dress	f	197		+
+O	MaJuneJacket	Ma June Jacket		174	r	+
+O	MaximusJacket	Maximus' Jacket	m	193		+
+O	MayorSpecial	Mayor Outfit	m	54	r	+
+O	MechanicJumpsuit	Mechanic Jumpsuit	m	129	r	+
+O	MetalArmor_Heavy	Heavy Metal Armor		127	r	+
+O	MetalArmor_Sturdy	Sturdy Metal Armor		126	r	+
+O	MetalArmorRaiderBoss	Metal Armor Raider Boss		143		+
+O	MilitaryJumpsuit	Military Fatigues		55	r	+
+O	MilitaryJumpsuit_Commander	Commander Fatigues		56	r	+
+O	MilitaryJumpsuit_Officer	Officer Fatigues		57	r	+
+O	MoiraSpecial	Moira's RobCo Jumpsuit	f	58		
+O	MojaveWastelandSurvivor	Mojave Wasteland Survivor	f	100		+
+O	MoldaversArmor	Moldaver's Armor		181	r	+
+O	MoviefanSpecial	Movie Fan Outfit	f	59	r	+
+O	MrBurkeSpecial	Mr. Burke's Businesswear	m	60		
+O	MrHousesSuit	Mr. House's Suit	m	192		+
+O	NCR_Ranger	NCR Ranger Outfit		168	r	+
+O	NCR_Ranger_Helmetless	NCR Ranger Outfit (no helmet)		204		+
+O	NCRPowerArmor	NCR Power Armor		196		+
+O	NinjaSuit	Ninja Outfit	m	61	r	+
+O	NormalClothing	Normal Clothing		62		+
+O	OrionsExplorerGear	Orion's Explorer Gear	m	203		+
+O	OverseerClaffsJumpsuit	Pioneer Overseer Suit	m	200	r	+
+O	PaladinDansesPowerArmor	Paladin Danse's Power Armor	m	208		+
+O	PaladinDansesPowerArmorWithHelmet	Paladin Danse's Power Armor (helmet)	m	214		+
+O	PaladinJacket	BoS Paladin Jacket		191		+
+O	PiperSpecial	Piper's Outfit	f	116	r	+
+O	PolkaDotDress	Polka Dot Sundress	f	142	r	+
+O	PowerArmor	T-45a Power Armor		63	r	+
+O	PowerArmor_51a	T-51a Power Armor		64	r	+
+O	PowerArmor_51d	T-51d Power Armor		65	r	+
+O	PowerArmor_51f	T-51f Power Armor		66	r	+
+O	PowerArmor_MkI	X-01 Mk I Power Armor		67	r	+
+O	PowerArmor_MkIV	X-01 Mk IV Power Armor		68	r	+
+O	PowerArmor_MkVI	X-01 Mk VI Power Armor		69	r	+
+O	PowerArmor_T45d	T-45d Power Armor		70	r	+
+O	PowerArmor_T45f	T-45f Power Armor		71	r	+
+O	PowerArmor_T60a	T-60a Power Armor		72	r	+
+O	PowerArmor_T60d	T-60d Power Armor		73	r	+
+O	PowerArmor_T60f	T-60f Power Armor		74	r	+
+O	PrestonSpecial	Minuteman Uniform	m	75	r	+
+O	PrewarCowboy	Prewar Cowboy Costume		178	r	+
+O	PrinceSpecial	Nobility Outfit	m	76	r	+
+O	ProfessorSpecial	Professor Outfit	m	77	r	+
+O	RadiationSuit	Radiation Suit		78	r	+
+O	RadiationSuit_Advanced	Advanced Radiation Suit		79	r	+
+O	RadiationSuit_Expert	Expert Radiation Suit		80	r	+
+O	RaiderArmor	Raider Armor		81	r	+
+O	RaiderArmor_Heavy	Heavy Raider Armor		82	r	+
+O	RaiderArmor_Sturdy	Sturdy Raider Armor		83	r	+
+O	RegsDirtyBlackSuit	Regs' Dirty Black Suit	m	202		+
+O	RiotGear	Merc Gear		84	r	+
+O	RiotGear_Heavy	Heavy Merc Gear		85	r	+
+O	RiotGear_Sturdy	Sturdy Merc Gear		86	r	+
+O	RobCoFactoryUniform	RobCo Factory Uniform		165		+
+O	RobCoRdSuit	RobCo R&D Suit		164		+
+O	RobCoRdSuit_Helmetless	RobCo R&D Suit (no helmet)		207		+
+O	RobotArmor	Robot Armor		167		+
+O	RothchildSpecial	Scribe Rothchild's Robe	m	87	r	+
+O	RottedDuster	The Ghoul's Coat		171	r	+
+O	SantaSuit_Original	Original Santa Suit		159		+
+O	SarahSpecial	Lyon's Pride Armor	f	88		
+O	ScarredPowerArmor	Scarred Power Armor		177	r	+
+O	ScientistScrubs	Junior Officer Uniform		89	r	+
+O	ScientistScrubs_Commander	Commander Uniform		90	r	+
+O	ScientistScrubs_Officer	Officer Uniform		91	r	+
+O	ScifiSpecial	Sci-Fi Fan Outfit	m	92	r	+
+O	Scorched	Scorched		187		
+O	ScorchedHeavy	Scorched (heavy)		186		
+O	ScribeRobe	Scribe Robe		93	r	+
+O	ScribeRobe_Elder	Elder Robe		94	r	+
+O	ScribeRobe_Initiate	Initiate Robe		95	r	+
+O	SequinDress	Vault Socialite	f	140	r	+
+O	SlasherSpecial	Horror Fan Outfit	m	96	r	+
+O	SleazySuit	Sleazy Suit		175	r	+
+O	SleekSuit	Sleek Suit		183	r	+
+O	SodaFountainDress	Soda Fountain Dress	f	144	r	+
+O	SoldierSpecial	Soldier Uniform	f	97	r	+
+O	SpecialThemeHalloween	Ghost Costume		113		+
+O	SpecialThemeHalloween2	Skeleton Costume		117		+
+O	SpecialThemeThanksGiving	Pilgrim Outfit		115		+
+O	SpecialThemeXmas	Santa Suit		114		+
+O	SpecialThemeXmas2	Elf Outfit		118		+
+O	SportsfanSpecial	Sports Fan Outfit	m	98	r	+
+O	StarPaladinSpecial	Cross' Power Armor	f	99		
+O	SurgeonSpecial	Surgeon Outfit	f	198	r	+
+O	SurvivorSpecial	Survivor Armor	m	101	r	+
+O	Suspenders	Bespoke Attire	m	147		+
+O	SweaterVest	Pre-War Suburbanite	m	112	r	+
+O	Swimsuit	Swimsuit		125	r	+
+O	SwingDress	Swing Dress	f	153		+
+O	SynthArmor_Heavy	Heavy Synth Armor		130	r	+
+O	ThreedogSpecial	Three Dog's Outfit	m	102	r	+
+O	TiedBlouse	Country Girl	f	154		+
+O	UtilityJumpsuit	Armored Vault Suit		103	r	+
+O	UtilityJumpsuit_Heavy	Heavy Vault Suit		104	r	+
+O	UtilityJumpsuit_Sturdy	Sturdy Vault Suit		105	r	+
+O	ValentinesTrenchCoat	Valentine's Trench Coat	m	212		+
+O	Vault33Suit	Vault 33 Suit		173	r	+
+O	VaultSecurityOutfit	Vault Security Outfit		185	r	+
+O	Vest	Post-War Casanova	m	131	r	+
+O	WaitressUniform	Waitress Uniform	f	151		+
+O	WandererArmor	Leather Armor		106	r	+
+O	WandererArmor_Heavy	Heavy Leather Armor		107	r	+
+O	WandererArmor_Sturdy	Sturdy Leather Armor		108	r	+
+O	WastelandSurgeon	Wasteland Surgeon		109	r	+
+O	WastelandSurgeon_Doctor	Wasteland Doctor		110	r	+
+O	WastelandSurgeon_Settler	Wasteland Medic		111	r	+
+O	WeddingDress	Wedding Dress	f	179	r	+
+O	WilzigsTravelwear	Wilzig's Travelwear		182	r	+
+O	WorkDress	Rural Schoolmarm	f	141	r	+
+O	WrestlerSpecial	Wrestler Outfit	m	156	r	+
+O	ZekesJacketAndJeans	Zeke's Jacket and Jeans	m	189		+
+J	AlarmClock	Alarm Clock		AlarmClock		+
+J	BaseballGlove	Baseball Glove		BaseballGlove		+
+J	BrahminHide	Brahmin Hide		BrahminHide		+
+J	Camera	Camera		Camera		+
+J	ChemistrySet	Chemistry Flask		ChemistrySet		+
+J	DeskFan	Desk Fan		DeskFan		+
+J	DuctTape	Duct Tape		DuctTape		+
+J	GiddyupButtercup	Giddyup Buttercup		GiddyupButtercup		+
+J	Globe	Globe		Globe		+
+J	GoldWatch	Gold Watch		GoldWatch		+
+J	MagnifyingGlass	Magnifying Glass		MagnifyingGlass		+
+J	Microscope	Microscope		Microscope		+
+J	MilitaryCircuitBoard	Military Circuit Board		MilitaryCircuitBoard		+
+J	MilitaryDuctTape	Military Duct Tape		MilitaryDuctTape		+
+J	Shovel	Shovel		Shovel		+
+J	TeddyBear	Teddy Bear		TeddyBear		+
+J	ToyCar	Toy Car		ToyCar		+
+J	TriFoldFlag	Tri-Fold Flag		TriFoldFlag		+
+J	Ultracite	Ultracite		Ultracite		+
+J	Wonderglue	Wonderglue		Wonderglue		+
+J	YaoGuaiHide	Yao Guai Hide		YaoGuaiHide		+
+J	Yarn	Yarn		Yarn		+
