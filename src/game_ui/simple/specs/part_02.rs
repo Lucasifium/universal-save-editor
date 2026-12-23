@@ -31,13 +31,15 @@ pub(super) const MSC: Spec = Spec {
     accent: (214, 168, 46),
     kind: Some(crate::fmt::es2::KIND),
     markers: &["/PlayerMoney", "/PlayerHunger"],
-    subtitle: "defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.",
+    subtitle: "Open defaultES2File.txt. Money is in marks. The needs run from 0 (fine) to 100 (passing out).",
     tiles: &[("Money (mk)", "/PlayerMoney"), ("Hunger", "/PlayerHunger"), ("Thirst", "/PlayerThirst"), ("Fatigue", "/PlayerFatigue")],
     sections: &[Section {
         title: "Player",
         rows: &[
             ("Money (mk)", "/PlayerMoney"), ("Hunger", "/PlayerHunger"), ("Thirst", "/PlayerThirst"), ("Fatigue", "/PlayerFatigue"),
             ("Stress", "/PlayerStress"), ("Urine", "/PlayerUrine"), ("Dirtiness", "/PlayerDirtiness"),
+            (tx("Drunkenness"), "/PlayerDrunk"), (tx("Body weight"), "/PlayerWeight"), (tx("Unpaid fines"), "/PlayerFines"),
+            (tx("Unpaid electricity bill"), "/ElectricityUnpaidBills"), (tx("Unpaid phone bill"), "/PhoneUnpaidBills"), (tx("Lottery jackpot"), "/LottoPot"),
         ],
     }],
     lists: &[],
@@ -228,6 +230,82 @@ pub(super) const LEGO_CLASSIC: Spec = Spec {
     sections: &[Section { title: "Studs", rows: &[("Studs", "/Studs"), ("Game", "/Game")] }],
     lists: &[],
     tables: &[],
+};
+
+pub(super) const LEGO_COMPLETE_SAGA: Spec = Spec {
+    name: "LEGO Star Wars: The Complete Saga",
+    tab: "Saga",
+    accent: (240, 200, 40),
+    kind: Some(crate::fmt::lego_classic::KIND_COMPLETE_SAGA),
+    markers: &["/Studs", "/Chapters"],
+    subtitle: tx("A SaveGameN file. The gold brick total follows what you change."),
+    tiles: &[("Studs", "/Studs"), (tx("Gold bricks"), "/Gold bricks")],
+    sections: &[],
+    lists: &[],
+    tables: &[Table {
+        title: "Chapters",
+        path: "/Chapters",
+        name: &[],
+        only: &[],
+        cols: &[(tx("Open"), "/Open"), (tx("Story finished"), "/Story"), (tx("True Jedi"), "/True Jedi"), (tx("Minikits"), "/Minikits"), (tx("Red brick"), "/Red brick")],
+        names: &[],
+    }],
+};
+
+// ------------------------------------------------------------------ Dragon Ball Xenoverse 2
+
+pub(super) const XENOVERSE_2: Spec = Spec {
+    name: "Dragon Ball Xenoverse 2",
+    tab: "Account",
+    accent: (240, 140, 40),
+    kind: Some(crate::fmt::xenoverse2::KIND),
+    markers: &["/Account/Zeni"],
+    subtitle: tx("DBXV2.sav. Items and skills are shared by all your characters. Edit offline only."),
+    tiles: &[("Zeni", "/Account/Zeni"), ("TP medals", "/Account/TP medals")],
+    sections: &[],
+    lists: &[
+        List { title: tx("Mix items"), path: "/Mix items", shape: Shape::Map, names: &[], max: Some(Max {
+                ids: &["Senzu Beansprout", "Soul Echo Device", "Soul Diffusion Mix Dev.", "Energy Shard", "Energy Crystal", "All-Energy Shard", "All-Energy Crystal", "Regen Shard", "Regen Crystal", "All-Regen Shard", "All-Regen Crystal", "Aura Shard", "Aura Crystal", "All-Aura Shard", "All-Aura Crystal", "Guard Shard", "Guard Crystal", "All-Guard Shard", "All-Guard Crystal", "Antidote Drop", "Antidote Essence", "Shape Up Drop", "Shape Up Essence", "Small Mix Capsule", "Med. Mix Capsule", "High Mix Capsule", "Ultimate Mix Capsule", "Super Mix Capsule", "Super Mix Capsule Z", "Hercule Badge (Common)", "Hercule Badge (Uncommon)", "Hercule Badge (Rare)", "Hercule Badge (Super Rare)", "Hercule Badge (Legendary)"],
+                cap: crate::fmt::xenoverse2::STACK,
+                caps: &[],
+                estimate: false,
+                label: "",
+                about: tx("Sets the shards, crystals, mix capsules, badges and devices to 99, the most a stack holds. Food and presents stay as they are."),
+            }) },
+        List { title: tx("Capsules"), path: "/Capsules", shape: Shape::Map, names: &[], max: Some(Max {
+                ids: &["*"],
+                cap: crate::fmt::xenoverse2::STACK,
+                caps: &[],
+                estimate: false,
+                label: tx("Max capsules"),
+                about: tx("Sets every capsule in the list to 99, the most a stack holds."),
+            }) },
+        List { title: tx("Super Souls"), path: "/Super Souls", shape: Shape::Map, names: &[], max: None },
+        List { title: tx("Tops"), path: "/Tops", shape: Shape::Map, names: &[], max: None },
+        List { title: tx("Bottoms"), path: "/Bottoms", shape: Shape::Map, names: &[], max: None },
+        List { title: tx("Gloves"), path: "/Gloves", shape: Shape::Map, names: &[], max: None },
+        List { title: tx("Shoes"), path: "/Shoes", shape: Shape::Map, names: &[], max: None },
+        List { title: tx("Accessories"), path: "/Accessories", shape: Shape::Map, names: &[], max: None },
+    ],
+    tables: &[Table { title: "Characters", path: "/Characters", name: &[], only: &[], cols: &[(tx("Level"), "/Level"), (tx("Experience"), "/Experience"), (tx("Attribute points"), "/Attribute points"), (tx("Health"), "/Health"), (tx("Ki"), "/Ki"), (tx("Basic attack"), "/Basic attack"), (tx("Strike supers"), "/Strike supers"), (tx("Ki blast supers"), "/Ki blast supers"), (tx("Stamina"), "/Stamina")], names: &[] }],
+};
+
+// ------------------------------------------------------------------ X4: Foundations
+
+pub(super) const X4: Spec = Spec {
+    name: "X4: Foundations",
+    tab: "Pilot",
+    accent: (80, 190, 230),
+    kind: Some(crate::fmt::x4::KIND),
+    markers: &["/Credits"],
+    subtitle: tx("Credits, faction standing, the pilot's inventory and the crew. Ships, stations and the rest of the save stay as they are."),
+    tiles: &[("Credits", "/Credits")],
+    sections: &[],
+    lists: &[
+        List { title: tx("Faction standing"), path: "/Standing", shape: Shape::Map, names: &[], max: None },
+        List { title: "Inventory", path: "/Inventory", shape: Shape::Map, names: &[], max: None },
+    ],
+    tables: &[Table { title: "Crew", path: "/Crew", name: &["/Name"], only: &[], cols: &[("Piloting", "/Piloting"), ("Morale", "/Morale"), ("Management", "/Management"), ("Engineering", "/Engineering"), ("Boarding", "/Boarding")], names: &[] }],
 };
 
 // ------------------------------------------------------------------ Mutant Year Zero: Road to Eden
