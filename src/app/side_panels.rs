@@ -305,7 +305,7 @@ impl App {
                                     let Some(b) = data.get(o..o + 4) else { continue };
                                     let mut v = u32::from_le_bytes(b.try_into().unwrap());
                                     ui.label(label);
-                                    if ui.add(egui::DragValue::new(&mut v).range(0..=99_999_999)).changed() {
+                                    if crate::widgets::drag(ui, egui::DragValue::new(&mut v).range(0..=99_999_999)).changed() {
                                         byte_edit = Some((o, v.to_le_bytes().to_vec()));
                                         status = Some(Ok(trf("Set {0} to {1}", &[&label, &v])));
                                     }

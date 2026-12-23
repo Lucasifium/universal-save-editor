@@ -1,0 +1,31 @@
+name = "Two Point Campus"
+tab = "Campus"
+accent = [230, 120, 60]
+kind = "Two Point Campus save"
+markers = ["/Balance", "/UniversityLevel/Level"]
+subtitle = '''<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Money, loans, salaries, and the energy and happiness of everyone on campus. Close the game first.'''
+tiles = [["Money", "/Balance"]]
+
+[[sections]]
+title = "Campus"
+rows = [
+    ["Money", "/Balance"],
+]
+
+[[tables]]
+title = "Loans"
+path = "/LoansSaveData/Loans/2"
+name = []
+cols = [["Left to pay", "/OutstandingBalance"]]
+
+[[tables]]
+title = "Staff"
+path = "/Staff/2"
+name = []
+cols = [["Salary", "/Salary"]]
+
+[[tables]]
+title = "People on campus"
+path = "/Characters/2"
+name = ["/CharacterName/UserSpecifiedName"]
+cols = [["Happiness", "/Attributes/Happiness/Value"], ["Energy", "/Attributes/Energy/Value"]]

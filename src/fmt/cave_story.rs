@@ -12,6 +12,7 @@ use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Cave Story save";
+pub const PLUS_KIND: &str = "Cave Story+ save";
 const MAGIC: &[u8] = b"Do041220";
 const FREEWARE: usize = 0x604;
 const PLUS: usize = 0x20020;
@@ -46,7 +47,9 @@ fn u32at(d: &[u8], at: usize) -> u32 {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    (d.len() == FREEWARE || d.len() == PLUS) && d.starts_with(MAGIC) && slots(d).iter().all(|&o| &d[o + 0x218..o + 0x21C] == b"FLAG")
+    let used = slots(d);
+    // A player can start in the second or third slot and leave the first one empty.
+    !used.is_empty() && used.iter().all(|&o| d[o..o + 8] == *MAGIC && &d[o + 0x218..o + 0x21C] == b"FLAG")
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -86,7 +89,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&p("Ammo"), at + 16, Kind::U32, 0, 999);
         }
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(
+    Ok(b.finish(if plus { PLUS_KIND } else { KIND }, Checksum::None).with_note(
         crate::i18n::tx("Close the game first. Weapons fill the slots from Weapon 1 with no gaps: to add one, pick its type in the first empty slot and set Level to 1."),
     ))
 }
@@ -129,6 +132,11 @@ mod tests {
         assert_eq!(out[2 * SLOT + 0x1C], 50);
         assert_eq!(out[2 * SLOT + 0x38 + 20], 13);
         assert!(doc.set("/Slot 3/Health", Value::from(0)).is_err());
+
+        d[..8].fill(0);
+        assert!(parse(&d).unwrap().view.pointer("/Slot 1").is_none());
+        d[2 * SLOT..2 * SLOT + 8].fill(0);
+        assert!(!looks(&d));
 
         let f = profile()[..FREEWARE].to_vec();
         let doc = parse(&f).unwrap();

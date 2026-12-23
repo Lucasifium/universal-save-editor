@@ -1,0 +1,32 @@
+name = "Lollipop Chainsaw RePOP"
+tab = "Player"
+accent = [240, 80, 150]
+kind = "Unreal Engine save (BP_SaveData_C)"
+markers = ["/SaveData/StoryModeData/PlayStage/MedalTotal", "/SaveData/StoryModeData/PlayStage/PlatinumTotal"]
+subtitle = '''lollipop.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode. Close the game first.'''
+tiles = [
+    ["Zombie medals", "/SaveData/StoryModeData/PlayStage/MedalTotal"],
+    ["Platinum medals", "/SaveData/StoryModeData/PlayStage/PlatinumTotal"],
+]
+
+[[sections]]
+title = "Story mode"
+rows = [
+    ["Zombie medals", "/SaveData/StoryModeData/PlayStage/MedalTotal"],
+    ["Platinum medals", "/SaveData/StoryModeData/PlayStage/PlatinumTotal"],
+    ["Health", "/SaveData/StoryModeData/PlayStage/Health"],
+    ["Lollipops", "/SaveData/StoryModeData/PlayStage/LollipopCount"],
+    ["Chainsaw Blaster rounds", "/SaveData/StoryModeData/PlayStage/Bullet"],
+    ["Nick tickets", "/SaveData/StoryModeData/PlayStage/NickRouletteCount"],
+]
+
+[[sections]]
+title = "Ranking mode"
+rows = [
+    ["Zombie medals", "/SaveData/RankingModeData/PlayStage/MedalTotal"],
+    ["Platinum medals", "/SaveData/RankingModeData/PlayStage/PlatinumTotal"],
+    ["Health", "/SaveData/RankingModeData/PlayStage/Health"],
+    ["Lollipops", "/SaveData/RankingModeData/PlayStage/LollipopCount"],
+    ["Chainsaw Blaster rounds", "/SaveData/RankingModeData/PlayStage/Bullet"],
+    ["Nick tickets", "/SaveData/RankingModeData/PlayStage/NickRouletteCount"],
+]

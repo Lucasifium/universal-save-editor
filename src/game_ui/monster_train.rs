@@ -29,7 +29,7 @@ fn hidden(n: f64, first: f64) -> Value {
 fn drag(ui: &mut Ui, was: i64, range: std::ops::RangeInclusive<i64>, name: &str) -> Option<i64> {
     let mut v = was;
     let most = *range.end();
-    let r = ui.add_sized([80.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(range).clamp_existing_to_range(false));
+    let r = crate::widgets::drag_sized(ui, [80.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(range).clamp_existing_to_range(false));
     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, name));
     (v != was && !super::only_left(&r, was as f64, v as f64, most as f64, 0)).then_some(v)
 }

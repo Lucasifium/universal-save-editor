@@ -132,7 +132,7 @@ fn number(ui: &mut Ui, cx: &mut GameCtx, label: &str, at: &str, most: i64) {
     let Some(have) = cx.int(at) else { return };
     cx.label(ui, label, at); // i18n-ok: translated by the caller
     let mut v = have;
-    let r = ui.add_enabled_ui(cx.can_edit(at), |ui| ui.add_sized([70.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(0..=most).clamp_existing_to_range(false).speed(0.1))).inner;
+    let r = ui.add_enabled_ui(cx.can_edit(at), |ui| crate::widgets::drag_sized(ui, [70.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(0..=most).clamp_existing_to_range(false).speed(0.1))).inner;
     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, label));
     ui.weak(format!("/ {most}")); // i18n-ok: a number
     if v != have && !super::only_left(&r, have as f64, v as f64, most as f64, 0) {
@@ -237,33 +237,37 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         });
     });
     panel(ui, tr("World"), |ui| {
-        ui.label(RichText::new(tr("Modules")).strong());
-        ui.weak(tr("The modules you have found in each area. They light up its pillar and open its module doors."));
-        area_grid(ui, "hld_modules", 8, |ui, a, n, name| {
-            let Some(table) = text(cx, "/cl").map(str::to_string) else { return };
-            let (key, ids) = MODULES[a];
-            let was = module_has(&table, key, ids[n]);
-            let mut on = was;
-            let r = ui.add_enabled(cx.can_edit("/cl"), egui::Checkbox::without_text(&mut on));
-            r.widget_info(|| egui::WidgetInfo::selected(egui::WidgetType::Checkbox, true, on, name));
-            if on != was {
-                cx.set("/cl", json!(module_set(&table, key, ids[n], on)));
-            }
-        });
-        ui.add_space(8.0);
-        ui.label(RichText::new(tr("Monoliths read")).strong());
-        area_grid(ui, "hld_tablets", 4, |ui, a, n, name| {
-            // Numbered 1 to 16: north, south, east, west.
-            let first = [1, 9, 5, 13][a];
-            tick(ui, cx, "/tablet", first + n as i64, name, &[]);
-        });
-        ui.add_space(8.0);
-        ui.label(RichText::new(tr("Warp points")).strong());
-        ui.horizontal_wrapped(|ui| {
-            for (id, name) in [(4, tr("Town")), (1, tr("North")), (0, tr("East")), (3, tr("South")), (2, tr("West"))] {
-                tick(ui, cx, "/warp", id, name, &[]);
-                ui.label(name); // i18n-ok: translated above
-                ui.add_space(12.0);
+        columns(ui, 420.0, 2, |ui, i| {
+            if i == 0 {
+                ui.label(RichText::new(tr("Modules")).strong());
+                ui.weak(tr("The modules you have found in each area. They light up its pillar and open its module doors."));
+                area_grid(ui, "hld_modules", 8, |ui, a, n, name| {
+                    let Some(table) = text(cx, "/cl").map(str::to_string) else { return };
+                    let (key, ids) = MODULES[a];
+                    let was = module_has(&table, key, ids[n]);
+                    let mut on = was;
+                    let r = ui.add_enabled(cx.can_edit("/cl"), egui::Checkbox::without_text(&mut on));
+                    r.widget_info(|| egui::WidgetInfo::selected(egui::WidgetType::Checkbox, true, on, name));
+                    if on != was {
+                        cx.set("/cl", json!(module_set(&table, key, ids[n], on)));
+                    }
+                });
+            } else {
+                ui.label(RichText::new(tr("Monoliths read")).strong());
+                area_grid(ui, "hld_tablets", 4, |ui, a, n, name| {
+                    // Numbered 1 to 16: north, south, east, west.
+                    let first = [1, 9, 5, 13][a];
+                    tick(ui, cx, "/tablet", first + n as i64, name, &[]);
+                });
+                ui.add_space(8.0);
+                ui.label(RichText::new(tr("Warp points")).strong());
+                ui.horizontal_wrapped(|ui| {
+                    for (id, name) in [(4, tr("Town")), (1, tr("North")), (0, tr("East")), (3, tr("South")), (2, tr("West"))] {
+                        tick(ui, cx, "/warp", id, name, &[]);
+                        ui.label(name); // i18n-ok: translated above
+                        ui.add_space(12.0);
+                    }
+                });
             }
         });
     });

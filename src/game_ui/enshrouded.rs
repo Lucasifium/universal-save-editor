@@ -91,7 +91,7 @@ fn skills(ui: &mut Ui, cx: &mut GameCtx) {
 
 /// One piece of gear: its name, level, upgrades and durability.
 fn piece(ui: &mut Ui, cx: &mut GameCtx, p: &str) {
-    egui::Frame::none().fill(super::inset_fill(ui, ACCENT)).rounding(8.0).inner_margin(8.0).show(ui, |ui| {
+    egui::Frame::none().fill(super::inset_fill(ui, ACCENT)).inner_margin(8.0).show(ui, |ui| {
         ui.set_width(ui.available_width());
         let at = |k: &str| join(p, k);
         let level = cx.int(&at("Base level")).map(|l| l + cx.int(&at("Upgrades")).unwrap_or(0));

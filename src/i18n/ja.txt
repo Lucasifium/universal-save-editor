@@ -3458,14 +3458,14 @@ Gear you add early lets you into places the story opens later. Shop upgrades are
 SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's Time Shards, gear, play time, deaths and New Game Plus. Close the game first.
 = %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger の SaveGame.txt（全文字が暗号化されており、復号して再び暗号化します）。各スロットのタイムシャード、装備、プレイ時間、死亡回数、ニューゲーム＋。先にゲームを終了してください。
 
-Game screen: each save slot's Time Shards, gear, play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you
-= ゲーム画面：各スロットのタイムシャード、装備、プレイ時間、死亡回数、ニューゲーム＋の回数。暗号化されたテキストは自動で復号し、再び暗号化します
+Game screen: each save slot's Time Shards, gear, play time, deaths and New Game Plus count
+= ゲーム画面：各スロットのタイムシャード、装備、プレイ時間、死亡回数、ニューゲーム＋の回数
 
 GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics. Close the game first.
 = AppData\\LocalLow\\Contingent99\\Wizard of Legend の GameData.gd（.NET BinaryFormatter、その場で読み書き）。カオスジェム、プレイ時間、衣装、アルカナ、レリック。先にゲームを終了してください。
 
-Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock. .NET BinaryFormatter, read and written in place
-= ゲーム画面：カオスジェム、プレイ時間、衣装、すべてのアルカナ・シグネチャー・レリックの解放。.NET BinaryFormatter、その場で読み書き
+Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock
+= ゲーム画面：カオスジェム、プレイ時間、衣装、すべてのアルカナ・シグネチャー・レリックの解放
 
 # src/games.rs
 
@@ -7335,11 +7335,11 @@ Beastling Call
 Elegy of the Deep
 = Elegy of the Deep
 
-Game screen: geo, masks, notches, Pale Ore, every charm and ability, spells, maps and pins, the Hunter's Journal, stag stations and the Hall of Gods; decrypted and encrypted again on save
-= ゲーム画面：ジオ、仮面、ノッチ、青白い鉱石、すべてのお守りと能力、呪文、マップとピン、狩猟者の日誌、牡鹿の駅、神の間。復号し、保存時に再び暗号化します
+Game screen: geo, masks, notches, Pale Ore, every charm and ability, spells, maps and pins, the Hunter's Journal, stag stations and the Hall of Gods
+= ゲーム画面：ジオ、仮面、ノッチ、青白い鉱石、すべてのお守りと能力、呪文、マップとピン、狩猟者の日誌、牡鹿の駅、神の間
 
-Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, every tool and silk skill, items, maps, stations and the Hunter's Journal; decrypted and encrypted again on save. Has a Max crafting materials button
-= ゲーム画面：ロザリオ、殻の欠片、仮面、絹、針、能力、紋章、すべての道具と絹の技、アイテム、マップ、駅、狩猟者の日誌。復号し、保存時に再び暗号化します。「クラフト素材を最大に」ボタン付き
+Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, every tool and silk skill, items, maps, stations and the Hunter's Journal. Has a Max crafting materials button
+= ゲーム画面：ロザリオ、殻の欠片、仮面、絹、針、能力、紋章、すべての道具と絹の技、アイテム、マップ、駅、狩猟者の日誌。「クラフト素材を最大に」ボタン付き
 
 # src/game_ui/re_box.rs
 
@@ -11661,8 +11661,8 @@ SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 coppe
 gameN.sav is a list of 1,000 values, one per line (stored as base64 text); the screen names the lines worked out by the Luna Nights save editor. Abilities and keys are owned when the value equals their line number (80 to 84, 90 to 94) and 0 when not.
 = gameN.sav は1行に1つ、計1,000個の値のリスト（base64テキストで保存）です。画面にはLuna Nightsセーブエディタが突き止めた行の名前が表示されます。アビリティと鍵は、値が行番号（80〜84、90〜94）と等しいときに所持、そうでなければ0です。
 
-r_profile<id>.json in the QuickSave folder. Stardust is the meta currency; the unlocked items live in r_items.json, which the game encrypts (not opened). Mastery and records are in the r_stats file.
-= r_profile<id>.json（QuickSave フォルダ内）。スターダストはメタ通貨です。解放済みアイテムは r_items.json にあり、ゲームが暗号化しているため開けません。熟練度と記録は r_stats ファイルにあります。
+r_profile<id>.json in the QuickSave folder: Stardust, reveries and preferences. Mastery and records are in the r_stats file.
+= QuickSave フォルダーの r_profile<id>.json: スターダスト、レベリー、設定。マスタリーと記録は r_stats ファイルにあります。
 
 r_stats<id>.json in the QuickSave folder: mastery and the record of every traveler.
 = r_stats<id>.json（QuickSave フォルダ内）：各旅人の熟練度と記録。
@@ -13593,9 +13593,6 @@ Coins, player 2
 Cold
 = 寒さ
 
-Collectible counters (gold bricks, chips, tokens) count entries in the save, not their state, so they are in the Tree. Save slot files come with a BackupCopy file; edit both.
-= 収集品カウンター（ゴールドブリック、チップ、トークン）は状態ではなくセーブ内のエントリ数を数えるため、ツリーにあります。スロットのファイルにはBackupCopyファイルが付属するので、両方を編集してください。
-
 Collectibles
 = 収集品
 
@@ -13691,9 +13688,6 @@ Cop XP
 
 Coppers
 = 銅貨
-
-Copy the first value to every wallet field
-= 最初の値をすべての財布フィールドにコピー
 
 Core Eject
 = Core Eject
@@ -17455,8 +17449,8 @@ Profile.dat next to CaveStory+.exe: up to three save slots. Equipment, items and
 Profile.dat of the freeware release: one save.
 = フリーウェア版のProfile.dat：セーブは1つ。
 
-Profit Factor
-= 利益係数
+Base Profit Factor
+= Profit Factor（基本値）
 
 Profit quota
 = 利益ノルマ
@@ -19097,9 +19091,6 @@ Studs
 Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
 = LEGO Star Wars(2005)、The Complete Saga、Batman、Indiana JonesのStuds。
 
-Studs now: {1}. The game keeps the wallet in {0} places; the buttons write all of them.
-= 現在のStuds:{1}。ゲームは財布を{0}か所に保持しており、ボタンはそのすべてに書き込みます。
-
 Stuns
 = スタン回数
 
@@ -20048,9 +20039,6 @@ Wall:
 Wallet
 = 財布
 
-Wallet fields
-= 財布の項目
-
 Wanderers beaten
 = 倒した放浪者
 
@@ -20362,8 +20350,8 @@ count
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt（items.txt にショップのアイテムがあります）。お金の単位はマルクです。欲求は 0（良好）から 100（失神）までで、空腹や喉の渇きなどは低めに設定するのがおすすめです。
 
-drgs.dat. Plain JSON; close the game before editing.
-= drgs.dat。プレーンな JSON です。編集前にゲームを終了してください。
+The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one. Close the game first.
+= ゲームはスロットごとに 4 つのファイル (drg_save_slot<n>_0 から _3) を順番に使います。いちばん新しいものを編集してください。先にゲームを終了してください。
 
 e.g. Smithing
 = 例: Smithing
@@ -35285,8 +35273,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot)
 = ゲーム画面: Terra トークン、各惑星のテラフォーミングレベル、酸素、渇き、体力、ゲーム設定、バックパック内の原材料 (すべてのアイテムが 1 スロットを使うため、空きスロットを埋める クラフト素材を最大に ボタン付き)
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Has a Max crafting materials button
-= ゲーム画面: Will のゴールド、経過日数、銀行家への投資額、バックパックと装備中のアイテム (名前付き。数と付呪レベル付き)。JSON として開き、同じ形式で書き戻します。「クラフト素材を最大に」ボタン付き
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Has a Max crafting materials button
+= ゲーム画面: Will のゴールド、経過日数、銀行家への投資額、バックパックと装備中のアイテム (名前付き。数と付呪レベル付き)。「クラフト素材を最大に」ボタン付き
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree
 = ゲーム画面: Yagami の所持金と HP。ゲームのキーで復号し、チェックサムを正しく保ちます。その他の値はすべてツリーに表示されます
@@ -35333,8 +35321,8 @@ Game screen: cash, every tool's ammunition and range, damage and size upgrades
 Game screen: cash, fuel, ammunition, supplies and the day of the expedition
 = ゲーム画面: 所持金、燃料、弾薬、物資、探検の日数
 
-Game screen: cash, kudos and hard mode. .NET BinaryFormatter, read and written in place
-= ゲーム画面: 所持金、称賛、ハードモード。.NET BinaryFormatter で、その場で読み書きします
+Game screen: cash, kudos and hard mode
+= ゲーム画面: 所持金、称賛、ハードモード
 
 Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
 = ゲーム画面: プロフィールの所持金、レベル、XP、スキルポイントとパークポイント。ADF ファイル自身の型定義から読み取り、その場で編集します
@@ -35342,8 +35330,8 @@ Game screen: cash, level, XP and the skill and perk points of the profile, read 
 Game screen: cash, level, experience, skill points and hard mode. Plain JSON
 = ゲーム画面: 所持金、レベル、経験値、スキルポイント、ハードモード。プレーンな JSON です
 
-Game screen: cash, the player's meters and the hard mode and permadeath flags (marguerite.txt). .NET BinaryFormatter, read and written in place; the vehicle, garden and other files open for Tree editing
-= ゲーム画面: 所持金、プレイヤーのメーター、ハードモードとパーマデスのフラグ (marguerite.txt)。.NET BinaryFormatter で、その場で読み書きします。車両、庭などのファイルはツリー編集で開きます
+Game screen: cash, the player's meters and the hard mode and permadeath flags (marguerite.txt); the vehicle, garden and other files open for Tree editing
+= ゲーム画面: 所持金、プレイヤーのメーター、ハードモードとパーマデスのフラグ (marguerite.txt)
 
 Game screen: cash
 = ゲーム画面: 所持金
@@ -35462,11 +35450,8 @@ Game screen: every Mania Mode and Encore Mode slot (state, character, zone, live
 Game screen: every faction's money, influence, operations, research, boost, mission control and space resources
 = ゲーム画面: すべての勢力の資金、影響力、作戦、研究、ブースト、ミッションコントロール、宇宙資源
 
-Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read and round-tripped on Warhammer II and Troy campaign saves
-= ゲーム画面: すべての勢力の国庫 (自分の勢力が先頭、補充ボタン付き)。セーブ内のキャンペーンは展開し、その上位にあるすべてのサイズを再計算して編集し、再び圧縮します (ファイルは大きくなります)。Warhammer II と Troy のキャンペーンセーブで読み込みと書き戻しを確認済みです
-
-Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows)
-= ゲーム画面: すべての勢力の国庫 (自分の勢力が先頭、補充ボタン付き)。セーブ内のキャンペーンは展開し、その上位にあるすべてのサイズを再計算して編集し、再び圧縮します (ファイルは大きくなります)
+Game screen: every faction's treasury, yours first, with a button to fill it
+= ゲーム画面: すべての勢力の国庫 (自分の勢力が先頭、補充ボタン付き)
 
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = ゲーム画面: フラッシュ内のすべてのファイルとそのコイン、各パーティメンバーのレベル、経験値、HP/PP、基本ステータス、アイテム、属性ごとの Djinn (キャラクターに与える、セットする、待機させる、取り上げる)。Golden Sun ではパスワードが The Lost Age に引き継ぐストーリー上の選択。チェックサムは正しく保たれます。
@@ -35552,8 +35537,8 @@ Game screen: for every save on the Controller Pak the lives and each level's red
 Game screen: francs and Creed Points, smoke bombs, berserk darts, medicine, bullets, cherry bombs and stun grenades. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks
 = ゲーム画面: フラン、Creed Points、煙幕弾、バーサークダーツ、薬、弾丸、チェリーボム、スタングレネード。セーブのスクランブルを解除し (アカウントのキーはファイルから算出)、展開して、ブロックチェックとともに再び圧縮します
 
-Game screen: funds, hull tier, sanity and catch counts. .NET BinaryFormatter, read and written in place
-= ゲーム画面: 資金、船体ティア、正気度、釣果数。.NET BinaryFormatter で、その場で読み書きします
+Game screen: funds, hull tier, sanity and catch counts
+= ゲーム画面: 資金、船体ティア、正気度、釣果数
 
 Game screen: funds, months and days passed, difficulty, scientists and engineers, every soldier's rank, missions, kills and stats, and the stores of the first three bases, from an OpenXcom or OpenXcom Extended save (also plays The X-Com Files and X-Piratez). The data part of the file is rewritten on save
 = ゲーム画面: 資金、経過した月数と日数、難易度、科学者とエンジニア、すべての兵士のランク、ミッション数、撃破数、ステータス、最初の 3 つの基地の備蓄。OpenXcom または OpenXcom Extended のセーブが対象です (The X-Com Files と X-Piratez でも使えます)。ファイルのデータ部分は保存時に書き直されます
@@ -35699,8 +35684,8 @@ Game screen: magic crystals, ancient blood, chaos cores, the permanent upgrade l
 Game screen: meat (money), level, experience, the class and resistances, the stats, skills and perks by name, and the inventory with quantities
 = ゲーム画面: 肉 (所持金)、レベル、経験値、クラスと耐性、名前付きのステータス、スキル、パーク、数量付きのインベントリ
 
-Game screen: memento souls, red souls, souls, upgrade levels, health and difficulty. .NET BinaryFormatter, read and written in place
-= ゲーム画面: メメントソウル、赤いソウル、ソウル、アップグレードレベル、体力、難易度。.NET BinaryFormatter で、その場で読み書きします
+Game screen: memento souls, red souls, souls, upgrade levels, health and difficulty
+= ゲーム画面: メメントソウル、赤いソウル、ソウル、アップグレードレベル、体力、難易度
 
 Game screen: metal shards, skill points and every named resource, with level and experience shown. Has a Max crafting materials button
 = ゲーム画面: 金属の破片、スキルポイント、名前付きの各リソース。レベルと経験値も表示されます。「クラフト素材を最大に」ボタン付き
@@ -35906,17 +35891,14 @@ Game screen: souls, coins, keys, health potions, the horsemen's powers, and the 
 Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you
 = ゲーム画面: 使用可能な現金、オフショア口座、レベル、悪名ランクとポイント、スキルポイント、未使用のパークポイント、Continental コイン。セーブの XOR 暗号化、ブロックチェックサム、最終ハッシュは自動で処理されます
 
-Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file. The unlocked items are in an encrypted file that is not opened
-= ゲーム画面: プロフィールファイルのスターダスト、使用済みスターダスト、完了した夢想、優先するトラベラーと難易度、および stats ファイルのすべてのトラベラーのマスタリーレベル、マスタリーポイント、記録。アンロック済みのアイテムは暗号化されたファイルにあり、開きません
+Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file
+= ゲーム画面: プロフィールファイルのスターダスト、使用済みスターダスト、完了した夢想、優先するトラベラーと難易度、および stats ファイルのすべてのトラベラーのマスタリーレベル、マスタリーポイント、記録
 
 Game screen: stats, gold, EXP, items, phone and equipment (by name), and the route record (kills per area, Genocide and Pacifist flags, boss outcomes); every line of the file can be edited.
 = ゲーム画面: ステータス、ゴールド、EXP、アイテム、携帯電話、装備 (名前別)、ルートの記録 (エリアごとの撃破数、Genocide と Pacifist のフラグ、ボスの結果)。ファイルのすべての行を編集できます。
 
 Game screen: strawberries, deaths and other totals, chapters unlocked, the assist options, and each chapter's cassette, completion, full clear and heart for the A, B and C sides
 = ゲーム画面: イチゴ、死亡回数などの合計、アンロック済みのチャプター、アシストオプション、A、B、C サイドそれぞれの各チャプターのカセット、クリア、フルクリア、ハート
-
-Game screen: studs (every wallet field written together) and play time; the encryption is handled for you and everything else is in the Tree.
-= ゲーム画面: スタッド (すべてのウォレット欄をまとめて書き込み) とプレイ時間。暗号化は自動で処理され、その他はすべてツリーにあります。
 
 Game screen: supplies, flowers, Ghost Flowers, bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides with a Max crafting materials button, and technique points to spend; the legend earned on Tsushima and Iki Island is shown
 = ゲーム画面: 物資、花、Ghost Flower、竹、イチイ材、蝋木、鉄、鋼、ゴールド、リネン、革、絹、捕食動物の毛皮 (「クラフト素材を最大に」ボタン付き)、使用可能な技ポイント。対馬と壱岐島で獲得した伝説が表示されます
@@ -40639,8 +40621,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
 = ゲーム画面：各ハンターのゼニー、ギルドポイント、ハンターランクポイント、名前つきのアイテムボックス（アイテムの追加もできます）、ポーチの所持数、各ハンターの装飾品（追加もできます）。暗号化されたセーブはSteamアカウントで開きます
 
-Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save
-= ゲーム画面：ペセタ、スピネル、アタッシュケース内のすべての数を名前で表示（武器、弾薬、ハーブ、財宝、キーアイテム、チャーム）。Steam アカウントで復号し、保存時に再び暗号化します
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms)
+= ゲーム画面：ペセタ、スピネル、アタッシュケース内のすべての数を名前で表示（武器、弾薬、ハーブ、財宝、キーアイテム、チャーム）
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
@@ -44445,8 +44427,8 @@ Dairy
 <world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
 = %APPDATA%\VintagestoryData\Saves の <ワールド名>.vcdbs。最初のプレイヤーの体力と食事、ホットバーとバックパック（バッグ含む）の各スタックの数。上限を超えたスタックはゲームが減らす場合があります。先にゲームを終了してください。
 
-Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Has a Max crafting materials button
-= ゲーム画面：最初のプレイヤーの体力と食事、ホットバーとバックパック（バッグ含む）の各スタックの数（名前はワールド自身のアイテム一覧から）を、ワールドのデータベース内で直接変更します。「クラフト素材を最大に」ボタン付き
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list). Has a Max crafting materials button
+= ゲーム画面：最初のプレイヤーの体力と食事、ホットバーとバックパック（バッグ含む）の各スタックの数（名前はワールド自身のアイテム一覧から）。「クラフト素材を最大に」ボタン付き
 
 # Necesse
 players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
@@ -46706,8 +46688,8 @@ Enchanting
 Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change.
 = 各スキルのレベル（15～100）。統計「Skill Increases」も合わせて変わります。キャラクターのレベルとパークポイントは変わりません。
 
-Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Has a Max crafting materials button
-= ゲーム画面：ギル、ストーリーの進行とトリプルトライアドの戦績、パーティの経験値・HP・能力ボーナス、所持している全ての魔法、ガーディアンフォース、バッグ、トリプルトライアドのカード（2000年のPC版のセーブにも対応）。セーブは展開して再びパックされ、CRCも書き直されます。「クラフト素材を最大に」ボタン付き
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). Has a Max crafting materials button
+= ゲーム画面：ギル、ストーリーの進行とトリプルトライアドの戦績、パーティの経験値・HP・能力ボーナス、所持している全ての魔法、ガーディアンフォース、バッグ、トリプルトライアドのカード（2000年のPC版のセーブにも対応）。「クラフト素材を最大に」ボタン付き
 
 1 agent
 = エージェント1人
@@ -48517,9 +48499,6 @@ Mastery points: {0}
 
 {0}:{1} played
 = プレイ時間 {0}:{1}
-
-{0} in this save
-= このセーブ内に {0}
 
 1 item
 = 1 個のアイテム
@@ -52373,6 +52352,44 @@ Dealer
 Office name
 = オフィスの名前
 
+# Starfield
+A Starfield .sfs save: credits, digipicks and the carried resources, ammo, aid, food and other items. Resources, ammo, aid and food can be added.
+= Starfield の .sfs セーブ：クレジット、デジピック、所持している資源、弾薬、医薬品、食料などのアイテム。資源、弾薬、医薬品、食料は追加できます。
+
+How many of each item the character carries. Weapons, apparel, books, keys, quest items and items from mods are shown but can't be changed.
+= キャラクターが持っている各アイテムの数。武器、衣服、本、鍵、クエストアイテム、MOD のアイテムは表示のみで変更できません。
+
+Digipicks
+= デジピック
+
+Game screen: credits, digipicks and the count of every carried resource, ammo, aid, food and junk item by name. Resources, ammo, aid and food can be added
+= ゲーム画面：クレジット、デジピック、所持している資源、弾薬、医薬品、食料、がらくたの名前ごとの数。資源、弾薬、医薬品、食料は追加できます
+
+# Monster Hunter Stories 3
+Monsties
+= オトモン
+
+Growth items
+= 育成アイテム
+
+Bronze Points
+= ブロンズポイント
+
+Silver Points
+= シルバーポイント
+
+Gold Points
+= ゴールドポイント
+
+data001Slot.bin from Steam\\userdata\\<account>\\2852190\\remote\\win64_save (opened with your Steam account and encrypted again on save). The rider's experience, trade points, items, and every Monstie's experience and friendship. Close the game first.
+= Steam\\userdata\\<account>\\2852190\\remote\\win64_save の data001Slot.bin（Steam アカウントで開き、保存時に再び暗号化します）。ライダーの経験値、交換ポイント、アイテム、各オトモンの経験値と絆を編集します。先にゲームを終了してください。
+
+Raises every material to 999, the most the game stores. Recipes, trade goods and story items are left alone.
+= すべての素材を、ゲームが保存できる上限の 999 にします。レシピ、交換品、ストーリーのアイテムは変更しません。
+
+Game screen: the rider's experience, Bronze, Silver and Gold Points, battle items, materials and trade goods by name, and every Monstie's experience and friendship
+= ゲーム画面：ライダーの経験値、ブロンズ・シルバー・ゴールドポイント、名前付きのバトルアイテム、素材、交換品、各オトモンの経験値と絆
+
 Days played
 = プレイ日数
 
@@ -54679,6 +54696,270 @@ Chaingun rounds
 
 Shurikens
 = 手裏剣
+
+Air jump
+= 空中ジャンプ
+
+Bond
+= ボンド
+
+Campus
+= キャンパス
+
+Can jump attack
+= ジャンプ攻撃が使える
+
+Can spin attack
+= 回転攻撃が使える
+
+Can throw the sword
+= 剣を投げられる
+
+Cannon slag
+= キャノンのスラグ
+
+Chainsaw Blaster rounds
+= チェーンソーブラスターの弾
+
+Christopher's items
+= クリストファーの持ち物
+
+Crow skulls spent
+= 使ったカラスの頭骨
+
+Dark armor
+= ダークアーマー
+
+Dashes in the air
+= 空中ダッシュの回数
+
+Heals left
+= 残りの回復回数
+
+Jumps in the air
+= 空中ジャンプの回数
+
+Kudosh
+= Kudosh
+
+Lances
+= ランス
+
+Left to pay
+= 残りの返済額
+
+Levels unlocked
+= 解放したレベル
+
+Life restored by a heal
+= 回復1回の回復量
+
+Light bulbs
+= 電球
+
+Loaded rounds
+= 装填済みの弾
+
+Loans
+= 借入金一覧
+
+Lollipops
+= ロリポップ
+
+Megabeam
+= メガビーム
+
+Most heals
+= 回復回数の最大値
+
+Most life
+= ライフの最大値
+
+Nick tickets
+= ニックチケット
+
+People on campus
+= キャンパスにいる人
+
+Platinum medals
+= プラチナメダル
+
+Ranking mode
+= ランキングモード
+
+Recompile
+= リコンパイル
+
+Respawn
+= リスポーン
+
+Retcher cysts
+= レッチャーの嚢胞
+
+Roberto's items
+= ロベルトの持ち物
+
+Roberto's storage box
+= ロベルトの収納箱
+
+Slow time
+= スロータイム
+
+Spin attack level
+= 回転攻撃レベル
+
+Spitter fangs
+= スピッターの牙
+
+Story mode
+= ストーリーモード
+
+Sword throw level
+= 剣投げレベル
+
+Weapons unlocked
+= 解放した武器
+
+Zombie medals
+= ゾンビメダル
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Money, loans, and every staff member's rank, experience, salary, energy and happiness. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud の <number>.sav。お金、借入金、スタッフ全員のランク・経験値・給料・エネルギー・幸福度。先にゲームを終了してください。
+
+Game screen: money, loans, and every staff member's rank, experience, salary, energy and happiness
+= ゲーム画面: お金、借入金、スタッフ全員のランク・経験値・給料・エネルギー・幸福度
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Money, loans, salaries, and the energy and happiness of everyone on campus. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud の <number>.sav。お金、借入金、給料、キャンパスにいる全員のエネルギーと幸福度。先にゲームを終了してください。
+
+Game screen: money, loans, salaries, and the energy and happiness of everyone on campus
+= ゲーム画面: お金、借入金、給料、キャンパスにいる全員のエネルギーと幸福度
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. The Kudosh you spend on new items. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud の career.csav。新しいアイテムに使う Kudosh。先にゲームを終了してください。
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. The Kudosh you spend on new items. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud の career.csav。新しいアイテムに使う Kudosh。先にゲームを終了してください。
+
+<map>.sav from <Steam>\steamapps\common\WRATH\kp1\data\profiles. Health, armor and the ammunition of every weapon. Close the game first.
+= <Steam>\steamapps\common\WRATH\kp1\data\profiles の <map>.sav。体力、アーマー、各武器の弾薬。先にゲームを終了してください。
+
+Game screen: health, armor and the ammunition of every weapon
+= ゲーム画面: 体力、アーマー、各武器の弾薬
+
+Recompile.sav from %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bits, abilities, weapons, and jumps and dashes in the air. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Phigames\Recompile の Recompile.sav。ビット、アビリティ、武器、空中ジャンプと空中ダッシュの回数。先にゲームを終了してください。
+
+Game screen: bits, abilities, weapons, and jumps and dashes in the air
+= ゲーム画面: ビット、アビリティ、武器、空中ジャンプと空中ダッシュの回数
+
+slot1.sav from %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Money, life, stamina and heals. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates の slot1.sav。お金、ライフ、スタミナ、回復回数。先にゲームを終了してください。
+
+Game screen: money, life, stamina and heals
+= ゲーム画面: お金、ライフ、スタミナ、回復回数
+
+PlayerSlot<n>.sav from %LOCALAPPDATA%\Storybook\Saved\SaveGames. Light bulbs, moves and sword upgrades. Close the game first.
+= %LOCALAPPDATA%\Storybook\Saved\SaveGames の PlayerSlot<n>.sav。電球、アクション、剣の強化。先にゲームを終了してください。
+
+Game screen: light bulbs, moves and sword upgrades
+= ゲーム画面: 電球、アクション、剣の強化
+
+lollipop.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode. Close the game first.
+= %LOCALAPPDATA%\<game>\Saved\SaveGames の lollipop.sav。メダル、体力、ロリポップ、チェーンソーブラスターの弾、ニックチケット（ストーリーモードとランキングモード）。先にゲームを終了してください。
+
+Game screen: medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode
+= ゲーム画面: メダル、体力、ロリポップ、チェーンソーブラスターの弾、ニックチケット（ストーリーモードとランキングモード）
+
+GameSave.sav from %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames. The crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked. Close the game first.
+= %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames の GameSave.sav。使ったカラスの頭骨（減らすとまた使えます）、解放した武器とレベル。先にゲームを終了してください。
+
+Game screen: the crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked
+= ゲーム画面: 使ったカラスの頭骨（減らすとまた使えます）、解放した武器とレベル
+
+FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box. Close the game first.
+= %LOCALAPPDATA%\Fobia\Saved\SaveGames の FobiaSave<n>.sav。体力、強化ポイント、装填済みの弾、持ち物と収納箱のアイテムの数。先にゲームを終了してください。
+
+Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
+= ゲーム画面: 体力、強化ポイント、装填済みの弾、持ち物と収納箱のアイテムの数
+
+MEOW Coupons
+= ニャンコポン
+
+Island box
+= 島のボックス
+
+Dressers
+= タンス
+
+Secret storage
+= 隠し倉庫
+
+garden.dat, or garden_plus.dat after the Welcome amiibo update. Each resident's Bells, medals and items, turnip prices and the villagers.
+= garden.dat、または amiibo+ の更新後の garden_plus.dat。各プレイヤーのベル、メダル、持ち物、カブの値段、どうぶつの住民。
+
+Close the game first. Wrapped presents and event items are shown but not changed.
+= 先にゲームを終了してください。ラッピングされたプレゼントとイベント用の持ち物は表示だけで、変更はできません。
+
+Game screen: each resident's Bells, medals, MEOW Coupons, pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers
+= ゲーム画面: 各プレイヤーのベル、メダル、ニャンコポン、ポケット、島のボックス、タンス、隠し倉庫、カブの値段、特産フルーツ、どうぶつの住民
+
+Poké Coupons
+= ポケクーポン
+
+Heart gauge
+= リライブゲージ
+
+Scents
+= コロン
+
+Battle CDs
+= バトルディスク
+
+Shadow move
+= ダーク技
+
+IVs
+= 個体値
+
+EVs
+= 努力値
+
+Move 1
+= わざ1
+
+Move 2
+= わざ2
+
+Move 3
+= わざ3
+
+Move 4
+= わざ4
+
+{0}: this pocket has room for {1} different items
+= {0}: このポケットに入る道具は {1} 種類までです
+
+{0}: all EVs together can be at most 510
+= {0}: 努力値の合計は 510 までです
+
+A .gci file from Dolphin or a memory card. Money, the bag and every Pokémon in the party and the PC, from the newest save in the file.
+= Dolphin またはメモリーカードの .gci ファイル。所持金、バッグ、手持ちとパソコンのすべてのポケモン。ファイル内の最新のセーブを使います。
+
+A .gci file from Dolphin or a memory card. Money, the bag, Battle CDs and every Pokémon in the party and the PC, from the newest save in the file.
+= Dolphin またはメモリーカードの .gci ファイル。所持金、バッグ、バトルディスク、手持ちとパソコンのすべてのポケモン。ファイル内の最新のセーブを使います。
+
+Game screen: money, Poké Coupons, the bag, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge
+= ゲーム画面: 所持金、ポケクーポン、バッグ、手持ちとパソコンのすべてのポケモン（レベル、わざ、持ち物、なつき度、個体値、努力値、ダークポケモンのリライブゲージ）
+
+Pokémon
+= ポケモン
+
+WayneTech Chips
+= ウェインテックチップ
+
+Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
+= ゲーム画面: スタッド、ウェインテックチップ、プレイ時間。暗号化は自動で処理され、その他はすべてツリーにあります。
 
 100cc: Flower Cup
 = 100cc：フラワーカップ

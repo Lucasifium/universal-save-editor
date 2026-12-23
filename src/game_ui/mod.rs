@@ -135,7 +135,7 @@ pub fn find_mark(ui: &Ui, rect: egui::Rect, text: &str) {
     });
     let current = index == target;
     let color = if current { theme::fg(ui, theme::MODIFIED) } else { theme::fg(ui, theme::ACCENT) };
-    ui.painter().rect_stroke(rect.expand(2.0), 4.0, egui::Stroke::new(if current { 2.0_f32 } else { 1.0 }, color));
+    ui.painter().rect_stroke(rect.expand(2.0), 0.0, egui::Stroke::new(if current { 2.0_f32 } else { 1.0 }, color));
     if current {
         // Scroll once per search / Next press, not on every frame.
         let key = format!("{needle}#{target}");
@@ -157,6 +157,7 @@ pub fn spec_texts() -> Vec<&'static str> {
     let mut out = simple::texts();
     out.extend(crate::fmt::witcher3::group_names());
     out.extend(crate::fmt::dai::labels());
+    #[cfg(not(target_arch = "wasm32"))]
     out.extend(crate::fmt::zomboid::labels());
     out
 }
@@ -194,6 +195,7 @@ pub mod rpgmaker;
 mod woh;
 mod xc3;
 mod yakuza7;
+#[cfg(not(target_arch = "wasm32"))]
 mod zomboid;
 
 use crate::i18n::{tr, tr_any, trf};
@@ -507,7 +509,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "Sekiro character" => Game::Sekiro,
         "Terraria player" => Game::Terraria,
         "Terraria world" => Game::TerrariaWorld,
-        k if k.starts_with("Pok\u{00E9}mon") && ![crate::fmt::classics::PTCG, crate::fmt::classics::more::SNAP].contains(&k) => Game::Pokemon,
+        k if k.starts_with("Pok\u{00E9}mon") && ![crate::fmt::classics::PTCG, crate::fmt::classics::more::SNAP, crate::fmt::pokemon_gc::COLOSSEUM, crate::fmt::pokemon_gc::XD].contains(&k) => Game::Pokemon,
         crate::fmt::essentials::KIND if crate::fmt::essentials::is_infinite_fusion(root) => Game::InfiniteFusion,
         crate::fmt::essentials::KIND | crate::fmt::essentials_classic::KIND => Game::Essentials,
         "Fallout 1 save" | "Fallout 2 save" => Game::Fallout12,
@@ -605,6 +607,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         crate::fmt::subnautica::KIND => Game::Subnautica,
         crate::fmt::enshrouded::KIND => Game::Enshrouded,
         crate::fmt::sdtd::KIND => Game::SevenDays,
+        #[cfg(not(target_arch = "wasm32"))]
         crate::fmt::zomboid::KIND => Game::Zomboid,
         crate::fmt::dyson_sphere::KIND => Game::DysonSphere,
         crate::fmt::ark::KIND | crate::fmt::ark::CHARACTER => Game::Ark,
@@ -1038,7 +1041,11 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::RimWorld => dashboards::rimworld(ui, cx),
         Game::Enshrouded => enshrouded::show(ui, cx),
         Game::SevenDays => seven_days::show(ui, cx),
+        #[cfg(not(target_arch = "wasm32"))]
         Game::Zomboid => zomboid::show(ui, cx),
+        // The database reader is not part of the browser version.
+        #[cfg(target_arch = "wasm32")]
+        Game::Zomboid => {}
         Game::DysonSphere => dyson_sphere::show(ui, cx),
         Game::Ark => ark::show(ui, cx),
         Game::Farming => farming::show(ui, cx),
@@ -2017,7 +2024,7 @@ pub fn cell_grid(ui: &mut Ui, cells: &[Cell], cols: usize, selected: Option<usiz
                 let p = ui.painter();
                 let base = cell.tint.unwrap_or(ui.visuals().extreme_bg_color);
                 let fill = if resp.hovered() { blend(base, accent, 0.25) } else { base };
-                p.rect_filled(rect, 6.0, fill);
+                p.rect_filled(rect, 0.0, fill);
                 let stroke = if selected == Some(i) {
                     egui::Stroke::new(2.0_f32, accent)
                 } else if cell.modified {
@@ -2025,7 +2032,7 @@ pub fn cell_grid(ui: &mut Ui, cells: &[Cell], cols: usize, selected: Option<usiz
                 } else {
                     egui::Stroke::new(1.0_f32, ui.visuals().widgets.noninteractive.bg_stroke.color)
                 };
-                p.rect_stroke(rect, 6.0, stroke);
+                p.rect_stroke(rect, 0.0, stroke);
                 if !cell.empty {
                     let galley = fit_title(ui, &cell.title, size);
                     let pos = rect.center() - galley.size() / 2.0 - egui::vec2(0.0, 4.0);
@@ -2222,6 +2229,7 @@ mod tests {
         assert_eq!(detect("Pok\u{00E9}mon Crystal", &json!({})), Some(Game::Pokemon));
         assert_ne!(detect(crate::fmt::classics::PTCG, &json!({"Medals": {}})), Some(Game::Pokemon));
         assert_ne!(detect(crate::fmt::classics::more::SNAP, &json!({"Progress": {}})), Some(Game::Pokemon));
+        assert_ne!(detect(crate::fmt::pokemon_gc::XD, &json!({"Trainer": {"Pok\u{00E9} Coupons": 0}})), Some(Game::Pokemon));
         assert_eq!(detect("Lua table", &json!({"GAME": {"dollars": 4}, "cardAreas": {}})), Some(Game::Balatro));
         assert_eq!(detect("Lua table", &json!({"unlocked": {"j_joker": true}, "discovered": {}, "alerted": {}})), Some(Game::BalatroMeta));
         assert_eq!(detect("JSON", &json!({"playerData": {"geo": 1}})), Some(Game::HollowKnight));
@@ -2255,6 +2263,8 @@ mod tests {
         assert_eq!(detect("Divinity: Original Sin 2 save", &json!({})), Some(Game::Dos2));
         assert_eq!(detect("Baldur's Gate 3 save", &json!({})), Some(Game::Bg3));
         assert_eq!(detect("JSON", &json!({"player": {"Money": 1}, "party": {"m_EntityData": []}})), Some(Game::Pathfinder));
+        let trader = json!({"player": {"Money": 0, "Scrap": {"m_Value": 5}, "ProfitFactor": {"InitialValue": 10}}, "party": {"m_EntityData": []}});
+        assert!(matches!(detect("JSON", &trader), Some(Game::Simple(i)) if simple::game_name(i) == "Warhammer 40,000: Rogue Trader"));
         assert_eq!(detect("Borderlands: The Pre-Sequel character", &json!({})), Some(Game::Borderlands));
         assert_eq!(detect("Borderlands 3 character", &json!({})), Some(Game::Borderlands3));
         assert_eq!(detect("Tiny Tina's Wonderlands character", &json!({})), Some(Game::Wonderlands));
