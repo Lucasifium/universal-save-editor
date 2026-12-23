@@ -2923,6 +2923,92 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 選んで保存すると、ルナイスが持った状態になります。まだ持っていないものだけが並び、スペルと指輪は先にそのオーブが必要です。アイテムと装備は1個から始まります。キーカードと物語のアイテムは含まれません。
 
+# src/game_ui/Star Wars Jedi
+
+Adds every outfit, paint and part to choose from. What Cal is wearing stays the same.
+= すべての衣装、塗装、パーツを選べるようにします。カルが今身につけているものは変わりません。
+
+BD-1
+= BD-1
+
+BD-1 colors
+= BD-1のカラー
+
+Blaster
+= ブラスター
+
+Close the game first. Skill points are what the skill tree spends.
+= 先にゲームを終了してください。スキルポイントはスキルツリーで使います。
+
+Everything is unlocked already.
+= すでにすべて解除済みです。
+
+Facial hair
+= ひげ
+
+Game screen (shared with Fallen Order): skill points, skills, abilities and perks, stims, health and Force upgrades, outfits, hair, lightsaber, blaster and BD-1 parts, paints and materials
+= ゲーム画面（Fallen Orderと共通）：スキルポイント、スキル、アビリティ、パーク、スティム、体力とフォースの強化、衣装、髪型、ライトセーバー・ブラスター・BD-1のパーツ、塗装と素材
+
+Game screen: skill points, skills and abilities, stims, health and Force upgrades, lightsaber parts, ponchos, outfits and paints, secrets and map progress, deaths
+= ゲーム画面：スキルポイント、スキルとアビリティ、スティム、体力とフォースの強化、ライトセーバーのパーツ、ポンチョ、衣装と塗装、シークレットとマップの進行度、死亡回数
+
+Jackets
+= ジャケット
+
+Lightsaber emitters
+= ライトセーバーのエミッター
+
+Lightsaber metals
+= ライトセーバーの金属
+
+Lightsaber sleeves
+= ライトセーバーのスリーブ
+
+Lightsaber switches
+= ライトセーバーのスイッチ
+
+Mantis paints
+= マンティス号の塗装
+
+Paints and materials
+= 塗装と素材
+
+Pants
+= パンツ
+
+Perk slots found
+= 見つけたパークスロット
+
+Ponchos
+= ポンチョ
+
+SaveGame00.sav and on, one file for each journey.
+= SaveGame00.sav 以降、旅ごとに1ファイル。
+
+Shirts
+= シャツ
+
+Skill points stay as they are.
+= スキルポイントは変わりません。
+
+Stim canisters found
+= 見つけたスティム容器
+
+Story abilities
+= ストーリーのアビリティ
+
+The story hands these out one by one. Getting one early can let you reach places before the game expects you there.
+= ストーリーで一つずつ手に入ります。早く手に入れると、ゲームの想定より先の場所に行けてしまうことがあります。
+
+Unlock every cosmetic
+= すべてのコスメティックを解除
+
+Unlock every perk
+= すべてのパークを解除
+
+Unlock every skill
+= すべてのスキルを解除
+
 # src/game_ui/survival.rs
 
 Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
@@ -19001,9 +19087,6 @@ SaveData-<n>_Character_<slot>.sav. Ergo held is what you can spend; the level is
 
 SaveData.bin: eight Mania Mode and three Encore Mode slots. Emeralds are a bit field (127 = all seven).
 = SaveData.bin:マニアモード8スロットとアンコールモード3スロット。エメラルドはビットフィールドです(127=7個すべて)。
-
-SaveGame00.sav / SaveGameNN.sav. The zlib-packed actor records are opened and packed again on save.
-= SaveGame00.sav / SaveGameNN.sav。zlibで圧縮されたアクターのレコードは、展開され、保存時に再び圧縮されます。
 
 SaveGameData0.sav (the SAVE header and zlib packing are handled). pg, difficulty, each party member's level, experience, HP, MP and special ability points, and the item counts.
 = SaveGameData0.sav(SAVEヘッダーとzlib圧縮に対応)。pg、難易度、各パーティメンバーのレベル、経験値、HP、MP、特殊能力ポイント、アイテム所持数。
@@ -36009,9 +36092,6 @@ Game screen (original 2017 release): Cole; the tagged profile has no checksum an
 Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (lower only), the weapon-element stacks you own with a Max crafting materials button, and each progressed officer's skill points; both AES blocks and their seeds are handled
 = ゲーム画面（通常版とUltimate版）：Gems、Crystals、Growth Points、Skill Orbs（減らすのみ）、所持している武器属性の束（「素材を最大」ボタン付き）、育成した各武将のスキルポイント。2つのAESブロックとそのシードにも対応
 
-Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save
-= ゲーム画面（Fallen Orderと共通）：スキルポイント（未使用と合計）、スティム、体力とフォースの強化、シークレットとマップの進行度、死亡回数。zlib圧縮されたアクター記録は展開して開き、保存時に再び圧縮します
-
 Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save
 = ゲーム画面（ストーリーモード、PC版）：所持金、名誉、体力・スタミナ・デッドアイの各コアとXP、体重、保存された体力、キャンプ資金、サッチェル内の弾薬、消耗品、ハーブ、食料（金の延べ棒も）、馬の絆XP、汚れと空腹、各銃の摩耗・錆・煤・汚れ、17種類の統計、時刻。懸賞金は表示のみ。足りない物資はサッチェルに追加できます（実験的）。ストーリーの9種類のチャレンジランクと、図鑑の調査・発見・所持のチェック。復号し、すべてのチェックサムを書き直して保存時に暗号化します
 
@@ -36674,9 +36754,6 @@ Game screen: shark level, play time and story progress. The save's extra data af
 
 Game screen: silver, health, stamina, mana, hunger, thirst, sleep and the burnt (reduced maximum) vitals of the character. The gzip-compressed XML is unpacked and packed again
 = ゲーム画面: キャラクターのシルバー、体力、スタミナ、マナ、空腹、渇き、睡眠、焼け付き (最大値が減少) のバイタル。gzip 圧縮された XML は展開し、再び圧縮します
-
-Game screen: skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save
-= ゲーム画面: スキルポイント (未使用と合計)、スティム、体力とフォースの強化、シークレットとマップの進行状況、死亡回数。zlib で圧縮されたアクターレコードは開いて、保存時に再び圧縮します
 
 Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids
 = ゲーム画面: 各キャラクターのスキルポイント、経験値、レベル、インベントリの数量、クラフト資源のストックとセーフハウスの保管庫。アイテムはゲーム内 ID から名前を付けています
@@ -37922,9 +37999,6 @@ Close the game first. Life counts quarters: 4 is one cell (the game's most is 15
 
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = 先にゲームを閉じてください。お金は10で割って保存されます。ゲームの上限は99,990です。実績は表示されません。
-
-Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
-= 先にゲームを閉じてください。スキルポイントはスキルツリーで消費されます。解放済みのアビリティは長さが変わるテキストとして保存されているため、そのままです。
 
 Close the game first. The Chaos Emerald number is a bit field: Green 1, Yellow 2, Purple 4, Pink 8, Grey 16, Blue 32, Red 64 (127 = all). Play times and the extras are not shown.
 = 先にゲームを閉じてください。カオスエメラルドの数値はビットフィールドです。緑 1、黄 2、紫 4、ピンク 8、灰 16、青 32、赤 64（127 = すべて）。プレイ時間とおまけは表示されません。

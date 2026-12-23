@@ -24,6 +24,7 @@ mod worldbox;
 mod ready_or_not;
 mod wreckfest;
 mod wwz;
+mod jedi;
 mod spire;
 mod spire2;
 mod tarkov;

@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Star Wars Jedi: Fallen Order and Survivor: tick skills, abilities and cosmetics, or unlock them all. Survivor saves open their game screen again, with perks too.
 - Wasteland 3: learn any skill or perk, items listed by name, and a tab to add weapons, armor, mods, ammo and supplies.
 - Star Wars: Knights of the Old Republic I and II: feats and Force powers for every party member, and items by name.
 - World War Z: max every class and weapon, set prestige, and unlock outfits, charms and rewards.

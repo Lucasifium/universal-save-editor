@@ -2923,6 +2923,92 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Cochez un élément et enregistrez ; Lunais l'aura dès lors. Seul ce qui vous manque encore est listé, et un sort ou un anneau exige d'abord son orbe. Objets et équipement commencent à un exemplaire. Les cartes d'accès et les objets d'histoire ne sont pas proposés.
 
+# src/game_ui/Star Wars Jedi
+
+Adds every outfit, paint and part to choose from. What Cal is wearing stays the same.
+= Ajoute toutes les tenues, peintures et pièces au choix. Ce que porte Cal ne change pas.
+
+BD-1
+= BD-1
+
+BD-1 colors
+= Couleurs de BD-1
+
+Blaster
+= Blaster
+
+Close the game first. Skill points are what the skill tree spends.
+= Fermez d'abord le jeu. Les points de compétence se dépensent dans l'arbre de compétences.
+
+Everything is unlocked already.
+= Tout est déjà débloqué.
+
+Facial hair
+= Barbe
+
+Game screen (shared with Fallen Order): skill points, skills, abilities and perks, stims, health and Force upgrades, outfits, hair, lightsaber, blaster and BD-1 parts, paints and materials
+= Écran de jeu (partagé avec Fallen Order) : points de compétence, compétences, capacités et avantages, stims, améliorations de santé et de la Force, tenues, coiffures, pièces de sabre laser, de blaster et de BD-1, peintures et matériaux
+
+Game screen: skill points, skills and abilities, stims, health and Force upgrades, lightsaber parts, ponchos, outfits and paints, secrets and map progress, deaths
+= Écran de jeu : points de compétence, compétences et capacités, stims, améliorations de santé et de la Force, pièces de sabre laser, ponchos, tenues et peintures, secrets et progression de la carte, morts
+
+Jackets
+= Vestes
+
+Lightsaber emitters
+= Émetteurs de sabre laser
+
+Lightsaber metals
+= Métaux de sabre laser
+
+Lightsaber sleeves
+= Manchons de sabre laser
+
+Lightsaber switches
+= Interrupteurs de sabre laser
+
+Mantis paints
+= Peintures du Mantis
+
+Paints and materials
+= Peintures et matériaux
+
+Pants
+= Pantalons
+
+Perk slots found
+= Emplacements d'avantages trouvés
+
+Ponchos
+= Ponchos
+
+SaveGame00.sav and on, one file for each journey.
+= SaveGame00.sav et suivants, un fichier par voyage.
+
+Shirts
+= Chemises
+
+Skill points stay as they are.
+= Les points de compétence ne changent pas.
+
+Stim canisters found
+= Capsules de stim trouvées
+
+Story abilities
+= Capacités de l'histoire
+
+The story hands these out one by one. Getting one early can let you reach places before the game expects you there.
+= L'histoire les donne une par une. En avoir une trop tôt peut vous mener dans des lieux avant que le jeu ne vous y attende.
+
+Unlock every cosmetic
+= Débloquer tous les cosmétiques
+
+Unlock every perk
+= Débloquer tous les avantages
+
+Unlock every skill
+= Débloquer toutes les compétences
+
 # src/game_ui/survival.rs
 
 Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
@@ -19001,9 +19087,6 @@ SaveData-<n>_Character_<slot>.sav. Ergo held is what you can spend; the level is
 
 SaveData.bin: eight Mania Mode and three Encore Mode slots. Emeralds are a bit field (127 = all seven).
 = SaveData.bin : huit emplacements Mania Mode et trois Encore Mode. Les émeraudes sont un champ de bits (127 = les sept).
-
-SaveGame00.sav / SaveGameNN.sav. The zlib-packed actor records are opened and packed again on save.
-= SaveGame00.sav / SaveGameNN.sav. Les enregistrements d'acteurs compressés en zlib sont ouverts puis recompressés à l'enregistrement.
 
 SaveGameData0.sav (the SAVE header and zlib packing are handled). pg, difficulty, each party member's level, experience, HP, MP and special ability points, and the item counts.
 = SaveGameData0.sav (l'en-tête SAVE et la compression zlib sont gérés). pg, difficulté, niveau, expérience, PV, PM et points de capacité spéciale de chaque membre du groupe, et quantités d'objets.
@@ -36009,9 +36092,6 @@ Game screen (original 2017 release): Cole; the tagged profile has no checksum an
 Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (lower only), the weapon-element stacks you own with a Max crafting materials button, and each progressed officer's skill points; both AES blocks and their seeds are handled
 = Écran de jeu (original et Ultimate) : Gems, Crystals, Growth Points, Skill Orbs (réduction uniquement), les piles d'éléments d'arme que vous possédez avec un bouton **Matériaux d'artisanat au maximum**, et les points de compétence de chaque officier ayant progressé ; les deux blocs AES et leurs graines sont gérés
 
-Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save
-= Écran de jeu (partagé avec Fallen Order) : points de compétence (non dépensés et total), stims, améliorations de santé et de la Force, secrets et progression de la carte, morts. Les enregistrements d'acteurs compressés en zlib sont ouverts puis recompressés à l'enregistrement
-
 Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save
 = Écran de jeu (mode histoire, PC) : argent, honneur, les cœurs de santé, d'endurance et de Dead Eye et leur XP, poids, santé sauvegardée, fonds du camp, munitions de la sacoche, consommables, herbes et provisions (lingots d'or compris), XP de lien, saleté et faim des chevaux, usure, rouille, suie et saleté de chaque arme à feu, 17 statistiques et l'horloge ; les primes sont affichées. Les provisions manquantes peuvent être ajoutées à la sacoche (expérimental). Rangs de défi pour les neuf défis de l'histoire, et cases étudié, découvert et possédé du compendium. Déchiffrée, avec chaque somme de contrôle réécrite, et rechiffrée à l'enregistrement
 
@@ -36674,9 +36754,6 @@ Game screen: shark level, play time and story progress. The save's extra data af
 
 Game screen: silver, health, stamina, mana, hunger, thirst, sleep and the burnt (reduced maximum) vitals of the character. The gzip-compressed XML is unpacked and packed again
 = Écran de jeu : argent, santé, endurance, mana, faim, soif, sommeil et constantes brûlées (maximum réduit) du personnage. Le XML compressé en gzip est décompressé et recompressé
-
-Game screen: skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save
-= Écran de jeu : points de compétence (non dépensés et total), stims, améliorations de santé et de la Force, secrets et progression de la carte, morts. Les enregistrements d'acteurs compressés en zlib sont ouverts puis recompressés à l'enregistrement
 
 Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids
 = Écran de jeu : points de compétence, expérience, niveau et quantités d'inventaire de chaque personnage, réserve de ressources d'artisanat et stockage de la planque. Les objets sont nommés d'après leurs identifiants de jeu
@@ -37925,9 +38002,6 @@ Close the game first. Life counts quarters: 4 is one cell (the game's most is 15
 
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = Fermez d'abord le jeu. L'argent est stocké divisé par 10 ; le plafond du jeu est 99 990. Les succès ne sont pas affichés.
-
-Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
-= Fermez d'abord le jeu. Les points de compétence sont ce que dépense l'arbre de compétences. Les capacités débloquées sont gardées sous forme de texte dont la longueur change, donc elles sont laissées telles quelles.
 
 Close the game first. The Chaos Emerald number is a bit field: Green 1, Yellow 2, Purple 4, Pink 8, Grey 16, Blue 32, Red 64 (127 = all). Play times and the extras are not shown.
 = Fermez d'abord le jeu. Le nombre d'émeraudes du Chaos est un champ de bits : vert 1, jaune 2, violet 4, rose 8, gris 16, bleu 32, rouge 64 (127 = toutes). Les temps de jeu et les bonus ne sont pas affichés.

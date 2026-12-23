@@ -2923,6 +2923,92 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Отметьте что-нибудь и сохраните: с этого момента оно есть у Лунаис. Показано только то, чего у вас ещё нет, а заклинанию или кольцу сначала нужна их сфера. Предметы и снаряжение начинаются с одной штуки. Ключ-карты и сюжетные предметы не показаны.
 
+# src/game_ui/Star Wars Jedi
+
+Adds every outfit, paint and part to choose from. What Cal is wearing stays the same.
+= Добавляет на выбор все наряды, раскраски и детали. То, что сейчас на Кэле, не меняется.
+
+BD-1
+= BD-1
+
+BD-1 colors
+= Цвета BD-1
+
+Blaster
+= Бластер
+
+Close the game first. Skill points are what the skill tree spends.
+= Сначала закройте игру. Очки навыков тратятся в дереве навыков.
+
+Everything is unlocked already.
+= Всё уже открыто.
+
+Facial hair
+= Борода и усы
+
+Game screen (shared with Fallen Order): skill points, skills, abilities and perks, stims, health and Force upgrades, outfits, hair, lightsaber, blaster and BD-1 parts, paints and materials
+= Экран игры (общий с Fallen Order): очки навыков, навыки, способности и перки, стимуляторы, улучшения здоровья и Силы, наряды, причёски, детали светового меча, бластера и BD-1, раскраски и материалы
+
+Game screen: skill points, skills and abilities, stims, health and Force upgrades, lightsaber parts, ponchos, outfits and paints, secrets and map progress, deaths
+= Экран игры: очки навыков, навыки и способности, стимуляторы, улучшения здоровья и Силы, детали светового меча, пончо, наряды и раскраски, секреты и прогресс по карте, смерти
+
+Jackets
+= Куртки
+
+Lightsaber emitters
+= Излучатели светового меча
+
+Lightsaber metals
+= Металлы светового меча
+
+Lightsaber sleeves
+= Рукояти светового меча
+
+Lightsaber switches
+= Переключатели светового меча
+
+Mantis paints
+= Раскраски «Богомола»
+
+Paints and materials
+= Раскраски и материалы
+
+Pants
+= Штаны
+
+Perk slots found
+= Найдено ячеек перков
+
+Ponchos
+= Пончо
+
+SaveGame00.sav and on, one file for each journey.
+= SaveGame00.sav и далее, по одному файлу на каждое путешествие.
+
+Shirts
+= Рубашки
+
+Skill points stay as they are.
+= Очки навыков не меняются.
+
+Stim canisters found
+= Найдено контейнеров для стимуляторов
+
+Story abilities
+= Сюжетные способности
+
+The story hands these out one by one. Getting one early can let you reach places before the game expects you there.
+= Их по одной выдаёт сюжет. Полученная раньше времени способность может открыть места, где игра вас ещё не ждёт.
+
+Unlock every cosmetic
+= Открыть всю косметику
+
+Unlock every perk
+= Открыть все перки
+
+Unlock every skill
+= Открыть все навыки
+
 # src/game_ui/survival.rs
 
 Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
@@ -19013,9 +19099,6 @@ SaveData-<n>_Character_<slot>.sav. Ergo held is what you can spend; the level is
 
 SaveData.bin: eight Mania Mode and three Encore Mode slots. Emeralds are a bit field (127 = all seven).
 = SaveData.bin: восемь слотов Mania Mode и три слота Encore Mode. Изумруды — битовое поле (127 = все семь).
-
-SaveGame00.sav / SaveGameNN.sav. The zlib-packed actor records are opened and packed again on save.
-= SaveGame00.sav / SaveGameNN.sav. Записи акторов, упакованные zlib, распаковываются и снова упаковываются при сохранении.
 
 SaveGameData0.sav (the SAVE header and zlib packing are handled). pg, difficulty, each party member's level, experience, HP, MP and special ability points, and the item counts.
 = SaveGameData0.sav (заголовок SAVE и упаковка zlib обрабатываются). pg, сложность, уровень, опыт, HP, MP и очки особых способностей каждого члена группы, а также количество предметов.
@@ -36003,9 +36086,6 @@ Game screen (original 2017 release): Cole; the tagged profile has no checksum an
 Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (lower only), the weapon-element stacks you own with a Max crafting materials button, and each progressed officer's skill points; both AES blocks and their seeds are handled
 = Экран игры (оригинал и Ultimate): Gems, Crystals, Growth Points, Skill Orbs (только уменьшение), стопки элементных материалов для оружия с кнопкой «Максимум материалов для крафта» и очки навыков каждого офицера, прошедшего прокачку; оба блока AES и их семена обрабатываются
 
-Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save
-= Экран игры (общий с Fallen Order): очки навыков (неиспользованные и всего), стимуляторы, улучшения здоровья и Силы, секреты и прогресс по карте, смерти. Сжатые zlib записи акторов открываются и снова упаковываются при сохранении
-
 Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save
 = Экран игры (сюжетный режим, ПК): наличные, честь, ядра здоровья, выносливости и Dead Eye с опытом, вес, сохранённое здоровье, средства лагеря, патроны в седельной сумке, расходные материалы, травы и провизия (и золотые слитки), опыт связи, грязь и голод лошадей, износ, ржавчина, копоть и грязь каждого огнестрельного оружия, 17 статистических показателей и часы; награды за поимку показываются. Недостающие припасы можно добавить в седельную сумку (экспериментально). Ранги девяти сюжетных испытаний и отметки «изучено», «обнаружено» и «имеется» в компендиуме. Расшифровывается, все контрольные суммы записываются заново, при сохранении шифруется
 
@@ -36668,9 +36748,6 @@ Game screen: shark level, play time and story progress. The save's extra data af
 
 Game screen: silver, health, stamina, mana, hunger, thirst, sleep and the burnt (reduced maximum) vitals of the character. The gzip-compressed XML is unpacked and packed again
 = Экран игры: серебро, здоровье, выносливость, мана, голод, жажда, сон и «выжженные» (с уменьшенным максимумом) показатели персонажа. XML, сжатый gzip, распаковывается и упаковывается снова
-
-Game screen: skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save
-= Экран игры: очки навыков (неизрасходованные и всего), стимы, улучшения здоровья и Силы, секреты и прогресс по карте, смерти. Записи акторов, упакованные zlib, открываются и снова упаковываются при сохранении
 
 Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids
 = Экран игры: очки навыков, опыт, уровень и количество предметов в инвентаре каждого персонажа, хранилище ресурсов для крафта и хранилище убежища. Названия предметов берутся из их игровых идентификаторов
@@ -37919,9 +37996,6 @@ Close the game first. Life counts quarters: 4 is one cell (the game's most is 15
 
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = Сначала закройте игру. Деньги хранятся поделёнными на 10; предел в игре — 99 990. Достижения не показаны.
-
-Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
-= Сначала закройте игру. Очки навыков — это то, что тратит дерево навыков. Открытые способности хранятся как текст, длина которого меняется, поэтому их не трогают.
 
 Close the game first. The Chaos Emerald number is a bit field: Green 1, Yellow 2, Purple 4, Pink 8, Grey 16, Blue 32, Red 64 (127 = all). Play times and the extras are not shown.
 = Сначала закройте игру. Число Изумрудов Хаоса — это битовое поле: зелёный 1, жёлтый 2, фиолетовый 4, розовый 8, серый 16, синий 32, красный 64 (127 = все). Время игры и дополнения не показаны.
