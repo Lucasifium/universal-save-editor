@@ -128,7 +128,7 @@ struct Stack {
 fn bag(d: &[u8], start: usize, end: usize) -> Option<Vec<Stack>> {
     const NAME: &[u8] = b"\x0E\0gCInventory_PS\x01\0\0\xD4\0";
     let hero = d.get(start..end)?;
-    let at = start + hero.windows(NAME.len()).position(|w| w == NAME)? + NAME.len();
+    let at = start + crate::fmt::find_bytes(hero, NAME)? + NAME.len();
     let mut r = Reader { d: &d[..end], at };
     // The size here covers the stacks as well.
     r.take(12)?;

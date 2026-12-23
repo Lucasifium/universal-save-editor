@@ -42,7 +42,7 @@ fn items() -> &'static [Item] {
             let mut f = l.split('\t');
             Some(Item { id: f.next()?.parse().ok()?, sort: *f.next()?.as_bytes().first()?, stack: f.next()?.parse().ok()?, name: f.next()? })
         };
-        let mut all: Vec<Item> = include_str!("data/enshrouded_items.tsv").lines().filter_map(row).collect();
+        let mut all: Vec<Item> = crate::packed_text!("fmt/data/enshrouded_items.tsv").lines().filter_map(row).collect();
         all.sort_by_key(|i| i.id);
         all
     })
@@ -64,7 +64,7 @@ fn new_names() -> Arc<Vec<String>> {
 }
 
 fn skill(id: u32) -> Option<&'static str> {
-    include_str!("data/enshrouded_skills.tsv").lines().find_map(|l| {
+    crate::packed_text!("fmt/data/enshrouded_skills.tsv").lines().find_map(|l| {
         let (n, name) = l.split_once('\t')?;
         (n.parse() == Ok(id)).then_some(name)
     })
@@ -443,7 +443,7 @@ pub mod tests {
             c.extend(n.to_le_bytes());
         }
         for (name, rank) in [("Endurance", 1u8), ("Runner", 1)] {
-            let id = include_str!("data/enshrouded_skills.tsv").lines().find_map(|l| l.strip_suffix(name)?.strip_suffix('\t')).unwrap();
+            let id = crate::packed_text!("fmt/data/enshrouded_skills.tsv").lines().find_map(|l| l.strip_suffix(name)?.strip_suffix('\t')).unwrap();
             c.extend(id.parse::<u32>().unwrap().to_le_bytes());
             c.push(rank);
         }

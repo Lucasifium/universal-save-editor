@@ -28,7 +28,7 @@ pub fn subjects() -> &'static [Subject] {
             let f: Vec<&str> = l.split('\t').collect();
             Some(Subject { sid: f[0], name: f.get(1)?, group: f.get(2)?, level: f.get(3)?.parse().ok()?, steps: f.get(4)?.parse().ok()?, needs: f.get(5)?.split_whitespace().collect() })
         };
-        include_str!("../data/kenshi_research.tsv").lines().filter_map(line).collect()
+        crate::packed_text!("fmt/data/kenshi_research.tsv").lines().filter_map(line).collect()
     })
 }
 

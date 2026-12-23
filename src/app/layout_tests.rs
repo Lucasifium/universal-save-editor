@@ -45,7 +45,6 @@ fn find_my_games_saves_fits_every_size() {
     picks.truncate(6);
     picks.extend((0..crate::games::GAMES.len()).filter(|&i| crate::games::many_games(&crate::games::GAMES[i])).take(2));
     picks.push(0);
-    let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
     let mut problems = vec![];
     for lang in crate::i18n::LANGS.iter().map(|l| l.code) {
     crate::i18n::set(Some(lang));
@@ -122,7 +121,6 @@ fn run_frames(app: &mut App, ctx: &egui::Context, w: f32, h: f32, n: usize) -> e
 /// equal-height row and nothing is cut off or runs under it, in every language and size.
 #[test]
 fn start_page_game_rows_stay_even_with_other_saves_button() {
-    let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
     let long = "C:\\Users\\SomeOne\\AppData\\Local\\Packages\\Some.Very.Long.PublisherName.GameTitle_8wekyb3d8bbwe\\Slot1";
     let singles: Vec<usize> = (0..crate::games::GAMES.len()).filter(|&i| !crate::games::many_games(&crate::games::GAMES[i])).take(4).collect();
     let mut v: Vec<Option<Vec<crate::games::Found>>> = vec![Some(vec![]); crate::games::GAMES.len()];
@@ -183,7 +181,6 @@ fn start_page_game_rows_stay_even_with_other_saves_button() {
 
 #[test]
 fn phone_layout_has_one_toolbar_line_and_section_tabs_in_every_language() {
-    let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
     let path = knight_save("chips");
     let mut problems = vec![];
     for lang in crate::i18n::LANGS.iter().map(|l| l.code) {
@@ -226,7 +223,6 @@ fn phone_layout_has_one_toolbar_line_and_section_tabs_in_every_language() {
 /// out of sight, and Advanced (Values and Tree) comes last.
 #[test]
 fn a_game_screen_shows_one_section_tab_at_a_time() {
-    let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
     crate::i18n::set(Some("en"));
     let path = knight_save("tabs");
     let ctx = window();
@@ -266,7 +262,6 @@ fn a_game_screen_shows_one_section_tab_at_a_time() {
 /// and quick actions still follow every change, whichever tab is open.
 #[test]
 fn hidden_tabs_keep_their_marks_without_being_laid_out_again() {
-    let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
     crate::i18n::set(Some("en"));
     let path = knight_save("tabcache");
     let ctx = window();
@@ -301,7 +296,6 @@ fn hidden_tabs_keep_their_marks_without_being_laid_out_again() {
 
 #[test]
 fn desktop_keeps_its_menu_bar_and_save_shows_the_count() {
-    let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
     crate::i18n::set(Some("en"));
     let path = knight_save("desk");
     let ctx = window();
@@ -354,7 +348,6 @@ fn text_layout(out: &egui::FullOutput) -> Vec<(String, [i32; 4])> {
 /// that was never shrunk: nothing remembered from the small size may linger.
 #[test]
 fn growing_the_window_back_restores_the_layout() {
-    let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
     crate::i18n::set(Some("en"));
     let path = knight_save("regrow");
     let mut problems = vec![];
@@ -382,7 +375,6 @@ fn growing_the_window_back_restores_the_layout() {
 /// round again.
 #[test]
 fn ctrl_page_keys_step_through_the_section_tabs() {
-    let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
     crate::i18n::set(Some("en"));
     let path = knight_save("pagekeys");
     let ctx = window();
@@ -392,7 +384,7 @@ fn ctrl_page_keys_step_through_the_section_tabs() {
     run_frames(&mut app, &ctx, w, h, 4);
     let titles: Vec<String> = crate::game_ui::sections(&ctx).iter().map(|s| s.title.clone()).collect();
     assert!(titles.len() >= 2);
-    let mut press = |app: &mut App, key: egui::Key| {
+    let press = |app: &mut App, key: egui::Key| {
         for pressed in [true, false] {
             let mut raw = input(w, h);
             raw.time = Some(ctx.input(|i| i.time) + 0.5);

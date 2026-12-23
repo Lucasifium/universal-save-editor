@@ -42,7 +42,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 fn find(d: &[u8], what: &[u8]) -> Option<usize> {
-    d.windows(what.len()).position(|w| w == what)
+    crate::fmt::find_bytes(d, what)
 }
 
 fn has(d: &[u8], what: &[u8]) -> bool {

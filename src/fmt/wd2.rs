@@ -98,7 +98,7 @@ fn tree(d: &[u8]) -> Option<Vec<(u32, usize, usize)>> {
     if d.len() < 0x280 || d[..4] != [0x24, 0x02, 0, 0] {
         return None;
     }
-    let at = d[0x228..d.len().min(0x300)].windows(4).position(|w| w == b"nbCF")? + 0x228;
+    let at = crate::fmt::find_bytes(&d[0x228..d.len().min(0x300)], b"nbCF")? + 0x228;
     let mut r = R { d, p: at + 16 };
     let mut out = Vec::new();
     node(&mut r, 0, &mut out)?;

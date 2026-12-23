@@ -50,7 +50,7 @@ fn split(file: &[u8]) -> Option<Layout> {
     if !outer.starts_with(b"\x06SerV10") {
         return None;
     }
-    let at = outer.windows(NOCOMP.len()).position(|w| w == NOCOMP)?;
+    let at = crate::fmt::find_bytes(&outer, &NOCOMP)?;
     // The varint (1–5 bytes) ends just before `at`; the right one gives a Base64 string that
     // decodes to another SerV10 stream. Longest first: the last bytes of a 3-byte length also
     // read as a shorter varint, and about one save in four then decoded a short prefix of the
@@ -98,8 +98,8 @@ fn i32at(d: &[u8], at: usize) -> Option<i32> {
 /// (id, amount offset, amount, max) of each inventory record.
 fn records(inner: &[u8]) -> Vec<(i32, usize, i32, i32)> {
     let key = b"_possessedItems";
-    let Some(k) = inner.windows(key.len()).position(|w| w == key) else { return vec![] };
-    let Some(first) = inner[k..].windows(HEAD.len()).position(|w| w == HEAD).map(|p| p + k) else { return vec![] };
+    let Some(k) = crate::fmt::find_bytes(inner, key) else { return vec![] };
+    let Some(first) = crate::fmt::find_bytes(&inner[k..], HEAD).map(|p| p + k) else { return vec![] };
     let mut out = vec![];
     let mut p = first;
     // Each record: HEAD id | 02 00 ff ff amount | 03 00 ff ff max | 04 00 ff ff bonus | one byte
@@ -226,7 +226,7 @@ fn component(inner: &[u8], class: &str) -> Option<Range<usize>> {
     let mut head = b"\x06SerV10\x00\x01\x00\x00\x00".to_vec();
     head.push(class.len() as u8);
     head.extend_from_slice(class.as_bytes());
-    let at = inner.windows(head.len()).position(|w| w == head)?;
+    let at = crate::fmt::find_bytes(inner, &head)?;
     let len = u32at(inner, at.checked_sub(4)?)?;
     (u32at(inner, at.checked_sub(8)?)? == len && at.checked_add(len)? <= inner.len()).then_some(at..at + len)
 }

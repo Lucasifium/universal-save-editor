@@ -22,13 +22,12 @@ impl Drop for Scratch {
 
 /// Backups go beside the save (no chosen folder), and messages are in English, for the
 /// whole test.
-fn locks() -> (std::sync::MutexGuard<'static, ()>, std::sync::MutexGuard<'static, ()>) {
+fn locks() -> std::sync::MutexGuard<'static, ()> {
     let b = crate::backups::tests::LOCK.lock().unwrap_or_else(|e| e.into_inner());
     crate::backups::set_root(None);
     crate::backups::tests::set_app_dir(None);
-    let l = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
     crate::i18n::set(Some("en"));
-    (b, l)
+    b
 }
 
 /// A JSON save over the background thresholds (file size and number of values).

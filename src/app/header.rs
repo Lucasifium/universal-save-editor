@@ -48,7 +48,6 @@ mod tests {
 
     #[test]
     fn play_time_is_read_only_where_the_key_names_its_unit() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         assert_eq!(play_time(&json!({"Run": {"Play time (seconds)": 7380}})), Some("2 h 03 min".into()));
         assert_eq!(play_time(&json!({"Character": {"Play time (hours)": 0.5}})), Some("30 min".into()));
@@ -64,7 +63,6 @@ mod tests {
 
     #[test]
     fn last_saved_is_short_on_the_card_and_full_on_hover() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         let f = facts(Some(SystemTime::now() - std::time::Duration::from_secs(7300)), &json!({}));
         assert_eq!(f.len(), 1);
