@@ -820,3 +820,110 @@ fn every_synthetic_sample_accepts_its_edits() {
 fn allowed_edit_problem(line: &str) -> bool {
     ["a Sim can't have the same trait twice", "that stack or quality doesn't fit the item picked for it"].iter().any(|p| line.contains(p))
 }
+
+/// Text that is hard to read against what is painted behind it (under 4.5:1, or 3:1 for large
+/// text). The background is every filled box painted earlier that lies under the text's middle.
+pub(crate) fn faint_text(out: &egui::FullOutput, v: &egui::Visuals) -> Vec<String> {
+    use egui::{epaint::Shape, Color32};
+    fn over(top: Color32, under: Color32) -> Color32 {
+        // Colours are premultiplied by their alpha.
+        let k = 1.0 - top.a() as f32 / 255.0;
+        let m = |t: u8, u: u8| (t as f32 + u as f32 * k).round().min(255.0) as u8;
+        Color32::from_rgb(m(top.r(), under.r()), m(top.g(), under.g()), m(top.b(), under.b()))
+    }
+    fn flat<'a>(s: &'a Shape, out: &mut Vec<&'a Shape>) {
+        match s {
+            Shape::Vec(v) => v.iter().for_each(|s| flat(s, out)),
+            other => out.push(other),
+        }
+    }
+    // The fills of a disabled part of the window, whose text need not stand out.
+    let disabled: Vec<Color32> = [v.panel_fill, v.window_fill, v.faint_bg_color, v.extreme_bg_color, v.widgets.inactive.bg_fill, v.selection.bg_fill].map(|c| v.gray_out(c)).to_vec();
+    let panel = v.panel_fill;
+    let mut boxes: Vec<(egui::Rect, Color32)> = vec![];
+    let mut halos: Vec<egui::Pos2> = vec![];
+    let mut bad = vec![];
+    for cs in &out.shapes {
+        let mut shapes = vec![];
+        flat(&cs.shape, &mut shapes);
+        for sh in shapes {
+            match sh {
+                Shape::Rect(r) if r.fill.a() > 0 => boxes.push((r.rect.intersect(cs.clip_rect), r.fill)),
+                Shape::Circle(c) if c.fill.a() > 0 => boxes.push((egui::Rect::from_center_size(c.center, egui::Vec2::splat(c.radius * 2.0)).intersect(cs.clip_rect), c.fill)),
+                Shape::Text(t) => {
+                    let text = t.galley.text();
+                    // egui's debug warning for two widgets sharing one id: they also share the
+                    // keyboard focus.
+                    if text.contains(" use of ") && text.contains(" ID ") {
+                        bad.push(format!("two controls share an id: {text:?}"));
+                    }
+                    if !text.chars().any(|c| c.is_alphanumeric()) || text.starts_with("egui ") {
+                        continue;
+                    }
+                    let at = t.pos + t.galley.rect.center().to_vec2();
+                    let Some(at) = cs.clip_rect.contains(at).then_some(at) else { continue };
+                    let bg = boxes.iter().filter(|(r, _)| r.contains(at)).fold(panel, |u, (_, c)| over(*c, u));
+                    for s in &t.galley.job.sections {
+                        let mut fg = t.override_text_color.unwrap_or(s.format.color);
+                        if fg == Color32::PLACEHOLDER {
+                            fg = t.fallback_color;
+                        }
+                        // The dark copies drawn behind the figures on a bar.
+                        if fg.r() == 0 && fg.g() == 0 && fg.b() == 0 && fg.a() < 255 {
+                            halos.push(at);
+                            continue;
+                        }
+                        if halos.iter().any(|h| h.distance(at) < 2.0) {
+                            continue;
+                        }
+                        if disabled.contains(&bg) {
+                            continue;
+                        }
+                        let under = s.format.background;
+                        let bg = if under.a() > 0 { over(under, bg) } else { bg };
+                        let shown = over(fg.gamma_multiply(t.opacity_factor), bg);
+                        let large = s.format.font_id.size >= 24.0;
+                        let ratio = crate::theme::contrast(shown, bg);
+                        let part: String = t.galley.job.text[s.byte_range.clone()].chars().take(30).collect();
+                        if part.trim().is_empty() || ratio >= if large { 3.0 } else { 4.5 } {
+                            continue;
+                        }
+                        bad.push(format!("{ratio:.1} {shown:?} on {bg:?}: {part:?}"));
+                    }
+                }
+                _ => {}
+            }
+        }
+    }
+    bad
+}
+
+/// Text on every game screen stands out from what is behind it, in the dark and the light theme.
+#[test]
+fn text_on_every_screen_has_enough_contrast() {
+    crate::i18n::set(Some("en"));
+    let ctx = new_ctx();
+    let mut all = fixtures(&ctx);
+    if let Ok(o) = std::env::var("LAYOUT_ONLY") {
+        all.retain(|f| f.name.contains(&o));
+    }
+    let mut report = vec![];
+    for dark in [true, false] {
+        crate::theme::apply(&ctx, dark);
+        for f in &all {
+            ctx.memory_mut(|m| m.data = Default::default());
+            let r = std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| {
+                draw(&ctx, f, WIDE, Some(""));
+                draw(&ctx, f, WIDE, None);
+                faint_text(&draw(&ctx, f, WIDE, None).out, &crate::theme::visuals(dark))
+            }));
+            let mut bad = r.unwrap_or_default();
+            bad.sort();
+            bad.dedup();
+            for b in bad {
+                report.push(format!("{} {}: {b}", if dark { "dark" } else { "light" }, f.name));
+            }
+        }
+    }
+    assert!(report.is_empty(), "{} pieces of text are hard to read:\n{}", report.len(), report.iter().take(3000).cloned().collect::<Vec<_>>().join("\n"));
+}

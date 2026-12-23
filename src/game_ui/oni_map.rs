@@ -353,6 +353,9 @@ pub fn map_tab(ui: &mut Ui, cx: &mut GameCtx) {
         v.center = Vec2::new(w / 2.0, h / 2.0);
     }
     let to_local = |v: &MapView, p: Pos2| v.center + (p - rect.center()) / v.zoom;
+    let (step, factor) = crate::widgets::map_keys(ui, &resp, tr("Map"));
+    v.zoom = (v.zoom * factor).clamp(fit, 40.0);
+    v.center += step / v.zoom;
     if resp.hovered() {
         let (scroll, pinch) = ui.input(|i| (i.smooth_scroll_delta.y, i.zoom_delta()));
         let factor = 1.0015f32.powf(scroll) * pinch;

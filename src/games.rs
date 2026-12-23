@@ -1873,10 +1873,33 @@ fn extra_places(base: Base, rel: &str, home: Option<&Path>) -> Vec<(PathBuf, Str
             out.push((d, rel.to_string()));
         }
     }
+    if matches!(base, ProgramFilesX86) {
+        // A store's own folder may be on any drive, and holds what the place names after it.
+        let path = rel.replace('\\', "/");
+        for store in ["Steam/steamapps/common/", "GOG Galaxy/Games/"] {
+            if path.get(..store.len()).is_some_and(|p| p.eq_ignore_ascii_case(store)) {
+                out.extend(install_roots().into_iter().map(|r| (r, path[store.len()..].to_string())));
+            }
+        }
+    }
     if cfg!(windows) {
         return out;
     }
     let Some(home) = home else { return out };
+    if matches!(base, LocalAppData) && parts.iter().any(|p| p.eq_ignore_ascii_case("Saved")) {
+        // Unreal games built for Linux and macOS.
+        for dir in [".config/Epic", "Library/Application Support/Epic"] {
+            out.push((home.join(dir), rest(0)));
+        }
+    }
+    if matches!(base, AppData) && first.eq_ignore_ascii_case("RenPy") {
+        out.push((home.to_path_buf(), replaced(".renpy")));
+        out.push((home.join("Library"), rest(0)));
+    }
+    if matches!(base, AppData) && first.eq_ignore_ascii_case("Macromedia") {
+        out.push((home.join(".macromedia/Flash_Player"), rest(2)));
+        out.push((home.join("Library/Preferences"), rest(0)));
+    }
     if matches!(base, Documents | AppData | LocalAppData) {
         if let Some((_, homes)) = EMULATOR_HOMES.iter().find(|(n, _)| n.eq_ignore_ascii_case(first)) {
             for (dir, name) in *homes {
@@ -1886,9 +1909,10 @@ fn extra_places(base: Base, rel: &str, home: Option<&Path>) -> Vec<(PathBuf, Str
     }
     if matches!(base, Documents) {
         // Native ports keep what Windows puts in Documents\My Games\<game> in ~/.local/share/<game>.
-        let sub = if first.eq_ignore_ascii_case("My Games") { rest(1) } else { rel.replace('\\', "/") };
+        let shared = ["My Games", "Saved Games"].iter().any(|d| first.eq_ignore_ascii_case(d));
+        let sub = rest(usize::from(shared));
         if !sub.is_empty() {
-            for dir in [".local/share", ".config"] {
+            for dir in [".local/share", ".config", "Library/Application Support"] {
                 out.push((home.join(dir), sub.clone()));
             }
         }
@@ -1931,6 +1955,7 @@ fn wine_user_dirs_now() -> Vec<PathBuf> {
             "Library/Application Support/CrossOver/Bottles",
             "Library/Containers/com.isaacmarovitz.Whisky/Bottles",
             "Games",
+            "Games/umu",
         ] {
             for e in std::fs::read_dir(home.join(dir)).into_iter().flatten().flatten() {
                 prefixes.push(e.path());
@@ -1978,7 +2003,8 @@ fn wine_bases(base: Base) -> Vec<PathBuf> {
         UserProfile => users.to_vec(),
         ProgramFilesX86 => users
             .iter()
-            .filter_map(|u| u.parent()?.parent().map(|c| c.join("Program Files (x86)")))
+            .filter_map(|u| u.parent()?.parent())
+            .flat_map(|c| [c.join("Program Files (x86)"), c.join("Program Files")])
             .filter(|p| p.is_dir())
             .collect(),
         ProgramData => users
@@ -1986,8 +2012,49 @@ fn wine_bases(base: Base) -> Vec<PathBuf> {
             .filter_map(|u| u.parent()?.parent().map(|c| c.join("ProgramData")))
             .filter(|p| p.is_dir())
             .collect(),
-        SteamUser(_) | SteamGame(_) | GamePass(_) | UnityPrefs => vec![],
+        SteamGame(dir) => crate::drives::WINE_INSTALLS.get(|| installs_in_prefixes(&users)).iter().flat_map(|r| expand(r, dir)).collect(),
+        SteamUser(_) | GamePass(_) | UnityPrefs => vec![],
     }
+}
+
+/// Where stores and old disc games put their games inside Wine prefixes, given the prefixes'
+/// user folders.
+fn installs_in_prefixes(users: &[PathBuf]) -> Vec<PathBuf> {
+    let mut out = vec![];
+    for c in users.iter().filter_map(|u| u.parent()?.parent()) {
+        for rel in ["GOG Games", "Games", "Epic Games"] {
+            push_new(&mut out, c.join(rel));
+        }
+        for programs in ["Program Files (x86)", "Program Files"] {
+            for rel in ["", "Steam/steamapps/common", "GOG Galaxy/Games", "Epic Games", "EA Games", "Ubisoft/Ubisoft Game Launcher/games"] {
+                push_new(&mut out, if rel.is_empty() { c.join(programs) } else { c.join(programs).join(rel) });
+            }
+        }
+    }
+    out.retain(|p| p.is_dir());
+    out
+}
+
+/// Where Windows keeps what an old game wrote into its own folder under Program Files without
+/// being allowed to: a copy of the path under `VirtualStore`.
+fn virtual_store(local: &Path) -> Vec<PathBuf> {
+    ["Program Files (x86)", "Program Files"].iter().map(|p| local.join("VirtualStore").join(p)).filter(|p| p.is_dir()).collect()
+}
+
+/// Every folder on this computer that games are installed in, one folder per game.
+fn install_roots() -> Vec<PathBuf> {
+    crate::drives::INSTALLS.get(|| {
+        let mut out: Vec<PathBuf> = steam_libraries().into_iter().map(|l| l.join("steamapps").join("common")).collect();
+        out.extend(other_install_roots());
+        for programs in env("LOCALAPPDATA").iter().flat_map(|l| virtual_store(l)) {
+            for rel in ["Steam/steamapps/common", "GOG Galaxy/Games", "GOG Games", "EA Games", "Origin Games", "Ubisoft/Ubisoft Game Launcher/games"] {
+                out.push(programs.join(rel));
+            }
+            out.push(programs);
+        }
+        out.retain(|p| p.is_dir());
+        out
+    })
 }
 
 /// The folders `base` stands for on this computer.
@@ -2030,7 +2097,12 @@ fn native_bases(base: Base) -> Vec<PathBuf> {
             .flat_map(|u| std::fs::read_dir(u).into_iter().flatten().flatten().map(|e| e.path().join(app)))
             .filter(|p| p.is_dir())
             .collect(),
-        ProgramFilesX86 => env("ProgramFiles(x86)").into_iter().collect(),
+        ProgramFilesX86 => {
+            let mut v: Vec<PathBuf> = ["ProgramFiles(x86)", "ProgramFiles"].iter().filter_map(|n| env(n)).collect();
+            v.extend(env("LOCALAPPDATA").iter().flat_map(|l| virtual_store(l)));
+            v.dedup();
+            v
+        }
         ProgramData => env("ProgramData").into_iter().collect(),
         UnityPrefs => {
             let mut v: Vec<PathBuf> = vec![];
@@ -2049,13 +2121,7 @@ fn native_bases(base: Base) -> Vec<PathBuf> {
             v.into_iter().filter(|p| p.is_dir()).collect()
         }
         GamePass(pkg) => env("LOCALAPPDATA").map(|l| crate::xgp::user_dirs(&l.join("Packages"), pkg)).unwrap_or_default(),
-        SteamGame(dir) => steam_libraries()
-            .into_iter()
-            .map(|l| l.join("steamapps").join("common"))
-            .chain(other_install_roots())
-            .map(|l| l.join(dir))
-            .filter(|p| p.is_dir())
-            .collect(),
+        SteamGame(dir) => install_roots().iter().flat_map(|r| expand(r, dir)).collect(),
     }
 }
 
@@ -2493,6 +2559,39 @@ mod tests {
     }
 
     #[test]
+    fn unreal_renpy_and_flash_games_have_unix_places() {
+        if cfg!(windows) {
+            return;
+        }
+        let home = Path::new("/home/x");
+        let ue = extra_places(LocalAppData, r"Studio\Game\Saved\SaveGames", Some(home));
+        assert!(ue.contains(&(home.join(".config/Epic"), "Studio/Game/Saved/SaveGames".to_string())));
+        assert!(ue.contains(&(home.join("Library/Application Support/Epic"), "Studio/Game/Saved/SaveGames".to_string())));
+        assert!(!extra_places(LocalAppData, r"Studio\Game", Some(home)).iter().any(|(d, _)| d.ends_with("Epic")));
+        assert!(extra_places(AppData, "RenPy", Some(home)).contains(&(home.to_path_buf(), ".renpy".to_string())));
+        assert!(extra_places(AppData, r"Macromedia\Flash Player\#SharedObjects\*", Some(home)).contains(&(home.join(".macromedia/Flash_Player"), "#SharedObjects/*".to_string())));
+        assert!(extra_places(Documents, r"Saved Games\Bastion", Some(home)).contains(&(home.join(".local/share"), "Bastion".to_string())));
+    }
+
+    #[test]
+    fn finds_games_installed_inside_a_prefix_and_in_the_virtual_store() {
+        let tmp = std::env::temp_dir().join(format!("use_installs_{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&tmp);
+        let c = tmp.join("game/drive_c");
+        for d in ["users/steamuser", "GOG Games/Old Game/Save", "Program Files (x86)/Old Game"] {
+            std::fs::create_dir_all(c.join(d)).unwrap();
+        }
+        let roots = installs_in_prefixes(&users_in_prefixes(&[tmp.join("game")]));
+        assert_eq!(roots, [c.join("GOG Games"), c.join("Program Files (x86)")]);
+        let found: Vec<PathBuf> = roots.iter().flat_map(|r| expand(r, "Old Game")).collect();
+        assert_eq!(found, [c.join("GOG Games/Old Game"), c.join("Program Files (x86)/Old Game")]);
+        let store = tmp.join("Local/VirtualStore/Program Files (x86)");
+        std::fs::create_dir_all(&store).unwrap();
+        assert_eq!(virtual_store(&tmp.join("Local")), [store]);
+        let _ = std::fs::remove_dir_all(&tmp);
+    }
+
+    #[test]
     fn finds_saves_in_onedrive_and_xdg_documents() {
         let tmp = std::env::temp_dir().join(format!("use_docs_{}", std::process::id()));
         let _ = std::fs::remove_dir_all(&tmp);
@@ -2672,82 +2771,6 @@ pub fn level(g: &GameInfo) -> Level {
         Level::Hex
     } else {
         Level::Values
-    }
-}
-
-/// Whether the game called `name` matches what was typed in a game search box. Every word
-/// typed has to be in the name, in any order ("witcher 3", "3 witcher"), and the short names
-/// people use work too: the initials of the name's words with its numbers ("bg3", "gta5",
-/// "ff7", "rdr2", "botw"), Roman numerals read as numbers.
-pub fn name_matches(name: &str, typed: &str) -> bool {
-    let q = typed.trim().to_lowercase();
-    if q.is_empty() {
-        return true;
-    }
-    let lower = name.to_lowercase();
-    if q.split_whitespace().all(|w| lower.contains(w)) {
-        return true;
-    }
-    let short: String = q.chars().filter(|c| c.is_alphanumeric()).collect();
-    short.chars().count() >= 2 && initials(&lower).iter().any(|i| i.contains(&short))
-}
-
-/// The short names `name_matches` accepts for a game ("gtav" and "gta5"), for search boxes
-/// outside the app (the website's game list, built by the tests in `site.rs`).
-#[cfg(test)]
-pub fn short_names(name: &str) -> [String; 2] {
-    initials(&name.to_lowercase())
-}
-
-/// The initials of a lower-case game name, with numbers kept whole: once with Roman numerals
-/// as written ("gtav") and once with them as digits ("gta5").
-fn initials(lower: &str) -> [String; 2] {
-    let roman = |w: &str| -> Option<u32> {
-        const NUMERALS: [&str; 16] = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii", "xiii", "xiv", "xv", "xvi"];
-        NUMERALS.iter().position(|n| *n == w).map(|i| i as u32 + 1)
-    };
-    let (mut plain, mut digits) = (String::new(), String::new());
-    // What is in brackets ("(PC)", "(Steam)") is not part of the name.
-    let title = lower.split('(').next().unwrap_or(lower);
-    for w in title.split(|c: char| !c.is_alphanumeric() && c != '\'' && c != '\u{2019}').filter(|w| !w.is_empty()) {
-        if w.chars().all(|c| c.is_ascii_digit()) {
-            plain.push_str(w);
-            digits.push_str(w);
-        } else if let Some(n) = roman(w) {
-            plain.push_str(w);
-            digits.push_str(&n.to_string());
-        } else if let Some(c) = w.chars().next() {
-            plain.push(c);
-            digits.push(c);
-        }
-    }
-    [plain, digits]
-}
-
-#[cfg(test)]
-mod search_tests {
-    use super::name_matches;
-
-    #[test]
-    fn short_names_and_words_in_any_order() {
-        for (name, typed) in [
-            ("Baldur's Gate 3", "bg3"),
-            ("Grand Theft Auto V", "gta5"),
-            ("Grand Theft Auto V", "gtav"),
-            ("Final Fantasy VII Remake", "ff7"),
-            ("Red Dead Redemption 2 (PC)", "rdr2"),
-            ("The Legend of Zelda: Breath of the Wild (Switch)", "botw"),
-            ("Divinity: Original Sin 2", "dos2"),
-            ("The Witcher 3: Wild Hunt", "3 witcher"),
-            ("The Witcher 3: Wild Hunt", "  Witcher  "),
-            ("The Elder Scrolls V: Skyrim", "tes5"),
-            ("Elden Ring", ""),
-        ] {
-            assert!(name_matches(name, typed), "{typed:?} should find {name:?}");
-        }
-        for (name, typed) in [("Elden Ring", "bg3"), ("Baldur's Gate 3", "witcher"), ("Stardew Valley", "x"), ("Final Fantasy VII Remake", "ff8")] {
-            assert!(!name_matches(name, typed), "{typed:?} should not find {name:?}");
-        }
     }
 }
 
