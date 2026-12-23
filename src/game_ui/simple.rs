@@ -471,8 +471,12 @@ fn children(v: &Value) -> Vec<(String, &Value)> {
 }
 
 /// A table row's pointer; an empty key is the table's own element (a single row).
+/// A column whose pointer holds `{row}` starts at the top of the save, for saves that keep one
+/// list per value (everyone's money, everyone's level) rather than one record per person.
 fn cell_path(t_path: &str, key: &str, k: &str) -> String {
-    if key.is_empty() {
+    if k.contains("{row}") {
+        k.replace("{row}", key)
+    } else if key.is_empty() {
         format!("{t_path}{k}")
     } else {
         format!("{t_path}/{key}{k}")
@@ -560,16 +564,22 @@ fn entries(cx: &GameCtx, l: &List) -> Vec<(String, String)> {
 }
 
 fn name_of(l: &List, id: &str) -> String {
+    // Several of one item are told apart by the number after it: "ammo_9x18_fmj (box 12)".
+    if let Some((of, n)) = id.strip_suffix(')').and_then(|s| s.rsplit_once(" (")).filter(|(of, _)| of.contains('_') && !of.contains(' ')) {
+        return format!("{} ({})", name_of(l, of), n.trim_start_matches("box "));
+    }
     // A map keyed by names (a binary save read by name) needs no table of names.
     if l.names.is_empty() && (matches!(l.shape, Shape::Map) || id.parse::<f64>().is_err()) {
         // A list holds the game's own item codes; a map holds names the reader made.
         let code = !matches!(l.shape, Shape::Map) && id.bytes().all(|b| b.is_ascii_alphanumeric());
-        return if id.starts_with('/') {
+        return if let Some(name) = readable_id(id) {
+            name
+        } else if id.starts_with('/') {
             short_item_name(id)
         } else if code {
             in_words(id)
         } else {
-            id.to_string()
+            capital(id)
         };
     }
     if let Some(name) = named_in_words(l.names, id) {
@@ -577,9 +587,18 @@ fn name_of(l: &List, id: &str) -> String {
     }
     // Text ids (a game's own item names) read well in words; numeric ids get "Item <id>".
     l.names.iter().find(|(i, _)| *i == id).map_or_else(
-        || if id.parse::<f64>().is_ok() { format!("Item {id}") } else { short_item_name(id) },
+        || if id.parse::<f64>().is_ok() { format!("Item {id}") } else { readable_id(id).unwrap_or_else(|| capital(&short_item_name(id))) },
         |(_, n)| n.to_string(),
     )
+}
+
+/// A plain word in small letters with its first one large, so a list of ids reads like the others.
+pub(super) fn capital(id: &str) -> String {
+    if !id.bytes().all(|b| b.is_ascii_lowercase() || b == b' ') {
+        return id.to_string();
+    }
+    let mut c = id.chars();
+    c.next().map_or_else(String::new, |f| f.to_ascii_uppercase().to_string() + c.as_str())
 }
 
 /// Names that end with `["*", "words"]` have every other id written out in words
@@ -672,7 +691,8 @@ fn name_path(root: &Value, table: &str, key: &str, name: &str) -> String {
 fn table_row_name(t: &Table, name: String) -> String {
     // An Unreal class path is found by its last part too.
     let short = short_item_name(&name);
-    if let Some((_, n)) = t.names.iter().find(|(id, _)| *id == name || *id == short) {
+    let class = name.rsplit('/').next().and_then(|last| last.split('.').next()).unwrap_or(&name);
+    if let Some((_, n)) = t.names.iter().find(|(id, _)| *id == name || *id == short || (name.starts_with("/Game/") && *id == class)) {
         return n.to_string();
     }
     // One without a name reads by that part: `/Game/Items/IronOre.IronOre_C` is "Iron ore".
@@ -691,6 +711,27 @@ fn table_row_name(t: &Table, name: String) -> String {
         _ => name,
     }
 }
+
+/// The name of the row numbered `r` (from 0) once it has none of its own, or only a number:
+/// a names entry `#3` names the third row, and `#` is a pattern for all others ("Level {0}").
+/// An entry whose name is a number fills the pattern with that number.
+fn numbered_row(t: &Table, r: usize, name: String) -> String {
+    let entry = |id: &str| t.names.iter().find(|(k, _)| *k == id).map(|(_, n)| tr_any(n));
+    if name.is_empty() {
+        let own = entry(&format!("#{}", r + 1)).map(str::to_string);
+        return own.or_else(|| entry("#").map(|n| n.replace("{0}", &(r + 1).to_string()))).unwrap_or_default();
+    }
+    match name.strip_prefix("Item ").unwrap_or(&name).parse::<i64>() {
+        Ok(n) => entry("#").map_or(name, |p| p.replace("{0}", &n.to_string())),
+        Err(_) => name,
+    }
+}
+
+/// Table columns that only ever say yes or no; one holding nothing but 0 and 1 gets switches.
+const YES_NO: &[&str] = &["Unlocked", "Locked", "Owned", "Found", "Finished", "Completed", "Dominated", "Active", "Hired", "Bought", "Discovered", "Learned", "Equipped", "Collected"];
+
+/// Those of them that also head columns of counts.
+const MAY_COUNT: &[&str] = &["Owned", "Found", "Completed", "Collected"];
 
 /// Whether a table row is shown under `only`, given its names (its id and the name it is shown
 /// with): names starting with `!` are left out (empty slots, say), and any other names, when
@@ -917,6 +958,8 @@ struct TableGrid<'a> {
     cols: &'a [(&'a str, &'a str)],
     used: &'a [usize],
     mixed: &'a [bool],
+    /// Which columns hold nothing but yes and no.
+    yes_no: &'a [bool],
     widths: &'a [f32],
     /// The letters of the longest row name, also when the search leaves that row out.
     longest: usize,
@@ -1046,7 +1089,9 @@ impl TableGrid<'_> {
         }
         cx.name_value(ui, &p, &format!("{}, {}", row.label, tr_text(heading)));
         // A column that mixes small and big numbers gets no −/+ at all, so its boxes line up.
-        if tight {
+        if self.yes_no[ci] {
+            cx.switch(ui, &p, width);
+        } else if tight {
             cx.compact(ui, &p, width);
         } else if self.mixed[ci] {
             crate::widgets::without_steps(|| cx.cell(ui, &p, width));
@@ -1204,6 +1249,17 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         })
                         .collect();
                     let mixed: Vec<bool> = kinds.iter().map(|(m, cap)| *m || (cap.is_some() && kinds.iter().any(|(m, c)| *m && c == cap))).collect();
+                    let yes_no: Vec<bool> = t
+                        .cols
+                        .iter()
+                        .map(|(h, k)| {
+                            let cells = || rows.iter().map(|(_, key, _)| resolve(cx.root, &cell_path(t_path, key, k)));
+                            let flags = || cells().filter_map(|p| cx.get(&p)).all(|v| matches!(v.as_i64(), Some(0 | 1)));
+                            // "Found" may also head a count that is still 0, so the save has to allow no more than 1.
+                            let one_at_most = || cells().all(|p| !cx.can_edit(&p) || cx.tree.and_then(|t| t.range(&p)).is_some_and(|(_, most)| most.as_i64() == Some(1)));
+                            YES_NO.contains(h) && flags() && (!MAY_COUNT.contains(h) || one_at_most())
+                        })
+                        .collect();
                     // A column is as wide as its widest value or choice, so its boxes line up.
                     let widths: Vec<f32> = t
                         .cols
@@ -1215,22 +1271,22 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         })
                         .collect();
                     // A row's name as stored, in full and as shown.
-                    let names_of = |cx: &GameCtx, key: &str, key_name: &String| {
+                    let names_of = |cx: &GameCtx, r: usize, key: &str, key_name: &String| {
                         let raw = row_name(cx, key, key_name);
                         let name = choices::lookup_name(cx.root, s.name, t.path, &raw).unwrap_or_else(|| raw.clone());
-                        let name = table_row_name(t, name);
+                        let name = numbered_row(t, r, table_row_name(t, name));
                         // A name from the table is shown whole: "S.T.A.R.S. Badge" is no class path.
-                        let short = if t.names.iter().any(|(_, n)| *n == name) { name.clone() } else { short_item_name(&name) };
+                        let short = if t.names.iter().any(|(_, n)| *n == name) { name.clone() } else { readable_id(&name).unwrap_or_else(|| short_item_name(&name)) };
                         (raw, name, short)
                     };
                     // Plain words such as "Handgun" and "Rifle" are translated; the game's own names of
                     // items and people stay as they are, also where a few match a word of the editor.
-                    let translated = crate::i18n::current_index() != 0 && mostly_words(rows.iter().map(|(_, key, key_name)| names_of(cx, key, key_name).2));
+                    let translated = crate::i18n::current_index() != 0 && mostly_words(rows.iter().map(|(r, key, key_name)| names_of(cx, *r, key, key_name).2));
                     let mut longest = 0;
                     let shown: Vec<TableRow> = rows
                         .iter()
                         .filter_map(|(r, key, key_name)| {
-                            let (raw, name, short) = names_of(cx, key, key_name);
+                            let (raw, name, short) = names_of(cx, *r, key, key_name);
                             let label = if name.is_empty() { format!("#{}", r + 1) } else if translated { tr_text(&short) } else { short };
                             longest = longest.max(label.chars().count());
                             // The search finds a row by the name it is shown with or by its id.
@@ -1241,7 +1297,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         })
                         .collect();
                     let head_key = format!("simple_table/{i}/{ti}");
-                    let grid = TableGrid { id: egui::Id::new(("simple_table", i, ti)), head_key: &head_key, path: t_path, cols: t.cols, used: &used, mixed: &mixed, widths: &widths, longest };
+                    let grid = TableGrid { id: egui::Id::new(("simple_table", i, ti)), head_key: &head_key, path: t_path, cols: t.cols, used: &used, mixed: &mixed, yes_no: &yes_no, widths: &widths, longest };
                     let area = crate::widgets::ListBox::show_list(egui::ScrollArea::both(), ui, ("simple_table_scroll", i, ti), 520.0, |ui| grid.show(ui, cx, &shown, q.is_empty()));
                     crate::widgets::sticky_headers(ui, &head_key, area.inner_rect);
                 });
@@ -1604,6 +1660,31 @@ pub(crate) mod tests {
             }
             cur = o.entry(k.clone()).or_insert(json!({}));
         }
+    }
+
+    #[test]
+    fn ids_read_as_names() {
+        let read = |id: &str| readable_id(id).unwrap_or_default();
+        assert_eq!(read("Hero_Aurena"), "Aurena");
+        assert_eq!(read("a2_ShangriLa_s1"), "Shangri La");
+        assert_eq!(read("hummer_h2"), "Hummer H2");
+        assert_eq!(read("ws_6900xd"), "WS 6900XD");
+        assert_eq!(read("wpn_gauss_aes"), "Gauss Aes");
+        assert_eq!(readable_id("Iron ore"), None);
+        assert_eq!(readable_id("IronOre"), None);
+        let rounds = List { title: "Rounds", path: "/Rounds", shape: Shape::Map, names: &[("ammo_9x18_fmj", "9x18 mm")], max: None };
+        assert_eq!(name_of(&rounds, "ammo_9x18_fmj (box 12)"), "9x18 mm (12)");
+        assert_eq!(name_of(&rounds, "Medkit (large)"), "Medkit (large)");
+        assert_eq!(name_of(&rounds, "coconut"), "Coconut");
+        assert_eq!(short_item_name("R.O.B."), "R.O.B.");
+        assert_eq!(short_item_name("Battle Scene / Final Boss"), "Battle Scene / Final Boss");
+        assert_eq!(short_item_name("/Game/x/BP_Item.BP_Item_C"), "Item");
+    }
+
+    #[test]
+    fn a_class_path_is_named_by_its_last_part() {
+        let t = Table { title: "Bag", path: "/Bag", name: &[], only: &[], names: &[("Fuel_CoalSlug", "Coal slug")], cols: &[] };
+        assert_eq!(table_row_name(&t, "/Game/Core/Fuel/Fuel_CoalSlug.Fuel_CoalSlug_C".into()), "Coal slug");
     }
 
     #[test]
@@ -2293,6 +2374,8 @@ pub fn texts() -> Vec<&'static str> {
         for t in s.tables {
             out.push(t.title);
             out.extend(t.cols.iter().map(|(h, _)| *h));
+            // Row names with a number ("Level {0}"), and those given by place that aren't people's names.
+            out.extend(t.names.iter().filter(|(k, n)| *k == "#" || (k.starts_with('#') && n.contains(' '))).map(|(_, n)| *n));
         }
         // "Dawn of Sorrow: Japan: Slot 1" is translated part by part (see `tr_text`).
         if s.name.starts_with("Castlevania") && s.name != "Castlevania: Symphony of the Night" {
@@ -2323,7 +2406,8 @@ fn short_item_name(name: &str) -> String {
         }
     }
     // A written name can hold a dot too, such as `7.62 x 51mm` or `T.T.`.
-    if !name.contains('/') && (!name.contains('.') || name.contains(' ') || name.ends_with('.')) {
+    // "Battle Scene / Final Boss" is a name, not a path.
+    if name.contains(" / ") || (!name.contains('/') && (!name.contains('.') || name.contains(' ') || name.ends_with('.'))) {
         // "tutorial_BIS" is a code too, only without a path in front. A numbered one ("01_02") reads best as it is.
         if !name.contains('_') || name.contains(' ') || name.starts_with(|c: char| c.is_ascii_digit()) {
             return name.to_string();
@@ -2348,6 +2432,45 @@ fn in_words(code: &str) -> String {
             out.push(' ');
         }
         out.push(c);
+        before = c;
+    }
+    out
+}
+
+/// An id a game made of joined words, spelled as words: "Hero_Aurena" is "Aurena",
+/// "a2_ShangriLa_s1" is "Shangri La". `None` for anything already written as a name.
+fn readable_id(id: &str) -> Option<String> {
+    if !id.contains('_') || id.contains([' ', '/', ':', '.', '#', '('])  || !id.is_ascii() || id.starts_with('_') {
+        return None;
+    }
+    let words: Vec<&str> = id.split('_').filter(|w| !w.is_empty()).collect();
+    // Letters for the kind of a thing, a lone act or scene number: `BP_`, `a2_`, `_s1`, `_C`.
+    let noise = |w: &str| matches!(w, "BP" | "C" | "Hero" | "ID" | "DA" | "DT" | "SO" | "wpn" | "ammo" | "af" | "Item" | "Comp") || (w.len() == 2 && w.starts_with(['a', 's']) && w.as_bytes()[1].is_ascii_digit());
+    let from = words.iter().position(|w| !noise(w))?;
+    let to = words.iter().rposition(|w| !noise(w))? + 1;
+    let name: Vec<String> = words[from..to].iter().flat_map(|w| spelled(w)).collect();
+    name.iter().any(|w| w.chars().any(char::is_alphabetic)).then(|| name.join(" "))
+}
+
+/// One part of an id as words. Model codes keep their letters and digits together ("H2",
+/// "6900XD"); anything else is split where a capital starts a word ("ShangriLa").
+fn spelled(part: &str) -> Vec<String> {
+    let has = |w: &str, f: fn(char) -> bool| w.chars().any(f);
+    if part.len() <= 6 && has(part, |c| c.is_ascii_digit()) {
+        return vec![part.to_ascii_uppercase()];
+    }
+    if part.len() <= 3 && !has(part, |c| "aeiouyAEIOUY".contains(c)) {
+        return vec![part.to_ascii_uppercase()];
+    }
+    let mut out = vec![String::new()];
+    let mut before = ' ';
+    for c in part.chars() {
+        if c.is_ascii_uppercase() && before.is_ascii_lowercase() {
+            out.push(String::new());
+        }
+        if let Some(w) = out.last_mut() {
+            w.push(if w.is_empty() { c.to_ascii_uppercase() } else { c });
+        }
         before = c;
     }
     out

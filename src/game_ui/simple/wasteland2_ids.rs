@@ -62,8 +62,11 @@ pub fn ranger_name(name: &str) -> String {
     rest.rfind('{').filter(|_| rest.ends_with('}')).map_or(rest, |at| &rest[..at]).to_string()
 }
 
-/// An item's id as words: `Ammo_9mm_S` is "Ammo 9mm S".
+/// An item's id as words: `Ammo_9mm_S` is "Ammo 9mm" and `Usable_PainRelievers_1` "Pain Relievers".
 pub fn item_name(id: &str) -> String {
+    let short = ["Usable_", "Useable_", "Throwable_"].iter().find_map(|p| id.strip_prefix(p)).unwrap_or(id);
+    let short = if id.starts_with("Ammo_") { short.strip_suffix("_S").unwrap_or(short) } else { short.strip_suffix("_1").filter(|_| pack_stack(id)).unwrap_or(short) };
+    let id = short;
     let mut out = String::new();
     for c in id.chars() {
         if c.is_uppercase() && out.ends_with(char::is_lowercase) {
