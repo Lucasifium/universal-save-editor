@@ -64493,6 +64493,45 @@ Sanity upgrades
 Dark Shrine weapons
 = 闇の社の武器
 
+# Disney Bolt
+
+Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
+= %APPDATA%\Disney Interactive Studios\Disney Bolt\storage の Saved Game ファイル。体力強化、パワー強化、ミニゲーム。先にゲームを閉じてください。
+Game screen: health upgrades, power upgrades and mini-games
+= D体力強化、パワー強化、ミニゲーム
+Power upgrades (Bolt)
+= パワー強化（ボルト）
+Power upgrades (Penny)
+= パワー強化（ペニー）
+
+# Spider-Man: Friend or Foe
+
+SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
+= Documents\Activision\Spider-Man FoF\Saved Games の SavedGame ファイル。テックトークン、相棒の強化。先にゲームを閉じてください。
+Game screen: tech tokens and sidekick upgrades
+= mテックトークン、相棒の強化
+Tech tokens
+= テックトークン
+Sidekicks
+= 相棒
+Tangaroa
+= タンガロア
+Egypt
+= エジプト
+Transylvania
+= トランシルヴァニア
+Nepal
+= ネパール
+Silver Sable
+= シルバーセーブル
+Prowler
+= プラウラー
+Black Cat
+= ブラックキャット
+Doctor Octopus
+= ドクター・オクトパス
+Venom
+= ヴェノム
 *.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious の *.savegame。所持金、体力、アーマー、クラフト素材、バッグの中と武器の中の弾薬。先にゲームを終了してください。
 

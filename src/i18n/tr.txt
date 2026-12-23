@@ -64486,6 +64486,45 @@ Sanity upgrades
 Dark Shrine weapons
 = Karanlık Tapınak silahları
 
+# Disney Bolt
+
+Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
+= %APPDATA%\Disney Interactive Studios\Disney Bolt\storage içindeki Saved Game dosyaları. Can yükseltmeleri, güç yükseltmeleri ve mini oyunlar. Önce oyunu kapat.
+Game screen: health upgrades, power upgrades and mini-games
+= \can yükseltmeleri, güç yükseltmeleri ve mini oyunlar
+Power upgrades (Bolt)
+= Güç yükseltmeleri (Bolt)
+Power upgrades (Penny)
+= Güç yükseltmeleri (Penny)
+
+# Spider-Man: Friend or Foe
+
+SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
+= Documents\Activision\Spider-Man FoF\Saved Games içindeki SavedGame dosyaları. Teknoloji jetonları ve yardımcı yükseltmeleri. Önce oyunu kapat.
+Game screen: tech tokens and sidekick upgrades
+= \teknoloji jetonları ve yardımcı yükseltmeleri
+Tech tokens
+= Teknoloji jetonları
+Sidekicks
+= Yardımcılar
+Tangaroa
+= Tangaroa
+Egypt
+= Mısır
+Transylvania
+= Transilvanya
+Nepal
+= Nepal
+Silver Sable
+= Silver Sable
+Prowler
+= Prowler
+Black Cat
+= Black Cat
+Doctor Octopus
+= Doktor Ahtapot
+Venom
+= Venom
 *.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious içindeki *.savegame. Para, sağlık, zırh, üretim malzemeleri, çantandaki ve silahlarındaki mermiler. Önce oyunu kapat.
 
