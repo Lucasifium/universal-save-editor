@@ -63577,6 +63577,115 @@ Lisa
 Lumber
 = Kereste
 
+# Disney Epic Mickey: Rebrushed
+
+Slot<n>_AutoSave<n>.sav, one set of files per slot. E-tickets, health, paint, thinner, guardians and sketches. Close the game first.
+= Slot<n>_AutoSave<n>.sav, her yuva için bir dosya takımı. E-biletler, sağlık, boya, tiner, koruyucular ve eskizler. Önce oyunu kapat.
+Game screen: e-tickets, health, paint, thinner, guardians and sketches
+= Oyun ekranı: e-biletler, sağlık, boya, tiner, koruyucular ve eskizler
+E-tickets
+= E-biletler
+Thinner
+= Tiner
+Guardians
+= Koruyucular
+Anvil sketches
+= Örs eskizleri
+TV sketches
+= Televizyon eskizleri
+Watch sketches
+= Saat eskizleri
+What Mickey can hold
+= Mickey'nin taşıyabildiği miktar
+
+# Carnivores 2
+
+trophy00.sav to trophy05.sav in the game's folder, one file per hunter. Points. Close the game first.
+= Oyun klasöründeki trophy00.sav ile trophy05.sav arası, avcı başına bir dosya. Puan. Önce oyunu kapat.
+Game screen: points
+= Oyun ekranı: puan
+Shots
+= Atışlar
+
+# Thief (2014)
+
+Thief<slot>C.sav, the last checkpoint of the slot, or another Thief<slot> file next to it. Only supplies you have already found are listed. Gold, focus points, arrows, food and poppies. Close the game first.
+= Yuvanın son kontrol noktası Thief<slot>C.sav ya da yanındaki başka bir Thief<slot> dosyası. Yalnızca daha önce bulduğun erzak listelenir. Altın, odak puanları, oklar, yiyecek ve gelincikler. Önce oyunu kapat.
+Game screen: gold, focus points, arrows, food and poppies
+= Oyun ekranı: altın, odak puanları, oklar, yiyecek ve gelincikler
+Focus points
+= Odak puanları
+Sawtooth arrows
+= Testere dişli oklar
+Blunt arrows
+= Küt oklar
+Blast arrows
+= Patlayıcı oklar
+Choke arrows
+= Boğucu oklar
+Poppies
+= Gelincikler
+
+Mickey
+= Mickey
+
+# Agents of Mayhem
+
+aom_save.sf_pc, one file for the whole game. Cash, intel, dark matter and tech. Close the game first.
+= aom_save.sf_pc, tüm oyun için tek dosya. Nakit, istihbarat, karanlık madde ve teknoloji. Önce oyunu kapat.
+Game screen: cash, intel, dark matter and tech
+= Oyun ekranı: nakit, istihbarat, karanlık madde ve teknoloji
+Agency
+= Ajans
+Dark matter cores
+= Karanlık madde çekirdekleri
+Dark matter shards
+= Karanlık madde parçaları
+Common tech
+= Sıradan teknoloji
+Rare tech A
+= Nadir teknoloji A
+Rare tech B
+= Nadir teknoloji B
+Rare tech C
+= Nadir teknoloji C
+
+# Grand Theft Auto 2
+
+plyslot0.svg to plyslot7.svg in the player folder, one file per player. Cash, lives, multiplier, health and ammo. Close the game first.
+= player klasöründeki plyslot0.svg - plyslot7.svg, oyuncu başına bir dosya. Nakit, canlar, çarpan, sağlık ve mühimmat. Önce oyunu kapat.
+Game screen: cash, lives, multiplier, health and ammo
+= Oyun ekranı: nakit, canlar, çarpan, sağlık ve mühimmat
+Multiplier
+= Çarpan
+Electro gun
+= Elektrikli silah
+Electro baton
+= Elektrikli cop
+Silenced machine gun
+= Susturuculu makineli tüfek
+Dual pistols
+= Çift tabanca
+
+# Worms 3D
+
+SaveGame.xom from the game's Data folder. Weapons, maps, challenges and voices. Close the game first.
+= Oyunun Data klasöründeki SaveGame.xom. Silahlar, haritalar, meydan okumalar ve sesler. Önce oyunu kapat.
+Game screen: weapons, maps, challenges and voices
+= Oyun ekranı: silahlar, haritalar, meydan okumalar ve sesler
+Gravestones
+= Mezar taşları
+Wormapedia
+= Wormapedia
+Fortapedia
+= Fortapedia
+
+# Worms Forts: Under Siege
+
+SaveGame.xom from the game's Data folder. Weapons, missions, maps, hats and flags. Close the game first.
+= Oyunun Data klasöründeki SaveGame.xom. Silahlar, görevler, haritalar, şapkalar ve bayraklar. Önce oyunu kapat.
+Game screen: weapons, missions, maps, hats and flags
+= Oyun ekranı: silahlar, görevler, haritalar, şapkalar ve bayraklar
 Opened
 = Erişilebilir
 
@@ -63694,6 +63803,14 @@ Tower
 Defensive
 = Savunma
 
+# Rayman Redemption
+
+rayrede1.txt to rayrede3.txt from %LOCALAPPDATA%\\RaymanRedemption, one file per slot. Tings, lives and health. Close the game first.
+= %LOCALAPPDATA%\RaymanRedemption içindeki rayrede1.txt - rayrede3.txt, her yuva için bir dosya. Tings, canlar ve sağlık. Önce oyunu kapat.
+Game screen: tings, lives and health
+= Oyun ekranı: Tings, canlar ve sağlık
+Rayman
+= Rayman
 save.<n> from %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item. Close the game first.
 = %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete içindeki save.<n>. HL, meyve suyu barında depolananlar, her karakterin seviyesi, deneyimi, manası, karması ve temel nitelikleri ile her eşyanın nitelikleri. Önce oyunu kapat.
 
@@ -63996,3 +64113,81 @@ This save fits more than one game:
 
 These games keep their saves the same way. Pick the one you play.
 = Bu oyunlar kayıtlarını aynı şekilde tutuyor. Oynadığınızı seçin.
+
+*.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
+= Documents\My Games\Amnesia Rebirth\Main\<user> içindeki *.sav. Tasi'nin taşıdığı her şeyin miktarı: kibritler, yağ, afyon ruhu ve diğerleri. Önce oyunu kapat.
+
+Game screen: the amount of everything Tasi carries: matchbooks, oil, laudanum and the rest
+= Oyun ekranı: Tasi'nin taşıdığı her şeyin miktarı: kibritler, yağ, afyon ruhu ve diğerleri
+
+*.sav from Documents\My Games\Amnesia The Bunker\Main\<user>. Health, generator fuel, and the amount of everything in your bag, ammunition included. Close the game first.
+= Documents\My Games\Amnesia The Bunker\Main\<user> içindeki *.sav. Sağlık, jeneratör yakıtı ve mermiler dahil çantandaki her şeyin miktarı. Önce oyunu kapat.
+
+Game screen: health, generator fuel, and the amount of everything in your bag, ammunition included
+= Oyun ekranı: sağlık, jeneratör yakıtı ve mermiler dahil çantandaki her şeyin miktarı
+
+SaveGameData_*.sav from %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Energy, crafting resources, loaded ammo, and every stack in your inventory and storage. Close the game first.
+= %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number> içindeki SaveGameData_*.sav. Enerji, üretim kaynakları, dolu mermiler ve envanterindeki ve depondaki her yığın. Önce oyunu kapat.
+
+Game screen: energy, crafting resources, loaded ammo, and every stack in your inventory and storage
+= Oyun ekranı: enerji, üretim kaynakları, dolu mermiler ve envanterindeki ve depondaki her yığın
+
+AutoSave*.ism from %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Health, the pills taken, and ammo for every weapon. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind içindeki AutoSave*.ism. Sağlık, alınan haplar ve her silah için mermi. Önce oyunu kapat.
+
+Game screen: health, the pills taken, and ammo for every weapon
+= Oyun ekranı: sağlık, alınan haplar ve her silah için mermi
+
+SaveSlot*.sav from %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>. Faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings. Close the game first.
+= %LOCALAPPDATA%\SHf\Saved\SaveGames\<number> içindeki SaveSlot*.sav. İnanç, sağlık, dayanıklılık ve akıl sağlığı geliştirmeleri, silah dayanıklılığı, iyileştirici eşyalar ve adaklar. Önce oyunu kapat.
+
+Game screen: faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings
+= Oyun ekranı: inanç, sağlık, dayanıklılık ve akıl sağlığı geliştirmeleri, silah dayanıklılığı, iyileştirici eşyalar ve adaklar
+
+Henri
+= Henri
+
+Hinako
+= Hinako
+
+Generator fuel
+= Jeneratör yakıtı
+
+Chemicals or metal scraps (1)
+= Kimyasal veya hurda (1)
+
+Chemicals or metal scraps (2)
+= Kimyasal veya hurda (2)
+
+Health pills
+= Sağlık hapları
+
+Stamina pills
+= Dayanıklılık hapları
+
+Speed pills
+= Hız hapları
+
+Stealth pills
+= Gizlilik hapları
+
+Loaded pistol rounds
+= Tabancadaki mermiler
+
+Loaded shotgun shells
+= Tüfekteki fişekler
+
+Loaded flares
+= Yüklü işaret fişekleri
+
+Flashlight charge
+= El feneri şarjı
+
+Stamina upgrades
+= Dayanıklılık geliştirmeleri
+
+Sanity upgrades
+= Akıl sağlığı geliştirmeleri
+
+Dark Shrine weapons
+= Karanlık Tapınak silahları

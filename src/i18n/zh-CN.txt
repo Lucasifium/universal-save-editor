@@ -63653,6 +63653,115 @@ Lisa
 Lumber
 = 木材
 
+# Disney Epic Mickey: Rebrushed
+
+Slot<n>_AutoSave<n>.sav, one set of files per slot. E-tickets, health, paint, thinner, guardians and sketches. Close the game first.
+= Slot<n>_AutoSave<n>.sav，每个存档位一组文件。电子券、生命值、颜料、稀释剂、守护者和草图。请先关闭游戏。
+Game screen: e-tickets, health, paint, thinner, guardians and sketches
+= 游戏界面：电子券、生命值、颜料、稀释剂、守护者和草图
+E-tickets
+= 电子券
+Thinner
+= 稀释剂
+Guardians
+= 守护者
+Anvil sketches
+= 铁砧草图
+TV sketches
+= 电视草图
+Watch sketches
+= 手表草图
+What Mickey can hold
+= 米奇的持有上限
+
+# Carnivores 2
+
+trophy00.sav to trophy05.sav in the game's folder, one file per hunter. Points. Close the game first.
+= 游戏文件夹中的 trophy00.sav 到 trophy05.sav，每个猎人一个文件。点数。请先关闭游戏。
+Game screen: points
+= 游戏界面：点数
+Shots
+= 射击次数
+
+# Thief (2014)
+
+Thief<slot>C.sav, the last checkpoint of the slot, or another Thief<slot> file next to it. Only supplies you have already found are listed. Gold, focus points, arrows, food and poppies. Close the game first.
+= Thief<slot>C.sav（该存档位的最后检查点）或旁边的其他 Thief<slot> 文件。只列出已经找到过的补给品。金币、专注点数、箭、食物和罂粟花。请先关闭游戏。
+Game screen: gold, focus points, arrows, food and poppies
+= 游戏界面：金币、专注点数、箭、食物和罂粟花
+Focus points
+= 专注点数
+Sawtooth arrows
+= 锯齿箭
+Blunt arrows
+= 钝头箭
+Blast arrows
+= 爆破箭
+Choke arrows
+= 窒息箭
+Poppies
+= 罂粟花
+
+Mickey
+= 米奇
+
+# Agents of Mayhem
+
+aom_save.sf_pc, one file for the whole game. Cash, intel, dark matter and tech. Close the game first.
+= aom_save.sf_pc，整个游戏只有一个文件。现金、情报、暗物质和科技。请先关闭游戏。
+Game screen: cash, intel, dark matter and tech
+= 游戏界面：现金、情报、暗物质和科技
+Agency
+= 特工组织
+Dark matter cores
+= 暗物质核心
+Dark matter shards
+= 暗物质碎片
+Common tech
+= 普通科技
+Rare tech A
+= 稀有科技 A
+Rare tech B
+= 稀有科技 B
+Rare tech C
+= 稀有科技 C
+
+# Grand Theft Auto 2
+
+plyslot0.svg to plyslot7.svg in the player folder, one file per player. Cash, lives, multiplier, health and ammo. Close the game first.
+= player 文件夹中的 plyslot0.svg 至 plyslot7.svg，每名玩家一个文件。现金、生命、倍数、生命值和弹药。请先关闭游戏。
+Game screen: cash, lives, multiplier, health and ammo
+= 游戏界面：现金、生命、倍数、生命值和弹药
+Multiplier
+= 倍数
+Electro gun
+= 电击枪
+Electro baton
+= 电击棍
+Silenced machine gun
+= 消音机枪
+Dual pistols
+= 双持手枪
+
+# Worms 3D
+
+SaveGame.xom from the game's Data folder. Weapons, maps, challenges and voices. Close the game first.
+= 游戏 Data 文件夹中的 SaveGame.xom。武器、地图、挑战和语音。请先关闭游戏。
+Game screen: weapons, maps, challenges and voices
+= 游戏界面：武器、地图、挑战和语音
+Gravestones
+= 墓碑
+Wormapedia
+= Wormapedia
+Fortapedia
+= Fortapedia
+
+# Worms Forts: Under Siege
+
+SaveGame.xom from the game's Data folder. Weapons, missions, maps, hats and flags. Close the game first.
+= 游戏 Data 文件夹中的 SaveGame.xom。武器、任务、地图、帽子和旗帜。请先关闭游戏。
+Game screen: weapons, missions, maps, hats and flags
+= 游戏界面：武器、任务、地图、帽子和旗帜
 Opened
 = 已开启
 
@@ -63770,6 +63879,14 @@ Tower
 Defensive
 = 防御
 
+# Rayman Redemption
+
+rayrede1.txt to rayrede3.txt from %LOCALAPPDATA%\\RaymanRedemption, one file per slot. Tings, lives and health. Close the game first.
+= %LOCALAPPDATA%\RaymanRedemption 中的 rayrede1.txt 到 rayrede3.txt，每个存档位一个文件。Tings、生命和生命值。请先关闭游戏。
+Game screen: tings, lives and health
+= 游戏界面：Tings、生命和生命值
+Rayman
+= 雷曼
 save.<n> from %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item. Close the game first.
 = %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete 中的 save.<n>。HL、果汁吧的存量、每个角色的等级、经验、玛那、业力和基础属性，以及每件物品的属性。请先关闭游戏。
 
@@ -64072,3 +64189,81 @@ This save fits more than one game:
 
 These games keep their saves the same way. Pick the one you play.
 = 这些游戏的存档方式相同。请选择您玩的那个。
+
+*.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
+= Documents\My Games\Amnesia Rebirth\Main\<user> 中的 *.sav。塔西携带的所有物品的数量：火柴、灯油、鸦片酊等。请先关闭游戏。
+
+Game screen: the amount of everything Tasi carries: matchbooks, oil, laudanum and the rest
+= 游戏界面：塔西携带的所有物品的数量：火柴、灯油、鸦片酊等
+
+*.sav from Documents\My Games\Amnesia The Bunker\Main\<user>. Health, generator fuel, and the amount of everything in your bag, ammunition included. Close the game first.
+= Documents\My Games\Amnesia The Bunker\Main\<user> 中的 *.sav。生命值、发电机燃料，以及背包中所有物品的数量，包括弹药。请先关闭游戏。
+
+Game screen: health, generator fuel, and the amount of everything in your bag, ammunition included
+= 游戏界面：生命值、发电机燃料，以及背包中所有物品的数量，包括弹药
+
+SaveGameData_*.sav from %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Energy, crafting resources, loaded ammo, and every stack in your inventory and storage. Close the game first.
+= %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number> 中的 SaveGameData_*.sav。能量、制作资源、已装填的弹药，以及物品栏和仓库中的每一堆物品。请先关闭游戏。
+
+Game screen: energy, crafting resources, loaded ammo, and every stack in your inventory and storage
+= 游戏界面：能量、制作资源、已装填的弹药，以及物品栏和仓库中的每一堆物品
+
+AutoSave*.ism from %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Health, the pills taken, and ammo for every weapon. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind 中的 AutoSave*.ism。生命值、服用的药片，以及每种武器的弹药。请先关闭游戏。
+
+Game screen: health, the pills taken, and ammo for every weapon
+= 游戏界面：生命值、服用的药片，以及每种武器的弹药
+
+SaveSlot*.sav from %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>. Faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings. Close the game first.
+= %LOCALAPPDATA%\SHf\Saved\SaveGames\<number> 中的 SaveSlot*.sav。信仰、生命值、体力和理智的强化，武器耐久度，治疗物品和供品。请先关闭游戏。
+
+Game screen: faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings
+= 游戏界面：信仰、生命值、体力和理智的强化，武器耐久度，治疗物品和供品
+
+Henri
+= 亨利
+
+Hinako
+= 雏子
+
+Generator fuel
+= 发电机燃料
+
+Chemicals or metal scraps (1)
+= 化学品或金属废料 (1)
+
+Chemicals or metal scraps (2)
+= 化学品或金属废料 (2)
+
+Health pills
+= 生命药片
+
+Stamina pills
+= 体力药片
+
+Speed pills
+= 速度药片
+
+Stealth pills
+= 潜行药片
+
+Loaded pistol rounds
+= 手枪已装子弹
+
+Loaded shotgun shells
+= 霰弹枪已装子弹
+
+Loaded flares
+= 已装信号弹
+
+Flashlight charge
+= 手电筒电量
+
+Stamina upgrades
+= 体力强化
+
+Sanity upgrades
+= 理智强化
+
+Dark Shrine weapons
+= 暗之神社武器
