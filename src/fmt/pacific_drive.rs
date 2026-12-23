@@ -276,6 +276,7 @@ fn spoken(id: &str) -> String {
         .iter()
         .find_map(|p| id.strip_prefix(p))
         .unwrap_or(id);
+    let id = id.strip_prefix("Item_").unwrap_or(id);
     let id = id.rsplit('.').next().unwrap_or(id);
     let mut out = String::new();
     let mut before = ' ';
@@ -408,7 +409,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
             b.info(&["Items", &row, "Amount"], items.len());
             let uses: Vec<_> = items.iter().filter_map(|i| property(i, "IP_Durability", "Durability")).collect();
             if let Some(((at, kind), rest)) = uses.split_first() {
-                b.field(&["Items", &row, "Durability"], *at, *kind);
+                b.ranged(&["Items", &row, "Durability"], *at, *kind, 0, i64::from(i32::MAX));
                 // The pieces of a stack are worn alike in the game's list, so they change together.
                 for (at, _) in rest {
                     b.mirror(&["Items", &row, "Durability"], *at);
