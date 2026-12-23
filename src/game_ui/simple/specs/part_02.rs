@@ -478,44 +478,6 @@ pub(super) const ENDER_LILIES: Spec = Spec {
     tables: &[],
 };
 
-// ------------------------------------------------------------------ Shadow Warrior 2
-
-pub(super) const SW2: Spec = Spec {
-    name: "Shadow Warrior 2",
-    tab: "Lo Wang",
-    accent: (214, 60, 48),
-    kind: Some(crate::fmt::roadhog::KIND),
-    markers: &["/PlayerTemplate/Stats/Money", "/PlayerTemplate/Stats/Level"],
-    subtitle: "save_auto.bin and the other .bin saves in the game's save folder (each is a zip; the text inside is opened for you). Weapons and upgrades are in the Tree tab under PlayerTemplate.",
-    tiles: &[
-        ("Level", "/PlayerTemplate/Stats/Level"), ("Money", "/PlayerTemplate/Stats/Money"),
-        ("Crystal points", "/PlayerTemplate/Stats/CrystalPoints"), ("Perk points", "/PlayerTemplate/Stats/PerksPoints"),
-    ],
-    sections: &[
-        Section {
-            title: "Lo Wang",
-            rows: &[
-                ("Level", "/PlayerTemplate/Stats/Level"), ("Experience", "/PlayerTemplate/Stats/XP"), ("Money", "/PlayerTemplate/Stats/Money"),
-                ("Crystal points", "/PlayerTemplate/Stats/CrystalPoints"), ("Perk points", "/PlayerTemplate/Stats/PerksPoints"),
-                ("Health", "/PlayerTemplate/Stats/HP"), ("Mana (chi)", "/PlayerTemplate/Stats/Mana"), ("Rage", "/PlayerTemplate/Stats/Rage"),
-            ],
-        },
-        Section {
-            title: "Ammunition",
-            rows: &[
-                ("Light bullets", "/PlayerTemplate/Stats/Ammo_Bullet_Light"), ("Medium bullets", "/PlayerTemplate/Stats/Ammo_Bullet_Medium"),
-                ("Heavy bullets", "/PlayerTemplate/Stats/Ammo_Bullet_Heavy"), ("Shells", "/PlayerTemplate/Stats/Ammo_Shell"),
-                ("Energy", "/PlayerTemplate/Stats/Ammo_Energy"), ("Plasma", "/PlayerTemplate/Stats/Ammo_Plasma"),
-                ("Rockets", "/PlayerTemplate/Stats/Ammo_Rocket"), ("Grenades", "/PlayerTemplate/Stats/Ammo_Grenade"),
-                ("Bolts", "/PlayerTemplate/Stats/Ammo_Bolt"), ("Arrows", "/PlayerTemplate/Stats/Ammo_Arrow"),
-                ("Chainsaw fuel", "/PlayerTemplate/Stats/Ammo_Chainsaw"),
-            ],
-        },
-    ],
-    lists: &[],
-    tables: &[],
-};
-
 // ------------------------------------------------------------------ Everspace 2
 
 pub(super) const ES2_NAMES: &[(&str, &str)] = &[("crafting_resource_basic", "Crafting Resource (basic)"), ("crafting_resource_common", "Crafting Resource (common)"), ("crystal_aetheum_common", "Crystal Aetheum (common)"), ("crystal_aetheum_uncommon", "Crystal Aetheum (uncommon)"), ("scrap_metal", "Scrap Metal"), ("ore_iron_common", "Ore Iron (common)"), ("cooling_unit", "Cooling Unit"), ("power_casing", "Power Casing"), ("ore_copper_common", "Ore Copper (common)"), ("device_reset_item", "Device Reset Item"), ("plasma", "Plasma"), ("wiring_kit", "Wiring Kit"), ("biomass", "Biomass"), ("ore_iron_uncommon", "Ore Iron (uncommon)"), ("crafting_resource_uncommon", "Crafting Resource (uncommon)"), ("ore_titanium_uncommon", "Ore Titanium (uncommon)"), ("heat_detector", "Heat Detector"), ("hadron_buffers", "Hadron Buffers"), ("charge_compensator", "Charge Compensator"), ("dark_matter", "Dark Matter"), ("crystal_culver_uncommon", "Crystal Culver (uncommon)"), ("neutron_membrane", "Neutron Membrane"), ("power_cell", "Power Cell"), ("supra_gel", "Supra Gel"), ("crystal_culver_rare", "Crystal Culver (rare)"), ("crystal_mallemite_uncommon", "Crystal Mallemite (uncommon)"), ("crystal_mallemite_rare", "Crystal Mallemite (rare)"), ("crystal_diode", "Crystal Diode"), ("ore_insidium_uncommon", "Ore Insidium (uncommon)"), ("ore_insidium_rare", "Ore Insidium (rare)"), ("ore_baromite_rare", "Ore Baromite (rare)"), ("crafting_resource_rare", "Crafting Resource (rare)"), ("particle_modulator", "Particle Modulator"), ("ore_clygon_rare", "Ore Clygon (rare)"), ("solar_particles", "Solar Particles"), ("power_unit_hx1", "Power Unit Hx1"), ("ore_titanium_rare", "Ore Titanium (rare)"), ("crafting_resource_superior", "Crafting Resource (superior)"), ("proton_capacitor", "Proton Capacitor"), ("quantum_conductor", "Quantum Conductor"), ("pulse_mutator", "Pulse Mutator"), ("signal_circulator", "Signal Circulator"), ("fusion_core", "Fusion Core"), ("ore_coruscate_superior", "Ore Coruscate (superior)"), ("crystal_phazium_superior", "Crystal Phazium (superior)"), ("crystal_phazium_rare", "Crystal Phazium (rare)"), ("ore_baromite_superior", "Ore Baromite (superior)"), ("dark_energy", "Dark Energy"), ("ore_glacit_superior", "Ore Glacit (superior)"), ("rift_resource", "Rift Resource"), ("ore_copper_uncommon", "Ore Copper (uncommon)"), ("bio_processor", "Bio Processor"), ("multiphase_propellant", "Multiphase Propellant"), ("echo_canceller", "Echo Canceller"), ("tachyon_emitter", "Tachyon Emitter"), ("resistor_array", "Resistor Array"), ("fission_controller", "Fission Controller"), ("gauss_receptor", "Gauss Receptor"), ("crafting_resource_ascendant", "Crafting Resource (ascendant)"), ("eshahar_fragments", "Eshahar Fragments"), ("ore_clygon_superior", "Ore Clygon (superior)"), ("resources_okkar", "Resources Okkar"), ("ore_leviathan_uncommon", "Ore Leviathan (uncommon)"), ("ore_leviathan_superior", "Ore Leviathan (superior)"), ("leviathan_attractant", "Leviathan Attractant"), ("crafting_resource_legendary", "Crafting Resource (legendary)"), ("organic_conduit", "Organic Conduit"), ("crystal_okkar1_rare", "Crystal Okkar1 (rare)"), ("okkar_component_1", "Okkar Component 1"), ("okkar_component_2", "Okkar Component 2"), ("ore_okkar1_rare", "Ore Okkar1 (rare)"), ("ore_okkar1_uncommon", "Ore Okkar1 (uncommon)"), ("crystal_okkar1_uncommon", "Crystal Okkar1 (uncommon)"), ("resources_okkar_special", "Resources Okkar Special"), ("crystal_okkar_refined", "Crystal Okkar Refined"), ("ancient_shielding_component", "Ancient Shielding Component")];

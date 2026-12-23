@@ -14261,12 +14261,6 @@ A .prison save. The bank balance, the top-level settings and the bureaucracy res
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = 2005年的配置文件（PC或PlayStation 2）；保存时会重新生成文件的MD5
 
-A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for you). Name, gold, experience, play time, party members, and the item, weapon and armor ids. Layout from BenjaminUrquhart's DeltatravelerSaveEditor.
-= SAVEn.sav（.NET BinaryFormatter 文件，会自动解包并写回）。名称、金币、经验、游戏时间、队伍成员，以及道具、武器和护甲的 id。结构参考自 BenjaminUrquhart 的 DeltatravelerSaveEditor。
-
-A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
-= SaveGames 文件夹中的 Slot 或 Autosave 文件。废料和武器零件是方舟的共享库存；每名小队成员都有各自的等级、生命值和变异点数。
-
 A decrypted 3DS save (ML4_001.sav). Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans.
 = 已解密的 3DS 存档（ML4_001.sav）。硬币、两兄弟的等级、经验和属性，以及恢复道具、战斗道具和豆子的数量。
 
@@ -16531,9 +16525,6 @@ Epona's Song
 Equipment
 = 装备
 
-Equipment (names as the game writes them)
-= 装备(名称与游戏中写法一致)
-
 Equipment and bonus stats
 = 装备与加成属性
 
@@ -17925,9 +17916,6 @@ Item Switch
 Item stacks
 = 物品堆叠
 
-Items (ids)
-= 物品(ID)
-
 Items and currencies
 = 物品和货币
 
@@ -18035,9 +18023,6 @@ L
 
 LEGO Batman: Legacy of the Dark Knight
 = LEGO Batman: Legacy of the Dark Knight
-
-LIGLOB.DAT from a save slot folder (GAME_1 to GAME_10) of the original game. The funds; the other .DAT files are not edited yet.
-= 原版存档槽文件夹(GAME_1 至 GAME_10)中的 LIGLOB.DAT。资金；其他 .DAT 文件暂不可编辑。
 
 LV
 = LV
@@ -22059,9 +22044,6 @@ Weapon parts
 Weapon slots
 = 武器栏位
 
-Weapons and armor (ids per party member)
-= 武器与护甲（每名队员的ID）
-
 Weapons, horses and kit
 = 武器、马匹和装备
 
@@ -22347,9 +22329,6 @@ saveData.ini (the file is a GameMaker ini; values are written as text like 1.000
 saveFile<n>.sav: level, ability points, life and energy cells, keystones, mapstones and every skill and ability-tree upgrade.
 = saveFile<n>.sav：等级、能力点、生命和能量电池、关键石、地图石，以及所有技能和能力树升级。
 
-save_auto.bin and the other .bin saves in the game's save folder (each is a zip; the text inside is opened for you). Weapons and upgrades are in the Tree tab under PlayerTemplate.
-= 游戏存档文件夹中的 save_auto.bin 及其他 .bin 存档（均为 zip，其中的文本会自动打开）。武器和升级位于“树”选项卡的 PlayerTemplate 下。
-
 savegameN.sav in the Steam remote folder. Each of the four playable characters keeps their own money, experience and skill orbs. The save has no checksum; close the game first.
 = Steam remote 文件夹中的 savegameN.sav。四名可玩角色各自拥有独立的金钱、经验和技能宝珠。存档没有校验和；请先关闭游戏。
 
@@ -22466,9 +22445,6 @@ Saves\\0.celeste … 2.celeste. Times are in ticks of 100 nanoseconds (10,000,00
 
 Skills and personality go from 0 to 1000; every 100 is one point on the game's bars. Sims carry their file name (user00012 is Characters\\User00012.iff). Townies and visitors are under Other Sims on the Values tab with Rarely needed on.
 = 技能和性格范围为0到1000；每100对应游戏条上的一点。模拟人使用其文件名（user00012即Characters\User00012.iff）。镇民和访客位于“数值”标签页开启“很少用到”后的“其他模拟人”下。
-
-The save file from %LOCALAPPDATA%\\UNDERTALE_YELLOW (the one with Save1 and Items sections). Stats, gold, equipment names, the eight item slots and the play time. Layout from KockaAdmiralac's uty-save-editor.
-= 来自 %LOCALAPPDATA%\UNDERTALE_YELLOW 的存档文件（含 Save1 和 Items 部分的那个）。包含属性、金币、装备名称、八个物品栏位和游玩时间。结构参考 KockaAdmiralac 的 uty-save-editor。
 
 WorldState_<n>.sav in %LOCALAPPDATA%\\MortalShell2\\Saved\\SaveGames. Gold, Gloom and Glimpses held are stored with the items; the lifetime totals are kept separately, so change both together.
 = WorldState_<n>.sav，位于%LOCALAPPDATA%\MortalShell2\Saved\SaveGames。持有的Gold、Gloom和Glimpses与物品一同保存，累计总数则单独保存，因此请同时修改两者。
@@ -26562,9 +26538,6 @@ unlocked.xml from Documents\\KillHouseGames\\DoorKickers: the stars spent on equ
 Stars used
 = 已用星数
 
-srbSave<N>.xml or srbAutoSave.xml from AppData\\Local\\SatelliteReign\\<profile>. Your funds and the progress counters. Agents, research and the world are in the Tree.
-= AppData\Local\SatelliteReign\<配置文件> 中的 srbSave<N>.xml 或 srbAutoSave.xml。资金和进度计数器。特工、研究和世界在树视图中。
-
 Syndicate
 = 辛迪加
 
@@ -26658,9 +26631,6 @@ Burnt mana
 Drink
 = 饮水
 
-Campaign1.sav from %LOCALAPPDATA%\\Streumon\\Necromunda\\Saved\\SaveGames. Credits, level, experience and each faction's reputation experience (the game also keeps a last-seen copy that follows it). Close the game before editing.
-= %LOCALAPPDATA%\Streumon\Necromunda\Saved\SaveGames 中的 Campaign1.sav。信用点、等级、经验以及各势力的声望经验(游戏还保留一份最近所见值的副本，会随之更新)。编辑前请先关闭游戏。
-
 Hired Gun
 = 雇佣枪手
 
@@ -26693,9 +26663,6 @@ Total money earned
 
 Orders finished
 = 已完成订单
-
-save0.bin (a gzip file with JSON inside, opened and packed again) from AppData\\LocalLow\\Robotality\\Pathway or its Local folder. The expedition's cash, fuel, ammunition, supplies and the day. Close the game before editing.
-= AppData\LocalLow\Robotality\Pathway 或其 Local 文件夹中的 save0.bin(内含 JSON 的 gzip 文件，会打开并重新压缩)。远征队的现金、燃料、弹药、补给和天数。编辑前请先关闭游戏。
 
 Largest fuel tank
 = 燃料箱容量上限
@@ -32104,9 +32071,6 @@ events
 shine sprites
 = 闪耀星星
 
-A .sav from Documents\\NeocoreGames\\KA_KT\\Users\\<Steam id>\\Save (the container is opened and packed again). Gold, relic dust, soul, spire shards and every hero's level, experience and skill points. Close the game before editing.
-= Documents\NeocoreGames\KA_KT\Users\<Steam ID>\Save 中的 .sav(会打开容器并重新打包)。金币、遗物尘、灵魂、尖塔碎片以及每位英雄的等级、经验和技能点。编辑前请先关闭游戏。
-
 Camelot
 = 卡美洛
 
@@ -35008,9 +34972,6 @@ Xylophone
 = 木琴
 
 # src/game_ui/simple/hardpc_specs.rs (Bug Fables, Planetbase)
-save0.dat, save1.dat or save2.dat in the game's folder (the PC release). Berries, rank, experience, TP, MP, the inventory and storage sizes and play time, and the HP, attack and defense of every party member. Only these values are rewritten; the rest of the save is kept as it was.
-= 游戏文件夹中的 save0.dat、save1.dat 或 save2.dat（PC 版）。浆果、等级、经验、TP、MP、背包和仓库格数、游戏时间，以及每名队员的 HP、攻击和防御。只重写这些数值，存档的其余部分保持原样。
-
 A .sav file in Documents\\Planetbase\\Saves (plain XML). Coins (once the colony has traded), extra prestige, the landing permissions, and the health, food, water, oxygen, sleep and morale of every colonist and the condition of every bot, from 0 to 1. Goods in storage are single items on the ground and are not listed.
 = Documents\Planetbase\Saves 中的 .sav 文件（纯 XML）。金币（殖民地开始交易后才有）、额外声望、着陆许可，以及每名殖民者的健康、营养、水分、氧气、睡眠和士气，和每个机器人的状态，范围 0 到 1。仓储物资是地面上的单个物品，不在列表中。
 
@@ -40245,9 +40206,6 @@ Upgrade Spellthief
 Will (maximum)
 = 意志(最大值)
 
-savegame.lua, the profile of Invisible, Inc. (plain Lua text from the game's serializer). Your experience and totals, and what the campaign in each save slot holds: credits, the day, the hours used and the rewinds left. Agents, items and programs are in the Tree. Close the game first.
-= savegame.lua,《Invisible, Inc.》的配置文件(游戏序列化器生成的纯 Lua 文本)。你的经验和总计数据，以及每个存档位中的战役所含内容:点数、天数、已用小时数和剩余倒带次数。特工、物品和程序在树状视图中。请先关闭游戏。
-
 savegameNN.sav from Documents\Almost Human\Legend of Grimrock (a GRIM header and zlib data, unpacked and packed again for you). Each party member's health and energy, the four stats, unused skill points and skill levels. Items, traits and the dungeon are in the Tree. Close the game first.
 = 来自 Documents\Almost Human\Legend of Grimrock 的 savegameNN.sav(GRIM 文件头和 zlib 数据，会自动为你解开并重新封装)。每位队伍成员的生命值和能量、四项属性、未使用的技能点和技能等级。物品、特质和地下城在树状视图中。请先关闭游戏。
 
@@ -40641,9 +40599,6 @@ Wins: multiplayer
 
 Xyz Summons
 = 超量召唤
-
-savegame.dat of Legacy of the Duelist (Steam\\userdata\\<account>\\601510\\remote). Your duel points and the game's statistics; the save's CRC-32 signature is written again when you save. Cards, decks and unlocks are not edited. Close the game first.
-= Legacy of the Duelist的savegame.dat(Steam\userdata\<account>\601510\remote)。可编辑决斗点数和游戏统计；保存时会重新写入存档的CRC-32签名。卡片、卡组和解锁内容不会被编辑。请先关闭游戏。
 
 # src/game_ui/simple/specs_more.rs (Voices of the Void)
 s_<name>.sav from %LOCALAPPDATA%\\VotV\\Saved\\SaveGames. Your points, food, sleep and suit battery, the moon phase and the levels of the base upgrades you have bought (an upgrade shows once it has a level). Lifetime statistics are in data.sav in the same folder. Close the game first.
@@ -51003,9 +50958,6 @@ Close the game (and DOSBox) first. The game's money is a signed 32-bit number: k
 
 Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). The park's chunk is unpacked and packed again on save, with the file's sum written right.
 = 请先关闭游戏。现金、贷款和费用以货币整数单位显示，带一位小数（游戏按十分之一保存）。保存时会解包并重新打包公园数据块，并正确写入文件的总和值。
-
-Close the game first. The save's signature is written again when you save. Cards, decks and unlocks are not edited.
-= 请先关闭游戏。保存时会重新写入存档签名。不会编辑卡牌、卡组和解锁内容。
 
 Close the game first. Level only changes the number the game shows; the stat points a level gives are not added.
 = 请先关闭游戏。等级只改变游戏显示的数字，升级应得的属性点不会添加。
@@ -63429,3 +63381,441 @@ This save fits more than one game:
 
 These games keep their saves the same way. Pick the one you play.
 = 这些游戏的存档方式相同。请选择您玩的那个。
+
+A .sav from Documents\\NeocoreGames\\KA_KT\\Users\\<Steam id>\\Save (the container is opened and packed again). Gold, relic dust, soul, spire shards, morality and faith, Camelot's buildings and every hero's level, experience and skill points. Close the game before editing.
+= Documents\\NeocoreGames\\KA_KT\\Users\\<Steam id>\\Save 中的 .sav 文件(会打开容器并重新打包)。可编辑金币、遗物粉尘、灵魂、尖塔碎片、道德与信仰、卡美洛的建筑,以及每位英雄的等级、经验和技能点。请先关闭游戏。
+
+A N_N.save from the Road Redemption folder in AppData\\LocalLow (profile 0, slot 0 and so on). Upgrade ranks, unlocks, bikes, armor, kills and the XP carried over. Close the game first.
+= AppData\\LocalLow 里 Road Redemption 文件夹中的 N_N.save(配置 0、存档位 0,以此类推)。可编辑升级等级、解锁内容、摩托车、护甲、击杀数和继承的经验。请先关闭游戏。
+
+A SAVEn.sav file, unpacked and written back for you. Name, gold, experience, play time, party members, and the items, weapons and armor.
+= SAVEn.sav 文件,会自动解包并按原格式写回。可编辑名字、金币、经验、游戏时间、队伍成员,以及物品、武器和防具。
+
+A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points. The map lists the places you know and can travel to.
+= SaveGames 文件夹中的 Slot 或 Autosave 文件。废料和武器零件是方舟的公共库存,每名队员有各自的等级、生命和突变点数。地图列出你知道的地点和可以前往的地点。
+
+Campaign1.sav from %LOCALAPPDATA%\\Streumon\\Necromunda\\Saved\\SaveGames. Credits, level, experience, stimms and grenades, augmetics and each faction's reputation (the game also keeps a last-seen copy that follows it). Close the game before editing.
+= %LOCALAPPDATA%\\Streumon\\Necromunda\\Saved\\SaveGames 中的 Campaign1.sav。可编辑信用点、等级、经验、兴奋剂和手雷、义体,以及各派系的声望(游戏还保存一份上次看到的数值,会随之更新)。请先关闭游戏。
+
+Close the game first. The save's signature is written again when you save. Decks are not edited.
+= 请先关闭游戏。保存时会重新写入存档签名。不编辑卡组。
+
+OP3WIN0000.dat in Documents\\BNE\\One Piece Pirate Warriors 3\\SAVEDATA. Each character's health, attack, defence, special bars and skill slots. A level-up in the game can set the stats again.
+= Documents\\BNE\\One Piece Pirate Warriors 3\\SAVEDATA 中的 OP3WIN0000.dat。可编辑每个角色的生命、攻击、防御、必杀槽和技能栏位。在游戏里升级可能会重新设定这些数值。
+
+OP4WINSLOT0000.dat in %LOCALAPPDATA%\\KoeiTecmo\\ONE PIECE PIRATE WARRIORS 4. Beli and every coin you already own.
+= %LOCALAPPDATA%\\KoeiTecmo\\ONE PIECE PIRATE WARRIORS 4 中的 OP4WINSLOT0000.dat。可编辑贝里和已拥有的每种硬币。
+
+SaveData.sav in %LOCALAPPDATA%\\SAOFB\\Saved\\SaveGames. How many of every weapon, costume, accessory, bullet and material you own.
+= %LOCALAPPDATA%\\SAOFB\\Saved\\SaveGames 中的 SaveData.sav。可编辑已拥有的每种武器、服装、饰品、弹药和材料的数量。
+
+The original games keep one save slot as a folder (GAME_1 to GAME_10). Open LIGLOB.DAT for the funds, SOLDIER.DAT for the soldiers and BASE.DAT for the bases and their stores.
+= 原版游戏把每个存档保存为一个文件夹(GAME_1 到 GAME_10)。资金请打开 LIGLOB.DAT,士兵请打开 SOLDIER.DAT,基地及其仓库请打开 BASE.DAT。
+
+The save file from %LOCALAPPDATA%\\UNDERTALE_YELLOW (the one with Save1 and Items sections). Stats, gold, equipment, the eight item slots, the Dimensional Box and the route. The number after a weapon or a piece of armor is what it adds: set it in Stats too.
+= %LOCALAPPDATA%\\UNDERTALE_YELLOW 中的存档文件(含有 Save1 和 Items 两节的那个)。可编辑属性、金币、装备、八个物品栏位、次元箱和路线。武器或防具后面的数字是它的加成,也请在属性中设置。
+
+char.sav from %LOCALAPPDATA%\\Endeavor\\Saved\\SaveGames (the game writes every byte one lower; that is undone and redone). Account level and experience, rank, difficulty, money, and the level and experience of every class and weapon. Close the game first.
+= %LOCALAPPDATA%\\Endeavor\\Saved\\SaveGames 中的 char.sav(游戏把每个字节都减一写入,打开时还原,保存时重新处理)。可编辑账号等级和经验、军衔、难度、金钱,以及每个职业和武器的等级与经验。请先关闭游戏。
+
+game_*.sav from %USERPROFILE%\\AppData\\LocalLow\\Games Farm s_r_o_\\Vikings_ Wolves of Midgard\\saves. Gold, iron, steel, blood and jotunjarn, the ores, level, skill points, trophies and how far the village is built. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Games Farm s_r_o_\\Vikings_ Wolves of Midgard\\saves 中的 game_*.sav。可编辑金、铁、钢、血、约顿铁、矿石、等级、技能点、战利品和村庄的建设程度。请先关闭游戏。
+
+save0.bin (a gzip file with JSON inside, opened and packed again) from AppData\\LocalLow\\Robotality\\Pathway or its Local folder. The expedition's cash, fuel, ammunition, supplies and the day, and the party's health and levels. Close the game before editing.
+= AppData\\LocalLow\\Robotality\\Pathway 或对应 Local 文件夹中的 save0.bin(内含 JSON 的 gzip 文件,会打开并重新打包)。可编辑远征队的现金、燃料、弹药、补给和天数,以及队伍的生命和等级。请先关闭游戏。
+
+save0.dat, save1.dat or save2.dat in the game's folder (the PC release). Berries, rank, stats, items, medals, discoveries and recipes. Close the game first.
+= 游戏文件夹中的 save0.dat、save1.dat 或 save2.dat(PC 版)。可编辑浆果、等级、属性、物品、勋章、发现和食谱。请先关闭游戏。
+
+savegame.dat of Legacy of the Duelist (Steam\\userdata\\<account>\\601510\\remote). Duel points, cards, card packs, avatars, deck recipes, the campaign and the game's statistics. Also opens Link Evolution (1150640). Close the game first.
+= Legacy of the Duelist 的 savegame.dat(Steam\\userdata\\<account>\\601510\\remote)。可编辑决斗点数、卡片、卡包、头像、卡组配方、战役和游戏统计。也能打开 Link Evolution (1150640)。请先关闭游戏。
+
+srbSave<N>.xml or srbAutoSave.xml from AppData\\Local\\SatelliteReign\\<profile>. Your funds, the progress counters and each agent's level and skill points. Close the game first.
+= AppData\\Local\\SatelliteReign\\<profile> 中的 srbSave<N>.xml 或 srbAutoSave.xml。可编辑资金、进度计数,以及每名特工的等级和技能点。请先关闭游戏。
+
+save_auto.bin and the other .bin saves in the game's save folder (each is a zip; the text inside is opened for you). Level, money, ammunition and skill levels.
+= 游戏存档文件夹中的 save_auto.bin 和其他 .bin 存档(每个都是 zip,会自动打开其中的文本)。可编辑等级、金钱、弹药和技能等级。
+
+savegame.lua, the profile of Invisible, Inc. (plain Lua text from the game's serializer). Your experience and totals, and what the campaign in each save slot holds: credits, the day, the hours used, the rewinds left, its difficulty settings and each agent's skills. Close the game first.
+= savegame.lua 是 Invisible, Inc. 的配置文件(游戏写出的纯 Lua 文本)。可编辑经验和总计,以及每个存档位的战役内容:信用点、天数、已用小时、剩余倒带次数、难度设置和每名特工的技能。请先关闭游戏。
+
+All riders and bikes
+= 全部骑手和摩托车
+
+Ally attack
+= 盟友攻击
+
+Ally health
+= 盟友生命
+
+Augmetic modules
+= 义体模块
+
+Augmetics
+= 义体
+
+Base 1
+= 基地 1
+
+Base 2
+= 基地 2
+
+Base 3
+= 基地 3
+
+Base 4
+= 基地 4
+
+Base 5
+= 基地 5
+
+Base 6
+= 基地 6
+
+Base 7
+= 基地 7
+
+Base 8
+= 基地 8
+
+Battle packs
+= 对战卡包
+
+Being built
+= 建造中
+
+Beli
+= 贝里
+
+Bike 1 upgrade
+= 摩托车 1 升级
+
+Bike 2 upgrade
+= 摩托车 2 升级
+
+Bike 3 upgrade
+= 摩托车 3 升级
+
+Bike 4 upgrade
+= 摩托车 4 升级
+
+Bike 5 upgrade
+= 摩托车 5 升级
+
+Bikes and armor
+= 摩托车与护甲
+
+Blunt weapon armor
+= 钝器护甲
+
+Building resource
+= 建筑资源
+
+Bullet armor
+= 防弹护甲
+
+Card packs
+= 卡包
+
+Card shop
+= 卡片商店
+
+Chance to disarm
+= 缴械几率
+
+Close the game (and DOSBox) first.
+= 请先关闭游戏(和 DOSBox)。
+
+Combat armor
+= 战斗护甲
+
+Crash armor
+= 撞击护甲
+
+Critical charge rate
+= 暴击充能速度
+
+Days to recover
+= 恢复所需天数
+
+Defy death
+= 抗拒死亡
+
+Double health
+= 双倍生命
+
+Duel
+= 决斗
+
+Duelist challenges
+= 决斗者挑战
+
+Dunes
+= 沙丘
+
+Every avatar
+= 全部头像
+
+Every deck recipe
+= 全部卡组配方
+
+Extra money gain
+= 额外金钱收益
+
+Faith (old to Christian)
+= 信仰(旧神到基督教)
+
+Firing accuracy
+= 射击精度
+
+Full nitro at the start
+= 开局氮气全满
+
+Fun value
+= Fun 值
+
+Keep XP after a run
+= 结束后保留经验
+
+Kris
+= Kris
+
+Loyalty gained
+= 获得的忠诚
+
+M.C. skill
+= M.C. 技能
+
+M.C. strength
+= M.C. 强度
+
+Melee accuracy
+= 近战精度
+
+Morality (tyrant to rightful)
+= 道德(暴君到正统)
+
+More upgrades
+= 更多升级
+
+Nitro turns into health
+= 氮气转化为生命
+
+Noelle
+= Noelle
+
+On the map
+= 在地图上
+
+Quick travel
+= 快速旅行
+
+Ready tomorrow
+= 明天完工
+
+Repaired
+= 已修复
+
+Reverse duel
+= 反转决斗
+
+Route
+= 路线
+
+Shorter stun
+= 缩短硬直
+
+Skip level 1
+= 跳过第 1 关
+
+Skip level 2
+= 跳过第 2 关
+
+Skip level 3
+= 跳过第 3 关
+
+Snowdin
+= 雪镇
+
+Special bars
+= 必杀槽
+
+Start with C4
+= 开局携带 C4
+
+Start with a basic weapon
+= 开局携带基础武器
+
+Start with a gun
+= 开局携带枪械
+
+Start with a melee weapon
+= 开局携带近战武器
+
+Start with a sword
+= 开局携带剑
+
+Steamworks
+= 蒸汽工厂
+
+Stimms
+= 兴奋剂
+
+Store food heals more
+= 商店食物恢复更多
+
+Stored
+= 已存放
+
+Susie
+= Susie
+
+Sword armor
+= 刀剑护甲
+
+Three copies of every card
+= 每张卡各三张
+
+Throwing accuracy
+= 投掷精度
+
+Two-star guns
+= 二星枪械
+
+Village buildings
+= 村庄建筑
+
+Yu-Gi-Oh!
+= Yu-Gi-Oh!
+
+Yu-Gi-Oh! 5D's
+= Yu-Gi-Oh! 5D's
+
+Yu-Gi-Oh! ARC-V
+= Yu-Gi-Oh! ARC-V
+
+Yu-Gi-Oh! GX
+= Yu-Gi-Oh! GX
+
+Yu-Gi-Oh! VRAINS
+= Yu-Gi-Oh! VRAINS
+
+Yu-Gi-Oh! ZEXAL
+= Yu-Gi-Oh! ZEXAL
+
+Bullet damage
+= 子弹伤害
+
+Energy damage
+= 能量伤害
+
+Explosive damage
+= 爆炸伤害
+
+Find ammo
+= 寻找弹药
+
+Heavy ammo damage
+= 重型弹药伤害
+
+Projectile damage
+= 投射物伤害
+
+Berserk
+= 狂暴
+
+Circle attack
+= 旋转攻击
+
+Power attack
+= 强力攻击
+
+Slash attack
+= 斩击
+
+Toxic damage
+= 毒素伤害
+
+Elemental conversion
+= 元素转换
+
+Elemental effect resistance
+= 元素效果抗性
+
+Shock damage
+= 电击伤害
+
+Frost damage
+= 冰霜伤害
+
+Elemental resistance
+= 元素抗性
+
+Carried medkits
+= 携带的医疗包
+
+Karma gain
+= 业力获取
+
+Max chi
+= 最大气
+
+Chi regeneration
+= 气恢复
+
+Medkit drops
+= 医疗包掉落
+
+Medkit healing
+= 医疗包治疗量
+
+Healing Flame
+= 治愈之焰
+
+Grip of Darkness
+= 黑暗之握
+
+Chi Blast
+= 气功冲击
+
+Rage power
+= 怒气之力
+
+Chi refund
+= 气返还
+
+Reload while holstered
+= 收起武器时装填
+
+Second chance
+= 第二次机会
+
+Shop prices
+= 商店价格
+
+Starting power each mission
+= 每次任务的初始能量
+
+Turns a guard stays knocked out
+= 守卫昏迷的回合数
+
+Consoles per level
+= 每关控制台数
+
+Safes per level
+= 每关保险箱数
+
+Agents in slot 1
+= 存档位 1 的特工
+
+Anarchy
+= 无政府
+
+Agents in slot 2
+= 存档位 2 的特工
+
+Agents in slot 3
+= 存档位 3 的特工
+
+Agent {0}
+= 特工 {0}

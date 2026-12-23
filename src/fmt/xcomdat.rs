@@ -295,7 +295,6 @@ fn bases(b: &mut Builder, l: &Base) {
         b.info(&["Bases", &row, "Being built"], building as i64);
         if building > 0 {
             b.choose(&["Bases", &row, "Ready tomorrow"], format!("{}:{}:{}", at, l.facilities, l.days));
-            b.moves(&["Bases", &row, "Ready tomorrow"]);
         }
         stores.push((i, at + l.stores));
     }
@@ -397,6 +396,9 @@ mod tests {
             let out = t.to_bytes().unwrap();
             assert_eq!((out[l.days + 15], out[l.days + 14], out[l.days]), (1, 0, EMPTY));
             assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 1);
+            // The file read back has nothing left to finish, and is still what was asked for.
+            use crate::formats::{verified, Content};
+            assert!(verified(&Content::Tree(Box::new(open(&out, "BASE.DAT"))), &Content::Tree(Box::new(t))));
         }
     }
 

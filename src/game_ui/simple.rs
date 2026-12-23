@@ -1260,12 +1260,12 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     }
                 };
                 let rows: Vec<(usize, String, String)> = rows.into_iter().enumerate().filter(|(r, (key, key_name))| {
-                        // `only` may give the row's id or the name it is shown with ("Agent 2" for a numbered row).
+                        // `only` may give the row's id or the name it is shown with, or `#2` for the second row of rows without either.
                         let raw = row_name(cx, key, key_name);
                         let shown = choices::lookup_name(cx.root, s.name, t.path, &raw).unwrap_or_else(|| raw.clone());
                         let shown = table_row_name(t, shown);
-                        let numbered = if shown.is_empty() { numbered_row(t, *r, String::new()) } else { shown.clone() };
-                        only_keeps(t.only, &[&raw, &shown, &numbered])
+                        let shown = if raw.is_empty() { format!("#{}", r + 1) } else { shown };
+                        only_keeps(t.only, &[&raw, &shown])
                     }).map(|(r, (key, key_name))| (r, key, key_name)).collect();
                 // A row none of the columns has a value for (a truck's chassis among its guns) is left out.
                 let rows: Vec<(usize, String, String)> = rows.into_iter().filter(|(_, key, _)| t.cols.iter().any(|(_, k)| cx.get(&resolve(cx.root, &cell_path(t_path, key, k))).is_some())).collect();

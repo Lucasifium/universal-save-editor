@@ -14263,12 +14263,6 @@ A .prison save. The bank balance, the top-level settings and the bureaucracy res
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = Profil z 2005 roku (PC lub PlayStation 2); MD5 pliku jest obliczane ponownie przy zapisie
 
-A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for you). Name, gold, experience, play time, party members, and the item, weapon and armor ids. Layout from BenjaminUrquhart's DeltatravelerSaveEditor.
-= SAVEn.sav (plik .NET BinaryFormatter; jest rozpakowywany i zapisywany z powrotem za ciebie). Nazwa, złoto, doświadczenie, czas gry, członkowie drużyny oraz identyfikatory przedmiotów, broni i zbroi. Układ z DeltatravelerSaveEditor autorstwa BenjaminUrquhart.
-
-A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
-= Plik Slot lub Autosave w folderze SaveGames. Złom i części broni to wspólny zapas Arki; każdy członek oddziału ma własny poziom, zdrowie i punkty mutacji.
-
 A decrypted 3DS save (ML4_001.sav). Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans.
 = Odszyfrowany zapis 3DS (ML4_001.sav). Monety, poziom, doświadczenie i statystyki obu braci oraz liczby przedmiotów leczących, przedmiotów bitewnych i fasolek.
 
@@ -16563,9 +16557,6 @@ Epona's Song
 Equipment
 = Wyposażenie
 
-Equipment (names as the game writes them)
-= Wyposażenie (nazwy tak, jak zapisuje je gra)
-
 Equipment and bonus stats
 = Wyposażenie i dodatkowe statystyki
 
@@ -17937,9 +17928,6 @@ Item Switch
 Item stacks
 = Stosy przedmiotów
 
-Items (ids)
-= Przedmioty (ID)
-
 Items and currencies
 = Przedmioty i waluty
 
@@ -18047,9 +18035,6 @@ L
 
 LEGO Batman: Legacy of the Dark Knight
 = LEGO Batman: Legacy of the Dark Knight
-
-LIGLOB.DAT from a save slot folder (GAME_1 to GAME_10) of the original game. The funds; the other .DAT files are not edited yet.
-= LIGLOB.DAT z folderu slotu zapisu (od GAME_1 do GAME_10) oryginalnej gry. Fundusze; pozostałe pliki .DAT nie są jeszcze edytowane.
 
 LV
 = LV
@@ -22056,9 +22041,6 @@ Weapon parts
 Weapon slots
 = Sloty broni
 
-Weapons and armor (ids per party member)
-= Broń i pancerze (identyfikatory dla każdego członka drużyny)
-
 Weapons, horses and kit
 = Broń, konie i ekwipunek
 
@@ -22344,9 +22326,6 @@ saveData.ini (the file is a GameMaker ini; values are written as text like 1.000
 saveFile<n>.sav: level, ability points, life and energy cells, keystones, mapstones and every skill and ability-tree upgrade.
 = saveFile<n>.sav: poziom, punkty umiejętności, ogniwa życia i energii, kamienie kluczowe, kamienie mapy oraz każde ulepszenie umiejętności i drzewa umiejętności.
 
-save_auto.bin and the other .bin saves in the game's save folder (each is a zip; the text inside is opened for you). Weapons and upgrades are in the Tree tab under PlayerTemplate.
-= save_auto.bin i pozostałe zapisy .bin w folderze zapisów gry (każdy jest archiwum zip; tekst w środku jest otwierany automatycznie). Broń i ulepszenia są na karcie Drzewo pod PlayerTemplate.
-
 savegameN.sav in the Steam remote folder. Each of the four playable characters keeps their own money, experience and skill orbs. The save has no checksum; close the game first.
 = savegameN.sav w folderze remote Steam. Każda z czterech grywalnych postaci ma własne pieniądze, doświadczenie i kule umiejętności. Zapis nie ma sumy kontrolnej; najpierw zamknij grę.
 
@@ -22460,9 +22439,6 @@ SaveData.txt from a Daggerfall Unity save folder (LocalLow\\Daggerfall Workshop\
 
 Saves\\0.celeste … 2.celeste. Times are in ticks of 100 nanoseconds (10,000,000 per second).
 = Saves\0.celeste … 2.celeste. Czasy są podane w tyknięciach po 100 nanosekund (10 000 000 na sekundę).
-
-The save file from %LOCALAPPDATA%\\UNDERTALE_YELLOW (the one with Save1 and Items sections). Stats, gold, equipment names, the eight item slots and the play time. Layout from KockaAdmiralac's uty-save-editor.
-= Plik zapisu z %LOCALAPPDATA%\UNDERTALE_YELLOW (ten z sekcjami Save1 i Items). Statystyki, złoto, nazwy wyposażenia, osiem slotów przedmiotów i czas gry. Układ pochodzi z uty-save-editor autorstwa KockaAdmiralac.
 
 WorldState_<n>.sav in %LOCALAPPDATA%\\MortalShell2\\Saved\\SaveGames. Gold, Gloom and Glimpses held are stored with the items; the lifetime totals are kept separately, so change both together.
 = WorldState_<n>.sav w %LOCALAPPDATA%\MortalShell2\Saved\SaveGames. Posiadane Gold, Gloom i Glimpses są zapisane razem z przedmiotami; sumy za całe życie są przechowywane osobno, więc zmień oba razem.
@@ -26556,9 +26532,6 @@ unlocked.xml from Documents\\KillHouseGames\\DoorKickers: the stars spent on equ
 Stars used
 = Wykorzystane gwiazdki
 
-srbSave<N>.xml or srbAutoSave.xml from AppData\\Local\\SatelliteReign\\<profile>. Your funds and the progress counters. Agents, research and the world are in the Tree.
-= srbSave<N>.xml lub srbAutoSave.xml z AppData\Local\SatelliteReign\<profile>. Twoje fundusze i liczniki postępów. Agenci, badania i świat są w Drzewie.
-
 Syndicate
 = Syndykat
 
@@ -26652,9 +26625,6 @@ Burnt mana
 Drink
 = Napój
 
-Campaign1.sav from %LOCALAPPDATA%\\Streumon\\Necromunda\\Saved\\SaveGames. Credits, level, experience and each faction's reputation experience (the game also keeps a last-seen copy that follows it). Close the game before editing.
-= Campaign1.sav z %LOCALAPPDATA%\Streumon\Necromunda\Saved\SaveGames. Kredyty, poziom, doświadczenie i doświadczenie reputacji każdej frakcji (gra przechowuje też kopię ostatnio widzianego stanu, która za nim podąża). Przed edycją zamknij grę.
-
 Hired Gun
 = Hired Gun
 
@@ -26687,9 +26657,6 @@ Total money earned
 
 Orders finished
 = Zrealizowane zamówienia
-
-save0.bin (a gzip file with JSON inside, opened and packed again) from AppData\\LocalLow\\Robotality\\Pathway or its Local folder. The expedition's cash, fuel, ammunition, supplies and the day. Close the game before editing.
-= save0.bin (plik gzip z JSON w środku, otwierany i pakowany ponownie) z AppData\LocalLow\Robotality\Pathway lub jego folderu Local. Gotówka, paliwo, amunicja, zapasy i dzień wyprawy. Przed edycją zamknij grę.
 
 Largest fuel tank
 = Największy zbiornik paliwa
@@ -32101,9 +32068,6 @@ events
 shine sprites
 = Shine Sprite
 
-A .sav from Documents\\NeocoreGames\\KA_KT\\Users\\<Steam id>\\Save (the container is opened and packed again). Gold, relic dust, soul, spire shards and every hero's level, experience and skill points. Close the game before editing.
-= Plik .sav z Documents\NeocoreGames\KA_KT\Users\<Steam id>\Save (kontener jest otwierany i ponownie pakowany). Złoto, pył reliktów, dusza, odłamki iglicy oraz poziom, doświadczenie i punkty umiejętności każdego bohatera. Zamknij grę przed edycją.
-
 Camelot
 = Camelot
 
@@ -35005,9 +34969,6 @@ Xylophone
 = Ksylofon
 
 # src/game_ui/simple/hardpc_specs.rs (Bug Fables, Planetbase)
-save0.dat, save1.dat or save2.dat in the game's folder (the PC release). Berries, rank, experience, TP, MP, the inventory and storage sizes and play time, and the HP, attack and defense of every party member. Only these values are rewritten; the rest of the save is kept as it was.
-= save0.dat, save1.dat lub save2.dat w folderze gry (wersja na PC). Jagody, ranga, doświadczenie, TP, MP, rozmiary ekwipunku i magazynu, czas gry oraz punkty życia, atak i obrona każdego członka drużyny. Przepisywane są tylko te wartości; reszta zapisu pozostaje bez zmian.
-
 A .sav file in Documents\\Planetbase\\Saves (plain XML). Coins (once the colony has traded), extra prestige, the landing permissions, and the health, food, water, oxygen, sleep and morale of every colonist and the condition of every bot, from 0 to 1. Goods in storage are single items on the ground and are not listed.
 = Plik .sav w Documents\Planetbase\Saves (zwykły XML). Monety (gdy kolonia zaczęła handlować), dodatkowy prestiż, zezwolenia na lądowanie oraz zdrowie, jedzenie, woda, tlen, sen i morale każdego kolonisty oraz stan każdego bota, od 0 do 1. Towary w magazynie to pojedyncze przedmioty leżące na ziemi i nie są wymienione.
 
@@ -40245,9 +40206,6 @@ Upgrade Spellthief
 Will (maximum)
 = Siła woli (maksimum)
 
-savegame.lua, the profile of Invisible, Inc. (plain Lua text from the game's serializer). Your experience and totals, and what the campaign in each save slot holds: credits, the day, the hours used and the rewinds left. Agents, items and programs are in the Tree. Close the game first.
-= savegame.lua, profil Invisible, Inc. (zwykły tekst Lua z serializatora gry). Twoje doświadczenie i sumy oraz zawartość kampanii w każdym slocie zapisu: kredyty, dzień, wykorzystane godziny i pozostałe cofnięcia. Agenci, przedmioty i programy znajdują się w Drzewie. Najpierw zamknij grę.
-
 savegameNN.sav from Documents\Almost Human\Legend of Grimrock (a GRIM header and zlib data, unpacked and packed again for you). Each party member's health and energy, the four stats, unused skill points and skill levels. Items, traits and the dungeon are in the Tree. Close the game first.
 = savegameNN.sav z Documents\Almost Human\Legend of Grimrock (nagłówek GRIM i dane zlib, dla Ciebie rozpakowywane i pakowane ponownie). Zdrowie i energia każdego członka drużyny, cztery statystyki, niewykorzystane punkty umiejętności i poziomy umiejętności. Przedmioty, cechy i loch znajdują się w Drzewie. Najpierw zamknij grę.
 
@@ -40641,9 +40599,6 @@ Wins: multiplayer
 
 Xyz Summons
 = Przywołania Xyz
-
-savegame.dat of Legacy of the Duelist (Steam\\userdata\\<account>\\601510\\remote). Your duel points and the game's statistics; the save's CRC-32 signature is written again when you save. Cards, decks and unlocks are not edited. Close the game first.
-= savegame.dat z gry Legacy of the Duelist (Steam\userdata\<account>\601510\remote). Twoje punkty pojedynku i statystyki gry; sygnatura CRC-32 zapisu jest zapisywana ponownie przy zapisywaniu. Karty, talie i odblokowania nie są edytowane. Najpierw zamknij grę.
 
 # src/game_ui/simple/specs_more.rs (Voices of the Void)
 s_<name>.sav from %LOCALAPPDATA%\\VotV\\Saved\\SaveGames. Your points, food, sleep and suit battery, the moon phase and the levels of the base upgrades you have bought (an upgrade shows once it has a level). Lifetime statistics are in data.sav in the same folder. Close the game first.
@@ -51010,9 +50965,6 @@ Close the game (and DOSBox) first. The game's money is a signed 32-bit number: k
 
 Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). The park's chunk is unpacked and packed again on save, with the file's sum written right.
 = Najpierw zamknij grę. Gotówka, pożyczka i opłaty są w całych jednostkach waluty z jednym miejscem po przecinku (gra przechowuje dziesiąte części). Fragment parku jest przy zapisie rozpakowywany i pakowany ponownie, a suma pliku zapisywana poprawnie.
-
-Close the game first. The save's signature is written again when you save. Cards, decks and unlocks are not edited.
-= Najpierw zamknij grę. Podpis zapisu jest przy zapisywaniu tworzony od nowa. Karty, talie i odblokowania nie są edytowane.
 
 Close the game first. Level only changes the number the game shows; the stat points a level gives are not added.
 = Najpierw zamknij grę. Poziom zmienia tylko liczbę pokazywaną w grze; punkty statystyk za poziom nie są dodawane.
@@ -63433,3 +63385,441 @@ This save fits more than one game:
 
 These games keep their saves the same way. Pick the one you play.
 = Te gry zapisują stan w ten sam sposób. Wybierz tę, w którą grasz.
+
+A .sav from Documents\\NeocoreGames\\KA_KT\\Users\\<Steam id>\\Save (the container is opened and packed again). Gold, relic dust, soul, spire shards, morality and faith, Camelot's buildings and every hero's level, experience and skill points. Close the game before editing.
+= Plik .sav z Documents\\NeocoreGames\\KA_KT\\Users\\<Steam id>\\Save (kontener jest otwierany i pakowany ponownie). Złoto, pył reliktów, dusze, odłamki iglicy, moralność i wiara, budynki Camelotu oraz poziom, doświadczenie i punkty umiejętności każdego bohatera. Najpierw zamknij grę.
+
+A N_N.save from the Road Redemption folder in AppData\\LocalLow (profile 0, slot 0 and so on). Upgrade ranks, unlocks, bikes, armor, kills and the XP carried over. Close the game first.
+= Plik N_N.save z folderu Road Redemption w AppData\\LocalLow (profil 0, slot 0 i tak dalej). Rangi ulepszeń, odblokowania, motocykle, pancerz, zabójstwa i zachowane PD. Najpierw zamknij grę.
+
+A SAVEn.sav file, unpacked and written back for you. Name, gold, experience, play time, party members, and the items, weapons and armor.
+= Plik SAVEn.sav, rozpakowywany i zapisywany z powrotem. Imię, złoto, doświadczenie, czas gry, członkowie drużyny oraz przedmioty, broń i pancerze.
+
+A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points. The map lists the places you know and can travel to.
+= Plik Slot lub Autosave w folderze SaveGames. Złom i części broni to wspólne zapasy Arki; każdy członek drużyny ma własny poziom, zdrowie i punkty mutacji. Mapa pokazuje miejsca, które znasz i do których możesz podróżować.
+
+Campaign1.sav from %LOCALAPPDATA%\\Streumon\\Necromunda\\Saved\\SaveGames. Credits, level, experience, stimms and grenades, augmetics and each faction's reputation (the game also keeps a last-seen copy that follows it). Close the game before editing.
+= Campaign1.sav z %LOCALAPPDATA%\\Streumon\\Necromunda\\Saved\\SaveGames. Kredyty, poziom, doświadczenie, stymulanty i granaty, augmetyka oraz reputacja u każdej frakcji (gra trzyma też kopię ostatnio widzianej wartości, która za nią podąża). Najpierw zamknij grę.
+
+Close the game first. The save's signature is written again when you save. Decks are not edited.
+= Najpierw zamknij grę. Podpis zapisu jest tworzony na nowo przy zapisywaniu. Talii nie można edytować.
+
+OP3WIN0000.dat in Documents\\BNE\\One Piece Pirate Warriors 3\\SAVEDATA. Each character's health, attack, defence, special bars and skill slots. A level-up in the game can set the stats again.
+= OP3WIN0000.dat w Documents\\BNE\\One Piece Pirate Warriors 3\\SAVEDATA. Zdrowie, atak, obrona, paski specjalne i miejsca na umiejętności każdej postaci. Awans w grze może ustawić te wartości od nowa.
+
+OP4WINSLOT0000.dat in %LOCALAPPDATA%\\KoeiTecmo\\ONE PIECE PIRATE WARRIORS 4. Beli and every coin you already own.
+= OP4WINSLOT0000.dat w %LOCALAPPDATA%\\KoeiTecmo\\ONE PIECE PIRATE WARRIORS 4. Beli i każda moneta, którą już masz.
+
+SaveData.sav in %LOCALAPPDATA%\\SAOFB\\Saved\\SaveGames. How many of every weapon, costume, accessory, bullet and material you own.
+= SaveData.sav w %LOCALAPPDATA%\\SAOFB\\Saved\\SaveGames. Ile masz każdej broni, stroju, akcesorium, pocisku i materiału.
+
+The original games keep one save slot as a folder (GAME_1 to GAME_10). Open LIGLOB.DAT for the funds, SOLDIER.DAT for the soldiers and BASE.DAT for the bases and their stores.
+= Oryginalne gry trzymają każdy zapis w osobnym folderze (od GAME_1 do GAME_10). Otwórz LIGLOB.DAT, aby zmienić fundusze, SOLDIER.DAT dla żołnierzy i BASE.DAT dla baz i ich magazynów.
+
+The save file from %LOCALAPPDATA%\\UNDERTALE_YELLOW (the one with Save1 and Items sections). Stats, gold, equipment, the eight item slots, the Dimensional Box and the route. The number after a weapon or a piece of armor is what it adds: set it in Stats too.
+= Plik zapisu z %LOCALAPPDATA%\\UNDERTALE_YELLOW (ten z sekcjami Save1 i Items). Statystyki, złoto, wyposażenie, osiem miejsc na przedmioty, skrzynia wymiarowa i ścieżka. Liczba po broni lub pancerzu to jej premia: wpisz ją też w statystykach.
+
+char.sav from %LOCALAPPDATA%\\Endeavor\\Saved\\SaveGames (the game writes every byte one lower; that is undone and redone). Account level and experience, rank, difficulty, money, and the level and experience of every class and weapon. Close the game first.
+= char.sav z %LOCALAPPDATA%\\Endeavor\\Saved\\SaveGames (gra zapisuje każdy bajt o jeden mniejszy; jest to cofane i przywracane). Poziom i doświadczenie konta, stopień, poziom trudności, pieniądze oraz poziom i doświadczenie każdej klasy i broni. Najpierw zamknij grę.
+
+game_*.sav from %USERPROFILE%\\AppData\\LocalLow\\Games Farm s_r_o_\\Vikings_ Wolves of Midgard\\saves. Gold, iron, steel, blood and jotunjarn, the ores, level, skill points, trophies and how far the village is built. Close the game first.
+= game_*.sav z %USERPROFILE%\\AppData\\LocalLow\\Games Farm s_r_o_\\Vikings_ Wolves of Midgard\\saves. Złoto, żelazo, stal, krew i jotunjarn, rudy, poziom, punkty umiejętności, trofea i stopień rozbudowy wioski. Najpierw zamknij grę.
+
+save0.bin (a gzip file with JSON inside, opened and packed again) from AppData\\LocalLow\\Robotality\\Pathway or its Local folder. The expedition's cash, fuel, ammunition, supplies and the day, and the party's health and levels. Close the game before editing.
+= save0.bin (plik gzip z JSON-em w środku, otwierany i pakowany ponownie) z AppData\\LocalLow\\Robotality\\Pathway lub z folderu Local. Gotówka, paliwo, amunicja, zapasy i dzień wyprawy oraz zdrowie i poziomy drużyny. Najpierw zamknij grę.
+
+save0.dat, save1.dat or save2.dat in the game's folder (the PC release). Berries, rank, stats, items, medals, discoveries and recipes. Close the game first.
+= save0.dat, save1.dat lub save2.dat w folderze gry (wersja PC). Jagody, ranga, statystyki, przedmioty, medale, odkrycia i przepisy. Najpierw zamknij grę.
+
+savegame.dat of Legacy of the Duelist (Steam\\userdata\\<account>\\601510\\remote). Duel points, cards, card packs, avatars, deck recipes, the campaign and the game's statistics. Also opens Link Evolution (1150640). Close the game first.
+= savegame.dat z Legacy of the Duelist (Steam\\userdata\\<account>\\601510\\remote). Punkty pojedynków, karty, pakiety kart, awatary, przepisy talii, kampania i statystyki gry. Otwiera też Link Evolution (1150640). Najpierw zamknij grę.
+
+srbSave<N>.xml or srbAutoSave.xml from AppData\\Local\\SatelliteReign\\<profile>. Your funds, the progress counters and each agent's level and skill points. Close the game first.
+= srbSave<N>.xml lub srbAutoSave.xml z AppData\\Local\\SatelliteReign\\<profile>. Twoje fundusze, liczniki postępów oraz poziom i punkty umiejętności każdego agenta. Najpierw zamknij grę.
+
+save_auto.bin and the other .bin saves in the game's save folder (each is a zip; the text inside is opened for you). Level, money, ammunition and skill levels.
+= save_auto.bin i inne zapisy .bin w folderze zapisów gry (każdy to zip; tekst w środku jest otwierany za ciebie). Poziom, pieniądze, amunicja i poziomy umiejętności.
+
+savegame.lua, the profile of Invisible, Inc. (plain Lua text from the game's serializer). Your experience and totals, and what the campaign in each save slot holds: credits, the day, the hours used, the rewinds left, its difficulty settings and each agent's skills. Close the game first.
+= savegame.lua, profil Invisible, Inc. (zwykły tekst Lua zapisany przez grę). Twoje doświadczenie i sumy oraz zawartość kampanii w każdym slocie: kredyty, dzień, zużyte godziny, pozostałe cofnięcia, ustawienia trudności i umiejętności każdego agenta. Najpierw zamknij grę.
+
+All riders and bikes
+= Wszyscy kierowcy i motocykle
+
+Ally attack
+= Atak sojuszników
+
+Ally health
+= Zdrowie sojuszników
+
+Augmetic modules
+= Moduły augmetyczne
+
+Augmetics
+= Augmetyka
+
+Base 1
+= Baza 1
+
+Base 2
+= Baza 2
+
+Base 3
+= Baza 3
+
+Base 4
+= Baza 4
+
+Base 5
+= Baza 5
+
+Base 6
+= Baza 6
+
+Base 7
+= Baza 7
+
+Base 8
+= Baza 8
+
+Battle packs
+= Pakiety bitewne
+
+Being built
+= W budowie
+
+Beli
+= Beli
+
+Bike 1 upgrade
+= Ulepszenie motocykla 1
+
+Bike 2 upgrade
+= Ulepszenie motocykla 2
+
+Bike 3 upgrade
+= Ulepszenie motocykla 3
+
+Bike 4 upgrade
+= Ulepszenie motocykla 4
+
+Bike 5 upgrade
+= Ulepszenie motocykla 5
+
+Bikes and armor
+= Motocykle i pancerz
+
+Blunt weapon armor
+= Pancerz przeciw broni obuchowej
+
+Building resource
+= Materiał budowlany
+
+Bullet armor
+= Pancerz kuloodporny
+
+Card packs
+= Pakiety kart
+
+Card shop
+= Sklep z kartami
+
+Chance to disarm
+= Szansa na rozbrojenie
+
+Close the game (and DOSBox) first.
+= Najpierw zamknij grę (i DOSBox).
+
+Combat armor
+= Pancerz bojowy
+
+Crash armor
+= Pancerz na kraksy
+
+Critical charge rate
+= Tempo ładowania krytyka
+
+Days to recover
+= Dni do wyzdrowienia
+
+Defy death
+= Oszukanie śmierci
+
+Double health
+= Podwójne zdrowie
+
+Duel
+= Pojedynek
+
+Duelist challenges
+= Wyzwania pojedynkowiczów
+
+Dunes
+= Wydmy
+
+Every avatar
+= Wszystkie awatary
+
+Every deck recipe
+= Wszystkie przepisy talii
+
+Extra money gain
+= Dodatkowy zysk pieniędzy
+
+Faith (old to Christian)
+= Wiara (dawna lub chrześcijańska)
+
+Firing accuracy
+= Celność strzału
+
+Full nitro at the start
+= Pełne nitro na start
+
+Fun value
+= Wartość Fun
+
+Keep XP after a run
+= Zachowaj PD po przejeździe
+
+Kris
+= Kris
+
+Loyalty gained
+= Zdobyta lojalność
+
+M.C. skill
+= Umiejętność M.C.
+
+M.C. strength
+= Siła M.C.
+
+Melee accuracy
+= Celność w walce wręcz
+
+Morality (tyrant to rightful)
+= Moralność (tyran lub prawowity)
+
+More upgrades
+= Więcej ulepszeń
+
+Nitro turns into health
+= Nitro zamienia się w zdrowie
+
+Noelle
+= Noelle
+
+On the map
+= Na mapie
+
+Quick travel
+= Szybka podróż
+
+Ready tomorrow
+= Gotowe jutro
+
+Repaired
+= Naprawiono
+
+Reverse duel
+= Odwrócony pojedynek
+
+Route
+= Ścieżka
+
+Shorter stun
+= Krótsze ogłuszenie
+
+Skip level 1
+= Pomiń poziom 1
+
+Skip level 2
+= Pomiń poziom 2
+
+Skip level 3
+= Pomiń poziom 3
+
+Snowdin
+= Snowdin
+
+Special bars
+= Paski specjalne
+
+Start with C4
+= Zaczynaj z C4
+
+Start with a basic weapon
+= Zaczynaj z podstawową bronią
+
+Start with a gun
+= Zaczynaj z bronią palną
+
+Start with a melee weapon
+= Zaczynaj z bronią do walki wręcz
+
+Start with a sword
+= Zaczynaj z mieczem
+
+Steamworks
+= Steamworks
+
+Stimms
+= Stymulanty
+
+Store food heals more
+= Jedzenie ze sklepu leczy więcej
+
+Stored
+= W magazynie
+
+Susie
+= Susie
+
+Sword armor
+= Pancerz przeciw mieczom
+
+Three copies of every card
+= Trzy kopie każdej karty
+
+Throwing accuracy
+= Celność rzutu
+
+Two-star guns
+= Broń z dwiema gwiazdkami
+
+Village buildings
+= Budynki wioski
+
+Yu-Gi-Oh!
+= Yu-Gi-Oh!
+
+Yu-Gi-Oh! 5D's
+= Yu-Gi-Oh! 5D's
+
+Yu-Gi-Oh! ARC-V
+= Yu-Gi-Oh! ARC-V
+
+Yu-Gi-Oh! GX
+= Yu-Gi-Oh! GX
+
+Yu-Gi-Oh! VRAINS
+= Yu-Gi-Oh! VRAINS
+
+Yu-Gi-Oh! ZEXAL
+= Yu-Gi-Oh! ZEXAL
+
+Bullet damage
+= Obrażenia od kul
+
+Energy damage
+= Obrażenia od energii
+
+Explosive damage
+= Obrażenia od wybuchów
+
+Find ammo
+= Znajdowanie amunicji
+
+Heavy ammo damage
+= Obrażenia ciężkiej amunicji
+
+Projectile damage
+= Obrażenia od pocisków
+
+Berserk
+= Berserk
+
+Circle attack
+= Atak okrężny
+
+Power attack
+= Mocny atak
+
+Slash attack
+= Atak tnący
+
+Toxic damage
+= Obrażenia toksyczne
+
+Elemental conversion
+= Konwersja żywiołów
+
+Elemental effect resistance
+= Odporność na efekty żywiołów
+
+Shock damage
+= Obrażenia elektryczne
+
+Frost damage
+= Obrażenia od mrozu
+
+Elemental resistance
+= Odporność na żywioły
+
+Carried medkits
+= Noszone apteczki
+
+Karma gain
+= Zdobywanie karmy
+
+Max chi
+= Maksymalne chi
+
+Chi regeneration
+= Regeneracja chi
+
+Medkit drops
+= Znajdowane apteczki
+
+Medkit healing
+= Leczenie apteczek
+
+Healing Flame
+= Płomień leczenia
+
+Grip of Darkness
+= Uścisk ciemności
+
+Chi Blast
+= Podmuch chi
+
+Rage power
+= Moc szału
+
+Chi refund
+= Zwrot chi
+
+Reload while holstered
+= Przeładowanie schowanej broni
+
+Second chance
+= Druga szansa
+
+Shop prices
+= Ceny w sklepie
+
+Starting power each mission
+= Energia na start misji
+
+Turns a guard stays knocked out
+= Tury, przez które strażnik jest nieprzytomny
+
+Consoles per level
+= Konsole na poziom
+
+Safes per level
+= Sejfy na poziom
+
+Agents in slot 1
+= Agenci w slocie 1
+
+Anarchy
+= Anarchia
+
+Agents in slot 2
+= Agenci w slocie 2
+
+Agents in slot 3
+= Agenci w slocie 3
+
+Agent {0}
+= Agent {0}

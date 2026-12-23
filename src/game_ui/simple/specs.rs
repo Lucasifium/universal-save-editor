@@ -98,7 +98,6 @@ pub static SPECS: &[Spec] = &[
     ORI,
     OMORI,
     ENDER_LILIES,
-    SW2,
     ES2,
     MOONLIGHTER,
     WASTELAND2,

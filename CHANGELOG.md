@@ -714,6 +714,22 @@
 - Saves exported from cheat cartridges for the Game Boy Advance and GameCube (.sps, .xps, .gsv, .gcs, .sav) and PSP and Vita memory cards for PlayStation games (.vmp) now open and are written back in the same format.
 - Memory cards and save archives with several saves now start on the first one that has a screen.
 - Tekken, Rayman, Dead or Alive 2, Luigi's Mansion, The Wind Waker and Silent Hill: more regions and more kinds of saves open on their screens.
+- Yu-Gi-Oh! Legacy of the Duelist: own three copies of every card, open card packs, avatars, deck recipes and the shop, and mark any campaign duel as won. Link Evolution saves open too.
+- X-COM: UFO Defense and Terror from the Deep: soldiers' ranks, stats and armor, and each base's stores, staff and buildings under construction.
+- One Piece: Pirate Warriors 3 and 4 and Sword Art Online: Fatal Bullet: new screens for characters, coins and inventory.
+- Bug Fables: items, key items, medals, recipes and discoveries by name.
+- Undertale Yellow: item and equipment lists, the Dimensional Box, the route and the kills left in each area.
+- Deltatraveler: items, weapons and armor are picked by name.
+- Shadow Warrior 2: the level of 36 skills.
+- King Arthur: Knight's Tale: morality, faith, Camelot's buildings and hero loyalty. Hero experience and skill points now show.
+- Necromunda: Hired Gun: stimms, grenades, augmetics and their modules.
+- Mutant Year Zero: the places on the map you know and can travel to.
+- Pathway: each party member's level, experience, health, bravery and armor.
+- Vikings: Wolves of Midgard: level, skill points, difficulty, village buildings and trophies.
+- Satellite Reign: each agent's level, experience and skill points.
+- Road Redemption: more upgrade ranks, bikes, armor and unlocks.
+- Aliens: Fireteam Elite: money, and classes and weapons by name.
+- Invisible, Inc.: each campaign's difficulty settings and agent skills.
 
 ## 0.9.16
 

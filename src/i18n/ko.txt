@@ -14263,12 +14263,6 @@ A .prison save. The bank balance, the top-level settings and the bureaucracy res
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = 2005년 프로필(PC 또는 PlayStation 2). 저장할 때 파일의 MD5가 다시 만들어집니다
 
-A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for you). Name, gold, experience, play time, party members, and the item, weapon and armor ids. Layout from BenjaminUrquhart's DeltatravelerSaveEditor.
-= SAVEn.sav(.NET BinaryFormatter 파일이며, 자동으로 압축이 풀리고 다시 기록됩니다). 이름, 골드, 경험치, 플레이 시간, 파티원, 아이템, 무기, 방어구 ID를 편집합니다. 구조는 BenjaminUrquhart의 DeltatravelerSaveEditor를 따랐습니다.
-
-A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
-= SaveGames 폴더의 Slot 또는 Autosave 파일입니다. 고철과 무기 부품은 방주의 공용 재고이며, 각 분대원은 자신의 레벨, 체력, 돌연변이 포인트를 가집니다.
-
 A decrypted 3DS save (ML4_001.sav). Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans.
 = 복호화된 3DS 세이브(ML4_001.sav). 코인, 두 형제의 레벨, 경험치, 스탯과 회복 아이템, 전투 아이템, 콩의 개수를 편집합니다.
 
@@ -16563,9 +16557,6 @@ Epona's Song
 Equipment
 = 장비
 
-Equipment (names as the game writes them)
-= 장비 (게임 표기 그대로의 이름)
-
 Equipment and bonus stats
 = 장비와 보너스 능력치
 
@@ -17937,9 +17928,6 @@ Item Switch
 Item stacks
 = 아이템 스택
 
-Items (ids)
-= 아이템 (ID)
-
 Items and currencies
 = 아이템과 화폐
 
@@ -18047,9 +18035,6 @@ L
 
 LEGO Batman: Legacy of the Dark Knight
 = LEGO Batman: Legacy of the Dark Knight
-
-LIGLOB.DAT from a save slot folder (GAME_1 to GAME_10) of the original game. The funds; the other .DAT files are not edited yet.
-= 원작 게임의 세이브 슬롯 폴더(GAME_1~GAME_10)에 있는 LIGLOB.DAT입니다. 자금만 편집하며, 다른 .DAT 파일은 아직 편집하지 않습니다.
 
 LV
 = LV
@@ -22058,9 +22043,6 @@ Weapon parts
 Weapon slots
 = 무기 슬롯
 
-Weapons and armor (ids per party member)
-= 무기와 방어구 (파티원별 id)
-
 Weapons, horses and kit
 = 무기, 말, 장비
 
@@ -22346,9 +22328,6 @@ saveData.ini (the file is a GameMaker ini; values are written as text like 1.000
 saveFile<n>.sav: level, ability points, life and energy cells, keystones, mapstones and every skill and ability-tree upgrade.
 = saveFile<n>.sav: 레벨, 능력 포인트, 생명 및 에너지 셀, 키스톤, 맵스톤, 모든 스킬 및 능력 트리 강화가 들어 있습니다.
 
-save_auto.bin and the other .bin saves in the game's save folder (each is a zip; the text inside is opened for you). Weapons and upgrades are in the Tree tab under PlayerTemplate.
-= save_auto.bin과 게임 세이브 폴더에 있는 다른 .bin 세이브입니다(각각 zip이며 안의 텍스트는 자동으로 열립니다). 무기와 강화는 트리 탭의 PlayerTemplate 아래에 있습니다.
-
 savegameN.sav in the Steam remote folder. Each of the four playable characters keeps their own money, experience and skill orbs. The save has no checksum; close the game first.
 = Steam 원격 폴더의 savegameN.sav입니다. 플레이 가능한 네 캐릭터는 각자 돈, 경험치, 스킬 오브를 가지고 있습니다. 이 세이브에는 체크섬이 없으므로 먼저 게임을 종료하세요.
 
@@ -22462,9 +22441,6 @@ SaveData.txt from a Daggerfall Unity save folder (LocalLow\\Daggerfall Workshop\
 
 Saves\\0.celeste … 2.celeste. Times are in ticks of 100 nanoseconds (10,000,000 per second).
 = Saves\0.celeste … 2.celeste입니다. 시간은 100나노초 단위의 틱입니다(초당 10,000,000틱).
-
-The save file from %LOCALAPPDATA%\\UNDERTALE_YELLOW (the one with Save1 and Items sections). Stats, gold, equipment names, the eight item slots and the play time. Layout from KockaAdmiralac's uty-save-editor.
-= %LOCALAPPDATA%\UNDERTALE_YELLOW의 세이브 파일입니다(Save1과 Items 섹션이 있는 파일). 스탯, 골드, 장비 이름, 여덟 개의 아이템 슬롯, 플레이 시간이 들어 있습니다. 구조는 KockaAdmiralac의 uty-save-editor를 따랐습니다.
 
 WorldState_<n>.sav in %LOCALAPPDATA%\\MortalShell2\\Saved\\SaveGames. Gold, Gloom and Glimpses held are stored with the items; the lifetime totals are kept separately, so change both together.
 = %LOCALAPPDATA%\MortalShell2\Saved\SaveGames의 WorldState_<n>.sav입니다. 보유한 Gold, Gloom, Glimpses는 아이템과 함께 저장되며 누적 총계는 따로 보관되므로 둘을 함께 변경하세요.
@@ -26558,9 +26534,6 @@ unlocked.xml from Documents\\KillHouseGames\\DoorKickers: the stars spent on equ
 Stars used
 = 사용한 별
 
-srbSave<N>.xml or srbAutoSave.xml from AppData\\Local\\SatelliteReign\\<profile>. Your funds and the progress counters. Agents, research and the world are in the Tree.
-= AppData\Local\SatelliteReign\<profile>의 srbSave<N>.xml 또는 srbAutoSave.xml입니다. 자금과 진행 카운터를 편집합니다. 요원, 연구, 월드는 트리에 있습니다.
-
 Syndicate
 = 신디케이트
 
@@ -26654,9 +26627,6 @@ Burnt mana
 Drink
 = 음료
 
-Campaign1.sav from %LOCALAPPDATA%\\Streumon\\Necromunda\\Saved\\SaveGames. Credits, level, experience and each faction's reputation experience (the game also keeps a last-seen copy that follows it). Close the game before editing.
-= %LOCALAPPDATA%\Streumon\Necromunda\Saved\SaveGames의 Campaign1.sav입니다. 크레딧, 레벨, 경험치, 각 세력의 평판 경험치를 편집합니다(게임이 따로 보관하는 마지막 확인 사본도 함께 맞춰집니다). 편집하기 전에 게임을 종료하세요.
-
 Hired Gun
 = 용병
 
@@ -26689,9 +26659,6 @@ Total money earned
 
 Orders finished
 = 완료한 주문
-
-save0.bin (a gzip file with JSON inside, opened and packed again) from AppData\\LocalLow\\Robotality\\Pathway or its Local folder. The expedition's cash, fuel, ammunition, supplies and the day. Close the game before editing.
-= AppData\LocalLow\Robotality\Pathway 또는 해당 Local 폴더의 save0.bin(JSON이 들어 있는 gzip 파일, 다시 열고 압축됨)입니다. 원정대의 현금, 연료, 탄약, 보급품, 일차를 편집합니다. 편집하기 전에 게임을 종료하십시오.
 
 Largest fuel tank
 = 최대 연료 탱크
@@ -32103,9 +32070,6 @@ events
 shine sprites
 = 샤인 스프라이트
 
-A .sav from Documents\\NeocoreGames\\KA_KT\\Users\\<Steam id>\\Save (the container is opened and packed again). Gold, relic dust, soul, spire shards and every hero's level, experience and skill points. Close the game before editing.
-= Documents\NeocoreGames\KA_KT\Users\<Steam id>\Save의 .sav 파일입니다(컨테이너를 열고 다시 압축합니다). 골드, 유물 가루, 영혼, 첨탑 조각, 모든 영웅의 레벨, 경험치, 스킬 포인트. 편집하기 전에 게임을 종료하세요.
-
 Camelot
 = Camelot
 
@@ -35007,9 +34971,6 @@ Xylophone
 = 실로폰
 
 # src/game_ui/simple/hardpc_specs.rs (Bug Fables, Planetbase)
-save0.dat, save1.dat or save2.dat in the game's folder (the PC release). Berries, rank, experience, TP, MP, the inventory and storage sizes and play time, and the HP, attack and defense of every party member. Only these values are rewritten; the rest of the save is kept as it was.
-= 게임 폴더의 save0.dat, save1.dat 또는 save2.dat입니다(PC 버전). 베리, 랭크, 경험치, TP, MP, 인벤토리와 보관함 크기, 플레이 시간, 그리고 파티원 전원의 HP, 공격력, 방어력을 다룹니다. 이 값들만 다시 기록되며 세이브의 나머지는 그대로 유지됩니다.
-
 A .sav file in Documents\\Planetbase\\Saves (plain XML). Coins (once the colony has traded), extra prestige, the landing permissions, and the health, food, water, oxygen, sleep and morale of every colonist and the condition of every bot, from 0 to 1. Goods in storage are single items on the ground and are not listed.
 = Documents\Planetbase\Saves에 있는 .sav 파일입니다(일반 XML). 코인(식민지가 교역을 한 뒤), 추가 위신, 착륙 허가, 모든 식민지 주민의 건강, 식량, 물, 산소, 수면, 사기와 모든 로봇의 상태를 0에서 1까지로 다룹니다. 창고의 물품은 바닥에 놓인 개별 아이템이라 표시되지 않습니다.
 
@@ -40247,9 +40208,6 @@ Upgrade Spellthief
 Will (maximum)
 = 의지 (최대)
 
-savegame.lua, the profile of Invisible, Inc. (plain Lua text from the game's serializer). Your experience and totals, and what the campaign in each save slot holds: credits, the day, the hours used and the rewinds left. Agents, items and programs are in the Tree. Close the game first.
-= savegame.lua, Invisible, Inc.의 프로필 (게임 직렬화기의 일반 Lua 텍스트). 경험치와 누적 기록, 그리고 각 세이브 슬롯의 캠페인 내용인 크레딧, 날짜, 사용 시간, 남은 되감기. 요원, 아이템, 프로그램은 트리에 있습니다. 먼저 게임을 종료하십시오.
-
 savegameNN.sav from Documents\Almost Human\Legend of Grimrock (a GRIM header and zlib data, unpacked and packed again for you). Each party member's health and energy, the four stats, unused skill points and skill levels. Items, traits and the dungeon are in the Tree. Close the game first.
 = Documents\Almost Human\Legend of Grimrock의 savegameNN.sav (GRIM 헤더와 zlib 데이터이며 자동으로 풀었다가 다시 패킹합니다). 각 파티원의 체력과 에너지, 네 가지 능력치, 미사용 스킬 포인트, 스킬 레벨. 아이템, 특성, 던전은 트리에 있습니다. 먼저 게임을 종료하십시오.
 
@@ -40643,9 +40601,6 @@ Wins: multiplayer
 
 Xyz Summons
 = 엑시즈 소환
-
-savegame.dat of Legacy of the Duelist (Steam\\userdata\\<account>\\601510\\remote). Your duel points and the game's statistics; the save's CRC-32 signature is written again when you save. Cards, decks and unlocks are not edited. Close the game first.
-= Legacy of the Duelist의 savegame.dat (Steam\userdata\<계정>\601510\remote). 듀얼 포인트와 게임 통계입니다. 저장할 때 세이브의 CRC-32 서명이 다시 기록됩니다. 카드, 덱, 해금 항목은 편집되지 않습니다. 먼저 게임을 종료하세요.
 
 # src/game_ui/simple/specs_more.rs (Voices of the Void)
 s_<name>.sav from %LOCALAPPDATA%\\VotV\\Saved\\SaveGames. Your points, food, sleep and suit battery, the moon phase and the levels of the base upgrades you have bought (an upgrade shows once it has a level). Lifetime statistics are in data.sav in the same folder. Close the game first.
@@ -51012,9 +50967,6 @@ Close the game (and DOSBox) first. The game's money is a signed 32-bit number: k
 
 Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). The park's chunk is unpacked and packed again on save, with the file's sum written right.
 = 먼저 게임을 종료하세요. 현금, 대출, 요금은 화폐 단위에 소수점 한 자리로 표시됩니다(게임은 10분의 1 단위로 저장합니다). 공원 청크는 저장할 때 압축을 풀었다가 다시 압축하며, 파일의 합계값도 올바르게 기록됩니다.
-
-Close the game first. The save's signature is written again when you save. Cards, decks and unlocks are not edited.
-= 먼저 게임을 종료하세요. 세이브의 서명은 저장할 때 다시 기록됩니다. 카드, 덱, 잠금 해제 항목은 편집하지 않습니다.
 
 Close the game first. Level only changes the number the game shows; the stat points a level gives are not added.
 = 먼저 게임을 종료하세요. 레벨은 게임에 표시되는 숫자만 바꾸며, 레벨업으로 얻는 능력치 포인트는 추가되지 않습니다.
@@ -64541,3 +64493,441 @@ This save fits more than one game:
 
 These games keep their saves the same way. Pick the one you play.
 = 이 게임들은 같은 방식으로 저장합니다. 플레이하는 게임을 고르세요.
+
+A .sav from Documents\\NeocoreGames\\KA_KT\\Users\\<Steam id>\\Save (the container is opened and packed again). Gold, relic dust, soul, spire shards, morality and faith, Camelot's buildings and every hero's level, experience and skill points. Close the game before editing.
+= Documents\\NeocoreGames\\KA_KT\\Users\\<Steam id>\\Save의 .sav 파일입니다(컨테이너를 열었다가 다시 묶습니다). 골드, 유물 가루, 영혼, 첨탑 조각, 도덕과 신앙, 카멜롯의 건물, 영웅별 레벨과 경험치, 스킬 포인트를 편집합니다. 먼저 게임을 종료하세요.
+
+A N_N.save from the Road Redemption folder in AppData\\LocalLow (profile 0, slot 0 and so on). Upgrade ranks, unlocks, bikes, armor, kills and the XP carried over. Close the game first.
+= AppData\\LocalLow의 Road Redemption 폴더에 있는 N_N.save 파일입니다(프로필 0, 슬롯 0 등). 강화 등급, 해금, 오토바이, 방어구, 처치 수, 이어지는 XP를 편집합니다. 먼저 게임을 종료하세요.
+
+A SAVEn.sav file, unpacked and written back for you. Name, gold, experience, play time, party members, and the items, weapons and armor.
+= SAVEn.sav 파일을 풀어서 열고 원래 형식으로 다시 씁니다. 이름, 골드, 경험치, 플레이 시간, 파티원과 아이템, 무기, 방어구를 편집합니다.
+
+A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points. The map lists the places you know and can travel to.
+= SaveGames 폴더의 Slot 또는 Autosave 파일입니다. 고철과 무기 부품은 방주의 공동 재고이고, 레벨과 체력, 돌연변이 포인트는 대원마다 따로 있습니다. 지도에는 알고 있는 장소와 이동할 수 있는 장소가 표시됩니다.
+
+Campaign1.sav from %LOCALAPPDATA%\\Streumon\\Necromunda\\Saved\\SaveGames. Credits, level, experience, stimms and grenades, augmetics and each faction's reputation (the game also keeps a last-seen copy that follows it). Close the game before editing.
+= %LOCALAPPDATA%\\Streumon\\Necromunda\\Saved\\SaveGames의 Campaign1.sav 파일입니다. 크레딧, 레벨, 경험치, 자극제와 수류탄, 증강 장치, 세력별 평판을 편집합니다(게임이 마지막으로 본 값의 사본도 보관하며 함께 바뀝니다). 먼저 게임을 종료하세요.
+
+Close the game first. The save's signature is written again when you save. Decks are not edited.
+= 먼저 게임을 종료하세요. 저장할 때 세이브의 서명이 다시 기록됩니다. 덱은 편집하지 않습니다.
+
+OP3WIN0000.dat in Documents\\BNE\\One Piece Pirate Warriors 3\\SAVEDATA. Each character's health, attack, defence, special bars and skill slots. A level-up in the game can set the stats again.
+= Documents\\BNE\\One Piece Pirate Warriors 3\\SAVEDATA의 OP3WIN0000.dat 파일입니다. 캐릭터별 체력, 공격, 방어, 필살 게이지, 스킬 칸을 편집합니다. 게임에서 레벨이 오르면 값이 다시 정해질 수 있습니다.
+
+OP4WINSLOT0000.dat in %LOCALAPPDATA%\\KoeiTecmo\\ONE PIECE PIRATE WARRIORS 4. Beli and every coin you already own.
+= %LOCALAPPDATA%\\KoeiTecmo\\ONE PIECE PIRATE WARRIORS 4의 OP4WINSLOT0000.dat 파일입니다. 베리와 이미 가진 모든 코인을 편집합니다.
+
+SaveData.sav in %LOCALAPPDATA%\\SAOFB\\Saved\\SaveGames. How many of every weapon, costume, accessory, bullet and material you own.
+= %LOCALAPPDATA%\\SAOFB\\Saved\\SaveGames의 SaveData.sav 파일입니다. 가진 무기, 의상, 액세서리, 탄약, 재료의 개수를 편집합니다.
+
+The original games keep one save slot as a folder (GAME_1 to GAME_10). Open LIGLOB.DAT for the funds, SOLDIER.DAT for the soldiers and BASE.DAT for the bases and their stores.
+= 원작 게임은 세이브 하나를 폴더 하나(GAME_1~GAME_10)에 저장합니다. 자금은 LIGLOB.DAT, 병사는 SOLDIER.DAT, 기지와 창고는 BASE.DAT를 여세요.
+
+The save file from %LOCALAPPDATA%\\UNDERTALE_YELLOW (the one with Save1 and Items sections). Stats, gold, equipment, the eight item slots, the Dimensional Box and the route. The number after a weapon or a piece of armor is what it adds: set it in Stats too.
+= %LOCALAPPDATA%\\UNDERTALE_YELLOW의 세이브 파일입니다(Save1과 Items 섹션이 있는 파일). 능력치, 골드, 장비, 아이템 칸 8개, 차원 상자, 루트를 편집합니다. 무기나 방어구 뒤의 숫자는 더해지는 값이므로 능력치에도 입력하세요.
+
+char.sav from %LOCALAPPDATA%\\Endeavor\\Saved\\SaveGames (the game writes every byte one lower; that is undone and redone). Account level and experience, rank, difficulty, money, and the level and experience of every class and weapon. Close the game first.
+= %LOCALAPPDATA%\\Endeavor\\Saved\\SaveGames의 char.sav 파일입니다(게임은 모든 바이트를 1 작게 기록하며, 열 때 되돌리고 저장할 때 다시 적용합니다). 계정 레벨과 경험치, 계급, 난이도, 돈, 직업과 무기별 레벨과 경험치를 편집합니다. 먼저 게임을 종료하세요.
+
+game_*.sav from %USERPROFILE%\\AppData\\LocalLow\\Games Farm s_r_o_\\Vikings_ Wolves of Midgard\\saves. Gold, iron, steel, blood and jotunjarn, the ores, level, skill points, trophies and how far the village is built. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Games Farm s_r_o_\\Vikings_ Wolves of Midgard\\saves의 game_*.sav 파일입니다. 골드, 철, 강철, 피, 요툰야른, 광석, 레벨, 스킬 포인트, 전리품, 마을의 발전 정도를 편집합니다. 먼저 게임을 종료하세요.
+
+save0.bin (a gzip file with JSON inside, opened and packed again) from AppData\\LocalLow\\Robotality\\Pathway or its Local folder. The expedition's cash, fuel, ammunition, supplies and the day, and the party's health and levels. Close the game before editing.
+= AppData\\LocalLow\\Robotality\\Pathway 또는 해당 Local 폴더의 save0.bin 파일입니다(안에 JSON이 든 gzip 파일로, 열었다가 다시 묶습니다). 탐험대의 현금, 연료, 탄약, 보급품, 날짜와 파티의 체력, 레벨을 편집합니다. 먼저 게임을 종료하세요.
+
+save0.dat, save1.dat or save2.dat in the game's folder (the PC release). Berries, rank, stats, items, medals, discoveries and recipes. Close the game first.
+= 게임 폴더의 save0.dat, save1.dat, save2.dat 파일입니다(PC판). 베리, 랭크, 능력치, 아이템, 메달, 발견, 요리법을 편집합니다. 먼저 게임을 종료하세요.
+
+savegame.dat of Legacy of the Duelist (Steam\\userdata\\<account>\\601510\\remote). Duel points, cards, card packs, avatars, deck recipes, the campaign and the game's statistics. Also opens Link Evolution (1150640). Close the game first.
+= Legacy of the Duelist의 savegame.dat 파일입니다(Steam\\userdata\\<account>\\601510\\remote). 듀얼 포인트, 카드, 카드 팩, 아바타, 덱 레시피, 캠페인, 게임 통계를 편집합니다. Link Evolution(1150640)도 열 수 있습니다. 먼저 게임을 종료하세요.
+
+srbSave<N>.xml or srbAutoSave.xml from AppData\\Local\\SatelliteReign\\<profile>. Your funds, the progress counters and each agent's level and skill points. Close the game first.
+= AppData\\Local\\SatelliteReign\\<profile>의 srbSave<N>.xml 또는 srbAutoSave.xml 파일입니다. 자금, 진행 카운터, 요원별 레벨과 스킬 포인트를 편집합니다. 먼저 게임을 종료하세요.
+
+save_auto.bin and the other .bin saves in the game's save folder (each is a zip; the text inside is opened for you). Level, money, ammunition and skill levels.
+= 게임 세이브 폴더의 save_auto.bin과 다른 .bin 세이브입니다(각각 zip이며 안의 텍스트를 자동으로 엽니다). 레벨, 돈, 탄약, 스킬 레벨을 편집합니다.
+
+savegame.lua, the profile of Invisible, Inc. (plain Lua text from the game's serializer). Your experience and totals, and what the campaign in each save slot holds: credits, the day, the hours used, the rewinds left, its difficulty settings and each agent's skills. Close the game first.
+= Invisible, Inc.의 프로필 savegame.lua입니다(게임이 기록한 일반 Lua 텍스트). 경험치와 누적 기록, 그리고 각 슬롯 캠페인의 크레딧, 날짜, 사용한 시간, 남은 되감기, 난이도 설정, 요원별 스킬을 편집합니다. 먼저 게임을 종료하세요.
+
+All riders and bikes
+= 모든 라이더와 오토바이
+
+Ally attack
+= 아군 공격력
+
+Ally health
+= 아군 체력
+
+Augmetic modules
+= 증강 모듈
+
+Augmetics
+= 증강 장치
+
+Base 1
+= 기지 1
+
+Base 2
+= 기지 2
+
+Base 3
+= 기지 3
+
+Base 4
+= 기지 4
+
+Base 5
+= 기지 5
+
+Base 6
+= 기지 6
+
+Base 7
+= 기지 7
+
+Base 8
+= 기지 8
+
+Battle packs
+= 배틀 팩
+
+Being built
+= 건설 중
+
+Beli
+= 베리
+
+Bike 1 upgrade
+= 오토바이 1 강화
+
+Bike 2 upgrade
+= 오토바이 2 강화
+
+Bike 3 upgrade
+= 오토바이 3 강화
+
+Bike 4 upgrade
+= 오토바이 4 강화
+
+Bike 5 upgrade
+= 오토바이 5 강화
+
+Bikes and armor
+= 오토바이와 방어구
+
+Blunt weapon armor
+= 둔기 방어구
+
+Building resource
+= 건축 자원
+
+Bullet armor
+= 방탄 방어구
+
+Card packs
+= 카드 팩
+
+Card shop
+= 카드 상점
+
+Chance to disarm
+= 무장 해제 확률
+
+Close the game (and DOSBox) first.
+= 먼저 게임(과 DOSBox)을 닫으세요.
+
+Combat armor
+= 전투 방어구
+
+Crash armor
+= 충돌 방어구
+
+Critical charge rate
+= 치명타 충전 속도
+
+Days to recover
+= 회복까지 남은 일수
+
+Defy death
+= 죽음 거부
+
+Double health
+= 체력 두 배
+
+Duel
+= 듀얼
+
+Duelist challenges
+= 듀얼리스트 챌린지
+
+Dunes
+= 사막
+
+Every avatar
+= 모든 아바타
+
+Every deck recipe
+= 모든 덱 레시피
+
+Extra money gain
+= 추가 돈 획득
+
+Faith (old to Christian)
+= 신앙(옛 신앙에서 기독교)
+
+Firing accuracy
+= 사격 명중률
+
+Full nitro at the start
+= 시작 시 니트로 가득
+
+Fun value
+= Fun 값
+
+Keep XP after a run
+= 런이 끝난 뒤 XP 유지
+
+Kris
+= 크리스
+
+Loyalty gained
+= 얻은 충성도
+
+M.C. skill
+= M.C. 기술
+
+M.C. strength
+= M.C. 강도
+
+Melee accuracy
+= 근접 명중률
+
+Morality (tyrant to rightful)
+= 도덕(폭군에서 정통)
+
+More upgrades
+= 추가 강화
+
+Nitro turns into health
+= 니트로를 체력으로 전환
+
+Noelle
+= 노엘
+
+On the map
+= 지도에 표시
+
+Quick travel
+= 빠른 이동
+
+Ready tomorrow
+= 내일 완성
+
+Repaired
+= 수리됨
+
+Reverse duel
+= 리버스 듀얼
+
+Route
+= 루트
+
+Shorter stun
+= 경직 시간 단축
+
+Skip level 1
+= 레벨 1 건너뛰기
+
+Skip level 2
+= 레벨 2 건너뛰기
+
+Skip level 3
+= 레벨 3 건너뛰기
+
+Snowdin
+= 스노우딘
+
+Special bars
+= 필살 게이지
+
+Start with C4
+= C4를 들고 시작
+
+Start with a basic weapon
+= 기본 무기를 들고 시작
+
+Start with a gun
+= 총을 들고 시작
+
+Start with a melee weapon
+= 근접 무기를 들고 시작
+
+Start with a sword
+= 검을 들고 시작
+
+Steamworks
+= 스팀웍스
+
+Stimms
+= 자극제
+
+Store food heals more
+= 상점 음식 회복량 증가
+
+Stored
+= 보관됨
+
+Susie
+= 수지
+
+Sword armor
+= 검 방어구
+
+Three copies of every card
+= 모든 카드 3장씩
+
+Throwing accuracy
+= 투척 명중률
+
+Two-star guns
+= 별 두 개 총
+
+Village buildings
+= 마을 건물
+
+Yu-Gi-Oh!
+= Yu-Gi-Oh!
+
+Yu-Gi-Oh! 5D's
+= Yu-Gi-Oh! 5D's
+
+Yu-Gi-Oh! ARC-V
+= Yu-Gi-Oh! ARC-V
+
+Yu-Gi-Oh! GX
+= Yu-Gi-Oh! GX
+
+Yu-Gi-Oh! VRAINS
+= Yu-Gi-Oh! VRAINS
+
+Yu-Gi-Oh! ZEXAL
+= Yu-Gi-Oh! ZEXAL
+
+Bullet damage
+= 총알 피해
+
+Energy damage
+= 에너지 피해
+
+Explosive damage
+= 폭발 피해
+
+Find ammo
+= 탄약 찾기
+
+Heavy ammo damage
+= 중화기 탄약 피해
+
+Projectile damage
+= 투사체 피해
+
+Berserk
+= 광전사
+
+Circle attack
+= 회전 공격
+
+Power attack
+= 강공격
+
+Slash attack
+= 베기 공격
+
+Toxic damage
+= 독성 피해
+
+Elemental conversion
+= 속성 전환
+
+Elemental effect resistance
+= 속성 효과 저항
+
+Shock damage
+= 전기 피해
+
+Frost damage
+= 냉기 피해
+
+Elemental resistance
+= 속성 저항
+
+Carried medkits
+= 소지한 구급상자
+
+Karma gain
+= 카르마 획득
+
+Max chi
+= 최대 기
+
+Chi regeneration
+= 기 회복
+
+Medkit drops
+= 구급상자 드롭
+
+Medkit healing
+= 구급상자 회복량
+
+Healing Flame
+= 치유의 불꽃
+
+Grip of Darkness
+= 어둠의 손아귀
+
+Chi Blast
+= 기 폭발
+
+Rage power
+= 분노의 힘
+
+Chi refund
+= 기 환급
+
+Reload while holstered
+= 집어넣은 무기 재장전
+
+Second chance
+= 두 번째 기회
+
+Shop prices
+= 상점 가격
+
+Starting power each mission
+= 임무마다 시작 전력
+
+Turns a guard stays knocked out
+= 경비원이 기절해 있는 턴
+
+Consoles per level
+= 레벨당 콘솔
+
+Safes per level
+= 레벨당 금고
+
+Agents in slot 1
+= 슬롯 1의 요원
+
+Anarchy
+= 무정부
+
+Agents in slot 2
+= 슬롯 2의 요원
+
+Agents in slot 3
+= 슬롯 3의 요원
+
+Agent {0}
+= 요원 {0}
