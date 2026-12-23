@@ -1,0 +1,43 @@
+name = "Sword Art Online: Fatal Bullet"
+tab = "Inventory"
+accent = [70, 140, 220]
+kind = "Sword Art Online: Fatal Bullet save"
+markers = ["/Inventory"]
+subtitle = "SaveData.sav in %LOCALAPPDATA%\\SAOFB\\Saved\\SaveGames. How many of every weapon, costume, accessory, bullet and material you own."
+tiles = [
+]
+
+[[tables]]
+title = "Materials"
+path = "/Inventory/Materials"
+cols = [
+    ["Quantity", "/Quantity"],
+]
+
+[[tables]]
+title = "Bullets"
+path = "/Inventory/Bullets"
+cols = [
+    ["Quantity", "/Quantity"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Inventory/Weapons"
+cols = [
+    ["Quantity", "/Quantity"],
+]
+
+[[tables]]
+title = "Accessories"
+path = "/Inventory/Accessories"
+cols = [
+    ["Quantity", "/Quantity"],
+]
+
+[[tables]]
+title = "Costumes"
+path = "/Inventory/Costumes"
+cols = [
+    ["Quantity", "/Quantity"],
+]

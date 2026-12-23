@@ -193,31 +193,6 @@ pub(super) const POLICE_SIM: Spec = Spec {
     tables: &[Table { title: "Districts", path: "/CareerData/DistrictsProgress", name: &[], only: &[], cols: &[("Unlocked", "/bIsUnlocked"), ("Experience", "/Xp"), ("Duty stars", "/DutyStars")], names: &[] }],
 };
 
-// ------------------------------------------------------------------ Aliens: Fireteam Elite
-
-pub(super) const ALIENS_FE: Spec = Spec {
-    name: "Aliens: Fireteam Elite",
-    tab: "Marine",
-    accent: (210, 120, 40),
-    kind: None,
-    markers: &["/DocLevel/LevelInstance/Level", "/CharacterInventory/CharacterKits", "/PromotionRank"],
-    subtitle: "char.sav from %LOCALAPPDATA%\\Endeavor\\Saved\\SaveGames (the game writes every byte one lower; that is undone and redone). Account level and experience, rank, difficulty, and the level and experience of every class and weapon. Close the game first.",
-    tiles: &[("Level", "/DocLevel/LevelInstance/Level"), ("Experience", "/DocLevel/LevelInstance/ExperiencePoints"), ("Time played (seconds)", "/TimePlayed")],
-    sections: &[Section { title: "Marine", rows: &[("Level", "/DocLevel/LevelInstance/Level"), ("Experience", "/DocLevel/LevelInstance/ExperiencePoints"), ("Time played (seconds)", "/TimePlayed"), ("Rank", "/PromotionRank"), ("Last difficulty", "/LastUsedDifficulty"), ("Highest difficulty unlocked", "/MaxUnlockedDifficulty")] }],
-    lists: &[],
-    tables: &[
-        Table {
-            title: "Classes",
-            path: "/CharacterInventory/CharacterKits",
-            name: &["/CharacterClass"],
-            only: &[],
-            cols: &[("Level", "/LevelData/Level"), ("Experience", "/LevelData/ExperiencePoints")],
-            names: &[],
-        },
-        Table { title: "Weapons", path: "/GunInventory/GunFrames", name: &["/GunClass"], only: &[], cols: &[("Level", "/LevelData/Level"), ("Experience", "/LevelData/ExperiencePoints")], names: &[] },
-    ],
-};
-
 // ------------------------------------------------------------------ Mad Max
 
 pub(super) const MAD_MAX: Spec = Spec {

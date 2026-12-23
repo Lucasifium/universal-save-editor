@@ -1,0 +1,85 @@
+name = "King Arthur: Knight's Tale"
+tab = "Camelot"
+accent = [190, 150, 60]
+kind = "King Arthur save (C2AR)"
+markers = ["/Adventure.cfg/Gold", "/Adventure.cfg/Heroes"]
+subtitle = '''A .sav from Documents\NeocoreGames\KA_KT\Users\<Steam id>\Save (the container is opened and packed again). Gold, relic dust, soul, spire shards, morality and faith, Camelot's buildings and every hero's level, experience and skill points. Close the game before editing.'''
+tiles = [
+    ["Gold", "/Adventure.cfg/Gold"],
+]
+
+[[sections]]
+title = "Camelot"
+rows = [
+    ["Gold", "/Adventure.cfg/Gold"],
+    ["Relic dust", "/Adventure.cfg/RelicDust"],
+    ["Soul", "/Adventure.cfg/Soul"],
+    ["Spire shards", "/Adventure.cfg/SpireShard"],
+    ["Resurrection tokens", "/Adventure.cfg/ResurrectionTokens"],
+    ["Turn", "/Adventure.cfg/Turn"],
+]
+
+[[tables]]
+title = "Heroes"
+path = "/Adventure.cfg/Heroes"
+name = ["/HeroType"]
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/XP"],
+    ["Experience", "/Xp"],
+    ["Experience", "/xp"],
+    ["Skill points", "/ExtraSkillPoints"],
+    ["Skill points", "/extraskillpoints"],
+    ["Enemies killed", "/EnemiesKilled"],
+    ["Loyalty gained", "/LoyaltyEventModifiers/EventBonus"],
+    ["Fallen", "/DeadHero"],
+]
+names = [
+    ["SirKay", "Sir Kay"],
+    ["SirMordred", "Sir Mordred"],
+    ["LadyDindraine", "Lady Dindraine"],
+    ["SirEctor", "Sir Ector"],
+    ["SirTegyr", "Sir Tegyr"],
+    ["SirLeodegrance", "Sir Leodegrance"],
+    ["LadyGuinevere", "Lady Guinevere"],
+    ["WhiteKnight", "White Knight"],
+    ["SirLucan", "Sir Lucan"],
+    ["SirPercival", "Sir Percival"],
+    ["SirLancelot", "Sir Lancelot"],
+    ["SirGalahad", "Sir Galahad"],
+    ["SirTristan", "Sir Tristan"],
+    ["SirPelleas", "Sir Pelleas"],
+    ["SirBalan", "Sir Balan"],
+    ["SirBors", "Sir Bors"],
+    ["SirYvain", "Sir Yvain"],
+    ["FaerieKnight", "Faerie Knight"],
+    ["LadyBoudicea", "Lady Boudicea"],
+    ["SirAlun", "Sir Alun"],
+    ["SirBrunorleNoir", "Sir Brunor le Noir"],
+]
+
+[[sections]]
+title = "Kingdom"
+rows = [
+    ["Building resource", "/Adventure.cfg/BuildingResource"],
+    ["Morality (tyrant to rightful)", "/Adventure.cfg/Morality"],
+    ["Faith (old to Christian)", "/Adventure.cfg/Religin"],
+]
+
+[[tables]]
+title = "Buildings"
+path = "/Adventure.cfg/Buildings"
+cols = [
+    ["Repaired", "/Repaired"],
+]
+only = ["Building_Hospital", "Building_Tavern", "Building_RoundTable", "Building_Graveyard", "Building_TrainingGround", "Building_Temple", "Building_MageTower", "Building_SoulMerchant"]
+names = [
+    ["Building_Hospital", "Hospice"],
+    ["Building_Tavern", "Merchant"],
+    ["Building_RoundTable", "Round Table"],
+    ["Building_Graveyard", "Crypt"],
+    ["Building_TrainingGround", "Training Grounds"],
+    ["Building_Temple", "Cathedral"],
+    ["Building_MageTower", "Enchanted Tower"],
+    ["Building_SoulMerchant", "Soul merchant"],
+]

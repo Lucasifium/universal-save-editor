@@ -1,0 +1,32 @@
+name = "Warhammer 40,000: Mechanicus"
+tab = "Cadmus"
+accent = [200, 60, 50]
+kind = "Warhammer 40,000: Mechanicus save"
+markers = ["/Ark/Blackstone"]
+subtitle = "Meta.sav of a save slot. Blackstone is the Ark's research currency; SaveState.sav (the game's checksum of this file) is updated when you save."
+tiles = [
+    ["Blackstone", "/Ark/Blackstone"],
+    ["Cognition bonus points", "/Ark/Cognition bonus points"],
+]
+
+[[sections]]
+title = "Ark"
+rows = [
+    ["Extra deployment points", "/Ark/Extra deployment points"],
+    ["Troop deployment cost reduction", "/Ark/Troop deployment cost reduction"],
+    ["Techpriest slots", "/Ark/Techpriest slots"],
+    ["Troop slots", "/Ark/Troop slots"],
+]
+
+[[tables]]
+title = "Techpriests"
+path = "/Techpriests"
+name = ["/Name"]
+cols = [
+    ["Level", "/Level"],
+    ["XP", "/XP"],
+    ["Skill points", "/Skill points"],
+    ["Slot points", "/Slot points"],
+    ["Augment capacity", "/Augment capacity"],
+    ["Health", "/Health"],
+]

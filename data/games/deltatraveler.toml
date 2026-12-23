@@ -1,0 +1,119 @@
+name = "Deltatraveler"
+tab = "Party"
+accent = [90, 160, 230]
+kind = ".NET BinaryFormatter (SAVEFile)"
+markers = ["/gold", "/exp", "/susieActive"]
+subtitle = "A SAVEn.sav file, unpacked and written back for you. Name, gold, experience, play time, party members, and the items, weapons and armor."
+tiles = [
+    ["Gold", "/gold"],
+    ["EXP", "/exp"],
+]
+
+[[sections]]
+title = "Saved game"
+rows = [
+    ["Name", "/name"],
+    ["Gold", "/gold"],
+    ["EXP", "/exp"],
+    ["Play time", "/playTime"],
+    ["Zone", "/zone"],
+    ["Deaths", "/deaths"],
+    ["Susie in party", "/susieActive"],
+    ["Noelle in party", "/noelleActive"],
+]
+
+[[sections]]
+title = "Items"
+rows = [
+    ["Slot 1", "/items/0"],
+    ["Slot 2", "/items/1"],
+    ["Slot 3", "/items/2"],
+    ["Slot 4", "/items/3"],
+    ["Slot 5", "/items/4"],
+    ["Slot 6", "/items/5"],
+    ["Slot 7", "/items/6"],
+    ["Slot 8", "/items/7"],
+]
+
+[[sections]]
+title = "Kris"
+rows = [
+    ["Weapon", "/weapon/0"],
+    ["Armor", "/armor/0"],
+]
+
+[[sections]]
+title = "Susie"
+rows = [
+    ["Weapon", "/weapon/1"],
+    ["Armor", "/armor/1"],
+]
+
+[[sections]]
+title = "Noelle"
+rows = [
+    ["Weapon", "/weapon/2"],
+    ["Armor", "/armor/2"],
+]
+
+[[picks]]
+at = ["/items/*"]
+names = [
+    ["3", "Pencil"],
+    ["4", "Bandage"],
+    ["5", "Butterscotch Pie"],
+    ["6", "Big Pencil"],
+    ["7", "Bandage (second kind)"],
+    ["8", "Snow Ring"],
+    ["9", "Wristwatch"],
+    ["10", "Monster Candy"],
+    ["11", "Spider Donut"],
+    ["12", "Spider Cider"],
+    ["13", "Toy Knife"],
+    ["14", "Faded Ribbon"],
+    ["15", "Heavy Branch"],
+    ["16", "Egg"],
+    ["17", "Chocolate Candy"],
+    ["18", "Quiet Shroom"],
+    ["19", "Hard Hat"],
+    ["20", "Clean Pan"],
+    ["21", "Cracked Bat"],
+    ["22", "Skip Sandwich"],
+    ["23", "Hamburger"],
+    ["24", "Punch Card"],
+    ["25", "Stick"],
+    ["26", "Kris's Knife"],
+    ["27", "Real Knife"],
+    ["28", "Snail Pie"],
+    ["29", "Banana"],
+    ["30", "Boiled Egg"],
+    ["31", "Aluminum Bat"],
+    ["32", "Tough Glove"],
+]
+
+[[picks]]
+at = ["/weapon/*"]
+names = [
+    ["3", "Pencil"],
+    ["6", "Big Pencil"],
+    ["8", "Snow Ring"],
+    ["13", "Toy Knife"],
+    ["15", "Heavy Branch"],
+    ["20", "Clean Pan"],
+    ["21", "Cracked Bat"],
+    ["25", "Stick"],
+    ["26", "Kris's Knife"],
+    ["27", "Real Knife"],
+    ["31", "Aluminum Bat"],
+    ["32", "Tough Glove"],
+]
+
+[[picks]]
+at = ["/armor/*"]
+names = [
+    ["4", "Bandage"],
+    ["7", "Bandage (second kind)"],
+    ["9", "Wristwatch"],
+    ["14", "Faded Ribbon"],
+    ["19", "Hard Hat"],
+]

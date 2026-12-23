@@ -3,7 +3,7 @@ tab = "Duelist"
 accent = [150, 90, 200]
 kind = "Yu-Gi-Oh! Legacy of the Duelist save"
 markers = ["/Duelist/Duel points"]
-subtitle = '''savegame.dat of Legacy of the Duelist (Steam\userdata\<account>\601510\remote). Your duel points and the game's statistics; the save's CRC-32 signature is written again when you save. Cards, decks and unlocks are not edited. Close the game first.'''
+subtitle = '''savegame.dat of Legacy of the Duelist (Steam\userdata\<account>\601510\remote). Duel points, cards, card packs, avatars, deck recipes, the campaign and the game's statistics. Also opens Link Evolution (1150640). Close the game first.'''
 tiles = [
     ["Duel points", "/Duelist/Duel points"],
     ["Wins: campaign", "/Statistics/Wins: campaign"],
@@ -14,6 +14,17 @@ tiles = [
 title = "Duelist"
 rows = [
     ["Duel points", "/Duelist/Duel points"],
+]
+
+[[sections]]
+title = "Unlocks"
+rows = [
+    ["Three copies of every card", "/Unlocks/Three copies of every card"],
+    ["Every deck recipe", "/Unlocks/Every deck recipe"],
+    ["Every avatar", "/Unlocks/Every avatar"],
+    ["Card shop", "/Unlocks/Card shop"],
+    ["Battle packs", "/Unlocks/Battle packs"],
+    ["Duelist challenges", "/Unlocks/Duelist challenges"],
 ]
 
 [[sections]]
@@ -46,3 +57,38 @@ rows = [
     ["Decks created", "/Statistics/Decks created"],
     ["Cards earned", "/Statistics/Cards earned"],
 ]
+
+[[lists]]
+title = "Card packs"
+path = "/Card packs"
+shape = "map"
+
+[[tables]]
+title = "Yu-Gi-Oh!"
+path = "/Campaign/Yu-Gi-Oh!"
+cols = [["Duel", "/Duel"], ["Reverse duel", "/Reverse duel"]]
+
+[[tables]]
+title = "Yu-Gi-Oh! GX"
+path = "/Campaign/Yu-Gi-Oh! GX"
+cols = [["Duel", "/Duel"], ["Reverse duel", "/Reverse duel"]]
+
+[[tables]]
+title = "Yu-Gi-Oh! 5D's"
+path = "/Campaign/Yu-Gi-Oh! 5D's"
+cols = [["Duel", "/Duel"], ["Reverse duel", "/Reverse duel"]]
+
+[[tables]]
+title = "Yu-Gi-Oh! ZEXAL"
+path = "/Campaign/Yu-Gi-Oh! ZEXAL"
+cols = [["Duel", "/Duel"], ["Reverse duel", "/Reverse duel"]]
+
+[[tables]]
+title = "Yu-Gi-Oh! ARC-V"
+path = "/Campaign/Yu-Gi-Oh! ARC-V"
+cols = [["Duel", "/Duel"], ["Reverse duel", "/Reverse duel"]]
+
+[[tables]]
+title = "Yu-Gi-Oh! VRAINS"
+path = "/Campaign/Yu-Gi-Oh! VRAINS"
+cols = [["Duel", "/Duel"], ["Reverse duel", "/Reverse duel"]]

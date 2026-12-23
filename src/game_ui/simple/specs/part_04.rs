@@ -347,21 +347,6 @@ pub(super) const OPENXCOM: Spec = Spec {
     }],
 };
 
-// ------------------------------------------------------------------ X-COM (original DOS saves)
-
-pub(super) const XCOM_DOS: Spec = Spec {
-    name: "X-COM: UFO Defense and Terror from the Deep (original saves)",
-    tab: "Funds",
-    accent: (96, 150, 110),
-    kind: Some(crate::fmt::xcomdat::KIND),
-    markers: &["/Funds/Money"],
-    subtitle: "LIGLOB.DAT from a save slot folder (GAME_1 to GAME_10) of the original game. The funds; the other .DAT files are not edited yet.",
-    tiles: &[("Funds", "/Funds/Money")],
-    sections: &[Section { title: "Funds", rows: &[("Funds", "/Funds/Money")] }],
-    lists: &[],
-    tables: &[],
-};
-
 // ------------------------------------------------------------------ RollerCoaster Tycoon 2
 
 pub(super) const RCT2: Spec = Spec {

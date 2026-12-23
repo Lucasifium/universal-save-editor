@@ -350,8 +350,6 @@ pub enum Layer {
     Shifted,
     /// Cookie Clicker save text (base64): the decoded text and how it was wrapped are kept to patch values back.
     CookieClicker { wrap: fmt::cookieclicker::Wrap, plain: Arc<Vec<u8>> },
-    /// Bug Fables (PC): text XORed per character; holds the plain text so every value not shown is kept.
-    BugFables { plain: Arc<Vec<u8>> },
     /// Hotline Miami: the file bundle holding `saves.dat`; the original is kept for every other byte.
     HotlineMiami { original: Arc<Vec<u8>> },
     /// A game's own header around zlib or gzip data (one of its parts is opened).
@@ -658,7 +656,6 @@ impl Layer {
             Layer::MadMax { .. } => "Mad Max save encryption".into(),
             Layer::Shifted => "Every byte one less (Aliens: Fireteam Elite)".into(),
             Layer::CookieClicker { .. } => "Cookie Clicker save text (base64)".into(),
-            Layer::BugFables { .. } => "Bug Fables save text (XORed)".into(),
             Layer::HotlineMiami { .. } => "Hotline Miami save bundle".into(),
             Layer::LooseJson => "JSON with bare values (Inscryption)".into(),
             Layer::Packed(p) if p.names().len() > 1 => format!("packed data after a header (part {})", p.name()),
@@ -1750,7 +1747,6 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::MadMax { plain } => fmt::madmax::pack(plain, &data)?,
         Layer::Shifted => fmt::shifted::pack(&data),
         Layer::CookieClicker { wrap, plain } => fmt::cookieclicker::pack(wrap, plain, &data),
-        Layer::BugFables { plain } => fmt::bugfables::pack(plain, &data)?,
         Layer::HotlineMiami { original } => fmt::hotlinemiami::pack(original, &data)?,
         Layer::LooseJson => fmt::looseson::pack(&data),
         Layer::Packed(p) => p.close(&data)?,
@@ -2981,9 +2977,6 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(json) = fmt::hotlinemiami::open(data) {
         return Some((Layer::HotlineMiami { original: Arc::new(data.to_vec()) }, json));
-    }
-    if let Some((plain, json)) = fmt::bugfables::open(data) {
-        return Some((Layer::BugFables { plain: Arc::new(plain) }, json));
     }
     if let Some((wrap, plain, json)) = fmt::cookieclicker::open(data) {
         return Some((Layer::CookieClicker { wrap, plain: Arc::new(plain) }, json));

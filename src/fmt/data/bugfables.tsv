@@ -1,0 +1,398 @@
+# Names of Bug Fables: The Everlasting Sapling, in id order (MIT, aldelaro5).
+item	0	Crunchy Leaf	use
+item	1	Honey Drop	use
+item	2	Spicy Berry	use
+item	3	Burly Berry	use
+item	4	Super Pepper	use
+item	5	Iron Seed	use
+item	6	RESERVED
+item	7	RESERVED
+item	8	Mistake	use
+item	9	Leaf Omelet	use
+item	10	Honey'd Leaf	use
+item	11	Magic Seed	use
+item	12	Clear Water	use
+item	13	Mushroom	use
+item	14	Cooked Shroom	use
+item	15	Mushroom Salad	use
+item	16	Leaf Salad	use
+item	17	Aphid Egg	use
+item	18	Fried Egg	use
+item	19	Hearty Breakfast	use
+item	20	Glazed Honey	use
+item	21	Sweet Shroom	use
+item	22	Sweet Danger	use
+item	23	Hard Seed	use
+item	24	Dotted Ball
+item	25	Bug Ranger Plushie
+item	26	Danger Shroom	use
+item	27	Explorer Permit
+item	28	Cooked Danger	use
+item	29	Coal Crystal
+item	30	Spicy Bomb	use
+item	31	Poison Bomb	use
+item	32	Queen's Dinner	use
+item	33	Mushroom Skewer	use
+item	34	Roasted Berries	use
+item	35	Abomihoney	use
+item	36	Clear Bomb	use
+item	37	Ant Compass
+item	38	Chomper Seed	use
+item	39	Berry Juice	use
+item	40	Numbnail Dart	use
+item	41	Map of Bugaria
+item	42	Magic Ice	use
+item	43	Shock Berry	use
+item	44	Frost Bomb	use
+item	45	Numb Bomb	use
+item	46	Sleep Bomb	use
+item	47	Shaved Ice	use
+item	48	Aphid Dew	use
+item	49	Honey Ice Cream	use
+item	50	Sweet Dew	use
+item	51	Ice Cream	use
+item	52	Lore Book
+item	53	Cold Salad	use
+item	54	Flower Key
+item	55	Sun Offering
+item	56	Moon Offering
+item	57	Mothiva Doll
+item	58	Wooden Crank
+item	59	Big Crank Top Half
+item	60	Big Crank
+item	61	Big Crank Bottom Half
+item	62	Abombination	use
+item	63	Spy Data
+item	64	Danger Spud	use
+item	65	Baked Yam	use
+item	66	Spicy Fries	use
+item	67	Burly Chips	use
+item	68	Bag of Flour	use
+item	69	Yam Bread	use
+item	70	Spicy Candy	use
+item	71	Burly Candy	use
+item	72	Dry Bread	use
+item	73	Nutty Cake	use
+item	74	Poison Cake	use
+item	75	Shock Candy	use
+item	76	Plain Tea	use
+item	77	Tangy Berry	use
+item	78	Tangy Jam	use
+item	79	Tangy Juice	use
+item	80	Spicy Tea	use
+item	81	Burly Tea	use
+item	82	Frost Pie	use
+item	83	Heart Berry	use
+item	84	Bond Berry	use
+item	85	Tangy Pie	use
+item	86	Crisbee Donut	use
+item	87	Tangy Carpaccio	use
+item	88	Poison Dart	use
+item	89	Bed Bug
+item	90	Succulent Berry	use
+item	91	Succulent Platter	use
+item	92	Desert Key
+item	93	Overdue Book
+item	94	Pretty Ribbon
+item	95	Factory Pass
+item	96	Agaric Shroom	use
+item	97	Shell Ointment
+item	98	Crimson Ore
+item	99	Bee Hat
+item	100	Blank Card
+item	101	1-Suit Card
+item	102	2-Suit Card
+item	103	3-Suit Card
+item	104	Full Suit Card
+item	105	Heaven Key
+item	106	Earth Key
+item	107	Longleg Summoner	use
+item	108	Stolen Silk
+item	109	Mysterious Piece
+item	110	Game Tokens
+item	111	Rusty Key
+item	112	Orange Horn
+item	113	Sand Castle Key
+item	114	Ancient Key
+item	115	Big Ancient Key
+item	116	Peculiar Gem
+item	117	Top Hat
+item	118	Crystal Fruit
+item	119	Wasp Key
+item	120	Jayde's Stew	use
+item	121	Dark Cherries	use
+item	122	Cherry Pie	use
+item	123	Miracle Shake	use
+item	124	Berry Smoothie	use
+item	125	Squash	use
+item	126	Squash Candy	use
+item	127	Sophie Petal
+item	128	Succulent Cookies	use
+item	129	Sweet Pudding	use
+item	130	Mega-Rush™	use
+item	131	HP Potion
+item	132	ATK Potion
+item	133	DEF Potion
+item	134	TP Potion
+item	135	Super HP Potion
+item	136	Super TP Potion
+item	137	MP Potion
+item	138	Shady Note
+item	139	Blackest Paint
+item	140	Red Paint
+item	141	Root Cloth
+item	142	Ant Doll
+item	143	Eastern Doll
+item	144	Mushroom Gummies	use
+item	145	Wrapped Lunch	use
+item	146	Crystal Crown
+item	147	Drowsy Cake	use
+item	148	Leaf Croissant	use
+item	149	Package
+item	150	Crystal Feather
+item	151	Crystal Fang
+item	152	Cherry Bombs	use
+item	153	Squash Puree	use
+item	154	Mite Burger	use
+item	155	Aphid Shake	use
+item	156	Mystery Berry	use
+item	157	Small Gear
+item	158	Medium Gear
+item	159	Big Gear
+item	160	Lab Card
+item	161	Prison Key
+item	162	Hustle Berry	use
+item	163	History Book
+item	164	History Book
+item	165	History Book
+item	166	History Book
+item	167	Leaf Umbrella
+item	168	Venom Ribbon
+item	169	Shocking Ribbon
+item	170	Drowsy Ribbon
+item	171	Big Mistake	use
+item	172	Burly Bomb	use
+item	173	Berry Jam	use
+item	174	Bad Book
+item	175	Mechanical Claw
+item	176	Platinum Card
+item	177	Hot Drink	use
+item	178	Hustle Candy	use
+item	179	Squash Tart	use
+item	180	Plumpling Pie	use
+item	181	Danger Dish	use
+item	182	Honey Pancakes	use
+item	183	Flame Rock
+item	184	Card Trophy
+item	185	Team Ribbon
+medal	0	HP Plus
+medal	1	TP Plus
+medal	2	Detector
+medal	3	Last Attack
+medal	4	Last Stand
+medal	5	Quick Flea
+medal	6	Poison Attacker
+medal	7	Poison Resistance
+medal	8	Berserker
+medal	9	Poison Defender
+medal	10	Empower
+medal	11	Hard Mode
+medal	12	Sleep Resistance
+medal	13	Mighty Pebble
+medal	14	Spiky Bod
+medal	15	Break
+medal	16	Break+
+medal	17	Spy Specs
+medal	18	Bug Me Not!
+medal	19	Super Block+
+medal	20	Favorite One
+medal	21	Numb Resistance
+medal	22	Poison Needles
+medal	23	Strong Start
+medal	24	Weak Stomach
+medal	25	TP Saver
+medal	26	Reverse Toxin
+medal	27	Eternal Venom
+medal	28	A.D.B.P Enhancer
+medal	29	Mightier Pebble
+medal	30	Hard Hits
+medal	31	Empower+
+medal	32	Life Stealer
+medal	33	Freeze Resistance
+medal	34	Shock Trooper
+medal	35	Front Support
+medal	36	Back Support
+medal	37	Enfeeble
+medal	38	Enfeeble+
+medal	39	Fortify
+medal	40	Fortify+
+medal	41	Sleepy Needles
+medal	42	EXP Booster
+medal	43	Status Booster
+medal	44	Poison Touch
+medal	45	Status Relay
+medal	46	Frostbite
+medal	47	Heavy Sleeper
+medal	48	Secure Pouch
+medal	49	Power Exchange
+medal	50	Defense Exchange
+medal	51	Tardigrade Shield
+medal	52	Charge Up
+medal	53	Charge Up+
+medal	54	Leaf Cloak
+medal	55	Random Start
+medal	56	Meditation
+medal	57	Electric Needles
+medal	58	Block Heal
+medal	59	Extra Freeze
+medal	60	Heavy Throw
+medal	61	Reflection
+medal	62	Prayer
+medal	63	Antlion Jaws
+medal	64	HP Core
+medal	65	TP Core
+medal	66	Resist All
+medal	67	Deep Taunt
+medal	68	Miracle Matter
+medal	69	Victory Buzz
+medal	70	Triumph Buzz
+medal	71	Crazy Prepared
+medal	72	Life Cast
+medal	73	Hard Charge
+medal	74	Heal Plus
+medal	75	Status Mirror
+medal	76	Luckier Day
+medal	77	First Plating
+medal	78	Seedling Affinity
+medal	79	Berry Finder
+medal	80	Royal Calling
+medal	81	Bad Dreams
+medal	82	Bait Hook
+medal	83	Holo Cloak
+medal	84	Pip Finder
+medal	85	We Owe Ya!
+medal	86	Ambusher
+medal	87	Last Wind
+medal	88	Item Recycler
+medal	89	Bomb Master
+medal	90	Helper Boost
+discovery	0	Snakemouth Den
+discovery	1	Snakemouth Depths
+discovery	2	Explorer's Message
+discovery	3	The Roaches' Village?
+discovery	4	Inn Foremothers
+discovery	5	The Settler Statue
+discovery	6	The Ants
+discovery	7	The Bees
+discovery	8	The Termites
+discovery	9	The Wasps
+discovery	10	Queen Elizant I
+discovery	11	The Anthill Palace
+discovery	12	Aphids and Cochineals
+discovery	13	The Golden Festival
+discovery	14	The Goddess' Statue
+discovery	15	Honored Employee
+discovery	16	Sand Castle Mural
+discovery	17	Snakemouth's Lab
+discovery	18	Healing Sophie
+discovery	19	Seedling Haven
+discovery	20	Underground Tavern
+discovery	21	The Ant Mines
+discovery	22	Chomper Cavern
+discovery	23	The Power Plant
+discovery	24	Termite Statue
+discovery	25	The Bee Kingdom
+discovery	26	Balcony Telescope
+discovery	27	B.O.S.S.
+discovery	28	Defiant Root
+discovery	29	Relic Museum
+discovery	30	The Lost Sands
+discovery	31	Tardigrade Idol
+discovery	32	Bandit Hideout
+discovery	33	Stream Mountain
+discovery	34	Far Grasslands
+discovery	35	Fishing Village
+discovery	36	Wizard's Tower
+discovery	37	Wild Swamplands
+discovery	38	Wasp Kingdom
+discovery	39	Forsaken Lands
+discovery	40	Ancient City
+discovery	41	Termite Kingdom
+discovery	42	Termacade
+discovery	43	Termite Colosseum
+discovery	44	Metal Island
+discovery	45	Spy Cards
+discovery	46	Peacock Island
+discovery	47	Rubber Prison
+discovery	48	Giant's Lair
+discovery	49	Sailor's Statue
+recipe	0	Mistake
+recipe	1	Leaf Salad
+recipe	2	Glazed Honey
+recipe	3	Abomihoney
+recipe	4	Cooked Shroom
+recipe	5	Cooked Danger
+recipe	6	Sweet Shroom
+recipe	7	Sweet Danger
+recipe	8	Fried Egg
+recipe	9	Leaf Omelet
+recipe	10	Honey'd Leaf
+recipe	11	Roasted Berries
+recipe	12	Succulent Platter
+recipe	13	Succulent Cookies
+recipe	14	Berry Juice
+recipe	15	Mushroom Skewer
+recipe	16	Hearty Breakfast
+recipe	17	Mushroom Salad
+recipe	18	Sweet Dew
+recipe	19	Baked Yam
+recipe	20	Spicy Fries
+recipe	21	Burly Chips
+recipe	22	Danger Dish
+recipe	23	Shaved Ice
+recipe	24	Cold Salad
+recipe	25	Ice Cream
+recipe	26	Honey Ice Cream
+recipe	27	Dry Bread
+recipe	28	Nutty Cake
+recipe	29	Poison Cake
+recipe	30	Frost Pie
+recipe	31	Yam Bread
+recipe	32	Shock Candy
+recipe	33	Mushroom Gummies
+recipe	34	Sweet Pudding
+recipe	35	Leaf Croissant
+recipe	36	Honey Pancakes
+recipe	37	Drowsy Cake
+recipe	38	Hustle Candy
+recipe	39	Spicy Candy
+recipe	40	Burly Candy
+recipe	41	Berry Jam
+recipe	42	Hot Drink
+recipe	43	Plain Tea
+recipe	44	Spicy Tea
+recipe	45	Burly Tea
+recipe	46	Aphid Shake
+recipe	47	Squash Puree
+recipe	48	Squash Candy
+recipe	49	Squash Tart
+recipe	50	Plumpling Pie
+recipe	51	Tangy Jam
+recipe	52	Tangy Juice
+recipe	53	Tangy Pie
+recipe	54	Spicy Bomb
+recipe	55	Burly Bomb
+recipe	56	Poison Bomb
+recipe	57	Sleep Bomb
+recipe	58	Numb Bomb
+recipe	59	Frost Bomb
+recipe	60	Clear Bomb
+recipe	61	Abombination
+recipe	62	Cherry Bombs
+recipe	63	Cherry Pie
+recipe	64	Berry Smoothie
+recipe	65	Miracle Shake
+recipe	66	Tangy Carpaccio
+recipe	67	Crisbee Doughnut
+recipe	68	Queen's Dinner
+recipe	69	Big Mistake

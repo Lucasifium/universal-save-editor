@@ -7,6 +7,7 @@
 
 use super::{List, Max, Section, Shape, Spec, Table};
 use serde::{Deserialize, Serialize};
+use std::sync::Arc;
 
 use crate::packed_text::game_definitions;
 
@@ -30,6 +31,18 @@ pub struct Def {
     pub lists: Vec<ListDef>,
     #[serde(default)]
     pub tables: Vec<TableDef>,
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub picks: Vec<PicksDef>,
+}
+
+/// Values shown by name in a drop-down.
+#[derive(Serialize, Deserialize, Debug, PartialEq)]
+#[serde(deny_unknown_fields)]
+pub struct PicksDef {
+    /// Pointers of the values; a `*` step stands for any key.
+    pub at: Vec<String>,
+    /// `[value, name]` pairs.
+    pub names: Vec<[String; 2]>,
 }
 
 #[derive(Serialize, Deserialize, Debug, PartialEq)]
@@ -153,6 +166,12 @@ impl Def {
                 return bad(&format!("list \"{}\": shape must be array (id_key, qty_keys), map, records (qty_key), or ids (free, keep; no max)", l.title));
             }
         }
+        for g in &self.picks {
+            let twice = |k: usize| g.names.iter().map(|n| &n[k]).collect::<std::collections::HashSet<_>>().len() != g.names.len();
+            if g.at.is_empty() || g.at.iter().any(|a| !a.starts_with('/')) || g.names.len() < 2 || twice(0) || twice(1) {
+                return bad("picks need pointers in `at` and at least two names, each value and name used once");
+            }
+        }
         for (k, l) in self.lists.iter().enumerate() {
             if let Some(from) = &l.names_from {
                 if !l.names.is_empty() || !self.lists[..k].iter().any(|e| &e.title == from && !e.names.is_empty()) {
@@ -165,8 +184,11 @@ impl Def {
 
     /// The table-driven screen this describes.
     pub fn into_spec(self) -> Spec {
+        let name = leak(&self.name);
+        let picks = |g: &PicksDef| super::picks::Picks { at: g.at.clone(), ids: g.names.iter().map(|n| n[0].clone()).collect(), names: Arc::new(g.names.iter().map(|n| n[1].clone()).collect()) };
+        super::picks::register(name, self.picks.iter().map(picks).collect());
         Spec {
-            name: leak(&self.name),
+            name,
             tab: leak(&self.tab),
             accent: (self.accent[0], self.accent[1], self.accent[2]),
             kind: self.kind.as_deref().map(leak),
@@ -255,6 +277,7 @@ impl Def {
                 })
                 .collect(),
             tables: s.tables.iter().map(|t| TableDef { title: t.title.into(), path: t.path.into(), name: strs(t.name), cols: pairs(t.cols), only: strs(t.only), names: pairs(t.names) }).collect(),
+            picks: vec![],
         }
     }
 

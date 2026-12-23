@@ -1260,6 +1260,9 @@ impl GameCtx<'_> {
             .into_iter()
             .filter(|p| self.can_edit(p))
             .filter_map(|p| {
+                if let Some(n) = self.get(p).and_then(|v| simple::picks::at(p, v)) {
+                    return Some(n.shown);
+                }
                 let list = self.tree?.choices(p)?;
                 let text = self.text(p)?;
                 Some(widgets::choice_text(&text, widgets::choices_in_words(&list)).to_string())
@@ -1309,7 +1312,15 @@ impl GameCtx<'_> {
             note_edited(ui);
         }
         let editable = self.can_edit(p);
-        let choices = if editable { self.tree.and_then(|t| t.choices(p)) } else { None };
+        // An id the screen has names for: the name stands in for it until something is picked.
+        let named = simple::picks::at(p, &v);
+        let id = v.clone();
+        let v = named.as_ref().map_or(v, |n| Value::String(n.shown.clone()));
+        let choices = match &named {
+            _ if !editable => None,
+            Some(n) => Some(n.names().clone()),
+            None => self.tree.and_then(|t| t.choices(p)),
+        };
         // One group, so a number's box and its −/+ stay in one cell of a grid.
         let mut opts = widgets::EditOpts { tree: self.tree, baseline: Some(self.baseline).filter(|_| self.modified(p)), name: Some(name).filter(|n| copyable && !n.is_empty()), spoken: Some(name), kind: self.tree.map(|t| t.kind_name.as_str()), show_in_tree: true, reset_button: true };
         // A value shown twice on one screen (a hero tile and its panel row) got the same widget
@@ -1351,6 +1362,10 @@ impl GameCtx<'_> {
         let body = |ui: &mut Ui| match (&choices, &v) {
             (Some(list), Value::String(cur)) => {
                 let e = widgets::choice_editor_named(ui, p, cur, list, width, name);
+                let e = match &named {
+                    Some(n) => e.and_then(|v| n.value(v.as_str()?, &id)),
+                    None => e,
+                };
                 e.or_else(|| widgets::reset_button(ui, p, &v, editable, &opts))
             }
             _ => {

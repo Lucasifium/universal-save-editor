@@ -36,63 +36,6 @@ pub const DARKSIDERS_GENESIS: Spec = Spec {
     }],
 };
 
-// ------------------------------------------------------------------ My Hero One's Justice
-
-pub const MHOJ1: Spec = Spec {
-    name: "My Hero One's Justice",
-    tab: "Heroes",
-    accent: (46, 150, 90),
-    kind: Some("Unreal Engine save (SystemSaveGameX170)"),
-    markers: &["/Cash", "/ItemSaveData"],
-    subtitle: "systemdata.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice\\Saved\\SaveGames\\<id>. Cash. Close the game first.",
-    tiles: &[("Cash", "/Cash")],
-    sections: &[Section { title: "Account", rows: &[("Cash", "/Cash")] }],
-    lists: &[],
-    tables: &[],
-};
-
-pub const MHOJ2: Spec = Spec {
-    name: "My Hero One's Justice 2",
-    tab: "Heroes",
-    accent: (46, 150, 90),
-    kind: Some("Unreal Engine save (SaveData)"),
-    markers: &["/HeroCoin", "/ItemSaveData"],
-    subtitle: "systemdata*.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice 2\\Saved\\SaveGames\\<id>. Hero coins. Close the game first.",
-    tiles: &[("Hero coins", "/HeroCoin")],
-    sections: &[Section { title: "Account", rows: &[("Hero coins", "/HeroCoin")] }],
-    lists: &[],
-    tables: &[],
-};
-
-// ------------------------------------------------------------------ Vikings: Wolves of Midgard
-
-pub const VIKINGS_WOLVES: Spec = Spec {
-    name: "Vikings: Wolves of Midgard",
-    tab: "Clan",
-    accent: (150, 100, 50),
-    kind: None,
-    markers: &["/playerStorage/data/0/goldStor", "/playerStorage/data/0/ironStor"],
-    subtitle: "game_*.sav from %USERPROFILE%\\AppData\\LocalLow\\Games Farm s_r_o_\\Vikings_ Wolves of Midgard\\saves. Gold, iron, steel, blood and jotunjarn, the ores, secrets found and finished runs. Close the game first.",
-    tiles: &[("Gold", "/playerStorage/data/0/goldStor"), ("Iron", "/playerStorage/data/0/ironStor"), ("Steel", "/playerStorage/data/0/steelStor")],
-    sections: &[
-        Section {
-            title: "Resources",
-            rows: &[
-                ("Gold", "/playerStorage/data/0/goldStor"), ("Iron", "/playerStorage/data/0/ironStor"),
-                ("Steel", "/playerStorage/data/0/steelStor"), ("Blood", "/playerStorage/data/0/bloodStor"),
-                ("Jotunjarn", "/playerStorage/data/0/jotunjarnStor"), ("Gold ore", "/playerStorage/data/0/goldOreStor"),
-                ("Iron ore", "/playerStorage/data/0/ironOreStor"), ("Bloodstone", "/playerStorage/data/0/bloodStoneStor"),
-            ],
-        },
-        Section {
-            title: "Progress",
-            rows: &[("Secrets found", "/playerStorage/data/0/numSecretsFoundStor"), ("Finished games", "/playerStorage/data/0/finishedGameCount")],
-        },
-    ],
-    lists: &[],
-    tables: &[],
-};
-
 // ------------------------------------------------------------------ Sea of Stars
 
 pub const SEA_OF_STARS: Spec = Spec {

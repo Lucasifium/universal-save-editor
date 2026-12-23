@@ -1,0 +1,59 @@
+name = "Bug Fables: The Everlasting Sapling"
+tab = "Team Snakemouth"
+accent = [230, 180, 60]
+kind = "Bug Fables save"
+markers = ["/Bug Fables/Berries"]
+subtitle = '''save0.dat, save1.dat or save2.dat in the game's folder (the PC release). Berries, rank, stats, items, medals, discoveries and recipes. Close the game first.'''
+tiles = [
+    ["Berries", "/Bug Fables/Berries"],
+    ["Rank", "/Bug Fables/Rank"],
+    ["Experience", "/Bug Fables/Experience"],
+]
+
+[[sections]]
+title = "Team"
+rows = [
+    ["Berries", "/Bug Fables/Berries"],
+    ["Rank", "/Bug Fables/Rank"],
+    ["Experience", "/Bug Fables/Experience"],
+    ["Experience needed", "/Bug Fables/Experience needed"],
+    ["TP", "/Bug Fables/TP"],
+    ["Max TP", "/Bug Fables/Max TP"],
+    ["MP", "/Bug Fables/MP"],
+    ["Max MP", "/Bug Fables/Max MP"],
+    ["Inventory slots", "/Bug Fables/Inventory slots"],
+    ["Storage slots", "/Bug Fables/Storage slots"],
+]
+
+[[sections]]
+title = "Play time"
+rows = [
+    ["Hours", "/Play time/Hours"],
+    ["Minutes", "/Play time/Minutes"],
+    ["Seconds", "/Play time/Seconds"],
+]
+
+[[tables]]
+title = "Party"
+path = "/Party"
+cols = [["HP", "/HP"], ["Max HP", "/Max HP"], ["Base HP", "/Base HP"], ["Attack", "/Attack"], ["Base attack", "/Base attack"], ["Defense", "/Defense"], ["Base defense", "/Base defense"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [["Carried", "/Carried"], ["Stored", "/Stored"], ["Key items", "/Key items"]]
+
+[[tables]]
+title = "Medals"
+path = "/Medals"
+cols = [["Owned", "/Owned"]]
+
+[[tables]]
+title = "Recipes"
+path = "/Recipes"
+cols = [["Learned", "/Learned"]]
+
+[[tables]]
+title = "Discoveries"
+path = "/Discoveries"
+cols = [["Found", "/Found"]]

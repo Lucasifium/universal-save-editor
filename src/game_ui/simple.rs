@@ -36,6 +36,7 @@ mod defs;
 mod new_game_tests;
 mod new_specs;
 mod owned;
+pub mod picks;
 pub(crate) mod sts2_ids;
 mod hardpc_specs;
 mod ps_specs;
@@ -728,7 +729,7 @@ fn numbered_row(t: &Table, r: usize, name: String) -> String {
 }
 
 /// Table columns that only ever say yes or no; one holding nothing but 0 and 1 gets switches.
-const YES_NO: &[&str] = &["Unlocked", "Locked", "Owned", "Found", "Finished", "Completed", "Dominated", "Active", "Hired", "Bought", "Discovered", "Learned", "Equipped", "Collected"];
+const YES_NO: &[&str] = &["Unlocked", "Locked", "Owned", "Found", "Finished", "Completed", "Dominated", "Active", "Hired", "Bought", "Discovered", "Learned", "Equipped", "Collected", "Repaired", "Fallen"];
 
 /// Those of them that also head columns of counts.
 const MAY_COUNT: &[&str] = &["Owned", "Found", "Completed", "Collected"];
@@ -1109,6 +1110,10 @@ impl TableGrid<'_> {
 }
 
 pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
+    picks::with(all()[i as usize].name, || show_spec(i, ui, cx));
+}
+
+fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     let s = &all()[i as usize];
     let accent = Color32::from_rgb(s.accent.0, s.accent.1, s.accent.2);
     let tiles: Vec<(&str, String)> = s.tiles.iter().map(|(c, p)| (*c, resolve(cx.root, p))).collect();
@@ -1164,13 +1169,15 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                 let grid = egui::Grid::new(("simple_grid", i, k, col)).num_columns(2).spacing([14.0, 5.0]).max_col_width((ui.available_width() - 110.0 - 14.0 - steppers).max(90.0));
                 grid.show(ui, |ui| {
                     for (label, p) in &shown[range] {
+                        // A drop-down of names needs more room than a number.
+                        let width = if cx.get(p).is_some_and(|v| picks::at(p, v).is_some()) { 170.0 } else { 110.0 };
                         if own_names && !label.contains(' ') {
                             cx.label_as_is(ui, label, p);
-                            ui.horizontal(|ui| cx.editor_named(ui, p, 110.0, label));
+                            ui.horizontal(|ui| cx.editor_named(ui, p, width, label));
                             ui.end_row();
                             continue;
                         }
-                        cx.grid_row(ui, &label_text(label), p, 110.0);
+                        cx.grid_row(ui, &label_text(label), p, width);
                     }
                 });
             });
@@ -1222,12 +1229,13 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         t.name.iter().filter_map(|k| cx.text(&name_path(cx.root, t_path, key, k))).collect::<Vec<_>>().join(" ")
                     }
                 };
-                let rows: Vec<(usize, String, String)> = rows.into_iter().enumerate().filter(|(_, (key, key_name))| {
-                        // `only` may give the row's id or the name it is shown with.
+                let rows: Vec<(usize, String, String)> = rows.into_iter().enumerate().filter(|(r, (key, key_name))| {
+                        // `only` may give the row's id or the name it is shown with ("Agent 2" for a numbered row).
                         let raw = row_name(cx, key, key_name);
                         let shown = choices::lookup_name(cx.root, s.name, t.path, &raw).unwrap_or_else(|| raw.clone());
                         let shown = table_row_name(t, shown);
-                        only_keeps(t.only, &[&raw, &shown])
+                        let numbered = if shown.is_empty() { numbered_row(t, *r, String::new()) } else { shown.clone() };
+                        only_keeps(t.only, &[&raw, &shown, &numbered])
                     }).map(|(r, (key, key_name))| (r, key, key_name)).collect();
                 // A row none of the columns has a value for (a truck's chassis among its guns) is left out.
                 let rows: Vec<(usize, String, String)> = rows.into_iter().filter(|(_, key, _)| t.cols.iter().any(|(_, k)| cx.get(&resolve(cx.root, &cell_path(t_path, key, k))).is_some())).collect();

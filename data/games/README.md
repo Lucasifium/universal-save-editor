@@ -63,6 +63,17 @@ cols = [["Level", "/Level"]]        # editable columns: [heading, pointer inside
 #                                   #   ["#", "Level {0}"] all rows with only a number
 ```
 
+### Values with names
+
+```toml
+[[picks]]                           # ids shown as a drop-down of names; repeat for more groups
+at = ["/weapon/*", "/party/*/item"] # pointers of the values; `*` stands for any key
+names = [["0", "None"], ["3", "Pencil"]]   # [the value as the save keeps it, its name]
+```
+
+The values must also be in a section or a table. A value without a name is shown as it is and
+stays until something is picked. Leave out things the game can't cope with (test items).
+
 ### Pointers
 
 Pointers are JSON pointers into the decoded save (`/a/b/0/c`). Two extra steps help with
