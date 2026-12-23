@@ -1758,6 +1758,167 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# data/games, indies 24
+
+*.sav from %LOCALAPPDATA%\\RoboCop\\Saved\\SaveGames. Free skill points, all eight skills, OCP batteries, pipe bombs and ammo, in the game and Unfinished Business. Close the game first.
+= %LOCALAPPDATA%\RoboCop\Saved\SaveGames의 *.sav. 남은 스킬 포인트, 여덟 가지 스킬 전부, OCP 배터리, 파이프 폭탄, 탄약 (본편과 Unfinished Business). 먼저 게임을 종료하세요.
+
+Case
+= 사건
+
+Case score
+= 사건 점수
+
+Cobra assault cannon rounds
+= 코브라 돌격포 탄약
+
+Compass pieces
+= 나침반 조각
+
+Crates collected
+= 모은 상자
+
+DODO_SAVE.sav from %LOCALAPPDATA%\\DodoPeak\\Saved\\SaveGames. Coins, the highest level unlocked, and the stars and best time of every level. Close the game first.
+= %LOCALAPPDATA%\DodoPeak\Saved\SaveGames의 DODO_SAVE.sav. 코인, 해금한 최고 레벨, 그리고 모든 레벨의 별과 최고 기록. 먼저 게임을 종료하세요.
+
+Damage to enemies
+= 적에게 준 피해
+
+Deduction
+= 추리
+
+Dodo
+= 도도
+
+Enemies drowned
+= 익사시킨 적
+
+Fullness
+= 포만감
+
+Game screen: coins, and the kills, wins and other numbers of every worm
+= 게임 화면: 코인, 그리고 모든 지렁이의 처치 수, 승리 수와 그 밖의 기록
+
+Game screen: coins, the highest level unlocked, and the stars and best time of every level
+= 게임 화면: 코인, 해금한 최고 레벨, 그리고 모든 레벨의 별과 최고 기록
+
+Game screen: free skill points, all eight skills, OCP batteries, pipe bombs and ammo, in the game and Unfinished Business
+= 게임 화면: 남은 스킬 포인트, 여덟 가지 스킬 전부, OCP 배터리, 파이프 폭탄, 탄약 (본편과 Unfinished Business)
+
+Game screen: impas, nights played, wolf pups, compass pieces and defeated bosses
+= 게임 화면: 임파, 플레이한 밤, 새끼 늑대, 나침반 조각, 처치한 보스
+
+Game screen: level, experience, skill points, and the energy, fullness and happiness of every visitor
+= 게임 화면: 레벨, 경험치, 스킬 포인트, 그리고 모든 방문객의 기력, 포만감, 행복도
+
+Game screen: the score of the case
+= 게임 화면: 사건 점수
+
+Game screen: unlocked levels and found journals
+= 게임 화면: 해금한 레벨과 찾은 일지
+
+Highest level unlocked
+= 해금한 최고 레벨
+
+Impas
+= 임파
+
+Impas at once
+= 동시에 다루는 임파
+
+Island 1
+= 섬 1
+
+Island 2
+= 섬 2
+
+Island 3
+= 섬 3
+
+Journal 1 found
+= 일지 1 발견
+
+Journal 2 found
+= 일지 2 발견
+
+Journal 3 found
+= 일지 3 발견
+
+Journal 4 found
+= 일지 4 발견
+
+Journal 5 found
+= 일지 5 발견
+
+Journal 6 found
+= 일지 6 발견
+
+Journals
+= 일지
+
+Level 1 unlocked
+= 레벨 1 해금
+
+Level 2 unlocked
+= 레벨 2 해금
+
+Level 3 unlocked
+= 레벨 3 해금
+
+Level 4 unlocked
+= 레벨 4 해금
+
+Level 5 unlocked
+= 레벨 5 해금
+
+Level 6 unlocked
+= 레벨 6 해금
+
+Level 7 unlocked
+= 레벨 7 해금
+
+MainData.dat from Steam\\userdata\\<account>\\200170\\remote. Coins, and the kills, wins and other numbers of every worm. Close the game first.
+= Steam\userdata\<account>\200170\remote의 MainData.dat. 코인, 그리고 모든 지렁이의 처치 수, 승리 수와 그 밖의 기록. 먼저 게임을 종료하세요.
+
+Minigun rounds
+= 미니건 탄약
+
+Murphy
+= 머피
+
+Nights played
+= 플레이한 밤
+
+OCP batteries
+= OCP 배터리
+
+Psychology
+= 심리학
+
+SaveData<number>.save from %USERPROFILE%\\AppData\\LocalLow\\Outright Games Ltd\\Hotel Transylvania 3. Impas, nights played, wolf pups, compass pieces and defeated bosses. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Outright Games Ltd\Hotel Transylvania 3의 SaveData<number>.save. 임파, 플레이한 밤, 새끼 늑대, 나침반 조각, 처치한 보스. 먼저 게임을 종료하세요.
+
+Scanning
+= 스캔
+
+Team kills
+= 아군 처치
+
+Visitors
+= 방문객
+
+Wolf pups found
+= 찾은 새끼 늑대
+
+game.save from %USERPROFILE%\\AppData\\LocalLow\\BubbleStudio\\HavenPark. Level, experience, skill points, and the energy, fullness and happiness of every visitor. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\BubbleStudio\HavenPark의 game.save. 레벨, 경험치, 스킬 포인트, 그리고 모든 방문객의 기력, 포만감, 행복도. 먼저 게임을 종료하세요.
+
+save.drq from %USERPROFILE%\\AppData\\LocalLow\\Unfold Games\\DARQ. Unlocked levels and found journals. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Unfold Games\DARQ의 save.drq. 해금한 레벨과 찾은 일지. 먼저 게임을 종료하세요.
+
+save<number>.txt from %USERPROFILE%\\AppData\\LocalLow\\Mediatonic\\Murder by Numbers. The score of the case. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Mediatonic\Murder by Numbers의 save<number>.txt. 사건 점수. 먼저 게임을 종료하세요.
+
 # data/games, indies 23
 
 *.fsav from Documents\\Of Orcs and Men. Experience, spent skill points and extra attributes of Arkail and Styx. Close the game first.

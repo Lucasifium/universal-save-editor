@@ -779,6 +779,13 @@
 - Trepang2: new screen for armor, ammo, grenades and dual wielding.
 - The Pathless: new screen for crystals, spirit and statistics.
 - A Short Hike: new screen for coins, golden feathers, sticks and shells.
+- RoboCop: Rogue City: new screen for free skill points, all eight skills, OCP batteries, pipe bombs and ammo, in the game and Unfinished Business.
+- Worms Revolution: new screen for coins, and the kills, wins and other numbers of every worm.
+- Hotel Transylvania 3: Monsters Overboard: new screen for impas, nights played, wolf pups, compass pieces and defeated bosses.
+- Haven Park: new screen for level, experience, skill points, and the energy, fullness and happiness of every visitor.
+- Murder by Numbers: new screen for the score of the case.
+- Dodo Peak: new screen for coins, the highest level unlocked, and the stars and best time of every level.
+- DARQ: new screen for unlocked levels and found journals.
 
 ## 0.9.16
 

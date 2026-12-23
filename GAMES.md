@@ -234,7 +234,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (109)</summary>
+<summary><strong>D</strong> (111)</summary>
 
 | Game | Screen |
 |---|---|
@@ -259,6 +259,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Darksiders II | *Hero*: gilt, boatman coins, health and wrath potions, and the points in every skill Death has learned. Works for the original game and the Deathinitive Edition |
 | Darksiders III | Souls, and Health, Stamina, Strength, Arcane and Wrath up to 100, with the attribute points kept in step. *Weapons*: levels up to 13. *Items*: potions, artifacts, adamantine and other stacks you already carry. Level, experience and play time are shown. `save_N.sav` |
 | Darkwood | *Survivor*: level, experience, health, stamina and lives, karma, the day and workbench level, and every item in the backpack and hotbar by name and amount, from `sav.dat`. |
+| DARQ | *Dreams*: unlocked levels and found journals. |
 | Dave the Diver | *Dave*: gold, Bei, chef flames, research and trust points. *Ingredients* and *Materials*: every sushi ingredient, ore, salvage and fish part by name, with materials you can add and *Max crafting materials* (9,999 each; boss parts are left alone). *Staff*: level, cooking, serving, procurement and appeal. |
 | Daymare: 1998 | *Inventory*: the rounds in every ammo box and magazine that Liev, Raven and Samuel carry or store. |
 | DC League of Super-Pets: The Adventures of Krypto and Ace | *Heroes*: ability points, ability levels, adoption rank and experience, and the happiness of the pets waiting for a home. |
@@ -310,6 +311,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Divinity II: Developer's Cut | *Hero*: gold, experience, unspent attribute, skill and dragon skill points, and the five attributes. |
 | Divinity: Original Sin 2 Definitive Edition | Each player character's experience, vitality, attributes, combat abilities (up to 10) and civil abilities (up to 5), talents (32, as ticks, leaving racial, quest and Gift Bag talents alone), unspent points and gold, and the stack size of every item each carries (not inside bags). *Learn skills* teaches a character any of 198 skill book skills by name, school by school. *Add items* puts any kind of item found in an inventory in the save into a chosen character's bag. Keys, containers and story items are left out. |
 | Divinity: Original Sin Enhanced Edition | *Party*: each party member's six attributes, unspent attribute, ability and talent points, experience, vitality, gold and item stack sizes. |
+| Dodo Peak | *Dodo*: coins, the highest level unlocked, and the stars and best time of every level. |
 | Don't Starve | *Survivor*: health, hunger, sanity, temperature, time alive, the inventory, worn backpack and every chest (add, swap or remove items, repair gear, freshen food), Max crafting materials, the recipes learned, the season and the day count, from `survival_N`. `profile` opens as JSON. |
 | Don't Starve Together | *World*: the days passed and the days into and left in the season, from the world's session file (`Cluster_N\Master\save\session\<id>\0000000NNN`, Caves too). *Survivor* (a player's own file, `…\session\<id>\<player id>\0000000NNN`): health, hunger, sanity, temperature, wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food), Max crafting materials and the recipes learned. |
 | Doom 3 | *Marine*: armor, ammo and weapons. Resurrection of Evil saves open too |
@@ -516,7 +518,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>H</strong> (52)</summary>
+<summary><strong>H</strong> (54)</summary>
 
 | Game | Screen |
 |---|---|
@@ -535,6 +537,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Harry Potter and the Chamber of Secrets | *Player*: health, Bertie Bott's Beans, Wiggenweld potions and their ingredients, and the points of the four houses |
 | Harry Potter and the Philosopher's Stone | *Harry*: Bertie Bott's Beans and the points of the four houses. Known as Harry Potter and the Sorcerer's Stone in the US |
 | Harry Potter and the Prisoner of Azkaban | *Player*: Bertie Bott's Beans, Pumpkin Pasties and Cauldron Cakes |
+| Haven Park | *Flint*: level, experience, skill points, and the energy, fullness and happiness of every visitor. |
 | Headlander | *Player*: upgrade points and experience. |
 | Hearts of Iron IV | *Country* and *Commanders*: political power, stability, war support, command power, experience, fuel, convoys, nuclear bombs and party popularity, and each general's, field marshal's and admiral's level and skills. Binary saves, which is the game's default and ironman, stay binary when edited. Fields outside this screen show as numbers. |
 | Heavy Metal: F.A.K.K. 2 | *Player*: health and the ammo of every weapon |
@@ -563,6 +566,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Hot Wheels Bash Arena | *Tournament*: points, and which cars and arenas are open. |
 | Hot Wheels Unleashed | *Garage*: coins, gears, blind boxes, totals, and which tracks are locked or still to buy. |
 | Hot Wheels Unleashed 2: Turbocharged | *Garage*: coins, upgrade kits, skill points, spin tokens and totals. |
+| Hotel Transylvania 3: Monsters Overboard | *Impas*: impas, nights played, wolf pups, compass pieces and defeated bosses. |
 | Hotline Miami | *Progress*: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score, in `SaveData.sav`. |
 | Hotline Miami 2 | *Scenes*: the scenes you can play, on normal and on hard, and your high scores. |
 | House Flipper | *Flipper*: money (both copies the game keeps are written together), every perk and the unused perk points, and the statistics, from `PlayerProgress.dat`. |
@@ -716,7 +720,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>M</strong> (83)</summary>
+<summary><strong>M</strong> (84)</summary>
 
 | Game | Screen |
 |---|---|
@@ -796,6 +800,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mount & Blade: Warband | *Character*: gold, experience, unspent attribute, skill and weapon points, the four attributes, the seven weapon proficiencies and the 24 skills of your character, and the same for the heroes in your party (companions named for the Native module). *Troops* and *Prisoners*: the count and wounded of each stack in your party. *Inventory*: how many of each item you carry, by name for the Native module (new items are plain and go into free slots you can see). From `sg0<n>.sav`. |
 | Mount & Blade: With Fire & Sword | *Character*: gold, experience, unspent attribute, skill and weapon points, the four attributes, the six weapon proficiencies and the 24 skills of your character, and the same for the heroes in your party. *Troops* and *Prisoners*: the count and wounded of each stack in your party. *Inventory*: how many of each item you carry, by name (new items are plain and go into free slots you can see). From `sg0<n>.sav`. |
 | Mr. Prepper | *Bunker*: the day, the workbench level, and the count of every item in the backpack and the boxes by name, money included. |
+| Murder by Numbers | *Case*: the score of the case. |
 | Mutant Year Zero: Road to Eden | *Squad*: scrap, weapon parts and medpacks, the Ark's artifact points, population and levels, the squad level, and each squad member's level, health, sanity and mutation points. |
 | My Friendly Neighborhood | *Player*: health, loaded ammo, maps, the items you carry, cheat tapes and unlocks. |
 | My Garage | *Player*: money, your needs and the clock. |
@@ -959,7 +964,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>R</strong> (63)</summary>
+<summary><strong>R</strong> (64)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1012,6 +1017,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Road Redemption | *Rider*: the permanent upgrade ranks (health, damage, armor, nitro, critical hits, XP and money gain, store prices, ammo, durability, jump jets), kills, wins and the XP carried over, from `N_N.save`. |
 | RoadCraft | *Company*: company name, money, company experience, recovery coins of every map and statistics. |
 | Robin Hood: The Legend of Sherwood | *Campaign*: money, clovers and score, and the health, combat and archery skill, arrows, purses, apples, nets, herbs and other supplies of every merry man |
+| RoboCop: Rogue City | *Murphy*: free skill points, all eight skills, OCP batteries, pipe bombs and ammo, in the game and Unfinished Business. |
 | Roboquest | *Robot*: wrenches (and wrenches spent), the selected difficulty and class, the saved run's player level and the lifetime statistics (enemies destroyed, bosses taken down, damage dealt), from `RQProfile.sav`. |
 | Rogue Legacy | *Heir*: gold, health, mana, class, traits, spells, special item, bonus stats, bosses, progress and hours played, from `RogueLegacyPlayer.rcdat`. *Manor*: the level of every manor skill, limited to what the manor allows, from `RogueLegacyBP.rcdat`. |
 | Rogue Legacy 2 | *Heir*: gold, ore, aether and the gold in the Living Safe, the heir's name, class, weapon, talent, spell and both traits by name, New Game Plus and the house rules, from `Player.rc2dat`. |
@@ -1387,7 +1393,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>W</strong> (44)</summary>
+<summary><strong>W</strong> (45)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1430,6 +1436,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Worms 3D | *Weapons*, *Maps*, *Challenges*, *Game styles*, *Voices* and *Wormapedia*: unlock or lock each one |
 | Worms 4 Mayhem | *Shop*: coins, and every weapon, map, hat, voice and other item of the shop |
 | Worms Forts: Under Siege | *Weapons*, *Missions*, *Maps*, *Hats*, *Flags*, *Gravestones*, *Game styles*, *Voices* and *Fortapedia*: unlock or lock each one |
+| Worms Revolution | *Team*: coins, and the kills, wins and other numbers of every worm. |
 | Worms Ultimate Mayhem | *Shop*: coins, and every weapon, map, hat, voice and other item of the shop |
 | WRATH: Aeon of Ruin | *Player*: health, armor, dark armor and the ammunition of every weapon. |
 | Wreckfest | *Driver*: credits, experience and tournament fame, from `career.cres`. *Paint*: a color for each car, or one for all of them, from `cars5.ccrs`. |

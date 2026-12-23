@@ -1,0 +1,29 @@
+name = "Hotel Transylvania 3: Monsters Overboard"
+tab = "Impas"
+accent = [130, 70, 170]
+kind = "JSON"
+markers = ["/ImpaPoolTotalCount", "/spawnedImpaDictionary"]
+subtitle = '''SaveData<number>.save from %USERPROFILE%\AppData\LocalLow\Outright Games Ltd\Hotel Transylvania 3. Impas, nights played, wolf pups, compass pieces and defeated bosses. Close the game first.'''
+tiles = [
+    ["Impas", "/ImpaPoolTotalCount"],
+    ["Impas at once", "/ImpaCarryingCapacity"],
+    ["Nights played", "/nightsPlayed"],
+]
+
+[[sections]]
+title = "Impas"
+rows = [
+    ["Impas", "/ImpaPoolTotalCount"],
+    ["Impas at once", "/ImpaCarryingCapacity"],
+    ["Nights played", "/nightsPlayed"],
+    ["Wolf pups found", "/wolfPupCount"],
+    ["Compass pieces", "/compassPiecesUnlocked"],
+]
+
+[[sections]]
+title = "Bosses defeated"
+rows = [
+    ["Island 1", "/defeatedBosses/Island1"],
+    ["Island 2", "/defeatedBosses/Island2"],
+    ["Island 3", "/defeatedBosses/Island3"],
+]

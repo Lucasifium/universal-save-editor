@@ -1764,6 +1764,167 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Buscar de nuevo en las unidades
 
+# data/games, indies 24
+
+*.sav from %LOCALAPPDATA%\\RoboCop\\Saved\\SaveGames. Free skill points, all eight skills, OCP batteries, pipe bombs and ammo, in the game and Unfinished Business. Close the game first.
+= *.sav de %LOCALAPPDATA%\RoboCop\Saved\SaveGames. Puntos de habilidad libres, las ocho habilidades, baterías OCP, bombas de tubo y munición, en el juego y en Unfinished Business. Cierra primero el juego.
+
+Case
+= Caso
+
+Case score
+= Puntuación del caso
+
+Cobra assault cannon rounds
+= Munición del cañón de asalto Cobra
+
+Compass pieces
+= Piezas de la brújula
+
+Crates collected
+= Cajas recogidas
+
+DODO_SAVE.sav from %LOCALAPPDATA%\\DodoPeak\\Saved\\SaveGames. Coins, the highest level unlocked, and the stars and best time of every level. Close the game first.
+= DODO_SAVE.sav de %LOCALAPPDATA%\DodoPeak\Saved\SaveGames. Monedas, el nivel más alto desbloqueado, y las estrellas y el mejor tiempo de cada nivel. Cierra primero el juego.
+
+Damage to enemies
+= Daño a enemigos
+
+Deduction
+= Deducción
+
+Dodo
+= Dodo
+
+Enemies drowned
+= Enemigos ahogados
+
+Fullness
+= Saciedad
+
+Game screen: coins, and the kills, wins and other numbers of every worm
+= Pantalla del juego: monedas, y las bajas, victorias y demás números de cada gusano
+
+Game screen: coins, the highest level unlocked, and the stars and best time of every level
+= Pantalla del juego: monedas, el nivel más alto desbloqueado, y las estrellas y el mejor tiempo de cada nivel
+
+Game screen: free skill points, all eight skills, OCP batteries, pipe bombs and ammo, in the game and Unfinished Business
+= Pantalla del juego: puntos de habilidad libres, las ocho habilidades, baterías OCP, bombas de tubo y munición, en el juego y en Unfinished Business
+
+Game screen: impas, nights played, wolf pups, compass pieces and defeated bosses
+= Pantalla del juego: impas, noches jugadas, lobeznos, piezas de la brújula y jefes derrotados
+
+Game screen: level, experience, skill points, and the energy, fullness and happiness of every visitor
+= Pantalla del juego: nivel, experiencia, puntos de habilidad, y la energía, saciedad y felicidad de cada visitante
+
+Game screen: the score of the case
+= Pantalla del juego: la puntuación del caso
+
+Game screen: unlocked levels and found journals
+= Pantalla del juego: niveles desbloqueados y diarios encontrados
+
+Highest level unlocked
+= Nivel más alto desbloqueado
+
+Impas
+= Impas
+
+Impas at once
+= Impas a la vez
+
+Island 1
+= Isla 1
+
+Island 2
+= Isla 2
+
+Island 3
+= Isla 3
+
+Journal 1 found
+= Diario 1 encontrado
+
+Journal 2 found
+= Diario 2 encontrado
+
+Journal 3 found
+= Diario 3 encontrado
+
+Journal 4 found
+= Diario 4 encontrado
+
+Journal 5 found
+= Diario 5 encontrado
+
+Journal 6 found
+= Diario 6 encontrado
+
+Journals
+= Diarios
+
+Level 1 unlocked
+= Nivel 1 desbloqueado
+
+Level 2 unlocked
+= Nivel 2 desbloqueado
+
+Level 3 unlocked
+= Nivel 3 desbloqueado
+
+Level 4 unlocked
+= Nivel 4 desbloqueado
+
+Level 5 unlocked
+= Nivel 5 desbloqueado
+
+Level 6 unlocked
+= Nivel 6 desbloqueado
+
+Level 7 unlocked
+= Nivel 7 desbloqueado
+
+MainData.dat from Steam\\userdata\\<account>\\200170\\remote. Coins, and the kills, wins and other numbers of every worm. Close the game first.
+= MainData.dat de Steam\userdata\<account>\200170\remote. Monedas, y las bajas, victorias y demás números de cada gusano. Cierra primero el juego.
+
+Minigun rounds
+= Munición de minigun
+
+Murphy
+= Murphy
+
+Nights played
+= Noches jugadas
+
+OCP batteries
+= Baterías OCP
+
+Psychology
+= Psicología
+
+SaveData<number>.save from %USERPROFILE%\\AppData\\LocalLow\\Outright Games Ltd\\Hotel Transylvania 3. Impas, nights played, wolf pups, compass pieces and defeated bosses. Close the game first.
+= SaveData<number>.save de %USERPROFILE%\AppData\LocalLow\Outright Games Ltd\Hotel Transylvania 3. Impas, noches jugadas, lobeznos, piezas de la brújula y jefes derrotados. Cierra primero el juego.
+
+Scanning
+= Escaneo
+
+Team kills
+= Bajas en el propio equipo
+
+Visitors
+= Visitantes
+
+Wolf pups found
+= Lobeznos encontrados
+
+game.save from %USERPROFILE%\\AppData\\LocalLow\\BubbleStudio\\HavenPark. Level, experience, skill points, and the energy, fullness and happiness of every visitor. Close the game first.
+= game.save de %USERPROFILE%\AppData\LocalLow\BubbleStudio\HavenPark. Nivel, experiencia, puntos de habilidad, y la energía, saciedad y felicidad de cada visitante. Cierra primero el juego.
+
+save.drq from %USERPROFILE%\\AppData\\LocalLow\\Unfold Games\\DARQ. Unlocked levels and found journals. Close the game first.
+= save.drq de %USERPROFILE%\AppData\LocalLow\Unfold Games\DARQ. Niveles desbloqueados y diarios encontrados. Cierra primero el juego.
+
+save<number>.txt from %USERPROFILE%\\AppData\\LocalLow\\Mediatonic\\Murder by Numbers. The score of the case. Close the game first.
+= save<number>.txt de %USERPROFILE%\AppData\LocalLow\Mediatonic\Murder by Numbers. La puntuación del caso. Cierra primero el juego.
+
 # data/games, indies 23
 
 *.fsav from Documents\\Of Orcs and Men. Experience, spent skill points and extra attributes of Arkail and Styx. Close the game first.

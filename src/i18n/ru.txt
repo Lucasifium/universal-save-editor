@@ -1758,6 +1758,167 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# data/games, indies 24
+
+*.sav from %LOCALAPPDATA%\\RoboCop\\Saved\\SaveGames. Free skill points, all eight skills, OCP batteries, pipe bombs and ammo, in the game and Unfinished Business. Close the game first.
+= *.sav из %LOCALAPPDATA%\RoboCop\Saved\SaveGames. Свободные очки навыков, все восемь навыков, батареи OCP, самодельные бомбы и патроны, в игре и в Unfinished Business. Сначала закройте игру.
+
+Case
+= Дело
+
+Case score
+= Счёт за дело
+
+Cobra assault cannon rounds
+= Патроны штурмовой пушки «Кобра»
+
+Compass pieces
+= Части компаса
+
+Crates collected
+= Собрано ящиков
+
+DODO_SAVE.sav from %LOCALAPPDATA%\\DodoPeak\\Saved\\SaveGames. Coins, the highest level unlocked, and the stars and best time of every level. Close the game first.
+= DODO_SAVE.sav из %LOCALAPPDATA%\DodoPeak\Saved\SaveGames. Монеты, самый высокий открытый уровень, а также звёзды и лучшее время каждого уровня. Сначала закройте игру.
+
+Damage to enemies
+= Урон врагам
+
+Deduction
+= Дедукция
+
+Dodo
+= Додо
+
+Enemies drowned
+= Утоплено врагов
+
+Fullness
+= Сытость
+
+Game screen: coins, and the kills, wins and other numbers of every worm
+= Экран игры: монеты, а также убийства, победы и другие показатели каждого червяка
+
+Game screen: coins, the highest level unlocked, and the stars and best time of every level
+= Экран игры: монеты, самый высокий открытый уровень, а также звёзды и лучшее время каждого уровня
+
+Game screen: free skill points, all eight skills, OCP batteries, pipe bombs and ammo, in the game and Unfinished Business
+= Экран игры: свободные очки навыков, все восемь навыков, батареи OCP, самодельные бомбы и патроны, в игре и в Unfinished Business
+
+Game screen: impas, nights played, wolf pups, compass pieces and defeated bosses
+= Экран игры: импы, сыгранные ночи, волчата, части компаса и побеждённые боссы
+
+Game screen: level, experience, skill points, and the energy, fullness and happiness of every visitor
+= Экран игры: уровень, опыт, очки навыков, а также энергия, сытость и счастье каждого гостя
+
+Game screen: the score of the case
+= Экран игры: счёт за дело
+
+Game screen: unlocked levels and found journals
+= Экран игры: открытые уровни и найденные дневники
+
+Highest level unlocked
+= Самый высокий открытый уровень
+
+Impas
+= Импы
+
+Impas at once
+= Импов одновременно
+
+Island 1
+= Остров 1
+
+Island 2
+= Остров 2
+
+Island 3
+= Остров 3
+
+Journal 1 found
+= Дневник 1 найден
+
+Journal 2 found
+= Дневник 2 найден
+
+Journal 3 found
+= Дневник 3 найден
+
+Journal 4 found
+= Дневник 4 найден
+
+Journal 5 found
+= Дневник 5 найден
+
+Journal 6 found
+= Дневник 6 найден
+
+Journals
+= Дневники
+
+Level 1 unlocked
+= Уровень 1 открыт
+
+Level 2 unlocked
+= Уровень 2 открыт
+
+Level 3 unlocked
+= Уровень 3 открыт
+
+Level 4 unlocked
+= Уровень 4 открыт
+
+Level 5 unlocked
+= Уровень 5 открыт
+
+Level 6 unlocked
+= Уровень 6 открыт
+
+Level 7 unlocked
+= Уровень 7 открыт
+
+MainData.dat from Steam\\userdata\\<account>\\200170\\remote. Coins, and the kills, wins and other numbers of every worm. Close the game first.
+= MainData.dat из Steam\userdata\<account>\200170\remote. Монеты, а также убийства, победы и другие показатели каждого червяка. Сначала закройте игру.
+
+Minigun rounds
+= Патроны для минигана
+
+Murphy
+= Мёрфи
+
+Nights played
+= Сыграно ночей
+
+OCP batteries
+= Батареи OCP
+
+Psychology
+= Психология
+
+SaveData<number>.save from %USERPROFILE%\\AppData\\LocalLow\\Outright Games Ltd\\Hotel Transylvania 3. Impas, nights played, wolf pups, compass pieces and defeated bosses. Close the game first.
+= SaveData<number>.save из %USERPROFILE%\AppData\LocalLow\Outright Games Ltd\Hotel Transylvania 3. Импы, сыгранные ночи, волчата, части компаса и побеждённые боссы. Сначала закройте игру.
+
+Scanning
+= Сканирование
+
+Team kills
+= Убито своих
+
+Visitors
+= Гости
+
+Wolf pups found
+= Найдено волчат
+
+game.save from %USERPROFILE%\\AppData\\LocalLow\\BubbleStudio\\HavenPark. Level, experience, skill points, and the energy, fullness and happiness of every visitor. Close the game first.
+= game.save из %USERPROFILE%\AppData\LocalLow\BubbleStudio\HavenPark. Уровень, опыт, очки навыков, а также энергия, сытость и счастье каждого гостя. Сначала закройте игру.
+
+save.drq from %USERPROFILE%\\AppData\\LocalLow\\Unfold Games\\DARQ. Unlocked levels and found journals. Close the game first.
+= save.drq из %USERPROFILE%\AppData\LocalLow\Unfold Games\DARQ. Открытые уровни и найденные дневники. Сначала закройте игру.
+
+save<number>.txt from %USERPROFILE%\\AppData\\LocalLow\\Mediatonic\\Murder by Numbers. The score of the case. Close the game first.
+= save<number>.txt из %USERPROFILE%\AppData\LocalLow\Mediatonic\Murder by Numbers. Счёт за дело. Сначала закройте игру.
+
 # data/games, indies 23
 
 *.fsav from Documents\\Of Orcs and Men. Experience, spent skill points and extra attributes of Arkail and Styx. Close the game first.

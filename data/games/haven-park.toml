@@ -1,0 +1,25 @@
+name = "Haven Park"
+tab = "Flint"
+accent = [110, 160, 80]
+kind = "JSON"
+markers = ["/skillPoints", "/camps", "/vehicules"]
+subtitle = '''game.save from %USERPROFILE%\AppData\LocalLow\BubbleStudio\HavenPark. Level, experience, skill points, and the energy, fullness and happiness of every visitor. Close the game first.'''
+tiles = [
+    ["Level", "/level"],
+    ["Experience", "/experience"],
+    ["Skill points", "/skillPoints"],
+]
+
+[[sections]]
+title = "Flint"
+rows = [
+    ["Level", "/level"],
+    ["Experience", "/experience"],
+    ["Skill points", "/skillPoints"],
+]
+
+[[tables]]
+title = "Visitors"
+path = "/npcs"
+name = ["/name"]
+cols = [["Energy", "/energy"], ["Fullness", "/satiety"], ["Happiness", "/happiness"]]

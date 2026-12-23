@@ -1,0 +1,22 @@
+name = "Worms Revolution"
+tab = "Team"
+accent = [200, 120, 60]
+kind = "Worms Revolution save"
+markers = ["/Team/Coins earned", "/Worms"]
+subtitle = '''MainData.dat from Steam\userdata\<account>\200170\remote. Coins, and the kills, wins and other numbers of every worm. Close the game first.'''
+tiles = [
+    ["Coins earned", "/Team/Coins earned"],
+    ["Coins spent", "/Team/Coins spent"],
+]
+
+[[sections]]
+title = "Team"
+rows = [
+    ["Coins earned", "/Team/Coins earned"],
+    ["Coins spent", "/Team/Coins spent"],
+]
+
+[[tables]]
+title = "Worms"
+path = "/Worms"
+cols = [["Kills", "/Kills"], ["Team kills", "/Team kills"], ["Deaths", "/Deaths"], ["Enemies drowned", "/Enemies drowned"], ["Damage to enemies", "/Damage to enemies"], ["Wins", "/Wins"], ["Losses", "/Losses"], ["Shots fired", "/Shots fired"], ["Crates collected", "/Crates collected"]]
