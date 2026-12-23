@@ -747,6 +747,188 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# data/games, indies 20
+
+<date>.sav (one file per save, named after it) from <game folder>. Money, experience, health, attributes and weapon skills. Close the game first.
+= <date>.sav (один файл на каждое сохранение с его именем) из <папка игры>. Деньги, опыт, здоровье, характеристики и владение оружием. Сначала закройте игру.
+
+<map>.mpak (one file per map; use the one you are on) from Hard to Be a God\\QuickSave. Money, experience, skill points, health, energy and skills. Close the game first.
+= <map>.mpak (по файлу на карту; берите ту, где вы находитесь) из Hard to Be a God\QuickSave. Деньги, опыт, очки навыков, здоровье, энергия и навыки. Сначала закройте игру.
+
+<player>.PLR (one file per character, named after them) from <game folder>\\SAVE\\<player>. Credits and race results. Close the game first.
+= <player>.PLR (один файл на персонажа, назван его именем) из <папка игры>\SAVE\<player>. Кредиты и результаты гонок. Сначала закройте игру.
+
+<save name>.profile (one file per save, named after it) from Mercenaries 2\\SaveGames. Money, fuel and the stock of airstrikes. Close the game first.
+= <save name>.profile (один файл на каждое сохранение с его именем) из Mercenaries 2\SaveGames. Деньги, топливо и запас авиаударов. Сначала закройте игру.
+
+Airstrikes
+= Авиаудары
+
+Artillery strikes
+= Артиллерийские удары
+
+Bombing runs
+= Бомбардировки
+
+Bunker busters
+= Противобункерные бомбы
+
+CTW_<campaign>.sav (one file per save, named after it) from Documents\\My Games\\Rise of Legends\\<player>\\Saves. Wealth, and military, research, magic and hero points of the campaign. Close the game first.
+= CTW_<campaign>.sav (один файл на каждое сохранение с его именем) из Documents\My Games\Rise of Legends\<player>\Saves. Богатство и очки армии, исследований, магии и героев кампании. Сначала закройте игру.
+
+Cluster bombs
+= Кассетные бомбы
+
+Combat air patrols
+= Боевые воздушные патрули
+
+Crystals (Toy Story)
+= Кристаллы (История игрушек)
+
+DMSaveGameData_0.sav from %LOCALAPPDATA%\\JDGame\\Saved\\SaveGames. The tickets you hold. Close the game first.
+= DMSaveGameData_0.sav из %LOCALAPPDATA%\JDGame\Saved\SaveGames. Ваши билеты. Сначала закройте игру.
+
+Daisy cutters
+= Бомбы Daisy Cutter
+
+Finishes
+= Финиши
+
+First places
+= Первые места
+
+Fuel-air bombs
+= Объёмно-детонирующие бомбы
+
+Game screen: credits and race results
+= Экран игры: кредиты и результаты гонок
+
+Game screen: gold, experience, potions, ammunition and crafting parts
+= Экран игры: золото, опыт, зелья, боеприпасы и детали для крафта
+
+Game screen: level, experience, skill points, health and shield
+= Экран игры: уровень, опыт, очки навыков, здоровье и щит
+
+Game screen: money, experience, health, attributes and weapon skills
+= Экран игры: деньги, опыт, здоровье, характеристики и владение оружием
+
+Game screen: money, experience, skill points, health, energy and skills
+= Экран игры: деньги, опыт, очки навыков, здоровье, энергия и навыки
+
+Game screen: money, fuel and the stock of airstrikes
+= Экран игры: деньги, топливо и запас авиаударов
+
+Game screen: research samples and the service record
+= Экран игры: образцы для исследований и послужной список
+
+Game screen: serum, experience of the hero and the companions, potions and crafting parts
+= Экран игры: сыворотка, опыт героя и спутников, зелья и детали для крафта
+
+Game screen: serum, experience, ammunition, potions and crafting parts
+= Экран игры: сыворотка, опыт, боеприпасы, зелья и детали для крафта
+
+Game screen: sparks, and the money of each play set
+= Экран игры: искры и деньги каждого игрового набора
+
+Game screen: the gold of all five heroes
+= Экран игры: золото всех пяти героев
+
+Game screen: the tickets you hold
+= Экран игры: ваши билеты
+
+Game screen: wealth, and military, research, magic and hero points of the campaign
+= Экран игры: богатство и очки армии, исследований, магии и героев кампании
+
+Hero points
+= Очки героев
+
+Highest points total
+= Наибольшая сумма очков
+
+Laser-guided bombs
+= Бомбы с лазерным наведением
+
+Long swords
+= Длинные мечи
+
+MOAB
+= MOAB
+
+Magic points
+= Очки магии
+
+Military points
+= Военные очки
+
+Missions fought
+= Сыграно миссий
+
+Missions won
+= Выиграно миссий
+
+Money (Cars)
+= Деньги (Тачки)
+
+Money (Monsters University)
+= Деньги (Университет монстров)
+
+Money (Pirates of the Caribbean)
+= Деньги (Пираты Карибского моря)
+
+Money (The Incredibles)
+= Деньги (Суперсемейка)
+
+Money (The Lone Ranger)
+= Деньги (Одинокий рейнджер)
+
+P0 from %APPDATA%\\Disney Interactive\\Disney Infinity <N>.0\\<account>\\SavedGame\\win32. Sparks, and the money of each play set. Close the game first.
+= P0 из %APPDATA%\Disney Interactive\Disney Infinity <N>.0\<account>\SavedGame\win32. Искры и деньги каждого игрового набора. Сначала закройте игру.
+
+Research samples
+= Образцы для исследований
+
+Rocket artillery
+= Реактивная артиллерия
+
+Second places
+= Вторые места
+
+Serum
+= Сыворотка
+
+Service record
+= Послужной список
+
+Short swords
+= Короткие мечи
+
+Surgical strikes
+= Точечные удары
+
+Tank busters
+= Противотанковые удары
+
+Third places
+= Третьи места
+
+gauntlet_steam_<account>.sav from %APPDATA%\\Arrowhead\\Gauntlet\\saves. The gold of all five heroes. Close the game first.
+= gauntlet_steam_<account>.sav из %APPDATA%\Arrowhead\Gauntlet\saves. Золото всех пяти героев. Сначала закройте игру.
+
+helldivers_steam_<account>_user.sav from %APPDATA%\\Arrowhead\\Helldivers\\saves. Research samples and the service record. Close the game first.
+= helldivers_steam_<account>_user.sav из %APPDATA%\Arrowhead\Helldivers\saves. Образцы для исследований и послужной список. Сначала закройте игру.
+
+save_<date>.fsav (one file per save, named after it) from Documents\\Bound by Flame. Gold, experience, potions, ammunition and crafting parts. Close the game first.
+= save_<date>.fsav (один файл на каждое сохранение с его именем) из Documents\Bound by Flame. Золото, опыт, зелья, боеприпасы и детали для крафта. Сначала закройте игру.
+
+save_<date>.fsav (one file per save, named after it) from Documents\\Mars - War Logs. Serum, experience, ammunition, potions and crafting parts. Close the game first.
+= save_<date>.fsav (один файл на каждое сохранение с его именем) из Documents\Mars - War Logs. Сыворотка, опыт, боеприпасы, зелья и детали для крафта. Сначала закройте игру.
+
+save_<date>.fsav (one file per save, named after it) from Documents\\The Technomancer. Serum, experience of the hero and the companions, potions and crafting parts. Close the game first.
+= save_<date>.fsav (один файл на каждое сохранение с его именем) из Documents\The Technomancer. Сыворотка, опыт героя и спутников, зелья и детали для крафта. Сначала закройте игру.
+
+save_<id>.bin (one file per save, named after it) from Documents\\Hard Reset Redux\\profiles\\<profile>. Level, experience, skill points, health and shield. Close the game first.
+= save_<id>.bin (один файл на каждое сохранение с его именем) из Documents\Hard Reset Redux\profiles\<профиль>. Уровень, опыт, очки навыков, здоровье и щит. Сначала закройте игру.
+
 # data/games, indies 16b
 
 %USERPROFILE%\\AppData\\LocalLow\\Joey Drew Studios\\Bendy and the Dark Revival\\data

@@ -747,6 +747,188 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# data/games, indies 20
+
+<date>.sav (one file per save, named after it) from <game folder>. Money, experience, health, attributes and weapon skills. Close the game first.
+= <oyun klasörü> içindeki <date>.sav (her kayıt için, onun adını taşıyan bir dosya). Para, deneyim, sağlık, nitelikler ve silah becerileri. Önce oyunu kapat.
+
+<map>.mpak (one file per map; use the one you are on) from Hard to Be a God\\QuickSave. Money, experience, skill points, health, energy and skills. Close the game first.
+= Hard to Be a God\QuickSave içindeki <map>.mpak (her harita için bir dosya; bulunduğun haritanınkini kullan). Para, deneyim, beceri puanları, sağlık, enerji ve beceriler. Önce oyunu kapat.
+
+<player>.PLR (one file per character, named after them) from <game folder>\\SAVE\\<player>. Credits and race results. Close the game first.
+= <oyun klasörü>\SAVE\<player> içindeki <player>.PLR (karakter başına bir dosya, adını ondan alır). Krediler ve yarış sonuçları. Önce oyunu kapat.
+
+<save name>.profile (one file per save, named after it) from Mercenaries 2\\SaveGames. Money, fuel and the stock of airstrikes. Close the game first.
+= Mercenaries 2\SaveGames içindeki <save name>.profile (her kayıt için, onun adını taşıyan bir dosya). Para, yakıt ve hava saldırısı stoğu. Önce oyunu kapat.
+
+Airstrikes
+= Hava saldırıları
+
+Artillery strikes
+= Topçu atışları
+
+Bombing runs
+= Bombardımanlar
+
+Bunker busters
+= Sığınak delici bombalar
+
+CTW_<campaign>.sav (one file per save, named after it) from Documents\\My Games\\Rise of Legends\\<player>\\Saves. Wealth, and military, research, magic and hero points of the campaign. Close the game first.
+= Documents\My Games\Rise of Legends\<player>\Saves içindeki CTW_<campaign>.sav (her kayıt için, onun adını taşıyan bir dosya). Seferin zenginliği ile askeri, araştırma, büyü ve kahraman puanları. Önce oyunu kapat.
+
+Cluster bombs
+= Misket bombaları
+
+Combat air patrols
+= Muharebe hava devriyeleri
+
+Crystals (Toy Story)
+= Kristaller (Oyuncak Hikâyesi)
+
+DMSaveGameData_0.sav from %LOCALAPPDATA%\\JDGame\\Saved\\SaveGames. The tickets you hold. Close the game first.
+= %LOCALAPPDATA%\JDGame\Saved\SaveGames içindeki DMSaveGameData_0.sav. Elindeki biletler. Önce oyunu kapat.
+
+Daisy cutters
+= Daisy Cutter bombaları
+
+Finishes
+= Bitirilen yarışlar
+
+First places
+= Birincilikler
+
+Fuel-air bombs
+= Yakıt-hava bombaları
+
+Game screen: credits and race results
+= Oyun ekranı: krediler ve yarış sonuçları
+
+Game screen: gold, experience, potions, ammunition and crafting parts
+= Oyun ekranı: altın, deneyim, iksirler, cephane ve üretim parçaları
+
+Game screen: level, experience, skill points, health and shield
+= Oyun ekranı: seviye, deneyim, beceri puanları, sağlık ve kalkan
+
+Game screen: money, experience, health, attributes and weapon skills
+= Oyun ekranı: para, deneyim, sağlık, nitelikler ve silah becerileri
+
+Game screen: money, experience, skill points, health, energy and skills
+= Oyun ekranı: para, deneyim, beceri puanları, sağlık, enerji ve beceriler
+
+Game screen: money, fuel and the stock of airstrikes
+= Oyun ekranı: para, yakıt ve hava saldırısı stoğu
+
+Game screen: research samples and the service record
+= Oyun ekranı: araştırma örnekleri ve hizmet kaydı
+
+Game screen: serum, experience of the hero and the companions, potions and crafting parts
+= Oyun ekranı: serum, kahramanın ve yoldaşların deneyimi, iksirler ve üretim parçaları
+
+Game screen: serum, experience, ammunition, potions and crafting parts
+= Oyun ekranı: serum, deneyim, cephane, iksirler ve üretim parçaları
+
+Game screen: sparks, and the money of each play set
+= Oyun ekranı: kıvılcımlar ve her oyun setinin parası
+
+Game screen: the gold of all five heroes
+= Oyun ekranı: beş kahramanın altını
+
+Game screen: the tickets you hold
+= Oyun ekranı: elindeki biletler
+
+Game screen: wealth, and military, research, magic and hero points of the campaign
+= Oyun ekranı: seferin zenginliği ile askeri, araştırma, büyü ve kahraman puanları
+
+Hero points
+= Kahraman puanları
+
+Highest points total
+= En yüksek toplam puan
+
+Laser-guided bombs
+= Lazer güdümlü bombalar
+
+Long swords
+= Uzun kılıçlar
+
+MOAB
+= MOAB
+
+Magic points
+= Büyü puanları
+
+Military points
+= Askeri puanlar
+
+Missions fought
+= Oynanan görevler
+
+Missions won
+= Kazanılan görevler
+
+Money (Cars)
+= Para (Arabalar)
+
+Money (Monsters University)
+= Para (Sevimli Canavarlar Üniversitesi)
+
+Money (Pirates of the Caribbean)
+= Para (Karayip Korsanları)
+
+Money (The Incredibles)
+= Para (İnanılmaz Aile)
+
+Money (The Lone Ranger)
+= Para (Maskeli Süvari)
+
+P0 from %APPDATA%\\Disney Interactive\\Disney Infinity <N>.0\\<account>\\SavedGame\\win32. Sparks, and the money of each play set. Close the game first.
+= %APPDATA%\Disney Interactive\Disney Infinity <N>.0\<account>\SavedGame\win32 içindeki P0. Kıvılcımlar ve her oyun setinin parası. Önce oyunu kapat.
+
+Research samples
+= Araştırma örnekleri
+
+Rocket artillery
+= Roket topçusu
+
+Second places
+= İkincilikler
+
+Serum
+= Serum
+
+Service record
+= Hizmet sicili
+
+Short swords
+= Kısa kılıçlar
+
+Surgical strikes
+= Nokta saldırıları
+
+Tank busters
+= Tanksavar saldırıları
+
+Third places
+= Üçüncülükler
+
+gauntlet_steam_<account>.sav from %APPDATA%\\Arrowhead\\Gauntlet\\saves. The gold of all five heroes. Close the game first.
+= %APPDATA%\Arrowhead\Gauntlet\saves içindeki gauntlet_steam_<account>.sav. Beş kahramanın altını. Önce oyunu kapat.
+
+helldivers_steam_<account>_user.sav from %APPDATA%\\Arrowhead\\Helldivers\\saves. Research samples and the service record. Close the game first.
+= %APPDATA%\Arrowhead\Helldivers\saves içindeki helldivers_steam_<account>_user.sav. Araştırma örnekleri ve hizmet kaydı. Önce oyunu kapat.
+
+save_<date>.fsav (one file per save, named after it) from Documents\\Bound by Flame. Gold, experience, potions, ammunition and crafting parts. Close the game first.
+= Documents\Bound by Flame içindeki save_<date>.fsav (her kayıt için, onun adını taşıyan bir dosya). Altın, deneyim, iksirler, cephane ve üretim parçaları. Önce oyunu kapat.
+
+save_<date>.fsav (one file per save, named after it) from Documents\\Mars - War Logs. Serum, experience, ammunition, potions and crafting parts. Close the game first.
+= Documents\Mars - War Logs içindeki save_<date>.fsav (her kayıt için, onun adını taşıyan bir dosya). Serum, deneyim, cephane, iksirler ve üretim parçaları. Önce oyunu kapat.
+
+save_<date>.fsav (one file per save, named after it) from Documents\\The Technomancer. Serum, experience of the hero and the companions, potions and crafting parts. Close the game first.
+= Documents\The Technomancer içindeki save_<date>.fsav (her kayıt için, onun adını taşıyan bir dosya). Serum, kahramanın ve yoldaşların deneyimi, iksirler ve üretim parçaları. Önce oyunu kapat.
+
+save_<id>.bin (one file per save, named after it) from Documents\\Hard Reset Redux\\profiles\\<profile>. Level, experience, skill points, health and shield. Close the game first.
+= Documents\Hard Reset Redux\profiles\<profil> içindeki save_<id>.bin (her kayıt için, onun adını taşıyan bir dosya). Seviye, deneyim, beceri puanları, sağlık ve kalkan. Önce oyunu kapat.
+
 # data/games, indies 16b
 
 %USERPROFILE%\\AppData\\LocalLow\\Joey Drew Studios\\Bendy and the Dark Revival\\data

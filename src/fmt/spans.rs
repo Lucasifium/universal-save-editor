@@ -21,6 +21,10 @@ pub enum Kind {
     Dotted(i64, i64),
     /// A number with a decimal point, between two limits.
     Real(f64, f64),
+    /// The same with six digits behind the point, shown as a whole number when it is one.
+    Six(f64, f64),
+    /// The same with the digits it needs, at least one (`437.0`).
+    Point(f64, f64),
     /// One of these words.
     Word(&'static [&'static str]),
 }
@@ -52,6 +56,8 @@ impl Backend for Spans {
                 (_, Value::String(s)) => s.clone(),
                 (Kind::Dotted(..), v) => format!("{}.", v.as_i64().ok_or("expected a whole number")?),
                 (Kind::Real(..), v) => Value::from(v.as_f64().ok_or("expected a number")?).to_string(),
+                (Kind::Six(..), v) => format!("{:.6}", v.as_f64().ok_or("expected a number")?),
+                (Kind::Point(..), v) => format!("{:?}", v.as_f64().ok_or("expected a number")?),
                 (_, v) => v.as_i64().ok_or("expected a whole number")?.to_string(),
             };
             todo.extend(span.at.iter().map(|r| (r.clone(), text.clone(), &span.lengths)));
@@ -78,7 +84,9 @@ impl Backend for Spans {
                 Some(n) if (least..=most).contains(&n) => Ok(()),
                 _ => Err(format!("must be a whole number between {least} and {most}")),
             },
-            Kind::Real(least, most) => match v.as_f64() {
+            Kind::Real(least, most) | Kind::Six(least, most) | Kind::Point(least, most) => match v.as_f64() {
+                // Written out, a number this small would need an exponent.
+                Some(n) if n != 0.0 && n.abs() < 1e-5 => Err("too close to zero".into()),
                 Some(n) if (least..=most).contains(&n) => Ok(()),
                 _ => Err(format!("must be a number between {least} and {most}")),
             },
@@ -117,6 +125,11 @@ pub fn read(text: &[u8], kind: Kind) -> Option<Value> {
             digits.then(|| s.split_once('.')?.0.parse::<i64>().ok().map(Value::from)).flatten()
         }
         Kind::Real(..) => s.parse::<f64>().ok().map(Value::from).filter(|n| n.to_string() == s),
+        Kind::Six(..) | Kind::Point(..) => {
+            let write = |n: f64| if matches!(kind, Kind::Six(..)) { format!("{n:.6}") } else { format!("{n:?}") };
+            let n = s.parse::<f64>().ok().filter(|n| write(*n) == s)?;
+            Some(if n.fract() == 0.0 && n.abs() < 1e15 { Value::from(n as i64) } else { n.into() })
+        }
         Kind::Word(all) => all.contains(&s).then(|| s.into()),
     }
 }

@@ -476,6 +476,19 @@
 - Command & Conquer: Yuri's Revenge: new screen for credits of every side.
 - Command & Conquer: Generals Zero Hour: new screen for money and general's points of every player.
 - StarCraft: new screen for minerals and gas of every player, in StarCraft and Brood War.
+- Disney Infinity: new screen for sparks, and the money of each play set.
+- Gauntlet: Slayer Edition: new screen for the gold of all five heroes.
+- HELLDIVERS: new screen for research samples and the service record.
+- Hard Reset Redux: new screen for level, experience, skill points, health and shield.
+- Mercenaries 2: World in Flames: new screen for money, fuel and the stock of airstrikes.
+- Neverend: new screen for money, experience, health, attributes and weapon skills.
+- Rise of Nations: Rise of Legends: new screen for wealth, and military, research, magic and hero points of the campaign.
+- Sports Car GT: new screen for credits and race results.
+- Just Die Already: new screen for the tickets you hold.
+- Hard to Be a God: new screen for money, experience, skill points, health, energy and skills.
+- Mars: War Logs: new screen for serum, experience, ammunition, potions and crafting parts.
+- Bound by Flame: new screen for gold, experience, potions, ammunition and crafting parts.
+- The Technomancer: new screen for serum, experience of the hero and the companions, potions and crafting parts.
 
 ## 0.9.16
 

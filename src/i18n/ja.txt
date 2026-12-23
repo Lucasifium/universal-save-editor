@@ -747,6 +747,188 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# data/games, indies 20
+
+<date>.sav (one file per save, named after it) from <game folder>. Money, experience, health, attributes and weapon skills. Close the game first.
+= <ゲームのインストールフォルダー> の <date>.sav（セーブごとに1ファイル、名前はセーブ名と同じ）。お金、経験値、体力、能力値、武器スキル。先にゲームを終了してください。
+
+<map>.mpak (one file per map; use the one you are on) from Hard to Be a God\\QuickSave. Money, experience, skill points, health, energy and skills. Close the game first.
+= Hard to Be a God\QuickSave の <map>.mpak（マップごとに1ファイル。今いるマップのものを使う）。お金、経験値、スキルポイント、体力、エネルギー、スキル。先にゲームを終了してください。
+
+<player>.PLR (one file per character, named after them) from <game folder>\\SAVE\\<player>. Credits and race results. Close the game first.
+= <ゲームのインストールフォルダー>\SAVE\<player> の <player>.PLR（キャラクターごとに1ファイル、名前はキャラクター名）。クレジットとレース結果。先にゲームを終了してください。
+
+<save name>.profile (one file per save, named after it) from Mercenaries 2\\SaveGames. Money, fuel and the stock of airstrikes. Close the game first.
+= Mercenaries 2\SaveGames の <save name>.profile（セーブごとに1ファイル、名前はセーブ名と同じ）。お金、燃料、航空支援の在庫。先にゲームを終了してください。
+
+Airstrikes
+= 航空攻撃
+
+Artillery strikes
+= 砲撃
+
+Bombing runs
+= 爆撃
+
+Bunker busters
+= バンカーバスター
+
+CTW_<campaign>.sav (one file per save, named after it) from Documents\\My Games\\Rise of Legends\\<player>\\Saves. Wealth, and military, research, magic and hero points of the campaign. Close the game first.
+= Documents\My Games\Rise of Legends\<player>\Saves の CTW_<campaign>.sav（セーブごとに1ファイル、名前はセーブ名と同じ）。キャンペーンの富と、軍事・研究・魔法・英雄ポイント。先にゲームを終了してください。
+
+Cluster bombs
+= クラスター爆弾
+
+Combat air patrols
+= 戦闘空中哨戒
+
+Crystals (Toy Story)
+= クリスタル（トイ・ストーリー）
+
+DMSaveGameData_0.sav from %LOCALAPPDATA%\\JDGame\\Saved\\SaveGames. The tickets you hold. Close the game first.
+= %LOCALAPPDATA%\JDGame\Saved\SaveGames の DMSaveGameData_0.sav。所持しているチケット。先にゲームを終了してください。
+
+Daisy cutters
+= デイジーカッター
+
+Finishes
+= 完走数
+
+First places
+= 1位の回数
+
+Fuel-air bombs
+= 燃料気化爆弾
+
+Game screen: credits and race results
+= ゲーム画面：クレジットとレース結果
+
+Game screen: gold, experience, potions, ammunition and crafting parts
+= ゲーム画面：ゴールド、経験値、ポーション、弾薬、製作素材
+
+Game screen: level, experience, skill points, health and shield
+= ゲーム画面：レベル、経験値、スキルポイント、体力、シールド
+
+Game screen: money, experience, health, attributes and weapon skills
+= ゲーム画面：お金、経験値、体力、能力値、武器スキル
+
+Game screen: money, experience, skill points, health, energy and skills
+= ゲーム画面：お金、経験値、スキルポイント、体力、エネルギー、スキル
+
+Game screen: money, fuel and the stock of airstrikes
+= ゲーム画面：お金、燃料、航空支援の在庫
+
+Game screen: research samples and the service record
+= ゲーム画面：研究サンプルと戦歴
+
+Game screen: serum, experience of the hero and the companions, potions and crafting parts
+= ゲーム画面：血清、主人公と仲間の経験値、ポーション、製作素材
+
+Game screen: serum, experience, ammunition, potions and crafting parts
+= ゲーム画面：血清、経験値、弾薬、ポーション、製作素材
+
+Game screen: sparks, and the money of each play set
+= ゲーム画面：スパークと各プレイセットのお金
+
+Game screen: the gold of all five heroes
+= ゲーム画面：5人のヒーロー全員のゴールド
+
+Game screen: the tickets you hold
+= ゲーム画面：所持しているチケット
+
+Game screen: wealth, and military, research, magic and hero points of the campaign
+= ゲーム画面：キャンペーンの富と、軍事・研究・魔法・英雄ポイント
+
+Hero points
+= ヒーローポイント
+
+Highest points total
+= 最高合計ポイント
+
+Laser-guided bombs
+= レーザー誘導爆弾
+
+Long swords
+= 長剣
+
+MOAB
+= MOAB
+
+Magic points
+= マジックポイント
+
+Military points
+= 軍事ポイント
+
+Missions fought
+= 出撃したミッション
+
+Missions won
+= 勝利したミッション
+
+Money (Cars)
+= お金（カーズ）
+
+Money (Monsters University)
+= お金（モンスターズ・ユニバーシティ）
+
+Money (Pirates of the Caribbean)
+= お金（パイレーツ・オブ・カリビアン）
+
+Money (The Incredibles)
+= お金（Mr.インクレディブル）
+
+Money (The Lone Ranger)
+= お金（ローン・レンジャー）
+
+P0 from %APPDATA%\\Disney Interactive\\Disney Infinity <N>.0\\<account>\\SavedGame\\win32. Sparks, and the money of each play set. Close the game first.
+= %APPDATA%\Disney Interactive\Disney Infinity <N>.0\<account>\SavedGame\win32 の P0。スパークと各プレイセットのお金。先にゲームを終了してください。
+
+Research samples
+= 研究サンプル
+
+Rocket artillery
+= ロケット砲撃
+
+Second places
+= 2位の回数
+
+Serum
+= セラム
+
+Service record
+= 戦歴
+
+Short swords
+= 短剣
+
+Surgical strikes
+= 精密爆撃
+
+Tank busters
+= タンクバスター
+
+Third places
+= 3位の回数
+
+gauntlet_steam_<account>.sav from %APPDATA%\\Arrowhead\\Gauntlet\\saves. The gold of all five heroes. Close the game first.
+= %APPDATA%\Arrowhead\Gauntlet\saves の gauntlet_steam_<account>.sav。5人のヒーロー全員のゴールド。先にゲームを終了してください。
+
+helldivers_steam_<account>_user.sav from %APPDATA%\\Arrowhead\\Helldivers\\saves. Research samples and the service record. Close the game first.
+= %APPDATA%\Arrowhead\Helldivers\saves の helldivers_steam_<account>_user.sav。研究サンプルと戦歴。先にゲームを終了してください。
+
+save_<date>.fsav (one file per save, named after it) from Documents\\Bound by Flame. Gold, experience, potions, ammunition and crafting parts. Close the game first.
+= Documents\Bound by Flame の save_<date>.fsav（セーブごとに1ファイル、名前はセーブ名と同じ）。ゴールド、経験値、ポーション、弾薬、製作素材。先にゲームを終了してください。
+
+save_<date>.fsav (one file per save, named after it) from Documents\\Mars - War Logs. Serum, experience, ammunition, potions and crafting parts. Close the game first.
+= Documents\Mars - War Logs の save_<date>.fsav（セーブごとに1ファイル、名前はセーブ名と同じ）。血清、経験値、弾薬、ポーション、製作素材。先にゲームを終了してください。
+
+save_<date>.fsav (one file per save, named after it) from Documents\\The Technomancer. Serum, experience of the hero and the companions, potions and crafting parts. Close the game first.
+= Documents\The Technomancer の save_<date>.fsav（セーブごとに1ファイル、名前はセーブ名と同じ）。血清、主人公と仲間の経験値、ポーション、製作素材。先にゲームを終了してください。
+
+save_<id>.bin (one file per save, named after it) from Documents\\Hard Reset Redux\\profiles\\<profile>. Level, experience, skill points, health and shield. Close the game first.
+= Documents\Hard Reset Redux\profiles\<プロフィール> の save_<id>.bin（セーブごとに1ファイル、名前はセーブ名と同じ）。レベル、経験値、スキルポイント、体力、シールド。先にゲームを終了してください。
+
 # data/games, indies 16b
 
 %USERPROFILE%\\AppData\\LocalLow\\Joey Drew Studios\\Bendy and the Dark Revival\\data

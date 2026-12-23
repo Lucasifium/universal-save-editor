@@ -21,6 +21,11 @@ pub mod hxbit;
 pub mod nostalgaia;
 pub mod rogue2_names;
 pub mod starcraft;
+pub mod arrowhead;
+pub mod disney_infinity;
+pub mod hard_reset;
+pub mod mercenaries2;
+pub mod neverend;
 pub mod vampire_names;
 pub mod spire_ids;
 pub mod bethesda;
@@ -1948,6 +1953,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if let Some(t) = re6::parse(d) {
         return Some(t);
+    }
+    for read in [arrowhead::parse, disney_infinity::parse, hard_reset::parse, mercenaries2::parse, neverend::parse] {
+        if let Some(t) = read(d) {
+            return Some(t);
+        }
     }
     if let Some(t) = starcraft::parse(d) {
         return Some(t);
