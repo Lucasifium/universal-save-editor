@@ -260,7 +260,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (120)</summary>
+<summary><strong>D</strong> (119)</summary>
 
 | Game | Screen |
 |---|---|
@@ -319,7 +319,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Deus Ex (2000) | JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, and skill and augmentation levels. Values the game left out can't be set. |
 | Deus Ex: Mankind Divided | *Adam*: credits, Praxis kits, crafting parts and each ammo stack, with total experience and progress to the next Praxis kit shown. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. |
 | Devil May Cry 3 | *Orbs*: red orbs, health, the items carried and the level and experience of every style, for each save slot. Opens `dmc3.sav` of the HD Collection and `save0.sav` of the 2006 release. |
-| Devil May Cry 3 | *Orbs*: red orbs, health, the items carried and the level and experience of every style, for each save slot. The first release and the Special Edition both open. |
 | Devil May Cry 5 | *Orbs*: red and gold orbs of `data000.bin`. The game has online features, so edit offline. |
 | Devil May Cry HD Collection (Devil May Cry 1) | *Slots*: red, yellow and blue orbs and play time of each used slot of the Devil May Cry 1 save `dmc1.sav`. Devil May Cry 3 has a screen of its own; Devil May Cry 2 saves open as hex. |
 | Devil's Hunt | *Desmond*: souls, fury, and whether fury is unlocked. |
@@ -1656,7 +1655,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (29)</summary>
+<summary><strong>PlayStation 2</strong> (30)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1665,6 +1664,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dark Cloud | *Adventure*: gilda, HP and defense of the six characters, the bag, the storage and the stats of every weapon. |
 | Dead or Alive 2 (PlayStation 2) | *General*: points, games played, play time and play counts, the unlocked characters and menus, each fighter's unlocked costumes and story completions, and the count of every collection item. USA, Europe and Japan. |
 | Devil May Cry (PlayStation 2) | *Dante*: clear and save counts, character, difficulty, mission, maximum health, red, yellow and blue orbs, the Alastor and Ifrit skills, every mission rank, the secret missions, statistics and combo rankings. Each `SaveData-NN` file is one slot. USA, Europe, Japan and Korea. |
+| Devil May Cry 3 (PlayStation 2) | *Orbs*: red orbs, health, the items carried and the level and experience of every style, for each save slot. The first release and the Special Edition both open. |
 | Dragon Ball Z: Budokai Tenkaichi 2 (PlayStation 2) | *General*: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball. USA, Europe, Japanese Sparking! NEO and Korean. |
 | Dragon Quest VIII (PlayStation 2) | *Party*: gold coins, bank vault, casino tokens, mini medals, every warp place, each party member's level, experience, HP, MP, stats and skill attributes, the bag and the battle records. USA, Europe and Japan. |
 | Final Fantasy X (PlayStation 2) | *Party*: gil, and every character's and aeon's stats, abilities, overdrives and equipment. All 112 item slots, the key items and the Monster Arena. USA, Europe, Japanese and International. |
