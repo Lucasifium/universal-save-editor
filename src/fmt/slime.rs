@@ -1,4 +1,4 @@
-//! Slime Rancher (the first game, 1.4) saves: Monomi Park's tagged records.
+//! Slime Rancher (the first game, 1.3 and 1.4) saves: Monomi Park's tagged records.
 //!
 //! ```text
 //! record = tag (7-bit length + ASCII), i32 version, 00 30, body, 00 40
@@ -31,6 +31,9 @@ use std::sync::{Arc, OnceLock};
 pub const KIND: &str = "Slime Rancher save";
 const ROOT: &[u8] = b"\x06SRGAME";
 const PLAYER: &[u8] = b"\x04SRPL\x0e\x00\x00\x00\x00\x30";
+/// The player and world records of game version 1.3; the values read from them sit in the same places.
+const PLAYER_1_3: &[u8] = b"\x04SRPL\x0d\x00\x00\x00\x00\x30";
+const WORLD_1_3: &[u8] = b"\x03SRW\x13\x00\x00\x00\x00\x30";
 const SUMMARY: &[u8] = b"\x07SRGSUMM\x04\x00\x00\x00\x00\x30";
 const POSITION: &[u8] = b"\x04SRV3\x02\x00\x00\x00\x00\x30";
 const SLOT: &[u8] = b"\x04SRAD\x02\x00\x00\x00\x00\x30";
@@ -38,6 +41,7 @@ const EMOTIONS: &[u8] = b"\x05SRSED\x02\x00\x00\x00\x00\x30";
 const RANCH: &[u8] = b"\x07SRRANCH";
 /// The record after the ranch's plots (the world's actors); the ranch ends where it starts.
 const ACTOR: &[u8] = b"\x04SRAD\x09\x00\x00\x00\x00\x30";
+const ACTOR_1_3: &[u8] = b"\x04SRAD\x05\x00\x00\x00\x00\x30";
 
 const WORLD: &[u8] = b"\x03SRW\x16\x00\x00\x00\x00\x30";
 /// The record after the player's lists.
@@ -341,7 +345,7 @@ fn science(d: &[u8], at: usize) -> Option<(Ids, Dict)> {
 
 /// The plort market, near the start of the world record.
 fn market(d: &[u8]) -> Option<Vec<(i32, f32, usize)>> {
-    let from = find_once(d, WORLD)? + WORLD.len();
+    let from = find_once(d, WORLD).or_else(|| find_once(d, WORLD_1_3))? + WORLD.len();
     let read = |at: usize| -> Option<Vec<(i32, f32, usize)>> {
         let mut c = Cursor { d, at };
         let n = c.count(10).filter(|n| (10..=40).contains(n))?;
@@ -394,7 +398,7 @@ fn at_count(end: usize, n: usize) -> usize {
 /// The ranch's own slots (silos and the like): every slot between the ranch header and the actors.
 fn ranch_slots(d: &[u8]) -> Vec<Slot> {
     let Some(from) = find_once(d, RANCH) else { return vec![] };
-    let to = d[from..].windows(ACTOR.len()).position(|w| w == ACTOR).map_or(d.len(), |p| from + p);
+    let to = d[from..].windows(ACTOR.len()).position(|w| w == ACTOR || w == ACTOR_1_3).map_or(d.len(), |p| from + p);
     let mut out = vec![];
     let mut at = from;
     while at < to {
@@ -413,7 +417,7 @@ fn open(d: &[u8]) -> Option<Save> {
     if !d.starts_with(ROOT) {
         return None;
     }
-    let player = find_once(d, PLAYER)? + PLAYER.len();
+    let player = find_once(d, PLAYER).or_else(|| find_once(d, PLAYER_1_3))? + PLAYER.len();
     i32at(d, player + 20)?;
     let summary_money = find_once(d, SUMMARY).and_then(|s| {
         let at = s + SUMMARY.len();
@@ -792,6 +796,19 @@ mod tests {
         assert_eq!(back.view.pointer("/Player/Newbucks").unwrap(), 500_000);
         let s = out.windows(SUMMARY.len()).position(|w| w == SUMMARY).unwrap() + SUMMARY.len() + 15;
         assert_eq!(i32at(&out, s), Some(500_000));
+    }
+
+    #[test]
+    fn reads_the_1_3_records() {
+        let mut d = sample();
+        for (new, old) in [(PLAYER, PLAYER_1_3), (WORLD, WORLD_1_3), (ACTOR, ACTOR_1_3)] {
+            let at = find_once(&d, new).unwrap();
+            d[at..at + old.len()].copy_from_slice(old);
+        }
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view, parse(&sample()).unwrap().view);
+        doc.set("/Player/Newbucks", Value::from(7)).unwrap();
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Player"]["Newbucks"], 7);
     }
 
     #[test]
