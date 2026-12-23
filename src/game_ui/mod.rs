@@ -8,6 +8,7 @@
 mod arpg;
 mod borderlands;
 mod cult;
+mod catalog;
 mod cuphead;
 mod balatro;
 mod brotato;
@@ -16,7 +17,11 @@ mod noita;
 mod unlocks;
 mod vampire;
 mod isaac;
+mod ftl;
+mod space;
+mod worldbox;
 mod spire;
+mod spire2;
 mod gungeon;
 mod hades;
 mod team_cherry;
@@ -34,6 +39,7 @@ pub mod stardew;
 mod deus_ex;
 mod dragon_age;
 mod fallout12;
+mod fallout_shelter;
 mod fromsoft;
 mod souls;
 pub mod minecraft;
@@ -77,6 +83,7 @@ mod nier;
 mod nioh2;
 mod nightreign;
 mod sims;
+mod slime;
 mod sotf;
 mod screens2;
 pub mod stellaris;
@@ -191,8 +198,10 @@ mod mortal_shell_2;
 mod schedule1;
 mod mhwilds;
 mod ffpr;
+mod roads;
 pub mod rpgmaker;
 mod woh;
+mod workshop;
 mod xc3;
 mod yakuza7;
 #[cfg(not(target_arch = "wasm32"))]
@@ -504,7 +513,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
     Some(match kind {
         "Elden Ring character" => Game::EldenRing,
         "Dark Souls III character" => Game::DarkSouls3,
-        "Dark Souls II character" => Game::DarkSouls2,
+        "Dark Souls II character" | crate::fmt::ds2_world::KIND => Game::DarkSouls2,
         "Dark Souls character" => Game::DarkSouls1,
         "Sekiro character" => Game::Sekiro,
         "Terraria player" => Game::Terraria,
@@ -1176,7 +1185,7 @@ pub struct GameCtx<'a> {
     /// where every value can be edited.
     pub tree: Option<&'a TreeDoc>,
     pub edits: Vec<(String, Value)>,
-    /// For saves inside an archive (a Cairn slot pack): the entry open now and all entries.
+    /// For saves inside an archive (a Cairn slot pack, a FromSoftware save): the entry open now and all entries.
     /// The third item is the entry the game itself would load (Cairn: the newest save).
     pub archive: Option<(&'a str, &'a [String], Option<&'a str>)>,
     /// An entry of that archive the screen asked to open instead.

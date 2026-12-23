@@ -2584,6 +2584,8 @@ pub fn p4g(ui: &mut Ui, cx: &mut GameCtx) {
         cx.tile(ui, "Yen", "/Protagonist/Yen", accent);
         cx.tile(ui, "Level", "/Protagonist/Level", accent);
         cx.tile(ui, "Experience", "/Protagonist/Experience", accent);
+        cx.tile(ui, "HP", "/Protagonist/HP", accent);
+        cx.tile(ui, "SP", "/Protagonist/SP", accent);
     });
     let pages = ["Party".to_string(), "Personas".into(), "Compendium".into(), "Social Links and stats".into(), "Items".into()];
     match super::pages(ui, "p4g_tab", &pages) {
@@ -2604,7 +2606,7 @@ fn p4g_party(ui: &mut Ui, cx: &mut GameCtx) {
         return;
     }
     panel(ui, "Party", |ui| {
-        persona_numbers(ui, cx, "p4g_party", &party, false);
+        persona_numbers(ui, cx, "p4g_party", &party, true);
         ui.weak(tr("Setting a level also sets the experience it starts at. Stats stay as they are."));
         ui.weak(tr("Friends who haven't joined yet are listed too. The game may set them again when they join."));
     });
@@ -2979,8 +2981,13 @@ fn persona_numbers(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(String, Str
                 ui.label(label); // i18n-ok: a name or value from the save, or already translated
                 if hp {
                     let who = base.trim_end_matches("/Persona");
-                    cx.compact(ui, &join(who, "HP"), 52.0);
-                    cx.compact(ui, &join(who, "SP"), 52.0);
+                    for k in ["HP", "SP"] {
+                        if cx.get(&join(who, k)).is_some() {
+                            cx.compact(ui, &join(who, k), 52.0);
+                        } else {
+                            ui.label("");
+                        }
+                    }
                 }
                 for k in STATS {
                     if cx.get(&join(base, k)).is_some() {

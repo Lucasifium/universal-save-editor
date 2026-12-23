@@ -232,6 +232,10 @@ pub enum Layer {
     Ff9,
     /// Persona 5 Royal (PC): encrypted, zlib-packed game data; `head` is the file up to the data, decrypted.
     P5r { head: Arc<Vec<u8>> },
+    /// Persona 5 Royal data from the PS4 version, laid out like a PC save; the data as it was.
+    P5rConsole(Arc<Vec<u8>>),
+    /// The log of a Minecraft Bedrock world's database, with the local player taken from it.
+    BedrockLog(fmt::bedrock_db::Log),
     /// Final Fantasy XII (PC): RC4 over zlib; `turn` picks the key.
     Ff12 { turn: u32 },
     /// Final Fantasy XIII (PC): the plain header, then 8-byte blocks encrypted one by one.
@@ -583,6 +587,8 @@ impl Layer {
             Layer::Rdr2 => "Red Dead Redemption 2 save encryption (checksums)".into(),
             Layer::Ff9 => "Final Fantasy IX save encryption".into(),
             Layer::P5r { .. } => "Persona 5 Royal save (encrypted, zlib)".into(),
+            Layer::BedrockLog(_) => "Minecraft Bedrock world database".into(),
+            Layer::P5rConsole(_) => "Persona 5 Royal PS4 data".into(),
             Layer::Ff12 { .. } => "Final Fantasy XII save encryption".into(),
             Layer::Ff13 { .. } => "Final Fantasy XIII save encryption".into(),
             Layer::Ffr { .. } => "Final Fantasy Resonance save encryption".into(),
@@ -1640,6 +1646,8 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Ds2(w) => fmt::ds2::pack(w, &data)?,
         Layer::Ds1(w) => fmt::ds1::pack(w, &data)?,
         Layer::P5r { head } => fmt::p5r::pack(head, &data),
+        Layer::BedrockLog(log) => fmt::bedrock_db::write_log(log, &data),
+        Layer::P5rConsole(was) => fmt::p5r_console::pack(was, &data).ok_or("the Persona 5 Royal data changed size")?,
         Layer::Ff12 { turn } => fmt::ff12::pack(*turn, &data)?,
         Layer::Ff13 { head } => fmt::ff13::pack(head, &data),
         Layer::Ffr { head } => fmt::ffr::pack(head, &data),
@@ -2447,6 +2455,12 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         }
         ctx.hint = Some(tx("This looks like a Shadow of War save, but no user id opens it. Keep the file's own name (<8 hex digits>_ShadowOfWar.sav) or enter its user id in Tools \u{203A} Decrypt with password (0 opens a GOG save).").into());
     }
+    if ctx.opts.ext.eq_ignore_ascii_case("log") {
+        if let Some((log, player)) = fmt::bedrock_db::open_log(data, ctx.opts.path.as_deref()) {
+            ctx.hint = Some(tx("The player of this Minecraft Bedrock world. Close the world in the game before you save. After you have played, open the newest .log file instead: the game starts a new one.").into());
+            return Some((Layer::BedrockLog(log), player));
+        }
+    }
     match fmt::acnh::open(data, ctx.opts.path.as_deref()) {
         Some(fmt::acnh::Found::Open { header, plain }) => {
             ctx.hint = Some(tx("Animal Crossing: New Horizons save: decrypted with the header file beside it and encrypted again on save. Keep the two files together.").into());
@@ -2696,6 +2710,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         if let Some((head, p)) = fmt::p5r::unpack(data) {
             return Some((Layer::P5r { head: Arc::new(head) }, p));
         }
+    }
+    if let Some(p) = fmt::p5r_console::unpack(data) {
+        return Some((Layer::P5rConsole(Arc::new(data.to_vec())), p));
     }
     if fmt::ds2::looks(data) {
         if let Some((w, p)) = fmt::ds2::unpack(data) {

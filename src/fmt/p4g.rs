@@ -6,7 +6,9 @@
 //! from 136), the twelve Persona slots of 48 bytes from 2700 (the record of `persona`), the
 //! party members' own Personas (132 bytes each from 3500), the Social Links (16 bytes each from
 //! 6512: who +0, rank +2) and the compendium (a Persona record per number from 9688); names
-//! come from `p4g_tables`.
+//! come from `p4g_tables`. Everybody's record is 132 bytes from 3284, the protagonist's first:
+//! who it is +2, HP +8 and SP +10 (the sample saves have each friend's usual starting values,
+//! and 585 / 372 for the protagonist at level 99).
 
 use super::fields::{Builder, Checksum, Kind};
 use super::p4g_forms::FORMS;
@@ -22,6 +24,8 @@ const STOCK: usize = 12;
 /// The party's Personas, in the order of `PARTY`.
 const PARTY_PERSONAS: usize = 3500;
 const PARTY_SIZE: usize = 132;
+/// Where HP is, for the protagonist and each member after them; SP follows.
+const HP: usize = 3292;
 const PARTY: [&str; 7] = ["Yosuke", "Chie", "Yukiko", "Rise", "Kanji", "Naoto", "Teddie"];
 const COMPENDIUM: usize = 9688;
 const LINKS: usize = 6512;
@@ -117,6 +121,15 @@ fn settle(d: &mut Vec<u8>, touched: &[usize]) {
     }
 }
 
+/// HP and SP of party member `n` (0 = the protagonist), where both read like the game's.
+fn health(b: &mut Builder, d: &[u8], path: &[&str], n: usize) {
+    let at = HP + PARTY_SIZE * n;
+    if usize::from(u16_at(d, at - 6)) == n + 1 && [at, at + 2].iter().all(|&o| (1..=999).contains(&u16_at(d, o))) {
+        b.ranged(&[path, &["HP"]].concat(), at, Kind::U16, 1, 999);
+        b.ranged(&[path, &["SP"]].concat(), at + 2, Kind::U16, 1, 999);
+    }
+}
+
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
         return Err("not a Persona 4 Golden save".into());
@@ -125,6 +138,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Protagonist", "Yen"], 88, Kind::U32, 0, 9_999_999);
     b.ranged(&["Protagonist", "Level"], 3290, Kind::U8, 1, 99);
     b.ranged(&["Protagonist", "Experience"], 3348, Kind::U32, 0, MAX_EXP);
+    health(&mut b, d, &["Protagonist"], 0);
     for (i, s) in ["Knowledge", "Courage", "Diligence", "Understanding", "Expression"].iter().enumerate() {
         b.ranged(&["Social stats", s], 3336 + 2 * i, Kind::U16, 0, 999);
     }
@@ -132,6 +146,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let at = PARTY_PERSONAS + PARTY_SIZE * i;
         let Some(name) = persona_name(u16_at(d, at + 2)).filter(|_| d[at] == 1) else { continue };
         b.info(&["Party", who, "Persona"], name);
+        health(&mut b, d, &["Party", who], i + 1);
         persona::record(&mut b, &["Party", who], at, None, &Kinds { personas: &[], traits: &[], skills: SKILLS, more_skills: &[] });
     }
     for i in 0..STOCK {
@@ -257,10 +272,22 @@ mod tests {
         let yosuke = PARTY_PERSONAS;
         d[yosuke..yosuke + 5].copy_from_slice(&[1, 0, 192, 0, 3]);
         d[LINKS..LINKS + 3].copy_from_slice(&[7, 0, 1]);
+        {
+            // Yosuke's 92 HP and 63 SP.
+            let mut d = d.clone();
+            let at = HP + PARTY_SIZE;
+            (d[at - 6], d[at], d[at + 2]) = (2, 92, 63);
+            let mut t = parse(&d).unwrap();
+            assert_eq!((&t.view["Party"]["Yosuke"]["HP"], &t.view["Party"]["Yosuke"]["SP"]), (&92.into(), &63.into()));
+            t.set("/Party/Yosuke/SP", 400.into()).unwrap();
+            assert!(t.set("/Party/Yosuke/HP", 1000.into()).is_err());
+            assert_eq!(u16_at(&t.to_bytes().unwrap(), at + 2), 400);
+        }
         d[LINKS + 16..LINKS + 19].copy_from_slice(&[1, 0, 2]);
         let mut t = parse(&d).unwrap();
         assert_eq!(t.view["Party"]["Yosuke"]["Persona"], "Jiraiya");
         assert!(t.view["Party"].get("Chie").is_none());
+        assert!(t.view["Protagonist"].get("HP").is_none() && t.view["Party"]["Yosuke"].get("HP").is_none());
         assert_eq!(t.view["Social links"].as_object().unwrap().len(), 2);
         assert!(!t.editable.contains_key("/Social links/Investigation Team (Fool)"));
         assert!(t.set("/Personas/Persona 02/Level", 5.into()).is_err());

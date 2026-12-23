@@ -1,0 +1,636 @@
+# Items of Java Edition 1.8 to 1.12: id	damage (the kind)	first data version (1: 1.8)	gone from data version	stack	name
+acacia_boat	0	169		1	Acacia Boat
+acacia_door	0	1		64	Acacia Door
+acacia_fence	0	1		64	Acacia Fence
+acacia_fence_gate	0	1		64	Acacia Fence Gate
+acacia_stairs	0	1		64	Acacia Wood Stairs
+activator_rail	0	1		64	Activator Rail
+anvil	0	1		64	Anvil
+anvil	1	1		64	Slightly Damaged Anvil
+anvil	2	1		64	Very Damaged Anvil
+apple	0	1		64	Apple
+armor_stand	0	1		16	Armor Stand
+arrow	0	1		64	Arrow
+baked_potato	0	1		64	Baked Potato
+banner	0	1		16	Black Banner
+banner	1	1		16	Red Banner
+banner	2	1		16	Green Banner
+banner	3	1		16	Brown Banner
+banner	4	1		16	Blue Banner
+banner	5	1		16	Purple Banner
+banner	6	1		16	Cyan Banner
+banner	7	1		16	Light Gray Banner
+banner	8	1		16	Gray Banner
+banner	9	1		16	Pink Banner
+banner	10	1		16	Lime Banner
+banner	11	1		16	Yellow Banner
+banner	12	1		16	Light Blue Banner
+banner	13	1		16	Magenta Banner
+banner	14	1		16	Orange Banner
+banner	15	1		16	White Banner
+barrier	0	1		64	Barrier
+beacon	0	1		64	Beacon
+bed	0	1	1139	1	Bed
+bed	0	1139		1	White Bed
+bed	1	1139		1	Orange Bed
+bed	2	1139		1	Magenta Bed
+bed	3	1139		1	Light Blue Bed
+bed	4	1139		1	Yellow Bed
+bed	5	1139		1	Lime Bed
+bed	6	1139		1	Pink Bed
+bed	7	1139		1	Gray Bed
+bed	8	1139		1	Light Gray Bed
+bed	9	1139		1	Cyan Bed
+bed	10	1139		1	Purple Bed
+bed	11	1139		1	Blue Bed
+bed	12	1139		1	Brown Bed
+bed	13	1139		1	Green Bed
+bed	14	1139		1	Red Bed
+bed	15	1139		1	Black Bed
+bedrock	0	1		64	Bedrock
+beef	0	1		64	Raw Beef
+beetroot	0	169		64	Beetroot
+beetroot_seeds	0	169		64	Beetroot Seeds
+beetroot_soup	0	169		1	Beetroot Soup
+birch_boat	0	169		1	Birch Boat
+birch_door	0	1		64	Birch Door
+birch_fence	0	1		64	Birch Fence
+birch_fence_gate	0	1		64	Birch Fence Gate
+birch_stairs	0	1		64	Birch Wood Stairs
+black_glazed_terracotta	0	1139		64	Black Glazed Terracotta
+black_shulker_box	0	819		1	Black Shulker Box
+blaze_powder	0	1		64	Blaze Powder
+blaze_rod	0	1		64	Blaze Rod
+blue_glazed_terracotta	0	1139		64	Blue Glazed Terracotta
+blue_shulker_box	0	819		1	Blue Shulker Box
+boat	0	1		1	Boat
+bone	0	1		64	Bone
+bone_block	0	510		64	Bone Block
+book	0	1		64	Book
+bookshelf	0	1		64	Bookshelf
+bow	0	1		1	Bow
+bowl	0	1		64	Bowl
+bread	0	1		64	Bread
+brewing_stand	0	1		64	Brewing Stand
+brick	0	1		64	Brick
+brick_block	0	1		64	Bricks
+brick_stairs	0	1		64	Brick Stairs
+brown_glazed_terracotta	0	1139		64	Brown Glazed Terracotta
+brown_mushroom	0	1		64	Brown Mushroom
+brown_mushroom_block	0	1		64	Brown Mushroom Block
+brown_shulker_box	0	819		1	Brown Shulker Box
+bucket	0	1		16	Bucket
+cactus	0	1		64	Cactus
+cake	0	1		1	Cake
+carpet	0	1		64	White Carpet
+carpet	1	1		64	Orange Carpet
+carpet	2	1		64	Magenta Carpet
+carpet	3	1		64	Light Blue Carpet
+carpet	4	1		64	Yellow Carpet
+carpet	5	1		64	Lime Carpet
+carpet	6	1		64	Pink Carpet
+carpet	7	1		64	Gray Carpet
+carpet	8	1		64	Light Gray Carpet
+carpet	9	1		64	Cyan Carpet
+carpet	10	1		64	Purple Carpet
+carpet	11	1		64	Blue Carpet
+carpet	12	1		64	Brown Carpet
+carpet	13	1		64	Green Carpet
+carpet	14	1		64	Red Carpet
+carpet	15	1		64	Black Carpet
+carrot	0	1		64	Carrot
+carrot_on_a_stick	0	1		1	Carrot on a Stick
+cauldron	0	1		64	Cauldron
+chain_command_block	0	169		64	Chain Command Block
+chainmail_boots	0	1		1	Chain Boots
+chainmail_chestplate	0	1		1	Chain Chestplate
+chainmail_helmet	0	1		1	Chain Helmet
+chainmail_leggings	0	1		1	Chain Leggings
+chest	0	1		64	Chest
+chest_minecart	0	1		1	Minecart with Chest
+chicken	0	1		64	Raw Chicken
+chorus_flower	0	169		64	Chorus Flower
+chorus_fruit	0	169		64	Chorus Fruit
+chorus_fruit_popped	0	169		64	Popped Chorus Fruit
+chorus_plant	0	169		64	Chorus Plant
+clay	0	1		64	Clay Block
+clay_ball	0	1		64	Clay Ball
+clock	0	1		64	Clock
+coal	0	1		64	Coal
+coal	1	1		64	Charcoal
+coal_block	0	1		64	Block of Coal
+coal_ore	0	1		64	Coal Ore
+cobblestone	0	1		64	Cobblestone
+cobblestone_wall	0	1		64	Cobblestone Wall
+cobblestone_wall	1	1		64	Mossy Cobblestone Wall
+command_block	0	1		64	Command Block
+command_block_minecart	0	1		1	Minecart with Command Block
+comparator	0	1		64	Redstone Comparator
+compass	0	1		64	Compass
+concrete	0	1139		64	White Concrete
+concrete	1	1139		64	Orange Concrete
+concrete	2	1139		64	Magenta Concrete
+concrete	3	1139		64	Light Blue Concrete
+concrete	4	1139		64	Yellow Concrete
+concrete	5	1139		64	Lime Concrete
+concrete	6	1139		64	Pink Concrete
+concrete	7	1139		64	Gray Concrete
+concrete	8	1139		64	Light Gray Concrete
+concrete	9	1139		64	Cyan Concrete
+concrete	10	1139		64	Purple Concrete
+concrete	11	1139		64	Blue Concrete
+concrete	12	1139		64	Brown Concrete
+concrete	13	1139		64	Green Concrete
+concrete	14	1139		64	Red Concrete
+concrete	15	1139		64	Black Concrete
+concrete_powder	0	1139		64	White Concrete Powder
+concrete_powder	1	1139		64	Orange Concrete Powder
+concrete_powder	2	1139		64	Magenta Concrete Powder
+concrete_powder	3	1139		64	Light Blue Concrete Powder
+concrete_powder	4	1139		64	Yellow Concrete Powder
+concrete_powder	5	1139		64	Lime Concrete Powder
+concrete_powder	6	1139		64	Pink Concrete Powder
+concrete_powder	7	1139		64	Gray Concrete Powder
+concrete_powder	8	1139		64	Light Gray Concrete Powder
+concrete_powder	9	1139		64	Cyan Concrete Powder
+concrete_powder	10	1139		64	Purple Concrete Powder
+concrete_powder	11	1139		64	Blue Concrete Powder
+concrete_powder	12	1139		64	Brown Concrete Powder
+concrete_powder	13	1139		64	Green Concrete Powder
+concrete_powder	14	1139		64	Red Concrete Powder
+concrete_powder	15	1139		64	Black Concrete Powder
+cooked_beef	0	1		64	Steak
+cooked_chicken	0	1		64	Cooked Chicken
+cooked_fish	0	1		64	Cooked Fish
+cooked_fish	1	1		64	Cooked Salmon
+cooked_mutton	0	1		64	Cooked Mutton
+cooked_porkchop	0	1		64	Cooked Porkchop
+cooked_rabbit	0	1		64	Cooked Rabbit
+cookie	0	1		64	Cookie
+crafting_table	0	1		64	Crafting Table
+cyan_glazed_terracotta	0	1139		64	Cyan Glazed Terracotta
+cyan_shulker_box	0	819		1	Cyan Shulker Box
+dark_oak_boat	0	169		1	Dark Oak Boat
+dark_oak_door	0	1		64	Dark Oak Door
+dark_oak_fence	0	1		64	Dark Oak Fence
+dark_oak_fence_gate	0	1		64	Dark Oak Fence Gate
+dark_oak_stairs	0	1		64	Dark Oak Wood Stairs
+daylight_detector	0	1		64	Daylight Detector
+deadbush	0	1		64	Dead Bush
+detector_rail	0	1		64	Detector Rail
+diamond	0	1		64	Diamond
+diamond_axe	0	1		1	Diamond Axe
+diamond_block	0	1		64	Block of Diamond
+diamond_boots	0	1		1	Diamond Boots
+diamond_chestplate	0	1		1	Diamond Chestplate
+diamond_helmet	0	1		1	Diamond Helmet
+diamond_hoe	0	1		1	Diamond Hoe
+diamond_horse_armor	0	1		1	Diamond Horse Armor
+diamond_leggings	0	1		1	Diamond Leggings
+diamond_ore	0	1		64	Diamond Ore
+diamond_pickaxe	0	1		1	Diamond Pickaxe
+diamond_shovel	0	1		1	Diamond Shovel
+diamond_sword	0	1		1	Diamond Sword
+dirt	0	1		64	Dirt
+dirt	1	1		64	Coarse Dirt
+dirt	2	1		64	Podzol
+dispenser	0	1		64	Dispenser
+double_plant	0	1		64	Sunflower
+double_plant	1	1		64	Lilac
+double_plant	2	1		64	Double Tallgrass
+double_plant	3	1		64	Large Fern
+double_plant	4	1		64	Rose Bush
+double_plant	5	1		64	Peony
+dragon_breath	0	169		64	Dragon's Breath
+dragon_egg	0	1		64	Dragon Egg
+dropper	0	1		64	Dropper
+dye	0	1		64	Ink Sac
+dye	1	1		64	Rose Red
+dye	2	1		64	Cactus Green
+dye	3	1		64	Cocoa Beans
+dye	4	1		64	Lapis Lazuli
+dye	5	1		64	Purple Dye
+dye	6	1		64	Cyan Dye
+dye	7	1		64	Light Gray Dye
+dye	8	1		64	Gray Dye
+dye	9	1		64	Pink Dye
+dye	10	1		64	Lime Dye
+dye	11	1		64	Dandelion Yellow
+dye	12	1		64	Light Blue Dye
+dye	13	1		64	Magenta Dye
+dye	14	1		64	Orange Dye
+dye	15	1		64	Bone Meal
+egg	0	1		16	Egg
+elytra	0	169		1	Elytra
+emerald	0	1		64	Emerald
+emerald_block	0	1		64	Block of Emerald
+emerald_ore	0	1		64	Emerald Ore
+enchanted_book	0	1		1	Enchanted Book
+enchanting_table	0	1		64	Enchantment Table
+end_bricks	0	169		64	End Stone Bricks
+end_crystal	0	169		64	End Crystal
+end_rod	0	169		64	End Rod
+end_stone	0	1		64	End Stone
+ender_chest	0	1		64	Ender Chest
+ender_eye	0	1		64	Eye of Ender
+ender_pearl	0	1		16	Ender Pearl
+experience_bottle	0	1		64	Bottle o' Enchanting
+feather	0	1		64	Feather
+fence	0	1		64	Oak Fence
+fence_gate	0	1		64	Oak Fence Gate
+fermented_spider_eye	0	1		64	Fermented Spider Eye
+fire_charge	0	1		64	Fire Charge
+fish	0	1		64	Raw Fish
+fish	1	1		64	Raw Salmon
+fish	2	1		64	Tropical Fish
+fish	3	1		64	Pufferfish
+fishing_rod	0	1		1	Fishing Rod
+flint	0	1		64	Flint
+flint_and_steel	0	1		1	Flint and Steel
+flower_pot	0	1		64	Flower Pot
+furnace	0	1		64	Furnace
+furnace_minecart	0	1		1	Minecart with Furnace
+ghast_tear	0	1		64	Ghast Tear
+glass	0	1		64	Glass
+glass_bottle	0	1		64	Glass Bottle
+glass_pane	0	1		64	Glass Pane
+glowstone	0	1		64	Glowstone
+glowstone_dust	0	1		64	Glowstone Dust
+gold_block	0	1		64	Block of Gold
+gold_ingot	0	1		64	Gold Ingot
+gold_nugget	0	1		64	Gold Nugget
+gold_ore	0	1		64	Gold Ore
+golden_apple	0	1		64	Golden Apple
+golden_apple	1	1		64	Enchanted Golden Apple
+golden_axe	0	1		1	Golden Axe
+golden_boots	0	1		1	Golden Boots
+golden_carrot	0	1		64	Golden Carrot
+golden_chestplate	0	1		1	Golden Chestplate
+golden_helmet	0	1		1	Golden Helmet
+golden_hoe	0	1		1	Golden Hoe
+golden_horse_armor	0	1		1	Gold Horse Armor
+golden_leggings	0	1		1	Golden Leggings
+golden_pickaxe	0	1		1	Golden Pickaxe
+golden_rail	0	1		64	Powered Rail
+golden_shovel	0	1		1	Golden Shovel
+golden_sword	0	1		1	Golden Sword
+grass	0	1		64	Grass Block
+grass_path	0	169		64	Grass Path
+gravel	0	1		64	Gravel
+gray_glazed_terracotta	0	1139		64	Gray Glazed Terracotta
+gray_shulker_box	0	819		1	Gray Shulker Box
+green_glazed_terracotta	0	1139		64	Green Glazed Terracotta
+green_shulker_box	0	819		1	Green Shulker Box
+gunpowder	0	1		64	Gunpowder
+hardened_clay	0	1		64	Hardened Clay
+hay_block	0	1		64	Hay Bale
+heavy_weighted_pressure_plate	0	1		64	Weighted Pressure Plate (Heavy)
+hopper	0	1		64	Hopper
+hopper_minecart	0	1		1	Minecart with Hopper
+ice	0	1		64	Ice
+iron_axe	0	1		1	Iron Axe
+iron_bars	0	1		64	Iron Bars
+iron_block	0	1		64	Block of Iron
+iron_boots	0	1		1	Iron Boots
+iron_chestplate	0	1		1	Iron Chestplate
+iron_door	0	1		64	Iron Door
+iron_helmet	0	1		1	Iron Helmet
+iron_hoe	0	1		1	Iron Hoe
+iron_horse_armor	0	1		1	Iron Horse Armor
+iron_ingot	0	1		64	Iron Ingot
+iron_leggings	0	1		1	Iron Leggings
+iron_nugget	0	1139		64	Iron Nugget
+iron_ore	0	1		64	Iron Ore
+iron_pickaxe	0	1		1	Iron Pickaxe
+iron_shovel	0	1		1	Iron Shovel
+iron_sword	0	1		1	Iron Sword
+iron_trapdoor	0	1		64	Iron Trapdoor
+item_frame	0	1		64	Item Frame
+jukebox	0	1		64	Jukebox
+jungle_boat	0	169		1	Jungle Boat
+jungle_door	0	1		64	Jungle Door
+jungle_fence	0	1		64	Jungle Fence
+jungle_fence_gate	0	1		64	Jungle Fence Gate
+jungle_stairs	0	1		64	Jungle Wood Stairs
+ladder	0	1		64	Ladder
+lapis_block	0	1		64	Lapis Lazuli Block
+lapis_ore	0	1		64	Lapis Lazuli Ore
+lava_bucket	0	1		1	Lava Bucket
+lead	0	1		64	Lead
+leather	0	1		64	Leather
+leather_boots	0	1		1	Leather Boots
+leather_chestplate	0	1		1	Leather Tunic
+leather_helmet	0	1		1	Leather Cap
+leather_leggings	0	1		1	Leather Pants
+leaves	0	1		64	Oak Leaves
+leaves	1	1		64	Spruce Leaves
+leaves	2	1		64	Birch Leaves
+leaves	3	1		64	Jungle Leaves
+leaves2	0	1		64	Acacia Leaves
+leaves2	1	1		64	Dark Oak Leaves
+lever	0	1		64	Lever
+light_blue_glazed_terracotta	0	1139		64	Light Blue Glazed Terracotta
+light_blue_shulker_box	0	819		1	Light Blue Shulker Box
+light_weighted_pressure_plate	0	1		64	Weighted Pressure Plate (Light)
+lime_glazed_terracotta	0	1139		64	Lime Glazed Terracotta
+lime_shulker_box	0	819		1	Lime Shulker Box
+lingering_potion	0	169		1	Lingering Potion
+lit_pumpkin	0	1		64	Jack o'Lantern
+log	0	1		64	Oak Wood
+log	1	1		64	Spruce Wood
+log	2	1		64	Birch Wood
+log	3	1		64	Jungle Wood
+log2	0	1		64	Acacia Wood
+log2	1	1		64	Dark Oak Wood
+magenta_glazed_terracotta	0	1139		64	Magenta Glazed Terracotta
+magenta_shulker_box	0	819		1	Magenta Shulker Box
+magma	0	510		64	Magma Block
+magma_cream	0	1		64	Magma Cream
+map	0	1		64	Empty Map
+melon	0	1		64	Melon Slice
+melon_block	0	1		64	Melon Block
+melon_seeds	0	1		64	Melon Seeds
+milk_bucket	0	1		1	Milk Bucket
+minecart	0	1		1	Minecart
+monster_egg	0	1		64	Stone Monster Egg
+monster_egg	1	1		64	Cobblestone Monster Egg
+monster_egg	2	1		64	Stone Brick Monster Egg
+monster_egg	3	1		64	Mossy Stone Brick Monster Egg
+monster_egg	4	1		64	Cracked Stone Brick Monster Egg
+monster_egg	5	1		64	Chiseled Stone Brick Monster Egg
+mossy_cobblestone	0	1		64	Moss Stone
+mushroom_stew	0	1		1	Mushroom Stew
+mutton	0	1		64	Raw Mutton
+mycelium	0	1		64	Mycelium
+name_tag	0	1		64	Name Tag
+nether_brick	0	1		64	Nether Bricks
+nether_brick_fence	0	1		64	Nether Brick Fence
+nether_brick_stairs	0	1		64	Nether Brick Stairs
+nether_star	0	1		64	Nether Star
+nether_wart	0	1		64	Nether Wart
+nether_wart_block	0	510		64	Nether Wart Block
+netherbrick	0	1		64	Nether Brick
+netherrack	0	1		64	Netherrack
+noteblock	0	1		64	Note Block
+oak_stairs	0	1		64	Oak Wood Stairs
+observer	0	819		64	Observer
+obsidian	0	1		64	Obsidian
+orange_glazed_terracotta	0	1139		64	Orange Glazed Terracotta
+orange_shulker_box	0	819		1	Orange Shulker Box
+packed_ice	0	1		64	Packed Ice
+painting	0	1		64	Painting
+paper	0	1		64	Paper
+pink_glazed_terracotta	0	1139		64	Pink Glazed Terracotta
+pink_shulker_box	0	819		1	Pink Shulker Box
+piston	0	1		64	Piston
+planks	0	1		64	Oak Wood Planks
+planks	1	1		64	Spruce Wood Planks
+planks	2	1		64	Birch Wood Planks
+planks	3	1		64	Jungle Wood Planks
+planks	4	1		64	Acacia Wood Planks
+planks	5	1		64	Dark Oak Wood Planks
+poisonous_potato	0	1		64	Poisonous Potato
+porkchop	0	1		64	Raw Porkchop
+potato	0	1		64	Potato
+potion	0	169		1	Potion
+prismarine	0	1		64	Prismarine
+prismarine	1	1		64	Prismarine Bricks
+prismarine	2	1		64	Dark Prismarine
+prismarine_crystals	0	1		64	Prismarine Crystals
+prismarine_shard	0	1		64	Prismarine Shard
+pumpkin	0	1		64	Pumpkin
+pumpkin_pie	0	1		64	Pumpkin Pie
+pumpkin_seeds	0	1		64	Pumpkin Seeds
+purple_glazed_terracotta	0	1139		64	Purple Glazed Terracotta
+purple_shulker_box	0	819		1	Purple Shulker Box
+purpur_block	0	169		64	Purpur Block
+purpur_pillar	0	169		64	Purpur Pillar
+purpur_slab	0	169		64	Purpur Slab
+purpur_stairs	0	169		64	Purpur Stairs
+quartz	0	1		64	Nether Quartz
+quartz_block	0	1		64	Block of Quartz
+quartz_block	1	1		64	Chiseled Quartz Block
+quartz_block	2	1		64	Pillar Quartz Block
+quartz_ore	0	1		64	Nether Quartz Ore
+quartz_stairs	0	1		64	Quartz Stairs
+rabbit	0	1		64	Raw Rabbit
+rabbit_foot	0	1		64	Rabbit's Foot
+rabbit_hide	0	1		64	Rabbit Hide
+rabbit_stew	0	1		1	Rabbit Stew
+rail	0	1		64	Rail
+record_11	0	1		1	Music Disc 11
+record_13	0	1		1	Music Disc 13
+record_blocks	0	1		1	Music Disc Blocks
+record_cat	0	1		1	Music Disc Cat
+record_chirp	0	1		1	Music Disc Chirp
+record_far	0	1		1	Music Disc Far
+record_mall	0	1		1	Music Disc Mall
+record_mellohi	0	1		1	Music Disc Mellohi
+record_stal	0	1		1	Music Disc Stal
+record_strad	0	1		1	Music Disc Strad
+record_wait	0	1		1	Music Disc Wait
+record_ward	0	1		1	Music Disc Ward
+red_flower	0	1		64	Poppy
+red_flower	1	1		64	Blue Orchid
+red_flower	2	1		64	Allium
+red_flower	3	1		64	Azure Bluet
+red_flower	4	1		64	Red Tulip
+red_flower	5	1		64	Orange Tulip
+red_flower	6	1		64	White Tulip
+red_flower	7	1		64	Pink Tulip
+red_flower	8	1		64	Oxeye Daisy
+red_glazed_terracotta	0	1139		64	Red Glazed Terracotta
+red_mushroom	0	1		64	Red Mushroom
+red_mushroom_block	0	1		64	Red Mushroom Block
+red_nether_brick	0	510		64	Red Nether Brick
+red_sandstone	0	1		64	Red Sandstone
+red_sandstone	1	1		64	Chiseled Red Sandstone
+red_sandstone	2	1		64	Smooth Red Sandstone
+red_sandstone_stairs	0	1		64	Red Sandstone Stairs
+red_shulker_box	0	819		1	Red Shulker Box
+redstone	0	1		64	Redstone
+redstone_block	0	1		64	Block of Redstone
+redstone_lamp	0	1		64	Redstone Lamp
+redstone_ore	0	1		64	Redstone Ore
+redstone_torch	0	1		64	Redstone Torch
+reeds	0	1		64	Sugar Canes
+repeater	0	1		64	Redstone Repeater
+repeating_command_block	0	169		64	Repeating Command Block
+rotten_flesh	0	1		64	Rotten Flesh
+saddle	0	1		1	Saddle
+sand	0	1		64	Sand
+sand	1	1		64	Red Sand
+sandstone	0	1		64	Sandstone
+sandstone	1	1		64	Chiseled Sandstone
+sandstone	2	1		64	Smooth Sandstone
+sandstone_stairs	0	1		64	Sandstone Stairs
+sapling	0	1		64	Oak Sapling
+sapling	1	1		64	Spruce Sapling
+sapling	2	1		64	Birch Sapling
+sapling	3	1		64	Jungle Sapling
+sapling	4	1		64	Acacia Sapling
+sapling	5	1		64	Dark Oak Sapling
+sea_lantern	0	1		64	Sea Lantern
+shears	0	1		1	Shears
+shield	0	169		1	Shield
+shulker_shell	0	819		64	Shulker Shell
+sign	0	1		16	Sign
+silver_glazed_terracotta	0	1139		64	Light Gray Glazed Terracotta
+silver_shulker_box	0	819		1	Light Gray Shulker Box
+skull	0	1		64	Skeleton Skull
+skull	1	1		64	Wither Skeleton Skull
+skull	2	1		64	Zombie Head
+skull	3	1		64	Player Head
+skull	4	1		64	Creeper Head
+slime	0	1		64	Slime Block
+slime_ball	0	1		64	Slimeball
+snow	0	1		64	Snow Block
+snow_layer	0	1		64	Snow Layer
+snowball	0	1		16	Snowball
+soul_sand	0	1		64	Soul Sand
+speckled_melon	0	1		64	Glistering Melon
+spectral_arrow	0	169		64	Spectral Arrow
+spider_eye	0	1		64	Spider Eye
+splash_potion	0	169		1	Splash Potion
+sponge	0	1		64	Sponge
+sponge	1	1		64	Wet Sponge
+spruce_boat	0	169		1	Spruce Boat
+spruce_door	0	1		64	Spruce Door
+spruce_fence	0	1		64	Spruce Fence
+spruce_fence_gate	0	1		64	Spruce Fence Gate
+spruce_stairs	0	1		64	Spruce Wood Stairs
+stained_glass	0	1		64	White Stained Glass
+stained_glass	1	1		64	Orange Stained Glass
+stained_glass	2	1		64	Magenta Stained Glass
+stained_glass	3	1		64	Light Blue Stained Glass
+stained_glass	4	1		64	Yellow Stained Glass
+stained_glass	5	1		64	Lime Stained Glass
+stained_glass	6	1		64	Pink Stained Glass
+stained_glass	7	1		64	Gray Stained Glass
+stained_glass	8	1		64	Light Gray Stained Glass
+stained_glass	9	1		64	Cyan Stained Glass
+stained_glass	10	1		64	Purple Stained Glass
+stained_glass	11	1		64	Blue Stained Glass
+stained_glass	12	1		64	Brown Stained Glass
+stained_glass	13	1		64	Green Stained Glass
+stained_glass	14	1		64	Red Stained Glass
+stained_glass	15	1		64	Black Stained Glass
+stained_glass_pane	0	1		64	White Stained Glass Pane
+stained_glass_pane	1	1		64	Orange Stained Glass Pane
+stained_glass_pane	2	1		64	Magenta Stained Glass Pane
+stained_glass_pane	3	1		64	Light Blue Stained Glass Pane
+stained_glass_pane	4	1		64	Yellow Stained Glass Pane
+stained_glass_pane	5	1		64	Lime Stained Glass Pane
+stained_glass_pane	6	1		64	Pink Stained Glass Pane
+stained_glass_pane	7	1		64	Gray Stained Glass Pane
+stained_glass_pane	8	1		64	Light Gray Stained Glass Pane
+stained_glass_pane	9	1		64	Cyan Stained Glass Pane
+stained_glass_pane	10	1		64	Purple Stained Glass Pane
+stained_glass_pane	11	1		64	Blue Stained Glass Pane
+stained_glass_pane	12	1		64	Brown Stained Glass Pane
+stained_glass_pane	13	1		64	Green Stained Glass Pane
+stained_glass_pane	14	1		64	Red Stained Glass Pane
+stained_glass_pane	15	1		64	Black Stained Glass Pane
+stained_hardened_clay	0	1		64	White Stained Clay
+stained_hardened_clay	1	1		64	Orange Stained Clay
+stained_hardened_clay	2	1		64	Magenta Stained Clay
+stained_hardened_clay	3	1		64	Light Blue Stained Clay
+stained_hardened_clay	4	1		64	Yellow Stained Clay
+stained_hardened_clay	5	1		64	Lime Stained Clay
+stained_hardened_clay	6	1		64	Pink Stained Clay
+stained_hardened_clay	7	1		64	Gray Stained Clay
+stained_hardened_clay	8	1		64	Light Gray Stained Clay
+stained_hardened_clay	9	1		64	Cyan Stained Clay
+stained_hardened_clay	10	1		64	Purple Stained Clay
+stained_hardened_clay	11	1		64	Blue Stained Clay
+stained_hardened_clay	12	1		64	Brown Stained Clay
+stained_hardened_clay	13	1		64	Green Stained Clay
+stained_hardened_clay	14	1		64	Red Stained Clay
+stained_hardened_clay	15	1		64	Black Stained Clay
+stick	0	1		64	Stick
+sticky_piston	0	1		64	Sticky Piston
+stone	0	1		64	Stone
+stone	1	1		64	Granite
+stone	2	1		64	Polished Granite
+stone	3	1		64	Diorite
+stone	4	1		64	Polished Diorite
+stone	5	1		64	Andesite
+stone	6	1		64	Polished Andesite
+stone_axe	0	1		1	Stone Axe
+stone_brick_stairs	0	1		64	Stone Brick Stairs
+stone_button	0	1		64	Stone Button
+stone_hoe	0	1		1	Stone Hoe
+stone_pickaxe	0	1		1	Stone Pickaxe
+stone_pressure_plate	0	1		64	Stone Pressure Plate
+stone_shovel	0	1		1	Stone Shovel
+stone_slab	0	1		64	Stone Slab
+stone_slab	1	1		64	Sandstone Slab
+stone_slab	2	1		64	Wooden Slab
+stone_slab	3	1		64	Cobblestone Slab
+stone_slab	4	1		64	Brick Slab
+stone_slab	5	1		64	Stone Brick Slab
+stone_slab	6	1		64	Nether Brick Slab
+stone_slab	7	1		64	Quartz Slab
+stone_slab2	0	1		64	Red Sandstone Slab
+stone_stairs	0	1		64	Cobblestone Stairs
+stone_sword	0	1		1	Stone Sword
+stonebrick	0	1		64	Stone Bricks
+stonebrick	1	1		64	Mossy Stone Bricks
+stonebrick	2	1		64	Cracked Stone Bricks
+stonebrick	3	1		64	Chiseled Stone Bricks
+string	0	1		64	String
+structure_block	0	510		64	Structure Block
+sugar	0	1		64	Sugar
+tallgrass	0	1		64	Shrub
+tallgrass	1	1		64	Grass
+tallgrass	2	1		64	Fern
+tipped_arrow	0	169		64	Tipped Arrow
+tnt	0	1		64	TNT
+tnt_minecart	0	1		1	Minecart with TNT
+torch	0	1		64	Torch
+totem_of_undying	0	819		1	Totem of Undying
+trapdoor	0	1		64	Wooden Trapdoor
+trapped_chest	0	1		64	Trapped Chest
+tripwire_hook	0	1		64	Tripwire Hook
+vine	0	1		64	Vines
+water_bucket	0	1		1	Water Bucket
+waterlily	0	1		64	Lily Pad
+web	0	1		64	Cobweb
+wheat	0	1		64	Wheat
+wheat_seeds	0	1		64	Wheat Seeds
+white_glazed_terracotta	0	1139		64	White Glazed Terracotta
+white_shulker_box	0	819		1	White Shulker Box
+wooden_axe	0	1		1	Wooden Axe
+wooden_button	0	1		64	Wooden Button
+wooden_door	0	1		64	Oak Door
+wooden_hoe	0	1		1	Wooden Hoe
+wooden_pickaxe	0	1		1	Wooden Pickaxe
+wooden_pressure_plate	0	1		64	Wooden Pressure Plate
+wooden_shovel	0	1		1	Wooden Shovel
+wooden_slab	0	1		64	Oak Wood Slab
+wooden_slab	1	1		64	Spruce Wood Slab
+wooden_slab	2	1		64	Birch Wood Slab
+wooden_slab	3	1		64	Jungle Wood Slab
+wooden_slab	4	1		64	Acacia Wood Slab
+wooden_slab	5	1		64	Dark Oak Wood Slab
+wooden_sword	0	1		1	Wooden Sword
+wool	0	1		64	White Wool
+wool	1	1		64	Orange Wool
+wool	2	1		64	Magenta Wool
+wool	3	1		64	Light Blue Wool
+wool	4	1		64	Yellow Wool
+wool	5	1		64	Lime Wool
+wool	6	1		64	Pink Wool
+wool	7	1		64	Gray Wool
+wool	8	1		64	Light Gray Wool
+wool	9	1		64	Cyan Wool
+wool	10	1		64	Purple Wool
+wool	11	1		64	Blue Wool
+wool	12	1		64	Brown Wool
+wool	13	1		64	Green Wool
+wool	14	1		64	Red Wool
+wool	15	1		64	Black Wool
+writable_book	0	1		1	Book and Quill
+yellow_flower	0	1		64	Dandelion
+yellow_glazed_terracotta	0	1139		64	Yellow Glazed Terracotta
+yellow_shulker_box	0	819		1	Yellow Shulker Box

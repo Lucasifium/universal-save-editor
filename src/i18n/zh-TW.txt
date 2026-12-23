@@ -2918,10 +2918,700 @@ Familiar experience
 = 使魔經驗
 
 TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experience, the health, aura and sand upgrades you found, your items and gear, and what your orbs have learned. Close the game first.
-= Saved Games\\Timespinner\\Timespinner\\AllPlayers 中的 TSSave.sav。金錢、經驗、找到的生命、靈氣和沙漏強化，物品與裝備，以及法球的經驗。請先關閉遊戲。
+= Saved Games\Timespinner\Timespinner\AllPlayers 中的 TSSave.sav。金錢、經驗、找到的生命、靈氣和沙漏強化，物品與裝備，以及法球的經驗。請先關閉遊戲。
 
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 勾選後儲存，露娜伊斯便會擁有它。只列出你還沒有的東西，法術和戒指需要先有對應的法球。物品和裝備從一件開始。門禁卡和劇情物品不在此列。
+
+# src/game_ui/src/game_ui/worldbox.rs, ftl.rs
+
+Age of Ash
+= 灰燼時代
+
+Age of Chaos
+= 混沌時代
+
+Age of Dark
+= 黑暗時代
+
+Age of Despair
+= 絕望時代
+
+Age of Hope
+= 希望時代
+
+Age of Ice
+= 冰封時代
+
+Age of Moon
+= 月亮時代
+
+Age of Sun
+= 太陽時代
+
+Age of Tears
+= 淚水時代
+
+Age of Wonders
+= 奇蹟時代
+
+Ages the world goes through
+= 世界會經歷的時代
+
+Angry villagers
+= 憤怒的村民
+
+Animals have babies
+= 動物會生育
+
+Animals spawn
+= 動物會出現
+
+Artillery
+= 火炮系統
+
+At most 100 villagers per village
+= 每個村莊最多 100 名村民
+
+Backup battery
+= 備用電池
+
+Biome overgrowth
+= 生物群系擴張
+
+Border stealing
+= 蠶食邊境
+
+Calendar
+= 日曆
+
+Cloaking
+= 隱形系統
+
+Clone bay
+= 克隆艙
+
+Combat kills
+= 戰鬥擊殺
+
+Crew member
+= 船員
+
+Crew records
+= 船員記錄
+
+Crew teleporter
+= 船員傳送器
+
+Door system
+= 艙門系統
+
+Drone control
+= 無人機控制
+
+Engines
+= 引擎
+
+Erosion
+= 侵蝕
+
+Gives every crew member both masteries of all six skills.
+= 讓每名船員的六項技能都達到兩級精通。
+
+Grass grows
+= 草地生長
+
+Jumps survived
+= 存活躍遷次數
+
+Kingdom expansion
+= 王國擴張
+
+Lava never cools
+= 熔岩永不冷卻
+
+Medbay
+= 醫療艙
+
+Mental skill points
+= 精神技能點
+
+Mind control
+= 心靈控制
+
+Minerals grow
+= 礦物生長
+
+Most beacons explored
+= 單局最多探索信標
+
+Most crew hired
+= 單局最多僱傭船員
+
+Most scrap collected
+= 單局最多收集廢料
+
+Most ships defeated
+= 單局最多擊敗飛船
+
+Natural disasters
+= 自然災害
+
+Nature skill points
+= 自然技能點
+
+Old age
+= 衰老死亡
+
+Other disasters
+= 其他災難
+
+Peaceful monsters
+= 和平的怪物
+
+Physical skill points
+= 體力技能點
+
+Piloted evasions
+= 駕駛閃避次數
+
+Random seeds
+= 隨機種子
+
+Reactor
+= 反應堆
+
+Reactor and systems
+= 反應堆與系統
+
+Rebellions
+= 叛亂
+
+Repair skill
+= 維修技能
+
+Reputation progress
+= 聲望進度
+
+Sensors
+= 感測器
+
+Tavern name
+= 酒館名稱
+
+This creature has no traits.
+= 該生物沒有特質。
+
+Total beacons explored
+= 累計探索信標
+
+Total crew hired
+= 累計僱傭船員
+
+Total scrap collected
+= 累計收集廢料
+
+Total ships defeated
+= 累計擊敗飛船
+
+Tumor creep never stops
+= 腫瘤蔓延永不停止
+
+Type A
+= A 型
+
+Type B
+= B 型
+
+Type C
+= C 型
+
+Unlock every ship
+= 解鎖所有飛船
+
+Unlocks every ship with all its layouts.
+= 解鎖所有飛船及其全部佈局。
+
+Vegetation spreads
+= 植被蔓延
+
+Village storage
+= 村莊倉庫
+
+Villagers have babies
+= 村民會生育
+
+Villages raise armies
+= 村莊會組建軍隊
+
+Weapon control
+= 武器控制
+
+World laws
+= 世界法則
+
+A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger, ruler stats and traits, the world laws and ages, and what every village has stored.
+= AppData\LocalLow\mkarpenko\WorldBox\saves\saveN 中的 map.wbox（zlib 壓縮的 JSON，解壓後再壓縮）。每個單位的等級、經驗、生命、飢餓、統治屬性和特質，世界法則和時代，以及每個村莊的儲備。
+
+Game screen: every unit's level, experience, health, hunger and ruler stats (diplomacy, intelligence, stewardship, warfare) and traits, the world laws and ages, and every village's stored resources. The map.wbox is unpacked and packed again on save
+= 遊戲介面：每個單位的等級、經驗、生命、飢餓、統治屬性（外交、智力、管理、戰爭）和特質，世界法則和時代，以及每個村莊儲存的資源。儲存時 map.wbox 會解壓後再壓縮
+
+Game screen: money (in copper), your name and the tavern's, reputation, skill points, the calendar, the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes
+= 遊戲介面：金錢（以銅幣計）、你和酒館的名字、聲望、技能點、日曆、製作間、大廳和酒窖的升級，以及按物品編號列出的揹包和快捷欄及其堆疊數量
+
+Game screens: scrap, fuel, missiles, drone parts and hull, the reactor and the level of every system, the run's difficulty, sector and counters, and each crew member's health, skills and records, from continue.sav; the ships and layouts unlocked, lifetime statistics and crew records, from ae_prof.sav
+= 遊戲介面：來自 continue.sav 的廢料、燃料、導彈、無人機零件和船體，反應堆和各系統等級，本局的難度、星區和各項計數，以及每名船員的生命、技能和記錄；來自 ae_prof.sav 的已解鎖飛船和佈局、累計統計和船員記錄
+
+SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 copper = 1 silver, 100 silver = 1 gold). Items are shown by their game id. Close the game first.
+= SaveFile-<日>-<月>-<年>-<時間>.save。金錢以銅幣計（100 銅 = 1 銀，100 銀 = 1 金）。物品以遊戲內編號顯示。請先關閉遊戲。
+
+ae_prof.sav from Documents\\My Games\\FasterThanLight: the ships and layouts you have unlocked, your lifetime statistics and the crew records. A ship's second layout (Type B) opens with two of its achievements, which are added to the profile. Close the game first.
+= Documents\My Games\FasterThanLight 中的 ae_prof.sav：已解鎖的飛船和佈局、累計統計和船員記錄。飛船的第二種佈局（B 型）需要該船的兩項成就，這些成就會加入檔案。請先關閉遊戲。
+
+continue.sav from Documents\\My Games\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, the reactor and systems, and each crew member's health, skills and records. A system can't go below the bars it has switched on. Close the game first.
+= Documents\My Games\FasterThanLight 中的 continue.sav（進行中的一局）。飛船的廢料、燃料、導彈、無人機零件和船體，本局的難度、星區和各項計數，反應堆和各系統，以及每名船員的生命、技能和記錄。系統等級不能低於已啟用的格數。請先關閉遊戲。
+
+# src/game_ui/src/game_ui/space.rs, spire2.rs, workshop.rs
+
+A count stops at the room left in that storage: 50 in a small one, 250 in a large one.
+= 數量以該倉庫的剩餘空間為限：小型 50，大型 250。
+
+Administration building
+= 行政大樓
+
+Astronaut complex
+= 航天員中心
+
+Badass
+= 硬漢
+
+Bring back lost kerbals
+= 找回失去的坎巴拉人
+
+Courage (0 to 1)
+= 勇氣（0 到 1）
+
+Extra experience
+= 額外經驗
+
+Fills in the tips and the daily routines of every house, as if you had bought or watched them all.
+= 補全每棟房屋的情報和作息，如同你已全部購買或觀察過。
+
+Gives every kerbal enough experience for five stars.
+= 給每個坎巴拉人足夠升到五星的經驗。
+
+Kerbals who died or went missing wait at the astronaut complex again.
+= 死亡或失蹤的坎巴拉人會重新在航天員中心待命。
+
+Launch pad
+= 發射臺
+
+Learn everything about the houses
+= 掌握所有房屋情報
+
+Mission control
+= 任務控制中心
+
+Puts back up everything that was knocked down at the Space Center.
+= 重建航天中心裡被撞毀的一切。
+
+Raises every building to its third and last level.
+= 將每座建築升到第三級，也就是最高階。
+
+Repair every building
+= 修復所有建築
+
+Runway
+= 跑道
+
+Space Center
+= 航天中心
+
+Spaceplane hangar
+= 空天飛機機庫
+
+Stars come at 2, 8, 16, 32 and 64 experience. Extra experience counts on top of what a kerbal earned in flight.
+= 經驗達到 2、8、16、32 和 64 時各得一星。額外經驗會加在飛行所得經驗之上。
+
+Stupidity (0 to 1)
+= 愚蠢（0 到 1）
+
+Times crafted
+= 製作次數
+
+Tracking station
+= 追蹤站
+
+Train the whole crew
+= 訓練全體船員
+
+Unlocks every level of every skill without spending skill points.
+= 無需消耗技能點，解鎖每項技能的所有等級。
+
+Upgrade every building
+= 升級所有建築
+
+Vehicle assembly building
+= 載具裝配大樓
+
+current_run.save from the game's profile folder: the run you can continue. Gold, HP, your deck, relics and potions. Close the game first.
+= 遊戲檔案資料夾中的 current_run.save，即可以繼續的那一局。金幣、生命、牌組、遺物和藥水。請先關閉遊戲。
+
+Administration
+= 行政
+
+Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, your blueprints, and the items in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot)
+= 遊戲介面：Terra 代幣、每顆星球的地球化數值、氧氣、口渴和生命值、遊戲設定、藍圖，以及揹包物品（附帶製作材料最大化按鈕，用來填滿空格，因為每件物品佔一格）
+
+Game screen: caps, food, power, water, Stimpaks, RadAway, Nuka-Cola Quantum and the boxes to open, the weapons, outfits and junk in storage, crafting recipes, and every dweller's gear, level, happiness, health, radiation and S.P.E.C.I.A.L. Decrypted and encrypted again on save
+= 遊戲介面：瓶蓋、食物、電力、水、治療針、消輻寧、量子核子可樂和待開的箱子，倉庫中的武器、服裝和廢品，製作配方，以及每位居民的裝備、等級、幸福度、生命值、輻射和 S.P.E.C.I.A.L.。先解密，儲存時再重新加密
+
+Game screen: career money, BeamXP, skills and reputation from playerAttributes.json; vehicles open by name in the Tree. Written from the game's own Lua source
+= 遊戲介面：playerAttributes.json 中的生涯資金、BeamXP、技能和聲望；載具可在樹中按名稱開啟。根據遊戲自帶的 Lua 原始碼編寫
+
+Game screen: cash, kudos, rent and bills, and the condition of your parts
+= 遊戲介面：現金、聲譽、租金和賬單，以及零件的狀態
+
+Game screen: money (both copies kept equal), the perks and unused points of each skill and statistics. Plain JSON
+= 遊戲介面：金錢（兩處數值保持一致）、每項技能的專長和未用點數，以及統計資料。純 JSON
+
+Game screen: money, level and experience, from the profile's GlobalData.dat, and the garage and skill upgrades from upgrades.dat (.NET BinaryFormatter files, read and written in place)
+= 遊戲介面：檔案 GlobalData.dat 中的金錢、等級和經驗，以及 upgrades.dat 中的車庫和技能升級（.NET BinaryFormatter 檔案，原位讀寫）
+
+Game screen: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses, the skill and garage upgrades, and the condition, mileage and number plates of your cars
+= 遊戲介面：金錢、等級、經驗和廢料，檔案的名稱、遊戲時間和難度，已解鎖的停車樓層、穀倉和倉庫，技能和車庫升級，以及車輛的狀態、里程和車牌
+
+Game screen: money, quest points, the tavern's name, the skills, mood, level and salary of staff and guards, and the barrels and crates. Plain JSON
+= 遊戲介面：金錢、任務點數、酒館名稱，員工和守衛的技能、心情、等級和工資，以及酒桶和木箱。純 JSON
+
+Game screen: money, rank, experience, the statistics, the difficulty factors, the trucks in the warehouse, and the garages, watchtowers and hidden upgrades of every map. The save is JSON followed by a NUL byte, kept as it is
+= 遊戲介面：金錢、等級、經驗、統計資料、難度係數、倉庫中的卡車，以及每張地圖的車庫、瞭望塔和隱藏升級。存檔是末尾帶 NUL 位元組的 JSON，該位元組保持原樣
+
+Game screen: money, store level and points, the store upgrade and storage levels, equipment, bills, totals and the day. Easy Save 3 data
+= 遊戲介面：金錢、商店等級和點數、店面擴建和倉庫等級、裝置、賬單、總計和天數。Easy Save 3 資料
+
+Game screen: cash, level, experience, skill points, skills, what you know about each house and hard mode. Plain JSON
+= 遊戲介面：現金、等級、經驗、技能點、技能、你對每棟房屋的瞭解以及困難模式。純 JSON
+
+Game screen: credits, the day and time, the difficulty options, a table of each ship's crew (health, food, rest, comfort, mood, the four attributes and the skill levels) and the items in each ship's storage
+= 遊戲介面：信用點、日期和時間、難度選項、每艘飛船的船員表（生命、食物、休息、舒適、心情、四項屬性和技能等級），以及每艘飛船倉庫中的物品
+
+Game screen: health, food, water, sleep, the five skills, crafting recipes and the day count
+= 遊戲介面：生命、食物、水分、睡眠、五項技能、製作配方和天數
+
+Game screens: the run in progress (gold, HP, deck, relics and potions, from current_run.save), and each character's Ascension, wins, losses, win streaks and play time with the compendium's cards, relics, potions and events (from progress.save)
+= 遊戲介面：進行中的一局（來自 current_run.save 的金幣、生命、牌組、遺物和藥水），以及每個角色的進階、勝負、連勝和遊戲時間，還有圖鑑中的卡牌、遺物、藥水和事件（來自 progress.save）
+
+# src/game_ui/workshop.rs
+
+A save .json from AppData\\LocalLow\\Untitled Studio\\Tavern Master. Gold, quest points, the tavern's name, your staff and guards, and the barrels and crates. Close the game first.
+= AppData\LocalLow\Untitled Studio\Tavern Master 中的 .json 存檔。金幣、任務點數、酒館名稱、員工和守衛，以及酒桶和食材箱。請先關閉遊戲。
+
+AI racing
+= AI 競速
+
+Adds every weapon and outfit recipe you don't have yet.
+= 新增你還沒有的全部武器和服裝配方。
+
+Baseball bat
+= 棒球棍
+
+Better repair chance
+= 提高修理成功率
+
+Bigger hammer
+= 更大的錘子
+
+Bought for the store
+= 已為商店購買
+
+Boxes to open
+= 待開啟的盒子
+
+Bricklayer
+= 砌磚工
+
+Build enough storage rooms for what you add. While storage is over its limit, new finds can't be collected.
+= 請為新增的物品建造足夠的儲藏室。儲藏超出上限時，無法收取新找到的物品。
+
+Car
+= 汽車
+
+Car lifts
+= 舉升機
+
+Checkouts done
+= 已完成結賬
+
+Clean and fix every part
+= 清潔並修好所有配件
+
+Cleaning
+= 清潔
+
+Closed
+= 未開放
+
+Collect
+= 收集
+
+Collect every upgrade
+= 收集全部升級件
+
+Compression tester
+= 氣缸壓力錶
+
+Crafting still needs the junk and the right workshop level.
+= 製作仍需要垃圾材料和相應等級的工坊。
+
+Crate
+= 板條箱
+
+Demolition
+= 拆除
+
+Design
+= 設計
+
+Designer
+= 設計師
+
+Dirt cleaned
+= 已清理汙漬
+
+Dweller
+= 居民
+
+Dwellers' weapons and outfits
+= 居民的武器和服裝
+
+Electronic multimeter
+= 電子萬用表
+
+Every part and panel goes to 100%, stuck bolts come loose and the fluids are fresh and full.
+= 所有零件和車身面板恢復到 100%，卡死的螺栓會鬆開，油液換新並加滿。
+
+Every part in your PCs and your inventory works again and is free of dust. Customers' broken parts are left for the job.
+= 你的電腦和庫存中的所有配件都會恢復正常併除塵。客戶的故障配件會保留，供委託使用。
+
+Every part in your inventory goes to 100%.
+= 庫存中的所有零件恢復到 100%。
+
+Fast hands
+= 快手
+
+Faster bolts
+= 更快擰螺栓
+
+Faster examining
+= 更快檢查
+
+Faster orders
+= 更快的訂單
+
+Faster part removal
+= 更快拆卸零件
+
+Faster walking
+= 更快行走
+
+Fill every barrel and crate
+= 裝滿所有酒桶和食材箱
+
+Fills each barrel and crate you own to what it holds.
+= 將你擁有的每個酒桶和食材箱裝滿。
+
+Fitter
+= 安裝工
+
+Fixer
+= 修補工
+
+Fuel pressure tester
+= 燃油壓力錶
+
+Garage
+= 車庫
+
+Garage upgrades
+= 車庫升級
+
+Good sense
+= 敏銳感覺
+
+Guards
+= 守衛
+
+Haggling
+= 討價還價
+
+Handyman
+= 雜工
+
+Higher payment
+= 更高報酬
+
+Larvae and eggs
+= 幼蟲和卵
+
+Late fee
+= 滯納金
+
+Litter picked up
+= 已拾取垃圾
+
+Long reach
+= 遠距離
+
+Marks every upgrade hidden on the maps as collected.
+= 將地圖上隱藏的所有升級件標記為已收集。
+
+Marks every watchtower as found, which uncovers the map around it.
+= 將所有瞭望塔標記為已發現，並揭開周圍的地圖。
+
+Max every perk
+= 所有特長升滿
+
+Mileage
+= 里程
+
+Mother-in-law's eye
+= 婆婆的眼光
+
+Mr. Handy boxes
+= 巧手先生盒
+
+Number plate (front)
+= 車牌（前）
+
+Number plate (rear)
+= 車牌（後）
+
+OBD scanner
+= OBD 診斷儀
+
+Online orders done
+= 已完成網上訂單
+
+Online orders failed
+= 失敗的網上訂單
+
+Open every garage
+= 開放所有車庫
+
+Opens the garage of every map that has one.
+= 開放每張地圖上的車庫（如果有）。
+
+Paint more
+= 多刷一些
+
+Painting base
+= 粉刷基礎
+
+Parking
+= 停車場
+
+Plasterer
+= 抹灰工
+
+PlayerProgress.dat from Empyrean\\House Flipper Game\\Profiles\\Profile N in AppData\\LocalLow. Money, perks and the statistics. Close the game first.
+= AppData\LocalLow 下 Empyrean\House Flipper Game\Profiles\Profile N 中的 PlayerProgress.dat。金錢、特長和統計。請先關閉遊戲。
+
+Quick
+= 迅速
+
+Raises every perk to its third and last step.
+= 將每個特長升到第三級，也就是最高階。
+
+Raises every skill to that person's own limit, and their mood to 100.
+= 將每項技能提升到該員工自己的上限，心情提升到 100。
+
+Rent
+= 租金
+
+Reveal
+= 揭開
+
+Reveal every watchtower
+= 揭開所有瞭望塔
+
+SaveFile.es3 from AppData\\LocalLow\\Nokta Games\\Supermarket Simulator (the other .es3 files there are backups). Your money, the store level and points, store upgrades and helpers, unpaid bills and the day. Close the game first.
+= AppData\LocalLow\Nokta Games\Supermarket Simulator 中的 SaveFile.es3（其他 .es3 檔案是備份）。金錢、商店等級和點數、商店升級和輔助裝置、未付賬單和天數。請先關閉遊戲。
+
+Shop
+= 商店
+
+Shop name
+= 商店名稱
+
+Staff (beach tavern)
+= 員工（海灘酒館）
+
+Staff (winter tavern)
+= 員工（冬季酒館）
+
+Storage room
+= 倉庫
+
+Strong back
+= 結實的後背
+
+Tablet
+= 平板電腦
+
+Terra tokens, terraformation levels, your gauges, the game settings, your blueprints and the items in your backpack. Every item takes one backpack slot, so a count can't go past the free slots. Close the game before saving.
+= 泰拉代幣、地球化數值、你的狀態、遊戲設定、藍圖和揹包物品。每件物品佔一個揹包格，因此數量不能超過空格數。儲存前請先關閉遊戲。
+
+Test path
+= 檢測線
+
+The new piece takes the place of the old one, which doesn't go back to storage.
+= 新裝備會替換舊裝備，舊裝備不會回到倉庫。
+
+There is nothing left to change.
+= 沒有可更改的內容了。
+
+Tiler
+= 鋪磚工
+
+Train the whole staff
+= 培訓全體員工
+
+Tyre tread gauge
+= 胎紋深度計
+
+Unlocks the blueprints on this list, as if you had found a microchip for each.
+= 解鎖此列表中的藍圖，如同你為每個藍圖都找到了微晶片。
+
+Unpaid bills
+= 未付賬單
+
+Unpaid rent
+= 未付租金
+
+Utility bill
+= 水電費
+
+Vegetable stall
+= 蔬菜攤
+
+Watchtowers
+= 瞭望塔
+
+Windows cleaned
+= 已擦窗戶
+
+career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one).
+= 生涯存檔槽最新自動存檔資料夾中的 career/playerAttributes.json（遊戲會讀取輪換自動存檔中最新的一個，請編輯那一個）。
+
+upgrades.dat from a profile folder (profile0 …) of the game's Saves folder: the garage and skill upgrades. Money and level are in GlobalData.dat beside it. Close the game first.
+= 遊戲 Saves 資料夾中某個檔案資料夾（profile0 …）裡的 upgrades.dat：車庫和技能升級。金錢和等級在旁邊的 GlobalData.dat 中。請先關閉遊戲。
+
+{0} (customer's)
+= {0}（客戶的）
+
+{0} held
+= 持有 {0}
 
 # data/games/peglin.toml
 
@@ -2942,9 +3632,6 @@ Pegs hit
 
 Most pegs hit in one turn
 = 單回合擊中最多釘子
-
-Coins earned
-= 獲得的金幣
 
 Shots taken
 = 發射次數
@@ -3456,13 +4143,13 @@ Gear you add early lets you into places the story opens later. Shop upgrades are
 = 提前加入的裝備能讓你進入劇情後期才開放的地方。商店升級需在遊戲中用碎片購買。
 
 SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's Time Shards, gear, play time, deaths and New Game Plus. Close the game first.
-= %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger 中的 SaveGame.txt（每個字元都經過加密，解開後會重新加密）。每個存檔位的時間碎片、裝備、遊戲時間、死亡次數和新遊戲+。請先關閉遊戲。
+= %USERPROFILE%\AppData\LocalLow\Sabotage Studio\The Messenger 中的 SaveGame.txt（每個字元都經過加密，解開後會重新加密）。每個存檔位的時間碎片、裝備、遊戲時間、死亡次數和新遊戲+。請先關閉遊戲。
 
 Game screen: each save slot's Time Shards, gear, play time, deaths and New Game Plus count
 = 遊戲畫面：每個存檔位的時間碎片、裝備、遊戲時間、死亡次數和新遊戲+次數
 
 GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics. Close the game first.
-= AppData\\LocalLow\\Contingent99\\Wizard of Legend 中的 GameData.gd（.NET BinaryFormatter，原位讀寫）。混沌寶石、遊戲時間、服裝、奧術和遺物。請先關閉遊戲。
+= AppData\LocalLow\Contingent99\Wizard of Legend 中的 GameData.gd（.NET BinaryFormatter，原位讀寫）。混沌寶石、遊戲時間、服裝、奧術和遺物。請先關閉遊戲。
 
 Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock
 = 遊戲畫面：混沌寶石、遊戲時間、服裝，以及可解鎖的全部奧術、招牌奧術和遺物
@@ -5783,9 +6470,6 @@ Armor durability
 
 Bad reputation
 = 負面聲望
-
-Blacksmithing
-= 鍛造
 
 Blue coins
 = 藍色硬幣
@@ -8119,7 +8803,7 @@ Talent
 = 天賦
 
 Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, changed in place). Gold, ore and aether, the current heir and the house rules. Close the game first.
-= Player.rc2dat，位於 AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves （.NET BinaryFormatter，原位修改）。金幣、礦石和乙太，目前的繼承人以及自訂規則。請先關閉遊戲。
+= Player.rc2dat，位於 AppData\LocalLow\Cellar Door Games\Rogue Legacy 2\Saves （.NET BinaryFormatter，原位修改）。金幣、礦石和乙太，目前的繼承人以及自訂規則。請先關閉遊戲。
 
 # src/formats.rs
 
@@ -8873,9 +9557,6 @@ Goal
 Fishing journal
 = 釣魚圖鑑
 
-Caught
-= 捕獲數
-
 Record size (cm)
 = 最大尺寸（公分）
 
@@ -8975,9 +9656,6 @@ SaveGame.sav (or SaveGame_Checkpoint_StartOfDay.sav) from %LOCALAPPDATA%\Samson\
 Samson
 = 薩姆森
 
-Debt
-= 債務
-
 Painkillers
 = 止痛藥
 
@@ -9019,9 +9697,6 @@ Side 1's armies
 
 Kings
 = 國王
-
-Runs won
-= 獲勝局數
 
 Game modes
 = 遊戲模式
@@ -9706,9 +10381,6 @@ Keepers of Fire and Sky
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
 = 遊戲配置資料夾中的 progress.save（純 JSON）。每個角色的最高進階、勝場、敗場、連勝和遊戲時間，配置檔案的分數，以及圖鑑中顯示為已發現的卡牌、遺物、藥水和事件（勾選即可加入或移除）。
-
-Game screen: each character's highest and preferred Ascension, wins, losses, win streaks and play time, the profile's score, and the cards, relics, potions and events marked discovered in the compendium (tick to add or take out), from progress.save
-= 遊戲畫面：來自 progress.save 的每位角色的最高和偏好 Ascension、勝場、負場、連勝次數和遊戲時間，個人資料的得分，以及圖鑑中標記為已發現的卡牌、遺物、藥水和事件（勾選即可加入或移除）
 
 Discovered cards
 = 已發現的卡牌
@@ -10547,9 +11219,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = 來自 AppData\LocalLow\niceplay games\Potion Craft\SavesSteam 的 .pcsave（分為兩部分顯示：存檔名稱與天數，以及遊戲狀態）。編輯前請關閉遊戲。
 
-A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger and ruler stats, and the first village's stored resources.
-= 來自 AppData\LocalLow\mkarpenko\WorldBox\saves\saveN 的 map.wbox（zlib 壓縮的 JSON，會解壓並重新壓縮）。每個單位的等級、經驗、生命值、飢餓和統治者屬性，以及第一個村莊的庫存資源。
-
 A save_n.dat from %LOCALAPPDATA%\\HoloCure (base64 JSON, unpacked and packed again). HoloCoins and the level of each upgrade.
 = 來自 %LOCALAPPDATA%\HoloCure 的 save_n.dat（base64 JSON，會解碼並重新編碼）。HoloCoins 以及每項升級的等級。
 
@@ -10936,9 +11605,6 @@ Fans
 
 Fire rate
 = 射速
-
-First village: stored resources
-= 第一個村莊：庫存資源
 
 Food
 = 食物
@@ -11647,9 +12313,6 @@ CurrentPlayerSave.sav: the pilot's permanent progress. DNA fragments buy perks i
 
 LBAL.save (the run in progress). The save is one JSON object per line; each node of the run is shown under its path. Symbols and items are lists of names in the Tree.
 = LBAL.save（進行中的一局）。存檔每行一個 JSON 物件；這一局的每個節點都顯示在其路徑下。符號和物品是樹中的名稱清單。
-
-SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 copper = 1 silver, 100 silver = 1 gold). Items are shown by their game id.
-= SaveFile-<day>-<month>-<year>-<time>.save。金錢以銅幣計算（100 銅幣 = 1 銀幣，100 銀幣 = 1 金幣）。物品按遊戲內 ID 顯示。
 
 gameN.sav is a list of 1,000 values, one per line (stored as base64 text); the screen names the lines worked out by the Luna Nights save editor. Abilities and keys are owned when the value equals their line number (80 to 84, 90 to 94) and 0 when not.
 = gameN.sav 是包含 1000 個值的清單，每行一個（以 base64 文字儲存）；介面會標出 Luna Nights 存檔編輯器所推斷的行。當數值等於其行號（80 至 84、90 至 94）時表示擁有該能力或鑰匙，否則為 0。
@@ -12809,9 +13472,6 @@ Back up this save first…
 Backpack
 = 背包
 
-Backpack materials
-= 背包材料
-
 Backstabbing
 = 背刺
 
@@ -13693,15 +14353,6 @@ Courage
 
 Crabs collected
 = 已收集螃蟹
-
-Crafted outfits
-= 已製作服裝
-
-Crafted themes
-= 已製作主題
-
-Crafted weapons
-= 已製作武器
 
 Crafting
 = 製作
@@ -16602,9 +17253,6 @@ Moves, dream nail and travel
 
 Moxie XP
 = Moxie 經驗
-
-Mr. Handy
-= Mr. Handy
 
 Mr. Vile game
 = Mr. Vile 遊戲
@@ -20168,6 +20816,15 @@ Zora's flippers
 
 career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one). Each branch (the career's skill lines) keeps its own value, shown in the Tree tab.
 = 職業存檔槽中最新自動存檔資料夾內的career/playerAttributes.json（遊戲會載入輪換自動存檔中最新的一個，請編輯它）。每個分支（職業的技能線）各有自己的值，顯示在Tree標籤頁中。
+
+Zw Hiebwaffen
+= Zw Hiebwaffen
+
+Zw Schwerter
+= Zw Schwerter
+
+Zwergennase
+= Zwergennase
 
 carried
 = 攜帶中
@@ -24758,8 +25415,8 @@ Relics handed in
 Builder
 = 裝機師
 
-A save from Documents\\PCBS (save1.binary … or auto.binary; .NET BinaryFormatter, read and written in place). Cash, kudos and hard mode. Close the game first.
-= 來自 Documents\PCBS 的存檔(save1.binary … 或 auto.binary;.NET BinaryFormatter,就地讀寫)。現金、聲望點和困難模式。請先關閉遊戲。
+A save from Documents\\PCBS (save1.binary … or auto.binary). Cash, kudos, rent, the utility bill and the state of your parts. Close the game first.
+= 來自 Documents\PCBS 的存檔（save1.binary … 或 auto.binary）。現金、聲望點、租金、水電費和零件狀態。請先關閉遊戲。
 
 Kudos
 = 聲望點
@@ -25336,8 +25993,11 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = 選擇 (empty) 可移除你在此新增的物品。已裝備或在快捷欄中的物品無法更換，武器等級也會保持在其允許的範圍內。
 
-Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
-= 選擇 (empty) 可移除物品。已裝備或在快捷欄中的物品會保持不動，關鍵物品無法移除，武器等級也會保持在其允許的範圍內。
+Pick (empty) to remove an item. What's in a quick slot stays put, equipped gear can go once its equipment slot holds something else, key items can't be removed, and a weapon's level stays within what it can have.
+= 選擇 (empty) 可移除物品。快捷欄中的物品會保持不動，已裝備的物品在其裝備欄換成別的東西後即可移除，關鍵物品無法移除，武器等級也會保持在其允許的範圍內。
+
+Pick from what the character carries. Something you just added can be equipped after you save, and gear in storage has to be taken out in the game first.
+= 從角色攜帶的物品中選擇。剛加入的物品在儲存後才能裝備，存放在箱子裡的裝備需要先在遊戲中取出。
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = 選擇每隻 Djinni 由誰持有：裝備中、待命或無人持有。下次在 Djinn 選單中更換 Djinn 時，遊戲會根據裝備中的 Djinn 計算職業和 Psynergy，所以讀取存檔後請開啟 Djinn 選單並重新設定一隻。劇情贈送的 Djinn 不會在世界中標記為已收集：遊戲可能會再次提供。
@@ -30414,7 +31074,7 @@ Horsemen
 = 騎士
 
 SaveSlot_N.sav from %LOCALAPPDATA%\\THQ Nordic\\Darksiders Genesis\\Saved\\SaveGames\\user. Souls, coins, keys, potions and the shards and wrath of Strife and War. Close the game first.
-= 來自 %LOCALAPPDATA%\\THQ Nordic\\Darksiders Genesis\\Saved\\SaveGames\\user 的 SaveSlot_N.sav。靈魂、硬幣、鑰匙、藥水，以及鬥爭和戰爭的碎片與憤怒。請先關閉遊戲。
+= 來自 %LOCALAPPDATA%\THQ Nordic\Darksiders Genesis\Saved\SaveGames\user 的 SaveSlot_N.sav。靈魂、硬幣、鑰匙、藥水，以及鬥爭和戰爭的碎片與憤怒。請先關閉遊戲。
 
 Health potions
 = 生命藥水
@@ -30453,13 +31113,13 @@ Stash
 = 儲藏庫
 
 PlayerSave_N.sav from %LOCALAPPDATA%\\Towers\\Saved\\SaveGames\\<id>. The resources in the stash and the items in the bag. Close the game first.
-= 來自 %LOCALAPPDATA%\\Towers\\Saved\\SaveGames\\<id> 的 PlayerSave_N.sav。儲藏庫中的資源和背包中的物品。請先關閉遊戲。
+= 來自 %LOCALAPPDATA%\Towers\Saved\SaveGames\<id> 的 PlayerSave_N.sav。儲藏庫中的資源和背包中的物品。請先關閉遊戲。
 
 systemdata.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice\\Saved\\SaveGames\\<id>. Cash. Close the game first.
-= 來自 %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice\\Saved\\SaveGames\\<id> 的 systemdata.sav。現金。請先關閉遊戲。
+= 來自 %LOCALAPPDATA%\BANDAI NAMCO Entertainment\My Hero Ones Justice\Saved\SaveGames\<id> 的 systemdata.sav。現金。請先關閉遊戲。
 
 systemdata*.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice 2\\Saved\\SaveGames\\<id>. Hero coins. Close the game first.
-= 來自 %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice 2\\Saved\\SaveGames\\<id> 的 systemdata*.sav。英雄幣。請先關閉遊戲。
+= 來自 %LOCALAPPDATA%\BANDAI NAMCO Entertainment\My Hero Ones Justice 2\Saved\SaveGames\<id> 的 systemdata*.sav。英雄幣。請先關閉遊戲。
 
 Hero coins
 = 英雄幣
@@ -30468,7 +31128,7 @@ Clan
 = 氏族
 
 game_*.sav from %USERPROFILE%\\AppData\\LocalLow\\Games Farm s_r_o_\\Vikings_ Wolves of Midgard\\saves. Gold, iron, steel, blood and jotunjarn, the ores, secrets found and finished runs. Close the game first.
-= 來自 %USERPROFILE%\\AppData\\LocalLow\\Games Farm s_r_o_\\Vikings_ Wolves of Midgard\\saves 的 game_*.sav。金、鐵、鋼、鮮血和巨人鐵，礦石、已發現的秘密和通關次數。請先關閉遊戲。
+= 來自 %USERPROFILE%\AppData\LocalLow\Games Farm s_r_o_\Vikings_ Wolves of Midgard\saves 的 game_*.sav。金、鐵、鋼、鮮血和巨人鐵，礦石、已發現的秘密和通關次數。請先關閉遊戲。
 
 Steel
 = 鋼
@@ -30845,13 +31505,13 @@ Musou
 = 無雙
 
 SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each of the nine campaign slots in use; every encrypted block and its seed are handled.
-= Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata 中的 SAVEDATA.BIN。九個使用中的戰役存檔位各自的金幣和你擁有的材料；每個加密塊及其種子都會自動處理。
+= Documents\KoeiTecmo\WARRIORS ALL-STARS\Savedata 中的 SAVEDATA.BIN。九個使用中的戰役存檔位各自的金幣和你擁有的材料；每個加密塊及其種子都會自動處理。
 
 SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS OROCHI 3 Ultimate\\SAVEDATA. Growth Points, Gems, each officer's Health, Musou, Attack, Defense and Speed, and the weapon attribute orbs and crafting materials you own.
-= Documents\\KoeiTecmo\\WARRIORS OROCHI 3 Ultimate\\SAVEDATA 中的 SAVEDATA.BIN。成長點、寶石、每名武將的生命、無雙、攻擊、防禦和速度，以及你擁有的武器屬性寶珠和製作材料。
+= Documents\KoeiTecmo\WARRIORS OROCHI 3 Ultimate\SAVEDATA 中的 SAVEDATA.BIN。成長點、寶石、每名武將的生命、無雙、攻擊、防禦和速度，以及你擁有的武器屬性寶珠和製作材料。
 
 SAVEDATA00.BIN from Documents\\KoeiTecmo\\SAMURAI WARRIORS 5\\Savedata (made in My Castle). Gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the castle's lumber, mineral and fabric. Decrypted with your Steam account number.
-= Documents\\KoeiTecmo\\SAMURAI WARRIORS 5\\Savedata 中的 SAVEDATA00.BIN(在「我的城」中建立)。金幣、道場的儲備經驗、共享技能點和儲備武器熟練度，以及城堡的木材、礦石和布料。用你的Steam帳號編號解密。
+= Documents\KoeiTecmo\SAMURAI WARRIORS 5\Savedata 中的 SAVEDATA00.BIN(在「我的城」中建立)。金幣、道場的儲備經驗、共享技能點和儲備武器熟練度，以及城堡的木材、礦石和布料。用你的Steam帳號編號解密。
 
 Shared skill points
 = 共享技能點
@@ -30899,13 +31559,13 @@ Weapon attribute orbs (fusion materials you own)
 = 武器屬性寶珠(你擁有的融合材料)
 
 save.dat from Documents\\KOEI\\Samurai Warriors 2 (the original 2008 release). Money and the stored stats of each unlocked officer; the checksum is handled.
-= Documents\\KOEI\\Samurai Warriors 2 中的 save.dat(2008年原版)。金錢以及每名已解鎖武將儲存的能力值；總和檢查碼會自動處理。
+= Documents\KOEI\Samurai Warriors 2 中的 save.dat(2008年原版)。金錢以及每名已解鎖武將儲存的能力值；總和檢查碼會自動處理。
 
 save.dat from Documents\\KOEI\\Warriors OROCHI\\Savedata (the original 2008 release). The shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is handled.
-= Documents\\KOEI\\Warriors OROCHI\\Savedata 中的 save.dat(2008年原版)。共享的成長點，以及每名武將的生命、無雙、攻擊、防禦和速度；總和檢查碼會自動處理。
+= Documents\KOEI\Warriors OROCHI\Savedata 中的 save.dat(2008年原版)。共享的成長點，以及每名武將的生命、無雙、攻擊、防禦和速度；總和檢查碼會自動處理。
 
 save.dat from Documents\\KoeiTecmo\\Dynasty Warriors 7 DX\\Savedata. Gold and each officer's Health, Attack, Defense, Power, Speed and skill points; the stream cipher and word checksum are handled.
-= Documents\\KoeiTecmo\\Dynasty Warriors 7 DX\\Savedata 中的 save.dat。金幣，以及每名武將的生命、攻擊、防禦、力量、速度和技能點；流密碼和字總和檢查碼會自動處理。
+= Documents\KoeiTecmo\Dynasty Warriors 7 DX\Savedata 中的 save.dat。金幣，以及每名武將的生命、攻擊、防禦、力量、速度和技能點；流密碼和字總和檢查碼會自動處理。
 
 # src/fmt/dw4h.rs (Omega Force games)
 
@@ -30925,7 +31585,7 @@ Weapon EXP
 = 武器經驗
 
 save.dat from Documents\\KOEI\\Dynasty Warriors 4 Hyper\\Savedata. The difficulty, each officer's life, Musou, attack, defense, experience and weapon experience, and the level of every item; the checksum is handled.
-= Documents\\KOEI\\Dynasty Warriors 4 Hyper\\Savedata 中的 save.dat。難度，每名武將的生命、無雙、攻擊、防禦、經驗和武器經驗，以及每件物品的等級；總和檢查碼會自動處理。
+= Documents\KOEI\Dynasty Warriors 4 Hyper\Savedata 中的 save.dat。難度，每名武將的生命、無雙、攻擊、防禦、經驗和武器經驗，以及每件物品的等級；總和檢查碼會自動處理。
 
 Times busted
 = 被捕次數
@@ -31018,7 +31678,7 @@ Special coins
 = 特殊硬幣
 
 SOS_SaveSlotN.sos from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\Sea of Stars (JSON behind a length prefix, unpacked and packed again). The party's level and experience, gold and the number of deaths. Close the game first.
-= 來自 %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\Sea of Stars 的 SOS_SaveSlotN.sos（帶長度字首的 JSON，會解包後重新打包）。隊伍的等級和經驗、金幣以及死亡次數。請先關閉遊戲。
+= 來自 %USERPROFILE%\AppData\LocalLow\Sabotage Studio\Sea of Stars 的 SOS_SaveSlotN.sos（帶長度字首的 JSON，會解包後重新打包）。隊伍的等級和經驗、金幣以及死亡次數。請先關閉遊戲。
 
 Ninja
 = 忍者
@@ -31038,7 +31698,7 @@ New Game Plus count
 # new games list, part 3
 
 A SlotNNNN.sav from Documents\\ONINAKI\\Steam\\<account> (the Header.sav lists the slots). The Watcher's level, health and experience, the souls you hold, the healing charges, and every daemon's rank and soul count. Close the game first.
-= Documents\\ONINAKI\\Steam\\<帳號> 中的 SlotNNNN.sav(Header.sav 列出了存檔位)。守望者的等級、生命值和經驗、持有的靈魂、治療次數，以及每個魔靈的等級和靈魂數。請先關閉遊戲。
+= Documents\ONINAKI\Steam\<帳號> 中的 SlotNNNN.sav(Header.sav 列出了存檔位)。守望者的等級、生命值和經驗、持有的靈魂、治療次數，以及每個魔靈的等級和靈魂數。請先關閉遊戲。
 
 Active
 = 已啟用
@@ -31053,7 +31713,7 @@ Daemons
 = 魔靈
 
 Data.dat from a save's folder under AppData\\LocalLow (one folder per quest). Money, stone and wood, the skill points and the current mission. Close the game first.
-= AppData\\LocalLow 下存檔資料夾(每個任務一個)中的 Data.dat。金錢、石頭和木材、技能點和目前任務。請先關閉遊戲。
+= AppData\LocalLow 下存檔資料夾(每個任務一個)中的 Data.dat。金錢、石頭和木材、技能點和目前任務。請先關閉遊戲。
 
 Enemies defeated for souls
 = 為獲取靈魂擊敗的敵人
@@ -31092,7 +31752,7 @@ Watcher
 = 守望者
 
 save_N.dat from the game's save folder under AppData\\LocalLow (the save's own copy of each room is left alone). Level, experience, level points, health, energy and the attributes of Aletheia and Thirty-Four. Close the game first.
-= AppData\\LocalLow 下游戲存檔資料夾中的 save_N.dat(存檔中每個房間的副本保持不變)。阿勒忒亞和三十四的等級、經驗、等級點數、生命值、能量和屬性。請先關閉遊戲。
+= AppData\LocalLow 下游戲存檔資料夾中的 save_N.dat(存檔中每個房間的副本保持不變)。阿勒忒亞和三十四的等級、經驗、等級點數、生命值、能量和屬性。請先關閉遊戲。
 
 Phase of the day
 = 晝夜階段
@@ -31188,16 +31848,16 @@ Reinforcements
 = 援軍
 
 slot_N.lua from %APPDATA%\\kingdom_rush_origins. Gems, the difficulty, the upgrade ranks and each hero's experience. Close the game first.
-= 來自 %APPDATA%\\kingdom_rush_origins 的 slot_N.lua。寶石、難度、升級等級和每位英雄的經驗。請先關閉遊戲。
+= 來自 %APPDATA%\kingdom_rush_origins 的 slot_N.lua。寶石、難度、升級等級和每位英雄的經驗。請先關閉遊戲。
 
 slot_N.lua from %APPDATA%\\kingdom_rush_alliance. Gems, the difficulty, the upgrade ranks and each hero's experience. Close the game first.
-= 來自 %APPDATA%\\kingdom_rush_alliance 的 slot_N.lua。寶石、難度、升級等級和每位英雄的經驗。請先關閉遊戲。
+= 來自 %APPDATA%\kingdom_rush_alliance 的 slot_N.lua。寶石、難度、升級等級和每位英雄的經驗。請先關閉遊戲。
 
 slot_N.plist from %LOCALAPPDATA%\\Kingdom Rush Vengeance. Gems and the stars earned on each campaign level. Close the game first.
-= 來自 %LOCALAPPDATA%\\Kingdom Rush Vengeance 的 slot_N.plist。寶石以及每個戰役關卡獲得的星星。請先關閉遊戲。
+= 來自 %LOCALAPPDATA%\Kingdom Rush Vengeance 的 slot_N.plist。寶石以及每個戰役關卡獲得的星星。請先關閉遊戲。
 
 slot_N.lua from %APPDATA%\\kingdom_rush (or kingdom_rush_frontiers). Gems, the difficulty, the upgrade ranks and each hero's experience. Close the game first.
-= 來自 %APPDATA%\\kingdom_rush（或 kingdom_rush_frontiers） 的 slot_N.lua。寶石、難度、升級等級和每位英雄的經驗。請先關閉遊戲。
+= 來自 %APPDATA%\kingdom_rush（或 kingdom_rush_frontiers） 的 slot_N.lua。寶石、難度、升級等級和每位英雄的經驗。請先關閉遊戲。
 
 Casual
 = 休閒
@@ -34421,7 +35081,7 @@ Format version
 = 格式版本
 
 Documents\\Ghost of Tsushima DIRECTOR'S CUT\\<id>\\manual_NNNN.sav or auto.sav: supplies, flowers, Ghost Flowers, crafting materials and technique points to spend.
-= Documents\\Ghost of Tsushima DIRECTOR'S CUT\\<id>\\manual_NNNN.sav 或 auto.sav：物資、花、戰鬼之花、製作材料和可用技能點。
+= Documents\Ghost of Tsushima DIRECTOR'S CUT\<id>\manual_NNNN.sav 或 auto.sav：物資、花、戰鬼之花、製作材料和可用技能點。
 
 Raises bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides to 500, the carry limit fan wikis give. Amounts above that are kept. Flowers and Ghost Flowers are left alone.
 = 將竹子、紫杉木、漆樹木、鐵、鋼、金、亞麻、皮革、絲綢和猛獸皮提高到 500,即粉絲維基給出的攜帶上限。已超過的數量保持不變。花和戰鬼之花不做改動。
@@ -35089,9 +35749,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5.
 = 遊戲畫面：Silver Eagles、salts、撬鎖器，以及 Health、Shield 和 Salts 的灌注等級；會解包，並連同存檔的 MD5 重新打包。
 
-Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot)
-= 遊戲畫面：Terra 代幣、每顆星球的地球化改造等級、你的氧氣、口渴度和生命值、遊戲設定，以及背包中的原材料（帶有「製作材料拉滿」按鈕，會填滿空閒欄位，因為每件物品佔一個欄位）
-
 Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Has a Max crafting materials button
 = 遊戲畫面：Will 的金幣、已過天數、銀行家的投資金額，以及按名稱列出的背包和已裝備物品及其數量和附魔等級。附有「製作材料拉滿」按鈕
 
@@ -35119,12 +35776,6 @@ Game screen: both heroes' levels, experience, health, energy and core stats, plu
 Game screen: campaign tokens and race counts (each is stored in three places, all shown)
 = 遊戲畫面：戰役代幣和比賽次數（每項儲存在三個位置，全部顯示）
 
-Game screen: caps, food, power, water, Stimpaks, RadAway, Lunchboxes, Mr. Handy, pet carriers and Nuka-Cola Quantum, and every dweller's level, happiness, health, radiation and S.P.E.C.I.A.L. Decrypted and encrypted again on save
-= 遊戲畫面：瓶蓋、食物、電力、水、Stimpak、RadAway、Lunchbox、Mr. Handy、寵物籠和 Nuka-Cola Quantum，以及每位居民的等級、幸福度、生命值、輻射和 S.P.E.C.I.A.L.。會解密，並在儲存時重新加密
-
-Game screen: career money and BeamXP from playerAttributes.json; branch levels and vehicles open by name in the Tree. Written from the game's own Lua source
-= 遊戲畫面：來自 playerAttributes.json 的生涯金錢和 BeamXP；分支等級和車輛會以名稱顯示在樹狀檢視中。根據遊戲自帶的 Lua 原始碼編寫
-
 Game screen: cash (in cents), data clusters, respect level and respect; the save's checksum (CRC-32) is rewritten
 = 遊戲畫面：現金（以分為單位）、資料叢集、尊重等級和尊重值；存檔的總和檢查碼（CRC-32）會重新寫入
 
@@ -35140,14 +35791,8 @@ Game screen: cash, every tool's ammunition and range, damage and size upgrades
 Game screen: cash, fuel, ammunition, supplies and the day of the expedition
 = 遊戲畫面：現金、燃料、彈藥、補給和遠征的天數
 
-Game screen: cash, kudos and hard mode
-= 遊戲畫面：現金、kudos 和困難模式
-
 Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
 = 遊戲畫面：個人資料的現金、等級、XP 以及技能點和特技點，讀取自 ADF 檔案自帶的型別定義並就地編輯
-
-Game screen: cash, level, experience, skill points and hard mode. Plain JSON
-= 遊戲畫面：現金、等級、經驗、技能點和困難模式。純 JSON
 
 Game screen: cash, the player's meters and the hard mode and permadeath flags (marguerite.txt); the vehicle, garden and other files open for Tree editing
 = 遊戲畫面：現金、玩家的各項計量條，以及困難模式和永久死亡標誌（marguerite.txt）
@@ -35211,9 +35856,6 @@ Game screen: credits, level, experience and each faction's reputation experience
 
 Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP and retirements, and the minerals and brewing ingredients
 = 遊戲畫面：credits、特技點、vanity mastery 和鍛造 XP、每位矮人的 XP 和退役次數，以及礦物和釀造原料
-
-Game screen: credits, the day and time, the difficulty options and a table of each ship's crew (health, food, rest, comfort, mood, the four attributes and the skill levels)
-= 遊戲畫面：credits、日期和時間、難度選項，以及每艘飛船船員的表格（生命值、食物、休息、舒適度、情緒、四項屬性和技能等級）
 
 Game screen: credits, the profit quota and what is paid towards it, quotas passed, the deadline, the current moon, ship upgrades in storage and the run's statistics (LCSaveFile1 to 3); your experience and rank (LCGeneralSaveData). Decrypted and encrypted again on save
 = 遊戲畫面：credits、利潤配額及已繳納金額、已完成的配額數、截止日期、目前月球、倉庫中的飛船升級以及本次遊玩的統計資料（LCSaveFile1 至 3）；你的經驗和等級（LCGeneralSaveData）。會解密，並在儲存時重新加密
@@ -35286,9 +35928,6 @@ Game screen: every save slot's difficulty (Normal, Easy, Hard), health, max heal
 
 Game screen: every skater's tapes in each level, the medals of the three competitions, the high scores and the sound levels; the tape counts and the checksum are written again
 = 遊戲畫面：每位滑板手在各關卡中的錄影帶、三項比賽的獎牌、最高分和音量；錄影帶數量和總和檢查碼會重新寫入
-
-Game screen: every unit's level, experience, health, hunger and ruler stats (diplomacy, intelligence, stewardship, warfare) and the first village's stored resources. The map.wbox is unpacked and packed again on save
-= 遊戲畫面：每個單位的等級、經驗、生命值、飢餓度和統治者屬性（外交、智力、管理、戰爭），以及第一個村莊的庫存資源。map.wbox 會被解包，並在儲存時重新打包
 
 Game screen: experience, healing potions, play time and a table of the carried items with their quantities
 = 遊戲畫面：經驗、治療藥水、遊戲時間，以及攜帶物品及其數量的表格
@@ -35449,12 +36088,6 @@ Game screen: health, armour, flashlight, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
 = 遊戲畫面：生命值、護甲、防護服電量、各類彈藥以及每件武器的彈匣，就地修改。遊戲因數值為零而未記錄的專案（無護甲、空彈匣）無法設定。
 
-Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
-= 遊戲畫面：生命值、護甲、防護服電量、各類彈藥以及每件武器的彈匣，就地修改。遊戲因數值為零而未記錄的專案（無護甲、空彈匣）無法設定。
-
-Game screen: health, food, water, sleep, the five skills and the day count
-= 遊戲畫面：生命值、食物、水、睡眠、五項技能和天數
-
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (needs the compression library of any installed game, the same way the game reads it)
 = 遊戲畫面：生命值、氧氣、食物和水及其上限、玩家物品欄以及每個儲物櫃、載具和儲存容器，在存檔中就地修改（需要任一已安裝遊戲自帶的 壓縮庫，與遊戲讀取它的方式相同）
 
@@ -35509,9 +36142,6 @@ Game screen: memento souls, red souls, souls, upgrade levels, health and difficu
 Game screen: metal shards, skill points and every named resource, with level and experience shown. Has a Max crafting materials button
 = 遊戲畫面：metal shards、技能點和每種有名稱的資源，並顯示等級和經驗。附有「製作材料拉滿」按鈕
 
-Game screen: money (both copies kept equal), unused perk points of each skill and statistics. Plain JSON
-= 遊戲畫面：金錢（兩份副本保持一致）、每項技能未使用的特技點和統計資料。純 JSON
-
 Game screen: money (both copies), health and armor, fat, stamina, muscle, respect, driving, flying and weapon skills, weapons and ammunition, story line, days passed and a few options; the checksum is rewritten. The 2005 PC release
 = 遊戲畫面：金錢（兩份副本）、生命值和護甲、脂肪、耐力、肌肉、尊重、駕駛、飛行和武器技能、武器和彈藥、劇情線、已過天數和少量選項；總和檢查碼會重新寫入。2005 年 PC 版
 
@@ -35520,9 +36150,6 @@ Game screen: money (both copies), health, armor, the weapons held with their amm
 
 Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, stunt jumps, days, kills)
 = 遊戲畫面：金錢（兩份副本）、生命值、護甲、持有的武器和彈藥、隱藏包裹和主要統計資料（進度、特技跳躍、天數、擊殺數）
-
-Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes
-= 遊戲畫面：金錢（以銅幣計）、製作室、酒館樓層和地窖的升級，以及按物品 ID 列出的物品欄和動作欄及其堆疊數量
 
 e.g. grape
 = 例如 grape
@@ -35569,12 +36196,6 @@ Game screen: money, honor, fame, the Dead Eye meter and consumables (snake oil, 
 Game screen: money, house, work hours, your channel (subscribers, views, status) and every youtuber's needs, skills, levels and experience. The SQLite save is written back as a database
 = 遊戲畫面：金錢、房屋、工作時長、你的頻道（訂閱數、觀看數、狀態），以及每位 YouTuber 的需求、技能、等級和經驗。SQLite 存檔會以資料庫形式寫回
 
-Game screen: money, level and experience, from the profile's GlobalData.dat (a .NET BinaryFormatter file, read and written in place)
-= 遊戲畫面：來自個人資料 GlobalData.dat（一個 .NET BinaryFormatter 檔案，就地讀寫）的金錢、等級和經驗
-
-Game screen: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses, and the unspent skill points
-= 遊戲畫面：金錢、等級、XP 和廢料，個人資料的名稱、遊戲時間和難度，以及已解鎖的停車場層、穀倉和倉庫，以及未使用的技能點
-
 Game screen: money, level, experience, skill points, skill ranks, ammunition and gadget counts from a checkpoint
 = 遊戲畫面：來自檢查點的金錢、等級、經驗、技能點、技能等級、彈藥和小工具數量
 
@@ -35601,12 +36222,6 @@ Game screen: money, loan limit, experience, skills and ADR classes, each vehicle
 
 Game screen: money, prestige and the truck's fuel
 = 遊戲畫面：金錢、聲望和卡車的燃料
-
-Game screen: money, quest points, the tavern's name and every employee's level and salary. Plain JSON
-= 遊戲畫面：金錢、任務點數、酒館的名稱以及每位員工的等級和薪水。純 JSON
-
-Game screen: money, rank, experience, the statistics, the difficulty factors and the trucks in the warehouse. The save is JSON followed by a NUL byte, kept as it is
-= 遊戲畫面：金錢、等級、經驗、統計資料、難度因子以及倉庫中的卡車。該存檔為 JSON 後接一個 NUL 位元組，會原樣保留
 
 Game screen: money, smoke bombs, poison, rope darts, arrows, bullets and snares. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. The save ends with a 4-byte value that isn't understood yet and is kept as it is
 = 遊戲畫面：金錢、煙霧彈、毒藥、繩鏢、箭矢、子彈和陷阱。存檔會被解除混淆（帳戶金鑰從檔案中推算得出）、解包，並在儲存時連同區塊校驗重新打包。存檔末尾有一個尚未弄清含義的 4 位元組值，會原樣保留
@@ -36833,7 +37448,7 @@ Game screen: for each of the three slots health, heart pieces, rupees, deaths, s
 = 遊戲畫面:每個存檔位的生命值、心之碎片、盧比、死亡次數、劍和盾的等級、炸彈、炸彈鼠以及各種種子。每個存檔位的總和檢查碼會保持正確
 
 The emulator's save folder: BGB and SameBoy keep <ROM name>.sav next to the ROM, RetroArch in saves\\
-= 模擬器的存檔資料夾:BGB 和 SameBoy 把 <ROM 名稱>.sav 放在 ROM 旁邊,RetroArch 放在 saves\\
+= 模擬器的存檔資料夾:BGB 和 SameBoy 把 <ROM 名稱>.sav 放在 ROM 旁邊,RetroArch 放在 saves\
 
 # src/app.rs (Changes panel groups)
 
@@ -36950,7 +37565,7 @@ Close the game first. Edit a copy of a SAVEn.GAM, then load it in the game. The 
 = 請先關閉遊戲。請編輯 SAVEn.GAM 的副本，然後在遊戲中載入。國庫和研究點數是遊戲自己儲存的數值。
 
 Close the game first. Edit one checkpoint at a time; the game reads Checkpoints\\*.sav and safehouse.sav.
-= 請先關閉遊戲。每次編輯一個檢查點；遊戲讀取 Checkpoints\\*.sav 和 safehouse.sav。
+= 請先關閉遊戲。每次編輯一個檢查點；遊戲讀取 Checkpoints\*.sav 和 safehouse.sav。
 
 Close the game first. Item counts go up to 20; key items are single items. Techs, titles, recipes and the Collector's Book are not shown.
 = 請先關閉遊戲。物品數量最多 20；關鍵物品為單件。科技、稱號、配方和收藏家手冊不顯示。
@@ -37025,13 +37640,13 @@ Frank's level, PP, maximum health and skills. The block checksums are updated wh
 = Frank 的等級、PP、最大生命值和技能。儲存時會更新各資料塊的總和檢查碼。
 
 GAMEDATA slot files from Documents\\KoeiTecmo\\A18\\SAVEDATA (the original 2017 release). Cole; item qualities and recipes are left alone.
-= 來自 Documents\\KoeiTecmo\\A18\\SAVEDATA 的 GAMEDATA 存檔位檔案（2017 年原版）。Cole；物品品質和配方保持不變。
+= 來自 Documents\KoeiTecmo\A18\SAVEDATA 的 GAMEDATA 存檔位檔案（2017 年原版）。Cole；物品品質和配方保持不變。
 
 GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 2017 release). Cole and Tess exchange tickets; item qualities and recipes are left alone.
-= 來自 Documents\\KoeiTecmo\\A17\\SAVEDATA 的 GAMEDATA00 至 GAMEDATA30（2017 年原版）。Cole 和 Tess 交換票券；物品品質和配方保持不變。
+= 來自 Documents\KoeiTecmo\A17\SAVEDATA 的 GAMEDATA00 至 GAMEDATA30（2017 年原版）。Cole 和 Tess 交換票券；物品品質和配方保持不變。
 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write
-= 遊戲畫面：GMP（以及 FOB 錢包）、英雄值和惡魔點數、每位 Mother Base 員工（等級、技能、部門、士氣、熟練度、屬性加成；有按鈕可將所有人晉升為 S++ 並將士氣拉滿）、資源儲備（帶「最大製作材料」按鈕）、一個開啟所有 Mother Base 部門的按鈕，以及 Mother Base 和生涯統計計數；存檔中的其他所有變數都在「樹狀」中，使用遊戲自己的變數名。寫入時會重新完成存檔的加密和總和檢查碼。Ground Zeroes 存檔（Steam\\userdata\\<account>\\311340\\remote 中的 mgsv_gz_save_data_gl_en0/1）會為十六進位檢視解密，寫入時重做總和檢查碼
+= 遊戲畫面：GMP（以及 FOB 錢包）、英雄值和惡魔點數、每位 Mother Base 員工（等級、技能、部門、士氣、熟練度、屬性加成；有按鈕可將所有人晉升為 S++ 並將士氣拉滿）、資源儲備（帶「最大製作材料」按鈕）、一個開啟所有 Mother Base 部門的按鈕，以及 Mother Base 和生涯統計計數；存檔中的其他所有變數都在「樹狀」中，使用遊戲自己的變數名。寫入時會重新完成存檔的加密和總和檢查碼。Ground Zeroes 存檔（Steam\userdata\<account>\311340\remote 中的 mgsv_gz_save_data_gl_en0/1）會為十六進位檢視解密，寫入時重做總和檢查碼
 
 Only what you already have is listed, up to 99 of each.
 = 只列出你已擁有的，每種最多 99。
@@ -37103,7 +37718,7 @@ Silver Eagles, salts and lockpicks, and the infusion levels you've picked (a kin
 = Silver Eagles、鹽和開鎖器，以及你選擇過的灌注等級（從未選擇過的種類暫無條目）。
 
 Sims are listed by their file name (user00012 is Characters\\User00012.iff, which holds the Sim's own name). Change the file while the game is closed.
-= Sim 以檔名列出（user00012 即 Characters\\User00012.iff，其中儲存著 Sim 自己的名字）。請在遊戲關閉時更改檔案。
+= Sim 以檔名列出（user00012 即 Characters\User00012.iff，其中儲存著 Sim 自己的名字）。請在遊戲關閉時更改檔案。
 
 Sims are listed by their id; their names are in the character files. Edited parts are stored uncompressed when you save. Change the file while the game is closed.
 = Sim 以 id 列出；它們的名字在角色檔案中。編輯過的部分儲存時以未壓縮形式存放。請在遊戲關閉時更改檔案。
@@ -37151,10 +37766,10 @@ Peaceful
 # src/fmt/aot.rs (Attack on Titan)
 
 atwin0000.dat from Documents\\KoeiTecmo\\Attack on Titan\\SAVEDATA. Your funds and the quantity of every item you own; the stream cipher and word checksum are handled.
-= 來自 Documents\\KoeiTecmo\\Attack on Titan\\SAVEDATA 的 atwin0000.dat。資金以及你擁有的每件物品的數量；流加密和字總和檢查碼會自動處理。
+= 來自 Documents\KoeiTecmo\Attack on Titan\SAVEDATA 的 atwin0000.dat。資金以及你擁有的每件物品的數量；流加密和字總和檢查碼會自動處理。
 
 Attack on Titan2_AOT2_PK_WIN0000.dat from Documents\\KoeiTecmo\\Attack on Titan2_AOT2\\SAVEDATA (Final Battle). Regiment funds, Wings of Freedom (up to 999), your player level (up to 120) and experience, each character's Another Mode EXP (up to 472,000, with a Max button; the game ranks them up itself), the training points of each Training Field course (up to 3,000, 100 per level), the Titan Research Room's level (up to 10) and EXP (up to 33,000), the friendship points (up to 1,000) of every character you've met, every crafting material, including ones you don't own yet, by name, with a Max crafting materials button (999 each), which skills are equipped, and every gift by name, up to 999 each, including ones you don't own yet; the stream cipher and word checksum are handled. Camaraderie: the XP (up to 150) of every pair of soldiers who have it open, written for both soldiers. Base supplies (up to 999,999). Unlock all soldiers opens camaraderie for the soldiers still shown as "?".
-= 來自 Documents\\KoeiTecmo\\Attack on Titan2_AOT2\\SAVEDATA 的 Attack on Titan2_AOT2_PK_WIN0000.dat（Final Battle）。兵團資金、自由之翼（最多 999）、玩家等級（最高 120）和經驗值、每個角色的另一模式經驗值（最高 472,000，帶最大化按鈕；等級由遊戲自動提升）、訓練場每項訓練的訓練點數（最多 3,000，每 100 點一級）、巨人研究室的等級（最高 10）和經驗值（最多 33,000）、你遇到過的每個角色的友好度點數（最多 1,000）、每種製作材料，包括你還沒有的（顯示名稱，每種最多 999，帶最大化材料按鈕）、已裝備的技能以及每件禮物，包括你還沒有的（顯示名稱，每件最多 999）；流加密和字總和檢查碼會自動處理。 情誼:每對已開啟情誼的士兵的經驗值(最高150),會同時寫入兩名士兵。基地物資(最多999,999)。 「解鎖所有士兵」會為仍顯示為"?"的士兵開啟羈絆。
+= 來自 Documents\KoeiTecmo\Attack on Titan2_AOT2\SAVEDATA 的 Attack on Titan2_AOT2_PK_WIN0000.dat（Final Battle）。兵團資金、自由之翼（最多 999）、玩家等級（最高 120）和經驗值、每個角色的另一模式經驗值（最高 472,000，帶最大化按鈕；等級由遊戲自動提升）、訓練場每項訓練的訓練點數（最多 3,000，每 100 點一級）、巨人研究室的等級（最高 10）和經驗值（最多 33,000）、你遇到過的每個角色的友好度點數（最多 1,000）、每種製作材料，包括你還沒有的（顯示名稱，每種最多 999，帶最大化材料按鈕）、已裝備的技能以及每件禮物，包括你還沒有的（顯示名稱，每件最多 999）；流加密和字總和檢查碼會自動處理。 情誼:每對已開啟情誼的士兵的經驗值(最高150),會同時寫入兩名士兵。基地物資(最多999,999)。 「解鎖所有士兵」會為仍顯示為"?"的士兵開啟羈絆。
 
 Close the game first. Training points, the Research Room and friendship points only fill the bars: a level the game didn't reach itself gives none of its rewards (stats, skills, missions or conversations), so let the game level up. Every material and gift is listed; giving one you don't own a quantity adds it. Equipping skills doesn't check your SP. The stream cipher and the word checksum are written again. Camaraderie XP only fills the bar: the game pays a rank-up's rewards (Regiment Funds, Skill Points) itself, so a rank you only set here may give none. Rank 1 begins at 10 XP and the top rank at 150.
 = 請先關閉遊戲。訓練點數、研究室和友好度點數只會填滿進度條：不是遊戲自己達到的等級不會給予其獎勵（屬性、技能、任務或對話），所以請在遊戲中升級。所有材料和禮物都會列出；給你沒有的填入數量即可新增。裝備技能時不會檢查你的 SP。流加密和字總和檢查碼會重新寫入。 情誼經驗值只會填滿進度條:升級的獎勵(兵團資金、技能點)由遊戲自己發放，因此僅在這裡設定的等級可能不會給出獎勵。等級1從10經驗值開始，最高等級為150。
@@ -37253,9 +37868,6 @@ Game screen: gold, level, experience towards the next level and the six force po
 Game screen: money, guild rank, and the totals the game keeps (money earned, enemies defeated, dungeons cleared, longest combo, time played)
 = 遊戲畫面：金錢、公會等級以及遊戲記錄的累計資料（累計賺取金錢、擊敗敵人數、通關地下城數、最長連擊、遊戲時間）
 
-Game screen: money, store level and points, the store upgrade and storage levels and the day. Easy Save 3 data
-= 遊戲畫面：金錢、商店等級和點數、升級和倉庫等級以及天數。Easy Save 3 資料
-
 Game screen: pesos. Every other inventory count and story flag is in the Tree
 = 遊戲畫面：比索。其他物品數量和劇情標記在「樹」中
 
@@ -37288,9 +37900,6 @@ SAVE_<n>.DAT from AppData\\Local\\ASTLIBRA\\SAVE (or Steam\\userdata\\<account>\
 
 SaveData<n>.sav from AppData\\Local\\CyberdimensionNeptunia4GoddessesOnline\\Saved\\SaveGames. Your money, guild rank, the totals the game keeps (money earned, enemies defeated, dungeons cleared) and the time played. Close the game first.
 = AppData\Local\CyberdimensionNeptunia4GoddessesOnline\Saved\SaveGames 中的 SaveData<n>.sav。你的金錢、公會等級、遊戲記錄的累計資料（累計賺取金錢、擊敗敵人數、通關地下城數）和遊戲時間。請先關閉遊戲。
-
-SaveFile.es3 from AppData\\LocalLow\\Nokta Games\\Supermarket Simulator (the other .es3 files there are backups). Your money, the store level and points, the upgrade and storage levels and the day. Prices, licences and boxes stay in the Tree. Close the game first.
-= AppData\LocalLow\Nokta Games\Supermarket Simulator 中的 SaveFile.es3（那裡的其他 .es3 是備份）。你的金錢、商店等級和點數、升級和倉庫等級以及天數。價格、許可證和箱子在「樹」中。請先關閉遊戲。
 
 Shots fired
 = 射擊次數
@@ -37741,14 +38350,8 @@ Arisen's inventory
 Main pawn's inventory
 = 主隨從物品欄
 
-continue.sav from Documents\\My Games\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, and each crew member's health and records. Close the game first.
-= 文件\My Games\FasterThanLight 中的 continue.sav(進行中的一局)。你飛船的廢料、燃料、導彈、無人機零件和船體，本局的難度、星區和計數，以及每名船員的生命與記錄。請先關閉遊戲。
-
 Game screen: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience for the Arisen and the main pawn, and item counts in both inventories and in storage. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies
 = 遊戲畫面:金幣、裂隙水晶、等級、經驗、生命、耐力和基礎屬性，以及覺醒者和主隨從每個職業的等級與經驗，以及兩個物品欄和倉庫中的物品數量。存檔的封裝(檔案頭、大小和總和檢查碼)會被開啟並重新寫入，存檔中儲存兩份的覺醒者資料會寫入兩份
-
-Game screen: scrap, fuel, missiles, drone parts and hull, the run's difficulty, sector and counters, and each crew member's health and records, from continue.sav (file format 11, the current version)
-= 遊戲畫面:廢料、燃料、導彈、無人機零件和船體，本局的難度、星區和計數，以及每名船員的生命與記錄，來自 continue.sav(檔案格式 11,目前版本)
 
 Mage
 = 法師
@@ -37932,12 +38535,12 @@ The .meow save or backup of Epic Battle Fantasy 5 (base64 text holding JSON; it 
 = Epic Battle Fantasy 5 的 .meow 存檔或備份（包含 JSON 的 base64 文字；會為你解包並重新打包）。金幣、技能點、召喚力，以及每位英雄的等級、經驗、AP 和極限。物品數量、裝備和召喚在樹狀檢視中。請先關閉遊戲。
 
 context.sav from AppData\\LocalLow\\DigixArt\\Road 96\\Saves (plain JSON). Your money, energy and karma on the road. Energy and karma are kept by the game as fractions between 0 and 1. Close the game first.
-= AppData\\LocalLow\\DigixArt\\Road 96\\Saves 中的 context.sav（純 JSON）。你在路上的金錢、能量和業力。遊戲把能量和業力儲存為 0 到 1 之間的小數。請先關閉遊戲。
+= AppData\LocalLow\DigixArt\Road 96\Saves 中的 context.sav（純 JSON）。你在路上的金錢、能量和業力。遊戲把能量和業力儲存為 0 到 1 之間的小數。請先關閉遊戲。
 
 # data/games: Amnesia: The Dark Descent
 
 AutoSave_*.sav and the manual saves from Documents\\Amnesia\\Main\\<profile> (plain XML text). Health, sanity, lamp oil and tinderboxes. Health, sanity and lamp oil run from 0 to 100. Close the game first.
-= Documents\\Amnesia\\Main\\<配置檔案> 中的 AutoSave_*.sav 和手動存檔（純 XML 文字）。生命值、理智、燈油和火絨盒。生命值、理智和燈油的範圍是 0 到 100。請先關閉遊戲。
+= Documents\Amnesia\Main\<配置檔案> 中的 AutoSave_*.sav 和手動存檔（純 XML 文字）。生命值、理智、燈油和火絨盒。生命值、理智和燈油的範圍是 0 到 100。請先關閉遊戲。
 
 AutoSave_<map>_<date>.sav and your manual saves
 = AutoSave_<地圖>_<日期>.sav 和你的手動存檔
@@ -38326,7 +38929,7 @@ justcause2saveNN.sav (NN is the slot)
 
 # data/games: Middle-earth: Shadow of War
 <user id>_ShadowOfWar.sav from Steam\\userdata\\<account>\\356190\\remote (or %LOCALAPPDATA%\\WB Games\\Shadow of War; the _1 to _5 files are the game's own backups). The game's lifetime statistics: Mirian and skill points earned, levels, quests, gear, kills of every enemy kind, how you kill, and the orcs you branded, dominated and recruited. Your current Mirian, XP, gear and orcs are not mapped yet. The save is decrypted with the user id in its file name and encrypted again with its checksum written. Close the game first and turn Steam Cloud off.
-= Steam\\userdata\\<account>\\356190\\remote 中的 <user id>_ShadowOfWar.sav（或 %LOCALAPPDATA%\\WB Games\\Shadow of War；_1 到 _5 檔案是遊戲自己的備份）。遊戲的累計統計：獲得的米利安和技能點、等級、任務、裝備、按敵人種類的擊殺數、擊殺方式，以及你烙印、支配和招募的獸人。目前持有的米利安、經驗、裝備和獸人尚未對應。存檔用檔名中的使用者 ID 解密，並在重新計算總和檢查碼後再次加密。請先關閉遊戲並關閉 Steam 雲存檔。
+= Steam\userdata\<account>\356190\remote 中的 <user id>_ShadowOfWar.sav（或 %LOCALAPPDATA%\WB Games\Shadow of War；_1 到 _5 檔案是遊戲自己的備份）。遊戲的累計統計：獲得的米利安和技能點、等級、任務、裝備、按敵人種類的擊殺數、擊殺方式，以及你烙印、支配和招募的獸人。目前持有的米利安、經驗、裝備和獸人尚未對應。存檔用檔名中的使用者 ID 解密，並在重新計算總和檢查碼後再次加密。請先關閉遊戲並關閉 Steam 雲存檔。
 
 Mirian earned
 = 累計獲得的米利安
@@ -38672,11 +39275,11 @@ Xyz Summons
 = 超量召喚
 
 savegame.dat of Legacy of the Duelist (Steam\\userdata\\<account>\\601510\\remote). Your duel points and the game's statistics; the save's CRC-32 signature is written again when you save. Cards, decks and unlocks are not edited. Close the game first.
-= Legacy of the Duelist的savegame.dat(Steam\\userdata\\<account>\\601510\\remote)。可編輯決鬥點數和遊戲統計；儲存時會重新寫入存檔的CRC-32簽名。卡片、卡組和解鎖內容不會被編輯。請先關閉遊戲。
+= Legacy of the Duelist的savegame.dat(Steam\userdata\<account>\601510\remote)。可編輯決鬥點數和遊戲統計；儲存時會重新寫入存檔的CRC-32簽名。卡片、卡組和解鎖內容不會被編輯。請先關閉遊戲。
 
 # src/game_ui/simple/specs_more.rs (Voices of the Void)
 s_<name>.sav from %LOCALAPPDATA%\\VotV\\Saved\\SaveGames. Your points, food, sleep and suit battery, the moon phase and the levels of the base upgrades you have bought (an upgrade shows once it has a level). Lifetime statistics are in data.sav in the same folder. Close the game first.
-= %LOCALAPPDATA%\\VotV\\Saved\\SaveGames 中的 s_<name>.sav。你的點數、食物、睡眠和防護服電量、月相，以及已購買的基地升級等級（升級有等級後才會顯示）。累計統計在同一資料夾的 data.sav 中。請先關閉遊戲。
+= %LOCALAPPDATA%\VotV\Saved\SaveGames 中的 s_<name>.sav。你的點數、食物、睡眠和防護服電量、月相，以及已購買的基地升級等級（升級有等級後才會顯示）。累計統計在同一資料夾的 data.sav 中。請先關閉遊戲。
 
 Suit battery
 = 防護服電量
@@ -38733,7 +39336,7 @@ Find chance
 = 發現機率
 
 data.sav from %LOCALAPPDATA%\\VotV\\Saved\\SaveGames: the lifetime statistics shared by every save. Points, food and upgrades are in the s_<name>.sav of each save. Close the game first.
-= %LOCALAPPDATA%\\VotV\\Saved\\SaveGames 中的 data.sav：所有存檔共用的累計統計。點數、食物和升級在每個存檔的 s_<name>.sav 中。請先關閉遊戲。
+= %LOCALAPPDATA%\VotV\Saved\SaveGames 中的 data.sav：所有存檔共用的累計統計。點數、食物和升級在每個存檔的 s_<name>.sav 中。請先關閉遊戲。
 
 Total points
 = 總點數
@@ -38822,7 +39425,7 @@ World rules
 = 世界規則
 
 Sandbox.sbc from a world folder of %APPDATA%\\SpaceEngineers\\Saves\\<id>. The world's rules (inventory, assembler, refinery, welder and grinder multipliers) and the credits of each identity; ships, blocks and inventories are in the Tree and in SANDBOX_0_0_0_.sbs. Close the game first.
-= %APPDATA%\\SpaceEngineers\\Saves\\<id> 世界資料夾中的 Sandbox.sbc。世界規則(庫存、裝配機、精煉廠、焊接和切割倍率)以及每個身份的信用點；飛船、方塊和庫存在樹狀檢視和 SANDBOX_0_0_0_.sbs 中。請先關閉遊戲。
+= %APPDATA%\SpaceEngineers\Saves\<id> 世界資料夾中的 Sandbox.sbc。世界規則(庫存、裝配機、精煉廠、焊接和切割倍率)以及每個身份的信用點；飛船、方塊和庫存在樹狀檢視和 SANDBOX_0_0_0_.sbs 中。請先關閉遊戲。
 
 Game screen: the world's rules (inventory, assembler, refinery, welder, grinder and hacking multipliers, damage, player limit) and the credits of every identity in Sandbox.sbc
 = 遊戲畫面:Sandbox.sbc 中的世界規則(庫存、裝配機、精煉廠、焊接、切割和黑入倍率，傷害，玩家上限)以及每個身份的信用點
@@ -38838,7 +39441,7 @@ Game screen: Geralt's experience, unspent talent points, Orens and the counts of
 = 遊戲畫面：傑洛特的經驗、未使用的天賦點、奧倫，以及可堆疊物品（材料、陷阱、強化、弩箭、匕首）的數量，按名稱列出。存檔的 DZIP 容器會被解包並重新打包
 
 ManualSave_N.sav, AutoSave_N.sav or QuickSave.sav from Documents\\Witcher 2\\gamesaves. Geralt's experience, unspent talent points and Orens. The save is unpacked and packed again when you save. Close the game first.
-= Documents\\Witcher 2\\gamesaves 中的 ManualSave_N.sav、AutoSave_N.sav 或 QuickSave.sav。傑洛特的經驗、未使用的天賦點和奧倫。儲存時會解包並重新打包存檔。請先關閉遊戲。
+= Documents\Witcher 2\gamesaves 中的 ManualSave_N.sav、AutoSave_N.sav 或 QuickSave.sav。傑洛特的經驗、未使用的天賦點和奧倫。儲存時會解包並重新打包存檔。請先關閉遊戲。
 
 Orens
 = 奧倫
@@ -38849,7 +39452,7 @@ Orens
 = <ID> <名稱>.savegame（Microsoft Store 版本將 MobileObjects.save 放在一個資料夾中）
 
 A .savegame from Saved Games\\Pillars of Eternity (a zip; its MobileObjects.save is edited and the rest is kept), or the MobileObjects.save of the Microsoft Store version. Money, camping supplies, the difficulty, each party member's experience, attributes and skills, and the size of every stack you carry or keep in the stash. Skills count the skill points spent on them. Levels go up in the game once the experience is there. Everything else is in the Tree. Close the game first.
-= 來自 Saved Games\\Pillars of Eternity 的 .savegame（一個 zip；編輯其中的 MobileObjects.save，其餘部分保持不變），或 Microsoft Store 版本的 MobileObjects.save。金錢、露營補給、難度、每名隊員的經驗、屬性和技能，以及你攜帶或存放在儲藏箱中的每一堆物品的數量。技能按投入其中的技能點計算。經驗足夠後，等級在遊戲中提升。其餘內容都在樹狀檢視中。請先關閉遊戲。
+= 來自 Saved Games\Pillars of Eternity 的 .savegame（一個 zip；編輯其中的 MobileObjects.save，其餘部分保持不變），或 Microsoft Store 版本的 MobileObjects.save。金錢、露營補給、難度、每名隊員的經驗、屬性和技能，以及你攜帶或存放在儲藏箱中的每一堆物品的數量。技能按投入其中的技能點計算。經驗足夠後，等級在遊戲中提升。其餘內容都在樹狀檢視中。請先關閉遊戲。
 
 Game screen: money, camping supplies, the difficulty, each party member's experience, attributes, skills and unspent skill points, and the size of every stack in the inventory, stash and ingredients. The .savegame zip is opened and its object list edited in place; the rest is kept
 = 遊戲畫面：金錢、露營補給、難度、每名隊員的經驗、屬性、技能和未使用的技能點，以及物品欄、儲藏箱和材料中每一堆物品的數量。開啟 .savegame 壓縮包並原地編輯其物件清單；其餘部分保持不變
@@ -43111,7 +43714,7 @@ The name and house the game uses. The game's save list shows a separate copy of 
 = 遊戲使用的名字和學院。遊戲的存檔列表顯示的是它們的另一份副本。
 
 saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged. Close the game first.
-= %APPDATA%\\HelloGames\\NMS\\st_<id>（Steam）中的 saveN.hg，以及旁邊會隨之更新的 mf_saveN.hg。單位、奈米機器、水銀，以及外骨骼服、星艦、多功能工具、貨運飛船和儲存容器的每個庫存：數量、向空格加入原材料、製作材料加滿、修復並充能科技。請先關閉遊戲。
+= %APPDATA%\HelloGames\NMS\st_<id>（Steam）中的 saveN.hg，以及旁邊會隨之更新的 mf_saveN.hg。單位、奈米機器、水銀，以及外骨骼服、星艦、多功能工具、貨運飛船和儲存容器的每個庫存：數量、向空格加入原材料、製作材料加滿、修復並充能科技。請先關閉遊戲。
 
 # Palworld world screen
 
@@ -43782,7 +44385,7 @@ Game screen: money (both copies), health, armor and the ammo of each weapon held
 = 遊戲畫面：金錢（兩份副本）、生命值、護甲和所持每件武器的彈藥，並顯示主要統計（進度、任務、天數、擊殺、被捕次數、特技跳躍）
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
-= Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> 中的 SGTA4nn（舊版本：savegames 資料夾）。金錢（兩份副本）、生命值、護甲和所持每件武器的彈藥；統計（進度、任務、天數、擊殺、被捕次數、特技跳躍）可編輯。如果 Rockstar Games Launcher 保留雲端存檔，它可能會放回自己的副本。
+= Documents\Rockstar Games\GTA IV\Profiles\<id> 中的 SGTA4nn（舊版本：savegames 資料夾）。金錢（兩份副本）、生命值、護甲和所持每件武器的彈藥；統計（進度、任務、天數、擊殺、被捕次數、特技跳躍）可編輯。如果 Rockstar Games Launcher 保留雲端存檔，它可能會放回自己的副本。
 
 Close the game first. Money is kept twice (the amount and the figure on screen); both are set.
 = 請先關閉遊戲。金錢保存了兩份（金額和螢幕上顯示的數字），兩者都會設定。
@@ -45147,9 +45750,6 @@ Physics
 Society
 = 社會學
 
-Engineering
-= 工程學
-
 Nothing being researched
 = 沒有正在研究的科技
 
@@ -45537,7 +46137,7 @@ New systems
 # src/game_ui/stellaris.rs
 
 ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine.
-= b1\\Saved\\SaveGames\\<Steam ID> 中的 ArchiveSaveFile.<n>.sav。靈蘊、靈光點、等級、經驗、遊戲時長、道具數量，以及尚未擁有的精魄、珍玩、葫蘆和法寶；儲存時會重新寫入檔案的校驗值。請先關閉遊戲並保留備份。提升等級不會自動增加靈光點或經驗。丹藥的倉儲數量會在土地廟休息時補回攜帶數量。
+= b1\Saved\SaveGames\<Steam ID> 中的 ArchiveSaveFile.<n>.sav。靈蘊、靈光點、等級、經驗、遊戲時長、道具數量，以及尚未擁有的精魄、珍玩、葫蘆和法寶；儲存時會重新寫入檔案的校驗值。請先關閉遊戲並保留備份。提升等級不會自動增加靈光點或經驗。丹藥的倉儲數量會在土地廟休息時補回攜帶數量。
 
 Game screen: Will, Sparks, level, experience, play time, item counts with names, and spirits, curios, gourds and vessels you can add, from ArchiveSaveFile.<n>.sav
 = 遊戲頁面：ArchiveSaveFile.<n>.sav 中的靈蘊、靈光點、等級、經驗、遊戲時長、帶名稱的道具數量，以及可新增的精魄、珍玩、葫蘆和法寶
@@ -46086,7 +46686,7 @@ savegame.das (and <number>.das auto saves)
 = savegame.das（以及 <編號>.das 自動存檔）
 
 Save files (.fsav) from Documents\\GreedFall. Gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The file's two gzip blocks and header are rewritten when you save. Close the game first and keep the backup. Changing experience may not give the points a level-up gives.
-= 位於 Documents\\GreedFall 的存檔檔案（.fsav）。主角與每位同伴的金幣、經驗、屬性等級與技能點，以及隊伍與主角背包的堆疊數量。儲存時會重寫檔案的兩個 gzip 區塊與檔頭。請先關閉遊戲並保留備份。修改經驗可能不會獲得升級所給的點數。
+= 位於 Documents\GreedFall 的存檔檔案（.fsav）。主角與每位同伴的金幣、經驗、屬性等級與技能點，以及隊伍與主角背包的堆疊數量。儲存時會重寫檔案的兩個 gzip 區塊與檔頭。請先關閉遊戲並保留備份。修改經驗可能不會獲得升級所給的點數。
 
 Aphra
 = Aphra
@@ -46424,8 +47024,8 @@ Bedrock Edition
 Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on stops achievements in this world for good.
 = 時間以遊戲刻計算：24,000 刻為一天，0 為日出。開啟作弊後，此世界將永久無法取得成就。
 
-A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first.
-= 基岩版世界把玩家及其物品欄存放在世界資料庫（db 資料夾）中：要修改玩家的物品堆疊，請把世界匯出為 .mcworld 並開啟它。請先在遊戲中關閉該世界。
+A Bedrock world keeps its players and their inventories in the world's database (the db folder). To change them, close the world in the game and open the newest .log file in that folder, or export the world as a .mcworld and open that.
+= 基岩版世界把玩家及其物品欄儲存在世界的資料庫（db 資料夾）中。要修改它們，請先在遊戲中關閉該世界，再開啟該資料夾中最新的 .log 檔案，或將世界匯出為 .mcworld 後開啟。
 
 Minecraft (Bedrock)
 = Minecraft (Bedrock)
@@ -47095,14 +47695,8 @@ Game screen: mira, G-Tokens, casino tokens, sepith, difficulty, each character's
 Game screen: mira, medals, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
 = 遊戲畫面：Mira、獎牌、Sepith、難度、每個角色的經驗、HP、EP 和 CP，以及按名稱列出的全部物品。可以添加沒有的物品
 
-Upgrade materials
-= 強化素材
-
 Food and drinks
 = 食物和飲料
-
-Clothing
-= 服裝
 
 Quartz
 = 迴路
@@ -47427,9 +48021,6 @@ bfsgame00.sav (title id 0100FF500E34A000)
 
 Pictos
 = 符文
-
-Hairstyles
-= 髮型
 
 Get all pictos
 = 取得全部符文
@@ -48536,6 +49127,30 @@ Pick from the spells you carry. Your Attunement decides how many slots you have.
 A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
 = 勾選的篝火會被點燃，你可以傳送過去。標有 (DLC) 的區域需要 DLC。
 
+Bonfire warps
+= 篝火傳送
+
+A ticked bonfire is in the list you can warp to. Warping itself starts once you have the Lordvessel. Areas marked (DLC) need the DLC.
+= 勾選的篝火會出現在傳送清單中。獲得王器後才能開始傳送。標有 (DLC) 的區域需要 DLC。
+
+A ticked bonfire is lit, so you can warp to it. The one last rested at stays lit. Areas marked (DLC) need the DLC.
+= 勾選的篝火會被點燃，你可以傳送過去。上次休息的篝火會保持點燃。標有 (DLC) 的區域需要 DLC。
+
+A newly attuned spell has no uses until you rest at a bonfire. Spells that fill two slots have to be attuned in the game.
+= 新記憶的法術在篝火處休息之前沒有使用次數。佔用兩個欄位的法術需要在遊戲中記憶。
+
+Back to the character
+= 返回角色
+
+Show this character's bonfires
+= 顯示此角色的篝火
+
+The bonfires of one character. Close the game before saving.
+= 一名角色的篝火。儲存前請關閉遊戲。
+
+The save keeps them apart from the character, so save or revert your changes first.
+= 存檔將它們與角色分開存放，請先儲存或還原你的變更。
+
 A ticked gesture is unlocked, so you can pick it in the gesture menu.
 = 勾選的手勢已解鎖，可以在手勢選單中選擇。
 
@@ -48874,8 +49489,11 @@ Each Talisman Pouch opens one more talisman slot, up to three.
 Bell bearings
 = 鈴珠
 
-Hand in every bell bearing
-= 交出所有鈴珠
+Hand in base game bell bearings
+= 交出基礎遊戲的鈴珠
+
+Hand in Shadow of the Erdtree bell bearings
+= 交出 Shadow of the Erdtree 的鈴珠
 
 A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
 = 勾選的鈴珠視為已交給圓桌廳堂的雙胞胎老嫗，她們會販售對應的商品。你仍攜帶的鈴珠會留在物品中。
@@ -49047,14 +49665,14 @@ Game mode for new players
 Hotbar {0}
 = 快捷欄 {0}
 
-Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
-= 儲存後，把修改過的 .mcworld 匯入遊戲。基岩版不能新增建築方塊，但可以新增工具、護甲、食物、材料和其他物品。
+If you opened an exported .mcworld, import it into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= 如果你開啟的是匯出的 .mcworld，儲存後請將其匯入遊戲。基岩版不能新增建築方塊，但可以新增工具、盔甲、食物、材料和其他物品。
 
 Inside it
 = 內含物品
 
-Items can only be added to saves from Java 1.13 or later.
-= 只有 Java 1.13 或更新版本的存檔才能新增物品。
+Items can only be added to saves from Java 1.8 or later. An old save with nothing in its inventory doesn't say which version it is from.
+= 只能向 Java 1.8 或更新版本的存檔新增物品。物品欄為空的舊存檔無法看出來自哪個版本。
 
 Lava sources form
 = 形成熔岩源
@@ -49158,8 +49776,8 @@ Water sources form
 XP progress
 = 經驗進度
 
-Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
-= 遊戲介面：生命、食物、經驗、遊戲模式、位置、世界設定和遊戲規則，以及物品欄、護甲和末影箱的每個格子。可以填滿空格子，更換或移除物品，設定數量，修復工具，新增或移除附魔。可開啟 level.dat、世界的玩家檔案和 game_rules.dat。「製作材料拉滿」按鈕會把已攜帶的錠、原礦、寶石、線、皮革等材料補到 64，不會更動終界珍珠、終界之眼等進度物品。也能開啟基岩版：世界的 level.dat（遊戲模式、難度、作弊、遊戲規則）和匯出的 .mcworld（玩家的物品、生命、經驗和位置）
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, choose potions, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld or the newest .log in the world's db folder (the player's items, health, XP and position)
+= 遊戲介面：生命、食物、經驗、遊戲模式、位置、世界設定和遊戲規則，以及物品欄、護甲和末影箱的每個格子。可以填滿空格子，更換或移除物品，設定數量，修復工具，選擇藥水，新增或移除附魔。可開啟 level.dat、世界的玩家檔案和 game_rules.dat。「製作材料拉滿」按鈕會把已攜帶的錠、原礦、寶石、線、皮革等材料補到 64，不會更動終界珍珠、終界之眼等進度物品。也能開啟基岩版：世界的 level.dat（遊戲模式、難度、作弊、遊戲規則）和匯出的 .mcworld，或世界 db 資料夾中最新的 .log（玩家的物品、生命、經驗和位置）
 
 Chapter 2 or later
 = 第2章及以後
@@ -49403,14 +50021,11 @@ Shepard, resources and the squad from player.sav. Paragon and Renegade live in s
 Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level from the points earned in that tree.
 = 技能樹等級（存檔中保留的每一份副本會一起修改）。遊戲可能根據在該技能樹中獲得的點數重新計算等級。
 
-Terra tokens, terraformation levels, your gauges, the game settings and the raw materials in your backpack. Every item takes one backpack slot, so a material count can't go past the free slots. Close the game before saving.
-= 泰拉代幣、地球化改造等級、你的各項指標、遊戲設定和背包中的原材料。每件物品佔一個背包格，因此材料數量不能超過空格數。儲存前請關閉遊戲。
-
 The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
 = 遊戲設定和各個文明。每個文明都可以交給人類玩家或 AI，還可以更改當前輪到誰（與熱座和 Play Your Damn Turn 對局相同）。金幣、信仰值和地圖位於存檔的壓縮部分，尚未解析。
 
 Variables are named by the hash of their Lua name; the few the Player screen uses are named. The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
-= 變數以其 Lua 名稱的雜湊值命名；玩家介面用到的少數幾個有名稱。儲存時會重新計算存檔的 MD5 並重新加密。請先關閉 Steam 雲，並編輯遊戲實際讀取的檔案（PC 版位於 311340\\remote），而不只是備份副本。
+= 變數以其 Lua 名稱的雜湊值命名；玩家介面用到的少數幾個有名稱。儲存時會重新計算存檔的 MD5 並重新加密。請先關閉 Steam 雲，並編輯遊戲實際讀取的檔案（PC 版位於 311340\remote），而不只是備份副本。
 
 XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources, Yggdrasil's dew, health and rage, the level of each piece of equipment, and new pieces to add (campaign saves).
 = 奎託斯、阿特柔斯和芙蕾雅的經驗值、碎銀和其他貨幣、資源、世界樹之露、生命值和怒氣、每件裝備的等級，以及可新增的新裝備（戰役存檔）。
@@ -49456,9 +50071,6 @@ Pickaxes
 
 Ride
 = 騎乘
-
-Spears
-= 長矛
 
 Wood Cutting
 = 伐木
@@ -49740,7 +50352,7 @@ Unlocking everything at once can skip content you later find missing, and some g
 = 一次性全部解鎖可能會跳過你日後想要的內容，有些遊戲還把平臺成就與這些標記繫結。
 
 Vampire Survivors save ({0} build): the checksum is worked out again when you save. The game reads the copy in Steam\\userdata\\<account>\\1794680\\remote; close the game (and let Steam Cloud finish) before editing.
-= Vampire Survivors 存檔（{0} 版本）：儲存時會重新計算總和檢查碼。遊戲讀取 Steam\\userdata\\<account>\\1794680\\remote 中的副本；編輯前請關閉遊戲（並等 Steam 雲同步完成）。
+= Vampire Survivors 存檔（{0} 版本）：儲存時會重新計算總和檢查碼。遊戲讀取 Steam\userdata\<account>\1794680\remote 中的副本；編輯前請關閉遊戲（並等 Steam 雲同步完成）。
 
 Very large amounts can overflow the game's own limit and wrap around to a negative number. Stay under the game's in-game cap (often 999,999,999) to be safe.
 = 數量過大可能超出遊戲上限並變成負數。為安全起見，請低於遊戲內上限（通常為 999,999,999）。
@@ -49755,7 +50367,7 @@ Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta
 = 只顯示方舟資源和機械神甫的等級；Meta.sav 其餘部分保持原樣。儲存時會更新 SaveState.sav（遊戲對此檔案的總和檢查碼）。
 
 This looks like a DOOM Eternal save, but no Steam account on this computer opens it. Keep the file's own name and open it from its folder (Steam\\userdata\\<account>\\782330\\remote), or enter your Steam ID (17 digits) in Tools › Decrypt with password.
-= 這看起來是 DOOM Eternal 存檔，但本機的任何 Steam 帳號都打不開。請保留原檔名並從其資料夾（Steam\\userdata\\<account>\\782330\\remote）開啟，或在「工具 › 使用密碼解密」中輸入你的 Steam ID（17 位數字）。
+= 這看起來是 DOOM Eternal 存檔，但本機的任何 Steam 帳號都打不開。請保留原檔名並從其資料夾（Steam\userdata\<account>\782330\remote）開啟，或在「工具 › 使用密碼解密」中輸入你的 Steam ID（17 位數字）。
 
 # RPG Maker and Ren'Py
 
@@ -50297,9 +50909,6 @@ Hemisphere
 Houses
 = 房屋
 
-Known
-= 已學會
-
 Long throw
 = 遠投
 
@@ -50362,9 +50971,6 @@ Bond rings
 
 Close the game or emulator first. A new class starts at its first level, as in the game, unless you set the level too. Names show in English.
 = 請先關閉遊戲或模擬器。除非同時設定等級，否則新兵種會像遊戲中一樣從初始等級開始。名稱以英文顯示。
-
-Convoy
-= 運輸隊
 
 Copies
 = 持有數
@@ -50862,17 +51468,11 @@ Completed (%)
 savedgames from Steam\\userdata\\<account>\\282070\\remote. Heal, feed and rest your survivors by setting a value to 0, and set how much of each item the shelter holds. Close the game first.
 = Steam\\userdata\\<account>\\282070\\remote 中的 savedgames。把數值設為 0 即可治好、餵飽倖存者或消除疲勞，還可以設定避難所中每種物品的數量。請先關閉遊戲。
 
-Tiredness
-= 疲勞
-
 The .dyn.sav file next to a save, from the Tropico 5 folder in AppData\\Roaming. It holds your dynasty and its Swiss bank account. Close the game first.
 = AppData\\Roaming 的 Tropico 5 資料夾中，存檔旁邊的 .dyn.sav 檔案。其中保存著你的王朝及其瑞士銀行帳戶。請先關閉遊戲。
 
 Dynasty
 = 王朝
-
-Swiss bank account
-= 瑞士銀行帳戶
 
 Game screen: kills, shots, high scores and how often you played each mode. Quests and weapons open in the Tree
 = 遊戲畫面：擊殺數、射擊次數、最高分以及每種模式的遊玩次數。任務和武器在樹狀檢視中開啟
@@ -51255,9 +51855,6 @@ Feet effect
 Weapon effect
 = 武器效果
 
-Effect
-= 效果
-
 Chocobos
 = 陸行鳥
 
@@ -51373,7 +51970,7 @@ Main character
 = 主角
 
 A decrypted PS4 save, or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Echoes, attributes, weapon levels, items and materials. Close the game first, and keep an edited save off a PlayStation Network profile you play online with.
-= 已解密的 PS4 存檔，或 shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005 中的 shadPS4 存檔。迴響、屬性、武器等級、物品和材料。請先關閉遊戲，不要在連線用的 PlayStation Network 帳號上使用編輯過的存檔。
+= 已解密的 PS4 存檔，或 shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 中的 shadPS4 存檔。迴響、屬性、武器等級、物品和材料。請先關閉遊戲，不要在連線用的 PlayStation Network 帳號上使用編輯過的存檔。
 
 An emulator's .sav file. Coins, points, COs, maps, campaign ranks and War Room records of the newest save.
 = 模擬器的 .sav 檔案。最新存檔的硬幣、點數、指揮官、地圖、戰役評級和 War Room 紀錄。
@@ -51395,9 +51992,6 @@ Campaign ranks
 
 CO
 = 指揮官
-
-Maps
-= 地圖
 
 War Room records
 = War Room 紀錄
@@ -51652,7 +52246,7 @@ The Wario Hop
 = 瓦利歐跳躍
 
 The emulator's save folder: Mesen keeps <ROM name>.sav in Saves\\, FCEUX in sav\\, RetroArch in saves\\
-= 模擬器的存檔資料夾：Mesen 將 <ROM 名稱>.sav 放在 Saves\\，FCEUX 放在 sav\\，RetroArch 放在 saves\\
+= 模擬器的存檔資料夾：Mesen 將 <ROM 名稱>.sav 放在 Saves\，FCEUX 放在 sav\，RetroArch 放在 saves\
 
 Thefts
 = 偷竊次數
@@ -51811,7 +52405,7 @@ Slot 3: items and magic
 = 存檔位 3：物品和魔法
 
 The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
-= 模擬器的存檔資料夾：BlastEm 儲存在該遊戲的單獨資料夾中，Kega Fusion 儲存在 ROM 旁邊或其電池記憶體資料夾中，RetroArch 儲存在 saves\\ 中
+= 模擬器的存檔資料夾：BlastEm 儲存在該遊戲的單獨資料夾中，Kega Fusion 儲存在 ROM 旁邊或其電池記憶體資料夾中，RetroArch 儲存在 saves\ 中
 
 This amount has to be a multiple of 10.
 = 該數值必須是 10 的倍數。
@@ -51928,6 +52522,51 @@ Large young fish
 = 大型幼魚
 Realistic driving
 = 擬真駕駛
+
+Layered armour
+= 外觀裝備
+
+Add all layered armour
+= 新增全部外觀裝備
+
+Buddy layered armour
+= 隨從外觀裝備
+
+Add all buddy layered armour
+= 新增全部隨從外觀裝備
+
+Adds every piece the smithy can make, without spending zenny or materials.
+= 新增加工屋能製作的所有部件，不消耗金錢或素材。
+
+Every piece is already there.
+= 所有部件都已擁有。
+
+Piece to add
+= 要新增的部件
+
+Adds this piece to the ones you own.
+= 將此部件加入你擁有的部件。
+
+Only pieces the smithy can make are offered, not paid extras or event rewards. Sunbreak pieces need a Master Rank.
+= 只提供加工屋能製作的部件，不包括付費內容和活動獎勵。破曉的部件需要大師等級。
+
+Item sets ({0})
+= 道具組合 ({0})
+
+Item set
+= 道具組合
+
+What the set puts in your pouch when you pick it at the item box.
+= 在道具箱選擇此組合時放入道具袋的物品。
+
+Extractors
+= 提取器
+
+Utilities
+= 實用裝置
+
+Warp tech
+= 傳送裝置
 
 Raises each material you have to one full stack: 250 Ridge-Wood, 100 Wire and Sparker, 50 Chillwater, Metalburn and Metal Vessels, 25 of each root and Processed Metal Blocks, and 5 machine hearts, lenses, animal bones and skins. Blaze, Echo Shells, ammunition, treasure boxes, trade goods and collectibles are left alone.
 = 將你擁有的每種材料補到一整組：Ridge-Wood 250，Wire 和 Sparker 100，Chillwater、Metalburn 和 Metal Vessel 50，各種根莖（Root）和 Processed Metal Block 25，機械心臟（Heart）、鏡片（Lens）以及動物骨頭（Bone）和毛皮（Skin）5。Blaze、Echo Shell、彈藥、寶箱、交易品和收藏品保持不變。
@@ -52051,9 +52690,6 @@ Employee tax
 
 Next payment
 = 下次付款
-
-Garage
-= 車庫
 
 Streamer
 = 主播
@@ -53378,6 +54014,15 @@ Time pieces and tasks
 Decorations
 = 裝飾
 
+Learn every blueprint
+= 學會全部藍圖
+
+Ticks every gadget. The ones you know already stay as they are.
+= 勾選所有裝置。已經學會的保持不變。
+
+A ticked gadget can be built in the Lab. It still costs its newbucks and resources.
+= 勾選的裝置可以在實驗室製作，仍需花費新元和資源。
+
 Game screen: gold, glory and the five talents
 = 遊戲畫面：金幣、榮耀和五項天賦
 
@@ -54520,6 +55165,18 @@ Wooden boards
 
 Twine cord
 = 細繩
+
+The player of this Minecraft Bedrock world. Close the world in the game before you save. After you have played, open the newest .log file instead: the game starts a new one.
+= 這是該 Minecraft 基岩版世界的玩家。儲存前請先在遊戲中關閉該世界；遊玩之後遊戲會建立新檔案，請重新開啟最新的 .log。
+
+Potion
+= 藥水
+
+Potion {0}
+= 藥水 {0}
+
+{0} (longer)
+= {0}（延長）
 
 Air jump
 = 空中跳躍

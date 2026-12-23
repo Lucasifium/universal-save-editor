@@ -333,7 +333,7 @@ impl App {
                         _ => None,
                     },
                     edits: vec![],
-                    archive: d.layers.iter().find_map(|l| if let Layer::Copeck { name, .. } = l { Some(name.as_str()) } else { None }).map(|n| (n, d.zip_entries.as_slice(), newest.as_deref())),
+                    archive: d.layers.iter().find_map(|l| if let Layer::Copeck { name, .. } | Layer::Bnd4 { name, .. } = l { Some(name.as_str()) } else { None }).map(|n| (n, d.zip_entries.as_slice(), newest.as_deref())),
                     open_entry: None,
                 };
                 // Laid out to the window's width; a table or banner that is wider still (a phone)
@@ -366,7 +366,8 @@ impl App {
                 if ui.ctx().data_mut(|d| d.remove_temp::<bool>(want)).unwrap_or(false) && !WEB && d.path.is_file() {
                     self.backup_name = Some(String::new());
                 }
-                if let Some(e) = cx.open_entry {
+                // What was just typed comes first; the file can be switched after saving it.
+                if let Some(e) = cx.open_entry.filter(|_| edits.is_empty()) {
                     self.reopen_with(|o| o.zip_entry = Some(e));
                     return;
                 }
