@@ -68,20 +68,19 @@ fn owned_ticks(ui: &mut Ui, cx: &mut GameCtx, p: &str, all: &[(i64, &str)], slot
 fn equip(ui: &mut Ui, cx: &mut GameCtx, caption: &str, p: &str, own: &[i64], all: &[(i64, &str)], may_be_empty: bool) {
     let Some(cur) = cx.get(p).and_then(Value::as_i64) else { return };
     let mut pick = cur;
-    ui.horizontal(|ui| {
-        ui.label(caption); // i18n-ok: the caller passes a translated text
-        let text = if cur == NONE { tr("None").to_string() } else { name_of(all, cur) };
-        egui::ComboBox::from_id_salt(("cuphead_equip", p)).selected_text(text).show_ui(ui, |ui| {
-            if may_be_empty {
-                ui.selectable_value(&mut pick, NONE, tr("None"));
+    ui.label(caption); // i18n-ok: the caller passes a translated text
+    let text = if cur == NONE { tr("None").to_string() } else { name_of(all, cur) };
+    egui::ComboBox::from_id_salt(("cuphead_equip", p)).width(160.0).selected_text(text).show_ui(ui, |ui| {
+        if may_be_empty {
+            ui.selectable_value(&mut pick, NONE, tr("None"));
+        }
+        for id in own {
+            if *id != NONE {
+                ui.selectable_value(&mut pick, *id, name_of(all, *id));
             }
-            for id in own {
-                if *id != NONE {
-                    ui.selectable_value(&mut pick, *id, name_of(all, *id));
-                }
-            }
-        });
+        }
     });
+    ui.end_row();
     if pick != cur {
         cx.set(p, Value::from(pick));
     }
@@ -111,10 +110,12 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             let s = owned(cx, &format!("{inv}/_supers")).unwrap_or_default();
             let c = owned(cx, &format!("{inv}/_charms")).unwrap_or_default();
             panel(ui, &trf("Equipped, player {0}", &[&n]), |ui| {
-                equip(ui, cx, tr("Primary weapon"), &format!("{lo}/primaryWeapon"), &w, WEAPONS, false);
-                equip(ui, cx, tr("Secondary weapon"), &format!("{lo}/secondaryWeapon"), &w, WEAPONS, true);
-                equip(ui, cx, tr("Super"), &format!("{lo}/super"), &s, SUPERS, true);
-                equip(ui, cx, tr("Charm"), &format!("{lo}/charm"), &c, CHARMS, true);
+                egui::Grid::new(("cuphead_equipped", n)).num_columns(2).spacing([12.0, 6.0]).show(ui, |ui| {
+                    equip(ui, cx, tr("Primary weapon"), &format!("{lo}/primaryWeapon"), &w, WEAPONS, false);
+                    equip(ui, cx, tr("Secondary weapon"), &format!("{lo}/secondaryWeapon"), &w, WEAPONS, true);
+                    equip(ui, cx, tr("Super"), &format!("{lo}/super"), &s, SUPERS, true);
+                    equip(ui, cx, tr("Charm"), &format!("{lo}/charm"), &c, CHARMS, true);
+                });
                 ui.weak(tr("Only items the player owns can be equipped, so the game never loads a loadout it doesn't have."));
             });
         }
