@@ -66,7 +66,7 @@ fn data() -> &'static Data {
     static D: OnceLock<Data> = OnceLock::new();
     D.get_or_init(|| {
         let mut d = Data { bases: HashMap::new(), subs: HashMap::new(), uniques: HashMap::new(), affixes: HashMap::new(), trees: vec![] };
-        for line in include_str!("last_epoch.tsv").lines() {
+        for line in crate::packed_text!("fmt/last_epoch.tsv").lines() {
             let f: Vec<&'static str> = line.split('\t').collect();
             let n = |i: usize| f.get(i).and_then(|s| s.parse::<u16>().ok());
             match (f[0], f.len()) {

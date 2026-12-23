@@ -476,7 +476,7 @@ fn leaves(d: &[u8], key: u32, ty: u16) -> Vec<usize> {
     let mut out = vec![];
     let mut p = 4;
     while p + 13 <= d.len() {
-        let Some(i) = d[p..].windows(4).position(|w| w == k) else { break };
+        let Some(i) = crate::fmt::find_bytes(&d[p..], &k) else { break };
         let at = p + i;
         if at + 13 <= d.len() && d[at + 8] == 0 && d[at + 9] == 0 && u16::from_le_bytes([d[at + 10], d[at + 11]]) == ty && d[at + 12] == 0x0B {
             out.push(at + 13);

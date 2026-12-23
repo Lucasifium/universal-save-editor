@@ -22,7 +22,7 @@ const MAX_CHIP: u8 = 60;
 
 fn names() -> &'static HashMap<&'static str, &'static str> {
     static T: OnceLock<HashMap<&'static str, &'static str>> = OnceLock::new();
-    T.get_or_init(|| include_str!("data/saofb_items.tsv").lines().filter_map(|l| l.split_once('\t')).collect())
+    T.get_or_init(|| crate::packed_text!("fmt/data/saofb_items.tsv").lines().filter_map(|l| l.split_once('\t')).collect())
 }
 
 /// The lengths of the item codes, shortest first.

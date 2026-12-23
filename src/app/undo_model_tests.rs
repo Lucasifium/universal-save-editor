@@ -208,7 +208,6 @@ fn folder(tag: &str) -> PathBuf {
 
 #[test]
 fn undo_redo_follow_the_model_on_every_synthetic_save() {
-    let _l = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
     crate::i18n::set(Some("en"));
     let dir = folder("synthetic");
     let ctx = egui::Context::default();
@@ -237,7 +236,6 @@ fn undo_redo_follow_the_model_on_every_synthetic_save() {
 #[test]
 #[ignore]
 fn undo_redo_model_on_files() {
-    let _l = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
     crate::i18n::set(Some("en"));
     let list = std::fs::read_to_string(std::env::var("SAVE_EDITOR_SCAN").expect("SAVE_EDITOR_SCAN")).unwrap();
     let ctx = egui::Context::default();
@@ -266,7 +264,6 @@ fn undo_redo_model_on_files() {
 /// edit), or undo would skip a state.
 #[test]
 fn an_edit_typed_back_does_not_merge_into_the_step_before() {
-    let _l = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
     crate::i18n::set(Some("en"));
     let dir = folder("typed-back");
     let path = dir.join("save.json");

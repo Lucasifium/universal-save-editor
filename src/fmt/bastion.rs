@@ -73,7 +73,7 @@ fn size(d: &[u8], at: &mut usize, most: usize) -> Option<usize> {
 
 /// Every counter of every group, or nothing when the groups do not read to their end.
 fn counters(d: &[u8]) -> Option<Vec<Counter<'_>>> {
-    let general = d.windows(GENERAL.len()).position(|w| w == GENERAL)?;
+    let general = crate::fmt::find_bytes(d, GENERAL)?;
     let mut at = general.checked_sub(4)?;
     let groups = size(d, &mut at, MOST_GROUPS)?;
     let mut all = vec![];
@@ -94,7 +94,7 @@ fn seal(d: &mut Vec<u8>) {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.get(4..8) == Some(VERSION) && d.windows(GENERAL.len()).any(|w| w == GENERAL) && int(d, 0) == Some(adler32(&d[4..]) as i32)
+    d.get(4..8) == Some(VERSION) && crate::fmt::find_bytes(d, GENERAL).is_some() && int(d, 0) == Some(adler32(&d[4..]) as i32)
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {

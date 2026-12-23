@@ -81,7 +81,7 @@ struct Row {
 fn rows(key: &str) -> &'static [Row] {
     static ROWS: OnceLock<HashMap<&'static str, Vec<Row>>> = OnceLock::new();
     let all = ROWS.get_or_init(|| {
-        let text = include_str!("data/castlevania.tsv");
+        let text = crate::packed_text!("fmt/data/castlevania.tsv");
         let hex = |s: &str| usize::from_str_radix(s, 16).unwrap_or(0);
         let lists: HashMap<&str, Vec<(String, u64)>> = text
             .lines()

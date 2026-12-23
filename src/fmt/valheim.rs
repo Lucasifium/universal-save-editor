@@ -66,7 +66,7 @@ const PROFILE_OK: std::ops::RangeInclusive<i32> = 33..=47;
 const PLAYER_OK: std::ops::RangeInclusive<i32> = 24..=34;
 const INVENTORY_OK: std::ops::RangeInclusive<i32> = 101..=110;
 
-const ITEM_TABLE: &str = include_str!("data/valheim_items.tsv");
+static ITEM_TABLE: std::sync::LazyLock<&str> = std::sync::LazyLock::new(|| crate::packed_text!("fmt/data/valheim_items.tsv"));
 
 /// One of the game's items.
 pub struct Item {
@@ -411,7 +411,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 pub const BIOME_NAMES: [&str; 9] = ["Meadows", "BlackForest", "Swamp", "Mountain", "Plains", "Mistlands", "AshLands", "DeepNorth", "Ocean"];
 
 /// The game's recipe and material keys (`data/valheim_unlocks.txt`: `R` recipes, `M` materials).
-const UNLOCKS: &str = include_str!("data/valheim_unlocks.txt");
+static UNLOCKS: std::sync::LazyLock<&str> = std::sync::LazyLock::new(|| crate::packed_text!("fmt/data/valheim_unlocks.txt"));
 
 fn unlock_keys(tag: char) -> impl Iterator<Item = &'static str> {
     UNLOCKS.lines().filter_map(move |l| l.strip_prefix(tag).and_then(|k| k.strip_prefix(' ')))
@@ -1379,7 +1379,6 @@ pub mod tests {
     #[test]
     fn a_layout_that_does_not_read_to_its_end_opens_read_only() {
         // The note is translated as the save is read; other tests change the language.
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         let mut d = synthetic_packed();
         // Claim one more item than the record holds.
         let at = d.windows(2).position(|w| w == [3, 0]).unwrap();
@@ -1401,7 +1400,6 @@ pub mod tests {
     #[test]
     fn newer_characters_open_read_only() {
         // The note is translated as the save is read; other tests change the language.
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         let mut d = synthetic(37);
         d[4..8].copy_from_slice(&48i32.to_le_bytes());
         rehash(&mut d);
