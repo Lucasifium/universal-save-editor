@@ -1,0 +1,52 @@
+@missions|0=Trouble in Paradise|1=Precious Cargo|2=Dangerous Pursuit|3=Bad Diplomacy|4=Cold Reception|5=Night of the Jackal|6=Streets of Bucharest|7=Fire & Water|8=Forbidden Depths|9=Poseidon|10=Mediterranean Crisis|11=Evil Summit
+@medals|0=-|1=Bronze|2=Silver|3=Gold|4=Platinum
+#Slot|f8|8
+General>Current Mission|24|u32|@missions
+Gold Rewards>Golden Gun|b8|w0
+Gold Rewards>Golden CH-6|bc|w0
+Gold Rewards>Unlimited Missiles|c0|w0
+Gold Rewards>Golden Accuracy|c4|w0
+Gold Rewards>Golden Clip|c8|w0
+Gold Rewards>Golden Grenades|cc|w0
+Gold Rewards>Lotus Esprit|d0|w0
+Gold Rewards>Rapid Fire|d4|w0
+Gold Rewards>Golden Armor|d8|w0
+Gold Rewards>Golden Bullets|dc|w0
+Gold Rewards>Regenerative Armor|e0|w0
+Gold Rewards>Unlimited Ammo|e4|w0
+Platinum Rewards>MP Map - Rocket Manor|88|w0
+Platinum Rewards>MP Game Mode - Golden Gun|8c|w0
+Platinum Rewards>MP Model - Stealth Bond|90|w0
+Platinum Rewards>MP Powerup - Gravity Boots|94|w0
+Platinum Rewards>MP Model - Guard|98|w0
+Platinum Rewards>MP Weapon - Viper|9c|w0
+Platinum Rewards>MP Model - Alpine Guard|a0|w0
+Platinum Rewards>MP Weapon - Calypso|a4|w0
+Platinum Rewards>MP Modifier - Full Arsenal|a8|w0
+Platinum Rewards>MP Model - Cyclops Oil Guard|ac|w0
+Platinum Rewards>MP Model - Poseidon Guard|b0|w0
+Platinum Rewards>MP Model - Carrier Guard|b4|w0
+Missions>Trouble in Paradise>High Score|28|u32|0..999999999
+Missions>Trouble in Paradise>Medal|78|u8|@medals
+Missions>Precious Cargo>High Score|2c|u32|0..999999999
+Missions>Precious Cargo>Medal|79|u8|@medals
+Missions>Dangerous Pursuit>High Score|30|u32|0..999999999
+Missions>Dangerous Pursuit>Medal|7a|u8|@medals
+Missions>Bad Diplomacy>High Score|34|u32|0..999999999
+Missions>Bad Diplomacy>Medal|7b|u8|@medals
+Missions>Cold Reception>High Score|38|u32|0..999999999
+Missions>Cold Reception>Medal|7c|u8|@medals
+Missions>Night of the Jackal>High Score|3c|u32|0..999999999
+Missions>Night of the Jackal>Medal|7d|u8|@medals
+Missions>Streets of Bucharest>High Score|40|u32|0..999999999
+Missions>Streets of Bucharest>Medal|7e|u8|@medals
+Missions>Fire & Water>High Score|44|u32|0..999999999
+Missions>Fire & Water>Medal|7f|u8|@medals
+Missions>Forbidden Depths>High Score|48|u32|0..999999999
+Missions>Forbidden Depths>Medal|80|u8|@medals
+Missions>Poseidon>High Score|4c|u32|0..999999999
+Missions>Poseidon>Medal|81|u8|@medals
+Missions>Mediterranean Crisis>High Score|50|u32|0..999999999
+Missions>Mediterranean Crisis>Medal|82|u8|@medals
+Missions>Evil Summit>High Score|54|u32|0..999999999
+Missions>Evil Summit>Medal|83|u8|@medals

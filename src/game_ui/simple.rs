@@ -41,6 +41,7 @@ mod hardpc_specs;
 mod ps_specs;
 mod ps2_specs;
 mod retro_specs;
+mod layout_specs;
 mod n64_specs;
 mod spec_texts;
 mod specs;
@@ -1467,7 +1468,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.name == "Final Fantasy Pixel Remaster (I-VI)" {
         super::ffpr::show(ui, cx);
     }
-    if s.kind == Some(crate::fmt::ff12::KIND) {
+    if [crate::fmt::ff12::KIND, crate::fmt::ff12::KIND_PS2].map(Some).contains(&s.kind) {
         super::ff12::show(ui, cx);
     }
     if s.kind == Some(crate::fmt::ff13::KIND) {
@@ -2258,6 +2259,10 @@ pub fn texts() -> Vec<&'static str> {
         if s.name.starts_with("Castlevania") && s.name != "Castlevania: Symphony of the Night" {
             let whole = out.split_off(from);
             out.extend(whole.iter().flat_map(|t| t.split(": ")).filter(|t| !t.contains(" of ") || t.contains('.')));
+        }
+        if s.kind.is_some_and(|k| crate::fmt::layouts::LAYOUTS.iter().any(|l| l.kind == k)) {
+            let whole = out.split_off(from);
+            out.extend(whole.iter().map(|t| if t.starts_with("Slot ") { t.split_once(": ").map_or(*t, |(_, rest)| rest) } else { t }));
         }
     }
     out.extend(TABLE_MAX.iter().filter_map(|(_, _, l)| l.max.as_ref()).map(|m| m.about));
