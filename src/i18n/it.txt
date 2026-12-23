@@ -57002,7 +57002,7 @@ Game screen: the last opponent beaten, wins, losses, circuit scores and best tim
 = Schermata del gioco: l'ultimo avversario battuto, vittorie, sconfitte, punteggi dei circuiti e tempi migliori di tutti gli otto slot
 
 Heal
-= Heal
+= Guarigione
 
 Herb
 = Herb
@@ -58392,6 +58392,128 @@ Lip balance
 
 Manuals
 = Manual
+
+# F.E.A.R.
+
+A slot such as Slot01.sav from the game's folder in Public Documents. Extraction Point and Perseus Mandate open too.
+= Uno slot come Slot01.sav dalla cartella del gioco in Documenti pubblici. Si aprono anche Extraction Point e Perseus Mandate.
+Game screen: health, slow motion, medkits and ammo
+= Schermata di gioco: salute, rallentatore, medikit e munizioni
+Semi-automatic rifle
+= Fucile semiautomatico
+Advanced rifle
+= Fucile avanzato
+Penetrator
+= Sparachiodi
+Repeating cannon
+= Cannone a ripetizione
+Particle weapon
+= Arma a particelle
+Laser carbine
+= Carabina laser
+Lightning gun
+= Cannone a fulmini
+Proximity mines
+= Mine di prossimità
+Remote bombs
+= Bombe a distanza
+Turrets
+= Torrette
+Slow motion
+= Rallentatore
+
+# Arcanum: Of Steamworks and Magick Obscura
+
+A slot's .tfaf file, such as Slot0001.tfaf, from modules/Arcanum/Save in the game folder. Leave the .tfai file next to it.
+= Il file .tfaf di uno slot, come Slot0001.tfaf, da modules/Arcanum/Save nella cartella del gioco. Lascia accanto il file .tfai.
+Game screen: gold, experience, attributes and skills
+= Schermata di gioco: oro, esperienza, attributi e abilità
+Beauty
+= Bellezza
+Backstab
+= Pugnalata alle spalle
+Pick pocket
+= Borseggio
+Prowling
+= Aggirarsi
+Spot trap
+= Individuare trappole
+Apprentice
+= Apprendista
+Expert
+= Esperto
+Master
+= Maestro
+Conveyance
+= Trasporto
+Divination
+= Divinazione
+Meta
+= Meta
+Morph
+= Metamorfosi
+Black necromancy
+= Necromanzia nera
+White necromancy
+= Necromanzia bianca
+Phantasm
+= Illusioni
+Temporal
+= Temporale
+Herbology
+= Erboristeria
+Chemistry
+= Chimica
+Electric
+= Elettricità
+Gunsmithy
+= Armeria
+Therapeutics
+= Terapeutica
+Fate points
+= Punti fato
+
+# Mount & Blade
+
+sg00.sav and the others from the Native folder. Saves of the first game open here; Warband and With Fire & Sword have screens of their own. Gold, experience, attributes, skills, companions and troops. Close the game first.
+= sg00.sav e gli altri dalla cartella Native. Qui si aprono i salvataggi del primo gioco; Warband e With Fire & Sword hanno schermate proprie. Oro, esperienza, attributi, abilità, compagni e truppe. Chiudi prima il gioco.
+Game screen: gold, experience, attributes, skills, companions and troops
+= Schermata di gioco: oro, esperienza, attributi, abilità, compagni e truppe
+
+# The Bureau: XCOM Declassified
+
+An XSave file from the Steam folder. The game keeps one for each mission. Experience and kills. Close the game first.
+= Un file XSave dalla cartella di Steam. Il gioco ne tiene uno per missione. Esperienza e uccisioni. Chiudi prima il gioco.
+Game screen: experience and kills
+= Schermata di gioco: esperienza e uccisioni
+Field commander
+= Comandante sul campo
+Commando
+= Commando
+Recon
+= Ricognitore
+
+# Ghost Master
+
+The .sav file of the slot you play, from SaveGames. Gold plasm and hauntings. Close the game first.
+= Il file .sav dello slot in uso, in SaveGames. Plasma dorato e infestazioni. Chiudi prima il gioco.
+Game screen: gold plasm and hauntings
+= Schermata di gioco: plasma dorato e infestazioni
+Gold plasm
+= Plasma dorato
+Hauntings
+= Infestazioni
+Hauntings finished
+= Infestazioni completate
+Haunters
+= Spettri
+
+# The Lord of the Rings: The Battle for Middle-earth
+
+A campaign .sav file from the Save folder. Every unit that has fought in your armies is listed. Skirmish saves can't be opened here. Units, levels, experience and kills. Close the game first.
+= Un file .sav della campagna dalla cartella Save. È elencata ogni unità dei tuoi eserciti che ha combattuto. I salvataggi delle schermaglie non si aprono qui. Unità, livelli, esperienza e uccisioni. Chiudi prima il gioco.
+Game screen: units, levels, experience and kills
+= Schermata di gioco: unità, livelli, esperienza e uccisioni
 Two-handed melee
 = Mischia a due mani
 
@@ -59100,6 +59222,93 @@ Ellie
 Abby
 = Abby
 
+# Codename: Panzers, Phase One
+
+Any .save file from the SaveGames folder of a campaign. The experience of the units can be changed before a mission and after you win it, but not during one. Prestige, units and experience. Close the game first.
+= Un qualsiasi file .save di una campagna, nella cartella SaveGames. L'esperienza delle unità si può modificare prima di una missione e dopo averla vinta, ma non durante. Prestigio, unità e esperienza. Chiudi prima il gioco.
+Game screen: prestige, units and experience
+= Schermata di gioco: prestigio, unità e esperienza
+
+# Lost Planet 3
+
+SPCheckpoint0.sav from the SaveSlot folder you play. Ammo can be changed for the weapons you carry. T-Energy and ammo. Close the game first.
+= SPCheckpoint0.sav nella cartella SaveSlot della tua partita. Le munizioni si possono modificare per le armi che porti. Energia termica e munizioni. Chiudi prima il gioco.
+Game screen: T-Energy and ammo
+= Schermata di gioco: energia termica e munizioni
+T-Energy
+= Energia termica
+Halberd rifle
+= Fucile Halberd
+Disc grenades
+= Granate a disco
+Pulse rifle
+= Fucile a impulsi
+
+# The Evil Within 2
+
+global.tsb from the GAME-SLOT folder you play. The other files next to it stay as they are. Green gel, weapon parts, crafting materials and ammo. Close the game first.
+= global.tsb nella cartella GAME-SLOT della tua partita. Gli altri file accanto restano invariati. Gel verde, parti per armi, materiali da creazione e munizioni. Chiudi prima il gioco.
+Game screen: green gel, weapon parts, crafting materials and ammo
+= Schermata di gioco: gel verde, parti per armi, materiali da creazione e munizioni
+Red gel
+= Gel rosso
+High-grade weapon parts
+= Parti per armi di alta qualità
+Pipes
+= Tubi
+Nails
+= Chiodi
+Smoke powder
+= Polvere fumogena
+Coolant
+= Refrigerante
+Sniper rifle ammo
+= Munizioni per fucile di precisione
+Harpoon bolts
+= Dardi arpione
+Shock bolts
+= Dardi elettrici
+Smoke bolts
+= Dardi fumogeni
+Cryo bolts
+= Dardi criogenici
+Explosive bolts
+= Dardi esplosivi
+Wire bolts
+= Dardi a filo
+Medical kits
+= Kit medici
+
+# Crash Bandicoot N. Sane Trilogy
+
+ALCHEMYXSAVE_0 to 3 are Crash 1, 4 to 7 are Crash 2 and 8 to 11 are Crash 3. Every game's lives can be changed, the rest only for Crash 3. Lives, gems, relics and super powers. Close the game first.
+= ALCHEMYXSAVE_0-3 sono di Crash 1, 4-7 di Crash 2 e 8-11 di Crash 3. Le vite si possono cambiare in ogni gioco, il resto solo in Crash 3. Vite, gemme, reliquie e superpoteri. Chiudi prima il gioco.
+Game screen: lives, gems, relics and super powers
+= Schermata di gioco: vite, gemme, reliquie e superpoteri
+Super powers
+= Superpoteri
+Super Charged Body Slam
+= Super schiacciata
+Death Tornado Spin
+= Tornado mortale
+Fruit Bazooka
+= Bazooka alla frutta
+Speed Shoes
+= Scarpe veloci
+Clear gem
+= Gemma bianca
+Second gem
+= Seconda gemma
+Colored gem
+= Gemma colorata
+Sapphire relics
+= Reliquie di zaffiro
+Gold relics
+= Reliquie d'oro
+Platinum relics
+= Reliquie di platino
+Completion
+= Completamento
 # data/games, indies 5
 
 # src/game_ui/darkest.rs

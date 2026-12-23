@@ -57034,7 +57034,7 @@ Game screen: the last opponent beaten, wins, losses, circuit scores and best tim
 = 游戏页面：最后击败的对手、胜负场数、巡回赛分数和最佳时间，涵盖全部八个存档位
 
 Heal
-= Heal
+= 治疗
 
 Herb
 = Herb
@@ -58424,6 +58424,128 @@ Lip balance
 
 Manuals
 = 平衡滑行
+
+# F.E.A.R.
+
+A slot such as Slot01.sav from the game's folder in Public Documents. Extraction Point and Perseus Mandate open too.
+= 公用文档中游戏文件夹里的 Slot01.sav 等存档。Extraction Point 和 Perseus Mandate 的存档也能打开。
+Game screen: health, slow motion, medkits and ammo
+= 游戏界面：生命值、慢动作、医疗包和弹药
+Semi-automatic rifle
+= 半自动步枪
+Advanced rifle
+= 先进步枪
+Penetrator
+= 穿钉枪
+Repeating cannon
+= 连发炮
+Particle weapon
+= 粒子武器
+Laser carbine
+= 激光卡宾枪
+Lightning gun
+= 闪电枪
+Proximity mines
+= 感应地雷
+Remote bombs
+= 遥控炸弹
+Turrets
+= 炮塔
+Slow motion
+= 慢动作
+
+# Arcanum: Of Steamworks and Magick Obscura
+
+A slot's .tfaf file, such as Slot0001.tfaf, from modules/Arcanum/Save in the game folder. Leave the .tfai file next to it.
+= 游戏文件夹 modules/Arcanum/Save 中某个存档的 .tfaf 文件，例如 Slot0001.tfaf。旁边的 .tfai 文件请保留。
+Game screen: gold, experience, attributes and skills
+= 游戏界面：金币、经验、属性和技能
+Beauty
+= 美貌
+Backstab
+= 背刺
+Pick pocket
+= 扒窃
+Prowling
+= 潜行
+Spot trap
+= 发现陷阱
+Apprentice
+= 学徒
+Expert
+= 专家
+Master
+= 大师
+Conveyance
+= 传送
+Divination
+= 预言
+Meta
+= 元魔法
+Morph
+= 变形
+Black necromancy
+= 黑死灵术
+White necromancy
+= 白死灵术
+Phantasm
+= 幻象
+Temporal
+= 时间
+Herbology
+= 草药学
+Chemistry
+= 化学
+Electric
+= 电学
+Gunsmithy
+= 枪械制造
+Therapeutics
+= 治疗学
+Fate points
+= 命运点数
+
+# Mount & Blade
+
+sg00.sav and the others from the Native folder. Saves of the first game open here; Warband and With Fire & Sword have screens of their own. Gold, experience, attributes, skills, companions and troops. Close the game first.
+= Native 文件夹中的 sg00.sav 等存档。这里打开的是初代游戏的存档；Warband 和 With Fire & Sword 有各自的界面。金币、经验、属性、技能、同伴和部队。请先关闭游戏。
+Game screen: gold, experience, attributes, skills, companions and troops
+= 游戏界面：金币、经验、属性、技能、同伴和部队
+
+# The Bureau: XCOM Declassified
+
+An XSave file from the Steam folder. The game keeps one for each mission. Experience and kills. Close the game first.
+= Steam 文件夹中的 XSave 文件。游戏为每个任务保存一个。经验和击杀数。请先关闭游戏。
+Game screen: experience and kills
+= 游戏界面：经验和击杀数
+Field commander
+= 战地指挥官
+Commando
+= 突击兵
+Recon
+= 侦察兵
+
+# Ghost Master
+
+The .sav file of the slot you play, from SaveGames. Gold plasm and hauntings. Close the game first.
+= SaveGames 中你所用存档位的 .sav 文件。黄金灵质和闹鬼地点。请先关闭游戏。
+Game screen: gold plasm and hauntings
+= 游戏界面：黄金灵质和闹鬼地点
+Gold plasm
+= 黄金灵质
+Hauntings
+= 闹鬼地点
+Hauntings finished
+= 已完成的闹鬼地点
+Haunters
+= 鬼魂
+
+# The Lord of the Rings: The Battle for Middle-earth
+
+A campaign .sav file from the Save folder. Every unit that has fought in your armies is listed. Skirmish saves can't be opened here. Units, levels, experience and kills. Close the game first.
+= Save 文件夹中的战役 .sav 文件。会列出你军队中参加过战斗的每支部队。这里无法打开遭遇战存档。货币、等级、经验和击杀数。请先关闭游戏。
+Game screen: units, levels, experience and kills
+= 游戏界面：货币、等级、经验和击杀数
 Two-handed melee
 = 双手近战
 
@@ -59132,6 +59254,93 @@ Ellie
 Abby
 = 艾比
 
+# Codename: Panzers, Phase One
+
+Any .save file from the SaveGames folder of a campaign. The experience of the units can be changed before a mission and after you win it, but not during one. Prestige, units and experience. Close the game first.
+= SaveGames 文件夹中任意一个战役 .save 文件。部队的经验值可在任务开始前和获胜后修改，任务进行中不能修改。威望、货币和经验。请先关闭游戏。
+Game screen: prestige, units and experience
+= 游戏界面：威望、货币和经验
+
+# Lost Planet 3
+
+SPCheckpoint0.sav from the SaveSlot folder you play. Ammo can be changed for the weapons you carry. T-Energy and ammo. Close the game first.
+= 你所玩存档的 SaveSlot 文件夹中的 SPCheckpoint0.sav。可修改随身武器的弹药。热能和弹药。请先关闭游戏。
+Game screen: T-Energy and ammo
+= 游戏界面：热能和弹药
+T-Energy
+= 热能
+Halberd rifle
+= Halberd 步枪
+Disc grenades
+= 圆盘手雷
+Pulse rifle
+= 脉冲步枪
+
+# The Evil Within 2
+
+global.tsb from the GAME-SLOT folder you play. The other files next to it stay as they are. Green gel, weapon parts, crafting materials and ammo. Close the game first.
+= 你所玩存档的 GAME-SLOT 文件夹中的 global.tsb。旁边的其他文件保持不变。绿色凝胶、武器零件、制作材料和弹药。请先关闭游戏。
+Game screen: green gel, weapon parts, crafting materials and ammo
+= 游戏界面：绿色凝胶、武器零件、制作材料和弹药
+Red gel
+= 红色凝胶
+High-grade weapon parts
+= 高级武器零件
+Pipes
+= 管子
+Nails
+= 钉子
+Smoke powder
+= 烟雾粉
+Coolant
+= 冷却剂
+Sniper rifle ammo
+= 狙击步枪弹药
+Harpoon bolts
+= 鱼叉弩箭
+Shock bolts
+= 电击弩箭
+Smoke bolts
+= 烟雾弩箭
+Cryo bolts
+= 冰冻弩箭
+Explosive bolts
+= 爆炸弩箭
+Wire bolts
+= 绊线弩箭
+Medical kits
+= 医疗包
+
+# Crash Bandicoot N. Sane Trilogy
+
+ALCHEMYXSAVE_0 to 3 are Crash 1, 4 to 7 are Crash 2 and 8 to 11 are Crash 3. Every game's lives can be changed, the rest only for Crash 3. Lives, gems, relics and super powers. Close the game first.
+= ALCHEMYXSAVE_0 至 3 属于《古惑狼 1》，4 至 7 属于《古惑狼 2》，8 至 11 属于《古惑狼 3》。每部游戏的生命数都可以修改，其余内容只能在第三部中修改。生命、宝石、圣物和超能力。请先关闭游戏。
+Game screen: lives, gems, relics and super powers
+= 游戏界面：生命、宝石、圣物和超能力
+Super powers
+= 超能力
+Super Charged Body Slam
+= 超级泰山压顶
+Death Tornado Spin
+= 死亡龙卷旋风
+Fruit Bazooka
+= 水果火箭筒
+Speed Shoes
+= 疾速跑鞋
+Clear gem
+= 白宝石
+Second gem
+= 第二颗宝石
+Colored gem
+= 彩色宝石
+Sapphire relics
+= 蓝宝石圣物
+Gold relics
+= 黄金圣物
+Platinum relics
+= 白金圣物
+Completion
+= 完成度
 # data/games, indies 5
 
 # src/game_ui/darkest.rs

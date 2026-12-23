@@ -1,0 +1,14 @@
+name = "Lost Planet 3"
+tab = "Ammo"
+accent = [90, 150, 190]
+kind = "Lost Planet 3 save"
+markers = ["/Player/T-Energy"]
+subtitle = '''SPCheckpoint0.sav from the SaveSlot folder you play. Ammo can be changed for the weapons you carry. T-Energy and ammo. Close the game first.'''
+tiles = [
+    ["T-Energy", "/Player/T-Energy"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
