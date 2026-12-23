@@ -562,8 +562,12 @@ impl Backend for FieldsBackend {
             Kind::F32 => crate::tree::round_f32(v),
             // Above 16,777,216 a 32-bit float can't hold every whole number.
             Kind::F32Int => v.as_i64().map_or(v, |n| Value::from(n as f32 as i64)),
-            // Money is shown as a decimal number, so `500` and `500.0` are the same amount.
-            Kind::CentsF32 | Kind::CentsI32 | Kind::TenthsI32 | Kind::TenthsU16 | Kind::PercentF32 | Kind::PercentU8 | Kind::PartsI32(_) => v.as_f64().map_or(v, crate::tree::num),
+            // Shown as a decimal number, and as the nearest one the save can hold.
+            Kind::CentsF32 | Kind::CentsI32 | Kind::TenthsI32 | Kind::TenthsU16 | Kind::PercentF32 | Kind::PercentU8 | Kind::PartsI32(_) => {
+                let l = &self.leaves[leaf];
+                let held = encode(l, &v).ok().and_then(|b| read(&b, 0, l.kind, l.big_endian));
+                held.or_else(|| v.as_f64().map(crate::tree::num)).unwrap_or(v)
+            }
             _ => v,
         }
     }

@@ -27,6 +27,7 @@ const INITIAL_CASH: usize = 32;
 const LOAN: usize = 36;
 const FEE: usize = 44;
 const MAX_LOAN: usize = 3380;
+const LOAN_HASH: usize = 5128;
 const FLAGS: usize = 40;
 const RESEARCH: usize = 67;
 const GUEST_HAPPINESS: usize = 3373;
@@ -187,6 +188,13 @@ fn scramble(x: u32) -> u32 {
     x.rotate_right(13) ^ 0xF4EC_9621
 }
 
+/// The game's check over the starting cash, the loan and the maximum loan of the park data at `t`.
+fn loan_hash(d: &[u8], t: usize) -> Option<u32> {
+    let v = 0x0070_093A_u32.wrapping_sub(u32_at(d, t + INITIAL_CASH)?).rotate_right(5);
+    let v = v.wrapping_sub(u32_at(d, t + LOAN)?).rotate_right(7);
+    Some(v.wrapping_add(u32_at(d, t + MAX_LOAN)?).rotate_right(3))
+}
+
 /// Cheap test before any unpacking: the first chunk is the rotated 32-byte header.
 pub fn maybe(d: &[u8]) -> bool {
     d.len() > 100_000 && d[0] == 3 && u32_at(d, 1) == Some(0x20)
@@ -211,10 +219,7 @@ pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
     while p < body {
         let enc = d[p];
         let len = u32_at(d, p + 1)? as usize;
-        let end = p + 5 + len;
-        if end > body {
-            return None;
-        }
+        let end = (p + 5).checked_add(len).filter(|&e| e <= body)?;
         chunks.push((p, enc, end));
         p = end;
     }
@@ -239,6 +244,11 @@ pub fn close(p: &Packed, data: &[u8]) -> Result<Vec<u8>, String> {
     inner[tail + CASH..tail + CASH + 4].copy_from_slice(&scramble(cash).to_le_bytes());
     if inner == **p.original {
         return Ok((*p.file).clone());
+    }
+    let before = tail_at(&p.original).ok_or("the park data has the wrong size")?;
+    if loan_hash(&p.original, before) == u32_at(&p.original, before + LOAN_HASH) {
+        let hash = loan_hash(&inner, tail).ok_or("short park data")?;
+        inner[tail + LOAN_HASH..tail + LOAN_HASH + 4].copy_from_slice(&hash.to_le_bytes());
     }
     let packed = rle_encode(&inner);
     let mut out = (*p.prefix).clone();
@@ -383,6 +393,16 @@ mod tests {
     }
 
     #[test]
+    fn loan_check_matches_a_new_park() {
+        // A park with 10,000 in cash, the same loan and a maximum of 20,000.
+        let mut d = vec![0u8; 6000];
+        for (at, n) in [(INITIAL_CASH, 100_000u32), (LOAN, 100_000), (MAX_LOAN, 200_000)] {
+            d[at..at + 4].copy_from_slice(&n.to_le_bytes());
+        }
+        assert_eq!(loan_hash(&d, 0), Some(0x5D34_6223));
+    }
+
+    #[test]
     fn guests_rides_and_rules_edit() {
         let mut d = vec![0u8; 4 + 10_000 * ENTITY + TAIL];
         let t = d.len() - TAIL;
@@ -419,6 +439,11 @@ mod tests {
         ] {
             doc.set(p, v).unwrap();
         }
+        // One byte can't hold every percentage, so the screen shows what the save will hold.
+        let mut half = parse(&d).unwrap();
+        half.set("/Guests/Guest 7/Happiness", serde_json::json!(50)).unwrap();
+        half.set("/Rides/Zoom/Price", serde_json::json!(4.3)).unwrap();
+        assert_eq!(parse(&half.to_bytes().unwrap()).unwrap().view, half.view);
         let out = doc.to_bytes().unwrap();
         let changed: Vec<usize> = (0..d.len()).filter(|&i| d[i] != out[i]).collect();
         assert_eq!(changed, [4 + 0x3A, 4 + 0x3B, t + FLAGS, t + OBJECTIVE, r + RIDE + 0x197]);
