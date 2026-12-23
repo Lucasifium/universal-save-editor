@@ -8,6 +8,19 @@
 - Red Dead Redemption 2: weapons, ammo, food and skins are listed under their names from the game, and most compendium entries that showed as a number now have a name.
 - Fallout and Fallout 2: saves from Fallout with its 1.2 patch open on their screen, and nearly every item in the inventory has a name.
 - Wasteland 3: learn any skill or perk, items listed by name, and a tab to add weapons, armor, mods, ammo and supplies.
+- Baldur's Gate, Baldur's Gate II and Icewind Dale: the original releases now have their own places in the games list.
+- Crash Bandicoot N. Sane Trilogy: new screen for lives in all three games, and for gems, relics and super powers in Crash 3.
+- The Evil Within 2: new screen for gel, weapon parts, crafting materials and ammo.
+- Lost Planet 3: new screen for T-Energy and ammo.
+- Codename: Panzers, Phase Two: new screen for prestige and the experience of your units.
+- Codename: Panzers, Phase One: new screen for prestige and the experience of your units.
+- The Lord of the Rings: The Battle for Middle-earth: new screen for the level, experience and kills of your campaign armies.
+- Ghost Master: new screen for gold plasm, open hauntings and scores.
+- The Bureau: XCOM Declassified: new screen for the experience and kills of every agent.
+- Mount & Blade (2008): new screen for gold, experience, attributes, skills, companions and troops.
+- Mount & Blade: Warband: saves with captured lords among the prisoners open.
+- Arcanum: new screen for gold, experience, attributes, skills, magick and technology.
+- F.E.A.R., Extraction Point and Perseus Mandate: new screen for health, armor, slow motion, medkits and ammo.
 - WEBFISHING: tick the lures, bait, clothes, looks and titles you own.
 - Neon White: medals, gifts and best times for every level and side quest, plus missions and level rushes.
 - My Time at Sandrock: knowledge points and friendships.
