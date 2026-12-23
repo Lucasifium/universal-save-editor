@@ -51,9 +51,15 @@ fn named(d: &[u8], o: &Range<usize>, from: usize, texts: &[&[u8]]) -> Option<(St
         "Bridge K" => "Bridge Kit",
         "EQuake" => "Earthquake",
         "SSheep" => "Super Sheep",
+        "Allaction" => "All Action",
+        "LOTL" => "Lady of the Lake",
+        "Uther PT" => "Uther Pendragon",
         name => name,
     };
-    Some((name.to_string(), u32_at(d, end)?, end + 4))
+    // Some are written in small letters: `chute1`, `egyptian1`.
+    let mut letters = name.chars();
+    let name: String = letters.next().into_iter().flat_map(char::to_uppercase).chain(letters).collect();
+    Some((name, u32_at(d, end)?, end + 4))
 }
 
 fn locks(file: &File, d: &[u8]) -> Option<(bool, Vec<Lock>)> {
@@ -184,7 +190,7 @@ mod tests {
     fn forts_missions_have_names() {
         let lock: &[&[u8]] = &[&[1, 7, 0, 0, 0, 0, 1]];
         let levels: &[&[u8]] = &[&[3, 0, 0, 0, 0, 0, 0, 0, 2, 5, 0, 0, 0, 0, 0], &[3, 0, 0, 0, 0, 0, 0, 0, 3, 5, 0, 0, 0, 0, 1]];
-        let d = save(&[("Lock", lock), ("LevelLock", levels)], &["", "FE.Flag.Greek1", "FE.B.Name.E.Mission1", "Text.Level.Deathmatch2"]);
+        let d = save(&[("Lock", lock), ("LevelLock", levels)], &["", "FE.Flag.Greek1", "FE.B.Name.E.Mission1", "Text.Level.deathmatch2"]);
         let doc = parse(&d).unwrap();
         assert_eq!(doc.kind_name, FORTS);
         assert_eq!(doc.view["Missions"], serde_json::json!({"Egyptian 1": {"Unlocked": true}, "Deathmatch 2": {"Unlocked": false}}));
