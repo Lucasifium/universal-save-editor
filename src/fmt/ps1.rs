@@ -2,8 +2,6 @@
 //! image, a `.mcs`, `.psx`, `.psv`…) starts with the 0x2000-byte block header ("SC", the icon
 //! flag, the title in Shift-JIS, the icon palette and frames), followed by the game's data.
 
-use super::fields::{Builder, Kind};
-
 /// The save's title (Shift-JIS), with the full-width Latin letters and digits turned into plain
 /// ones: "ＣＡＳＴＬＥＶＡＮＩＡ" becomes "CASTLEVANIA".
 pub fn title(d: &[u8]) -> String {

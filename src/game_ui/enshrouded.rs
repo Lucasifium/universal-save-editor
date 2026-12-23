@@ -6,7 +6,6 @@ use super::{columns, fact, hero, join, panel, GameCtx};
 use crate::fmt::enshrouded::TOP_LEVEL;
 use crate::i18n::{tr, tr_any, trf, tx};
 use eframe::egui::{self, Color32, RichText, Ui};
-use serde_json::Value;
 
 const ACCENT: Color32 = Color32::from_rgb(214, 132, 48);
 
