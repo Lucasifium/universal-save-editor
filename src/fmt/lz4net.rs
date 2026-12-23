@@ -76,7 +76,7 @@ pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
         ends.push((at, text.len()));
     }
     let first = text.trim_ascii_start().first();
-    if !matches!(first, Some(b'[' | b'{')) || !text[..text.len().min(400)].windows(8).any(|w| w == b"SaveLoad") {
+    if !matches!(first, Some(b'[' | b'{')) || !crate::fmt::find_bytes(&text[..text.len().min(400)], b"SaveLoad").is_some() {
         return None;
     }
     Some((Packed { file: Arc::new(d.to_vec()), original: Arc::new(text.clone()), ends }, text))

@@ -14,7 +14,7 @@ use std::collections::HashMap;
 const MONEY: &[u8] = b"\x0c\x00\x00\x00player money";
 
 fn find(hay: &[u8], needle: &[u8]) -> Option<usize> {
-    hay.windows(needle.len()).position(|w| w == needle)
+    crate::fmt::find_bytes(hay, needle)
 }
 
 pub fn looks(d: &[u8]) -> bool {

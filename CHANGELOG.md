@@ -30,6 +30,7 @@
 - Silent Hill: Homecoming: new screen for health, healing items and spare ammo in every slot.
 - Silent Hill 4: The Room: new screen for health in every slot, and the ammo and supplies in the chest.
 - SiN and Wages of Sin: new screen for health, armor and ammo.
+- The program is about a quarter smaller on disk, and files it has no screen for open faster.
 - Star Wars: Knights of the Old Republic I and II: feats and Force powers for every party member, and items by name.
 - World War Z: max every class and weapon, set prestige, and unlock outfits, charms and rewards.
 - Wreckfest: open cars5.ccrs to paint each car, or all of them at once.

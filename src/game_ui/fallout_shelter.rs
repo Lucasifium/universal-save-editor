@@ -31,7 +31,7 @@ struct Item {
 fn items() -> &'static [Item] {
     static ALL: std::sync::OnceLock<Vec<Item>> = std::sync::OnceLock::new();
     ALL.get_or_init(|| {
-        catalog::table(include_str!("ids/fallout_shelter.tsv"))
+        catalog::table(crate::packed_text!("game_ui/ids/fallout_shelter.tsv"))
             .into_iter()
             .map(|f| Item {
                 kind: match f[0] {

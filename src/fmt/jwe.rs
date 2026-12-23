@@ -105,7 +105,7 @@ fn cobra_ok(d: &[u8]) -> bool {
 /// (island name, offset of its four amount bytes) for each row of `GlobalMoney`.
 fn money(c: &[u8]) -> Option<Vec<(String, usize)>> {
     // The string table: `Strings>`, a count, then `f3 name 00` for each.
-    let s = c.windows(8).position(|w| w == b"Strings>")? + 8;
+    let s = crate::fmt::find_bytes(c, b"Strings>")? + 8;
     let n = *c.get(s)? as usize;
     if n >= 0x80 {
         return None;
@@ -121,7 +121,7 @@ fn money(c: &[u8]) -> Option<Vec<(String, usize)>> {
         p = end + 1;
     }
     let key = b"\xf3GlobalMoney\x00";
-    let g = c.windows(key.len()).position(|w| w == key)? + key.len();
+    let g = crate::fmt::find_bytes(c, key)? + key.len();
     if *c.get(g)? != 0x02 {
         return None;
     }

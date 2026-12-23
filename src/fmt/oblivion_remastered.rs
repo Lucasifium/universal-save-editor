@@ -45,7 +45,7 @@ pub struct Layout {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.starts_with(b"GVAS") && d[..d.len().min(4096)].windows(CLASS.len()).any(|w| w == CLASS)
+    d.starts_with(b"GVAS") && crate::fmt::find_bytes(&d[..d.len().min(4096)], CLASS).is_some()
 }
 
 fn fstring(s: &str) -> Vec<u8> {
@@ -74,7 +74,7 @@ struct ByteArray {
 fn byte_array(d: &[u8], name: &str) -> Option<ByteArray> {
     let mut tag = fstring(name);
     tag.extend(fstring("ArrayProperty"));
-    let size_at = d.windows(tag.len()).position(|w| w == tag.as_slice())? + tag.len();
+    let size_at = crate::fmt::find_bytes(d, tag.as_slice())? + tag.len();
     let size = u32_at(d, size_at)? as usize;
     let inner = fstring("ByteProperty");
     let mut q = size_at + 8;

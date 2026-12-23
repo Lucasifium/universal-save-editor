@@ -369,7 +369,7 @@ fn is_duplicant(prefab: &str) -> bool {
 pub(crate) const GEYSER_ROLLS: [&str; 5] = ["rateRoll", "iterationLengthRoll", "iterationPercentRoll", "yearLengthRoll", "yearPercentRoll"];
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() > 32 && d.get(16..18) == Some(b"{\"") && d[16..d.len().min(4096)].windows(18).any(|w| w == b"numberOfDuplicants")
+    d.len() > 32 && d.get(16..18) == Some(b"{\"") && crate::fmt::find_bytes(&d[16..d.len().min(4096)], b"numberOfDuplicants").is_some()
 }
 
 fn skip_template(r: &mut R, t: &HashMap<String, Template>, name: &str) -> Result<(), String> {
