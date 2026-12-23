@@ -60214,3 +60214,69 @@ Disc grenades
 = ディスクグレネード
 Pulse rifle
 = パルスライフル
+
+# The Evil Within 2
+
+global.tsb from the GAME-SLOT folder you play. The other files next to it stay as they are. Green gel, weapon parts, crafting materials and ammo. Close the game first.
+= プレイ中の GAME-SLOT フォルダーにある global.tsb。隣にある他のファイルは変わりません。緑ジェル、武器パーツ、クラフト素材、弾薬。先にゲームを閉じてください。
+Game screen: green gel, weapon parts, crafting materials and ammo
+= ゲーム画面: 緑ジェル、武器パーツ、クラフト素材、弾薬
+Red gel
+= 赤ジェル
+High-grade weapon parts
+= 高品質な武器パーツ
+Pipes
+= パイプ
+Nails
+= 釘
+Smoke powder
+= 発煙剤
+Coolant
+= 冷却剤
+Sniper rifle ammo
+= スナイパーライフルの弾
+Harpoon bolts
+= ハープーンボルト
+Shock bolts
+= ショックボルト
+Smoke bolts
+= スモークボルト
+Cryo bolts
+= 冷凍ボルト
+Explosive bolts
+= 爆発ボルト
+Wire bolts
+= ワイヤーボルト
+Medical kits
+= 医療キット
+
+# Crash Bandicoot N. Sane Trilogy
+
+ALCHEMYXSAVE_0 to 3 are Crash 1, 4 to 7 are Crash 2 and 8 to 11 are Crash 3. Every game's lives can be changed, the rest only for Crash 3. Lives, gems, relics and super powers. Close the game first.
+= ALCHEMYXSAVE_0～3 はクラッシュ1、4～7 はクラッシュ2、8～11 はクラッシュ3です。残機はどのゲームでも変更でき、それ以外はクラッシュ3のみです。残機、宝石、レリック、スーパーパワー。先にゲームを閉じてください。
+Game screen: lives, gems, relics and super powers
+= ゲーム画面: 残機、宝石、レリック、スーパーパワー
+Super powers
+= スーパーパワー
+Super Charged Body Slam
+= スーパーボディプレス
+Death Tornado Spin
+= デストルネードスピン
+Fruit Bazooka
+= フルーツバズーカ
+Speed Shoes
+= スピードシューズ
+Clear gem
+= 無色のダイヤ
+Second gem
+= 2つ目のダイヤ
+Colored gem
+= カラーダイヤ
+Sapphire relics
+= サファイアの遺物
+Gold relics
+= ゴールドの遺物
+Platinum relics
+= プラチナの遺物
+Completion
+= 達成率

@@ -60201,3 +60201,69 @@ Disc grenades
 = 圓盤手榴彈
 Pulse rifle
 = 脈衝步槍
+
+# The Evil Within 2
+
+global.tsb from the GAME-SLOT folder you play. The other files next to it stay as they are. Green gel, weapon parts, crafting materials and ammo. Close the game first.
+= 你所玩存檔的 GAME-SLOT 資料夾中的 global.tsb。旁邊的其他檔案保持不變。綠色凝膠、武器零件、製作材料和彈藥。請先關閉遊戲。
+Game screen: green gel, weapon parts, crafting materials and ammo
+= 遊戲畫面：綠色凝膠、武器零件、製作材料和彈藥
+Red gel
+= 紅色凝膠
+High-grade weapon parts
+= 高級武器零件
+Pipes
+= 管子
+Nails
+= 釘子
+Smoke powder
+= 煙霧粉
+Coolant
+= 冷卻劑
+Sniper rifle ammo
+= 狙擊步槍彈藥
+Harpoon bolts
+= 魚叉弩箭
+Shock bolts
+= 電擊弩箭
+Smoke bolts
+= 煙霧弩箭
+Cryo bolts
+= 冰凍弩箭
+Explosive bolts
+= 爆炸弩箭
+Wire bolts
+= 絆線弩箭
+Medical kits
+= 醫療包
+
+# Crash Bandicoot N. Sane Trilogy
+
+ALCHEMYXSAVE_0 to 3 are Crash 1, 4 to 7 are Crash 2 and 8 to 11 are Crash 3. Every game's lives can be changed, the rest only for Crash 3. Lives, gems, relics and super powers. Close the game first.
+= ALCHEMYXSAVE_0 至 3 屬於《袋狼大進擊 1》，4 至 7 屬於《袋狼大進擊 2》，8 至 11 屬於《袋狼大進擊 3》。每部遊戲的生命數都可以修改，其餘內容只能在第三部中修改。生命、寶石、聖物和超能力。請先關閉遊戲。
+Game screen: lives, gems, relics and super powers
+= 遊戲畫面：生命、寶石、聖物和超能力
+Super powers
+= 超能力
+Super Charged Body Slam
+= 超級泰山壓頂
+Death Tornado Spin
+= 死亡龍捲旋風
+Fruit Bazooka
+= 水果火箭筒
+Speed Shoes
+= 疾速跑鞋
+Clear gem
+= 白寶石
+Second gem
+= 第二顆寶石
+Colored gem
+= 彩色寶石
+Sapphire relics
+= 藍寶石聖物
+Gold relics
+= 黃金聖物
+Platinum relics
+= 白金聖物
+Completion
+= 完成度

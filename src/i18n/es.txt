@@ -60217,3 +60217,69 @@ Disc grenades
 = Granadas de disco
 Pulse rifle
 = Rifle de pulsos
+
+# The Evil Within 2
+
+global.tsb from the GAME-SLOT folder you play. The other files next to it stay as they are. Green gel, weapon parts, crafting materials and ammo. Close the game first.
+= global.tsb de la carpeta GAME-SLOT con la que juegas. Los demás archivos de la carpeta no se tocan. Gel verde, piezas de armas, materiales de fabricación y munición. Cierra el juego antes.
+Game screen: green gel, weapon parts, crafting materials and ammo
+= Pantalla del juego: gel verde, piezas de armas, materiales de fabricación y munición
+Red gel
+= Gel rojo
+High-grade weapon parts
+= Piezas de armas de alta calidad
+Pipes
+= Tubos
+Nails
+= Clavos
+Smoke powder
+= Polvo de humo
+Coolant
+= Refrigerante
+Sniper rifle ammo
+= Munición de francotirador
+Harpoon bolts
+= Virotes arpón
+Shock bolts
+= Virotes eléctricos
+Smoke bolts
+= Virotes de humo
+Cryo bolts
+= Virotes criogénicos
+Explosive bolts
+= Virotes explosivos
+Wire bolts
+= Virotes de cable
+Medical kits
+= Botiquines
+
+# Crash Bandicoot N. Sane Trilogy
+
+ALCHEMYXSAVE_0 to 3 are Crash 1, 4 to 7 are Crash 2 and 8 to 11 are Crash 3. Every game's lives can be changed, the rest only for Crash 3. Lives, gems, relics and super powers. Close the game first.
+= ALCHEMYXSAVE_0 a 3 son de Crash 1, 4 a 7 de Crash 2 y 8 a 11 de Crash 3. Las vidas se pueden cambiar en todos los juegos; lo demás, solo en Crash 3. Vidas, gemas, reliquias y superpoderes. Cierra el juego antes.
+Game screen: lives, gems, relics and super powers
+= Pantalla del juego: vidas, gemas, reliquias y superpoderes
+Super powers
+= Superpoderes
+Super Charged Body Slam
+= Superplanchazo
+Death Tornado Spin
+= Giro de tornado mortal
+Fruit Bazooka
+= Bazuca de fruta
+Speed Shoes
+= Zapatillas veloces
+Clear gem
+= Gema blanca
+Second gem
+= Segunda gema
+Colored gem
+= Gema de color
+Sapphire relics
+= Reliquias de zafiro
+Gold relics
+= Reliquias de oro
+Platinum relics
+= Reliquias de platino
+Completion
+= Progreso

@@ -60221,3 +60221,69 @@ Disc grenades
 = Granate a disco
 Pulse rifle
 = Fucile a impulsi
+
+# The Evil Within 2
+
+global.tsb from the GAME-SLOT folder you play. The other files next to it stay as they are. Green gel, weapon parts, crafting materials and ammo. Close the game first.
+= global.tsb nella cartella GAME-SLOT della tua partita. Gli altri file accanto restano invariati. Gel verde, parti per armi, materiali da creazione e munizioni. Chiudi prima il gioco.
+Game screen: green gel, weapon parts, crafting materials and ammo
+= Schermata di gioco: gel verde, parti per armi, materiali da creazione e munizioni
+Red gel
+= Gel rosso
+High-grade weapon parts
+= Parti per armi di alta qualità
+Pipes
+= Tubi
+Nails
+= Chiodi
+Smoke powder
+= Polvere fumogena
+Coolant
+= Refrigerante
+Sniper rifle ammo
+= Munizioni per fucile di precisione
+Harpoon bolts
+= Dardi arpione
+Shock bolts
+= Dardi elettrici
+Smoke bolts
+= Dardi fumogeni
+Cryo bolts
+= Dardi criogenici
+Explosive bolts
+= Dardi esplosivi
+Wire bolts
+= Dardi a filo
+Medical kits
+= Kit medici
+
+# Crash Bandicoot N. Sane Trilogy
+
+ALCHEMYXSAVE_0 to 3 are Crash 1, 4 to 7 are Crash 2 and 8 to 11 are Crash 3. Every game's lives can be changed, the rest only for Crash 3. Lives, gems, relics and super powers. Close the game first.
+= ALCHEMYXSAVE_0-3 sono di Crash 1, 4-7 di Crash 2 e 8-11 di Crash 3. Le vite si possono cambiare in ogni gioco, il resto solo in Crash 3. Vite, gemme, reliquie e superpoteri. Chiudi prima il gioco.
+Game screen: lives, gems, relics and super powers
+= Schermata di gioco: vite, gemme, reliquie e superpoteri
+Super powers
+= Superpoteri
+Super Charged Body Slam
+= Super schiacciata
+Death Tornado Spin
+= Tornado mortale
+Fruit Bazooka
+= Bazooka alla frutta
+Speed Shoes
+= Scarpe veloci
+Clear gem
+= Gemma bianca
+Second gem
+= Seconda gemma
+Colored gem
+= Gemma colorata
+Sapphire relics
+= Reliquie di zaffiro
+Gold relics
+= Reliquie d'oro
+Platinum relics
+= Reliquie di platino
+Completion
+= Completamento

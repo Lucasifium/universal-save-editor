@@ -60210,3 +60210,69 @@ Disc grenades
 = 디스크 수류탄
 Pulse rifle
 = 펄스 소총
+
+# The Evil Within 2
+
+global.tsb from the GAME-SLOT folder you play. The other files next to it stay as they are. Green gel, weapon parts, crafting materials and ammo. Close the game first.
+= 플레이 중인 GAME-SLOT 폴더의 global.tsb입니다. 옆에 있는 다른 파일은 그대로 둡니다. 녹색 젤, 무기 부품, 제작 재료, 탄약. 먼저 게임을 종료하세요.
+Game screen: green gel, weapon parts, crafting materials and ammo
+= 게임 화면: 녹색 젤, 무기 부품, 제작 재료, 탄약
+Red gel
+= 적색 젤
+High-grade weapon parts
+= 고급 무기 부품
+Pipes
+= 파이프
+Nails
+= 못
+Smoke powder
+= 연막 가루
+Coolant
+= 냉각제
+Sniper rifle ammo
+= 저격 소총 탄약
+Harpoon bolts
+= 작살 볼트
+Shock bolts
+= 전기 볼트
+Smoke bolts
+= 연막 볼트
+Cryo bolts
+= 냉동 볼트
+Explosive bolts
+= 폭발 볼트
+Wire bolts
+= 와이어 볼트
+Medical kits
+= 의료 키트
+
+# Crash Bandicoot N. Sane Trilogy
+
+ALCHEMYXSAVE_0 to 3 are Crash 1, 4 to 7 are Crash 2 and 8 to 11 are Crash 3. Every game's lives can be changed, the rest only for Crash 3. Lives, gems, relics and super powers. Close the game first.
+= ALCHEMYXSAVE_0~3은 크래쉬 1, 4~7은 크래쉬 2, 8~11은 크래쉬 3입니다. 목숨은 모든 게임에서 바꿀 수 있고 나머지는 크래쉬 3에서만 바꿀 수 있습니다. 목숨, 보석, 유물, 슈퍼 파워. 먼저 게임을 종료하세요.
+Game screen: lives, gems, relics and super powers
+= 게임 화면: 목숨, 보석, 유물, 슈퍼 파워
+Super powers
+= 슈퍼 파워
+Super Charged Body Slam
+= 슈퍼 바디 슬램
+Death Tornado Spin
+= 죽음의 토네이도 스핀
+Fruit Bazooka
+= 과일 바주카
+Speed Shoes
+= 스피드 슈즈
+Clear gem
+= 투명 보석
+Second gem
+= 두 번째 보석
+Colored gem
+= 색깔 보석
+Sapphire relics
+= 사파이어 유물
+Gold relics
+= 골드 유물
+Platinum relics
+= 플래티넘 유물
+Completion
+= 완료율

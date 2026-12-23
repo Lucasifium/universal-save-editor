@@ -53,7 +53,7 @@ fn value<'a>(d: &'a [u8], at: usize, kind: u32, depth: u8, units: &mut Vec<Unit<
         8 => at + 8,
         10 => {
             let (kind, count) = (u32_at(d, at)?, u32_at(d, at + 4)?);
-            if count > MOST_UNITS {
+            if count > MOST_UNITS || depth > DEEPEST {
                 return None;
             }
             (0..count).try_fold(at + 8, |at, _| value(d, at, kind, depth + 1, units))?
@@ -259,7 +259,7 @@ mod tests {
         let d = sample(Some(false));
         let mut doc = crate::fmt::parse_binary(&d).unwrap();
         assert_eq!(doc.view["Units"]["1"]["Experience"], 200.0);
-        assert!(doc.set("/Units/1/Experience", json!(900)).is_err());
+        assert!(!doc.editable.contains_key("/Units/1/Experience"));
         doc.set("/Player/Prestige", json!(900)).unwrap();
     }
 
@@ -271,6 +271,13 @@ mod tests {
         assert_eq!(doc.view["Units"].as_object().unwrap().len(), 3);
         assert_eq!(doc.view["Units"]["1"]["Experience"], 200.0);
         assert!(!looks(&d[..d.len() - 1]));
+    }
+
+    #[test]
+    fn lists_in_lists_without_end_are_refused() {
+        let mut d = vec![];
+        put(&mut d, &[10, 1].repeat(300_000));
+        assert!(value(&d, 0, 10, 0, &mut Vec::new()).is_none());
     }
 
     #[test]

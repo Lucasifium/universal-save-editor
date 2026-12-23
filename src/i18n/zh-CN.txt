@@ -60200,3 +60200,69 @@ Disc grenades
 = 圆盘手雷
 Pulse rifle
 = 脉冲步枪
+
+# The Evil Within 2
+
+global.tsb from the GAME-SLOT folder you play. The other files next to it stay as they are. Green gel, weapon parts, crafting materials and ammo. Close the game first.
+= 你所玩存档的 GAME-SLOT 文件夹中的 global.tsb。旁边的其他文件保持不变。绿色凝胶、武器零件、制作材料和弹药。请先关闭游戏。
+Game screen: green gel, weapon parts, crafting materials and ammo
+= 游戏界面：绿色凝胶、武器零件、制作材料和弹药
+Red gel
+= 红色凝胶
+High-grade weapon parts
+= 高级武器零件
+Pipes
+= 管子
+Nails
+= 钉子
+Smoke powder
+= 烟雾粉
+Coolant
+= 冷却剂
+Sniper rifle ammo
+= 狙击步枪弹药
+Harpoon bolts
+= 鱼叉弩箭
+Shock bolts
+= 电击弩箭
+Smoke bolts
+= 烟雾弩箭
+Cryo bolts
+= 冰冻弩箭
+Explosive bolts
+= 爆炸弩箭
+Wire bolts
+= 绊线弩箭
+Medical kits
+= 医疗包
+
+# Crash Bandicoot N. Sane Trilogy
+
+ALCHEMYXSAVE_0 to 3 are Crash 1, 4 to 7 are Crash 2 and 8 to 11 are Crash 3. Every game's lives can be changed, the rest only for Crash 3. Lives, gems, relics and super powers. Close the game first.
+= ALCHEMYXSAVE_0 至 3 属于《古惑狼 1》，4 至 7 属于《古惑狼 2》，8 至 11 属于《古惑狼 3》。每部游戏的生命数都可以修改，其余内容只能在第三部中修改。生命、宝石、圣物和超能力。请先关闭游戏。
+Game screen: lives, gems, relics and super powers
+= 游戏界面：生命、宝石、圣物和超能力
+Super powers
+= 超能力
+Super Charged Body Slam
+= 超级泰山压顶
+Death Tornado Spin
+= 死亡龙卷旋风
+Fruit Bazooka
+= 水果火箭筒
+Speed Shoes
+= 疾速跑鞋
+Clear gem
+= 白宝石
+Second gem
+= 第二颗宝石
+Colored gem
+= 彩色宝石
+Sapphire relics
+= 蓝宝石圣物
+Gold relics
+= 黄金圣物
+Platinum relics
+= 白金圣物
+Completion
+= 完成度

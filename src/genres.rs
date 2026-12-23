@@ -1188,4 +1188,9 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Codename: Panzers, Phase One", "strategy"),
     ("Codename: Panzers, Phase Two", "strategy"),
     ("Lost Planet 3", "shooter"),
+    ("The Evil Within 2", "action"),
+    ("Crash Bandicoot N. Sane Trilogy", "action"),
+    ("Baldur's Gate (1998)", "rpg"),
+    ("Baldur's Gate II: Shadows of Amn (2000)", "rpg"),
+    ("Icewind Dale (2000)", "rpg"),
 ];

@@ -60204,3 +60204,69 @@ Disc grenades
 = Дисковые гранаты
 Pulse rifle
 = Импульсная винтовка
+
+# The Evil Within 2
+
+global.tsb from the GAME-SLOT folder you play. The other files next to it stay as they are. Green gel, weapon parts, crafting materials and ammo. Close the game first.
+= global.tsb из папки GAME-SLOT вашей игры. Остальные файлы рядом не меняются. Зелёный гель, детали оружия, материалы для крафта и боеприпасы. Сначала закройте игру.
+Game screen: green gel, weapon parts, crafting materials and ammo
+= Экран игры: зелёный гель, детали оружия, материалы для крафта и боеприпасы
+Red gel
+= Красный гель
+High-grade weapon parts
+= Качественные детали оружия
+Pipes
+= Трубы
+Nails
+= Гвозди
+Smoke powder
+= Дымовой порошок
+Coolant
+= Охлаждающая жидкость
+Sniper rifle ammo
+= Патроны для снайперской винтовки
+Harpoon bolts
+= Гарпунные болты
+Shock bolts
+= Электрические болты
+Smoke bolts
+= Дымовые болты
+Cryo bolts
+= Криоболты
+Explosive bolts
+= Взрывные болты
+Wire bolts
+= Болты с проволокой
+Medical kits
+= Аптечки
+
+# Crash Bandicoot N. Sane Trilogy
+
+ALCHEMYXSAVE_0 to 3 are Crash 1, 4 to 7 are Crash 2 and 8 to 11 are Crash 3. Every game's lives can be changed, the rest only for Crash 3. Lives, gems, relics and super powers. Close the game first.
+= ALCHEMYXSAVE_0–3 относятся к Crash 1, 4–7 к Crash 2, 8–11 к Crash 3. Жизни можно менять в каждой игре, остальное только в Crash 3. Жизни, самоцветы, реликвии и суперспособности. Сначала закройте игру.
+Game screen: lives, gems, relics and super powers
+= Экран игры: жизни, самоцветы, реликвии и суперспособности
+Super powers
+= Суперспособности
+Super Charged Body Slam
+= Суперудар животом
+Death Tornado Spin
+= Смертельный торнадо
+Fruit Bazooka
+= Фруктовая базука
+Speed Shoes
+= Скоростные кроссовки
+Clear gem
+= Белый кристалл
+Second gem
+= Второй кристалл
+Colored gem
+= Цветной кристалл
+Sapphire relics
+= Сапфировые реликвии
+Gold relics
+= Золотые реликвии
+Platinum relics
+= Платиновые реликвии
+Completion
+= Прохождение

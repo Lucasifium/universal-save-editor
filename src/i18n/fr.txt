@@ -60217,3 +60217,69 @@ Disc grenades
 = Grenades disques
 Pulse rifle
 = Fusil à impulsion
+
+# The Evil Within 2
+
+global.tsb from the GAME-SLOT folder you play. The other files next to it stay as they are. Green gel, weapon parts, crafting materials and ammo. Close the game first.
+= global.tsb dans le dossier GAME-SLOT de votre partie. Les autres fichiers du dossier ne changent pas. Gel vert, pièces d'armes, matériaux d'artisanat et munitions. Fermez d'abord le jeu.
+Game screen: green gel, weapon parts, crafting materials and ammo
+= Écran de jeu : gel vert, pièces d'armes, matériaux d'artisanat et munitions
+Red gel
+= Gel rouge
+High-grade weapon parts
+= Pièces d'armes de qualité
+Pipes
+= Tuyaux
+Nails
+= Clous
+Smoke powder
+= Poudre fumigène
+Coolant
+= Liquide de refroidissement
+Sniper rifle ammo
+= Munitions de fusil de précision
+Harpoon bolts
+= Carreaux harpons
+Shock bolts
+= Carreaux électriques
+Smoke bolts
+= Carreaux fumigènes
+Cryo bolts
+= Carreaux cryogéniques
+Explosive bolts
+= Carreaux explosifs
+Wire bolts
+= Carreaux à fil
+Medical kits
+= Trousses de soin
+
+# Crash Bandicoot N. Sane Trilogy
+
+ALCHEMYXSAVE_0 to 3 are Crash 1, 4 to 7 are Crash 2 and 8 to 11 are Crash 3. Every game's lives can be changed, the rest only for Crash 3. Lives, gems, relics and super powers. Close the game first.
+= ALCHEMYXSAVE_0 à 3 correspondent à Crash 1, 4 à 7 à Crash 2 et 8 à 11 à Crash 3. Les vies se modifient dans chaque jeu, le reste seulement dans Crash 3. Vies, gemmes, reliques et super pouvoirs. Fermez d'abord le jeu.
+Game screen: lives, gems, relics and super powers
+= Écran de jeu : vies, gemmes, reliques et super pouvoirs
+Super powers
+= Super pouvoirs
+Super Charged Body Slam
+= Super aplatissement
+Death Tornado Spin
+= Tornade mortelle
+Fruit Bazooka
+= Bazooka à fruits
+Speed Shoes
+= Chaussures de vitesse
+Clear gem
+= Gemme blanche
+Second gem
+= Deuxième gemme
+Colored gem
+= Gemme de couleur
+Sapphire relics
+= Reliques en saphir
+Gold relics
+= Reliques en or
+Platinum relics
+= Reliques en platine
+Completion
+= Progression

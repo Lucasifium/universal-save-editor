@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Baldur's Gate, Baldur's Gate II and Icewind Dale: the original releases now have their own places in the games list.
+- Crash Bandicoot N. Sane Trilogy: new screen for lives in all three games, and for gems, relics and super powers in Crash 3.
+- The Evil Within 2: new screen for gel, weapon parts, crafting materials and ammo.
 - Lost Planet 3: new screen for T-Energy and ammo.
 - Codename: Panzers, Phase Two: new screen for prestige and the experience of your units.
 - Codename: Panzers, Phase One: new screen for prestige and the experience of your units.

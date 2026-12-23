@@ -60216,3 +60216,69 @@ Disc grenades
 = Disk el bombaları
 Pulse rifle
 = Darbe tüfeği
+
+# The Evil Within 2
+
+global.tsb from the GAME-SLOT folder you play. The other files next to it stay as they are. Green gel, weapon parts, crafting materials and ammo. Close the game first.
+= Oynadığın GAME-SLOT klasöründeki global.tsb. Yanındaki diğer dosyalar değişmez. Yeşil jel, silah parçaları, üretim malzemeleri ve mühimmat. Önce oyunu kapat.
+Game screen: green gel, weapon parts, crafting materials and ammo
+= Oyun ekranı: yeşil jel, silah parçaları, üretim malzemeleri ve mühimmat
+Red gel
+= Kırmızı jel
+High-grade weapon parts
+= Yüksek kaliteli silah parçaları
+Pipes
+= Borular
+Nails
+= Çiviler
+Smoke powder
+= Duman tozu
+Coolant
+= Soğutucu
+Sniper rifle ammo
+= Keskin nişancı mermisi
+Harpoon bolts
+= Zıpkın okları
+Shock bolts
+= Şok okları
+Smoke bolts
+= Duman okları
+Cryo bolts
+= Dondurucu oklar
+Explosive bolts
+= Patlayıcı oklar
+Wire bolts
+= Telli oklar
+Medical kits
+= Sağlık kitleri
+
+# Crash Bandicoot N. Sane Trilogy
+
+ALCHEMYXSAVE_0 to 3 are Crash 1, 4 to 7 are Crash 2 and 8 to 11 are Crash 3. Every game's lives can be changed, the rest only for Crash 3. Lives, gems, relics and super powers. Close the game first.
+= ALCHEMYXSAVE_0-3 Crash 1'e, 4-7 Crash 2'ye, 8-11 Crash 3'e aittir. Canlar her oyunda değiştirilebilir, gerisi yalnızca Crash 3'te. Canlar, mücevherler, kalıntılar ve süper güçler. Önce oyunu kapat.
+Game screen: lives, gems, relics and super powers
+= Oyun ekranı: canlar, mücevherler, kalıntılar ve süper güçler
+Super powers
+= Süper güçler
+Super Charged Body Slam
+= Süper gövde darbesi
+Death Tornado Spin
+= Ölüm kasırgası
+Fruit Bazooka
+= Meyve bazukası
+Speed Shoes
+= Hız ayakkabıları
+Clear gem
+= Beyaz mücevher
+Second gem
+= İkinci mücevher
+Colored gem
+= Renkli mücevher
+Sapphire relics
+= Safir yadigârlar
+Gold relics
+= Altın yadigârlar
+Platinum relics
+= Platin yadigârlar
+Completion
+= Tamamlanma

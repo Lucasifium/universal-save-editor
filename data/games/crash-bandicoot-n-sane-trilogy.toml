@@ -1,0 +1,32 @@
+name = "Crash Bandicoot N. Sane Trilogy"
+tab = "Player"
+accent = [230, 130, 40]
+kind = "Crash Bandicoot N. Sane Trilogy save"
+markers = ["/Player/Lives"]
+subtitle = '''ALCHEMYXSAVE_0 to 3 are Crash 1, 4 to 7 are Crash 2 and 8 to 11 are Crash 3. Every game's lives can be changed, the rest only for Crash 3. Lives, gems, relics and super powers. Close the game first.'''
+tiles = [
+    ["Lives", "/Player/Lives"],
+    ["Gems", "/Player/Gems"],
+    ["Completion", "/Player/Completion"],
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"
+
+[[lists]]
+title = "Super powers"
+path = "/Super powers"
+shape = "map"
+
+[[tables]]
+title = "Levels"
+path = "/Levels"
+name = ["/Name"]
+cols = [
+    ["Clear gem", "/Clear gem"],
+    ["Second gem", "/Second gem"],
+    ["Colored gem", "/Colored gem"],
+    ["Relic", "/Relic"],
+]
