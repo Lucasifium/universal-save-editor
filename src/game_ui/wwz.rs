@@ -47,7 +47,7 @@ static WEAPONS: [(&str, &str); 24] = [
 ];
 
 static CITIES: [(&str, &str); 5] =
-    [("NY", tx("New York")), ("JER", tx("Jerusalem")), ("MOS", tx("Moscow")), ("JPN", tx("Tokyo")), ("MAR", tx("Marseille"))];
+    [("ny", tx("New York")), ("jer", tx("Jerusalem")), ("mos", tx("Moscow")), ("jpn", tx("Tokyo")), ("mar", tx("Marseille"))];
 
 fn esc(k: &str) -> String {
     k.replace('~', "~0").replace('/', "~1")
@@ -106,7 +106,7 @@ fn unfinished(w: &Value, at: &str) -> Vec<(String, Value)> {
 fn person(id: &str) -> String {
     let (city, who) = id.split_once('_').unwrap_or(("", id));
     let who = super::words(&who.to_lowercase());
-    match CITIES.iter().find(|c| c.0 == city) {
+    match CITIES.iter().find(|c| c.0.eq_ignore_ascii_case(city)) {
         Some(c) => format!("{who} ({})", tr(c.1)),
         None => super::words(&id.to_lowercase()),
     }
@@ -184,14 +184,23 @@ fn classes(ui: &mut Ui, cx: &mut GameCtx) {
                 for i in 0..n {
                     let p = format!("{CLASSES}/{i}");
                     ui.label(CLASS_NAMES.get(i).map_or_else(|| trf("Class {0}", &[&(i + 1)]), |n| tr(n).to_string())); // i18n-ok: translated here
-                    cx.cell(ui, &format!("{p}/level"), 80.0);
-                    cx.cell(ui, &format!("{p}/experience"), 100.0);
+                    cell(ui, cx, &format!("{p}/level"), 80.0);
+                    cell(ui, cx, &format!("{p}/experience"), 100.0);
                     prestige(ui, cx, &format!("{p}/prestige"));
                     ui.end_row();
                 }
             });
         });
     });
+}
+
+/// A value to edit, or an empty cell when the save has none.
+fn cell(ui: &mut Ui, cx: &mut GameCtx, p: &str, width: f32) {
+    if cx.get(p).is_some() {
+        cx.cell(ui, p, width);
+    } else {
+        ui.label("");
+    }
 }
 
 /// The save counts prestiges from -1, for none, to 9, for the tenth.
@@ -245,8 +254,8 @@ fn weapons(ui: &mut Ui, cx: &mut GameCtx) {
                 for (name, p, tier, have, all) in &rows {
                     ui.label(name); // i18n-ok: a weapon's name
                     let (level, xp) = if *tier { ("tier", "tierXp") } else { ("level", "levelXp") };
-                    cx.cell(ui, &format!("{p}/{level}"), 70.0);
-                    cx.cell(ui, &format!("{p}/{xp}"), 100.0);
+                    cell(ui, cx, &format!("{p}/{level}"), 70.0);
+                    cell(ui, cx, &format!("{p}/{xp}"), 100.0);
                     if bought {
                         ui.label(format!("{have} / {all}")); // i18n-ok: two numbers
                     }
