@@ -16,6 +16,8 @@ const ATTRIBUTES: [(&str, usize); 4] = [("Strength", 0), ("Agility", 4), ("Intel
 const ITEM: usize = 40;
 const GOLD: [u8; 2] = [0x05, 0x03];
 const AMOUNT: usize = 24;
+/// More than the hero carries in any save seen; the inventories after it are other people's.
+const HERO_ITEMS: usize = 150;
 /// The amount is two bytes; the game may read the first bit as a sign.
 const MOST_GOLD: i64 = 32_767;
 
@@ -55,10 +57,14 @@ fn items(d: &[u8]) -> impl Iterator<Item = &[u8]> {
     d.chunks_exact(ITEM)
 }
 
-/// The hero's gold: the first pile that isn't part of a trader's stock.
+/// The hero's gold: the one pile that isn't part of a trader's stock. A hero without gold has none,
+/// and a pile further on belongs to someone else.
 fn gold(d: &[u8]) -> Option<usize> {
-    let i = items(d).position(|i| i[8..10] == GOLD && i[28..32] == [1, 0, 0, 0] && i[20..24] == [i[20], i[21], 5, 5])?;
-    Some(i * ITEM + AMOUNT)
+    let mut piles = items(d).enumerate().filter(|(_, i)| i[8..10] == GOLD && i[28..32] == [1, 0, 0, 0] && i[20..24] == [i[20], i[21], 5, 5]);
+    match (piles.next(), piles.next()) {
+        (Some((n, _)), None) if n < HERO_ITEMS => Some(n * ITEM + AMOUNT),
+        _ => None,
+    }
 }
 
 pub fn looks_inventory(d: &[u8]) -> bool {
@@ -128,6 +134,10 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 2);
         assert_eq!(parse_inventory(&out).unwrap().view, doc.view);
+        // With a second such pile there is no telling whose it is.
+        let mut two = d.clone();
+        two.copy_within(40 * ITEM..41 * ITEM, 70 * ITEM);
+        assert!(!looks_inventory(&two));
         assert!(!looks_inventory(&d[..d.len() - 1]) && !looks_inventory(&[0; 4000]));
     }
 }
