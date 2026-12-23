@@ -20,8 +20,8 @@ pub const KIND: &str = "Starfield save";
 const MAGIC: &[u8] = b"BCPS";
 const BODY_MAGIC: &[u8] = b"SFS_SAVEGAME";
 const CHUNK: usize = 0x40000;
-/// The first chunk never starts before this.
-const FIRST_CHUNK: usize = 0x100;
+/// What the game writes between chunks to reach the next 16-byte boundary.
+const FILLER: &[u8; 16] = b"padding\0padding\0";
 const SIZES_AT: usize = 0x48;
 const LIMIT: usize = 1 << 30;
 /// Saves unpack to two or three times their size; much more than that is a broken file.
@@ -107,7 +107,7 @@ fn pack(outer: &[u8], body: &[u8]) -> Option<Vec<u8>> {
             }
         });
     }
-    let first = (SIZES_AT + 4 * packed.len()).next_multiple_of(16).max(FIRST_CHUNK);
+    let first = (SIZES_AT + 4 * packed.len()).next_multiple_of(16);
     let mut out = outer.get(..SIZES_AT)?.to_vec();
     out[0x08..0x10].copy_from_slice(&(SIZES_AT as u64).to_le_bytes());
     out[0x18..0x20].copy_from_slice(&(first as u64).to_le_bytes());
@@ -115,10 +115,10 @@ fn pack(outer: &[u8], body: &[u8]) -> Option<Vec<u8>> {
     for z in &packed {
         out.extend((z.len() as u32).to_le_bytes());
     }
-    out.resize(first, 0);
+    out.extend(&FILLER[FILLER.len() - (first - out.len())..]);
     for z in &packed {
         out.extend(z);
-        out.resize(out.len().next_multiple_of(16), 0);
+        out.extend(&FILLER[..out.len().next_multiple_of(16) - out.len()]);
     }
     Some(out)
 }
@@ -659,14 +659,14 @@ mod tests {
     }
 
     fn save() -> Vec<u8> {
-        let mut outer = vec![0; FIRST_CHUNK];
+        let mut outer = vec![0; 0x50];
         outer[..4].copy_from_slice(MAGIC);
         outer[4] = 1;
         outer[0x30..0x34].copy_from_slice(&(CHUNK as u32).to_le_bytes());
         outer[0x38] = 16;
         outer[0x44..0x48].copy_from_slice(b"ZIP ");
         outer[0x20] = 1;
-        outer[0x18..0x20].copy_from_slice(&(FIRST_CHUNK as u64).to_le_bytes());
+        outer[0x18..0x20].copy_from_slice(&0x50u64.to_le_bytes());
         outer[8] = SIZES_AT as u8;
         pack(&outer, &body()).unwrap()
     }
@@ -687,6 +687,9 @@ mod tests {
         assert_eq!(doc.view["Items"]["Weapons"].as_object().unwrap().len(), 1);
         assert!(at(&doc, "/Add items/Resources/Iron").is_none());
         assert_eq!(doc.to_bytes().unwrap(), d);
+        // The table of one size ends at 0x4C, and the filler ends on the boundary.
+        assert_eq!(d[0x4C..0x50], *b"ing\0");
+        assert!(FILLER.starts_with(&d[0x50 + u32_at(&d, SIZES_AT).unwrap() as usize..]));
         doc.set("/Character/Credits", 5000.into()).unwrap();
         doc.set("/Items/Resources/Iron", 90.into()).unwrap();
         assert!(doc.set("/Items/Resources/Iron", 0.into()).is_err());

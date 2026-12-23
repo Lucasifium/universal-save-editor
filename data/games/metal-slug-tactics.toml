@@ -2,7 +2,7 @@ name = "Metal Slug Tactics"
 tab = "Barracks"
 accent = [220, 150, 40]
 markers = ["/_credits", "/_characters", "/_weapons"]
-subtitle = '''Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.'''
+subtitle = '''Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Marco, Eri and Fio are there from the start and show as Off. Close the game first.'''
 tiles = [["Credits", "/_credits"]]
 
 [[sections]]

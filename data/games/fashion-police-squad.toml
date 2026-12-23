@@ -1,0 +1,13 @@
+name = "Fashion Police Squad"
+tab = "Levels"
+accent = [210, 60, 140]
+kind = "JSON"
+markers = ["/levelDataDict", "/currentLoadout/loadoutClothingIdentifier"]
+subtitle = '''Save_<N>.json (one file per slot) from AppData\LocalLow\Mopeful Games\Fashion Police Squad. Which levels are open and completed, and the best time of each. Close the game first.'''
+tiles = [
+]
+
+[[tables]]
+title = "Levels"
+path = "/levelDataDict"
+cols = [["Locked", "/locked"], ["Completed", "/completed"], ["Best time (seconds)", "/bestCompletion/time"]]

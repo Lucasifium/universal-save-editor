@@ -972,6 +972,403 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Laufwerke erneut durchsuchen
 
+# data/games, indies 22
+
+<captain>.json from AppData\\LocalLow\\Failbetter Games\\Sunless Sea\\saves. Echoes, fuel, supplies, crew, hull, terror and the captain's five stats. Close the game first.
+= <captain>.json aus AppData\LocalLow\Failbetter Games\Sunless Sea\saves. Echoes, Treibstoff, Vorräte, Crew, Rumpf, Schrecken und die fünf Werte des Kapitäns. Schließe zuerst das Spiel.
+
+<name>.binary from Documents\\My Games\\Stirring Abyss. Marrow, clues and supplies, and the level, health, sanity and attributes of every diver. Close the game first.
+= <name>.binary aus Documents\My Games\Stirring Abyss. Mark, Hinweise und Vorräte sowie Stufe, Gesundheit, Verstand und Attribute aller Taucher. Schließe zuerst das Spiel.
+
+Battle stamps
+= Kampfsticker
+
+CQ_save_0 from %LOCALAPPDATA%\\Doublefine\\CostumeQuest. Candy, experience, battle stamps, costume patterns and costume pieces. Close the game first.
+= CQ_save_0 aus %LOCALAPPDATA%\Doublefine\CostumeQuest. Süßigkeiten, Erfahrung, Kampfsticker, Kostümmuster und Kostümteile. Schließe zuerst das Spiel.
+
+Campaign-<number>.sav from <game folder>\\Content\\SavedGames. Money, wave, total revenue, kills and deaths. Close the game first.
+= Campaign-<number>.sav aus <game folder>\Content\SavedGames. Geld, Welle, Gesamteinnahmen, Kills und Tode. Schließe zuerst das Spiel.
+
+Clues
+= Hinweise
+
+Costume patterns
+= Kostümmuster
+
+Costume upgrades
+= Kostümverbesserungen
+
+Data
+= Daten
+
+Dice
+= Würfel
+
+Divers
+= Taucher
+
+Echoes
+= Echoes
+
+Equipment load
+= Ausrüstungslast
+
+Extra ammo
+= Zusätzliche Munition
+
+Game screen: Echoes, fuel, supplies, crew, hull, terror and the captain's five stats
+= Spielansicht: Echoes, Treibstoff, Vorräte, Crew, Rumpf, Schrecken und die fünf Werte des Kapitäns
+
+Game screen: candy, experience, battle stamps, costume patterns and costume pieces
+= Spielansicht: Süßigkeiten, Erfahrung, Kampfsticker, Kostümmuster und Kostümteile
+
+Game screen: candy, experience, costume patterns, pieces and upgrades
+= Spielansicht: Süßigkeiten, Erfahrung, Kostümmuster, Kostümteile und Kostümverbesserungen
+
+Game screen: data, shards, and the best and last deaths and times of every level
+= Spielansicht: Daten, Splitter und die besten und letzten Tode und Zeiten jedes Levels
+
+Game screen: gems, kills and equipment load
+= Spielansicht: Edelsteine, Kills und Ausrüstungslast
+
+Game screen: level, health and SP level, scrolls, lives and score of every character
+= Spielansicht: Stufe, Gesundheits- und SP-Stufe, Schriftrollen, Leben und Punkte aller Figuren
+
+Game screen: marrow, clues and supplies, and the level, health, sanity and attributes of every diver
+= Spielansicht: Mark, Hinweise und Vorräte sowie Stufe, Gesundheit, Verstand und Attribute aller Taucher
+
+Game screen: money, wave, total revenue, kills and deaths
+= Spielansicht: Geld, Welle, Gesamteinnahmen, Kills und Tode
+
+Game screen: points, unlocked levels and the upgrades of all four weapons
+= Spielansicht: Punkte, freigeschaltete Level und die Upgrades aller vier Waffen
+
+Game screen: supplies, hull and research, and the health, dice and stress of the crew
+= Spielansicht: Vorräte, Rumpf und Forschung sowie Gesundheit, Würfel und Stress der Crew
+
+Game screen: upgrade points, skill points, finished missions, and the weapons and towers you have
+= Spielansicht: Verbesserungspunkte, Fähigkeitspunkte, abgeschlossene Missionen sowie deine Waffen und Türme
+
+Ghostrunner2.sav from %LOCALAPPDATA%\\Ghostrunner2\\Saved\\SaveGames. Data, shards, and the best and last deaths and times of every level. Close the game first.
+= Ghostrunner2.sav aus %LOCALAPPDATA%\Ghostrunner2\Saved\SaveGames. Daten, Splitter und die besten und letzten Tode und Zeiten jedes Levels. Schließe zuerst das Spiel.
+
+Last deaths
+= Letzte Tode
+
+Last time
+= Letzte Zeit
+
+Marrow
+= Mark
+
+Maximum dice
+= Maximale Würfel
+
+Mirrors
+= Spiegel
+
+Pages
+= Seiten
+
+SP level
+= SP-Stufe
+
+Save0 from Steam\\steamapps\\common\\Hell is other demons\\Saves. Gems, kills and equipment load. Close the game first.
+= Save0 aus Steam\steamapps\common\Hell is other demons\Saves. Edelsteine, Kills und Ausrüstungslast. Schließe zuerst das Spiel.
+
+Steam\\steamapps\\common\\Hell is other demons\\Saves
+= Steam\steamapps\common\Hell is other demons\Saves
+
+Stomp kills
+= Stampf-Kills
+
+Submarine
+= U-Boot
+
+Terror
+= Schrecken
+
+Total gems
+= Edelsteine insgesamt
+
+Total revenue
+= Gesamteinnahmen
+
+Unlimited ammo
+= Unbegrenzte Munition
+
+Veils
+= Schleier
+
+auto.sav from %APPDATA%\\Doublefine\\CostumeQuest2. Candy, experience, costume patterns, pieces and upgrades. Close the game first.
+= auto.sav aus %APPDATA%\Doublefine\CostumeQuest2. Süßigkeiten, Erfahrung, Kostümmuster, Kostümteile und Kostümverbesserungen. Schließe zuerst das Spiel.
+
+main_story from Documents\\X-Morph Defense\\playerinfo. Upgrade points, skill points, finished missions, and the weapons and towers you have. Close the game first.
+= main_story aus Documents\X-Morph Defense\playerinfo. Verbesserungspunkte, Fähigkeitspunkte, abgeschlossene Missionen sowie deine Waffen und Türme. Schließe zuerst das Spiel.
+
+playerSave.thkm from AppData\\LocalLow\\VRESKI\\The Hong Kong Massacre. Points, unlocked levels and the upgrades of all four weapons. Close the game first.
+= playerSave.thkm aus AppData\LocalLow\VRESKI\The Hong Kong Massacre. Punkte, freigeschaltete Level und die Upgrades aller vier Waffen. Schließe zuerst das Spiel.
+
+save.dat from %LOCALAPPDATA%\\Jitsu_Squad. Level, health and SP level, scrolls, lives and score of every character. Close the game first.
+= save.dat aus %LOCALAPPDATA%\Jitsu_Squad. Stufe, Gesundheits- und SP-Stufe, Schriftrollen, Leben und Punkte aller Figuren. Schließe zuerst das Spiel.
+
+savedata.sav from Steam\\userdata\\<account>\\323060\\remote. Supplies, hull and research, and the health, dice and stress of the crew. Close the game first.
+= savedata.sav aus Steam\userdata\<account>\323060\remote. Vorräte, Rumpf und Forschung sowie Gesundheit, Würfel und Stress der Crew. Schließe zuerst das Spiel.
+
+# data/games, indies 21
+
+<name>.bin from Documents\\Endless Space\\Save. The Dust in the treasury. Close the game first.
+= <name>.bin aus Documents\Endless Space\Save. Der Dust in der Staatskasse. Schließe zuerst das Spiel.
+
+<name>.json (one file per save) from AppData\\LocalLow\\Play2ChillSA\\RallyMechanicSimulator\\Saves. Money, level, experience and fame. Close the game first.
+= <name>.json (eine Datei pro Spielstand) aus AppData\LocalLow\Play2ChillSA\RallyMechanicSimulator\Saves. Geld, Stufe, Erfahrung und Ruhm. Schließe zuerst das Spiel.
+
+<name>.lua (one file per save, named after it) from AppData\\LocalLow\\MASSDMG\\Halcyon6LSE. Crew, materials, fuel, dark matter and drones, and the experience and skill points of officers and ships. Close the game first.
+= <name>.lua (eine Datei pro Spielstand, nach ihm benannt) aus AppData\LocalLow\MASSDMG\Halcyon6LSE. Crew, Material, Treibstoff, Dunkle Materie und Drohnen sowie Erfahrung und Skillpunkte der Offiziere und Schiffe. Schließe zuerst das Spiel.
+
+<name>.sav (one file per save, named after it) from %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards 2\\<number>\\Save. The money of the party. Close the game first.
+= <name>.sav (eine Datei pro Spielstand, nach ihm benannt) aus %LOCALAPPDATA%\Daedalic Entertainment GmbH\Blackguards 2\<number>\Save. Das Geld der Gruppe. Schließe zuerst das Spiel.
+
+AKQ Save 1.sav (one file per slot) from %LOCALAPPDATA%\\AKnightsQuest\\Saved\\SaveGames. Gold, health and keys. Close the game first.
+= AKQ Save 1.sav (eine Datei pro Spielstand) aus %LOCALAPPDATA%\AKnightsQuest\Saved\SaveGames. Gold, Gesundheit und Schlüssel. Schließe zuerst das Spiel.
+
+AppData\\LocalLow\\Duke of alpha centauri\\Duke of alpha centauri
+= AppData\\LocalLow\\Duke of alpha centauri\\Duke of alpha centauri
+
+Best time (seconds)
+= Bestzeit (Sekunden)
+
+Commandos
+= Kommandos
+
+Corruption points
+= Korruptionspunkte
+
+Dark matter
+= Dunkle Materie
+
+Darkness unlocked
+= Freigeschaltete Dunkelheit
+
+Drones
+= Drohnen
+
+Drug points
+= Drogenpunkte
+
+Dungeon runs
+= Dungeon-Durchgänge
+
+Earthlock_Save_<time>.efom from AppData\\LocalLow\\Snowcastle Games\\Earthlock. Money and the level of everyone in the party. Close the game first.
+= Earthlock_Save_<time>.efom aus AppData\LocalLow\Snowcastle Games\Earthlock. Geld und die Stufe aller Gruppenmitglieder. Schließe zuerst das Spiel.
+
+Experience multiplier
+= Erfahrungsmultiplikator
+
+Fights won
+= Gewonnene Kämpfe
+
+Fists
+= Fäuste
+
+Game screen: Hegemony credits, wins, deaths, chests opened and play time
+= Spielansicht: Hegemonie-Credits, Siege, Tode, geöffnete Truhen und Spielzeit
+
+Game screen: coins, the turn, and the upgrades of each commander
+= Spielansicht: Münzen, die Runde und die Verbesserungen jedes Anführers
+
+Game screen: credits, energy, and the experience, health and ability points of the crew
+= Spielansicht: Credits, Energie sowie Erfahrung, Gesundheit und Fähigkeitspunkte der Crew
+
+Game screen: crew, materials, fuel, dark matter and drones, and the experience and skill points of officers and ships
+= Spielansicht: Crew, Material, Treibstoff, Dunkle Materie und Drohnen sowie Erfahrung und Skillpunkte der Offiziere und Schiffe
+
+Game screen: diamonds
+= Spielansicht: Diamanten
+
+Game screen: experience, hull, shield and weapon damage
+= Spielansicht: Erfahrung, Hülle, Schild und Waffenschaden
+
+Game screen: experience, level and kilometres driven
+= Spielansicht: Erfahrung, Stufe und gefahrene Kilometer
+
+Game screen: glory, and what each hero has done
+= Spielansicht: Ruhm und was jeder Held geschafft hat
+
+Game screen: gold, and the level, experience and health of every character
+= Spielansicht: Gold sowie Stufe, Erfahrung und Gesundheit jeder Figur
+
+Game screen: gold, health and keys
+= Spielansicht: Gold, Gesundheit und Schlüssel
+
+Game screen: level, experience, and how fast you get hungry, thirsty and tired
+= Spielansicht: Stufe, Erfahrung und wie schnell du hungrig, durstig und müde wirst
+
+Game screen: money and the level of everyone in the party
+= Spielansicht: Geld und die Stufe aller Gruppenmitglieder
+
+Game screen: money, day, level and experience
+= Spielansicht: Geld, Tag, Stufe und Erfahrung
+
+Game screen: money, level and experience
+= Spielansicht: Geld, Stufe und Erfahrung
+
+Game screen: money, level, experience and fame
+= Spielansicht: Geld, Stufe, Erfahrung und Ruhm
+
+Game screen: scrap, Neo-N and commandos of the current run
+= Spielansicht: Schrott, Neo-N und Kommandos des laufenden Durchgangs
+
+Game screen: souls and the darkness level unlocked
+= Spielansicht: Seelen und die freigeschaltete Dunkelheitsstufe
+
+Game screen: souls, level and runs of every save slot
+= Spielansicht: Seelen, Level und Durchgänge jedes Spielstands
+
+Game screen: tablets, manuscripts and the level of every weapon and style
+= Spielansicht: Tafeln, Manuskripte und die Stufe jeder Waffe und jedes Stils
+
+Game screen: the Dust in the treasury
+= Spielansicht: der Dust in der Staatskasse
+
+Game screen: the medals of the adventure and of the space adventure
+= Spielansicht: die Medaillen des Abenteuers und des Weltraumabenteuers
+
+Game screen: the money of the party
+= Spielansicht: das Geld der Gruppe
+
+Game screen: upgrade points, and which levels are completed
+= Spielansicht: Upgrade-Punkte und welche Level abgeschlossen sind
+
+Game screen: water, the fire, the day and everything in the inventory
+= Spielansicht: Wasser, das Feuer, der Tag und alles im Inventar
+
+Game screen: which levels are open and completed, and the best time of each
+= Spielansicht: welche Level offen und abgeschlossen sind und die Bestzeit in jedem
+
+Glory earned
+= Verdienter Ruhm
+
+Hats bought
+= Gekaufte Hüte
+
+Hull repair rate
+= Hüllenreparatur
+
+Kao_Save.sav from %LOCALAPPDATA%\\KaoDRMFree\\Saved\\SaveGames. Diamonds. Close the game first.
+= Kao_Save.sav aus %LOCALAPPDATA%\KaoDRMFree\Saved\SaveGames. Diamanten. Schließe zuerst das Spiel.
+
+Kicks
+= Tritte
+
+Kilometres driven
+= Gefahrene Kilometer
+
+Laser bolt damage
+= Schaden der Laserbolzen
+
+Laser damage
+= Laserschaden
+
+Manuscripts
+= Manuskripte
+
+Maximum hull
+= Maximale Hülle
+
+Maximum shield
+= Maximaler Schild
+
+Monk
+= Mönch
+
+Mothership
+= Mutterschiff
+
+Mystic points
+= Mystikpunkte
+
+Neo-N
+= Neo-N
+
+Plane uses left
+= Verbleibende Flugzeugnutzungen
+
+Plasma damage
+= Plasmaschaden
+
+Plasma weapons
+= Plasmawaffen
+
+Player.sav from %LOCALAPPDATA%\\ofAshAndSteel\\Saved\\SaveGames\\Slot_<N>. Level, experience, and how fast you get hungry, thirsty and tired. Close the game first.
+= Player.sav aus %LOCALAPPDATA%\ofAshAndSteel\Saved\SaveGames\Slot_<N>. Stufe, Erfahrung und wie schnell du hungrig, durstig und müde wirst. Schließe zuerst das Spiel.
+
+PlayerUpgrades.json from AppData\\LocalLow\\Duke of alpha centauri\\Duke of alpha centauri. Experience, hull, shield and weapon damage. Close the game first.
+= PlayerUpgrades.json aus AppData\LocalLow\Duke of alpha centauri\Duke of alpha centauri. Erfahrung, Hülle, Schild und Waffenschaden. Schließe zuerst das Spiel.
+
+Save<N>.ini (one file per slot) from %LOCALAPPDATA%\\Dark_Deity. Gold, and the level, experience and health of every character. Close the game first.
+= Save<N>.ini (eine Datei pro Spielstand) aus %LOCALAPPDATA%\Dark_Deity. Gold sowie Stufe, Erfahrung und Gesundheit jeder Figur. Schließe zuerst das Spiel.
+
+SaveFile.save from AppData\\LocalLow\\Silly Sloth Studios\\Alien Market Simulator. Money, day, level and experience. Close the game first.
+= SaveFile.save aus AppData\LocalLow\Silly Sloth Studios\Alien Market Simulator. Geld, Tag, Stufe und Erfahrung. Schließe zuerst das Spiel.
+
+SaveGame<N>.sav (one file per slot) from %LOCALAPPDATA%\\BusFlipperGame\\Saved\\SaveGames. Money, level and experience. Close the game first.
+= SaveGame<N>.sav (eine Datei pro Spielstand) aus %LOCALAPPDATA%\BusFlipperGame\Saved\SaveGames. Geld, Stufe und Erfahrung. Schließe zuerst das Spiel.
+
+SaveInBermuda.sib (one file per profile) from AppData\\LocalLow\\CCCP\\Dead In Bermuda\\Profile<N>. Water, the fire, the day and everything in the inventory. Close the game first.
+= SaveInBermuda.sib (eine Datei pro Profil) aus AppData\LocalLow\CCCP\Dead In Bermuda\Profile<N>. Wasser, das Feuer, der Tag und alles im Inventar. Schließe zuerst das Spiel.
+
+Save_<N>.json (one file per slot) from AppData\\LocalLow\\Mopeful Games\\Fashion Police Squad. Which levels are open and completed, and the best time of each. Close the game first.
+= Save_<N>.json (eine Datei pro Spielstand) aus AppData\LocalLow\Mopeful Games\Fashion Police Squad. Welche Level offen und abgeschlossen sind und die Bestzeit in jedem. Schließe zuerst das Spiel.
+
+SavedGame_<N>.sav (one file per slot) from AppData\\LocalLow\\Snowhound\\Deep Sky Derelicts. Credits, energy, and the experience, health and ability points of the crew. Close the game first.
+= SavedGame_<N>.sav (eine Datei pro Spielstand) aus AppData\LocalLow\Snowhound\Deep Sky Derelicts. Credits, Energie sowie Erfahrung, Gesundheit und Fähigkeitspunkte der Crew. Schließe zuerst das Spiel.
+
+Shield recharge rate
+= Schildaufladung
+
+Slot<A to D>.save from AppData\\LocalLow\\Dodge Roll\\Exit the Gungeon\\<Steam id>. Hegemony credits, wins, deaths, chests opened and play time. Close the game first.
+= Slot<A to D>.save aus AppData\LocalLow\Dodge Roll\Exit the Gungeon\<Steam id>. Hegemonie-Credits, Siege, Tode, geöffnete Truhen und Spielzeit. Schließe zuerst das Spiel.
+
+Space medals
+= Weltraum-Medaillen
+
+Stealth points
+= Schleichpunkte
+
+Tiredness rate
+= Müdigkeitstempo
+
+Upgrade tablets
+= Upgrade-Tafeln
+
+UpgradesSaveFile.sav from %LOCALAPPDATA%\\Redeemer\\Saved\\SaveGames\\<number>. Tablets, manuscripts and the level of every weapon and style. Close the game first.
+= UpgradesSaveFile.sav aus %LOCALAPPDATA%\Redeemer\Saved\SaveGames\<number>. Tafeln, Manuskripte und die Stufe jeder Waffe und jedes Stils. Schließe zuerst das Spiel.
+
+campaign - 0 (one file per slot) from AppData\\LocalLow\\Plausible Concept\\Bad North\\Saves. Coins, the turn, and the upgrades of each commander. Close the game first.
+= campaign - 0 (eine Datei pro Spielstand) aus AppData\LocalLow\Plausible Concept\Bad North\Saves. Münzen, die Runde und die Verbesserungen jedes Anführers. Schließe zuerst das Spiel.
+
+game_save.sav from AppData\\LocalLow\\Hunter Studio\\Lost_Castle\\<number>. Souls, level and runs of every save slot. Close the game first.
+= game_save.sav aus AppData\LocalLow\Hunter Studio\Lost_Castle\<number>. Seelen, Level und Durchgänge jedes Spielstands. Schließe zuerst das Spiel.
+
+gamedata.json from AppData\\LocalLow\\Flanne\\MinutesTillDawn. Souls and the darkness level unlocked. Close the game first.
+= gamedata.json aus AppData\LocalLow\Flanne\MinutesTillDawn. Seelen und die freigeschaltete Dunkelheitsstufe. Schließe zuerst das Spiel.
+
+profiles.bin from Steam\\userdata\\<account>\\348510\\remote. Experience, level and kilometres driven. Close the game first.
+= profiles.bin aus Steam\userdata\<account>\348510\remote. Erfahrung, Stufe und gefahrene Kilometer. Schließe zuerst das Spiel.
+
+runb.bow from AppData\\LocalLow\\13AM Games\\RUNBOW. The medals of the adventure and of the space adventure. Close the game first.
+= runb.bow aus AppData\LocalLow\13AM Games\RUNBOW. Die Medaillen des Abenteuers und des Weltraumabenteuers. Schließe zuerst das Spiel.
+
+runstate_data (one folder per slot) from AppData\\LocalLow\\Alt Shift\\Crying Suns\\saves\\save<N>. Scrap, Neo-N and commandos of the current run. Close the game first.
+= runstate_data (ein Ordner pro Spielstand) aus AppData\LocalLow\Alt Shift\Crying Suns\saves\save<N>. Schrott, Neo-N und Kommandos des laufenden Durchgangs. Schließe zuerst das Spiel.
+
+savegameSlot<N>.data (one file per slot) from AppData\\LocalLow\\PinoklGames\\PartyHard2\\savegame. Upgrade points, and which levels are completed. Close the game first.
+= savegameSlot<N>.data (eine Datei pro Spielstand) aus AppData\LocalLow\PinoklGames\PartyHard2\savegame. Upgrade-Punkte und welche Level abgeschlossen sind. Schließe zuerst das Spiel.
+
+slot<N>.sav from %APPDATA%\\dungeoneering\\Local Store. Glory, and what each hero has done. Close the game first.
+= slot<N>.sav aus %APPDATA%\dungeoneering\Local Store. Ruhm und was jeder Held geschafft hat. Schließe zuerst das Spiel.
+
 # data/games, indies 20
 
 <date>.sav (one file per save, named after it) from <game folder>. Money, experience, health, attributes and weapon skills. Close the game first.
@@ -3621,7 +4018,7 @@ Familiar experience
 = Vertrauten-Erfahrung
 
 TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experience, the health, aura and sand upgrades you found, your items and gear, and what your orbs have learned. Close the game first.
-= TSSave.sav aus Saved Games\Timespinner\Timespinner\AllPlayers. Geld, Erfahrung, die gefundenen Verbesserungen für Gesundheit, Aura und Sand, deine Gegenstände und Ausrüstung und die Erfahrung deiner Orbs. Schließ das Spiel vorher.
+= TSSave.sav aus Saved Games\Timespinner\Timespinner\AllPlayers. Geld, Erfahrung, die gefundenen Verbesserungen für Gesundheit, Aura und Sand, deine Gegenstände und Ausrüstung und die Erfahrung deiner Orbs. Schließe zuerst das Spiel.
 
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Hak etwas an und speichere; Lunais hat es ab dann. Aufgeführt ist nur, was dir noch fehlt, und ein Zauber oder Ring braucht zuerst seinen Orb. Gegenstände und Ausrüstung beginnen mit einem Stück. Schlüsselkarten und Storygegenstände fehlen hier.
@@ -3786,10 +4183,10 @@ user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\\Saber\\WWZ\\cl
 # src/game_ui/wreckfest.rs and more
 
 A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Close the game first.
-= Eine Quicksave- oder Autosave-Datei: Bedürfnisse, Fertigkeiten, Tasche, Dorflager, Dorfbewohner, Rezepte und die Weltregeln. Geld ist der Gegenstand Coin in der Tasche. Schließen Sie vorher das Spiel.
+= Eine Quicksave- oder Autosave-Datei: Bedürfnisse, Fertigkeiten, Tasche, Dorflager, Dorfbewohner, Rezepte und die Weltregeln. Geld ist der Gegenstand Coin in der Tasche. Schließe zuerst das Spiel.
 
 A save from %LOCALAPPDATA%\\Medieval_Dynasty\\Saved\\SaveGames, from version 2 of the game on. Every player's needs, skills and bag, the village storage, your villagers and the world rules. Coins are in the bag. Close the game first.
-= Ein Spielstand aus %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames ab Version 2 des Spiels. Bedürfnisse, Fertigkeiten und Tasche jedes Spielers, das Dorflager, Ihre Dorfbewohner und die Weltregeln. Münzen sind in der Tasche. Schließen Sie vorher das Spiel.
+= Ein Spielstand aus %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames ab Version 2 des Spiels. Bedürfnisse, Fertigkeiten und Tasche jedes Spielers, das Dorflager, Ihre Dorfbewohner und die Weltregeln. Münzen sind in der Tasche. Schließen Sie zuerst das Spiel.
 
 Add missions and grades
 = Missionen und Bewertungen hinzufügen
@@ -3879,7 +4276,7 @@ Game screen: your PMC's level, experience, skills, trader standing, health, hide
 = Spielansicht: Level, Erfahrung, Fertigkeiten, Händler-Ansehen, Gesundheit und Versteck Ihres PMC sowie die Stapel aus Rubel, Dollar und Euro im Lager
 
 GameSave_N.sav or AutoSaveN.sav from %LOCALAPPDATA%\\GSS2\\Saved\\SaveGames. Money, popularity, fuel, stock, decorations and the station's level. Close the game first.
-= GameSave_N.sav oder AutoSaveN.sav aus %LOCALAPPDATA%\GSS2\Saved\SaveGames. Geld, Beliebtheit, Kraftstoff, Bestand, Dekorationen und die Stufe der Tankstelle. Schließen Sie vorher das Spiel.
+= GameSave_N.sav oder AutoSaveN.sav aus %LOCALAPPDATA%\GSS2\Saved\SaveGames. Geld, Beliebtheit, Kraftstoff, Bestand, Dekorationen und die Stufe der Tankstelle. Schließe zuerst das Spiel.
 
 Garage income
 = Werkstatteinnahmen
@@ -3924,7 +4321,7 @@ Medstation
 = Krankenstation
 
 MetaGameProfile.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames: the missions you have completed and the grades you earned on them, which open the gear and clothing rewards. Close the game first.
-= MetaGameProfile.sav aus %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames: die abgeschlossenen Missionen und die dabei erreichten Bewertungen, die Ausrüstung und Kleidung freischalten. Schließen Sie vorher das Spiel.
+= MetaGameProfile.sav aus %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames: die abgeschlossenen Missionen und die dabei erreichten Bewertungen, die Ausrüstung und Kleidung freischalten. Schließe zuerst das Spiel.
 
 Nutrition unit
 = Ernährungseinheit
@@ -4032,7 +4429,7 @@ career.cres from Steam\\userdata\\<account>\\228380\\local\\wreckfest, Documents
 = career.cres aus Steam\userdata\<account>\228380\local\wreckfest, Documents\My Games\wreckfest oder dem GOG-Profilordner: Credits, Erfahrung und Turnierruhm. Öffnen Sie cars5.ccrs daneben, um Ihre Autos zu lackieren.
 
 cars5.ccrs, beside career.cres in the game's profile folder. Give each car a color, or paint them all at once. Pick Factory paint to take a color off again. Close the game first.
-= cars5.ccrs, neben career.cres im Profilordner des Spiels. Geben Sie jedem Auto eine Farbe oder lackieren Sie alle auf einmal. Mit Werkslackierung nehmen Sie eine Farbe wieder weg. Schließen Sie vorher das Spiel.
+= cars5.ccrs, neben career.cres im Profilordner des Spiels. Geben Sie jedem Auto eine Farbe oder lackieren Sie alle auf einmal. Mit Werkslackierung nehmen Sie eine Farbe wieder weg. Schließen Sie zuerst das Spiel.
 
 # src/game_ui/src/game_ui/worldbox.rs, ftl.rs
 
@@ -4751,7 +5148,7 @@ Bombs thrown
 = Geworfene Bomben
 
 Save_0.data from AppData\\LocalLow\\Red Nexus Games Inc\\Peglin. The classes you can play, the Cruciball level each has beaten, and the orbs and relics unlocked. Close the game first.
-= Save_0.data aus AppData\LocalLow\Red Nexus Games Inc\Peglin. Die spielbaren Klassen, das höchste geschaffte Cruciball jeder Klasse sowie die freigeschalteten Kugeln und Relikte. Schließ das Spiel vorher.
+= Save_0.data aus AppData\LocalLow\Red Nexus Games Inc\Peglin. Die spielbaren Klassen, das höchste geschaffte Cruciball jeder Klasse sowie die freigeschalteten Kugeln und Relikte. Schließe zuerst das Spiel.
 
 # data/games/peglin.toml (names)
 
@@ -5076,7 +5473,7 @@ Game screen: ore, health, stamina, spirit slots and items, and weapons, tunics, 
 = Spielansicht: Erz, Gesundheit, Ausdauer, Geisterplätze und Gegenstände sowie Waffen, Tuniken, Geister und Emotes zum Hinzufügen
 
 SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina, spirit slots, what Umbra carries, and the weapons, tunics, spirits and emotes you can add. Close the game first.
-= SaveGame1.sav (eine Datei pro Speicherplatz) aus AppData\Local\Blue Fire\Saved\SaveGames. Erz, Gesundheit, Ausdauer, Geisterplätze, was Umbra trägt, und Waffen, Tuniken, Geister und Emotes zum Hinzufügen. Schließ das Spiel vorher.
+= SaveGame1.sav (eine Datei pro Speicherplatz) aus AppData\Local\Blue Fire\Saved\SaveGames. Erz, Gesundheit, Ausdauer, Geisterplätze, was Umbra trägt, und Waffen, Tuniken, Geister und Emotes zum Hinzufügen. Schließe zuerst das Spiel.
 
 Tick something and save; Umbra has it from then on. Only what you don't have yet is listed.
 = Hak etwas an und speichere; Umbra hat es ab dann. Aufgeführt ist nur, was dir noch fehlt.
@@ -5094,7 +5491,7 @@ Tick a sword, artifact or audio log and save; it counts as found from then on. O
 = Hak ein Schwert, Artefakt oder Audiolog an und speichere; es gilt ab dann als gefunden. Aufgeführt ist nur, was dir noch fehlt.
 
 Ghostrunner.sav from %LOCALAPPDATA%\\Ghostrunner\\Saved\\SaveGames\\<Steam id> (the settings and achievements files beside it are separate). The best deaths and times of each level and part, which abilities are unlocked, your sword, and the swords, artifacts and audio logs you can add. The game has no currency. Close the game first.
-= Ghostrunner.sav aus %LOCALAPPDATA%\Ghostrunner\Saved\SaveGames\<Steam-ID> (die Einstellungs- und Erfolgsdateien daneben sind getrennt). Die besten Tode und Zeiten jedes Levels und Abschnitts, freigeschaltete Fähigkeiten, dein Schwert sowie Schwerter, Artefakte und Audiologs zum Hinzufügen. Das Spiel hat keine Währung. Schließ das Spiel vorher.
+= Ghostrunner.sav aus %LOCALAPPDATA%\Ghostrunner\Saved\SaveGames\<Steam-ID> (die Einstellungs- und Erfolgsdateien daneben sind getrennt). Die besten Tode und Zeiten jedes Levels und Abschnitts, freigeschaltete Fähigkeiten, dein Schwert sowie Schwerter, Artefakte und Audiologs zum Hinzufügen. Das Spiel hat keine Währung. Schließe zuerst das Spiel.
 
 # src/game_ui/momodora.rs
 
@@ -5105,7 +5502,7 @@ Game screen: munny, health, and the active and passive items by name
 = Spielansicht: Munny, Gesundheit und die aktiven und passiven Gegenstände mit Namen
 
 slot1.sav (one file per slot) from AppData\\Local\\MomodoraRUtM. Munny, health, and the items Kaho carries and wears. Close the game first.
-= slot1.sav (eine Datei pro Speicherplatz) aus AppData\Local\MomodoraRUtM. Munny, Gesundheit und die Gegenstände, die Kaho trägt und ausgerüstet hat. Schließ das Spiel vorher.
+= slot1.sav (eine Datei pro Speicherplatz) aus AppData\Local\MomodoraRUtM. Munny, Gesundheit und die Gegenstände, die Kaho trägt und ausgerüstet hat. Schließe zuerst das Spiel.
 
 Active item
 = Aktiver Gegenstand
@@ -9775,7 +10172,7 @@ Uses left
 = Übrige Nutzungen
 
 player.xml from the save00 folder. Close the game first.
-= player.xml aus dem Ordner save00. Schließen Sie das Spiel vorher.
+= player.xml aus dem Ordner save00. Schließe zuerst das Spiel.
 
 Game screen: gold and health, each wand's statistics, every spell in your wands and bag by name (swap it for another, set its uses or make it always cast), and what the flasks and powder pouches hold (player.xml)
 = Spielbildschirm: Gold und Gesundheit, die Werte jedes Stabs, alle Zauber in Stäben und Tasche nach Namen (gegen einen anderen tauschen, Nutzungen setzen oder immer wirken lassen) und der Inhalt der Flaschen und Pulverbeutel (player.xml)
@@ -9837,7 +10234,7 @@ Talent
 = Talent
 
 Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, changed in place). Gold, ore and aether, the current heir and the house rules. Close the game first.
-= Player.rc2dat aus AppData\LocalLow\Cellar Door Games\Rogue Legacy 2\Saves (.NET BinaryFormatter, an Ort und Stelle geändert). Gold, Erz und Äther, der aktuelle Erbe und die Hausregeln. Schließen Sie das Spiel vorher.
+= Player.rc2dat aus AppData\LocalLow\Cellar Door Games\Rogue Legacy 2\Saves (.NET BinaryFormatter, an Ort und Stelle geändert). Gold, Erz und Äther, der aktuelle Erbe und die Hausregeln. Schließe zuerst das Spiel.
 
 # src/formats.rs
 
@@ -13699,31 +14096,31 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 = <n>.sav, eine Datei pro Spielstand. Ihr Geld und die Spielzeit. Schließen Sie zuerst das Spiel.
 
 <number>.save in the Ubisoft Connect savegames folder (game 1875 or 1957). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is.
-= <number>.save im Ubisoft-Connect-Spielstandordner (Spiel 1875 oder 1957). Der Spielstand wird entschlüsselt, entpackt und mit seinen Blockprüfungen wieder gepackt; das zugehörige Konto bleibt erhalten. Schließen Sie zuerst das Spiel und schalten Sie Cloud-Spielstände in Ubisoft Connect aus, sonst kann der alte Spielstand zurückkehren. Der Spielstand endet mit einem 4-Byte-Wert, der noch nicht verstanden ist und unverändert bleibt.
+= <number>.save im Ubisoft-Connect-Spielstandordner (Spiel 1875 oder 1957). Der Spielstand wird entschlüsselt, entpackt und mit seinen Blockprüfungen wieder gepackt; das zugehörige Konto bleibt erhalten. Schließe zuerst das Spiel und schalte Cloud-Spielstände in Ubisoft Connect aus, sonst kann der alte Spielstand zurückkehren. Der Spielstand endet mit einem 4-Byte-Wert, der noch nicht verstanden ist und unverändert bleibt.
 
 <number>.save in the Ubisoft Connect savegames folder (game 273 or 437). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back.
-= <number>.save im Ubisoft-Connect-Spielstandordner (Spiel 273 oder 437). Der Spielstand wird entschlüsselt, entpackt und mit seinen Blockprüfungen wieder gepackt; das zugehörige Konto bleibt erhalten. Schließen Sie zuerst das Spiel und schalten Sie Cloud-Spielstände in Ubisoft Connect aus, sonst kann der alte Spielstand zurückkehren.
+= <number>.save im Ubisoft-Connect-Spielstandordner (Spiel 273 oder 437). Der Spielstand wird entschlüsselt, entpackt und mit seinen Blockprüfungen wieder gepackt; das zugehörige Konto bleibt erhalten. Schließe zuerst das Spiel und schalte Cloud-Spielstände in Ubisoft Connect aus, sonst kann der alte Spielstand zurückkehren.
 
 <number>.save in the Ubisoft Connect savegames folder (game 3539 or 4923). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is. Other crafting materials are stored by item number and aren't named yet.
-= <number>.save im Ubisoft-Connect-Spielstandordner (Spiel 3539 oder 4923). Der Spielstand wird entschlüsselt, entpackt und mit seinen Blockprüfungen wieder gepackt; das zugehörige Konto bleibt erhalten. Schließen Sie zuerst das Spiel und schalten Sie Cloud-Spielstände in Ubisoft Connect aus, sonst kann der alte Spielstand zurückkehren. Der Spielstand endet mit einem 4-Byte-Wert, der noch nicht verstanden ist und unverändert bleibt; Andere Herstellungsmaterialien werden nach Gegenstandsnummer gespeichert und sind noch nicht benannt.
+= <number>.save im Ubisoft-Connect-Spielstandordner (Spiel 3539 oder 4923). Der Spielstand wird entschlüsselt, entpackt und mit seinen Blockprüfungen wieder gepackt; das zugehörige Konto bleibt erhalten. Schließe zuerst das Spiel und schalte Cloud-Spielstände in Ubisoft Connect aus, sonst kann der alte Spielstand zurückkehren. Der Spielstand endet mit einem 4-Byte-Wert, der noch nicht verstanden ist und unverändert bleibt; Andere Herstellungsmaterialien werden nach Gegenstandsnummer gespeichert und sind noch nicht benannt.
 
 <number>.save in the Ubisoft Connect savegames folder (game 40). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back.
-= <number>.save im Ubisoft-Connect-Spielstandordner (Spiel 40). Der Spielstand wird entschlüsselt, entpackt und mit seinen Blockprüfungen wieder gepackt; das zugehörige Konto bleibt erhalten. Schließen Sie zuerst das Spiel und schalten Sie Cloud-Spielstände in Ubisoft Connect aus, sonst kann der alte Spielstand zurückkehren.
+= <number>.save im Ubisoft-Connect-Spielstandordner (Spiel 40). Der Spielstand wird entschlüsselt, entpackt und mit seinen Blockprüfungen wieder gepackt; das zugehörige Konto bleibt erhalten. Schließe zuerst das Spiel und schalte Cloud-Spielstände in Ubisoft Connect aus, sonst kann der alte Spielstand zurückkehren.
 
 <number>.save in the Ubisoft Connect savegames folder (game 5059 or 5092). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back.
-= <number>.save im Ubisoft-Connect-Spielstandordner (Spiel 5059 oder 5092). Der Spielstand wird entschlüsselt, entpackt und mit seinen Blockprüfungen wieder gepackt; das zugehörige Konto bleibt erhalten. Schließen Sie zuerst das Spiel und schalten Sie Cloud-Spielstände in Ubisoft Connect aus, sonst kann der alte Spielstand zurückkehren.
+= <number>.save im Ubisoft-Connect-Spielstandordner (Spiel 5059 oder 5092). Der Spielstand wird entschlüsselt, entpackt und mit seinen Blockprüfungen wieder gepackt; das zugehörige Konto bleibt erhalten. Schließe zuerst das Spiel und schalte Cloud-Spielstände in Ubisoft Connect aus, sonst kann der alte Spielstand zurückkehren.
 
 <number>.save in the Ubisoft Connect savegames folder (game 5183). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is.
-= <number>.save im Ubisoft-Connect-Spielstandordner (Spiel 5183). Der Spielstand wird entschlüsselt, entpackt und mit seinen Blockprüfungen wieder gepackt; das zugehörige Konto bleibt erhalten. Schließen Sie zuerst das Spiel und schalten Sie Cloud-Spielstände in Ubisoft Connect aus, sonst kann der alte Spielstand zurückkehren. Der Spielstand endet mit einem 4-Byte-Wert, der noch nicht verstanden ist und unverändert bleibt.
+= <number>.save im Ubisoft-Connect-Spielstandordner (Spiel 5183). Der Spielstand wird entschlüsselt, entpackt und mit seinen Blockprüfungen wieder gepackt; das zugehörige Konto bleibt erhalten. Schließe zuerst das Spiel und schalte Cloud-Spielstände in Ubisoft Connect aus, sonst kann der alte Spielstand zurückkehren. Der Spielstand endet mit einem 4-Byte-Wert, der noch nicht verstanden ist und unverändert bleibt.
 
 <number>.save in the Ubisoft Connect savegames folder (game 720 or 857). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back.
-= <number>.save im Ubisoft-Connect-Spielstandordner (Spiel 720 oder 857). Der Spielstand wird entschlüsselt, entpackt und mit seinen Blockprüfungen wieder gepackt; das zugehörige Konto bleibt erhalten. Schließen Sie zuerst das Spiel und schalten Sie Cloud-Spielstände in Ubisoft Connect aus, sonst kann der alte Spielstand zurückkehren.
+= <number>.save im Ubisoft-Connect-Spielstandordner (Spiel 720 oder 857). Der Spielstand wird entschlüsselt, entpackt und mit seinen Blockprüfungen wieder gepackt; das zugehörige Konto bleibt erhalten. Schließe zuerst das Spiel und schalte Cloud-Spielstände in Ubisoft Connect aus, sonst kann der alte Spielstand zurückkehren.
 
 <number>.save in the Ubisoft Connect savegames folder (game 895 or 934). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back.
-= <number>.save im Ubisoft-Connect-Spielstandordner (Spiel 895 oder 934). Der Spielstand wird entschlüsselt, entpackt und mit seinen Blockprüfungen wieder gepackt; das zugehörige Konto bleibt erhalten. Schließen Sie zuerst das Spiel und schalten Sie Cloud-Spielstände in Ubisoft Connect aus, sonst kann der alte Spielstand zurückkehren.
+= <number>.save im Ubisoft-Connect-Spielstandordner (Spiel 895 oder 934). Der Spielstand wird entschlüsselt, entpackt und mit seinen Blockprüfungen wieder gepackt; das zugehörige Konto bleibt erhalten. Schließe zuerst das Spiel und schalte Cloud-Spielstände in Ubisoft Connect aus, sonst kann der alte Spielstand zurückkehren.
 
 <number>.save in the Ubisoft Connect savegames folder (games 625 and 632). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back.
-= <number>.save im Ubisoft-Connect-Spielstandordner (Spiele 625 und 632). Der Spielstand wird entschlüsselt, entpackt und mit seinen Blockprüfungen wieder gepackt; das zugehörige Konto bleibt erhalten. Schließen Sie zuerst das Spiel und schalten Sie Cloud-Spielstände in Ubisoft Connect aus, sonst kann der alte Spielstand zurückkehren.
+= <number>.save im Ubisoft-Connect-Spielstandordner (Spiele 625 und 632). Der Spielstand wird entschlüsselt, entpackt und mit seinen Blockprüfungen wieder gepackt; das zugehörige Konto bleibt erhalten. Schließe zuerst das Spiel und schalte Cloud-Spielstände in Ubisoft Connect aus, sonst kann der alte Spielstand zurückkehren.
 
 A
 = A
@@ -19494,7 +19891,7 @@ SAVE1.GAM to SAVE10.GAM from the game's folder (the original game; 208000-byte s
 = SAVE1.GAM bis SAVE10.GAM aus dem Spielordner (das Originalspiel; Spielstände mit 208000 Byte). Staatskasse, Forschungspunkte und Schiffsreichweite jedes Imperiums sowie gelagerte Produktion und Bodentruppen jeder Kolonie.
 
 SAVEGAMEN.sav in the Steam remote folder. Each of the five playable characters keeps their own money, experience and skill orbs. The save has no checksum; close the game first.
-= SAVEGAMEN.sav im Steam-Remote-Ordner. Jede der fünf spielbaren Figuren hat ihr eigenes Geld, ihre eigene Erfahrung und eigene Skill-Kugeln. Der Spielstand hat keine Prüfsumme; schließen Sie zuerst das Spiel.
+= SAVEGAMEN.sav im Steam-Remote-Ordner. Jede der fünf spielbaren Figuren hat ihr eigenes Geld, ihre eigene Erfahrung und eigene Skill-Kugeln. Der Spielstand hat keine Prüfsumme; schließe zuerst das Spiel.
 
 SDU level
 = SDU-Level
@@ -20585,14 +20982,14 @@ Studied
 Studs
 = Studs
 
-Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
-= Studs in LEGO Star Wars (2005), The Complete Saga, Batman und Indiana Jones.
+The studs in this save.
+= Die Studs in diesem Spielstand.
 
 Stuns
 = Betäubungen
 
 Stunt jumps found
-= Gefundene Stunt-Sprünge
+= Gefundene einzigartige Sprünge
 
 Style experience
 = Stil-Erfahrung
@@ -21795,7 +22192,7 @@ defaultES2File.txt (items.txt holds the shop items). Money is in marks. The need
 = defaultES2File.txt (items.txt enthält die Shop-Gegenstände). Geld wird in Mark gezählt. Die Bedürfnisse reichen von 0 (gut) bis 100 (Ohnmacht); Hunger, Durst und die übrigen setzt man am besten niedrig.
 
 The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one. Close the game first.
-= Das Spiel hält vier wechselnde Dateien pro Slot (drg_save_slot<n>_0 bis _3): Bearbeiten Sie die neueste. Schließen Sie das Spiel vorher.
+= Das Spiel hält vier wechselnde Dateien pro Slot (drg_save_slot<n>_0 bis _3): Bearbeiten Sie die neueste. Schließen Sie zuerst das Spiel.
 
 e.g. Smithing
 = z. B. Smithing
@@ -21837,10 +22234,10 @@ save_auto.bin and the other .bin saves in the game's save folder (each is a zip;
 = save_auto.bin und die anderen .bin-Spielstände im Spielstandordner des Spiels (jede ist ein Zip; der Text darin wird für Sie geöffnet). Waffen und Upgrades stehen im Tab „Baum“ unter PlayerTemplate.
 
 savegameN.sav in the Steam remote folder. Each of the four playable characters keeps their own money, experience and skill orbs. The save has no checksum; close the game first.
-= savegameN.sav im Steam-Ordner „remote“. Jeder der vier spielbaren Charaktere hat sein eigenes Geld, seine eigene Erfahrung und eigene Fertigkeits-Orbs. Der Spielstand hat keine Prüfsumme; schließen Sie zuerst das Spiel.
+= savegameN.sav im Steam-Ordner „remote“. Jeder der vier spielbaren Charaktere hat sein eigenes Geld, seine eigene Erfahrung und eigene Fertigkeits-Orbs. Der Spielstand hat keine Prüfsumme; schließe zuerst das Spiel.
 
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
-= savegameN.sav im Steam-Ordner „remote“. Der Spielstand hat keine Prüfsumme; schließen Sie zuerst das Spiel.
+= savegameN.sav im Steam-Ordner „remote“. Der Spielstand hat keine Prüfsumme; schließe zuerst das Spiel.
 
 sr3save_NN.sr3s_pc. Cash is kept in cents.
 = sr3save_NN.sr3s_pc. Bargeld wird in Cent gespeichert.
@@ -21972,7 +22369,7 @@ file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Hea
 = file<n>.rpgsave in www\save: Muscheln, Level, Herz und Saft jedes Freundes in Headspace und Faraway Town sowie jeder Snack, jedes Spielzeug, jede Waffe und jeder Glücksbringer, die Sie tragen. Die Tasche der anderen Welt wird aufbewahrt, bis Sie dorthin zurückkehren.
 
 save.dloop in Saved Games\\Arkane Studios\\Deathloop\\base\\savegame\\<Steam id>\\SLOT01. The save's compressed data is unpacked and packed again with the compression library of any game on this PC (the game's own works), and the file's checksum is made again. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. Weapons, trinkets and slabs are stored as numbers and are not listed.
-= save.dloop in Saved Games\Arkane Studios\Deathloop\base\savegame\<Steam id>\SLOT01. Die komprimierten Daten des Spielstands werden entpackt und mit der Komprimierungsbibliothek eines beliebigen Spiels auf diesem PC (die des Spiels selbst funktioniert) wieder gepackt, und die Prüfsumme der Datei wird neu erstellt. Schließen Sie zuerst das Spiel und schalten Sie die Steam Cloud dafür aus, sonst bringt Steam womöglich den alten Spielstand zurück. Waffen, Schmuckstücke und Tafeln werden als Zahlen gespeichert und nicht aufgelistet.
+= save.dloop in Saved Games\Arkane Studios\Deathloop\base\savegame\<Steam id>\SLOT01. Die komprimierten Daten des Spielstands werden entpackt und mit der Komprimierungsbibliothek eines beliebigen Spiels auf diesem PC (die des Spiels selbst funktioniert) wieder gepackt, und die Prüfsumme der Datei wird neu erstellt. Schließe zuerst das Spiel und schalte die Steam Cloud dafür aus, sonst bringt Steam womöglich den alten Spielstand zurück. Waffen, Schmuckstücke und Tafeln werden als Zahlen gespeichert und nicht aufgelistet.
 
 savegame.xml from Documents\\Teardown (inside the game's data folder). Cash, tool ammunition and tool upgrades, and each mission's score. Upgrades beyond what the shop sells can look odd in the game.
 = savegame.xml aus Documents\Teardown (im Datenordner des Spiels). Bargeld, Werkzeugmunition und Werkzeug-Upgrades sowie die Punktzahl jeder Mission. Upgrades über das hinaus, was der Shop verkauft, können im Spiel seltsam aussehen.
@@ -22236,7 +22633,7 @@ Whole Dog key
 = <id>-<n>-CharacterData.sav in %LOCALAPPDATA%\Frontiers\Saved\SaveGames. Schließen Sie zuerst das Spiel.
 
 GameUnlocks.dat in Documents\\Streets of Rogue\\CloudData. Nuggets buy unlocks; every agent, item, trait and floor is listed with whether it is unlocked and what it costs. Close the game first.
-= GameUnlocks.dat in Documents\Streets of Rogue\CloudData. Nuggets kaufen Freischaltungen; jeder Agent, jedes Item, jede Eigenschaft und jede Etage wird aufgeführt, samt Freischaltstatus und Kosten. Schließen Sie zuerst das Spiel.
+= GameUnlocks.dat in Documents\Streets of Rogue\CloudData. Nuggets kaufen Freischaltungen; jeder Agent, jedes Item, jede Eigenschaft und jede Etage wird aufgeführt, samt Freischaltstatus und Kosten. Schließe zuerst das Spiel.
 
 # src/game_ui/simple/specs.rs (Final Fantasy VI SNES)
 
@@ -32603,7 +33000,7 @@ New Game Plus count
 # new games list, part 3
 
 A SlotNNNN.sav from Documents\\ONINAKI\\Steam\\<account> (the Header.sav lists the slots). The Watcher's level, health and experience, the souls you hold, the healing charges, and every daemon's rank and soul count. Close the game first.
-= Eine SlotNNNN.sav aus Documents\ONINAKI\Steam\<Konto> (die Header.sav listet die Slots auf). Stufe, Gesundheit und Erfahrung des Beobachters, die gehaltenen Seelen, die Heilladungen sowie Rang und Seelenzahl jedes Dämons. Schließen Sie zuerst das Spiel.
+= Eine SlotNNNN.sav aus Documents\ONINAKI\Steam\<Konto> (die Header.sav listet die Slots auf). Stufe, Gesundheit und Erfahrung des Beobachters, die gehaltenen Seelen, die Heilladungen sowie Rang und Seelenzahl jedes Dämons. Schließe zuerst das Spiel.
 
 Active
 = Aktiv
@@ -32618,7 +33015,7 @@ Daemons
 = Dämonen
 
 Data.dat from a save's folder under AppData\\LocalLow (one folder per quest). Money, stone and wood, the skill points and the current mission. Close the game first.
-= Data.dat aus dem Ordner eines Spielstands unter AppData\LocalLow (ein Ordner pro Quest). Geld, Stein und Holz, die Fertigkeitspunkte und die aktuelle Mission. Schließen Sie zuerst das Spiel.
+= Data.dat aus dem Ordner eines Spielstands unter AppData\LocalLow (ein Ordner pro Quest). Geld, Stein und Holz, die Fertigkeitspunkte und die aktuelle Mission. Schließe zuerst das Spiel.
 
 Enemies defeated for souls
 = Für Seelen besiegte Gegner
@@ -32657,7 +33054,7 @@ Watcher
 = Beobachter
 
 save_N.dat from the game's save folder under AppData\\LocalLow (the save's own copy of each room is left alone). Level, experience, level points, health, energy and the attributes of Aletheia and Thirty-Four. Close the game first.
-= save_N.dat aus dem Speicherordner des Spiels unter AppData\LocalLow (die eigene Kopie jedes Raums bleibt unverändert). Stufe, Erfahrung, Stufenpunkte, Gesundheit, Energie und die Attribute von Aletheia und Thirty-Four. Schließen Sie zuerst das Spiel.
+= save_N.dat aus dem Speicherordner des Spiels unter AppData\LocalLow (die eigene Kopie jedes Raums bleibt unverändert). Stufe, Erfahrung, Stufenpunkte, Gesundheit, Energie und die Attribute von Aletheia und Thirty-Four. Schließe zuerst das Spiel.
 
 Phase of the day
 = Tagesphase
@@ -47680,7 +48077,7 @@ Snapshots in the world
 = Fotomotive in der Welt
 
 Unique jumps found
-= Gefundene Stunt-Sprünge
+= Gefundene einzigartige Sprünge
 
 Unique jumps in the world
 = Stunt-Sprünge in der Welt
@@ -48464,7 +48861,7 @@ Game screen: Lucre, every consumable, magic item, throwing item, class item and 
 = Spielansicht: Lucre, alle Verbrauchsgüter, magischen Gegenstände, Wurf- und Klassengegenstände und Samen mit Namen, auch solche, die du nicht hast, sowie Stufe und gesamte Erfahrung jedes Gruppenmitglieds
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, items, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
-= SDAT<nn>.sav aus %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, Gegenstände sowie Stufe und gesamte Erfahrung jedes Gruppenmitglieds. Die anderen Werte werden nicht aus der Stufe neu berechnet. Schließ das Spiel vorher.
+= SDAT<nn>.sav aus %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, Gegenstände sowie Stufe und gesamte Erfahrung jedes Gruppenmitglieds. Die anderen Werte werden nicht aus der Stufe neu berechnet. Schließe zuerst das Spiel.
 
 DataN in the gsd1 folder. Potch, every fighter's level, stats and rune, and the warehouse.
 = DataN im Ordner gsd1. Potch, Stufe, Werte und Rune jedes Kämpfers und das Lager.
@@ -48719,7 +49116,7 @@ Marks the enemies you have fought as analyzed, so their weaknesses show.
 = Markiert die Gegner, gegen die Sie gekämpft haben, als analysiert, sodass ihre Schwächen angezeigt werden.
 
 root.json from Documents\\My Games\\FANTASIAN Neo Dimension\\Steam. One save slot is open at a time. Close the game first.
-= root.json aus Dokumente\My Games\FANTASIAN Neo Dimension\Steam. Es ist immer ein Speicherplatz geöffnet. Schließen Sie zuerst das Spiel.
+= root.json aus Dokumente\My Games\FANTASIAN Neo Dimension\Steam. Es ist immer ein Speicherplatz geöffnet. Schließe zuerst das Spiel.
 
 Game screen: money, each party member's experience, skill points, HP and MP, the count of every item, and adding items you don't have. One save slot is open at a time and the others are left as they were
 = Spielansicht: Geld, Erfahrung, Fertigkeitspunkte, HP und MP jedes Gruppenmitglieds, die Anzahl jedes Gegenstands und das Hinzufügen fehlender Gegenstände. Es ist immer ein Speicherplatz geöffnet, die anderen bleiben unverändert
@@ -53135,7 +53532,7 @@ Raises the eleven materials infiltration tools are made of (Silk Yarn, Tin Clasp
 = Hebt die elf Materialien für Infiltrationswerkzeuge (Silk Yarn, Tin Clasp, Plant Balm, Liquid Mercury und der Rest) auf 99 an, das Höchste, was du von einem Item tragen kannst. Werkzeuge, Schätze und Schlüsselitems bleiben unverändert.
 
 resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
-= resume.save.json oder eine sav_*.save.json aus %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Ansehen, Vorräte, Moral und Leute jeder Karawane sowie Rang, Abschüsse und Wertboni jedes Helden. Schließen Sie das Spiel vorher.
+= resume.save.json oder eine sav_*.save.json aus %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Ansehen, Vorräte, Moral und Leute jeder Karawane sowie Rang, Abschüsse und Wertboni jedes Helden. Schließe zuerst das Spiel.
 
 Rook's caravan
 = Rooks Karawane
@@ -53153,7 +53550,7 @@ Days injured
 = Verletzte Tage
 
 resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
-= resume.save.json oder eine sav_*.save.json aus %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. Ansehen, Vorräte, Moral und Leute jeder Karawane sowie Rang, Abschüsse und Wertboni jedes Helden. Schließen Sie das Spiel vorher.
+= resume.save.json oder eine sav_*.save.json aus %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. Ansehen, Vorräte, Moral und Leute jeder Karawane sowie Rang, Abschüsse und Wertboni jedes Helden. Schließe zuerst das Spiel.
 
 Main caravan
 = Hauptkarawane
@@ -53165,10 +53562,10 @@ Iver's caravan
 = Ivers Karawane
 
 resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
-= resume.save.json oder eine sav_*.save.json aus %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. Ansehen, Vorräte, Moral und Leute jeder Karawane sowie Rang, Abschüsse und Wertboni jedes Helden. Schließen Sie das Spiel vorher.
+= resume.save.json oder eine sav_*.save.json aus %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. Ansehen, Vorräte, Moral und Leute jeder Karawane sowie Rang, Abschüsse und Wertboni jedes Helden. Schließe zuerst das Spiel.
 
 slot<n>.jp or slot<n>.jpz from %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. Gold, strix and morale of both caravans, and how loyal and how badly hurt each companion is, at the newest point of the save. Close the game first.
-= slot<n>.jp oder slot<n>.jpz aus %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. Gold, Strix und Moral beider Karawanen sowie die Loyalität und die Verletzungen jedes Gefährten, am neuesten Punkt des Spielstands. Schließen Sie das Spiel vorher.
+= slot<n>.jp oder slot<n>.jpz aus %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. Gold, Strix und Moral beider Karawanen sowie die Loyalität und die Verletzungen jedes Gefährten, am neuesten Punkt des Spielstands. Schließe zuerst das Spiel.
 
 Strix
 = Strix
@@ -53186,7 +53583,7 @@ Injury
 = Verletzung
 
 gamesaves.cfs23 from %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Cash, level, skill points, tools and what you owe in taxes and loans. Close the game first.
-= gamesaves.cfs23 aus %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Bargeld, Stufe, Fertigkeitspunkte, Werkzeuge und was Sie an Steuern und Krediten schulden. Schließen Sie das Spiel vorher.
+= gamesaves.cfs23 aus %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Bargeld, Stufe, Fertigkeitspunkte, Werkzeuge und was Sie an Steuern und Krediten schulden. Schließen Sie zuerst das Spiel.
 
 Dealer
 = Händler
@@ -53269,7 +53666,7 @@ Streamer
 = Streamer
 
 Karakter.xml from Documents\\Streamer Daily\\Saves\\<save>. Money, Bitcoin, followers, level, skill points, needs and the loan. Needs run from 0 to 1. Close the game first.
-= Karakter.xml aus Documents\\Streamer Daily\\Saves\\<save>. Geld, Bitcoin, Follower, Stufe, Fertigkeitspunkte, Bedürfnisse und der Kredit. Bedürfnisse gehen von 0 bis 1. Schließen Sie das Spiel vorher.
+= Karakter.xml aus Documents\\Streamer Daily\\Saves\\<save>. Geld, Bitcoin, Follower, Stufe, Fertigkeitspunkte, Bedürfnisse und der Kredit. Bedürfnisse gehen von 0 bis 1. Schließe zuerst das Spiel.
 
 Bitcoin
 = Bitcoin
@@ -53287,7 +53684,7 @@ Physical needs
 = Körperliche Bedürfnisse
 
 CareerTrack.upc from Documents\\SH4\\data\\cfg\\SaveGames\\<number>. The captain's renown, rating, finished patrols and sunk tonnage. The game shows at most 99,999 renown. Close the game first.
-= CareerTrack.upc aus Documents\\SH4\\data\\cfg\\SaveGames\\<number>. Ansehen und Bewertung des Kapitäns, abgeschlossene Feindfahrten und versenkte Tonnage. Das Spiel zeigt höchstens 99.999 Ansehen an. Schließen Sie das Spiel vorher.
+= CareerTrack.upc aus Documents\\SH4\\data\\cfg\\SaveGames\\<number>. Ansehen und Bewertung des Kapitäns, abgeschlossene Feindfahrten und versenkte Tonnage. Das Spiel zeigt höchstens 99.999 Ansehen an. Schließe zuerst das Spiel.
 
 Tonnage sunk
 = Versenkte Tonnage
@@ -53308,13 +53705,13 @@ Crew promotions to give
 = Offene Beförderungen der Crew
 
 A .save file from %USERPROFILE%\\AppData\\LocalLow\\Mirage Game Studios\\Little Big Workshop\\saves. Money and development points. Close the game first.
-= Eine .save-Datei aus %USERPROFILE%\\AppData\\LocalLow\\Mirage Game Studios\\Little Big Workshop\\saves. Geld und Entwicklungspunkte. Schließen Sie das Spiel vorher.
+= Eine .save-Datei aus %USERPROFILE%\\AppData\\LocalLow\\Mirage Game Studios\\Little Big Workshop\\saves. Geld und Entwicklungspunkte. Schließe zuerst das Spiel.
 
 Brasserie
 = Brasserie
 
 UserSave<n>.sav from %LOCALAPPDATA%\\BrasserieSimulator\\Saved\\SaveGames. Money, customer satisfaction, dish prices and the ingredients in each fridge and rack. Close the game first.
-= UserSave<n>.sav aus %LOCALAPPDATA%\\BrasserieSimulator\\Saved\\SaveGames. Geld, Kundenzufriedenheit, Preise der Gerichte und die Zutaten in jedem Kühlschrank und Regal. Schließen Sie das Spiel vorher.
+= UserSave<n>.sav aus %LOCALAPPDATA%\\BrasserieSimulator\\Saved\\SaveGames. Geld, Kundenzufriedenheit, Preise der Gerichte und die Zutaten in jedem Kühlschrank und Regal. Schließe zuerst das Spiel.
 
 Customer satisfaction (0 to 1)
 = Kundenzufriedenheit (0 bis 1)
@@ -53362,7 +53759,7 @@ Ork
 = Ork
 
 savedData.sav from %USERPROFILE%\\AppData\\LocalLow\\Rogueside\\Shootas, Blood & Teef. Teef to spend, the unlocked campaign levels and the kill counters. Close the game first.
-= savedData.sav aus %USERPROFILE%\\AppData\\LocalLow\\Rogueside\\Shootas, Blood & Teef. Zähnä zum Ausgeben, die freigeschalteten Kampagnenlevel und die Abschusszähler. Schließen Sie das Spiel vorher.
+= savedData.sav aus %USERPROFILE%\\AppData\\LocalLow\\Rogueside\\Shootas, Blood & Teef. Zähnä zum Ausgeben, die freigeschalteten Kampagnenlevel und die Abschusszähler. Schließe zuerst das Spiel.
 
 Teef
 = Zähnä
@@ -53386,7 +53783,7 @@ Teef spent
 = Ausgegebene Zähnä
 
 GameProgression.sav from %LOCALAPPDATA%\\3DClouds\\XenonRacer\\Saved\\SaveGames. The career championships that are locked, and your races and wins. Close the game first.
-= GameProgression.sav aus %LOCALAPPDATA%\\3DClouds\\XenonRacer\\Saved\\SaveGames. Die gesperrten Meisterschaften der Karriere sowie Ihre Rennen und Siege. Schließen Sie das Spiel vorher.
+= GameProgression.sav aus %LOCALAPPDATA%\\3DClouds\\XenonRacer\\Saved\\SaveGames. Die gesperrten Meisterschaften der Karriere sowie Ihre Rennen und Siege. Schließen Sie zuerst das Spiel.
 
 Races played
 = Gefahrene Rennen
@@ -53395,7 +53792,7 @@ Career championships
 = Meisterschaften der Karriere
 
 savepool.xml from Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded. Domination points, score, and the districts of Shatter Bay you may race in. Close the game first.
-= savepool.xml aus Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded. Dominationspunkte, Punktestand und die Bezirke von Shatter Bay, in denen Sie fahren dürfen. Schließen Sie das Spiel vorher.
+= savepool.xml aus Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded. Dominationspunkte, Punktestand und die Bezirke von Shatter Bay, in denen Sie fahren dürfen. Schließen Sie zuerst das Spiel.
 
 Domination points
 = Dominationspunkte
@@ -53407,7 +53804,7 @@ Dominated
 = Dominiert
 
 pers3.dat from %LOCALAPPDATA%\\2DBoy\\WorldOfGoo. The most goo balls, fewest moves and best time of every level you have finished. Close the game first.
-= pers3.dat aus %LOCALAPPDATA%\\2DBoy\\WorldOfGoo. Die meisten Goo-Bälle, die wenigsten Züge und die beste Zeit jedes geschafften Levels. Schließen Sie das Spiel vorher.
+= pers3.dat aus %LOCALAPPDATA%\\2DBoy\\WorldOfGoo. Die meisten Goo-Bälle, die wenigsten Züge und die beste Zeit jedes geschafften Levels. Schließe zuerst das Spiel.
 
 Most goo balls
 = Meiste Goo-Bälle
@@ -53416,25 +53813,25 @@ Fewest moves
 = Wenigste Züge
 
 Player.sav from %USERPROFILE%\\AppData\\LocalLow\\FuturLab\\PowerWash Simulator\\SaveData\\<number>. The money for washers, nozzles and soap. Close the game first.
-= Player.sav aus %USERPROFILE%\\AppData\\LocalLow\\FuturLab\\PowerWash Simulator\\SaveData\\<number>. Das Geld für Hochdruckreiniger, Düsen und Seife. Schließen Sie das Spiel vorher.
+= Player.sav aus %USERPROFILE%\\AppData\\LocalLow\\FuturLab\\PowerWash Simulator\\SaveData\\<number>. Das Geld für Hochdruckreiniger, Düsen und Seife. Schließe zuerst das Spiel.
 
 Jobs started
 = Begonnene Aufträge
 
 WORLD<number>.dat from %USERPROFILE%\\AppData\\LocalLow\\BEHEMUTT\\Nova Lands\\Worlds. Credits, level, experience, skill points, health and oxygen. Close the game first.
-= WORLD<number>.dat aus %USERPROFILE%\\AppData\\LocalLow\\BEHEMUTT\\Nova Lands\\Worlds. Credits, Stufe, Erfahrung, Fertigkeitspunkte, Gesundheit und Sauerstoff. Schließen Sie das Spiel vorher.
+= WORLD<number>.dat aus %USERPROFILE%\\AppData\\LocalLow\\BEHEMUTT\\Nova Lands\\Worlds. Credits, Stufe, Erfahrung, Fertigkeitspunkte, Gesundheit und Sauerstoff. Schließe zuerst das Spiel.
 
 The save file from %USERPROFILE%\\AppData\\LocalLow\\Anuman Interactive\\Garfield Kart. The coins to spend on karts, hats and spoilers. Close the game first.
-= Die Speicherdatei aus %USERPROFILE%\\AppData\\LocalLow\\Anuman Interactive\\Garfield Kart. Die Münzen für Karts, Hüte und Spoiler. Schließen Sie das Spiel vorher.
+= Die Speicherdatei aus %USERPROFILE%\\AppData\\LocalLow\\Anuman Interactive\\Garfield Kart. Die Münzen für Karts, Hüte und Spoiler. Schließe zuerst das Spiel.
 
 A .sgs file from Steam\\steamapps\\common\\Starpoint Gemini 2\\Saves. Credits, experience, skill and perk points, and the ship's hull, troops and missiles. Close the game first.
-= Eine .sgs-Datei aus Steam\\steamapps\\common\\Starpoint Gemini 2\\Saves. Credits, Erfahrung, Fertigkeits- und Perkpunkte sowie Rumpf, Truppen und Raketen des Schiffs. Schließen Sie das Spiel vorher.
+= Eine .sgs-Datei aus Steam\\steamapps\\common\\Starpoint Gemini 2\\Saves. Credits, Erfahrung, Fertigkeits- und Perkpunkte sowie Rumpf, Truppen und Raketen des Schiffs. Schließe zuerst das Spiel.
 
 Launchers
 = Raketenwerfer
 
 A .sav file from the Caesar 3 game folder. The treasury, taxes, wages, city mood and health, the four ratings, how the gods feel and the governor's savings. Close the game first.
-= Eine .sav-Datei aus dem Spielordner von Caesar 3. Die Schatzkammer, Steuern, Löhne, Stimmung und Gesundheit der Stadt, die vier Bewertungen, die Laune der Götter und die Ersparnisse des Statthalters. Schließen Sie das Spiel vorher.
+= Eine .sav-Datei aus dem Spielordner von Caesar 3. Die Schatzkammer, Steuern, Löhne, Stimmung und Gesundheit der Stadt, die vier Bewertungen, die Laune der Götter und die Ersparnisse des Statthalters. Schließe zuerst das Spiel.
 
 Tax rate
 = Steuersatz
@@ -53488,7 +53885,7 @@ Savings
 = Ersparnisse
 
 City - <name>.sc4 from Documents\\SimCity 4\\Regions\\<region>. The city's funds, with its mayor and population shown. Close the game first.
-= City - <name>.sc4 aus Documents\\SimCity 4\\Regions\\<region>. Die Geldmittel der Stadt; Bürgermeister und Einwohnerzahl werden angezeigt. Schließen Sie das Spiel vorher.
+= City - <name>.sc4 aus Documents\\SimCity 4\\Regions\\<region>. Die Geldmittel der Stadt; Bürgermeister und Einwohnerzahl werden angezeigt. Schließe zuerst das Spiel.
 
 Residents
 = Einwohner
@@ -53506,7 +53903,7 @@ Home city
 = Heimatstadt
 
 sp_<city>_homecity.xml from Documents\\My Games\\Age of Empires 3\\Savegame. The home city's name, level, experience and the points for new shipment cards. Close the game first.
-= sp_<city>_homecity.xml aus Documents\\My Games\\Age of Empires 3\\Savegame. Name, Stufe und Erfahrung der Heimatstadt sowie die Punkte für neue Lieferungskarten. Schließen Sie das Spiel vorher.
+= sp_<city>_homecity.xml aus Documents\\My Games\\Age of Empires 3\\Savegame. Name, Stufe und Erfahrung der Heimatstadt sowie die Punkte für neue Lieferungskarten. Schließe zuerst das Spiel.
 
 Shipment points
 = Lieferungspunkte
@@ -53581,22 +53978,22 @@ Plates
 = Teller
 
 <name>.sav from %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards\\<number>\\save. Money, and each hero's adventure points, weapon skills, talents and spells. Close the game first.
-= <name>.sav aus %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards\\<number>\\save. Geld sowie Abenteuerpunkte, Waffentalente, Talente und Zauber jedes Helden. Schließen Sie das Spiel vorher.
+= <name>.sav aus %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards\\<number>\\save. Geld sowie Abenteuerpunkte, Waffentalente, Talente und Zauber jedes Helden. Schließe zuerst das Spiel.
 
 <name>.sav from Documents\\TransOcean\\Savegames. The company's money and reputation, and every ship's fuel and condition. Close the game first.
-= <name>.sav aus Documents\\TransOcean\\Savegames. Geld und Ruf der Reederei sowie Treibstoff und Zustand jedes Schiffs. Schließen Sie das Spiel vorher.
+= <name>.sav aus Documents\\TransOcean\\Savegames. Geld und Ruf der Reederei sowie Treibstoff und Zustand jedes Schiffs. Schließe zuerst das Spiel.
 
 A .sbsave mission save, or M<number>.sbfleet with the fleet a mission starts with, from Steam\\steamapps\\common\\Deserts of Kharak\\Win64\\out\\cloud. The resources to build and research with. Close the game first.
-= Ein Missionsspielstand (.sbsave) oder M<number>.sbfleet mit der Flotte, mit der eine Mission beginnt, aus Steam\\steamapps\\common\\Deserts of Kharak\\Win64\\out\\cloud. Die Ressourcen zum Bauen und Forschen. Schließen Sie das Spiel vorher.
+= Ein Missionsspielstand (.sbsave) oder M<number>.sbfleet mit der Flotte, mit der eine Mission beginnt, aus Steam\\steamapps\\common\\Deserts of Kharak\\Win64\\out\\cloud. Die Ressourcen zum Bauen und Forschen. Schließe zuerst das Spiel.
 
 mission.sav from Documents\\majesty2\\profiles\\<number>\\saves\\campaigns\\<save> for the gold in the treasury, or <number>.profile for the lords of the campaign. Close the game first.
-= mission.sav aus Documents\\majesty2\\profiles\\<number>\\saves\\campaigns\\<save> für das Gold in der Schatzkammer oder <number>.profile für die Lords der Kampagne. Schließen Sie das Spiel vorher.
+= mission.sav aus Documents\\majesty2\\profiles\\<number>\\saves\\campaigns\\<save> für das Gold in der Schatzkammer oder <number>.profile für die Lords der Kampagne. Schließe zuerst das Spiel.
 
 savegame.json from %USERPROFILE%\\AppData\\LocalLow\\Eden Games\\GCU2. Money, gold, tickets and rewinds. Close the game first.
-= savegame.json aus %USERPROFILE%\\AppData\\LocalLow\\Eden Games\\GCU2. Geld, Gold, Tickets und Rückspulungen. Schließen Sie das Spiel vorher.
+= savegame.json aus %USERPROFILE%\\AppData\\LocalLow\\Eden Games\\GCU2. Geld, Gold, Tickets und Rückspulungen. Schließe zuerst das Spiel.
 
 player<number>.yaml from %USERPROFILE%\\AppData\\LocalLow\\Bigben Interactive\\Pro Fishing Simulator\\Save\\save. The money for rods, boats and trips, and the stars. Close the game first.
-= player<number>.yaml aus %USERPROFILE%\\AppData\\LocalLow\\Bigben Interactive\\Pro Fishing Simulator\\Save\\save. Das Geld für Ruten, Boote und Ausflüge sowie die Sterne. Schließen Sie das Spiel vorher.
+= player<number>.yaml aus %USERPROFILE%\\AppData\\LocalLow\\Bigben Interactive\\Pro Fishing Simulator\\Save\\save. Das Geld für Ruten, Boote und Ausflüge sowie die Sterne. Schließe zuerst das Spiel.
 
 Game screen: money, supplies and each hero's adventure points, weapon skills, talents and spells
 = Spielansicht: Geld, Vorräte sowie Abenteuerpunkte, Waffentalente, Talente und Zauber jedes Helden
@@ -56457,8 +56854,8 @@ Creativity
 Aspiration score
 = Bestrebenspunkte
 
-The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
-= Die nach dem Level benannte .sav-Datei aus dem Ordner eines Spielstands. Gesundheit, Rüstung und Munition. Spiel vorher schließen.
+The .sav file of the level you are in, from the folder of a save. Health, armor and ammo. Close the game first.
+= Die .sav-Datei des Levels, in dem du bist, aus dem Ordner eines Spielstands. Gesundheit, Rüstung und Munition. Spiel vorher schließen.
 
 10mm bullets
 = 10-mm-Kugeln
@@ -58743,8 +59140,8 @@ User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health,
 Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
 = Spielansicht: Überlieferung, Gesundheit, Fokus und Aktionspunkte der Gruppe sowie Gold, Erfahrung und Gegenstände aller Mitglieder
 
-Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
-= Macro aus AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, freigeschaltete Figuren und Waffen, Ausrüstungen, Prestige und Marken. Schließe zuerst das Spiel.
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Marco, Eri and Fio are there from the start and show as Off. Close the game first.
+= Macro aus AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, freigeschaltete Figuren und Waffen, Ausrüstungen, Prestige und Marken. Marco, Eri und Fio sind von Anfang an dabei und stehen auf „Aus“. Schließe zuerst das Spiel.
 
 Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
 = Spielansicht: Credits, freigeschaltete Figuren und Waffen, Ausrüstungen, Prestige und Marken
@@ -61718,6 +62115,123 @@ Emblems
 
 Lisa
 = Lisa
+
+Opened
+= Offen
+
+Freezer ammo
+= Munition für die Eiskanone
+
+Rack
+= Regal
+
+Immune
+= Immun
+
+Fists
+= Fäuste
+
+Thrown
+= Wurfwaffen
+
+Camera
+= Kamera
+
+Gift
+= Geschenk
+
+Detonator
+= Zünder
+
+Changes on its own
+= Wechselt von selbst
+
+All done
+= Alle geschafft
+
+Sunny
+= Sonnig
+
+Cloudy
+= Bewölkt
+
+Rainy
+= Regnerisch
+
+Foggy
+= Neblig
+
+Extra sunny
+= Sehr sonnig
+
+Hurricane
+= Hurrikan
+
+Extra sunny (Los Santos)
+= Sehr sonnig (Los Santos)
+
+Sunny (Los Santos)
+= Sonnig (Los Santos)
+
+Extra sunny with smog (Los Santos)
+= Sehr sonnig mit Smog (Los Santos)
+
+Sunny with smog (Los Santos)
+= Sonnig mit Smog (Los Santos)
+
+Cloudy (Los Santos)
+= Bewölkt (Los Santos)
+
+Sunny (San Fierro)
+= Sonnig (San Fierro)
+
+Extra sunny (San Fierro)
+= Sehr sonnig (San Fierro)
+
+Cloudy (San Fierro)
+= Bewölkt (San Fierro)
+
+Rainy (San Fierro)
+= Regnerisch (San Fierro)
+
+Foggy (San Fierro)
+= Neblig (San Fierro)
+
+Sunny (Las Venturas)
+= Sonnig (Las Venturas)
+
+Extra sunny (Las Venturas)
+= Sehr sonnig (Las Venturas)
+
+Cloudy (Las Venturas)
+= Bewölkt (Las Venturas)
+
+Extra sunny (countryside)
+= Sehr sonnig (Land)
+
+Sunny (countryside)
+= Sonnig (Land)
+
+Cloudy (countryside)
+= Bewölkt (Land)
+
+Rainy (countryside)
+= Regnerisch (Land)
+
+Extra sunny (desert)
+= Sehr sonnig (Wüste)
+
+Sunny (desert)
+= Sonnig (Wüste)
+
+Sandstorm (desert)
+= Sandsturm (Wüste)
+
+Tower
+= Turm
+
+Defensive
+= Defensive
 
 save.<n> from %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item. Close the game first.
 = save.<n> aus %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, die Vorräte der Saftbar, Level, Erfahrung, Mana, Karma und Grundwerte jeder Figur sowie die Werte jedes Gegenstands. Schließe zuerst das Spiel.
