@@ -63695,9 +63695,6 @@ Ice made
 Bottles (ml)
 = ボトル（ml）
 
-Spices
-= スパイス
-
 Storage room limits
 = 倉庫の上限
 
@@ -63836,9 +63833,6 @@ Rack
 
 Immune
 = 無効
-
-Fists
-= 素手
 
 Thrown
 = 投擲武器
@@ -64253,6 +64247,81 @@ This save fits more than one game:
 These games keep their saves the same way. Pick the one you play.
 = これらのゲームはセーブの形式が同じです。遊んでいるゲームを選んでください。
 
+A .fsav file from Documents\\Of Orcs and Men. Extra points add to the attributes a hero gets by levelling up: each point of endurance is 20 health. Close the game first.
+= ドキュメント\Of Orcs and Men の .fsav ファイルです。追加ポイントは、レベルアップで得た能力値に加算されます。持久力 1 ポイントにつき体力が 20 増えます。先にゲームを終了してください。
+
+Game screen: favor points, and for Arkail and Styx the experience, extra attribute points and skill points
+= ゲーム画面：好意ポイント、Arkail と Styx の経験値、追加の能力値ポイント、スキルポイント
+
+Favor points
+= 好意ポイント
+
+Extra strength
+= 追加の筋力
+
+Extra endurance
+= 追加の持久力
+
+Extra agility
+= 追加の敏捷性
+
+Extra mind
+= 追加の精神
+
+A gameNN.gam file, from the SAVEGAME folder of the game or Documents\\Anno 1602 History Edition. Also for 1602 A.D. Stocks are in tons. A city's warehouses take nothing more in while a stock is above what they hold. Close the game first.
+= ゲームの SAVEGAME フォルダーまたは ドキュメント\Anno 1602 History Edition の gameNN.gam ファイルです。1602 A.D. にも対応しています。在庫の単位はトンです。都市の倉庫の容量を超えている間は、その品物は搬入されません。先にゲームを終了してください。
+
+Game screen: money, the goods in every city's warehouse, and the rivals' money and treaties
+= ゲーム画面：所持金、各都市の倉庫の品物、ライバルの所持金と条約
+
+Wool
+= 羊毛
+
+Sugar cane
+= サトウキビ
+
+Cattle
+= 家畜
+
+Tobacco products
+= タバコ製品
+
+Spices
+= 香辛料
+
+Cocoa
+= カカオ
+
+Peace with you
+= あなたとの和平
+
+Trade with you
+= あなたとの交易
+
+Inhabitants
+= 住民
+
+Raw materials and weapons
+= 原料と武器
+
+MainData.dat, from Steam\\userdata\\<account>\\200170\\remote. The credits left for the shop are the ones earned less the ones spent. Close the game first, and turn off Steam Cloud for it before you copy an edited save back.
+= Steam\userdata\<account>\200170\remote の MainData.dat です。ショップで使えるクレジットは、獲得分から使用分を引いた値です。先にゲームを終了し、編集したセーブを戻す前にこのゲームの Steam クラウドをオフにしてください。
+
+Game screen: credits earned and spent, and the record of every worm
+= ゲーム画面：獲得・使用クレジットと各ワームの成績
+
+Credits earned
+= 獲得クレジット
+
+Enemies drowned
+= 溺れさせた敵
+
+Most damage in a turn
+= 1 ターンの最大ダメージ
+
+Crates collected
+= 回収した箱
+
 # DuckTales: Remastered
 
 save0.sav from %APPDATA%\\Wayforward Technologies\\DuckTales, one file per slot. Money. Close the game first.
@@ -64423,6 +64492,117 @@ Sanity upgrades
 
 Dark Shrine weapons
 = 闇の社の武器
+
+*.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious の *.savegame。所持金、体力、アーマー、クラフト素材、バッグの中と武器の中の弾薬。先にゲームを終了してください。
+
+Game screen: cash, health, armor, crafting materials, and the ammo in your bag and in your weapons
+= ゲーム画面: 所持金、体力、アーマー、クラフト素材、バッグの中と武器の中の弾薬
+
+PopSaveGame*.AlkSave from Documents\My Games\Prince Of Persia The Lost Crown\Saves. Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades. Close the game first.
+= Documents\My Games\Prince Of Persia The Lost Crown\Saves の PopSaveGame*.AlkSave。時の結晶、クセルクセスのコイン、矢、回復薬、護符の枠、強化。先にゲームを終了してください。
+
+Game screen: Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades
+= ゲーム画面: 時の結晶、クセルクセスのコイン、矢、回復薬、護符の枠、強化
+
+AutoSave.sav from Documents\We Happy Few\SaveGames\<slot>. The amount and condition of everything you carry or keep in the stash, and the skills you have learned. Close the game first.
+= Documents\We Happy Few\SaveGames\<slot> の AutoSave.sav。持ち物と保管庫にあるすべての物の数と状態、習得したスキル。先にゲームを終了してください。
+
+Game screen: the amount and condition of everything you carry or keep in the stash, and the skills you have learned
+= ゲーム画面: 持ち物と保管庫にあるすべての物の数と状態、習得したスキル
+
+Rounds loaded, primary weapon
+= 装填済みの弾、メイン武器
+
+Condition, primary weapon
+= 状態、メイン武器
+
+Rounds loaded, sidearm
+= 装填済みの弾、サイドアーム
+
+Condition, sidearm
+= 状態、サイドアーム
+
+Sargon
+= サルゴン
+
+Time Crystals
+= 時の結晶
+
+Xerxes Coins
+= クセルクセスのコイン
+
+Azure Damascus Ingots
+= 紺碧のダマスカス鋼
+
+Soma Tree Petals
+= ソーマの樹の花びら
+
+Sword upgrades
+= 剣の強化
+
+Bow upgrades
+= 弓の強化
+
+Quiver upgrades
+= 矢筒の強化
+
+Healing potion upgrades
+= 回復薬の強化
+
+Healing effect upgrades
+= 回復効果の強化
+
+Amulet slots
+= 護符の枠
+
+Holster
+= ホルスター
+
+Pneumatic Stash
+= 気送管の保管庫
+
+*MuseDashSaves.sav from %LOCALAPPDATA%\Steam\MuseDash. Experience and the pieces won for every character and elfin. Close the game first.
+= %LOCALAPPDATA%\Steam\MuseDash の *MuseDashSaves.sav。経験値と、各キャラクターとエルフィンのために獲得した欠片。先にゲームを終了してください。
+
+Game screen: experience and the pieces won for every character and elfin
+= ゲーム画面: 経験値と、各キャラクターとエルフィンのために獲得した欠片
+
+Elfins
+= エルフィン
+
+saveFile*.uberstate from %LOCALAPPDATA%\Ori and the Will of The Wisps. Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards. Close the game first.
+= %LOCALAPPDATA%\Ori and the Will of The Wisps の saveFile*.uberstate。スピリットライト、ゴーレク鉱石、キーストーン、体力、エネルギー、難易度、能力、スピリットの欠片。先にゲームを終了してください。
+
+Game screen: Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards
+= ゲーム画面: スピリットライト、ゴーレク鉱石、キーストーン、体力、エネルギー、難易度、能力、スピリットの欠片
+
+Spirit Light
+= スピリットライト
+
+Gorlek Ore
+= ゴーレク鉱石
+
+Shard slots
+= 欠片の枠
+
+DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id> の DATA。各戦士の活力、筋力、速さ、投げダメージ。先にゲームを終了してください。
+
+Game screen: vigour, strength, speed and throwing damage of every warrior
+= ゲーム画面: 各戦士の活力、筋力、速さ、投げダメージ
+
+Warriors
+= 戦士
+
+Vigour
+= 活力
+
+Throw damage
+= 投げダメージ
+
+%LOCALAPPDATA%\Ori and the Will of The Wisps
+= %LOCALAPPDATA%\Ori and the Will of The Wisps
 
 TOSSaveData0.dat, or a GameCube save. Gald is kept in two places and both are written. Item counts go up to 20.
 = TOSSaveData0.dat、またはゲームキューブのセーブ。ガルドは2か所に保持されており、両方に書き込みます。アイテム数の上限は20です。

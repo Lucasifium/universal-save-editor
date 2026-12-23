@@ -30,6 +30,7 @@ pub mod fear;
 pub mod ghost_master;
 pub mod gta2;
 pub mod halo1;
+pub mod lost_crown;
 pub mod kaze;
 pub mod lost_planet3;
 pub mod manhunt;
@@ -294,6 +295,7 @@ pub mod larian_add;
 pub mod bg3_add;
 pub mod lsf;
 pub mod lsmf;
+pub mod ori_wisps;
 pub mod osiris;
 pub mod bg3_flags;
 pub mod lspk;
@@ -724,6 +726,7 @@ pub mod headlander;
 pub mod storm;
 pub mod swashbucklers;
 pub mod altar;
+pub mod anno1602;
 pub mod anno_old;
 pub mod apf;
 pub mod bash_arena;
@@ -782,6 +785,7 @@ pub mod sky;
 mod sky_items;
 pub mod mm7;
 pub mod kbii;
+pub mod muse_dash;
 pub mod mw5;
 pub mod psychonauts2;
 pub mod divine_divinity;
@@ -825,6 +829,7 @@ pub mod sacred2;
 pub mod space_siege;
 pub mod lba2;
 pub mod painkiller;
+pub mod we_happy_few;
 pub mod weird_west;
 pub mod lionheart;
 pub mod dark_sector;
@@ -840,6 +845,7 @@ pub mod binary_domain;
 pub mod heretic2;
 pub mod kingpin;
 pub mod sonic_adventure_dx;
+pub mod worms_revolution;
 pub mod worms_xom;
 pub mod bombshell;
 pub mod tomb_raider_classic;
@@ -1008,8 +1014,9 @@ fn car_dealer_texts(t: TreeDoc) -> TreeDoc {
 type Format = (fn(&[u8]) -> bool, fn(&[u8]) -> Result<TreeDoc, String>);
 
 /// Strategy games, space sims and role-playing games of the nineties and after.
-const CLASSICS: [Format; 32] = [
+const CLASSICS: [Format; 34] = [
     (albion::looks, albion::parse),
+    (anno1602::looks, anno1602::parse),
     (arena::looks, arena::parse),
     (civ2::looks, civ2::parse),
     (civ3::looks, civ3::parse),
@@ -1039,6 +1046,7 @@ const CLASSICS: [Format; 32] = [
     (ultima4::looks, ultima4::parse),
     (ultima8::looks, ultima8::parse),
     (wolf3d::looks, wolf3d::parse),
+    (worms_revolution::looks, worms_revolution::parse),
     (xeen::looks, xeen::parse),
     (zeus::looks, zeus::parse),
 ];
@@ -1081,6 +1089,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if gunfire::looks(d) {
         if let Ok(t) = gunfire::parse(d) {
+            return Some(t);
+        }
+    }
+    if muse_dash::looks(d) {
+        if let Ok(t) = muse_dash::parse(d) {
             return Some(t);
         }
     }
@@ -2404,6 +2417,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if ori_wisps::looks(d) {
+        if let Ok(t) = ori_wisps::parse(d) {
+            return Some(t);
+        }
+    }
     if naheulbeuk::looks(d) {
         if let Ok(t) = naheulbeuk::parse(d) {
             return Some(t);
@@ -2451,6 +2469,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if system_shock_2023::looks(d) {
         if let Ok(t) = system_shock_2023::parse(d) {
+            return Some(t);
+        }
+    }
+    if we_happy_few::looks(d) {
+        if let Ok(t) = we_happy_few::parse(d) {
             return Some(t);
         }
     }
