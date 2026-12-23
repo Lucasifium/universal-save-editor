@@ -3,7 +3,7 @@ tab = "Survivor"
 accent = [90, 140, 170]
 kind = "Unreal Engine 3 save"
 markers = ["/SerializedWorldData/0/DayNum", "/PersistentMapFileName"]
-subtitle = '''saveGame1.sav (one file per slot) from the game's install folder\Binaries\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables. Close the game first.'''
+subtitle = '''saveGame1.sav (one file per slot) from the game's install folder\Binaries\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables, and the power and mass stored in each of your bases. Close the game first.'''
 tiles = [
     ["Day", "/SerializedWorldData/0/DayNum"],
     ["Time of day", "/SerializedWorldData/0/TimeOfDay/CurrentTime"],
@@ -18,4 +18,14 @@ rows = [
     ["Hydration", "/SerializedWorldData/=?ObjectArchetype=ColdGame.Default__ColdPlayerPawn/HealthManager/Hydration"],
     ["Proteins", "/SerializedWorldData/=?ObjectArchetype=ColdGame.Default__ColdPlayerPawn/HealthManager/Proteins"],
     ["Fruit and vegetables", "/SerializedWorldData/=?ObjectArchetype=ColdGame.Default__ColdPlayerPawn/HealthManager/FruitVeg"],
+]
+
+[[tables]]
+title = "Bases"
+path = "/SerializedWorldData"
+name = ["/RegisteredToBaseMgr/BaseName"]
+only = ["!"]
+cols = [
+    ["Power", "/RegisteredToBaseMgr/PowerAmount"],
+    ["Mass", "/RegisteredToBaseMgr/MassAmount"],
 ]

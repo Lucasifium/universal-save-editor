@@ -3,7 +3,7 @@ tab = "Builder"
 accent = [205, 140, 70]
 kind = "My Time at Sandrock save"
 markers = ["/Builder/Gols"]
-subtitle = '''A .save file. Gols and the counts of materials, food and ammo in the bag. Close the game first.'''
+subtitle = '''A .save file. Gols, the points to spend in each knowledge tree, friendships up to the edge of the next relationship, and the counts of materials, food and ammo in the bag. Close the game first.'''
 tiles = [
     ["Gols", "/Builder/Gols"],
 ]
@@ -13,6 +13,16 @@ title = "Builder"
 rows = [
     ["Gols", "/Builder/Gols"],
 ]
+
+[[tables]]
+title = "Knowledge"
+path = "/Knowledge"
+cols = [["Level", "/Level"], ["Points to spend", "/Points to spend"]]
+
+[[tables]]
+title = "Friendships"
+path = "/Friendships"
+cols = [["Relationship", "/Relationship"], ["Points", "/Points"]]
 
 [[lists]]
 title = "Materials"

@@ -1,5 +1,230 @@
 # src/app.rs
 
+Against blades
+= Contra filos
+
+Against blunt weapons
+= Contra armas contundentes
+
+Against arrows
+= Contra flechas
+
+Against fire
+= Contra fuego
+
+Against ice
+= Contra hielo
+
+Against lightning
+= Contra rayos
+
+Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana, the six attributes and protection, also for Forsaken Gods. Close the game first.
+= Partidas (.g3savcpdat, .g3savcpxdat o .g3savdat) de Documents\\gothic3, o de Documents\\Gothic3ForsakenGods para Forsaken Gods. El archivo pequeño del mismo nombre solo guarda la imagen del menú de carga. Oro, nivel, experiencia, puntos de aprendizaje, energía vital, resistencia, maná, los seis atributos y la protección, también para Forsaken Gods. Cierra primero el juego.
+
+Module storage
+= Almacén de los módulos
+
+Wagon storage
+= Almacén de los vagones
+
+Magic circle
+= Círculo de magia
+
+Lockpick breaks (%)
+= La ganzúa se rompe (%)
+
+Caught pickpocketing (%)
+= Te pillan robando carteras (%)
+
+A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, the health and inventory of the first player, and what is stored in your drillship. Close the game first.
+= *.sav de AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. Los ajustes de dificultad del mundo, la salud y el inventario del primer jugador, y lo que guardas en tu nave perforadora. Cierra primero el juego.
+
+saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables, and the power and mass stored in each of your bases. Close the game first.
+= saveGame1.sav (un archivo por ranura) de <carpeta del juego>\\Binaries\\Win32. El día, la hora, salud, fuerza, hambre, hidratación, proteínas y verduras, y la energía y la masa de cada una de tus bases. Cierra primero el juego.
+
+The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points, critical hits and items. A new fighting stance still takes a lesson from a teacher. Close the game first.
+= El archivo del mundo en el que estás, como WORLD.SAV, de la carpeta de una partida. Atributos, puntos de aprendizaje, golpes críticos y objetos. Una nueva postura de combate aún se aprende con un maestro. Cierra antes el juego.
+
+The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points, weapon skills and items. A new fighting stance still takes a lesson from a teacher. Close the game first.
+= El archivo del mundo en el que estás, como NEWWORLD.SAV, de la carpeta de una partida. Atributos, puntos de aprendizaje, habilidades con armas y objetos. Una nueva postura de combate aún se aprende con un maestro. Cierra antes el juego.
+
+Bait unlocked
+= Cebos desbloqueados
+
+Best time (microseconds)
+= Mejor tiempo (microsegundos)
+
+Book gifts
+= Regalos: libros
+
+Buildings
+= Edificios
+
+Chef
+= Chef de cocina
+
+Clothes, looks and titles
+= Ropa, aspecto y títulos
+
+Depot storage
+= Almacén del depósito
+
+Employees at a desk
+= Empleados con escritorio
+
+Employees without a desk
+= Empleados sin escritorio
+
+Evil clown
+= Payaso malvado
+
+Medium cleaner
+= Limpieza (nivel medio)
+
+Medium handyman
+= Manitas (nivel medio)
+
+Medium repairman
+= Técnico de reparaciones (nivel medio)
+
+Expert cleaner
+= Limpieza (nivel experto)
+
+Expert handyman
+= Manitas (nivel experto)
+
+Expert repairman
+= Técnico de reparaciones (nivel experto)
+
+Master cleaner
+= Limpieza (nivel maestro)
+
+Fake gift
+= Regalo falso
+
+Fire dancer
+= Bailarín de fuego
+
+Food gifts
+= Regalos: comida
+
+Gift found
+= Regalo encontrado
+
+Gifts and services for tenants
+= Regalos y servicios para inquilinos
+
+Heaven Rush open
+= Heaven Rush abierto
+
+Hell Rush open
+= Hell Rush abierto
+
+Helpers
+= Ayudantes
+
+Hired clown
+= Payaso contratado
+
+Impoppable
+= Irreventable
+
+Insight earned
+= Perspicacia obtenida
+
+Level rushes
+= Carreras de niveles (Level Rush)
+
+Lures
+= Señuelos
+
+Make-up artist
+= Maquillador
+
+Manicure
+= Manicura
+
+Map medals
+= Medallas de mapas
+
+Masseur
+= Masajista
+
+Medal (0 none to 4 ace)
+= Medalla (0 ninguna a 4 as)
+
+More food gifts
+= Más regalos: comida
+
+Movie gifts
+= Regalos: películas
+
+Open in the archive
+= Abierto en el archivo
+
+Other gifts
+= Otros regalos
+
+Plant gifts
+= Regalos: plantas
+
+Press gifts
+= Regalos: prensa
+
+Reverse
+= Inverso
+
+Sabotage
+= Sabotaje
+
+Side quests
+= Misiones secundarias
+
+Skunk
+= Mofeta
+
+Spiced cookies
+= Galletas picantes
+
+Still to buy
+= Por comprar
+
+Tenants
+= Inquilinos
+
+Tough pals
+= Amigos matones
+
+Train storage
+= Almacén del tren
+
+Tuba player
+= Tubista
+
+Video game gifts
+= Regalos: videojuegos
+
+A .save file. Gols, the points to spend in each knowledge tree, friendships up to the edge of the next relationship, and the counts of materials, food and ammo in the bag. Close the game first.
+= Un archivo .save. Gols, los puntos por gastar en cada árbol de conocimiento, las amistades hasta el borde de la siguiente relación y las cantidades de materiales, comida y munición de la bolsa. Cierra antes el juego.
+
+PlayerProfile.sav from AppData\\Local\\hotwheels\\Saved\\SaveGames. Coins, gears, blind boxes and which tracks are open. Close the game first.
+= PlayerProfile.sav de AppData\\Local\\hotwheels\\Saved\\SaveGames. Monedas, engranajes, cajas sorpresa y qué pistas están abiertas. Cierra antes el juego.
+
+Profile.save from Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings, the monkey lab and map medals. Close the game first.
+= Profile.save de Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Dinero mono, fichas, rango, experiencia de torres, agentes especiales, edificios especiales, el laboratorio y las medallas de mapas. Cierra antes el juego.
+
+save0.sav (one file per slot) from AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files. Money, level, experience, skill points and the leases, helpers, gifts and sabotage you unlocked, with how each tenant feels. Close the game first.
+= save0.sav (un archivo por ranura) de AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files. Dinero, nivel, experiencia, puntos de habilidad y los contratos, ayudantes, regalos y sabotajes desbloqueados, con el estado de cada inquilino. Cierra antes el juego.
+
+savedata.dat from AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Insight with every character, the gifts you can give them, and the medals and gifts of every level. Close the game first.
+= savedata.dat de AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Perspicacia con cada personaje, los regalos que puedes darles y las medallas y regalos de cada nivel. Cierra antes el juego.
+
+sg_<company>.json from Saved Games\\Startup Company. Cash, experience, research points, your employees, and the components and modules in stock. Close the game first.
+= sg_<company>.json de Saved Games\\Startup Company. Dinero, experiencia, puntos de investigación, tus empleados y los componentes y módulos en existencias. Cierra antes el juego.
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\\VoidTrain\\Saved\\SaveGames. Research points, ammo, and the items in your backpack, on the train and at the depot. Close the game first.
+= world.sav en una carpeta SaveSlot o Autosave dentro de %LOCALAPPDATA%\\VoidTrain\\Saved\\SaveGames. Puntos de investigación, munición y los objetos de tu mochila, del tren y del depósito. Cierra antes el juego.
+
 large — may take a while to open
 = grande — abrir puede tardar un poco
 
@@ -2551,9 +2776,6 @@ neoverse_data from Steam\\userdata\\<account>\\994220\\remote. NEO coins, and th
 player.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. The coins you spend on skins and accessories. Close the game first.
 = player.sav de %LOCALAPPDATA%\Override\Saved\SaveGames. Las monedas que gastas en aspectos y accesorios. Cierra primero el juego.
 
-savedata.dat from AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Insight with every character and the gifts you can give them. Close the game first.
-= savedata.dat de AppData\LocalLow\Little Flag Software, LLC\Neon White\<user id>. Afinidad con cada personaje y los regalos que puedes darle. Cierra primero el juego.
-
 savegame.sav from Documents\\SavedGames\\Bleed\\Bleed\\AllPlayers. Money, health and energy bars, and the turbo charger. Close the game first.
 = savegame.sav de Documents\SavedGames\Bleed\Bleed\AllPlayers. Dinero, barras de vida y de energía, y el turbocompresor. Cierra primero el juego.
 
@@ -2923,9 +3145,6 @@ PlayerProfile00.sav from AppData\\Local\\Daedalic Entertainment GmbH\\Caravan. M
 
 PlayerSaveFile_1.json (one file per slot) from AppData\\LocalLow\\Eat Pant Games\\Teeto. Points, acts, costumes and the finds in every level. Close the game first.
 = PlayerSaveFile_1.json (un archivo por ranura) de AppData\LocalLow\Eat Pant Games\Teeto. Puntos, actos, trajes y hallazgos de cada nivel. Cierra primero el juego.
-
-Profile.save from Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings and the monkey lab. Close the game first.
-= Profile.save de Steam\userdata\<account>\306020\local\Data\Docs. Dinero mono, fichas, rango, experiencia de torres, agentes especiales, edificios especiales y el laboratorio. Cierra primero el juego.
 
 Rank experience
 = Experiencia de rango
@@ -6897,9 +7116,6 @@ Parts repaired
 Pets waiting for a home
 = Mascotas que esperan un hogar
 
-PlayerProfile.sav from AppData\\Local\\hotwheels\\Saved\\SaveGames. Coins, gears and blind boxes. Close the game first.
-= PlayerProfile.sav de AppData\Local\hotwheels\Saved\SaveGames. Monedas, engranajes y cajas sorpresa. Cierra primero el juego.
-
 PlayerProfile.sav from AppData\\Local\\motogp20\\Saved\\SaveGames. Historic mode money and races won. Close the game first.
 = PlayerProfile.sav de AppData\Local\motogp20\Saved\SaveGames. Dinero y carreras ganadas del modo histórico. Cierra primero el juego.
 
@@ -6977,9 +7193,6 @@ global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechani
 
 profiles2.json from AppData\\Local\\Quadriga Games\\Police Force 2. Score, shift and approval of every profile. Close the game first.
 = profiles2.json de AppData\Local\Quadriga Games\Police Force 2. Puntuación, turno y aprobación de cada perfil. Cierra primero el juego.
-
-saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables. Close the game first.
-= saveGame1.sav (un archivo por ranura) de <carpeta del juego>\Binaries\Win32. El día, la hora, salud, fuerza, hambre, hidratación, proteínas y verduras. Cierra primero el juego.
 
 savedata.json from AppData\\LocalLow\\Outright Games Ltd\\DC League of Super Pets\\saves. Ability points, ability levels and pet adoption. Close the game first.
 = savedata.json de AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves. Puntos de habilidad, niveles de habilidad y adopción de mascotas. Cierra primero el juego.
@@ -8021,9 +8234,6 @@ tf_saveData from the game's install folder. The towers and archers you unlocked,
 0.save (1, 2) from Steam\\userdata\\<account>\\334940\\remote, or AppData\\Roaming\\Villa Gorilla\\Yoku's Island Express. Fruit and the collected totals. Close the game first.
 = 0.save (1, 2) de Steam\userdata\<account>\334940\remote o AppData\Roaming\Villa Gorilla\Yoku's Island Express. Fruta y los totales de lo recogido. Cierra primero el juego.
 
-A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, and the health and inventory of the first player. The drillship's storage stays in the Tree. Close the game first.
-= *.sav de AppData\LocalLow\Volcanoid\Volcanoids\Saves. Los ajustes de dificultad del mundo y la salud y el inventario del primer jugador. El almacén de la nave perforadora se queda en el Árbol. Cierra primero el juego.
-
 Acolyte
 = Acolyte
 
@@ -8612,9 +8822,6 @@ persistencesaveslot from Steam\\userdata\\<account>\\1140100\\remote. FAB chips,
 profile0.msav (one file per slot) from AppData\\Local\\Morbid\\savegame. Experience, skill points, sanity, potions and the level of every blessing. Close the game first.
 = profile0.msav (un archivo por ranura) de AppData\Local\Morbid\savegame. Experiencia, puntos de habilidad, cordura, pociones y el nivel de cada bendición. Cierra primero el juego.
 
-save0.sav (one file per slot) from AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files. Money, level, experience, skill points and the leases, bank offers and storage you unlocked. Close the game first.
-= save0.sav (un archivo por ranura) de AppData\LocalLow\Ancient Forge Studio\The Tenants\Save Files. Dinero, nivel, experiencia, puntos de habilidad y los contratos, ofertas del banco y almacenes desbloqueados. Cierra primero el juego.
-
 save0.sav (one file per slot) from AppData\\LocalLow\\BOMBSERVICE\\Minoria\\saves. Money, level, experience, maximum health and the attack and defense figures. Items are kept as numbers and stay in the Tree. Close the game first.
 = save0.sav (un archivo por ranura) de AppData\LocalLow\BOMBSERVICE\Minoria\saves. Dinero, nivel, experiencia, salud máxima y los valores de ataque y defensa. Los objetos se guardan como números y se quedan en el Árbol. Cierra primero el juego.
 
@@ -8623,9 +8830,6 @@ save_file1.dat (one file per slot) from Documents\\Cat Quest II. Level, experien
 
 savedata.bin from AppData\\Roaming\\Yacht Club Games\\Shovel Knight. Gold and the health and magic upgrades of the first ten save slots, and the gems of Shovel Knight Showdown. Close the game first.
 = savedata.bin de AppData\Roaming\Yacht Club Games\Shovel Knight. Oro y las mejoras de salud y magia de las diez primeras ranuras, y las gemas de Showdown. Cierra primero el juego.
-
-sg_<company>.json from Saved Games\\Startup Company. Cash, experience, research points and the components and modules in stock. Close the game first.
-= sg_<company>.json de Saved Games\Startup Company. Dinero, experiencia, puntos de investigación y todos los componentes y módulos en almacén. Cierra primero el juego.
 
 slot-patch-0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair. Quills, T.W.I.T. Coins, butterflies and tonic ingredients. Close the game first.
 = slot-patch-0.dat (1, 2) de AppData\LocalLow\Playtonic Ltd\Yooka-Laylee and the Impossible Lair. Plumas, T.W.I.T. Coins, mariposas e ingredientes de tónicos. Cierra primero el juego.
@@ -10413,9 +10617,6 @@ Stamina drain rate
 
 Carried items
 = Objetos llevados
-
-world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
-= world.sav en una carpeta SaveSlot o Autosave dentro de %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Puntos de investigación, munición y los objetos de tu mochila. Cierra el juego antes.
 
 Maps completed
 = Mapas completados
@@ -54446,9 +54647,6 @@ Shadow coins
 Game screen: gols and the counts of materials, food and ammo in the bag
 = Pantalla del juego: gols y cantidades de materiales, comida y munición de la bolsa
 
-A .save file. Gols and the counts of materials, food and ammo in the bag. Close the game first.
-= Un archivo .save. Gols y cantidades de materiales, comida y munición de la bolsa. Cierra el juego antes.
-
 Gols
 = Gols
 
@@ -55832,9 +56030,6 @@ Expertise
 Kogasa's upgrades
 = Mejoras de Kogasa
 
-Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods. Close the game first.
-= Partidas (.g3savcpdat, .g3savcpxdat o .g3savdat) de Documents\gothic3, o de Documents\Gothic3ForsakenGods para Forsaken Gods. El archivo pequeño del mismo nombre solo guarda la imagen del menú de carga. Oro, nivel, experiencia, puntos de aprendizaje, energía vital, resistencia, maná y los seis atributos, también para Forsaken Gods. Cierra primero el juego.
-
 Game screen: gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods
 = Pantalla del juego: oro, nivel, experiencia, puntos de aprendizaje, energía vital, resistencia, maná y los seis atributos, también para Forsaken Gods
 
@@ -56092,9 +56287,6 @@ The game.ssv file from the folder of a save. Cash, ammo, armor and weapons. Clos
 = El archivo game.ssv de la carpeta de una partida. Efectivo, munición, armadura y armas. Cierra el juego antes.
 
 # Gothic
-
-The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= El archivo del mundo en el que estás, como WORLD.SAV, de la carpeta de una partida. Atributos, puntos de aprendizaje y objetos. Cierra antes el juego.
 
 # Miasmata
 
@@ -60236,9 +60428,6 @@ the world file and SAVEDAT.SAV in the folder of each save
 Torches
 = Antorchas
 
-The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= El archivo del mundo en el que estás, como NEWWORLD.SAV, de la carpeta de una partida. Atributos, puntos de aprendizaje y objetos. Cierra antes el juego.
-
 Game screen: needs, medicine and the canteen in every save
 = Pantalla del juego: necesidades, medicinas y la cantimplora de cada partida
 
@@ -61174,3 +61363,144 @@ A .ds2party from My Games\Dungeon Siege 2\Save. Skill and power ranks for everyo
 
 Game screen: skill and power ranks for every character in the party, up to 20 and 3. Levels and attributes are shown
 = Pantalla del juego: rangos de habilidades y poderes de cada personaje del grupo, hasta 20 y 3. Se muestran los niveles y los atributos
+
+odsave1.sav from %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools. Close the game first.
+= odsave1.sav de %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Energía de ancla estable, inestable y corrupta, salud, combustible, la salud y el desgaste de cada pieza del coche y la durabilidad de las herramientas. Cierra primero el juego.
+
+Game screen: stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools
+= Pantalla del juego: energía de ancla estable, inestable y corrupta, salud, combustible, la salud y el desgaste de cada pieza del coche y la durabilidad de las herramientas
+
+Anchor energy
+= Energía de ancla
+
+Stable energy
+= Energía estable
+
+Unstable energy
+= Energía inestable
+
+Corrupted energy
+= Energía corrupta
+
+Car parts
+= Piezas del coche
+
+Game_*.sav from %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save. Gold, the experience, stat points, skill points, health and astral energy of every hero, and the amounts in the backpack. Close the game first.
+= Game_*.sav de %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save. Oro, la experiencia, los puntos de atributo, los puntos de habilidad, la salud y la energía astral de cada héroe y las cantidades de la mochila. Cierra primero el juego.
+
+Game screen: gold, the experience, stat points, skill points, health and astral energy of every hero, and the amounts in the backpack
+= Pantalla del juego: oro, la experiencia, los puntos de atributo, los puntos de habilidad, la salud y la energía astral de cada héroe y las cantidades de la mochila
+
+*-day-*.sav from %LOCALAPPDATA%\11bitstudios\TheAlters\Steam\Saved\SaveGames. Every resource in storage, such as metals, organic matter and rapidium, and the items made in the workshop. Close the game first.
+= *-day-*.sav de %LOCALAPPDATA%\11bitstudios\TheAlters\Steam\Saved\SaveGames. Todos los recursos almacenados, como metales, materia orgánica y rapidium, y los objetos fabricados en el taller. Cierra primero el juego.
+
+Game screen: every resource in storage, such as metals, organic matter and rapidium, and the items made in the workshop
+= Pantalla del juego: todos los recursos almacenados, como metales, materia orgánica y rapidium, y los objetos fabricados en el taller
+
+savedata.sim.zip from %USERPROFILE%\AppData\LocalLow\SomaSim\City of Gangsters\saves. The cash and goods in your safehouse, cars and other buildings, and what each member of the crew can still do this turn. Close the game first.
+= savedata.sim.zip de %USERPROFILE%\AppData\LocalLow\SomaSim\City of Gangsters\saves. El dinero y las mercancías de tu guarida, los coches y otros edificios, y lo que cada miembro de la banda aún puede hacer este turno. Cierra primero el juego.
+
+Game screen: the cash and goods in your safehouse, cars and other buildings, and what each member of the crew can still do this turn
+= Pantalla del juego: el dinero y las mercancías de tu guarida, los coches y otros edificios, y lo que cada miembro de la banda aún puede hacer este turno
+
+*.sav from %USERPROFILE%\AppData\LocalLow\Dark Crystal Games\Encased\UserProfiles. Combonds, crafting materials, ammunition, and every other stack your character carries. Close the game first.
+= *.sav de %USERPROFILE%\AppData\LocalLow\Dark Crystal Games\Encased\UserProfiles. Combonds, materiales de fabricación, munición y todos los demás montones que lleva tu personaje. Cierra primero el juego.
+
+Game screen: combonds, crafting materials, ammunition, and every other stack your character carries
+= Pantalla del juego: combonds, materiales de fabricación, munición y todos los demás montones que lleva tu personaje
+
+Organic matter
+= Materia orgánica
+
+Rapidium
+= Rapidium
+
+Actions left
+= Acciones restantes
+
+Moves left
+= Movimientos restantes
+
+Combonds
+= Combonds
+
+Sets every material you carry to 10,000, the size of a full stack in this game.
+= Pone cada material que llevas en 10 000, el tamaño de un montón completo en este juego.
+
+save_*.dat from %USERPROFILE%\AppData\LocalLow\CrazyRocks\ContrabandPolice\saves. Money, experience, the items you carry with their uses left, and the fuel and damage of the vehicles in the garage. Close the game first.
+= save_*.dat de %USERPROFILE%\AppData\LocalLow\CrazyRocks\ContrabandPolice\saves. Dinero, experiencia, los objetos que llevas con sus usos restantes, y el combustible y los daños de los vehículos del garaje. Cierra primero el juego.
+
+Game screen: money, experience, the items you carry with their uses left, and the fuel and damage of the vehicles in the garage
+= Pantalla del juego: dinero, experiencia, los objetos que llevas con sus usos restantes, y el combustible y los daños de los vehículos del garaje
+
+0.sav from <install folder>\Saves. Gold, health, mana, and how many of each weapon, spell, potion and food item you carry. Close the game first.
+= 0.sav de <carpeta del juego>\Saves. Oro, salud, maná y cuántas armas, hechizos, pociones y alimentos de cada tipo llevas. Cierra primero el juego.
+
+Game screen: gold, health, mana, and how many of each weapon, spell, potion and food item you carry
+= Pantalla del juego: oro, salud, maná y cuántas armas, hechizos, pociones y alimentos de cada tipo llevas
+
+PlayerSave.svf from %USERPROFILE%\AppData\LocalLow\Unfrozen\Iratus. Level, experience, mana, diggers' souls, the experience, points and health of every minion, and the quality of body parts. Close the game first.
+= PlayerSave.svf de %USERPROFILE%\AppData\LocalLow\Unfrozen\Iratus. Nivel, experiencia, maná, almas de excavadores, la experiencia, los puntos y la salud de cada esbirro, y la calidad de las partes del cuerpo. Cierra primero el juego.
+
+Game screen: level, experience, mana, diggers' souls, the experience, points and health of every minion, and the quality of body parts
+= Pantalla del juego: nivel, experiencia, maná, almas de excavadores, la experiencia, los puntos y la salud de cada esbirro, y la calidad de las partes del cuerpo
+
+SnowPlow.sav from %LOCALAPPDATA%\SPS\Saved\SaveGames. Money, calories, body temperature, and the vehicles you can drive. Close the game first.
+= SnowPlow.sav de %LOCALAPPDATA%\SPS\Saved\SaveGames. Dinero, calorías, temperatura corporal y los vehículos que puedes conducir. Cierra primero el juego.
+
+Game screen: money, calories, body temperature, and the vehicles you can drive
+= Pantalla del juego: dinero, calorías, temperatura corporal y los vehículos que puedes conducir
+
+*.sav from %LOCALAPPDATA%\SaloonSimulator\Saved\SaveGames. Money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon. Close the game first.
+= *.sav de %LOCALAPPDATA%\SaloonSimulator\Saved\SaveGames. Dinero, hielo, las botellas de la barra, especias, el tamaño del almacén y todo lo comprado para el saloon. Cierra primero el juego.
+
+Game screen: money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon
+= Pantalla del juego: dinero, hielo, las botellas de la barra, especias, el tamaño del almacén y todo lo comprado para el saloon
+
+Inspector
+= Inspector
+
+Days until bankruptcy
+= Días hasta la bancarrota
+
+Weapons at hand
+= Armas a mano
+
+Necromancer
+= Nigromante
+
+Diggers' souls
+= Almas de excavadores
+
+Minions
+= Esbirros
+
+Health (1 = full)
+= Salud (1 = completa)
+
+Minions in the lair
+= Esbirros en la guarida
+
+Ice made
+= Hielo hecho
+
+Bottles (ml)
+= Botellas (ml)
+
+Spices
+= Especias
+
+Storage room limits
+= Límites del almacén
+
+Bought for the saloon
+= Comprado para el saloon
+
+Vehicles you can drive
+= Vehículos que puedes conducir
+
+Emblems
+= Emblemas
+
+Lisa
+= Lisa

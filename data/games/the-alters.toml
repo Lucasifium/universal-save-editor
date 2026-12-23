@@ -1,0 +1,17 @@
+name = "The Alters"
+tab = "Base"
+accent = [220, 110, 70]
+kind = "The Alters save"
+markers = ["/Resources/Metals"]
+subtitle = '''*-day-*.sav from %LOCALAPPDATA%\11bitstudios\TheAlters\Steam\Saved\SaveGames. Every resource in storage, such as metals, organic matter and rapidium, and the items made in the workshop. Close the game first.'''
+tiles = [["Metals", "/Resources/Metals"], ["Organic matter", "/Resources/Organic matter"], ["Rapidium", "/Resources/Rapidium"]]
+
+[[lists]]
+title = "Resources"
+path = "/Resources"
+shape = "map"
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
