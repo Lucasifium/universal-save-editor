@@ -3917,10 +3917,10 @@ savedata.vfs from Documents\\My Games\\HotlineMiami2. The scenes you can play, o
 = savedata.vfs aus Documents\My Games\HotlineMiami2. Die spielbaren Szenen, normal und schwer, sowie deine Highscores. Schließe zuerst das Spiel.
 
 savelist0000_game.bin (one file per slot) from Steam\\userdata\\<account>\\460120\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
-= savelist0000_game.bin (eine Datei pro Spielstand) aus Steam\userdata\<account>\460120\remote. Credits sowie Stufe, Erfahrung, LP und SP jeder Figur. Schließe zuerst das Spiel.
+= savelist0000_game.bin (eine Datei pro Spielstand) aus Steam\userdata\<account>\460120\remote. Credits sowie Stufe, Erfahrung, HP und SP jeder Figur. Schließe zuerst das Spiel.
 
 savelist0000_game.bin (one file per slot) from Steam\\userdata\\<account>\\774511\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
-= savelist0000_game.bin (eine Datei pro Spielstand) aus Steam\userdata\<account>\774511\remote. Credits sowie Stufe, Erfahrung, LP und SP jeder Figur. Schließe zuerst das Spiel.
+= savelist0000_game.bin (eine Datei pro Spielstand) aus Steam\userdata\<account>\774511\remote. Credits sowie Stufe, Erfahrung, HP und SP jeder Figur. Schließe zuerst das Spiel.
 
 slot1.osg (one file per slot) from Documents\\My Games\\Overlord II. The gold in the tower. Close the game first.
 = slot1.osg (eine Datei pro Spielstand) aus Documents\My Games\Overlord II. Das Gold im Turm. Schließe zuerst das Spiel.
@@ -4009,7 +4009,7 @@ Flute Mage
 = Flute Mage
 
 Game screen: credits, and each character's level, experience, HP and SP
-= Spielansicht: Credits sowie Stufe, Erfahrung, LP und SP jeder Figur
+= Spielansicht: Credits sowie Stufe, Erfahrung, HP und SP jeder Figur
 
 Game screen: dinari, and the bandages, grenades and ammo you carry
 = Spielansicht: Dinari sowie die Verbände, Granaten und Munition, die du bei dir trägst
@@ -4018,7 +4018,7 @@ Game screen: each champion's health, energy, food, stats and skills
 = Spielansicht: Gesundheit, Energie, Nahrung, Werte und Fähigkeiten jedes Helden
 
 Game screen: each character's level, experience, HP and SP
-= Spielansicht: Stufe, Erfahrung, LP und SP jeder Figur
+= Spielansicht: Stufe, Erfahrung, HP und SP jeder Figur
 
 Game screen: essence, green crystals and health in every slot
 = Spielansicht: Essenz, grüne Kristalle und Gesundheit in jedem Spielstand
@@ -4075,7 +4075,7 @@ Gym
 = Fitnessraum
 
 HP without equipment
-= LP ohne Ausrüstung
+= HP ohne Ausrüstung
 
 Hand fan
 = Handfächer
@@ -4312,13 +4312,13 @@ Your teams
 = Deine Teams
 
 data0000.sav (one file per slot) from Steam\\userdata\\<account>\\351710\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
-= data0000.sav (eine Datei pro Spielstand) aus Steam\userdata\<account>\351710\remote. Credits sowie Stufe, Erfahrung, LP und SP jeder Figur. Schließe zuerst das Spiel.
+= data0000.sav (eine Datei pro Spielstand) aus Steam\userdata\<account>\351710\remote. Credits sowie Stufe, Erfahrung, HP und SP jeder Figur. Schließe zuerst das Spiel.
 
 data0000.sav (one file per slot) from Steam\\userdata\\<account>\\353270\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
-= data0000.sav (eine Datei pro Spielstand) aus Steam\userdata\<account>\353270\remote. Credits sowie Stufe, Erfahrung, LP und SP jeder Figur. Schließe zuerst das Spiel.
+= data0000.sav (eine Datei pro Spielstand) aus Steam\userdata\<account>\353270\remote. Credits sowie Stufe, Erfahrung, HP und SP jeder Figur. Schließe zuerst das Spiel.
 
 data0000.sav (one file per slot) from Steam\\userdata\\<account>\\571530\\remote. Each character's level, experience, HP and SP. Close the game first.
-= data0000.sav (eine Datei pro Spielstand) aus Steam\userdata\<account>\571530\remote. Stufe, Erfahrung, LP und SP jeder Figur. Schließe zuerst das Spiel.
+= data0000.sav (eine Datei pro Spielstand) aus Steam\userdata\<account>\571530\remote. Stufe, Erfahrung, HP und SP jeder Figur. Schließe zuerst das Spiel.
 
 flow.sav from AppData\\Local\\SM2\\Saved\\SaveGames. Essence, green crystals and health in every slot. Close the game first.
 = flow.sav aus AppData\Local\SM2\Saved\SaveGames. Essenz, grüne Kristalle und Gesundheit in jedem Spielstand. Schließe zuerst das Spiel.
@@ -4759,7 +4759,7 @@ Unlock every skill
 # src/game_ui/survival.rs
 
 Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
-= Änderungen an Geld, Stufen oder XP ändern nur den Spielstand; die Übersicht in der Spielstandliste aktualisiert sich beim nächsten Speichern im Spiel.
+= Änderungen an Geld, Stufen oder EP ändern nur den Spielstand; die Übersicht in der Spielstandliste aktualisiert sich beim nächsten Speichern im Spiel.
 
 Every perk is learned already.
 = Alle Vorteile sind bereits erlernt.
@@ -4788,7 +4788,7 @@ Things the party doesn't carry. Set how many to put in the inventory when you sa
 # src/game_ui/kotor.rs
 
 Game screen: the player and party members (attributes, skills, feats, Force powers, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
-= Spielansicht: der Spieler und die Gruppenmitglieder (Attribute, Fertigkeiten, Talente, Machtkräfte, HP und Machtpunkte, XP) und wie viele von jedem Gegenstand die Gruppe trägt, aus SAVEGAME.sav; jede Story-Variable (die globalen Flags und Zahlen: Entscheidungen und Queststufen, mit den eigenen Namen des Spiels) aus GLOBALVARS.res; Credits, Gruppen-XP und (KOTOR II) Einfluss, Komponenten und Chemikalien aus PARTYTABLE.res.
+= Spielansicht: der Spieler und die Gruppenmitglieder (Attribute, Fertigkeiten, Talente, Machtkräfte, HP und Machtpunkte, EP) und wie viele von jedem Gegenstand die Gruppe trägt, aus SAVEGAME.sav; jede Story-Variable (die globalen Flags und Zahlen: Entscheidungen und Queststufen, mit den eigenen Namen des Spiels) aus GLOBALVARS.res; Credits, Gruppen-EP und (KOTOR II) Einfluss, Komponenten und Chemikalien aus PARTYTABLE.res.
 
 How many of each item is in the stack. The game may cut a stack back to what the item allows; items can't be added or removed here.
 = Wie viele von jedem Gegenstand im Stapel sind. Das Spiel kürzt einen Stapel ggf. auf das Erlaubte; Gegenstände können hier nicht hinzugefügt oder entfernt werden.
@@ -5525,7 +5525,7 @@ Vehicle assembly building
 = Fahrzeugmontagegebäude
 
 current_run.save from the game's profile folder: the run you can continue. Gold, HP, your deck, relics and potions. Close the game first.
-= current_run.save aus dem Profilordner des Spiels: der Durchlauf, den du fortsetzen kannst. Gold, LP, dein Deck, Relikte und Tränke. Schließe zuerst das Spiel.
+= current_run.save aus dem Profilordner des Spiels: der Durchlauf, den du fortsetzen kannst. Gold, HP, dein Deck, Relikte und Tränke. Schließe zuerst das Spiel.
 
 Administration
 = Verwaltung
@@ -5570,7 +5570,7 @@ Game screen: health, food, water, sleep, the five skills, crafting recipes and t
 = Spielansicht: Gesundheit, Nahrung, Wasser, Schlaf, die fünf Fertigkeiten, Herstellungsrezepte und die Tageszahl
 
 Game screens: the run in progress (gold, HP, deck, relics and potions, from current_run.save), and each character's Ascension, wins, losses, win streaks and play time with the compendium's cards, relics, potions and events (from progress.save)
-= Spielansichten: der laufende Durchlauf (Gold, LP, Deck, Relikte und Tränke, aus current_run.save) sowie Aufstieg, Siege, Niederlagen, Siegesserien und Spielzeit jedes Charakters mit den Karten, Relikten, Tränken und Ereignissen des Kompendiums (aus progress.save)
+= Spielansichten: der laufende Durchlauf (Gold, HP, Deck, Relikte und Tränke, aus current_run.save) sowie Aufstieg, Siege, Niederlagen, Siegesserien und Spielzeit jedes Charakters mit den Karten, Relikten, Tränken und Ereignissen des Kompendiums (aus progress.save)
 
 # src/game_ui/workshop.rs
 
@@ -6052,7 +6052,7 @@ Pilots can be changed between battles. Finish the battle first.
 = Piloten lassen sich zwischen den Kämpfen ändern. Beende zuerst den Kampf.
 
 +2 Mech HP
-= +2 Mech-LP
+= +2 Mech-HP
 
 +1 Mech Move
 = +1 Mech-Bewegung
@@ -7572,7 +7572,7 @@ Knapping
 = Feuersteinbearbeitung
 
 Lightfooted
-= Leichtfüssig
+= Leichtfüßig
 
 Long Blunt
 = Stumpfwaffe
@@ -7860,7 +7860,7 @@ Unfit
 = Couch-Kartoffel
 
 Very Low Weight
-= Sehr Untergewichtig
+= Sehr untergewichtig
 
 Puny
 = Schwach
@@ -10109,7 +10109,7 @@ Godtuner
 = Godtuner
 
 Grubs (Collector's Map)
-= Maden (Karte des Sammlers)
+= Raupen (Karte des Sammlers)
 
 Hall of Gods
 = Halle der Götter
@@ -10466,7 +10466,7 @@ Diseases
 = Krankheiten
 
 Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), trinkets added and removed by name, and the roster: each hero's name, level, resolve XP, stress, HP, weapon and armour rank, quirks and diseases (add, remove, lock in) and worn trinkets. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
-= Spielansicht: das Anwesen (Gold, Büsten, Porträts, Urkunden, Wappen, Baupläne, Splitter), Schmuckstücke nach Namen hinzufügen und entfernen, und die Heldenliste: Name, Stufe, Entschlossenheits-EP, Stress, LP, Waffen- und Rüstungsrang, Eigenheiten und Krankheiten (hinzufügen, entfernen, festigen) und getragene Schmuckstücke. persist.estate.json oder persist.roster.json öffnen; die anderen Dateien des Profils erscheinen unter Werte
+= Spielansicht: das Anwesen (Gold, Büsten, Porträts, Urkunden, Wappen, Baupläne, Splitter), Schmuckstücke nach Namen hinzufügen und entfernen, und die Heldenliste: Name, Stufe, Entschlossenheits-EP, Stress, HP, Waffen- und Rüstungsrang, Eigenheiten und Krankheiten (hinzufügen, entfernen, festigen) und getragene Schmuckstücke. persist.estate.json oder persist.roster.json öffnen; die anderen Dateien des Profils erscheinen unter Werte
 
 Hero details
 = Heldendetails
@@ -10627,7 +10627,7 @@ No-hit doors reached
 = Türen ohne Treffer erreicht
 
 HP Regeneration
-= LP-Regeneration
+= HP-Regeneration
 
 Life Steal
 = Lebensraub
@@ -11632,7 +11632,7 @@ Most cards take one upgrade. Searing Blow can be upgraded any number of times.
 = Die meisten Karten lassen sich einmal verbessern. Searing Blow geht beliebig oft.
 
 What a relic gives when you pick it up (max HP, gold, extra energy) isn't added with it. Set those yourself on the other tabs.
-= Was ein Relikt beim Aufheben gibt (max. LP, Gold, zusätzliche Energie), kommt nicht automatisch dazu. Stelle das in den anderen Tabs selbst ein.
+= Was ein Relikt beim Aufheben gibt (max. HP, Gold, zusätzliche Energie), kommt nicht automatisch dazu. Stelle das in den anderen Tabs selbst ein.
 
 The three keys unlock the Heart; Final act lets the run go on to Act 4.
 = Die drei Schlüssel öffnen den Weg zum Herzen; mit „Letzter Akt“ geht der Lauf in Akt 4 weiter.
@@ -14153,7 +14153,7 @@ Gold earned
 = Verdientes Gold
 
 HP upgrades
-= LP-Upgrades
+= HP-Upgrades
 
 Highest sector
 = Höchster Sektor
@@ -14264,7 +14264,7 @@ Motivation
 = Motivation
 
 Music level
-= Musikstufe
+= Musiklautstärke
 
 Nuggets
 = Nuggets
@@ -14774,7 +14774,7 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 = 1000 pro Gesundheitsblock: 4000 auf Stufe 1, 12000 auf Stufe 50.
 
 100cc Flower Cup
-= 100cc Blume-Cup
+= 100cc Blumen-Cup
 
 100cc Mushroom Cup
 = 100cc Pilz-Cup
@@ -15059,7 +15059,7 @@ Adol
 = Adol
 
 Adult Trading Item
-= Handelsgegenstand für Erwachsene
+= Tauschgegenstand (Link erwachsen)
 
 Adventure
 = Abenteuer
@@ -15641,7 +15641,7 @@ Backstabbing
 = Meucheln
 
 Badges
-= Abzeichen
+= Orden
 
 Badland
 = Badland
@@ -15725,7 +15725,7 @@ Bat experience
 = Fledermaus-Erfahrung
 
 Bat level
-= Fledermaus-Stufe
+= Fledermaus-Level
 
 Battle Points
 = Kampfpunkte
@@ -15914,7 +15914,7 @@ Bonus magic
 = Bonus-Magie
 
 Bonus max HP
-= Bonus-Max.-LP
+= Bonus-Max.-HP
 
 Bonus max MP
 = Bonus-Max.-MP
@@ -16001,7 +16001,7 @@ Break the Targets
 = Ziele zerstören
 
 Bros. Bean
-= Bros. Bohne
+= Bros.-Bohne
 
 Buff
 = Verstärkung
@@ -16103,7 +16103,7 @@ Cannon open
 = Kanone offen
 
 Caps
-= Kappen
+= Kronkorken
 
 Captain Blubber's treasures
 = Schätze von Captain Blubber
@@ -16112,7 +16112,7 @@ Captain Falcon
 = Captain Falcon
 
 Capture 10 of every fiend
-= 10 von jedem Unhold fangen
+= 10 von jedem Monster fangen
 
 Card
 = Karte
@@ -16124,7 +16124,7 @@ Carried
 = Getragen
 
 Cars exploded
-= Autos explodiert
+= Explodierte Autos
 
 Cash ($)
 = Bargeld ($)
@@ -16250,7 +16250,7 @@ Chests opened
 = Geöffnete Truhen
 
 Child Trading Item
-= Child Trading Item
+= Tauschgegenstand (Link als Kind)
 
 Chips
 = Chips
@@ -16481,7 +16481,7 @@ Coordination
 = Koordination
 
 Cop XP
-= Cop-XP
+= Cop-EP
 
 Coppers
 = Kupfermünzen
@@ -16553,7 +16553,7 @@ Credits spent
 = Ausgegebene Credits
 
 Credits, party XP, influence, components and chemicals are in PARTYTABLE.res in the same save folder.
-= Credits, Gruppen-XP, Einfluss, Komponenten und Chemikalien stehen in PARTYTABLE.res im selben Speicherordner.
+= Credits, Gruppen-EP, Einfluss, Komponenten und Chemikalien stehen in PARTYTABLE.res im selben Speicherordner.
 
 Creed Points
 = Creed Points
@@ -16762,13 +16762,13 @@ Days survived
 = Überlebte Tage
 
 Dead Eye XP
-= Dead Eye XP
+= Dead Eye EP
 
 Dead Eye core
-= Dead Eye-Kern
+= Dead-Eye-Kern
 
 Dead Eye meter
-= Dead Eye-Anzeige
+= Dead-Eye-Anzeige
 
 Dead Rising
 = Dead Rising
@@ -16843,10 +16843,10 @@ Deku Sticks max
 = Deku-Stöcke max.
 
 Demon (JP) experience
-= Dämon (JP) Erfahrung
+= Dämon (JP): Erfahrung
 
 Demon (JP) level
-= Dämon (JP) Level
+= Dämon (JP): Level
 
 Demon Card
 = Dämonenkarte
@@ -16855,10 +16855,10 @@ Demon Card (JP)
 = Dämonenkarte (JP)
 
 Demon experience
-= Dämon Erfahrung
+= Dämon-Erfahrung
 
 Demon level
-= Dämon Level
+= Dämon-Level
 
 Demon points
 = Dämonenpunkte
@@ -16921,7 +16921,7 @@ Disable items
 = Gegenstände deaktivieren
 
 Discards per round
-= Ablagen pro Runde
+= Abwürfe pro Runde
 
 Discovered
 = Entdeckt
@@ -16960,7 +16960,7 @@ Dodging
 = Ausweichen
 
 Donald HP
-= Donald-LP
+= Donald-HP
 
 Donald MP
 = Donald-MP
@@ -16984,7 +16984,7 @@ Draws
 = Unentschieden
 
 Dream dust earned
-= Verdiente Traumstaub
+= Verdienter Traumstaub
 
 Dual wield
 = Beidhändigkeit
@@ -17083,7 +17083,7 @@ Eggs max
 = Eier max.
 
 Electric railcannon
-= Elektrische Railcannon
+= Elektrische Schienenkanone
 
 Electricity
 = Elektrizität
@@ -17302,7 +17302,7 @@ Experience decides your level when the game loads. The whole database (quests, c
 = Die Erfahrung bestimmt dein Level beim Laden des Spiels. Die gesamte Datenbank (Quests, Sammlungen, Ausrüstung) findest du im Tab „Werte“.
 
 Experience in hand
-= Erfahrung in der Hand
+= Verfügbare Erfahrung
 
 Experience is shared by the party; raising it gives level-ups to pick in the game.
 = Die Erfahrung wird von der Gruppe geteilt; wenn du sie erhöhst, gibt es Stufenaufstiege, die du im Spiel auswählst.
@@ -17311,7 +17311,7 @@ Experience is what Kiryu has earned and not yet spent in the Abilities menu (99,
 = Erfahrung ist das, was Kiryu verdient und noch nicht im Fähigkeiten-Menü ausgegeben hat (höchstens 99.999.999). Geld ist auf ¥9.999.999.999 begrenzt.
 
 Experience is what a character has earned since the last rest; the game banks it, and raises the level, when the party rests at a camp or hotel. Levels, HP, MP and stats are shown as saved.
-= Erfahrung ist das, was ein Charakter seit der letzten Rast verdient hat; das Spiel schreibt sie gut und erhöht das Level, wenn die Gruppe in einem Lager oder Hotel rastet. Level, LP, MP und Werte werden wie gespeichert angezeigt.
+= Erfahrung ist das, was ein Charakter seit der letzten Rast verdient hat; das Spiel schreibt sie gut und erhöht das Level, wenn die Gruppe in einem Lager oder Hotel rastet. Level, HP, MP und Werte werden wie gespeichert angezeigt.
 
 Experience sets the level the game works out; the level shown is from the save's header and catches up when you next gain experience. Karma runs from −1000 to 1000.
 = Die Erfahrung legt das vom Spiel berechnete Level fest; das angezeigte Level stammt aus dem Header des Spielstands und holt auf, sobald du erneut Erfahrung erhältst. Karma reicht von −1000 bis 1000.
@@ -17371,10 +17371,10 @@ Factions
 = Fraktionen
 
 Faerie (JP) experience
-= Faerie (JP) Erfahrung
+= Fee (JP): Erfahrung
 
 Faerie (JP) level
-= Faerie (JP) Level
+= Fee (JP): Level
 
 Faerie Card
 = Faerie Card
@@ -17386,10 +17386,10 @@ Faerie Scroll
 = Faerie Scroll
 
 Faerie experience
-= Faerie-Erfahrung
+= Feen-Erfahrung
 
 Faerie level
-= Faerie-Level
+= Feen-Level
 
 Failure conditions
 = Misserfolgsbedingungen
@@ -17458,7 +17458,7 @@ File 1: ammunition and upgrades
 = Datei 1: Munition und Upgrades
 
 File 1: dungeon items
-= Datei 1: Dungeon-Items
+= Datei 1: Dungeon-Gegenstände
 
 File 1: equipment
 = Datei 1: Ausrüstung
@@ -17467,7 +17467,7 @@ File 1: general
 = Datei 1: Allgemein
 
 File 1: items
-= Datei 1: Items
+= Datei 1: Gegenstände
 
 File 1: medallions
 = Datei 1: Medaillons
@@ -17494,7 +17494,7 @@ File 2: general
 = Datei 2: Allgemein
 
 File 2: items
-= Datei 2: Items
+= Datei 2: Gegenstände
 
 File 2: medallions
 = Datei 2: Medaillons
@@ -17521,7 +17521,7 @@ File 3: general
 = Datei 3: Allgemein
 
 File 3: items
-= Datei 3: Items
+= Datei 3: Gegenstände
 
 File 3: medallions
 = Datei 3: Medaillons
@@ -17932,10 +17932,10 @@ Gold (all Coins stacks)
 = Gold (alle Münzstapel)
 
 Gold Feathers
-= Gold Feathers
+= Goldene Federn
 
 Gold Feathers max
-= Gold Feathers max.
+= Goldene Federn max.
 
 Gold Magnet
 = Gold Magnet
@@ -18157,7 +18157,7 @@ Health (stored)
 = Gesundheit (gespeichert)
 
 Health XP
-= Gesundheits-XP
+= Gesundheits-EP
 
 Health and Force
 = Gesundheit und Macht
@@ -18253,7 +18253,7 @@ Highest curse
 = Höchster Fluch
 
 Highest resolve XP
-= Höchste Resolve-XP
+= Höchste Entschlossenheits-EP
 
 Highest zone before transcending
 = Höchste Zone vor dem Transzendieren
@@ -18331,10 +18331,10 @@ Humanity
 = Menschlichkeit
 
 Humanity gained
-= Erhaltene Humanity
+= Erhaltene Menschlichkeit
 
 Humanity level
-= Humanity-Stufe
+= Menschlichkeitsstufe
 
 Hunter (Julianna) unlocked
 = Hunter (Julianna) freigeschaltet
@@ -18346,7 +18346,7 @@ I
 = I
 
 I understand, let me edit
-= Ich verstehe, bearbeiten
+= Verstanden, jetzt bearbeiten
 
 Ice Arrow
 = Eispfeil
@@ -18814,7 +18814,7 @@ Light World
 = Light World
 
 Light World items
-= Light-World-Items
+= Gegenstände der Lichtwelt
 
 Light armor
 = Leichte Rüstung
@@ -18826,7 +18826,7 @@ Likes from NPCs
 = Likes von NPCs
 
 Likes from other porters
-= Likes von anderen Trägern
+= Likes von anderen Portern
 
 Likes given
 = Vergebene Likes
@@ -19201,7 +19201,7 @@ Meta.sav of a save slot. Blackstone is the Ark's research currency; SaveState.sa
 = Meta.sav eines Spielstand-Slots. Blackstone ist die Forschungswährung der Arche; SaveState.sav (die Prüfsumme des Spiels für diese Datei) wird beim Speichern aktualisiert.
 
 Metal Cap switch
-= Metal-Cap-Schalter
+= Metallmützen-Schalter
 
 Metal Gear Solid V save
 = Spielstand von Metal Gear Solid V
@@ -19363,7 +19363,7 @@ Morphing ball
 = Morph-Ball
 
 Most blanks held
-= Meiste Rohlinge gehalten
+= Meiste Platzpatronen im Besitz
 
 Most gald held
 = Meistes Gald gehalten
@@ -19372,7 +19372,7 @@ Most health
 = Höchste Gesundheit
 
 Most keys held
-= Meiste Schlüssel gehalten
+= Meiste Schlüssel im Besitz
 
 Mother Base
 = Mother Base
@@ -19402,7 +19402,7 @@ Moves
 = Attacken
 
 Moves, dream nail and travel
-= Attacken, Traumnagel und Reise
+= Fähigkeiten, Traumnagel und Reisen
 
 Moxie XP
 = Moxie-EP
@@ -19570,7 +19570,7 @@ No equipment with experience yet.
 = Noch keine Ausrüstung mit Erfahrung.
 
 No item bags in this save.
-= Keine Itemtaschen in diesem Spielstand.
+= Keine Gegenstandstaschen in diesem Spielstand.
 
 No party members found in this save.
 = Keine Gruppenmitglieder in diesem Spielstand gefunden.
@@ -19591,7 +19591,7 @@ No silver on the map.
 = Kein Silber auf der Karte.
 
 No techs yet.
-= Noch keine Techniken.
+= Noch keine Techs.
 
 No town NPCs live in this world yet.
 = In dieser Welt leben noch keine Stadt-NPCs.
@@ -19621,7 +19621,7 @@ Nocturne of Shadow
 = Nocturne of Shadow
 
 Noelle in party
-= Noelle im Team
+= Noelle in der Gruppe
 
 None installed.
 = Keine installiert.
@@ -19669,7 +19669,7 @@ Obtained: Blue Mystery Egg
 = Erhalten: Blaues Mysteriöses Ei
 
 Obtained: Cyan Mystery Egg
-= Erhalten: Türkises Mysteriöses Ei
+= Erhalten: Cyanfarbenes Mysteriöses Ei
 
 Obtained: Green Mystery Egg
 = Erhalten: Grünes Mysteriöses Ei
@@ -20038,10 +20038,10 @@ Political power
 = Politische Macht
 
 Pool
-= Becken
+= Pool
 
 Pool (Hard)
-= Becken (Schwer)
+= Pool (Schwer)
 
 Pool Cleaner
 = Poolreiniger
@@ -20383,10 +20383,10 @@ Red
 = Rot
 
 Red Feathers
-= Red Feathers
+= Rote Federn
 
 Red Feathers max
-= Red Feathers max.
+= Rote Federn max.
 
 Red key (90)
 = Roter Schlüssel (90)
@@ -20512,7 +20512,7 @@ Restoration
 = Wiederherstellung
 
 Retired levels
-= Ausgeschiedene Level
+= Level aus Beförderungen
 
 Reveal this world's map
 = Karte dieser Welt aufdecken
@@ -20623,7 +20623,7 @@ Running allowed
 = Rennen erlaubt
 
 Rupees in the fairy pond
-= Rupien im Feenteich
+= Rubine im Feenteich
 
 Ryder's level
 = Ryders Level
@@ -20938,7 +20938,7 @@ Ship and moon
 = Schiff und Mond
 
 Ship items owned
-= Besitzene Schiffsgegenstände
+= Schiffsgegenstände im Besitz
 
 Ship level
 = Schiffsstufe
@@ -21064,7 +21064,7 @@ Skills run 0 to 8 and attributes 0 to 10. A skill can only be trained up to its 
 = Fertigkeiten reichen von 0 bis 8, Attribute von 0 bis 10. Eine Fertigkeit lässt sich nur bis zu ihrer eigenen Grenze trainieren; wird hier ein Wert über das hinaus erhöht, was ein Besatzungsmitglied erreichen könnte, bleibt er wie eingegeben.
 
 Skills run 0–100.
-= Fertigkeiten reichen von 0–100.
+= Fertigkeiten reichen von 0 bis 100.
 
 Skills, combat arts and prosthetic tools are listed here; learn them in the game.
 = Fertigkeiten, Kampfkünste und Prothesenwerkzeuge werden hier aufgelistet; erlerne sie im Spiel.
@@ -21118,10 +21118,10 @@ Slot 1: Treasure Trove Cove jiggies
 = Speicherplatz 1: Jiggies in Treasure Trove Cove
 
 Slot 1: advanced moves
-= Speicherplatz 1: erweiterte Moves
+= Speicherplatz 1: fortgeschrittene Bewegungen
 
 Slot 1: basic moves
-= Speicherplatz 1: Grundmoves
+= Speicherplatz 1: Grundbewegungen
 
 Slot 1: cheats
 = Speicherplatz 1: Cheats
@@ -21334,10 +21334,10 @@ Soldiers (every base)
 = Soldaten (alle Basen)
 
 Song of Storms
-= Song of Storms
+= Hymne des Sturms
 
 Song of Time
-= Song of Time
+= Hymne der Zeit
 
 Soot
 = Ruß
@@ -21436,7 +21436,7 @@ Spell power
 = Zauberkraft
 
 Spells, mode and charm state
-= Zauber, Modus und Charm-Status
+= Zauber, Modus und Amulettstatus
 
 Spendable AP
 = Verfügbare AP
@@ -21460,7 +21460,7 @@ Spirit Orb
 = Geistkugel
 
 Spirit board items
-= Geistbrett-Items
+= Geisterbrett-Gegenstände
 
 Spirit hearts
 = Geistherzen
@@ -21487,7 +21487,7 @@ Spring / Winter: At the highest platform of the tree
 = Frühling / Winter: Auf der höchsten Plattform des Baums
 
 Spring ball
-= Federball
+= Sprungball
 
 Squad
 = Trupp
@@ -21601,7 +21601,7 @@ Stats are the base values before the dressphere and accessories.
 = Die Werte sind die Basiswerte vor Kleidsphäre und Accessoires.
 
 Stats go up to 255. The game works out max HP/MP again from the base max and equipment, so raise the base max to make a higher maximum stick.
-= Werte gehen bis 255. Das Spiel berechnet Max. LP/MP neu aus dem Basismaximum und der Ausrüstung; erhöhe daher das Basismaximum, damit ein höheres Maximum bestehen bleibt.
+= Werte gehen bis 255. Das Spiel berechnet Max. HP/MP neu aus dem Basismaximum und der Ausrüstung; erhöhe daher das Basismaximum, damit ein höheres Maximum bestehen bleibt.
 
 Stats in the menu
 = Werte im Menü
@@ -21703,13 +21703,13 @@ Strength 18/xx
 = Stärke 18/xx
 
 Strength, Magic, Spirit and Speed are the base values before equipment and abilities. Level 99, HP 9999 and MP 999 are the game's limits.
-= Stärke, Magie, Geist und Tempo sind die Basiswerte vor Ausrüstung und Fähigkeiten. Level 99, LP 9999 und MP 999 sind die Grenzen des Spiels.
+= Stärke, Magie, Geist und Tempo sind die Basiswerte vor Ausrüstung und Fähigkeiten. Level 99, HP 9999 und MP 999 sind die Grenzen des Spiels.
 
 Stress
 = Stress
 
 Stress 0–200 (100 brings an affliction or virtue). Weapon and armour ranks count from 0 (a recruit's gear) to 4 (fully upgraded). HP is the value stored for the hero now. The level follows resolve XP.
-= Stress 0–200 (100 löst eine Verzweiflung oder Tugend aus). Waffen- und Rüstungsränge zählen von 0 (Ausrüstung eines Rekruten) bis 4 (vollständig aufgerüstet). LP ist der aktuell für den Helden gespeicherte Wert. Das Level folgt den Entschlossenheits-EP.
+= Stress 0–200 (100 löst eine Verzweiflung oder Tugend aus). Waffen- und Rüstungsränge zählen von 0 (Ausrüstung eines Rekruten) bis 4 (vollständig aufgerüstet). HP ist der aktuell für den Helden gespeicherte Wert. Das Level folgt den Entschlossenheits-EP.
 
 Stress XP
 = Stress-EP
@@ -21739,7 +21739,7 @@ Successful runs
 = Erfolgreiche Durchläufe
 
 Suggestion
-= Vorschlag
+= Suggestion
 
 Suits and furniture the crew has bought. Adding one makes it available to the crew.
 = Anzüge und Möbel, die die Crew gekauft hat. Das Hinzufügen macht sie für die Crew verfügbar.
@@ -21883,7 +21883,7 @@ Tanimura's money
 = Tanimuras Geld
 
 Tanks
-= Tanks
+= Panzer
 
 Tanktup's feet
 = Tanktups Füße
@@ -21892,7 +21892,7 @@ Tar
 = Teer
 
 Tar and shell points
-= Teer- und Muschelpunkte
+= Teer- und Panzerpunkte
 
 Tar gained in total
 = Insgesamt erhaltener Teer
@@ -21901,7 +21901,7 @@ Tar lost on death
 = Beim Tod verlorener Teer
 
 Targets killed this loop
-= In diesem Loop getötete Ziele
+= In dieser Schleife getötete Ziele
 
 Task and contest payouts
 = Aufgaben- und Wettbewerbsauszahlungen
@@ -22129,7 +22129,7 @@ This auto-save keeps the player in pifo.ifo, which the game loads instead of the
 = Dieser Autospeicherstand hält den Spieler in pifo.ifo, das das Spiel statt der Kopien in SAVEGAME.sav lädt. Öffne pifo.ifo aus demselben Ordner, um den Spieler zu bearbeiten.
 
 This box is empty.
-= Diese Kiste ist leer.
+= Diese Box ist leer.
 
 This character carries no gold.
 = Diese Figur trägt kein Gold.
@@ -22165,7 +22165,7 @@ This save's skills couldn't be read.
 = Die Fertigkeiten dieses Spielstands konnten nicht gelesen werden.
 
 This world has no chests.
-= Diese Welt hat keine Kisten.
+= Diese Welt hat keine Truhen.
 
 This world has no signs.
 = Diese Welt hat keine Schilder.
@@ -22246,7 +22246,7 @@ Times landed
 = Landungen
 
 Times retired
-= Aufgegeben (Anzahl)
+= Beförderungen
 
 Times saved
 = Gespeichert (Anzahl)
@@ -22261,10 +22261,10 @@ Title
 = Titel
 
 Toad (Clock Room)
-= Toad (Clock Room)
+= Toad (Uhrenraum)
 
 Toad (Gallery)
-= Toad (Gallery)
+= Toad (Galerie)
 
 Toad (Hazy Maze Cave)
 = Toad (Hazy Maze Cave)
@@ -22348,13 +22348,13 @@ Trade goods
 = Handelswaren
 
 Trailer prices
-= Wohnwagenpreise
+= Anhängerpreise
 
 Trailers bought
-= Gekaufte Wohnwagen
+= Gekaufte Anhänger
 
 Trailers sold
-= Verkaufte Wohnwagen
+= Verkaufte Anhänger
 
 Trainer
 = Trainer
@@ -22393,7 +22393,7 @@ Tree of Wisdom height (feet)
 = Höhe des Baums der Weisheit (Fuß)
 
 Triad XP
-= Triad-EP
+= Triple-Triad-EP
 
 Triple Jump
 = Dreifachsprung
@@ -22441,7 +22441,7 @@ Tutorial beaten
 = Tutorial bestanden
 
 Twin Sunflower
-= Doppelte Sonnenblume
+= Zwillingssonnenblume
 
 Two-handed
 = Zweihändig
@@ -22567,7 +22567,7 @@ Vanish Cap Under the Moat
 = Verschwindemütze unter dem Burggraben
 
 Vanish Cap switch
-= Verschwindemütze-Schalter
+= Verschwindemützen-Schalter
 
 Vanity mastery XP
 = Vanity-Meisterschafts-EP
@@ -22777,10 +22777,10 @@ Wing Cap switch
 = Flügelmützen-Schalter
 
 Wing Mario Over the Rainbow
-= Flug-Mario über den Regenbogen
+= Flug-Mario über dem Regenbogen
 
 Winter Melon
-= Winterkürbis
+= Wintermelone
 
 Winter: Eyrie the eagle
 = Winter: Eyrie der Adler
@@ -22789,31 +22789,31 @@ Wishes left
 = Verbleibende Wünsche
 
 Witch Switch of Bubblegloop Swamp
-= Hexenschalter im Bubblegloop-Sumpf
+= Hexenschalter: Bubblegloop Swamp
 
 Witch Switch of Clanker's Cavern
-= Hexenschalter in Clankers Höhle
+= Hexenschalter: Clanker's Cavern
 
 Witch Switch of Click Clock Wood
-= Hexenschalter im Click-Clock-Wald
+= Hexenschalter: Click Clock Wood
 
 Witch Switch of Freezeezy Peak
-= Hexenschalter am Freezeezy-Gipfel
+= Hexenschalter: Freezeezy Peak
 
 Witch Switch of Gobi's Valley
-= Hexenschalter in Gobis Tal
+= Hexenschalter: Gobi's Valley
 
 Witch Switch of Mad Monster Mansion
-= Hexenschalter im Mad-Monster-Anwesen
+= Hexenschalter: Mad Monster Mansion
 
 Witch Switch of Mumbo's Mountain
-= Hexenschalter in Mumbos Berg
+= Hexenschalter: Mumbo's Mountain
 
 Witch Switch of Rusty Bucket Bay
-= Hexenschalter in der Rusty-Bucket-Bucht
+= Hexenschalter: Rusty Bucket Bay
 
 Witch Switch of Treasure Trove Cove
-= Hexenschalter in der Treasure-Trove-Bucht
+= Hexenschalter: Treasure Trove Cove
 
 With you: {0}
 = Bei dir: {0}
@@ -22891,7 +22891,7 @@ Yen
 = Yen
 
 You
-= Sie
+= Du
 
 Your faction
 = Deine Fraktion
@@ -22930,7 +22930,7 @@ e.g. Smithing
 = z. B. Smithing
 
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
-= ff13-NN.dat. Der Spielstand wird zum Bearbeiten entschlüsselt und beim Speichern wieder verschlüsselt. Gil geht bis 9.999.999, Gegenstände und Komponenten bis 99. LP, Stärke und Magie sind die eigenen Werte der Figur, ohne Waffen und Accessoires.
+= ff13-NN.dat. Der Spielstand wird zum Bearbeiten entschlüsselt und beim Speichern wieder verschlüsselt. Gil geht bis 9.999.999, Gegenstände und Komponenten bis 99. HP, Stärke und Magie sind die eigenen Werte der Figur, ohne Waffen und Accessoires.
 
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = generalprogress.bepis im Ordner des Spielstand-Slots. Jede Waffenvariante ist 1, wenn vorhanden, und 0, wenn nicht; die Level-Dateien (lvlNprogress.bepis) enthalten Ränge und Geheimnisse.
@@ -23522,7 +23522,7 @@ Architect
 = Architekt
 
 Armor & accessories
-= Rüstung & Zubehör
+= Rüstung & Accessoires
 
 Armor 1
 = Rüstung 1
@@ -23924,7 +23924,7 @@ Commander
 = Kommandant
 
 Company Building
-= Unternehmensaufbau
+= Firmengebäude
 
 Completed hurries
 = Abgeschlossene Beschleunigungen
@@ -24059,7 +24059,7 @@ Darkest Dungeon estate
 = Anwesen von Darkest Dungeon
 
 Darkest Dungeon roster
-= Darkest Dungeon Liste
+= Heldenliste von Darkest Dungeon
 
 Darkness
 = Dunkelheit
@@ -24563,7 +24563,7 @@ Grubberfly's Elegy
 = Grubberfly's Elegy
 
 Grubs rescued
-= Gerettete Grubs
+= Gerettete Raupen
 
 Grubsong
 = Grubsong
@@ -24820,7 +24820,7 @@ Kingsoul
 = Kingsoul
 
 Kingsoul / Void Heart state (0 to 4)
-= Kingsoul / Void Heart Zustand (0 bis 4)
+= Zustand von Kingsoul / Void Heart (0 bis 4)
 
 Kiryu & Majima
 = Kiryu & Majima
@@ -24985,7 +24985,7 @@ Mandible
 = Mandibel
 
 Manpower
-= Arbeitskraft
+= Mannstärke
 
 Mantis Claw
 = Mantis Claw
@@ -25249,7 +25249,7 @@ Paradox save
 = Paradox-Spielstand
 
 Party XP
-= Gruppen-XP
+= Gruppen-EP
 
 Party stash
 = Gruppenlager
@@ -25279,7 +25279,7 @@ Pet
 = Haustier
 
 Pet dye
-= Haustierfarbe
+= Haustierfarbstoff
 
 Petrified Dragon Bone
 = Petrified Dragon Bone
@@ -25471,7 +25471,7 @@ Resin
 = Harz
 
 Resolve XP
-= Resolve-XP
+= Entschlossenheits-EP
 
 Resources this save hasn't found yet aren't listed.
 = Ressourcen, die dieser Spielstand noch nicht gefunden hat, werden nicht aufgeführt.
@@ -25498,7 +25498,7 @@ Role
 = Rolle
 
 Romantic table
-= Romantik-Tabelle
+= Romantischer Tisch
 
 Rookie
 = Neuling
@@ -25774,7 +25774,7 @@ Spawn
 = Spawn
 
 Special seeds
-= Spezialsamen
+= Besondere Seeds
 
 Species
 = Spezies
@@ -25798,7 +25798,7 @@ Spirit Emblem
 = Spirit Emblem
 
 Spirit Emblem capacity
-= Spirit-Emblem-Kapazität
+= Geistemblem-Kapazität
 
 Spool fragments
 = Spulenfragmente
@@ -25870,7 +25870,7 @@ Stat
 = Wert
 
 Stat bonus
-= Statusbonus
+= Wertebonus
 
 Steady Body
 = Steady Body
@@ -25918,7 +25918,7 @@ TMs & HMs
 = TMs & VMs
 
 Table
-= Tabelle
+= Tisch
 
 Talents and spells known
 = Bekannte Talente und Zauber
@@ -25936,7 +25936,7 @@ Team
 = Team
 
 Techs & progress
-= Techniken und Fortschritt
+= Techs & Fortschritt
 
 Teleporter
 = Teleporter
@@ -26405,7 +26405,7 @@ The script variables of the save (chapter, quest and story flags) and the dialog
 = Die Skriptvariablen des Spielstands (Kapitel, Quest- und Story-Flags) und die Dialog-Flags. Attribute und Gegenstände stehen in WORLD.SAV, die nicht abgedeckt ist.
 
 Hit
-= Treffer
+= Trefferquote
 
 Silver points
 = Silberpunkte
@@ -27004,7 +27004,7 @@ Campaign Plus wins
 = Siege in Campaign Plus
 
 An emulator's 8 KiB .srm / .sav save. Per slot: money, each hero's level, experience, HP and MP, and the level and experience of every weapon and spirit.
-= Ein 8-KiB-.srm-/.sav-Spielstand eines Emulators. Pro Slot: Geld sowie Stufe, Erfahrung, LP und MP jedes Helden und Stufe und Erfahrung jeder Waffe und jedes Geistes.
+= Ein 8-KiB-.srm-/.sav-Spielstand eines Emulators. Pro Slot: Geld sowie Stufe, Erfahrung, HP und MP jedes Helden und Stufe und Erfahrung jeder Waffe und jedes Geistes.
 
 Slot 1: weapon and spirit skills
 = Speicherplatz 1: Waffen- und Geisterfertigkeiten
@@ -27490,7 +27490,7 @@ Relics handed in
 = Abgegebene Relikte
 
 Builder
-= Bauer
+= PC-Bauer
 
 A save from Documents\\PCBS (save1.binary … or auto.binary). Cash, kudos, rent, the utility bill and the state of your parts. Close the game first.
 = Ein Spielstand aus Documents\PCBS (save1.binary … oder auto.binary). Bargeld, Kudos, Miete, Nebenkosten und der Zustand deiner Teile. Schließe zuerst das Spiel.
@@ -27609,7 +27609,7 @@ Java {0}
 = Java {0}
 
 Levels 0–10. Raising XP is the natural way: the game levels the skill up overnight and lets you pick professions at 5 and 10. Setting the level directly skips those choices.
-= Stufen 0–10. XP zu erhöhen ist der natürliche Weg: Das Spiel steigert die Fertigkeit über Nacht und lässt dich bei 5 und 10 Berufe wählen. Wird die Stufe direkt gesetzt, entfallen diese Auswahlen.
+= Stufen 0–10. EP zu erhöhen ist der natürliche Weg: Das Spiel steigert die Fertigkeit über Nacht und lässt dich bei 5 und 10 Berufe wählen. Wird die Stufe direkt gesetzt, entfallen diese Auswahlen.
 
 Max consumables ({0} each)
 = Max. Verbrauchsgüter ({0} je)
@@ -27681,7 +27681,7 @@ saved {0}
 = Farm {0}
 
 {0} XP
-= {0} XP
+= {0} EP
 
 {0} blind next
 = Nächster Blind: {0}
@@ -27780,10 +27780,10 @@ Companion {0}
 = Gefährte {0}
 
 Dye Accessory
-= Färbemittel Accessoire
+= Accessoire-Farbstoff
 
 Dye Accessory {0}
-= Färbemittel Accessoire {0}
+= Accessoire-Farbstoff {0}
 
 EV (0–252)
 = EV (0–252)
@@ -27861,7 +27861,7 @@ Stats, IVs and more
 = Werte, IVs und mehr
 
 Story flags ({0})
-= Story-Flags ({0})
+= Story-Flaggen ({0})
 
 Terraformation: {0}
 = Terraformierung: {0}
@@ -27888,10 +27888,10 @@ Unlocked at the Altar of Hope ({0})
 = Am Altar der Hoffnung freigeschaltet ({0})
 
 Vanity Accessory
-= Vanity-Accessoire
+= Kosmetik-Accessoire
 
 Vanity Accessory {0}
-= Vanity-Accessoire {0}
+= Kosmetik-Accessoire {0}
 
 Wall: {0}
 = Wand: {0}
@@ -27933,7 +27933,7 @@ this save slot
 = diesem Speicherplatz
 
 tiles
-= Kacheln
+= Blöcke
 
 unexplored
 = unerforscht
@@ -27954,7 +27954,7 @@ yes
 = {0} (Start)
 
 {0} ({1} tiles)
-= {0} ({1} Kacheln)
+= {0} ({1} Blöcke)
 
 {0} Badge
 = {0}-Orden
@@ -28610,7 +28610,7 @@ Beedle
 = Beedle
 
 Beedle's Chart obtained
-= Beedles Karte: erhalten
+= Beedles Karte erhalten
 
 Behind a yellow jelly above the police station
 = Hinter einem gelben Gelee über der Polizeiwache
@@ -28646,7 +28646,7 @@ Big Key
 = Big Key
 
 Big Octo
-= Big Octo
+= Riesenkrake
 
 Big Pearl
 = Big Pearl
@@ -28859,7 +28859,7 @@ Bottles
 = Flaschen
 
 Burning door to 1F Boneyard extinguished
-= Brennende Tür gelöscht: Friedhof (1F)
+= Brennende Tür gelöscht: Knochenhof (1F)
 
 Burning door to 2F Tea Room extinguished
 = Brennende Tür gelöscht: Teezimmer (2F)
@@ -29066,7 +29066,7 @@ Close the emulator first. The count of shine sprites is kept in step with the on
 = Schließe zuerst den Emulator. Die Zahl der Shine Sprites wird mit den angekreuzten abgeglichen. Die Prüfsumme jedes geänderten Abschnitts wird neu berechnet.
 
 Club Key to 1F Courtyard obtained
-= Kreuz-Schlüssel erhalten (Innenhof (1F))
+= Kreuz-Schlüssel erhalten: Innenhof (1F)
 
 Club door to 1F Hallway unlocked
 = Kreuz-Tür aufgeschlossen: Flur (1F)
@@ -29075,7 +29075,7 @@ Command Melody
 = Command Melody
 
 Complimentary ID obtained
-= Gratis-Ausweis: erhalten
+= Gratis-Ausweis erhalten
 
 Controls
 = Controls
@@ -29096,10 +29096,10 @@ Deku Tree
 = Deku Tree
 
 Delivery Bag
-= Delivery Bag
+= Liefertasche
 
 Diamond Key to 3F Balcony obtained
-= Karo-Schlüssel erhalten (Balkon (3F))
+= Karo-Schlüssel erhalten: Balkon (3F)
 
 Diamond Steppe Island
 = Diamond Steppe Island
@@ -29150,7 +29150,7 @@ Door to 2F West Hallway unlocked
 = Tür aufgeschlossen: Westflur (2F)
 
 Door to 3F Clockwork Room unlocked
-= Tür aufgeschlossen: Uhrwerkzimmer (3F)
+= Tür aufgeschlossen: Aufziehzimmer (3F)
 
 Door to 3F East Hallway unlocked
 = Tür aufgeschlossen: Ostflur (3F)
@@ -29384,13 +29384,13 @@ Figurines
 = Figuren
 
 Fill-Up Coupon obtained
-= Auffüll-Gutschein: erhalten
+= Auffüll-Gutschein erhalten
 
 Fire Element Medal
 = Fire Element Medal
 
 Fire Element Medal obtained
-= Medaille des Feuerelements: erhalten
+= Medaille des Feuerelements erhalten
 
 Fire Mountain
 = Fire Mountain
@@ -29492,7 +29492,7 @@ Given by the dirty Pianta at the top of the wall
 = Vom schmutzigen Pianta oben auf der Mauer
 
 Goddess Tingle Statue obtained
-= Göttin-Tingle-Statue: erhalten
+= Göttin-Tingle-Statue erhalten
 
 Gohdan, The Great Arbiter
 = Gohdan, The Great Arbiter
@@ -29537,7 +29537,7 @@ Green Jewels
 = Green Jewels
 
 Green Rupee obtained
-= Grüner Rubin: erhalten
+= Grüner Rubin erhalten
 
 GumBoo
 = GumBoo
@@ -29555,19 +29555,19 @@ Heart Container
 = Heart Container
 
 Heart Key to 1F Hallway obtained
-= Herz-Schlüssel erhalten (Flur (1F))
+= Herz-Schlüssel erhalten: Flur (1F)
 
 Heart Piece Location
 = Heart Piece Location
 
 Heart Piece obtained
-= Herzteil: erhalten
+= Herzteil erhalten
 
 Heart door to 1F Hallway unlocked
-= Herztür aufgeschlossen: Flur (1F)
+= Herz-Tür aufgeschlossen: Flur (1F)
 
 Heart door to 1F Hallway unsealed
-= Herztür entsiegelt: Flur (1F)
+= Herz-Tür entsiegelt: Flur (1F)
 
 Hero's Bow
 = Hero's Bow
@@ -29615,13 +29615,13 @@ Hurricane Spin
 = Hurricane Spin
 
 IN-credible Chart obtained
-= IN-credible-Karte: erhalten
+= IN-credible-Karte erhalten
 
 Ice Element Medal
 = Ice Element Medal
 
 Ice Element Medal obtained
-= Medaille des Eiselements: erhalten
+= Medaille des Eiselements erhalten
 
 Ilari
 = Ilari
@@ -29999,7 +29999,7 @@ Key to 3F Balcony obtained
 = Schlüssel erhalten: Balkon (3F)
 
 Key to 3F Clockwork Room obtained
-= Schlüssel erhalten: Uhrwerkzimmer (3F)
+= Schlüssel erhalten: Aufziehzimmer (3F)
 
 Key to 3F Safari Room obtained
 = Schlüssel erhalten: Safarizimmer (3F)
@@ -30449,31 +30449,31 @@ Mario's Glove
 = Mario's Glove
 
 Mario's Glove obtained
-= Marios Handschuh: erhalten
+= Marios Handschuh erhalten
 
 Mario's Hat
 = Mario's Hat
 
 Mario's Hat obtained
-= Marios Mütze: erhalten
+= Marios Mütze erhalten
 
 Mario's Letter
 = Mario's Letter
 
 Mario's Letter obtained
-= Marios Brief: erhalten
+= Marios Brief erhalten
 
 Mario's Shoe
 = Mario's Shoe
 
 Mario's Shoe obtained
-= Marios Schuh: erhalten
+= Marios Schuh erhalten
 
 Mario's Star
 = Mario's Star
 
 Mario's Star obtained
-= Marios Stern: erhalten
+= Marios Stern erhalten
 
 Max health (quarter hearts; the lowest two bits count heart pieces)
 = Max. Gesundheit (Viertelherzen; die untersten zwei Bits zählen Herzteile)
@@ -30716,7 +30716,7 @@ Red Jewels
 = Red Jewels
 
 Red Rupee obtained
-= Roter Rubin: erhalten
+= Roter Rubin erhalten
 
 River freezed
 = Fluss gefroren
@@ -30857,7 +30857,7 @@ Slot 1: Dungeons: Wind Temple: Items
 = Speicherplatz 1: Dungeons: Wind Temple: Gegenstände
 
 Slot 1: Events: Big Octos
-= Speicherplatz 1: Ereignisse: Big Octos
+= Speicherplatz 1: Ereignisse: Riesenkraken
 
 Slot 1: Events: Bottles
 = Speicherplatz 1: Ereignisse: Flaschen
@@ -30923,7 +30923,7 @@ Slot 1: Events: Windfall Island Decorations: Squid-Hunt Building
 = Speicherplatz 1: Ereignisse: Windfall Island Decorations: Squid-Hunt Building
 
 Slot 1: Events: Withering Trees
-= Speicherplatz 1: Ereignisse: Withering Trees
+= Speicherplatz 1: Ereignisse: Welkende Bäume
 
 Slot 1: Figurines: Bosses
 = Speicherplatz 1: Figuren: Bosse
@@ -30950,16 +30950,16 @@ Slot 1: Gallery
 = Speicherplatz 1: Galerie
 
 Slot 1: General: Boos: Captured
-= Speicherplatz 1: Allgemein: Boos: Gefangen
+= Speicherplatz 1: Allgemein: Buu Huus: Gefangen
 
 Slot 1: General: Boos: Seen
-= Speicherplatz 1: Allgemein: Boos: Gesehen
+= Speicherplatz 1: Allgemein: Buu Huus: Gesehen
 
 Slot 1: General: General
 = Speicherplatz 1: Allgemein: Allgemein
 
 Slot 1: General: General: Mario's Items
-= Speicherplatz 1: Allgemein: Allgemein: Mario's Items
+= Speicherplatz 1: Allgemein: Allgemein: Marios Gegenstände
 
 Slot 1: General: General: Medals
 = Speicherplatz 1: Allgemein: Allgemein: Medaillen
@@ -30992,10 +30992,10 @@ Slot 1: Inventory: Bags: Bait Bag: 8
 = Speicherplatz 1: Inventar: Beutel: Bait Bag: 8
 
 Slot 1: Inventory: Bags: Delivery Bag
-= Speicherplatz 1: Inventar: Beutel: Delivery Bag
+= Speicherplatz 1: Inventar: Beutel: Liefertasche
 
 Slot 1: Inventory: Bags: Spoils Bag
-= Speicherplatz 1: Inventar: Beutel: Spoils Bag
+= Speicherplatz 1: Inventar: Beutel: Beutetasche
 
 Slot 1: Inventory: Equipment
 = Speicherplatz 1: Inventar: Ausrüstung
@@ -31016,370 +31016,370 @@ Slot 1: Inventory: Quest Items: Triforce Shards
 = Speicherplatz 1: Inventar: Questgegenstände: Triforce Shards
 
 Slot 1: Mansion: 1F Ball Room: Events
-= Speicherplatz 1: Villa: 1F Ball Room: Ereignisse
+= Speicherplatz 1: Villa: Ballsaal (1F): Ereignisse
 
 Slot 1: Mansion: 1F Ball Room: Money
-= Speicherplatz 1: Villa: 1F Ball Room: Money
+= Speicherplatz 1: Villa: Ballsaal (1F): Geld
 
 Slot 1: Mansion: 1F Ball Room: The Floating Whirlindas
-= Speicherplatz 1: Villa: 1F Ball Room: The Floating Whirlindas
+= Speicherplatz 1: Villa: Ballsaal (1F): The Floating Whirlindas
 
 Slot 1: Mansion: 1F Bathroom: Events
-= Speicherplatz 1: Villa: 1F Bathroom: Ereignisse
+= Speicherplatz 1: Villa: Badezimmer (1F): Ereignisse
 
 Slot 1: Mansion: 1F Billiards Room: Events
-= Speicherplatz 1: Villa: 1F Billiards Room: Ereignisse
+= Speicherplatz 1: Villa: Billardzimmer (1F): Ereignisse
 
 Slot 1: Mansion: 1F Billiards Room: Money
-= Speicherplatz 1: Villa: 1F Billiards Room: Money
+= Speicherplatz 1: Villa: Billardzimmer (1F): Geld
 
 Slot 1: Mansion: 1F Billiards Room: Slim Bankshot
-= Speicherplatz 1: Villa: 1F Billiards Room: Slim Bankshot
+= Speicherplatz 1: Villa: Billardzimmer (1F): Slim Bankshot
 
 Slot 1: Mansion: 1F Boneyard: Events
-= Speicherplatz 1: Villa: 1F Boneyard: Ereignisse
+= Speicherplatz 1: Villa: Knochenhof (1F): Ereignisse
 
 Slot 1: Mansion: 1F Boneyard: Spooky
-= Speicherplatz 1: Villa: 1F Boneyard: Spooky
+= Speicherplatz 1: Villa: Knochenhof (1F): Spooky
 
 Slot 1: Mansion: 1F Butler's Room: Events
-= Speicherplatz 1: Villa: 1F Butler's Room: Ereignisse
+= Speicherplatz 1: Villa: Zimmer des Butlers (1F): Ereignisse
 
 Slot 1: Mansion: 1F Butler's Room: Money
-= Speicherplatz 1: Villa: 1F Butler's Room: Money
+= Speicherplatz 1: Villa: Zimmer des Butlers (1F): Geld
 
 Slot 1: Mansion: 1F Butler's Room: Shivers
-= Speicherplatz 1: Villa: 1F Butler's Room: Shivers
+= Speicherplatz 1: Villa: Zimmer des Butlers (1F): Shivers
 
 Slot 1: Mansion: 1F Conservatory: Events
-= Speicherplatz 1: Villa: 1F Conservatory: Ereignisse
+= Speicherplatz 1: Villa: Wintergarten (1F): Ereignisse
 
 Slot 1: Mansion: 1F Conservatory: Melody Pianissima
-= Speicherplatz 1: Villa: 1F Conservatory: Melody Pianissima
+= Speicherplatz 1: Villa: Wintergarten (1F): Melody Pianissima
 
 Slot 1: Mansion: 1F Conservatory: Money
-= Speicherplatz 1: Villa: 1F Conservatory: Money
+= Speicherplatz 1: Villa: Wintergarten (1F): Geld
 
 Slot 1: Mansion: 1F Courtyard: Events
-= Speicherplatz 1: Villa: 1F Courtyard: Ereignisse
+= Speicherplatz 1: Villa: Innenhof (1F): Ereignisse
 
 Slot 1: Mansion: 1F Courtyard: Money
-= Speicherplatz 1: Villa: 1F Courtyard: Money
+= Speicherplatz 1: Villa: Innenhof (1F): Geld
 
 Slot 1: Mansion: 1F Dining Room: Events
-= Speicherplatz 1: Villa: 1F Dining Room: Ereignisse
+= Speicherplatz 1: Villa: Esszimmer (1F): Ereignisse
 
 Slot 1: Mansion: 1F Dining Room: Money
-= Speicherplatz 1: Villa: 1F Dining Room: Money
+= Speicherplatz 1: Villa: Esszimmer (1F): Geld
 
 Slot 1: Mansion: 1F Dining Room: Mr. Luggs
-= Speicherplatz 1: Villa: 1F Dining Room: Mr. Luggs
+= Speicherplatz 1: Villa: Esszimmer (1F): Mr. Luggs
 
 Slot 1: Mansion: 1F Fortune-teller's Room: Events
-= Speicherplatz 1: Villa: 1F Fortune-teller's Room: Ereignisse
+= Speicherplatz 1: Villa: Zimmer der Wahrsagerin (1F): Ereignisse
 
 Slot 1: Mansion: 1F Fortune-teller's Room: Madame Clairvoya
-= Speicherplatz 1: Villa: 1F Fortune-teller's Room: Madame Clairvoya
+= Speicherplatz 1: Villa: Zimmer der Wahrsagerin (1F): Madame Clairvoya
 
 Slot 1: Mansion: 1F Fortune-teller's Room: Money
-= Speicherplatz 1: Villa: 1F Fortune-teller's Room: Money
+= Speicherplatz 1: Villa: Zimmer der Wahrsagerin (1F): Geld
 
 Slot 1: Mansion: 1F Foyer: Events
-= Speicherplatz 1: Villa: 1F Foyer: Ereignisse
+= Speicherplatz 1: Villa: Foyer (1F): Ereignisse
 
 Slot 1: Mansion: 1F Foyer: Money
-= Speicherplatz 1: Villa: 1F Foyer: Money
+= Speicherplatz 1: Villa: Foyer (1F): Geld
 
 Slot 1: Mansion: 1F Graveyard: Events
-= Speicherplatz 1: Villa: 1F Graveyard: Ereignisse
+= Speicherplatz 1: Villa: Friedhof (1F): Ereignisse
 
 Slot 1: Mansion: 1F Graveyard: Money
-= Speicherplatz 1: Villa: 1F Graveyard: Money
+= Speicherplatz 1: Villa: Friedhof (1F): Geld
 
 Slot 1: Mansion: 1F Hallway: Money
-= Speicherplatz 1: Villa: 1F Hallway: Money
+= Speicherplatz 1: Villa: Flur (1F): Geld
 
 Slot 1: Mansion: 1F Hidden Room: Events
-= Speicherplatz 1: Villa: 1F Hidden Room: Ereignisse
+= Speicherplatz 1: Villa: Verborgenes Zimmer (1F): Ereignisse
 
 Slot 1: Mansion: 1F Hidden Room: Money
-= Speicherplatz 1: Villa: 1F Hidden Room: Money
+= Speicherplatz 1: Villa: Verborgenes Zimmer (1F): Geld
 
 Slot 1: Mansion: 1F Kitchen: Events
-= Speicherplatz 1: Villa: 1F Kitchen: Ereignisse
+= Speicherplatz 1: Villa: Küche (1F): Ereignisse
 
 Slot 1: Mansion: 1F Kitchen: Money
-= Speicherplatz 1: Villa: 1F Kitchen: Money
+= Speicherplatz 1: Villa: Küche (1F): Geld
 
 Slot 1: Mansion: 1F Laundry Room: Events
-= Speicherplatz 1: Villa: 1F Laundry Room: Ereignisse
+= Speicherplatz 1: Villa: Waschküche (1F): Ereignisse
 
 Slot 1: Mansion: 1F Laundry Room: Money
-= Speicherplatz 1: Villa: 1F Laundry Room: Money
+= Speicherplatz 1: Villa: Waschküche (1F): Geld
 
 Slot 1: Mansion: 1F Mirror Room: Events
-= Speicherplatz 1: Villa: 1F Mirror Room: Ereignisse
+= Speicherplatz 1: Villa: Spiegelzimmer (1F): Ereignisse
 
 Slot 1: Mansion: 1F Projection Room: Events
-= Speicherplatz 1: Villa: 1F Projection Room: Ereignisse
+= Speicherplatz 1: Villa: Vorführraum (1F): Ereignisse
 
 Slot 1: Mansion: 1F Projection Room: Money
-= Speicherplatz 1: Villa: 1F Projection Room: Money
+= Speicherplatz 1: Villa: Vorführraum (1F): Geld
 
 Slot 1: Mansion: 1F Rec Room: Biff Atlas
-= Speicherplatz 1: Villa: 1F Rec Room: Biff Atlas
+= Speicherplatz 1: Villa: Freizeitraum (1F): Biff Atlas
 
 Slot 1: Mansion: 1F Rec Room: Events
-= Speicherplatz 1: Villa: 1F Rec Room: Ereignisse
+= Speicherplatz 1: Villa: Freizeitraum (1F): Ereignisse
 
 Slot 1: Mansion: 1F Rec Room: Money
-= Speicherplatz 1: Villa: 1F Rec Room: Money
+= Speicherplatz 1: Villa: Freizeitraum (1F): Geld
 
 Slot 1: Mansion: 1F Stairs to 2F: Events
-= Speicherplatz 1: Villa: 1F Stairs to 2F: Ereignisse
+= Speicherplatz 1: Villa: Treppe zum 2F (1F): Ereignisse
 
 Slot 1: Mansion: 1F Storage Room: Events
-= Speicherplatz 1: Villa: 1F Storage Room: Ereignisse
+= Speicherplatz 1: Villa: Lagerraum (1F): Ereignisse
 
 Slot 1: Mansion: 1F Storage Room: Money
-= Speicherplatz 1: Villa: 1F Storage Room: Money
+= Speicherplatz 1: Villa: Lagerraum (1F): Geld
 
 Slot 1: Mansion: 1F Washroom: Events
-= Speicherplatz 1: Villa: 1F Washroom: Ereignisse
+= Speicherplatz 1: Villa: Toilette (1F): Ereignisse
 
 Slot 1: Mansion: 1F Washroom: Money
-= Speicherplatz 1: Villa: 1F Washroom: Money
+= Speicherplatz 1: Villa: Toilette (1F): Geld
 
 Slot 1: Mansion: 2F Anteroom: Events
-= Speicherplatz 1: Villa: 2F Anteroom: Ereignisse
+= Speicherplatz 1: Villa: Vorzimmer (2F): Ereignisse
 
 Slot 1: Mansion: 2F Anteroom: Money
-= Speicherplatz 1: Villa: 2F Anteroom: Money
+= Speicherplatz 1: Villa: Vorzimmer (2F): Geld
 
 Slot 1: Mansion: 2F Astral Hall: Events
-= Speicherplatz 1: Villa: 2F Astral Hall: Ereignisse
+= Speicherplatz 1: Villa: Astralhalle (2F): Ereignisse
 
 Slot 1: Mansion: 2F Astral Hall: Money
-= Speicherplatz 1: Villa: 2F Astral Hall: Money
+= Speicherplatz 1: Villa: Astralhalle (2F): Geld
 
 Slot 1: Mansion: 2F Balcony: Events
-= Speicherplatz 1: Villa: 2F Balcony: Ereignisse
+= Speicherplatz 1: Villa: Balkon (2F): Ereignisse
 
 Slot 1: Mansion: 2F Balcony: Money
-= Speicherplatz 1: Villa: 2F Balcony: Money
+= Speicherplatz 1: Villa: Balkon (2F): Geld
 
 Slot 1: Mansion: 2F Bathroom: Events
-= Speicherplatz 1: Villa: 2F Bathroom: Ereignisse
+= Speicherplatz 1: Villa: Badezimmer (2F): Ereignisse
 
 Slot 1: Mansion: 2F Bathroom: Miss Petunia
-= Speicherplatz 1: Villa: 2F Bathroom: Miss Petunia
+= Speicherplatz 1: Villa: Badezimmer (2F): Miss Petunia
 
 Slot 1: Mansion: 2F Foyer: Events
-= Speicherplatz 1: Villa: 2F Foyer: Ereignisse
+= Speicherplatz 1: Villa: Foyer (2F): Ereignisse
 
 Slot 1: Mansion: 2F Foyer: Money
-= Speicherplatz 1: Villa: 2F Foyer: Money
+= Speicherplatz 1: Villa: Foyer (2F): Geld
 
 Slot 1: Mansion: 2F Guest Room: Events
-= Speicherplatz 1: Villa: 2F Guest Room: Ereignisse
+= Speicherplatz 1: Villa: Gästezimmer (2F): Ereignisse
 
 Slot 1: Mansion: 2F Guest Room: Money
-= Speicherplatz 1: Villa: 2F Guest Room: Money
+= Speicherplatz 1: Villa: Gästezimmer (2F): Geld
 
 Slot 1: Mansion: 2F Guest Room: Sue Pea
-= Speicherplatz 1: Villa: 2F Guest Room: Sue Pea
+= Speicherplatz 1: Villa: Gästezimmer (2F): Sue Pea
 
 Slot 1: Mansion: 2F Hallway: Money
-= Speicherplatz 1: Villa: 2F Hallway: Money
+= Speicherplatz 1: Villa: Flur (2F): Geld
 
 Slot 1: Mansion: 2F Master Bedroom: Lydia
-= Speicherplatz 1: Villa: 2F Master Bedroom: Lydia
+= Speicherplatz 1: Villa: Elternschlafzimmer (2F): Lydia
 
 Slot 1: Mansion: 2F Master Bedroom: Money
-= Speicherplatz 1: Villa: 2F Master Bedroom: Money
+= Speicherplatz 1: Villa: Elternschlafzimmer (2F): Geld
 
 Slot 1: Mansion: 2F Nana's Room: Events
-= Speicherplatz 1: Villa: 2F Nana's Room: Ereignisse
+= Speicherplatz 1: Villa: Nanas Zimmer (2F): Ereignisse
 
 Slot 1: Mansion: 2F Nana's Room: Money
-= Speicherplatz 1: Villa: 2F Nana's Room: Money
+= Speicherplatz 1: Villa: Nanas Zimmer (2F): Geld
 
 Slot 1: Mansion: 2F Nana's Room: Nana
-= Speicherplatz 1: Villa: 2F Nana's Room: Nana
+= Speicherplatz 1: Villa: Nanas Zimmer (2F): Nana
 
 Slot 1: Mansion: 2F Nursery: Events
-= Speicherplatz 1: Villa: 2F Nursery: Ereignisse
+= Speicherplatz 1: Villa: Kinderzimmer (2F): Ereignisse
 
 Slot 1: Mansion: 2F Nursery: Money
-= Speicherplatz 1: Villa: 2F Nursery: Money
+= Speicherplatz 1: Villa: Kinderzimmer (2F): Geld
 
 Slot 1: Mansion: 2F Observatory: Events
-= Speicherplatz 1: Villa: 2F Observatory: Ereignisse
+= Speicherplatz 1: Villa: Observatorium (2F): Ereignisse
 
 Slot 1: Mansion: 2F Observatory: Money
-= Speicherplatz 1: Villa: 2F Observatory: Money
+= Speicherplatz 1: Villa: Observatorium (2F): Geld
 
 Slot 1: Mansion: 2F Parlor: Events
-= Speicherplatz 1: Villa: 2F Parlor: Ereignisse
+= Speicherplatz 1: Villa: Salon (2F): Ereignisse
 
 Slot 1: Mansion: 2F Parlor: Money
-= Speicherplatz 1: Villa: 2F Parlor: Money
+= Speicherplatz 1: Villa: Salon (2F): Geld
 
 Slot 1: Mansion: 2F Sealed Room: Events
-= Speicherplatz 1: Villa: 2F Sealed Room: Ereignisse
+= Speicherplatz 1: Villa: Versiegeltes Zimmer (2F): Ereignisse
 
 Slot 1: Mansion: 2F Sealed Room: Money
-= Speicherplatz 1: Villa: 2F Sealed Room: Money
+= Speicherplatz 1: Villa: Versiegeltes Zimmer (2F): Geld
 
 Slot 1: Mansion: 2F Sitting Room: Events
-= Speicherplatz 1: Villa: 2F Sitting Room: Ereignisse
+= Speicherplatz 1: Villa: Wohnzimmer (2F): Ereignisse
 
 Slot 1: Mansion: 2F Sitting Room: Money
-= Speicherplatz 1: Villa: 2F Sitting Room: Money
+= Speicherplatz 1: Villa: Wohnzimmer (2F): Geld
 
 Slot 1: Mansion: 2F Stairs to 1F: Events
-= Speicherplatz 1: Villa: 2F Stairs to 1F: Ereignisse
+= Speicherplatz 1: Villa: Treppe zum 1F (2F): Ereignisse
 
 Slot 1: Mansion: 2F Stairs to 1F: Money
-= Speicherplatz 1: Villa: 2F Stairs to 1F: Money
+= Speicherplatz 1: Villa: Treppe zum 1F (2F): Geld
 
 Slot 1: Mansion: 2F Study: Events
-= Speicherplatz 1: Villa: 2F Study: Ereignisse
+= Speicherplatz 1: Villa: Arbeitszimmer (2F): Ereignisse
 
 Slot 1: Mansion: 2F Study: Money
-= Speicherplatz 1: Villa: 2F Study: Money
+= Speicherplatz 1: Villa: Arbeitszimmer (2F): Geld
 
 Slot 1: Mansion: 2F Study: Neville
-= Speicherplatz 1: Villa: 2F Study: Neville
+= Speicherplatz 1: Villa: Arbeitszimmer (2F): Neville
 
 Slot 1: Mansion: 2F Tea Room: Events
-= Speicherplatz 1: Villa: 2F Tea Room: Ereignisse
+= Speicherplatz 1: Villa: Teezimmer (2F): Ereignisse
 
 Slot 1: Mansion: 2F Tea Room: Money
-= Speicherplatz 1: Villa: 2F Tea Room: Money
+= Speicherplatz 1: Villa: Teezimmer (2F): Geld
 
 Slot 1: Mansion: 2F The Twins' Room: Events
-= Speicherplatz 1: Villa: 2F The Twins' Room: Ereignisse
+= Speicherplatz 1: Villa: Zimmer der Zwillinge (2F): Ereignisse
 
 Slot 1: Mansion: 2F The Twins' Room: Henry and Orville
-= Speicherplatz 1: Villa: 2F The Twins' Room: Henry and Orville
+= Speicherplatz 1: Villa: Zimmer der Zwillinge (2F): Henry and Orville
 
 Slot 1: Mansion: 2F The Twins' Room: Money
-= Speicherplatz 1: Villa: 2F The Twins' Room: Money
+= Speicherplatz 1: Villa: Zimmer der Zwillinge (2F): Geld
 
 Slot 1: Mansion: 2F Wardrobe Room: Events
-= Speicherplatz 1: Villa: 2F Wardrobe Room: Ereignisse
+= Speicherplatz 1: Villa: Ankleidezimmer (2F): Ereignisse
 
 Slot 1: Mansion: 2F Wardrobe Room: Money
-= Speicherplatz 1: Villa: 2F Wardrobe Room: Money
+= Speicherplatz 1: Villa: Ankleidezimmer (2F): Geld
 
 Slot 1: Mansion: 2F Wardrobe Room: Uncle Grimmly
-= Speicherplatz 1: Villa: 2F Wardrobe Room: Uncle Grimmly
+= Speicherplatz 1: Villa: Ankleidezimmer (2F): Uncle Grimmly
 
 Slot 1: Mansion: 2F Washroom: Events
-= Speicherplatz 1: Villa: 2F Washroom: Ereignisse
+= Speicherplatz 1: Villa: Toilette (2F): Ereignisse
 
 Slot 1: Mansion: 2F Washroom: Money
-= Speicherplatz 1: Villa: 2F Washroom: Money
+= Speicherplatz 1: Villa: Toilette (2F): Geld
 
 Slot 1: Mansion: 2F West Hallway: Events
-= Speicherplatz 1: Villa: 2F West Hallway: Ereignisse
+= Speicherplatz 1: Villa: Westflur (2F): Ereignisse
 
 Slot 1: Mansion: 2F West Hallway: Money
-= Speicherplatz 1: Villa: 2F West Hallway: Money
+= Speicherplatz 1: Villa: Westflur (2F): Geld
 
 Slot 1: Mansion: 3F Armory: Events
-= Speicherplatz 1: Villa: 3F Armory: Ereignisse
+= Speicherplatz 1: Villa: Rüstkammer (3F): Ereignisse
 
 Slot 1: Mansion: 3F Armory: Money
-= Speicherplatz 1: Villa: 3F Armory: Money
+= Speicherplatz 1: Villa: Rüstkammer (3F): Geld
 
 Slot 1: Mansion: 3F Balcony: Events
-= Speicherplatz 1: Villa: 3F Balcony: Ereignisse
+= Speicherplatz 1: Villa: Balkon (3F): Ereignisse
 
 Slot 1: Mansion: 3F Balcony: Money
-= Speicherplatz 1: Villa: 3F Balcony: Money
+= Speicherplatz 1: Villa: Balkon (3F): Geld
 
 Slot 1: Mansion: 3F Ceramics Studio: Events
-= Speicherplatz 1: Villa: 3F Ceramics Studio: Ereignisse
+= Speicherplatz 1: Villa: Keramikatelier (3F): Ereignisse
 
 Slot 1: Mansion: 3F Ceramics Studio: Money
-= Speicherplatz 1: Villa: 3F Ceramics Studio: Money
+= Speicherplatz 1: Villa: Keramikatelier (3F): Geld
 
 Slot 1: Mansion: 3F Clockwork Room: Clockwork Soldiers
-= Speicherplatz 1: Villa: 3F Clockwork Room: Clockwork Soldiers
+= Speicherplatz 1: Villa: Aufziehzimmer (3F): Aufzieh-Soldaten
 
 Slot 1: Mansion: 3F Clockwork Room: Events
-= Speicherplatz 1: Villa: 3F Clockwork Room: Ereignisse
+= Speicherplatz 1: Villa: Aufziehzimmer (3F): Ereignisse
 
 Slot 1: Mansion: 3F Clockwork Room: Money
-= Speicherplatz 1: Villa: 3F Clockwork Room: Money
+= Speicherplatz 1: Villa: Aufziehzimmer (3F): Geld
 
 Slot 1: Mansion: 3F Safari Room: Events
-= Speicherplatz 1: Villa: 3F Safari Room: Ereignisse
+= Speicherplatz 1: Villa: Safarizimmer (3F): Ereignisse
 
 Slot 1: Mansion: 3F Safari Room: Money
-= Speicherplatz 1: Villa: 3F Safari Room: Money
+= Speicherplatz 1: Villa: Safarizimmer (3F): Geld
 
 Slot 1: Mansion: 3F Stairs to 2F: Events
-= Speicherplatz 1: Villa: 3F Stairs to 2F: Ereignisse
+= Speicherplatz 1: Villa: Treppe zum 2F (3F): Ereignisse
 
 Slot 1: Mansion: 3F Telephone Room: Events
-= Speicherplatz 1: Villa: 3F Telephone Room: Ereignisse
+= Speicherplatz 1: Villa: Telefonzimmer (3F): Ereignisse
 
 Slot 1: Mansion: 3F Telephone Room: Money
-= Speicherplatz 1: Villa: 3F Telephone Room: Money
+= Speicherplatz 1: Villa: Telefonzimmer (3F): Geld
 
 Slot 1: Mansion: 3F The Artist's Studio: Events
-= Speicherplatz 1: Villa: 3F The Artist's Studio: Ereignisse
+= Speicherplatz 1: Villa: Atelier des Künstlers (3F): Ereignisse
 
 Slot 1: Mansion: 3F The Artist's Studio: Vincent Van Gore
-= Speicherplatz 1: Villa: 3F The Artist's Studio: Vincent Van Gore
+= Speicherplatz 1: Villa: Atelier des Künstlers (3F): Vincent Van Gore
 
 Slot 1: Mansion: BF Bottom of the Well: Events
-= Speicherplatz 1: Villa: BF Bottom of the Well: Ereignisse
+= Speicherplatz 1: Villa: Grund des Brunnens (BF): Ereignisse
 
 Slot 1: Mansion: BF Breaker Room: Events
-= Speicherplatz 1: Villa: BF Breaker Room: Ereignisse
+= Speicherplatz 1: Villa: Sicherungsraum (BF): Ereignisse
 
 Slot 1: Mansion: BF Breaker Room: Money
-= Speicherplatz 1: Villa: BF Breaker Room: Money
+= Speicherplatz 1: Villa: Sicherungsraum (BF): Geld
 
 Slot 1: Mansion: BF Cellar: Events
-= Speicherplatz 1: Villa: BF Cellar: Ereignisse
+= Speicherplatz 1: Villa: Keller (BF): Ereignisse
 
 Slot 1: Mansion: BF Cellar: Money
-= Speicherplatz 1: Villa: BF Cellar: Money
+= Speicherplatz 1: Villa: Keller (BF): Geld
 
 Slot 1: Mansion: BF Cold Storage: Events
-= Speicherplatz 1: Villa: BF Cold Storage: Ereignisse
+= Speicherplatz 1: Villa: Kühlraum (BF): Ereignisse
 
 Slot 1: Mansion: BF Cold Storage: Sir Weston
-= Speicherplatz 1: Villa: BF Cold Storage: Sir Weston
+= Speicherplatz 1: Villa: Kühlraum (BF): Sir Weston
 
 Slot 1: Mansion: BF North Hallway: Events
-= Speicherplatz 1: Villa: BF North Hallway: Ereignisse
+= Speicherplatz 1: Villa: Nordflur (BF): Ereignisse
 
 Slot 1: Mansion: BF Pipe Room: Events
-= Speicherplatz 1: Villa: BF Pipe Room: Ereignisse
+= Speicherplatz 1: Villa: Rohrraum (BF): Ereignisse
 
 Slot 1: Mansion: BF Pipe Room: Money
-= Speicherplatz 1: Villa: BF Pipe Room: Money
+= Speicherplatz 1: Villa: Rohrraum (BF): Geld
 
 Slot 1: Mansion: BF Secret Altar: Events
-= Speicherplatz 1: Villa: BF Secret Altar: Ereignisse
+= Speicherplatz 1: Villa: Geheimer Altar (BF): Ereignisse
 
 Slot 1: Mansion: BF Secret Altar: Money
-= Speicherplatz 1: Villa: BF Secret Altar: Money
+= Speicherplatz 1: Villa: Geheimer Altar (BF): Geld
 
 Slot 1: Mansion: BF Stairs to 1F: Events
-= Speicherplatz 1: Villa: BF Stairs to 1F: Ereignisse
+= Speicherplatz 1: Villa: Treppe zum 1F (BF): Ereignisse
 
 Slot 1: Mansion: BF Stairs to 1F: Money
-= Speicherplatz 1: Villa: BF Stairs to 1F: Money
+= Speicherplatz 1: Villa: Treppe zum 1F (BF): Geld
 
 Slot 1: Mansion: Roof: Events
-= Speicherplatz 1: Villa: Roof: Ereignisse
+= Speicherplatz 1: Villa: Dach: Ereignisse
 
 Slot 2: Dungeons: Dragon Roost Cavern
 = Speicherplatz 2: Dungeons: Dragon Roost Cavern
@@ -31415,7 +31415,7 @@ Slot 2: Dungeons: Wind Temple: Items
 = Speicherplatz 2: Dungeons: Wind Temple: Gegenstände
 
 Slot 2: Events: Big Octos
-= Speicherplatz 2: Ereignisse: Big Octos
+= Speicherplatz 2: Ereignisse: Riesenkraken
 
 Slot 2: Events: Bottles
 = Speicherplatz 2: Ereignisse: Flaschen
@@ -31481,7 +31481,7 @@ Slot 2: Events: Windfall Island Decorations: Squid-Hunt Building
 = Speicherplatz 2: Ereignisse: Windfall Island Decorations: Squid-Hunt Building
 
 Slot 2: Events: Withering Trees
-= Speicherplatz 2: Ereignisse: Withering Trees
+= Speicherplatz 2: Ereignisse: Welkende Bäume
 
 Slot 2: Figurines: Bosses
 = Speicherplatz 2: Figuren: Bosse
@@ -31508,16 +31508,16 @@ Slot 2: Gallery
 = Speicherplatz 2: Galerie
 
 Slot 2: General: Boos: Captured
-= Speicherplatz 2: Allgemein: Boos: Gefangen
+= Speicherplatz 2: Allgemein: Buu Huus: Gefangen
 
 Slot 2: General: Boos: Seen
-= Speicherplatz 2: Allgemein: Boos: Gesehen
+= Speicherplatz 2: Allgemein: Buu Huus: Gesehen
 
 Slot 2: General: General
 = Speicherplatz 2: Allgemein: Allgemein
 
 Slot 2: General: General: Mario's Items
-= Speicherplatz 2: Allgemein: Allgemein: Mario's Items
+= Speicherplatz 2: Allgemein: Allgemein: Marios Gegenstände
 
 Slot 2: General: General: Medals
 = Speicherplatz 2: Allgemein: Allgemein: Medaillen
@@ -31550,10 +31550,10 @@ Slot 2: Inventory: Bags: Bait Bag: 8
 = Speicherplatz 2: Inventar: Beutel: Bait Bag: 8
 
 Slot 2: Inventory: Bags: Delivery Bag
-= Speicherplatz 2: Inventar: Beutel: Delivery Bag
+= Speicherplatz 2: Inventar: Beutel: Liefertasche
 
 Slot 2: Inventory: Bags: Spoils Bag
-= Speicherplatz 2: Inventar: Beutel: Spoils Bag
+= Speicherplatz 2: Inventar: Beutel: Beutetasche
 
 Slot 2: Inventory: Equipment
 = Speicherplatz 2: Inventar: Ausrüstung
@@ -31574,370 +31574,370 @@ Slot 2: Inventory: Quest Items: Triforce Shards
 = Speicherplatz 2: Inventar: Questgegenstände: Triforce Shards
 
 Slot 2: Mansion: 1F Ball Room: Events
-= Speicherplatz 2: Villa: 1F Ball Room: Ereignisse
+= Speicherplatz 2: Villa: Ballsaal (1F): Ereignisse
 
 Slot 2: Mansion: 1F Ball Room: Money
-= Speicherplatz 2: Villa: 1F Ball Room: Money
+= Speicherplatz 2: Villa: Ballsaal (1F): Geld
 
 Slot 2: Mansion: 1F Ball Room: The Floating Whirlindas
-= Speicherplatz 2: Villa: 1F Ball Room: The Floating Whirlindas
+= Speicherplatz 2: Villa: Ballsaal (1F): The Floating Whirlindas
 
 Slot 2: Mansion: 1F Bathroom: Events
-= Speicherplatz 2: Villa: 1F Bathroom: Ereignisse
+= Speicherplatz 2: Villa: Badezimmer (1F): Ereignisse
 
 Slot 2: Mansion: 1F Billiards Room: Events
-= Speicherplatz 2: Villa: 1F Billiards Room: Ereignisse
+= Speicherplatz 2: Villa: Billardzimmer (1F): Ereignisse
 
 Slot 2: Mansion: 1F Billiards Room: Money
-= Speicherplatz 2: Villa: 1F Billiards Room: Money
+= Speicherplatz 2: Villa: Billardzimmer (1F): Geld
 
 Slot 2: Mansion: 1F Billiards Room: Slim Bankshot
-= Speicherplatz 2: Villa: 1F Billiards Room: Slim Bankshot
+= Speicherplatz 2: Villa: Billardzimmer (1F): Slim Bankshot
 
 Slot 2: Mansion: 1F Boneyard: Events
-= Speicherplatz 2: Villa: 1F Boneyard: Ereignisse
+= Speicherplatz 2: Villa: Knochenhof (1F): Ereignisse
 
 Slot 2: Mansion: 1F Boneyard: Spooky
-= Speicherplatz 2: Villa: 1F Boneyard: Spooky
+= Speicherplatz 2: Villa: Knochenhof (1F): Spooky
 
 Slot 2: Mansion: 1F Butler's Room: Events
-= Speicherplatz 2: Villa: 1F Butler's Room: Ereignisse
+= Speicherplatz 2: Villa: Zimmer des Butlers (1F): Ereignisse
 
 Slot 2: Mansion: 1F Butler's Room: Money
-= Speicherplatz 2: Villa: 1F Butler's Room: Money
+= Speicherplatz 2: Villa: Zimmer des Butlers (1F): Geld
 
 Slot 2: Mansion: 1F Butler's Room: Shivers
-= Speicherplatz 2: Villa: 1F Butler's Room: Shivers
+= Speicherplatz 2: Villa: Zimmer des Butlers (1F): Shivers
 
 Slot 2: Mansion: 1F Conservatory: Events
-= Speicherplatz 2: Villa: 1F Conservatory: Ereignisse
+= Speicherplatz 2: Villa: Wintergarten (1F): Ereignisse
 
 Slot 2: Mansion: 1F Conservatory: Melody Pianissima
-= Speicherplatz 2: Villa: 1F Conservatory: Melody Pianissima
+= Speicherplatz 2: Villa: Wintergarten (1F): Melody Pianissima
 
 Slot 2: Mansion: 1F Conservatory: Money
-= Speicherplatz 2: Villa: 1F Conservatory: Money
+= Speicherplatz 2: Villa: Wintergarten (1F): Geld
 
 Slot 2: Mansion: 1F Courtyard: Events
-= Speicherplatz 2: Villa: 1F Courtyard: Ereignisse
+= Speicherplatz 2: Villa: Innenhof (1F): Ereignisse
 
 Slot 2: Mansion: 1F Courtyard: Money
-= Speicherplatz 2: Villa: 1F Courtyard: Money
+= Speicherplatz 2: Villa: Innenhof (1F): Geld
 
 Slot 2: Mansion: 1F Dining Room: Events
-= Speicherplatz 2: Villa: 1F Dining Room: Ereignisse
+= Speicherplatz 2: Villa: Esszimmer (1F): Ereignisse
 
 Slot 2: Mansion: 1F Dining Room: Money
-= Speicherplatz 2: Villa: 1F Dining Room: Money
+= Speicherplatz 2: Villa: Esszimmer (1F): Geld
 
 Slot 2: Mansion: 1F Dining Room: Mr. Luggs
-= Speicherplatz 2: Villa: 1F Dining Room: Mr. Luggs
+= Speicherplatz 2: Villa: Esszimmer (1F): Mr. Luggs
 
 Slot 2: Mansion: 1F Fortune-teller's Room: Events
-= Speicherplatz 2: Villa: 1F Fortune-teller's Room: Ereignisse
+= Speicherplatz 2: Villa: Zimmer der Wahrsagerin (1F): Ereignisse
 
 Slot 2: Mansion: 1F Fortune-teller's Room: Madame Clairvoya
-= Speicherplatz 2: Villa: 1F Fortune-teller's Room: Madame Clairvoya
+= Speicherplatz 2: Villa: Zimmer der Wahrsagerin (1F): Madame Clairvoya
 
 Slot 2: Mansion: 1F Fortune-teller's Room: Money
-= Speicherplatz 2: Villa: 1F Fortune-teller's Room: Money
+= Speicherplatz 2: Villa: Zimmer der Wahrsagerin (1F): Geld
 
 Slot 2: Mansion: 1F Foyer: Events
-= Speicherplatz 2: Villa: 1F Foyer: Ereignisse
+= Speicherplatz 2: Villa: Foyer (1F): Ereignisse
 
 Slot 2: Mansion: 1F Foyer: Money
-= Speicherplatz 2: Villa: 1F Foyer: Money
+= Speicherplatz 2: Villa: Foyer (1F): Geld
 
 Slot 2: Mansion: 1F Graveyard: Events
-= Speicherplatz 2: Villa: 1F Graveyard: Ereignisse
+= Speicherplatz 2: Villa: Friedhof (1F): Ereignisse
 
 Slot 2: Mansion: 1F Graveyard: Money
-= Speicherplatz 2: Villa: 1F Graveyard: Money
+= Speicherplatz 2: Villa: Friedhof (1F): Geld
 
 Slot 2: Mansion: 1F Hallway: Money
-= Speicherplatz 2: Villa: 1F Hallway: Money
+= Speicherplatz 2: Villa: Flur (1F): Geld
 
 Slot 2: Mansion: 1F Hidden Room: Events
-= Speicherplatz 2: Villa: 1F Hidden Room: Ereignisse
+= Speicherplatz 2: Villa: Verborgenes Zimmer (1F): Ereignisse
 
 Slot 2: Mansion: 1F Hidden Room: Money
-= Speicherplatz 2: Villa: 1F Hidden Room: Money
+= Speicherplatz 2: Villa: Verborgenes Zimmer (1F): Geld
 
 Slot 2: Mansion: 1F Kitchen: Events
-= Speicherplatz 2: Villa: 1F Kitchen: Ereignisse
+= Speicherplatz 2: Villa: Küche (1F): Ereignisse
 
 Slot 2: Mansion: 1F Kitchen: Money
-= Speicherplatz 2: Villa: 1F Kitchen: Money
+= Speicherplatz 2: Villa: Küche (1F): Geld
 
 Slot 2: Mansion: 1F Laundry Room: Events
-= Speicherplatz 2: Villa: 1F Laundry Room: Ereignisse
+= Speicherplatz 2: Villa: Waschküche (1F): Ereignisse
 
 Slot 2: Mansion: 1F Laundry Room: Money
-= Speicherplatz 2: Villa: 1F Laundry Room: Money
+= Speicherplatz 2: Villa: Waschküche (1F): Geld
 
 Slot 2: Mansion: 1F Mirror Room: Events
-= Speicherplatz 2: Villa: 1F Mirror Room: Ereignisse
+= Speicherplatz 2: Villa: Spiegelzimmer (1F): Ereignisse
 
 Slot 2: Mansion: 1F Projection Room: Events
-= Speicherplatz 2: Villa: 1F Projection Room: Ereignisse
+= Speicherplatz 2: Villa: Vorführraum (1F): Ereignisse
 
 Slot 2: Mansion: 1F Projection Room: Money
-= Speicherplatz 2: Villa: 1F Projection Room: Money
+= Speicherplatz 2: Villa: Vorführraum (1F): Geld
 
 Slot 2: Mansion: 1F Rec Room: Biff Atlas
-= Speicherplatz 2: Villa: 1F Rec Room: Biff Atlas
+= Speicherplatz 2: Villa: Freizeitraum (1F): Biff Atlas
 
 Slot 2: Mansion: 1F Rec Room: Events
-= Speicherplatz 2: Villa: 1F Rec Room: Ereignisse
+= Speicherplatz 2: Villa: Freizeitraum (1F): Ereignisse
 
 Slot 2: Mansion: 1F Rec Room: Money
-= Speicherplatz 2: Villa: 1F Rec Room: Money
+= Speicherplatz 2: Villa: Freizeitraum (1F): Geld
 
 Slot 2: Mansion: 1F Stairs to 2F: Events
-= Speicherplatz 2: Villa: 1F Stairs to 2F: Ereignisse
+= Speicherplatz 2: Villa: Treppe zum 2F (1F): Ereignisse
 
 Slot 2: Mansion: 1F Storage Room: Events
-= Speicherplatz 2: Villa: 1F Storage Room: Ereignisse
+= Speicherplatz 2: Villa: Lagerraum (1F): Ereignisse
 
 Slot 2: Mansion: 1F Storage Room: Money
-= Speicherplatz 2: Villa: 1F Storage Room: Money
+= Speicherplatz 2: Villa: Lagerraum (1F): Geld
 
 Slot 2: Mansion: 1F Washroom: Events
-= Speicherplatz 2: Villa: 1F Washroom: Ereignisse
+= Speicherplatz 2: Villa: Toilette (1F): Ereignisse
 
 Slot 2: Mansion: 1F Washroom: Money
-= Speicherplatz 2: Villa: 1F Washroom: Money
+= Speicherplatz 2: Villa: Toilette (1F): Geld
 
 Slot 2: Mansion: 2F Anteroom: Events
-= Speicherplatz 2: Villa: 2F Anteroom: Ereignisse
+= Speicherplatz 2: Villa: Vorzimmer (2F): Ereignisse
 
 Slot 2: Mansion: 2F Anteroom: Money
-= Speicherplatz 2: Villa: 2F Anteroom: Money
+= Speicherplatz 2: Villa: Vorzimmer (2F): Geld
 
 Slot 2: Mansion: 2F Astral Hall: Events
-= Speicherplatz 2: Villa: 2F Astral Hall: Ereignisse
+= Speicherplatz 2: Villa: Astralhalle (2F): Ereignisse
 
 Slot 2: Mansion: 2F Astral Hall: Money
-= Speicherplatz 2: Villa: 2F Astral Hall: Money
+= Speicherplatz 2: Villa: Astralhalle (2F): Geld
 
 Slot 2: Mansion: 2F Balcony: Events
-= Speicherplatz 2: Villa: 2F Balcony: Ereignisse
+= Speicherplatz 2: Villa: Balkon (2F): Ereignisse
 
 Slot 2: Mansion: 2F Balcony: Money
-= Speicherplatz 2: Villa: 2F Balcony: Money
+= Speicherplatz 2: Villa: Balkon (2F): Geld
 
 Slot 2: Mansion: 2F Bathroom: Events
-= Speicherplatz 2: Villa: 2F Bathroom: Ereignisse
+= Speicherplatz 2: Villa: Badezimmer (2F): Ereignisse
 
 Slot 2: Mansion: 2F Bathroom: Miss Petunia
-= Speicherplatz 2: Villa: 2F Bathroom: Miss Petunia
+= Speicherplatz 2: Villa: Badezimmer (2F): Miss Petunia
 
 Slot 2: Mansion: 2F Foyer: Events
-= Speicherplatz 2: Villa: 2F Foyer: Ereignisse
+= Speicherplatz 2: Villa: Foyer (2F): Ereignisse
 
 Slot 2: Mansion: 2F Foyer: Money
-= Speicherplatz 2: Villa: 2F Foyer: Money
+= Speicherplatz 2: Villa: Foyer (2F): Geld
 
 Slot 2: Mansion: 2F Guest Room: Events
-= Speicherplatz 2: Villa: 2F Guest Room: Ereignisse
+= Speicherplatz 2: Villa: Gästezimmer (2F): Ereignisse
 
 Slot 2: Mansion: 2F Guest Room: Money
-= Speicherplatz 2: Villa: 2F Guest Room: Money
+= Speicherplatz 2: Villa: Gästezimmer (2F): Geld
 
 Slot 2: Mansion: 2F Guest Room: Sue Pea
-= Speicherplatz 2: Villa: 2F Guest Room: Sue Pea
+= Speicherplatz 2: Villa: Gästezimmer (2F): Sue Pea
 
 Slot 2: Mansion: 2F Hallway: Money
-= Speicherplatz 2: Villa: 2F Hallway: Money
+= Speicherplatz 2: Villa: Flur (2F): Geld
 
 Slot 2: Mansion: 2F Master Bedroom: Lydia
-= Speicherplatz 2: Villa: 2F Master Bedroom: Lydia
+= Speicherplatz 2: Villa: Elternschlafzimmer (2F): Lydia
 
 Slot 2: Mansion: 2F Master Bedroom: Money
-= Speicherplatz 2: Villa: 2F Master Bedroom: Money
+= Speicherplatz 2: Villa: Elternschlafzimmer (2F): Geld
 
 Slot 2: Mansion: 2F Nana's Room: Events
-= Speicherplatz 2: Villa: 2F Nana's Room: Ereignisse
+= Speicherplatz 2: Villa: Nanas Zimmer (2F): Ereignisse
 
 Slot 2: Mansion: 2F Nana's Room: Money
-= Speicherplatz 2: Villa: 2F Nana's Room: Money
+= Speicherplatz 2: Villa: Nanas Zimmer (2F): Geld
 
 Slot 2: Mansion: 2F Nana's Room: Nana
-= Speicherplatz 2: Villa: 2F Nana's Room: Nana
+= Speicherplatz 2: Villa: Nanas Zimmer (2F): Nana
 
 Slot 2: Mansion: 2F Nursery: Events
-= Speicherplatz 2: Villa: 2F Nursery: Ereignisse
+= Speicherplatz 2: Villa: Kinderzimmer (2F): Ereignisse
 
 Slot 2: Mansion: 2F Nursery: Money
-= Speicherplatz 2: Villa: 2F Nursery: Money
+= Speicherplatz 2: Villa: Kinderzimmer (2F): Geld
 
 Slot 2: Mansion: 2F Observatory: Events
-= Speicherplatz 2: Villa: 2F Observatory: Ereignisse
+= Speicherplatz 2: Villa: Observatorium (2F): Ereignisse
 
 Slot 2: Mansion: 2F Observatory: Money
-= Speicherplatz 2: Villa: 2F Observatory: Money
+= Speicherplatz 2: Villa: Observatorium (2F): Geld
 
 Slot 2: Mansion: 2F Parlor: Events
-= Speicherplatz 2: Villa: 2F Parlor: Ereignisse
+= Speicherplatz 2: Villa: Salon (2F): Ereignisse
 
 Slot 2: Mansion: 2F Parlor: Money
-= Speicherplatz 2: Villa: 2F Parlor: Money
+= Speicherplatz 2: Villa: Salon (2F): Geld
 
 Slot 2: Mansion: 2F Sealed Room: Events
-= Speicherplatz 2: Villa: 2F Sealed Room: Ereignisse
+= Speicherplatz 2: Villa: Versiegeltes Zimmer (2F): Ereignisse
 
 Slot 2: Mansion: 2F Sealed Room: Money
-= Speicherplatz 2: Villa: 2F Sealed Room: Money
+= Speicherplatz 2: Villa: Versiegeltes Zimmer (2F): Geld
 
 Slot 2: Mansion: 2F Sitting Room: Events
-= Speicherplatz 2: Villa: 2F Sitting Room: Ereignisse
+= Speicherplatz 2: Villa: Wohnzimmer (2F): Ereignisse
 
 Slot 2: Mansion: 2F Sitting Room: Money
-= Speicherplatz 2: Villa: 2F Sitting Room: Money
+= Speicherplatz 2: Villa: Wohnzimmer (2F): Geld
 
 Slot 2: Mansion: 2F Stairs to 1F: Events
-= Speicherplatz 2: Villa: 2F Stairs to 1F: Ereignisse
+= Speicherplatz 2: Villa: Treppe zum 1F (2F): Ereignisse
 
 Slot 2: Mansion: 2F Stairs to 1F: Money
-= Speicherplatz 2: Villa: 2F Stairs to 1F: Money
+= Speicherplatz 2: Villa: Treppe zum 1F (2F): Geld
 
 Slot 2: Mansion: 2F Study: Events
-= Speicherplatz 2: Villa: 2F Study: Ereignisse
+= Speicherplatz 2: Villa: Arbeitszimmer (2F): Ereignisse
 
 Slot 2: Mansion: 2F Study: Money
-= Speicherplatz 2: Villa: 2F Study: Money
+= Speicherplatz 2: Villa: Arbeitszimmer (2F): Geld
 
 Slot 2: Mansion: 2F Study: Neville
-= Speicherplatz 2: Villa: 2F Study: Neville
+= Speicherplatz 2: Villa: Arbeitszimmer (2F): Neville
 
 Slot 2: Mansion: 2F Tea Room: Events
-= Speicherplatz 2: Villa: 2F Tea Room: Ereignisse
+= Speicherplatz 2: Villa: Teezimmer (2F): Ereignisse
 
 Slot 2: Mansion: 2F Tea Room: Money
-= Speicherplatz 2: Villa: 2F Tea Room: Money
+= Speicherplatz 2: Villa: Teezimmer (2F): Geld
 
 Slot 2: Mansion: 2F The Twins' Room: Events
-= Speicherplatz 2: Villa: 2F The Twins' Room: Ereignisse
+= Speicherplatz 2: Villa: Zimmer der Zwillinge (2F): Ereignisse
 
 Slot 2: Mansion: 2F The Twins' Room: Henry and Orville
-= Speicherplatz 2: Villa: 2F The Twins' Room: Henry and Orville
+= Speicherplatz 2: Villa: Zimmer der Zwillinge (2F): Henry and Orville
 
 Slot 2: Mansion: 2F The Twins' Room: Money
-= Speicherplatz 2: Villa: 2F The Twins' Room: Money
+= Speicherplatz 2: Villa: Zimmer der Zwillinge (2F): Geld
 
 Slot 2: Mansion: 2F Wardrobe Room: Events
-= Speicherplatz 2: Villa: 2F Wardrobe Room: Ereignisse
+= Speicherplatz 2: Villa: Ankleidezimmer (2F): Ereignisse
 
 Slot 2: Mansion: 2F Wardrobe Room: Money
-= Speicherplatz 2: Villa: 2F Wardrobe Room: Money
+= Speicherplatz 2: Villa: Ankleidezimmer (2F): Geld
 
 Slot 2: Mansion: 2F Wardrobe Room: Uncle Grimmly
-= Speicherplatz 2: Villa: 2F Wardrobe Room: Uncle Grimmly
+= Speicherplatz 2: Villa: Ankleidezimmer (2F): Uncle Grimmly
 
 Slot 2: Mansion: 2F Washroom: Events
-= Speicherplatz 2: Villa: 2F Washroom: Ereignisse
+= Speicherplatz 2: Villa: Toilette (2F): Ereignisse
 
 Slot 2: Mansion: 2F Washroom: Money
-= Speicherplatz 2: Villa: 2F Washroom: Money
+= Speicherplatz 2: Villa: Toilette (2F): Geld
 
 Slot 2: Mansion: 2F West Hallway: Events
-= Speicherplatz 2: Villa: 2F West Hallway: Ereignisse
+= Speicherplatz 2: Villa: Westflur (2F): Ereignisse
 
 Slot 2: Mansion: 2F West Hallway: Money
-= Speicherplatz 2: Villa: 2F West Hallway: Money
+= Speicherplatz 2: Villa: Westflur (2F): Geld
 
 Slot 2: Mansion: 3F Armory: Events
-= Speicherplatz 2: Villa: 3F Armory: Ereignisse
+= Speicherplatz 2: Villa: Rüstkammer (3F): Ereignisse
 
 Slot 2: Mansion: 3F Armory: Money
-= Speicherplatz 2: Villa: 3F Armory: Money
+= Speicherplatz 2: Villa: Rüstkammer (3F): Geld
 
 Slot 2: Mansion: 3F Balcony: Events
-= Speicherplatz 2: Villa: 3F Balcony: Ereignisse
+= Speicherplatz 2: Villa: Balkon (3F): Ereignisse
 
 Slot 2: Mansion: 3F Balcony: Money
-= Speicherplatz 2: Villa: 3F Balcony: Money
+= Speicherplatz 2: Villa: Balkon (3F): Geld
 
 Slot 2: Mansion: 3F Ceramics Studio: Events
-= Speicherplatz 2: Villa: 3F Ceramics Studio: Ereignisse
+= Speicherplatz 2: Villa: Keramikatelier (3F): Ereignisse
 
 Slot 2: Mansion: 3F Ceramics Studio: Money
-= Speicherplatz 2: Villa: 3F Ceramics Studio: Money
+= Speicherplatz 2: Villa: Keramikatelier (3F): Geld
 
 Slot 2: Mansion: 3F Clockwork Room: Clockwork Soldiers
-= Speicherplatz 2: Villa: 3F Clockwork Room: Clockwork Soldiers
+= Speicherplatz 2: Villa: Aufziehzimmer (3F): Aufzieh-Soldaten
 
 Slot 2: Mansion: 3F Clockwork Room: Events
-= Speicherplatz 2: Villa: 3F Clockwork Room: Ereignisse
+= Speicherplatz 2: Villa: Aufziehzimmer (3F): Ereignisse
 
 Slot 2: Mansion: 3F Clockwork Room: Money
-= Speicherplatz 2: Villa: 3F Clockwork Room: Money
+= Speicherplatz 2: Villa: Aufziehzimmer (3F): Geld
 
 Slot 2: Mansion: 3F Safari Room: Events
-= Speicherplatz 2: Villa: 3F Safari Room: Ereignisse
+= Speicherplatz 2: Villa: Safarizimmer (3F): Ereignisse
 
 Slot 2: Mansion: 3F Safari Room: Money
-= Speicherplatz 2: Villa: 3F Safari Room: Money
+= Speicherplatz 2: Villa: Safarizimmer (3F): Geld
 
 Slot 2: Mansion: 3F Stairs to 2F: Events
-= Speicherplatz 2: Villa: 3F Stairs to 2F: Ereignisse
+= Speicherplatz 2: Villa: Treppe zum 2F (3F): Ereignisse
 
 Slot 2: Mansion: 3F Telephone Room: Events
-= Speicherplatz 2: Villa: 3F Telephone Room: Ereignisse
+= Speicherplatz 2: Villa: Telefonzimmer (3F): Ereignisse
 
 Slot 2: Mansion: 3F Telephone Room: Money
-= Speicherplatz 2: Villa: 3F Telephone Room: Money
+= Speicherplatz 2: Villa: Telefonzimmer (3F): Geld
 
 Slot 2: Mansion: 3F The Artist's Studio: Events
-= Speicherplatz 2: Villa: 3F The Artist's Studio: Ereignisse
+= Speicherplatz 2: Villa: Atelier des Künstlers (3F): Ereignisse
 
 Slot 2: Mansion: 3F The Artist's Studio: Vincent Van Gore
-= Speicherplatz 2: Villa: 3F The Artist's Studio: Vincent Van Gore
+= Speicherplatz 2: Villa: Atelier des Künstlers (3F): Vincent Van Gore
 
 Slot 2: Mansion: BF Bottom of the Well: Events
-= Speicherplatz 2: Villa: BF Bottom of the Well: Ereignisse
+= Speicherplatz 2: Villa: Grund des Brunnens (BF): Ereignisse
 
 Slot 2: Mansion: BF Breaker Room: Events
-= Speicherplatz 2: Villa: BF Breaker Room: Ereignisse
+= Speicherplatz 2: Villa: Sicherungsraum (BF): Ereignisse
 
 Slot 2: Mansion: BF Breaker Room: Money
-= Speicherplatz 2: Villa: BF Breaker Room: Money
+= Speicherplatz 2: Villa: Sicherungsraum (BF): Geld
 
 Slot 2: Mansion: BF Cellar: Events
-= Speicherplatz 2: Villa: BF Cellar: Ereignisse
+= Speicherplatz 2: Villa: Keller (BF): Ereignisse
 
 Slot 2: Mansion: BF Cellar: Money
-= Speicherplatz 2: Villa: BF Cellar: Money
+= Speicherplatz 2: Villa: Keller (BF): Geld
 
 Slot 2: Mansion: BF Cold Storage: Events
-= Speicherplatz 2: Villa: BF Cold Storage: Ereignisse
+= Speicherplatz 2: Villa: Kühlraum (BF): Ereignisse
 
 Slot 2: Mansion: BF Cold Storage: Sir Weston
-= Speicherplatz 2: Villa: BF Cold Storage: Sir Weston
+= Speicherplatz 2: Villa: Kühlraum (BF): Sir Weston
 
 Slot 2: Mansion: BF North Hallway: Events
-= Speicherplatz 2: Villa: BF North Hallway: Ereignisse
+= Speicherplatz 2: Villa: Nordflur (BF): Ereignisse
 
 Slot 2: Mansion: BF Pipe Room: Events
-= Speicherplatz 2: Villa: BF Pipe Room: Ereignisse
+= Speicherplatz 2: Villa: Rohrraum (BF): Ereignisse
 
 Slot 2: Mansion: BF Pipe Room: Money
-= Speicherplatz 2: Villa: BF Pipe Room: Money
+= Speicherplatz 2: Villa: Rohrraum (BF): Geld
 
 Slot 2: Mansion: BF Secret Altar: Events
-= Speicherplatz 2: Villa: BF Secret Altar: Ereignisse
+= Speicherplatz 2: Villa: Geheimer Altar (BF): Ereignisse
 
 Slot 2: Mansion: BF Secret Altar: Money
-= Speicherplatz 2: Villa: BF Secret Altar: Money
+= Speicherplatz 2: Villa: Geheimer Altar (BF): Geld
 
 Slot 2: Mansion: BF Stairs to 1F: Events
-= Speicherplatz 2: Villa: BF Stairs to 1F: Ereignisse
+= Speicherplatz 2: Villa: Treppe zum 1F (BF): Ereignisse
 
 Slot 2: Mansion: BF Stairs to 1F: Money
-= Speicherplatz 2: Villa: BF Stairs to 1F: Money
+= Speicherplatz 2: Villa: Treppe zum 1F (BF): Geld
 
 Slot 2: Mansion: Roof: Events
-= Speicherplatz 2: Villa: Roof: Ereignisse
+= Speicherplatz 2: Villa: Dach: Ereignisse
 
 Slot 3: Dungeons: Dragon Roost Cavern
 = Speicherplatz 3: Dungeons: Dragon Roost Cavern
@@ -31973,7 +31973,7 @@ Slot 3: Dungeons: Wind Temple: Items
 = Speicherplatz 3: Dungeons: Wind Temple: Gegenstände
 
 Slot 3: Events: Big Octos
-= Speicherplatz 3: Ereignisse: Big Octos
+= Speicherplatz 3: Ereignisse: Riesenkraken
 
 Slot 3: Events: Bottles
 = Speicherplatz 3: Ereignisse: Flaschen
@@ -32039,7 +32039,7 @@ Slot 3: Events: Windfall Island Decorations: Squid-Hunt Building
 = Speicherplatz 3: Ereignisse: Windfall Island Decorations: Squid-Hunt Building
 
 Slot 3: Events: Withering Trees
-= Speicherplatz 3: Ereignisse: Withering Trees
+= Speicherplatz 3: Ereignisse: Welkende Bäume
 
 Slot 3: Figurines: Bosses
 = Speicherplatz 3: Figuren: Bosse
@@ -32066,16 +32066,16 @@ Slot 3: Gallery
 = Speicherplatz 3: Galerie
 
 Slot 3: General: Boos: Captured
-= Speicherplatz 3: Allgemein: Boos: Gefangen
+= Speicherplatz 3: Allgemein: Buu Huus: Gefangen
 
 Slot 3: General: Boos: Seen
-= Speicherplatz 3: Allgemein: Boos: Gesehen
+= Speicherplatz 3: Allgemein: Buu Huus: Gesehen
 
 Slot 3: General: General
 = Speicherplatz 3: Allgemein: Allgemein
 
 Slot 3: General: General: Mario's Items
-= Speicherplatz 3: Allgemein: Allgemein: Mario's Items
+= Speicherplatz 3: Allgemein: Allgemein: Marios Gegenstände
 
 Slot 3: General: General: Medals
 = Speicherplatz 3: Allgemein: Allgemein: Medaillen
@@ -32108,10 +32108,10 @@ Slot 3: Inventory: Bags: Bait Bag: 8
 = Speicherplatz 3: Inventar: Beutel: Bait Bag: 8
 
 Slot 3: Inventory: Bags: Delivery Bag
-= Speicherplatz 3: Inventar: Beutel: Delivery Bag
+= Speicherplatz 3: Inventar: Beutel: Liefertasche
 
 Slot 3: Inventory: Bags: Spoils Bag
-= Speicherplatz 3: Inventar: Beutel: Spoils Bag
+= Speicherplatz 3: Inventar: Beutel: Beutetasche
 
 Slot 3: Inventory: Equipment
 = Speicherplatz 3: Inventar: Ausrüstung
@@ -32132,370 +32132,370 @@ Slot 3: Inventory: Quest Items: Triforce Shards
 = Speicherplatz 3: Inventar: Questgegenstände: Triforce Shards
 
 Slot 3: Mansion: 1F Ball Room: Events
-= Speicherplatz 3: Villa: 1F Ball Room: Ereignisse
+= Speicherplatz 3: Villa: Ballsaal (1F): Ereignisse
 
 Slot 3: Mansion: 1F Ball Room: Money
-= Speicherplatz 3: Villa: 1F Ball Room: Money
+= Speicherplatz 3: Villa: Ballsaal (1F): Geld
 
 Slot 3: Mansion: 1F Ball Room: The Floating Whirlindas
-= Speicherplatz 3: Villa: 1F Ball Room: The Floating Whirlindas
+= Speicherplatz 3: Villa: Ballsaal (1F): The Floating Whirlindas
 
 Slot 3: Mansion: 1F Bathroom: Events
-= Speicherplatz 3: Villa: 1F Bathroom: Ereignisse
+= Speicherplatz 3: Villa: Badezimmer (1F): Ereignisse
 
 Slot 3: Mansion: 1F Billiards Room: Events
-= Speicherplatz 3: Villa: 1F Billiards Room: Ereignisse
+= Speicherplatz 3: Villa: Billardzimmer (1F): Ereignisse
 
 Slot 3: Mansion: 1F Billiards Room: Money
-= Speicherplatz 3: Villa: 1F Billiards Room: Money
+= Speicherplatz 3: Villa: Billardzimmer (1F): Geld
 
 Slot 3: Mansion: 1F Billiards Room: Slim Bankshot
-= Speicherplatz 3: Villa: 1F Billiards Room: Slim Bankshot
+= Speicherplatz 3: Villa: Billardzimmer (1F): Slim Bankshot
 
 Slot 3: Mansion: 1F Boneyard: Events
-= Speicherplatz 3: Villa: 1F Boneyard: Ereignisse
+= Speicherplatz 3: Villa: Knochenhof (1F): Ereignisse
 
 Slot 3: Mansion: 1F Boneyard: Spooky
-= Speicherplatz 3: Villa: 1F Boneyard: Spooky
+= Speicherplatz 3: Villa: Knochenhof (1F): Spooky
 
 Slot 3: Mansion: 1F Butler's Room: Events
-= Speicherplatz 3: Villa: 1F Butler's Room: Ereignisse
+= Speicherplatz 3: Villa: Zimmer des Butlers (1F): Ereignisse
 
 Slot 3: Mansion: 1F Butler's Room: Money
-= Speicherplatz 3: Villa: 1F Butler's Room: Money
+= Speicherplatz 3: Villa: Zimmer des Butlers (1F): Geld
 
 Slot 3: Mansion: 1F Butler's Room: Shivers
-= Speicherplatz 3: Villa: 1F Butler's Room: Shivers
+= Speicherplatz 3: Villa: Zimmer des Butlers (1F): Shivers
 
 Slot 3: Mansion: 1F Conservatory: Events
-= Speicherplatz 3: Villa: 1F Conservatory: Ereignisse
+= Speicherplatz 3: Villa: Wintergarten (1F): Ereignisse
 
 Slot 3: Mansion: 1F Conservatory: Melody Pianissima
-= Speicherplatz 3: Villa: 1F Conservatory: Melody Pianissima
+= Speicherplatz 3: Villa: Wintergarten (1F): Melody Pianissima
 
 Slot 3: Mansion: 1F Conservatory: Money
-= Speicherplatz 3: Villa: 1F Conservatory: Money
+= Speicherplatz 3: Villa: Wintergarten (1F): Geld
 
 Slot 3: Mansion: 1F Courtyard: Events
-= Speicherplatz 3: Villa: 1F Courtyard: Ereignisse
+= Speicherplatz 3: Villa: Innenhof (1F): Ereignisse
 
 Slot 3: Mansion: 1F Courtyard: Money
-= Speicherplatz 3: Villa: 1F Courtyard: Money
+= Speicherplatz 3: Villa: Innenhof (1F): Geld
 
 Slot 3: Mansion: 1F Dining Room: Events
-= Speicherplatz 3: Villa: 1F Dining Room: Ereignisse
+= Speicherplatz 3: Villa: Esszimmer (1F): Ereignisse
 
 Slot 3: Mansion: 1F Dining Room: Money
-= Speicherplatz 3: Villa: 1F Dining Room: Money
+= Speicherplatz 3: Villa: Esszimmer (1F): Geld
 
 Slot 3: Mansion: 1F Dining Room: Mr. Luggs
-= Speicherplatz 3: Villa: 1F Dining Room: Mr. Luggs
+= Speicherplatz 3: Villa: Esszimmer (1F): Mr. Luggs
 
 Slot 3: Mansion: 1F Fortune-teller's Room: Events
-= Speicherplatz 3: Villa: 1F Fortune-teller's Room: Ereignisse
+= Speicherplatz 3: Villa: Zimmer der Wahrsagerin (1F): Ereignisse
 
 Slot 3: Mansion: 1F Fortune-teller's Room: Madame Clairvoya
-= Speicherplatz 3: Villa: 1F Fortune-teller's Room: Madame Clairvoya
+= Speicherplatz 3: Villa: Zimmer der Wahrsagerin (1F): Madame Clairvoya
 
 Slot 3: Mansion: 1F Fortune-teller's Room: Money
-= Speicherplatz 3: Villa: 1F Fortune-teller's Room: Money
+= Speicherplatz 3: Villa: Zimmer der Wahrsagerin (1F): Geld
 
 Slot 3: Mansion: 1F Foyer: Events
-= Speicherplatz 3: Villa: 1F Foyer: Ereignisse
+= Speicherplatz 3: Villa: Foyer (1F): Ereignisse
 
 Slot 3: Mansion: 1F Foyer: Money
-= Speicherplatz 3: Villa: 1F Foyer: Money
+= Speicherplatz 3: Villa: Foyer (1F): Geld
 
 Slot 3: Mansion: 1F Graveyard: Events
-= Speicherplatz 3: Villa: 1F Graveyard: Ereignisse
+= Speicherplatz 3: Villa: Friedhof (1F): Ereignisse
 
 Slot 3: Mansion: 1F Graveyard: Money
-= Speicherplatz 3: Villa: 1F Graveyard: Money
+= Speicherplatz 3: Villa: Friedhof (1F): Geld
 
 Slot 3: Mansion: 1F Hallway: Money
-= Speicherplatz 3: Villa: 1F Hallway: Money
+= Speicherplatz 3: Villa: Flur (1F): Geld
 
 Slot 3: Mansion: 1F Hidden Room: Events
-= Speicherplatz 3: Villa: 1F Hidden Room: Ereignisse
+= Speicherplatz 3: Villa: Verborgenes Zimmer (1F): Ereignisse
 
 Slot 3: Mansion: 1F Hidden Room: Money
-= Speicherplatz 3: Villa: 1F Hidden Room: Money
+= Speicherplatz 3: Villa: Verborgenes Zimmer (1F): Geld
 
 Slot 3: Mansion: 1F Kitchen: Events
-= Speicherplatz 3: Villa: 1F Kitchen: Ereignisse
+= Speicherplatz 3: Villa: Küche (1F): Ereignisse
 
 Slot 3: Mansion: 1F Kitchen: Money
-= Speicherplatz 3: Villa: 1F Kitchen: Money
+= Speicherplatz 3: Villa: Küche (1F): Geld
 
 Slot 3: Mansion: 1F Laundry Room: Events
-= Speicherplatz 3: Villa: 1F Laundry Room: Ereignisse
+= Speicherplatz 3: Villa: Waschküche (1F): Ereignisse
 
 Slot 3: Mansion: 1F Laundry Room: Money
-= Speicherplatz 3: Villa: 1F Laundry Room: Money
+= Speicherplatz 3: Villa: Waschküche (1F): Geld
 
 Slot 3: Mansion: 1F Mirror Room: Events
-= Speicherplatz 3: Villa: 1F Mirror Room: Ereignisse
+= Speicherplatz 3: Villa: Spiegelzimmer (1F): Ereignisse
 
 Slot 3: Mansion: 1F Projection Room: Events
-= Speicherplatz 3: Villa: 1F Projection Room: Ereignisse
+= Speicherplatz 3: Villa: Vorführraum (1F): Ereignisse
 
 Slot 3: Mansion: 1F Projection Room: Money
-= Speicherplatz 3: Villa: 1F Projection Room: Money
+= Speicherplatz 3: Villa: Vorführraum (1F): Geld
 
 Slot 3: Mansion: 1F Rec Room: Biff Atlas
-= Speicherplatz 3: Villa: 1F Rec Room: Biff Atlas
+= Speicherplatz 3: Villa: Freizeitraum (1F): Biff Atlas
 
 Slot 3: Mansion: 1F Rec Room: Events
-= Speicherplatz 3: Villa: 1F Rec Room: Ereignisse
+= Speicherplatz 3: Villa: Freizeitraum (1F): Ereignisse
 
 Slot 3: Mansion: 1F Rec Room: Money
-= Speicherplatz 3: Villa: 1F Rec Room: Money
+= Speicherplatz 3: Villa: Freizeitraum (1F): Geld
 
 Slot 3: Mansion: 1F Stairs to 2F: Events
-= Speicherplatz 3: Villa: 1F Stairs to 2F: Ereignisse
+= Speicherplatz 3: Villa: Treppe zum 2F (1F): Ereignisse
 
 Slot 3: Mansion: 1F Storage Room: Events
-= Speicherplatz 3: Villa: 1F Storage Room: Ereignisse
+= Speicherplatz 3: Villa: Lagerraum (1F): Ereignisse
 
 Slot 3: Mansion: 1F Storage Room: Money
-= Speicherplatz 3: Villa: 1F Storage Room: Money
+= Speicherplatz 3: Villa: Lagerraum (1F): Geld
 
 Slot 3: Mansion: 1F Washroom: Events
-= Speicherplatz 3: Villa: 1F Washroom: Ereignisse
+= Speicherplatz 3: Villa: Toilette (1F): Ereignisse
 
 Slot 3: Mansion: 1F Washroom: Money
-= Speicherplatz 3: Villa: 1F Washroom: Money
+= Speicherplatz 3: Villa: Toilette (1F): Geld
 
 Slot 3: Mansion: 2F Anteroom: Events
-= Speicherplatz 3: Villa: 2F Anteroom: Ereignisse
+= Speicherplatz 3: Villa: Vorzimmer (2F): Ereignisse
 
 Slot 3: Mansion: 2F Anteroom: Money
-= Speicherplatz 3: Villa: 2F Anteroom: Money
+= Speicherplatz 3: Villa: Vorzimmer (2F): Geld
 
 Slot 3: Mansion: 2F Astral Hall: Events
-= Speicherplatz 3: Villa: 2F Astral Hall: Ereignisse
+= Speicherplatz 3: Villa: Astralhalle (2F): Ereignisse
 
 Slot 3: Mansion: 2F Astral Hall: Money
-= Speicherplatz 3: Villa: 2F Astral Hall: Money
+= Speicherplatz 3: Villa: Astralhalle (2F): Geld
 
 Slot 3: Mansion: 2F Balcony: Events
-= Speicherplatz 3: Villa: 2F Balcony: Ereignisse
+= Speicherplatz 3: Villa: Balkon (2F): Ereignisse
 
 Slot 3: Mansion: 2F Balcony: Money
-= Speicherplatz 3: Villa: 2F Balcony: Money
+= Speicherplatz 3: Villa: Balkon (2F): Geld
 
 Slot 3: Mansion: 2F Bathroom: Events
-= Speicherplatz 3: Villa: 2F Bathroom: Ereignisse
+= Speicherplatz 3: Villa: Badezimmer (2F): Ereignisse
 
 Slot 3: Mansion: 2F Bathroom: Miss Petunia
-= Speicherplatz 3: Villa: 2F Bathroom: Miss Petunia
+= Speicherplatz 3: Villa: Badezimmer (2F): Miss Petunia
 
 Slot 3: Mansion: 2F Foyer: Events
-= Speicherplatz 3: Villa: 2F Foyer: Ereignisse
+= Speicherplatz 3: Villa: Foyer (2F): Ereignisse
 
 Slot 3: Mansion: 2F Foyer: Money
-= Speicherplatz 3: Villa: 2F Foyer: Money
+= Speicherplatz 3: Villa: Foyer (2F): Geld
 
 Slot 3: Mansion: 2F Guest Room: Events
-= Speicherplatz 3: Villa: 2F Guest Room: Ereignisse
+= Speicherplatz 3: Villa: Gästezimmer (2F): Ereignisse
 
 Slot 3: Mansion: 2F Guest Room: Money
-= Speicherplatz 3: Villa: 2F Guest Room: Money
+= Speicherplatz 3: Villa: Gästezimmer (2F): Geld
 
 Slot 3: Mansion: 2F Guest Room: Sue Pea
-= Speicherplatz 3: Villa: 2F Guest Room: Sue Pea
+= Speicherplatz 3: Villa: Gästezimmer (2F): Sue Pea
 
 Slot 3: Mansion: 2F Hallway: Money
-= Speicherplatz 3: Villa: 2F Hallway: Money
+= Speicherplatz 3: Villa: Flur (2F): Geld
 
 Slot 3: Mansion: 2F Master Bedroom: Lydia
-= Speicherplatz 3: Villa: 2F Master Bedroom: Lydia
+= Speicherplatz 3: Villa: Elternschlafzimmer (2F): Lydia
 
 Slot 3: Mansion: 2F Master Bedroom: Money
-= Speicherplatz 3: Villa: 2F Master Bedroom: Money
+= Speicherplatz 3: Villa: Elternschlafzimmer (2F): Geld
 
 Slot 3: Mansion: 2F Nana's Room: Events
-= Speicherplatz 3: Villa: 2F Nana's Room: Ereignisse
+= Speicherplatz 3: Villa: Nanas Zimmer (2F): Ereignisse
 
 Slot 3: Mansion: 2F Nana's Room: Money
-= Speicherplatz 3: Villa: 2F Nana's Room: Money
+= Speicherplatz 3: Villa: Nanas Zimmer (2F): Geld
 
 Slot 3: Mansion: 2F Nana's Room: Nana
-= Speicherplatz 3: Villa: 2F Nana's Room: Nana
+= Speicherplatz 3: Villa: Nanas Zimmer (2F): Nana
 
 Slot 3: Mansion: 2F Nursery: Events
-= Speicherplatz 3: Villa: 2F Nursery: Ereignisse
+= Speicherplatz 3: Villa: Kinderzimmer (2F): Ereignisse
 
 Slot 3: Mansion: 2F Nursery: Money
-= Speicherplatz 3: Villa: 2F Nursery: Money
+= Speicherplatz 3: Villa: Kinderzimmer (2F): Geld
 
 Slot 3: Mansion: 2F Observatory: Events
-= Speicherplatz 3: Villa: 2F Observatory: Ereignisse
+= Speicherplatz 3: Villa: Observatorium (2F): Ereignisse
 
 Slot 3: Mansion: 2F Observatory: Money
-= Speicherplatz 3: Villa: 2F Observatory: Money
+= Speicherplatz 3: Villa: Observatorium (2F): Geld
 
 Slot 3: Mansion: 2F Parlor: Events
-= Speicherplatz 3: Villa: 2F Parlor: Ereignisse
+= Speicherplatz 3: Villa: Salon (2F): Ereignisse
 
 Slot 3: Mansion: 2F Parlor: Money
-= Speicherplatz 3: Villa: 2F Parlor: Money
+= Speicherplatz 3: Villa: Salon (2F): Geld
 
 Slot 3: Mansion: 2F Sealed Room: Events
-= Speicherplatz 3: Villa: 2F Sealed Room: Ereignisse
+= Speicherplatz 3: Villa: Versiegeltes Zimmer (2F): Ereignisse
 
 Slot 3: Mansion: 2F Sealed Room: Money
-= Speicherplatz 3: Villa: 2F Sealed Room: Money
+= Speicherplatz 3: Villa: Versiegeltes Zimmer (2F): Geld
 
 Slot 3: Mansion: 2F Sitting Room: Events
-= Speicherplatz 3: Villa: 2F Sitting Room: Ereignisse
+= Speicherplatz 3: Villa: Wohnzimmer (2F): Ereignisse
 
 Slot 3: Mansion: 2F Sitting Room: Money
-= Speicherplatz 3: Villa: 2F Sitting Room: Money
+= Speicherplatz 3: Villa: Wohnzimmer (2F): Geld
 
 Slot 3: Mansion: 2F Stairs to 1F: Events
-= Speicherplatz 3: Villa: 2F Stairs to 1F: Ereignisse
+= Speicherplatz 3: Villa: Treppe zum 1F (2F): Ereignisse
 
 Slot 3: Mansion: 2F Stairs to 1F: Money
-= Speicherplatz 3: Villa: 2F Stairs to 1F: Money
+= Speicherplatz 3: Villa: Treppe zum 1F (2F): Geld
 
 Slot 3: Mansion: 2F Study: Events
-= Speicherplatz 3: Villa: 2F Study: Ereignisse
+= Speicherplatz 3: Villa: Arbeitszimmer (2F): Ereignisse
 
 Slot 3: Mansion: 2F Study: Money
-= Speicherplatz 3: Villa: 2F Study: Money
+= Speicherplatz 3: Villa: Arbeitszimmer (2F): Geld
 
 Slot 3: Mansion: 2F Study: Neville
-= Speicherplatz 3: Villa: 2F Study: Neville
+= Speicherplatz 3: Villa: Arbeitszimmer (2F): Neville
 
 Slot 3: Mansion: 2F Tea Room: Events
-= Speicherplatz 3: Villa: 2F Tea Room: Ereignisse
+= Speicherplatz 3: Villa: Teezimmer (2F): Ereignisse
 
 Slot 3: Mansion: 2F Tea Room: Money
-= Speicherplatz 3: Villa: 2F Tea Room: Money
+= Speicherplatz 3: Villa: Teezimmer (2F): Geld
 
 Slot 3: Mansion: 2F The Twins' Room: Events
-= Speicherplatz 3: Villa: 2F The Twins' Room: Ereignisse
+= Speicherplatz 3: Villa: Zimmer der Zwillinge (2F): Ereignisse
 
 Slot 3: Mansion: 2F The Twins' Room: Henry and Orville
-= Speicherplatz 3: Villa: 2F The Twins' Room: Henry and Orville
+= Speicherplatz 3: Villa: Zimmer der Zwillinge (2F): Henry and Orville
 
 Slot 3: Mansion: 2F The Twins' Room: Money
-= Speicherplatz 3: Villa: 2F The Twins' Room: Money
+= Speicherplatz 3: Villa: Zimmer der Zwillinge (2F): Geld
 
 Slot 3: Mansion: 2F Wardrobe Room: Events
-= Speicherplatz 3: Villa: 2F Wardrobe Room: Ereignisse
+= Speicherplatz 3: Villa: Ankleidezimmer (2F): Ereignisse
 
 Slot 3: Mansion: 2F Wardrobe Room: Money
-= Speicherplatz 3: Villa: 2F Wardrobe Room: Money
+= Speicherplatz 3: Villa: Ankleidezimmer (2F): Geld
 
 Slot 3: Mansion: 2F Wardrobe Room: Uncle Grimmly
-= Speicherplatz 3: Villa: 2F Wardrobe Room: Uncle Grimmly
+= Speicherplatz 3: Villa: Ankleidezimmer (2F): Uncle Grimmly
 
 Slot 3: Mansion: 2F Washroom: Events
-= Speicherplatz 3: Villa: 2F Washroom: Ereignisse
+= Speicherplatz 3: Villa: Toilette (2F): Ereignisse
 
 Slot 3: Mansion: 2F Washroom: Money
-= Speicherplatz 3: Villa: 2F Washroom: Money
+= Speicherplatz 3: Villa: Toilette (2F): Geld
 
 Slot 3: Mansion: 2F West Hallway: Events
-= Speicherplatz 3: Villa: 2F West Hallway: Ereignisse
+= Speicherplatz 3: Villa: Westflur (2F): Ereignisse
 
 Slot 3: Mansion: 2F West Hallway: Money
-= Speicherplatz 3: Villa: 2F West Hallway: Money
+= Speicherplatz 3: Villa: Westflur (2F): Geld
 
 Slot 3: Mansion: 3F Armory: Events
-= Speicherplatz 3: Villa: 3F Armory: Ereignisse
+= Speicherplatz 3: Villa: Rüstkammer (3F): Ereignisse
 
 Slot 3: Mansion: 3F Armory: Money
-= Speicherplatz 3: Villa: 3F Armory: Money
+= Speicherplatz 3: Villa: Rüstkammer (3F): Geld
 
 Slot 3: Mansion: 3F Balcony: Events
-= Speicherplatz 3: Villa: 3F Balcony: Ereignisse
+= Speicherplatz 3: Villa: Balkon (3F): Ereignisse
 
 Slot 3: Mansion: 3F Balcony: Money
-= Speicherplatz 3: Villa: 3F Balcony: Money
+= Speicherplatz 3: Villa: Balkon (3F): Geld
 
 Slot 3: Mansion: 3F Ceramics Studio: Events
-= Speicherplatz 3: Villa: 3F Ceramics Studio: Ereignisse
+= Speicherplatz 3: Villa: Keramikatelier (3F): Ereignisse
 
 Slot 3: Mansion: 3F Ceramics Studio: Money
-= Speicherplatz 3: Villa: 3F Ceramics Studio: Money
+= Speicherplatz 3: Villa: Keramikatelier (3F): Geld
 
 Slot 3: Mansion: 3F Clockwork Room: Clockwork Soldiers
-= Speicherplatz 3: Villa: 3F Clockwork Room: Clockwork Soldiers
+= Speicherplatz 3: Villa: Aufziehzimmer (3F): Aufzieh-Soldaten
 
 Slot 3: Mansion: 3F Clockwork Room: Events
-= Speicherplatz 3: Villa: 3F Clockwork Room: Ereignisse
+= Speicherplatz 3: Villa: Aufziehzimmer (3F): Ereignisse
 
 Slot 3: Mansion: 3F Clockwork Room: Money
-= Speicherplatz 3: Villa: 3F Clockwork Room: Money
+= Speicherplatz 3: Villa: Aufziehzimmer (3F): Geld
 
 Slot 3: Mansion: 3F Safari Room: Events
-= Speicherplatz 3: Villa: 3F Safari Room: Ereignisse
+= Speicherplatz 3: Villa: Safarizimmer (3F): Ereignisse
 
 Slot 3: Mansion: 3F Safari Room: Money
-= Speicherplatz 3: Villa: 3F Safari Room: Money
+= Speicherplatz 3: Villa: Safarizimmer (3F): Geld
 
 Slot 3: Mansion: 3F Stairs to 2F: Events
-= Speicherplatz 3: Villa: 3F Stairs to 2F: Ereignisse
+= Speicherplatz 3: Villa: Treppe zum 2F (3F): Ereignisse
 
 Slot 3: Mansion: 3F Telephone Room: Events
-= Speicherplatz 3: Villa: 3F Telephone Room: Ereignisse
+= Speicherplatz 3: Villa: Telefonzimmer (3F): Ereignisse
 
 Slot 3: Mansion: 3F Telephone Room: Money
-= Speicherplatz 3: Villa: 3F Telephone Room: Money
+= Speicherplatz 3: Villa: Telefonzimmer (3F): Geld
 
 Slot 3: Mansion: 3F The Artist's Studio: Events
-= Speicherplatz 3: Villa: 3F The Artist's Studio: Ereignisse
+= Speicherplatz 3: Villa: Atelier des Künstlers (3F): Ereignisse
 
 Slot 3: Mansion: 3F The Artist's Studio: Vincent Van Gore
-= Speicherplatz 3: Villa: 3F The Artist's Studio: Vincent Van Gore
+= Speicherplatz 3: Villa: Atelier des Künstlers (3F): Vincent Van Gore
 
 Slot 3: Mansion: BF Bottom of the Well: Events
-= Speicherplatz 3: Villa: BF Bottom of the Well: Ereignisse
+= Speicherplatz 3: Villa: Grund des Brunnens (BF): Ereignisse
 
 Slot 3: Mansion: BF Breaker Room: Events
-= Speicherplatz 3: Villa: BF Breaker Room: Ereignisse
+= Speicherplatz 3: Villa: Sicherungsraum (BF): Ereignisse
 
 Slot 3: Mansion: BF Breaker Room: Money
-= Speicherplatz 3: Villa: BF Breaker Room: Money
+= Speicherplatz 3: Villa: Sicherungsraum (BF): Geld
 
 Slot 3: Mansion: BF Cellar: Events
-= Speicherplatz 3: Villa: BF Cellar: Ereignisse
+= Speicherplatz 3: Villa: Keller (BF): Ereignisse
 
 Slot 3: Mansion: BF Cellar: Money
-= Speicherplatz 3: Villa: BF Cellar: Money
+= Speicherplatz 3: Villa: Keller (BF): Geld
 
 Slot 3: Mansion: BF Cold Storage: Events
-= Speicherplatz 3: Villa: BF Cold Storage: Ereignisse
+= Speicherplatz 3: Villa: Kühlraum (BF): Ereignisse
 
 Slot 3: Mansion: BF Cold Storage: Sir Weston
-= Speicherplatz 3: Villa: BF Cold Storage: Sir Weston
+= Speicherplatz 3: Villa: Kühlraum (BF): Sir Weston
 
 Slot 3: Mansion: BF North Hallway: Events
-= Speicherplatz 3: Villa: BF North Hallway: Ereignisse
+= Speicherplatz 3: Villa: Nordflur (BF): Ereignisse
 
 Slot 3: Mansion: BF Pipe Room: Events
-= Speicherplatz 3: Villa: BF Pipe Room: Ereignisse
+= Speicherplatz 3: Villa: Rohrraum (BF): Ereignisse
 
 Slot 3: Mansion: BF Pipe Room: Money
-= Speicherplatz 3: Villa: BF Pipe Room: Money
+= Speicherplatz 3: Villa: Rohrraum (BF): Geld
 
 Slot 3: Mansion: BF Secret Altar: Events
-= Speicherplatz 3: Villa: BF Secret Altar: Ereignisse
+= Speicherplatz 3: Villa: Geheimer Altar (BF): Ereignisse
 
 Slot 3: Mansion: BF Secret Altar: Money
-= Speicherplatz 3: Villa: BF Secret Altar: Money
+= Speicherplatz 3: Villa: Geheimer Altar (BF): Geld
 
 Slot 3: Mansion: BF Stairs to 1F: Events
-= Speicherplatz 3: Villa: BF Stairs to 1F: Ereignisse
+= Speicherplatz 3: Villa: Treppe zum 1F (BF): Ereignisse
 
 Slot 3: Mansion: BF Stairs to 1F: Money
-= Speicherplatz 3: Villa: BF Stairs to 1F: Money
+= Speicherplatz 3: Villa: Treppe zum 1F (BF): Geld
 
 Slot 3: Mansion: Roof: Events
-= Speicherplatz 3: Villa: Roof: Ereignisse
+= Speicherplatz 3: Villa: Dach: Ereignisse
 
 Small Pearl
 = Small Pearl
@@ -32507,7 +32507,7 @@ Songs
 = Lieder
 
 Spade Key to BF Secret Altar obtained
-= Pik-Schlüssel erhalten (Geheimer Altar (BF))
+= Pik-Schlüssel erhalten: Geheimer Altar (BF)
 
 Spade door to BF North Hallway unlocked
 = Pik-Tür aufgeschlossen: Nordflur (BF)
@@ -32522,7 +32522,7 @@ Speedy Spirit captured / escaped
 = Flinker Geist gefangen / entkommen
 
 Spoils Bag
-= Spoils Bag
+= Beutetasche
 
 Squid-Hunt
 = Squid-Hunt
@@ -32672,7 +32672,7 @@ Water Element Medal
 = Water Element Medal
 
 Water Element Medal obtained
-= Medaille des Wasserelements: erhalten
+= Medaille des Wasserelements erhalten
 
 Waterfall stopped
 = Wasserfall gestoppt
@@ -33326,7 +33326,7 @@ Selected difficulty
 = Gewählter Schwierigkeitsgrad
 
 Battles entered
-= Betretene Kämpfe
+= Begonnene Kämpfe
 
 A PlayStation save (memory card, .mcs, .psx or .psv) of the USA or European release. The Ark you hold, the total Ark earned, clear count, slain enemies, endings seen, every trap unlocked and how often each was used, and the options. The save's check bytes are written again.
 = Ein PlayStation-Spielstand (Memory Card, .mcs, .psx oder .psv) der US- oder europäischen Version. Die Ark, die du besitzt, die insgesamt verdiente Ark, Anzahl der Durchspiele, besiegte Gegner, gesehene Enden, jede freigeschaltete Falle und wie oft sie benutzt wurde sowie die Optionen. Die Prüfbytes des Spielstands werden neu geschrieben.
@@ -33577,7 +33577,7 @@ Shared skill points
 = Gemeinsame Fertigkeitspunkte
 
 Slot 9
-= Speicherplatz 9
+= Slot 9
 
 Stock EXP
 = EXP-Vorrat
@@ -33621,13 +33621,13 @@ save.dat from Documents\\KOEI\\Dynasty Warriors 4 Hyper\\Savedata. The difficult
 = save.dat aus Documents\KOEI\Dynasty Warriors 4 Hyper\Savedata. Der Schwierigkeitsgrad sowie Leben, Musou, Angriff, Verteidigung, Erfahrung und Waffenerfahrung jedes Offiziers und die Stufe jedes Gegenstands; die Prüfsumme wird verarbeitet.
 
 Times busted
-= Mal verhaftet
+= Verhaftungen
 
 Times cheated
-= Mal geschummelt
+= Benutzte Cheats
 
 Times wasted
-= Mal gestorben
+= Tode
 
 Currency stacks
 = Währungsstapel
@@ -33935,7 +33935,7 @@ Offered to Viridi
 = Viridi geopfert
 
 Times played
-= Gespielte Male
+= Wie oft gespielt
 
 Total play time (in seconds)
 = Gesamtspielzeit (in Sekunden)
@@ -34139,7 +34139,7 @@ Times fled
 = Fluchtversuche
 
 Times wiped out
-= Mal besiegt
+= Niederlagen
 
 Total gold obtained
 = Insgesamt erhaltenes Gold
@@ -35180,7 +35180,7 @@ Temple
 = Tempel
 
 Wizard tower
-= Zauberturm
+= Zaubererturm
 
 Shipment
 = Raumschiff
@@ -35374,7 +35374,7 @@ Asks GitHub once for the newest release. Nothing else is sent.
 = Fragt einmal bei GitHub nach der neuesten Version. Es wird nichts anderes gesendet.
 
 An emulator's 8 KiB .srm / .sav save. Per slot: money, and the hero's and partner's level, experience, HP and spell charges.
-= Ein 8-KiB-.srm-/.sav-Spielstand eines Emulators. Pro Slot: Geld sowie Stufe, Erfahrung, LP und Zauberladungen von Held und Partner.
+= Ein 8-KiB-.srm-/.sav-Spielstand eines Emulators. Pro Slot: Geld sowie Stufe, Erfahrung, HP und Zauberladungen von Held und Partner.
 
 White magic charges
 = Weiße Magie: Ladungen
@@ -35823,22 +35823,22 @@ Goron Mask
 = Goronen-Maske
 
 Great Bay Coast
-= Küste der Bucht
+= Schädelküste
 
 Great Bay Temple: boss key
-= Tempel der Bucht: Master-Schlüssel
+= Schädelbucht-Tempel: Master-Schlüssel
 
 Great Bay Temple: compass
-= Tempel der Bucht: Kompass
+= Schädelbucht-Tempel: Kompass
 
 Great Bay Temple: map
-= Tempel der Bucht: Karte
+= Schädelbucht-Tempel: Karte
 
 Great Bay Temple: small keys
-= Tempel der Bucht: kleine Schlüssel
+= Schädelbucht-Tempel: kleine Schlüssel
 
 Great Bay Temple: stray fairies
-= Tempel der Bucht: verirrte Feen
+= Schädelbucht-Tempel: verirrte Feen
 
 Great Fairy's Mask
 = Feenmaske
@@ -35982,22 +35982,22 @@ Slot 3: owl statues
 = Speicherplatz 3: Eulenstatuen
 
 Snowhead
-= Pic des Hiver
+= Pic Hibernia
 
 Snowhead Temple: boss key
-= Pic-des-Hiver-Tempel: Master-Schlüssel
+= Pic-Hibernia-Tempel: Master-Schlüssel
 
 Snowhead Temple: compass
-= Pic-des-Hiver-Tempel: Kompass
+= Pic-Hibernia-Tempel: Kompass
 
 Snowhead Temple: map
-= Pic-des-Hiver-Tempel: Karte
+= Pic-Hibernia-Tempel: Karte
 
 Snowhead Temple: small keys
-= Pic-des-Hiver-Tempel: kleine Schlüssel
+= Pic-Hibernia-Tempel: kleine Schlüssel
 
 Snowhead Temple: stray fairies
-= Pic-des-Hiver-Tempel: verirrte Feen
+= Pic-Hibernia-Tempel: verirrte Feen
 
 Sonata of Awakening
 = Sonate des Erwachens
@@ -36033,22 +36033,22 @@ Stone Mask
 = Steinmaske
 
 Stone Tower
-= Steinturm
+= Felsenturm
 
 Stone Tower Temple: boss key
-= Steinturm-Tempel: Master-Schlüssel
+= Felsenturm-Tempel: Master-Schlüssel
 
 Stone Tower Temple: compass
-= Steinturm-Tempel: Kompass
+= Felsenturm-Tempel: Kompass
 
 Stone Tower Temple: map
-= Steinturm-Tempel: Karte
+= Felsenturm-Tempel: Karte
 
 Stone Tower Temple: small keys
-= Steinturm-Tempel: kleine Schlüssel
+= Felsenturm-Tempel: kleine Schlüssel
 
 Stone Tower Temple: stray fairies
-= Steinturm-Tempel: verirrte Feen
+= Felsenturm-Tempel: verirrte Feen
 
 Sushie: rank
 = Sushie: Rang
@@ -36677,13 +36677,13 @@ Bongo Blast
 = Bongo-Knall
 
 Bongo Blast upgrade 1
-= Bongo-Knall Verbesserung 1
+= Bongo-Knall, Verbesserung 1
 
 Bongo Blast upgrade 2
-= Bongo-Knall Verbesserung 2
+= Bongo-Knall, Verbesserung 2
 
 Bongo Blast upgrade 3
-= Bongo-Knall Verbesserung 3
+= Bongo-Knall, Verbesserung 3
 
 Castle Boss
 = Schlossboss
@@ -36773,13 +36773,13 @@ Guitar Gazump
 = Gitarren-Gazump
 
 Guitar Gazump upgrade 1
-= Gitarren-Gazump Verbesserung 1
+= Gitarren-Gazump, Verbesserung 1
 
 Guitar Gazump upgrade 2
-= Gitarren-Gazump Verbesserung 2
+= Gitarren-Gazump, Verbesserung 2
 
 Guitar Gazump upgrade 3
-= Gitarren-Gazump Verbesserung 3
+= Gitarren-Gazump, Verbesserung 3
 
 Homing Ammo
 = Zielsuchende Munition
@@ -36836,13 +36836,13 @@ Saxophone Slam
 = Saxofon-Schlag
 
 Saxophone Slam upgrade 1
-= Saxofon-Schlag Verbesserung 1
+= Saxofon-Schlag, Verbesserung 1
 
 Saxophone Slam upgrade 2
-= Saxofon-Schlag Verbesserung 2
+= Saxofon-Schlag, Verbesserung 2
 
 Saxophone Slam upgrade 3
-= Saxofon-Schlag Verbesserung 3
+= Saxofon-Schlag, Verbesserung 3
 
 Slam
 = Stampfer
@@ -36911,25 +36911,25 @@ Triangle Trample
 = Triangel-Trampler
 
 Triangle Trample upgrade 1
-= Triangel-Trampler Verbesserung 1
+= Triangel-Trampler, Verbesserung 1
 
 Triangle Trample upgrade 2
-= Triangel-Trampler Verbesserung 2
+= Triangel-Trampler, Verbesserung 2
 
 Triangle Trample upgrade 3
-= Triangel-Trampler Verbesserung 3
+= Triangel-Trampler, Verbesserung 3
 
 Trombone Tremor
 = Posaunen-Beben
 
 Trombone Tremor upgrade 1
-= Posaunen-Beben Verbesserung 1
+= Posaunen-Beben, Verbesserung 1
 
 Trombone Tremor upgrade 2
-= Posaunen-Beben Verbesserung 2
+= Posaunen-Beben, Verbesserung 2
 
 Trombone Tremor upgrade 3
-= Posaunen-Beben Verbesserung 3
+= Posaunen-Beben, Verbesserung 3
 
 Vine leaping
 = Lianenspringen
@@ -37650,7 +37650,7 @@ Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (
 = Spielansicht (Original und Ultimate): Gems, Crystals, Growth Points, Skill Orbs (nur senkbar), die Waffenelement-Stapel, die du besitzt, mit einer Schaltfläche Max. Herstellungsmaterialien, und die Skillpunkte jedes fortgeschrittenen Offiziers; beide AES-Blöcke und ihre Seeds werden berücksichtigt
 
 Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save
-= Spielansicht (Story-Modus, PC): Bargeld, Ehre, die Gesundheits-, Ausdauer- und Dead-Eye-Kerne samt XP, Gewicht, gespeicherte Gesundheit, Lagerkasse, Munition der Satteltasche, Verbrauchsgüter, Kräuter und Vorräte (auch Goldbarren), Bindungs-EP, Schmutz und Hunger der Pferde, Verschleiß, Rost, Ruß und Schmutz jeder Schusswaffe, 17 Statistiken und die Uhr; Kopfgelder werden angezeigt. Fehlende Vorräte lassen sich der Satteltasche hinzufügen (experimentell). Herausforderungsränge der neun Story-Herausforderungen sowie Häkchen für studiert, entdeckt und besessen im Kompendium. Entschlüsselt, mit neu geschriebenen Prüfsummen, und beim Speichern verschlüsselt
+= Spielansicht (Story-Modus, PC): Bargeld, Ehre, die Gesundheits-, Ausdauer- und Dead-Eye-Kerne samt EP, Gewicht, gespeicherte Gesundheit, Lagerkasse, Munition der Satteltasche, Verbrauchsgüter, Kräuter und Vorräte (auch Goldbarren), Bindungs-EP, Schmutz und Hunger der Pferde, Verschleiß, Rost, Ruß und Schmutz jeder Schusswaffe, 17 Statistiken und die Uhr; Kopfgelder werden angezeigt. Fehlende Vorräte lassen sich der Satteltasche hinzufügen (experimentell). Herausforderungsränge der neun Story-Herausforderungen sowie Häkchen für studiert, entdeckt und besessen im Kompendium. Entschlüsselt, mit neu geschriebenen Prüfsummen, und beim Speichern verschlüsselt
 
 Game screen (the original 2008 release): the shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is rewritten
 = Spielansicht (Originalversion von 2008): die gemeinsamen Growth Points und Life, Musou, Attack, Defense und Speed jedes Offiziers; die Prüfsumme wird neu geschrieben
@@ -37683,7 +37683,7 @@ Game screen: Beli and the quantity of every coin you own. The encrypted save is 
 = Spielansicht: Beli und die Menge jeder Münze, die du besitzt. Der verschlüsselte Spielstand wird geöffnet und die Objektprüfsummen bleiben korrekt
 
 Game screen: Blackstone, the Ark's bonus points and slots, and each Techpriest's level, XP, skill points, slot points and augment capacity. Values are patched in place and the checksum in SaveState.sav is written again
-= Spielansicht: Blackstone, die Bonuspunkte und Slots der Arche sowie Level, XP, Skillpunkte, Slotpunkte und Augment-Kapazität jedes Techpriesters. Die Werte werden direkt gepatcht und die Prüfsumme in SaveState.sav wird neu geschrieben
+= Spielansicht: Blackstone, die Bonuspunkte und Slots der Arche sowie Level, EP, Skillpunkte, Slotpunkte und Augment-Kapazität jedes Techpriesters. Die Werte werden direkt gepatcht und die Prüfsumme in SaveState.sav wird neu geschrieben
 
 Game screen: CP (money) and its limit, PP, garage size and the race records
 = Spielansicht: CP (Geld) und sein Limit, PP, Garagengröße und die Rennrekorde
@@ -37797,7 +37797,7 @@ Game screen: cash, fuel, ammunition, supplies and the day of the expedition
 = Spielansicht: Bargeld, Treibstoff, Munition, Vorräte und der Tag der Expedition
 
 Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
-= Spielansicht: Bargeld, Level, XP sowie Skill- und Perk-Punkte des Profils, aus den eigenen Typdefinitionen der ADF-Datei gelesen und direkt bearbeitet
+= Spielansicht: Bargeld, Level, EP sowie Skill- und Perk-Punkte des Profils, aus den eigenen Typdefinitionen der ADF-Datei gelesen und direkt bearbeitet
 
 Game screen: cash
 = Spielansicht: Bargeld
@@ -37839,7 +37839,7 @@ Game screen: cookies in the bank and baked, counters, ascensions and the number 
 = Spielansicht: Cookies in der Bank und gebacken, Zähler, Aufstiege und die Anzahl jedes Gebäudes. Öffnet den exportierten Spielstandtext (base64) und schreibt ihn in derselben Form zurück; jeder andere Wert darin bleibt erhalten. In den Optionen exportieren, bearbeiten, dann importieren
 
 Game screen: credits and the minerals, player and class ranks with their XP, stat upgrade levels
-= Spielansicht: Credits und die Mineralien, Spieler- und Klassenränge mit ihrer XP, Werte-Upgrade-Stufen
+= Spielansicht: Credits und die Mineralien, Spieler- und Klassenränge mit ihrer EP, Werte-Upgrade-Stufen
 
 Game screen: credits, Praxis kits, crafting parts and ammo stacks; experience is shown. The game state is unpacked and packed again on save. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
 = Spielansicht: Credits, Praxis-Kits, Herstellungsteile und Munitionsstapel; die Erfahrung wird angezeigt. Der Spielzustand wird beim Speichern entpackt und wieder gepackt. Zuerst das Spiel schließen und Steam Cloud dafür ausschalten, sonst bringt Steam möglicherweise den alten Spielstand zurück
@@ -37854,7 +37854,7 @@ Game screen: credits, level, experience and each faction's reputation experience
 = Spielansicht: Credits, Level, Erfahrung und die Ruf-Erfahrung jeder Fraktion
 
 Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP and retirements, and the minerals and brewing ingredients
-= Spielansicht: Credits, Perk-Punkte, Vanity-Meisterschaft und Schmiede-XP, XP und Ruhestände jedes Zwergs sowie die Mineralien und Brauzutaten
+= Spielansicht: Credits, Perk-Punkte, Vanity-Meisterschaft und Schmiede-EP, EP und Ruhestände jedes Zwergs sowie die Mineralien und Brauzutaten
 
 Game screen: credits, the profit quota and what is paid towards it, quotas passed, the deadline, the current moon, ship upgrades in storage and the run's statistics (LCSaveFile1 to 3); your experience and rank (LCGeneralSaveData). Decrypted and encrypted again on save
 = Spielansicht: Credits, die Gewinnquote und was darauf eingezahlt wurde, erreichte Quoten, die Frist, der aktuelle Mond, gelagerte Schiffs-Upgrades und die Statistiken des Runs (LCSaveFile1 bis 3); deine Erfahrung und dein Rang (LCGeneralSaveData). Beim Speichern entschlüsselt und wieder verschlüsselt
@@ -37863,10 +37863,10 @@ Game screen: difficulty, experience, player level and the upgrades bought for Ba
 = Spielansicht: Schwierigkeitsgrad, Erfahrung, Spielerlevel und die für Batman und Catwoman gekauften Upgrades; der LZO-gepackte Spielstand wird entpackt und wieder gepackt. Spielstände eines brandneuen Spiels haben noch keine Erfahrung und werden nicht geöffnet
 
 Game screen: drachmae, XP and ability points, and the six crafting materials (olive wood, iron, soft leather, obsidian glass, precious gems, ancient tablets). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks
-= Spielansicht: Drachmen, XP und Fähigkeitspunkte sowie die sechs Herstellungsmaterialien (Olivenholz, Eisen, weiches Leder, Obsidianglas, Edelsteine, antike Tafeln). Der Spielstand wird entwürfelt (der Schlüssel des Kontos wird aus der Datei berechnet), entpackt und mit seinen Blockprüfungen wieder gepackt
+= Spielansicht: Drachmen, EP und Fähigkeitspunkte sowie die sechs Herstellungsmaterialien (Olivenholz, Eisen, weiches Leder, Obsidianglas, Edelsteine, antike Tafeln). Der Spielstand wird entwürfelt (der Schlüssel des Kontos wird aus der Datei berechnet), entpackt und mit seinen Blockprüfungen wieder gepackt
 
 Game screen: drachmae, XP, ability points and hard leather. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. The save ends with a 4-byte value that isn't understood yet and is kept as it is
-= Spielansicht: Drachmen, XP, Fähigkeitspunkte und hartes Leder. Der Spielstand wird entwürfelt (der Schlüssel des Kontos wird aus der Datei berechnet), entpackt und mit seinen Blockprüfungen wieder gepackt. Der Spielstand endet mit einem 4-Byte-Wert, der noch nicht verstanden ist und unverändert beibehalten wird
+= Spielansicht: Drachmen, EP, Fähigkeitspunkte und hartes Leder. Der Spielstand wird entwürfelt (der Schlüssel des Kontos wird aus der Datei berechnet), entpackt und mit seinen Blockprüfungen wieder gepackt. Der Spielstand endet mit einem 4-Byte-Wert, der noch nicht verstanden ist und unverändert beibehalten wird
 
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right
 = Spielansicht: Gesundheit, Angriff, Verteidigung, Spezialleisten und Fertigkeitsplätze jedes Charakters. Der verschlüsselte Spielstand wird geöffnet und seine Prüfsumme bleibt korrekt
@@ -37887,7 +37887,7 @@ Game screen: each hero's experience and unlocked flag, and the gems, stars, food
 = Spielansicht: Erfahrung und Freischaltungs-Flag jedes Helden sowie Gems, Sterne, Nahrung, Beute, Ruhm und Gildenerfahrung eines laufenden Runs
 
 Game screen: each hero's gold, level, XP, health and focus, and the party's life pool. The gzip and UTF-16 wrapping is removed and put back on save
-= Spielansicht: Gold, Level, XP, Gesundheit und Fokus jedes Helden sowie der Lebenspool der Gruppe. Die gzip- und UTF-16-Hülle wird entfernt und beim Speichern wieder angebracht
+= Spielansicht: Gold, Level, EP, Gesundheit und Fokus jedes Helden sowie der Lebenspool der Gruppe. Die gzip- und UTF-16-Hülle wird entfernt und beim Speichern wieder angebracht
 
 Game screen: each hero's level, adventure points (earned and to spend), life, endurance, astral energy, eight attributes and every talent, with the party slot to tell your party from the cutscene copies. The SQLite save is edited in place; items and money are in the Tree
 = Spielansicht: Level, Abenteuerpunkte (verdient und zu vergeben), Leben, Ausdauer, Astralenergie, acht Attribute und jedes Talent jedes Helden, mit dem Gruppen-Slot, um deine Gruppe von den Zwischensequenz-Kopien zu unterscheiden. Der SQLite-Spielstand wird direkt bearbeitet; Gegenstände und Geld stehen im Baum
@@ -38133,7 +38133,7 @@ Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP
 = Spielansicht: Geld (Blätter), Level, EXP, JP und aktuelle HP/SP der acht Reisenden, Ausrüstung, Unterstützungsfähigkeiten, gelernte Jobfähigkeiten sowie Gegenstandsmengen nach Namen, direkt geändert.
 
 Game screen: money and face, cop and triad XP. The save is unscrambled and scrambled again, with its checksum, on save
-= Spielansicht: Geld sowie Face-, Cop- und Triad-XP. Der Spielstand wird beim Speichern entwürfelt und samt Prüfsumme wieder verwürfelt
+= Spielansicht: Geld sowie Face-, Cop- und Triad-EP. Der Spielstand wird beim Speichern entwürfelt und samt Prüfsumme wieder verwürfelt
 
 Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, the Zen Garden's plants, and the mini-game and puzzle trophies (with Win all buttons)
 = Spielansicht: Geld, Abenteuer-Level und Abschlüsse, Crazy Daves Laden, Vorräte, Survival-Fortschritt die Pflanzen des Zen-Gartens sowie die Minispiel- und Rätsel-Trophäen (mit Schaltflächen „Alle gewinnen“)
@@ -38154,7 +38154,7 @@ Game screen: money, coins, Battle Points, badges and the difficulty; every Poké
 = Spielansicht: Geld, Münzen, Kampfpunkte, Abzeichen und der Schwierigkeitsgrad; jedes Pokémon im Team und in den PC-Boxen mit seiner Spezies oder Kopf und Körper seiner Fusion, Spitzname, Level, Wesen, Fähigkeit, Shiny, gehaltenem Gegenstand, Attacken, IVs und EVs, wobei die Werte mitgeführt werden; und der Beutel, in dem du Mengen ändern und Gegenstände hinzufügen oder entfernen kannst
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
-= Spielansicht: Geld, Level, XP, Trefferpunkte, Attribute, Fertigkeiten nach Namen und nicht vergebene Punkte jedes Rangers, Gegenstandsmengen, Ruhm und Fraktionsruf; wird beim Speichern (LZF) entpackt und wieder gepackt.
+= Spielansicht: Geld, Level, EP, Trefferpunkte, Attribute, Fertigkeiten nach Namen und nicht vergebene Punkte jedes Rangers, Gegenstandsmengen, Ruhm und Fraktionsruf; wird beim Speichern (LZF) entpackt und wieder gepackt.
 
 Game screen: money, experience and skill orbs for each of the five playable characters. The save has no checksum
 = Spielansicht: Geld, Erfahrung und Skill-Orbs für jeden der fünf spielbaren Charaktere. Der Spielstand hat keine Prüfsumme
@@ -38235,7 +38235,7 @@ Game screen: per slot the location, ryo, armour, weapon level, item, the money g
 = Spielansicht: pro Slot der Ort, Ryo, Rüstung, Waffenlevel, Gegenstand, das an Kenzo und Kensuke gegebene Geld, die Chain Pipe und das Underwater Device sowie die Sprach- und Soundoptionen. Die CRC jedes Blocks wird beim Speichern neu berechnet; Controller-Pak-Spielstände (.mpk, .srm) und die japanische .sra lassen sich beide öffnen
 
 Game screen: permanent upgrade ranks, kills, wins and XP carried over. Plain XML
-= Spielansicht: Ränge der permanenten Upgrades, Kills, Siege und übernommene XP. Reines XML
+= Spielansicht: Ränge der permanenten Upgrades, Kills, Siege und übernommene EP. Reines XML
 
 Game screen: pg (money), the difficulty, each party member's level, experience, HP and MP, special ability points and the character stat raises, and how many of each item is in the bag; the SAVE header and zlib packing are handled
 = Spielansicht: pg (Geld), der Schwierigkeitsgrad, Level, Erfahrung, HP und MP jedes Gruppenmitglieds, Spezialfähigkeitspunkte und die Charakterwerte-Steigerungen sowie wie viele von jedem Gegenstand im Beutel sind; der SAVE-Header und die zlib-Packung werden berücksichtigt
@@ -38259,7 +38259,7 @@ Game screen: score, lives, level, health, mana, the four stats, points to spend 
 = Spielansicht: Punktzahl, Leben, Level, Gesundheit, Mana, die vier Werte, zu vergebende Punkte und die Munition jeder Waffe
 
 Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, population and levels, the squad level, and each squad member's level, XP, health, sanity and mutation points
-= Spielansicht: Schrott, Waffenteile und Medipacks, die Artefaktpunkte der Arche, Bevölkerung und Level, das Trupplevel sowie Level, XP, Gesundheit, Verstand und Mutationspunkte jedes Truppmitglieds
+= Spielansicht: Schrott, Waffenteile und Medipacks, die Artefaktpunkte der Arche, Bevölkerung und Level, das Trupplevel sowie Level, EP, Gesundheit, Verstand und Mutationspunkte jedes Truppmitglieds
 
 Game screen: scrap. The save's scrambling is undone and redone and its check value is kept valid (both copies of the value are written); the rest of the save is kept. Steam Cloud restores old saves over edited ones, so switch it off for the game
 = Spielansicht: Schrott. Die Verschleierung des Spielstands wird rückgängig gemacht und wieder angewendet und sein Prüfwert bleibt gültig (beide Kopien des Werts werden geschrieben); der Rest des Spielstands bleibt erhalten. Steam Cloud stellt alte Spielstände über bearbeitete wieder her, daher für das Spiel ausschalten
@@ -40352,7 +40352,7 @@ Left upper leg
 = Linker Oberschenkel
 
 Lower torso
-= Unterer Oberkörper
+= Unterer Torso
 
 Neck
 = Hals
@@ -40388,7 +40388,7 @@ Unhappiness
 = Unglück
 
 Upper torso
-= Oberer Oberkörper
+= Oberer Torso
 
 Weight (kg)
 = Gewicht (kg)
@@ -41036,7 +41036,7 @@ Orcs and tribes
 = Orks und Stämme
 
 Game screen: the game's lifetime statistics (Mirian and skill points earned, highest level, quests, gear, kills of every enemy kind, how you kill, orcs branded, dominated and recruited). The save is decrypted with the user id in its file name and encrypted again with its checksum written; your current Mirian, XP, gear and orcs are not mapped yet
-= Spielansicht: die Lebensstatistiken des Spiels (verdiente Mirian und Fertigkeitspunkte, höchste Stufe, Quests, Ausrüstung, Besiegte jeder Gegnerart, Tötungsarten, gebrandmarkte, beherrschte und rekrutierte Orks). Der Spielstand wird mit der Nutzer-ID aus dem Dateinamen entschlüsselt und mit neu geschriebener Prüfsumme wieder verschlüsselt; deine aktuellen Mirian, XP, Ausrüstung und Orks sind noch nicht zugeordnet
+= Spielansicht: die Lebensstatistiken des Spiels (verdiente Mirian und Fertigkeitspunkte, höchste Stufe, Quests, Ausrüstung, Besiegte jeder Gegnerart, Tötungsarten, gebrandmarkte, beherrschte und rekrutierte Orks). Der Spielstand wird mit der Nutzer-ID aus dem Dateinamen entschlüsselt und mit neu geschriebener Prüfsumme wieder verschlüsselt; deine aktuellen Mirian, EP, Ausrüstung und Orks sind noch nicht zugeordnet
 
 <user id>_ShadowOfWar.sav (the _1 to _5 files are the game's own backups)
 = <Nutzer-ID>_ShadowOfWar.sav (die Dateien _1 bis _5 sind die eigenen Sicherungen des Spiels)
@@ -43500,7 +43500,7 @@ Score Display
 = Punkteanzeige
 
 Random Stage
-= Zufallsstage
+= Zufällige Stage
 
 Close the emulator first. The file keeps the save in every block numbered 1; an edit is written to all of them and each block's check is made again. Trophies, records and the rest of the file are not edited.
 = Schließe zuerst den Emulator. Die Datei hält den Spielstand in jedem Block mit der Nummer 1; eine Änderung wird in alle geschrieben und die Prüfsumme jedes Blocks neu berechnet. Trophäen, Rekorde und der Rest der Datei werden nicht bearbeitet.
@@ -45405,7 +45405,7 @@ No stackable items here.
 = Hier gibt es keine stapelbaren Gegenstände.
 
 V's inventory has no stackable items in this save. Other values: use Value search with a number you know.
-= Vs Inventar enthält in diesem Spielstand keine stapelbaren Gegenstände. Andere Werte: Nutze die Wertesuche mit einer Zahl, die du kennst.
+= Vs Inventar enthält in diesem Spielstand keine stapelbaren Gegenstände. Andere Werte: Nutze die Wertsuche mit einer Zahl, die du kennst.
 
 V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
 = V trägt höchstens 1.000 Pistolen- und schwere Munition, 200 Schrot- und 100 Scharfschützenmunition.
@@ -45826,7 +45826,7 @@ Pursuit
 = Verfolgung
 
 Play recognition
-= Spielerkennung
+= Spielzüge erkennen
 
 Man coverage
 = Manndeckung
@@ -46070,13 +46070,13 @@ Magic Defense
 = Magische Verteidigung
 
 Slot 1 party
-= Spielstand 1: Gruppe
+= Slot 1: Gruppe
 
 Slot 2 party
-= Spielstand 2: Gruppe
+= Slot 2: Gruppe
 
 Slot 3 party
-= Spielstand 3: Gruppe
+= Slot 3: Gruppe
 
 Slot 4 party
 = Slot 4: Gruppe
@@ -47257,7 +47257,7 @@ Hot-Headed
 = Hitzkopf
 
 Infant
-= Kleinkind (Säugling)
+= Säugling
 
 Interior Decorator
 = Innenausstatter
@@ -47543,7 +47543,7 @@ Tab {0}
 = Tab {0}
 
 {0} tabs
-= {0} Tab
+= {0} Tabs
 
 This tab is empty.
 = Dieser Tab ist leer.
@@ -48667,10 +48667,10 @@ this program isn't allowed to read it (check the file's permissions, or close th
 
 # src/game_ui/larian.rs (abilities and talents)
 Combat abilities
-= Kampffertigkeiten
+= Kampffähigkeiten
 
 Civil abilities
-= Zivile Fertigkeiten
+= Zivile Fähigkeiten
 
 Points spent on each ability, before items and talents: combat abilities go to 10, civil abilities to 5. Ability points not yet spent are under Character.
 = Punkte in jeder Fertigkeit, vor Gegenständen und Talenten: Kampffertigkeiten gehen bis 10, zivile Fertigkeiten bis 5. Noch nicht verteilte Fertigkeitspunkte stehen unter Charakter.
@@ -49043,7 +49043,7 @@ Completed as Chalice, player 2
 = Als Ms. Chalice abgeschlossen, Spieler 2
 
 Difficulty beaten
-= Besiegter Schwierigkeitsgrad
+= Geschaffter Schwierigkeitsgrad
 
 Equipped, player {0}
 = Ausgerüstet, Spieler {0}
@@ -51971,7 +51971,7 @@ Carried items to 99
 = Getragene Gegenstände auf 99
 
 Changing the level sets the EXP it starts at. HP and MP above the maximum are cut back by the game.
-= Eine neue Stufe setzt auch die EP, mit denen sie beginnt. LP und MP über dem Maximum kürzt das Spiel.
+= Eine neue Stufe setzt auch die EP, mit denen sie beginnt. HP und MP über dem Maximum kürzt das Spiel.
 
 Every ordinary item the party carries is at 99 already.
 = Alle gewöhnlichen Gegenstände der Gruppe sind schon bei 99.
@@ -52291,7 +52291,7 @@ This map file only holds the copy of JC Denton from when he last left this map; 
 = Diese Kartendatei enthält nur die Kopie von JC Denton von dem Zeitpunkt, als er diese Karte zuletzt verlassen hat; das Spiel lädt ihn von der Karte, auf der du beim Speichern warst (ihr Name steht in SaveInfo.dxs im selben Ordner). Öffne die .dxs-Datei dieser Karte, um ihn zu bearbeiten; diese Kopie wird nur lesbar angezeigt.
 
 Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, verschlüsselt) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+= Ren'Py · RPG Maker 2000/2003/EP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, verschlüsselt) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
 
 # src/game_ui/story.rs
 
@@ -54564,7 +54564,7 @@ Game screen: coins
 = Spielansicht: Münzen
 
 the save file, which has no extension
-= die Speicherdatei ohne Dateiendung
+= die Spielstanddatei ohne Dateiendung
 
 Game screen: money and development points
 = Spielansicht: Geld und Entwicklungspunkte
@@ -55686,10 +55686,10 @@ Food and ingredients
 = Essen und Zutaten
 
 Game screen: money, and each character's HP and SP
-= Spielansicht: Geld sowie LP und SP jeder Figur
+= Spielansicht: Geld sowie HP und SP jeder Figur
 
 sudeki.fish from a SAVESLOT folder. Money, and each character's HP and SP. Close the game first.
-= sudeki.fish aus einem SAVESLOT-Ordner. Geld sowie LP und SP jeder Figur. Schließe zuerst das Spiel.
+= sudeki.fish aus einem SAVESLOT-Ordner. Geld sowie HP und SP jeder Figur. Schließe zuerst das Spiel.
 
 Game screen: Batman's health and experience
 = Spielansicht: Batmans Gesundheit und Erfahrung
@@ -58429,25 +58429,25 @@ Chao Kindergarten
 = Chao-Kindergarten
 
 Hero Garden
-= Held-Garten
+= Heldengarten
 
 Dark Garden
-= Dunkel-Garten
+= Dunkler Garten
 
 Beginner Race
-= Anfänger-Rennen
+= Anfängerrennen
 
 Jewel Race
-= Juwel-Rennen
+= Juwelenrennen
 
 Challenge Race
-= Herausforderung-Rennen
+= Herausforderungsrennen
 
 Hero Race
-= Held-Rennen
+= Heldenrennen
 
 Dark Race
-= Dunkel-Rennen
+= Dunkles Rennen
 
 Party Race
 = Party-Rennen
@@ -58456,7 +58456,7 @@ Beginner: Crab Pool
 = Anfänger: Krabbenteich
 
 Beginner: Stump Valley
-= Anfänger: Stumpftal
+= Anfänger: Baumstumpftal
 
 Beginner: Mushroom Forest
 = Anfänger: Pilzwald
@@ -60382,10 +60382,10 @@ Game screen: money, data disks, health and stamina
 = Spielansicht: Geld, Datendisks, Gesundheit und Ausdauer
 
 CristalesSaveData.csd from AppData\LocalLow\Dreams Uncorpored LLC\Cristales. The gold of every save slot, and the level, experience, HP and MP of everyone in the party. Close the game first.
-= CristalesSaveData.csd aus AppData\LocalLow\Dreams Uncorpored LLC\Cristales. Das Gold jedes Speicherplatzes sowie Stufe, Erfahrung, LP und MP aller in der Gruppe. Schließe zuerst das Spiel.
+= CristalesSaveData.csd aus AppData\LocalLow\Dreams Uncorpored LLC\Cristales. Das Gold jedes Speicherplatzes sowie Stufe, Erfahrung, HP und MP aller in der Gruppe. Schließe zuerst das Spiel.
 
 Game screen: the gold of every save slot, and the level, experience, HP and MP of everyone in the party
-= Spielansicht: das Gold jedes Speicherplatzes sowie Stufe, Erfahrung, LP und MP aller in der Gruppe
+= Spielansicht: das Gold jedes Speicherplatzes sowie Stufe, Erfahrung, HP und MP aller in der Gruppe
 
 SaveData_1.sav from AppData\LocalLow\Zoink Games\Lost In Random. The coins you carry. Close the game first.
 = SaveData_1.sav aus AppData\LocalLow\Zoink Games\Lost In Random. Die Münzen, die du bei dir hast. Schließe zuerst das Spiel.
@@ -61152,7 +61152,7 @@ Game screen (story mode, PC): cash, health, armor, special ability, wanted level
 = Spielansicht (Story-Modus, PC): Bargeld, Gesundheit, Schutzweste, Spezialfähigkeit, Fahndungslevel und Fähigkeiten aller drei Figuren, ihre Waffen mit Zubehör, Geschäfte, Sammelobjekte, die 100-%-Checkliste, Statistiken und die Uhrzeit
 
 Game screen: guilders, kingsguilders and tokens, difficulty, each party member's experience, HP and MP, and all 554 remedies, sweets, meals, ingredients and materials by name, with a Max crafting materials button
-= Spielansicht: Gulden, Königsgulden und Marken, Schwierigkeit, Erfahrung, LP und MP jedes Gruppenmitglieds sowie alle 554 Heilmittel, Süßigkeiten, Gerichte, Zutaten und Materialien mit Namen, mit einem Knopf „Herstellungsmaterialien auf Maximum“
+= Spielansicht: Gulden, Königsgulden und Marken, Schwierigkeit, Erfahrung, HP und MP jedes Gruppenmitglieds sowie alle 554 Heilmittel, Süßigkeiten, Gerichte, Zutaten und Materialien mit Namen, mit einem Knopf „Herstellungsmaterialien auf Maximum“
 
 Game screen: money, health, armor and weapons by slot, body stats, skills, girlfriends, collectibles, territories and statistics, the next mission of 24 story contacts, the clock and weather
 = Spielansicht: Geld, Gesundheit, Panzerung und Waffen je Platz, Körperwerte, Fertigkeiten, Freundinnen, Sammelobjekte, Gebiete und Statistiken, die nächste Mission von 24 Story-Kontakten, Uhrzeit und Wetter
@@ -63686,7 +63686,7 @@ Tower
 = Turm
 
 Defensive
-= Defensive
+= Defensiv
 
 # Rayman Redemption
 

@@ -212,6 +212,12 @@ pub fn trf(s: &'static str, args: &[&dyn std::fmt::Display]) -> String {
     out
 }
 
+/// `label` and what it names, with a colon spaced as the language in use writes it.
+pub fn labelled(label: &str, what: &str) -> String {
+    let space = if current().code == "fr" { "\u{a0}" } else { "" };
+    format!("{label}{space}: {what}")
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;

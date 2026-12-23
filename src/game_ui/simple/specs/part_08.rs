@@ -713,7 +713,7 @@ pub(super) const SMO: Spec = Spec {
     tables: &[
         Table { title: "Power Moons", path: "/Moons", name: &["/Moon"], only: &[], cols: &[("Kingdom", "/Kingdom"), ("Collected", "/Collected")], names: &[] },
         Table { title: "Outfits", path: "/Outfits", name: &[], only: &[], cols: &[("Owned", "/Owned")], names: &[] },
-        Table { title: "Caps", path: "/Caps", name: &[], only: &[], cols: &[("Owned", "/Owned")], names: &[] },
+        Table { title: "Hats", path: "/Hats", name: &[], only: &[], cols: &[("Owned", "/Owned")], names: &[] },
         Table { title: "Souvenirs", path: "/Souvenirs", name: &[], only: &[], cols: &[("Owned", "/Owned")], names: &[] },
         Table { title: "Stickers", path: "/Stickers", name: &[], only: &[], cols: &[("Owned", "/Owned")], names: &[] },
     ],

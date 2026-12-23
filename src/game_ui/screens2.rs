@@ -1139,7 +1139,7 @@ pub fn civ5(ui: &mut Ui, cx: &mut GameCtx) {
     let mut sub = vec![cx.int("/Game/Turn").map(|t| trf("Turn {0}", &[&t])).unwrap_or_default()];
     for k in ["Difficulty", "Speed", "Map size", "Map"] {
         if let Some(v) = cx.text(&format!("/Game/{k}")) {
-            sub.push(format!("{}: {v}", crate::i18n::tr_any(k)));
+            sub.push(crate::i18n::labelled(crate::i18n::tr_any(k), &v));
         }
     }
     let name = cx.text("/Game/Civilization").unwrap_or_default();
@@ -1227,7 +1227,7 @@ pub fn civ6(ui: &mut Ui, cx: &mut GameCtx) {
     let mut sub = vec![turn];
     for k in ["Speed", "Map size", "Map"] {
         if let Some(v) = cx.text(&format!("/Game/{k}")) {
-            sub.push(format!("{}: {v}", crate::i18n::tr_any(k)));
+            sub.push(crate::i18n::labelled(crate::i18n::tr_any(k), &v));
         }
     }
     let civs: Vec<String> = match cx.get("/Civilizations") {
@@ -1323,7 +1323,7 @@ pub fn civ7(ui: &mut Ui, cx: &mut GameCtx) {
     let mut sub = vec![cx.int("/Game/Turn").map(|t| trf("Turn {0}", &[&t])).unwrap_or_default()];
     for k in ["Era", "Speed", "Map size", "Difficulty"] {
         if let Some(v) = cx.text(&format!("/Game/{k}")) {
-            sub.push(format!("{}: {v}", crate::i18n::tr_any(k)));
+            sub.push(crate::i18n::labelled(crate::i18n::tr_any(k), &v));
         }
     }
     let civs: Vec<String> = match cx.get("/Civilizations") {

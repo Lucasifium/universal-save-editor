@@ -853,7 +853,7 @@ fn max_button(ui: &Ui, cx: &mut GameCtx, l: &List, many: bool) {
     let tip = format!("{}{}", crate::i18n::tr_any(m.about), if m.estimate { format!(" {}", crate::i18n::tr("The cap is an estimate from community guides.")) } else { String::new() });
     let mut label = if m.label.is_empty() { tr("Max crafting materials") } else { crate::i18n::tr_any(m.label) }.to_string();
     if many {
-        label = format!("{label}: {}", crate::i18n::tr_any(l.title));
+        label = crate::i18n::labelled(&label, crate::i18n::tr_any(l.title));
     }
     // The number only where every material goes to it.
     if m.cap != 0 && m.caps.is_empty() {
@@ -936,7 +936,7 @@ fn tr_text(s: &str) -> String {
         return t.to_string();
     }
     if let Some((head, rest)) = s.split_once(": ") {
-        return format!("{}: {}", tr_text(head), tr_text(rest));
+        return crate::i18n::labelled(&tr_text(head), &tr_text(rest));
     }
     // "Slot 2", "Mario 1": a name and a number.
     if let Some((word, n)) = s.rsplit_once(' ') {

@@ -15,7 +15,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let names: Vec<String> = PARTY.iter().map(|n| n.to_string()).collect();
     panel(ui, &tr("Licenses"), |ui| {
         let who = PARTY[tabs(ui, "ff12_license_who", &names).min(PARTY.len() - 1)];
-        ticks(ui, cx, &format!("/Characters/{who}/Licenses"), &format!("{}: {who}", tr("Learn all licenses")));
+        ticks(ui, cx, &format!("/Characters/{who}/Licenses"), &crate::i18n::labelled(tr("Learn all licenses"), who));
         if cx.get("/Characters/Vaan/Second job").is_some() {
             ui.weak(tr("Quickenings, Espers and the second license board are shown only. Pick a second job under Jobs and gear to open the second board."));
         } else {
