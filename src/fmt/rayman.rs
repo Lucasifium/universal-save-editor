@@ -11,7 +11,8 @@ use crate::tree::TreeDoc;
 pub const KIND: &str = "Rayman save";
 
 pub fn looks(d: &[u8]) -> bool {
-    is_save(d, 1) && title(d).starts_with("Rayman pas")
+    // "Rayman", the three letters of the slot's name and the completion rate.
+    is_save(d, 1) && d[4..].starts_with(b"Rayman ") && d[14] == b' ' && d[15..18].iter().all(u8::is_ascii_digit) && d[18] == b'%'
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {

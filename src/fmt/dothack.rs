@@ -98,18 +98,21 @@ fn is_system(name: &str) -> bool {
     name.rsplit('/').next().is_some_and(|n| n.ends_with("DOTHACK"))
 }
 
-/// True when `name` is the slot file of a .hack save folder.
+/// True when `name` is the slot file of a .hack or .hack//G.U. save folder.
 pub fn is_slot_file(name: &str) -> bool {
-    slot_number(name).is_some()
+    slot_number(name).is_some() || super::hackgu::slot_number(name).is_some()
 }
 
 pub fn is_system_file(name: &str) -> bool {
-    is_system(name)
+    is_system(name) || super::hackgu::is_system(name)
 }
 
 /// The system file with the entry of slot file `name` (its new bytes are `slot`) brought up to date:
 /// the 16-bit byte sum, and, for a slot in use, the level, name and play time shown in the preview.
 pub fn system_after(name: &str, sys: &[u8], slot: &[u8]) -> Option<Vec<u8>> {
+    if let Some(k) = super::hackgu::slot_number(name) {
+        return super::hackgu::system_after(k, sys, slot);
+    }
     let k = slot_number(name)?;
     if sys.len() < 12 * 0x1c || !SIZES.contains(&slot.len()) {
         return None;

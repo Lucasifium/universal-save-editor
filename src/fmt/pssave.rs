@@ -468,14 +468,26 @@ const PSV_KEYS: [[u8; 16]; 2] = [
 ];
 const PSV_IV: [u8; 16] = [0xB3, 0x0F, 0xFE, 0xED, 0xB7, 0xDC, 0x5E, 0xB7, 0x13, 0x3D, 0xA6, 0x0D, 0x1B, 0x6B, 0x2C, 0xDC];
 
-/// The signature a `.psv` should carry: HMAC-SHA1 over the file (signature zeroed), keyed
-/// from the salt at 0x08.
+/// The signature a `.psv` should carry.
 pub fn psv_signature(d: &[u8]) -> Option<[u8; 20]> {
+    signature(d, *d.get(0x3C)?, 0x08)
+}
+
+/// Signs a PSP or Vita PlayStation card (`.vmp`) again, as a PlayStation save's `.psv` is.
+pub fn vmp_sign(d: &mut [u8]) {
+    if let Some(s) = signature(d, 1, 0x0C) {
+        d[0x20..0x34].copy_from_slice(&s);
+    }
+}
+
+/// HMAC-SHA1 over the file with its signature zeroed, keyed from the salt just before it.
+fn signature(d: &[u8], kind: u8, salt: usize) -> Option<[u8; 20]> {
     use aes::cipher::{BlockDecrypt, BlockEncrypt, KeyInit};
     use hmac::Mac;
-    let seed = d.get(8..0x1C)?;
+    let place = salt + 0x14;
+    let seed = d.get(salt..place)?;
     let mut key = [0u8; 0x40];
-    match d.get(0x3C)? {
+    match kind {
         1 => {
             let c = aes::Aes128::new((&PSV_KEYS[1]).into());
             let mut a = aes::Block::clone_from_slice(&seed[..16]);
@@ -507,9 +519,9 @@ pub fn psv_signature(d: &[u8]) -> Option<[u8; 20]> {
         _ => return None,
     }
     let mut m = <hmac::Hmac<sha1::Sha1> as Mac>::new_from_slice(&key[..0x14]).ok()?;
-    m.update(&d[..0x1C]);
+    m.update(&d[..place]);
     m.update(&[0; 0x14]);
-    m.update(d.get(0x30..)?);
+    m.update(d.get(place + 0x14..)?);
     Some(m.finalize().into_bytes().into())
 }
 
