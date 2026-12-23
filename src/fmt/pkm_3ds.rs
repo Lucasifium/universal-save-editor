@@ -256,7 +256,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         params.push(*o);
         params.push(*l);
     }
-    Ok(b.finish(g, d.to_vec(), root, kind, Finish::Custom(finish, params), EXPORTED))
+    Ok(b.finish(g, d.to_vec(), root, kind, Finish(finish, params), EXPORTED))
 }
 
 #[cfg(test)]

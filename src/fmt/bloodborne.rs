@@ -72,7 +72,7 @@ pub fn looks(d: &[u8]) -> bool {
     name_at(d).is_some_and(|n| stats_ok(d, n))
 }
 
-fn put(d: &mut [u8], at: usize, v: u32) {
+pub(super) fn put(d: &mut [u8], at: usize, v: u32) {
     if let Some(b) = d.get_mut(at..at + 4) {
         b.copy_from_slice(&v.to_le_bytes());
     }

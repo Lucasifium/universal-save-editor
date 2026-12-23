@@ -132,6 +132,7 @@ pub fn names() -> &'static Names {
     })
 }
 
+/// The name at a place of a table, or `#n` when the table has none for it.
 pub fn name_of(table: &[String], i: usize) -> String {
     match table.get(i) {
         _ if i == 0 => NONE.into(),
@@ -140,6 +141,7 @@ pub fn name_of(table: &[String], i: usize) -> String {
     }
 }
 
+/// The place of a name (case-insensitive) or `#n`.
 pub fn index_of(table: &[String], name: &str) -> Option<usize> {
     let n = name.trim();
     if n.eq_ignore_ascii_case(NONE) || n.is_empty() {
@@ -836,9 +838,7 @@ pub struct Mon {
 
 /// How the edited bytes become a file again (checksums, re-encryption).
 #[derive(Clone, Debug)]
-pub enum Finish {
-    Custom(fn(&mut Vec<u8>, &[usize]) -> Result<Vec<u8>, String>, Vec<usize>),
-}
+pub struct Finish(pub fn(&mut Vec<u8>, &[usize]) -> Result<Vec<u8>, String>, pub Vec<usize>);
 
 #[derive(Clone, Debug)]
 pub struct PkBackend {
@@ -1194,9 +1194,7 @@ impl Backend for PkBackend {
         let n = names();
         let mut out = self.raw.clone();
         if changes.is_empty() {
-            return match &self.finish {
-                Finish::Custom(f, p) => f(&mut out, p),
-            };
+            return (self.finish.0)(&mut out, &self.finish.1);
         }
         let mut mons: HashMap<usize, Pk> = HashMap::new();
         let mut new_shape: HashSet<usize> = HashSet::new();
@@ -1407,9 +1405,7 @@ impl Backend for PkBackend {
             lgpe::check_gaps(&self.raw, &out)?;
         }
         self.check_gaps(&out)?;
-        match &self.finish {
-            Finish::Custom(f, p) => f(&mut out, p),
-        }
+        (self.finish.0)(&mut out, &self.finish.1)
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {

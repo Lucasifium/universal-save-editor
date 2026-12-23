@@ -18,7 +18,7 @@ const ROWS_MAX: usize = 200;
 pub const ABOUT: &str = tx("Raises every stack of wood, thatch, metal, hide and other plain materials to the game's stack size, in your inventory and in storage. Single pieces, Element and boss tributes are left alone.");
 
 /// "1", "2"… under `base`, in number order.
-fn rows(cx: &GameCtx, base: &str) -> Vec<String> {
+pub(super) fn rows(cx: &GameCtx, base: &str) -> Vec<String> {
     let n = cx.get(base).and_then(Value::as_object).map_or(0, |m| m.len());
     (1..=n).map(|i| format!("{base}/{i}")).collect()
 }

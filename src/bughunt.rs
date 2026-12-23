@@ -9,6 +9,7 @@
 //! Every saved edit is also held to the app's write rule (`formats::verified`): the file written must read
 //! back as the edited document.
 
+use crate::app::root;
 use crate::formats::{decode_with, describe, encode, same_layers, Content, Decoded, Options};
 use serde_json::Value;
 use std::panic::{catch_unwind, AssertUnwindSafe};
@@ -43,14 +44,6 @@ fn tweak(v: &Value, choices: Option<&Vec<String>>, attempt: usize) -> Option<Val
         }),
         _ => return None,
     })
-}
-
-fn root(c: &Content) -> Option<&Value> {
-    match c {
-        Content::Json { value, .. } => Some(value),
-        Content::Tree(t) => Some(&t.view),
-        _ => None,
-    }
 }
 
 /// Re-open edited bytes and list pointers whose values differ from what we set.

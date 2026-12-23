@@ -7,6 +7,7 @@
 //! section shows at most `SECTION_BUDGET` values; the player's own country is always shown
 //! in full. Binary (ironman) saves are read by `pdxbin`.
 
+use super::pdxbin::text_of as decode;
 use crate::pointers::{PtrMap, ROOT};
 use crate::tree::{esc, unique_key, Backend, TreeDoc};
 use serde_json::{Map, Value};
@@ -163,14 +164,6 @@ enum Field {
     Above,
     /// A field or inside one: shown in full.
     Inside,
-}
-
-fn decode(b: &[u8], utf8: bool) -> String {
-    if utf8 {
-        String::from_utf8_lossy(b).into_owned()
-    } else {
-        b.iter().map(|&c| super::bethesda_cp1252(c)).collect()
-    }
 }
 
 /// Whether `ptr` is `focus`, inside it, or on the way to it.

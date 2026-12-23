@@ -17,6 +17,7 @@
 //! codec (Oodle only with the library the game installs, loaded from this computer) and
 //! sealed with a fresh nonce, and the directory is written again.
 
+use super::doometernal::j0;
 use aes::cipher::{BlockEncrypt, KeyInit};
 use aes::Aes256;
 use serde_json::{Map, Value};
@@ -55,13 +56,6 @@ fn ctr(c: &Aes256, j0: u128, data: &mut [u8]) {
             *b ^= k;
         }
     }
-}
-
-fn j0(nonce: &[u8]) -> u128 {
-    let mut b = [0u8; 16];
-    b[..12].copy_from_slice(nonce);
-    b[15] = 1;
-    u128::from_be_bytes(b)
 }
 
 fn unseal(b: &[u8]) -> Option<Vec<u8>> {

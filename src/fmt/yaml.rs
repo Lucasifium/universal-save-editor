@@ -154,7 +154,7 @@ impl Backend for YamlBackend {
     }
 }
 
-fn register(v: &Value, ptr: &str, editable: &mut HashMap<String, usize>) {
+pub(super) fn register(v: &Value, ptr: &str, editable: &mut HashMap<String, usize>) {
     match v {
         Value::Object(m) => {
             for (k, c) in m {

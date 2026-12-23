@@ -93,7 +93,7 @@ fn offset(v: &Value) -> Option<usize> {
     }
 }
 
-fn hex(s: &str) -> Option<Vec<u8>> {
+pub(crate) fn hex(s: &str) -> Option<Vec<u8>> {
     let s: String = s.chars().filter(|c| !c.is_whitespace()).collect();
     if s.is_empty() || s.len() % 2 != 0 {
         return None;

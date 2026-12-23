@@ -7,6 +7,8 @@
 //! money / bag quantities are XORed with a per-save security key. All of that is
 //! redone on save, so the game accepts the file.
 
+use super::pkm::index_of;
+use super::pkm::name_of;
 use super::pkm::STATS;
 use super::bytes::le32;
 use super::pkm_dex::STATES;
@@ -84,27 +86,6 @@ const BALLS: [&str; 13] = [
     "", "Master Ball", "Ultra Ball", "Great Ball", "Poké Ball", "Safari Ball", "Net Ball", "Dive Ball", "Nest Ball", "Repeat Ball", "Timer Ball",
     "Luxury Ball", "Premier Ball",
 ];
-
-/// Name for an index in a table, or `#n` when the table has no name for it.
-fn name_of(table: &[String], i: usize) -> String {
-    match table.get(i) {
-        _ if i == 0 => NONE.into(),
-        Some(s) if !s.is_empty() => s.clone(),
-        _ => format!("#{i}"),
-    }
-}
-
-/// Index for a name (case-insensitive) or `#n`.
-fn index_of(table: &[String], name: &str) -> Option<usize> {
-    let n = name.trim();
-    if n.eq_ignore_ascii_case(NONE) || n.is_empty() {
-        return Some(0);
-    }
-    if let Some(num) = n.strip_prefix('#') {
-        return num.parse().ok().filter(|&i: &usize| i < 0x10000);
-    }
-    table.iter().position(|s| !s.is_empty() && s.eq_ignore_ascii_case(n))
-}
 
 pub fn exp_for(growth: u16, n: u32) -> u32 {
     if n <= 1 {

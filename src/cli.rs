@@ -21,6 +21,8 @@
 //! version lists the copies), and the write is atomic. `--password <p>` decrypts like
 //! Tools › Decrypt with password.
 
+use crate::app::flatten;
+use crate::app::root;
 use crate::formats::{self, Content, Options};
 // Output that can't be written (a pipe closed early as in `list | head`, a full disk behind a
 // redirect) is dropped instead of panicking, which would report a failure after the save was
@@ -278,14 +280,6 @@ fn open(path: &str, a: &Args) -> Result<(PathBuf, Options, formats::Decoded), St
     Ok((p, opts, d))
 }
 
-fn root(c: &Content) -> Option<&Value> {
-    match c {
-        Content::Json { value, .. } => Some(value),
-        Content::Tree(t) => Some(&t.view),
-        _ => None,
-    }
-}
-
 fn screen(c: &Content) -> Option<String> {
     let g = match c {
         Content::Tree(t) => crate::game_ui::detect(&t.kind_name, &t.view),
@@ -293,14 +287,6 @@ fn screen(c: &Content) -> Option<String> {
         _ => None,
     }?;
     Some(format!("{g:?}"))
-}
-
-fn flatten(v: &Value, ptr: &str, out: &mut Vec<(String, Value)>) {
-    match v {
-        Value::Object(m) => m.iter().for_each(|(k, c)| flatten(c, &crate::tree::child(ptr, k), out)),
-        Value::Array(a) => a.iter().enumerate().for_each(|(i, c)| flatten(c, &format!("{ptr}/{i}"), out)),
-        other => out.push((ptr.to_string(), other.clone())),
-    }
 }
 
 fn go(cmd: &str, args: &[String]) -> Result<(), String> {

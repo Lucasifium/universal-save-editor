@@ -10,6 +10,7 @@
 //! Layout, offsets and mission counters from the GTA DE Save Editor (MIT, GTA DE Save Editor
 //! contributors).
 
+use super::bloodborne::put;
 use super::bytes::{size_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::{Rules, TreeDoc};
@@ -38,12 +39,6 @@ enum Game {
 fn long_at(d: &[u8], at: usize) -> Option<usize> {
     let n = u64::from_le_bytes(d.get(at..at.checked_add(8)?)?.try_into().ok()?);
     usize::try_from(n).ok().filter(|n| *n <= MOST_TEXT)
-}
-
-fn put(d: &mut [u8], at: usize, v: u32) {
-    if let Some(b) = d.get_mut(at..at + 4) {
-        b.copy_from_slice(&v.to_le_bytes());
-    }
 }
 
 pub fn looks(d: &[u8]) -> bool {
