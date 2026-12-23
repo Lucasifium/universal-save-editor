@@ -183,7 +183,14 @@ fn shown(name: &str) -> String {
         return (*n).into();
     }
     let short = STACKS.iter().find_map(|s| name.strip_prefix(s)).unwrap_or(name);
-    let words: Vec<String> = short
+    // "ITPO_HEALTH_01" and "ITARSCROLLHEAL" don't say what they are once the start is gone.
+    let what = match name {
+        n if n.starts_with("ITPO") => "POTION_",
+        n if n.starts_with("ITSC") || n.starts_with("ITARSCROLL") => "SCROLL_",
+        _ => "",
+    };
+    let words: Vec<String> = [what, short]
+        .concat()
         .split('_')
         .filter(|w| !w.is_empty())
         .map(|w| {
@@ -209,7 +216,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let taught = [100, 300][h.kind];
     let v = h.values;
     b.ranged(&["Hero", "Health"], v, Kind::I32, 1, now(v + 4));
-    b.ranged(&["Hero", "Maximum health"], v + 4, Kind::I32, now(v).max(1), MOST_HEALTH);
+    b.ranged(&["Hero", "Maximum health"], v + 4, Kind::I32, now(v).max(1), MOST_HEALTH.max(now(v + 4)));
     b.ranged(&["Hero", "Mana"], v + 8, Kind::I32, 0, now(v + 12));
     b.ranged(&["Hero", "Maximum mana"], v + 12, Kind::I32, now(v + 8), taught.max(now(v + 12)));
     b.ranged(&["Hero", "Strength"], v + 16, Kind::I32, 1, taught.max(now(v + 16)));
@@ -345,12 +352,27 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.kind_name, KIND_2);
         assert_eq!(doc.view["Items"].as_object().unwrap().len(), 2);
+        assert_eq!(doc.view["Items"]["Potion Health 1"], 8);
+        assert_eq!((shown("ITARSCROLLHEAL"), shown("ITSC_LIGHT")), ("Scroll Heal".into(), "Scroll Light".into()));
         doc.set("/Items/Gold", 100.into()).unwrap();
         assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Items"]["Gold"], 100);
         let place = memmem::find(&d, HERO).unwrap();
         let mut other = d.clone();
         other[place + 4] = b'X';
         assert!(looks(&other) && parse(&other).is_err());
+    }
+
+    /// Saves changed by other means hold values far above what the game gives.
+    #[test]
+    fn a_value_above_the_limit_stays_allowed() {
+        let mut d = sample(false);
+        let v = hero(&d).unwrap().values;
+        for at in [v, v + 4] {
+            d[at..at + 4].copy_from_slice(&1_410_065_407u32.to_le_bytes());
+        }
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Hero/Health", 100.into()).unwrap();
+        doc.set("/Hero/Maximum health", 1_410_065_407.into()).unwrap();
     }
 
     /// Runs of edits, those that add or remove something included, save and read back.
