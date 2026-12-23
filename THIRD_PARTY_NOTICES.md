@@ -6,6 +6,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 
 | What | By | Licence |
 |---|---|---|
+| [webfishing-save-editor (WEBFISHING lure, bait and clothing ids and names)](https://github.com/NotNite/webfishing-save-editor) | NotNite | MIT |
 | [fallout-shelter-save-editor (Fallout Shelter weapon, outfit, junk and recipe ids and names)](https://github.com/dneverson/fallout-shelter-save-editor) | dneverson | MIT |
 | [snowrunner-save-editor (SnowRunner map names and where garages, watchtowers and upgrades are kept)](https://github.com/randombits-dev/snowrunner-save-editor) | Matthew Nienow | MIT |
 | [SpaceHaven-Save-Editor (Space Haven item ids and names, and how much each storage holds)](https://github.com/xLPMG/SpaceHaven-Save-Editor) | xLPMG | GPL-3.0 |
@@ -472,6 +473,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [dlse (Dungeon Lords save layout and skill names)](https://github.com/stolenlan/dlse) | Tyler Anderson | MIT |
 | [shining-editor (Shining Resonance Refrain save layout, item and character names)](https://github.com/type0dev/shining-editor) | CriminalMuppet | GPL-3.0 |
 | [zzio (Zanzarah save layout and item ids)](https://github.com/Helco/zzio) | Helco | MIT |
+| [TrRebootModTools (item codes of the Tomb Raider games from 2013 on)](https://github.com/arcusmaximus/TrRebootModTools) | arcusmaximus | MIT |
+| [cheat-tables (the most of each resource in Shadow of the Tomb Raider)](https://github.com/neurone/cheat-tables) | Giuseppe Bertone | MIT |
 | [HWSEdit (Hammerwatch's save values, class, potion and difficulty names)](https://github.com/joedf/HWSEdit) | Joe DF, Drew Burden | MIT |
 
 Copyright notices of the projects above whose code or tables were used:
@@ -590,6 +593,7 @@ Copyright notices of the projects above whose code or tables were used:
 - Medieval-Dynasty-Save-Editor (Medieval Dynasty item names and save layout): Copyright (c) 2026 sopleb. Licensed under MIT.
 - SPT-AKI-Profile-Editor (Single Player Tarkov hideout stations and their levels): Copyright (c) 2022 Дмитрий Худяков. Licensed under MIT.
 - Drydock (Escape Velocity Nova pilot layout and encryption): Copyright (c) 2026 geuis. Licensed under MIT.
+- nsane-save-editor (Crash Bandicoot N. Sane Trilogy save layout, level table and rules): Copyright (c) 2026 blubster. Licensed under MIT.
 - OpenSC2K (SimCity 2000 city layout): Copyright (c) 2026 Nicholas Ochoa. Licensed under MIT.
 
 The MIT, Apache-2.0 and zlib licence texts are included below with the crates that use them.

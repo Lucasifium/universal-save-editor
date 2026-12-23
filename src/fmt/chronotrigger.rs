@@ -49,10 +49,13 @@ pub fn looks(d: &[u8]) -> bool {
     d.len() == 0x2000 && [0x1ff8, 0x1ffa, 0x1ffc].iter().any(|&o| d[o] == 0x1b && d[o + 1] == 0xe4) && (0..3).any(|n| valid(d, n))
 }
 
-pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    if !looks(d) {
-        return Err("not a Chrono Trigger (SNES) save".into());
-    }
+/// Every item of the bag, and an empty place.
+pub(crate) fn item_choices() -> Vec<(String, u64)> {
+    std::iter::once(("(empty)".to_string(), 0)).chain(items().iter().map(|(i, _, n)| (n.clone(), *i))).collect()
+}
+
+/// The fields of the slot that starts at `s`, under `at`.
+pub(crate) fn slot_fields(b: &mut Builder, d: &[u8], s: usize, at: &[&str]) {
     let it = items();
     let pick_of = |kinds: &[u64]| -> Vec<(String, u64)> {
         std::iter::once(("(none)".to_string(), 0u64)).chain(it.iter().filter(|(_, k, _)| kinds.contains(k)).map(|(i, _, n)| (n.clone(), *i))).collect()
@@ -61,38 +64,41 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let armors = pick_of(&[7]);
     let helmets = pick_of(&[8]);
     let accessories = pick_of(&[9]);
+    b.bits(&[at, &["Game", "Gold"]].concat(), s + 0x5e0, Kind::U32, 0, 24, 0, 0, 9_999_999);
+    b.ranged(&[at, &["Game", "Silver points"]].concat(), s + 0x655, Kind::U8, 0, 200);
+    for c in 0..7 {
+        let r = s + 0x200 + c * 0x50;
+        let who = d[r] as usize;
+        let mut key = CHARS.get(who).map_or(format!("Character {}", c + 1), |s| s.to_string());
+        if (0..c).any(|e| d[s + 0x200 + e * 0x50] as usize == who) {
+            key = format!("{key} #{}", c + 1);
+        }
+        let p = |col| [at, &["Party", &key, col]].concat();
+        b.bits(&p("Experience"), r + 0x13, Kind::U32, 0, 24, 0, 0, 9_999_999);
+        b.bits(&p("Tech points"), r + 0x16, Kind::U32, 0, 24, 0, 0, 9_999_999);
+        b.ranged(&p("HP"), r + 0x3, Kind::U16, 0, 999);
+        b.ranged(&p("Max HP"), r + 0x3f, Kind::U16, 1, 999);
+        b.ranged(&p("MP"), r + 0x7, Kind::U16, 0, 99);
+        b.ranged(&p("Max MP"), r + 0x9, Kind::U16, 0, 99);
+        for (col, off) in [("Power", 0xb), ("Stamina", 0xc), ("Speed", 0xd), ("Magic", 0xe), ("Hit", 0xf), ("Evade", 0x10), ("Magic defense", 0x11)] {
+            b.ranged(&p(col), r + off, Kind::U8, 0, 99);
+        }
+        for (col, off, names) in [("Weapon", 0x29, &weapons), ("Helmet", 0x27, &helmets), ("Armor", 0x28, &armors), ("Accessory", 0x2a, &accessories)] {
+            b.pick(&[at, &["Equipment", &key, col]].concat(), r + off, Kind::U8, names);
+        }
+    }
+}
+
+pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+    if !looks(d) {
+        return Err("not a Chrono Trigger (SNES) save".into());
+    }
     let mut b = Builder::new(d);
     let mut found = 0;
-    for n in 0..3 {
-        if !valid(d, n) {
-            continue;
-        }
-        found += 1;
-        let s = n * SLOT;
-        let slot = ["Slot 1", "Slot 2", "Slot 3"][n];
-        b.bits(&[slot, "Game", "Gold"], s + 0x5e0, Kind::U32, 0, 24, 0, 0, 9_999_999);
-        b.ranged(&[slot, "Game", "Silver points"], s + 0x655, Kind::U8, 0, 200);
-        for c in 0..7 {
-            let r = s + 0x200 + c * 0x50;
-            let who = d[r] as usize;
-            let mut key = CHARS.get(who).map_or(format!("Character {}", c + 1), |s| s.to_string());
-            if (0..c).any(|e| d[s + 0x200 + e * 0x50] as usize == who) {
-                key = format!("{key} #{}", c + 1);
-            }
-            let k = key.as_str();
-            b.bits(&[slot, "Party", k, "Experience"], r + 0x13, Kind::U32, 0, 24, 0, 0, 9_999_999);
-            b.bits(&[slot, "Party", k, "Tech points"], r + 0x16, Kind::U32, 0, 24, 0, 0, 9_999_999);
-            b.ranged(&[slot, "Party", k, "HP"], r + 0x3, Kind::U16, 0, 999);
-            b.ranged(&[slot, "Party", k, "Max HP"], r + 0x3f, Kind::U16, 1, 999);
-            b.ranged(&[slot, "Party", k, "MP"], r + 0x7, Kind::U16, 0, 99);
-            b.ranged(&[slot, "Party", k, "Max MP"], r + 0x9, Kind::U16, 0, 99);
-            for (col, off) in [("Power", 0xb), ("Stamina", 0xc), ("Speed", 0xd), ("Magic", 0xe), ("Hit", 0xf), ("Evade", 0x10), ("Magic defense", 0x11)] {
-                b.ranged(&[slot, "Party", k, col], r + off, Kind::U8, 0, 99);
-            }
-            b.pick(&[slot, "Equipment", k, "Weapon"], r + 0x29, Kind::U8, &weapons);
-            b.pick(&[slot, "Equipment", k, "Helmet"], r + 0x27, Kind::U8, &helmets);
-            b.pick(&[slot, "Equipment", k, "Armor"], r + 0x28, Kind::U8, &armors);
-            b.pick(&[slot, "Equipment", k, "Accessory"], r + 0x2a, Kind::U8, &accessories);
+    for (n, slot) in ["Slot 1", "Slot 2", "Slot 3"].into_iter().enumerate() {
+        if valid(d, n) {
+            found += 1;
+            slot_fields(&mut b, d, n * SLOT, &[slot]);
         }
     }
     b.info(&["Info", "Slots in use"], found);

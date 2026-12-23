@@ -16,7 +16,8 @@ const VMP_HEADER: usize = 128;
 
 /// Where the raw card starts in the image (after a DexDrive, VGS or PSP header), if this is one.
 pub fn ps1_offset(d: &[u8]) -> Option<usize> {
-    let headers: [(usize, &[u8]); 4] = [(0, b""), (64, b"VgsM"), (VMP_HEADER, VMP), (3904, b"123-456-STD")];
+    // Some DexDrive images are shared with an empty or overwritten header.
+    let headers: [(usize, &[u8]); 4] = [(0, b""), (64, b"VgsM"), (VMP_HEADER, VMP), (3904, b"")];
     headers.into_iter().find(|&(o, magic)| d.len() == o + PS1_CARD && d.starts_with(magic) && d[o..].starts_with(b"MC\0")).map(|(o, _)| o).or_else(|| dex_cut(d))
 }
 
@@ -353,6 +354,9 @@ mod tests {
         let out = ps1_write(&image, o, &saves[0], &data).unwrap();
         assert_eq!(out[64 + 3 * BLOCK], 9);
         assert!(ps1_write(&image, o, &saves[0], &data[1..]).is_err());
+        let mut dex = vec![0; 3904];
+        dex.extend(&card);
+        assert_eq!(ps1_offset(&dex), Some(3904));
     }
 
     /// PS2_CARD_SAMPLE = a .ps2 or .bin card image: every file reads, writes back unchanged,

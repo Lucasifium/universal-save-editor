@@ -1,0 +1,27 @@
+name = "Pacific Drive"
+tab = "Driver"
+accent = [90, 170, 150]
+kind = "Pacific Drive save"
+markers = ["/Energy/Stable"]
+subtitle = '''odsave1.sav from %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools. Close the game first.'''
+tiles = [["Stable energy", "/Energy/Stable"], ["Fuel", "/Condition/Fuel"]]
+
+[[sections]]
+title = "Anchor energy"
+rows = [["Stable energy", "/Energy/Stable"], ["Unstable energy", "/Energy/Unstable"], ["Corrupted energy", "/Energy/Corrupted"]]
+
+[[sections]]
+title = "Condition"
+rows = [["Health", "/Condition/Health"], ["Fuel", "/Condition/Fuel"]]
+
+[[tables]]
+title = "Car parts"
+path = "/Car parts"
+name = ["/Part"]
+cols = [["Health", "/Health"], ["Wear", "/Wear"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = ["/Item"]
+cols = [["Place", "/Place"], ["Amount", "/Amount"], ["Durability", "/Durability"]]

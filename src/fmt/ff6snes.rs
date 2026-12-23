@@ -66,67 +66,64 @@ fn text(b: &[u8]) -> String {
         .collect()
 }
 
+/// The fields of the slot that starts at `s`, under `at`. `text` reads the names the player gave.
+pub(crate) fn slot_fields(b: &mut Builder, d: &[u8], s: usize, at: &[&str], text: fn(&[u8]) -> String) {
+    let nm = names();
+    let items: Vec<(String, u64)> = nm.items.iter().map(|(i, n)| (n.clone(), *i)).chain([("(empty)".to_string(), 0xff)]).collect();
+    let espers: Vec<(String, u64)> = nm.espers.iter().map(|(i, n)| (n.clone(), *i)).chain([("(none)".to_string(), 0xff)]).collect();
+    let game = |row| [at, &["Game", row]].concat();
+    b.bits(&game("Money"), s + 0x260, Kind::U32, 0, 24, 0, 0, 9_999_999);
+    b.bits(&game("Steps"), s + 0x266, Kind::U32, 0, 24, 0, 0, 9_999_999);
+    b.ranged(&game("Play time hours"), s + 0x263, Kind::U8, 0, 99);
+    b.ranged(&game("Play time minutes"), s + 0x264, Kind::U8, 0, 59);
+    b.ranged(&game("Play time seconds"), s + 0x265, Kind::U8, 0, 59);
+    let mut seen: Vec<String> = vec![];
+    for c in 0..16 {
+        let r = s + c * 0x25;
+        let id = d[r];
+        if id == 0xff || d[r + 8] == 0 {
+            continue;
+        }
+        let base = nm.chars.iter().find(|(i, _)| *i == id).map_or("Character".to_string(), |(_, n)| n.clone());
+        let given = text(&d[r + 2..r + 8]);
+        let mut key = if given.is_empty() || given.eq_ignore_ascii_case(&base) { base } else { format!("{base} ({given})") };
+        if seen.contains(&key) {
+            key = format!("{key} #{}", c + 1);
+        }
+        seen.push(key.clone());
+        let p = |col| [at, &["Party", &key, col]].concat();
+        b.ranged(&p("Level"), r + 8, Kind::U8, 1, 99);
+        b.ranged(&p("HP"), r + 9, Kind::U16, 0, 9999);
+        b.bits(&p("Max HP"), r + 0xb, Kind::U16, 0, 14, 0, 1, 9999);
+        b.ranged(&p("MP"), r + 0xd, Kind::U16, 0, 999);
+        b.bits(&p("Max MP"), r + 0xf, Kind::U16, 0, 14, 0, 0, 999);
+        b.bits(&p("Experience"), r + 0x11, Kind::U32, 0, 24, 0, 0, 15_000_000);
+        b.ranged(&p("Vigor"), r + 0x1a, Kind::U8, 0, 128);
+        b.ranged(&p("Speed"), r + 0x1b, Kind::U8, 0, 128);
+        b.ranged(&p("Stamina"), r + 0x1c, Kind::U8, 0, 128);
+        b.ranged(&p("Magic power"), r + 0x1d, Kind::U8, 0, 128);
+        b.pick(&p("Esper"), r + 0x1e, Kind::U8, &espers);
+        for (i, col) in ["Right hand", "Left hand", "Head", "Body", "Relic 1", "Relic 2"].into_iter().enumerate() {
+            b.pick(&[at, &["Equipment", &key, col]].concat(), r + 0x1f + i, Kind::U8, &items);
+        }
+    }
+    for i in 0..256 {
+        let key = format!("{:03}", i + 1);
+        b.pick(&[at, &["Inventory", &key, "Item"]].concat(), s + 0x269 + i, Kind::U8, &items);
+        b.ranged(&[at, &["Inventory", &key, "Quantity"]].concat(), s + 0x369 + i, Kind::U8, 0, 99);
+    }
+}
+
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
         return Err("not a Final Fantasy VI (SNES) save".into());
     }
-    let nm = names();
-    let items: Vec<(String, u64)> = nm.items.iter().map(|(i, n)| (n.clone(), *i)).chain([("(empty)".to_string(), 0xff)]).collect();
-    let espers: Vec<(String, u64)> = nm.espers.iter().map(|(i, n)| (n.clone(), *i)).chain([("(none)".to_string(), 0xff)]).collect();
     let mut b = Builder::new(d);
     let mut found = 0;
-    for n in 0..3 {
-        if !valid(d, n) {
-            continue;
-        }
-        found += 1;
-        let s = n * SLOT;
-        let slot = ["Slot 1", "Slot 2", "Slot 3"][n];
-        b.bits(&[slot, "Game", "Money"], s + 0x260, Kind::U32, 0, 24, 0, 0, 9_999_999);
-        b.bits(&[slot, "Game", "Steps"], s + 0x266, Kind::U32, 0, 24, 0, 0, 9_999_999);
-        b.ranged(&[slot, "Game", "Play time hours"], s + 0x263, Kind::U8, 0, 99);
-        b.ranged(&[slot, "Game", "Play time minutes"], s + 0x264, Kind::U8, 0, 59);
-        b.ranged(&[slot, "Game", "Play time seconds"], s + 0x265, Kind::U8, 0, 59);
-        let mut seen: Vec<String> = vec![];
-        for c in 0..16 {
-            let r = s + c * 0x25;
-            let id = d[r];
-            if id == 0xff || d[r + 8] == 0 {
-                continue;
-            }
-            let base = nm.chars.iter().find(|(i, _)| *i == id).map_or("Character".to_string(), |(_, n)| n.clone());
-            let given = text(&d[r + 2..r + 8]);
-            let mut key = if given.is_empty() || given == base { base } else { format!("{base} ({given})") };
-            if seen.contains(&key) {
-                key = format!("{key} #{}", c + 1);
-            }
-            seen.push(key.clone());
-            let k = key.as_str();
-            let p = |col: &'static str| [slot, "Party", k, col];
-            b.ranged(&p("Level"), r + 8, Kind::U8, 1, 99);
-            b.ranged(&p("HP"), r + 9, Kind::U16, 0, 9999);
-            b.bits(&p("Max HP"), r + 0xb, Kind::U16, 0, 14, 0, 1, 9999);
-            b.ranged(&p("MP"), r + 0xd, Kind::U16, 0, 999);
-            b.bits(&p("Max MP"), r + 0xf, Kind::U16, 0, 14, 0, 0, 999);
-            b.bits(&p("Experience"), r + 0x11, Kind::U32, 0, 24, 0, 0, 15_000_000);
-            b.ranged(&p("Vigor"), r + 0x1a, Kind::U8, 0, 128);
-            b.ranged(&p("Speed"), r + 0x1b, Kind::U8, 0, 128);
-            b.ranged(&p("Stamina"), r + 0x1c, Kind::U8, 0, 128);
-            b.ranged(&p("Magic power"), r + 0x1d, Kind::U8, 0, 128);
-            b.pick(&p("Esper"), r + 0x1e, Kind::U8, &espers);
-            for (i, col) in ["Right hand", "Left hand", "Head", "Body", "Relic 1", "Relic 2"].into_iter().enumerate() {
-                b.pick(&[slot, "Equipment", k, col], r + 0x1f + i, Kind::U8, &items);
-            }
-        }
-        for i in 0..256 {
-            if d[s + 0x269 + i] == 0xff {
-                continue;
-            }
-            let key = format!("{:03}", i + 1);
-            b.pick(&[slot, "Inventory", &key, "Item"], s + 0x269 + i, Kind::U8, &items);
-            // An emptied place is off the list.
-            b.moves(&[slot, "Inventory", &key, "Item"]);
-            b.ranged(&[slot, "Inventory", &key, "Quantity"], s + 0x369 + i, Kind::U8, 1, 99);
+    for (n, slot) in ["Slot 1", "Slot 2", "Slot 3"].into_iter().enumerate() {
+        if valid(d, n) {
+            found += 1;
+            slot_fields(&mut b, d, n * SLOT, &[slot], text);
         }
     }
     b.info(&["Info", "Slots in use"], found);

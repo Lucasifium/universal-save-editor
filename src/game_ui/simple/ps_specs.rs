@@ -2815,9 +2815,172 @@ pub const SAGA_FRONTIER_2: Spec = Spec {
     lists: &[],
     tables: &[
         Table { title: tx("Characters"), path: "/Characters", name: &[], cols: &[(tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("LP"), "/LP"), (tx("Max LP"), "/Max LP"), (tx("WP"), "/WP"), (tx("Max WP"), "/Max WP"), (tx("SP"), "/SP"), (tx("Max SP"), "/Max SP"), (tx("Crowns"), "/Crowns")], only: &[], names: &[] },
-        Table { title: tx("Skills"), path: "/Skills", name: &[], cols: &[(tx("Martial arts"), "/Martial arts"), (tx("Sword"), "/Sword"), (tx("Axe"), "/Axe"), (tx("Staff"), "/Staff"), (tx("Spear"), "/Spear"), (tx("Bow"), "/Bow"), (tx("Tree"), "/Tree"), (tx("Stone"), "/Stone"), (tx("Flame"), "/Flame"), (tx("Water"), "/Water"), (tx("Tone"), "/Tone"), (tx("Beast"), "/Beast")], only: &[], names: &[] },
+        Table { title: tx("Skills"), path: "/Skills", name: &[], cols: &[(tx("Martial arts"), "/Martial arts"), (tx("Sword"), "/Sword"), (tx("Axe"), "/Axe"), (tx("Staves"), "/Staves"), (tx("Spear"), "/Spear"), (tx("Bow"), "/Bow"), (tx("Tree"), "/Tree"), (tx("Stone"), "/Stone"), (tx("Flame"), "/Flame"), (tx("Water"), "/Water"), (tx("Tone"), "/Tone"), (tx("Beast"), "/Beast")], only: &[], names: &[] },
         Table { title: tx("Equipment"), path: "/Equipment", name: &[], cols: &[(tx("Weapon 1"), "/Weapon 1"), (tx("Weapon 2"), "/Weapon 2"), (tx("Armor 1"), "/Armor 1"), (tx("Armor 2"), "/Armor 2"), (tx("Armor 3"), "/Armor 3"), (tx("Armor 4"), "/Armor 4")], only: &[], names: &[] },
         Table { title: tx("Arts"), path: "/Arts", name: &[], cols: &[(tx("Art 1"), "/Art 1"), (tx("Art 2"), "/Art 2"), (tx("Art 3"), "/Art 3"), (tx("Art 4"), "/Art 4"), (tx("Art 5"), "/Art 5"), (tx("Art 6"), "/Art 6"), (tx("Art 7"), "/Art 7"), (tx("Art 8"), "/Art 8")], only: &[], names: &[] },
         Table { title: tx("Items"), path: "/Items", name: &[], cols: &[(tx("Item"), "/Item"), (tx("Uses"), "/Uses")], only: &[], names: &[] },
+    ],
+};
+
+pub const LUNAR_2: Spec = Spec {
+    name: "Lunar 2: Eternal Blue Complete",
+    tab: "Lunar",
+    accent: (60, 90, 170),
+    kind: Some(crate::fmt::lunar2::KIND),
+    markers: &["/General/Silver"],
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Your silver, the level, experience, HP, MP, stats, equipment and crests of all seven characters, and the count of every item."),
+    tiles: &[(tx("Silver"), "/General/Silver")],
+    sections: &[
+        Section { title: tx("General"), rows: &[(tx("Silver"), "/General/Silver"), (tx("Silver, save 2"), "/General/Silver, save 2")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Characters"), path: "/Characters", name: &[], cols: &[(tx("Level"), "/Level"), (tx("Experience"), "/Experience"), (tx("Experience to next level"), "/Experience to next level"), (tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("MP"), "/MP"), (tx("Max MP"), "/Max MP")], only: &[], names: &[] },
+        Table { title: tx("Stats"), path: "/Stats", name: &[], cols: &[(tx("Attack"), "/Attack"), (tx("Attacks"), "/Attacks"), (tx("Defense"), "/Defense"), (tx("Agility"), "/Agility"), (tx("Speed"), "/Speed"), (tx("Wisdom"), "/Wisdom"), (tx("Magic endurance"), "/Magic endurance"), (tx("Range"), "/Range"), (tx("Luck"), "/Luck")], only: &[], names: &[] },
+        Table { title: tx("Equipment"), path: "/Equipment", name: &[], cols: &[(tx("Weapon"), "/Weapon"), (tx("Shield"), "/Shield"), (tx("Helmet"), "/Helmet"), (tx("Armor"), "/Armor"), (tx("Accessory 1"), "/Accessory 1"), (tx("Accessory 2"), "/Accessory 2"), (tx("Crest 1"), "/Crest 1"), (tx("Crest 2"), "/Crest 2")], only: &[], names: &[] },
+        Table { title: tx("Items"), path: "/Items", name: &[], cols: &[(tx("Count"), "/Count")], only: &[], names: &[] },
+        Table { title: tx("Characters, save 2"), path: "/Characters, save 2", name: &[], cols: &[(tx("Level"), "/Level"), (tx("Experience"), "/Experience"), (tx("Experience to next level"), "/Experience to next level"), (tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("MP"), "/MP"), (tx("Max MP"), "/Max MP")], only: &[], names: &[] },
+        Table { title: tx("Stats, save 2"), path: "/Stats, save 2", name: &[], cols: &[(tx("Attack"), "/Attack"), (tx("Attacks"), "/Attacks"), (tx("Defense"), "/Defense"), (tx("Agility"), "/Agility"), (tx("Speed"), "/Speed"), (tx("Wisdom"), "/Wisdom"), (tx("Magic endurance"), "/Magic endurance"), (tx("Range"), "/Range"), (tx("Luck"), "/Luck")], only: &[], names: &[] },
+        Table { title: tx("Equipment, save 2"), path: "/Equipment, save 2", name: &[], cols: &[(tx("Weapon"), "/Weapon"), (tx("Shield"), "/Shield"), (tx("Helmet"), "/Helmet"), (tx("Armor"), "/Armor"), (tx("Accessory 1"), "/Accessory 1"), (tx("Accessory 2"), "/Accessory 2"), (tx("Crest 1"), "/Crest 1"), (tx("Crest 2"), "/Crest 2")], only: &[], names: &[] },
+        Table { title: tx("Items, save 2"), path: "/Items, save 2", name: &[], cols: &[(tx("Count"), "/Count")], only: &[], names: &[] },
+    ],
+};
+
+pub const PERSONA_2_EP: Spec = Spec {
+    name: "Persona 2: Eternal Punishment",
+    tab: "Persona",
+    accent: (120, 40, 90),
+    kind: Some(crate::fmt::persona2_ep::KIND),
+    markers: &["/General/Money"],
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Your money, casino tokens, the level, HP, SP, stats and equipment of the party, and the count of every tarot card and item."),
+    tiles: &[(tx("Money"), "/General/Money"), (tx("Casino tokens"), "/General/Casino tokens")],
+    sections: &[
+        Section { title: tx("General"), rows: &[(tx("Money"), "/General/Money"), (tx("Casino tokens"), "/General/Casino tokens")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Characters"), path: "/Characters", name: &[], cols: &[(tx("Level"), "/Level"), (tx("Experience"), "/Experience"), (tx("Experience to next level"), "/Experience to next level"), (tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("SP"), "/SP"), (tx("Max SP"), "/Max SP")], only: &[], names: &[] },
+        Table { title: tx("Stats"), path: "/Stats", name: &[], cols: &[(tx("Strength"), "/Strength"), (tx("Vitality"), "/Vitality"), (tx("Technique"), "/Technique"), (tx("Agility"), "/Agility"), (tx("Luck"), "/Luck")], only: &[], names: &[] },
+        Table { title: tx("Equipment"), path: "/Equipment", name: &[], cols: &[(tx("Weapon"), "/Weapon"), (tx("Helmet"), "/Helmet"), (tx("Armor"), "/Armor"), (tx("Shoes"), "/Shoes"), (tx("Accessory"), "/Accessory")], only: &[], names: &[] },
+        Table { title: tx("Tarot cards"), path: "/Tarot cards", name: &[], cols: &[(tx("Count"), "/Count")], only: &[], names: &[] },
+        Table { title: tx("Items"), path: "/Items", name: &[], cols: &[(tx("Count"), "/Count")], only: &[], names: &[] },
+    ],
+};
+
+pub const MEGA_MAN_LEGENDS_2: Spec = Spec {
+    name: "Mega Man Legends 2",
+    tab: "Mega Man",
+    accent: (40, 90, 170),
+    kind: Some(crate::fmt::mega_man_legends2::KIND),
+    markers: &["/General/Zenny"],
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Zenny, Mega Man's gear and buster parts, and the upgrade levels of the Mega Buster and every special weapon."),
+    tiles: &[(tx("Zenny"), "/General/Zenny")],
+    sections: &[
+        Section { title: tx("General"), rows: &[(tx("Zenny"), "/General/Zenny")] },
+        Section { title: tx("Equipment"), rows: &[(tx("Helmet"), "/Equipment/Helmet"), (tx("Shoes"), "/Equipment/Shoes"), (tx("Armor"), "/Equipment/Armor"), (tx("Special weapon"), "/Equipment/Special weapon"), (tx("Buster part 1"), "/Equipment/Buster part 1"), (tx("Buster part 2"), "/Equipment/Buster part 2"), (tx("Buster part 3"), "/Equipment/Buster part 3")] },
+        Section { title: tx("Mega Buster"), rows: &[(tx("Attack"), "/Mega Buster/Attack"), (tx("Energy"), "/Mega Buster/Energy"), (tx("Range"), "/Mega Buster/Range"), (tx("Rapid"), "/Mega Buster/Rapid")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Weapon upgrades"), path: "/Weapon upgrades", name: &[], cols: &[(tx("Attack"), "/Attack"), (tx("Energy"), "/Energy"), (tx("Range"), "/Range"), (tx("Rapid"), "/Rapid"), (tx("Special"), "/Special")], only: &[], names: &[] },
+        Table { title: tx("Buster parts"), path: "/Buster parts", name: &[], cols: &[(tx("Part"), "/Part")], only: &[], names: &[] },
+    ],
+};
+
+pub const FF6_PS1: Spec = Spec {
+    name: "Final Fantasy VI (PlayStation)",
+    tab: "Party",
+    accent: (70, 110, 200),
+    kind: Some(crate::fmt::square_ps1::KIND_FF6),
+    markers: &["/Game/Money"],
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Money, steps and play time, the level, HP, MP, experience, stats, esper and equipment of the party, and the inventory's items."),
+    tiles: &[(tx("Money"), "/Game/Money"), (tx("Steps"), "/Game/Steps")],
+    sections: &[
+        Section { title: tx("General"), rows: &[(tx("Money"), "/Game/Money"), (tx("Steps"), "/Game/Steps"), (tx("Play time hours"), "/Game/Play time hours"), (tx("Play time minutes"), "/Game/Play time minutes"), (tx("Play time seconds"), "/Game/Play time seconds")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Party"), path: "/Party", name: &[], cols: &[(tx("Level"), "/Level"), (tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("MP"), "/MP"), (tx("Max MP"), "/Max MP"), (tx("Experience"), "/Experience"), (tx("Vigor"), "/Vigor"), (tx("Speed"), "/Speed"), (tx("Stamina"), "/Stamina"), (tx("Magic power"), "/Magic power"), (tx("Esper"), "/Esper")], only: &[], names: &[] },
+        Table { title: tx("Equipment"), path: "/Equipment", name: &[], cols: &[(tx("Right hand"), "/Right hand"), (tx("Left hand"), "/Left hand"), (tx("Head"), "/Head"), (tx("Body"), "/Body"), (tx("Relic 1"), "/Relic 1"), (tx("Relic 2"), "/Relic 2")], only: &[], names: &[] },
+        Table { title: tx("Inventory"), path: "/Inventory", name: &[], cols: &[(tx("Item"), "/Item"), (tx("Quantity"), "/Quantity")], only: &[], names: &[] },
+    ],
+};
+
+pub const CHRONO_TRIGGER_PS1: Spec = Spec {
+    name: "Chrono Trigger (PlayStation)",
+    tab: "Party",
+    accent: (60, 130, 110),
+    kind: Some(crate::fmt::square_ps1::KIND_CT),
+    markers: &["/Game/Gold"],
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Gold and silver points, the experience, tech points, HP, MP, stats and equipment of all seven heroes, and the inventory's items."),
+    tiles: &[(tx("Gold"), "/Game/Gold")],
+    sections: &[
+        Section { title: tx("General"), rows: &[(tx("Gold"), "/Game/Gold"), (tx("Silver points"), "/Game/Silver points")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Party"), path: "/Party", name: &[], cols: &[(tx("Experience"), "/Experience"), (tx("Tech points"), "/Tech points"), (tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("MP"), "/MP"), (tx("Max MP"), "/Max MP"), (tx("Power"), "/Power"), (tx("Stamina"), "/Stamina"), (tx("Speed"), "/Speed"), (tx("Magic"), "/Magic"), (tx("Hit"), "/Hit"), (tx("Evade"), "/Evade"), (tx("Magic defense"), "/Magic defense")], only: &[], names: &[] },
+        Table { title: tx("Equipment"), path: "/Equipment", name: &[], cols: &[(tx("Weapon"), "/Weapon"), (tx("Helmet"), "/Helmet"), (tx("Armor"), "/Armor"), (tx("Accessory"), "/Accessory")], only: &[], names: &[] },
+        Table { title: tx("Inventory"), path: "/Inventory", name: &[], cols: &[(tx("Item"), "/Item"), (tx("Quantity"), "/Quantity")], only: &[], names: &[] },
+    ],
+};
+
+pub const FF5_PS1: Spec = Spec {
+    name: "Final Fantasy V",
+    tab: "Party",
+    accent: (60, 100, 190),
+    kind: Some(crate::fmt::ff5ps1::KIND),
+    markers: &["/General/Gil"],
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Your gil, the job, level, experience, HP, MP, stats and equipment of the four heroes, and the inventory's items."),
+    tiles: &[(tx("Gil"), "/General/Gil")],
+    sections: &[
+        Section { title: tx("General"), rows: &[(tx("Gil"), "/General/Gil")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Party"), path: "/Party", name: &[], cols: &[(tx("Job"), "/Job"), (tx("Level"), "/Level"), (tx("Experience"), "/Experience"), (tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("MP"), "/MP"), (tx("Max MP"), "/Max MP"), (tx("Strength"), "/Strength"), (tx("Agility"), "/Agility"), (tx("Vitality"), "/Vitality"), (tx("Magic power"), "/Magic power")], only: &[], names: &[] },
+        Table { title: tx("Equipment"), path: "/Equipment", name: &[], cols: &[(tx("Right hand"), "/Right hand"), (tx("Left hand"), "/Left hand"), (tx("Right shield"), "/Right shield"), (tx("Left shield"), "/Left shield"), (tx("Head"), "/Head"), (tx("Body"), "/Body"), (tx("Relic"), "/Relic")], only: &[], names: &[] },
+        Table { title: tx("Inventory"), path: "/Inventory", name: &[], cols: &[(tx("Item"), "/Item"), (tx("Quantity"), "/Quantity")], only: &[], names: &[] },
+    ],
+};
+
+pub const FF1_PS1: Spec = Spec {
+    name: "Final Fantasy (PlayStation)",
+    tab: "Characters",
+    accent: (70, 90, 190),
+    kind: Some(crate::fmt::ff_origins::KIND_1),
+    markers: &["/General/Gil"],
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Gil and steps, the class, level, experience, HP, MP, stats and equipment of the four heroes, and the items in the bag."),
+    tiles: &[(tx("Gil"), "/General/Gil"), (tx("Steps"), "/General/Steps")],
+    sections: &[
+        Section { title: tx("General"), rows: &[(tx("Gil"), "/General/Gil"), (tx("Steps"), "/General/Steps")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Characters"), path: "/Characters", name: &[], cols: &[(tx("Class"), "/Class"), (tx("Level"), "/Level"), (tx("Experience"), "/Experience"), (tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("Agility"), "/Agility"), (tx("Strength"), "/Strength"), (tx("Intelligence"), "/Intelligence"), (tx("Vitality"), "/Vitality"), (tx("Luck"), "/Luck")], only: &[], names: &[] },
+        Table { title: tx("Max MP"), path: "/Max MP", name: &[], cols: &[(tx("Level 1"), "/Level 1"), (tx("Level 2"), "/Level 2"), (tx("Level 3"), "/Level 3"), (tx("Level 4"), "/Level 4"), (tx("Level 5"), "/Level 5"), (tx("Level 6"), "/Level 6"), (tx("Level 7"), "/Level 7"), (tx("Level 8"), "/Level 8")], only: &[], names: &[] },
+        Table { title: tx("Equipment"), path: "/Equipment", name: &[], cols: &[(tx("Weapon"), "/Weapon"), (tx("Shield"), "/Shield"), (tx("Head"), "/Head"), (tx("Body"), "/Body"), (tx("Hands"), "/Hands")], only: &[], names: &[] },
+        Table { title: tx("Items"), path: "/Items", name: &[], cols: &[(tx("Item"), "/Item"), (tx("Count"), "/Count")], only: &[], names: &[] },
+    ],
+};
+
+pub const FF2_PS1: Spec = Spec {
+    name: "Final Fantasy II (PlayStation)",
+    tab: "Characters",
+    accent: (90, 70, 180),
+    kind: Some(crate::fmt::ff_origins::KIND_2),
+    markers: &["/General/Gil"],
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Gil and steps, the HP, MP, stats, equipment, weapon skills and spells of all nine characters, and the items in the bag."),
+    tiles: &[(tx("Gil"), "/General/Gil"), (tx("Steps"), "/General/Steps")],
+    sections: &[
+        Section { title: tx("General"), rows: &[(tx("Gil"), "/General/Gil"), (tx("Steps"), "/General/Steps")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Characters"), path: "/Characters", name: &[], cols: &[(tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("MP"), "/MP"), (tx("Max MP"), "/Max MP"), (tx("Strength"), "/Strength"), (tx("Agility"), "/Agility"), (tx("Endurance"), "/Endurance"), (tx("Intelligence"), "/Intelligence"), (tx("Spirit"), "/Spirit"), (tx("Magic"), "/Magic")], only: &[], names: &[] },
+        Table { title: tx("Equipment"), path: "/Equipment", name: &[], cols: &[(tx("Right hand"), "/Right hand"), (tx("Left hand"), "/Left hand"), (tx("Head"), "/Head"), (tx("Body"), "/Body"), (tx("Hands"), "/Hands"), (tx("Item 1"), "/Item 1"), (tx("Item 2"), "/Item 2")], only: &[], names: &[] },
+        Table { title: tx("Weapon skills"), path: "/Weapon skills", name: &[], cols: &[(tx("Unarmed"), "/Unarmed"), (tx("Daggers"), "/Daggers"), (tx("Swords"), "/Swords"), (tx("Staves"), "/Staves"), (tx("Axes"), "/Axes"), (tx("Spears"), "/Spears"), (tx("Bows"), "/Bows"), (tx("Shields"), "/Shields")], only: &[], names: &[] },
+        Table { title: tx("Spells"), path: "/Spells", name: &[], cols: &[(tx("Spell"), "/Spell"), (tx("Level"), "/Level"), (tx("Experience"), "/Experience")], only: &[], names: &[] },
+        Table { title: tx("Items"), path: "/Items", name: &[], cols: &[(tx("Item"), "/Item")], only: &[], names: &[] },
     ],
 };

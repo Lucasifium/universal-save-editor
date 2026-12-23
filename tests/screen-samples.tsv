@@ -6,24 +6,32 @@
 ActRaiser	sample	public fixtures from the game-tools-collection repository
 Breath of Fire III	sample	public saves from the GameFAQs archive on the Internet Archive
 Castlevania (Nintendo 64)	sample	public fixtures from the game-tools-collection repository
+Chrono Trigger (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
 Dark Cloud (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
 Devil May Cry 3 (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
 Diddy Kong Racing	sample	public fixtures from the game-tools-collection repository
 Final Fantasy (NES)	sample	public fixtures from the game-tools-collection repository
+Final Fantasy (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
+Final Fantasy II (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
+Final Fantasy V	sample	public saves from the GameFAQs archive on the Internet Archive
+Final Fantasy VI (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
 God of War (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
 God of War II (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
 Golden Axe Warrior	sample	public fixtures from the game-tools-collection repository
 James Bond 007: Agent Under Fire	sample	public saves from the GameFAQs archive on the Internet Archive
 Konami Krazy Racers	sample	public saves from the GameFAQs archive on the Internet Archive
 Legend of Legaia	sample	public saves from the GameFAQs archive on the Internet Archive
+Lunar 2: Eternal Blue Complete	sample	public saves from the GameFAQs archive on the Internet Archive
 Lunar: Silver Star Story Complete	sample	public saves from the GameFAQs archive on the Internet Archive
 Marvel vs. Capcom 2	sample	public saves from the GameFAQs archive on the Internet Archive
+Mega Man Legends 2	sample	public saves from the GameFAQs archive on the Internet Archive
 Metal Gear Solid (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
 Muramasa: The Demon Blade	sample	public fixtures from the game-tools-collection repository
 Mystery Dungeon: Explorers of Sky	sample	GameFAQs saves kept by the Internet Archive (item game-faqs-saves-2024-09-05)
 Mystery Dungeon: Explorers of Time and Darkness	sample	GameFAQs saves kept by the Internet Archive (item game-faqs-saves-2024-09-05)
 Mystery Dungeon: Rescue Team	sample	GameFAQs saves kept by the Internet Archive (item game-faqs-saves-2024-09-05)
 Parasite Eve	sample	public saves from the GameFAQs archive on the Internet Archive
+Persona 2: Eternal Punishment	sample	public saves from the GameFAQs archive on the Internet Archive
 Phantasy Star	sample	public fixtures from the game-tools-collection repository
 Pokémon Snap	sample	public fixtures from the game-tools-collection repository
 Pokémon Trading Card Game	sample	public fixtures from the game-tools-collection repository
@@ -1228,6 +1236,12 @@ Beyond Good & Evil	sample	public PC saves from savegame.pro and savegameworld.co
 Vampire: The Masquerade - Redemption	sample	public PC saves from savegame.pro and savegameworld.com
 Command & Conquer: Renegade	sample	public PC saves from savegame.pro and savegameworld.com
 Hammerwatch	sample	public PC save on GitHub
+Divinity II: Developer's Cut	sample	public PC saves on the Internet Archive
+Divine Divinity	sample	public PC saves on the Internet Archive
+Divine Divinity (gold)	sample	public PC saves on the Internet Archive
+Tomb Raider (2013)	sample	public PC saves from savegame.pro and savegameworld.com
+Rise of the Tomb Raider	sample	public PC saves of a whole playthrough
+Shadow of the Tomb Raider	sample	public PC saves of a whole playthrough
 Prey (2017)	sample	public save from a save-sharing site
 Sniper: Ghost Warrior 2	sample	public save from a save-sharing site
 Sniper Ghost Warrior 3	sample	public save from a save-sharing site
@@ -1238,6 +1252,7 @@ Caribbean Legend	sample	public save from a save-sharing site
 Saints Row (2022)	sample	public save from a save-sharing site
 Lords of the Fallen (2023)	sample	public save from a save-sharing site
 Kena: Bridge of Spirits	sample	public save from a save-sharing site
+Dungeon Siege II	sample	public PC saves from savegame.pro
 Disney Infinity	sample	public PC save from savegame.pro
 Gauntlet: Slayer Edition	sample	public PC save from savegame.pro
 HELLDIVERS	sample	public PC save from savegame.pro
@@ -1258,6 +1273,12 @@ Ninja Gaiden Sigma 2	sample	public PC saves from savegame.pro and savegameworld.
 Resident Evil 4 (2007)	sample	public PC saves from savegame.pro and savegameworld.com
 Duke Nukem Forever	sample	public PC saves from savegame.pro and savegameworld.com
 Tony Hawk's Pro Skater 2	sample	public PC saves from savegame.pro and savegameworld.com
+F.E.A.R.	sample	public PC saves from savegame.pro and savegameworld.com
+Arcanum: Of Steamworks and Magick Obscura	sample	public PC saves from savegame.pro and savegameworld.com
+Mount & Blade	sample	public PC saves from savegame.pro and savegameworld.com
+The Bureau: XCOM Declassified	sample	public PC saves from savegame.pro and savegameworld.com
+Ghost Master	sample	public PC saves from savegame.pro and savegameworld.com
+The Lord of the Rings: The Battle for Middle-earth	sample	public PC saves from savegame.pro and savegameworld.com
 The Last of Us Part I	sample	public save from a save-sharing site
 The Last of Us Part II	sample	public save from a save-sharing site
 Returnal	sample	public save from a save-sharing site
@@ -1293,3 +1314,18 @@ Quarantine Zone: The Last Check	sample	public save from a save-sharing site
 Car Dealer Simulator	sample	public save from a save-sharing site
 GRIME	sample	public save from a save-sharing site
 Dead Island 2	sample	public save from a save-sharing site
+Codename: Panzers, Phase One	sample	public PC saves from savegame.pro and savegameworld.com
+Codename: Panzers, Phase Two	sample	public PC saves from savegame.pro and savegameworld.com
+Lost Planet 3	sample	public PC saves from savegame.pro and savegameworld.com
+The Evil Within 2	sample	public PC saves from savegame.pro and savegameworld.com
+Crash Bandicoot N. Sane Trilogy	sample	public PC saves from savegame.pro and savegameworld.com
+Pacific Drive	sample	public save from a save-sharing site
+The Dungeon of Naheulbeuk: The Amulet of Chaos	sample	public save from a save-sharing site
+The Alters	sample	public save from a save-sharing site
+City of Gangsters	sample	public save from a save-sharing site
+Encased	sample	public save from a save-sharing site
+Contraband Police	sample	public save from a save-sharing site
+Lost Ruins	sample	public save from a save-sharing site
+Iratus: Lord of the Dead	sample	public save from a save-sharing site
+Snow Plowing Simulator	sample	public save from a save-sharing site
+Saloon Simulator	sample	public save from a save-sharing site

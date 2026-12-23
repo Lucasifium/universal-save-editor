@@ -243,17 +243,29 @@ const SATELLITE_REIGN: Spec = Spec {
 
 // ------------------------------------------------------------------ Tooth and Tail
 
+/// Six missions for each of the four commanders, and the same again with the heroic goal.
+const TOOTH_AND_TAIL_MISSIONS: [(&str, &str); 48] = [
+            ("BF_m01_Complete", "Bellafide 1"), ("BF_m02_Complete", "Bellafide 2"), ("BF_m03_Complete", "Bellafide 3"), ("BF_m04_Complete", "Bellafide 4"), ("BF_m05_Complete", "Bellafide 5"), ("BF_m06_Complete", "Bellafide 6"),
+            ("HR_m01_Complete", "Hopper 1"), ("HR_m02_Complete", "Hopper 2"), ("HR_m03_Complete", "Hopper 3"), ("HR_m04_Complete", "Hopper 4"), ("HR_m05_Complete", "Hopper 5"), ("HR_m06_Complete", "Hopper 6"),
+            ("QM_m01_Complete", "Quartermaster 1"), ("QM_m02_Complete", "Quartermaster 2"), ("QM_m03_Complete", "Quartermaster 3"), ("QM_m04_Complete", "Quartermaster 4"), ("QM_m05_Complete", "Quartermaster 5"), ("QM_m06_Complete", "Quartermaster 6"),
+            ("AM_m01_Complete", "Archimedes 1"), ("AM_m02_Complete", "Archimedes 2"), ("AM_m03_Complete", "Archimedes 3"), ("AM_m04_Complete", "Archimedes 4"), ("AM_m05_Complete", "Archimedes 5"), ("AM_m06_Complete", "Archimedes 6"),
+            ("BF_m01_Complete_Heroic", "Bellafide 1 (Heroic)"), ("BF_m02_Complete_Heroic", "Bellafide 2 (Heroic)"), ("BF_m03_Complete_Heroic", "Bellafide 3 (Heroic)"), ("BF_m04_Complete_Heroic", "Bellafide 4 (Heroic)"), ("BF_m05_Complete_Heroic", "Bellafide 5 (Heroic)"), ("BF_m06_Complete_Heroic", "Bellafide 6 (Heroic)"),
+            ("HR_m01_Complete_Heroic", "Hopper 1 (Heroic)"), ("HR_m02_Complete_Heroic", "Hopper 2 (Heroic)"), ("HR_m03_Complete_Heroic", "Hopper 3 (Heroic)"), ("HR_m04_Complete_Heroic", "Hopper 4 (Heroic)"), ("HR_m05_Complete_Heroic", "Hopper 5 (Heroic)"), ("HR_m06_Complete_Heroic", "Hopper 6 (Heroic)"),
+            ("QM_m01_Complete_Heroic", "Quartermaster 1 (Heroic)"), ("QM_m02_Complete_Heroic", "Quartermaster 2 (Heroic)"), ("QM_m03_Complete_Heroic", "Quartermaster 3 (Heroic)"), ("QM_m04_Complete_Heroic", "Quartermaster 4 (Heroic)"), ("QM_m05_Complete_Heroic", "Quartermaster 5 (Heroic)"), ("QM_m06_Complete_Heroic", "Quartermaster 6 (Heroic)"),
+            ("AM_m01_Complete_Heroic", "Archimedes 1 (Heroic)"), ("AM_m02_Complete_Heroic", "Archimedes 2 (Heroic)"), ("AM_m03_Complete_Heroic", "Archimedes 3 (Heroic)"), ("AM_m04_Complete_Heroic", "Archimedes 4 (Heroic)"), ("AM_m05_Complete_Heroic", "Archimedes 5 (Heroic)"), ("AM_m06_Complete_Heroic", "Archimedes 6 (Heroic)"),
+];
+
 const TOOTH_AND_TAIL: Spec = Spec {
     name: "Tooth and Tail",
     tab: "Campaign",
     accent: (210, 150, 70),
     kind: Some("XML"),
     markers: &["/SaveData/CampaignProgress/item"],
-    subtitle: tx("SaveData.xml from %APPDATA%\\ToothAndTail. Which campaign missions are marked complete (true or false)."),
+    subtitle: tx("SaveData.xml from %APPDATA%\\ToothAndTail. Which campaign missions are complete."),
     tiles: &[],
     sections: &[],
     lists: &[],
-    tables: &[Table { title: tx("Campaign missions"), path: "/SaveData/CampaignProgress/item", name: &["/@key"], only: &[], cols: &[(tx("Complete"), "/@value")], names: &[] }],
+    tables: &[Table { title: tx("Campaign missions"), path: "/SaveData/CampaignProgress/item", name: &["/@key"], only: &[], cols: &[(tx("Complete"), "/@value")], names: &TOOTH_AND_TAIL_MISSIONS }],
 };
 
 // ------------------------------------------------------------------ Chef: A Restaurant Tycoon Game

@@ -1,0 +1,35 @@
+name = "Shadow of the Tomb Raider"
+tab = "Lara"
+accent = [80, 150, 90]
+kind = "Shadow of the Tomb Raider save"
+markers = ["/Lara/Skill points"]
+subtitle = '''save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, gold pieces, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.'''
+tiles = [
+    ["Level", "/Lara/Level"],
+    ["Skill points", "/Lara/Skill points"],
+    ["Play time", "/Lara/Play time"],
+    ["Completion %", "/Lara/Completion %"],
+]
+
+[[sections]]
+title = "Lara"
+rows = [
+    ["Experience", "/Lara/Experience"],
+    ["Skill points", "/Lara/Skill points"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
+
+[[lists]]
+title = "Materials"
+path = "/Materials"
+shape = "map"
+
+[lists.max]
+ids = ["Hardwood", "Feathers", "Cloth", "Black powder", "Salvage", "Fat", "Hides", "Medicine", "Perception plants", "Focus plants", "Endurance plants", "Gold ore", "Jade ore", "Jaguar hides", "Eagle feathers", "Condor feathers", "Albino capybara hides", "Black wolf hides", "Empress jaguar hides", "Venom", "Dart poison"]
+cap = 60
+caps = [["Medicine", 45], ["Perception plants", 45], ["Focus plants", 45], ["Endurance plants", 45], ["Gold ore", 105], ["Jaguar hides", 45], ["Eagle feathers", 45], ["Condor feathers", 45], ["Albino capybara hides", 35], ["Black wolf hides", 35], ["Empress jaguar hides", 35], ["Venom", 30], ["Dart poison", 21]]
+about = "Fills every stack of plain crafting materials here."

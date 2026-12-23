@@ -1,0 +1,18 @@
+name = "Codename: Panzers, Phase One"
+tab = "Units"
+accent = [130, 120, 80]
+kind = "Codename: Panzers Phase One save"
+markers = ["/Player/Prestige"]
+subtitle = '''Any .save file from the SaveGames folder of a campaign. The experience of the units can be changed before a mission and after you win it, but not during one. Prestige, units and experience. Close the game first.'''
+tiles = [
+    ["Mission", "/Player/Mission"],
+    ["Prestige", "/Player/Prestige"],
+]
+
+[[tables]]
+title = "Units"
+path = "/Units"
+name = ["/Name"]
+cols = [
+    ["Experience", "/Experience"],
+]

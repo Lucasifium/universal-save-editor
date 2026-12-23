@@ -1,5 +1,230 @@
 # src/app.rs
 
+Against blades
+= От клинков
+
+Against blunt weapons
+= От дробящего оружия
+
+Against arrows
+= От стрел
+
+Against fire
+= От огня
+
+Against ice
+= От льда
+
+Against lightning
+= От молний
+
+Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana, the six attributes and protection, also for Forsaken Gods. Close the game first.
+= Сохранения (.g3savcpdat, .g3savcpxdat или .g3savdat) из Documents\\gothic3, а для «Забытых богов» из Documents\\Gothic3ForsakenGods. В маленьком файле с тем же именем только картинка для меню загрузки. Золото, уровень, опыт, очки обучения, жизненная энергия, выносливость, мана, шесть характеристик и защита, также для «Забытых богов». Сначала закройте игру.
+
+Module storage
+= Склад в модулях
+
+Wagon storage
+= Склад в вагонах
+
+Magic circle
+= Круг магии
+
+Lockpick breaks (%)
+= Отмычка ломается (%)
+
+Caught pickpocketing (%)
+= Пойман на карманной краже (%)
+
+A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, the health and inventory of the first player, and what is stored in your drillship. Close the game first.
+= *.sav из AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. Настройки сложности мира, здоровье и инвентарь первого игрока, а также всё, что хранится на вашем буровом корабле. Сначала закройте игру.
+
+saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables, and the power and mass stored in each of your bases. Close the game first.
+= saveGame1.sav (по файлу на слот) из <папка игры>\\Binaries\\Win32. День, время, здоровье, сила, голод, вода, белки и овощи, а также энергия и масса на каждой базе. Сначала закройте игру.
+
+The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points, critical hits and items. A new fighting stance still takes a lesson from a teacher. Close the game first.
+= Файл мира, в котором вы находитесь, например WORLD.SAV, из папки сохранения. Характеристики, очки обучения, критические удары и предметы. Новой боевой стойке по-прежнему учит наставник. Сначала закройте игру.
+
+The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points, weapon skills and items. A new fighting stance still takes a lesson from a teacher. Close the game first.
+= Файл мира, в котором вы находитесь, например NEWWORLD.SAV, из папки сохранения. Характеристики, очки обучения, владение оружием и предметы. Новой боевой стойке по-прежнему учит наставник. Сначала закройте игру.
+
+Bait unlocked
+= Открытые наживки
+
+Best time (microseconds)
+= Лучшее время (микросекунды)
+
+Book gifts
+= Подарки: книги
+
+Buildings
+= Здания
+
+Chef
+= Повар
+
+Clothes, looks and titles
+= Одежда, внешность и титулы
+
+Depot storage
+= Склад депо
+
+Employees at a desk
+= Сотрудники за столом
+
+Employees without a desk
+= Сотрудники без стола
+
+Evil clown
+= Злой клоун
+
+Medium cleaner
+= Уборщик (средний уровень)
+
+Medium handyman
+= Мастер на все руки (средний уровень)
+
+Medium repairman
+= Ремонтник (средний уровень)
+
+Expert cleaner
+= Уборщик (уровень эксперта)
+
+Expert handyman
+= Мастер на все руки (уровень эксперта)
+
+Expert repairman
+= Ремонтник (уровень эксперта)
+
+Master cleaner
+= Уборщик (уровень мастера)
+
+Fake gift
+= Фальшивый подарок
+
+Fire dancer
+= Танцор с огнём
+
+Food gifts
+= Подарки: еда
+
+Gift found
+= Подарок найден
+
+Gifts and services for tenants
+= Подарки и услуги жильцам
+
+Heaven Rush open
+= Heaven Rush открыт
+
+Hell Rush open
+= Hell Rush открыт
+
+Helpers
+= Помощники
+
+Hired clown
+= Нанятый клоун
+
+Impoppable
+= Нелопаемые
+
+Insight earned
+= Полученное озарение
+
+Level rushes
+= Забеги Level Rush
+
+Lures
+= Блёсны
+
+Make-up artist
+= Визажист
+
+Manicure
+= Маникюр
+
+Map medals
+= Медали за карты
+
+Masseur
+= Массажист
+
+Medal (0 none to 4 ace)
+= Медаль (от 0 нет до 4 ас)
+
+More food gifts
+= Ещё подарки: еда
+
+Movie gifts
+= Подарки: фильмы
+
+Open in the archive
+= Открыто в архиве
+
+Other gifts
+= Другие подарки
+
+Plant gifts
+= Подарки: растения
+
+Press gifts
+= Подарки: пресса
+
+Reverse
+= Наоборот
+
+Sabotage
+= Саботаж
+
+Side quests
+= Побочные задания
+
+Skunk
+= Скунс
+
+Spiced cookies
+= Острое печенье
+
+Still to buy
+= Ещё не куплено
+
+Tenants
+= Жильцы
+
+Tough pals
+= Крутые приятели
+
+Train storage
+= Склад в поезде
+
+Tuba player
+= Тубист
+
+Video game gifts
+= Подарки: видеоигры
+
+A .save file. Gols, the points to spend in each knowledge tree, friendships up to the edge of the next relationship, and the counts of materials, food and ammo in the bag. Close the game first.
+= Файл .save. Голы, свободные очки в каждом древе знаний, дружба до порога следующих отношений и количество материалов, еды и боеприпасов в сумке. Сначала закройте игру.
+
+PlayerProfile.sav from AppData\\Local\\hotwheels\\Saved\\SaveGames. Coins, gears, blind boxes and which tracks are open. Close the game first.
+= PlayerProfile.sav из AppData\\Local\\hotwheels\\Saved\\SaveGames. Монеты, шестерёнки, коробки-сюрпризы и открытые трассы. Сначала закройте игру.
+
+Profile.save from Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings, the monkey lab and map medals. Close the game first.
+= Profile.save из Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Обезьяньи деньги, жетоны, ранг, опыт башен, спецагенты, специальные здания, лаборатория и медали за карты. Сначала закройте игру.
+
+save0.sav (one file per slot) from AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files. Money, level, experience, skill points and the leases, helpers, gifts and sabotage you unlocked, with how each tenant feels. Close the game first.
+= save0.sav (по файлу на слот) из AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files. Деньги, уровень, опыт, очки навыков, открытые виды аренды, помощники, подарки и саботаж, а также самочувствие каждого жильца. Сначала закройте игру.
+
+savedata.dat from AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Insight with every character, the gifts you can give them, and the medals and gifts of every level. Close the game first.
+= savedata.dat из AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Озарение с каждым персонажем, подарки для них, а также медали и подарки каждого уровня. Сначала закройте игру.
+
+sg_<company>.json from Saved Games\\Startup Company. Cash, experience, research points, your employees, and the components and modules in stock. Close the game first.
+= sg_<company>.json из Saved Games\\Startup Company. Деньги, опыт, очки исследований, сотрудники, а также компоненты и модули на складе. Сначала закройте игру.
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\\VoidTrain\\Saved\\SaveGames. Research points, ammo, and the items in your backpack, on the train and at the depot. Close the game first.
+= world.sav в папке SaveSlot или Autosave внутри %LOCALAPPDATA%\\VoidTrain\\Saved\\SaveGames. Очки исследований, боеприпасы и предметы в рюкзаке, в поезде и в депо. Сначала закройте игру.
+
 large — may take a while to open
 = большой — открытие может занять время
 
@@ -1932,12 +2157,6 @@ Experience in this level
 Fifth fighter
 = Пятый боец
 
-Fifth fighter, save slot 2
-= Пятый боец, сохранение 2
-
-Fifth fighter, save slot 3
-= Пятый боец, сохранение 3
-
 Fines paid
 = Уплачено штрафов
 
@@ -2084,12 +2303,6 @@ Service visits
 
 Sixth fighter
 = Шестой боец
-
-Sixth fighter, save slot 2
-= Шестой боец, сохранение 2
-
-Sixth fighter, save slot 3
-= Шестой боец, сохранение 3
 
 Throwing knives
 = Метательные ножи
@@ -2563,9 +2776,6 @@ neoverse_data from Steam\\userdata\\<account>\\994220\\remote. NEO coins, and th
 player.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. The coins you spend on skins and accessories. Close the game first.
 = player.sav из %LOCALAPPDATA%\Override\Saved\SaveGames. Монеты, которые тратятся на облики и аксессуары. Сначала закройте игру.
 
-savedata.dat from AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Insight with every character and the gifts you can give them. Close the game first.
-= savedata.dat из AppData\LocalLow\Little Flag Software, LLC\Neon White\<user id>. Близость с каждым персонажем и подарки для него. Сначала закройте игру.
-
 savegame.sav from Documents\\SavedGames\\Bleed\\Bleed\\AllPlayers. Money, health and energy bars, and the turbo charger. Close the game first.
 = savegame.sav из Documents\SavedGames\Bleed\Bleed\AllPlayers. Деньги, полоски здоровья и энергии и турбонаддув. Сначала закройте игру.
 
@@ -2935,9 +3145,6 @@ PlayerProfile00.sav from AppData\\Local\\Daedalic Entertainment GmbH\\Caravan. M
 
 PlayerSaveFile_1.json (one file per slot) from AppData\\LocalLow\\Eat Pant Games\\Teeto. Points, acts, costumes and the finds in every level. Close the game first.
 = PlayerSaveFile_1.json (по файлу на слот) из AppData\LocalLow\Eat Pant Games\Teeto. Очки, акты, костюмы и находки на каждом уровне. Сначала закройте игру.
-
-Profile.save from Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings and the monkey lab. Close the game first.
-= Profile.save из Steam\userdata\<account>\306020\local\Data\Docs. Деньги обезьян, жетоны, ранг, опыт башен, особые агенты, особые здания и лаборатория. Сначала закройте игру.
 
 Rank experience
 = Опыт ранга
@@ -6909,9 +7116,6 @@ Parts repaired
 Pets waiting for a home
 = Питомцы, ждущие дом
 
-PlayerProfile.sav from AppData\\Local\\hotwheels\\Saved\\SaveGames. Coins, gears and blind boxes. Close the game first.
-= PlayerProfile.sav из AppData\Local\hotwheels\Saved\SaveGames. Монеты, шестерни и коробки с сюрпризом. Сначала закройте игру.
-
 PlayerProfile.sav from AppData\\Local\\motogp20\\Saved\\SaveGames. Historic mode money and races won. Close the game first.
 = PlayerProfile.sav из AppData\Local\motogp20\Saved\SaveGames. Деньги и выигранные гонки исторического режима. Сначала закройте игру.
 
@@ -6989,9 +7193,6 @@ global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechani
 
 profiles2.json from AppData\\Local\\Quadriga Games\\Police Force 2. Score, shift and approval of every profile. Close the game first.
 = profiles2.json из AppData\Local\Quadriga Games\Police Force 2. Счёт, смена и одобрение каждого профиля. Сначала закройте игру.
-
-saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables. Close the game first.
-= saveGame1.sav (по файлу на слот) из <папка игры>\Binaries\Win32. День, время, здоровье, сила, голод, вода, белки и овощи. Сначала закройте игру.
 
 savedata.json from AppData\\LocalLow\\Outright Games Ltd\\DC League of Super Pets\\saves. Ability points, ability levels and pet adoption. Close the game first.
 = savedata.json из AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves. Очки способностей, уровни способностей и пристройство питомцев. Сначала закройте игру.
@@ -7812,24 +8013,6 @@ Kept credits
 Known
 = Открыта
 
-Kunio
-= Кунио
-
-Kunio, save slot 2
-= Кунио, сохранение 2
-
-Kunio, save slot 3
-= Кунио, сохранение 3
-
-Kyoko
-= Кёко
-
-Kyoko, save slot 2
-= Кёко, сохранение 2
-
-Kyoko, save slot 3
-= Кёко, сохранение 3
-
 Laminator
 = Laminator
 
@@ -7865,15 +8048,6 @@ Materials in storage
 
 Metal tube
 = Metal tube
-
-Misako
-= Мисако
-
-Misako, save slot 2
-= Мисако, сохранение 2
-
-Misako, save slot 3
-= Мисако, сохранение 3
 
 Mouse ball
 = Mouse ball
@@ -7928,15 +8102,6 @@ Resurrect
 
 Rift keys
 = Ключи разлома
-
-Riki
-= Рики
-
-Riki, save slot 2
-= Рики, сохранение 2
-
-Riki, save slot 3
-= Рики, сохранение 3
 
 Roulette wheel
 = Roulette wheel
@@ -8068,9 +8233,6 @@ tf_saveData from the game's install folder. The towers and archers you unlocked,
 
 0.save (1, 2) from Steam\\userdata\\<account>\\334940\\remote, or AppData\\Roaming\\Villa Gorilla\\Yoku's Island Express. Fruit and the collected totals. Close the game first.
 = 0.save (1, 2) из Steam\userdata\<account>\334940\remote или AppData\Roaming\Villa Gorilla\Yoku's Island Express. Фрукты и счётчики собранного. Сначала закройте игру.
-
-A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, and the health and inventory of the first player. The drillship's storage stays in the Tree. Close the game first.
-= *.sav из AppData\LocalLow\Volcanoid\Volcanoids\Saves. Настройки сложности мира, здоровье и инвентарь первого игрока. Склад бурового корабля остаётся в «Дереве». Сначала закройте игру.
 
 Acolyte
 = Acolyte
@@ -8660,9 +8822,6 @@ persistencesaveslot from Steam\\userdata\\<account>\\1140100\\remote. FAB chips,
 profile0.msav (one file per slot) from AppData\\Local\\Morbid\\savegame. Experience, skill points, sanity, potions and the level of every blessing. Close the game first.
 = profile0.msav (по файлу на слот) из AppData\Local\Morbid\savegame. Опыт, очки навыков, рассудок, зелья и уровень каждого благословения. Сначала закройте игру.
 
-save0.sav (one file per slot) from AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files. Money, level, experience, skill points and the leases, bank offers and storage you unlocked. Close the game first.
-= save0.sav (по файлу на слот) из AppData\LocalLow\Ancient Forge Studio\The Tenants\Save Files. Деньги, уровень, опыт, очки навыков и открытые договоры аренды, предложения банка и склады. Сначала закройте игру.
-
 save0.sav (one file per slot) from AppData\\LocalLow\\BOMBSERVICE\\Minoria\\saves. Money, level, experience, maximum health and the attack and defense figures. Items are kept as numbers and stay in the Tree. Close the game first.
 = save0.sav (по файлу на слот) из AppData\LocalLow\BOMBSERVICE\Minoria\saves. Деньги, уровень, опыт, максимум здоровья и показатели атаки и защиты. Предметы хранятся в виде номеров и остаются в «Дереве». Сначала закройте игру.
 
@@ -8671,9 +8830,6 @@ save_file1.dat (one file per slot) from Documents\\Cat Quest II. Level, experien
 
 savedata.bin from AppData\\Roaming\\Yacht Club Games\\Shovel Knight. Gold and the health and magic upgrades of the first ten save slots, and the gems of Shovel Knight Showdown. Close the game first.
 = savedata.bin из AppData\Roaming\Yacht Club Games\Shovel Knight. Золото, улучшения здоровья и магии в первых десяти слотах и самоцветы Showdown. Сначала закройте игру.
-
-sg_<company>.json from Saved Games\\Startup Company. Cash, experience, research points and the components and modules in stock. Close the game first.
-= sg_<company>.json из Saved Games\Startup Company. Деньги, опыт, очки исследований и все компоненты и модули на складе. Сначала закройте игру.
 
 slot-patch-0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair. Quills, T.W.I.T. Coins, butterflies and tonic ingredients. Close the game first.
 = slot-patch-0.dat (1, 2) из AppData\LocalLow\Playtonic Ltd\Yooka-Laylee and the Impossible Lair. Перья, T.W.I.T. Coins, бабочки и ингредиенты тоников. Сначала закройте игру.
@@ -10461,9 +10617,6 @@ Stamina drain rate
 
 Carried items
 = Переносимые предметы
-
-world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
-= world.sav в папке SaveSlot или Autosave внутри %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Очки исследований, патроны и предметы в рюкзаке. Сначала закройте игру.
 
 Maps completed
 = Пройдено карт
@@ -13542,8 +13695,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 6 Pale Ore
 = 6 Pale Ore
 
-<n>.sav: your money; the map, mount and play time are shown for reference. Characters and items are kept in the game's own records after the save's properties and are left as they are.
-= <n>.sav: ваши деньги; карта, транспорт и время игры показаны для справки. Персонажи и предметы хранятся в собственных записях игры после свойств сохранения и остаются как есть.
+<n>.sav, one file per save. Your money and play time. Close the game first.
+= <n>.sav, по файлу на сохранение. Деньги и время игры. Сначала закройте игру.
 
 <number>.save in the Ubisoft Connect savegames folder (game 1875 or 1957). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is.
 = <number>.save в папке сохранений Ubisoft Connect (игра 1875 или 1957). Сохранение расшифровывается, распаковывается и упаковывается обратно с проверками блоков; аккаунт, которому оно принадлежит, сохраняется. Сначала закройте игру и отключите облачные сохранения в Ubisoft Connect, иначе старое сохранение может вернуться. Сохранение заканчивается 4-байтовым значением, которое пока не изучено и остаётся как есть.
@@ -14862,9 +15015,6 @@ Chalk pouch
 Challenges
 = Испытания
 
-Challenges (rank 0 to 10)
-= Испытания (ранг от 0 до 10)
-
 Change to
 = Изменить на
 
@@ -15236,9 +15386,6 @@ Crazy Dave's shop (1 = bought)
 
 Creature
 = Существо
-
-Credits (info line)
-= Кредиты (информационная строка)
 
 Credits and clock
 = Кредиты и часы
@@ -15979,9 +16126,6 @@ Every variable in the save, named by the game's own names, is in the Tree under 
 
 Everyone to S++
 = Всем ранг S++
-
-Everything else (ships, stations, wares) is in the Tree.
-= Всё остальное (корабли, станции, товары) находится в Дереве.
 
 Exchange points
 = Очки обмена
@@ -17272,9 +17416,6 @@ Item stacks
 
 Items (ids)
 = Предметы (id)
-
-Items HQ holds, by the game's template name.
-= Предметы, которые есть в штабе, по имени шаблона в игре.
 
 Items and currencies
 = Предметы и валюты
@@ -18822,7 +18963,7 @@ Predule of Light
 = Predule of Light
 
 Preferred Ascension
-= Предпочтительное Вознесение
+= Предпочтительное Восхождение
 
 Preferred survivor
 = Предпочтительный выживший
@@ -19086,7 +19227,7 @@ Reality machines
 = Машины реальности
 
 Record
-= Рекорд
+= Статистика
 
 Recruits this week
 = Рекрутов на этой неделе
@@ -19778,8 +19919,8 @@ Skills go from 0 to 6; ADR is the six hazardous-goods classes as bits (63 = all)
 Skills learned: {0} of 21
 = Изучено навыков: {0} из 21
 
-Skills run 0 to 8 and attributes 0 to 10. A skill can only be trained up to its own limit, so raising a level here past what a crew member could reach is kept as typed
-= Навыки — от 0 до 8, атрибуты — от 0 до 10. Навык можно развить только до его собственного предела, поэтому если поднять здесь уровень выше того, чего мог бы достичь член экипажа, он сохранится как введён
+Skills run 0 to 8 and attributes 0 to 10. A skill can only be trained up to its own limit, so raising a level here past what a crew member could reach is kept as typed.
+= Навыки — от 0 до 8, атрибуты — от 0 до 10. Навык можно развить только до его собственного предела, поэтому если поднять здесь уровень выше того, чего мог бы достичь член экипажа, он сохранится как введён.
 
 Skills run 0–100.
 = Навыки — от 0 до 100.
@@ -20561,9 +20702,6 @@ Syrup Jar
 TKOs
 = Нокауты
 
-TOSSaveData0.dat, or a GameCube save. Gald is kept in two places and both are written. Item counts go up to 20.
-= TOSSaveData0.dat или сохранение GameCube. Gald хранится в двух местах, и записываются оба. Количество предметов — до 20.
-
 TP
 = TP
 
@@ -20872,9 +21010,6 @@ This profile has no candles yet.
 
 This round
 = Этот раунд
-
-This save
-= Это сохранение
 
 This save doesn't carry the species' data (older game versions): a level is refused when the growth rates this Pokémon could have disagree on its Exp., and the stats shown here change when the game next works them out (on a level-up).
 = В этом сохранении нет данных о видах (старые версии игры): уровень отклоняется, если возможные для этого Pokémon скорости роста расходятся по Exp., а показанные здесь характеристики изменятся, когда игра в следующий раз их пересчитает (при повышении уровня).
@@ -21395,8 +21530,8 @@ Waypoints
 Weaken minions
 = Ослабить приспешников
 
-Weapon elements (fusion materials you own)
-= Элементы оружия (имеющиеся у вас материалы слияния)
+Weapon elements
+= Элементы оружия
 
 Weapon parts
 = Детали оружия
@@ -22088,8 +22223,8 @@ Whole Dog gem
 Whole Dog key
 = Ключ Whole Dog
 
-<id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames. The save is an Unreal file holding the whole character as JSON text; it is opened and written back as that string. Close the game first.
-= <id>-<n>-CharacterData.sav в %LOCALAPPDATA%\Frontiers\Saved\SaveGames. Сохранение — файл Unreal, содержащий всего персонажа в виде текста JSON; он открывается и записывается обратно как эта строка. Сначала закройте игру.
+<id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames. Close the game first.
+= <id>-<n>-CharacterData.sav в %LOCALAPPDATA%\Frontiers\Saved\SaveGames. Сначала закройте игру.
 
 GameUnlocks.dat in Documents\\Streets of Rogue\\CloudData. Nuggets buy unlocks; every agent, item, trait and floor is listed with whether it is unlocked and what it costs. Close the game first.
 = GameUnlocks.dat в Documents\Streets of Rogue\CloudData. Самородки покупают разблокировки; каждый агент, предмет, черта и этаж указаны с отметкой, разблокированы ли они, и со стоимостью. Сначала закройте игру.
@@ -23694,7 +23829,7 @@ Main bag
 = Основная сумка
 
 Major
-= Мажор
+= Майор
 
 Makoto
 = Makoto
@@ -25922,8 +26057,8 @@ Doctors
 Enemies killed unseen
 = Врагов убито незамеченными
 
-SaveData.xml from %APPDATA%\\ToothAndTail. Which campaign missions are marked complete (true or false).
-= SaveData.xml из %APPDATA%\ToothAndTail. Какие миссии кампании отмечены как пройденные (true или false).
+SaveData.xml from %APPDATA%\\ToothAndTail. Which campaign missions are complete.
+= SaveData.xml из %APPDATA%\ToothAndTail. Какие миссии кампании отмечены как пройденные.
 
 Campaign missions
 = Миссии кампании
@@ -26273,8 +26408,8 @@ Equipment maximum health
 Highest difficulty
 = Наивысшая сложность
 
-LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames (Unreal GVAS). The best rating, best time and number of completions of every mission and mode. Close the game first.
-= LevelStats.sav из %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames (Unreal GVAS). Лучший рейтинг, лучшее время и число прохождений каждой миссии и режима. Сначала закройте игру.
+LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames. The best rating, best time and number of completions of every mission and mode. Close the game first.
+= LevelStats.sav из %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Лучший рейтинг, лучшее время и число прохождений каждой миссии и режима. Сначала закройте игру.
 
 Best rating
 = Лучший рейтинг
@@ -32288,17 +32423,14 @@ Close the game first. The save is decrypted with your Steam account number and e
 Close the game first. The stream cipher and the word checksum are written again. Officers are shown by their number in the save, not by name.
 = Сначала закройте игру. Потоковый шифр и контрольная сумма по словам записываются заново. Офицеры отображаются по их номеру в сохранении, а не по имени.
 
-Crafting materials (you own)
-= Материалы для крафта (имеющиеся)
-
 Dojo
 = Додзё
 
 Musou
 = Musou
 
-SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each of the nine campaign slots in use; every encrypted block and its seed are handled.
-= SAVEDATA.BIN из Documents\KoeiTecmo\WARRIORS ALL-STARS\Savedata. Золото и материалы, имеющиеся в каждом из девяти используемых слотов кампании; все зашифрованные блоки и их ключи обрабатываются.
+SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each campaign slot in use. Close the game first.
+= SAVEDATA.BIN из Documents\KoeiTecmo\WARRIORS ALL-STARS\Savedata. Золото и материалы в каждом используемом слоте кампании. Сначала закройте игру.
 
 SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS OROCHI 3 Ultimate\\SAVEDATA. Growth Points, Gems, each officer's Health, Musou, Attack, Defense and Speed, and the weapon attribute orbs and crafting materials you own.
 = SAVEDATA.BIN из Documents\KoeiTecmo\WARRIORS OROCHI 3 Ultimate\SAVEDATA. Очки роста, самоцветы, здоровье, Musou, атака, защита и скорость каждого офицера, а также имеющиеся сферы атрибутов оружия и материалы для крафта.
@@ -32309,35 +32441,8 @@ SAVEDATA00.BIN from Documents\\KoeiTecmo\\SAMURAI WARRIORS 5\\Savedata (made in 
 Shared skill points
 = Общие очки навыков
 
-Slot 1: materials
-= Слот 1: материалы
-
-Slot 2: materials
-= Слот 2: материалы
-
-Slot 3: materials
-= Слот 3: материалы
-
-Slot 4: materials
-= Слот 4: материалы
-
-Slot 5: materials
-= Слот 5: материалы
-
-Slot 6: materials
-= Слот 6: материалы
-
-Slot 7: materials
-= Слот 7: материалы
-
-Slot 8: materials
-= Слот 8: материалы
-
 Slot 9
 = Слот 9
-
-Slot 9: materials
-= Слот 9: материалы
 
 Stock EXP
 = Запас опыта
@@ -32348,8 +32453,8 @@ Stock weapon mastery
 The save is plain data with no checksum. Close the game first. Officers, orbs and materials are shown by their number in the save, not by name; only orbs and materials you own are listed.
 = Сохранение содержит обычные данные без контрольной суммы. Сначала закройте игру. Офицеры, сферы и материалы отображаются по их номеру в сохранении, а не по названию; перечислены только имеющиеся сферы и материалы.
 
-Weapon attribute orbs (fusion materials you own)
-= Сферы атрибутов оружия (имеющиеся материалы для слияния)
+Weapon attribute orbs
+= Сферы атрибутов оружия
 
 save.dat from Documents\\KOEI\\Samurai Warriors 2 (the original 2008 release). Money and the stored stats of each unlocked officer; the checksum is handled.
 = save.dat из Documents\KOEI\Samurai Warriors 2 (оригинальный релиз 2008 года). Деньги и сохранённые характеристики каждого открытого офицера; контрольная сумма обрабатывается.
@@ -32388,6 +32493,7 @@ Times cheated
 
 Times wasted
 = Раз убит
+
 
 Currency stacks
 = Пачки валюты
@@ -47019,8 +47125,8 @@ Blessing levels from Shadow of the Erdtree: Scadutree Blessing up to 20 and Reve
 
 # data/games/slay-the-spire-*.toml (preferences screens)
 
-STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder (plain JSON; the numbers are stored as text). The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Close the game first.
-= STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect или STSDataWatcher из папки preferences игры (обычный JSON; числа хранятся как текст). Самое высокое открытое Вознесение, победы и поражения, серии побед, пройденные этажи и время игры. Сначала закройте игру.
+STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder. The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Close the game first.
+= STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect или STSDataWatcher из папки preferences игры. Самое высокое открытое Вознесение, победы и поражения, серии побед, пройденные этажи и время игры. Сначала закройте игру.
 
 Highest Ascension unlocked
 = Самое высокое открытое Вознесение
@@ -47049,8 +47155,8 @@ Best Daily Climb score
 Fastest victory (seconds)
 = Самая быстрая победа (секунды)
 
-STSUnlockProgress from the game's preferences folder (plain JSON; the numbers are stored as text). Each character's unlock level and the progress and cost towards the next unlock. Close the game first.
-= STSUnlockProgress из папки preferences игры (обычный JSON; числа хранятся как текст). Уровень открытия каждого персонажа, а также прогресс и стоимость до следующего открытия. Сначала закройте игру.
+STSUnlockProgress from the game's preferences folder. Each character's unlock level and the progress and cost towards the next unlock. Close the game first.
+= STSUnlockProgress из папки preferences игры. Уровень открытия каждого персонажа, а также прогресс и стоимость до следующего открытия. Сначала закройте игру.
 
 Ironclad unlock level
 = Уровень открытия Ironclad
@@ -47258,8 +47364,8 @@ The Sims 3 save: households, funds, Sims, lifetime reward points and skills are 
 The Sims 2 neighbourhood: families, funds and Sims are shown; changed parts are stored uncompressed when you save. Close the game first.
 = Район The Sims 2: показаны семьи, деньги и симы; изменённые части при сохранении хранятся без сжатия. Сначала закройте игру.
 
-Pathfinder save: its party, money and header are shown together; changed parts are written back with their checksums.
-= Сохранение Pathfinder: отряд, деньги и заголовок показаны вместе; изменённые части записываются обратно со своими контрольными суммами.
+Owlcat save: its party, money and header are shown together; changed parts are written back with their checksums.
+= Сохранение Owlcat: отряд, деньги и заголовок показаны вместе; изменённые части записываются обратно со своими контрольными суммами.
 
 Baldur's Gate 3 save: the party summary is shown read-only.
 = Сохранение Baldur's Gate 3: сводка отряда показана только для чтения.
@@ -48529,17 +48635,11 @@ Neon EXP
 Sophia EXP
 = Опыт: София
 
-slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills.
-= slot_01.sav и другие сохранения в Документы\My Games\Secret of Mana. Деньги, отряд, предметы и навыки оружия и магии.
+slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills. Each skill level takes 100 points.
+= slot_01.sav и другие сохранения в Документы\My Games\Secret of Mana. Деньги, отряд, предметы и навыки оружия и магии. Каждый уровень навыка требует 100 очков.
 
 Game screen: money, each hero's experience, HP and MP, the healing items, and the weapon and magic skills
 = Экран игры: деньги, опыт, ОЗ и ОМ каждого героя, лечебные предметы и навыки оружия и магии
-
-Weapon skills (100 per level)
-= Навыки оружия (100 на уровень)
-
-Magic (100 per level)
-= Магия (100 на уровень)
 
 Royal Jam
 = Маточное молочко
@@ -49318,9 +49418,6 @@ Bonding XP
 
 Dirt
 = Грязь
-
-Weapon condition (0 like new, 1 worn out)
-= Состояние оружия (0 как новое, 1 изношено)
 
 Wear
 = Износ
@@ -50565,8 +50662,8 @@ Adds one copy of every card and leader you don't own yet.
 Counts stop at the most one stack holds. Quest items and things that don't stack are shown only.
 = Количество ограничено размером стопки. Предметы заданий и всё, что не складывается в стопки, только показаны.
 
-Each piece's condition, up to 100. A ✓ marks what Geralt has equipped.
-= Состояние каждого предмета, до 100. Значок ✓ отмечает то, что надето на Геральте.
+Each piece's condition, up to 100. A * marks what Geralt has equipped.
+= Состояние каждого предмета, до 100. Значок * отмечает то, что надето на Геральте.
 
 Gwent cards
 = Карты для гвинта
@@ -54506,9 +54603,6 @@ Shadow coins
 Game screen: gols and the counts of materials, food and ammo in the bag
 = Экран игры: голы и количество материалов, еды и боеприпасов в сумке
 
-A .save file. Gols and the counts of materials, food and ammo in the bag. Close the game first.
-= Файл .save. Голы и количество материалов, еды и боеприпасов в сумке. Сначала закройте игру.
-
 Gols
 = Голы
 
@@ -55397,7 +55491,86 @@ Chaingun rounds
 Shurikens
 = Сюрикены
 
-# Classic PC games
+Barricaded Suspects
+= Забаррикадированные подозреваемые
+
+Active Shooter
+= Активный стрелок
+
+Bomb Threat
+= Угроза взрыва
+
+Hostage Rescue
+= Спасение заложников
+
+Raid
+= Рейд
+
+Mission {0}
+= Миссия {0}
+
+Plane {0}
+= Самолёт {0}
+
+Crew member {0}
+= Сотрудник {0}
+
+Weapon condition
+= Состояние оружия
+
+Stars to spend (solo)
+= Доступные звёзды (соло)
+
+Fighters, save slot 1
+= Бойцы, сохранение 1
+
+Fighters, save slot 2
+= Бойцы, сохранение 2
+
+Fighters, save slot 3
+= Бойцы, сохранение 3
+
+Inventory slot {0}
+= Слот инвентаря {0}
+
+Corral {0}
+= Загон {0}
+
+Coop {0}
+= Курятник {0}
+
+Garden {0}
+= Огород {0}
+
+Silo {0}
+= Бункер {0}
+
+Progress to the next level
+= Прогресс до следующего уровня
+
+Skill points that can be taken back
+= Очки навыков, которые можно вернуть
+
+Lowest difficulty played
+= Самая низкая сложность за игру
+
+Tower {0}
+= Башня {0}
+
+Championship {0}
+= Чемпионат {0}
+
+Your faction's account
+= Счёт вашей фракции
+
+Ships, stations and wares are in the Advanced tab.
+= Корабли, станции и товары — на вкладке «Дополнительно».
+
+What the Avenger has in storage.
+= Что лежит на складе «Мстителя».
+
+Class {0}
+= Класс {0}
 
 A .SC2 file from the CITIES folder. Money, taxes, demand, department funding and ordinances. Close the game first.
 = Файл .SC2 из папки CITIES. Деньги, налоги, спрос, финансирование служб и указы. Сначала закройте игру.
@@ -55564,9 +55737,10 @@ Lasers hit
 Life spells
 = Заклинания жизни
 
+
+
 Lumber
 = Древесина
-
 Men-O-War
 = Военные корабли
 
@@ -55815,9 +55989,6 @@ Expertise
 
 Kogasa's upgrades
 = Улучшения Когасы
-
-Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods. Close the game first.
-= Сохранения (.g3savcpdat, .g3savcpxdat или .g3savdat) из Documents\gothic3, а для «Забытых богов» из Documents\Gothic3ForsakenGods. В маленьком файле с тем же именем только картинка для меню загрузки. Золото, уровень, опыт, очки обучения, жизненная энергия, выносливость, мана и шесть характеристик, также для «Забытых богов». Сначала закройте игру.
 
 Game screen: gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods
 = Экран игры: золото, уровень, опыт, очки обучения, жизненная энергия, выносливость, мана и шесть характеристик, также для «Забытых богов»
@@ -56077,9 +56248,6 @@ The game.ssv file from the folder of a save. Cash, ammo, armor and weapons. Clos
 
 # Gothic
 
-The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= Файл мира, в котором вы находитесь, например WORLD.SAV, из папки сохранения. Характеристики, очки обучения и предметы. Сначала закройте игру.
-
 # Miasmata
 
 The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.
@@ -56175,363 +56343,569 @@ HP regeneration
 Double lives
 = Двойные жизни
 
+Trash Grabber
+= Захват для мусора
+
+Watering Can
+= Лейка
+
 5x mana regeneration
 = Восстановление маны x5
+A Starfield .sfs save: credits, digipicks and the carried resources, ammo, aid, food and other items. Resources, ammo, aid and food can be added.
+= Сохранение Starfield (.sfs): кредиты, цифровые отмычки и носимые ресурсы, боеприпасы, медикаменты, еда и другие предметы. Ресурсы, боеприпасы, медикаменты и еду можно добавлять.
+How many of each item the character carries. Weapons, apparel, books, keys, quest items and items from mods are shown but can't be changed.
+= Сколько штук каждого предмета несёт персонаж. Оружие, одежда, книги, ключи, предметы заданий и предметы из модов показаны, но изменить их нельзя.
+Digipicks
+= Цифровые отмычки
+Game screen: credits, digipicks and the count of every carried resource, ammo, aid, food and junk item by name. Resources, ammo, aid and food can be added
+= Экран игры: кредиты, цифровые отмычки и количество всех носимых ресурсов, боеприпасов, медикаментов, еды и хлама по названиям. Ресурсы, боеприпасы, медикаменты и еду можно добавлять
 
-# SiN
 
-The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
-= Файл .sav с названием уровня из папки сохранения. Здоровье, броня и боеприпасы. Сначала закройте игру.
+
+Monsties
+= Монсти
+Growth items
+= Предметы развития
+Bronze Points
+= Бронзовые очки
+Silver Points
+= Серебряные очки
+Gold Points
+= Золотые очки
+data001Slot.bin from Steam\\userdata\\<account>\\2852190\\remote\\win64_save (opened with your Steam account and encrypted again on save). The rider's experience, trade points, items, and every Monstie's experience and friendship. Close the game first.
+= data001Slot.bin из Steam\\userdata\\<account>\\2852190\\remote\\win64_save (открывается с вашей учётной записью Steam и снова шифруется при сохранении). Опыт наездника, очки обмена, предметы, а также опыт и дружба каждого монсти. Сначала закройте игру.
+Raises every material to 999, the most the game stores. Recipes, trade goods and story items are left alone.
+= Поднимает все материалы до 999, максимума, который хранит игра. Рецепты, товары для обмена и сюжетные предметы не меняются.
+Game screen: the rider's experience, Bronze, Silver and Gold Points, battle items, materials and trade goods by name, and every Monstie's experience and friendship
+= Экран игры: опыт наездника, бронзовые, серебряные и золотые очки, боевые предметы, материалы и товары для обмена по названиям, а также опыт и дружба каждого монсти
+MEOW Coupons
+= Купоны MEOW
+Island box
+= Ящик на острове
+Dressers
+= Шкафы
+Secret storage
+= Тайная кладовая
+garden.dat, or garden_plus.dat after the Welcome amiibo update. Each resident's Bells, medals and items, turnip prices and the villagers.
+= garden.dat или garden_plus.dat после обновления Welcome amiibo. Колокольчики, медали и вещи каждого игрока, цены на репу и жители.
+Close the game first. Wrapped presents and event items are shown but not changed.
+= Сначала закройте игру. Завёрнутые подарки и предметы событий показаны, но не меняются.
+Game screen: each resident's Bells, medals, MEOW Coupons, pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers
+= Экран игры: колокольчики, медали, купоны MEOW, карманы, ящик на острове, шкафы и тайная кладовая каждого игрока, цены на репу, местный фрукт и жители
+Poké Coupons
+= Покекупоны
+Heart gauge
+= Шкала сердца
+Scents
+= Ароматы
+Battle CDs
+= Боевые диски
+Shadow move
+= Тёмный приём
+IVs
+= IV
+EVs
+= EV
+Move 1
+= Приём 1
+Move 2
+= Приём 2
+Move 3
+= Приём 3
+Move 4
+= Приём 4
+{0}: this pocket has room for {1} different items
+= {0}: в этом кармане помещается {1} разных предметов
+{0}: all EVs together can be at most 510
+= {0}: сумма всех EV не может быть больше 510
+A .gci file from Dolphin or a memory card. Money, the bag and every Pokémon in the party and the PC, from the newest save in the file.
+= Файл .gci из Dolphin или с карты памяти. Деньги, сумка и все покемоны в команде и на ПК из самого нового сохранения в файле.
+A .gci file from Dolphin or a memory card. Money, the bag, Battle CDs and every Pokémon in the party and the PC, from the newest save in the file.
+= Файл .gci из Dolphin или с карты памяти. Деньги, сумка, боевые диски и все покемоны в команде и на ПК из самого нового сохранения в файле.
+Game screen: money, Poké Coupons, the bag, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge
+= Экран игры: деньги, покекупоны, сумка и все покемоны в команде и на ПК: уровень, приёмы, предмет, дружба, IV, EV и шкала сердца тёмных покемонов
+Pokémon
+= Покемоны
+WayneTech Chips
+= Чипы WayneTech
+Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
+= Экран игры: студы, чипы WayneTech и время игры; шифрование выполняется за вас, всё остальное — в Дереве.
+
+
+
+Playable shells
+= Панцири
+
+Tiny
+= Крошечный
+
+Small
+= Маленький
+
+Large
+= Большой
+
+Vital Crystal used
+= Кристалл жизненной силы: использовано
+
+Aegis Fruit used
+= Плод эгиды: использовано
+
+Arcane Crystal used
+= Тайный кристалл: использовано
+
+Galaxy Pearl used
+= Галактическая жемчужина: использовано
+
+Gummy Worm used
+= Мармеладный червь: использовано
+
+Ambrosia used
+= Амброзия: использовано
+
+Extra accessory slot (Demon Heart)
+= Дополнительный слот аксессуара (сердце демона)
+
+Torch God's Favor
+= Милость бога факелов
+
+Artisan Loaf eaten
+= Ремесленный хлеб съеден
+
+Old One's Army defeated
+= Армия Древнего побеждена
+
+District {0}
+= Район {0}
+
+Playful
+= Игривый
+
+Nice
+= Добрый
+
+Generous
+= Щедрый
+
+Creativity
+= Творчество
+
+Aspiration score
+= Очки стремления
+
+The .sav file of the level you are in, from the folder of a save. Health, armor and ammo. Close the game first.
+= Файл .sav уровня, на котором вы находитесь, из папки сохранения. Здоровье, броня и боеприпасы. Сначала закройте игру.
+
 10mm bullets
 = Патроны 10 мм
+
 50mm bullets
 = Патроны 50 мм
+
 Pulse ammo
 = Импульсные заряды
+
 Flame fuel
 = Топливо для огнемёта
+
 Spider mines
 = Мины-пауки
+
 Concussion batteries
 = Батареи ударной пушки
 
-# Silent Hill 4: The Room
-
 The sh4.sav file from the game's save folder. Health, ammo and supplies. Close the game first.
 = Файл sh4.sav из папки save игры. Здоровье, боеприпасы и припасы. Сначала закройте игру.
+
 Game screen: health, ammo and supplies
 = Экран игры: здоровье, боеприпасы и припасы
+
 Eileen
 = Эйлин
+
 Pistol bullets
 = Патроны для пистолета
+
 Revolver bullets
 = Патроны для револьвера
+
 Holy candles
 = Святые свечи
+
 Nutrition drinks
 = Питательные напитки
+
 Ampoules
 = Ампулы
+
 Portable medical kits
 = Переносные аптечки
 
-# Silent Hill: Homecoming
-
 A shv_save.bin file from the Silent Hill Homecoming folder. Health, items and ammo. Close the game first.
 = Файл shv_save.bin из папки Silent Hill Homecoming. Здоровье, предметы и боеприпасы. Сначала закройте игру.
+
 Game screen: health, items and ammo
 = Экран игры: здоровье, предметы и боеприпасы
+
 Health drinks
 = Лечебные напитки
+
 Serums
 = Сыворотки
 
-# Star Trek: Deep Space Nine: The Fallen
-
 A .dsa file from the Save folder. Health, ammo and items. Close the game first.
 = Файл .dsa из папки Save. Здоровье, боеприпасы и предметы. Сначала закройте игру.
+
 Phaser rifle
 = Фазерная винтовка
+
 Cardassian disruptor
 = Кардассианский дизраптор
+
 EM pulse rifle
 = Электромагнитная импульсная винтовка
+
 Plasma thrower
 = Плазмомёт
+
 Photon grenades
 = Фотонные гранаты
+
 Phaser mines
 = Фазерные мины
+
 Red hyposprays
 = Красные гипоспреи
+
 Yellow hyposprays
 = Жёлтые гипоспреи
+
 Bajoran hyposprays
 = Баджорские гипоспреи
+
 Cardassian hyposprays
 = Кардассианские гипоспреи
+
 Jem'Hadar hyposprays
 = Гипоспреи джем'хадар
 
-# The Wheel of Time
-
 A .usa file from the Save folder. Health and items. Close the game first.
 = Файл .usa из папки Save. Здоровье и предметы. Сначала закройте игру.
+
 Game screen: health and items
 = Экран игры: здоровье и предметы
+
 Dart
 = Дротик
+
 Seeker
 = Искатель
-Lightning
-= Молния
+
 Balefire
 = Погибельный огонь
+
 Explosive ward
 = Взрывной страж
+
 Earth tremor
 = Содрогание земли
+
 Whirlwind
 = Вихрь
-Ice
-= Лёд
-Heal
-= Исцеление
+
 Fire shield
 = Огненный щит
+
 Remove curse
 = Снятие проклятия
+
 Swap places
 = Обмен местами
+
 Levitate
 = Левитация
 
-# Alpha Prime
-
 A level start save such as l020004.sav from the save folder. Quick saves can't be opened. Health, oxygen and ammo. Close the game first.
 = Сохранение начала уровня, например l020004.sav, из папки save. Быстрые сохранения не открываются. Здоровье, кислород и боеприпасы. Сначала закройте игру.
+
 Game screen: health, oxygen and ammo
 = Экран игры: здоровье, кислород и боеприпасы
+
 Bullet time
 = Замедление времени
-
-# Dune II
 
 A _SAVE000.DAT file from the Dune II folder. Credits. Close the game first.
 = Файл _SAVE000.DAT из папки Dune II. Кредиты. Сначала закройте игру.
 
-# Shade: Wrath of Angels
-
 A level start save such as l020004.sav from the save folder. Quick saves can't be opened. Health and ammo. Close the game first.
 = Сохранение начала уровня, например l020004.sav, из папки save. Быстрые сохранения не открываются. Здоровье и боеприпасы. Сначала закройте игру.
+
 Crossbow bolts
 = Арбалетные болты
+
 Tears
 = Слёзы
+
 Daemon time
 = Время демона
 
-# Wizardry: Bane of the Cosmic Forge
-
 The SAVEGAME.DBS file from the game folder. Gold, experience, attributes and spell points. Close the game first.
 = Файл SAVEGAME.DBS из папки игры. Золото, опыт, характеристики и очки заклинаний. Сначала закройте игру.
+
 Game screen: gold, experience, attributes and spell points
 = Экран игры: золото, опыт, характеристики и очки заклинаний
+
 Monster kills
 = Убито монстров
 
-# Heavy Metal: F.A.K.K. 2
-
 The .sav file named after the level, from the game's fakk\save folder. Health and ammo. Close the game first.
 = Файл .sav с названием уровня из папки fakk\save игры. Здоровье и боеприпасы. Сначала закройте игру.
+
 Sling rocks
 = Камни для пращи
+
 Asteroids
 = Астероиды
+
 Gas pods
 = Газовые капсулы
 
-# Mafia: The City of Lost Heaven
-
 A file such as mafia000.010 from the savegame folder in the game folder. Health and ammo. Close the game first.
 = Файл вида mafia000.010 из папки savegame в папке игры. Здоровье и боеприпасы. Сначала закройте игру.
+
 Colt 1911
 = Colt 1911
+
 Thompson 1928
 = Thompson 1928
-Sawed-off shotgun
-= Обрез
-
-# Star Trek: Elite Force II
 
 The .sav file from the game's base\save folder, inside the folder named after the save. Health and ammo. Close the game first.
 = Файл .sav из папки base\save игры, внутри папки с названием сохранения. Здоровье и боеприпасы. Сначала закройте игру.
+
 Federation ammo
 = Боеприпасы Федерации
+
 Idryll ammo
 = Боеприпасы идриллов
+
 Phaser ammo
 = Заряды фазера
+
 Disruptor ammo
 = Заряды дизраптора
 
-# American McGee's Alice
-
 A .sav file from the game's base\save folder. Health and willpower. Close the game first.
 = Файл .sav из папки base\save игры. Здоровье и сила воли. Сначала закройте игру.
+
 Game screen: health and willpower
 = Экран игры: здоровье и сила воли
 
-# Medal of Honor: Allied Assault
-
 The .sav file from the game's main\save folder. Spearhead saves are in mainta\save. Health and ammo. Close the game first.
 = Файл .sav из папки main\save игры. Сохранения Spearhead лежат в mainta\save. Здоровье и боеприпасы. Сначала закройте игру.
+
 Machine gun ammo
 = Патроны для пулемёта
+
 Submachine gun ammo
 = Патроны для пистолета-пулемёта
+
 Rifle grenades
 = Винтовочные гранаты
+
 German grenades
 = Немецкие гранаты
+
 German smoke grenades
 = Немецкие дымовые гранаты
 
-# Halo: Combat Evolved
-
 savegame.bin from Documents\My Games\Halo\savegames, in the folder of your profile. This is the PC version from 2003. Health, shield, ammo and grenades. Close the game first.
 = savegame.bin из папки профиля в Документы\My Games\Halo\savegames. Подходит для версии для ПК 2003 года. Здоровье, щит, боеприпасы и гранаты. Сначала закройте игру.
+
 Game screen: health, shield, ammo and grenades
 = Экран игры: здоровье, щит, боеприпасы и гранаты
+
 Shield (%)
 = Щит (%)
+
 Battery used (%)
 = Израсходовано заряда (%)
+
 Heroic
 = Героический
 
-# Thief Gold
-
 A file such as game0001.sav from the SAVES folder of the game. Health is listed once you've been hurt. Health, arrows, potions and bombs. Close the game first.
 = Файл вида game0001.sav из папки SAVES игры. Здоровье показано, если вы уже были ранены. Здоровье, стрелы, зелья и бомбы. Сначала закройте игру.
+
 Game screen: health, arrows, potions and bombs
 = Экран игры: здоровье, стрелы, зелья и бомбы
+
 Broadhead arrows
 = Обычные стрелы
+
 Water arrows
 = Водяные стрелы
+
 Fire arrows
 = Огненные стрелы
+
 Moss arrows
 = Моховые стрелы
+
 Gas arrows
 = Газовые стрелы
+
 Rope arrows
 = Стрелы с верёвкой
+
 Vine arrows
 = Стрелы с лозой
+
 Noisemaker arrows
 = Шумовые стрелы
-Speed potions
-= Зелья скорости
+
 Breath potions
 = Зелья дыхания
+
 Invisibility potions
 = Зелья невидимости
+
 Slow-fall potions
 = Зелья плавного падения
+
 Holy water
 = Святая вода
+
 Flash bombs
 = Световые бомбы
+
 Flash mines
 = Световые мины
+
 Explosive mines
 = Взрывные мины
+
 Gas mines
 = Газовые мины
+
 Scouting orbs
 = Разведывательные сферы
+
 Frogbeast eggs
 = Яйца лягухозверя
+
 Loot from finished missions
 = Добыча за пройденные миссии
+
 Kills in finished missions
 = Убийства в пройденных миссиях
 
 Garrett
 = Garrett
 
-# Blood
-
 GAME0000.SAV or the like, from the game folder. Saves from the unpatched first release and from newer ports of the game can't be opened. Health, armor, ammo, weapons and items. Close the game first.
 = GAME0000.SAV или похожий файл из папки игры. Сохранения первой версии без патчей и новых портов открыть нельзя. Здоровье, броня, боеприпасы, оружие и предметы. Сначала закройте игру.
+
 Pitchfork
 = Вилы
+
 Dynamite bundles
 = Связки динамита
+
 Spray can
 = Аэрозольный баллон
+
 Tesla cannon
 = Пушка Теслы
+
 Life leech
 = Похититель жизни
+
 Voodoo doll
 = Кукла вуду
+
 Proximity dynamite
 = Динамит с датчиком приближения
+
 Remote dynamite
 = Динамит с дистанционным взрывателем
+
 Napalm cans
 = Канистры напалма
+
 Spray can fuel
 = Заряд баллона
+
 Tesla charges
 = Заряды Теслы
+
 Trapped souls
 = Пойманные души
+
 Voodoo doll pins
 = Иглы куклы вуду
+
 Doctor's bag (%)
 = Докторская сумка (%)
+
 Diving suit (%)
 = Водолазный костюм (%)
+
 Crystal ball (%)
 = Хрустальный шар (%)
+
 Beast vision (%)
 = Звериное зрение (%)
+
 Jump boots (%)
 = Прыжковые ботинки (%)
+
 Spirit armor
 = Духовная броня
 
-# Oddworld: Abe's Oddysee
-
 A .sav file from the game folder. Rescued and killed together can't pass 99. Rescued Mudokons. Close the game first.
 = Файл .sav из папки игры. Спасённых и погибших вместе не может быть больше 99. Спасённые мудоконы. Сначала закройте игру.
+
 Game screen: rescued Mudokons
 = Экран игры: спасённые мудоконы
+
 Rescued
 = Спасено
+
 Mudokons
 = Мудоконы
-
-# Oddworld: Abe's Exoddus
 
 A .sav file from the game folder. Rescued and killed together can't pass 300. Rescued Mudokons. Close the game first.
 = Файл .sav из папки игры. Спасённых и погибших вместе не может быть больше 300. Спасённые мудоконы. Сначала закройте игру.
 
-# Blade Runner
-
 A .SAV file from the SAVE folder in the game folder. Saves made by ScummVM can't be opened. Chinyen, difficulty and special ammo. Close the game first.
 = Файл .SAV из папки SAVE в папке игры. Сохранения ScummVM открыть нельзя. Чиньены, сложность и особые патроны. Сначала закройте игру.
+
 Game screen: chinyen, difficulty and special ammo
 = Экран игры: чиньены, сложность и особые патроны
+
 McCoy
 = Маккой
+
 Chinyen
 = Чиньены
+
 Bullet Bob's rounds
 = Патроны Буллет Боба
+
 Izo's rounds
 = Патроны Изо
 
-# Beyond Good & Evil
-
 slot0.sav to slot4.sav, in the game folder. Units. Close the game first.
 = Файлы от slot0.sav до slot4.sav в папке игры. Единицы. Сначала закройте игру.
+
 Game screen: units
 = Экран игры: единицы
 
-# Vampire: The Masquerade - Redemption
-
 The file !main.nsg in the folder of a save, such as SaveGames\SP0 in the game folder. Money, experience, health, blood, humanity, strength, dexterity and stamina. Close the game first.
 = Файл !main.nsg в папке сохранения, например SaveGames\SP0 в папке игры. Деньги, опыт, здоровье, кровь, человечность, сила, ловкость и выносливость. Сначала закройте игру.
+
 Game screen: money, experience, health, blood, humanity, strength, dexterity and stamina
 = Экран игры: деньги, опыт, здоровье, кровь, человечность, сила, ловкость и выносливость
-
-# Command & Conquer: Renegade
 
 A .sav file from the Data\save folder in the game folder. Health, armor and ammo. Close the game first.
 = Файл .sav из папки Data\save в папке игры. Здоровье, броня и боеприпасы. Сначала закройте игру.
@@ -56665,7 +57039,7 @@ Game screen: the last opponent beaten, wins, losses, circuit scores and best tim
 = Экран игры: последний побеждённый соперник, победы, поражения, очки лиг и лучшее время всех восьми слотов
 
 Heal
-= Heal
+= Лечение
 
 Herb
 = Herb
@@ -56912,9 +57286,6 @@ Dances
 
 Total rings
 = Всего колец
-
-Emblems
-= Эмблемы
 
 Hero story
 = История героев
@@ -57243,9 +57614,6 @@ Akane
 Doyle
 = Дойл
 
-Lisa
-= Лиза
-
 An emulator's save file. Experience follows the level.
 = Файл сохранения эмулятора. Опыт следует за уровнем.
 
@@ -57516,9 +57884,6 @@ There is more in the bag than it holds.
 There is no room left in the storage.
 = На складе больше нет места.
 
-Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them; change one and check it in the game.
-= Предметы, которые есть в штабе, по номеру предмета в игре (перечислены только имеющиеся). Среди них элерий, сплавы и Meld; измените значение и проверьте в игре.
-
 The Estate: its coffers and heirlooms
 = Поместье: казна и семейные реликвии
 
@@ -57729,9 +58094,6 @@ Movement Speed
 Crafting Skill
 = Навык ремесла
 
-Playable shells
-= Доступные оболочки
-
 Wooden boards
 = Деревянные доски
 
@@ -57837,175 +58199,358 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Экран игры: кристаллы, Rot, улучшения здоровья, способности и шляпы
 
-# Deadpool
+Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them; change one and check it in the game.
+= Предметы, которые есть в штабе, по номеру предмета в игре (перечислены только имеющиеся). Среди них элерий, сплавы и Meld; измените значение и проверьте в игре.
 
 The .profile file from Documents\My Games\Deadpool\SaveData. Deadpool points, weapons and upgrades. Close the game first.
 = Файл .profile из папки Документы\My Games\Deadpool\SaveData. Очки Дэдпула, оружие и улучшения. Сначала закройте игру.
+
 Game screen: Deadpool points, weapons and upgrades
 = Экран игры: очки Дэдпула, оружие и улучшения
+
 Bear traps
 = Медвежьи капканы
+
 Bigger momentum bonus
 = Увеличенный бонус импульса
+
 Carry more items
 = Больше предметов с собой
+
 Charge speed
 = Скорость зарядки
+
 Charged pulse rifle shots
 = Заряженные выстрелы импульсной винтовки
+
 Combo
 = Комбо
+
 Combos restore health
 = Комбо восстанавливают здоровье
+
 Critical hits in combos
 = Критические удары в комбо
+
 Critical hits more often
 = Чаще критические удары
+
 DP gain
 = Получение DP
+
 Deadpool points
 = Очки Дэдпула
+
 Evade several times
 = Несколько уклонений подряд
+
 Flaming pistol shots
 = Огненные выстрелы из пистолета
+
 Health restored more often
 = Здоровье восстанавливается чаще
+
 Hit back when knocked out of a combo
 = Ответный удар при прерывании комбо
+
 Invincible during momentum attacks
 = Неуязвимость во время атак импульса
+
 Katanas
 = Катаны
+
 Land mines
 = Наземные мины
+
 Less damage when knocked out of a combo
 = Меньше урона при прерывании комбо
+
 Magazine size
 = Ёмкость магазина
+
 Momentum back from ranged momentum attacks
 = Дальние атаки импульса возвращают импульс
+
 Momentum bonus more often
 = Чаще бонус импульса
+
 Momentum from combos
 = Импульс за комбо
+
 Momentum lasts longer
 = Импульс держится дольше
+
 Momentum when knocked out of a combo
 = Импульс при прерывании комбо
+
 More ammo
 = Больше боеприпасов
+
 More health
 = Больше здоровья
+
 More health restored
 = Больше восстанавливаемого здоровья
+
 Pulse rifles
 = Импульсные винтовки
+
 Sai
 = Саи
+
 Sledgehammers
 = Кувалды
+
 Stronger critical hits
 = Усиленные критические удары
+
 Stronger momentum attacks by button mashing
 = Усиление атак импульса частым нажатием
 
-# Manhunt (2003)
-
 MANHUNT0.SAV or the like from Documents\Manhunt User Files\SaveGames. Health and ammo. Close the game first.
 = MANHUNT0.SAV или похожий файл из папки Документы\Manhunt User Files\SaveGames. Здоровье и боеприпасы. Сначала закройте игру.
+
 Nail gun
 = Гвоздомёт
+
 Tranquilizer rifle
 = Винтовка с транквилизатором
+
 Colt Commando
 = Кольт Коммандо
+
 Large gun
 = Крупное оружие
+
 Small gun
 = Малое оружие
+
 Large gun ammo
 = Патроны крупного оружия
+
 Small gun ammo
 = Патроны малого оружия
 
-# Ninja Gaiden Sigma
-
 A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence. Close the game first.
 = Файл .DAT из папки игры в Документы\KoeiTecmo. Эссенция. Сначала закройте игру.
+
 Game screen: essence
 = Экран игры: эссенция
 
-# Resident Evil 4 (2007)
-
 savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health and ammo. Close the game first.
 = savedata.dat из папки игры. Ремейк и Ultimate HD Edition сохраняют в других форматах. Песеты, здоровье и боеприпасы. Сначала закройте игру.
+
 Game screen: pesetas, health and ammo
 = Экран игры: песеты, здоровье и боеприпасы
+
 Handgun ammo
 = Патроны для пистолета
+
 TMP ammo
 = Патроны для TMP
+
 Handcannon ammo
 = Патроны для Handcannon
+
 Mine-darts
 = Мины-дротики
+
 Bowgun bolts
 = Арбалетные болты
+
 Ashley's health
 = Здоровье Эшли
 
-# Duke Nukem Forever
-
 last.dcp from Steam's cloud folder or the game's System folder. Ego and ammo. Close the game first.
 = last.dcp из облачной папки Steam или папки System игры. Эго и боеприпасы. Сначала закройте игру.
+
 Game screen: ego and ammo
 = Экран игры: эго и боеприпасы
+
 Ego
 = Эго
+
 Highest ego
 = Максимальное эго
+
 Ripper ammo
 = Патроны для Ripper
+
 Devastator rockets
 = Ракеты для Devastator
+
 Railgun ammo
 = Патроны для рельсотрона
+
 Shrink ray ammo
 = Заряды уменьшающего луча
+
 Freeze ray ammo
 = Заряды замораживающего луча
+
 AT laser ammo
 = Заряды лазера AT
+
 AT captain laser ammo
 = Заряды лазера капитана AT
+
 Enforcer gun ammo
 = Патроны для Enforcer
+
 Trip mines
 = Мины-ловушки
 
-# Tony Hawk's Pro Skater 2
-
 A THPS2 CAREER .SAV file from the game folder. Cash and skater stats. Close the game first.
 = Файл .SAV «THPS2 CAREER» из папки игры. Деньги и характеристики скейтеров. Сначала закройте игру.
+
 Game screen: cash and skater stats
 = Экран игры: деньги и характеристики скейтеров
+
 Skaters
 = Скейтеры
+
 Hangtime
 = Время в воздухе
+
 Ollie
 = Олли
+
 Landing
 = Приземление
+
 Switch stance
 = Свитч-стойка
+
 Rail balance
 = Баланс на рейле
+
 Lip balance
 = Баланс на липе
+
 Manuals
 = Мэнуалы
+
+# F.E.A.R.
+
+A slot such as Slot01.sav from the game's folder in Public Documents. Extraction Point and Perseus Mandate open too.
+= Слот, например Slot01.sav, из папки игры в общих документах. Extraction Point и Perseus Mandate тоже открываются.
+Game screen: health, slow motion, medkits and ammo
+= Экран игры: здоровье, замедление времени, аптечки и боеприпасы
+Semi-automatic rifle
+= Полуавтоматическая винтовка
+Advanced rifle
+= Усовершенствованная винтовка
+Penetrator
+= Гвоздемёт
+Repeating cannon
+= Скорострельная пушка
+Particle weapon
+= Пучковое оружие
+Laser carbine
+= Лазерный карабин
+Lightning gun
+= Молниемёт
+Proximity mines
+= Мины с датчиком движения
+Remote bombs
+= Дистанционные бомбы
+Turrets
+= Турели
+Slow motion
+= Замедление времени
+
+# Arcanum: Of Steamworks and Magick Obscura
+
+A slot's .tfaf file, such as Slot0001.tfaf, from modules/Arcanum/Save in the game folder. Leave the .tfai file next to it.
+= Файл .tfaf слота, например Slot0001.tfaf, из modules/Arcanum/Save в папке игры. Файл .tfai рядом с ним не трогайте.
+Game screen: gold, experience, attributes and skills
+= Экран игры: золото, опыт, характеристики и навыки
+Beauty
+= Красота
+Backstab
+= Удар в спину
+Pick pocket
+= Карманная кража
+Prowling
+= Скрытность
+Spot trap
+= Обнаружение ловушек
+Apprentice
+= Ученик
+Expert
+= Эксперт
+Master
+= Мастер
+Conveyance
+= Перемещение
+Divination
+= Прорицание
+Meta
+= Мета
+Morph
+= Превращение
+Black necromancy
+= Чёрная некромантия
+White necromancy
+= Белая некромантия
+Phantasm
+= Иллюзии
+Temporal
+= Время
+Herbology
+= Травничество
+Chemistry
+= Химия
+Electric
+= Электричество
+Gunsmithy
+= Оружейное дело
+Therapeutics
+= Терапия
+Fate points
+= Очки судьбы
+
+# Mount & Blade
+
+sg00.sav and the others from the Native folder. Saves of the first game open here; Warband and With Fire & Sword have screens of their own. Gold, experience, attributes, skills, companions and troops. Close the game first.
+= sg00.sav и другие файлы из папки Native. Здесь открываются сохранения первой игры; у Warband и With Fire & Sword свои экраны. Золото, опыт, характеристики, навыки, спутники и войска. Сначала закройте игру.
+Game screen: gold, experience, attributes, skills, companions and troops
+= Экран игры: золото, опыт, характеристики, навыки, спутники и войска
+
+# The Bureau: XCOM Declassified
+
+An XSave file from the Steam folder. The game keeps one for each mission. Experience and kills. Close the game first.
+= Файл XSave из папки Steam. Игра хранит по одному на каждую миссию. Опыт и убийства. Сначала закройте игру.
+Game screen: experience and kills
+= Экран игры: опыт и убийства
+Field commander
+= Полевой командир
+Commando
+= Коммандос
+Recon
+= Разведчик
+
+# Ghost Master
+
+The .sav file of the slot you play, from SaveGames. Gold plasm and hauntings. Close the game first.
+= Файл .sav вашего слота из папки SaveGames. Золотая плазма и места с призраками. Сначала закройте игру.
+Game screen: gold plasm and hauntings
+= Экран игры: золотая плазма и места с призраками
+Gold plasm
+= Золотая плазма
+Hauntings
+= Места с призраками
+Hauntings finished
+= Пройдено мест
+Haunters
+= Призраки
+
+# The Lord of the Rings: The Battle for Middle-earth
+
+A campaign .sav file from the Save folder. Every unit that has fought in your armies is listed. Skirmish saves can't be opened here. Units, levels, experience and kills. Close the game first.
+= Файл .sav кампании из папки Save. Показан каждый отряд ваших армий, побывавший в бою. Сохранения отдельных сражений здесь не открываются. Единицы, уровни, опыт и убийства. Сначала закройте игру.
+Game screen: units, levels, experience and kills
+= Экран игры: единицы, уровни, опыт и убийства
 Two-handed melee
 = Двуручное оружие
 
@@ -58234,8 +58779,8 @@ User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health,
 Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
 = Экран игры: знания, здоровье, концентрация и очки действий отряда, а также золото, опыт и предметы каждого
 
-Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
-= Macro из AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Кредиты, открытые персонажи и оружие, наборы, престиж и жетоны. Сначала закройте игру.
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Marco, Eri and Fio are there from the start and show as Off. Close the game first.
+= Macro из AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Кредиты, открытые персонажи и оружие, наборы, престиж и жетоны. Марко, Эри и Фио доступны с самого начала и отмечены как «Выкл.». Сначала закройте игру.
 
 Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
 = Экран игры: кредиты, открытые персонажи и оружие, наборы, престиж и жетоны
@@ -58714,6 +59259,93 @@ Ellie
 Abby
 = Эбби
 
+# Codename: Panzers, Phase One
+
+Any .save file from the SaveGames folder of a campaign. The experience of the units can be changed before a mission and after you win it, but not during one. Prestige, units and experience. Close the game first.
+= Любой файл .save кампании из папки SaveGames. Опыт отрядов можно менять перед заданием и после победы, но не во время задания. Престиж, единицы и опыт. Сначала закройте игру.
+Game screen: prestige, units and experience
+= Экран игры: престиж, единицы и опыт
+
+# Lost Planet 3
+
+SPCheckpoint0.sav from the SaveSlot folder you play. Ammo can be changed for the weapons you carry. T-Energy and ammo. Close the game first.
+= SPCheckpoint0.sav из папки SaveSlot вашей игры. Боезапас можно менять у оружия, которое при вас. Термоэнергия и боеприпасы. Сначала закройте игру.
+Game screen: T-Energy and ammo
+= Экран игры: термоэнергия и боеприпасы
+T-Energy
+= Термоэнергия
+Halberd rifle
+= Винтовка «Халберд»
+Disc grenades
+= Дисковые гранаты
+Pulse rifle
+= Импульсная винтовка
+
+# The Evil Within 2
+
+global.tsb from the GAME-SLOT folder you play. The other files next to it stay as they are. Green gel, weapon parts, crafting materials and ammo. Close the game first.
+= global.tsb из папки GAME-SLOT вашей игры. Остальные файлы рядом не меняются. Зелёный гель, детали оружия, материалы для крафта и боеприпасы. Сначала закройте игру.
+Game screen: green gel, weapon parts, crafting materials and ammo
+= Экран игры: зелёный гель, детали оружия, материалы для крафта и боеприпасы
+Red gel
+= Красный гель
+High-grade weapon parts
+= Качественные детали оружия
+Pipes
+= Трубы
+Nails
+= Гвозди
+Smoke powder
+= Дымовой порошок
+Coolant
+= Охлаждающая жидкость
+Sniper rifle ammo
+= Патроны для снайперской винтовки
+Harpoon bolts
+= Гарпунные болты
+Shock bolts
+= Электрические болты
+Smoke bolts
+= Дымовые болты
+Cryo bolts
+= Криоболты
+Explosive bolts
+= Взрывные болты
+Wire bolts
+= Болты с проволокой
+Medical kits
+= Аптечки
+
+# Crash Bandicoot N. Sane Trilogy
+
+ALCHEMYXSAVE_0 to 3 are Crash 1, 4 to 7 are Crash 2 and 8 to 11 are Crash 3. Every game's lives can be changed, the rest only for Crash 3. Lives, gems, relics and super powers. Close the game first.
+= ALCHEMYXSAVE_0–3 относятся к Crash 1, 4–7 к Crash 2, 8–11 к Crash 3. Жизни можно менять в каждой игре, остальное только в Crash 3. Жизни, самоцветы, реликвии и суперспособности. Сначала закройте игру.
+Game screen: lives, gems, relics and super powers
+= Экран игры: жизни, самоцветы, реликвии и суперспособности
+Super powers
+= Суперспособности
+Super Charged Body Slam
+= Суперудар животом
+Death Tornado Spin
+= Смертельный торнадо
+Fruit Bazooka
+= Фруктовая базука
+Speed Shoes
+= Скоростные кроссовки
+Clear gem
+= Белый кристалл
+Second gem
+= Второй кристалл
+Colored gem
+= Цветной кристалл
+Sapphire relics
+= Сапфировые реликвии
+Gold relics
+= Золотые реликвии
+Platinum relics
+= Платиновые реликвии
+Completion
+= Прохождение
 # data/games, indies 5
 
 # src/game_ui/darkest.rs
@@ -60046,9 +60678,6 @@ the world file and SAVEDAT.SAV in the folder of each save
 Torches
 = Факелы
 
-The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= Файл мира, в котором вы находитесь, например NEWWORLD.SAV, из папки сохранения. Характеристики, очки обучения и предметы. Сначала закройте игру.
-
 Game screen: needs, medicine and the canteen in every save
 = Экран игры: потребности, лекарства и фляга в каждом сохранении
 
@@ -60972,6 +61601,201 @@ Bag size
 Game screen: gilda, HP and defense of the six characters, the bag, the storage and the stats of every weapon
 = Экран игры: гилды, HP и защита шести персонажей, сумка, склад и характеристики каждого оружия
 
+Unspent dragon skill points
+= Неизрасходованные очки навыков дракона
+
+inv.b0 from the save's folder. The gold your hero carries, up to 32,767. Carry some gold before you save. Experience and attributes are in data.000, in the same folder. Close the game first.
+= inv.b0 из папки сохранения. Золото, которое несёт герой, до 32 767. Перед сохранением возьмите с собой немного золота. Опыт и характеристики находятся в data.000 в той же папке. Сначала закройте игру.
+
+data.000 from the save's folder. Experience and attributes. Gold is in inv.b0, in the same folder. Close the game first.
+= data.000 из папки сохранения. Опыт и характеристики. Золото находится в inv.b0 в той же папке. Сначала закройте игру.
+
+savegame<NN>.dxg from the Savegames folder. Gold, experience, unspent points and attributes. Close the game first.
+= savegame<NN>.dxg из папки Savegames. Золото, опыт, неизрасходованные очки и характеристики. Сначала закройте игру.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, salvage and the ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= save<n>.dat, lastcamp.dat или lastauto.dat из папки игры в Steam. Опыт, очки навыков, детали и боеприпасы Лары. Отключите Steam Cloud для игры и сначала закройте её.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, Byzantine coins, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= save<n>.dat, lastcamp.dat или lastauto.dat из папки игры в Steam. Опыт, очки навыков, византийские монеты, материалы и боеприпасы Лары. Отключите Steam Cloud для игры и сначала закройте её.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, gold pieces, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= save<n>.dat, lastcamp.dat или lastauto.dat из папки игры в Steam. Опыт, очки навыков, золотые монеты, материалы и боеприпасы Лары. Отключите Steam Cloud для игры и сначала закройте её.
+
+Game screen: gold, experience, unspent attribute and skill points, and the five attributes
+= Экран игры: золото, опыт, неизрасходованные очки характеристик и навыков и пять характеристик
+
+Game screen: experience and attributes, and the gold your hero carries
+= Экран игры: опыт и характеристики, а также золото, которое несёт герой
+
+Game screen: experience, skill points, salvage and ammo
+= Экран игры: опыт, очки навыков, детали и боеприпасы
+
+Game screen: experience, skill points, Byzantine coins, materials and ammo
+= Экран игры: опыт, очки навыков, византийские монеты, материалы и боеприпасы
+
+Game screen: experience, skill points, gold pieces, materials and ammo
+= Экран игры: опыт, очки навыков, золотые монеты, материалы и боеприпасы
+
+Character 4
+= Персонаж 4
+
+Character 5
+= Персонаж 5
+
+Character 6
+= Персонаж 6
+
+A .ds2party from My Games\Dungeon Siege 2\Save. Skill and power ranks for everyone in the party. Close the game first.
+= Файл .ds2party из My Games\Dungeon Siege 2\Save. Ранги навыков и сил всей группы. Сначала закройте игру.
+
+Game screen: skill and power ranks for every character in the party, up to 20 and 3. Levels and attributes are shown
+= Экран игры: ранги навыков и сил каждого персонажа группы, до 20 и 3. Уровни и характеристики показаны
+
+odsave1.sav from %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools. Close the game first.
+= odsave1.sav из %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Стабильная, нестабильная и искажённая энергия якорей, здоровье, топливо, состояние и износ каждой детали машины и прочность инструментов. Сначала закройте игру.
+
+Game screen: stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools
+= Экран игры: стабильная, нестабильная и искажённая энергия якорей, здоровье, топливо, состояние и износ каждой детали машины и прочность инструментов
+
+Anchor energy
+= Энергия якорей
+
+Stable energy
+= Стабильная энергия
+
+Unstable energy
+= Нестабильная энергия
+
+Corrupted energy
+= Искажённая энергия
+
+Car parts
+= Детали машины
+
+Game_*.sav from %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save. Gold, the experience, stat points, skill points, health and astral energy of every hero, and the amounts in the backpack. Close the game first.
+= Game_*.sav из %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save. Золото, опыт, очки характеристик, очки навыков, здоровье и астральная энергия каждого героя и количество предметов в рюкзаке. Сначала закройте игру.
+
+Game screen: gold, the experience, stat points, skill points, health and astral energy of every hero, and the amounts in the backpack
+= Экран игры: золото, опыт, очки характеристик, очки навыков, здоровье и астральная энергия каждого героя и количество предметов в рюкзаке
+
+*-day-*.sav from %LOCALAPPDATA%\11bitstudios\TheAlters\Steam\Saved\SaveGames. Every resource in storage, such as metals, organic matter and rapidium, and the items made in the workshop. Close the game first.
+= *-day-*.sav из %LOCALAPPDATA%\11bitstudios\TheAlters\Steam\Saved\SaveGames. Все ресурсы на складе, например металлы, органика и рапидиум, и предметы, сделанные в мастерской. Сначала закройте игру.
+
+Game screen: every resource in storage, such as metals, organic matter and rapidium, and the items made in the workshop
+= Экран игры: все ресурсы на складе, например металлы, органика и рапидиум, и предметы, сделанные в мастерской
+
+savedata.sim.zip from %USERPROFILE%\AppData\LocalLow\SomaSim\City of Gangsters\saves. The cash and goods in your safehouse, cars and other buildings, and what each member of the crew can still do this turn. Close the game first.
+= savedata.sim.zip из %USERPROFILE%\AppData\LocalLow\SomaSim\City of Gangsters\saves. Деньги и товары в убежище, машинах и других зданиях, а также то, что каждый член банды ещё может сделать в этот ход. Сначала закройте игру.
+
+Game screen: the cash and goods in your safehouse, cars and other buildings, and what each member of the crew can still do this turn
+= Экран игры: деньги и товары в убежище, машинах и других зданиях, а также то, что каждый член банды ещё может сделать в этот ход
+
+*.sav from %USERPROFILE%\AppData\LocalLow\Dark Crystal Games\Encased\UserProfiles. Combonds, crafting materials, ammunition, and every other stack your character carries. Close the game first.
+= *.sav из %USERPROFILE%\AppData\LocalLow\Dark Crystal Games\Encased\UserProfiles. Комбонды, материалы для крафта, патроны и все остальные предметы, которые персонаж носит стопками. Сначала закройте игру.
+
+Game screen: combonds, crafting materials, ammunition, and every other stack your character carries
+= Экран игры: комбонды, материалы для крафта, патроны и все остальные предметы, которые персонаж носит стопками
+
+Organic matter
+= Органика
+
+Rapidium
+= Рапидиум
+
+Actions left
+= Осталось действий
+
+Moves left
+= Осталось ходов
+
+Combonds
+= Комбонды
+
+Sets every material you carry to 10,000, the size of a full stack in this game.
+= Устанавливает количество каждого материала с собой на 10 000: это размер полной стопки в этой игре.
+
+save_*.dat from %USERPROFILE%\AppData\LocalLow\CrazyRocks\ContrabandPolice\saves. Money, experience, the items you carry with their uses left, and the fuel and damage of the vehicles in the garage. Close the game first.
+= save_*.dat из %USERPROFILE%\AppData\LocalLow\CrazyRocks\ContrabandPolice\saves. Деньги, опыт, предметы с собой и сколько раз их ещё можно использовать, а также топливо и повреждения машин в гараже. Сначала закройте игру.
+
+Game screen: money, experience, the items you carry with their uses left, and the fuel and damage of the vehicles in the garage
+= Экран игры: деньги, опыт, предметы с собой и сколько раз их ещё можно использовать, а также топливо и повреждения машин в гараже
+
+0.sav from <install folder>\Saves. Gold, health, mana, and how many of each weapon, spell, potion and food item you carry. Close the game first.
+= 0.sav из <папка игры>\Saves. Золото, здоровье, мана и количество каждого оружия, заклинания, зелья и еды с собой. Сначала закройте игру.
+
+Game screen: gold, health, mana, and how many of each weapon, spell, potion and food item you carry
+= Экран игры: золото, здоровье, мана и количество каждого оружия, заклинания, зелья и еды с собой
+
+PlayerSave.svf from %USERPROFILE%\AppData\LocalLow\Unfrozen\Iratus. Level, experience, mana, diggers' souls, the experience, points and health of every minion, and the quality of body parts. Close the game first.
+= PlayerSave.svf из %USERPROFILE%\AppData\LocalLow\Unfrozen\Iratus. Уровень, опыт, мана, души копателей, опыт, очки и здоровье каждого слуги и качество частей тел. Сначала закройте игру.
+
+Game screen: level, experience, mana, diggers' souls, the experience, points and health of every minion, and the quality of body parts
+= Экран игры: уровень, опыт, мана, души копателей, опыт, очки и здоровье каждого слуги и качество частей тел
+
+SnowPlow.sav from %LOCALAPPDATA%\SPS\Saved\SaveGames. Money, calories, body temperature, and the vehicles you can drive. Close the game first.
+= SnowPlow.sav из %LOCALAPPDATA%\SPS\Saved\SaveGames. Деньги, калории, температура тела и доступные машины. Сначала закройте игру.
+
+Game screen: money, calories, body temperature, and the vehicles you can drive
+= Экран игры: деньги, калории, температура тела и доступные машины
+
+*.sav from %LOCALAPPDATA%\SaloonSimulator\Saved\SaveGames. Money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon. Close the game first.
+= *.sav из %LOCALAPPDATA%\SaloonSimulator\Saved\SaveGames. Деньги, лёд, бутылки за стойкой, специи, вместимость кладовой и всё, что куплено для салуна. Сначала закройте игру.
+
+Game screen: money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon
+= Экран игры: деньги, лёд, бутылки за стойкой, специи, вместимость кладовой и всё, что куплено для салуна
+
+Inspector
+= Инспектор
+
+Days until bankruptcy
+= Дней до банкротства
+
+Weapons at hand
+= Оружие под рукой
+
+Necromancer
+= Некромант
+
+Diggers' souls
+= Души копателей
+
+Minions
+= Слуги
+
+Health (1 = full)
+= Здоровье (1 = полное)
+
+Minions in the lair
+= Слуги в логове
+
+Ice made
+= Приготовленный лёд
+
+Bottles (ml)
+= Бутылки (мл)
+
+Spices
+= Специи
+
+Storage room limits
+= Пределы кладовой
+
+Bought for the saloon
+= Куплено для салуна
+
+Vehicles you can drive
+= Доступные машины
+
+Emblems
+= Эмблемы
+
+Lisa
+= Лиза
+
+TOSSaveData0.dat, or a GameCube save. Gald is kept in two places and both are written. Item counts go up to 20.
+= TOSSaveData0.dat или сохранение GameCube. Gald хранится в двух местах, и записываются оба. Количество предметов — до 20.
+
 A PlayStation 2 save, each in a folder of its own. Potch, experience, weapon level and stats of every character, their rune levels, and the items in the bag.
 = Сохранение PlayStation 2, каждое в своей папке. Потч, опыт, уровень оружия и характеристики каждого персонажа, уровни его рун и предметы в сумке.
 
@@ -61073,9 +61897,6 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Gold, coins, fishing point
 
 Game screen: gold, coins, fishing points, the level, HP, MP, stats and equipment of Vahn, Noa and Gala, and the items
 = Экран игры: золото, монеты, очки рыбалки, уровень, HP, MP, характеристики и снаряжение Вана, Ноа и Галы, а также предметы
-
-Master
-= Наставник
 
 Base power
 = Базовая сила
@@ -61271,3 +62092,120 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Your chips, the HP, LP, WP
 
 Game screen: Your chips, the HP, LP, WP, SP, crowns, skill levels, equipment and arts of every character, and all 64 item places
 = Экран игры: фишки, HP, LP, WP, SP, кроны, уровни навыков, снаряжение и приёмы каждого персонажа, а также все 64 ячейки предметов
+
+Crest 1
+= Герб 1
+
+Crest 2
+= Герб 2
+
+Silver, save 2
+= Серебро, сохранение 2
+
+Characters, save 2
+= Персонажи, сохранение 2
+
+Stats, save 2
+= Характеристики, сохранение 2
+
+Equipment, save 2
+= Снаряжение, сохранение 2
+
+Items, save 2
+= Предметы, сохранение 2
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your silver, the level, experience, HP, MP, stats, equipment and crests of all seven characters, and the count of every item.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Серебро, уровень, опыт, HP, MP, характеристики, снаряжение и гербы всех семи персонажей, а также количество каждого предмета.
+
+Game screen: Your silver, the level, experience, HP, MP, stats, equipment and crests of all seven characters, and the count of every item
+= Экран игры: серебро, уровень, опыт, HP, MP, характеристики, снаряжение и гербы всех семи персонажей, а также количество каждого предмета
+
+Technique
+= Техника
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your money, casino tokens, the level, HP, SP, stats and equipment of the party, and the count of every tarot card and item.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Деньги, жетоны казино, уровень, HP, SP, характеристики и снаряжение группы, а также количество всех карт Таро и предметов.
+
+Game screen: Your money, casino tokens, the level, HP, SP, stats and equipment of the party, and the count of every tarot card and item
+= Экран игры: деньги, жетоны казино, уровень, HP, SP, характеристики и снаряжение группы, а также количество всех карт Таро и предметов
+
+Mega Buster
+= Мега-бластер
+
+Special weapon
+= Особое оружие
+
+Buster parts
+= Детали бластера
+
+Rapid
+= Скорострельность
+
+Part
+= Деталь
+
+Buster part 1
+= Деталь бластера 1
+
+Buster part 2
+= Деталь бластера 2
+
+Buster part 3
+= Деталь бластера 3
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Zenny, Mega Man's gear and buster parts, and the upgrade levels of the Mega Buster and every special weapon.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Зенни, снаряжение и детали бластера Мегамена, а также уровни улучшений Мега-бластера и каждого особого оружия.
+
+Game screen: Zenny, Mega Man's gear and buster parts, and the upgrade levels of the Mega Buster and every special weapon
+= Экран игры: зенни, снаряжение и детали бластера Мегамена, а также уровни улучшений Мега-бластера и каждого особого оружия
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Money, steps and play time, the level, HP, MP, experience, stats, esper and equipment of the party, and the inventory's items.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Деньги, шаги и время игры, уровень, HP, MP, опыт, характеристики, эспер и снаряжение группы, а также предметы инвентаря.
+
+Game screen: Money, steps and play time, the level, HP, MP, experience, stats, esper and equipment of the party, and the inventory's items
+= Экран игры: деньги, шаги и время игры, уровень, HP, MP, опыт, характеристики, эспер и снаряжение группы, а также предметы инвентаря
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold and silver points, the experience, tech points, HP, MP, stats and equipment of all seven heroes, and the inventory's items.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Золото и серебряные очки, опыт, очки техник, HP, MP, характеристики и снаряжение семи героев, а также предметы инвентаря.
+
+Game screen: Gold and silver points, the experience, tech points, HP, MP, stats and equipment of all seven heroes, and the inventory's items
+= Экран игры: золото и серебряные очки, опыт, очки техник, HP, MP, характеристики и снаряжение семи героев, а также предметы инвентаря
+
+Right shield
+= Правый щит
+
+Left shield
+= Левый щит
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your gil, the job, level, experience, HP, MP, stats and equipment of the four heroes, and the inventory's items.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Гили, профессия, уровень, опыт, HP, MP, характеристики и снаряжение четырёх героев, а также предметы инвентаря.
+
+Game screen: Your gil, the job, level, experience, HP, MP, stats and equipment of the four heroes, and the inventory's items
+= Экран игры: гили, профессия, уровень, опыт, HP, MP, характеристики и снаряжение четырёх героев, а также предметы инвентаря
+
+Hands
+= Руки
+
+Level 5
+= Уровень 5
+
+Level 6
+= Уровень 6
+
+Level 7
+= Уровень 7
+
+Level 8
+= Уровень 8
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gil and steps, the class, level, experience, HP, MP, stats and equipment of the four heroes, and the items in the bag.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Гили и шаги, класс, уровень, опыт, HP, MP, характеристики и снаряжение четырёх героев, а также предметы в сумке.
+
+Game screen: Gil and steps, the class, level, experience, HP, MP, stats and equipment of the four heroes, and the items in the bag
+= Экран игры: гили и шаги, класс, уровень, опыт, HP, MP, характеристики и снаряжение четырёх героев, а также предметы в сумке
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gil and steps, the HP, MP, stats, equipment, weapon skills and spells of all nine characters, and the items in the bag.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Гили и шаги, HP, MP, характеристики, снаряжение, владение оружием и заклинания девяти персонажей, а также предметы в сумке.
+
+Game screen: Gil and steps, the HP, MP, stats, equipment, weapon skills and spells of all nine characters, and the items in the bag
+= Экран игры: гили и шаги, HP, MP, характеристики, снаряжение, владение оружием и заклинания девяти персонажей, а также предметы в сумке

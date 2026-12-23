@@ -1,0 +1,57 @@
+name = "Arcanum: Of Steamworks and Magick Obscura"
+tab = "Character"
+accent = [150, 110, 60]
+kind = "Arcanum save"
+markers = ["/Character/Fate points"]
+subtitle = '''A slot's .tfaf file, such as Slot0001.tfaf, from modules/Arcanum/Save in the game folder. Leave the .tfai file next to it.'''
+tiles = [
+    ["Level", "/Character/Level"],
+    ["Gold", "/Character/Gold"],
+    ["Experience", "/Character/Experience"],
+]
+
+[[lists]]
+title = "Character"
+path = "/Character"
+shape = "map"
+
+[[lists]]
+title = "Attributes"
+path = "/Attributes"
+shape = "map"
+
+[[lists]]
+title = "Magick"
+path = "/Magick"
+shape = "map"
+
+[[lists]]
+title = "Technology"
+path = "/Technology"
+shape = "map"
+
+[[tables]]
+title = "Skills"
+path = "/Skills"
+cols = [
+    ["Points", "/Points"],
+    ["Training", "/Training"],
+]
+names = [
+    ["Bow", "Bow"],
+    ["Dodge", "Dodge"],
+    ["Melee", "Melee"],
+    ["Throwing", "Throwing"],
+    ["Backstab", "Backstab"],
+    ["Pick pocket", "Pick pocket"],
+    ["Prowling", "Prowling"],
+    ["Spot trap", "Spot trap"],
+    ["Gambling", "Gambling"],
+    ["Haggle", "Haggle"],
+    ["Heal", "Heal"],
+    ["Persuasion", "Persuasion"],
+    ["Repair", "Repair"],
+    ["Firearms", "Firearms"],
+    ["Pick locks", "Pick locks"],
+    ["Disarm traps", "Disarm traps"],
+]

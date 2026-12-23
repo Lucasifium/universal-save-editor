@@ -55,7 +55,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         let copies = names.entry(text.clone()).and_modify(|n| *n += 1).or_insert(1);
         let who = if *copies == 1 { text } else { format!("{text} ({copies})") };
-        b.ranged(&["Fighters", &who, "Level"], at + LEVEL, Kind::I32, 0, 99);
+        b.ranged(&["Fighters", &who, "Level"], at + LEVEL, Kind::I32, 1, 99);
         // 10, and 5 more for each point of constitution.
         let most = (10 + 5 * read(8)).max(read(HEALTH));
         b.ranged(&["Fighters", &who, "Health"], at + HEALTH, Kind::I32, 1, most);

@@ -28,17 +28,28 @@ const MOST_ITEMS: i64 = 9_999;
 /// Ore and gold.
 const MOST_MONEY: i64 = 999_999;
 
-/// Skills by their number in the list of talents.
-const SKILLS: [(&str, usize); 8] = [
-    (tx("One-handed"), 1),
-    (tx("Two-handed"), 2),
-    (tx("Bow"), 3),
-    (tx("Crossbow"), 4),
-    (tx("Lockpicking"), 5),
-    (tx("Pickpocketing"), 6),
-    (tx("Sneaking"), 8),
-    (tx("Acrobatics"), 11),
+/// The four weapon skills come first in the list of talents.
+const WEAPONS: [&str; 4] = [tx("One-handed"), tx("Two-handed"), tx("Bow"), tx("Crossbow")];
+/// Skills by their number in the list of talents, in Gothic and in Gothic II.
+const SKILLS: [&[(&str, usize)]; 2] = [
+    &[(tx("Lockpicking"), 5), (tx("Pickpocketing"), 6), (tx("Sneaking"), 8), (tx("Acrobatics"), 11)],
+    &[
+        (tx("Lockpicking"), 5),
+        (tx("Pickpocketing"), 12),
+        (tx("Sneaking"), 8),
+        (tx("Acrobatics"), 11),
+        (tx("Smithing"), 13),
+        (tx("Runes"), 14),
+        (tx("Alchemy"), 15),
+        (tx("Trophies"), 16),
+    ],
 ];
+/// The highest circle of magic. The talent isn't in the save before the first one is learned.
+const CIRCLES: i64 = 6;
+const CIRCLE: usize = 7;
+/// In Gothic a skill keeps the chance that it goes wrong, and starts at this.
+const CLUMSY: i64 = 90;
+const RISKS: [(&str, usize); 2] = [(tx("Lockpick breaks (%)"), 5), (tx("Caught pickpocketing (%)"), 6)];
 const ITEMS: [(&str, &str); 10] = [
     ("ITMINUGGET", tx("Ore")),
     ("ITMI_GOLD", tx("Gold")),
@@ -79,8 +90,10 @@ struct Hero {
     kind: usize,
     /// Level, experience, experience for the next level, learning points.
     level: usize,
+    /// The percentage and the level of each talent.
     talents: Vec<Option<(usize, usize)>>,
-    /// Health, mana (each with its highest value), strength and dexterity.
+    /// Health, mana (each with its highest value), strength, dexterity and two more. In Gothic II
+    /// the chances to hit follow, one for each weapon skill.
     values: usize,
     /// The lines of the inventory.
     pages: Vec<std::ops::Range<usize>>,
@@ -99,7 +112,7 @@ fn hero(d: &[u8]) -> Option<Hero> {
     let mut talents = vec![];
     for _ in 0..TALENTS[kind] {
         let size = u32_at(d, at).filter(|n| (14..=64).contains(n))?;
-        talents.push((size == 36).then_some((at + 24, at + 32)));
+        talents.push((size == 36).then_some((at + 28, at + 32)));
         at += size;
     }
     let values = at + 15;
@@ -183,7 +196,14 @@ fn shown(name: &str) -> String {
         return (*n).into();
     }
     let short = STACKS.iter().find_map(|s| name.strip_prefix(s)).unwrap_or(name);
-    let words: Vec<String> = short
+    // "ITPO_HEALTH_01" and "ITARSCROLLHEAL" don't say what they are once the start is gone.
+    let what = match name {
+        n if n.starts_with("ITPO") => "POTION_",
+        n if n.starts_with("ITSC") || n.starts_with("ITARSCROLL") => "SCROLL_",
+        _ => "",
+    };
+    let words: Vec<String> = [what, short]
+        .concat()
         .split('_')
         .filter(|w| !w.is_empty())
         .map(|w| {
@@ -201,21 +221,45 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let h = looks(d).then(|| hero(d)).flatten().ok_or("The hero isn't in this world. Open the file of the world you saved in.")?;
     let mut b = Builder::new(d);
     let now = |at: usize| u32_at(d, at).unwrap_or(0) as i64;
+    // A limit never leaves out what the save already holds.
+    let set = |b: &mut Builder, path: &[&str], at: usize, from: i64, to: i64| {
+        let now = i32::from_le_bytes(d.get(at..at + 4).map_or([0; 4], |v| v.try_into().unwrap())).into();
+        b.ranged(path, at, Kind::I32, from.min(now), to.max(now));
+    };
     b.info(&["Hero", "Level"], now(h.level));
-    b.ranged(&["Hero", "Experience"], h.level + 4, Kind::I32, 0, now(h.level + 8));
+    set(&mut b, &["Hero", "Experience"], h.level + 4, 0, now(h.level + 8));
     b.info(&["Hero", "Next level at"], now(h.level + 8));
-    b.ranged(&["Hero", "Learning points"], h.level + 12, Kind::I32, 0, MOST_POINTS);
+    set(&mut b, &["Hero", "Learning points"], h.level + 12, 0, MOST_POINTS);
     // The teachers stop at 100 in Gothic and at 300 in Night of the Raven.
     let taught = [100, 300][h.kind];
     let v = h.values;
-    b.ranged(&["Hero", "Health"], v, Kind::I32, 1, now(v + 4));
-    b.ranged(&["Hero", "Maximum health"], v + 4, Kind::I32, now(v).max(1), MOST_HEALTH);
-    b.ranged(&["Hero", "Mana"], v + 8, Kind::I32, 0, now(v + 12));
-    b.ranged(&["Hero", "Maximum mana"], v + 12, Kind::I32, now(v + 8), taught.max(now(v + 12)));
-    b.ranged(&["Hero", "Strength"], v + 16, Kind::I32, 1, taught.max(now(v + 16)));
-    b.ranged(&["Hero", "Dexterity"], v + 20, Kind::I32, 1, taught.max(now(v + 20)));
-    for (name, i) in SKILLS {
-        b.info(&["Skills", name], h.talents[i].map_or(0, |(_, skill)| now(skill)));
+    set(&mut b, &["Hero", "Health"], v, 1, now(v + 4));
+    set(&mut b, &["Hero", "Maximum health"], v + 4, now(v).max(1), MOST_HEALTH);
+    set(&mut b, &["Hero", "Mana"], v + 8, 0, now(v + 12));
+    set(&mut b, &["Hero", "Maximum mana"], v + 12, now(v + 8), taught);
+    set(&mut b, &["Hero", "Strength"], v + 16, 1, taught);
+    set(&mut b, &["Hero", "Dexterity"], v + 20, 1, taught);
+    for (i, name) in WEAPONS.iter().enumerate() {
+        let talent = h.talents[i + 1];
+        b.info(&["Skills", name], talent.map_or(0, |(_, level)| now(level)));
+        if h.kind == 1 {
+            set(&mut b, &["Weapon skills", name], v + 32 + i * 4, 0, 100);
+        } else if let Some((chance, _)) = talent {
+            set(&mut b, &["Critical hit chance", name], chance, 0, 100);
+        }
+    }
+    for (name, i) in SKILLS[h.kind] {
+        b.info(&["Skills", name], h.talents[*i].map_or(0, |(_, level)| now(level)));
+    }
+    if let Some((_, level)) = h.talents[CIRCLE] {
+        set(&mut b, &["Skills", tx("Magic circle")], level, 1, CIRCLES);
+    }
+    if h.kind == 0 {
+        for (name, i) in RISKS {
+            if let Some((chance, _)) = h.talents[i] {
+                set(&mut b, &["Skills", name], chance, 0, CLUMSY);
+            }
+        }
     }
     let room = around(d).is_some();
     let mut found: Vec<(String, i64, i64, String)> = vec![];
@@ -231,15 +275,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     let mut times: HashMap<&str, usize> = HashMap::new();
-    for (name, ..) in &found {
-        *times.entry(name).or_default() += 1;
-    }
     for (name, count, most, tag) in &found {
-        if name.is_empty() || times[name.as_str()] > 1 {
+        if name.is_empty() {
             continue;
         }
+        let n = times.entry(name).or_default();
+        *n += 1;
+        let name = &if *n > 1 { format!("{name} ({n})") } else { name.clone() };
         if room {
-            b.count(&["Items", name], *count, 1, *most, tag.clone());
+            b.count(&["Items", name], *count, 1.min(*count), *most, tag.clone());
         } else {
             b.info(&["Items", name], *count);
         }
@@ -304,7 +348,11 @@ mod tests {
         for n in [80, 86, 5, 5, 21, 10] {
             c.extend(i32::to_le_bytes(n));
         }
-        c.extend([7; 30]);
+        c.extend([0; 8]);
+        for n in [81, 39, 10, 10] {
+            c.extend(i32::to_le_bytes(n));
+        }
+        c.extend([7; 6]);
         c.extend(object(0, "enemy", "%", &[]));
         c.push(0);
         c.extend(if second { &b"ITMI_GOLD:99,ITPO_HEALTH_01:8,ITMI_INNOSEYE_MIS:1\0"[..] } else { b"\0ITMW_1H_SWORD_01:1,\0\0\0\0ITFOAPPLE:3,ITFO_CHEESE_02:12\0\0\0ITMINUGGET:99\0" });
@@ -327,6 +375,13 @@ mod tests {
         assert_eq!(doc.view.pointer("/Skills/One-handed").unwrap(), 1);
         assert_eq!(doc.view["Items"].as_object().unwrap().len(), 3);
         assert!(doc.set("/Hero/Experience", 7_501.into()).is_err());
+        assert!(doc.view.get("Weapon skills").is_none());
+        doc.set("/Critical hit chance/Bow", 30.into()).unwrap();
+        assert!(doc.set("/Critical hit chance/Bow", 101.into()).is_err());
+        doc.set("/Skills/Lockpick breaks (%)", 50.into()).unwrap();
+        doc.set("/Skills/Magic circle", 6.into()).unwrap();
+        let again = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!((&again.view["Critical hit chance"]["Bow"], &again.view["Skills"]["Magic circle"]), (&30.into(), &6.into()));
         doc.set("/Hero/Learning points", 50.into()).unwrap();
         doc.set("/Hero/Strength", 100.into()).unwrap();
         assert_eq!(doc.to_bytes().unwrap().len(), d.len());
@@ -345,12 +400,31 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.kind_name, KIND_2);
         assert_eq!(doc.view["Items"].as_object().unwrap().len(), 2);
+        assert_eq!(doc.view["Items"]["Potion Health 1"], 8);
+        assert_eq!((shown("ITARSCROLLHEAL"), shown("ITSC_LIGHT")), ("Scroll Heal".into(), "Scroll Light".into()));
+        assert!(doc.view.get("Critical hit chance").is_none() && doc.view["Skills"].get("Lockpick breaks (%)").is_none());
+        assert_eq!(doc.view["Weapon skills"]["Two-handed"], 39);
+        doc.set("/Weapon skills/Two-handed", 100.into()).unwrap();
         doc.set("/Items/Gold", 100.into()).unwrap();
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Weapon skills"]["Two-handed"], 100);
         assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Items"]["Gold"], 100);
         let place = memmem::find(&d, HERO).unwrap();
         let mut other = d.clone();
         other[place + 4] = b'X';
         assert!(looks(&other) && parse(&other).is_err());
+    }
+
+    /// Saves changed by other means hold values far above what the game gives.
+    #[test]
+    fn a_value_above_the_limit_stays_allowed() {
+        let mut d = sample(false);
+        let v = hero(&d).unwrap().values;
+        for at in [v, v + 4] {
+            d[at..at + 4].copy_from_slice(&1_410_065_407u32.to_le_bytes());
+        }
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Hero/Health", 100.into()).unwrap();
+        doc.set("/Hero/Maximum health", 1_410_065_407.into()).unwrap();
     }
 
     /// Runs of edits, those that add or remove something included, save and read back.

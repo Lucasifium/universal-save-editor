@@ -118,7 +118,7 @@ pub(crate) fn value_for(ptr: &str, salt: usize) -> Value {
 }
 
 fn supported(p: &str) -> bool {
-    !p.contains("/=") && !p.contains("/#") && !p.contains("/**/")
+    !p.contains("{row}") && !p.contains("/=") && !p.contains("/#") && !p.contains("/**/")
 }
 
 /// A JSON save that the spec recognises, filled from the spec's own pointers.

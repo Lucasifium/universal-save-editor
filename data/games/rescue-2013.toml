@@ -11,7 +11,7 @@ tiles = [
 [[tables]]
 title = "Crew"
 path = "/_data/*?type=character"
-name = ["/id"]
+name = []
 cols = [
     ["Fitness", "/fitnesslevel"],
     ["Skill", "/skilllevel"],
@@ -19,3 +19,4 @@ cols = [
     ["Morale", "/morale"],
     ["Hired", "/ishired"],
 ]
+names = [["#", "Crew member {0}"]]
