@@ -1,5 +1,56 @@
 # src/app.rs
 
+Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
+= ゲーム画面: ワールドファイルの能力値、経験値、学習ポイント、アイテム。SAVEDAT.SAV のスクリプト変数
+
+Against blades
+= 斬撃に対して
+
+Against blunt weapons
+= 打撃に対して
+
+Against arrows
+= 矢に対して
+
+Against fire
+= 火に対して
+
+Against ice
+= 氷に対して
+
+Against lightning
+= 雷に対して
+
+Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana, the six attributes and protection, also for Forsaken Gods. Close the game first.
+= Documents\\gothic3 のセーブ（.g3savcpdat、.g3savcpxdat、.g3savdat）。Forsaken Gods は Documents\\Gothic3ForsakenGods。同じ名前の小さなファイルにはロード画面の画像しか入っていません。ゴールド、レベル、経験値、学習ポイント、生命力、持久力、マナ、6つの能力値、防御。Forsaken Gods にも対応。先にゲームを終了してください。
+
+Module storage
+= モジュールの保管庫
+
+Wagon storage
+= 車両の保管庫
+
+Magic circle
+= 魔法陣の位階
+
+Lockpick breaks (%)
+= ピックが折れる確率（%）
+
+Caught pickpocketing (%)
+= スリが見つかる確率（%）
+
+A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, the health and inventory of the first player, and what is stored in your drillship. Close the game first.
+= AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves の *.sav。ワールドの難易度設定、1人目のプレイヤーの体力と持ち物、ドリルシップの倉庫の中身。先にゲームを終了してください。
+
+saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables, and the power and mass stored in each of your bases. Close the game first.
+= <ゲームのインストールフォルダー>\\Binaries\\Win32 の saveGame1.sav（スロットごとに1ファイル）。日数、時刻、体力、力、空腹、水分、たんぱく質、野菜、各拠点の電力と質量。先にゲームを終了してください。
+
+The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points, critical hits and items. A new fighting stance still takes a lesson from a teacher. Close the game first.
+= セーブフォルダーにある、今いるワールドのファイル (WORLD.SAV など)。能力値、学習ポイント、クリティカル、アイテム。新しい構えは師匠から習う必要があります。先にゲームを終了してください。
+
+The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points, weapon skills and items. A new fighting stance still takes a lesson from a teacher. Close the game first.
+= セーブフォルダーにある、今いるワールドのファイル (NEWWORLD.SAV など)。能力値、学習ポイント、武器スキル、アイテム。新しい構えは師匠から習う必要があります。先にゲームを終了してください。
+
 Bait unlocked
 = 解放したエサ
 
@@ -6683,9 +6734,6 @@ global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechani
 profiles2.json from AppData\\Local\\Quadriga Games\\Police Force 2. Score, shift and approval of every profile. Close the game first.
 = AppData\Local\Quadriga Games\Police Force 2 の profiles2.json。各プロフィールのスコア、シフト、支持率。先にゲームを終了してください。
 
-saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables. Close the game first.
-= <ゲームのインストールフォルダー>\Binaries\Win32 の saveGame1.sav（スロットごとに1ファイル）。日数、時刻、体力、力、空腹、水分、たんぱく質、野菜。先にゲームを終了してください。
-
 savedata.json from AppData\\LocalLow\\Outright Games Ltd\\DC League of Super Pets\\saves. Ability points, ability levels and pet adoption. Close the game first.
 = AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves の savedata.json。アビリティポイント、アビリティレベル、ペットの里親探し。先にゲームを終了してください。
 
@@ -7761,9 +7809,6 @@ tf_saveData from the game's install folder. The towers and archers you unlocked,
 
 0.save (1, 2) from Steam\\userdata\\<account>\\334940\\remote, or AppData\\Roaming\\Villa Gorilla\\Yoku's Island Express. Fruit and the collected totals. Close the game first.
 = Steam\userdata\<account>\334940\remoteまたはAppData\Roaming\Villa Gorilla\Yoku's Island Express の 0.save（1、2）。果物と収集物の合計。先にゲームを終了してください。
-
-A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, and the health and inventory of the first player. The drillship's storage stays in the Tree. Close the game first.
-= AppData\LocalLow\Volcanoid\Volcanoids\Saves の *.sav。ワールドの難易度設定と、1人目のプレイヤーの体力と持ち物。ドリルシップの倉庫は「ツリー」に残ります。先にゲームを終了してください。
 
 Acolyte
 = Acolyte
@@ -55884,9 +55929,6 @@ Expertise
 Kogasa's upgrades
 = 小傘の強化
 
-Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods. Close the game first.
-= Documents\gothic3 のセーブ（.g3savcpdat、.g3savcpxdat、.g3savdat）。Forsaken Gods は Documents\Gothic3ForsakenGods。同じ名前の小さなファイルにはロード画面の画像しか入っていません。ゴールド、レベル、経験値、学習ポイント、生命力、持久力、マナ、6つの能力値。Forsaken Gods にも対応。先にゲームを終了してください。
-
 Game screen: gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods
 = ゲーム画面：ゴールド、レベル、経験値、学習ポイント、生命力、持久力、マナ、6つの能力値。Forsaken Gods にも対応
 
@@ -56745,17 +56787,11 @@ Glock
 
 # Gothic
 
-The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= セーブフォルダーにある、今いるワールドのファイル (WORLD.SAV など)。能力値、学習ポイント、アイテム。先にゲームを終了してください。
-Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
 = ゲーム画面: ワールドファイルの能力値、経験値、学習ポイント、アイテム。SAVEDAT.SAV のスクリプト変数
 the world file and SAVEDAT.SAV in the folder of each save
 = 各セーブフォルダーのワールドファイルと SAVEDAT.SAV
 Torches
 = たいまつ
-The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= セーブフォルダーにある、今いるワールドのファイル (NEWWORLD.SAV など)。能力値、学習ポイント、アイテム。先にゲームを終了してください。
-
 # Miasmata
 
 The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.

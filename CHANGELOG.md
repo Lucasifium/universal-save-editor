@@ -11,6 +11,10 @@
 - Bloons TD 5: medals and highest round for each map.
 - Hot Wheels Unleashed: unlock tracks.
 - Bastion: building levels.
+- Volcanoids: everything stored in your drillship, by name.
+- Gothic: critical hit chance with each kind of weapon, lockpicking and pickpocketing risk, and magic circle. Gothic II: weapon skills and magic circle.
+- Gothic 3: protection against weapons and elements.
+- Subsistence: the power and mass of each base.
 - The program is about a quarter smaller on disk, and files it has no screen for open faster.
 - Star Wars: Knights of the Old Republic I and II: feats and Force powers for every party member, and items by name.
 - World War Z: max every class and weapon, set prestige, and unlock outfits, charms and rewards.

@@ -1,5 +1,56 @@
 # src/app.rs
 
+Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
+= 게임 화면: 월드 파일의 능력치, 경험치, 학습 포인트, 아이템과 SAVEDAT.SAV의 스크립트 변수
+
+Against blades
+= 칼날 방어
+
+Against blunt weapons
+= 둔기 방어
+
+Against arrows
+= 화살 방어
+
+Against fire
+= 불 방어
+
+Against ice
+= 얼음 방어
+
+Against lightning
+= 번개 방어
+
+Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana, the six attributes and protection, also for Forsaken Gods. Close the game first.
+= Documents\\gothic3의 세이브(.g3savcpdat, .g3savcpxdat, .g3savdat). Forsaken Gods는 Documents\\Gothic3ForsakenGods. 이름이 같은 작은 파일에는 불러오기 화면의 그림만 들어 있습니다. 골드, 레벨, 경험치, 학습 포인트, 생명력, 지구력, 마나, 여섯 가지 능력치와 방어. Forsaken Gods도 지원. 먼저 게임을 종료하세요.
+
+Module storage
+= 모듈 보관함
+
+Wagon storage
+= 차량 칸 보관함
+
+Magic circle
+= 마법 단계
+
+Lockpick breaks (%)
+= 락픽이 부러질 확률 (%)
+
+Caught pickpocketing (%)
+= 소매치기를 들킬 확률 (%)
+
+A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, the health and inventory of the first player, and what is stored in your drillship. Close the game first.
+= AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves의 *.sav. 세계의 난이도 설정, 첫 번째 플레이어의 체력과 인벤토리, 드릴십에 보관된 물건. 먼저 게임을 종료하세요.
+
+saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables, and the power and mass stored in each of your bases. Close the game first.
+= <게임 설치 폴더>\\Binaries\\Win32의 saveGame1.sav(슬롯마다 파일 하나). 일수, 시각, 체력, 힘, 허기, 수분, 단백질, 채소, 각 기지의 전력과 질량. 먼저 게임을 종료하세요.
+
+The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points, critical hits and items. A new fighting stance still takes a lesson from a teacher. Close the game first.
+= 세이브 폴더에서 지금 있는 월드의 파일(예: WORLD.SAV). 능력치, 학습 포인트, 치명타, 아이템. 새로운 전투 자세는 여전히 스승에게 배워야 합니다. 먼저 게임을 종료하세요.
+
+The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points, weapon skills and items. A new fighting stance still takes a lesson from a teacher. Close the game first.
+= 세이브 폴더에서 지금 있는 월드의 파일(예: NEWWORLD.SAV). 능력치, 학습 포인트, 무기 기술, 아이템. 새로운 전투 자세는 여전히 스승에게 배워야 합니다. 먼저 게임을 종료하세요.
+
 Bait unlocked
 = 해금한 미끼
 
@@ -6683,9 +6734,6 @@ global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechani
 profiles2.json from AppData\\Local\\Quadriga Games\\Police Force 2. Score, shift and approval of every profile. Close the game first.
 = AppData\Local\Quadriga Games\Police Force 2의 profiles2.json. 각 프로필의 점수, 근무, 지지도. 먼저 게임을 종료하세요.
 
-saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables. Close the game first.
-= <게임 설치 폴더>\Binaries\Win32의 saveGame1.sav(슬롯마다 파일 하나). 일수, 시각, 체력, 힘, 허기, 수분, 단백질, 채소. 먼저 게임을 종료하세요.
-
 savedata.json from AppData\\LocalLow\\Outright Games Ltd\\DC League of Super Pets\\saves. Ability points, ability levels and pet adoption. Close the game first.
 = AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves의 savedata.json. 능력 포인트, 능력 레벨, 반려동물 입양. 먼저 게임을 종료하세요.
 
@@ -7761,9 +7809,6 @@ tf_saveData from the game's install folder. The towers and archers you unlocked,
 
 0.save (1, 2) from Steam\\userdata\\<account>\\334940\\remote, or AppData\\Roaming\\Villa Gorilla\\Yoku's Island Express. Fruit and the collected totals. Close the game first.
 = Steam\userdata\<account>\334940\remote 또는 AppData\Roaming\Villa Gorilla\Yoku's Island Express의 0.save(1, 2). 과일과 수집품 합계. 먼저 게임을 종료하세요.
-
-A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, and the health and inventory of the first player. The drillship's storage stays in the Tree. Close the game first.
-= AppData\LocalLow\Volcanoid\Volcanoids\Saves의 *.sav. 세계의 난이도 설정과 첫 번째 플레이어의 체력과 인벤토리. 드릴십의 창고는 트리에 남아 있습니다. 먼저 게임을 종료하세요.
 
 Acolyte
 = Acolyte
@@ -55864,9 +55909,6 @@ Expertise
 Kogasa's upgrades
 = 코가사의 강화
 
-Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods. Close the game first.
-= Documents\gothic3의 세이브(.g3savcpdat, .g3savcpxdat, .g3savdat). Forsaken Gods는 Documents\Gothic3ForsakenGods. 이름이 같은 작은 파일에는 불러오기 화면의 그림만 들어 있습니다. 골드, 레벨, 경험치, 학습 포인트, 생명력, 지구력, 마나와 여섯 가지 능력치. Forsaken Gods도 지원. 먼저 게임을 종료하세요.
-
 Game screen: gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods
 = 게임 화면: 골드, 레벨, 경험치, 학습 포인트, 생명력, 지구력, 마나와 여섯 가지 능력치. Forsaken Gods도 지원
 
@@ -56715,17 +56757,11 @@ Glock
 
 # Gothic
 
-The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= 세이브 폴더에서 지금 있는 월드의 파일(예: WORLD.SAV). 능력치, 학습 포인트, 아이템. 먼저 게임을 종료하세요.
-Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
 = 게임 화면: 월드 파일의 능력치, 경험치, 학습 포인트, 아이템과 SAVEDAT.SAV의 스크립트 변수
 the world file and SAVEDAT.SAV in the folder of each save
 = 각 세이브 폴더의 월드 파일과 SAVEDAT.SAV
 Torches
 = 횃불
-The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= 세이브 폴더에서 지금 있는 월드의 파일(예: NEWWORLD.SAV). 능력치, 학습 포인트, 아이템. 먼저 게임을 종료하세요.
-
 # Miasmata
 
 The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.

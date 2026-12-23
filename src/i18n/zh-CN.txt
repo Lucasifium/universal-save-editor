@@ -1,5 +1,56 @@
 # src/app.rs
 
+Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
+= 游戏界面：世界文件中的属性、经验、学习点和物品；SAVEDAT.SAV 中的脚本变量
+
+Against blades
+= 对刀剑
+
+Against blunt weapons
+= 对钝器
+
+Against arrows
+= 对箭矢
+
+Against fire
+= 对火焰
+
+Against ice
+= 对冰霜
+
+Against lightning
+= 对闪电
+
+Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana, the six attributes and protection, also for Forsaken Gods. Close the game first.
+= Documents\\gothic3 中的存档（.g3savcpdat、.g3savcpxdat 或 .g3savdat），《Forsaken Gods》则在 Documents\\Gothic3ForsakenGods。同名的小文件只含读取菜单的图片。金币、等级、经验、学习点数、生命能量、耐力、法力、六项属性和防护，也支持 Forsaken Gods。请先关闭游戏。
+
+Module storage
+= 模块仓库
+
+Wagon storage
+= 车厢仓库
+
+Magic circle
+= 魔法环阶
+
+Lockpick breaks (%)
+= 开锁器折断几率（%）
+
+Caught pickpocketing (%)
+= 扒窃被发现几率（%）
+
+A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, the health and inventory of the first player, and what is stored in your drillship. Close the game first.
+= AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves 中的 *.sav。世界的难度设置、第一位玩家的生命值和物品栏，以及钻探船仓库中的物品。请先关闭游戏。
+
+saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables, and the power and mass stored in each of your bases. Close the game first.
+= <游戏安装文件夹>\\Binaries\\Win32 中的 saveGame1.sav（每个存档位一个文件）。天数、时间、生命值、力量、饥饿、水分、蛋白质和蔬菜，以及每个基地储存的电力和质量。请先关闭游戏。
+
+The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points, critical hits and items. A new fighting stance still takes a lesson from a teacher. Close the game first.
+= 存档文件夹中你所在世界的文件，例如 WORLD.SAV。属性、学习点、暴击和物品。新的战斗姿态仍需向导师学习。请先关闭游戏。
+
+The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points, weapon skills and items. A new fighting stance still takes a lesson from a teacher. Close the game first.
+= 存档文件夹中你所在世界的文件，例如 NEWWORLD.SAV。属性、学习点、武器技能和物品。新的战斗姿态仍需向导师学习。请先关闭游戏。
+
 Bait unlocked
 = 已解锁的鱼饵
 
@@ -6683,9 +6734,6 @@ global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechani
 profiles2.json from AppData\\Local\\Quadriga Games\\Police Force 2. Score, shift and approval of every profile. Close the game first.
 = AppData\Local\Quadriga Games\Police Force 2 中的 profiles2.json。每个档案的分数、班次和支持度。请先关闭游戏。
 
-saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables. Close the game first.
-= <游戏安装文件夹>\Binaries\Win32 中的 saveGame1.sav（每个存档位一个文件）。天数、时间、生命值、力量、饥饿、水分、蛋白质和蔬菜。请先关闭游戏。
-
 savedata.json from AppData\\LocalLow\\Outright Games Ltd\\DC League of Super Pets\\saves. Ability points, ability levels and pet adoption. Close the game first.
 = AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves 中的 savedata.json。能力点、能力等级和宠物领养。请先关闭游戏。
 
@@ -7761,9 +7809,6 @@ tf_saveData from the game's install folder. The towers and archers you unlocked,
 
 0.save (1, 2) from Steam\\userdata\\<account>\\334940\\remote, or AppData\\Roaming\\Villa Gorilla\\Yoku's Island Express. Fruit and the collected totals. Close the game first.
 = Steam\userdata\<account>\334940\remote或AppData\Roaming\Villa Gorilla\Yoku's Island Express 中的 0.save（1、2）。水果和收集总数。请先关闭游戏。
-
-A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, and the health and inventory of the first player. The drillship's storage stays in the Tree. Close the game first.
-= AppData\LocalLow\Volcanoid\Volcanoids\Saves 中的 *.sav。世界的难度设置，以及第一位玩家的生命值和物品栏。钻探船的仓库留在“树状”中。请先关闭游戏。
 
 Acolyte
 = Acolyte
@@ -55844,9 +55889,6 @@ Expertise
 Kogasa's upgrades
 = 小伞的强化
 
-Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods. Close the game first.
-= Documents\gothic3 中的存档（.g3savcpdat、.g3savcpxdat 或 .g3savdat），《Forsaken Gods》则在 Documents\Gothic3ForsakenGods。同名的小文件只含读取菜单的图片。金币、等级、经验、学习点数、生命能量、耐力、法力和六项属性，也支持 Forsaken Gods。请先关闭游戏。
-
 Game screen: gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods
 = 游戏界面：金币、等级、经验、学习点数、生命能量、耐力、法力和六项属性，也支持 Forsaken Gods
 
@@ -56705,17 +56747,11 @@ Glock
 
 # Gothic
 
-The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= 存档文件夹中你所在世界的文件，例如 WORLD.SAV。属性、学习点和物品。请先关闭游戏。
-Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
 = 游戏界面：世界文件中的属性、经验、学习点和物品；SAVEDAT.SAV 中的脚本变量
 the world file and SAVEDAT.SAV in the folder of each save
 = 每个存档文件夹中的世界文件和 SAVEDAT.SAV
 Torches
 = 火把
-The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= 存档文件夹中你所在世界的文件，例如 NEWWORLD.SAV。属性、学习点和物品。请先关闭游戏。
-
 # Miasmata
 
 The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.

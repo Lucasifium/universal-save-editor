@@ -1,5 +1,56 @@
 # src/app.rs
 
+Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
+= Oyun ekranı: dünya dosyasındaki nitelikler, deneyim, öğrenme puanları ve eşyalar; SAVEDAT.SAV içindeki betik değişkenleri
+
+Against blades
+= Kılıçlara karşı
+
+Against blunt weapons
+= Künt silahlara karşı
+
+Against arrows
+= Oklara karşı
+
+Against fire
+= Ateşe karşı
+
+Against ice
+= Buza karşı
+
+Against lightning
+= Yıldırıma karşı
+
+Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana, the six attributes and protection, also for Forsaken Gods. Close the game first.
+= Documents\\gothic3 içindeki kayıtlar (.g3savcpdat, .g3savcpxdat veya .g3savdat); Forsaken Gods için Documents\\Gothic3ForsakenGods. Aynı adlı küçük dosyada yalnızca yükleme menüsünün resmi var. Altın, seviye, deneyim, öğrenme puanları, yaşam enerjisi, dayanıklılık, mana, altı nitelik ve koruma, Forsaken Gods için de. Önce oyunu kapat.
+
+Module storage
+= Modül deposu
+
+Wagon storage
+= Vagon deposu
+
+Magic circle
+= Büyü çemberi
+
+Lockpick breaks (%)
+= Maymuncuğun kırılması (%)
+
+Caught pickpocketing (%)
+= Yankesicilikte yakalanma (%)
+
+A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, the health and inventory of the first player, and what is stored in your drillship. Close the game first.
+= AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves içindeki *.sav. Dünyanın zorluk ayarları, ilk oyuncunun canı ve envanteri ve matkap geminde depolananlar. Önce oyunu kapat.
+
+saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables, and the power and mass stored in each of your bases. Close the game first.
+= <oyun klasörü>\\Binaries\\Win32 içindeki saveGame1.sav (slot başına bir dosya). Gün, saat, can, güç, açlık, su, protein ve sebzeler, ayrıca her üssündeki enerji ve kütle. Önce oyunu kapat.
+
+The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points, critical hits and items. A new fighting stance still takes a lesson from a teacher. Close the game first.
+= Bir kaydın klasöründen, bulunduğun dünyanın dosyası (örneğin WORLD.SAV). Nitelikler, öğrenme puanları, kritik vuruşlar ve eşyalar. Yeni bir dövüş duruşu için yine bir öğretmenden ders gerekir. Önce oyunu kapat.
+
+The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points, weapon skills and items. A new fighting stance still takes a lesson from a teacher. Close the game first.
+= Bir kaydın klasöründen, bulunduğun dünyanın dosyası (örneğin NEWWORLD.SAV). Nitelikler, öğrenme puanları, silah becerileri ve eşyalar. Yeni bir dövüş duruşu için yine bir öğretmenden ders gerekir. Önce oyunu kapat.
+
 Bait unlocked
 = Açılan yemler
 
@@ -6683,9 +6734,6 @@ global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechani
 profiles2.json from AppData\\Local\\Quadriga Games\\Police Force 2. Score, shift and approval of every profile. Close the game first.
 = AppData\Local\Quadriga Games\Police Force 2 içindeki profiles2.json. Her profilin puanı, vardiyası ve onayı. Önce oyunu kapat.
 
-saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables. Close the game first.
-= <oyun klasörü>\Binaries\Win32 içindeki saveGame1.sav (slot başına bir dosya). Gün, saat, can, güç, açlık, su, protein ve sebzeler. Önce oyunu kapat.
-
 savedata.json from AppData\\LocalLow\\Outright Games Ltd\\DC League of Super Pets\\saves. Ability points, ability levels and pet adoption. Close the game first.
 = AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves içindeki savedata.json. Yetenek puanları, yetenek seviyeleri ve hayvan sahiplendirme. Önce oyunu kapat.
 
@@ -7761,9 +7809,6 @@ tf_saveData from the game's install folder. The towers and archers you unlocked,
 
 0.save (1, 2) from Steam\\userdata\\<account>\\334940\\remote, or AppData\\Roaming\\Villa Gorilla\\Yoku's Island Express. Fruit and the collected totals. Close the game first.
 = Steam\userdata\<account>\334940\remote ya da AppData\Roaming\Villa Gorilla\Yoku's Island Express içindeki 0.save (1, 2). Meyveler ve toplananların toplamları. Önce oyunu kapat.
-
-A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, and the health and inventory of the first player. The drillship's storage stays in the Tree. Close the game first.
-= AppData\LocalLow\Volcanoid\Volcanoids\Saves içindeki *.sav. Dünyanın zorluk ayarları ile ilk oyuncunun canı ve envanteri. Matkap gemisinin deposu Ağaç sekmesinde kalır. Önce oyunu kapat.
 
 Acolyte
 = Acolyte
@@ -55886,9 +55931,6 @@ Expertise
 Kogasa's upgrades
 = Kogasa'nın geliştirmeleri
 
-Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods. Close the game first.
-= Documents\gothic3 içindeki kayıtlar (.g3savcpdat, .g3savcpxdat veya .g3savdat); Forsaken Gods için Documents\Gothic3ForsakenGods. Aynı adlı küçük dosyada yalnızca yükleme menüsünün resmi var. Altın, seviye, deneyim, öğrenme puanları, yaşam enerjisi, dayanıklılık, mana ve altı nitelik, Forsaken Gods için de. Önce oyunu kapat.
-
 Game screen: gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods
 = Oyun ekranı: altın, seviye, deneyim, öğrenme puanları, yaşam enerjisi, dayanıklılık, mana ve altı nitelik, Forsaken Gods için de
 
@@ -56747,17 +56789,11 @@ Glock
 
 # Gothic
 
-The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= Bir kaydın klasöründen, bulunduğun dünyanın dosyası (örneğin WORLD.SAV). Nitelikler, öğrenme puanları ve eşyalar. Önce oyunu kapat.
-Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
 = Oyun ekranı: dünya dosyasındaki nitelikler, deneyim, öğrenme puanları ve eşyalar; SAVEDAT.SAV içindeki betik değişkenleri
 the world file and SAVEDAT.SAV in the folder of each save
 = her kaydın klasöründeki dünya dosyası ve SAVEDAT.SAV
 Torches
 = Meşaleler
-The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= Bir kaydın klasöründen, bulunduğun dünyanın dosyası (örneğin NEWWORLD.SAV). Nitelikler, öğrenme puanları ve eşyalar. Önce oyunu kapat.
-
 # Miasmata
 
 The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.

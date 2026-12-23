@@ -1,5 +1,56 @@
 # src/app.rs
 
+Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
+= Schermata di gioco: attributi, esperienza, punti apprendimento e oggetti dal file del mondo; le variabili di script di SAVEDAT.SAV
+
+Against blades
+= Contro lame
+
+Against blunt weapons
+= Contro armi contundenti
+
+Against arrows
+= Contro frecce
+
+Against fire
+= Contro fuoco
+
+Against ice
+= Contro ghiaccio
+
+Against lightning
+= Contro fulmini
+
+Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana, the six attributes and protection, also for Forsaken Gods. Close the game first.
+= Salvataggi (.g3savcpdat, .g3savcpxdat o .g3savdat) da Documents\\gothic3, o da Documents\\Gothic3ForsakenGods per Forsaken Gods. Il file piccolo con lo stesso nome contiene solo l'immagine del menu di caricamento. Oro, livello, esperienza, punti apprendimento, energia vitale, resistenza, mana, i sei attributi e la protezione, anche per Forsaken Gods. Chiudi prima il gioco.
+
+Module storage
+= Deposito dei moduli
+
+Wagon storage
+= Deposito dei vagoni
+
+Magic circle
+= Cerchio della magia
+
+Lockpick breaks (%)
+= Il grimaldello si rompe (%)
+
+Caught pickpocketing (%)
+= Colto a borseggiare (%)
+
+A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, the health and inventory of the first player, and what is stored in your drillship. Close the game first.
+= *.sav da AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. Impostazioni di difficoltà del mondo, salute e inventario del primo giocatore e contenuto della tua trivella. Chiudi prima il gioco.
+
+saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables, and the power and mass stored in each of your bases. Close the game first.
+= saveGame1.sav (un file per slot) da <cartella del gioco>\\Binaries\\Win32. Il giorno, l'ora, salute, forza, fame, idratazione, proteine e verdure, più energia e massa di ogni tua base. Chiudi prima il gioco.
+
+The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points, critical hits and items. A new fighting stance still takes a lesson from a teacher. Close the game first.
+= Il file del mondo in cui ti trovi, come WORLD.SAV, dalla cartella di un salvataggio. Attributi, punti apprendimento, colpi critici e oggetti. Una nuova posizione di combattimento si impara ancora da un maestro. Chiudi prima il gioco.
+
+The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points, weapon skills and items. A new fighting stance still takes a lesson from a teacher. Close the game first.
+= Il file del mondo in cui ti trovi, come NEWWORLD.SAV, dalla cartella di un salvataggio. Attributi, punti apprendimento, abilità con le armi e oggetti. Una nuova posizione di combattimento si impara ancora da un maestro. Chiudi prima il gioco.
+
 Bait unlocked
 = Esche sbloccate
 
@@ -6683,9 +6734,6 @@ global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechani
 profiles2.json from AppData\\Local\\Quadriga Games\\Police Force 2. Score, shift and approval of every profile. Close the game first.
 = profiles2.json da AppData\Local\Quadriga Games\Police Force 2. Punteggio, turno e approvazione di ogni profilo. Chiudi prima il gioco.
 
-saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables. Close the game first.
-= saveGame1.sav (un file per slot) da <cartella del gioco>\Binaries\Win32. Il giorno, l'ora, salute, forza, fame, idratazione, proteine e verdure. Chiudi prima il gioco.
-
 savedata.json from AppData\\LocalLow\\Outright Games Ltd\\DC League of Super Pets\\saves. Ability points, ability levels and pet adoption. Close the game first.
 = savedata.json da AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves. Punti abilità, livelli abilità e adozione degli animali. Chiudi prima il gioco.
 
@@ -7761,9 +7809,6 @@ tf_saveData from the game's install folder. The towers and archers you unlocked,
 
 0.save (1, 2) from Steam\\userdata\\<account>\\334940\\remote, or AppData\\Roaming\\Villa Gorilla\\Yoku's Island Express. Fruit and the collected totals. Close the game first.
 = 0.save (1, 2) da Steam\userdata\<account>\334940\remote o AppData\Roaming\Villa Gorilla\Yoku's Island Express. Frutta e totali degli oggetti raccolti. Chiudi prima il gioco.
-
-A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, and the health and inventory of the first player. The drillship's storage stays in the Tree. Close the game first.
-= *.sav da AppData\LocalLow\Volcanoid\Volcanoids\Saves. Impostazioni di difficoltà del mondo, salute e inventario del primo giocatore. Il deposito della trivella resta nell'Albero. Chiudi prima il gioco.
 
 Acolyte
 = Acolyte
@@ -55891,9 +55936,6 @@ Expertise
 Kogasa's upgrades
 = Potenziamenti di Kogasa
 
-Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods. Close the game first.
-= Salvataggi (.g3savcpdat, .g3savcpxdat o .g3savdat) da Documents\gothic3, o da Documents\Gothic3ForsakenGods per Forsaken Gods. Il file piccolo con lo stesso nome contiene solo l'immagine del menu di caricamento. Oro, livello, esperienza, punti apprendimento, energia vitale, resistenza, mana e i sei attributi, anche per Forsaken Gods. Chiudi prima il gioco.
-
 Game screen: gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods
 = Schermata di gioco: oro, livello, esperienza, punti apprendimento, energia vitale, resistenza, mana e i sei attributi, anche per Forsaken Gods
 
@@ -56752,17 +56794,11 @@ Glock
 
 # Gothic
 
-The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= Il file del mondo in cui ti trovi, come WORLD.SAV, dalla cartella di un salvataggio. Attributi, punti apprendimento e oggetti. Chiudi prima il gioco.
-Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
 = Schermata di gioco: attributi, esperienza, punti apprendimento e oggetti dal file del mondo; le variabili di script di SAVEDAT.SAV
 the world file and SAVEDAT.SAV in the folder of each save
 = il file del mondo e SAVEDAT.SAV nella cartella di ogni salvataggio
 Torches
 = Torce
-The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= Il file del mondo in cui ti trovi, come NEWWORLD.SAV, dalla cartella di un salvataggio. Attributi, punti apprendimento e oggetti. Chiudi prima il gioco.
-
 # Miasmata
 
 The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.

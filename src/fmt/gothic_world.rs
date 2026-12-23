@@ -214,38 +214,43 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let h = looks(d).then(|| hero(d)).flatten().ok_or("The hero isn't in this world. Open the file of the world you saved in.")?;
     let mut b = Builder::new(d);
     let now = |at: usize| u32_at(d, at).unwrap_or(0) as i64;
+    // A limit never leaves out what the save already holds.
+    let set = |b: &mut Builder, path: &[&str], at: usize, from: i64, to: i64| {
+        let now = i32::from_le_bytes(d.get(at..at + 4).map_or([0; 4], |v| v.try_into().unwrap())).into();
+        b.ranged(path, at, Kind::I32, from.min(now), to.max(now));
+    };
     b.info(&["Hero", "Level"], now(h.level));
-    b.ranged(&["Hero", "Experience"], h.level + 4, Kind::I32, 0, now(h.level + 8));
+    set(&mut b, &["Hero", "Experience"], h.level + 4, 0, now(h.level + 8));
     b.info(&["Hero", "Next level at"], now(h.level + 8));
-    b.ranged(&["Hero", "Learning points"], h.level + 12, Kind::I32, 0, MOST_POINTS);
+    set(&mut b, &["Hero", "Learning points"], h.level + 12, 0, MOST_POINTS);
     // The teachers stop at 100 in Gothic and at 300 in Night of the Raven.
     let taught = [100, 300][h.kind];
     let v = h.values;
-    b.ranged(&["Hero", "Health"], v, Kind::I32, 1, now(v + 4));
-    b.ranged(&["Hero", "Maximum health"], v + 4, Kind::I32, now(v).max(1), MOST_HEALTH);
-    b.ranged(&["Hero", "Mana"], v + 8, Kind::I32, 0, now(v + 12));
-    b.ranged(&["Hero", "Maximum mana"], v + 12, Kind::I32, now(v + 8), taught.max(now(v + 12)));
-    b.ranged(&["Hero", "Strength"], v + 16, Kind::I32, 1, taught.max(now(v + 16)));
-    b.ranged(&["Hero", "Dexterity"], v + 20, Kind::I32, 1, taught.max(now(v + 20)));
+    set(&mut b, &["Hero", "Health"], v, 1, now(v + 4));
+    set(&mut b, &["Hero", "Maximum health"], v + 4, now(v).max(1), MOST_HEALTH);
+    set(&mut b, &["Hero", "Mana"], v + 8, 0, now(v + 12));
+    set(&mut b, &["Hero", "Maximum mana"], v + 12, now(v + 8), taught);
+    set(&mut b, &["Hero", "Strength"], v + 16, 1, taught);
+    set(&mut b, &["Hero", "Dexterity"], v + 20, 1, taught);
     for (i, name) in WEAPONS.iter().enumerate() {
         let talent = h.talents[i + 1];
         b.info(&["Skills", name], talent.map_or(0, |(_, level)| now(level)));
         if h.kind == 1 {
-            b.ranged(&["Weapon skills", name], v + 32 + i * 4, Kind::I32, 0, 100);
+            set(&mut b, &["Weapon skills", name], v + 32 + i * 4, 0, 100);
         } else if let Some((chance, _)) = talent {
-            b.ranged(&["Critical hit chance", name], chance, Kind::I32, 0, 100);
+            set(&mut b, &["Critical hit chance", name], chance, 0, 100);
         }
     }
     for (name, i) in SKILLS[h.kind] {
         b.info(&["Skills", name], h.talents[*i].map_or(0, |(_, level)| now(level)));
     }
     if let Some((_, level)) = h.talents[CIRCLE] {
-        b.ranged(&["Skills", tx("Magic circle")], level, Kind::I32, 1, CIRCLES);
+        set(&mut b, &["Skills", tx("Magic circle")], level, 1, CIRCLES);
     }
     if h.kind == 0 {
         for (name, i) in RISKS {
             if let Some((chance, _)) = h.talents[i] {
-                b.ranged(&["Skills", name], chance, Kind::I32, 0, CLUMSY);
+                set(&mut b, &["Skills", name], chance, 0, CLUMSY);
             }
         }
     }
@@ -271,7 +276,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             continue;
         }
         if room {
-            b.count(&["Items", name], *count, 1, *most, tag.clone());
+            b.count(&["Items", name], *count, 1.min(*count), *most, tag.clone());
         } else {
             b.info(&["Items", name], *count);
         }
