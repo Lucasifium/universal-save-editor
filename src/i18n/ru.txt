@@ -65481,11 +65481,11 @@ Gorlek Ore
 Shard slots
 = Ячейки осколков
 
-DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.
-= DATA из %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Живучесть, сила, скорость и урон от броска у каждого воина. Сначала закройте игру.
+DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, speed and throwing damage of every warrior. Close the game first.
+= DATA из %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Живучесть, скорость и урон от броска у каждого воина. Сначала закройте игру.
 
-Game screen: vigour, strength, speed and throwing damage of every warrior
-= Экран игры: живучесть, сила, скорость и урон от броска у каждого воина
+Game screen: vigour, speed and throwing damage of every warrior
+= Экран игры: живучесть, скорость и урон от броска у каждого воина
 
 Warriors
 = Воины

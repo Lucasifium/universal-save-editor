@@ -65485,11 +65485,11 @@ Gorlek Ore
 Shard slots
 = Miejsca na odłamki
 
-DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.
-= DATA z %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Wigor, siła, szybkość i obrażenia od rzutu każdego wojownika. Najpierw zamknij grę.
+DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, speed and throwing damage of every warrior. Close the game first.
+= DATA z %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Wigor, szybkość i obrażenia od rzutu każdego wojownika. Najpierw zamknij grę.
 
-Game screen: vigour, strength, speed and throwing damage of every warrior
-= Ekran gry: wigor, siła, szybkość i obrażenia od rzutu każdego wojownika
+Game screen: vigour, speed and throwing damage of every warrior
+= Ekran gry: wigor, szybkość i obrażenia od rzutu każdego wojownika
 
 Warriors
 = Wojownicy
