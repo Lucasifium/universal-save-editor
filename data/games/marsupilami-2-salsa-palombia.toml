@@ -1,0 +1,42 @@
+name = "Marsupilami 2: Salsa Palombia"
+tab = "Levels"
+accent = [240, 190, 40]
+kind = "Unreal Engine save (S_SaveSlot)"
+markers = ["/SaveData/WorldProgressionData/LevelsProgression/WorldFlow.Levels.W1.Tuto/DojoCompletion"]
+subtitle = '''Slot 1.sav from %LOCALAPPDATA%\Marsu2Steam\Saved\SaveGames. Completed levels and the fruit collected in them. Close the game first.'''
+
+[[tables]]
+title = "Levels"
+path = "/SaveData/WorldProgressionData/LevelsProgression"
+cols = [["Completed", "/bIsLevelCompleted"], ["Fruit", "/CollectedFruitsInLevel"]]
+names = [
+    ["WorldFlow.Levels.W1.Tuto", "Tutorial"],
+    ["WorldFlow.Levels.W1.ScallingPlant", "Scaling Plant"],
+    ["WorldFlow.Levels.W1.DancingRoot", "Dancing Root"],
+    ["WorldFlow.Levels.W1.ScalingBumper", "Scaling Bumper"],
+    ["WorldFlow.Levels.W1.CarnivorousPlant", "Carnivorous Plant"],
+    ["WorldFlow.Levels.W1.AcrobaticHeights", "Acrobatic Heights"],
+    ["WorldFlow.Levels.W1.MetalParkour", "Metal Parkour"],
+    ["WorldFlow.Levels.W2.Cars", "Cars"],
+    ["WorldFlow.Levels.W2.Manholes", "Manholes"],
+    ["WorldFlow.Levels.W2.Flux", "Flux"],
+    ["WorldFlow.Levels.W2.Tramway", "Tramway"],
+    ["WorldFlow.Levels.W2.TramJungle", "Tram Jungle"],
+    ["WorldFlow.Levels.W2.BuildingAscending", "Building Ascending"],
+    ["WorldFlow.Levels.W2.Scaffolding", "Scaffolding"],
+    ["WorldFlow.Levels.W2.FunkyParkour", "Funky Parkour"],
+    ["WorldFlow.Levels.W3.SnowStreet", "Snow Street"],
+    ["WorldFlow.Levels.W3.Wind", "Wind"],
+    ["WorldFlow.Levels.W3.IceCave", "Ice Cave"],
+    ["WorldFlow.Levels.W3.SnowHunt", "Snow Hunt"],
+    ["WorldFlow.Levels.W3.IceRail", "Ice Rail"],
+    ["WorldFlow.Levels.W3.Hooks", "Hooks"],
+    ["WorldFlow.Levels.W3.Timelaps", "Timelapse"],
+    ["WorldFlow.Levels.W4.FunFair", "Fun Fair"],
+    ["WorldFlow.Levels.W4.FiestaMarina", "Fiesta Marina"],
+    ["WorldFlow.Levels.W4.Boats", "Boats"],
+    ["WorldFlow.Levels.W4.TramExpress", "Tram Express"],
+    ["WorldFlow.Levels.W4.BigWheel", "Big Wheel"],
+    ["WorldFlow.Levels.W4.FinalBoss", "Final Boss"],
+    ["WorldFlow.Levels.W4.Expert", "Expert"],
+]

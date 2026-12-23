@@ -1,0 +1,49 @@
+name = "Part Time UFO (Switch)"
+tab = "Jobski"
+accent = [110, 190, 230]
+markers = ["/applicationData/_playerStatus/_totalCoinCount"]
+subtitle = '''RootData.json from the game's save data. Coins, plane tickets and unlocked costumes. Close the game first.'''
+tiles = [
+    ["Coins", "/applicationData/_playerStatus/_totalCoinCount"],
+    ["Plane tickets", "/applicationData/_playerStatus/_airplaneTicketCount"],
+]
+
+[[sections]]
+title = "Finished"
+rows = [
+    ["Story", "/applicationData/_playerStatus/_hasCleared"],
+    ["Every medal", "/applicationData/_playerStatus/_isMedalComplete"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Things stacked", "/applicationData/_playerStatus/_stackedPropCount"],
+    ["Aliens caught", "/applicationData/_playerStatus/_alienHuntCount"],
+]
+
+[[sections]]
+title = "Costumes"
+rows = [
+    ["Costume 1", "/applicationData/_playerStatus/_costumes/_costumes/0"],
+    ["Costume 2", "/applicationData/_playerStatus/_costumes/_costumes/1"],
+    ["Costume 3", "/applicationData/_playerStatus/_costumes/_costumes/2"],
+    ["Costume 4", "/applicationData/_playerStatus/_costumes/_costumes/3"],
+    ["Costume 5", "/applicationData/_playerStatus/_costumes/_costumes/4"],
+    ["Costume 6", "/applicationData/_playerStatus/_costumes/_costumes/5"],
+    ["Costume 7", "/applicationData/_playerStatus/_costumes/_costumes/6"],
+    ["Costume 8", "/applicationData/_playerStatus/_costumes/_costumes/7"],
+    ["Costume 9", "/applicationData/_playerStatus/_costumes/_costumes/8"],
+    ["Costume 10", "/applicationData/_playerStatus/_costumes/_costumes/9"],
+    ["Costume 11", "/applicationData/_playerStatus/_costumes/_costumes/10"],
+    ["Costume 12", "/applicationData/_playerStatus/_costumes/_costumes/11"],
+    ["Costume 13", "/applicationData/_playerStatus/_costumes/_costumes/12"],
+    ["Costume 14", "/applicationData/_playerStatus/_costumes/_costumes/13"],
+    ["Costume 15", "/applicationData/_playerStatus/_costumes/_costumes/14"],
+    ["Costume 16", "/applicationData/_playerStatus/_costumes/_costumes/15"],
+    ["Costume 17", "/applicationData/_playerStatus/_costumes/_costumes/16"],
+    ["Costume 18", "/applicationData/_playerStatus/_costumes/_costumes/17"],
+    ["Costume 19", "/applicationData/_playerStatus/_costumes/_costumes/18"],
+    ["Costume 20", "/applicationData/_playerStatus/_costumes/_costumes/19"],
+    ["Costume 21", "/applicationData/_playerStatus/_costumes/_costumes/20"],
+]

@@ -1,0 +1,28 @@
+name = "Mana Spark (Switch)"
+tab = "Hunter"
+accent = [90, 170, 130]
+kind = ".NET BinaryFormatter (PlayerPrefsSaveData)"
+markers = ["/strings/PlayerMoney", "/strings/PlayerSafeRuneStones"]
+subtitle = '''SaveData.gms from the game's save data. Money, runes, camp level and trap levels. Close the game first.'''
+tiles = [
+    ["Money", "/strings/PlayerMoney"],
+    ["Runes carried", "/strings/PlayerCurrentRuneStones"],
+    ["Runes in the camp", "/strings/PlayerSafeRuneStones"],
+    ["Camp level", "/strings/EncampmentLevel"],
+    ["Current floor", "/strings/CurrentLevel"],
+]
+
+[[sections]]
+title = "Trap levels"
+rows = [
+    ["Bear trap", "/strings/BearTrapPerkLevel"],
+    ["Slowing trap", "/strings/SlowTrapPerkLevel"],
+    ["Turret", "/strings/TurrentTrapPerkLevel"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Enemies killed", "/strings/EnemiesKilled"],
+    ["Bosses killed", "/strings/BossesKilled"],
+]

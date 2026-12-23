@@ -1,0 +1,20 @@
+name = "Creature in the Well (Switch)"
+tab = "Engineer"
+accent = [240, 110, 70]
+kind = "Unreal Engine save (HeroPersistentUser)"
+markers = ["/SaveSlots", "/bHasCompletedStory"]
+subtitle = '''CITW from the game's save data. Health, energy and core upgrades of every save slot. Close the game first.'''
+
+[[sections]]
+title = "Story"
+rows = [
+    ["Story finished", "/bHasCompletedStory"],
+]
+
+[[tables]]
+title = "Save slots"
+path = "/SaveSlots"
+cols = [["Health", "/Health"], ["Energy", "/TemplePower"], ["Core upgrades", "/ItemLevels/BOTCore"]]
+names = [
+    ["#", "Slot {0}"],
+]

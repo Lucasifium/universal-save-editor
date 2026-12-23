@@ -1,0 +1,64 @@
+name = "Unruly Heroes"
+tab = "Heroes"
+accent = [220, 120, 60]
+kind = "XML"
+markers = ["/AllSavedData/savedGameValues/coinsCount", "/AllSavedData/abilitiesHardSaveValues"]
+subtitle = '''Normal_save_game_0.gd from %USERPROFILE%\AppData\LocalLow\MAGIC DESIGN STUDIOS\UnrulyHeroes. Coins, the air dash and your rank on every level. Close the game first.'''
+tiles = [
+    ["Coins", "/AllSavedData/savedGameValues/coinsCount"],
+    ["Coins spent", "/AllSavedData/savedGameValues/coinsSpendCount"],
+]
+
+[[sections]]
+title = "Abilities"
+rows = [
+    ["Air dash", "/AllSavedData/abilitiesHardSaveValues/globalAbilities/airDashUnlocked"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/AllSavedData/savedGameValues/rankPerScene/SceneRank"
+name = ["/scene"]
+cols = [["Rank", "/rank"]]
+names = [
+    ["SC_01", "World 1, level 1"],
+    ["SC_01_part2", "World 1, level 1 (part 2)"],
+    ["SC_02", "World 1, level 2"],
+    ["SC_02_part2", "World 1, level 2 (part 2)"],
+    ["SC_03", "World 1, level 3"],
+    ["SC_03_part2", "World 1, level 3 (part 2)"],
+    ["SC_04", "World 1, level 4"],
+    ["SC_04_part2", "World 1, level 4 (part 2)"],
+    ["SC_05", "World 1, level 5"],
+    ["SC_05_part2", "World 1, level 5 (part 2)"],
+    ["TT_01", "World 2, level 1"],
+    ["TT_01_part2", "World 2, level 1 (part 2)"],
+    ["TT_02", "World 2, level 2"],
+    ["TT_02_part2", "World 2, level 2 (part 2)"],
+    ["TT_03", "World 2, level 3"],
+    ["TT_03_part2", "World 2, level 3 (part 2)"],
+    ["TT_04", "World 2, level 4"],
+    ["TT_04_part2", "World 2, level 4 (part 2)"],
+    ["TT_05", "World 2, level 5"],
+    ["TT_05_part2", "World 2, level 5 (part 2)"],
+    ["UW_01", "World 3, level 1"],
+    ["UW_01_part2", "World 3, level 1 (part 2)"],
+    ["UW_02", "World 3, level 2"],
+    ["UW_02_part2", "World 3, level 2 (part 2)"],
+    ["UW_03", "World 3, level 3"],
+    ["UW_03_part2", "World 3, level 3 (part 2)"],
+    ["UW_04", "World 3, level 4"],
+    ["UW_04_part2", "World 3, level 4 (part 2)"],
+    ["UW_05", "World 3, level 5"],
+    ["UW_05_part2", "World 3, level 5 (part 2)"],
+    ["MF_01", "World 4, level 1"],
+    ["MF_01_part2", "World 4, level 1 (part 2)"],
+    ["MF_02", "World 4, level 2"],
+    ["MF_02_part2", "World 4, level 2 (part 2)"],
+    ["MF_03", "World 4, level 3"],
+    ["MF_03_part2", "World 4, level 3 (part 2)"],
+    ["MF_04", "World 4, level 4"],
+    ["MF_04_part2", "World 4, level 4 (part 2)"],
+    ["MF_05", "World 4, level 5"],
+    ["MF_05_part2", "World 4, level 5 (part 2)"],
+]

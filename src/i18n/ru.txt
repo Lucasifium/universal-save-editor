@@ -66604,3 +66604,1508 @@ biodata.bin from Steam\\userdata\\<account>\\304240\\remote (the encryption and 
 
 data0.bin from Steam\\userdata\\<account>\\339340\\remote (the encryption and checksum are handled). For every save in the file: the difficulty, the rewards, and what Rebecca and Billy carry.
 = data0.bin из Steam\\userdata\\<account>\\339340\\remote (шифрование и контрольная сумма обрабатываются). Для каждого сохранения в файле: сложность, награды и то, что несут Ребекка и Билли.
+
+# How to Fish
+<name>.txt from %USERPROFILE%\\AppData\\LocalLow\\Dazed Games\\How to Fish\\Saves. Money, islands, the boat and its radar, and each player's health and hunger. Close the game first.
+= <name>.txt из %USERPROFILE%\\AppData\\LocalLow\\Dazed Games\\How to Fish\\Saves. Деньги, острова, лодка и её радар, здоровье и голод каждого игрока. Сначала закройте игру.
+
+Game screen: money, islands, the boat and its radar, and each player's health and hunger
+= Экран игры: деньги, острова, лодка и её радар, здоровье и голод каждого игрока
+
+Islands reached
+= Достигнуто островов
+
+Boat radar
+= Радар лодки
+
+Grill
+= Гриль
+
+Boat engine
+= Двигатель лодки
+
+Boat paint
+= Окраска лодки
+
+Game finished
+= Игра пройдена
+
+# Drive Beyond Horizons
+AUTOSAVE_*.sav from %LOCALAPPDATA%\\DriveBeyondHorizons\\Saved\\SaveGames. The rules of the run: loot, zombies, rust, wear and damage. Close the game first.
+= AUTOSAVE_*.sav из %LOCALAPPDATA%\\DriveBeyondHorizons\\Saved\\SaveGames. Правила забега: добыча, зомби, ржавчина, износ и урон. Сначала закройте игру.
+
+Game screen: the rules of the run: loot, zombies, rust, wear and damage
+= Экран игры: правила забега: добыча, зомби, ржавчина, износ и урон
+
+Rules
+= Правила
+
+Item spawn chance
+= Шанс появления предметов
+
+More zombies with distance
+= Больше зомби с расстоянием
+
+Rust rate
+= Скорость ржавления
+
+Tyre wear
+= Износ шин
+
+Battery use
+= Расход аккумулятора
+
+Explosion damage
+= Урон от взрывов
+
+Fluid randomness
+= Случайность жидкостей
+
+Cargo weight affects the car
+= Вес груза влияет на машину
+
+Cars can knock you down
+= Машины могут сбить с ног
+
+# Clone Drone in the Danger Zone
+ChallengeData.json from %USERPROFILE%\\AppData\\LocalLow\\Doborog\\Clone Drone in the Danger Zone. Which challenges are beaten. Close the game first.
+= ChallengeData.json из %USERPROFILE%\\AppData\\LocalLow\\Doborog\\Clone Drone in the Danger Zone. Какие испытания пройдены. Сначала закройте игру.
+
+Game screen: which challenges are beaten
+= Экран игры: какие испытания пройдены
+
+%USERPROFILE%\\AppData\\LocalLow\\Doborog\\Clone Drone in the Danger Zone
+= %USERPROFILE%\\AppData\\LocalLow\\Doborog\\Clone Drone in the Danger Zone
+
+# BONEWORKS
+additional_resources<slot>.dat from %USERPROFILE%\\AppData\\LocalLow\\Stress Level Zero\\BONEWORKS. The light, medium and heavy ammunition you carry into each level. Close the game first.
+= additional_resources<slot>.dat из %USERPROFILE%\\AppData\\LocalLow\\Stress Level Zero\\BONEWORKS. Лёгкие, средние и тяжёлые боеприпасы на каждом уровне. Сначала закройте игру.
+
+Game screen: the light, medium and heavy ammunition you carry into each level
+= Экран игры: лёгкие, средние и тяжёлые боеприпасы на каждом уровне
+
+Ammunition by level
+= Боеприпасы по уровням
+
+Light rounds
+= Лёгкие патроны
+
+Medium rounds
+= Средние патроны
+
+Heavy rounds
+= Тяжёлые патроны
+
+# Car Dealership Simulator 2
+Data.bin from %USERPROFILE%\\AppData\\LocalLow\\Quadfix_Games\\Car Dealership Simulator 2\\SavedGame\\Save000. Money, popularity, staff and the condition and price of each car. Close the game first.
+= Data.bin из %USERPROFILE%\\AppData\\LocalLow\\Quadfix_Games\\Car Dealership Simulator 2\\SavedGame\\Save000. Деньги, популярность, персонал, состояние и цена каждой машины. Сначала закройте игру.
+
+Game screen: money, popularity, staff and the condition and price of each car
+= Экран игры: деньги, популярность, персонал, состояние и цена каждой машины
+
+Security guard
+= Охранник
+
+Cleaner
+= Уборщик
+
+Kilometres
+= Пробег (км)
+
+Engine condition
+= Состояние двигателя
+
+Car {0}
+= Машина {0}
+
+# Hellblade: Senua's Sacrifice
+HellbladeSave_0.sav from %LOCALAPPDATA%\\HellbladeGame\\Saved\\SaveGames. Sword, torch and focus, the trials you have finished and the stones found. Close the game first.
+= HellbladeSave_0.sav из %LOCALAPPDATA%\\HellbladeGame\\Saved\\SaveGames. Меч, факел и концентрация, пройденные испытания и найденные камни. Сначала закройте игру.
+
+Game screen: sword, torch and focus, the trials you have finished and the stones found
+= Экран игры: меч, факел и концентрация, пройденные испытания и найденные камни
+
+Senua
+= Senua
+
+Sword of Gramr
+= Sword of Gramr
+
+Focus in combat
+= Концентрация в бою
+
+Combat runes
+= Боевые руны
+
+Bridge to Helheim
+= Мост в Хельхейм
+
+Labyrinth
+= Лабиринт
+
+Swamp
+= Болото
+
+Lorestones found
+= Найдено камней преданий
+
+Arrival
+= Прибытие
+
+Gate
+= Врата
+
+Valravn
+= Valravn
+
+Surtr
+= Surtr
+
+Bridge
+= Мост
+
+Beast cave
+= Пещера зверя
+
+# Marsupilami 2: Salsa Palombia
+Slot 1.sav from %LOCALAPPDATA%\\Marsu2Steam\\Saved\\SaveGames. Completed levels and the fruit collected in them. Close the game first.
+= Slot 1.sav из %LOCALAPPDATA%\\Marsu2Steam\\Saved\\SaveGames. Пройденные уровни и собранные в них фрукты. Сначала закройте игру.
+
+Game screen: completed levels and the fruit collected in them
+= Экран игры: пройденные уровни и собранные в них фрукты
+
+# Ratchet & Clank: Rift Apart
+slot0-s.save from Documents\\Ratchet & Clank - Rift Apart\\<id>. Difficulty, challenge mode, the bolt multiplier and the extras such as infinite ammo and gold weapons. Close the game first.
+= slot0-s.save из Documents\\Ratchet & Clank - Rift Apart\\<id>. Сложность, режим испытания, множитель болтов и дополнения вроде бесконечных патронов и золотого оружия. Сначала закройте игру.
+
+Game screen: difficulty, challenge mode, the bolt multiplier and the extras such as infinite ammo and gold weapons
+= Экран игры: сложность, режим испытания, множитель болтов и дополнения вроде бесконечных патронов и золотого оружия
+
+Bolts collected
+= Собрано болтов
+
+Bolts spent
+= Потрачено болтов
+
+Raritanium collected
+= Собрано раританиума
+
+Bolt multiplier
+= Множитель болтов
+
+Challenge Mode available
+= Режим испытания доступен
+
+Challenge Mode
+= Режим испытания
+
+Infinite health
+= Бесконечное здоровье
+
+Gold weapons
+= Золотое оружие
+
+Home Run Hitter
+= Home Run Hitter
+
+RPG numbers
+= Цифры урона
+
+Confetti headshots
+= Конфетти при выстреле в голову
+
+# Reigns
+game_save.dat from %USERPROFILE%\\AppData\\LocalLow\\devolver\\Reigns. The four powers of your kingdom and the year. Close the game first.
+= game_save.dat из %USERPROFILE%\\AppData\\LocalLow\\devolver\\Reigns. Четыре силы королевства и год. Сначала закройте игру.
+
+Game screen: the four powers of your kingdom and the year
+= Экран игры: четыре силы королевства и год
+
+Powers (0 or 100 ends the reign)
+= Силы (0 или 100 завершает правление)
+
+The people
+= Народ
+
+# Untitled Goose Game
+savegame0.save from %USERPROFILE%\\AppData\\LocalLow\\House House\\Untitled Goose Game. Every task on the to-do list and the gates that are open. Close the game first.
+= savegame0.save из %USERPROFILE%\\AppData\\LocalLow\\House House\\Untitled Goose Game. Все дела из списка и открытые ворота. Сначала закройте игру.
+
+Game screen: every task on the to-do list and the gates that are open
+= Экран игры: все дела из списка и открытые ворота
+
+Gates
+= Ворота
+
+Garden to the hub
+= Из сада к развилке
+
+Pub to the hub
+= Из паба к развилке
+
+Back gardens to the hub
+= С задних дворов к развилке
+
+Pub to the model village
+= Из паба к макету деревни
+
+Model village to the park
+= От макета деревни в парк
+
+Sluice gate
+= Шлюз
+
+To do
+= Дела
+
+To do (as well)
+= Дела (ещё)
+
+# A Tale of Paper: Refolded
+SlotName.sav from %LOCALAPPDATA%\\ATaleOfPaper\\Saved\\SaveGames. Finished and open levels and the collectibles. Close the game first.
+= SlotName.sav из %LOCALAPPDATA%\\ATaleOfPaper\\Saved\\SaveGames. Пройденные и открытые уровни и коллекционные предметы. Сначала закройте игру.
+
+Game screen: finished and open levels and the collectibles
+= Экран игры: пройденные и открытые уровни и коллекционные предметы
+
+Finished levels
+= Пройденные уровни
+
+Tutorial
+= Обучение
+
+Attic
+= Чердак
+
+Pipes 2
+= Трубы 2
+
+Spider
+= Паук
+
+Rooftops
+= Крыши
+
+Observatory
+= Обсерватория
+
+Open levels
+= Открытые уровни
+
+Finale
+= Финал
+
+Collectible 1
+= Коллекционный предмет 1
+
+Collectible 2
+= Коллекционный предмет 2
+
+Collectible 3
+= Коллекционный предмет 3
+
+Collectible 4
+= Коллекционный предмет 4
+
+Collectible 5
+= Коллекционный предмет 5
+
+Collectible 6
+= Коллекционный предмет 6
+
+Collectible 7
+= Коллекционный предмет 7
+
+Collectible 8
+= Коллекционный предмет 8
+
+Extra levels
+= Дополнительные уровни
+
+Extra level 1
+= Дополнительный уровень 1
+
+Extra level 2
+= Дополнительный уровень 2
+
+Extra level 3
+= Дополнительный уровень 3
+
+# Doki Doki Literature Club Plus!
+save_persistent.sav from %USERPROFILE%\\AppData\\LocalLow\\Team Salvato\\Doki Doki Literature Club Plus. Your name, the playthrough you are on and the content warnings. Close the game first.
+= save_persistent.sav из %USERPROFILE%\\AppData\\LocalLow\\Team Salvato\\Doki Doki Literature Club Plus. Ваше имя, текущее прохождение и предупреждения о содержании. Сначала закройте игру.
+
+Game screen: your name, the playthrough you are on and the content warnings
+= Экран игры: ваше имя, текущее прохождение и предупреждения о содержании
+
+All endings seen
+= Все концовки увидены
+
+Content warnings
+= Предупреждения о содержании
+
+# Ghost Exile
+ghostexile_player.data from Steam\\userdata\\<account>\\1807080\\remote. Money, level and experience. Close the game first.
+= ghostexile_player.data из Steam\\userdata\\<account>\\1807080\\remote. Деньги, уровень и опыт. Сначала закройте игру.
+
+# Invincible VS
+<id>_Slot0.sav from %LOCALAPPDATA%\\TagFighter\\Saved\\SaveGames. Account level and the level and experience of each fighter. Close the game first.
+= <id>_Slot0.sav из %LOCALAPPDATA%\\TagFighter\\Saved\\SaveGames. Уровень аккаунта, уровень и опыт каждого бойца. Сначала закройте игру.
+
+Game screen: account level and the level and experience of each fighter
+= Экран игры: уровень аккаунта, уровень и опыт каждого бойца
+
+Account level
+= Уровень аккаунта
+
+Account experience
+= Опыт аккаунта
+
+Fighter levels
+= Уровни бойцов
+
+Dupli-Kate
+= Dupli-Kate
+
+Atom Eve
+= Atom Eve
+
+Anissa
+= Anissa
+
+Allen the Alien
+= Allen the Alien
+
+Mark Grayson
+= Mark Grayson
+
+Rex Splode
+= Rex Splode
+
+Monster Girl
+= Monster Girl
+
+Bulletproof
+= Bulletproof
+
+Ella Mental
+= Ella Mental
+
+Omni-Man
+= Omni-Man
+
+Battle Beast
+= Battle Beast
+
+Lucan
+= Lucan
+
+Thula
+= Thula
+
+Cecil
+= Cecil
+
+Powerplex
+= Powerplex
+
+Fighter experience
+= Опыт бойцов
+
+# Omno
+Slot1.sav from %LOCALAPPDATA%\\Omno\\Saved\\SaveGames. Powers, energy, open chapters and the creatures you have found. Close the game first.
+= Slot1.sav из %LOCALAPPDATA%\\Omno\\Saved\\SaveGames. Силы, энергия, открытые главы и найденные существа. Сначала закройте игру.
+
+Game screen: powers, energy, open chapters and the creatures you have found
+= Экран игры: силы, энергия, открытые главы и найденные существа
+
+Energy gathered
+= Собрано энергии
+
+Open chapters
+= Открытые главы
+
+# Goat Simulator: Remastered
+GGFirebaseReplacementPersistentData.sav from steamapps\\common\\GSR\\Goatsim_UE4\\Saved\\SaveGames. Payday money, the add-ons and every quest with its progress. Close the game first.
+= GGFirebaseReplacementPersistentData.sav из steamapps\\common\\GSR\\Goatsim_UE4\\Saved\\SaveGames. Деньги Payday, дополнения и прогресс каждого задания. Сначала закройте игру.
+
+Game screen: Payday money, the add-ons and every quest with its progress
+= Экран игры: деньги Payday, дополнения и прогресс каждого задания
+
+Payday money
+= Деньги Payday
+
+Add-ons
+= Дополнения
+
+Payday
+= Payday
+
+Goat MMO
+= Goat MMO
+
+Waste of Space
+= Waste of Space
+
+GoatZ
+= GoatZ
+
+# Unruly Heroes
+Normal_save_game_0.gd from %USERPROFILE%\\AppData\\LocalLow\\MAGIC DESIGN STUDIOS\\UnrulyHeroes. Coins, the air dash and your rank on every level. Close the game first.
+= Normal_save_game_0.gd из %USERPROFILE%\\AppData\\LocalLow\\MAGIC DESIGN STUDIOS\\UnrulyHeroes. Монеты, рывок в воздухе и ранг на каждом уровне. Сначала закройте игру.
+
+Game screen: coins, the air dash and your rank on every level
+= Экран игры: монеты, рывок в воздухе и ранг на каждом уровне
+
+Air dash
+= Рывок в воздухе
+
+# Until We Die
+GameGlobals.Sav from %USERPROFILE%\\AppData\\LocalLow\\Pixeye Games\\Until We Die. Wagon level, victories and the notes found. Close the game first.
+= GameGlobals.Sav из %USERPROFILE%\\AppData\\LocalLow\\Pixeye Games\\Until We Die. Уровень вагона, победы и найденные записки. Сначала закройте игру.
+
+Game screen: wagon level, victories and the notes found
+= Экран игры: уровень вагона, победы и найденные записки
+
+Wagon level
+= Уровень вагона
+
+Notes
+= Записки
+
+Newspapers
+= Газеты
+
+New
+= Новое
+
+Note {0}
+= Записка {0}
+
+# INDIKA
+Save_Walkthrought_C.sav from %LOCALAPPDATA%\\Indika\\Saved\\SaveGames. Points and level at each chapter you can load. Close the game first.
+= Save_Walkthrought_C.sav из %LOCALAPPDATA%\\Indika\\Saved\\SaveGames. Очки и уровень в каждой доступной для загрузки главе. Сначала закройте игру.
+
+Game screen: points and level at each chapter you can load
+= Экран игры: очки и уровень в каждой доступной для загрузки главе
+
+# Terminator 2D: NO FATE
+Terminator_SaveStats.dat from %USERPROFILE%\\AppData\\LocalLow\\Bitmap Bureau\\Terminator 2D_ NO FATE. The modes you have opened, and the score and continues of your story run. Close the game first.
+= Terminator_SaveStats.dat из %USERPROFILE%\\AppData\\LocalLow\\Bitmap Bureau\\Terminator 2D_ NO FATE. Открытые режимы, счёт и продолжения сюжетного забега. Сначала закройте игру.
+
+Game screen: the modes you have opened, and the score and continues of your story run
+= Экран игры: открытые режимы, счёт и продолжения сюжетного забега
+
+Games finished
+= Пройдено игр
+
+Infinite
+= Бесконечный режим
+
+Mother of the Future
+= Мать будущего
+
+Ultra difficulty
+= Сложность «Ультра»
+
+# Creepy Nights at Freddy's 2
+Saves.sav from %LOCALAPPDATA%\\CNAF 2\\Saved\\SaveGames. The night you are on, custom night levels, unlocks and finished challenges. Close the game first.
+= Saves.sav из %LOCALAPPDATA%\\CNAF 2\\Saved\\SaveGames. Текущая ночь, уровни своей ночи, открытия и пройденные испытания. Сначала закройте игру.
+
+Game screen: the night you are on, custom night levels, unlocks and finished challenges
+= Экран игры: текущая ночь, уровни своей ночи, открытия и пройденные испытания
+
+Custom night levels
+= Уровни своей ночи
+
+The Puppet
+= The Puppet
+
+Shadow Bonnie
+= Shadow Bonnie
+
+Endo 02
+= Endo 02
+
+Kills by animatronic
+= Убийства по аниматроникам
+
+Foxy Foxy
+= Foxy Foxy
+
+Double Trouble
+= Double Trouble
+
+Night of Misfits
+= Night of Misfits
+
+# Vengeful Guardian: Moonrider
+SAVEDATA_1909160031.PIK from steamapps\\common\\Vengeful Guardian Moonrider. Best scores and armor colors of the first save slot. Close the game first.
+= SAVEDATA_1909160031.PIK из steamapps\\common\\Vengeful Guardian Moonrider. Лучшие результаты и цвета брони первого слота. Сначала закройте игру.
+
+Game screen: best scores and armor colors of the first save slot
+= Экран игры: лучшие результаты и цвета брони первого слота
+
+Stage 1
+= Этап 1
+
+Stage 2
+= Этап 2
+
+Stage 3
+= Этап 3
+
+Stage 4
+= Этап 4
+
+Stage 5
+= Этап 5
+
+Stage 6
+= Этап 6
+
+Stage 7
+= Этап 7
+
+Stage 8
+= Этап 8
+
+Armor colors
+= Цвета брони
+
+Trim: red
+= Отделка: красный
+
+Trim: green
+= Отделка: зелёный
+
+Trim: blue
+= Отделка: синий
+
+Body: red
+= Корпус: красный
+
+Body: green
+= Корпус: зелёный
+
+Body: blue
+= Корпус: синий
+
+# Escape the Backrooms
+SINGLEPLAYER_*.sav from %LOCALAPPDATA%\\EscapeTheBackrooms\\Saved\\SaveGames. Sanity, keys found, unlocks and the levels you have completed. Close the game first.
+= SINGLEPLAYER_*.sav из %LOCALAPPDATA%\\EscapeTheBackrooms\\Saved\\SaveGames. Рассудок, найденные ключи, открытия и пройденные уровни. Сначала закройте игру.
+
+Game screen: sanity, keys found, unlocks and the levels you have completed
+= Экран игры: рассудок, найденные ключи, открытия и пройденные уровни
+
+Keys found
+= Найдено ключей
+
+Hotel keys found
+= Найдено ключей отеля
+
+Ladders found
+= Найдено лестниц
+
+First key
+= Первый ключ
+
+Vending machine
+= Торговый автомат
+
+Hotel lobby
+= Вестибюль отеля
+
+Garage power
+= Питание гаража
+
+All generators running
+= Все генераторы запущены
+
+Open in the hub
+= Открыт в хабе
+
+# Advance Wars 1+2: Re-Boot Camp (Switch)
+gameState from the game's save data. The officers and extras bought in Hachi's shop. Close the game first.
+= gameState из папки сохранений игры. Командиры и дополнения, купленные в магазине Hachi. Сначала закройте игру.
+
+Game screen: the officers and extras bought in Hachi's shop
+= Экран игры: командиры и дополнения, купленные в магазине Hachi
+
+gameState (title id 0100300012F2A000)
+= gameState (ID игры 0100300012F2A000)
+
+Commanding officers
+= Командиры
+
+Max (Orange Star)
+= Max (Orange Star)
+
+Hachi
+= Hachi
+
+Grit (Blue Moon)
+= Grit (Blue Moon)
+
+Colin
+= Colin
+
+Jess
+= Jess
+
+Sensei
+= Sensei
+
+Flak
+= Flak
+
+Lash
+= Lash
+
+Adder
+= Adder
+
+Hawke
+= Hawke
+
+Clone Andy
+= Клон Энди
+
+Shop extras
+= Дополнения магазина
+
+Dossier
+= Досье
+
+Extra officer colors
+= Другие цвета командиров
+
+Advanced Campaign, Advance Wars 1
+= Сложная кампания, Advance Wars 1
+
+# Blazing Chrome (Switch)
+save.bin from the game's save data. Lives, finished difficulties and the best score of every mission. Close the game first.
+= save.bin из папки сохранений игры. Жизни, пройденные сложности и лучший результат каждой миссии. Сначала закройте игру.
+
+Game screen: lives, finished difficulties and the best score of every mission
+= Экран игры: жизни, пройденные сложности и лучший результат каждой миссии
+
+save.bin (title id 0100C2700C252000)
+= save.bin (ID игры 0100C2700C252000)
+
+Best scores: Normal
+= Лучшие результаты: обычный
+
+Best scores: Hardcore
+= Лучшие результаты: хардкор
+
+# Cadence of Hyrule (Switch)
+savedata.xml from the game's save data. Rupees, diamonds, hearts, magic seeds, bombs and the items you carry. Close the game first.
+= savedata.xml из папки сохранений игры. Рупии, алмазы, сердца, волшебные семена, бомбы и ваши предметы. Сначала закройте игру.
+
+Game screen: rupees, diamonds, hearts, magic seeds, bombs and the items you carry
+= Экран игры: рупии, алмазы, сердца, волшебные семена, бомбы и ваши предметы
+
+savedata.xml (title id 01000B900D8B0000)
+= savedata.xml (ID игры 01000B900D8B0000)
+
+Magic seeds
+= Волшебные семена
+
+Roc's Feather
+= Перо Рока
+
+Power Glove
+= Силовая перчатка
+
+Tingle Rod
+= Жезл Тингла
+
+Goron Locket
+= Медальон горонов
+
+# Cat Quest (Switch)
+save.dat from the game's save data. Gold, level, experience, health, mana, spells and gear levels. Close the game first.
+= save.dat из папки сохранений игры. Золото, уровень, опыт, здоровье, мана, заклинания и уровни снаряжения. Сначала закройте игру.
+
+Game screen: gold, level, experience, health, mana, spells and gear levels
+= Экран игры: золото, уровень, опыт, здоровье, мана, заклинания и уровни снаряжения
+
+save.dat (title id 0100A2F006FBE000)
+= save.dat (ID игры 0100A2F006FBE000)
+
+Gear {0}
+= Снаряжение {0}
+
+# Chocobo's Mystery Dungeon Every Buddy! (Switch)
+000000 from the game's save data. Gil, level, experience, health and every job. Close the game first.
+= 000000 из папки сохранений игры. Гилы, уровень, опыт, здоровье и все профессии. Сначала закройте игру.
+
+Game screen: gil, level, experience, health and every job
+= Экран игры: гилы, уровень, опыт, здоровье и все профессии
+
+000000 (title id 0100BF600BF26000)
+= 000000 (ID игры 0100BF600BF26000)
+
+Job 1
+= Профессия 1
+
+Job 2
+= Профессия 2
+
+Job 3
+= Профессия 3
+
+Job 4
+= Профессия 4
+
+Job 5
+= Профессия 5
+
+Job 6
+= Профессия 6
+
+Job 7
+= Профессия 7
+
+Job 8
+= Профессия 8
+
+Job 9
+= Профессия 9
+
+Job 10
+= Профессия 10
+
+Job 11
+= Профессия 11
+
+Job 12
+= Профессия 12
+
+Job 13
+= Профессия 13
+
+Job 14
+= Профессия 14
+
+# Clustertruck (Switch)
+Progress from the game's save data. Ability points, open levels and the abilities you have bought. Close the game first.
+= Progress из папки сохранений игры. Очки способностей, открытые уровни и купленные способности. Сначала закройте игру.
+
+Game screen: ability points, open levels and the abilities you have bought
+= Экран игры: очки способностей, открытые уровни и купленные способности
+
+Progress (title id 010096900A4D2000)
+= Progress (ID игры 010096900A4D2000)
+
+Levels finished
+= Пройдено уровней
+
+Holiday levels finished
+= Пройдено праздничных уровней
+
+Halloween
+= Хэллоуин
+
+Christmas
+= Рождество
+
+Grappling hook
+= Крюк-кошка
+
+Time slow
+= Замедление времени
+
+Epic mode
+= Эпический режим
+
+Trucksolute zero
+= Trucksolute zero
+
+# Creature in the Well (Switch)
+CITW from the game's save data. Health, energy and core upgrades of every save slot. Close the game first.
+= CITW из папки сохранений игры. Здоровье, энергия и улучшения ядра каждого слота. Сначала закройте игру.
+
+Game screen: health, energy and core upgrades of every save slot
+= Экран игры: здоровье, энергия и улучшения ядра каждого слота
+
+CITW (title id 01007C600D778000)
+= CITW (ID игры 01007C600D778000)
+
+Core upgrades
+= Улучшения ядра
+
+# Donut County (Switch)
+savegame from the game's save data. Your place in the story, the Trashopedia and the finished tasks. Close the game first.
+= savegame из папки сохранений игры. Место в сюжете, Trashopedia и выполненные задачи. Сначала закройте игру.
+
+Game screen: your place in the story, the Trashopedia and the finished tasks
+= Экран игры: место в сюжете, Trashopedia и выполненные задачи
+
+savegame (title id 0100E2800C364000)
+= savegame (ID игры 0100E2800C364000)
+
+Current chapter
+= Текущая глава
+
+Trashopedia entries
+= Записи Trashopedia
+
+Hot air balloon released
+= Воздушный шар отпущен
+
+Donut shop destroyed
+= Пончиковая уничтожена
+
+Raccoon Lagoon destroyed
+= Raccoon Lagoon уничтожена
+
+HQ hacked
+= Штаб взломан
+
+Boss fight won
+= Бой с боссом выигран
+
+Quacks
+= Кряки
+
+Eggs broken
+= Разбито яиц
+
+# Goblin Sword (Switch)
+gs_data from the game's save data. Gems, crowns and the treasures found. Close the game first.
+= gs_data из папки сохранений игры. Самоцветы, короны и найденные сокровища. Сначала закройте игру.
+
+Game screen: gems, crowns and the treasures found
+= Экран игры: самоцветы, короны и найденные сокровища
+
+gs_data (title id 010067C010F88000)
+= gs_data (ID игры 010067C010F88000)
+
+Potions drunk
+= Выпито зелий
+
+Chapter 2
+= Глава 2
+
+Chapter 3
+= Глава 3
+
+Chapter 4
+= Глава 4
+
+Chapter 5
+= Глава 5
+
+# Good Job! (Switch)
+SaveFile from the game's save data. Switches that open every floor, level and costume. Close the game first.
+= SaveFile из папки сохранений игры. Переключатели, открывающие все этажи, уровни и костюмы. Сначала закройте игру.
+
+Game screen: switches that open every floor, level and costume
+= Экран игры: переключатели, открывающие все этажи, уровни и костюмы
+
+SaveFile (title id 0100B0500FE4E000)
+= SaveFile (ID игры 0100B0500FE4E000)
+
+Every floor
+= Все этажи
+
+Every level
+= Все уровни
+
+Every costume
+= Все костюмы
+
+# Hungry Shark World (Switch)
+HSWSaveData from the game's save data. Coins earned, open maps and the level of every shark. Close the game first.
+= HSWSaveData из папки сохранений игры. Заработанные монеты, открытые карты и уровень каждой акулы. Сначала закройте игру.
+
+Game screen: coins earned, open maps and the level of every shark
+= Экран игры: заработанные монеты, открытые карты и уровень каждой акулы
+
+HSWSaveData (title id 0100E1A00AF40000)
+= HSWSaveData (ID игры 0100E1A00AF40000)
+
+Highest shark tier
+= Высший класс акул
+
+Open maps
+= Открытые карты
+
+Pacific Islands
+= Тихоокеанские острова
+
+Arctic Ocean
+= Северный Ледовитый океан
+
+Arabian Sea
+= Аравийское море
+
+South China Sea
+= Южно-Китайское море
+
+# John Wick Hex (Switch)
+metagame.sav from the game's save data. Coins, health, focus and ammunition. Close the game first.
+= metagame.sav из папки сохранений игры. Монеты, здоровье, концентрация и патроны. Сначала закройте игру.
+
+Game screen: coins, health, focus and ammunition
+= Экран игры: монеты, здоровье, концентрация и патроны
+
+metagame.sav (title id 01007090104EC000)
+= metagame.sav (ID игры 01007090104EC000)
+
+Ammunition loaded
+= Заряженные патроны
+
+# KUNAI (Switch)
+Save0 from the game's save data. The coins you spend on weapon and skill upgrades. Close the game first.
+= Save0 из папки сохранений игры. Монеты на улучшения оружия и навыков. Сначала закройте игру.
+
+Game screen: the coins you spend on weapon and skill upgrades
+= Экран игры: монеты на улучшения оружия и навыков
+
+Save0 (title id 010035A00DF62000)
+= Save0 (ID игры 010035A00DF62000)
+
+# Lovers in a Dangerous Spacetime (Switch)
+SaveData from the game's save data. Rescued friends, ship upgrades and the current run of the first save slot. Close the game first.
+= SaveData из папки сохранений игры. Спасённые друзья, улучшения корабля и текущий забег первого слота. Сначала закройте игру.
+
+Game screen: rescued friends, ship upgrades and the current run of the first save slot
+= Экран игры: спасённые друзья, улучшения корабля и текущий забег первого слота
+
+SaveData (title id 0100230005A52000)
+= SaveData (ID игры 0100230005A52000)
+
+Friends rescued
+= Спасено друзей
+
+Ship health
+= Здоровье корабля
+
+Yamato Cannon
+= Пушка «Ямато»
+
+Power gems
+= Камни силы
+
+Metal gems
+= Камни металла
+
+Beam gems
+= Камни луча
+
+Current run
+= Текущий забег
+
+Friends rescued in this galaxy
+= Спасено друзей в этой галактике
+
+# Mana Spark (Switch)
+SaveData.gms from the game's save data. Money, runes, camp level and trap levels. Close the game first.
+= SaveData.gms из папки сохранений игры. Деньги, руны, уровень лагеря и уровни ловушек. Сначала закройте игру.
+
+Game screen: money, runes, camp level and trap levels
+= Экран игры: деньги, руны, уровень лагеря и уровни ловушек
+
+SaveData.gms (title id 01005A700CC3C000)
+= SaveData.gms (ID игры 01005A700CC3C000)
+
+Runes carried
+= Руны при себе
+
+Runes in the camp
+= Руны в лагере
+
+Camp level
+= Уровень лагеря
+
+Trap levels
+= Уровни ловушек
+
+Bear trap
+= Капкан
+
+Slowing trap
+= Замедляющая ловушка
+
+Turret
+= Турель
+
+# Miraculous: Rise of the Sphinx (Switch)
+gamedata.bin from the game's save data. Money, macaroons and the upgrades of Ladybug and Cat Noir. Close the game first.
+= gamedata.bin из папки сохранений игры. Деньги, макаруны и улучшения Леди Баг и Супер-Кота. Сначала закройте игру.
+
+Game screen: money, macaroons and the upgrades of Ladybug and Cat Noir
+= Экран игры: деньги, макаруны и улучшения Леди Баг и Супер-Кота
+
+gamedata.bin (title id 0100D06015B58000)
+= gamedata.bin (ID игры 0100D06015B58000)
+
+Cat Noir
+= Cat Noir
+
+Macaroons
+= Макаруны
+
+Combos
+= Комбо
+
+# Must Dash Amigos (Switch)
+mda from the game's save data. Money and unlocked outfits. Close the game first.
+= mda из папки сохранений игры. Деньги и открытые наряды. Сначала закройте игру.
+
+Game screen: money and unlocked outfits
+= Экран игры: деньги и открытые наряды
+
+mda (title id 0100F6000EAA8000)
+= mda (ID игры 0100F6000EAA8000)
+
+Golden outfits
+= Золотые наряды
+
+Pedro's outfits
+= Наряды Педро
+
+Outfit 1
+= Наряд 1
+
+Outfit 2
+= Наряд 2
+
+Outfit 3
+= Наряд 3
+
+Outfit 4
+= Наряд 4
+
+Outfit 5
+= Наряд 5
+
+Chomp's outfits
+= Наряды Чомпа
+
+Maria's outfits
+= Наряды Марии
+
+Lelei's outfits
+= Наряды Лелей
+
+# No More Heroes 3 (Switch)
+JCTSaveSlot from the game's save data. Money, WESN, skill levels, sushi and story unlocks. Close the game first.
+= JCTSaveSlot из папки сохранений игры. Деньги, WESN, уровни навыков, суши и сюжетные открытия. Сначала закройте игру.
+
+Game screen: money, WESN, skill levels, sushi and story unlocks
+= Экран игры: деньги, WESN, уровни навыков, суши и сюжетные открытия
+
+JCTSaveSlot (title id 01007C600EB42000)
+= JCTSaveSlot (ID игры 01007C600EB42000)
+
+WESN
+= WESN
+
+Ranking
+= Рейтинг
+
+Death Glove
+= Перчатка смерти
+
+Death Glove skills
+= Навыки Перчатки смерти
+
+Death Kick
+= Death Kick
+
+Death Force
+= Death Force
+
+Death Slow
+= Death Slow
+
+Death Rain
+= Death Rain
+
+Sushi
+= Суши
+
+Tuna
+= Тунец
+
+Cucumber roll
+= Ролл с огурцом
+
+Salmon roe
+= Икра лосося
+
+Shrimp
+= Креветка
+
+Thick roll
+= Большой ролл
+
+Main story
+= Основной сюжет
+
+WESN earned
+= Заработано WESN
+
+# One Step From Eden (Switch)
+SaveData from the game's save data. Unlock level, hell passes and the heroes and kits you can pick. Close the game first.
+= SaveData из папки сохранений игры. Уровень открытий, Hell Pass, доступные герои и наборы. Сначала закройте игру.
+
+Game screen: unlock level, hell passes and the heroes and kits you can pick
+= Экран игры: уровень открытий, Hell Pass, доступные герои и наборы
+
+SaveData (title id 010048800F41C000)
+= SaveData (ID игры 010048800F41C000)
+
+Unlock experience
+= Опыт открытий
+
+Hell passes open
+= Открыто Hell Pass
+
+Hell pass picked
+= Выбранный Hell Pass
+
+Saffron
+= Saffron
+
+Violette
+= Violette
+
+Reva
+= Reva
+
+Terra
+= Terra
+
+Selicy
+= Selicy
+
+Hazel
+= Hazel
+
+Shiso
+= Shiso
+
+Shopkeeper
+= Лавочница
+
+Second kits
+= Вторые наборы
+
+# Part Time UFO (Switch)
+RootData.json from the game's save data. Coins, plane tickets and unlocked costumes. Close the game first.
+= RootData.json из папки сохранений игры. Монеты, авиабилеты и открытые костюмы. Сначала закройте игру.
+
+Game screen: coins, plane tickets and unlocked costumes
+= Экран игры: монеты, авиабилеты и открытые костюмы
+
+RootData.json (title id 01006B5012B32000)
+= RootData.json (ID игры 01006B5012B32000)
+
+Plane tickets
+= Авиабилеты
+
+Every medal
+= Все медали
+
+Things stacked
+= Уложено вещей
+
+Aliens caught
+= Поймано пришельцев
+
+Costume 1
+= Костюм 1
+
+Costume 2
+= Костюм 2
+
+Costume 3
+= Костюм 3
+
+Costume 4
+= Костюм 4
+
+Costume 5
+= Костюм 5
+
+Costume 6
+= Костюм 6
+
+Costume 7
+= Костюм 7
+
+Costume 8
+= Костюм 8
+
+Costume 9
+= Костюм 9
+
+Costume 10
+= Костюм 10
+
+Costume 11
+= Костюм 11
+
+Costume 12
+= Костюм 12
+
+Costume 13
+= Костюм 13
+
+Costume 14
+= Костюм 14
+
+Costume 15
+= Костюм 15
+
+Costume 16
+= Костюм 16
+
+Costume 17
+= Костюм 17
+
+Costume 18
+= Костюм 18
+
+Costume 19
+= Костюм 19
+
+Costume 20
+= Костюм 20
+
+Costume 21
+= Костюм 21
+
+# Poi: Explorer Edition (Switch)
+poi_save from the game's save data. Coins, tools and totals of all three save slots. Close the game first.
+= poi_save из папки сохранений игры. Монеты, инструменты и итоги всех трёх слотов. Сначала закройте игру.
+
+Game screen: coins, tools and totals of all three save slots
+= Экран игры: монеты, инструменты и итоги всех трёх слотов
+
+poi_save (title id 01005EC0039E4000)
+= poi_save (ID игры 01005EC0039E4000)
+
+Tools in slot 1
+= Инструменты в слоте 1
+
+Shovel
+= Лопата
+
+# Razed (Switch)
+PlayerGameState_ from the game's save data. Abilities, totals and finished levels. Close the game first.
+= PlayerGameState_ из папки сохранений игры. Способности, итоги и пройденные уровни. Сначала закройте игру.
+
+Game screen: abilities, totals and finished levels
+= Экран игры: способности, итоги и пройденные уровни
+
+PlayerGameState_ (title id 0100CB5009A2C000)
+= PlayerGameState_ (ID игры 0100CB5009A2C000)
+
+Drift
+= Дрифт
+
+Strafe
+= Шаг в сторону
+
+Wall run
+= Бег по стене
+
+Longest air time (s)
+= Дольше всего в воздухе (с)
+
+Skipped
+= Пропущен
+
+Best time (s)
+= Лучшее время (с)
+
+# Samurai Jack: Battle Through Time (Switch)
+SaveData from the game's save data. Money, skill points, health and energy of the first save slot. Close the game first.
+= SaveData из папки сохранений игры. Деньги, очки навыков, здоровье и энергия первого слота. Сначала закройте игру.
+
+Game screen: money, skill points, health and energy of the first save slot
+= Экран игры: деньги, очки навыков, здоровье и энергия первого слота
+
+SaveData (title id 01006C600E46E000)
+= SaveData (ID игры 01006C600E46E000)
+
+Bushido points
+= Очки бусидо
+
+# Snake Pass (Switch)
+SnakeSave1 from the game's save data. Open and finished levels and Snake Vision. Close the game first.
+= SnakeSave1 из папки сохранений игры. Открытые и пройденные уровни и змеиное зрение. Сначала закройте игру.
+
+Game screen: open and finished levels and Snake Vision
+= Экран игры: открытые и пройденные уровни и змеиное зрение
+
+SnakeSave1 (title id 0100C0F0020E8000)
+= SnakeSave1 (ID игры 0100C0F0020E8000)
+
+Snake Vision
+= Змеиное зрение
+
+Level 9
+= Уровень 9
+
+Level 10
+= Уровень 10
+
+Level 11
+= Уровень 11
+
+Level 12
+= Уровень 12
+
+Level 13
+= Уровень 13
+
+Level 14
+= Уровень 14
+
+Level 15
+= Уровень 15
+
+Hummingbird assists
+= Помощь колибри
+
+# Super Monkey Ball Banana Blitz HD (Switch)
+user_param from the game's save data. Bananas, open worlds and medals. Close the game first.
+= user_param из папки сохранений игры. Бананы, открытые миры и медали. Сначала закройте игру.
+
+Game screen: bananas, open worlds and medals
+= Экран игры: бананы, открытые миры и медали
+
+user_param (title id 0100B2A00E1E0000)
+= user_param (ID игры 0100B2A00E1E0000)
+
+Bananas
+= Бананы
+
+Decathlons finished
+= Пройдено десятиборий
+
+# Super Monkey Ball Banana Mania (Switch)
+user_param from the game's save data. The points spent in the Points Shop. Close the game first.
+= user_param из папки сохранений игры. Очки для магазина очков. Сначала закройте игру.
+
+Game screen: the points spent in the Points Shop
+= Экран игры: очки для магазина очков
+
+user_param (title id 010001701248C000)
+= user_param (ID игры 010001701248C000)
+
+# Tony Hawk's Pro Skater 1 + 2 (Switch)
+AlcatrazSaveSlot from the game's save data. Skate shop money, career experience and every skater's stat points. Close the game first.
+= AlcatrazSaveSlot из папки сохранений игры. Деньги скейт-магазина, опыт карьеры и очки характеристик каждого скейтера. Сначала закройте игру.
+
+Game screen: skate shop money, career experience and every skater's stat points
+= Экран игры: деньги скейт-магазина, опыт карьеры и очки характеристик каждого скейтера
+
+AlcatrazSaveSlot (title id 0100CC00102B4000)
+= AlcatrazSaveSlot (ID игры 0100CC00102B4000)
+
+Career experience
+= Опыт карьеры
+
+# Travis Strikes Again: No More Heroes (Switch)
+MainSaveSlot from the game's save data. Money, experience, level, Azteca stones and UE tokens. Close the game first.
+= MainSaveSlot из папки сохранений игры. Деньги, опыт, уровень, камни Azteca и жетоны UE. Сначала закройте игру.
+
+Game screen: money, experience, level, Azteca stones and UE tokens
+= Экран игры: деньги, опыт, уровень, камни Azteca и жетоны UE
+
+MainSaveSlot (title id 010011600C946000)
+= MainSaveSlot (ID игры 010011600C946000)
+
+Azteca stones
+= Камни Azteca
+
+UE tokens
+= Жетоны UE
+
+Death Balls
+= Death Balls
+
+Every stage finished
+= Все этапы пройдены
+
+Best arcade score
+= Лучший счёт в аркаде
+
+# Turnip Boy Commits Tax Evasion (Switch)
+save.tnp from the game's save data. Hearts and dungeon keys. Close the game first.
+= save.tnp из папки сохранений игры. Сердца и ключи от подземелий. Сначала закройте игру.
+
+Game screen: hearts and dungeon keys
+= Экран игры: сердца и ключи от подземелий
+
+save.tnp (title id 01008DF012A7A000)
+= save.tnp (ID игры 01008DF012A7A000)
+
+Dungeon keys
+= Ключи от подземелий
+
+# Urban Trial Playground (Switch)
+PlayerProgress from the game's save data. The money for bikes, parts and outfits. Close the game first.
+= PlayerProgress из папки сохранений игры. Деньги на мотоциклы, детали и наряды. Сначала закройте игру.
+
+Game screen: the money for bikes, parts and outfits
+= Экран игры: деньги на мотоциклы, детали и наряды
+
+PlayerProgress (title id 01001B10068EC000)
+= PlayerProgress (ID игры 01001B10068EC000)
+
+# Who Wants to Be a Millionaire? (Switch)
+save from the game's save data. Neurons, right answers and your best online score. Close the game first.
+= save из папки сохранений игры. Нейроны, верные ответы и лучший сетевой счёт. Сначала закройте игру.
+
+Game screen: neurons, right answers and your best online score
+= Экран игры: нейроны, верные ответы и лучший сетевой счёт
+
+save (title id 010027F0128EA000)
+= save (ID игры 010027F0128EA000)
+
+Neurons
+= Нейроны
+
+Right answers
+= Верные ответы
+
+Best online score
+= Лучший сетевой счёт
+
+# Yu-Gi-Oh! Rush Duel: Dawn of the Battle Royale!! (Switch)
+GeneralSaveData.json from the game's save data. Money, wins and duel points. Close the game first.
+= GeneralSaveData.json из папки сохранений игры. Деньги, победы и очки дуэлей. Сначала закройте игру.
+
+Game screen: money, wins and duel points
+= Экран игры: деньги, победы и очки дуэлей
+
+GeneralSaveData.json (title id 0100261015BE2000)
+= GeneralSaveData.json (ID игры 0100261015BE2000)
+
+Duels
+= Дуэли
+
+Local wins
+= Локальные победы
+
+Solo duels
+= Одиночные дуэли
+
+# VVVVVV
+tsave.vvv from %USERPROFILE%\\Documents\\VVVVVV\\saves. Trinkets, deaths, flips and play time of the saved game. Close the game first.
+= tsave.vvv из %USERPROFILE%\\Documents\\VVVVVV\\saves. Безделушки, смерти, перевороты и время игры в сохранении. Сначала закройте игру.
+
+Game screen: trinkets, deaths, flips and play time of the saved game
+= Экран игры: безделушки, смерти, перевороты и время игры в сохранении
+
+Flips
+= Перевороты

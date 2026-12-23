@@ -1,0 +1,54 @@
+name = "A Tale of Paper: Refolded"
+tab = "Levels"
+accent = [220, 200, 160]
+kind = "Unreal Engine save (MySaveGame_C)"
+markers = ["/Nivel_Tutorial", "/Unlock_LocuraPapeles"]
+subtitle = '''SlotName.sav from %LOCALAPPDATA%\ATaleOfPaper\Saved\SaveGames. Finished and open levels and the collectibles. Close the game first.'''
+
+[[sections]]
+title = "Finished levels"
+rows = [
+    ["Tutorial", "/Nivel_Tutorial"],
+    ["Attic", "/Nivel_Desvan"],
+    ["Pipes", "/nivel_tuberias"],
+    ["Pipes 2", "/nivel_tuberias_2"],
+    ["Spider", "/Nivel_Araña"],
+    ["Rooftops", "/Nivel_Tejados"],
+    ["Forest", "/Nivel_Bosque"],
+    ["Observatory", "/Nivel_Observatory"],
+]
+
+[[sections]]
+title = "Open levels"
+rows = [
+    ["Tutorial", "/Unlock_Tutorial"],
+    ["Attic", "/Unlock_Desván"],
+    ["Pipes", "/Unlock_Tuberias"],
+    ["Pipes 2", "/Unlock_Tuberias_2"],
+    ["Spider", "/Unlock_Araña"],
+    ["Rooftops", "/Unlock_Tejados"],
+    ["Forest", "/Unlock_Bosque"],
+    ["Observatory", "/Unlock_Observatory"],
+    ["Finale", "/Unlock_Final"],
+]
+
+[[sections]]
+title = "Collectibles"
+rows = [
+    ["Collectible 1", "/Coleccionable1"],
+    ["Collectible 2", "/Coleccionable2"],
+    ["Collectible 3", "/Coleccionable3"],
+    ["Collectible 4", "/Coleccionable4"],
+    ["Collectible 5", "/Coleccionable5"],
+    ["Collectible 6", "/Coleccionable6"],
+    ["Collectible 7", "/Coleccionable7"],
+    ["Collectible 8", "/Coleccionable8"],
+]
+
+[[sections]]
+title = "Extra levels"
+rows = [
+    ["Extra level 1", "/Unlock_1_DLC"],
+    ["Extra level 2", "/Unlock_2_DLC"],
+    ["Extra level 3", "/Unlock_3_DLC"],
+]

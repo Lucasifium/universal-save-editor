@@ -1,0 +1,87 @@
+name = "Untitled Goose Game"
+tab = "To-do list"
+accent = [240, 140, 40]
+kind = ".NET BinaryFormatter (SaveGameData)"
+markers = ["/entries/0/key", "/entries/0/intValue", "/entries/0/boolValue"]
+subtitle = '''savegame0.save from %USERPROFILE%\AppData\LocalLow\House House\Untitled Goose Game. Every task on the to-do list and the gates that are open. Close the game first.'''
+
+[[sections]]
+title = "Gates"
+rows = [
+    ["Garden to the hub", "/entries/=hubGate/boolValue"],
+    ["Pub to the hub", "/entries/=pubToHubGate/boolValue"],
+    ["Back gardens to the hub", "/entries/=hallToHubGate/boolValue"],
+    ["Pub to the model village", "/entries/=pubToFinaleGate/boolValue"],
+    ["Model village to the park", "/entries/=finaleToParkGate/boolValue"],
+    ["Sluice gate", "/entries/=sluiceGate/boolValue"],
+]
+
+[[tables]]
+title = "To do"
+path = "/entries"
+name = ["/key"]
+cols = [["Finished", "/boolValue"]]
+only = ["tutorialComplete", "goalGarage", "goalWet", "goalKeys", "goalHat", "goalRake", "goalPicnic", "goalHammering", "goalBroom", "goalPhonebooth", "goalWrongGlasses", "goalBuyBack", "goalGetInShop", "goalShopping", "goalBreakVase", "goalDressStatue", "goalBell", "goalRibbon", "goalBarefoot", "goalWashing", "goalPrune", "goalIntoPub", "goalOldMan1", "goalBoat", "goalOldMan2", "goalFlower", "goalPintGlass", "goalSetTable", "goalBucket", "goalModelVillage", "goalStealBell", "goalFinale"]
+names = [
+    ["tutorialComplete", "Tutorial finished"],
+    ["goalGarage", "Get into the garden"],
+    ["goalWet", "Get the groundskeeper wet"],
+    ["goalKeys", "Steal the groundskeeper's keys"],
+    ["goalHat", "Make the groundskeeper wear his sun hat"],
+    ["goalRake", "Rake in the lake"],
+    ["goalPicnic", "Have a picnic"],
+    ["goalHammering", "Make the groundskeeper hammer his thumb"],
+    ["goalBroom", "Break the broom"],
+    ["goalPhonebooth", "Trap the boy in the phone booth"],
+    ["goalWrongGlasses", "Make the boy wear the wrong glasses"],
+    ["goalBuyBack", "Make someone buy back their own stuff"],
+    ["goalGetInShop", "Get on TV"],
+    ["goalShopping", "Go shopping"],
+    ["goalBreakVase", "Make someone break the fancy vase"],
+    ["goalDressStatue", "Help the woman dress up the bust"],
+    ["goalBell", "Ring the bell"],
+    ["goalRibbon", "Get dressed up with a ribbon"],
+    ["goalBarefoot", "Make the man go barefoot"],
+    ["goalWashing", "Do the washing"],
+    ["goalPrune", "Make someone prune the prize rose"],
+    ["goalIntoPub", "Get into the pub"],
+    ["goalOldMan1", "Make the old man fall on his bum"],
+    ["goalBoat", "Get the toy boat"],
+    ["goalOldMan2", "Break the dartboard"],
+    ["goalFlower", "Be awarded a flower"],
+    ["goalPintGlass", "Steal a pint glass and drop it in the canal"],
+    ["goalSetTable", "Set the table"],
+    ["goalBucket", "Drop a bucket on the burly man's head"],
+    ["goalModelVillage", "Get into the model village"],
+    ["goalStealBell", "Steal the beautiful miniature golden bell"],
+    ["goalFinale", "Take the bell home"],
+]
+
+[[tables]]
+title = "To do (as well)"
+path = "/entries"
+name = ["/key"]
+cols = [["Finished", "/boolValue"]]
+only = ["goalLockout", "goalCabbage", "goalPuddle", "goalScales", "goalUmbrella", "goalBuyBack2", "goalFlowers", "goalWimpGarage", "goalCatch", "goalThrownGoose", "goalBust2", "goalFootball", "goalBoatBridge", "goalPerformRibbon", "goalOldManHat", "goalSpeedyGarden", "goalSpeedyShops", "goalSpeedyBackyards", "goalSpeedyPub", "goal100"]
+names = [
+    ["goalLockout", "Lock the groundskeeper out of the garden"],
+    ["goalCabbage", "Cabbage picnic"],
+    ["goalPuddle", "Trip the boy in the puddle"],
+    ["goalScales", "Make the scales go ding"],
+    ["goalUmbrella", "Open an umbrella inside the TV shop"],
+    ["goalBuyBack2", "Make someone from outside the high street buy back their own stuff"],
+    ["goalFlowers", "Collect the five flowers"],
+    ["goalWimpGarage", "Trap the boy in the garage"],
+    ["goalCatch", "Catch an object as it is thrown over the fence"],
+    ["goalThrownGoose", "Get thrown over the fence"],
+    ["goalBust2", "Dress up the bust with things from outside the back gardens"],
+    ["goalFootball", "Score a goal"],
+    ["goalBoatBridge", "Sail the toy boat under a bridge"],
+    ["goalPerformRibbon", "Perform at the pub wearing a ribbon"],
+    ["goalOldManHat", "Steal the old man's woolly hat"],
+    ["goalSpeedyGarden", "Garden before noon"],
+    ["goalSpeedyShops", "High street before noon"],
+    ["goalSpeedyBackyards", "Back gardens before noon"],
+    ["goalSpeedyPub", "Pub before noon"],
+    ["goal100", "Everything done"],
+]

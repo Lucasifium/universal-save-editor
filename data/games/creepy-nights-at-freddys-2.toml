@@ -1,0 +1,64 @@
+name = "Creepy Nights at Freddy's 2"
+tab = "Nights"
+accent = [150, 70, 170]
+kind = "Unreal Engine save (Saves_C)"
+markers = ["/Night", "/DoubleTroubleCompleted", "/ToyFreddyKills"]
+subtitle = '''Saves.sav from %LOCALAPPDATA%\CNAF 2\Saved\SaveGames. The night you are on, custom night levels, unlocks and finished challenges. Close the game first.'''
+tiles = [
+    ["Night", "/Night"],
+    ["Kills", "/TotalKills"],
+]
+
+[[sections]]
+title = "Custom night levels"
+rows = [
+    ["Withered Freddy", "/WitheredFreddyLevel"],
+    ["Withered Bonnie", "/WitheredBonnieLevel"],
+    ["Withered Chica", "/WitheredChicaLevel"],
+    ["Toy Freddy", "/ToyFreddyLevel"],
+    ["Toy Bonnie", "/ToyBonnieLevel"],
+    ["Toy Chica", "/ToyChicaLevel"],
+    ["Mangle", "/MangleLevel"],
+    ["Balloon Boy", "/BalloonBoyLevel"],
+    ["The Puppet", "/PuppetLevel"],
+    ["Golden Freddy", "/GoldenFreddyLevel"],
+    ["Shadow Freddy", "/ShadowFreddyLevel"],
+    ["Shadow Bonnie", "/ShadowBonnieLevel"],
+    ["Endo 02", "/Endo02Level"],
+]
+
+[[sections]]
+title = "Kills by animatronic"
+rows = [
+    ["Withered Freddy", "/WitheredFreddyKills"],
+    ["Withered Bonnie", "/WitheredBonnieKills"],
+    ["Withered Chica", "/WitheredChicaKills"],
+    ["Toy Freddy", "/ToyFreddyKills"],
+    ["Toy Bonnie", "/ToyBonnieKills"],
+    ["Toy Chica", "/ToyChicaKills"],
+    ["Mangle", "/MangleKills"],
+    ["Balloon Boy", "/BalloonBoyKills"],
+    ["The Puppet", "/PuppetKills"],
+    ["Golden Freddy", "/GoldenFreddyKills"],
+    ["Shadow Freddy", "/ShadowFreddyKills"],
+    ["Shadow Bonnie", "/ShadowBonnieKills"],
+    ["Endo 02", "/Endo02Kills"],
+]
+
+[[sections]]
+title = "Unlocks"
+rows = [
+    ["Extras", "/ExtrasUnlocked"],
+    ["Golden Freddy", "/GoldenFreddyUnlocked"],
+    ["Shadow Freddy", "/ShadowFreddyUnlocked"],
+    ["Shadow Bonnie", "/ShadowBonnieUnlocked"],
+    ["Endo 02", "/Endo02Unlocked"],
+]
+
+[[sections]]
+title = "Finished"
+rows = [
+    ["Foxy Foxy", "/FoxyFoxyCompleted"],
+    ["Double Trouble", "/DoubleTroubleCompleted"],
+    ["Night of Misfits", "/NightofMisfitsCompleted"],
+]

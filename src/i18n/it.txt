@@ -66610,3 +66610,1508 @@ biodata.bin from Steam\\userdata\\<account>\\304240\\remote (the encryption and 
 
 data0.bin from Steam\\userdata\\<account>\\339340\\remote (the encryption and checksum are handled). For every save in the file: the difficulty, the rewards, and what Rebecca and Billy carry.
 = data0.bin da Steam\\userdata\\<account>\\339340\\remote (la cifratura e il checksum sono gestiti). Per ogni salvataggio nel file: la difficoltà, le ricompense e ciò che portano Rebecca e Billy.
+
+# How to Fish
+<name>.txt from %USERPROFILE%\\AppData\\LocalLow\\Dazed Games\\How to Fish\\Saves. Money, islands, the boat and its radar, and each player's health and hunger. Close the game first.
+= <name>.txt da %USERPROFILE%\\AppData\\LocalLow\\Dazed Games\\How to Fish\\Saves. Soldi, isole, la barca e il suo radar, salute e fame di ogni giocatore. Chiudi prima il gioco.
+
+Game screen: money, islands, the boat and its radar, and each player's health and hunger
+= Schermata di gioco: soldi, isole, la barca e il suo radar, salute e fame di ogni giocatore
+
+Islands reached
+= Isole raggiunte
+
+Boat radar
+= Radar della barca
+
+Grill
+= Griglia
+
+Boat engine
+= Motore della barca
+
+Boat paint
+= Vernice della barca
+
+Game finished
+= Gioco completato
+
+# Drive Beyond Horizons
+AUTOSAVE_*.sav from %LOCALAPPDATA%\\DriveBeyondHorizons\\Saved\\SaveGames. The rules of the run: loot, zombies, rust, wear and damage. Close the game first.
+= AUTOSAVE_*.sav da %LOCALAPPDATA%\\DriveBeyondHorizons\\Saved\\SaveGames. Le regole della partita: bottino, zombi, ruggine, usura e danni. Chiudi prima il gioco.
+
+Game screen: the rules of the run: loot, zombies, rust, wear and damage
+= Schermata di gioco: le regole della partita: bottino, zombi, ruggine, usura e danni
+
+Rules
+= Regole
+
+Item spawn chance
+= Probabilità di oggetti
+
+More zombies with distance
+= Più zombi con la distanza
+
+Rust rate
+= Velocità della ruggine
+
+Tyre wear
+= Usura degli pneumatici
+
+Battery use
+= Consumo della batteria
+
+Explosion damage
+= Danni da esplosione
+
+Fluid randomness
+= Casualità dei liquidi
+
+Cargo weight affects the car
+= Il peso del carico influisce sull'auto
+
+Cars can knock you down
+= Le auto possono travolgerti
+
+# Clone Drone in the Danger Zone
+ChallengeData.json from %USERPROFILE%\\AppData\\LocalLow\\Doborog\\Clone Drone in the Danger Zone. Which challenges are beaten. Close the game first.
+= ChallengeData.json da %USERPROFILE%\\AppData\\LocalLow\\Doborog\\Clone Drone in the Danger Zone. Quali sfide hai superato. Chiudi prima il gioco.
+
+Game screen: which challenges are beaten
+= Schermata di gioco: quali sfide hai superato
+
+%USERPROFILE%\\AppData\\LocalLow\\Doborog\\Clone Drone in the Danger Zone
+= %USERPROFILE%\\AppData\\LocalLow\\Doborog\\Clone Drone in the Danger Zone
+
+# BONEWORKS
+additional_resources<slot>.dat from %USERPROFILE%\\AppData\\LocalLow\\Stress Level Zero\\BONEWORKS. The light, medium and heavy ammunition you carry into each level. Close the game first.
+= additional_resources<slot>.dat da %USERPROFILE%\\AppData\\LocalLow\\Stress Level Zero\\BONEWORKS. Le munizioni leggere, medie e pesanti che porti in ogni livello. Chiudi prima il gioco.
+
+Game screen: the light, medium and heavy ammunition you carry into each level
+= Schermata di gioco: le munizioni leggere, medie e pesanti che porti in ogni livello
+
+Ammunition by level
+= Munizioni per livello
+
+Light rounds
+= Munizioni leggere
+
+Medium rounds
+= Munizioni medie
+
+Heavy rounds
+= Munizioni pesanti
+
+# Car Dealership Simulator 2
+Data.bin from %USERPROFILE%\\AppData\\LocalLow\\Quadfix_Games\\Car Dealership Simulator 2\\SavedGame\\Save000. Money, popularity, staff and the condition and price of each car. Close the game first.
+= Data.bin da %USERPROFILE%\\AppData\\LocalLow\\Quadfix_Games\\Car Dealership Simulator 2\\SavedGame\\Save000. Soldi, popolarità, personale, stato e prezzo di ogni auto. Chiudi prima il gioco.
+
+Game screen: money, popularity, staff and the condition and price of each car
+= Schermata di gioco: soldi, popolarità, personale, stato e prezzo di ogni auto
+
+Security guard
+= Guardia giurata
+
+Cleaner
+= Addetto alle pulizie
+
+Kilometres
+= Chilometri
+
+Engine condition
+= Stato del motore
+
+Car {0}
+= Auto {0}
+
+# Hellblade: Senua's Sacrifice
+HellbladeSave_0.sav from %LOCALAPPDATA%\\HellbladeGame\\Saved\\SaveGames. Sword, torch and focus, the trials you have finished and the stones found. Close the game first.
+= HellbladeSave_0.sav da %LOCALAPPDATA%\\HellbladeGame\\Saved\\SaveGames. Spada, torcia e concentrazione, prove superate e pietre trovate. Chiudi prima il gioco.
+
+Game screen: sword, torch and focus, the trials you have finished and the stones found
+= Schermata di gioco: spada, torcia e concentrazione, prove superate e pietre trovate
+
+Senua
+= Senua
+
+Sword of Gramr
+= Sword of Gramr
+
+Focus in combat
+= Concentrazione in combattimento
+
+Combat runes
+= Rune da combattimento
+
+Bridge to Helheim
+= Ponte per Helheim
+
+Labyrinth
+= Labirinto
+
+Swamp
+= Palude
+
+Lorestones found
+= Pietre del sapere trovate
+
+Arrival
+= Arrivo
+
+Gate
+= Cancello
+
+Valravn
+= Valravn
+
+Surtr
+= Surtr
+
+Bridge
+= Ponte
+
+Beast cave
+= Grotta della bestia
+
+# Marsupilami 2: Salsa Palombia
+Slot 1.sav from %LOCALAPPDATA%\\Marsu2Steam\\Saved\\SaveGames. Completed levels and the fruit collected in them. Close the game first.
+= Slot 1.sav da %LOCALAPPDATA%\\Marsu2Steam\\Saved\\SaveGames. Livelli completati e frutta raccolta. Chiudi prima il gioco.
+
+Game screen: completed levels and the fruit collected in them
+= Schermata di gioco: livelli completati e frutta raccolta
+
+# Ratchet & Clank: Rift Apart
+slot0-s.save from Documents\\Ratchet & Clank - Rift Apart\\<id>. Difficulty, challenge mode, the bolt multiplier and the extras such as infinite ammo and gold weapons. Close the game first.
+= slot0-s.save da Documents\\Ratchet & Clank - Rift Apart\\<id>. Difficoltà, modalità Sfida, moltiplicatore di bulloni ed extra come munizioni infinite e armi d'oro. Chiudi prima il gioco.
+
+Game screen: difficulty, challenge mode, the bolt multiplier and the extras such as infinite ammo and gold weapons
+= Schermata di gioco: difficoltà, modalità Sfida, moltiplicatore di bulloni ed extra come munizioni infinite e armi d'oro
+
+Bolts collected
+= Bulloni raccolti
+
+Bolts spent
+= Bulloni spesi
+
+Raritanium collected
+= Raritanio raccolto
+
+Bolt multiplier
+= Moltiplicatore di bulloni
+
+Challenge Mode available
+= Modalità Sfida disponibile
+
+Challenge Mode
+= Modalità Sfida
+
+Infinite health
+= Salute infinita
+
+Gold weapons
+= Armi d'oro
+
+Home Run Hitter
+= Home Run Hitter
+
+RPG numbers
+= Numeri dei danni
+
+Confetti headshots
+= Coriandoli sui colpi alla testa
+
+# Reigns
+game_save.dat from %USERPROFILE%\\AppData\\LocalLow\\devolver\\Reigns. The four powers of your kingdom and the year. Close the game first.
+= game_save.dat da %USERPROFILE%\\AppData\\LocalLow\\devolver\\Reigns. I quattro poteri del regno e l'anno. Chiudi prima il gioco.
+
+Game screen: the four powers of your kingdom and the year
+= Schermata di gioco: i quattro poteri del regno e l'anno
+
+Powers (0 or 100 ends the reign)
+= Poteri (0 o 100 pone fine al regno)
+
+The people
+= Il popolo
+
+# Untitled Goose Game
+savegame0.save from %USERPROFILE%\\AppData\\LocalLow\\House House\\Untitled Goose Game. Every task on the to-do list and the gates that are open. Close the game first.
+= savegame0.save da %USERPROFILE%\\AppData\\LocalLow\\House House\\Untitled Goose Game. Ogni compito della lista e i cancelli aperti. Chiudi prima il gioco.
+
+Game screen: every task on the to-do list and the gates that are open
+= Schermata di gioco: ogni compito della lista e i cancelli aperti
+
+Gates
+= Cancelli
+
+Garden to the hub
+= Dal giardino allo snodo
+
+Pub to the hub
+= Dal pub allo snodo
+
+Back gardens to the hub
+= Dai giardini sul retro allo snodo
+
+Pub to the model village
+= Dal pub al villaggio in miniatura
+
+Model village to the park
+= Dal villaggio in miniatura al parco
+
+Sluice gate
+= Chiusa
+
+To do
+= Da fare
+
+To do (as well)
+= Da fare (inoltre)
+
+# A Tale of Paper: Refolded
+SlotName.sav from %LOCALAPPDATA%\\ATaleOfPaper\\Saved\\SaveGames. Finished and open levels and the collectibles. Close the game first.
+= SlotName.sav da %LOCALAPPDATA%\\ATaleOfPaper\\Saved\\SaveGames. Livelli completati e aperti e i collezionabili. Chiudi prima il gioco.
+
+Game screen: finished and open levels and the collectibles
+= Schermata di gioco: livelli completati e aperti e i collezionabili
+
+Finished levels
+= Livelli completati
+
+Tutorial
+= Tutorial
+
+Attic
+= Soffitta
+
+Pipes 2
+= Tubature 2
+
+Spider
+= Ragno
+
+Rooftops
+= Tetti
+
+Observatory
+= Osservatorio
+
+Open levels
+= Livelli aperti
+
+Finale
+= Finale
+
+Collectible 1
+= Collezionabile 1
+
+Collectible 2
+= Collezionabile 2
+
+Collectible 3
+= Collezionabile 3
+
+Collectible 4
+= Collezionabile 4
+
+Collectible 5
+= Collezionabile 5
+
+Collectible 6
+= Collezionabile 6
+
+Collectible 7
+= Collezionabile 7
+
+Collectible 8
+= Collezionabile 8
+
+Extra levels
+= Livelli extra
+
+Extra level 1
+= Livello extra 1
+
+Extra level 2
+= Livello extra 2
+
+Extra level 3
+= Livello extra 3
+
+# Doki Doki Literature Club Plus!
+save_persistent.sav from %USERPROFILE%\\AppData\\LocalLow\\Team Salvato\\Doki Doki Literature Club Plus. Your name, the playthrough you are on and the content warnings. Close the game first.
+= save_persistent.sav da %USERPROFILE%\\AppData\\LocalLow\\Team Salvato\\Doki Doki Literature Club Plus. Il tuo nome, la partita in corso e gli avvisi sui contenuti. Chiudi prima il gioco.
+
+Game screen: your name, the playthrough you are on and the content warnings
+= Schermata di gioco: il tuo nome, la partita in corso e gli avvisi sui contenuti
+
+All endings seen
+= Tutti i finali visti
+
+Content warnings
+= Avvisi sui contenuti
+
+# Ghost Exile
+ghostexile_player.data from Steam\\userdata\\<account>\\1807080\\remote. Money, level and experience. Close the game first.
+= ghostexile_player.data da Steam\\userdata\\<account>\\1807080\\remote. Soldi, livello ed esperienza. Chiudi prima il gioco.
+
+# Invincible VS
+<id>_Slot0.sav from %LOCALAPPDATA%\\TagFighter\\Saved\\SaveGames. Account level and the level and experience of each fighter. Close the game first.
+= <id>_Slot0.sav da %LOCALAPPDATA%\\TagFighter\\Saved\\SaveGames. Livello account, livello ed esperienza di ogni lottatore. Chiudi prima il gioco.
+
+Game screen: account level and the level and experience of each fighter
+= Schermata di gioco: livello account, livello ed esperienza di ogni lottatore
+
+Account level
+= Livello account
+
+Account experience
+= Esperienza account
+
+Fighter levels
+= Livelli dei lottatori
+
+Dupli-Kate
+= Dupli-Kate
+
+Atom Eve
+= Atom Eve
+
+Anissa
+= Anissa
+
+Allen the Alien
+= Allen the Alien
+
+Mark Grayson
+= Mark Grayson
+
+Rex Splode
+= Rex Splode
+
+Monster Girl
+= Monster Girl
+
+Bulletproof
+= Bulletproof
+
+Ella Mental
+= Ella Mental
+
+Omni-Man
+= Omni-Man
+
+Battle Beast
+= Battle Beast
+
+Lucan
+= Lucan
+
+Thula
+= Thula
+
+Cecil
+= Cecil
+
+Powerplex
+= Powerplex
+
+Fighter experience
+= Esperienza dei lottatori
+
+# Omno
+Slot1.sav from %LOCALAPPDATA%\\Omno\\Saved\\SaveGames. Powers, energy, open chapters and the creatures you have found. Close the game first.
+= Slot1.sav da %LOCALAPPDATA%\\Omno\\Saved\\SaveGames. Poteri, energia, capitoli aperti e creature trovate. Chiudi prima il gioco.
+
+Game screen: powers, energy, open chapters and the creatures you have found
+= Schermata di gioco: poteri, energia, capitoli aperti e creature trovate
+
+Energy gathered
+= Energia raccolta
+
+Open chapters
+= Capitoli aperti
+
+# Goat Simulator: Remastered
+GGFirebaseReplacementPersistentData.sav from steamapps\\common\\GSR\\Goatsim_UE4\\Saved\\SaveGames. Payday money, the add-ons and every quest with its progress. Close the game first.
+= GGFirebaseReplacementPersistentData.sav da steamapps\\common\\GSR\\Goatsim_UE4\\Saved\\SaveGames. Denaro di Payday, espansioni e ogni missione con i suoi progressi. Chiudi prima il gioco.
+
+Game screen: Payday money, the add-ons and every quest with its progress
+= Schermata di gioco: denaro di Payday, espansioni e ogni missione con i suoi progressi
+
+Payday money
+= Denaro di Payday
+
+Add-ons
+= Espansioni
+
+Payday
+= Payday
+
+Goat MMO
+= Goat MMO
+
+Waste of Space
+= Waste of Space
+
+GoatZ
+= GoatZ
+
+# Unruly Heroes
+Normal_save_game_0.gd from %USERPROFILE%\\AppData\\LocalLow\\MAGIC DESIGN STUDIOS\\UnrulyHeroes. Coins, the air dash and your rank on every level. Close the game first.
+= Normal_save_game_0.gd da %USERPROFILE%\\AppData\\LocalLow\\MAGIC DESIGN STUDIOS\\UnrulyHeroes. Monete, scatto aereo e grado in ogni livello. Chiudi prima il gioco.
+
+Game screen: coins, the air dash and your rank on every level
+= Schermata di gioco: monete, scatto aereo e grado in ogni livello
+
+Air dash
+= Scatto aereo
+
+# Until We Die
+GameGlobals.Sav from %USERPROFILE%\\AppData\\LocalLow\\Pixeye Games\\Until We Die. Wagon level, victories and the notes found. Close the game first.
+= GameGlobals.Sav da %USERPROFILE%\\AppData\\LocalLow\\Pixeye Games\\Until We Die. Livello del vagone, vittorie e note trovate. Chiudi prima il gioco.
+
+Game screen: wagon level, victories and the notes found
+= Schermata di gioco: livello del vagone, vittorie e note trovate
+
+Wagon level
+= Livello del vagone
+
+Notes
+= Note
+
+Newspapers
+= Giornali
+
+New
+= Nuovo
+
+Note {0}
+= Nota {0}
+
+# INDIKA
+Save_Walkthrought_C.sav from %LOCALAPPDATA%\\Indika\\Saved\\SaveGames. Points and level at each chapter you can load. Close the game first.
+= Save_Walkthrought_C.sav da %LOCALAPPDATA%\\Indika\\Saved\\SaveGames. Punti e livello a ogni capitolo che puoi caricare. Chiudi prima il gioco.
+
+Game screen: points and level at each chapter you can load
+= Schermata di gioco: punti e livello a ogni capitolo che puoi caricare
+
+# Terminator 2D: NO FATE
+Terminator_SaveStats.dat from %USERPROFILE%\\AppData\\LocalLow\\Bitmap Bureau\\Terminator 2D_ NO FATE. The modes you have opened, and the score and continues of your story run. Close the game first.
+= Terminator_SaveStats.dat da %USERPROFILE%\\AppData\\LocalLow\\Bitmap Bureau\\Terminator 2D_ NO FATE. Modalità sbloccate, punteggio e continue della partita Storia. Chiudi prima il gioco.
+
+Game screen: the modes you have opened, and the score and continues of your story run
+= Schermata di gioco: modalità sbloccate, punteggio e continue della partita Storia
+
+Games finished
+= Partite completate
+
+Infinite
+= Infinito
+
+Mother of the Future
+= Madre del futuro
+
+Ultra difficulty
+= Difficoltà Ultra
+
+# Creepy Nights at Freddy's 2
+Saves.sav from %LOCALAPPDATA%\\CNAF 2\\Saved\\SaveGames. The night you are on, custom night levels, unlocks and finished challenges. Close the game first.
+= Saves.sav da %LOCALAPPDATA%\\CNAF 2\\Saved\\SaveGames. La notte attuale, i livelli della notte personalizzata, gli sblocchi e le sfide completate. Chiudi prima il gioco.
+
+Game screen: the night you are on, custom night levels, unlocks and finished challenges
+= Schermata di gioco: la notte attuale, i livelli della notte personalizzata, gli sblocchi e le sfide completate
+
+Custom night levels
+= Livelli della notte personalizzata
+
+The Puppet
+= The Puppet
+
+Shadow Bonnie
+= Shadow Bonnie
+
+Endo 02
+= Endo 02
+
+Kills by animatronic
+= Uccisioni per animatronico
+
+Foxy Foxy
+= Foxy Foxy
+
+Double Trouble
+= Double Trouble
+
+Night of Misfits
+= Night of Misfits
+
+# Vengeful Guardian: Moonrider
+SAVEDATA_1909160031.PIK from steamapps\\common\\Vengeful Guardian Moonrider. Best scores and armor colors of the first save slot. Close the game first.
+= SAVEDATA_1909160031.PIK da steamapps\\common\\Vengeful Guardian Moonrider. Punteggi migliori e colori dell'armatura del primo slot. Chiudi prima il gioco.
+
+Game screen: best scores and armor colors of the first save slot
+= Schermata di gioco: punteggi migliori e colori dell'armatura del primo slot
+
+Stage 1
+= Stage 1
+
+Stage 2
+= Stage 2
+
+Stage 3
+= Stage 3
+
+Stage 4
+= Stage 4
+
+Stage 5
+= Stage 5
+
+Stage 6
+= Stage 6
+
+Stage 7
+= Stage 7
+
+Stage 8
+= Stage 8
+
+Armor colors
+= Colori dell'armatura
+
+Trim: red
+= Finiture: rosso
+
+Trim: green
+= Finiture: verde
+
+Trim: blue
+= Finiture: blu
+
+Body: red
+= Corpo: rosso
+
+Body: green
+= Corpo: verde
+
+Body: blue
+= Corpo: blu
+
+# Escape the Backrooms
+SINGLEPLAYER_*.sav from %LOCALAPPDATA%\\EscapeTheBackrooms\\Saved\\SaveGames. Sanity, keys found, unlocks and the levels you have completed. Close the game first.
+= SINGLEPLAYER_*.sav da %LOCALAPPDATA%\\EscapeTheBackrooms\\Saved\\SaveGames. Sanità mentale, chiavi trovate, sblocchi e livelli completati. Chiudi prima il gioco.
+
+Game screen: sanity, keys found, unlocks and the levels you have completed
+= Schermata di gioco: sanità mentale, chiavi trovate, sblocchi e livelli completati
+
+Keys found
+= Chiavi trovate
+
+Hotel keys found
+= Chiavi dell'hotel trovate
+
+Ladders found
+= Scale trovate
+
+First key
+= Prima chiave
+
+Vending machine
+= Distributore automatico
+
+Hotel lobby
+= Atrio dell'hotel
+
+Garage power
+= Corrente del garage
+
+All generators running
+= Tutti i generatori accesi
+
+Open in the hub
+= Aperto nell'hub
+
+# Advance Wars 1+2: Re-Boot Camp (Switch)
+gameState from the game's save data. The officers and extras bought in Hachi's shop. Close the game first.
+= gameState dalla cartella dei salvataggi del gioco. I comandanti e gli extra comprati nel negozio di Hachi. Chiudi prima il gioco.
+
+Game screen: the officers and extras bought in Hachi's shop
+= Schermata di gioco: i comandanti e gli extra comprati nel negozio di Hachi
+
+gameState (title id 0100300012F2A000)
+= gameState (ID titolo 0100300012F2A000)
+
+Commanding officers
+= Comandanti
+
+Max (Orange Star)
+= Max (Orange Star)
+
+Hachi
+= Hachi
+
+Grit (Blue Moon)
+= Grit (Blue Moon)
+
+Colin
+= Colin
+
+Jess
+= Jess
+
+Sensei
+= Sensei
+
+Flak
+= Flak
+
+Lash
+= Lash
+
+Adder
+= Adder
+
+Hawke
+= Hawke
+
+Clone Andy
+= Clone di Andy
+
+Shop extras
+= Extra del negozio
+
+Dossier
+= Dossier
+
+Extra officer colors
+= Colori extra dei comandanti
+
+Advanced Campaign, Advance Wars 1
+= Campagna avanzata, Advance Wars 1
+
+# Blazing Chrome (Switch)
+save.bin from the game's save data. Lives, finished difficulties and the best score of every mission. Close the game first.
+= save.bin dalla cartella dei salvataggi del gioco. Vite, difficoltà completate e il miglior punteggio di ogni missione. Chiudi prima il gioco.
+
+Game screen: lives, finished difficulties and the best score of every mission
+= Schermata di gioco: vite, difficoltà completate e il miglior punteggio di ogni missione
+
+save.bin (title id 0100C2700C252000)
+= save.bin (ID titolo 0100C2700C252000)
+
+Best scores: Normal
+= Punteggi migliori: normale
+
+Best scores: Hardcore
+= Punteggi migliori: hardcore
+
+# Cadence of Hyrule (Switch)
+savedata.xml from the game's save data. Rupees, diamonds, hearts, magic seeds, bombs and the items you carry. Close the game first.
+= savedata.xml dalla cartella dei salvataggi del gioco. Rupie, diamanti, cuori, semi magici, bombe e gli oggetti che porti. Chiudi prima il gioco.
+
+Game screen: rupees, diamonds, hearts, magic seeds, bombs and the items you carry
+= Schermata di gioco: rupie, diamanti, cuori, semi magici, bombe e gli oggetti che porti
+
+savedata.xml (title id 01000B900D8B0000)
+= savedata.xml (ID titolo 01000B900D8B0000)
+
+Magic seeds
+= Semi magici
+
+Roc's Feather
+= Piuma di Roc
+
+Power Glove
+= Guanto della forza
+
+Tingle Rod
+= Bacchetta di Tingle
+
+Goron Locket
+= Medaglione goron
+
+# Cat Quest (Switch)
+save.dat from the game's save data. Gold, level, experience, health, mana, spells and gear levels. Close the game first.
+= save.dat dalla cartella dei salvataggi del gioco. Oro, livello, esperienza, salute, mana, incantesimi e livelli dell'equipaggiamento. Chiudi prima il gioco.
+
+Game screen: gold, level, experience, health, mana, spells and gear levels
+= Schermata di gioco: oro, livello, esperienza, salute, mana, incantesimi e livelli dell'equipaggiamento
+
+save.dat (title id 0100A2F006FBE000)
+= save.dat (ID titolo 0100A2F006FBE000)
+
+Gear {0}
+= Equipaggiamento {0}
+
+# Chocobo's Mystery Dungeon Every Buddy! (Switch)
+000000 from the game's save data. Gil, level, experience, health and every job. Close the game first.
+= 000000 dalla cartella dei salvataggi del gioco. Guil, livello, esperienza, salute e ogni mestiere. Chiudi prima il gioco.
+
+Game screen: gil, level, experience, health and every job
+= Schermata di gioco: guil, livello, esperienza, salute e ogni mestiere
+
+000000 (title id 0100BF600BF26000)
+= 000000 (ID titolo 0100BF600BF26000)
+
+Job 1
+= Mestiere 1
+
+Job 2
+= Mestiere 2
+
+Job 3
+= Mestiere 3
+
+Job 4
+= Mestiere 4
+
+Job 5
+= Mestiere 5
+
+Job 6
+= Mestiere 6
+
+Job 7
+= Mestiere 7
+
+Job 8
+= Mestiere 8
+
+Job 9
+= Mestiere 9
+
+Job 10
+= Mestiere 10
+
+Job 11
+= Mestiere 11
+
+Job 12
+= Mestiere 12
+
+Job 13
+= Mestiere 13
+
+Job 14
+= Mestiere 14
+
+# Clustertruck (Switch)
+Progress from the game's save data. Ability points, open levels and the abilities you have bought. Close the game first.
+= Progress dalla cartella dei salvataggi del gioco. Punti abilità, livelli aperti e abilità comprate. Chiudi prima il gioco.
+
+Game screen: ability points, open levels and the abilities you have bought
+= Schermata di gioco: punti abilità, livelli aperti e abilità comprate
+
+Progress (title id 010096900A4D2000)
+= Progress (ID titolo 010096900A4D2000)
+
+Levels finished
+= Livelli completati
+
+Holiday levels finished
+= Livelli festivi completati
+
+Halloween
+= Halloween
+
+Christmas
+= Natale
+
+Grappling hook
+= Rampino
+
+Time slow
+= Rallentatore
+
+Epic mode
+= Modalità epica
+
+Trucksolute zero
+= Trucksolute zero
+
+# Creature in the Well (Switch)
+CITW from the game's save data. Health, energy and core upgrades of every save slot. Close the game first.
+= CITW dalla cartella dei salvataggi del gioco. Salute, energia e potenziamenti del nucleo di ogni slot. Chiudi prima il gioco.
+
+Game screen: health, energy and core upgrades of every save slot
+= Schermata di gioco: salute, energia e potenziamenti del nucleo di ogni slot
+
+CITW (title id 01007C600D778000)
+= CITW (ID titolo 01007C600D778000)
+
+Core upgrades
+= Potenziamenti del nucleo
+
+# Donut County (Switch)
+savegame from the game's save data. Your place in the story, the Trashopedia and the finished tasks. Close the game first.
+= savegame dalla cartella dei salvataggi del gioco. Il punto della storia, la Trashopedia e i compiti completati. Chiudi prima il gioco.
+
+Game screen: your place in the story, the Trashopedia and the finished tasks
+= Schermata di gioco: il punto della storia, la Trashopedia e i compiti completati
+
+savegame (title id 0100E2800C364000)
+= savegame (ID titolo 0100E2800C364000)
+
+Current chapter
+= Capitolo attuale
+
+Trashopedia entries
+= Voci della Trashopedia
+
+Hot air balloon released
+= Mongolfiera liberata
+
+Donut shop destroyed
+= Negozio di ciambelle distrutto
+
+Raccoon Lagoon destroyed
+= Raccoon Lagoon distrutta
+
+HQ hacked
+= Quartier generale violato
+
+Boss fight won
+= Boss sconfitto
+
+Quacks
+= Qua qua
+
+Eggs broken
+= Uova rotte
+
+# Goblin Sword (Switch)
+gs_data from the game's save data. Gems, crowns and the treasures found. Close the game first.
+= gs_data dalla cartella dei salvataggi del gioco. Gemme, corone e tesori trovati. Chiudi prima il gioco.
+
+Game screen: gems, crowns and the treasures found
+= Schermata di gioco: gemme, corone e tesori trovati
+
+gs_data (title id 010067C010F88000)
+= gs_data (ID titolo 010067C010F88000)
+
+Potions drunk
+= Pozioni bevute
+
+Chapter 2
+= Capitolo 2
+
+Chapter 3
+= Capitolo 3
+
+Chapter 4
+= Capitolo 4
+
+Chapter 5
+= Capitolo 5
+
+# Good Job! (Switch)
+SaveFile from the game's save data. Switches that open every floor, level and costume. Close the game first.
+= SaveFile dalla cartella dei salvataggi del gioco. Opzioni che aprono tutti i piani, i livelli e i costumi. Chiudi prima il gioco.
+
+Game screen: switches that open every floor, level and costume
+= Schermata di gioco: opzioni che aprono tutti i piani, i livelli e i costumi
+
+SaveFile (title id 0100B0500FE4E000)
+= SaveFile (ID titolo 0100B0500FE4E000)
+
+Every floor
+= Tutti i piani
+
+Every level
+= Tutti i livelli
+
+Every costume
+= Tutti i costumi
+
+# Hungry Shark World (Switch)
+HSWSaveData from the game's save data. Coins earned, open maps and the level of every shark. Close the game first.
+= HSWSaveData dalla cartella dei salvataggi del gioco. Monete guadagnate, mappe aperte e livello di ogni squalo. Chiudi prima il gioco.
+
+Game screen: coins earned, open maps and the level of every shark
+= Schermata di gioco: monete guadagnate, mappe aperte e livello di ogni squalo
+
+HSWSaveData (title id 0100E1A00AF40000)
+= HSWSaveData (ID titolo 0100E1A00AF40000)
+
+Highest shark tier
+= Rango di squalo più alto
+
+Open maps
+= Mappe aperte
+
+Pacific Islands
+= Isole del Pacifico
+
+Arctic Ocean
+= Mar Glaciale Artico
+
+Arabian Sea
+= Mare Arabico
+
+South China Sea
+= Mar Cinese Meridionale
+
+# John Wick Hex (Switch)
+metagame.sav from the game's save data. Coins, health, focus and ammunition. Close the game first.
+= metagame.sav dalla cartella dei salvataggi del gioco. Monete, salute, concentrazione e munizioni. Chiudi prima il gioco.
+
+Game screen: coins, health, focus and ammunition
+= Schermata di gioco: monete, salute, concentrazione e munizioni
+
+metagame.sav (title id 01007090104EC000)
+= metagame.sav (ID titolo 01007090104EC000)
+
+Ammunition loaded
+= Munizioni caricate
+
+# KUNAI (Switch)
+Save0 from the game's save data. The coins you spend on weapon and skill upgrades. Close the game first.
+= Save0 dalla cartella dei salvataggi del gioco. Le monete da spendere in potenziamenti di armi e abilità. Chiudi prima il gioco.
+
+Game screen: the coins you spend on weapon and skill upgrades
+= Schermata di gioco: le monete da spendere in potenziamenti di armi e abilità
+
+Save0 (title id 010035A00DF62000)
+= Save0 (ID titolo 010035A00DF62000)
+
+# Lovers in a Dangerous Spacetime (Switch)
+SaveData from the game's save data. Rescued friends, ship upgrades and the current run of the first save slot. Close the game first.
+= SaveData dalla cartella dei salvataggi del gioco. Amici salvati, potenziamenti della nave e partita in corso del primo slot. Chiudi prima il gioco.
+
+Game screen: rescued friends, ship upgrades and the current run of the first save slot
+= Schermata di gioco: amici salvati, potenziamenti della nave e partita in corso del primo slot
+
+SaveData (title id 0100230005A52000)
+= SaveData (ID titolo 0100230005A52000)
+
+Friends rescued
+= Amici salvati
+
+Ship health
+= Salute della nave
+
+Yamato Cannon
+= Cannone Yamato
+
+Power gems
+= Gemme di potenza
+
+Metal gems
+= Gemme di metallo
+
+Beam gems
+= Gemme a raggio
+
+Current run
+= Partita in corso
+
+Friends rescued in this galaxy
+= Amici salvati in questa galassia
+
+# Mana Spark (Switch)
+SaveData.gms from the game's save data. Money, runes, camp level and trap levels. Close the game first.
+= SaveData.gms dalla cartella dei salvataggi del gioco. Soldi, rune, livello del campo e delle trappole. Chiudi prima il gioco.
+
+Game screen: money, runes, camp level and trap levels
+= Schermata di gioco: soldi, rune, livello del campo e delle trappole
+
+SaveData.gms (title id 01005A700CC3C000)
+= SaveData.gms (ID titolo 01005A700CC3C000)
+
+Runes carried
+= Rune trasportate
+
+Runes in the camp
+= Rune al campo
+
+Camp level
+= Livello del campo
+
+Trap levels
+= Livelli delle trappole
+
+Bear trap
+= Tagliola
+
+Slowing trap
+= Trappola rallentante
+
+Turret
+= Torretta
+
+# Miraculous: Rise of the Sphinx (Switch)
+gamedata.bin from the game's save data. Money, macaroons and the upgrades of Ladybug and Cat Noir. Close the game first.
+= gamedata.bin dalla cartella dei salvataggi del gioco. Soldi, macaron e potenziamenti di Ladybug e Chat Noir. Chiudi prima il gioco.
+
+Game screen: money, macaroons and the upgrades of Ladybug and Cat Noir
+= Schermata di gioco: soldi, macaron e potenziamenti di Ladybug e Chat Noir
+
+gamedata.bin (title id 0100D06015B58000)
+= gamedata.bin (ID titolo 0100D06015B58000)
+
+Cat Noir
+= Chat Noir
+
+Macaroons
+= Macaron
+
+Combos
+= Combo
+
+# Must Dash Amigos (Switch)
+mda from the game's save data. Money and unlocked outfits. Close the game first.
+= mda dalla cartella dei salvataggi del gioco. Soldi e abiti sbloccati. Chiudi prima il gioco.
+
+Game screen: money and unlocked outfits
+= Schermata di gioco: soldi e abiti sbloccati
+
+mda (title id 0100F6000EAA8000)
+= mda (ID titolo 0100F6000EAA8000)
+
+Golden outfits
+= Abiti dorati
+
+Pedro's outfits
+= Abiti di Pedro
+
+Outfit 1
+= Abito 1
+
+Outfit 2
+= Abito 2
+
+Outfit 3
+= Abito 3
+
+Outfit 4
+= Abito 4
+
+Outfit 5
+= Abito 5
+
+Chomp's outfits
+= Abiti di Chomp
+
+Maria's outfits
+= Abiti di Maria
+
+Lelei's outfits
+= Abiti di Lelei
+
+# No More Heroes 3 (Switch)
+JCTSaveSlot from the game's save data. Money, WESN, skill levels, sushi and story unlocks. Close the game first.
+= JCTSaveSlot dalla cartella dei salvataggi del gioco. Soldi, WESN, livelli delle abilità, sushi e sblocchi della storia. Chiudi prima il gioco.
+
+Game screen: money, WESN, skill levels, sushi and story unlocks
+= Schermata di gioco: soldi, WESN, livelli delle abilità, sushi e sblocchi della storia
+
+JCTSaveSlot (title id 01007C600EB42000)
+= JCTSaveSlot (ID titolo 01007C600EB42000)
+
+WESN
+= WESN
+
+Ranking
+= Classifica
+
+Death Glove
+= Guanto della morte
+
+Death Glove skills
+= Abilità del Guanto della morte
+
+Death Kick
+= Death Kick
+
+Death Force
+= Death Force
+
+Death Slow
+= Death Slow
+
+Death Rain
+= Death Rain
+
+Sushi
+= Sushi
+
+Tuna
+= Tonno
+
+Cucumber roll
+= Roll al cetriolo
+
+Salmon roe
+= Uova di salmone
+
+Shrimp
+= Gambero
+
+Thick roll
+= Roll grande
+
+Main story
+= Storia principale
+
+WESN earned
+= WESN guadagnati
+
+# One Step From Eden (Switch)
+SaveData from the game's save data. Unlock level, hell passes and the heroes and kits you can pick. Close the game first.
+= SaveData dalla cartella dei salvataggi del gioco. Livello di sblocco, Hell Pass, eroi e kit selezionabili. Chiudi prima il gioco.
+
+Game screen: unlock level, hell passes and the heroes and kits you can pick
+= Schermata di gioco: livello di sblocco, Hell Pass, eroi e kit selezionabili
+
+SaveData (title id 010048800F41C000)
+= SaveData (ID titolo 010048800F41C000)
+
+Unlock experience
+= Esperienza di sblocco
+
+Hell passes open
+= Hell Pass aperti
+
+Hell pass picked
+= Hell Pass scelto
+
+Saffron
+= Saffron
+
+Violette
+= Violette
+
+Reva
+= Reva
+
+Terra
+= Terra
+
+Selicy
+= Selicy
+
+Hazel
+= Hazel
+
+Shiso
+= Shiso
+
+Shopkeeper
+= Negoziante
+
+Second kits
+= Secondi kit
+
+# Part Time UFO (Switch)
+RootData.json from the game's save data. Coins, plane tickets and unlocked costumes. Close the game first.
+= RootData.json dalla cartella dei salvataggi del gioco. Monete, biglietti aerei e costumi sbloccati. Chiudi prima il gioco.
+
+Game screen: coins, plane tickets and unlocked costumes
+= Schermata di gioco: monete, biglietti aerei e costumi sbloccati
+
+RootData.json (title id 01006B5012B32000)
+= RootData.json (ID titolo 01006B5012B32000)
+
+Plane tickets
+= Biglietti aerei
+
+Every medal
+= Tutte le medaglie
+
+Things stacked
+= Oggetti impilati
+
+Aliens caught
+= Alieni catturati
+
+Costume 1
+= Costume 1
+
+Costume 2
+= Costume 2
+
+Costume 3
+= Costume 3
+
+Costume 4
+= Costume 4
+
+Costume 5
+= Costume 5
+
+Costume 6
+= Costume 6
+
+Costume 7
+= Costume 7
+
+Costume 8
+= Costume 8
+
+Costume 9
+= Costume 9
+
+Costume 10
+= Costume 10
+
+Costume 11
+= Costume 11
+
+Costume 12
+= Costume 12
+
+Costume 13
+= Costume 13
+
+Costume 14
+= Costume 14
+
+Costume 15
+= Costume 15
+
+Costume 16
+= Costume 16
+
+Costume 17
+= Costume 17
+
+Costume 18
+= Costume 18
+
+Costume 19
+= Costume 19
+
+Costume 20
+= Costume 20
+
+Costume 21
+= Costume 21
+
+# Poi: Explorer Edition (Switch)
+poi_save from the game's save data. Coins, tools and totals of all three save slots. Close the game first.
+= poi_save dalla cartella dei salvataggi del gioco. Monete, strumenti e totali dei tre slot. Chiudi prima il gioco.
+
+Game screen: coins, tools and totals of all three save slots
+= Schermata di gioco: monete, strumenti e totali dei tre slot
+
+poi_save (title id 01005EC0039E4000)
+= poi_save (ID titolo 01005EC0039E4000)
+
+Tools in slot 1
+= Strumenti dello slot 1
+
+Shovel
+= Pala
+
+# Razed (Switch)
+PlayerGameState_ from the game's save data. Abilities, totals and finished levels. Close the game first.
+= PlayerGameState_ dalla cartella dei salvataggi del gioco. Abilità, totali e livelli completati. Chiudi prima il gioco.
+
+Game screen: abilities, totals and finished levels
+= Schermata di gioco: abilità, totali e livelli completati
+
+PlayerGameState_ (title id 0100CB5009A2C000)
+= PlayerGameState_ (ID titolo 0100CB5009A2C000)
+
+Drift
+= Derapata
+
+Strafe
+= Passo laterale
+
+Wall run
+= Corsa sul muro
+
+Longest air time (s)
+= Tempo in aria più lungo (s)
+
+Skipped
+= Saltato
+
+Best time (s)
+= Tempo migliore (s)
+
+# Samurai Jack: Battle Through Time (Switch)
+SaveData from the game's save data. Money, skill points, health and energy of the first save slot. Close the game first.
+= SaveData dalla cartella dei salvataggi del gioco. Soldi, punti abilità, salute ed energia del primo slot. Chiudi prima il gioco.
+
+Game screen: money, skill points, health and energy of the first save slot
+= Schermata di gioco: soldi, punti abilità, salute ed energia del primo slot
+
+SaveData (title id 01006C600E46E000)
+= SaveData (ID titolo 01006C600E46E000)
+
+Bushido points
+= Punti bushido
+
+# Snake Pass (Switch)
+SnakeSave1 from the game's save data. Open and finished levels and Snake Vision. Close the game first.
+= SnakeSave1 dalla cartella dei salvataggi del gioco. Livelli aperti e completati e la vista di serpente. Chiudi prima il gioco.
+
+Game screen: open and finished levels and Snake Vision
+= Schermata di gioco: livelli aperti e completati e la vista di serpente
+
+SnakeSave1 (title id 0100C0F0020E8000)
+= SnakeSave1 (ID titolo 0100C0F0020E8000)
+
+Snake Vision
+= Vista di serpente
+
+Level 9
+= Livello 9
+
+Level 10
+= Livello 10
+
+Level 11
+= Livello 11
+
+Level 12
+= Livello 12
+
+Level 13
+= Livello 13
+
+Level 14
+= Livello 14
+
+Level 15
+= Livello 15
+
+Hummingbird assists
+= Aiuti del colibrì
+
+# Super Monkey Ball Banana Blitz HD (Switch)
+user_param from the game's save data. Bananas, open worlds and medals. Close the game first.
+= user_param dalla cartella dei salvataggi del gioco. Banane, mondi aperti e medaglie. Chiudi prima il gioco.
+
+Game screen: bananas, open worlds and medals
+= Schermata di gioco: banane, mondi aperti e medaglie
+
+user_param (title id 0100B2A00E1E0000)
+= user_param (ID titolo 0100B2A00E1E0000)
+
+Bananas
+= Banane
+
+Decathlons finished
+= Decathlon completati
+
+# Super Monkey Ball Banana Mania (Switch)
+user_param from the game's save data. The points spent in the Points Shop. Close the game first.
+= user_param dalla cartella dei salvataggi del gioco. I punti da spendere nel negozio punti. Chiudi prima il gioco.
+
+Game screen: the points spent in the Points Shop
+= Schermata di gioco: i punti da spendere nel negozio punti
+
+user_param (title id 010001701248C000)
+= user_param (ID titolo 010001701248C000)
+
+# Tony Hawk's Pro Skater 1 + 2 (Switch)
+AlcatrazSaveSlot from the game's save data. Skate shop money, career experience and every skater's stat points. Close the game first.
+= AlcatrazSaveSlot dalla cartella dei salvataggi del gioco. Soldi dello skate shop, esperienza carriera e punti statistica di ogni skater. Chiudi prima il gioco.
+
+Game screen: skate shop money, career experience and every skater's stat points
+= Schermata di gioco: soldi dello skate shop, esperienza carriera e punti statistica di ogni skater
+
+AlcatrazSaveSlot (title id 0100CC00102B4000)
+= AlcatrazSaveSlot (ID titolo 0100CC00102B4000)
+
+Career experience
+= Esperienza carriera
+
+# Travis Strikes Again: No More Heroes (Switch)
+MainSaveSlot from the game's save data. Money, experience, level, Azteca stones and UE tokens. Close the game first.
+= MainSaveSlot dalla cartella dei salvataggi del gioco. Soldi, esperienza, livello, pietre Azteca e gettoni UE. Chiudi prima il gioco.
+
+Game screen: money, experience, level, Azteca stones and UE tokens
+= Schermata di gioco: soldi, esperienza, livello, pietre Azteca e gettoni UE
+
+MainSaveSlot (title id 010011600C946000)
+= MainSaveSlot (ID titolo 010011600C946000)
+
+Azteca stones
+= Pietre Azteca
+
+UE tokens
+= Gettoni UE
+
+Death Balls
+= Death Balls
+
+Every stage finished
+= Tutti gli stage completati
+
+Best arcade score
+= Miglior punteggio arcade
+
+# Turnip Boy Commits Tax Evasion (Switch)
+save.tnp from the game's save data. Hearts and dungeon keys. Close the game first.
+= save.tnp dalla cartella dei salvataggi del gioco. Cuori e chiavi del dungeon. Chiudi prima il gioco.
+
+Game screen: hearts and dungeon keys
+= Schermata di gioco: cuori e chiavi del dungeon
+
+save.tnp (title id 01008DF012A7A000)
+= save.tnp (ID titolo 01008DF012A7A000)
+
+Dungeon keys
+= Chiavi del dungeon
+
+# Urban Trial Playground (Switch)
+PlayerProgress from the game's save data. The money for bikes, parts and outfits. Close the game first.
+= PlayerProgress dalla cartella dei salvataggi del gioco. I soldi per moto, pezzi e abiti. Chiudi prima il gioco.
+
+Game screen: the money for bikes, parts and outfits
+= Schermata di gioco: i soldi per moto, pezzi e abiti
+
+PlayerProgress (title id 01001B10068EC000)
+= PlayerProgress (ID titolo 01001B10068EC000)
+
+# Who Wants to Be a Millionaire? (Switch)
+save from the game's save data. Neurons, right answers and your best online score. Close the game first.
+= save dalla cartella dei salvataggi del gioco. Neuroni, risposte esatte e il miglior punteggio online. Chiudi prima il gioco.
+
+Game screen: neurons, right answers and your best online score
+= Schermata di gioco: neuroni, risposte esatte e il miglior punteggio online
+
+save (title id 010027F0128EA000)
+= save (ID titolo 010027F0128EA000)
+
+Neurons
+= Neuroni
+
+Right answers
+= Risposte esatte
+
+Best online score
+= Miglior punteggio online
+
+# Yu-Gi-Oh! Rush Duel: Dawn of the Battle Royale!! (Switch)
+GeneralSaveData.json from the game's save data. Money, wins and duel points. Close the game first.
+= GeneralSaveData.json dalla cartella dei salvataggi del gioco. Soldi, vittorie e punti duello. Chiudi prima il gioco.
+
+Game screen: money, wins and duel points
+= Schermata di gioco: soldi, vittorie e punti duello
+
+GeneralSaveData.json (title id 0100261015BE2000)
+= GeneralSaveData.json (ID titolo 0100261015BE2000)
+
+Duels
+= Duelli
+
+Local wins
+= Vittorie locali
+
+Solo duels
+= Duelli in solitaria
+
+# VVVVVV
+tsave.vvv from %USERPROFILE%\\Documents\\VVVVVV\\saves. Trinkets, deaths, flips and play time of the saved game. Close the game first.
+= tsave.vvv da %USERPROFILE%\\Documents\\VVVVVV\\saves. Ninnoli, morti, inversioni e tempo di gioco della partita salvata. Chiudi prima il gioco.
+
+Game screen: trinkets, deaths, flips and play time of the saved game
+= Schermata di gioco: ninnoli, morti, inversioni e tempo di gioco della partita salvata
+
+Flips
+= Inversioni

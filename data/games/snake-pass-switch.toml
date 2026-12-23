@@ -1,0 +1,58 @@
+name = "Snake Pass (Switch)"
+tab = "Levels"
+accent = [230, 140, 40]
+kind = "Unreal Engine save (SnakeSaveGame_C)"
+markers = ["/LevelsComplete", "/LevelsUnlocked", "/SnakeVisionUnlocked"]
+subtitle = '''SnakeSave1 from the game's save data. Open and finished levels and Snake Vision. Close the game first.'''
+
+[[sections]]
+title = "Unlocks"
+rows = [
+    ["Snake Vision", "/SnakeVisionUnlocked"],
+]
+
+[[sections]]
+title = "Finished levels"
+rows = [
+    ["Level 1", "/LevelsComplete/0"],
+    ["Level 2", "/LevelsComplete/1"],
+    ["Level 3", "/LevelsComplete/2"],
+    ["Level 4", "/LevelsComplete/3"],
+    ["Level 5", "/LevelsComplete/4"],
+    ["Level 6", "/LevelsComplete/5"],
+    ["Level 7", "/LevelsComplete/6"],
+    ["Level 8", "/LevelsComplete/7"],
+    ["Level 9", "/LevelsComplete/8"],
+    ["Level 10", "/LevelsComplete/9"],
+    ["Level 11", "/LevelsComplete/10"],
+    ["Level 12", "/LevelsComplete/11"],
+    ["Level 13", "/LevelsComplete/12"],
+    ["Level 14", "/LevelsComplete/13"],
+    ["Level 15", "/LevelsComplete/14"],
+]
+
+[[sections]]
+title = "Open levels"
+rows = [
+    ["Level 1", "/LevelsUnlocked/0"],
+    ["Level 2", "/LevelsUnlocked/1"],
+    ["Level 3", "/LevelsUnlocked/2"],
+    ["Level 4", "/LevelsUnlocked/3"],
+    ["Level 5", "/LevelsUnlocked/4"],
+    ["Level 6", "/LevelsUnlocked/5"],
+    ["Level 7", "/LevelsUnlocked/6"],
+    ["Level 8", "/LevelsUnlocked/7"],
+    ["Level 9", "/LevelsUnlocked/8"],
+    ["Level 10", "/LevelsUnlocked/9"],
+    ["Level 11", "/LevelsUnlocked/10"],
+    ["Level 12", "/LevelsUnlocked/11"],
+    ["Level 13", "/LevelsUnlocked/12"],
+    ["Level 14", "/LevelsUnlocked/13"],
+    ["Level 15", "/LevelsUnlocked/14"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Hummingbird assists", "/HummingBirdAssists"],
+]

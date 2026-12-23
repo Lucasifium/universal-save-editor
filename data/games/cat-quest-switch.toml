@@ -1,0 +1,35 @@
+name = "Cat Quest (Switch)"
+tab = "Hero"
+accent = [230, 160, 60]
+markers = ["/mainQuestIndex", "/equipmentObtained", "/skillsObtained", "/gold"]
+subtitle = '''save.dat from the game's save data. Gold, level, experience, health, mana, spells and gear levels. Close the game first.'''
+tiles = [
+    ["Gold", "/gold"],
+    ["Level", "/level"],
+    ["Experience", "/xp"],
+    ["Health", "/health"],
+    ["Mana", "/mana"],
+]
+
+[[tables]]
+title = "Spells"
+path = "/skillsObtained"
+name = ["/id"]
+cols = [["Level", "/level"]]
+names = [
+    ["flamepurr", "Flamepurr"],
+    ["lightnyan", "Lightnyan"],
+    ["freezepaw", "Freezepaw"],
+    ["astropaw", "Astropaw"],
+    ["healingpaw", "Healing Paw"],
+    ["cattrap", "Cattrap"],
+    ["forcepaw", "Force Paw"],
+]
+
+[[tables]]
+title = "Gear"
+path = "/equipmentObtained"
+cols = [["Level", "/level"]]
+names = [
+    ["#", "Gear {0}"],
+]

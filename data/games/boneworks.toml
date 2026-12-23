@@ -1,0 +1,28 @@
+name = "BONEWORKS"
+tab = "Ammunition"
+accent = [230, 160, 40]
+kind = ".NET BinaryFormatter (Dictionary)"
+markers = ["/scene_museum/lightCollected", "/scene_streets/heavyCollected"]
+subtitle = '''additional_resources<slot>.dat from %USERPROFILE%\AppData\LocalLow\Stress Level Zero\BONEWORKS. The light, medium and heavy ammunition you carry into each level. Close the game first.'''
+
+[[tables]]
+title = "Ammunition by level"
+path = ""
+cols = [["Light rounds", "/lightCollected"], ["Medium rounds", "/mediumCollected"], ["Heavy rounds", "/heavyCollected"]]
+only = ["scene_introStart", "scene_breakroom", "scene_museum", "scene_streets", "scene_runoff", "scene_sewerStation", "scene_warehouse", "scene_subwayStation", "scene_tower", "scene_towerBoss", "scene_dungeon", "scene_arena", "scene_throneRoom", "sandbox_museumBasement"]
+names = [
+    ["scene_introStart", "Prologue"],
+    ["scene_breakroom", "Breakroom"],
+    ["scene_museum", "Museum"],
+    ["scene_streets", "Streets"],
+    ["scene_runoff", "Runoff"],
+    ["scene_sewerStation", "Sewers"],
+    ["scene_warehouse", "Warehouse"],
+    ["scene_subwayStation", "Central Station"],
+    ["scene_tower", "Tower"],
+    ["scene_towerBoss", "Time Tower"],
+    ["scene_dungeon", "Dungeon"],
+    ["scene_arena", "Arena"],
+    ["scene_throneRoom", "Throne Room"],
+    ["sandbox_museumBasement", "Museum Basement"],
+]

@@ -1,0 +1,33 @@
+name = "Ratchet & Clank: Rift Apart"
+tab = "Extras"
+accent = [80, 140, 230]
+kind = "Insomniac Games save"
+markers = ["/Section 77f00be8/GoldWeaponsEnabled", "/General/CareerRaritanium"]
+subtitle = '''slot0-s.save from Documents\Ratchet & Clank - Rift Apart\<id>. Difficulty, challenge mode, the bolt multiplier and the extras such as infinite ammo and gold weapons. Close the game first.'''
+tiles = [
+    ["Bolts collected", "/General/CareerBolts"],
+    ["Bolts spent", "/General/SpentBolts"],
+    ["Raritanium collected", "/General/CareerRaritanium"],
+    ["Play time (s)", "/General/Playtime"],
+]
+
+[[sections]]
+title = "Game"
+rows = [
+    ["Difficulty", "/General/Difficulty"],
+    ["Bolt multiplier", "/General/BoltMultiplier"],
+    ["Challenge Mode available", "/General/IsChallengeModeAvailable"],
+    ["Challenge Mode", "/General/IsChallengeMode"],
+]
+
+[[sections]]
+title = "Extras"
+rows = [
+    ["Infinite health", "/Section 77f00be8/InfiniteHealthEnabled"],
+    ["Infinite ammo", "/Section 77f00be8/InfiniteAmmoEnabled"],
+    ["Gold weapons", "/Section 77f00be8/GoldWeaponsEnabled"],
+    ["Mirror mode", "/Section 77f00be8/MirrorModeEnabled"],
+    ["Home Run Hitter", "/Section 77f00be8/HomeRunHitterEnabled"],
+    ["RPG numbers", "/Section 77f00be8/RPGEnabled"],
+    ["Confetti headshots", "/Section 77f00be8/ConfettiHeadshotEnabled"],
+]

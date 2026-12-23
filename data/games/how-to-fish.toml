@@ -1,0 +1,35 @@
+name = "How to Fish"
+tab = "Boat"
+accent = [60, 140, 200]
+markers = ["/MaxIsland", "/UnlockedBoatRadar", "/Players"]
+subtitle = '''<name>.txt from %USERPROFILE%\AppData\LocalLow\Dazed Games\How to Fish\Saves. Money, islands, the boat and its radar, and each player's health and hunger. Close the game first.'''
+tiles = [
+    ["Money", "/Money"],
+    ["Islands reached", "/MaxIsland"],
+    ["Difficulty", "/Difficulty"],
+]
+
+[[sections]]
+title = "Unlocks"
+rows = [
+    ["Boat", "/UnlockedBoat"],
+    ["Boat radar", "/UnlockedBoatRadar"],
+    ["Grill", "/UnlockedGrill"],
+    ["Boat engine", "/MotorIndex"],
+    ["Boat paint", "/BoatSkin"],
+]
+
+[[sections]]
+title = "Story"
+rows = [
+    ["Final boss defeated", "/FinalBossKilled"],
+    ["Game finished", "/HasFinishedGame"],
+]
+
+[[tables]]
+title = "Players"
+path = "/Players"
+cols = [["Health", "/Health"], ["Fullness", "/Fullness"]]
+names = [
+    ["#", "Player {0}"],
+]

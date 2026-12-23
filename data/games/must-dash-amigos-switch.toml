@@ -1,0 +1,50 @@
+name = "Must Dash Amigos (Switch)"
+tab = "Garage"
+accent = [240, 170, 50]
+kind = ".NET BinaryFormatter (PlayerStoredData)"
+markers = ["/playerCurrency", "/pedroSkinsStatus"]
+subtitle = '''mda from the game's save data. Money and unlocked outfits. Close the game first.'''
+tiles = [
+    ["Money", "/playerCurrency"],
+    ["Golden outfits", "/hasGoldOutfits"],
+]
+
+[[sections]]
+title = "Pedro's outfits"
+rows = [
+    ["Outfit 1", "/pedroSkinsStatus/0"],
+    ["Outfit 2", "/pedroSkinsStatus/1"],
+    ["Outfit 3", "/pedroSkinsStatus/2"],
+    ["Outfit 4", "/pedroSkinsStatus/3"],
+    ["Outfit 5", "/pedroSkinsStatus/4"],
+]
+
+[[sections]]
+title = "Chomp's outfits"
+rows = [
+    ["Outfit 1", "/chompSkinsStatus/0"],
+    ["Outfit 2", "/chompSkinsStatus/1"],
+    ["Outfit 3", "/chompSkinsStatus/2"],
+    ["Outfit 4", "/chompSkinsStatus/3"],
+    ["Outfit 5", "/chompSkinsStatus/4"],
+]
+
+[[sections]]
+title = "Maria's outfits"
+rows = [
+    ["Outfit 1", "/mariaSkinsStatus/0"],
+    ["Outfit 2", "/mariaSkinsStatus/1"],
+    ["Outfit 3", "/mariaSkinsStatus/2"],
+    ["Outfit 4", "/mariaSkinsStatus/3"],
+    ["Outfit 5", "/mariaSkinsStatus/4"],
+]
+
+[[sections]]
+title = "Lelei's outfits"
+rows = [
+    ["Outfit 1", "/leleiSkinsStatus/0"],
+    ["Outfit 2", "/leleiSkinsStatus/1"],
+    ["Outfit 3", "/leleiSkinsStatus/2"],
+    ["Outfit 4", "/leleiSkinsStatus/3"],
+    ["Outfit 5", "/leleiSkinsStatus/4"],
+]
