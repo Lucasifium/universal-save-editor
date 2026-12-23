@@ -299,7 +299,7 @@ pub fn encode(plain: &[u8]) -> Vec<u8> {
 fn crafting(p: &[u8]) -> Option<(usize, usize)> {
     let mut found = None;
     let mut from = 0;
-    while let Some(k) = p[from..].windows(CRAFT.len()).position(|w| w == CRAFT) {
+    while let Some(k) = crate::fmt::find_bytes(&p[from..], CRAFT) {
         let at = from + k;
         from = at + 1;
         let mut q = at + CRAFT.len();
@@ -325,7 +325,7 @@ fn crafting(p: &[u8]) -> Option<(usize, usize)> {
 
 /// The map name stored near the top of the state.
 fn map_name(p: &[u8]) -> Option<String> {
-    let at = p.windows(9).position(|w| w == b"campaign/")?;
+    let at = crate::fmt::find_bytes(p, b"campaign/")?;
     let len = u32::from_le_bytes(p.get(at - 4..at)?.try_into().ok()?) as usize;
     let s = p.get(at..at + len)?;
     Some(String::from_utf8_lossy(s).into_owned())
@@ -354,7 +354,7 @@ const ITEMS: [(u32, &str); 9] = [
 fn inventory(p: &[u8]) -> Vec<(&'static str, usize, u32)> {
     let u32_at = |i: usize| p.get(i..i + 4).map(|b| u32::from_le_bytes(b.try_into().unwrap()));
     let mut from = 0;
-    while let Some(k) = p[from..].windows(INV.len()).position(|w| w == INV) {
+    while let Some(k) = crate::fmt::find_bytes(&p[from..], INV) {
         let at = from + k;
         from = at + 1;
         let (Some(n), st) = (u32_at(at + 17), at + 21) else { break };

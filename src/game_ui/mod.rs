@@ -2308,7 +2308,6 @@ mod tests {
 
     #[test]
     fn quick_actions_register_and_report_clicks() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         let ctx = egui::Context::default();
         crate::theme::install_fonts(&ctx);
@@ -2504,7 +2503,6 @@ pub(super) fn fit_rows(ui: &mut Ui, cx: &mut GameCtx, id: impl std::hash::Hash +
 mod hero_subtitle_tests {
     #[test]
     fn hours_played_leaves_when_a_tile_shows_play_time() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         let dot = "  \u{00B7}  ";
         assert_eq!(super::without_hours_played(&format!("Classic character{dot}5.9 hours played")), "Classic character");

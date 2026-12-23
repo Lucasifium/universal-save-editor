@@ -106,7 +106,7 @@ fn with_level(head: &[u8], data: &[u8]) -> Option<Vec<u8>> {
     let end = screen[SCREEN_TEXT..].iter().position(|&b| b == 0).map_or(screen.len(), |n| SCREEN_TEXT + n);
     let mut text = screen[SCREEN_TEXT..end].to_vec();
     let was = format!("PLV:{old} ").into_bytes();
-    if let Some(at) = text.windows(was.len()).position(|w| w == was) {
+    if let Some(at) = crate::fmt::find_bytes(&text, &was) {
         text.splice(at..at + was.len(), format!("PLV:{level} ").into_bytes());
         // One byte stays free for the end of the text.
         if SCREEN_TEXT + text.len() < screen.len() {

@@ -127,7 +127,7 @@ pub(super) fn add(b: &mut Builder, root: Elem, raw: &[u8], map: &mut Map<String,
         };
         slots.push(Slot { span: (e.tag_start(), e.tag_end()), used, indent: line_indent(raw, e.tag_start()) });
     }
-    let nl = if raw.windows(2).any(|w| w == b"\r\n") { "\r\n" } else { "\n" };
+    let nl = if crate::fmt::find_bytes(raw, b"\r\n").is_some() { "\r\n" } else { "\n" };
     let outer = line_indent(raw, list.tag_start()).unwrap_or_default();
     let unit = slots.first().and_then(|s| s.indent.as_ref()?.strip_prefix(outer.as_str())).unwrap_or("  ").to_string();
     let mut rows = Map::new();

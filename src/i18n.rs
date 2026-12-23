@@ -13,7 +13,6 @@
 //! time it is used.
 
 use std::collections::HashMap;
-use std::sync::atomic::{AtomicUsize, Ordering};
 use std::sync::OnceLock;
 
 pub mod pack;
@@ -71,11 +70,31 @@ pub const LANGS: &[Lang] = &[
     lang!("ru", "Русский", false),
 ];
 
-/// Tests that switch the language take this, so they don't run into each other.
-#[cfg(test)]
-pub static LANG_TEST_LOCK: std::sync::Mutex<()> = std::sync::Mutex::new(());
+/// The language in use, as an index in `LANGS`.
+#[cfg(not(test))]
+mod chosen {
+    use std::sync::atomic::{AtomicUsize, Ordering};
+    static CURRENT: AtomicUsize = AtomicUsize::new(0);
+    pub fn get() -> usize {
+        CURRENT.load(Ordering::Relaxed)
+    }
+    pub fn set(i: usize) {
+        CURRENT.store(i, Ordering::Relaxed);
+    }
+}
 
-static CURRENT: AtomicUsize = AtomicUsize::new(0);
+/// Every test runs on its own thread and has its own language there, so tests that switch it
+/// don't have to wait for each other.
+#[cfg(test)]
+mod chosen {
+    thread_local!(static CURRENT: std::cell::Cell<usize> = const { std::cell::Cell::new(0) });
+    pub fn get() -> usize {
+        CURRENT.get()
+    }
+    pub fn set(i: usize) {
+        CURRENT.set(i);
+    }
+}
 
 /// The translations of language `i` by text id, unpacked the first time that language is used
 /// (only the language in use, not all of them).
@@ -101,19 +120,19 @@ pub fn parse(text: &'static str) -> Vec<(String, &'static str)> {
 
 /// The language in use.
 pub fn current() -> &'static Lang {
-    &LANGS[CURRENT.load(Ordering::Relaxed).min(LANGS.len() - 1)]
+    &LANGS[chosen::get().min(LANGS.len() - 1)]
 }
 
 /// Index of the language in use in `LANGS`.
 pub fn current_index() -> usize {
-    CURRENT.load(Ordering::Relaxed).min(LANGS.len() - 1)
+    chosen::get().min(LANGS.len() - 1)
 }
 
 /// Picks the language by code (`None`: the system's language, when there is a catalog for it).
 pub fn set(code: Option<&str>) {
     let want = code.map(str::to_string).or_else(system_language);
     let i = want.as_deref().and_then(find).unwrap_or(0);
-    CURRENT.store(i, Ordering::Relaxed);
+    chosen::set(i);
 }
 
 /// The catalog matching a locale such as "de-AT", "pt_BR.UTF-8" or "zh-Hans-CN".
@@ -140,7 +159,7 @@ fn system_language() -> Option<String> {
 /// `tr` for text that is not a literal (the texts of the data-driven game screens): translated
 /// when the catalog has it, as written otherwise.
 pub fn tr_any(s: &str) -> &str {
-    let i = CURRENT.load(Ordering::Relaxed);
+    let i = chosen::get();
     if i == 0 {
         return s;
     }
@@ -154,7 +173,7 @@ pub const fn tx(s: &'static str) -> &'static str {
 
 /// `s` in the language in use.
 pub fn tr(s: &'static str) -> &'static str {
-    let i = CURRENT.load(Ordering::Relaxed);
+    let i = chosen::get();
     if i == 0 {
         return s;
     }

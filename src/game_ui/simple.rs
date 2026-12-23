@@ -1449,7 +1449,6 @@ pub(crate) mod tests {
     #[test]
     fn thymesia_items_fit_at_phone_width() {
         // The language is shared by every test: another test's language would change the text widths.
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         let i = all().iter().position(|s| s.name == "Thymesia").unwrap();
         let s = &all()[i];
@@ -1558,7 +1557,6 @@ pub(crate) mod tests {
     #[test]
     fn resident_evil_tables_leave_out_empty_slots() {
         // Titles are translated, so no other test may have switched the language meanwhile.
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         for game in ["Resident Evil 2 (2019)", "Resident Evil 3 (2020)"] {
             let i = all().iter().position(|s| s.name == game).unwrap();
@@ -1652,7 +1650,6 @@ pub(crate) mod tests {
     /// side of its box where the English fits (checked at a desktop and a phone width).
     #[test]
     fn translated_screens_fit() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         // "<text> spans A..B but is clipped to C..D": text that starts in the last 120 px of its area.
         let scrolled_out = |t: &str| -> bool {
             let nums: Vec<f32> = t.rsplit("spans ").next().unwrap_or("").split(|c: char| !(c.is_ascii_digit() || c == '-')).filter_map(|x| x.parse().ok()).collect();

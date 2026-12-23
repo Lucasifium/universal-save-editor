@@ -37,7 +37,7 @@ pub fn open(data: &[u8]) -> Option<Vec<u8>> {
     let mut plain = Vec::new();
     flate2::read::GzDecoder::new(packed.as_slice()).read_to_end(&mut plain).ok()?;
     let head = &plain[..plain.len().min(200)];
-    (head.windows(6).any(|w| w == b"<plist") && looks(std::str::from_utf8(&plain).ok()?)).then_some(plain)
+    (crate::fmt::find_bytes(head, b"<plist").is_some() && looks(std::str::from_utf8(&plain).ok()?)).then_some(plain)
 }
 
 /// Pack edited plist text the way the game writes it. `original` is the file it came from:

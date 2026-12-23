@@ -531,7 +531,7 @@ pub(crate) mod tests {
     #[test]
     fn a_bag_the_game_does_not_have_turns_the_additions_off() {
         let raw = sample();
-        let at = raw.windows(7).position(|w| w == b"foodBag").unwrap();
+        let at = crate::fmt::find_bytes(&raw, b"foodBag").unwrap();
         let mut modded = raw.clone();
         modded[at..at + 7].copy_from_slice(b"farmBag");
         let mut doc = parse(&modded).unwrap();

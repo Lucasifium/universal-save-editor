@@ -388,7 +388,7 @@ fn stats(d: &[u8], gold: i64) -> Option<Vec<u8>> {
         found?
     } else {
         let words = b"<GoldAmount>";
-        let start = text.windows(words.len()).position(|w| w == words)? + words.len();
+        let start = crate::fmt::find_bytes(&text, words)? + words.len();
         start..start + text[start..].iter().position(|b| !b.is_ascii_digit())?
     };
     text.splice(at, gold.to_string().into_bytes());

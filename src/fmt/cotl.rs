@@ -828,7 +828,7 @@ pub(crate) mod tests {
                 let mut items = Vec::new();
                 blank.put(&mut items, &Ty::List(Box::new(Ty::Record(schema().iter().position(|r| r.name == "InventoryItem").unwrap()))), &t.view["items"], None).unwrap();
                 let plain = t.to_bytes().unwrap();
-                assert!(plain.windows(items.len()).any(|w| w == items), "items written afresh match the game's own bytes");
+                assert!(crate::fmt::find_bytes(&plain, &items).is_some(), "items written afresh match the game's own bytes");
                 // An edited copy, for reading with another program.
                 if let Ok(out) = std::env::var("COTL_OUT") {
                     let mut e = (**t).clone();

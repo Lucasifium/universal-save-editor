@@ -1329,7 +1329,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         level_note = true;
     }
     // Enderal runs on Skyrim and writes the same saves; its own master file is in the plugin list.
-    let enderal = c.game == Game::Skyrim && body.get(..body.len().min(64 * 1024)).is_some_and(|b| b.windows(8).any(|w| w == b"Enderal "));
+    let enderal = c.game == Game::Skyrim && body.get(..body.len().min(64 * 1024)).is_some_and(|b| crate::fmt::find_bytes(b, b"Enderal ").is_some());
     // The player's items: only when the whole list reads cleanly. Enderal's character
     // starts with a different kit, which isn't known, so its counts can't be worked out.
     let mut items = Map::new();

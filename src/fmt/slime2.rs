@@ -1141,7 +1141,7 @@ pub(crate) mod tests {
     #[test]
     fn a_length_written_the_long_way_is_refused() {
         let raw = sample(11);
-        let at = raw.windows(6).position(|w| w == b"\x05SRSED").unwrap();
+        let at = crate::fmt::find_bytes(&raw, b"\x05SRSED").unwrap();
         let long = [&raw[..at], b"\x85\x00", &raw[at + 1..]].concat();
         if let Some(mut doc) = parse(&long) {
             let _ = doc.set("/Pack/0/Item", json!("Empty slot"));

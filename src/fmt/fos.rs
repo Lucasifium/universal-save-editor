@@ -905,7 +905,7 @@ pub(crate) mod tests {
         doc.set("/Character/Karma", Value::from(-40)).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
-        assert!(out.windows(name.len()).any(|w| w == name) && out.windows(place.len()).any(|w| w == place));
+        assert!(crate::fmt::find_bytes(&out, &name).is_some() && crate::fmt::find_bytes(&out, &place).is_some());
     }
 
     #[test]

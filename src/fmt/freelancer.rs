@@ -64,7 +64,7 @@ fn plain(d: &[u8]) -> Option<(Vec<u8>, bool)> {
     };
     let start = text.trim_ascii_start();
     let head = &start[..start.len().min(4096)];
-    let has = |what: &[u8]| head.windows(what.len()).any(|w| w == what);
+    let has = |what: &[u8]| crate::fmt::find_bytes(head, what).is_some();
     (start.starts_with(b"[Player]") && has(b"_grp") && has(b"house")).then_some((text, mixed))
 }
 

@@ -32,7 +32,7 @@ pub(super) fn u32le(d: &[u8], at: usize) -> Option<u32> {
 }
 
 pub(super) fn find(d: &[u8], pat: &[u8]) -> Option<usize> {
-    d.windows(pat.len()).position(|w| w == pat)
+    crate::fmt::find_bytes(d, pat)
 }
 
 fn items() -> &'static Vec<([u8; 16], String)> {

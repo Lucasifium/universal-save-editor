@@ -42,7 +42,7 @@ fn id_value(id: &str) -> Option<u64> {
 }
 fn find(d: &[u8], pat: &[u8], from: usize, to: usize) -> Option<usize> {
     let to = to.min(d.len());
-    (from < to).then(|| d[from..to].windows(pat.len()).position(|w| w == pat).map(|i| i + from)).flatten()
+    (from < to).then(|| crate::fmt::find_bytes(&d[from..to], pat).map(|i| i + from)).flatten()
 }
 fn unhex(s: &str) -> Vec<u8> {
     (0..s.len() / 2).filter_map(|i| u8::from_str_radix(&s[2 * i..2 * i + 2], 16).ok()).collect()

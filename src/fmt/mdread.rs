@@ -163,7 +163,7 @@ fn clock(seconds: i64) -> String {
 /// Each tag is the game's own name of a value.
 fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     let bad = || String::from("the save can't be read back");
-    let mut put = |d: &mut Vec<u8>, name: &str, v: f32| -> Result<(), String> {
+    let put = |d: &mut Vec<u8>, name: &str, v: f32| -> Result<(), String> {
         let s = section(d, ITEMS).ok_or_else(bad)?;
         if let Some(old) = s.get(name) {
             let at = old.at.clone();

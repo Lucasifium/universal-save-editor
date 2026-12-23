@@ -96,13 +96,13 @@ fn fix_checksums(old: &[u8], new: &HashMap<&str, Vec<u8>>) -> Vec<u8> {
     const SEP: &[u8] = b"\n===========\n";
     let mut records: Vec<Vec<u8>> = vec![];
     let mut rest = old;
-    while let Some(i) = rest.windows(SEP.len()).position(|w| w == SEP) {
+    while let Some(i) = crate::fmt::find_bytes(rest, SEP) {
         records.push(rest[..i].to_vec());
         rest = &rest[i + SEP.len()..];
     }
     records.push(rest.to_vec());
     for rec in &mut records {
-        let Some(e) = rec.windows(2).position(|w| w == b": ") else { continue };
+        let Some(e) = crate::fmt::find_bytes(rec, b": ") else { continue };
         let Ok(name) = std::str::from_utf8(&rec[..e]) else { continue };
         if let Some(b) = new.get(name) {
             *rec = [&rec[..e + 2], &digest_text(b)[..]].concat();
