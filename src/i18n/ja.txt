@@ -64495,3 +64495,114 @@ Sanity upgrades
 
 Dark Shrine weapons
 = 闇の社の武器
+
+*.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious の *.savegame。所持金、体力、アーマー、クラフト素材、バッグの中と武器の中の弾薬。先にゲームを終了してください。
+
+Game screen: cash, health, armor, crafting materials, and the ammo in your bag and in your weapons
+= ゲーム画面: 所持金、体力、アーマー、クラフト素材、バッグの中と武器の中の弾薬
+
+PopSaveGame*.AlkSave from Documents\My Games\Prince Of Persia The Lost Crown\Saves. Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades. Close the game first.
+= Documents\My Games\Prince Of Persia The Lost Crown\Saves の PopSaveGame*.AlkSave。時の結晶、クセルクセスのコイン、矢、回復薬、護符の枠、強化。先にゲームを終了してください。
+
+Game screen: Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades
+= ゲーム画面: 時の結晶、クセルクセスのコイン、矢、回復薬、護符の枠、強化
+
+AutoSave.sav from Documents\We Happy Few\SaveGames\<slot>. The amount and condition of everything you carry or keep in the stash, and the skills you have learned. Close the game first.
+= Documents\We Happy Few\SaveGames\<slot> の AutoSave.sav。持ち物と保管庫にあるすべての物の数と状態、習得したスキル。先にゲームを終了してください。
+
+Game screen: the amount and condition of everything you carry or keep in the stash, and the skills you have learned
+= ゲーム画面: 持ち物と保管庫にあるすべての物の数と状態、習得したスキル
+
+Rounds loaded, primary weapon
+= 装填済みの弾、メイン武器
+
+Condition, primary weapon
+= 状態、メイン武器
+
+Rounds loaded, sidearm
+= 装填済みの弾、サイドアーム
+
+Condition, sidearm
+= 状態、サイドアーム
+
+Sargon
+= サルゴン
+
+Time Crystals
+= 時の結晶
+
+Xerxes Coins
+= クセルクセスのコイン
+
+Azure Damascus Ingots
+= 紺碧のダマスカス鋼
+
+Soma Tree Petals
+= ソーマの樹の花びら
+
+Sword upgrades
+= 剣の強化
+
+Bow upgrades
+= 弓の強化
+
+Quiver upgrades
+= 矢筒の強化
+
+Healing potion upgrades
+= 回復薬の強化
+
+Healing effect upgrades
+= 回復効果の強化
+
+Amulet slots
+= 護符の枠
+
+Holster
+= ホルスター
+
+Pneumatic Stash
+= 気送管の保管庫
+
+*MuseDashSaves.sav from %LOCALAPPDATA%\Steam\MuseDash. Experience and the pieces won for every character and elfin. Close the game first.
+= %LOCALAPPDATA%\Steam\MuseDash の *MuseDashSaves.sav。経験値と、各キャラクターとエルフィンのために獲得した欠片。先にゲームを終了してください。
+
+Game screen: experience and the pieces won for every character and elfin
+= ゲーム画面: 経験値と、各キャラクターとエルフィンのために獲得した欠片
+
+Elfins
+= エルフィン
+
+saveFile*.uberstate from %LOCALAPPDATA%\Ori and the Will of The Wisps. Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards. Close the game first.
+= %LOCALAPPDATA%\Ori and the Will of The Wisps の saveFile*.uberstate。スピリットライト、ゴーレク鉱石、キーストーン、体力、エネルギー、難易度、能力、スピリットの欠片。先にゲームを終了してください。
+
+Game screen: Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards
+= ゲーム画面: スピリットライト、ゴーレク鉱石、キーストーン、体力、エネルギー、難易度、能力、スピリットの欠片
+
+Spirit Light
+= スピリットライト
+
+Gorlek Ore
+= ゴーレク鉱石
+
+Shard slots
+= 欠片の枠
+
+DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id> の DATA。各戦士の活力、筋力、速さ、投げダメージ。先にゲームを終了してください。
+
+Game screen: vigour, strength, speed and throwing damage of every warrior
+= ゲーム画面: 各戦士の活力、筋力、速さ、投げダメージ
+
+Warriors
+= 戦士
+
+Vigour
+= 活力
+
+Throw damage
+= 投げダメージ
+
+%LOCALAPPDATA%\Ori and the Will of The Wisps
+= %LOCALAPPDATA%\Ori and the Will of The Wisps

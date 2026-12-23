@@ -64564,3 +64564,114 @@ Sanity upgrades
 
 Dark Shrine weapons
 = 暗之神社武器
+
+*.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious 中的 *.savegame。现金、生命值、护甲、制作材料，以及背包和武器中的弹药。请先关闭游戏。
+
+Game screen: cash, health, armor, crafting materials, and the ammo in your bag and in your weapons
+= 游戏界面：现金、生命值、护甲、制作材料，以及背包和武器中的弹药
+
+PopSaveGame*.AlkSave from Documents\My Games\Prince Of Persia The Lost Crown\Saves. Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades. Close the game first.
+= Documents\My Games\Prince Of Persia The Lost Crown\Saves 中的 PopSaveGame*.AlkSave。时间水晶、薛西斯硬币、箭矢、治疗药水、护符栏位和升级。请先关闭游戏。
+
+Game screen: Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades
+= 游戏界面：时间水晶、薛西斯硬币、箭矢、治疗药水、护符栏位和升级
+
+AutoSave.sav from Documents\We Happy Few\SaveGames\<slot>. The amount and condition of everything you carry or keep in the stash, and the skills you have learned. Close the game first.
+= Documents\We Happy Few\SaveGames\<slot> 中的 AutoSave.sav。你携带或存放在储物处的所有物品的数量和状态，以及已学会的技能。请先关闭游戏。
+
+Game screen: the amount and condition of everything you carry or keep in the stash, and the skills you have learned
+= 游戏界面：你携带或存放在储物处的所有物品的数量和状态，以及已学会的技能
+
+Rounds loaded, primary weapon
+= 已装填子弹，主武器
+
+Condition, primary weapon
+= 状态，主武器
+
+Rounds loaded, sidearm
+= 已装填子弹，副武器
+
+Condition, sidearm
+= 状态，副武器
+
+Sargon
+= 萨尔贡
+
+Time Crystals
+= 时间水晶
+
+Xerxes Coins
+= 薛西斯硬币
+
+Azure Damascus Ingots
+= 蔚蓝大马士革钢锭
+
+Soma Tree Petals
+= 苏摩树花瓣
+
+Sword upgrades
+= 剑升级
+
+Bow upgrades
+= 弓升级
+
+Quiver upgrades
+= 箭袋升级
+
+Healing potion upgrades
+= 治疗药水升级
+
+Healing effect upgrades
+= 治疗效果升级
+
+Amulet slots
+= 护符栏位
+
+Holster
+= 枪套
+
+Pneumatic Stash
+= 气动储物处
+
+*MuseDashSaves.sav from %LOCALAPPDATA%\Steam\MuseDash. Experience and the pieces won for every character and elfin. Close the game first.
+= %LOCALAPPDATA%\Steam\MuseDash 中的 *MuseDashSaves.sav。经验值，以及每个角色和精灵已获得的碎片。请先关闭游戏。
+
+Game screen: experience and the pieces won for every character and elfin
+= 游戏界面：经验值，以及每个角色和精灵已获得的碎片
+
+Elfins
+= 精灵
+
+saveFile*.uberstate from %LOCALAPPDATA%\Ori and the Will of The Wisps. Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards. Close the game first.
+= %LOCALAPPDATA%\Ori and the Will of The Wisps 中的 saveFile*.uberstate。精神之光、戈列克矿石、钥匙石、生命值、能量、难度、能力和精神碎片。请先关闭游戏。
+
+Game screen: Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards
+= 游戏界面：精神之光、戈列克矿石、钥匙石、生命值、能量、难度、能力和精神碎片
+
+Spirit Light
+= 精神之光
+
+Gorlek Ore
+= 戈列克矿石
+
+Shard slots
+= 碎片栏位
+
+DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id> 中的 DATA。每名战士的活力、力量、速度和投掷伤害。请先关闭游戏。
+
+Game screen: vigour, strength, speed and throwing damage of every warrior
+= 游戏界面：每名战士的活力、力量、速度和投掷伤害
+
+Warriors
+= 战士
+
+Vigour
+= 活力
+
+Throw damage
+= 投掷伤害
+
+%LOCALAPPDATA%\Ori and the Will of The Wisps
+= %LOCALAPPDATA%\Ori and the Will of The Wisps
