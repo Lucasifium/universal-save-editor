@@ -177,7 +177,7 @@ impl<'a> R<'a> {
 
     fn event(&mut self) -> Res<()> {
         self.take(4 * 4 + 1 + 4)?;
-        self.long()?;
+        self.short()?;
         self.take(4 * 2 + 2)?;
         for _ in 0..2 {
             self.take(6)?;
@@ -304,9 +304,7 @@ impl<'a> R<'a> {
             return Ok(());
         }
         for _ in 0..n {
-            let n = self.count()?;
-            self.words(n)?;
-            for _ in 0..n {
+            for _ in 0..self.count()? {
                 let n = self.u8()?;
                 self.words(n.into())?;
             }
@@ -366,6 +364,9 @@ impl<'a> R<'a> {
                 if self.v >= from {
                     self.take(bytes)?;
                 }
+            }
+            if self.v == 0x80 {
+                self.take(8)?;
             }
             if self.v >= 0x89 {
                 for _ in 0..self.count()? {
@@ -450,41 +451,44 @@ fn names(raw: &[u8], enc: &'static Encoding) -> Res<Vec<Names>> {
     Ok(out)
 }
 
+/// Whether a save that isn't scrambled (any more) has its marks, a short name and the right sum.
+fn sealed(d: &[u8]) -> bool {
+    d[HEADER] == MARK && d.last() == Some(&MARK) && d[HEADER + 2] < 4 && d[2] == checksum(d)
+}
+
 pub fn looks(d: &[u8]) -> bool {
-    // The name's length, a version and the closing byte, plain or scrambled.
     if d.len() < HEADER + 16 {
         return false;
     }
-    let ok = |d: &[u8]| d[HEADER] == MARK && d.last() == Some(&MARK) && d[HEADER + 2] < 4 && d[2] == checksum(d);
-    ok(d) || {
+    sealed(d) || {
         // Only the start is needed to turn nearly every other file away.
         let mut head = d[..HEADER + 3].to_vec();
         scramble(&mut head);
         head[HEADER] == MARK && head[HEADER + 2] < 4 && {
             let mut all = d.to_vec();
             scramble(&mut all);
-            ok(&all)
+            sealed(&all)
         }
     }
 }
 
-/// The save's values, to look at. `path`: where the save is, to find the game's names beside it.
+/// The save's values. `path`: where the save is, to find the game's names beside it.
 pub fn parse(d: &[u8], path: Option<&Path>) -> Res<TreeDoc> {
-    let mut doc = editable(d, path)?;
-    doc.editable = HashMap::new().into();
-    Ok(doc)
-}
-
-/// The same with its values open to changes.
-fn editable(d: &[u8], path: Option<&Path>) -> Res<TreeDoc> {
     if !looks(d) {
         return Err("not a WOLF RPG Editor save".into());
     }
     let mut plain = d.to_vec();
-    let scrambled = d[HEADER] != MARK || d[2] != checksum(d);
-    if scrambled {
-        scramble(&mut plain);
+    if sealed(d) {
+        // A scrambled save can have the marks and the sum of a plain one by chance.
+        if let Ok(doc) = read(plain.clone(), false, path) {
+            return Ok(doc);
+        }
     }
+    scramble(&mut plain);
+    read(plain, true, path)
+}
+
+fn read(plain: Vec<u8>, scrambled: bool, path: Option<&Path>) -> Res<TreeDoc> {
     let enc = if plain[6] == 0x55 { encoding_rs::UTF_8 } else { encoding_rs::SHIFT_JIS };
     let names = path
         .and_then(|p| std::fs::read(p.parent()?.parent()?.join("Data").join("BasicData").join("CDataBase.project")).ok())
@@ -600,7 +604,7 @@ pub(crate) mod tests {
 
     /// A made-up save of an early version, with one kind of data: two heroes.
     pub(crate) fn sample(scrambled: bool) -> Vec<u8> {
-        let event = [vec![0; 21], n(0), vec![0; 10], vec![0; 6], n(0), vec![0; 6], n(0), vec![0; 15], n(0)].concat();
+        let event = [vec![0; 21], b"\x02\0x\0".to_vec(), vec![0; 10], vec![0; 6], n(0), vec![0; 6], n(0), vec![0; 15], n(0)].concat();
         let hero = |hp: u32, name: &[u8]| [n(hp), n(10), long(name)].concat();
         let mut out = [
             vec![5, 0, 0, 77, 0, 0, 0x55, 0, 0, 130, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, MARK],
@@ -608,7 +612,7 @@ pub(crate) mod tests {
             90u16.to_le_bytes().to_vec(),
             [vec![0; 12], n(0).repeat(8), n(1), vec![0], n(0), n(3), n(1), n(2), n(u32::MAX)].concat(),
             vec![0; 2 + 19 * 4 + 6 + 4 + 6 + 9 * 4 + 1 + 2 + 2 * 4 + 4 * 2 + 3 * 4 + 1 + 8],
-            [n(0), n(u32::MAX)].concat(),
+            [n(0), n(1), n(2), vec![1], n(9), vec![0], n(0), n(0), n(0), n(0)].concat(),
             [event, n(0), vec![0; 2], n(0)].concat(),
             vec![0; 2],
             [vec![0], n(1), n(u32::MAX), n(3), n(1000), n(2000), n(1001), n(2)].concat(),
@@ -627,9 +631,14 @@ pub(crate) mod tests {
     fn saves_edit_plain_and_scrambled() {
         for scrambled in [false, true] {
             let raw = sample(scrambled);
-            assert!(parse(&raw, None).unwrap().editable.is_empty());
-            let mut doc = editable(&raw, None).unwrap();
+            let mut doc = parse(&raw, None).unwrap();
             assert_eq!(doc.to_bytes().unwrap(), raw);
+            // Every sum opens, also one that the scrambled bytes happen to add up to.
+            for n in 0..600 {
+                let mut doc = parse(&raw, None).unwrap();
+                doc.set("/Variables/0", json!(n)).unwrap();
+                assert_eq!(parse(&doc.to_bytes().unwrap(), None).unwrap().view, doc.view);
+            }
             assert_eq!(*doc.view, json!({"Game": "Game", "Database": {"Type 0": {"Entry 0": {"Field 0": 50, "Field 1": "Mira", "Field 2": 10}, "Entry 1": {"Field 0": 70, "Field 1": "", "Field 2": 10}}}, "Variables": [1, 2, -1]}));
             doc.set("/Database/Type 0/Entry 0/Field 0", json!(9999)).unwrap();
             doc.set("/Database/Type 0/Entry 0/Field 1", json!("A longer name")).unwrap();
@@ -641,6 +650,21 @@ pub(crate) mod tests {
             for n in 0..raw.len() {
                 let _ = parse(&raw[..n], None);
             }
+        }
+    }
+
+    #[test]
+    #[ignore]
+    fn real_saves() {
+        for p in std::env::var("SAVE_EDITOR_WOLF").unwrap().split(':') {
+            let raw = std::fs::read(p).unwrap();
+            let mut doc = parse(&raw, Some(Path::new(p))).unwrap();
+            assert_eq!(doc.to_bytes().unwrap(), raw);
+            let at = "/Database/Type 0/Entry 0/Field 0";
+            doc.set(at, json!(77)).unwrap();
+            let out = doc.to_bytes().unwrap();
+            assert_eq!(parse(&out, None).unwrap().view.pointer(at), Some(&json!(77)));
+            println!("{p}: {} values", doc.editable.len());
         }
     }
 
@@ -660,5 +684,11 @@ pub(crate) mod tests {
             assert_eq!(doc.view["Database"], json!({"Party": {"Hero": {"HP": 50, "Name": "Mira", "HP (2)": 10}, "Entry 1": {"HP": 70, "Name": "", "HP (2)": 10}}}));
         }
         let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(true), 30);
     }
 }
