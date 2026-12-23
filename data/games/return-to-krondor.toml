@@ -1,0 +1,23 @@
+name = "Return to Krondor"
+tab = "Party"
+accent = [140, 110, 70]
+kind = "Return to Krondor save"
+markers = ["/Party/James/Experience"]
+subtitle = '''.rtk files from the Books folder in the game's folder. Each party member's level, experience, advancement points, health and spell points, and the items they carry. Close the game first.'''
+
+[[tables]]
+title = "Party"
+path = "/Party"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Advancement points", "/Advancement points"],
+    ["Health", "/Health"],
+    ["Spell points", "/Spell points"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

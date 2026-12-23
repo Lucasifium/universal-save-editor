@@ -1,0 +1,47 @@
+name = "Jagged Alliance: Back in Action"
+tab = "Team"
+accent = [110, 130, 70]
+kind = "Jagged Alliance: Back in Action save"
+markers = ["/Campaign/Money", "/Everyone else"]
+subtitle = '''savegame<NNNN>.dat (one file per save) from C:\Users\Public\Documents\Jagged Alliance - Back in Action. Money, and the level, experience, attributes and skills of your team and of every other mercenary. Close the game first.'''
+tiles = [
+    ["Money", "/Campaign/Money"],
+]
+
+[[tables]]
+title = "Team"
+path = "/Team"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Agility", "/Agility"],
+    ["Dexterity", "/Dexterity"],
+    ["Strength", "/Strength"],
+    ["Intelligence", "/Intelligence"],
+    ["Perception", "/Perception"],
+    ["Medical", "/Medical"],
+    ["Explosives", "/Explosives"],
+    ["Marksmanship", "/Marksmanship"],
+    ["Stealth", "/Stealth"],
+    ["Mechanical", "/Mechanical"],
+]
+
+[[tables]]
+title = "Everyone else"
+path = "/Everyone else"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Agility", "/Agility"],
+    ["Dexterity", "/Dexterity"],
+    ["Strength", "/Strength"],
+    ["Intelligence", "/Intelligence"],
+    ["Perception", "/Perception"],
+    ["Medical", "/Medical"],
+    ["Explosives", "/Explosives"],
+    ["Marksmanship", "/Marksmanship"],
+    ["Stealth", "/Stealth"],
+    ["Mechanical", "/Mechanical"],
+]
