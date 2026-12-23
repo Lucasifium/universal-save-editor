@@ -294,7 +294,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Darkest Dungeon 2 save editor (save files and value names)](https://github.com/Hyena68/Darkest-Dungeon-SAVE-EDITOR) | Hyena68 | facts only (file layouts, ids and names), credited |
 | [inscryption_save_editor (Inscryption card, item and sigil ids and names)](https://github.com/jlcrochet/inscryption_save_editor) | jlcrochet | facts only (file layouts, ids and names), credited |
 | [final_fantasy_pixel_remaster_save_decrypter (Pixel Remaster key derivation, cipher parameters and file layering, ported)](https://github.com/ReverseTelnet/final_fantasy_pixel_remaster_save_decrypter) | ReverseTelnet | GPL-3.0 |
-| [ffpr-save-cypher (Pixel Remaster 256-bit-block Rijndael padding and layout; facts, no code)](https://github.com/KiameV/ffpr-save-cypher) and [final-fantasy-pr-save-editor (save field names; equipment, magic and ability names, ported)](https://github.com/KiameV/final-fantasy-pr-save-editor) | KiameV | MIT |
+| [ffpr-save-cypher (Pixel Remaster 256-bit-block Rijndael padding and layout; facts, no code)](https://github.com/KiameV/ffpr-save-cypher) and [final-fantasy-pr-save-editor (save field names; equipment, item, magic and ability names, ported)](https://github.com/KiameV/final-fantasy-pr-save-editor) | KiameV | MIT |
 | [ffr-save-editor (Final Fantasy Resonance save container, field names, item, character and level data, ported)](https://github.com/jesus-seijas-sp/ffr-save-editor) and [ffr-save-tracker (the container key)](https://github.com/zabo-dev/ffr-save-tracker) | Jesús Seijas; zabo-dev | MIT |
 | [minecraft-data (Minecraft item ids, stack sizes, durability and enchantments of Java and Bedrock Edition)](https://github.com/PrismarineJS/minecraft-data) | PrismarineJS contributors | MIT |
 | [mcmeta (item, enchantment and version lists from Minecraft's own data generator; facts, no code)](https://github.com/misode/mcmeta) | misode | MIT |
@@ -438,6 +438,15 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [pirates_savegame_editor (Sid Meier's Pirates! save tables, read for facts)](https://github.com/jlangsdo/pirates_savegame_editor) | Langsdorf | no licence, facts only |
 | [Penumbra: Overture source (limits of health and battery, read for facts)](https://github.com/FrictionalGames/PenumbraOverture) | Frictional Games | GPL-3.0 |
 | [GenomeSDK-R (Risen skill order and stack kinds, read for facts)](https://github.com/AdanosGotoman/GenomeSDK-R) | AdanosGotoman | no licence, facts only |
+| [ScummVM Xeen engine (Might and Magic: World of Xeen save layout and item names)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
+| [ReMoM (Master of Magic save layout, retort and spell names)](https://github.com/jbalcomb/ReMoM) | jbalcomb | GPL-3.0 |
+| [TIE Fighter Pilot Editor (Star Wars: TIE Fighter pilot layout and craft names)](https://github.com/j-mathes/TIE-Fighter-Pilot-Editor) | j-mathes | GPL-3.0 |
+| [imp (Imperialism II save layout)](https://github.com/chriswilding/imp) | Chris Wilding | Apache-2.0 |
+| [Drydock (Escape Velocity Nova pilot layout and encryption)](https://github.com/geuis/drydock) | geuis | MIT |
+| [OpenSC2K (SimCity 2000 city layout)](https://github.com/OpenSC2K/OpenSC2K) | Nicholas Ochoa | MIT |
+| [SC2k-docs (SimCity 2000 MISC part, read for facts)](https://github.com/OpenCity2k/SC2k-docs) | OpenCity2k contributors | no licence, facts only |
+| [smcol_saves_utility (Sid Meier's Colonization save layout, read for facts)](https://github.com/pavelbel/smcol_saves_utility) | pavelbel | no licence, facts only |
+| [EndlessNovaTC (Escape Velocity Nova outfit and ship numbers and names, read for facts)](https://github.com/iswitz/EndlessNovaTC) | iswitz | facts only |
 | [bof4-save-editor (Breath of Fire IV save layout, item and character names)](https://github.com/glitch-in-the-herring/bof4-save-editor) | Red Herring | MIT |
 | [dlse (Dungeon Lords save layout and skill names)](https://github.com/stolenlan/dlse) | Tyler Anderson | MIT |
 | [shining-editor (Shining Resonance Refrain save layout, item and character names)](https://github.com/type0dev/shining-editor) | CriminalMuppet | GPL-3.0 |
@@ -548,6 +557,8 @@ Copyright notices of the projects above whose code or tables were used:
 - JadeForge (Jade Empire save layout, limits and names): Copyright (c) 2026 Nils Feierabend. Licensed under MIT.
 - ark-savegame-toolkit (ARK: Survival Evolved world and character file layout): Copyright (c) 2016 Roland Firmont. Licensed under MIT.
 - Core-Keeper-Save-Editor (Core Keeper level curve and world session): Copyright (c) 2026 YuYueSama. Licensed under MIT.
+- Drydock (Escape Velocity Nova pilot layout and encryption): Copyright (c) 2026 geuis. Licensed under MIT.
+- OpenSC2K (SimCity 2000 city layout): Copyright (c) 2026 Nicholas Ochoa. Licensed under MIT.
 
 The MIT, Apache-2.0 and zlib licence texts are included below with the crates that use them.
 

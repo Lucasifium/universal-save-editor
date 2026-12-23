@@ -243,7 +243,7 @@ impl<'a> Pkg<'a> {
             13 | 7 => {
                 let (len, q) = cidx(self.d, p.at)?;
                 let s = self.d.get(q..q + usize::try_from(len).ok()?)?;
-                Some(s.iter().take_while(|&&c| c != 0).map(|&c| super::bethesda_cp1252(c)).collect())
+                Some(super::bethesda::legacy_text(s.split(|&c| c == 0).next().unwrap_or_default()))
             }
             6 => self.names.get(usize::try_from(cidx(self.d, p.at)?.0).ok()?).cloned(),
             _ => None,

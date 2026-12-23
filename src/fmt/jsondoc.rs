@@ -93,6 +93,11 @@ impl Backend for JsonBackend {
         }
     }
 
+    // `rest` shows the values that have a name of their own a second time, as the file has them.
+    fn sums_up(&self) -> bool {
+        true
+    }
+
     fn clone_box(&self) -> Box<dyn Backend> {
         Box::new(self.clone())
     }

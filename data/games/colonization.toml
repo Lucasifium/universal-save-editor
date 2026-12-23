@@ -1,0 +1,92 @@
+name = "Sid Meier's Colonization"
+tab = "Nation"
+accent = [160, 110, 60]
+kind = "Colonization save"
+markers = ["/Nation/Gold", "/King's army/Regulars"]
+subtitle = '''A COLONY00.SAV to COLONY09.SAV file from the game's folder. Gold, the tax rate, the king's army, boycotts, and the goods and buildings of your colonies. Close the game first.'''
+tiles = [
+    ["Gold", "/Nation/Gold"],
+    ["Tax rate", "/Nation/Tax rate"],
+    ["Year", "/Nation/Year"],
+]
+
+[[sections]]
+title = "Nation"
+rows = [
+    ["Leader", "/Nation/Leader"],
+    ["Country", "/Nation/Country"],
+    ["Gold", "/Nation/Gold"],
+    ["Tax rate", "/Nation/Tax rate"],
+    ["Crosses", "/Nation/Crosses"],
+    ["Crosses for the next immigrant", "/Nation/Crosses for the next immigrant"],
+    ["Difficulty", "/Nation/Difficulty"],
+]
+
+[[sections]]
+title = "King's army"
+rows = [
+    ["Regulars", "/King's army/Regulars"],
+    ["Cavalry", "/King's army/Cavalry"],
+    ["Men-O-War", "/King's army/Men-O-War"],
+    ["Artillery", "/King's army/Artillery"],
+]
+
+[[tables]]
+title = "Raw goods"
+path = "/Colonies"
+cols = [
+    ["Population", "/Population"],
+    ["Food", "/Food"],
+    ["Sugar", "/Sugar"],
+    ["Tobacco", "/Tobacco"],
+    ["Cotton", "/Cotton"],
+    ["Furs", "/Furs"],
+    ["Lumber", "/Lumber"],
+    ["Ore", "/Ore"],
+    ["Silver", "/Silver"],
+    ["Horses", "/Horses"],
+]
+
+[[tables]]
+title = "Finished goods"
+path = "/Colonies"
+cols = [
+    ["Rum", "/Rum"],
+    ["Cigars", "/Cigars"],
+    ["Cloth", "/Cloth"],
+    ["Coats", "/Coats"],
+    ["Trade goods", "/Trade goods"],
+    ["Tools", "/Tools"],
+    ["Muskets", "/Muskets"],
+]
+
+[[tables]]
+title = "Workshops"
+path = "/Buildings"
+cols = [
+    ["Rum", "/Rum"],
+    ["Cigars", "/Cigars"],
+    ["Cloth", "/Cloth"],
+    ["Coats", "/Coats"],
+    ["Tools", "/Tools"],
+    ["Armory", "/Armory"],
+]
+
+[[tables]]
+title = "Town buildings"
+path = "/Buildings"
+cols = [
+    ["Docks", "/Docks"],
+    ["School", "/School"],
+    ["Press", "/Press"],
+    ["Church", "/Church"],
+    ["Stables", "/Stables"],
+    ["Custom House", "/Custom House"],
+]
+
+[[tables]]
+title = "Boycotts"
+path = "/Boycotts"
+cols = [
+    ["Boycotted", "/Boycotted"],
+]

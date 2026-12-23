@@ -11,9 +11,10 @@
 //! OpenXcom project (GPL-3.0) and by aaronjacobs-chelt/openxcom-save-editor (MIT); see
 //! THIRD_PARTY_NOTICES.md.
 
-use crate::tree::{Backend, TreeDoc};
+use crate::tree::{Backend, Rules, TreeDoc};
 use serde_json::{Map, Value};
-use std::collections::HashMap;
+use std::collections::{HashMap, HashSet};
+use std::sync::Arc;
 
 pub const KIND: &str = "OpenXcom save";
 
@@ -26,6 +27,8 @@ pub fn looks(text: &str) -> bool {
 struct Backing {
     header: String,
     raw: Vec<u8>,
+    /// The values that say which base a soldier is in.
+    bases: HashSet<usize>,
 }
 
 impl Backend for Backing {
@@ -38,13 +41,75 @@ impl Backend for Backing {
         Ok(format!("{}---\n{}", self.header, body).into_bytes())
     }
 
+    fn choices(&self, leaf: usize, view: &Value) -> Option<Arc<Vec<String>>> {
+        self.bases.contains(&leaf).then(|| Arc::new(labels(view)))
+    }
+
+    fn sums_up(&self) -> bool {
+        true
+    }
+
+    /// The list of soldiers goes by base, so one who moved is in another place when read back.
+    fn agrees(&self, view: &Value, _changes: &[(usize, Value)], other: &Value) -> Option<bool> {
+        Some(restore(view).is_ok_and(|data| crate::formats::same_json(&present(data), other)))
+    }
+
     fn clone_box(&self) -> Box<dyn Backend> {
         Box::new(self.clone())
     }
 }
 
 fn base_name(b: &Value) -> String {
-    b.get("name").and_then(Value::as_str).unwrap_or("").to_string()
+    match b.get("name") {
+        Some(Value::String(s)) => s.clone(),
+        Some(v) => v.to_string(),
+        None => String::new(),
+    }
+}
+
+/// What each base is called in the list of soldiers: its name, with a number behind it when an
+/// earlier base has the same one.
+fn labels(data: &Value) -> Vec<String> {
+    let mut out: Vec<String> = vec![];
+    for name in data.get("bases").and_then(Value::as_array).into_iter().flatten().map(base_name) {
+        let label = std::iter::once(name.clone()).chain((2..).map(|n| format!("{name} ({n})"))).find(|l| !out.contains(l));
+        out.extend(label);
+    }
+    out
+}
+
+/// Soldiers follow their base when it gets another name, and are always in one that exists.
+#[derive(Debug)]
+struct Homes;
+
+fn renamed(ptr: &str) -> Option<usize> {
+    ptr.strip_prefix("/bases/")?.strip_suffix("/name")?.parse().ok()
+}
+
+impl Rules for Homes {
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)> {
+        let Some(base) = renamed(ptr) else { return vec![] };
+        let labels = labels(view);
+        let (Some(new), Some(Value::Array(soldiers))) = (labels.get(base), view.get("Soldiers")) else { return vec![] };
+        let lost = |s: &Value| s.get("base").and_then(Value::as_str).is_some_and(|b| !labels.iter().any(|l| l == b));
+        soldiers.iter().enumerate().filter(|(_, s)| lost(s)).map(|(i, _)| (format!("/Soldiers/{i}/base"), new.clone().into())).collect()
+    }
+
+    fn check(&self, ptr: &str, v: &Value, view: &Value) -> Result<(), String> {
+        // A name of only digits is read as a number.
+        let new = v.as_str().map_or_else(|| v.to_string(), str::to_string);
+        let is_base = labels(view).contains(&new);
+        if ptr.starts_with("/Soldiers/") && ptr.ends_with("/base") && ptr.matches('/').count() == 3 {
+            return if is_base { Ok(()) } else { Err("pick one from the list".into()) };
+        }
+        let Some(base) = renamed(ptr) else { return Ok(()) };
+        let names: Vec<String> = view["bases"].as_array().into_iter().flatten().map(base_name).collect();
+        let shared = names.iter().enumerate().any(|(i, n)| i != base && names.get(base) == Some(n));
+        if shared || is_base && names.get(base) != Some(&new) {
+            return Err("another base has this name".into());
+        }
+        Ok(())
+    }
 }
 
 /// The data document as shown: `Current` funds and one flat list of soldiers.
@@ -58,10 +123,10 @@ fn present(mut data: Value) -> Value {
             root.insert("funds".into(), Value::Object(m));
         }
     }
+    let names = labels(&Value::Object(root.clone()));
     let mut flat = Vec::new();
     if let Some(Value::Array(bases)) = root.get_mut("bases") {
-        for b in bases.iter_mut() {
-            let name = base_name(b);
+        for (b, name) in bases.iter_mut().zip(names) {
             if let Some(Value::Array(s)) = b.as_object_mut().and_then(|o| o.remove("soldiers")) {
                 for mut sol in s {
                     if let Some(o) = sol.as_object_mut() {
@@ -90,9 +155,9 @@ fn restore(view: &Value) -> Result<Value, String> {
     let Some(Value::Array(flat)) = root.remove("Soldiers") else { return Ok(data) };
     // The soldiers go back to the base whose name they carry (the order inside a base is kept).
     let mut rest: Vec<Value> = flat;
+    let names = labels(&Value::Object(root.clone()));
     if let Some(Value::Array(bases)) = root.get_mut("bases") {
-        for b in bases.iter_mut() {
-            let name = base_name(b);
+        for (b, name) in bases.iter_mut().zip(names) {
             let (mine, other): (Vec<Value>, Vec<Value>) = rest
                 .into_iter()
                 .partition(|s| s.get("base").and_then(Value::as_str) == Some(name.as_str()));
@@ -110,7 +175,7 @@ fn restore(view: &Value) -> Result<Value, String> {
             }
         }
     }
-    Ok(data)
+    if rest.is_empty() { Ok(data) } else { Err("a soldier is in a base that isn't in the save".into()) }
 }
 
 fn register(v: &Value, ptr: &str, editable: &mut HashMap<String, usize>) {
@@ -147,7 +212,11 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     let view = present(data);
     let mut editable = HashMap::new();
     register(&view, "", &mut editable);
-    Ok(TreeDoc::new(view, editable, KIND, Box::new(Backing { header, raw: text.as_bytes().to_vec() })).with_note(
+    let soldiers = view["Soldiers"].as_array().map_or(0, Vec::len);
+    let bases = (0..soldiers).filter_map(|i| editable.get(&format!("/Soldiers/{i}/base")).copied()).collect();
+    let mut doc = TreeDoc::new(view, editable, KIND, Box::new(Backing { header, raw: text.as_bytes().to_vec(), bases }));
+    doc.rule(Arc::new(Homes));
+    Ok(doc.with_note(
         crate::i18n::tx("Close OpenXcom first. Saving rewrites the data part of the file, so its comments and spacing are not kept. \
          The money is Funds > Current; the soldiers of every base are in one list, each with the name of its base."),
     ))
@@ -175,5 +244,40 @@ mod tests {
         assert_eq!(d["bases"][1]["soldiers"][0]["name"], "Renamed");
         assert_eq!(d["bases"][0]["soldiers"].as_array().unwrap().len(), 1);
         assert!(d.get("Soldiers").is_none());
+    }
+
+    #[test]
+    fn soldiers_follow_their_base() {
+        let mut doc = parse(SAVE).unwrap();
+        doc.set("/bases/1/name", Value::from("Outpost")).unwrap();
+        assert_eq!(doc.view["Soldiers"][2]["base"], "Outpost");
+        assert!(doc.set("/bases/0/name", Value::from("Outpost")).is_err());
+        assert!(doc.set("/Soldiers/0/base", Value::from("Nowhere")).is_err());
+        let mut digits = parse(&SAVE.replace("name: A", "name: 1").replace("name: B", "name: 2")).unwrap();
+        assert!(digits.set("/bases/0/name", Value::from(2)).is_err());
+        digits.set("/bases/0/name", Value::from(3)).unwrap();
+        assert_eq!(digits.view["Soldiers"][0]["base"], "3");
+        doc.set("/Soldiers/2/base", Value::from("A")).unwrap();
+        let back = parse(std::str::from_utf8(&doc.to_bytes().unwrap()).unwrap()).unwrap();
+        assert_eq!(back.view["Soldiers"], serde_json::json!([{"id": 1, "name": "S1", "base": "A"}, {"id": 3, "name": "S3", "base": "A"}, {"id": 2, "name": "S2", "base": "Outpost"}]));
+        assert!(doc.agrees_with(&back) && !doc.agrees_with(&parse(SAVE).unwrap()));
+    }
+
+    #[test]
+    fn bases_of_the_same_name_keep_their_soldiers() {
+        let save = SAVE.replace("name: B", "name: A");
+        let mut doc = parse(&save).unwrap();
+        assert_eq!(doc.view["Soldiers"][1]["base"], "A (2)");
+        doc.set("/funds/Current", Value::from(99)).unwrap();
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        let d: Value = serde_yaml::from_str(out.split("---\n").nth(1).unwrap()).unwrap();
+        assert_eq!(d["bases"][1]["soldiers"].as_array().unwrap().len(), 2);
+        assert_eq!(d["bases"][1]["name"], "A");
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("SAVE", SAVE.as_bytes(), 30);
     }
 }

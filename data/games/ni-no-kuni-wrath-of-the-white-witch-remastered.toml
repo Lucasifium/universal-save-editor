@@ -6,7 +6,7 @@ markers = ["/Save/Play time", "/Characters"]
 subtitle = '''savedata00 and its slots from Steam\userdata\<account>\798460\remote. Each character's and familiar's level, HP, MP and six stats. Turn Steam Cloud off for the game before editing, and close the game first.'''
 
 [[sections]]
-title = "Save"
+title = "Saved game"
 rows = [
     ["Play time", "/Save/Play time"],
     ["Location", "/Save/Location"],

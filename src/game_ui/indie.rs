@@ -396,7 +396,9 @@ pub fn deltarune(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, "Progress", |ui| {
         rows(ui, cx, "dr_progress", &[("Plot", "/Progress/Plot".into()), ("Room", "/Progress/Room".into()), ("Play time (frames)", "/Progress/Play time (frames)".into())], 120.0);
     });
-    ui.weak(tr("Changing a Weapon or Armor box keeps the old gear bonus. Equip from the inventory in the game to get the new one."));
+    if members.iter().any(|m| super::panel_on_view(ui, m)) {
+        ui.weak(tr("Changing a Weapon or Armor box keeps the old gear bonus. Equip from the inventory in the game to get the new one."));
+    }
     ui.weak(tr("The load menu shows what dr.ini (same folder) says; the game itself loads this file."));
 }
 

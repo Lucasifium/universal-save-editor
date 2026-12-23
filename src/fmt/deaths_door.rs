@@ -295,6 +295,22 @@ mod tests {
         }
     }
 
+    #[test]
+    fn a_renamed_thing_changes_what_is_offered() {
+        let tree = |t: &TreeDoc| Content::Tree(Box::new(t.clone()));
+        let reopened = |t: &TreeDoc| offer(nrbf::parse(&t.to_bytes().unwrap()).unwrap());
+        let mut t = offer(nrbf::parse(&save(1)).unwrap());
+        t.set("/boolKeys/0", json!("unlocked_fire")).unwrap();
+        let owned = reopened(&t);
+        assert!(owned.view.pointer("/Add items/Spells/Fire").is_none());
+        assert!(verified(&tree(&owned), &tree(&t)));
+        let mut back = owned.clone();
+        back.set("/boolKeys/0", json!("cts_bus")).unwrap();
+        assert!(verified(&tree(&reopened(&back)), &tree(&back)));
+        back.set("/intKeys/1/value", json!(4)).unwrap();
+        assert!(!verified(&tree(&t), &tree(&back)), "a value that was lost still counts");
+    }
+
     /// Runs of edits, those that add or remove something included, save and read back.
     #[test]
     fn runs_of_edits_hold() {

@@ -177,6 +177,11 @@ pub fn game_name(i: u16) -> &'static str {
     all()[i as usize].name
 }
 
+/// The English line under the game's name.
+pub fn subtitle(i: u16) -> &'static str {
+    all()[i as usize].subtitle
+}
+
 pub fn tab_label(i: u16) -> &'static str {
     all()[i as usize].tab
 }
@@ -839,6 +844,176 @@ pub fn copies(i: u16, root: &Value, ptr: &str) -> Vec<String> {
     choices::MIRRORS.iter().filter(|(spec, from, _)| spec == name && resolve(root, from) == ptr).map(|(_, _, to)| resolve(root, to)).collect()
 }
 
+/// A row of a table as it is drawn: its place in the save, the label shown and its full name.
+struct TableRow {
+    key: String,
+    label: String,
+    name: String,
+}
+
+/// How a table fills the width it has.
+#[derive(Clone, Copy, PartialEq)]
+enum TableShape {
+    /// One row under the other, in this many blocks side by side.
+    Blocks(usize),
+    /// On its side: a few rows with many values become columns.
+    Turned,
+}
+
+/// The room between two blocks of one table.
+const BLOCK_GAP: f32 = 28.0;
+
+/// The shape for `rows` rows of `cols` values each in a table `w` wide, with `avail` to fill.
+fn table_shape(w: f32, avail: f32, rows: usize, cols: usize) -> TableShape {
+    if w > avail + 1.0 {
+        return if rows > 0 && rows <= 6 && cols > rows { TableShape::Turned } else { TableShape::Blocks(1) };
+    }
+    // At least five rows to a block; a short table stays in one piece.
+    let fit = ((avail + BLOCK_GAP) / (w + BLOCK_GAP)).floor() as usize;
+    TableShape::Blocks(fit.min(rows / 5).clamp(1, 4))
+}
+
+struct TableGrid<'a> {
+    id: egui::Id,
+    /// Where the headings are noted for [`crate::widgets::sticky_headers`].
+    head_key: &'a str,
+    path: &'a str,
+    cols: &'a [(&'a str, &'a str)],
+    used: &'a [usize],
+    mixed: &'a [bool],
+    widths: &'a [f32],
+    /// The letters of the longest row name, also when the search leaves that row out.
+    longest: usize,
+}
+
+impl TableGrid<'_> {
+    fn show(&self, ui: &mut Ui, cx: &mut GameCtx, rows: &[TableRow], all: bool) {
+        let avail = ui.available_width();
+        // The width of the table in one piece, known once it has been drawn that way twice (a grid
+        // finds its column widths in its first frame).
+        // Another save of the same game can have longer names or more columns, so they count too.
+        let widths: Vec<i32> = self.widths.iter().map(|w| w.round() as i32).collect();
+        let id = self.id.with((crate::i18n::current().code, avail.round() as i32, self.used, widths, self.longest));
+        let (w, frames) = ui.data(|d| d.get_temp::<(f32, u8)>(id)).unwrap_or((avail, 0));
+        let desktop = ui.ctx().screen_rect().width() >= 640.0;
+        let shape = if frames < 2 || !desktop { TableShape::Blocks(1) } else { table_shape(w, avail, rows.len(), self.used.len()) };
+        // Blocks side by side need less height than the one piece first drawn.
+        if all && ui.data_mut(|d| std::mem::replace(d.get_temp_mut_or(self.id.with("shape"), shape), shape)) != shape {
+            crate::widgets::list_afresh(ui);
+        }
+        // A table too wide for the window gives up its −/+ and limits first, which mostly brings
+        // the last columns into view.
+        let tight = frames >= 2 && w > avail + 1.0;
+        let mut heads = vec![];
+        match shape {
+            TableShape::Turned => self.turned(ui, cx, rows),
+            TableShape::Blocks(1) => {
+                let w = self.block(ui, cx, rows, 0, tight, &mut heads);
+                if all && !tight {
+                    ui.data_mut(|d| d.insert_temp(id, (w, frames.saturating_add(1))));
+                    if frames < 2 {
+                        ui.ctx().request_repaint();
+                    }
+                }
+            }
+            TableShape::Blocks(n) => {
+                ui.horizontal_top(|ui| {
+                    for (b, part) in rows.chunks(rows.len().div_ceil(n)).enumerate() {
+                        if b > 0 {
+                            ui.add_space(BLOCK_GAP - ui.spacing().item_spacing.x);
+                        }
+                        ui.vertical(|ui| self.block(ui, cx, part, b, false, &mut heads));
+                    }
+                });
+            }
+        }
+        crate::widgets::note_headers(ui, self.head_key, heads);
+    }
+
+    /// Rows one under the other, below the headings; returns the width taken.
+    fn block(&self, ui: &mut Ui, cx: &mut GameCtx, rows: &[TableRow], n: usize, tight: bool, heads: &mut Vec<(egui::Rect, String)>) -> f32 {
+        let grid = egui::Grid::new(self.id.with(n)).num_columns(self.used.len() + 1).spacing([8.0, 4.0]).striped(true);
+        let r = grid.show(ui, |ui| {
+            let cells: Vec<(String, f32)> = self.used.iter().map(|&ci| self.heading_text(ui, ci, if tight { 84.0 } else { HEADING_W })).collect();
+            heads.extend(crate::widgets::header_cells(ui, std::iter::once(("", 0.0)).chain(cells.iter().map(|(h, w)| (h.as_str(), *w)))));
+            for row in rows {
+                Self::name(ui, row);
+                for &ci in self.used {
+                    self.value(ui, cx, row, ci, self.widths[ci], tight);
+                }
+                ui.end_row();
+            }
+        });
+        r.response.rect.width()
+    }
+
+    /// Each row of the save as a column, each of its values as a row.
+    fn turned(&self, ui: &mut Ui, cx: &mut GameCtx, rows: &[TableRow]) {
+        let width = self.used.iter().map(|&ci| self.widths[ci]).fold(64.0, f32::max);
+        egui::Grid::new(self.id.with("turned")).num_columns(rows.len() + 1).spacing([8.0, 4.0]).striped(true).show(ui, |ui| {
+            ui.label("");
+            for row in rows {
+                Self::name(ui, row);
+            }
+            ui.end_row();
+            for &ci in self.used {
+                self.heading(ui, ci);
+                for row in rows {
+                    self.value(ui, cx, row, ci, width, false);
+                }
+                ui.end_row();
+            }
+        });
+    }
+
+    /// A heading and the width it may take. A long (often translated) one wraps instead of widening
+    /// its column, so a table that fits in English still fits in German or Russian. It breaks
+    /// between words only, so the column is never narrower than one word.
+    fn heading_text(&self, ui: &Ui, ci: usize, width: f32) -> (String, f32) {
+        let text = tr_text(self.cols[ci].0);
+        let font = egui::TextStyle::Body.resolve(ui.style());
+        let word = ui.fonts(|f| text.split_whitespace().map(|w| f.layout_no_wrap(w.into(), font.clone(), egui::Color32::WHITE).size().x.ceil()).fold(0.0, f32::max));
+        (text, width.max(word))
+    }
+
+    fn heading(&self, ui: &mut Ui, ci: usize) {
+        let (text, width) = self.heading_text(ui, ci, HEADING_W);
+        ui.scope(|ui| {
+            ui.set_max_width(width);
+            ui.add(egui::Label::new(egui::RichText::new(text).strong()).wrap());
+        });
+    }
+
+    fn name(ui: &mut Ui, row: &TableRow) {
+        let resp = ui.label(row.label.as_str());
+        if !row.name.is_empty() && row.label != row.name {
+            resp.on_hover_text(row.name.as_str());
+        }
+    }
+
+    fn value(&self, ui: &mut Ui, cx: &mut GameCtx, row: &TableRow, ci: usize, width: f32, tight: bool) {
+        let (heading, k) = self.cols[ci];
+        let p = resolve(cx.root, &cell_path(self.path, &row.key, k));
+        if cx.get(&p).is_none() {
+            ui.label("");
+            return;
+        }
+        if cx.get(&p).is_some_and(not_set) && !cx.modified(&p) {
+            ui.label(egui::RichText::new("\u{2013}").weak());
+            return;
+        }
+        cx.name_value(ui, &p, &format!("{}, {}", row.label, tr_text(heading)));
+        // A column that mixes small and big numbers gets no −/+ at all, so its boxes line up.
+        if tight {
+            cx.compact(ui, &p, width);
+        } else if self.mixed[ci] {
+            crate::widgets::without_steps(|| cx.cell(ui, &p, width));
+        } else {
+            cx.cell(ui, &p, width);
+        }
+    }
+}
+
 pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     let s = &all()[i as usize];
     let accent = Color32::from_rgb(s.accent.0, s.accent.1, s.accent.2);
@@ -859,7 +1034,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if !picks.is_empty() {
         panel(ui, &tr("Difficulty"), |ui| {
             for c in &picks {
-                let levels: Vec<(&str, Value)> = c.levels.iter().map(|(n, v)| (tr(n), Value::from(*v))).collect();
+                let levels: Vec<(&str, Value)> = c.levels.iter().map(|(n, v)| (*n, Value::from(*v))).collect();
                 cx.difficulty(ui, &label_text(c.caption), &resolve(cx.root, c.ptr), &levels);
             }
         });
@@ -994,25 +1169,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         .map(|(_, k)| {
                             let paths: Vec<String> = rows.iter().map(|(_, key, _)| resolve(cx.root, &cell_path(t_path, key, k))).collect();
                             let paths = || paths.iter().map(String::as_str).filter(|p| !cx.get(p).is_some_and(not_set));
-                            cx.choice_width(ui, paths()).or_else(|| cx.number_width(ui, paths())).map_or(64.0, |w| w.max(64.0))
-                        })
-                        .collect();
-                    let table = egui::Id::new(("simple_table", i, ti, n));
-                    // A table too wide for the window gives up its −/+ and limits first, which
-                    // mostly brings the last columns into view. The width with them is measured
-                    // while they are drawn, and kept for as long as the window keeps its size.
-                    let room = ui.available_width() - 12.0;
-                    let tight = ui.data(|d| d.get_temp::<f32>(table)).is_some_and(|w| w > room);
-                    // A long (often translated) heading wraps instead of widening its column, so a
-                    // table that fits in English still fits in German or Russian. It breaks between
-                    // words only, so the column is never narrower than one word.
-                    let heads: Vec<(String, f32)> = used
-                        .iter()
-                        .map(|&ci| {
-                            let text = tr_text(t.cols[ci].0);
-                            let font = egui::TextStyle::Body.resolve(ui.style());
-                            let word = ui.fonts(|f| text.split_whitespace().map(|w| f.layout_no_wrap(w.into(), font.clone(), egui::Color32::WHITE).size().x.ceil()).fold(0.0, f32::max));
-                            (text, if tight { 84.0 } else { HEADING_W }.max(word))
+                            cx.choice_width(ui, paths()).unwrap_or_else(|| cx.box_width(ui, paths())).max(64.0)
                         })
                         .collect();
                     // A row's name as stored, in full and as shown.
@@ -1026,51 +1183,24 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     };
                     // Plain words such as "Handgun" and "Rifle" are translated; the game's own names of
                     // items and people stay as they are, also where a few match a word of the editor.
-                    let in_words = crate::i18n::current_index() != 0 && mostly_words(rows.iter().map(|(_, key, key_name)| names_of(cx, key, key_name).2));
-                    let head_key = format!("simple_table/{i}/{ti}");
-                    let area = crate::widgets::ListBox::show_list(egui::ScrollArea::both(), ui, ("simple_table_scroll", i, ti), 520.0, |ui| {
-                        let grid = egui::Grid::new(("simple_table", i, ti)).num_columns(used.len() + 1).spacing([8.0, 4.0]).striped(true).show(ui, |ui| {
-                            crate::widgets::header_row_wrapped(ui, &head_key, std::iter::once(("", 0.0)).chain(heads.iter().map(|(h, w)| (h.as_str(), *w))));
-                            for (r, key, key_name) in rows.iter() {
-                                let (r, (raw, name, short)) = (*r, names_of(cx, key, key_name));
-                                let short = if in_words { tr_text(&short) } else { short };
-                                // The search finds a row by the name it is shown with or by its id.
-                                if !q.is_empty() && ![&short, &name, &raw].iter().any(|t| t.to_lowercase().contains(&q)) {
-                                    continue;
-                                }
-                                if name.is_empty() {
-                                    ui.label(format!("#{}", r + 1));
-                                } else {
-                                    let resp = ui.label(short.clone());
-                                    if short != name && !in_words {
-                                        resp.on_hover_text(name.as_str());
-                                    }
-                                }
-                                for (ci, (_, k)) in used.iter().map(|&ci| (ci, &t.cols[ci])) {
-                                    let p = resolve(cx.root, &cell_path(t_path, key, k));
-                                    if cx.get(&p).is_some_and(not_set) && !cx.modified(&p) {
-                                        ui.label(egui::RichText::new("\u{2013}").weak());
-                                    } else if cx.get(&p).is_some() {
-                                        let row = if name.is_empty() { format!("#{}", r + 1) } else { short.clone() };
-                                        cx.name_value(ui, &p, &format!("{row}, {}", tr_text(t.cols[ci].0)));
-                                        if tight {
-                                            cx.compact(ui, &p, widths[ci]);
-                                        } else if mixed[ci] {
-                                            crate::widgets::without_steps(|| cx.cell(ui, &p, widths[ci]));
-                                        } else {
-                                            cx.cell(ui, &p, widths[ci]);
-                                        }
-                                    } else {
-                                        ui.label("");
-                                    }
-                                }
-                                ui.end_row();
+                    let translated = crate::i18n::current_index() != 0 && mostly_words(rows.iter().map(|(_, key, key_name)| names_of(cx, key, key_name).2));
+                    let mut longest = 0;
+                    let shown: Vec<TableRow> = rows
+                        .iter()
+                        .filter_map(|(r, key, key_name)| {
+                            let (raw, name, short) = names_of(cx, key, key_name);
+                            let label = if name.is_empty() { format!("#{}", r + 1) } else if translated { tr_text(&short) } else { short };
+                            longest = longest.max(label.chars().count());
+                            // The search finds a row by the name it is shown with or by its id.
+                            if !q.is_empty() && ![&label, &name, &raw].iter().any(|t| t.to_lowercase().contains(&q)) {
+                                return None;
                             }
-                        });
-                        if !tight {
-                            ui.data_mut(|d| d.insert_temp(table, grid.response.rect.width()));
-                        }
-                    });
+                            Some(TableRow { key: key.clone(), label, name: if translated { String::new() } else { name } })
+                        })
+                        .collect();
+                    let head_key = format!("simple_table/{i}/{ti}");
+                    let grid = TableGrid { id: egui::Id::new(("simple_table", i, ti)), head_key: &head_key, path: t_path, cols: t.cols, used: &used, mixed: &mixed, widths: &widths, longest };
+                    let area = crate::widgets::ListBox::show_list(egui::ScrollArea::both(), ui, ("simple_table_scroll", i, ti), 520.0, |ui| grid.show(ui, cx, &shown, q.is_empty()));
                     crate::widgets::sticky_headers(ui, &head_key, area.inner_rect);
                 });
             }
@@ -1127,20 +1257,24 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     if s.name == "Monster Hunter Wilds" {
                         super::mhwilds::add_item(ui, cx, l);
                     }
-                    // The game's own item names are left as they are rather than translating the few
-                    // that match a word of the editor.
-                    let in_words = crate::i18n::current_index() != 0 && l.names.len() <= 100 && mostly_words(list.iter().map(|(id, _)| name_of(l, id)));
                     let q = filter(ui, &format!("{i}/{li}"), list.len());
+                    // The Pixel Remasters share one screen, but an item's id means something else in each game.
+                    let ffpr = (s.name == "Final Fantasy Pixel Remaster (I-VI)").then(|| crate::fmt::ffpr_names::which_game(cx.root)).flatten();
+                    let named = |id: &str| ffpr.zip(id.parse().ok()).and_then(|(game, id)| crate::fmt::ffpr_names::item_name(game, id));
+                    // Names the game gives its own items are left as they are rather than translating
+                    // the few that match a word of the editor.
+                    let translated = ffpr.is_none() && crate::i18n::current_index() != 0 && l.names.len() <= 100 && mostly_words(list.iter().map(|(id, _)| name_of(l, id)));
+                    let label = |name: &str| -> String { if translated { tr_text(name) } else { name.to_string() } };
                     let mut shown: Vec<(String, &String)> = list
                         .iter()
-                        .map(|(id, p)| (name_of(l, id), p))
-                        .filter(|(name, _)| q.is_empty() || name.to_lowercase().contains(&q) || (in_words && tr_text(name).to_lowercase().contains(&q)))
-                        .map(|(name, p)| (if in_words { tr_text(&name) } else { name }, p))
+                        .map(|(id, p)| (named(id).map_or_else(|| name_of(l, id), str::to_string), p))
+                        .filter(|(name, _)| q.is_empty() || name.to_lowercase().contains(&q) || label(name).to_lowercase().contains(&q))
+                        .map(|(name, p)| (label(&name), p))
                         .collect();
                     // A to Z, as the other lists of names are; entries without a name of their
                     // own ("Item 302") after the named ones. Each list keeps its rows in place
                     // while it is edited, as names don't change.
-                    let unnamed: std::collections::HashSet<&str> = list.iter().filter(|(id, _)| !l.names.is_empty() && id.parse::<f64>().is_ok() && !l.names.iter().any(|(i, _)| i == id)).map(|(_, p)| p.as_str()).collect();
+                    let unnamed: std::collections::HashSet<&str> = list.iter().filter(|(id, _)| (ffpr.is_some() || !l.names.is_empty()) && id.parse::<f64>().is_ok() && named(id).is_none() && !l.names.iter().any(|(i, _)| i == id)).map(|(_, p)| p.as_str()).collect();
                     shown.sort_by(|a, b| unnamed.contains(a.1.as_str()).cmp(&unnamed.contains(b.1.as_str())).then_with(|| natural_cmp(&a.0, &b.0)));
                     // In columns where the window is wide, so a long list doesn't leave most of the panel empty;
                     // a long one scrolls in a box of steady size, as the other screens' lists do.
@@ -1362,6 +1496,19 @@ const HEADING_W: f32 = 120.0;
 pub(crate) mod tests {
     use super::*;
     use serde_json::json;
+
+    #[test]
+    fn tables_fill_the_width_they_have() {
+        // Narrow and long: side by side, never more than four blocks or fewer than five rows each.
+        assert!(table_shape(200.0, 1100.0, 60, 1) == TableShape::Blocks(4));
+        assert!(table_shape(200.0, 1100.0, 12, 1) == TableShape::Blocks(2));
+        assert!(table_shape(200.0, 1100.0, 4, 1) == TableShape::Blocks(1));
+        assert!(table_shape(600.0, 1100.0, 60, 4) == TableShape::Blocks(1));
+        // Too wide: a few rows with many values are turned, a long table scrolls.
+        assert!(table_shape(1500.0, 1100.0, 4, 12) == TableShape::Turned);
+        assert!(table_shape(1500.0, 1100.0, 30, 12) == TableShape::Blocks(1));
+        assert!(table_shape(1500.0, 1100.0, 0, 12) == TableShape::Blocks(1));
+    }
 
     fn put(root: &mut Value, ptr: &str, v: Value) {
         let mut cur = root;
@@ -2093,8 +2240,8 @@ fn short_item_name(name: &str) -> String {
             return in_words(value);
         }
     }
-    // A written name can hold a dot too, such as `7.62 x 51mm`.
-    if !name.contains('/') && (!name.contains('.') || name.contains(' ')) {
+    // A written name can hold a dot too, such as `7.62 x 51mm` or `T.T.`.
+    if !name.contains('/') && (!name.contains('.') || name.contains(' ') || name.ends_with('.')) {
         // "tutorial_BIS" is a code too, only without a path in front. A numbered one ("01_02") reads best as it is.
         if !name.contains('_') || name.contains(' ') || name.starts_with(|c: char| c.is_ascii_digit()) {
             return name.to_string();
