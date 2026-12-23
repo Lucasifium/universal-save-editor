@@ -8,6 +8,11 @@
 - We Happy Few: new screen for everything you carry and the skills you have learned.
 - Ferocious: new screen for cash, health, armor, materials and ammo.
 - Prince of Persia: The Lost Crown: new screen for Time Crystals, Xerxes Coins, potions, amulet slots and upgrades.
+- Gato Roboto: new screen for maximum health and the colour palettes.
+- Ben 10: Power Trip: new screen for alien points and the upgrade level of each alien.
+- Kaze and the Wild Masks: new screen for completed levels, bonus rooms and letters.
+- DuckTales: Remastered: new screen for the money you can spend.
+- Tables too wide for the window show a scroll bar, so no column goes unnoticed.
 - Cronos: The New Dawn: new screen for Energy, crafting resources and every stack of ammo and healing items.
 - Amnesia: Rebirth: new screen for matchbooks, oil, laudanum and everything else you carry.
 - Amnesia: The Bunker: new screen for health, generator fuel and everything in the bag.

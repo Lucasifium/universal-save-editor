@@ -1325,6 +1325,10 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Secret of Mana (2018)", "rpg"),
     ("Stranger of Paradise: Final Fantasy Origin", "soulslike"),
     ("Supermarket Simulator", "simulation"),
+    ("DuckTales: Remastered", "action"),
+    ("Kaze and the Wild Masks", "action"),
+    ("Ben 10: Power Trip", "action"),
+    ("Gato Roboto", "action"),
 ];
 
 #[cfg(test)]
