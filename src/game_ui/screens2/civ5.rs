@@ -27,7 +27,7 @@ pub fn civ5(ui: &mut Ui, cx: &mut GameCtx) {
     });
     if !civs.is_empty() {
         panel(ui, "Civilizations", |ui| {
-            egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("civ5_scroll").show_locked(ui, |ui| {
+            egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("civ5_scroll").show_wide(ui, |ui| {
                 egui::Grid::new("civ5_grid").num_columns(if gold { 3 } else { 2 }).striped(true).spacing([14.0, 6.0]).show(ui, |ui| {
                     ui.strong(tr("Civilization"));
                     ui.strong(tr("Played by"));

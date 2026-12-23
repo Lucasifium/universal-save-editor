@@ -70,7 +70,7 @@ fn p5s_personas(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
     }
     panel(ui, "Level and skills", |ui| {
         let skills = skill_widths(ui, cx, held.iter().map(|(_, p)| p.as_str()));
-        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("p5s_personas_s").show_locked(ui, |ui| {
+        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("p5s_personas_s").show_wide(ui, |ui| {
             egui::Grid::new("p5s_personas").striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
                 ui.strong(tr("Persona"));
                 ui.strong(tr("Level"));

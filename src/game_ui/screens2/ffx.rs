@@ -23,7 +23,7 @@ pub fn ffx(ui: &mut Ui, cx: &mut GameCtx) {
                 }
                 for (title, cols) in [(group.to_string(), &COLS[..]), (trf("{0}: without equipment", &[&crate::i18n::tr_any(group)]), &BASE[..]), (trf("{0}: growth", &[&crate::i18n::tr_any(group)]), &GROW[..])] {
                     panel(ui, &title, |ui| {
-                        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt(("ffx_s", &title)).show_locked(ui, |ui| {
+                        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt(("ffx_s", &title)).show_wide(ui, |ui| {
                             egui::Grid::new(("ffx_g", &title)).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
                                 ui.label("");
                                 for h in cols {
@@ -135,7 +135,7 @@ fn ffx_gear(ui: &mut Ui, cx: &mut GameCtx) {
             ui.strong(crate::i18n::tr_any(kind));
             let base = format!("/Equipment/{who}/{kind}");
             let pieces = keys(cx, &base);
-            egui::ScrollArea::horizontal().id_salt(("ffx_gear_s", kind)).show(ui, |ui| {
+            egui::ScrollArea::horizontal().id_salt(("ffx_gear_s", kind)).show_wide(ui, |ui| {
                 egui::Grid::new(("ffx_gear", who, kind)).num_columns(6).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
                     ui.label("");
                     ui.strong(tr("Slots"));

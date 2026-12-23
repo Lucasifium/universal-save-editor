@@ -62,7 +62,7 @@ pub fn yakuza_de(ui: &mut Ui, cx: &mut GameCtx) {
             ("Max MP", "heat/m_max"),
         ];
         panel(ui, "Party", |ui| {
-            egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("yde_party_s").show_locked(ui, |ui| {
+            egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("yde_party_s").show_wide(ui, |ui| {
                 egui::Grid::new("yde_party").striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
                     ui.label("");
                     for (h, _) in COLS {

@@ -141,7 +141,7 @@ fn persona_empty(cx: &GameCtx, base: &str) -> bool {
 /// record at `base` belongs to as well (`base` itself, or what holds its `/Persona`).
 pub(super) fn persona_numbers(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(String, String)], hp: bool) {
     const STATS: [&str; 7] = ["Level", "Experience", "Strength", "Magic", "Endurance", "Agility", "Luck"];
-    egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt((id, "s")).show_locked(ui, |ui| {
+    egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt((id, "s")).show_wide(ui, |ui| {
         egui::Grid::new(id).striped(true).spacing([16.0, 4.0]).show(ui, |ui| {
             ui.label("");
             if hp {
@@ -192,7 +192,7 @@ pub(super) fn persona_names(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(St
         let paths: Vec<String> = rows.iter().map(|(_, p)| join(p, k)).collect();
         cx.choice_width(ui, paths.iter().map(String::as_str)).unwrap_or(0.0).max(150.0)
     });
-    egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt((id, "s")).show_locked(ui, |ui| {
+    egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt((id, "s")).show_wide(ui, |ui| {
         egui::Grid::new(id).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
             ui.label("");
             ui.strong(tr("Persona"));

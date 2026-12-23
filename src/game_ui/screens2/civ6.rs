@@ -22,7 +22,7 @@ pub fn civ6(ui: &mut Ui, cx: &mut GameCtx) {
     });
     panel(ui, "Civilizations", |ui| {
         // Wider than a phone: the table scrolls sideways instead of pushing the panel off the screen.
-        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("civ6_scroll").show_locked(ui, |ui| {
+        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("civ6_scroll").show_wide(ui, |ui| {
             let gold = civs.iter().any(|c| cx.get(&format!("{c}/Gold")).is_some());
             egui::Grid::new("civ6_grid").num_columns(if gold { 7 } else { 6 }).striped(true).spacing([14.0, 6.0]).show(ui, |ui| {
                 for h in ["Civilization", "Leader", "Player", "Played by", "Their turn", "Alive", "Gold"] {
@@ -117,7 +117,7 @@ pub fn civ7(ui: &mut Ui, cx: &mut GameCtx) {
         fact(ui, "Human players", &humans.to_string(), accent);
     });
     panel(ui, "Civilizations", |ui| {
-        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("civ7_scroll").show_locked(ui, |ui| {
+        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("civ7_scroll").show_wide(ui, |ui| {
             egui::Grid::new("civ7_grid").num_columns(6).striped(true).spacing([14.0, 6.0]).show(ui, |ui| {
                 for h in ["Civilization", "Leader", "Played by", "Alive", "Gold", "Influence"] {
                     ui.strong(crate::i18n::tr_any(h));

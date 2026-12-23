@@ -1072,6 +1072,9 @@ mod tests {
 /// something to scroll: at its top or bottom the wheel does nothing, instead of moving the page
 /// behind it (egui passes the rest of the wheel on to the surrounding area).
 pub trait ScrollLock {
+    /// For a table that may be wider than the window: a solid bar, only there when it overflows,
+    /// shows that more columns follow.
+    fn show_wide<R>(self, ui: &mut Ui, add: impl FnOnce(&mut Ui) -> R) -> egui::scroll_area::ScrollAreaOutput<R>;
     fn show_locked<R>(self, ui: &mut Ui, add: impl FnOnce(&mut Ui) -> R) -> egui::scroll_area::ScrollAreaOutput<R>;
     fn show_rows_locked<R>(self, ui: &mut Ui, row_height: f32, rows: usize, add: impl FnOnce(&mut Ui, std::ops::Range<usize>) -> R) -> egui::scroll_area::ScrollAreaOutput<R>;
 }
@@ -1090,7 +1093,21 @@ fn lock_wheel(ui: &Ui, content: egui::Vec2, inner: egui::Rect) {
     }
 }
 
+/// A solid scroll bar with its handle in the text colour: the button colour is too close to the track.
+pub fn solid_bar() -> egui::style::ScrollStyle {
+    egui::style::ScrollStyle { foreground_color: true, ..egui::style::ScrollStyle::solid() }
+}
+
 impl ScrollLock for egui::ScrollArea {
+    fn show_wide<R>(self, ui: &mut Ui, add: impl FnOnce(&mut Ui) -> R) -> egui::scroll_area::ScrollAreaOutput<R> {
+        let usual = std::mem::replace(&mut ui.style_mut().spacing.scroll, solid_bar());
+        let out = self.show_locked(ui, |ui| {
+            ui.style_mut().spacing.scroll = usual;
+            add(ui)
+        });
+        ui.style_mut().spacing.scroll = usual;
+        out
+    }
     fn show_locked<R>(self, ui: &mut Ui, add: impl FnOnce(&mut Ui) -> R) -> egui::scroll_area::ScrollAreaOutput<R> {
         let out = self.show(ui, add);
         lock_wheel(ui, out.content_size, out.inner_rect);

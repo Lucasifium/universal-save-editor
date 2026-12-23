@@ -6,6 +6,7 @@ use crate::i18n::{tr, trf, tx};
 use crate::widgets::ListBox as _;
 use eframe::egui::{self, Ui};
 use serde_json::Value;
+use crate::widgets::ScrollLock;
 
 const CLASSES: &str = "/UserProgression/PVE/perksProgressionJson/data";
 /// Where the weapons are: older versions of the game keep them with everything else, later ones
@@ -172,7 +173,7 @@ fn classes(ui: &mut Ui, cx: &mut GameCtx) {
         apply(cx, left);
     }
     panel(ui, tr("Classes"), |ui| {
-        egui::ScrollArea::horizontal().id_salt("wwz_classes").show(ui, |ui| {
+        egui::ScrollArea::horizontal().id_salt("wwz_classes").show_wide(ui, |ui| {
             egui::Grid::new("wwz_class_grid").num_columns(4).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
                 for h in [tr("Class"), tr("Level"), tr("Experience"), tr("Prestige")] {
                     grid_head(ui, h);

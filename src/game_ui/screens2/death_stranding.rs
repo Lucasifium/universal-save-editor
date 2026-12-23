@@ -16,7 +16,7 @@ pub fn death_stranding1(ui: &mut Ui, cx: &mut GameCtx) {
         return;
     }
     panel(ui, "Facility material stocks", |ui| {
-        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ds1_s").show_locked(ui, |ui| {
+        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ds1_s").show_wide(ui, |ui| {
             egui::Grid::new("ds1_g").striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
                 ui.strong(tr("Facility"));
                 ui.strong(tr("Connection"));

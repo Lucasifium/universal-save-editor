@@ -28,7 +28,7 @@ pub fn ffxv(ui: &mut Ui, cx: &mut GameCtx) {
         };
         let title = if group == "Party" { "Party" } else { "Guests and other characters" };
         panel(ui, title, |ui| {
-            egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt(("ffxv_s", group)).show_locked(ui, |ui| {
+            egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt(("ffxv_s", group)).show_wide(ui, |ui| {
                 egui::Grid::new(("ffxv_g", group)).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
                     ui.label("");
                     for h in COLS {

@@ -26,7 +26,7 @@ pub fn death_stranding2(ui: &mut Ui, cx: &mut GameCtx) {
     let stocks: Vec<String> = names.iter().flat_map(|n| crate::fmt::ds2::MATERIALS.map(|m| join(&join("/Facilities", n), m))).collect();
     let width = cx.box_width(ui, stocks.iter().map(String::as_str)).max(72.0);
     panel(ui, "Facility material stocks", |ui| {
-        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ds2_s").show_locked(ui, |ui| {
+        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ds2_s").show_wide(ui, |ui| {
             egui::Grid::new("ds2_g").striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
                 ui.strong(tr("Facility"));
                 ui.strong(tr("Connection"));

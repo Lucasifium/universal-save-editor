@@ -171,7 +171,7 @@ fn xcom2_details(ui: &mut Ui, cx: &mut GameCtx, soldiers: &[String], chimera: bo
         if let Some(Value::Array(tree)) = cx.get(&format!("{b}/Abilities")).cloned() {
             ui.add_space(4.0);
             ui.strong(tr("Abilities"));
-            egui::ScrollArea::horizontal().id_salt("xcom2_tree_s").show(ui, |ui| egui::Grid::new("xcom2_tree").striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+            egui::ScrollArea::horizontal().id_salt("xcom2_tree_s").show_wide(ui, |ui| egui::Grid::new("xcom2_tree").striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
                 for (r, rank) in tree.iter().enumerate() {
                     // Tree row 0 is what a Squaddie learns.
                     // Row names as other screens' grids have them; the boxes greyed out are what says read-only.
@@ -206,7 +206,7 @@ fn xcom2_details(ui: &mut Ui, cx: &mut GameCtx, soldiers: &[String], chimera: bo
         if let Some(Value::Array(gear)) = cx.get(&format!("{b}/Equipment")).cloned() {
             ui.add_space(4.0);
             ui.strong(tr("Equipment"));
-            egui::ScrollArea::horizontal().id_salt("xcom2_gear_s").show(ui, |ui| egui::Grid::new("xcom2_gear").striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+            egui::ScrollArea::horizontal().id_salt("xcom2_gear_s").show_wide(ui, |ui| egui::Grid::new("xcom2_gear").striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
                 for g in &gear {
                     ui.label(xcom2_slot(g["Slot"].as_str().unwrap_or_default()));
                     ui.label(template_words(g["Item"].as_str().unwrap_or_default())); // i18n-ok: a name from the save

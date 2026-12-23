@@ -6,6 +6,7 @@ use crate::i18n::tr;
 use crate::widgets;
 use eframe::egui::{self, Ui};
 use serde_json::{json, Value};
+use crate::widgets::ScrollLock;
 
 const HARD: &str = "/data/hardgot";
 
@@ -74,7 +75,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             }
             ui.add_space(6.0);
         }
-        egui::ScrollArea::horizontal().id_salt("throne_unlocks").show(ui, |ui| {
+        egui::ScrollArea::horizontal().id_salt("throne_unlocks").show_wide(ui, |ui| {
             egui::Grid::new("throne_unlocks").num_columns(CROWNS.len() + 3).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
                 for head in [tr("Mutant"), tr("Unlocked"), tr("B-skin")].into_iter().chain(CROWNS) {
                     ui.strong(head); // i18n-ok: translated above, or a crown's own name

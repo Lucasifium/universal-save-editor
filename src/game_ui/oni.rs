@@ -275,7 +275,7 @@ fn attributes(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
     }
     heading(ui, "Attributes");
     super::row_columns(ui, 420.0, rows.len(), |ui, range, col| {
-        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt(("oni_attr_scroll", col)).show_locked(ui, |ui| {
+        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt(("oni_attr_scroll", col)).show_wide(ui, |ui| {
             egui::Grid::new(("oni_attr", base, col)).num_columns(3).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
                 ui.strong(tr("Attribute"));
                 ui.strong(tr("Level"));

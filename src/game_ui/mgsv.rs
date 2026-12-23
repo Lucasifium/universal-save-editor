@@ -105,7 +105,7 @@ fn resources(ui: &mut Ui, cx: &mut GameCtx) {
             }
         }
         // Wider than a phone: the table scrolls sideways instead of pushing the panel off the screen.
-        ScrollArea::horizontal().auto_shrink([false, true]).id_salt("mgsv_res_scroll").show_locked(ui, |ui| {
+        ScrollArea::horizontal().auto_shrink([false, true]).id_salt("mgsv_res_scroll").show_wide(ui, |ui| {
             Grid::new("mgsv_res").num_columns(5).spacing([14.0, 4.0]).show(ui, |ui| {
                 ui.strong(tr("Resource"));
                 ui.strong(tr("Owned"));
@@ -214,7 +214,7 @@ fn research(ui: &mut Ui, cx: &mut GameCtx) {
         };
         let widths = [170.0, 70.0, 110.0, 110.0];
         let heads = [tr("Item"), tr("Grade"), tr("Developed"), tr("Available")];
-        ScrollArea::horizontal().auto_shrink([false, true]).id_salt("mgsv_research_h").show_locked(ui, |ui| {
+        ScrollArea::horizontal().auto_shrink([false, true]).id_salt("mgsv_research_h").show_wide(ui, |ui| {
             ui.horizontal(|ui| {
                 ui.spacing_mut().item_spacing.x = 6.0;
                 for (w, h) in widths.iter().zip(heads) {
@@ -345,7 +345,7 @@ fn staff(ui: &mut Ui, cx: &mut GameCtx) {
         };
         let widths = [84.0, 156.0, 156.0, 156.0, 92.0, 92.0, 92.0];
         let heads = ["Slot", "Section", "Rank", "Skill", "Morale", "Proficiency", "Stat bonus"];
-        ScrollArea::horizontal().auto_shrink([false, true]).id_salt("mgsv_staff_h").show_locked(ui, |ui| {
+        ScrollArea::horizontal().auto_shrink([false, true]).id_salt("mgsv_staff_h").show_wide(ui, |ui| {
             ui.horizontal(|ui| {
                 ui.spacing_mut().item_spacing.x = 6.0;
                 for (w, h) in widths.iter().zip(heads) {

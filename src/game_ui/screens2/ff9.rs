@@ -23,7 +23,7 @@ pub fn ff9(ui: &mut Ui, cx: &mut GameCtx) {
     };
     const COLS: [&str; 10] = ["Level", "Experience", "HP", "Max HP", "MP", "Max MP", "Strength", "Magic", "Spirit", "Speed"];
     panel(ui, "Party", |ui| {
-        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ff9_scroll").show_locked(ui, |ui| {
+        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ff9_scroll").show_wide(ui, |ui| {
             egui::Grid::new(("ff9_party", t)).num_columns(COLS.len() + 1).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
                 ui.label("");
                 for h in COLS {

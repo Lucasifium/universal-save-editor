@@ -15,7 +15,7 @@ pub fn ff7_remake(ui: &mut Ui, cx: &mut GameCtx) {
         }
     });
     panel(ui, "Party", |ui| {
-        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ff7r_scroll").show_locked(ui, |ui| {
+        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ff7r_scroll").show_wide(ui, |ui| {
         egui::Grid::new("ff7r_party").num_columns(7).striped(true).spacing([12.0, 4.0]).show(ui, |ui| {
             for h in ["", "Level", "HP", "Max HP", "MP", "Max MP", "Experience"] {
                 ui.strong(crate::i18n::tr_any(h));

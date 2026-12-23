@@ -33,7 +33,7 @@ pub fn ffx2(ui: &mut Ui, cx: &mut GameCtx) {
     // Saves of the American PlayStation 2 release keep no level.
     let cols: Vec<&str> = COLS.into_iter().filter(|k| cx.get(&format!("/Party/Yuna/{k}")).is_some()).collect();
     panel(ui, "Party", |ui| {
-        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ffx2_scroll").show_locked(ui, |ui| {
+        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ffx2_scroll").show_wide(ui, |ui| {
             egui::Grid::new("ffx2_party").num_columns(cols.len() + 1).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
                 ui.label("");
                 for h in &cols {

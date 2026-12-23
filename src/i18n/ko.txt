@@ -64048,6 +64048,99 @@ This save fits more than one game:
 These games keep their saves the same way. Pick the one you play.
 = 이 게임들은 같은 방식으로 저장합니다. 플레이하는 게임을 고르세요.
 
+# DuckTales: Remastered
+
+save0.sav from %APPDATA%\\Wayforward Technologies\\DuckTales, one file per slot. Money. Close the game first.
+= %APPDATA%\Wayforward Technologies\DuckTales의 save0.sav, 슬롯마다 파일 하나. 돈. 먼저 게임을 종료하세요.
+Scrooge
+= 스크루지
+
+# Kaze and the Wild Masks
+
+savefile.kaz from the game's Steam cloud folder. Levels. Close the game first.
+= 게임의 Steam 클라우드 폴더에 있는 savefile.kaz. 레벨. 먼저 게임을 종료하세요.
+Game screen: levels
+= 게임 화면: 레벨
+Bonus 1
+= 보너스 1
+Bonus 2
+= 보너스 2
+
+# Ben 10: Power Trip
+
+SaveData0.save from AppData\\LocalLow\\PHL Collective\\Ben 10-2. Alien points and alien upgrades. Close the game first.
+= AppData\LocalLow\PHL Collective\Ben 10-2의 SaveData0.save. 에일리언 포인트, 에일리언 강화. 먼저 게임을 종료하세요.
+Game screen: alien points and alien upgrades
+= 게임 화면: 에일리언 포인트, 에일리언 강화
+Alien points
+= 에일리언 포인트
+Alien upgrades (0 to 3)
+= 에일리언 강화(0~3)
+Heatblast
+= Heatblast
+Four Arms
+= Four Arms
+Cannonbolt
+= Cannonbolt
+Grey Matter
+= Grey Matter
+Wildvine
+= Wildvine
+XLR8
+= XLR8
+Upgrade (Mechamorph)
+= Upgrade (Mechamorph)
+Diamondhead
+= Diamondhead
+Overflow
+= Overflow
+Stinkfly
+= Stinkfly
+Omnitrix
+= Omnitrix
+
+# Gato Roboto
+
+save0.ini to save2.ini from %LOCALAPPDATA%\\GatoRoboto_patch_1_1\\default. Maximum health and palettes. Close the game first.
+= %LOCALAPPDATA%\GatoRoboto_patch_1_1\default의 save0.ini~save2.ini. 최대 체력, 팔레트. 먼저 게임을 종료하세요.
+Game screen: maximum health and palettes
+= L최대 체력, 팔레트
+Palette 2
+= 팔레트 2
+Palette 3
+= 팔레트 3
+Palette 4
+= 팔레트 4
+Palette 5
+= 팔레트 5
+Palette 6
+= 팔레트 6
+Palette 7
+= 팔레트 7
+Palette 8
+= 팔레트 8
+Palette 9
+= 팔레트 9
+Palette 10
+= 팔레트 10
+Palette 11
+= 팔레트 11
+Palette 12
+= 팔레트 12
+Palette 13
+= 팔레트 13
+Palette 14
+= 팔레트 14
+Palette 15
+= 팔레트 15
+Palettes
+= 팔레트
+K
+= K
+Z
+= Z
+Kiki
+= 키키
 *.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
 = Documents\My Games\Amnesia Rebirth\Main\<user>의 *.sav. 타시가 가진 모든 물건의 수량(성냥첩, 기름, 아편 팅크 등). 먼저 게임을 종료하세요.
 

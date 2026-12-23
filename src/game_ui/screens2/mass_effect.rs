@@ -157,7 +157,7 @@ fn power_upgrades(ui: &mut Ui, cx: &mut GameCtx, base: &str, id: &str) {
     }
     ui.push_id(id, |ui| {
         panel(ui, "Power upgrades", |ui| {
-            egui::ScrollArea::horizontal().id_salt("table").show(ui, |ui| {
+            egui::ScrollArea::horizontal().id_salt("table").show_wide(ui, |ui| {
                 egui::Grid::new("upgrades").striped(true).spacing([16.0, 4.0]).show(ui, |ui| {
                     ui.strong(tr("Power"));
                     for n in 4..=6 {
