@@ -173,7 +173,7 @@ pub fn tr_any(s: &str) -> &str {
 
 /// Whether the catalog of the language in use has `s`, be it a text that stays the same there.
 pub fn known(s: &str) -> bool {
-    table(CURRENT.load(Ordering::Relaxed)).is_some_and(|t| t.contains_key(s))
+    table(chosen::get()).is_some_and(|t| t.contains_key(&pack::text_id(s)))
 }
 
 /// Whether at least half of these names are in the catalog of the language in use. A list of a
