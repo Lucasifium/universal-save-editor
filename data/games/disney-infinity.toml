@@ -1,0 +1,21 @@
+name = "Disney Infinity"
+tab = "Collection"
+accent = [70, 90, 200]
+kind = "Disney Infinity save"
+markers = ["/HannahStats/INV_SPARKS"]
+subtitle = '''P0 from %APPDATA%\Disney Interactive\Disney Infinity <N>.0\<account>\SavedGame\win32. Sparks, and the money of each play set. Close the game first.'''
+tiles = [
+    ["Sparks", "/HannahStats/INV_SPARKS"],
+]
+
+[[sections]]
+title = "Money"
+rows = [
+    ["Sparks", "/HannahStats/INV_SPARKS"],
+    ["Money (Cars)", "/HannahStats/INV_CARS_CASH"],
+    ["Money (The Incredibles)", "/HannahStats/INV_NSA_BUCKS"],
+    ["Crystals (Toy Story)", "/HannahStats/INV_SPACE_CRYSTAL"],
+    ["Money (Monsters University)", "/HannahStats/INV_MONSTERS_CURRENCY"],
+    ["Money (The Lone Ranger)", "/HannahStats/INV_LONERANGER_CURRENCY"],
+    ["Money (Pirates of the Caribbean)", "/HannahStats/INV_PIRATES_CURRENCY"],
+]
