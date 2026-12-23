@@ -447,6 +447,14 @@
 - Rally Mechanic Simulator: new screen for money, level, experience and fame.
 - Redeemer: new screen for tablets, manuscripts and the level of every weapon and style.
 - Runbow: new screen for the medals of the adventure and of the space adventure.
+- Sunless Sea: new screen for Echoes, fuel, supplies, crew, hull, terror and the captain's five stats.
+- Tharsis: new screen for supplies, hull and research, and the health, dice and stress of the crew.
+- The Hong Kong Massacre: new screen for points, unlocked levels and the upgrades of all four weapons.
+- Stirring Abyss: new screen for marrow, clues and supplies, and the level, health, sanity and attributes of every diver.
+- X-Morph: Defense: new screen for upgrade points, skill points, finished missions, and the weapons and towers you have.
+- Command & Conquer: Red Alert 2: new screen for credits of every side.
+- Costume Quest: new screen for candy, experience, battle stamps, costume patterns and costume pieces.
+- Costume Quest 2: new screen for candy, experience, costume patterns, pieces and upgrades.
 
 ## 0.9.16
 

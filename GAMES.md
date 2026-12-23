@@ -138,7 +138,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (41)</summary>
+<summary><strong>C</strong> (44)</summary>
 
 | Game | Screen |
 |---|---|
@@ -169,9 +169,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Clicker Heroes | *Clicker*: gold, rubies, hero souls, ancient souls, primal souls, the highest zones, multipliers, and every hero's and outsider's level, from the Steam version's save. |
 | Clive Barker's Undying | *Patrick*: health, mana, ammo, health vials, amplifiers, dynamite and ether traps |
 | Coffin Dodgers | *Garage*: coins, experience, and the level of each kart upgrade. |
+| Command & Conquer: Red Alert 2 | *Sides*: credits of every side. |
 | Content Warning | *Crew*: money, the day, the day of the current quota and the views counted towards it, from `Save0.bin`, `Save1.bin` or `Save2.bin`. |
 | Cookie Clicker | *Bakery*: cookies in the bank and baked, counters, ascensions and the number of every building. Paste in the text from Options > Export save. |
 | Core Keeper | *Character*: click a slot to add, swap or remove an item by name, in the backpack and in all three equipment sets. Skill levels, talents, Ancient Coins and the character type. Repair everything and Max crafting materials buttons. |
+| Costume Quest | *Party*: candy, experience, battle stamps, costume patterns and costume pieces. |
+| Costume Quest 2 | *Party*: candy, experience, costume patterns, pieces and upgrades. |
 | Crimsonland | *Statistics*: kills, shots fired and hit, nests destroyed, deaths, high scores and how often you played each mode, from `1.xml` in the profiles folder. |
 | CrossCode | *Lea*, from `cc.save`: credits, level and experience of the auto save and every save slot, the auto save's skill points in the five elements, the count of every food, trade item and piece of gear by name (up to 99), and what Lea wears. *Max crafting materials* fills the trade items you have. Key items are left alone, and slots you don't change stay as they were. |
 | Crusader Kings II | *Empire*: the ruler's wealth, prestige, piety and attributes. Ironman saves can be edited too, dates included. |
@@ -854,7 +857,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (107)</summary>
+<summary><strong>S</strong> (109)</summary>
 
 | Game | Screen |
 |---|---|
@@ -944,6 +947,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Stellar Blade | *Eve*: health, shield, stamina, the Beta, Burst and Tachy gauges, level, experience and skill points, the play time and difficulty, and every item by name with its count. Add Nano Suits, hairstyles, glasses, earrings, outfits for Adam and Lily, drone packs, gear and Exospines you don't have yet. A *Max crafting materials* button sets the six nano-element and polymer materials you already have to 1,000 each. |
 | Stellaris | *Empire*: the empire's name, energy, minerals, food, alloys, consumer goods, influence and unity up front, and every resource in the stockpile. *Systems*: a galaxy map with every system, hyperlane and empire's territory. Click a system to open it, scroll, pinch or use the +/- buttons to zoom, and drag to move. System names show up close, and there is a searchable list of systems. For the chosen system you can change a planet's class (between the habitable classes for a colony, any ordinary class for an empty world) and size, swap its deposits for other kinds, add new planets and moons (class, size and orbit, named after their system or planet as the game names them), and remove ordinary bodies, but not stars, colonies, or bodies with a station, megastructure, anomaly, dig site or story role. Give a body new deposits of any kind the galaxy has (resource deposits only on uncolonised bodies, where they are mined), rename the system and its bodies, and add or cut hyperlanes. Both ends of a lane change together, and a new lane gets the length the game would give it. New star systems: click a spot on the map, pick the star (single stars, black holes, pulsars, neutron stars), name it and choose hyperlanes to nearby systems. Planets can be added once the save is reopened. *Leaders*: your leaders' level (1 to 10) and age, with their class and traits. *Research*: progress on the current physics, society and engineering technology, stored research points, and a list of what you know. Ironman saves open the same way, but the game may stop awarding achievements for an edited campaign. For versions 4.4 to 4.6. |
 | Steven Universe: Unleash the Light | *Gems*: light bits, and the level, experience, skill points and health of every character, for each save slot. |
+| Stirring Abyss | *Mission*: marrow, clues and supplies, and the level, health, sanity and attributes of every diver. |
 | Stoneshard | *Character*: level, experience, ability points, unspent attribute points and the six attributes of a character's `data.sav`. Open it from its own folder. |
 | Stormworks: Build and Rescue | *Career*: money, missions completed and failed, loot found, the date and time, and the difficulty and game mode switches, from the career's `scene.xml`. Vehicles and unlocked components stay in the Tree. |
 | Stranded Deep | *Survivor*: health, food, water, sleep, the five skills, the crafting recipes you know and the day count. |
@@ -956,6 +960,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Subsistence | *Survivor*: the day and time, health, strength, hunger, hydration, proteins, and fruit and vegetables. |
 | Sudeki | *Party*: money, and each character's HP and SP |
 | SULFUR | *Supplies*: SulfCoins, every kind of ammo you carry, and the flags for a finished hardcore run and used cheats. |
+| Sunless Sea | *Captain*: Echoes, fuel, supplies, crew, hull, terror and the captain's five stats. |
 | Super Lucky's Tale | *Lucky*: coins, lives and points. |
 | Super Stunt Spectacular | *Driver*: points to spend, career level and best scores. |
 | Superdimension Neptune VS Sega Hard Girls | *Party*: each character's level, experience, HP and SP. |
@@ -969,7 +974,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (109)</summary>
+<summary><strong>T</strong> (111)</summary>
 
 | Game | Screen |
 |---|---|
@@ -985,6 +990,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Terraria (characters) | Life and mana, permanent upgrades, finished angler quests and golf score, and inventory, coins and ammo, equipment (armor, vanity, dyes, pets) and storage (piggy bank, safe, forge, void vault) as item grids. A **Max crafting materials** button (1.4.4 and later) fills the ores, bars, gems, woods, monster drops and other materials you already have to 9999, and leaves critters, fish and boss summons alone. |
 | Terraria (worlds) | A map editor: pan and zoom the whole world and see what every tile is. Points of interest include shimmer, Enchanted Sword shrines, dungeon biome chests and other dungeon chests, Jungle Temple chests, Plantera's Bulbs, Life Fruit, orbs and hearts, altars, larvae, the Jungle Temple, hives, marble and granite caves, spider nests, glowing mushrooms and meteorites, and each kind and every marker can be hidden. Paint blocks, walls and liquids, erase them, and move the spawn point. Chests and furniture are left alone, and each stroke is one undo step. Also the world settings (name, difficulty, evil, hardmode, time, spawn and dungeon), special seeds, bosses defeated, events, rescued NPCs, every chest's contents (with search), signs and the town NPCs' homes. |
 | TerraTech | *Prospector*: money, and the license level and experience with GSO, GeoCorp, Venture, Hawkeye and the other corporations. |
+| Tharsis | *Mission*: supplies, hull and research, and the health, dice and stress of the crew. |
 | The Adventures of Chris | *Chris*: health, balloons, magic and cookies. |
 | The Ascent | *Characters*: credits, unspent skill points, the three kinds of upgrade components and all eight skills of every character, from `SaveProfiles.sav`. |
 | The Banner Saga | *Caravan*: renown, supplies, morale and people of each caravan, and every hero's rank, kills, stat bonuses and injuries. |
@@ -999,6 +1005,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Elder Scrolls IV: Oblivion Remastered | *Character*: level (the load screen's copy follows), gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside the `.sav`. Needs the compression library of any game on the PC. |
 | The Evil Within | *Sebastian*: green gel, trap parts, weapon upgrade levels and stat upgrades, from `inventory.zwei`. |
 | The Forest | *Survivor*: health, stamina, energy, fullness, thirst, sanity, strength, flashlight battery and chainsaw fuel, and every item the player carries with its amount and the limit the game stores for it. **Add items** puts in more than 80 tools, weapons, foods and materials by name; story items are left out. A **Max crafting materials** button raises rocks, sticks, skulls, rope, bones, skins, rabbit fur and circuit boards to those limits. Works on single-player and multiplayer saves. |
+| The Hong Kong Massacre | *Progress*: points, unlocked levels and the upgrades of all four weapons. |
 | The Last Remnant | *Player* (original PC release, `savegame00` and up): gold, gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts. *Items*: how many of each consumable, material, monster part, captured monster and recipe you carry, with ones you don't have yet, and Max crafting materials. Unions and equipment aren't editable. |
 | The Legend of Heroes: Trails beyond the Horizon | *Party*: mira, G-Tokens, casino tokens, sepith, difficulty, and each character's experience, HP, EP and CP. *Items*: every item by name, including ones you don't have yet, with a *Max crafting materials* button. From `user.dat`. |
 | The Legend of Heroes: Trails in the Sky | *Party*: mira, sepith, and each character's level. *Items*: items, weapons, clothing, shoes, accessories, quartz and ingredients by name, including ones you don't have yet, and a *Max crafting materials* button. From `SVDATnnn.SAV` of the original release. |
@@ -1164,13 +1171,14 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>X</strong> (11)</summary>
+<summary><strong>X</strong> (12)</summary>
 
 | Game | Screen |
 |---|---|
 | X Rebirth | *Pilot*: your credits and name. Large saves take a few seconds to open. |
 | X-COM: Terror from the Deep (original saves) | *Funds*: the money from `LIGLOB.DAT` in a save slot folder of the original game. The other `.DAT` files aren't editable yet. |
 | X-COM: UFO Defense (original saves) | *Funds*: the money from `LIGLOB.DAT` in a save slot folder (`GAME_1` to `GAME_10`) of the original game. The other `.DAT` files aren't editable yet. |
+| X-Morph: Defense | *Campaign*: upgrade points, skill points, finished missions, and the weapons and towers you have. |
 | X2: The Threat | *Pilot*: the credits on your account. |
 | X3: Albion Prelude | *Pilot*: the credits on your account. |
 | X3: Reunion | *Pilot*: the credits on your account. |

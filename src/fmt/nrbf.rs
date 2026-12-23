@@ -927,7 +927,7 @@ mod tests {
         let d = save(&["gold", "fog", "same", "few"], &[string_record(5, "12"), list(2, BLOB + 1), back(2), list(3, 4)].concat());
         let mut doc = parse(&d).unwrap();
         assert_eq!((&doc.view["fog"], &doc.view["same"]), (&"<131073 bytes>".into(), &"<131073 bytes>".into()));
-        assert!(doc.set("/fog", "x".into()).is_err() && doc.set("/same", "x".into()).is_err());
+        assert!(!doc.editable.contains_key("/fog") && !doc.editable.contains_key("/same"));
         doc.set("/few/3", 7.into()).unwrap();
         doc.set("/gold", "9".into()).unwrap();
         let out = doc.to_bytes().unwrap();

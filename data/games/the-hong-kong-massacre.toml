@@ -1,0 +1,61 @@
+name = "The Hong Kong Massacre"
+tab = "Progress"
+accent = [200, 40, 60]
+kind = ".NET BinaryFormatter (GlobalGameStatistics+PlayerData)"
+markers = ["/WeaponUpgradeStatusPistol", "/PlayerGamePoints"]
+subtitle = '''playerSave.thkm from AppData\LocalLow\VRESKI\The Hong Kong Massacre. Points, unlocked levels and the upgrades of all four weapons. Close the game first.'''
+tiles = [
+    ["Points", "/PlayerGamePoints"],
+    ["Levels unlocked", "/LevelsUnlocked"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Points", "/PlayerGamePoints"],
+    ["Levels unlocked", "/LevelsUnlocked"],
+]
+
+[[sections]]
+title = "Pistol"
+rows = [
+    ["Fire rate", "/WeaponUpgradeStatusPistol/IsFireRateUpgraded"],
+    ["Magazine size", "/WeaponUpgradeStatusPistol/IsClipSizeUpgraded"],
+    ["Extra ammo", "/WeaponUpgradeStatusPistol/IsExtraAmmoUpgraded"],
+    ["Unlimited ammo", "/WeaponUpgradeStatusPistol/IsUnlimitedAmmoUpgraded"],
+    ["Dual wield", "/WeaponUpgradeStatusPistol/IsDualWeaponUpgraded"],
+    ["Reload speed", "/WeaponUpgradeStatusPistol/IsReloadSpeedUpgraded"],
+]
+
+[[sections]]
+title = "Shotgun"
+rows = [
+    ["Fire rate", "/WeaponUpgradeStatusShotGun/IsFireRateUpgraded"],
+    ["Magazine size", "/WeaponUpgradeStatusShotGun/IsClipSizeUpgraded"],
+    ["Extra ammo", "/WeaponUpgradeStatusShotGun/IsExtraAmmoUpgraded"],
+    ["Unlimited ammo", "/WeaponUpgradeStatusShotGun/IsUnlimitedAmmoUpgraded"],
+    ["Dual wield", "/WeaponUpgradeStatusShotGun/IsDualWeaponUpgraded"],
+    ["Reload speed", "/WeaponUpgradeStatusShotGun/IsReloadSpeedUpgraded"],
+]
+
+[[sections]]
+title = "SMG"
+rows = [
+    ["Fire rate", "/WeaponUpgradeStatusSMG/IsFireRateUpgraded"],
+    ["Magazine size", "/WeaponUpgradeStatusSMG/IsClipSizeUpgraded"],
+    ["Extra ammo", "/WeaponUpgradeStatusSMG/IsExtraAmmoUpgraded"],
+    ["Unlimited ammo", "/WeaponUpgradeStatusSMG/IsUnlimitedAmmoUpgraded"],
+    ["Dual wield", "/WeaponUpgradeStatusSMG/IsDualWeaponUpgraded"],
+    ["Reload speed", "/WeaponUpgradeStatusSMG/IsReloadSpeedUpgraded"],
+]
+
+[[sections]]
+title = "Rifle"
+rows = [
+    ["Fire rate", "/WeaponUpgradeStatusRifle/IsFireRateUpgraded"],
+    ["Magazine size", "/WeaponUpgradeStatusRifle/IsClipSizeUpgraded"],
+    ["Extra ammo", "/WeaponUpgradeStatusRifle/IsExtraAmmoUpgraded"],
+    ["Unlimited ammo", "/WeaponUpgradeStatusRifle/IsUnlimitedAmmoUpgraded"],
+    ["Dual wield", "/WeaponUpgradeStatusRifle/IsDualWeaponUpgraded"],
+    ["Reload speed", "/WeaponUpgradeStatusRifle/IsReloadSpeedUpgraded"],
+]

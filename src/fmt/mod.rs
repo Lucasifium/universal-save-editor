@@ -138,6 +138,7 @@ pub mod madden;
 pub mod madmax;
 pub mod bugfables;
 pub mod cookieclicker;
+pub mod costume_quest;
 pub mod cotl;
 pub mod hotlinemiami;
 pub mod looseson;
@@ -1832,6 +1833,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if styx::looks(d) {
         if let Ok(t) = styx::parse(d) {
+            return Some(t);
+        }
+    }
+    if costume_quest::looks(d) {
+        if let Ok(t) = costume_quest::parse(d) {
             return Some(t);
         }
     }
