@@ -1,0 +1,15 @@
+name = "Need for Speed: Underground"
+tab = "Player"
+accent = [60, 140, 90]
+kind = "Need for Speed: Underground save"
+markers = ["/Player/Money"]
+subtitle = '''A .ugd file from the NFS Underground folder. Money. Close the game first.'''
+tiles = [
+    ["Name", "/Save/Name"],
+    ["Date", "/Save/Date"],
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"
