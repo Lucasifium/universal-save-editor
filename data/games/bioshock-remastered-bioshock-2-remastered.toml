@@ -1,0 +1,32 @@
+name = "BioShock Remastered / BioShock 2 Remastered"
+tab = "Rapture"
+accent = [30, 110, 120]
+kind = "BioShock Remastered save"
+markers = ["/Save/Game"]
+subtitle = '''Money, ADAM, health, EVE, ammo and supplies in the level you saved in. Close the game first.'''
+tiles = [
+    ["Game", "/Save/Game"],
+    ["Money", "/Player/Money"],
+    ["ADAM", "/Player/ADAM"],
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
+
+[[lists]]
+title = "Components"
+path = "/Components"
+shape = "map"
+
+[lists.max]
+ids = ["*"]
+cap = 50
+estimate = false
+about = "Fills every stack of plain crafting materials here."

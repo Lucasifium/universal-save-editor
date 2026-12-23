@@ -36742,9 +36742,6 @@ Game screen: the player's credits, written to all three places the save keeps th
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = 游戏界面：物品栏中每件武器、服装、饰品、子弹和材料的数量，并带物品名称。存档为 AES-256 加密区块（较新版本末尾带有 HMAC），会为你打开并重新封装
 
-Game screen: the script variables of the save (chapter, quest and story flags) and the dialogue flags, edited in place; character attributes and items are in WORLD.SAV and are not covered
-= 游戏界面：存档的脚本变量（章节、任务和剧情标志）以及对话标志，就地编辑；角色属性和物品位于 WORLD.SAV 中，不在涵盖范围内
-
 Game screen: the squad's experience, each trooper's experience, kills, injuries and mission results, the doctrine points and the stars used
 = 游戏界面：小队的经验、每名士兵的经验、击杀数、受伤情况和任务结果、教义点数以及已使用的星级
 
@@ -56064,6 +56061,875 @@ FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade poin
 Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
 = 游戏界面：生命值、升级点数、已装填弹药，以及携带和储物箱中每种物品的数量
 
+# ATOM RPG and more
+
+A .save file from the save folder. Gold, soul cores, ingots and health. Close the game first.
+= save 文件夹中的 .save 文件。金币、灵魂核心、锭和生命值。请先关闭游戏。
+Game screen: gold, soul cores, ingots and health
+= 游戏界面：金币、灵魂核心、锭和生命值
+A .profile file from the Save folder. Money, upgrade points and items. Close the game first.
+= Save 文件夹中的 .profile 文件。金钱、升级点数和物品。请先关闭游戏。
+Game screen: money, upgrade points and items
+= 游戏界面：金钱、升级点数和物品
+Knowledge fragments
+= 知识碎片
+Ingots, tier 1
+= 锭（1级）
+Ingots, tier 2
+= 锭（2级）
+Ingots, tier 3
+= 锭（3级）
+Highest health
+= 最大生命值
+Shelly
+= 谢莉
+Acceleration boots
+= 加速靴
+Holo Bombshells
+= 全息炸弹女郎
+Power enhancers
+= 力量增强器
+
+# Jedi Knight and more
+
+A .jks file from the folder of a player. Shields, ammo, weapons and Force powers. Close the game first.
+= 玩家文件夹中的 .jks 文件。护盾、弹药、武器和原力能力。请先关闭游戏。
+Game screen: shields, ammo, weapons and Force powers
+= 游戏界面：护盾、弹药、武器和原力能力
+SAVE0 to SAVE7 from the SAVEGAME folder. Credits, rank and upgrades. Close the game first.
+= SAVEGAME 文件夹中的 SAVE0 到 SAVE7。信用点、等级和升级。请先关闭游戏。
+Game screen: credits, rank and upgrades
+= 游戏界面：信用点、等级和升级
+A .blk file from the XBlades folder. Souls and skills. Close the game first.
+= XBlades 文件夹中的 .blk 文件。灵魂和技能。请先关闭游戏。
+Game screen: souls and skills
+= 游戏界面：灵魂和技能
+A .OverdoseSave file from the Saves folder. Gold. Close the game first.
+= Saves 文件夹中的 .OverdoseSave 文件。金币。请先关闭游戏。
+Game screen: gold
+= 游戏界面：金币
+Ayumi
+= 步美
+Belial
+= 彼列
+Jedi rank
+= 绝地等级
+Races finished
+= 完成的比赛
+Places finished
+= 完成的地点
+Bacta tanks
+= 巴克塔罐
+Rail charges
+= 轨道炸弹
+Force Jump
+= 原力跳跃
+Force Speed
+= 原力加速
+Force Seeing
+= 原力视觉
+Force Pull
+= 原力牵引
+Force Healing
+= 原力治疗
+Force Persuasion
+= 原力说服
+Force Blinding
+= 原力致盲
+Force Absorb
+= 原力吸收
+Force Protection
+= 原力防护
+Force Throw
+= 原力投掷
+Force Grip
+= 原力扼喉
+Force Lightning
+= 原力闪电
+Force Destruction
+= 原力毁灭
+Deadly Sight
+= 致命凝视
+Stormtrooper rifle
+= 风暴兵步枪
+Bowcaster
+= 能量弩
+Imperial repeater
+= 帝国连发枪
+Rail detonator
+= 轨道爆破枪
+Concussion rifle
+= 震荡步枪
+Lightsaber
+= 光剑
+BlasTech pistol
+= 布拉斯科手枪
+Scoped rifle
+= 带瞄准镜的步枪
+Tusken prod
+= 塔斯肯电棍
+Carbonite gun
+= 碳凝枪
+Sequencer charges
+= 定序炸药
+Offensive
+= 攻击性能
+Force mana
+= 原力值
+<Steam library>\\steamapps\\common\\Jedi Knight Mysteries of the Sith\\player
+= <Steam library>\steamapps\common\Jedi Knight Mysteries of the Sith\player
+
+# Sonic Adventure DX and Worms
+
+SonicDX01.snc from the SAVEDATA folder. Rings, lives and upgrades. Close the game first.
+= SAVEDATA 文件夹中的 SonicDX01.snc。金环、生命和升级。请先关闭游戏。
+Game screen: rings, lives and upgrades
+= 游戏界面：金环、生命和升级
+SaveGame.xom from the game's save folder. Coins and shop items. Close the game first.
+= 游戏存档文件夹中的 SaveGame.xom。金币和商店物品。请先关闭游戏。
+Game screen: coins and shop items
+= 游戏界面：金币和商店物品
+A .usa file from the Save folder. Coins. Close the game first.
+= Save 文件夹中的 .usa 文件。金币。请先关闭游戏。
+Shop
+= 商店
+Black market rings
+= 黑市金环
+Emblems
+= 徽章
+Metal Sonic emblems
+= 金属索尼克徽章
+Story open
+= 故事已开放
+Light Speed Shoes
+= 光速鞋
+Crystal Ring
+= 水晶环
+Ancient Light
+= 古代之光
+Jet Anklet
+= 喷气脚环
+Rhythm Badge
+= 节奏徽章
+Shovel Claw
+= 铲爪
+Fighting Gloves
+= 格斗手套
+Warrior Feather
+= 战士羽毛
+Long Hammer
+= 长锤
+Jet Booster
+= 喷气推进器
+Laser Blaster
+= 激光枪
+Power Rod
+= 强力钓竿
+Items unlocked
+= 已解锁物品
+Moustaches
+= 胡子
+Voices
+= 语音
+Game styles
+= 游戏风格
+
+# Classic Tomb Raider and PAYDAY: The Heist
+
+A savegame file from the game folder. Medipacks, weapons and ammo. Close the game first.
+= 游戏文件夹中的 savegame 文件。医疗包、武器和弹药。请先关闭游戏。
+Game screen: medipacks, weapons and ammo
+= 游戏界面：医疗包、武器和弹药
+A savegame file from the game folder. Medipacks, flares, weapons and ammo. Close the game first.
+= 游戏文件夹中的 savegame 文件。医疗包、照明棒、武器和弹药。请先关闭游戏。
+Game screen: medipacks, flares, weapons and ammo
+= 游戏界面：医疗包、照明棒、武器和弹药
+save099.sav from the remote folder. Levels, kills and heists. Close the game first.
+= remote 文件夹中的 save099.sav。等级、击杀数和劫案。请先关闭游戏。
+Game screen: levels, kills and heists
+= 游戏界面：等级、击杀数和劫案
+A .sav file from the saves folder. Ammo. Close the game first.
+= saves 文件夹中的 .sav 文件。弹药。请先关闭游戏。
+Game screen: ammo
+= 游戏界面：弹药
+A .sav file from the saves folder. Challenges. Close the game first.
+= saves 文件夹中的 .sav 文件。挑战。请先关闭游戏。
+Game screen: challenges
+= 游戏界面：挑战
+Assault
+= 突击
+Technician
+= 技师
+Sentry gun
+= 哨戒炮
+Trip mine
+= 绊雷
+Total earned
+= 累计获得
+Earned towards the next level
+= 距下一级已获得
+Needed for the next level
+= 下一级所需
+Times downed
+= 倒地次数
+Times in custody
+= 被拘留次数
+Started
+= 已开始
+Heists
+= 劫案
+Medium
+= 中等
+Checkpoints
+= 检查点
+Checkpoints with weapons
+= 有武器的检查点
+Level name
+= 关卡名称
+Save number
+= 存档编号
+Magnum ammo
+= 马格南弹药
+Uzi ammo
+= 乌兹弹药
+Automatic pistol ammo
+= 自动手枪弹药
+M16 ammo
+= M16 弹药
+MP5 ammo
+= MP5 弹药
+Desert Eagle ammo
+= 沙漠之鹰弹药
+HK ammo
+= HK 弹药
+Revolver ammo
+= 左轮手枪弹药
+Revolver or Desert Eagle
+= 左轮手枪或沙漠之鹰
+Revolver or Desert Eagle ammo
+= 左轮手枪或沙漠之鹰弹药
+Shotgun normal ammo
+= 霰弹枪普通弹药
+Shotgun wideshot ammo
+= 霰弹枪散射弹药
+Super grenades
+= 超级榴弹
+Flash grenades
+= 闪光弹
+Crossbow normal ammo
+= 普通弩箭
+Crossbow poison ammo
+= 毒弩箭
+Crossbow explosive ammo
+= 爆炸弩箭
+Grappling gun ammo
+= 钩爪枪弹药
+Laser sight
+= 激光瞄准器
+Binoculars
+= 双筒望远镜
+Binoculars or headset
+= 双筒望远镜或耳机
+Lara
+= 劳拉
+
+# NecroVision and Unreal Tournament 2004
+
+Save.dat from the numbered folder of a save. Health, armor and ammo. Close the game first.
+= 存档编号文件夹中的 Save.dat。生命值、护甲和弹药。请先关闭游戏。
+SP_ and your profile name, ending in .uvx, from the Saves folder. Credits and career stats. Close the game first.
+= Saves 文件夹中以 SP_ 加档案名命名的 .uvx 文件。信用点和生涯数据。请先关闭游戏。
+Game screen: credits and career stats
+= 游戏界面：信用点和生涯数据
+Goals
+= 进球数
+Matches
+= 比赛场数
+Gewehr 98 grenades
+= 98 式步枪榴弹
+SMLE grenades
+= SMLE 榴弹
+Flare gun
+= 信号枪
+Vampire gun
+= 吸血鬼枪
+Vampire gun shells
+= 吸血鬼枪霰弹
+Vampire gun rockets
+= 吸血鬼枪火箭弹
+Vampire gun fire
+= 吸血鬼枪火焰
+Bayonets
+= 刺刀
+Stick grenades
+= 木柄手榴弹
+Stick grenade bundles
+= 集束手榴弹
+Mills bombs
+= 米尔斯手榴弹
+Gas grenades
+= 毒气手榴弹
+Gas lamps
+= 煤气灯
+M4 Carbine
+= M4 Carbine
+M249
+= M249
+RPG-7
+= RPG-7
+BAR 1918
+= BAR 1918
+Gewehr 98
+= Gewehr 98
+Luger
+= Luger
+MG 08-15
+= MG 08-15
+MP 18
+= MP 18
+SMLE
+= SMLE
+Unlimited
+= 无限
+
+# Enslaved, Men of Valor and more
+
+The MAINSAVE file. Tech orbs and ammo. Close the game first.
+= MAINSAVE 文件。科技球和弹药。请先关闭游戏。
+Game screen: tech orbs and ammo
+= 游戏界面：科技球和弹药
+A .usa file from the Save folder. Health, ammo and mission stats. Close the game first.
+= Save 文件夹中的 .usa 文件。生命值、弹药和任务数据。请先关闭游戏。
+Game screen: health, ammo and mission stats
+= 游戏界面：生命值、弹药和任务数据
+A .uvx file from the Saves folder. Career stats. Close the game first.
+= Saves 文件夹中的 .uvx 文件。生涯数据。请先关闭游戏。
+Game screen: career stats
+= 游戏界面：生涯数据
+SteelRats.sav from the SaveGames folder. Junk and riders. Close the game first.
+= SaveGames 文件夹中的 SteelRats.sav。废料和车手。请先关闭游戏。
+Game screen: junk and riders
+= 游戏界面：废料和车手
+skill_manager.bin from the Epistory folder. Skill points. Close the game first.
+= Epistory 文件夹中的 skill_manager.bin。技能点。请先关闭游戏。
+Game screen: skill points
+= 游戏界面：技能点
+Monkey
+= 猴子
+Riders unlocked
+= 已解锁车手
+Lisa
+= 丽莎
+Jimmy
+= 吉米
+Randy
+= 兰迪
+Toshi
+= 托希
+Tech orbs
+= 科技球
+Combat upgrades
+= 战斗升级
+Staff upgrades
+= 战杖升级
+Shield upgrades
+= 护盾升级
+Plasma ammo
+= 等离子弹药
+Stun ammo
+= 眩晕弹药
+5.56 mm ammo
+= 5.56 毫米弹药
+7.62 mm NATO ammo
+= 7.62 毫米北约弹药
+7.62 mm belt ammo
+= 7.62 毫米弹链弹药
+7.62 mm Warsaw Pact ammo
+= 7.62 毫米华约弹药
+.45 ammo
+= .45 口径弹药
+M79 grenades
+= M79 榴弹
+M79 buckshot
+= M79 鹿弹
+RPG-7 rockets
+= RPG-7 火箭弹
+
+# Harry Potter and the Chamber of Secrets
+
+A .usa file from the Save folder. Health, beans, potions and house points. Close the game first.
+= Save 文件夹中的 .usa 文件。生命值、比比多味豆、药水和学院分。请先关闭游戏。
+Game screen: health, beans, potions and house points
+= 游戏界面：生命值、比比多味豆、药水和学院分
+Save0.usa in the folder of each slot
+= 每个存档位文件夹中的 Save0.usa
+Wiggenweld potions
+= 威根维尔德药水
+Wiggentree bark
+= 威根树皮
+Flobberworm mucus
+= 弗洛伯毛虫黏液
+
+# Omikron, Binary Domain and Iron Marines
+
+The GAMES file from the IAM folder. Seteks, magic rings and character attributes. Close the game first.
+= IAM 文件夹中的 GAMES 文件。塞特克、魔法戒指和角色属性。请先关闭游戏。
+Game screen: seteks, magic rings and character attributes
+= 游戏界面：塞特克、魔法戒指和角色属性
+A playdata file from the savedata folder. Credits. Close the game first.
+= savedata 文件夹中的 playdata 文件。信用点。请先关闭游戏。
+Game screen: credits
+= 游戏界面：信用点
+The registry values of Iron Marines. Tech points and credits. Close the game first.
+= Iron Marines 的注册表值。科技点和信用点。请先关闭游戏。
+Game screen: tech points and credits
+= 游戏界面：科技点和信用点
+Seteks
+= 塞特克
+Magic rings
+= 魔法戒指
+Body resistance
+= 身体抗性
+Fight experience
+= 格斗经验
+Saved games
+= 存档数
+Newest save
+= 最新存档
+Dan
+= 丹
+
+# Enslaved, Men of Valor and more
+
+The game.ssv file from the folder of a save. Cash, ammo, armor and weapons. Close the game first.
+= 存档文件夹中的 game.ssv 文件。现金、弹药、护甲和武器。请先关闭游戏。
+Game screen: cash, ammo, armor and weapons
+= 游戏界面：现金、弹药、护甲和武器
+The game.ssv file from the folder of a save. Mana, ammo, weapons and spells. Close the game first.
+= 存档文件夹中的 game.ssv 文件。法力、弹药、武器和法术。请先关闭游戏。
+Game screen: mana, ammo, weapons and spells
+= 游戏界面：法力、弹药、武器和法术
+The Save.usa file from a folder in Saves. Ammo. Close the game first.
+= Saves 中某个文件夹里的 Save.usa 文件。弹药。请先关闭游戏。
+Save.usa in the folder of each save
+= 每个存档文件夹中的 Save.usa
+Pipe
+= 铁管
+Bazooka
+= 火箭筒
+Gas
+= 燃气
+.308 rounds
+= .308 子弹
+Jacket
+= 护甲夹克
+Leg armor
+= 腿部护甲
+Heavy helmet
+= 重型头盔
+Heavy jacket
+= 重型护甲夹克
+Heavy leg armor
+= 重型腿部护甲
+Mana and ammo
+= 法力与弹药
+Offensive mana
+= 攻击法力
+Defensive mana
+= 防御法力
+Storm Bow arrows
+= 风暴弓箭矢
+Phoenix Bow arrows
+= 凤凰弓箭矢
+Hellstaff ammo
+= 地狱法杖弹药
+Flying Fist
+= 飞拳
+Hellstaff
+= 地狱法杖
+Magic missiles
+= 魔法飞弹
+Storm Bow
+= 风暴弓
+Phoenix Bow
+= 凤凰弓
+Firewall
+= 火墙
+Sphere of Annihilation
+= 湮灭之球
+Iron Doom
+= 钢铁末日
+Tome of Power
+= 力量之书
+Ring of Repulsion
+= 斥力之环
+Lightning Shield
+= 闪电护盾
+Morph Ovum
+= 变形之卵
+Meteor Swarm
+= 流星群
+Glock
+= 格洛克手枪
+
+# Gothic
+
+The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
+= 存档文件夹中你所在世界的文件，例如 WORLD.SAV。属性、学习点和物品。请先关闭游戏。
+Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
+= 游戏界面：世界文件中的属性、经验、学习点和物品；SAVEDAT.SAV 中的脚本变量
+the world file and SAVEDAT.SAV in the folder of each save
+= 每个存档文件夹中的世界文件和 SAVEDAT.SAV
+Torches
+= 火把
+The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
+= 存档文件夹中你所在世界的文件，例如 NEWWORLD.SAV。属性、学习点和物品。请先关闭游戏。
+
+# Miasmata
+
+The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.
+= saves.dat 文件。需求、药品和每个存档中的水壶。请先关闭游戏。
+Game screen: needs, medicine and the canteen in every save
+= 游戏界面：需求、药品和每个存档中的水壶
+Saved at
+= 保存于
+Canteen
+= 水壶
+Basic Medicine
+= 基础药品
+Extra Strength Medicine
+= 强效药品
+Mental Stimulant
+= 精神兴奋剂
+Adrenaline Stimulant
+= 肾上腺素兴奋剂
+Clarity Tonic
+= 清明药剂
+Herculean Tonic
+= 大力神药剂
+Agent X
+= 药剂 X
+Agent Y
+= 药剂 Y
+Agent Z
+= 药剂 Z
+
+C:\\Program Files (x86)\\Groove Games\\Land of the Dead\\Saves
+= C:\Program Files (x86)\Groove Games\Land of the Dead\Saves
+
+Windows: the registry; Linux: ~/.config/unity3d
+= Windows：注册表；Linux：~/.config/unity3d
+
+Ironhide - Iron Marines.reg (exported for you)
+= Ironhide - Iron Marines.reg（自动导出）
+
+# Descent 3
+
+A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close the game first.
+= savegame 文件夹中的 saveg 文件。护盾、能量、武器和弹药。请先关闭游戏。
+Game screen: shields, energy, weapons and ammo
+= 游戏界面：护盾、能量、武器和弹药
+Laser
+= 激光
+Vauss Cannon
+= Vauss 机炮
+Microwave Cannon
+= 微波炮
+Plasma Cannon
+= 等离子炮
+Fusion Cannon
+= 聚变炮
+Super Laser
+= 超级激光
+Mass Driver
+= 质量加速炮
+Napalm Cannon
+= 凝固汽油炮
+EMD Gun
+= EMD 炮
+Omega Cannon
+= 欧米伽炮
+Concussion missiles
+= 震荡导弹
+Homing missiles
+= 追踪导弹
+Impact Mortars
+= 冲击迫击炮
+Smart missiles
+= 智能导弹
+Mega missiles
+= 巨型导弹
+Frag missiles
+= 破片导弹
+Guided missiles
+= 制导导弹
+Napalm rockets
+= 凝固汽油火箭
+Cyclone missiles
+= 旋风导弹
+Black Shark missiles
+= 黑鲨导弹
+
+# Duke Nukem 3D
+
+A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
+= Atomic Edition 的 GAME 文件。生命值、护甲、弹药、武器和物品。请先关闭游戏。
+Game screen: health, armor, ammo, weapons and items
+= 游戏界面：生命值、护甲、弹药、武器和物品
+Duke
+= 毁灭公爵
+Episode
+= 章节
+Chaingun Cannon
+= 链式机炮
+Pipebombs
+= 管状炸弹
+Shrinker
+= 缩小枪
+Devastator
+= 毁灭者
+Laser Tripbombs
+= 激光绊雷
+Freezethrower
+= 冷冻枪
+Expander
+= 膨胀枪
+Portable Medkit
+= 便携医疗包
+Steroids
+= 类固醇
+Holoduke
+= 全息公爵
+Night Vision Goggles
+= 夜视镜
+Scuba Gear
+= 潜水装备
+Protective Boots
+= 防护靴
+
+# Redneck Rampage
+
+A GAME file from the game folder. Health, ammo, weapons and items. Close the game first.
+= 游戏文件夹中的 GAME 文件。生命值、弹药、武器和物品。请先关闭游戏。
+Game screen: health, ammo, weapons and items
+= 游戏界面：生命值、弹药、武器和物品
+Leonard
+= 伦纳德
+Alien Arm Gun
+= 外星臂炮
+Whiskey
+= 威士忌
+Moonshine
+= 私酿酒
+Cow Pies
+= 牛粪
+Snorkel
+= 呼吸管
+Hip Waders
+= 涉水长靴
+
+# Shadow Warrior (1997)
+
+A GAME file from the game folder. Health, armor, ammo, weapons and items. Close the game first.
+= 游戏文件夹中的 GAME 文件。生命值、护甲、弹药、武器和物品。请先关闭游戏。
+Riot Gun
+= 防暴枪
+Sticky Bombs
+= 粘性炸弹
+Guardian Head
+= 守护者之头
+Ripper Heart
+= 撕裂者之心
+Gas Bombs
+= 毒气弹
+Flash Bombs
+= 闪光弹
+Uzi
+= 乌兹冲锋枪
+Missile Launcher
+= 导弹发射器
+Grenade Launcher
+= 榴弹发射器
+Rail Gun
+= 轨道炮
+Smoke Bomb
+= 烟雾弹
+Night Vision
+= 夜视仪
+Caltrops
+= 铁蒺藜
+
+# Shadow Warrior (1997)
+
+ADAM
+= ADAM
+EVE
+= EVE
+First Aid Kits
+= 急救包
+EVE Hypos
+= EVE 注射器
+Pistol Rounds
+= 手枪子弹
+Armor-Piercing Pistol Rounds
+= 手枪穿甲弹
+Antipersonnel Pistol Rounds
+= 手枪杀伤弹
+Auto Rounds
+= 机枪子弹
+Armor-Piercing Auto Rounds
+= 机枪穿甲弹
+Antipersonnel Auto Rounds
+= 机枪杀伤弹
+00 Buck
+= 00 号鹿弹
+Electric Buck
+= 电击鹿弹
+Exploding Buck
+= 爆炸鹿弹
+Phosphorus Buck
+= 白磷鹿弹
+Solid Slugs
+= 独头弹
+Frag Grenades
+= 破片榴弹
+Proximity Mines
+= 感应地雷
+Heat-Seeking RPGs
+= 热追踪火箭弹
+Heat-Seeking Rockets
+= 热追踪火箭
+Liquid Nitrogen
+= 液氮
+Electric Gel
+= 电击凝胶
+Steel-Tip Bolts
+= 钢头弩箭
+Incendiary Bolts
+= 燃烧弩箭
+Trap Bolts
+= 陷阱弩箭
+Film
+= 胶卷
+Automatic Hack Tools
+= 自动破解工具
+Brass Tube
+= 黄铜管
+Chlorophyll Solution
+= 叶绿素溶液
+Distilled Water
+= 蒸馏水
+Empty Hypo
+= 空注射器
+Enzyme Sample
+= 酶样本
+Glue
+= 胶水
+Kerosene
+= 煤油
+Rubber Hose
+= 橡胶软管
+Shell Casing
+= 弹壳
+Screw
+= 螺丝
+Drill Fuel
+= 钻头燃料
+Rivets
+= 铆钉
+Heavy Rivets
+= 重型铆钉
+Trap Rivets
+= 陷阱铆钉
+.50 Caliber Rounds
+= .50 口径子弹
+Armor-Piercing .50 Caliber Rounds
+= .50 口径穿甲弹
+Antipersonnel .50 Caliber Rounds
+= .50 口径杀伤弹
+Trap Spears
+= 陷阱鱼叉
+Rocket Spears
+= 火箭鱼叉
+Remote Hack Darts
+= 远程破解飞镖
+Auto-Hack Darts
+= 自动破解飞镖
+Mini-Turrets
+= 迷你炮塔
+Laser Cells
+= 激光电池
+Thermal Cells
+= 热能电池
+Burst Cells
+= 爆发电池
+Money, ADAM, health, EVE, ammo and supplies in the level you saved in. Close the game first.
+= 你存档所在关卡中的金钱、ADAM、生命值、EVE、弹药和补给。请先关闭游戏。
+Game screen: money, ADAM, EVE, health, ammo, supplies and the invention components
+= 游戏界面：金钱、ADAM、EVE、生命值、弹药、补给和发明组件
+
+# Dino Crisis 2
+
+A SAVE file from the game folder. Health, extinction points, ammo and items. Close the game first.
+= 游戏文件夹中的 SAVE 文件。生命值、灭绝点数、弹药和物品。请先关闭游戏。
+Game screen: health, extinction points, ammo and items
+= 游戏界面：生命值、灭绝点数、弹药和物品
+Extinction points
+= 灭绝点数
+Regina's health
+= 雷吉娜的生命值
+Dylan's health
+= 迪伦的生命值
+Rocket Launcher
+= 火箭筒
+Solid Cannon
+= 固体加农炮
+Flame Launcher
+= 火焰喷射器
+Submachine Gun
+= 冲锋枪
+Needle Gun
+= 针刺枪
+Aqua Grenade
+= 水下榴弹
+Shockwave
+= 冲击波
+Chainmine
+= 连锁地雷
+Hemostat
+= 止血剂
+Small Med Pak
+= 小型医疗包
+Medium Med Pak
+= 中型医疗包
+Large Med Pak
+= 大型医疗包
+Resuscitation Pak
+= 复苏包
+
+# Warcraft II: Tides of Darkness
+
+A .SAV file from the game folder of the DOS version. Gold, lumber and oil. Close the game first.
+= DOS 版游戏文件夹中的 .SAV 文件。金币、木材和石油。请先关闭游戏。
+Game screen: gold, lumber and oil
+= 游戏界面：金币、木材和石油
+Lumber
+= 木材
+
+# The Godfather: The Game
+
+A save file from the folder of the same name. Its name is the date and time. Money. Close the game first.
+= 同名文件夹中的存档文件，文件名是日期和时间。金钱。请先关闭游戏。
+
+# Need for Speed: Underground
+
+A .ugd file from the NFS Underground folder. Money. Close the game first.
+= NFS Underground 文件夹中的 .ugd 文件。金钱。请先关闭游戏。
+
+# FlatOut 2
+
+A player001.sav file from the Savegame folder. Money. Close the game first.
+= Savegame 文件夹中的 player001.sav 文件。金钱。请先关闭游戏。
 <name>.hws from the saves folder in the game's folder. Each player's class, money, lives, health, mana and potion, the difficulty and the modifiers. Close the game first.
 = 游戏文件夹 saves 中的 <名称>.hws。每名玩家的职业、金钱、生命数、生命值、法力值和药水，以及难度和修改项。请先关闭游戏。
 

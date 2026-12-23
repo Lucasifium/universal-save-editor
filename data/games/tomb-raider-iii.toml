@@ -1,0 +1,44 @@
+name = "Tomb Raider III"
+tab = "Lara"
+accent = [60, 140, 90]
+kind = "Tomb Raider III save"
+markers = ["/Lara/Small medipacks"]
+subtitle = '''A savegame file from the game folder. Medipacks, flares, weapons and ammo. Close the game first.'''
+tiles = [
+    ["Level name", "/Lara/Level name"],
+    ["Save number", "/Lara/Save number"],
+    ["Small medipacks", "/Lara/Small medipacks"],
+    ["Large medipacks", "/Lara/Large medipacks"],
+]
+
+[[sections]]
+title = "Lara"
+rows = [
+    ["Small medipacks", "/Lara/Small medipacks"],
+    ["Large medipacks", "/Lara/Large medipacks"],
+    ["Flares", "/Lara/Flares"],
+]
+
+[[sections]]
+title = "Weapons"
+rows = [
+    ["Desert Eagle", "/Weapons/Desert Eagle"],
+    ["Uzis", "/Weapons/Uzis"],
+    ["Shotgun", "/Weapons/Shotgun"],
+    ["MP5", "/Weapons/MP5"],
+    ["Rocket launcher", "/Weapons/Rocket launcher"],
+    ["Harpoon gun", "/Weapons/Harpoon gun"],
+    ["Grenade launcher", "/Weapons/Grenade launcher"],
+]
+
+[[sections]]
+title = "Ammo"
+rows = [
+    ["Desert Eagle ammo", "/Ammo/Desert Eagle ammo"],
+    ["Uzi ammo", "/Ammo/Uzi ammo"],
+    ["Shotgun ammo", "/Ammo/Shotgun ammo"],
+    ["MP5 ammo", "/Ammo/MP5 ammo"],
+    ["Rockets", "/Ammo/Rockets"],
+    ["Harpoons", "/Ammo/Harpoons"],
+    ["Grenades", "/Ammo/Grenades"],
+]
