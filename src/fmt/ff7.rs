@@ -215,8 +215,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             // Two records are shared: young Cloud and Sephiroth (the Kalm flashback) hold the
             // places Cait Sith and Vincent take when they join.
             let role = match id {
-                9 => "Young Cloud \u{2014} Cait Sith's place until he joins",
-                10 => "Sephiroth \u{2014} Vincent's place until he joins",
+                9 => "Young Cloud, Cait Sith's place until he joins",
+                10 => "Sephiroth, Vincent's place until he joins",
                 _ => role,
             };
             let who = if name == role || (id < 9 && name == ROSTER[id]) { name.clone() } else { format!("{name} ({role})") };

@@ -1,5 +1,5 @@
 name = "Sid Meier's Pirates!"
-tab = "Captain"
+tab = "Ship's captain"
 accent = [200, 150, 70]
 kind = "Sid Meier's Pirates! save"
 markers = ["/Captain/Gold"]
@@ -12,7 +12,7 @@ tiles = [
 ]
 
 [[sections]]
-title = "Captain"
+title = "Ship's captain"
 rows = [
     ["Gold", "/Captain/Gold"],
     ["Months at sea", "/Captain/Months at sea"],

@@ -11,7 +11,7 @@ title = "Character"
 rows = [
     ["Name", "/Name"],
     ["Skill points", "/Skill points"],
-    ["Charm", "/Charm"],
+    ["Charm skill", "/Charm"],
     ["Compassion", "/Compassion"],
     ["Leadership", "/Leadership"],
     ["Smarts", "/Smarts"],

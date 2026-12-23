@@ -106,7 +106,7 @@ pub fn dos2(ui: &mut Ui, cx: &mut GameCtx) {
     let things = keys(cx, &at("Inventory"));
     if !things.is_empty() {
         panel(ui, &trf("Inventory ({0} stacks)", &[&things.len()]), |ui| {
-            let rows: Vec<(String, String)> = things.iter().map(|k| (k.replace('_', " "), format!("{base}/Inventory/{}", esc(k)))).collect();
+            let rows: Vec<(String, String)> = things.iter().map(|k| (item_label(k), format!("{base}/Inventory/{}", esc(k)))).collect();
             egui::ScrollArea::vertical().show_list(ui, ("dos2_inv", t), 320.0, |ui| {
                 item_rows(ui, cx, ("dos2_inv_rows", t), &rows, 60.0, 84.0);
             });
@@ -221,6 +221,21 @@ fn learn_skills(ui: &mut Ui, cx: &mut GameCtx, at: &str, t: usize) {
     });
 }
 
+/// "OBJ_Kit_ThievesTools" → "Kit Thieves Tools": an item's id without the letters for its kind.
+fn item_label(id: &str) -> String {
+    let id = ["OBJ_", "WPN_", "ARM_"].iter().find_map(|kind| id.strip_prefix(kind)).unwrap_or(id);
+    let mut out = String::new();
+    let mut after = ' ';
+    for c in id.chars().map(|c| if c == '_' { ' ' } else { c }) {
+        if c.is_uppercase() && after.is_lowercase() {
+            out.push(' ');
+        }
+        out.push(c);
+        after = c;
+    }
+    out
+}
+
 /// "Add items": who gets them, and an amount per item kind (see `fmt::larian_add` and
 /// `fmt::bg3_add`), with `hint` under the list.
 fn add_items(ui: &mut Ui, cx: &mut GameCtx, hint: &str) {
@@ -234,8 +249,8 @@ fn add_items(ui: &mut Ui, cx: &mut GameCtx, hint: &str) {
         let q = super::screens2::filter_box(ui, "dos2_add", tr("potion, arrow, scroll…"));
         let shown: Vec<(String, String)> = kinds
             .iter()
-            .filter(|k| q.is_empty() || k.to_lowercase().contains(&q) || k.replace('_', " ").to_lowercase().contains(&q))
-            .map(|k| (k.replace('_', " "), format!("/Add items/{}", esc(k))))
+            .filter(|k| q.is_empty() || k.to_lowercase().contains(&q) || item_label(k).to_lowercase().contains(&q))
+            .map(|k| (item_label(k), format!("/Add items/{}", esc(k))))
             .collect();
         let chosen = kinds.iter().filter(|k| cx.text(&format!("/Add items/{}", esc(k))).is_some_and(|v| v != "Don't add")).count();
         if chosen > 0 {
@@ -289,7 +304,9 @@ pub fn bg3(ui: &mut Ui, cx: &mut GameCtx) {
                 ui.end_row();
                 for c in &party {
                     for k in ["Origin", "Race", "Class", "Level", "Experience"] {
-                        ui.label(s(c, k));
+                        // "HighElf" in the save.
+                        let text = s(c, k);
+                        ui.label(if k == "Race" { item_label(&text) } else { text });
                     }
                     ui.end_row();
                 }
@@ -338,8 +355,8 @@ fn bg3_carried(ui: &mut Ui, cx: &mut GameCtx, gold: Color32) {
     if !things.is_empty() {
         panel(ui, &trf("Stacked items ({0})", &[&things.len()]), |ui| {
             let q = super::screens2::filter_box(ui, &format!("bg3_items{t}"), tr("potion, arrow, scroll…"));
-            let shown: Vec<&String> = things.iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).collect();
-            let rows: Vec<(String, String)> = shown.iter().map(|k| (k.replace('_', " "), format!("{base}/Items/{}", esc(k)))).collect();
+            let shown: Vec<&String> = things.iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q) || item_label(k).to_lowercase().contains(&q)).collect();
+            let rows: Vec<(String, String)> = shown.iter().map(|k| (item_label(k), format!("{base}/Items/{}", esc(k)))).collect();
             egui::ScrollArea::vertical().show_list(ui, ("bg3_inv", t), 360.0, |ui| {
                 item_rows(ui, cx, ("bg3_inv_rows", t), &rows, 60.0, 84.0);
             });
@@ -562,7 +579,7 @@ mod tests {
             items.insert(n.to_string(), json!(1));
         }
         let root = json!({ "Items": items });
-        let rows: Vec<(String, String)> = names.iter().map(|n| (n.replace('_', " "), format!("/Items/{n}"))).collect();
+        let rows: Vec<(String, String)> = names.iter().map(|n| (item_label(n), format!("/Items/{n}"))).collect();
         for w in [1000.0, 700.0, 520.0] {
             let ctx = egui::Context::default();
             crate::theme::install_fonts(&ctx);

@@ -88,7 +88,7 @@ fn covenants(ui: &mut Ui, cx: &mut GameCtx) {
         ui.add_space(6.0);
         ui.label(RichText::new(tr("Offerings")).strong());
         let rows: Vec<(String, String)> = m.keys().filter(|k| *k != "Covenant").map(|k| (k.clone(), format!("/Covenants/{}", pointer_escape(k)))).collect();
-        grid(ui, cx, "offerings", 100.0, &rows);
+        super::fit_rows(ui, cx, "offerings", &rows, 100.0, 84.0);
         ui.weak(tr("What you have offered to each covenant decides your rank in it. Rewards for a rank are still given by the covenant in the game."));
     });
 }
@@ -103,7 +103,7 @@ fn kindling(ui: &mut Ui, cx: &mut GameCtx) {
                 cx.set(p, Value::from(3));
             }
         }
-        egui::ScrollArea::vertical().show_list(ui, "souls_kindling", 320.0, |ui| grid(ui, cx, "kindling", 100.0, &rows));
+        egui::ScrollArea::vertical().show_list(ui, "souls_kindling", 320.0, |ui| super::fit_rows(ui, cx, "kindling", &rows, 100.0, 84.0));
         ui.weak(tr("The bonfires you have lit in the maps you have been to. 0 is lit (5 Estus) and 3 is kindled as far as it goes (20 Estus)."));
     });
 }
@@ -177,15 +177,18 @@ pub(super) fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
         egui::ScrollArea::vertical().show_list(ui, ("souls_progress", l.key), 320.0, |ui| {
-            for (k, v) in &m {
-                let p = format!("{base}/{}", pointer_escape(k));
-                let mut b = v.as_bool().unwrap_or(false);
-                let text = if cx.modified(&p) { RichText::new(k).color(crate::theme::fg(ui, crate::theme::MODIFIED)) } else { RichText::new(k) };
-                let edit = cx.can_edit(&p);
-                if ui.add_enabled_ui(edit, |ui| crate::widgets::checkbox(ui, &mut b, text)).inner.changed() {
-                    cx.set(&p, Value::Bool(b));
+            let rows: Vec<(&String, &Value)> = m.iter().collect();
+            super::row_columns(ui, 300.0, rows.len(), |ui, range, _| {
+                for (k, v) in &rows[range] {
+                    let p = format!("{base}/{}", pointer_escape(k));
+                    let mut b = v.as_bool().unwrap_or(false);
+                    let text = if cx.modified(&p) { RichText::new(k.as_str()).color(crate::theme::fg(ui, crate::theme::MODIFIED)) } else { RichText::new(k.as_str()) };
+                    let edit = cx.can_edit(&p);
+                    if ui.add_enabled_ui(edit, |ui| crate::widgets::checkbox(ui, &mut b, text)).inner.changed() {
+                        cx.set(&p, Value::Bool(b));
+                    }
                 }
-            }
+            });
         });
         ui.weak(l.note);
     });

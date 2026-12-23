@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Master of Magic, Might and Magic: World of Xeen, Sid Meier's Colonization, SimCity 2000, Imperialism II, Escape Velocity Nova and Star Wars: TIE Fighter: new screens.
 - Suikoden I & II HD Remaster: changes to characters, gear and bags can be saved again instead of being refused.
 - OpenXcom: bases can be renamed and soldiers moved from one base to another.
 - Depth Hunter 2: the profile's checksum is written again after a change.
@@ -77,6 +78,12 @@
 - Slime Rancher: learn any gadget blueprint.
 - Minecraft: choose which potion a bottle or tipped arrow is, add items in Java 1.8 to 1.12 worlds, and change the player of a Bedrock world straight from its folder.
 - Pokémon Sword, Shield, Scarlet and Violet: mark Pokémon as seen or caught in the Pokédex.
+- Game screens are easier to read: long lists use the full width of the window, long decimals are rounded (hover to see them in full), and the Balatro collection is sorted by kind.
+- Final Fantasy Pixel Remaster: items and key items are listed by name.
+- Dying Light: the Legend level can be raised up to 250.
+- Farming Simulator 22 and 25: the economic difficulty shows and changes correctly.
+- Drakensang: talents are named in English.
+- Numbers in summaries follow the chosen language (1.234 in German, 1 234 in Russian), and more labels are translated.
 - Painkiller, Weird West, Lionheart, Dark Sector and Forgive Me Father: new screens.
 - Might and Magic VI and VIII, Little Big Adventure 2, The Sinking City, Terminator: Resistance, Gun and Tony Hawk's American Wasteland: new screens.
 - AMID EVIL, Sacred 2: Fallen Angel and Space Siege: new screens.
