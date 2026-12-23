@@ -170,4 +170,10 @@ mod tests {
         assert_eq!(changed, vec![0x282CC + LIT + i, 0x2E318 + LIT + i]);
         assert!(!looks(&d[1..]) && !looks(&vec![0; LEN]));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("slot", &slot(), 30);
+    }
 }
