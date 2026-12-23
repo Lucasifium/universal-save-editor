@@ -64731,6 +64731,99 @@ This save fits more than one game:
 These games keep their saves the same way. Pick the one you play.
 = Bu oyunlar kayıtlarını aynı şekilde tutuyor. Oynadığınızı seçin.
 
+# DuckTales: Remastered
+
+save0.sav from %APPDATA%\\Wayforward Technologies\\DuckTales, one file per slot. Money. Close the game first.
+= %APPDATA%\Wayforward Technologies\DuckTales içindeki save0.sav, her yuva için bir dosya. Para. Önce oyunu kapat.
+Scrooge
+= Varyemez
+
+# Kaze and the Wild Masks
+
+savefile.kaz from the game's Steam cloud folder. Levels. Close the game first.
+= Oyunun Steam Cloud klasöründeki savefile.kaz. Bölümler. Önce oyunu kapat.
+Game screen: levels
+= Oyun ekranı: bölümler
+Bonus 1
+= Bonus 1
+Bonus 2
+= Bonus 2
+
+# Ben 10: Power Trip
+
+SaveData0.save from AppData\\LocalLow\\PHL Collective\\Ben 10-2. Alien points and alien upgrades. Close the game first.
+= AppData\LocalLow\PHL Collective\Ben 10-2 içindeki SaveData0.save. Uzaylı puanları ve uzaylı yükseltmeleri. Önce oyunu kapat.
+Game screen: alien points and alien upgrades
+= Oyun ekranı: uzaylı puanları ve uzaylı yükseltmeleri
+Alien points
+= Uzaylı puanları
+Alien upgrades (0 to 3)
+= Uzaylı yükseltmeleri (0-3)
+Heatblast
+= Heatblast
+Four Arms
+= Four Arms
+Cannonbolt
+= Cannonbolt
+Grey Matter
+= Grey Matter
+Wildvine
+= Wildvine
+XLR8
+= XLR8
+Upgrade (Mechamorph)
+= Upgrade (Mechamorph)
+Diamondhead
+= Diamondhead
+Overflow
+= Overflow
+Stinkfly
+= Stinkfly
+Omnitrix
+= Omnitrix
+
+# Gato Roboto
+
+save0.ini to save2.ini from %LOCALAPPDATA%\\GatoRoboto_patch_1_1\\default. Maximum health and palettes. Close the game first.
+= %LOCALAPPDATA%\GatoRoboto_patch_1_1\default içindeki save0.ini - save2.ini. Azami sağlık ve paletler. Önce oyunu kapat.
+Game screen: maximum health and palettes
+= Dazami sağlık ve paletler
+Palette 2
+= Palet 2
+Palette 3
+= Palet 3
+Palette 4
+= Palet 4
+Palette 5
+= Palet 5
+Palette 6
+= Palet 6
+Palette 7
+= Palet 7
+Palette 8
+= Palet 8
+Palette 9
+= Palet 9
+Palette 10
+= Palet 10
+Palette 11
+= Palet 11
+Palette 12
+= Palet 12
+Palette 13
+= Palet 13
+Palette 14
+= Palet 14
+Palette 15
+= Palet 15
+Palettes
+= Paletler
+K
+= K
+Z
+= Z
+Kiki
+= Kiki
 *.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
 = Documents\My Games\Amnesia Rebirth\Main\<user> içindeki *.sav. Tasi'nin taşıdığı her şeyin miktarı: kibritler, yağ, afyon ruhu ve diğerleri. Önce oyunu kapat.
 

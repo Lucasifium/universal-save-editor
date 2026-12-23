@@ -97,7 +97,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>B</strong> (57)</summary>
+<summary><strong>B</strong> (58)</summary>
 
 | Game | Screen |
 |---|---|
@@ -117,6 +117,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Bayonetta | *Bayonetta*: halos and how many of each item you carry (up to 99), from `data00` and the other data files. |
 | BeamNG.drive | *Career*: career money, BeamXP and every skill, and your reputation with each business, from `career/playerAttributes.json` of a save slot. Vehicles open by name in the Tree. |
 | Beholder 2 | *Evan*: money and authority. |
+| Ben 10: Power Trip | *Omnitrix*: alien points and the upgrade level of each alien |
 | Berkley Bass Tournament Tycoon | *Character*: skill points. |
 | Beyond Good & Evil | *Player*: units |
 | Big Ambitions | *Player*: money, energy, hunger, happiness and the day, from a `.hsg` save. |
@@ -233,7 +234,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (108)</summary>
+<summary><strong>D</strong> (109)</summary>
 
 | Game | Screen |
 |---|---|
@@ -330,6 +331,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | DreamWorks Dragons Dawn of New Riders | *Scribbler*: extra hearts, resources, and the axe, hammer and sword levels. |
 | DREDGE | *Angler*: funds, hull tier, sanity and the catch counts (rod, nets, crabs, aberrations, relics), from `dredge-save0.bin`. |
 | Drug Dealer Simulator | *Dealer*: bank account, cryptocurrency, stacks of cash, debt to Eddie, level, experience, skill points, reputation, exposure and all eight skills. |
+| DuckTales: Remastered | *Scrooge*: money to spend in the gallery, with what was earned and spent, levels completed and time played shown |
 | Duke Nukem 3D | *Duke*: health, armor, ammo, weapons and items in saves of the Atomic Edition, with the episode and level shown |
 | Duke Nukem Forever | *Player*: ego. *Ammo*: every kind of ammo, pipe bombs, trip mines, steroids, beer and the Holoduke |
 | Duke of Alpha Centauri | *Ship*: experience, hull, shield and weapon damage. |
@@ -457,7 +459,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>G</strong> (48)</summary>
+<summary><strong>G</strong> (49)</summary>
 
 | Game | Screen |
 |---|---|
@@ -468,6 +470,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Gas Guzzlers Extreme | *Driver*: money, sponsor level, and the engine, armor, brakes, tires, capacity, nitro and damage of every car you own. |
 | Gas Guzzlers: Combat Carnage | *Driver*: money, sponsor level, and the upgrades and damage of every car you own. |
 | Gas Station Simulator | *Station*: the player's and the station's money, income and purchases, popularity level, station, garage and warehouse levels, fuel, the items you carry, decorations and quest progress, from `GameSave_N.sav` or `AutoSaveN.sav`. |
+| Gato Roboto | *Kiki*: maximum health and the colour palettes you have found |
 | Gauntlet: Slayer Edition | *Heroes*: the gold of all five heroes. |
 | Gear.Club Unlimited 2 | *Wallet*: money, gold, tickets and rewinds. |
 | Gears Tactics | *Squad*: each soldier's health, accuracy, strength, movement and ability points, and the roster size, from `geargamesavegame_slot_<n>`. |
@@ -622,10 +625,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>K</strong> (23)</summary>
+<summary><strong>K</strong> (24)</summary>
 
 | Game | Screen |
 |---|---|
+| Kaze and the Wild Masks | *Levels*: for each level whether it is completed, both bonus rooms and the letters K, A, Z and E |
 | Kena: Bridge of Spirits | *Kena*: crystals, the Rot you have found, health upgrades, the abilities bought in the upgrade menu, and how many of each hat you own, from `SaveSlot<n>.sav`. |
 | Kenshi | *Faction* (`quick.save`): cats, how each of the other factions feels about yours, and research to learn, with buttons to befriend everyone you've met and to learn it all. *Squad* (your `.platoon` files, such as `platoon\Nameless_0.platoon`): attributes and skills up to 100, health by body part, robotic limbs and reviving the fallen. For each member's bags it changes stack sizes, the uses left in food and first aid, and the grade of weapons and armour, takes items out and puts new ones into a worn backpack. A button fills the stacks of crafting materials. |
 | Kerbal Space Program | *Space program*: career funds, science and reputation. Set the level of each Space Center building, repair what was destroyed, train your kerbals, change their jobs and bring back lost ones. Every other value and vessel is in the Tree. |

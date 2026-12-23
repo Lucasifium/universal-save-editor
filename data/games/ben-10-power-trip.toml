@@ -1,0 +1,29 @@
+name = "Ben 10: Power Trip"
+tab = "Omnitrix"
+accent = [60, 200, 60]
+markers = ["/myInts/AlienPoints", "/myInts/AlienUnlockFlags"]
+subtitle = '''SaveData0.save from AppData\LocalLow\PHL Collective\Ben 10-2. Alien points and alien upgrades. Close the game first.'''
+tiles = [
+    ["Alien points", "/myInts/AlienPoints"],
+]
+
+[[sections]]
+title = "Omnitrix"
+rows = [
+    ["Alien points", "/myInts/AlienPoints"],
+]
+
+[[sections]]
+title = "Alien upgrades (0 to 3)"
+rows = [
+    ["Heatblast", "/myInts/HeatblastBoostLevel"],
+    ["Four Arms", "/myInts/FourArmsBoostLevel"],
+    ["Cannonbolt", "/myInts/CannonboltBoostLevel"],
+    ["Grey Matter", "/myInts/GreyMatterBoostLevel"],
+    ["Wildvine", "/myInts/WildvineBoostLevel"],
+    ["XLR8", "/myInts/XLR8BoostLevel"],
+    ["Upgrade (Mechamorph)", "/myInts/UpgradeBoostLevel"],
+    ["Diamondhead", "/myInts/DiamondheadBoostLevel"],
+    ["Overflow", "/myInts/OverflowBoostLevel"],
+    ["Stinkfly", "/myInts/StinkflyBoostLevel"],
+]

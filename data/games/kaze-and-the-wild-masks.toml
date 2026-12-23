@@ -1,0 +1,13 @@
+name = "Kaze and the Wild Masks"
+tab = "Levels"
+accent = [240, 120, 60]
+kind = "Kaze and the Wild Masks save"
+markers = ["/Levels"]
+subtitle = '''savefile.kaz from the game's Steam cloud folder. Levels. Close the game first.'''
+tiles = [
+]
+
+[[tables]]
+title = "Levels"
+path = "/Levels/*/"
+cols = [["Completed", "/Completed"], ["Bonus 1", "/Bonus 1"], ["Bonus 2", "/Bonus 2"], ["K", "/K"], ["A", "/A"], ["Z", "/Z"], ["E", "/E"]]
