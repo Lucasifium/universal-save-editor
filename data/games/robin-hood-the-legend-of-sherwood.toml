@@ -1,0 +1,46 @@
+name = "Robin Hood: The Legend of Sherwood"
+tab = "Campaign"
+accent = [70, 120, 60]
+kind = "Robin Hood: The Legend of Sherwood save"
+markers = ["/Campaign/Money", "/Merry men"]
+subtitle = '''A Savegame file, QuickSave or Sherwood from Savegame\Profile_001 in the game's folder (not the ones ending in _t, those are pictures). Money for the ransom, clovers, and the health, skills and supplies of every man. Close the game first.'''
+tiles = [
+    ["Money", "/Campaign/Money"],
+    ["Clovers", "/Campaign/Clovers"],
+    ["Score", "/Campaign/Score"],
+    ["Men so far", "/Campaign/Men so far"],
+]
+
+[[sections]]
+title = "Campaign"
+rows = [
+    ["Money", "/Campaign/Money"],
+    ["Clovers", "/Campaign/Clovers"],
+    ["Score", "/Campaign/Score"],
+    ["Enemies spared", "/Campaign/Enemies spared"],
+    ["Enemies killed", "/Campaign/Enemies killed"],
+]
+
+[[tables]]
+title = "Merry men"
+path = "/Merry men"
+cols = [
+    ["Health", "/Health"],
+    ["Combat", "/Combat"],
+    ["Archery", "/Archery"],
+]
+
+[[tables]]
+title = "Supplies"
+path = "/Supplies"
+cols = [
+    ["Ale", "/Ale"],
+    ["Apples", "/Apples"],
+    ["Arrows", "/Arrows"],
+    ["Nets", "/Nets"],
+    ["Healing herbs", "/Healing herbs"],
+    ["Purses", "/Purses"],
+    ["Meat", "/Meat"],
+    ["Stones", "/Stones"],
+    ["Wasp nests", "/Wasp nests"],
+]

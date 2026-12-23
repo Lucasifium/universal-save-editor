@@ -1,0 +1,61 @@
+name = "Stronghold"
+tab = "Players"
+accent = [120, 96, 64]
+kind = "Stronghold save"
+markers = ["/Players", "/Stockpile"]
+subtitle = '''A .sav file from Documents\Stronghold\Saves. Gold, popularity, taxes and rations of every castle, and the goods it stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.'''
+tiles = [
+    ["Date", "/Game/Date"],
+    ["Gold", "/Players/You/Gold"],
+    ["Popularity", "/Players/You/Popularity"],
+    ["Population", "/Players/You/Population"],
+]
+
+[[tables]]
+title = "Players"
+path = "/Players"
+cols = [
+    ["Gold", "/Gold"],
+    ["Popularity", "/Popularity"],
+    ["Taxes", "/Taxes"],
+    ["Rations", "/Rations"],
+    ["Population", "/Population"],
+]
+
+[[tables]]
+title = "Stockpile"
+path = "/Stockpile"
+cols = [
+    ["Wood", "/Wood"],
+    ["Hops", "/Hops"],
+    ["Stone", "/Stone"],
+    ["Iron", "/Iron"],
+    ["Pitch", "/Pitch"],
+    ["Wheat", "/Wheat"],
+    ["Ale", "/Ale"],
+    ["Flour", "/Flour"],
+]
+
+[[tables]]
+title = "Granary"
+path = "/Granary"
+cols = [
+    ["Bread", "/Bread"],
+    ["Cheese", "/Cheese"],
+    ["Meat", "/Meat"],
+    ["Apples", "/Apples"],
+]
+
+[[tables]]
+title = "Armoury"
+path = "/Armoury"
+cols = [
+    ["Bows", "/Bows"],
+    ["Crossbows", "/Crossbows"],
+    ["Spears", "/Spears"],
+    ["Pikes", "/Pikes"],
+    ["Maces", "/Maces"],
+    ["Swords", "/Swords"],
+    ["Leather armor", "/Leather armor"],
+    ["Metal armor", "/Metal armor"],
+]

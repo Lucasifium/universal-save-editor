@@ -214,6 +214,7 @@ pub const GAMES: &[GameInfo] = &[
     game!("Age of Empires III", "Game screen: each home city's name, explorer, level, experience and shipment points", r"Documents\My Games\Age of Empires 3\Savegame", r"sp_<city>_homecity.xml", [(Documents, r"My Games\Age of Empires 3\Savegame")], ["*homecity*.xml", "HomeCity*.xml"], 1),
     game!("Age of Pirates 2: City of Abandoned Ships", "Game screen: money, level, reputation, health, skills, attributes, the ship, its crew and cargo", r"<install folder>\SAVE", r"<save name>", [(SteamGame("Age of Pirates 2 City of Abandoned Ships"), "SAVE")], ["*"], 1),
     game!("Age of Pirates: Caribbean Tales", "Game screen: money, level, skill points, all eleven skills, the ship and its cargo", r"<install folder>\SAVE", r"<save name>", [(SteamGame("Age of Pirates Caribbean Tales"), "SAVE")], ["*"], 1),
+    game!("Albion", "Game screen: gold, rations, experience, attributes, skills, spells and backpack items of every companion", r"<install folder>\SAVES (GOG: GOG Games\Albion\SAVES)", "SAVE.<number>", [(ProgramFilesX86, r"GOG Galaxy\Games\Albion")], ["SAVE.*"], 3),
     game!("Alien Market Simulator", "Game screen: money, day, level and experience", r"AppData\LocalLow\Silly Sloth Studios\Alien Market Simulator", r"SaveFile.save", [(LocalLow, r"Silly Sloth Studios\Alien Market Simulator")], ["SaveFile.save"], 1),
     game!("Alien Shooter 2: Conscription and Vengeance", "Game screen: money, experience, skill points and every skill, saved at the start of each mission", r"Documents\AlienShooter2 Conscription Saves\Saves\Profile<N>, <install folder>\Saves\Profile<N>", r"<N>.cfg", [(Documents, r"AlienShooter2 Conscription Saves\Saves\Profile*")], ["??.cfg"], 1),
     game!("Aliens: Dark Descent", "Game screen: materials, xeno samples, engineers, physicians, tools, medikits, sentry guns, and each marine's experience and lost health", r"%LOCALAPPDATA%\ASF\Saved\SaveGames", "Otago and mission saves (.sav)", [(LocalAppData, r"ASF\Saved\SaveGames"), (LocalAppData, r"ASF\Saved\SaveGames\*")], ["*Otago*", "*.sav"], 1),
@@ -372,6 +373,8 @@ pub const GAMES: &[GameInfo] = &[
     game!("Chrono Trigger (SNES, emulator saves)", "Game screen: for each of the three slots gold and silver points, each character's experience, tech points, HP, MP, base stats and equipment. Each slot's sum is kept right", SNES_FOLDER, r"<ROM name>.srm (8 KiB)", [(Documents, "Snes9x"), (Documents, "ROMs")], ["*Chrono Trigger*.srm", "*Chrono Trigger*.sav"], 3),
     game!("City of Brass", "Game screen: the experience that opens new gear and blessings", r"%LOCALAPPDATA%\COB\Saved\SaveGames", r"COBProfile.sav", [(LocalAppData, r"COB\Saved\SaveGames")], ["COBProfile.sav"], 1),
     game!("City of Gangsters", "Game screen: the cash and goods in your safehouse, cars and other buildings, and what each member of the crew can still do this turn", r"%USERPROFILE%\AppData\LocalLow\SomaSim\City of Gangsters\saves", "savedata.sim.zip", [(LocalLow, r"SomaSim\City of Gangsters\saves\*"), (LocalLow, r"SomaSim\City of Gangsters\saves-epic\*")], ["savedata.sim.zip"], 1),
+    game!("Civilization II", "Game screen: every civilization's gold and research, the food, shields and improvements of your cities, and your units' veteran status, damage and movement. From the first release to Test of Time", r"<game folder>", "<name>.sav", [(ProgramFilesX86, r"MicroProse Software\Civilization II Multiplayer Gold Edition"), (ProgramFilesX86, r"MicroProse\Test of Time")], ["*.sav"], 2),
+    game!("Civilization III", "Game screen: every civilization's gold and research, and the experience and damage of your units. For Conquests and Play the World", r"<install folder>\Conquests\Saves", "<leader>.SAV", [(SteamGame("Sid Meier\'s Civilization III Complete"), r"Conquests\Saves"), (ProgramFilesX86, r"GOG Galaxy\Games\Civilization III Complete\Conquests\Saves")], ["*.sav"], 2),
     game!("Civilization IV: Beyond the Sword", "Game screen: the first player's gold (yours in a single-player game), with the leader, gold per turn and population. The game data is unpacked, packed again and the save's MD5 checksum is written again. Saves made with a mod or a scenario with its own game data are not opened", r"Documents\My Games\Beyond the Sword\Saves\single (also auto, pbem, hotseat)", "<name>.CivBeyondSwordSave", [(Documents, r"My Games\Beyond the Sword\Saves")], ["*.CivBeyondSwordSave"], 2),
     game!("Civilization V", CIV5, r"Documents\My Games\Sid Meier's Civilization 5\Saves\single (or ModdedSaves\single)", "<Leader>_<year>.Civ5Save", [(Documents, r"My Games\Sid Meier's Civilization 5\Saves"), (Documents, r"My Games\Sid Meier's Civilization 5\ModdedSaves")], ["*.Civ5Save"], 3),
     game!("Civilization VI", CIV6, r"Documents\My Games\Sid Meier's Civilization VI\Saves\Single", r"*.Civ6Save (auto\AutoSave_####.Civ6Save)", [(Documents, r"My Games\Sid Meier's Civilization VI\Saves")], ["*.Civ6Save"], 3),
@@ -430,6 +433,7 @@ pub const GAMES: &[GameInfo] = &[
     game!("Dark Souls: Prepare to Die Edition", FULL, r"Documents\NBGI\DarkSouls", r"DRAKS0005.sl2", [(Documents, r"NBGI\DarkSouls")], ["DRAKS0005.sl2"], 1),
     game!("Darkest Dungeon", "Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), trinkets added and removed by name, and the roster: each hero's name, level, resolve XP, stress, HP, weapon and armour rank, quirks and diseases (add, remove, lock in) and worn trinkets. Open persist.estate.json or persist.roster.json; the profile's other files show in Values", r"Steam\userdata\<account>\262060\remote\profile_<n> (GOG: Documents\Darkest\profile_<n>)", r"persist.estate.json, persist.roster.json (binary, despite the name)", [(SteamUser("262060"), r"remote\profile_*"), (Documents, r"Darkest\profile_*")], ["persist.estate.json", "persist.roster.json"], 1),
     game!("Darkest Dungeon II", "Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json)", r"%USERPROFILE%\AppData\LocalLow\RedHook\Darkest Dungeon II\SaveFiles\<id>\profiles (runs in profile_<n>_runs\<run>\Save_<nnnn>_<stage>)", r"profile_<n>.json; the newest Save_<nnnn>_* folder's run.json and actors.json", [(LocalLow, r"RedHook\Darkest Dungeon II\SaveFiles\*\profiles")], ["profile_*.json", "run.json", "actors.json"], 5),
+    game!("Darklands", "Game screen: money, bank notes, reputation, the philosopher's stone, and the attributes and 19 skills of your party", r"<Steam library>\steamapps\common\Darklands\DARKLAND\SAVES (GOG: GOG Games\Darklands)", "DKSAVE<n>.SAV", [(SteamGame("Darklands"), r""), (ProgramFilesX86, r"GOG Galaxy\Games\Darklands")], ["DKSAVE*.SAV"], 3),
     game!("Darksiders", "Game screen: souls, health, wrath and difficulty of every save, and the level of each weapon and Wrath power", r"%USERPROFILE%\Documents\My Games\Darksiders", "dssave*.dsav, keen_savegame_0_0.sav", [(Documents, r"My Games\Darksiders"), (SteamUser("462780"), r"remote\autocloud\save")], ["dssave*.dsav", "dsauto.dsav", "keen_savegame_*.sav"], 3),
     game!("Darksiders Genesis", "Game screen: souls, coins, keys, health potions, the horsemen's powers, and the wrath and health shards of Strife and War", r"%LOCALAPPDATA%\THQ Nordic\Darksiders Genesis\Saved\SaveGames\user", r"SaveSlot_N.sav", [(LocalAppData, r"THQ Nordic\Darksiders Genesis\Saved\SaveGames\user")], ["SaveSlot_*.sav"], 1),
     game!("Darksiders II", "Game screen: gilt, boatman coins, health and wrath potions, and the points in every skill Death has learned", r"%USERPROFILE%\Documents\My Games\Darksiders2", "dssave0.dsav to dssave5.dsav", [(Documents, r"My Games\Darksiders2"), (SteamUser("50650"), "remote"), (SteamUser("388410"), "remote")], ["dssave*.dsav"], 4),
@@ -475,6 +479,7 @@ pub const GAMES: &[GameInfo] = &[
     game!("Devil May Cry 5", "Game screen: red and gold orbs. The save is decrypted with the game's key and its checksum made again on save; edit offline (the game has online features)", r"Steam\userdata\<account>\601150\remote\win64_save", "data000.bin", [(SteamUser("601150"), r"remote\win64_save")], ["data000.bin"], 1),
     game!("Devil May Cry HD Collection (Devil May Cry 1)", "Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play time for each used slot", r"Steam\userdata\<account>\631510\remote", r"dmc1.sav (dmc2.sav, dmc3.sav)", [(SteamUser("631510"), r"remote")], ["dmc1.sav"], 1),
     game!("Devil's Hunt", "Game screen: souls and fury", r"%LOCALAPPDATA%\DevilsHuntUnreal\Saved\SaveGames", r"profile_1.sav", [(LocalAppData, r"DevilsHuntUnreal\Saved\SaveGames")], ["profile_?.sav"], 1),
+    game!("Diablo", "Game screen: gold, experience, attributes, life and mana, spell levels, and the durability and charges of items. Works with DevilutionX saves too", r"%APPDATA%\diasurgical\devilution (DevilutionX) or the install folder", "single_0.sv to single_9.sv", [(AppData, r"diasurgical\devilution"), (ProgramFilesX86, r"GOG Galaxy\Games\Diablo")], ["single_?.sv"], 1),
     game!("Diablo II (Lord of Destruction 1.10+)", FULL, r"%USERPROFILE%\Saved Games\Diablo II (1.13 and older: <install folder>\Save)", r"<name>.d2s", [(SavedGames, r"Diablo II")], ["*.d2s"], 1),
     game!("Diablo II: Resurrected", FULL, r"%USERPROFILE%\Saved Games\Diablo II Resurrected", r"<name>.d2s (SharedStash*.d2i is the shared stash)", [(SavedGames, r"Diablo II Resurrected")], ["*.d2s", "SharedStash*.d2i"], 2),
     game!("Diddy Kong Racing (N64, emulator saves)", "Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two", N64_FOLDER, r"<ROM name>.eep", [(Documents, "Project64"), (Documents, "ROMs")], ["*Diddy Kong Racing*.eep", "*Diddy Kong Racing*.srm"], 3),
@@ -545,6 +550,7 @@ pub const GAMES: &[GameInfo] = &[
     game!("Eiyuden Chronicle: Hundred Heroes", "Opens as JSON: money, the roster, stats, equipment and inventory, every value by name. The save's Triple-DES encryption is removed and put back on save", r"%USERPROFILE%\AppData\LocalLow\505 Games S_p_A\EiyudenChronicle\<Steam id>\SaveData", "UserData<n>.dat", [(LocalLow, r"505 Games S_p_A\EiyudenChronicle\*\SaveData")], ["UserData*.dat"], 1),
     game!("Elden Ring", FULL, r"%APPDATA%\EldenRing\<Steam id>", "ER0000.sl2", [(AppData, "EldenRing")], ["ER0000.sl2"], 2),
     game!("Elden Ring Nightreign", "Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit, and can take another colour of the same relic. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play", r"%APPDATA%\Nightreign\<Steam id>", "NR0000.sl2", [(AppData, "Nightreign")], ["NR0000.sl2"], 2),
+    game!("Emperor: Rise of the Middle Kingdom", "Game screen: the city's treasury", r"<install folder>\Save\<family name>", "<name>.sav", [(SteamGame("Emperor Rise of the Middle Kingdom"), r"Save\*"), (ProgramFilesX86, r"GOG Galaxy\Games\Emperor - Rise of the Middle Kingdom\Save\*")], ["*.sav"], 2),
     game!("Empire: Total War", "Game screen: every nation's treasury, the men and experience of your units, and your research points", r"%APPDATA%\The Creative Assembly\Empire\save_games", r"<name>.empire_save", [(AppData, r"The Creative Assembly\Empire\save_games")], ["*.empire_save"], 1),
     game!("Encased", "Game screen: combonds, crafting materials, ammunition, and every other stack your character carries", r"%USERPROFILE%\AppData\LocalLow\Dark Crystal Games\Encased\UserProfiles", "Quicksave_1.sav", [(LocalLow, r"Dark Crystal Games\Encased\UserProfiles\*")], ["*.sav"], 1),
     game!("Enclave", "Game screen: gold, the gold found in each mission, and what each character carries", r"<install folder>\Sbz1\Save\<name>", r"gamestate.xrg", [(SteamGame("Enclave"), r"Sbz1\Save")], ["gamestate.xrg"], 2),
@@ -566,9 +572,11 @@ pub const GAMES: &[GameInfo] = &[
     game!("Europa Universalis V", PDX_EU5, r"Documents\Paradox Interactive\Europa Universalis V\save games", "*.eu5", [(Documents, r"Paradox Interactive\Europa Universalis V\save games")], ["*.eu5"], 1),
     game!("EVERSPACE", "Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree)", r"<install folder>\RSG\Saved\SaveGames (Steam: Steam\steamapps\common\EVERSPACE)", "CurrentPlayerSave.sav (the pilot); the run saves beside it", [(SteamGame("EVERSPACE"), r"RSG\Saved\SaveGames"), (LocalAppData, r"RSG\Saved\SaveGames")], ["CurrentPlayerSave.sav"], 1),
     game!("Everspace 2", "Game screen: credits, level, experience and device upgrade tokens, and the crafting resources by name. The packed save is unpacked and packed again for you; ships and items are in the Tree", r"%LOCALAPPDATA%\ES2\Saved\SaveGames", "ES2_<date>.sav (the game), ES2__PREVIEW_<date>.sav and MetaData.sav (small, no progress)", [(LocalAppData, r"ES2\Saved\SaveGames")], ["ES2_2*.sav", "ES2_[0-9]*.sav"], 1),
+    game!("Evil Genius", "Game screen: money, every agency's heat and notoriety, henchmen with their lives and special abilities, and each minion's health, loyalty, smarts, attention and endurance", r"<install folder>\DynamicResources\Layouts", "<name>.lay", [(SteamGame("Evil Genius"), r"DynamicResources\Layouts")], ["*.lay"], 1),
     game!("Evil West", "Game screen: experience, level, perk points and money", r"%LOCALAPPDATA%\HighMoon\Saved\SaveGames", r"PlayerStateSave.sav", [(LocalAppData, r"HighMoon\Saved\SaveGames")], ["PlayerStateSave.sav"], 1),
     game!("Exit the Gungeon", "Game screen: Hegemony credits, wins, deaths, chests opened and play time", r"AppData\LocalLow\Dodge Roll\Exit the Gungeon\<Steam id>", r"SlotA.save", [(LocalLow, r"Dodge Roll\Exit the Gungeon\*")], ["Slot?.save"], 1),
     game!("Expeditions: A MudRunner Game", "Game screen: money and statistics", r"Steam\userdata\<account>\2477340\remote", r"completesave.cfg", [(SteamUser("2477340"), "remote")], ["completesave*.cfg"], 1),
+    game!("Eye of the Beholder", "Game screen: hit points, food, level, experience, attributes and alignment of every character", r"<install folder>", "EOBDATA.SAV", [(ProgramFilesX86, r"GOG Galaxy\Games\Eye of the Beholder")], ["EOBDATA.SAV"], 3),
     game!("F-Zero X (N64, emulator saves)", "Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not", N64_FOLDER, r"<ROM name>.sra (32 KiB)", [(Documents, "Project64"), (AppData, "Project64"), (Documents, "ROMs")], ["*F-Zero X*.sra", "*F-Zero X*.srm"], 3),
     game!("F.E.A.R.", "Game screen: health, slow motion, medkits and ammo", r"C:\Users\Public\Documents\Monolith Productions\FEAR\Save", "Slot<NN>.sav", [(PublicDocuments, r"Monolith Productions\FEAR\Save"), (PublicDocuments, r"TimeGate Studios\FEARXP\Save"), (PublicDocuments, r"TimeGate Studios\FEARXP2\Save")], ["Slot??.sav", "Quick.sav", "Checkpoint.sav"], 1),
     game!("F.I.S.T.: Forged In Shadow Torch", "Game screen: money, data disks, health and stamina", r"ZingangGame\Saved\SaveGames in the game folder or %LOCALAPPDATA%", "The file with SaveData and the slot number", [(LocalAppData, r"ZingangGame\Saved\SaveGames")], ["*SaveData ?.sav"], 1),
@@ -663,6 +671,7 @@ pub const GAMES: &[GameInfo] = &[
     game!("Gears Tactics", "Game screen: each soldier's health, accuracy, strength, movement and ability points, and the roster size. The plain Unreal save is edited in place", r"%LOCALAPPDATA%\GearGame\Saved\SaveGames", "geargamesavegame_slot_<n>", [(LocalAppData, r"GearGame\Saved\SaveGames")], ["geargamesavegame_slot_*"], 1),
     game!("Generation Zero", "Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids", r"Documents\Avalanche Studios\GenerationZero\Saves\<account>", r"savegame", [(Documents, r"Avalanche Studios\GenerationZero\Saves")], ["savegame"], 2),
     game!("Geometry Dash", "Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers", r"%LOCALAPPDATA%\GeometryDash", "CCGameManager.dat, CCLocalLevels.dat", [(LocalAppData, "GeometryDash")], ["CCGameManager.dat", "CCLocalLevels.dat"], 1),
+    game!("German Truck Simulator", "Game screen: money, reputation points, the truck's odometer and fuel, garages and visited cities", r"Documents\German Truck Simulator\save", "game.sii", [(Documents, r"German Truck Simulator\save")], ["game.sii"], 2),
     game!("Gestalt: Steam & Cinder", "Game screen: both heroes' levels, experience, health, energy and core stats, plus playtime, deaths and kills", r"%LOCALAPPDATA%Low\Metamorphosis Games\Gestalt Steam & Cinder", r"save_*.dat", [(LocalLow, r"Metamorphosis Games\Gestalt Steam & Cinder")], ["save_*.dat"], 3),
     game!("Gex 64: Enter the Gecko (N64, emulator saves)", "Game screen: for every save on the Controller Pak the lives and each level's red remotes, hidden and reward silver remotes and the gold remotes, with the totals. The game's 18-letter password is coded again for each changed save", N64_FOLDER, r"<ROM name>.mpk (Controller Pak)", [(Documents, "Project64"), (AppData, "Project64"), (Documents, "ROMs")], ["*Gex*.mpk", "*Gex*.srm"], 3),
     game!("Ghost Master", "Game screen: gold plasm and hauntings", r"Public Documents\GhostMaster\GhostData\SaveGames", "<player>_<slot>.sav", [(PublicDocuments, r"GhostMaster\GhostData\SaveGames")], ["*_*.sav"], 1),
@@ -735,6 +744,7 @@ pub const GAMES: &[GameInfo] = &[
     game!("Hellpoint", "Game screen: axions, health, energy, the eight stats, equipment, and items by name with the ones you can add", r"%USERPROFILE%\AppData\LocalLow\Cradle Games\Hellpoint", r"<id>.hp", [(LocalLow, r"Cradle Games\Hellpoint")], ["*.hp"], 1),
     game!("Hellsplit: Arena", "Game screen: money, and the money earned and spent", r"%LOCALAPPDATA%\Hellsplit_Arena\Saved\SaveGames", r"Profile 1.sav", [(LocalAppData, r"Hellsplit_Arena\Saved\SaveGames")], ["Profile *.sav"], 1),
     game!("Heretic II", "Game screen: mana, ammo, weapons and spells", r"C:\Program Files (x86)\Heretic II\base\save", "game.ssv in the folder of each save", [(ProgramFilesX86, r"Heretic II\base\save"), (ProgramFilesX86, r"Raven\Heretic II\base\save")], ["*/game.ssv"], 1),
+    game!("Heroes of Might and Magic II", "Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves made with fheroes2", r"%APPDATA%\fheroes2\files\save", ".sav, .savc (campaign), .savh (hot seat), .savm", [(AppData, r"fheroes2\files\save")], ["*.sav", "*.savc", "*.savh", "*.savm"], 1),
     game!("Heroes of Might and Magic III", "Game screen: every player's gold and resources, and every hero's level, experience, attributes, spell points, movement, army (creature and count) and the skills they already have. Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8 or newer; the save's gzip packing is opened and closed for you", r"<Heroes III folder>\Games (Steam: <Program Files (x86)>\Steam\steamapps\common\Heroes of Might and Magic 3 Complete\Games)", r"<name>.GM1 (scenario), .CGM (campaign), .GM2 (hotseat)", [(ProgramFilesX86, r"Steam\steamapps\common\Heroes of Might and Magic 3 Complete\Games"), (ProgramFilesX86, r"GOG Galaxy\Games\HoMM 3 Complete\Games")], ["*.GM1", "*.CGM", "*.GM2"], 1),
     game!("Heroes of Might and Magic: Olden Era", "Game screen: every side's resources, and the movement, mana, experience and armies of side 1's heroes", r"%USERPROFILE%\AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam id>\saves\singleplayer", r"quicksave.saveskirmish", [(LocalLow, r"Unfrozen\HeroesOldenEra\users\*\saves\singleplayer")], ["*.saveskirmish"], 2),
     game!("Hexen", "Game screen: mana, weapons and carried items", r"<Steam library>\steamapps\common\Hexen\base\HEXNDATA", "HEX<number>.HXS", [(SteamGame("Hexen"), r"base\HEXNDATA")], ["*.hxs"], 1),
@@ -918,7 +928,10 @@ pub const GAMES: &[GameInfo] = &[
     game!("Mass Effect Legendary Edition (ME3)", FULL, r"Documents\BioWare\Mass Effect Legendary Edition\Save\ME3\<career folder>", r"Save_0001.pcsav, AutoSave.pcsav, QuickSave.pcsav", [(Documents, r"BioWare\Mass Effect Legendary Edition\Save\ME3")], ["*.pcsav"], 2),
     game!("Mass Effect: Andromeda", FULL, r"Documents\BioWare\Mass Effect Andromeda\Save", r"Career<id>-<slot> (no extension)", [(Documents, r"BioWare\Mass Effect Andromeda\Save")], ["Career*"], 1),
     game!("Master of Magic", "Game screen: gold, mana, fame, casting skill, retorts, every spell by name and the population of your cities", r"<Steam library>\steamapps\common\Master of Magic Classic\Master of Magic Official Release (GOG: GOG Games\Master of Magic)", "SAVE1.GAM to SAVE9.GAM", [(SteamGame("Master of Magic Classic"), r"Master of Magic Official Release"), (SteamGame("Master of Magic Classic"), r""), (ProgramFilesX86, r"GOG Galaxy\Games\Master of Magic")], ["SAVE?.GAM"], 1),
+    game!("Master of Orion (1993)", "Game screen: treasury, race, difficulty, the people, factories and missile bases of your colonies, ships in orbit and the money of your rivals", r"<Steam library>\steamapps\common\Master of Orion 1 (GOG: GOG Games\Master of Orion)", "SAVE1.GAM to SAVE7.GAM", [(SteamGame("Master of Orion 1"), r""), (SteamGame("Master of Orion"), r"MOO1"), (ProgramFilesX86, r"GOG Galaxy\Games\Master of Orion")], ["SAVE?.GAM"], 2),
     game!("Master of Orion II", "Game screen: each empire's treasury (BC), research points and ship range, and each colony's stored production, marines and tanks. The save has no checksum", r"<Master of Orion II folder> (Steam: <Program Files (x86)>\Steam\steamapps\common\Master of Orion 2)", r"SAVE1.GAM to SAVE10.GAM", [(ProgramFilesX86, r"Steam\steamapps\common\Master of Orion 2"), (ProgramFilesX86, r"GOG Galaxy\Games\Master of Orion 2")], ["SAVE*.GAM"], 1),
+    game!("Max Payne", "Game screen: weapons carried, ammo for every weapon, grenades, Molotov cocktails and painkillers", r"Documents\Max Payne Savegames", "*.mps", [(Documents, r"Max Payne Savegames")], ["*.mps"], 1),
+    game!("Max Payne 2: The Fall of Max Payne", "Game screen: weapons carried, ammo for every weapon, grenades, Molotov cocktails and painkillers", r"Documents\Max Payne 2 Savegames", "*.mp2s", [(Documents, r"Max Payne 2 Savegames")], ["*.mp2s"], 1),
     game!("MechCommander 2", "Game screen: C-Bills, and each pilot's rank, gunnery, piloting and kills", r"<install folder>\data\savegame", r"*.fit", [(SteamGame("MechCommander 2"), r"data\savegame")], ["*.fit"], 1),
     game!("MechWarrior 5: Mercenaries", "Game screen: C-Bills, every pilot's experience and limit in six skills, the weapons and equipment in cold storage, and your standing with each faction", r"%LOCALAPPDATA%\MW5Mercs\Saved\SaveGames\<campaign>", "<long code>.sav", [(LocalAppData, r"MW5Mercs\Saved\SaveGames")], ["*.sav"], 2),
     game!("Medal of Honor: Allied Assault", "Game screen: health and ammo", r"<game folder>\main\save", "<level>.sav", [(ProgramFilesX86, r"EA GAMES\MOHAA\main\save"), (ProgramFilesX86, r"EA GAMES\MOHAA\mainta\save")], ["*moha*save*.sav"], 1),
@@ -940,9 +953,12 @@ pub const GAMES: &[GameInfo] = &[
     game!("Miasmata", "Game screen: needs, medicine and the canteen in every save", r"%APPDATA%\IonFx\Miasmata", "saves.dat", [(AppData, r"IonFx\Miasmata")], ["saves.dat"], 1),
     game!("Middle-earth: Shadow of War", "Game screen: the game's lifetime statistics (Mirian and skill points earned, highest level, quests, gear, kills of every enemy kind, how you kill, orcs branded, dominated and recruited). The save is decrypted with the user id in its file name and encrypted again with its checksum written; your current Mirian, XP, gear and orcs are not mapped yet", r"Steam\userdata\<account>\356190\remote (or %LOCALAPPDATA%\WB Games\Shadow of War)", r"<user id>_ShadowOfWar.sav (the _1 to _5 files are the game's own backups)", [(SteamUser("356190"), "remote"), (LocalAppData, r"WB Games\Shadow of War")], ["*_ShadowOfWar.sav"], 1),
     game!("Midnight Fight Express", "Game screen: money, skill points and level", r"Steam\userdata\<your id>\1390410\remote", r"MFEGameSaveData.dat", [(SteamUser("1390410"), "remote")], ["MFEGameSaveData.dat"], 1),
+    game!("Might and Magic II: Gates to Another World", "Game screen: level, experience, attributes, gold, gems, food and every item of your characters by name", r"<install folder> (GOG: GOG Games\Might and Magic 2)", "ROSTER.DAT", [(ProgramFilesX86, r"GOG Galaxy\Games\Might and Magic 2"), (ProgramFilesX86, r"GOG Galaxy\Games\Might and Magic")], ["ROSTER.DAT"], 2),
+    game!("Might and Magic IX: Writ of Fate", "Game screen: gold, levels, experience, attributes, all 23 skills and 48 spells, and every item in the backpacks by name", r"<install folder>\SaveGames (GOG: GOG Games\Might and Magic 9)", "<name>.HDR", [(ProgramFilesX86, r"GOG Galaxy\Games\Might and Magic 9\SaveGames"), (ProgramFilesX86, r"3DO\Might and Magic IX\SaveGames")], ["*.HDR"], 1),
     game!("Might and Magic VI: The Mandate of Heaven", "Game screen: gold, food, skill points, attributes, resistances, skills and spells", r"<game folder>\Saves (GOG: C:\GOG Games\Might and Magic 6\Saves)", "<save name>.mm6", [(ProgramFilesX86, r"GOG Galaxy\Games\Might and Magic 6\Saves"), (ProgramFilesX86, r"Steam\steamapps\common\Might and Magic 6\Saves")], ["*.mm6"], 1),
     game!("Might and Magic VII: For Blood and Honor", "Game screen: gold, food, alignment and fines, each party member's class, level, experience, skill points, health, spell points, attributes and resistances, every skill's level and rank, and which spells are learned", r"<game folder>\Saves (GOG: C:\GOG Games\Might and Magic 7\Saves)", "<save name>.mm7", [(ProgramFilesX86, r"GOG Galaxy\Games\Might and Magic 7\Saves"), (ProgramFilesX86, r"Steam\steamapps\common\Might and Magic 7\Saves")], ["*.mm7"], 1),
     game!("Might and Magic VIII: Day of the Destroyer", "Game screen: gold, food, skill points, attributes, resistances, skills and spells", r"<game folder>\Saves (GOG: C:\GOG Games\Might and Magic 8\Saves)", "<save name>.dod", [(ProgramFilesX86, r"GOG Galaxy\Games\Might and Magic 8\Saves"), (ProgramFilesX86, r"Steam\steamapps\common\Might and Magic 8\Saves")], ["*.dod"], 1),
+    game!("Might and Magic: Secret of the Inner Sanctum", "Game screen: level, experience, attributes, gold, gems, food and every item of your characters by name", r"<install folder> (GOG: GOG Games\Might and Magic 1)", "ROSTER.DTA", [(ProgramFilesX86, r"GOG Galaxy\Games\Might and Magic 1"), (ProgramFilesX86, r"GOG Galaxy\Games\Might and Magic")], ["ROSTER.DTA"], 2),
     game!("Might and Magic: World of Xeen", "Game screen: gold, gems, food, the bank, and each character's level, experience, attributes, conditions and items", r"<install folder> (GOG: GOG Games\Might and Magic 4-5)", "DARK*.SAV, XEEN*.SAV", [(ProgramFilesX86, r"GOG Galaxy\Games\Might and Magic 4-5"), (ProgramFilesX86, r"GOG Galaxy\Games\Might and Magic 4-5 - World of Xeen")], ["DARK*.SAV", "XEEN*.SAV"], 2),
     game!("Minecraft (Java Edition)", MINECRAFT, r"%APPDATA%\.minecraft\saves\<world>", r"level.dat (and region\*.mca)", [(AppData, r".minecraft\saves")], ["level.dat"], 2),
     game!("Minecraft Dungeons", "Game screen: level, emeralds, gold and Eyes of Ender, the gear you wear, and every weapon, armor and artifact by name, with rarity, power, enchantments and gilding to change and items to add", r"%USERPROFILE%\Saved Games\Mojang Studios\Dungeons\<id>\Players\Active", "<hero id>.dat (decrypted, and encrypted again on save)", [(SavedGames, r"Mojang Studios\Dungeons")], ["*.dat"], 4),
@@ -1015,6 +1031,7 @@ pub const GAMES: &[GameInfo] = &[
     game!("No Straight Roads", "Game screen: fans and Mini-Qwasas", r"%LOCALAPPDATA%\NoStraightRoads\Saved\SaveGames", r"SaveGame1_EE.sav", [(LocalAppData, r"NoStraightRoads\Saved\SaveGames")], ["SaveGame?_EE.sav", "SaveGame?.sav"], 1),
     game!("Noita", "Game screen: gold and health, each wand's statistics, every spell in your wands and bag by name (swap it for another, set its uses or make it always cast), and what the flasks and powder pouches hold (player.xml)", r"%USERPROFILE%\AppData\LocalLow\Nolla_Games_Noita\save00", r"player.xml (and world_state.xml)", [(LocalLow, r"Nolla_Games_Noita\save00")], ["player.xml"], 1),
     game!("Nova Lands", "Game screen: credits, level, experience, skill points, health and oxygen", r"%USERPROFILE%\AppData\LocalLow\BEHEMUTT\Nova Lands\Worlds", r"WORLD<number>.dat", [(LocalLow, r"BEHEMUTT\Nova Lands\Worlds")], ["WORLD*.dat"], 2),
+    game!("Nox", "Game screen: gold, health, mana, the quality and material of weapons and armor, ammunition and spell levels", r"<install folder>\Save (GOG: GOG Games\Nox)", "Player.plr", [(ProgramFilesX86, r"GOG Galaxy\Games\Nox"), (ProgramFilesX86, r"Westwood\Nox\Save"), (ProgramFilesX86, r"GOG.com\Nox\Save")], ["Player.plr"], 3),
     game!("Nuclear Throne", "Game screen: unlock mutants, B-skins, crowns and hard mode, and each mutant's runs, wins, deaths and kills. Turn Steam Cloud off before editing", r"%LOCALAPPDATA%\nuclearthrone", "nuclearthrone.sav", [(LocalAppData, r"nuclearthrone")], ["nuclearthrone.sav"], 1),
     game!("Octopath Traveler", "Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place", r"Documents\My Games\Octopath_Traveler\<Steam id>\SaveGames", r"SaveData0.sav (autosave), SaveData1.sav …", [(Documents, r"My Games\Octopath_Traveler\*\SaveGames"), (GamePass("39EA002F.FrigateMS_n746a19ndrrjg"), "")], ["SaveData*.sav"], 1),
     game!("Octopath Traveler II", "Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place", r"Documents\My Games\Octopath_Traveler2\Steam\<Steam id>\SaveGames", r"SaveData0.sav (autosave), SaveData1.sav …", [(Documents, r"My Games\Octopath_Traveler2\*\*\SaveGames")], ["SaveData*.sav"], 1),
@@ -1068,6 +1085,7 @@ pub const GAMES: &[GameInfo] = &[
     game!("Persona 5 Strikers", "Game screen: money, Persona points and BOND points, every item by name, the party's levels and skills, and the Personas you carry with the compendium, for each save slot", r"%APPDATA%\ATLUS\P5S\<account>", "SAVEDATA.BIN", [(AppData, r"ATLUS\P5S\*")], ["SAVEDATA.BIN"], 2),
     game!("Phantasy Star (Master System, emulator saves)", "Game screen: Meseta, the party's levels, HP, MP, stats and spells, and every item for all five slots", SMS_FOLDER, r"<ROM name>.sav", [(Documents, "ROMs")], ["*Phantasy Star*.ssm", "Phantasy Star (*.sav"], 3),
     game!("Phantom Blade Zero", "Game screen: Dust, remaining days and Spirit Shadow of every save in the file. The encrypted slots are opened and sealed again; slots packed with Oodle need the copy the game installs", r"<Steam library>\steamapps\common\PBZ\ProjectPBZ\Saved\SaveGames\Steam\<Steam id>", "PBZSaveGame.sav", [(SteamGame("PBZ"), r"ProjectPBZ\Saved\SaveGames\Steam")], ["PBZSaveGame.sav"], 2),
+    game!("Pharaoh", "Game screen: the treasury, personal savings, tax rate, wages, prosperity and kingdom ratings, the mood of the gods, and the food and goods in every granary and storage yard. Cleopatra included", r"<install folder>\Save\<family name>", "<name>.sav", [(SteamGame("Pharaoh + Cleopatra"), r"Save\*"), (ProgramFilesX86, r"GOG Galaxy\Games\Pharaoh Cleopatra\Save\*")], ["*.sav"], 2),
     game!("Phasmophobia", "Game screen: money, level, prestige and experience, how many of each item you own, item tiers and their unlocks, and the journal's statistics; each value is changed in place and the file encrypted again on save", r"%USERPROFILE%\AppData\LocalLow\Kinetic Games\Phasmophobia", r"SaveFile.txt", [(LocalLow, r"Kinetic Games\Phasmophobia")], ["SaveFile.txt"], 1),
     game!("Phoenix Point", "Game screen: food, materials, tech and mutagens, what each faction thinks of you, and every soldier's skill points, experience, attribute gains, health and stamina", r"%USERPROFILE%\AppData\LocalLow\Snapshot Games Inc\Phoenix Point", "Geoscape_*.zsav", [(LocalLow, r"Snapshot Games Inc\Phoenix Point")], ["*.zsav"], 4),
     game!("Phoenix Wright: Ace Attorney Trilogy", "Game screen: how many episodes of each of the three games are unlocked, the volumes and the window size", r"Steam\userdata\<account>\787480\remote", "systemdata", [(SteamUser("787480"), "remote")], ["systemdata"], 1),
@@ -1172,6 +1190,7 @@ pub const GAMES: &[GameInfo] = &[
     game!("River Tails: Stronger Together", "Game screen: the radishes you spend on outfits", r"AppData\LocalLow\Kid Onion Studio\River Tails - Stronger Together", r"RiverTails_save.sav", [(LocalLow, r"Kid Onion Studio\River Tails - Stronger Together")], ["RiverTails_save.sav"], 1),
     game!("Road 96", "Game screen: money, energy and karma (and their values before the current stop), from the plain JSON context.sav", r"%USERPROFILE%\AppData\LocalLow\DigixArt\Road 96\Saves", "context.sav", [(LocalLow, r"DigixArt\Road 96\Saves")], ["context.sav"], 1),
     game!("Road Redemption", "Game screen: permanent upgrade ranks, kills, wins and XP carried over. Plain XML", r"%USERPROFILE%\AppData\LocalLow\<studio>\Road Redemption\Saves", r"N_N.save", [(LocalLow, r"*\Road Redemption\Saves"), (Documents, r"Road Redemption\Saves")], ["*.save"], 1),
+    game!("Robin Hood: The Legend of Sherwood", "Game screen: money, clovers, score, and the health, combat and archery skill and supplies of every merry man", r"<Steam library>\steamapps\common\Robin Hood\Savegame (GOG: GOG Games\Robin Hood\Savegame)", "Savegame_<n>, QuickSave, Sherwood", [(SteamGame("Robin Hood"), r""), (SteamGame("Robin Hood The Legend of Sherwood"), r""), (ProgramFilesX86, r"GOG Galaxy\Games\Robin Hood"), (ProgramFilesX86, r"GOG Galaxy\Games\Robin Hood - The Legend of Sherwood")], ["Savegame_*", "QuickSave", "ExQuickSave", "Continue", "Restart", "Sherwood"], 4),
     game!("Roboquest", "Game screen: wrenches, wrenches spent, difficulty, class, player level and the run statistics. Plain Unreal GVAS", r"%LOCALAPPDATA%\RoboQuest\Saved\SaveGames", r"RQProfile.sav", [(LocalAppData, r"RoboQuest\Saved\SaveGames")], ["RQProfile*.sav"], 1),
     game!("Rogue Legacy", "Game screens: the heir's gold, health, mana, class, traits, spells, special item, bonus stats, bosses and hours played (RogueLegacyPlayer.rcdat), and the manor's skill levels (RogueLegacyBP.rcdat), each limited to what the manor allows", r"Documents\SavedGames\RogueLegacy\RogueLegacyStorageContainer\AllPlayers\Profile<N>", "RogueLegacyPlayer.rcdat, RogueLegacyBP.rcdat (and the AutoSave_ copies)", [(Documents, r"SavedGames\RogueLegacy"), (Documents, r"RogueLegacy")], ["*.rcdat"], 4),
     game!("Rogue Legacy 2", "Game screen: gold, ore, aether and the Living Safe, the heir's name, class, weapon, talent, spell and traits, New Game Plus and the house rules (Player.rc2dat). The other files open as .NET data with every value by name", r"%USERPROFILE%\AppData\LocalLow\Cellar Door Games\Rogue Legacy 2\Saves\Steam\<user id>\<profile>", "Player.rc2dat (and the other .rc2dat files)", [(LocalLow, r"Cellar Door Games\Rogue Legacy 2\Saves")], ["*.rc2dat"], 4),
@@ -1288,6 +1307,7 @@ pub const GAMES: &[GameInfo] = &[
     game!("Split Fiction", "Game screen: jumps, trick points, the cats found and the phone game's progress. The text values are read as numbers and on/off flags and written back in the game's own layout", r"%LOCALAPPDATA%\SplitFiction", "SaveData.Split", [(LocalAppData, r"SplitFiction")], ["SaveData.Split"], 1),
     game!("SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated", "Game screen: shiny objects, golden spatulas, socks and health", r"%LOCALAPPDATA%\Pineapple\Saved\SaveGames", r"Slot1.sav", [(LocalAppData, r"Pineapple\Saved\SaveGames")], ["Slot?.sav"], 1),
     game!("SpongeBob SquarePants: The Cosmic Shake", "Game screen: jelly, gold doubloons and maximum health", r"%LOCALAPPDATA%\CosmicShake\Saved\SaveGames\<id>", r"Slot0.sav", [(LocalAppData, r"CosmicShake\Saved\SaveGames\*")], ["Slot?.sav", "AutoSave?.sav"], 1),
+    game!("Spore", "Game screen: Sporebucks of every empire you have played, and in the Space Stage the uses left of each ship tool and the spice in the cargo hold", r"%APPDATA%\SPORE\Games\Game0", "<planet>.spo, stars.db", [(AppData, r"SPORE\Games")], ["*.spo", "stars.db"], 1),
     game!("Sports Car GT", "Game screen: credits and race results", r"<install folder>\SAVE\<player>", r"<player>.PLR", [(ProgramFilesX86, r"Electronic Arts\Sports Car GT\SAVE")], ["*.PLR"], 2),
     game!("Spyro Reignited Trilogy", "Game screen: the lives in each of the three games", r"%LOCALAPPDATA%\Falcon\Saved\SaveGames", r"FalconSave.106.sav", [(LocalAppData, r"Falcon\Saved\SaveGames"), (SteamUser("996580"), r"remote\Falcon\Saved\SaveGames")], ["FalconSave.*.sav"], 1),
     game!("Stacklands", "Game screen: the current run's moon, quests completed, difficulty options and run counters from save_0.sav (plain JSON; the cards on the board, the found cards and the achievements stay in the Tree)", r"%USERPROFILE%\AppData\LocalLow\sokpop\Stacklands", "save_0.sav", [(LocalLow, r"sokpop\Stacklands")], ["save_*.sav"], 1),
@@ -1328,6 +1348,8 @@ pub const GAMES: &[GameInfo] = &[
     game!("Streamer Daily", "Game screen: money, Bitcoin, followers, subscribers, level, skill points, needs and the loan", r"Documents\Streamer Daily\Saves\<save>", r"Karakter.xml", [(Documents, r"Streamer Daily\Saves")], ["Karakter.xml"], 2),
     game!("Street Fighter 6", "Decrypted with your Steam account and encrypted again on save (the layer is the one Monster Hunter Rise uses); values in the Tree", r"Steam\userdata\<account>\1364780\remote\win64_save", "data*.bin", [(SteamUser("1364780"), r"remote\win64_save")], ["data*.bin"], 1),
     game!("Streets of Rogue", "Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost", r"Documents\Streets of Rogue\CloudData", "GameUnlocks.dat", [(Documents, r"Streets of Rogue\CloudData")], ["GameUnlocks.dat"], 1),
+    game!("Stronghold", "Game screen: gold, popularity, taxes and rations of every castle, and the goods in its stockpile, granary and armoury", r"Documents\Stronghold\Saves", "<name>.sav", [(Documents, r"Stronghold\Saves")], ["*.sav"], 1),
+    game!("Stronghold Crusader", "Game screen: gold, popularity, taxes and rations of every lord, and the goods in each stockpile, granary and armoury. Crusader Extreme too", r"Documents\Stronghold Crusader\Saves", "<name>.sav", [(Documents, r"Stronghold Crusader\Saves"), (Documents, r"Stronghold Crusader\SavesExtreme")], ["*.sav", "*.msv"], 1),
     game!("Styx: Master of Shadows", "Game screen: skill points, vials, sand, acid and throwing knives, up to 9 of each", r"Documents\My Games\Styx\Save", r"*.sav", [(Documents, r"My Games\Styx\Save")], ["*.sav"], 1),
     game!("Subnautica", SUBNAUTICA, r"<Steam library>\steamapps\common\Subnautica\SNAppData\SavedGames\slot0000", "scene-objects.bin (the player), gameinfo.json (game mode)", [(SteamGame("Subnautica"), r"SNAppData\SavedGames\*")], ["gameinfo.json", "scene-objects.bin"], 1),
     game!("Subnautica 2", "Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (needs the compression library of any installed game, the same way the game reads it)", r"%LOCALAPPDATA%\Subnautica2\Saved\SaveGames", "savegame_<n>.sav", [(LocalAppData, r"Subnautica2\Saved\SaveGames")], ["savegame_*.sav"], 2),
@@ -1396,10 +1418,12 @@ pub const GAMES: &[GameInfo] = &[
     game!("The Disappearing of Gensokyo", "Game screen: points, each character's level and experience, and Kogasa's upgrades", r"Steam\userdata\<account>\776490\remote", r"save<N>", [(SteamUser("776490"), r"remote")], ["save*"], 1),
     game!("The Dungeon of Naheulbeuk: The Amulet of Chaos", "Game screen: gold, the experience, stat points, skill points, health and astral energy of every hero, and the amounts in the backpack", r"%USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save", "Game_*.sav", [(LocalLow, r"Artefacts Studio\Naheulbeuk\Save")], ["Game_*.sav"], 1),
     game!("The Elder Scrolls Adventures: Redguard", "Game screen: gold, potions and other supplies, and which items Cyrus carries", r"<install folder>\Redguard\SAVEGAME\SAVEGAME.<NNN>", r"SAVEGAME.SAV", [(SteamGame("The Elder Scrolls Adventures Redguard"), r"Redguard\SAVEGAME")], ["savegame.sav"], 2),
+    game!("The Elder Scrolls II: Daggerfall", "Game screen: gold, level, health, spell points, attributes, all 35 skills, reputation, the bank account and loan in every region, letters of credit, arrows, and the condition of items. For the original game", r"<install folder>\DF\DAGGER\SAVE<n>", "SAVETREE.DAT", [(SteamGame("The Elder Scrolls Daggerfall"), r"DF\DAGGER"), (ProgramFilesX86, r"GOG Galaxy\Games\Daggerfall")], ["SAVETREE.DAT"], 3),
     game!("The Elder Scrolls II: Daggerfall (Daggerfall Unity)", "Game screen: gold carried, level, health, magicka and fatigue, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank, from SaveData.txt", r"%USERPROFILE%\AppData\LocalLow\Daggerfall Workshop\Daggerfall Unity\Saves\<name>-<n>", "SaveData.txt", [(LocalLow, r"Daggerfall Workshop\Daggerfall Unity\Saves")], ["SaveData.txt"], 2),
     game!("The Elder Scrolls III: Morrowind", "Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction rank and reputation, carried items and spells. Items and spells can be added", r"<install folder>\Saves (Steam: Steam\steamapps\common\Morrowind\Saves; GOG: <install folder>\Saves)", "Quicksave.ess, Autosave.ess, Save <n>.ess", [(SteamGame("Morrowind"), "Saves"), (SteamGame("Morrowind"), r"Data Files\Saves")], ["*.ess"], 1),
     game!("The Elder Scrolls IV: Oblivion", "Game screen: level (the load screen follows), gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added", r"Documents\My Games\Oblivion\Saves", "Save <n> - <name>....ess, quiksave.ess, autosave.ess", [(Documents, r"My Games\Oblivion\Saves"), (Documents, r"My Games\Oblivion GOTY\Saves")], ["*.ess"], 1),
     game!("The Elder Scrolls IV: Oblivion Remastered", "Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC).", r"Documents\My Games\Oblivion Remastered\Saved\SaveGames", "<slot name>.sav", [(Documents, r"My Games\Oblivion Remastered\Saved\SaveGames")], ["*.sav"], 1),
+    game!("The Elder Scrolls: Arena", "Game screen: gold, experience, health, spell points, attributes, potions, charges of magic items, and the condition of weapons and armor", r"<install folder>\ARENA", "SAVEENGN.00 to SAVEENGN.09", [(SteamGame("The Elder Scrolls Arena"), r"ARENA"), (ProgramFilesX86, r"GOG Galaxy\Games\The Elder Scrolls Arena")], ["saveengn.0?"], 3),
     game!("The Evil Within", "Game screen: green gel, trap parts, weapon upgrade levels for the handgun, shotgun, rifle, magnum and Agony Crossbow, and stat upgrades from inventory.zwei (its checksum is written again on save)", r"Saved Games\TangoGameworks\The Evil Within\base\savegame\<slot>", r"inventory.zwei", [(SavedGames, r"TangoGameworks\The Evil Within\base\savegame")], ["inventory.zwei"], 2),
     game!("The Evil Within 2", "Game screen: green gel, weapon parts, crafting materials and ammo", r"Saved Games\TangoGameworks\The Evil Within 2\base\savegame", "global.tsb", [(SavedGames, r"TangoGameworks\The Evil Within 2\base\savegame\GAME-SLOT*")], ["global.tsb"], 1),
     game!("The Fall: Last Days of Gaia", "Game screen: each party member's experience, attributes, skills and unspent points, rounds in ammo packs, and weapon and armor condition", r"%APPDATA%\Silver Style Entertainment\The Fall - Last Days of Gaia\savegames", r"savegame<NNNN>", [(AppData, r"Silver Style Entertainment\The Fall - Last Days of Gaia\savegames")], ["savegame*", "quicksave"], 1),
@@ -1528,6 +1552,11 @@ pub const GAMES: &[GameInfo] = &[
     game!("UFO: Aftermath", "Game screen: stats and experience of every soldier, and the items in storage", r"<install folder>\Profiles\<profile>\Saves", r"<save name>.vfs", [(SteamGame("UFO Aftermath"), "Profiles")], ["*.vfs"], 3),
     game!("UFO: Aftershock", "Game screen: resources, the items in storage and the experience of every soldier", r"<install folder>\Profiles\<profile>\Saves", r"<save name>.vfs", [(SteamGame("UFO Aftershock"), "Profiles")], ["*.vfs"], 3),
     game!("UFO: Extraterrestrials", "Game screen: money, staff, soldiers' attributes and the stores of each base", r"Steam\steamapps\common\UFO Extraterrestrials Gold\data\saves\<slot>", r"game.sav", [(SteamGame("UFO Extraterrestrials Gold"), r"data\saves")], ["game.sav"], 2),
+    game!("Ultima I: The First Age of Darkness", "Game screen: hit points, coin, experience, food, attributes, gems, weapons, armor and spells", r"<install folder> (GOG: GOG Games\Ultima 1)", "PLAYER1.U1 to PLAYER4.U1", [(ProgramFilesX86, r"GOG Galaxy\Games\Ultima 1"), (ProgramFilesX86, r"GOG Galaxy\Games\Ultima I")], ["PLAYER?.U1"], 2),
+    game!("Ultima II: The Revenge of the Enchantress", "Game screen: hit points, gold, experience, food, attributes, torches, keys, tools, weapons, armor, spells and items", r"<install folder> (GOG: GOG Games\Ultima 2)", "PLAYER", [(ProgramFilesX86, r"GOG Galaxy\Games\Ultima 2"), (ProgramFilesX86, r"GOG Galaxy\Games\Ultima II")], ["PLAYER"], 2),
+    game!("Ultima III: Exodus", "Game screen: hit points, experience, attributes, gold, food, gems, keys, powders, weapons and armor of every character", r"<install folder> (GOG: GOG Games\Ultima 3)", "ROSTER.ULT, PARTY.ULT", [(ProgramFilesX86, r"GOG Galaxy\Games\Ultima 3"), (ProgramFilesX86, r"GOG Galaxy\Games\Ultima III")], ["ROSTER.ULT", "PARTY.ULT"], 2),
+    game!("Ultima IV: Quest of the Avatar", "Game screen: gold, food, virtues, runes, stones, quest items, reagents, spells, weapons, armor and your companions, from the PC version and ScummVM", r"<install folder> (GOG: GOG Games\Ultima 4); ScummVM: %APPDATA%\ScummVM\Saved games", "PARTY.SAV, ultima4.000 and up", [(ProgramFilesX86, r"GOG Galaxy\Games\Ultima 4"), (ProgramFilesX86, r"GOG Galaxy\Games\Ultima IV"), (AppData, r"ScummVM\Saved games")], ["PARTY.SAV", "ultima4*.0??"], 2),
+    game!("Ultima VIII: Pagan", "Game screen: hit points, mana, strength, dexterity and intelligence", r"<install folder>\SAVEGAME (GOG: GOG Games\Ultima 8\SAVEGAME)", "U8SAVE.<number>", [(ProgramFilesX86, r"GOG Galaxy\Games\Ultima 8")], ["U8SAVE.*"], 3),
     game!("Ultimate Custom Night", "Game screen: high score and best time", r"%APPDATA%\MMFApplications", r"cn", [(AppData, "MMFApplications")], ["cn"], 1),
     game!("Ultimate Fishing Simulator", "Game screen: money, level, experience, score and skill points", r"%USERPROFILE%\AppData\LocalLow\PlayWay\UltimateFishing", r"PROFILE_0", [(LocalLow, r"PlayWay\UltimateFishing")], ["PROFILE_?"], 1),
     game!("ULTRAKILL", "Game screen: points (P) and every weapon variant and arm you own (generalprogress.bepis); level ranks and secrets in the level files", r"<install folder>\Saves\Slot<n> (Steam: Steam\steamapps\common\ULTRAKILL\Saves)", "generalprogress.bepis, lvl<N>progress.bepis", [(SteamGame("ULTRAKILL"), "Saves")], ["generalprogress.bepis"], 2),
@@ -1586,6 +1615,7 @@ pub const GAMES: &[GameInfo] = &[
     game!("Wizardry: Bane of the Cosmic Forge", "Game screen: gold, experience, attributes and spell points", r"<game folder>", "SAVEGAME.DBS", [(SteamGame("Wizardry6"), ""), (ProgramFilesX86, r"GOG Galaxy\Games\Wizardry 6")], ["*savegame.dbs"], 1),
     game!("Wobbly Life", "Game screen: money for each player of the save", r"%USERPROFILE%\AppData\LocalLow\RubberBandGames\Wobbly Life\Save", r"SystemPlayer.sav, LocalPlayer_2.sav (split screen)", [(LocalLow, r"RubberBandGames\Wobbly Life\Save"), (LocalLow, r"RubberBandGames\Wobbly Life\Save\*")], ["SystemPlayer.sav", "LocalPlayer_*.sav"], 1),
     game!("Wolcen: Lords of Mayhem", "Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file", r"%USERPROFILE%\Saved Games\wolcen\savegames\characters", r"<character>.json", [(SavedGames, r"wolcen\savegames\characters")], ["*.json"], 1),
+    game!("Wolfenstein 3D", "Game screen: lives, health, ammo, keys, weapon, score and difficulty, in Spear of Destiny too", r"<Steam library>\steamapps\common\Wolfenstein 3D\base (GOG: GOG Games\Wolfenstein 3D)", "SAVEGAM0.WL6 to SAVEGAM9.WL6, SAVEGAM?.SOD", [(SteamGame("Wolfenstein 3D"), r"base"), (SteamGame("Spear of Destiny"), r"base"), (ProgramFilesX86, r"GOG Galaxy\Games\Wolfenstein 3D"), (ProgramFilesX86, r"GOG Galaxy\Games\Spear of Destiny")], ["SAVEGAM?.WL?", "SAVEGAM?.SOD", "SAVEGAM?.SD?"], 2),
     game!("Workshop Simulator", "Game screen: the account balance, total money earned and orders finished. Large files take a moment to open", r"%LOCALAPPDATA%\WS2020\Saved\SaveGames", r"WorkshopSave_<n>.sav, AutoSave.sav", [(LocalAppData, r"WS2020\Saved\SaveGames")], ["WorkshopSave_*.sav", "AutoSave.sav"], 1),
     game!("World of Goo", "Game screen: the most goo balls, fewest moves and best time of every finished level", r"%LOCALAPPDATA%\2DBoy\WorldOfGoo", r"pers3.dat", [(LocalAppData, r"2DBoy\WorldOfGoo")], ["pers3.dat"], 1),
     game!("World of Horror", "Game screen: unlock every achievement, mystery ending, enemy, event and pantheon entry the way the game itself records them (each with its own code), the unlock counts, the last run's character, items and mystery board, and the settings", r"%LOCALAPPDATA%\wohgame (macOS: ~/Library/Application Support/com.panstasz.wohgame)", "save.ito", [(LocalAppData, "wohgame")], ["save.ito"], 1),
@@ -1637,6 +1667,7 @@ pub const GAMES: &[GameInfo] = &[
     game!("Yu-Gi-Oh! Legacy of the Duelist", "Game screen: duel points and the game's statistics (games, wins, summons, damage, cards earned). The save's CRC-32 signature is written again; cards, decks and unlocks are not edited", r"Steam\userdata\<account>\601510\remote", "savegame.dat", [(SteamUser("601510"), "remote")], ["savegame.dat"], 1),
     game!("Yuppie Psycho", "Game screen: credits, and how many of each item you carry", r"<install folder>\saves", r"save_<time>", [(SteamGame("Yuppie Psycho"), "saves")], ["save_*"], 1),
     game!("ZanZarah: The Hidden Portal", "Game screen: gold, potions and orbs, and each fairy's level and experience", r"<install folder>\Save", r"_<NNNN>.dat", [(SteamGame("ZanZarah The Hidden Portal"), r"Save")], ["_????.dat"], 1),
+    game!("Zeus: Master of Olympus", "Game screen: the treasury, and the food and goods in every granary, storehouse, pier and trading post. Poseidon included", r"<install folder>\Save\<family name>", "<name>.sav", [(SteamGame("Zeus + Poseidon"), r"Save\*"), (ProgramFilesX86, r"GOG Galaxy\Games\Zeus and Poseidon\Save\*")], ["*.sav"], 2),
     game!("Zombie Driver HD", "Game screen: money, the next mission, and the weapon and car upgrades", r"Documents\ZombieDriverHD", r"StorInfo.sav", [(Documents, "ZombieDriverHD"), (Documents, r"ZombieDriverHD\*")], ["StorInfo.sav"], 1),
     game!("Zombie Panic in Wonderland DX", "Game screen: lives, credits and ammo of the story run in progress", r"AppData\LocalLow\Akaoni Studio\Zombie Panic in Wonderland DX\SaveData", r"ZPIW_SavedData.dat", [(LocalLow, r"Akaoni Studio\Zombie Panic in Wonderland DX\SaveData")], ["ZPIW_SavedData.dat"], 1),
     game!("Zombie Shooter", "Game screen: money, experience and level-ups to spend", r"Documents\ZombieShooter Saves", r"user001_<level>.dat", [(Documents, "ZombieShooter Saves"), (SteamGame("Zombie Shooter"), "userdata")], ["user0??_??.dat"], 1),
@@ -1873,10 +1904,33 @@ fn extra_places(base: Base, rel: &str, home: Option<&Path>) -> Vec<(PathBuf, Str
             out.push((d, rel.to_string()));
         }
     }
+    if matches!(base, ProgramFilesX86) {
+        // A store's own folder may be on any drive, and holds what the place names after it.
+        let path = rel.replace('\\', "/");
+        for store in ["Steam/steamapps/common/", "GOG Galaxy/Games/"] {
+            if path.get(..store.len()).is_some_and(|p| p.eq_ignore_ascii_case(store)) {
+                out.extend(install_roots().into_iter().map(|r| (r, path[store.len()..].to_string())));
+            }
+        }
+    }
     if cfg!(windows) {
         return out;
     }
     let Some(home) = home else { return out };
+    if matches!(base, LocalAppData) && parts.iter().any(|p| p.eq_ignore_ascii_case("Saved")) {
+        // Unreal games built for Linux and macOS.
+        for dir in [".config/Epic", "Library/Application Support/Epic"] {
+            out.push((home.join(dir), rest(0)));
+        }
+    }
+    if matches!(base, AppData) && first.eq_ignore_ascii_case("RenPy") {
+        out.push((home.to_path_buf(), replaced(".renpy")));
+        out.push((home.join("Library"), rest(0)));
+    }
+    if matches!(base, AppData) && first.eq_ignore_ascii_case("Macromedia") {
+        out.push((home.join(".macromedia/Flash_Player"), rest(2)));
+        out.push((home.join("Library/Preferences"), rest(0)));
+    }
     if matches!(base, Documents | AppData | LocalAppData) {
         if let Some((_, homes)) = EMULATOR_HOMES.iter().find(|(n, _)| n.eq_ignore_ascii_case(first)) {
             for (dir, name) in *homes {
@@ -1886,9 +1940,10 @@ fn extra_places(base: Base, rel: &str, home: Option<&Path>) -> Vec<(PathBuf, Str
     }
     if matches!(base, Documents) {
         // Native ports keep what Windows puts in Documents\My Games\<game> in ~/.local/share/<game>.
-        let sub = if first.eq_ignore_ascii_case("My Games") { rest(1) } else { rel.replace('\\', "/") };
+        let shared = ["My Games", "Saved Games"].iter().any(|d| first.eq_ignore_ascii_case(d));
+        let sub = rest(usize::from(shared));
         if !sub.is_empty() {
-            for dir in [".local/share", ".config"] {
+            for dir in [".local/share", ".config", "Library/Application Support"] {
                 out.push((home.join(dir), sub.clone()));
             }
         }
@@ -1931,6 +1986,7 @@ fn wine_user_dirs_now() -> Vec<PathBuf> {
             "Library/Application Support/CrossOver/Bottles",
             "Library/Containers/com.isaacmarovitz.Whisky/Bottles",
             "Games",
+            "Games/umu",
         ] {
             for e in std::fs::read_dir(home.join(dir)).into_iter().flatten().flatten() {
                 prefixes.push(e.path());
@@ -1978,7 +2034,8 @@ fn wine_bases(base: Base) -> Vec<PathBuf> {
         UserProfile => users.to_vec(),
         ProgramFilesX86 => users
             .iter()
-            .filter_map(|u| u.parent()?.parent().map(|c| c.join("Program Files (x86)")))
+            .filter_map(|u| u.parent()?.parent())
+            .flat_map(|c| [c.join("Program Files (x86)"), c.join("Program Files")])
             .filter(|p| p.is_dir())
             .collect(),
         ProgramData => users
@@ -1986,8 +2043,49 @@ fn wine_bases(base: Base) -> Vec<PathBuf> {
             .filter_map(|u| u.parent()?.parent().map(|c| c.join("ProgramData")))
             .filter(|p| p.is_dir())
             .collect(),
-        SteamUser(_) | SteamGame(_) | GamePass(_) | UnityPrefs => vec![],
+        SteamGame(dir) => crate::drives::WINE_INSTALLS.get(|| installs_in_prefixes(&users)).iter().flat_map(|r| expand(r, dir)).collect(),
+        SteamUser(_) | GamePass(_) | UnityPrefs => vec![],
     }
+}
+
+/// Where stores and old disc games put their games inside Wine prefixes, given the prefixes'
+/// user folders.
+fn installs_in_prefixes(users: &[PathBuf]) -> Vec<PathBuf> {
+    let mut out = vec![];
+    for c in users.iter().filter_map(|u| u.parent()?.parent()) {
+        for rel in ["GOG Games", "Games", "Epic Games"] {
+            push_new(&mut out, c.join(rel));
+        }
+        for programs in ["Program Files (x86)", "Program Files"] {
+            for rel in ["", "Steam/steamapps/common", "GOG Galaxy/Games", "Epic Games", "EA Games", "Ubisoft/Ubisoft Game Launcher/games"] {
+                push_new(&mut out, if rel.is_empty() { c.join(programs) } else { c.join(programs).join(rel) });
+            }
+        }
+    }
+    out.retain(|p| p.is_dir());
+    out
+}
+
+/// Where Windows keeps what an old game wrote into its own folder under Program Files without
+/// being allowed to: a copy of the path under `VirtualStore`.
+fn virtual_store(local: &Path) -> Vec<PathBuf> {
+    ["Program Files (x86)", "Program Files"].iter().map(|p| local.join("VirtualStore").join(p)).filter(|p| p.is_dir()).collect()
+}
+
+/// Every folder on this computer that games are installed in, one folder per game.
+fn install_roots() -> Vec<PathBuf> {
+    crate::drives::INSTALLS.get(|| {
+        let mut out: Vec<PathBuf> = steam_libraries().into_iter().map(|l| l.join("steamapps").join("common")).collect();
+        out.extend(other_install_roots());
+        for programs in env("LOCALAPPDATA").iter().flat_map(|l| virtual_store(l)) {
+            for rel in ["Steam/steamapps/common", "GOG Galaxy/Games", "GOG Games", "EA Games", "Origin Games", "Ubisoft/Ubisoft Game Launcher/games"] {
+                out.push(programs.join(rel));
+            }
+            out.push(programs);
+        }
+        out.retain(|p| p.is_dir());
+        out
+    })
 }
 
 /// The folders `base` stands for on this computer.
@@ -2030,7 +2128,12 @@ fn native_bases(base: Base) -> Vec<PathBuf> {
             .flat_map(|u| std::fs::read_dir(u).into_iter().flatten().flatten().map(|e| e.path().join(app)))
             .filter(|p| p.is_dir())
             .collect(),
-        ProgramFilesX86 => env("ProgramFiles(x86)").into_iter().collect(),
+        ProgramFilesX86 => {
+            let mut v: Vec<PathBuf> = ["ProgramFiles(x86)", "ProgramFiles"].iter().filter_map(|n| env(n)).collect();
+            v.extend(env("LOCALAPPDATA").iter().flat_map(|l| virtual_store(l)));
+            v.dedup();
+            v
+        }
         ProgramData => env("ProgramData").into_iter().collect(),
         UnityPrefs => {
             let mut v: Vec<PathBuf> = vec![];
@@ -2049,13 +2152,7 @@ fn native_bases(base: Base) -> Vec<PathBuf> {
             v.into_iter().filter(|p| p.is_dir()).collect()
         }
         GamePass(pkg) => env("LOCALAPPDATA").map(|l| crate::xgp::user_dirs(&l.join("Packages"), pkg)).unwrap_or_default(),
-        SteamGame(dir) => steam_libraries()
-            .into_iter()
-            .map(|l| l.join("steamapps").join("common"))
-            .chain(other_install_roots())
-            .map(|l| l.join(dir))
-            .filter(|p| p.is_dir())
-            .collect(),
+        SteamGame(dir) => install_roots().iter().flat_map(|r| expand(r, dir)).collect(),
     }
 }
 
@@ -2493,6 +2590,39 @@ mod tests {
     }
 
     #[test]
+    fn unreal_renpy_and_flash_games_have_unix_places() {
+        if cfg!(windows) {
+            return;
+        }
+        let home = Path::new("/home/x");
+        let ue = extra_places(LocalAppData, r"Studio\Game\Saved\SaveGames", Some(home));
+        assert!(ue.contains(&(home.join(".config/Epic"), "Studio/Game/Saved/SaveGames".to_string())));
+        assert!(ue.contains(&(home.join("Library/Application Support/Epic"), "Studio/Game/Saved/SaveGames".to_string())));
+        assert!(!extra_places(LocalAppData, r"Studio\Game", Some(home)).iter().any(|(d, _)| d.ends_with("Epic")));
+        assert!(extra_places(AppData, "RenPy", Some(home)).contains(&(home.to_path_buf(), ".renpy".to_string())));
+        assert!(extra_places(AppData, r"Macromedia\Flash Player\#SharedObjects\*", Some(home)).contains(&(home.join(".macromedia/Flash_Player"), "#SharedObjects/*".to_string())));
+        assert!(extra_places(Documents, r"Saved Games\Bastion", Some(home)).contains(&(home.join(".local/share"), "Bastion".to_string())));
+    }
+
+    #[test]
+    fn finds_games_installed_inside_a_prefix_and_in_the_virtual_store() {
+        let tmp = std::env::temp_dir().join(format!("use_installs_{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&tmp);
+        let c = tmp.join("game/drive_c");
+        for d in ["users/steamuser", "GOG Games/Old Game/Save", "Program Files (x86)/Old Game"] {
+            std::fs::create_dir_all(c.join(d)).unwrap();
+        }
+        let roots = installs_in_prefixes(&users_in_prefixes(&[tmp.join("game")]));
+        assert_eq!(roots, [c.join("GOG Games"), c.join("Program Files (x86)")]);
+        let found: Vec<PathBuf> = roots.iter().flat_map(|r| expand(r, "Old Game")).collect();
+        assert_eq!(found, [c.join("GOG Games/Old Game"), c.join("Program Files (x86)/Old Game")]);
+        let store = tmp.join("Local/VirtualStore/Program Files (x86)");
+        std::fs::create_dir_all(&store).unwrap();
+        assert_eq!(virtual_store(&tmp.join("Local")), [store]);
+        let _ = std::fs::remove_dir_all(&tmp);
+    }
+
+    #[test]
     fn finds_saves_in_onedrive_and_xdg_documents() {
         let tmp = std::env::temp_dir().join(format!("use_docs_{}", std::process::id()));
         let _ = std::fs::remove_dir_all(&tmp);
@@ -2552,6 +2682,7 @@ mod tests {
         ("Need for Speed: Most Wanted (2005)", &["Need for Speed"]),
         ("Need for Speed: Underground 2", &["Need for Speed"]),
         ("Nwn", &["Neverwinter Nights"]),
+        ("Nox", &["Nox"]),
         ("Older LEGO games", &["LEGO"]),
         ("P3r", &["Persona 3 Reload"]),
         ("P4g", &["Persona 4 Golden"]),
@@ -2672,82 +2803,6 @@ pub fn level(g: &GameInfo) -> Level {
         Level::Hex
     } else {
         Level::Values
-    }
-}
-
-/// Whether the game called `name` matches what was typed in a game search box. Every word
-/// typed has to be in the name, in any order ("witcher 3", "3 witcher"), and the short names
-/// people use work too: the initials of the name's words with its numbers ("bg3", "gta5",
-/// "ff7", "rdr2", "botw"), Roman numerals read as numbers.
-pub fn name_matches(name: &str, typed: &str) -> bool {
-    let q = typed.trim().to_lowercase();
-    if q.is_empty() {
-        return true;
-    }
-    let lower = name.to_lowercase();
-    if q.split_whitespace().all(|w| lower.contains(w)) {
-        return true;
-    }
-    let short: String = q.chars().filter(|c| c.is_alphanumeric()).collect();
-    short.chars().count() >= 2 && initials(&lower).iter().any(|i| i.contains(&short))
-}
-
-/// The short names `name_matches` accepts for a game ("gtav" and "gta5"), for search boxes
-/// outside the app (the website's game list, built by the tests in `site.rs`).
-#[cfg(test)]
-pub fn short_names(name: &str) -> [String; 2] {
-    initials(&name.to_lowercase())
-}
-
-/// The initials of a lower-case game name, with numbers kept whole: once with Roman numerals
-/// as written ("gtav") and once with them as digits ("gta5").
-fn initials(lower: &str) -> [String; 2] {
-    let roman = |w: &str| -> Option<u32> {
-        const NUMERALS: [&str; 16] = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii", "xiii", "xiv", "xv", "xvi"];
-        NUMERALS.iter().position(|n| *n == w).map(|i| i as u32 + 1)
-    };
-    let (mut plain, mut digits) = (String::new(), String::new());
-    // What is in brackets ("(PC)", "(Steam)") is not part of the name.
-    let title = lower.split('(').next().unwrap_or(lower);
-    for w in title.split(|c: char| !c.is_alphanumeric() && c != '\'' && c != '\u{2019}').filter(|w| !w.is_empty()) {
-        if w.chars().all(|c| c.is_ascii_digit()) {
-            plain.push_str(w);
-            digits.push_str(w);
-        } else if let Some(n) = roman(w) {
-            plain.push_str(w);
-            digits.push_str(&n.to_string());
-        } else if let Some(c) = w.chars().next() {
-            plain.push(c);
-            digits.push(c);
-        }
-    }
-    [plain, digits]
-}
-
-#[cfg(test)]
-mod search_tests {
-    use super::name_matches;
-
-    #[test]
-    fn short_names_and_words_in_any_order() {
-        for (name, typed) in [
-            ("Baldur's Gate 3", "bg3"),
-            ("Grand Theft Auto V", "gta5"),
-            ("Grand Theft Auto V", "gtav"),
-            ("Final Fantasy VII Remake", "ff7"),
-            ("Red Dead Redemption 2 (PC)", "rdr2"),
-            ("The Legend of Zelda: Breath of the Wild (Switch)", "botw"),
-            ("Divinity: Original Sin 2", "dos2"),
-            ("The Witcher 3: Wild Hunt", "3 witcher"),
-            ("The Witcher 3: Wild Hunt", "  Witcher  "),
-            ("The Elder Scrolls V: Skyrim", "tes5"),
-            ("Elden Ring", ""),
-        ] {
-            assert!(name_matches(name, typed), "{typed:?} should find {name:?}");
-        }
-        for (name, typed) in [("Elden Ring", "bg3"), ("Baldur's Gate 3", "witcher"), ("Stardew Valley", "x"), ("Final Fantasy VII Remake", "ff8")] {
-            assert!(!name_matches(name, typed), "{typed:?} should not find {name:?}");
-        }
     }
 }
 

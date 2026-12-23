@@ -116,6 +116,8 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     hero(ui, ACCENT, tr("Truck simulator profile"), &sub, |ui| {
         cx.tile(ui, "Money", "/bank/money_account", ACCENT);
         cx.tile(ui, "Experience", &xp, ACCENT);
+        // German Truck Simulator.
+        cx.tile(ui, "Reputation points", "/player/reputation_points", ACCENT);
         cx.tile(ui, "Loan limit", "/bank/loan_limit", ACCENT);
     });
     let sections: Vec<&str> = [GARAGES, CITIES].into_iter().filter(|s| cx.get(&format!("/{s}")).is_some()).collect();
@@ -151,14 +153,21 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let trucks = owned(cx, "trucks", "vehicle");
     if !trucks.is_empty() {
         panel(ui, &trf("Vehicles ({0})", &[&trucks.len()]), |ui| {
-            super::fit_grid(ui, "truck_list", 4, [14.0, 6.0]).show(ui, |ui| {
-                for head in [tr("Truck"), tr("License plate"), tr("Odometer (km)"), tr("Fuel (0\u{2013}1)")] {
+            let names: Vec<[String; 2]> = trucks.iter().map(|t| [model(cx, t).unwrap_or_default(), plate(&cx.text(&format!("{t}/license_plate")).unwrap_or_default())]).collect();
+            // German Truck Simulator saves neither the model nor the plate.
+            let named = names.iter().flatten().any(|n| !n.is_empty());
+            super::fit_grid(ui, "truck_list", if named { 4 } else { 2 }, [14.0, 6.0]).show(ui, |ui| {
+                let heads = [tr("Truck"), tr("License plate"), tr("Odometer (km)"), tr("Fuel (0\u{2013}1)")];
+                for head in &heads[if named { 0 } else { 2 }..] {
                     super::grid_head(ui, head);
                 }
                 ui.end_row();
-                for t in &trucks {
-                    ui.label(model(cx, t).unwrap_or_default());
-                    ui.label(plate(&cx.text(&format!("{t}/license_plate")).unwrap_or_default()));
+                for (t, names) in trucks.iter().zip(&names) {
+                    if named {
+                        for name in names {
+                            ui.label(name); // i18n-ok: from the save
+                        }
+                    }
                     for key in ["odometer", "fuel_relative"] {
                         let p = format!("{t}/{key}");
                         if cx.get(&p).is_some() {
@@ -176,10 +185,10 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                         put(cx, &format!("{t}/fuel_relative"), 1.0);
                     }
                 }
-                if super::quick_button(ui, tr("Repair every vehicle"), "") {
-                    for t in trucks.iter().chain(&owned(cx, "trailers", "trailer")) {
-                        repair(cx, t);
-                    }
+                let all: Vec<String> = trucks.iter().cloned().chain(owned(cx, "trailers", "trailer")).collect();
+                let wears = all.iter().any(|t| WEAR.iter().any(|w| cx.get(&format!("{t}/{w}")).is_some()));
+                if wears && super::quick_button(ui, tr("Repair every vehicle"), "") {
+                    all.iter().for_each(|t| repair(cx, t));
                 }
             });
             ui.weak(tr("Vehicle units are named by their id in the Tree. Wear and fuel are fractions (0 = new, 1 = worn out; fuel 1 = full)."));

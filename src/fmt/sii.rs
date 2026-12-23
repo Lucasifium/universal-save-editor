@@ -197,6 +197,7 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     }
     // First pass: how many units of each type (a type seen once is named by its type alone).
     let mut counts: HashMap<String, usize> = HashMap::new();
+    let mut driven: Option<&str> = None;
     {
         let mut depth = 0;
         for line in text.lines() {
@@ -209,6 +210,11 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
                     *counts.entry(ty).or_default() += 1;
                 }
             }
+            if depth == 2 {
+                if let Some(id) = t.strip_prefix("assigned_truck:") {
+                    driven = Some(id.trim());
+                }
+            }
             if t == "{" || t.ends_with('{') {
                 depth += 1;
             }
@@ -217,6 +223,9 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
             }
         }
     }
+    // The games before Euro Truck Simulator 2 count trailers as vehicles too: there the truck
+    // being driven is the one named by its type alone.
+    let driven = driven.filter(|_| !counts.contains_key("driver_player"));
 
     let mut root = Map::new();
     let mut leaves: Vec<Leaf> = Vec::new();
@@ -255,14 +264,14 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
             if t == "{" {
                 if let Some((ty, name)) = pending.take() {
                     depth = 2;
-                    start_unit(&mut unit, &counts, ty, name);
+                    start_unit(&mut unit, &counts, driven, ty, name);
                 }
                 continue;
             }
             if let Some((ty, name)) = unit_header(t) {
                 if t.ends_with('{') {
                     depth = 2;
-                    start_unit(&mut unit, &counts, ty, name);
+                    start_unit(&mut unit, &counts, driven, ty, name);
                 } else {
                     pending = Some((ty, name));
                 }
@@ -333,7 +342,8 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     let form = trucks::Form { places, number: |n| n.to_string().into_bytes(), entry };
     let backend = trucks::wrap(&mut root, &mut editable, backend, n, text.as_bytes(), form);
     // The games before Euro Truck Simulator 2 keep their values elsewhere than the note says.
-    let older = root.contains_key("game_actor") || root.get("economy").is_some_and(|e| e.get("difficulty_level").is_some());
+    let has = |unit: &str, key: &str| root.get(unit).is_some_and(|u| u.get(key).is_some());
+    let older = root.contains_key("game_actor") || has("economy", "difficulty_level") || has("player", "reputation_points");
     let doc = TreeDoc::new(Value::Object(root), editable, KIND, backend);
     Ok(if older { doc } else { doc.with_note(note()) })
 }
@@ -405,8 +415,9 @@ pub fn note() -> &'static str {
          Floats written as `&3f000000` are shown as numbers. A packed save is written as plain text, which the game opens just the same. Turn off Steam Cloud first, or the old save may come back.")
 }
 
-fn start_unit(unit: &mut Option<(String, Map<String, Value>, HashMap<String, usize>)>, counts: &HashMap<String, usize>, ty: String, name: String) {
-    let key = if counts.get(&ty).copied().unwrap_or(0) <= 1 { ty } else { format!("{ty} : {name}") };
+fn start_unit(unit: &mut Option<(String, Map<String, Value>, HashMap<String, usize>)>, counts: &HashMap<String, usize>, driven: Option<&str>, ty: String, name: String) {
+    let alone = counts.get(&ty).copied().unwrap_or(0) <= 1 || (ty == "vehicle" && driven == Some(name.as_str()));
+    let key = if alone { ty } else { format!("{ty} : {name}") };
     *unit = Some((key, Map::new(), HashMap::new()));
 }
 
@@ -445,6 +456,15 @@ mod tests {
         doc.set(&p, crate::tree::num(0.123456789012)).unwrap();
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
         assert_eq!(parse(&out).unwrap().view, doc.view);
+    }
+
+    #[test]
+    fn the_driven_truck_is_told_from_the_trailers() {
+        let t = "SiiNunit\n{\nplayer : p {\n assigned_truck: v.2\n}\nvehicle : v.1 {\n odometer: 0\n}\nvehicle : v.2 {\n odometer: 7\n}\n}\n";
+        let mut doc = parse(t).unwrap();
+        assert_eq!(doc.view.pointer("/vehicle/odometer"), Some(&7.into()));
+        doc.set("/vehicle/odometer", 9.into()).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), t.replace(": 7", ": 9").as_bytes());
     }
 
     #[test]

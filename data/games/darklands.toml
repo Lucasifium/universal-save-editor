@@ -1,0 +1,106 @@
+name = "Darklands"
+tab = "Party"
+accent = [120, 80, 50]
+kind = "Darklands save"
+markers = ["/Purse/Florins", "/Skills"]
+subtitle = '''A DKSAVE0.SAV to DKSAVE99.SAV file from the game's SAVES folder. Money, bank notes, reputation, attributes and skills of your party. Close the game first.'''
+tiles = [
+    ["Florins", "/Purse/Florins"],
+    ["Reputation", "/Party/Reputation"],
+    ["Year", "/Party/Year"],
+]
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Place", "/Party/Place"],
+    ["Reputation", "/Party/Reputation"],
+    ["Philosopher's stone", "/Party/Philosopher's stone"],
+]
+
+[[sections]]
+title = "Purse"
+rows = [
+    ["Florins", "/Purse/Florins"],
+    ["Groschen", "/Purse/Groschen"],
+    ["Pfennigs", "/Purse/Pfennigs"],
+]
+
+[[sections]]
+title = "Bank notes"
+rows = [
+    ["Florins", "/Bank notes/Florins"],
+    ["Groschen", "/Bank notes/Groschen"],
+    ["Pfennigs", "/Bank notes/Pfennigs"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Full name", "/Full name"],
+    ["Age", "/Age"],
+]
+
+[[tables]]
+title = "Attributes"
+path = "/Attributes"
+cols = [
+    ["Endurance", "/Endurance"],
+    ["Strength", "/Strength"],
+    ["Agility", "/Agility"],
+    ["Perception", "/Perception"],
+    ["Intelligence", "/Intelligence"],
+    ["Charisma", "/Charisma"],
+    ["Divine Favor", "/Divine Favor"],
+]
+
+[[tables]]
+title = "Highest attributes"
+path = "/Highest attributes"
+cols = [
+    ["Endurance", "/Endurance"],
+    ["Strength", "/Strength"],
+    ["Agility", "/Agility"],
+    ["Perception", "/Perception"],
+    ["Intelligence", "/Intelligence"],
+    ["Charisma", "/Charisma"],
+    ["Divine Favor", "/Divine Favor"],
+]
+
+[[tables]]
+title = "Combat skills"
+path = "/Skills"
+cols = [
+    ["Edged Weapon", "/Edged Weapon"],
+    ["Impact Weapon", "/Impact Weapon"],
+    ["Flail Weapon", "/Flail Weapon"],
+    ["Polearm", "/Polearm"],
+    ["Thrown Weapon", "/Thrown Weapon"],
+    ["Bow", "/Bow"],
+    ["Missile Weapon", "/Missile Weapon"],
+]
+
+[[tables]]
+title = "Learned skills"
+path = "/Skills"
+cols = [
+    ["Alchemy", "/Alchemy"],
+    ["Religion", "/Religion"],
+    ["Virtue", "/Virtue"],
+    ["Speak Common", "/Speak Common"],
+    ["Speak Latin", "/Speak Latin"],
+    ["Read/Write", "/Read/Write"],
+]
+
+[[tables]]
+title = "Other skills"
+path = "/Skills"
+cols = [
+    ["Healing", "/Healing"],
+    ["Artifice", "/Artifice"],
+    ["Stealth", "/Stealth"],
+    ["Streetwise", "/Streetwise"],
+    ["Riding", "/Riding"],
+    ["Woodwise", "/Woodwise"],
+]
