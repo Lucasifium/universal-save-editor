@@ -256,10 +256,10 @@ fn spell_options() -> Vec<(String, u64)> {
 pub fn parse_player(d: &[u8]) -> Result<TreeDoc, String> {
     let p = player(d).ok_or("not a Rogue Legacy character")?;
     let mut b = Builder::new(d);
-    b.field(&["Character", "Gold"], p.gold, Kind::I32);
+    b.ranged(&["Character", "Gold"], p.gold, Kind::I32, 0, 2_000_000_000);
     b.ranged(&["Character", "Health"], p.health, Kind::I32, 0, 1_000_000);
     b.ranged(&["Character", "Mana"], p.mana, Kind::I32, 0, 1_000_000);
-    b.ranged(&["Character", "Age"], p.age, Kind::U8, 0, 255);
+    b.ranged(&["Character", "Age"], p.age, Kind::U8, 1, 255);
     b.ranged(&["Character", "Child age"], p.child_age, Kind::U8, 0, 255);
     b.info(&["Character", "Name"], p.name.clone());
     b.named(&["Character", "Class"], p.class, Kind::U8, CLASSES);

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Switch saves now open on their game screens for A Hat in Time, Bayonetta, FEZ, Gear.Club Unlimited 2, Inscryption, Minecraft Dungeons, Monster Sanctuary, Moonlighter, Ori and the Blind Forest, Phoenix Wright: Ace Attorney Trilogy, Rogue Legacy, Salt and Sanctuary and The Messenger.
+
 ## 0.9.17
 
 > Over 600 new game screens, a new look, easier game search

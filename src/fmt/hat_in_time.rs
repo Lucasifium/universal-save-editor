@@ -1,5 +1,6 @@
 //! A Hat in Time saves (`*.hat`): two numbers, then Unreal Engine 3 property tags with their names
-//! as text. Only whole numbers are changed, so nothing in the file moves.
+//! as text. Only whole numbers are changed, so nothing in the file moves. The Switch file holds
+//! the save among the game's other files.
 
 use super::fields::{Builder, Checksum, Kind};
 use super::uprops::spaced;
@@ -92,18 +93,41 @@ fn things<'a>(d: &'a [u8], list: &Tag) -> Vec<(&'a str, Option<usize>)> {
     out
 }
 
+/// Where the properties start. The PC file is the save itself. The Switch file holds the save
+/// among the game's other files, after its path.
+fn start(d: &[u8]) -> Option<usize> {
+    let at = |at: usize| d.get(at..).is_some_and(|d| d.starts_with(FIRST)) && d[at - 4..at] == [0xFF; 4];
+    if at(START) {
+        return Some(START);
+    }
+    let path = crate::fmt::find_bytes(d, b"HatinTimeGame/SaveData/")?;
+    let found = path + crate::fmt::find_bytes(&d[path..], FIRST)?;
+    at(found).then_some(found)
+}
+
+/// The Switch file ends with the CRC-32 of everything before it.
+fn crc_holds(d: &[u8]) -> bool {
+    d.split_last_chunk::<4>().is_some_and(|(body, crc)| super::crc32(body).to_le_bytes() == *crc)
+}
+
+fn fix_crc(d: &mut Vec<u8>) {
+    let Some(at) = d.len().checked_sub(4) else { return };
+    let crc = super::crc32(&d[..at]).to_le_bytes();
+    d[at..].copy_from_slice(&crc);
+}
+
 pub fn looks(d: &[u8]) -> bool {
-    d.get(START..).is_some_and(|d| d.starts_with(FIRST)) && d[4..8] == [0xFF; 4]
+    start(d).is_some()
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    if !looks(d) {
+    let Some(first) = start(d) else {
         return Err("not an A Hat in Time save".into());
-    }
+    };
     let mut b = Builder::new(d);
     let int = |at: usize| Reader { d, at }.int().map_or(0, i64::from);
     let mut pieces: HashMap<&str, bool> = HashMap::new();
-    for t in Reader::tags(d, START) {
+    for t in Reader::tags(d, first) {
         match (t.name, t.kind) {
             ("MyEnergyBits", "IntProperty") => {
                 b.ranged(&["Progress", "Pons"], t.start, Kind::I32, 0, MOST_PONS.max(int(t.start)));
@@ -160,7 +184,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     b.info(&["Progress", "Time pieces and tasks"], pieces.values().filter(|h| **h).count() as i64);
-    Ok(b.finish(KIND, Checksum::None))
+    let sum = if first != START && crc_holds(d) { Checksum::Custom(fix_crc) } else { Checksum::None };
+    Ok(b.finish(KIND, sum))
 }
 
 #[cfg(test)]
