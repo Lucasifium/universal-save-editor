@@ -15,7 +15,7 @@ pub const KIND: &str = "Advance Wars save";
 const SECTOR: usize = 0x1000;
 /// The maps (group, byte, bit and name) and the campaign's missions (number, whose ranks they
 /// have and where, name).
-const DATA: &str = include_str!("data/advance_wars.tsv");
+static DATA: std::sync::LazyLock<&str> = std::sync::LazyLock::new(|| crate::packed_text!("fmt/data/advance_wars.tsv"));
 const COS: [&str; 12] = ["Nell", "Andy", "Max", "Olaf", "Sami", "Grit", "Kanbei", "Sonja", "Eagle", "Drake", "Sturm (campaign)", "Sturm"];
 const RANKS: [&str; 6] = ["E", "D", "C", "B", "A", "S"];
 const WAR_ROOM: usize = 0x52;

@@ -157,7 +157,7 @@ const SPECS: &[Spec] = &[
 /// Adds the `Unlocks` lists of a Stardew Valley save. `offered` gives, per list name, the entries
 /// to offer besides those in the file.
 pub(super) fn add(b: &mut Builder, root: Elem, raw: &[u8], offered: &dyn Fn(&str) -> Vec<String>, map: &mut Map<String, Value>) -> Vec<Container> {
-    let nl = if raw.windows(2).any(|w| w == b"\r\n") { "\r\n" } else { "\n" };
+    let nl = if crate::fmt::find_bytes(raw, b"\r\n").is_some() { "\r\n" } else { "\n" };
     let mut unit = String::from("  ");
     if let (Some(ind), Some(first)) = (line_indent(raw, root.tag_start()), root.children().next()) {
         if let Some(c) = line_indent(raw, first.tag_start()) {

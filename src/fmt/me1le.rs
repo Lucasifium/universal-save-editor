@@ -42,7 +42,7 @@ const LEVELS: [&str; 11] = ["-", "I", "II", "III", "IV", "V", "VI", "VII", "VIII
 fn item_names() -> &'static HashMap<(i32, i32), String> {
     static T: OnceLock<HashMap<(i32, i32), String>> = OnceLock::new();
     T.get_or_init(|| {
-        include_str!("data/me1_items.tsv")
+        crate::packed_text!("fmt/data/me1_items.tsv")
             .lines()
             .filter_map(|l| {
                 let mut f = l.splitn(3, '\t');
@@ -228,7 +228,7 @@ fn walk(r: &mut R) -> Result<(), String> {
     // Named story flags and numbers, from Trilogy Save Editor's plot database (Karlitos,
     // CeCILL-2.1, which allows use under the GPL). Origin and notoriety have their own fields.
     let mut seen = std::collections::HashSet::new();
-    for l in include_str!("data/me1_plot.tsv").lines() {
+    for l in crate::packed_text!("fmt/data/me1_plot.tsv").lines() {
         let mut c = l.split('\t');
         let (Some(kind), Some(id), Some(section), Some(label)) = (c.next(), c.next().and_then(|n| n.parse::<usize>().ok()), c.next(), c.next()) else { continue };
         let key = if seen.insert((kind, section, label)) { label.to_string() } else { format!("{label} ({id})") };

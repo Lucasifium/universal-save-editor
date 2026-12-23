@@ -170,7 +170,7 @@ struct Items {
 fn items(column: usize) -> &'static Items {
     static I: [OnceLock<Items>; 2] = [const { OnceLock::new() }; 2];
     I[column].get_or_init(|| {
-        let rows: Vec<(u16, i64, &str)> = include_str!("data/acnl_items.tsv")
+        let rows: Vec<(u16, i64, &str)> = crate::packed_text!("fmt/data/acnl_items.tsv")
             .lines()
             .filter_map(|l| {
                 let c: Vec<&str> = l.split('\t').collect();

@@ -2911,6 +2911,414 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 勾选后保存，露娜伊斯便会拥有它。只列出你还没有的东西，法术和戒指需要先有对应的法球。物品和装备从一件开始。门禁卡和剧情物品不在此列。
 
+# src/game_ui/kotor.rs
+
+Game screen: the player and party members (attributes, skills, feats, Force powers, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
+= 游戏界面：来自 SAVEGAME.sav 的玩家和队伍成员（属性、技能、专长、原力技能、HP 和原力点数、XP）以及队伍携带的每种物品的数量；来自 GLOBALVARS.res 的每个剧情变量（全局标志和数字：选择和任务步骤，使用游戏自身的名称）；来自 PARTYTABLE.res 的 credits、队伍 XP 以及（KOTOR II）影响力、组件和化学品。
+
+How many of each item is in the stack. The game may cut a stack back to what the item allows; items can't be added or removed here.
+= 堆叠中每种物品的数量。游戏可能会将堆叠削减到物品允许的数量；此处无法添加或移除物品。
+
+Feats meant for another class or for droids can be ticked too, but may do nothing.
+= 也可以勾选其他职业或机器人专用的专长，但可能没有效果。
+
+Learn every Force power
+= 学会全部原力技能
+
+Lightsaber forms and powers that belong to certain characters stay as they are.
+= 光剑剑式和特定角色专属的技能保持不变。
+
+# src/game_ui/wwz.rs
+
+Brings every class to level 30 with all of its skills.
+= 将每个职业升到30级并学会全部技能。
+
+Brings every weapon to its highest level and buys all of its upgrades. Skins stay as they are.
+= 将每件武器升到最高级并购买全部升级。皮肤保持不变。
+
+Class {0}
+= 职业 {0}
+
+Dronemaster
+= 无人机大师
+
+Exterminator
+= 歼灭者
+
+Hellraiser
+= 爆破手
+
+Medic
+= 医疗兵
+
+Slasher
+= 砍杀者
+
+Vanguard
+= 先锋
+
+Game screen: currency, coins, account level, classes with their skills and prestige, weapons, outfits and rewards
+= 游戏界面：货币、硬币、账号等级、职业及其技能和威望、武器、服装和奖励
+
+Icon frames
+= 头像框
+
+Jerusalem
+= 耶路撒冷
+
+Marseille
+= 马赛
+
+Moscow
+= 莫斯科
+
+New York
+= 纽约
+
+Tokyo
+= 东京
+
+Max every class
+= 所有职业升满
+
+Max every weapon
+= 所有武器升满
+
+Pump-action shotgun
+= 泵动式霰弹枪
+
+Sawed-off Benelli shotgun
+= 贝内利短管霰弹枪
+
+Sawed-off double-barreled shotgun
+= 短管双管霰弹枪
+
+M79 grenade launcher
+= M79榴弹发射器
+
+AR-10 sniper rifle
+= AR-10狙击步枪
+
+Tier (0 to 4)
+= 阶级（0到4）
+
+Unlock every outfit and reward
+= 解锁全部服装和奖励
+
+Unlocks everything in the Unlocks list.
+= 解锁解锁列表中的所有内容。
+
+Upgrades bought
+= 已购买的升级
+
+AK rifle
+= AK步枪
+
+AR-15 rifle
+= AR-15步枪
+
+ASh-12 rifle
+= ASh-12步枪
+
+FAL rifle
+= FAL步枪
+
+FAMAS rifle
+= FAMAS步枪
+
+M16 rifle
+= M16步枪
+
+Mini-14 rifle
+= Mini-14步枪
+
+SCAR rifle
+= SCAR步枪
+
+Tavor rifle
+= Tavor步枪
+
+Glock pistol
+= Glock手枪
+
+M1911 pistol
+= M1911手枪
+
+Benelli shotgun
+= Benelli霰弹枪
+
+Saiga shotgun
+= Saiga霰弹枪
+
+CPW submachine gun
+= CPW冲锋枪
+
+UMP submachine gun
+= UMP冲锋枪
+
+Uzi submachine gun
+= Uzi冲锋枪
+
+Vector submachine gun
+= Vector冲锋枪
+
+user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots. Currency, classes, weapons, outfits and rewards. Keep the file's name, since the game reads it with that. In later versions the weapons are in user_firearms.dat beside it. Close the game first.
+= user_progression.dat（%LOCALAPPDATA%\Saber\WWZ\client\storage\slots）。货币、职业、武器、服装和奖励。游戏靠文件名读取该文件，请不要改名。较新版本的武器保存在同目录的 user_firearms.dat 中。请先关闭游戏。
+
+user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots: the level and experience of every weapon. Keep the file's name, since the game reads it with that. Close the game first.
+= user_firearms.dat，与 user_progression.dat 同在 %LOCALAPPDATA%\Saber\WWZ\client\storage\slots 中：每件武器的等级和经验。游戏靠文件名读取该文件，请不要改名。请先关闭游戏。
+
+# src/game_ui/wreckfest.rs and more
+
+A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Close the game first.
+= Quicksave 或 Autosave 文件：你的需求、技能、背包、村庄仓库、村民、配方和世界规则。钱是背包里的 Coin 物品。请先关闭游戏。
+
+A save from %LOCALAPPDATA%\\Medieval_Dynasty\\Saved\\SaveGames, from version 2 of the game on. Every player's needs, skills and bag, the village storage, your villagers and the world rules. Coins are in the bag. Close the game first.
+= 来自 %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames 的存档，适用于游戏第 2 版及以后。每位玩家的需求、技能和背包，村庄仓库，你的村民以及世界规则。硬币在背包里。请先关闭游戏。
+
+Add missions and grades
+= 添加任务和评级
+
+Air filtering unit
+= 空气过滤装置
+
+An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health, hideout and the stacks of roubles, dollars and euros in your stash.
+= SPT 档案（user/profiles/<id>.json），普通的 JSON 文件。PMC 的等级和经验、技能、商人好感、健康、藏身处，以及仓库中的卢布、美元和欧元堆叠。
+
+Animal damage (times)
+= 动物伤害（倍）
+
+Animal health (times)
+= 动物生命值（倍）
+
+Armor wear (times)
+= 护甲磨损（倍）
+
+Bandit damage (times)
+= 强盗伤害（倍）
+
+Bitcoin farm
+= 比特币矿场
+
+Booze generator
+= 酿酒器
+
+Brings every skill of your PMC to the elite level.
+= 将 PMC 的所有技能提升到精英等级。
+
+Build the whole hideout
+= 建成整个藏身处
+
+Building limit (times)
+= 建筑上限（倍）
+
+Choose a color
+= 选择颜色
+
+Counts every mission as completed with the best grade, which opens the gear and clothing it gives.
+= 将所有任务记为以最佳评级完成，从而解锁对应的装备和服装。
+
+Days per season
+= 每季天数
+
+Dropped items don't spoil
+= 掉落的物品不会腐坏
+
+Dynasty reputation
+= 王朝声望
+
+Factory paint
+= 原厂漆
+
+Fast building
+= 快速建造
+
+Fast crafting
+= 快速制作
+
+Food storage
+= 食物仓库
+
+Food villagers need (times)
+= 村民的食物需求（倍）
+
+Fuel in the tank
+= 油罐中的燃料
+
+Fuel tank size
+= 油罐容量
+
+Game screen: credits, experience and tournament fame from career.cres, and the paint of every car from cars5.ccrs
+= 游戏界面：career.cres 中的金钱、经验和锦标赛名望，以及 cars5.ccrs 中每辆车的涂装
+
+Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels, the bag and the village storage by name (money is the Coin item), your villagers, recipes and the world rules
+= 游戏界面：生命、耐力、食物和水、声望、税款、科技点、技能等级、按名称显示的背包和村庄仓库（钱是 Coin 物品）、你的村民、配方和世界规则
+
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). The roster opens for Tree editing
+= 游戏界面：每个任务的最佳评分、最佳时间和完成次数（LevelStats.sav），以及解锁奖励的任务和评级（MetaGameProfile.sav）。队员名单可在树中编辑
+
+Game screen: the player's and the station's money, popularity, fuel, the station's levels, stock and decorations
+= 游戏界面：玩家和加油站的钱、人气、燃料、加油站等级、库存和装饰
+
+Game screen: your PMC's level, experience, skills, trader standing, health, hideout and the roubles, dollars and euros stacks in the stash
+= 游戏界面：PMC 的等级、经验、技能、商人好感、健康、藏身处，以及仓库中的卢布、美元和欧元堆叠
+
+GameSave_N.sav or AutoSaveN.sav from %LOCALAPPDATA%\\GSS2\\Saved\\SaveGames. Money, popularity, fuel, stock, decorations and the station's level. Close the game first.
+= 来自 %LOCALAPPDATA%\GSS2\Saved\SaveGames 的 GameSave_N.sav 或 AutoSaveN.sav。金钱、人气、燃料、库存、装饰和加油站等级。请先关闭游戏。
+
+Garage income
+= 车库收入
+
+Garage level
+= 车库等级
+
+Generator
+= 发电机
+
+Grades
+= 评级
+
+Hall of fame
+= 荣誉厅
+
+Heating
+= 供暖
+
+Hideout
+= 藏身处
+
+Illumination
+= 照明
+
+Intelligence center
+= 情报中心
+
+Lavatory
+= 盥洗室
+
+Library
+= 图书馆
+
+Lime
+= 黄绿色
+
+Magenta
+= 品红
+
+Medstation
+= 医疗站
+
+MetaGameProfile.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames: the missions you have completed and the grades you earned on them, which open the gear and clothing rewards. Close the game first.
+= 来自 %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames 的 MetaGameProfile.sav：你完成的任务和获得的评级，它们会解锁装备和服装奖励。请先关闭游戏。
+
+Nutrition unit
+= 营养单元
+
+Opens every building and crafting recipe, whatever technology you have.
+= 无论你的科技如何，都会解锁所有建筑和制作配方。
+
+Own color
+= 自定义颜色
+
+Paint
+= 涂装
+
+Paint every car
+= 给所有车喷漆
+
+Please every villager
+= 让所有村民满意
+
+Reputation gain (times)
+= 声望获取（倍）
+
+Rest space
+= 休息区
+
+Scav case
+= Scav 宝箱
+
+Sets every station except the stash to its highest level.
+= 将除仓库外的所有设施设为最高等级。
+
+Sets the affection and mood of everyone in your village to 100.
+= 将村里所有人的好感和心情设为 100。
+
+Shooting range
+= 靶场
+
+Skill experience (times)
+= 技能经验（倍）
+
+Sky blue
+= 天蓝色
+
+Solar power
+= 太阳能
+
+Teal
+= 青绿色
+
+Technology gain (times)
+= 科技获取（倍）
+
+Tick a mission or a grade and save. Only what you don't have yet is listed, and the missions of the add-ons are left out.
+= 勾选任务或评级，然后保存。这里只列出你还没有的内容，不包括扩展包的任务。
+
+Tutorial completed
+= 教程已完成
+
+Unlimited carry weight
+= 无限负重
+
+Unlimited food
+= 无限食物
+
+Unlimited health
+= 无限生命
+
+Unlimited stamina
+= 无限耐力
+
+Unlimited water
+= 无限水
+
+Unlock every recipe
+= 解锁所有配方
+
+Unlock every reward
+= 解锁所有奖励
+
+Vents
+= 通风设施
+
+Village
+= 村庄
+
+Warehouse level
+= 仓库等级
+
+Water collector
+= 集水器
+
+Water villagers need (times)
+= 村民的用水需求（倍）
+
+Weapon wear (times)
+= 武器磨损（倍）
+
+Wood villagers need (times)
+= 村民的木材需求（倍）
+
+Workbench
+= 工作台
+
+career.cres from Steam\\userdata\\<account>\\228380\\local\\wreckfest, Documents\\My Games\\wreckfest or the GOG profile folder: credits, experience and tournament fame. Open cars5.ccrs beside it to paint your cars.
+= 来自 Steam\userdata\<account>\228380\local\wreckfest、Documents\My Games\wreckfest 或 GOG 档案文件夹的 career.cres：金钱、经验和锦标赛名望。要给车喷漆，请打开旁边的 cars5.ccrs。
+
+cars5.ccrs, beside career.cres in the game's profile folder. Give each car a color, or paint them all at once. Pick Factory paint to take a color off again. Close the game first.
+= cars5.ccrs，位于游戏档案文件夹中的 career.cres 旁边。可以给每辆车选颜色，也可以一次全部喷漆。选择“原厂漆”即可去掉颜色。请先关闭游戏。
+
 # src/game_ui/src/game_ui/worldbox.rs, ftl.rs
 
 Age of Ash
@@ -12434,9 +12842,6 @@ Wrenches spent
 Yellow orbs
 = 黄色宝珠
 
-career.cres from Steam\\userdata\\<account>\\228380\\local\\wreckfest, Documents\\My Games\\wreckfest or the GOG profile folder: credits, experience and tournament fame. The cars file opens as hex.
-= 来自 Steam\userdata\<account>\228380\local\wreckfest、Documents\My Games\wreckfest 或 GOG 档案文件夹的 career.cres：点数、经验和锦标赛名望。车辆文件以十六进制打开。
-
 dmc1.sav from Steam\\userdata\\<account>\\631510\\remote: orbs and play time of each used slot.
 = 来自 Steam\userdata\<account>\631510\remote 的 dmc1.sav：每个已使用存档位的宝珠和游戏时间。
 
@@ -12448,9 +12853,6 @@ savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>: sk
 
 steamcampaign01.sav from %APPDATA%\\Glaiel Games\\Mewgenics\\<Steam id>\\saves (a SQLite database). The cats' own data is kept as it is.
 = 来自 %APPDATA%\Glaiel Games\Mewgenics\<Steam id>\saves 的 steamcampaign01.sav（SQLite 数据库）。猫咪自身的数据保持不变。
-
-user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots (unpacked with the key derived from the file name, and packed again).
-= 来自 %LOCALAPPDATA%\Saber\WWZ\client\storage\slots 的 user_progression.dat（使用由文件名派生的密钥解开，并重新打包）。
 
 Days
 = 天数
@@ -12668,9 +13070,6 @@ A .prison save. The bank balance, the top-level settings and the bureaucracy res
 
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = 2005年的配置文件（PC或PlayStation 2）；保存时会重新生成文件的MD5
-
-A Quicksave or Autosave file. Money is the Coin item in the bag; skill levels and the four technology point pools are below.
-= Quicksave 或 Autosave 文件。金钱是背包中的 Coin 道具；技能等级和四个科技点池在下方。
 
 A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for you). Name, gold, experience, play time, party members, and the item, weapon and armor ids. Layout from BenjaminUrquhart's DeltatravelerSaveEditor.
 = SAVEn.sav（.NET BinaryFormatter 文件，会自动解包并写回）。名称、金币、经验、游戏时间、队伍成员，以及道具、武器和护甲的 id。结构参考自 BenjaminUrquhart 的 DeltatravelerSaveEditor。
@@ -13052,9 +13451,6 @@ Expenses
 
 Station
 = 加油站
-
-GameSave_N.sav or AutoSaveN.sav from %LOCALAPPDATA%\\GSS2\\Saved\\SaveGames. Money, popularity and the station's level. Close the game first.
-= 来自 %LOCALAPPDATA%\GSS2\Saved\SaveGames 的 GameSave_N.sav 或 AutoSaveN.sav。资金、人气和加油站等级。请先关闭游戏。
 
 Player's money
 = 玩家资金
@@ -25453,9 +25849,6 @@ Max consumables ({0} each)
 Objective: {0}
 = 目标：{0}
 
-Party inventory ({0} kinds)
-= 队伍物品栏（{0} 种）
-
 Rank 0 means not taken; most perks have one rank, a few two or three. A perk that gives a one-off gain when picked (Gain Strength, Lifegiver, the skill-point perks) doesn't give it when set here, so raise that number yourself.
 = 等级 0 表示未选取；大多数特技只有一级，少数有二或三级。选取时给予一次性加成的特技（Gain Strength、Lifegiver、技能点类特技）在此处设置时不会给予加成，因此请自行提高相应数值。
 
@@ -31467,8 +31860,6 @@ Times cheated
 Times wasted
 = 死亡次数
 
-An SPT profile (user/profiles/<id>.json), with your PMC's level and experience, skills, trader standing, health and the stacks of roubles, dollars and euros in your stash.
-= SPT 配置文件(user/profiles/<id>.json)。可编辑 PMC 的等级与经验、技能、商人声望、生命值，以及储藏箱中的卢布、美元和欧元堆叠。
 
 Currency stacks
 = 货币堆叠
@@ -35710,9 +36101,6 @@ Game screen: credits, Praxis kits, crafting parts and ammo stacks; experience is
 Game screen: credits, days, every licence test medal and the result of every league, special event and spot race. Garage cars: colour and dirtiness can be changed. Tuning parts are not edited yet
 = 游戏界面：credits、天数、每个驾照测试的奖牌，以及每个联赛、特别赛事和单场比赛的成绩。车库车辆：可修改颜色和脏污程度。改装部件暂不支持编辑
 
-Game screen: credits, experience and tournament fame from career.cres (the block-compressed file is unpacked, edited and packed again with fresh checksums). The garage and parts files open as hex
-= 游戏界面：来自 career.cres 的 credits、经验和锦标赛名望（区块压缩的文件会被解包、编辑，并连同新的校验和重新打包）。车库和部件文件以十六进制打开
-
 Game screen: credits, level, experience and device upgrade tokens, and the crafting resources by name. The packed save is unpacked and packed again for you; ships and items are in the Tree
 = 游戏界面：credits、等级、经验和设备升级代币，以及按名称列出的制作资源。打包的存档会为你解包并重新打包；飞船和物品在树状视图中
 
@@ -35724,9 +36112,6 @@ Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP 
 
 Game screen: credits, the profit quota and what is paid towards it, quotas passed, the deadline, the current moon, ship upgrades in storage and the run's statistics (LCSaveFile1 to 3); your experience and rank (LCGeneralSaveData). Decrypted and encrypted again on save
 = 游戏界面：credits、利润配额及已缴纳金额、已完成的配额数、截止日期、当前月球、仓库中的飞船升级以及本次游玩的统计数据（LCSaveFile1 至 3）；你的经验和等级（LCGeneralSaveData）。会解密，并在保存时重新加密
-
-Game screen: currency, coins, account level and the class perk levels. The progression file is unpacked (its key comes from the file name) and packed again on save
-= 游戏界面：货币、硬币、账户等级和职业特技等级。进度文件会被解包（其密钥来自文件名），并在保存时重新打包
 
 Game screen: difficulty, experience, player level and the upgrades bought for Batman and Catwoman; the LZO-packed save is unpacked and packed again. Saves of a brand-new game have no experience yet and are not opened
 = 游戏界面：难度、经验、玩家等级以及为 Batman 和 Catwoman 购买的升级；经 LZO 压缩的存档会被解包并重新打包。全新游戏的存档尚无经验值，无法打开
@@ -35958,9 +36343,6 @@ Game screen: health, oxygen, food and water with their maximums, the player inve
 
 Game screen: health, resin, and pistol, shotgun and rapidfire ammo in the backpack, changed in place; the weapons Alyx has are listed. The Load menu keeps showing the old numbers until the game saves again.
 = 游戏界面：生命值、resin，以及背包中的手枪、霰弹枪和速射枪弹药，就地修改；会列出 Alyx 拥有的武器。在游戏再次存档之前，读取菜单仍会显示旧数值。
-
-Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels and every stack in the bag (money is the Coin item)
-= 游戏界面：生命值、耐力、食物和水、声望、税收、科技点数、技能等级以及背包中的每个堆叠（金钱即 Coin 物品）
 
 Game screen: hearts, hearts offered to Palutena and Viridi, and the play statistics
 = 游戏界面：心、献给 Palutena 和 Viridi 的心，以及游玩统计数据
@@ -36214,9 +36596,6 @@ Game screen: the account balance, total money earned and orders finished. Large 
 Game screen: the bank balance, play time, the main prison settings and every bureaucracy research item (with a Finish all research button), changed in place in the (often very large) text save
 = 游戏界面：银行余额、游戏时间、主要的监狱设置以及每项官僚研究（附带“完成全部研究”按钮），在（通常非常大的）文本存档中就地修改
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav). Plain Unreal GVAS; the other files (roster, unlock tags) open for Tree editing
-= 游戏界面：每个任务的最佳评级、最佳时间和完成次数（LevelStats.sav）。纯 Unreal GVAS；其他文件（名册、解锁标签）可在树状视图中编辑
-
 Game screen: the budget, ingredient points, restaurant level, rating, seats and city map points
 = 游戏界面：预算、食材点数、餐厅等级、评分、座位数和城市地图点数
 
@@ -36258,12 +36637,6 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you
 = 游戏界面：队伍的等级和经验、金币和死亡次数。带长度前缀的 JSON 会为你解包并重新打包
-
-Game screen: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
-= 游戏界面：来自 SAVEGAME.sav 的玩家和队伍成员（属性、技能、HP 和原力点数、XP）以及队伍携带的每种物品的数量；来自 GLOBALVARS.res 的每个剧情变量（全局标志和数字：选择和任务步骤，使用游戏自身的名称）；来自 PARTYTABLE.res 的 credits、队伍 XP 以及（KOTOR II）影响力、组件和化学品。
-
-Game screen: the player's and the station's money, popularity and station level. Plain Unreal GVAS
-= 游戏界面：玩家和车站的金钱、人气和车站等级。纯 Unreal GVAS
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
 = 游戏界面：玩家的 credits，会写入存档保存它的全部三处位置（信息行、玩家派系账户、统计数据）；其他所有内容都在 XML 树中。可直接打开 .xml.gz 并重新打包。
@@ -36321,9 +36694,6 @@ Game screen: which campaign missions are marked complete
 
 Game screen: wrenches, wrenches spent, difficulty, class, player level and the run statistics. Plain Unreal GVAS
 = 游戏界面：wrenches、已花费的 wrenches、难度、职业、玩家等级和游玩统计数据。纯 Unreal GVAS
-
-Game screen: your PMC's level, experience, skills, trader standing, health and the roubles, dollars and euros stacks in the stash. The profile is a plain JSON file
-= 游戏界面：你的 PMC 的等级、经验、技能、商人声望、生命值，以及藏匿处中卢布、美元和欧元的堆叠。个人资料是纯 JSON 文件
 
 Game screen: your company's coins (the load screen's total is kept equal) and the rest of its storage by GUID; the save archive and its game data are unpacked and packed again
 = 游戏界面：你的公司的硬币（读取画面中的总数会保持一致）以及按 GUID 列出的其余储存内容；存档压缩包及其游戏数据会被解包并重新打包

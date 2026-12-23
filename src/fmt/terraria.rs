@@ -31,7 +31,7 @@ pub(crate) fn tables() -> &'static Tables {
     T.get_or_init(|| {
         let mut items = HashMap::new();
         let mut prefixes = vec![String::new(); 1];
-        for line in include_str!("data/terraria.txt").lines() {
+        for line in crate::packed_text!("fmt/data/terraria.txt").lines() {
             let mut parts = line.splitn(2, '\t');
             let (Some(id), Some(name)) = (parts.next(), parts.next()) else { continue };
             if let Some(i) = id.strip_prefix('I').and_then(|n| n.parse().ok()) {

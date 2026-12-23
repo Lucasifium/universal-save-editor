@@ -14,7 +14,7 @@ pub const MAX_CREDITS: i64 = i64::MAX / 4;
 fn find(b: &[u8], what: &[u8], from: usize, to: usize) -> Option<usize> {
     let to = to.min(b.len());
     (from < to).then_some(())?;
-    b[from..to].windows(what.len()).position(|w| w == what).map(|p| p + from)
+    crate::fmt::find_bytes(&b[from..to], what).map(|p| p + from)
 }
 
 /// The value of attribute `name` in the tag starting at `tag`: (start, end) of the text inside the quotes.

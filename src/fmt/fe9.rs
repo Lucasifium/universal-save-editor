@@ -10,7 +10,7 @@ use std::collections::HashMap;
 use std::sync::{Arc, OnceLock};
 
 pub const KIND: &str = "Fire Emblem: Path of Radiance (GameCube) save";
-const DATA: &str = include_str!("data/fe9.tsv");
+static DATA: std::sync::LazyLock<&str> = std::sync::LazyLock::new(|| crate::packed_text!("fmt/data/fe9.tsv"));
 const EMPTY: &str = "Empty";
 
 const FIRST: usize = 0x2080;

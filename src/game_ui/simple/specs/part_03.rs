@@ -469,7 +469,7 @@ pub(super) const WWZ: Spec = Spec {
     accent: (200, 80, 60),
     kind: None,
     markers: &["/UserProgression/Shared/sharedProgressionJson/currency"],
-    subtitle: "user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots (unpacked with the key derived from the file name, and packed again).",
+    subtitle: "user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots. Currency, classes, weapons, outfits and rewards. Keep the file's name, since the game reads it with that. In later versions the weapons are in user_firearms.dat beside it. Close the game first.",
     tiles: &[
         ("Currency", "/UserProgression/Shared/sharedProgressionJson/currency"),
         ("Coins", "/UserProgression/Shared/sharedProgressionJson/coins"),
@@ -477,14 +477,7 @@ pub(super) const WWZ: Spec = Spec {
     ],
     sections: &[],
     lists: &[],
-    tables: &[Table {
-        title: "Class perks",
-        path: "/UserProgression/PVE/perksProgressionJson/data",
-        name: &[],
-        only: &[],
-        cols: &[("Level", "/level"), ("Experience", "/experience"), ("Prestige", "/prestige")],
-        names: &[("#", "Class {0}")],
-    }],
+    tables: &[],
 };
 
 // ------------------------------------------------------------------ Roboquest

@@ -122,7 +122,7 @@ fn slot_details(ui: &mut Ui, cx: &mut GameCtx, n: usize, own: &str) {
 
 /// The recipes the game has, as the save spells them (`list<TAB>name` per line).
 fn recipe_names(list: &str) -> Vec<&'static str> {
-    include_str!("stardew_names.tsv").lines().filter_map(|l| l.split_once('\t')).filter(|(k, _)| *k == list).map(|(_, n)| n).collect()
+    crate::packed_text!("game_ui/stardew_names.tsv").lines().filter_map(|l| l.split_once('\t')).filter(|(k, _)| *k == list).map(|(_, n)| n).collect()
 }
 
 /// (id, name) of the items a collection list knows; `kind` is `fish`, `mineral` or `artifact`.

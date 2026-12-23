@@ -50,7 +50,7 @@ fn total(d: &[u8], table: &str, entry: &str) -> Option<(usize, usize)> {
     let mut key = str32(table);
     key.extend(str32(entry));
     key.extend(str32("TotalValue"));
-    let start = d.windows(key.len()).position(|w| w == key.as_slice())? + key.len() + 4;
+    let start = crate::fmt::find_bytes(d, key.as_slice())? + key.len() + 4;
     let (value, end) = u64_value(d, start)?;
     let (permanent, _) = u64_value(d, end)?;
     Some((value, permanent))

@@ -96,13 +96,13 @@ fn fix_checksums(old: &[u8], new: &HashMap<&str, Vec<u8>>) -> Vec<u8> {
     const SEP: &[u8] = b"\n===========\n";
     let mut records: Vec<Vec<u8>> = vec![];
     let mut rest = old;
-    while let Some(i) = rest.windows(SEP.len()).position(|w| w == SEP) {
+    while let Some(i) = crate::fmt::find_bytes(rest, SEP) {
         records.push(rest[..i].to_vec());
         rest = &rest[i + SEP.len()..];
     }
     records.push(rest.to_vec());
     for rec in &mut records {
-        let Some(e) = rec.windows(2).position(|w| w == b": ") else { continue };
+        let Some(e) = crate::fmt::find_bytes(rec, b": ") else { continue };
         let Ok(name) = std::str::from_utf8(&rec[..e]) else { continue };
         if let Some(b) = new.get(name) {
             *rec = [&rec[..e + 2], &digest_text(b)[..]].concat();
@@ -116,7 +116,7 @@ fn fix_checksums(old: &[u8], new: &HashMap<&str, Vec<u8>>) -> Vec<u8> {
 pub fn name(guid: &str, wotr: bool) -> Option<String> {
     static T: OnceLock<Vec<(String, String, String)>> = OnceLock::new();
     let t = T.get_or_init(|| {
-        include_str!("data/owlcat_names.tsv")
+        crate::packed_text!("fmt/data/owlcat_names.tsv")
             .lines()
             .filter(|l| !l.starts_with('#'))
             .filter_map(|l| {
@@ -135,7 +135,7 @@ pub fn name(guid: &str, wotr: bool) -> Option<String> {
 pub fn blueprint(guid: &str) -> Option<(char, &'static str)> {
     static T: OnceLock<HashMap<&'static str, (char, &'static str)>> = OnceLock::new();
     T.get_or_init(|| {
-        include_str!("data/owlcat_blueprints.tsv")
+        crate::packed_text!("fmt/data/owlcat_blueprints.tsv")
             .lines()
             .filter(|l| !l.starts_with('#'))
             .filter_map(|l| {
@@ -152,7 +152,7 @@ pub fn blueprint(guid: &str) -> Option<(char, &'static str)> {
 /// A Pathfinder: Kingmaker story flag's name by blueprint GUID.
 pub fn kingmaker_flag(guid: &str) -> Option<&'static str> {
     static T: OnceLock<HashMap<&'static str, &'static str>> = OnceLock::new();
-    T.get_or_init(|| include_str!("data/owlcat_flags.tsv").lines().filter(|l| !l.starts_with('#')).filter_map(|l| l.split_once('\t')).collect())
+    T.get_or_init(|| crate::packed_text!("fmt/data/owlcat_flags.tsv").lines().filter(|l| !l.starts_with('#')).filter_map(|l| l.split_once('\t')).collect())
         .get(guid)
         .copied()
 }

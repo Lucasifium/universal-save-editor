@@ -231,7 +231,7 @@ pub const PLAYER: &[(&str, &str)] = &[("mbmTppGmp", "GMP"), ("mbmTppHeroicPoint"
 /// Every save variable name known for the game, by StrCode32 hash (names are the game's own Lua names).
 fn all_names() -> &'static HashMap<u32, &'static str> {
     static M: std::sync::OnceLock<HashMap<u32, &'static str>> = std::sync::OnceLock::new();
-    M.get_or_init(|| include_str!("mgsv_vars.txt").split_whitespace().map(|n| (strcode32(n), n)).collect())
+    M.get_or_init(|| crate::packed_text!("fmt/mgsv_vars.txt").split_whitespace().map(|n| (strcode32(n), n)).collect())
 }
 
 /// Which screen group a single-value variable belongs to.
@@ -635,7 +635,7 @@ pub struct DevRow {
 pub fn dev_rows() -> &'static [DevRow] {
     static R: std::sync::OnceLock<Vec<DevRow>> = std::sync::OnceLock::new();
     R.get_or_init(|| {
-        include_str!("mgsv_dev.txt")
+        crate::packed_text!("fmt/mgsv_dev.txt")
             .lines()
             .filter_map(|l| {
                 let mut p = l.split_whitespace();
