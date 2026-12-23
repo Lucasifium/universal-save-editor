@@ -59,6 +59,8 @@ name = ["/Name"]                    # pointers inside an entry whose text names 
 cols = [["Level", "/Level"]]        # editable columns: [heading, pointer inside the entry]
 # only = ["Aria"]                   # optional: only rows with one of these names
 # names = [["id_7", "Aria"]]        # optional: names for rows whose name text is an id
+#                                   #   ["#2", "Aria"] names the second row of rows without a name,
+#                                   #   ["#", "Level {0}"] all rows with only a number
 ```
 
 ### Pointers
@@ -85,6 +87,9 @@ lists the items of every chest, `/wagons/*/chests/*/items` those of every chest 
 `player_`, and `*?side=0` keeps only those whose `side` is 0 (`/heroes/*?side=0`).
 `/players/*?team=@teams?own=1#id` keeps the players whose `team` is the `id` of an entry of the
 top-level list `teams` whose `own` is 1.
+
+A table column's pointer that holds `{row}` starts at the top of the save instead of inside the
+row, for saves that keep one list per value (`/Money/{row}` beside `/Level/{row}`).
 
 A dictionary saved as two lists side by side (`keys` and `values`): `/^keys=Gold/values` is the
 value whose key is `Gold`, and a table of `values` names its rows with `name = ["/^keys"]`.

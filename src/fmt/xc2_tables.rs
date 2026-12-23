@@ -1679,7 +1679,7 @@ pub const TREASURE: [Item; 62] = [
     (51, "Lucky Telefactor", 99),
     (52, "Stratospheric Hoop", 99),
     (53, "Starlight Pedestal", 99),
-    (54, "Memory Device Gb-64", 99),
+    (54, "Memory Device GB-64", 99),
     (55, "Titan Media", 99),
     (56, "Machina Wing", 99),
     (57, "Demonic Amber Eye", 99),

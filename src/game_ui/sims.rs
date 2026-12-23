@@ -40,10 +40,13 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx, two: bool) {
             fact(ui, "House value", &super::fmt_num(v as f64), accent);
         }
     });
-    for (n, sim) in sims.iter().enumerate() {
+    // A household of dozens (the default families hold over a hundred) shows one Sim at a time.
+    let one = (sims.len() > super::MANY_TABS).then(|| super::name_tabs(ui, &format!("sims1_sim_{t}"), &sims));
+    for (n, sim) in sims.iter().enumerate().filter(|(n, _)| one.is_none_or(|o| o == *n)) {
         let s = format!("{base}/Sims/{}", pointer_escape(sim));
         panel(ui, sim, |ui| {
-            let mut about = cx.text(&format!("{s}/About")).unwrap_or_default();
+            let about = cx.text(&format!("{s}/About")).unwrap_or_default();
+            let mut about = about.split(", ").map(|w| crate::i18n::tr_any(&super::simple::capital(w)).to_string()).collect::<Vec<_>>().join("  \u{00B7}  ");
             if let Some(c) = cx.text(&format!("{s}/Career")) {
                 about = format!("{about}  \u{00B7}  {c}");
             }

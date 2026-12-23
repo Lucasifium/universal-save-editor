@@ -612,6 +612,7 @@ Copyright notices of the projects above whose code or tables were used:
 - Medieval-Dynasty-Save-Editor (Medieval Dynasty item names and save layout): Copyright (c) 2026 sopleb. Licensed under MIT.
 - SPT-AKI-Profile-Editor (Single Player Tarkov hideout stations and their levels): Copyright (c) 2022 Дмитрий Худяков. Licensed under MIT.
 - Drydock (Escape Velocity Nova pilot layout and encryption): Copyright (c) 2026 geuis. Licensed under MIT.
+- nsane-save-editor (Crash Bandicoot N. Sane Trilogy save layout, level table and rules): Copyright (c) 2026 blubster. Licensed under MIT.
 - OpenSC2K (SimCity 2000 city layout): Copyright (c) 2026 Nicholas Ochoa. Licensed under MIT.
 - WhereAreWe (Might and Magic I and II roster layout, item names): Copyright (c) 2023 ericvanheest. Licensed under MIT.
 - ualbion (Albion save layout, item and spell names): Copyright (c) 2020 Cam Sinclair. Licensed under MIT.

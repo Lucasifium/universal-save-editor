@@ -16,3 +16,4 @@ cols = [
     ["Coffee", "/CoffeeCount"],
     ["Window damage", "/CurrentWindowDamage"],
 ]
+names = [["#", "Day {0}"]]

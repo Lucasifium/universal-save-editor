@@ -1,0 +1,31 @@
+name = "Ghost Master"
+tab = "Player"
+accent = [110, 170, 120]
+kind = "Ghost Master save"
+markers = ["/Player/Gold plasm"]
+subtitle = '''The .sav file of the slot you play, from SaveGames. Gold plasm and hauntings. Close the game first.'''
+tiles = [
+    ["Gold plasm", "/Player/Gold plasm"],
+    ["Hauntings finished", "/Player/Hauntings finished"],
+    ["Haunters", "/Player/Haunters"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Gold plasm", "/Player/Gold plasm"],
+]
+
+[[tables]]
+title = "Hauntings"
+path = "/Hauntings"
+cols = [
+    ["Unlocked", "/Unlocked"],
+    ["Finished", "/Finished"],
+    ["Score", "/Score"],
+]
+
+[[lists]]
+title = "Haunters"
+path = "/Team"
+shape = "map"

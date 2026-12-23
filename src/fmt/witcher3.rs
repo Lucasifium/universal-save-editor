@@ -476,7 +476,7 @@ fn show_inventory(b: &mut Builder, d: &[u8], names: &Names, inv: &Inventory) {
         let group = if it.flags & QUEST_FLAG != 0 && !gear { QUEST } else { kind.map_or(OTHER, |k| k.group) };
         let mut label = kind.map_or(raw, |k| k.shown).to_string();
         if it.worn && gear {
-            label += " \u{2713}";
+            label += " *";
         }
         rows.push((group, label, it, kind, gear));
     }

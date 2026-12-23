@@ -5,6 +5,7 @@
 //! A garage's `status` is 0 not owned, 2 small (3 places), 3 large (5 places) or 6 tiny (1
 //! place), and its `vehicles` and `drivers` lists have one entry per place, `null` when free.
 
+use crate::i18n::tx;
 use crate::tree::{child, esc, Backend, Patches};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
@@ -46,7 +47,7 @@ pub const GARAGES: &str = "Garages";
 pub const CITIES: &str = "Cities visited";
 
 /// (name, `status`, places)
-pub const SIZES: [(&str, u32, usize); 4] = [("Not owned", 0, 0), ("Tiny", 6, 1), ("Small", 2, 3), ("Large", 3, 5)];
+pub const SIZES: [(&str, u32, usize); 4] = [("Not owned", 0, 0), (tx("Tiny"), 6, 1), (tx("Small"), 2, 3), (tx("Large"), 3, 5)];
 
 fn size(name: &str) -> Option<&'static (&'static str, u32, usize)> {
     SIZES.iter().find(|s| s.0 == name)
