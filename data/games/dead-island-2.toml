@@ -1,0 +1,40 @@
+name = "Dead Island 2"
+tab = "Slayer"
+accent = [220, 60, 50]
+kind = "Dead Island 2 save"
+markers = ["/Characters/1/Money"]
+subtitle = '''DeadIsland2SaveGame.sav from %LOCALAPPDATA%\DeadIsland\Saved\SaveGames. Money, experience, medkits, fuses, crafting materials, zombie parts, ammunition, and the level of every weapon. Close the game first.'''
+tiles = [["Money", "/Characters/1/Money"], ["Experience", "/Characters/1/Experience"]]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = ["/Character"]
+cols = [["Money", "/Money"], ["Experience", "/Experience"]]
+
+[[sections]]
+title = "Supplies"
+rows = [["Medkits", "/Supplies/Medkits"], ["Fuses", "/Supplies/Fuses"]]
+
+[[lists]]
+title = "Crafting materials"
+path = "/Materials"
+shape = "map"
+max = { ids = ["Adhesive", "Aerosol", "Alloy", "Blades", "Chemicals", "Electronics", "Fabric", "Fasteners", "Gunpowder", "Metal Parts", "Scrap", "Synthetic Fibres", "Wire"], cap = 99, about = "Sets every material in this tab to 99, the most one character can carry." }
+
+[[lists]]
+title = "Zombie parts"
+path = "/Zombie parts"
+shape = "map"
+max = { ids = ["Blade Arm", "Blast Gland", "Bloated Spleen", "Chthonic Ichor", "Combustible Fluid", "Damaged Implants", "Electrified Brain", "Infected Blood", "Infected Flesh", "Infected Sinew", "Infected Spine", "Insect Larva", "Mutated Heart", "Oversized Arm Bone", "Regenerating Tissue", "Screamer Lungs", "Toxic Gallbladder"], cap = 99, about = "Sets every material in this tab to 99, the most one character can carry." }
+
+[[lists]]
+title = "Ammunition"
+path = "/Ammunition"
+shape = "map"
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+name = ["/Name"]
+cols = [["Level", "/Level"], ["Rarity", "/Rarity"]]

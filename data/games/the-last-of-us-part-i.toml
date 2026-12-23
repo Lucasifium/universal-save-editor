@@ -1,0 +1,36 @@
+name = "The Last of Us Part I"
+tab = "Characters"
+accent = [110, 130, 80]
+kind = "The Last of Us Part I save"
+markers = ["/Player"]
+subtitle = '''USR-DATA from %USERPROFILE%\Saved Games\The Last of Us Part I\users\<id>\savedata\SAVEFILE<slot>. Health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon. Close the game first.'''
+
+[[tables]]
+title = "Player"
+path = "/Player"
+name = []
+cols = [["Joel", "/Joel"], ["Ellie", "/Ellie"]]
+
+[[tables]]
+title = "Crafting materials"
+path = "/Crafting materials"
+name = []
+cols = [["Joel", "/Joel"], ["Ellie", "/Ellie"]]
+
+[[tables]]
+title = "Ready to use"
+path = "/Ready to use"
+name = []
+cols = [["Joel", "/Joel"], ["Ellie", "/Ellie"]]
+
+[[tables]]
+title = "Ammunition"
+path = "/Ammunition"
+name = []
+cols = [["Joel", "/Joel"], ["Ellie", "/Ellie"]]
+
+[[tables]]
+title = "Rounds loaded"
+path = "/Rounds loaded"
+name = []
+cols = [["Joel", "/Joel"], ["Ellie", "/Ellie"]]

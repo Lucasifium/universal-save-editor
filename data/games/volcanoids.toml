@@ -141,7 +141,7 @@ names = [
 
 [[tables]]
 title = "Module storage"
-path = "/Objects/=?ObjectId=b3ed4ed55dd061c47ac4abe9dd60994c, Drillship(Clone)/Components/*/Wagons/*/Components/*/Modules/*/Components/*/Slots"
+path = "/Objects/*?ObjectId=b3ed4ed55dd061c47ac4abe9dd60994c, Drillship(Clone)/Components/*/Wagons/*/Components/*/Modules/*/Components/*/Slots"
 name = ["/Item"]
 only = ["!"]
 cols = [
@@ -260,7 +260,7 @@ names = [
 
 [[tables]]
 title = "Wagon storage"
-path = "/Objects/=?ObjectId=b3ed4ed55dd061c47ac4abe9dd60994c, Drillship(Clone)/Components/*/Wagons/*/Components/*/Slots"
+path = "/Objects/*?ObjectId=b3ed4ed55dd061c47ac4abe9dd60994c, Drillship(Clone)/Components/*/Wagons/*/Components/*/Slots"
 name = ["/Item"]
 only = ["!"]
 cols = [

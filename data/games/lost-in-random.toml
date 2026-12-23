@@ -1,0 +1,10 @@
+name = "Lost in Random"
+tab = "Coins"
+accent = [120, 90, 160]
+markers = ["/inventory/coins", "/inventory/deckCards"]
+subtitle = '''SaveData_1.sav from AppData\LocalLow\Zoink Games\Lost In Random. The coins you carry. Close the game first.'''
+tiles = [["Coins", "/inventory/coins"]]
+
+[[sections]]
+title = "Coins"
+rows = [["Coins", "/inventory/coins"]]
