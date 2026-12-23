@@ -1,0 +1,60 @@
+name = "The Elder Scrolls: Arena"
+tab = "Character"
+accent = [150, 100, 60]
+kind = "The Elder Scrolls: Arena save"
+markers = ["/Character/Gold", "/Attributes/Willpower"]
+subtitle = '''A SAVEENGN.00 to SAVEENGN.09 file from the game's ARENA folder. Gold, experience, health, attributes, potions, charges of magic items, and the condition of weapons and armor. Close the game first.'''
+tiles = [
+    ["Gold", "/Character/Gold"],
+    ["Health", "/Character/Health"],
+    ["Experience", "/Character/Experience"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Name", "/Character/Name"],
+    ["Race", "/Character/Race"],
+    ["Class", "/Character/Class"],
+    ["Level", "/Character/Level"],
+    ["Experience", "/Character/Experience"],
+    ["Gold", "/Character/Gold"],
+    ["Health", "/Character/Health"],
+    ["Max health", "/Character/Max health"],
+    ["Spell points", "/Character/Spell points"],
+    ["Max spell points", "/Character/Max spell points"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Strength", "/Attributes/Strength"],
+    ["Intelligence", "/Attributes/Intelligence"],
+    ["Willpower", "/Attributes/Willpower"],
+    ["Agility", "/Attributes/Agility"],
+    ["Speed", "/Attributes/Speed"],
+    ["Endurance", "/Attributes/Endurance"],
+    ["Personality", "/Attributes/Personality"],
+    ["Luck", "/Attributes/Luck"],
+]
+
+[[lists]]
+title = "Potions"
+path = "/Potions"
+shape = "map"
+names = []
+
+[[lists]]
+title = "Charges"
+path = "/Charges"
+shape = "map"
+names = []
+
+[[tables]]
+title = "Weapons and armor"
+path = "/Weapons and armor"
+cols = [
+    ["Worn", "/Worn"],
+    ["Condition", "/Condition"],
+    ["Best condition", "/Best condition"],
+]

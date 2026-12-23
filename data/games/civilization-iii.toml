@@ -1,0 +1,31 @@
+name = "Civilization III"
+tab = "Civilizations"
+accent = [176, 140, 70]
+kind = "Civilization III save"
+markers = ["/Civilizations", "/Game/Turn"]
+subtitle = '''A .SAV file from the Saves folder of Civilization III: Conquests or Play the World. Every civilization's gold and research, and the experience and damage of your units. Close the game first.'''
+tiles = [
+    ["Turn", "/Game/Turn"],
+    ["Cities in the world", "/Game/Cities in the world"],
+    ["Units in the world", "/Game/Units in the world"],
+]
+
+[[tables]]
+title = "Civilizations"
+path = "/Civilizations"
+cols = [
+    ["Played by", "/Played by"],
+    ["Gold", "/Gold"],
+    ["Research done", "/Research done"],
+    ["Cities", "/Cities"],
+    ["Units", "/Units"],
+]
+
+[[tables]]
+title = "Your units"
+path = "/Your units"
+cols = [
+    ["Experience", "/Experience"],
+    ["Damage", "/Damage"],
+    ["Place", "/Place"],
+]

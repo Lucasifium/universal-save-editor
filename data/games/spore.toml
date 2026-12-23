@@ -1,0 +1,31 @@
+name = "Spore"
+tab = "Ship"
+accent = [70, 150, 90]
+kind = "Spore save"
+markers = ["/Save/Type"]
+subtitle = '''From %APPDATA%\SPORE\Games\Game0. A planet's .spo file has the ship's tools and spice for the Space Stage, and stars.db has the Sporebucks of every empire you have played. A tool or spice has to be on board before its amount can be changed. Close the game first.'''
+tiles = [
+    ["Type", "/Save/Type"],
+    ["Tools on board", "/Save/Tools on board"],
+]
+
+[[tables]]
+title = "Empires"
+path = "/Empires"
+cols = [
+    ["Sporebucks", "/Sporebucks"],
+]
+
+[[tables]]
+title = "Tools"
+path = "/Tools"
+cols = [
+    ["Uses", "/Uses"],
+]
+
+[[tables]]
+title = "Cargo"
+path = "/Cargo"
+cols = [
+    ["Amount", "/Amount"],
+]

@@ -1,0 +1,43 @@
+name = "Zeus: Master of Olympus"
+tab = "City"
+accent = [70, 130, 190]
+kind = "Zeus save"
+markers = ["/City/Treasury", "/City/Game"]
+subtitle = '''A .sav file from the Save folder of Zeus or Poseidon. The treasury, and the food and goods in granaries, storehouses, piers and trading posts. In a colony, the city you are playing is shown. Close the game first.'''
+tiles = [
+    ["Treasury", "/City/Treasury"],
+    ["Population", "/City/Population"],
+    ["Year", "/City/Year"],
+]
+
+[[sections]]
+title = "City"
+rows = [
+    ["Treasury", "/City/Treasury"],
+    ["Population", "/City/Population"],
+    ["City health", "/City/City health"],
+    ["Year", "/City/Year"],
+    ["Game", "/City/Game"],
+]
+
+[[tables]]
+title = "Granaries"
+path = "/Granaries"
+cols = [
+    ["Urchins", "/Urchins"],
+    ["Fish", "/Fish"],
+    ["Meat", "/Meat"],
+    ["Cheese", "/Cheese"],
+    ["Carrots", "/Carrots"],
+    ["Onions", "/Onions"],
+    ["Wheat", "/Wheat"],
+    ["Oranges", "/Oranges"],
+]
+
+[[tables]]
+title = "Storehouses"
+path = "/Storehouses"
+cols = [
+    ["Goods", "/Goods"],
+    ["Amount", "/Amount"],
+]
