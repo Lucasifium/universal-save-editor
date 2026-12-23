@@ -1,0 +1,20 @@
+name = "Unreal Tournament 2003"
+tab = "Profile"
+accent = [90, 130, 200]
+kind = "Unreal Tournament 2003 save"
+markers = ["/Player/Matches"]
+subtitle = '''A .uvx file from the Saves folder. Career stats. Close the game first.'''
+tiles = [
+    ["Wins", "/Player/Wins"],
+    ["Matches", "/Player/Matches"],
+]
+
+[[sections]]
+title = "Profile"
+rows = [
+    ["Kills", "/Player/Kills"],
+    ["Deaths", "/Player/Deaths"],
+    ["Goals", "/Player/Goals"],
+    ["Wins", "/Player/Wins"],
+    ["Matches", "/Player/Matches"],
+]

@@ -1,0 +1,35 @@
+name = "Tomb Raider (1996)"
+tab = "Lara"
+accent = [70, 130, 140]
+kind = "Tomb Raider save"
+markers = ["/Lara/Small medipacks"]
+subtitle = '''A savegame file from the game folder. Medipacks, weapons and ammo. Close the game first.'''
+tiles = [
+    ["Level name", "/Lara/Level name"],
+    ["Save number", "/Lara/Save number"],
+    ["Small medipacks", "/Lara/Small medipacks"],
+    ["Large medipacks", "/Lara/Large medipacks"],
+]
+
+[[sections]]
+title = "Lara"
+rows = [
+    ["Small medipacks", "/Lara/Small medipacks"],
+    ["Large medipacks", "/Lara/Large medipacks"],
+]
+
+[[sections]]
+title = "Weapons"
+rows = [
+    ["Magnums", "/Weapons/Magnums"],
+    ["Uzis", "/Weapons/Uzis"],
+    ["Shotgun", "/Weapons/Shotgun"],
+]
+
+[[sections]]
+title = "Ammo"
+rows = [
+    ["Magnum ammo", "/Ammo/Magnum ammo"],
+    ["Uzi ammo", "/Ammo/Uzi ammo"],
+    ["Shotgun ammo", "/Ammo/Shotgun ammo"],
+]

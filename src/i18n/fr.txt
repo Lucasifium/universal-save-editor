@@ -36367,9 +36367,6 @@ Game screen: the player's credits, written to all three places the save keeps th
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = Écran de jeu : quantité de chaque arme, costume, accessoire, balle et matériau de l'inventaire, avec les noms d'objets. La sauvegarde est faite de blocs chiffrés en AES-256 (avec un HMAC à la fin dans les versions récentes), ouverts et rescellés pour vous
 
-Game screen: the script variables of the save (chapter, quest and story flags) and the dialogue flags, edited in place; character attributes and items are in WORLD.SAV and are not covered
-= Écran de jeu : variables de script de la sauvegarde (chapitre, indicateurs de quêtes et d'histoire) et indicateurs de dialogue, modifiés sur place ; les attributs et objets des personnages sont dans WORLD.SAV et ne sont pas couverts
-
 Game screen: the squad's experience, each trooper's experience, kills, injuries and mission results, the doctrine points and the stars used
 = Écran de jeu : expérience de l'escouade, expérience, victimes, blessures et résultats de missions de chaque soldat, points de doctrine et étoiles utilisées
 
@@ -55734,6 +55731,875 @@ FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade poin
 Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
 = Écran de jeu : santé, points d'amélioration, munitions chargées et quantité de chaque objet porté ou rangé dans le coffre
 
+# ATOM RPG and more
+
+A .save file from the save folder. Gold, soul cores, ingots and health. Close the game first.
+= Un fichier .save du dossier save. Or, noyaux d'âme, lingots et santé. Fermez d'abord le jeu.
+Game screen: gold, soul cores, ingots and health
+= Écran de jeu : or, noyaux d'âme, lingots et santé
+A .profile file from the Save folder. Money, upgrade points and items. Close the game first.
+= Un fichier .profile du dossier Save. Argent, points d'amélioration et objets. Fermez d'abord le jeu.
+Game screen: money, upgrade points and items
+= Écran de jeu : argent, points d'amélioration et objets
+Knowledge fragments
+= Fragments de savoir
+Ingots, tier 1
+= Lingots, niveau 1
+Ingots, tier 2
+= Lingots, niveau 2
+Ingots, tier 3
+= Lingots, niveau 3
+Highest health
+= Santé maximale
+Shelly
+= Shelly
+Acceleration boots
+= Bottes d'accélération
+Holo Bombshells
+= Holo-Bombshells
+Power enhancers
+= Amplificateurs de puissance
+
+# Jedi Knight and more
+
+A .jks file from the folder of a player. Shields, ammo, weapons and Force powers. Close the game first.
+= Un fichier .jks du dossier d'un joueur. Boucliers, munitions, armes et pouvoirs de la Force. Fermez d'abord le jeu.
+Game screen: shields, ammo, weapons and Force powers
+= Écran de jeu : boucliers, munitions, armes et pouvoirs de la Force
+SAVE0 to SAVE7 from the SAVEGAME folder. Credits, rank and upgrades. Close the game first.
+= SAVE0 à SAVE7 du dossier SAVEGAME. Crédits, rang et améliorations. Fermez d'abord le jeu.
+Game screen: credits, rank and upgrades
+= Écran de jeu : crédits, rang et améliorations
+A .blk file from the XBlades folder. Souls and skills. Close the game first.
+= Un fichier .blk du dossier XBlades. Âmes et compétences. Fermez d'abord le jeu.
+Game screen: souls and skills
+= Écran de jeu : âmes et compétences
+A .OverdoseSave file from the Saves folder. Gold. Close the game first.
+= Un fichier .OverdoseSave du dossier Saves. Or. Fermez d'abord le jeu.
+Game screen: gold
+= Écran de jeu : or
+Ayumi
+= Ayumi
+Belial
+= Belial
+Jedi rank
+= Rang de Jedi
+Races finished
+= Courses terminées
+Places finished
+= Lieux terminés
+Bacta tanks
+= Réservoirs de bacta
+Rail charges
+= Charges de rail
+Force Jump
+= Saut de Force
+Force Speed
+= Vitesse de Force
+Force Seeing
+= Vision de Force
+Force Pull
+= Attraction de Force
+Force Healing
+= Guérison de Force
+Force Persuasion
+= Persuasion de Force
+Force Blinding
+= Aveuglement de Force
+Force Absorb
+= Absorption de Force
+Force Protection
+= Protection de Force
+Force Throw
+= Lancer de Force
+Force Grip
+= Étranglement de Force
+Force Lightning
+= Éclair de Force
+Force Destruction
+= Destruction de Force
+Deadly Sight
+= Regard mortel
+Stormtrooper rifle
+= Fusil de stormtrooper
+Bowcaster
+= Arbalète laser
+Imperial repeater
+= Répéteur impérial
+Rail detonator
+= Détonateur à rail
+Concussion rifle
+= Fusil à concussion
+Lightsaber
+= Sabre laser
+BlasTech pistol
+= Pistolet BlasTech
+Scoped rifle
+= Fusil à lunette
+Tusken prod
+= Bâton tusken
+Carbonite gun
+= Arme à carbonite
+Sequencer charges
+= Charges séquentielles
+Offensive
+= Offensif
+Force mana
+= Mana de la Force
+<Steam library>\\steamapps\\common\\Jedi Knight Mysteries of the Sith\\player
+= <Steam library>\steamapps\common\Jedi Knight Mysteries of the Sith\player
+
+# Sonic Adventure DX and Worms
+
+SonicDX01.snc from the SAVEDATA folder. Rings, lives and upgrades. Close the game first.
+= SonicDX01.snc du dossier SAVEDATA. Anneaux, vies et améliorations. Fermez d'abord le jeu.
+Game screen: rings, lives and upgrades
+= Écran de jeu : anneaux, vies et améliorations
+SaveGame.xom from the game's save folder. Coins and shop items. Close the game first.
+= SaveGame.xom du dossier de sauvegarde du jeu. Pièces et articles de la boutique. Fermez d'abord le jeu.
+Game screen: coins and shop items
+= Écran de jeu : pièces et articles de la boutique
+A .usa file from the Save folder. Coins. Close the game first.
+= Un fichier .usa du dossier Save. Pièces. Fermez d'abord le jeu.
+Shop
+= Boutique
+Black market rings
+= Anneaux du marché noir
+Emblems
+= Emblèmes
+Metal Sonic emblems
+= Emblèmes de Metal Sonic
+Story open
+= Histoire ouverte
+Light Speed Shoes
+= Chaussures vitesse-lumière
+Crystal Ring
+= Anneau de cristal
+Ancient Light
+= Lumière ancienne
+Jet Anklet
+= Bracelet de cheville à réaction
+Rhythm Badge
+= Badge du rythme
+Shovel Claw
+= Griffe-pelle
+Fighting Gloves
+= Gants de combat
+Warrior Feather
+= Plume de guerrier
+Long Hammer
+= Marteau long
+Jet Booster
+= Propulseur à réaction
+Laser Blaster
+= Blaster laser
+Power Rod
+= Canne puissante
+Items unlocked
+= Objets déverrouillés
+Moustaches
+= Moustaches
+Voices
+= Voix
+Game styles
+= Styles de jeu
+
+# Classic Tomb Raider and PAYDAY: The Heist
+
+A savegame file from the game folder. Medipacks, weapons and ammo. Close the game first.
+= Un fichier savegame du dossier du jeu. Trousses de soins, armes et munitions. Fermez d'abord le jeu.
+Game screen: medipacks, weapons and ammo
+= Écran de jeu : trousses de soins, armes et munitions
+A savegame file from the game folder. Medipacks, flares, weapons and ammo. Close the game first.
+= Un fichier savegame du dossier du jeu. Trousses de soins, fusées éclairantes, armes et munitions. Fermez d'abord le jeu.
+Game screen: medipacks, flares, weapons and ammo
+= Écran de jeu : trousses de soins, fusées éclairantes, armes et munitions
+save099.sav from the remote folder. Levels, kills and heists. Close the game first.
+= save099.sav du dossier remote. Niveaux, éliminations et braquages. Fermez d'abord le jeu.
+Game screen: levels, kills and heists
+= Écran de jeu : niveaux, éliminations et braquages
+A .sav file from the saves folder. Ammo. Close the game first.
+= Un fichier .sav du dossier saves. Munitions. Fermez d'abord le jeu.
+Game screen: ammo
+= Écran de jeu : munitions
+A .sav file from the saves folder. Challenges. Close the game first.
+= Un fichier .sav du dossier saves. Défis. Fermez d'abord le jeu.
+Game screen: challenges
+= Écran de jeu : défis
+Assault
+= Assaut
+Technician
+= Technicien
+Sentry gun
+= Tourelle
+Trip mine
+= Mine à fil
+Total earned
+= Total gagné
+Earned towards the next level
+= Gagné vers le niveau suivant
+Needed for the next level
+= Requis pour le niveau suivant
+Times downed
+= Mises à terre
+Times in custody
+= Placements en détention
+Started
+= Commencés
+Heists
+= Braquages
+Medium
+= Moyen
+Checkpoints
+= Points de contrôle
+Checkpoints with weapons
+= Points de contrôle avec armes
+Level name
+= Nom du niveau
+Save number
+= Numéro de sauvegarde
+Magnum ammo
+= Munitions de Magnum
+Uzi ammo
+= Munitions d'Uzi
+Automatic pistol ammo
+= Munitions de pistolets automatiques
+M16 ammo
+= Munitions de M16
+MP5 ammo
+= Munitions de MP5
+Desert Eagle ammo
+= Munitions de Desert Eagle
+HK ammo
+= Munitions de HK
+Revolver ammo
+= Munitions de revolver
+Revolver or Desert Eagle
+= Revolver ou Desert Eagle
+Revolver or Desert Eagle ammo
+= Munitions de revolver ou de Desert Eagle
+Shotgun normal ammo
+= Munitions normales de fusil à pompe
+Shotgun wideshot ammo
+= Munitions à large dispersion de fusil à pompe
+Super grenades
+= Super grenades
+Flash grenades
+= Grenades aveuglantes
+Crossbow normal ammo
+= Carreaux normaux
+Crossbow poison ammo
+= Carreaux empoisonnés
+Crossbow explosive ammo
+= Carreaux explosifs
+Grappling gun ammo
+= Munitions du grappin
+Laser sight
+= Visée laser
+Binoculars
+= Jumelles
+Binoculars or headset
+= Jumelles ou casque
+Lara
+= Lara
+
+# NecroVision and Unreal Tournament 2004
+
+Save.dat from the numbered folder of a save. Health, armor and ammo. Close the game first.
+= Save.dat du dossier numéroté d'une sauvegarde. Santé, armure et munitions. Fermez d'abord le jeu.
+SP_ and your profile name, ending in .uvx, from the Saves folder. Credits and career stats. Close the game first.
+= SP_ suivi du nom de votre profil, en .uvx, dans le dossier Saves. Crédits et statistiques de carrière. Fermez d'abord le jeu.
+Game screen: credits and career stats
+= Écran de jeu : crédits et statistiques de carrière
+Goals
+= Buts
+Matches
+= Matchs
+Gewehr 98 grenades
+= Grenades de Gewehr 98
+SMLE grenades
+= Grenades de SMLE
+Flare gun
+= Pistolet de détresse
+Vampire gun
+= Arme vampirique
+Vampire gun shells
+= Cartouches de l'arme vampirique
+Vampire gun rockets
+= Roquettes de l'arme vampirique
+Vampire gun fire
+= Feu de l'arme vampirique
+Bayonets
+= Baïonnettes
+Stick grenades
+= Grenades à manche
+Stick grenade bundles
+= Grappes de grenades
+Mills bombs
+= Grenades Mills
+Gas grenades
+= Grenades à gaz
+Gas lamps
+= Lampes à gaz
+M4 Carbine
+= M4 Carbine
+M249
+= M249
+RPG-7
+= RPG-7
+BAR 1918
+= BAR 1918
+Gewehr 98
+= Gewehr 98
+Luger
+= Luger
+MG 08-15
+= MG 08-15
+MP 18
+= MP 18
+SMLE
+= SMLE
+Unlimited
+= Illimité
+
+# Enslaved, Men of Valor and more
+
+The MAINSAVE file. Tech orbs and ammo. Close the game first.
+= Le fichier MAINSAVE. Orbes technologiques et munitions. Fermez d'abord le jeu.
+Game screen: tech orbs and ammo
+= Écran de jeu : orbes technologiques et munitions
+A .usa file from the Save folder. Health, ammo and mission stats. Close the game first.
+= Un fichier .usa du dossier Save. Santé, munitions et statistiques de mission. Fermez d'abord le jeu.
+Game screen: health, ammo and mission stats
+= Écran de jeu : santé, munitions et statistiques de mission
+A .uvx file from the Saves folder. Career stats. Close the game first.
+= Un fichier .uvx du dossier Saves. Statistiques de carrière. Fermez d'abord le jeu.
+Game screen: career stats
+= Écran de jeu : statistiques de carrière
+SteelRats.sav from the SaveGames folder. Junk and riders. Close the game first.
+= SteelRats.sav du dossier SaveGames. Ferraille et motards. Fermez d'abord le jeu.
+Game screen: junk and riders
+= Écran de jeu : ferraille et motards
+skill_manager.bin from the Epistory folder. Skill points. Close the game first.
+= skill_manager.bin du dossier Epistory. Points de compétence. Fermez d'abord le jeu.
+Game screen: skill points
+= Écran de jeu : points de compétence
+Monkey
+= Monkey
+Riders unlocked
+= Motards débloqués
+Lisa
+= Lisa
+Jimmy
+= Jimmy
+Randy
+= Randy
+Toshi
+= Toshi
+Tech orbs
+= Orbes technologiques
+Combat upgrades
+= Améliorations de combat
+Staff upgrades
+= Améliorations du bâton
+Shield upgrades
+= Améliorations du bouclier
+Plasma ammo
+= Munitions plasma
+Stun ammo
+= Munitions étourdissantes
+5.56 mm ammo
+= Munitions 5,56 mm
+7.62 mm NATO ammo
+= Munitions 7,62 mm OTAN
+7.62 mm belt ammo
+= Munitions 7,62 mm en bande
+7.62 mm Warsaw Pact ammo
+= Munitions 7,62 mm du pacte de Varsovie
+.45 ammo
+= Munitions .45
+M79 grenades
+= Grenades de M79
+M79 buckshot
+= Chevrotine de M79
+RPG-7 rockets
+= Roquettes de RPG-7
+
+# Harry Potter and the Chamber of Secrets
+
+A .usa file from the Save folder. Health, beans, potions and house points. Close the game first.
+= Un fichier .usa du dossier Save. Santé, dragées, potions et points des maisons. Fermez d'abord le jeu.
+Game screen: health, beans, potions and house points
+= Écran de jeu : santé, dragées, potions et points des maisons
+Save0.usa in the folder of each slot
+= Save0.usa dans le dossier de chaque emplacement
+Wiggenweld potions
+= Potions Wiggenweld
+Wiggentree bark
+= Écorce de sorbier magique
+Flobberworm mucus
+= Mucus de Veracrasse
+
+# Omikron, Binary Domain and Iron Marines
+
+The GAMES file from the IAM folder. Seteks, magic rings and character attributes. Close the game first.
+= Le fichier GAMES du dossier IAM. Seteks, anneaux magiques et caractéristiques du personnage. Fermez d'abord le jeu.
+Game screen: seteks, magic rings and character attributes
+= Écran de jeu : Seteks, anneaux magiques et caractéristiques du personnage
+A playdata file from the savedata folder. Credits. Close the game first.
+= Un fichier playdata du dossier savedata. Crédits. Fermez d'abord le jeu.
+Game screen: credits
+= Écran de jeu : crédits
+The registry values of Iron Marines. Tech points and credits. Close the game first.
+= Les valeurs du registre d'Iron Marines. Points de technologie et crédits. Fermez d'abord le jeu.
+Game screen: tech points and credits
+= Écran de jeu : points de technologie et crédits
+Seteks
+= Seteks
+Magic rings
+= Anneaux magiques
+Body resistance
+= Résistance physique
+Fight experience
+= Expérience de combat
+Saved games
+= Parties sauvegardées
+Newest save
+= Sauvegarde la plus récente
+Dan
+= Dan
+
+# Enslaved, Men of Valor and more
+
+The game.ssv file from the folder of a save. Cash, ammo, armor and weapons. Close the game first.
+= Le fichier game.ssv du dossier d'une sauvegarde. Argent, munitions, armure et armes. Fermez d'abord le jeu.
+Game screen: cash, ammo, armor and weapons
+= Écran de jeu : argent, munitions, armure et armes
+The game.ssv file from the folder of a save. Mana, ammo, weapons and spells. Close the game first.
+= Le fichier game.ssv du dossier d'une sauvegarde. Mana, munitions, armes et sorts. Fermez d'abord le jeu.
+Game screen: mana, ammo, weapons and spells
+= Écran de jeu : mana, munitions, armes et sorts
+The Save.usa file from a folder in Saves. Ammo. Close the game first.
+= Le fichier Save.usa d'un dossier de Saves. Munitions. Fermez d'abord le jeu.
+Save.usa in the folder of each save
+= Save.usa dans le dossier de chaque sauvegarde
+Pipe
+= Tuyau
+Bazooka
+= Bazooka
+Gas
+= Gaz
+.308 rounds
+= Balles .308
+Jacket
+= Veste
+Leg armor
+= Protection des jambes
+Heavy helmet
+= Casque lourd
+Heavy jacket
+= Veste lourde
+Heavy leg armor
+= Protection des jambes lourde
+Mana and ammo
+= Mana et munitions
+Offensive mana
+= Mana offensif
+Defensive mana
+= Mana défensif
+Storm Bow arrows
+= Flèches de l'arc de tempête
+Phoenix Bow arrows
+= Flèches de l'arc du phénix
+Hellstaff ammo
+= Munitions du bâton infernal
+Flying Fist
+= Poing volant
+Hellstaff
+= Bâton infernal
+Magic missiles
+= Projectiles magiques
+Storm Bow
+= Arc de tempête
+Phoenix Bow
+= Arc du phénix
+Firewall
+= Mur de feu
+Sphere of Annihilation
+= Sphère d'annihilation
+Iron Doom
+= Fléau de fer
+Tome of Power
+= Tome de puissance
+Ring of Repulsion
+= Anneau de répulsion
+Lightning Shield
+= Bouclier de foudre
+Morph Ovum
+= Œuf de métamorphose
+Meteor Swarm
+= Pluie de météores
+Glock
+= Glock
+
+# Gothic
+
+The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
+= Le fichier du monde où vous êtes, comme WORLD.SAV, du dossier d'une sauvegarde. Attributs, points d'apprentissage et objets. Fermez d'abord le jeu.
+Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
+= Écran de jeu : attributs, expérience, points d'apprentissage et objets du fichier du monde ; les variables de script de SAVEDAT.SAV
+the world file and SAVEDAT.SAV in the folder of each save
+= le fichier du monde et SAVEDAT.SAV dans le dossier de chaque sauvegarde
+Torches
+= Torches
+The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
+= Le fichier du monde où vous êtes, comme NEWWORLD.SAV, du dossier d'une sauvegarde. Attributs, points d'apprentissage et objets. Fermez d'abord le jeu.
+
+# Miasmata
+
+The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.
+= Le fichier saves.dat. Besoins, médicaments et la gourde de chaque sauvegarde. Fermez d'abord le jeu.
+Game screen: needs, medicine and the canteen in every save
+= Écran de jeu : besoins, médicaments et la gourde de chaque sauvegarde
+Saved at
+= Sauvegardé à
+Canteen
+= Gourde
+Basic Medicine
+= Médicament de base
+Extra Strength Medicine
+= Médicament renforcé
+Mental Stimulant
+= Stimulant mental
+Adrenaline Stimulant
+= Stimulant d'adrénaline
+Clarity Tonic
+= Tonique de clarté
+Herculean Tonic
+= Tonique herculéen
+Agent X
+= Agent X
+Agent Y
+= Agent Y
+Agent Z
+= Agent Z
+
+C:\\Program Files (x86)\\Groove Games\\Land of the Dead\\Saves
+= C:\Program Files (x86)\Groove Games\Land of the Dead\Saves
+
+Windows: the registry; Linux: ~/.config/unity3d
+= Windows : le Registre ; Linux : ~/.config/unity3d
+
+Ironhide - Iron Marines.reg (exported for you)
+= Ironhide - Iron Marines.reg (exporté pour vous)
+
+# Descent 3
+
+A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close the game first.
+= Un fichier saveg du dossier savegame. Boucliers, énergie, armes et munitions. Fermez d'abord le jeu.
+Game screen: shields, energy, weapons and ammo
+= Écran de jeu : boucliers, énergie, armes et munitions
+Laser
+= Laser
+Vauss Cannon
+= Canon Vauss
+Microwave Cannon
+= Canon à micro-ondes
+Plasma Cannon
+= Canon à plasma
+Fusion Cannon
+= Canon à fusion
+Super Laser
+= Super laser
+Mass Driver
+= Canon électromagnétique
+Napalm Cannon
+= Canon à napalm
+EMD Gun
+= Canon EMD
+Omega Cannon
+= Canon Oméga
+Concussion missiles
+= Missiles à concussion
+Homing missiles
+= Missiles à tête chercheuse
+Impact Mortars
+= Mortiers à impact
+Smart missiles
+= Missiles intelligents
+Mega missiles
+= Mégamissiles
+Frag missiles
+= Missiles à fragmentation
+Guided missiles
+= Missiles guidés
+Napalm rockets
+= Roquettes au napalm
+Cyclone missiles
+= Missiles cyclone
+Black Shark missiles
+= Missiles Black Shark
+
+# Duke Nukem 3D
+
+A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
+= Un fichier GAME de l'Atomic Edition. Santé, armure, munitions, armes et objets. Fermez d'abord le jeu.
+Game screen: health, armor, ammo, weapons and items
+= Écran de jeu : santé, armure, munitions, armes et objets
+Duke
+= Duke
+Episode
+= Épisode
+Chaingun Cannon
+= Canon mitrailleur
+Pipebombs
+= Bombes artisanales
+Shrinker
+= Rétrécisseur
+Devastator
+= Dévastateur
+Laser Tripbombs
+= Mines laser
+Freezethrower
+= Cryolanceur
+Expander
+= Expanseur
+Portable Medkit
+= Trousse de soins portable
+Steroids
+= Stéroïdes
+Holoduke
+= Holoduke
+Night Vision Goggles
+= Lunettes de vision nocturne
+Scuba Gear
+= Équipement de plongée
+Protective Boots
+= Bottes de protection
+
+# Redneck Rampage
+
+A GAME file from the game folder. Health, ammo, weapons and items. Close the game first.
+= Un fichier GAME du dossier du jeu. Santé, munitions, armes et objets. Fermez d'abord le jeu.
+Game screen: health, ammo, weapons and items
+= Écran de jeu : santé, munitions, armes et objets
+Leonard
+= Leonard
+Alien Arm Gun
+= Canon-bras alien
+Whiskey
+= Whisky
+Moonshine
+= Alcool de contrebande
+Cow Pies
+= Bouses de vache
+Snorkel
+= Tuba
+Hip Waders
+= Cuissardes
+
+# Shadow Warrior (1997)
+
+A GAME file from the game folder. Health, armor, ammo, weapons and items. Close the game first.
+= Un fichier GAME du dossier du jeu. Santé, armure, munitions, armes et objets. Fermez d'abord le jeu.
+Riot Gun
+= Fusil antiémeute
+Sticky Bombs
+= Bombes collantes
+Guardian Head
+= Tête de gardien
+Ripper Heart
+= Cœur d'éventreur
+Gas Bombs
+= Bombes à gaz
+Flash Bombs
+= Bombes aveuglantes
+Uzi
+= Uzi
+Missile Launcher
+= Lance-missiles
+Grenade Launcher
+= Lance-grenades
+Rail Gun
+= Canon électrique
+Smoke Bomb
+= Bombe fumigène
+Night Vision
+= Vision nocturne
+Caltrops
+= Chausse-trappes
+
+# Shadow Warrior (1997)
+
+ADAM
+= ADAM
+EVE
+= EVE
+First Aid Kits
+= Trousses de soins
+EVE Hypos
+= Seringues d'EVE
+Pistol Rounds
+= Balles de pistolet
+Armor-Piercing Pistol Rounds
+= Balles de pistolet perforantes
+Antipersonnel Pistol Rounds
+= Balles de pistolet antipersonnel
+Auto Rounds
+= Balles de mitrailleuse
+Armor-Piercing Auto Rounds
+= Balles de mitrailleuse perforantes
+Antipersonnel Auto Rounds
+= Balles de mitrailleuse antipersonnel
+00 Buck
+= Chevrotine 00
+Electric Buck
+= Chevrotine électrique
+Exploding Buck
+= Chevrotine explosive
+Phosphorus Buck
+= Chevrotine au phosphore
+Solid Slugs
+= Balles pleines
+Frag Grenades
+= Grenades à fragmentation
+Proximity Mines
+= Mines de proximité
+Heat-Seeking RPGs
+= Roquettes RPG thermoguidées
+Heat-Seeking Rockets
+= Roquettes thermoguidées
+Liquid Nitrogen
+= Azote liquide
+Electric Gel
+= Gel électrique
+Steel-Tip Bolts
+= Carreaux à pointe d'acier
+Incendiary Bolts
+= Carreaux incendiaires
+Trap Bolts
+= Carreaux pièges
+Film
+= Pellicule
+Automatic Hack Tools
+= Outils de piratage automatique
+Brass Tube
+= Tube en laiton
+Chlorophyll Solution
+= Solution de chlorophylle
+Distilled Water
+= Eau distillée
+Empty Hypo
+= Seringue vide
+Enzyme Sample
+= Échantillon d'enzyme
+Glue
+= Colle
+Kerosene
+= Kérosène
+Rubber Hose
+= Tuyau en caoutchouc
+Shell Casing
+= Douille
+Screw
+= Vis
+Drill Fuel
+= Carburant de foreuse
+Rivets
+= Rivets
+Heavy Rivets
+= Rivets lourds
+Trap Rivets
+= Rivets pièges
+.50 Caliber Rounds
+= Balles de calibre .50
+Armor-Piercing .50 Caliber Rounds
+= Balles perforantes de calibre .50
+Antipersonnel .50 Caliber Rounds
+= Balles antipersonnel de calibre .50
+Trap Spears
+= Harpons pièges
+Rocket Spears
+= Harpons-roquettes
+Remote Hack Darts
+= Fléchettes de piratage à distance
+Auto-Hack Darts
+= Fléchettes de piratage automatique
+Mini-Turrets
+= Minitourelles
+Laser Cells
+= Cellules laser
+Thermal Cells
+= Cellules thermiques
+Burst Cells
+= Cellules à rafales
+Money, ADAM, health, EVE, ammo and supplies in the level you saved in. Close the game first.
+= Argent, ADAM, santé, EVE, munitions et fournitures du niveau où vous avez sauvegardé. Fermez d'abord le jeu.
+Game screen: money, ADAM, EVE, health, ammo, supplies and the invention components
+= Écran de jeu : argent, ADAM, EVE, santé, munitions, fournitures et composants d'invention
+
+# Dino Crisis 2
+
+A SAVE file from the game folder. Health, extinction points, ammo and items. Close the game first.
+= Un fichier SAVE du dossier du jeu. Santé, points d'extinction, munitions et objets. Fermez d'abord le jeu.
+Game screen: health, extinction points, ammo and items
+= Écran de jeu : santé, points d'extinction, munitions et objets
+Extinction points
+= Points d'extinction
+Regina's health
+= Santé de Regina
+Dylan's health
+= Santé de Dylan
+Rocket Launcher
+= Lance-roquettes
+Solid Cannon
+= Canon solide
+Flame Launcher
+= Lance-flammes
+Submachine Gun
+= Mitraillette
+Needle Gun
+= Fusil à aiguilles
+Aqua Grenade
+= Grenade aquatique
+Shockwave
+= Onde de choc
+Chainmine
+= Mine à chaîne
+Hemostat
+= Hémostatique
+Small Med Pak
+= Petit medikit
+Medium Med Pak
+= Medikit moyen
+Large Med Pak
+= Grand medikit
+Resuscitation Pak
+= Kit de réanimation
+
+# Warcraft II: Tides of Darkness
+
+A .SAV file from the game folder of the DOS version. Gold, lumber and oil. Close the game first.
+= Un fichier .SAV du dossier du jeu de la version DOS. Or, bois et pétrole. Fermez d'abord le jeu.
+Game screen: gold, lumber and oil
+= Écran de jeu : or, bois et pétrole
+Lumber
+= Bois
+
+# The Godfather: The Game
+
+A save file from the folder of the same name. Its name is the date and time. Money. Close the game first.
+= Un fichier de sauvegarde du dossier du même nom. Son nom est la date et l'heure. Argent. Fermez d'abord le jeu.
+
+# Need for Speed: Underground
+
+A .ugd file from the NFS Underground folder. Money. Close the game first.
+= Un fichier .ugd du dossier NFS Underground. Argent. Fermez d'abord le jeu.
+
+# FlatOut 2
+
+A player001.sav file from the Savegame folder. Money. Close the game first.
+= Un fichier player001.sav du dossier Savegame. Argent. Fermez d'abord le jeu.
 <name>.hws from the saves folder in the game's folder. Each player's class, money, lives, health, mana and potion, the difficulty and the modifiers. Close the game first.
 = <nom>.hws du dossier saves dans le dossier du jeu. La classe, l'argent, les vies, la santé, le mana et la potion de chaque joueur, la difficulté et les modificateurs. Fermez d'abord le jeu.
 

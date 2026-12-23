@@ -1,0 +1,30 @@
+name = "Enslaved: Odyssey to the West"
+tab = "Monkey"
+accent = [200, 110, 50]
+kind = "Enslaved: Odyssey to the West save"
+markers = ["/Monkey/Tech orbs"]
+subtitle = '''The MAINSAVE file. Tech orbs and ammo. Close the game first.'''
+tiles = [
+    ["Tech orbs", "/Monkey/Tech orbs"],
+    ["Chapter", "/Monkey/Chapter"],
+]
+
+[[sections]]
+title = "Monkey"
+rows = [
+    ["Tech orbs", "/Monkey/Tech orbs"],
+    ["Combat upgrades", "/Monkey/Combat upgrades"],
+    ["Health upgrades", "/Monkey/Health upgrades"],
+    ["Staff upgrades", "/Monkey/Staff upgrades"],
+    ["Shield upgrades", "/Monkey/Shield upgrades"],
+]
+
+[[tables]]
+title = "Chapters"
+path = "/Chapters"
+cols = [["Plasma ammo", "/Plasma ammo"], ["Stun ammo", "/Stun ammo"]]
+
+[[tables]]
+title = "Checkpoints"
+path = "/Checkpoints"
+cols = [["Plasma ammo", "/Plasma ammo"], ["Stun ammo", "/Stun ammo"]]
