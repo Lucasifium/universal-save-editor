@@ -56562,8 +56562,8 @@ Creativity
 Aspiration score
 = Bestrebenspunkte
 
-The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
-= Die nach dem Level benannte .sav-Datei aus dem Ordner eines Spielstands. Gesundheit, Rüstung und Munition. Spiel vorher schließen.
+The .sav file of the level you are in, from the folder of a save. Health, armor and ammo. Close the game first.
+= Die .sav-Datei des Levels, in dem du bist, aus dem Ordner eines Spielstands. Gesundheit, Rüstung und Munition. Spiel vorher schließen.
 
 10mm bullets
 = 10-mm-Kugeln
@@ -58848,8 +58848,8 @@ User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health,
 Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
 = Spielansicht: Überlieferung, Gesundheit, Fokus und Aktionspunkte der Gruppe sowie Gold, Erfahrung und Gegenstände aller Mitglieder
 
-Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
-= Macro aus AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, freigeschaltete Figuren und Waffen, Ausrüstungen, Prestige und Marken. Schließe zuerst das Spiel.
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Marco, Eri and Fio are there from the start and show as Off. Close the game first.
+= Macro aus AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, freigeschaltete Figuren und Waffen, Ausrüstungen, Prestige und Marken. Marco, Eri und Fio sind von Anfang an dabei und stehen auf „Aus“. Schließe zuerst das Spiel.
 
 Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
 = Spielansicht: Credits, freigeschaltete Figuren und Waffen, Ausrüstungen, Prestige und Marken

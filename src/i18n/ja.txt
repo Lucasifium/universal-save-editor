@@ -56554,8 +56554,8 @@ Creativity
 Aspiration score
 = 願望スコア
 
-The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
-= セーブのフォルダーにある、レベル名の付いた .sav ファイル。体力、アーマー、弾薬。先にゲームを閉じてください。
+The .sav file of the level you are in, from the folder of a save. Health, armor and ammo. Close the game first.
+= セーブのフォルダーにある、今いるレベルの .sav ファイル。体力、アーマー、弾薬。先にゲームを閉じてください。
 
 10mm bullets
 = 10mm弾
@@ -58840,8 +58840,8 @@ User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health,
 Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
 = ゲーム画面: 伝承、パーティーの体力・集中力・行動ポイント、各自のゴールド・経験値・アイテム
 
-Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
-= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save の Macro。クレジット、解放済みのキャラクターと武器、装備セット、プレステージ、トークン。先にゲームを終了してください。
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Marco, Eri and Fio are there from the start and show as Off. Close the game first.
+= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save の Macro。クレジット、解放済みのキャラクターと武器、装備セット、プレステージ、トークン。マルコ、エリ、フィオは最初から使えるため「オフ」と表示されます。先にゲームを終了してください。
 
 Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
 = ゲーム画面: クレジット、解放済みのキャラクターと武器、装備セット、プレステージ、トークン

@@ -626,7 +626,7 @@
 - Nintendo 64 Controller Pak saves from a DexDrive (`.n64`) open too.
 - A Nintendo 64 Controller Pak that holds saves of several games lists all of them, and the cartridge saves a DexDrive keeps on it open too.
 - Pokémon Mystery Dungeon: Red and Blue Rescue Team, Explorers of Time, Darkness and Sky: new screens for emulator saves, with money, every Pokémon that joined, their moves, the bag and the storage.
-- PlayStation memory cards from a DexDrive (`.gme`) that were cut after the last save open too.
+- PlayStation memory cards from a DexDrive (`.gme`) that were cut after the last save, or whose header is damaged, open too.
 - 3D Dot Game Heroes: new screen for PlayStation 3 saves, with gold, life, magic, potions, tools, every sword and the bestiary.
 - Theatrhythm Final Fantasy: Curtain Call: new screen for 3DS saves, with Rhythmia, every character, items, scrolls and CollectaCards.
 - Final Fantasy XII: saves from the PlayStation 2 now open, both the first release and the International Zodiac Job System one, with the same gear, licenses, gambits and item lists as on PC.

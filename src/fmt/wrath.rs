@@ -61,6 +61,7 @@ mod tests {
     fn edits_the_player_and_the_second_names() {
         let save = b"5\nThe_Hub\n100.0\n{\n\"self\" \"1\"\n}\n{\n\"health\" \"20\"\n\"classname\" \"monster\"\n}\n{\n\"modelindex\" \"3\"\n\"classname\" \"player\"\n\"health\" \"61\"\n\"VARFLD[0]\" \"61\"\n\"ammo_revolver\" \"58\"\n\"rarmorvalue\" \"10.5\"\n}\n{\n\"health\" \"61\"\n}\n";
         assert!(looks(save));
+        assert!(!crate::fmt::quake::looks(save));
         let mut t = parse(save).unwrap();
         assert_eq!(t.view, json!({"Player": {"Health": 61, "Armor": 10.5, "Revolver rounds": 58}}));
         assert_eq!(t.to_bytes().unwrap(), save);
