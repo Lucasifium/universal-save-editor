@@ -7,6 +7,7 @@ use crate::i18n::{tr, trf};
 use crate::widgets::choice_editor_named;
 use eframe::egui::{self, RichText, Ui};
 use serde_json::{json, Value};
+use crate::widgets::ScrollLock;
 
 const OUTFITS: i64 = 12;
 
@@ -161,7 +162,7 @@ fn areas() -> [&'static str; 4] {
 }
 
 fn area_grid(ui: &mut Ui, id: &str, count: usize, mut cell: impl FnMut(&mut Ui, usize, usize, &str)) {
-    egui::ScrollArea::horizontal().id_salt((id, "scroll")).show(ui, |ui| {
+    egui::ScrollArea::horizontal().id_salt((id, "scroll")).show_wide(ui, |ui| {
         egui::Grid::new(id).num_columns(count + 1).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
             ui.label("");
             for n in 1..=count {

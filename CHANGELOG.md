@@ -8,6 +8,7 @@
 - Rain World: passages, echoes, reputation, and everything you can unlock.
 - Teardown: tools you own, mission scores, characters and valuables.
 - Potion Craft: talent points.
+- Tables too wide for the window show a scroll bar, so no column goes unnoticed.
 - Cronos: The New Dawn: new screen for Energy, crafting resources and every stack of ammo and healing items.
 - Amnesia: Rebirth: new screen for matchbooks, oil, laudanum and everything else you carry.
 - Amnesia: The Bunker: new screen for health, generator fuel and everything in the bag.
