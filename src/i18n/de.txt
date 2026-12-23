@@ -14572,7 +14572,7 @@ Charisma
 = Charisma
 
 Charm
-= Amulett
+= Charme
 
 Charms
 = Amulette
@@ -18052,9 +18052,6 @@ Obtained: Yellow Mystery Egg
 
 Ocarina
 = Okarina
-
-Octopath Traveler (2018): these values are read from the save as it is.
-= Octopath Traveler (2018): Diese Werte werden unverändert aus dem Spielstand gelesen.
 
 Officers
 = Offiziere
@@ -27455,7 +27452,7 @@ ChuChu
 = ChuChu
 
 Cleared
-= Cleared
+= Geschafft
 
 Close the emulator first. Health is in quarter hearts, so 12 is three hearts. Changing the sword, shield or bracelets also sets the matching equipped flag. Each edited slot's sum is made again.
 = Schließe zuerst den Emulator. Gesundheit wird in Vierteln eines Herzens angegeben, 12 sind also drei Herzen. Wer Schwert, Schild oder Armreif ändert, setzt auch die passende Ausrüstungsflagge. Die Prüfsumme jedes geänderten Speicherplatzes wird neu berechnet.
@@ -49261,9 +49258,6 @@ savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange poi
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = Spielansicht: Geld, Tauschpunkte und die gekauften Bonus-Extras (Kostüme, Bildfilter, unendliche Munition, Bibliotheksakten) (Steam-Version); der Spielstand wird entschlüsselt und seine Prüfsumme neu berechnet. Der alte Games-for-Windows-Live-Spielstand wird nicht unterstützt
 
-Research (0 not started, 1 done)
-= Forschung (0 nicht begonnen, 1 fertig)
-
 Finish all research
 = Alle Forschung abschließen
 
@@ -58449,3 +58443,27 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Spielansicht: Kristalle, Rott, Gesundheitsverbesserungen, Fähigkeiten und Hüte
+
+Two-handed melee
+= Zweihändiger Nahkampf
+
+One-handed melee
+= Einhändiger Nahkampf
+
+Find traps and secret doors
+= Fallen und Geheimtüren finden
+
+Lockpick and disarm traps
+= Schlösser knacken und Fallen entschärfen
+
+Divine Favor
+= Göttliche Gunst
+
+Smite
+= Zerschmettern
+
+Wounding
+= Verwunden
+
+Equipped charm
+= Ausgerüsteter Talisman

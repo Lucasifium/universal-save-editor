@@ -323,7 +323,7 @@ pub fn scan(d: &[u8]) -> Result<Found, String> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() > 4096 && i32_at(d, 0) == Some(d.len() as i32 - 4) && d[4] == 0 && d[..4096].windows(9).any(|w| w == b"SaveData\0")
+    d.len() > 4096 && i32_at(d, 0) == Some(d.len() as i32 - 4) && d[4] == 0 && crate::fmt::find_bytes(&d[..4096], b"SaveData\0").is_some()
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -418,7 +418,7 @@ pub fn unpack(data: &[u8]) -> Result<(Layout, Vec<u8>), String> {
         return Err("not a Subnautica 2 save".into());
     }
     let marker: &[u8] = b"\x0e\x00\x00\x00ContainerInfo\x00";
-    let top = data.windows(marker.len()).position(|w| w == marker).ok_or("not a Subnautica 2 save")?;
+    let top = crate::fmt::find_bytes(data, marker).ok_or("not a Subnautica 2 save")?;
     let end = data.len();
     // Top level: skip tag by tag to SerializedSaveGames.
     let mut p = top;

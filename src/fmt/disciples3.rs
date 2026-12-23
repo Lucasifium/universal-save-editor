@@ -199,4 +199,10 @@ mod tests {
         long[19..23].fill(0xFF);
         assert!(parse(&long).is_ok());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("save", &save(), 30);
+    }
 }

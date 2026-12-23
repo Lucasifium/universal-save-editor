@@ -309,7 +309,9 @@ pub fn is_type_range(lo: &Value, hi: &Value) -> bool {
                 return true;
             }
         }
-        return false;
+        // What a number stored multiplied by a key can reach (0 to 799,095,051,338): an odd end far
+        // past 32 bits is no limit of a game.
+        return l == 0 && h > i128::from(u32::MAX) && h % 1000 != 0 && (h + 1) % 1000 != 0;
     }
     // Floats: the whole range of a 32- or 64-bit float.
     match (lo.as_f64(), hi.as_f64()) {

@@ -44,7 +44,7 @@ fn money_at(d: &[u8]) -> Option<(usize, usize)> {
     desc.extend(member(b"m_StashValue"));
     desc.extend([1, 0, 0, 0, 2, 0, 0, 0]);
     desc.extend([0; 8]);
-    let at = d.windows(desc.len()).position(|w| w == desc.as_slice())?;
+    let at = crate::fmt::find_bytes(d, desc.as_slice())?;
     // The description starts with the class hash, a zero, the format version and the object's size (8).
     let start = at.checked_sub(13)?;
     if d.get(at - 4..at) != Some(&[8, 0, 0, 0][..]) {

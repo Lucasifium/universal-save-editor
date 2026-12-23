@@ -190,4 +190,10 @@ mod tests {
         }
         assert!(!looks(&d[..29_000]));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("save", &save(true), 30);
+    }
 }

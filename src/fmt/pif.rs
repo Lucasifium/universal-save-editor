@@ -57,7 +57,7 @@ fn list(s: &'static str) -> Vec<&'static str> {
 pub fn species() -> &'static [Species] {
     static T: OnceLock<Vec<Species>> = OnceLock::new();
     T.get_or_init(|| {
-        rows(include_str!("pif_species.tsv"))
+        rows(crate::packed_text!("fmt/pif_species.tsv"))
             .filter_map(|r| {
                 let [id, sym, name, t1, t2, base, rate, gender, ab, hid] = r[..] else { return None };
                 let b: Vec<i64> = base.split(',').filter_map(|n| n.parse().ok()).collect();
@@ -70,7 +70,7 @@ pub fn species() -> &'static [Species] {
 pub fn items() -> &'static [Item] {
     static T: OnceLock<Vec<Item>> = OnceLock::new();
     T.get_or_init(|| {
-        rows(include_str!("pif_items.tsv"))
+        rows(crate::packed_text!("fmt/pif_items.tsv"))
             .filter_map(|r| {
                 let [sym, name, pocket, flag, since] = r[..] else { return None };
                 Some(Item { sym, name, pocket: pocket.parse().ok()?, add: flag != "-", hold: flag == "h", since: version(since) })
@@ -81,7 +81,7 @@ pub fn items() -> &'static [Item] {
 
 pub fn moves() -> &'static [Move] {
     static T: OnceLock<Vec<Move>> = OnceLock::new();
-    T.get_or_init(|| rows(include_str!("pif_moves.tsv")).filter_map(|r| Some(Move { sym: r.first()?, name: r.get(1)?, pp: r.get(2)?.parse().ok()?, pick: r.len() == 3 })).collect())
+    T.get_or_init(|| rows(crate::packed_text!("fmt/pif_moves.tsv")).filter_map(|r| Some(Move { sym: r.first()?, name: r.get(1)?, pp: r.get(2)?.parse().ok()?, pick: r.len() == 3 })).collect())
 }
 
 /// What a Pokémon is given when it gets a fourth move to pick.
@@ -99,7 +99,7 @@ pub fn move_of(sym: &str) -> Option<&'static Move> {
 
 pub fn ability_name(sym: &str) -> Option<&'static str> {
     static T: OnceLock<HashMap<&'static str, &'static str>> = OnceLock::new();
-    T.get_or_init(|| rows(include_str!("pif_abilities.tsv")).filter_map(|r| Some((*r.first()?, *r.get(1)?))).collect()).get(bare(sym)).copied()
+    T.get_or_init(|| rows(crate::packed_text!("fmt/pif_abilities.tsv")).filter_map(|r| Some((*r.first()?, *r.get(1)?))).collect()).get(bare(sym)).copied()
 }
 
 fn bare(sym: &str) -> &str {
@@ -176,9 +176,9 @@ mod tests {
 
     #[test]
     fn the_lists_read_whole() {
-        assert_eq!(species().len(), include_str!("pif_species.tsv").lines().count());
-        assert_eq!(items().len(), include_str!("pif_items.tsv").lines().count());
-        assert_eq!(moves().len(), include_str!("pif_moves.tsv").lines().count());
+        assert_eq!(species().len(), crate::packed_text!("fmt/pif_species.tsv").lines().count());
+        assert_eq!(items().len(), crate::packed_text!("fmt/pif_items.tsv").lines().count());
+        assert_eq!(moves().len(), crate::packed_text!("fmt/pif_moves.tsv").lines().count());
         for id in 1..=501 {
             assert!(by_id(id).is_some(), "{id}");
         }

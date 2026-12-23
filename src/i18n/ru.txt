@@ -14572,7 +14572,7 @@ Charisma
 = Харизма
 
 Charm
-= Амулет
+= Обаяние
 
 Charms
 = Амулеты
@@ -18052,9 +18052,6 @@ Obtained: Yellow Mystery Egg
 
 Ocarina
 = Ocarina
-
-Octopath Traveler (2018): these values are read from the save as it is.
-= Octopath Traveler (2018): эти значения читаются из сохранения как есть.
 
 Officers
 = Офицеры
@@ -22953,7 +22950,7 @@ Grubsong
 = Grubsong
 
 Gryffindor
-= Gryffindor
+= Гриффиндор
 
 Guck
 = Guck
@@ -23075,7 +23072,7 @@ Howling Wraiths / Abyss Shriek (0 to 2)
 = Howling Wraiths / Abyss Shriek (от 0 до 2)
 
 Hufflepuff
-= Hufflepuff
+= Пуффендуй
 
 Human Bone Shard
 = Human Bone Shard
@@ -31303,7 +31300,7 @@ Meteor level 2
 = Meteor, уровень 2
 
 Michelle
-= Michelle
+= Мишель
 
 Mission
 = Миссия
@@ -49259,9 +49256,6 @@ savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange poi
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = Экран игры: деньги, очки обмена и купленные бонусы (костюмы, фильтры экрана, бесконечные патроны, файлы библиотеки) (версия Steam); сохранение расшифровывается, а его контрольная сумма пересчитывается. Старое сохранение Games for Windows Live не поддерживается
 
-Research (0 not started, 1 done)
-= Исследования (0 — не начато, 1 — завершено)
-
 Finish all research
 = Завершить все исследования
 
@@ -58433,3 +58427,27 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Экран игры: кристаллы, Rot, улучшения здоровья, способности и шляпы
+
+Two-handed melee
+= Двуручное оружие
+
+One-handed melee
+= Одноручное оружие
+
+Find traps and secret doors
+= Поиск ловушек и тайных дверей
+
+Lockpick and disarm traps
+= Взлом замков и обезвреживание ловушек
+
+Divine Favor
+= Божественная милость
+
+Smite
+= Кара
+
+Wounding
+= Ранение
+
+Equipped charm
+= Надетый амулет

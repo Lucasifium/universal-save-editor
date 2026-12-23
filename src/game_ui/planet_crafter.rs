@@ -11,7 +11,7 @@ use serde_json::Value;
 const ACCENT: Color32 = Color32::from_rgb(224, 120, 60);
 
 pub const ABOUT: &str = "Adds your free backpack slots to the raw materials (iron, cobalt, silicon, titanium, magnesium, aluminium, \
-iridium, super alloy, zeolite, sulfur, osmium, uranim, obsidian, selenium, phosphorus, dolomite, bauxite, uraninite, ice), \
+iridium, super alloy, zeolite, sulfur, osmium, uranium, obsidian, selenium, phosphorus, dolomite, bauxite, uraninite, ice), \
 shared equally. The game has no stack size: every item takes one backpack slot, so the free slots are the real limit. \
 Seeds, food, fuses, tokens, key cards and chips are left alone.";
 
@@ -61,7 +61,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         ui.horizontal_wrapped(|ui| {
             for k in ["Mode", "When you die", "Start location"] {
                 if let Some(v) = cx.text(&format!("/Settings/{k}")) {
-                    fact(ui, k, &v, ACCENT);
+                    fact(ui, k, &super::words(&v), ACCENT);
                 }
             }
         });

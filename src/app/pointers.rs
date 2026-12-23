@@ -105,7 +105,6 @@ mod tests {
 
     #[test]
     fn pointers_card_fits_in_every_language() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         let mut problems = vec![];
         for lang in ["en", "de", "es", "fr", "pt-BR", "ja", "zh-CN"] {
             crate::i18n::set(Some(lang));

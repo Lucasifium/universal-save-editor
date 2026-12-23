@@ -4,6 +4,7 @@
 
 - Star Wars Jedi: Fallen Order and Survivor: tick skills, abilities and cosmetics, or unlock them all. Survivor saves open their game screen again, with perks too.
 - Wasteland 3: learn any skill or perk, items listed by name, and a tab to add weapons, armor, mods, ammo and supplies.
+- The program is about a quarter smaller on disk, and files it has no screen for open faster.
 - Star Wars: Knights of the Old Republic I and II: feats and Force powers for every party member, and items by name.
 - World War Z: max every class and weapon, set prestige, and unlock outfits, charms and rewards.
 - Wreckfest: open cars5.ccrs to paint each car, or all of them at once.
@@ -31,7 +32,6 @@
 - Master of Magic, Might and Magic: World of Xeen, Sid Meier's Colonization, SimCity 2000, Imperialism II, Escape Velocity Nova and Star Wars: TIE Fighter: new screens.
 - Suikoden I & II HD Remaster: changes to characters, gear and bags can be saved again instead of being refused.
 - OpenXcom: bases can be renamed and soldiers moved from one base to another.
-- Depth Hunter 2: the profile's checksum is written again after a change.
 - Hammerwatch: new screen for each player's class, money, lives, health, mana and potion, the difficulty and the modifiers.
 - Jagged Alliance: new screen for money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in.
 - The Elder Scrolls Adventures: Redguard: new screen for gold, potions and other supplies, and which items Cyrus carries.
@@ -124,6 +124,9 @@
 - Farming Simulator 22 and 25: the economic difficulty shows and changes correctly.
 - Drakensang: talents are named in English.
 - Numbers in summaries follow the chosen language (1.234 in German, 1 234 in Russian), and more labels are translated.
+- Tables now fit the window, scroll with their headings in view, and leave out rows and gaps with nothing in them. Very large numbers show in full instead of as 3.1838e+006.
+- Item codes read as words in more games (Potion Craft, Minecraft mods, Grim Dawn, No Man's Sky). Monster Hunter Wilds no longer lists empty decoration slots, and NieR's item lists scroll in their own box.
+- Phasmophobia: one row of tabs instead of two.
 - Painkiller, Weird West, Lionheart, Dark Sector and Forgive Me Father: new screens.
 - Might and Magic VI and VIII, Little Big Adventure 2, The Sinking City, Terminator: Resistance, Gun and Tony Hawk's American Wasteland: new screens.
 - AMID EVIL, Sacred 2: Fallen Angel and Space Siege: new screens.

@@ -24,7 +24,7 @@ pub fn looks(d: &[u8]) -> bool {
     let d = d.strip_prefix(BOM).unwrap_or(d);
     let head = &d[..d.len().min(600)];
     d.starts_with(b"<ArrayOfKeyValueOfanyTypeanyType")
-        && (head.windows(29).any(|w| w == b"System.Collections.Hashtable\"") || head.windows(26).any(|w| w == b"<KeyValueOfanyTypeanyType>"))
+        && (crate::fmt::find_bytes(head, b"System.Collections.Hashtable\"").is_some() || crate::fmt::find_bytes(head, b"<KeyValueOfanyTypeanyType>").is_some())
 }
 
 fn unescape(s: &str) -> String {
