@@ -58876,3 +58876,83 @@ Lip balance
 = Equilibrio en lip
 Manuals
 = Manuales
+
+# F.E.A.R.
+
+A slot such as Slot01.sav from the game's folder in Public Documents. Extraction Point and Perseus Mandate open too.
+= Una ranura como Slot01.sav, de la carpeta del juego en Documentos públicos. También abre Extraction Point y Perseus Mandate.
+Game screen: health, slow motion, medkits and ammo
+= Pantalla del juego: salud, cámara lenta, botiquines y munición
+Semi-automatic rifle
+= Rifle semiautomático
+Advanced rifle
+= Rifle avanzado
+Penetrator
+= Lanzaclavos
+Repeating cannon
+= Cañón de repetición
+Particle weapon
+= Arma de partículas
+Laser carbine
+= Carabina láser
+Lightning gun
+= Cañón de rayos
+Proximity mines
+= Minas de proximidad
+Remote bombs
+= Bombas a distancia
+Turrets
+= Torretas
+Slow motion
+= Cámara lenta
+
+# Arcanum: Of Steamworks and Magick Obscura
+
+A slot's .tfaf file, such as Slot0001.tfaf, from modules/Arcanum/Save in the game folder. Leave the .tfai file next to it.
+= El archivo .tfaf de una ranura, como Slot0001.tfaf, de modules/Arcanum/Save en la carpeta del juego. Deja el archivo .tfai a su lado.
+Game screen: gold, experience, attributes and skills
+= Pantalla del juego: oro, experiencia, atributos y habilidades
+Beauty
+= Belleza
+Backstab
+= Puñalada por la espalda
+Pick pocket
+= Robar carteras
+Prowling
+= Merodeo
+Spot trap
+= Detectar trampas
+Apprentice
+= Aprendiz
+Expert
+= Experto
+Master
+= Maestro
+Conveyance
+= Traslación
+Divination
+= Adivinación
+Meta
+= Meta
+Morph
+= Metamorfosis
+Black necromancy
+= Nigromancia negra
+White necromancy
+= Nigromancia blanca
+Phantasm
+= Fantasmas
+Temporal
+= Temporal
+Herbology
+= Herbología
+Chemistry
+= Química
+Electric
+= Electricidad
+Gunsmithy
+= Armería
+Therapeutics
+= Terapéutica
+Fate points
+= Puntos de destino

@@ -58859,3 +58859,83 @@ Lip balance
 = 台缘平衡
 Manuals
 = 平衡滑行
+
+# F.E.A.R.
+
+A slot such as Slot01.sav from the game's folder in Public Documents. Extraction Point and Perseus Mandate open too.
+= 公用文档中游戏文件夹里的 Slot01.sav 等存档。Extraction Point 和 Perseus Mandate 的存档也能打开。
+Game screen: health, slow motion, medkits and ammo
+= 游戏界面：生命值、慢动作、医疗包和弹药
+Semi-automatic rifle
+= 半自动步枪
+Advanced rifle
+= 先进步枪
+Penetrator
+= 穿钉枪
+Repeating cannon
+= 连发炮
+Particle weapon
+= 粒子武器
+Laser carbine
+= 激光卡宾枪
+Lightning gun
+= 闪电枪
+Proximity mines
+= 感应地雷
+Remote bombs
+= 遥控炸弹
+Turrets
+= 炮塔
+Slow motion
+= 慢动作
+
+# Arcanum: Of Steamworks and Magick Obscura
+
+A slot's .tfaf file, such as Slot0001.tfaf, from modules/Arcanum/Save in the game folder. Leave the .tfai file next to it.
+= 游戏文件夹 modules/Arcanum/Save 中某个存档的 .tfaf 文件，例如 Slot0001.tfaf。旁边的 .tfai 文件请保留。
+Game screen: gold, experience, attributes and skills
+= 游戏界面：金币、经验、属性和技能
+Beauty
+= 美貌
+Backstab
+= 背刺
+Pick pocket
+= 扒窃
+Prowling
+= 潜行
+Spot trap
+= 发现陷阱
+Apprentice
+= 学徒
+Expert
+= 专家
+Master
+= 大师
+Conveyance
+= 传送
+Divination
+= 预言
+Meta
+= 元魔法
+Morph
+= 变形
+Black necromancy
+= 黑死灵术
+White necromancy
+= 白死灵术
+Phantasm
+= 幻象
+Temporal
+= 时间
+Herbology
+= 草药学
+Chemistry
+= 化学
+Electric
+= 电学
+Gunsmithy
+= 枪械制造
+Therapeutics
+= 治疗学
+Fate points
+= 命运点数

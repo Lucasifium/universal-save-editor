@@ -58863,3 +58863,83 @@ Lip balance
 = Баланс на липе
 Manuals
 = Мэнуалы
+
+# F.E.A.R.
+
+A slot such as Slot01.sav from the game's folder in Public Documents. Extraction Point and Perseus Mandate open too.
+= Слот, например Slot01.sav, из папки игры в общих документах. Extraction Point и Perseus Mandate тоже открываются.
+Game screen: health, slow motion, medkits and ammo
+= Экран игры: здоровье, замедление времени, аптечки и боеприпасы
+Semi-automatic rifle
+= Полуавтоматическая винтовка
+Advanced rifle
+= Усовершенствованная винтовка
+Penetrator
+= Гвоздемёт
+Repeating cannon
+= Скорострельная пушка
+Particle weapon
+= Пучковое оружие
+Laser carbine
+= Лазерный карабин
+Lightning gun
+= Молниемёт
+Proximity mines
+= Мины с датчиком движения
+Remote bombs
+= Дистанционные бомбы
+Turrets
+= Турели
+Slow motion
+= Замедление времени
+
+# Arcanum: Of Steamworks and Magick Obscura
+
+A slot's .tfaf file, such as Slot0001.tfaf, from modules/Arcanum/Save in the game folder. Leave the .tfai file next to it.
+= Файл .tfaf слота, например Slot0001.tfaf, из modules/Arcanum/Save в папке игры. Файл .tfai рядом с ним не трогайте.
+Game screen: gold, experience, attributes and skills
+= Экран игры: золото, опыт, характеристики и навыки
+Beauty
+= Красота
+Backstab
+= Удар в спину
+Pick pocket
+= Карманная кража
+Prowling
+= Скрытность
+Spot trap
+= Обнаружение ловушек
+Apprentice
+= Ученик
+Expert
+= Эксперт
+Master
+= Мастер
+Conveyance
+= Перемещение
+Divination
+= Прорицание
+Meta
+= Мета
+Morph
+= Превращение
+Black necromancy
+= Чёрная некромантия
+White necromancy
+= Белая некромантия
+Phantasm
+= Иллюзии
+Temporal
+= Время
+Herbology
+= Травничество
+Chemistry
+= Химия
+Electric
+= Электричество
+Gunsmithy
+= Оружейное дело
+Therapeutics
+= Терапия
+Fate points
+= Очки судьбы

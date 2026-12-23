@@ -58879,3 +58879,83 @@ Lip balance
 = Lip-Balance
 Manuals
 = Manuals
+
+# F.E.A.R.
+
+A slot such as Slot01.sav from the game's folder in Public Documents. Extraction Point and Perseus Mandate open too.
+= Ein Speicherplatz wie Slot01.sav aus dem Spielordner in den öffentlichen Dokumenten. Extraction Point und Perseus Mandate gehen auch.
+Game screen: health, slow motion, medkits and ammo
+= Spielansicht: Gesundheit, Zeitlupe, Medikits und Munition
+Semi-automatic rifle
+= Halbautomatisches Gewehr
+Advanced rifle
+= Hightech-Gewehr
+Penetrator
+= Nagelgewehr
+Repeating cannon
+= Schnellfeuerkanone
+Particle weapon
+= Partikelwaffe
+Laser carbine
+= Laserkarabiner
+Lightning gun
+= Blitzkanone
+Proximity mines
+= Annäherungsminen
+Remote bombs
+= Fernzündbomben
+Turrets
+= Geschütztürme
+Slow motion
+= Zeitlupe
+
+# Arcanum: Of Steamworks and Magick Obscura
+
+A slot's .tfaf file, such as Slot0001.tfaf, from modules/Arcanum/Save in the game folder. Leave the .tfai file next to it.
+= Die .tfaf-Datei eines Speicherplatzes wie Slot0001.tfaf aus modules/Arcanum/Save im Spielordner. Die .tfai-Datei daneben liegen lassen.
+Game screen: gold, experience, attributes and skills
+= Spielansicht: Gold, Erfahrung, Attribute und Fertigkeiten
+Beauty
+= Schönheit
+Backstab
+= Hinterhältiger Angriff
+Pick pocket
+= Taschendiebstahl
+Prowling
+= Schleichen
+Spot trap
+= Fallen entdecken
+Apprentice
+= Lehrling
+Expert
+= Experte
+Master
+= Meister
+Conveyance
+= Beförderung
+Divination
+= Weissagung
+Meta
+= Meta
+Morph
+= Verwandlung
+Black necromancy
+= Schwarze Nekromantie
+White necromancy
+= Weiße Nekromantie
+Phantasm
+= Trugbilder
+Temporal
+= Zeit
+Herbology
+= Kräuterkunde
+Chemistry
+= Chemie
+Electric
+= Elektrik
+Gunsmithy
+= Büchsenmacherei
+Therapeutics
+= Heilkunde
+Fate points
+= Schicksalspunkte

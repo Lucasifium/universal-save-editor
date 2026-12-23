@@ -58875,3 +58875,83 @@ Lip balance
 = Kenar dengesi
 Manuals
 = Manual
+
+# F.E.A.R.
+
+A slot such as Slot01.sav from the game's folder in Public Documents. Extraction Point and Perseus Mandate open too.
+= Ortak Belgeler'deki oyun klasöründen Slot01.sav gibi bir yuva. Extraction Point ve Perseus Mandate de açılır.
+Game screen: health, slow motion, medkits and ammo
+= Oyun ekranı: sağlık, ağır çekim, sağlık kitleri ve mühimmat
+Semi-automatic rifle
+= Yarı otomatik tüfek
+Advanced rifle
+= Gelişmiş tüfek
+Penetrator
+= Çivi tabancası
+Repeating cannon
+= Seri top
+Particle weapon
+= Parçacık silahı
+Laser carbine
+= Lazer karabina
+Lightning gun
+= Şimşek silahı
+Proximity mines
+= Yakınlık mayınları
+Remote bombs
+= Uzaktan kumandalı bombalar
+Turrets
+= Taretler
+Slow motion
+= Ağır çekim
+
+# Arcanum: Of Steamworks and Magick Obscura
+
+A slot's .tfaf file, such as Slot0001.tfaf, from modules/Arcanum/Save in the game folder. Leave the .tfai file next to it.
+= Oyun klasöründeki modules/Arcanum/Save içinden Slot0001.tfaf gibi bir yuvanın .tfaf dosyası. Yanındaki .tfai dosyasını yerinde bırakın.
+Game screen: gold, experience, attributes and skills
+= Oyun ekranı: altın, deneyim, nitelikler ve yetenekler
+Beauty
+= Güzellik
+Backstab
+= Arkadan bıçaklama
+Pick pocket
+= Yankesicilik
+Prowling
+= Sinsi yürüme
+Spot trap
+= Tuzak fark etme
+Apprentice
+= Çırak
+Expert
+= Uzman
+Master
+= Usta
+Conveyance
+= Taşıma
+Divination
+= Kehanet
+Meta
+= Meta
+Morph
+= Dönüşüm
+Black necromancy
+= Kara nekromansi
+White necromancy
+= Ak nekromansi
+Phantasm
+= Yanılsama
+Temporal
+= Zaman
+Herbology
+= Bitki bilimi
+Chemistry
+= Kimya
+Electric
+= Elektrik
+Gunsmithy
+= Silah yapımı
+Therapeutics
+= Tedavi bilimi
+Fate points
+= Kader puanları

@@ -58873,3 +58873,83 @@ Lip balance
 = リップバランス
 Manuals
 = マニュアル
+
+# F.E.A.R.
+
+A slot such as Slot01.sav from the game's folder in Public Documents. Extraction Point and Perseus Mandate open too.
+= パブリックのドキュメントにあるゲームフォルダーの Slot01.sav などのスロット。Extraction Point と Perseus Mandate も開けます。
+Game screen: health, slow motion, medkits and ammo
+= ゲーム画面: 体力、スローモーション、医療キット、弾薬
+Semi-automatic rifle
+= セミオートライフル
+Advanced rifle
+= アドバンストライフル
+Penetrator
+= ペネトレーター
+Repeating cannon
+= 連射砲
+Particle weapon
+= 粒子兵器
+Laser carbine
+= レーザーカービン
+Lightning gun
+= ライトニングガン
+Proximity mines
+= 近接地雷
+Remote bombs
+= リモート爆弾
+Turrets
+= タレット
+Slow motion
+= スローモーション
+
+# Arcanum: Of Steamworks and Magick Obscura
+
+A slot's .tfaf file, such as Slot0001.tfaf, from modules/Arcanum/Save in the game folder. Leave the .tfai file next to it.
+= ゲームフォルダーの modules/Arcanum/Save にある Slot0001.tfaf などの .tfaf ファイル。隣の .tfai ファイルはそのまま残してください。
+Game screen: gold, experience, attributes and skills
+= ゲーム画面: ゴールド、経験値、能力値、スキル
+Beauty
+= 美しさ
+Backstab
+= バックスタブ
+Pick pocket
+= スリ
+Prowling
+= 忍び歩き
+Spot trap
+= 罠の発見
+Apprentice
+= 見習い
+Expert
+= 熟練
+Master
+= 達人
+Conveyance
+= 移送
+Divination
+= 占術
+Meta
+= メタ
+Morph
+= 変化
+Black necromancy
+= 黒の死霊術
+White necromancy
+= 白の死霊術
+Phantasm
+= 幻影
+Temporal
+= 時間
+Herbology
+= 薬草学
+Chemistry
+= 化学
+Electric
+= 電気
+Gunsmithy
+= 銃器製造
+Therapeutics
+= 治療学
+Fate points
+= 運命ポイント

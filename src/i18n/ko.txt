@@ -58869,3 +58869,83 @@ Lip balance
 = 립 균형
 Manuals
 = 매뉴얼
+
+# F.E.A.R.
+
+A slot such as Slot01.sav from the game's folder in Public Documents. Extraction Point and Perseus Mandate open too.
+= 공용 문서의 게임 폴더에 있는 Slot01.sav 같은 슬롯 파일. Extraction Point와 Perseus Mandate도 열립니다.
+Game screen: health, slow motion, medkits and ammo
+= 게임 화면: 체력, 슬로 모션, 구급상자, 탄약
+Semi-automatic rifle
+= 반자동 소총
+Advanced rifle
+= 고급 소총
+Penetrator
+= 못총
+Repeating cannon
+= 연발포
+Particle weapon
+= 입자 무기
+Laser carbine
+= 레이저 카빈
+Lightning gun
+= 번개총
+Proximity mines
+= 근접 지뢰
+Remote bombs
+= 원격 폭탄
+Turrets
+= 포탑
+Slow motion
+= 슬로 모션
+
+# Arcanum: Of Steamworks and Magick Obscura
+
+A slot's .tfaf file, such as Slot0001.tfaf, from modules/Arcanum/Save in the game folder. Leave the .tfai file next to it.
+= 게임 폴더의 modules/Arcanum/Save에 있는 Slot0001.tfaf 같은 .tfaf 파일. 옆에 있는 .tfai 파일은 그대로 두세요.
+Game screen: gold, experience, attributes and skills
+= 게임 화면: 골드, 경험치, 능력치, 기술
+Beauty
+= 아름다움
+Backstab
+= 뒤치기
+Pick pocket
+= 소매치기
+Prowling
+= 잠행
+Spot trap
+= 함정 발견
+Apprentice
+= 견습
+Expert
+= 전문가
+Master
+= 대가
+Conveyance
+= 이동술
+Divination
+= 점술
+Meta
+= 메타
+Morph
+= 변형
+Black necromancy
+= 흑 강령술
+White necromancy
+= 백 강령술
+Phantasm
+= 환영
+Temporal
+= 시간
+Herbology
+= 약초학
+Chemistry
+= 화학
+Electric
+= 전기
+Gunsmithy
+= 총기 제작
+Therapeutics
+= 치료학
+Fate points
+= 운명 점수

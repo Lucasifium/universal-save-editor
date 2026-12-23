@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Arcanum: new screen for gold, experience, attributes, skills, magick and technology.
+- F.E.A.R., Extraction Point and Perseus Mandate: new screen for health, armor, slow motion, medkits and ammo.
 - Tony Hawk's Pro Skater 2 (PC): new screen for every pro's cash and stats.
 - Duke Nukem Forever: new screen for ego and ammo.
 - Resident Evil 4 (2007): new screen for pesetas, health and ammo in every slot.
