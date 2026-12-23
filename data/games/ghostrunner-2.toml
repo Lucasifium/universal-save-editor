@@ -20,4 +20,25 @@ rows = [
 title = "Levels"
 path = "/NormalModeData/LevelMainData"
 name = ["/MainTag/TagName"]
+names = [
+    ["Level.Name.00_01", "00-01"],
+    ["Level.Name.00_02", "00-02"],
+    ["Level.Name.01_01", "01-01"],
+    ["Level.Name.01_02", "01-02"],
+    ["Level.Name.01_03", "01-03"],
+    ["Level.Name.01_04", "01-04"],
+    ["Level.Name.02_01", "02-01"],
+    ["Level.Name.02_02", "02-02"],
+    ["Level.Name.02_03", "02-03"],
+    ["Level.Name.02_04", "02-04"],
+    ["Level.Name.02_05", "02-05"],
+    ["Level.Name.02_06", "02-06"],
+    ["Level.Name.02_07", "02-07"],
+    ["Level.Name.03_01", "03-01"],
+    ["Level.Name.03_02", "03-02"],
+    ["Level.Name.03_03", "03-03"],
+    ["Level.Name.03_04", "03-04"],
+    ["Level.Name.03_05", "03-05"],
+    ["Level.Name.HUB", "Hub"],
+]
 cols = [["Least deaths", "/LeastDeaths"], ["Best time", "/BestTime"], ["Last deaths", "/LastDeaths"], ["Last time", "/LastTime"]]

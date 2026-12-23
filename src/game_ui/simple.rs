@@ -34,7 +34,7 @@ pub mod families;
 mod defs;
 #[cfg(test)]
 mod new_game_tests;
-mod new_specs;
+pub mod new_specs;
 mod owned;
 pub(crate) mod sts2_ids;
 mod hardpc_specs;
@@ -157,12 +157,14 @@ pub struct Spec {
 
 /// Its packed saves (1.5 and later) read as the same tree as its JSON ones, so one spec has both.
 const COTL: &str = "Cult of the Lamb";
+/// Kept as JSON by some versions and packed by others, with the same names in both.
+const OUTER_WILDS: &str = "Outer Wilds";
 
 impl Spec {
     pub(crate) fn matches(&self, kind: &str, root: &Value) -> bool {
         let kind_ok = match self.kind {
             Some(k) => kind == k,
-            None => kind == "JSON" || (kind == crate::fmt::cotl::KIND && self.name == COTL),
+            None => kind == "JSON" || (kind == crate::fmt::cotl::KIND && self.name == COTL) || (kind == ".NET BinaryFormatter (GameSave)" && self.name == OUTER_WILDS),
         };
         kind_ok && self.markers.iter().all(|m| root.pointer(&resolve(root, m)).is_some())
     }
@@ -794,6 +796,19 @@ fn equip_all_skills(ui: &Ui, cx: &mut GameCtx, t_path: &str, rows: &[(String, St
     }
 }
 
+/// Sonic Mania's button for a gold medallion in every Blue Spheres stage.
+fn gold_medallions(ui: &Ui, cx: &mut GameCtx, t_path: &str, keys: &[String]) {
+    let gold = crate::fmt::sonic_mania::MEDALLIONS[2];
+    let missing: Vec<String> =
+        keys.iter().map(|key| format!("{t_path}/{key}/Medallion")).filter(|p| cx.get(p).and_then(Value::as_str) != Some(gold)).collect();
+    let tip = tr("Gives every Blue Spheres stage a gold medallion.");
+    if super::quick_action(ui, tr("Gold in every stage"), tip, !missing.is_empty(), tr("Every stage already has gold.")) {
+        for p in missing {
+            cx.set(&p, Value::from(gold));
+        }
+    }
+}
+
 /// Attack on Titan 2's "Unlock all soldiers" button: opens camaraderie for every soldier still
 /// locked (the "?" cards in the game's list). It greys out once all are unlocked.
 fn unlock_all_soldiers(ui: &Ui, cx: &mut GameCtx, t_path: &str, keys: &[String]) {
@@ -1272,6 +1287,15 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     if lists_first && t.path == "/Skills" {
                         equip_all_skills(ui, cx, t_path, &rows.iter().map(|(_, k, n)| (k.clone(), n.clone())).collect::<Vec<_>>());
                     }
+                    if t.path == "/Medallions" {
+                        gold_medallions(ui, cx, t_path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
+                    }
+                    if s.name == "X4: Foundations" {
+                        super::x4::max_skills(ui, cx, t_path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
+                    }
+                    if t.title == "Car upgrades" || t.title == "My Cars upgrades" {
+                        super::nfsmw::max_upgrades(ui, cx, t.title, t_path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
+                    }
                     if lists_first && t.path == "/Camaraderie unlock" {
                         unlock_all_soldiers(ui, cx, t_path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
                     }
@@ -1283,9 +1307,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     }
                     let q = filter(ui, &format!("t{i}/{ti}"), n);
                     // A table wider than the window scrolls sideways; a solid bar (only when it overflows) shows that more is there.
-                    ui.style_mut().spacing.scroll = egui::style::ScrollStyle::solid();
-                    // The handle in the text colour: the button colour is too close to the track.
-                    ui.style_mut().spacing.scroll.foreground_color = true;
+                    ui.style_mut().spacing.scroll = crate::widgets::solid_bar();
                     // Small numbers get −/+ and big ones don't. A column with both gets none, so its
                     // boxes line up, and neither do its sisters with the same limit (six skills up to 20,000).
                     let kinds: Vec<(bool, Option<String>)> = t
@@ -1469,6 +1491,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
         "WorldBox - God Simulator" => super::worldbox::show(ui, cx),
         "World War Z (and Aftermath)" | "World War Z weapons" => super::wwz::show(ui, cx),
         "Star Wars Jedi: Fallen Order / Survivor" => super::jedi::show(ui, cx),
+        "theHunter: Call of the Wild" => super::cotw::show(ui, cx),
+        "Rain World" => super::rain_world::show(ui, cx),
+        "Necesse" => super::necesse::show(ui, cx),
         "Wreckfest garage" => super::wreckfest::show(ui, cx),
         "Medieval Dynasty" | "Medieval Dynasty (co-op versions)" => super::medieval_dynasty::show(ui, cx),
         "Single Player Tarkov (SPT)" => super::tarkov::show(ui, cx),
@@ -1539,8 +1564,32 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.name == into_the_breach_ids::PROFILE {
         super::into_the_breach::profile(ui, cx);
     }
+    if s.name == "Death Must Die" {
+        super::death_must_die::show(ui, cx);
+    }
+    if s.name == "Heroes of Might and Magic III" {
+        super::heroes3::show(ui, cx);
+    }
     if s.name == "Hellpoint" {
         super::hellpoint::show(ui, cx);
+    }
+    if s.name == "LEGO Star Wars: The Complete Saga" {
+        super::lego_tcs::show(ui, cx);
+    }
+    if s.name == "Dragon Ball Xenoverse 2" {
+        super::xenoverse2::show(ui, cx);
+    }
+    if s.name == "My Summer Car" {
+        super::my_summer_car::show(ui, cx);
+    }
+    if s.name == "Warhammer 40,000: Rogue Trader" {
+        super::rogue_trader::show(ui, cx);
+    }
+    if s.name.starts_with("Kingdom Rush") {
+        super::kingdom_rush::show(ui, cx);
+    }
+    if s.name == OUTER_WILDS {
+        super::outer_wilds::show(ui, cx);
     }
     if s.name == "TUNIC" {
         super::tunic::show(ui, cx);
@@ -1730,6 +1779,7 @@ pub(crate) mod tests {
         assert_eq!(short_item_name("R.O.B."), "R.O.B.");
         assert_eq!(short_item_name("Battle Scene / Final Boss"), "Battle Scene / Final Boss");
         assert_eq!(short_item_name("/Game/x/BP_Item.BP_Item_C"), "Item");
+        assert_eq!(short_item_name("Quest.Main.LostKey"), "Lost Key");
     }
 
     #[test]
@@ -2469,7 +2519,9 @@ fn short_item_name(name: &str) -> String {
         return letters.next().map_or_else(|| name.to_string(), |c| c.to_uppercase().chain(letters).collect());
     }
     let last = name.rsplit('/').next().unwrap_or(name);
-    let last = last.split('.').next().unwrap_or(last);
+    // A tag of several parts ends in what it names: "Quest.Main.LostKey". A class path repeats itself after its one dot.
+    let tag = !name.contains('/') && name.matches('.').count() > 1;
+    let last = if tag { last.rsplit('.').next() } else { last.split('.').next() }.unwrap_or(last);
     if last.is_empty() { name.to_string() } else { in_words(last) }
 }
 

@@ -1,0 +1,19 @@
+name = "DuckTales: Remastered"
+tab = "Scrooge"
+accent = [230, 180, 50]
+kind = "DuckTales: Remastered save"
+markers = ["/Scrooge/Money"]
+subtitle = '''save0.sav from %APPDATA%\Wayforward Technologies\DuckTales, one file per slot. Money. Close the game first.'''
+tiles = [
+    ["Money", "/Scrooge/Money"],
+    ["Time played", "/Scrooge/Time played"],
+]
+
+[[sections]]
+title = "Scrooge"
+rows = [
+    ["Money", "/Scrooge/Money"],
+    ["Money earned", "/Scrooge/Money earned"],
+    ["Money spent", "/Scrooge/Money spent"],
+    ["Levels completed", "/Scrooge/Levels completed"],
+]

@@ -4,7 +4,10 @@
 //!
 //! Slot layout (facts from the public MIT-licensed save format notes of the Sonic Mania
 //! save editor by jcfieldsdev): state 0x58, character 0x5C, stage 0x60, lives 0x64, score
-//! (u32) 0x68, Chaos Emeralds bit field 0x70, continues 0x74, next special stage 0x7C.
+//! (u32) 0x68, Chaos Emeralds bit field 0x70, continues 0x74, next special stage 0x7C, options
+//! bit field 0x84.
+//! Extras: one byte for each Blue Spheres stage at 0x56 (1 silver, 2 gold) and the totals the
+//! game keeps of them, gold at 0x11C and silver or better at 0x120.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -23,10 +26,25 @@ const STAGES: [&str; 13] = [
     "Mirage Saloon", "Oil Ocean", "Lava Reef", "Metallic Madness", "Titanic Monarch", "Egg Reverie (cleared)",
 ];
 
-/// 64 KiB with the unused blocks empty and every slot's header bytes and values in range.
+const ABILITIES: [(&str, u64); 3] = [("Drop Dash", 0), ("Super Peel Out", 5), ("Insta-Shield", 6)];
+const EMERALDS: [&str; 7] = ["Green emerald", "Yellow emerald", "Purple emerald", "Pink emerald", "Gray emerald", "Blue emerald", "Red emerald"];
+const MEDALS: usize = 0x2400 + 0x56;
+pub const MEDALLIONS: [&str; 3] = ["No medallion", "Silver", "Gold"];
+
+/// The game's own totals of the medallions.
+fn total(d: &mut Vec<u8>, touched: &[usize]) {
+    if touched.iter().any(|a| (MEDALS..MEDALS + 32).contains(a)) {
+        let at_least = |n: u8| d[MEDALS..MEDALS + 32].iter().filter(|&&m| m >= n).count() as u8;
+        let (gold, silver) = (at_least(2), at_least(1));
+        d[0x2400 + 0x11C] = gold;
+        d[0x2400 + 0x120] = silver;
+    }
+}
+
+/// 64 KiB with the unused end empty and every slot's header bytes and values in range.
 pub fn looks(d: &[u8]) -> bool {
     d.len() == SIZE
-        && d[0x2000..0x2400].iter().all(|&b| b == 0)
+        && d[MEDALS..MEDALS + 32].iter().all(|&m| m <= 2)
         && d[0x3400..].iter().all(|&b| b == 0)
         && SLOTS.iter().all(|&(_, o)| d[o..o + 0x58].iter().all(|&b| b == 0) && d[o + 0x58] <= 2 && d[o + 0x60] <= 12 && d[o + 0x64] <= 99 && d[o + 0x5C] <= 6)
         && SLOTS.iter().any(|&(_, o)| d[o + 0x58] != 0)
@@ -43,9 +61,21 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.named(&[name, "Zone"], o + 0x60, Kind::U8, &STAGES);
         b.ranged(&[name, "Lives"], o + 0x64, Kind::U8, 0, 99);
         b.ranged(&[name, "Score"], o + 0x68, Kind::U32, 0, 9_999_999);
-        b.ranged(&[name, "Chaos Emeralds (127 = all seven)"], o + 0x70, Kind::U8, 0, 127);
+        for (i, e) in EMERALDS.iter().enumerate() {
+            b.tick(&[name, e], o + 0x70, Kind::U8, i as u32);
+        }
         b.ranged(&[name, "Continues"], o + 0x74, Kind::U8, 0, 99);
-        b.ranged(&[name, "Next special stage"], o + 0x7C, Kind::U8, 0, 6);
+        // Stored from 0; the game's stages are counted from 1.
+        b.bits(&[name, "Next special stage"], o + 0x7C, Kind::U8, 0, 8, 1, 1, 7);
+        if name.starts_with("Mania") {
+            b.tick(&[name, "Debug Mode"], o + 0x84, Kind::U8, 0);
+            b.tick(&[name, "& Knuckles"], o + 0x84, Kind::U8, 1);
+            b.tick(&[name, "No time limit"], o + 0x84, Kind::U8, 5);
+            b.pick_bits(&[name, "Sonic's ability"], o + 0x84, Kind::U8, 2, 3, &ABILITIES.map(|(n, v)| (n.to_string(), v)));
+        }
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. The Chaos Emerald number is a bit field: Green 1, Yellow 2, Purple 4, Pink 8, Grey 16, Blue 32, Red 64 (127 = all). Play times and the extras are not shown.")))
+    for i in 0..32 {
+        b.named(&["Medallions", &format!("Stage {:02}", i + 1), "Medallion"], MEDALS + i, Kind::U8, &MEDALLIONS);
+    }
+    Ok(b.finish(KIND, Checksum::Touched(total)).with_note(crate::i18n::tx("Close the game first. Play times are not shown.")))
 }

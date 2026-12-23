@@ -115,7 +115,7 @@ pub enum Layer {
     /// Plain names and values in a small layout of their own (see `fmt::forms`).
     Form(&'static fmt::forms::Form),
     /// JSON with every character XORed with 0x81 (The Messenger).
-    CharXor { tail: Vec<u8> },
+    CharXor { key: u32, tail: Vec<u8> },
     /// JSON text followed by NUL bytes (SnowRunner's `CompleteSave.cfg` ends in one).
     NulPadded(usize),
     /// UTF-16 text (converted to UTF-8 for editing), with or without a byte-order mark.
@@ -208,7 +208,8 @@ pub enum Layer {
     /// Dark Souls: Prepare to Die Edition character slot, shown in the Remastered layout.
     Ptde,
     /// Clicker Heroes (Steam): a fixed text key, then the JSON raw-deflated and written as base64.
-    ClickerHeroes,
+    /// The save's text is zlib when true (current versions), bare deflate when false.
+    ClickerHeroes(bool),
     /// Final Fantasy XVI: a PNG whose `faTh` chunk is an archive of XORed zlib streams that use
     /// a dictionary from the game; `entry` is the save being edited.
     Ff16 { png: Arc<Vec<u8>>, entry: usize, name: String },
@@ -288,6 +289,8 @@ pub enum Layer {
     Ds1(Arc<fmt::ds1::Wrap>),
     /// Control (Remedy): two u32 versions, then a CRC-32 of the rest.
     RemedyCrc { head: [u8; 8] },
+    /// Prince of Persia: The Lost Crown: a head, then a name and a JSON text in gzip.
+    LostCrown(fmt::lost_crown::Wrap),
     /// Yakuza (Dragon Engine): XORed JSON and a check of it at the end.
     Rgg(fmt::rgg::Wrap),
     /// BioShock Remastered: zlib blocks unpacked in place, packed back into the same space.
@@ -555,7 +558,7 @@ impl Layer {
             Layer::Ddda => "Dragon's Dogma: Dark Arisen packing (header and checksum written again)".into(),
             Layer::Header { label, .. } => (*label).into(),
             Layer::Ptde => "Dark Souls: Prepare to Die Edition slot".into(),
-            Layer::ClickerHeroes => "Clicker Heroes save (base64, deflate)".into(),
+            Layer::ClickerHeroes(_) => "Clicker Heroes save (base64, deflate)".into(),
             Layer::SizedZlib => "zlib with a size header".into(),
             Layer::SaveZlib => "SAVE header with zlib".into(),
             Layer::Prey(_) => "Prey save (RC4, zlib chunks, MD5 written again)".into(),
@@ -613,6 +616,7 @@ impl Layer {
             Layer::MetroPlayer { .. } => "Metro level save (LZ4)".into(),
             Layer::Rgmh { blocks, .. } => format!("BioShock Remastered save ({} zlib blocks)", blocks.len()),
             Layer::RemedyCrc { .. } => "Control save (CRC-32)".into(),
+            Layer::LostCrown(_) => "Prince of Persia: The Lost Crown save (gzip)".into(),
             Layer::Ffxv { .. } => "Final Fantasy XV save encryption".into(),
             Layer::Ao { kai } => if kai.is_some() { "Zero or Ao no Kiseki KAI save encryption (AES)".into() } else { "Trails from Zero or to Azure save (zstd)".into() },
             Layer::Forspoken { .. } => "Forspoken save encryption (AES, MD5)".into(),
@@ -1057,6 +1061,8 @@ fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
         // the game's `aerC` file. (Read from any data of a fitting size, it took other games'
         // saves for it.)
         Some(Layer::Dqb2 { .. }) => fmt::dqb2::parse(&data).ok(),
+        Some(Layer::Framed(fmt::framed::Frame::Plague(_))) => fmt::plague::parse(&data).ok(),
+        Some(_) if layers.iter().any(|l| matches!(l, Layer::ZipEntry { name, .. } if name == "save.json")) && layers.iter().any(|l| matches!(l, Layer::Framed(fmt::framed::Frame::Constance))) => fmt::constance::parse(&data),
         // Europa Universalis IV and Crusader Kings II keep the date and the player beside
         // the game state, in the archive's `meta` entry.
         Some(Layer::ZipEntry { archive, name }) if name == "gamestate" && (data.starts_with(b"EU4txt") || fmt::pdxbin::looks(&data)) => {
@@ -1461,7 +1467,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Form(form) => fmt::forms::pack(form, &data)?,
         Layer::ContentWarning => fmt::content_warning::pack(&data)?,
         Layer::Framed(f) => fmt::framed::pack(f, &data)?,
-        Layer::CharXor { tail } => fmt::charxor::pack(&data, tail)?,
+        Layer::CharXor { key, tail } => fmt::charxor::pack(&data, *key, tail)?,
         Layer::JsonByPath { ends_with_newline } => json_by_path_close(&data, *ends_with_newline)?,
         Layer::Base64Values { crlf } => base64_values_close(&data, *crlf)?,
         Layer::NulPadded(n) => [data, vec![0u8; *n]].concat(),
@@ -1577,9 +1583,13 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         }
         Layer::Xor(k) => data.iter().map(|b| b ^ k).collect(),
         Layer::Ptde => fmt::fromsoft::ptde_unpad(&data)?,
-        Layer::ClickerHeroes => {
-            let zipped = compress(flate2::write::DeflateEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?;
-            let mut out = CLICKER_KEY.as_bytes().to_vec();
+        Layer::ClickerHeroes(zlib) => {
+            let zipped = if *zlib {
+                compress(ZlibEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?
+            } else {
+                compress(flate2::write::DeflateEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?
+            };
+            let mut out = CLICKER_KEYS[usize::from(*zlib)].as_bytes().to_vec();
             out.extend(STANDARD.encode(zipped).into_bytes());
             out
         }
@@ -1692,6 +1702,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Bioshock { chunks } => fmt::bioshock::pack(chunks, &data)?,
         Layer::Ue3Pkg(l) => fmt::ue3pkg::pack(l, &data)?,
         Layer::Rgg(w) => fmt::rgg::encrypt(w, &data),
+        Layer::LostCrown(w) => fmt::lost_crown::pack(w, &data)?,
         Layer::RemedyCrc { head } => {
             let mut h = flate2::Crc::new();
             h.update(&data);
@@ -2160,11 +2171,11 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if let Some(padded) = fmt::fromsoft::ptde_pad(data) {
         return Some((Layer::Ptde, padded));
     }
-    if let Some(body) = data.strip_prefix(CLICKER_KEY.as_bytes()) {
-        if let Ok(zipped) = STANDARD.decode(body.trim_ascii()) {
-            if let Ok(plain) = inflate_raw(&zipped) {
-                return Some((Layer::ClickerHeroes, plain));
-            }
+    for (zlib, key) in [(false, CLICKER_KEYS[0]), (true, CLICKER_KEYS[1])] {
+        let zipped = data.strip_prefix(key.as_bytes()).and_then(|body| STANDARD.decode(body.trim_ascii()).ok());
+        // A zlib stream is a 2-byte header, bare deflate, and a 4-byte checksum.
+        if let Some(plain) = zipped.and_then(|z| inflate_raw(if zlib { z.get(2..z.len().checked_sub(4)?)? } else { &z }).ok()) {
+            return Some((Layer::ClickerHeroes(zlib), plain));
         }
     }
     if let Some((head, key, label, plain)) = peel_header(data) {
@@ -2273,9 +2284,11 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         return Some((Layer::Astroneer, body));
     }
     // These two use the same chunks but have readers of their own.
-    if data.len() > 400 && (ctx.opts.ext.eq_ignore_ascii_case("sav") || ctx.opts.ext.eq_ignore_ascii_case("save") || ctx.opts.ext.eq_ignore_ascii_case("aesave")) && !fmt::midnight_suns::looks(data) && !fmt::forgive_me_father::looks(data) {
-        if let Some((info, body)) = fmt::uepack::sat_open(data) {
-            ctx.hint = if fmt::amid_evil::looks(&body) {
+    // The Xbox app gives its files no extension.
+    let known_ext = ["sav", "save", "aesave"].iter().any(|e| ctx.opts.ext.eq_ignore_ascii_case(e));
+    if data.len() > 400 && (known_ext || data.starts_with(&fmt::uepack::SAT_TAG)) && !fmt::midnight_suns::looks(data) && !fmt::forgive_me_father::looks(data) {
+        if let Some((info, body)) = fmt::uepack::sat_open(data).filter(|(_, body)| known_ext || fmt::avowed::looks(body)) {
+            ctx.hint = if fmt::amid_evil::looks(&body) || fmt::avowed::looks(&body) {
                 None
             } else if info.r2 {
                 Some(tx("Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.").into())
@@ -2317,8 +2330,8 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if data.starts_with(BOM) {
         return Some((Layer::Utf8Bom, data[BOM.len()..].to_vec()));
     }
-    if let Some((json, tail)) = fmt::charxor::open(data) {
-        return Some((Layer::CharXor { tail }, json));
+    if let Some((json, key, tail)) = fmt::charxor::open(data) {
+        return Some((Layer::CharXor { key, tail }, json));
     }
     if let Some((around, json)) = fmt::olden_era::open(data) {
         return Some((Layer::OldenEra { around }, json));
@@ -2768,6 +2781,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         if h.sum().to_le_bytes() == data[8..12] {
             return Some((Layer::RemedyCrc { head: data[..8].try_into().unwrap() }, data[12..].to_vec()));
         }
+    }
+    if let Some((w, p)) = fmt::lost_crown::unpack(data) {
+        return Some((Layer::LostCrown(w), p));
     }
     if let Some((w, p)) = fmt::rgg::decrypt(data) {
         return Some((Layer::Rgg(w), p));
@@ -3518,7 +3534,8 @@ const KNOWN_XOR_KEYS: &[(&str, &str)] = &[
     ("CloverPit", "H\x06\\\x11\x06C\x01`\x18UB\x18\x19\x1a\x00JZ\x1a\x00QVFNG\x0c\x1b\x01"),
 ];
 
-const CLICKER_KEY: &str = "7e8bb5a89f2842ac4af01b3b7e228592";
+/// What Clicker Heroes writes before the text: for bare deflate, and for zlib.
+const CLICKER_KEYS: [&str; 2] = ["7e8bb5a89f2842ac4af01b3b7e228592", "7a990d405d2c6fb93aa8fbb0ec1a3b23"];
 
 /// Enter the Gungeon: the text the game itself uses as the key (without its last line feed).
 const GUNGEON_KEY: &str = "Putting in a super basic encryption pass so our saves are a little harder to edit than just opening a text or hex editor.  Need a secret key or some such... so here's some nonsense.";
@@ -3543,6 +3560,13 @@ fn peel_header(data: &[u8]) -> Option<(Vec<u8>, &'static str, &'static str, Vec<
             && std::str::from_utf8(&quoted).is_ok_and(|t| parse_json(t.trim()).is_some())
         {
             return Some((data[..at].to_vec(), GUNGEON_KEY, EXIT_GUNGEON, quoted));
+        }
+    }
+    // Gods Will Fall puts the version of its data in one byte before the .NET part.
+    if let Some((_, net)) = data.split_first().filter(|(_, net)| fmt::nrbf::looks(net)) {
+        let has = |name: &[u8]| net[..net.len().min(800)].windows(name.len()).any(|w| w == name);
+        if has(b"\x09GameState") && has(b"HagsVisited") {
+            return Some((data[..1].to_vec(), "", "Gods Will Fall save", net.to_vec()));
         }
     }
     None
@@ -5525,5 +5549,17 @@ mod second_look_tests {
     fn a_picture_is_named_as_one() {
         let d = decode(&[b"\x89PNG\r\n\x1a\n", &data(50)[..]].concat());
         assert!(d.hint.is_some_and(|h| h.contains("PNG")));
+    }
+
+    #[test]
+    fn clicker_heroes_saves_keep_their_packing() {
+        let json = br#"{"heroSouls":"12","rubies":3}"#;
+        for zlib in [false, true] {
+            let raw = wrap(&Layer::ClickerHeroes(zlib), json.to_vec()).unwrap();
+            assert!(raw.starts_with(CLICKER_KEYS[usize::from(zlib)].as_bytes()));
+            let d = decode(&raw);
+            assert!(matches!((&d.layers[..], &d.content), ([Layer::ClickerHeroes(z)], Content::Json { .. }) if *z == zlib));
+            assert_eq!(encode(&d.layers, &d.content).unwrap(), raw);
+        }
     }
 }

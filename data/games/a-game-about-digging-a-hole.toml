@@ -1,0 +1,30 @@
+name = "A Game About Digging A Hole"
+tab = "Garden"
+accent = [130, 90, 50]
+kind = "Unreal Engine save (VoxelComplexController_SaveExample_C)"
+markers = ["/SF_Money", "/SF_LVL_Drill"]
+subtitle = '''MainSave.sav from %LOCALAPPDATA%\DiggingGame\Saved\SaveGames. Money, dynamite, lamps, battery, health and the levels of drill, jetpack, battery and inventory. Close the game first.'''
+tiles = [
+    ["Money", "/SF_Money"],
+    ["Dynamite", "/SF_DynamiteAmount"],
+    ["Lamps", "/SF_LampAmount"],
+]
+
+[[sections]]
+title = "Garden"
+rows = [
+    ["Money", "/SF_Money"],
+    ["Dynamite", "/SF_DynamiteAmount"],
+    ["Lamps", "/SF_LampAmount"],
+    ["Battery charge", "/SF_CurBatteryLevel"],
+    ["Health", "/SF_CurHealthLevel"],
+]
+
+[[sections]]
+title = "Upgrades"
+rows = [
+    ["Inventory", "/SF_LVL_Inv"],
+    ["Drill", "/SF_LVL_Drill"],
+    ["Battery", "/SF_LVL_Battery"],
+    ["Jetpack", "/SF_LVL_Jetpack"],
+]

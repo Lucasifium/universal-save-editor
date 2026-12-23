@@ -725,7 +725,7 @@ fn power_upgrades(ui: &mut Ui, cx: &mut GameCtx, base: &str, id: &str) {
     }
     ui.push_id(id, |ui| {
         panel(ui, "Power upgrades", |ui| {
-            egui::ScrollArea::horizontal().id_salt("table").show(ui, |ui| {
+            egui::ScrollArea::horizontal().id_salt("table").show_wide(ui, |ui| {
                 egui::Grid::new("upgrades").striped(true).spacing([16.0, 4.0]).show(ui, |ui| {
                     ui.strong(tr("Power"));
                     for n in 4..=6 {
@@ -1068,7 +1068,7 @@ fn xcom2_details(ui: &mut Ui, cx: &mut GameCtx, soldiers: &[String], chimera: bo
         if let Some(Value::Array(tree)) = cx.get(&format!("{b}/Abilities")).cloned() {
             ui.add_space(4.0);
             ui.strong(tr("Abilities"));
-            egui::ScrollArea::horizontal().id_salt("xcom2_tree_s").show(ui, |ui| egui::Grid::new("xcom2_tree").striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+            egui::ScrollArea::horizontal().id_salt("xcom2_tree_s").show_wide(ui, |ui| egui::Grid::new("xcom2_tree").striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
                 for (r, rank) in tree.iter().enumerate() {
                     // Tree row 0 is what a Squaddie learns.
                     // Row names as other screens' grids have them; the boxes greyed out are what says read-only.
@@ -1103,7 +1103,7 @@ fn xcom2_details(ui: &mut Ui, cx: &mut GameCtx, soldiers: &[String], chimera: bo
         if let Some(Value::Array(gear)) = cx.get(&format!("{b}/Equipment")).cloned() {
             ui.add_space(4.0);
             ui.strong(tr("Equipment"));
-            egui::ScrollArea::horizontal().id_salt("xcom2_gear_s").show(ui, |ui| egui::Grid::new("xcom2_gear").striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+            egui::ScrollArea::horizontal().id_salt("xcom2_gear_s").show_wide(ui, |ui| egui::Grid::new("xcom2_gear").striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
                 for g in &gear {
                     ui.label(xcom2_slot(g["Slot"].as_str().unwrap_or_default()));
                     ui.label(template_words(g["Item"].as_str().unwrap_or_default())); // i18n-ok: a name from the save
@@ -1159,7 +1159,7 @@ pub fn civ5(ui: &mut Ui, cx: &mut GameCtx) {
     });
     if !civs.is_empty() {
         panel(ui, "Civilizations", |ui| {
-            egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("civ5_scroll").show_locked(ui, |ui| {
+            egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("civ5_scroll").show_wide(ui, |ui| {
                 egui::Grid::new("civ5_grid").num_columns(if gold { 3 } else { 2 }).striped(true).spacing([14.0, 6.0]).show(ui, |ui| {
                     ui.strong(tr("Civilization"));
                     ui.strong(tr("Played by"));
@@ -1241,7 +1241,7 @@ pub fn civ6(ui: &mut Ui, cx: &mut GameCtx) {
     });
     panel(ui, "Civilizations", |ui| {
         // Wider than a phone: the table scrolls sideways instead of pushing the panel off the screen.
-        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("civ6_scroll").show_locked(ui, |ui| {
+        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("civ6_scroll").show_wide(ui, |ui| {
             let gold = civs.iter().any(|c| cx.get(&format!("{c}/Gold")).is_some());
             egui::Grid::new("civ6_grid").num_columns(if gold { 7 } else { 6 }).striped(true).spacing([14.0, 6.0]).show(ui, |ui| {
                 for h in ["Civilization", "Leader", "Player", "Played by", "Their turn", "Alive", "Gold"] {
@@ -1336,7 +1336,7 @@ pub fn civ7(ui: &mut Ui, cx: &mut GameCtx) {
         fact(ui, "Human players", &humans.to_string(), accent);
     });
     panel(ui, "Civilizations", |ui| {
-        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("civ7_scroll").show_locked(ui, |ui| {
+        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("civ7_scroll").show_wide(ui, |ui| {
             egui::Grid::new("civ7_grid").num_columns(6).striped(true).spacing([14.0, 6.0]).show(ui, |ui| {
                 for h in ["Civilization", "Leader", "Played by", "Alive", "Gold", "Influence"] {
                     ui.strong(crate::i18n::tr_any(h));
@@ -1847,7 +1847,7 @@ pub fn ff7_remake(ui: &mut Ui, cx: &mut GameCtx) {
         }
     });
     panel(ui, "Party", |ui| {
-        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ff7r_scroll").show_locked(ui, |ui| {
+        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ff7r_scroll").show_wide(ui, |ui| {
         egui::Grid::new("ff7r_party").num_columns(7).striped(true).spacing([12.0, 4.0]).show(ui, |ui| {
             for h in ["", "Level", "HP", "Max HP", "MP", "Max MP", "Experience"] {
                 ui.strong(crate::i18n::tr_any(h));
@@ -2147,7 +2147,7 @@ pub fn ff9(ui: &mut Ui, cx: &mut GameCtx) {
     };
     const COLS: [&str; 10] = ["Level", "Experience", "HP", "Max HP", "MP", "Max MP", "Strength", "Magic", "Spirit", "Speed"];
     panel(ui, "Party", |ui| {
-        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ff9_scroll").show_locked(ui, |ui| {
+        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ff9_scroll").show_wide(ui, |ui| {
             egui::Grid::new(("ff9_party", t)).num_columns(COLS.len() + 1).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
                 ui.label("");
                 for h in COLS {
@@ -2239,6 +2239,9 @@ pub fn dying_light2(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Traversal and Combat are the two skill trees; their points fill the bar to the next level. Inhibitors raise health and stamina."));
         });
     }
+    for list in ["Weapons", "Crafting parts", "Items", "Stash weapons", "Stash"] {
+        dying_light_items(ui, cx, list);
+    }
     let skills: Vec<(String, String)> = match cx.get("/SkillInstance") {
         Some(Value::Object(m)) => m.keys().map(|k| (words(k), format!("{}/SkillLevel", join("/SkillInstance", k)))).collect(),
         _ => vec![],
@@ -2248,7 +2251,7 @@ pub fn dying_light2(ui: &mut Ui, cx: &mut GameCtx) {
             let q = filter_box(ui, "dl2_sk", tr("e.g. dash"));
             let rows: Vec<(String, String)> = skills.into_iter().filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q)).collect();
             egui::ScrollArea::vertical().show_list(ui, "dl2_sk_s", 320.0, |ui| value_rows(ui, cx, "dl2_skills", &rows));
-            ui.weak(tr("1 means learned. Everything else in the save (items, map, quests) is in the Values tab."));
+            ui.weak(tr("1 means learned."));
         });
     }
 }
@@ -2280,7 +2283,7 @@ pub fn dying_light(ui: &mut Ui, cx: &mut GameCtx) {
     });
 }
 
-/// One list of a Dying Light save: each item's count, and the condition of weapons that wear out.
+/// One list of a Dying Light or Dying Light 2 save: each item's count, and the condition of weapons that wear out.
 fn dying_light_items(ui: &mut Ui, cx: &mut GameCtx, title: &'static str) {
     let base = format!("/{title}");
     let mut names = keys_of(cx, &base);
@@ -2289,6 +2292,9 @@ fn dying_light_items(ui: &mut Ui, cx: &mut GameCtx, title: &'static str) {
     }
     names.sort_by(|a, b| super::simple::natural_cmp(a, b));
     panel(ui, title, |ui| {
+        if title == "Crafting parts" {
+            super::crafting::button(super::Game::DyingLight2, ui, cx);
+        }
         let q = super::simple::filter(ui, &base, names.len());
         names.retain(|n| q.is_empty() || n.to_lowercase().contains(&q));
         egui::ScrollArea::vertical().show_list(ui, ("dying_light", title), 420.0, |ui| {
@@ -2303,7 +2309,7 @@ fn dying_light_items(ui: &mut Ui, cx: &mut GameCtx, title: &'static str) {
                     for (part, tip) in [("Condition", tr("Condition")), ("Rounds loaded", tr("Rounds loaded")), ("Count", "")] {
                         let p = join(&p, part);
                         if cx.get(&p).is_some() {
-                            cx.row_fixed_as_is(ui, &names[i], &p, 200.0, 80.0);
+                            cx.row_fixed_as_is(ui, &names[i], &p, if part == "Count" { 200.0 } else { 260.0 }, 80.0);
                             ui.weak(tip); // i18n-ok: translated in the list above
                             break;
                         }
@@ -2741,7 +2747,7 @@ fn p5s_personas(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
     }
     panel(ui, "Level and skills", |ui| {
         let skills = skill_widths(ui, cx, held.iter().map(|(_, p)| p.as_str()));
-        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("p5s_personas_s").show_locked(ui, |ui| {
+        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("p5s_personas_s").show_wide(ui, |ui| {
             egui::Grid::new("p5s_personas").striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
                 ui.strong(tr("Persona"));
                 ui.strong(tr("Level"));
@@ -2815,7 +2821,7 @@ pub fn ffx2(ui: &mut Ui, cx: &mut GameCtx) {
     // Saves of the American PlayStation 2 release keep no level.
     let cols: Vec<&str> = COLS.into_iter().filter(|k| cx.get(&format!("/Party/Yuna/{k}")).is_some()).collect();
     panel(ui, "Party", |ui| {
-        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ffx2_scroll").show_locked(ui, |ui| {
+        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ffx2_scroll").show_wide(ui, |ui| {
             egui::Grid::new("ffx2_party").num_columns(cols.len() + 1).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
                 ui.label("");
                 for h in &cols {
@@ -3018,7 +3024,7 @@ fn persona_empty(cx: &GameCtx, base: &str) -> bool {
 /// record at `base` belongs to as well (`base` itself, or what holds its `/Persona`).
 fn persona_numbers(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(String, String)], hp: bool) {
     const STATS: [&str; 7] = ["Level", "Experience", "Strength", "Magic", "Endurance", "Agility", "Luck"];
-    egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt((id, "s")).show_locked(ui, |ui| {
+    egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt((id, "s")).show_wide(ui, |ui| {
         egui::Grid::new(id).striped(true).spacing([16.0, 4.0]).show(ui, |ui| {
             ui.label("");
             if hp {
@@ -3069,7 +3075,7 @@ fn persona_names(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(String, Strin
         let paths: Vec<String> = rows.iter().map(|(_, p)| join(p, k)).collect();
         cx.choice_width(ui, paths.iter().map(String::as_str)).unwrap_or(0.0).max(150.0)
     });
-    egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt((id, "s")).show_locked(ui, |ui| {
+    egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt((id, "s")).show_wide(ui, |ui| {
         egui::Grid::new(id).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
             ui.label("");
             ui.strong(tr("Persona"));
@@ -3158,7 +3164,7 @@ pub fn ffx(ui: &mut Ui, cx: &mut GameCtx) {
                 }
                 for (title, cols) in [(group.to_string(), &COLS[..]), (trf("{0}: without equipment", &[&crate::i18n::tr_any(group)]), &BASE[..]), (trf("{0}: growth", &[&crate::i18n::tr_any(group)]), &GROW[..])] {
                     panel(ui, &title, |ui| {
-                        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt(("ffx_s", &title)).show_locked(ui, |ui| {
+                        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt(("ffx_s", &title)).show_wide(ui, |ui| {
                             egui::Grid::new(("ffx_g", &title)).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
                                 ui.label("");
                                 for h in cols {
@@ -3270,7 +3276,7 @@ fn ffx_gear(ui: &mut Ui, cx: &mut GameCtx) {
             ui.strong(crate::i18n::tr_any(kind));
             let base = format!("/Equipment/{who}/{kind}");
             let pieces = keys_of(cx, &base);
-            egui::ScrollArea::horizontal().id_salt(("ffx_gear_s", kind)).show(ui, |ui| {
+            egui::ScrollArea::horizontal().id_salt(("ffx_gear_s", kind)).show_wide(ui, |ui| {
                 egui::Grid::new(("ffx_gear", who, kind)).num_columns(6).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
                     ui.label("");
                     ui.strong(tr("Slots"));
@@ -3469,7 +3475,7 @@ pub fn yakuza_de(ui: &mut Ui, cx: &mut GameCtx) {
             ("Max MP", "heat/m_max"),
         ];
         panel(ui, "Party", |ui| {
-            egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("yde_party_s").show_locked(ui, |ui| {
+            egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("yde_party_s").show_wide(ui, |ui| {
                 egui::Grid::new("yde_party").striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
                     ui.label("");
                     for (h, _) in COLS {
@@ -3542,7 +3548,7 @@ pub fn ffxv(ui: &mut Ui, cx: &mut GameCtx) {
         };
         let title = if group == "Party" { "Party" } else { "Guests and other characters" };
         panel(ui, title, |ui| {
-            egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt(("ffxv_s", group)).show_locked(ui, |ui| {
+            egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt(("ffxv_s", group)).show_wide(ui, |ui| {
                 egui::Grid::new(("ffxv_g", group)).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
                     ui.label("");
                     for h in COLS {
@@ -3609,7 +3615,7 @@ pub fn death_stranding2(ui: &mut Ui, cx: &mut GameCtx) {
     let stocks: Vec<String> = names.iter().flat_map(|n| crate::fmt::ds2::MATERIALS.map(|m| join(&join("/Facilities", n), m))).collect();
     let width = cx.box_width(ui, stocks.iter().map(String::as_str)).max(72.0);
     panel(ui, "Facility material stocks", |ui| {
-        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ds2_s").show_locked(ui, |ui| {
+        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ds2_s").show_wide(ui, |ui| {
             egui::Grid::new("ds2_g").striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
                 ui.strong(tr("Facility"));
                 ui.strong(tr("Connection"));
@@ -3649,7 +3655,7 @@ pub fn death_stranding1(ui: &mut Ui, cx: &mut GameCtx) {
         return;
     }
     panel(ui, "Facility material stocks", |ui| {
-        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ds1_s").show_locked(ui, |ui| {
+        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ds1_s").show_wide(ui, |ui| {
             egui::Grid::new("ds1_g").striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
                 ui.strong(tr("Facility"));
                 ui.strong(tr("Connection"));

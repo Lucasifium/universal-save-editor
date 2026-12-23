@@ -3,13 +3,15 @@ tab = "Bounty hunter"
 accent = [230, 120, 170]
 kind = "Unreal Engine save (ORSaveGame)"
 markers = ["/SaveData/DictionaryRaw/Inventory.Descriptor.Item.Pesos"]
-subtitle = 'Slot<n>.sav from AppData\Local\Oregon\Saved\SaveGames (Profile.sav holds settings only). Your pesos. Every other inventory count and story flag is in the Tree under SaveData/DictionaryRaw. Close the game first.'
+subtitle = 'Close the game before you save here. The other items and the story flags are in the Tree.'
 tiles = [
     ["Pesos", "/SaveData/DictionaryRaw/Inventory.Descriptor.Item.Pesos"],
+    ["Warp Crystals", "/SaveData/DictionaryRaw/Inventory.Descriptor.Item.WarpCrystal"],
 ]
 
 [[sections]]
 title = "Bounty hunter"
 rows = [
     ["Pesos", "/SaveData/DictionaryRaw/Inventory.Descriptor.Item.Pesos"],
+    ["Warp Crystals", "/SaveData/DictionaryRaw/Inventory.Descriptor.Item.WarpCrystal"],
 ]

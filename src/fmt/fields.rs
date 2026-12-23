@@ -152,6 +152,9 @@ pub enum Checksum {
     /// Like `Custom`, also given the offset of every value that was written (so only the
     /// blocks that changed get a new checksum).
     Touched(fn(&mut Vec<u8>, &[usize])),
+    /// Like `Custom`, also given the file as it was before the changes, for totals that move
+    /// with them.
+    Against(fn(&mut Vec<u8>, &[u8])),
     /// For saves read from an unpacked copy: puts the file's packing back, always (even when
     /// nothing was changed), so the bytes written are the game's own format.
     Repack(fn(&mut Vec<u8>)),
@@ -541,6 +544,7 @@ impl Backend for FieldsBackend {
                 }
                 Checksum::Custom(f) => f(&mut out),
                 Checksum::Touched(f) => f(&mut out, &touched),
+                Checksum::Against(f) => f(&mut out, &self.data),
                 Checksum::Repack(_) => {}
             }
         }
@@ -559,7 +563,12 @@ impl Backend for FieldsBackend {
             // Above 16,777,216 a 32-bit float can't hold every whole number.
             Kind::F32Int => v.as_i64().map_or(v, |n| Value::from(n as f32 as i64)),
             // Money is shown as a decimal number, so `500` and `500.0` are the same amount.
-            Kind::CentsF32 | Kind::CentsI32 | Kind::TenthsI32 | Kind::TenthsU16 | Kind::PercentF32 | Kind::PercentU8 | Kind::PartsI32(_) => v.as_f64().map_or(v, crate::tree::num),
+            Kind::CentsF32 | Kind::CentsI32 | Kind::TenthsI32 | Kind::TenthsU16 | Kind::PercentF32 | Kind::PercentU8 => v.as_f64().map_or(v, crate::tree::num),
+            // An amount in 32nds can't hold every hundredth: show the one that is stored.
+            Kind::PartsI32(one) => v.as_f64().map_or(v, |f| {
+                let one = f64::from(one);
+                crate::tree::num(((f * one).round() / one * 100.0).round() / 100.0)
+            }),
             _ => v,
         }
     }

@@ -1,0 +1,32 @@
+name = "DARQ"
+tab = "Dreams"
+accent = [120, 120, 130]
+kind = ".NET BinaryFormatter (MainGameSaveData+SaveData)"
+markers = ["/isInTheBedroom", "/hasWalkedOnWalls", "/journalFound1"]
+subtitle = '''save.drq from %USERPROFILE%\AppData\LocalLow\Unfold Games\DARQ. Unlocked levels and found journals. Close the game first.'''
+tiles = [
+    ["Current level", "/currentLevel"],
+]
+
+[[sections]]
+title = "Dreams"
+rows = [
+    ["Level 1 unlocked", "/isLevelUnlocked1"],
+    ["Level 2 unlocked", "/isLevelUnlocked2"],
+    ["Level 3 unlocked", "/isLevelUnlocked3"],
+    ["Level 4 unlocked", "/isLevelUnlocked4"],
+    ["Level 5 unlocked", "/isLevelUnlocked5"],
+    ["Level 6 unlocked", "/isLevelUnlocked6"],
+    ["Level 7 unlocked", "/isLevelUnlocked7"],
+]
+
+[[sections]]
+title = "Journals"
+rows = [
+    ["Journal 1 found", "/journalFound1"],
+    ["Journal 2 found", "/journalFound2"],
+    ["Journal 3 found", "/journalFound3"],
+    ["Journal 4 found", "/journalFound4"],
+    ["Journal 5 found", "/journalFound5"],
+    ["Journal 6 found", "/journalFound6"],
+]

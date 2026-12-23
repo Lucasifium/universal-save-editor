@@ -1,0 +1,45 @@
+name = "VOID/BREAKER"
+tab = "Run"
+accent = [200, 60, 110]
+kind = "Unreal Engine save (BP_SaveGame_Lima_C)"
+markers = ["/VoidCoins", "/Voidium"]
+subtitle = '''LimaSaveGame.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Void coins, Voidium, Decryptors, health, ammo and every permanent upgrade. Close the game first.'''
+tiles = [
+    ["Void coins", "/VoidCoins"],
+    ["Voidium", "/Voidium"],
+    ["Decryptors", "/Decryptors"],
+]
+
+[[sections]]
+title = "Run"
+rows = [
+    ["Void coins", "/VoidCoins"],
+    ["Voidium", "/Voidium"],
+    ["Decryptors", "/Decryptors"],
+    ["Health", "/PlayerHealth"],
+    ["Ammo", "/PlayerProjectileAmmo"],
+    ["Biome", "/CurrentBiome"],
+]
+
+[[sections]]
+title = "Upgrades"
+rows = [
+    ["Health modulator", "/UPG_HealthModulator"],
+    ["Med core", "/UPG_MedCore"],
+    ["Munitions augmentor", "/UPG_MunitionsAugmentor"],
+    ["Supply crate module", "/UPG_SupplyCrateModule"],
+    ["Credimax", "/UPG_Credimax"],
+    ["Loot recalibrator", "/UPG_LootRecalibrator"],
+    ["Velociboost", "/UPG_Velociboost"],
+    ["Expanded memory", "/UPG_ExpandedMemory"],
+    ["Corruption cleanse", "/UPG_CorruptionCleanse"],
+    ["Combat med", "/UPG_CombatMed"],
+    ["Scavenger", "/UPG_Scavenger"],
+    ["Blast cache", "/UPG_BlastCache"],
+    ["Stack overflow", "/UPG_StackOverflow"],
+    ["Pyrotechnic", "/UPG_Pyrotechnic"],
+    ["Dynamic refill", "/UPG_DynamicRefill"],
+    ["Expanded holster", "/UPG_ExpandedHolster"],
+    ["Pyromaniac", "/UPG_Pyromaniac"],
+    ["Recycler", "/UPG_Recycler"],
+]

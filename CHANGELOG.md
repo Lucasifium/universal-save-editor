@@ -2,6 +2,41 @@
 
 ## Unreleased
 
+- Spider-Man: Friend or Foe: new screen for tech tokens and the upgrades of six sidekicks.
+- Disney Bolt: new screen for health and power upgrades and the mini-games.
+- Worms Revolution: a new screen for credits and the record of every worm.
+- Anno 1602: a new screen for money, the goods in your cities' warehouses, and peace and trade treaties.
+- Of Orcs and Men: a new screen for favor points and both heroes' experience, attributes and skill points.
+- Gods Will Fall: new screen for vigour, strength and speed of every warrior.
+- Ori and the Will of the Wisps: new screen for Spirit Light, ore, health, energy, difficulty, abilities and shards.
+- Muse Dash: new screen for experience and the pieces of every character and elfin.
+- We Happy Few: new screen for everything you carry and the skills you have learned.
+- Ferocious: new screen for cash, health, armor, materials and ammo.
+- Prince of Persia: The Lost Crown: new screen for Time Crystals, Xerxes Coins, potions, amulet slots and upgrades.
+- theHunter: Call of the Wild: open a reserve's animals, turn any of them into a diamond or a Great One, and clear the hunting pressure.
+- Dying Light 2: weapon condition, crafting parts, items and the stash by name, and Max crafting materials.
+- Necesse: opens characters as well as world player files, lists every item by name and adds new ones.
+- Rain World: passages, echoes, reputation, and everything you can unlock.
+- Teardown: tools you own, mission scores, characters and valuables.
+- Potion Craft: talent points.
+- Gato Roboto: new screen for maximum health and the colour palettes.
+- Ben 10: Power Trip: new screen for alien points and the upgrade level of each alien.
+- Kaze and the Wild Masks: new screen for completed levels, bonus rooms and letters.
+- DuckTales: Remastered: new screen for the money you can spend.
+- Tables too wide for the window show a scroll bar, so no column goes unnoticed.
+- Cronos: The New Dawn: new screen for Energy, crafting resources and every stack of ammo and healing items.
+- Amnesia: Rebirth: new screen for matchbooks, oil, laudanum and everything else you carry.
+- Amnesia: The Bunker: new screen for health, generator fuel and everything in the bag.
+- In Sound Mind: new screen for health, pills and ammo.
+- SILENT HILL f: new screen for Faith, upgrades, weapon durability and items.
+- Rayman Redemption: new screen for Tings, lives and health.
+- Worms Forts: Under Siege: new screen to unlock weapons, missions, maps, hats, flags, gravestones, voices and Fortapedia pages.
+- Worms 3D: new screen to unlock weapons, maps, challenges, game styles, voices and Wormapedia pages.
+- Grand Theft Auto 2: new screen for cash, lives, health, the multiplier and ammo.
+- Agents of Mayhem: new screen for cash, intel, dark matter and tech.
+- Thief (2014): new screen for gold, focus points, arrows, food and poppies.
+- Carnivores 2: new screen for the points that pay for weapons, areas and dinosaurs.
+- Disney Epic Mickey: Rebrushed: new screen for e-tickets, health, paint, thinner, guardians and sketches.
 - Max Payne and Max Payne 2: new screens for weapons, ammo and painkillers.
 - Spore: a new screen for each empire's Sporebucks, the uses left of ship tools and the spice in the hold.
 - Evil Genius: a new screen for money, agency heat and notoriety, henchmen and minions.
@@ -690,6 +725,26 @@
 - PlayStation memory cards from a DexDrive (`.gme`) that were cut after the last save, or whose header is damaged, open too.
 - 3D Dot Game Heroes: new screen for PlayStation 3 saves, with gold, life, magic, potions, tools, every sword and the bestiary.
 - Theatrhythm Final Fantasy: Curtain Call: new screen for 3DS saves, with Rhythmia, every character, items, scrolls and CollectaCards.
+- Outer Wilds: fill the ship log by place, and learn the signals of the signalscope.
+- Kingdom Rush games: the stars on each level. Frontiers, Origins, Alliance and Vengeance also have hero skills, and Alliance and Vengeance a list of upgrades to tick.
+- Darksiders Genesis: creature cores, weapons and gadgets.
+- Wolcen: the level and experience of each skill.
+- Bitburner: the home computer, the stock market and the reputation of each faction.
+- Police Simulator: conduct points, handcuffs, taser cartridges and ammo, with the districts by name.
+- Dead Island: weapon condition and upgrades, loaded rounds, crafting parts and supplies.
+- High on Life: Warp Crystals.
+- Warhammer 40,000: Rogue Trader: characteristics, skills and experience of each companion, colony resources, medikits, grenades and drugs.
+- My Summer Car: fill the fluids, renew worn parts, tune the engine and tighten every bolt.
+- Clicker Heroes: ancients, relics and mercenaries, and current versions' exported saves can be edited.
+- HoloCure: G ranks, stages, weapons, items and outfits.
+- Mon Bazou: every vehicle's fuel, distance and plate, the sugar shack and the bills.
+- Sonic Mania: each Chaos Emerald, Debug Mode and the other options, and the Blue Spheres medallions.
+- LEGO Star Wars: The Complete Saga: minikits, red bricks, True Jedi, characters, extras, bounty hunter missions and bonus levels.
+- Dragon Ball Xenoverse 2: items, capsules, Super Souls, clothes and skills by name.
+- Heroes of Might and Magic III: new skills, spells, artifacts for the backpack, war machines, empty army slots and town garrisons.
+- Need for Speed: Most Wanted (2005): every car's upgrades, Junkman parts, bounty and heat level, and the reward markers.
+- Death Must Die: the bonuses on your gear.
+- X4: Foundations: faction standing, the pilot's inventory and crew skills. Late-game saves open faster.
 - Cryptark: new screen for money, wave, total revenue, kills and deaths.
 - Ghostrunner 2: new screen for data, shards, and the best and last deaths and times of every level.
 - Hell is Other Demons: new screen for gems, kills and equipment load.
@@ -714,6 +769,38 @@
 - Saves exported from cheat cartridges for the Game Boy Advance and GameCube (.sps, .xps, .gsv, .gcs, .sav) and PSP and Vita memory cards for PlayStation games (.vmp) now open and are written back in the same format.
 - Memory cards and save archives with several saves now start on the first one that has a screen.
 - Tekken, Rayman, Dead or Alive 2, Luigi's Mansion, The Wind Waker and Silent Hill: more regions and more kinds of saves open on their screens.
+- Lost Soul Aside: new screen for skill points, health and the count of every consumable you carry.
+- Orcs Must Die! Deathtrap: new screen for skulls, gold skulls and rift points kept for the next mission.
+- Solitairica: new screen for Wildstones, which buy new decks and upgrades.
+- Star Wars: The Force Unleashed II: new screen for Force points and Force Fury of every slot, and the costumes and saber crystals of the slot being played.
+- Tiny Tina's Assault on Dragon Keep: new screen for level, experience, skill points, money, ammo, upgrades, weapon slots and the gear you carry, with gear codes to copy and add.
+- Teenage Mutant Ninja Turtles: Mutants Unleashed: new screen for wisdom, tokens, combat shards, the day and the level of every ally.
+- VOID/BREAKER: new screen for Void coins, Voidium, Decryptors, health, ammo and every permanent upgrade.
+- Chicken Assassin: Reloaded: new screen for souls, level, experience, combat stats and the level of every upgrade.
+- A Game About Digging A Hole: new screen for money, dynamite, lamps, battery, health and the levels of drill, jetpack, battery and inventory.
+- Avowed: new screen for the six attributes, health, essence, the count of every stack in the bag and the quality of weapons and armor.
+- Constance: new screen for glimmer, lightstones, erasers and health.
+- Deadlink: new screen for Electrum, blueprints and the permanent upgrades you bought.
+- Dandara: Trials of Fear Edition: new screen for Pleas of the Salt, health, energy and flasks.
+- FEZ: new screen for keys, cubes, anti-cubes, cube bits, owls, heart cubes, first-person view and 3D glasses.
+- Golden Light: new screen for gold, golden keys, heart containers, golden amber, royal meat, lobotomizers, Halloween tickets, new game plus, kills and deaths.
+- Internet Cafe Simulator 2: new screen for money, tip box, cash registers, café rating, ability points, abilities, needs and coins.
+- Intravenous: new screen for health, saves left, damage, enemy sight, noise and other difficulty settings, and statistics.
+- Minit: new screen for coins, extra hearts, tentacles, runs and new game plus of all three slots, and Mary's mode.
+- Plague Inc: Evolved: new screen for DNA points, cure progress and the extra costs of transmissions, symptoms and abilities.
+- RoadCraft: new screen for company name, money, company experience, recovery coins of every map and statistics.
+- Sundered: Eldritch Edition: new screen for shards, elder fragments and play time of all three slots.
+- Tormented Souls 2: new screen for health, item counts, loaded ammo and statistics.
+- Wildcat Gun Machine: new screen for money, lives, health, armor, ammo, speed and unlocked dash, grenades and special weapons.
+- Trepang2: new screen for armor, ammo, grenades and dual wielding.
+- The Pathless: new screen for crystals, spirit and statistics.
+- A Short Hike: new screen for coins, golden feathers, sticks and shells.
+- RoboCop: Rogue City: new screen for free skill points, all eight skills, OCP batteries, pipe bombs and ammo, in the game and Unfinished Business.
+- Hotel Transylvania 3: Monsters Overboard: new screen for impas, nights played, wolf pups, compass pieces and defeated bosses.
+- Haven Park: new screen for level, experience, skill points, and the energy, fullness and happiness of every visitor.
+- Murder by Numbers: new screen for the score of the case.
+- Dodo Peak: new screen for coins, the highest level unlocked, and the stars and best time of every level.
+- DARQ: new screen for unlocked levels and found journals.
 
 ## 0.9.16
 

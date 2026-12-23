@@ -1390,7 +1390,25 @@ pub(super) const ROGUE_TRADER: Spec = Spec {
         ],
     }],
     lists: &[],
-    tables: &[Table { title: "Reputation", path: "/player/FractionsReputation", name: &["/Key"], cols: &[("Reputation", "/Value")], only: &["!None"], names: &[("ShipVendor", "Ship Vendor")] }],
+    tables: &[
+        Table {
+            title: "Reputation",
+            path: "/player/FractionsReputation",
+            name: &["/Key"],
+            cols: &[("Reputation", "/Value")],
+            only: &["!None"],
+            names: &[("Pirates", "Fellowship of the Void"), ("ShipVendor", "Imperial Navy")],
+        },
+        Table { title: tx("Colony resources"), path: "/player/ColoniesState/ResourcesNotFromColonies", name: &["/Key"], cols: &[("Amount", "/Value")], only: &[], names: crate::fmt::rogue_trader_names::RESOURCES },
+        Table {
+            title: tx("Colonies"),
+            path: "/player/ColoniesState/Colonies",
+            name: &["/Colony/Blueprint"],
+            cols: &[(tx("Contentment (base)"), "/Colony/Contentment/InitialValue"), (tx("Efficiency (base)"), "/Colony/Efficiency/InitialValue"), (tx("Security (base)"), "/Colony/Security/InitialValue")],
+            only: &[],
+            names: crate::fmt::rogue_trader_names::COLONIES,
+        },
+    ],
 };
 
 // ------------------------------------------------------------------ BioShock Infinite
@@ -1587,12 +1605,50 @@ pub(super) const NFSMW: Spec = Spec {
     accent: (210, 160, 30),
     kind: Some(crate::fmt::nfsmw::KIND),
     markers: &["/Profile/Money"],
-    subtitle: "A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save",
-    tiles: &[("Money", "/Profile/Money"), ("Pursuit bounty", "/Profile/Pursuit bounty")],
+    subtitle: tx("A 2005 profile. The PC version also shows the cars, their upgrades and the reward markers."),
+    tiles: &[("Money", "/Profile/Money"), (tx("Total bounty"), "/Profile/Total bounty"), (tx("Bounty of past cars"), "/Profile/Bounty of past cars"), (tx("Blacklist rival"), "/Profile/Blacklist rival")],
     sections: &[],
-    lists: &[],
-    tables: &[],
+    lists: &[
+        List { title: tx("Reward markers"), path: "/Reward markers", shape: Shape::Map, names: &[], max: None },
+        List { title: tx("Offenses of past cars"), path: "/Offenses of past cars", shape: Shape::Map, names: &[], max: None },
+    ],
+    tables: &[
+        Table {
+            title: "Cars",
+            path: "/Cars",
+            name: &["/Car"],
+            only: &[],
+            cols: &[(tx("Bounty"), "/Bounty"), (tx("Heat level"), "/Heat level"), (tx("Police escapes"), "/Escapes"), (tx("Times busted"), "/Busts")],
+            names: &[],
+        },
+        Table { title: tx("Car upgrades"), path: "/Cars", name: &["/Car"], only: &[], cols: NFSMW_UPGRADES, names: &[] },
+        Table { title: tx("Junkman parts"), path: "/Cars", name: &["/Car"], only: &[], cols: NFSMW_JUNKMAN, names: &[] },
+        Table {
+            title: tx("Offenses"),
+            path: "/Cars",
+            name: &["/Car"],
+            only: &[],
+            cols: &[
+                (tx("Speeding"), "/Offenses/Speeding"), (tx("Excessive speeding"), "/Offenses/Excessive speeding"),
+                (tx("Reckless driving"), "/Offenses/Reckless driving"), (tx("Ramming a police vehicle"), "/Offenses/Ramming a police vehicle"),
+                (tx("Hit and run"), "/Offenses/Hit and run"), (tx("Damage to property"), "/Offenses/Damage to property"),
+                (tx("Resisting arrest"), "/Offenses/Resisting arrest"), (tx("Driving off roadway"), "/Offenses/Driving off roadway"),
+            ],
+            names: &[],
+        },
+        Table { title: tx("My Cars upgrades"), path: "/My Cars", name: &["/Car"], only: &[], cols: NFSMW_UPGRADES, names: &[] },
+        Table { title: tx("My Cars Junkman parts"), path: "/My Cars", name: &["/Car"], only: &[], cols: NFSMW_JUNKMAN, names: &[] },
+    ],
 };
+
+const NFSMW_UPGRADES: &[(&str, &str)] = &[
+    (tx("Tires"), "/Upgrades/Tires"), (tx("Brakes"), "/Upgrades/Brakes"), (tx("Suspension"), "/Upgrades/Suspension"), (tx("Transmission"), "/Upgrades/Transmission"),
+    ("Engine", "/Upgrades/Engine"), (tx("Turbo"), "/Upgrades/Turbo"), (tx("Nitrous"), "/Upgrades/Nitrous"),
+];
+const NFSMW_JUNKMAN: &[(&str, &str)] = &[
+    (tx("Tires"), "/Junkman parts/Tires"), (tx("Brakes"), "/Junkman parts/Brakes"), (tx("Suspension"), "/Junkman parts/Suspension"),
+    (tx("Transmission"), "/Junkman parts/Transmission"), ("Engine", "/Junkman parts/Engine"), (tx("Turbo"), "/Junkman parts/Turbo"), (tx("Nitrous"), "/Junkman parts/Nitrous"),
+];
 
 // ------------------------------------------------------------------ Tales of Symphonia
 
@@ -1741,9 +1797,22 @@ pub(super) const BITBURNER: Spec = Spec {
                 ("Intelligence", "/data/PlayerSave/data/exp/intelligence"),
             ],
         },
+        Section {
+            title: tx("Home computer"),
+            rows: &[
+                (tx("RAM (GB)"), "/data/AllServersSave/home/data/maxRam"), (tx("CPU cores"), "/data/AllServersSave/home/data/cpuCores"),
+            ],
+        },
+        Section {
+            title: tx("Stock market"),
+            rows: &[
+                (tx("Stock market account"), "/data/PlayerSave/data/hasWseAccount"), (tx("TIX API access"), "/data/PlayerSave/data/hasTixApiAccess"),
+                (tx("4S market data"), "/data/PlayerSave/data/has4SData"), (tx("4S market data API"), "/data/PlayerSave/data/has4SDataTixApi"),
+            ],
+        },
     ],
     lists: &[],
-    tables: &[],
+    tables: &[Table { title: "Factions", path: "/data/FactionsSave", name: &[], cols: &[("Reputation", "/playerReputation"), (tx("Favor"), "/favor")], only: &[], names: &[] }],
 };
 
 // ------------------------------------------------------------------ Terra Invicta
@@ -1860,7 +1929,7 @@ pub(super) const SONIC_MANIA: Spec = Spec {
     accent: (50, 120, 230),
     kind: Some(crate::fmt::sonic_mania::KIND),
     markers: &["/Mania slot 1/Lives", "/Encore slot 1/Lives"],
-    subtitle: "SaveData.bin: eight Mania Mode and three Encore Mode slots. Emeralds are a bit field (127 = all seven).",
+    subtitle: tx("Eight Mania Mode slots, three Encore Mode slots and the Blue Spheres medallions, from SaveData.bin."),
     tiles: &[],
     sections: &[],
     lists: &[],
@@ -1872,7 +1941,7 @@ pub(super) const SONIC_MANIA: Spec = Spec {
             only: &["Mania slot 1", "Mania slot 2", "Mania slot 3", "Mania slot 4", "Mania slot 5", "Mania slot 6", "Mania slot 7", "Mania slot 8"],
             cols: &[
                 ("State", "/State"), ("Character", "/Character"), ("Zone", "/Zone"), ("Lives", "/Lives"), ("Score", "/Score"),
-                ("Emeralds", "/Chaos Emeralds (127 = all seven)"), ("Continues", "/Continues"), ("Next special stage", "/Next special stage"),
+                ("Continues", "/Continues"), ("Next special stage", "/Next special stage"),
             ],
             names: &[],
         },
@@ -1883,10 +1952,32 @@ pub(super) const SONIC_MANIA: Spec = Spec {
             only: &["Encore slot 1", "Encore slot 2", "Encore slot 3"],
             cols: &[
                 ("State", "/State"), ("Zone", "/Zone"), ("Score", "/Score"),
-                ("Emeralds", "/Chaos Emeralds (127 = all seven)"), ("Continues", "/Continues"), ("Next special stage", "/Next special stage"),
+                ("Continues", "/Continues"), ("Next special stage", "/Next special stage"),
             ],
             names: &[],
         },
+        Table {
+            title: "Chaos Emeralds",
+            path: "",
+            name: &[],
+            only: &["!Medallions"],
+            cols: &[
+                ("Green", "/Green emerald"), ("Yellow", "/Yellow emerald"), ("Purple", "/Purple emerald"), ("Pink", "/Pink emerald"),
+                ("Gray", "/Gray emerald"), ("Blue", "/Blue emerald"), ("Red", "/Red emerald"),
+            ],
+            names: &[],
+        },
+        Table {
+            title: tx("Mania Mode options"),
+            path: "",
+            name: &[],
+            only: &["Mania slot 1", "Mania slot 2", "Mania slot 3", "Mania slot 4", "Mania slot 5", "Mania slot 6", "Mania slot 7", "Mania slot 8"],
+            cols: &[
+                (tx("Sonic's ability"), "/Sonic's ability"), (tx("& Knuckles mode"), "/& Knuckles"), ("Debug Mode", "/Debug Mode"), (tx("No time limit"), "/No time limit"),
+            ],
+            names: &[],
+        },
+        Table { title: tx("Blue Spheres medallions"), path: "/Medallions", name: &[], only: &[], cols: &[(tx("Medallion"), "/Medallion")], names: &[] },
     ],
 };
 

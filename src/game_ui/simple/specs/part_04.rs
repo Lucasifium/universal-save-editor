@@ -1,3 +1,4 @@
+use crate::i18n::tx;
 use super::super::{sts2_ids, List, Max, Section, Shape, Spec, Table};
 
 // ------------------------------------------------------------------ Enter the Gungeon
@@ -121,7 +122,7 @@ pub(super) const CLICKER_HEROES: Spec = Spec {
     accent: (240, 180, 40),
     kind: None,
     markers: &["/heroSouls", "/heroCollection/heroes", "/rubies"],
-    subtitle: "The Steam version's save (a text key, then base64 of raw-deflated JSON; both handled for you). Gold, rubies, hero souls, ancient souls, zones and each hero's and outsider's level. Numbers the game keeps as text (gold, primal souls) are edited as text.",
+    subtitle: "The exported save text (Settings, Save) or the Steam version's save. The game keeps very large numbers such as gold as text, and they are edited that way.",
     tiles: &[("Hero souls", "/heroSouls"), ("Rubies", "/rubies"), ("Ancient souls", "/ancientSouls")],
     sections: &[
         Section {
@@ -160,11 +161,19 @@ pub(super) const CLICKER_HEROES: Spec = Spec {
     ],
     lists: &[],
     tables: &[
-        Table { title: "Heroes", path: "/heroCollection/heroes", name: &[], only: &[], cols: &[("Level", "/level"), ("Epic level", "/epicLevel"), ("Locked", "/locked")], names: &[] },
+        Table { title: "Heroes", path: "/heroCollection/heroes", name: &["/id"], only: &[], cols: &[("Level", "/level"), ("Epic level", "/epicLevel"), ("Locked", "/locked")], names: CLICKER_HEROES_HEROES },
+        Table { title: tx("Ancients"), path: "/ancients/ancients", name: &["/id"], only: &[], cols: &[("Level", "/level"), (tx("Hero souls spent"), "/spentHeroSouls")], names: CLICKER_HEROES_ANCIENTS },
     
-        Table { title: "Outsiders", path: "/outsiders/outsiders", name: &[], only: &[], cols: &[("Level", "/level"), ("Ancient souls spent", "/spentAncientSouls")], names: &[] },
+        Table { title: "Outsiders", path: "/outsiders/outsiders", name: &["/id"], only: &[], cols: &[("Level", "/level"), ("Ancient souls spent", "/spentAncientSouls")], names: CLICKER_HEROES_OUTSIDERS },
+        Table { title: "Relics", path: "/items/items", name: &["/name"], only: &[], cols: &[("Level", "/level")], names: &[] },
+        Table { title: tx("Mercenaries"), path: "/mercenaries/mercenaries", name: &["/name"], only: &[], cols: &[("Level", "/level"), (tx("Extra lives"), "/bonusLives")], names: &[] },
     ],
 };
+
+/// Names by the id the save uses.
+const CLICKER_HEROES_HEROES: &[(&str, &str)] = &[("1", "Cid, the Helpful Adventurer"), ("2", "Treebeast"), ("3", "Ivan, the Drunken Brawler"), ("4", "Brittany, Beach Princess"), ("5", "The Wandering Fisherman"), ("6", "Betty Clicker"), ("7", "The Masked Samurai"), ("8", "Leon"), ("9", "The Great Forest Seer"), ("10", "Alexa, Assassin"), ("11", "Natalia, Ice Apprentice"), ("12", "Mercedes, Duchess of Blades"), ("13", "Bobby, Bounty Hunter"), ("14", "Broyle Lindeoven, Fire Mage"), ("15", "Sir George II, King's Guard"), ("16", "King Midas"), ("17", "Referi Jerator, Ice Wizard"), ("18", "Abaddon"), ("19", "Ma Zhu"), ("20", "Amenhotep"), ("21", "Beastlord"), ("22", "Athena, Goddess of War"), ("23", "Aphrodite, Goddess of Love"), ("24", "Shinatobe, Wind Deity"), ("25", "Grant, The General"), ("26", "Frostleaf"), ("27", "Dread Knight"), ("28", "Atlas"), ("29", "Terra"), ("30", "Phthalo"), ("31", "Orntchya Gladeye, Didensy Banana"), ("32", "Lilin"), ("33", "Cadmia"), ("34", "Alabaster"), ("35", "Astraea"), ("36", "Chiron"), ("37", "Moloch"), ("38", "Bomber Max"), ("39", "Gog"), ("40", "Wepwawet"), ("41", "Tsuchi"), ("42", "Skogur"), ("43", "Moeru"), ("44", "Zilar"), ("45", "Madzi"), ("46", "Xavira"), ("47", "Cadu, Tomb Guardian"), ("48", "Ceus, Tomb Guardian"), ("49", "The Maw"), ("50", "Yachiyl, The Primordial Soul"), ("51", "Ace Scout Rose"), ("52", "Ace Scout Sophia"), ("53", "Ace Scout Blanche"), ("54", "Ace Scout Dorothy")];
+const CLICKER_HEROES_ANCIENTS: &[(&str, &str)] = &[("3", "Solomon"), ("4", "Libertas"), ("5", "Siyalatas"), ("6", "Khrysos"), ("7", "Thusia"), ("8", "Mammon"), ("9", "Mimzee"), ("10", "Pluto"), ("11", "Dogcog"), ("12", "Fortuna"), ("13", "Atman"), ("14", "Dora"), ("15", "Bhaal"), ("16", "Morgulis"), ("17", "Chronos"), ("18", "Bubos"), ("19", "Fragsworth"), ("20", "Vaagur"), ("21", "Kumawakamaru"), ("22", "Chawedo"), ("23", "Hecatoncheir"), ("24", "Berserker"), ("25", "Sniperino"), ("26", "Kleptos"), ("27", "Energon"), ("28", "Argaiv"), ("29", "Juggernaut"), ("30", "Iris"), ("31", "Revolc"), ("32", "Nogardnit")];
+const CLICKER_HEROES_OUTSIDERS: &[(&str, &str)] = &[("1", "Xyliqil"), ("2", "Chor'gorloth"), ("3", "Phandoryss"), ("4", "Borb"), ("5", "Ponyboy"), ("6", "Borb"), ("7", "Rhageist"), ("8", "K'Ariqua"), ("9", "Orphalas"), ("10", "Sen-Akhan")];
 
 // ------------------------------------------------------------------ Risk of Rain 2
 pub(super) const ROR2: Spec = Spec {
@@ -246,7 +255,7 @@ pub(super) const HEROES3: Spec = Spec {
     accent: (196, 156, 62),
     kind: Some(crate::fmt::heroes3::KIND),
     markers: &["/Heroes"],
-    subtitle: "A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+). Each player's resources, and each hero's level, experience, attributes, spell points, movement, army and the skills they already have.",
+    subtitle: "A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+).",
     tiles: &[],
     sections: &[],
     lists: &[],
@@ -271,7 +280,15 @@ pub(super) const HEROES3: Spec = Spec {
             names: &[],
         },
         Table { title: "Armies", path: "/Army", name: &[], only: &[], cols: &[("Creature", "/Creature"), ("Count", "/Count")], names: &[] },
-        Table { title: "Skills", path: "/Skills", name: &[], only: &[], cols: &[("Level", "/Level")], names: &[] },
+        Table { title: tx("Town garrisons"), path: "/Garrison", name: &[], only: &[], cols: &[("Creature", "/Creature"), ("Count", "/Count")], names: &[] },
+        Table {
+            title: tx("War machines and spell books"),
+            path: "/Heroes",
+            name: &[],
+            only: &[],
+            cols: &[(tx("Spell book"), "/Spell book"), ("Ballista", "/Ballista"), (tx("Ammo cart"), "/Ammo cart"), (tx("First aid tent"), "/First aid tent")],
+            names: &[],
+        },
     ],
 };
 

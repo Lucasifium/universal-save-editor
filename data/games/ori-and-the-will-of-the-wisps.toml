@@ -1,0 +1,35 @@
+name = "Ori and the Will of the Wisps"
+tab = "Ori"
+accent = [90, 170, 230]
+kind = "Ori and the Will of the Wisps save"
+markers = ["/Ori/Spirit Light"]
+subtitle = '''saveFile*.uberstate from %LOCALAPPDATA%\Ori and the Will of The Wisps. Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards. Close the game first.'''
+tiles = [
+    ["Spirit Light", "/Ori/Spirit Light"],
+    ["Gorlek Ore", "/Ori/Gorlek Ore"],
+    ["Keystones", "/Ori/Keystones"],
+]
+
+[[sections]]
+title = "Ori"
+rows = [
+    ["Spirit Light", "/Ori/Spirit Light"],
+    ["Gorlek Ore", "/Ori/Gorlek Ore"],
+    ["Keystones", "/Ori/Keystones"],
+    ["Shard slots", "/Ori/Shard slots"],
+    ["Health", "/Ori/Health"],
+    ["Maximum health", "/Ori/Maximum health"],
+    ["Energy", "/Ori/Energy"],
+    ["Maximum energy", "/Ori/Maximum energy"],
+    ["Difficulty", "/Ori/Difficulty"],
+]
+
+[[tables]]
+title = "Shards"
+path = "/Shards"
+cols = [["Owned", "/Owned"], ["Level", "/Level"]]
+
+[[tables]]
+title = "Abilities"
+path = "/Abilities"
+cols = [["Owned", "/Owned"]]

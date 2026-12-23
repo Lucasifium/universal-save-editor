@@ -1,0 +1,44 @@
+name = "RoboCop: Rogue City"
+tab = "Murphy"
+accent = [90, 120, 160]
+kind = "RoboCop: Rogue City save"
+markers = ["/Murphy/Free skill points", "/Skills"]
+subtitle = '''*.sav from %LOCALAPPDATA%\RoboCop\Saved\SaveGames. Free skill points, all eight skills, OCP batteries, pipe bombs and ammo, in the game and Unfinished Business. Close the game first.'''
+tiles = [
+    ["Free skill points", "/Murphy/Free skill points"],
+    ["Level", "/Murphy/Level"],
+    ["Place", "/Murphy/Place"],
+]
+
+[[sections]]
+title = "Murphy"
+rows = [
+    ["Free skill points", "/Murphy/Free skill points"],
+]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Combat", "/Skills/Combat"],
+    ["Armor", "/Skills/Armor"],
+    ["Vitality", "/Skills/Vitality"],
+    ["Engineering", "/Skills/Engineering"],
+    ["Focus", "/Skills/Focus"],
+    ["Scanning", "/Skills/Scanning"],
+    ["Deduction", "/Skills/Deduction"],
+    ["Psychology", "/Skills/Psychology"],
+]
+
+[[sections]]
+title = "Backpack"
+rows = [
+    ["OCP batteries", "/Backpack/OCP batteries"],
+    ["Pipe bombs", "/Backpack/Pipe bombs"],
+    ["Shotgun shells", "/Backpack/Shotgun shells"],
+    ["Rifle rounds", "/Backpack/Rifle rounds"],
+    ["Submachine gun rounds", "/Backpack/Submachine gun rounds"],
+    ["Small-calibre rounds", "/Backpack/Small-calibre rounds"],
+    ["Launcher grenades", "/Backpack/Launcher grenades"],
+    ["Cobra assault cannon rounds", "/Backpack/Cobra assault cannon rounds"],
+    ["Minigun rounds", "/Backpack/Minigun rounds"],
+]

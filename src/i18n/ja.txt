@@ -1,5 +1,797 @@
 # src/app.rs
 
+Ballista
+= バリスタ
+
+Game screen: every player's gold and resources, and every hero's level, experience, attributes, spell points, movement, army, war machines, skills, spells and backpack, and the garrisons of the towns. Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8 or newer
+= ゲーム画面：各プレイヤーの金貨と資源、各英雄のレベル、経験値、能力値、呪文ポイント、移動力、軍隊、戦争機械、スキル、呪文、バックパック、町の守備隊。Shadow of Death、Armageddon's Blade、Horn of the Abyss 1.8以降に対応
+
+Game screen: gold, runs, wins, streaks, play time and the bonuses on worn, carried and stashed gear
+= ゲーム画面：ゴールド、ラン数、勝利数、連勝、プレイ時間、装備中・所持中・保管中の装備のボーナス
+
+Game screen: money, bounty and offenses (PC and PlayStation 2). On PC also every car's bounty, heat level, upgrades and Junkman parts, and the reward markers
+= ゲーム画面：所持金、賞金額、違反（PCとPlayStation 2）。PC版では各車の賞金額、手配レベル、アップグレード、Junkmanパーツ、報酬マーカーも編集できます
+
+Close the game first. Level and experience are separate numbers in the save: change them together. Heroes 'not hired' are the unused pool.
+= 先にゲームを閉じてください。レベルと経験値はセーブ内で別々の数値なので、一緒に変更してください。「not hired」の英雄は未使用のプールです。
+
+A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+).
+= ゲームのGamesフォルダーにある.GM1、.CGM、.GM2のセーブ（Shadow of Death、Armageddon's Blade、Horn of the Abyss 1.8以降）。
+
+Basic skill
+= 初級
+
+Advanced skill
+= 中級
+
+Expert skill
+= 上級
+
+A 2005 profile. The PC version also shows the cars, their upgrades and the reward markers.
+= 2005年版のプロフィール。PC版では車、アップグレード、報酬マーカーも表示されます。
+
+Total bounty
+= 合計懸賞金
+
+Bounty of past cars
+= 手放した車の懸賞金
+
+Blacklist rival
+= ブラックリストのライバル
+
+Reward markers
+= 報酬マーカー
+
+Offenses of past cars
+= 手放した車の違反
+
+Heat level
+= 手配レベル
+
+Police escapes
+= 逃走成功
+
+Car upgrades
+= 車のアップグレード
+
+Junkman parts
+= ジャンクマンパーツ
+
+Offenses
+= 違反
+
+Speeding
+= スピード違反
+
+Excessive speeding
+= 大幅なスピード違反
+
+Reckless driving
+= 危険運転
+
+Ramming a police vehicle
+= 警察車両への体当たり
+
+Hit and run
+= 当て逃げ
+
+Damage to property
+= 器物損壊
+
+Resisting arrest
+= 逮捕への抵抗
+
+Driving off roadway
+= 道路外走行
+
+My Cars upgrades
+= マイカーのアップグレード
+
+My Cars Junkman parts
+= マイカーのジャンクマンパーツ
+
+Nitrous
+= ナイトロ
+
+Town garrisons
+= 町の守備隊
+
+War machines and spell books
+= 戦争機械と呪文書
+
+Spell book
+= 呪文書
+
+Ammo cart
+= 弾薬車
+
+First aid tent
+= 救護テント
+
+Epic
+= エピック
+
+Mythic
+= ミシック
+
+Immortal
+= イモータル
+
+Hands
+= 手
+
+Waist
+= 腰
+
+Ring
+= 指輪
+
+Gear bonuses
+= 装備のボーナス
+
+Unique items aren't listed: the game always gives them the same bonuses.
+= ユニークアイテムは表示されません。ゲームが常に同じボーナスを付けるためです。
+
+Raises every part to the best level the car can have and fits the Junkman's version of it.
+= すべてのパーツをその車の最高レベルにし、ジャンクマン版を取り付けます。
+
+Max upgrades
+= アップグレード最大
+
+Every car already has the best parts.
+= すべての車がすでに最高のパーツを装着しています。
+
+Spells in the book
+= 呪文書の呪文
+
+Learn every spell
+= すべての呪文を覚える
+
+Writes every spell into this hero's spell book.
+= この英雄の呪文書にすべての呪文を書き込みます。
+
+Secondary skills
+= 二次スキル
+
+A hero can have eight secondary skills.
+= 英雄が持てる二次スキルは8つまでです。
+
+Artifacts go into the backpack. Put them on in the game, which then adds their bonuses.
+= アーティファクトはバックパックに入ります。ゲーム内で装備するとボーナスが加わります。
+
+Game screen: Zeni, TP medals, items, capsules, Super Souls and clothes by name, the skills you have learned, and each custom character's level, experience and attributes. Edit offline only
+= ゲーム画面：ゼニー、TPメダル、名前つきのアイテム・カプセル・スーパーソウル・衣装、習得したスキル、各アバターのレベル・経験値・能力値。オフラインでのみ編集してください
+
+Game screen: studs, minikits, red bricks and True Jedi for every chapter, characters, extras, bounty hunter missions and bonus levels
+= ゲーム画面：スタッズ、各チャプターのミニキット・レッドブロック・真のジェダイ、キャラクター、エクストラ、賞金稼ぎミッション、ボーナスレベル
+
+Game screen: credits, faction standing, the pilot's inventory and the skills of the crew
+= ゲーム画面：クレジット、勢力との関係、パイロットの所持品、クルーのスキル
+
+Game screen: all Mania Mode and Encore Mode slots with their Chaos Emeralds, the Mania Mode options and the Blue Spheres medallions
+= ゲーム画面：マニアモードとアンコールモードの全スロットとカオスエメラルド、マニアモードのオプション、Blue Spheresのメダル
+
+Sets all five skills of everyone who works for you to 15, which is five stars in the game.
+= あなたの下で働く全員の5つのスキルを15（ゲームでは星5つ）にします。
+
+Everyone already has five stars in every skill.
+= 全員がすでに全スキル星5つです。
+
+Learn every Super Attack
+= 必殺技をすべて習得
+
+Learn every Ultimate Attack
+= 究極技をすべて習得
+
+Learn every Evasive Skill
+= 回避技をすべて習得
+
+Learn every Awoken Skill
+= 覚醒技をすべて習得
+
+& Knuckles mode
+= & Knucklesモード
+
+A SaveGameN file. The gold brick total follows what you change.
+= SaveGameNファイルです。ゴールドブロックの合計は変更に合わせて変わります。
+
+Awoken Skills
+= 覚醒技
+
+Blue Spheres medallions
+= Blue Spheresのメダル
+
+Boarding
+= 移乗
+
+Bonus levels
+= ボーナスレベル
+
+Bottoms
+= ボトムス
+
+Bounty hunter missions
+= 賞金稼ぎミッション
+
+Buys every extra without its red brick.
+= レッドブロックなしですべてのエクストラを購入します。
+
+Capsules
+= カプセル
+
+Close the game first. Play times are not shown.
+= 先にゲームを終了してください。プレイ時間は表示されません。
+
+Credits, faction standing, the pilot's inventory and the crew. Ships, stations and the rest of the save stay as they are.
+= クレジット、派閥からの評判、パイロットの所持品、クルー。船、ステーション、その他のデータはそのまま残ります。
+
+DBXV2.sav. Items and skills are shared by all your characters. Edit offline only.
+= DBXV2.sav。アイテムとスキルは全キャラクターで共有されます。オフラインでのみ編集してください。
+
+Debug Mode
+= デバッグモード
+
+Eight Mania Mode slots, three Encore Mode slots and the Blue Spheres medallions, from SaveData.bin.
+= SaveData.binのマニアモード8枠、アンコールモード3枠、Blue Spheresのメダル。
+
+Evasive Skills
+= 回避技
+
+Every stage already has gold.
+= すべてのステージがすでにゴールドです。
+
+Extras
+= エクストラ
+
+Gives every Blue Spheres stage a gold medallion.
+= Blue Spheresの全ステージをゴールドメダルにします。
+
+Gives your account every skill in this list.
+= この一覧のスキルをすべてアカウントに追加します。
+
+Gold bricks
+= ゴールドブロック
+
+Gold in every stage
+= 全ステージをゴールドに
+
+Mania Mode options
+= マニアモードのオプション
+
+Max capsules
+= カプセルを最大に
+
+Max crew skills
+= クルーのスキルを最大に
+
+Medallion
+= メダル
+
+Minikits
+= ミニキット
+
+Mix items
+= ミックスアイテム
+
+No time limit
+= 時間制限なし
+
+Red brick
+= レッドブロック
+
+Sets every capsule in the list to 99, the most a stack holds.
+= 一覧のカプセルをすべて、1枠の上限の99にします。
+
+Sets the shards, crystals, mix capsules, badges and devices to 99, the most a stack holds. Food and presents stay as they are.
+= かけら、クリスタル、ミックスカプセル、バッジ、装置を1枠の上限の99にします。食べ物とプレゼントはそのままです。
+
+Sonic's ability
+= ソニックの能力
+
+Story finished
+= ストーリークリア
+
+Super Attacks
+= 必殺技
+
+Super Souls
+= スーパーソウル
+
+Tops
+= トップス
+
+True Jedi
+= 真のジェダイ
+
+Ultimate Attacks
+= 究極技
+
+Unlock every extra
+= すべてのエクストラを解放
+
+Unlocks every character and vehicle for Free Play.
+= フリープレイ用にすべてのキャラクターと乗り物を解放します。
+
+Open a save_n.dat from %LOCALAPPDATA%\\HoloCure. Close the game first.
+= %LOCALAPPDATA%\HoloCure の save_n.dat を開いてください。先にゲームを終了してください。
+
+Game screen: gold, rubies, hero souls, ancient souls, zones reached, multipliers, and the levels of every hero, ancient, outsider, relic and mercenary
+= ゲーム画面: ゴールド、ルビー、ヒーローソウル、古代の魂、到達ゾーン、倍率、ヒーロー・古代神・アウトサイダー・レリック・傭兵のレベル
+
+Game screen: HoloCoins, every upgrade level, each idol's G rank, fandom tears, and the stages, weapons, items and outfits you have unlocked
+= ゲーム画面: HoloCoins、各強化のレベル、アイドルごとのGランク、ファンダムの涙、解放済みのステージ・武器・アイテム・衣装
+
+Game screen: cash, the player's meters, the clock, the sugar shack, bills and fuel (marguerite.txt), and the fuel, distance and plate of every vehicle (braaaap.txt)
+= ゲーム画面: 所持金、プレイヤーのメーター、時刻、シュガーシャック、請求書と燃料（marguerite.txt）、全車両の燃料・走行距離・ナンバー（braaaap.txt）
+
+Game screen: money, needs and bills, the Satsuma's fluids, wear, tuning and bolts, the fuel of the other vehicles, and the keys
+= ゲーム画面: お金、欲求、請求書、Satsumaの油脂類・摩耗・調整・ボルト、ほかの車両の燃料、鍵
+
+Day and time
+= 日付と時刻
+
+Open defaultES2File.txt. Money is in marks. The needs run from 0 (fine) to 100 (passing out).
+= defaultES2File.txt を開いてください。お金の単位はマルッカです。欲求は0（良好）から100（気絶）までです。
+
+Open marguerite.txt from a save's folder for the player, and braaaap.txt beside it for the vehicles. Close the game first.
+= プレイヤーはセーブのフォルダーの marguerite.txt、車両は隣の braaaap.txt を開いてください。先にゲームを終了してください。
+
+The exported save text (Settings, Save) or the Steam version's save. The game keeps very large numbers such as gold as text, and they are edited that way.
+= 書き出したセーブのテキスト（設定 > セーブ）またはSteam版のセーブです。ゴールドなどの巨大な数値はテキストとして保存されており、そのまま編集します。
+
+Drunkenness
+= 酔い
+
+Body weight
+= 体重
+
+Unpaid fines
+= 未払いの罰金
+
+Unpaid electricity bill
+= 未払いの電気代
+
+Unpaid phone bill
+= 未払いの電話代
+
+Lottery jackpot
+= 宝くじの賞金
+
+G rank
+= Gランク
+
+Fandom tears
+= ファンダムの涙
+
+Ancients
+= 古代神
+
+Hero souls spent
+= 使ったヒーローソウル
+
+Extra lives
+= 追加ライフ
+
+Sugar shack
+= シュガーシャック
+
+Water in the tank
+= タンクの水
+
+Water in the evaporator
+= 蒸発器の水
+
+Syrup
+= シロップ
+
+Lids at the canning machine
+= 缶詰機のふた
+
+Logs on the slab
+= 台の上の丸太
+
+Fuel in the generator
+= 発電機の燃料
+
+Fuel in the speedway tank
+= レース場タンクの燃料
+
+Cheese curds at the fryer
+= フライヤーのチーズカード
+
+Compost at the cottage
+= コテージの堆肥
+
+Fertilizer at the cottage
+= コテージの肥料
+
+Fertilizer in the bunker
+= バンカーの肥料
+
+Best drag time
+= ドラッグ最速タイム
+
+Best track time
+= サーキット最速タイム
+
+Best oval time
+= オーバル最速タイム
+
+Derbies won
+= ダービー勝利数
+
+braaaap.txt from a save's folder. Your cash is in marguerite.txt beside it. Close the game first.
+= セーブのフォルダーにある braaaap.txt です。所持金は隣の marguerite.txt にあります。先にゲームを終了してください。
+
+Distance (km)
+= 走行距離 (km)
+
+Plate
+= ナンバープレート
+
+Main car
+= メインカー
+
+Race car
+= レースカー
+
+Aluminium trailer
+= アルミトレーラー
+
+Dolly trailer
+= ドリートレーラー
+
+Wood splitter
+= 薪割り機
+
+Engine oil
+= エンジンオイル
+
+Coolant, stock radiator
+= 冷却水（純正ラジエーター）
+
+Coolant, racing radiator
+= 冷却水（レース用ラジエーター）
+
+Brake fluid, front
+= ブレーキ液（前）
+
+Brake fluid, rear
+= ブレーキ液（後）
+
+Clutch fluid
+= クラッチ液
+
+Alternator
+= オルタネーター
+
+Crankshaft
+= クランクシャフト
+
+Fuel pump
+= 燃料ポンプ
+
+Head gasket
+= ヘッドガスケット
+
+Piston {0}
+= ピストン {0}
+
+Rocker shaft
+= ロッカーシャフト
+
+Starter
+= スターター
+
+Water pump
+= ウォーターポンプ
+
+Tire, front left
+= タイヤ（左前）
+
+Tire, front right
+= タイヤ（右前）
+
+Tire, rear left
+= タイヤ（左後）
+
+Tire, rear right
+= タイヤ（右後）
+
+Spark timing
+= 点火時期
+
+Fan belt tightness
+= ファンベルトの張り
+
+Camshaft gear angle
+= カムギアの角度
+
+Stock carburetor
+= 純正キャブレター
+
+Twin carburetors
+= ツインキャブレター
+
+Racing carburetor {0}
+= レース用キャブレター {0}
+
+Intake valve {0}
+= 吸気バルブ {0}
+
+Exhaust valve {0}
+= 排気バルブ {0}
+
+Wheel alignment, left
+= アライメント（左）
+
+Wheel alignment, right
+= アライメント（右）
+
+Final gear ratio
+= 最終減速比
+
+{0}: distance
+= {0}：走行距離
+
+Fuel and distance
+= 燃料と走行距離
+
+Diesel can
+= 軽油缶
+
+Fluids
+= 油脂類と水
+
+Fill the Satsuma's fluids
+= Satsumaの油脂類と水を満タンに
+
+Fills the fuel, coolant, brake and clutch fluid, and the oil with fresh oil.
+= 燃料、冷却水、ブレーキ液、クラッチ液を満たし、オイルを新品にします。
+
+Dirt in the oil
+= オイルの汚れ
+
+Renew worn parts
+= 摩耗した部品を新品に
+
+Sets the engine parts and the tires on the car back to 100.
+= エンジン部品と装着中のタイヤを100に戻します。
+
+A new part is at 100.
+= 新品は100です。
+
+Tuning
+= チューニング
+
+Tune the engine
+= エンジンを調整
+
+Sets the valves, carburetors, timing, belt and wheel alignment to good values. The gear ratio stays.
+= バルブ、キャブレター、点火時期、ベルト、アライメントを適正値にします。減速比はそのままです。
+
+Tighten every bolt
+= すべてのボルトを締める
+
+Tightens the bolts of every part that is on the car.
+= 車に付いているすべての部品のボルトを締めます。
+
+Loose bolts
+= 緩んだボルト
+
+{0} of {1} tight
+= {1}本中{0}本が締まっています
+
+Rogue Trader
+= ローグトレーダー
+
+Characteristics
+= 特性値
+
+Coercion
+= 威圧
+
+Medicae
+= メディカエ
+
+Movement points
+= 移動ポイント
+
+Fellowship
+= 協調性
+
+Psy rating
+= サイ・レーティング
+
+Weapon skill
+= 近接技能
+
+Ballistic skill
+= 射撃技能
+
+Carouse
+= 酒宴
+
+Lore (Imperium)
+= 知識（帝国）
+
+Lore (Warp)
+= 知識（ワープ）
+
+Lore (Xenos)
+= 知識（ゼノ）
+
+Tech-use
+= 技術利用
+
+Colony resources
+= 植民地の資源
+
+Contentment (base)
+= 満足度（基本値）
+
+Efficiency (base)
+= 効率（基本値）
+
+Security (base)
+= 治安（基本値）
+
+Experience and turns
+= 経験値とターン
+
+Medikits, grenades and drugs
+= メディキット、グレネード、薬物
+
+Base values, before level-ups, talents and gear.
+= レベルアップ、タレント、装備を加える前の基本値です。
+
+What is added here comes on top of the characteristic behind the skill.
+= ここで加えた値は、そのスキルの元になる特性値に上乗せされます。
+
+More experience gives level-ups to pick in the game.
+= 経験値を増やすと、ゲーム内で選べるレベルアップが得られます。
+
+Game screen: scrap, Profit Factor, reputation, colony resources, the characteristics and skills of the party, medikits, grenades and drugs, and the difficulty
+= ゲーム画面: スクラップ、利益係数、評判、植民地の資源、パーティーの特性値とスキル、メディキット、グレネード、薬物、難易度
+
+Close the game before you save here. What you carry and what is in storage are in the same lists.
+= ここで保存する前にゲームを終了してください。所持品と保管品は同じ一覧に表示されます。
+
+Close the game before you save here. The other items and the story flags are in the Tree.
+= ここで保存する前にゲームを終了してください。その他のアイテムとストーリーフラグはツリーにあります。
+
+Warp Crystals
+= ワープクリスタル
+
+Game screen: money, level, health, and the weapons, crafting parts and supplies you carry or keep in storage
+= ゲーム画面: 所持金、レベル、体力、所持または保管している武器、クラフト素材、補給品
+
+Game screen: pesos and Warp Crystals. The other items and the story flags are in the Tree
+= ゲーム画面: ペソとワープクリスタル。その他のアイテムとストーリーフラグはツリーにあります
+
+4S market data
+= 4S 市場データ
+
+4S market data API
+= 4S 市場データ API
+
+A tick reveals everything an entry has to say. Two numbers after a name show how much of it is known.
+= チェックを入れると、その項目の内容がすべて明らかになります。名前の後の 2 つの数字は、判明している数を示します。
+
+Buy every upgrade
+= すべてのアップグレードを購入
+
+CPU cores
+= CPU コア数
+
+Conduct points
+= 素行ポイント
+
+Cores collected
+= 集めたコア
+
+Creature cores
+= クリーチャーコア
+
+Fill the whole ship log
+= 航行記録をすべて埋める
+
+Gives every hero the experience of level 10 and every rank of its skills.
+= すべてのヒーローにレベル 10 の経験値と、スキルの全ランクを与えます。
+
+Handcuffs
+= 手錠
+
+Hero skills
+= ヒーローのスキル
+
+Heroic challenge
+= ヒーローチャレンジ
+
+Home computer
+= ホームコンピューター
+
+Iron challenge
+= アイアンチャレンジ
+
+Learn every signal
+= すべての信号を覚える
+
+Marks every entry of the ship log as found and read.
+= 航行記録のすべての項目を発見済みかつ既読にします。
+
+Master every hero
+= 全ヒーローを極める
+
+RAM (GB)
+= RAM (GB)
+
+Ranks are bought with the points a hero earns by leveling up, so raise the experience as well.
+= ランクはヒーローがレベルアップで得たポイントで購入するものなので、経験値も上げてください。
+
+Rounds in the gun
+= 銃の装弾数
+
+Shift and equipment
+= シフトと装備
+
+Ship log
+= 航行記録
+
+Signals
+= 信号
+
+Spare magazines
+= 予備弾倉
+
+Stock market
+= 株式市場
+
+Stock market account
+= 株式口座
+
+TIX API access
+= TIX API の利用権
+
+Taser cartridges
+= テーザーのカートリッジ
+
+The signalscope then knows every signal and frequency listed here.
+= シグナルスコープが、ここにあるすべての信号と周波数を認識するようになります。
+
+Ticks every upgrade below, also those your stars would not pay for yet.
+= 下のすべてのアップグレードにチェックを入れます。まだスターが足りないものも含みます。
+
+Weapons and gadgets
+= 武器とガジェット
+
+Game screen: gems, the difficulty, upgrades, the consumables, the stars on each level, and each hero's experience and skills
+= ゲーム画面: ジェム、難易度、アップグレード、消耗品、各レベルのスター、各ヒーローの経験値とスキル
+
+Game screen: gems, the difficulty, upgrades, the stars on each level and each hero's experience
+= ゲーム画面: ジェム、難易度、アップグレード、各レベルのスター、各ヒーローの経験値
+
+Game screen: gems, the difficulty, upgrades, the stars on each level, and each hero's experience and skills
+= ゲーム画面: ジェム、難易度、アップグレード、各レベルのスター、各ヒーローの経験値とスキル
+
+Game screen: gems, upgrades, the stars on each level, and each hero's level and skills
+= ゲーム画面: ジェム、アップグレード、各レベルのスター、各ヒーローのレベルとスキル
+
+Game screen: gold, level, experience, attributes, the points to spend and the level of each skill, from a character file
+= ゲーム画面: キャラクターファイルのゴールド、レベル、経験値、能力値、使用可能なポイント、各スキルのレベル
+
+Game screen: money, skills and experience, BitNode, karma, HP, the home computer, the stock market and the factions. Open an exported save (bitburnerSave_*.json)
+= ゲーム画面: 所持金、スキルと経験値、BitNode、カルマ、HP、ホームコンピューター、株式市場、派閥。エクスポートしたセーブ (bitburnerSave_*.json) を開いてください
+
+Game screen: play time, the week, shifts, conduct points, equipment, and each district's experience and duty stars
+= ゲーム画面: プレイ時間、週、シフト、素行ポイント、装備、各地区の経験値と任務の星
+
+Game screen: souls, coins, keys, health potions, creature cores, weapons and gadgets, the horsemen's powers, and the wrath and health shards of Strife and War
+= ゲーム画面: ソウル、コイン、鍵、体力ポーション、クリーチャーコア、武器とガジェット、騎士たちの力、Strife と War の怒りと体力のシャード
+
+Game screen: the ship log, the signals of the signalscope, the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp
+= ゲーム画面: 航行記録、シグナルスコープの信号、ループのカウンター、食べたマシュマロの数、発射コード、Eye of the Universe へのワープ
+
 Against blades
 = 斬撃に対して
 
@@ -971,6 +1763,750 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 
 Search the drives again
 = ドライブを再検索
+
+# data/games, indies 24
+
+*.sav from %LOCALAPPDATA%\\RoboCop\\Saved\\SaveGames. Free skill points, all eight skills, OCP batteries, pipe bombs and ammo, in the game and Unfinished Business. Close the game first.
+= %LOCALAPPDATA%\RoboCop\Saved\SaveGames の *.sav。未使用のスキルポイント、8つのスキルすべて、OCPバッテリー、パイプ爆弾、弾薬（本編とUnfinished Business）。先にゲームを終了してください。
+
+Case
+= 事件
+
+Case score
+= 事件のスコア
+
+Cobra assault cannon rounds
+= コブラ突撃砲の弾
+
+Compass pieces
+= コンパスのかけら
+
+Crates collected
+= 集めた木箱
+
+DODO_SAVE.sav from %LOCALAPPDATA%\\DodoPeak\\Saved\\SaveGames. Coins, the highest level unlocked, and the stars and best time of every level. Close the game first.
+= %LOCALAPPDATA%\DodoPeak\Saved\SaveGames の DODO_SAVE.sav。コイン、解放済みの最高レベル、各レベルの星とベストタイム。先にゲームを終了してください。
+
+
+Deduction
+= 推理
+
+Dodo
+= ドードー
+
+Enemies drowned
+= 溺れさせた敵
+
+Fullness
+= 満腹度
+
+
+Game screen: coins, the highest level unlocked, and the stars and best time of every level
+= ゲーム画面：コイン、解放済みの最高レベル、各レベルの星とベストタイム
+
+Game screen: free skill points, all eight skills, OCP batteries, pipe bombs and ammo, in the game and Unfinished Business
+= ゲーム画面：未使用のスキルポイント、8つのスキルすべて、OCPバッテリー、パイプ爆弾、弾薬（本編とUnfinished Business）
+
+Game screen: impas, nights played, wolf pups, compass pieces and defeated bosses
+= ゲーム画面：インパ、過ごした夜、子オオカミ、コンパスのかけら、倒したボス
+
+Game screen: level, experience, skill points, and the energy, fullness and happiness of every visitor
+= ゲーム画面：レベル、経験値、スキルポイント、各訪問客のエネルギー、満腹度、幸福度
+
+Game screen: the score of the case
+= ゲーム画面：事件のスコア
+
+Game screen: unlocked levels and found journals
+= ゲーム画面：解放済みのレベルと見つけた日記
+
+Highest level unlocked
+= 解放済みの最高レベル
+
+Impas
+= インパ
+
+Impas at once
+= 同時に連れるインパ
+
+Island 1
+= 島1
+
+Island 2
+= 島2
+
+Island 3
+= 島3
+
+Journal 1 found
+= 日記1を発見
+
+Journal 2 found
+= 日記2を発見
+
+Journal 3 found
+= 日記3を発見
+
+Journal 4 found
+= 日記4を発見
+
+Journal 5 found
+= 日記5を発見
+
+Journal 6 found
+= 日記6を発見
+
+Journals
+= 日記
+
+Level 1 unlocked
+= レベル1解放済み
+
+Level 2 unlocked
+= レベル2解放済み
+
+Level 3 unlocked
+= レベル3解放済み
+
+Level 4 unlocked
+= レベル4解放済み
+
+Level 5 unlocked
+= レベル5解放済み
+
+Level 6 unlocked
+= レベル6解放済み
+
+Level 7 unlocked
+= レベル7解放済み
+
+
+Minigun rounds
+= ミニガンの弾
+
+Murphy
+= マーフィー
+
+Nights played
+= 過ごした夜
+
+OCP batteries
+= OCPバッテリー
+
+Psychology
+= 心理学
+
+SaveData<number>.save from %USERPROFILE%\\AppData\\LocalLow\\Outright Games Ltd\\Hotel Transylvania 3. Impas, nights played, wolf pups, compass pieces and defeated bosses. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Outright Games Ltd\Hotel Transylvania 3 の SaveData<number>.save。インパ、過ごした夜、子オオカミ、コンパスのかけら、倒したボス。先にゲームを終了してください。
+
+Scanning
+= スキャン
+
+
+Visitors
+= 訪問客
+
+Wolf pups found
+= 見つけた子オオカミ
+
+game.save from %USERPROFILE%\\AppData\\LocalLow\\BubbleStudio\\HavenPark. Level, experience, skill points, and the energy, fullness and happiness of every visitor. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\BubbleStudio\HavenPark の game.save。レベル、経験値、スキルポイント、各訪問客のエネルギー、満腹度、幸福度。先にゲームを終了してください。
+
+save.drq from %USERPROFILE%\\AppData\\LocalLow\\Unfold Games\\DARQ. Unlocked levels and found journals. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Unfold Games\DARQ の save.drq。解放済みのレベルと見つけた日記。先にゲームを終了してください。
+
+save<number>.txt from %USERPROFILE%\\AppData\\LocalLow\\Mediatonic\\Murder by Numbers. The score of the case. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Mediatonic\Murder by Numbers の save<number>.txt。事件のスコア。先にゲームを終了してください。
+
+# data/games, indies 23
+
+
+*.sav from Saved Games\\Avowed. The six attributes, health, essence, the count of every stack in the bag and the quality of weapons and armor. Close the game first.
+= Saved Games\Avowed の *.sav。6つの能力値、体力、エッセンス、バッグ内の各アイテムの個数、武器と防具の品質。先にゲームを終了してください。
+
+0.sav from Saved Games\\LostSoulAside\\<account>. Skill points, health and the count of every consumable you carry. Close the game first.
+= Saved Games\LostSoulAside\<account> の 0.sav。スキルポイント、体力、持っている消耗品それぞれの数。先にゲームを終了してください。
+
+3D glasses
+= 3Dメガネ
+
+<level>.gds from %APPDATA%\\intravenous\\savegames. Health, saves left, damage, enemy sight, noise and other difficulty settings, and statistics. Close the game first.
+= %APPDATA%\intravenous\savegames の <level>.gds。体力、残りセーブ回数、ダメージ、敵の視界、騒音などの難易度設定、統計。先にゲームを終了してください。
+
+ADA
+= ADA
+
+Ally levels
+= 仲間のレベル
+
+Ammo of the first weapon
+= 1つ目の武器の弾薬
+
+Anti-cubes
+= アンチキューブ
+
+April
+= エイプリル
+
+
+Asphalt paved
+= 舗装したアスファルト
+
+Assist shards
+= アシストシャード
+
+Attack power
+= Attack power
+
+BTC
+= BTC
+
+Barista
+= バリスタ
+
+Battle upgrades
+= 戦闘強化
+
+Biome
+= バイオーム
+
+Blast cache
+= ブラストキャッシュ
+
+Bodies found
+= 見つかった死体
+
+Bridges built
+= 建設した橋
+
+CASaveData.xml from AppData\\LocalLow\\<developer>\\ChickenAssassin. Souls, level, experience, combat stats and the level of every upgrade. Close the game first.
+= AppData\LocalLow\<developer>\ChickenAssassin の CASaveData.xml。ソウル、レベル、経験値、戦闘能力、すべての強化のレベル。先にゲームを終了してください。
+
+CEO
+= CEO
+
+Café
+= Café
+
+Café rating
+= 店の評価
+
+Caroline
+= Caroline
+
+Cash register
+= レジ
+
+Claire
+= Claire
+
+Combat med
+= コンバットメド
+
+Company experience
+= 会社の経験値
+
+CompleteSave from %LOCALAPPDATA%\\Saber\\RoadCraftGame\\storage\\steam\\user\\<account>\\Main\\save\\SLOT_<number>. Company name, money, company experience, recovery coins of every map and statistics. Close the game first.
+= %LOCALAPPDATA%\Saber\RoadCraftGame\storage\steam\user\<account>\Main\save\SLOT_<number> の CompleteSave。会社名、お金、会社の経験値、各マップの回収コイン、統計。先にゲームを終了してください。
+
+ConSaveSlot1_1766042817.save from AppData\\LocalLow\\bluebackpack\\CONSTANCE\\Saves\\Prod\\<account>\\ConSaveSlot1. Glimmer, lightstones, erasers and health. Close the game first.
+= AppData\LocalLow\bluebackpack\CONSTANCE\Saves\Prod\<account>\ConSaveSlot1 の ConSaveSlot1_1766042817.save。グリマー、光の石、消しゴム、体力。先にゲームを終了してください。
+
+Constance
+= Constance
+
+Corruption cleanse
+= 腐敗の浄化
+
+Costs
+= コスト
+
+Credimax
+= クレディマックス
+
+Cube bits
+= キューブのかけら
+
+Cubes
+= キューブ
+
+Cure progress (%)
+= 治療薬の進行度 (%)
+
+Damage dealt by the player
+= プレイヤーが与えるダメージ
+
+Damage shards
+= ダメージシャード
+
+Damage taken by the player
+= プレイヤーが受けるダメージ
+
+Damage to marked enemies
+= マークした敵へのダメージ
+
+Dandara
+= Dandara
+
+Dash charges
+= ダッシュ回数
+
+Decryptors
+= デクリプター
+
+Defense power
+= 防御力
+
+Drill
+= ドリル
+
+Dual wielding
+= 二丁持ち
+
+Dynamic refill
+= ダイナミックリフィル
+
+EOS
+= EOS
+
+Elder fragments
+= エルダーの欠片
+
+Enemies with radios
+= 無線機を持つ敵
+
+Enemy sight range
+= 敵の視界距離
+
+Energy flask level
+= エネルギーフラスコのレベル
+
+Energy flasks
+= エネルギーフラスコ
+
+Erasers
+= 消しゴム
+
+Expanded holster
+= 拡張ホルスター
+
+Expanded memory
+= 拡張メモリ
+
+Extra agility
+= 追加の敏捷性
+
+Extra cost of abilities
+= 能力の追加コスト
+
+Extra cost of symptoms
+= 症状の追加コスト
+
+Extra cost of transmissions
+= 感染経路の追加コスト
+
+Extra endurance
+= 追加の持久力
+
+Extra mind
+= 追加の精神力
+
+Extra strength
+= 追加の筋力
+
+Finished with 32 cubes
+= キューブ32個でクリア
+
+Finished with 64 cubes
+= キューブ64個でクリア
+
+First weapon
+= 1つ目の武器
+
+First-person view
+= 一人称視点
+
+Flasks
+= フラスコ
+
+Force Fury
+= フォースフューリー
+
+Force points
+= フォースポイント
+
+Fortune tokens
+= フォーチュントークン
+
+Game screen: DNA points, cure progress and the extra costs of transmissions, symptoms and abilities
+= ゲーム画面：DNAポイント、治療薬の進行度、感染経路・症状・能力の追加コスト
+
+Game screen: Electrum, blueprints and the permanent upgrades you bought
+= ゲーム画面：エレクトラム、設計図、購入した永続強化
+
+Game screen: Force points and Force Fury of every slot, and the costumes and saber crystals of the slot being played
+= ゲーム画面：各スロットのフォースポイントとフォースフューリー、プレイ中のスロットのコスチュームとセイバークリスタル
+
+Game screen: Pleas of the Salt, health, energy and flasks
+= ゲーム画面：塩の嘆願、体力、エネルギー、フラスコ
+
+Game screen: Void coins, Voidium, Decryptors, health, ammo and every permanent upgrade
+= ゲーム画面：ヴォイドコイン、ヴォイディウム、デクリプター、体力、弾薬、すべての永続強化
+
+Game screen: Wildstones, which buy new decks and upgrades
+= ゲーム画面：新しいデッキや強化を買うワイルドストーン
+
+Game screen: armor, ammo, grenades and dual wielding
+= ゲーム画面：アーマー、弾薬、グレネード、二丁持ち
+
+Game screen: coins, extra hearts, tentacles, runs and new game plus of all three slots, and Mary's mode
+= ゲーム画面：3つのスロットのコイン、追加ハート、触手、プレイ回数、強くてニューゲーム、メアリーモード
+
+Game screen: coins, golden feathers, sticks and shells
+= ゲーム画面：コイン、金の羽、枝、貝殻
+
+Game screen: company name, money, company experience, recovery coins of every map and statistics
+= ゲーム画面：会社名、お金、会社の経験値、各マップの回収コイン、統計
+
+Game screen: crystals, spirit and statistics
+= ゲーム画面：クリスタル、スピリット、統計
+
+
+Game screen: glimmer, lightstones, erasers and health
+= ゲーム画面：グリマー、光の石、消しゴム、体力
+
+Game screen: gold, golden keys, heart containers, golden amber, royal meat, lobotomizers, Halloween tickets, new game plus, kills and deaths
+= ゲーム画面：ゴールド、金の鍵、ハートの器、金の琥珀、王家の肉、ロボトマイザー、ハロウィンチケット、強くてニューゲーム、キル数、死亡数
+
+Game screen: health, item counts, loaded ammo and statistics
+= ゲーム画面：体力、アイテムの数、装填済みの弾薬、統計
+
+Game screen: health, saves left, damage, enemy sight, noise and other difficulty settings, and statistics
+= ゲーム画面：体力、残りセーブ回数、ダメージ、敵の視界、騒音などの難易度設定、統計
+
+Game screen: keys, cubes, anti-cubes, cube bits, owls, heart cubes, first-person view and 3D glasses
+= ゲーム画面：鍵、キューブ、アンチキューブ、キューブのかけら、フクロウ、ハートキューブ、一人称視点、3Dメガネ
+
+Game screen: level, experience, skill points, money, ammo, upgrades, weapon slots and the gear you carry, with gear codes to copy and add
+= ゲーム画面：レベル、経験値、スキルポイント、お金、弾薬、強化、武器スロット、所持している装備。装備コードのコピーと追加もできます
+
+Game screen: money, dynamite, lamps, battery, health and the levels of drill, jetpack, battery and inventory
+= ゲーム画面：お金、ダイナマイト、ランプ、バッテリー、体力、ドリル・ジェットパック・バッテリー・インベントリのレベル
+
+Game screen: money, lives, health, armor, ammo, speed and unlocked dash, grenades and special weapons
+= ゲーム画面：お金、残機、体力、アーマー、弾薬、速度、ダッシュ・グレネード・特殊武器の解放
+
+Game screen: money, tip box, cash registers, café rating, ability points, abilities, needs and coins
+= ゲーム画面：お金、チップ箱、レジ、店の評価、能力ポイント、能力、欲求、暗号通貨
+
+Game screen: shards, elder fragments and play time of all three slots
+= ゲーム画面：3つのスロットのシャード、エルダーの欠片、プレイ時間
+
+Game screen: skill points, health and the count of every consumable you carry
+= ゲーム画面：スキルポイント、体力、持っている消耗品それぞれの数
+
+Game screen: skulls, gold skulls and rift points kept for the next mission
+= ゲーム画面：ドクロ、金のドクロ、次のミッションに持ち越すリフトポイント
+
+Game screen: souls, level, experience, combat stats and the level of every upgrade
+= ゲーム画面：ソウル、レベル、経験値、戦闘能力、すべての強化のレベル
+
+Game screen: the six attributes, health, essence, the count of every stack in the bag and the quality of weapons and armor
+= ゲーム画面：6つの能力値、体力、エッセンス、バッグ内の各アイテムの個数、武器と防具の品質
+
+Game screen: wisdom, tokens, combat shards, the day and the level of every ally
+= ゲーム画面：知恵、トークン、コンバットシャード、日付、仲間それぞれのレベル
+
+GameSaveNew.mountain from %USERPROFILE%\\AppData\\LocalLow\\adamgryu\\A Short Hike. Coins, golden feathers, sticks and shells. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\adamgryu\A Short Hike の GameSaveNew.mountain。コイン、金の羽、枝、貝殻。先にゲームを終了してください。
+
+
+Glimmer
+= グリマー
+
+Gold skulls
+= 金のドクロ
+
+Golden amber
+= 金の琥珀
+
+Golden feathers
+= 金の羽
+
+Gomez
+= Gomez
+
+Gun noise
+= 銃の騒音
+
+Gut
+= 内臓
+
+Halloween tickets
+= ハロウィンチケット
+
+Healing after a fight
+= 戦闘後の回復
+
+Health flask level
+= 体力フラスコのレベル
+
+Health modulator
+= 体力モジュレーター
+
+Heart containers
+= ハートの器
+
+Heart cubes
+= ハートキューブ
+
+Implant rerolls
+= インプラントの引き直し
+
+Instant death
+= 即死
+
+Knocked out
+= 気絶させた数
+
+LEC_TFU2.BIN from Documents\\LucasArts\\Star Wars The Force Unleashed 2\\Saves. Force points and Force Fury of every slot, and the costumes and saber crystals of the slot being played. Close the game first.
+= Documents\LucasArts\Star Wars The Force Unleashed 2\Saves の LEC_TFU2.BIN。各スロットのフォースポイントとフォースフューリー、プレイ中のスロットのコスチュームとセイバークリスタル。先にゲームを終了してください。
+
+Lamps
+= ランプ
+
+Lightstones
+= 光の石
+
+LimaSaveGame.sav from %LOCALAPPDATA%\\<game>\\Saved\\SaveGames. Void coins, Voidium, Decryptors, health, ammo and every permanent upgrade. Close the game first.
+= %LOCALAPPDATA%\<game>\Saved\SaveGames の LimaSaveGame.sav。ヴォイドコイン、ヴォイディウム、デクリプター、体力、弾薬、すべての永続強化。先にゲームを終了してください。
+
+Loaded ammo
+= 装填済みの弾薬
+
+Loadout
+= 装備
+
+Lobotomizers
+= ロボトマイザー
+
+Loot recalibrator
+= 戦利品リキャリブレーター
+
+Lore found
+= 見つけた伝承
+
+MainSave.sav from %LOCALAPPDATA%\\DiggingGame\\Saved\\SaveGames. Money, dynamite, lamps, battery, health and the levels of drill, jetpack, battery and inventory. Close the game first.
+= %LOCALAPPDATA%\DiggingGame\Saved\SaveGames の MainSave.sav。お金、ダイナマイト、ランプ、バッテリー、体力、ドリル・ジェットパック・バッテリー・インベントリのレベル。先にゲームを終了してください。
+
+Mary's mode
+= メアリーモード
+
+Max grenades
+= 最大グレネード数
+
+Max shield
+= Max shield
+
+Mean McCluckin
+= ミーン・マクラッキン
+
+Med core
+= メドコア
+
+Medkits used
+= 使ったメディキット
+
+Mondo Gecko
+= モンド・ゲッコー
+
+Most energy flasks
+= エネルギーフラスコの最大数
+
+Most health flasks
+= 体力フラスコの最大数
+
+Munitions augmentor
+= 弾薬オーグメンター
+
+Mutagen pollution
+= ミュータジェン汚染
+
+MutantsSaveData1 from AppData\\LocalLow\\aheartfulofgames\\mutants_unleashed. Wisdom, tokens, combat shards, the day and the level of every ally. Close the game first.
+= AppData\LocalLow\aheartfulofgames\mutants_unleashed の MutantsSaveData1。知恵、トークン、コンバットシャード、日付、仲間それぞれのレベル。先にゲームを終了してください。
+
+New game plus
+= New game plus
+
+Owls
+= フクロウ
+
+Paint pieces
+= 絵の具のかけら
+
+PathlessSave_ManualSave<number>.sav from %LOCALAPPDATA%\\Pathless\\Saved\\SaveGames. Crystals, spirit and statistics. Close the game first.
+= %LOCALAPPDATA%\Pathless\Saved\SaveGames の PathlessSave_ManualSave<number>.sav。クリスタル、スピリット、統計。先にゲームを終了してください。
+
+PlayerProfile1.sav from <game folder>\\OMDD\\Saved\\SaveGames. Skulls, gold skulls and rift points kept for the next mission. Close the game first.
+= <game folder>\OMDD\Saved\SaveGames の PlayerProfile1.sav。ドクロ、金のドクロ、次のミッションに持ち越すリフトポイント。先にゲームを終了してください。
+
+Pleas of the Salt
+= 塩の嘆願
+
+Podcast host
+= ポッドキャスト司会者
+
+Polaroids
+= ポラロイド
+
+Profile.sav from %LOCALAPPDATA%\\Solitairica\\Saved\\SaveGames. Wildstones, which buy new decks and upgrades. Close the game first.
+= %LOCALAPPDATA%\Solitairica\Saved\SaveGames の Profile.sav。新しいデッキや強化を買うワイルドストーン。先にゲームを終了してください。
+
+Pyromaniac
+= パイロマニア
+
+Pyrotechnic
+= パイロテクニック
+
+Quicksaves
+= クイックセーブ
+
+Ray Fillet
+= レイ・フィレット
+
+Recovery coins
+= 回収コイン
+
+Recycler
+= リサイクラー
+
+Resource upgrades
+= リソース強化
+
+Resources recycled
+= リサイクルした資源
+
+Rift points kept for the next mission
+= 次のミッションに持ち越すリフトポイント
+
+Roads built
+= 建設した道路
+
+Royal meat
+= 王家の肉
+
+SAVE_GAME.sav from %USERPROFILE%\\AppData\\LocalLow\\Thunder Lotus Games\\Sundered. Shards, elder fragments and play time of all three slots. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Thunder Lotus Games\Sundered の SAVE_GAME.sav。3つのスロットのシャード、エルダーの欠片、プレイ時間。先にゲームを終了してください。
+
+Saber crystals
+= セイバークリスタル
+
+SaveSlot0 from %APPDATA%\\FEZ. Keys, cubes, anti-cubes, cube bits, owls, heart cubes, first-person view and 3D glasses. Close the game first.
+= %APPDATA%\FEZ の SaveSlot0。鍵、キューブ、アンチキューブ、キューブのかけら、フクロウ、ハートキューブ、一人称視点、3Dメガネ。先にゲームを終了してください。
+
+SaveSlot_01.sav from %LOCALAPPDATA%\\Deadlink\\Saved\\SaveGames. Electrum, blueprints and the permanent upgrades you bought. Close the game first.
+= %LOCALAPPDATA%\Deadlink\Saved\SaveGames の SaveSlot_01.sav。エレクトラム、設計図、購入した永続強化。先にゲームを終了してください。
+
+Saves left
+= 残りセーブ回数
+
+Saves per level
+= レベルごとのセーブ回数
+
+Scavenger
+= スカベンジャー
+
+Second cash register
+= 2台目のレジ
+
+Second weapon in both hands
+= 2つ目の武器を両手持ち
+
+Shards gathered in total
+= 集めたシャードの合計
+
+Slot1.banana from AppData\\LocalLow\\Long Hat House\\Dandara. Pleas of the Salt, health, energy and flasks. Close the game first.
+= AppData\LocalLow\Long Hat House\Dandara の Slot1.banana。塩の嘆願、体力、エネルギー、フラスコ。先にゲームを終了してください。
+
+Slot<number>.sav from %LOCALAPPDATA%\\<game>\\Saved\\SaveGames. Health, item counts, loaded ammo and statistics. Close the game first.
+= %LOCALAPPDATA%\<game>\Saved\SaveGames の Slot<number>.sav。体力、アイテムの数、装填済みの弾薬、統計。先にゲームを終了してください。
+
+Soul rate
+= ソウル獲得率
+
+Splinter
+= スプリンター
+
+Stack overflow
+= スタックオーバーフロー
+
+Starting credits
+= 初期クレジット
+
+
+Supply crate module
+= 補給箱モジュール
+
+Talismans shot
+= 射抜いた護符
+
+Techie
+= テッキー
+
+Tentacles
+= 触手
+
+Times the eagle was petted
+= 鷲をなでた回数
+
+Tip box
+= チップ箱
+
+Turtles
+= タートルズ
+
+Unlocks.sav from %LOCALAPPDATA%\\CPPFPS\\Saved\\SaveGames. Armor, ammo, grenades and dual wielding. Close the game first.
+= %LOCALAPPDATA%\CPPFPS\Saved\SaveGames の Unlocks.sav。アーマー、弾薬、グレネード、二丁持ち。先にゲームを終了してください。
+
+Vehicles owned
+= 所有車両
+
+Velociboost
+= ベロシブースト
+
+Void coins
+= ヴォイドコイン
+
+Voidium
+= ヴォイディウム
+
+Wildstones
+= ワイルドストーン
+
+Wingnut
+= ウィングナット
+
+XLM
+= XLM
+
+XRP
+= XRP
+
+glSoloSave<number>.spook from %USERPROFILE%\\AppData\\LocalLow\\MrPink\\GoldenLight. Gold, golden keys, heart containers, golden amber, royal meat, lobotomizers, Halloween tickets, new game plus, kills and deaths. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\MrPink\GoldenLight の glSoloSave<number>.spook。ゴールド、金の鍵、ハートの器、金の琥珀、王家の肉、ロボトマイザー、ハロウィンチケット、強くてニューゲーム、キル数、死亡数。先にゲームを終了してください。
+
+
+minit_v1.sav from %LOCALAPPDATA%\\minitGMS2\\minitSaves. Coins, extra hearts, tentacles, runs and new game plus of all three slots, and Mary's mode. Close the game first.
+= %LOCALAPPDATA%\minitGMS2\minitSaves の minit_v1.sav。3つのスロットのコイン、追加ハート、触手、プレイ回数、強くてニューゲーム、メアリーモード。先にゲームを終了してください。
+
+
+save-data.save from %USERPROFILE%\\AppData\\LocalLow\\<developer>\\ICS2. Money, tip box, cash registers, café rating, ability points, abilities, needs and coins. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\<developer>\ICS2 の save-data.save。お金、チップ箱、レジ、店の評価、能力ポイント、能力、欲求、暗号通貨。先にゲームを終了してください。
+
+save<number>.es3 from %USERPROFILE%\\AppData\\LocalLow\\<developer>\\Wildcat Gun Machine. Money, lives, health, armor, ammo, speed and unlocked dash, grenades and special weapons. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\<developer>\Wildcat Gun Machine の save<number>.es3。お金、残機、体力、アーマー、弾薬、速度、ダッシュ・グレネード・特殊武器の解放。先にゲームを終了してください。
+
+save_<number>.dat from %LOCALAPPDATA%\\Ndemic Creations\\Plague Inc. Evolved\\Saves. DNA points, cure progress and the extra costs of transmissions, symptoms and abilities. Close the game first.
+= %LOCALAPPDATA%\Ndemic Creations\Plague Inc. Evolved\Saves の save_<number>.dat。DNAポイント、治療薬の進行度、感染経路・症状・能力の追加コスト。先にゲームを終了してください。
 
 # data/games, indies 22
 
@@ -4022,6 +5558,196 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 選んで保存すると、ルナイスが持った状態になります。まだ持っていないものだけが並び、スペルと指輪は先にそのオーブが必要です。アイテムと装備は1個から始まります。キーカードと物語のアイテムは含まれません。
+
+# src/game_ui/rain_world.rs
+
+Slugcat
+= スラッグキャット
+
+thp_player_profile_adf, animal_population_* (also in each slots folder)
+= thp_player_profile_adf、animal_population_*（各 slots フォルダーにもあります）
+
+# src/game_ui/cotw.rs
+
+Raises every crafting part, infected trophy and herb in the backpack to 999, the most one stack holds. UV shrooms and the stash are left alone.
+= バックパックの製作パーツ、感染者のトロフィー、ハーブをすべて 1 スタックの上限の 999 にします。UV キノコと保管庫は変わりません。
+
+Game screen: a character's health and mana, everything they carry by name with its amount, and items to add
+= ゲーム画面: キャラクターの体力とマナ、持ち物すべての名前と数、追加できるアイテム
+
+Game screen: cash, level, XP and the skill and perk points of the profile; every animal of a reserve with its weight, trophy score and medal, Great Ones, and hunting pressure
+= ゲーム画面: プロフィールの所持金、レベル、XP、スキルポイントとパークポイント。保護区のすべての動物の体重、トロフィースコア、メダル、グレートワン、狩猟圧
+
+Game screen: cash, the tools you own with their ammunition and upgrades, mission scores, characters and valuables
+= ゲーム画面: 所持金、持っているツールとその弾薬や強化、ミッションのスコア、キャラクター、貴重品
+
+Game screen: each slugcat's cycle, food, karma, passages, echoes and reputation, and the unlocked arenas, creatures and safari regions
+= ゲーム画面: 各スラッグキャットのサイクル、食料、カルマ、パッセージ、エコー、評判と、解除済みのアリーナ、生き物、サファリ地域
+
+# src/game_ui/necesse.rs
+
+Seeds and saplings
+= 種と苗木
+
+Void bag
+= 虚空の鞄
+
+Party supplies
+= パーティーの備品
+
+Held on the cursor
+= カーソルで持っている物
+
+The most is {0}, before what the gear adds.
+= 上限は{0}です(装備による上乗せは別)。
+
+Each item has its own stack size in the game, so stay near the amounts you normally see.
+= アイテムごとにスタック数の上限が違うため、普段見る数に近い値にしてください。
+
+Set how many you want. New items go into free slots of the inventory.
+= 欲しい数を設定してください。新しいアイテムは持ち物の空き枠に入ります。
+
+The inventory only has {0} free slots.
+= 持ち物の空き枠は{0}個だけです。
+
+# src/game_ui/rain_world.rs
+
+Mark of communication
+= 会話の印
+
+Neuron glow
+= ニューロンの光
+
+Citizen ID drone
+= 市民IDドローン
+
+Cycles survived
+= 生き延びたサイクル
+
+Seconds alive
+= 生存秒数
+
+Passages
+= パッセージ
+
+Last shelter: {0}
+= 最後のシェルター: {0}
+
+Hunter only has about 20 cycles to finish the story, so a lower cycle gives more time.
+= Hunterは約20サイクルで物語を終える必要があります。サイクルを下げると時間が増えます。
+
+A completed passage lets you travel to a shelter once. Set a used one back to Complete to travel again.
+= 達成したパッセージでシェルターへ一度だけ移動できます。使用済みのものを達成に戻すと、もう一度移動できます。
+
+Meeting an echo raises the karma cap. Set that above; this only decides whether the echo is still there.
+= エコーに会うとカルマの上限が上がります。上限は上で設定します。ここではエコーがまだいるかどうかだけが決まります。
+
+Make them friendly everywhere
+= すべての地域で友好的にする
+
+Sets the reputation with this kind of creature to 1 in every region.
+= この種類の生き物からの評判を全地域で1にします。
+
+They already like you as much as they can.
+= すでに最高まで好かれています。
+
+From -1 (they attack on sight) to 1 (friends).
+= -1(見るなり襲う)から1(友好的)まで。
+
+Finishing a campaign opens the next ones in the menu.
+= キャンペーンをクリアすると、メニューで次のものが選べるようになります。
+
+Unlock everything in this list
+= この一覧をすべて解放
+
+As if you had found the token of each.
+= それぞれのトークンを見つけたのと同じ状態になります。
+
+Everywhere
+= 全域
+
+Safari regions
+= サファリの地域
+
+Finished campaigns
+= クリアしたキャンペーン
+
+In progress
+= 進行中
+
+Used
+= 使用済み
+
+Not used
+= 未使用
+
+Not met
+= 未遭遇
+
+# src/game_ui/cotw.rs
+
+Clear hunting pressure
+= 狩猟圧を消す
+
+Kills in one place make animals leave it. This clears the marks on the whole map.
+= 同じ場所で仕留め続けると動物が去ります。マップ全体の痕跡を消します。
+
+There is no hunting pressure in this reserve.
+= この保護区に狩猟圧はありません。
+
+{0} animals
+= 動物 {0} 頭
+
+Animals: {0}, diamonds: {1}, Great Ones: {2}
+= 動物 {0} 頭、ダイヤモンド {1} 頭、グレートワン {2} 頭
+
+The weights and scores of this species are not known yet, so it is only counted.
+= この種の体重とスコアはまだ分かっていないため、頭数だけを表示します。
+
+Make them all diamonds
+= すべてダイヤモンドにする
+
+Raises the weight and trophy score of every animal of this species that can be one. Great Ones stay as they are.
+= この種のうちダイヤモンドになれる動物すべての体重とトロフィースコアを上げます。グレートワンはそのままです。
+
+Every animal that can be a diamond is one already.
+= ダイヤモンドになれる動物はすべてなっています。
+
+Picking a medal sets a weight and a score that earn it. Females without a trophy can't have one.
+= メダルを選ぶと、それに見合う体重とスコアになります。トロフィーのないメスには付けられません。
+
+Only males can be Great Ones.
+= グレートワンになれるのはオスだけです。
+
+Trophy score
+= トロフィースコア
+
+Great One
+= グレートワン
+
+Spots under hunting pressure
+= 狩猟圧のある地点
+
+Close the game first. The number in the file's name is the reserve, starting with 0 for Hirschfelden.
+= 先にゲームを終了してください。ファイル名の番号が保護区で、0 はヒルシュフェルデンです。
+
+animal_population_0 and the files after it in your Saves folder, one for each reserve. Every animal with its weight, trophy score and medal, and the hunting pressure on the map. Close the game first.
+= Saves フォルダーの animal_population_0 以降のファイル（保護区ごとに 1 つ）。すべての動物の体重、トロフィースコア、メダルと、マップの狩猟圧です。先にゲームを終了してください。
+
+Stretch
+= 伸び
+
+1 means learned.
+= 1 は習得済みです。
+
+savegame.xml from Documents\\Teardown. Cash, the tools you own with their ammunition and upgrades, mission scores, characters and the valuables you have found. Upgrades beyond what the shop sells can look odd in the game.
+= Documents\Teardownの savegame.xml。所持金、持っているツールとその弾薬や強化、ミッションのスコア、キャラクター、見つけた貴重品です。店で買える範囲を超えた強化は、ゲーム内で見た目がおかしくなることがあります。
+
+A character from saves\\characters, or players\\<steam id>.dat inside a world's save folder. Health, mana, everything the character carries, and items to add. Close the game first.
+= saves\characters のキャラクター、またはワールドのセーブフォルダー内の players\<steam id>.dat。体力、マナ、持ち物すべてと、追加できるアイテムです。先にゲームを終了してください。
+
+sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. Every slugcat's campaign with its karma, passages, echoes and reputation, and what you have unlocked. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Videocult\Rain World の sav。各スラッグキャットのキャンペーンのカルマ、パッセージ、エコー、評判と、解除済みのものです。先にゲームを終了してください。
 
 # src/game_ui/Dying Light
 
@@ -12874,9 +14600,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = AppData\LocalLow\niceplay games\Potion Craft\SavesSteam の .pcsave（セーブ名と日数、ゲーム状態の2つに分けて表示）。編集前にゲームを終了してください。
 
-A save_n.dat from %LOCALAPPDATA%\\HoloCure (base64 JSON, unpacked and packed again). HoloCoins and the level of each upgrade.
-= %LOCALAPPDATA%\HoloCure の save_n.dat（base64 JSON。展開して再エンコードします）。ホロコインと各強化のレベル。
-
 ATK
 = 攻撃力
 
@@ -14120,9 +15843,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 0–100. Skills never trained sit a little below zero; the game levels them up from there.
 = 0–100。一度も訓練していないスキルはゼロより少し下になり、そこからゲームがレベルアップさせます。
 
-1 means learned. Everything else in the save (items, map, quests) is in the Values tab.
-= 1は習得済みを意味します。セーブのそれ以外（アイテム、マップ、クエスト）は「値」タブにあります。
-
 1-Up Deluxe
 = 1-Up Deluxe
 
@@ -14252,14 +15972,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 A
 = A
 
-A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+). Each player's resources, and each hero's level, experience, attributes, spell points, movement, army and the skills they already have.
-= ゲームのGamesフォルダーにある.GM1、.CGM、.GM2のセーブ（Shadow of Death、Armageddon's Blade、Horn of the Abyss 1.8以降）。各プレイヤーの資源と、各英雄のレベル、経験値、能力値、呪文ポイント、移動力、軍隊、すでに習得しているスキル。
-
 A .prison save. The bank balance, the top-level settings and the bureaucracy research (each item's progress, 0 not started to 1 done) are shown; the rest of the file is left byte for byte as it was. Finishing research here doesn't spend money or staff time.
 = .prison セーブです。銀行残高、主要な設定、官僚制の研究（各項目の進捗、0 は未着手、1 は完了）を表示します。ファイルの他の部分は 1 バイトも変わりません。ここで研究を完了してもお金や職員の時間は使いません。
-
-A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
-= 2005のプロファイル（PCまたはPlayStation 2）。保存時にファイルのMD5が作り直されます
 
 A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for you). Name, gold, experience, play time, party members, and the item, weapon and armor ids. Layout from BenjaminUrquhart's DeltatravelerSaveEditor.
 = SAVEn.sav（.NET BinaryFormatterファイル。自動で展開され、書き戻されます）。名前、ゴールド、経験値、プレイ時間、パーティメンバー、アイテム・武器・防具のID。構造はBenjaminUrquhartのDeltatravelerSaveEditorによります。
@@ -15187,9 +16901,6 @@ Block
 Block:
 = ブロック:
 
-Blowtorch
-= ブロートーチ
-
 Blue
 = 青
 
@@ -15240,9 +16951,6 @@ Bomb Bag
 
 Bomb capacity upgrades (0-7)
 = 爆弾の容量アップグレード(0-7)
-
-Bomb damage
-= 爆弾のダメージ
 
 Bombchu
 = ボムチュウ
@@ -17392,12 +19100,6 @@ Gullwings
 Gun
 = 銃
 
-Gun damage
-= 銃のダメージ
-
-Gun range
-= 銃の射程
-
 Gungeoneers
 = Gungeoneers
 
@@ -19299,12 +21001,6 @@ Piloting
 Pineapple Beach
 = Pineapple Beach
 
-Pipe bomb
-= パイプ爆弾
-
-Pipe bomb damage
-= パイプ爆弾のダメージ
-
 Piton belt
 = ハーケンベルト
 
@@ -19313,15 +21009,6 @@ Pixels
 
 Place
 = 場所
-
-Plank
-= 板
-
-Plank length
-= 板の長さ
-
-Plank width
-= 板の幅
 
 Plasma
 = プラズマ
@@ -19545,9 +21232,6 @@ Purple key (94)
 Purse
 = 財布
 
-Pursuit bounty
-= 追跡賞金
-
 Puzzle mode unlocked (1 = yes)
 = パズルモード解放済み (1 = はい)
 
@@ -19655,9 +21339,6 @@ Raises the count of each item you already hold to 99.
 
 Raises the six nano-element and polymer crafting materials you already have to 1,000, the stack size the game's materials database lists. Gold, cores, bait, grenades, potions, gear and key items are left alone.
 = すでに所持している6種のナノエレメント・ポリマー製作素材を1,000にします。ゲームの素材データベースに載っているスタック数です。ゴールド、コア、エサ、グレネード、ポーション、装備、キーアイテムは変更されません。
-
-Range, damage and size upgrades
-= 射程・ダメージ・サイズの強化
 
 Ranger
 = レンジャー
@@ -19908,9 +21589,6 @@ Ring of Vlad
 Rivals beaten
 = 倒したライバル
 
-Rocket
-= ロケット
-
 Rocket damage
 = ロケットのダメージ
 
@@ -20085,9 +21763,6 @@ Save slots
 SaveData-<n>_Character_<slot>.sav. Ergo held is what you can spend; the level is kept with the stats, so raise both together.
 = SaveData-<n>_Character_<slot>.sav。「Ergo held」は使用可能な量です。レベルはステータスと一緒に保存されるため、両方を同時に上げてください。
 
-SaveData.bin: eight Mania Mode and three Encore Mode slots. Emeralds are a bit field (127 = all seven).
-= SaveData.bin:マニアモード8スロットとアンコールモード3スロット。エメラルドはビットフィールドです(127=7個すべて)。
-
 SaveGameData0.sav (the SAVE header and zlib packing are handled). pg, difficulty, each party member's level, experience, HP, MP and special ability points, and the item counts.
 = SaveGameData0.sav(SAVEヘッダーとzlib圧縮に対応)。pg、難易度、各パーティメンバーのレベル、経験値、HP、MP、特殊能力ポイント、アイテム所持数。
 
@@ -20217,9 +21892,6 @@ Servers with character checks (ELC/ILR) may refuse a character edited past the r
 Sessions played
 = プレイしたセッション数
 
-Set credits everywhere
-= すべてのクレジットを設定
-
 Set each ammo type to what its SDU level holds (without relic or class mod bonuses).
 = 各弾薬をSDUレベルの値に設定します(レリックやクラスMODのボーナスは含みません)。
 
@@ -20276,8 +21948,6 @@ Shell game plays
 
 Shells
 = ショットガンの弾
-
-
 
 Shield
 = シールド
@@ -20341,12 +22011,6 @@ Short blade
 
 Shotgun
 = ショットガン
-
-Shotgun damage
-= ショットガンのダメージ
-
-Shotgun range
-= ショットガンの射程
 
 Shovel / flute
 = シャベル / 笛
@@ -21353,9 +23017,6 @@ The Planet Crafter
 The Secret Aquarium
 = The Secret Aquarium
 
-The Steam version's save (a text key, then base64 of raw-deflated JSON; both handled for you). Gold, rubies, hero souls, ancient souls, zones and each hero's and outsider's level. Numbers the game keeps as text (gold, primal souls) are edited as text.
-= Steam版のセーブ(テキストキーに続くraw-deflate圧縮JSONのbase64。どちらも自動で処理されます)。ゴールド、ルビー、ヒーローソウル、古代ソウル、ゾーン、各ヒーローとアウトサイダーのレベル。ゲームがテキストで保持する数値(ゴールド、原初ソウル)はテキストとして編集します。
-
 The Vigilante
 = The Vigilante
 
@@ -21481,9 +23142,6 @@ The run's stats, doom and items are in the Values tab under town.
 
 The save has no checksum. Close the game before editing; it writes the file when you save and exit.
 = このセーブにチェックサムはありません。編集前にゲームを閉じてください。ゲームはセーブして終了する際にファイルを書き込みます。
-
-The save keeps the player's credits in {0} places; these are the values as the game stores them.
-= セーブにはプレイヤーのクレジットが{0}か所に保存されています。ゲームが保存しているそのままの値です。
 
 The save lists 35 platform slots in order: Mother Base, then FOB 1 to 4, each Command, Combat, R&D, Base Development, Support, Intel, Medical (matches the in-game base screens). Not every FOB platform exists until built in the game.
 = セーブには35のプラットフォーム枠が順に並んでいます。マザーベース、次にFOB 1~4で、それぞれ指令、戦闘、研究開発、基地開発、支援、諜報、医療です(ゲーム内の基地画面に対応)。FOBの各プラットフォームはゲーム内で建設するまで存在しません。
@@ -22307,9 +23965,6 @@ carried
 count
 = 個数
 
-defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
-= defaultES2File.txt（items.txt にショップのアイテムがあります）。お金の単位はマルクです。欲求は 0（良好）から 100（失神）までで、空腹や喉の渇きなどは低めに設定するのがおすすめです。
-
 The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one. Close the game first.
 = ゲームはスロットごとに 4 つのファイル (drg_save_slot<n>_0 から _3) を順番に使います。いちばん新しいものを編集してください。先にゲームを終了してください。
 
@@ -22489,9 +24144,6 @@ file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Hea
 
 save.dloop in Saved Games\\Arkane Studios\\Deathloop\\base\\savegame\\<Steam id>\\SLOT01. The save's compressed data is unpacked and packed again with the compression library of any game on this PC (the game's own works), and the file's checksum is made again. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. Weapons, trinkets and slabs are stored as numbers and are not listed.
 = Saved Games\Arkane Studios\Deathloop\base\savegame\<Steam id>\SLOT01 の save.dloop。セーブの 圧縮データは展開され、このPCにある任意のゲームの 圧縮ライブラリ（ゲーム自体のもので可）で再圧縮され、ファイルのチェックサムも再作成されます。先にゲームを終了し、そのゲームの Steam クラウドをオフにしてください。そうしないと Steam が古いセーブを戻すことがあります。武器、トリンケット、スラブは数値で保存されるため一覧には表示されません。
-
-savegame.xml from Documents\\Teardown (inside the game's data folder). Cash, tool ammunition and tool upgrades, and each mission's score. Upgrades beyond what the shop sells can look odd in the game.
-= Documents\Teardown（ゲームのデータフォルダ内）の savegame.xml。現金、ツールの弾薬と強化、各ミッションのスコア。ショップで売られている以上の強化は、ゲーム内で不自然に見えることがあります。
 
 savegame\\SLOT<n>\\checkpoint.dat: Raw Whalebone, runes and ammo. Each ammo count goes up to what the save says the player can carry. The save is unpacked and packed again, with its check value, on save.
 = savegame\SLOT<n>\checkpoint.dat：生のクジラの骨、ルーン、弾薬。各弾薬数はセーブが示す所持上限まで設定できます。セーブは保存時に展開され、チェック値とともに再圧縮されます。
@@ -25639,9 +27291,6 @@ Wolf
 
 Worlds & rockets
 = ワールドとロケット
-
-X4: Foundations
-= X4: Foundations
 
 XCOM 2 game data
 = XCOM 2 のゲームデータ
@@ -33016,7 +34665,6 @@ Times cheated
 Times wasted
 = 死亡した回数
 
-
 Currency stacks
 = 通貨の束
 
@@ -33198,9 +34846,6 @@ Permadeath
 
 Cheats activated
 = チート有効
-
-save_N.sav from the game's remote\\out\\save folder (the gzip wrapper is removed and put back; only these four values are shown and the rest of the file is kept). Money, level and health. Close the game first.
-= ゲームの remote\out\save フォルダにある save_N.sav(gzip を外して元に戻し、この 4 つの値だけを表示し、ファイルの残りはそのまま保持します)。所持金、レベル、体力。先にゲームを閉じてください。
 
 A PlayStation save (memory card, .mcs, .psx or .psv), USA or Japanese. Your gold, each character's HP and stats and equipment, and every inventory slot: materials, weapons, armor and accessories, and the elements you hold. The game's packed data and the save's checksum are written again.
 = PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)、USA版または日本版。ゴールド、各キャラクターのHP・能力値・装備、そして素材・武器・防具・アクセサリーの全アイテム枠と、所持しているエレメントを編集できます。ゲームの圧縮データとセーブのチェックサムは書き込み時に作り直されます。
@@ -35698,10 +37343,6 @@ Slot 3: characters
 Slot 3: key items
 = スロット 3: 大事なもの
 
-# src/game_ui/simple/hardpc_specs.rs (Outer Wilds, Hotline Miami)
-data.owsave in LocalLow\\Mobius Digital\\Outer Wilds\\SteamSaves\\<account> (plain JSON). The loop counters, marshmallows eaten, whether Hornfels has given you the launch codes, and the Eye of the Universe warp. Ship log entries and signals are in the Tree.
-= LocalLow\Mobius Digital\Outer Wilds\SteamSaves\<アカウント> の data.owsave（プレーンな JSON）。ループ回数、食べたマシュマロ、ホーンフェルスから発射コードをもらったか、宇宙の眼へのワープ。航行記録と信号はツリーにあります。
-
 Loops
 = ループ
 
@@ -37125,9 +38766,6 @@ Game screen: Gold, the five strategy tomes and every officer's Health, Attack, D
 Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own
 = ゲーム画面: Growth Points、Gems、各武将の体力、無双、攻撃、防御、速度、所持している武器属性オーブとクラフト素材
 
-Game screen: HoloCoins and the levels of every Holo House upgrade (ATK, HP, SPD, crit, pickup range, haste, damage resistance, regen, EXP, money gain, rerolls and the rest). The save_n.dat is base64 JSON, unpacked and packed again
-= ゲーム画面: HoloCoins と、すべての Holo House アップグレードのレベル (ATK、HP、SPD、クリティカル、拾得範囲、ヘイスト、ダメージ耐性、リジェネ、EXP、お金の獲得量、リロールなど)。save_n.dat は base64 の JSON で、展開して再び圧縮します
-
 Game screen: Kiryu's money and each character's HP and heat; the MessagePack save is decrypted with the game's key and its checksum kept right, every other value in the Tree
 = ゲーム画面: Kiryu の所持金と各キャラクターの HP およびヒート。MessagePack のセーブはゲームのキーで復号し、チェックサムを正しく保ちます。その他の値はすべてツリーに表示されます
 
@@ -37191,17 +38829,8 @@ Game screen: cash and the crib stash (in cents), respect level and respect, stun
 Game screen: cash, Eridium, level and experience, specialization, skill points to spend, play time and ammunition for each character save, and every piece of gear in the backpack, the lost loot machine and the bank by its kind and level, with the level to change (equipped gear in both places the save keeps it) and the item code to copy or replace. The save is unlocked with the Steam account found in its folder and packed again when you save
 = ゲーム画面: 各キャラクターセーブの所持金、Eridium、レベルと経験値、スペシャライゼーション、使用可能なスキルポイント、プレイ時間、弾薬。さらに、バックパック、ロストルートマシン、バンクにあるすべての装備を種類とレベルで表示し、レベルを変更（装備中のものはセーブ内の 2 か所とも）、アイテムコードをコピーまたは置き換えできます。セーブはフォルダー内にある Steam アカウントでロックを解除し、保存時に再び圧縮します
 
-Game screen: cash, every tool's ammunition and range, damage and size upgrades
-= ゲーム画面: 所持金、すべてのツールの弾薬と射程、ダメージとサイズの強化
-
 Game screen: cash, fuel, ammunition, supplies and the day of the expedition
 = ゲーム画面: 所持金、燃料、弾薬、物資、探検の日数
-
-Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
-= ゲーム画面: プロフィールの所持金、レベル、XP、スキルポイントとパークポイント。ADF ファイル自身の型定義から読み取り、その場で編集します
-
-Game screen: cash, the player's meters and the hard mode and permadeath flags (marguerite.txt); the vehicle, garden and other files open for Tree editing
-= ゲーム画面: 所持金、プレイヤーのメーター、ハードモードとパーマデスのフラグ (marguerite.txt)
 
 Game screen: cash
 = ゲーム画面: 所持金
@@ -37305,9 +38934,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day
 = ゲーム画面：各プレイヤーの元素資源と残りマナ、各ヒーローのレベル・経験値・スキル強化、キャンペーンのポイントと日数
 
-Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place
-= ゲーム画面: Mania Mode と Encore Mode のすべてのスロット (状態、キャラクター、ゾーン、ライフ、スコア、カオスエメラルド、コンティニュー、次のスペシャルステージ)。その場で変更します
-
 Game screen: every faction's money, influence, operations, research, boost, mission control and space resources
 = ゲーム画面: すべての勢力の資金、影響力、作戦、研究、ブースト、ミッションコントロール、宇宙資源
 
@@ -37319,9 +38945,6 @@ Game screen: every file in the flash with its coins, each party member's level, 
 
 Game screen: every party member's level, experience, attributes, skills and free points, and each inventory (rubles are the Money item). The save's gzip packing is opened and closed for you
 = ゲーム画面: すべてのパーティメンバーのレベル、経験値、能力値、スキル、未使用のポイント、および各インベントリ (ルーブルは Money アイテム)。セーブの gzip 圧縮は自動で展開され、再び圧縮されます
-
-Game screen: every player's gold and resources, and every hero's level, experience, attributes, spell points, movement, army (creature and count) and the skills they already have. Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8 or newer; the save's gzip packing is opened and closed for you
-= ゲーム画面: すべてのプレイヤーのゴールドと資源、すべてのヒーローのレベル、経験値、能力値、呪文ポイント、移動力、軍隊 (クリーチャーと数)、習得済みのスキル。Shadow of Death、Armageddon's Blade、Horn of the Abyss 1.8 以降が対象です。セーブの gzip 圧縮は自動で展開され、再び圧縮されます
 
 Game screen: every save slot's difficulty (Normal, Easy, Hard), health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo; equipment, items and the stage are shown. The freeware Cave Story's Profile.dat opens too
 = ゲーム画面: すべてのセーブスロットの難易度 (Normal、Easy、Hard)、体力、最大体力、Whimsical Stars、各武器の種類、レベル、エネルギー、弾薬。装備、アイテム、ステージも表示されます。フリーウェア版 Cave Story の Profile.dat も開けます
@@ -37404,15 +39027,6 @@ Game screen: funds, months and days passed, difficulty, scientists and engineers
 Game screen: gald, grade points, the records, all nine characters (level, experience, HP, TP and the stats) and every item. Gald is written in both places the game keeps it
 = ゲーム画面: ガルド、グレードポイント、記録、全 9 人のキャラクター (レベル、経験値、HP、TP、ステータス)、すべてのアイテム。ガルドはゲームが保持している 2 か所の両方に書き込まれます
 
-Game screen: gems and the stars on each campaign level. Property-list XML
-= ゲーム画面: ジェムと、各キャンペーンレベルのスター。プロパティリスト XML です
-
-Game screen: gems, the difficulty, the upgrade ranks and each hero's experience. Plain Lua text
-= ゲーム画面: ジェム、難易度、アップグレードランク、各ヒーローの経験値。プレーンな Lua テキストです
-
-Game screen: gems, the difficulty, the upgrade ranks, the consumables and each hero's experience. Plain Lua text
-= ゲーム画面: ジェム、難易度、アップグレードランク、消耗品、各ヒーローの経験値。プレーンな Lua テキストです
-
 Game screen: gil, Ability Points, consumables and materials, and Max crafting materials (99, 999 or 9999 per material); level and max HP shown. The save inside each slot picture is unpacked with a dictionary read from your own installed copy of the game and packed again with its CRC-32 rewritten; the autosave's ten saves are picked with Tools › Open another file in this archive
 = ゲーム画面: ギル、アビリティポイント、消耗品と素材、クラフト素材を最大に (素材ごとに 99、999 または 9999)。レベルと最大 HP も表示されます。各スロット画像内のセーブは、お使いの環境にインストールされたゲーム自身から読み取った辞書で展開し、CRC-32 を書き直して再び圧縮します。オートセーブの 10 個のセーブは ツール › このアーカイブ内の別のファイルを開く で選びます。ゲームで試験済み
 
@@ -37452,20 +39066,11 @@ Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secre
 Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seven gems, the abilities and keys, and the shop counters. The save's base64 lines are opened as one list of 1,000 values and written back the same way
 = ゲーム画面: ゴールド、レベル、経験値、HP、MP、ナイフと時計のアップグレード、7 つのジェム、アビリティとキー、ショップのカウンター。セーブの base64 の各行は 1,000 個の値からなる 1 つのリストとして開き、同じ形式で書き戻します
 
-Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file
-= ゲーム画面: キャラクターファイルのゴールド、レベル、経験値、4 つの能力値、使用可能な能力ポイントとパッシブスキルポイント、難易度とリーグ
-
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save
 = ゲーム画面: ゴールド、人気、カルマ、経験値、インベントリ全体 (材料、調合したポーション)。.pcsave は JSON にデコードし、保存時に再びエンコードします
 
 Game screen: gold, relic dust, soul, spire shards and every hero's level, experience and skill points. The save container is opened and packed again
 = ゲーム画面: ゴールド、レリックダスト、ソウル、スパイアシャード、すべてのヒーローのレベル、経験値、スキルポイント。セーブコンテナーを開き、再び圧縮します
-
-Game screen: gold, rubies, hero souls, ancient souls, zones reached, multipliers and every hero's and outsider's level. The save's base64 and deflate packing is handled
-= ゲーム画面: ゴールド、ルビー、ヒーローソウル、エンシェントソウル、到達したゾーン、倍率、すべてのヒーローとアウトサイダーのレベル。セーブの base64 と deflate の圧縮にも対応しています
-
-Game screen: gold, runs, wins, streaks and play time. The JSON held inside the save's strings is opened and written back as strings
-= ゲーム画面: ゴールド、ラン回数、勝利数、連勝数、プレイ時間。セーブの文字列に含まれる JSON は開き、文字列として書き戻します
 
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = ゲーム画面: ゴールド、道場のストック EXP、共有スキルポイント、ストックされた武器熟練度、城の木材、鉱物、布。Steam アカウント番号で復号して開き、保存時に再び暗号化します
@@ -37557,9 +39162,6 @@ Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP
 Game screen: money and face, cop and triad XP. The save is unscrambled and scrambled again, with its checksum, on save
 = ゲーム画面: 所持金と、面子、警察、三合会の XP。セーブはスクランブルを解除し、保存時にチェックサムとともに再びスクランブルします
 
-Game screen: money and the needs (hunger, thirst, fatigue, stress, urine, dirtiness); every other single value of the Easy Save 2 file by name
-= ゲーム画面: 所持金と欲求 (空腹、渇き、疲労、ストレス、尿意、汚れ)。Easy Save 2 ファイルのその他の単独の値はすべて名前付きで表示されます
-
 Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, the Zen Garden's plants, and the mini-game and puzzle trophies (with Win all buttons)
 = ゲーム画面: 所持金、アドベンチャーのレベルとクリア回数、Crazy Dave のショップ、物資、サバイバルの進行状況、禅の庭の植物、ミニゲームとパズルのトロフィー (「すべてクリア」ボタン付き)
 
@@ -37605,12 +39207,6 @@ Game screen: money, level, experience, the chosen rod and gear
 Game screen: money, level, experience, unspent attribute/skill/devotion points, attributes, skill ranks, item stacks and faction reputation; decrypted, then encrypted again with fresh checksums.
 = ゲーム画面: 所持金、レベル、経験値、未使用の能力・スキル・信仰ポイント、能力値、スキルランク、アイテムのスタック、勢力の評判。復号して開き、新しいチェックサムとともに再び暗号化します。
 
-Game screen: money, level, maximum health and health. The gzip wrapper is removed and put back and every other byte of the save is kept (weapons, parts and skills are not decoded yet)
-= ゲーム画面: 所持金、レベル、最大体力、体力。gzip のラップは取り除かれ、元に戻されます。セーブのその他すべてのバイトはそのまま保たれます (武器、パーツ、スキルはまだデコードしていません)
-
-Game screen: money, level, maximum health and health. The gzip wrapper is removed and put back and every other byte of the save is kept. Uses the Dead Island layout, which a Definitive Edition sample matched; no Riptide save has been checked yet
-= ゲーム画面: 所持金、レベル、最大体力、体力。gzip のラップは取り除かれ、元に戻されます。セーブのその他すべてのバイトはそのまま保たれます。Dead Island のレイアウトを使用しており、Definitive Edition のサンプルと一致しました。Riptide のセーブはまだ確認していません
-
 Game screen: money, level, prestige and experience, how many of each item you own, item tiers and their unlocks, and the journal's statistics; each value is changed in place and the file encrypted again on save
 = ゲーム画面: 所持金、レベル、プレステージ、経験値、所持している各アイテムの数、アイテムのティアとそのアンロック、ジャーナルの統計。各値はその場で変更し、保存時にファイルを再び暗号化します
 
@@ -37625,9 +39221,6 @@ Game screen: money, smoke bombs, poison, rope darts, arrows, bullets and snares.
 
 Game screen: money, stone, wood, skill points and the current mission
 = ゲーム画面: 所持金、石、木材、スキルポイント、現在のミッション
-
-Game screen: money, the three groups of skills and experience, BitNode, karma and HP. Open an exported save (bitburnerSave_*.json); the nested JSON inside it is handled
-= ゲーム画面: 所持金、3 つのスキルグループと経験値、BitNode、カルマ、HP。エクスポートしたセーブ (bitburnerSave_*.json) を開いてください。その中の入れ子の JSON にも対応しています
 
 Game screen: money; decrypted, with its checksum kept right, and every other value in the Tree
 = ゲーム画面: 所持金。復号して開き、チェックサムを正しく保ち、その他すべての値はツリーに表示されます
@@ -37674,9 +39267,6 @@ Game screen: permanent upgrade ranks, kills, wins and XP carried over. Plain XML
 Game screen: pg (money), the difficulty, each party member's level, experience, HP and MP, special ability points and the character stat raises, and how many of each item is in the bag; the SAVE header and zlib packing are handled
 = ゲーム画面: pg (所持金)、難易度、各パーティメンバーのレベル、経験値、HP、MP、特殊アビリティポイント、キャラクターのステータス上昇、バッグ内の各アイテムの数。SAVE ヘッダーと zlib 圧縮にも対応しています
 
-Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS
-= ゲーム画面: プレイ時間、シフト、遭遇回数、各地区の経験値と任務の星。プレーンな Unreal GVAS です
-
 Game screen: points (P) and every weapon variant and arm you own (generalprogress.bepis); level ranks and secrets in the level files
 = ゲーム画面: ポイント (P) と所持しているすべての武器バリエーションとアーム (generalprogress.bepis)。レベルのランクとシークレットはレベルファイルにあります
 
@@ -37695,9 +39285,6 @@ Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max cra
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition
 = ゲーム画面: スコア、ライフ、レベル、体力、マナ、4 つのステータス、使用可能なポイント、すべての武器の弾薬
 
-Game screen: scrap, Profit Factor, the Navigator's insight, difficulty settings and reputation with each faction; every other value is in the Tree. Read from the same save family as the Pathfinder games
-= ゲーム画面: スクラップ、Profit Factor、Navigator の洞察、難易度設定、各勢力との評判。その他のすべての値はツリーにあります。
-
 Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, population and levels, the squad level, and each squad member's level, XP, health, sanity and mutation points
 = ゲーム画面: スクラップ、武器パーツ、メドパック、Ark のアーティファクトポイント、人口とレベル、分隊レベル、各分隊メンバーのレベル、XP、体力、正気度、ミューテーションポイント
 
@@ -37712,9 +39299,6 @@ Game screen: silver, health, stamina, mana, hunger, thirst, sleep and the burnt 
 
 Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids
 = ゲーム画面: 各キャラクターのスキルポイント、経験値、レベル、インベントリの数量、クラフト資源のストックとセーフハウスの保管庫。アイテムはゲーム内 ID から名前を付けています
-
-Game screen: souls, coins, keys, health potions, the horsemen's powers, and the wrath and health shards of Strife and War
-= ゲーム画面: ソウル、コイン、鍵、体力ポーション、騎士たちの力、Strife と War の怒りと体力のシャード
 
 Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you
 = ゲーム画面: 使用可能な現金、オフショア口座、レベル、悪名ランクとポイント、スキルポイント、未使用のパークポイント、Continental コイン。セーブの XOR 暗号化、ブロックチェックサム、最終ハッシュは自動で処理されます
@@ -37770,9 +39354,6 @@ Game screen: the gold and the materials you own in each of the nine campaign slo
 Game screen: the level you have reached, every gem, both keys and the volumes; the gem and key counts, the completion rate and the checksum are written again
 = ゲーム画面: 到達したレベル、すべてのジェム、2 つの鍵、音量。ジェムと鍵の数、達成率、チェックサムは書き直されます
 
-Game screen: the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp (plain JSON; ship log and signals in the Tree)
-= ゲーム画面: ループのカウンター、食べたマシュマロの数、発射コード、Eye of the Universe へのワープ (プレーンな JSON。船のログと信号はツリーにあります)
-
 Game screen: the options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity; the checksums are written again
 = ゲーム画面: オプションとアンロック済みのエンディング、およびファイル内のすべてのセーブスロットの難易度、体力、セーブ回数とコンティニュー回数、射撃の統計、アイテムと数量を含むインベントリ全体。チェックサムは書き直されます
 
@@ -37784,9 +39365,6 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you
 = ゲーム画面: パーティのレベルと経験値、ゴールド、死亡回数。長さ前置の JSON は自動で展開し、再び圧縮します
-
-Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
-= ゲーム画面: プレイヤーのクレジット。セーブが保持する 3 か所 (情報行、プレイヤー勢力の口座、統計) すべてに書き込みます。その他はすべて XML ツリーにあります。.xml.gz を直接開き、再び圧縮します。
 
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = ゲーム画面: インベントリ内のすべての武器、コスチューム、アクセサリー、弾丸、素材の数量 (アイテム名付き)。セーブは AES-256 で暗号化されたブロックで (新しいバージョンでは末尾に HMAC あり)、自動で開き、再び封じられます
@@ -38198,9 +39776,6 @@ the exported save .txt
 
 the folder the game writes SAVE0.sav to (a Deltatraveler folder under LocalLow is searched; otherwise open the file with the file browser)
 = ゲームが SAVE0.sav を書き込むフォルダー (LocalLow 配下の Deltatraveler フォルダーを検索します。見つからない場合はファイルブラウザーでファイルを開いてください)
-
-thp_player_profile_adf (also in each slots folder)
-= thp_player_profile_adf (各 slots フォルダーにもあります)
 
 user1.dat, user2.dat … (users.dat lists the profiles)
 = user1.dat、user2.dat … (users.dat にプロフィールの一覧があります)
@@ -38943,17 +40518,11 @@ Close the game first. Edit one checkpoint at a time; the game reads Checkpoints\
 Close the game first. Item counts go up to 20; key items are single items. Techs, titles, recipes and the Collector's Book are not shown.
 = 先にゲームを閉じてください。アイテム数は20まで、キーアイテムは1個のみです。技、称号、レシピ、コレクターズブックは表示されません。
 
-Close the game first. Level and experience are separate numbers in the save: change them together. Skills that a hero already has can change level; heroes 'not hired' are the unused pool.
-= 先にゲームを閉じてください。レベルと経験値はセーブ内で別々の数値なので、一緒に変更してください。英雄がすでに持つスキルはレベルを変更できます。「未雇用」の英雄は未使用のプールです。
-
 Close the game first. Life counts quarters: 4 is one cell (the game's most is 15 cells, 60). The load menu's copy of life and energy is written again for you.
 = 先にゲームを閉じてください。ライフは4分の1単位です（4 = 1セル、ゲームの最大は15セル = 60）。ロードメニュー側のライフとエネルギーのコピーも書き直されます。
 
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = 先にゲームを閉じてください。お金は10で割って保存されます。ゲームの上限は99,990です。実績は表示されません。
-
-Close the game first. The Chaos Emerald number is a bit field: Green 1, Yellow 2, Purple 4, Pink 8, Grey 16, Blue 32, Red 64 (127 = all). Play times and the extras are not shown.
-= 先にゲームを閉じてください。カオスエメラルドの数値はビットフィールドです。緑 1、黄 2、紫 4、ピンク 8、灰 16、青 32、赤 64（127 = すべて）。プレイ時間とおまけは表示されません。
 
 Close the game first. The checksum is rewritten, and CODE.BIN beside LSW.BIN is rewritten with the stud count.
 = 先にゲームを閉じてください。チェックサムは書き直され、LSW.BIN の隣の CODE.BIN にもスタッド数が書き直されます。
@@ -39238,9 +40807,6 @@ Game screen: gold, level, experience towards the next level and the six force po
 Game screen: money, guild rank, and the totals the game keeps (money earned, enemies defeated, dungeons cleared, longest combo, time played)
 = ゲーム画面：所持金、ギルドランク、ゲームが記録する累計（獲得金額、撃破数、クリアしたダンジョン、最大コンボ、プレイ時間）
 
-Game screen: pesos. Every other inventory count and story flag is in the Tree
-= ゲーム画面：ペソ。その他の所持数やストーリーフラグはツリーにあります
-
 Guild rank
 = ギルドランク
 
@@ -39273,9 +40839,6 @@ SaveData<n>.sav from AppData\\Local\\CyberdimensionNeptunia4GoddessesOnline\\Sav
 
 Shots fired
 = 発砲数
-
-Slot<n>.sav from AppData\\Local\\Oregon\\Saved\\SaveGames (Profile.sav holds settings only). Your pesos. Every other inventory count and story flag is in the Tree under SaveData/DictionaryRaw. Close the game first.
-= AppData\Local\Oregon\Saved\SaveGames の Slot<n>.sav（Profile.sav は設定のみ）。所持ペソ。その他の所持数やストーリーフラグはツリーの SaveData/DictionaryRaw にあります。先にゲームを終了してください。
 
 Storage level
 = 倉庫レベル
@@ -39407,9 +40970,6 @@ autosave1.dat, manualsave0.dat, quicksave0.dat ... (the profile file next to the
 
 Raises common and uncommon resources to 200, rare ones to 35 and very rare ones to 15, the largest Resource Pouch capacities the Horizon wiki lists. Legendary resources, food, ammunition, outfits and key items are left alone.
 = 一般リソースと準レアリソースを 200、レア（希少）を 35、超レアを 15 にします。Horizon Wiki に載っているリソースポーチの最大容量です。伝説級のリソース、食料、弾薬、衣装、キーアイテムは変更しません。
-
-Game screen: money and pursuit bounty of a profile file (PC and PlayStation 2 layouts); the file's MD5 is made again on save
-= ゲーム画面：プロフィールファイルの所持金と手配報奨金（PC版とPlayStation 2版の形式）。保存時にファイルのMD5を再計算します。
 
 # src/app.rs and src/formats.rs (opening progress)
 Reading the file
@@ -42157,12 +43717,6 @@ Karma cap (0 to 9)
 
 Karma flower (0 or 1)
 = カルマの花(0か1)
-
-Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's salted checksum is made again and the file keeps its size
-= ゲーム画面: 各スラグキャットのキャンペーンのサイクル、食料、カルマ、カルマ上限、カルマの花。セーブのソルト付きチェックサムは作り直され、ファイルのサイズは変わりません
-
-sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
-= %USERPROFILE%\AppData\LocalLow\Videocult\Rain World の sav。各スラグキャットのキャンペーンのサイクル、食料、カルマ、カルマ上限、カルマの花。変更されるのはメインのコピーだけです(同じファイル内のバックアップは古い値のままです)。先にゲームを閉じてください。
 
 # Don't Starve Together screen
 Days into the season
@@ -45361,12 +46915,6 @@ Ki blast supers
 Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
 = 先にゲームを終了し、オフラインでのみ編集してください。オンラインモードはアカウントを確認します。暗号化とヘッダーの合計値は自動的にやり直されます。
 
-DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
-= Steam\userdata\<id>\454650\remote\DBXV2 の DBXV2.sav（バージョン 1.0 の暗号化セーブ。以降のバージョンも同じオフセットを使います）。ゼニ、TPメダル、各カスタムキャラクターのレベル、経験値、アトリビュートポイントと 6 つのアトリビュート。暗号化とヘッダーの合計値は自動的にやり直されます。編集はオフラインでのみ行ってください。オンラインモードはアカウントを確認します。先にゲームを終了してください。
-
-Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. The online modes check your account, so edit offline only
-= ゲーム画面：ゼニ、TPメダル、各カスタムキャラクターのレベル、経験値、アトリビュートポイントと 6 つのアトリビュート。暗号化されたセーブを開き、ヘッダーの合計値と MD5 とともに再び暗号化します。オンラインモードはアカウントを確認するため、編集はオフラインでのみ行ってください
-
 # Disgaea PC
 HIT
 = 命中
@@ -46220,12 +47768,6 @@ Game screen: the first player's health and food, and the size of every stack in 
 = ゲーム画面：最初のプレイヤーの体力と食事、ホットバーとバックパック（バッグ含む）の各スタックの数（名前はワールド自身のアイテム一覧から）。「クラフト素材を最大に」ボタン付き
 
 # Necesse
-players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
-= ワールドのセーブフォルダ内の players/<SteamID>.dat。キャラクターの体力とマナ、メインインベントリの各スタックの数量（スタック上限はアイテムごとに異なるので、ゲームが許す範囲にしてください）。先にゲームを終了してください。
-
-Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place)
-= ゲーム画面：ワールドのプレイヤーファイル（プレーンテキスト、その場で変更）から、キャラクターの体力とマナ、メインインベントリの各スタックの数量
-
 # F1 Manager 2022
 Manager
 = マネージャー
@@ -48185,9 +49727,6 @@ This Terraria player was saved by a version older than 1.4 (file version {0}), s
 
 This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
 = この Terraria のワールドは 1.4 より前のバージョンで保存されています(ファイルバージョン {0})。そのため 16 進表示になります。現在のゲームでワールドを読み込み、一度ゲームに保存させると、ゲーム画面で開けるようになります。
-
-This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
-= このセーブはこのコンピューターの空きメモリでは全体を開けないほど大きいため、プレイヤーのクレジットだけを読み取って編集します。ファイルの残りはそのまま保たれます。
 
 # src/game_ui/simple/spec_texts.rs
 
@@ -56097,12 +57636,6 @@ Tower {0}
 Championship {0}
 = 選手権 {0}
 
-Your faction's account
-= 自分の勢力の口座
-
-Ships, stations and wares are in the Advanced tab.
-= 船、ステーション、商品は「詳細」タブにあります。
-
 What the Avenger has in storage.
 = アベンジャーの倉庫にある物。
 
@@ -62909,9 +64442,6 @@ Ice made
 Bottles (ml)
 = ボトル（ml）
 
-Spices
-= スパイス
-
 Storage room limits
 = 倉庫の上限
 
@@ -62930,6 +64460,115 @@ Lisa
 Lumber
 = 木材
 
+# Disney Epic Mickey: Rebrushed
+
+Slot<n>_AutoSave<n>.sav, one set of files per slot. E-tickets, health, paint, thinner, guardians and sketches. Close the game first.
+= Slot<n>_AutoSave<n>.sav。スロットごとに一組のファイルがあります。Eチケット、体力、ペイント、うすめ液、ガーディアン、スケッチ。先にゲームを閉じてください。
+Game screen: e-tickets, health, paint, thinner, guardians and sketches
+= ゲーム画面: Eチケット、体力、ペイント、うすめ液、ガーディアン、スケッチ
+E-tickets
+= Eチケット
+Thinner
+= うすめ液
+Guardians
+= ガーディアン
+Anvil sketches
+= 金床のスケッチ
+TV sketches
+= テレビのスケッチ
+Watch sketches
+= 時計のスケッチ
+What Mickey can hold
+= ミッキーが持てる上限
+
+# Carnivores 2
+
+trophy00.sav to trophy05.sav in the game's folder, one file per hunter. Points. Close the game first.
+= ゲームフォルダーの trophy00.sav から trophy05.sav。ハンターごとに 1 ファイルです。ポイント。先にゲームを閉じてください。
+Game screen: points
+= ゲーム画面: ポイント
+Shots
+= 発射数
+
+# Thief (2014)
+
+Thief<slot>C.sav, the last checkpoint of the slot, or another Thief<slot> file next to it. Only supplies you have already found are listed. Gold, focus points, arrows, food and poppies. Close the game first.
+= スロットの最後のチェックポイント Thief<slot>C.sav、または同じ場所にある別の Thief<slot> ファイル。すでに見つけた補給品だけが表示されます。ゴールド、フォーカスポイント、矢、食料、ケシの花。先にゲームを閉じてください。
+Game screen: gold, focus points, arrows, food and poppies
+= ゲーム画面: ゴールド、フォーカスポイント、矢、食料、ケシの花
+Focus points
+= フォーカスポイント
+Sawtooth arrows
+= ノコギリ刃の矢
+Blunt arrows
+= 鈍い矢
+Blast arrows
+= 爆発の矢
+Choke arrows
+= 窒息の矢
+Poppies
+= ケシの花
+
+Mickey
+= ミッキー
+
+# Agents of Mayhem
+
+aom_save.sf_pc, one file for the whole game. Cash, intel, dark matter and tech. Close the game first.
+= aom_save.sf_pc。ゲーム全体で 1 ファイルです。現金、情報、ダークマター、テック。先にゲームを閉じてください。
+Game screen: cash, intel, dark matter and tech
+= ゲーム画面: 現金、情報、ダークマター、テック
+Agency
+= エージェンシー
+Dark matter cores
+= ダークマターコア
+Dark matter shards
+= ダークマターの欠片
+Common tech
+= 一般的なテック
+Rare tech A
+= レアテック A
+Rare tech B
+= レアテック B
+Rare tech C
+= レアテック C
+
+# Grand Theft Auto 2
+
+plyslot0.svg to plyslot7.svg in the player folder, one file per player. Cash, lives, multiplier, health and ammo. Close the game first.
+= player フォルダーの plyslot0.svg から plyslot7.svg。プレイヤーごとに 1 ファイルです。現金、残機、倍率、体力、弾薬。先にゲームを閉じてください。
+Game screen: cash, lives, multiplier, health and ammo
+= ゲーム画面: 現金、残機、倍率、体力、弾薬
+Multiplier
+= 倍率
+Electro gun
+= エレクトロガン
+Electro baton
+= スタンバトン
+Silenced machine gun
+= 消音マシンガン
+Dual pistols
+= 2丁拳銃
+
+# Worms 3D
+
+SaveGame.xom from the game's Data folder. Weapons, maps, challenges and voices. Close the game first.
+= ゲームの Data フォルダーにある SaveGame.xom。武器、マップ、チャレンジ、ボイス。先にゲームを閉じてください。
+Game screen: weapons, maps, challenges and voices
+= ゲーム画面: 武器、マップ、チャレンジ、ボイス
+Gravestones
+= 墓石
+Wormapedia
+= Wormapedia
+Fortapedia
+= Fortapedia
+
+# Worms Forts: Under Siege
+
+SaveGame.xom from the game's Data folder. Weapons, missions, maps, hats and flags. Close the game first.
+= ゲームの Data フォルダーにある SaveGame.xom。武器、ミッション、マップ、帽子、旗。先にゲームを閉じてください。
+Game screen: weapons, missions, maps, hats and flags
+= ゲーム画面: 武器、ミッション、マップ、帽子、旗
 Opened
 = 開放済み
 
@@ -62941,9 +64580,6 @@ Rack
 
 Immune
 = 無効
-
-Fists
-= 素手
 
 Thrown
 = 投擲武器
@@ -63047,6 +64683,14 @@ Tower
 Defensive
 = 防御
 
+# Rayman Redemption
+
+rayrede1.txt to rayrede3.txt from %LOCALAPPDATA%\\RaymanRedemption, one file per slot. Tings, lives and health. Close the game first.
+= %LOCALAPPDATA%\RaymanRedemption の rayrede1.txt～rayrede3.txt（スロットごとに 1 ファイル）。Tings、残機、体力。先にゲームを閉じてください。
+Game screen: tings, lives and health
+= ゲーム画面: Tings、残機、体力
+Rayman
+= レイマン
 save.<n> from %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item. Close the game first.
 = %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete の save.<n>。ヘル、ジュースバーの在庫、各キャラクターのレベル・経験値・マナ・カルマ・基本ステータス、各アイテムのステータス。先にゲームを終了してください。
 
@@ -63349,3 +64993,399 @@ This save fits more than one game:
 
 These games keep their saves the same way. Pick the one you play.
 = これらのゲームはセーブの形式が同じです。遊んでいるゲームを選んでください。
+
+A .fsav file from Documents\\Of Orcs and Men. Extra points add to the attributes a hero gets by levelling up: each point of endurance is 20 health. Close the game first.
+= ドキュメント\Of Orcs and Men の .fsav ファイルです。追加ポイントは、レベルアップで得た能力値に加算されます。持久力 1 ポイントにつき体力が 20 増えます。先にゲームを終了してください。
+
+Game screen: favor points, and for Arkail and Styx the experience, extra attribute points and skill points
+= ゲーム画面：好意ポイント、Arkail と Styx の経験値、追加の能力値ポイント、スキルポイント
+
+Favor points
+= 好意ポイント
+
+Extra strength
+= 追加の筋力
+
+Extra endurance
+= 追加の持久力
+
+Extra agility
+= 追加の敏捷性
+
+Extra mind
+= 追加の精神
+
+A gameNN.gam file, from the SAVEGAME folder of the game or Documents\\Anno 1602 History Edition. Also for 1602 A.D. Stocks are in tons. A city's warehouses take nothing more in while a stock is above what they hold. Close the game first.
+= ゲームの SAVEGAME フォルダーまたは ドキュメント\Anno 1602 History Edition の gameNN.gam ファイルです。1602 A.D. にも対応しています。在庫の単位はトンです。都市の倉庫の容量を超えている間は、その品物は搬入されません。先にゲームを終了してください。
+
+Game screen: money, the goods in every city's warehouse, and the rivals' money and treaties
+= ゲーム画面：所持金、各都市の倉庫の品物、ライバルの所持金と条約
+
+Wool
+= 羊毛
+
+Sugar cane
+= サトウキビ
+
+Cattle
+= 家畜
+
+Tobacco products
+= タバコ製品
+
+Spices
+= 香辛料
+
+Cocoa
+= カカオ
+
+Peace with you
+= あなたとの和平
+
+Trade with you
+= あなたとの交易
+
+Inhabitants
+= 住民
+
+Raw materials and weapons
+= 原料と武器
+
+MainData.dat, from Steam\\userdata\\<account>\\200170\\remote. The credits left for the shop are the ones earned less the ones spent. Close the game first, and turn off Steam Cloud for it before you copy an edited save back.
+= Steam\userdata\<account>\200170\remote の MainData.dat です。ショップで使えるクレジットは、獲得分から使用分を引いた値です。先にゲームを終了し、編集したセーブを戻す前にこのゲームの Steam クラウドをオフにしてください。
+
+Game screen: credits earned and spent, and the record of every worm
+= ゲーム画面：獲得・使用クレジットと各ワームの成績
+
+Credits earned
+= 獲得クレジット
+
+Enemies drowned
+= 溺れさせた敵
+
+Most damage in a turn
+= 1 ターンの最大ダメージ
+
+Crates collected
+= 回収した箱
+
+# DuckTales: Remastered
+
+save0.sav from %APPDATA%\\Wayforward Technologies\\DuckTales, one file per slot. Money. Close the game first.
+= %APPDATA%\Wayforward Technologies\DuckTales の save0.sav（スロットごとに 1 ファイル）。お金。先にゲームを閉じてください。
+Scrooge
+= スクルージ
+
+# Kaze and the Wild Masks
+
+savefile.kaz from the game's Steam cloud folder. Levels. Close the game first.
+= ゲームの Steam クラウドフォルダーにある savefile.kaz。ステージ。先にゲームを閉じてください。
+Game screen: levels
+= ゲーム画面: ステージ
+Bonus 1
+= ボーナス 1
+Bonus 2
+= ボーナス 2
+
+# Ben 10: Power Trip
+
+SaveData0.save from AppData\\LocalLow\\PHL Collective\\Ben 10-2. Alien points and alien upgrades. Close the game first.
+= AppData\LocalLow\PHL Collective\Ben 10-2 の SaveData0.save。エイリアンポイント、エイリアンの強化。先にゲームを閉じてください。
+Game screen: alien points and alien upgrades
+= ゲーム画面: エイリアンポイント、エイリアンの強化
+Alien points
+= エイリアンポイント
+Alien upgrades (0 to 3)
+= エイリアンの強化（0～3）
+Heatblast
+= Heatblast
+Four Arms
+= Four Arms
+Cannonbolt
+= Cannonbolt
+Grey Matter
+= Grey Matter
+Wildvine
+= Wildvine
+XLR8
+= XLR8
+Upgrade (Mechamorph)
+= Upgrade (Mechamorph)
+Diamondhead
+= Diamondhead
+Overflow
+= Overflow
+Stinkfly
+= Stinkfly
+Omnitrix
+= Omnitrix
+
+# Gato Roboto
+
+save0.ini to save2.ini from %LOCALAPPDATA%\\GatoRoboto_patch_1_1\\default. Maximum health and palettes. Close the game first.
+= %LOCALAPPDATA%\GatoRoboto_patch_1_1\default の save0.ini～save2.ini。最大体力、パレット。先にゲームを閉じてください。
+Game screen: maximum health and palettes
+= A最大体力、パレット
+Palette 2
+= パレット 2
+Palette 3
+= パレット 3
+Palette 4
+= パレット 4
+Palette 5
+= パレット 5
+Palette 6
+= パレット 6
+Palette 7
+= パレット 7
+Palette 8
+= パレット 8
+Palette 9
+= パレット 9
+Palette 10
+= パレット 10
+Palette 11
+= パレット 11
+Palette 12
+= パレット 12
+Palette 13
+= パレット 13
+Palette 14
+= パレット 14
+Palette 15
+= パレット 15
+Palettes
+= パレット
+K
+= K
+Z
+= Z
+Kiki
+= キキ
+*.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
+= Documents\My Games\Amnesia Rebirth\Main\<user> の *.sav。タシが持っているすべての物の数（マッチブック、オイル、アヘンチンキなど）。先にゲームを終了してください。
+
+Game screen: the amount of everything Tasi carries: matchbooks, oil, laudanum and the rest
+= ゲーム画面: タシが持っているすべての物の数（マッチブック、オイル、アヘンチンキなど）
+
+*.sav from Documents\My Games\Amnesia The Bunker\Main\<user>. Health, generator fuel, and the amount of everything in your bag, ammunition included. Close the game first.
+= Documents\My Games\Amnesia The Bunker\Main\<user> の *.sav。体力、発電機の燃料、弾薬を含むバッグの中のすべての物の数。先にゲームを終了してください。
+
+Game screen: health, generator fuel, and the amount of everything in your bag, ammunition included
+= ゲーム画面: 体力、発電機の燃料、弾薬を含むバッグの中のすべての物の数
+
+SaveGameData_*.sav from %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Energy, crafting resources, loaded ammo, and every stack in your inventory and storage. Close the game first.
+= %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number> の SaveGameData_*.sav。エネルギー、クラフト素材、装填済みの弾、所持品と保管庫のすべてのスタック。先にゲームを終了してください。
+
+Game screen: energy, crafting resources, loaded ammo, and every stack in your inventory and storage
+= ゲーム画面: エネルギー、クラフト素材、装填済みの弾、所持品と保管庫のすべてのスタック
+
+AutoSave*.ism from %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Health, the pills taken, and ammo for every weapon. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind の AutoSave*.ism。体力、飲んだ薬の数、すべての武器の弾薬。先にゲームを終了してください。
+
+Game screen: health, the pills taken, and ammo for every weapon
+= ゲーム画面: 体力、飲んだ薬の数、すべての武器の弾薬
+
+SaveSlot*.sav from %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>. Faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings. Close the game first.
+= %LOCALAPPDATA%\SHf\Saved\SaveGames\<number> の SaveSlot*.sav。信仰、体力・スタミナ・正気度の強化、武器の耐久値、回復アイテム、お供え物。先にゲームを終了してください。
+
+Game screen: faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings
+= ゲーム画面: 信仰、体力・スタミナ・正気度の強化、武器の耐久値、回復アイテム、お供え物
+
+Henri
+= アンリ
+
+Hinako
+= 雛子
+
+Generator fuel
+= 発電機の燃料
+
+Chemicals or metal scraps (1)
+= 化学薬品または金属くず (1)
+
+Chemicals or metal scraps (2)
+= 化学薬品または金属くず (2)
+
+Health pills
+= 体力の薬
+
+Stamina pills
+= スタミナの薬
+
+Speed pills
+= スピードの薬
+
+Stealth pills
+= ステルスの薬
+
+Loaded pistol rounds
+= ピストルに装填済みの弾
+
+Loaded shotgun shells
+= ショットガンに装填済みの弾
+
+Loaded flares
+= 装填済みの信号弾
+
+Flashlight charge
+= 懐中電灯の残量
+
+Stamina upgrades
+= スタミナ強化
+
+Sanity upgrades
+= 正気度強化
+
+Dark Shrine weapons
+= 闇の社の武器
+
+# Disney Bolt
+
+Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
+= %APPDATA%\Disney Interactive Studios\Disney Bolt\storage の Saved Game ファイル。体力強化、パワー強化、ミニゲーム。先にゲームを閉じてください。
+Game screen: health upgrades, power upgrades and mini-games
+= D体力強化、パワー強化、ミニゲーム
+Power upgrades (Bolt)
+= パワー強化（ボルト）
+Power upgrades (Penny)
+= パワー強化（ペニー）
+
+# Spider-Man: Friend or Foe
+
+SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
+= Documents\Activision\Spider-Man FoF\Saved Games の SavedGame ファイル。テックトークン、相棒の強化。先にゲームを閉じてください。
+Game screen: tech tokens and sidekick upgrades
+= mテックトークン、相棒の強化
+Tech tokens
+= テックトークン
+Sidekicks
+= 相棒
+Tangaroa
+= タンガロア
+Egypt
+= エジプト
+Transylvania
+= トランシルヴァニア
+Nepal
+= ネパール
+Silver Sable
+= シルバーセーブル
+Prowler
+= プラウラー
+Black Cat
+= ブラックキャット
+Doctor Octopus
+= ドクター・オクトパス
+Venom
+= ヴェノム
+*.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious の *.savegame。所持金、体力、アーマー、クラフト素材、バッグの中と武器の中の弾薬。先にゲームを終了してください。
+
+Game screen: cash, health, armor, crafting materials, and the ammo in your bag and in your weapons
+= ゲーム画面: 所持金、体力、アーマー、クラフト素材、バッグの中と武器の中の弾薬
+
+PopSaveGame*.AlkSave from Documents\My Games\Prince Of Persia The Lost Crown\Saves. Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades. Close the game first.
+= Documents\My Games\Prince Of Persia The Lost Crown\Saves の PopSaveGame*.AlkSave。時の結晶、クセルクセスのコイン、矢、回復薬、護符の枠、強化。先にゲームを終了してください。
+
+Game screen: Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades
+= ゲーム画面: 時の結晶、クセルクセスのコイン、矢、回復薬、護符の枠、強化
+
+AutoSave.sav from Documents\We Happy Few\SaveGames\<slot>. The amount and condition of everything you carry or keep in the stash, and the skills you have learned. Close the game first.
+= Documents\We Happy Few\SaveGames\<slot> の AutoSave.sav。持ち物と保管庫にあるすべての物の数と状態、習得したスキル。先にゲームを終了してください。
+
+Game screen: the amount and condition of everything you carry or keep in the stash, and the skills you have learned
+= ゲーム画面: 持ち物と保管庫にあるすべての物の数と状態、習得したスキル
+
+Rounds loaded, primary weapon
+= 装填済みの弾、メイン武器
+
+Condition, primary weapon
+= 状態、メイン武器
+
+Rounds loaded, sidearm
+= 装填済みの弾、サイドアーム
+
+Condition, sidearm
+= 状態、サイドアーム
+
+Sargon
+= サルゴン
+
+Time Crystals
+= 時の結晶
+
+Xerxes Coins
+= クセルクセスのコイン
+
+Azure Damascus Ingots
+= 紺碧のダマスカス鋼
+
+Soma Tree Petals
+= ソーマの樹の花びら
+
+Sword upgrades
+= 剣の強化
+
+Bow upgrades
+= 弓の強化
+
+Quiver upgrades
+= 矢筒の強化
+
+Healing potion upgrades
+= 回復薬の強化
+
+Healing effect upgrades
+= 回復効果の強化
+
+Amulet slots
+= 護符の枠
+
+Holster
+= ホルスター
+
+Pneumatic Stash
+= 気送管の保管庫
+
+*MuseDashSaves.sav from %LOCALAPPDATA%\Steam\MuseDash. Experience and the pieces won for every character and elfin. Close the game first.
+= %LOCALAPPDATA%\Steam\MuseDash の *MuseDashSaves.sav。経験値と、各キャラクターとエルフィンのために獲得した欠片。先にゲームを終了してください。
+
+Game screen: experience and the pieces won for every character and elfin
+= ゲーム画面: 経験値と、各キャラクターとエルフィンのために獲得した欠片
+
+Elfins
+= エルフィン
+
+saveFile*.uberstate from %LOCALAPPDATA%\Ori and the Will of The Wisps. Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards. Close the game first.
+= %LOCALAPPDATA%\Ori and the Will of The Wisps の saveFile*.uberstate。スピリットライト、ゴーレク鉱石、キーストーン、体力、エネルギー、難易度、能力、スピリットの欠片。先にゲームを終了してください。
+
+Game screen: Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards
+= ゲーム画面: スピリットライト、ゴーレク鉱石、キーストーン、体力、エネルギー、難易度、能力、スピリットの欠片
+
+Spirit Light
+= スピリットライト
+
+Gorlek Ore
+= ゴーレク鉱石
+
+Shard slots
+= 欠片の枠
+
+DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id> の DATA。各戦士の活力、筋力、速さ、投げダメージ。先にゲームを終了してください。
+
+Game screen: vigour, strength, speed and throwing damage of every warrior
+= ゲーム画面: 各戦士の活力、筋力、速さ、投げダメージ
+
+Warriors
+= 戦士
+
+Vigour
+= 活力
+
+Throw damage
+= 投げダメージ
+
+%LOCALAPPDATA%\Ori and the Will of The Wisps
+= %LOCALAPPDATA%\Ori and the Will of The Wisps

@@ -25,6 +25,9 @@ mod ready_or_not;
 mod wreckfest;
 mod wwz;
 mod jedi;
+mod cotw;
+mod rain_world;
+mod necesse;
 mod spire;
 mod spire2;
 mod tarkov;
@@ -59,6 +62,8 @@ mod larian;
 mod last_epoch;
 mod nwn;
 mod lego;
+mod lego_tcs;
+mod xenoverse2;
 mod octopath;
 mod palworld;
 mod enshrouded;
@@ -182,13 +187,20 @@ mod torment;
 mod story;
 mod totalwar;
 mod trucks;
+mod death_must_die;
+mod heroes3;
+mod nfsmw;
 mod x4;
 mod mgsv;
 mod mhrise;
+mod tick_groups;
 mod tunic;
+mod outer_wilds;
+mod kingdom_rush;
 mod crosscode;
 mod hyper_light;
 mod messenger;
+mod my_summer_car;
 mod monster_train;
 mod hellpoint;
 mod evil_west;
@@ -205,6 +217,7 @@ mod schedule1;
 mod mhwilds;
 mod ffpr;
 mod roads;
+mod rogue_trader;
 pub mod rpgmaker;
 mod woh;
 mod workshop;
@@ -307,7 +320,6 @@ pub enum Game {
     Borderlands3,
     Wonderlands,
     TruckSim,
-    X4,
     Mgsv,
     TotalWar,
     GrimDawn,
@@ -402,7 +414,6 @@ impl Game {
             Game::Astroneer => "Astroneer",
             Game::DarkestDungeon2 => "Darkest Dungeon II",
             Game::GreenHell => "Green Hell",
-            Game::X4 => "X4: Foundations",
             Game::Hogwarts | Game::HogwartsDb => "Hogwarts Legacy",
             Game::DyingLight2 => "Dying Light 2",
             Game::Simple(i) => simple::game_name(i),
@@ -461,7 +472,6 @@ impl Game {
             Game::Borderlands | Game::Borderlands3 => crate::i18n::tx("Vault Hunter"),
             Game::Wonderlands => crate::i18n::tx("Hero"),
             Game::TruckSim => crate::i18n::tx("Driver"),
-            Game::X4 => crate::i18n::tx("Pilot"),
             Game::Mgsv => crate::i18n::tx("Commander"),
             Game::TotalWar => crate::i18n::tx("Campaign"),
             Game::GrimDawn | Game::TitanQuest | Game::Torchlight1 | Game::Torchlight2 => crate::i18n::tx("Character"),
@@ -548,7 +558,6 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "RE Engine save" if dashboards::ree_slots(root).is_some() => Game::Onimusha,
         "RE Engine save" if screens2::is_re_slot(root) => Game::ReSlot,
         ".NET BinaryFormatter stream" if screens2::is_green_hell(root) => Game::GreenHell,
-        "XML" if x4::is_x4(root) => Game::X4,
         k if k == crate::fmt::mgsv::KIND => Game::Mgsv,
         _ if screens2::is_hogwarts(root) => Game::Hogwarts,
         "SQLite database" if screens2::is_hogwarts_db(root) => Game::HogwartsDb,
@@ -594,7 +603,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "God of War save" => Game::Gow2018,
         "God of War Ragnarök save" => Game::GowRagnarok,
         "Cairn save" => Game::Cairn,
-        crate::fmt::borderlands::KIND_BL2 | crate::fmt::borderlands::KIND_TPS => Game::Borderlands,
+        crate::fmt::borderlands::KIND_BL2 | crate::fmt::borderlands::KIND_TPS | crate::fmt::borderlands::KIND_KEEP => Game::Borderlands,
         crate::fmt::borderlands3::KIND | crate::fmt::borderlands3::KIND_PROFILE => Game::Borderlands3,
         crate::fmt::borderlands3::KIND_WL | crate::fmt::borderlands3::KIND_WL_PROFILE => Game::Wonderlands,
         // The trucking games before Euro Truck Simulator 2 have screens of their own.
@@ -1128,7 +1137,6 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::Borderlands3 => borderlands::show3(ui, cx),
         Game::Wonderlands => borderlands::show_wl(ui, cx),
         Game::TruckSim => trucks::show(ui, cx),
-        Game::X4 => x4::show(ui, cx),
         Game::Mgsv => mgsv::show(ui, cx),
         Game::TotalWar => totalwar::show(ui, cx),
         Game::GrimDawn => arpg::grim_dawn(ui, cx),
@@ -2443,8 +2451,6 @@ mod tests {
         assert_eq!(detect(crate::fmt::sii::KIND, &json!({})), Some(Game::TruckSim));
         assert_eq!(detect(crate::fmt::mgsv::KIND, &json!({})), Some(Game::Mgsv));
         assert_eq!(detect(crate::fmt::totalwar::KIND, &json!({})), Some(Game::TotalWar));
-        assert_eq!(detect("XML", &json!({"savegame": {"info": {"player": {"@money": 1}, "game": {"@build": 1, "@id": "X4"}}, "factions": {}}})), Some(Game::X4));
-        assert_ne!(detect("XML", &json!({"savegame": {"info": {"player": {"@money": 1}, "game": {"@build": 1}}, "factions": {}}})), Some(Game::X4));
         assert_eq!(detect("Fallout 2 save", &json!({"Save": {}})), Some(Game::Fallout12));
         assert_eq!(detect("Deus Ex map save", &json!({})), Some(Game::DeusEx));
         assert_eq!(detect(crate::fmt::infinity::KIND, &json!({})), Some(Game::Infinity));

@@ -1,0 +1,26 @@
+name = "Worms Revolution"
+tab = "Team"
+accent = [200, 110, 60]
+kind = "Worms Revolution save"
+markers = ["/Team/Credits earned"]
+subtitle = '''MainData.dat, from Steam\userdata\<account>\200170\remote. The credits left for the shop are the ones earned less the ones spent. Close the game first, and turn off Steam Cloud for it before you copy an edited save back.'''
+tiles = [
+    ["Credits earned", "/Team/Credits earned"],
+    ["Credits spent", "/Team/Credits spent"],
+]
+
+[[tables]]
+title = "Worms"
+path = "/Worms"
+cols = [
+    ["Class", "/Class"],
+    ["Kills", "/Kills"],
+    ["Deaths", "/Deaths"],
+    ["Enemies drowned", "/Enemies drowned"],
+    ["Damage dealt", "/Damage dealt"],
+    ["Most damage in a turn", "/Most damage in a turn"],
+    ["Wins", "/Wins"],
+    ["Losses", "/Losses"],
+    ["Shots fired", "/Shots fired"],
+    ["Crates collected", "/Crates collected"],
+]

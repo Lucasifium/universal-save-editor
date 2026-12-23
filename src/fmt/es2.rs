@@ -6,8 +6,9 @@
 //!       | anything else                           (lists and dictionaries: kept as they are)
 //! ```
 //!
-//! Single floats, whole numbers, true/false and texts are shown by tag and can be changed;
-//! vectors, colours, transforms and collections are left exactly as they were. Worked out from
+//! Single floats, whole numbers, true/false and texts are shown by tag and can be changed, and so
+//! are the bolts of a part (a list of texts such as `int(8)`, one per bolt); vectors, colours,
+//! transforms and other collections are left exactly as they were. Worked out from
 //! public My Summer Car saves.
 //!
 //! An inventory (Dead in Bermuda) is `S`, 0xFF, a u32 type hash, 0 and a u32 count, then that many
@@ -30,6 +31,8 @@ enum Ty {
     I32,
     Bool,
     Str,
+    /// How tight each bolt of a part is, 0 to 8.
+    Bolts,
 }
 
 #[derive(Clone, Debug)]
@@ -98,6 +101,30 @@ fn write_len(mut n: usize, out: &mut Vec<u8>) {
     }
 }
 
+/// The tightest a bolt gets.
+pub const TIGHT: i64 = 8;
+/// The leaf of bolt `k` of entry `i` is `i + (k + 1) * BOLT`.
+const BOLT: usize = 1 << 20;
+
+/// `'S', 0xFF, u32 type hash, u8 0, u32 count, texts, '{'`, each text being `int(N)`.
+fn bolts(b: &[u8]) -> Option<Vec<i64>> {
+    if b.first_chunk::<2>()? != b"S\xFF" || u32::from_le_bytes(b.get(2..6)?.try_into().ok()?) != STRING || b[b.len() - 1] != b'{' {
+        return None;
+    }
+    let count = u32::from_le_bytes(b.get(7..11)?.try_into().ok()?);
+    if count > 100 {
+        return None; // no part has that many, and the leaf ids have to stay small
+    }
+    let mut p = 11;
+    let mut out = vec![];
+    for _ in 0..count {
+        let n = read_len(b, &mut p)?;
+        out.push(std::str::from_utf8(b.get(p..p + n)?).ok()?.strip_prefix("int(")?.strip_suffix(')')?.parse().ok()?);
+        p += n;
+    }
+    (p + 1 == b.len()).then_some(out)
+}
+
 fn entries(d: &[u8]) -> Option<Vec<Entry>> {
     let mut out = vec![];
     let mut p = 0;
@@ -131,7 +158,7 @@ fn entries(d: &[u8]) -> Option<Vec<Entry>> {
                 _ => None,
             }
         } else {
-            None
+            (tag.ends_with("Bolts") && bolts(b).is_some()).then_some(Ty::Bolts)
         };
         out.push(Entry { tag, start, body, end, ty });
         p = end;
@@ -144,6 +171,9 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 fn value(d: &[u8], e: &Entry) -> Option<Value> {
+    if e.ty? == Ty::Bolts {
+        return bolts(&d[e.body..e.end]).map(Value::from);
+    }
     let v = &d[e.body + 5..e.end - 1];
     Some(match e.ty? {
         Ty::F32 => f32_value(f32::from_le_bytes(v.try_into().ok()?)),
@@ -154,6 +184,7 @@ fn value(d: &[u8], e: &Entry) -> Option<Value> {
             let n = read_len(v, &mut q)?;
             Value::String(String::from_utf8_lossy(&v[q..q + n]).into_owned())
         }
+        Ty::Bolts => return None,
     })
 }
 
@@ -184,20 +215,46 @@ impl B {
                 write_len(s.len(), &mut body);
                 body.extend(s.as_bytes());
             }
+            Ty::Bolts => return Err("This value can't be changed".into()),
         }
+        Ok(self.finish(e, body))
+    }
+
+    fn encode_bolts(&self, e: &Entry, changes: &[(usize, &Value)]) -> Result<Vec<u8>, String> {
+        let b = &self.raw[e.body..e.end];
+        let mut all = bolts(b).ok_or("This value can't be changed")?;
+        for (k, v) in changes {
+            *all.get_mut(*k).ok_or("There is no such bolt")? = v.as_i64().ok_or("Must be a whole number")?;
+        }
+        let mut body = b[..11].to_vec();
+        for n in all {
+            let s = format!("int({n})");
+            write_len(s.len(), &mut body);
+            body.extend(s.as_bytes());
+        }
+        Ok(self.finish(e, body))
+    }
+
+    /// The whole entry around a new body.
+    fn finish(&self, e: &Entry, mut body: Vec<u8>) -> Vec<u8> {
         body.push(b'{');
         let mut out = self.raw[e.start..e.body - 4].to_vec();
         out.extend((body.len() as u32).to_le_bytes());
         out.extend(body);
-        Ok(out)
+        out
     }
 }
 
 impl Backend for B {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut by: HashMap<usize, &Value> = HashMap::new();
+        let mut parts: HashMap<usize, Vec<(usize, &Value)>> = HashMap::new();
         let mut raw = self.raw.clone();
         for (id, v) in changes {
+            if *id >= BOLT {
+                parts.entry(id % BOLT).or_default().push((id / BOLT - 1, v));
+                continue;
+            }
             by.insert(*id, v);
             if let Some(at) = id.checked_sub(self.entries.len()).and_then(|i| self.numbers.get(i)) {
                 let n = v.as_i64().and_then(|n| i32::try_from(n).ok()).ok_or("Must be a whole number")?;
@@ -206,9 +263,10 @@ impl Backend for B {
         }
         let mut out = Vec::with_capacity(self.raw.len());
         for (i, e) in self.entries.iter().enumerate() {
-            match by.get(&i) {
-                Some(v) => out.extend(self.encode(e, v)?),
-                None => out.extend_from_slice(&raw[e.start..e.end]),
+            match (by.get(&i), parts.get(&i)) {
+                (Some(v), _) => out.extend(self.encode(e, v)?),
+                (_, Some(c)) => out.extend(self.encode_bolts(e, c)?),
+                _ => out.extend_from_slice(&raw[e.start..e.end]),
             }
         }
         Ok(out)
@@ -220,6 +278,9 @@ impl Backend for B {
         }
     }
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
+        if leaf >= BOLT {
+            return if v.as_i64().is_some_and(|n| (0..=TIGHT).contains(&n)) { Ok(()) } else { Err("Must be a whole number from 0 to 8".into()) };
+        }
         match self.kind(leaf) {
             Some(Ty::F32) if v.as_f64().is_some_and(f64::is_finite) => Ok(()),
             Some(Ty::I32) if v.as_i64().is_some_and(|n| i32::try_from(n).is_ok()) => Ok(()),
@@ -238,7 +299,7 @@ impl Backend for B {
 
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let entries = entries(d)?;
-    entries.iter().any(|e| e.ty.is_some()).then_some(())?;
+    (entries.len() < BOLT && entries.iter().any(|e| e.ty.is_some())).then_some(())?;
     let mut root = Map::new();
     let (mut edit, mut numbers) = (HashMap::new(), vec![]);
     for (i, e) in entries.iter().enumerate() {
@@ -247,7 +308,13 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         }
         match value(d, e) {
             Some(v) => {
-                edit.insert(format!("/{}", crate::json_view::pointer_escape(&e.tag)), i);
+                let at = format!("/{}", crate::json_view::pointer_escape(&e.tag));
+                match v.as_array() {
+                    Some(all) => edit.extend((0..all.len()).map(|k| (format!("{at}/{k}"), i + (k + 1) * BOLT))),
+                    None => {
+                        edit.insert(at, i);
+                    }
+                }
                 root.insert(e.tag.clone(), v);
             }
             None if inventory(d, e).is_some() => {
@@ -266,6 +333,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             }
         }
     }
+    (entries.len() + numbers.len() < BOLT).then_some(())?;
     Some(TreeDoc::new(Value::Object(root), edit, KIND, Box::new(B { raw: d.to_vec(), entries, numbers })))
 }
 
