@@ -79,7 +79,7 @@ fn estate(ui: &mut Ui, cx: &mut GameCtx) {
             Some((currency(&t), join(&base, "amount")))
         })
         .collect();
-    hero(ui, BLOOD, "Darkest Dungeon", "The Estate \u{2014} its coffers and heirlooms", |ui| {
+    hero(ui, BLOOD, "Darkest Dungeon", "The Estate: its coffers and heirlooms", |ui| {
         for (label, p) in &wallet {
             if label == "Gold" {
                 cx.tile(ui, label, p, BLOOD);
@@ -264,7 +264,7 @@ fn roster_actions(ui: &mut Ui, cx: &mut GameCtx, heroes: &[Hero]) {
 
 fn roster(ui: &mut Ui, cx: &mut GameCtx) {
     let heroes = heroes(cx);
-    hero(ui, BLOOD, "Darkest Dungeon", "The Roster \u{2014} heroes of the Hamlet", |ui| {
+    hero(ui, BLOOD, "Darkest Dungeon", "The Roster: heroes of the Hamlet", |ui| {
         fact(ui, "Heroes", &heroes.len().to_string(), BLOOD);
         if let Some(x) = cx.int("/base_root/highest_resolve_xp") {
             fact(ui, "Highest resolve XP", &fmt_num(x as f64), BLOOD);
@@ -296,7 +296,7 @@ fn roster(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, "Hero details", |ui| {
         let id = egui::Id::new("dd_hero_pick");
         let mut sel = ui.data(|d| d.get_temp::<usize>(id)).unwrap_or(0).min(heroes.len() - 1);
-        let titles: Vec<String> = heroes.iter().map(|h| format!("{} \u{2014} {}", h.name, h.class)).collect();
+        let titles: Vec<String> = heroes.iter().map(|h| format!("{} ({})", h.name, h.class)).collect();
         ui.horizontal(|ui| {
             ui.label(tr("Hero"));
             let r = egui::ComboBox::from_id_salt("dd_hero_combo").width(240.0).selected_text(&titles[sel]).show_ui(ui, |ui| {
@@ -511,7 +511,7 @@ fn pair(cx: &GameCtx, list: &str, name: &str) -> Option<String> {
 fn dd2_profile(ui: &mut Ui, cx: &mut GameCtx) {
     let name = cx.text("/m_Name").unwrap_or_default();
     let candles = pair(cx, "/m_ProfileValues/m_Values", "candles");
-    hero(ui, TORCH, "Darkest Dungeon II", &crate::i18n::trf("Profile — {0}", &[&name]), |ui| {
+    hero(ui, TORCH, "Darkest Dungeon II", &crate::i18n::trf("Profile: {0}", &[&name]), |ui| {
         if let Some(p) = &candles {
             cx.tile(ui, "Candles of Hope", p, TORCH);
         }
@@ -575,7 +575,7 @@ fn dd2_run(ui: &mut Ui, cx: &mut GameCtx) {
         })
         .unwrap_or_default();
     let relics = items.iter().find(|i| i.1 == "gold").map(|i| format!("/inventory/m_items/{}/qty", i.0));
-    hero(ui, TORCH, "Darkest Dungeon II", "The Expedition \u{2014} this run", |ui| {
+    hero(ui, TORCH, "Darkest Dungeon II", "The Expedition: this run", |ui| {
         if let Some(p) = &relics {
             cx.tile(ui, "Relics", p, TORCH);
         }

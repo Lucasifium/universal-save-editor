@@ -6,7 +6,7 @@ markers = ["/careerSavegame/@money", "/careerSavegame/@foundHorseshoeCount"]
 subtitle = '''careerSavegame.xml (one folder per slot) from Documents\My Games\FarmingSimulator2013. Money, loan, difficulty and the farm's totals. Close the game first.'''
 tiles = [
     ["Money", "/careerSavegame/@money"],
-    ["Play time", "/careerSavegame/@playTime"],
+    ["Play time (minutes)", "/careerSavegame/@playTime"],
 ]
 
 [[sections]]
