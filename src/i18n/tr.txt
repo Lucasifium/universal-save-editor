@@ -14457,7 +14457,7 @@ Charisma
 = Karizma
 
 Charm
-= Tılsım
+= Çekicilik
 
 Charms
 = Tılsımlar
@@ -17940,9 +17940,6 @@ Obtained: Yellow Mystery Egg
 
 Ocarina
 = Okarina
-
-Octopath Traveler (2018): these values are read from the save as it is.
-= Octopath Traveler (2018): bu değerler kayıttan olduğu gibi okunur.
 
 Officers
 = Subaylar
@@ -49162,9 +49159,6 @@ savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange poi
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = Oyun ekranı: para, takas puanları ve satın alınan bonus içerikler (kostümler, ekran filtreleri, sınırsız cephane, kütüphane dosyaları) (Steam sürümü); kayıt çözülür ve sağlama toplamı yeniden hesaplanır. Eski Games for Windows Live kaydı desteklenmez
 
-Research (0 not started, 1 done)
-= Araştırma (0 başlanmadı, 1 tamamlandı)
-
 Finish all research
 = Tüm araştırmaları bitir
 
@@ -58349,8 +58343,29 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Oyun ekranı: kristaller, Rot, sağlık geliştirmeleri, yetenekler ve şapkalar
 
-Lara
-= Lara
+Two-handed melee
+= Çift elli yakın dövüş
+
+One-handed melee
+= Tek elli yakın dövüş
+
+Find traps and secret doors
+= Tuzak ve gizli kapı bulma
+
+Lockpick and disarm traps
+= Kilit açma ve tuzak bozma
+
+Divine Favor
+= İlahi lütuf
+
+Smite
+= Ceza
+
+Wounding
+= Yaralama
+
+Equipped charm
+= Takılı tılsım
 
 Unspent dragon skill points
 = Harcanmamış ejderha beceri puanları

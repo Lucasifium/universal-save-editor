@@ -14457,7 +14457,7 @@ Charisma
 = Charisme
 
 Charm
-= Amulette
+= Charme
 
 Charms
 = Amulettes
@@ -17928,9 +17928,6 @@ Obtained: Yellow Mystery Egg
 
 Ocarina
 = Ocarina
-
-Octopath Traveler (2018): these values are read from the save as it is.
-= Octopath Traveler (2018) : ces valeurs sont lues telles quelles depuis la sauvegarde .
 
 Officers
 = Officiers
@@ -27349,7 +27346,7 @@ ChuChu
 = ChuChu
 
 Cleared
-= Cleared
+= Terminé
 
 Close the emulator first. Health is in quarter hearts, so 12 is three hearts. Changing the sword, shield or bracelets also sets the matching equipped flag. Each edited slot's sum is made again.
 = Ferme d'abord l'émulateur. La santé est en quarts de cœur, donc 12 font trois cœurs. Changer l'épée, le bouclier ou les bracelets met aussi à jour l'indicateur d'équipement correspondant. La somme de chaque emplacement modifié est recalculée.
@@ -49161,9 +49158,6 @@ savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange poi
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = Écran du jeu : argent, points d'échange et bonus achetés (costumes, filtres d'écran, munitions illimitées, dossiers de la bibliothèque) (édition Steam) ; la sauvegarde est déchiffrée et sa somme de contrôle refaite. L'ancienne sauvegarde Games for Windows Live n'est pas prise en charge
 
-Research (0 not started, 1 done)
-= Recherche (0 non commencée, 1 terminée)
-
 Finish all research
 = Terminer toutes les recherches
 
@@ -58350,8 +58344,29 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Écran de jeu : cristaux, Rot, améliorations de santé, capacités et chapeaux
 
-Lara
-= Lara
+Two-handed melee
+= Mêlée à deux mains
+
+One-handed melee
+= Mêlée à une main
+
+Find traps and secret doors
+= Trouver pièges et portes secrètes
+
+Lockpick and disarm traps
+= Crochetage et désarmement de pièges
+
+Divine Favor
+= Faveur divine
+
+Smite
+= Châtiment
+
+Wounding
+= Blessure
+
+Equipped charm
+= Breloque équipée
 
 Unspent dragon skill points
 = Points de compétence de dragon non dépensés

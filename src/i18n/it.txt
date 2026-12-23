@@ -14457,7 +14457,7 @@ Charisma
 = Carisma
 
 Charm
-= Incanto
+= Fascino
 
 Charms
 = Incanti
@@ -17940,9 +17940,6 @@ Obtained: Yellow Mystery Egg
 
 Ocarina
 = Ocarina
-
-Octopath Traveler (2018): these values are read from the save as it is.
-= Octopath Traveler (2018): questi valori sono letti dal salvataggio così come sono.
 
 Officers
 = Ufficiali
@@ -49165,9 +49162,6 @@ savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange poi
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = Schermata del gioco: denaro, punti scambio e contenuti bonus acquistati (costumi, filtri schermo, munizioni infinite, file della biblioteca) (edizione Steam); il salvataggio viene decifrato e il suo checksum ricalcolato. Il vecchio salvataggio Games for Windows Live non è supportato
 
-Research (0 not started, 1 done)
-= Ricerca (0 non iniziata, 1 completata)
-
 Finish all research
 = Completa tutta la ricerca
 
@@ -58354,8 +58348,29 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Schermata del gioco: cristalli, Rot, potenziamenti della salute, abilità e cappelli
 
-Lara
-= Lara
+Two-handed melee
+= Mischia a due mani
+
+One-handed melee
+= Mischia a una mano
+
+Find traps and secret doors
+= Trova trappole e porte segrete
+
+Lockpick and disarm traps
+= Scassinare e disarmare trappole
+
+Divine Favor
+= Favore divino
+
+Smite
+= Punizione
+
+Wounding
+= Ferimento
+
+Equipped charm
+= Ciondolo equipaggiato
 
 Unspent dragon skill points
 = Punti abilità drago non spesi

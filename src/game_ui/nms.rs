@@ -31,7 +31,8 @@ pub fn item_name(id: &str) -> String {
         Some((_, n)) => (*n).to_string(),
         None => {
             let id = id.trim_start_matches('^').split('#').next().unwrap_or(id);
-            item(id).map_or(id, |i| i.name).to_string()
+            // An id without a name reads better in words: `PROC_LOOT` is "Proc loot".
+            item(id).map_or_else(|| super::words(&id.to_lowercase()), |i| i.name.to_string())
         }
     }
 }
@@ -632,7 +633,7 @@ mod tests {
     #[test]
     fn names_drop_the_caret_and_seed() {
         assert_eq!(item_name("^FUEL1"), "Carbon");
-        assert_eq!(item_name("^NOT_KNOWN#36993"), "NOT_KNOWN");
+        assert_eq!(item_name("^NOT_KNOWN#36993"), "Not known");
     }
 
     /// Public sample saves (not in the repository): `NMS_SAMPLES=<folder with save*.hg>`.
