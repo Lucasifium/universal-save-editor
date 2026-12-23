@@ -55550,3 +55550,8 @@ A save file from the folder of the same name. Its name is the date and time. Mon
 
 A .ugd file from the NFS Underground folder. Money. Close the game first.
 = Un archivo .ugd de la carpeta NFS Underground. Dinero. Cierra el juego antes.
+
+# FlatOut 2
+
+A player001.sav file from the Savegame folder. Money. Close the game first.
+= Un archivo player001.sav de la carpeta Savegame. Dinero. Cierra el juego antes.

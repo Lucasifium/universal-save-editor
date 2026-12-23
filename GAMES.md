@@ -308,7 +308,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>F</strong> (52)</summary>
+<summary><strong>F</strong> (53)</summary>
 
 | Game | Screen |
 |---|---|
@@ -352,6 +352,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Five Nights at Freddy's 3 | *Night*: night, stars and the good ending. |
 | Five Nights at Freddy's 4 | *Night*: night, and which nights are beaten. |
 | Five Nights at Freddy's: Sister Location | *Night*: night, lives and the keycard. |
+| FlatOut 2 | *Driver*: money |
 | FNaF World | *Party*: Faz Tokens and the level of every character, by name. |
 | Food Truck Simulator | *Truck*: money, prestige and the truck's fuel. |
 | For The King | *Party*: each hero's gold, level, XP, health and focus, and the party's life pool. |

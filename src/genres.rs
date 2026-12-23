@@ -1024,4 +1024,5 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Warcraft II: Tides of Darkness", "strategy"),
     ("The Godfather: The Game", "action"),
     ("Need for Speed: Underground", "simulation"),
+    ("FlatOut 2", "simulation"),
 ];

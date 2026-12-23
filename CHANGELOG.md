@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- FlatOut 2: new screen for money.
 - Need for Speed: Underground: new screen for money.
 - The Godfather: The Game: new screen for money.
 - Warcraft II: Tides of Darkness (DOS): new screen for gold, lumber and oil.
