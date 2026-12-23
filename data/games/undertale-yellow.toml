@@ -1,0 +1,207 @@
+name = "Undertale Yellow"
+tab = "Clover"
+accent = [255, 222, 0]
+kind = "INI / config"
+markers = ["/Save1/Gold", "/Save1/MAXHP", "/Items"]
+subtitle = "The save file from %LOCALAPPDATA%\\UNDERTALE_YELLOW (the one with Save1 and Items sections). Stats, gold, equipment, the eight item slots, the Dimensional Box and the route. The number after a weapon or a piece of armor is what it adds: set it in Stats too."
+tiles = [
+    ["Gold", "/Save1/Gold"],
+    ["LV", "/Save1/LV"],
+    ["HP", "/Save1/HP"],
+]
+
+[[sections]]
+title = "Stats"
+rows = [
+    ["LV", "/Save1/LV"],
+    ["EXP", "/Save1/EXP"],
+    ["Gold", "/Save1/Gold"],
+    ["HP", "/Save1/HP"],
+    ["Max HP", "/Save1/MAXHP"],
+    ["AT (primary)", "/Save1/AT - Primary"],
+    ["AT (ammo)", "/Save1/AT - Secondary"],
+    ["DF (primary)", "/Save1/DFP"],
+    ["DF (accessory)", "/Save1/DFS"],
+    ["PP", "/Save1/PP"],
+    ["Max PP", "/Save1/MAXPP"],
+    ["SP", "/Save1/SP"],
+    ["Max SP", "/Save1/MAXSP"],
+    ["RP", "/Save1/RP"],
+    ["Max RP", "/Save1/MAXRP"],
+]
+
+[[sections]]
+title = "Equipment"
+rows = [
+    ["Weapon", "/Save1/Weapon"],
+    ["Ammo", "/Save1/Ammo"],
+    ["Armor", "/Save1/Armor"],
+    ["Accessory", "/Save1/Accessory"],
+]
+
+[[sections]]
+title = "Items"
+rows = [
+    ["Slot 1", "/Items/00"],
+    ["Slot 2", "/Items/01"],
+    ["Slot 3", "/Items/02"],
+    ["Slot 4", "/Items/03"],
+    ["Slot 5", "/Items/04"],
+    ["Slot 6", "/Items/05"],
+    ["Slot 7", "/Items/06"],
+    ["Slot 8", "/Items/07"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Play time (seconds)", "/Playtime/Seconds"],
+    ["Route", "/Route/00"],
+    ["Fast travel unlocked", "/Save1/FTravel"],
+    ["Running allowed", "/Save1/playerCanRun"],
+    ["Fun value", "/Save1/FUN"],
+]
+
+[[sections]]
+title = "Kills left"
+rows = [
+    ["Dark Ruins", "/Kills/1"],
+    ["Snowdin", "/Kills/2"],
+    ["Dunes", "/Kills/3"],
+    ["Steamworks", "/Kills/4"],
+]
+
+[[picks]]
+at = ["/Save1/Weapon"]
+names = [
+    ["Toy Gun", "Toy Gun"],
+    ["Wild Revolver", "Wild Revolver"],
+]
+
+[[picks]]
+at = ["/Save1/Ammo"]
+names = [
+    ["Rubber Ammo", "Rubber Ammo"],
+    ["Pebble Ammo", "Pebble Ammo (AT 3)"],
+    ["Ice Pellets", "Ice Pellets (AT 6)"],
+    ["Cff Bean Ammo", "Coffee Bean Ammo (AT 4)"],
+    ["Glass Ammo", "Glass Ammo (AT 5)"],
+    ["Flint", "Flint (AT 9)"],
+    ["Silver Ammo", "Silver Ammo (AT 3)"],
+    ["Nails", "Nails (AT 10)"],
+    ["Friendliness Pellets", "Friendliness Pellets (AT 11)"],
+    ["Super Ammo", "Super Ammo"],
+]
+
+[[picks]]
+at = ["/Save1/Armor"]
+names = [
+    ["Worn Hat", "Worn Hat"],
+    ["Nice Hat", "Nice Hat"],
+]
+
+[[picks]]
+at = ["/Save1/Accessory"]
+names = [
+    ["Patch", "Patch"],
+    ["Feather", "Feather (DF 2)"],
+    ["Honeydew Pin", "Honeydew Pin (DF 4)"],
+    ["Band Merch Pin", "Band Merch Pin (DF 5)"],
+    ["Safety Jacket", "Safety Jacket (DF 6)"],
+    ["Steel Buckle", "Steel Buckle (DF 7)"],
+    ["Fancy Holster", "Fancy Holster (DF 8)"],
+    ["Safety Goggles", "Safety Goggles (DF 9)"],
+    ["Silver Scarf", "Silver Scarf (DF 6)"],
+    ["G. Bandana", "Golden Bandana (DF 12)"],
+    ["Delta Rune Patch", "Delta Rune Patch (DF 10)"],
+]
+
+[[picks]]
+at = ["/Items/*"]
+names = [
+    ["Nothing", "Nothing"],
+    ["Lemonade", "Lemonade"],
+    ["Candy Corn", "Candy Corn"],
+    ["Corn Dog", "Corn Dog"],
+    ["Sponge Cake", "Sponge Cake"],
+    ["Homemade Cookie", "Homemade Cookie"],
+    ["Hot Pop", "Hot Pop"],
+    ["Lukewarm Pop", "Lukewarm Pop"],
+    ["Cold Pop", "Cold Pop"],
+    ["Hndw Coffee", "Honeydew Coffee"],
+    ["Hndw Pancake", "Honeydew Pancake"],
+    ["G.B. Bear", "Gingerbread Bear"],
+    ["Packing Peanuts", "Packing Peanuts"],
+    ["Trail Mix", "Trail Mix"],
+    ["Ice Tea", "Ice Tea"],
+    ["Green Tea", "Green Tea"],
+    ["Sea Tea", "Sea Tea"],
+    ["Fruitcake", "Fruitcake"],
+    ["Spider Donut", "Spider Donut"],
+    ["Icewater", "Icewater"],
+    ["Root Beer", "Root Beer"],
+    ["Feisty Slider", "Feisty Slider"],
+    ["Gunpowder", "Gunpowder"],
+    ["Adult Soda", "Adult Soda"],
+    ["Moss Salad", "Moss Salad"],
+    ["Grassy Fries", "Grassy Fries"],
+    ["Flower Stew", "Flower Stew"],
+    ["Gravity Granola", "Gravity Granola"],
+    ["Dihydrogen Monoxide", "Dihydrogen Monoxide"],
+    ["Popato Chisps", "Popato Chisps"],
+    ["Beef Jerky", "Beef Jerky"],
+    ["Cake", "Cake"],
+    ["Monster Candy", "Monster Candy"],
+    ["Monster Candy+", "Monster Candy+"],
+    ["Corn Chowder", "Corn Chowder"],
+    ["Hot Dog", "Hot Dog"],
+    ["C-B Strudel", "C-B Strudel"],
+    ["Floral Cupcake", "Floral Cupcake"],
+    ["Cnm. Cookie", "Cinnamon Cookie"],
+    ["Oasis Latte", "Oasis Latte"],
+    ["G. Pear", "Golden Pear"],
+    ["G. Coffee", "Golden Coffee"],
+    ["G. Cactus", "Golden Cactus"],
+    ["Missing Poster", "Missing Poster"],
+    ["Snowdin Map", "Snowdin Map"],
+    ["Matches", "Matches"],
+    ["Lukewarm Coffee", "Lukewarm Coffee"],
+    ["Soggy Mitten", "Soggy Mitten"],
+    ["Pickaxe", "Pickaxe"],
+    ["Necklace", "Necklace"],
+    ["H. Acid", "Hydrochloric Acid"],
+    ["Videotape", "Videotape"],
+    ["Toy Gun", "Toy Gun"],
+    ["Wild Revolver", "Wild Revolver"],
+    ["Rubber Ammo", "Rubber Ammo"],
+    ["Pebble Ammo", "Pebble Ammo"],
+    ["Ice Pellets", "Ice Pellets"],
+    ["Cff Bean Ammo", "Coffee Bean Ammo"],
+    ["Glass Ammo", "Glass Ammo"],
+    ["Flint", "Flint"],
+    ["Silver Ammo", "Silver Ammo"],
+    ["Nails", "Nails"],
+    ["Friendliness Pellets", "Friendliness Pellets"],
+    ["Super Ammo", "Super Ammo"],
+    ["Worn Hat", "Worn Hat"],
+    ["Nice Hat", "Nice Hat"],
+    ["Patch", "Patch"],
+    ["Feather", "Feather"],
+    ["Honeydew Pin", "Honeydew Pin"],
+    ["Band Merch Pin", "Band Merch Pin"],
+    ["Safety Jacket", "Safety Jacket"],
+    ["Steel Buckle", "Steel Buckle"],
+    ["Fancy Holster", "Fancy Holster"],
+    ["Safety Goggles", "Safety Goggles"],
+    ["Silver Scarf", "Silver Scarf"],
+    ["G. Bandana", "Golden Bandana"],
+    ["Delta Rune Patch", "Delta Rune Patch"],
+]
+
+[[picks]]
+at = ["/Route/00"]
+names = [
+    ["1", "Neutral"],
+    ["2", "Pacifist"],
+    ["3", "Genocide"],
+]

@@ -1,0 +1,46 @@
+name = "Planetbase"
+tab = "Colony"
+accent = [90, 170, 200]
+kind = "XML"
+markers = ["/save-game/colony/extra-prestige", "/save-game/characters"]
+subtitle = 'A .sav file in Documents\Planetbase\Saves (plain XML). Coins (once the colony has traded), extra prestige, the landing permissions, and the health, food, water, oxygen, sleep and morale of every colonist and the condition of every bot, from 0 to 1. Goods in storage are single items on the ground and are not listed.'
+tiles = [
+    ["Coins", "/save-game/resources/inmaterial-resources/amount/amount/@value"],
+    ["Extra prestige", "/save-game/colony/extra-prestige/@value"],
+]
+
+[[sections]]
+title = "Colony"
+rows = [
+    ["Colony name", "/save-game/colony/name/@value"],
+    ["Coins", "/save-game/resources/inmaterial-resources/amount/amount/@value"],
+    ["Extra prestige", "/save-game/colony/extra-prestige/@value"],
+]
+
+[[sections]]
+title = "Landing permissions"
+rows = [
+    ["Colonists allowed", "/save-game/ship-manager/landing-permissions/colonists-allowed/@value"],
+    ["Merchants allowed", "/save-game/ship-manager/landing-permissions/merchants-allowed/@value"],
+    ["Visitors allowed", "/save-game/ship-manager/landing-permissions/visitors-allowed/@value"],
+    ["Workers (%)", "/save-game/ship-manager/landing-permissions/Worker-percentage/@value"],
+    ["Biologists (%)", "/save-game/ship-manager/landing-permissions/Biologist-percentage/@value"],
+    ["Engineers (%)", "/save-game/ship-manager/landing-permissions/Engineer-percentage/@value"],
+    ["Medics (%)", "/save-game/ship-manager/landing-permissions/Medic-percentage/@value"],
+    ["Guards (%)", "/save-game/ship-manager/landing-permissions/Guard-percentage/@value"],
+]
+
+[[tables]]
+title = "Colonists and bots"
+path = "/save-game/characters/character"
+name = ["/name/@value"]
+cols = [
+    ["Health", "/Health/@value"],
+    ["Nutrition", "/Nutrition/@value"],
+    ["Hydration", "/Hydration/@value"],
+    ["Oxygen", "/Oxygen/@value"],
+    ["Sleep", "/Sleep/@value"],
+    ["Morale", "/Morale/@value"],
+    ["Condition", "/Condition/@value"],
+    ["Integrity", "/Integrity/@value"],
+]

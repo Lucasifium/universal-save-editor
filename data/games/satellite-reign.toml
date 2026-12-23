@@ -1,0 +1,33 @@
+name = "Satellite Reign"
+tab = "Syndicate"
+accent = [60, 200, 220]
+kind = "XML"
+markers = ["/SaveGame/m_MoneyManagerSave/m_PlayersCurrentFunds"]
+subtitle = '''srbSave<N>.xml or srbAutoSave.xml from AppData\Local\SatelliteReign\<profile>. Your funds, the progress counters and each agent's level and skill points. Close the game first.'''
+tiles = [
+    ["Funds", "/SaveGame/m_MoneyManagerSave/m_PlayersCurrentFunds"],
+]
+
+[[sections]]
+title = "Syndicate"
+rows = [
+    ["Funds", "/SaveGame/m_MoneyManagerSave/m_PlayersCurrentFunds"],
+    ["Researchers", "/SaveGame/m_ProgressionManagerSave/m_ResearcherCount"],
+    ["Scientists", "/SaveGame/m_ProgressionManagerSave/m_ScientistCount"],
+    ["Doctors", "/SaveGame/m_ProgressionManagerSave/m_DoctorCount"],
+    ["Enemies killed", "/SaveGame/m_ProgressionManagerSave/m_EnemiesKilled"],
+    ["Enemies killed unseen", "/SaveGame/m_ProgressionManagerSave/m_EnemiesKilledWithoutBeingSeen"],
+]
+
+[[tables]]
+title = "Agents"
+path = "/SaveGame/m_SkillManager/m_Agents/AgentData"
+cols = [
+    ["Level", "/m_CurrentLevel"],
+    ["Experience", "/m_XP"],
+    ["Skill points", "/m_AvailableSkillPoints"],
+]
+only = ["#1", "#2", "#3", "#4"]
+names = [
+    ["#", "Agent {0}"],
+]
