@@ -1,0 +1,68 @@
+name = "The Fall: Last Days of Gaia"
+tab = "Party"
+accent = [180, 120, 60]
+kind = "The Fall: Last Days of Gaia save"
+markers = ["/Party", "/Skills"]
+subtitle = '''savegame<NNNN> and quicksave from AppData\Roaming\Silver Style Entertainment\The Fall - Last Days of Gaia\savegames. Each party member's experience, attributes, skills and unspent points, rounds in ammo packs, and weapon and armor condition. Close the game first.'''
+
+[[tables]]
+title = "Party"
+path = "/Party"
+name = []
+cols = [
+    ["Skill points", "/Skill points"],
+    ["Attribute points", "/Attribute points"],
+    ["Experience", "/Experience"],
+    ["Health", "/Health"],
+]
+
+[[tables]]
+title = "Attributes"
+path = "/Attributes"
+name = []
+cols = [
+    ["Strength", "/Strength"],
+    ["Constitution", "/Constitution"],
+    ["Agility", "/Agility"],
+    ["Dexterity", "/Dexterity"],
+    ["Intelligence", "/Intelligence"],
+    ["Charisma", "/Charisma"],
+]
+
+[[tables]]
+title = "Combat skills"
+path = "/Skills"
+name = []
+cols = [
+    ["Light weapons", "/Light weapons"],
+    ["Heavy weapons", "/Heavy weapons"],
+    ["Sniper weapons", "/Sniper weapons"],
+    ["Throwing", "/Throwing"],
+    ["Close combat", "/Close combat"],
+    ["Explosives", "/Explosives"],
+]
+
+[[tables]]
+title = "Other skills"
+path = "/Skills"
+name = []
+cols = [
+    ["Sneaking", "/Sneaking"],
+    ["Lock picking", "/Lock picking"],
+    ["Pickpocketing", "/Pickpocketing"],
+    ["Speech", "/Speech"],
+    ["Technology", "/Technology"],
+    ["Medicine", "/Medicine"],
+    ["Survival", "/Survival"],
+    ["Driving", "/Driving"],
+]
+
+[[lists]]
+title = "Rounds in each ammo pack"
+path = "/Ammo"
+shape = "map"
+
+[[lists]]
+title = "Condition of weapons and armor"
+path = "/Condition"
+shape = "map"

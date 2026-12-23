@@ -1,0 +1,22 @@
+name = "The Elder Scrolls Adventures: Redguard"
+tab = "Cyrus"
+accent = [190, 90, 50]
+kind = "Redguard save"
+markers = ["/Supplies/Gold", "/Items/Compass"]
+subtitle = '''SAVEGAME.SAV from the save's folder under Redguard\SAVEGAME in the game's folder. Gold, potions and other supplies, and which items Cyrus carries. Close the game first.'''
+tiles = [
+    ["Gold", "/Supplies/Gold"],
+]
+
+[[lists]]
+title = "Supplies"
+path = "/Supplies"
+shape = "map"
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = []
+cols = [
+    ["Owned", "/Owned"],
+]

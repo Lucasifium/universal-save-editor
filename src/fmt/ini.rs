@@ -193,4 +193,10 @@ mod tests {
     fn plain_prose_is_not_ini() {
         assert!(parse("Hello there.\nThis is a note = not config.\nJust text here.\n", "").is_err());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("SAMPLE", SAMPLE.as_bytes(), 30);
+    }
 }

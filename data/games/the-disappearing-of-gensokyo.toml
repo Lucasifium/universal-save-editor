@@ -1,0 +1,69 @@
+name = "The Disappearing of Gensokyo"
+tab = "Progress"
+accent = [120, 110, 190]
+kind = ".NET BinaryFormatter (GameData)"
+markers = ["/point", "/characterInfos", "/kogasaSkills"]
+subtitle = '''save<N> from Steam\userdata\<account>\776490\remote. Points, each character's level and experience, and Kogasa's upgrades. Turn Steam Cloud off for the game first.'''
+tiles = [
+    ["Points", "/point"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/characterInfos"
+name = ["/name"]
+cols = [
+    ["Level", "/level"],
+    ["Experience", "/exp"],
+]
+names = [
+    ["tenshi", "Tenshi"],
+    ["mystia", "Mystia"],
+    ["sakuya", "Sakuya"],
+    ["koishi", "Koishi"],
+    ["suika", "Suika"],
+    ["cirno", "Cirno"],
+    ["reisen", "Reisen"],
+    ["marisa", "Marisa"],
+    ["utsuho", "Utsuho"],
+    ["remilia", "Remilia"],
+    ["alice", "Alice"],
+    ["byakuren", "Byakuren"],
+    ["clownpiece", "Clownpiece"],
+]
+
+[[tables]]
+title = "Kogasa's upgrades"
+path = "/kogasaSkills"
+name = ["/skillType"]
+cols = [
+    ["Level", "/level"],
+]
+names = [
+    ["IKogasaSystemTenshiWeapon", "Tenshi: weapon"],
+    ["IKogasaSystemTenshiMelee", "Tenshi: melee"],
+    ["IKogasaSystemMystiaWeapon", "Mystia: weapon"],
+    ["IKogasaSystemMystiaMelee", "Mystia: melee"],
+    ["IKogasaSystemCirnoWeapon", "Cirno: weapon"],
+    ["IKogasaSystemCirnoMelee", "Cirno: melee"],
+    ["IKogasaSystemReisenDash", "Reisen: dash"],
+    ["IKogasaSystemReisenWeapon", "Reisen: weapon"],
+    ["IKogasaSystemMarisaWeapon", "Marisa: weapon"],
+    ["IKogasaSystemMarisaMoveSpeed", "Marisa: move speed"],
+    ["IKogasaSystemUtsuhoMelee", "Utsuho: melee"],
+    ["IKogasaSystemUtsuhoBomb", "Utsuho: bomb"],
+    ["IKogasaSystemRemiliaWeapon", "Remilia: weapon"],
+    ["IKogasaSystemRemiliaDash", "Remilia: dash"],
+    ["IKogasaSystemAliceWeapon", "Alice: weapon"],
+    ["IKogasaSystemAliceWeapon2", "Alice: weapon 2"],
+    ["IKogasaSystemByakurenWeapon", "Byakuren: weapon"],
+    ["IKogasaSystemByakurenMelee", "Byakuren: melee"],
+    ["IKogasaSystemSakuyaCharge", "Sakuya: charge"],
+    ["IKogasaSystemSakuyaWeapon", "Sakuya: weapon"],
+    ["IKogasaSystemSuikaDash", "Suika: dash"],
+    ["IKogasaSystemSuikaWeapon", "Suika: weapon"],
+    ["IKogasaSystemKoishiWeapon", "Koishi: weapon"],
+    ["IKogasaSystemKoishiMelee", "Koishi: melee"],
+    ["IKogasaSystemClownpieceMelee1", "Clownpiece: melee 1"],
+    ["IKogasaSystemClownpieceMelee2", "Clownpiece: melee 2"],
+]
