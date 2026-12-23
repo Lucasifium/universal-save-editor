@@ -55,6 +55,13 @@ fn limited(d: &[u8], at: Range<usize>) -> Option<(Range<usize>, i64, i64)> {
     parts.next().is_none().then_some((at.start..at.start + value.len(), low, high))
 }
 
+/// Skill names read from the save, listed so the translation catalogs track them.
+#[allow(dead_code)]
+fn skill_texts() -> [&'static str; 7] {
+    use crate::i18n::tr;
+    [tr("One-handed melee"), tr("Two-handed melee"), tr("Find traps and secret doors"), tr("Lockpick and disarm traps"), tr("Divine Favor"), tr("Smite"), tr("Wounding")]
+}
+
 /// "OneHandedMelee" in words.
 fn words(name: &str) -> String {
     // The four the game writes differently on its character sheet.
