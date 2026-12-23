@@ -320,7 +320,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dungeon Siege | *Party*: gold, and each hero's Melee, Ranged, Nature magic, Combat magic, Strength, Dexterity and Intelligence up to 150, with experience and the character level kept in step. `*.dssave`, `*.dsasave` and `*.dsqsave` |
 | Dungeon Siege II | *Party*: skill ranks up to 20 and power ranks up to 3 for every character in the party, Broken World included. Levels and attributes are shown. `*.ds2party` |
 | Dying Light | *Survivor*: money, the level and experience of each skill tree, weapon condition and loaded rounds, item counts in the backpack and the stash, ammo. |
-| Dying Light 2 / The Beast | *Survivor*: money, health, the Traversal / Combat / Inhibitor levels and points, and every skill's level. Every saved number is in *Values*. |
+| Dying Light 2 / The Beast | *Survivor*: money, health, the Traversal / Combat / Inhibitor levels and points, every skill's level, the condition of each weapon, and the crafting parts and items in the backpack and stash by name. **Max crafting materials**: every crafting part in the backpack to 999, the most one stack holds. |
 | Dynasty Warriors 4 Hyper | *Officers*: the difficulty, each officer's playable flag, life, Musou, attack, defense, experience and weapon experience, and the level of every item (or whether you own it). |
 | Dynasty Warriors 7: Xtreme Legends Definitive Edition | *Army*: gold and each officer's health, attack, defense, power, speed and skill points. |
 | Dynasty Warriors 8: Xtreme Legends Complete Edition | *Resources*: gold, gems, facility and weapon materials. *Officers*: each of the 82 officers' attack, defence and health, and the four weapon-compatibility star ratings. |
@@ -769,7 +769,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Naninovel games | *Story*: the story's numbers, flags and text variables with a filter, and what the game's own parts keep. *Shared file (`GlobalSave`)*: unlocked pictures and endings one by one or all at once. |
 | Napoleon: Total War | *Nation*: every nation's treasury, the men and experience of your units, and your research points. |
 | NBA 2K Playgrounds 2 | *Player*: Baller Bucks, Golden Bucks and experience. |
-| Necesse | *Player*: a character's health and mana and the amount of every stack in the main inventory, from a world's player file. |
+| Necesse | *Player*: a character's health and mana, everything they carry by name with its amount, and any item of the game to add to a free slot. Opens the files in `saves/characters` and a world's player files. |
 | Necromunda: Hired Gun | *Hired Gun*: credits, level, experience and each faction's reputation experience. |
 | Necrosmith | *Tower*: the gold you spend between runs. |
 | NecroVision: Lost Company | *Player*: health, armor and the ammo of every weapon, up to what a full kit holds |
@@ -914,7 +914,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | R.E.P.O. | Level, money, lives, the charging station and total haul, each player's health and upgrades, and the items in the truck and bought in total (`<save>.es3`). |
 | Rad Rodgers | *Rad*: ammo, extra lives, gems, totals, and the gems and secrets found in every level. |
 | Raft | *World*: the day, time played, time of day, weather and radio tower flag of a world `.rgd`, the game mode (Normal, Easy, Peaceful, Hardcore), and the stacks in every storage box with a Max crafting materials button. Free slots of the storage boxes can be filled with items by name, and the recipes of the research table can be learned one at a time or all at once. A second *Player* screen opens `RGD_Users.rgd` (in the `Player` folder): health, hunger and thirst, and the hotbar and inventory by item name in every world. Its **Max crafting materials** button fills the plain materials you carry (planks, palm leaves, scrap, plastic, rope, stone and the like) to the stack size of 20, and leaves tools, food and blueprints alone. |
-| Rain World | *Campaigns*: the cycle, food, karma, karma cap and karma flower of every slugcat's campaign, from `sav`. The backup copy inside the file is left as it was. The 2018 plain-text `sav.txt` isn't read. |
+| Rain World | *Campaigns*: each slugcat's cycle, food, karma, passages, echoes and reputation with every creature in every region, and the unlocked arenas, creatures and safari regions, from `sav`. The 2018 plain-text `sav.txt` isn't read. |
 | Rally Mechanic Simulator | *Workshop*: money, level, experience and fame. |
 | Rambo: The Video Game | *Rambo*: skill points, rank and experience. |
 | Ranch Simulator | *Ranch*: money, bullets and tools, with a count of your animals. |
@@ -1130,7 +1130,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Tales of Vesperia: Definitive Edition | *Party*: gald (also in the save list) and play time. *Characters*: level, experience, HP, TP, attack, magic attack, defense, magic defense, agility and luck of all nine characters. *Items*, *Food* and *Synthesis materials*: how many of each the party carries, by name, 0 to 99, including ones not yet held. |
 | Tavern Master | *Tavern*: money, quest points, the tavern's name, and the skills, mood, level and salary of your staff and guards, also in the winter and beach taverns. Fill every barrel and crate in one click. |
 | Taxi Life: A City Driving Simulator | *Career*: money, experience, skill points and skill levels of every autosave and save in the career file. |
-| Teardown | *Crew*: cash, the hub score, every tool's ammunition and its range, damage and size upgrades (`savegame.xml`). |
+| Teardown | *Crew*: cash, the hub score, which tools you own with their ammunition and upgrades, every mission's score, characters and valuables (`savegame.xml`). |
 | Teeto | *Progress*: points, the open acts, costumes, and what was found in every level. |
 | Terminator Salvation | *Checkpoints*: the ammo of every weapon you carry at each checkpoint |
 | Terminator: Resistance | *Rivers*: scrip, skill points, and the ammunition, equipment and crafting resources in the backpack |
@@ -1205,7 +1205,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Witcher 2: Assassins of Kings | *Geralt*: experience, unspent talent points and Orens, plus an *Inventory* list of every stackable item by name with its count. Other items are listed, not editable. From `ManualSave_N.sav`, `AutoSave_N.sav` or `QuickSave.sav`. |
 | The Witcher 3 | *Geralt*: crowns, level, unspent skill points and experience; the condition of every weapon and armour piece, with *Repair all items*; the count of every item he carries, *Max crafting materials* (100 each), and ingredients, runes, glyphs, dyes and food to add by name; the Gwent collection, with the missing cards to add; and a *Story* panel of about 3,000 quest facts by quest type and area (choices made, who lived, who ruled, romances). |
 | The Witcher: Enhanced Edition | *Geralt*: orens, experience, the bronze, silver and gold talents left to spend, and toxicity. *Ingredients*: how many of each you carry, up to a stack of 50, with a Max crafting materials button. *Food*: up to 10. *Potions* and *Other items* are shown only. From `<save name>.TheWitcherSave`. |
-| theHunter: Call of the Wild | *Hunter*: cash, level, XP and the skill and perk points of the profile (`thp_player_profile_adf`). The game has no crafting materials. |
+| theHunter: Call of the Wild | *Hunter*: cash, level, XP and the skill and perk points of the profile (`thp_player_profile_adf`). *Reserve*: every animal of a reserve with its weight, trophy score and medal, up to diamonds and Great Ones, and a button that clears the hunting pressure (`animal_population_*`). The game has no crafting materials. |
 | Theme Hospital | *Hospital*: money, with the loan and its limit shown |
 | Thief Gold | *Garrett*: health, arrows, potions, bombs and mines, also for Thief: The Dark Project |
 | Thief II: The Metal Age | *Garrett*: health, arrows, potions, bombs, mines, flares and scouting orbs |

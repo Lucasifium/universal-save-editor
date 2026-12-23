@@ -110,6 +110,7 @@ pub static SPECS: &[Spec] = &[
     MORTAL_SHELL,
     MORTAL_SHELL_2,
     COTW,
+    COTW_ANIMALS,
     BEAMNG,
     FOREST,
     YAKUZA3,

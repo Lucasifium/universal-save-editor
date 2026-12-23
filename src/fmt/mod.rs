@@ -114,6 +114,8 @@ pub mod acnh;
 pub mod acnl;
 pub mod fe_engage;
 pub mod adf;
+pub mod adf_pop;
+pub mod cotw_species;
 pub mod forest;
 pub mod forest_items;
 pub mod mechanicus;
@@ -904,6 +906,7 @@ pub mod zomboid;
 #[cfg(not(target_arch = "wasm32"))]
 pub mod vintagestory;
 pub mod necesse;
+pub mod necesse_items;
 pub mod bloodmoney;
 pub mod kcd1;
 pub mod kcd2;
@@ -2561,6 +2564,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if forest::looks(d) {
         if let Ok(t) = forest::parse(d) {
+            return Some(t);
+        }
+    }
+    if adf_pop::looks(d) {
+        if let Ok(t) = adf_pop::parse(d) {
             return Some(t);
         }
     }
