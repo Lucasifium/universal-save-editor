@@ -31,6 +31,7 @@ fn base_folders(base: Base) -> &'static [&'static [&'static str]] {
         Base::LocalAppData => &[&["AppData", "Local"], &["Local Settings", "Application Data"]],
         Base::LocalLow => &[&["AppData", "LocalLow"]],
         Base::Documents => &[&["Documents"], &["My Documents"]],
+        Base::PublicDocuments => &[&["Public", "Documents"], &["Public", "My Documents"]],
         Base::SavedGames => &[&["Saved Games"]],
         Base::UserProfile => &[&["Users", "*"], &["home", "*"]],
         Base::SteamUser(_) => &[&["userdata", "*"]],

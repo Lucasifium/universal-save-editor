@@ -11,6 +11,33 @@
 - Sniper Ghost Warrior 3: new screen for money, crafting parts, skill points, skills and the stash.
 - Sniper: Ghost Warrior 2: new screen for health, ammo, grenades and medkits.
 - Prey (2017): new screen for health, psi points, oxygen, items, crafting materials and weapons, Mooncrash included.
+- Hammerwatch: new screen for each player's class, money, lives, health, mana and potion, the difficulty and the modifiers.
+- Jagged Alliance: new screen for money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in.
+- The Elder Scrolls Adventures: Redguard: new screen for gold, potions and other supplies, and which items Cyrus carries.
+- Jagged Alliance: Back in Action: new screen for money, and the level, experience, attributes and skills of your team and of every other mercenary.
+- Jagged Alliance: Crossfire: new screen for money, and the level, experience, attributes and skills of your team and of every other mercenary.
+- Enclave: new screen for gold, the gold found in each mission, and what each character carries.
+- Knights of the Temple: Infernal Crusade: new screen for health, mana, the weapon of each kind, arrows, armour, divine powers, combos and special attacks.
+- Disciples III: Renaissance: new screen for gold, stone and mana, and your units' HP and attributes, skill points, runes and other items.
+- Omega Quintet: new screen for money, each character's level, experience, HP and SP, and the count of the items, materials, weapons and equipment you carry.
+- ZanZarah: The Hidden Portal: new screen for gold, potions and orbs, and each fairy's level and experience.
+- Warhammer 40,000: Dawn of War II: new screen for the experience and the four traits (stamina, strength, ranged and will) of the Force Commander and every squad.
+- Warhammer 40,000: Dawn of War II - Chaos Rising: new screen for the experience and the four traits (stamina, strength, ranged and will) of the Force Commander and every squad, and their corruption.
+- Rise of the Argonauts: new screen for every power of Ares, Hermes, Apollo and Athena, and the weapons, shields and armour you own.
+- Agarest: Generations of War: new screen for gold, TP, EP, and each character's level, experience, HP and stats.
+- Dungeon Rats: new screen for level, health, skill points, stats and skills of yourself, your companions and the other living fighters.
+- Gothic 3: new screen for gold, level, experience, learning points, life energy, endurance, mana and attributes, also for Forsaken Gods.
+- The Fall: Last Days of Gaia: new screen for each party member's experience, attributes, skills and unspent points, rounds in ammo packs, and weapon and armor condition.
+- MechCommander 2: new screen for C-Bills, and each pilot's rank, gunnery, piloting and kills.
+- The Last Hero of Nostalgaia: new screen for Memory, stats, and the count of each item you carry.
+- Return to Krondor: new screen for each party member's level, experience, advancement points, health and spell points, and the items they carry.
+- Immortal: Unchained: new screen for Bits, attributes, and the count of each item you carry.
+- The Disappearing of Gensokyo: new screen for points, each character's level and experience, and Kogasa's upgrades.
+- Breath of Fire IV: new screen for Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag.
+- Dungeon Lords: new screen for gold, experience, advancement points, attributes, protections and all 43 skills.
+- Shining Resonance Refrain: new screen for money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button.
+- SpellForce: The Order of Dawn: new screen for level, experience, free points, money, attributes and schools, also for The Breath of Winter and Shadow of the Phoenix.
+- Way of the Samurai 4: new screen for money, samurai points, health and vitality, items, and every weapon's attack, durability and quality.
 - FTL: Faster Than Light: the reactor, every system and crew skills. Your profile has a screen too, to unlock ships and their layouts.
 - WorldBox: world laws and ages, the traits of every creature, and every village's storage.
 - Travellers Rest: reputation, skill points, names and the calendar.
