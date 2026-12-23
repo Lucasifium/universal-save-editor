@@ -56347,3 +56347,120 @@ Slot 15
 
 Slot 16
 = Ranura 16
+
+<ROM name>.sav, .dsv or .duc
+= <nombre de la ROM>.sav, .dsv o .duc
+
+A sword you tick starts out as the smithy hands it over. All potions share four bottles.
+= Una espada que marques empieza sin forjar. Todas las pociones comparten cuatro botellas.
+
+Ability Scrolls
+= Pergaminos de habilidad
+
+An emulator's save file. A new level doesn't change the stats. The items after the bag lie in the storage.
+= Un archivo de guardado de emulador. Cambiar el nivel no cambia las estadísticas. Los objetos después de la bolsa están en el almacén.
+
+Bestiary
+= Bestiario
+
+Bonus Agility
+= Bonificación de agilidad
+
+Bonus CP
+= Bonificación de CP
+
+Bonus Stamina
+= Bonificación de resistencia
+
+Bonus stats are those a character keeps from resets.
+= Las bonificaciones son las que un personaje conserva al reiniciar su nivel.
+
+Exclusive items
+= Objetos exclusivos
+
+Game screen: Rhythmia, every character with level, resets and bonus stats, items, shards, ability scrolls and CollectaCards of both slots
+= Pantalla de juego: Rhythmia, cada personaje con nivel, reinicios y bonificaciones, objetos, fragmentos, pergaminos de habilidad y CollectaCards de ambas ranuras
+
+Game screen: gold, life, magic, shield, bombs, arrows, potions, tools, every sword and how far it is forged, inns and bestiary
+= Pantalla de juego: oro, vida, magia, escudo, bombas, flechas, pociones, herramientas, cada espada y cuánto está forjada, posadas y bestiario
+
+Game screen: money, rank points, level, IQ, stats and moves of every Pokémon that joined, the bag and the storage
+= Pantalla de juego: dinero, puntos de rango, nivel, CI, estadísticas y movimientos de cada Pokémon del equipo, bolsa y almacén
+
+Gummis
+= Gominolas
+
+Highest magic
+= Magia máxima
+
+IQ
+= CI
+
+Length
+= Longitud
+
+Life (half hearts)
+= Vida (medios corazones)
+
+Model
+= Modelo
+
+Pierce
+= Perforación
+
+Poké
+= Poké
+
+Poké in the bank
+= Poké en el banco
+
+Potential
+= Potencial
+
+Premium
+= Prémium
+
+Quest Medleys
+= Popurrís de misiones
+
+RPCS3 keeps it in dev_hdd0\\home\\00000001\\savedata, in a folder for each save slot
+= RPCS3 lo guarda en dev_hdd0\\home\\00000001\\savedata, en una carpeta por ranura
+
+Resets
+= Reinicios
+
+Slot 1 cards
+= Cartas de la ranura 1
+
+Slot 1 characters
+= Personajes de la ranura 1
+
+Slot 2 cards
+= Cartas de la ranura 2
+
+Slot 2 characters
+= Personajes de la ranura 2
+
+Spin
+= Giro
+
+TMs and HMs
+= MT y MO
+
+Width
+= Anchura
+
+There are only four bottles.
+= Solo hay cuatro botellas.
+
+There is more life than the hearts hold.
+= Hay más vida de la que cabe en los corazones.
+
+There is more magic than the highest magic allows.
+= La magia supera la magia máxima.
+
+There is more in the bag than it holds.
+= Hay más en la bolsa de lo que cabe.
+
+There is no room left in the storage.
+= No queda sitio en el almacén.

@@ -307,6 +307,9 @@ pub mod fe9;
 pub mod advancewars;
 pub mod castlevania;
 pub mod classics;
+pub mod dot_heroes;
+pub mod mystery_dungeon;
+pub mod theatrhythm;
 pub mod shiningforce;
 pub mod ttyd;
 pub mod smrpg;
@@ -1362,6 +1365,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         }
     }
     if let Some(t) = shiningforce::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = mystery_dungeon::parse(d).or_else(|| dot_heroes::parse(d)).or_else(|| theatrhythm::parse(d)) {
         return Some(t);
     }
     if let Some(t) = classics::parse(d) {

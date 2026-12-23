@@ -56348,3 +56348,120 @@ Slot 15
 
 Slot 16
 = Spielstand 16
+
+<ROM name>.sav, .dsv or .duc
+= <ROM-Name>.sav, .dsv oder .duc
+
+A sword you tick starts out as the smithy hands it over. All potions share four bottles.
+= Ein angekreuztes Schwert ist zu Beginn ungeschmiedet. Alle Tränke teilen sich vier Flaschen.
+
+Ability Scrolls
+= Fähigkeitsrollen
+
+An emulator's save file. A new level doesn't change the stats. The items after the bag lie in the storage.
+= Ein Emulator-Speicherstand. Eine neue Stufe ändert die Werte nicht. Die Items hinter dem Beutel liegen im Lager.
+
+Bestiary
+= Bestiarium
+
+Bonus Agility
+= Beweglichkeitsbonus
+
+Bonus CP
+= CP-Bonus
+
+Bonus Stamina
+= Ausdauerbonus
+
+Bonus stats are those a character keeps from resets.
+= Bonuswerte behält ein Charakter nach dem Zurücksetzen.
+
+Exclusive items
+= Exklusive Items
+
+Game screen: Rhythmia, every character with level, resets and bonus stats, items, shards, ability scrolls and CollectaCards of both slots
+= Spielansicht: Rhythmia, alle Charaktere mit Stufe, Zurücksetzungen und Bonuswerten, Items, Splitter, Fähigkeitsrollen und CollectaCards beider Slots
+
+Game screen: gold, life, magic, shield, bombs, arrows, potions, tools, every sword and how far it is forged, inns and bestiary
+= Spielansicht: Gold, Leben, Magie, Schild, Bomben, Pfeile, Tränke, Werkzeuge, jedes Schwert und wie weit es geschmiedet ist, Gasthäuser und Bestiarium
+
+Game screen: money, rank points, level, IQ, stats and moves of every Pokémon that joined, the bag and the storage
+= Spielansicht: Geld, Rangpunkte, Stufe, IQ, Werte und Attacken jedes Pokémon im Team, Beutel und Lager
+
+Gummis
+= Gummis
+
+Highest magic
+= Höchste Magie
+
+IQ
+= IQ
+
+Length
+= Länge
+
+Life (half hearts)
+= Leben (halbe Herzen)
+
+Model
+= Modell
+
+Pierce
+= Durchdringung
+
+Poké
+= Poké
+
+Poké in the bank
+= Poké auf der Bank
+
+Potential
+= Potenzial
+
+Premium
+= Premium
+
+Quest Medleys
+= Quest-Medleys
+
+RPCS3 keeps it in dev_hdd0\\home\\00000001\\savedata, in a folder for each save slot
+= RPCS3 legt ihn in dev_hdd0\\home\\00000001\\savedata ab, mit einem Ordner pro Spielstand
+
+Resets
+= Zurücksetzungen
+
+Slot 1 cards
+= Slot 1: Karten
+
+Slot 1 characters
+= Slot 1: Charaktere
+
+Slot 2 cards
+= Slot 2: Karten
+
+Slot 2 characters
+= Slot 2: Charaktere
+
+Spin
+= Wirbel
+
+TMs and HMs
+= TMs und VMs
+
+Width
+= Breite
+
+There are only four bottles.
+= Es gibt nur vier Flaschen.
+
+There is more life than the hearts hold.
+= Das Leben ist höher, als die Herzen fassen.
+
+There is more magic than the highest magic allows.
+= Die Magie liegt über der höchsten Magie.
+
+There is more in the bag than it holds.
+= In der Tasche ist mehr, als sie fasst.
+
+There is no room left in the storage.
+= Im Lager ist kein Platz mehr.

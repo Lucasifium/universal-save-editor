@@ -56342,3 +56342,120 @@ Slot 15
 
 Slot 16
 = Slot 16
+
+<ROM name>.sav, .dsv or .duc
+= <ROM adı>.sav, .dsv veya .duc
+
+A sword you tick starts out as the smithy hands it over. All potions share four bottles.
+= İşaretlediğin kılıç yükseltmesiz başlar. Bütün iksirler dört şişeyi paylaşır.
+
+Ability Scrolls
+= Yetenek parşömenleri
+
+An emulator's save file. A new level doesn't change the stats. The items after the bag lie in the storage.
+= Bir emülatör kayıt dosyası. Seviyeyi değiştirmek özellikleri değiştirmez. Çantadan sonraki eşyalar depodadır.
+
+Bestiary
+= Canavar kitabı
+
+Bonus Agility
+= Bonus çeviklik
+
+Bonus CP
+= Bonus CP
+
+Bonus Stamina
+= Bonus dayanıklılık
+
+Bonus stats are those a character keeps from resets.
+= Bonuslar, karakterin seviyesi sıfırlanınca kalan değerlerdir.
+
+Exclusive items
+= Özel eşyalar
+
+Game screen: Rhythmia, every character with level, resets and bonus stats, items, shards, ability scrolls and CollectaCards of both slots
+= Oyun ekranı: Rhythmia, her karakterin seviyesi, sıfırlamaları ve bonusları, eşyalar, parçalar, yetenek parşömenleri ve iki slotun CollectaCard'ları
+
+Game screen: gold, life, magic, shield, bombs, arrows, potions, tools, every sword and how far it is forged, inns and bestiary
+= Oyun ekranı: altın, can, büyü, kalkan, bombalar, oklar, iksirler, aletler, her kılıç ve yükseltmeleri, hanlar ve canavar kitabı
+
+Game screen: money, rank points, level, IQ, stats and moves of every Pokémon that joined, the bag and the storage
+= Oyun ekranı: para, rütbe puanı, katılan her Pokémon'un seviyesi, IQ'su, özellikleri ve hareketleri, çanta ve depo
+
+Gummis
+= Jelibonlar
+
+Highest magic
+= En yüksek büyü
+
+IQ
+= IQ
+
+Length
+= Uzunluk
+
+Life (half hearts)
+= Can (yarım kalp)
+
+Model
+= Model
+
+Pierce
+= Delme
+
+Poké
+= Poké
+
+Poké in the bank
+= Bankadaki Poké
+
+Potential
+= Potansiyel
+
+Premium
+= Premium
+
+Quest Medleys
+= Görev potpurileri
+
+RPCS3 keeps it in dev_hdd0\\home\\00000001\\savedata, in a folder for each save slot
+= RPCS3 onu dev_hdd0\\home\\00000001\\savedata içinde, her slot için ayrı klasörde tutar
+
+Resets
+= Sıfırlamalar
+
+Slot 1 cards
+= Slot 1 kartları
+
+Slot 1 characters
+= Slot 1 karakterleri
+
+Slot 2 cards
+= Slot 2 kartları
+
+Slot 2 characters
+= Slot 2 karakterleri
+
+Spin
+= Dönüş
+
+TMs and HMs
+= TM ve HM'ler
+
+Width
+= Genişlik
+
+There are only four bottles.
+= Yalnızca dört şişe var.
+
+There is more life than the hearts hold.
+= Can, kalplerin aldığından fazla.
+
+There is more magic than the highest magic allows.
+= Büyü, en yüksek büyüden fazla.
+
+There is more in the bag than it holds.
+= Çantada alabileceğinden fazlası var.
+
+There is no room left in the storage.
+= Depoda yer kalmadı.

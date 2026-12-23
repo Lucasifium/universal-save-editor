@@ -56351,3 +56351,120 @@ Slot 15
 
 Slot 16
 = 슬롯 16
+
+<ROM name>.sav, .dsv or .duc
+= <ROM 이름>.sav, .dsv 또는 .duc
+
+A sword you tick starts out as the smithy hands it over. All potions share four bottles.
+= 체크한 검은 강화하지 않은 상태로 시작합니다. 모든 물약은 병 네 개를 함께 씁니다.
+
+Ability Scrolls
+= 어빌리티 두루마리
+
+An emulator's save file. A new level doesn't change the stats. The items after the bag lie in the storage.
+= 에뮬레이터 세이브 파일입니다. 레벨을 바꿔도 능력치는 바뀌지 않습니다. 가방 다음의 도구는 창고에 있는 것입니다.
+
+Bestiary
+= 몬스터 도감
+
+Bonus Agility
+= 보너스 민첩
+
+Bonus CP
+= 보너스 CP
+
+Bonus Stamina
+= 보너스 스태미나
+
+Bonus stats are those a character keeps from resets.
+= 보너스 능력치는 레벨을 초기화한 캐릭터에게 남는 값입니다.
+
+Exclusive items
+= 전용 도구
+
+Game screen: Rhythmia, every character with level, resets and bonus stats, items, shards, ability scrolls and CollectaCards of both slots
+= 게임 화면: Rhythmia, 모든 캐릭터의 레벨, 초기화 횟수, 보너스 능력치, 아이템, 조각, 어빌리티 두루마리, 컬렉션 카드(두 슬롯)
+
+Game screen: gold, life, magic, shield, bombs, arrows, potions, tools, every sword and how far it is forged, inns and bestiary
+= 게임 화면: 골드, 생명, 마법, 방패, 폭탄, 화살, 물약, 도구, 모든 검과 강화 정도, 여관, 몬스터 도감
+
+Game screen: money, rank points, level, IQ, stats and moves of every Pokémon that joined, the bag and the storage
+= 게임 화면: 돈, 랭크 포인트, 동료가 된 모든 포켓몬의 레벨, IQ, 능력치, 기술, 가방, 창고
+
+Gummis
+= 젤리
+
+Highest magic
+= 최대 마법
+
+IQ
+= IQ
+
+Length
+= 길이
+
+Life (half hearts)
+= 생명(하트 반 개 단위)
+
+Model
+= 모델
+
+Pierce
+= 관통
+
+Poké
+= 포케
+
+Poké in the bank
+= 은행의 포케
+
+Potential
+= 잠재력
+
+Premium
+= 프리미엄
+
+Quest Medleys
+= 퀘스트 메들리
+
+RPCS3 keeps it in dev_hdd0\\home\\00000001\\savedata, in a folder for each save slot
+= RPCS3는 dev_hdd0\\home\\00000001\\savedata 안에 슬롯마다 폴더를 두어 저장합니다
+
+Resets
+= 초기화 횟수
+
+Slot 1 cards
+= 슬롯 1 카드
+
+Slot 1 characters
+= 슬롯 1 캐릭터
+
+Slot 2 cards
+= 슬롯 2 카드
+
+Slot 2 characters
+= 슬롯 2 캐릭터
+
+Spin
+= 회전 베기
+
+TMs and HMs
+= 기술머신과 비전머신
+
+Width
+= 폭
+
+There are only four bottles.
+= 병은 네 개뿐입니다.
+
+There is more life than the hearts hold.
+= 생명이 하트 수보다 많습니다.
+
+There is more magic than the highest magic allows.
+= 마법이 최대 마법보다 많습니다.
+
+There is more in the bag than it holds.
+= 가방 용량을 넘었습니다.
+
+There is no room left in the storage.
+= 창고에 빈자리가 없습니다.

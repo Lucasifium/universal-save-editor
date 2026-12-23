@@ -56337,3 +56337,120 @@ Slot 15
 
 Slot 16
 = 存檔位16
+
+<ROM name>.sav, .dsv or .duc
+= <ROM 名稱>.sav、.dsv 或 .duc
+
+A sword you tick starts out as the smithy hands it over. All potions share four bottles.
+= 勾選的劍以未強化的狀態取得。所有藥水共用四個瓶子。
+
+Ability Scrolls
+= 技能卷軸
+
+An emulator's save file. A new level doesn't change the stats. The items after the bag lie in the storage.
+= 模擬器的存檔檔案。更改等級不會改變能力值。背包之後的道具在倉庫裡。
+
+Bestiary
+= 怪物圖鑑
+
+Bonus Agility
+= 敏捷加成
+
+Bonus CP
+= CP加成
+
+Bonus Stamina
+= 耐力加成
+
+Bonus stats are those a character keeps from resets.
+= 加成是角色重置等級後保留的能力值。
+
+Exclusive items
+= 專屬道具
+
+Game screen: Rhythmia, every character with level, resets and bonus stats, items, shards, ability scrolls and CollectaCards of both slots
+= 遊戲介面：兩個槽位的 Rhythmia、所有角色的等級、重置次數和加成、道具、碎片、技能卷軸和收藏卡
+
+Game screen: gold, life, magic, shield, bombs, arrows, potions, tools, every sword and how far it is forged, inns and bestiary
+= 遊戲介面：金幣、生命、魔力、盾牌、炸彈、箭、藥水、工具、每把劍及其強化、旅館和怪物圖鑑
+
+Game screen: money, rank points, level, IQ, stats and moves of every Pokémon that joined, the bag and the storage
+= 遊戲介面：金錢、等級點數、每隻加入的寶可夢的等級、智力、能力值和招式、背包和倉庫
+
+Gummis
+= 軟糖
+
+Highest magic
+= 魔力上限
+
+IQ
+= 智力
+
+Length
+= 長度
+
+Life (half hearts)
+= 生命（半顆心）
+
+Model
+= 模型
+
+Pierce
+= 穿透
+
+Poké
+= 寶幣
+
+Poké in the bank
+= 銀行裡的寶幣
+
+Potential
+= 潛力
+
+Premium
+= 高級
+
+Quest Medleys
+= 任務組曲
+
+RPCS3 keeps it in dev_hdd0\\home\\00000001\\savedata, in a folder for each save slot
+= RPCS3 存放在 dev_hdd0\\home\\00000001\\savedata 中，每個槽位一個資料夾
+
+Resets
+= 重置次數
+
+Slot 1 cards
+= 槽位1的卡片
+
+Slot 1 characters
+= 槽位1的角色
+
+Slot 2 cards
+= 槽位2的卡片
+
+Slot 2 characters
+= 槽位2的角色
+
+Spin
+= 旋轉斬
+
+TMs and HMs
+= 招式學習器和秘傳學習器
+
+Width
+= 寬度
+
+There are only four bottles.
+= 瓶子只有四個。
+
+There is more life than the hearts hold.
+= 生命超過了心的數量。
+
+There is more magic than the highest magic allows.
+= 魔力超過了魔力上限。
+
+There is more in the bag than it holds.
+= 袋子裝不下這麼多。
+
+There is no room left in the storage.
+= 倉庫沒有空位了。

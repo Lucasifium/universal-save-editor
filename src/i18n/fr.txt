@@ -56347,3 +56347,120 @@ Slot 15
 
 Slot 16
 = Emplacement 16
+
+<ROM name>.sav, .dsv or .duc
+= <nom de la ROM>.sav, .dsv ou .duc
+
+A sword you tick starts out as the smithy hands it over. All potions share four bottles.
+= Une épée cochée commence sans amélioration. Toutes les potions se partagent quatre bouteilles.
+
+Ability Scrolls
+= Parchemins de capacité
+
+An emulator's save file. A new level doesn't change the stats. The items after the bag lie in the storage.
+= Un fichier de sauvegarde d'émulateur. Changer de niveau ne change pas les stats. Les objets après le sac sont dans l'entrepôt.
+
+Bestiary
+= Bestiaire
+
+Bonus Agility
+= Bonus d'agilité
+
+Bonus CP
+= Bonus de CP
+
+Bonus Stamina
+= Bonus d'endurance
+
+Bonus stats are those a character keeps from resets.
+= Les bonus sont ceux qu'un personnage garde après une réinitialisation.
+
+Exclusive items
+= Objets exclusifs
+
+Game screen: Rhythmia, every character with level, resets and bonus stats, items, shards, ability scrolls and CollectaCards of both slots
+= Écran de jeu : Rhythmia, chaque personnage avec niveau, réinitialisations et bonus, objets, fragments, parchemins de capacité et CollectaCards des deux emplacements
+
+Game screen: gold, life, magic, shield, bombs, arrows, potions, tools, every sword and how far it is forged, inns and bestiary
+= Écran de jeu : or, vie, magie, bouclier, bombes, flèches, potions, outils, chaque épée et ses améliorations, auberges et bestiaire
+
+Game screen: money, rank points, level, IQ, stats and moves of every Pokémon that joined, the bag and the storage
+= Écran de jeu : argent, points de rang, niveau, QI, stats et capacités de chaque Pokémon recruté, sac et entrepôt
+
+Gummis
+= Gelées
+
+Highest magic
+= Magie maximale
+
+IQ
+= QI
+
+Length
+= Longueur
+
+Life (half hearts)
+= Vie (demi-cœurs)
+
+Model
+= Modèle
+
+Pierce
+= Perforation
+
+Poké
+= Poké
+
+Poké in the bank
+= Poké à la banque
+
+Potential
+= Potentiel
+
+Premium
+= Premium
+
+Quest Medleys
+= Pots-pourris de quêtes
+
+RPCS3 keeps it in dev_hdd0\\home\\00000001\\savedata, in a folder for each save slot
+= RPCS3 le garde dans dev_hdd0\\home\\00000001\\savedata, dans un dossier par emplacement
+
+Resets
+= Réinitialisations
+
+Slot 1 cards
+= Cartes, emplacement 1
+
+Slot 1 characters
+= Personnages, emplacement 1
+
+Slot 2 cards
+= Cartes, emplacement 2
+
+Slot 2 characters
+= Personnages, emplacement 2
+
+Spin
+= Tourbillon
+
+TMs and HMs
+= CT et CS
+
+Width
+= Largeur
+
+There are only four bottles.
+= Il n'y a que quatre bouteilles.
+
+There is more life than the hearts hold.
+= Il y a plus de vie que les cœurs n'en contiennent.
+
+There is more magic than the highest magic allows.
+= La magie dépasse la magie maximale.
+
+There is more in the bag than it holds.
+= Il y a plus dans le sac qu'il n'en contient.
+
+There is no room left in the storage.
+= Il n'y a plus de place dans l'entrepôt.

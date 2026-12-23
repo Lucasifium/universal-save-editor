@@ -56342,3 +56342,120 @@ Slot 15
 
 Slot 16
 = Слот 16
+
+<ROM name>.sav, .dsv or .duc
+= <имя ROM>.sav, .dsv или .duc
+
+A sword you tick starts out as the smithy hands it over. All potions share four bottles.
+= Отмеченный меч появляется без улучшений. Все зелья делят четыре бутылки.
+
+Ability Scrolls
+= Свитки способностей
+
+An emulator's save file. A new level doesn't change the stats. The items after the bag lie in the storage.
+= Файл сохранения эмулятора. Смена уровня не меняет характеристики. Предметы после сумки лежат на складе.
+
+Bestiary
+= Бестиарий
+
+Bonus Agility
+= Бонус к ловкости
+
+Bonus CP
+= Бонус CP
+
+Bonus Stamina
+= Бонус к выносливости
+
+Bonus stats are those a character keeps from resets.
+= Бонусы сохраняются у персонажа после сброса уровня.
+
+Exclusive items
+= Особые предметы
+
+Game screen: Rhythmia, every character with level, resets and bonus stats, items, shards, ability scrolls and CollectaCards of both slots
+= Экран игры: Rhythmia, все персонажи с уровнем, сбросами и бонусами, предметы, осколки, свитки способностей и CollectaCards обоих слотов
+
+Game screen: gold, life, magic, shield, bombs, arrows, potions, tools, every sword and how far it is forged, inns and bestiary
+= Экран игры: золото, жизнь, магия, щит, бомбы, стрелы, зелья, инструменты, все мечи и их улучшения, гостиницы и бестиарий
+
+Game screen: money, rank points, level, IQ, stats and moves of every Pokémon that joined, the bag and the storage
+= Экран игры: деньги, очки ранга, уровень, IQ, характеристики и атаки всех покемонов команды, сумка и склад
+
+Gummis
+= Желейки
+
+Highest magic
+= Максимум магии
+
+IQ
+= IQ
+
+Length
+= Длина
+
+Life (half hearts)
+= Жизнь (половинки сердец)
+
+Model
+= Модель
+
+Pierce
+= Пробивание
+
+Poké
+= Поке
+
+Poké in the bank
+= Поке в банке
+
+Potential
+= Потенциал
+
+Premium
+= Премиум
+
+Quest Medleys
+= Попурри заданий
+
+RPCS3 keeps it in dev_hdd0\\home\\00000001\\savedata, in a folder for each save slot
+= RPCS3 хранит его в dev_hdd0\\home\\00000001\\savedata, в отдельной папке для каждого слота
+
+Resets
+= Сбросы
+
+Slot 1 cards
+= Карты слота 1
+
+Slot 1 characters
+= Персонажи слота 1
+
+Slot 2 cards
+= Карты слота 2
+
+Slot 2 characters
+= Персонажи слота 2
+
+Spin
+= Вращение
+
+TMs and HMs
+= TM и HM
+
+Width
+= Ширина
+
+There are only four bottles.
+= Бутылок всего четыре.
+
+There is more life than the hearts hold.
+= Жизни больше, чем вмещают сердца.
+
+There is more magic than the highest magic allows.
+= Магии больше максимума.
+
+There is more in the bag than it holds.
+= В сумке больше, чем она вмещает.
+
+There is no room left in the storage.
+= На складе больше нет места.

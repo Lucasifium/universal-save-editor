@@ -791,3 +791,110 @@ pub const TALES_OF_PHANTASIA: Spec = Spec {
         Table { title: "Accessories", path: "/Accessories", name: &[], only: &[], names: &[], cols: &[("Amount", "/Value")] },
     ],
 };
+
+pub const RESCUE_TEAM: Spec = Spec {
+    name: "Mystery Dungeon: Rescue Team",
+    tab: "Status",
+    accent: (200, 70, 60),
+    kind: Some(crate::fmt::mystery_dungeon::RESCUE),
+    markers: &[],
+    subtitle: "An emulator's save file. A new level doesn't change the stats. The items after the bag lie in the storage.",
+    tiles: &[],
+    sections: &[Section { title: "Status", rows: &[("Team", "/Status/Team"), ("Rank points", "/Status/Rank points"), ("Poké", "/Status/Poké"), ("Poké in the bank", "/Status/Poké in the bank")] }],
+    lists: &[],
+    tables: &[
+        Table { title: "Pokémon", path: "/Pokémon", name: &[], only: &[], names: &[], cols: &[("Party", "/Party"), ("Level", "/Level"), ("IQ", "/IQ"), ("HP", "/HP"), ("Attack", "/Attack"), ("Sp. Atk", "/Sp. Atk"), ("Defense", "/Defense"), ("Sp. Def", "/Sp. Def"), ("Experience", "/Experience")] },
+        Table { title: "Moves", path: "/Moves", name: &[], only: &[], names: &[], cols: &[("Move 1", "/Move 1"), ("Move 2", "/Move 2"), ("Move 3", "/Move 3"), ("Move 4", "/Move 4")] },
+        Table { title: "Bag", path: "/Bag", name: &[], only: &[], names: &[], cols: &[("Item", "/Item"), ("Amount", "/Amount")] },
+        Table { title: "Items", path: "/Items", name: &[], only: &[], names: &[], cols: &[("Amount", "/Amount")] },
+        Table { title: "Gummis", path: "/Gummis", name: &[], only: &[], names: &[], cols: &[("Amount", "/Amount")] },
+        Table { title: "Orbs", path: "/Orbs", name: &[], only: &[], names: &[], cols: &[("Amount", "/Amount")] },
+        Table { title: "TMs and HMs", path: "/TMs and HMs", name: &[], only: &[], names: &[], cols: &[("Amount", "/Amount")] },
+    ],
+};
+
+pub const EXPLORERS_TIME: Spec = Spec {
+    name: "Mystery Dungeon: Explorers of Time and Darkness",
+    tab: "Status",
+    accent: (60, 110, 180),
+    kind: Some(crate::fmt::mystery_dungeon::TIME),
+    markers: &[],
+    subtitle: "An emulator's save file. A new level doesn't change the stats. The items after the bag lie in the storage.",
+    tiles: &[],
+    sections: &[Section { title: "Status", rows: &[("Team", "/Status/Team"), ("Rank points", "/Status/Rank points"), ("Poké", "/Status/Poké"), ("Poké in the bank", "/Status/Poké in the bank")] }],
+    lists: &[],
+    tables: &[
+        Table { title: "Pokémon", path: "/Pokémon", name: &[], only: &[], names: &[], cols: &[("Party", "/Party"), ("Level", "/Level"), ("IQ", "/IQ"), ("HP", "/HP"), ("Attack", "/Attack"), ("Sp. Atk", "/Sp. Atk"), ("Defense", "/Defense"), ("Sp. Def", "/Sp. Def"), ("Experience", "/Experience")] },
+        Table { title: "Moves", path: "/Moves", name: &[], only: &[], names: &[], cols: &[("Move 1", "/Move 1"), ("Move 2", "/Move 2"), ("Move 3", "/Move 3"), ("Move 4", "/Move 4")] },
+        Table { title: "Bag", path: "/Bag", name: &[], only: &[], names: &[], cols: &[("Item", "/Item"), ("Amount", "/Amount")] },
+        Table { title: "Items", path: "/Items", name: &[], only: &[], names: &[], cols: &[("Amount", "/Amount")] },
+        Table { title: "Gummis", path: "/Gummis", name: &[], only: &[], names: &[], cols: &[("Amount", "/Amount")] },
+        Table { title: "Orbs", path: "/Orbs", name: &[], only: &[], names: &[], cols: &[("Amount", "/Amount")] },
+        Table { title: "TMs and HMs", path: "/TMs and HMs", name: &[], only: &[], names: &[], cols: &[("Amount", "/Amount")] },
+        Table { title: "Exclusive items", path: "/Exclusive items", name: &[], only: &[], names: &[], cols: &[("Amount", "/Amount")] },
+    ],
+};
+
+pub const EXPLORERS_SKY: Spec = Spec {
+    name: "Mystery Dungeon: Explorers of Sky",
+    tab: "Status",
+    accent: (60, 150, 130),
+    kind: Some(crate::fmt::mystery_dungeon::SKY),
+    markers: &[],
+    subtitle: "An emulator's save file. A new level doesn't change the stats. The items after the bag lie in the storage.",
+    tiles: &[],
+    sections: &[Section { title: "Status", rows: &[("Team", "/Status/Team"), ("Rank points", "/Status/Rank points"), ("Poké", "/Status/Poké"), ("Poké in the bank", "/Status/Poké in the bank")] }],
+    lists: &[],
+    tables: &[
+        Table { title: "Pokémon", path: "/Pokémon", name: &[], only: &[], names: &[], cols: &[("Party", "/Party"), ("Level", "/Level"), ("IQ", "/IQ"), ("HP", "/HP"), ("Attack", "/Attack"), ("Sp. Atk", "/Sp. Atk"), ("Defense", "/Defense"), ("Sp. Def", "/Sp. Def"), ("Experience", "/Experience")] },
+        Table { title: "Moves", path: "/Moves", name: &[], only: &[], names: &[], cols: &[("Move 1", "/Move 1"), ("Move 2", "/Move 2"), ("Move 3", "/Move 3"), ("Move 4", "/Move 4")] },
+        Table { title: "Bag", path: "/Bag", name: &[], only: &[], names: &[], cols: &[("Item", "/Item"), ("Amount", "/Amount")] },
+        Table { title: "Items", path: "/Items", name: &[], only: &[], names: &[], cols: &[("Amount", "/Amount")] },
+        Table { title: "Gummis", path: "/Gummis", name: &[], only: &[], names: &[], cols: &[("Amount", "/Amount")] },
+        Table { title: "Orbs", path: "/Orbs", name: &[], only: &[], names: &[], cols: &[("Amount", "/Amount")] },
+        Table { title: "TMs and HMs", path: "/TMs and HMs", name: &[], only: &[], names: &[], cols: &[("Amount", "/Amount")] },
+        Table { title: "Exclusive items", path: "/Exclusive items", name: &[], only: &[], names: &[], cols: &[("Amount", "/Amount")] },
+    ],
+};
+
+pub const DOT_HEROES: Spec = Spec {
+    name: "3D Dot Game Heroes",
+    tab: "Status",
+    accent: (60, 150, 70),
+    kind: Some(crate::fmt::dot_heroes::KIND),
+    markers: &[],
+    subtitle: "A sword you tick starts out as the smithy hands it over. All potions share four bottles.",
+    tiles: &[],
+    sections: &[Section { title: "Status", rows: &[("Name", "/Status/Name"), ("Model", "/Status/Model"), ("Class", "/Status/Class"), ("Gold", "/Status/Gold"), ("Life (half hearts)", "/Status/Life (half hearts)"), ("Hearts", "/Status/Hearts"), ("Magic", "/Status/Magic"), ("Highest magic", "/Status/Highest magic"), ("Sword", "/Status/Sword"), ("Shield", "/Status/Shield"), ("Bomb bag", "/Status/Bomb bag"), ("Quiver", "/Status/Quiver")] }],
+    lists: &[],
+    tables: &[
+        Table { title: "Items", path: "/Items", name: &[], only: &[], names: &[], cols: &[("Count", "/Count")] },
+        Table { title: "Swords", path: "/Swords", name: &[], only: &[], names: &[], cols: &[("Owned", "/Owned"), ("Potential", "/Potential"), ("Length", "/Length"), ("Width", "/Width"), ("Strength", "/Strength"), ("Spin", "/Spin"), ("Beam", "/Beam"), ("Pierce", "/Pierce"), ("Special", "/Special")] },
+        Table { title: "Tools", path: "/Tools", name: &[], only: &[], names: &[], cols: &[("Owned", "/Owned")] },
+        Table { title: "Warp points", path: "/Warp points", name: &[], only: &[], names: &[], cols: &[("Open", "/Open")] },
+        Table { title: "Bestiary", path: "/Bestiary", name: &[], only: &[], names: &[], cols: &[("Seen", "/Seen")] },
+    ],
+};
+
+pub const THEATRHYTHM: Spec = Spec {
+    name: "Theatrhythm Final Fantasy: Curtain Call",
+    tab: "Status",
+    accent: (200, 150, 60),
+    kind: Some(crate::fmt::theatrhythm::KIND),
+    markers: &[],
+    subtitle: "Bonus stats are those a character keeps from resets.",
+    tiles: &[],
+    sections: &[],
+    lists: &[],
+    tables: &[
+        Table { title: "Status", path: "/Status", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2")] },
+        Table { title: "Slot 1 characters", path: "/Slot 1 characters", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Unlocked"), ("Level", "/Level"), ("Resets", "/Resets"), ("Bonus HP", "/Bonus HP"), ("Bonus CP", "/Bonus CP"), ("Bonus Strength", "/Bonus Strength"), ("Bonus Agility", "/Bonus Agility"), ("Bonus Magic", "/Bonus Magic"), ("Bonus Luck", "/Bonus Luck"), ("Bonus Stamina", "/Bonus Stamina"), ("Bonus Spirit", "/Bonus Spirit")] },
+        Table { title: "Slot 2 characters", path: "/Slot 2 characters", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Unlocked"), ("Level", "/Level"), ("Resets", "/Resets"), ("Bonus HP", "/Bonus HP"), ("Bonus CP", "/Bonus CP"), ("Bonus Strength", "/Bonus Strength"), ("Bonus Agility", "/Bonus Agility"), ("Bonus Magic", "/Bonus Magic"), ("Bonus Luck", "/Bonus Luck"), ("Bonus Stamina", "/Bonus Stamina"), ("Bonus Spirit", "/Bonus Spirit")] },
+        Table { title: "Items", path: "/Items", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2")] },
+        Table { title: "Shards", path: "/Shards", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2")] },
+        Table { title: "Ability Scrolls", path: "/Ability Scrolls", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2")] },
+        Table { title: "Quest Medleys", path: "/Quest Medleys", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2")] },
+        Table { title: "Slot 1 cards", path: "/Slot 1 cards", name: &[], only: &[], names: &[], cols: &[("Normal", "/Normal"), ("Rare", "/Rare"), ("Premium", "/Premium")] },
+        Table { title: "Slot 2 cards", path: "/Slot 2 cards", name: &[], only: &[], names: &[], cols: &[("Normal", "/Normal"), ("Rare", "/Rare"), ("Premium", "/Premium")] },
+    ],
+};

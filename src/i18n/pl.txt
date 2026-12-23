@@ -56345,3 +56345,120 @@ Slot 15
 
 Slot 16
 = Slot 16
+
+<ROM name>.sav, .dsv or .duc
+= <nazwa ROM-u>.sav, .dsv lub .duc
+
+A sword you tick starts out as the smithy hands it over. All potions share four bottles.
+= Zaznaczony miecz zaczyna bez ulepszeń. Wszystkie mikstury dzielą cztery butelki.
+
+Ability Scrolls
+= Zwoje umiejętności
+
+An emulator's save file. A new level doesn't change the stats. The items after the bag lie in the storage.
+= Plik zapisu z emulatora. Zmiana poziomu nie zmienia statystyk. Przedmioty za torbą leżą w magazynie.
+
+Bestiary
+= Bestiariusz
+
+Bonus Agility
+= Premia do zwinności
+
+Bonus CP
+= Premia do CP
+
+Bonus Stamina
+= Premia do wytrzymałości
+
+Bonus stats are those a character keeps from resets.
+= Premie to wartości, które postać zachowuje po resecie poziomu.
+
+Exclusive items
+= Przedmioty wyłączne
+
+Game screen: Rhythmia, every character with level, resets and bonus stats, items, shards, ability scrolls and CollectaCards of both slots
+= Ekran gry: Rhythmia, każda postać z poziomem, resetami i premiami, przedmioty, odłamki, zwoje umiejętności i CollectaCards z obu slotów
+
+Game screen: gold, life, magic, shield, bombs, arrows, potions, tools, every sword and how far it is forged, inns and bestiary
+= Ekran gry: złoto, życie, magia, tarcza, bomby, strzały, mikstury, narzędzia, każdy miecz i jego ulepszenia, gospody i bestiariusz
+
+Game screen: money, rank points, level, IQ, stats and moves of every Pokémon that joined, the bag and the storage
+= Ekran gry: pieniądze, punkty rangi, poziom, IQ, statystyki i ruchy każdego Pokémona w drużynie, torba i magazyn
+
+Gummis
+= Żelki
+
+Highest magic
+= Maksymalna magia
+
+IQ
+= IQ
+
+Length
+= Długość
+
+Life (half hearts)
+= Życie (połówki serc)
+
+Model
+= Model
+
+Pierce
+= Przebicie
+
+Poké
+= Poké
+
+Poké in the bank
+= Poké w banku
+
+Potential
+= Potencjał
+
+Premium
+= Premium
+
+Quest Medleys
+= Składanki zadań
+
+RPCS3 keeps it in dev_hdd0\\home\\00000001\\savedata, in a folder for each save slot
+= RPCS3 trzyma go w dev_hdd0\\home\\00000001\\savedata, w osobnym folderze dla każdego slotu
+
+Resets
+= Resety
+
+Slot 1 cards
+= Karty slotu 1
+
+Slot 1 characters
+= Postacie slotu 1
+
+Slot 2 cards
+= Karty slotu 2
+
+Slot 2 characters
+= Postacie slotu 2
+
+Spin
+= Obrót
+
+TMs and HMs
+= TM i HM
+
+Width
+= Szerokość
+
+There are only four bottles.
+= Są tylko cztery butelki.
+
+There is more life than the hearts hold.
+= Życia jest więcej, niż mieszczą serca.
+
+There is more magic than the highest magic allows.
+= Magii jest więcej niż maksymalnie.
+
+There is more in the bag than it holds.
+= W torbie jest więcej, niż się mieści.
+
+There is no room left in the storage.
+= W magazynie nie ma już miejsca.

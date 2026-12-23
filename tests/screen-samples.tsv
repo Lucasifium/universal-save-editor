@@ -1,12 +1,16 @@
 # screen	status	note
 # status: `sample` = a public save of the game was opened on this screen and checked; `none` = no public save found yet.
 .hack	sample	public fixture from the game-tools-collection repository
+3D Dot Game Heroes	sample	public fixtures from the game-tools-collection repository
 ActRaiser	sample	public fixtures from the game-tools-collection repository
 Castlevania (Nintendo 64)	sample	public fixtures from the game-tools-collection repository
 Diddy Kong Racing	sample	public fixtures from the game-tools-collection repository
 Final Fantasy (NES)	sample	public fixtures from the game-tools-collection repository
 Golden Axe Warrior	sample	public fixtures from the game-tools-collection repository
 Muramasa: The Demon Blade	sample	public fixtures from the game-tools-collection repository
+Mystery Dungeon: Explorers of Sky	sample	GameFAQs saves kept by the Internet Archive (item game-faqs-saves-2024-09-05)
+Mystery Dungeon: Explorers of Time and Darkness	sample	GameFAQs saves kept by the Internet Archive (item game-faqs-saves-2024-09-05)
+Mystery Dungeon: Rescue Team	sample	GameFAQs saves kept by the Internet Archive (item game-faqs-saves-2024-09-05)
 Phantasy Star	sample	public fixtures from the game-tools-collection repository
 Pokémon Snap	sample	public fixtures from the game-tools-collection repository
 Pokémon Trading Card Game	sample	public fixtures from the game-tools-collection repository
@@ -514,6 +518,7 @@ Super Mario Galaxy	sample	public fixture from the game-tools-collection reposito
 Super Mario Galaxy 2	sample	public fixture from the game-tools-collection repository (one slot in use, fresh)
 The Long Drive	sample	public saves from a save-sharing site
 The Messenger	sample	public save from a save-sharing site (Windows file with CRLF line ending)
+Theatrhythm Final Fantasy: Curtain Call	sample	public fixtures from the game-tools-collection repository
 Thief Simulator	sample	public 100% save from a save-sharing site
 Thymesia	sample	public 100% save from a save-sharing site
 Timberborn	sample	public settlement files (world.json of two 2021-era settlements, re-zipped) from an open-source repository; no current-version save found

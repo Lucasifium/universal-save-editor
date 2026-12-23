@@ -56336,3 +56336,120 @@ Slot 15
 
 Slot 16
 = スロット16
+
+<ROM name>.sav, .dsv or .duc
+= <ROM名>.sav、.dsv または .duc
+
+A sword you tick starts out as the smithy hands it over. All potions share four bottles.
+= チェックした剣は未強化の状態で手に入ります。薬は4本のビンを分け合います。
+
+Ability Scrolls
+= アビリティの巻物
+
+An emulator's save file. A new level doesn't change the stats. The items after the bag lie in the storage.
+= エミュレーターのセーブファイルです。レベルを変えても能力値は変わりません。バッグの後に並ぶ道具は倉庫の中身です。
+
+Bestiary
+= モンスター図鑑
+
+Bonus Agility
+= 敏捷ボーナス
+
+Bonus CP
+= CPボーナス
+
+Bonus Stamina
+= スタミナボーナス
+
+Bonus stats are those a character keeps from resets.
+= ボーナスは、レベルをリセットしたキャラクターに残る能力値です。
+
+Exclusive items
+= 専用道具
+
+Game screen: Rhythmia, every character with level, resets and bonus stats, items, shards, ability scrolls and CollectaCards of both slots
+= ゲーム画面：Rhythmia、全キャラクターのレベル、リセット回数、ボーナス、アイテム、欠片、アビリティの巻物、コレカ（両スロット）
+
+Game screen: gold, life, magic, shield, bombs, arrows, potions, tools, every sword and how far it is forged, inns and bestiary
+= ゲーム画面：お金、ライフ、魔力、盾、爆弾、矢、薬、道具、すべての剣とその強化、宿屋、モンスター図鑑
+
+Game screen: money, rank points, level, IQ, stats and moves of every Pokémon that joined, the bag and the storage
+= ゲーム画面：お金、ランクポイント、仲間になった全ポケモンのレベル、かしこさ、能力値、技、バッグ、倉庫
+
+Gummis
+= グミ
+
+Highest magic
+= 最大魔力
+
+IQ
+= かしこさ
+
+Length
+= 長さ
+
+Life (half hearts)
+= ライフ（ハート半分単位）
+
+Model
+= モデル
+
+Pierce
+= 貫通
+
+Poké
+= ポケ
+
+Poké in the bank
+= 銀行のポケ
+
+Potential
+= 潜在能力
+
+Premium
+= プレミアム
+
+Quest Medleys
+= クエストメドレー
+
+RPCS3 keeps it in dev_hdd0\\home\\00000001\\savedata, in a folder for each save slot
+= RPCS3 は dev_hdd0\\home\\00000001\\savedata の中に、セーブごとのフォルダーで保存します
+
+Resets
+= リセット回数
+
+Slot 1 cards
+= スロット1のカード
+
+Slot 1 characters
+= スロット1のキャラクター
+
+Slot 2 cards
+= スロット2のカード
+
+Slot 2 characters
+= スロット2のキャラクター
+
+Spin
+= 回転斬り
+
+TMs and HMs
+= わざマシンとひでんマシン
+
+Width
+= 幅
+
+There are only four bottles.
+= ビンは4本しかありません。
+
+There is more life than the hearts hold.
+= ライフがハートの数を超えています。
+
+There is more magic than the highest magic allows.
+= 魔力が最大魔力を超えています。
+
+There is more in the bag than it holds.
+= 袋の容量を超えています。
+
+There is no room left in the storage.
+= 倉庫に空きがありません。
