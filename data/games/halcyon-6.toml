@@ -1,4 +1,4 @@
-name = "Halcyon 6"
+name = "Halcyon 6: Starbase Commander"
 tab = "Starbase"
 accent = [70, 100, 170]
 kind = "Lua table"

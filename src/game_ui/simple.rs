@@ -254,7 +254,7 @@ fn resolve_steps(root: &Value, p: &str) -> String {
             continue;
         }
         // `=?name=value` on a record rather than a list: go on only if the record holds that value.
-        if let (Some(rest), Some(v)) = (seg.strip_prefix("=?"), cur.filter(|c| c.is_object() && c.get(seg).is_none())) {
+        if let (Some(rest), Some(v)) = (seg.strip_prefix("=?"), cur.filter(|c| c.is_object() && c.get(seg.replace("~1", "/")).is_none())) {
             let (k, want) = rest.split_once('=').unwrap_or((rest, ""));
             if !holds(v, k, want) {
                 return "/\u{0}no such entry".to_string();
