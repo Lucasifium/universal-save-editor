@@ -1,0 +1,15 @@
+name = "Kao the Kangaroo"
+tab = "Progress"
+accent = [230, 120, 50]
+kind = "Unreal Engine save (KaoSaveGame)"
+markers = ["/KaoDiamondsNum_Base"]
+subtitle = '''Kao_Save.sav from %LOCALAPPDATA%\KaoDRMFree\Saved\SaveGames. Diamonds. Close the game first.'''
+tiles = [
+    ["Diamonds", "/KaoDiamondsNum_Base"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Diamonds", "/KaoDiamondsNum_Base"],
+]

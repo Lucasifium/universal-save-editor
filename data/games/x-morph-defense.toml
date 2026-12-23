@@ -1,0 +1,35 @@
+name = "X-Morph: Defense"
+tab = "Campaign"
+accent = [150, 60, 200]
+kind = "Valve KeyValues"
+markers = ["/SingleCampaignProgress/CampaignRewards", "/SingleCampaignProgress/MissionsProgress"]
+subtitle = '''main_story from Documents\X-Morph Defense\playerinfo. Upgrade points, skill points, finished missions, and the weapons and towers you have. Close the game first.'''
+tiles = [
+    ["Upgrade points", "/SingleCampaignProgress/CampaignRewards/reward_points"],
+    ["Skill points", "/SingleCampaignProgress/CampaignRewards/skill_reward_points"],
+]
+
+[[sections]]
+title = "Rewards"
+rows = [
+    ["Upgrade points", "/SingleCampaignProgress/CampaignRewards/reward_points"],
+    ["Skill points", "/SingleCampaignProgress/CampaignRewards/skill_reward_points"],
+]
+
+[[tables]]
+title = "Missions"
+path = "/SingleCampaignProgress/MissionsProgress"
+name = ["/name"]
+cols = [["Finished", "/finished"]]
+
+[[tables]]
+title = "Weapons"
+path = "/SingleCampaignProgress/CampaignRewards/Player/Upgrades"
+name = ["/name"]
+cols = [["Unlocked", "/unlocked"], ["Bought", "/bought"]]
+
+[[tables]]
+title = "Towers"
+path = "/SingleCampaignProgress/CampaignRewards/Tower/Upgrades"
+name = ["/name"]
+cols = [["Unlocked", "/unlocked"], ["Bought", "/bought"]]

@@ -1,0 +1,16 @@
+name = "Endless Space"
+tab = "Empire"
+accent = [90, 120, 190]
+kind = "XML"
+markers = ["/pRoot/Game/Empires", "/pRoot/GameSaveDescriptor"]
+subtitle = '''<name>.bin from Documents\Endless Space\Save. The Dust in the treasury. Close the game first.'''
+tiles = [
+    ["Dust", "/pRoot/Game/Empires/Empire/0/Agencies/Agency/=?@Name=DepartmentOfTheTreasury/BankAccount"],
+    ["Turn", "/pRoot/GameInfo/Turn"],
+]
+
+[[sections]]
+title = "Empire"
+rows = [
+    ["Dust", "/pRoot/Game/Empires/Empire/0/Agencies/Agency/=?@Name=DepartmentOfTheTreasury/BankAccount"],
+]

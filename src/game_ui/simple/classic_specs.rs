@@ -301,6 +301,7 @@ const GTASA_DE: Spec = Spec {
                 (tx("Snapshots taken"), "/Collectibles/Snapshots taken"),
                 (tx("Horseshoes collected"), "/Collectibles/Horseshoes collected"),
                 (tx("Oysters collected"), "/Collectibles/Oysters collected"),
+                (tx("Unique jumps found"), "/Collectibles/Unique jumps found"),
                 (tx("Unique jumps done"), "/Collectibles/Unique jumps done"),
             ],
         },

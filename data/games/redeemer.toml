@@ -1,0 +1,32 @@
+name = "Redeemer"
+tab = "Upgrades"
+accent = [170, 60, 40]
+kind = "Unreal Engine save (Upgrades_SaveGame_BP_C)"
+markers = ["/UpgradesDescrption/ManuscriptsAmount", "/UpgradesDescrption/UpgradesDescription/EUpgradeType_Monk"]
+subtitle = '''UpgradesSaveFile.sav from %LOCALAPPDATA%\Redeemer\Saved\SaveGames\<number>. Tablets, manuscripts and the level of every weapon and style. Close the game first.'''
+tiles = [
+    ["Upgrade tablets", "/UpgradesDescrption/TabletsAmount"],
+    ["Manuscripts", "/UpgradesDescrption/ManuscriptsAmount"],
+]
+
+[[sections]]
+title = "Upgrades"
+rows = [
+    ["Upgrade tablets", "/UpgradesDescrption/TabletsAmount"],
+    ["Manuscripts", "/UpgradesDescrption/ManuscriptsAmount"],
+]
+
+[[sections]]
+title = "Levels"
+rows = [
+    ["Monk", "/UpgradesDescrption/UpgradesDescription/EUpgradeType_Monk/statLevel"],
+    ["Soldier", "/UpgradesDescrption/UpgradesDescription/EUpgradeType_Solder/statLevel"],
+    ["Fists", "/UpgradesDescrption/UpgradesDescription/EUpgradeType_Fists/statLevel"],
+    ["Kicks", "/UpgradesDescrption/UpgradesDescription/EUpgradeType_Kicks/statLevel"],
+    ["Melee weapons", "/UpgradesDescrption/UpgradesDescription/EUpgradeType_MeleeWeapon/statLevel"],
+    ["Pistol", "/UpgradesDescrption/UpgradesDescription/EUpgradeType_Pistol/statLevel"],
+    ["Shotgun", "/UpgradesDescrption/UpgradesDescription/EUpgradeType_Shotgun/statLevel"],
+    ["SMG", "/UpgradesDescrption/UpgradesDescription/EUpgradeType_SMG/statLevel"],
+    ["Rifle", "/UpgradesDescrption/UpgradesDescription/EUpgradeType_Rifle/statLevel"],
+    ["Plasma weapons", "/UpgradesDescrption/UpgradesDescription/EUpgradeType_Plasma/statLevel"],
+]

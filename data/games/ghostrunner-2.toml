@@ -1,0 +1,23 @@
+name = "Ghostrunner 2"
+tab = "Progress"
+accent = [230, 60, 130]
+kind = "Unreal Engine save (GhostrunnerSaveGameBase)"
+markers = ["/PlayerStats/Data/Value", "/NormalModeData/LevelMainData"]
+subtitle = '''Ghostrunner2.sav from %LOCALAPPDATA%\Ghostrunner2\Saved\SaveGames. Data, shards, and the best and last deaths and times of every level. Close the game first.'''
+tiles = [
+    ["Data", "/PlayerStats/Data/Value"],
+    ["Shards", "/PlayerStats/Shard/Value"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Data", "/PlayerStats/Data/Value"],
+    ["Shards", "/PlayerStats/Shard/Value"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/NormalModeData/LevelMainData"
+name = ["/MainTag/TagName"]
+cols = [["Least deaths", "/LeastDeaths"], ["Best time", "/BestTime"], ["Last deaths", "/LastDeaths"], ["Last time", "/LastTime"]]
