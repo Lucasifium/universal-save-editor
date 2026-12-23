@@ -115,7 +115,8 @@ pub struct List {
     pub title: &'static str,
     pub path: &'static str,
     pub shape: Shape,
-    /// `(id, name)`; ids without a name are shown as "Item <id>".
+    /// `(id, name)`; ids without a name are shown as "Item <id>". In a map, ids that start
+    /// with an entry whose name is empty are left out.
     pub names: &'static [(&'static str, &'static str)],
     pub max: Option<Max>,
 }
@@ -540,6 +541,8 @@ fn entries(cx: &GameCtx, l: &List) -> Vec<(String, String)> {
             // "@c" and "@r" are RPG Maker MV's object-reference markers, not items. The attributes
             // of an XML entry start with "@" too, so those show when the list names them.
             .filter(|(k, v)| v.is_number() && (!k.starts_with('@') || l.names.iter().any(|(id, _)| id == k)))
+            // A start of an id with no name at all leaves those rows out.
+            .filter(|(k, _)| !l.names.iter().any(|(id, name)| name.is_empty() && class_name(k).starts_with(id)))
             .map(|(k, _)| (k.clone(), format!("{}/{}", l_path, crate::json_view::pointer_escape(k))))
             .collect(),
         // A list with a fixed place for every item: the id is the place.
@@ -601,12 +604,23 @@ pub(super) fn capital(id: &str) -> String {
     c.next().map_or_else(String::new, |f| f.to_ascii_uppercase().to_string() + c.as_str())
 }
 
+/// The class an Unreal path ends with: `/Game/Ammo/Pistol.Pistol_C` is `Pistol`.
+fn class_name(id: &str) -> &str {
+    let Some(path) = id.strip_prefix("/Game/") else { return id };
+    let file = path.rsplit('/').next().unwrap_or(path);
+    file.split('.').next().unwrap_or(file)
+}
+
 /// Names that end with `["*", "words"]` have every other id written out in words
 /// (`HERB_GODSBEARD_01` is "Herb godsbeard 01"). In a row named by two fields the second
 /// can be such an id: "Ann ScoundrelID" is "Ann (Scoundrel)".
 fn named_in_words(names: &[(&str, &str)], id: &str) -> Option<String> {
     let known = |id: &str| names.iter().find(|(i, _)| *i == id).map(|(_, n)| n.to_string());
     known("*")?;
+    if let Some(name) = known(id) {
+        return Some(name);
+    }
+    let id = class_name(id);
     known(id).or_else(|| id.rsplit_once(' ').and_then(|(who, id)| Some(format!("{who} ({})", known(id)?)))).or_else(|| {
         let coded = !id.contains(' ') && id.chars().any(char::is_alphabetic);
         coded.then(|| super::words(id))
@@ -1712,6 +1726,7 @@ pub(crate) mod tests {
         assert_eq!(shown("XP").as_deref(), Some("Experience"));
         assert_eq!(shown("HERB_GODSBEARD_01").as_deref(), Some("Herb godsbeard 01"));
         assert_eq!(shown("Ann ScoundrelID").as_deref(), Some("Ann (Scoundrel)"));
+        assert_eq!(shown("/Game/Ammo/Buckshot_Shell.Buckshot_Shell_C").as_deref(), Some("Buckshot shell"));
         assert_eq!((shown("94"), named_in_words(&names[..2], "HERB")), (None, None));
     }
 

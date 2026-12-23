@@ -252,7 +252,7 @@ impl P<'_> {
         for (i, name) in meta.names.iter().enumerate() {
             let v = match &meta.types {
                 Some(t) if t[i].0 == 0 => self.prim(t[i].1)?,
-                _ => match self.record()? {
+                _ => match self.past_libraries()? {
                     Rec::Val(v) => v,
                     _ => return Err("unexpected record in member".into()),
                 },
@@ -293,6 +293,9 @@ impl P<'_> {
         while out.len() < n {
             let at = self.pos;
             let rec = self.record()?;
+            if let Rec::Skip = rec {
+                continue;
+            }
             if self.spans.is_some() {
                 let places = if let Rec::Nulls(k) = rec { k.min(n) } else { 1 };
                 self.starts.extend(std::iter::repeat_n(at, places));
@@ -313,6 +316,15 @@ impl P<'_> {
             return Err("array length mismatch".into());
         }
         Ok(out)
+    }
+    /// The next record that is not the name of a library, which may stand before a value.
+    fn past_libraries(&mut self) -> Result<Rec, String> {
+        loop {
+            match self.record()? {
+                Rec::Skip => {}
+                rec => return Ok(rec),
+            }
+        }
     }
     fn record(&mut self) -> Result<Rec, String> {
         if self.depth >= MAX_DEPTH {
@@ -491,6 +503,11 @@ impl V<'_> {
             Val::Prim(x, _) => x.as_str().map(String::from).unwrap_or_else(|| x.to_string()),
             Val::Ref(id) | Val::Back(id, _) => match self.objects.get(id) {
                 Some(Obj::Str(s)) => s.as_str().unwrap_or("").to_string(),
+                // A value of an enum stands in a record of its own.
+                Some(Obj::Class { members, .. }) => match &members[..] {
+                    [(name, number @ Val::Prim(..))] if name == "value__" => self.key_text(number),
+                    _ => format!("#{id}"),
+                },
                 _ => format!("#{id}"),
             },
             Val::Null => "null".into(),
@@ -722,8 +739,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if rest.iter().all(|&b| b == 0) {
             break;
         }
-        if !looks(rest) || messages.len() > 100_000 {
-            return Err(format!("extra data after the message at {}", p.pos));
+        // A game that writes over its old file without shortening it leaves the end of a longer save behind.
+        if !looks(rest) {
+            break;
+        }
+        if messages.len() > 100_000 {
+            return Err("too many messages".into());
         }
     }
     let boxes = messages.first().filter(|_| messages.len() == 1).and_then(|(_, view)| raft::boxes(&p, view));

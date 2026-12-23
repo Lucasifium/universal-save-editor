@@ -8,6 +8,7 @@
 //! codes (its bytes differ from the game's own packing but unpack to the same data).
 
 use super::fields::{Builder, Checksum, Kind};
+use super::ykcmp::{pack, unpack};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Disgaea PC save";
@@ -32,127 +33,6 @@ fn decrypt(raw: &[u8]) -> Option<Vec<u8>> {
 
 fn le32(d: &[u8], at: usize) -> Option<usize> {
     d.get(at..at + 4).map(|b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]) as usize)
-}
-
-/// The game's decompressor: `1..=0x7F` copies that many bytes; `0x80..` copies bytes from earlier
-/// in the output (one, two or three byte codes).
-fn unpack(c: &[u8], size: usize) -> Option<Vec<u8>> {
-    let mut out: Vec<u8> = Vec::with_capacity(size);
-    let mut p = 0usize;
-    while p < c.len() && out.len() < size {
-        let b = c[p] as usize;
-        let (len, back) = match b {
-            0 => {
-                p += 1;
-                continue;
-            }
-            1..=0x7F => {
-                out.extend(c.get(p + 1..p + 1 + b)?);
-                p += 1 + b;
-                continue;
-            }
-            0x80..=0xBF => {
-                p += 1;
-                (((b - 0x80) >> 4) + 1, ((b - 0x80) & 15) + 1)
-            }
-            0xC0..=0xDF => {
-                let v = (b - 0xC0 + 2, *c.get(p + 1)? as usize + 1);
-                p += 2;
-                v
-            }
-            _ => {
-                let (t, t2) = (*c.get(p + 1)? as usize, *c.get(p + 2)? as usize);
-                p += 3;
-                (((b - 0xE0) << 4) + (t >> 4) + 3, ((t & 15) << 8) + t2 + 1)
-            }
-        };
-        if back > out.len() || out.len() + len > size {
-            return None;
-        }
-        for _ in 0..len {
-            out.push(out[out.len() - back]);
-        }
-    }
-    (out.len() == size).then_some(out)
-}
-
-/// A greedy packer for the same codes: literal runs of up to 127 bytes and back references of
-/// the one (up to 4 long), two and three byte forms (up to 4096 bytes back, 514 long).
-fn pack(d: &[u8]) -> Vec<u8> {
-    const WINDOW: usize = 4096;
-    const MAX_LEN: usize = 514;
-    fn flush(out: &mut Vec<u8>, lit: &mut Vec<u8>) {
-        for c in lit.chunks(0x7F) {
-            out.push(c.len() as u8);
-            out.extend(c);
-        }
-        lit.clear();
-    }
-    let hash = |i: usize| (usize::from(d[i]) << 8 ^ usize::from(d[i + 1]) << 4 ^ usize::from(d[i + 2])) & 0xFFFF;
-    let mut head = vec![usize::MAX; 0x10000];
-    let mut prev = vec![usize::MAX; d.len()];
-    let mut out = Vec::with_capacity(d.len() / 8 + 64);
-    let mut lit: Vec<u8> = vec![];
-    let mut i = 0usize;
-    let insert = |head: &mut Vec<usize>, prev: &mut Vec<usize>, i: usize| {
-        if i + 3 <= d.len() {
-            let h = hash(i);
-            prev[i] = head[h];
-            head[h] = i;
-        }
-    };
-    while i < d.len() {
-        let (mut best, mut best_back) = (0usize, 0usize);
-        if i + 3 <= d.len() {
-            let max = MAX_LEN.min(d.len() - i);
-            let mut cand = head[hash(i)];
-            let mut tries = 0;
-            while cand != usize::MAX && i - cand <= WINDOW && tries < 48 {
-                let mut l = 0;
-                while l < max && d[cand + l] == d[i + l] {
-                    l += 1;
-                }
-                if l > best {
-                    best = l;
-                    best_back = i - cand;
-                    if l == max {
-                        break;
-                    }
-                }
-                cand = prev[cand];
-                tries += 1;
-            }
-        }
-        let code = if best >= 2 && best_back <= 16 {
-            let l = best.min(4);
-            Some((l, vec![0x80 + (((l - 1) << 4) | (best_back - 1)) as u8]))
-        } else if best >= 2 && best_back <= 256 {
-            let l = best.min(33);
-            Some((l, vec![0xC0 + (l - 2) as u8, (best_back - 1) as u8]))
-        } else if best >= 3 {
-            let l = best;
-            Some((l, vec![0xE0 + ((l - 3) >> 4) as u8, ((((l - 3) & 15) << 4) | ((best_back - 1) >> 8)) as u8, ((best_back - 1) & 0xFF) as u8]))
-        } else {
-            None
-        };
-        match code {
-            Some((l, bytes)) => {
-                flush(&mut out, &mut lit);
-                out.extend(bytes);
-                for k in 0..l {
-                    insert(&mut head, &mut prev, i + k);
-                }
-                i += l;
-            }
-            None => {
-                lit.push(d[i]);
-                insert(&mut head, &mut prev, i);
-                i += 1;
-            }
-        }
-    }
-    flush(&mut out, &mut lit);
-    out
 }
 
 struct Opened {

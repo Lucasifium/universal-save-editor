@@ -61791,3 +61791,273 @@ Lisa
 
 Lumber
 = 木材
+
+save.<n> from %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item. Close the game first.
+= %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete 中的 save.<n>。HL、果汁吧的存量、每個角色的等級、經驗、瑪那、業力和基礎屬性，以及每件物品的屬性。請先關閉遊戲。
+
+Game screen: HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item
+= 遊戲畫面：HL、果汁吧的存量、每個角色的等級、經驗、瑪那、業力和基礎屬性，以及每件物品的屬性
+
+HL
+= HL
+
+Juice Bar
+= 果汁吧
+
+Throw
+= 投擲
+
+HP extract
+= HP精華
+
+SP extract
+= SP精華
+
+ATK extract
+= ATK精華
+
+DEF extract
+= DEF精華
+
+INT extract
+= INT精華
+
+RES extract
+= RES精華
+
+HIT extract
+= HIT精華
+
+SPD extract
+= SPD精華
+
+ManualSave_<n>.sav, AutoSave_<n>.sav or QuickSave.sav from %LOCALAPPDATA%\Postal4\Saved\SaveGames. Health, armor, ammo, money and items. Close the game first.
+= %LOCALAPPDATA%\Postal4\Saved\SaveGames 中的 ManualSave_<n>.sav, AutoSave_<n>.sav or QuickSave.sav。生命值、護甲、彈藥、金錢和物品。請先關閉遊戲。
+
+Game screen: health, armor, ammo, money and items
+= 遊戲畫面：生命值、護甲、彈藥、金錢和物品
+
+intData.txt, stringData.txt or permData.txt from %USERPROFILE%\AppData\LocalLow\John Szymanski\My Friendly Neighborhood. Health, loaded ammo and maps (intData), the items you carry (stringData), cheat tapes and unlocks (permData). Close the game first.
+= %USERPROFILE%\AppData\LocalLow\John Szymanski\My Friendly Neighborhood 中的 intData.txt, stringData.txt or permData.txt。生命值、已裝填彈藥和地圖（intData），攜帶的物品（stringData），作弊磁帶和解鎖內容（permData）。請先關閉遊戲。
+
+Game screen: health, loaded ammo and maps (intData), the items you carry (stringData), cheat tapes and unlocks (permData)
+= 遊戲畫面：生命值、已裝填彈藥和地圖（intData），攜帶的物品（stringData），作弊磁帶和解鎖內容（permData）
+
+SaveFile_<n>.es3 from %USERPROFILE%\AppData\LocalLow\Double Dagger Studio\Little Kitty, Big City. Shinies, stamina, the map and the fast travel portals. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Double Dagger Studio\Little Kitty, Big City 中的 SaveFile_<n>.es3。閃亮物、耐力、地圖和快速旅行傳送門。請先關閉遊戲。
+
+Game screen: shinies, stamina, the map and the fast travel portals
+= 遊戲畫面：閃亮物、耐力、地圖和快速旅行傳送門
+
+Kitty
+= 小貓
+
+Shinies
+= 閃亮物
+
+Has the map
+= 擁有地圖
+
+Portal 1
+= 傳送門 1
+
+Portal 2
+= 傳送門 2
+
+Portal 3
+= 傳送門 3
+
+Portal 4
+= 傳送門 4
+
+Portal 5
+= 傳送門 5
+
+Portal 6
+= 傳送門 6
+
+Portal 7
+= 傳送門 7
+
+Portal 8
+= 傳送門 8
+
+Portal 9
+= 傳送門 9
+
+Loaded ammo
+= 已裝填彈藥
+
+Loaded shotgun ammo
+= 霰彈槍已裝填彈藥
+
+Cheat tapes
+= 作弊磁帶
+
+Studio map
+= 演播室地圖
+
+Exterior map
+= 室外地圖
+
+Basement map
+= 地下室地圖
+
+Mega wrench
+= 超級扳手
+
+Chipmunk voices
+= 花栗鼠嗓音
+
+Recording mode
+= 錄影模式
+
+Speedrun mode
+= 速通模式
+
+The Dude
+= 男主角
+
+Ammo and items
+= 彈藥和物品
+
+*.sav from %LOCALAPPDATA%\11bitstudios\Frostpunk2\Steam\Saved\SaveGames. Heatstamps, food, coal, oil, materials, prefabs, goods and steam cores in the city and in each colony, and the size of every community. Close the game first.
+= %LOCALAPPDATA%\11bitstudios\Frostpunk2\Steam\Saved\SaveGames 中的 *.sav。城市和每個殖民地的熱力券、食物、煤炭、石油、材料、預製件、商品和蒸汽核心，以及每個社群的人數。請先關閉遊戲。
+
+Game screen: heatstamps, food, coal, oil, materials, prefabs, goods and steam cores in the city and in each colony, and the size of every community
+= 遊戲畫面：城市和每個殖民地的熱力券、食物、煤炭、石油、材料、預製件、商品和蒸汽核心，以及每個社群的人數
+
+Heatstamps
+= 熱力券
+
+City stockpile
+= 城市儲備
+
+People in each community
+= 各社群人數
+
+Colony stockpiles
+= 殖民地儲備
+
+Prefabs
+= 預製件
+
+Steam cores
+= 蒸汽核心
+
+Tunche_savefile.tnch from %USERPROFILE%\AppData\LocalLow\Leap Game Studios\Tunche\Tunche_SaveSlot_<n>. Shards, charges and food, and every hero's coins, experience, health, mana and potions, once for the camp and once for the run. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Leap Game Studios\Tunche\Tunche_SaveSlot_<n> 中的 Tunche_savefile.tnch。碎片、充能和食物，以及每位英雄的金幣、經驗、生命值、法力和藥水，營地和冒險中各有一份。請先關閉遊戲。
+
+Game screen: shards, charges and food, and every hero's coins, experience, health, mana and potions, once for the camp and once for the run
+= 遊戲畫面：碎片、充能和食物，以及每位英雄的金幣、經驗、生命值、法力和藥水，營地和冒險中各有一份
+
+SaveGame.nb from %USERPROFILE%\AppData\LocalLow\StudioKoba\Narita Boy. Health, every ability and the keys you carry in all three slots. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\StudioKoba\Narita Boy 中的 SaveGame.nb。三個存檔位中的生命值、全部能力和攜帶的鑰匙。請先關閉遊戲。
+
+Game screen: health, every ability and the keys you carry in all three slots
+= 遊戲畫面：三個存檔位中的生命值、全部能力和攜帶的鑰匙
+
+Heroes at camp
+= 營地中的英雄
+
+Heroes in the run
+= 冒險中的英雄
+
+Shoulder bash
+= 肩撞
+
+Down stab
+= 下刺
+
+Dash stab
+= 衝刺刺擊
+
+Floppyboard
+= 軟碟滑板
+
+Yellow aura
+= 黃色光環
+
+Blue aura
+= 藍色光環
+
+Red aura
+= 紅色光環
+
+Yellow wildfire
+= 黃色野火
+
+Blue wildfire
+= 藍色野火
+
+Red wildfire
+= 紅色野火
+
+Quantic Meditator
+= 量子冥想者
+
+Baba
+= 巴巴
+
+Shape-shifting
+= 變形
+
+Capital
+= 首都
+
+King's palace
+= 國王宮殿
+
+Worm bar
+= 蠕蟲酒吧
+
+Servohorse
+= 伺服馬
+
+Lighthouse man
+= 燈塔人
+
+Onsen guru
+= 溫泉大師
+
+Onsen ancients
+= 溫泉長老
+
+Onsen taiko
+= 溫泉太鼓
+
+Capital balcony
+= 首都陽台
+
+Fishkoi
+= 錦鯉
+
+Train stop
+= 火車站
+
+Main hall
+= 主廳
+
+Studio
+= 工作室
+
+Bar
+= 酒吧
+
+Abilities (slot 1)
+= 能力（存檔位 1）
+
+Keys (slot 1)
+= 鑰匙（存檔位 1）
+
+Abilities (slot 2)
+= 能力（存檔位 2）
+
+Keys (slot 2)
+= 鑰匙（存檔位 2）
+
+Abilities (slot 3)
+= 能力（存檔位 3）
+
+Keys (slot 3)
+= 鑰匙（存檔位 3）
