@@ -20,8 +20,9 @@ pub fn base(d: &[u8]) -> Option<usize> {
     };
     let o = b + 0x20;
     let s = (0..0x1c).step_by(2).map(|i| u32::from(u16::from_be_bytes([d[o + i], d[o + i + 1]]))).sum::<u32>() & 0xffff;
-    let want = (s << 16) | (0xfff2u32.wrapping_sub(s) & 0xffff);
-    (u32::from_be_bytes(d[o + 0x1c..o + 0x20].try_into().ok()?) == want).then_some(b)
+    let check = d[o + 0x1c..o + 0x20].try_into().map(u32::from_be_bytes).ok()?;
+    // DexDrive cards count the second half from 0xFFFE.
+    [0xfff2u32, 0xfffe].iter().any(|n| check == (s << 16) | (n.wrapping_sub(s) & 0xffff)).then_some(b)
 }
 
 /// One note: its game code and the pages it is spread over, in order.
@@ -122,6 +123,106 @@ pub fn build(notes: &[([u8; 4], Vec<u8>)]) -> Vec<u8> {
     d
 }
 
+/// The DexDrive keeps a copy of a cartridge's own EEPROM as a note with this code; the note's name
+/// is then all that tells the games apart.
+const EEPROM: &[u8] = &[0x3B, 0xAD, 0xD1, 0xE5];
+
+/// One game on a pak: its notes start with `key` (the game code without the region, or the whole
+/// entry of a cartridge copy).
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Game {
+    pub name: String,
+    key: Vec<u8>,
+}
+
+fn entries(b: usize) -> impl Iterator<Item = std::ops::Range<usize>> {
+    (0..16).map(move |n| b + 3 * PAGE + n * 0x20..b + 3 * PAGE + (n + 1) * 0x20)
+}
+
+/// The games with notes on the pak, when it needs taking apart: there are several, or the only one is
+/// a cartridge copy.
+pub fn games(d: &[u8]) -> Vec<Game> {
+    let Some(b) = base(d) else { return vec![] };
+    let mut out: Vec<Game> = vec![];
+    let whole = notes(d, b);
+    for e in entries(b).map(|r| &d[r]) {
+        if e[..4] == [0; 4] || e[6] != 0 || !(5..0x80).contains(&e[7]) {
+            continue;
+        }
+        let copy = e.starts_with(EEPROM);
+        if copy && !whole.iter().any(|n| n.code == EEPROM && n.pages[0] == usize::from(e[7])) {
+            continue;
+        }
+        let key = if copy { e.to_vec() } else { e[..3].to_vec() };
+        if out.iter().any(|g| g.key == key) {
+            continue;
+        }
+        let code: String = e[..3].iter().map(|&c| if c.is_ascii_alphanumeric() { c as char } else { '?' }).collect();
+        let title = e[0x10..0x20].iter().take_while(|&&c| c != 0).map(|&c| letter(c)).collect::<String>().trim().to_string();
+        let mut name = if copy { format!("{title} (EEPROM)") } else { format!("{title} ({code})") }.trim().to_string();
+        if out.iter().any(|g| g.name == name) {
+            name = format!("{name} {}", out.len() + 1);
+        }
+        out.push(Game { name, key });
+    }
+    if out.len() == 1 && !out[0].key.starts_with(EEPROM) {
+        out.clear();
+    }
+    out
+}
+
+/// The letters of the Controller Pak's own menu.
+fn letter(c: u8) -> char {
+    match c {
+        0x10..=0x19 => (b'0' + c - 0x10) as char,
+        0x1A..=0x33 => (b'A' + c - 0x1A) as char,
+        0x34..=0x41 => b"!\"#'*+,-./:=?@"[usize::from(c - 0x34)] as char,
+        _ => ' ',
+    }
+}
+
+fn is_copy(d: &[u8], b: usize, g: &Game) -> Option<Vec<usize>> {
+    let at = entries(b).position(|r| d[r] == g.key[..])?;
+    let first = usize::from(d[b + 3 * PAGE + at * 0x20 + 7]);
+    notes(d, b).into_iter().find(|n| n.code == EEPROM && n.pages[0] == first).map(|n| n.pages)
+}
+
+/// One game of the pak: the cartridge's EEPROM, or the pak with the other games' entries taken out.
+pub fn game(d: &[u8], g: &Game) -> Option<Vec<u8>> {
+    let b = base(d)?;
+    if let Some(pages) = is_copy(d, b, g) {
+        return Some(pages.iter().flat_map(|p| &d[b + p * PAGE..b + (p + 1) * PAGE]).copied().collect());
+    }
+    let mut out = d.to_vec();
+    for r in entries(b).filter(|r| !d[r.clone()].starts_with(&g.key)) {
+        out[r].fill(0);
+    }
+    Some(out)
+}
+
+/// Puts what `game` gave back into the pak.
+pub fn put_game(outer: &[u8], g: &Game, inner: &[u8]) -> Result<Vec<u8>, String> {
+    let b = base(outer).ok_or("the Controller Pak no longer reads")?;
+    if let Some(pages) = is_copy(outer, b, g) {
+        if inner.len() != pages.len() * PAGE {
+            return Err("the save on the Controller Pak has to keep its size".into());
+        }
+        let mut out = outer.to_vec();
+        for (p, part) in pages.iter().zip(inner.chunks(PAGE)) {
+            out[b + p * PAGE..b + (p + 1) * PAGE].copy_from_slice(part);
+        }
+        return Ok(out);
+    }
+    if inner.len() != outer.len() {
+        return Err("the Controller Pak has to keep its size".into());
+    }
+    let mut out = inner.to_vec();
+    for r in entries(b).filter(|r| !outer[r.clone()].starts_with(&g.key)) {
+        out[r.clone()].copy_from_slice(&outer[r]);
+    }
+    Ok(out)
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -139,5 +240,26 @@ mod tests {
         let mut bad = d.clone();
         bad[0x3c] ^= 1;
         assert_eq!(base(&bad), None);
+    }
+
+    #[test]
+    fn every_game_of_a_pak() {
+        let copy = [EEPROM[0], EEPROM[1], EEPROM[2], EEPROM[3]];
+        let mut d = build(&[(*b"NAAE", vec![1u8; 0x200]), (*b"NBBE", vec![2u8; 0x100]), (*b"NAAP", vec![3u8; 0x100]), (copy, vec![4u8; 0x200])]);
+        for (n, name) in [[0x1A, 0x0F, 0x10], [0x1B, 0, 0x1A], [0x1A, 0, 0], [0x1C, 0, 0]].iter().enumerate() {
+            d[3 * PAGE + n * 0x20 + 0x10..][..3].copy_from_slice(name);
+        }
+        let all = games(&d);
+        assert_eq!(all.iter().map(|g| g.name.as_str()).collect::<Vec<_>>(), ["A 0 (NAA)", "B (NBB)", "C (EEPROM)"]);
+        for g in &all {
+            assert_eq!(put_game(&d, g, &game(&d, g).unwrap()).unwrap(), d);
+        }
+        let one = game(&d, &all[0]).unwrap();
+        assert_eq!((notes(&one, 0).len(), games(&one).len()), (2, 0));
+        assert_eq!(game(&d, &all[2]).unwrap(), vec![4u8; 0x200]);
+        let out = put_game(&d, &all[2], &[9u8; 0x200]).unwrap();
+        assert_eq!(game(&out, &all[2]).unwrap(), vec![9u8; 0x200]);
+        assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 0x200);
+        assert!(put_game(&d, &all[2], &[9u8; 0x100]).is_err());
     }
 }

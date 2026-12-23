@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+- Dungeon Siege II: new screen for the skill and power ranks of everyone in the party.
+- Rise of the Tomb Raider: new screen for experience, skill points, Byzantine coins, materials and ammo.
+- Shadow of the Tomb Raider: new screen for experience, skill points, gold pieces, materials and ammo.
+- Tomb Raider (2013): new screen for experience, skill points, salvage and ammo.
+- Divinity II: Developer's Cut: new screen for gold, experience, unspent points and attributes.
+- Divine Divinity: new screens for experience and attributes, and for the gold you carry.
+- Dark Cloud: new screen for gilda, characters, items and weapons (PlayStation 2).
+- God of War II: new screen for red orbs, health, magic and upgrades (PlayStation 2).
+- God of War (2005): new screen for red orbs, health, magic, rage and upgrades (PlayStation 2).
+- Metal Gear Solid: new screen for health, weapons, ammo, rations and gear (PlayStation).
+- Xenogears: new screen for gold and the level, HP, EP and stats of the whole party (PlayStation).
 - Tony Hawk's Pro Skater 2 (PC): new screen for every pro's cash and stats.
 - Duke Nukem Forever: new screen for ego and ammo.
 - Resident Evil 4 (2007): new screen for pesetas, health and ammo in every slot.
@@ -569,10 +580,31 @@
 - Sega Saturn saves on a backup RAM cartridge (`.bcr`) open as well as the console's own memory.
 - Castlevania and Quest 64 (Nintendo 64), Sonic 3 & Knuckles, Soleil (Crusader of Centy) and Tales of Phantasia (PlayStation): new screens for emulator saves.
 - Nintendo 64 Controller Pak saves from a DexDrive (`.n64`) open too.
+- A Nintendo 64 Controller Pak that holds saves of several games lists all of them, and the cartridge saves a DexDrive keeps on it open too.
 - Pokémon Mystery Dungeon: Red and Blue Rescue Team, Explorers of Time, Darkness and Sky: new screens for emulator saves, with money, every Pokémon that joined, their moves, the bag and the storage.
 - PlayStation memory cards from a DexDrive (`.gme`) that were cut after the last save open too.
 - 3D Dot Game Heroes: new screen for PlayStation 3 saves, with gold, life, magic, potions, tools, every sword and the bestiary.
 - Theatrhythm Final Fantasy: Curtain Call: new screen for 3DS saves, with Rhythmia, every character, items, scrolls and CollectaCards.
+- Final Fantasy XII: saves from the PlayStation 2 now open, both the first release and the International Zodiac Job System one, with the same gear, licenses, gambits and item lists as on PC.
+- Final Fantasy X-2: PlayStation 2 saves now open with gil, items, dresspheres, garment grids and the party's stats and abilities.
+- Persona 4: PlayStation 2 saves now open with yen, social stats, Social Links, Personas, the compendium, items and the party's levels, stats and skills.
+- Grand Theft Auto III and Vice City: PlayStation 2 saves now open with money, weapons, ammunition and statistics.
+- .hack//G.U. Vol. 1, 2 and 3: new screen for the level, experience, GP, HP, SP and stats of Haseo and the rest of the party (PlayStation 2).
+- Grand Theft Auto: Liberty City Stories: new screen for money, the clock, hidden packages, mission rewards and statistics (PlayStation 2).
+- Grand Theft Auto: Vice City Stories: new screen for money, the clock and statistics (PlayStation 2).
+- James Bond 007: Agent Under Fire: new screen for the current mission, high scores, medals and rewards (GameCube and PlayStation 2).
+- Konami Krazy Racers: new screen for coins, class, cups, characters and courses (Game Boy Advance).
+- Marvel vs. Capcom 2: new screen for points, level, and the characters and colors in the shop (Dreamcast and PlayStation 2).
+- Rayman 2: The Great Escape: new screen for levels, cages, masks and power fists (Nintendo 64).
+- SoulCalibur II: new screen for characters, weapons, modes, stages and Weapon Master gold (GameCube and PlayStation 2).
+- Tomb Raider II: new screen for the weapons, ammunition, medi packs and secrets of every level (PlayStation).
+- Resident Evil 2 (1998): new screen for health, the inventory and the item box (PlayStation).
+- Resident Evil 3: Nemesis: new screen for health, the inventory and the item box (PlayStation).
+- Resident Evil 4 (2005): new screen for pesetas, health, weapon levels, ammo and treasures (GameCube and PlayStation 2).
+- Devil May Cry 3 (2005): new screen for red orbs, items, health and style levels (PlayStation 2).
+- Saves exported from cheat cartridges for the Game Boy Advance and GameCube (.sps, .xps, .gsv, .gcs, .sav) and PSP and Vita memory cards for PlayStation games (.vmp) now open and are written back in the same format.
+- Memory cards and save archives with several saves now start on the first one that has a screen.
+- Tekken, Rayman, Dead or Alive 2, Luigi's Mansion, The Wind Waker and Silent Hill: more regions and more kinds of saves open on their screens.
 
 ## 0.9.16
 
