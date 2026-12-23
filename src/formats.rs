@@ -115,7 +115,7 @@ pub enum Layer {
     /// Plain names and values in a small layout of their own (see `fmt::forms`).
     Form(&'static fmt::forms::Form),
     /// JSON with every character XORed with 0x81 (The Messenger).
-    CharXor { tail: Vec<u8> },
+    CharXor { key: u32, tail: Vec<u8> },
     /// JSON text followed by NUL bytes (SnowRunner's `CompleteSave.cfg` ends in one).
     NulPadded(usize),
     /// UTF-16 text (converted to UTF-8 for editing), with or without a byte-order mark.
@@ -1058,6 +1058,7 @@ fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
         // the game's `aerC` file. (Read from any data of a fitting size, it took other games'
         // saves for it.)
         Some(Layer::Dqb2 { .. }) => fmt::dqb2::parse(&data).ok(),
+        Some(Layer::Framed(fmt::framed::Frame::WormsRevolution(_))) => fmt::worms_revolution::parse(&data),
         Some(Layer::Framed(fmt::framed::Frame::Plague(_))) => fmt::plague::parse(&data).ok(),
         Some(_) if layers.iter().any(|l| matches!(l, Layer::ZipEntry { name, .. } if name == "save.json")) && layers.iter().any(|l| matches!(l, Layer::Framed(fmt::framed::Frame::Constance))) => fmt::constance::parse(&data),
         // Europa Universalis IV and Crusader Kings II keep the date and the player beside
@@ -1464,7 +1465,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Form(form) => fmt::forms::pack(form, &data)?,
         Layer::ContentWarning => fmt::content_warning::pack(&data)?,
         Layer::Framed(f) => fmt::framed::pack(f, &data)?,
-        Layer::CharXor { tail } => fmt::charxor::pack(&data, tail)?,
+        Layer::CharXor { key, tail } => fmt::charxor::pack(&data, *key, tail)?,
         Layer::JsonByPath { ends_with_newline } => json_by_path_close(&data, *ends_with_newline)?,
         Layer::Base64Values { crlf } => base64_values_close(&data, *crlf)?,
         Layer::NulPadded(n) => [data, vec![0u8; *n]].concat(),
@@ -2326,8 +2327,8 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if data.starts_with(BOM) {
         return Some((Layer::Utf8Bom, data[BOM.len()..].to_vec()));
     }
-    if let Some((json, tail)) = fmt::charxor::open(data) {
-        return Some((Layer::CharXor { tail }, json));
+    if let Some((json, key, tail)) = fmt::charxor::open(data) {
+        return Some((Layer::CharXor { key, tail }, json));
     }
     if let Some((around, json)) = fmt::olden_era::open(data) {
         return Some((Layer::OldenEra { around }, json));
