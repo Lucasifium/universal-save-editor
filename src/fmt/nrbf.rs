@@ -723,7 +723,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
         let class = match p.objects.get(&p.root) {
-            Some(Obj::Class { name, .. }) => name.rsplit('.').next().unwrap_or(name).to_string(),
+            // A generic class carries its parts' full names after a backtick: "...Dictionary`2[[...]]".
+            Some(Obj::Class { name, .. }) => name.split('`').next().and_then(|n| n.rsplit('.').next()).unwrap_or(name).to_string(),
             _ => String::new(),
         };
         let n = messages.len();

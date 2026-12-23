@@ -2,7 +2,7 @@ name = "The Tenants"
 tab = "Landlord"
 accent = [230, 170, 70]
 markers = ["/GameState/Finances/Money", "/GameState/Progression/PlayerUnlocks"]
-subtitle = 'save0.sav (one file per slot) from AppData\LocalLow\Ancient Forge Studio\The Tenants\Save Files. Money, level, experience, skill points and the leases, bank offers and storage you unlocked. Close the game first.'
+subtitle = 'save0.sav (one file per slot) from AppData\LocalLow\Ancient Forge Studio\The Tenants\Save Files. Money, level, experience, skill points and the leases, helpers, gifts and sabotage you unlocked, with how each tenant feels. Close the game first.'
 tiles = [
     ["Money", "/GameState/Finances/Money"],
     ["Level", "/GameState/Progression/Level"],
@@ -31,4 +31,60 @@ rows = [
     ["Medium storage", "/GameState/Progression/PlayerUnlocks/MediumStorageCapacity"],
     ["Expert storage", "/GameState/Progression/PlayerUnlocks/ExpertStorageCapacity"],
     ["Master storage", "/GameState/Progression/PlayerUnlocks/MasterStorageCapacity"],
+]
+
+[[sections]]
+title = "Helpers"
+rows = [
+    ["Medium repairman", "/GameState/Progression/PlayerUnlocks/MediumRepairman"],
+    ["Expert repairman", "/GameState/Progression/PlayerUnlocks/ExpertRepairman"],
+    ["Medium handyman", "/GameState/Progression/PlayerUnlocks/MediumHandyman"],
+    ["Expert handyman", "/GameState/Progression/PlayerUnlocks/ExpertHandyman"],
+    ["Medium cleaner", "/GameState/Progression/PlayerUnlocks/MediumCleaner"],
+    ["Expert cleaner", "/GameState/Progression/PlayerUnlocks/ExpertCleaner"],
+    ["Master cleaner", "/GameState/Progression/PlayerUnlocks/MasterCleaner"],
+]
+
+[[sections]]
+title = "Gifts and services for tenants"
+rows = [
+    ["Food gifts", "/GameState/Progression/PlayerUnlocks/GiftsFood"],
+    ["More food gifts", "/GameState/Progression/PlayerUnlocks/GiftsFoodTwo"],
+    ["Press gifts", "/GameState/Progression/PlayerUnlocks/GiftsPress"],
+    ["Plant gifts", "/GameState/Progression/PlayerUnlocks/GiftsPlants"],
+    ["Book gifts", "/GameState/Progression/PlayerUnlocks/GiftsBooks"],
+    ["Movie gifts", "/GameState/Progression/PlayerUnlocks/GiftsMovies"],
+    ["Video game gifts", "/GameState/Progression/PlayerUnlocks/GiftsVideoGames"],
+    ["Other gifts", "/GameState/Progression/PlayerUnlocks/GiftsMisc"],
+    ["Chef", "/GameState/Progression/PlayerUnlocks/ServiceChef"],
+    ["Masseur", "/GameState/Progression/PlayerUnlocks/ServiceMasseur"],
+    ["Manicure", "/GameState/Progression/PlayerUnlocks/ServiceManicure"],
+    ["Make-up artist", "/GameState/Progression/PlayerUnlocks/ServiceMakeup"],
+    ["Illusionist", "/GameState/Progression/PlayerUnlocks/ServiceIllusionist"],
+    ["Hired clown", "/GameState/Progression/PlayerUnlocks/ServiceClown"],
+    ["Fire dancer", "/GameState/Progression/PlayerUnlocks/ServiceFireDancer"],
+]
+
+[[sections]]
+title = "Sabotage"
+rows = [
+    ["Tuba player", "/GameState/Progression/PlayerUnlocks/SabotageTubaGuy"],
+    ["Skunk", "/GameState/Progression/PlayerUnlocks/SabotageSkunk"],
+    ["Evil clown", "/GameState/Progression/PlayerUnlocks/SabotageEvilClown"],
+    ["Tough pals", "/GameState/Progression/PlayerUnlocks/SabotageToughPals"],
+    ["Spiced cookies", "/GameState/Progression/PlayerUnlocks/SabotageSpicedCookies"],
+    ["Fake gift", "/GameState/Progression/PlayerUnlocks/SabotageFakeGift"],
+]
+
+[[tables]]
+title = "Tenants"
+path = "/GameState/Tenants"
+name = ["/Name"]
+cols = [
+    ["Relationship", "/Relationship"],
+    ["Hunger", "/Needs/hunger"],
+    ["Bladder", "/Needs/bladder"],
+    ["Hygiene", "/Needs/hygiene"],
+    ["Energy", "/Needs/energy"],
+    ["Fun", "/Needs/fun"],
 ]

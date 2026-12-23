@@ -29,6 +29,15 @@ const WEAPONS: [(&str, &str); 11] = [
     ("Mortar", "Galleon Mortar"),
     ("Cannon", "Calamity Cannon"),
 ];
+/// A building's level: 1 as first built, 2 in its true form.
+const BUILDINGS: [(&str, &str); 6] = [
+    ("UpgradeRack", "Forge"),
+    ("WeaponRack", "Arsenal"),
+    ("ItemPurchaseStructure", "Distillery"),
+    ("EnemyUpgradeStructure", "Shrine"),
+    ("QuestProgressStructure", "Memorial"),
+    ("WeaponStore", "Lost-and-Found"),
+];
 
 struct Counter<'a> {
     group: &'a str,
@@ -109,6 +118,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Weapons", shown, "Upgrade items"], at, Kind::I32, 0, MOST_MATERIALS);
         b.info(&["Weapons", shown, "Upgrades"], find("WEAPON_SEED_UPGRADES", id).map_or(0, |c| c.value));
     }
+    for (id, shown) in BUILDINGS {
+        if let Some(c) = find("STRUCTURE_RANKS", id).filter(|c| matches!(c.value, 1 | 2)) {
+            b.ranged(&["Buildings", shown, "Level"], c.at, Kind::I32, 1, 2);
+        }
+    }
     Ok(b.finish(KIND, Checksum::Custom(seal)))
 }
 
@@ -126,11 +140,12 @@ mod tests {
     fn sample() -> Vec<u8> {
         let mut d = vec![0; 4];
         d.extend(VERSION);
-        d.extend(3i32.to_le_bytes());
+        d.extend(4i32.to_le_bytes());
         for (group, counters) in [
             ("GENERAL", vec![("EXPERIENCE_LEVEL", 3), ("MONEY", 560), ("MONEY_SPENT", 425)]),
             ("SEEDS", vec![("Longbow_Plant", 1), ("City_Plant02", 1)]),
             ("WEAPON_SEED_UPGRADES", vec![("Longbow", 2)]),
+            ("STRUCTURE_RANKS", vec![("UpgradeRack", 1), ("WeaponRack", 2), ("WeaponStore", 0)]),
         ] {
             put(&mut d, group, counters.len() as i32);
             for (name, value) in counters {
@@ -161,13 +176,22 @@ mod tests {
     }
 
     #[test]
+    fn buildings_that_stand_take_their_true_form() {
+        let mut doc = parse(&sample()).unwrap();
+        assert_eq!(doc.view["Buildings"], json!({"Forge": {"Level": 1}, "Arsenal": {"Level": 2}}));
+        doc.set("/Buildings/Forge/Level", json!(2)).unwrap();
+        assert!(doc.set("/Buildings/Forge/Level", json!(3)).is_err());
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Buildings"]["Forge"]["Level"], 2);
+    }
+
+    #[test]
     fn damaged_saves_are_refused() {
         let d = sample();
         let mut bad = d.clone();
         bad[4000] = 1;
         assert!(parse(&bad).is_err());
         let general = d.windows(8).position(|w| w == GENERAL).unwrap();
-        for cut in general..general + 150 {
+        for cut in general..general + 230 {
             let mut short = d[..cut].to_vec();
             seal(&mut short);
             assert!(parse(&short).is_err());

@@ -1081,8 +1081,7 @@ pub(crate) mod tests {
         }
     }
 
-    #[test]
-    fn every_field_round_trips_through_the_app_save_chain() {
+    fn round_trips_through_the_app_save_chain(part: usize) {
         use crate::formats::{decode_with, encode, same_layers, verified, Content, Options};
         let raw = encrypt("TPP_GAME_DATA", &sample());
         let opts = Options::default();
@@ -1108,8 +1107,8 @@ pub(crate) mod tests {
             ptrs.push((ptr, new));
         }
         assert!(ptrs.len() > 100, "{} fields", ptrs.len());
-        for (ptr, new) in &ptrs {
-            let Content::Tree(base) = &decode_with(&raw, &opts).content else { unreachable!() };
+        for (ptr, new) in ptrs.iter().skip(part).step_by(4) {
+            let Content::Tree(base) = &d.content else { unreachable!() };
             let mut doc = base.clone();
             if doc.set(ptr, new.clone()).is_err() {
                 continue;
@@ -1123,6 +1122,27 @@ pub(crate) mod tests {
             let Content::Tree(t) = &check.content else { unreachable!() };
             assert_eq!(t.view.pointer(ptr), stored.as_ref(), "{ptr}");
         }
+    }
+
+    /// In four tests, which run side by side.
+    #[test]
+    fn every_field_round_trips_part_1() {
+        round_trips_through_the_app_save_chain(0);
+    }
+
+    #[test]
+    fn every_field_round_trips_part_2() {
+        round_trips_through_the_app_save_chain(1);
+    }
+
+    #[test]
+    fn every_field_round_trips_part_3() {
+        round_trips_through_the_app_save_chain(2);
+    }
+
+    #[test]
+    fn every_field_round_trips_part_4() {
+        round_trips_through_the_app_save_chain(3);
     }
 
     /// Needs a real save: MGSV=<TPP_GAME_DATA file>

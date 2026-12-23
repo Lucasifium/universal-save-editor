@@ -2,7 +2,7 @@ name = "Neon White"
 tab = "Heaven"
 accent = [230, 90, 160]
 markers = ["/_moneySidequest", "/relationships/values", "/levelRushes"]
-subtitle = '''savedata.dat from AppData\LocalLow\Little Flag Software, LLC\Neon White\<user id>. Insight with every character and the gifts you can give them. Close the game first.'''
+subtitle = '''savedata.dat from AppData\LocalLow\Little Flag Software, LLC\Neon White\<user id>. Insight with every character, the gifts you can give them, and the medals and gifts of every level. Close the game first.'''
 
 [[tables]]
 title = "Characters"
@@ -16,4 +16,180 @@ names = [
     ["GREEN", "Neon Green"],
     ["RAZ", "Raz"],
     ["MIKEY", "Mikey"],
+]
+
+[[tables]]
+title = "Level rushes"
+path = "/levelRushes"
+name = ["/levelRushType"]
+cols = [["Heaven Rush open", "/unlocked"], ["Hell Rush open", "/unlockedHellRush"]]
+names = [["1", "Rush 1"], ["2", "Rush 2"], ["3", "Rush 3"], ["4", "Rush 4"], ["5", "Rush 5"]]
+
+[[tables]]
+title = "Missions"
+path = "/missionStats/values"
+name = ["/^keys"]
+cols = [["Open in the archive", "/_archiveUnlocked"]]
+only = ["M_MISSION1", "M_MISSION2", "M_MISSION3", "M_MISSION4", "M_MISSION5", "M_MISSION6", "M_MISSION7", "M_MISSION8", "M_MISSION9", "M_MISSION10", "M_MISSION11", "M_MISSION12"]
+names = [
+    ["M_MISSION1", "1 Rebirth"],
+    ["M_MISSION2", "2 Killer Inside"],
+    ["M_MISSION3", "3 Only Shallow"],
+    ["M_MISSION4", "4 The Old City"],
+    ["M_MISSION5", "5 The Burn That Cures"],
+    ["M_MISSION6", "6 Covenant"],
+    ["M_MISSION7", "7 Reckoning"],
+    ["M_MISSION8", "8 Benediction"],
+    ["M_MISSION9", "9 Apocrypha"],
+    ["M_MISSION10", "10 The Third Temple"],
+    ["M_MISSION11", "11 Thousand Pound Butterfly"],
+    ["M_MISSION12", "12 Hand of God"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/levelStats/values"
+name = ["/^keys"]
+cols = [
+    ["Medal (0 none to 4 ace)", "/_medalAchieved"],
+    ["Gift found", "/_collectibleFound"],
+    ["Insight earned", "/_insightXp"],
+    ["Best time (microseconds)", "/_timeBestMicroseconds"],
+]
+only = ["TUT_MOVEMENT", "TUT_SHOOTINGRANGE", "SLUGGER", "TUT_FROG", "TUT_JUMP", "GRID_TUT_BALLOON", "TUT_BOMB2", "TUT_BOMBJUMP", "TUT_FASTTRACK", "GRID_PORT", "GRID_PAGODA", "TUT_RIFLE", "TUT_RIFLEJOCK", "TUT_DASHENEMY", "GRID_JUMPDASH", "GRID_SMACKDOWN", "GRID_MEATY_BALLOONS", "GRID_FAST_BALLOON", "GRID_DRAGON2", "GRID_DASHDANCE", "TUT_GUARDIAN", "TUT_UZI", "TUT_JUMPER", "TUT_BOMB", "GRID_DESCEND", "GRID_STAMPEROUT", "GRID_CRUISE", "GRID_SPRINT", "GRID_MOUNTAIN", "GRID_SUPERKINETIC", "GRID_ARRIVAL", "FLOATING", "GRID_BOSS_YELLOW", "GRID_HOPHOP", "GRID_RINGER_TUTORIAL", "GRID_RINGER_EXPLORATION", "GRID_HOPSCOTCH", "GRID_BOOM", "GRID_SNAKE_IN_MY_BOOT", "GRID_FLOCK", "GRID_BOMBS_AHOY", "GRID_ARCS", "GRID_APARTMENT", "TUT_TRIPWIRE", "GRID_TANGLED", "GRID_HUNT", "GRID_CANNONS", "GRID_FALLING", "TUT_SHOCKER2", "TUT_SHOCKER", "GRID_PREPARE", "GRID_TRIPMAZE", "GRID_RACE", "TUT_FORCEFIELD2", "GRID_SHIELD", "SA L VAGE2", "GRID_VERTICAL", "GRID_MINEFIELD", "TUT_MIMIC", "GRID_MIMICPOP", "GRID_SWARM", "GRID_SWITCH", "GRID_TRAPS2", "TUT_ROCKETJUMP", "TUT_ZIPLINE", "GRID_CLIMBANG", "GRID_ROCKETUZI", "GRID_CRASHLAND", "GRID_ESCALATE", "GRID_SPIDERCLAUS", "GRID_FIRECRACKER_2", "GRID_SPIDERMAN", "GRID_DESTRUCTION", "GRID_HEAT", "GRID_BOLT", "GRID_PON", "GRID_CHARGE", "GRID_MIMICFINALE", "GRID_BARRAGE", "GRID_1GUN", "GRID_HECK", "GRID_ANTFARM", "GRID_FORTRESS", "GRID_GODTEMPLE_ENTRY", "GRID_BOSS_GODSDEATHTEMPLE", "GRID_EXTERMINATOR", "GRID_FEVER", "GRID_SKIPSLIDE", "GRID_CLOSER", "GRID_HIKE", "GRID_SKIP", "GRID_CEILING", "GRID_BOOP", "GRID_TRIPRAP", "GRID_ZIPRAP", "TUT_ORIGIN", "GRID_BOSS_RAPTURE"]
+names = [
+    ["TUT_MOVEMENT", "1-1 Movement"],
+    ["TUT_SHOOTINGRANGE", "1-2 Pummel"],
+    ["SLUGGER", "1-3 Gunner"],
+    ["TUT_FROG", "1-4 Cascade"],
+    ["TUT_JUMP", "1-5 Elevate"],
+    ["GRID_TUT_BALLOON", "1-6 Bounce"],
+    ["TUT_BOMB2", "1-7 Purify"],
+    ["TUT_BOMBJUMP", "1-8 Climb"],
+    ["TUT_FASTTRACK", "1-9 Fasttrack"],
+    ["GRID_PORT", "1-10 Glass Port"],
+    ["GRID_PAGODA", "2-1 Take Flight"],
+    ["TUT_RIFLE", "2-2 Godspeed"],
+    ["TUT_RIFLEJOCK", "2-3 Dasher"],
+    ["TUT_DASHENEMY", "2-4 Thrasher"],
+    ["GRID_JUMPDASH", "2-5 Outstretched"],
+    ["GRID_SMACKDOWN", "2-6 Smackdown"],
+    ["GRID_MEATY_BALLOONS", "2-7 Catwalk"],
+    ["GRID_FAST_BALLOON", "2-8 Fastlane"],
+    ["GRID_DRAGON2", "2-9 Distinguish"],
+    ["GRID_DASHDANCE", "2-10 Dancer"],
+    ["TUT_GUARDIAN", "3-1 Guardian"],
+    ["TUT_UZI", "3-2 Stomp"],
+    ["TUT_JUMPER", "3-3 Jumper"],
+    ["TUT_BOMB", "3-4 Dash Tower"],
+    ["GRID_DESCEND", "3-5 Descent"],
+    ["GRID_STAMPEROUT", "3-6 Driller"],
+    ["GRID_CRUISE", "3-7 Canals"],
+    ["GRID_SPRINT", "3-8 Sprint"],
+    ["GRID_MOUNTAIN", "3-9 Mountain"],
+    ["GRID_SUPERKINETIC", "3-10 Superkinetic"],
+    ["GRID_ARRIVAL", "4-1 Arrival"],
+    ["FLOATING", "4-2 Forgotten City"],
+    ["GRID_BOSS_YELLOW", "4-3 The Clocktower"],
+    ["GRID_HOPHOP", "5-1 Fireball"],
+    ["GRID_RINGER_TUTORIAL", "5-2 Ringer"],
+    ["GRID_RINGER_EXPLORATION", "5-3 Cleaner"],
+    ["GRID_HOPSCOTCH", "5-4 Warehouse"],
+    ["GRID_BOOM", "5-5 Boom"],
+    ["GRID_SNAKE_IN_MY_BOOT", "5-6 Streets"],
+    ["GRID_FLOCK", "5-7 Steps"],
+    ["GRID_BOMBS_AHOY", "5-8 Demolition"],
+    ["GRID_ARCS", "5-9 Arcs"],
+    ["GRID_APARTMENT", "5-10 Apartment"],
+    ["TUT_TRIPWIRE", "6-1 Hanging Gardens"],
+    ["GRID_TANGLED", "6-2 Tangled"],
+    ["GRID_HUNT", "6-3 Waterworks"],
+    ["GRID_CANNONS", "6-4 Killswitch"],
+    ["GRID_FALLING", "6-5 Falling"],
+    ["TUT_SHOCKER2", "6-6 Shocker"],
+    ["TUT_SHOCKER", "6-7 Bouquet"],
+    ["GRID_PREPARE", "6-8 Prepare"],
+    ["GRID_TRIPMAZE", "6-9 Triptrack"],
+    ["GRID_RACE", "6-10 Race"],
+    ["TUT_FORCEFIELD2", "7-1 Bubble"],
+    ["GRID_SHIELD", "7-2 Shield"],
+    ["SA L VAGE2", "7-3 Overlook"],
+    ["GRID_VERTICAL", "7-4 Pop"],
+    ["GRID_MINEFIELD", "7-5 Minefield"],
+    ["TUT_MIMIC", "7-6 Mimic"],
+    ["GRID_MIMICPOP", "7-7 Trigger"],
+    ["GRID_SWARM", "7-8 Greenhouse"],
+    ["GRID_SWITCH", "7-9 Sweep"],
+    ["GRID_TRAPS2", "7-10 Fuse"],
+    ["TUT_ROCKETJUMP", "8-1 Heaven's Edge"],
+    ["TUT_ZIPLINE", "8-2 Zipline"],
+    ["GRID_CLIMBANG", "8-3 Swing"],
+    ["GRID_ROCKETUZI", "8-4 Chute"],
+    ["GRID_CRASHLAND", "8-5 Crash"],
+    ["GRID_ESCALATE", "8-6 Ascent"],
+    ["GRID_SPIDERCLAUS", "8-7 Straightaway"],
+    ["GRID_FIRECRACKER_2", "8-8 Firecracker"],
+    ["GRID_SPIDERMAN", "8-9 Streak"],
+    ["GRID_DESTRUCTION", "8-10 Mirror"],
+    ["GRID_HEAT", "9-1 Escalation"],
+    ["GRID_BOLT", "9-2 Bolt"],
+    ["GRID_PON", "9-3 Godstreak"],
+    ["GRID_CHARGE", "9-4 Plunge"],
+    ["GRID_MIMICFINALE", "9-5 Mayhem"],
+    ["GRID_BARRAGE", "9-6 Barrage"],
+    ["GRID_1GUN", "9-7 Estate"],
+    ["GRID_HECK", "9-8 Trapwire"],
+    ["GRID_ANTFARM", "9-9 Ricochet"],
+    ["GRID_FORTRESS", "9-10 Fortress"],
+    ["GRID_GODTEMPLE_ENTRY", "10-1 Holy Ground"],
+    ["GRID_BOSS_GODSDEATHTEMPLE", "10-2 The Third Temple"],
+    ["GRID_EXTERMINATOR", "11-1 Spree"],
+    ["GRID_FEVER", "11-2 Breakthrough"],
+    ["GRID_SKIPSLIDE", "11-3 Glide"],
+    ["GRID_CLOSER", "11-4 Closer"],
+    ["GRID_HIKE", "11-5 Hike"],
+    ["GRID_SKIP", "11-6 Switch"],
+    ["GRID_CEILING", "11-7 Access"],
+    ["GRID_BOOP", "11-8 Congregation"],
+    ["GRID_TRIPRAP", "11-9 Sequence"],
+    ["GRID_ZIPRAP", "11-10 Marathon"],
+    ["TUT_ORIGIN", "12-1 Sacrifice"],
+    ["GRID_BOSS_RAPTURE", "12-2 Absolution"],
+]
+
+[[tables]]
+title = "Side quests"
+path = "/levelStats/values"
+name = ["/^keys"]
+cols = [
+    ["Medal (0 none to 4 ace)", "/_medalAchieved"],
+    ["Insight earned", "/_insightXp"],
+    ["Best time (microseconds)", "/_timeBestMicroseconds"],
+]
+only = ["SIDEQUEST_OBSTACLE_PISTOL", "SIDEQUEST_OBSTACLE_PISTOL_SHOOT", "SIDEQUEST_OBSTACLE_MACHINEGUN", "SIDEQUEST_OBSTACLE_RIFLE_2", "SIDEQUEST_OBSTACLE_UZI2", "SIDEQUEST_OBSTACLE_SHOTGUN", "SIDEQUEST_OBSTACLE_ROCKETLAUNCHER", "SIDEQUEST_RAPTURE_QUEST", "SIDEQUEST_SUNSET_FLIP_POWERBOMB", "GRID_BALLOONLAIR", "SIDEQUEST_BARREL_CLIMB", "SIDEQUEST_FISHERMAN_SUPLEX", "SIDEQUEST_STF", "SIDEQUEST_ARENASIXNINE", "SIDEQUEST_ATTITUDE_ADJUSTMENT", "SIDEQUEST_ROCKETGODZ", "SIDEQUEST_DODGER", "GRID_GLASSPATH", "GRID_GLASSPATH2", "GRID_HELLVATOR", "GRID_GLASSPATH3", "SIDEQUEST_ALL_SEEING_EYE", "SIDEQUEST_RESIDENTSAWB", "SIDEQUEST_RESIDENTSAW"]
+names = [
+    ["SIDEQUEST_OBSTACLE_PISTOL", "Red: Elevate Traversal I"],
+    ["SIDEQUEST_OBSTACLE_PISTOL_SHOOT", "Red: Elevate Traversal II"],
+    ["SIDEQUEST_OBSTACLE_MACHINEGUN", "Red: Purify Traversal"],
+    ["SIDEQUEST_OBSTACLE_RIFLE_2", "Red: Godspeed Traversal"],
+    ["SIDEQUEST_OBSTACLE_UZI2", "Red: Stomp Traversal"],
+    ["SIDEQUEST_OBSTACLE_SHOTGUN", "Red: Fireball Traversal"],
+    ["SIDEQUEST_OBSTACLE_ROCKETLAUNCHER", "Red: Dominion Traversal"],
+    ["SIDEQUEST_RAPTURE_QUEST", "Red: Book of Life Traversal"],
+    ["SIDEQUEST_SUNSET_FLIP_POWERBOMB", "Yellow: Sunset Flip Powerbomb"],
+    ["GRID_BALLOONLAIR", "Yellow: Balloon Mountain"],
+    ["SIDEQUEST_BARREL_CLIMB", "Yellow: Climbing Gym"],
+    ["SIDEQUEST_FISHERMAN_SUPLEX", "Yellow: Fisherman Suplex"],
+    ["SIDEQUEST_STF", "Yellow: STF"],
+    ["SIDEQUEST_ARENASIXNINE", "Yellow: Arena"],
+    ["SIDEQUEST_ATTITUDE_ADJUSTMENT", "Yellow: Attitude Adjustment"],
+    ["SIDEQUEST_ROCKETGODZ", "Yellow: Rocket"],
+    ["SIDEQUEST_DODGER", "Violet: Doghouse"],
+    ["GRID_GLASSPATH", "Violet: Choker"],
+    ["GRID_GLASSPATH2", "Violet: Chain"],
+    ["GRID_HELLVATOR", "Violet: Hellevator"],
+    ["GRID_GLASSPATH3", "Violet: Razor"],
+    ["SIDEQUEST_ALL_SEEING_EYE", "Violet: All Seeing Eye"],
+    ["SIDEQUEST_RESIDENTSAWB", "Violet: Resident Saw I"],
+    ["SIDEQUEST_RESIDENTSAW", "Violet: Resident Saw II"],
 ]

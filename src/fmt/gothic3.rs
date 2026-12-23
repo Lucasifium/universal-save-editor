@@ -30,6 +30,15 @@ const ATTRIBUTES: [(&str, &str); 6] = [
     ("ALC", "Alchemy"),
     ("THF", "Thieving"),
 ];
+/// What the hero has without armour and rings, which the game adds as a modifier.
+const PROTECTIONS: [(&str, &str); 6] = [
+    ("PROT_BLADE", "Against blades"),
+    ("PROT_IMPACT", "Against blunt weapons"),
+    ("PROT_MISSILE", "Against arrows"),
+    ("PROT_FIRE", "Against fire"),
+    ("PROT_ICE", "Against ice"),
+    ("PROT_LIGHTNING", "Against lightning"),
+];
 const STATS: [(&str, &str, &str); 3] = [
     ("HP", "Life energy", "Max life energy"),
     ("SP", "Endurance", "Max endurance"),
@@ -171,6 +180,12 @@ fn fill(b: &mut Builder, raw: &[u8]) -> Option<()> {
         let Some(at) = find(&attributes, tag) else { continue };
         if let Some(i) = g.whole(&at, "Value", "int") {
             b.ranged(&["Attributes", name], i, Kind::I32, 0, 9_999);
+        }
+    }
+    for (tag, name) in PROTECTIONS {
+        let Some(at) = find(&attributes, tag) else { continue };
+        if let Some(i) = g.whole(&at, "Value", "int") {
+            b.ranged(&["Protection", name], i, Kind::I32, 0, 999);
         }
     }
     Some(())
