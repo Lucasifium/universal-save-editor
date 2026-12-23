@@ -1,10 +1,10 @@
 # src/app.rs
 
 A saved park (.SV6) from the game's Saved Games folder. Close the game first.
-= Ein gespeicherter Park (.SV6) aus dem Ordner Saved Games des Spiels. Zuerst das Spiel schließen.
+= Ein gespeicherter Park (.SV6) aus dem Ordner Saved Games des Spiels. Schließe zuerst das Spiel.
 
 Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths).
-= Zuerst das Spiel schließen. Bargeld, Kredit und Gebühren stehen in ganzen Währungseinheiten mit einer Nachkommastelle (das Spiel speichert Zehntel).
+= Schließe zuerst das Spiel. Bargeld, Kredit und Gebühren stehen in ganzen Währungseinheiten mit einer Nachkommastelle (das Spiel speichert Zehntel).
 
 Interest rate
 = Zinssatz
