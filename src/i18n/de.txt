@@ -64504,9 +64504,9 @@ Dark Shrine weapons
 # Disney Bolt
 
 Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
-= Dateien Saved Game aus %APPDATA%\Disney Interactive Studios\Disney Bolt\storage. Gesundheitsverbesserungen, Energieverbesserungen und Minispiele. Spiel vorher schließen.
+= Dateien Saved Game aus %APPDATA%\Disney Interactive Studios\Disney Bolt\storage. Gesundheitsverbesserungen, Energieverbesserungen und Minispiele. Schließe zuerst das Spiel.
 Game screen: health upgrades, power upgrades and mini-games
-= %Gesundheitsverbesserungen, Energieverbesserungen und Minispiele
+= Spielansicht: Gesundheitsverbesserungen, Energieverbesserungen und Minispiele
 Power upgrades (Bolt)
 = Energieverbesserungen (Bolt)
 Power upgrades (Penny)
@@ -64515,9 +64515,9 @@ Power upgrades (Penny)
 # Spider-Man: Friend or Foe
 
 SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
-= SavedGame-Dateien aus Documents\Activision\Spider-Man FoF\Saved Games. Tech-Marken und Upgrades der Partner. Spiel vorher schließen.
+= SavedGame-Dateien aus Documents\Activision\Spider-Man FoF\Saved Games. Tech-Marken und Upgrades der Partner. Schließe zuerst das Spiel.
 Game screen: tech tokens and sidekick upgrades
-= DTech-Marken und Upgrades der Partner
+= Spielansicht: Tech-Marken und Upgrades der Partner
 Tech tokens
 = Tech-Marken
 Sidekicks

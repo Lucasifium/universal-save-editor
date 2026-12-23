@@ -63704,10 +63704,10 @@ Bottles (ml)
 = Bouteilles (ml)
 
 A .fsav file from Documents\\Of Orcs and Men. Extra points add to the attributes a hero gets by levelling up: each point of endurance is 20 health. Close the game first.
-= Un fichier .fsav de Documents\Of Orcs and Men. Les points supplémentaires s'ajoutent aux attributs qu'un héros gagne en montant de niveau : chaque point d'endurance donne 20 points de vie. Fermez d'abord le jeu.
+= Un fichier .fsav de Documents\Of Orcs and Men. Les points supplémentaires s'ajoutent aux attributs qu'un héros gagne en montant de niveau : chaque point d'endurance donne 20 points de vie. Fermez d'abord le jeu.
 
 Game screen: favor points, and for Arkail and Styx the experience, extra attribute points and skill points
-= Écran du jeu : points de faveur et, pour Arkail et Styx, l'expérience, les points d'attribut supplémentaires et les points de compétence
+= Écran de jeu : points de faveur et, pour Arkail et Styx, l'expérience, les points d'attribut supplémentaires et les points de compétence
 
 Favor points
 = Points de faveur
@@ -63728,7 +63728,7 @@ A gameNN.gam file, from the SAVEGAME folder of the game or Documents\\Anno 1602 
 = Un fichier gameNN.gam du dossier SAVEGAME du jeu ou de Documents\Anno 1602 History Edition. Convient aussi à 1602 A.D. Les stocks sont en tonnes. Tant qu'un stock dépasse la capacité des entrepôts de la ville, ils n'en acceptent plus. Fermez d'abord le jeu.
 
 Game screen: money, the goods in every city's warehouse, and the rivals' money and treaties
-= Écran du jeu : argent, marchandises de l'entrepôt de chaque ville, argent et traités des rivaux
+= Écran de jeu : argent, marchandises de l'entrepôt de chaque ville, argent et traités des rivaux
 
 Wool
 = Laine
@@ -64313,7 +64313,7 @@ MainData.dat, from Steam\\userdata\\<account>\\200170\\remote. The credits left 
 = MainData.dat, dans Steam\userdata\<account>\200170\remote. Les crédits restants pour la boutique sont ceux gagnés moins ceux dépensés. Fermez d'abord le jeu et désactivez Steam Cloud pour lui avant de remettre une sauvegarde modifiée en place.
 
 Game screen: credits earned and spent, and the record of every worm
-= Écran du jeu : crédits gagnés et dépensés, et le bilan de chaque ver
+= Écran de jeu : crédits gagnés et dépensés, et le bilan de chaque ver
 
 Credits earned
 = Crédits gagnés
@@ -64503,7 +64503,7 @@ Dark Shrine weapons
 Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
 = Fichiers Saved Game dans %APPDATA%\Disney Interactive Studios\Disney Bolt\storage. Améliorations de santé, améliorations d'énergie et mini-jeux. Fermez d'abord le jeu.
 Game screen: health upgrades, power upgrades and mini-games
-= Paméliorations de santé, améliorations d'énergie et mini-jeux
+= Écran de jeu : améliorations de santé, améliorations d'énergie et mini-jeux
 Power upgrades (Bolt)
 = Améliorations d'énergie (Volt)
 Power upgrades (Penny)
@@ -64514,7 +64514,7 @@ Power upgrades (Penny)
 SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
 = Fichiers SavedGame dans Documents\Activision\Spider-Man FoF\Saved Games. Jetons technologiques et améliorations des alliés. Fermez d'abord le jeu.
 Game screen: tech tokens and sidekick upgrades
-= cjetons technologiques et améliorations des alliés
+= Écran de jeu : jetons technologiques et améliorations des alliés
 Tech tokens
 = Jetons technologiques
 Sidekicks
@@ -64541,19 +64541,19 @@ Venom
 = *.savegame dans %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Argent, santé, armure, matériaux de fabrication et munitions du sac et des armes. Fermez d'abord le jeu.
 
 Game screen: cash, health, armor, crafting materials, and the ammo in your bag and in your weapons
-= Écran de jeu : argent, santé, armure, matériaux de fabrication et munitions du sac et des armes
+= Écran de jeu : argent, santé, armure, matériaux de fabrication et munitions du sac et des armes
 
 PopSaveGame*.AlkSave from Documents\My Games\Prince Of Persia The Lost Crown\Saves. Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades. Close the game first.
 = PopSaveGame*.AlkSave dans Documents\My Games\Prince Of Persia The Lost Crown\Saves. Cristaux du temps, pièces de Xerxès, flèches, potions de soin, emplacements d'amulette et améliorations. Fermez d'abord le jeu.
 
 Game screen: Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades
-= Écran de jeu : cristaux du temps, pièces de Xerxès, flèches, potions de soin, emplacements d'amulette et améliorations
+= Écran de jeu : cristaux du temps, pièces de Xerxès, flèches, potions de soin, emplacements d'amulette et améliorations
 
 AutoSave.sav from Documents\We Happy Few\SaveGames\<slot>. The amount and condition of everything you carry or keep in the stash, and the skills you have learned. Close the game first.
 = AutoSave.sav dans Documents\We Happy Few\SaveGames\<slot>. La quantité et l'état de tout ce que vous portez ou gardez en réserve, et les compétences apprises. Fermez d'abord le jeu.
 
 Game screen: the amount and condition of everything you carry or keep in the stash, and the skills you have learned
-= Écran de jeu : la quantité et l'état de tout ce que vous portez ou gardez en réserve, et les compétences apprises
+= Écran de jeu : la quantité et l'état de tout ce que vous portez ou gardez en réserve, et les compétences apprises
 
 Rounds loaded, primary weapon
 = Balles chargées, arme principale
@@ -64610,7 +64610,7 @@ Pneumatic Stash
 = *MuseDashSaves.sav dans %LOCALAPPDATA%\Steam\MuseDash. Expérience et pièces gagnées pour chaque personnage et chaque elfin. Fermez d'abord le jeu.
 
 Game screen: experience and the pieces won for every character and elfin
-= Écran de jeu : expérience et pièces gagnées pour chaque personnage et chaque elfin
+= Écran de jeu : expérience et pièces gagnées pour chaque personnage et chaque elfin
 
 Elfins
 = Elfins
@@ -64619,7 +64619,7 @@ saveFile*.uberstate from %LOCALAPPDATA%\Ori and the Will of The Wisps. Spirit Li
 = saveFile*.uberstate dans %LOCALAPPDATA%\Ori and the Will of The Wisps. Lumière spirituelle, minerai de Gorlek, pierres clés, santé, énergie, difficulté, capacités et fragments d'esprit. Fermez d'abord le jeu.
 
 Game screen: Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards
-= Écran de jeu : lumière spirituelle, minerai de Gorlek, pierres clés, santé, énergie, difficulté, capacités et fragments d'esprit
+= Écran de jeu : lumière spirituelle, minerai de Gorlek, pierres clés, santé, énergie, difficulté, capacités et fragments d'esprit
 
 Spirit Light
 = Lumière spirituelle
@@ -64634,7 +64634,7 @@ DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-
 = DATA dans %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigueur, force, vitesse et dégâts de lancer de chaque guerrier. Fermez d'abord le jeu.
 
 Game screen: vigour, strength, speed and throwing damage of every warrior
-= Écran de jeu : vigueur, force, vitesse et dégâts de lancer de chaque guerrier
+= Écran de jeu : vigueur, force, vitesse et dégâts de lancer de chaque guerrier
 
 Warriors
 = Guerriers

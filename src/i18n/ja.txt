@@ -64501,7 +64501,7 @@ Dark Shrine weapons
 Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
 = %APPDATA%\Disney Interactive Studios\Disney Bolt\storage の Saved Game ファイル。体力強化、パワー強化、ミニゲーム。先にゲームを閉じてください。
 Game screen: health upgrades, power upgrades and mini-games
-= D体力強化、パワー強化、ミニゲーム
+= ゲーム画面：体力強化、パワー強化、ミニゲーム
 Power upgrades (Bolt)
 = パワー強化（ボルト）
 Power upgrades (Penny)
@@ -64512,7 +64512,7 @@ Power upgrades (Penny)
 SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
 = Documents\Activision\Spider-Man FoF\Saved Games の SavedGame ファイル。テックトークン、相棒の強化。先にゲームを閉じてください。
 Game screen: tech tokens and sidekick upgrades
-= mテックトークン、相棒の強化
+= ゲーム画面：テックトークン、相棒の強化
 Tech tokens
 = テックトークン
 Sidekicks

@@ -64255,7 +64255,7 @@ These games keep their saves the same way. Pick the one you play.
 = Estes jogos salvam da mesma forma. Escolha o que você joga.
 
 A .fsav file from Documents\\Of Orcs and Men. Extra points add to the attributes a hero gets by levelling up: each point of endurance is 20 health. Close the game first.
-= Um arquivo .fsav de Documentos\Of Orcs and Men. Os pontos extras se somam aos atributos que o herói ganha ao subir de nível: cada ponto de resistência vale 20 de vida. Feche o jogo antes.
+= Um arquivo .fsav de Documentos\Of Orcs and Men. Os pontos extras se somam aos atributos que o herói ganha ao subir de nível: cada ponto de resistência vale 20 de vida. Feche o jogo primeiro.
 
 Game screen: favor points, and for Arkail and Styx the experience, extra attribute points and skill points
 = Tela do jogo: pontos de favor e, para Arkail e Styx, a experiência, os pontos de atributo extras e os pontos de habilidade
@@ -64276,7 +64276,7 @@ Extra mind
 = Mente extra
 
 A gameNN.gam file, from the SAVEGAME folder of the game or Documents\\Anno 1602 History Edition. Also for 1602 A.D. Stocks are in tons. A city's warehouses take nothing more in while a stock is above what they hold. Close the game first.
-= Um arquivo gameNN.gam da pasta SAVEGAME do jogo ou de Documentos\Anno 1602 History Edition. Também serve para 1602 A.D. Os estoques estão em toneladas. Enquanto um estoque passar da capacidade dos armazéns da cidade, eles não recebem mais daquele produto. Feche o jogo antes.
+= Um arquivo gameNN.gam da pasta SAVEGAME do jogo ou de Documentos\Anno 1602 History Edition. Também serve para 1602 A.D. Os estoques estão em toneladas. Enquanto um estoque passar da capacidade dos armazéns da cidade, eles não recebem mais daquele produto. Feche o jogo primeiro.
 
 Game screen: money, the goods in every city's warehouse, and the rivals' money and treaties
 = Tela do jogo: dinheiro, os produtos no armazém de cada cidade e o dinheiro e os tratados dos rivais
@@ -64503,9 +64503,9 @@ Dark Shrine weapons
 # Disney Bolt
 
 Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
-= Arquivos Saved Game de %APPDATA%\Disney Interactive Studios\Disney Bolt\storage. Melhorias de vida, melhorias de energia e minijogos. Feche o jogo antes.
+= Arquivos Saved Game de %APPDATA%\Disney Interactive Studios\Disney Bolt\storage. Melhorias de vida, melhorias de energia e minijogos. Feche o jogo primeiro.
 Game screen: health upgrades, power upgrades and mini-games
-= Amelhorias de vida, melhorias de energia e minijogos
+= Tela do jogo: melhorias de vida, melhorias de energia e minijogos
 Power upgrades (Bolt)
 = Melhorias de energia (Bolt)
 Power upgrades (Penny)
@@ -64514,9 +64514,9 @@ Power upgrades (Penny)
 # Spider-Man: Friend or Foe
 
 SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
-= Arquivos SavedGame de Documents\Activision\Spider-Man FoF\Saved Games. Fichas de tecnologia e melhorias dos parceiros. Feche o jogo antes.
+= Arquivos SavedGame de Documents\Activision\Spider-Man FoF\Saved Games. Fichas de tecnologia e melhorias dos parceiros. Feche o jogo primeiro.
 Game screen: tech tokens and sidekick upgrades
-= tfichas de tecnologia e melhorias dos parceiros
+= Tela do jogo: fichas de tecnologia e melhorias dos parceiros
 Tech tokens
 = Fichas de tecnologia
 Sidekicks
@@ -64540,10 +64540,10 @@ Doctor Octopus
 Venom
 = Venom
 *.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons. Close the game first.
-= *.savegame de %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Dinheiro, vida, armadura, materiais de fabricação e a munição na bolsa e nas armas. Feche o jogo primeiro.
+= *.savegame de %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Dinheiro, vida, armadura, materiais de criação e a munição na bolsa e nas armas. Feche o jogo primeiro.
 
 Game screen: cash, health, armor, crafting materials, and the ammo in your bag and in your weapons
-= Tela do jogo: dinheiro, vida, armadura, materiais de fabricação e a munição na bolsa e nas armas
+= Tela do jogo: dinheiro, vida, armadura, materiais de criação e a munição na bolsa e nas armas
 
 PopSaveGame*.AlkSave from Documents\My Games\Prince Of Persia The Lost Crown\Saves. Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades. Close the game first.
 = PopSaveGame*.AlkSave de Documents\My Games\Prince Of Persia The Lost Crown\Saves. Cristais do tempo, moedas de Xerxes, flechas, poções de cura, espaços de amuleto e melhorias. Feche o jogo primeiro.

@@ -376,18 +376,25 @@ mod tests {
             ("it", "Chiudi prima il gioco."),
             ("pt-BR", "Feche o jogo primeiro."),
         ];
-        const SCREEN: &[(&str, &str)] = &[
-            ("de", "Spielansicht: "),
-            ("fr", "Écran de jeu\u{a0}: "),
-            ("es", "Pantalla del juego: "),
-            ("it", "Schermata di gioco: "),
-            ("pt-BR", "Tela do jogo: "),
+        const SCREEN: &[(&str, &[&str])] = &[
+            ("de", &["Spielansicht: "]),
+            ("fr", &["Écran de jeu\u{a0}: "]),
+            ("es", &["Pantalla del juego: "]),
+            ("it", &["Schermata di gioco: "]),
+            ("pt-BR", &["Tela do jogo: "]),
+            ("ja", &["ゲーム画面"]),
+            ("ko", &["게임 화면"]),
+            ("pl", &["Ekran gry", "Ekran Gra"]),
+            ("ru", &["Экран игры", "Игровой экран"]),
+            ("tr", &["Oyun ekranı"]),
+            ("zh-CN", &["游戏"]),
+            ("zh-TW", &["遊戲"]),
         ];
         let of = |code: &str, table: &[(&str, &'static [&'static str])]| table.iter().find(|t| t.0 == code).map_or(&[][..], |t| t.1);
         let mut bad = vec![];
         for l in &LANGS[1..] {
             let (words, pieces) = (of(l.code, WORDS), of(l.code, PIECES));
-            let screen = SCREEN.iter().find(|c| c.0 == l.code).map(|c| c.1);
+            let screen = of(l.code, SCREEN);
             let close = CLOSE_FIRST.iter().find(|c| c.0 == l.code);
             for (k, v) in parse(l.catalog) {
                 if let Some(w) = v.split(|c: char| !c.is_alphanumeric()).find(|w| words.contains(w)) {
@@ -399,7 +406,7 @@ mod tests {
                 if l.code == "de" && says_sie(v) {
                     bad.push(format!("de: formal address in {v:?}"));
                 }
-                if k.starts_with("Game screen: ") && screen.is_some_and(|s| !v.starts_with(s)) {
+                if k.starts_with("Game screen: ") && !screen.iter().any(|s| v.starts_with(s)) {
                     bad.push(format!("{}: a game screen text starts otherwise: {v:?}", l.code));
                 }
                 if close.is_some_and(|c| k.contains("Close the game first.") && !v.contains(c.1)) {

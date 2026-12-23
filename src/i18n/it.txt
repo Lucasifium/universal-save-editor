@@ -63706,7 +63706,7 @@ Bottles (ml)
 = Bottiglie (ml)
 
 A .fsav file from Documents\\Of Orcs and Men. Extra points add to the attributes a hero gets by levelling up: each point of endurance is 20 health. Close the game first.
-= Un file .fsav da Documenti\Of Orcs and Men. I punti extra si sommano agli attributi che un eroe ottiene salendo di livello: ogni punto di resistenza vale 20 di salute. Prima chiudi il gioco.
+= Un file .fsav da Documenti\Of Orcs and Men. I punti extra si sommano agli attributi che un eroe ottiene salendo di livello: ogni punto di resistenza vale 20 di salute. Chiudi prima il gioco.
 
 Game screen: favor points, and for Arkail and Styx the experience, extra attribute points and skill points
 = Schermata di gioco: punti favore e, per Arkail e Styx, esperienza, punti attributo extra e punti abilità
@@ -63727,7 +63727,7 @@ Extra mind
 = Mente extra
 
 A gameNN.gam file, from the SAVEGAME folder of the game or Documents\\Anno 1602 History Edition. Also for 1602 A.D. Stocks are in tons. A city's warehouses take nothing more in while a stock is above what they hold. Close the game first.
-= Un file gameNN.gam dalla cartella SAVEGAME del gioco o da Documenti\Anno 1602 History Edition. Va bene anche per 1602 A.D. Le scorte sono in tonnellate. Finché una scorta supera la capienza dei magazzini della città, non ne entra altra. Prima chiudi il gioco.
+= Un file gameNN.gam dalla cartella SAVEGAME del gioco o da Documenti\Anno 1602 History Edition. Va bene anche per 1602 A.D. Le scorte sono in tonnellate. Finché una scorta supera la capienza dei magazzini della città, non ne entra altra. Chiudi prima il gioco.
 
 Game screen: money, the goods in every city's warehouse, and the rivals' money and treaties
 = Schermata di gioco: denaro, merci nel magazzino di ogni città, denaro e trattati dei rivali
@@ -64508,7 +64508,7 @@ Dark Shrine weapons
 Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
 = File Saved Game da %APPDATA%\Disney Interactive Studios\Disney Bolt\storage. Potenziamenti salute, potenziamenti energia e minigiochi. Chiudi prima il gioco.
 Game screen: health upgrades, power upgrades and mini-games
-= Ppotenziamenti salute, potenziamenti energia e minigiochi
+= Schermata di gioco: potenziamenti salute, potenziamenti energia e minigiochi
 Power upgrades (Bolt)
 = Potenziamenti energia (Bolt)
 Power upgrades (Penny)
@@ -64519,7 +64519,7 @@ Power upgrades (Penny)
 SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
 = File SavedGame da Documents\Activision\Spider-Man FoF\Saved Games. Gettoni tecnologici e potenziamenti degli alleati. Chiudi prima il gioco.
 Game screen: tech tokens and sidekick upgrades
-= ugettoni tecnologici e potenziamenti degli alleati
+= Schermata di gioco: gettoni tecnologici e potenziamenti degli alleati
 Tech tokens
 = Gettoni tecnologici
 Sidekicks
@@ -64546,19 +64546,19 @@ Venom
 = *.savegame da %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Denaro, salute, armatura, materiali di creazione e le munizioni nella borsa e nelle armi. Chiudi prima il gioco.
 
 Game screen: cash, health, armor, crafting materials, and the ammo in your bag and in your weapons
-= Schermata del gioco: denaro, salute, armatura, materiali di creazione e le munizioni nella borsa e nelle armi
+= Schermata di gioco: denaro, salute, armatura, materiali di creazione e le munizioni nella borsa e nelle armi
 
 PopSaveGame*.AlkSave from Documents\My Games\Prince Of Persia The Lost Crown\Saves. Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades. Close the game first.
 = PopSaveGame*.AlkSave da Documents\My Games\Prince Of Persia The Lost Crown\Saves. Cristalli del tempo, monete di Serse, frecce, pozioni curative, spazi per amuleti e potenziamenti. Chiudi prima il gioco.
 
 Game screen: Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades
-= Schermata del gioco: cristalli del tempo, monete di Serse, frecce, pozioni curative, spazi per amuleti e potenziamenti
+= Schermata di gioco: cristalli del tempo, monete di Serse, frecce, pozioni curative, spazi per amuleti e potenziamenti
 
 AutoSave.sav from Documents\We Happy Few\SaveGames\<slot>. The amount and condition of everything you carry or keep in the stash, and the skills you have learned. Close the game first.
 = AutoSave.sav da Documents\We Happy Few\SaveGames\<slot>. La quantità e le condizioni di tutto ciò che porti con te o tieni nel deposito, e le abilità apprese. Chiudi prima il gioco.
 
 Game screen: the amount and condition of everything you carry or keep in the stash, and the skills you have learned
-= Schermata del gioco: la quantità e le condizioni di tutto ciò che porti con te o tieni nel deposito, e le abilità apprese
+= Schermata di gioco: la quantità e le condizioni di tutto ciò che porti con te o tieni nel deposito, e le abilità apprese
 
 Rounds loaded, primary weapon
 = Colpi caricati, arma principale
@@ -64615,7 +64615,7 @@ Pneumatic Stash
 = *MuseDashSaves.sav da %LOCALAPPDATA%\Steam\MuseDash. Esperienza e i pezzi vinti per ogni personaggio ed elfin. Chiudi prima il gioco.
 
 Game screen: experience and the pieces won for every character and elfin
-= Schermata del gioco: esperienza e i pezzi vinti per ogni personaggio ed elfin
+= Schermata di gioco: esperienza e i pezzi vinti per ogni personaggio ed elfin
 
 Elfins
 = Elfin
@@ -64624,7 +64624,7 @@ saveFile*.uberstate from %LOCALAPPDATA%\Ori and the Will of The Wisps. Spirit Li
 = saveFile*.uberstate da %LOCALAPPDATA%\Ori and the Will of The Wisps. Luce spirituale, minerale di Gorlek, pietre chiave, salute, energia, difficoltà, abilità e frammenti spirituali. Chiudi prima il gioco.
 
 Game screen: Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards
-= Schermata del gioco: luce spirituale, minerale di Gorlek, pietre chiave, salute, energia, difficoltà, abilità e frammenti spirituali
+= Schermata di gioco: luce spirituale, minerale di Gorlek, pietre chiave, salute, energia, difficoltà, abilità e frammenti spirituali
 
 Spirit Light
 = Luce spirituale
@@ -64639,7 +64639,7 @@ DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-
 = DATA da %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigore, forza, velocità e danno da lancio di ogni guerriero. Chiudi prima il gioco.
 
 Game screen: vigour, strength, speed and throwing damage of every warrior
-= Schermata del gioco: vigore, forza, velocità e danno da lancio di ogni guerriero
+= Schermata di gioco: vigore, forza, velocità e danno da lancio di ogni guerriero
 
 Warriors
 = Guerrieri

@@ -63702,7 +63702,7 @@ Bottles (ml)
 = Botellas (ml)
 
 A .fsav file from Documents\\Of Orcs and Men. Extra points add to the attributes a hero gets by levelling up: each point of endurance is 20 health. Close the game first.
-= Un archivo .fsav de Documentos\Of Orcs and Men. Los puntos extra se suman a los atributos que un héroe gana al subir de nivel: cada punto de resistencia da 20 de salud. Cierra antes el juego.
+= Un archivo .fsav de Documentos\Of Orcs and Men. Los puntos extra se suman a los atributos que un héroe gana al subir de nivel: cada punto de resistencia da 20 de salud. Cierra primero el juego.
 
 Game screen: favor points, and for Arkail and Styx the experience, extra attribute points and skill points
 = Pantalla del juego: puntos de favor y, para Arkail y Styx, la experiencia, los puntos de atributo extra y los puntos de habilidad
@@ -63723,7 +63723,7 @@ Extra mind
 = Mente extra
 
 A gameNN.gam file, from the SAVEGAME folder of the game or Documents\\Anno 1602 History Edition. Also for 1602 A.D. Stocks are in tons. A city's warehouses take nothing more in while a stock is above what they hold. Close the game first.
-= Un archivo gameNN.gam de la carpeta SAVEGAME del juego o de Documentos\Anno 1602 History Edition. También sirve para 1602 A.D. Las existencias están en toneladas. Si superan lo que cabe en los almacenes de la ciudad, no entra más de esa mercancía. Cierra antes el juego.
+= Un archivo gameNN.gam de la carpeta SAVEGAME del juego o de Documentos\Anno 1602 History Edition. También sirve para 1602 A.D. Las existencias están en toneladas. Si superan lo que cabe en los almacenes de la ciudad, no entra más de esa mercancía. Cierra primero el juego.
 
 Game screen: money, the goods in every city's warehouse, and the rivals' money and treaties
 = Pantalla del juego: dinero, las mercancías del almacén de cada ciudad y el dinero y los tratados de los rivales
@@ -64502,9 +64502,9 @@ Dark Shrine weapons
 # Disney Bolt
 
 Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
-= Archivos Saved Game de %APPDATA%\Disney Interactive Studios\Disney Bolt\storage. Mejoras de salud, mejoras de energía y minijuegos. Cierra el juego antes.
+= Archivos Saved Game de %APPDATA%\Disney Interactive Studios\Disney Bolt\storage. Mejoras de salud, mejoras de energía y minijuegos. Cierra primero el juego.
 Game screen: health upgrades, power upgrades and mini-games
-= Amejoras de salud, mejoras de energía y minijuegos
+= Pantalla del juego: mejoras de salud, mejoras de energía y minijuegos
 Power upgrades (Bolt)
 = Mejoras de energía (Bolt)
 Power upgrades (Penny)
@@ -64513,9 +64513,9 @@ Power upgrades (Penny)
 # Spider-Man: Friend or Foe
 
 SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
-= Archivos SavedGame de Documents\Activision\Spider-Man FoF\Saved Games. Fichas tecnológicas y mejoras de los compañeros. Cierra el juego antes.
+= Archivos SavedGame de Documents\Activision\Spider-Man FoF\Saved Games. Fichas tecnológicas y mejoras de los compañeros. Cierra primero el juego.
 Game screen: tech tokens and sidekick upgrades
-= ofichas tecnológicas y mejoras de los compañeros
+= Pantalla del juego: fichas tecnológicas y mejoras de los compañeros
 Tech tokens
 = Fichas tecnológicas
 Sidekicks
