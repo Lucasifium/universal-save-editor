@@ -64106,6 +64106,99 @@ This save fits more than one game:
 These games keep their saves the same way. Pick the one you play.
 = 這些遊戲的存檔方式相同。請選擇您玩的那個。
 
+# DuckTales: Remastered
+
+save0.sav from %APPDATA%\\Wayforward Technologies\\DuckTales, one file per slot. Money. Close the game first.
+= %APPDATA%\Wayforward Technologies\DuckTales 中的 save0.sav，每個存檔欄位一個檔案。金錢。請先關閉遊戲。
+Scrooge
+= 史高治
+
+# Kaze and the Wild Masks
+
+savefile.kaz from the game's Steam cloud folder. Levels. Close the game first.
+= 遊戲 Steam 雲端資料夾中的 savefile.kaz。關卡。請先關閉遊戲。
+Game screen: levels
+= 遊戲畫面：關卡
+Bonus 1
+= 獎勵關 1
+Bonus 2
+= 獎勵關 2
+
+# Ben 10: Power Trip
+
+SaveData0.save from AppData\\LocalLow\\PHL Collective\\Ben 10-2. Alien points and alien upgrades. Close the game first.
+= AppData\LocalLow\PHL Collective\Ben 10-2 中的 SaveData0.save。外星人點數和外星人升級。請先關閉遊戲。
+Game screen: alien points and alien upgrades
+= 遊戲畫面：外星人點數和外星人升級
+Alien points
+= 外星人點數
+Alien upgrades (0 to 3)
+= 外星人升級（0 到 3）
+Heatblast
+= Heatblast
+Four Arms
+= Four Arms
+Cannonbolt
+= Cannonbolt
+Grey Matter
+= Grey Matter
+Wildvine
+= Wildvine
+XLR8
+= XLR8
+Upgrade (Mechamorph)
+= Upgrade （Mechamorph）
+Diamondhead
+= Diamondhead
+Overflow
+= Overflow
+Stinkfly
+= Stinkfly
+Omnitrix
+= Omnitrix
+
+# Gato Roboto
+
+save0.ini to save2.ini from %LOCALAPPDATA%\\GatoRoboto_patch_1_1\\default. Maximum health and palettes. Close the game first.
+= %LOCALAPPDATA%\GatoRoboto_patch_1_1\default 中的 save0.ini 到 save2.ini。最大生命值和調色盤。請先關閉遊戲。
+Game screen: maximum health and palettes
+= T最大生命值和調色盤
+Palette 2
+= 調色盤 2
+Palette 3
+= 調色盤 3
+Palette 4
+= 調色盤 4
+Palette 5
+= 調色盤 5
+Palette 6
+= 調色盤 6
+Palette 7
+= 調色盤 7
+Palette 8
+= 調色盤 8
+Palette 9
+= 調色盤 9
+Palette 10
+= 調色盤 10
+Palette 11
+= 調色盤 11
+Palette 12
+= 調色盤 12
+Palette 13
+= 調色盤 13
+Palette 14
+= 調色盤 14
+Palette 15
+= 調色盤 15
+Palettes
+= 調色盤
+K
+= K
+Z
+= Z
+Kiki
+= 琪琪
 *.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
 = Documents\My Games\Amnesia Rebirth\Main\<user> 中的 *.sav。塔西攜帶的所有物品的數量：火柴、燈油、鴉片酊等。請先關閉遊戲。
 
