@@ -1,0 +1,27 @@
+name = "Encased"
+tab = "Backpack"
+accent = [230, 150, 50]
+kind = "Encased save"
+markers = []
+subtitle = '''*.sav from %USERPROFILE%\AppData\LocalLow\Dark Crystal Games\Encased\UserProfiles. Combonds, crafting materials, ammunition, and every other stack your character carries. Close the game first.'''
+tiles = [["Combonds", "/Money/Combonds"]]
+
+[[sections]]
+title = "Money"
+rows = [["Combonds", "/Money/Combonds"]]
+
+[[lists]]
+title = "Crafting materials"
+path = "/Materials"
+shape = "map"
+max = { ids = ["Blade", "Capsule Skin", "Case 12ga", "Case 40mm", "Case Heavy Rifle Ammo", "Case Light Rifle Ammo", "Case Nailgun Gas", "Case Pistol Ammo", "Cleaning Brush", "Cleaning Brush 2", "Cockroach Egg", "Crab Armor Plate", "Crab Claw", "Crystals", "Duck Tape", "Electrical Items", "Electrical Items 2", "Empty Beer Bottle A", "Empty Beer Bottle B", "Fabric", "Gun Powder", "Handgun Bullet", "Lubricant", "Lubricant 2", "Matches", "Mech Parts", "Nails", "Optical Fibre", "Paper Pack", "Plastic Garbage", "Polymetal Ore", "Rifle Bullet", "Salt", "Scissors", "Shotgun Pellet", "Springs", "Tin Can", "Valve", "Weapon Parts", "Wiping Rod"], cap = 10000, about = "Sets every material you carry to 10,000, the size of a full stack in this game." }
+
+[[lists]]
+title = "Ammunition"
+path = "/Ammunition"
+shape = "map"
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

@@ -61018,3 +61018,138 @@ A .ds2party from My Games\Dungeon Siege 2\Save. Skill and power ranks for everyo
 
 Game screen: skill and power ranks for every character in the party, up to 20 and 3. Levels and attributes are shown
 = 游戏界面：队伍中每个角色的技能和力量等级，上限分别为 20 和 3。显示等级和属性
+
+odsave1.sav from %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools. Close the game first.
+= %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames 中的 odsave1.sav。稳定、不稳定和腐化的锚点能量、生命值、燃料、每个汽车部件的耐久与磨损，以及工具的耐久度。请先关闭游戏。
+
+Game screen: stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools
+= 游戏界面：稳定、不稳定和腐化的锚点能量、生命值、燃料、每个汽车部件的耐久与磨损，以及工具的耐久度
+
+Anchor energy
+= 锚点能量
+
+Stable energy
+= 稳定能量
+
+Unstable energy
+= 不稳定能量
+
+Corrupted energy
+= 腐化能量
+
+Car parts
+= 汽车部件
+
+Game_*.sav from %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save. Gold, the experience, stat points, skill points, health and astral energy of every hero, and the amounts in the backpack. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save 中的 Game_*.sav。金币、每位英雄的经验、属性点、技能点、生命值和星界能量，以及背包中的数量。请先关闭游戏。
+
+Game screen: gold, the experience, stat points, skill points, health and astral energy of every hero, and the amounts in the backpack
+= 游戏界面：金币、每位英雄的经验、属性点、技能点、生命值和星界能量，以及背包中的数量
+
+*-day-*.sav from %LOCALAPPDATA%\11bitstudios\TheAlters\Steam\Saved\SaveGames. Every resource in storage, such as metals, organic matter and rapidium, and the items made in the workshop. Close the game first.
+= %LOCALAPPDATA%\11bitstudios\TheAlters\Steam\Saved\SaveGames 中的 *-day-*.sav。仓库中的所有资源，例如金属、有机物和 Rapidium，以及工坊制作的物品。请先关闭游戏。
+
+Game screen: every resource in storage, such as metals, organic matter and rapidium, and the items made in the workshop
+= 游戏界面：仓库中的所有资源，例如金属、有机物和 Rapidium，以及工坊制作的物品
+
+savedata.sim.zip from %USERPROFILE%\AppData\LocalLow\SomaSim\City of Gangsters\saves. The cash and goods in your safehouse, cars and other buildings, and what each member of the crew can still do this turn. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\SomaSim\City of Gangsters\saves 中的 savedata.sim.zip。安全屋、汽车和其他建筑中的现金与货物，以及每名成员本回合还能执行的行动。请先关闭游戏。
+
+Game screen: the cash and goods in your safehouse, cars and other buildings, and what each member of the crew can still do this turn
+= 游戏界面：安全屋、汽车和其他建筑中的现金与货物，以及每名成员本回合还能执行的行动
+
+*.sav from %USERPROFILE%\AppData\LocalLow\Dark Crystal Games\Encased\UserProfiles. Combonds, crafting materials, ammunition, and every other stack your character carries. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Dark Crystal Games\Encased\UserProfiles 中的 *.sav。Combonds、制作材料、弹药，以及角色携带的其他所有堆叠物品。请先关闭游戏。
+
+Game screen: combonds, crafting materials, ammunition, and every other stack your character carries
+= 游戏界面：Combonds、制作材料、弹药，以及角色携带的其他所有堆叠物品
+
+Organic matter
+= 有机物
+
+Rapidium
+= Rapidium
+
+Actions left
+= 剩余行动
+
+Moves left
+= 剩余移动
+
+Combonds
+= Combonds
+
+Sets every material you carry to 10,000, the size of a full stack in this game.
+= 将你携带的每种材料设为 10,000，即本游戏的整组上限。
+
+save_*.dat from %USERPROFILE%\AppData\LocalLow\CrazyRocks\ContrabandPolice\saves. Money, experience, the items you carry with their uses left, and the fuel and damage of the vehicles in the garage. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\CrazyRocks\ContrabandPolice\saves 中的 save_*.dat。金钱、经验、携带物品及其剩余使用次数，以及车库中车辆的燃料和损伤。请先关闭游戏。
+
+Game screen: money, experience, the items you carry with their uses left, and the fuel and damage of the vehicles in the garage
+= 游戏界面：金钱、经验、携带物品及其剩余使用次数，以及车库中车辆的燃料和损伤
+
+0.sav from <install folder>\Saves. Gold, health, mana, and how many of each weapon, spell, potion and food item you carry. Close the game first.
+= <游戏安装文件夹>\Saves 中的 0.sav。金币、生命值、法力值，以及携带的每种武器、法术、药水和食物的数量。请先关闭游戏。
+
+Game screen: gold, health, mana, and how many of each weapon, spell, potion and food item you carry
+= 游戏界面：金币、生命值、法力值，以及携带的每种武器、法术、药水和食物的数量
+
+PlayerSave.svf from %USERPROFILE%\AppData\LocalLow\Unfrozen\Iratus. Level, experience, mana, diggers' souls, the experience, points and health of every minion, and the quality of body parts. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Unfrozen\Iratus 中的 PlayerSave.svf。等级、经验、法力值、挖掘者之魂、每个仆从的经验、点数和生命值，以及身体部件的品质。请先关闭游戏。
+
+Game screen: level, experience, mana, diggers' souls, the experience, points and health of every minion, and the quality of body parts
+= 游戏界面：等级、经验、法力值、挖掘者之魂、每个仆从的经验、点数和生命值，以及身体部件的品质
+
+SnowPlow.sav from %LOCALAPPDATA%\SPS\Saved\SaveGames. Money, calories, body temperature, and the vehicles you can drive. Close the game first.
+= %LOCALAPPDATA%\SPS\Saved\SaveGames 中的 SnowPlow.sav。金钱、卡路里、体温，以及你能驾驶的车辆。请先关闭游戏。
+
+Game screen: money, calories, body temperature, and the vehicles you can drive
+= 游戏界面：金钱、卡路里、体温，以及你能驾驶的车辆
+
+*.sav from %LOCALAPPDATA%\SaloonSimulator\Saved\SaveGames. Money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon. Close the game first.
+= %LOCALAPPDATA%\SaloonSimulator\Saved\SaveGames 中的 *.sav。金钱、冰块、吧台后的酒瓶、香料、储藏室容量，以及为酒馆购买的所有物品。请先关闭游戏。
+
+Game screen: money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon
+= 游戏界面：金钱、冰块、吧台后的酒瓶、香料、储藏室容量，以及为酒馆购买的所有物品
+
+Inspector
+= 检查员
+
+Days until bankruptcy
+= 距离破产的天数
+
+Weapons at hand
+= 手边的武器
+
+Necromancer
+= 死灵法师
+
+Diggers' souls
+= 挖掘者之魂
+
+Minions
+= 仆从
+
+Health (1 = full)
+= 生命值（1 为满）
+
+Minions in the lair
+= 巢穴中的仆从
+
+Ice made
+= 已制冰块
+
+Bottles (ml)
+= 酒瓶（毫升）
+
+Spices
+= 香料
+
+Storage room limits
+= 储藏室上限
+
+Bought for the saloon
+= 为酒馆购买
+
+Vehicles you can drive
+= 可驾驶的车辆
