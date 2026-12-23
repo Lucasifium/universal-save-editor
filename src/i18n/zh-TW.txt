@@ -22861,9 +22861,6 @@ Syrup Jar
 TKOs
 = TKOs
 
-TOSSaveData0.dat. Gald is kept in two places and both are written. Item counts go up to 20.
-= TOSSaveData0.dat。Gald 儲存在兩處，兩處都會寫入。物品數量最多 20。
-
 TP
 = TP
 
@@ -65343,11 +65340,11 @@ Gorlek Ore
 Shard slots
 = 碎片欄位
 
-DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.
-= %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id> 中的 DATA。每名戰士的活力、力量、速度和投擲傷害。請先關閉遊戲。
+DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, speed and throwing damage of every warrior. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id> 中的 DATA。每名戰士的活力、速度和投擲傷害。請先關閉遊戲。
 
-Game screen: vigour, strength, speed and throwing damage of every warrior
-= 遊戲畫面：每名戰士的活力、力量、速度和投擲傷害
+Game screen: vigour, speed and throwing damage of every warrior
+= 遊戲畫面：每名戰士的活力、速度和投擲傷害
 
 Warriors
 = 戰士
@@ -65849,3 +65846,528 @@ Game screen: the permanent upgrade ranks, unlocks, bikes and armor, kills, wins 
 
 Game screen: your funds, each agent's level, experience and skill points, and the researcher, scientist, doctor and kill counters
 = 遊戲畫面：你的資金，每位特工的等級、經驗和技能點，以及研究員、科學家、醫生和擊殺計數器
+
+TOSSaveData0.dat, or a GameCube save. Gald is kept in two places and both are written. Item counts go up to 20.
+= TOSSaveData0.dat，或 GameCube 存檔。Gald 儲存在兩處，兩處都會寫入。物品數量最多 20。
+
+A PlayStation 2 save, each in a folder of its own. Potch, experience, weapon level and stats of every character, their rune levels, and the items in the bag.
+= PlayStation 2 存檔，每個存檔一個資料夾。波奇、每名角色的經驗、武器等級和屬性、紋章等級以及背包裡的物品。
+
+<game id>s400 … (one per save)
+= <game id>s400 … (每個存檔一個)
+
+Close the emulator first. Every 1,000 experience is one level, up to level 99.
+= 請先關閉模擬器。每 1000 點經驗為一級，最高 99 級。
+
+Max level 1
+= 最高等級 1
+
+Max level 2
+= 最高等級 2
+
+Max level 3
+= 最高等級 3
+
+Max level 4
+= 最高等級 4
+
+SKL
+= SKL
+
+MAG
+= MAG
+
+EVA
+= EVA
+
+PDF
+= PDF
+
+MDF
+= MDF
+
+LUC
+= LUC
+
+Game screen: potch, experience, weapon level and stats of every character, their rune levels, and the items in the bag
+= 遊戲畫面：波奇、每名角色的經驗、武器等級和屬性、紋章等級以及背包裡的物品
+
+A PlayStation 2 save, each in a folder of its own. Zehn, hunter points, and the level, HP, AP and stats of all eight party members.
+= PlayStation 2 存檔，每個存檔一個資料夾。澤恩、獵人點數，以及八名隊員的等級、HP、AP 和屬性。
+
+<game id>LV5RG_00 … (one per save)
+= <game id>LV5RG_00 … (每個存檔一個)
+
+Close the emulator first. The party members after Jaster are numbered in the order the game keeps them. Their level and HP tell you who is who.
+= 請先關閉模擬器。賈斯特之後的隊員按遊戲保存的順序編號，可以透過等級和 HP 辨認。
+
+Zehn
+= 澤恩
+
+Hunter points
+= 獵人點數
+
+Game screen: zehn, hunter points, and the level, HP, AP and stats of all eight party members
+= 遊戲畫面：澤恩、獵人點數，以及八名隊員的等級、HP、AP 和屬性
+
+Game screen: gald, grade points, the records, all nine characters and every item
+= 遊戲畫面：Gald、Grade 點數、紀錄、全部九名角色和所有物品
+
+Dragoon level
+= 龍騎士等級
+
+Dragoon experience
+= 龍騎士經驗值
+
+Additions
+= 連擊
+
+Spare equipment
+= 備用裝備
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold, stardust, the level, HP, MP and SP of all nine characters, their equipment and additions, and the items carried.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。金幣、星塵，全部九名角色的等級、HP、MP 和 SP，他們的裝備與連擊，以及攜帶的物品。
+
+Game screen: gold, stardust, the level, HP, MP and SP of all nine characters, their equipment and additions, and the items carried
+= 遊戲畫面：金幣、星塵，全部九名角色的等級、HP、MP 和 SP，他們的裝備與連擊，以及攜帶的物品
+
+Fishing points
+= 釣魚點數
+
+Base maximum HP
+= 基礎最大 HP
+
+Base maximum MP
+= 基礎最大 MP
+
+Upper defense
+= 上段防禦
+
+Lower defense
+= 下段防禦
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold, coins, fishing points, the level, HP, MP, stats and equipment of Vahn, Noa and Gala, and the items.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。金幣、代幣、釣魚點數，凡、諾亞和加拉的等級、HP、MP、屬性與裝備，以及物品。
+
+Game screen: gold, coins, fishing points, the level, HP, MP, stats and equipment of Vahn, Noa and Gala, and the items
+= 遊戲畫面：金幣、代幣、釣魚點數，凡、諾亞和加拉的等級、HP、MP、屬性與裝備，以及物品
+
+Base power
+= 基礎力量
+
+Base intelligence
+= 基礎智力
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Zenny, the level, HP, AP, stats, equipment and master of all eight characters, and the items, weapons, armor and accessories.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。澤尼，八名角色的等級、HP、AP、屬性、裝備與師父，以及物品、武器、防具和飾品。
+
+Game screen: zenny, the level, HP, AP, stats, equipment and master of all eight characters, and the items, weapons, armor and accessories
+= 遊戲畫面：澤尼，八名角色的等級、HP、AP、屬性、裝備與師父，以及物品、武器、防具和飾品
+
+Magic endurance
+= 魔法抗性
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。銀幣，每名角色的等級、HP、MP、屬性、裝備和攜帶物品，以及公用背包。
+
+Game screen: silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag
+= 遊戲畫面：銀幣，每名角色的等級、HP、MP、屬性、裝備和攜帶物品，以及公用背包
+
+Ashley
+= 阿什利
+
+DP
+= DP
+
+Max DP
+= 最大 DP
+
+Phantom
+= 幽靈
+
+Undead
+= 亡靈
+
+Dragon
+= 龍
+
+Weapon kills
+= 武器擊殺數
+
+Affinities
+= 屬性親和
+
+Enemy types
+= 敵人類型
+
+Grips and gems
+= 握柄與寶石
+
+Great swords
+= 大劍
+
+Axes and maces
+= 斧與錘
+
+Great axes
+= 大斧
+
+Heavy maces
+= 重錘
+
+Bare hands
+= 徒手
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Ashley's HP, MP and stats, the points and values of every blade, piece of armor and gem against enemy types and affinities, the items, and the kills with each kind of weapon.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。阿什利的 HP、MP 和屬性，每件刀刃、防具和寶石的點數以及對敵人類型和屬性的數值，物品，以及各類武器的擊殺數。
+
+Game screen: Ashley's HP, MP and stats, the points and values of every blade, piece of armor and gem against enemy types and affinities, the items, and the kills with each kind of weapon
+= 遊戲畫面：阿什利的 HP、MP 和屬性，每件刀刃、防具和寶石的點數以及對敵人類型和屬性的數值，物品，以及各類武器的擊殺數
+
+Gella
+= 蓋拉
+
+Sorcery
+= 魔力
+
+Response
+= 反應
+
+Personal skill points
+= 個人技能點
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gella, and the level, experience, HP, MP and stats of Rudy, Jack and Cecilia.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。蓋拉，以及魯迪、傑克和塞西莉亞的等級、經驗、HP、MP 和屬性。
+
+Game screen: gella, and the level, experience, HP, MP and stats of Rudy, Jack and Cecilia
+= 遊戲畫面：蓋拉，以及魯迪、傑克和塞西莉亞的等級、經驗、HP、MP 和屬性
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gella, the level, experience, HP, stats and equipment of every character, and the items.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。蓋拉，每名角色的等級、經驗、HP、屬性和裝備，以及物品。
+
+Game screen: gella, the level, experience, HP, stats and equipment of every character, and the items
+= 遊戲畫面：蓋拉，每名角色的等級、經驗、HP、屬性和裝備，以及物品
+
+Aya
+= 艾雅
+
+Bonus points
+= 獎勵點數
+
+Bonus points spent
+= 已分配獎勵點數
+
+Parasite energy
+= 寄生能量
+
+Parasite energies
+= 寄生能力
+
+Active time
+= 行動時間
+
+Item capacity
+= 物品容量
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Aya's level, experience, HP and bonus points, her parasite energies, and the items she carries and keeps in storage.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。艾雅的等級、經驗、HP 和獎勵點數，寄生能力，以及攜帶和寄存的物品。
+
+Game screen: Aya's level, experience, HP and bonus points, her parasite energies, and the items she carries and keeps in storage
+= 遊戲畫面：艾雅的等級、經驗、HP 和獎勵點數，寄生能力，以及攜帶和寄存的物品
+
+Psychic power
+= 精神力
+
+LP
+= LP
+
+Max LP
+= 最大 LP
+
+WP
+= WP
+
+Max WP
+= 最大 WP
+
+JP
+= JP
+
+Max JP
+= 最大 JP
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your credits, the HP, LP, WP, JP, stats and equipment of every character, and the items in the bag.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。金錢，每個角色的 HP、LP、WP、JP、能力值和裝備，以及背包裡的物品。
+
+Game screen: Your credits, the HP, LP, WP, JP, stats and equipment of every character, and the items in the bag
+= 遊戲畫面：金錢，每個角色的 HP、LP、WP、JP、能力值和裝備，以及背包裡的物品
+
+Martial arts
+= 體術
+
+Flame
+= 火焰
+
+Tone
+= 音
+
+Armor 3
+= 護甲 3
+
+Armor 4
+= 護甲 4
+
+Art 1
+= 招式 1
+
+Art 2
+= 招式 2
+
+Art 3
+= 招式 3
+
+Art 4
+= 招式 4
+
+Art 5
+= 招式 5
+
+Art 6
+= 招式 6
+
+Art 7
+= 招式 7
+
+Art 8
+= 招式 8
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your chips, the HP, LP, WP, SP, crowns, skill levels, equipment and arts of every character, and all 64 item places.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。籌碼，每個角色的 HP、LP、WP、SP、克朗、技能等級、裝備和招式，以及全部 64 個物品欄。
+
+Game screen: Your chips, the HP, LP, WP, SP, crowns, skill levels, equipment and arts of every character, and all 64 item places
+= 遊戲畫面：籌碼，每個角色的 HP、LP、WP、SP、克朗、技能等級、裝備和招式，以及全部 64 個物品欄
+
+Crest 1
+= 紋章 1
+
+Crest 2
+= 紋章 2
+
+Silver, save 2
+= 銀（存檔 2）
+
+Characters, save 2
+= 角色（存檔 2）
+
+Stats, save 2
+= 屬性（存檔 2）
+
+Equipment, save 2
+= 裝備（存檔 2）
+
+Items, save 2
+= 物品（存檔 2）
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your silver, the level, experience, HP, MP, stats, equipment and crests of all seven characters, and the count of every item.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。銀幣，七名角色的等級、經驗、HP、MP、能力值、裝備和紋章，以及每種物品的數量。
+
+Game screen: Your silver, the level, experience, HP, MP, stats, equipment and crests of all seven characters, and the count of every item
+= 遊戲畫面：銀幣，七名角色的等級、經驗、HP、MP、能力值、裝備和紋章，以及每種物品的數量
+
+Technique
+= 技巧
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your money, casino tokens, the level, HP, SP, stats and equipment of the party, and the count of every tarot card and item.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。金錢、賭場代幣，隊伍的等級、HP、SP、能力值和裝備，以及所有塔羅牌和物品的數量。
+
+Game screen: Your money, casino tokens, the level, HP, SP, stats and equipment of the party, and the count of every tarot card and item
+= 遊戲畫面：金錢、賭場代幣，隊伍的等級、HP、SP、能力值和裝備，以及所有塔羅牌和物品的數量
+
+Mega Buster
+= 洛克砲
+
+Special weapon
+= 特殊武器
+
+Buster parts
+= 強化零件
+
+Rapid
+= 連射
+
+Part
+= 零件
+
+Buster part 1
+= 強化零件 1
+
+Buster part 2
+= 強化零件 2
+
+Buster part 3
+= 強化零件 3
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Zenny, Mega Man's gear and buster parts, and the upgrade levels of the Mega Buster and every special weapon.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。澤尼，洛克人的裝備和強化零件，以及洛克砲和所有特殊武器的強化等級。
+
+Game screen: Zenny, Mega Man's gear and buster parts, and the upgrade levels of the Mega Buster and every special weapon
+= 遊戲畫面：澤尼，洛克人的裝備和強化零件，以及洛克砲和所有特殊武器的強化等級
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Money, steps and play time, the level, HP, MP, experience, stats, esper and equipment of the party, and the inventory's items.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。金錢、步數和遊戲時間，隊伍的等級、HP、MP、經驗、能力值、魔石和裝備，以及物品欄。
+
+Game screen: Money, steps and play time, the level, HP, MP, experience, stats, esper and equipment of the party, and the inventory's items
+= 遊戲畫面：金錢、步數和遊戲時間，隊伍的等級、HP、MP、經驗、能力值、魔石和裝備，以及物品欄
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold and silver points, the experience, tech points, HP, MP, stats and equipment of all seven heroes, and the inventory's items.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。金錢和銀點，七位主角的經驗、技術點、HP、MP、能力值和裝備，以及物品欄。
+
+Game screen: Gold and silver points, the experience, tech points, HP, MP, stats and equipment of all seven heroes, and the inventory's items
+= 遊戲畫面：金錢和銀點，七位主角的經驗、技術點、HP、MP、能力值和裝備，以及物品欄
+
+Right shield
+= 右手盾牌
+
+Left shield
+= 左手盾牌
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your gil, the job, level, experience, HP, MP, stats and equipment of the four heroes, and the inventory's items.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。金幣，四位主角的職業、等級、經驗、HP、MP、能力值和裝備，以及物品欄。
+
+Game screen: Your gil, the job, level, experience, HP, MP, stats and equipment of the four heroes, and the inventory's items
+= 遊戲畫面：金幣，四位主角的職業、等級、經驗、HP、MP、能力值和裝備，以及物品欄
+
+Level 5
+= 等級 5
+
+Level 6
+= 等級 6
+
+Level 7
+= 等級 7
+
+Level 8
+= 等級 8
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gil and steps, the class, level, experience, HP, MP, stats and equipment of the four heroes, and the items in the bag.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。金幣和步數，四位主角的職業、等級、經驗、HP、MP、能力值和裝備，以及背包裡的物品。
+
+Game screen: Gil and steps, the class, level, experience, HP, MP, stats and equipment of the four heroes, and the items in the bag
+= 遊戲畫面：金幣和步數，四位主角的職業、等級、經驗、HP、MP、能力值和裝備，以及背包裡的物品
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gil and steps, the HP, MP, stats, equipment, weapon skills and spells of all nine characters, and the items in the bag.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。金幣和步數，九位角色的HP、MP、能力值、裝備、武器熟練度和魔法，以及背包裡的物品。
+
+Game screen: Gil and steps, the HP, MP, stats, equipment, weapon skills and spells of all nine characters, and the items in the bag
+= 遊戲畫面：金幣和步數，九位角色的HP、MP、能力值、裝備、武器熟練度和魔法，以及背包裡的物品
+
+Style
+= 帥氣
+
+Fodder
+= 飼料
+
+Chicken feed
+= 雞飼料
+
+Fish food
+= 魚飼料
+
+Power Berries eaten
+= 吃過的力量果實
+
+Tool experience
+= 工具經驗
+
+Sickle
+= 鐮刀
+
+Hoe
+= 鋤頭
+
+Ax
+= 斧頭
+
+Watering can
+= 灑水壺
+
+Rucksack tools
+= 背包（工具）
+
+Rucksack items
+= 背包（物品）
+
+Refrigerator
+= 冰箱
+
+Toolbox
+= 工具箱
+
+Shelf
+= 架子
+
+Merit points
+= 功績點
+
+Partners
+= 夥伴
+
+Brains
+= 智力
+
+Discipline
+= 紀律
+
+Item storage
+= 物品倉庫
+
+Below bronze
+= 銅牌以下
+
+B
+= B
+
+IC
+= IC
+
+IB
+= IB
+
+IA
+= IA
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold, the bank and casino coins, and the level, experience, HP, MP and stats of the hero and five companions.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。金幣、銀行存款和賭場代幣，以及主角和五名同伴的等級、經驗、HP、MP和能力值。
+
+Game screen: gold, the bank and casino coins, and the level, experience, HP, MP and stats of the hero and five companions
+= 遊戲畫面：金幣、銀行存款和賭場代幣，以及主角和五名同伴的等級、經驗、HP、MP和能力值
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Money, lumber, fodder and feed, stamina, the experience of every tool, and the items in the rucksack, refrigerator, toolbox and shelf.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。金錢、木材、飼料、體力、每種工具的經驗，以及背包、冰箱、工具箱和架子裡的物品。
+
+Game screen: money, lumber, fodder and feed, stamina, the experience of every tool, and the items in the rucksack, refrigerator, toolbox and shelf
+= 遊戲畫面：金錢、木材、飼料、體力、每種工具的經驗，以及背包、冰箱、工具箱和架子裡的物品
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Bits and merit points, the partner's HP, MP, stats, mood, weight and age, and the items in the bag and in storage.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。位元和功績點，夥伴的HP、MP、能力值、心情、體重和年齡，以及背包和倉庫中的物品。
+
+Game screen: bits and merit points, the partner's HP, MP, stats, mood, weight and age, and the items in the bag and in storage
+= 遊戲畫面：位元和功績點，夥伴的HP、MP、能力值、心情、體重和年齡，以及背包和倉庫中的物品
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Bits, and the level, experience, HP, MP, stats and resistances of all eight partners.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。位元，以及八個夥伴的等級、經驗、HP、MP、能力值和抗性。
+
+Game screen: bits, and the level, experience, HP, MP, stats and resistances of all eight partners
+= 遊戲畫面：位元，以及八個夥伴的等級、經驗、HP、MP、能力值和抗性
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Credits and the medal of every licence test.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。點數和每項執照考試的獎牌。
+
+Game screen: credits and the medal of every licence test
+= 遊戲畫面：點數和每項執照考試的獎牌
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, experience, HP and stats of the hero, the companion and the pet.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。盧克，以及主角、同伴和寵物的等級、經驗、HP和能力值。
+
+Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
+= 遊戲畫面：盧克，以及主角、同伴和寵物的等級、經驗、HP和能力值

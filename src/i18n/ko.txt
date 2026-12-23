@@ -22861,9 +22861,6 @@ Syrup Jar
 TKOs
 = TKO
 
-TOSSaveData0.dat. Gald is kept in two places and both are written. Item counts go up to 20.
-= TOSSaveData0.dat. Gald는 두 곳에 보관되며 둘 다 기록됩니다. 아이템 수량은 최대 20까지입니다.
-
 TP
 = TP
 
@@ -66423,11 +66420,11 @@ Gorlek Ore
 Shard slots
 = 파편 칸
 
-DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.
-= %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>의 DATA. 모든 전사의 활력, 힘, 속도, 투척 피해. 먼저 게임을 종료하세요.
+DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, speed and throwing damage of every warrior. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>의 DATA. 모든 전사의 활력, 속도, 투척 피해. 먼저 게임을 종료하세요.
 
-Game screen: vigour, strength, speed and throwing damage of every warrior
-= 게임 화면: 모든 전사의 활력, 힘, 속도, 투척 피해
+Game screen: vigour, speed and throwing damage of every warrior
+= 게임 화면: 모든 전사의 활력, 속도, 투척 피해
 
 Warriors
 = 전사
@@ -66929,3 +66926,528 @@ Game screen: the permanent upgrade ranks, unlocks, bikes and armor, kills, wins 
 
 Game screen: your funds, each agent's level, experience and skill points, and the researcher, scientist, doctor and kill counters
 = 게임 화면: 자금, 각 요원의 레벨, 경험치, 스킬 포인트와 연구원, 과학자, 의사, 처치 카운터
+
+TOSSaveData0.dat, or a GameCube save. Gald is kept in two places and both are written. Item counts go up to 20.
+= TOSSaveData0.dat 또는 게임큐브 세이브. Gald는 두 곳에 보관되며 둘 다 기록됩니다. 아이템 수량은 최대 20까지입니다.
+
+A PlayStation 2 save, each in a folder of its own. Potch, experience, weapon level and stats of every character, their rune levels, and the items in the bag.
+= PlayStation 2 세이브(세이브마다 폴더 하나). 포치, 모든 캐릭터의 경험치, 무기 레벨, 능력치, 문장 레벨, 가방의 아이템 수.
+
+<game id>s400 … (one per save)
+= <game id>s400 … (세이브마다 하나)
+
+Close the emulator first. Every 1,000 experience is one level, up to level 99.
+= 먼저 에뮬레이터를 종료하세요. 경험치 1,000마다 1레벨이며 최대 레벨은 99입니다.
+
+Max level 1
+= 최대 레벨 1
+
+Max level 2
+= 최대 레벨 2
+
+Max level 3
+= 최대 레벨 3
+
+Max level 4
+= 최대 레벨 4
+
+SKL
+= SKL
+
+MAG
+= MAG
+
+EVA
+= EVA
+
+PDF
+= PDF
+
+MDF
+= MDF
+
+LUC
+= LUC
+
+Game screen: potch, experience, weapon level and stats of every character, their rune levels, and the items in the bag
+= 게임 화면: 포치, 모든 캐릭터의 경험치, 무기 레벨, 능력치, 문장 레벨, 가방의 아이템 수
+
+A PlayStation 2 save, each in a folder of its own. Zehn, hunter points, and the level, HP, AP and stats of all eight party members.
+= PlayStation 2 세이브(세이브마다 폴더 하나). 젠, 헌터 포인트, 파티 8명의 레벨, HP, AP, 능력치.
+
+<game id>LV5RG_00 … (one per save)
+= <game id>LV5RG_00 … (세이브마다 하나)
+
+Close the emulator first. The party members after Jaster are numbered in the order the game keeps them. Their level and HP tell you who is who.
+= 먼저 에뮬레이터를 종료하세요. 재스터 다음의 파티원은 게임이 저장하는 순서대로 번호가 매겨져 있습니다. 레벨과 HP로 누구인지 알 수 있습니다.
+
+Zehn
+= 젠
+
+Hunter points
+= 헌터 포인트
+
+Game screen: zehn, hunter points, and the level, HP, AP and stats of all eight party members
+= 게임 화면: 젠, 헌터 포인트, 파티 8명의 레벨, HP, AP, 능력치
+
+Game screen: gald, grade points, the records, all nine characters and every item
+= 게임 화면: 갈드, 그레이드 포인트, 기록, 캐릭터 9명 전원, 모든 아이템
+
+Dragoon level
+= 드래군 레벨
+
+Dragoon experience
+= 드래군 경험치
+
+Additions
+= 애디션
+
+Spare equipment
+= 예비 장비
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold, stardust, the level, HP, MP and SP of all nine characters, their equipment and additions, and the items carried.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 골드, 스타더스트, 캐릭터 9명 전원의 레벨, HP, MP, SP, 장비와 애디션, 소지한 아이템.
+
+Game screen: gold, stardust, the level, HP, MP and SP of all nine characters, their equipment and additions, and the items carried
+= 게임 화면: 골드, 스타더스트, 캐릭터 9명 전원의 레벨, HP, MP, SP, 장비와 애디션, 소지한 아이템
+
+Fishing points
+= 낚시 포인트
+
+Base maximum HP
+= 기본 최대 HP
+
+Base maximum MP
+= 기본 최대 MP
+
+Upper defense
+= 상단 방어
+
+Lower defense
+= 하단 방어
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold, coins, fishing points, the level, HP, MP, stats and equipment of Vahn, Noa and Gala, and the items.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 골드, 코인, 낚시 포인트, 반, 노아, 가라의 레벨, HP, MP, 능력치와 장비, 아이템.
+
+Game screen: gold, coins, fishing points, the level, HP, MP, stats and equipment of Vahn, Noa and Gala, and the items
+= 게임 화면: 골드, 코인, 낚시 포인트, 반, 노아, 가라의 레벨, HP, MP, 능력치와 장비, 아이템
+
+Base power
+= 기본 공격력
+
+Base intelligence
+= 기본 지력
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Zenny, the level, HP, AP, stats, equipment and master of all eight characters, and the items, weapons, armor and accessories.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 제니, 캐릭터 8명의 레벨, HP, AP, 능력치, 장비와 스승, 아이템, 무기, 방어구, 장신구.
+
+Game screen: zenny, the level, HP, AP, stats, equipment and master of all eight characters, and the items, weapons, armor and accessories
+= 게임 화면: 제니, 캐릭터 8명의 레벨, HP, AP, 능력치, 장비와 스승, 아이템, 무기, 방어구, 장신구
+
+Magic endurance
+= 마법 저항
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 실버, 각 캐릭터의 레벨, HP, MP, 능력치, 장비와 소지품, 공용 가방.
+
+Game screen: silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag
+= 게임 화면: 실버, 각 캐릭터의 레벨, HP, MP, 능력치, 장비와 소지품, 공용 가방
+
+Ashley
+= 애슐리
+
+DP
+= DP
+
+Max DP
+= 최대 DP
+
+Phantom
+= 유령
+
+Undead
+= 언데드
+
+Dragon
+= 드래곤
+
+Weapon kills
+= 무기별 처치 수
+
+Affinities
+= 속성
+
+Enemy types
+= 적 종류
+
+Grips and gems
+= 손잡이와 보석
+
+Great swords
+= 대검
+
+Axes and maces
+= 도끼와 메이스
+
+Great axes
+= 대형 도끼
+
+Heavy maces
+= 대형 메이스
+
+Bare hands
+= 맨손
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Ashley's HP, MP and stats, the points and values of every blade, piece of armor and gem against enemy types and affinities, the items, and the kills with each kind of weapon.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 애슐리의 HP, MP와 능력치, 칼날, 방어구, 보석별 포인트와 적 종류 및 속성 수치, 아이템, 무기 종류별 처치 수.
+
+Game screen: Ashley's HP, MP and stats, the points and values of every blade, piece of armor and gem against enemy types and affinities, the items, and the kills with each kind of weapon
+= 게임 화면: 애슐리의 HP, MP와 능력치, 칼날, 방어구, 보석별 포인트와 적 종류 및 속성 수치, 아이템, 무기 종류별 처치 수
+
+Gella
+= 겔라
+
+Sorcery
+= 마력
+
+Response
+= 반응
+
+Personal skill points
+= 개인 스킬 포인트
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gella, and the level, experience, HP, MP and stats of Rudy, Jack and Cecilia.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 겔라와 루디, 잭, 세실리아의 레벨, 경험치, HP, MP, 능력치.
+
+Game screen: gella, and the level, experience, HP, MP and stats of Rudy, Jack and Cecilia
+= 게임 화면: 겔라와 루디, 잭, 세실리아의 레벨, 경험치, HP, MP, 능력치
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gella, the level, experience, HP, stats and equipment of every character, and the items.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 겔라, 각 캐릭터의 레벨, 경험치, HP, 능력치와 장비, 아이템.
+
+Game screen: gella, the level, experience, HP, stats and equipment of every character, and the items
+= 게임 화면: 겔라, 각 캐릭터의 레벨, 경험치, HP, 능력치와 장비, 아이템
+
+Aya
+= 아야
+
+Bonus points
+= 보너스 포인트
+
+Bonus points spent
+= 사용한 보너스 포인트
+
+Parasite energy
+= 패러사이트 에너지
+
+Parasite energies
+= 패러사이트 에너지 목록
+
+Active time
+= 액티브 타임
+
+Item capacity
+= 아이템 용량
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Aya's level, experience, HP and bonus points, her parasite energies, and the items she carries and keeps in storage.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 아야의 레벨, 경험치, HP, 보너스 포인트, 패러사이트 에너지, 소지품과 보관 아이템.
+
+Game screen: Aya's level, experience, HP and bonus points, her parasite energies, and the items she carries and keeps in storage
+= 게임 화면: 아야의 레벨, 경험치, HP, 보너스 포인트, 패러사이트 에너지, 소지품과 보관 아이템
+
+Psychic power
+= 정신력
+
+LP
+= LP
+
+Max LP
+= 최대 LP
+
+WP
+= WP
+
+Max WP
+= 최대 WP
+
+JP
+= JP
+
+Max JP
+= 최대 JP
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your credits, the HP, LP, WP, JP, stats and equipment of every character, and the items in the bag.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 소지금, 모든 캐릭터의 HP, LP, WP, JP, 능력치, 장비와 가방 속 아이템.
+
+Game screen: Your credits, the HP, LP, WP, JP, stats and equipment of every character, and the items in the bag
+= 게임 화면: 소지금, 모든 캐릭터의 HP, LP, WP, JP, 능력치, 장비와 가방 속 아이템
+
+Martial arts
+= 체술
+
+Flame
+= 화염
+
+Tone
+= 음
+
+Armor 3
+= 방어구 3
+
+Armor 4
+= 방어구 4
+
+Art 1
+= 기술 1
+
+Art 2
+= 기술 2
+
+Art 3
+= 기술 3
+
+Art 4
+= 기술 4
+
+Art 5
+= 기술 5
+
+Art 6
+= 기술 6
+
+Art 7
+= 기술 7
+
+Art 8
+= 기술 8
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your chips, the HP, LP, WP, SP, crowns, skill levels, equipment and arts of every character, and all 64 item places.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 칩, 모든 캐릭터의 HP, LP, WP, SP, 크라운, 기능 레벨, 장비, 기술과 아이템 칸 64개.
+
+Game screen: Your chips, the HP, LP, WP, SP, crowns, skill levels, equipment and arts of every character, and all 64 item places
+= 게임 화면: 칩, 모든 캐릭터의 HP, LP, WP, SP, 크라운, 기능 레벨, 장비, 기술과 아이템 칸 64개
+
+Crest 1
+= 문장 1
+
+Crest 2
+= 문장 2
+
+Silver, save 2
+= 은 (세이브 2)
+
+Characters, save 2
+= 캐릭터 (세이브 2)
+
+Stats, save 2
+= 능력치 (세이브 2)
+
+Equipment, save 2
+= 장비 (세이브 2)
+
+Items, save 2
+= 아이템 (세이브 2)
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your silver, the level, experience, HP, MP, stats, equipment and crests of all seven characters, and the count of every item.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 실버, 일곱 캐릭터의 레벨, 경험치, HP, MP, 능력치, 장비와 문장, 각 아이템의 개수.
+
+Game screen: Your silver, the level, experience, HP, MP, stats, equipment and crests of all seven characters, and the count of every item
+= 게임 화면: 실버, 일곱 캐릭터의 레벨, 경험치, HP, MP, 능력치, 장비와 문장, 각 아이템의 개수
+
+Technique
+= 기술
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your money, casino tokens, the level, HP, SP, stats and equipment of the party, and the count of every tarot card and item.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 돈, 카지노 코인, 일행의 레벨, HP, SP, 능력치, 장비와 모든 타로 카드 및 아이템의 개수.
+
+Game screen: Your money, casino tokens, the level, HP, SP, stats and equipment of the party, and the count of every tarot card and item
+= 게임 화면: 돈, 카지노 코인, 일행의 레벨, HP, SP, 능력치, 장비와 모든 타로 카드 및 아이템의 개수
+
+Mega Buster
+= 메가 버스터
+
+Special weapon
+= 특수 무기
+
+Buster parts
+= 버스터 파츠
+
+Rapid
+= 연사
+
+Part
+= 파츠
+
+Buster part 1
+= 버스터 파츠 1
+
+Buster part 2
+= 버스터 파츠 2
+
+Buster part 3
+= 버스터 파츠 3
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Zenny, Mega Man's gear and buster parts, and the upgrade levels of the Mega Buster and every special weapon.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 제니, 록맨의 장비와 버스터 파츠, 메가 버스터와 모든 특수 무기의 강화 레벨.
+
+Game screen: Zenny, Mega Man's gear and buster parts, and the upgrade levels of the Mega Buster and every special weapon
+= 게임 화면: 제니, 록맨의 장비와 버스터 파츠, 메가 버스터와 모든 특수 무기의 강화 레벨
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Money, steps and play time, the level, HP, MP, experience, stats, esper and equipment of the party, and the inventory's items.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 돈, 걸음 수, 플레이 시간, 일행의 레벨, HP, MP, 경험치, 능력치, 마석, 장비와 소지품.
+
+Game screen: Money, steps and play time, the level, HP, MP, experience, stats, esper and equipment of the party, and the inventory's items
+= 게임 화면: 돈, 걸음 수, 플레이 시간, 일행의 레벨, HP, MP, 경험치, 능력치, 마석, 장비와 소지품
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold and silver points, the experience, tech points, HP, MP, stats and equipment of all seven heroes, and the inventory's items.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 골드와 실버 포인트, 일곱 영웅의 경험치, 기술 포인트, HP, MP, 능력치, 장비와 소지품.
+
+Game screen: Gold and silver points, the experience, tech points, HP, MP, stats and equipment of all seven heroes, and the inventory's items
+= 게임 화면: 골드와 실버 포인트, 일곱 영웅의 경험치, 기술 포인트, HP, MP, 능력치, 장비와 소지품
+
+Right shield
+= 오른손 방패
+
+Left shield
+= 왼손 방패
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your gil, the job, level, experience, HP, MP, stats and equipment of the four heroes, and the inventory's items.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 길, 네 영웅의 직업, 레벨, 경험치, HP, MP, 능력치, 장비와 소지품.
+
+Game screen: Your gil, the job, level, experience, HP, MP, stats and equipment of the four heroes, and the inventory's items
+= 게임 화면: 길, 네 영웅의 직업, 레벨, 경험치, HP, MP, 능력치, 장비와 소지품
+
+Level 5
+= 레벨 5
+
+Level 6
+= 레벨 6
+
+Level 7
+= 레벨 7
+
+Level 8
+= 레벨 8
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gil and steps, the class, level, experience, HP, MP, stats and equipment of the four heroes, and the items in the bag.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 길과 걸음 수, 네 영웅의 직업, 레벨, 경험치, HP, MP, 능력치, 장비와 소지품.
+
+Game screen: Gil and steps, the class, level, experience, HP, MP, stats and equipment of the four heroes, and the items in the bag
+= 게임 화면: 길과 걸음 수, 네 영웅의 직업, 레벨, 경험치, HP, MP, 능력치, 장비와 소지품
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gil and steps, the HP, MP, stats, equipment, weapon skills and spells of all nine characters, and the items in the bag.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 길과 걸음 수, 아홉 캐릭터의 HP, MP, 능력치, 장비, 무기 숙련도, 마법과 소지품.
+
+Game screen: Gil and steps, the HP, MP, stats, equipment, weapon skills and spells of all nine characters, and the items in the bag
+= 게임 화면: 길과 걸음 수, 아홉 캐릭터의 HP, MP, 능력치, 장비, 무기 숙련도, 마법과 소지품
+
+Style
+= 멋
+
+Fodder
+= 사료
+
+Chicken feed
+= 닭 모이
+
+Fish food
+= 물고기 먹이
+
+Power Berries eaten
+= 먹은 파워 베리
+
+Tool experience
+= 도구 경험치
+
+Sickle
+= 낫
+
+Hoe
+= 괭이
+
+Ax
+= 도끼
+
+Watering can
+= 물뿌리개
+
+Rucksack tools
+= 배낭 (도구)
+
+Rucksack items
+= 배낭 (아이템)
+
+Refrigerator
+= 냉장고
+
+Toolbox
+= 도구 상자
+
+Shelf
+= 선반
+
+Merit points
+= 공적 포인트
+
+Partners
+= 파트너
+
+Brains
+= 지능
+
+Discipline
+= 훈육
+
+Item storage
+= 아이템 보관소
+
+Below bronze
+= 브론즈 미만
+
+B
+= B
+
+IC
+= IC
+
+IB
+= IB
+
+IA
+= IA
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold, the bank and casino coins, and the level, experience, HP, MP and stats of the hero and five companions.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 골드, 은행의 골드, 카지노 코인과 주인공과 다섯 동료의 레벨, 경험치, HP, MP, 능력치.
+
+Game screen: gold, the bank and casino coins, and the level, experience, HP, MP and stats of the hero and five companions
+= 게임 화면: 골드, 은행의 골드, 카지노 코인과 주인공과 다섯 동료의 레벨, 경험치, HP, MP, 능력치
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Money, lumber, fodder and feed, stamina, the experience of every tool, and the items in the rucksack, refrigerator, toolbox and shelf.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 돈, 목재, 사료와 모이, 체력, 모든 도구의 경험치와 배낭, 냉장고, 도구 상자, 선반의 아이템.
+
+Game screen: money, lumber, fodder and feed, stamina, the experience of every tool, and the items in the rucksack, refrigerator, toolbox and shelf
+= 게임 화면: 돈, 목재, 사료와 모이, 체력, 모든 도구의 경험치와 배낭, 냉장고, 도구 상자, 선반의 아이템
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Bits and merit points, the partner's HP, MP, stats, mood, weight and age, and the items in the bag and in storage.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 비트와 공적 포인트, 파트너의 HP, MP, 능력치, 기분, 체중, 나이와 가방과 보관소의 아이템.
+
+Game screen: bits and merit points, the partner's HP, MP, stats, mood, weight and age, and the items in the bag and in storage
+= 게임 화면: 비트와 공적 포인트, 파트너의 HP, MP, 능력치, 기분, 체중, 나이와 가방과 보관소의 아이템
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Bits, and the level, experience, HP, MP, stats and resistances of all eight partners.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 비트와 여덟 파트너의 레벨, 경험치, HP, MP, 능력치, 내성.
+
+Game screen: bits, and the level, experience, HP, MP, stats and resistances of all eight partners
+= 게임 화면: 비트와 여덟 파트너의 레벨, 경험치, HP, MP, 능력치, 내성
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Credits and the medal of every licence test.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 크레딧과 모든 라이선스 시험의 메달.
+
+Game screen: credits and the medal of every licence test
+= 게임 화면: 크레딧과 모든 라이선스 시험의 메달
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, experience, HP and stats of the hero, the companion and the pet.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 루크와 주인공, 동료, 펫의 레벨, 경험치, HP, 능력치.
+
+Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
+= 게임 화면: 루크와 주인공, 동료, 펫의 레벨, 경험치, HP, 능력치

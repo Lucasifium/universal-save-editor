@@ -562,8 +562,31 @@ pub mod re1;
 pub mod dmc3;
 pub mod re23;
 pub mod xenogears;
+pub mod legend_of_mana_ps1;
+pub mod gt2;
+pub mod digimon_world3;
+pub mod digimon_world;
+pub mod harvest_moon_btn;
+pub mod dragon_warrior7;
+pub mod ff_origins;
+pub mod square_ps1;
+pub mod ff5ps1;
+pub mod mega_man_legends2;
+pub mod persona2_ep;
+pub mod lunar2;
+pub mod saga_frontier2;
+pub mod saga_frontier;
+pub mod parasite_eve;
+pub mod wild_arms;
+pub mod vagrant_story;
+pub mod lunar_sss;
+pub mod bof3;
+pub mod legend_of_legaia;
+pub mod legend_of_dragoon;
 pub mod gow_ps2;
 pub mod dark_cloud;
+pub mod rogue_galaxy;
+pub mod suikoden4;
 pub mod mgs1;
 pub mod re4;
 pub mod thps;
@@ -1257,6 +1280,16 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if suikoden4::looks_like(d) {
+        if let Ok(t) = suikoden4::parse(d) {
+            return Some(t);
+        }
+    }
+    if rogue_galaxy::looks_like(d) {
+        if let Ok(t) = rogue_galaxy::parse(d) {
+            return Some(t);
+        }
+    }
     if dark_cloud::looks_like(d) {
         if let Ok(t) = dark_cloud::parse(d) {
             return Some(t);
@@ -1274,6 +1307,121 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if mgs1::looks_like(d) {
         if let Ok(t) = mgs1::parse(d) {
+            return Some(t);
+        }
+    }
+    if legend_of_dragoon::looks_like(d) {
+        if let Ok(t) = legend_of_dragoon::parse(d) {
+            return Some(t);
+        }
+    }
+    if legend_of_legaia::looks_like(d) {
+        if let Ok(t) = legend_of_legaia::parse(d) {
+            return Some(t);
+        }
+    }
+    if bof3::looks_like(d) {
+        if let Ok(t) = bof3::parse(d) {
+            return Some(t);
+        }
+    }
+    if lunar_sss::looks_like(d) {
+        if let Ok(t) = lunar_sss::parse(d) {
+            return Some(t);
+        }
+    }
+    if vagrant_story::looks_like(d) {
+        if let Ok(t) = vagrant_story::parse(d) {
+            return Some(t);
+        }
+    }
+    if wild_arms::looks_like(d) {
+        if let Ok(t) = wild_arms::parse(d) {
+            return Some(t);
+        }
+    }
+    if parasite_eve::looks_like(d) {
+        if let Ok(t) = parasite_eve::parse(d) {
+            return Some(t);
+        }
+    }
+    if saga_frontier::looks_like(d) {
+        if let Ok(t) = saga_frontier::parse(d) {
+            return Some(t);
+        }
+    }
+    if saga_frontier2::looks_like(d) {
+        if let Ok(t) = saga_frontier2::parse(d) {
+            return Some(t);
+        }
+    }
+    if lunar2::looks_like(d) {
+        if let Ok(t) = lunar2::parse(d) {
+            return Some(t);
+        }
+    }
+    if persona2_ep::looks_like(d) {
+        if let Ok(t) = persona2_ep::parse(d) {
+            return Some(t);
+        }
+    }
+    if mega_man_legends2::looks_like(d) {
+        if let Ok(t) = mega_man_legends2::parse(d) {
+            return Some(t);
+        }
+    }
+    if ff5ps1::looks_like(d) {
+        if let Ok(t) = ff5ps1::parse(d) {
+            return Some(t);
+        }
+    }
+    if square_ps1::is_ct(d) {
+        if let Ok(t) = square_ps1::parse_ct(d) {
+            return Some(t);
+        }
+    }
+    if square_ps1::is_ff6(d) {
+        if let Ok(t) = square_ps1::parse_ff6(d) {
+            return Some(t);
+        }
+    }
+    if ff_origins::is_1(d) {
+        if let Ok(t) = ff_origins::parse_1(d) {
+            return Some(t);
+        }
+    }
+    if ff_origins::is_2(d) {
+        if let Ok(t) = ff_origins::parse_2(d) {
+            return Some(t);
+        }
+    }
+    if dragon_warrior7::looks_like(d) {
+        if let Ok(t) = dragon_warrior7::parse(d) {
+            return Some(t);
+        }
+    }
+    if harvest_moon_btn::looks_like(d) {
+        if let Ok(t) = harvest_moon_btn::parse(d) {
+            return Some(t);
+        }
+    }
+    if digimon_world::looks_like(d) {
+        if let Ok(t) = digimon_world::parse(d) {
+            return Some(t);
+        }
+    }
+    if digimon_world3::looks_like(d) {
+        if let Ok(t) = digimon_world3::parse(d) {
+            return Some(t);
+        }
+    }
+    if gt2::looks_like(d) {
+        if let Ok(t) = gt2::parse(d) {
+            return Some(t);
+        }
+    }
+    if legend_of_mana_ps1::looks_like(d) {
+        if let Ok(t) = legend_of_mana_ps1::parse(d) {
             return Some(t);
         }
     }
