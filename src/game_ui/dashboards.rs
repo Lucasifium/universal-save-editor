@@ -114,6 +114,12 @@ pub(super) fn elder_scrolls(ui: &mut Ui, cx: &mut GameCtx, morrowind: bool) {
     });
 }
 
+/// Starfield: the carried items and the ones that can be added.
+pub(super) fn starfield(ui: &mut Ui, cx: &mut GameCtx) {
+    grouped(ui, cx, tr("Inventory"), "/Items", tr("How many of each item the character carries. Weapons, apparel, books, keys, quest items and items from mods are shown but can't be changed."));
+    grouped(ui, cx, tr("Add items"), "/Add items", tr("Base-game items the character doesn't carry. Set a count and save; the items join the inventory."));
+}
+
 /// Every scalar value of an object, as a grid spread over columns.
 fn object_columns(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, label: impl Fn(&str) -> String) {
     let ks: Vec<String> = keys(cx, base).into_iter().filter(|k| !matches!(cx.get(&join(base, k)), Some(Value::Object(_) | Value::Array(_)))).collect();
