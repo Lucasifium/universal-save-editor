@@ -223,7 +223,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (104)</summary>
+<summary><strong>D</strong> (105)</summary>
 
 | Game | Screen |
 |---|---|
@@ -287,6 +287,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Disciples III: Renaissance | *Army*: gold, stone and mana, and your units' HP and attributes, skill points, runes and other items. |
 | Disciples: Liberation | *Party*: Avyanna's level and skill points, gold, and every unit's level and experience. |
 | Disco Elysium | *Detective*: money, level, experience, skill points to spend, health and morale, the four attributes and all 24 skills, from a `.ntwtf.zip` save. |
+| Disgaea 6 Complete | *Characters*: each character's level, experience, mana, karma and base stats, the HL and the Juice Bar, and the stats of every item. |
 | Disgaea PC | *Characters*: each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana. |
 | Dishonored | *Corvo*: coins. Runes, rewire tools and elixirs aren't editable yet. |
 | Dishonored 2 | *Bonecharms*: Raw Whalebone, runes, and crossbow bolts, pistol bullets, grenades, spring razors and stun mines up to what the player can carry, from `checkpoint.dat`. |
@@ -375,7 +376,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>F</strong> (58)</summary>
+<summary><strong>F</strong> (59)</summary>
 
 | Game | Screen |
 |---|---|
@@ -435,6 +436,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Freedom Force | *Heroes*: each hero's experience, character points and power levels. |
 | Freelancer | *Pilot*: credits, level, ships destroyed and missions. *Standing*: how each of 47 factions sees you, from -0.91 to 0.91, grouped into navies and police, companies, guilds and outlaws. From `<save name>.fl`, encoded or plain text. |
 | Freeman: Guerrilla Warfare | *Commander*: credits, renown, level, experience, attributes, skills, weapon points, and the level, experience, health and morale of every soldier. |
+| Frostpunk 2 | *City*: heatstamps, food, coal, oil, materials, prefabs, goods and steam cores in the city and in each colony, and the size of every community. |
 | FTL: Faster Than Light | *Run*: scrap, fuel, missiles, drone parts and hull, the reactor and every system's level, the run's difficulty, sector and counters, and each crew member's health, skills and records, from `continue.sav`. *Profile* (listed apart as FTL: Faster Than Light profile): unlock ships and their layouts, and change lifetime statistics and crew records, from `ae_prof.sav`. |
 | Fury Unleashed | *Hero*: hero level, skill points, the main skill levels, and your totals. |
 
@@ -632,7 +634,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>L</strong> (49)</summary>
+<summary><strong>L</strong> (50)</summary>
 
 | Game | Screen |
 |---|---|
@@ -673,6 +675,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Lionheart: Legacy of the Crusader | *Character*: experience, skill points, the seven attributes and the skills of all five branches, within the limits the character file states |
 | Little Big Adventure 2 | *Twinsen*: kashes, zlitos, health, magic, clovers and clover boxes |
 | Little Big Workshop | *Factory*: money and development points. |
+| Little Kitty, Big City | *Kitty*: shinies, stamina, the map and the fast travel portals. |
 | Lollipop Chainsaw RePOP | *Player*: zombie medals, platinum medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode. |
 | Loopmancer | *Xiang Zixu*: cash, cores, element bottles, and the upgrade levels of weapons, guns, skill chips and gadgets. |
 | Lords of the Fallen (2023) | *Player*: vigor, the six attributes (the level follows), items, Deralium and other upgrade materials, weapon levels, and what is in storage, from `Save<nn>.sav`. |
@@ -689,7 +692,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>M</strong> (81)</summary>
+<summary><strong>M</strong> (82)</summary>
 
 | Game | Screen |
 |---|---|
@@ -769,6 +772,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mount & Blade: With Fire & Sword | *Character*: gold, experience, unspent attribute, skill and weapon points, the four attributes, the six weapon proficiencies and the 24 skills of your character, and the same for the heroes in your party. *Troops* and *Prisoners*: the count and wounded of each stack in your party. *Inventory*: how many of each item you carry, by name (new items are plain and go into free slots you can see). From `sg0<n>.sav`. |
 | Mr. Prepper | *Bunker*: the day, the workbench level, and the count of every item in the backpack and the boxes by name, money included. |
 | Mutant Year Zero: Road to Eden | *Squad*: scrap, weapon parts and medpacks, the Ark's artifact points, population and levels, the squad level, and each squad member's level, health, sanity and mutation points. |
+| My Friendly Neighborhood | *Player*: health, loaded ammo, maps, the items you carry, cheat tapes and unlocks. |
 | My Garage | *Player*: money, your needs and the clock. |
 | My Hero One's Justice | *Heroes*: cash, from `systemdata.sav`. |
 | My Hero One's Justice 2 | *Heroes*: hero coins, from `systemdata*.sav`. |
@@ -778,12 +782,13 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>N</strong> (31)</summary>
+<summary><strong>N</strong> (32)</summary>
 
 | Game | Screen |
 |---|---|
 | Naninovel games | *Story*: the story's numbers, flags and text variables with a filter, and what the game's own parts keep. *Shared file (`GlobalSave`)*: unlocked pictures and endings one by one or all at once. |
 | Napoleon: Total War | *Nation*: every nation's treasury, the men and experience of your units, and your research points. |
+| Narita Boy | *Abilities*: health, every ability and the keys you carry in all three slots. |
 | NBA 2K Playgrounds 2 | *Player*: Baller Bucks, Golden Bucks and experience. |
 | Necesse | *Player*: a character's health and mana and the amount of every stack in the main inventory, from a world's player file. |
 | Necromunda: Hired Gun | *Hired Gun*: credits, level, experience and each faction's reputation experience. |
@@ -848,7 +853,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>P</strong> (57)</summary>
+<summary><strong>P</strong> (58)</summary>
 
 | Game | Screen |
 |---|---|
@@ -893,6 +898,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Police Force 2 | *Profile*: score, shift and approval for each of the four profiles. |
 | Police Simulator: Patrol Officers | *Career*: play time, shifts, encounters and each district's experience and duty stars, from `Career_0.sav`. |
 | Postal 2 | *Player*: health, armor, money, food and other items, and ammo. Apocalypse Weekend and Paradise Lost saves open too |
+| POSTAL 4: No Regerts | *The Dude*: health, armor, ammo, money and items. |
 | POSTAL Redux | *Postal Dude*: health, armor and the ammo of every weapon. |
 | Potion Craft: Alchemist Simulator | *Alchemist*: gold, popularity, karma, experience and the inventory (ingredients and potions), from `.pcsave`. |
 | PowerWash Simulator | *Career*: career money. Stars earned and jobs started are shown. |
@@ -1142,7 +1148,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (141)</summary>
+<summary><strong>T</strong> (142)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1281,6 +1287,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Tropico 4 | *Island*: the treasury and the Swiss bank account. |
 | Tropico 5 | *Dynasty*: the Swiss bank account of your dynasty, from the `.dyn.sav` file next to a save. The treasury, population and year are shown. |
 | True Crime: New York City | *Player*: money, with the money earned so far shown |
+| Tunche | *Camp*: shards, charges and food, and every hero's coins, experience, health, mana and potions. |
 | TUNIC | *Fox*: money, flasks, berries, bombs, keys and offerings, weapons and tools, upgrade levels and hero relics, every card and the slots for them, golden trophies and the pages of the manual. |
 | Twine games (SugarCube) | *Story*: the numbers, flags, texts and lists of the moment you saved, with a filter. Opens saves exported to disk from the game's own menu. |
 | Two Point Campus | *Campus*: money, loans, salaries, and the energy and happiness of everyone on campus. *Career* (`career.csav`): Kudosh. |

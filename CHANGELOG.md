@@ -17,6 +17,13 @@
 - Euro Truck Simulator: the odometer and fuel are shown when you pull a trailer too.
 - German Truck Simulator: money, reputation points, the truck's odometer and fuel, garages and visited cities.
 - Ultima I, II, III, IV and VIII, Albion, Might and Magic I, II and IX, Eye of the Beholder, Wolfenstein 3D with Spear of Destiny, Master of Orion (1993), Darklands, Nox, Robin Hood: The Legend of Sherwood and The Elder Scrolls: Arena: new screens.
+- Narita Boy: new screen for health, abilities and keys.
+- Tunche: new screen for shards, charges and every hero's coins and experience.
+- Frostpunk 2: new screen for the stockpiles of the city and the colonies.
+- Little Kitty, Big City: new screen for shinies, stamina, the map and fast travel portals.
+- My Friendly Neighborhood: new screen for health, ammo, maps, items and unlocks.
+- POSTAL 4: No Regerts: new screen for health, armor, ammo, money and items.
+- Disgaea 6 Complete: new screen for HL, the Juice Bar, characters and items.
 - Star Wars Jedi: Fallen Order and Survivor: tick skills, abilities and cosmetics, or unlock them all. Survivor saves open their game screen again, with perks too.
 - Death Stranding 2: saves without a version number inside open on their screen.
 - Dying Light: money, weapon condition, items in the backpack and the stash, ammo, and experience.

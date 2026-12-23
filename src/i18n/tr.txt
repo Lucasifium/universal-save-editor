@@ -63046,3 +63046,273 @@ Tower
 
 Defensive
 = Savunma
+
+save.<n> from %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item. Close the game first.
+= %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete içindeki save.<n>. HL, meyve suyu barında depolananlar, her karakterin seviyesi, deneyimi, manası, karması ve temel nitelikleri ile her eşyanın nitelikleri. Önce oyunu kapat.
+
+Game screen: HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item
+= Oyun ekranı: HL, meyve suyu barında depolananlar, her karakterin seviyesi, deneyimi, manası, karması ve temel nitelikleri ile her eşyanın nitelikleri
+
+HL
+= HL
+
+Juice Bar
+= Meyve suyu barı
+
+Throw
+= Fırlatma
+
+HP extract
+= HP özü
+
+SP extract
+= SP özü
+
+ATK extract
+= ATK özü
+
+DEF extract
+= DEF özü
+
+INT extract
+= INT özü
+
+RES extract
+= RES özü
+
+HIT extract
+= HIT özü
+
+SPD extract
+= SPD özü
+
+ManualSave_<n>.sav, AutoSave_<n>.sav or QuickSave.sav from %LOCALAPPDATA%\Postal4\Saved\SaveGames. Health, armor, ammo, money and items. Close the game first.
+= %LOCALAPPDATA%\Postal4\Saved\SaveGames içindeki ManualSave_<n>.sav, AutoSave_<n>.sav or QuickSave.sav. Sağlık, zırh, cephane, para ve eşyalar. Önce oyunu kapat.
+
+Game screen: health, armor, ammo, money and items
+= Oyun ekranı: sağlık, zırh, cephane, para ve eşyalar
+
+intData.txt, stringData.txt or permData.txt from %USERPROFILE%\AppData\LocalLow\John Szymanski\My Friendly Neighborhood. Health, loaded ammo and maps (intData), the items you carry (stringData), cheat tapes and unlocks (permData). Close the game first.
+= %USERPROFILE%\AppData\LocalLow\John Szymanski\My Friendly Neighborhood içindeki intData.txt, stringData.txt or permData.txt. Sağlık, yüklü cephane ve haritalar (intData), taşıdığın eşyalar (stringData), hile kasetleri ve açılanlar (permData). Önce oyunu kapat.
+
+Game screen: health, loaded ammo and maps (intData), the items you carry (stringData), cheat tapes and unlocks (permData)
+= Oyun ekranı: sağlık, yüklü cephane ve haritalar (intData), taşıdığın eşyalar (stringData), hile kasetleri ve açılanlar (permData)
+
+SaveFile_<n>.es3 from %USERPROFILE%\AppData\LocalLow\Double Dagger Studio\Little Kitty, Big City. Shinies, stamina, the map and the fast travel portals. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Double Dagger Studio\Little Kitty, Big City içindeki SaveFile_<n>.es3. Parlak şeyler, dayanıklılık, harita ve hızlı seyahat portalları. Önce oyunu kapat.
+
+Game screen: shinies, stamina, the map and the fast travel portals
+= Oyun ekranı: parlak şeyler, dayanıklılık, harita ve hızlı seyahat portalları
+
+Kitty
+= Kedicik
+
+Shinies
+= Parlak şeyler
+
+Has the map
+= Haritası var
+
+Portal 1
+= Portal 1
+
+Portal 2
+= Portal 2
+
+Portal 3
+= Portal 3
+
+Portal 4
+= Portal 4
+
+Portal 5
+= Portal 5
+
+Portal 6
+= Portal 6
+
+Portal 7
+= Portal 7
+
+Portal 8
+= Portal 8
+
+Portal 9
+= Portal 9
+
+Loaded ammo
+= Yüklü cephane
+
+Loaded shotgun ammo
+= Yüklü pompalı cephanesi
+
+Cheat tapes
+= Hile kasetleri
+
+Studio map
+= Stüdyo haritası
+
+Exterior map
+= Dış alan haritası
+
+Basement map
+= Bodrum haritası
+
+Mega wrench
+= Mega anahtar
+
+Chipmunk voices
+= Sincap sesleri
+
+Recording mode
+= Kayıt modu
+
+Speedrun mode
+= Speedrun modu
+
+The Dude
+= Dude
+
+Ammo and items
+= Cephane ve eşyalar
+
+*.sav from %LOCALAPPDATA%\11bitstudios\Frostpunk2\Steam\Saved\SaveGames. Heatstamps, food, coal, oil, materials, prefabs, goods and steam cores in the city and in each colony, and the size of every community. Close the game first.
+= %LOCALAPPDATA%\11bitstudios\Frostpunk2\Steam\Saved\SaveGames içindeki *.sav. Şehirdeki ve her kolonideki ısı pulları, yiyecek, kömür, petrol, malzeme, prefabrik, mal ve buhar çekirdekleri ile her topluluğun büyüklüğü. Önce oyunu kapat.
+
+Game screen: heatstamps, food, coal, oil, materials, prefabs, goods and steam cores in the city and in each colony, and the size of every community
+= Oyun ekranı: şehirdeki ve her kolonideki ısı pulları, yiyecek, kömür, petrol, malzeme, prefabrik, mal ve buhar çekirdekleri ile her topluluğun büyüklüğü
+
+Heatstamps
+= Isı pulları
+
+City stockpile
+= Şehir stoku
+
+People in each community
+= Her topluluktaki kişi sayısı
+
+Colony stockpiles
+= Koloni stokları
+
+Prefabs
+= Prefabrikler
+
+Steam cores
+= Buhar çekirdekleri
+
+Tunche_savefile.tnch from %USERPROFILE%\AppData\LocalLow\Leap Game Studios\Tunche\Tunche_SaveSlot_<n>. Shards, charges and food, and every hero's coins, experience, health, mana and potions, once for the camp and once for the run. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Leap Game Studios\Tunche\Tunche_SaveSlot_<n> içindeki Tunche_savefile.tnch. Parçalar, yükler ve yiyecek ile her kahramanın paraları, deneyimi, sağlığı, manası ve iksirleri, bir kez kamp ve bir kez sefer için. Önce oyunu kapat.
+
+Game screen: shards, charges and food, and every hero's coins, experience, health, mana and potions, once for the camp and once for the run
+= Oyun ekranı: parçalar, yükler ve yiyecek ile her kahramanın paraları, deneyimi, sağlığı, manası ve iksirleri, bir kez kamp ve bir kez sefer için
+
+SaveGame.nb from %USERPROFILE%\AppData\LocalLow\StudioKoba\Narita Boy. Health, every ability and the keys you carry in all three slots. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\StudioKoba\Narita Boy içindeki SaveGame.nb. Üç yuvanın hepsinde sağlık, tüm yetenekler ve taşıdığın anahtarlar. Önce oyunu kapat.
+
+Game screen: health, every ability and the keys you carry in all three slots
+= Oyun ekranı: üç yuvanın hepsinde sağlık, tüm yetenekler ve taşıdığın anahtarlar
+
+Heroes at camp
+= Kamptaki kahramanlar
+
+Heroes in the run
+= Seferdeki kahramanlar
+
+Shoulder bash
+= Omuz darbesi
+
+Down stab
+= Aşağı saplama
+
+Dash stab
+= Atılarak saplama
+
+Floppyboard
+= Floppyboard
+
+Yellow aura
+= Sarı aura
+
+Blue aura
+= Mavi aura
+
+Red aura
+= Kırmızı aura
+
+Yellow wildfire
+= Sarı yaban ateşi
+
+Blue wildfire
+= Mavi yaban ateşi
+
+Red wildfire
+= Kırmızı yaban ateşi
+
+Quantic Meditator
+= Kuantum meditasyoncusu
+
+Baba
+= Baba
+
+Shape-shifting
+= Şekil değiştirme
+
+Capital
+= Başkent
+
+King's palace
+= Kralın sarayı
+
+Worm bar
+= Solucan barı
+
+Servohorse
+= Servoat
+
+Lighthouse man
+= Fenerci
+
+Onsen guru
+= Onsen gurusu
+
+Onsen ancients
+= Onsen büyükleri
+
+Onsen taiko
+= Onsen davulu
+
+Capital balcony
+= Başkent balkonu
+
+Fishkoi
+= Fishkoi
+
+Train stop
+= Tren durağı
+
+Main hall
+= Ana salon
+
+Studio
+= Stüdyo
+
+Bar
+= Bar
+
+Abilities (slot 1)
+= Yetenekler (yuva 1)
+
+Keys (slot 1)
+= Anahtarlar (yuva 1)
+
+Abilities (slot 2)
+= Yetenekler (yuva 2)
+
+Keys (slot 2)
+= Anahtarlar (yuva 2)
+
+Abilities (slot 3)
+= Yetenekler (yuva 3)
+
+Keys (slot 3)
+= Anahtarlar (yuva 3)

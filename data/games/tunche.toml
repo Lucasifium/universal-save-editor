@@ -1,0 +1,37 @@
+name = "Tunche"
+tab = "Camp"
+accent = [230, 120, 60]
+kind = ".NET BinaryFormatter (TuncheSaveData)"
+markers = ["/campState/currencyProgress/shardAmount"]
+subtitle = '''Tunche_savefile.tnch from %USERPROFILE%\AppData\LocalLow\Leap Game Studios\Tunche\Tunche_SaveSlot_<n>. Shards, charges and food, and every hero's coins, experience, health, mana and potions, once for the camp and once for the run. Close the game first.'''
+tiles = [["Shards", "/campState/currencyProgress/shardAmount"], ["Charges", "/campState/currencyProgress/chargesAmount"]]
+
+[[sections]]
+title = "Camp"
+rows = [
+    ["Shards", "/campState/currencyProgress/shardAmount"],
+    ["Charges", "/campState/currencyProgress/chargesAmount"],
+    ["Food", "/campState/currencyProgress/foodAmount"],
+]
+
+[[sections]]
+title = "Run"
+rows = [
+    ["Shards", "/runState/currencyProgress/shardAmount"],
+    ["Charges", "/runState/currencyProgress/chargesAmount"],
+    ["Food", "/runState/currencyProgress/foodAmount"],
+]
+
+[[tables]]
+title = "Heroes at camp"
+path = "/campState/charactersData"
+cols = [["Coins", "/Coin"], ["Experience", "/Experience"], ["Health", "/currentHp"], ["Mana", "/currentMana"], ["Potions", "/currentPotions"]]
+only = ["!5", "!99"]
+names = [["0", "Rumi"], ["1", "Qaru"], ["2", "Nayra"], ["3", "Pancho"], ["4", "Hat Kid"]]
+
+[[tables]]
+title = "Heroes in the run"
+path = "/runState/charactersData"
+cols = [["Coins", "/Coin"], ["Experience", "/Experience"], ["Health", "/currentHp"], ["Mana", "/currentMana"], ["Potions", "/currentPotions"]]
+only = ["!5", "!99"]
+names = [["0", "Rumi"], ["1", "Qaru"], ["2", "Nayra"], ["3", "Pancho"], ["4", "Hat Kid"]]

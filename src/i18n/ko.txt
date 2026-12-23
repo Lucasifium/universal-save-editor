@@ -64244,3 +64244,273 @@ Tower
 
 Defensive
 = 방어
+
+save.<n> from %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item. Close the game first.
+= %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete의 save.<n>. HL, 주스 바에 저장된 양, 모든 캐릭터의 레벨, 경험치, 마나, 카르마, 기본 능력치와 모든 아이템의 능력치. 먼저 게임을 종료하세요.
+
+Game screen: HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item
+= 게임 화면: HL, 주스 바에 저장된 양, 모든 캐릭터의 레벨, 경험치, 마나, 카르마, 기본 능력치와 모든 아이템의 능력치
+
+HL
+= HL
+
+Juice Bar
+= 주스 바
+
+Throw
+= 던지기
+
+HP extract
+= HP 추출물
+
+SP extract
+= SP 추출물
+
+ATK extract
+= ATK 추출물
+
+DEF extract
+= DEF 추출물
+
+INT extract
+= INT 추출물
+
+RES extract
+= RES 추출물
+
+HIT extract
+= HIT 추출물
+
+SPD extract
+= SPD 추출물
+
+ManualSave_<n>.sav, AutoSave_<n>.sav or QuickSave.sav from %LOCALAPPDATA%\Postal4\Saved\SaveGames. Health, armor, ammo, money and items. Close the game first.
+= %LOCALAPPDATA%\Postal4\Saved\SaveGames의 ManualSave_<n>.sav, AutoSave_<n>.sav or QuickSave.sav. 체력, 방어구, 탄약, 돈, 아이템. 먼저 게임을 종료하세요.
+
+Game screen: health, armor, ammo, money and items
+= 게임 화면: 체력, 방어구, 탄약, 돈, 아이템
+
+intData.txt, stringData.txt or permData.txt from %USERPROFILE%\AppData\LocalLow\John Szymanski\My Friendly Neighborhood. Health, loaded ammo and maps (intData), the items you carry (stringData), cheat tapes and unlocks (permData). Close the game first.
+= %USERPROFILE%\AppData\LocalLow\John Szymanski\My Friendly Neighborhood의 intData.txt, stringData.txt or permData.txt. 체력, 장전된 탄약, 지도(intData), 소지한 아이템(stringData), 치트 테이프와 잠금 해제(permData). 먼저 게임을 종료하세요.
+
+Game screen: health, loaded ammo and maps (intData), the items you carry (stringData), cheat tapes and unlocks (permData)
+= 게임 화면: 체력, 장전된 탄약, 지도(intData), 소지한 아이템(stringData), 치트 테이프와 잠금 해제(permData)
+
+SaveFile_<n>.es3 from %USERPROFILE%\AppData\LocalLow\Double Dagger Studio\Little Kitty, Big City. Shinies, stamina, the map and the fast travel portals. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Double Dagger Studio\Little Kitty, Big City의 SaveFile_<n>.es3. 반짝이, 스태미나, 지도, 빠른 이동 포털. 먼저 게임을 종료하세요.
+
+Game screen: shinies, stamina, the map and the fast travel portals
+= 게임 화면: 반짝이, 스태미나, 지도, 빠른 이동 포털
+
+Kitty
+= 고양이
+
+Shinies
+= 반짝이
+
+Has the map
+= 지도 보유
+
+Portal 1
+= 포털 1
+
+Portal 2
+= 포털 2
+
+Portal 3
+= 포털 3
+
+Portal 4
+= 포털 4
+
+Portal 5
+= 포털 5
+
+Portal 6
+= 포털 6
+
+Portal 7
+= 포털 7
+
+Portal 8
+= 포털 8
+
+Portal 9
+= 포털 9
+
+Loaded ammo
+= 장전된 탄약
+
+Loaded shotgun ammo
+= 장전된 산탄
+
+Cheat tapes
+= 치트 테이프
+
+Studio map
+= 스튜디오 지도
+
+Exterior map
+= 외부 지도
+
+Basement map
+= 지하 지도
+
+Mega wrench
+= 메가 렌치
+
+Chipmunk voices
+= 다람쥐 목소리
+
+Recording mode
+= 녹화 모드
+
+Speedrun mode
+= 스피드런 모드
+
+The Dude
+= 듀드
+
+Ammo and items
+= 탄약과 아이템
+
+*.sav from %LOCALAPPDATA%\11bitstudios\Frostpunk2\Steam\Saved\SaveGames. Heatstamps, food, coal, oil, materials, prefabs, goods and steam cores in the city and in each colony, and the size of every community. Close the game first.
+= %LOCALAPPDATA%\11bitstudios\Frostpunk2\Steam\Saved\SaveGames의 *.sav. 도시와 각 식민지의 열기 우표, 식량, 석탄, 석유, 자재, 조립 부품, 물자, 증기 코어와 각 공동체의 규모. 먼저 게임을 종료하세요.
+
+Game screen: heatstamps, food, coal, oil, materials, prefabs, goods and steam cores in the city and in each colony, and the size of every community
+= 게임 화면: 도시와 각 식민지의 열기 우표, 식량, 석탄, 석유, 자재, 조립 부품, 물자, 증기 코어와 각 공동체의 규모
+
+Heatstamps
+= 열기 우표
+
+City stockpile
+= 도시 비축량
+
+People in each community
+= 공동체별 인원
+
+Colony stockpiles
+= 식민지 비축량
+
+Prefabs
+= 조립 부품
+
+Steam cores
+= 증기 코어
+
+Tunche_savefile.tnch from %USERPROFILE%\AppData\LocalLow\Leap Game Studios\Tunche\Tunche_SaveSlot_<n>. Shards, charges and food, and every hero's coins, experience, health, mana and potions, once for the camp and once for the run. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Leap Game Studios\Tunche\Tunche_SaveSlot_<n>의 Tunche_savefile.tnch. 파편, 충전, 음식과 각 영웅의 코인, 경험치, 체력, 마나, 물약(캠프용과 진행 중인 모험용이 따로 있음). 먼저 게임을 종료하세요.
+
+Game screen: shards, charges and food, and every hero's coins, experience, health, mana and potions, once for the camp and once for the run
+= 게임 화면: 파편, 충전, 음식과 각 영웅의 코인, 경험치, 체력, 마나, 물약(캠프용과 진행 중인 모험용이 따로 있음)
+
+SaveGame.nb from %USERPROFILE%\AppData\LocalLow\StudioKoba\Narita Boy. Health, every ability and the keys you carry in all three slots. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\StudioKoba\Narita Boy의 SaveGame.nb. 세 슬롯의 체력, 모든 능력, 소지한 열쇠. 먼저 게임을 종료하세요.
+
+Game screen: health, every ability and the keys you carry in all three slots
+= 게임 화면: 세 슬롯의 체력, 모든 능력, 소지한 열쇠
+
+Heroes at camp
+= 캠프의 영웅
+
+Heroes in the run
+= 모험 중인 영웅
+
+Shoulder bash
+= 어깨치기
+
+Down stab
+= 아래 찌르기
+
+Dash stab
+= 돌진 찌르기
+
+Floppyboard
+= 플로피보드
+
+Yellow aura
+= 노란 오라
+
+Blue aura
+= 파란 오라
+
+Red aura
+= 빨간 오라
+
+Yellow wildfire
+= 노란 와일드파이어
+
+Blue wildfire
+= 파란 와일드파이어
+
+Red wildfire
+= 빨간 와일드파이어
+
+Quantic Meditator
+= 양자 명상가
+
+Baba
+= 바바
+
+Shape-shifting
+= 변신
+
+Capital
+= 수도
+
+King's palace
+= 왕의 궁전
+
+Worm bar
+= 벌레 술집
+
+Servohorse
+= 서보호스
+
+Lighthouse man
+= 등대지기
+
+Onsen guru
+= 온천의 구루
+
+Onsen ancients
+= 온천의 장로들
+
+Onsen taiko
+= 온천의 북
+
+Capital balcony
+= 수도의 발코니
+
+Fishkoi
+= 피시코이
+
+Train stop
+= 기차 정류장
+
+Main hall
+= 중앙 홀
+
+Studio
+= 스튜디오
+
+Bar
+= 술집
+
+Abilities (slot 1)
+= 능력 (슬롯 1)
+
+Keys (slot 1)
+= 열쇠 (슬롯 1)
+
+Abilities (slot 2)
+= 능력 (슬롯 2)
+
+Keys (slot 2)
+= 열쇠 (슬롯 2)
+
+Abilities (slot 3)
+= 능력 (슬롯 3)
+
+Keys (slot 3)
+= 열쇠 (슬롯 3)
