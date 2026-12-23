@@ -8,7 +8,7 @@ A free save editor and save manager for 1480+ PC games, with no ads or tracking.
 [![Licence: GPL-3.0](https://img.shields.io/badge/licence-GPL--3.0-blue)](LICENSE)
 [![Try it in the browser](https://img.shields.io/badge/try_it-in_your_browser-ffc247)](https://universalsaveeditor.com/app/)
 
-<img src="assets/screenshot.png" width="760" alt="The editor with a save open: named values in groups, with number fields, text fields and switches">
+<img src="assets/screenshot.png" width="760" alt="The editor with a save open: named values in groups, with fields you can type in and buttons to raise or lower them">
 
 ## Download
 
