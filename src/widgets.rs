@@ -560,7 +560,9 @@ pub fn real_cap(opts: &EditOpts, ptr: &str) -> Option<(Value, Value)> {
 /// inside its field ("999,999,999"). Screens that lay out columns of fields measure it.
 pub fn cap_shown(tree: Option<&crate::tree::TreeDoc>, ptr: &str) -> Option<(Value, String)> {
     let (lo, hi) = tree.and_then(|t| t.range(ptr)).filter(|(lo, hi)| !crate::number_input::is_type_range(lo, hi))?;
-    if !hi.as_f64().is_some_and(|h| h > 1.0 && h < 1e8) || crate::number_input::is_bit_width(&lo, &hi) {
+    // A hundred million and up only keeps a number inside its type; the game has no such limit.
+    let game_limit = hi.as_f64().is_some_and(|h| h > 1.0 && h < 1e8 && h != f64::from(i16::MAX));
+    if !game_limit || crate::number_input::is_bit_width(&lo, &hi) {
         return None;
     }
     let text = match &hi {

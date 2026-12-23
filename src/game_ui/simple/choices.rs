@@ -1,6 +1,8 @@
 //! Difficulty and mode values that are chosen from a few named levels: a screen shows a button
 //! per level instead of a bare number.
 
+use crate::i18n::tr;
+
 pub struct Choice {
     /// The game screen (`Spec::name`) it belongs to.
     pub spec: &'static str,
@@ -107,8 +109,30 @@ pub const NAME_LOOKUPS: &[(&str, &str, &[(&str, &str, &str)])] = &[(
     ],
 )];
 
+/// `ron_gas_barricadedsuspects_core` is the gas station in the Barricaded Suspects mode.
+fn ready_or_not_mission(id: &str) -> Option<String> {
+    let (place, mode) = id.strip_prefix("ron_")?.trim_end_matches("_core").rsplit_once('_')?;
+    let place = match place {
+        "datacenter" => "Data Center".to_string(),
+        "gas" => "Gas Station".to_string(),
+        other => crate::names::humanize(other),
+    };
+    let mode = match mode {
+        "barricadedsuspects" => tr("Barricaded Suspects"),
+        "activeshooter" => tr("Active Shooter"),
+        "bombthreat" => tr("Bomb Threat"),
+        "hostagerescue" => tr("Hostage Rescue"),
+        "raid" => tr("Raid"),
+        _ => return None,
+    };
+    Some(format!("{place}: {mode}"))
+}
+
 /// The name another list gives to `id` for this table, if any.
 pub fn lookup_name(root: &serde_json::Value, spec: &str, table: &str, id: &str) -> Option<String> {
+    if spec == "Ready or Not" {
+        return ready_or_not_mission(id);
+    }
     let (_, _, lists) = NAME_LOOKUPS.iter().find(|(s, t, _)| *s == spec && *t == table)?;
     for (list, id_ptr, name_ptr) in *lists {
         let list = super::resolve(root, list);

@@ -146,9 +146,9 @@ fn potions(ui: &mut Ui, cx: &mut GameCtx) {
             ui.horizontal(|ui| {
                 ui.allocate_ui_with_layout(egui::vec2(130.0, 22.0), egui::Layout::left_to_right(egui::Align::Center), |ui| {
                     ui.set_width(130.0);
-                    ui.label(trf("Slot {0}", &[&(n + 1)]));
+                    ui.label(trf("Inventory slot {0}", &[&(n + 1)]));
                 });
-                if let Some(new) = pick(ui, &format!("sts_potion{n}"), &list, &(if id == EMPTY_POTION.0 { tr("Empty slot").to_string() } else { name_of(&list, id) }), 200.0, &trf("Slot {0}", &[&(n + 1)])) {
+                if let Some(new) = pick(ui, &format!("sts_potion{n}"), &list, &(if id == EMPTY_POTION.0 { tr("Empty slot").to_string() } else { name_of(&list, id) }), 200.0, &trf("Inventory slot {0}", &[&(n + 1)])) {
                     let mut all = held.clone();
                     all.resize(all.len().max(n + 1), json!(EMPTY_POTION.0));
                     all[n] = json!(new);

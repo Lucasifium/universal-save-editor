@@ -38,3 +38,4 @@ cols = [
     ["Secret areas", "/SecretAreas"],
     ["Finished", "/bFinished"],
 ]
+names = [["#", "Level {0}"]]
