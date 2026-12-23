@@ -1,0 +1,54 @@
+name = "Knights of the Temple: Infernal Crusade"
+tab = "Paul"
+accent = [170, 60, 50]
+kind = "Knights of the Temple save"
+markers = ["/Health", "/Divine powers"]
+subtitle = '''LEVEL <NN>.xrg (one file per level) from Sbz1\Save in the game's folder. Health, mana, the weapon of each kind, arrows, armour, divine powers, combos and special attacks. Close the game first.'''
+
+tiles = [
+    ["Health", "/Health"],
+]
+
+[[sections]]
+title = "Paul"
+rows = [
+    ["Level", "/Level"],
+    ["Health", "/Health"],
+    ["Mana", "/Mana"],
+    ["Armour", "/Armour"],
+]
+
+[[sections]]
+title = "Weapons"
+rows = [
+    ["Weapon in hand", "/In hand"],
+    ["Sword", "/Sword"],
+    ["Axe", "/Axe"],
+    ["Mace", "/Mace"],
+    ["Bow", "/Bow"],
+    ["Arrows", "/Arrows"],
+]
+
+[[sections]]
+title = "Divine powers"
+rows = [
+    ["Healing", "/Divine powers/Healing"],
+    ["Aura", "/Divine powers/Aura"],
+    ["Shockwave", "/Divine powers/Shockwave"],
+    ["Holy bolts", "/Divine powers/Bolts"],
+]
+
+[[sections]]
+title = "Attacks"
+rows = [
+    ["Combo 1", "/Attacks/Combo 1"],
+    ["Combo 2", "/Attacks/Combo 2"],
+    ["Combo 3", "/Attacks/Combo 3"],
+    ["Combo 4", "/Attacks/Combo 4"],
+    ["Combo 5", "/Attacks/Combo 5"],
+    ["Combo 6", "/Attacks/Combo 6"],
+    ["Special attack 1", "/Attacks/Special attack 1"],
+    ["Special attack 2", "/Attacks/Special attack 2"],
+    ["Special attack 3", "/Attacks/Special attack 3"],
+    ["Special attack 4", "/Attacks/Special attack 4"],
+]

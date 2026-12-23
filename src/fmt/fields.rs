@@ -210,7 +210,7 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
         // A single bit shown as a tick (see `Builder::tick`).
         _ if l.range.is_none() && l.names.is_none() && matches!(l.bits, Some((_, 1, 0))) => u64::from(v.as_bool().ok_or("tick or untick it")?),
         Kind::F32 => {
-            let f = v.as_f64().filter(|f| f.is_finite()).ok_or("expected a number")?;
+            let f = v.as_f64().filter(|&f| (f as f32).is_finite()).ok_or("expected a number")?;
             if let Some((lo, hi)) = l.range {
                 if f < lo as f64 || f > hi as f64 {
                     return Err(format!("must be between {lo} and {hi}"));

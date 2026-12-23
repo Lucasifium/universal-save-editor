@@ -1,0 +1,69 @@
+name = "Way of the Samurai 4"
+tab = "Samurai"
+accent = [190, 60, 60]
+kind = "Way of the Samurai 4 save"
+markers = ["/Samurai/Money", "/Samurai/Samurai points"]
+subtitle = '''S4-DATA_<NN> (one file per slot) from Documents\My Games\Ghostlight Ltd\Way of the Samurai 4. Money, samurai points, health and vitality, items, and every weapon's attack, durability and quality. Close the game first.'''
+tiles = [
+    ["Money", "/Samurai/Money"],
+    ["Samurai points", "/Samurai/Samurai points"],
+]
+
+[[sections]]
+title = "Samurai"
+rows = [
+    ["Money", "/Samurai/Money"],
+    ["Money box", "/Samurai/Money box"],
+    ["Samurai points", "/Samurai/Samurai points"],
+    ["Health", "/Samurai/Health"],
+    ["Vitality", "/Samurai/Vitality"],
+]
+
+[[lists]]
+title = "Items carried"
+path = "/Items/Carried"
+shape = "map"
+
+[[lists]]
+title = "Item cabinet"
+path = "/Items/Cabinet"
+shape = "map"
+
+[[tables]]
+title = "Weapons carried"
+path = "/Weapons/Carried"
+name = []
+cols = [
+    ["Attack", "/Attack"],
+    ["Durability", "/Durability"],
+    ["Top durability", "/Top durability"],
+    ["Quality", "/Quality"],
+    ["Top quality", "/Top quality"],
+    ["Kills", "/Kills"],
+]
+
+[[tables]]
+title = "Weapon bag"
+path = "/Weapons/Bag"
+name = []
+cols = [
+    ["Attack", "/Attack"],
+    ["Durability", "/Durability"],
+    ["Top durability", "/Top durability"],
+    ["Quality", "/Quality"],
+    ["Top quality", "/Top quality"],
+    ["Kills", "/Kills"],
+]
+
+[[tables]]
+title = "Weapon cabinet"
+path = "/Weapons/Cabinet"
+name = []
+cols = [
+    ["Attack", "/Attack"],
+    ["Durability", "/Durability"],
+    ["Top durability", "/Top durability"],
+    ["Quality", "/Quality"],
+    ["Top quality", "/Top quality"],
+    ["Kills", "/Kills"],
+]

@@ -1,0 +1,46 @@
+name = "Breath of Fire IV"
+tab = "Party"
+accent = [200, 120, 50]
+kind = "Breath of Fire IV save"
+markers = ["/Party/Zenny"]
+subtitle = '''BOF4-<NN>.DAT (one file per slot) from the game's folder. Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag. Close the game first.'''
+tiles = [
+    ["Zenny", "/Party/Zenny"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["AP", "/AP"],
+    ["Max AP", "/Max AP"],
+    ["Power", "/Power"],
+    ["Defense", "/Defense"],
+    ["Agility", "/Agility"],
+    ["Wisdom", "/Wisdom"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Bag/Items"
+shape = "map"
+
+[[lists]]
+title = "Weapons"
+path = "/Bag/Weapons"
+shape = "map"
+
+[[lists]]
+title = "Armor"
+path = "/Bag/Armor"
+shape = "map"
+
+[[lists]]
+title = "Accessories"
+path = "/Bag/Accessories"
+shape = "map"
