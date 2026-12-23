@@ -11661,8 +11661,8 @@ SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 coppe
 gameN.sav is a list of 1,000 values, one per line (stored as base64 text); the screen names the lines worked out by the Luna Nights save editor. Abilities and keys are owned when the value equals their line number (80 to 84, 90 to 94) and 0 when not.
 = gameN.sav est une liste de 1 000 valeurs, une par ligne (stockées en texte base64) ; l'écran nomme les lignes identifiées par l'éditeur de sauvegardes de Luna Nights. Les capacités et clés sont possédées quand la valeur égale leur numéro de ligne (80 à 84, 90 à 94) et 0 sinon.
 
-r_profile<id>.json in the QuickSave folder. Stardust is the meta currency; the unlocked items live in r_items.json, which the game encrypts (not opened). Mastery and records are in the r_stats file.
-= r_profile<id>.json dans le dossier QuickSave. La poussière d'étoile est la monnaie méta ; les objets débloqués sont dans r_items.json, que le jeu chiffre (non ouvert). La maîtrise et les records sont dans le fichier r_stats.
+r_profile<id>.json in the QuickSave folder: Stardust, reveries and preferences. Mastery and records are in the r_stats file.
+= r_profile<id>.json dans le dossier QuickSave : poussière d'étoile, rêveries et préférences. La maîtrise et les records sont dans le fichier r_stats.
 
 r_stats<id>.json in the QuickSave folder: mastery and the record of every traveler.
 = r_stats<id>.json dans le dossier QuickSave : la maîtrise et le record de chaque voyageur.
@@ -13593,9 +13593,6 @@ Coins, player 2
 Cold
 = Froid
 
-Collectible counters (gold bricks, chips, tokens) count entries in the save, not their state, so they are in the Tree. Save slot files come with a BackupCopy file; edit both.
-= Les compteurs d'objets de collection (briques d'or, jetons, tokens) comptent les entrées de la sauvegarde, pas leur état ; ils se trouvent donc dans l'Arbre. Les fichiers d'emplacement sont accompagnés d'un fichier BackupCopy ; modifiez les deux.
-
 Collectibles
 = Objets de collection
 
@@ -13691,9 +13688,6 @@ Cop XP
 
 Coppers
 = Cuivres
-
-Copy the first value to every wallet field
-= Copier la première valeur dans tous les champs du portefeuille
 
 Core Eject
 = Core Eject
@@ -17465,8 +17459,8 @@ Profile.dat next to CaveStory+.exe: up to three save slots. Equipment, items and
 Profile.dat of the freeware release: one save.
 = Profile.dat de la version gratuite : une sauvegarde.
 
-Profit Factor
-= Facteur de profit
+Base Profit Factor
+= Profit Factor de base
 
 Profit quota
 = Quota de profit
@@ -19105,9 +19099,6 @@ Studs
 Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
 = Studs dans LEGO Star Wars (2005), The Complete Saga, Batman et Indiana Jones .
 
-Studs now: {1}. The game keeps the wallet in {0} places; the buttons write all of them.
-= Studs actuels : {1}. Le jeu conserve la bourse à {0} endroits ; les boutons les écrivent tous.
-
 Stuns
 = Étourdissements
 
@@ -20060,9 +20051,6 @@ Wall:
 Wallet
 = Portefeuille
 
-Wallet fields
-= Champs du portefeuille
-
 Wanderers beaten
 = Vagabonds vaincus
 
@@ -20372,8 +20360,8 @@ count
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt (items.txt contient les objets de la boutique). L'argent est en marks. Les besoins vont de 0 (bien) à 100 (évanouissement) ; mieux vaut garder la faim, la soif et le reste bas.
 
-drgs.dat. Plain JSON; close the game before editing.
-= drgs.dat. JSON brut ; fermez le jeu avant de modifier.
+The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one. Close the game first.
+= Le jeu garde quatre fichiers tournants par emplacement (drg_save_slot<n>_0 à _3) : modifiez le plus récent. Fermez d'abord le jeu.
 
 e.g. Smithing
 = p. ex. Smithing
@@ -35913,17 +35901,14 @@ Game screen: souls, coins, keys, health potions, the horsemen's powers, and the 
 Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you
 = Écran de jeu : argent à dépenser, compte offshore, niveau, rang et points d'infamie, points de compétence, points d'atout non dépensés et pièces Continental. Le chiffrement XOR de la sauvegarde, les sommes de contrôle de blocs et le hachage final sont gérés pour vous
 
-Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file. The unlocked items are in an encrypted file that is not opened
-= Écran de jeu : poussière d'étoile, poussière d'étoile dépensée, rêveries terminées, voyageur et difficulté préférés depuis le fichier de profil, et niveau de maîtrise, points de maîtrise et record de chaque voyageur depuis le fichier de stats. Les objets débloqués sont dans un fichier chiffré qui n'est pas ouvert
+Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file
+= Écran de jeu : poussière d'étoile, poussière d'étoile dépensée, rêveries terminées, voyageur et difficulté préférés depuis le fichier de profil, et niveau de maîtrise, points de maîtrise et record de chaque voyageur depuis le fichier de stats
 
 Game screen: stats, gold, EXP, items, phone and equipment (by name), and the route record (kills per area, Genocide and Pacifist flags, boss outcomes); every line of the file can be edited.
 = Écran de jeu : stats, or, EXP, objets, téléphone et équipement (par nom), et historique de la route (victimes par zone, indicateurs Genocide et Pacifist, issues des boss) ; chaque ligne du fichier peut être modifiée.
 
 Game screen: strawberries, deaths and other totals, chapters unlocked, the assist options, and each chapter's cassette, completion, full clear and heart for the A, B and C sides
 = Écran de jeu : fraises, morts et autres totaux, chapitres débloqués, options d'assistance, et cassette, complétion, full clear et cœur de chaque chapitre pour les faces A, B et C
-
-Game screen: studs (every wallet field written together) and play time; the encryption is handled for you and everything else is in the Tree.
-= Écran de jeu : studs (chaque champ de portefeuille écrit ensemble) et temps de jeu ; le chiffrement est géré pour vous et tout le reste est dans l'Arbre.
 
 Game screen: supplies, flowers, Ghost Flowers, bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides with a Max crafting materials button, and technique points to spend; the legend earned on Tsushima and Iki Island is shown
 = Écran de jeu : provisions, fleurs, Ghost Flowers, bambou, bois d'if, bois de cire, fer, acier, or, lin, cuir, soie et peaux de prédateurs avec un bouton Matériaux d'artisanat au maximum, et points de technique à dépenser ; la légende gagnée à Tsushima et sur l'île d'Iki est affichée
@@ -48526,9 +48511,6 @@ Mastery points: {0}
 {0}:{1} played
 = {0}:{1} de jeu
 
-{0} in this save
-= {0} dans cette sauvegarde
-
 1 item
 = 1 objet
 
@@ -52381,6 +52363,44 @@ Dealer
 Office name
 = Nom du bureau
 
+# Starfield
+A Starfield .sfs save: credits, digipicks and the carried resources, ammo, aid, food and other items. Resources, ammo, aid and food can be added.
+= Une sauvegarde .sfs de Starfield : crédits, digipicks et les ressources, munitions, soins, nourriture et autres objets transportés. Il est possible d'ajouter des ressources, des munitions, des soins et de la nourriture.
+
+How many of each item the character carries. Weapons, apparel, books, keys, quest items and items from mods are shown but can't be changed.
+= Combien d'exemplaires de chaque objet le personnage transporte. Les armes, les tenues, les livres, les clés, les objets de quête et ceux des mods sont affichés mais ne peuvent pas être modifiés.
+
+Digipicks
+= Digipicks
+
+Game screen: credits, digipicks and the count of every carried resource, ammo, aid, food and junk item by name. Resources, ammo, aid and food can be added
+= Écran du jeu : crédits, digipicks et la quantité de chaque ressource, munition, soin, nourriture et bric-à-brac transporté, par nom. Il est possible d'ajouter des ressources, des munitions, des soins et de la nourriture
+
+# Monster Hunter Stories 3
+Monsties
+= Monsties
+
+Growth items
+= Objets de croissance
+
+Bronze Points
+= Points de bronze
+
+Silver Points
+= Points d'argent
+
+Gold Points
+= Points d'or
+
+data001Slot.bin from Steam\\userdata\\<account>\\2852190\\remote\\win64_save (opened with your Steam account and encrypted again on save). The rider's experience, trade points, items, and every Monstie's experience and friendship. Close the game first.
+= data001Slot.bin dans Steam\\userdata\\<account>\\2852190\\remote\\win64_save (ouvert avec votre compte Steam et chiffré à nouveau à l'enregistrement). L'expérience du rider, les points d'échange, les objets, ainsi que l'expérience et l'amitié de chaque Monstie. Fermez d'abord le jeu.
+
+Raises every material to 999, the most the game stores. Recipes, trade goods and story items are left alone.
+= Met tous les matériaux à 999, le maximum enregistré par le jeu. Les recettes, les marchandises et les objets d'histoire ne changent pas.
+
+Game screen: the rider's experience, Bronze, Silver and Gold Points, battle items, materials and trade goods by name, and every Monstie's experience and friendship
+= Écran du jeu : expérience du rider, points de bronze, d'argent et d'or, objets de combat, matériaux et marchandises par nom, ainsi que l'expérience et l'amitié de chaque Monstie
+
 Days played
 = Jours joués
 
@@ -55145,3 +55165,81 @@ FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade poin
 
 Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
 = Écran de jeu : santé, points d'amélioration, munitions chargées et quantité de chaque objet porté ou rangé dans le coffre
+
+MEOW Coupons
+= Coupons MEOW
+
+Island box
+= Boîte de l'île
+
+Dressers
+= Commodes
+
+Secret storage
+= Réserve secrète
+
+garden.dat, or garden_plus.dat after the Welcome amiibo update. Each resident's Bells, medals and items, turnip prices and the villagers.
+= garden.dat, ou garden_plus.dat après la mise à jour Welcome amiibo. Clochettes, médailles et objets de chaque résident, prix des navets et villageois.
+
+Close the game first. Wrapped presents and event items are shown but not changed.
+= Ferme d'abord le jeu. Les cadeaux emballés et les objets d'événement sont affichés, mais pas modifiés.
+
+Game screen: each resident's Bells, medals, MEOW Coupons, pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers
+= Écran du jeu : clochettes, médailles, coupons MEOW, poches, boîte de l'île, commodes et réserve secrète de chaque résident, prix des navets, fruit local et villageois
+
+Poké Coupons
+= Poké Coupons
+
+Heart gauge
+= Jauge du cœur
+
+Scents
+= Parfums
+
+Battle CDs
+= CD de combat
+
+Shadow move
+= Capacité obscure
+
+IVs
+= IV
+
+EVs
+= EV
+
+Move 1
+= Capacité 1
+
+Move 2
+= Capacité 2
+
+Move 3
+= Capacité 3
+
+Move 4
+= Capacité 4
+
+{0}: this pocket has room for {1} different items
+= {0} : cette poche peut contenir {1} objets différents
+
+{0}: all EVs together can be at most 510
+= {0} : le total des EV ne peut pas dépasser 510
+
+A .gci file from Dolphin or a memory card. Money, the bag and every Pokémon in the party and the PC, from the newest save in the file.
+= Un fichier .gci de Dolphin ou d'une carte mémoire. L'argent, le sac et tous les Pokémon de l'équipe et du PC, tirés de la sauvegarde la plus récente du fichier.
+
+A .gci file from Dolphin or a memory card. Money, the bag, Battle CDs and every Pokémon in the party and the PC, from the newest save in the file.
+= Un fichier .gci de Dolphin ou d'une carte mémoire. L'argent, le sac, les CD de combat et tous les Pokémon de l'équipe et du PC, tirés de la sauvegarde la plus récente du fichier.
+
+Game screen: money, Poké Coupons, the bag, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge
+= Écran du jeu : argent, Poké Coupons, sac et tous les Pokémon de l'équipe et du PC : niveau, capacités, objet tenu, amitié, IV, EV et jauge du cœur des Pokémon obscurs
+
+Pokémon
+= Pokémon
+
+WayneTech Chips
+= Puces WayneTech
+
+Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
+= Écran du jeu : studs, puces WayneTech et temps de jeu ; le chiffrement est géré pour vous et tout le reste est dans l'Arbre.

@@ -22,7 +22,8 @@ const ABILITIES: [(&str, &str); 6] = [
 ];
 
 pub fn is_pathfinder(root: &Value) -> bool {
-    root.pointer("/party/m_EntityData").is_some() && root.pointer("/player/Money").is_some()
+    // Rogue Trader is built on the same engine and keeps an unused Money too.
+    root.pointer("/party/m_EntityData").is_some() && root.pointer("/player/Money").is_some() && root.pointer("/player/ProfitFactor").is_none()
 }
 
 thread_local! {
