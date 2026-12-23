@@ -4023,6 +4023,135 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Zaznacz coś i zapisz; od tej pory Lunais to ma. Na liście jest tylko to, czego jeszcze nie masz, a zaklęcie lub pierścień wymaga najpierw swojej kuli. Przedmioty i ekwipunek zaczynają od jednej sztuki. Karty dostępu i przedmioty fabularne pominięto.
 
+# src/game_ui/Dying Light
+
+Agility, Power and Survivor go up to 24–25 (Legend higher). The game may work a level out again from the experience, so raise both.
+= Zwinność, Moc i Ocalały sięgają 24–25 (Legenda wyżej). Gra może ponownie obliczyć poziom z doświadczenia, więc podnieś oba.
+
+Skill tree levels (every copy the save keeps is changed together). The game may work a level out again from the experience in that tree.
+= Poziomy drzewek umiejętności (wszystkie kopie w zapisie zmieniają się razem). Gra może ponownie obliczyć poziom z doświadczenia w tym drzewku.
+
+Stash ammo
+= Amunicja w schowku
+
+Stash weapons
+= Broń w schowku
+
+# src/game_ui/Star Wars Jedi
+
+Adds every outfit, paint and part to choose from. What Cal is wearing stays the same.
+= Dodaje do wyboru wszystkie stroje, malowania i części. To, co Cal ma na sobie, się nie zmienia.
+
+BD-1
+= BD-1
+
+BD-1 colors
+= Kolory BD-1
+
+Blaster
+= Blaster
+
+Close the game first. Skill points are what the skill tree spends.
+= Najpierw zamknij grę. Punkty umiejętności wydaje się w drzewku umiejętności.
+
+Everything is unlocked already.
+= Wszystko jest już odblokowane.
+
+Facial hair
+= Zarost
+
+Game screen (shared with Fallen Order): skill points, skills, abilities and perks, stims, health and Force upgrades, outfits, hair, lightsaber, blaster and BD-1 parts, paints and materials
+= Ekran gry (wspólny z Fallen Order): punkty umiejętności, umiejętności, zdolności i atuty, stimy, ulepszenia zdrowia i Mocy, stroje, fryzury, części miecza świetlnego, blastera i BD-1, malowania i materiały
+
+Game screen: skill points, skills and abilities, stims, health and Force upgrades, lightsaber parts, ponchos, outfits and paints, secrets and map progress, deaths
+= Ekran gry: punkty umiejętności, umiejętności i zdolności, stimy, ulepszenia zdrowia i Mocy, części miecza świetlnego, poncza, stroje i malowania, sekrety i postęp mapy, zgony
+
+Jackets
+= Kurtki
+
+Lightsaber emitters
+= Emitery miecza świetlnego
+
+Lightsaber metals
+= Metale miecza świetlnego
+
+Lightsaber sleeves
+= Rękojeści miecza świetlnego
+
+Lightsaber switches
+= Przełączniki miecza świetlnego
+
+Mantis paints
+= Malowania Modliszki
+
+Paints and materials
+= Malowania i materiały
+
+Pants
+= Spodnie
+
+Perk slots found
+= Znalezione miejsca na atuty
+
+Ponchos
+= Poncza
+
+SaveGame00.sav and on, one file for each journey.
+= SaveGame00.sav i kolejne, jeden plik na każdą podróż.
+
+Shirts
+= Koszule
+
+Skill points stay as they are.
+= Punkty umiejętności się nie zmieniają.
+
+Stim canisters found
+= Znalezione pojemniki na stimy
+
+Story abilities
+= Zdolności fabularne
+
+The story hands these out one by one. Getting one early can let you reach places before the game expects you there.
+= Fabuła daje je po kolei. Zdobyta za wcześnie może wpuścić cię w miejsca, zanim gra się ciebie tam spodziewa.
+
+Unlock every cosmetic
+= Odblokuj wszystkie kosmetyki
+
+Unlock every perk
+= Odblokuj wszystkie atuty
+
+Unlock every skill
+= Odblokuj wszystkie umiejętności
+
+# src/game_ui/survival.rs
+
+Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
+= Zmiana pieniędzy, poziomów lub XP zmienia tylko zapis; podsumowanie na liście zapisów odświeży się przy następnym zapisie w grze.
+
+Every perk is learned already.
+= Wszystkie atuty są już opanowane.
+
+Every skill is at 10 already.
+= Wszystkie umiejętności mają już 10.
+
+Gives the ranger shown every perk listed here.
+= Daje pokazanemu Rangerowi każdy wymieniony tu atut.
+
+Learn every perk
+= Naucz wszystkich atutów
+
+Perks the ranger already has stay ticked. A perk the game ties to a skill works best once that skill is high enough.
+= Atuty, które Ranger już ma, pozostają zaznaczone. Atut powiązany z umiejętnością działa najlepiej, gdy jest ona dość wysoka.
+
+Ranger HQ
+= Kwatera Rangerów
+
+Sets every skill of the ranger shown to 10.
+= Ustawia każdą umiejętność pokazanego Rangera na 10.
+
+Things the party doesn't carry. Set how many to put in the inventory when you save.
+= Rzeczy, których drużyna nie ma. Ustaw, ile trafi do ekwipunku przy zapisie.
+
 # src/game_ui/kotor.rs
 
 Game screen: the player and party members (attributes, skills, feats, Force powers, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
@@ -14326,9 +14455,6 @@ Agent
 Agility
 = Zwinność
 
-Agility, Power and Survivor go up to 24–25 (Legend higher). Inventory and money aren't decoded yet; use Value search for those.
-= Zwinność, Siła i Ocalały sięgają 24–25 (Legenda wyżej). Ekwipunek i pieniądze nie są jeszcze zdekodowane; użyj do nich wyszukiwania wartości.
-
 Air Dash
 = Zryw w powietrzu
 
@@ -17820,9 +17946,6 @@ Items and currencies
 Item names come from the game's data; an item the editor doesn't know yet shows as Item and its number. 999 is the most the editor lets you set.
 = Nazwy przedmiotów pochodzą z danych gry; przedmiot, którego edytor jeszcze nie zna, jest pokazany jako Przedmiot i jego numer. 999 to maksimum, jakie edytor pozwala ustawić.
 
-Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
-= Przedmioty są pokazane według nazwy szablonu. Zmiana pieniędzy, poziomów lub PD aktualizuje tylko zapis; podsumowanie na liście zapisów zaktualizuje się przy następnym zapisie gry.
-
 Items by their game resource name. Stack sizes (arrows, potions) and charges (wands) can be changed; items without either show –. Items can't be added here.
 = Przedmioty według nazwy zasobu gry. Rozmiary stosów (strzały, mikstury) i ładunki (różdżki) można zmieniać; przedmioty bez żadnego z nich pokazują –. Nie można tu dodawać przedmiotów.
 
@@ -18999,9 +19122,6 @@ Only the entries this save has are shown. Opening a stag station only unlocks th
 Only the host's save counts in a multiplayer game.
 = W grze wieloosobowej liczy się tylko zapis hosta.
 
-Only the skills a ranger has put points in are saved. A skill the editor has no name for shows its number.
-= Zapisywane są tylko umiejętności, w które strażnik włożył punkty. Umiejętność, której nazwy edytor nie zna, pokazuje swój numer.
-
 Only useful if you own the DLC
 = Przydatne tylko jeśli posiadasz DLC
 
@@ -19979,9 +20099,6 @@ SaveData-<n>_Character_<slot>.sav. Ergo held is what you can spend; the level is
 
 SaveData.bin: eight Mania Mode and three Encore Mode slots. Emeralds are a bit field (127 = all seven).
 = SaveData.bin: osiem slotów Mania Mode i trzy Encore Mode. Szmaragdy to pole bitowe (127 = wszystkie siedem).
-
-SaveGame00.sav / SaveGameNN.sav. The zlib-packed actor records are opened and packed again on save.
-= SaveGame00.sav / SaveGameNN.sav. Rekordy aktorów spakowane zlib są otwierane i pakowane ponownie przy zapisie.
 
 SaveGameData0.sav (the SAVE header and zlib packing are handled). pg, difficulty, each party member's level, experience, HP, MP and special ability points, and the item counts.
 = SaveGameData0.sav (nagłówek SAVE i pakowanie zlib są obsługiwane). pg, poziom trudności, poziom, doświadczenie, HP, MP i punkty umiejętności specjalnej każdego członka drużyny oraz liczby przedmiotów.
@@ -36925,9 +37042,6 @@ Game screen (original 2017 release): Cole; the tagged profile has no checksum an
 Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (lower only), the weapon-element stacks you own with a Max crafting materials button, and each progressed officer's skill points; both AES blocks and their seeds are handled
 = Ekran gry (oryginał i Ultimate): Klejnoty, Kryształy, Punkty Wzrostu, Kule Umiejętności (tylko zmniejszanie), posiadane stosy żywiołów broni z przyciskiem Maksymalna liczba materiałów do wytwarzania oraz punkty umiejętności każdego awansowanego oficera; oba bloki AES i ich ziarna są obsługiwane
 
-Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save
-= Ekran gry (wspólny z Fallen Order): punkty umiejętności (niewydane i łącznie), stimy, ulepszenia zdrowia i Mocy, sekrety i postęp mapy, zgony. Rekordy aktorów spakowane zlibem są rozpakowywane i pakowane ponownie przy zapisie
-
 Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save
 = Ekran gry (tryb fabularny, PC): gotówka, honor, rdzenie zdrowia, wytrzymałości i Dead Eye oraz XP, waga, zapisane zdrowie, fundusze obozu, amunicja w sakwie, materiały zużywalne, zioła i prowiant (także sztabki złota), PD więzi, brud i głód koni, zużycie, rdza, sadza i brud każdej broni palnej, 17 statystyk i zegar; wyświetlane są listy gończe. Brakujące zapasy można dodać do sakwy (eksperymentalne). Rangi wyzwań dla dziewięciu wyzwań fabularnych oraz zaznaczenia kompendium: zbadane, odkryte i posiadane. Odszyfrowane, z ponownie zapisanymi wszystkimi sumami kontrolnymi i szyfrowane przy zapisie
 
@@ -37590,9 +37704,6 @@ Game screen: shark level, play time and story progress. The save's extra data af
 
 Game screen: silver, health, stamina, mana, hunger, thirst, sleep and the burnt (reduced maximum) vitals of the character. The gzip-compressed XML is unpacked and packed again
 = Ekran gry: srebro, zdrowie, wytrzymałość, mana, głód, pragnienie, sen i wypalone (zmniejszone maksimum) wskaźniki życiowe postaci. XML skompresowany gzip jest rozpakowywany i pakowany ponownie
-
-Game screen: skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save
-= Ekran gry: punkty umiejętności (niewydane i łączne), stimy, ulepszenia zdrowia i Mocy, sekrety i postęp na mapie, śmierci. Rekordy aktorów spakowane zlib są otwierane i pakowane ponownie przy zapisie
 
 Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids
 = Ekran gry: punkty umiejętności, doświadczenie, poziom i ilości w ekwipunku każdej postaci, zapas zasobów do wytwarzania i magazyn kryjówki. Przedmioty są nazywane według ich identyfikatorów z gry
@@ -38841,9 +38952,6 @@ Close the game first. Life counts quarters: 4 is one cell (the game's most is 15
 
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = Najpierw zamknij grę. Pieniądze są przechowywane podzielone przez 10; limit gry to 99 990. Osiągnięcia nie są pokazywane.
-
-Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
-= Najpierw zamknij grę. Punkty umiejętności to to, co wydaje drzewko umiejętności. Odblokowane zdolności są przechowywane jako tekst zmieniający długość, więc nie są ruszane.
 
 Close the game first. The Chaos Emerald number is a bit field: Green 1, Yellow 2, Purple 4, Pink 8, Grey 16, Blue 32, Red 64 (127 = all). Play times and the extras are not shown.
 = Najpierw zamknij grę. Liczba Szmaragdów Chaosu to pole bitowe: zielony 1, żółty 2, fioletowy 4, różowy 8, szary 16, niebieski 32, czerwony 64 (127 = wszystkie). Czasy gry i dodatki nie są pokazywane.
@@ -50969,9 +51077,6 @@ SAVEGAME.sav: the player and the party members. Credits, party XP, influence, co
 Shepard, resources and the squad from player.sav. Paragon and Renegade live in state.sav (pick it from the archive's entries).
 = Shepard, zasoby i oddział z player.sav. Paragon i Renegat są w state.sav (wybierz go spośród pozycji archiwum).
 
-Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level from the points earned in that tree.
-= Poziomy drzewka umiejętności (wszystkie kopie w zapisie są zmieniane razem). Gra może przeliczyć poziom z punktów zdobytych w tym drzewku.
-
 The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
 = Ustawienia gry i jej cywilizacje. Każdą cywilizację można przekazać człowiekowi lub SI i można zmienić, czyja jest tura (jak w grze hot seat i Play Your Damn Turn). Złoto, wiara i mapa są w spakowanej części zapisu, która nie jest rozpracowana.
 
@@ -62311,3 +62416,273 @@ Tower
 
 Defensive
 = Defensywa
+
+save.<n> from %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item. Close the game first.
+= save.<n> z %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, zapasy baru z sokami, poziom, doświadczenie, mana, karma i podstawowe statystyki każdej postaci oraz statystyki każdego przedmiotu. Najpierw zamknij grę.
+
+Game screen: HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item
+= Ekran gry: HL, zapasy baru z sokami, poziom, doświadczenie, mana, karma i podstawowe statystyki każdej postaci oraz statystyki każdego przedmiotu
+
+HL
+= HL
+
+Juice Bar
+= Bar z sokami
+
+Throw
+= Rzut
+
+HP extract
+= Ekstrakt HP
+
+SP extract
+= Ekstrakt SP
+
+ATK extract
+= Ekstrakt ATK
+
+DEF extract
+= Ekstrakt DEF
+
+INT extract
+= Ekstrakt INT
+
+RES extract
+= Ekstrakt RES
+
+HIT extract
+= Ekstrakt HIT
+
+SPD extract
+= Ekstrakt SPD
+
+ManualSave_<n>.sav, AutoSave_<n>.sav or QuickSave.sav from %LOCALAPPDATA%\Postal4\Saved\SaveGames. Health, armor, ammo, money and items. Close the game first.
+= ManualSave_<n>.sav, AutoSave_<n>.sav or QuickSave.sav z %LOCALAPPDATA%\Postal4\Saved\SaveGames. Zdrowie, pancerz, amunicja, pieniądze i przedmioty. Najpierw zamknij grę.
+
+Game screen: health, armor, ammo, money and items
+= Ekran gry: zdrowie, pancerz, amunicja, pieniądze i przedmioty
+
+intData.txt, stringData.txt or permData.txt from %USERPROFILE%\AppData\LocalLow\John Szymanski\My Friendly Neighborhood. Health, loaded ammo and maps (intData), the items you carry (stringData), cheat tapes and unlocks (permData). Close the game first.
+= intData.txt, stringData.txt or permData.txt z %USERPROFILE%\AppData\LocalLow\John Szymanski\My Friendly Neighborhood. Zdrowie, załadowana amunicja i mapy (intData), noszone przedmioty (stringData), taśmy z kodami i odblokowania (permData). Najpierw zamknij grę.
+
+Game screen: health, loaded ammo and maps (intData), the items you carry (stringData), cheat tapes and unlocks (permData)
+= Ekran gry: zdrowie, załadowana amunicja i mapy (intData), noszone przedmioty (stringData), taśmy z kodami i odblokowania (permData)
+
+SaveFile_<n>.es3 from %USERPROFILE%\AppData\LocalLow\Double Dagger Studio\Little Kitty, Big City. Shinies, stamina, the map and the fast travel portals. Close the game first.
+= SaveFile_<n>.es3 z %USERPROFILE%\AppData\LocalLow\Double Dagger Studio\Little Kitty, Big City. Błyskotki, wytrzymałość, mapa i portale szybkiej podróży. Najpierw zamknij grę.
+
+Game screen: shinies, stamina, the map and the fast travel portals
+= Ekran gry: błyskotki, wytrzymałość, mapa i portale szybkiej podróży
+
+Kitty
+= Kotka
+
+Shinies
+= Błyskotki
+
+Has the map
+= Ma mapę
+
+Portal 1
+= Portal 1
+
+Portal 2
+= Portal 2
+
+Portal 3
+= Portal 3
+
+Portal 4
+= Portal 4
+
+Portal 5
+= Portal 5
+
+Portal 6
+= Portal 6
+
+Portal 7
+= Portal 7
+
+Portal 8
+= Portal 8
+
+Portal 9
+= Portal 9
+
+Loaded ammo
+= Załadowana amunicja
+
+Loaded shotgun ammo
+= Załadowana amunicja do strzelby
+
+Cheat tapes
+= Taśmy z kodami
+
+Studio map
+= Mapa studia
+
+Exterior map
+= Mapa okolicy
+
+Basement map
+= Mapa piwnicy
+
+Mega wrench
+= Megaklucz
+
+Chipmunk voices
+= Głosy wiewiórek
+
+Recording mode
+= Tryb nagrywania
+
+Speedrun mode
+= Tryb speedrun
+
+The Dude
+= Koleś
+
+Ammo and items
+= Amunicja i przedmioty
+
+*.sav from %LOCALAPPDATA%\11bitstudios\Frostpunk2\Steam\Saved\SaveGames. Heatstamps, food, coal, oil, materials, prefabs, goods and steam cores in the city and in each colony, and the size of every community. Close the game first.
+= *.sav z %LOCALAPPDATA%\11bitstudios\Frostpunk2\Steam\Saved\SaveGames. Bony cieplne, żywność, węgiel, ropa, materiały, prefabrykaty, towary i rdzenie parowe w mieście i w każdej kolonii oraz wielkość każdej społeczności. Najpierw zamknij grę.
+
+Game screen: heatstamps, food, coal, oil, materials, prefabs, goods and steam cores in the city and in each colony, and the size of every community
+= Ekran gry: bony cieplne, żywność, węgiel, ropa, materiały, prefabrykaty, towary i rdzenie parowe w mieście i w każdej kolonii oraz wielkość każdej społeczności
+
+Heatstamps
+= Bony cieplne
+
+City stockpile
+= Zapasy miasta
+
+People in each community
+= Ludzie w każdej społeczności
+
+Colony stockpiles
+= Zapasy kolonii
+
+Prefabs
+= Prefabrykaty
+
+Steam cores
+= Rdzenie parowe
+
+Tunche_savefile.tnch from %USERPROFILE%\AppData\LocalLow\Leap Game Studios\Tunche\Tunche_SaveSlot_<n>. Shards, charges and food, and every hero's coins, experience, health, mana and potions, once for the camp and once for the run. Close the game first.
+= Tunche_savefile.tnch z %USERPROFILE%\AppData\LocalLow\Leap Game Studios\Tunche\Tunche_SaveSlot_<n>. Odłamki, ładunki i jedzenie oraz monety, doświadczenie, zdrowie, mana i mikstury każdego bohatera, osobno dla obozu i dla wyprawy. Najpierw zamknij grę.
+
+Game screen: shards, charges and food, and every hero's coins, experience, health, mana and potions, once for the camp and once for the run
+= Ekran gry: odłamki, ładunki i jedzenie oraz monety, doświadczenie, zdrowie, mana i mikstury każdego bohatera, osobno dla obozu i dla wyprawy
+
+SaveGame.nb from %USERPROFILE%\AppData\LocalLow\StudioKoba\Narita Boy. Health, every ability and the keys you carry in all three slots. Close the game first.
+= SaveGame.nb z %USERPROFILE%\AppData\LocalLow\StudioKoba\Narita Boy. Zdrowie, wszystkie umiejętności i noszone klucze we wszystkich trzech miejscach zapisu. Najpierw zamknij grę.
+
+Game screen: health, every ability and the keys you carry in all three slots
+= Ekran gry: zdrowie, wszystkie umiejętności i noszone klucze we wszystkich trzech miejscach zapisu
+
+Heroes at camp
+= Bohaterowie w obozie
+
+Heroes in the run
+= Bohaterowie na wyprawie
+
+Shoulder bash
+= Uderzenie barkiem
+
+Down stab
+= Pchnięcie w dół
+
+Dash stab
+= Pchnięcie z doskoku
+
+Floppyboard
+= Floppyboard
+
+Yellow aura
+= Żółta aura
+
+Blue aura
+= Niebieska aura
+
+Red aura
+= Czerwona aura
+
+Yellow wildfire
+= Żółty dziki ogień
+
+Blue wildfire
+= Niebieski dziki ogień
+
+Red wildfire
+= Czerwony dziki ogień
+
+Quantic Meditator
+= Kwantowy medytujący
+
+Baba
+= Baba
+
+Shape-shifting
+= Zmiana kształtu
+
+Capital
+= Stolica
+
+King's palace
+= Pałac króla
+
+Worm bar
+= Bar Robak
+
+Servohorse
+= Serwokoń
+
+Lighthouse man
+= Człowiek z latarni
+
+Onsen guru
+= Guru z onsenu
+
+Onsen ancients
+= Starsi z onsenu
+
+Onsen taiko
+= Taiko z onsenu
+
+Capital balcony
+= Balkon stolicy
+
+Fishkoi
+= Fishkoi
+
+Train stop
+= Przystanek kolejowy
+
+Main hall
+= Główna sala
+
+Studio
+= Studio
+
+Bar
+= Bar
+
+Abilities (slot 1)
+= Umiejętności (miejsce 1)
+
+Keys (slot 1)
+= Klucze (miejsce 1)
+
+Abilities (slot 2)
+= Umiejętności (miejsce 2)
+
+Keys (slot 2)
+= Klucze (miejsce 2)
+
+Abilities (slot 3)
+= Umiejętności (miejsce 3)
+
+Keys (slot 3)
+= Klucze (miejsce 3)

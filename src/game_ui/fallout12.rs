@@ -8,7 +8,7 @@ use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
 
 const GREEN: Color32 = Color32::from_rgb(80, 235, 100);
-const DIM: Color32 = Color32::from_rgb(46, 150, 60);
+const DIM: Color32 = Color32::from_rgb(56, 170, 70);
 const SCREEN: Color32 = Color32::from_rgb(6, 20, 8);
 const CARD: Color32 = Color32::from_rgb(12, 36, 15);
 
@@ -42,6 +42,8 @@ fn pipboy_visuals(ui: &mut Ui) {
         s.bg_stroke.color = DIM;
     }
     w.noninteractive.fg_stroke.color = GREEN;
+    // Faint text fades towards this: lighter than the card, so it stays readable there.
+    w.noninteractive.weak_bg_fill = Color32::from_rgb(20, 64, 26);
     ui.style_mut().visuals = v;
 }
 

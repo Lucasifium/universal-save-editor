@@ -404,10 +404,12 @@ fn galaxy_map(ui: &mut Ui, cx: &GameCtx, ids: &[String], player: i64, accent: Co
     const MAX_ZOOM: f32 = 24.0;
     let mut step: Option<f32> = None;
     ui.horizontal_wrapped(|ui| {
-        if ui.add_enabled(zoom > 1.0, egui::Button::new("\u{2212}")).on_hover_text(tr("Zoom out")).clicked() {
+        let out = ui.add_enabled(zoom > 1.0, egui::Button::new("\u{2212}"));
+        if crate::widgets::named(out, egui::WidgetType::Button, tr("Zoom out")).on_hover_text(tr("Zoom out")).clicked() {
             step = Some(1.0 / 1.5);
         }
-        if ui.add_enabled(zoom < MAX_ZOOM, egui::Button::new("+")).on_hover_text(tr("Zoom in")).clicked() {
+        let zoom_in = ui.add_enabled(zoom < MAX_ZOOM, egui::Button::new("+"));
+        if crate::widgets::named(zoom_in, egui::WidgetType::Button, tr("Zoom in")).on_hover_text(tr("Zoom in")).clicked() {
             step = Some(1.5);
         }
         if ui.add_enabled(zoom > 1.0, egui::Button::new(tr("Fit"))).on_hover_text(tr("Show the whole galaxy")).clicked() {
@@ -443,6 +445,9 @@ fn galaxy_map(ui: &mut Ui, cx: &GameCtx, ids: &[String], player: i64, accent: Co
     if resp.dragged() {
         centre -= resp.drag_delta() / (fit * zoom);
     }
+    let (step, factor) = crate::widgets::map_keys(ui, &resp, tr("Map"));
+    zoom = (zoom * factor).clamp(1.0, MAX_ZOOM);
+    centre += step / (fit * zoom);
     let scale = fit * zoom;
     // A system opened from the list, or by a hyperlane link, is brought into view.
     if sel.as_deref() != last.as_deref() {

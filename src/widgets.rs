@@ -48,6 +48,28 @@ fn boxed<R>(ui: &mut Ui, add: impl FnOnce(&mut Ui) -> R) -> R {
     r
 }
 
+/// Keyboard control for a map that is otherwise dragged and scrolled: while it has the focus the
+/// arrow keys move the view (Shift: further) and + and - zoom. Returns how far to move, in screen
+/// points, and what to multiply the zoom by. `name` is what a screen reader calls the map.
+pub fn map_keys(ui: &mut Ui, resp: &Response, name: &str) -> (egui::Vec2, f32) {
+    let (mut pan, mut zoom) = (egui::Vec2::ZERO, 1.0);
+    let enabled = resp.enabled();
+    resp.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::Other, enabled, name));
+    if !resp.has_focus() {
+        return (pan, zoom);
+    }
+    // The arrows would otherwise move the focus to the next control.
+    ui.memory_mut(|m| m.set_focus_lock_filter(resp.id, egui::EventFilter { horizontal_arrows: true, vertical_arrows: true, ..Default::default() }));
+    ui.input(|i| {
+        let step = if i.modifiers.shift { 240.0 } else { 60.0 };
+        for (key, dir) in [(egui::Key::ArrowLeft, egui::vec2(-1.0, 0.0)), (egui::Key::ArrowRight, egui::vec2(1.0, 0.0)), (egui::Key::ArrowUp, egui::vec2(0.0, -1.0)), (egui::Key::ArrowDown, egui::vec2(0.0, 1.0))] {
+            pan += dir * step * i.num_presses(key) as f32;
+        }
+        zoom *= 1.25f32.powi((i.num_presses(egui::Key::Plus) + i.num_presses(egui::Key::Equals)) as i32 - i.num_presses(egui::Key::Minus) as i32);
+    });
+    (pan, zoom)
+}
+
 /// A tick box with a label (see [`square`]).
 pub fn checkbox(ui: &mut Ui, on: &mut bool, text: impl Into<WidgetText>) -> Response {
     square(ui, |ui| ui.checkbox(on, text))
@@ -687,7 +709,7 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
         // A long line goes on below instead of running out of the window; a narrow cell scrolls.
         let room = ui.available_width();
         let long = room >= 160.0 && ui.fonts(|f| f.layout_no_wrap(text.clone(), egui::TextStyle::Body.resolve(ui.style()), Color32::WHITE).size().x) > room;
-        let label = egui::Label::new(RichText::new(text).weak().italics());
+        let label = egui::Label::new(RichText::new(text).color(theme::dim(ui)).italics());
         let r = ui.add(if long { label.wrap() } else { label }).on_hover_text(why);
         return (None, Some(r));
     }
@@ -829,7 +851,7 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
             if !COMPACT.with(|c| c.get()) && ui.ctx().screen_rect().width() >= 520.0 {
                 // A value already past the limit ("102 / 99") shows that the game's own is higher.
                 if let Some((hi, text)) = cap_shown(opts.tree, id_src).filter(|(hi, _)| v.as_f64() <= hi.as_f64()) {
-                    let r = ui.add(egui::Button::new(RichText::new(format!("/ {text}")).weak()).frame(false)).on_hover_text(trf("The most this field takes. Click to set it to {0}.", &[&text]));
+                    let r = ui.add(egui::Button::new(RichText::new(format!("/ {text}")).color(theme::dim(ui))).frame(false).min_size(egui::vec2(MIN_TARGET, 0.0))).on_hover_text(trf("The most this field takes. Click to set it to {0}.", &[&text]));
                     let hi = same_kind(v, hi);
                     if r.clicked() && hi != *v {
                         out = Some(hi);
@@ -839,7 +861,7 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
             (out, Some(resp))
         }
         Value::Null => {
-            let r = ui.label(RichText::new(tr("empty")).weak().italics());
+            let r = ui.label(RichText::new(tr("empty")).color(theme::dim(ui)).italics());
             (None, Some(r))
         }
         _ => (None, None),
@@ -950,6 +972,25 @@ mod tests {
         for r in [ids.1, ids.2] {
             assert!(r.width() >= MIN_TARGET && r.height() >= MIN_TARGET, "target {r:?} is under 24 by 24");
         }
+    }
+
+    #[test]
+    fn arrows_and_plus_minus_move_a_focused_map() {
+        let ctx = egui::Context::default();
+        let mut got = (egui::Vec2::ZERO, 1.0);
+        let presses = vec![key(egui::Key::ArrowRight, false), key(egui::Key::Plus, false)];
+        for (n, events) in [vec![], vec![], presses].into_iter().enumerate() {
+            let _ = ctx.run(egui::RawInput { events, ..Default::default() }, |ctx| {
+                egui::CentralPanel::default().show(ctx, |ui| {
+                    let (_, resp) = ui.allocate_exact_size(egui::vec2(200.0, 100.0), Sense::click_and_drag());
+                    got = map_keys(ui, &resp, "Map");
+                    if n == 0 {
+                        resp.request_focus();
+                    }
+                });
+            });
+        }
+        assert_eq!(got, (egui::vec2(60.0, 0.0), 1.25));
     }
 
     #[test]

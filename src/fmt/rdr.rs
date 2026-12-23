@@ -27,6 +27,7 @@
 //! cross-checked against Dxian998's RDR Save Crypto (MIT) and real saves.
 
 use super::fields::{Builder, Checksum, Kind};
+use super::rdr2_labels::item as item_name;
 use crate::apollo::hash::jenkins_oaat;
 use crate::tree::TreeDoc;
 use aes::cipher::{generic_array::GenericArray, BlockDecrypt, BlockEncrypt, KeyInit};
@@ -641,85 +642,8 @@ fn names_2() -> &'static HashMap<u32, &'static str> {
     M.get_or_init(|| super::rdr2_names::NAMES.iter().map(|n| (name_hash(n), *n)).collect())
 }
 
-/// "CONSUMABLE_HERB_YARROW" -> "Herb Yarrow".
-fn pretty(n: &str) -> String {
-    let n = ["A_C_HORSE_", "CONSUMABLE_", "PROVISION_", "AMMO_"].iter().find_map(|p| n.strip_prefix(p)).unwrap_or(n);
-    let (n, used) = match n.strip_suffix("_USED") {
-        Some(n) => (n, " (part used)"),
-        None => (n, ""),
-    };
-    let s = n.split('_')
-        .filter(|w| !w.is_empty())
-        .map(|w| {
-            let mut c = w.chars();
-            let first = c.next().unwrap();
-            first.to_uppercase().chain(c.flat_map(char::to_lowercase)).collect::<String>()
-        })
-        .collect::<Vec<_>>()
-        .join(" ");
-    tidy(&s) + used
-}
-
-/// The game's own ids in a readable order: "Peaches Can" is "Canned Peaches", and the prefixes
-/// that sort the ids ("Ro Flower", "Db", "Herb") are dropped.
-fn tidy(name: &str) -> String {
-    const WHOLE: &[(&str, &str)] = &[
-        ("22", ".22 Cartridge"),
-        ("Coffee Gnds Reg", "Ground Coffee"),
-        ("Cornedbeef Can", "Canned Corned Beef"),
-        ("Kidneybeans Can", "Canned Kidney Beans"),
-        ("Jewelrybag Sm", "Small Jewelry Bag"),
-        ("Haycube", "Hay Cube"),
-        ("Sugarcube", "Sugar Cube"),
-        ("Ginseng Elixier", "Ginseng Elixir"),
-        ("Millers Manuscript", "Miller's Manuscript"),
-        ("Alligator Legendary Tooth", "Legendary Alligator Tooth"),
-        ("Cedarwaxwing Feather", "Cedar Waxwing Feather"),
-        ("Bracelet Gold", "Gold Bracelet"),
-        ("Bracelet Silver", "Silver Bracelet"),
-        ("Molotov", "Fire Bottle"),
-        ("Molotov Volatile", "Volatile Fire Bottle"),
-        ("Ro Flower Acunas Star", "Acuña's Star Orchid"),
-        ("Ro Flower Dragons Mouth", "Dragon's Mouth Orchid"),
-        ("Ro Flower Lady Of Night", "Lady of the Night Orchid"),
-        ("Ro Flower Queens", "Queen's Orchid"),
-        ("Ro Flower Sparrows", "Sparrow's Egg Orchid"),
-        ("Herb Black Berry", "Blackberry"),
-        ("Herb Rams Head", "Ram's Head"),
-    ];
-    if let Some((_, n)) = WHOLE.iter().find(|(id, _)| *id == name) {
-        return n.to_string();
-    }
-    if let Some(flower) = name.strip_prefix("Ro Flower ") {
-        return format!("{flower} Orchid");
-    }
-    if let Some(food) = name.strip_suffix(" Can") {
-        return format!("Canned {food}");
-    }
-    ["Herb ", "Cc ", "Db ", "Rc ", "Disco "].iter().find_map(|p| name.strip_prefix(p)).unwrap_or(name).to_string()
-}
-
-/// A weapon's id with its kind last: `REVOLVER_CATTLEMAN_MEXICAN` is "Cattleman Mexican Revolver".
-fn weapon_label(id: &str) -> String {
-    let name = pretty(id.strip_prefix("WEAPON_").unwrap_or(id));
-    let Some((kind, rest)) = name.split_once(' ') else { return name };
-    let rest = [("Semiauto", "Semi-automatic"), ("Doubleaction", "Double-action"), ("Doublebarrel", "Double-barreled"), ("Sawedoff", "Sawed-off"), ("Boltaction", "Bolt Action"), ("Rollingblock", "Rolling Block"), ("Lemat", "LeMat")]
-        .iter()
-        .fold(rest.to_string(), |r, (from, to)| r.replace(from, to));
-    match kind {
-        "Pistol" | "Repeater" | "Revolver" | "Rifle" | "Shotgun" => format!("{rest} {kind}"),
-        "Sniperrifle" => format!("{rest} Rifle"),
-        _ => name,
-    }
-}
-
 /// The satchel's gold bars (sold to fences).
 const GOLD_BAR: &str = "PROVISION_GOLDBAR_LARGE";
-
-/// The name an item is shown under.
-fn label_2(name: &str) -> String {
-    if name == GOLD_BAR { "Gold Bar".to_string() } else { pretty(name) }
-}
 
 // ------------------------------------------------------------------ RDR2: adding satchel items
 
@@ -1201,7 +1125,7 @@ pub fn parse_2(p: &[u8]) -> Option<TreeDoc> {
             if q.0 != 0 || i64::from(q.1) < 1 || i64::from(q.1) > max {
                 continue;
             }
-            let mut label = label_2(name);
+            let mut label = item_name(name);
             let k = seen.entry(format!("{group}/{label}")).or_insert(0);
             *k += 1;
             if *k > 1 {
@@ -1268,7 +1192,7 @@ pub fn parse_2(p: &[u8]) -> Option<TreeDoc> {
             if !ok {
                 continue;
             }
-            let mut label = weapon_label(name);
+            let mut label = item_name(name);
             let k = seen.entry(label.clone()).or_insert(0);
             *k += 1;
             if *k > 1 {
@@ -1376,7 +1300,7 @@ pub fn parse_2(p: &[u8]) -> Option<TreeDoc> {
             if plan.owned.contains(&h) {
                 continue;
             }
-            let label = label_2(name);
+            let label = item_name(name);
             b.option(&["Add to satchel", &label, "Add"], add_choices(name), format!("{h:08X}"));
             b.info(&["Add to satchel", &label, "Group"], *group);
         }
@@ -1568,11 +1492,11 @@ mod tests {
         // A value kept in another part of the save than the satchel.
         doc.set("/Arthur/Health core", json!(37.5)).unwrap();
         let adds: Vec<String> = view.pointer("/Add to satchel").and_then(Value::as_object).map(|o| o.keys().cloned().collect()).unwrap_or_default();
-        let pick: Vec<&String> = adds.iter().filter(|k| ["Yarrow", "Arrow Fire", "Medicine", "Coffee", "Gold Bar"].contains(&k.as_str())).collect();
+        let pick: Vec<&String> = adds.iter().filter(|k| ["Yarrow", "Fire Arrow", "Health Cure", "Coffee", "Gold Bar"].contains(&k.as_str())).collect();
         for k in &pick {
             let amount = match k.as_str() {
                 "Gold Bar" => "Add 30",
-                k if k.starts_with("Arrow") => "Add 100",
+                k if k.ends_with("Arrow") => "Add 100",
                 _ => "Add 10",
             };
             doc.set(&format!("/Add to satchel/{k}/Add"), json!(amount)).unwrap();
@@ -1591,7 +1515,7 @@ mod tests {
         for k in &pick {
             let (group, q) = match k.as_str() {
                 "Gold Bar" => ("Provisions", 30),
-                k if k.starts_with("Arrow") => ("Ammunition", 100),
+                k if k.ends_with("Arrow") => ("Ammunition", 100),
                 _ => ("Consumables", 10),
             };
             assert_eq!(again.view.pointer(&format!("/{group}/{k}")), Some(&json!(q)), "{name}: added {k}");

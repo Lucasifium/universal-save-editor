@@ -24,6 +24,7 @@ mod worldbox;
 mod ready_or_not;
 mod wreckfest;
 mod wwz;
+mod jedi;
 mod spire;
 mod spire2;
 mod tarkov;
@@ -1410,7 +1411,7 @@ impl GameCtx<'_> {
     }
 
     /// `row_fixed` for a name that is never translated.
-    fn row_fixed_as_is(&mut self, ui: &mut Ui, label: &str, p: &str, label_w: f32, width: f32) {
+    pub fn row_fixed_as_is(&mut self, ui: &mut Ui, label: &str, p: &str, label_w: f32, width: f32) {
         if self.get(p).is_none() {
             return;
         }
@@ -1424,7 +1425,7 @@ impl GameCtx<'_> {
             // A value that is only shown is as tall as one with a box, so the rows keep their pace.
             ui.set_min_height(ui.spacing().interact_size.y);
             let c = if self.modified(p) { theme::fg(ui, theme::MODIFIED) } else { ui.visuals().text_color() };
-            ui.allocate_ui_with_layout(egui::vec2(label_w, 22.0), egui::Layout::left_to_right(egui::Align::Center), |ui| {
+            ui.allocate_ui_with_layout(egui::vec2(label_w, ui.spacing().interact_size.y), egui::Layout::left_to_right(egui::Align::Center), |ui| {
                 ui.set_width(label_w);
                 let r = ui.add(egui::Label::new(RichText::new(label).color(c)).truncate());
                 find_mark(ui, r.rect, label);
@@ -1552,7 +1553,7 @@ impl GameCtx<'_> {
             let box_w = own.max(before);
             // A bar takes at least 38 px after the box, so the name leaves room for it too.
             let label_w = attribute_label_width(ui, group, name, box_w + if cap.is_some() { 38.0 } else { 0.0 });
-            ui.allocate_ui_with_layout(egui::vec2(label_w, 24.0), egui::Layout::left_to_right(egui::Align::Center), |ui| {
+            ui.allocate_ui_with_layout(egui::vec2(label_w, ui.spacing().interact_size.y), egui::Layout::left_to_right(egui::Align::Center), |ui| {
                 ui.set_width(label_w);
                 let r = ui.add(egui::Label::new(RichText::new(name).color(c)).truncate());
                 find_mark(ui, r.rect, name);
@@ -1620,7 +1621,8 @@ impl GameCtx<'_> {
         }
         let color = accent_of(ui, color);
         let fill = if on { color } else { ui.visuals().widgets.inactive.bg_fill };
-        let text_c = if on { theme::text_on(fill) } else { ui.visuals().weak_text_color() };
+        // A chip that can't be changed is drawn faded, so its text is picked for the faded fill.
+        let text_c = if on { theme::text_on(if editable && ui.is_enabled() { fill } else { ui.visuals().gray_out(fill) }) } else { theme::dim(ui) };
         let mut btn = egui::Button::new(RichText::new(label).color(text_c).size(crate::theme::size::CAPTION)).fill(fill);
         if modified {
             btn = btn.stroke(egui::Stroke::new(1.5_f32, theme::fg(ui, theme::MODIFIED)));
@@ -1825,7 +1827,7 @@ pub fn panel(ui: &mut Ui, title: &str, add: impl FnOnce(&mut Ui)) {
     tab_body(ui, title, |ui| {
         theme::card(ui, |ui| {
             let r = ui.add(egui::Label::new(theme::heading(ui, title)).truncate());
-            theme::diamond(ui, egui::pos2(r.rect.left() - 6.5, r.rect.center().y));
+            theme::diamond(ui, egui::pos2(r.rect.left() - 7.0, r.rect.center().y));
             find_mark(ui, r.rect, title);
             ui.add_space(4.0);
             add(ui);
@@ -1844,7 +1846,7 @@ pub fn inset_fill(ui: &Ui, accent: Color32) -> Color32 {
 /// The colour of a tile's small caption: faint text is a little too faint on a tile's tinted
 /// fill (under 4.5:1), so it is drawn a third of the way towards the normal text colour.
 pub fn caption_color(ui: &Ui) -> Color32 {
-    blend(ui.visuals().weak_text_color(), ui.visuals().text_color(), 0.35)
+    theme::dim(ui)
 }
 
 const TILE_W: f32 = 196.0;
@@ -2155,7 +2157,7 @@ pub fn cell_grid(ui: &mut Ui, cells: &[Cell], cols: usize, selected: Option<usiz
                 let fill = if resp.hovered() { blend(base, accent, 0.25) } else { base };
                 p.rect_filled(rect, 0.0, fill);
                 let stroke = if selected == Some(i) {
-                    egui::Stroke::new(2.0_f32, accent)
+                    egui::Stroke::new(2.0_f32, theme::fg(ui, accent))
                 } else if cell.modified {
                     egui::Stroke::new(1.5_f32, theme::fg(ui, theme::MODIFIED))
                 } else {
@@ -2173,6 +2175,13 @@ pub fn cell_grid(ui: &mut Ui, cells: &[Cell], cols: usize, selected: Option<usiz
                 if !cell.empty {
                     find_mark(ui, rect, &cell.title);
                 }
+                // The cell is painted: tell screen readers what is in it and whether it is picked.
+                let name = match cell.count.filter(|&n| n > 1) {
+                    _ if cell.empty => tr("(empty)").to_string(),
+                    Some(n) => format!("{} \u{00D7} {}", cell.title, fmt_num(n as f64)),
+                    None => cell.title.clone(),
+                };
+                resp.widget_info(|| egui::WidgetInfo::selected(egui::WidgetType::SelectableLabel, true, selected == Some(i), &name));
                 let resp = resp.on_hover_text(if cell.empty { tr("(empty)").to_string() } else { cell.title.clone() });
                 if resp.clicked() {
                     clicked = Some(i);
@@ -2264,7 +2273,7 @@ fn tabs_shown(ui: &mut Ui, id: &str, names: &[String], show: fn(&str) -> &str) -
                 });
                 ui.data_mut(|d| d.insert_temp(q_id, q));
             });
-            ui.weak(trf("{0} of {1}", &[&(cur + 1), &names.len()]));
+            ui.label(RichText::new(trf("{0} of {1}", &[&(cur + 1), &names.len()])).color(theme::dim(ui)));
         });
         select(ui, id, Some(cur));
         return cur;
