@@ -132,7 +132,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (40)</summary>
+<summary><strong>C</strong> (41)</summary>
 
 | Game | Screen |
 |---|---|
@@ -144,6 +144,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Car Mechanic Simulator 2018 | *Mechanic*: money, level, experience and the garage-shed counts, from the profile's `GlobalData.dat`. Garage and skill upgrades, from `upgrades.dat` beside it. |
 | Car Mechanic Simulator 2021 | *Mechanic*: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses, and unspent skill points, plus the skill and garage upgrades. Repair a car or every part you own in one click, and set mileage and number plates. |
 | Caravan | *Caravan*: money, and the main character's rank, experience, health, offense, defense and guile. |
+| Caribbean Legend | *Captain*: money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo. |
 | Castle Flipper | Money, stone, wood, skill points and the current mission. |
 | Castle on the Coast | *Giraffe*: flower points and the spiky, moon and orb star keys. |
 | Castlevania Advance Collection | Circle of the Moon, Harmony of Dissonance and Aria of Sorrow in one file, with every slot you have used in each region. Level, stats, gold and equipment, the inventory by name, DSS cards, souls, spell books, relics, abilities, warp rooms and the unlocked modes. |
@@ -499,10 +500,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>K</strong> (20)</summary>
+<summary><strong>K</strong> (21)</summary>
 
 | Game | Screen |
 |---|---|
+| Kena: Bridge of Spirits | *Kena*: crystals, the Rot you have found, health upgrades, the abilities bought in the upgrade menu, and how many of each hat you own, from `SaveSlot<n>.sav`. |
 | Kenshi | *Faction* (`quick.save`): cats, how each of the other factions feels about yours, and research to learn, with buttons to befriend everyone you've met and to learn it all. *Squad* (your `.platoon` files, such as `platoon\Nameless_0.platoon`): attributes and skills up to 100, health by body part, robotic limbs and reviving the fallen. For each member's bags it changes stack sizes, the uses left in food and first aid, and the grade of weapons and armour, takes items out and puts new ones into a worn backpack. A button fills the stacks of crafting materials. |
 | Kerbal Space Program | *Space program*: career funds, science and reputation. Set the level of each Space Center building, repair what was destroyed, train your kerbals, change their jobs and bring back lost ones. Every other value and vessel is in the Tree. |
 | King Arthur: Knight's Tale | *Camelot*: gold, relic dust, soul, spire shards and every hero's level, experience and skill points. |
@@ -527,7 +529,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>L</strong> (40)</summary>
+<summary><strong>L</strong> (41)</summary>
 
 | Game | Screen |
 |---|---|
@@ -567,6 +569,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Little Big Adventure 2 | *Twinsen*: kashes, zlitos, health, magic, clovers and clover boxes |
 | Little Big Workshop | *Factory*: money and development points. |
 | Lollipop Chainsaw RePOP | *Player*: zombie medals, platinum medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode. |
+| Lords of the Fallen (2023) | *Player*: vigor, the six attributes (the level follows), items, Deralium and other upgrade materials, weapon levels, and what is in storage, from `Save<nn>.sav`. |
 | Lost Judgment, Infinite Wealth, Pirate Yakuza (Dragon Engine) | Values in the Tree, and the Yakuza screen where the save has the same layout. |
 | Lucius II | *Lucius*: skill points, lifelines, experience, health and mana. |
 | Luck be a Landlord | *Run*: coins, removal and reroll tokens, spins, the floor, the rent due and the run's progress, from `LBAL.save`. |
@@ -710,7 +713,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>P</strong> (51)</summary>
+<summary><strong>P</strong> (52)</summary>
 
 | Game | Screen |
 |---|---|
@@ -755,6 +758,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | PowerWash Simulator | *Career*: career money. Stars earned and jobs started are shown. |
 | Pragmata | *Progress*: the difficulty rank points, New Game+ count and game time. Every item and currency by the game's own code with its quantity, each weapon's level and unlock, and the perks. Needs the Steam account the save belongs to. |
 | Prey (2006) | *Player*: ammo and spirit power |
+| Prey (2017) | *Player*: health, psi points and oxygen, the sim points of Mooncrash. *Items*: ammo, neuromods, medkits and every other item you carry, crafting materials. *Weapons*: loaded rounds and condition. |
 | Prison Architect | *Prison*: the bank balance, play time, the main prison settings and the progress of every bureaucracy research item, with a **Finish all research** button. |
 | Pro Fishing Simulator | *Career*: name, money and stars. |
 | Project Warlock | *Warlock*: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. |
@@ -839,12 +843,13 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (112)</summary>
+<summary><strong>S</strong> (117)</summary>
 
 | Game | Screen |
 |---|---|
 | S.T.A.L.K.E.R. (Shadow of Chernobyl, Clear Sky, Call of Pripyat) | *Stalker*: your money, rank and reputation, how many medkits, food, grenades and ammo boxes you carry, the rounds in each box, and how worn your weapons and suits are. Name, health and other items are shown only. The save may change size. |
 | Sacred 2: Fallen Angel | *Hero*: gold, the attribute and skill points left to spend, all six attributes and every skill up to the hero's level |
+| Saints Row (2022) | *Player*: cash, experience, perks and weapon skins, from a `.sf_pc` file. |
 | Saints Row 2 | *Boss*: cash, from a `.bbsave` file. |
 | Saints Row IV | *President*: cash (the game keeps it in cents), data clusters, respect level and respect, from `sr4save_N.sr4s_pc`. |
 | Saints Row: The Third (and Remastered) | *Boss*: cash and the crib stash (the game keeps them in cents), respect level and respect, stunt jumps, barnstorms and difficulty, from `sr3save_NN.sr3s_pc`. |
@@ -891,6 +896,10 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sleeping Dogs: Definitive Edition | *Wei*: money and face, cop and triad XP. |
 | Slime Rancher | *Ranch*: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, every gadget blueprint by name, how much of each plort and resource the refinery holds, how flooded the plort market is, and the items in the vacpack slots and ranch storage slots by name. |
 | Slime Rancher 2 | *Ranch*: newbucks, Rainbow Coins and Sprinkles, health and energy, the level of each vacpack upgrade, upgrade parts, the refinery, the items in the vacpack and silos by name, and the upgrades of each corral, coop, garden and silo. |
+| Sniper Ghost Warrior 3 | *Resources*: money, bullet heads, mechanical and electronic parts, chemicals, plants. *Skills*: skill points and every skill. *Stash*: ammo and gadgets. |
+| Sniper Ghost Warrior Contracts | *Progress*: money, contract, intel and challenge tokens, every skill. *Mission*: ammo, grenades and gadgets you carry. |
+| Sniper Ghost Warrior Contracts 2 | *Progress*: money, contract, intel and challenge tokens, every skill. *Mission*: ammo, grenades and gadgets you carry. |
+| Sniper: Ghost Warrior 2 | *Player*: health. *Ammo*: rounds, grenades, explosives and medkits you carry, with the most the game lets you hold. |
 | SnowRunner | *Garage*: money, rank, experience, the statistics (money earned and spent, trucks and add-ons bought and sold, sessions), the difficulty factors and the trucks in the warehouse. *Maps*: open garages, reveal watchtowers and collect the hidden upgrades of each map, or all of them at once. |
 | Solasta: Crown of the Magister | *Money*: platinum, gold, electrum, silver and copper. *Heroes*: experience, hit points and the six ability scores, up to 20. *Ingredients* and *Other stacks*: the count of each, up to a full slot, with a Max crafting materials button. From `<number>.sav`, `QuickSave.sav` and `AutoSave.sav`. |
 | Soldier of Fortune II: Double Helix | *John Mullins*: health, armor, ammo and grenades, with the map and difficulty shown |

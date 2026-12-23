@@ -36625,9 +36625,6 @@ The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = Desempaquetado para la Búsqueda de valores (encuentre un número que conozca y luego cámbielo); se vuelve a empaquetar al guardar
 
-Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
-= Desempaquetado para la Búsqueda de valores: el cifrado RC4 y los fragmentos zlib se quitan y se vuelven a poner, con el MD5 de la partida reescrito
-
 Unpacked from gzip and opened as JSON: coins, gems, islands, units and mounts, every value by name; packed again on save
 = Desempaquetado de gzip y abierto como JSON: monedas, gemas, islas, unidades y monturas, cada valor por nombre; se vuelve a empaquetar al guardar
 
@@ -56058,3 +56055,102 @@ Wooden boards
 
 Twine cord
 = Cordel
+
+In the stash
+= En el alijo
+
+Switched on
+= Activada
+
+Psi points
+= Puntos psi
+
+Most psi points
+= Máximo de puntos psi
+
+Sim points
+= Puntos de simulación
+
+Contract tokens
+= Fichas de contrato
+
+Intel tokens
+= Fichas de inteligencia
+
+Challenge tokens
+= Fichas de desafío
+
+Bullet heads
+= Puntas de bala
+
+Mechanical parts
+= Piezas mecánicas
+
+Electronic parts
+= Piezas electrónicas
+
+save.CSF from %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames. Health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon. Close the game first.
+= save.CSF de %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames. Salud, puntos psi, oxígeno, munición, neuromods, botiquines y otros objetos, materiales de fabricación, y la carga y el estado de cada arma. Cierra primero el juego.
+
+Game screen: health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon
+= Pantalla del juego: salud, puntos psi, oxígeno, munición, neuromods, botiquines y otros objetos, materiales de fabricación, y la carga y el estado de cada arma
+
+default_<level>.CSF from %USERPROFILE%\Saved Games\SniperGhostWarrior2\SaveGames. Health, and the ammo, grenades, explosives and medkits you carry. Close the game first.
+= default_<level>.CSF de %USERPROFILE%\Saved Games\SniperGhostWarrior2\SaveGames. Salud, y la munición, las granadas, los explosivos y los botiquines que llevas. Cierra primero el juego.
+
+Game screen: health, and the ammo, grenades, explosives and medkits you carry
+= Pantalla del juego: salud, y la munición, las granadas, los explosivos y los botiquines que llevas
+
+default_main_GlobalData.CSF from %USERPROFILE%\Saved Games\Sniper Ghost Warrior 3\SaveGames. Money, crafting parts, skill points, skills, and the ammo and gadgets in your stash. Close the game first.
+= default_main_GlobalData.CSF de %USERPROFILE%\Saved Games\Sniper Ghost Warrior 3\SaveGames. Dinero, piezas de fabricación, puntos de habilidad, habilidades, y la munición y los artilugios del alijo. Cierra primero el juego.
+
+Game screen: money, crafting parts, skill points, skills, and the ammo and gadgets in your stash
+= Pantalla del juego: dinero, piezas de fabricación, puntos de habilidad, habilidades, y la munición y los artilugios del alijo
+
+default_main_GlobalData.CSF from <Steam>\userdata\<id>\973580\remote\SaveGames. Money, the three kinds of tokens, and every skill. Close the game first.
+= default_main_GlobalData.CSF de <Steam>\userdata\<id>\973580\remote\SaveGames. Dinero, los tres tipos de fichas y todas las habilidades. Cierra primero el juego.
+
+Game screen: money, the three kinds of tokens, and every skill
+= Pantalla del juego: dinero, los tres tipos de fichas y todas las habilidades
+
+default_main_globaldata.csf from <Steam>\userdata\<id>\1338770\remote\savegames. Money, the three kinds of tokens, and every skill. Close the game first.
+= default_main_globaldata.csf de <Steam>\userdata\<id>\1338770\remote\savegames. Dinero, los tres tipos de fichas y todas las habilidades. Cierra primero el juego.
+
+default_main_<mission>.CSF from <Steam>\userdata\<id>\973580\remote\SaveGames. The ammo, grenades and gadgets you carry in this mission. Close the game first.
+= default_main_<mission>.CSF de <Steam>\userdata\<id>\973580\remote\SaveGames. La munición, las granadas y los artilugios que llevas en esta misión. Cierra primero el juego.
+
+Paper cartridges
+= Cartuchos de papel
+
+Bottles of wine
+= Botellas de vino
+
+Save<number>.sf_pc from <install folder>\sr5\_cloudfolder\saves\SR. Cash, experience, perks and weapon skins. Close the game first.
+= Save<number>.sf_pc de <install folder>\sr5\_cloudfolder\saves\SR. Dinero, experiencia, ventajas y aspectos de armas. Cierra primero el juego.
+
+Game screen: cash, experience, perks and weapon skins
+= Pantalla del juego: dinero, experiencia, ventajas y aspectos de armas
+
+Radiance
+= Resplandor
+
+Stored weapons
+= Armas almacenadas
+
+Save<number>.sav from %LOCALAPPDATA%\LOTF2\Saved\SaveGames. Vigor, the six attributes (the level follows), items, upgrade materials, weapon levels and what is in storage. Close the game first.
+= Save<number>.sav de %LOCALAPPDATA%\LOTF2\Saved\SaveGames. Vigor, los seis atributos (el nivel los sigue), objetos, materiales de mejora, niveles de las armas y lo que hay en el almacén. Cierra primero el juego.
+
+Game screen: vigor, the six attributes (the level follows), items, upgrade materials, weapon levels and what is in storage
+= Pantalla del juego: vigor, los seis atributos (el nivel los sigue), objetos, materiales de mejora, niveles de las armas y lo que hay en el almacén
+
+Rot
+= Rot
+
+Kena
+= Kena
+
+SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, health upgrades, abilities and hats. Close the game first.
+= SaveSlot<number>.sav de %LOCALAPPDATA%\Kena\Saved\SaveGames. Cristales, Rot, mejoras de salud, habilidades y sombreros. Cierra primero el juego.
+
+Game screen: crystals, Rot, health upgrades, abilities and hats
+= Pantalla del juego: cristales, Rot, mejoras de salud, habilidades y sombreros

@@ -1,5 +1,5 @@
 //! Pirates of the Caribbean (2003), Age of Pirates: Caribbean Tales, Age of Pirates 2: City of
-//! Abandoned Ships and Sea Dogs: To Each His Own. Their engine saves every variable of the
+//! Abandoned Ships, Sea Dogs: To Each His Own and Caribbean Legend. Their engine saves every variable of the
 //! game's scripts: a table of names, then each variable by type. People, ships and places are
 //! trees of names with a text each. The first game writes this plain, the later ones pack it with
 //! zlib. The picture for the load menu follows and is kept as it is.
@@ -16,12 +16,16 @@ pub const PIRATES: &str = "Pirates of the Caribbean save";
 pub const TALES: &str = "Age of Pirates: Caribbean Tales save";
 pub const ABANDONED: &str = "Age of Pirates 2: City of Abandoned Ships save";
 pub const EACH: &str = "Sea Dogs: To Each His Own save";
+pub const LEGEND: &str = "Caribbean Legend save";
 
 const PROGRAM: &[u8] = b"\x09PROGRAM\\\0";
 /// The version text, then where the picture is, its size, and both sizes of the variables.
 const HEAD: usize = 48;
 /// The most the variables may unpack to.
 const MOST: u64 = 1 << 26;
+/// How long the number of a thing is in front of its tree, and in Caribbean Legend.
+const THING: usize = 24;
+const THING_LATER: usize = 8;
 /// Names inside names: the games go about eight deep.
 const DEEPEST: usize = 64;
 /// The games have some thousand names.
@@ -119,7 +123,7 @@ fn skip_node(d: &[u8], at: &mut usize) -> Option<()> {
 }
 
 /// Goes over every variable up to the end and returns the player's tree.
-fn player(d: &[u8]) -> Option<Node> {
+fn player(d: &[u8], thing: usize) -> Option<Node> {
     let mut at = 0;
     text(d, &mut at)?;
     let names = names(d, &mut at)?;
@@ -146,7 +150,7 @@ fn player(d: &[u8]) -> Option<Node> {
                 }
                 // A tree, after the number of the thing it belongs to.
                 9 => {
-                    at += 24;
+                    at += thing;
                     if &d[name.clone()] == b"Characters" {
                         people.push(at);
                     }
@@ -190,12 +194,15 @@ const MANY: Kind = whole(0, 2_000_000_000);
 const POINTS: Kind = whole(0, 9999);
 const SHARE: Kind = real(0, 100);
 
-const CAPTAIN: [(&str, &str, Kind); 11] = [
+const CAPTAIN: [(&str, &str, Kind); 14] = [
     ("Money", "money", MANY),
     ("Doubloons", "dublon", MANY),
     ("Level", "rank", whole(1, 9999)),
     ("Experience", "experience", MANY),
     ("Reputation", "reputation", real(1, 90)),
+    ("Fame", "reputation/fame", SHARE),
+    ("Nobility", "reputation/nobility", SHARE),
+    ("Authority", "reputation/authority", SHARE),
     ("Health", "chr_ai/hp", real(1, 1_000_000)),
     ("Skill points", "skill/freeskill", POINTS),
     ("Attribute points", "skill/freespecial", POINTS),
@@ -240,7 +247,7 @@ const SHIP: [(&str, &str, Kind); 7] = [
     ("Soldiers' experience", "ship/crew/exp/soldiers", SHARE),
 ];
 
-const CARGO: [(&str, &str); 35] = [
+const CARGO: [(&str, &str); 36] = [
     ("Cannonballs", "balls"),
     ("Grapeshot", "grapes"),
     ("Chain shot", "knippels"),
@@ -274,11 +281,12 @@ const CARGO: [(&str, &str); 35] = [
     ("Copra", "copra"),
     ("Paprika", "paprika"),
     ("Fruit", "fruits"),
+    ("Resin", "oil"),
     ("Gold", "gold"),
     ("Silver", "silver"),
 ];
 
-const ITEMS: [(&str, &str); 7] = [
+const ITEMS: [(&str, &str); 10] = [
     ("Healing potions", "potion1"),
     ("Elixirs", "potion2"),
     ("Antidotes", "potion3"),
@@ -286,6 +294,9 @@ const ITEMS: [(&str, &str); 7] = [
     ("Bottles of rum", "potionrum"),
     ("Bullets", "bullet"),
     ("Gunpowder", "gunpowder"),
+    ("Grapeshot", "grapeshot"),
+    ("Paper cartridges", "cartridge"),
+    ("Bottles of wine", "potionwine"),
 ];
 
 #[derive(Clone, Debug)]
@@ -397,14 +408,17 @@ fn unpack(d: &[u8]) -> Option<Vec<u8>> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let vars = unpack(d).ok_or("the save can't be unpacked")?;
-    let you = player(&vars).ok_or("the variables of the save can't be read")?;
+    let older = player(&vars, THING);
+    let legend = older.is_none();
+    let you = older.or_else(|| player(&vars, THING_LATER)).ok_or("the variables of the save can't be read")?;
     let kind = match () {
+        () if legend => LEGEND,
         () if !packed(d) => PIRATES,
         () if find(&you, "skill/fencinglight").is_some() => ABANDONED,
         () if find(&you, "skill/fencingl").is_some() => EACH,
         () => TALES,
     };
-    let late = kind == ABANDONED || kind == EACH;
+    let late = kind == ABANDONED || kind == EACH || kind == LEGEND;
     let mut shown = Shown::default();
     for (label, path, kind) in CAPTAIN {
         let Some(node) = find(&you, path) else { continue };
@@ -467,7 +481,7 @@ mod tests {
     }
 
     /// Two people, the second one the player, and one variable of each other kind.
-    fn vars() -> Vec<u8> {
+    fn vars(thing: usize) -> Vec<u8> {
         const ALL: [&str; 9] = ["Money", "skill", "fencing", "leadership", "ship", "hp", "cargo", "goods", "Rum"];
         let one = |name: &str, text: &str, below: &[Vec<u8>]| {
             let mut out = vec![];
@@ -488,7 +502,7 @@ mod tests {
         let people = |money: &str| {
             let skill = one("skill", "", &[one("fencing", "10", &[]), one("leadership", "3", &[])]);
             let ship = one("ship", "", &[one("hp", "585.6000977", &[]), one("cargo", "", &[one("goods", "", &[one("Rum", "7", &[])])])]);
-            [&[0; 24][..], &one("Money", "", &[one("Money", money, &[]), skill, ship])].concat()
+            [&[0; THING][..thing], &one("Money", "", &[one("Money", money, &[]), skill, ship])].concat()
         };
         var("speed", 7, 2, &[0; 8]);
         var("Characters", 9, 2, &[people("5"), people("120")].concat());
@@ -528,7 +542,7 @@ mod tests {
 
     #[test]
     fn plain_and_packed_saves() {
-        let vars = vars();
+        let vars = vars(THING);
         let plain = [&(8 + vars.len() as u32).to_le_bytes()[..], &7u32.to_le_bytes(), &vars, b"picture"].concat();
         check(&plain, PIRATES);
         let mut z = ZlibEncoder::new(Vec::new(), Compression::best());
@@ -540,18 +554,34 @@ mod tests {
     }
 
     #[test]
+    fn caribbean_legend_has_shorter_numbers_of_things() {
+        let vars = vars(THING_LATER);
+        let mut z = ZlibEncoder::new(Vec::new(), Compression::best());
+        z.write_all(&vars).unwrap();
+        let small = z.finish().unwrap();
+        let head = [&b"ver 1.7.3\0"[..], &[0xCC; 22]].concat();
+        let sizes = [48 + small.len() as u32, 65590, vars.len() as u32, small.len() as u32].map(u32::to_le_bytes).concat();
+        let d = [&head, &sizes, &small, &b"picture"[..]].concat();
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.kind_name, LEGEND);
+        assert_eq!(doc.view["Captain"]["Money"], 120);
+        doc.set("/Captain/Money", 7.into()).unwrap();
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Captain"]["Money"], 7);
+    }
+
+    #[test]
     fn a_huge_count_ends_at_once() {
         let mut d = PROGRAM.to_vec();
         d.extend(b"\0\0\x01\x02x\0");
         d.extend([6u32.to_le_bytes(), u32::MAX.to_le_bytes()].concat());
-        assert!(player(&d).is_none());
+        assert!(player(&d, THING).is_none());
     }
 
     #[test]
     fn the_variables_can_be_cut_anywhere() {
-        let vars = vars();
+        let vars = vars(THING);
         for end in 0..vars.len() {
-            assert!(player(&vars[..end]).is_none());
+            assert!(player(&vars[..end], THING).is_none());
         }
     }
 }

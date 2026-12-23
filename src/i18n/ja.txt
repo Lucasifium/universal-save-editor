@@ -36622,9 +36622,6 @@ The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = 値の検索用に展開します (知っている数値を探してから変更します)。保存時に再び圧縮します
 
-Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
-= 値の検索用に展開します: RC4 暗号化と zlib チャンクは取り除かれて元に戻され、セーブの MD5 は書き直されます
-
 Unpacked from gzip and opened as JSON: coins, gems, islands, units and mounts, every value by name; packed again on save
 = gzip から展開して JSON として開きます: コイン、ジェム、島、ユニット、マウント。すべての値が名前付きで表示されます。保存時に再び圧縮します
 
@@ -56055,3 +56052,102 @@ Wooden boards
 
 Twine cord
 = より糸
+
+In the stash
+= 保管庫内
+
+Switched on
+= 有効
+
+Psi points
+= サイポイント
+
+Most psi points
+= 最大サイポイント
+
+Sim points
+= シミュレーションポイント
+
+Contract tokens
+= 契約トークン
+
+Intel tokens
+= 情報トークン
+
+Challenge tokens
+= チャレンジトークン
+
+Bullet heads
+= 弾頭
+
+Mechanical parts
+= 機械部品
+
+Electronic parts
+= 電子部品
+
+save.CSF from %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames. Health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon. Close the game first.
+= %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames の save.CSF。体力、サイポイント、酸素、弾薬、ニューロモッド、メディキットなどのアイテム、製作素材、各武器の装填数と状態。先にゲームを終了してください。
+
+Game screen: health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon
+= ゲーム画面: 体力、サイポイント、酸素、弾薬、ニューロモッド、メディキットなどのアイテム、製作素材、各武器の装填数と状態
+
+default_<level>.CSF from %USERPROFILE%\Saved Games\SniperGhostWarrior2\SaveGames. Health, and the ammo, grenades, explosives and medkits you carry. Close the game first.
+= %USERPROFILE%\Saved Games\SniperGhostWarrior2\SaveGames の default_<level>.CSF。体力と、携行中の弾薬、手榴弾、爆薬、メディキット。先にゲームを終了してください。
+
+Game screen: health, and the ammo, grenades, explosives and medkits you carry
+= ゲーム画面: 体力と、携行中の弾薬、手榴弾、爆薬、メディキット
+
+default_main_GlobalData.CSF from %USERPROFILE%\Saved Games\Sniper Ghost Warrior 3\SaveGames. Money, crafting parts, skill points, skills, and the ammo and gadgets in your stash. Close the game first.
+= %USERPROFILE%\Saved Games\Sniper Ghost Warrior 3\SaveGames の default_main_GlobalData.CSF。お金、製作部品、スキルポイント、スキル、保管庫の弾薬とガジェット。先にゲームを終了してください。
+
+Game screen: money, crafting parts, skill points, skills, and the ammo and gadgets in your stash
+= ゲーム画面: お金、製作部品、スキルポイント、スキル、保管庫の弾薬とガジェット
+
+default_main_GlobalData.CSF from <Steam>\userdata\<id>\973580\remote\SaveGames. Money, the three kinds of tokens, and every skill. Close the game first.
+= <Steam>\userdata\<id>\973580\remote\SaveGames の default_main_GlobalData.CSF。お金、3種類のトークン、すべてのスキル。先にゲームを終了してください。
+
+Game screen: money, the three kinds of tokens, and every skill
+= ゲーム画面: お金、3種類のトークン、すべてのスキル
+
+default_main_globaldata.csf from <Steam>\userdata\<id>\1338770\remote\savegames. Money, the three kinds of tokens, and every skill. Close the game first.
+= <Steam>\userdata\<id>\1338770\remote\savegames の default_main_globaldata.csf。お金、3種類のトークン、すべてのスキル。先にゲームを終了してください。
+
+default_main_<mission>.CSF from <Steam>\userdata\<id>\973580\remote\SaveGames. The ammo, grenades and gadgets you carry in this mission. Close the game first.
+= <Steam>\userdata\<id>\973580\remote\SaveGames の default_main_<mission>.CSF。このミッションで携行中の弾薬、手榴弾、ガジェット。先にゲームを終了してください。
+
+Paper cartridges
+= 紙薬莢
+
+Bottles of wine
+= ワインの瓶
+
+Save<number>.sf_pc from <install folder>\sr5\_cloudfolder\saves\SR. Cash, experience, perks and weapon skins. Close the game first.
+= <install folder>\sr5\_cloudfolder\saves\SR の Save<number>.sf_pc。現金、経験値、パーク、武器スキン。先にゲームを終了してください。
+
+Game screen: cash, experience, perks and weapon skins
+= ゲーム画面: 現金、経験値、パーク、武器スキン
+
+Radiance
+= 光輝
+
+Stored weapons
+= 保管中の武器
+
+Save<number>.sav from %LOCALAPPDATA%\LOTF2\Saved\SaveGames. Vigor, the six attributes (the level follows), items, upgrade materials, weapon levels and what is in storage. Close the game first.
+= %LOCALAPPDATA%\LOTF2\Saved\SaveGames の Save<number>.sav。生命力、6つの能力値（レベルは自動で変わります）、アイテム、強化素材、武器のレベル、保管庫の中身。先にゲームを終了してください。
+
+Game screen: vigor, the six attributes (the level follows), items, upgrade materials, weapon levels and what is in storage
+= ゲーム画面: 生命力、6つの能力値（レベルは自動で変わります）、アイテム、強化素材、武器のレベル、保管庫の中身
+
+Rot
+= Rot
+
+Kena
+= Kena
+
+SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, health upgrades, abilities and hats. Close the game first.
+= %LOCALAPPDATA%\Kena\Saved\SaveGames の SaveSlot<number>.sav。クリスタル、Rot、体力の強化、アビリティ、帽子。先にゲームを終了してください。
+
+Game screen: crystals, Rot, health upgrades, abilities and hats
+= ゲーム画面: クリスタル、Rot、体力の強化、アビリティ、帽子
