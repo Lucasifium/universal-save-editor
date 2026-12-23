@@ -57968,54 +57968,6 @@ Game screen: crystals, Rot, health upgrades, abilities and hats
 Ready to use
 = 可直接使用
 
-Supplements
-= 補給品
-
-Binding
-= 膠帶
-
-Canisters
-= 罐子
-
-Health kits
-= 醫療包
-
-Molotovs
-= 燃燒瓶
-
-Shivs
-= 自製小刀
-
-Smoke bombs
-= 煙霧彈
-
-Nail bombs
-= 釘子炸彈
-
-Trap mines
-= 陷阱地雷
-
-Stun bombs
-= 暈眩炸彈
-
-9mm pistol
-= 9毫米手槍
-
-Shorty
-= 短管霰彈槍
-
-Semi-auto rifle
-= 半自動步槍
-
-Double barrel
-= 雙管霰彈槍
-
-Semi-auto pistol
-= 半自動手槍
-
-Military pistol
-= 軍用手槍
-
 Four pieces of a crafting material make one.
 = 製作材料每四份合為一個。
 
@@ -58057,24 +58009,6 @@ Green leaves
 
 Bio points
 = 生化點數
-
-Ceramic
-= 陶瓷
-
-Rubber
-= 橡膠
-
-Small health packs
-= 小型醫療包
-
-Emergency packs
-= 急救包
-
-Boxes of pills
-= 藥盒
-
-Jars of pills
-= 藥瓶
 
 Syringes
 = 注射器
@@ -58708,3 +58642,9 @@ savefile (no extension)
 
 Sets every material in this tab to 99, the most one character can carry.
 = 將此分頁中的所有材料設為 99，即一個角色最多能攜帶的數量。
+
+Ellie
+= 艾莉
+
+Abby
+= 艾比

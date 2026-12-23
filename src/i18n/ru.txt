@@ -57971,54 +57971,6 @@ Game screen: crystals, Rot, health upgrades, abilities and hats
 Ready to use
 = Готовые предметы
 
-Supplements
-= Добавки
-
-Binding
-= Изолента
-
-Canisters
-= Баллоны
-
-Health kits
-= Аптечки
-
-Molotovs
-= Коктейли Молотова
-
-Shivs
-= Заточки
-
-Smoke bombs
-= Дымовые бомбы
-
-Nail bombs
-= Бомбы с гвоздями
-
-Trap mines
-= Мины-ловушки
-
-Stun bombs
-= Оглушающие бомбы
-
-9mm pistol
-= Пистолет 9 мм
-
-Shorty
-= Обрез
-
-Semi-auto rifle
-= Полуавтоматическая винтовка
-
-Double barrel
-= Двустволка
-
-Semi-auto pistol
-= Полуавтоматический пистолет
-
-Military pistol
-= Армейский пистолет
-
 Four pieces of a crafting material make one.
 = Четыре части материала составляют одну единицу.
 
@@ -58060,24 +58012,6 @@ Green leaves
 
 Bio points
 = Биоочки
-
-Ceramic
-= Керамика
-
-Rubber
-= Резина
-
-Small health packs
-= Малые аптечки
-
-Emergency packs
-= Аварийные аптечки
-
-Boxes of pills
-= Коробки таблеток
-
-Jars of pills
-= Банки таблеток
 
 Syringes
 = Шприцы
@@ -58711,3 +58645,9 @@ savefile (no extension)
 
 Sets every material in this tab to 99, the most one character can carry.
 = Устанавливает все материалы на этой вкладке на 99: больше персонаж нести не может.
+
+Ellie
+= Элли
+
+Abby
+= Эбби

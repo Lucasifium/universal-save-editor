@@ -57983,54 +57983,6 @@ Game screen: crystals, Rot, health upgrades, abilities and hats
 Ready to use
 = Kullanıma hazır
 
-Supplements
-= Takviyeler
-
-Binding
-= Bant
-
-Canisters
-= Teneke kutular
-
-Health kits
-= Sağlık kitleri
-
-Molotovs
-= Molotof kokteylleri
-
-Shivs
-= El yapımı bıçaklar
-
-Smoke bombs
-= Sis bombaları
-
-Nail bombs
-= Çivi bombaları
-
-Trap mines
-= Tuzak mayınları
-
-Stun bombs
-= Sersemletme bombaları
-
-9mm pistol
-= 9 mm tabanca
-
-Shorty
-= Kısa tüfek
-
-Semi-auto rifle
-= Yarı otomatik tüfek
-
-Double barrel
-= Çift namlulu
-
-Semi-auto pistol
-= Yarı otomatik tabanca
-
-Military pistol
-= Askeri tabanca
-
 Four pieces of a crafting material make one.
 = Bir üretim malzemesinin dört parçası bir tane eder.
 
@@ -58072,24 +58024,6 @@ Green leaves
 
 Bio points
 = Biyo puanlar
-
-Ceramic
-= Seramik
-
-Rubber
-= Kauçuk
-
-Small health packs
-= Küçük sağlık paketleri
-
-Emergency packs
-= Acil durum paketleri
-
-Boxes of pills
-= Hap kutuları
-
-Jars of pills
-= Hap kavanozları
 
 Syringes
 = Şırıngalar
@@ -58723,3 +58657,9 @@ savefile (no extension)
 
 Sets every material in this tab to 99, the most one character can carry.
 = Bu sekmedeki her malzemeyi 99 yapar; bir karakter en fazla bu kadar taşıyabilir.
+
+Ellie
+= Ellie
+
+Abby
+= Abby

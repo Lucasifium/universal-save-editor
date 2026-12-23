@@ -57977,54 +57977,6 @@ Game screen: crystals, Rot, health upgrades, abilities and hats
 Ready to use
 = 바로 사용 가능
 
-Supplements
-= 보조제
-
-Binding
-= 테이프
-
-Canisters
-= 캔
-
-Health kits
-= 구급상자
-
-Molotovs
-= 화염병
-
-Shivs
-= 수제 칼
-
-Smoke bombs
-= 연막탄
-
-Nail bombs
-= 못 폭탄
-
-Trap mines
-= 함정 지뢰
-
-Stun bombs
-= 기절 폭탄
-
-9mm pistol
-= 9mm 권총
-
-Shorty
-= 쇼티
-
-Semi-auto rifle
-= 반자동 소총
-
-Double barrel
-= 더블 배럴
-
-Semi-auto pistol
-= 반자동 권총
-
-Military pistol
-= 군용 권총
-
 Four pieces of a crafting material make one.
 = 제작 재료는 네 조각이 모여 하나가 됩니다.
 
@@ -58066,24 +58018,6 @@ Green leaves
 
 Bio points
 = 바이오 포인트
-
-Ceramic
-= 세라믹
-
-Rubber
-= 고무
-
-Small health packs
-= 소형 구급 팩
-
-Emergency packs
-= 비상 팩
-
-Boxes of pills
-= 알약 상자
-
-Jars of pills
-= 알약 병
 
 Syringes
 = 주사기
@@ -58717,3 +58651,9 @@ savefile (no extension)
 
 Sets every material in this tab to 99, the most one character can carry.
 = 이 탭의 모든 재료를 99로 맞춥니다. 캐릭터 한 명이 가질 수 있는 최대치입니다.
+
+Ellie
+= 엘리
+
+Abby
+= 애비

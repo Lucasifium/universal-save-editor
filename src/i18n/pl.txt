@@ -57974,54 +57974,6 @@ Game screen: crystals, Rot, health upgrades, abilities and hats
 Ready to use
 = Gotowe do użycia
 
-Supplements
-= Suplementy
-
-Binding
-= Taśma
-
-Canisters
-= Puszki
-
-Health kits
-= Apteczki
-
-Molotovs
-= Koktajle Mołotowa
-
-Shivs
-= Noże domowej roboty
-
-Smoke bombs
-= Bomby dymne
-
-Nail bombs
-= Bomby z gwoździami
-
-Trap mines
-= Miny pułapki
-
-Stun bombs
-= Bomby ogłuszające
-
-9mm pistol
-= Pistolet 9 mm
-
-Shorty
-= Obrzyn
-
-Semi-auto rifle
-= Karabin półautomatyczny
-
-Double barrel
-= Dwururka
-
-Semi-auto pistol
-= Pistolet półautomatyczny
-
-Military pistol
-= Pistolet wojskowy
-
 Four pieces of a crafting material make one.
 = Cztery części materiału rzemieślniczego dają jeden.
 
@@ -58063,24 +58015,6 @@ Green leaves
 
 Bio points
 = Biopunkty
-
-Ceramic
-= Ceramika
-
-Rubber
-= Guma
-
-Small health packs
-= Małe apteczki
-
-Emergency packs
-= Pakiety ratunkowe
-
-Boxes of pills
-= Pudełka tabletek
-
-Jars of pills
-= Słoiki tabletek
 
 Syringes
 = Strzykawki
@@ -58714,3 +58648,9 @@ savefile (no extension)
 
 Sets every material in this tab to 99, the most one character can carry.
 = Ustawia każdy materiał w tej karcie na 99, czyli tyle, ile najwięcej może nieść postać.
+
+Ellie
+= Ellie
+
+Abby
+= Abby

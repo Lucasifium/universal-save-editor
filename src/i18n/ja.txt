@@ -57981,54 +57981,6 @@ Game screen: crystals, Rot, health upgrades, abilities and hats
 Ready to use
 = すぐ使えるもの
 
-Supplements
-= サプリメント
-
-Binding
-= テープ
-
-Canisters
-= 缶
-
-Health kits
-= 回復キット
-
-Molotovs
-= 火炎瓶
-
-Shivs
-= 手製ナイフ
-
-Smoke bombs
-= 煙幕爆弾
-
-Nail bombs
-= 釘爆弾
-
-Trap mines
-= 罠地雷
-
-Stun bombs
-= スタン爆弾
-
-9mm pistol
-= 9mmピストル
-
-Shorty
-= ショーティー
-
-Semi-auto rifle
-= セミオートライフル
-
-Double barrel
-= ダブルバレル
-
-Semi-auto pistol
-= セミオートピストル
-
-Military pistol
-= 軍用ピストル
-
 Four pieces of a crafting material make one.
 = クラフト素材は4つの欠片で1個になります。
 
@@ -58070,24 +58022,6 @@ Green leaves
 
 Bio points
 = バイオポイント
-
-Ceramic
-= セラミック
-
-Rubber
-= ゴム
-
-Small health packs
-= 小さな回復パック
-
-Emergency packs
-= 緊急パック
-
-Boxes of pills
-= 薬の箱
-
-Jars of pills
-= 薬の瓶
 
 Syringes
 = 注射器
@@ -58721,3 +58655,9 @@ savefile (no extension)
 
 Sets every material in this tab to 99, the most one character can carry.
 = このタブの素材をすべて99にします。1人のキャラクターが持てる上限です。
+
+Ellie
+= エリー
+
+Abby
+= アビー
