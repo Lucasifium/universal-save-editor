@@ -672,4 +672,12 @@ mod tests {
             assert!(parse(&d[..n]).is_none());
         }
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("dawn_save", &dawn_save(), 30);
+        crate::edit_fuzz::edits_hold("alert_save", &alert_save(), 30);
+        crate::edit_fuzz::edits_hold("generals_save", &generals_save(), 30);
+    }
 }

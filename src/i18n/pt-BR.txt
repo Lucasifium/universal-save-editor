@@ -1926,6 +1926,750 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Procurar de novo nos discos
 
+# data/games, indies 24
+
+*.sav from %LOCALAPPDATA%\\RoboCop\\Saved\\SaveGames. Free skill points, all eight skills, OCP batteries, pipe bombs and ammo, in the game and Unfinished Business. Close the game first.
+= *.sav de %LOCALAPPDATA%\RoboCop\Saved\SaveGames. Pontos de habilidade livres, as oito habilidades, baterias OCP, bombas de cano e munição, no jogo e em Unfinished Business. Feche o jogo primeiro.
+
+Case
+= Caso
+
+Case score
+= Pontuação do caso
+
+Cobra assault cannon rounds
+= Munição do canhão de assalto Cobra
+
+Compass pieces
+= Peças da bússola
+
+Crates collected
+= Caixas coletadas
+
+DODO_SAVE.sav from %LOCALAPPDATA%\\DodoPeak\\Saved\\SaveGames. Coins, the highest level unlocked, and the stars and best time of every level. Close the game first.
+= DODO_SAVE.sav de %LOCALAPPDATA%\DodoPeak\Saved\SaveGames. Moedas, a fase mais alta desbloqueada, e as estrelas e o melhor tempo de cada fase. Feche o jogo primeiro.
+
+
+Deduction
+= Dedução
+
+Dodo
+= Dodô
+
+Enemies drowned
+= Inimigos afogados
+
+Fullness
+= Saciedade
+
+
+Game screen: coins, the highest level unlocked, and the stars and best time of every level
+= Tela do jogo: moedas, a fase mais alta desbloqueada, e as estrelas e o melhor tempo de cada fase
+
+Game screen: free skill points, all eight skills, OCP batteries, pipe bombs and ammo, in the game and Unfinished Business
+= Tela do jogo: pontos de habilidade livres, as oito habilidades, baterias OCP, bombas de cano e munição, no jogo e em Unfinished Business
+
+Game screen: impas, nights played, wolf pups, compass pieces and defeated bosses
+= Tela do jogo: impas, noites jogadas, filhotes de lobo, peças da bússola e chefes derrotados
+
+Game screen: level, experience, skill points, and the energy, fullness and happiness of every visitor
+= Tela do jogo: nível, experiência, pontos de habilidade, e a energia, saciedade e felicidade de cada visitante
+
+Game screen: the score of the case
+= Tela do jogo: a pontuação do caso
+
+Game screen: unlocked levels and found journals
+= Tela do jogo: fases desbloqueadas e diários encontrados
+
+Highest level unlocked
+= Fase mais alta desbloqueada
+
+Impas
+= Impas
+
+Impas at once
+= Impas ao mesmo tempo
+
+Island 1
+= Ilha 1
+
+Island 2
+= Ilha 2
+
+Island 3
+= Ilha 3
+
+Journal 1 found
+= Diário 1 encontrado
+
+Journal 2 found
+= Diário 2 encontrado
+
+Journal 3 found
+= Diário 3 encontrado
+
+Journal 4 found
+= Diário 4 encontrado
+
+Journal 5 found
+= Diário 5 encontrado
+
+Journal 6 found
+= Diário 6 encontrado
+
+Journals
+= Diários
+
+Level 1 unlocked
+= Fase 1 desbloqueada
+
+Level 2 unlocked
+= Fase 2 desbloqueada
+
+Level 3 unlocked
+= Fase 3 desbloqueada
+
+Level 4 unlocked
+= Fase 4 desbloqueada
+
+Level 5 unlocked
+= Fase 5 desbloqueada
+
+Level 6 unlocked
+= Fase 6 desbloqueada
+
+Level 7 unlocked
+= Fase 7 desbloqueada
+
+
+Minigun rounds
+= Munição de minigun
+
+Murphy
+= Murphy
+
+Nights played
+= Noites jogadas
+
+OCP batteries
+= Baterias OCP
+
+Psychology
+= Psicologia
+
+SaveData<number>.save from %USERPROFILE%\\AppData\\LocalLow\\Outright Games Ltd\\Hotel Transylvania 3. Impas, nights played, wolf pups, compass pieces and defeated bosses. Close the game first.
+= SaveData<number>.save de %USERPROFILE%\AppData\LocalLow\Outright Games Ltd\Hotel Transylvania 3. Impas, noites jogadas, filhotes de lobo, peças da bússola e chefes derrotados. Feche o jogo primeiro.
+
+Scanning
+= Escaneamento
+
+
+Visitors
+= Visitantes
+
+Wolf pups found
+= Filhotes de lobo encontrados
+
+game.save from %USERPROFILE%\\AppData\\LocalLow\\BubbleStudio\\HavenPark. Level, experience, skill points, and the energy, fullness and happiness of every visitor. Close the game first.
+= game.save de %USERPROFILE%\AppData\LocalLow\BubbleStudio\HavenPark. Nível, experiência, pontos de habilidade, e a energia, saciedade e felicidade de cada visitante. Feche o jogo primeiro.
+
+save.drq from %USERPROFILE%\\AppData\\LocalLow\\Unfold Games\\DARQ. Unlocked levels and found journals. Close the game first.
+= save.drq de %USERPROFILE%\AppData\LocalLow\Unfold Games\DARQ. Fases desbloqueadas e diários encontrados. Feche o jogo primeiro.
+
+save<number>.txt from %USERPROFILE%\\AppData\\LocalLow\\Mediatonic\\Murder by Numbers. The score of the case. Close the game first.
+= save<number>.txt de %USERPROFILE%\AppData\LocalLow\Mediatonic\Murder by Numbers. A pontuação do caso. Feche o jogo primeiro.
+
+# data/games, indies 23
+
+
+*.sav from Saved Games\\Avowed. The six attributes, health, essence, the count of every stack in the bag and the quality of weapons and armor. Close the game first.
+= *.sav de Saved Games\Avowed. Os seis atributos, vida, essência, a quantidade de cada pilha na bolsa e a qualidade de armas e armaduras. Feche o jogo primeiro.
+
+0.sav from Saved Games\\LostSoulAside\\<account>. Skill points, health and the count of every consumable you carry. Close the game first.
+= 0.sav de Saved Games\LostSoulAside\<account>. Pontos de habilidade, vida e a quantidade de cada consumível que você carrega. Feche o jogo primeiro.
+
+3D glasses
+= Óculos 3D
+
+<level>.gds from %APPDATA%\\intravenous\\savegames. Health, saves left, damage, enemy sight, noise and other difficulty settings, and statistics. Close the game first.
+= <level>.gds de %APPDATA%\intravenous\savegames. Vida, salvamentos restantes, dano, visão dos inimigos, ruído e outras opções de dificuldade, e estatísticas. Feche o jogo primeiro.
+
+ADA
+= ADA
+
+Ally levels
+= Níveis dos aliados
+
+Ammo of the first weapon
+= Munição da primeira arma
+
+Anti-cubes
+= Anticubos
+
+April
+= April
+
+
+Asphalt paved
+= Asfalto aplicado
+
+Assist shards
+= Fragmentos de assistência
+
+Attack power
+= Attack power
+
+BTC
+= BTC
+
+Barista
+= Barista
+
+Battle upgrades
+= Melhorias de batalha
+
+Biome
+= Bioma
+
+Blast cache
+= Reserva explosiva
+
+Bodies found
+= Corpos encontrados
+
+Bridges built
+= Pontes construídas
+
+CASaveData.xml from AppData\\LocalLow\\<developer>\\ChickenAssassin. Souls, level, experience, combat stats and the level of every upgrade. Close the game first.
+= CASaveData.xml de AppData\LocalLow\<developer>\ChickenAssassin. Almas, nível, experiência, atributos de combate e o nível de cada melhoria. Feche o jogo primeiro.
+
+CEO
+= CEO
+
+Café
+= Café
+
+Café rating
+= Avaliação do café
+
+Caroline
+= Caroline
+
+Cash register
+= Caixa registradora
+
+Claire
+= Claire
+
+Combat med
+= Medicina de combate
+
+Company experience
+= Experiência da empresa
+
+CompleteSave from %LOCALAPPDATA%\\Saber\\RoadCraftGame\\storage\\steam\\user\\<account>\\Main\\save\\SLOT_<number>. Company name, money, company experience, recovery coins of every map and statistics. Close the game first.
+= CompleteSave de %LOCALAPPDATA%\Saber\RoadCraftGame\storage\steam\user\<account>\Main\save\SLOT_<number>. Nome da empresa, dinheiro, experiência da empresa, moedas de recuperação de cada mapa e estatísticas. Feche o jogo primeiro.
+
+ConSaveSlot1_1766042817.save from AppData\\LocalLow\\bluebackpack\\CONSTANCE\\Saves\\Prod\\<account>\\ConSaveSlot1. Glimmer, lightstones, erasers and health. Close the game first.
+= ConSaveSlot1_1766042817.save de AppData\LocalLow\bluebackpack\CONSTANCE\Saves\Prod\<account>\ConSaveSlot1. Vislumbres, pedras de luz, borrachas e vida. Feche o jogo primeiro.
+
+Constance
+= Constance
+
+Corruption cleanse
+= Purificação de corrupção
+
+Costs
+= Custos
+
+Credimax
+= Credimax
+
+Cube bits
+= Pedaços de cubo
+
+Cubes
+= Cubos
+
+Cure progress (%)
+= Progresso da cura (%)
+
+Damage dealt by the player
+= Dano causado pelo jogador
+
+Damage shards
+= Fragmentos de dano
+
+Damage taken by the player
+= Dano recebido pelo jogador
+
+Damage to marked enemies
+= Dano a inimigos marcados
+
+Dandara
+= Dandara
+
+Dash charges
+= Cargas de arrancada
+
+Decryptors
+= Decodificadores
+
+Defense power
+= Poder de defesa
+
+Drill
+= Broca
+
+Dual wielding
+= Empunhadura dupla
+
+Dynamic refill
+= Recarga dinâmica
+
+EOS
+= EOS
+
+Elder fragments
+= Fragmentos anciões
+
+Enemies with radios
+= Inimigos com rádio
+
+Enemy sight range
+= Alcance de visão dos inimigos
+
+Energy flask level
+= Nível do frasco de energia
+
+Energy flasks
+= Frascos de energia
+
+Erasers
+= Borrachas
+
+Expanded holster
+= Coldre ampliado
+
+Expanded memory
+= Memória expandida
+
+Extra agility
+= Agilidade extra
+
+Extra cost of abilities
+= Custo extra das habilidades
+
+Extra cost of symptoms
+= Custo extra dos sintomas
+
+Extra cost of transmissions
+= Custo extra das transmissões
+
+Extra endurance
+= Resistência extra
+
+Extra mind
+= Mente extra
+
+Extra strength
+= Força extra
+
+Finished with 32 cubes
+= Concluído com 32 cubos
+
+Finished with 64 cubes
+= Concluído com 64 cubos
+
+First weapon
+= Primeira arma
+
+First-person view
+= Visão em primeira pessoa
+
+Flasks
+= Frascos
+
+Force Fury
+= Fúria da Força
+
+Force points
+= Pontos da Força
+
+Fortune tokens
+= Fichas da fortuna
+
+Game screen: DNA points, cure progress and the extra costs of transmissions, symptoms and abilities
+= Tela do jogo: pontos de DNA, progresso da cura e custos extras de transmissões, sintomas e habilidades
+
+Game screen: Electrum, blueprints and the permanent upgrades you bought
+= Tela do jogo: eletro, projetos e as melhorias permanentes compradas
+
+Game screen: Force points and Force Fury of every slot, and the costumes and saber crystals of the slot being played
+= Tela do jogo: pontos da Força e Fúria da Força de cada espaço, e os trajes e cristais de sabre do espaço em uso
+
+Game screen: Pleas of the Salt, health, energy and flasks
+= Tela do jogo: súplicas do sal, vida, energia e frascos
+
+Game screen: Void coins, Voidium, Decryptors, health, ammo and every permanent upgrade
+= Tela do jogo: moedas do vazio, Voidium, decodificadores, vida, munição e todas as melhorias permanentes
+
+Game screen: Wildstones, which buy new decks and upgrades
+= Tela do jogo: pedras selvagens, que compram novos baralhos e melhorias
+
+Game screen: armor, ammo, grenades and dual wielding
+= Tela do jogo: armadura, munição, granadas e empunhadura dupla
+
+Game screen: coins, extra hearts, tentacles, runs and new game plus of all three slots, and Mary's mode
+= Tela do jogo: moedas, corações extras, tentáculos, partidas e novo jogo+ dos três espaços, e o modo da Mary
+
+Game screen: coins, golden feathers, sticks and shells
+= Tela do jogo: moedas, penas douradas, gravetos e conchas
+
+Game screen: company name, money, company experience, recovery coins of every map and statistics
+= Tela do jogo: nome da empresa, dinheiro, experiência da empresa, moedas de recuperação de cada mapa e estatísticas
+
+Game screen: crystals, spirit and statistics
+= Tela do jogo: cristais, espírito e estatísticas
+
+
+Game screen: glimmer, lightstones, erasers and health
+= Tela do jogo: vislumbres, pedras de luz, borrachas e vida
+
+Game screen: gold, golden keys, heart containers, golden amber, royal meat, lobotomizers, Halloween tickets, new game plus, kills and deaths
+= Tela do jogo: ouro, chaves douradas, recipientes de coração, âmbar dourado, carne real, lobotomizadores, ingressos de Halloween, novo jogo+, abates e mortes
+
+Game screen: health, item counts, loaded ammo and statistics
+= Tela do jogo: vida, quantidade de itens, munição carregada e estatísticas
+
+Game screen: health, saves left, damage, enemy sight, noise and other difficulty settings, and statistics
+= Tela do jogo: vida, salvamentos restantes, dano, visão dos inimigos, ruído e outras opções de dificuldade, e estatísticas
+
+Game screen: keys, cubes, anti-cubes, cube bits, owls, heart cubes, first-person view and 3D glasses
+= Tela do jogo: chaves, cubos, anticubos, pedaços de cubo, corujas, cubos de coração, visão em primeira pessoa e óculos 3D
+
+Game screen: level, experience, skill points, money, ammo, upgrades, weapon slots and the gear you carry, with gear codes to copy and add
+= Tela do jogo: nível, experiência, pontos de habilidade, dinheiro, munição, melhorias, espaços de arma e o equipamento que você carrega, com códigos de equipamento para copiar e adicionar
+
+Game screen: money, dynamite, lamps, battery, health and the levels of drill, jetpack, battery and inventory
+= Tela do jogo: dinheiro, dinamite, lâmpadas, bateria, vida e os níveis da broca, da mochila a jato, da bateria e do inventário
+
+Game screen: money, lives, health, armor, ammo, speed and unlocked dash, grenades and special weapons
+= Tela do jogo: dinheiro, vidas, saúde, armadura, munição, velocidade e investida, granadas e armas especiais desbloqueadas
+
+Game screen: money, tip box, cash registers, café rating, ability points, abilities, needs and coins
+= Tela do jogo: dinheiro, caixa de gorjetas, caixas registradoras, avaliação do café, pontos de habilidade, habilidades, necessidades e criptomoedas
+
+Game screen: shards, elder fragments and play time of all three slots
+= Tela do jogo: fragmentos, fragmentos anciões e tempo de jogo dos três espaços
+
+Game screen: skill points, health and the count of every consumable you carry
+= Tela do jogo: pontos de habilidade, vida e a quantidade de cada consumível que você carrega
+
+Game screen: skulls, gold skulls and rift points kept for the next mission
+= Tela do jogo: caveiras, caveiras de ouro e pontos da fenda para a próxima missão
+
+Game screen: souls, level, experience, combat stats and the level of every upgrade
+= Tela do jogo: almas, nível, experiência, atributos de combate e o nível de cada melhoria
+
+Game screen: the six attributes, health, essence, the count of every stack in the bag and the quality of weapons and armor
+= Tela do jogo: os seis atributos, vida, essência, a quantidade de cada pilha na bolsa e a qualidade de armas e armaduras
+
+Game screen: wisdom, tokens, combat shards, the day and the level of every ally
+= Tela do jogo: sabedoria, fichas, fragmentos de combate, o dia e o nível de cada aliado
+
+GameSaveNew.mountain from %USERPROFILE%\\AppData\\LocalLow\\adamgryu\\A Short Hike. Coins, golden feathers, sticks and shells. Close the game first.
+= GameSaveNew.mountain de %USERPROFILE%\AppData\LocalLow\adamgryu\A Short Hike. Moedas, penas douradas, gravetos e conchas. Feche o jogo primeiro.
+
+
+Glimmer
+= Vislumbres
+
+Gold skulls
+= Caveiras de ouro
+
+Golden amber
+= Âmbar dourado
+
+Golden feathers
+= Penas douradas
+
+Gomez
+= Gomez
+
+Gun noise
+= Ruído das armas
+
+Gut
+= Tripa
+
+Halloween tickets
+= Ingressos de Halloween
+
+Healing after a fight
+= Cura após um combate
+
+Health flask level
+= Nível do frasco de vida
+
+Health modulator
+= Modulador de vida
+
+Heart containers
+= Recipientes de coração
+
+Heart cubes
+= Cubos de coração
+
+Implant rerolls
+= Novos sorteios de implantes
+
+Instant death
+= Morte instantânea
+
+Knocked out
+= Nocauteados
+
+LEC_TFU2.BIN from Documents\\LucasArts\\Star Wars The Force Unleashed 2\\Saves. Force points and Force Fury of every slot, and the costumes and saber crystals of the slot being played. Close the game first.
+= LEC_TFU2.BIN de Documents\LucasArts\Star Wars The Force Unleashed 2\Saves. Pontos da Força e Fúria da Força de cada espaço, e os trajes e cristais de sabre do espaço em uso. Feche o jogo primeiro.
+
+Lamps
+= Lâmpadas
+
+Lightstones
+= Pedras de luz
+
+LimaSaveGame.sav from %LOCALAPPDATA%\\<game>\\Saved\\SaveGames. Void coins, Voidium, Decryptors, health, ammo and every permanent upgrade. Close the game first.
+= LimaSaveGame.sav de %LOCALAPPDATA%\<game>\Saved\SaveGames. Moedas do vazio, Voidium, decodificadores, vida, munição e todas as melhorias permanentes. Feche o jogo primeiro.
+
+Loaded ammo
+= Munição carregada
+
+Loadout
+= Equipamento
+
+Lobotomizers
+= Lobotomizadores
+
+Loot recalibrator
+= Recalibrador de saque
+
+Lore found
+= Histórias encontradas
+
+MainSave.sav from %LOCALAPPDATA%\\DiggingGame\\Saved\\SaveGames. Money, dynamite, lamps, battery, health and the levels of drill, jetpack, battery and inventory. Close the game first.
+= MainSave.sav de %LOCALAPPDATA%\DiggingGame\Saved\SaveGames. Dinheiro, dinamite, lâmpadas, bateria, vida e os níveis da broca, da mochila a jato, da bateria e do inventário. Feche o jogo primeiro.
+
+Mary's mode
+= Modo da Mary
+
+Max grenades
+= Máx. de granadas
+
+Max shield
+= Max shield
+
+Mean McCluckin
+= Mean McCluckin
+
+Med core
+= Núcleo médico
+
+Medkits used
+= Kits médicos usados
+
+Mondo Gecko
+= Mondo Gecko
+
+Most energy flasks
+= Máx. de frascos de energia
+
+Most health flasks
+= Máx. de frascos de vida
+
+Munitions augmentor
+= Ampliador de munição
+
+Mutagen pollution
+= Poluição por mutagênico
+
+MutantsSaveData1 from AppData\\LocalLow\\aheartfulofgames\\mutants_unleashed. Wisdom, tokens, combat shards, the day and the level of every ally. Close the game first.
+= MutantsSaveData1 de AppData\LocalLow\aheartfulofgames\mutants_unleashed. Sabedoria, fichas, fragmentos de combate, o dia e o nível de cada aliado. Feche o jogo primeiro.
+
+New game plus
+= New game plus
+
+Owls
+= Corujas
+
+Paint pieces
+= Pedaços de tinta
+
+PathlessSave_ManualSave<number>.sav from %LOCALAPPDATA%\\Pathless\\Saved\\SaveGames. Crystals, spirit and statistics. Close the game first.
+= PathlessSave_ManualSave<number>.sav de %LOCALAPPDATA%\Pathless\Saved\SaveGames. Cristais, espírito e estatísticas. Feche o jogo primeiro.
+
+PlayerProfile1.sav from <game folder>\\OMDD\\Saved\\SaveGames. Skulls, gold skulls and rift points kept for the next mission. Close the game first.
+= PlayerProfile1.sav de <game folder>\OMDD\Saved\SaveGames. Caveiras, caveiras de ouro e pontos da fenda para a próxima missão. Feche o jogo primeiro.
+
+Pleas of the Salt
+= Súplicas do Sal
+
+Podcast host
+= Apresentador de podcast
+
+Polaroids
+= Polaroids
+
+Profile.sav from %LOCALAPPDATA%\\Solitairica\\Saved\\SaveGames. Wildstones, which buy new decks and upgrades. Close the game first.
+= Profile.sav de %LOCALAPPDATA%\Solitairica\Saved\SaveGames. Pedras selvagens, que compram novos baralhos e melhorias. Feche o jogo primeiro.
+
+Pyromaniac
+= Piromaníaco
+
+Pyrotechnic
+= Pirotecnia
+
+Quicksaves
+= Salvamentos rápidos
+
+Ray Fillet
+= Ray Fillet
+
+Recovery coins
+= Moedas de recuperação
+
+Recycler
+= Reciclador
+
+Resource upgrades
+= Melhorias de recursos
+
+Resources recycled
+= Recursos reciclados
+
+Rift points kept for the next mission
+= Pontos da fenda para a próxima missão
+
+Roads built
+= Estradas construídas
+
+Royal meat
+= Carne real
+
+SAVE_GAME.sav from %USERPROFILE%\\AppData\\LocalLow\\Thunder Lotus Games\\Sundered. Shards, elder fragments and play time of all three slots. Close the game first.
+= SAVE_GAME.sav de %USERPROFILE%\AppData\LocalLow\Thunder Lotus Games\Sundered. Fragmentos, fragmentos anciões e tempo de jogo dos três espaços. Feche o jogo primeiro.
+
+Saber crystals
+= Cristais de sabre
+
+SaveSlot0 from %APPDATA%\\FEZ. Keys, cubes, anti-cubes, cube bits, owls, heart cubes, first-person view and 3D glasses. Close the game first.
+= SaveSlot0 de %APPDATA%\FEZ. Chaves, cubos, anticubos, pedaços de cubo, corujas, cubos de coração, visão em primeira pessoa e óculos 3D. Feche o jogo primeiro.
+
+SaveSlot_01.sav from %LOCALAPPDATA%\\Deadlink\\Saved\\SaveGames. Electrum, blueprints and the permanent upgrades you bought. Close the game first.
+= SaveSlot_01.sav de %LOCALAPPDATA%\Deadlink\Saved\SaveGames. Eletro, projetos e as melhorias permanentes compradas. Feche o jogo primeiro.
+
+Saves left
+= Salvamentos restantes
+
+Saves per level
+= Salvamentos por fase
+
+Scavenger
+= Coletor
+
+Second cash register
+= Segunda caixa registradora
+
+Second weapon in both hands
+= Segunda arma nas duas mãos
+
+Shards gathered in total
+= Total de fragmentos coletados
+
+Slot1.banana from AppData\\LocalLow\\Long Hat House\\Dandara. Pleas of the Salt, health, energy and flasks. Close the game first.
+= Slot1.banana de AppData\LocalLow\Long Hat House\Dandara. Súplicas do sal, vida, energia e frascos. Feche o jogo primeiro.
+
+Slot<number>.sav from %LOCALAPPDATA%\\<game>\\Saved\\SaveGames. Health, item counts, loaded ammo and statistics. Close the game first.
+= Slot<number>.sav de %LOCALAPPDATA%\<game>\Saved\SaveGames. Vida, quantidade de itens, munição carregada e estatísticas. Feche o jogo primeiro.
+
+Soul rate
+= Taxa de almas
+
+Splinter
+= Splinter
+
+Stack overflow
+= Estouro de pilha
+
+Starting credits
+= Créditos iniciais
+
+
+Supply crate module
+= Módulo de caixas de suprimentos
+
+Talismans shot
+= Talismãs acertados
+
+Techie
+= Técnico
+
+Tentacles
+= Tentáculos
+
+Times the eagle was petted
+= Carinhos na águia
+
+Tip box
+= Caixa de gorjetas
+
+Turtles
+= Tartarugas
+
+Unlocks.sav from %LOCALAPPDATA%\\CPPFPS\\Saved\\SaveGames. Armor, ammo, grenades and dual wielding. Close the game first.
+= Unlocks.sav de %LOCALAPPDATA%\CPPFPS\Saved\SaveGames. Armadura, munição, granadas e empunhadura dupla. Feche o jogo primeiro.
+
+Vehicles owned
+= Veículos possuídos
+
+Velociboost
+= Velociboost
+
+Void coins
+= Moedas do vazio
+
+Voidium
+= Voidium
+
+Wildstones
+= Pedras selvagens
+
+Wingnut
+= Wingnut
+
+XLM
+= XLM
+
+XRP
+= XRP
+
+glSoloSave<number>.spook from %USERPROFILE%\\AppData\\LocalLow\\MrPink\\GoldenLight. Gold, golden keys, heart containers, golden amber, royal meat, lobotomizers, Halloween tickets, new game plus, kills and deaths. Close the game first.
+= glSoloSave<number>.spook de %USERPROFILE%\AppData\LocalLow\MrPink\GoldenLight. Ouro, chaves douradas, recipientes de coração, âmbar dourado, carne real, lobotomizadores, ingressos de Halloween, novo jogo+, abates e mortes. Feche o jogo primeiro.
+
+
+minit_v1.sav from %LOCALAPPDATA%\\minitGMS2\\minitSaves. Coins, extra hearts, tentacles, runs and new game plus of all three slots, and Mary's mode. Close the game first.
+= minit_v1.sav de %LOCALAPPDATA%\minitGMS2\minitSaves. Moedas, corações extras, tentáculos, partidas e novo jogo+ dos três espaços, e o modo da Mary. Feche o jogo primeiro.
+
+
+save-data.save from %USERPROFILE%\\AppData\\LocalLow\\<developer>\\ICS2. Money, tip box, cash registers, café rating, ability points, abilities, needs and coins. Close the game first.
+= save-data.save de %USERPROFILE%\AppData\LocalLow\<developer>\ICS2. Dinheiro, caixa de gorjetas, caixas registradoras, avaliação do café, pontos de habilidade, habilidades, necessidades e criptomoedas. Feche o jogo primeiro.
+
+save<number>.es3 from %USERPROFILE%\\AppData\\LocalLow\\<developer>\\Wildcat Gun Machine. Money, lives, health, armor, ammo, speed and unlocked dash, grenades and special weapons. Close the game first.
+= save<number>.es3 de %USERPROFILE%\AppData\LocalLow\<developer>\Wildcat Gun Machine. Dinheiro, vidas, saúde, armadura, munição, velocidade e investida, granadas e armas especiais desbloqueadas. Feche o jogo primeiro.
+
+save_<number>.dat from %LOCALAPPDATA%\\Ndemic Creations\\Plague Inc. Evolved\\Saves. DNA points, cure progress and the extra costs of transmissions, symptoms and abilities. Close the game first.
+= save_<number>.dat de %LOCALAPPDATA%\Ndemic Creations\Plague Inc. Evolved\Saves. Pontos de DNA, progresso da cura e custos extras de transmissões, sintomas e habilidades. Feche o jogo primeiro.
+
 # data/games, indies 22
 
 <captain>.json from AppData\\LocalLow\\Failbetter Games\\Sunless Sea\\saves. Echoes, fuel, supplies, crew, hull, terror and the captain's five stats. Close the game first.
@@ -64650,6 +65394,45 @@ Sanity upgrades
 Dark Shrine weapons
 = Armas do Santuário Sombrio
 
+# Disney Bolt
+
+Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
+= Arquivos Saved Game de %APPDATA%\Disney Interactive Studios\Disney Bolt\storage. Melhorias de vida, melhorias de energia e minijogos. Feche o jogo antes.
+Game screen: health upgrades, power upgrades and mini-games
+= Amelhorias de vida, melhorias de energia e minijogos
+Power upgrades (Bolt)
+= Melhorias de energia (Bolt)
+Power upgrades (Penny)
+= Melhorias de energia (Penny)
+
+# Spider-Man: Friend or Foe
+
+SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
+= Arquivos SavedGame de Documents\Activision\Spider-Man FoF\Saved Games. Fichas de tecnologia e melhorias dos parceiros. Feche o jogo antes.
+Game screen: tech tokens and sidekick upgrades
+= tfichas de tecnologia e melhorias dos parceiros
+Tech tokens
+= Fichas de tecnologia
+Sidekicks
+= Parceiros
+Tangaroa
+= Tangaroa
+Egypt
+= Egito
+Transylvania
+= Transilvânia
+Nepal
+= Nepal
+Silver Sable
+= Silver Sable
+Prowler
+= Gatuno
+Black Cat
+= Gata Negra
+Doctor Octopus
+= Doutor Octopus
+Venom
+= Venom
 *.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons. Close the game first.
 = *.savegame de %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Dinheiro, vida, armadura, materiais de fabricação e a munição na bolsa e nas armas. Feche o jogo primeiro.
 

@@ -19,7 +19,7 @@
 //! - NBA 2K Playgrounds 2: the SHA-1 and the size of the Unreal save that follows.
 //! - Two Point Hospital and Campus: see `two_point`.
 //! - Fight'N Rage: gzip with old bytes left after its end.
-//! - Disney Infinity, Mercenaries 2, Neverend, Deep Sky Derelicts: see the modules named after them.
+//! - Disney Infinity, Mercenaries 2, Neverend, Deep Sky Derelicts, The Force Unleashed II: see the modules named after them.
 //! - Punch Club 2: XOR with a key text over a tree of values (see `gk`).
 
 use super::wasteland3::{lzf_compress, lzf_inflate};
@@ -70,6 +70,16 @@ pub enum Frame {
     DeepSky(Arc<Vec<u8>>),
     /// The whole file.
     LostCastle(Arc<Vec<u8>>),
+    /// The whole file.
+    ForceUnleashed2(Arc<Vec<u8>>),
+    Constance,
+    /// The whole file.
+    /// The whole file.
+    SizeLz4(Arc<Vec<u8>>),
+    /// The whole file.
+    Plague(Arc<Vec<u8>>),
+    /// The whole file.
+    Pathless(Arc<Vec<u8>>),
 }
 
 impl Frame {
@@ -95,6 +105,11 @@ impl Frame {
             Frame::Neverend(_) => "Neverend save (zlib)",
             Frame::DeepSky(_) => "Deep Sky Derelicts save (gzip)",
             Frame::LostCastle(_) => "Lost Castle save (JSON and more)",
+            Frame::ForceUnleashed2(_) => "The Force Unleashed II save (XOR)",
+            Frame::Constance => "Constance save (XOR)",
+            Frame::SizeLz4(_) => "LZ4",
+            Frame::Pathless(_) => "The Pathless save (SHA-1, zlib)",
+            Frame::Plague(_) => "Base64 LZF",
         }
     }
 }
@@ -121,6 +136,10 @@ pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
         [b't', b'p', b'c' | b'h', b'l' | b'm' | b'p', ..] => super::two_point::open(d).map(|x| (Frame::TwoPoint(Arc::new(d.to_vec())), x)),
         [0x1F, 0x8B, 8, ..] => gzip_leftover(d),
         [0xE3, 0x7B, 0xCF, 0x18, ..] => super::neverend::open(d).map(|x| (Frame::Neverend(Arc::new(d.to_vec())), x)),
+        [0xD0, 0xE4, 0xF0, 0xF0, ..] => super::force_unleashed::open(d).map(|x| (Frame::ForceUnleashed2(Arc::new(d.to_vec())), x)),
+        [0x10, 0x53, 0x67, 0x08, 0x02, 0x89, 0x26, 0xB0, ..] => pathless(d).map(|x| (Frame::Pathless(Arc::new(d.to_vec())), x)),
+        [_, _, b'Z', b'l', ..] if super::plague::looks(d) => super::plague::open(d).map(|x| (Frame::Plague(Arc::new(d.to_vec())), x)),
+        [b'X', b'o', b'r', b'n', ..] => super::constance::open(d).map(|x| (Frame::Constance, x)),
         [b'S', b'D', b'S', b'D', ..] => super::deep_sky::open(d).map(|x| (Frame::DeepSky(Arc::new(d.to_vec())), x)),
         _ if d.len() == super::lenjson::LOST_CASTLE => super::lenjson::open_first(d).map(|x| (Frame::LostCastle(Arc::new(d.to_vec())), x)),
         _ if d.get(64..68) == Some(b"CMP1") => super::disney_infinity::open(d).map(|x| (Frame::DisneyInfinity(Arc::new(d.to_vec())), x)),
@@ -131,7 +150,7 @@ pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
             let plain = xor(d);
             super::gk::looks(&plain).then_some((Frame::PunchClub2, plain))
         }
-        _ => learn_true(d),
+        _ => learn_true(d).or_else(|| size_lz4(d)),
     }
 }
 
@@ -192,6 +211,12 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
         Frame::Neverend(old) => super::neverend::pack(old, d),
         Frame::DeepSky(old) => super::deep_sky::pack(old, d),
         Frame::LostCastle(old) => super::lenjson::pack_first(old, d),
+        Frame::ForceUnleashed2(old) => super::force_unleashed::pack(old, d),
+        Frame::Constance => Ok(super::constance::pack(d)),
+        Frame::Pathless(old) => pack_pathless(old, d),
+        // A file that was not changed stays as the game packed it.
+        Frame::Plague(old) => Ok(if super::plague::open(old).is_some_and(|x| x == d) { old.to_vec() } else { super::plague::pack(d) }),
+        Frame::SizeLz4(old) => Ok(if size_lz4(old).is_some_and(|(_, x)| x == d) { old.to_vec() } else { lz4_flex::block::compress_prepend_size(d) }),
         Frame::GzipLeftover(left) => {
             let mut z = flate2::write::GzEncoder::new(Vec::new(), Compression::default());
             z.write_all(d).map_err(|e| e.to_string())?;
@@ -229,6 +254,39 @@ struct Parts {
     table: usize,
     size_at: usize,
     part: std::ops::Range<usize>,
+}
+
+/// The Pathless: 41 bytes for the menu, the SHA-1 of the rest of the file, the plain size, four
+/// bytes that say what is inside, a zlib stream.
+fn pathless(d: &[u8]) -> Option<Vec<u8>> {
+    let size = u32_at(d, 61)?;
+    if size > 256 << 20 || d[41..61] != sha1::Sha1::digest(&d[61..])[..] {
+        return None;
+    }
+    let mut out = vec![];
+    ZlibDecoder::new(d.get(69..)?).take(size as u64 + 1).read_to_end(&mut out).ok()?;
+    (out.len() == size).then_some(out)
+}
+
+fn pack_pathless(old: &[u8], d: &[u8]) -> Result<Vec<u8>, String> {
+    if pathless(old).is_some_and(|x| x == d) {
+        return Ok(old.to_vec());
+    }
+    let mut z = ZlibEncoder::new([&(d.len() as u32).to_le_bytes()[..], &old[65..69]].concat(), Compression::default());
+    z.write_all(d).map_err(|e| e.to_string())?;
+    let rest = z.finish().map_err(|e| e.to_string())?;
+    Ok([&old[..41], &sha1::Sha1::digest(&rest)[..], &rest].concat())
+}
+
+/// The plain size and one LZ4 block of bitser data (Intravenous).
+fn size_lz4(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
+    let size = u32_at(d, 0)?;
+    // The first byte of the text comes after the one or two bytes that say how much is not packed.
+    if size > 64 << 20 || size / 255 > d.len() || !d.get(5..7)?.contains(&240) {
+        return None;
+    }
+    let text = lz4_flex::block::decompress(&d[4..], size).ok()?;
+    (text.len() == size && super::bitser::parse(&text).is_some()).then(|| (Frame::SizeLz4(Arc::new(d.to_vec())), text))
 }
 
 fn u32_at(d: &[u8], at: usize) -> Option<usize> {
@@ -633,6 +691,35 @@ mod tests {
         let back = pack(&f, &inner).unwrap();
         assert_eq!(open(&back), Some((f.clone(), inner.clone())), "{}", f.label());
         (f, inner)
+    }
+
+    #[test]
+    fn the_pathless_gets_a_new_sum() {
+        let plain = b"properties ".repeat(40);
+        let old = [&[0x10, 0x53, 0x67, 0x08, 0x02, 0x89, 0x26, 0xB0][..], &[1; 33], &[0; 28]].concat();
+        let saved = pack_pathless(&old, &plain).unwrap();
+        assert_eq!(round(&saved).1, plain);
+        let new = pack_pathless(&saved, &plain[1..]).unwrap();
+        assert_eq!(pathless(&new).unwrap(), &plain[1..]);
+        for n in 0..saved.len() {
+            assert!(pathless(&saved[..n]).is_none());
+        }
+    }
+
+    #[test]
+    fn lz4_with_its_size() {
+        let mut plain = vec![240, 27, 27 + 4];
+        for name in ["health", "money", "level", "kills"] {
+            plain.push(192 + name.len() as u8);
+            plain.extend(name.as_bytes());
+            plain.push(27 + 5);
+        }
+        let saved = lz4_flex::block::compress_prepend_size(&plain);
+        assert_eq!(round(&saved).1, plain);
+        assert!(size_lz4(&saved[..saved.len() - 3]).is_none());
+        let mut huge = saved;
+        huge[..4].copy_from_slice(&[255; 4]);
+        assert!(size_lz4(&huge).is_none());
     }
 
     #[test]

@@ -1,0 +1,24 @@
+name = "Spider-Man: Friend or Foe"
+tab = "Progress"
+accent = [210, 50, 50]
+kind = "Spider-Man: Friend or Foe save"
+markers = ["/Progress/Tech tokens"]
+subtitle = '''SavedGame files from Documents\Activision\Spider-Man FoF\Saved Games. Tech tokens and sidekick upgrades. Close the game first.'''
+tiles = [
+    ["Tech tokens", "/Progress/Tech tokens"],
+]
+
+[[sections]]
+title = "Levels completed"
+rows = [
+    ["Tokyo", "/Progress/Levels/Tokyo"],
+    ["Tangaroa", "/Progress/Levels/Tangaroa"],
+    ["Egypt", "/Progress/Levels/Egypt"],
+    ["Transylvania", "/Progress/Levels/Transylvania"],
+    ["Nepal", "/Progress/Levels/Nepal"],
+]
+
+[[tables]]
+title = "Sidekicks"
+path = "/Sidekicks"
+cols = [["1", "/1"], ["2", "/2"], ["3", "/3"], ["4", "/4"], ["5", "/5"], ["6", "/6"], ["7", "/7"], ["8", "/8"], ["9", "/9"], ["10", "/10"]]

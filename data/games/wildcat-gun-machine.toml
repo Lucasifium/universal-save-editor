@@ -1,0 +1,31 @@
+name = "Wildcat Gun Machine"
+tab = "Run"
+accent = [230, 90, 160]
+kind = "JSON"
+markers = ["/superCount/value", "/livesCount/value", "/maxDash/value"]
+subtitle = '''save<number>.es3 from %USERPROFILE%\AppData\LocalLow\<developer>\Wildcat Gun Machine. Money, lives, health, armor, ammo, speed and unlocked dash, grenades and special weapons. Close the game first.'''
+tiles = [
+    ["Money", "/currency/value"],
+    ["Lives", "/lives/value"],
+    ["Health", "/health/value"],
+]
+
+[[sections]]
+title = "Run"
+rows = [
+    ["Money", "/currency/value"],
+    ["Lives", "/lives/value"],
+    ["Health", "/health/value"],
+    ["Armor", "/armour/value"],
+    ["Ammo", "/ammoCount/value"],
+    ["Speed", "/speed/value"],
+    ["Level", "/currentLevel/value"],
+]
+
+[[sections]]
+title = "Unlocked"
+rows = [
+    ["Dash", "/dashUnlocked/value"],
+    ["Grenades", "/grenadeUnlocked/value"],
+    ["Special weapons", "/specialUnlocked/value"],
+]
