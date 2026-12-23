@@ -319,7 +319,7 @@ fn walk(d: &[u8], doc: &Doc, types_at: usize, class: &str) -> Option<Obj> {
     pat.push(1);
     pat.extend(enc(index as i32));
     let mut at = BASE;
-    while let Some(i) = d[at..types_at].windows(pat.len()).position(|w| w == pat.as_slice()) {
+    while let Some(i) = crate::fmt::find_bytes(&d[at..types_at], pat.as_slice()) {
         let start = at + i;
         let mut r = R { d, p: start + pat.len() - enc(index as i32).len(), end: types_at };
         let mut w = Walker { doc, depth: 0, out: Obj::default(), resource: None, amount: None };

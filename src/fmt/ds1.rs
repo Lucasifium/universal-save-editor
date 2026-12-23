@@ -243,7 +243,7 @@ pub fn pack(w: &Wrap, data: &[u8]) -> Result<Vec<u8>, String> {
 /// Start of the plain counters after the porter's record: found by the table that follows them
 /// (pairs of small ids, each followed by two float maxima `FF FF 7F 7F`).
 fn porter_counters(p: &[u8]) -> Option<usize> {
-    let id = p.windows(8).position(|w| w == PORTER_ID)?;
+    let id = crate::fmt::find_bytes(p, &PORTER_ID)?;
     let u = |at: usize| p.get(at..at + 4).map(|b| u32::from_le_bytes(b.try_into().unwrap()));
     (id..(id + 16_384).min(p.len())).find(|&at| {
         u(at + 112) == Some(106) && u(at + 116) == Some(109) && u(at + 120) == Some(0x7F7F_FFFF) && u(at + 124) == Some(0x7F7F_FFFF) && u(at + 128) == Some(106)
@@ -251,7 +251,7 @@ fn porter_counters(p: &[u8]) -> Option<usize> {
 }
 
 fn facility_table(p: &[u8]) -> Option<usize> {
-    let at = p.windows(FACILITY_MARK.len()).position(|w| w == FACILITY_MARK)?;
+    let at = crate::fmt::find_bytes(p, &FACILITY_MARK)?;
     Some(at + 13)
 }
 

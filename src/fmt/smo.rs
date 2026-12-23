@@ -12,7 +12,7 @@ use std::collections::BTreeMap;
 use std::sync::{Arc, OnceLock};
 
 pub const KIND: &str = "Super Mario Odyssey save";
-const DATA: &str = include_str!("data/smo.tsv");
+static DATA: std::sync::LazyLock<&str> = std::sync::LazyLock::new(|| crate::packed_text!("fmt/data/smo.tsv"));
 const SIZE: usize = 0x20_000C;
 /// Where the document starts; its own offsets count from here.
 const BASE: usize = 16;

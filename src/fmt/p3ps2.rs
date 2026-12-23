@@ -10,7 +10,7 @@ use std::collections::HashMap;
 use std::sync::{Arc, OnceLock};
 
 pub const KIND: &str = "Persona 3 (PlayStation 2) save";
-const DATA: &str = include_str!("data/p3ps2.tsv");
+static DATA: std::sync::LazyLock<&str> = std::sync::LazyLock::new(|| crate::packed_text!("fmt/data/p3ps2.tsv"));
 const NONE: &str = "None";
 
 const PARTY: [&str; 9] = ["Yukari", "Aigis", "Mitsuru", "Junpei", "Fuuka", "Akihiko", "Ken", "Shinjiro", "Koromaru"];

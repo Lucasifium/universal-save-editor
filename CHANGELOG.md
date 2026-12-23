@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Evil Genius: a new screen for money, agency heat and notoriety, henchmen and minions.
+- Stronghold, Stronghold Crusader and Crusader Extreme: new screens for every lord's gold, popularity, taxes and rations, and the goods in their stockpiles, granaries and armouries.
 - Civilization II (every release up to Test of Time): new screen for gold and research, your cities' food, shields and improvements, and your units.
 - Civilization III (Conquests and Play the World): new screen for every civilization's gold and research, and your units' experience and damage.
 - Emperor: Rise of the Middle Kingdom: new screen for the city's treasury.
@@ -13,6 +15,7 @@
 - Euro Truck Simulator: the odometer and fuel are shown when you pull a trailer too.
 - German Truck Simulator: money, reputation points, the truck's odometer and fuel, garages and visited cities.
 - Ultima I, II, III, IV and VIII, Albion, Might and Magic I, II and IX, Eye of the Beholder, Wolfenstein 3D with Spear of Destiny, Master of Orion (1993), Darklands, Nox, Robin Hood: The Legend of Sherwood and The Elder Scrolls: Arena: new screens.
+- The program is about a quarter smaller on disk, and files it has no screen for open faster.
 - Star Wars: Knights of the Old Republic I and II: feats and Force powers for every party member, and items by name.
 - World War Z: max every class and weapon, set prestige, and unlock outfits, charms and rewards.
 - Wreckfest: open cars5.ccrs to paint each car, or all of them at once.

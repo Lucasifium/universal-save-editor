@@ -19,7 +19,7 @@ pub fn unpack(d: &[u8]) -> Option<(Wrap, Vec<u8>)> {
     if d.len() < 64 || &d[..4] != b"GVAS" {
         return None;
     }
-    let at = d.windows(NAME.len()).position(|w| w == NAME)?;
+    let at = crate::fmt::find_bytes(d, NAME)?;
     let size_at = at + NAME.len();
     let size = i64::from_le_bytes(d.get(size_at..size_at + 8)?.try_into().ok()?);
     let len_at = size_at + 9;

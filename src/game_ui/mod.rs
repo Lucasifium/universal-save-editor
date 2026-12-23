@@ -2357,7 +2357,6 @@ mod tests {
 
     #[test]
     fn quick_actions_register_and_report_clicks() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         let ctx = egui::Context::default();
         crate::theme::install_fonts(&ctx);
@@ -2476,7 +2475,6 @@ mod tests {
 
     #[test]
     fn friendly_words() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         assert_eq!(words("MetaCardPointsCommon"), "Meta card points common");
         assert_eq!(words("current_health"), "Current health");
@@ -2587,7 +2585,6 @@ pub(super) fn fit_rows(ui: &mut Ui, cx: &mut GameCtx, id: impl std::hash::Hash +
 mod hero_subtitle_tests {
     #[test]
     fn hours_played_leaves_when_a_tile_shows_play_time() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         let dot = "  \u{00B7}  ";
         assert_eq!(super::without_hours_played(&format!("Classic character{dot}5.9 hours played")), "Classic character");

@@ -274,7 +274,7 @@ fn read_name(d: &[u8], at: usize) -> Option<(String, usize)> {
 fn inventory(d: &[u8], xp: usize) -> Vec<Item> {
     let mut out = Vec::new();
     let head = b"BLCK\x89inventory";
-    let Some(rel) = d.get(xp..).and_then(|t| t.windows(head.len()).position(|w| w == head)) else { return out };
+    let Some(rel) = d.get(xp..).and_then(|t| crate::fmt::find_bytes(t, head)) else { return out };
     let p = xp + rel;
     if rel > 0x10_0000 {
         return out;
@@ -320,9 +320,9 @@ fn inventory(d: &[u8], xp: usize) -> Vec<Item> {
                 return None;
             }
             let (n, _) = read_name(b, name_head.len() + 4)?;
-            let f = b.windows(flags_head.len()).position(|w| w == &flags_head[..])? + flags_head.len();
+            let f = crate::fmt::find_bytes(b, &flags_head[..])? + flags_head.len();
             let flags = u16::from_le_bytes(b.get(f..f + 2)?.try_into().ok()?);
-            let qa = b.windows(qty_head.len()).position(|w| w == &qty_head[..])? + qty_head.len();
+            let qa = crate::fmt::find_bytes(b, &qty_head[..])? + qty_head.len();
             let qty = u32le(b, qa)? as u32;
             Some(Item { name: n, qty_at: start + qa, qty, flags })
         })();

@@ -30,7 +30,7 @@ struct Thing {
 fn table() -> &'static [Thing] {
     static T: OnceLock<Vec<Thing>> = OnceLock::new();
     T.get_or_init(|| {
-        include_str!("../fmt/data/cotl_names.tsv")
+        crate::packed_text!("fmt/data/cotl_names.tsv")
             .lines()
             .filter(|l| !l.starts_with('#'))
             .filter_map(|l| {

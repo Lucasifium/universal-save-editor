@@ -16,7 +16,7 @@ const DIALOG: u8 = 0x06;
 const NORMAL: u8 = 0x02;
 
 pub fn looks(d: &[u8]) -> bool {
-    d.starts_with(b"ZenGin Archive") && d.len() < 8 << 20 && d[..d.len().min(128)].windows(8).any(|w| w == b"BIN_SAFE")
+    d.starts_with(b"ZenGin Archive") && d.len() < 8 << 20 && crate::fmt::find_bytes(&d[..d.len().min(128)], b"BIN_SAFE").is_some()
 }
 
 struct Var {

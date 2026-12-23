@@ -86,7 +86,7 @@ pub fn close(p: &Packed, inner: &[u8]) -> Result<Vec<u8>, String> {
 
 /// The inflated stream starts with the `ActorRecords` array property.
 pub fn looks(d: &[u8]) -> bool {
-    d.starts_with(&fstring("ActorRecords")) && d.len() > 4096 && d[..2048].windows(14).any(|w| w == b"RsActorRecord\0")
+    d.starts_with(&fstring("ActorRecords")) && d.len() > 4096 && crate::fmt::find_bytes(&d[..2048], b"RsActorRecord\0").is_some()
 }
 
 // ------------------------------------------------------------------ property walker

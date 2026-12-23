@@ -1428,7 +1428,6 @@ mod tests {
 
     #[test]
     fn changes_are_listed_by_name() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         let was = json!({"galactic_object": {"1": {"name": {"key": "Sol"}, "hyperlane_targets": "2", "bodies": "5 6"}, "2": {"name": {"key": "Vega"}}, "3": {"name": {"key": "Deneb"}}},
             "planets": {"planet": {"5": {"name": {"key": "Earth"}, "planet_class": "pc_continental"}}}, "name": "United Nations"});

@@ -63,7 +63,7 @@ fn number(s: &str) -> Option<i64> {
 pub fn items() -> &'static [Item] {
     static ITEMS: OnceLock<Vec<Item>> = OnceLock::new();
     ITEMS.get_or_init(|| {
-        rows(include_str!("../data/minecraft_items.tsv"))
+        rows(crate::packed_text!("fmt/data/minecraft_items.tsv"))
             .map(|r| Item {
                 id: r[0],
                 since: number(r[1]).unwrap_or(i64::MAX),
@@ -109,7 +109,7 @@ pub struct LegacyItem {
 fn legacy_items() -> &'static [LegacyItem] {
     static LIST: OnceLock<Vec<LegacyItem>> = OnceLock::new();
     LIST.get_or_init(|| {
-        rows(include_str!("../data/minecraft_items_legacy.tsv"))
+        rows(crate::packed_text!("fmt/data/minecraft_items_legacy.tsv"))
             .map(|r| LegacyItem {
                 id: r[0],
                 damage: number(r[1]).unwrap_or(0),
