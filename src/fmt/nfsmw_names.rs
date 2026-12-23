@@ -1,0 +1,72 @@
+//! The cars of Need for Speed: Most Wanted (2005), by the two hashes a profile keeps for each, and
+//! how far each one's parts can be upgraded, as published by nfsmw-studio (GPL-3.0).
+
+/// Model hash, variant hash, name, highest level of each part in the order of `PARTS`.
+pub const CARS: [(u32, u32, &str, [u8; 7]); 40] = [
+    (0xA4B61C6A, 0xA4B61C6A, "Aston Martin DB9", [2, 3, 2, 3, 3, 2, 3]),
+    (0x7B72C17B, 0xD5C414E5, "Audi A3 Quattro", [3, 4, 3, 4, 4, 3, 3]),
+    (0xF8F64B7B, 0x9B7E42BF, "Audi A4 Quattro", [3, 4, 3, 4, 4, 3, 3]),
+    (0x193A8BC8, 0x193A8BC8, "Audi TT Quattro", [3, 4, 3, 4, 4, 3, 3]),
+    (0x23CC4A4E, 0x4E085FB3, "BMW M3 GTR", [0, 0, 0, 0, 0, 0, 0]),
+    (0x23CC4A4E, 0x39DAE0F8, "BMW M3 GTR (slow)", [0, 0, 0, 0, 0, 0, 0]),
+    (0x81C2FEA6, 0x4C23EB8B, "BMW M3 GTR (speed test)", [0, 0, 0, 0, 0, 0, 0]),
+    (0x81C2FEA6, 0xCD88083F, "BMW M3 Street Version", [0, 0, 0, 0, 0, 0, 0]),
+    (0xDF186520, 0xDF186520, "Cadillac CTS", [3, 4, 3, 4, 4, 3, 3]),
+    (0x90944519, 0x90944519, "Chevrolet Camaro SS", [0, 0, 0, 0, 0, 0, 0]),
+    (0x5A784095, 0x5A784095, "Chevrolet Cobalt SS", [3, 4, 3, 4, 4, 3, 3]),
+    (0x22E582CF, 0x46118CE4, "Corvette C6", [2, 2, 1, 2, 2, 1, 3]),
+    (0x0165579E, 0x0165579E, "Corvette C6.R", [0, 0, 0, 0, 0, 0, 0]),
+    (0x6EBED408, 0x6EBED408, "Dodge Viper SRT10", [2, 2, 1, 2, 2, 1, 3]),
+    (0xA6EE7A11, 0xA6EE7A11, "Fiat Punto", [3, 4, 3, 4, 4, 3, 3]),
+    (0x42C0A5EA, 0x42C0A5EA, "Ford GT", [1, 1, 1, 1, 1, 1, 3]),
+    (0x9B93FD4D, 0x9B93FD4D, "Ford Mustang GT", [2, 3, 2, 3, 3, 2, 3]),
+    (0x7B2CC40B, 0x7B2CC40B, "Lamborghini Gallardo", [2, 2, 1, 2, 2, 1, 3]),
+    (0xC1CD77EB, 0xC1CD77EB, "Lamborghini Murcielago", [1, 1, 1, 1, 1, 1, 3]),
+    (0x5BFF2FB0, 0x5BFF2FB0, "Lexus IS 300", [3, 4, 3, 4, 4, 3, 3]),
+    (0x313D4936, 0x313D4936, "Lotus Elise", [2, 3, 2, 3, 3, 2, 3]),
+    (0x8E09C833, 0x8E09C833, "Mazda RX-7", [2, 3, 2, 3, 3, 2, 3]),
+    (0xD6334437, 0xD6334437, "Mazda RX-8", [3, 4, 3, 4, 4, 3, 3]),
+    (0x8277AF2F, 0x8277AF2F, "Mercedes-Benz CLK 500", [2, 3, 2, 3, 3, 2, 3]),
+    (0xA800B5BB, 0xA800B5BB, "Mercedes-Benz SL 500", [3, 4, 3, 4, 4, 3, 3]),
+    (0x7147F9A1, 0x7147F9A1, "Mercedes-Benz SL65 AMG", [0, 0, 0, 0, 0, 0, 0]),
+    (0xE32AD9BB, 0xE32AD9BB, "Mercedes-Benz SLR McLaren", [1, 1, 1, 1, 1, 1, 3]),
+    (0xA2D70BBD, 0xA2D70BBD, "Mitsubishi Eclipse", [3, 4, 3, 4, 4, 3, 3]),
+    (0xCCEEFBB6, 0xCCEEFBB6, "Mitsubishi Lancer Evolution VIII", [2, 3, 2, 3, 3, 2, 3]),
+    (0xAA483DC6, 0xAA483DC6, "Pontiac GTO", [2, 3, 2, 3, 3, 2, 3]),
+    (0x3C4DA7DA, 0x3C4DA7DA, "Porsche 911 Carrera S", [2, 3, 2, 3, 3, 2, 3]),
+    (0x9B3EF46F, 0x9B3EF46F, "Porsche 911 GT2", [0, 0, 0, 0, 0, 0, 0]),
+    (0xD27D5B8D, 0xD27D5B8D, "Porsche 911 Turbo S", [2, 2, 1, 2, 2, 1, 3]),
+    (0xC4869992, 0x67063DD4, "Porsche Carrera GT", [1, 1, 1, 1, 1, 1, 3]),
+    (0x41555BEB, 0x41555BEB, "Porsche Cayman S", [2, 3, 2, 3, 3, 2, 3]),
+    (0xEB1867EB, 0xEB1867EB, "Renault Clio V6", [3, 4, 3, 4, 4, 3, 3]),
+    (0x198C8934, 0x5F3B560D, "Subaru Impreza WRX STI", [2, 3, 2, 3, 3, 2, 3]),
+    (0x66F13434, 0x66F13434, "Toyota Supra", [3, 4, 3, 4, 4, 3, 3]),
+    (0x79054B53, 0x79054B53, "Volkswagen Golf GTI", [3, 4, 3, 4, 4, 3, 3]),
+    (0xD8D3E1A1, 0xD8D3E1A1, "Vauxhall Monaro VXR", [2, 3, 2, 3, 3, 2, 3]),
+];
+
+pub const PARTS: [&str; 7] = ["Tires", "Brakes", "Suspension", "Transmission", "Engine", "Turbo", "Nitrous"];
+
+/// What the reward markers stand for, by their number. Pink slips (18) and cash (19) are handed out
+/// by the race that gives them.
+pub const MARKERS: [(u32, &str); 19] = [
+    (1, "Junkman brakes"),
+    (2, "Junkman engine"),
+    (3, "Junkman nitrous"),
+    (4, "Junkman turbo"),
+    (5, "Junkman suspension"),
+    (6, "Junkman tires"),
+    (7, "Junkman transmission"),
+    (8, "Body kit"),
+    (9, "Hood"),
+    (10, "Spoiler"),
+    (11, "Rims"),
+    (12, "Roof scoop"),
+    (13, "Gauges"),
+    (14, "Vinyl"),
+    (15, "Decal"),
+    (16, "Paint"),
+    (17, "Get out of jail"),
+    (20, "Extra impound strike"),
+    (21, "Release car from impound"),
+];
