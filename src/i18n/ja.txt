@@ -480,9 +480,6 @@ Game screen: souls, coins, keys, health potions, creature cores, weapons and gad
 Game screen: the ship log, the signals of the signalscope, the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp
 = ゲーム画面: 航行記録、シグナルスコープの信号、ループのカウンター、食べたマシュマロの数、発射コード、Eye of the Universe へのワープ
 
-The party, money and header are shown together; changed parts are written back with their checksums.
-= パーティー、所持金、ヘッダーをまとめて表示します。変更した部分はチェックサムとともに書き戻されます。
-
 Against blades
 = 斬撃に対して
 

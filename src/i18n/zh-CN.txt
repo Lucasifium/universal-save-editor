@@ -480,9 +480,6 @@ Game screen: souls, coins, keys, health potions, creature cores, weapons and gad
 Game screen: the ship log, the signals of the signalscope, the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp
 = 游戏界面：飞船日志、信号镜的信号、循环计数、吃掉的棉花糖、发射代码以及前往 Eye of the Universe 的跃迁
 
-The party, money and header are shown together; changed parts are written back with their checksums.
-= 队伍、金钱和文件头一起显示；更改的部分连同校验和一起写回。
-
 Against blades
 = 对刀剑
 

@@ -480,9 +480,6 @@ Game screen: souls, coins, keys, health potions, creature cores, weapons and gad
 Game screen: the ship log, the signals of the signalscope, the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp
 = Pantalla de juego: el registro de la nave, las señales del señaloscopio, los contadores de bucles, las nubes comidas, los códigos de lanzamiento y el salto al Eye of the Universe
 
-The party, money and header are shown together; changed parts are written back with their checksums.
-= El grupo, el dinero y la cabecera se muestran juntos; las partes cambiadas se escriben con sus sumas de comprobación.
-
 Against blades
 = Contra filos
 

@@ -480,9 +480,6 @@ Game screen: souls, coins, keys, health potions, creature cores, weapons and gad
 Game screen: the ship log, the signals of the signalscope, the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp
 = 게임 화면: 항해 일지, 신호 탐지기의 신호, 루프 횟수, 먹은 마시멜로, 발사 코드, Eye of the Universe 워프
 
-The party, money and header are shown together; changed parts are written back with their checksums.
-= 파티, 돈, 헤더가 함께 표시됩니다. 바뀐 부분은 체크섬과 함께 다시 씁니다.
-
 Against blades
 = 칼날 방어
 

@@ -480,9 +480,6 @@ Game screen: souls, coins, keys, health potions, creature cores, weapons and gad
 Game screen: the ship log, the signals of the signalscope, the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp
 = Экран игры: судовой журнал, сигналы сигналоскопа, счётчики петель, съеденный зефир, коды запуска и варп к Оку Вселенной
 
-The party, money and header are shown together; changed parts are written back with their checksums.
-= Отряд, деньги и заголовок показаны вместе; изменённые части записываются обратно со своими контрольными суммами.
-
 Against blades
 = От клинков
 

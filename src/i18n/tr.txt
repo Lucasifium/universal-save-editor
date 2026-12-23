@@ -480,9 +480,6 @@ Game screen: souls, coins, keys, health potions, creature cores, weapons and gad
 Game screen: the ship log, the signals of the signalscope, the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp
 = Oyun ekranı: gemi günlüğü, sinyal dürbününün sinyalleri, döngü sayaçları, yenen marşmelovlar, fırlatma kodları ve Eye of the Universe geçişi
 
-The party, money and header are shown together; changed parts are written back with their checksums.
-= Grup, para ve başlık birlikte gösterilir; değişen kısımlar sağlama toplamlarıyla geri yazılır.
-
 Against blades
 = Kılıçlara karşı
 
