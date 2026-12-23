@@ -60,7 +60,7 @@ fn known() -> &'static [Known] {
                 holds: <[i32; 4]>::try_from(holds).ok().map(|h| (h[0], h[1], h[2], h[3])),
             })
         };
-        include_str!("../data/kenshi_items.tsv").lines().filter_map(line).collect()
+        crate::packed_text!("fmt/data/kenshi_items.tsv").lines().filter_map(line).collect()
     })
 }
 

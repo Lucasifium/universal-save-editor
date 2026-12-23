@@ -14,7 +14,7 @@ use std::collections::HashMap;
 use std::sync::{Arc, OnceLock};
 
 pub const KIND: &str = "Fire Emblem: The Blazing Blade save";
-const DATA: &str = include_str!("data/fe7.tsv");
+static DATA: std::sync::LazyLock<&str> = std::sync::LazyLock::new(|| crate::packed_text!("fmt/data/fe7.tsv"));
 const EMPTY: &str = "Empty";
 const BASE: usize = 0x3f2c;
 const LEN: usize = 0xd8c;

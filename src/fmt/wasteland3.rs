@@ -200,7 +200,7 @@ struct P<'a> {
 
 impl P<'_> {
     fn skip(&mut self, end: &[u8]) -> Result<(), String> {
-        let n = self.d[self.pos..].windows(end.len()).position(|w| w == end).ok_or("unterminated XML")?;
+        let n = crate::fmt::find_bytes(&self.d[self.pos..], end).ok_or("unterminated XML")?;
         self.pos += n + end.len();
         Ok(())
     }
@@ -288,7 +288,7 @@ fn root(d: &[u8]) -> Result<Node, String> {
 /// An unpacked Wasteland 3 save: XML whose root is `<save>` with the party in `<pcs>`.
 pub fn looks(d: &[u8]) -> bool {
     let head = &d[..d.len().min(4096)];
-    d.starts_with(b"<save>") && head.windows(9).any(|w| w == b"<version>") && d.windows(5).any(|w| w == b"<pcs>")
+    d.starts_with(b"<save>") && crate::fmt::find_bytes(head, b"<version>").is_some() && crate::fmt::find_bytes(d, b"<pcs>").is_some()
 }
 
 /// Most a whole-number field accepts (the game stores them as 32-bit integers).

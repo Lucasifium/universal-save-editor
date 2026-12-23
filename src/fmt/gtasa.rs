@@ -273,7 +273,7 @@ fn blocks(d: &[u8]) -> Option<Vec<usize>> {
     let mut v = Vec::with_capacity(34);
     let mut at = 0;
     while v.len() < 34 {
-        let i = body[at..].windows(MARK.len()).position(|w| w == MARK)? + at;
+        let i = crate::fmt::find_bytes(&body[at..], MARK)? + at;
         v.push(i + MARK.len());
         at = i + MARK.len();
     }
