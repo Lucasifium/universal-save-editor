@@ -1,0 +1,317 @@
+# id, name, group of the backpack list (or -), b for a blueprint
+Algae1Seed	Algae	4	
+Alloy	Super alloy	0	
+Aluminium	Aluminium	0	
+AnimalFood1	T1 Animal Food	2	
+AnimalFood2	T2 Animal Food	2	
+AnimalFood3	T3 Animal Food	2	
+AntiToxinsExplosive1	T1 Toxic Goo Removal Explosives	2	
+AntiToxinsExplosive2	T2 Toxic Goo Removal Explosives	2	
+AquariumTube1	Aquarium Tube	-	b
+ArcadeMachine1	Arcade Machine	-	b
+astrofood	Space Food	3	
+astrofood2	High Quality Food	3	
+Backpack1	T1 Backpack	6	
+Backpack2	T2 Backpack	6	
+Backpack3	T3 Backpack	6	
+Backpack4	T4 Backpack	6	
+Backpack5	T5 Backpack	6	
+Backpack6	T6 Backpack	6	
+Backpack7	T7 Backpack	6	
+Bacteria1	Bacteria Sample	1	
+BalzarQuartz	Blazar Quartz	0	
+Bauxite	Bauxite	0	
+BedDoubleColored	Customizable Bed	-	b
+Bee1Larvae	Bee Larva	5	
+Bioplastic1	Bioplastic Nugget	1	
+BootsSpeed1	T1 Agility Boots	6	b
+BootsSpeed2	T2 Agility Boots	6	b
+BootsSpeed3	T3 Agility Boots	6	b
+Butterfly10Larvae	Liux Butterfly Larva	5	
+Butterfly11Larvae	Nere Butterfly Larva	5	
+Butterfly12Larvae	Lorpen Butterfly Larva	5	
+Butterfly13Larvae	Fiorente Butterfly Larva	5	
+Butterfly14Larvae	Alben Butterfly Larva	5	
+Butterfly15Larvae	Futura Butterfly Larva	5	
+Butterfly16Larvae	Imeo Butterfly Larva	5	
+Butterfly17Larvae	Serena Butterfly Larva	5	
+Butterfly18Larvae	Golden Butterfly Larva	5	
+Butterfly19Larvae	Faleria Butterfly Larva	5	
+Butterfly1Larvae	Azurae Butterfly Larva	5	
+Butterfly20Larvae	Oesbe Butterfly Larva	5	
+Butterfly21Larvae	Lucia Butterfly Larva	5	
+Butterfly2Larvae	Leani Butterfly Larva	5	
+Butterfly3Larvae	Fensea Butterfly Larva	5	
+Butterfly4Larvae	Galaxe Butterfly Larva	5	
+Butterfly5Larvae	Abstreus Butterfly Larva	5	
+Butterfly6Larvae	Empalio Butterfly Larva	5	
+Butterfly7Larvae	Penga Butterfly Larva	5	
+Butterfly8Larvae	Chevrone Butterfly Larva	5	
+Butterfly9Larvae	Aemel Butterfly Larva	5	
+canister	Canister	2	
+Chair2	Cozy Chair	-	b
+ChlorineCapsule1	Chlorine Dioxide	2	
+CircuitBoard1	Circuit Board	1	
+Cobalt	Cobalt	0	
+Container3	T2 Locker Storage	-	b
+CookCake1	Birthday Cake	3	
+CookChocolate	Chocolate	3	
+CookCocoaSeed	Cocoa Seed	4	
+CookCookie1	Cookie	3	
+CookCroissant	Croissant	3	
+CookFlour	Flour	3	
+CookingStation1	Cooking Station	-	b
+CookStew1	Honey Cooked Beans	3	
+CookStewFish1	Fish Soup	3	
+CookWheatSeed	Wheat Seeds	4	
+CosmicQuartz	Cosmic Quartz	0	
+Destructor1	Shredder Machine	-	b
+DisplayCase	Display Case	-	b
+DNASequence	Creature DNA	1	
+Dolomite	Dolomite	0	
+Drone1	T1 Drone	7	
+Drone2	T2 Drone	7	b
+DroneLog	Drone's Log	7	
+EndingExplosives	Large Explosive Device	-	b
+EquipmentIncrease1	T1 Exoskeleton	6	
+EquipmentIncrease2	T2 Exoskeleton	6	
+EquipmentIncrease3	T3 Exoskeleton	6	
+EquipmentIncrease4	T4 Exoskeleton	6	
+EquipmentIncrease5	T5 Exoskeleton	6	b
+Explosive	Explosive	2	b
+FabricBlue	Fabric	1	
+Fence	Fence	-	b
+Fertilizer1	Fertilizer	1	
+Fertilizer2	T2 Fertilizer	1	
+Fertilizer3	T3 Fertilizer	1	
+Fireplace	Fireplace	-	b
+Fish10Eggs	Tiloo Fish Eggs	5	
+Fish11Eggs	Golden Fish Eggs	5	
+Fish12Eggs	Velkia Fish Eggs	5	
+Fish13Eggs	Galbea Fish Eggs	5	
+Fish14Eggs	Stabu Fish Eggs	5	
+Fish15Eggs	Atabu Fish Eggs	5	
+Fish1Eggs	Provios Fish Eggs	5	
+Fish2Eggs	Vilnus Fish Eggs	5	
+Fish3Eggs	Gerrero Fish Eggs	5	
+Fish4Eggs	Khrom Fish Eggs	5	
+Fish5Eggs	Ulani Fish Eggs	5	
+Fish6Eggs	Aelera Fish Eggs	5	
+Fish7Eggs	Tegede Fish Eggs	5	
+Fish8Eggs	Ecaru Fish Eggs	5	
+Fish9Eggs	Buyu Fish Eggs	5	
+Flare	Flare	2	b
+FloatingWater	Suspended Water Droplet	3	
+FlowerPot3	Big Flower Pot	-	b
+FountainBig	Fountain	-	b
+Frog10Eggs	Kenjoss Frog Eggs	5	
+Frog11Eggs	Lavaum Frog Eggs	5	
+Frog12Eggs	Leglus Frog Eggs	5	
+Frog13Eggs	Jumi Frog Eggs	5	
+Frog14Eggs	Seren Frog Eggs	5	
+Frog15Eggs	Acuzzi Frog Eggs	5	
+Frog16Eggs	Toxifia Frog Eggs	5	
+Frog17Eggs	Magnex Frog Eggs	5	
+Frog1Eggs	Generic Frog Eggs	5	
+Frog2Eggs	Huli Frog Eggs	5	
+Frog3Eggs	Felicianna Frog Eggs	5	
+Frog4Eggs	Strabo Frog Eggs	5	
+Frog5Eggs	Trajuu Frog Eggs	5	
+Frog6Eggs	Aiolus Frog Eggs	5	
+Frog7Eggs	Afae Frog Eggs	5	
+Frog8Eggs	Cillus Frog Eggs	5	
+Frog9Eggs	Amedo Frog Eggs	5	
+FrogGoldEggs	Golden Frog Eggs	5	
+FuseAnimals1	Animals Multiplier Fuse	2	
+FuseCartridge	Fuse Cartridge	2	
+FuseEnergy1	Energy Multiplier Fuse	2	
+FuseGrowth1	Growth Multiplier Fuse	2	
+FuseHeat1	Heat Multiplier Fuse	2	
+FuseInsects1	Insects Multiplier Fuse	2	
+FuseOxygen1	Oxygen Multiplier Fuse	2	
+FusePlants1	Plant Multiplier Fuse	2	
+FusePressure1	Pressure Multiplier Fuse	2	
+FuseProduction1	Production Multiplier Fuse	2	
+FusePurification1	Purification Multiplier Fuse	2	
+FuseTradeRocketsSpeed1	Trade Rocket Multiplier Fuse	2	
+FusionEnergyCell	Fusion Energy Cell	1	
+GeneticTrait	Genetic Trait	1	
+HologramGenerator	Hologram Projector	-	b
+honey	Honey	3	
+HudChipCleanConstruction	Microchip - Construction Menu Filter	-	b
+HudCompass	Microchip - Compass	6	b
+ice	Ice	0	
+InsideLamp1	Area Lamp	-	b
+Iridium	Iridium	0	
+Iron	Iron	0	
+Ivy1	Ivy	4	b
+Jetpack1	T1 Jetpack	6	
+Jetpack2	T2 Jetpack	6	b
+Jetpack3	T3 Jetpack	6	b
+Jetpack4	T4 Jetpack	6	
+Jetpack5	T5 Jetpack	6	
+Library1	Library	-	b
+LightBoxMedium	Light Box	-	b
+Locker1	Locker	-	b
+Magnesium	Magnesium	0	
+MagnetarPlasma	Magnetar Plasma	0	
+MagnetarQuartz	Magnetar Quartz	0	
+MapChip	Microchip - Map	-	b
+MethanCapsule1	Methane Cartridge	2	
+MicroPlastics	Microplastics	1	
+Minable-Tungsten	Tungsten	0	
+MultiBuild	Microchip - Construction	6	
+MultiDeconstruct	Microchip - Deconstruction	6	
+MultiToolCleaningGooChip1	Microchip - T1 Goo Cleaning	6	
+MultiToolCleaningGooChip2	Microchip - T2 Goo Cleaning	6	
+MultiToolCleaningGooChip3	Microchip - T3 Goo Cleaning	6	
+MultiToolCleaningGooChip4	Microchip - T4 Goo Cleaning	6	
+MultiToolDeconstruct2	Microchip - T2 Deconstruction	6	b
+MultiToolDeconstruct3	Microchip - T3 Deconstruction	6	b
+MultiToolLight	Microchip - Torch	6	
+MultiToolLight2	Microchip - T2 Torch	6	b
+MultiToolLight3	Microchip - T3 Torch	6	b
+MultiToolMagnet1	Microchip - T1 Magnetic Tool	6	
+MultiToolMagnet2	Microchip - T2 Magnetic Tool	6	
+MultiToolMagnet3	Microchip - T3 Magnetic Tool	6	
+MultiToolMineSpeed1	Microchip - T1 Mining Speed	6	b
+MultiToolMineSpeed2	Microchip - T2 Mining Speed	6	b
+MultiToolMineSpeed3	Microchip - T3 Mining Speed	6	b
+MultiToolMineSpeed4	Microchip - T4 Mining Speed	6	b
+Mutagen1	Mutagen	1	
+Mutagen2	T2 Mutagen	1	
+Mutagen3	T3 Mutagen	1	
+Mutagen4	T4 Mutagen	1	
+NitrogenCapsule1	Nitrogen Cartridge	2	
+Obsidian	Obsidian	0	
+Optimizer1	Machine Optimizer	2	
+Optimizer2	T2 Machine Optimizer	2	
+Osmium	Osmium	0	
+OxygenCapsule1	Oxygen Capsule	2	
+OxygenTank1	T1 Oxygen Tank	6	
+OxygenTank2	T2 Oxygen Tank	6	
+OxygenTank3	T3 Oxygen Tank	6	
+OxygenTank4	T4 Oxygen Tank	6	
+OxygenTank5	T5 Oxygen Tank	6	
+Phosphorus	Phosphorus	0	
+Phytoplankton1	Phytoplankton	4	
+Phytoplankton4	Phytoplankton D	4	
+PinChip2	Microchip - T2 Blueprint Pinning	-	b
+PinChip3	Microchip - T3 Blueprint Pinning	-	b
+PlanetViewer1	Planet Viewer	-	b
+PlasticPolymer	Plastic Polymer	1	
+Pod4x	Big Living Compartment	-	b
+Pod9xA	Rounded Living Compartment	-	b
+Pod9xB	Living Compartment with Dome	-	b
+Pod9xC	3x3 Living Compartment	-	b
+podAngle	Living Compartment Corner	-	b
+PristineMushroom	Pristine Mushroom	4	
+PulsarQuartz	Pulsar Quartz	0	
+PurificationCapsule	Purification Capsule	2	
+PurificationGel	Purification Gel	1	
+PurifiedWater	Purified Water	3	
+QuasarQuartz	Quasar Quartz	0	
+RecyclingMachine	Recycling Machine	-	b
+RedPowder1	Explosive Powder	1	
+RocketDrones1	Drone Visualization Rocket	-	b
+RocketInformations1	Map Information Rocket	-	b
+RocketInformations2	T2 Map Information Rocket	-	b
+RocketMap1	T1 GPS Satellite	-	b
+RocketMap2	T2 GPS Satellite	-	b
+RocketMap3	T3 GPS Satellite	-	b
+RocketMap4	T4 GPS Satellite	-	b
+Rod-alloy	Super Alloy Rod	1	
+Rod-iridium	Iridium Rod	1	
+Rod-osmium	Osmium Rod	1	
+Rod-plastic	Plastic Rod	1	
+Rod-tungsten	Tungsten Rod	1	
+Rod-uranium	Uranium Rod	1	
+ScreenMap1	Screen - Mapping	-	b
+Seed0	Lirma Seed	4	
+Seed1	Shanga Seed	4	
+Seed10Humble	Furteo Seed	4	
+Seed11Humble	Humblea Seed	4	
+Seed2	Pestera Seed	4	
+Seed3	Nulna Seed	4	
+Seed4	Tuska Seed	4	
+Seed5	Orema Plant	4	
+Seed6	Volnus Plant	4	
+Seed7Humble	Snepea Seed	4	
+Seed8Humble	Brelea Seed	4	
+Seed9Humble	Seleus Seed	4	
+SeedGold	Golden Seed	4	
+Selenium	Selenium	0	
+Silicon	Silicon	0	
+Silk	Silk	1	
+SilkWorm	Silkworm	1	
+SkinDisplayer	Spacesuit Displayer	-	b
+SmartFabric	Smart Fabric	1	b
+SofaColored	Customizable Sofa	-	b
+SolarQuartz	Solar Quartz	0	b
+SpaceMultiplierAnimals	Animals Space Booster	2	
+SpaceMultiplierHeat	Space Heat Multiplier	2	
+SpaceMultiplierInsects	Insects Space Booster	2	
+SpaceMultiplierOxygen	Space Oxygen Multiplier	2	
+SpaceMultiplierPlants	Plants Space Booster	2	
+SpaceMultiplierPressure	Space Pressure Multiplier	2	
+SpaceMultiplierPurification	Space Purification Multiplier	2	
+Sulfur	Sulfur	0	
+TableSmall3	Glass Table	-	b
+Titanium	Titanium	0	
+ToxicGoo	Toxic Goo	0	
+ToxicityAmmo	Toxic Artillery Shell	2	
+ToxicityAmmoPack	Toxic Artillery Shells Pack	2	
+ToxicityMedecine	Pristine Purifying Balm	2	
+ToxicityMedecinePack	Pristine Purifying Balms Pack	2	
+ToxicSpores	Toxic Spores	0	
+ToxicWater	Toxic Water	0	
+Toxins	Toxins	0	
+TradePlatform1	Trade Space Rocket	-	b
+Tree0Seed	Iterra Tree Seed	4	
+Tree10Seed	Rosea Tree Seed	4	
+Tree11Seed	Lillia Tree Seed	4	
+Tree12Seed	Prunea Tree Seed	4	
+Tree13Seed	Ruberu Tree Seed	4	
+Tree14Seed	Malissea Tree Seed	4	
+Tree15Seed	Redwo Tree Seed	4	
+Tree16Seed	Pamelia Tree Seed	4	
+Tree17Seed	Detoxo Tree Seed	4	
+Tree18Seed	Brojo Tree Seed	4	
+Tree19Seed	Levita Tree Seed	4	
+Tree1Seed	Linifolia Tree Seed	4	
+Tree2Seed	Aleatus Tree Seed	4	
+Tree3Seed	Cernea Tree Seed	4	
+Tree4Seed	Elegea Tree Seed	4	
+Tree5Seed	Humelora Tree Seed	4	
+Tree6Seed	Aemora Tree Seed	4	
+Tree7Seed	Pleom Tree Seed	4	
+Tree8Seed	Soleus Tree Seed	4	
+Tree9Seed	Shreox Tree Seed	4	
+TreePlanter	Tree Pot	-	b
+TreePlanter2	Bonzaï Pot	-	b
+TreeRoot	Tree Bark	4	
+Uranim	Uranim	0	
+Uraninite	Uraninite	0	
+Vegetable0Seed	Eggplant Seeds	4	
+Vegetable1Seed	Squash Seeds	4	
+Vegetable2Seed	Bean Seeds	4	
+Vegetable3Seed	Mushroom Seeds	4	
+VehicleBeacon1	Vehicle - Beacon	7	
+VehicleEquipmentSize1	Vehicle - T1 Equipment Increase	7	
+VehicleEquipmentSize2	Vehicle - T2 Equipment Increase	7	b
+VehicleInventorySize1	Vehicle - T1 Inventory Increase	7	
+VehicleInventorySize2	Vehicle - T2 Inventory Increase	-	b
+VehicleInventorySize3	Vehicle - T3 Inventory Increase	7	b
+VehicleJetpack1	Jetpack for Vehicle	7	b
+VehicleLights1	Vehicle - T1 Lights	7	
+VehicleLights2	Vehicle - T2 Lights	-	b
+VehicleLogistic1	Vehicle - Logistics	7	
+VehicleOxygen1	Vehicle - Unlimited Oxygen	7	b
+VehicleSpeed1	Vehicle - T1 Speed Increase	7	
+VehicleSpeed2	Vehicle - T2 Speed Increase	-	b
+VehicleSpeed3	Vehicle - T3 Speed Increase	7	b
+WallInside	Interior Wall	-	b
+WallWaterLife	Aquatic Life Wall	-	b
+WardensChip	Warden Key Detector	-	b
+WaterBottle1	Water Bottle	3	
+Zeolite	Zeolite	0	
