@@ -55,7 +55,8 @@ fn value(d: &[u8], block: &Range<usize>, name: &str) -> Option<Range<usize>> {
 
 pub fn looks(d: &[u8]) -> bool {
     let Some(rest) = d.strip_prefix(b"5\r\n").or_else(|| d.strip_prefix(b"5\n")) else { return false };
-    rest.first().is_some_and(|b| !b.is_ascii_control()) && player(d).is_some_and(|p| value(d, &p, "health").is_some())
+    // WRATH runs on the same engine and has a screen of its own.
+    rest.first().is_some_and(|b| !b.is_ascii_control()) && !super::wrath::looks(d) && player(d).is_some_and(|p| value(d, &p, "health").is_some())
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {

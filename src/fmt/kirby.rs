@@ -214,7 +214,7 @@ fn allies(d: &[u8], files: &[(usize, Item)]) -> TreeDoc {
             }
             b.info(&["Stages", &row, "Stage"], s[2]);
             b.info(&["Stages", &row, "File"], file.as_str());
-            for (name, field) in [("Open", "isOpened"), ("Unlocked", "isUnlocked"), ("Cleared", "isCleared"), ("Big Switch", "isPushedSwitch"), ("Rare piece", "isGotRarePiece")] {
+            for (name, field) in [("Opened", "isOpened"), ("Unlocked", "isUnlocked"), ("Cleared", "isCleared"), ("Big Switch", "isPushedSwitch"), ("Rare piece", "isGotRarePiece")] {
                 tick(&mut b, &["Stages", &row, name], at(field));
             }
         }

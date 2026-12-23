@@ -306,6 +306,7 @@ mod tests {
     fn catalogues_hold_their_own_language() {
         // Names that read like a sentence.
         const NAMES: &[&str] = &[
+            r"AppData\LocalLow\Duke of alpha centauri\Duke of alpha centauri",
             "Power Star: Chompworks Galaxy - Where the Chomps are Made of Gold",
             r"Documents\Harry Potter and the Prisoner of Azkaban\Save",
         ];

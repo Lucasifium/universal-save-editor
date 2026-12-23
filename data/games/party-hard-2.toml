@@ -1,0 +1,23 @@
+name = "Party Hard 2"
+tab = "Progress"
+accent = [200, 60, 130]
+kind = ".NET BinaryFormatter (SaveGameData)"
+markers = ["/completedLevels", "/_corruptPoints", "/_mysticPoints"]
+subtitle = '''savegameSlot<N>.data (one file per slot) from AppData\LocalLow\PinoklGames\PartyHard2\savegame. Upgrade points, and which levels are completed. Close the game first.'''
+tiles = [
+]
+
+[[sections]]
+title = "Points"
+rows = [
+    ["Corruption points", "/_corruptPoints"],
+    ["Drug points", "/_drugPoints"],
+    ["Stealth points", "/_stealthPoints"],
+    ["Mystic points", "/_mysticPoints"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/completedLevels"
+name = ["/levelName"]
+cols = [["Completed", "/isCompleted"], ["Score", "/score"]]

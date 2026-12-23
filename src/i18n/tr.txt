@@ -972,6 +972,403 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# data/games, indies 22
+
+<captain>.json from AppData\\LocalLow\\Failbetter Games\\Sunless Sea\\saves. Echoes, fuel, supplies, crew, hull, terror and the captain's five stats. Close the game first.
+= AppData\LocalLow\Failbetter Games\Sunless Sea\saves içindeki <captain>.json. Echoes, yakıt, erzak, mürettebat, gövde, dehşet ve kaptanın beş özelliği. Önce oyunu kapat.
+
+<name>.binary from Documents\\My Games\\Stirring Abyss. Marrow, clues and supplies, and the level, health, sanity and attributes of every diver. Close the game first.
+= Documents\My Games\Stirring Abyss içindeki <name>.binary. Ilik, ipuçları ve erzak ile her dalgıcın seviyesi, sağlığı, akıl sağlığı ve özellikleri. Önce oyunu kapat.
+
+Battle stamps
+= Savaş damgaları
+
+CQ_save_0 from %LOCALAPPDATA%\\Doublefine\\CostumeQuest. Candy, experience, battle stamps, costume patterns and costume pieces. Close the game first.
+= %LOCALAPPDATA%\Doublefine\CostumeQuest içindeki CQ_save_0. Şeker, deneyim, savaş damgaları, kostüm kalıpları ve parçaları. Önce oyunu kapat.
+
+Campaign-<number>.sav from <game folder>\\Content\\SavedGames. Money, wave, total revenue, kills and deaths. Close the game first.
+= <game folder>\Content\SavedGames içindeki Campaign-<number>.sav. Para, dalga, toplam gelir, öldürmeler ve ölümler. Önce oyunu kapat.
+
+Clues
+= İpuçları
+
+Costume patterns
+= Kostüm kalıpları
+
+Costume upgrades
+= Kostüm yükseltmeleri
+
+Data
+= Veri
+
+Dice
+= Zarlar
+
+Divers
+= Dalgıçlar
+
+Echoes
+= Echoes
+
+Equipment load
+= Ekipman yükü
+
+Extra ammo
+= Ek mermi
+
+Game screen: Echoes, fuel, supplies, crew, hull, terror and the captain's five stats
+= Oyun ekranı: Echoes, yakıt, erzak, mürettebat, gövde, dehşet ve kaptanın beş özelliği
+
+Game screen: candy, experience, battle stamps, costume patterns and costume pieces
+= Oyun ekranı: şeker, deneyim, savaş damgaları, kostüm kalıpları ve parçaları
+
+Game screen: candy, experience, costume patterns, pieces and upgrades
+= Oyun ekranı: şeker, deneyim, kostüm kalıpları, parçaları ve yükseltmeleri
+
+Game screen: data, shards, and the best and last deaths and times of every level
+= Oyun ekranı: veri, parçalar ve her bölümün en iyi ve son ölümleri ile süreleri
+
+Game screen: gems, kills and equipment load
+= Oyun ekranı: mücevherler, öldürmeler ve ekipman yükü
+
+Game screen: level, health and SP level, scrolls, lives and score of every character
+= Oyun ekranı: her karakterin seviyesi, sağlık ve SP seviyesi, parşömenleri, canları ve puanı
+
+Game screen: marrow, clues and supplies, and the level, health, sanity and attributes of every diver
+= Oyun ekranı: ilik, ipuçları ve erzak ile her dalgıcın seviyesi, sağlığı, akıl sağlığı ve özellikleri
+
+Game screen: money, wave, total revenue, kills and deaths
+= Oyun ekranı: para, dalga, toplam gelir, öldürmeler ve ölümler
+
+Game screen: points, unlocked levels and the upgrades of all four weapons
+= Oyun ekranı: puanlar, açılan bölümler ve dört silahın yükseltmeleri
+
+Game screen: supplies, hull and research, and the health, dice and stress of the crew
+= Oyun ekranı: erzak, gövde ve araştırma ile mürettebatın sağlığı, zarları ve stresi
+
+Game screen: upgrade points, skill points, finished missions, and the weapons and towers you have
+= Oyun ekranı: yükseltme puanları, yetenek puanları, tamamlanan görevler ve sahip olduğun silahlar ile kuleler
+
+Ghostrunner2.sav from %LOCALAPPDATA%\\Ghostrunner2\\Saved\\SaveGames. Data, shards, and the best and last deaths and times of every level. Close the game first.
+= %LOCALAPPDATA%\Ghostrunner2\Saved\SaveGames içindeki Ghostrunner2.sav. Veri, parçalar ve her bölümün en iyi ve son ölümleri ile süreleri. Önce oyunu kapat.
+
+Last deaths
+= Son ölümler
+
+Last time
+= Son süre
+
+Marrow
+= İlik
+
+Maximum dice
+= En fazla zar
+
+Mirrors
+= Aynalar
+
+Pages
+= Sayfalar
+
+SP level
+= SP seviyesi
+
+Save0 from Steam\\steamapps\\common\\Hell is other demons\\Saves. Gems, kills and equipment load. Close the game first.
+= Steam\steamapps\common\Hell is other demons\Saves içindeki Save0. Mücevherler, öldürmeler ve ekipman yükü. Önce oyunu kapat.
+
+Steam\\steamapps\\common\\Hell is other demons\\Saves
+= Steam\steamapps\common\Hell is other demons\Saves
+
+Stomp kills
+= Ezerek öldürme
+
+Submarine
+= Denizaltı
+
+Terror
+= Dehşet
+
+Total gems
+= Toplam mücevher
+
+Total revenue
+= Toplam gelir
+
+Unlimited ammo
+= Sınırsız mermi
+
+Veils
+= Peçeler
+
+auto.sav from %APPDATA%\\Doublefine\\CostumeQuest2. Candy, experience, costume patterns, pieces and upgrades. Close the game first.
+= %APPDATA%\Doublefine\CostumeQuest2 içindeki auto.sav. Şeker, deneyim, kostüm kalıpları, parçaları ve yükseltmeleri. Önce oyunu kapat.
+
+main_story from Documents\\X-Morph Defense\\playerinfo. Upgrade points, skill points, finished missions, and the weapons and towers you have. Close the game first.
+= Documents\X-Morph Defense\playerinfo içindeki main_story. Yükseltme puanları, yetenek puanları, tamamlanan görevler ve sahip olduğun silahlar ile kuleler. Önce oyunu kapat.
+
+playerSave.thkm from AppData\\LocalLow\\VRESKI\\The Hong Kong Massacre. Points, unlocked levels and the upgrades of all four weapons. Close the game first.
+= AppData\LocalLow\VRESKI\The Hong Kong Massacre içindeki playerSave.thkm. Puanlar, açılan bölümler ve dört silahın yükseltmeleri. Önce oyunu kapat.
+
+save.dat from %LOCALAPPDATA%\\Jitsu_Squad. Level, health and SP level, scrolls, lives and score of every character. Close the game first.
+= %LOCALAPPDATA%\Jitsu_Squad içindeki save.dat. Her karakterin seviyesi, sağlık ve SP seviyesi, parşömenleri, canları ve puanı. Önce oyunu kapat.
+
+savedata.sav from Steam\\userdata\\<account>\\323060\\remote. Supplies, hull and research, and the health, dice and stress of the crew. Close the game first.
+= Steam\userdata\<account>\323060\remote içindeki savedata.sav. Erzak, gövde ve araştırma ile mürettebatın sağlığı, zarları ve stresi. Önce oyunu kapat.
+
+# data/games, indies 21
+
+<name>.bin from Documents\\Endless Space\\Save. The Dust in the treasury. Close the game first.
+= Documents\Endless Space\Save içindeki <name>.bin. Hazinedeki Dust. Önce oyunu kapat.
+
+<name>.json (one file per save) from AppData\\LocalLow\\Play2ChillSA\\RallyMechanicSimulator\\Saves. Money, level, experience and fame. Close the game first.
+= AppData\LocalLow\Play2ChillSA\RallyMechanicSimulator\Saves içindeki <name>.json (kayıt başına bir dosya). Para, seviye, deneyim ve ün. Önce oyunu kapat.
+
+<name>.lua (one file per save, named after it) from AppData\\LocalLow\\MASSDMG\\Halcyon6LSE. Crew, materials, fuel, dark matter and drones, and the experience and skill points of officers and ships. Close the game first.
+= AppData\LocalLow\MASSDMG\Halcyon6LSE içindeki <name>.lua (her kayıt için, onun adını taşıyan bir dosya). Mürettebat, malzemeler, yakıt, karanlık madde ve dronlar ile subayların ve gemilerin deneyimi ve beceri puanları. Önce oyunu kapat.
+
+<name>.sav (one file per save, named after it) from %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards 2\\<number>\\Save. The money of the party. Close the game first.
+= %LOCALAPPDATA%\Daedalic Entertainment GmbH\Blackguards 2\<number>\Save içindeki <name>.sav (her kayıt için, onun adını taşıyan bir dosya). Grubun parası. Önce oyunu kapat.
+
+AKQ Save 1.sav (one file per slot) from %LOCALAPPDATA%\\AKnightsQuest\\Saved\\SaveGames. Gold, health and keys. Close the game first.
+= %LOCALAPPDATA%\AKnightsQuest\Saved\SaveGames içindeki AKQ Save 1.sav (slot başına bir dosya). Altın, can ve anahtarlar. Önce oyunu kapat.
+
+AppData\\LocalLow\\Duke of alpha centauri\\Duke of alpha centauri
+= AppData\\LocalLow\\Duke of alpha centauri\\Duke of alpha centauri
+
+Best time (seconds)
+= En iyi süre (saniye)
+
+Commandos
+= Komandolar
+
+Corruption points
+= Yozlaşma puanı
+
+Dark matter
+= Karanlık madde
+
+Darkness unlocked
+= Açılan karanlık
+
+Drones
+= Dronlar
+
+Drug points
+= Uyuşturucu puanı
+
+Dungeon runs
+= Zindan seferleri
+
+Earthlock_Save_<time>.efom from AppData\\LocalLow\\Snowcastle Games\\Earthlock. Money and the level of everyone in the party. Close the game first.
+= AppData\LocalLow\Snowcastle Games\Earthlock içindeki Earthlock_Save_<time>.efom. Para ve gruptaki herkesin seviyesi. Önce oyunu kapat.
+
+Experience multiplier
+= Deneyim çarpanı
+
+Fights won
+= Kazanılan dövüşler
+
+Fists
+= Yumruklar
+
+Game screen: Hegemony credits, wins, deaths, chests opened and play time
+= Oyun ekranı: Hegemonya kredileri, galibiyetler, ölümler, açılan sandıklar ve oyun süresi
+
+Game screen: coins, the turn, and the upgrades of each commander
+= Oyun ekranı: paralar, tur ve her komutanın yükseltmeleri
+
+Game screen: credits, energy, and the experience, health and ability points of the crew
+= Oyun ekranı: krediler, enerji ve mürettebatın deneyimi, canı ve yetenek puanları
+
+Game screen: crew, materials, fuel, dark matter and drones, and the experience and skill points of officers and ships
+= Oyun ekranı: mürettebat, malzemeler, yakıt, karanlık madde ve dronlar ile subayların ve gemilerin deneyimi ve beceri puanları
+
+Game screen: diamonds
+= Oyun ekranı: elmaslar
+
+Game screen: experience, hull, shield and weapon damage
+= Oyun ekranı: deneyim, gövde, kalkan ve silah hasarı
+
+Game screen: experience, level and kilometres driven
+= Oyun ekranı: deneyim, seviye ve gidilen kilometre
+
+Game screen: glory, and what each hero has done
+= Oyun ekranı: şan ve her kahramanın yaptıkları
+
+Game screen: gold, and the level, experience and health of every character
+= Oyun ekranı: altın ve her karakterin seviyesi, deneyimi ve canı
+
+Game screen: gold, health and keys
+= Oyun ekranı: altın, can ve anahtarlar
+
+Game screen: level, experience, and how fast you get hungry, thirsty and tired
+= Oyun ekranı: seviye, deneyim ve ne kadar hızlı acıkıp susayıp yorulduğun
+
+Game screen: money and the level of everyone in the party
+= Oyun ekranı: para ve gruptaki herkesin seviyesi
+
+Game screen: money, day, level and experience
+= Oyun ekranı: para, gün, seviye ve deneyim
+
+Game screen: money, level and experience
+= Oyun ekranı: para, seviye ve deneyim
+
+Game screen: money, level, experience and fame
+= Oyun ekranı: para, seviye, deneyim ve ün
+
+Game screen: scrap, Neo-N and commandos of the current run
+= Oyun ekranı: geçerli turdaki hurda, Neo-N ve komandolar
+
+Game screen: souls and the darkness level unlocked
+= Oyun ekranı: ruhlar ve açılan karanlık seviyesi
+
+Game screen: souls, level and runs of every save slot
+= Oyun ekranı: her kayıt yuvasının ruhları, seviyesi ve tur sayısı
+
+Game screen: tablets, manuscripts and the level of every weapon and style
+= Oyun ekranı: tabletler, el yazmaları ve her silahın ve stilin seviyesi
+
+Game screen: the Dust in the treasury
+= Oyun ekranı: hazinedeki Dust
+
+Game screen: the medals of the adventure and of the space adventure
+= Oyun ekranı: maceranın ve uzay macerasının madalyaları
+
+Game screen: the money of the party
+= Oyun ekranı: grubun parası
+
+Game screen: upgrade points, and which levels are completed
+= Oyun ekranı: yükseltme puanları ve hangi bölümlerin tamamlandığı
+
+Game screen: water, the fire, the day and everything in the inventory
+= Oyun ekranı: su, ateş, gün ve envanterdeki her şey
+
+Game screen: which levels are open and completed, and the best time of each
+= Oyun ekranı: hangi bölümlerin açık ve tamamlanmış olduğu ve her birinin en iyi süresi
+
+Glory earned
+= Kazanılan şan
+
+Hats bought
+= Alınan şapkalar
+
+Hull repair rate
+= Gövde onarım hızı
+
+Kao_Save.sav from %LOCALAPPDATA%\\KaoDRMFree\\Saved\\SaveGames. Diamonds. Close the game first.
+= %LOCALAPPDATA%\KaoDRMFree\Saved\SaveGames içindeki Kao_Save.sav. Elmaslar. Önce oyunu kapat.
+
+Kicks
+= Tekmeler
+
+Kilometres driven
+= Gidilen kilometre
+
+Laser bolt damage
+= Lazer mermisi hasarı
+
+Laser damage
+= Lazer hasarı
+
+Manuscripts
+= El yazmaları
+
+Maximum hull
+= En yüksek gövde
+
+Maximum shield
+= En yüksek kalkan
+
+Monk
+= Keşiş
+
+Mothership
+= Ana gemi
+
+Mystic points
+= Gizem puanı
+
+Neo-N
+= Neo-N
+
+Plane uses left
+= Kalan uçak kullanımı
+
+Plasma damage
+= Plazma hasarı
+
+Plasma weapons
+= Plazma silahları
+
+Player.sav from %LOCALAPPDATA%\\ofAshAndSteel\\Saved\\SaveGames\\Slot_<N>. Level, experience, and how fast you get hungry, thirsty and tired. Close the game first.
+= %LOCALAPPDATA%\ofAshAndSteel\Saved\SaveGames\Slot_<N> içindeki Player.sav. Seviye, deneyim ve ne kadar hızlı acıkıp susayıp yorulduğun. Önce oyunu kapat.
+
+PlayerUpgrades.json from AppData\\LocalLow\\Duke of alpha centauri\\Duke of alpha centauri. Experience, hull, shield and weapon damage. Close the game first.
+= AppData\LocalLow\Duke of alpha centauri\Duke of alpha centauri içindeki PlayerUpgrades.json. Deneyim, gövde, kalkan ve silah hasarı. Önce oyunu kapat.
+
+Save<N>.ini (one file per slot) from %LOCALAPPDATA%\\Dark_Deity. Gold, and the level, experience and health of every character. Close the game first.
+= %LOCALAPPDATA%\Dark_Deity içindeki Save<N>.ini (slot başına bir dosya). Altın ve her karakterin seviyesi, deneyimi ve canı. Önce oyunu kapat.
+
+SaveFile.save from AppData\\LocalLow\\Silly Sloth Studios\\Alien Market Simulator. Money, day, level and experience. Close the game first.
+= AppData\LocalLow\Silly Sloth Studios\Alien Market Simulator içindeki SaveFile.save. Para, gün, seviye ve deneyim. Önce oyunu kapat.
+
+SaveGame<N>.sav (one file per slot) from %LOCALAPPDATA%\\BusFlipperGame\\Saved\\SaveGames. Money, level and experience. Close the game first.
+= %LOCALAPPDATA%\BusFlipperGame\Saved\SaveGames içindeki SaveGame<N>.sav (slot başına bir dosya). Para, seviye ve deneyim. Önce oyunu kapat.
+
+SaveInBermuda.sib (one file per profile) from AppData\\LocalLow\\CCCP\\Dead In Bermuda\\Profile<N>. Water, the fire, the day and everything in the inventory. Close the game first.
+= AppData\LocalLow\CCCP\Dead In Bermuda\Profile<N> içindeki SaveInBermuda.sib (her profil için bir dosya). Su, ateş, gün ve envanterdeki her şey. Önce oyunu kapat.
+
+Save_<N>.json (one file per slot) from AppData\\LocalLow\\Mopeful Games\\Fashion Police Squad. Which levels are open and completed, and the best time of each. Close the game first.
+= AppData\LocalLow\Mopeful Games\Fashion Police Squad içindeki Save_<N>.json (slot başına bir dosya). Hangi bölümlerin açık ve tamamlanmış olduğu ve her birinin en iyi süresi. Önce oyunu kapat.
+
+SavedGame_<N>.sav (one file per slot) from AppData\\LocalLow\\Snowhound\\Deep Sky Derelicts. Credits, energy, and the experience, health and ability points of the crew. Close the game first.
+= AppData\LocalLow\Snowhound\Deep Sky Derelicts içindeki SavedGame_<N>.sav (slot başına bir dosya). Krediler, enerji ve mürettebatın deneyimi, canı ve yetenek puanları. Önce oyunu kapat.
+
+Shield recharge rate
+= Kalkan dolum hızı
+
+Slot<A to D>.save from AppData\\LocalLow\\Dodge Roll\\Exit the Gungeon\\<Steam id>. Hegemony credits, wins, deaths, chests opened and play time. Close the game first.
+= AppData\LocalLow\Dodge Roll\Exit the Gungeon\<Steam id> içindeki Slot<A to D>.save. Hegemonya kredileri, galibiyetler, ölümler, açılan sandıklar ve oyun süresi. Önce oyunu kapat.
+
+Space medals
+= Uzay madalyaları
+
+Stealth points
+= Gizlilik puanı
+
+Tiredness rate
+= Yorulma hızı
+
+Upgrade tablets
+= Yükseltme tabletleri
+
+UpgradesSaveFile.sav from %LOCALAPPDATA%\\Redeemer\\Saved\\SaveGames\\<number>. Tablets, manuscripts and the level of every weapon and style. Close the game first.
+= %LOCALAPPDATA%\Redeemer\Saved\SaveGames\<number> içindeki UpgradesSaveFile.sav. Tabletler, el yazmaları ve her silahın ve stilin seviyesi. Önce oyunu kapat.
+
+campaign - 0 (one file per slot) from AppData\\LocalLow\\Plausible Concept\\Bad North\\Saves. Coins, the turn, and the upgrades of each commander. Close the game first.
+= AppData\LocalLow\Plausible Concept\Bad North\Saves içindeki campaign - 0 (slot başına bir dosya). Paralar, tur ve her komutanın yükseltmeleri. Önce oyunu kapat.
+
+game_save.sav from AppData\\LocalLow\\Hunter Studio\\Lost_Castle\\<number>. Souls, level and runs of every save slot. Close the game first.
+= AppData\LocalLow\Hunter Studio\Lost_Castle\<number> içindeki game_save.sav. Her kayıt yuvasının ruhları, seviyesi ve tur sayısı. Önce oyunu kapat.
+
+gamedata.json from AppData\\LocalLow\\Flanne\\MinutesTillDawn. Souls and the darkness level unlocked. Close the game first.
+= AppData\LocalLow\Flanne\MinutesTillDawn içindeki gamedata.json. Ruhlar ve açılan karanlık seviyesi. Önce oyunu kapat.
+
+profiles.bin from Steam\\userdata\\<account>\\348510\\remote. Experience, level and kilometres driven. Close the game first.
+= Steam\userdata\<account>\348510\remote içindeki profiles.bin. Deneyim, seviye ve gidilen kilometre. Önce oyunu kapat.
+
+runb.bow from AppData\\LocalLow\\13AM Games\\RUNBOW. The medals of the adventure and of the space adventure. Close the game first.
+= AppData\LocalLow\13AM Games\RUNBOW içindeki runb.bow. Maceranın ve uzay macerasının madalyaları. Önce oyunu kapat.
+
+runstate_data (one folder per slot) from AppData\\LocalLow\\Alt Shift\\Crying Suns\\saves\\save<N>. Scrap, Neo-N and commandos of the current run. Close the game first.
+= AppData\LocalLow\Alt Shift\Crying Suns\saves\save<N> içindeki runstate_data (her kayıt için bir klasör). Geçerli turdaki hurda, Neo-N ve komandolar. Önce oyunu kapat.
+
+savegameSlot<N>.data (one file per slot) from AppData\\LocalLow\\PinoklGames\\PartyHard2\\savegame. Upgrade points, and which levels are completed. Close the game first.
+= AppData\LocalLow\PinoklGames\PartyHard2\savegame içindeki savegameSlot<N>.data (slot başına bir dosya). Yükseltme puanları ve hangi bölümlerin tamamlandığı. Önce oyunu kapat.
+
+slot<N>.sav from %APPDATA%\\dungeoneering\\Local Store. Glory, and what each hero has done. Close the game first.
+= %APPDATA%\dungeoneering\Local Store içindeki slot<N>.sav. Şan ve her kahramanın yaptıkları. Önce oyunu kapat.
+
 # data/games, indies 20
 
 <date>.sav (one file per save, named after it) from <game folder>. Money, experience, health, attributes and weapon skills. Close the game first.
@@ -20582,8 +20979,8 @@ Studied
 Studs
 = Studs
 
-Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
-= LEGO Star Wars (2005), The Complete Saga, Batman ve Indiana Jones'taki studs.
+The studs in this save.
+= Bu kayıttaki studs.
 
 Stuns
 = Sersemletmeler
@@ -32110,7 +32507,7 @@ Grit
 = Grit
 
 Pink
-= Pink
+= Pembe
 
 Pace
 = Hız
@@ -40052,7 +40449,7 @@ Potence
 = Potence
 
 Presence
-= Presence
+= Varlık
 
 Protean
 = Protean
@@ -47672,7 +48069,7 @@ Snapshots in the world
 = Dünyadaki fotoğraflar
 
 Unique jumps found
-= Bulunan özel atlayışlar
+= Bulunan benzersiz atlayışlar
 
 Unique jumps in the world
 = Dünyadaki özel atlayışlar
@@ -56443,8 +56840,8 @@ Creativity
 Aspiration score
 = Hedef puanı
 
-The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
-= Bir kaydın klasöründeki, bölümün adını taşıyan .sav dosyası. Sağlık, zırh ve mühimmat. Önce oyunu kapat.
+The .sav file of the level you are in, from the folder of a save. Health, armor and ammo. Close the game first.
+= Bir kaydın klasöründeki, bulunduğun bölümün .sav dosyası. Sağlık, zırh ve mühimmat. Önce oyunu kapat.
 
 10mm bullets
 = 10 mm mermi
@@ -58729,8 +59126,8 @@ User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health,
 Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
 = Oyun ekranı: bilgi, grubun sağlığı, odağı ve eylem puanları ile herkesin taşıdığı altın, deneyim ve eşyalar
 
-Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
-= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save içindeki Macro. Krediler, açılmış karakterler ve silahlar, donanımlar, prestij ve jetonlar. Önce oyunu kapat.
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Marco, Eri and Fio are there from the start and show as Off. Close the game first.
+= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save içindeki Macro. Krediler, açılmış karakterler ve silahlar, donanımlar, prestij ve jetonlar. Marco, Eri ve Fio baştan beri vardır ve "Kapalı" görünür. Önce oyunu kapat.
 
 Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
 = Oyun ekranı: krediler, açılmış karakterler ve silahlar, donanımlar, prestij ve jetonlar
@@ -61707,6 +62104,123 @@ Lisa
 
 Lumber
 = Kereste
+
+Opened
+= Erişilebilir
+
+Freezer ammo
+= Dondurucu silah mühimmatı
+
+Rack
+= Raf
+
+Immune
+= Bağışık
+
+Fists
+= Yumruklar
+
+Thrown
+= Fırlatılanlar
+
+Camera
+= Kamera
+
+Gift
+= Hediye
+
+Detonator
+= Ateşleyici
+
+Changes on its own
+= Kendiliğinden değişir
+
+All done
+= Hepsi tamamlandı
+
+Sunny
+= Güneşli
+
+Cloudy
+= Bulutlu
+
+Rainy
+= Yağmurlu
+
+Foggy
+= Sisli
+
+Extra sunny
+= Çok güneşli
+
+Hurricane
+= Kasırga
+
+Extra sunny (Los Santos)
+= Çok güneşli (Los Santos)
+
+Sunny (Los Santos)
+= Güneşli (Los Santos)
+
+Extra sunny with smog (Los Santos)
+= Çok güneşli, dumanlı (Los Santos)
+
+Sunny with smog (Los Santos)
+= Güneşli, dumanlı (Los Santos)
+
+Cloudy (Los Santos)
+= Bulutlu (Los Santos)
+
+Sunny (San Fierro)
+= Güneşli (San Fierro)
+
+Extra sunny (San Fierro)
+= Çok güneşli (San Fierro)
+
+Cloudy (San Fierro)
+= Bulutlu (San Fierro)
+
+Rainy (San Fierro)
+= Yağmurlu (San Fierro)
+
+Foggy (San Fierro)
+= Sisli (San Fierro)
+
+Sunny (Las Venturas)
+= Güneşli (Las Venturas)
+
+Extra sunny (Las Venturas)
+= Çok güneşli (Las Venturas)
+
+Cloudy (Las Venturas)
+= Bulutlu (Las Venturas)
+
+Extra sunny (countryside)
+= Çok güneşli (kırsal)
+
+Sunny (countryside)
+= Güneşli (kırsal)
+
+Cloudy (countryside)
+= Bulutlu (kırsal)
+
+Rainy (countryside)
+= Yağmurlu (kırsal)
+
+Extra sunny (desert)
+= Çok güneşli (çöl)
+
+Sunny (desert)
+= Güneşli (çöl)
+
+Sandstorm (desert)
+= Kum fırtınası (çöl)
+
+Tower
+= Kule
+
+Defensive
+= Savunma
 
 A to Z
 = A'dan Z'ye

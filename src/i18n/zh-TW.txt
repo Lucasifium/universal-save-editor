@@ -972,6 +972,403 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# data/games, indies 22
+
+<captain>.json from AppData\\LocalLow\\Failbetter Games\\Sunless Sea\\saves. Echoes, fuel, supplies, crew, hull, terror and the captain's five stats. Close the game first.
+= AppData\LocalLow\Failbetter Games\Sunless Sea\saves 中的 <captain>.json。Echoes、燃料、補給、船員、船體、恐懼和船長的五項屬性。請先關閉遊戲。
+
+<name>.binary from Documents\\My Games\\Stirring Abyss. Marrow, clues and supplies, and the level, health, sanity and attributes of every diver. Close the game first.
+= Documents\My Games\Stirring Abyss 中的 <name>.binary。骨髓、線索和補給，以及每名潛水員的等級、生命值、理智和屬性。請先關閉遊戲。
+
+Battle stamps
+= 戰鬥印章
+
+CQ_save_0 from %LOCALAPPDATA%\\Doublefine\\CostumeQuest. Candy, experience, battle stamps, costume patterns and costume pieces. Close the game first.
+= %LOCALAPPDATA%\Doublefine\CostumeQuest 中的 CQ_save_0。糖果、經驗、戰鬥印章、服裝圖樣和服裝部件。請先關閉遊戲。
+
+Campaign-<number>.sav from <game folder>\\Content\\SavedGames. Money, wave, total revenue, kills and deaths. Close the game first.
+= <game folder>\Content\SavedGames 中的 Campaign-<number>.sav。金錢、波次、總收入、擊殺和死亡。請先關閉遊戲。
+
+Clues
+= 線索
+
+Costume patterns
+= 服裝圖樣
+
+Costume upgrades
+= 服裝升級
+
+Data
+= 資料
+
+Dice
+= 骰子
+
+Divers
+= 潛水員
+
+Echoes
+= Echoes
+
+Equipment load
+= 裝備負重
+
+Extra ammo
+= 額外彈藥
+
+Game screen: Echoes, fuel, supplies, crew, hull, terror and the captain's five stats
+= 遊戲畫面：Echoes、燃料、補給、船員、船體、恐懼和船長的五項屬性
+
+Game screen: candy, experience, battle stamps, costume patterns and costume pieces
+= 遊戲畫面：糖果、經驗、戰鬥印章、服裝圖樣和服裝部件
+
+Game screen: candy, experience, costume patterns, pieces and upgrades
+= 遊戲畫面：糖果、經驗、服裝圖樣、部件和升級
+
+Game screen: data, shards, and the best and last deaths and times of every level
+= 遊戲畫面：資料、碎片以及每個關卡的最佳和上次死亡數與時間
+
+Game screen: gems, kills and equipment load
+= 遊戲畫面：寶石、擊殺數和裝備負重
+
+Game screen: level, health and SP level, scrolls, lives and score of every character
+= 遊戲畫面：每個角色的等級、生命等級、SP等級、卷軸、生命數和得分
+
+Game screen: marrow, clues and supplies, and the level, health, sanity and attributes of every diver
+= 遊戲畫面：骨髓、線索和補給，以及每名潛水員的等級、生命值、理智和屬性
+
+Game screen: money, wave, total revenue, kills and deaths
+= 遊戲畫面：金錢、波次、總收入、擊殺和死亡
+
+Game screen: points, unlocked levels and the upgrades of all four weapons
+= 遊戲畫面：點數、已解鎖關卡和四種武器的升級
+
+Game screen: supplies, hull and research, and the health, dice and stress of the crew
+= 遊戲畫面：補給、船體和研究，以及船員的生命值、骰子和壓力
+
+Game screen: upgrade points, skill points, finished missions, and the weapons and towers you have
+= 遊戲畫面：升級點數、技能點數、已完成的任務以及你擁有的武器和防禦塔
+
+Ghostrunner2.sav from %LOCALAPPDATA%\\Ghostrunner2\\Saved\\SaveGames. Data, shards, and the best and last deaths and times of every level. Close the game first.
+= %LOCALAPPDATA%\Ghostrunner2\Saved\SaveGames 中的 Ghostrunner2.sav。資料、碎片以及每個關卡的最佳和上次死亡數與時間。請先關閉遊戲。
+
+Last deaths
+= 上次死亡數
+
+Last time
+= 上次時間
+
+Marrow
+= 骨髓
+
+Maximum dice
+= 最大骰子數
+
+Mirrors
+= 鏡
+
+Pages
+= 書頁
+
+SP level
+= SP等級
+
+Save0 from Steam\\steamapps\\common\\Hell is other demons\\Saves. Gems, kills and equipment load. Close the game first.
+= Steam\steamapps\common\Hell is other demons\Saves 中的 Save0。寶石、擊殺數和裝備負重。請先關閉遊戲。
+
+Steam\\steamapps\\common\\Hell is other demons\\Saves
+= Steam\steamapps\common\Hell is other demons\Saves
+
+Stomp kills
+= 踩踏擊殺
+
+Submarine
+= 潛艇
+
+Terror
+= 恐懼
+
+Total gems
+= 寶石總數
+
+Total revenue
+= 總收入
+
+Unlimited ammo
+= 無限彈藥
+
+Veils
+= 面紗
+
+auto.sav from %APPDATA%\\Doublefine\\CostumeQuest2. Candy, experience, costume patterns, pieces and upgrades. Close the game first.
+= %APPDATA%\Doublefine\CostumeQuest2 中的 auto.sav。糖果、經驗、服裝圖樣、部件和升級。請先關閉遊戲。
+
+main_story from Documents\\X-Morph Defense\\playerinfo. Upgrade points, skill points, finished missions, and the weapons and towers you have. Close the game first.
+= Documents\X-Morph Defense\playerinfo 中的 main_story。升級點數、技能點數、已完成的任務以及你擁有的武器和防禦塔。請先關閉遊戲。
+
+playerSave.thkm from AppData\\LocalLow\\VRESKI\\The Hong Kong Massacre. Points, unlocked levels and the upgrades of all four weapons. Close the game first.
+= AppData\LocalLow\VRESKI\The Hong Kong Massacre 中的 playerSave.thkm。點數、已解鎖關卡和四種武器的升級。請先關閉遊戲。
+
+save.dat from %LOCALAPPDATA%\\Jitsu_Squad. Level, health and SP level, scrolls, lives and score of every character. Close the game first.
+= %LOCALAPPDATA%\Jitsu_Squad 中的 save.dat。每個角色的等級、生命等級、SP等級、卷軸、生命數和得分。請先關閉遊戲。
+
+savedata.sav from Steam\\userdata\\<account>\\323060\\remote. Supplies, hull and research, and the health, dice and stress of the crew. Close the game first.
+= Steam\userdata\<account>\323060\remote 中的 savedata.sav。補給、船體和研究，以及船員的生命值、骰子和壓力。請先關閉遊戲。
+
+# data/games, indies 21
+
+<name>.bin from Documents\\Endless Space\\Save. The Dust in the treasury. Close the game first.
+= Documents\Endless Space\Save 中的 <name>.bin。國庫中的 Dust。請先關閉遊戲。
+
+<name>.json (one file per save) from AppData\\LocalLow\\Play2ChillSA\\RallyMechanicSimulator\\Saves. Money, level, experience and fame. Close the game first.
+= AppData\LocalLow\Play2ChillSA\RallyMechanicSimulator\Saves 中的 <name>.json （每個存檔一個檔案）。金錢、等級、經驗和名聲。請先關閉遊戲。
+
+<name>.lua (one file per save, named after it) from AppData\\LocalLow\\MASSDMG\\Halcyon6LSE. Crew, materials, fuel, dark matter and drones, and the experience and skill points of officers and ships. Close the game first.
+= AppData\LocalLow\MASSDMG\Halcyon6LSE 中的 <name>.lua（每個存檔一個檔案，以存檔名命名）。船員、材料、燃料、暗物質和無人機，以及軍官和艦船的經驗和技能點。請先關閉遊戲。
+
+<name>.sav (one file per save, named after it) from %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards 2\\<number>\\Save. The money of the party. Close the game first.
+= %LOCALAPPDATA%\Daedalic Entertainment GmbH\Blackguards 2\<number>\Save 中的 <name>.sav（每個存檔一個檔案，以存檔名命名）。隊伍的金錢。請先關閉遊戲。
+
+AKQ Save 1.sav (one file per slot) from %LOCALAPPDATA%\\AKnightsQuest\\Saved\\SaveGames. Gold, health and keys. Close the game first.
+= %LOCALAPPDATA%\AKnightsQuest\Saved\SaveGames 中的 AKQ Save 1.sav（每個存檔位一個檔案）。金幣、生命值和鑰匙。請先關閉遊戲。
+
+AppData\\LocalLow\\Duke of alpha centauri\\Duke of alpha centauri
+= AppData\\LocalLow\\Duke of alpha centauri\\Duke of alpha centauri
+
+Best time (seconds)
+= 最佳時間（秒）
+
+Commandos
+= 突擊隊
+
+Corruption points
+= 腐敗點數
+
+Dark matter
+= 暗物質
+
+Darkness unlocked
+= 已解鎖的黑暗
+
+Drones
+= 無人機
+
+Drug points
+= 藥物點數
+
+Dungeon runs
+= 地下城次數
+
+Earthlock_Save_<time>.efom from AppData\\LocalLow\\Snowcastle Games\\Earthlock. Money and the level of everyone in the party. Close the game first.
+= AppData\LocalLow\Snowcastle Games\Earthlock 中的 Earthlock_Save_<time>.efom。金錢和隊伍中每個人的等級。請先關閉遊戲。
+
+Experience multiplier
+= 經驗倍率
+
+Fights won
+= 贏得的戰鬥
+
+Fists
+= 拳頭
+
+Game screen: Hegemony credits, wins, deaths, chests opened and play time
+= 遊戲畫面：霸權信用點、勝利、死亡、開啟的寶箱和遊戲時間
+
+Game screen: coins, the turn, and the upgrades of each commander
+= 遊戲畫面：金幣、回合和每位指揮官的升級
+
+Game screen: credits, energy, and the experience, health and ability points of the crew
+= 遊戲畫面：信用點、能量以及船員的經驗、生命值和能力點
+
+Game screen: crew, materials, fuel, dark matter and drones, and the experience and skill points of officers and ships
+= 遊戲畫面：船員、材料、燃料、暗物質和無人機，以及軍官和艦船的經驗和技能點
+
+Game screen: diamonds
+= 遊戲畫面：鑽石
+
+Game screen: experience, hull, shield and weapon damage
+= 遊戲畫面：經驗、船體、護盾和武器傷害
+
+Game screen: experience, level and kilometres driven
+= 遊戲畫面：經驗、等級和行駛公里數
+
+Game screen: glory, and what each hero has done
+= 遊戲畫面：榮耀以及每位英雄的戰績
+
+Game screen: gold, and the level, experience and health of every character
+= 遊戲畫面：金幣以及每個角色的等級、經驗和生命值
+
+Game screen: gold, health and keys
+= 遊戲畫面：金幣、生命值和鑰匙
+
+Game screen: level, experience, and how fast you get hungry, thirsty and tired
+= 遊戲畫面：等級、經驗，以及飢餓、口渴和疲勞增長的速度
+
+Game screen: money and the level of everyone in the party
+= 遊戲畫面：金錢和隊伍中每個人的等級
+
+Game screen: money, day, level and experience
+= 遊戲畫面：金錢、天數、等級和經驗
+
+Game screen: money, level and experience
+= 遊戲畫面：金錢、等級和經驗
+
+Game screen: money, level, experience and fame
+= 遊戲畫面：金錢、等級、經驗和名聲
+
+Game screen: scrap, Neo-N and commandos of the current run
+= 遊戲畫面：目前一局的廢料、Neo-N 和突擊隊
+
+Game screen: souls and the darkness level unlocked
+= 遊戲畫面：靈魂和已解鎖的黑暗等級
+
+Game screen: souls, level and runs of every save slot
+= 遊戲畫面：每個存檔位的靈魂、等級和局數
+
+Game screen: tablets, manuscripts and the level of every weapon and style
+= 遊戲畫面：石板、手稿，以及每種武器和風格的等級
+
+Game screen: the Dust in the treasury
+= 遊戲畫面：國庫中的 Dust
+
+Game screen: the medals of the adventure and of the space adventure
+= 遊戲畫面：冒險和太空冒險的獎牌
+
+Game screen: the money of the party
+= 遊戲畫面：隊伍的金錢
+
+Game screen: upgrade points, and which levels are completed
+= 遊戲畫面：升級點數，以及哪些關卡已完成
+
+Game screen: water, the fire, the day and everything in the inventory
+= 遊戲畫面：水、火堆、天數和背包裡的所有物品
+
+Game screen: which levels are open and completed, and the best time of each
+= 遊戲畫面：哪些關卡已開放和完成，以及每關的最佳時間
+
+Glory earned
+= 獲得的榮耀
+
+Hats bought
+= 購買的帽子
+
+Hull repair rate
+= 船體修復速度
+
+Kao_Save.sav from %LOCALAPPDATA%\\KaoDRMFree\\Saved\\SaveGames. Diamonds. Close the game first.
+= %LOCALAPPDATA%\KaoDRMFree\Saved\SaveGames 中的 Kao_Save.sav。鑽石。請先關閉遊戲。
+
+Kicks
+= 踢擊
+
+Kilometres driven
+= 行駛公里數
+
+Laser bolt damage
+= 雷射彈傷害
+
+Laser damage
+= 雷射傷害
+
+Manuscripts
+= 手稿
+
+Maximum hull
+= 最大船體值
+
+Maximum shield
+= 最大護盾
+
+Monk
+= 僧侶
+
+Mothership
+= 母艦
+
+Mystic points
+= 神秘點數
+
+Neo-N
+= Neo-N
+
+Plane uses left
+= 飛機剩餘使用次數
+
+Plasma damage
+= 電漿傷害
+
+Plasma weapons
+= 電漿武器
+
+Player.sav from %LOCALAPPDATA%\\ofAshAndSteel\\Saved\\SaveGames\\Slot_<N>. Level, experience, and how fast you get hungry, thirsty and tired. Close the game first.
+= %LOCALAPPDATA%\ofAshAndSteel\Saved\SaveGames\Slot_<N> 中的 Player.sav。等級、經驗，以及飢餓、口渴和疲勞增長的速度。請先關閉遊戲。
+
+PlayerUpgrades.json from AppData\\LocalLow\\Duke of alpha centauri\\Duke of alpha centauri. Experience, hull, shield and weapon damage. Close the game first.
+= AppData\LocalLow\Duke of alpha centauri\Duke of alpha centauri 中的 PlayerUpgrades.json。經驗、船體、護盾和武器傷害。請先關閉遊戲。
+
+Save<N>.ini (one file per slot) from %LOCALAPPDATA%\\Dark_Deity. Gold, and the level, experience and health of every character. Close the game first.
+= %LOCALAPPDATA%\Dark_Deity 中的 Save<N>.ini（每個存檔位一個檔案）。金幣以及每個角色的等級、經驗和生命值。請先關閉遊戲。
+
+SaveFile.save from AppData\\LocalLow\\Silly Sloth Studios\\Alien Market Simulator. Money, day, level and experience. Close the game first.
+= AppData\LocalLow\Silly Sloth Studios\Alien Market Simulator 中的 SaveFile.save。金錢、天數、等級和經驗。請先關閉遊戲。
+
+SaveGame<N>.sav (one file per slot) from %LOCALAPPDATA%\\BusFlipperGame\\Saved\\SaveGames. Money, level and experience. Close the game first.
+= %LOCALAPPDATA%\BusFlipperGame\Saved\SaveGames 中的 SaveGame<N>.sav（每個存檔位一個檔案）。金錢、等級和經驗。請先關閉遊戲。
+
+SaveInBermuda.sib (one file per profile) from AppData\\LocalLow\\CCCP\\Dead In Bermuda\\Profile<N>. Water, the fire, the day and everything in the inventory. Close the game first.
+= AppData\LocalLow\CCCP\Dead In Bermuda\Profile<N> 中的 SaveInBermuda.sib（每個玩家設定檔一個檔案）。水、火堆、天數和背包裡的所有物品。請先關閉遊戲。
+
+Save_<N>.json (one file per slot) from AppData\\LocalLow\\Mopeful Games\\Fashion Police Squad. Which levels are open and completed, and the best time of each. Close the game first.
+= AppData\LocalLow\Mopeful Games\Fashion Police Squad 中的 Save_<N>.json（每個存檔位一個檔案）。哪些關卡已開放和完成，以及每關的最佳時間。請先關閉遊戲。
+
+SavedGame_<N>.sav (one file per slot) from AppData\\LocalLow\\Snowhound\\Deep Sky Derelicts. Credits, energy, and the experience, health and ability points of the crew. Close the game first.
+= AppData\LocalLow\Snowhound\Deep Sky Derelicts 中的 SavedGame_<N>.sav（每個存檔位一個檔案）。信用點、能量以及船員的經驗、生命值和能力點。請先關閉遊戲。
+
+Shield recharge rate
+= 護盾充能速度
+
+Slot<A to D>.save from AppData\\LocalLow\\Dodge Roll\\Exit the Gungeon\\<Steam id>. Hegemony credits, wins, deaths, chests opened and play time. Close the game first.
+= AppData\LocalLow\Dodge Roll\Exit the Gungeon\<Steam id> 中的 Slot<A to D>.save。霸權信用點、勝利、死亡、開啟的寶箱和遊戲時間。請先關閉遊戲。
+
+Space medals
+= 太空獎牌
+
+Stealth points
+= 潛行點數
+
+Tiredness rate
+= 疲勞速度
+
+Upgrade tablets
+= 升級石板
+
+UpgradesSaveFile.sav from %LOCALAPPDATA%\\Redeemer\\Saved\\SaveGames\\<number>. Tablets, manuscripts and the level of every weapon and style. Close the game first.
+= %LOCALAPPDATA%\Redeemer\Saved\SaveGames\<number> 中的 UpgradesSaveFile.sav。石板、手稿，以及每種武器和風格的等級。請先關閉遊戲。
+
+campaign - 0 (one file per slot) from AppData\\LocalLow\\Plausible Concept\\Bad North\\Saves. Coins, the turn, and the upgrades of each commander. Close the game first.
+= AppData\LocalLow\Plausible Concept\Bad North\Saves 中的 campaign - 0（每個存檔位一個檔案）。金幣、回合和每位指揮官的升級。請先關閉遊戲。
+
+game_save.sav from AppData\\LocalLow\\Hunter Studio\\Lost_Castle\\<number>. Souls, level and runs of every save slot. Close the game first.
+= AppData\LocalLow\Hunter Studio\Lost_Castle\<number> 中的 game_save.sav。每個存檔位的靈魂、等級和局數。請先關閉遊戲。
+
+gamedata.json from AppData\\LocalLow\\Flanne\\MinutesTillDawn. Souls and the darkness level unlocked. Close the game first.
+= AppData\LocalLow\Flanne\MinutesTillDawn 中的 gamedata.json。靈魂和已解鎖的黑暗等級。請先關閉遊戲。
+
+profiles.bin from Steam\\userdata\\<account>\\348510\\remote. Experience, level and kilometres driven. Close the game first.
+= Steam\userdata\<account>\348510\remote 中的 profiles.bin。經驗、等級和行駛公里數。請先關閉遊戲。
+
+runb.bow from AppData\\LocalLow\\13AM Games\\RUNBOW. The medals of the adventure and of the space adventure. Close the game first.
+= AppData\LocalLow\13AM Games\RUNBOW 中的 runb.bow。冒險和太空冒險的獎牌。請先關閉遊戲。
+
+runstate_data (one folder per slot) from AppData\\LocalLow\\Alt Shift\\Crying Suns\\saves\\save<N>. Scrap, Neo-N and commandos of the current run. Close the game first.
+= AppData\LocalLow\Alt Shift\Crying Suns\saves\save<N> 中的 runstate_data（每個存檔一個資料夾）。目前一局的廢料、Neo-N 和突擊隊。請先關閉遊戲。
+
+savegameSlot<N>.data (one file per slot) from AppData\\LocalLow\\PinoklGames\\PartyHard2\\savegame. Upgrade points, and which levels are completed. Close the game first.
+= AppData\LocalLow\PinoklGames\PartyHard2\savegame 中的 savegameSlot<N>.data （每個存檔位一個檔案）。升級點數，以及哪些關卡已完成。請先關閉遊戲。
+
+slot<N>.sav from %APPDATA%\\dungeoneering\\Local Store. Glory, and what each hero has done. Close the game first.
+= %APPDATA%\dungeoneering\Local Store 中的 slot<N>.sav。榮耀以及每位英雄的戰績。請先關閉遊戲。
+
 # data/games, indies 20
 
 <date>.sav (one file per save, named after it) from <game folder>. Money, experience, health, attributes and weapon skills. Close the game first.
@@ -20582,8 +20979,8 @@ Studied
 Studs
 = Studs
 
-Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
-= LEGO Star Wars(2005)、The Complete Saga、Batman 和 Indiana Jones 中的 Studs。
+The studs in this save.
+= 此存檔中的 Studs。
 
 Stuns
 = 眩暈次數
@@ -31771,7 +32168,7 @@ Meteor level 2
 = Meteor 等級2
 
 Michelle
-= Michelle
+= 蜜雪兒
 
 Mission
 = 任務
@@ -32107,7 +32504,7 @@ Grit
 = Grit
 
 Pink
-= Pink
+= 粉紅色
 
 Pace
 = Pace
@@ -56483,8 +56880,8 @@ Creativity
 Aspiration score
 = 志向分數
 
-The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
-= 存檔資料夾中以關卡命名的 .sav 檔案。生命值、護甲和彈藥。請先關閉遊戲。
+The .sav file of the level you are in, from the folder of a save. Health, armor and ammo. Close the game first.
+= 存檔資料夾中你所在關卡的 .sav 檔案。生命值、護甲和彈藥。請先關閉遊戲。
 
 10mm bullets
 = 10公釐子彈
@@ -58769,8 +59166,8 @@ User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health,
 Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
 = 遊戲畫面：學識，隊伍的生命值、專注和行動點，以及每個人攜帶的金幣、經驗和物品
 
-Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
-= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save 中的 Macro。信用點、已解鎖的角色和武器、裝備組合、聲望和代幣。請先關閉遊戲。
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Marco, Eri and Fio are there from the start and show as Off. Close the game first.
+= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save 中的 Macro。信用點、已解鎖的角色和武器、裝備組合、聲望和代幣。瑪可、艾莉和菲奧一開始就能用，顯示為「關」。請先關閉遊戲。
 
 Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
 = 遊戲畫面：信用點、已解鎖的角色和武器、裝備組合、聲望和代幣
@@ -61785,6 +62182,123 @@ Lisa
 
 Lumber
 = 木材
+
+Opened
+= 已開啟
+
+Freezer ammo
+= 冷凍槍彈藥
+
+Rack
+= 貨架
+
+Immune
+= 免疫
+
+Fists
+= 徒手
+
+Thrown
+= 投擲武器
+
+Camera
+= 相機
+
+Gift
+= 禮物
+
+Detonator
+= 引爆器
+
+Changes on its own
+= 自動變化
+
+All done
+= 全部完成
+
+Sunny
+= 晴
+
+Cloudy
+= 多雲
+
+Rainy
+= 雨
+
+Foggy
+= 霧
+
+Extra sunny
+= 大晴
+
+Hurricane
+= 颶風
+
+Extra sunny (Los Santos)
+= 大晴（Los Santos）
+
+Sunny (Los Santos)
+= 晴（Los Santos）
+
+Extra sunny with smog (Los Santos)
+= 大晴，有霧霾（Los Santos）
+
+Sunny with smog (Los Santos)
+= 晴，有霧霾（Los Santos）
+
+Cloudy (Los Santos)
+= 多雲（Los Santos）
+
+Sunny (San Fierro)
+= 晴（San Fierro）
+
+Extra sunny (San Fierro)
+= 大晴（San Fierro）
+
+Cloudy (San Fierro)
+= 多雲（San Fierro）
+
+Rainy (San Fierro)
+= 雨（San Fierro）
+
+Foggy (San Fierro)
+= 霧（San Fierro）
+
+Sunny (Las Venturas)
+= 晴（Las Venturas）
+
+Extra sunny (Las Venturas)
+= 大晴（Las Venturas）
+
+Cloudy (Las Venturas)
+= 多雲（Las Venturas）
+
+Extra sunny (countryside)
+= 大晴（鄉村）
+
+Sunny (countryside)
+= 晴（鄉村）
+
+Cloudy (countryside)
+= 多雲（鄉村）
+
+Rainy (countryside)
+= 雨（鄉村）
+
+Extra sunny (desert)
+= 大晴（沙漠）
+
+Sunny (desert)
+= 晴（沙漠）
+
+Sandstorm (desert)
+= 沙塵暴（沙漠）
+
+Tower
+= 塔樓
+
+Defensive
+= 防禦
 
 A to Z
 = 依名稱
