@@ -10,7 +10,7 @@
 - Neverwinter Nights 2: character files show their skills with the right names.
 - Skul: The Hero Slayer (Switch): Dark Quartz and rescued characters.
 - The Thing: Remastered: ammunition for every weapon.
-- Workers & Resources: Soviet Republic: rubles, dollars and the date.
+- Workers & Resources: Soviet Republic: change your rubles and dollars.
 - Geometry Dash: unlock icons.
 
 ## 0.9.17
