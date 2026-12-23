@@ -56,6 +56,7 @@ Bug Fables: The Everlasting Sapling	sample	public fixture from the Bug-Fables-Sa
 Brotato	sample	public save folder from an open-source repository (2024 builds)
 Cairn	none	no public save found
 Car Mechanic Simulator 2018	sample	public saves from a save-sharing site
+Car Mechanic Simulator 2018 upgrades	sample	public save from a save-sharing site
 Car Mechanic Simulator 2021	sample	public saves from a save-sharing site
 Castle Flipper	sample	public saves from a save-sharing site
 Castlevania Advance Collection	sample	public fixtures from the game-tools-collection repository (new-game saves in every region)
@@ -416,6 +417,7 @@ Sims4	sample	public world and blank save files from a modding site (game version
 Single Player Tarkov (SPT)	sample	public example profiles from the tarkov-stash repository (several SPT versions, one empty profile)
 Skies of Arcadia Legends	sample	public fixtures from the game-tools-collection repository
 Slay the Spire 2	sample	public progress.save from open-source repositories (discovered lists checked on two)
+Slay the Spire 2 run	sample	public current_run.save files from open-source repositories
 SlayTheSpire	sample	public fixture from the spireslayer repository
 Sleeping Dogs	sample	public fixture from the Game-Saves repository
 Slime Rancher	sample	public practice/speedrun save pack; public 1.3 save from a save-sharing site
@@ -575,6 +577,7 @@ Ys: The Oath in Felghana	sample	public 100% save from a save-sharing site
 theHunter: Call of the Wild	sample	public save from a save-sharing site
 Dragon's Dogma: Dark Arisen	sample	public save pack from a save-sharing site (two PC saves)
 FTL: Faster Than Light	sample	public fixture from the ftl-editor repository
+FTL: Faster Than Light profile	sample	public fixture from the ftl-editor repository
 Darkwood	sample	public save pack from a save-sharing site (one PC profile)
 Big Ambitions	sample	public Early Access 0.7 save from a save-sharing repository
 Barotrauma	sample	public saves from a save-editor repository (two campaigns)

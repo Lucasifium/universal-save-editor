@@ -2923,6 +2923,696 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Отметьте что-нибудь и сохраните: с этого момента оно есть у Лунаис. Показано только то, чего у вас ещё нет, а заклинанию или кольцу сначала нужна их сфера. Предметы и снаряжение начинаются с одной штуки. Ключ-карты и сюжетные предметы не показаны.
 
+# src/game_ui/src/game_ui/worldbox.rs, ftl.rs
+
+Age of Ash
+= Эпоха пепла
+
+Age of Chaos
+= Эпоха хаоса
+
+Age of Dark
+= Эпоха тьмы
+
+Age of Despair
+= Эпоха отчаяния
+
+Age of Hope
+= Эпоха надежды
+
+Age of Ice
+= Эпоха льда
+
+Age of Moon
+= Эпоха луны
+
+Age of Sun
+= Эпоха солнца
+
+Age of Tears
+= Эпоха слёз
+
+Age of Wonders
+= Эпоха чудес
+
+Ages the world goes through
+= Эпохи, через которые проходит мир
+
+Angry villagers
+= Злые жители
+
+Animals have babies
+= Животные размножаются
+
+Animals spawn
+= Появляются животные
+
+Artillery
+= Артиллерия
+
+At most 100 villagers per village
+= Не больше 100 жителей в деревне
+
+Backup battery
+= Запасная батарея
+
+Biome overgrowth
+= Разрастание биомов
+
+Border stealing
+= Захват границ
+
+Calendar
+= Календарь
+
+Cloaking
+= Маскировка
+
+Clone bay
+= Отсек клонирования
+
+Combat kills
+= Убито в бою
+
+Crew member
+= Член экипажа
+
+Crew records
+= Рекорды экипажа
+
+Crew teleporter
+= Телепорт экипажа
+
+Door system
+= Система дверей
+
+Drone control
+= Управление дронами
+
+Engines
+= Двигатели
+
+Erosion
+= Эрозия
+
+Gives every crew member both masteries of all six skills.
+= Даёт каждому члену экипажа обе ступени мастерства во всех шести навыках.
+
+Grass grows
+= Растёт трава
+
+Jumps survived
+= Пережито прыжков
+
+Kingdom expansion
+= Расширение королевств
+
+Lava never cools
+= Лава не остывает
+
+Medbay
+= Медотсек
+
+Mental skill points
+= Очки умственных навыков
+
+Mind control
+= Контроль разума
+
+Minerals grow
+= Растут минералы
+
+Most beacons explored
+= Больше всего маяков исследовано
+
+Most crew hired
+= Больше всего нанято экипажа
+
+Most scrap collected
+= Больше всего собрано лома
+
+Most ships defeated
+= Больше всего побеждено кораблей
+
+Natural disasters
+= Стихийные бедствия
+
+Nature skill points
+= Очки природных навыков
+
+Old age
+= Смерть от старости
+
+Other disasters
+= Другие бедствия
+
+Peaceful monsters
+= Мирные монстры
+
+Physical skill points
+= Очки физических навыков
+
+Piloted evasions
+= Уклонений за штурвалом
+
+Random seeds
+= Случайные семена
+
+Reactor
+= Реактор
+
+Reactor and systems
+= Реактор и системы
+
+Rebellions
+= Восстания
+
+Repair skill
+= Навык ремонта
+
+Reputation progress
+= Прогресс репутации
+
+Sensors
+= Сенсоры
+
+Tavern name
+= Название таверны
+
+This creature has no traits.
+= У этого существа нет черт.
+
+Total beacons explored
+= Всего маяков исследовано
+
+Total crew hired
+= Всего нанято экипажа
+
+Total scrap collected
+= Всего собрано лома
+
+Total ships defeated
+= Всего побеждено кораблей
+
+Tumor creep never stops
+= Опухоль разрастается без остановки
+
+Type A
+= Тип A
+
+Type B
+= Тип B
+
+Type C
+= Тип C
+
+Unlock every ship
+= Открыть все корабли
+
+Unlocks every ship with all its layouts.
+= Открывает все корабли со всеми компоновками.
+
+Vegetation spreads
+= Растительность распространяется
+
+Village storage
+= Склад деревни
+
+Villagers have babies
+= Жители рожают детей
+
+Villages raise armies
+= Деревни собирают армии
+
+Weapon control
+= Управление оружием
+
+World laws
+= Законы мира
+
+A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger, ruler stats and traits, the world laws and ages, and what every village has stored.
+= map.wbox из AppData\LocalLow\mkarpenko\WorldBox\saves\saveN (JSON, сжатый zlib, распаковывается и сжимается снова). Уровень, опыт, здоровье, голод, качества правителя и черты каждого существа, законы и эпохи мира, запасы каждой деревни.
+
+Game screen: every unit's level, experience, health, hunger and ruler stats (diplomacy, intelligence, stewardship, warfare) and traits, the world laws and ages, and every village's stored resources. The map.wbox is unpacked and packed again on save
+= Экран игры: уровень, опыт, здоровье, голод, качества правителя (дипломатия, интеллект, управление, война) и черты каждого существа, законы и эпохи мира, запасы каждой деревни. При сохранении map.wbox распаковывается и сжимается снова
+
+Game screen: money (in copper), your name and the tavern's, reputation, skill points, the calendar, the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes
+= Экран игры: деньги (в медяках), ваше имя и название таверны, репутация, очки навыков, календарь, улучшения мастерской, зала и погреба, а также инвентарь и панель действий по номерам предметов с размером стопок
+
+Game screens: scrap, fuel, missiles, drone parts and hull, the reactor and the level of every system, the run's difficulty, sector and counters, and each crew member's health, skills and records, from continue.sav; the ships and layouts unlocked, lifetime statistics and crew records, from ae_prof.sav
+= Экраны игры: лом, топливо, ракеты, детали дронов и корпус, реактор и уровень каждой системы, сложность, сектор и счётчики забега, здоровье, навыки и рекорды каждого члена экипажа из continue.sav; открытые корабли и компоновки, общая статистика и рекорды экипажа из ae_prof.sav
+
+SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 copper = 1 silver, 100 silver = 1 gold). Items are shown by their game id. Close the game first.
+= SaveFile-<день>-<месяц>-<год>-<время>.save. Деньги считаются в медяках (100 меди = 1 серебро, 100 серебра = 1 золото). Предметы показаны под номерами из игры. Сначала закройте игру.
+
+ae_prof.sav from Documents\\My Games\\FasterThanLight: the ships and layouts you have unlocked, your lifetime statistics and the crew records. A ship's second layout (Type B) opens with two of its achievements, which are added to the profile. Close the game first.
+= ae_prof.sav из Documents\My Games\FasterThanLight: открытые корабли и компоновки, общая статистика и рекорды экипажа. Вторая компоновка корабля (Тип B) открывается за два его достижения, они добавляются в профиль. Сначала закройте игру.
+
+continue.sav from Documents\\My Games\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, the reactor and systems, and each crew member's health, skills and records. A system can't go below the bars it has switched on. Close the game first.
+= continue.sav из Documents\My Games\FasterThanLight (текущий забег). Лом, топливо, ракеты, детали дронов и корпус корабля, сложность, сектор и счётчики забега, реактор и системы, здоровье, навыки и рекорды каждого члена экипажа. Уровень системы не может быть ниже включённых делений. Сначала закройте игру.
+
+# src/game_ui/src/game_ui/space.rs, spire2.rs, workshop.rs
+
+A count stops at the room left in that storage: 50 in a small one, 250 in a large one.
+= Количество ограничено свободным местом на складе: 50 в малом, 250 в большом.
+
+Administration building
+= Здание администрации
+
+Astronaut complex
+= Комплекс космонавтов
+
+Badass
+= Сорвиголова
+
+Bring back lost kerbals
+= Вернуть потерянных кербалов
+
+Courage (0 to 1)
+= Храбрость (0–1)
+
+Extra experience
+= Доп. опыт
+
+Fills in the tips and the daily routines of every house, as if you had bought or watched them all.
+= Заполняет подсказки и распорядок дня каждого дома, как если бы вы всё купили или высмотрели.
+
+Gives every kerbal enough experience for five stars.
+= Даёт каждому кербалу опыт на пять звёзд.
+
+Kerbals who died or went missing wait at the astronaut complex again.
+= Погибшие и пропавшие кербалы снова ждут в комплексе космонавтов.
+
+Launch pad
+= Стартовая площадка
+
+Learn everything about the houses
+= Узнать всё о домах
+
+Mission control
+= Центр управления полётами
+
+Puts back up everything that was knocked down at the Space Center.
+= Восстанавливает всё разрушенное в космическом центре.
+
+Raises every building to its third and last level.
+= Поднимает каждое здание до третьего, последнего уровня.
+
+Repair every building
+= Починить все здания
+
+Runway
+= Взлётная полоса
+
+Space Center
+= Космический центр
+
+Spaceplane hangar
+= Ангар космопланов
+
+Stars come at 2, 8, 16, 32 and 64 experience. Extra experience counts on top of what a kerbal earned in flight.
+= Звёзды даются за 2, 8, 16, 32 и 64 опыта. Доп. опыт прибавляется к заработанному в полётах.
+
+Stupidity (0 to 1)
+= Глупость (0–1)
+
+Times crafted
+= Изготовлено раз
+
+Tracking station
+= Станция слежения
+
+Train the whole crew
+= Обучить весь экипаж
+
+Unlocks every level of every skill without spending skill points.
+= Открывает все уровни всех навыков без траты очков.
+
+Upgrade every building
+= Улучшить все здания
+
+Vehicle assembly building
+= Цех вертикальной сборки
+
+current_run.save from the game's profile folder: the run you can continue. Gold, HP, your deck, relics and potions. Close the game first.
+= current_run.save из папки профиля игры: забег, который можно продолжить. Золото, ОЗ, колода, реликвии и зелья. Сначала закройте игру.
+
+Administration
+= Администрация
+
+Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, your blueprints, and the items in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot)
+= Экран игры: жетоны Terra, показатели терраформирования каждой планеты, кислород, жажда и здоровье, настройки игры, чертежи и предметы в рюкзаке (с кнопкой максимума материалов, которая заполняет свободные ячейки: каждый предмет занимает одну)
+
+Game screen: caps, food, power, water, Stimpaks, RadAway, Nuka-Cola Quantum and the boxes to open, the weapons, outfits and junk in storage, crafting recipes, and every dweller's gear, level, happiness, health, radiation and S.P.E.C.I.A.L. Decrypted and encrypted again on save
+= Экран игры: крышки, еда, энергия, вода, стимуляторы, антирадин, ядер-кола квантовая и неоткрытые ящики, оружие, одежда и хлам на складе, рецепты, а также снаряжение, уровень, счастье, здоровье, радиация и S.P.E.C.I.A.L. каждого жителя. Расшифровывается и снова шифруется при сохранении
+
+Game screen: career money, BeamXP, skills and reputation from playerAttributes.json; vehicles open by name in the Tree. Written from the game's own Lua source
+= Экран игры: деньги карьеры, BeamXP, навыки и репутация из playerAttributes.json; машины открываются по названию в Дереве. Написан по исходному коду игры на Lua
+
+Game screen: cash, kudos, rent and bills, and the condition of your parts
+= Экран игры: наличные, kudos, аренда и счета, состояние деталей
+
+Game screen: money (both copies kept equal), the perks and unused points of each skill and statistics. Plain JSON
+= Экран игры: деньги (обе копии остаются равными), перки и свободные очки каждого навыка, статистика. Обычный JSON
+
+Game screen: money, level and experience, from the profile's GlobalData.dat, and the garage and skill upgrades from upgrades.dat (.NET BinaryFormatter files, read and written in place)
+= Экран игры: деньги, уровень и опыт из GlobalData.dat профиля, улучшения гаража и навыков из upgrades.dat (файлы .NET BinaryFormatter, чтение и запись на месте)
+
+Game screen: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses, the skill and garage upgrades, and the condition, mileage and number plates of your cars
+= Экран игры: деньги, уровень, опыт и лом, имя, время игры и сложность профиля, открытые уровни парковки, сараи и склады, улучшения навыков и гаража, а также состояние, пробег и номера ваших машин
+
+Game screen: money, quest points, the tavern's name, the skills, mood, level and salary of staff and guards, and the barrels and crates. Plain JSON
+= Экран игры: деньги, очки заданий, название таверны, навыки, настроение, уровень и зарплата персонала и стражи, бочки и ящики. Обычный JSON
+
+Game screen: money, rank, experience, the statistics, the difficulty factors, the trucks in the warehouse, and the garages, watchtowers and hidden upgrades of every map. The save is JSON followed by a NUL byte, kept as it is
+= Экран игры: деньги, ранг, опыт, статистика, коэффициенты сложности, грузовики на складе, а также гаражи, вышки и спрятанные улучшения каждой карты. Сохранение — JSON с байтом NUL в конце, он остаётся как есть
+
+Game screen: money, store level and points, the store upgrade and storage levels, equipment, bills, totals and the day. Easy Save 3 data
+= Экран игры: деньги, уровень и очки магазина, уровни расширения и склада, оборудование, счета, итоги и день. Данные Easy Save 3
+
+Game screen: cash, level, experience, skill points, skills, what you know about each house and hard mode. Plain JSON
+= Экран игры: наличные, уровень, опыт, очки навыков, навыки, сведения о каждом доме и сложный режим. Обычный JSON
+
+Game screen: credits, the day and time, the difficulty options, a table of each ship's crew (health, food, rest, comfort, mood, the four attributes and the skill levels) and the items in each ship's storage
+= Экран игры: кредиты, день и время, параметры сложности, таблица экипажа каждого корабля (здоровье, еда, отдых, комфорт, настроение, четыре характеристики и уровни навыков) и предметы на складах каждого корабля
+
+Game screen: health, food, water, sleep, the five skills, crafting recipes and the day count
+= Экран игры: здоровье, еда, вода, сон, пять навыков, рецепты и счётчик дней
+
+Game screens: the run in progress (gold, HP, deck, relics and potions, from current_run.save), and each character's Ascension, wins, losses, win streaks and play time with the compendium's cards, relics, potions and events (from progress.save)
+= Экраны игры: текущий забег (золото, ОЗ, колода, реликвии и зелья из current_run.save), а также возвышение, победы, поражения, серии и время игры каждого персонажа с картами, реликвиями, зельями и событиями из справочника (из progress.save)
+
+# src/game_ui/workshop.rs
+
+A save .json from AppData\\LocalLow\\Untitled Studio\\Tavern Master. Gold, quest points, the tavern's name, your staff and guards, and the barrels and crates. Close the game first.
+= Сохранение .json из AppData\LocalLow\Untitled Studio\Tavern Master. Золото, очки заданий, название таверны, персонал и охрана, бочки и ящики. Сначала закройте игру.
+
+AI racing
+= Гонки с ИИ
+
+Adds every weapon and outfit recipe you don't have yet.
+= Добавляет все недостающие рецепты оружия и одежды.
+
+Baseball bat
+= Бейсбольная бита
+
+Better repair chance
+= Выше шанс ремонта
+
+Bigger hammer
+= Молот побольше
+
+Bought for the store
+= Куплено для магазина
+
+Boxes to open
+= Неоткрытые коробки
+
+Bricklayer
+= Каменщик
+
+Build enough storage rooms for what you add. While storage is over its limit, new finds can't be collected.
+= Постройте достаточно складов для добавленного. Пока склад переполнен, новые находки забрать нельзя.
+
+Car
+= Машина
+
+Car lifts
+= Подъёмники
+
+Checkouts done
+= Обслужено на кассе
+
+Clean and fix every part
+= Очистить и починить все детали
+
+Cleaning
+= Уборка
+
+Closed
+= Закрыт
+
+Collect
+= Собрать
+
+Collect every upgrade
+= Собрать все улучшения
+
+Compression tester
+= Компрессометр
+
+Crafting still needs the junk and the right workshop level.
+= Для изготовления всё равно нужны хлам и мастерская нужного уровня.
+
+Crate
+= Ящик
+
+Demolition
+= Снос
+
+Design
+= Дизайн
+
+Designer
+= Дизайнер
+
+Dirt cleaned
+= Убрано грязи
+
+Dweller
+= Житель
+
+Dwellers' weapons and outfits
+= Оружие и одежда жителей
+
+Electronic multimeter
+= Электронный мультиметр
+
+Every part and panel goes to 100%, stuck bolts come loose and the fluids are fresh and full.
+= Все детали и панели получают 100%, прикипевшие болты отходят, жидкости свежие и залиты полностью.
+
+Every part in your PCs and your inventory works again and is free of dust. Customers' broken parts are left for the job.
+= Все детали в ваших ПК и инвентаре снова работают и очищены от пыли. Сломанные детали клиентов остаются для заказа.
+
+Every part in your inventory goes to 100%.
+= Все детали в инвентаре получают 100%.
+
+Fast hands
+= Быстрые руки
+
+Faster bolts
+= Быстрее крутить болты
+
+Faster examining
+= Быстрее осмотр
+
+Faster orders
+= Быстрее заказы
+
+Faster part removal
+= Быстрее снятие деталей
+
+Faster walking
+= Быстрее ходьба
+
+Fill every barrel and crate
+= Наполнить все бочки и ящики
+
+Fills each barrel and crate you own to what it holds.
+= Заполняет каждую вашу бочку и ящик доверху.
+
+Fitter
+= Монтажник
+
+Fixer
+= Ремонтник
+
+Fuel pressure tester
+= Манометр топлива
+
+Garage
+= Гараж
+
+Garage upgrades
+= Улучшения гаража
+
+Good sense
+= Хорошее чутьё
+
+Guards
+= Охрана
+
+Haggling
+= Торг
+
+Handyman
+= Мастер на все руки
+
+Higher payment
+= Выше оплата
+
+Larvae and eggs
+= Личинки и яйца
+
+Late fee
+= Пеня
+
+Litter picked up
+= Убрано мусора
+
+Long reach
+= Дальний охват
+
+Marks every upgrade hidden on the maps as collected.
+= Отмечает все спрятанные на картах улучшения собранными.
+
+Marks every watchtower as found, which uncovers the map around it.
+= Отмечает все вышки найденными и открывает карту вокруг них.
+
+Max every perk
+= Все перки на максимум
+
+Mileage
+= Пробег
+
+Mother-in-law's eye
+= Глаз тёщи
+
+Mr. Handy boxes
+= Коробки с Мистером Помощником
+
+Number plate (front)
+= Номер (спереди)
+
+Number plate (rear)
+= Номер (сзади)
+
+OBD scanner
+= Сканер OBD
+
+Online orders done
+= Онлайн-заказов выполнено
+
+Online orders failed
+= Онлайн-заказов сорвано
+
+Open every garage
+= Открыть все гаражи
+
+Opens the garage of every map that has one.
+= Открывает гараж на каждой карте, где он есть.
+
+Paint more
+= Красить больше
+
+Painting base
+= Основы покраски
+
+Parking
+= Парковка
+
+Plasterer
+= Штукатур
+
+PlayerProgress.dat from Empyrean\\House Flipper Game\\Profiles\\Profile N in AppData\\LocalLow. Money, perks and the statistics. Close the game first.
+= PlayerProgress.dat из Empyrean\House Flipper Game\Profiles\Profile N в AppData\LocalLow. Деньги, перки и статистика. Сначала закройте игру.
+
+Quick
+= Быстрый
+
+Raises every perk to its third and last step.
+= Поднимает каждый перк до третьей, последней ступени.
+
+Raises every skill to that person's own limit, and their mood to 100.
+= Поднимает каждый навык до личного предела, а настроение до 100.
+
+Rent
+= Аренда
+
+Reveal
+= Открыть
+
+Reveal every watchtower
+= Открыть все вышки
+
+SaveFile.es3 from AppData\\LocalLow\\Nokta Games\\Supermarket Simulator (the other .es3 files there are backups). Your money, the store level and points, store upgrades and helpers, unpaid bills and the day. Close the game first.
+= SaveFile.es3 из AppData\LocalLow\Nokta Games\Supermarket Simulator (остальные .es3 там резервные). Деньги, уровень и очки магазина, улучшения и помощь, неоплаченные счета и день. Сначала закройте игру.
+
+Shop
+= Магазин
+
+Shop name
+= Название магазина
+
+Staff (beach tavern)
+= Персонал (пляжная таверна)
+
+Staff (winter tavern)
+= Персонал (зимняя таверна)
+
+Storage room
+= Склад
+
+Strong back
+= Крепкая спина
+
+Tablet
+= Планшет
+
+Terra tokens, terraformation levels, your gauges, the game settings, your blueprints and the items in your backpack. Every item takes one backpack slot, so a count can't go past the free slots. Close the game before saving.
+= Жетоны Терра, уровни терраформирования, ваши показатели, настройки игры, чертежи и предметы в рюкзаке. Каждый предмет занимает одну ячейку, поэтому число не может превысить свободные ячейки. Закройте игру перед сохранением.
+
+Test path
+= Испытательная дорожка
+
+The new piece takes the place of the old one, which doesn't go back to storage.
+= Новая вещь заменяет старую, и старая на склад не возвращается.
+
+There is nothing left to change.
+= Менять больше нечего.
+
+Tiler
+= Плиточник
+
+Train the whole staff
+= Обучить весь персонал
+
+Tyre tread gauge
+= Измеритель протектора
+
+Unlocks the blueprints on this list, as if you had found a microchip for each.
+= Открывает чертежи из этого списка, как если бы для каждого был найден микрочип.
+
+Unpaid bills
+= Неоплаченные счета
+
+Unpaid rent
+= Неоплаченная аренда
+
+Utility bill
+= Коммунальные услуги
+
+Vegetable stall
+= Овощной прилавок
+
+Watchtowers
+= Вышки
+
+Windows cleaned
+= Вымыто окон
+
+career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one).
+= career/playerAttributes.json в самой новой папке автосохранения карьеры (игра загружает последнее из чередующихся автосохранений, поэтому правьте его).
+
+upgrades.dat from a profile folder (profile0 …) of the game's Saves folder: the garage and skill upgrades. Money and level are in GlobalData.dat beside it. Close the game first.
+= upgrades.dat из папки профиля (profile0 …) в папке Saves игры: улучшения гаража и навыков. Деньги и уровень лежат рядом, в GlobalData.dat. Сначала закройте игру.
+
+{0} (customer's)
+= {0} (клиента)
+
+{0} held
+= В наличии: {0}
+
 # data/games/peglin.toml
 
 Classes unlocked
@@ -2942,9 +3632,6 @@ Pegs hit
 
 Most pegs hit in one turn
 = Больше всего колышков за ход
-
-Coins earned
-= Заработано монет
 
 Shots taken
 = Сделано выстрелов
@@ -3456,13 +4143,13 @@ Gear you add early lets you into places the story opens later. Shop upgrades are
 = Снаряжение, добавленное раньше времени, открывает места, доступные по сюжету позже. Улучшения из магазина покупаются в игре за осколки.
 
 SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's Time Shards, gear, play time, deaths and New Game Plus. Close the game first.
-= SaveGame.txt из %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (каждый символ зашифрован; расшифровывается и шифруется снова). Осколки времени, снаряжение, время игры, смерти и Новая игра+ каждой ячейки. Сначала закройте игру.
+= SaveGame.txt из %USERPROFILE%\AppData\LocalLow\Sabotage Studio\The Messenger (каждый символ зашифрован; расшифровывается и шифруется снова). Осколки времени, снаряжение, время игры, смерти и Новая игра+ каждой ячейки. Сначала закройте игру.
 
 Game screen: each save slot's Time Shards, gear, play time, deaths and New Game Plus count
 = Экран игры: осколки времени, снаряжение, время игры, смерти и число Новых игр+ каждой ячейки
 
 GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics. Close the game first.
-= GameData.gd из AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, чтение и запись на месте). Самоцветы хаоса, время игры, наряды, аркана и реликвии. Сначала закройте игру.
+= GameData.gd из AppData\LocalLow\Contingent99\Wizard of Legend (.NET BinaryFormatter, чтение и запись на месте). Самоцветы хаоса, время игры, наряды, аркана и реликвии. Сначала закройте игру.
 
 Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock
 = Экран игры: самоцветы хаоса, время игры, наряды, а также открытие любой арканы, фирменной арканы и реликвии
@@ -5195,7 +5882,6 @@ This character hasn't been played yet, so it has no inventory.
 <id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, realistic driving and the trips of each bus. Close the game first.
 = <id>.company.sav (по файлу на слот) из AppData\Local\BusSimulator18\Saved\SaveGames. Деньги, реалистичное вождение и рейсы каждого автобуса. Сначала закройте игру.
 
-
 Adoption experience
 = Опыт пристройства
 
@@ -5255,7 +5941,6 @@ DustysMemories.sav from AppData\\Local\\Rad\\Saved\\SaveGames. Ammo, extra lives
 
 Events won
 = Выиграно событий
-
 
 Finished
 = Пройдено
@@ -5329,7 +6014,6 @@ Jobs completed
 Jumps in a row
 = Прыжков подряд
 
-
 Main abilities
 = Основные способности
 
@@ -5338,7 +6022,6 @@ Parts removed
 
 Parts repaired
 = Отремонтировано деталей
-
 
 Pets waiting for a home
 = Питомцы, ждущие дом
@@ -5385,10 +6068,8 @@ Quads
 Races completed
 = Завершено гонок
 
-
 Riders
 = Гонщики
-
 
 Secret areas
 = Секретные места
@@ -5398,7 +6079,6 @@ Shift
 
 SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps, abilities and totals. Close the game first.
 = SixInchesSave1.sav (по файлу на слот) из AppData\Local\SupralandSIU\Saved\SaveGames. Монеты, здоровье, характеристики меча, прыжки, способности и итоги. Сначала закройте игру.
-
 
 Street bikes
 = Дорожные мотоциклы
@@ -5790,9 +6470,6 @@ Armor durability
 
 Bad reputation
 = Плохая репутация
-
-Blacksmithing
-= Кузнечное дело
 
 Blue coins
 = Синие монеты
@@ -8126,7 +8803,7 @@ Talent
 = Талант
 
 Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, changed in place). Gold, ore and aether, the current heir and the house rules. Close the game first.
-= Player.rc2dat из AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, меняется на месте). Золото, руда и эфир, нынешний наследник и домашние правила. Сначала закройте игру.
+= Player.rc2dat из AppData\LocalLow\Cellar Door Games\Rogue Legacy 2\Saves (.NET BinaryFormatter, меняется на месте). Золото, руда и эфир, нынешний наследник и домашние правила. Сначала закройте игру.
 
 # src/formats.rs
 
@@ -8880,9 +9557,6 @@ Goal
 Fishing journal
 = Журнал рыбака
 
-Caught
-= Поймано
-
 Record size (cm)
 = Рекордный размер (см)
 
@@ -8982,9 +9656,6 @@ SaveGame.sav (or SaveGame_Checkpoint_StartOfDay.sav) from %LOCALAPPDATA%\Samson\
 Samson
 = Самсон
 
-Debt
-= Долг
-
 Painkillers
 = Обезболивающие
 
@@ -9026,9 +9697,6 @@ Side 1's armies
 
 Kings
 = Короли
-
-Runs won
-= Выигранные забеги
 
 Game modes
 = Режимы игры
@@ -9713,9 +10381,6 @@ Keepers of Fire and Sky
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
 = progress.save из папки профиля игры (обычный JSON). Наивысшее Вознесение каждого персонажа, победы, поражения, серии побед и время игры, счёт профиля, а также карты, реликвии, зелья и события, которые компендиум показывает открытыми (отметьте, чтобы добавить или убрать).
-
-Game screen: each character's highest and preferred Ascension, wins, losses, win streaks and play time, the profile's score, and the cards, relics, potions and events marked discovered in the compendium (tick to add or take out), from progress.save
-= Экран игры: высшее и предпочитаемое Вознесение каждого персонажа, победы, поражения, серии побед и время игры, счёт профиля, а также карты, реликвии, зелья и события, отмеченные в компендиуме как открытые (отметьте, чтобы добавить или убрать), из progress.save
 
 Discovered cards
 = Открытые карты
@@ -10554,9 +11219,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = Файл .pcsave из AppData\LocalLow\niceplay games\Potion Craft\SavesSteam (отображается из двух частей: имя и день сохранения, затем состояние игры). Закройте игру перед редактированием.
 
-A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger and ruler stats, and the first village's stored resources.
-= Файл map.wbox из AppData\LocalLow\mkarpenko\WorldBox\saves\saveN (JSON, сжатый zlib; распаковывается и упаковывается обратно). Уровень, опыт, здоровье, голод и показатели правителя каждого юнита, а также запасы ресурсов первой деревни.
-
 A save_n.dat from %LOCALAPPDATA%\\HoloCure (base64 JSON, unpacked and packed again). HoloCoins and the level of each upgrade.
 = Файл save_n.dat из %LOCALAPPDATA%\HoloCure (JSON в base64; распаковывается и упаковывается обратно). HoloCoins и уровень каждого улучшения.
 
@@ -10943,9 +11605,6 @@ Fans
 
 Fire rate
 = Скорострельность
-
-First village: stored resources
-= Первая деревня: запасы ресурсов
 
 Food
 = Еда
@@ -11654,9 +12313,6 @@ CurrentPlayerSave.sav: the pilot's permanent progress. DNA fragments buy perks i
 
 LBAL.save (the run in progress). The save is one JSON object per line; each node of the run is shown under its path. Symbols and items are lists of names in the Tree.
 = LBAL.save (текущий забег). Сохранение состоит из одного объекта JSON на строку; каждый узел забега показан по своему пути. Символы и предметы — это списки названий в дереве.
-
-SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 copper = 1 silver, 100 silver = 1 gold). Items are shown by their game id.
-= SaveFile-<day>-<month>-<year>-<time>.save. Деньги считаются в меди (100 меди = 1 серебро, 100 серебра = 1 золото). Предметы показаны по их игровому идентификатору.
 
 gameN.sav is a list of 1,000 values, one per line (stored as base64 text); the screen names the lines worked out by the Luna Nights save editor. Abilities and keys are owned when the value equals their line number (80 to 84, 90 to 94) and 0 when not.
 = gameN.sav — это список из 1000 значений, по одному в строке (хранятся как текст base64); на экране показаны названия строк, выясненные редактором сохранений Luna Nights. Способности и ключи есть у вас, когда значение равно номеру их строки (80–84, 90–94), и 0, когда их нет.
@@ -12825,9 +13481,6 @@ Back up this save first…
 Backpack
 = Рюкзак
 
-Backpack materials
-= Материалы в рюкзаке
-
 Backstabbing
 = Удар в спину
 
@@ -13720,15 +14373,6 @@ Courage
 
 Crabs collected
 = Собрано крабов
-
-Crafted outfits
-= Созданные наряды
-
-Crafted themes
-= Созданные темы
-
-Crafted weapons
-= Созданное оружие
 
 Crafting
 = Крафт
@@ -16714,9 +17358,6 @@ Moves, dream nail and travel
 
 Moxie XP
 = Опыт Moxie
-
-Mr. Handy
-= Mr. Handy
 
 Mr. Vile game
 = Игра Mr. Vile
@@ -20340,9 +20981,6 @@ Zw Schwerter
 
 Zwergennase
 = Zwergennase
-
-career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one). Each branch (the career's skill lines) keeps its own value, shown in the Tree tab.
-= career/playerAttributes.json в папке самого нового автосохранения слота сохранения карьеры (игра загружает самое новое из чередующихся автосохранений, поэтому редактируйте именно его). Каждая ветвь (линии навыков карьеры) хранит своё значение, которое показано на вкладке «Дерево».
 
 carried
 = в руках
@@ -24941,8 +25579,8 @@ Relics handed in
 Builder
 = Строитель
 
-A save from Documents\\PCBS (save1.binary … or auto.binary; .NET BinaryFormatter, read and written in place). Cash, kudos and hard mode. Close the game first.
-= Сохранение из Documents\PCBS (save1.binary … или auto.binary; .NET BinaryFormatter, чтение и запись на месте). Наличные, кудос и сложный режим. Сначала закройте игру.
+A save from Documents\\PCBS (save1.binary … or auto.binary). Cash, kudos, rent, the utility bill and the state of your parts. Close the game first.
+= Сохранение из Documents\PCBS (save1.binary … или auto.binary). Наличные, кудос, аренда, коммунальные услуги и состояние деталей. Сначала закройте игру.
 
 Kudos
 = Кудос
@@ -25522,8 +26160,11 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = Выберите (пусто), чтобы убрать добавленное здесь. Надетое и находящееся в быстром слоте заменить нельзя, а уровень оружия остаётся в допустимых пределах.
 
-Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
-= Выберите (пусто), чтобы убрать предмет. Надетое и находящееся в быстром слоте остаётся на месте, ключевые предметы убрать нельзя, а уровень оружия остаётся в допустимых пределах.
+Pick (empty) to remove an item. What's in a quick slot stays put, equipped gear can go once its equipment slot holds something else, key items can't be removed, and a weapon's level stays within what it can have.
+= Выберите (пусто), чтобы убрать предмет. Находящееся в быстром слоте остаётся на месте, надетое можно убрать, когда в его ячейке снаряжения лежит что-то другое, ключевые предметы убрать нельзя, а уровень оружия остаётся в допустимых пределах.
+
+Pick from what the character carries. Something you just added can be equipped after you save, and gear in storage has to be taken out in the game first.
+= Выбирайте из того, что персонаж несёт с собой. Только что добавленное можно надеть после сохранения, а снаряжение из сундука сначала нужно достать в игре.
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = Выберите, у кого находится каждый Djinni — в наборе, в запасе или ни у кого. Игра вычисляет класс и Psynergy по Djinn в наборе при следующей смене Djinn в её собственном меню, поэтому после загрузки откройте меню Djinn и снова назначьте одного. Djinn, которых выдаёт сюжет, не помечены в мире как собранные: игра может предложить их снова.
@@ -35272,9 +35913,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5.
 = Экран игры: Silver Eagles, соли, отмычки и уровни настоя Health, Shield и Salts; распаковывается и снова упаковывается с MD5 сохранения.
 
-Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot)
-= Экран игры: жетоны Terra, уровни терраформирования каждой планеты, ваш кислород, жажда и здоровье, настройки игры и сырьё в вашем рюкзаке (с кнопкой «Максимум материалов для крафта», которая заполняет свободные слоты, поскольку каждый предмет занимает один слот)
-
 Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Has a Max crafting materials button
 = Экран игры: золото Уилла, прошедшие дни, вложенные деньги банкира, а также предметы в рюкзаке и надетые предметы по названиям с их количеством и уровнями зачарования. Есть кнопка «Максимум материалов для крафта»
 
@@ -35302,12 +35940,6 @@ Game screen: both heroes' levels, experience, health, energy and core stats, plu
 Game screen: campaign tokens and race counts (each is stored in three places, all shown)
 = Экран игры: жетоны кампании и количество гонок (каждое хранится в трёх местах, все показываются)
 
-Game screen: caps, food, power, water, Stimpaks, RadAway, Lunchboxes, Mr. Handy, pet carriers and Nuka-Cola Quantum, and every dweller's level, happiness, health, radiation and S.P.E.C.I.A.L. Decrypted and encrypted again on save
-= Экран игры: крышки, еда, энергия, вода, Stimpak, RadAway, Lunchbox, Mr. Handy, переноски для питомцев и Nuka-Cola Quantum, а также уровень, счастье, здоровье, радиация и S.P.E.C.I.A.L. каждого жителя. Расшифровывается и снова шифруется при сохранении
-
-Game screen: career money and BeamXP from playerAttributes.json; branch levels and vehicles open by name in the Tree. Written from the game's own Lua source
-= Экран игры: деньги карьеры и BeamXP из playerAttributes.json; уровни веток и транспортные средства открываются по именам в дереве. Написано по собственному исходному коду Lua игры
-
 Game screen: cash (in cents), data clusters, respect level and respect; the save's checksum (CRC-32) is rewritten
 = Экран игры: наличные (в центах), кластеры данных, уровень уважения и уважение; контрольная сумма сохранения (CRC-32) переписывается
 
@@ -35323,14 +35955,8 @@ Game screen: cash, every tool's ammunition and range, damage and size upgrades
 Game screen: cash, fuel, ammunition, supplies and the day of the expedition
 = Экран игры: наличные, топливо, боеприпасы, припасы и день экспедиции
 
-Game screen: cash, kudos and hard mode
-= Экран игры: наличные, kudos и сложный режим
-
 Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
 = Экран игры: наличные, уровень, XP, а также очки навыков и перков профиля, читаются по собственным определениям типов файла ADF и правятся на месте
-
-Game screen: cash, level, experience, skill points and hard mode. Plain JSON
-= Экран игры: наличные, уровень, опыт, очки навыков и сложный режим. Обычный JSON
 
 Game screen: cash, the player's meters and the hard mode and permadeath flags (marguerite.txt); the vehicle, garden and other files open for Tree editing
 = Экран игры: наличные, шкалы игрока и флаги сложного режима и перманентной смерти (marguerite.txt)
@@ -35394,9 +36020,6 @@ Game screen: credits, level, experience and each faction's reputation experience
 
 Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP and retirements, and the minerals and brewing ingredients
 = Экран игры: кредиты, очки перков, vanity mastery и опыт кузницы, опыт и отставки каждого дворфа, а также минералы и ингредиенты для варки
-
-Game screen: credits, the day and time, the difficulty options and a table of each ship's crew (health, food, rest, comfort, mood, the four attributes and the skill levels)
-= Экран игры: кредиты, день и время, параметры сложности и таблица экипажа каждого корабля (здоровье, еда, отдых, комфорт, настроение, четыре атрибута и уровни навыков)
 
 Game screen: credits, the profit quota and what is paid towards it, quotas passed, the deadline, the current moon, ship upgrades in storage and the run's statistics (LCSaveFile1 to 3); your experience and rank (LCGeneralSaveData). Decrypted and encrypted again on save
 = Экран игры: кредиты, план по прибыли и сколько выплачено в его счёт, выполненные планы, крайний срок, текущая луна, улучшения корабля на складе и статистика забега (LCSaveFile1–3); ваш опыт и ранг (LCGeneralSaveData). Расшифровывается и снова шифруется при сохранении
@@ -35469,9 +36092,6 @@ Game screen: every save slot's difficulty (Normal, Easy, Hard), health, max heal
 
 Game screen: every skater's tapes in each level, the medals of the three competitions, the high scores and the sound levels; the tape counts and the checksum are written again
 = Экран игры: кассеты каждого скейтера на каждом уровне, медали трёх соревнований, рекорды и уровни звука; число кассет и контрольная сумма переписываются
-
-Game screen: every unit's level, experience, health, hunger and ruler stats (diplomacy, intelligence, stewardship, warfare) and the first village's stored resources. The map.wbox is unpacked and packed again on save
-= Экран игры: уровень, опыт, здоровье, голод и характеристики правителя (дипломатия, интеллект, управление, военное дело) каждого юнита, а также накопленные ресурсы первой деревни. map.wbox распаковывается и снова упаковывается при сохранении
 
 Game screen: experience, healing potions, play time and a table of the carried items with their quantities
 = Экран игры: опыт, лечебные зелья, время игры и таблица носимых предметов с их количеством
@@ -35632,12 +36252,6 @@ Game screen: health, armour, flashlight, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
 = Экран игры: здоровье, броня, энергия костюма, боеприпасы по типам и магазины каждого оружия, правится на месте. Значения, которые игра пропустила из-за нуля (нет брони, пустой магазин), задать нельзя.
 
-Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
-= Экран игры: здоровье, броня, энергия костюма, боеприпасы по типам и магазины каждого оружия, правится на месте. Значения, которые игра пропустила из-за нуля (нет брони, пустой магазин), задать нельзя.
-
-Game screen: health, food, water, sleep, the five skills and the day count
-= Экран игры: здоровье, еда, вода, сон, пять навыков и счётчик дней
-
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (needs the compression library of any installed game, the same way the game reads it)
 = Экран игры: здоровье, кислород, еда и вода с их максимумами, инвентарь игрока и каждый шкафчик, транспортное средство и контейнер хранения, правится на месте в сохранении (нужна библиотека сжатия любой установленной игры, так же, как её читает игра)
 
@@ -35692,9 +36306,6 @@ Game screen: memento souls, red souls, souls, upgrade levels, health and difficu
 Game screen: metal shards, skill points and every named resource, with level and experience shown. Has a Max crafting materials button
 = Экран игры: металлические осколки, очки навыков и каждый именованный ресурс, с показом уровня и опыта. Есть кнопка «Максимум материалов для крафта»
 
-Game screen: money (both copies kept equal), unused perk points of each skill and statistics. Plain JSON
-= Экран игры: деньги (обе копии держатся равными), неиспользованные очки перков каждого навыка и статистика. Обычный JSON
-
 Game screen: money (both copies), health and armor, fat, stamina, muscle, respect, driving, flying and weapon skills, weapons and ammunition, story line, days passed and a few options; the checksum is rewritten. The 2005 PC release
 = Экран игры: деньги (обе копии), здоровье и броня, жир, выносливость, мышцы, уважение, навыки вождения, полёта и оружия, оружие и боеприпасы, сюжетная линия, прошедшие дни и несколько параметров; контрольная сумма переписывается. Версия для ПК 2005 года
 
@@ -35703,9 +36314,6 @@ Game screen: money (both copies), health, armor, the weapons held with their amm
 
 Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, stunt jumps, days, kills)
 = Экран игры: деньги (обе копии), здоровье, броня, имеющееся оружие с патронами, скрытые пакеты и основная статистика (прогресс, трюковые прыжки, дни, убийства)
-
-Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes
-= Экран игры: деньги (в меди), улучшения мастерской, этажа таверны и погреба, а также инвентарь и панель действий по id предметов с размерами их стопок
 
 e.g. grape
 = напр. grape
@@ -35752,12 +36360,6 @@ Game screen: money, honor, fame, the Dead Eye meter and consumables (snake oil, 
 Game screen: money, house, work hours, your channel (subscribers, views, status) and every youtuber's needs, skills, levels and experience. The SQLite save is written back as a database
 = Экран игры: деньги, дом, рабочие часы, ваш канал (подписчики, просмотры, статус), а также потребности, навыки, уровни и опыт каждого ютубера. Сохранение SQLite записывается обратно как база данных
 
-Game screen: money, level and experience, from the profile's GlobalData.dat (a .NET BinaryFormatter file, read and written in place)
-= Экран игры: деньги, уровень и опыт из GlobalData.dat профиля (файл .NET BinaryFormatter, чтение и запись на месте)
-
-Game screen: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses, and the unspent skill points
-= Экран игры: деньги, уровень, XP и металлолом, имя профиля, время игры и сложность, открытые уровни парковки, амбары и склады, а также неизрасходованные очки навыков
-
 Game screen: money, level, experience, skill points, skill ranks, ammunition and gadget counts from a checkpoint
 = Экран игры: деньги, уровень, опыт, очки навыков, ранги навыков, боеприпасы и количество гаджетов из контрольной точки
 
@@ -35784,12 +36386,6 @@ Game screen: money, loan limit, experience, skills and ADR classes, each vehicle
 
 Game screen: money, prestige and the truck's fuel
 = Экран игры: деньги, престиж и топливо грузовика
-
-Game screen: money, quest points, the tavern's name and every employee's level and salary. Plain JSON
-= Экран игры: деньги, очки заданий, название таверны, а также уровень и зарплата каждого сотрудника. Обычный JSON
-
-Game screen: money, rank, experience, the statistics, the difficulty factors and the trucks in the warehouse. The save is JSON followed by a NUL byte, kept as it is
-= Экран игры: деньги, ранг, опыт, статистика, коэффициенты сложности и грузовики на складе. Сохранение представляет собой JSON, за которым следует нулевой байт, и остаётся как есть
 
 Game screen: money, smoke bombs, poison, rope darts, arrows, bullets and snares. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. The save ends with a 4-byte value that isn't understood yet and is kept as it is
 = Экран игры: деньги, дымовые бомбы, яд, верёвочные дротики, стрелы, пули и силки. Сохранение расшифровывается (ключ аккаунта вычисляется из файла), распаковывается и упаковывается снова с проверками блоков. В конце сохранения стоит 4-байтовое значение, назначение которого пока не выяснено, оно остаётся как есть
@@ -37439,9 +38035,6 @@ Game screen: gold, level, experience towards the next level and the six force po
 Game screen: money, guild rank, and the totals the game keeps (money earned, enemies defeated, dungeons cleared, longest combo, time played)
 = Экран игры: деньги, ранг гильдии и итоги, которые ведёт игра (заработанные деньги, побеждённые враги, пройденные подземелья, самое длинное комбо, время игры)
 
-Game screen: money, store level and points, the store upgrade and storage levels and the day. Easy Save 3 data
-= Экран игры: деньги, уровень магазина и очки, уровни улучшений магазина и склада и день. Данные Easy Save 3
-
 Game screen: pesos. Every other inventory count and story flag is in the Tree
 = Экран игры: песо. Все остальные количества в инвентаре и сюжетные флаги находятся в дереве
 
@@ -37474,9 +38067,6 @@ SAVE_<n>.DAT from AppData\\Local\\ASTLIBRA\\SAVE (or Steam\\userdata\\<account>\
 
 SaveData<n>.sav from AppData\\Local\\CyberdimensionNeptunia4GoddessesOnline\\Saved\\SaveGames. Your money, guild rank, the totals the game keeps (money earned, enemies defeated, dungeons cleared) and the time played. Close the game first.
 = SaveData<n>.sav из AppData\Local\CyberdimensionNeptunia4GoddessesOnline\Saved\SaveGames. Ваши деньги, ранг гильдии, итоги, которые ведёт игра (заработанные деньги, побеждённые враги, пройденные подземелья) и время игры. Сначала закройте игру.
-
-SaveFile.es3 from AppData\\LocalLow\\Nokta Games\\Supermarket Simulator (the other .es3 files there are backups). Your money, the store level and points, the upgrade and storage levels and the day. Prices, licences and boxes stay in the Tree. Close the game first.
-= SaveFile.es3 из AppData\LocalLow\Nokta Games\Supermarket Simulator (остальные файлы .es3 там — резервные копии). Ваши деньги, уровень магазина и очки, уровни улучшений и склада и день. Цены, лицензии и коробки остаются в дереве. Сначала закройте игру.
 
 Shots fired
 = Сделано выстрелов
@@ -37927,14 +38517,8 @@ Arisen's inventory
 Main pawn's inventory
 = Инвентарь главной пешки
 
-continue.sav from Documents\\My Games\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, and each crew member's health and records. Close the game first.
-= continue.sav из Documents\My Games\FasterThanLight (текущее прохождение). Металлолом, топливо, ракеты, детали дронов и корпус вашего корабля, сложность прохождения, сектор и счётчики, а также здоровье и записи каждого члена экипажа. Сначала закройте игру.
-
 Game screen: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience for the Arisen and the main pawn, and item counts in both inventories and in storage. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies
 = Игровой экран: золото, кристаллы разломов, уровень, опыт, здоровье, выносливость и базовые характеристики, а также ранг и опыт каждого призвания Воскресшего и главной пешки, а также количество предметов в обоих инвентарях и в хранилище. Упаковка сохранения (заголовок, размер и контрольная сумма) распаковывается и записывается заново, а данные Воскресшего, которые хранятся в сохранении дважды, записываются в обе копии
-
-Game screen: scrap, fuel, missiles, drone parts and hull, the run's difficulty, sector and counters, and each crew member's health and records, from continue.sav (file format 11, the current version)
-= Игровой экран: металлолом, топливо, ракеты, детали дронов и корпус, сложность прохождения, сектор и счётчики, а также здоровье и записи каждого члена экипажа, из continue.sav (формат файла 11, текущая версия)
 
 Mage
 = Маг
@@ -43297,7 +43881,7 @@ The name and house the game uses. The game's save list shows a separate copy of 
 = Имя и факультет, которые использует игра. Список сохранений в игре показывает их отдельную копию.
 
 saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged. Close the game first.
-= saveN.hg из %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) вместе с mf_saveN.hg рядом, который приводится в соответствие. Юниты, наниты и ртуть, а также каждый инвентарь экзокостюма, кораблей, мультитулов, грузовоза и контейнеров: количества, сырьё в свободные ячейки, максимум материалов для крафта, ремонт и зарядка технологий. Сначала закройте игру.
+= saveN.hg из %APPDATA%\HelloGames\NMS\st_<id> (Steam) вместе с mf_saveN.hg рядом, который приводится в соответствие. Юниты, наниты и ртуть, а также каждый инвентарь экзокостюма, кораблей, мультитулов, грузовоза и контейнеров: количества, сырьё в свободные ячейки, максимум материалов для крафта, ремонт и зарядка технологий. Сначала закройте игру.
 
 # Palworld world screen
 
@@ -43968,7 +44552,7 @@ Game screen: money (both copies), health, armor and the ammo of each weapon held
 = Экран игры: деньги (обе копии), здоровье, броня и патроны каждого имеющегося оружия, а также основная статистика (прогресс, миссии, дни, убийства, аресты, трюковые прыжки)
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
-= SGTA4nn в Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (старые версии: папка savegames). Деньги (обе копии), здоровье, броня и патроны каждого имеющегося оружия; статистику (прогресс, миссии, дни, убийства, аресты, трюковые прыжки) можно редактировать. Если Rockstar Games Launcher хранит облачные сохранения, он может вернуть свою копию.
+= SGTA4nn в Documents\Rockstar Games\GTA IV\Profiles\<id> (старые версии: папка savegames). Деньги (обе копии), здоровье, броня и патроны каждого имеющегося оружия; статистику (прогресс, миссии, дни, убийства, аресты, трюковые прыжки) можно редактировать. Если Rockstar Games Launcher хранит облачные сохранения, он может вернуть свою копию.
 
 Close the game first. Money is kept twice (the amount and the figure on screen); both are set.
 = Сначала закройте игру. Деньги хранятся дважды (сумма и число на экране); меняются обе.
@@ -45333,9 +45917,6 @@ Physics
 Society
 = Общество
 
-Engineering
-= Инженерия
-
 Nothing being researched
 = Ничего не исследуется
 
@@ -45723,7 +46304,7 @@ New systems
 # src/game_ui/stellaris.rs
 
 ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine.
-= ArchiveSaveFile.<n>.sav из b1\\Saved\\SaveGames\\<Steam ID>. Воля, искры, уровень, опыт, время игры, количество предметов, а также духи, диковины, тыквы-горлянки и сосуды, которых у вас ещё нет; контрольная сумма файла записывается заново при сохранении. Сначала закройте игру и сохраните резервную копию. Повышение уровня не добавляет искры и опыт. Запас пилюли пополняет её количество, когда вы отдыхаете у святилища.
+= ArchiveSaveFile.<n>.sav из b1\Saved\SaveGames\<Steam ID>. Воля, искры, уровень, опыт, время игры, количество предметов, а также духи, диковины, тыквы-горлянки и сосуды, которых у вас ещё нет; контрольная сумма файла записывается заново при сохранении. Сначала закройте игру и сохраните резервную копию. Повышение уровня не добавляет искры и опыт. Запас пилюли пополняет её количество, когда вы отдыхаете у святилища.
 
 Game screen: Will, Sparks, level, experience, play time, item counts with names, and spirits, curios, gourds and vessels you can add, from ArchiveSaveFile.<n>.sav
 = Экран игры: воля, искры, уровень, опыт, время игры, количество предметов с названиями, а также духи, диковины, тыквы-горлянки и сосуды, которые можно добавить, из ArchiveSaveFile.<n>.sav
@@ -46275,7 +46856,7 @@ savegame.das (and <number>.das auto saves)
 = savegame.das (и автосохранения <номер>.das)
 
 Save files (.fsav) from Documents\\GreedFall. Gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The file's two gzip blocks and header are rewritten when you save. Close the game first and keep the backup. Changing experience may not give the points a level-up gives.
-= Файлы сохранений (.fsav) из Documents\\GreedFall. Золото, опыт, уровни атрибутов и очки навыков героя и каждого спутника, а также размеры стопок в инвентаре отряда и героя. Оба блока gzip и заголовок файла перезаписываются при сохранении. Сначала закройте игру и сохраните резервную копию. Изменение опыта может не дать очки за повышение уровня.
+= Файлы сохранений (.fsav) из Documents\GreedFall. Золото, опыт, уровни атрибутов и очки навыков героя и каждого спутника, а также размеры стопок в инвентаре отряда и героя. Оба блока gzip и заголовок файла перезаписываются при сохранении. Сначала закройте игру и сохраните резервную копию. Изменение опыта может не дать очки за повышение уровня.
 
 Aphra
 = Aphra
@@ -46613,8 +47194,8 @@ Bedrock Edition
 Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on stops achievements in this world for good.
 = Время считается в игровых тиках: 24 000 — один день, 0 — рассвет. Если включить читы, достижения в этом мире будут отключены навсегда.
 
-A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first.
-= Мир Bedrock хранит игроков и их инвентарь в базе данных мира (папка db): экспортируйте мир в .mcworld и откройте его, чтобы изменить стопки игрока. Сначала закройте мир в игре.
+A Bedrock world keeps its players and their inventories in the world's database (the db folder). To change them, close the world in the game and open the newest .log file in that folder, or export the world as a .mcworld and open that.
+= Мир Bedrock хранит игроков и их инвентари в базе данных мира (папка db). Чтобы изменить их, закройте мир в игре и откройте самый новый файл .log в этой папке или экспортируйте мир в .mcworld и откройте его.
 
 Minecraft (Bedrock)
 = Minecraft (Bedrock)
@@ -47284,14 +47865,8 @@ Game screen: mira, G-Tokens, casino tokens, sepith, difficulty, each character's
 Game screen: mira, medals, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
 = Экран игры: Mira, медали, Sepith, сложность, опыт, HP, EP и CP каждого персонажа и все предметы по названиям. Можно добавлять предметы, которых у вас нет
 
-Upgrade materials
-= Материалы для улучшения
-
 Food and drinks
 = Еда и напитки
-
-Clothing
-= Одежда
 
 Quartz
 = Кварцы
@@ -47616,9 +48191,6 @@ bfsgame00.sav (title id 0100FF500E34A000)
 
 Pictos
 = Пиктос
-
-Hairstyles
-= Причёски
 
 Get all pictos
 = Получить все пиктос
@@ -48725,6 +49297,30 @@ Pick from the spells you carry. Your Attunement decides how many slots you have.
 A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
 = Отмеченный костёр зажжён, так что к нему можно переместиться. Области с пометкой (DLC) требуют DLC.
 
+Bonfire warps
+= Перемещение между кострами
+
+A ticked bonfire is in the list you can warp to. Warping itself starts once you have the Lordvessel. Areas marked (DLC) need the DLC.
+= Отмеченный костёр есть в списке для перемещения. Само перемещение доступно, когда у вас есть Великая Чаша. Области с пометкой (DLC) требуют DLC.
+
+A ticked bonfire is lit, so you can warp to it. The one last rested at stays lit. Areas marked (DLC) need the DLC.
+= Отмеченный костёр зажжён, так что к нему можно переместиться. Костёр последнего отдыха остаётся зажжённым. Области с пометкой (DLC) требуют DLC.
+
+A newly attuned spell has no uses until you rest at a bonfire. Spells that fill two slots have to be attuned in the game.
+= У только что настроенного заклинания нет использований, пока вы не отдохнёте у костра. Заклинания, занимающие две ячейки, нужно настраивать в игре.
+
+Back to the character
+= Назад к персонажу
+
+Show this character's bonfires
+= Показать костры этого персонажа
+
+The bonfires of one character. Close the game before saving.
+= Костры одного персонажа. Закройте игру перед сохранением.
+
+The save keeps them apart from the character, so save or revert your changes first.
+= Они хранятся отдельно от персонажа, поэтому сначала сохраните или отмените изменения.
+
 A ticked gesture is unlocked, so you can pick it in the gesture menu.
 = Отмеченный жест открыт, и его можно выбрать в меню жестов.
 
@@ -49063,8 +49659,11 @@ Each Talisman Pouch opens one more talisman slot, up to three.
 Bell bearings
 = Шары-колокольчики
 
-Hand in every bell bearing
-= Сдать все шары-колокольчики
+Hand in base game bell bearings
+= Сдать шары-колокольчики основной игры
+
+Hand in Shadow of the Erdtree bell bearings
+= Сдать шары-колокольчики из Shadow of the Erdtree
 
 A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
 = Отмеченный шар-колокольчик считается отданным двум девам-близнецам в Крепости Круглого стола, и они продают его товары. Если он ещё у вас, он останется среди предметов.
@@ -49236,14 +49835,14 @@ Game mode for new players
 Hotbar {0}
 = Панель быстрого доступа {0}
 
-Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
-= После сохранения импортируйте изменённый .mcworld в игру. Строительные блоки в Bedrock добавить нельзя, а инструменты, броню, еду, материалы и другие предметы можно.
+If you opened an exported .mcworld, import it into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= Если вы открыли экспортированный .mcworld, импортируйте его в игру после сохранения. В Bedrock нельзя добавлять строительные блоки, но инструменты, броню, еду, материалы и другие предметы можно.
 
 Inside it
 = Содержимое
 
-Items can only be added to saves from Java 1.13 or later.
-= Предметы можно добавлять только в сохранения Java 1.13 и новее.
+Items can only be added to saves from Java 1.8 or later. An old save with nothing in its inventory doesn't say which version it is from.
+= Предметы можно добавлять только в сохранения Java 1.8 и новее. Старое сохранение с пустым инвентарём не говорит, из какой оно версии.
 
 Lava sources form
 = Образуются источники лавы
@@ -49347,8 +49946,8 @@ Water sources form
 XP progress
 = Прогресс опыта
 
-Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
-= Игровой экран: здоровье, еда, опыт, режим игры, позиция, настройки мира и правила игры, а также каждая ячейка инвентаря, брони и сундука Предела. Заполняйте пустые ячейки, меняйте и убирайте предметы, задавайте количество, чините инструменты, добавляйте и снимайте чары. Открывает level.dat, файлы игроков мира и game_rules.dat, с кнопкой «Максимум материалов для крафта», которая доводит до 64 слитки, необработанную руду, самоцветы, нити, кожу и другие имеющиеся материалы, не трогая жемчуг Края, око Края и другие предметы прогресса. Bedrock Edition тоже открывается: level.dat мира (режим игры, сложность, читы, правила игры) и экспортированный .mcworld (предметы, здоровье, опыт и позиция игрока)
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, choose potions, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld or the newest .log in the world's db folder (the player's items, health, XP and position)
+= Игровой экран: здоровье, еда, опыт, режим игры, позиция, настройки мира и правила игры, а также каждая ячейка инвентаря, брони и сундука Предела. Заполняйте пустые ячейки, меняйте и убирайте предметы, задавайте количество, чините инструменты, выбирайте зелья, добавляйте и снимайте чары. Открывает level.dat, файлы игроков мира и game_rules.dat, с кнопкой «Максимум материалов для крафта», которая доводит до 64 слитки, необработанную руду, самоцветы, нити, кожу и другие имеющиеся материалы, не трогая жемчуг Края, око Края и другие предметы прогресса. Bedrock Edition тоже открывается: level.dat мира (режим игры, сложность, читы, правила игры) и экспортированный .mcworld или самый новый .log в папке db мира (предметы, здоровье, опыт и позиция игрока)
 
 Chapter 2 or later
 = Глава 2 или позже
@@ -49592,14 +50191,11 @@ Shepard, resources and the squad from player.sav. Paragon and Renegade live in s
 Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level from the points earned in that tree.
 = Уровни древа навыков (все копии в сохранении меняются вместе). Игра может пересчитать уровень по очкам, заработанным в этом древе.
 
-Terra tokens, terraformation levels, your gauges, the game settings and the raw materials in your backpack. Every item takes one backpack slot, so a material count can't go past the free slots. Close the game before saving.
-= Терра-жетоны, уровни терраформирования, ваши шкалы, настройки игры и сырьё в рюкзаке. Каждый предмет занимает одну ячейку рюкзака, поэтому количество материала не может превышать число свободных ячеек. Перед сохранением закройте игру.
-
 The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
 = Настройки игры и её цивилизации. Каждую цивилизацию можно передать человеку или ИИ, а также изменить, чей сейчас ход (как в партиях на одном компьютере и Play Your Damn Turn). Золото, вера и карта находятся в упакованной части сохранения, которая не разобрана.
 
 Variables are named by the hash of their Lua name; the few the Player screen uses are named. The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
-= Переменные названы по хешу их имени в Lua; имена есть только у тех немногих, что использует экран игрока. MD5 и шифрование сохранения выполняются заново при записи. Сначала отключите Steam Cloud и редактируйте файл, который читает игра (в версии для ПК это файл в 311340\\remote), а не только резервную копию.
+= Переменные названы по хешу их имени в Lua; имена есть только у тех немногих, что использует экран игрока. MD5 и шифрование сохранения выполняются заново при записи. Сначала отключите Steam Cloud и редактируйте файл, который читает игра (в версии для ПК это файл в 311340\remote), а не только резервную копию.
 
 XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources, Yggdrasil's dew, health and rage, the level of each piece of equipment, and new pieces to add (campaign saves).
 = Опыт Кратоса, Атрея и Фрейи, рубленое серебро и другие валюты, ресурсы, роса Иггдрасиля, здоровье и ярость, уровень каждой части снаряжения и новые предметы для добавления (сохранения кампании).
@@ -49645,9 +50241,6 @@ Pickaxes
 
 Ride
 = Верховая езда
-
-Spears
-= Копья
 
 Wood Cutting
 = Рубка дерева
@@ -49929,7 +50522,7 @@ Unlocking everything at once can skip content you later find missing, and some g
 = Открыв всё сразу, можно пропустить контент, которого потом будет не хватать, а некоторые игры связывают достижения платформы с этими флагами.
 
 Vampire Survivors save ({0} build): the checksum is worked out again when you save. The game reads the copy in Steam\\userdata\\<account>\\1794680\\remote; close the game (and let Steam Cloud finish) before editing.
-= Сохранение Vampire Survivors (версия {0}): контрольная сумма пересчитывается при сохранении. Игра читает копию в Steam\\userdata\\<account>\\1794680\\remote; перед редактированием закройте игру (и дождитесь окончания работы Steam Cloud).
+= Сохранение Vampire Survivors (версия {0}): контрольная сумма пересчитывается при сохранении. Игра читает копию в Steam\userdata\<account>\1794680\remote; перед редактированием закройте игру (и дождитесь окончания работы Steam Cloud).
 
 Very large amounts can overflow the game's own limit and wrap around to a negative number. Stay under the game's in-game cap (often 999,999,999) to be safe.
 = Слишком большие значения могут выйти за предел игры и стать отрицательными. Для надёжности держитесь ниже игрового потолка (часто 999 999 999).
@@ -49944,7 +50537,7 @@ Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta
 = Показаны только ресурсы Ковчега и уровни техножрецов; остальное в Meta.sav остаётся как было. SaveState.sav (контрольная сумма этого файла) обновляется при сохранении.
 
 This looks like a DOOM Eternal save, but no Steam account on this computer opens it. Keep the file's own name and open it from its folder (Steam\\userdata\\<account>\\782330\\remote), or enter your Steam ID (17 digits) in Tools › Decrypt with password.
-= Похоже на сохранение DOOM Eternal, но ни один аккаунт Steam на этом компьютере его не открывает. Не меняйте имя файла и откройте его из его папки (Steam\\userdata\\<account>\\782330\\remote) или введите свой Steam ID (17 цифр) в «Инструменты › Расшифровать с паролем».
+= Похоже на сохранение DOOM Eternal, но ни один аккаунт Steam на этом компьютере его не открывает. Не меняйте имя файла и откройте его из его папки (Steam\userdata\<account>\782330\remote) или введите свой Steam ID (17 цифр) в «Инструменты › Расшифровать с паролем».
 
 # RPG Maker and Ren'Py
 
@@ -50486,9 +51079,6 @@ Hemisphere
 Houses
 = Дома
 
-Known
-= Изучено
-
 Long throw
 = Дальний бросок
 
@@ -50551,9 +51141,6 @@ Bond rings
 
 Close the game or emulator first. A new class starts at its first level, as in the game, unless you set the level too. Names show in English.
 = Сначала закройте игру или эмулятор. Новый класс начинается с первого уровня, как в игре, если не задать и уровень. Названия показаны на английском.
-
-Convoy
-= Обоз
 
 Copies
 = Количество копий
@@ -51051,17 +51638,11 @@ Completed (%)
 savedgames from Steam\\userdata\\<account>\\282070\\remote. Heal, feed and rest your survivors by setting a value to 0, and set how much of each item the shelter holds. Close the game first.
 = savedgames из Steam\\userdata\\<account>\\282070\\remote. Поставьте 0, чтобы выжившие выздоровели, наелись или отдохнули, и задайте, сколько каждого предмета есть в убежище. Сначала закройте игру.
 
-Tiredness
-= Усталость
-
 The .dyn.sav file next to a save, from the Tropico 5 folder in AppData\\Roaming. It holds your dynasty and its Swiss bank account. Close the game first.
 = Файл .dyn.sav рядом с сохранением, из папки Tropico 5 в AppData\\Roaming. В нём ваша династия и её счёт в швейцарском банке. Сначала закройте игру.
 
 Dynasty
 = Династия
-
-Swiss bank account
-= Счёт в швейцарском банке
 
 Game screen: kills, shots, high scores and how often you played each mode. Quests and weapons open in the Tree
 = Экран игры: убийства, выстрелы, рекорды и число игр в каждом режиме. Задания и оружие открываются в Дереве
@@ -51444,9 +52025,6 @@ Feet effect
 Weapon effect
 = Эффект оружия
 
-Effect
-= Эффект
-
 Chocobos
 = Чокобо
 
@@ -51562,7 +52140,7 @@ Main character
 = Главный герой
 
 A decrypted PS4 save, or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Echoes, attributes, weapon levels, items and materials. Close the game first, and keep an edited save off a PlayStation Network profile you play online with.
-= Расшифрованное сохранение PS4 или сохранение shadPS4 из shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Отголоски, характеристики, уровни оружия, предметы и материалы. Сначала закройте игру и не используйте изменённое сохранение в профиле PlayStation Network, с которым играете по сети.
+= Расшифрованное сохранение PS4 или сохранение shadPS4 из shadPS4\user\savedata\1\<CUSA id>\SPRJ0005. Отголоски, характеристики, уровни оружия, предметы и материалы. Сначала закройте игру и не используйте изменённое сохранение в профиле PlayStation Network, с которым играете по сети.
 
 An emulator's .sav file. Coins, points, COs, maps, campaign ranks and War Room records of the newest save.
 = Файл .sav эмулятора. Монеты, очки, командиры, карты, ранги кампании и рекорды War Room из последнего сохранения.
@@ -51584,9 +52162,6 @@ Campaign ranks
 
 CO
 = Командир
-
-Maps
-= Карты
 
 War Room records
 = Рекорды War Room
@@ -51841,7 +52416,7 @@ The Wario Hop
 = The Wario Hop
 
 The emulator's save folder: Mesen keeps <ROM name>.sav in Saves\\, FCEUX in sav\\, RetroArch in saves\\
-= Папка сохранений эмулятора: Mesen хранит <имя ROM>.sav в Saves\\, FCEUX в sav\\, RetroArch в saves\\
+= Папка сохранений эмулятора: Mesen хранит <имя ROM>.sav в Saves\, FCEUX в sav\, RetroArch в saves\
 
 Thefts
 = Кражи
@@ -52000,7 +52575,7 @@ Slot 3: items and magic
 = Слот 3: предметы и магия
 
 The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
-= Папка сохранений эмулятора: BlastEm хранит его в отдельной папке игры, Kega Fusion рядом с ROM или в своей папке памяти с батареей, RetroArch в saves\\
+= Папка сохранений эмулятора: BlastEm хранит его в отдельной папке игры, Kega Fusion рядом с ROM или в своей папке памяти с батареей, RetroArch в saves\
 
 This amount has to be a multiple of 10.
 = Это число должно быть кратно 10.
@@ -52117,6 +52692,51 @@ Large young fish
 = Крупный малёк
 Realistic driving
 = Реалистичное вождение
+
+Layered armour
+= Многослойная броня
+
+Add all layered armour
+= Добавить всю многослойную броню
+
+Buddy layered armour
+= Многослойная броня напарников
+
+Add all buddy layered armour
+= Добавить всю многослойную броню напарников
+
+Adds every piece the smithy can make, without spending zenny or materials.
+= Добавляет все части, которые можно сделать в кузнице, не тратя зенни и материалы.
+
+Every piece is already there.
+= Все части уже есть.
+
+Piece to add
+= Добавляемая часть
+
+Adds this piece to the ones you own.
+= Добавляет эту часть к имеющимся.
+
+Only pieces the smithy can make are offered, not paid extras or event rewards. Sunbreak pieces need a Master Rank.
+= Предлагаются только части, которые можно сделать в кузнице, без платных дополнений и наград за события. Для частей из Sunbreak нужен мастер-ранг.
+
+Item sets ({0})
+= Наборы предметов ({0})
+
+Item set
+= Набор предметов
+
+What the set puts in your pouch when you pick it at the item box.
+= То, что набор кладёт в сумку, когда вы выбираете его у ящика с предметами.
+
+Extractors
+= Экстракторы
+
+Utilities
+= Полезные устройства
+
+Warp tech
+= Телепортация
 
 Raises each material you have to one full stack: 250 Ridge-Wood, 100 Wire and Sparker, 50 Chillwater, Metalburn and Metal Vessels, 25 of each root and Processed Metal Blocks, and 5 machine hearts, lenses, animal bones and skins. Blaze, Echo Shells, ammunition, treasure boxes, trade goods and collectibles are left alone.
 = Доводит каждый имеющийся материал до полной стопки: 250 Ridge-Wood, по 100 Wire и Sparker, по 50 Chillwater, Metalburn и Metal Vessel, по 25 каждого корня (Root) и Processed Metal Block и по 5 сердец (Heart) и линз (Lens) машин, костей (Bone) и шкур (Skin) животных. Blaze, Echo Shell, боеприпасы, ящики с сокровищами, товары для обмена и коллекционные предметы не меняются.
@@ -52240,9 +52860,6 @@ Employee tax
 
 Next payment
 = Следующий платёж
-
-Garage
-= Гараж
 
 Streamer
 = Стример
@@ -53567,6 +54184,15 @@ Time pieces and tasks
 Decorations
 = Украшения
 
+Learn every blueprint
+= Изучить все чертежи
+
+Ticks every gadget. The ones you know already stay as they are.
+= Отмечает все устройства. Уже известные остаются как есть.
+
+A ticked gadget can be built in the Lab. It still costs its newbucks and resources.
+= Отмеченное устройство можно построить в лаборатории. Оно по-прежнему стоит ньюбаксов и ресурсов.
+
 Game screen: gold, glory and the five talents
 = Экран игры: золото, слава и пять талантов
 
@@ -54514,6 +55140,18 @@ Chaingun rounds
 
 Shurikens
 = Сюрикены
+
+The player of this Minecraft Bedrock world. Close the world in the game before you save. After you have played, open the newest .log file instead: the game starts a new one.
+= Игрок этого мира Minecraft Bedrock. Закройте мир в игре перед сохранением, а после игры откройте самый новый .log: игра создаёт новый файл.
+
+Potion
+= Зелье
+
+Potion {0}
+= Зелье {0}
+
+{0} (longer)
+= {0} (дольше)
 
 Air jump
 = Прыжок в воздухе

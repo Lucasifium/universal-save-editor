@@ -1,0 +1,21 @@
+name = "Slay the Spire 2 run"
+tab = "Run"
+accent = [200, 150, 70]
+markers = ["/players/0/deck", "/players/0/relics", "/players/0/max_potion_slot_count"]
+subtitle = "current_run.save from the game's profile folder: the run you can continue. Gold, HP, your deck, relics and potions. Close the game first."
+tiles = [
+    ["Gold", "/players/0/gold"],
+    ["HP", "/players/0/current_hp"],
+    ["Max HP", "/players/0/max_hp"],
+]
+
+[[sections]]
+title = "Run"
+rows = [
+    ["Gold", "/players/0/gold"],
+    ["HP", "/players/0/current_hp"],
+    ["Max HP", "/players/0/max_hp"],
+    ["Energy each turn", "/players/0/max_energy"],
+    ["Orb slots", "/players/0/base_orb_slot_count"],
+    ["Potion slots", "/players/0/max_potion_slot_count"],
+]

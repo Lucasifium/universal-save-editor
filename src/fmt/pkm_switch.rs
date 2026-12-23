@@ -3,6 +3,7 @@
 //! The scheme and the block keys follow PKHeX (GPL-3.0).
 
 use super::pkm::{decode_text, Builder, EXPORTED, Field, Finish, Gen, Slot, Txt};
+use super::pkm_dex::{Dex, SV_BLOCKS, SWSH_BLOCKS};
 use super::pkm_rules::Edition;
 use crate::tree::{esc, TreeDoc};
 use serde_json::{Map, Value};
@@ -42,6 +43,9 @@ const SV_LAYOUT: u32 = 0x1972_2c89;
 const SV_MONEY: u32 = 0x4F35_D0DD;
 const SV_LP: u32 = 0xADB4_FE17;
 const SV_BP: u32 = 0x66A3_3824;
+/// The Pokédex: Galar, the Isle of Armor and the Crown Tundra; Paldea, and the one since 2.0.1.
+const SWSH_DEX: [u32; 3] = [0x4716_C404, 0x3F93_6BA9, 0x3C93_66F0];
+const SV_DEX: [u32; 2] = [0x0DEA_AEBD, 0xF5D7_C0E2];
 // Legends: Arceus keeps its party, trainer and box names under Sword and Shield's keys.
 const PLA_BOX: u32 = 0x47E1_CEAB;
 const PLA_TIME: u32 = 0xC4FA_7C8C;
@@ -359,6 +363,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         bm.insert(key, Value::Object(m));
     }
     root.insert("PC boxes".into(), Value::Object(bm));
+
+    let dex = match edition {
+        Edition::ScarletViolet => [blk(SV_DEX[0], SV_BLOCKS[0]).ok(), blk(SV_DEX[1], SV_BLOCKS[1]).ok(), blk(SV_BP, 4).ok()],
+        Edition::SwordShield => std::array::from_fn(|i| blk(SWSH_DEX[i], SWSH_BLOCKS[i]).ok()),
+        _ => [None; 3],
+    };
+    if let Some(off) = dex[0] {
+        b.pokedex(&mut root, &raw, Dex { off, edition, language: raw[status + ver_off + 3], later: [dex[1], dex[2]] });
+    }
 
     Ok(b.finish(g, raw, root, kind, Finish::Custom(finish, vec![]), EXPORTED))
 }
