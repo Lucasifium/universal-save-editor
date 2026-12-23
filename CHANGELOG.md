@@ -4,6 +4,7 @@
 
 - Star Wars Jedi: Fallen Order and Survivor: tick skills, abilities and cosmetics, or unlock them all. Survivor saves open their game screen again, with perks too.
 - Death Stranding 2: saves without a version number inside open on their screen.
+- Dying Light: money, weapon condition, items in the backpack and the stash, ammo, and experience.
 - Wasteland 3: learn any skill or perk, items listed by name, and a tab to add weapons, armor, mods, ammo and supplies.
 - The program is about a quarter smaller on disk, and files it has no screen for open faster.
 - Star Wars: Knights of the Old Republic I and II: feats and Force powers for every party member, and items by name.

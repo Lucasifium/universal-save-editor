@@ -2923,6 +2923,20 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Cochez un élément et enregistrez ; Lunais l'aura dès lors. Seul ce qui vous manque encore est listé, et un sort ou un anneau exige d'abord son orbe. Objets et équipement commencent à un exemplaire. Les cartes d'accès et les objets d'histoire ne sont pas proposés.
 
+# src/game_ui/Dying Light
+
+Agility, Power and Survivor go up to 24–25 (Legend higher). The game may work a level out again from the experience, so raise both.
+= Agilité, Puissance et Survivant vont jusqu'à 24–25 (Légende plus haut). Le jeu peut recalculer un niveau à partir de l'expérience, augmentez donc les deux.
+
+Skill tree levels (every copy the save keeps is changed together). The game may work a level out again from the experience in that tree.
+= Niveaux des arbres de compétences (toutes les copies de la sauvegarde changent ensemble). Le jeu peut recalculer un niveau à partir de l'expérience de cet arbre.
+
+Stash ammo
+= Munitions de la réserve
+
+Stash weapons
+= Armes de la réserve
+
 # src/game_ui/Star Wars Jedi
 
 Adds every outfit, paint and part to choose from. What Cal is wearing stays the same.
@@ -13427,9 +13441,6 @@ Agent
 
 Agility
 = Agilité
-
-Agility, Power and Survivor go up to 24–25 (Legend higher). Inventory and money aren't decoded yet; use Value search for those.
-= Agilité, Puissance et Survivant montent jusqu'à 24–25 (Légende plus haut). L'inventaire et l'argent ne sont pas encore décodés ; utilisez la Recherche de valeurs pour ceux-ci.
 
 Air Dash
 = Dash aérien
@@ -50423,9 +50434,6 @@ SAVEGAME.sav: the player and the party members. Credits, party XP, influence, co
 
 Shepard, resources and the squad from player.sav. Paragon and Renegade live in state.sav (pick it from the archive's entries).
 = Shepard, les ressources et l'escouade depuis player.sav. Conciliation et Pragmatisme sont dans state.sav (choisissez-le parmi les entrées de l'archive).
-
-Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level from the points earned in that tree.
-= Niveaux de l'arbre de compétences (toutes les copies de la sauvegarde sont modifiées ensemble). Le jeu peut recalculer un niveau à partir des points gagnés dans cet arbre.
 
 The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
 = Les réglages de la partie et ses civilisations. Chaque civilisation peut être confiée à un joueur humain ou à l'IA, et on peut changer à qui est le tour (comme dans les parties hotseat et Play Your Damn Turn). L'or, la foi et la carte se trouvent dans la partie compressée de la sauvegarde, qui n'est pas décryptée.

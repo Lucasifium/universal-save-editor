@@ -2923,6 +2923,20 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Отметьте что-нибудь и сохраните: с этого момента оно есть у Лунаис. Показано только то, чего у вас ещё нет, а заклинанию или кольцу сначала нужна их сфера. Предметы и снаряжение начинаются с одной штуки. Ключ-карты и сюжетные предметы не показаны.
 
+# src/game_ui/Dying Light
+
+Agility, Power and Survivor go up to 24–25 (Legend higher). The game may work a level out again from the experience, so raise both.
+= Ловкость, Сила и Выживший растут до 24–25 (Легенда выше). Игра может заново вычислить уровень по опыту, поэтому повышайте оба значения.
+
+Skill tree levels (every copy the save keeps is changed together). The game may work a level out again from the experience in that tree.
+= Уровни деревьев навыков (все копии в сохранении меняются вместе). Игра может заново вычислить уровень по опыту этого дерева.
+
+Stash ammo
+= Боеприпасы в хранилище
+
+Stash weapons
+= Оружие в хранилище
+
 # src/game_ui/Star Wars Jedi
 
 Adds every outfit, paint and part to choose from. What Cal is wearing stays the same.
@@ -13427,9 +13441,6 @@ Agent
 
 Agility
 = Ловкость
-
-Agility, Power and Survivor go up to 24–25 (Legend higher). Inventory and money aren't decoded yet; use Value search for those.
-= Ловкость, Сила и Выживание растут до 24–25 (у Легенды выше). Инвентарь и деньги пока не расшифрованы; для них используйте поиск значений.
 
 Air Dash
 = Рывок в воздухе
@@ -50424,9 +50435,6 @@ SAVEGAME.sav: the player and the party members. Credits, party XP, influence, co
 
 Shepard, resources and the squad from player.sav. Paragon and Renegade live in state.sav (pick it from the archive's entries).
 = Шепард, ресурсы и отряд из player.sav. Paragon и Renegade находятся в state.sav (выберите его среди записей архива).
-
-Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level from the points earned in that tree.
-= Уровни древа навыков (все копии в сохранении меняются вместе). Игра может пересчитать уровень по очкам, заработанным в этом древе.
 
 The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
 = Настройки игры и её цивилизации. Каждую цивилизацию можно передать человеку или ИИ, а также изменить, чей сейчас ход (как в партиях на одном компьютере и Play Your Damn Turn). Золото, вера и карта находятся в упакованной части сохранения, которая не разобрана.

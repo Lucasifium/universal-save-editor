@@ -2923,6 +2923,20 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Zaznacz coś i zapisz; od tej pory Lunais to ma. Na liście jest tylko to, czego jeszcze nie masz, a zaklęcie lub pierścień wymaga najpierw swojej kuli. Przedmioty i ekwipunek zaczynają od jednej sztuki. Karty dostępu i przedmioty fabularne pominięto.
 
+# src/game_ui/Dying Light
+
+Agility, Power and Survivor go up to 24–25 (Legend higher). The game may work a level out again from the experience, so raise both.
+= Zwinność, Moc i Ocalały sięgają 24–25 (Legenda wyżej). Gra może ponownie obliczyć poziom z doświadczenia, więc podnieś oba.
+
+Skill tree levels (every copy the save keeps is changed together). The game may work a level out again from the experience in that tree.
+= Poziomy drzewek umiejętności (wszystkie kopie w zapisie zmieniają się razem). Gra może ponownie obliczyć poziom z doświadczenia w tym drzewku.
+
+Stash ammo
+= Amunicja w schowku
+
+Stash weapons
+= Broń w schowku
+
 # src/game_ui/Star Wars Jedi
 
 Adds every outfit, paint and part to choose from. What Cal is wearing stays the same.
@@ -13427,9 +13441,6 @@ Agent
 
 Agility
 = Zwinność
-
-Agility, Power and Survivor go up to 24–25 (Legend higher). Inventory and money aren't decoded yet; use Value search for those.
-= Zwinność, Siła i Ocalały sięgają 24–25 (Legenda wyżej). Ekwipunek i pieniądze nie są jeszcze zdekodowane; użyj do nich wyszukiwania wartości.
 
 Air Dash
 = Zryw w powietrzu
@@ -50427,9 +50438,6 @@ SAVEGAME.sav: the player and the party members. Credits, party XP, influence, co
 
 Shepard, resources and the squad from player.sav. Paragon and Renegade live in state.sav (pick it from the archive's entries).
 = Shepard, zasoby i oddział z player.sav. Paragon i Renegat są w state.sav (wybierz go spośród pozycji archiwum).
-
-Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level from the points earned in that tree.
-= Poziomy drzewka umiejętności (wszystkie kopie w zapisie są zmieniane razem). Gra może przeliczyć poziom z punktów zdobytych w tym drzewku.
 
 The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
 = Ustawienia gry i jej cywilizacje. Każdą cywilizację można przekazać człowiekowi lub SI i można zmienić, czyja jest tura (jak w grze hot seat i Play Your Damn Turn). Złoto, wiara i mapa są w spakowanej części zapisu, która nie jest rozpracowana.

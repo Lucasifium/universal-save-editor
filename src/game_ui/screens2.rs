@@ -2257,14 +2257,60 @@ pub fn dying_light2(ui: &mut Ui, cx: &mut GameCtx) {
 
 pub fn dying_light(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(190, 100, 40);
-    hero(ui, accent, "Dying Light", "Skill trees", |ui| {
-        if let Some(Value::Object(m)) = cx.get("/Skill trees") {
-            for k in m.keys().cloned().collect::<Vec<_>>() {
-                cx.tile(ui, &k, &join("/Skill trees", &k), accent);
-            }
+    let trees = keys_of(cx, "/Skill trees");
+    hero(ui, accent, "Dying Light", "", |ui| {
+        cx.tile(ui, "Money", "/Player/Money", accent);
+        for k in &trees {
+            cx.tile(ui, k, &join("/Skill trees", k), accent);
         }
     });
-    ui.weak(tr("Agility, Power and Survivor go up to 24\u{2013}25 (Legend higher). Inventory and money aren't decoded yet; use Value search for those."));
+    let bags = [("Weapons", "Stash weapons"), ("Backpack", "Stash"), ("Ammo", "Stash ammo")];
+    for list in bags.iter().map(|b| b.0).chain(bags.iter().map(|b| b.1)) {
+        dying_light_items(ui, cx, list);
+    }
+    panel(ui, "Skill trees", |ui| {
+        super::columns(ui, 420.0, trees.len(), |ui, i| {
+            ui.horizontal(|ui| {
+                cx.row_fixed(ui, &trees[i], &join("/Skill trees", &trees[i]), 100.0, 60.0);
+                cx.row_fixed(ui, "Experience", &join("/Experience", &trees[i]), 80.0, 100.0);
+            });
+        });
+        ui.weak(tr("Agility, Power and Survivor go up to 24\u{2013}25 (Legend higher). The game may work a level out again from the experience, so raise both."));
+    });
+}
+
+/// One list of a Dying Light save: each item's count, and the condition of weapons that wear out.
+fn dying_light_items(ui: &mut Ui, cx: &mut GameCtx, title: &'static str) {
+    let base = format!("/{title}");
+    let mut names = keys_of(cx, &base);
+    if names.is_empty() {
+        return;
+    }
+    names.sort_by(|a, b| super::simple::natural_cmp(a, b));
+    panel(ui, title, |ui| {
+        let q = super::simple::filter(ui, &base, names.len());
+        names.retain(|n| q.is_empty() || n.to_lowercase().contains(&q));
+        egui::ScrollArea::vertical().show_list(ui, ("dying_light", title), 420.0, |ui| {
+            super::columns(ui, 400.0, names.len(), |ui, i| {
+                let p = join(&base, &names[i]);
+                // Ammo is only a number.
+                if !matches!(cx.get(&p), Some(Value::Object(_))) {
+                    cx.row_fixed_as_is(ui, &names[i], &p, 200.0, 80.0);
+                    return;
+                }
+                ui.horizontal(|ui| {
+                    for (part, tip) in [("Condition", tr("Condition")), ("Rounds loaded", tr("Rounds loaded")), ("Count", "")] {
+                        let p = join(&p, part);
+                        if cx.get(&p).is_some() {
+                            cx.row_fixed_as_is(ui, &names[i], &p, 200.0, 80.0);
+                            ui.weak(tip); // i18n-ok: translated in the list above
+                            break;
+                        }
+                    }
+                });
+            });
+        });
+    });
 }
 
 // ------------------------------------------------------------------ The Witcher 3

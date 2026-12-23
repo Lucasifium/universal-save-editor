@@ -2923,6 +2923,20 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 勾选后保存，露娜伊斯便会拥有它。只列出你还没有的东西，法术和戒指需要先有对应的法球。物品和装备从一件开始。门禁卡和剧情物品不在此列。
 
+# src/game_ui/Dying Light
+
+Agility, Power and Survivor go up to 24–25 (Legend higher). The game may work a level out again from the experience, so raise both.
+= 敏捷、力量和幸存者最高 24–25 级（传奇更高）。游戏可能会根据经验重新计算等级，所以两者都要提高。
+
+Skill tree levels (every copy the save keeps is changed together). The game may work a level out again from the experience in that tree.
+= 技能树等级（存档中的所有副本会一起更改）。游戏可能会根据该技能树的经验重新计算等级。
+
+Stash ammo
+= 储藏库弹药
+
+Stash weapons
+= 储藏库武器
+
 # src/game_ui/Star Wars Jedi
 
 Adds every outfit, paint and part to choose from. What Cal is wearing stays the same.
@@ -13425,9 +13439,6 @@ Agent
 
 Agility
 = 敏捷
-
-Agility, Power and Survivor go up to 24–25 (Legend higher). Inventory and money aren't decoded yet; use Value search for those.
-= 敏捷、力量和幸存者最高可达 24–25（传奇更高）。物品栏和金钱尚未解码；请使用数值搜索。
 
 Air Dash
 = 空中冲刺
@@ -50420,9 +50431,6 @@ SAVEGAME.sav: the player and the party members. Credits, party XP, influence, co
 
 Shepard, resources and the squad from player.sav. Paragon and Renegade live in state.sav (pick it from the archive's entries).
 = player.sav 中的薛帕德、资源和小队。楷模值和叛徒值位于 state.sav（请从存档包的条目中选择）。
-
-Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level from the points earned in that tree.
-= 技能树等级（存档中保留的每一份副本会一起修改）。游戏可能根据在该技能树中获得的点数重新计算等级。
 
 The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
 = 游戏设置和各个文明。每个文明都可以交给人类玩家或 AI，还可以更改当前轮到谁（与热座和 Play Your Damn Turn 对局相同）。金币、信仰值和地图位于存档的压缩部分，尚未解析。

@@ -2923,6 +2923,20 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 체크하고 저장하면 루나이스가 그것을 갖게 됩니다. 아직 없는 것만 표시되며, 주문과 반지는 해당 오브가 먼저 있어야 합니다. 아이템과 장비는 1개로 시작합니다. 키카드와 스토리 아이템은 제외됩니다.
 
+# src/game_ui/Dying Light
+
+Agility, Power and Survivor go up to 24–25 (Legend higher). The game may work a level out again from the experience, so raise both.
+= 민첩, 힘, 생존자는 24~25까지입니다(전설은 더 높음). 게임이 경험치로 레벨을 다시 계산할 수 있으니 둘 다 올리세요.
+
+Skill tree levels (every copy the save keeps is changed together). The game may work a level out again from the experience in that tree.
+= 스킬 트리 레벨(세이브에 있는 모든 사본이 함께 바뀝니다). 게임이 그 트리의 경험치로 레벨을 다시 계산할 수 있습니다.
+
+Stash ammo
+= 보관함 탄약
+
+Stash weapons
+= 보관함 무기
+
 # src/game_ui/Star Wars Jedi
 
 Adds every outfit, paint and part to choose from. What Cal is wearing stays the same.
@@ -13427,9 +13441,6 @@ Agent
 
 Agility
 = 민첩
-
-Agility, Power and Survivor go up to 24–25 (Legend higher). Inventory and money aren't decoded yet; use Value search for those.
-= 민첩, 힘, 생존은 24–25까지 올라갑니다(레전드는 더 높음). 인벤토리와 돈은 아직 해독되지 않았으니 해당 항목은 값 검색을 사용하세요.
 
 Air Dash
 = 공중 대시
@@ -50427,9 +50438,6 @@ SAVEGAME.sav: the player and the party members. Credits, party XP, influence, co
 
 Shepard, resources and the squad from player.sav. Paragon and Renegade live in state.sav (pick it from the archive's entries).
 = player.sav의 셰퍼드, 자원, 분대입니다. Paragon과 Renegade는 state.sav에 있습니다(아카이브 항목에서 선택하세요).
-
-Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level from the points earned in that tree.
-= 기술 트리 레벨입니다(세이브에 있는 모든 사본을 함께 바꿉니다). 게임이 해당 트리에서 얻은 포인트로 레벨을 다시 계산할 수 있습니다.
 
 The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
 = 게임 설정과 문명들입니다. 각 문명은 사람 플레이어나 AI에게 넘길 수 있고, 누구의 턴인지도 바꿀 수 있습니다(핫시트와 Play Your Damn Turn 게임처럼). 골드, 신앙, 지도는 세이브의 압축된 부분에 있으며 아직 해석되지 않았습니다.

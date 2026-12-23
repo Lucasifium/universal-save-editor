@@ -1398,7 +1398,7 @@ impl GameCtx<'_> {
     }
 
     /// `row_fixed` for a name that is never translated.
-    fn row_fixed_as_is(&mut self, ui: &mut Ui, label: &str, p: &str, label_w: f32, width: f32) {
+    pub fn row_fixed_as_is(&mut self, ui: &mut Ui, label: &str, p: &str, label_w: f32, width: f32) {
         if self.get(p).is_none() {
             return;
         }

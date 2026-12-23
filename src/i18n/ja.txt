@@ -2923,6 +2923,20 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 選んで保存すると、ルナイスが持った状態になります。まだ持っていないものだけが並び、スペルと指輪は先にそのオーブが必要です。アイテムと装備は1個から始まります。キーカードと物語のアイテムは含まれません。
 
+# src/game_ui/Dying Light
+
+Agility, Power and Survivor go up to 24–25 (Legend higher). The game may work a level out again from the experience, so raise both.
+= 敏捷、パワー、生存者は24～25まで（レジェンドはそれ以上）です。ゲームが経験値からレベルを計算し直すことがあるので、両方を上げてください。
+
+Skill tree levels (every copy the save keeps is changed together). The game may work a level out again from the experience in that tree.
+= スキルツリーのレベル（セーブ内のすべてのコピーをまとめて変更します）。ゲームがそのツリーの経験値からレベルを計算し直すことがあります。
+
+Stash ammo
+= 保管庫の弾薬
+
+Stash weapons
+= 保管庫の武器
+
 # src/game_ui/Star Wars Jedi
 
 Adds every outfit, paint and part to choose from. What Cal is wearing stays the same.
@@ -13425,9 +13439,6 @@ Agent
 
 Agility
 = 敏捷
-
-Agility, Power and Survivor go up to 24–25 (Legend higher). Inventory and money aren't decoded yet; use Value search for those.
-= 敏捷、パワー、サバイバーは24～25まで上がります（レジェンドはそれ以上）。インベントリとお金はまだ解読されていないため、「値の検索」を使ってください。
 
 Air Dash
 = エアダッシュ
@@ -50420,9 +50431,6 @@ SAVEGAME.sav: the player and the party members. Credits, party XP, influence, co
 
 Shepard, resources and the squad from player.sav. Paragon and Renegade live in state.sav (pick it from the archive's entries).
 = player.savのシェパード、資源、分隊。パラゴンとレネゲードはstate.savにあります（アーカイブの項目から選んでください）。
-
-Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level from the points earned in that tree.
-= スキルツリーのレベル（セーブ内のすべてのコピーがまとめて変更されます）。ゲームはそのツリーで獲得したポイントからレベルを再計算することがあります。
 
 The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
 = ゲーム設定と各文明。各文明は人間のプレイヤーやAIに引き継がせることができ、手番も変更できます（ホットシートやPlay Your Damn Turnのゲームと同じです）。ゴールド、信仰力、マップはセーブの圧縮部分にあり、まだ解析されていません。

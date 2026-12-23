@@ -2923,6 +2923,20 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Bir şeyi işaretleyip kaydet; artık Lunais'te olur. Yalnızca henüz sende olmayanlar listelenir; büyü veya yüzük için önce küresi gerekir. Eşyalar ve ekipman bir adetle başlar. Anahtar kartları ve hikâye eşyaları listede yoktur.
 
+# src/game_ui/Dying Light
+
+Agility, Power and Survivor go up to 24–25 (Legend higher). The game may work a level out again from the experience, so raise both.
+= Çeviklik, Güç ve Hayatta Kalan 24–25'e kadar çıkar (Efsane daha yüksek). Oyun seviyeyi deneyimden yeniden hesaplayabilir, bu yüzden ikisini de yükselt.
+
+Skill tree levels (every copy the save keeps is changed together). The game may work a level out again from the experience in that tree.
+= Yetenek ağacı seviyeleri (kayıttaki tüm kopyalar birlikte değişir). Oyun seviyeyi o ağacın deneyiminden yeniden hesaplayabilir.
+
+Stash ammo
+= Depodaki cephane
+
+Stash weapons
+= Depodaki silahlar
+
 # src/game_ui/Star Wars Jedi
 
 Adds every outfit, paint and part to choose from. What Cal is wearing stays the same.
@@ -13427,9 +13441,6 @@ Agent
 
 Agility
 = Çeviklik
-
-Agility, Power and Survivor go up to 24–25 (Legend higher). Inventory and money aren't decoded yet; use Value search for those.
-= Çeviklik, Güç ve Hayatta Kalan 24–25'e kadar çıkar (Efsane daha yükseğe). Envanter ve para henüz çözümlenmedi; bunlar için Değer araması kullanın.
 
 Air Dash
 = Havada Atılış
@@ -50424,9 +50435,6 @@ SAVEGAME.sav: the player and the party members. Credits, party XP, influence, co
 
 Shepard, resources and the squad from player.sav. Paragon and Renegade live in state.sav (pick it from the archive's entries).
 = player.sav dosyasından Shepard, kaynaklar ve takım. Paragon ve Renegade state.sav içindedir (arşivin girdilerinden seçin).
-
-Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level from the points earned in that tree.
-= Beceri ağacı seviyeleri (kaydın tuttuğu tüm kopyalar birlikte değiştirilir). Oyun, o ağaçta kazanılan puanlardan bir seviyeyi yeniden hesaplayabilir.
 
 The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
 = Oyunun ayarları ve uygarlıkları. Her uygarlık bir insan oyuncuya veya yapay zekâya devredilebilir ve sıranın kimde olduğu değiştirilebilir (hotseat ve Play Your Damn Turn oyunlarındaki gibi). Altın, inanç ve harita kaydın henüz çözülmemiş sıkıştırılmış bölümündedir.
