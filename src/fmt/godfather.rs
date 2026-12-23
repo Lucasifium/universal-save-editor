@@ -14,7 +14,7 @@ pub const KIND: &str = "The Godfather save";
 const HEAD: usize = 0x1C;
 const BODY: usize = HEAD + 0x160;
 const SIZE: usize = BODY + 0x20000;
-const NAME: usize = 0x1C;
+const NAME: usize = 0x1D;
 /// The body starts with this version, then the first block.
 const VERSION: u32 = 7;
 const FIRST: u32 = 0x76B9_A55F;
@@ -58,7 +58,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("The checksums of this save don't match, so it may be damaged.".into());
     }
     let mut b = Builder::new(d);
-    let name: Vec<u8> = d[NAME..NAME + 0x40].iter().copied().take_while(|c| *c != 0).collect();
+    let name: Vec<u8> = d[NAME..NAME + 0x3F].iter().copied().take_while(|c| *c != 0).collect();
     b.info(&["Player", "Name"], String::from_utf8_lossy(&name).into_owned());
     if let Some(year) = block(d, DATE).and_then(|(at, _)| u32_at(d, at)) {
         b.info(&["Player", "Year"], year);
