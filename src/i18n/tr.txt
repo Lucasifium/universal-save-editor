@@ -20561,8 +20561,8 @@ Syrup Jar
 TKOs
 = TKO'lar
 
-TOSSaveData0.dat. Gald is kept in two places and both are written. Item counts go up to 20.
-= TOSSaveData0.dat. Gald iki yerde tutulur ve ikisi de yazılır. Eşya sayıları 20'ye kadar çıkar.
+TOSSaveData0.dat, or a GameCube save. Gald is kept in two places and both are written. Item counts go up to 20.
+= TOSSaveData0.dat veya bir GameCube kaydı. Gald iki yerde tutulur ve ikisi de yazılır. Eşya sayıları 20'ye kadar çıkar.
 
 TP
 = TP
@@ -60971,3 +60971,303 @@ Bag size
 
 Game screen: gilda, HP and defense of the six characters, the bag, the storage and the stats of every weapon
 = Oyun ekranı: gilda, altı karakterin HP ve savunması, çanta, depo ve her silahın özellikleri
+
+A PlayStation 2 save, each in a folder of its own. Potch, experience, weapon level and stats of every character, their rune levels, and the items in the bag.
+= Bir PlayStation 2 kaydı, her biri kendi klasöründe. Potch, her karakterin deneyimi, silah seviyesi ve özellikleri, rün seviyeleri ve çantadaki eşyalar.
+
+<game id>s400 … (one per save)
+= <game id>s400 … (her kayıt için bir tane)
+
+Close the emulator first. Every 1,000 experience is one level, up to level 99.
+= Önce emülatörü kapatın. Her 1.000 deneyim bir seviyedir, en fazla 99. seviye.
+
+Max level 1
+= Azami seviye 1
+
+Max level 2
+= Azami seviye 2
+
+Max level 3
+= Azami seviye 3
+
+Max level 4
+= Azami seviye 4
+
+SKL
+= SKL
+
+MAG
+= MAG
+
+EVA
+= EVA
+
+PDF
+= PDF
+
+MDF
+= MDF
+
+LUC
+= LUC
+
+Game screen: potch, experience, weapon level and stats of every character, their rune levels, and the items in the bag
+= Oyun ekranı: potch, her karakterin deneyimi, silah seviyesi ve özellikleri, rün seviyeleri ve çantadaki eşyalar
+
+A PlayStation 2 save, each in a folder of its own. Zehn, hunter points, and the level, HP, AP and stats of all eight party members.
+= Bir PlayStation 2 kaydı, her biri kendi klasöründe. Zehn, avcı puanları ve sekiz grup üyesinin seviyesi, HP, AP ve özellikleri.
+
+<game id>LV5RG_00 … (one per save)
+= <game id>LV5RG_00 … (her kayıt için bir tane)
+
+Close the emulator first. The party members after Jaster are numbered in the order the game keeps them. Their level and HP tell you who is who.
+= Önce emülatörü kapatın. Jaster'dan sonraki grup üyeleri oyunun sakladığı sırayla numaralandırılmıştır. Kimin kim olduğunu seviye ve HP'den anlayabilirsiniz.
+
+Zehn
+= Zehn
+
+Hunter points
+= Avcı puanları
+
+Game screen: zehn, hunter points, and the level, HP, AP and stats of all eight party members
+= Oyun ekranı: zehn, avcı puanları ve sekiz grup üyesinin seviyesi, HP, AP ve özellikleri
+
+Game screen: gald, grade points, the records, all nine characters and every item
+= Oyun ekranı: Gald, grade puanları, rekorlar, dokuz karakterin tümü ve her eşya
+
+Dragoon level
+= Dragoon seviyesi
+
+Dragoon experience
+= Dragoon deneyimi
+
+Additions
+= Ek vuruşlar
+
+Spare equipment
+= Yedek ekipman
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold, stardust, the level, HP, MP and SP of all nine characters, their equipment and additions, and the items carried.
+= Bir PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv). Altın, yıldız tozu, dokuz karakterin tümünün seviyesi, HP, MP ve SP değerleri, ekipmanları ve ek vuruşları ile taşınan eşyalar.
+
+Game screen: gold, stardust, the level, HP, MP and SP of all nine characters, their equipment and additions, and the items carried
+= Oyun ekranı: altın, yıldız tozu, dokuz karakterin tümünün seviyesi, HP, MP ve SP değerleri, ekipmanları ve ek vuruşları ile taşınan eşyalar
+
+Fishing points
+= Balıkçılık puanları
+
+Base maximum HP
+= Temel azami HP
+
+Base maximum MP
+= Temel azami MP
+
+Upper defense
+= Üst savunma
+
+Lower defense
+= Alt savunma
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold, coins, fishing points, the level, HP, MP, stats and equipment of Vahn, Noa and Gala, and the items.
+= Bir PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv). Altın, jeton, balıkçılık puanları, Vahn, Noa ve Gala'nın seviyesi, HP, MP, özellikleri ve ekipmanı ile eşyalar.
+
+Game screen: gold, coins, fishing points, the level, HP, MP, stats and equipment of Vahn, Noa and Gala, and the items
+= Oyun ekranı: altın, jeton, balıkçılık puanları, Vahn, Noa ve Gala'nın seviyesi, HP, MP, özellikleri ve ekipmanı ile eşyalar
+
+Master
+= Usta
+
+Base power
+= Temel güç
+
+Base intelligence
+= Temel zekâ
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Zenny, the level, HP, AP, stats, equipment and master of all eight characters, and the items, weapons, armor and accessories.
+= Bir PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv). Zenny, sekiz karakterin seviyesi, HP, AP, özellikleri, ekipmanı ve ustası ile eşyalar, silahlar, zırhlar ve aksesuarlar.
+
+Game screen: zenny, the level, HP, AP, stats, equipment and master of all eight characters, and the items, weapons, armor and accessories
+= Oyun ekranı: zenny, sekiz karakterin seviyesi, HP, AP, özellikleri, ekipmanı ve ustası ile eşyalar, silahlar, zırhlar ve aksesuarlar
+
+Magic endurance
+= Büyü direnci
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag.
+= Bir PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv). Gümüş, her karakterin seviyesi, HP, MP, özellikleri, ekipmanı ve taşıdığı eşyalar ile ortak çanta.
+
+Game screen: silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag
+= Oyun ekranı: gümüş, her karakterin seviyesi, HP, MP, özellikleri, ekipmanı ve taşıdığı eşyalar ile ortak çanta
+
+Ashley
+= Ashley
+
+DP
+= DP
+
+Max DP
+= Azami DP
+
+Phantom
+= Hayalet
+
+Undead
+= Yaşayan ölü
+
+Dragon
+= Ejderha
+
+Weapon kills
+= Silaha göre öldürmeler
+
+Affinities
+= Element uyumu
+
+Enemy types
+= Düşman türleri
+
+Grips and gems
+= Kabzalar ve mücevherler
+
+Great swords
+= Büyük kılıçlar
+
+Axes and maces
+= Baltalar ve gürzler
+
+Great axes
+= Büyük baltalar
+
+Heavy maces
+= Ağır gürzler
+
+Bare hands
+= Çıplak el
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Ashley's HP, MP and stats, the points and values of every blade, piece of armor and gem against enemy types and affinities, the items, and the kills with each kind of weapon.
+= Bir PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv). Ashley'nin HP, MP ve özellikleri, her bıçak, zırh ve mücevherin puanları ile düşman türlerine ve elementlere karşı değerleri, eşyalar ve silah türüne göre öldürmeler.
+
+Game screen: Ashley's HP, MP and stats, the points and values of every blade, piece of armor and gem against enemy types and affinities, the items, and the kills with each kind of weapon
+= Oyun ekranı: Ashley'nin HP, MP ve özellikleri, her bıçak, zırh ve mücevherin puanları ile düşman türlerine ve elementlere karşı değerleri, eşyalar ve silah türüne göre öldürmeler
+
+Gella
+= Gella
+
+Sorcery
+= Büyücülük
+
+Response
+= Tepki
+
+Personal skill points
+= Kişisel beceri puanları
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gella, and the level, experience, HP, MP and stats of Rudy, Jack and Cecilia.
+= Bir PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv). Gella ile Rudy, Jack ve Cecilia'nın seviyesi, deneyimi, HP, MP ve özellikleri.
+
+Game screen: gella, and the level, experience, HP, MP and stats of Rudy, Jack and Cecilia
+= Oyun ekranı: gella ile Rudy, Jack ve Cecilia'nın seviyesi, deneyimi, HP, MP ve özellikleri
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gella, the level, experience, HP, stats and equipment of every character, and the items.
+= Bir PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv). Gella, her karakterin seviyesi, deneyimi, HP, özellikleri ve ekipmanı ile eşyalar.
+
+Game screen: gella, the level, experience, HP, stats and equipment of every character, and the items
+= Oyun ekranı: gella, her karakterin seviyesi, deneyimi, HP, özellikleri ve ekipmanı ile eşyalar
+
+Aya
+= Aya
+
+Bonus points
+= Bonus puanları
+
+Bonus points spent
+= Harcanan bonus puanları
+
+Parasite energy
+= Parazit enerjisi
+
+Parasite energies
+= Parazit enerjileri
+
+Active time
+= Aktif süre
+
+Item capacity
+= Eşya kapasitesi
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Aya's level, experience, HP and bonus points, her parasite energies, and the items she carries and keeps in storage.
+= Bir PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv). Aya'nın seviyesi, deneyimi, HP ve bonus puanları, parazit enerjileri ile taşıdığı ve depodaki eşyalar.
+
+Game screen: Aya's level, experience, HP and bonus points, her parasite energies, and the items she carries and keeps in storage
+= Oyun ekranı: Aya'nın seviyesi, deneyimi, HP ve bonus puanları, parazit enerjileri ile taşıdığı ve depodaki eşyalar
+
+Psychic power
+= Psişik güç
+
+LP
+= LP
+
+Max LP
+= Maks. LP
+
+WP
+= WP
+
+Max WP
+= Maks. WP
+
+JP
+= JP
+
+Max JP
+= Maks. JP
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your credits, the HP, LP, WP, JP, stats and equipment of every character, and the items in the bag.
+= Bir PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv). Para, her karakterin HP, LP, WP, JP, özellikleri ve ekipmanı ile çantadaki eşyalar.
+
+Game screen: Your credits, the HP, LP, WP, JP, stats and equipment of every character, and the items in the bag
+= Oyun ekranı: para, her karakterin HP, LP, WP, JP, özellikleri ve ekipmanı ile çantadaki eşyalar
+
+Martial arts
+= Dövüş sanatı
+
+Flame
+= Alev
+
+Tone
+= Ses
+
+Armor 3
+= Zırh 3
+
+Armor 4
+= Zırh 4
+
+Art 1
+= Sanat 1
+
+Art 2
+= Sanat 2
+
+Art 3
+= Sanat 3
+
+Art 4
+= Sanat 4
+
+Art 5
+= Sanat 5
+
+Art 6
+= Sanat 6
+
+Art 7
+= Sanat 7
+
+Art 8
+= Sanat 8
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your chips, the HP, LP, WP, SP, crowns, skill levels, equipment and arts of every character, and all 64 item places.
+= Bir PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv). Çipler, her karakterin HP, LP, WP, SP, taç, beceri seviyeleri, ekipmanı ve sanatları ile 64 eşya yuvasının tamamı.
+
+Game screen: Your chips, the HP, LP, WP, SP, crowns, skill levels, equipment and arts of every character, and all 64 item places
+= Oyun ekranı: çipler, her karakterin HP, LP, WP, SP, taç, beceri seviyeleri, ekipmanı ve sanatları ile 64 eşya yuvasının tamamı

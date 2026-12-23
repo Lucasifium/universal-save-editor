@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+- SaGa Frontier 2 (PlayStation): new screen for Your chips, the HP, LP, WP, SP, crowns, skill levels, equipment and arts of every character, and all 64 item places.
+- SaGa Frontier (PlayStation): new screen for Your credits, the HP, LP, WP, JP, stats and equipment of every character, and the items in the bag.
+- Parasite Eve (PlayStation): new screen for Aya's level, experience, HP and bonus points, her parasite energies, and the items she carries and keeps in storage.
+- Wild Arms 2 (PlayStation): new screen for gella, the level, experience, HP, stats and equipment of every character, and the items.
+- Wild Arms (PlayStation): new screen for gella, and the level, experience, HP, MP and stats of Rudy, Jack and Cecilia.
+- Vagrant Story (PlayStation): new screen for Ashley's HP, MP and stats, the points and values of every blade, piece of armor and gem against enemy types and affinities, the items, and the kills with each kind of weapon.
+- Lunar: Silver Star Story Complete (PlayStation): new screen for silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag.
+- Breath of Fire III (PlayStation): new screen for zenny, the level, HP, AP, stats, equipment and master of all eight characters, and the items, weapons, armor and accessories.
+- Legend of Legaia (PlayStation): new screen for gold, coins, fishing points, the level, HP, MP, stats and equipment of Vahn, Noa and Gala, and the items.
+- The Legend of Dragoon (PlayStation): new screen for gold, stardust, the level, HP, MP and SP of all nine characters, their equipment and additions, and the items carried.
+- Tales of Symphonia: GameCube saves now open too.
+- Rogue Galaxy: new screen for zehn, hunter points and the whole party (PlayStation 2).
+- Suikoden IV: new screen for potch, characters, rune levels and items (PlayStation 2).
 - Dark Cloud: new screen for gilda, characters, items and weapons (PlayStation 2).
 - God of War II: new screen for red orbs, health, magic and upgrades (PlayStation 2).
 - God of War (2005): new screen for red orbs, health, magic, rage and upgrades (PlayStation 2).

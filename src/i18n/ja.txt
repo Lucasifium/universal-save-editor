@@ -20564,8 +20564,8 @@ Syrup Jar
 TKOs
 = TKOs
 
-TOSSaveData0.dat. Gald is kept in two places and both are written. Item counts go up to 20.
-= TOSSaveData0.dat。ガルドは2か所に保持されており、両方に書き込みます。アイテム数の上限は20です。
+TOSSaveData0.dat, or a GameCube save. Gald is kept in two places and both are written. Item counts go up to 20.
+= TOSSaveData0.dat、またはゲームキューブのセーブ。ガルドは2か所に保持されており、両方に書き込みます。アイテム数の上限は20です。
 
 TP
 = TP
@@ -60969,3 +60969,303 @@ Bag size
 
 Game screen: gilda, HP and defense of the six characters, the bag, the storage and the stats of every weapon
 = ゲーム画面：ギルダ、6人のHPと防御、持ち物、倉庫、すべての武器の能力値
+
+A PlayStation 2 save, each in a folder of its own. Potch, experience, weapon level and stats of every character, their rune levels, and the items in the bag.
+= PlayStation 2のセーブ（セーブごとにフォルダーが1つ）。ポッチ、全キャラクターの経験値、武器レベル、能力値、紋章レベル、持ち物の数。
+
+<game id>s400 … (one per save)
+= <game id>s400 … (セーブごとに1つ)
+
+Close the emulator first. Every 1,000 experience is one level, up to level 99.
+= 先にエミュレーターを終了してください。経験値1,000ごとに1レベル、最大レベルは99です。
+
+Max level 1
+= 最大レベル 1
+
+Max level 2
+= 最大レベル 2
+
+Max level 3
+= 最大レベル 3
+
+Max level 4
+= 最大レベル 4
+
+SKL
+= SKL
+
+MAG
+= MAG
+
+EVA
+= EVA
+
+PDF
+= PDF
+
+MDF
+= MDF
+
+LUC
+= LUC
+
+Game screen: potch, experience, weapon level and stats of every character, their rune levels, and the items in the bag
+= ゲーム画面：ポッチ、全キャラクターの経験値、武器レベル、能力値、紋章レベル、持ち物の数
+
+A PlayStation 2 save, each in a folder of its own. Zehn, hunter points, and the level, HP, AP and stats of all eight party members.
+= PlayStation 2のセーブ（セーブごとにフォルダーが1つ）。ゼーン、ハンターポイント、パーティー8人のレベル、HP、AP、能力値。
+
+<game id>LV5RG_00 … (one per save)
+= <game id>LV5RG_00 … (セーブごとに1つ)
+
+Close the emulator first. The party members after Jaster are numbered in the order the game keeps them. Their level and HP tell you who is who.
+= 先にエミュレーターを終了してください。ジャスター以外のメンバーは、ゲームが保存している順番で番号を付けています。レベルとHPで見分けられます。
+
+Zehn
+= ゼーン
+
+Hunter points
+= ハンターポイント
+
+Game screen: zehn, hunter points, and the level, HP, AP and stats of all eight party members
+= ゲーム画面：ゼーン、ハンターポイント、パーティー8人のレベル、HP、AP、能力値
+
+Game screen: gald, grade points, the records, all nine characters and every item
+= ゲーム画面：ガルド、グレードポイント、記録、9人のキャラクター全員、すべてのアイテム
+
+Dragoon level
+= ドラグーンレベル
+
+Dragoon experience
+= ドラグーン経験値
+
+Additions
+= アディショナル
+
+Spare equipment
+= 予備の装備
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold, stardust, the level, HP, MP and SP of all nine characters, their equipment and additions, and the items carried.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。ゴールド、スターダスト、9人のキャラクター全員のレベル、HP、MP、SP、装備、アディショナル、持ち物。
+
+Game screen: gold, stardust, the level, HP, MP and SP of all nine characters, their equipment and additions, and the items carried
+= ゲーム画面：ゴールド、スターダスト、9人のキャラクター全員のレベル、HP、MP、SP、装備、アディショナル、持ち物
+
+Fishing points
+= 釣りポイント
+
+Base maximum HP
+= 基本最大HP
+
+Base maximum MP
+= 基本最大MP
+
+Upper defense
+= 上段防御
+
+Lower defense
+= 下段防御
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold, coins, fishing points, the level, HP, MP, stats and equipment of Vahn, Noa and Gala, and the items.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。ゴールド、コイン、釣りポイント、ヴァン・ノア・ガラのレベル、HP、MP、能力値、装備、アイテム。
+
+Game screen: gold, coins, fishing points, the level, HP, MP, stats and equipment of Vahn, Noa and Gala, and the items
+= ゲーム画面：ゴールド、コイン、釣りポイント、ヴァン・ノア・ガラのレベル、HP、MP、能力値、装備、アイテム
+
+Master
+= 師匠
+
+Base power
+= 基本攻撃力
+
+Base intelligence
+= 基本知力
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Zenny, the level, HP, AP, stats, equipment and master of all eight characters, and the items, weapons, armor and accessories.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。ゼニー、8人のキャラクターのレベル、HP、AP、能力値、装備、師匠、アイテム、武器、防具、アクセサリー。
+
+Game screen: zenny, the level, HP, AP, stats, equipment and master of all eight characters, and the items, weapons, armor and accessories
+= ゲーム画面：ゼニー、8人のキャラクターのレベル、HP、AP、能力値、装備、師匠、アイテム、武器、防具、アクセサリー
+
+Magic endurance
+= 魔法防御
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。シルバー、各キャラクターのレベル、HP、MP、能力値、装備、所持品、共有のバッグ。
+
+Game screen: silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag
+= ゲーム画面：シルバー、各キャラクターのレベル、HP、MP、能力値、装備、所持品、共有のバッグ
+
+Ashley
+= アシュレイ
+
+DP
+= DP
+
+Max DP
+= 最大DP
+
+Phantom
+= ファントム
+
+Undead
+= アンデッド
+
+Dragon
+= ドラゴン
+
+Weapon kills
+= 武器別の撃破数
+
+Affinities
+= 属性値
+
+Enemy types
+= 敵の種別
+
+Grips and gems
+= グリップと魔石
+
+Great swords
+= 大剣
+
+Axes and maces
+= 斧・メイス
+
+Great axes
+= 大斧
+
+Heavy maces
+= ヘビーメイス
+
+Bare hands
+= 素手
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Ashley's HP, MP and stats, the points and values of every blade, piece of armor and gem against enemy types and affinities, the items, and the kills with each kind of weapon.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。アシュレイのHP、MP、能力値、刃と防具と魔石ごとのポイント、敵の種別と属性の値、アイテム、武器種ごとの撃破数。
+
+Game screen: Ashley's HP, MP and stats, the points and values of every blade, piece of armor and gem against enemy types and affinities, the items, and the kills with each kind of weapon
+= ゲーム画面：アシュレイのHP、MP、能力値、刃と防具と魔石ごとのポイント、敵の種別と属性の値、アイテム、武器種ごとの撃破数
+
+Gella
+= ギャラ
+
+Sorcery
+= 魔力
+
+Response
+= 反応
+
+Personal skill points
+= パーソナルスキルポイント
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gella, and the level, experience, HP, MP and stats of Rudy, Jack and Cecilia.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。ギャラ、ロディ・ザック・セシリアのレベル、経験値、HP、MP、能力値。
+
+Game screen: gella, and the level, experience, HP, MP and stats of Rudy, Jack and Cecilia
+= ゲーム画面：ギャラ、ロディ・ザック・セシリアのレベル、経験値、HP、MP、能力値
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gella, the level, experience, HP, stats and equipment of every character, and the items.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。ギャラ、各キャラクターのレベル、経験値、HP、能力値、装備、アイテム。
+
+Game screen: gella, the level, experience, HP, stats and equipment of every character, and the items
+= ゲーム画面：ギャラ、各キャラクターのレベル、経験値、HP、能力値、装備、アイテム
+
+Aya
+= アヤ
+
+Bonus points
+= ボーナスポイント
+
+Bonus points spent
+= 割り振ったボーナスポイント
+
+Parasite energy
+= パラサイトエナジー
+
+Parasite energies
+= パラサイトエナジー一覧
+
+Active time
+= アクティブタイム
+
+Item capacity
+= アイテム容量
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Aya's level, experience, HP and bonus points, her parasite energies, and the items she carries and keeps in storage.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。アヤのレベル、経験値、HP、ボーナスポイント、パラサイトエナジー、所持品と保管アイテム。
+
+Game screen: Aya's level, experience, HP and bonus points, her parasite energies, and the items she carries and keeps in storage
+= ゲーム画面：アヤのレベル、経験値、HP、ボーナスポイント、パラサイトエナジー、所持品と保管アイテム
+
+Psychic power
+= 精神
+
+LP
+= LP
+
+Max LP
+= 最大LP
+
+WP
+= WP
+
+Max WP
+= 最大WP
+
+JP
+= JP
+
+Max JP
+= 最大JP
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your credits, the HP, LP, WP, JP, stats and equipment of every character, and the items in the bag.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。所持金、各キャラクターのHP、LP、WP、JP、能力値、装備、所持アイテム。
+
+Game screen: Your credits, the HP, LP, WP, JP, stats and equipment of every character, and the items in the bag
+= ゲーム画面：所持金、各キャラクターのHP、LP、WP、JP、能力値、装備、所持アイテム
+
+Martial arts
+= 体術
+
+Flame
+= 炎
+
+Tone
+= 音
+
+Armor 3
+= 防具3
+
+Armor 4
+= 防具4
+
+Art 1
+= 技1
+
+Art 2
+= 技2
+
+Art 3
+= 技3
+
+Art 4
+= 技4
+
+Art 5
+= 技5
+
+Art 6
+= 技6
+
+Art 7
+= 技7
+
+Art 8
+= 技8
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your chips, the HP, LP, WP, SP, crowns, skill levels, equipment and arts of every character, and all 64 item places.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。チップ、各キャラクターのHP、LP、WP、SP、クラウン、技能レベル、装備、技と術、64個のアイテム枠。
+
+Game screen: Your chips, the HP, LP, WP, SP, crowns, skill levels, equipment and arts of every character, and all 64 item places
+= ゲーム画面：チップ、各キャラクターのHP、LP、WP、SP、クラウン、技能レベル、装備、技と術、64個のアイテム枠

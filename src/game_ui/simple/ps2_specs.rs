@@ -938,3 +938,45 @@ pub const DARK_CLOUD: Spec = Spec {
         Table { title: tx("Storage"), path: "/Storage", name: &[], cols: &[(tx("Item"), "Item")], only: &[], names: &[] },
     ],
 };
+
+pub const SUIKODEN_4: Spec = Spec {
+    name: "Suikoden IV",
+    tab: "Party",
+    accent: (50, 120, 170),
+    kind: Some(crate::fmt::suikoden4::KIND),
+    markers: &["/General/Potch"],
+    subtitle: tx("A PlayStation 2 save, each in a folder of its own. Potch, experience, weapon level and stats of every character, their rune levels, and the items in the bag."),
+    tiles: &[(tx("Potch"), "/General/Potch")],
+    sections: &[
+        Section { title: tx("General"), rows: &[
+            (tx("Potch"), "/General/Potch"),
+        ] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Characters"), path: "/Characters", name: &[], cols: &[(tx("Experience"), "/Experience"), (tx("Weapon level"), "/Weapon level"), (tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("Attack"), "/Attack"), (tx("Defense"), "/Defense")], only: &[], names: &[] },
+        Table { title: tx("Stats"), path: "/Stats", name: &[], cols: &[(tx("STR"), "/STR"), (tx("SKL"), "/SKL"), (tx("MAG"), "/MAG"), (tx("EVA"), "/EVA"), (tx("PDF"), "/PDF"), (tx("MDF"), "/MDF"), (tx("SPD"), "/SPD"), (tx("LUC"), "/LUC")], only: &[], names: &[] },
+        Table { title: tx("Runes"), path: "/Runes", name: &[], cols: &[(tx("Level 1"), "/Level 1"), (tx("Max level 1"), "/Max level 1"), (tx("Level 2"), "/Level 2"), (tx("Max level 2"), "/Max level 2"), (tx("Level 3"), "/Level 3"), (tx("Max level 3"), "/Max level 3"), (tx("Level 4"), "/Level 4"), (tx("Max level 4"), "/Max level 4")], only: &[], names: &[] },
+        Table { title: tx("Items"), path: "/Items", name: &[], cols: &[(tx("Quantity"), "")], only: &[], names: &[] },
+    ],
+};
+
+pub const ROGUE_GALAXY: Spec = Spec {
+    name: "Rogue Galaxy",
+    tab: "Party",
+    accent: (150, 90, 40),
+    kind: Some(crate::fmt::rogue_galaxy::KIND),
+    markers: &["/General/Zehn"],
+    subtitle: tx("A PlayStation 2 save, each in a folder of its own. Zehn, hunter points, and the level, HP, AP and stats of all eight party members."),
+    tiles: &[(tx("Zehn"), "/General/Zehn"), (tx("Hunter points"), "/General/Hunter points")],
+    sections: &[
+        Section { title: tx("General"), rows: &[
+            (tx("Zehn"), "/General/Zehn"),
+            (tx("Hunter points"), "/General/Hunter points"),
+        ] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Party"), path: "/Party", name: &[], cols: &[(tx("Level"), "/Level"), (tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("AP"), "/AP"), (tx("Max AP"), "/Max AP"), (tx("Defense"), "/Defense"), (tx("Strength"), "/Strength"), (tx("Vitality"), "/Vitality"), (tx("Aim"), "/Aim")], only: &[], names: &[] },
+    ],
+};

@@ -1602,7 +1602,7 @@ pub(super) const TOS: Spec = Spec {
     accent: (230, 170, 60),
     kind: Some(crate::fmt::tos::KIND),
     markers: &["/Party/Gald", "/Characters/Lloyd/Level"],
-    subtitle: "TOSSaveData0.dat. Gald is kept in two places and both are written. Item counts go up to 20.",
+    subtitle: "TOSSaveData0.dat, or a GameCube save. Gald is kept in two places and both are written. Item counts go up to 20.",
     tiles: &[("Gald", "/Party/Gald"), ("Grade (x100)", "/Party/Grade points (stored x100)"), ("Battles", "/Party/Battles")],
     sections: &[Section {
         title: "Party and records",
