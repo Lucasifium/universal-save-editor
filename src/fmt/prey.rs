@@ -1,15 +1,15 @@
 //! Prey (2017) `save.CSF` and `*.level` files: "CRY3SDK", then RC4 (a key of 256 zero bytes,
 //! the first 1024 keystream bytes dropped) over zlib chunks ([u32 packed][u32 unpacked][zlib])
-//! and a 64-byte XMLCPB header ("0XBP") whose bytes 4..20 are an MD5 of the chunks and the
+//! and a 64-byte XMLCPB header ("0XBP" or "1XBP") whose bytes 4..20 are an MD5 of the chunks and the
 //! header with those bytes zeroed. The editor shows the unpacked CryEngine binary XML and
 //! packs it again (32 KiB chunks) with a new MD5. Layout from Shere-Khan510's
 //! prey-save-editor (MIT).
 
 use md5::{Digest, Md5};
 use std::io::{Read, Write};
+use std::sync::Arc;
 
 const MAGIC: &[u8] = b"CRY3SDK";
-const XMLCPB: &[u8] = b"0XBP";
 const CHUNK: usize = 0x8000;
 
 fn rc4(data: &mut [u8]) {
@@ -43,15 +43,23 @@ fn digest(body: &[u8], header: &[u8]) -> [u8; 16] {
     h.finalize().into()
 }
 
-/// (unpacked data, the 64-byte header), when the signature, MD5 and every chunk check out.
-pub fn open(d: &[u8]) -> Option<(Vec<u8>, Vec<u8>)> {
+/// The file as it was, what was in it, and its header.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Packed {
+    header: Vec<u8>,
+    original: Arc<Vec<u8>>,
+    file: Arc<Vec<u8>>,
+}
+
+/// The unpacked data, when the signature, MD5 and every chunk check out.
+pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
     if !d.starts_with(MAGIC) || d.len() < MAGIC.len() + 64 {
         return None;
     }
     let mut p = d[MAGIC.len()..].to_vec();
     rc4(&mut p);
     let (body, header) = p.split_at(p.len() - 64);
-    if &header[..4] != XMLCPB || digest(body, header)[..] != header[4..20] {
+    if !super::cry_binary::marked(header) || digest(body, header)[..] != header[4..20] {
         return None;
     }
     let mut out = Vec::new();
@@ -66,10 +74,25 @@ pub fn open(d: &[u8]) -> Option<(Vec<u8>, Vec<u8>)> {
         }
         at += 8 + c;
     }
-    Some((out, header.to_vec()))
+    // The header has the sizes that `cry_binary` needs to read the data.
+    if super::cry_binary::fits(header, &out) {
+        out.extend_from_slice(header);
+    }
+    Some((Packed { header: header.to_vec(), original: Arc::new(out.clone()), file: Arc::new(d.to_vec()) }, out))
 }
 
-pub fn close(header: &[u8], data: &[u8]) -> Result<Vec<u8>, String> {
+pub fn close(p: &Packed, data: &[u8]) -> Result<Vec<u8>, String> {
+    if data == p.original.as_slice() {
+        return Ok((*p.file).clone());
+    }
+    match super::cry_binary::split(data) {
+        Some((data, header)) => pack(header, data),
+        None if super::cry_binary::split(&p.original).is_some() => Err(super::cry_binary::BROKEN.into()),
+        None => pack(&p.header, data),
+    }
+}
+
+fn pack(header: &[u8], data: &[u8]) -> Result<Vec<u8>, String> {
     let mut body = Vec::with_capacity(data.len() / 2);
     for blk in data.chunks(CHUNK) {
         let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::new(5));
@@ -119,12 +142,14 @@ mod tests {
     fn container_round_trip() {
         let data: Vec<u8> = (0..100_000u32).map(|i| (i % 97) as u8).collect();
         let mut header = vec![0u8; 64];
-        header[..4].copy_from_slice(XMLCPB);
+        header[..4].copy_from_slice(b"1XBP");
         header[20..24].copy_from_slice(&7u32.to_le_bytes());
-        let raw = close(&header, &data).unwrap();
-        let (back, h) = open(&raw).unwrap();
+        let raw = pack(&header, &data).unwrap();
+        let (packed, back) = open(&raw).unwrap();
         assert_eq!(back, data);
-        assert_eq!(&h[20..24], &7u32.to_le_bytes());
+        assert_eq!(&packed.header[20..24], &7u32.to_le_bytes());
+        assert_eq!(close(&packed, &data).unwrap(), raw);
+        assert_eq!(open(&close(&packed, b"new").unwrap()).unwrap().1, b"new");
         let mut bad = raw.clone();
         bad[40] ^= 1;
         assert!(open(&bad).is_none());

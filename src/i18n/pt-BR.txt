@@ -36625,9 +36625,6 @@ The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = Descompactado para a Busca de valores (encontre um número que você conhece e depois altere-o); compactado de novo ao salvar
 
-Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
-= Descompactado para a Busca de valores: a criptografia RC4 e os blocos zlib são removidos e recolocados, com o MD5 do save gravado de novo
-
 Unpacked from gzip and opened as JSON: coins, gems, islands, units and mounts, every value by name; packed again on save
 = Descompactado de gzip e aberto como JSON: moedas, gemas, ilhas, unidades e montarias, cada valor por nome; compactado de novo ao salvar
 
@@ -56057,6 +56054,105 @@ Wooden boards
 
 Twine cord
 = Barbante
+
+In the stash
+= No esconderijo
+
+Switched on
+= Ativada
+
+Psi points
+= Pontos psi
+
+Most psi points
+= Máximo de pontos psi
+
+Sim points
+= Pontos de simulação
+
+Contract tokens
+= Fichas de contrato
+
+Intel tokens
+= Fichas de inteligência
+
+Challenge tokens
+= Fichas de desafio
+
+Bullet heads
+= Pontas de bala
+
+Mechanical parts
+= Peças mecânicas
+
+Electronic parts
+= Peças eletrônicas
+
+save.CSF from %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames. Health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon. Close the game first.
+= save.CSF de %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames. Vida, pontos psi, oxigênio, munição, neuromods, medkits e outros itens, materiais de fabricação, e a carga e a condição de cada arma. Feche o jogo primeiro.
+
+Game screen: health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon
+= Tela do jogo: vida, pontos psi, oxigênio, munição, neuromods, medkits e outros itens, materiais de fabricação, e a carga e a condição de cada arma
+
+default_<level>.CSF from %USERPROFILE%\Saved Games\SniperGhostWarrior2\SaveGames. Health, and the ammo, grenades, explosives and medkits you carry. Close the game first.
+= default_<level>.CSF de %USERPROFILE%\Saved Games\SniperGhostWarrior2\SaveGames. Vida, e a munição, as granadas, os explosivos e os medkits que você carrega. Feche o jogo primeiro.
+
+Game screen: health, and the ammo, grenades, explosives and medkits you carry
+= Tela do jogo: vida, e a munição, as granadas, os explosivos e os medkits que você carrega
+
+default_main_GlobalData.CSF from %USERPROFILE%\Saved Games\Sniper Ghost Warrior 3\SaveGames. Money, crafting parts, skill points, skills, and the ammo and gadgets in your stash. Close the game first.
+= default_main_GlobalData.CSF de %USERPROFILE%\Saved Games\Sniper Ghost Warrior 3\SaveGames. Dinheiro, peças de fabricação, pontos de habilidade, habilidades, e a munição e os equipamentos do esconderijo. Feche o jogo primeiro.
+
+Game screen: money, crafting parts, skill points, skills, and the ammo and gadgets in your stash
+= Tela do jogo: dinheiro, peças de fabricação, pontos de habilidade, habilidades, e a munição e os equipamentos do esconderijo
+
+default_main_GlobalData.CSF from <Steam>\userdata\<id>\973580\remote\SaveGames. Money, the three kinds of tokens, and every skill. Close the game first.
+= default_main_GlobalData.CSF de <Steam>\userdata\<id>\973580\remote\SaveGames. Dinheiro, os três tipos de fichas e todas as habilidades. Feche o jogo primeiro.
+
+Game screen: money, the three kinds of tokens, and every skill
+= Tela do jogo: dinheiro, os três tipos de fichas e todas as habilidades
+
+default_main_globaldata.csf from <Steam>\userdata\<id>\1338770\remote\savegames. Money, the three kinds of tokens, and every skill. Close the game first.
+= default_main_globaldata.csf de <Steam>\userdata\<id>\1338770\remote\savegames. Dinheiro, os três tipos de fichas e todas as habilidades. Feche o jogo primeiro.
+
+default_main_<mission>.CSF from <Steam>\userdata\<id>\973580\remote\SaveGames. The ammo, grenades and gadgets you carry in this mission. Close the game first.
+= default_main_<mission>.CSF de <Steam>\userdata\<id>\973580\remote\SaveGames. A munição, as granadas e os equipamentos que você carrega nesta missão. Feche o jogo primeiro.
+
+Paper cartridges
+= Cartuchos de papel
+
+Bottles of wine
+= Garrafas de vinho
+
+Save<number>.sf_pc from <install folder>\sr5\_cloudfolder\saves\SR. Cash, experience, perks and weapon skins. Close the game first.
+= Save<number>.sf_pc de <install folder>\sr5\_cloudfolder\saves\SR. Dinheiro, experiência, vantagens e visuais de armas. Feche o jogo primeiro.
+
+Game screen: cash, experience, perks and weapon skins
+= Tela do jogo: dinheiro, experiência, vantagens e visuais de armas
+
+Radiance
+= Radiância
+
+Stored weapons
+= Armas guardadas
+
+Save<number>.sav from %LOCALAPPDATA%\LOTF2\Saved\SaveGames. Vigor, the six attributes (the level follows), items, upgrade materials, weapon levels and what is in storage. Close the game first.
+= Save<number>.sav de %LOCALAPPDATA%\LOTF2\Saved\SaveGames. Vigor, os seis atributos (o nível acompanha), itens, materiais de aprimoramento, níveis das armas e o que está guardado. Feche o jogo primeiro.
+
+Game screen: vigor, the six attributes (the level follows), items, upgrade materials, weapon levels and what is in storage
+= Tela do jogo: vigor, os seis atributos (o nível acompanha), itens, materiais de aprimoramento, níveis das armas e o que está guardado
+
+Rot
+= Rot
+
+Kena
+= Kena
+
+SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, health upgrades, abilities and hats. Close the game first.
+= SaveSlot<number>.sav de %LOCALAPPDATA%\Kena\Saved\SaveGames. Cristais, Rot, melhorias de vida, habilidades e chapéus. Feche o jogo primeiro.
+
+Game screen: crystals, Rot, health upgrades, abilities and hats
+= Tela do jogo: cristais, Rot, melhorias de vida, habilidades e chapéus
 
 Lara
 = Lara
