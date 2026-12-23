@@ -4794,6 +4794,196 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Hak etwas an und speichere; Lunais hat es ab dann. Aufgeführt ist nur, was dir noch fehlt, und ein Zauber oder Ring braucht zuerst seinen Orb. Gegenstände und Ausrüstung beginnen mit einem Stück. Schlüsselkarten und Storygegenstände fehlen hier.
 
+# src/game_ui/rain_world.rs
+
+Slugcat
+= Slugcat-Figur
+
+thp_player_profile_adf, animal_population_* (also in each slots folder)
+= thp_player_profile_adf, animal_population_* (auch in jedem slots-Ordner)
+
+# src/game_ui/cotw.rs
+
+Raises every crafting part, infected trophy and herb in the backpack to 999, the most one stack holds. UV shrooms and the stash are left alone.
+= Setzt jedes Handwerksteil, jede Infiziertentrophäe und jedes Kraut im Rucksack auf 999, mehr fasst ein Stapel nicht. UV-Pilze und das Lager bleiben unverändert.
+
+Game screen: a character's health and mana, everything they carry by name with its amount, and items to add
+= Spielbildschirm: Leben und Mana einer Figur, alles, was sie trägt, mit Namen und Menge, und Gegenstände zum Hinzufügen
+
+Game screen: cash, level, XP and the skill and perk points of the profile; every animal of a reserve with its weight, trophy score and medal, Great Ones, and hunting pressure
+= Spielbildschirm: Geld, Stufe, EP, Fertigkeits- und Vorteilspunkte des Profils; jedes Tier eines Reviers mit Gewicht, Trophäenpunkten und Medaille, Great Ones und Jagddruck
+
+Game screen: cash, the tools you own with their ammunition and upgrades, mission scores, characters and valuables
+= Spielbildschirm: Geld, deine Werkzeuge mit Munition und Verbesserungen, Missionspunkte, Figuren und Wertsachen
+
+Game screen: each slugcat's cycle, food, karma, passages, echoes and reputation, and the unlocked arenas, creatures and safari regions
+= Spielbildschirm: Zyklus, Nahrung, Karma, Passagen, Echos und Ansehen jeder Slugcat, dazu freigeschaltete Arenen, Kreaturen und Safari-Regionen
+
+# src/game_ui/necesse.rs
+
+Seeds and saplings
+= Samen und Setzlinge
+
+Void bag
+= Leerenbeutel
+
+Party supplies
+= Vorräte der Gruppe
+
+Held on the cursor
+= Am Mauszeiger
+
+The most is {0}, before what the gear adds.
+= Höchstens {0}, ohne den Bonus der Ausrüstung.
+
+Each item has its own stack size in the game, so stay near the amounts you normally see.
+= Jeder Gegenstand hat im Spiel seine eigene Stapelgröße, also bleib bei den üblichen Mengen.
+
+Set how many you want. New items go into free slots of the inventory.
+= Stelle die gewünschte Anzahl ein. Neue Gegenstände kommen in freie Plätze des Inventars.
+
+The inventory only has {0} free slots.
+= Das Inventar hat nur {0} freie Plätze.
+
+# src/game_ui/rain_world.rs
+
+Mark of communication
+= Zeichen der Kommunikation
+
+Neuron glow
+= Neuronenleuchten
+
+Citizen ID drone
+= Bürger-ID-Drohne
+
+Cycles survived
+= Überlebte Zyklen
+
+Seconds alive
+= Sekunden am Leben
+
+Passages
+= Passagen
+
+Last shelter: {0}
+= Letzter Unterschlupf: {0}
+
+Hunter only has about 20 cycles to finish the story, so a lower cycle gives more time.
+= Der Hunter hat nur etwa 20 Zyklen für die Geschichte. Ein niedrigerer Zyklus gibt mehr Zeit.
+
+A completed passage lets you travel to a shelter once. Set a used one back to Complete to travel again.
+= Mit einer abgeschlossenen Passage kannst du einmal zu einem Unterschlupf reisen. Setze eine benutzte zurück auf Abgeschlossen, um noch einmal zu reisen.
+
+Meeting an echo raises the karma cap. Set that above; this only decides whether the echo is still there.
+= Eine Begegnung mit einem Echo erhöht die Karma-Obergrenze. Die stellst du oben ein. Hier geht es nur darum, ob das Echo noch da ist.
+
+Make them friendly everywhere
+= Überall freundlich stimmen
+
+Sets the reputation with this kind of creature to 1 in every region.
+= Setzt den Ruf bei dieser Art von Kreatur in jeder Region auf 1.
+
+They already like you as much as they can.
+= Sie mögen dich schon, so sehr sie können.
+
+From -1 (they attack on sight) to 1 (friends).
+= Von -1 (greifen sofort an) bis 1 (Freunde).
+
+Finishing a campaign opens the next ones in the menu.
+= Eine abgeschlossene Kampagne schaltet die nächsten im Menü frei.
+
+Unlock everything in this list
+= Alles in dieser Liste freischalten
+
+As if you had found the token of each.
+= Als hättest du von jedem den Token gefunden.
+
+Everywhere
+= Überall
+
+Safari regions
+= Safari-Regionen
+
+Finished campaigns
+= Abgeschlossene Kampagnen
+
+In progress
+= Läuft
+
+Used
+= Benutzt
+
+Not used
+= Nicht benutzt
+
+Not met
+= Nicht getroffen
+
+# src/game_ui/cotw.rs
+
+Clear hunting pressure
+= Jagddruck löschen
+
+Kills in one place make animals leave it. This clears the marks on the whole map.
+= Viele Abschüsse an einem Ort vertreiben die Tiere. Das löscht die Spuren auf der ganzen Karte.
+
+There is no hunting pressure in this reserve.
+= In diesem Revier gibt es keinen Jagddruck.
+
+{0} animals
+= {0} Tiere
+
+Animals: {0}, diamonds: {1}, Great Ones: {2}
+= Tiere: {0}, Diamanten: {1}, Great Ones: {2}
+
+The weights and scores of this species are not known yet, so it is only counted.
+= Gewichte und Punkte dieser Art sind noch nicht bekannt, daher wird sie nur gezählt.
+
+Make them all diamonds
+= Alle zu Diamanten machen
+
+Raises the weight and trophy score of every animal of this species that can be one. Great Ones stay as they are.
+= Erhöht Gewicht und Trophäenpunkte jedes Tiers dieser Art, das einer werden kann. Great Ones bleiben, wie sie sind.
+
+Every animal that can be a diamond is one already.
+= Jedes Tier, das ein Diamant sein kann, ist schon einer.
+
+Picking a medal sets a weight and a score that earn it. Females without a trophy can't have one.
+= Die Wahl einer Medaille setzt ein passendes Gewicht und passende Punkte. Weibchen ohne Trophäe können keine haben.
+
+Only males can be Great Ones.
+= Nur Männchen können Great Ones sein.
+
+Trophy score
+= Trophäenpunkte
+
+Great One
+= Great One
+
+Spots under hunting pressure
+= Stellen mit Jagddruck
+
+Close the game first. The number in the file's name is the reserve, starting with 0 for Hirschfelden.
+= Schließ zuerst das Spiel. Die Zahl im Dateinamen ist das Revier, 0 ist Hirschfelden.
+
+animal_population_0 and the files after it in your Saves folder, one for each reserve. Every animal with its weight, trophy score and medal, and the hunting pressure on the map. Close the game first.
+= animal_population_0 und die folgenden Dateien im Ordner Saves, eine je Revier. Jedes Tier mit Gewicht, Trophäenpunkten und Medaille sowie der Jagddruck auf der Karte. Schließ zuerst das Spiel.
+
+Stretch
+= Dehnung
+
+1 means learned.
+= 1 heißt gelernt.
+
+savegame.xml from Documents\\Teardown. Cash, the tools you own with their ammunition and upgrades, mission scores, characters and the valuables you have found. Upgrades beyond what the shop sells can look odd in the game.
+= savegame.xml aus Dokumente\Teardown. Geld, deine Werkzeuge mit Munition und Verbesserungen, Missionspunkte, Figuren und gefundene Wertsachen. Verbesserungen über das Angebot im Laden hinaus können im Spiel seltsam aussehen.
+
+A character from saves\\characters, or players\\<steam id>.dat inside a world's save folder. Health, mana, everything the character carries, and items to add. Close the game first.
+= Eine Figur aus saves\characters oder players\<steam id>.dat im Speicherordner einer Welt. Leben, Mana, alles, was die Figur trägt, und Gegenstände zum Hinzufügen. Schließ zuerst das Spiel.
+
+sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. Every slugcat's campaign with its karma, passages, echoes and reputation, and what you have unlocked. Close the game first.
+= sav aus %USERPROFILE%\AppData\LocalLow\Videocult\Rain World. Die Kampagne jeder Slugcat mit Karma, Passagen, Echos und Ansehen, dazu alles Freigeschaltete. Schließ zuerst das Spiel.
+
 # src/game_ui/Dying Light
 
 Agility, Power and Survivor go up to 24–25 (Legend higher). The game may work a level out again from the experience, so raise both.
@@ -14879,9 +15069,6 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 0–100. Skills never trained sit a little below zero; the game levels them up from there.
 = 0–100. Nie trainierte Fertigkeiten liegen etwas unter null; das Spiel stuft sie von dort aus hoch.
 
-1 means learned. Everything else in the save (items, map, quests) is in the Values tab.
-= 1 bedeutet erlernt. Alles andere im Spielstand (Gegenstände, Karte, Quests) steht im Tab „Werte“.
-
 1-Up Deluxe
 = 1-Up Deluxe
 
@@ -15942,9 +16129,6 @@ Block
 Block:
 = Block:
 
-Blowtorch
-= Lötlampe
-
 Blue
 = Blau
 
@@ -15995,9 +16179,6 @@ Bomb Bag
 
 Bomb capacity upgrades (0-7)
 = Bombenkapazität-Upgrades (0-7)
-
-Bomb damage
-= Bombenschaden
 
 Bombchu
 = Bombchu
@@ -18179,12 +18360,6 @@ Gullwings
 Gun
 = Waffe
 
-Gun damage
-= Waffenschaden
-
-Gun range
-= Waffenreichweite
-
 Gungeoneers
 = Gungeoneers
 
@@ -20066,12 +20241,6 @@ Piloting
 Pineapple Beach
 = Pineapple Beach
 
-Pipe bomb
-= Rohrbombe
-
-Pipe bomb damage
-= Rohrbomben-Schaden
-
 Piton belt
 = Hakengürtel
 
@@ -20080,15 +20249,6 @@ Pixels
 
 Place
 = Ort
-
-Plank
-= Brett
-
-Plank length
-= Brettlänge
-
-Plank width
-= Brettbreite
 
 Plasma
 = Plasma
@@ -20420,9 +20580,6 @@ Raises the count of each item you already hold to 99.
 Raises the six nano-element and polymer crafting materials you already have to 1,000, the stack size the game's materials database lists. Gold, cores, bait, grenades, potions, gear and key items are left alone.
 = Erhöht die sechs Nanoelement- und Polymer-Handwerksmaterialien, die Sie bereits haben, auf 1.000, den Stapelwert laut Materialdatenbank des Spiels. Gold, Kerne, Köder, Granaten, Tränke, Ausrüstung und Schlüsselgegenstände bleiben unberührt.
 
-Range, damage and size upgrades
-= Reichweiten-, Schadens- und Größenaufwertungen
-
 Ranger
 = Ranger
 
@@ -20671,9 +20828,6 @@ Ring of Vlad
 
 Rivals beaten
 = Besiegte Rivalen
-
-Rocket
-= Rakete
 
 Rocket damage
 = Raketenschaden
@@ -21097,12 +21251,6 @@ Short blade
 
 Shotgun
 = Schrotflinte
-
-Shotgun damage
-= Schrotflintenschaden
-
-Shotgun range
-= Schrotflintenreichweite
 
 Shovel / flute
 = Schaufel / Flöte
@@ -23224,9 +23372,6 @@ file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Hea
 
 save.dloop in Saved Games\\Arkane Studios\\Deathloop\\base\\savegame\\<Steam id>\\SLOT01. The save's compressed data is unpacked and packed again with the compression library of any game on this PC (the game's own works), and the file's checksum is made again. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. Weapons, trinkets and slabs are stored as numbers and are not listed.
 = save.dloop in Saved Games\Arkane Studios\Deathloop\base\savegame\<Steam id>\SLOT01. Die komprimierten Daten des Spielstands werden entpackt und mit der Komprimierungsbibliothek eines beliebigen Spiels auf diesem PC (die des Spiels selbst funktioniert) wieder gepackt, und die Prüfsumme der Datei wird neu erstellt. Schließe zuerst das Spiel und schalte die Steam Cloud dafür aus, sonst bringt Steam womöglich den alten Spielstand zurück. Waffen, Schmuckstücke und Tafeln werden als Zahlen gespeichert und nicht aufgelistet.
-
-savegame.xml from Documents\\Teardown (inside the game's data folder). Cash, tool ammunition and tool upgrades, and each mission's score. Upgrades beyond what the shop sells can look odd in the game.
-= savegame.xml aus Documents\Teardown (im Datenordner des Spiels). Bargeld, Werkzeugmunition und Werkzeug-Upgrades sowie die Punktzahl jeder Mission. Upgrades über das hinaus, was der Shop verkauft, können im Spiel seltsam aussehen.
 
 savegame\\SLOT<n>\\checkpoint.dat: Raw Whalebone, runes and ammo. Each ammo count goes up to what the save says the player can carry. The save is unpacked and packed again, with its check value, on save.
 = savegame\SLOT<n>\checkpoint.dat: Rohes Walknochen, Runen und Munition. Jede Munitionsmenge geht bis zu dem, was der Spielstand als tragbar angibt. Der Spielstand wird beim Speichern entpackt und mit seinem Prüfwert wieder gepackt.
@@ -37912,14 +38057,8 @@ Game screen: cash and the crib stash (in cents), respect level and respect, stun
 Game screen: cash, Eridium, level and experience, specialization, skill points to spend, play time and ammunition for each character save, and every piece of gear in the backpack, the lost loot machine and the bank by its kind and level, with the level to change (equipped gear in both places the save keeps it) and the item code to copy or replace. The save is unlocked with the Steam account found in its folder and packed again when you save
 = Spielansicht: Bargeld, Eridium, Level und Erfahrung, Spezialisierung, zu verteilende Skillpunkte, Spielzeit und Munition für jeden Charakter-Spielstand. Dazu jedes Ausrüstungsteil im Rucksack, in der Verlorene-Beute-Maschine und in der Bank mit Art und Stufe; die Stufe lässt sich ändern (ausgerüstete Ausrüstung an beiden Stellen, an denen der Spielstand sie führt) und der Gegenstandscode kopieren oder ersetzen. Der Spielstand wird mit dem in seinem Ordner gefundenen Steam-Konto entsperrt und beim Speichern wieder gepackt
 
-Game screen: cash, every tool's ammunition and range, damage and size upgrades
-= Spielansicht: Bargeld sowie Munition und Reichweite jedes Werkzeugs, Schadens- und Größen-Upgrades
-
 Game screen: cash, fuel, ammunition, supplies and the day of the expedition
 = Spielansicht: Bargeld, Treibstoff, Munition, Vorräte und der Tag der Expedition
-
-Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
-= Spielansicht: Bargeld, Level, XP sowie Skill- und Perk-Punkte des Profils, aus den eigenen Typdefinitionen der ADF-Datei gelesen und direkt bearbeitet
 
 Game screen: cash
 = Spielansicht: Bargeld
@@ -38865,9 +39004,6 @@ the exported save .txt
 
 the folder the game writes SAVE0.sav to (a Deltatraveler folder under LocalLow is searched; otherwise open the file with the file browser)
 = der Ordner, in den das Spiel SAVE0.sav schreibt (es wird ein Deltatraveler-Ordner unter LocalLow gesucht; andernfalls die Datei mit dem Dateibrowser öffnen)
-
-thp_player_profile_adf (also in each slots folder)
-= thp_player_profile_adf (auch in jedem Slots-Ordner)
 
 user1.dat, user2.dat … (users.dat lists the profiles)
 = user1.dat, user2.dat … (users.dat listet die Profile)
@@ -42816,12 +42952,6 @@ Karma cap (0 to 9)
 Karma flower (0 or 1)
 = Karmablume (0 oder 1)
 
-Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's salted checksum is made again and the file keeps its size
-= Spielbildschirm: Zyklus, Nahrung, Karma, Karma-Obergrenze und Karmablume der Kampagne jeder Slugcat; die gesalzene Prüfsumme des Spielstands wird neu berechnet und die Datei behält ihre Größe
-
-sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
-= sav aus %USERPROFILE%\AppData\LocalLow\Videocult\Rain World. Zyklus, Nahrung, Karma, Karma-Obergrenze und Karmablume der Kampagne jeder Slugcat. Nur die Hauptkopie wird geändert (die Sicherungskopie in derselben Datei behält die alten Werte). Spiel vorher schließen.
-
 # Don't Starve Together screen
 Days into the season
 = Tage in der Jahreszeit
@@ -46677,13 +46807,6 @@ Dairy
 
 Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list). Has a Max crafting materials button
 = Spielansicht: Gesundheit und Nahrung des ersten Spielers und die Größe jedes Stapels in der Schnellleiste und im Rucksack mit seinen Taschen (benannt nach der Gegenstandsliste der Welt). Mit der Schaltfläche „Max. Herstellungsmaterialien“
-
-# Necesse
-players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
-= players/<Steam-ID>.dat im Speicherordner einer Welt. Gesundheit und Mana der Figur und die Menge jedes Stapels im Hauptinventar (Stapelgrenzen unterscheiden sich je Gegenstand, bleibe also im erlaubten Rahmen). Schließe zuerst das Spiel.
-
-Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place)
-= Spielansicht: Gesundheit und Mana einer Figur und die Menge jedes Stapels im Hauptinventar, aus der Spielerdatei einer Welt (Klartext, direkt geändert)
 
 # F1 Manager 2022
 Manager
@@ -63527,6 +63650,45 @@ Ice made
 Bottles (ml)
 = Flaschen (ml)
 
+A .fsav file from Documents\\Of Orcs and Men. Extra points add to the attributes a hero gets by levelling up: each point of endurance is 20 health. Close the game first.
+= Eine .fsav-Datei aus Dokumente\Of Orcs and Men. Zusatzpunkte kommen zu den Attributen hinzu, die ein Held beim Stufenaufstieg erhält: Jeder Punkt Ausdauer bringt 20 Lebenspunkte. Schließe zuerst das Spiel.
+
+Game screen: favor points, and for Arkail and Styx the experience, extra attribute points and skill points
+= Spielansicht: Gunstpunkte sowie Erfahrung, zusätzliche Attributpunkte und Fertigkeitspunkte von Arkail und Styx
+
+Favor points
+= Gunstpunkte
+
+Extra strength
+= Zusätzliche Stärke
+
+Extra endurance
+= Zusätzliche Ausdauer
+
+Extra agility
+= Zusätzliche Beweglichkeit
+
+Extra mind
+= Zusätzlicher Geist
+
+A gameNN.gam file, from the SAVEGAME folder of the game or Documents\\Anno 1602 History Edition. Also for 1602 A.D. Stocks are in tons. A city's warehouses take nothing more in while a stock is above what they hold. Close the game first.
+= Eine Datei gameNN.gam aus dem Ordner SAVEGAME des Spiels oder aus Dokumente\Anno 1602 History Edition. Auch für 1602 A.D. Die Bestände sind in Tonnen. Liegt ein Bestand über dem Fassungsvermögen der Stadt, nimmt ihr Kontor nichts mehr davon an. Schließe zuerst das Spiel.
+
+Game screen: money, the goods in every city's warehouse, and the rivals' money and treaties
+= Spielansicht: Geld, die Waren im Kontor jeder Stadt sowie Geld und Verträge der Gegner
+
+Wool
+= Wolle
+
+Sugar cane
+= Zuckerrohr
+
+Cattle
+= Vieh
+
+Tobacco products
+= Tabakwaren
+
 Spices
 = Gewürze
 
@@ -63665,9 +63827,6 @@ Rack
 
 Immune
 = Immun
-
-Fists
-= Fäuste
 
 Thrown
 = Wurfwaffen
@@ -64082,6 +64241,39 @@ This save fits more than one game:
 These games keep their saves the same way. Pick the one you play.
 = Diese Spiele speichern auf die gleiche Weise. Wähle das, das du spielst.
 
+Cocoa
+= Kakao
+
+Peace with you
+= Frieden mit dir
+
+Trade with you
+= Handel mit dir
+
+Inhabitants
+= Einwohner
+
+Raw materials and weapons
+= Rohstoffe und Waffen
+
+MainData.dat, from Steam\\userdata\\<account>\\200170\\remote. The credits left for the shop are the ones earned less the ones spent. Close the game first, and turn off Steam Cloud for it before you copy an edited save back.
+= MainData.dat aus Steam\userdata\<account>\200170\remote. Für den Shop bleiben die verdienten Credits abzüglich der ausgegebenen. Schließe zuerst das Spiel und schalte die Steam Cloud dafür aus, bevor du einen bearbeiteten Spielstand zurückkopierst.
+
+Game screen: credits earned and spent, and the record of every worm
+= Spielansicht: verdiente und ausgegebene Credits sowie die Bilanz jedes Wurms
+
+Credits earned
+= Verdiente Credits
+
+Enemies drowned
+= Ertränkte Gegner
+
+Most damage in a turn
+= Meister Schaden in einem Zug
+
+Crates collected
+= Gesammelte Kisten
+
 # DuckTales: Remastered
 
 save0.sav from %APPDATA%\\Wayforward Technologies\\DuckTales, one file per slot. Money. Close the game first.
@@ -64252,3 +64444,114 @@ Sanity upgrades
 
 Dark Shrine weapons
 = Waffen im Dunklen Schrein
+
+*.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons. Close the game first.
+= *.savegame aus %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Geld, Gesundheit, Rüstung, Herstellungsmaterial sowie die Munition in deiner Tasche und in deinen Waffen. Schließe zuerst das Spiel.
+
+Game screen: cash, health, armor, crafting materials, and the ammo in your bag and in your weapons
+= Spielansicht: Geld, Gesundheit, Rüstung, Herstellungsmaterial sowie die Munition in deiner Tasche und in deinen Waffen
+
+PopSaveGame*.AlkSave from Documents\My Games\Prince Of Persia The Lost Crown\Saves. Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades. Close the game first.
+= PopSaveGame*.AlkSave aus Documents\My Games\Prince Of Persia The Lost Crown\Saves. Zeitkristalle, Xerxes-Münzen, Pfeile, Heiltränke, Amulettplätze und Verbesserungen. Schließe zuerst das Spiel.
+
+Game screen: Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades
+= Spielansicht: Zeitkristalle, Xerxes-Münzen, Pfeile, Heiltränke, Amulettplätze und Verbesserungen
+
+AutoSave.sav from Documents\We Happy Few\SaveGames\<slot>. The amount and condition of everything you carry or keep in the stash, and the skills you have learned. Close the game first.
+= AutoSave.sav aus Documents\We Happy Few\SaveGames\<slot>. Menge und Zustand von allem, was du bei dir trägst oder im Lager hast, und die gelernten Fähigkeiten. Schließe zuerst das Spiel.
+
+Game screen: the amount and condition of everything you carry or keep in the stash, and the skills you have learned
+= Spielansicht: Menge und Zustand von allem, was du bei dir trägst oder im Lager hast, und die gelernten Fähigkeiten
+
+Rounds loaded, primary weapon
+= Geladene Schuss, Hauptwaffe
+
+Condition, primary weapon
+= Zustand, Hauptwaffe
+
+Rounds loaded, sidearm
+= Geladene Schuss, Zweitwaffe
+
+Condition, sidearm
+= Zustand, Zweitwaffe
+
+Sargon
+= Sargon
+
+Time Crystals
+= Zeitkristalle
+
+Xerxes Coins
+= Xerxes-Münzen
+
+Azure Damascus Ingots
+= Azurblaue Damaszener Barren
+
+Soma Tree Petals
+= Blütenblätter des Soma-Baums
+
+Sword upgrades
+= Schwertverbesserungen
+
+Bow upgrades
+= Bogenverbesserungen
+
+Quiver upgrades
+= Köcherverbesserungen
+
+Healing potion upgrades
+= Verbesserungen der Heiltränke
+
+Healing effect upgrades
+= Verbesserungen der Heilwirkung
+
+Amulet slots
+= Amulettplätze
+
+Holster
+= Holster
+
+Pneumatic Stash
+= Rohrpostlager
+
+*MuseDashSaves.sav from %LOCALAPPDATA%\Steam\MuseDash. Experience and the pieces won for every character and elfin. Close the game first.
+= *MuseDashSaves.sav aus %LOCALAPPDATA%\Steam\MuseDash. Erfahrung und die gewonnenen Teile für jeden Charakter und Elfin. Schließe zuerst das Spiel.
+
+Game screen: experience and the pieces won for every character and elfin
+= Spielansicht: Erfahrung und die gewonnenen Teile für jeden Charakter und Elfin
+
+Elfins
+= Elfins
+
+saveFile*.uberstate from %LOCALAPPDATA%\Ori and the Will of The Wisps. Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards. Close the game first.
+= saveFile*.uberstate aus %LOCALAPPDATA%\Ori and the Will of The Wisps. Geisterlicht, Gorlek-Erz, Schlüsselsteine, Gesundheit, Energie, Schwierigkeitsgrad, Fähigkeiten und Geistersplitter. Schließe zuerst das Spiel.
+
+Game screen: Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards
+= Spielansicht: Geisterlicht, Gorlek-Erz, Schlüsselsteine, Gesundheit, Energie, Schwierigkeitsgrad, Fähigkeiten und Geistersplitter
+
+Spirit Light
+= Geisterlicht
+
+Gorlek Ore
+= Gorlek-Erz
+
+Shard slots
+= Splitterplätze
+
+DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.
+= DATA aus %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Lebenskraft, Stärke, Tempo und Wurfschaden jedes Kriegers. Schließe zuerst das Spiel.
+
+Game screen: vigour, strength, speed and throwing damage of every warrior
+= Spielansicht: Lebenskraft, Stärke, Tempo und Wurfschaden jedes Kriegers
+
+Warriors
+= Krieger
+
+Vigour
+= Lebenskraft
+
+Throw damage
+= Wurfschaden
+
+%LOCALAPPDATA%\Ori and the Will of The Wisps
+= %LOCALAPPDATA%\Ori and the Will of The Wisps

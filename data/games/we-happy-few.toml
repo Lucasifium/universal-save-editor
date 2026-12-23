@@ -1,0 +1,37 @@
+name = "We Happy Few"
+tab = "Bag"
+accent = [200, 90, 140]
+kind = "We Happy Few save"
+markers = []
+subtitle = '''AutoSave.sav from Documents\We Happy Few\SaveGames\<slot>. The amount and condition of everything you carry or keep in the stash, and the skills you have learned. Close the game first.'''
+tiles = []
+
+[[tables]]
+title = "Bag"
+path = "/Bag"
+name = ["/Item"]
+cols = [["Amount", "/Amount"], ["Condition", "/Condition"]]
+
+[[tables]]
+title = "Holster"
+path = "/Holster"
+name = ["/Item"]
+cols = [["Amount", "/Amount"], ["Condition", "/Condition"]]
+
+[[tables]]
+title = "Clothes"
+path = "/Clothes"
+name = ["/Item"]
+cols = [["Amount", "/Amount"], ["Condition", "/Condition"]]
+
+[[tables]]
+title = "Pneumatic Stash"
+path = "/Pneumatic Stash"
+name = ["/Item"]
+cols = [["Amount", "/Amount"], ["Condition", "/Condition"]]
+
+[[tables]]
+title = "Skills"
+path = "/Skills"
+name = ["/Skill"]
+cols = [["Learned", "/Learned"]]

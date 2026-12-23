@@ -27,8 +27,8 @@ pub fn dying_light(ui: &mut Ui, cx: &mut GameCtx) {
     });
 }
 
-/// One list of a Dying Light save: each item's count, and the condition of weapons that wear out.
-fn dying_light_items(ui: &mut Ui, cx: &mut GameCtx, title: &'static str) {
+/// One list of a Dying Light or Dying Light 2 save: each item's count, and the condition of weapons that wear out.
+pub(super) fn dying_light_items(ui: &mut Ui, cx: &mut GameCtx, title: &'static str) {
     let base = format!("/{title}");
     let mut names = keys(cx, &base);
     if names.is_empty() {
@@ -36,6 +36,9 @@ fn dying_light_items(ui: &mut Ui, cx: &mut GameCtx, title: &'static str) {
     }
     names.sort_by(|a, b| crate::game_ui::simple::natural_cmp(a, b));
     panel(ui, title, |ui| {
+        if title == "Crafting parts" {
+            crafting::button(Game::DyingLight2, ui, cx);
+        }
         let q = crate::game_ui::simple::filter(ui, &base, names.len());
         names.retain(|n| q.is_empty() || n.to_lowercase().contains(&q));
         egui::ScrollArea::vertical().show_list(ui, ("dying_light", title), 420.0, |ui| {
@@ -50,7 +53,7 @@ fn dying_light_items(ui: &mut Ui, cx: &mut GameCtx, title: &'static str) {
                     for (part, tip) in [("Condition", tr("Condition")), ("Rounds loaded", tr("Rounds loaded")), ("Count", "")] {
                         let p = join(&p, part);
                         if cx.get(&p).is_some() {
-                            cx.row_fixed_as_is(ui, &names[i], &p, 200.0, 80.0);
+                            cx.row_fixed_as_is(ui, &names[i], &p, if part == "Count" { 200.0 } else { 260.0 }, 80.0);
                             ui.weak(tip); // i18n-ok: translated in the list above
                             break;
                         }

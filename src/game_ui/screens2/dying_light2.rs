@@ -31,6 +31,9 @@ pub fn dying_light2(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Traversal and Combat are the two skill trees; their points fill the bar to the next level. Inhibitors raise health and stamina."));
         });
     }
+    for list in ["Weapons", "Crafting parts", "Items", "Stash weapons", "Stash"] {
+        super::dying_light::dying_light_items(ui, cx, list);
+    }
     let skills: Vec<(String, String)> = match cx.get("/SkillInstance") {
         Some(Value::Object(m)) => m.keys().map(|k| (words(k), format!("{}/SkillLevel", join("/SkillInstance", k)))).collect(),
         _ => vec![],
@@ -40,7 +43,7 @@ pub fn dying_light2(ui: &mut Ui, cx: &mut GameCtx) {
             let q = filter_box(ui, "dl2_sk", tr("e.g. dash"));
             let rows: Vec<(String, String)> = skills.into_iter().filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q)).collect();
             egui::ScrollArea::vertical().show_list(ui, "dl2_sk_s", 320.0, |ui| value_rows(ui, cx, "dl2_skills", &rows));
-            ui.weak(tr("1 means learned. Everything else in the save (items, map, quests) is in the Values tab."));
+            ui.weak(tr("1 means learned."));
         });
     }
 }
