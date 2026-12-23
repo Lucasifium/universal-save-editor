@@ -1,5 +1,128 @@
 # src/app.rs
 
+4S market data
+= Рыночные данные 4S
+
+4S market data API
+= API рыночных данных 4S
+
+A tick reveals everything an entry has to say. Two numbers after a name show how much of it is known.
+= Галочка открывает всё содержимое записи. Два числа после названия показывают, сколько из неё уже известно.
+
+Buy every upgrade
+= Купить все улучшения
+
+CPU cores
+= Ядра процессора
+
+Conduct points
+= Очки поведения
+
+Cores collected
+= Собрано ядер
+
+Creature cores
+= Ядра существ
+
+Fill the whole ship log
+= Заполнить весь судовой журнал
+
+Gives every hero the experience of level 10 and every rank of its skills.
+= Даёт каждому герою опыт 10-го уровня и все ранги его навыков.
+
+Handcuffs
+= Наручники
+
+Hero skills
+= Навыки героев
+
+Heroic challenge
+= Героическое испытание
+
+Home computer
+= Домашний компьютер
+
+Iron challenge
+= Железное испытание
+
+Learn every signal
+= Изучить все сигналы
+
+Marks every entry of the ship log as found and read.
+= Отмечает все записи судового журнала как найденные и прочитанные.
+
+Master every hero
+= Прокачать всех героев
+
+RAM (GB)
+= ОЗУ (ГБ)
+
+Ranks are bought with the points a hero earns by leveling up, so raise the experience as well.
+= Ранги покупаются за очки, которые герой получает с новыми уровнями, поэтому поднимите и опыт.
+
+Rounds in the gun
+= Патроны в пистолете
+
+Shift and equipment
+= Смена и снаряжение
+
+Ship log
+= Судовой журнал
+
+Signals
+= Сигналы
+
+Spare magazines
+= Запасные магазины
+
+Stock market
+= Фондовый рынок
+
+Stock market account
+= Биржевой счёт
+
+TIX API access
+= Доступ к TIX API
+
+Taser cartridges
+= Картриджи для тазера
+
+The signalscope then knows every signal and frequency listed here.
+= После этого сигналоскоп знает все перечисленные здесь сигналы и частоты.
+
+Ticks every upgrade below, also those your stars would not pay for yet.
+= Отмечает все улучшения ниже, даже те, на которые пока не хватает звёзд.
+
+Weapons and gadgets
+= Оружие и устройства
+
+Game screen: gems, the difficulty, upgrades, the consumables, the stars on each level, and each hero's experience and skills
+= Экран игры: самоцветы, сложность, улучшения, расходники, звёзды каждого уровня, опыт и навыки каждого героя
+
+Game screen: gems, the difficulty, upgrades, the stars on each level and each hero's experience
+= Экран игры: самоцветы, сложность, улучшения, звёзды каждого уровня и опыт каждого героя
+
+Game screen: gems, the difficulty, upgrades, the stars on each level, and each hero's experience and skills
+= Экран игры: самоцветы, сложность, улучшения, звёзды каждого уровня, опыт и навыки каждого героя
+
+Game screen: gems, upgrades, the stars on each level, and each hero's level and skills
+= Экран игры: самоцветы, улучшения, звёзды каждого уровня, уровень и навыки каждого героя
+
+Game screen: gold, level, experience, attributes, the points to spend and the level of each skill, from a character file
+= Экран игры: золото, уровень, опыт, атрибуты, свободные очки и уровень каждого навыка из файла персонажа
+
+Game screen: money, skills and experience, BitNode, karma, HP, the home computer, the stock market and the factions. Open an exported save (bitburnerSave_*.json)
+= Экран игры: деньги, навыки и опыт, BitNode, карма, HP, домашний компьютер, фондовый рынок и фракции. Откройте экспортированное сохранение (bitburnerSave_*.json)
+
+Game screen: play time, the week, shifts, conduct points, equipment, and each district's experience and duty stars
+= Экран игры: время игры, неделя, смены, очки поведения, снаряжение, опыт и звёзды службы каждого района
+
+Game screen: souls, coins, keys, health potions, creature cores, weapons and gadgets, the horsemen's powers, and the wrath and health shards of Strife and War
+= Экран игры: души, монеты, ключи, зелья здоровья, ядра существ, оружие и устройства, силы всадников, а также осколки гнева и здоровья Раздора и Войны
+
+Game screen: the ship log, the signals of the signalscope, the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp
+= Экран игры: судовой журнал, сигналы сигналоскопа, счётчики петель, съеденный зефир, коды запуска и варп к Оку Вселенной
+
 large — may take a while to open
 = большой — открытие может занять время
 
@@ -34238,10 +34361,6 @@ Slot 3: characters
 Slot 3: key items
 = Слот 3: ключевые предметы
 
-# src/game_ui/simple/hardpc_specs.rs (Outer Wilds, Hotline Miami)
-data.owsave in LocalLow\\Mobius Digital\\Outer Wilds\\SteamSaves\\<account> (plain JSON). The loop counters, marshmallows eaten, whether Hornfels has given you the launch codes, and the Eye of the Universe warp. Ship log entries and signals are in the Tree.
-= data.owsave в LocalLow\Mobius Digital\Outer Wilds\SteamSaves\<account> (обычный JSON). Счётчики циклов, съеденные зефирки, передал ли вам Хорнфельс коды запуска и прыжок к Оку Вселенной. Записи судового журнала и сигналы находятся в дереве.
-
 Loops
 = Циклы
 
@@ -35956,15 +36075,6 @@ Game screen: funds, months and days passed, difficulty, scientists and engineers
 Game screen: gald, grade points, the records, all nine characters (level, experience, HP, TP and the stats) and every item. Gald is written in both places the game keeps it
 = Экран игры: gald, очки оценки, рекорды, все девять персонажей (уровень, опыт, HP, TP и характеристики) и каждый предмет. Gald записывается в оба места, где его хранит игра
 
-Game screen: gems and the stars on each campaign level. Property-list XML
-= Экран игры: самоцветы и звёзды на каждом уровне кампании. XML списка свойств
-
-Game screen: gems, the difficulty, the upgrade ranks and each hero's experience. Plain Lua text
-= Экран игры: самоцветы, сложность, ранги улучшений и опыт каждого героя. Обычный текст Lua
-
-Game screen: gems, the difficulty, the upgrade ranks, the consumables and each hero's experience. Plain Lua text
-= Экран игры: самоцветы, сложность, ранги улучшений, расходники и опыт каждого героя. Обычный текст Lua
-
 Game screen: gil, Ability Points, consumables and materials, and Max crafting materials (99, 999 or 9999 per material); level and max HP shown. The save inside each slot picture is unpacked with a dictionary read from your own installed copy of the game and packed again with its CRC-32 rewritten; the autosave's ten saves are picked with Tools › Open another file in this archive
 = Экран игры: gil, Ability Points, расходники и материалы, а также «Максимум материалов для крафта» (99, 999 или 9999 на материал); уровень и максимум HP показываются. Сохранение внутри картинки каждого слота распаковывается со словарём, прочитанным из вашей установленной копии игры, и снова упаковывается с переписанным CRC-32; десять сохранений автосохранения выбираются через Инструменты › Открыть другой файл в этом архиве
 
@@ -36003,9 +36113,6 @@ Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secre
 
 Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seven gems, the abilities and keys, and the shop counters. The save's base64 lines are opened as one list of 1,000 values and written back the same way
 = Экран игры: золото, уровень, опыт, HP, MP, улучшения ножа и часов, семь самоцветов, способности и ключи, а также счётчики магазина. Строки base64 сохранения открываются как один список из 1000 значений и записываются обратно так же
-
-Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file
-= Экран игры: золото, уровень, опыт, четыре атрибута и очки атрибутов и пассивных навыков для распределения, сложность и лига из файла персонажа
 
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save
 = Экран игры: золото, популярность, карма, опыт и весь инвентарь (ингредиенты, сваренные зелья). Файл .pcsave декодируется в JSON и снова кодируется при сохранении
@@ -36181,9 +36288,6 @@ Game screen: money, smoke bombs, poison, rope darts, arrows, bullets and snares.
 Game screen: money, stone, wood, skill points and the current mission
 = Экран игры: деньги, камень, дерево, очки навыков и текущая миссия
 
-Game screen: money, the three groups of skills and experience, BitNode, karma and HP. Open an exported save (bitburnerSave_*.json); the nested JSON inside it is handled
-= Экран игры: деньги, три группы навыков и опыт, BitNode, карма и HP. Откройте экспортированное сохранение (bitburnerSave_*.json); вложенный JSON внутри него обрабатывается
-
 Game screen: money; decrypted, with its checksum kept right, and every other value in the Tree
 = Экран игры: деньги; расшифровывается, с сохранением правильной контрольной суммы, а все остальные значения — в Дереве
 
@@ -36229,9 +36333,6 @@ Game screen: permanent upgrade ranks, kills, wins and XP carried over. Plain XML
 Game screen: pg (money), the difficulty, each party member's level, experience, HP and MP, special ability points and the character stat raises, and how many of each item is in the bag; the SAVE header and zlib packing are handled
 = Экран игры: pg (деньги), сложность, уровень, опыт, HP и MP каждого члена отряда, очки особых способностей и прибавки к характеристикам персонажей, а также количество каждого предмета в сумке; заголовок SAVE и упаковка zlib обрабатываются
 
-Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS
-= Экран игры: время игры, смены, столкновения, а также опыт и звёзды службы каждого района. Обычный Unreal GVAS
-
 Game screen: points (P) and every weapon variant and arm you own (generalprogress.bepis); level ranks and secrets in the level files
 = Экран игры: очки (P) и все варианты оружия и руки, которые у вас есть (generalprogress.bepis); ранги уровней и секреты — в файлах уровней
 
@@ -36270,9 +36371,6 @@ Game screen: skill points (unspent and total), stims, health and Force upgrades,
 
 Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids
 = Экран игры: очки навыков, опыт, уровень и количество предметов в инвентаре каждого персонажа, хранилище ресурсов для крафта и хранилище убежища. Названия предметов берутся из их игровых идентификаторов
-
-Game screen: souls, coins, keys, health potions, the horsemen's powers, and the wrath and health shards of Strife and War
-= Экран игры: души, монеты, ключи, зелья здоровья, силы всадников, а также осколки гнева и здоровья Раздора и Войны
 
 Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you
 = Экран игры: наличные, офшорный счёт, уровень, ранг и очки дурной славы, очки навыков, неизрасходованные очки перков и монеты Континенталя. XOR-шифрование сохранения, контрольные суммы блоков и итоговый хеш обрабатываются за вас
@@ -36330,9 +36428,6 @@ Game screen: the gold and the materials you own in each of the nine campaign slo
 
 Game screen: the level you have reached, every gem, both keys and the volumes; the gem and key counts, the completion rate and the checksum are written again
 = Экран игры: достигнутый уровень, все самоцветы, оба ключа и тома; количество самоцветов и ключей, процент прохождения и контрольная сумма записываются заново
-
-Game screen: the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp (plain JSON; ship log and signals in the Tree)
-= Экран игры: счётчики петель, съеденный зефир, коды запуска и варп к Оку Вселенной (обычный JSON; журнал корабля и сигналы — в Дереве)
 
 Game screen: the options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity; the checksums are written again
 = Экран игры: параметры и открытые концовки, а также для каждого слота сохранения в файле сложность, здоровье, количество сохранений и продолжений, статистика стрельбы и весь инвентарь с предметами и количеством; контрольные суммы записываются заново

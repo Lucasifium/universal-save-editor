@@ -329,6 +329,8 @@ pub mod pbz;
 pub mod veilguard;
 pub mod tunic;
 pub mod tunic_names;
+pub mod outer_wilds_names;
+pub mod kingdom_rush_names;
 pub mod xenonauts;
 pub mod khcom;
 pub mod fe7;

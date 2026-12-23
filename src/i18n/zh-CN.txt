@@ -1,5 +1,128 @@
 # src/app.rs
 
+4S market data
+= 4S 市场数据
+
+4S market data API
+= 4S 市场数据 API
+
+A tick reveals everything an entry has to say. Two numbers after a name show how much of it is known.
+= 勾选后会揭示该条目的全部内容。名称后的两个数字表示已知多少。
+
+Buy every upgrade
+= 购买全部升级
+
+CPU cores
+= CPU 核心数
+
+Conduct points
+= 行为分数
+
+Cores collected
+= 已收集核心
+
+Creature cores
+= 生物核心
+
+Fill the whole ship log
+= 填满整个飞船日志
+
+Gives every hero the experience of level 10 and every rank of its skills.
+= 给每位英雄 10 级所需的经验和全部技能等级。
+
+Handcuffs
+= 手铐
+
+Hero skills
+= 英雄技能
+
+Heroic challenge
+= 英雄挑战
+
+Home computer
+= 家用电脑
+
+Iron challenge
+= 钢铁挑战
+
+Learn every signal
+= 学会全部信号
+
+Marks every entry of the ship log as found and read.
+= 将飞船日志的所有条目标记为已发现且已读。
+
+Master every hero
+= 精通所有英雄
+
+RAM (GB)
+= 内存 (GB)
+
+Ranks are bought with the points a hero earns by leveling up, so raise the experience as well.
+= 等级要用英雄升级获得的点数购买，所以经验也要一并提高。
+
+Rounds in the gun
+= 枪内子弹
+
+Shift and equipment
+= 班次与装备
+
+Ship log
+= 飞船日志
+
+Signals
+= 信号
+
+Spare magazines
+= 备用弹匣
+
+Stock market
+= 股票市场
+
+Stock market account
+= 股票账户
+
+TIX API access
+= TIX API 使用权
+
+Taser cartridges
+= 泰瑟枪弹匣
+
+The signalscope then knows every signal and frequency listed here.
+= 信号镜将识别此处列出的所有信号和频率。
+
+Ticks every upgrade below, also those your stars would not pay for yet.
+= 勾选下方全部升级，包括星星还不够购买的升级。
+
+Weapons and gadgets
+= 武器与装置
+
+Game screen: gems, the difficulty, upgrades, the consumables, the stars on each level, and each hero's experience and skills
+= 游戏界面：宝石、难度、升级、消耗品、每关的星星，以及每位英雄的经验和技能
+
+Game screen: gems, the difficulty, upgrades, the stars on each level and each hero's experience
+= 游戏界面：宝石、难度、升级、每关的星星和每位英雄的经验
+
+Game screen: gems, the difficulty, upgrades, the stars on each level, and each hero's experience and skills
+= 游戏界面：宝石、难度、升级、每关的星星，以及每位英雄的经验和技能
+
+Game screen: gems, upgrades, the stars on each level, and each hero's level and skills
+= 游戏界面：宝石、升级、每关的星星，以及每位英雄的等级和技能
+
+Game screen: gold, level, experience, attributes, the points to spend and the level of each skill, from a character file
+= 游戏界面：来自角色文件的金币、等级、经验、属性、可用点数和每个技能的等级
+
+Game screen: money, skills and experience, BitNode, karma, HP, the home computer, the stock market and the factions. Open an exported save (bitburnerSave_*.json)
+= 游戏界面：金钱、技能与经验、BitNode、业力、HP、家用电脑、股票市场和派系。请打开导出的存档 (bitburnerSave_*.json)
+
+Game screen: play time, the week, shifts, conduct points, equipment, and each district's experience and duty stars
+= 游戏界面：游戏时间、周数、班次、行为分数、装备，以及每个辖区的经验和执勤星级
+
+Game screen: souls, coins, keys, health potions, creature cores, weapons and gadgets, the horsemen's powers, and the wrath and health shards of Strife and War
+= 游戏界面：灵魂、硬币、钥匙、生命药水、生物核心、武器与装置、骑士的能力，以及 Strife 和 War 的怒气与生命碎片
+
+Game screen: the ship log, the signals of the signalscope, the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp
+= 游戏界面：飞船日志、信号镜的信号、循环计数、吃掉的棉花糖、发射代码以及前往 Eye of the Universe 的跃迁
+
 large — may take a while to open
 = 较大 — 打开可能需要一些时间
 
@@ -34244,10 +34367,6 @@ Slot 3: characters
 Slot 3: key items
 = 存档位 3：关键道具
 
-# src/game_ui/simple/hardpc_specs.rs (Outer Wilds, Hotline Miami)
-data.owsave in LocalLow\\Mobius Digital\\Outer Wilds\\SteamSaves\\<account> (plain JSON). The loop counters, marshmallows eaten, whether Hornfels has given you the launch codes, and the Eye of the Universe warp. Ship log entries and signals are in the Tree.
-= LocalLow\Mobius Digital\Outer Wilds\SteamSaves\<账户> 中的 data.owsave（纯 JSON）。循环计数、吃掉的棉花糖、Hornfels 是否已给你发射代码，以及前往宇宙之眼的跃迁。飞船日志条目和信号在树视图中。
-
 Loops
 = 循环
 
@@ -35962,15 +36081,6 @@ Game screen: funds, months and days passed, difficulty, scientists and engineers
 Game screen: gald, grade points, the records, all nine characters (level, experience, HP, TP and the stats) and every item. Gald is written in both places the game keeps it
 = 游戏界面：gald、grade points、记录、全部九位角色（等级、经验、HP、TP 和属性）以及每件物品。Gald 会写入游戏保存它的两处位置
 
-Game screen: gems and the stars on each campaign level. Property-list XML
-= 游戏界面：宝石以及每个战役关卡上的星星。属性列表 XML
-
-Game screen: gems, the difficulty, the upgrade ranks and each hero's experience. Plain Lua text
-= 游戏界面：宝石、难度、升级等级和每位英雄的经验。纯 Lua 文本
-
-Game screen: gems, the difficulty, the upgrade ranks, the consumables and each hero's experience. Plain Lua text
-= 游戏界面：宝石、难度、升级等级、消耗品和每位英雄的经验。纯 Lua 文本
-
 Game screen: gil, Ability Points, consumables and materials, and Max crafting materials (99, 999 or 9999 per material); level and max HP shown. The save inside each slot picture is unpacked with a dictionary read from your own installed copy of the game and packed again with its CRC-32 rewritten; the autosave's ten saves are picked with Tools › Open another file in this archive
 = 游戏界面：gil、Ability Points、消耗品和材料，以及“制作材料拉满”（每种材料 99、999 或 9999）；会显示等级和最大 HP。每个存档位图片中的存档会使用从你自己安装的游戏副本中读取的字典解包，并在重新写入 CRC-32 后重新打包；自动存档的十个存档可通过 工具 › 打开此压缩包中的其他文件 选取
 
@@ -36009,9 +36119,6 @@ Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secre
 
 Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seven gems, the abilities and keys, and the shop counters. The save's base64 lines are opened as one list of 1,000 values and written back the same way
 = 游戏界面：金币、等级、经验、HP、MP、飞刀和时钟升级、七颗宝石、能力和钥匙，以及商店计数器。存档中的 base64 行会作为一个包含 1,000 个数值的列表打开，并以相同方式写回
-
-Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file
-= 游戏界面：来自角色文件的金币、等级、经验、四项属性、可用的属性点和被动技能点、难度和联赛
 
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save
 = 游戏界面：金币、人气、业力、经验和整个物品栏（原料、已制作的药水）。.pcsave 会被解码为 JSON，并在保存时重新编码
@@ -36187,9 +36294,6 @@ Game screen: money, smoke bombs, poison, rope darts, arrows, bullets and snares.
 Game screen: money, stone, wood, skill points and the current mission
 = 游戏界面：金钱、石头、木材、技能点和当前任务
 
-Game screen: money, the three groups of skills and experience, BitNode, karma and HP. Open an exported save (bitburnerSave_*.json); the nested JSON inside it is handled
-= 游戏界面：金钱、三组技能和经验、BitNode、业力和 HP。请打开导出的存档（bitburnerSave_*.json）；其中嵌套的 JSON 会被处理
-
 Game screen: money; decrypted, with its checksum kept right, and every other value in the Tree
 = 游戏界面：金钱；会解密，并保持校验和正确，其他所有数值都在树状视图中
 
@@ -36235,9 +36339,6 @@ Game screen: permanent upgrade ranks, kills, wins and XP carried over. Plain XML
 Game screen: pg (money), the difficulty, each party member's level, experience, HP and MP, special ability points and the character stat raises, and how many of each item is in the bag; the SAVE header and zlib packing are handled
 = 游戏界面：pg（金钱）、难度、每位队伍成员的等级、经验、HP 和 MP、特殊能力点和角色属性提升，以及背包中每种物品的数量；SAVE 头部和 zlib 压缩会被处理
 
-Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS
-= 游戏界面：游戏时间、班次、遭遇次数以及每个辖区的经验和值勤星级。纯 Unreal GVAS
-
 Game screen: points (P) and every weapon variant and arm you own (generalprogress.bepis); level ranks and secrets in the level files
 = 游戏界面：点数（P）以及你拥有的每种武器变体和手臂（generalprogress.bepis）；关卡文件中的关卡评级和秘密
 
@@ -36276,9 +36377,6 @@ Game screen: skill points (unspent and total), stims, health and Force upgrades,
 
 Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids
 = 游戏界面：每位角色的技能点、经验、等级和物品栏数量、制作资源库存和安全屋储物。物品名称取自其游戏内 ID
-
-Game screen: souls, coins, keys, health potions, the horsemen's powers, and the wrath and health shards of Strife and War
-= 游戏界面：souls、硬币、钥匙、生命药水、骑士们的能力，以及 Strife 和 War 的 wrath 和生命碎片
 
 Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you
 = 游戏界面：可用现金、离岸账户、等级、infamy 等级和点数、技能点、未使用的天赋点和 Continental coins。存档的 XOR 加密、区块校验和以及最终哈希都会为你处理
@@ -36336,9 +36434,6 @@ Game screen: the gold and the materials you own in each of the nine campaign slo
 
 Game screen: the level you have reached, every gem, both keys and the volumes; the gem and key counts, the completion rate and the checksum are written again
 = 游戏界面：你已到达的关卡、每颗宝石、两把钥匙和音量；宝石和钥匙数量、完成率和校验和会重新写入
-
-Game screen: the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp (plain JSON; ship log and signals in the Tree)
-= 游戏界面：循环计数器、已吃的棉花糖、发射密码和 Eye of the Universe 传送（纯 JSON；飞船日志和信号在树状视图中）
 
 Game screen: the options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity; the checksums are written again
 = 游戏界面：选项和已解锁的结局，以及文件中每个存档位的难度、生命值、存档和续关次数、射击统计数据和整个物品栏的物品及数量；校验和会重新写入

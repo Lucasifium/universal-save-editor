@@ -1,5 +1,128 @@
 # src/app.rs
 
+4S market data
+= Dados de mercado 4S
+
+4S market data API
+= API de dados de mercado 4S
+
+A tick reveals everything an entry has to say. Two numbers after a name show how much of it is known.
+= Uma marca revela tudo o que a entrada diz. Os dois números depois de um nome mostram quanto dela já se sabe.
+
+Buy every upgrade
+= Comprar todas as melhorias
+
+CPU cores
+= Núcleos de CPU
+
+Conduct points
+= Pontos de conduta
+
+Cores collected
+= Núcleos coletados
+
+Creature cores
+= Núcleos de criaturas
+
+Fill the whole ship log
+= Preencher todo o registro da nave
+
+Gives every hero the experience of level 10 and every rank of its skills.
+= Dá a cada herói a experiência do nível 10 e todos os níveis de suas habilidades.
+
+Handcuffs
+= Algemas
+
+Hero skills
+= Habilidades dos heróis
+
+Heroic challenge
+= Desafio heroico
+
+Home computer
+= Computador de casa
+
+Iron challenge
+= Desafio de ferro
+
+Learn every signal
+= Aprender todos os sinais
+
+Marks every entry of the ship log as found and read.
+= Marca todas as entradas do registro da nave como encontradas e lidas.
+
+Master every hero
+= Dominar todos os heróis
+
+RAM (GB)
+= RAM (GB)
+
+Ranks are bought with the points a hero earns by leveling up, so raise the experience as well.
+= Os níveis são comprados com os pontos que o herói ganha ao subir de nível, então aumente também a experiência.
+
+Rounds in the gun
+= Balas na arma
+
+Shift and equipment
+= Turno e equipamento
+
+Ship log
+= Registro da nave
+
+Signals
+= Sinais
+
+Spare magazines
+= Carregadores reserva
+
+Stock market
+= Mercado de ações
+
+Stock market account
+= Conta na bolsa
+
+TIX API access
+= Acesso à API TIX
+
+Taser cartridges
+= Cartuchos de taser
+
+The signalscope then knows every signal and frequency listed here.
+= O sinaloscópio passa a conhecer todos os sinais e frequências desta lista.
+
+Ticks every upgrade below, also those your stars would not pay for yet.
+= Marca todas as melhorias abaixo, inclusive as que suas estrelas ainda não pagariam.
+
+Weapons and gadgets
+= Armas e apetrechos
+
+Game screen: gems, the difficulty, upgrades, the consumables, the stars on each level, and each hero's experience and skills
+= Tela do jogo: gemas, dificuldade, melhorias, consumíveis, as estrelas de cada fase e a experiência e as habilidades de cada herói
+
+Game screen: gems, the difficulty, upgrades, the stars on each level and each hero's experience
+= Tela do jogo: gemas, dificuldade, melhorias, as estrelas de cada fase e a experiência de cada herói
+
+Game screen: gems, the difficulty, upgrades, the stars on each level, and each hero's experience and skills
+= Tela do jogo: gemas, dificuldade, melhorias, as estrelas de cada fase e a experiência e as habilidades de cada herói
+
+Game screen: gems, upgrades, the stars on each level, and each hero's level and skills
+= Tela do jogo: gemas, melhorias, as estrelas de cada fase e o nível e as habilidades de cada herói
+
+Game screen: gold, level, experience, attributes, the points to spend and the level of each skill, from a character file
+= Tela do jogo: ouro, nível, experiência, atributos, os pontos a gastar e o nível de cada habilidade, de um arquivo de personagem
+
+Game screen: money, skills and experience, BitNode, karma, HP, the home computer, the stock market and the factions. Open an exported save (bitburnerSave_*.json)
+= Tela do jogo: dinheiro, habilidades e experiência, BitNode, carma, HP, o computador de casa, o mercado de ações e as facções. Abra um save exportado (bitburnerSave_*.json)
+
+Game screen: play time, the week, shifts, conduct points, equipment, and each district's experience and duty stars
+= Tela do jogo: tempo de jogo, a semana, turnos, pontos de conduta, equipamento e a experiência e as estrelas de serviço de cada distrito
+
+Game screen: souls, coins, keys, health potions, creature cores, weapons and gadgets, the horsemen's powers, and the wrath and health shards of Strife and War
+= Tela do jogo: almas, moedas, chaves, poções de vida, núcleos de criaturas, armas e apetrechos, os poderes dos cavaleiros e os fragmentos de ira e vida de Strife e War
+
+Game screen: the ship log, the signals of the signalscope, the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp
+= Tela do jogo: o registro da nave, os sinais do sinaloscópio, os contadores de loop, marshmallows comidos, os códigos de lançamento e o salto para o Eye of the Universe
+
 large — may take a while to open
 = grande — abrir pode demorar um pouco
 
@@ -34247,10 +34370,6 @@ Slot 3: characters
 Slot 3: key items
 = Slot 3: itens-chave
 
-# src/game_ui/simple/hardpc_specs.rs (Outer Wilds, Hotline Miami)
-data.owsave in LocalLow\\Mobius Digital\\Outer Wilds\\SteamSaves\\<account> (plain JSON). The loop counters, marshmallows eaten, whether Hornfels has given you the launch codes, and the Eye of the Universe warp. Ship log entries and signals are in the Tree.
-= data.owsave em LocalLow\Mobius Digital\Outer Wilds\SteamSaves\<conta> (JSON simples). Os contadores de loops, os marshmallows comidos, se Hornfels já te deu os códigos de lançamento e a dobra para o Olho do Universo. As entradas do registro da nave e os sinais ficam na árvore.
-
 Loops
 = Loops
 
@@ -35965,15 +36084,6 @@ Game screen: funds, months and days passed, difficulty, scientists and engineers
 Game screen: gald, grade points, the records, all nine characters (level, experience, HP, TP and the stats) and every item. Gald is written in both places the game keeps it
 = Tela do jogo: gald, grade points, os recordes, os nove personagens (nível, experiência, HP, TP e atributos) e cada item. O gald é gravado nos dois lugares em que o jogo o guarda
 
-Game screen: gems and the stars on each campaign level. Property-list XML
-= Tela do jogo: gemas e as estrelas de cada fase da campanha. XML de lista de propriedades
-
-Game screen: gems, the difficulty, the upgrade ranks and each hero's experience. Plain Lua text
-= Tela do jogo: gemas, a dificuldade, os ranks de melhoria e a experiência de cada herói. Texto Lua simples
-
-Game screen: gems, the difficulty, the upgrade ranks, the consumables and each hero's experience. Plain Lua text
-= Tela do jogo: gemas, a dificuldade, os ranks de melhoria, os consumíveis e a experiência de cada herói. Texto Lua simples
-
 Game screen: gil, Ability Points, consumables and materials, and Max crafting materials (99, 999 or 9999 per material); level and max HP shown. The save inside each slot picture is unpacked with a dictionary read from your own installed copy of the game and packed again with its CRC-32 rewritten; the autosave's ten saves are picked with Tools › Open another file in this archive
 = Tela do jogo: gil, Ability Points, consumíveis e materiais, e Materiais de criação no máximo (99, 999 ou 9999 por material); nível e HP máximo mostrados. O save dentro da imagem de cada slot é descompactado com um dicionário lido da sua própria cópia instalada do jogo e compactado de novo com o CRC-32 regravado; os dez saves do save automático são escolhidos em Ferramentas › Abrir outro arquivo deste pacote
 
@@ -36012,9 +36122,6 @@ Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secre
 
 Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seven gems, the abilities and keys, and the shop counters. The save's base64 lines are opened as one list of 1,000 values and written back the same way
 = Tela do jogo: ouro, nível, experiência, HP, MP, melhorias de faca e de relógio, as sete gemas, as habilidades e chaves, e os contadores da loja. As linhas base64 do save são abertas como uma lista de 1.000 valores e gravadas de volta da mesma forma
-
-Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file
-= Tela do jogo: ouro, nível, experiência, os quatro atributos e os pontos de atributo e de habilidade passiva a gastar, dificuldade e liga, de um arquivo de personagem
 
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save
 = Tela do jogo: ouro, popularidade, karma, experiência e o inventário inteiro (ingredientes, poções criadas). O .pcsave é decodificado para JSON e codificado de novo ao salvar
@@ -36190,9 +36297,6 @@ Game screen: money, smoke bombs, poison, rope darts, arrows, bullets and snares.
 Game screen: money, stone, wood, skill points and the current mission
 = Tela do jogo: dinheiro, pedra, madeira, pontos de habilidade e a missão atual
 
-Game screen: money, the three groups of skills and experience, BitNode, karma and HP. Open an exported save (bitburnerSave_*.json); the nested JSON inside it is handled
-= Tela do jogo: dinheiro, os três grupos de habilidades e experiência, BitNode, karma e HP. Abra um save exportado (bitburnerSave_*.json); o JSON aninhado dentro dele é tratado
-
 Game screen: money; decrypted, with its checksum kept right, and every other value in the Tree
 = Tela do jogo: dinheiro; descriptografado, com o checksum mantido correto, e todos os outros valores na Árvore
 
@@ -36238,9 +36342,6 @@ Game screen: permanent upgrade ranks, kills, wins and XP carried over. Plain XML
 Game screen: pg (money), the difficulty, each party member's level, experience, HP and MP, special ability points and the character stat raises, and how many of each item is in the bag; the SAVE header and zlib packing are handled
 = Tela do jogo: pg (dinheiro), a dificuldade, o nível, experiência, HP e MP de cada membro do grupo, pontos de habilidade especial e os aumentos de atributos do personagem, e quantos de cada item há na bolsa; o cabeçalho SAVE e a compactação zlib são tratados
 
-Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS
-= Tela do jogo: tempo de jogo, turnos, encontros e a experiência e as estrelas de serviço de cada distrito. Unreal GVAS simples
-
 Game screen: points (P) and every weapon variant and arm you own (generalprogress.bepis); level ranks and secrets in the level files
 = Tela do jogo: pontos (P) e cada variante de arma e braço que você possui (generalprogress.bepis); ranks de fases e segredos nos arquivos de fases
 
@@ -36279,9 +36380,6 @@ Game screen: skill points (unspent and total), stims, health and Force upgrades,
 
 Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids
 = Tela do jogo: pontos de habilidade, experiência, nível e quantidades de inventário de cada personagem, o estoque de recursos de criação e o armazenamento do esconderijo. Os itens são nomeados a partir de seus ids no jogo
-
-Game screen: souls, coins, keys, health potions, the horsemen's powers, and the wrath and health shards of Strife and War
-= Tela do jogo: almas, moedas, chaves, poções de saúde, os poderes dos cavaleiros, e os fragmentos de ira e de saúde de Strife e War
 
 Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you
 = Tela do jogo: dinheiro para gastar, conta offshore, nível, rank e pontos de infâmia, pontos de habilidade, pontos de vantagem não gastos e moedas Continental. A criptografia XOR, os checksums dos blocos e o hash final do save são tratados para você
@@ -36339,9 +36437,6 @@ Game screen: the gold and the materials you own in each of the nine campaign slo
 
 Game screen: the level you have reached, every gem, both keys and the volumes; the gem and key counts, the completion rate and the checksum are written again
 = Tela do jogo: a fase que você alcançou, cada gema, as duas chaves e os volumes; as contagens de gemas e chaves, a taxa de conclusão e o checksum são gravados de novo
-
-Game screen: the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp (plain JSON; ship log and signals in the Tree)
-= Tela do jogo: os contadores de loop, marshmallows comidos, os códigos de lançamento e o warp do Eye of the Universe (JSON simples; diário da nave e sinais na Árvore)
 
 Game screen: the options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity; the checksums are written again
 = Tela do jogo: as opções e os finais desbloqueados, e para cada slot de save no arquivo a dificuldade, saúde, contagens de saves e de continues, estatísticas de tiro e o inventário inteiro com item e quantidade; os checksums são gravados de novo

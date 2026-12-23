@@ -1,5 +1,128 @@
 # src/app.rs
 
+4S market data
+= 4S 市場資料
+
+4S market data API
+= 4S 市場資料 API
+
+A tick reveals everything an entry has to say. Two numbers after a name show how much of it is known.
+= 勾選後會揭示該條目的全部內容。名稱後的兩個數字表示已知多少。
+
+Buy every upgrade
+= 購買全部升級
+
+CPU cores
+= CPU 核心數
+
+Conduct points
+= 行為分數
+
+Cores collected
+= 已收集核心
+
+Creature cores
+= 生物核心
+
+Fill the whole ship log
+= 填滿整個飛船日誌
+
+Gives every hero the experience of level 10 and every rank of its skills.
+= 給每位英雄 10 級所需的經驗和全部技能等級。
+
+Handcuffs
+= 手銬
+
+Hero skills
+= 英雄技能
+
+Heroic challenge
+= 英雄挑戰
+
+Home computer
+= 家用電腦
+
+Iron challenge
+= 鋼鐵挑戰
+
+Learn every signal
+= 學會全部訊號
+
+Marks every entry of the ship log as found and read.
+= 將飛船日誌的所有條目標記為已發現且已讀。
+
+Master every hero
+= 精通所有英雄
+
+RAM (GB)
+= 記憶體 (GB)
+
+Ranks are bought with the points a hero earns by leveling up, so raise the experience as well.
+= 等級要用英雄升級獲得的點數購買，所以經驗也要一併提高。
+
+Rounds in the gun
+= 槍內子彈
+
+Shift and equipment
+= 班次與裝備
+
+Ship log
+= 飛船日誌
+
+Signals
+= 訊號
+
+Spare magazines
+= 備用彈匣
+
+Stock market
+= 股票市場
+
+Stock market account
+= 股票賬戶
+
+TIX API access
+= TIX API 使用權
+
+Taser cartridges
+= 泰瑟槍彈匣
+
+The signalscope then knows every signal and frequency listed here.
+= 訊號鏡將識別此處列出的所有訊號和頻率。
+
+Ticks every upgrade below, also those your stars would not pay for yet.
+= 勾選下方全部升級，包括星星還不夠購買的升級。
+
+Weapons and gadgets
+= 武器與裝置
+
+Game screen: gems, the difficulty, upgrades, the consumables, the stars on each level, and each hero's experience and skills
+= 遊戲介面：寶石、難度、升級、消耗品、每關的星星，以及每位英雄的經驗和技能
+
+Game screen: gems, the difficulty, upgrades, the stars on each level and each hero's experience
+= 遊戲介面：寶石、難度、升級、每關的星星和每位英雄的經驗
+
+Game screen: gems, the difficulty, upgrades, the stars on each level, and each hero's experience and skills
+= 遊戲介面：寶石、難度、升級、每關的星星，以及每位英雄的經驗和技能
+
+Game screen: gems, upgrades, the stars on each level, and each hero's level and skills
+= 遊戲介面：寶石、升級、每關的星星，以及每位英雄的等級和技能
+
+Game screen: gold, level, experience, attributes, the points to spend and the level of each skill, from a character file
+= 遊戲介面：來自角色檔案的金幣、等級、經驗、屬性、可用點數和每個技能的等級
+
+Game screen: money, skills and experience, BitNode, karma, HP, the home computer, the stock market and the factions. Open an exported save (bitburnerSave_*.json)
+= 遊戲介面：金錢、技能與經驗、BitNode、業力、HP、家用電腦、股票市場和派系。請開啟匯出的存檔 (bitburnerSave_*.json)
+
+Game screen: play time, the week, shifts, conduct points, equipment, and each district's experience and duty stars
+= 遊戲介面：遊戲時間、週數、班次、行為分數、裝備，以及每個轄區的經驗和執勤星級
+
+Game screen: souls, coins, keys, health potions, creature cores, weapons and gadgets, the horsemen's powers, and the wrath and health shards of Strife and War
+= 遊戲介面：靈魂、硬幣、鑰匙、生命藥水、生物核心、武器與裝置、騎士的能力，以及 Strife 和 War 的怒氣與生命碎片
+
+Game screen: the ship log, the signals of the signalscope, the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp
+= 遊戲介面：飛船日誌、訊號鏡的訊號、迴圈計數、吃掉的棉花糖、發射程式碼以及前往 Eye of the Universe 的躍遷
+
 large — may take a while to open
 = 較大 — 開啟可能需要一些時間
 
@@ -34238,10 +34361,6 @@ Slot 3: characters
 Slot 3: key items
 = 存檔位 3：關鍵道具
 
-# src/game_ui/simple/hardpc_specs.rs (Outer Wilds, Hotline Miami)
-data.owsave in LocalLow\\Mobius Digital\\Outer Wilds\\SteamSaves\\<account> (plain JSON). The loop counters, marshmallows eaten, whether Hornfels has given you the launch codes, and the Eye of the Universe warp. Ship log entries and signals are in the Tree.
-= LocalLow\Mobius Digital\Outer Wilds\SteamSaves\<帳戶> 中的 data.owsave（純 JSON）。迴圈計數、吃掉的棉花糖、Hornfels 是否已給你發射程式碼，以及前往宇宙之眼的躍遷。飛船日誌條目和訊號在樹狀檢視中。
-
 Loops
 = 迴圈
 
@@ -35956,15 +36075,6 @@ Game screen: funds, months and days passed, difficulty, scientists and engineers
 Game screen: gald, grade points, the records, all nine characters (level, experience, HP, TP and the stats) and every item. Gald is written in both places the game keeps it
 = 遊戲畫面：gald、grade points、記錄、全部九位角色（等級、經驗、HP、TP 和屬性）以及每件物品。Gald 會寫入遊戲儲存它的兩處位置
 
-Game screen: gems and the stars on each campaign level. Property-list XML
-= 遊戲畫面：寶石以及每個戰役關卡上的星星。屬性清單 XML
-
-Game screen: gems, the difficulty, the upgrade ranks and each hero's experience. Plain Lua text
-= 遊戲畫面：寶石、難度、升級等級和每位英雄的經驗。純 Lua 文字
-
-Game screen: gems, the difficulty, the upgrade ranks, the consumables and each hero's experience. Plain Lua text
-= 遊戲畫面：寶石、難度、升級等級、消耗品和每位英雄的經驗。純 Lua 文字
-
 Game screen: gil, Ability Points, consumables and materials, and Max crafting materials (99, 999 or 9999 per material); level and max HP shown. The save inside each slot picture is unpacked with a dictionary read from your own installed copy of the game and packed again with its CRC-32 rewritten; the autosave's ten saves are picked with Tools › Open another file in this archive
 = 遊戲畫面：gil、Ability Points、消耗品和材料，以及「製作材料拉滿」（每種材料 99、999 或 9999）；會顯示等級和最大 HP。每個存檔點陣圖片中的存檔會使用從你自己安裝的遊戲副本中讀取的字典解包，並在重新寫入 CRC-32 後重新打包；自動存檔的十個存檔可透過 工具 › 開啟此壓縮包中的其他檔案 選取
 
@@ -36003,9 +36113,6 @@ Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secre
 
 Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seven gems, the abilities and keys, and the shop counters. The save's base64 lines are opened as one list of 1,000 values and written back the same way
 = 遊戲畫面：金幣、等級、經驗、HP、MP、飛刀和時鐘升級、七顆寶石、能力和鑰匙，以及商店計數器。存檔中的 base64 行會作為一個包含 1,000 個數值的清單開啟，並以相同方式寫回
-
-Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file
-= 遊戲畫面：來自角色檔案的金幣、等級、經驗、四項屬性、可用的屬性點和被動技能點、難度和聯賽
 
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save
 = 遊戲畫面：金幣、人氣、業力、經驗和整個物品欄（原料、已製作的藥水）。.pcsave 會被解碼為 JSON，並在儲存時重新編碼
@@ -36181,9 +36288,6 @@ Game screen: money, smoke bombs, poison, rope darts, arrows, bullets and snares.
 Game screen: money, stone, wood, skill points and the current mission
 = 遊戲畫面：金錢、石頭、木材、技能點和目前任務
 
-Game screen: money, the three groups of skills and experience, BitNode, karma and HP. Open an exported save (bitburnerSave_*.json); the nested JSON inside it is handled
-= 遊戲畫面：金錢、三組技能和經驗、BitNode、業力和 HP。請開啟匯出的存檔（bitburnerSave_*.json）；其中巢狀的 JSON 會被處理
-
 Game screen: money; decrypted, with its checksum kept right, and every other value in the Tree
 = 遊戲畫面：金錢；會解密，並保持總和檢查碼正確，其他所有數值都在樹狀檢視中
 
@@ -36229,9 +36333,6 @@ Game screen: permanent upgrade ranks, kills, wins and XP carried over. Plain XML
 Game screen: pg (money), the difficulty, each party member's level, experience, HP and MP, special ability points and the character stat raises, and how many of each item is in the bag; the SAVE header and zlib packing are handled
 = 遊戲畫面：pg（金錢）、難度、每位隊伍成員的等級、經驗、HP 和 MP、特殊能力點和角色屬性提升，以及背包中每種物品的數量；SAVE 頭部和 zlib 壓縮會被處理
 
-Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS
-= 遊戲畫面：遊戲時間、班次、遭遇次數以及每個轄區的經驗和值勤星級。純 Unreal GVAS
-
 Game screen: points (P) and every weapon variant and arm you own (generalprogress.bepis); level ranks and secrets in the level files
 = 遊戲畫面：點數（P）以及你擁有的每種武器變體和手臂（generalprogress.bepis）；關卡檔案中的關卡評級和秘密
 
@@ -36270,9 +36371,6 @@ Game screen: skill points (unspent and total), stims, health and Force upgrades,
 
 Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids
 = 遊戲畫面：每位角色的技能點、經驗、等級和物品欄數量、製作資源庫存和安全屋儲物。物品名稱取自其遊戲內 ID
-
-Game screen: souls, coins, keys, health potions, the horsemen's powers, and the wrath and health shards of Strife and War
-= 遊戲畫面：souls、硬幣、鑰匙、生命藥水、騎士們的能力，以及 Strife 和 War 的 wrath 和生命碎片
 
 Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you
 = 遊戲畫面：可用現金、離岸帳戶、等級、infamy 等級和點數、技能點、未使用的天賦點和 Continental coins。存檔的 XOR 加密、區塊總和檢查碼以及最終雜湊都會為你處理
@@ -36330,9 +36428,6 @@ Game screen: the gold and the materials you own in each of the nine campaign slo
 
 Game screen: the level you have reached, every gem, both keys and the volumes; the gem and key counts, the completion rate and the checksum are written again
 = 遊戲畫面：你已到達的關卡、每顆寶石、兩把鑰匙和音量；寶石和鑰匙數量、完成率和總和檢查碼會重新寫入
-
-Game screen: the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp (plain JSON; ship log and signals in the Tree)
-= 遊戲畫面：迴圈計數器、已吃的棉花糖、發射密碼和 Eye of the Universe 傳送（純 JSON；飛船日誌和訊號在樹狀檢視中）
 
 Game screen: the options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity; the checksums are written again
 = 遊戲畫面：選項和已解鎖的結局，以及檔案中每個存檔位的難度、生命值、存檔和續關次數、射擊統計資料和整個物品欄的物品及數量；總和檢查碼會重新寫入

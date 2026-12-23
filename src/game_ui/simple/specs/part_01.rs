@@ -1741,9 +1741,22 @@ pub(super) const BITBURNER: Spec = Spec {
                 ("Intelligence", "/data/PlayerSave/data/exp/intelligence"),
             ],
         },
+        Section {
+            title: tx("Home computer"),
+            rows: &[
+                (tx("RAM (GB)"), "/data/AllServersSave/home/data/maxRam"), (tx("CPU cores"), "/data/AllServersSave/home/data/cpuCores"),
+            ],
+        },
+        Section {
+            title: tx("Stock market"),
+            rows: &[
+                (tx("Stock market account"), "/data/PlayerSave/data/hasWseAccount"), (tx("TIX API access"), "/data/PlayerSave/data/hasTixApiAccess"),
+                (tx("4S market data"), "/data/PlayerSave/data/has4SData"), (tx("4S market data API"), "/data/PlayerSave/data/has4SDataTixApi"),
+            ],
+        },
     ],
     lists: &[],
-    tables: &[],
+    tables: &[Table { title: "Factions", path: "/data/FactionsSave", name: &[], cols: &[("Reputation", "/playerReputation"), (tx("Favor"), "/favor")], only: &[], names: &[] }],
 };
 
 // ------------------------------------------------------------------ Terra Invicta

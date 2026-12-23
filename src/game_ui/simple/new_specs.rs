@@ -1,5 +1,6 @@
 //! Screens for games whose saves are plain Unreal, JSON or XML trees (see `specs.rs` for the shape).
 
+use crate::i18n::tx;
 use super::{List, Section, Shape, Spec, Table};
 
 // ------------------------------------------------------------------ Darksiders Genesis
@@ -33,8 +34,28 @@ pub const DARKSIDERS_GENESIS: Spec = Spec {
         ],
         only: &[],
         names: &[],
+    },
+    Table {
+        title: tx("Weapons and gadgets"),
+        path: "/PlayerStateData/CharacterData/*/EquipmentStats",
+        name: &["/ID"],
+        cols: &[("Unlocked", "/bUnlocked")],
+        only: &[],
+        names: DARKSIDERS_GEAR,
+    },
+    Table {
+        title: tx("Creature cores"),
+        path: "/PlayerStateData/CreatureCoreData",
+        name: &["/CreatureId"],
+        cols: &[(tx("Cores collected"), "/CurrentExp")],
+        only: &[],
+        names: DARKSIDERS_CORES,
     }],
 };
+
+const DARKSIDERS_GEAR: &[(&str, &str)] = &[("AetherSpark", "Aether Spark"), ("DarkspearGlove", "Darkspear Glove"), ("DualPistolsBP", "Mercy and Redemption"), ("EarthSplitter", "Earth Splitter"), ("Flamebrand", "Flamebrand"), ("GhostHook", "Ghost Hook"), ("GhostHookWeapon", "Ghost Hook (weapon)"), ("GraspingShadows", "Grasping Shadows"), ("MayhemBeamShot", "Beam Shot"), ("MayhemChargeShot", "Charged Shot"), ("MayhemGravityShot", "Gravity Shot"), ("MayhemLavaShot", "Lava Shot"), ("MayhemNatureShot", "Nature Shot"), ("MayhemStandardShot", "Standard Shot"), ("MayhemStaticShot", "Static Shot"), ("MayhemWorldEnder", "World Ender"), ("Thunderclap", "Thunderclap"), ("TremorGauntlet", "Tremor Gauntlet"), ("Vampiric", "Vampiric"), ("VoidGrenadeThrower", "Void Bomb"), ("VorpalBlade", "Vorpal Blade"), ("chaoseater", "Chaoseater")];
+
+const DARKSIDERS_CORES: &[(&str, &str)] = &[("Angel_Bow", "Angel (bow)"), ("Angel_Bow_Corrupted", "Angel (bow, corrupted)"), ("Angel_Bow_Flame", "Angel (bow, flame)"), ("Angel_Melee", "Angel (melee)"), ("Borrower", "Borrower"), ("Boss_Astarte", "Astarte"), ("Boss_Belial", "Belial"), ("Boss_Dagon", "Dagon"), ("Boss_HollowLord", "Hollow Lord"), ("Boss_Mammon", "Mammon"), ("Boss_Moloch", "Moloch"), ("DemonCaster", "Demon Caster"), ("DemonCaster_Sand", "Demon Caster (sand)"), ("FallenDog", "Fallen Dog"), ("FallenDog_Molten", "Fallen Dog (molten)"), ("Fleamag_Acid", "Fleamag (acid)"), ("Fleamag_Acid_Hulk", "Fleamag (acid, hulk)"), ("Fleamag_Armored", "Fleamag (armored)"), ("Fleamag_Default", "Fleamag"), ("Ghoul_Default", "Ghoul"), ("Ghoul_Fallen", "Ghoul (fallen)"), ("Grinner", "Grinner"), ("Grub_Default", "Grub"), ("Grubling", "Grubling"), ("Hazard_AcidConstruct", "Acid Construct"), ("HellBrute_Default", "Hell Brute"), ("Hellhound", "Hellhound"), ("Husk_Separate", "Husk (separate)"), ("Legion_Bomber", "Legion (bomber)"), ("Legion_Champion", "Legion (champion)"), ("Legion_Champion_Armored", "Legion (champion, armored)"), ("Legion_Default", "Legion"), ("Legion_Flame", "Legion (flame)"), ("Legion_Houndmaster", "Legion (houndmaster)"), ("Leviathan", "Leviathan"), ("LimboCaster", "Limbo Caster"), ("Nephilim_Female", "Nephilim (female)"), ("Nephilim_Male", "Nephilim (male)"), ("ScarabHulk", "Scarab Hulk"), ("ScarabHulk_Acid", "Scarab Hulk (acid)"), ("ScarabQueen", "Scarab Queen"), ("ShieldDemon", "Shield Demon"), ("Skeleton_Champion", "Skeleton (champion)"), ("Skeleton_Melee", "Skeleton (melee)"), ("Skeleton_Ranged", "Skeleton (ranged)"), ("SteamRoller_Default", "Steam Roller"), ("SteamRoller_Lava", "Steam Roller (lava)"), ("TideHunter", "Tidehunter"), ("Tidehunter_Ranged", "Tidehunter (ranged)"), ("Tidehunter_Shaman", "Tidehunter (shaman)"), ("Tidehunter_Shaman_Undead", "Tidehunter (shaman, undead)"), ("Tidehunter_Undead", "Tidehunter (undead)"), ("Vendor_AngelicBeast", "Angelic Beast"), ("Vendor_Ashworm", "Ashworm"), ("Vendor_Broodling", "Broodling"), ("Vendor_ConstructChampion", "Construct Champion"), ("Vendor_Duskwing", "Duskwing"), ("Vendor_Gholen", "Gholen"), ("Vendor_Jailer", "Jailer"), ("Vendor_PhantomGuard", "Phantom Guard"), ("Vendor_ShadowCaster", "Shadow Caster"), ("Vendor_Stinger", "Stinger"), ("Vendor_Suffering", "Suffering"), ("Vendor_TormentedGate", "Tormented Gate"), ("Vendor_Trauma", "Trauma"), ("Vendor_Wraith", "Wraith"), ("Vortex", "Vortex"), ("WickedKillington", "Wicked Killington")];
 
 // ------------------------------------------------------------------ My Hero One's Justice
 
@@ -142,7 +163,7 @@ pub const THE_MESSENGER: Spec = Spec {
     tables: &[],
 };
 
-const KR1_HEROES: &[(&str, &str)] = &[("hero_10yr", "10Yr"), ("hero_alleria", "Alleria"), ("hero_bolin", "Bolin"), ("hero_denas", "Denas"), ("hero_elora", "Elora"), ("hero_gerald", "Gerald"), ("hero_hacksaw", "Hacksaw"), ("hero_ignus", "Ignus"), ("hero_ingvar", "Ingvar"), ("hero_magnus", "Magnus"), ("hero_malik", "Malik"), ("hero_oni", "Oni"), ("hero_thor", "Thor"), ("hero_alien", "Alien"), ("hero_alric", "Alric"), ("hero_beastmaster", "Beastmaster"), ("hero_crab", "Crab"), ("hero_dracolich", "Dracolich"), ("hero_dragon", "Dragon"), ("hero_giant", "Giant"), ("hero_minotaur", "Minotaur"), ("hero_mirage", "Mirage"), ("hero_monk", "Monk"), ("hero_monkey_god", "Monkey God"), ("hero_pirate", "Pirate"), ("hero_priest", "Priest"), ("hero_van_helsing", "Van Helsing"), ("hero_voodoo_witch", "Voodoo Witch"), ("hero_wizard", "Wizard")];
+pub const KR1_HEROES: &[(&str, &str)] = &[("hero_10yr", "Ten'Shi"), ("hero_alleria", "Alleria Swiftwind"), ("hero_bolin", "Bolin"), ("hero_denas", "King Denas"), ("hero_elora", "Elora Wintersong"), ("hero_gerald", "Gerald Lightseeker"), ("hero_hacksaw", "Hacksaw"), ("hero_ignus", "Ignus"), ("hero_ingvar", "Ingvar Bearclaw"), ("hero_magnus", "Magnus Spellbane"), ("hero_malik", "Malik Hammerfury"), ("hero_oni", "Oni"), ("hero_thor", "Thor"), ("hero_alien", "Sha'Tra"), ("hero_alric", "Alric"), ("hero_beastmaster", "Cronan"), ("hero_crab", "Karkinos"), ("hero_dracolich", "Bonehart"), ("hero_dragon", "Ashbite"), ("hero_giant", "Grawl"), ("hero_minotaur", "Kahz"), ("hero_mirage", "Mirage"), ("hero_monk", "Kutsao"), ("hero_monkey_god", "Saitam"), ("hero_pirate", "Captain Blackthorne"), ("hero_priest", "Dierdre"), ("hero_van_helsing", "Dante"), ("hero_voodoo_witch", "Jun'Pai"), ("hero_wizard", "Nivus")];
 
 pub const KR1: Spec = Spec {
     name: "Kingdom Rush and Kingdom Rush Frontiers",
@@ -173,11 +194,11 @@ pub const KR1: Spec = Spec {
         names: KR1_HEROES,
         max: None,
     }],
-    tables: &[],
+    tables: &[Table { title: "Campaign levels", path: "/levels", name: &[], cols: &[("Stars", "/stars")], only: &[], names: &[] }],
 };
 
 
-const KRO_HEROES: &[(&str, &str)] = &[("hero_arivan", "Arivan"), ("hero_bravebark", "Bravebark"), ("hero_bruce", "Bruce"), ("hero_catha", "Catha"), ("hero_durax", "Durax"), ("hero_elves_archer", "Elves Archer"), ("hero_elves_denas", "Elves Denas"), ("hero_faustus", "Faustus"), ("hero_lilith", "Lilith"), ("hero_lynn", "Lynn"), ("hero_phoenix", "Phoenix"), ("hero_rag", "Rag"), ("hero_regson", "Regson"), ("hero_veznan", "Veznan"), ("hero_wilbur", "Wilbur"), ("hero_xin", "Xin")];
+pub const KRO_HEROES: &[(&str, &str)] = &[("hero_arivan", "Arivan"), ("hero_bravebark", "Bravebark"), ("hero_bruce", "Bruce"), ("hero_catha", "Catha"), ("hero_durax", "Durax"), ("hero_elves_archer", "Eridan"), ("hero_elves_denas", "Prince Denas"), ("hero_faustus", "Faustus"), ("hero_lilith", "Lilith"), ("hero_lynn", "Lynn"), ("hero_phoenix", "Phoenix"), ("hero_rag", "Rag"), ("hero_regson", "Reg'son"), ("hero_veznan", "Veznan"), ("hero_wilbur", "Wilbur"), ("hero_xin", "Xin")];
 
 pub const KRO: Spec = Spec {
     name: "Kingdom Rush Origins",
@@ -208,10 +229,10 @@ pub const KRO: Spec = Spec {
         names: KRO_HEROES,
         max: None,
     }],
-    tables: &[],
+    tables: &[Table { title: "Campaign levels", path: "/levels", name: &[], cols: &[("Stars", "/stars")], only: &[], names: &[] }],
 };
 
-const KRA_HEROES: &[(&str, &str)] = &[("hero_bird", "Bird"), ("hero_builder", "Builder"), ("hero_dragon_arb", "Dragon Arb"), ("hero_dragon_bone", "Dragon Bone"), ("hero_dragon_gem", "Dragon Gem"), ("hero_hunter", "Hunter"), ("hero_lava", "Lava"), ("hero_lumenir", "Lumenir"), ("hero_mecha", "Mecha"), ("hero_muyrn", "Muyrn"), ("hero_raelyn", "Raelyn"), ("hero_robot", "Robot"), ("hero_space_elf", "Space Elf"), ("hero_spider", "Spider"), ("hero_venom", "Venom"), ("hero_vesper", "Vesper"), ("hero_witch", "Witch"), ("hero_wukong", "Wukong")];
+pub const KRA_HEROES: &[(&str, &str)] = &[("hero_bird", "Broden"), ("hero_builder", "Torres"), ("hero_dragon_arb", "Sylvara"), ("hero_dragon_bone", "Bonehart"), ("hero_dragon_gem", "Kosmyr"), ("hero_hunter", "Anya"), ("hero_lava", "Kratoa"), ("hero_lumenir", "Lumenir"), ("hero_mecha", "Onagro"), ("hero_muyrn", "Nyru"), ("hero_raelyn", "Raelyn"), ("hero_robot", "Warhead"), ("hero_space_elf", "Therien"), ("hero_spider", "Spydyr"), ("hero_venom", "Grimson"), ("hero_vesper", "Vesper"), ("hero_witch", "Stregi"), ("hero_wukong", "Sun Wukong")];
 
 pub const KRA: Spec = Spec {
     name: "Kingdom Rush 5: Alliance TD",
@@ -223,10 +244,6 @@ pub const KRA: Spec = Spec {
     tiles: &[("Gems", "/gems")],
     sections: &[
         Section { title: "Game", rows: &[("Gems", "/gems")] },
-        Section {
-            title: "Upgrade ranks",
-            rows: &[("Towers", "/upgrades/towers"), ("Reinforcements", "/upgrades/reinforcements"), ("Heroes", "/upgrades/heroes"), ("Alliance", "/upgrades/alliance")],
-        },
     ],
     lists: &[List {
         title: "Heroes (experience)",
@@ -253,7 +270,7 @@ pub const KRA: Spec = Spec {
             ],
             max: None,
         }],
-    tables: &[],
+    tables: &[Table { title: "Campaign levels", path: "/levels", name: &[], cols: &[("Stars", "/stars")], only: &[], names: &[] }],
 };
 
 // ------------------------------------------------------------------ Kingdom Rush Vengeance
@@ -272,7 +289,7 @@ pub const KR_VENGEANCE: Spec = Spec {
         title: "Campaign levels",
         path: "/campaign/levels",
         name: &["/level_index"],
-        cols: &[("Stars", "/stars")],
+        cols: &[("Stars", "/stars"), (tx("Heroic challenge"), "/heroic"), (tx("Iron challenge"), "/iron")],
         only: &[],
         names: &[],
     }],

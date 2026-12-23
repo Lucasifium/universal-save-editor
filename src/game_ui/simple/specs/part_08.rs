@@ -188,9 +188,11 @@ pub(super) const POLICE_SIM: Spec = Spec {
     markers: &["/CareerData/DistrictsProgress", "/StatisticalData/PlaytimeSeconds"],
     subtitle: "Career_0.sav from %LOCALAPPDATA%\\Boston\\Saved\\SaveGames (Unreal GVAS). Play time, shifts, and each district's experience and duty stars. Close the game first.",
     tiles: &[("Play time (seconds)", "/StatisticalData/PlaytimeSeconds"), ("Shifts played", "/StatisticalData/NumShiftsPlayed"), ("Encounters", "/StatisticalData/NumTotalEncounters")],
-    sections: &[Section { title: "Career", rows: &[("Play time (seconds)", "/StatisticalData/PlaytimeSeconds"), ("Shifts played", "/StatisticalData/NumShiftsPlayed"), ("Days taken off", "/StatisticalData/NumDaysTakenOff"), ("Encounters", "/StatisticalData/NumTotalEncounters")] }],
+    sections: &[Section { title: "Career", rows: &[("Play time (seconds)", "/StatisticalData/PlaytimeSeconds"), ("Shifts played", "/StatisticalData/NumShiftsPlayed"), ("Days taken off", "/StatisticalData/NumDaysTakenOff"), ("Encounters", "/StatisticalData/NumTotalEncounters"), (tx("Week"), "/CareerData/CurrentWeek")] },
+        Section { title: tx("Shift and equipment"), rows: &[(tx("Conduct points"), "/ActiveShiftData/PendingPlayerScore/ConductPoints"), (tx("Handcuffs"), "/ActiveShiftData/PlayerInventory/NumberOfHandcuffs"), (tx("Taser cartridges"), "/ActiveShiftData/PlayerInventory/TaserGunAmmo"), (tx("Rounds in the gun"), "/ActiveShiftData/PlayerInventory/LoadedGunAmmo"), (tx("Spare magazines"), "/ActiveShiftData/PlayerInventory/SpareGunClips")] },
+    ],
     lists: &[],
-    tables: &[Table { title: "Districts", path: "/CareerData/DistrictsProgress", name: &[], only: &[], cols: &[("Unlocked", "/bIsUnlocked"), ("Experience", "/Xp"), ("Duty stars", "/DutyStars")], names: &[] }],
+    tables: &[Table { title: "Districts", path: "/CareerData/DistrictsProgress", name: &["/District"], only: &["!EDistrict::Dev_FeatureMap"], cols: &[("Unlocked", "/bIsUnlocked"), ("Experience", "/Xp"), ("Duty stars", "/DutyStars")], names: &[("EDistrict::MeltingPot", "Melting Pot"), ("EDistrict::FreeRoam", "Free Roam")] }],
 };
 
 // ------------------------------------------------------------------ Aliens: Fireteam Elite

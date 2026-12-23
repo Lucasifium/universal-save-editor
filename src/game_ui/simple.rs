@@ -35,7 +35,7 @@ pub mod families;
 mod defs;
 #[cfg(test)]
 mod new_game_tests;
-mod new_specs;
+pub mod new_specs;
 mod owned;
 pub(crate) mod sts2_ids;
 mod hardpc_specs;
@@ -155,12 +155,14 @@ pub struct Spec {
 
 /// Its packed saves (1.5 and later) read as the same tree as its JSON ones, so one spec has both.
 const COTL: &str = "Cult of the Lamb";
+/// Kept as JSON by some versions and packed by others, with the same names in both.
+const OUTER_WILDS: &str = "Outer Wilds";
 
 impl Spec {
     pub(crate) fn matches(&self, kind: &str, root: &Value) -> bool {
         let kind_ok = match self.kind {
             Some(k) => kind == k,
-            None => kind == "JSON" || (kind == crate::fmt::cotl::KIND && self.name == COTL),
+            None => kind == "JSON" || (kind == crate::fmt::cotl::KIND && self.name == COTL) || (kind == ".NET BinaryFormatter (GameSave)" && self.name == OUTER_WILDS),
         };
         kind_ok && self.markers.iter().all(|m| root.pointer(&resolve(root, m)).is_some())
     }
@@ -1332,6 +1334,12 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if s.name == "Hellpoint" {
         super::hellpoint::show(ui, cx);
+    }
+    if s.name.starts_with("Kingdom Rush") {
+        super::kingdom_rush::show(ui, cx);
+    }
+    if s.name == OUTER_WILDS {
+        super::outer_wilds::show(ui, cx);
     }
     if s.name == "TUNIC" {
         super::tunic::show(ui, cx);

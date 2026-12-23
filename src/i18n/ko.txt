@@ -1,5 +1,128 @@
 # src/app.rs
 
+4S market data
+= 4S 시장 데이터
+
+4S market data API
+= 4S 시장 데이터 API
+
+A tick reveals everything an entry has to say. Two numbers after a name show how much of it is known.
+= 체크하면 항목의 내용이 모두 밝혀집니다. 이름 뒤의 두 숫자는 알려진 정도를 나타냅니다.
+
+Buy every upgrade
+= 모든 업그레이드 구매
+
+CPU cores
+= CPU 코어
+
+Conduct points
+= 품행 점수
+
+Cores collected
+= 모은 코어
+
+Creature cores
+= 크리처 코어
+
+Fill the whole ship log
+= 항해 일지 모두 채우기
+
+Gives every hero the experience of level 10 and every rank of its skills.
+= 모든 영웅에게 레벨 10의 경험치와 모든 스킬 등급을 줍니다.
+
+Handcuffs
+= 수갑
+
+Hero skills
+= 영웅 스킬
+
+Heroic challenge
+= 영웅 도전
+
+Home computer
+= 홈 컴퓨터
+
+Iron challenge
+= 강철 도전
+
+Learn every signal
+= 모든 신호 익히기
+
+Marks every entry of the ship log as found and read.
+= 항해 일지의 모든 항목을 찾아서 읽은 것으로 표시합니다.
+
+Master every hero
+= 모든 영웅 마스터
+
+RAM (GB)
+= RAM (GB)
+
+Ranks are bought with the points a hero earns by leveling up, so raise the experience as well.
+= 등급은 영웅이 레벨을 올려 얻은 포인트로 구매하므로 경험치도 함께 올리세요.
+
+Rounds in the gun
+= 총에 든 탄약
+
+Shift and equipment
+= 근무와 장비
+
+Ship log
+= 항해 일지
+
+Signals
+= 신호
+
+Spare magazines
+= 예비 탄창
+
+Stock market
+= 주식 시장
+
+Stock market account
+= 주식 계좌
+
+TIX API access
+= TIX API 이용권
+
+Taser cartridges
+= 테이저 카트리지
+
+The signalscope then knows every signal and frequency listed here.
+= 신호 탐지기가 여기 있는 모든 신호와 주파수를 알게 됩니다.
+
+Ticks every upgrade below, also those your stars would not pay for yet.
+= 아래의 모든 업그레이드를 체크합니다. 아직 별이 모자라는 것도 포함됩니다.
+
+Weapons and gadgets
+= 무기와 도구
+
+Game screen: gems, the difficulty, upgrades, the consumables, the stars on each level, and each hero's experience and skills
+= 게임 화면: 보석, 난이도, 업그레이드, 소모품, 레벨별 별, 영웅별 경험치와 스킬
+
+Game screen: gems, the difficulty, upgrades, the stars on each level and each hero's experience
+= 게임 화면: 보석, 난이도, 업그레이드, 레벨별 별, 영웅별 경험치
+
+Game screen: gems, the difficulty, upgrades, the stars on each level, and each hero's experience and skills
+= 게임 화면: 보석, 난이도, 업그레이드, 레벨별 별, 영웅별 경험치와 스킬
+
+Game screen: gems, upgrades, the stars on each level, and each hero's level and skills
+= 게임 화면: 보석, 업그레이드, 레벨별 별, 영웅별 레벨과 스킬
+
+Game screen: gold, level, experience, attributes, the points to spend and the level of each skill, from a character file
+= 게임 화면: 캐릭터 파일의 골드, 레벨, 경험치, 능력치, 쓸 수 있는 포인트, 스킬별 레벨
+
+Game screen: money, skills and experience, BitNode, karma, HP, the home computer, the stock market and the factions. Open an exported save (bitburnerSave_*.json)
+= 게임 화면: 돈, 스킬과 경험치, BitNode, 카르마, HP, 홈 컴퓨터, 주식 시장, 세력. 내보낸 세이브(bitburnerSave_*.json)를 여세요
+
+Game screen: play time, the week, shifts, conduct points, equipment, and each district's experience and duty stars
+= 게임 화면: 플레이 시간, 주차, 근무, 품행 점수, 장비, 구역별 경험치와 근무 별
+
+Game screen: souls, coins, keys, health potions, creature cores, weapons and gadgets, the horsemen's powers, and the wrath and health shards of Strife and War
+= 게임 화면: 영혼, 동전, 열쇠, 체력 물약, 크리처 코어, 무기와 도구, 기사들의 힘, Strife와 War의 분노와 체력 파편
+
+Game screen: the ship log, the signals of the signalscope, the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp
+= 게임 화면: 항해 일지, 신호 탐지기의 신호, 루프 횟수, 먹은 마시멜로, 발사 코드, Eye of the Universe 워프
+
 large — may take a while to open
 = 용량이 큼 — 여는 데 시간이 걸릴 수 있습니다
 
@@ -34238,10 +34361,6 @@ Slot 3: characters
 Slot 3: key items
 = 슬롯 3: 핵심 아이템
 
-# src/game_ui/simple/hardpc_specs.rs (Outer Wilds, Hotline Miami)
-data.owsave in LocalLow\\Mobius Digital\\Outer Wilds\\SteamSaves\\<account> (plain JSON). The loop counters, marshmallows eaten, whether Hornfels has given you the launch codes, and the Eye of the Universe warp. Ship log entries and signals are in the Tree.
-= LocalLow\Mobius Digital\Outer Wilds\SteamSaves\<account>의 data.owsave(일반 JSON)입니다. 루프 카운터, 먹은 마시멜로 수, 혼펠스가 발사 코드를 주었는지 여부, 우주의 눈으로의 워프를 다룹니다. 우주선 로그 항목과 신호는 트리에 있습니다.
-
 Loops
 = 루프
 
@@ -35956,15 +36075,6 @@ Game screen: funds, months and days passed, difficulty, scientists and engineers
 Game screen: gald, grade points, the records, all nine characters (level, experience, HP, TP and the stats) and every item. Gald is written in both places the game keeps it
 = 게임 화면: gald, 등급 포인트, 기록, 아홉 캐릭터 전원(레벨, 경험치, HP, TP, 능력치), 모든 아이템. Gald는 게임이 보관하는 두 곳 모두에 기록됩니다
 
-Game screen: gems and the stars on each campaign level. Property-list XML
-= 게임 화면: 보석과 각 캠페인 레벨의 별. 프로퍼티 리스트 XML입니다
-
-Game screen: gems, the difficulty, the upgrade ranks and each hero's experience. Plain Lua text
-= 게임 화면: 보석, 난이도, 업그레이드 등급, 각 영웅의 경험치. 일반 Lua 텍스트입니다
-
-Game screen: gems, the difficulty, the upgrade ranks, the consumables and each hero's experience. Plain Lua text
-= 게임 화면: 보석, 난이도, 업그레이드 등급, 소모품, 각 영웅의 경험치. 일반 Lua 텍스트입니다
-
 Game screen: gil, Ability Points, consumables and materials, and Max crafting materials (99, 999 or 9999 per material); level and max HP shown. The save inside each slot picture is unpacked with a dictionary read from your own installed copy of the game and packed again with its CRC-32 rewritten; the autosave's ten saves are picked with Tools › Open another file in this archive
 = 게임 화면: gil, Ability Points, 소모품과 재료, 그리고 제작 재료 최대로(재료당 99, 999 또는 9999). 레벨과 최대 HP가 표시됩니다. 각 슬롯 그림 안의 세이브는 설치된 게임에서 읽은 사전으로 압축 해제하고 CRC-32를 다시 기록하여 다시 압축하며, 자동 세이브의 세이브 10개는 도구 › 이 아카이브의 다른 파일 열기로 선택합니다. 게임에서 시험했습니다
 
@@ -36003,9 +36113,6 @@ Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secre
 
 Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seven gems, the abilities and keys, and the shop counters. The save's base64 lines are opened as one list of 1,000 values and written back the same way
 = 게임 화면: 골드, 레벨, 경험치, HP, MP, 칼과 시계 업그레이드, 일곱 개의 보석, 능력과 열쇠, 상점 카운터. 세이브의 base64 줄은 1,000개 값의 목록 하나로 열리며 같은 방식으로 다시 기록됩니다
-
-Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file
-= 게임 화면: 캐릭터 파일의 골드, 레벨, 경험치, 네 가지 속성, 사용할 속성 및 패시브 스킬 포인트, 난이도, 리그
 
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save
 = 게임 화면: 골드, 인기도, 카르마, 경험치와 전체 인벤토리(재료, 제작한 포션), 식물, 버섯. .pcsave는 JSON으로 디코딩하고 저장할 때 다시 인코딩합니다
@@ -36181,9 +36288,6 @@ Game screen: money, smoke bombs, poison, rope darts, arrows, bullets and snares.
 Game screen: money, stone, wood, skill points and the current mission
 = 게임 화면: 돈, 돌, 나무, 스킬 포인트, 현재 임무
 
-Game screen: money, the three groups of skills and experience, BitNode, karma and HP. Open an exported save (bitburnerSave_*.json); the nested JSON inside it is handled
-= 게임 화면: 돈, 세 가지 스킬 그룹과 경험치, BitNode, 카르마, HP. 내보낸 세이브(bitburnerSave_*.json)를 여세요. 그 안에 중첩된 JSON도 처리합니다
-
 Game screen: money; decrypted, with its checksum kept right, and every other value in the Tree
 = 게임 화면: 돈. 복호화하며 체크섬은 올바르게 유지되고, 그 외 모든 값은 트리에 있습니다
 
@@ -36229,9 +36333,6 @@ Game screen: permanent upgrade ranks, kills, wins and XP carried over. Plain XML
 Game screen: pg (money), the difficulty, each party member's level, experience, HP and MP, special ability points and the character stat raises, and how many of each item is in the bag; the SAVE header and zlib packing are handled
 = 게임 화면: pg(돈), 난이도, 각 파티원의 레벨, 경험치, HP, MP, 특수 능력 포인트, 캐릭터 능력치 상승분, 가방에 있는 아이템별 개수. SAVE 헤더와 zlib 압축을 처리합니다
 
-Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS
-= 게임 화면: 플레이 시간, 근무, 조우, 각 구역의 경험치와 근무 별. 일반 Unreal GVAS입니다
-
 Game screen: points (P) and every weapon variant and arm you own (generalprogress.bepis); level ranks and secrets in the level files
 = 게임 화면: 포인트(P)와 보유한 모든 무기 변형 및 팔(generalprogress.bepis), 레벨 파일의 레벨 랭크와 비밀 요소
 
@@ -36270,9 +36371,6 @@ Game screen: skill points (unspent and total), stims, health and Force upgrades,
 
 Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids
 = 게임 화면: 각 캐릭터의 스킬 포인트, 경험치, 레벨, 인벤토리 수량, 제작 자원 보관함, 은신처 창고. 아이템 이름은 게임 ID를 기준으로 표시됩니다
-
-Game screen: souls, coins, keys, health potions, the horsemen's powers, and the wrath and health shards of Strife and War
-= 게임 화면: 영혼, 코인, 열쇠, 체력 물약, 기사들의 힘, 스트라이프와 워의 분노 및 체력 파편
 
 Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you
 = 게임 화면: 소지 현금, 해외 계좌, 레벨, 악명 랭크와 포인트, 스킬 포인트, 사용하지 않은 퍽 포인트, 콘티넨탈 코인. 세이브의 XOR 암호화, 블록 체크섬, 최종 해시는 자동으로 처리됩니다
@@ -36330,9 +36428,6 @@ Game screen: the gold and the materials you own in each of the nine campaign slo
 
 Game screen: the level you have reached, every gem, both keys and the volumes; the gem and key counts, the completion rate and the checksum are written again
 = 게임 화면: 도달한 레벨, 모든 보석, 열쇠 두 개, 볼륨. 보석과 열쇠 개수, 완료율, 체크섬이 다시 기록됩니다
-
-Game screen: the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp (plain JSON; ship log and signals in the Tree)
-= 게임 화면: 루프 횟수, 먹은 마시멜로, 발사 코드, 우주의 눈 워프(일반 JSON, 함선 로그와 신호는 트리에 있음)
 
 Game screen: the options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity; the checksums are written again
 = 게임 화면: 옵션과 해금한 엔딩, 파일에 있는 모든 세이브 슬롯의 난이도, 체력, 저장 및 이어하기 횟수, 사격 통계, 아이템과 수량이 포함된 전체 인벤토리. 체크섬이 다시 기록됩니다

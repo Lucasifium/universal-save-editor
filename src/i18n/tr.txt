@@ -1,5 +1,128 @@
 # src/app.rs
 
+4S market data
+= 4S piyasa verileri
+
+4S market data API
+= 4S piyasa verileri API'si
+
+A tick reveals everything an entry has to say. Two numbers after a name show how much of it is known.
+= Bir işaret, kaydın anlattığı her şeyi açar. Addan sonraki iki sayı ne kadarının bilindiğini gösterir.
+
+Buy every upgrade
+= Tüm yükseltmeleri satın al
+
+CPU cores
+= CPU çekirdekleri
+
+Conduct points
+= Davranış puanı
+
+Cores collected
+= Toplanan çekirdekler
+
+Creature cores
+= Yaratık çekirdekleri
+
+Fill the whole ship log
+= Gemi günlüğünün tamamını doldur
+
+Gives every hero the experience of level 10 and every rank of its skills.
+= Her kahramana 10. seviyenin deneyimini ve yeteneklerinin tüm kademelerini verir.
+
+Handcuffs
+= Kelepçe
+
+Hero skills
+= Kahraman yetenekleri
+
+Heroic challenge
+= Kahramanlık mücadelesi
+
+Home computer
+= Ev bilgisayarı
+
+Iron challenge
+= Demir mücadelesi
+
+Learn every signal
+= Tüm sinyalleri öğren
+
+Marks every entry of the ship log as found and read.
+= Gemi günlüğündeki her kaydı bulunmuş ve okunmuş olarak işaretler.
+
+Master every hero
+= Tüm kahramanlarda ustalaş
+
+RAM (GB)
+= RAM (GB)
+
+Ranks are bought with the points a hero earns by leveling up, so raise the experience as well.
+= Kademeler, kahramanın seviye atladıkça kazandığı puanlarla alınır; bu yüzden deneyimi de artırın.
+
+Rounds in the gun
+= Silahtaki mermi
+
+Shift and equipment
+= Vardiya ve ekipman
+
+Ship log
+= Gemi günlüğü
+
+Signals
+= Sinyaller
+
+Spare magazines
+= Yedek şarjörler
+
+Stock market
+= Borsa
+
+Stock market account
+= Borsa hesabı
+
+TIX API access
+= TIX API erişimi
+
+Taser cartridges
+= Şok tabancası kartuşları
+
+The signalscope then knows every signal and frequency listed here.
+= Sinyal dürbünü burada yazan tüm sinyalleri ve frekansları tanır.
+
+Ticks every upgrade below, also those your stars would not pay for yet.
+= Yıldızlarınızın henüz yetmeyeceği olanlar dahil aşağıdaki tüm yükseltmeleri işaretler.
+
+Weapons and gadgets
+= Silahlar ve araçlar
+
+Game screen: gems, the difficulty, upgrades, the consumables, the stars on each level, and each hero's experience and skills
+= Oyun ekranı: mücevherler, zorluk, yükseltmeler, sarf malzemeleri, her bölümün yıldızları ve her kahramanın deneyimi ile yetenekleri
+
+Game screen: gems, the difficulty, upgrades, the stars on each level and each hero's experience
+= Oyun ekranı: mücevherler, zorluk, yükseltmeler, her bölümün yıldızları ve her kahramanın deneyimi
+
+Game screen: gems, the difficulty, upgrades, the stars on each level, and each hero's experience and skills
+= Oyun ekranı: mücevherler, zorluk, yükseltmeler, her bölümün yıldızları ve her kahramanın deneyimi ile yetenekleri
+
+Game screen: gems, upgrades, the stars on each level, and each hero's level and skills
+= Oyun ekranı: mücevherler, yükseltmeler, her bölümün yıldızları ve her kahramanın seviyesi ile yetenekleri
+
+Game screen: gold, level, experience, attributes, the points to spend and the level of each skill, from a character file
+= Oyun ekranı: altın, seviye, deneyim, nitelikler, harcanacak puanlar ve her yeteneğin seviyesi, bir karakter dosyasından
+
+Game screen: money, skills and experience, BitNode, karma, HP, the home computer, the stock market and the factions. Open an exported save (bitburnerSave_*.json)
+= Oyun ekranı: para, yetenekler ve deneyim, BitNode, karma, HP, ev bilgisayarı, borsa ve gruplar. Dışa aktarılmış bir kayıt açın (bitburnerSave_*.json)
+
+Game screen: play time, the week, shifts, conduct points, equipment, and each district's experience and duty stars
+= Oyun ekranı: oynama süresi, hafta, vardiyalar, davranış puanı, ekipman ve her bölgenin deneyimi ile görev yıldızları
+
+Game screen: souls, coins, keys, health potions, creature cores, weapons and gadgets, the horsemen's powers, and the wrath and health shards of Strife and War
+= Oyun ekranı: ruhlar, paralar, anahtarlar, sağlık iksirleri, yaratık çekirdekleri, silahlar ve araçlar, atlıların güçleri ile Strife ve War'un öfke ve sağlık parçaları
+
+Game screen: the ship log, the signals of the signalscope, the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp
+= Oyun ekranı: gemi günlüğü, sinyal dürbününün sinyalleri, döngü sayaçları, yenen marşmelovlar, fırlatma kodları ve Eye of the Universe geçişi
+
 large — may take a while to open
 = büyük — açılması biraz sürebilir
 
@@ -34238,10 +34361,6 @@ Slot 3: characters
 Slot 3: key items
 = Slot 3: anahtar eşyalar
 
-# src/game_ui/simple/hardpc_specs.rs (Outer Wilds, Hotline Miami)
-data.owsave in LocalLow\\Mobius Digital\\Outer Wilds\\SteamSaves\\<account> (plain JSON). The loop counters, marshmallows eaten, whether Hornfels has given you the launch codes, and the Eye of the Universe warp. Ship log entries and signals are in the Tree.
-= LocalLow\Mobius Digital\Outer Wilds\SteamSaves\<account> içindeki data.owsave (düz JSON). Döngü sayaçları, yenen marshmallow'lar, Hornfels'in size fırlatma kodlarını verip vermediği ve Evrenin Gözü'ne atlama. Gemi günlüğü girdileri ve sinyaller Ağaç'tadır.
-
 Loops
 = Döngüler
 
@@ -35956,15 +36075,6 @@ Game screen: funds, months and days passed, difficulty, scientists and engineers
 Game screen: gald, grade points, the records, all nine characters (level, experience, HP, TP and the stats) and every item. Gald is written in both places the game keeps it
 = Oyun ekranı: gald, derece puanları, rekorlar, dokuz karakterin tümü (seviye, deneyim, HP, TP ve istatistikler) ve her eşya. Gald, oyunun tuttuğu her iki yere de yazılır
 
-Game screen: gems and the stars on each campaign level. Property-list XML
-= Oyun ekranı: mücevherler ve her kampanya seviyesindeki yıldızlar. Property-list XML
-
-Game screen: gems, the difficulty, the upgrade ranks and each hero's experience. Plain Lua text
-= Oyun ekranı: mücevherler, zorluk, yükseltme dereceleri ve her kahramanın deneyimi. Düz Lua metni
-
-Game screen: gems, the difficulty, the upgrade ranks, the consumables and each hero's experience. Plain Lua text
-= Oyun ekranı: mücevherler, zorluk, yükseltme dereceleri, tüketilebilirler ve her kahramanın deneyimi. Düz Lua metni
-
 Game screen: gil, Ability Points, consumables and materials, and Max crafting materials (99, 999 or 9999 per material); level and max HP shown. The save inside each slot picture is unpacked with a dictionary read from your own installed copy of the game and packed again with its CRC-32 rewritten; the autosave's ten saves are picked with Tools › Open another file in this archive
 = Oyun ekranı: gil, Yetenek Puanları, tüketilebilirler ve malzemeler ile malzeme başına Üretim malzemelerini en üste çıkar (99, 999 veya 9999); seviye ve azami HP gösterilir. Her slot resmindeki kayıt, oyunun kendi kurulu kopyanızdan okunan bir sözlükle açılır ve CRC-32 yeniden yazılarak yeniden paketlenir; otomatik kaydın on kaydı Araçlar › Bu arşivdeki başka bir dosyayı aç ile seçilir
 
@@ -36003,9 +36113,6 @@ Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secre
 
 Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seven gems, the abilities and keys, and the shop counters. The save's base64 lines are opened as one list of 1,000 values and written back the same way
 = Oyun ekranı: altın, seviye, deneyim, HP, MP, bıçak ve saat yükseltmeleri, yedi mücevher, yetenekler ve anahtarlar ile dükkân sayaçları. Kaydın base64 satırları 1.000 değerlik tek bir liste olarak açılır ve aynı şekilde geri yazılır
-
-Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file
-= Oyun ekranı: bir karakter dosyasından altın, seviye, deneyim, dört nitelik ile harcanacak nitelik ve pasif yetenek puanları, zorluk ve lig
 
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save
 = Oyun ekranı: altın, popülerlik, karma, deneyim ve tüm envanter (malzemeler, üretilen iksirler). .pcsave JSON'a çözülür ve kaydederken yeniden kodlanır
@@ -36181,9 +36288,6 @@ Game screen: money, smoke bombs, poison, rope darts, arrows, bullets and snares.
 Game screen: money, stone, wood, skill points and the current mission
 = Oyun ekranı: para, taş, odun, yetenek puanları ve geçerli görev
 
-Game screen: money, the three groups of skills and experience, BitNode, karma and HP. Open an exported save (bitburnerSave_*.json); the nested JSON inside it is handled
-= Oyun ekranı: para, üç yetenek ve deneyim grubu, BitNode, karma ve HP. Dışa aktarılmış bir kaydı (bitburnerSave_*.json) açın; içindeki iç içe JSON işlenir
-
 Game screen: money; decrypted, with its checksum kept right, and every other value in the Tree
 = Oyun ekranı: para; şifresi çözülür, sağlama toplamı doğru tutulur ve diğer tüm değerler Ağaç'ta yer alır. Herkese açık bir kayıtta okundu, düzenlendi ve geri yazıldı
 
@@ -36229,9 +36333,6 @@ Game screen: permanent upgrade ranks, kills, wins and XP carried over. Plain XML
 Game screen: pg (money), the difficulty, each party member's level, experience, HP and MP, special ability points and the character stat raises, and how many of each item is in the bag; the SAVE header and zlib packing are handled
 = Oyun ekranı: pg (para), zorluk, her ekip üyesinin seviyesi, deneyimi, HP'si ve MP'si, özel yetenek puanları ve karakter istatistik artışları ile çantadaki her eşyadan kaç tane olduğu; SAVE başlığı ve zlib paketleme işlenir
 
-Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS
-= Oyun ekranı: oynama süresi, vardiyalar, karşılaşmalar ile her bölgenin deneyimi ve görev yıldızları. Düz Unreal GVAS
-
 Game screen: points (P) and every weapon variant and arm you own (generalprogress.bepis); level ranks and secrets in the level files
 = Oyun ekranı: puanlar (P) ile sahip olduğunuz her silah çeşidi ve kol (generalprogress.bepis); seviye dosyalarındaki seviye dereceleri ve sırlar
 
@@ -36270,9 +36371,6 @@ Game screen: skill points (unspent and total), stims, health and Force upgrades,
 
 Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids
 = Oyun ekranı: her karakterin yetenek puanları, deneyimi, seviyesi ve envanter miktarları, üretim kaynakları deposu ve sığınak deposu. Eşyalar oyun kimliklerinden adlandırılır
-
-Game screen: souls, coins, keys, health potions, the horsemen's powers, and the wrath and health shards of Strife and War
-= Oyun ekranı: ruhlar, madeni paralar, anahtarlar, can iksirleri, atlıların güçleri ile Strife ve War'un öfke ve can parçaları
 
 Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you
 = Oyun ekranı: harcanabilir nakit, offshore hesap, seviye, kötü şöhret rütbesi ve puanları, yetenek puanları, harcanmamış perk puanları ve Continental madeni paraları. Kaydın XOR şifrelemesi, blok sağlama toplamları ve son özet sizin için işlenir
@@ -36330,9 +36428,6 @@ Game screen: the gold and the materials you own in each of the nine campaign slo
 
 Game screen: the level you have reached, every gem, both keys and the volumes; the gem and key counts, the completion rate and the checksum are written again
 = Oyun ekranı: ulaştığınız seviye, her mücevher, iki anahtar ve ciltler; mücevher ve anahtar sayıları, tamamlanma oranı ve sağlama toplamı yeniden yazılır
-
-Game screen: the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp (plain JSON; ship log and signals in the Tree)
-= Oyun ekranı: döngü sayaçları, yenen marshmallow'lar, fırlatma kodları ve Evrenin Gözü'ne sıçrama (düz JSON; gemi günlüğü ve sinyaller Ağaç'ta)
 
 Game screen: the options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity; the checksums are written again
 = Oyun ekranı: seçenekler ve açılan sonlar ile dosyadaki her kayıt yuvası için zorluk, can, kaydetme ve devam sayıları, atış istatistikleri ve eşya ile miktar olarak tüm envanter; sağlama toplamları yeniden yazılır

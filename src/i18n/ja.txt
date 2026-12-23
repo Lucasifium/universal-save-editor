@@ -1,5 +1,128 @@
 # src/app.rs
 
+4S market data
+= 4S 市場データ
+
+4S market data API
+= 4S 市場データ API
+
+A tick reveals everything an entry has to say. Two numbers after a name show how much of it is known.
+= チェックを入れると、その項目の内容がすべて明らかになります。名前の後の 2 つの数字は、判明している数を示します。
+
+Buy every upgrade
+= すべてのアップグレードを購入
+
+CPU cores
+= CPU コア数
+
+Conduct points
+= 素行ポイント
+
+Cores collected
+= 集めたコア
+
+Creature cores
+= クリーチャーコア
+
+Fill the whole ship log
+= 航行記録をすべて埋める
+
+Gives every hero the experience of level 10 and every rank of its skills.
+= すべてのヒーローにレベル 10 の経験値と、スキルの全ランクを与えます。
+
+Handcuffs
+= 手錠
+
+Hero skills
+= ヒーローのスキル
+
+Heroic challenge
+= ヒーローチャレンジ
+
+Home computer
+= ホームコンピューター
+
+Iron challenge
+= アイアンチャレンジ
+
+Learn every signal
+= すべての信号を覚える
+
+Marks every entry of the ship log as found and read.
+= 航行記録のすべての項目を発見済みかつ既読にします。
+
+Master every hero
+= 全ヒーローを極める
+
+RAM (GB)
+= RAM (GB)
+
+Ranks are bought with the points a hero earns by leveling up, so raise the experience as well.
+= ランクはヒーローがレベルアップで得たポイントで購入するものなので、経験値も上げてください。
+
+Rounds in the gun
+= 銃の装弾数
+
+Shift and equipment
+= シフトと装備
+
+Ship log
+= 航行記録
+
+Signals
+= 信号
+
+Spare magazines
+= 予備弾倉
+
+Stock market
+= 株式市場
+
+Stock market account
+= 株式口座
+
+TIX API access
+= TIX API の利用権
+
+Taser cartridges
+= テーザーのカートリッジ
+
+The signalscope then knows every signal and frequency listed here.
+= シグナルスコープが、ここにあるすべての信号と周波数を認識するようになります。
+
+Ticks every upgrade below, also those your stars would not pay for yet.
+= 下のすべてのアップグレードにチェックを入れます。まだスターが足りないものも含みます。
+
+Weapons and gadgets
+= 武器とガジェット
+
+Game screen: gems, the difficulty, upgrades, the consumables, the stars on each level, and each hero's experience and skills
+= ゲーム画面: ジェム、難易度、アップグレード、消耗品、各レベルのスター、各ヒーローの経験値とスキル
+
+Game screen: gems, the difficulty, upgrades, the stars on each level and each hero's experience
+= ゲーム画面: ジェム、難易度、アップグレード、各レベルのスター、各ヒーローの経験値
+
+Game screen: gems, the difficulty, upgrades, the stars on each level, and each hero's experience and skills
+= ゲーム画面: ジェム、難易度、アップグレード、各レベルのスター、各ヒーローの経験値とスキル
+
+Game screen: gems, upgrades, the stars on each level, and each hero's level and skills
+= ゲーム画面: ジェム、アップグレード、各レベルのスター、各ヒーローのレベルとスキル
+
+Game screen: gold, level, experience, attributes, the points to spend and the level of each skill, from a character file
+= ゲーム画面: キャラクターファイルのゴールド、レベル、経験値、能力値、使用可能なポイント、各スキルのレベル
+
+Game screen: money, skills and experience, BitNode, karma, HP, the home computer, the stock market and the factions. Open an exported save (bitburnerSave_*.json)
+= ゲーム画面: 所持金、スキルと経験値、BitNode、カルマ、HP、ホームコンピューター、株式市場、派閥。エクスポートしたセーブ (bitburnerSave_*.json) を開いてください
+
+Game screen: play time, the week, shifts, conduct points, equipment, and each district's experience and duty stars
+= ゲーム画面: プレイ時間、週、シフト、素行ポイント、装備、各地区の経験値と任務の星
+
+Game screen: souls, coins, keys, health potions, creature cores, weapons and gadgets, the horsemen's powers, and the wrath and health shards of Strife and War
+= ゲーム画面: ソウル、コイン、鍵、体力ポーション、クリーチャーコア、武器とガジェット、騎士たちの力、Strife と War の怒りと体力のシャード
+
+Game screen: the ship log, the signals of the signalscope, the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp
+= ゲーム画面: 航行記録、シグナルスコープの信号、ループのカウンター、食べたマシュマロの数、発射コード、Eye of the Universe へのワープ
+
 large — may take a while to open
 = 大きいファイル — 開くのに時間がかかる場合があります
 
@@ -34244,10 +34367,6 @@ Slot 3: characters
 Slot 3: key items
 = スロット 3：大事なもの
 
-# src/game_ui/simple/hardpc_specs.rs (Outer Wilds, Hotline Miami)
-data.owsave in LocalLow\\Mobius Digital\\Outer Wilds\\SteamSaves\\<account> (plain JSON). The loop counters, marshmallows eaten, whether Hornfels has given you the launch codes, and the Eye of the Universe warp. Ship log entries and signals are in the Tree.
-= LocalLow\Mobius Digital\Outer Wilds\SteamSaves\<アカウント> の data.owsave（プレーンな JSON）。ループ回数、食べたマシュマロ、ホーンフェルスから発射コードをもらったか、宇宙の眼へのワープ。航行記録と信号はツリーにあります。
-
 Loops
 = ループ
 
@@ -35962,15 +36081,6 @@ Game screen: funds, months and days passed, difficulty, scientists and engineers
 Game screen: gald, grade points, the records, all nine characters (level, experience, HP, TP and the stats) and every item. Gald is written in both places the game keeps it
 = ゲーム画面: ガルド、グレードポイント、記録、全 9 人のキャラクター (レベル、経験値、HP、TP、ステータス)、すべてのアイテム。ガルドはゲームが保持している 2 か所の両方に書き込まれます
 
-Game screen: gems and the stars on each campaign level. Property-list XML
-= ゲーム画面: ジェムと、各キャンペーンレベルのスター。プロパティリスト XML です
-
-Game screen: gems, the difficulty, the upgrade ranks and each hero's experience. Plain Lua text
-= ゲーム画面: ジェム、難易度、アップグレードランク、各ヒーローの経験値。プレーンな Lua テキストです
-
-Game screen: gems, the difficulty, the upgrade ranks, the consumables and each hero's experience. Plain Lua text
-= ゲーム画面: ジェム、難易度、アップグレードランク、消耗品、各ヒーローの経験値。プレーンな Lua テキストです
-
 Game screen: gil, Ability Points, consumables and materials, and Max crafting materials (99, 999 or 9999 per material); level and max HP shown. The save inside each slot picture is unpacked with a dictionary read from your own installed copy of the game and packed again with its CRC-32 rewritten; the autosave's ten saves are picked with Tools › Open another file in this archive
 = ゲーム画面: ギル、アビリティポイント、消耗品と素材、クラフト素材を最大に (素材ごとに 99、999 または 9999)。レベルと最大 HP も表示されます。各スロット画像内のセーブは、お使いの環境にインストールされたゲーム自身から読み取った辞書で展開し、CRC-32 を書き直して再び圧縮します。オートセーブの 10 個のセーブは ツール › このアーカイブ内の別のファイルを開く で選びます。ゲームで試験済み
 
@@ -36009,9 +36119,6 @@ Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secre
 
 Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seven gems, the abilities and keys, and the shop counters. The save's base64 lines are opened as one list of 1,000 values and written back the same way
 = ゲーム画面: ゴールド、レベル、経験値、HP、MP、ナイフと時計のアップグレード、7 つのジェム、アビリティとキー、ショップのカウンター。セーブの base64 の各行は 1,000 個の値からなる 1 つのリストとして開き、同じ形式で書き戻します
-
-Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file
-= ゲーム画面: キャラクターファイルのゴールド、レベル、経験値、4 つの能力値、使用可能な能力ポイントとパッシブスキルポイント、難易度とリーグ
 
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save
 = ゲーム画面: ゴールド、人気、カルマ、経験値、インベントリ全体 (材料、調合したポーション)。.pcsave は JSON にデコードし、保存時に再びエンコードします
@@ -36187,9 +36294,6 @@ Game screen: money, smoke bombs, poison, rope darts, arrows, bullets and snares.
 Game screen: money, stone, wood, skill points and the current mission
 = ゲーム画面: 所持金、石、木材、スキルポイント、現在のミッション
 
-Game screen: money, the three groups of skills and experience, BitNode, karma and HP. Open an exported save (bitburnerSave_*.json); the nested JSON inside it is handled
-= ゲーム画面: 所持金、3 つのスキルグループと経験値、BitNode、カルマ、HP。エクスポートしたセーブ (bitburnerSave_*.json) を開いてください。その中の入れ子の JSON にも対応しています
-
 Game screen: money; decrypted, with its checksum kept right, and every other value in the Tree
 = ゲーム画面: 所持金。復号して開き、チェックサムを正しく保ち、その他すべての値はツリーに表示されます
 
@@ -36235,9 +36339,6 @@ Game screen: permanent upgrade ranks, kills, wins and XP carried over. Plain XML
 Game screen: pg (money), the difficulty, each party member's level, experience, HP and MP, special ability points and the character stat raises, and how many of each item is in the bag; the SAVE header and zlib packing are handled
 = ゲーム画面: pg (所持金)、難易度、各パーティメンバーのレベル、経験値、HP、MP、特殊アビリティポイント、キャラクターのステータス上昇、バッグ内の各アイテムの数。SAVE ヘッダーと zlib 圧縮にも対応しています
 
-Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS
-= ゲーム画面: プレイ時間、シフト、遭遇回数、各地区の経験値と任務の星。プレーンな Unreal GVAS です
-
 Game screen: points (P) and every weapon variant and arm you own (generalprogress.bepis); level ranks and secrets in the level files
 = ゲーム画面: ポイント (P) と所持しているすべての武器バリエーションとアーム (generalprogress.bepis)。レベルのランクとシークレットはレベルファイルにあります
 
@@ -36276,9 +36377,6 @@ Game screen: skill points (unspent and total), stims, health and Force upgrades,
 
 Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids
 = ゲーム画面: 各キャラクターのスキルポイント、経験値、レベル、インベントリの数量、クラフト資源のストックとセーフハウスの保管庫。アイテムはゲーム内 ID から名前を付けています
-
-Game screen: souls, coins, keys, health potions, the horsemen's powers, and the wrath and health shards of Strife and War
-= ゲーム画面: ソウル、コイン、鍵、体力ポーション、騎士たちの力、Strife と War の怒りと体力のシャード
 
 Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you
 = ゲーム画面: 使用可能な現金、オフショア口座、レベル、悪名ランクとポイント、スキルポイント、未使用のパークポイント、Continental コイン。セーブの XOR 暗号化、ブロックチェックサム、最終ハッシュは自動で処理されます
@@ -36336,9 +36434,6 @@ Game screen: the gold and the materials you own in each of the nine campaign slo
 
 Game screen: the level you have reached, every gem, both keys and the volumes; the gem and key counts, the completion rate and the checksum are written again
 = ゲーム画面: 到達したレベル、すべてのジェム、2 つの鍵、音量。ジェムと鍵の数、達成率、チェックサムは書き直されます
-
-Game screen: the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp (plain JSON; ship log and signals in the Tree)
-= ゲーム画面: ループのカウンター、食べたマシュマロの数、発射コード、Eye of the Universe へのワープ (プレーンな JSON。船のログと信号はツリーにあります)
 
 Game screen: the options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity; the checksums are written again
 = ゲーム画面: オプションとアンロック済みのエンディング、およびファイル内のすべてのセーブスロットの難易度、体力、セーブ回数とコンティニュー回数、射撃の統計、アイテムと数量を含むインベントリ全体。チェックサムは書き直されます

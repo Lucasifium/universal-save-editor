@@ -1875,7 +1875,7 @@ pub(super) const WOLCEN: Spec = Spec {
         },
     ],
     lists: &[],
-    tables: &[],
+    tables: &[Table { title: "Skills", path: "/UnlockedSkills", name: &["/SkillName"], cols: &[("Level", "/Level"), ("Experience", "/CurrentXp")], only: &[], names: &[("player_aetherblade", "Aether blade"), ("player_aetherblast", "Aether blast"), ("player_arrowsrain", "Rain of arrows"), ("player_bladeslinger", "Bladeslinger"), ("player_bomb", "Bomb"), ("player_brutalstrike", "Brutal strike"), ("player_bulleye", "Bull's eye"), ("player_chainlightning", "Chain lightning"), ("player_charge", "Charge"), ("player_corpseexplosion", "Corpse explosion"), ("player_deathmark", "Death mark"), ("player_dualstrike", "Dual strike"), ("player_fireball", "Fireball"), ("player_frostnova", "Frost nova"), ("player_frostcomet", "Frost comet"), ("player_frostlance", "Frost lance"), ("player_hammer", "Hammer"), ("player_holydive", "Holy dive"), ("player_hook", "Hook"), ("player_ironguard", "Iron guard"), ("player_laceration", "Laceration"), ("player_laser", "Laser"), ("player_leap", "Leap"), ("player_possession", "Possession"), ("player_reave", "Reave"), ("player_ringofpain", "Ring of pain"), ("player_sacredground", "Sacred ground"), ("player_smokebomb", "Smoke bomb"), ("player_sniper", "Sniper"), ("player_solarfall", "Solar fall"), ("player_spreadshot", "Spread shot"), ("player_summon_champion", "Summon champion"), ("player_summon_melee", "Summon melee"), ("player_summon_ranged", "Summon ranged"), ("player_teleport", "Teleport"), ("player_turret", "Turret"), ("player_vault", "Vault"), ("player_vortex", "Vortex"), ("player_warcry", "War cry"), ("player_whirlwind", "Whirlwind")] }],
 };
 
 // ------------------------------------------------------------------ Blasphemous
