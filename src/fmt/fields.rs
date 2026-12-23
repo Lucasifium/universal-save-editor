@@ -13,6 +13,7 @@ use std::sync::Arc;
 #[derive(Clone, Copy, Debug, PartialEq)]
 pub enum Kind {
     U8,
+    I8,
     I16,
     U16,
     /// Unsigned 24-bit (N64 saves pack times and flags into three bytes).
@@ -55,6 +56,8 @@ pub enum Kind {
     /// An amount kept as whole parts in a signed 32-bit integer, this many to one, shown and
     /// edited with at most two decimals.
     PartsI32(u32),
+    /// The same in an unsigned 16-bit integer.
+    PartsU16(u16),
 }
 
 fn from_bcd(mut n: u64) -> u64 {
@@ -80,8 +83,8 @@ fn to_bcd(mut n: u64) -> u64 {
 impl Kind {
     pub fn size(self) -> usize {
         match self {
-            Kind::U8 | Kind::B8 | Kind::Bcd8 | Kind::PercentU8 | Kind::PercentOf256 => 1,
-            Kind::I16 | Kind::U16 | Kind::Bcd16 | Kind::TenthsU16 => 2,
+            Kind::U8 | Kind::I8 | Kind::B8 | Kind::Bcd8 | Kind::PercentU8 | Kind::PercentOf256 => 1,
+            Kind::I16 | Kind::U16 | Kind::Bcd16 | Kind::TenthsU16 | Kind::PartsU16(_) => 2,
             Kind::U24 => 3,
             Kind::U64 | Kind::I64 | Kind::F64Int => 8,
             _ => 4,
@@ -172,6 +175,7 @@ pub fn read(d: &[u8], at: usize, kind: Kind, be: bool) -> Option<Value> {
     };
     Some(match kind {
         Kind::U8 => Value::from(b[0]),
+        Kind::I8 => Value::from(b[0] as i8),
         Kind::I16 => Value::from(u(2) as u16 as i16),
         Kind::U16 => Value::from(u(2) as u16),
         Kind::U24 => Value::from(u(3) as u32),
@@ -194,6 +198,7 @@ pub fn read(d: &[u8], at: usize, kind: Kind, be: bool) -> Option<Value> {
         Kind::PercentOf256 => Value::from((u32::from(b[0]) * 100 + 128) / 256),
         Kind::PercentU8 => crate::tree::num((f64::from(b[0]) / 0.255).round() / 10.0),
         Kind::PartsI32(one) => crate::tree::num((f64::from(u(4) as u32 as i32) / f64::from(one) * 100.0).round() / 100.0),
+        Kind::PartsU16(one) => crate::tree::num((f64::from(u(2) as u16) / f64::from(one) * 100.0).round() / 100.0),
     })
 }
 
@@ -280,9 +285,14 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
                 u64::from(cents as i64 as i32 as u32)
             }
         }
-        Kind::PartsI32(one) => {
+        Kind::PartsI32(_) | Kind::PartsU16(_) => {
+            let (top, one) = match l.kind {
+                Kind::PartsI32(one) => (i64::from(i32::MAX), one),
+                Kind::PartsU16(one) => (i64::from(u16::MAX), u32::from(one)),
+                _ => unreachable!(),
+            };
             let f = v.as_f64().filter(|f| f.is_finite()).ok_or("expected an amount")?;
-            let most = i64::from(i32::MAX) / i64::from(one);
+            let most = top / i64::from(one);
             let (lo, hi) = l.range.map_or((0, most), |(a, b)| (a.max(0), b.min(most)));
             if f < lo as f64 || f > hi as f64 {
                 return Err(format!("must be between {lo} and {hi}"));
@@ -321,6 +331,7 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
             };
             let (tmin, tmax): (i128, i128) = match k {
                 Kind::U8 => (0, 255),
+                Kind::I8 => (i8::MIN.into(), i8::MAX.into()),
                 Kind::I16 => (i16::MIN.into(), i16::MAX.into()),
                 Kind::U16 => (0, u16::MAX.into()),
                 Kind::U24 => (0, 0xff_ffff),
@@ -566,6 +577,10 @@ impl Backend for FieldsBackend {
             Kind::CentsF32 | Kind::CentsI32 | Kind::TenthsI32 | Kind::TenthsU16 | Kind::PercentF32 | Kind::PercentU8 => v.as_f64().map_or(v, crate::tree::num),
             // An amount in 32nds can't hold every hundredth: show the one that is stored.
             Kind::PartsI32(one) => v.as_f64().map_or(v, |f| {
+                let one = f64::from(one);
+                crate::tree::num(((f * one).round() / one * 100.0).round() / 100.0)
+            }),
+            Kind::PartsU16(one) => v.as_f64().map_or(v, |f| {
                 let one = f64::from(one);
                 crate::tree::num(((f * one).round() / one * 100.0).round() / 100.0)
             }),

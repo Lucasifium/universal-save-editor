@@ -2663,6 +2663,9 @@ Experience multiplier
 Fights won
 = Выигранные бои
 
+Fists
+= Кулаки
+
 Game screen: Hegemony credits, wins, deaths, chests opened and play time
 = Экран игры: кредиты Гегемонии, победы, смерти, открытые сундуки и время игры
 
@@ -22806,9 +22809,6 @@ Syrup Jar
 
 TKOs
 = Нокауты
-
-TOSSaveData0.dat. Gald is kept in two places and both are written. Item counts go up to 20.
-= TOSSaveData0.dat. Gald хранится в двух местах, и записываются оба. Количество предметов — до 20.
 
 TP
 = TP
@@ -65186,11 +65186,11 @@ Gorlek Ore
 Shard slots
 = Ячейки осколков
 
-DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.
-= DATA из %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Живучесть, сила, скорость и урон от броска у каждого воина. Сначала закройте игру.
+DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, speed and throwing damage of every warrior. Close the game first.
+= DATA из %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Живучесть, скорость и урон от броска у каждого воина. Сначала закройте игру.
 
-Game screen: vigour, strength, speed and throwing damage of every warrior
-= Экран игры: живучесть, сила, скорость и урон от броска у каждого воина
+Game screen: vigour, speed and throwing damage of every warrior
+= Экран игры: живучесть, скорость и урон от броска у каждого воина
 
 Warriors
 = Воины
@@ -65693,5 +65693,527 @@ Game screen: the permanent upgrade ranks, unlocks, bikes and armor, kills, wins 
 Game screen: your funds, each agent's level, experience and skill points, and the researcher, scientist, doctor and kill counters
 = Экран игры: ваши средства, уровень, опыт и очки навыков каждого агента, а также счётчики исследователей, учёных, врачей и убийств
 
-Fists
-= Кулаки
+TOSSaveData0.dat, or a GameCube save. Gald is kept in two places and both are written. Item counts go up to 20.
+= TOSSaveData0.dat или сохранение GameCube. Gald хранится в двух местах, и записываются оба. Количество предметов — до 20.
+
+A PlayStation 2 save, each in a folder of its own. Potch, experience, weapon level and stats of every character, their rune levels, and the items in the bag.
+= Сохранение PlayStation 2, каждое в своей папке. Потч, опыт, уровень оружия и характеристики каждого персонажа, уровни его рун и предметы в сумке.
+
+<game id>s400 … (one per save)
+= <game id>s400 … (по одному на сохранение)
+
+Close the emulator first. Every 1,000 experience is one level, up to level 99.
+= Сначала закройте эмулятор. Каждая 1000 опыта — один уровень, до 99-го.
+
+Max level 1
+= Макс. уровень 1
+
+Max level 2
+= Макс. уровень 2
+
+Max level 3
+= Макс. уровень 3
+
+Max level 4
+= Макс. уровень 4
+
+SKL
+= SKL
+
+MAG
+= MAG
+
+EVA
+= EVA
+
+PDF
+= PDF
+
+MDF
+= MDF
+
+LUC
+= LUC
+
+Game screen: potch, experience, weapon level and stats of every character, their rune levels, and the items in the bag
+= Экран игры: потч, опыт, уровень оружия и характеристики каждого персонажа, уровни его рун и предметы в сумке
+
+A PlayStation 2 save, each in a folder of its own. Zehn, hunter points, and the level, HP, AP and stats of all eight party members.
+= Сохранение PlayStation 2, каждое в своей папке. Зен, очки охотника, а также уровень, HP, AP и характеристики всех восьми членов отряда.
+
+<game id>LV5RG_00 … (one per save)
+= <game id>LV5RG_00 … (по одному на сохранение)
+
+Close the emulator first. The party members after Jaster are numbered in the order the game keeps them. Their level and HP tell you who is who.
+= Сначала закройте эмулятор. Члены отряда после Джастера пронумерованы в том порядке, в каком их хранит игра. Узнать их можно по уровню и HP.
+
+Zehn
+= Зен
+
+Hunter points
+= Очки охотника
+
+Game screen: zehn, hunter points, and the level, HP, AP and stats of all eight party members
+= Экран игры: зен, очки охотника, а также уровень, HP, AP и характеристики всех восьми членов отряда
+
+Game screen: gald, grade points, the records, all nine characters and every item
+= Экран игры: Gald, очки Grade, рекорды, все девять персонажей и все предметы
+
+Dragoon level
+= Уровень драгуна
+
+Dragoon experience
+= Опыт драгуна
+
+Additions
+= Дополнения
+
+Spare equipment
+= Запасное снаряжение
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold, stardust, the level, HP, MP and SP of all nine characters, their equipment and additions, and the items carried.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Золото, звёздная пыль, уровень, HP, MP и SP всех девяти персонажей, их снаряжение и дополнения, а также предметы в сумке.
+
+Game screen: gold, stardust, the level, HP, MP and SP of all nine characters, their equipment and additions, and the items carried
+= Экран игры: золото, звёздная пыль, уровень, HP, MP и SP всех девяти персонажей, их снаряжение и дополнения, а также предметы в сумке
+
+Fishing points
+= Очки рыбалки
+
+Base maximum HP
+= Базовый макс. HP
+
+Base maximum MP
+= Базовый макс. MP
+
+Upper defense
+= Защита верха
+
+Lower defense
+= Защита низа
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold, coins, fishing points, the level, HP, MP, stats and equipment of Vahn, Noa and Gala, and the items.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Золото, монеты, очки рыбалки, уровень, HP, MP, характеристики и снаряжение Вана, Ноа и Галы, а также предметы.
+
+Game screen: gold, coins, fishing points, the level, HP, MP, stats and equipment of Vahn, Noa and Gala, and the items
+= Экран игры: золото, монеты, очки рыбалки, уровень, HP, MP, характеристики и снаряжение Вана, Ноа и Галы, а также предметы
+
+Base power
+= Базовая сила
+
+Base intelligence
+= Базовый интеллект
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Zenny, the level, HP, AP, stats, equipment and master of all eight characters, and the items, weapons, armor and accessories.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Зенни, уровень, HP, AP, характеристики, снаряжение и наставник восьми персонажей, а также предметы, оружие, броня и аксессуары.
+
+Game screen: zenny, the level, HP, AP, stats, equipment and master of all eight characters, and the items, weapons, armor and accessories
+= Экран игры: зенни, уровень, HP, AP, характеристики, снаряжение и наставник восьми персонажей, а также предметы, оружие, броня и аксессуары
+
+Magic endurance
+= Сопротивление магии
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Серебро, уровень, HP, MP, характеристики, снаряжение и носимые предметы каждого персонажа, а также общая сумка.
+
+Game screen: silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag
+= Экран игры: серебро, уровень, HP, MP, характеристики, снаряжение и носимые предметы каждого персонажа, а также общая сумка
+
+Ashley
+= Эшли
+
+DP
+= DP
+
+Max DP
+= Макс. DP
+
+Phantom
+= Призрак
+
+Undead
+= Нежить
+
+Dragon
+= Дракон
+
+Weapon kills
+= Убийства по оружию
+
+Affinities
+= Стихии
+
+Enemy types
+= Типы врагов
+
+Grips and gems
+= Рукояти и камни
+
+Great swords
+= Двуручные мечи
+
+Axes and maces
+= Топоры и булавы
+
+Great axes
+= Большие топоры
+
+Heavy maces
+= Тяжёлые булавы
+
+Bare hands
+= Голые руки
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Ashley's HP, MP and stats, the points and values of every blade, piece of armor and gem against enemy types and affinities, the items, and the kills with each kind of weapon.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). HP, MP и характеристики Эшли, очки и значения каждого клинка, доспеха и камня против типов врагов и стихий, предметы и число убитых каждым видом оружия.
+
+Game screen: Ashley's HP, MP and stats, the points and values of every blade, piece of armor and gem against enemy types and affinities, the items, and the kills with each kind of weapon
+= Экран игры: HP, MP и характеристики Эшли, очки и значения каждого клинка, доспеха и камня против типов врагов и стихий, предметы и число убитых каждым видом оружия
+
+Gella
+= Гелла
+
+Sorcery
+= Колдовство
+
+Response
+= Реакция
+
+Personal skill points
+= Очки личных навыков
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gella, and the level, experience, HP, MP and stats of Rudy, Jack and Cecilia.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Гелла, а также уровень, опыт, HP, MP и характеристики Руди, Джека и Сесилии.
+
+Game screen: gella, and the level, experience, HP, MP and stats of Rudy, Jack and Cecilia
+= Экран игры: гелла, а также уровень, опыт, HP, MP и характеристики Руди, Джека и Сесилии
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gella, the level, experience, HP, stats and equipment of every character, and the items.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Гелла, уровень, опыт, HP, характеристики и снаряжение каждого персонажа, а также предметы.
+
+Game screen: gella, the level, experience, HP, stats and equipment of every character, and the items
+= Экран игры: гелла, уровень, опыт, HP, характеристики и снаряжение каждого персонажа, а также предметы
+
+Aya
+= Айя
+
+Bonus points
+= Бонусные очки
+
+Bonus points spent
+= Потраченные бонусные очки
+
+Parasite energy
+= Паразитическая энергия
+
+Parasite energies
+= Паразитические энергии
+
+Active time
+= Активное время
+
+Item capacity
+= Вместимость предметов
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Aya's level, experience, HP and bonus points, her parasite energies, and the items she carries and keeps in storage.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Уровень, опыт, HP и бонусные очки Айи, её паразитические энергии, а также носимые и хранимые предметы.
+
+Game screen: Aya's level, experience, HP and bonus points, her parasite energies, and the items she carries and keeps in storage
+= Экран игры: уровень, опыт, HP и бонусные очки Айи, её паразитические энергии, а также носимые и хранимые предметы
+
+Psychic power
+= Психическая сила
+
+LP
+= LP
+
+Max LP
+= Макс. LP
+
+WP
+= WP
+
+Max WP
+= Макс. WP
+
+JP
+= JP
+
+Max JP
+= Макс. JP
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your credits, the HP, LP, WP, JP, stats and equipment of every character, and the items in the bag.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Деньги, HP, LP, WP, JP, характеристики и снаряжение каждого персонажа, а также предметы в сумке.
+
+Game screen: Your credits, the HP, LP, WP, JP, stats and equipment of every character, and the items in the bag
+= Экран игры: деньги, HP, LP, WP, JP, характеристики и снаряжение каждого персонажа, а также предметы в сумке
+
+Martial arts
+= Рукопашный бой
+
+Flame
+= Пламя
+
+Tone
+= Звук
+
+Armor 3
+= Броня 3
+
+Armor 4
+= Броня 4
+
+Art 1
+= Приём 1
+
+Art 2
+= Приём 2
+
+Art 3
+= Приём 3
+
+Art 4
+= Приём 4
+
+Art 5
+= Приём 5
+
+Art 6
+= Приём 6
+
+Art 7
+= Приём 7
+
+Art 8
+= Приём 8
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your chips, the HP, LP, WP, SP, crowns, skill levels, equipment and arts of every character, and all 64 item places.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Фишки, HP, LP, WP, SP, кроны, уровни навыков, снаряжение и приёмы каждого персонажа, а также все 64 ячейки предметов.
+
+Game screen: Your chips, the HP, LP, WP, SP, crowns, skill levels, equipment and arts of every character, and all 64 item places
+= Экран игры: фишки, HP, LP, WP, SP, кроны, уровни навыков, снаряжение и приёмы каждого персонажа, а также все 64 ячейки предметов
+
+Crest 1
+= Герб 1
+
+Crest 2
+= Герб 2
+
+Silver, save 2
+= Серебро, сохранение 2
+
+Characters, save 2
+= Персонажи, сохранение 2
+
+Stats, save 2
+= Характеристики, сохранение 2
+
+Equipment, save 2
+= Снаряжение, сохранение 2
+
+Items, save 2
+= Предметы, сохранение 2
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your silver, the level, experience, HP, MP, stats, equipment and crests of all seven characters, and the count of every item.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Серебро, уровень, опыт, HP, MP, характеристики, снаряжение и гербы всех семи персонажей, а также количество каждого предмета.
+
+Game screen: Your silver, the level, experience, HP, MP, stats, equipment and crests of all seven characters, and the count of every item
+= Экран игры: серебро, уровень, опыт, HP, MP, характеристики, снаряжение и гербы всех семи персонажей, а также количество каждого предмета
+
+Technique
+= Техника
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your money, casino tokens, the level, HP, SP, stats and equipment of the party, and the count of every tarot card and item.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Деньги, жетоны казино, уровень, HP, SP, характеристики и снаряжение группы, а также количество всех карт Таро и предметов.
+
+Game screen: Your money, casino tokens, the level, HP, SP, stats and equipment of the party, and the count of every tarot card and item
+= Экран игры: деньги, жетоны казино, уровень, HP, SP, характеристики и снаряжение группы, а также количество всех карт Таро и предметов
+
+Mega Buster
+= Мега-бластер
+
+Special weapon
+= Особое оружие
+
+Buster parts
+= Детали бластера
+
+Rapid
+= Скорострельность
+
+Part
+= Деталь
+
+Buster part 1
+= Деталь бластера 1
+
+Buster part 2
+= Деталь бластера 2
+
+Buster part 3
+= Деталь бластера 3
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Zenny, Mega Man's gear and buster parts, and the upgrade levels of the Mega Buster and every special weapon.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Зенни, снаряжение и детали бластера Мегамена, а также уровни улучшений Мега-бластера и каждого особого оружия.
+
+Game screen: Zenny, Mega Man's gear and buster parts, and the upgrade levels of the Mega Buster and every special weapon
+= Экран игры: зенни, снаряжение и детали бластера Мегамена, а также уровни улучшений Мега-бластера и каждого особого оружия
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Money, steps and play time, the level, HP, MP, experience, stats, esper and equipment of the party, and the inventory's items.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Деньги, шаги и время игры, уровень, HP, MP, опыт, характеристики, эспер и снаряжение группы, а также предметы инвентаря.
+
+Game screen: Money, steps and play time, the level, HP, MP, experience, stats, esper and equipment of the party, and the inventory's items
+= Экран игры: деньги, шаги и время игры, уровень, HP, MP, опыт, характеристики, эспер и снаряжение группы, а также предметы инвентаря
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold and silver points, the experience, tech points, HP, MP, stats and equipment of all seven heroes, and the inventory's items.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Золото и серебряные очки, опыт, очки техник, HP, MP, характеристики и снаряжение семи героев, а также предметы инвентаря.
+
+Game screen: Gold and silver points, the experience, tech points, HP, MP, stats and equipment of all seven heroes, and the inventory's items
+= Экран игры: золото и серебряные очки, опыт, очки техник, HP, MP, характеристики и снаряжение семи героев, а также предметы инвентаря
+
+Right shield
+= Правый щит
+
+Left shield
+= Левый щит
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your gil, the job, level, experience, HP, MP, stats and equipment of the four heroes, and the inventory's items.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Гили, профессия, уровень, опыт, HP, MP, характеристики и снаряжение четырёх героев, а также предметы инвентаря.
+
+Game screen: Your gil, the job, level, experience, HP, MP, stats and equipment of the four heroes, and the inventory's items
+= Экран игры: гили, профессия, уровень, опыт, HP, MP, характеристики и снаряжение четырёх героев, а также предметы инвентаря
+
+Level 5
+= Уровень 5
+
+Level 6
+= Уровень 6
+
+Level 7
+= Уровень 7
+
+Level 8
+= Уровень 8
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gil and steps, the class, level, experience, HP, MP, stats and equipment of the four heroes, and the items in the bag.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Гили и шаги, класс, уровень, опыт, HP, MP, характеристики и снаряжение четырёх героев, а также предметы в сумке.
+
+Game screen: Gil and steps, the class, level, experience, HP, MP, stats and equipment of the four heroes, and the items in the bag
+= Экран игры: гили и шаги, класс, уровень, опыт, HP, MP, характеристики и снаряжение четырёх героев, а также предметы в сумке
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gil and steps, the HP, MP, stats, equipment, weapon skills and spells of all nine characters, and the items in the bag.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Гили и шаги, HP, MP, характеристики, снаряжение, владение оружием и заклинания девяти персонажей, а также предметы в сумке.
+
+Game screen: Gil and steps, the HP, MP, stats, equipment, weapon skills and spells of all nine characters, and the items in the bag
+= Экран игры: гили и шаги, HP, MP, характеристики, снаряжение, владение оружием и заклинания девяти персонажей, а также предметы в сумке
+
+Style
+= Стиль
+
+Fodder
+= Корм
+
+Chicken feed
+= Корм для кур
+
+Fish food
+= Корм для рыб
+
+Power Berries eaten
+= Съедено ягод силы
+
+Tool experience
+= Опыт инструментов
+
+Sickle
+= Серп
+
+Hoe
+= Мотыга
+
+Ax
+= Топор
+
+Watering can
+= Лейка
+
+Rucksack tools
+= Рюкзак: инструменты
+
+Rucksack items
+= Рюкзак: предметы
+
+Refrigerator
+= Холодильник
+
+Toolbox
+= Ящик с инструментами
+
+Shelf
+= Полка
+
+Merit points
+= Очки заслуг
+
+Partners
+= Партнёры
+
+Brains
+= Ум
+
+Discipline
+= Дисциплина
+
+Item storage
+= Хранилище предметов
+
+Below bronze
+= Ниже бронзы
+
+B
+= B
+
+IC
+= IC
+
+IB
+= IB
+
+IA
+= IA
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold, the bank and casino coins, and the level, experience, HP, MP and stats of the hero and five companions.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Золото, банк и монеты казино, а также уровень, опыт, HP, MP и характеристики героя и пяти спутников.
+
+Game screen: gold, the bank and casino coins, and the level, experience, HP, MP and stats of the hero and five companions
+= Экран игры: золото, банк и монеты казино, а также уровень, опыт, HP, MP и характеристики героя и пяти спутников
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Money, lumber, fodder and feed, stamina, the experience of every tool, and the items in the rucksack, refrigerator, toolbox and shelf.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Деньги, древесина, корма, выносливость, опыт каждого инструмента и предметы в рюкзаке, холодильнике, ящике с инструментами и на полке.
+
+Game screen: money, lumber, fodder and feed, stamina, the experience of every tool, and the items in the rucksack, refrigerator, toolbox and shelf
+= Экран игры: деньги, древесина, корма, выносливость, опыт каждого инструмента и предметы в рюкзаке, холодильнике, ящике с инструментами и на полке
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Bits and merit points, the partner's HP, MP, stats, mood, weight and age, and the items in the bag and in storage.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Биты и очки заслуг, HP, MP, характеристики, настроение, вес и возраст партнёра, а также предметы в сумке и хранилище.
+
+Game screen: bits and merit points, the partner's HP, MP, stats, mood, weight and age, and the items in the bag and in storage
+= Экран игры: биты и очки заслуг, HP, MP, характеристики, настроение, вес и возраст партнёра, а также предметы в сумке и хранилище
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Bits, and the level, experience, HP, MP, stats and resistances of all eight partners.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Биты, а также уровень, опыт, HP, MP, характеристики и сопротивления всех восьми партнёров.
+
+Game screen: bits, and the level, experience, HP, MP, stats and resistances of all eight partners
+= Экран игры: биты, а также уровень, опыт, HP, MP, характеристики и сопротивления всех восьми партнёров
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Credits and the medal of every licence test.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Кредиты и медаль за каждый экзамен на лицензию.
+
+Game screen: credits and the medal of every licence test
+= Экран игры: кредиты и медаль за каждый экзамен на лицензию
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, experience, HP and stats of the hero, the companion and the pet.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Лукры, а также уровень, опыт, HP и характеристики героя, спутника и питомца.
+
+Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
+= Экран игры: лукры, а также уровень, опыт, HP и характеристики героя, спутника и питомца

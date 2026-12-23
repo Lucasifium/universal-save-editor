@@ -2663,6 +2663,9 @@ Experience multiplier
 Fights won
 = Combats gagnés
 
+Fists
+= Poings
+
 Game screen: Hegemony credits, wins, deaths, chests opened and play time
 = Écran de jeu : les crédits de l'Hégémonie, les victoires, les morts, les coffres ouverts et le temps de jeu
 
@@ -22809,9 +22812,6 @@ Syrup Jar
 
 TKOs
 = TKOs
-
-TOSSaveData0.dat. Gald is kept in two places and both are written. Item counts go up to 20.
-= TOSSaveData0.dat. Le Gald est conservé à deux endroits et les deux sont écrits. Les quantités d'objets vont jusqu'à 20.
 
 TP
 = TP
@@ -65187,11 +65187,11 @@ Gorlek Ore
 Shard slots
 = Emplacements de fragments
 
-DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.
-= DATA dans %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigueur, force, vitesse et dégâts de lancer de chaque guerrier. Fermez d'abord le jeu.
+DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, speed and throwing damage of every warrior. Close the game first.
+= DATA dans %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigueur, vitesse et dégâts de lancer de chaque guerrier. Fermez d'abord le jeu.
 
-Game screen: vigour, strength, speed and throwing damage of every warrior
-= Écran de jeu : vigueur, force, vitesse et dégâts de lancer de chaque guerrier
+Game screen: vigour, speed and throwing damage of every warrior
+= Écran de jeu : vigueur, vitesse et dégâts de lancer de chaque guerrier
 
 Warriors
 = Guerriers
@@ -65694,5 +65694,527 @@ Game screen: the permanent upgrade ranks, unlocks, bikes and armor, kills, wins 
 Game screen: your funds, each agent's level, experience and skill points, and the researcher, scientist, doctor and kill counters
 = Écran de jeu : vos fonds, le niveau, l'expérience et les points de compétence de chaque agent, et les compteurs de chercheurs, scientifiques, médecins et victimes
 
-Fists
-= Poings
+TOSSaveData0.dat, or a GameCube save. Gald is kept in two places and both are written. Item counts go up to 20.
+= TOSSaveData0.dat, ou une sauvegarde GameCube. Le Gald est conservé à deux endroits et les deux sont écrits. Les quantités d'objets vont jusqu'à 20.
+
+A PlayStation 2 save, each in a folder of its own. Potch, experience, weapon level and stats of every character, their rune levels, and the items in the bag.
+= Une sauvegarde PlayStation 2, chacune dans son dossier. Potch, expérience, niveau d'arme et caractéristiques de chaque personnage, ses niveaux de rune et les objets du sac.
+
+<game id>s400 … (one per save)
+= <game id>s400 … (un par sauvegarde)
+
+Close the emulator first. Every 1,000 experience is one level, up to level 99.
+= Ferme d'abord l'émulateur. Chaque tranche de 1 000 points d'expérience donne un niveau, jusqu'au niveau 99.
+
+Max level 1
+= Niveau max 1
+
+Max level 2
+= Niveau max 2
+
+Max level 3
+= Niveau max 3
+
+Max level 4
+= Niveau max 4
+
+SKL
+= SKL
+
+MAG
+= MAG
+
+EVA
+= EVA
+
+PDF
+= PDF
+
+MDF
+= MDF
+
+LUC
+= LUC
+
+Game screen: potch, experience, weapon level and stats of every character, their rune levels, and the items in the bag
+= Écran de jeu : potch, expérience, niveau d'arme et caractéristiques de chaque personnage, ses niveaux de rune et les objets du sac
+
+A PlayStation 2 save, each in a folder of its own. Zehn, hunter points, and the level, HP, AP and stats of all eight party members.
+= Une sauvegarde PlayStation 2, chacune dans son dossier. Zehn, points de chasseur, et niveau, HP, AP et caractéristiques des huit membres du groupe.
+
+<game id>LV5RG_00 … (one per save)
+= <game id>LV5RG_00 … (un par sauvegarde)
+
+Close the emulator first. The party members after Jaster are numbered in the order the game keeps them. Their level and HP tell you who is who.
+= Ferme d'abord l'émulateur. Les membres du groupe après Jaster sont numérotés dans l'ordre du jeu. Leur niveau et leurs HP permettent de les reconnaître.
+
+Zehn
+= Zehn
+
+Hunter points
+= Points de chasseur
+
+Game screen: zehn, hunter points, and the level, HP, AP and stats of all eight party members
+= Écran de jeu : zehn, points de chasseur, et niveau, HP, AP et caractéristiques des huit membres du groupe
+
+Game screen: gald, grade points, the records, all nine characters and every item
+= Écran de jeu : Gald, points de grade, les records, les neuf personnages et tous les objets
+
+Dragoon level
+= Niveau Dragoon
+
+Dragoon experience
+= Expérience Dragoon
+
+Additions
+= Additions
+
+Spare equipment
+= Équipement de réserve
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold, stardust, the level, HP, MP and SP of all nine characters, their equipment and additions, and the items carried.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). Or, poussière d'étoile, niveau, HP, MP et SP des neuf personnages, leur équipement et leurs additions, et les objets transportés.
+
+Game screen: gold, stardust, the level, HP, MP and SP of all nine characters, their equipment and additions, and the items carried
+= Écran de jeu : or, poussière d'étoile, niveau, HP, MP et SP des neuf personnages, leur équipement et leurs additions, et les objets transportés
+
+Fishing points
+= Points de pêche
+
+Base maximum HP
+= HP max de base
+
+Base maximum MP
+= MP max de base
+
+Upper defense
+= Défense haute
+
+Lower defense
+= Défense basse
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold, coins, fishing points, the level, HP, MP, stats and equipment of Vahn, Noa and Gala, and the items.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). Or, pièces, points de pêche, niveau, HP, MP, caractéristiques et équipement de Vahn, Noa et Gala, et les objets.
+
+Game screen: gold, coins, fishing points, the level, HP, MP, stats and equipment of Vahn, Noa and Gala, and the items
+= Écran de jeu : or, pièces, points de pêche, niveau, HP, MP, caractéristiques et équipement de Vahn, Noa et Gala, et les objets
+
+Base power
+= Puissance de base
+
+Base intelligence
+= Intelligence de base
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Zenny, the level, HP, AP, stats, equipment and master of all eight characters, and the items, weapons, armor and accessories.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). Zenny, niveau, HP, AP, caractéristiques, équipement et maître des huit personnages, et les objets, armes, armures et accessoires.
+
+Game screen: zenny, the level, HP, AP, stats, equipment and master of all eight characters, and the items, weapons, armor and accessories
+= Écran de jeu : zenny, niveau, HP, AP, caractéristiques, équipement et maître des huit personnages, et les objets, armes, armures et accessoires
+
+Magic endurance
+= Résistance magique
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). Argent, niveau, HP, MP, caractéristiques, équipement et objets portés par chaque personnage, et le sac commun.
+
+Game screen: silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag
+= Écran de jeu : argent, niveau, HP, MP, caractéristiques, équipement et objets portés par chaque personnage, et le sac commun
+
+Ashley
+= Ashley
+
+DP
+= DP
+
+Max DP
+= DP max
+
+Phantom
+= Fantôme
+
+Undead
+= Mort-vivant
+
+Dragon
+= Dragon
+
+Weapon kills
+= Ennemis tués par arme
+
+Affinities
+= Affinités
+
+Enemy types
+= Types d'ennemis
+
+Grips and gems
+= Poignées et gemmes
+
+Great swords
+= Grandes épées
+
+Axes and maces
+= Haches et masses
+
+Great axes
+= Grandes haches
+
+Heavy maces
+= Masses lourdes
+
+Bare hands
+= Mains nues
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Ashley's HP, MP and stats, the points and values of every blade, piece of armor and gem against enemy types and affinities, the items, and the kills with each kind of weapon.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). Les HP, MP et caractéristiques d'Ashley, les points et valeurs de chaque lame, armure et gemme face aux types d'ennemis et affinités, les objets et les ennemis tués par type d'arme.
+
+Game screen: Ashley's HP, MP and stats, the points and values of every blade, piece of armor and gem against enemy types and affinities, the items, and the kills with each kind of weapon
+= Écran de jeu : les HP, MP et caractéristiques d'Ashley, les points et valeurs de chaque lame, armure et gemme face aux types d'ennemis et affinités, les objets et les ennemis tués par type d'arme
+
+Gella
+= Gella
+
+Sorcery
+= Sorcellerie
+
+Response
+= Réaction
+
+Personal skill points
+= Points de compétences personnelles
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gella, and the level, experience, HP, MP and stats of Rudy, Jack and Cecilia.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). Les gella ainsi que le niveau, l'expérience, les HP, MP et caractéristiques de Rudy, Jack et Cecilia.
+
+Game screen: gella, and the level, experience, HP, MP and stats of Rudy, Jack and Cecilia
+= Écran de jeu : les gella ainsi que le niveau, l'expérience, les HP, MP et caractéristiques de Rudy, Jack et Cecilia
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gella, the level, experience, HP, stats and equipment of every character, and the items.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). Les gella, le niveau, l'expérience, les HP, caractéristiques et équipement de chaque personnage, et les objets.
+
+Game screen: gella, the level, experience, HP, stats and equipment of every character, and the items
+= Écran de jeu : les gella, le niveau, l'expérience, les HP, caractéristiques et équipement de chaque personnage, et les objets
+
+Aya
+= Aya
+
+Bonus points
+= Points bonus
+
+Bonus points spent
+= Points bonus dépensés
+
+Parasite energy
+= Énergie parasite
+
+Parasite energies
+= Énergies parasites
+
+Active time
+= Temps actif
+
+Item capacity
+= Capacité d'objets
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Aya's level, experience, HP and bonus points, her parasite energies, and the items she carries and keeps in storage.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). Le niveau, l'expérience, les HP et les points bonus d'Aya, ses énergies parasites et les objets portés et entreposés.
+
+Game screen: Aya's level, experience, HP and bonus points, her parasite energies, and the items she carries and keeps in storage
+= Écran de jeu : le niveau, l'expérience, les HP et les points bonus d'Aya, ses énergies parasites et les objets portés et entreposés
+
+Psychic power
+= Pouvoir psychique
+
+LP
+= LP
+
+Max LP
+= LP max
+
+WP
+= WP
+
+Max WP
+= WP max
+
+JP
+= JP
+
+Max JP
+= JP max
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your credits, the HP, LP, WP, JP, stats and equipment of every character, and the items in the bag.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). L'argent, les HP, LP, WP, JP, attributs et équipement de chaque personnage et les objets du sac.
+
+Game screen: Your credits, the HP, LP, WP, JP, stats and equipment of every character, and the items in the bag
+= Écran de jeu : l'argent, les HP, LP, WP, JP, attributs et équipement de chaque personnage et les objets du sac
+
+Martial arts
+= Arts martiaux
+
+Flame
+= Flamme
+
+Tone
+= Son
+
+Armor 3
+= Armure 3
+
+Armor 4
+= Armure 4
+
+Art 1
+= Art 1
+
+Art 2
+= Art 2
+
+Art 3
+= Art 3
+
+Art 4
+= Art 4
+
+Art 5
+= Art 5
+
+Art 6
+= Art 6
+
+Art 7
+= Art 7
+
+Art 8
+= Art 8
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your chips, the HP, LP, WP, SP, crowns, skill levels, equipment and arts of every character, and all 64 item places.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). Les jetons, les HP, LP, WP, SP, couronnes, niveaux de compétence, équipement et arts de chaque personnage et les 64 emplacements d'objets.
+
+Game screen: Your chips, the HP, LP, WP, SP, crowns, skill levels, equipment and arts of every character, and all 64 item places
+= Écran de jeu : les jetons, les HP, LP, WP, SP, couronnes, niveaux de compétence, équipement et arts de chaque personnage et les 64 emplacements d'objets
+
+Crest 1
+= Emblème 1
+
+Crest 2
+= Emblème 2
+
+Silver, save 2
+= Argent, sauvegarde 2
+
+Characters, save 2
+= Personnages, sauvegarde 2
+
+Stats, save 2
+= Stats, sauvegarde 2
+
+Equipment, save 2
+= Équipement, sauvegarde 2
+
+Items, save 2
+= Objets, sauvegarde 2
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your silver, the level, experience, HP, MP, stats, equipment and crests of all seven characters, and the count of every item.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). L'argent, le niveau, l'expérience, les HP, MP, attributs, équipement et emblèmes des sept personnages et la quantité de chaque objet.
+
+Game screen: Your silver, the level, experience, HP, MP, stats, equipment and crests of all seven characters, and the count of every item
+= Écran de jeu : l'argent, le niveau, l'expérience, les HP, MP, attributs, équipement et emblèmes des sept personnages et la quantité de chaque objet
+
+Technique
+= Technique
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your money, casino tokens, the level, HP, SP, stats and equipment of the party, and the count of every tarot card and item.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). L'argent, les jetons du casino, le niveau, les HP, SP, attributs et équipement du groupe et la quantité de chaque carte de tarot et objet.
+
+Game screen: Your money, casino tokens, the level, HP, SP, stats and equipment of the party, and the count of every tarot card and item
+= Écran de jeu : l'argent, les jetons du casino, le niveau, les HP, SP, attributs et équipement du groupe et la quantité de chaque carte de tarot et objet
+
+Mega Buster
+= Mega Buster
+
+Special weapon
+= Arme spéciale
+
+Buster parts
+= Pièces de buster
+
+Rapid
+= Cadence
+
+Part
+= Pièce
+
+Buster part 1
+= Pièce de buster 1
+
+Buster part 2
+= Pièce de buster 2
+
+Buster part 3
+= Pièce de buster 3
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Zenny, Mega Man's gear and buster parts, and the upgrade levels of the Mega Buster and every special weapon.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). Les zenny, l'équipement et les pièces de buster de Mega Man et les niveaux d'amélioration du Mega Buster et de chaque arme spéciale.
+
+Game screen: Zenny, Mega Man's gear and buster parts, and the upgrade levels of the Mega Buster and every special weapon
+= Écran de jeu : les zenny, l'équipement et les pièces de buster de Mega Man et les niveaux d'amélioration du Mega Buster et de chaque arme spéciale
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Money, steps and play time, the level, HP, MP, experience, stats, esper and equipment of the party, and the inventory's items.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). L'argent, les pas et le temps de jeu, le niveau, les HP, MP, l'expérience, les attributs, l'Esper et l'équipement du groupe et les objets de l'inventaire.
+
+Game screen: Money, steps and play time, the level, HP, MP, experience, stats, esper and equipment of the party, and the inventory's items
+= Écran de jeu : l'argent, les pas et le temps de jeu, le niveau, les HP, MP, l'expérience, les attributs, l'Esper et l'équipement du groupe et les objets de l'inventaire
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold and silver points, the experience, tech points, HP, MP, stats and equipment of all seven heroes, and the inventory's items.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). L'or et les points d'argent, l'expérience, les points de technique, les HP, MP, attributs et équipement des sept héros et les objets de l'inventaire.
+
+Game screen: Gold and silver points, the experience, tech points, HP, MP, stats and equipment of all seven heroes, and the inventory's items
+= Écran de jeu : l'or et les points d'argent, l'expérience, les points de technique, les HP, MP, attributs et équipement des sept héros et les objets de l'inventaire
+
+Right shield
+= Bouclier droit
+
+Left shield
+= Bouclier gauche
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Your gil, the job, level, experience, HP, MP, stats and equipment of the four heroes, and the inventory's items.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). Les gils, le métier, le niveau, l'expérience, les HP, MP, attributs et équipement des quatre héros et les objets de l'inventaire.
+
+Game screen: Your gil, the job, level, experience, HP, MP, stats and equipment of the four heroes, and the inventory's items
+= Écran de jeu : les gils, le métier, le niveau, l'expérience, les HP, MP, attributs et équipement des quatre héros et les objets de l'inventaire
+
+Level 5
+= Niveau 5
+
+Level 6
+= Niveau 6
+
+Level 7
+= Niveau 7
+
+Level 8
+= Niveau 8
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gil and steps, the class, level, experience, HP, MP, stats and equipment of the four heroes, and the items in the bag.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). Les gils et les pas, la classe, le niveau, l'expérience, les HP, MP, attributs et équipement des quatre héros et les objets du sac.
+
+Game screen: Gil and steps, the class, level, experience, HP, MP, stats and equipment of the four heroes, and the items in the bag
+= Écran de jeu : les gils et les pas, la classe, le niveau, l'expérience, les HP, MP, attributs et équipement des quatre héros et les objets du sac
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gil and steps, the HP, MP, stats, equipment, weapon skills and spells of all nine characters, and the items in the bag.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). Les gils et les pas, les HP, MP, attributs, équipement, maîtrises d'armes et sorts des neuf personnages et les objets du sac.
+
+Game screen: Gil and steps, the HP, MP, stats, equipment, weapon skills and spells of all nine characters, and the items in the bag
+= Écran de jeu : les gils et les pas, les HP, MP, attributs, équipement, maîtrises d'armes et sorts des neuf personnages et les objets du sac
+
+Style
+= Style
+
+Fodder
+= Fourrage
+
+Chicken feed
+= Grain pour poules
+
+Fish food
+= Nourriture pour poissons
+
+Power Berries eaten
+= Baies de puissance mangées
+
+Tool experience
+= Expérience des outils
+
+Sickle
+= Faucille
+
+Hoe
+= Houe
+
+Ax
+= Hache
+
+Watering can
+= Arrosoir
+
+Rucksack tools
+= Sac à dos : outils
+
+Rucksack items
+= Sac à dos : objets
+
+Refrigerator
+= Réfrigérateur
+
+Toolbox
+= Boîte à outils
+
+Shelf
+= Étagère
+
+Merit points
+= Points de mérite
+
+Partners
+= Partenaires
+
+Brains
+= Intelligence
+
+Discipline
+= Discipline
+
+Item storage
+= Stock d'objets
+
+Below bronze
+= Sous le bronze
+
+B
+= B
+
+IC
+= IC
+
+IB
+= IB
+
+IA
+= IA
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold, the bank and casino coins, and the level, experience, HP, MP and stats of the hero and five companions.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). L'or, la banque et les jetons du casino, et le niveau, l'expérience, les HP, MP et attributs du héros et de ses cinq compagnons.
+
+Game screen: gold, the bank and casino coins, and the level, experience, HP, MP and stats of the hero and five companions
+= Écran de jeu : l'or, la banque et les jetons du casino, et le niveau, l'expérience, les HP, MP et attributs du héros et de ses cinq compagnons
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Money, lumber, fodder and feed, stamina, the experience of every tool, and the items in the rucksack, refrigerator, toolbox and shelf.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). L'argent, le bois, le fourrage et le grain, l'endurance, l'expérience de chaque outil et les objets du sac à dos, du réfrigérateur, de la boîte à outils et de l'étagère.
+
+Game screen: money, lumber, fodder and feed, stamina, the experience of every tool, and the items in the rucksack, refrigerator, toolbox and shelf
+= Écran de jeu : l'argent, le bois, le fourrage et le grain, l'endurance, l'expérience de chaque outil et les objets du sac à dos, du réfrigérateur, de la boîte à outils et de l'étagère
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Bits and merit points, the partner's HP, MP, stats, mood, weight and age, and the items in the bag and in storage.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). Les bits et les points de mérite, les HP, MP, attributs, l'humeur, le poids et l'âge du partenaire et les objets du sac et du stock.
+
+Game screen: bits and merit points, the partner's HP, MP, stats, mood, weight and age, and the items in the bag and in storage
+= Écran de jeu : les bits et les points de mérite, les HP, MP, attributs, l'humeur, le poids et l'âge du partenaire et les objets du sac et du stock
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Bits, and the level, experience, HP, MP, stats and resistances of all eight partners.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). Les bits et le niveau, l'expérience, les HP, MP, attributs et résistances des huit partenaires.
+
+Game screen: bits, and the level, experience, HP, MP, stats and resistances of all eight partners
+= Écran de jeu : les bits et le niveau, l'expérience, les HP, MP, attributs et résistances des huit partenaires
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Credits and the medal of every licence test.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). Les crédits et la médaille de chaque épreuve de permis.
+
+Game screen: credits and the medal of every licence test
+= Écran de jeu : les crédits et la médaille de chaque épreuve de permis
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, experience, HP and stats of the hero, the companion and the pet.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). Les lucres et le niveau, l'expérience, les HP et attributs du héros, du compagnon et du familier.
+
+Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
+= Écran de jeu : les lucres et le niveau, l'expérience, les HP et attributs du héros, du compagnon et du familier

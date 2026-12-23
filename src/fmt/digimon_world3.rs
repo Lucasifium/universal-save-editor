@@ -1,0 +1,104 @@
+//! Digimon World 3 for the PlayStation (Digimon World 2003 in Europe): four 8 KiB blocks. Two
+//! parts of the save start with a check byte, the exclusive or of the part from its fourth byte
+//! on: the summary for the load screen at 0x200 and the game itself at 0x300. The money is at
+//! 0x36C, and eight records of 0x3DC bytes, one per partner, start at 0xA60.
+//!
+//! The places come from the published cheat list (almarsguides.com) and were worked out from
+//! public saves.
+
+use super::fields::{Builder, Checksum, Kind};
+use super::ps1::{is_save, title};
+use crate::tree::TreeDoc;
+
+pub const KIND: &str = "Digimon World 3 save";
+
+const BLOCKS: usize = 4;
+const SUMMARY: usize = 0x200;
+const GAME: usize = 0x300;
+const BITS: usize = 0x36C;
+const PARTNERS: usize = 0xA60;
+const STRIDE: usize = 0x3DC;
+const NAMES: [&str; 8] = ["Kotemon", "Kumamon", "Monmon", "Agumon", "Veemon", "Guilmon", "Renamon", "Patamon"];
+
+/// Where the part at `GAME` ends; the European one is a little longer.
+fn end(d: &[u8]) -> Option<usize> {
+    if !is_save(d, BLOCKS) || &d[SUMMARY + 4..SUMMARY + 7] != b"DMW" {
+        return None;
+    }
+    match d[SUMMARY + 2] {
+        3 => Some(0x29BC),
+        4 => Some(0x29C8),
+        _ => None,
+    }
+}
+
+fn check(part: &[u8]) -> u8 {
+    part[3..].iter().fold(0, |x, b| x ^ b)
+}
+
+pub fn looks_like(d: &[u8]) -> bool {
+    end(d).is_some_and(|end| d[SUMMARY] == check(&d[SUMMARY..GAME]) && d[GAME] == check(&d[GAME..end]))
+}
+
+pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+    if !looks_like(d) {
+        return Err("not a Digimon World 3 save".into());
+    }
+    let mut b = Builder::new(d);
+    b.info(&["Info", "Save title"], title(d));
+    b.ranged(&["General", "Bits"], BITS, Kind::U32, 0, 99_999_999);
+    for (i, who) in NAMES.iter().enumerate() {
+        let at = PARTNERS + i * STRIDE;
+        b.ranged(&["Partners", who, "Level"], at + 0x24, Kind::U16, 1, 99);
+        b.ranged(&["Partners", who, "Experience"], at + 0x20, Kind::U32, 0, 9_999_999);
+        for (k, name) in ["HP", "Max HP", "MP", "Max MP"].iter().enumerate() {
+            b.ranged(&["Partners", who, name], at + 0x28 + k * 2, Kind::U16, 0, 9999);
+        }
+        for (k, name) in ["Attack", "Defense", "Agility", "Wisdom", "Spirit", "Magic"].iter().enumerate() {
+            b.ranged(&["Stats", who, name], at + 0x30 + k * 2, Kind::U16, 0, 999);
+        }
+        for (k, name) in ["Fire", "Water", "Stone", "Wind", "Lightning", "Machine", "Dark"].iter().enumerate() {
+            b.ranged(&["Resistances", who, name], at + 0x3C + k * 2, Kind::U16, 0, 999);
+        }
+    }
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+}
+
+fn fix(d: &mut Vec<u8>) {
+    if let Some(end) = end(d) {
+        d[GAME] = check(&d[GAME..end]);
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn values_and_check() {
+        let mut d = vec![0u8; 0x8000];
+        d[..4].copy_from_slice(b"SC\x13\x04");
+        for at in [SUMMARY, GAME] {
+            d[at + 2] = 3;
+        }
+        d[SUMMARY + 4..SUMMARY + 7].copy_from_slice(b"DMW");
+        for i in 0..NAMES.len() {
+            d[PARTNERS + i * STRIDE + 0x24] = 5;
+        }
+        d[SUMMARY] = check(&d[SUMMARY..GAME]);
+        // What lies behind the part does not count.
+        d[0x29C0] = 7;
+        fix(&mut d);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        doc.set("/General/Bits", 70_000.into()).unwrap();
+        doc.set("/Partners/Patamon/Level", 60.into()).unwrap();
+        doc.set("/Resistances/Agumon/Dark", 300.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert!(doc.agrees_with(&parse(&out).unwrap()));
+        assert_eq!(out[PARTNERS + 7 * STRIDE + 0x24], 60);
+        let mut bad = out;
+        bad[0x1000] ^= 1;
+        assert!(!looks_like(&bad));
+    }
+}

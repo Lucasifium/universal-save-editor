@@ -938,9 +938,9 @@ fn tr_text(s: &str) -> String {
     if let Some((head, rest)) = s.split_once(": ") {
         return format!("{}: {}", tr_text(head), tr_text(rest));
     }
-    // "Slot 2", "Mario 1": a name and a number.
+    // "Slot 2", "Item slot 12": a name and a number.
     if let Some((word, n)) = s.rsplit_once(' ') {
-        if !n.is_empty() && n.chars().all(|c| c.is_ascii_digit()) && word.chars().all(|c| c.is_ascii_alphabetic()) {
+        if !n.is_empty() && n.chars().all(|c| c.is_ascii_digit()) && word.chars().all(|c| c.is_ascii_alphabetic() || c == ' ') {
             let pat = format!("{word} {{0}}");
             let t = tr_any(&pat);
             if t != pat {

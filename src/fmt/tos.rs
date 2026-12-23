@@ -6,46 +6,93 @@
 //! 0x118-byte character records from 0x548 (Lloyd, Colette, Genis, Raine, Sheena, Zelos,
 //! Presea, Regal, Kratos), the party at 0x111D, one byte per item from 0x112E, and the grade
 //! points (× 100) at 0x1D84.
+//!
+//! The GameCube save (`.gci`, 24,640 bytes) holds the same data big-endian from 0x2080, with
+//! the parts after the header a little earlier. It starts with two sums of the 32-bit words
+//! from its eighth byte on: the whole save's and the header's.
 
-use super::bytes::le32_or_0;
+use super::bytes::{be32_or_0, le32_or_0};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Tales of Symphonia save";
 pub const SIZE: usize = 10240;
-const CHARS: usize = 0x548;
 const STRIDE: usize = 0x118;
-const ITEMS: usize = 0x112E;
 const NAMES: [&str; 9] = ["Lloyd", "Colette", "Genis", "Raine", "Sheena", "Zelos", "Presea", "Regal", "Kratos"];
 
-/// 10,240 bytes, nine characters with levels up to 250 and plausible gald and play time.
-pub fn looks(d: &[u8]) -> bool {
-    if d.len() != SIZE {
-        return false;
+/// Where one version of the game keeps things.
+struct Layout {
+    big_endian: bool,
+    /// Where the save starts in the file.
+    base: usize,
+    gald_copy: usize,
+    chars: usize,
+    items: usize,
+    grade: usize,
+}
+
+const PC: Layout = Layout { big_endian: false, base: 0, gald_copy: 0x1D0, chars: 0x548, items: 0x112E, grade: 0x1D84 };
+const GAMECUBE: Layout = Layout { big_endian: true, base: 0x2080, gald_copy: 0x1C0, chars: 0x488, items: 0x106E, grade: 0x2100 };
+const GCI_SIZE: usize = 0x6040;
+/// The ends of what the GameCube save's two sums cover, from the save's start.
+const SUM_ENDS: [usize; 2] = [0x29D4, 0x198];
+
+/// The sum of the GameCube save's words up to `end`.
+fn sum(d: &[u8], end: usize) -> u32 {
+    d[GAMECUBE.base + 8..GAMECUBE.base + end].chunks_exact(4).fold(0, |t, w| t.wrapping_add(be32_or_0(w, 0)))
+}
+
+fn fix_sums(d: &mut Vec<u8>) {
+    for (i, end) in SUM_ENDS.into_iter().enumerate() {
+        let (v, at) = (sum(d, end), GAMECUBE.base + i * 4);
+        d[at..at + 4].copy_from_slice(&v.to_be_bytes());
     }
-    let levels_ok = (0..9).all(|i| (1..=250).contains(&d[CHARS + i * STRIDE]));
-    let exp_ok = (0..9).all(|i| le32_or_0(d, CHARS + i * STRIDE + 8) <= 99_999_999);
-    levels_ok && exp_ok && le32_or_0(d, 0x14) <= 99_999_999 && le32_or_0(d, 0x14) == le32_or_0(d, 0x1D0)
+}
+
+fn layout(d: &[u8]) -> Option<&'static Layout> {
+    let l = match d.len() {
+        SIZE => &PC,
+        // GQS is the game's code outside Japan, GTO the Japanese one.
+        GCI_SIZE if (d.starts_with(b"GQS") || d.starts_with(b"GTO")) && d[4..6] == *b"AF" => &GAMECUBE,
+        _ => return None,
+    };
+    if l.big_endian && (0..2).any(|i| be32_or_0(d, l.base + i * 4) != sum(d, SUM_ENDS[i])) {
+        return None;
+    }
+    let read = if l.big_endian { be32_or_0 } else { le32_or_0 };
+    let chars = l.base + l.chars;
+    let levels_ok = (0..9).all(|i| (1..=250).contains(&d[chars + i * STRIDE]));
+    let exp_ok = (0..9).all(|i| read(d, chars + i * STRIDE + 8) <= 99_999_999);
+    let gald = read(d, l.base + 0x14);
+    (levels_ok && exp_ok && gald <= 99_999_999 && gald == read(d, l.base + l.gald_copy)).then_some(l)
+}
+
+/// A PC or GameCube save: nine characters with levels up to 250 and plausible gald.
+pub fn looks(d: &[u8]) -> bool {
+    layout(d).is_some()
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    if !looks(d) {
-        return Err("not a Tales of Symphonia save".into());
-    }
+    let l = layout(d).ok_or("not a Tales of Symphonia save")?;
     let mut b = Builder::new(d);
+    b.big_endian = l.big_endian;
     let g = "Party";
-    b.ranged(&[g, "Gald"], 0x14, Kind::U32, 0, 99_999_999);
-    b.mirror(&[g, "Gald"], 0x1D0);
-    b.ranged(&[g, "Most gald held"], 0x30, Kind::U32, 0, 99_999_999);
-    b.ranged(&[g, "Total gald spent"], 0x34, Kind::U32, 0, 4_000_000_000);
-    b.ranged(&[g, "Times saved"], 0x38, Kind::U32, 0, 99_999);
-    b.ranged(&[g, "Times the game was cleared"], 0x3C, Kind::U32, 0, 99);
-    b.ranged(&[g, "Battles"], 0x54, Kind::U32, 0, 999_999);
-    b.ranged(&[g, "Escapes"], 0x44, Kind::U32, 0, 999_999);
-    b.ranged(&[g, "Grade points (stored x100)"], 0x1D84, Kind::U32, 0, 99_999_999);
-    b.ranged(&[g, "Play time (frames, 60 a second)"], 0x10, Kind::U32, 0, 4_000_000_000);
+    b.ranged(&[g, "Gald"], l.base + 0x14, Kind::U32, 0, 99_999_999);
+    b.mirror(&[g, "Gald"], l.base + l.gald_copy);
+    for (name, at, max) in [
+        ("Most gald held", 0x30, 99_999_999),
+        ("Total gald spent", 0x34, 4_000_000_000),
+        ("Times saved", 0x38, 99_999),
+        ("Times the game was cleared", 0x3C, 99),
+        ("Battles", 0x40, 999_999),
+        ("Escapes", 0x44, 999_999),
+        ("Grade points (stored x100)", l.grade, 99_999_999),
+        ("Play time (frames, 60 a second)", 0x10, 4_000_000_000),
+    ] {
+        b.ranged(&[g, name], l.base + at, Kind::U32, 0, max);
+    }
     for (i, name) in NAMES.iter().enumerate() {
-        let o = CHARS + i * STRIDE;
+        let o = l.base + l.chars + i * STRIDE;
         let c = "Characters";
         b.ranged(&[c, name, "Level"], o, Kind::U8, 1, 250);
         b.ranged(&[c, name, "Experience"], o + 8, Kind::U32, 0, 99_999_999);
@@ -60,9 +107,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&[c, name, "Affection"], o + 72, Kind::U16, 0, 9999);
     }
     for (i, name) in ITEM_NAMES.iter().enumerate() {
-        b.ranged(&["Items", name], ITEMS + i, Kind::U8, 0, 20);
+        b.ranged(&["Items", name], l.base + l.items + i, Kind::U8, 0, 20);
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. Item counts go up to 20; key items are single items. Techs, titles, recipes and the Collector's Book are not shown.")))
+    let checksum = if l.big_endian { Checksum::Custom(fix_sums) } else { Checksum::None };
+    Ok(b.finish(KIND, checksum).with_note(crate::i18n::tx("Close the game first. Item counts go up to 20; key items are single items. Techs, titles, recipes and the Collector's Book are not shown.")))
 }
 
 const ITEM_NAMES: [&str; 530] = [
@@ -606,11 +654,11 @@ mod tests {
     fn sample() -> Vec<u8> {
         let mut d = vec![0u8; SIZE];
         for i in 0..9 {
-            d[CHARS + i * STRIDE] = 10 + i as u8;
+            d[PC.chars + i * STRIDE] = 10 + i as u8;
         }
         d[0x14..0x18].copy_from_slice(&5000u32.to_le_bytes());
         d[0x1D0..0x1D4].copy_from_slice(&5000u32.to_le_bytes());
-        d[ITEMS] = 7;
+        d[PC.items] = 7;
         d
     }
 
@@ -628,8 +676,37 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(le32_or_0(&out, 0x14), 123_456);
         assert_eq!(le32_or_0(&out, 0x1D0), 123_456, "the copy follows");
-        assert_eq!(out[CHARS], 200);
+        assert_eq!(out[PC.chars], 200);
         assert_eq!(out.len(), SIZE);
+    }
+
+    fn gamecube() -> Vec<u8> {
+        let l = &GAMECUBE;
+        let mut d = vec![0u8; GCI_SIZE];
+        d[..6].copy_from_slice(b"GQSEAF");
+        for i in 0..9 {
+            d[l.base + l.chars + i * STRIDE] = 10 + i as u8;
+        }
+        for at in [0x14, l.gald_copy] {
+            d[l.base + at..l.base + at + 4].copy_from_slice(&5000u32.to_be_bytes());
+        }
+        fix_sums(&mut d);
+        d
+    }
+
+    #[test]
+    fn gamecube_saves_keep_their_sums() {
+        let d = gamecube();
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        doc.set("/Party/Gald", Value::from(123_456)).unwrap();
+        doc.set("/Items/Life Bottle", Value::from(20)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[0x2080 + 0x1078], 20);
+        assert_eq!(parse(&out).unwrap().view.pointer("/Party/Gald").unwrap(), &Value::from(123_456));
+        let mut bad = d;
+        bad[0x2080 + 0x1078] = 1;
+        assert!(!looks(&bad), "the sums must fit");
     }
 
     #[test]
@@ -642,5 +719,6 @@ mod tests {
     #[test]
     fn runs_of_edits_hold() {
         crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+        crate::edit_fuzz::edits_hold("gamecube", &gamecube(), 30);
     }
 }
