@@ -33,7 +33,7 @@ fn items() -> &'static [Item] {
             let mut f = l.split('\t');
             Some(Item { class: f.next()?, cells: f.next()?.parse().ok()?, plain: f.next()? == "a", name: f.next()? })
         };
-        include_str!("data/subnautica_items.tsv").lines().filter(|l| !l.starts_with('#')).filter_map(row).collect()
+        crate::packed_text!("fmt/data/subnautica_items.tsv").lines().filter(|l| !l.starts_with('#')).filter_map(row).collect()
     })
 }
 

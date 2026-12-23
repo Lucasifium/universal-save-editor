@@ -114,7 +114,7 @@ pub struct Names {
 pub fn names() -> &'static Names {
     static N: OnceLock<Names> = OnceLock::new();
     N.get_or_init(|| {
-        let src = include_str!("data/pkm_names.txt");
+        let src = crate::packed_text!("fmt/data/pkm_names.txt");
         let line = |k: &str| src.lines().find_map(|l| l.strip_prefix(k)).unwrap_or("");
         let split = |s: &str| s.split('|').map(str::to_string).collect::<Vec<_>>();
         let nums = |s: &str| s.split(',').filter_map(|x| x.parse().ok()).collect::<Vec<i32>>();

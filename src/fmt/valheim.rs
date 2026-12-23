@@ -66,7 +66,7 @@ const PROFILE_OK: std::ops::RangeInclusive<i32> = 33..=47;
 const PLAYER_OK: std::ops::RangeInclusive<i32> = 24..=34;
 const INVENTORY_OK: std::ops::RangeInclusive<i32> = 101..=110;
 
-const ITEM_TABLE: &str = include_str!("data/valheim_items.tsv");
+static ITEM_TABLE: std::sync::LazyLock<&str> = std::sync::LazyLock::new(|| crate::packed_text!("fmt/data/valheim_items.tsv"));
 
 /// One of the game's items.
 pub struct Item {
@@ -411,7 +411,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 pub const BIOME_NAMES: [&str; 9] = ["Meadows", "BlackForest", "Swamp", "Mountain", "Plains", "Mistlands", "AshLands", "DeepNorth", "Ocean"];
 
 /// The game's recipe and material keys (`data/valheim_unlocks.txt`: `R` recipes, `M` materials).
-const UNLOCKS: &str = include_str!("data/valheim_unlocks.txt");
+static UNLOCKS: std::sync::LazyLock<&str> = std::sync::LazyLock::new(|| crate::packed_text!("fmt/data/valheim_unlocks.txt"));
 
 fn unlock_keys(tag: char) -> impl Iterator<Item = &'static str> {
     UNLOCKS.lines().filter_map(move |l| l.strip_prefix(tag).and_then(|k| k.strip_prefix(' ')))

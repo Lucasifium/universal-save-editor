@@ -302,7 +302,7 @@ struct Record {
 fn schema() -> &'static [Record] {
     static S: OnceLock<Vec<Record>> = OnceLock::new();
     S.get_or_init(|| {
-        let text = include_str!("data/cotl_schema.tsv");
+        let text = crate::packed_text!("fmt/data/cotl_schema.tsv");
         let names: Vec<&str> = text.lines().filter_map(|l| l.strip_prefix('@')).collect();
         fn kind(t: &str, names: &[&str]) -> Ty {
             match t.as_bytes().first() {

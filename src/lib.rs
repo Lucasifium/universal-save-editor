@@ -55,6 +55,7 @@ mod parity;
 mod pickle;
 mod pins;
 mod hexnames;
+mod packed_text;
 mod par;
 mod platform;
 mod pointers;

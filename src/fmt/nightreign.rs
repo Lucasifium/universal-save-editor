@@ -194,7 +194,7 @@ fn tables() -> &'static Tables {
         let mut t = Tables { heroes: vec![], vessels: HashMap::new(), relics: HashMap::new(), effects: HashMap::new(), pools: HashMap::new(), labels: HashMap::new(), by_label: HashMap::new() };
         let mut sets: HashMap<String, std::sync::Arc<HashSet<u32>>> = HashMap::new();
         let mut names: Vec<(u32, String)> = vec![];
-        for line in include_str!("nightreign_relics.txt").lines().filter(|l| !l.starts_with('#')) {
+        for line in crate::packed_text!("fmt/nightreign_relics.txt").lines().filter(|l| !l.starts_with('#')) {
             let f: Vec<&str> = line.split('\t').collect();
             let int = |i: usize| f.get(i).and_then(|s| s.parse::<i64>().ok());
             match f[0] {

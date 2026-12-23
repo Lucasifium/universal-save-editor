@@ -75,7 +75,7 @@ struct Tables {
 fn tables() -> &'static Tables {
     static T: OnceLock<Tables> = OnceLock::new();
     T.get_or_init(|| {
-        let text = include_str!("data/classics.tsv");
+        let text = crate::packed_text!("fmt/data/classics.tsv");
         let lists: HashMap<&str, Vec<(String, u64)>> = text
             .lines()
             .filter_map(|l| l.strip_prefix('='))

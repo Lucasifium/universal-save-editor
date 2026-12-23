@@ -490,7 +490,7 @@ fn plots(d: &[u8], s: &Save) -> Option<Vec<Plot>> {
 /// The name players know an item by: `SlimeDefinition.PinkTabby` is a Pink Tabby Largo.
 pub fn name_of(key: &str) -> String {
     static NAMES: std::sync::OnceLock<HashMap<&str, &str>> = std::sync::OnceLock::new();
-    let names = NAMES.get_or_init(|| include_str!("data/slime2_names.tsv").lines().filter_map(|l| l.split_once('\t')).collect());
+    let names = NAMES.get_or_init(|| crate::packed_text!("fmt/data/slime2_names.tsv").lines().filter_map(|l| l.split_once('\t')).collect());
     if let Some(n) = names.get(key) {
         return n.to_string();
     }

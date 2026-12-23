@@ -544,7 +544,7 @@ pub(crate) mod tests {
     fn the_item_list_is_sound() {
         let mut ids = std::collections::HashSet::new();
         let mut names = std::collections::HashSet::new();
-        for l in include_str!("data/starbound_items.tsv").lines() {
+        for l in crate::packed_text!("fmt/data/starbound_items.tsv").lines() {
             let c: Vec<&str> = l.split('\t').collect();
             assert!(c.len() == 6 && ids.insert(c[0]) && names.insert(c[1]) && c[3].parse::<i64>().is_ok_and(|n| n > 0), "{l}");
             assert_eq!(extras::item(c[0]).unwrap().name, c[1]);

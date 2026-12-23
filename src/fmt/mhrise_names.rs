@@ -21,7 +21,7 @@ pub struct Item {
 
 pub fn items() -> &'static [Item] {
     static ITEMS: OnceLock<Vec<Item>> = OnceLock::new();
-    ITEMS.get_or_init(|| read_items(include_str!("data/mhrise_items.tsv")))
+    ITEMS.get_or_init(|| read_items(crate::packed_text!("fmt/data/mhrise_items.tsv")))
 }
 
 /// Rows of `id, carry limit, 1 when it is offered as a new item`.
@@ -50,7 +50,7 @@ pub fn armor(id: i64) -> Option<Armor> {
     static ARMOR: OnceLock<HashMap<i64, Armor>> = OnceLock::new();
     ARMOR
         .get_or_init(|| {
-            include_str!("data/mhrise_armor.tsv")
+            crate::packed_text!("fmt/data/mhrise_armor.tsv")
                 .lines()
                 .filter_map(|l| {
                     let mut f = l.split('\t');

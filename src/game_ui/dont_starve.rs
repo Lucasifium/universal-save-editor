@@ -79,7 +79,7 @@ fn items() -> &'static HashMap<&'static str, Item> {
             let stack = [size()?, size()?, size()?];
             Some((id, Item { id, name, stack, learned: c.next()? }))
         };
-        include_str!("../fmt/data/dont_starve.tsv").lines().filter_map(row).collect()
+        crate::packed_text!("fmt/data/dont_starve.tsv").lines().filter_map(row).collect()
     })
 }
 

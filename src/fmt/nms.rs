@@ -20,7 +20,7 @@ use std::sync::OnceLock;
 const CHUNK_MAGIC: u32 = 0xFEED_A1E5;
 const CHUNK: usize = 0x80000;
 const META_MAGIC: u32 = 0xEEEE_EEBE;
-const KEYS: &str = include_str!("data/nms_keys.tsv");
+static KEYS: std::sync::LazyLock<&str> = std::sync::LazyLock::new(|| crate::packed_text!("fmt/data/nms_keys.tsv"));
 
 struct Names {
     /// Scrambled key → real name.

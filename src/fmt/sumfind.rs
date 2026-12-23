@@ -128,7 +128,7 @@ impl Algo {
                 }
                 ((b << 16) | a) as u64
             }
-            Algo::Fnv1a32 => d.iter().fold(0x811C_9DC5u32, |h, &b| (h ^ b as u32).wrapping_mul(0x0100_0193)) as u64,
+            Algo::Fnv1a32 => d.iter().fold(0x811C_9DC5u32, |h, &b| (h ^ b as u32).wrapping_mul(FNV_PRIME)) as u64,
             Algo::Sum32 => d.iter().fold(0u32, |s, &b| s.wrapping_add(b as u32)) as u64,
             Algo::Words32 => d.chunks(4).fold(0u32, |s, w| {
                 let mut b = [0u8; 4];
@@ -180,6 +180,8 @@ impl Algo {
         }
     }
 }
+
+const FNV_PRIME: u32 = 0x0100_0193;
 
 /// Which bytes the checksum covers.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -302,6 +304,147 @@ pub fn in_order(mut sums: Vec<Sum>) -> Option<Vec<Sum>> {
     Some(out)
 }
 
+/// The checksum of `a` followed by `b`, from the checksums of the two and the length of `b`.
+/// Only for the CRC-32s and Adler-32.
+fn joined(algo: Algo, a: u32, b: u32, len_b: usize) -> u32 {
+    if algo == Algo::Adler32 {
+        const M: u64 = 65521;
+        let (a1, a2, b1, b2) = (u64::from(a & 0xFFFF), u64::from(a >> 16), u64::from(b & 0xFFFF), u64::from(b >> 16));
+        let len = len_b as u64 % M;
+        let low = (a1 + b1 + M - 1) % M;
+        let high = (a2 + b2 + len * (a1 + M - 1)) % M;
+        return ((high << 16) | low) as u32;
+    }
+    let poly = if algo == Algo::Crc32 { 0xEDB8_8320u32 } else { 0x82F6_3B78 };
+    // `a` moved past `len_b` zero bytes: multiplied by x^(8 * len_b), modulo the polynomial.
+    let times = |mut x: u32, mut y: u32| {
+        let mut out = 0;
+        while x != 0 {
+            if x & 0x8000_0000 != 0 {
+                out ^= y;
+            }
+            x <<= 1;
+            y = (y >> 1) ^ (poly & (y & 1).wrapping_neg());
+        }
+        out
+    };
+    let (mut shift, mut square, mut n) = (0x8000_0000u32, 0x0080_0000u32, len_b);
+    while n > 0 {
+        if n & 1 == 1 {
+            shift = times(shift, square);
+        }
+        square = times(square, square);
+        n >>= 1;
+    }
+    times(shift, a) ^ b
+}
+
+/// The checksums of one kind over one file with the value stored at different places near its
+/// start and end. The middle of the file is the same for all of them, so it is read once where
+/// the algorithm allows it, not once for every place.
+struct Places<'a> {
+    algo: Algo,
+    d: &'a [u8],
+    middle: std::cell::OnceCell<Middle>,
+}
+
+/// What is known about the bytes between `Places::FRONT` and `Places::BACK` from the end.
+enum Middle {
+    /// Their own checksum.
+    Sum(u32),
+    /// FNV-1a over everything up to there, and over the whole file for each place at the start.
+    Fnv { before: u32, whole: Vec<((usize, Span), u32)> },
+    Md5(Md5),
+    Sha1(Sha1),
+    Sha256(Sha256),
+}
+
+impl<'a> Places<'a> {
+    const FRONT: usize = 128;
+    const BACK: usize = 64;
+
+    fn new(algo: Algo, d: &'a [u8]) -> Self {
+        Places { algo, d, middle: std::cell::OnceCell::new() }
+    }
+
+    /// The first bytes, up to `FRONT`, that a checksum at `at` covers.
+    fn front(&self, at: usize, span: Span) -> Vec<u8> {
+        let mut v = self.d[..Self::FRONT].to_vec();
+        if at < Self::FRONT {
+            match span {
+                Span::After => drop(v.drain(..at + self.algo.width())),
+                _ => v[at..at + self.algo.width()].fill(0),
+            }
+        }
+        v
+    }
+
+    /// The last `BACK` bytes, as far as a checksum at `at` covers them.
+    fn back(&self, at: usize, span: Span) -> Vec<u8> {
+        let from = self.d.len() - Self::BACK;
+        let mut v = self.d[from..].to_vec();
+        if at >= from {
+            match span {
+                Span::Before => v.truncate(at - from),
+                _ => v[at - from..at - from + self.algo.width()].fill(0),
+            }
+        }
+        v
+    }
+
+    /// `heads`: the places at the start that will be asked for.
+    fn middle(&self, heads: &[usize]) -> &Middle {
+        self.middle.get_or_init(|| {
+            let end = self.d.len() - Self::BACK;
+            let upto = &self.d[..end];
+            match self.algo {
+                Algo::Md5 => Middle::Md5(Md5::new_with_prefix(upto)),
+                Algo::Sha1 => Middle::Sha1(Sha1::new_with_prefix(upto)),
+                Algo::Sha256 => Middle::Sha256(Sha256::new_with_prefix(upto)),
+                Algo::Fnv1a32 => {
+                    let keys: Vec<(usize, Span)> = heads.iter().flat_map(|&at| [(at, Span::After), (at, Span::Zeroed)]).collect();
+                    let mut states: Vec<u32> = keys.iter().map(|&(at, span)| Algo::Fnv1a32.value(&self.front(at, span)) as u32).collect();
+                    if !states.is_empty() {
+                        for &b in &self.d[Self::FRONT..] {
+                            for h in &mut states {
+                                *h = (*h ^ u32::from(b)).wrapping_mul(FNV_PRIME);
+                            }
+                        }
+                    }
+                    Middle::Fnv { before: Algo::Fnv1a32.value(upto) as u32, whole: keys.into_iter().zip(states).collect() }
+                }
+                algo => Middle::Sum(algo.value(&self.d[Self::FRONT..end]) as u32),
+            }
+        })
+    }
+
+    /// `Sum::compute` for the little-endian checksum of this kind at `at` over `span`.
+    fn compute(&self, at: usize, span: Span, heads: &[usize]) -> Option<Vec<u8>> {
+        let alone = || Sum { algo: self.algo, at, be: false, span }.compute(self.d);
+        let (n, w) = (self.d.len(), self.algo.width());
+        let at_front = at + w <= Self::FRONT;
+        if n < Self::FRONT + Self::BACK || !(at_front && span != Span::Before || at >= n - Self::BACK && at + w <= n && span != Span::After) {
+            return alone();
+        }
+        // A hash can only be carried on from a start that is the same for all.
+        if at_front && self.algo.is_hash() {
+            return alone();
+        }
+        let rest = self.back(at, span);
+        Some(match self.middle(heads) {
+            Middle::Md5(h) => h.clone().chain_update(&rest).finalize().to_vec(),
+            Middle::Sha1(h) => h.clone().chain_update(&rest).finalize().to_vec(),
+            Middle::Sha256(h) => h.clone().chain_update(&rest).finalize().to_vec(),
+            Middle::Fnv { whole, .. } if at_front => whole.iter().find(|(k, _)| *k == (at, span))?.1.to_le_bytes().to_vec(),
+            Middle::Fnv { before, .. } => rest.iter().fold(*before, |h, &b| (h ^ u32::from(b)).wrapping_mul(FNV_PRIME)).to_le_bytes().to_vec(),
+            Middle::Sum(m) => {
+                let front = joined(self.algo, self.algo.value(&self.front(at, span)) as u32, *m, n - Self::FRONT - Self::BACK);
+                joined(self.algo, front, self.algo.value(&rest) as u32, rest.len()).to_le_bytes().to_vec()
+            }
+        })
+    }
+}
+
 /// The checksums that a file holds beyond doubt, found without being asked: only kinds that
 /// don't match by chance (32 bits or more), in the places games keep them, and, when there is
 /// more than one, only if all of them can be kept right together.
@@ -321,18 +464,20 @@ pub fn auto(d: &[u8]) -> Vec<Sum> {
         }
         let head: Vec<usize> = (0..=if algo.is_hash() { 32 } else { 64 }).step_by(4).filter(|at| at + w + 16 <= n).collect();
         let tail = [n - w, n - w - 4, n - w - 8];
+        // Checksum bytes look random; sizes and counters have zeros in them.
+        let plausible = |at: usize| d[at..at + w].iter().filter(|&&b| b == 0).count() <= w / 4;
+        let head: Vec<usize> = head.into_iter().filter(|&at| plausible(at)).collect();
+        let sums = Places::new(algo, d);
         let places = head.iter().map(|&at| (at, [Span::After, Span::Zeroed])).chain(tail.iter().map(|&at| (at, [Span::Before, Span::Zeroed])));
         for (at, spans) in places {
-            // Checksum bytes look random; sizes and counters have zeros in them.
-            if d[at..at + w].iter().filter(|&&b| b == 0).count() > w / 4 || out.iter().any(|s| at < s.at + s.algo.width() && s.at < at + w) {
+            if !plausible(at) || out.iter().any(|s| at < s.at + s.algo.width() && s.at < at + w) {
                 continue;
             }
             let orders: &[bool] = if algo.is_hash() { &[false] } else { &[false, true] };
             let hit = spans.iter().find_map(|&span| {
-                let sum = Sum { algo, at, be: false, span };
-                let v = sum.compute(d)?;
+                let v = sums.compute(at, span, &head)?;
                 let stored = &d[at..at + w];
-                orders.iter().find(|&&be| if be { v.iter().rev().eq(stored) } else { v == stored }).map(|&be| Sum { be, ..sum })
+                orders.iter().find(|&&be| if be { v.iter().rev().eq(stored) } else { v == stored }).map(|&be| Sum { algo, at, be, span })
             });
             out.extend(hit);
         }
@@ -465,6 +610,24 @@ mod tests {
         tail.fix(&mut d).unwrap();
         head.fix(&mut d).unwrap();
         assert_eq!(auto(&d), vec![head]);
+    }
+
+    /// The checksums worked out together are the ones worked out place by place.
+    #[test]
+    fn places_agree_with_one_at_a_time() {
+        for n in [150usize, 192, 193, 700, 70_001] {
+            let d: Vec<u8> = (0..n as u32).map(|i| (i.wrapping_mul(2_654_435_761) >> 11) as u8).collect();
+            for algo in [Algo::Sha256, Algo::Sha1, Algo::Md5, Algo::Crc32, Algo::Crc32c, Algo::Fnv1a32, Algo::Adler32] {
+                let w = algo.width();
+                let heads: Vec<usize> = (0..=64).step_by(4).collect();
+                let sums = Places::new(algo, &d);
+                let front = heads.iter().flat_map(|&at| [(at, Span::After), (at, Span::Zeroed)]);
+                let back = [n - w, n - w - 4, n - w - 8].into_iter().flat_map(|at| [(at, Span::Before), (at, Span::Zeroed)]);
+                for (at, span) in front.chain(back) {
+                    assert_eq!(sums.compute(at, span, &heads), Sum { algo, at, be: false, span }.compute(&d), "{algo:?} at {at} {span:?}, {n} bytes");
+                }
+            }
+        }
     }
 
     #[test]

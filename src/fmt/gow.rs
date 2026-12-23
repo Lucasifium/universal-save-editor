@@ -70,13 +70,13 @@ fn table(src: &'static str, resource_col: Option<usize>, cat_col: usize) -> Hash
 
 fn items_2018() -> &'static HashMap<String, Item> {
     static T: OnceLock<HashMap<String, Item>> = OnceLock::new();
-    T.get_or_init(|| table(include_str!("data/gow2018_items.tsv"), Some(4), 3))
+    T.get_or_init(|| table(crate::packed_text!("fmt/data/gow2018_items.tsv"), Some(4), 3))
 }
 /// A 2018 item's internal name.
 fn internal_2018(id: &str) -> Option<&'static str> {
     static T: OnceLock<HashMap<String, String>> = OnceLock::new();
     let t = T.get_or_init(|| {
-        include_str!("data/gow2018_items.tsv")
+        crate::packed_text!("fmt/data/gow2018_items.tsv")
             .lines()
             .filter(|l| !l.starts_with('#'))
             .filter_map(|l| {
@@ -90,7 +90,7 @@ fn internal_2018(id: &str) -> Option<&'static str> {
 
 fn items_ragnarok() -> &'static HashMap<String, Item> {
     static T: OnceLock<HashMap<String, Item>> = OnceLock::new();
-    T.get_or_init(|| table(include_str!("data/gowr_items.tsv"), None, 2))
+    T.get_or_init(|| table(crate::packed_text!("fmt/data/gowr_items.tsv"), None, 2))
 }
 
 /// A Ragnarök equipment family: one piece at each of its levels.
@@ -119,7 +119,7 @@ fn families() -> &'static (Vec<Family>, HashMap<String, usize>) {
     T.get_or_init(|| {
         let mut list = vec![];
         let mut by_id = HashMap::new();
-        for l in include_str!("data/gowr_families.tsv").lines().filter(|l| !l.starts_with('#') && !l.is_empty()) {
+        for l in crate::packed_text!("fmt/data/gowr_families.tsv").lines().filter(|l| !l.starts_with('#') && !l.is_empty()) {
             let c: Vec<&str> = l.split('\t').collect();
             let (Some(name), Some(cat), Some(add), Some(vs)) = (c.first(), c.get(1), c.get(2), c.get(3)) else { continue };
             let variants: Vec<(String, String)> = vs.split(',').filter_map(|v| v.split_once(':').map(|(id, lv)| (id.to_string(), level_label(lv)))).collect();
@@ -199,7 +199,7 @@ fn addable_2018() -> &'static Vec<(String, String, String, String)> {
     static T: OnceLock<Vec<(String, String, String, String)>> = OnceLock::new();
     T.get_or_init(|| {
         let mut out = vec![];
-        for l in include_str!("data/gow2018_items.tsv").lines().filter(|l| !l.starts_with('#') && !l.is_empty()) {
+        for l in crate::packed_text!("fmt/data/gow2018_items.tsv").lines().filter(|l| !l.starts_with('#') && !l.is_empty()) {
             let c: Vec<&str> = l.split('\t').collect();
             let (Some(id), Some(name), Some(internal), Some(cat)) = (c.first(), c.get(1), c.get(2), c.get(3)) else { continue };
             let equipment = ["KratosArmorChest_", "KratosArmorWrist_", "KratosArmorLegs_", "WeaponComponent_Axe_", "WeaponComponent_Blades_", "KratosArmorTrinket_"]

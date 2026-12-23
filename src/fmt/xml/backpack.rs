@@ -11,7 +11,7 @@ use serde_json::{json, Map, Value};
 use std::sync::{Arc, OnceLock};
 
 /// Kind (Object, Big craftable, Ring, Weapon), id, name and the numbers the game gives a new one.
-const TABLE: &str = include_str!("../data/stardew_items.tsv");
+static TABLE: std::sync::LazyLock<&str> = std::sync::LazyLock::new(|| crate::packed_text!("fmt/data/stardew_items.tsv"));
 
 pub const EMPTY: &str = "(empty)";
 pub const KEEP: &str = "Keep";
