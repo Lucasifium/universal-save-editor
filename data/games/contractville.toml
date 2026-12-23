@@ -1,0 +1,20 @@
+name = "ContractVille"
+tab = "Company"
+accent = [230, 150, 50]
+kind = "ContractVille save"
+markers = ["/Company/Money"]
+subtitle = '''Level.sav in the folder named after your town in %LOCALAPPDATA%\ContractVille\Saved\SaveGames. The money and fame of the company, and the level and experience of its players. Close the game first.'''
+tiles = [["Money", "/Company/Money"]]
+
+[[sections]]
+title = "Company"
+rows = [
+    ["Money", "/Company/Money"],
+    ["Fame experience", "/Company/Fame experience"],
+]
+
+[[tables]]
+title = "Players"
+path = "/Players"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"]]

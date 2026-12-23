@@ -67587,3 +67587,444 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, expe
 
 Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
 = 게임 화면: 루크와 주인공, 동료, 펫의 레벨, 경험치, HP, 능력치
+
+<number>.msav or sector-<planet>-<number>.msav in %APPDATA%\\Mindustry\\saves, or in the saves folder of the Steam version. The items your team's core holds. A core keeps no more of an item than it has room for. Close the game first.
+= %APPDATA%\\Mindustry\\saves 또는 Steam 버전의 saves 폴더에 있는 <number>.msav 또는 sector-<planet>-<number>.msav. 우리 팀 코어에 있는 아이템을 편집합니다. 코어는 용량을 넘는 아이템을 보관하지 않습니다. 먼저 게임을 종료하세요.
+
+<profile>.profile in %LOCALAPPDATA%\\Tempest\\Saved\\SaveGames. Which missions of the campaign played last are open and finished, and how many resets of doctrines and equipment each has used. Close the game first.
+= %LOCALAPPDATA%\\Tempest\\Saved\\SaveGames의 <profile>.profile. 마지막으로 플레이한 캠페인의 개방·완료된 임무와 임무마다 사용한 교리·장비 초기화 횟수를 편집합니다. 먼저 게임을 종료하세요.
+
+Alarm raised
+= 경보 발생
+
+All enemies killed
+= 모든 적 처치
+
+Arcade tickets
+= 오락실 티켓
+
+Attribute bonuses
+= 능력치 보너스
+
+BNS<date>.sav in %LOCALAPPDATA%\\Banishers Ghosts of New Eden\\Saved\\SaveGames. Gold, witch coins, experience, skill points and materials. A value you have none of yet is not in the save, so it is not shown. Close the game first.
+= %LOCALAPPDATA%\\Banishers Ghosts of New Eden\\Saved\\SaveGames의 BNS<date>.sav. 골드, 마녀 동전, 경험치, 스킬 포인트, 재료를 편집합니다. 아직 없는 것은 세이브에 없으므로 표시되지 않습니다. 먼저 게임을 종료하세요.
+
+Bachglotz
+= Bachglotz
+
+Bank (mk)
+= 은행 (마르카)
+
+Benny
+= Benny
+
+Blood elixirs
+= 피의 엘릭서
+
+Blood elixirs (Fabien)
+= 피의 엘릭서 (Fabien)
+
+Boss remains
+= 보스의 잔해
+
+Brujah elixirs
+= 브루하 엘릭서
+
+Cabinet
+= 수납장
+
+CheckpointData.sav in the folder of your save, in %USERPROFILE%\\AppData\\LocalLow\\CodeHorizon. Your cash and gold. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\CodeHorizon에 있는 세이브 폴더의 CheckpointData.sav. 현금과 금을 편집합니다. 먼저 게임을 종료하세요.
+
+Choleric
+= 담즙질
+
+Cigarettes
+= 담배
+
+Claim
+= 채굴지
+
+Coin piles
+= 동전 더미
+
+Condition (1 is new)
+= 상태 (1이 새것)
+
+Construction materials
+= 건축 자재
+
+Core items
+= 코어의 아이템
+
+Corpse remains
+= 시체 잔해
+
+Coupé
+= Coupé
+
+DailySave_<number>.sav from %LOCALAPPDATA%\\ProjectCoral\\Saved\\SaveGames, or a SaveBackup file from its Backup folder. Coins, merits, stamina, health, masteries, friendships and the backpack. Close the game first.
+= %LOCALAPPDATA%\\ProjectCoral\\Saved\\SaveGames의 DailySave_<number>.sav. Backup 폴더의 SaveBackup 파일도 열 수 있습니다. 코인, 공로, 기력, 체력, 숙련도, 우정, 배낭을 편집합니다. 먼저 게임을 종료하세요.
+
+Discovery
+= 발견
+
+Dispatcher
+= 지령원
+
+Dispatcher rank
+= 지령원 등급
+
+Doctrine resets used
+= 사용한 교리 초기화
+
+Elexit
+= 엘렉시트
+
+Elite gems
+= 정예 보석
+
+Equipment resets used
+= 사용한 장비 초기화
+
+Every trap used
+= 모든 함정 사용
+
+Fabien
+= Fabien
+
+Fame experience
+= 명성 경험치
+
+Farmer
+= 농부
+
+Flambae
+= Flambae
+
+Fuel (1 is full)
+= 연료 (1이 가득)
+
+Game screen: Elexit, experience, attribute and learning points, Cold and the five attributes
+= 게임 화면: 엘렉시트, 경험치, 능력치 포인트와 학습 포인트, 냉정함, 다섯 가지 능력치
+
+Game screen: PMP and Nilin's health
+= 게임 화면: PMP와 닐린의 체력
+
+Game screen: Stardust, level, attributes and points, and the number of every item carried or stored
+= 게임 화면: 별가루, 레벨, 능력치와 포인트, 소지하거나 보관한 모든 아이템의 수량
+
+Game screen: ability points, experience, resonance, elixirs and relationships
+= 게임 화면: 능력 포인트, 경험치, 공명, 엘릭서, 관계
+
+Game screen: cash and gold
+= 게임 화면: 현금과 금
+
+Game screen: coins, merits, stamina, health, masteries, friendships and the backpack
+= 게임 화면: 코인, 공로, 기력, 체력, 숙련도, 우정, 배낭
+
+Game screen: crypto, reputation level and reputation points
+= 게임 화면: 암호화폐, 평판 레벨, 평판 포인트
+
+Game screen: each hero's level, experience, skill points and stats, your dispatcher rank and hacking lives
+= 게임 화면: 각 히어로의 레벨, 경험치, 스킬 포인트, 스탯, 지령원 등급, 해킹 목숨
+
+Game screen: gold, glory, soul and seven attributes
+= 게임 화면: 골드, 영광, 영혼, 일곱 가지 능력치
+
+Game screen: gold, witch coins, experience, skill points and materials
+= 게임 화면: 골드, 마녀 동전, 경험치, 스킬 포인트, 재료
+
+Game screen: krowns, influence, happiness, valour points, companions, professions, paths, gear and items
+= 게임 화면: 크라운, 영향력, 행복도, 용맹 포인트, 동료, 직업, 길, 장비, 아이템
+
+Game screen: money, bank account, hunger, thirst, fatigue, bills and fuel
+= 게임 화면: 돈, 은행 계좌, 허기, 갈증, 피로, 청구서, 연료
+
+Game screen: money, loan, reputation, levels and skill points, hunger, sleep and warmth, each truck's fuel and what you carry
+= 게임 화면: 돈, 대출, 평판, 레벨과 스킬 포인트, 허기·수면·온기, 각 트럭의 연료, 소지품
+
+Game screen: the best time and the feats of every finished mission
+= 게임 화면: 완료한 각 임무의 최고 기록과 달성 항목
+
+Game screen: the company's money and fame, and the level and experience of each player
+= 게임 화면: 회사의 돈과 명성, 각 플레이어의 레벨과 경험치
+
+Game screen: the items your team's core holds
+= 게임 화면: 우리 팀 코어에 있는 아이템
+
+Game screen: the worth of the piles of coins lying in the world, and the fuel and dirt of your vehicles
+= 게임 화면: 월드에 놓인 동전 더미의 가치, 차량의 연료와 오염도
+
+Game screen: which campaign missions are open and finished, and the resets of doctrines and equipment used
+= 게임 화면: 캠페인의 개방·완료된 임무, 사용한 교리와 장비 초기화
+
+Gifts this week
+= 이번 주 선물
+
+Gifu
+= Gifu
+
+Golem
+= Golem
+
+Hacking lives
+= 해킹 목숨
+
+Health elixirs
+= 체력 엘릭서
+
+Heart points
+= 하트 포인트
+
+Hilda
+= Hilda
+
+Home electricity
+= 집 전기 요금
+
+HydroSave<number>.sav from %LOCALAPPDATA%\\Mining\\Saved\\SaveGames. The worth of the piles of coins lying in the world, and the fuel and dirt of your vehicles. Close the game first.
+= %LOCALAPPDATA%\\Mining\\Saved\\SaveGames의 HydroSave<number>.sav. 월드에 놓인 동전 더미의 가치와 차량의 연료·오염도를 편집합니다. 먼저 게임을 종료하세요.
+
+Invisigal
+= Invisigal
+
+Jax
+= Jax
+
+Katsumi
+= Katsumi
+
+Krowns
+= 크라운
+
+Lead
+= 납
+
+Level.sav in the folder named after your town in %LOCALAPPDATA%\\ContractVille\\Saved\\SaveGames. The money and fame of the company, and the level and experience of its players. Close the game first.
+= %LOCALAPPDATA%\\ContractVille\\Saved\\SaveGames에 있는 마을 이름 폴더의 Level.sav. 회사의 돈과 명성, 플레이어의 레벨과 경험치를 편집합니다. 먼저 게임을 종료하세요.
+
+Lou
+= Lou
+
+MainSave[<number>].sav from %USERPROFILE%\\Saved Games\\AcmeGS\\Asterigos\\Saved\\SaveGames. Stardust, level, attributes, points and the number of every item carried or stored. The game keeps its numbers as text, so type digits only. Close the game first.
+= %USERPROFILE%\\Saved Games\\AcmeGS\\Asterigos\\Saved\\SaveGames의 MainSave[<number>].sav. 별가루, 레벨, 능력치, 포인트, 소지하거나 보관한 모든 아이템의 수량을 편집합니다. 게임이 숫자를 텍스트로 저장하므로 숫자만 입력하세요. 먼저 게임을 종료하세요.
+
+Malevola
+= Malevola
+
+Materials: region 1
+= 재료: 지역 1
+
+Materials: region 2
+= 재료: 지역 2
+
+Materials: region 3
+= 재료: 지역 3
+
+Materials: region 5
+= 재료: 지역 5
+
+Maxx
+= Maxx
+
+Mechanic experience
+= 정비사 경험치
+
+Mechanic level
+= 정비사 레벨
+
+Mechanic skill points
+= 정비사 스킬 포인트
+
+Melancholic
+= 우울질
+
+Merits
+= 공로
+
+Mnesist memories found
+= 찾은 므네지스트 기억
+
+Mushroom 1
+= 버섯 1
+
+Mushroom 2
+= 버섯 2
+
+Nest silt
+= 둥지 진흙
+
+New home electricity
+= 새 집 전기 요금
+
+Nilin
+= Nilin
+
+No enemy killed
+= 적 처치 없음
+
+Open savefile.txt in %USERPROFILE%\\AppData\\LocalLow\\Amistech\\My Winter Car. Money is in marks. The needs run from 0 (fine) to 100 (passing out). Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Amistech\\My Winter Car의 savefile.txt. 돈의 단위는 마르카입니다. 욕구는 0(양호)에서 100(기절)까지입니다. 먼저 게임을 종료하세요.
+
+Ore 1
+= 광석 1
+
+Ore 2
+= 광석 2
+
+PMP
+= PMP
+
+Paths
+= 길
+
+Phenomaman
+= Phenomaman
+
+Phoenix Up ready
+= Phoenix Up 사용 가능
+
+Phone 1
+= 전화 1
+
+Phone 2
+= 전화 2
+
+Phyre
+= Phyre
+
+Pile {0}
+= 더미 {0}
+
+Pit fame
+= 투기장 명성
+
+Plant 1
+= 식물 1
+
+Plant 2
+= 식물 2
+
+Player experience
+= 플레이어 경험치
+
+Player skill points
+= 플레이어 스킬 포인트
+
+PlayerDataSlot<number>.sav in %LOCALAPPDATA%\\CashCleanerSimulator\\Saved\\SaveGames. Your crypto and reputation. The cash lying in the building is not changed. Close the game first.
+= %LOCALAPPDATA%\\CashCleanerSimulator\\Saved\\SaveGames의 PlayerDataSlot<number>.sav. 암호화폐와 평판을 편집합니다. 건물 안에 놓인 현금은 바꾸지 않습니다. 먼저 게임을 종료하세요.
+
+Punch Up
+= Punch Up
+
+Rank progress
+= 등급 진행도
+
+Rare materials
+= 희귀 재료
+
+Red and Antea
+= 레드와 안테아
+
+Rent owed
+= 밀린 집세
+
+Resonance
+= 공명
+
+Ryong
+= Ryong
+
+Sanguine
+= 다혈질
+
+Save<number>.sav from the profile folder in %LOCALAPPDATA%\\ATS\\Saved\\SaveGames. Money, loan, reputation, levels, skill points, needs, the trucks and what you carry. Close the game first.
+= %LOCALAPPDATA%\\ATS\\Saved\\SaveGames에 있는 프로필 폴더의 Save<number>.sav. 돈, 대출, 평판, 레벨, 스킬 포인트, 욕구, 트럭, 소지품을 편집합니다. 먼저 게임을 종료하세요.
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\ELEX2\\SaveGames. Elexit, experience, points to spend, Cold and the five attributes, without the bonuses of what Jax wears. Close the game first.
+= %USERPROFILE%\\Saved Games\\ELEX2\\SaveGames의 SaveData_<number>.save. 엘렉시트, 경험치, 사용할 포인트, 냉정함, 다섯 가지 능력치를 편집합니다. 잭스가 착용한 장비의 보너스는 제외됩니다. 먼저 게임을 종료하세요.
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\ELEX\\SaveGames. Elexit, experience, points to spend, Cold and the five attributes, without the bonuses of what Jax wears. Close the game first.
+= %USERPROFILE%\\Saved Games\\ELEX\\SaveGames의 SaveData_<number>.save. 엘렉시트, 경험치, 사용할 포인트, 냉정함, 다섯 가지 능력치를 편집합니다. 잭스가 착용한 장비의 보너스는 제외됩니다. 먼저 게임을 종료하세요.
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\Risen3\\SaveGames. Gold, glory, soul and the attributes, without the bonuses of what the hero wears. Close the game first.
+= %USERPROFILE%\\Saved Games\\Risen3\\SaveGames의 SaveData_<number>.save. 골드, 영광, 영혼, 능력치를 편집합니다. 주인공이 착용한 장비의 보너스는 제외됩니다. 먼저 게임을 종료하세요.
+
+SaveSlot<number>.sav from %LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames. The level, experience, skill points and stats of every hero, your dispatcher rank and hacking lives, as they are in the newest scene that has them. Close the game first.
+= %LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames의 SaveSlot<number>.sav. 각 히어로의 레벨, 경험치, 스킬 포인트, 스탯, 지령원 등급, 해킹 목숨을 해당 값이 있는 가장 최근 장면 기준으로 편집합니다. 먼저 게임을 종료하세요.
+
+Scaramechs found
+= 찾은 스캐러멕
+
+Sea reputation
+= 바다 평판
+
+Sonar
+= Sonar
+
+Sorbett
+= Sorbett
+
+Spectre remains
+= 망령 잔해
+
+StatTrackingGlobal.sav in %LOCALAPPDATA%\\Commandos\\Saved\\SaveGames. The best time and the feats of every mission you have finished. Close the game first.
+= %LOCALAPPDATA%\\Commandos\\Saved\\SaveGames의 StatTrackingGlobal.sav. 완료한 각 임무의 최고 기록과 달성 항목을 편집합니다. 먼저 게임을 종료하세요.
+
+Telekinesis elixirs
+= 염동력 엘릭서
+
+The long-named .sav files in the numbered folders of %LOCALAPPDATA%\\Bloodlines2\\Steam\\Saved\\SaveGames. Ability points, experience, resonance and elixirs. Every save slot has its own file, so open the one you will load. Close the game first.
+= %LOCALAPPDATA%\\Bloodlines2\\Steam\\Saved\\SaveGames에 있는 번호 폴더의 이름이 긴 .sav 파일. 능력 포인트, 경험치, 공명, 엘릭서를 편집합니다. 슬롯마다 파일이 따로 있으니 불러올 파일을 여세요. 먼저 게임을 종료하세요.
+
+Titanium
+= 티타늄
+
+Tolly
+= Tolly
+
+Tractor
+= 트랙터
+
+Trucker experience
+= 트럭 운전사 경험치
+
+Trucker level
+= 트럭 운전사 레벨
+
+Trucker skill points
+= 트럭 운전사 스킬 포인트
+
+Trucks
+= 트럭
+
+Valour points
+= 용맹 포인트
+
+Ventrue elixirs
+= 벤트루 엘릭서
+
+Void remains
+= 공허의 잔해
+
+Wage
+= 급여
+
+Wardrobe
+= 옷장
+
+Warmth
+= 온기
+
+Waterboy
+= Waterboy
+
+Witch coins
+= 마녀 동전
+
+checkpoint.sav in RememberMeSave<number>, in Steam\\userdata\\<number>\\228300\\remote. PMP, the points that unlock Pressens, and Nilin's health. Close the game first.
+= RememberMeSave<number> (Steam\\userdata\\<number>\\228300\\remote)의 checkpoint.sav. 프레센을 여는 포인트 PMP와 닐린의 체력을 편집합니다. 먼저 게임을 종료하세요.
+
+save*.dat from the save folder in the game's Steam folder. Krowns, influence, happiness, valour points, companions, professions, paths, gear and items. Close the game first.
+= 게임의 Steam 폴더에 있는 save 폴더의 save*.dat. 크라운, 영향력, 행복도, 용맹 포인트, 동료, 직업, 길, 장비, 아이템을 편집합니다. 먼저 게임을 종료하세요.

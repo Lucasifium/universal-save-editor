@@ -1,0 +1,27 @@
+name = "Risen 3: Titan Lords"
+tab = "Hero"
+accent = [90, 140, 190]
+kind = "Risen 3 save"
+markers = ["/Hero/Glory"]
+subtitle = '''SaveData_<number>.save in %USERPROFILE%\Saved Games\Risen3\SaveGames. Gold, glory, soul and the attributes, without the bonuses of what the hero wears. Close the game first.'''
+tiles = [["Gold", "/Hero/Gold"], ["Glory", "/Hero/Glory"]]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Gold", "/Hero/Gold"],
+    ["Glory", "/Hero/Glory"],
+    ["Soul", "/Hero/Soul"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Melee", "/Attributes/Melee"],
+    ["Ranged weapons", "/Attributes/Ranged weapons"],
+    ["Influence", "/Attributes/Influence"],
+    ["Toughness", "/Attributes/Toughness"],
+    ["Cunning", "/Attributes/Cunning"],
+    ["Magic", "/Attributes/Magic"],
+    ["Spirit", "/Attributes/Spirit"],
+]

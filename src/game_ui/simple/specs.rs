@@ -86,6 +86,7 @@ pub static SPECS: &[Spec] = &[
     LIES_OF_P,
     TXR,
     DAVE,
+    MWC,
     MSC,
     ULTRAKILL,
     RE5,

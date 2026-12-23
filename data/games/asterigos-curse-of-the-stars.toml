@@ -1,0 +1,32 @@
+name = "Asterigos: Curse of the Stars"
+tab = "Hilda"
+accent = [120, 110, 210]
+kind = "Unreal Engine save (GenesisSaveGame)"
+markers = ["/SaveGameDataBase/=?GroupName=Internal_PlayerData/Data/=?Key=PlayerCurrency/Value", "/SaveGameDataBase/=?GroupName=Internal_PlayerData/Data/=?Key=BonusTalentPoint/Value"]
+subtitle = '''MainSave[<number>].sav from %USERPROFILE%\Saved Games\AcmeGS\Asterigos\Saved\SaveGames. Stardust, level, attributes, points and the number of every item carried or stored. The game keeps its numbers as text, so type digits only. Close the game first.'''
+tiles = [["Stardust", "/SaveGameDataBase/=?GroupName=Internal_PlayerData/Data/=?Key=PlayerCurrency/Value"], ["Level", "/SaveGameDataBase/=?GroupName=Internal_PlayerData/Data/=?Key=PlayerLevel/Value"]]
+
+[[sections]]
+title = "Hilda"
+rows = [
+    ["Level", "/SaveGameDataBase/=?GroupName=Internal_PlayerData/Data/=?Key=PlayerLevel/Value"],
+    ["Experience", "/SaveGameDataBase/=?GroupName=Internal_PlayerData/Data/=?Key=PlayerExp/Value"],
+    ["Stardust", "/SaveGameDataBase/=?GroupName=Internal_PlayerData/Data/=?Key=PlayerCurrency/Value"],
+    ["Strength", "/SaveGameDataBase/=?GroupName=Internal_PlayerData/Data/=?Key=PlayerStr/Value"],
+    ["Constitution", "/SaveGameDataBase/=?GroupName=Internal_PlayerData/Data/=?Key=PlayerCon/Value"],
+    ["Intelligence", "/SaveGameDataBase/=?GroupName=Internal_PlayerData/Data/=?Key=PlayerInt/Value"],
+    ["Attribute points", "/SaveGameDataBase/=?GroupName=Internal_PlayerData/Data/=?Key=BonusStatePoint/Value"],
+    ["Talent points", "/SaveGameDataBase/=?GroupName=Internal_PlayerData/Data/=?Key=BonusTalentPoint/Value"],
+]
+
+[[tables]]
+title = "Carried items"
+path = "/SaveGameDataBase/=?GroupName=Internal_PlayerItem_StackCount/Data"
+name = ["/Key"]
+cols = [["Amount", "/Value"]]
+
+[[tables]]
+title = "Storage"
+path = "/SaveGameDataBase/=?GroupName=Internal_StorageItem_StackCount/Data"
+name = ["/Key"]
+cols = [["Amount", "/Value"]]

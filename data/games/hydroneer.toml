@@ -1,0 +1,25 @@
+name = "Hydroneer"
+tab = "Finds"
+accent = [60, 150, 120]
+kind = "Unreal Engine save (BP_SaveGame_C)"
+markers = ["/SavedCoins", "/SavedWaterDurabilityItem", "/SavedParcels"]
+subtitle = '''HydroSave<number>.sav from %LOCALAPPDATA%\Mining\Saved\SaveGames. The worth of the piles of coins lying in the world, and the fuel and dirt of your vehicles. Close the game first.'''
+tiles = []
+
+[[tables]]
+title = "Coin piles"
+path = "/SavedCoins"
+name = []
+cols = [["Coins", "/Amount_10_1CD48CE04820D6899B818FBC2449F19D"]]
+names = [
+    ["#", "Pile {0}"],
+]
+
+[[tables]]
+title = "Vehicles"
+path = "/SavedVehicles"
+name = ["/Vehicle_12_8686FC6646E792BC5AC12B9CFF7173E0"]
+cols = [["Fuel", "/Fuel_10_14910CEF453D91E32EF0FEAFAE543172"], ["Dirt", "/Dirt_11_E88A922F4F20D05588120582E409DC09"]]
+names = [
+    ["BP_PickupTruck", "Pickup truck"],
+]

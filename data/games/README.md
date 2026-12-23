@@ -88,7 +88,8 @@ saves that keep their parts in lists whose order and nesting change (RE Engine m
 `/**/?name/other` stops at that object and takes its `other` instead, to reach a field whose
 own name also appears elsewhere.
 
-`/$` is the last entry of an array, for saves that add a new state at the end. On an object,
+`/$` is the last entry of an array, for saves that add a new state at the end, and `/$?name` the
+last one that holds `name` (`/$?a~1b`: `b` inside its `a`), for saves that note only what changed. On an object,
 `/=?name=value` stays where it is when the object's `name` holds that value and finds nothing
 when it doesn't, so a marker can tell two games with the same layout apart
 (`/=?saga_id=saga2/caravans`).

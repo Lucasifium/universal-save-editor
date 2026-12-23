@@ -1,0 +1,57 @@
+name = "Wartales"
+tab = "Company"
+accent = [150, 80, 50]
+kind = "Wartales save"
+markers = ["/Company/Krowns", "/Party"]
+subtitle = '''save*.dat from the save folder in the game's Steam folder. Krowns, influence, happiness, valour points, companions, professions, paths, gear and items. Close the game first.'''
+tiles = [
+    ["Krowns", "/Company/Krowns"],
+    ["Influence", "/Company/Influence"],
+    ["Happiness", "/Company/Happiness"],
+]
+
+[[sections]]
+title = "Company"
+rows = [
+    ["Krowns", "/Company/Krowns"],
+    ["Influence", "/Company/Influence"],
+    ["Happiness", "/Company/Happiness"],
+    ["Valour points", "/Company/Valour points"],
+    ["Knowledge", "/Company/Knowledge"],
+    ["Discovery", "/Company/Discovery"],
+    ["Sea reputation", "/Company/Sea reputation"],
+    ["Pit fame", "/Company/Pit fame"],
+    ["Manpower", "/Company/Manpower"],
+    ["Construction materials", "/Company/Construction materials"],
+    ["Rations", "/Company/Rations"],
+]
+
+[[tables]]
+title = "Party"
+path = "/Party"
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["Attribute points", "/Attribute points"], ["Wage", "/Wage"]]
+
+[[tables]]
+title = "Attribute bonuses"
+path = "/Bonuses"
+cols = [["Strength", "/Strength"], ["Dexterity", "/Dexterity"], ["Constitution", "/Constitution"], ["Willpower", "/Willpower"], ["Movement", "/Movement"], ["Critical hit", "/Critical hit"]]
+
+[[tables]]
+title = "Professions"
+path = "/Professions"
+cols = [["Level", "/Level"], ["Experience", "/Experience"]]
+
+[[tables]]
+title = "Paths"
+path = "/Paths"
+cols = [["Level", "/Level"], ["Experience", "/Experience"]]
+
+[[lists]]
+title = "Items"
+path = "/Inventory"
+shape = "map"
+
+[[tables]]
+title = "Gear"
+path = "/Gear"
+cols = [["Quality", "/Quality"], ["Level", "/Level"]]

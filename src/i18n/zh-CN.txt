@@ -66506,3 +66506,444 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, expe
 
 Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
 = 游戏界面：卢克，以及主角、同伴和宠物的等级、经验、HP和能力值
+
+<number>.msav or sector-<planet>-<number>.msav in %APPDATA%\\Mindustry\\saves, or in the saves folder of the Steam version. The items your team's core holds. A core keeps no more of an item than it has room for. Close the game first.
+= %APPDATA%\\Mindustry\\saves 或 Steam 版 saves 文件夹中的 <number>.msav 或 sector-<planet>-<number>.msav。可编辑你的队伍核心中的物品。核心不会保留超出容量的物品。请先关闭游戏。
+
+<profile>.profile in %LOCALAPPDATA%\\Tempest\\Saved\\SaveGames. Which missions of the campaign played last are open and finished, and how many resets of doctrines and equipment each has used. Close the game first.
+= %LOCALAPPDATA%\\Tempest\\Saved\\SaveGames 中的 <profile>.profile。可编辑最近游玩的战役中已开放和已完成的任务，以及每个任务用掉的学说和装备重置次数。请先关闭游戏。
+
+Alarm raised
+= 触发过警报
+
+All enemies killed
+= 消灭所有敌人
+
+Arcade tickets
+= 街机彩票
+
+Attribute bonuses
+= 属性加成
+
+BNS<date>.sav in %LOCALAPPDATA%\\Banishers Ghosts of New Eden\\Saved\\SaveGames. Gold, witch coins, experience, skill points and materials. A value you have none of yet is not in the save, so it is not shown. Close the game first.
+= %LOCALAPPDATA%\\Banishers Ghosts of New Eden\\Saved\\SaveGames 中的 BNS<date>.sav。可编辑金币、女巫硬币、经验值、技能点和材料。你还没有的东西不在存档中，因此不会显示。请先关闭游戏。
+
+Bachglotz
+= Bachglotz
+
+Bank (mk)
+= 银行（马克）
+
+Benny
+= Benny
+
+Blood elixirs
+= 鲜血灵药
+
+Blood elixirs (Fabien)
+= 鲜血灵药（Fabien）
+
+Boss remains
+= 首领残骸
+
+Brujah elixirs
+= 布鲁赫灵药
+
+Cabinet
+= 橱柜
+
+CheckpointData.sav in the folder of your save, in %USERPROFILE%\\AppData\\LocalLow\\CodeHorizon. Your cash and gold. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\CodeHorizon 下你的存档文件夹 中的 CheckpointData.sav。可编辑你的现金和黄金。请先关闭游戏。
+
+Choleric
+= 胆汁质
+
+Cigarettes
+= 香烟
+
+Claim
+= 矿区
+
+Coin piles
+= 钱币堆
+
+Condition (1 is new)
+= 状况（1 为全新）
+
+Construction materials
+= 建筑材料
+
+Core items
+= 核心中的物品
+
+Corpse remains
+= 尸体残骸
+
+Coupé
+= Coupé
+
+DailySave_<number>.sav from %LOCALAPPDATA%\\ProjectCoral\\Saved\\SaveGames, or a SaveBackup file from its Backup folder. Coins, merits, stamina, health, masteries, friendships and the backpack. Close the game first.
+= %LOCALAPPDATA%\\ProjectCoral\\Saved\\SaveGames 中的 DailySave_<number>.sav。也可以打开 Backup 文件夹中的 SaveBackup 文件。可编辑金币、功绩点、体力、生命值、专精、好感度和背包。请先关闭游戏。
+
+Discovery
+= 探索
+
+Dispatcher
+= 调度员
+
+Dispatcher rank
+= 调度员等级
+
+Doctrine resets used
+= 已用学说重置次数
+
+Elexit
+= 埃雷克西特
+
+Elite gems
+= 精英宝石
+
+Equipment resets used
+= 已用装备重置次数
+
+Every trap used
+= 用过所有陷阱
+
+Fabien
+= Fabien
+
+Fame experience
+= 名声经验值
+
+Farmer
+= 农场主
+
+Flambae
+= Flambae
+
+Fuel (1 is full)
+= 燃料（1 为满）
+
+Game screen: Elexit, experience, attribute and learning points, Cold and the five attributes
+= 游戏界面：埃雷克西特、经验值、属性点和学习点、冷酷值以及五项属性
+
+Game screen: PMP and Nilin's health
+= 游戏界面：PMP 和尼琳的生命值
+
+Game screen: Stardust, level, attributes and points, and the number of every item carried or stored
+= 游戏界面：星尘、等级、属性和点数，以及随身或存放的每种物品的数量
+
+Game screen: ability points, experience, resonance, elixirs and relationships
+= 游戏界面：能力点、经验值、共鸣、灵药和关系
+
+Game screen: cash and gold
+= 游戏界面：现金和黄金
+
+Game screen: coins, merits, stamina, health, masteries, friendships and the backpack
+= 游戏界面：金币、功绩点、体力、生命值、专精、好感度和背包
+
+Game screen: crypto, reputation level and reputation points
+= 游戏界面：加密货币、声望等级和声望点数
+
+Game screen: each hero's level, experience, skill points and stats, your dispatcher rank and hacking lives
+= 游戏界面：每位英雄的等级、经验值、技能点和属性，你的调度员等级以及黑客小游戏生命数
+
+Game screen: gold, glory, soul and seven attributes
+= 游戏界面：金币、荣耀、灵魂和七项属性
+
+Game screen: gold, witch coins, experience, skill points and materials
+= 游戏界面：金币、女巫硬币、经验值、技能点和材料
+
+Game screen: krowns, influence, happiness, valour points, companions, professions, paths, gear and items
+= 游戏界面：克朗、影响力、幸福度、英勇点数、同伴、职业、道路、装备和物品
+
+Game screen: money, bank account, hunger, thirst, fatigue, bills and fuel
+= 游戏界面：金钱、银行账户、饥饿、口渴、疲劳、账单和燃料
+
+Game screen: money, loan, reputation, levels and skill points, hunger, sleep and warmth, each truck's fuel and what you carry
+= 游戏界面：金钱、贷款、声望、等级和技能点、饥饿、睡眠和温暖度、每辆卡车的燃料以及随身物品
+
+Game screen: the best time and the feats of every finished mission
+= 游戏界面：每个已完成任务的最佳时间和成就项
+
+Game screen: the company's money and fame, and the level and experience of each player
+= 游戏界面：公司的资金和名声，以及每位玩家的等级和经验值
+
+Game screen: the items your team's core holds
+= 游戏界面：你的队伍核心中的物品
+
+Game screen: the worth of the piles of coins lying in the world, and the fuel and dirt of your vehicles
+= 游戏界面：世界中散落的钱币堆的价值，以及载具的燃料和脏污程度
+
+Game screen: which campaign missions are open and finished, and the resets of doctrines and equipment used
+= 游戏界面：战役中已开放和已完成的任务，以及已用的学说和装备重置次数
+
+Gifts this week
+= 本周送礼次数
+
+Gifu
+= Gifu
+
+Golem
+= Golem
+
+Hacking lives
+= 黑客小游戏生命数
+
+Health elixirs
+= 生命灵药
+
+Heart points
+= 爱心点数
+
+Hilda
+= Hilda
+
+Home electricity
+= 家中电费
+
+HydroSave<number>.sav from %LOCALAPPDATA%\\Mining\\Saved\\SaveGames. The worth of the piles of coins lying in the world, and the fuel and dirt of your vehicles. Close the game first.
+= %LOCALAPPDATA%\\Mining\\Saved\\SaveGames 中的 HydroSave<number>.sav。可编辑世界中散落的钱币堆的价值，以及载具的燃料和脏污程度。请先关闭游戏。
+
+Invisigal
+= Invisigal
+
+Jax
+= Jax
+
+Katsumi
+= Katsumi
+
+Krowns
+= 克朗
+
+Lead
+= 铅
+
+Level.sav in the folder named after your town in %LOCALAPPDATA%\\ContractVille\\Saved\\SaveGames. The money and fame of the company, and the level and experience of its players. Close the game first.
+= %LOCALAPPDATA%\\ContractVille\\Saved\\SaveGames 下以你的城镇命名的文件夹 中的 Level.sav。可编辑公司的资金和名声，以及玩家的等级和经验值。请先关闭游戏。
+
+Lou
+= Lou
+
+MainSave[<number>].sav from %USERPROFILE%\\Saved Games\\AcmeGS\\Asterigos\\Saved\\SaveGames. Stardust, level, attributes, points and the number of every item carried or stored. The game keeps its numbers as text, so type digits only. Close the game first.
+= %USERPROFILE%\\Saved Games\\AcmeGS\\Asterigos\\Saved\\SaveGames 中的 MainSave[<number>].sav。可编辑星尘、等级、属性、点数，以及随身或存放的每种物品的数量。游戏以文本形式保存数字，因此请只输入数字。请先关闭游戏。
+
+Malevola
+= Malevola
+
+Materials: region 1
+= 材料：区域 1
+
+Materials: region 2
+= 材料：区域 2
+
+Materials: region 3
+= 材料：区域 3
+
+Materials: region 5
+= 材料：区域 5
+
+Maxx
+= Maxx
+
+Mechanic experience
+= 机械师经验值
+
+Mechanic level
+= 机械师等级
+
+Mechanic skill points
+= 机械师技能点
+
+Melancholic
+= 抑郁质
+
+Merits
+= 功绩点
+
+Mnesist memories found
+= 已找到的记忆师回忆
+
+Mushroom 1
+= 蘑菇 1
+
+Mushroom 2
+= 蘑菇 2
+
+Nest silt
+= 巢穴淤泥
+
+New home electricity
+= 新家电费
+
+Nilin
+= Nilin
+
+No enemy killed
+= 未杀死任何敌人
+
+Open savefile.txt in %USERPROFILE%\\AppData\\LocalLow\\Amistech\\My Winter Car. Money is in marks. The needs run from 0 (fine) to 100 (passing out). Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Amistech\\My Winter Car 中的 savefile.txt。金钱以马克计。需求值从 0（良好）到 100（昏倒）。请先关闭游戏。
+
+Ore 1
+= 矿石 1
+
+Ore 2
+= 矿石 2
+
+PMP
+= PMP
+
+Paths
+= 道路
+
+Phenomaman
+= Phenomaman
+
+Phoenix Up ready
+= Phoenix Up 可用
+
+Phone 1
+= 电话 1
+
+Phone 2
+= 电话 2
+
+Phyre
+= Phyre
+
+Pile {0}
+= 第 {0} 堆
+
+Pit fame
+= 竞技场名望
+
+Plant 1
+= 植物 1
+
+Plant 2
+= 植物 2
+
+Player experience
+= 玩家经验值
+
+Player skill points
+= 玩家技能点
+
+PlayerDataSlot<number>.sav in %LOCALAPPDATA%\\CashCleanerSimulator\\Saved\\SaveGames. Your crypto and reputation. The cash lying in the building is not changed. Close the game first.
+= %LOCALAPPDATA%\\CashCleanerSimulator\\Saved\\SaveGames 中的 PlayerDataSlot<number>.sav。可编辑你的加密货币和声望。建筑内散放的现金不会更改。请先关闭游戏。
+
+Punch Up
+= Punch Up
+
+Rank progress
+= 等级进度
+
+Rare materials
+= 稀有材料
+
+Red and Antea
+= 雷德和安蒂娅
+
+Rent owed
+= 欠付房租
+
+Resonance
+= 共鸣
+
+Ryong
+= Ryong
+
+Sanguine
+= 多血质
+
+Save<number>.sav from the profile folder in %LOCALAPPDATA%\\ATS\\Saved\\SaveGames. Money, loan, reputation, levels, skill points, needs, the trucks and what you carry. Close the game first.
+= %LOCALAPPDATA%\\ATS\\Saved\\SaveGames 下的个人资料文件夹 中的 Save<number>.sav。可编辑金钱、贷款、声望、等级、技能点、需求、卡车和随身物品。请先关闭游戏。
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\ELEX2\\SaveGames. Elexit, experience, points to spend, Cold and the five attributes, without the bonuses of what Jax wears. Close the game first.
+= %USERPROFILE%\\Saved Games\\ELEX2\\SaveGames 中的 SaveData_<number>.save。可编辑埃雷克西特、经验值、未用点数、冷酷值和五项属性，不含贾克斯所穿装备的加成。请先关闭游戏。
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\ELEX\\SaveGames. Elexit, experience, points to spend, Cold and the five attributes, without the bonuses of what Jax wears. Close the game first.
+= %USERPROFILE%\\Saved Games\\ELEX\\SaveGames 中的 SaveData_<number>.save。可编辑埃雷克西特、经验值、未用点数、冷酷值和五项属性，不含贾克斯所穿装备的加成。请先关闭游戏。
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\Risen3\\SaveGames. Gold, glory, soul and the attributes, without the bonuses of what the hero wears. Close the game first.
+= %USERPROFILE%\\Saved Games\\Risen3\\SaveGames 中的 SaveData_<number>.save。可编辑金币、荣耀、灵魂和属性，不含主角所穿装备的加成。请先关闭游戏。
+
+SaveSlot<number>.sav from %LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames. The level, experience, skill points and stats of every hero, your dispatcher rank and hacking lives, as they are in the newest scene that has them. Close the game first.
+= %LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames 中的 SaveSlot<number>.sav。可编辑每位英雄的等级、经验值、技能点和属性，你的调度员等级以及黑客小游戏生命数，均取自包含这些数据的最新场景。请先关闭游戏。
+
+Scaramechs found
+= 已找到的机械甲虫
+
+Sea reputation
+= 海上声望
+
+Sonar
+= Sonar
+
+Sorbett
+= Sorbett
+
+Spectre remains
+= 幽灵残骸
+
+StatTrackingGlobal.sav in %LOCALAPPDATA%\\Commandos\\Saved\\SaveGames. The best time and the feats of every mission you have finished. Close the game first.
+= %LOCALAPPDATA%\\Commandos\\Saved\\SaveGames 中的 StatTrackingGlobal.sav。可编辑每个已完成任务的最佳时间和成就项。请先关闭游戏。
+
+Telekinesis elixirs
+= 念力灵药
+
+The long-named .sav files in the numbered folders of %LOCALAPPDATA%\\Bloodlines2\\Steam\\Saved\\SaveGames. Ability points, experience, resonance and elixirs. Every save slot has its own file, so open the one you will load. Close the game first.
+= %LOCALAPPDATA%\\Bloodlines2\\Steam\\Saved\\SaveGames 下编号文件夹 中的 名称较长的 .sav 文件。可编辑能力点、经验值、共鸣和灵药。每个存档位都有自己的文件，请打开你要读取的那个。请先关闭游戏。
+
+Titanium
+= 钛
+
+Tolly
+= Tolly
+
+Tractor
+= 拖拉机
+
+Trucker experience
+= 卡车司机经验值
+
+Trucker level
+= 卡车司机等级
+
+Trucker skill points
+= 卡车司机技能点
+
+Trucks
+= 卡车
+
+Valour points
+= 英勇点数
+
+Ventrue elixirs
+= 梵卓灵药
+
+Void remains
+= 虚空残骸
+
+Wage
+= 工资
+
+Wardrobe
+= 衣柜
+
+Warmth
+= 温暖度
+
+Waterboy
+= Waterboy
+
+Witch coins
+= 女巫硬币
+
+checkpoint.sav in RememberMeSave<number>, in Steam\\userdata\\<number>\\228300\\remote. PMP, the points that unlock Pressens, and Nilin's health. Close the game first.
+= RememberMeSave<number> (Steam\\userdata\\<number>\\228300\\remote) 中的 checkpoint.sav。可编辑用于解锁 Pressen 的 PMP 点数，以及尼琳的生命值。请先关闭游戏。
+
+save*.dat from the save folder in the game's Steam folder. Krowns, influence, happiness, valour points, companions, professions, paths, gear and items. Close the game first.
+= 游戏 Steam 文件夹下 save 文件夹 中的 save*.dat。可编辑克朗、影响力、幸福度、英勇点数、同伴、职业、道路、装备和物品。请先关闭游戏。

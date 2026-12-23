@@ -66437,3 +66437,444 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, expe
 
 Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
 = ゲーム画面：ルクと、主人公、仲間、ペットのレベル、経験値、HP、能力値
+
+<number>.msav or sector-<planet>-<number>.msav in %APPDATA%\\Mindustry\\saves, or in the saves folder of the Steam version. The items your team's core holds. A core keeps no more of an item than it has room for. Close the game first.
+= %APPDATA%\\Mindustry\\saves、または Steam 版の saves フォルダーにある <number>.msav か sector-<planet>-<number>.msav。自チームのコアにあるアイテムを編集できます。コアは容量を超える分を保持しません。先にゲームを終了してください。
+
+<profile>.profile in %LOCALAPPDATA%\\Tempest\\Saved\\SaveGames. Which missions of the campaign played last are open and finished, and how many resets of doctrines and equipment each has used. Close the game first.
+= %LOCALAPPDATA%\\Tempest\\Saved\\SaveGames の <profile>.profile。最後に遊んだキャンペーンの解放・クリア済みミッションと、各ミッションで使用したドクトリン・装備のリセット回数を編集できます。先にゲームを終了してください。
+
+Alarm raised
+= 警報発生
+
+All enemies killed
+= 敵を全滅
+
+Arcade tickets
+= ゲームセンターのチケット
+
+Attribute bonuses
+= 能力値ボーナス
+
+BNS<date>.sav in %LOCALAPPDATA%\\Banishers Ghosts of New Eden\\Saved\\SaveGames. Gold, witch coins, experience, skill points and materials. A value you have none of yet is not in the save, so it is not shown. Close the game first.
+= %LOCALAPPDATA%\\Banishers Ghosts of New Eden\\Saved\\SaveGames の BNS<date>.sav。ゴールド、魔女のコイン、経験値、スキルポイント、素材を編集できます。まだ持っていないものはセーブに含まれないため表示されません。先にゲームを終了してください。
+
+Bachglotz
+= Bachglotz
+
+Bank (mk)
+= 銀行 (マルッカ)
+
+Benny
+= Benny
+
+Blood elixirs
+= 血のエリクサー
+
+Blood elixirs (Fabien)
+= 血のエリクサー (Fabien)
+
+Boss remains
+= ボスの残骸
+
+Brujah elixirs
+= ブルハーのエリクサー
+
+Cabinet
+= 戸棚
+
+CheckpointData.sav in the folder of your save, in %USERPROFILE%\\AppData\\LocalLow\\CodeHorizon. Your cash and gold. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\CodeHorizon にあるセーブのフォルダー の CheckpointData.sav。現金と金を編集できます。先にゲームを終了してください。
+
+Choleric
+= 胆汁質
+
+Cigarettes
+= タバコ
+
+Claim
+= 採掘地
+
+Coin piles
+= コインの山
+
+Condition (1 is new)
+= 状態 (1で新品)
+
+Construction materials
+= 建築資材
+
+Core items
+= コアのアイテム
+
+Corpse remains
+= 死体の残骸
+
+Coupé
+= Coupé
+
+DailySave_<number>.sav from %LOCALAPPDATA%\\ProjectCoral\\Saved\\SaveGames, or a SaveBackup file from its Backup folder. Coins, merits, stamina, health, masteries, friendships and the backpack. Close the game first.
+= %LOCALAPPDATA%\\ProjectCoral\\Saved\\SaveGames の DailySave_<number>.sav。Backup フォルダーの SaveBackup ファイルも開けます。コイン、メリット、スタミナ、体力、マスタリー、友好度、バックパックを編集できます。先にゲームを終了してください。
+
+Discovery
+= 発見
+
+Dispatcher
+= 指令員
+
+Dispatcher rank
+= 指令員ランク
+
+Doctrine resets used
+= 使用したドクトリンのリセット
+
+Elexit
+= エレクシット
+
+Elite gems
+= エリートの宝石
+
+Equipment resets used
+= 使用した装備のリセット
+
+Every trap used
+= すべての罠を使用
+
+Fabien
+= Fabien
+
+Fame experience
+= 名声の経験値
+
+Farmer
+= 農場主
+
+Flambae
+= Flambae
+
+Fuel (1 is full)
+= 燃料 (1で満タン)
+
+Game screen: Elexit, experience, attribute and learning points, Cold and the five attributes
+= ゲーム画面: エレクシット、経験値、能力値ポイントと学習ポイント、冷淡さ、5つの能力値
+
+Game screen: PMP and Nilin's health
+= ゲーム画面: PMPとニリンの体力
+
+Game screen: Stardust, level, attributes and points, and the number of every item carried or stored
+= ゲーム画面: スターダスト、レベル、能力値とポイント、所持・保管中の全アイテムの数
+
+Game screen: ability points, experience, resonance, elixirs and relationships
+= ゲーム画面: アビリティポイント、経験値、共鳴、エリクサー、関係
+
+Game screen: cash and gold
+= ゲーム画面: 現金と金
+
+Game screen: coins, merits, stamina, health, masteries, friendships and the backpack
+= ゲーム画面: コイン、メリット、スタミナ、体力、マスタリー、友好度、バックパック
+
+Game screen: crypto, reputation level and reputation points
+= ゲーム画面: 暗号通貨、評判レベル、評判ポイント
+
+Game screen: each hero's level, experience, skill points and stats, your dispatcher rank and hacking lives
+= ゲーム画面: 各ヒーローのレベル、経験値、スキルポイント、ステータス、指令員ランク、ハッキングのライフ
+
+Game screen: gold, glory, soul and seven attributes
+= ゲーム画面: ゴールド、栄光、魂、7つの能力値
+
+Game screen: gold, witch coins, experience, skill points and materials
+= ゲーム画面: ゴールド、魔女のコイン、経験値、スキルポイント、素材
+
+Game screen: krowns, influence, happiness, valour points, companions, professions, paths, gear and items
+= ゲーム画面: クラウン、影響力、幸福度、武勇ポイント、仲間、職業、道、装備、アイテム
+
+Game screen: money, bank account, hunger, thirst, fatigue, bills and fuel
+= ゲーム画面: お金、銀行口座、空腹、のどの渇き、疲労、請求書、燃料
+
+Game screen: money, loan, reputation, levels and skill points, hunger, sleep and warmth, each truck's fuel and what you carry
+= ゲーム画面: お金、借入金、評判、レベルとスキルポイント、空腹・睡眠・暖かさ、各トラックの燃料、持ち物
+
+Game screen: the best time and the feats of every finished mission
+= ゲーム画面: クリアした各ミッションの最短タイムと達成項目
+
+Game screen: the company's money and fame, and the level and experience of each player
+= ゲーム画面: 会社の資金と名声、各プレイヤーのレベルと経験値
+
+Game screen: the items your team's core holds
+= ゲーム画面: 自チームのコアにあるアイテム
+
+Game screen: the worth of the piles of coins lying in the world, and the fuel and dirt of your vehicles
+= ゲーム画面: ワールドに置かれたコインの山の価値、車両の燃料と汚れ
+
+Game screen: which campaign missions are open and finished, and the resets of doctrines and equipment used
+= ゲーム画面: キャンペーンの解放・クリア済みミッションと、使用したドクトリン・装備のリセット
+
+Gifts this week
+= 今週のギフト
+
+Gifu
+= Gifu
+
+Golem
+= Golem
+
+Hacking lives
+= ハッキングのライフ
+
+Health elixirs
+= 体力のエリクサー
+
+Heart points
+= ハートポイント
+
+Hilda
+= Hilda
+
+Home electricity
+= 自宅の電気代
+
+HydroSave<number>.sav from %LOCALAPPDATA%\\Mining\\Saved\\SaveGames. The worth of the piles of coins lying in the world, and the fuel and dirt of your vehicles. Close the game first.
+= %LOCALAPPDATA%\\Mining\\Saved\\SaveGames の HydroSave<number>.sav。ワールドに置かれたコインの山の価値と、車両の燃料・汚れを編集できます。先にゲームを終了してください。
+
+Invisigal
+= Invisigal
+
+Jax
+= Jax
+
+Katsumi
+= Katsumi
+
+Krowns
+= クラウン
+
+Lead
+= 鉛
+
+Level.sav in the folder named after your town in %LOCALAPPDATA%\\ContractVille\\Saved\\SaveGames. The money and fame of the company, and the level and experience of its players. Close the game first.
+= %LOCALAPPDATA%\\ContractVille\\Saved\\SaveGames にある町の名前のフォルダー の Level.sav。会社の資金と名声、プレイヤーのレベルと経験値を編集できます。先にゲームを終了してください。
+
+Lou
+= Lou
+
+MainSave[<number>].sav from %USERPROFILE%\\Saved Games\\AcmeGS\\Asterigos\\Saved\\SaveGames. Stardust, level, attributes, points and the number of every item carried or stored. The game keeps its numbers as text, so type digits only. Close the game first.
+= %USERPROFILE%\\Saved Games\\AcmeGS\\Asterigos\\Saved\\SaveGames の MainSave[<number>].sav。スターダスト、レベル、能力値、ポイント、所持・保管中の全アイテムの数を編集できます。ゲームは数値を文字として保存するため、数字だけを入力してください。先にゲームを終了してください。
+
+Malevola
+= Malevola
+
+Materials: region 1
+= 素材: 地域1
+
+Materials: region 2
+= 素材: 地域2
+
+Materials: region 3
+= 素材: 地域3
+
+Materials: region 5
+= 素材: 地域5
+
+Maxx
+= Maxx
+
+Mechanic experience
+= 整備士の経験値
+
+Mechanic level
+= 整備士レベル
+
+Mechanic skill points
+= 整備士のスキルポイント
+
+Melancholic
+= 憂鬱質
+
+Merits
+= メリット
+
+Mnesist memories found
+= 見つけたムネジストの記憶
+
+Mushroom 1
+= キノコ1
+
+Mushroom 2
+= キノコ2
+
+Nest silt
+= 巣の泥
+
+New home electricity
+= 新居の電気代
+
+Nilin
+= Nilin
+
+No enemy killed
+= 敵を殺さずクリア
+
+Open savefile.txt in %USERPROFILE%\\AppData\\LocalLow\\Amistech\\My Winter Car. Money is in marks. The needs run from 0 (fine) to 100 (passing out). Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Amistech\\My Winter Car の savefile.txt。お金の単位はマルッカです。欲求は0 (良好) から100 (気絶) までです。先にゲームを終了してください。
+
+Ore 1
+= 鉱石1
+
+Ore 2
+= 鉱石2
+
+PMP
+= PMP
+
+Paths
+= 道
+
+Phenomaman
+= Phenomaman
+
+Phoenix Up ready
+= Phoenix Up 使用可能
+
+Phone 1
+= 電話1
+
+Phone 2
+= 電話2
+
+Phyre
+= Phyre
+
+Pile {0}
+= 山{0}
+
+Pit fame
+= 闘技場の名声
+
+Plant 1
+= 植物1
+
+Plant 2
+= 植物2
+
+Player experience
+= プレイヤー経験値
+
+Player skill points
+= プレイヤーのスキルポイント
+
+PlayerDataSlot<number>.sav in %LOCALAPPDATA%\\CashCleanerSimulator\\Saved\\SaveGames. Your crypto and reputation. The cash lying in the building is not changed. Close the game first.
+= %LOCALAPPDATA%\\CashCleanerSimulator\\Saved\\SaveGames の PlayerDataSlot<number>.sav。暗号通貨と評判を編集できます。建物内に置かれた現金は変更しません。先にゲームを終了してください。
+
+Punch Up
+= Punch Up
+
+Rank progress
+= ランクの進行度
+
+Rare materials
+= レア素材
+
+Red and Antea
+= レッドとアンテア
+
+Rent owed
+= 滞納家賃
+
+Resonance
+= 共鳴
+
+Ryong
+= Ryong
+
+Sanguine
+= 多血質
+
+Save<number>.sav from the profile folder in %LOCALAPPDATA%\\ATS\\Saved\\SaveGames. Money, loan, reputation, levels, skill points, needs, the trucks and what you carry. Close the game first.
+= %LOCALAPPDATA%\\ATS\\Saved\\SaveGames にあるプロフィールのフォルダー の Save<number>.sav。お金、借入金、評判、レベル、スキルポイント、欲求、トラック、持ち物を編集できます。先にゲームを終了してください。
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\ELEX2\\SaveGames. Elexit, experience, points to spend, Cold and the five attributes, without the bonuses of what Jax wears. Close the game first.
+= %USERPROFILE%\\Saved Games\\ELEX2\\SaveGames の SaveData_<number>.save。エレクシット、経験値、未使用ポイント、冷淡さ、5つの能力値を編集できます。ジャックスの装備によるボーナスは含みません。先にゲームを終了してください。
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\ELEX\\SaveGames. Elexit, experience, points to spend, Cold and the five attributes, without the bonuses of what Jax wears. Close the game first.
+= %USERPROFILE%\\Saved Games\\ELEX\\SaveGames の SaveData_<number>.save。エレクシット、経験値、未使用ポイント、冷淡さ、5つの能力値を編集できます。ジャックスの装備によるボーナスは含みません。先にゲームを終了してください。
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\Risen3\\SaveGames. Gold, glory, soul and the attributes, without the bonuses of what the hero wears. Close the game first.
+= %USERPROFILE%\\Saved Games\\Risen3\\SaveGames の SaveData_<number>.save。ゴールド、栄光、魂、能力値を編集できます。主人公の装備によるボーナスは含みません。先にゲームを終了してください。
+
+SaveSlot<number>.sav from %LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames. The level, experience, skill points and stats of every hero, your dispatcher rank and hacking lives, as they are in the newest scene that has them. Close the game first.
+= %LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames の SaveSlot<number>.sav。各ヒーローのレベル、経験値、スキルポイント、ステータス、指令員ランク、ハッキングのライフを、それらを含む最新のシーンの値で編集できます。先にゲームを終了してください。
+
+Scaramechs found
+= 見つけたスカラメック
+
+Sea reputation
+= 海での評判
+
+Sonar
+= Sonar
+
+Sorbett
+= Sorbett
+
+Spectre remains
+= 亡霊の残骸
+
+StatTrackingGlobal.sav in %LOCALAPPDATA%\\Commandos\\Saved\\SaveGames. The best time and the feats of every mission you have finished. Close the game first.
+= %LOCALAPPDATA%\\Commandos\\Saved\\SaveGames の StatTrackingGlobal.sav。クリアした各ミッションの最短タイムと達成項目を編集できます。先にゲームを終了してください。
+
+Telekinesis elixirs
+= 念動力のエリクサー
+
+The long-named .sav files in the numbered folders of %LOCALAPPDATA%\\Bloodlines2\\Steam\\Saved\\SaveGames. Ability points, experience, resonance and elixirs. Every save slot has its own file, so open the one you will load. Close the game first.
+= %LOCALAPPDATA%\\Bloodlines2\\Steam\\Saved\\SaveGames にある番号付きフォルダー の 名前の長い .sav ファイル。アビリティポイント、経験値、共鳴、エリクサーを編集できます。セーブスロットごとにファイルが分かれているので、ロードするものを開いてください。先にゲームを終了してください。
+
+Titanium
+= チタン
+
+Tolly
+= Tolly
+
+Tractor
+= トラクター
+
+Trucker experience
+= トラッカーの経験値
+
+Trucker level
+= トラッカーレベル
+
+Trucker skill points
+= トラッカーのスキルポイント
+
+Trucks
+= トラック
+
+Valour points
+= 武勇ポイント
+
+Ventrue elixirs
+= ヴェントルーのエリクサー
+
+Void remains
+= 虚無の残骸
+
+Wage
+= 給料
+
+Wardrobe
+= クローゼット
+
+Warmth
+= 暖かさ
+
+Waterboy
+= Waterboy
+
+Witch coins
+= 魔女のコイン
+
+checkpoint.sav in RememberMeSave<number>, in Steam\\userdata\\<number>\\228300\\remote. PMP, the points that unlock Pressens, and Nilin's health. Close the game first.
+= RememberMeSave<number> (Steam\\userdata\\<number>\\228300\\remote) の checkpoint.sav。プレッセンを解放するポイントPMPと、ニリンの体力を編集できます。先にゲームを終了してください。
+
+save*.dat from the save folder in the game's Steam folder. Krowns, influence, happiness, valour points, companions, professions, paths, gear and items. Close the game first.
+= ゲームの Steam フォルダーにある save フォルダー の save*.dat。クラウン、影響力、幸福度、武勇ポイント、仲間、職業、道、装備、アイテムを編集できます。先にゲームを終了してください。

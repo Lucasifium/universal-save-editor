@@ -1,0 +1,71 @@
+name = "Banishers: Ghosts of New Eden"
+tab = "Red and Antea"
+accent = [120, 170, 200]
+kind = "Unreal Engine save (NWDGameSaveData)"
+markers = ["/Equipment/Inventory/Currency_Gold", "/MetaDataArchive/AsBin"]
+subtitle = '''BNS<date>.sav in %LOCALAPPDATA%\Banishers Ghosts of New Eden\Saved\SaveGames. Gold, witch coins, experience, skill points and materials. A value you have none of yet is not in the save, so it is not shown. Close the game first.'''
+tiles = [["Gold", "/Equipment/Inventory/Currency_Gold"], ["Experience", "/Equipment/Inventory/Currency_Experience"], ["Witch coins", "/Equipment/Inventory/Currency_WitchCoin"]]
+
+[[sections]]
+title = "Red and Antea"
+rows = [
+    ["Gold", "/Equipment/Inventory/Currency_Gold"],
+    ["Witch coins", "/Equipment/Inventory/Currency_WitchCoin"],
+    ["Experience", "/Equipment/Inventory/Currency_Experience"],
+    ["Skill points", "/Equipment/Inventory/Currency_SkillPoint"],
+    ["Healing charges", "/Equipment/ConsumableCharges"],
+]
+
+[[sections]]
+title = "Materials: region 1"
+rows = [
+    ["Plant 1", "/Equipment/Inventory/R01_Plant_01"],
+    ["Plant 2", "/Equipment/Inventory/R01_Plant_02"],
+    ["Mushroom 1", "/Equipment/Inventory/R01_Mushroom_01"],
+    ["Ore 1", "/Equipment/Inventory/R01_Ore_01"],
+    ["Corpse remains", "/Equipment/Inventory/R01_Corpse"],
+    ["Spectre remains", "/Equipment/Inventory/R01_Spectre"],
+]
+
+[[sections]]
+title = "Materials: region 2"
+rows = [
+    ["Plant 1", "/Equipment/Inventory/R02_Plant_01"],
+    ["Mushroom 1", "/Equipment/Inventory/R02_Mushroom_01"],
+    ["Ore 1", "/Equipment/Inventory/R02_Ore_01"],
+    ["Ore 2", "/Equipment/Inventory/R02_Ore_02"],
+    ["Corpse remains", "/Equipment/Inventory/R02_Corpse"],
+    ["Spectre remains", "/Equipment/Inventory/R02_Spectre"],
+]
+
+[[sections]]
+title = "Materials: region 3"
+rows = [
+    ["Plant 1", "/Equipment/Inventory/R03_Plant_01"],
+    ["Plant 2", "/Equipment/Inventory/R03_Plant_02"],
+    ["Mushroom 1", "/Equipment/Inventory/R03_Mushroom_01"],
+    ["Ore 1", "/Equipment/Inventory/R03_Ore_01"],
+    ["Corpse remains", "/Equipment/Inventory/R03_Corpse"],
+    ["Spectre remains", "/Equipment/Inventory/R03_Spectre"],
+]
+
+[[sections]]
+title = "Materials: region 5"
+rows = [
+    ["Plant 1", "/Equipment/Inventory/R05_Plant_01"],
+    ["Mushroom 1", "/Equipment/Inventory/R05_Mushroom_01"],
+    ["Mushroom 2", "/Equipment/Inventory/R05_Mushroom_02"],
+    ["Ore 1", "/Equipment/Inventory/R05_Ore_01"],
+    ["Corpse remains", "/Equipment/Inventory/R05_Corpse"],
+    ["Spectre remains", "/Equipment/Inventory/R05_Spectre"],
+]
+
+[[sections]]
+title = "Rare materials"
+rows = [
+    ["Nest silt", "/Equipment/Inventory/R0X_Nest"],
+    ["Elite gems", "/Equipment/Inventory/R0X_Elite"],
+    ["Boss remains", "/Equipment/Inventory/R0X_Boss"],
+    ["Souls", "/Equipment/Inventory/R0X_Soul"],
+    ["Void remains", "/Equipment/Inventory/R0X_Void"],
+]

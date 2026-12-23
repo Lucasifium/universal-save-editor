@@ -150,7 +150,12 @@ struct P<'a> {
     dialect: Dialect,
     /// Property lists being read inside one another.
     depth: usize,
+    /// Byte arrays that hold a property list are read as one (`NESTED`).
+    nested: bool,
 }
+
+/// The save classes that keep whole objects as byte arrays: Alaskan Road Truckers and Dispatch.
+const NESTED: &[&str] = &["ATSSaveGame", "AdHocSaveGameV2"];
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 enum Stop {
@@ -173,7 +178,7 @@ const NATIVE: &[(&str, &str, usize)] = &[
 
 impl<'a> P<'a> {
     fn new(d: &'a [u8], pos: usize, stopped: &'a std::cell::Cell<Option<Stop>>) -> Self {
-        P { d, pos, leaves: vec![], editable: Vec::new(), names: Vec::new(), full_types: false, lwc: false, stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]), dialect: Dialect::Plain, depth: 0, spots: HashMap::new() }
+        P { d, pos, leaves: vec![], editable: Vec::new(), names: Vec::new(), full_types: false, lwc: false, stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]), dialect: Dialect::Plain, depth: 0, nested: false, spots: HashMap::new() }
     }
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
         if self.stopped.get().is_some() {
@@ -1076,6 +1081,26 @@ impl<'a> P<'a> {
         self.pos = at;
         ok
     }
+    /// The property list that fills a byte array up to `end` (four zeros can follow it), or `None`
+    /// with nothing read when the bytes are something else.
+    fn packed_list(&mut self, end: usize, ptr: &str, sizes: &[usize], count_at: usize) -> Option<Map<String, Value>> {
+        let (start, leaves, limit) = (self.pos, self.leaves.len(), self.limit);
+        if !starts_with_property(self.d.get(start..end)?) {
+            return None;
+        }
+        self.limit = end;
+        let chain = [sizes, &[count_at]].concat();
+        let m = self.props(ptr, &chain, Some(end)).ok();
+        self.limit = limit;
+        let whole = self.pos <= end && end - self.pos <= 4 && self.d[self.pos..end].iter().all(|&b| b == 0);
+        if m.is_none() || !whole {
+            self.pos = start;
+            self.drop_leaves_from(leaves);
+            return None;
+        }
+        self.pos = end;
+        m
+    }
     fn array(&mut self, inner: &str, end: usize, ptr: &str, sizes: &[usize]) -> Result<Value, String> {
         let count_at = self.pos;
         let n = self.i32()?;
@@ -1094,6 +1119,11 @@ impl<'a> P<'a> {
         if inner == "ByteProperty" && self.pal && n > 256 && end.checked_sub(self.pos) == Some(n) {
             self.pos = end;
             return Ok(Value::String(format!("<{n} bytes>")));
+        }
+        if inner == "ByteProperty" && self.nested && end.checked_sub(self.pos) == Some(n) {
+            if let Some(m) = self.packed_list(end, ptr, sizes, count_at) {
+                return Ok(Value::Object(m));
+            }
         }
         let item = |i: usize| format!("{ptr}/{i}");
         let mut out = Vec::new();
@@ -1745,6 +1775,53 @@ pub fn parse_bare(d: &[u8]) -> Result<TreeDoc, String> {
     Ok(document(p, props, name.to_string(), Arc::new(d.to_vec()), None, None))
 }
 
+/// Saves with a head of their own instead of `GVAS`: Banishers: Ghosts of New Eden and Tempest Rising.
+pub fn parse_headed(d: &[u8]) -> Result<TreeDoc, String> {
+    let stopped = std::cell::Cell::new(None);
+    let mut p = P::new(d, 0, &stopped);
+    // The kind of save, the version and the engine; the property list follows.
+    if d.starts_with(b"@DNESAV@\x04\0\0\0\0\0\0\0") {
+        p.pos = 16;
+        let class = p.fstring()?;
+        p.take(4)?;
+        if !p.fstring()?.starts_with("5.0") {
+            return Err("a different engine".into());
+        }
+        p.lwc = true;
+        let props = p.props("", &[], None)?;
+        if props.is_empty() || d[p.pos..] != [0; 4] {
+            return Err("unexpected data after properties".into());
+        }
+        return Ok(document(p, props, format!("Unreal Engine save ({class})"), Arc::new(d.to_vec()), None, None));
+    }
+    // Versions like those of `GVAS`, then the profile's class, size and properties.
+    if d.starts_with(b"GDVS\x01\0\0\0") {
+        p.pos = 16;
+        let engine = p.take(10)?;
+        p.full_types = (engine[0], engine[2]) >= (5, 4);
+        p.lwc = true;
+        if !p.full_types || p.fstring()? != "UE5" || p.i32()? != 3 {
+            return Err("a different engine".into());
+        }
+        let versions = p.count()?;
+        p.take(versions.saturating_mul(20))?;
+        let class = p.fstring()?;
+        let size_at = p.pos;
+        let size = p.count()?;
+        let end = p.pos.checked_add(size).filter(|&e| e <= d.len()).ok_or("the properties run past the end")?;
+        if p.u8()? != 0 {
+            return Err("a different layout".into());
+        }
+        let props = p.props("", &[size_at], Some(end))?;
+        if props.is_empty() || p.pos > end || d[p.pos..] != [0; 8] || end != d.len() - 4 {
+            return Err("unexpected data after properties".into());
+        }
+        let short = class.rsplit('.').next().unwrap_or_default().to_string();
+        return Ok(document(p, props, format!("Unreal Engine save ({short})"), Arc::new(d.to_vec()), None, None));
+    }
+    Err("no such head".into())
+}
+
 /// `Player.sav` of the Easy Multi Save plugin (Of Ash and Steel): the size of all that follows,
 /// where the player stands and looks, the player's property list behind its size, then the
 /// character's components (a name with every letter moved down by one, a transform, the size and
@@ -1828,6 +1905,7 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
     p.pal = class.starts_with("/Script/Pal.") && PAL_CHARACTERS.with(|c| c.get());
     p.pal_world = class == "/Script/Pal.PalWorldSaveGame";
     let short = class.rsplit('.').next().unwrap_or(&class).to_string();
+    p.nested = NESTED.contains(&short.as_str());
     let rule = add::rule(&short).filter(|_| !p.full_types);
     if let Some(r) = rule {
         p.spots = std::iter::once(r.list).chain(r.seen).map(|l| (l, None)).collect();
@@ -3258,6 +3336,87 @@ pub(crate) mod tests {
         crate::edit_fuzz::edits_hold("sample", &sample(), 30);
         crate::edit_fuzz::edits_hold("sample5", &sample5(), 30);
         crate::edit_fuzz::edits_hold("tt_save", &tt_save(76, 4), 30);
+        crate::edit_fuzz::edits_hold("nested", &nested(), 30);
+        crate::edit_fuzz::edits_hold("banishers", &banishers(), 30);
+        crate::edit_fuzz::edits_hold("tempest", &tempest(), 30);
+    }
+
+    /// Alaskan Road Truckers: whole objects kept as byte arrays, and plain bytes beside them.
+    fn nested() -> Vec<u8> {
+        let mut d = b"GVAS".to_vec();
+        d.extend(2i32.to_le_bytes());
+        d.extend(522i32.to_le_bytes());
+        d.extend([4, 0, 27, 0, 2, 0, 1, 2, 3, 4]);
+        d.extend(fs("++UE4+Release-4.27"));
+        d.extend(3i32.to_le_bytes());
+        d.extend(0i32.to_le_bytes());
+        d.extend(fs("/Script/ATS.ATSSaveGame"));
+        let object = [prop("Money", "IntProperty", &[], &250i32.to_le_bytes(), false), prop("Name", "StrProperty", &[], &fs("Ada"), false), fs("None"), vec![0; 4]].concat();
+        // It starts like a list and breaks off, so it stays bytes.
+        let broken = [prop("Money", "IntProperty", &[], &250i32.to_le_bytes(), false), vec![9; 12]].concat();
+        for (name, body) in [("Player", object), ("Other", broken), ("Raw", vec![1, 2, 3])] {
+            let list = [&(body.len() as u32).to_le_bytes()[..], &body].concat();
+            d.extend(prop(name, "ArrayProperty", &fs("ByteProperty"), &list, false));
+        }
+        d.extend(fs("None"));
+        d.extend(0i32.to_le_bytes());
+        d
+    }
+
+    #[test]
+    fn objects_in_byte_arrays_are_read() {
+        let d = nested();
+        let mut t = parse(&d).unwrap();
+        assert_eq!(t.view["Player"], json!({"Money": 250, "Name": "Ada"}));
+        assert!(!t.view["Other"].is_object());
+        assert_eq!(t.to_bytes().unwrap(), d);
+        t.set("/Player/Money", json!(9000)).unwrap();
+        t.set("/Player/Name", json!("Ada Lovelace")).unwrap();
+        let out = t.to_bytes().unwrap();
+        let back = parse(&out).unwrap();
+        assert_eq!(out.len(), d.len() + 9);
+        assert_eq!(back.view, t.view);
+    }
+
+    fn banishers() -> Vec<u8> {
+        let props = [prop("Money", "IntProperty", &[], &70i32.to_le_bytes(), false), prop("Name", "StrProperty", &[], &fs("Red"), false), fs("None")].concat();
+        [b"@DNESAV@\x04\0\0\0\0\0\0\0".to_vec(), fs("Slot"), vec![1, 0, 0, 0], fs("5.0.3-0+++UE5"), props, vec![0; 4]].concat()
+    }
+
+    fn tempest() -> Vec<u8> {
+        let mut d = b"GDVS\x01\0\0\0".to_vec();
+        d.extend([0; 8]);
+        d.extend([5, 0, 4, 0, 4, 0, 1, 2, 3, 4]);
+        d.extend(fs("UE5"));
+        d.extend(3i32.to_le_bytes());
+        d.extend(1i32.to_le_bytes());
+        d.extend([7; 20]);
+        d.extend(fs("/Script/Tempest.TempestProfile"));
+        let props = [vec![0], prop5("Credits", tn("IntProperty", &[]), 0, &70i32.to_le_bytes()), prop5("Name", tn("StrProperty", &[]), 0, &fs("Red")), fs("None"), vec![0; 4]].concat();
+        d.extend((props.len() as u32).to_le_bytes());
+        d.extend(props);
+        d.extend([0; 4]);
+        d
+    }
+
+    #[test]
+    fn saves_with_a_head_of_their_own() {
+        for (d, kind, number) in [(banishers(), "Unreal Engine save (Slot)", "/Money"), (tempest(), "Unreal Engine save (TempestProfile)", "/Credits")] {
+            let mut t = parse_headed(&d).unwrap();
+            assert_eq!((t.kind_name.as_str(), t.view.pointer(number)), (kind, Some(&json!(70))));
+            assert_eq!(t.to_bytes().unwrap(), d);
+            t.set(number, json!(12_345)).unwrap();
+            t.set("/Name", json!("Red mac Raith")).unwrap();
+            let out = t.to_bytes().unwrap();
+            assert_eq!(out.len(), d.len() + 10);
+            assert_eq!(parse_headed(&out).unwrap().view, t.view);
+            for i in 0..d.len() {
+                assert!(parse_headed(&d[..i]).is_err());
+                let mut bad = d.clone();
+                bad[i] ^= 0x41;
+                let _ = parse_headed(&bad);
+            }
+        }
     }
 }
 

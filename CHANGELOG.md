@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- New screens for ELEX, ELEX II, Risen 3, Vampire: The Masquerade - Bloodlines 2, Banishers: Ghosts of New Eden, Asterigos: Curse of the Stars, Wartales and Dispatch.
+- New screens for Coral Island, Alaskan Road Truckers, My Winter Car, Gold Mining Simulator, Hydroneer, Cash Cleaner Simulator, ContractVille, Mindustry, Tempest Rising, Commandos: Origins and Remember Me.
+
 ## 0.9.17
 
 > Over 600 new game screens, a new look, easier game search

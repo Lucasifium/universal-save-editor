@@ -23,6 +23,42 @@ pub(super) const DAVE: Spec = Spec {
     tables: &[],
 };
 
+// ------------------------------------------------------------------ My Winter Car
+
+// Before My Summer Car, whose values it has too.
+pub(super) const MWC: Spec = Spec {
+    name: "My Winter Car",
+    tab: "Finland",
+    accent: (120, 170, 210),
+    kind: Some(crate::fmt::es2::KIND),
+    markers: &["/PlayerMoney", "/PlayerMoneyBank", "/HomeElecUnpaidBills"],
+    subtitle: r"Open savefile.txt in %USERPROFILE%\AppData\LocalLow\Amistech\My Winter Car. Money is in marks. The needs run from 0 (fine) to 100 (passing out). Close the game first.",
+    tiles: &[("Money (mk)", "/PlayerMoney"), ("Bank (mk)", "/PlayerMoneyBank"), ("Hunger", "/PlayerHunger"), ("Fatigue", "/PlayerFatigue")],
+    sections: &[
+        Section {
+            title: "Player",
+            rows: &[
+                ("Money (mk)", "/PlayerMoney"), ("Bank (mk)", "/PlayerMoneyBank"), ("Hunger", "/PlayerHunger"), ("Thirst", "/PlayerThirst"), ("Fatigue", "/PlayerFatigue"),
+                ("Stress", "/PlayerStress"), ("Urine", "/PlayerUrine"), ("Dirtiness", "/PlayerDirtiness"),
+                (tx("Drunkenness"), "/PlayerDrunk"), (tx("Body weight"), "/PlayerWeight"), ("Cigarettes", "/PlayerCigarettes"),
+            ],
+        },
+        Section {
+            title: "Bills",
+            rows: &[
+                (tx("Unpaid fines"), "/PlayerFines"), ("Rent owed", "/RentDebt"), ("Home electricity", "/HomeElecUnpaidBills"), ("New home electricity", "/NewHomeElecUnpaidBills"),
+                ("Phone 1", "/Phone1UnpaidBills"), ("Phone 2", "/Phone2UnpaidBills"),
+            ],
+        },
+        Section {
+            title: "Fuel",
+            rows: &[("Sorbett", "/SorbettFuelLevel"), ("Bachglotz", "/BachglotzFuelLevel"), ("Gifu", "/GifuFuelLevel"), ("Tractor", "/TractorFuelLevel")],
+        },
+    ],
+    lists: &[],
+    tables: &[],
+};
+
 // ------------------------------------------------------------------ My Summer Car
 
 pub(super) const MSC: Spec = Spec {

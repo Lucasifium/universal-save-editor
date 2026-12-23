@@ -1,0 +1,183 @@
+name = "Alaskan Road Truckers"
+tab = "Trucker"
+accent = [60, 130, 190]
+kind = "Unreal Engine save (ATSSaveGame)"
+markers = ["/SavedProgressionSubsystem/Data/CurrencyAmount", "/SavedProgressionSubsystem/Data/TruckerSkillPoints"]
+subtitle = '''Save<number>.sav from the profile folder in %LOCALAPPDATA%\ATS\Saved\SaveGames. Money, loan, reputation, levels, skill points, needs, the trucks and what you carry. Close the game first.'''
+tiles = [["Money", "/SavedProgressionSubsystem/Data/CurrencyAmount"], ["Reputation", "/SavedProgressionSubsystem/Data/CurrentReputation"]]
+
+[[sections]]
+title = "Company"
+rows = [
+    ["Money", "/SavedProgressionSubsystem/Data/CurrencyAmount"],
+    ["Loan left to pay", "/SavedProgressionSubsystem/Data/RemainingLoan"],
+    ["Reputation", "/SavedProgressionSubsystem/Data/CurrentReputation"],
+]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Player level", "/SavedProgressionSubsystem/Data/LevelPlayer"],
+    ["Player experience", "/SavedProgressionSubsystem/Data/ExperiencePlayer"],
+    ["Player skill points", "/SavedProgressionSubsystem/Data/PlayerSkillPoints"],
+    ["Trucker level", "/SavedProgressionSubsystem/Data/LevelTrucker"],
+    ["Trucker experience", "/SavedProgressionSubsystem/Data/ExperienceTrucker"],
+    ["Trucker skill points", "/SavedProgressionSubsystem/Data/TruckerSkillPoints"],
+    ["Mechanic level", "/SavedProgressionSubsystem/Data/LevelMechanic"],
+    ["Mechanic experience", "/SavedProgressionSubsystem/Data/ExperienceMechanic"],
+    ["Mechanic skill points", "/SavedProgressionSubsystem/Data/MechanicSkillPoints"],
+]
+
+[[sections]]
+title = "Needs"
+rows = [
+    ["Health", "/SavedPlayerData/SavedPlayerState/Components/=?Name=AttributeComponent/Data/SavedAttributes/Attribute.Health/CurrentValue"],
+    ["Hunger", "/SavedPlayerData/SavedPlayerState/Components/=?Name=AttributeComponent/Data/SavedAttributes/Attribute.Hunger/CurrentValue"],
+    ["Energy", "/SavedPlayerData/SavedPlayerState/Components/=?Name=AttributeComponent/Data/SavedAttributes/Attribute.Energy/CurrentValue"],
+    ["Warmth", "/SavedPlayerData/SavedPlayerState/Components/=?Name=AttributeComponent/Data/SavedAttributes/Attribute.Warmth/CurrentValue"],
+]
+
+[[tables]]
+title = "Trucks"
+path = "/SavedSpawnedActors"
+name = ["/Class"]
+cols = [["Fuel (1 is full)", "/SaveData/Data/FuelPercentage"], ["Mileage", "/SaveData/Data/Mileage"]]
+only = ["!PlayerCharacter_C", "!Player"]
+names = [
+    ["PlayerCharacter", "Player"],
+]
+
+[[tables]]
+title = "Carried items"
+path = "/SavedPlayerData/SavedController/SaveData/Components/=?Name=ATSInventory/Data/SavedItems"
+name = ["/ItemAsset"]
+cols = [["Amount", "/Count"], ["Condition (1 is new)", "/Condition"]]
+names = [
+    ["Item_Tool_Chains", "Snow chains"],
+    ["Item_Consumable_OilCanister", "Oil canister"],
+    ["Item_Tool_Scraper", "Ice scraper"],
+    ["Item_ToolConsumable_Flashlight", "Flashlight"],
+    ["Item_Consumable_CoolantCanister", "Coolant canister"],
+    ["Item_Consumable_Toolkit", "Toolkit"],
+    ["Item_Tool_HeatBlanket", "Heat blanket"],
+    ["Item_Food_Ingredient_Pizza", "Pizza"],
+    ["Item_ToolConsumable_PufferJacket", "Puffer jacket"],
+    ["Item_ToolConsumable_Jacket_Coat", "Coat"],
+    ["Item_Part_FlashlightBatteryPack", "Flashlight batteries"],
+    ["Item_Food_PainKillers", "Painkillers"],
+    ["Item_Food_Chips", "Chips"],
+    ["Item_Consumable_Wipers", "Wipers"],
+    ["Item_Food_MREBeefStew", "Beef stew ration"],
+    ["Item_Part_AirFilter", "Air filter"],
+    ["Item_Food_ChocolateBar", "Chocolate bar"],
+    ["Item_Consumable_TruckBattery", "Truck battery"],
+    ["Item_Consumable_Fuses", "Fuses"],
+]
+
+[[tables]]
+title = "Fridge"
+path = "/SavedPlayerData/SavedController/SaveData/Components/=?Name=SharedFridgeInvetory/Data/SavedItems"
+name = ["/ItemAsset"]
+cols = [["Amount", "/Count"], ["Condition (1 is new)", "/Condition"]]
+names = [
+    ["Item_Tool_Chains", "Snow chains"],
+    ["Item_Consumable_OilCanister", "Oil canister"],
+    ["Item_Tool_Scraper", "Ice scraper"],
+    ["Item_ToolConsumable_Flashlight", "Flashlight"],
+    ["Item_Consumable_CoolantCanister", "Coolant canister"],
+    ["Item_Consumable_Toolkit", "Toolkit"],
+    ["Item_Tool_HeatBlanket", "Heat blanket"],
+    ["Item_Food_Ingredient_Pizza", "Pizza"],
+    ["Item_ToolConsumable_PufferJacket", "Puffer jacket"],
+    ["Item_ToolConsumable_Jacket_Coat", "Coat"],
+    ["Item_Part_FlashlightBatteryPack", "Flashlight batteries"],
+    ["Item_Food_PainKillers", "Painkillers"],
+    ["Item_Food_Chips", "Chips"],
+    ["Item_Consumable_Wipers", "Wipers"],
+    ["Item_Food_MREBeefStew", "Beef stew ration"],
+    ["Item_Part_AirFilter", "Air filter"],
+    ["Item_Food_ChocolateBar", "Chocolate bar"],
+    ["Item_Consumable_TruckBattery", "Truck battery"],
+    ["Item_Consumable_Fuses", "Fuses"],
+]
+
+[[tables]]
+title = "Cabinet"
+path = "/SavedPlayerData/SavedController/SaveData/Components/=?Name=SharedCabinetInvetory/Data/SavedItems"
+name = ["/ItemAsset"]
+cols = [["Amount", "/Count"], ["Condition (1 is new)", "/Condition"]]
+names = [
+    ["Item_Tool_Chains", "Snow chains"],
+    ["Item_Consumable_OilCanister", "Oil canister"],
+    ["Item_Tool_Scraper", "Ice scraper"],
+    ["Item_ToolConsumable_Flashlight", "Flashlight"],
+    ["Item_Consumable_CoolantCanister", "Coolant canister"],
+    ["Item_Consumable_Toolkit", "Toolkit"],
+    ["Item_Tool_HeatBlanket", "Heat blanket"],
+    ["Item_Food_Ingredient_Pizza", "Pizza"],
+    ["Item_ToolConsumable_PufferJacket", "Puffer jacket"],
+    ["Item_ToolConsumable_Jacket_Coat", "Coat"],
+    ["Item_Part_FlashlightBatteryPack", "Flashlight batteries"],
+    ["Item_Food_PainKillers", "Painkillers"],
+    ["Item_Food_Chips", "Chips"],
+    ["Item_Consumable_Wipers", "Wipers"],
+    ["Item_Food_MREBeefStew", "Beef stew ration"],
+    ["Item_Part_AirFilter", "Air filter"],
+    ["Item_Food_ChocolateBar", "Chocolate bar"],
+    ["Item_Consumable_TruckBattery", "Truck battery"],
+    ["Item_Consumable_Fuses", "Fuses"],
+]
+
+[[tables]]
+title = "Toolbox"
+path = "/SavedPlayerData/SavedController/SaveData/Components/=?Name=SharedToolboxInventory/Data/SavedItems"
+name = ["/ItemAsset"]
+cols = [["Amount", "/Count"], ["Condition (1 is new)", "/Condition"]]
+names = [
+    ["Item_Tool_Chains", "Snow chains"],
+    ["Item_Consumable_OilCanister", "Oil canister"],
+    ["Item_Tool_Scraper", "Ice scraper"],
+    ["Item_ToolConsumable_Flashlight", "Flashlight"],
+    ["Item_Consumable_CoolantCanister", "Coolant canister"],
+    ["Item_Consumable_Toolkit", "Toolkit"],
+    ["Item_Tool_HeatBlanket", "Heat blanket"],
+    ["Item_Food_Ingredient_Pizza", "Pizza"],
+    ["Item_ToolConsumable_PufferJacket", "Puffer jacket"],
+    ["Item_ToolConsumable_Jacket_Coat", "Coat"],
+    ["Item_Part_FlashlightBatteryPack", "Flashlight batteries"],
+    ["Item_Food_PainKillers", "Painkillers"],
+    ["Item_Food_Chips", "Chips"],
+    ["Item_Consumable_Wipers", "Wipers"],
+    ["Item_Food_MREBeefStew", "Beef stew ration"],
+    ["Item_Part_AirFilter", "Air filter"],
+    ["Item_Food_ChocolateBar", "Chocolate bar"],
+    ["Item_Consumable_TruckBattery", "Truck battery"],
+    ["Item_Consumable_Fuses", "Fuses"],
+]
+
+[[tables]]
+title = "Wardrobe"
+path = "/SavedPlayerData/SavedController/SaveData/Components/=?Name=SharedWardrobeInvetory/Data/SavedItems"
+name = ["/ItemAsset"]
+cols = [["Amount", "/Count"], ["Condition (1 is new)", "/Condition"]]
+names = [
+    ["Item_Tool_Chains", "Snow chains"],
+    ["Item_Consumable_OilCanister", "Oil canister"],
+    ["Item_Tool_Scraper", "Ice scraper"],
+    ["Item_ToolConsumable_Flashlight", "Flashlight"],
+    ["Item_Consumable_CoolantCanister", "Coolant canister"],
+    ["Item_Consumable_Toolkit", "Toolkit"],
+    ["Item_Tool_HeatBlanket", "Heat blanket"],
+    ["Item_Food_Ingredient_Pizza", "Pizza"],
+    ["Item_ToolConsumable_PufferJacket", "Puffer jacket"],
+    ["Item_ToolConsumable_Jacket_Coat", "Coat"],
+    ["Item_Part_FlashlightBatteryPack", "Flashlight batteries"],
+    ["Item_Food_PainKillers", "Painkillers"],
+    ["Item_Food_Chips", "Chips"],
+    ["Item_Consumable_Wipers", "Wipers"],
+    ["Item_Food_MREBeefStew", "Beef stew ration"],
+    ["Item_Part_AirFilter", "Air filter"],
+    ["Item_Food_ChocolateBar", "Chocolate bar"],
+    ["Item_Consumable_TruckBattery", "Truck battery"],
+    ["Item_Consumable_Fuses", "Fuses"],
+]

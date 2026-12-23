@@ -66509,3 +66509,444 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, expe
 
 Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
 = Экран игры: лукры, а также уровень, опыт, HP и характеристики героя, спутника и питомца
+
+<number>.msav or sector-<planet>-<number>.msav in %APPDATA%\\Mindustry\\saves, or in the saves folder of the Steam version. The items your team's core holds. A core keeps no more of an item than it has room for. Close the game first.
+= <number>.msav или sector-<planet>-<number>.msav из %APPDATA%\\Mindustry\\saves либо из папки saves версии Steam. Предметы в ядре вашей команды. Ядро хранит не больше каждого предмета, чем в него помещается. Сначала закройте игру.
+
+<profile>.profile in %LOCALAPPDATA%\\Tempest\\Saved\\SaveGames. Which missions of the campaign played last are open and finished, and how many resets of doctrines and equipment each has used. Close the game first.
+= <profile>.profile из %LOCALAPPDATA%\\Tempest\\Saved\\SaveGames. Какие задания последней сыгранной кампании открыты и пройдены и сколько сбросов доктрин и снаряжения использовано в каждом. Сначала закройте игру.
+
+Alarm raised
+= Поднята тревога
+
+All enemies killed
+= Убиты все враги
+
+Arcade tickets
+= Билеты игровых автоматов
+
+Attribute bonuses
+= Бонусы к атрибутам
+
+BNS<date>.sav in %LOCALAPPDATA%\\Banishers Ghosts of New Eden\\Saved\\SaveGames. Gold, witch coins, experience, skill points and materials. A value you have none of yet is not in the save, so it is not shown. Close the game first.
+= BNS<date>.sav из %LOCALAPPDATA%\\Banishers Ghosts of New Eden\\Saved\\SaveGames. Золото, ведьмины монеты, опыт, очки навыков и материалы. Того, чего у вас ещё нет, нет и в сохранении, поэтому оно не показано. Сначала закройте игру.
+
+Bachglotz
+= Bachglotz
+
+Bank (mk)
+= Банк (марок)
+
+Benny
+= Benny
+
+Blood elixirs
+= Эликсиры крови
+
+Blood elixirs (Fabien)
+= Эликсиры крови (Фабиен)
+
+Boss remains
+= Останки боссов
+
+Brujah elixirs
+= Эликсиры Бруха
+
+Cabinet
+= Шкафчик
+
+CheckpointData.sav in the folder of your save, in %USERPROFILE%\\AppData\\LocalLow\\CodeHorizon. Your cash and gold. Close the game first.
+= CheckpointData.sav из папки вашего сохранения в %USERPROFILE%\\AppData\\LocalLow\\CodeHorizon. Ваши деньги и золото. Сначала закройте игру.
+
+Choleric
+= Холерический
+
+Cigarettes
+= Сигареты
+
+Claim
+= Участок
+
+Coin piles
+= Кучи монет
+
+Condition (1 is new)
+= Состояние (1 — новое)
+
+Construction materials
+= Стройматериалы
+
+Core items
+= Предметы в ядре
+
+Corpse remains
+= Останки трупов
+
+Coupé
+= Coupé
+
+DailySave_<number>.sav from %LOCALAPPDATA%\\ProjectCoral\\Saved\\SaveGames, or a SaveBackup file from its Backup folder. Coins, merits, stamina, health, masteries, friendships and the backpack. Close the game first.
+= DailySave_<number>.sav из %LOCALAPPDATA%\\ProjectCoral\\Saved\\SaveGames. Подойдёт и файл SaveBackup из папки Backup. Монеты, заслуги, выносливость, здоровье, мастерство, дружба и рюкзак. Сначала закройте игру.
+
+Discovery
+= Открытия
+
+Dispatcher
+= Диспетчер
+
+Dispatcher rank
+= Ранг диспетчера
+
+Doctrine resets used
+= Использовано сбросов доктрин
+
+Elexit
+= Элексит
+
+Elite gems
+= Элитные самоцветы
+
+Equipment resets used
+= Использовано сбросов снаряжения
+
+Every trap used
+= Использованы все ловушки
+
+Fabien
+= Fabien
+
+Fame experience
+= Опыт известности
+
+Farmer
+= Фермер
+
+Flambae
+= Flambae
+
+Fuel (1 is full)
+= Топливо (1 — полный бак)
+
+Game screen: Elexit, experience, attribute and learning points, Cold and the five attributes
+= Экран игры: элексит, опыт, очки атрибутов и обучения, холодность и пять атрибутов
+
+Game screen: PMP and Nilin's health
+= Экран игры: PMP и здоровье Нилин
+
+Game screen: Stardust, level, attributes and points, and the number of every item carried or stored
+= Экран игры: звёздная пыль, уровень, атрибуты и очки, а также количество каждого предмета при себе и на хранении
+
+Game screen: ability points, experience, resonance, elixirs and relationships
+= Экран игры: очки способностей, опыт, резонанс, эликсиры и отношения
+
+Game screen: cash and gold
+= Экран игры: деньги и золото
+
+Game screen: coins, merits, stamina, health, masteries, friendships and the backpack
+= Экран игры: монеты, заслуги, выносливость, здоровье, мастерство, дружба и рюкзак
+
+Game screen: crypto, reputation level and reputation points
+= Экран игры: криптовалюта, уровень и очки репутации
+
+Game screen: each hero's level, experience, skill points and stats, your dispatcher rank and hacking lives
+= Экран игры: уровень, опыт, очки навыков и характеристики каждого героя, ваш ранг диспетчера и жизни при взломе
+
+Game screen: gold, glory, soul and seven attributes
+= Экран игры: золото, слава, душа и семь атрибутов
+
+Game screen: gold, witch coins, experience, skill points and materials
+= Экран игры: золото, ведьмины монеты, опыт, очки навыков и материалы
+
+Game screen: krowns, influence, happiness, valour points, companions, professions, paths, gear and items
+= Экран игры: кроны, влияние, довольство, очки доблести, спутники, профессии, пути, снаряжение и предметы
+
+Game screen: money, bank account, hunger, thirst, fatigue, bills and fuel
+= Экран игры: деньги, банковский счёт, голод, жажда, усталость, счета и топливо
+
+Game screen: money, loan, reputation, levels and skill points, hunger, sleep and warmth, each truck's fuel and what you carry
+= Экран игры: деньги, кредит, репутация, уровни и очки навыков, голод, сон и тепло, топливо каждого грузовика и ваши вещи
+
+Game screen: the best time and the feats of every finished mission
+= Экран игры: лучшее время и достижения каждого пройденного задания
+
+Game screen: the company's money and fame, and the level and experience of each player
+= Экран игры: деньги и известность компании, уровень и опыт каждого игрока
+
+Game screen: the items your team's core holds
+= Экран игры: предметы в ядре вашей команды
+
+Game screen: the worth of the piles of coins lying in the world, and the fuel and dirt of your vehicles
+= Экран игры: стоимость куч монет, лежащих в мире, топливо и загрязнение вашей техники
+
+Game screen: which campaign missions are open and finished, and the resets of doctrines and equipment used
+= Экран игры: какие задания кампании открыты и пройдены, использованные сбросы доктрин и снаряжения
+
+Gifts this week
+= Подарков на этой неделе
+
+Gifu
+= Gifu
+
+Golem
+= Golem
+
+Hacking lives
+= Жизни при взломе
+
+Health elixirs
+= Эликсиры здоровья
+
+Heart points
+= Очки сердец
+
+Hilda
+= Hilda
+
+Home electricity
+= Электричество дома
+
+HydroSave<number>.sav from %LOCALAPPDATA%\\Mining\\Saved\\SaveGames. The worth of the piles of coins lying in the world, and the fuel and dirt of your vehicles. Close the game first.
+= HydroSave<number>.sav из %LOCALAPPDATA%\\Mining\\Saved\\SaveGames. Стоимость куч монет, лежащих в мире, а также топливо и загрязнение вашей техники. Сначала закройте игру.
+
+Invisigal
+= Invisigal
+
+Jax
+= Jax
+
+Katsumi
+= Katsumi
+
+Krowns
+= Кроны
+
+Lead
+= Свинец
+
+Level.sav in the folder named after your town in %LOCALAPPDATA%\\ContractVille\\Saved\\SaveGames. The money and fame of the company, and the level and experience of its players. Close the game first.
+= Level.sav из папки с названием вашего города в %LOCALAPPDATA%\\ContractVille\\Saved\\SaveGames. Деньги и известность компании, уровень и опыт её игроков. Сначала закройте игру.
+
+Lou
+= Lou
+
+MainSave[<number>].sav from %USERPROFILE%\\Saved Games\\AcmeGS\\Asterigos\\Saved\\SaveGames. Stardust, level, attributes, points and the number of every item carried or stored. The game keeps its numbers as text, so type digits only. Close the game first.
+= MainSave[<number>].sav из %USERPROFILE%\\Saved Games\\AcmeGS\\Asterigos\\Saved\\SaveGames. Звёздная пыль, уровень, атрибуты, очки и количество каждого предмета при себе и на хранении. Игра хранит числа как текст, поэтому вводите только цифры. Сначала закройте игру.
+
+Malevola
+= Malevola
+
+Materials: region 1
+= Материалы: регион 1
+
+Materials: region 2
+= Материалы: регион 2
+
+Materials: region 3
+= Материалы: регион 3
+
+Materials: region 5
+= Материалы: регион 5
+
+Maxx
+= Maxx
+
+Mechanic experience
+= Опыт механика
+
+Mechanic level
+= Уровень механика
+
+Mechanic skill points
+= Очки навыков механика
+
+Melancholic
+= Меланхолический
+
+Merits
+= Заслуги
+
+Mnesist memories found
+= Найдено воспоминаний мнезистов
+
+Mushroom 1
+= Гриб 1
+
+Mushroom 2
+= Гриб 2
+
+Nest silt
+= Ил из гнезда
+
+New home electricity
+= Электричество в новом доме
+
+Nilin
+= Nilin
+
+No enemy killed
+= Никто из врагов не убит
+
+Open savefile.txt in %USERPROFILE%\\AppData\\LocalLow\\Amistech\\My Winter Car. Money is in marks. The needs run from 0 (fine) to 100 (passing out). Close the game first.
+= savefile.txt из %USERPROFILE%\\AppData\\LocalLow\\Amistech\\My Winter Car. Деньги указаны в марках. Потребности идут от 0 (всё хорошо) до 100 (обморок). Сначала закройте игру.
+
+Ore 1
+= Руда 1
+
+Ore 2
+= Руда 2
+
+PMP
+= PMP
+
+Paths
+= Пути
+
+Phenomaman
+= Phenomaman
+
+Phoenix Up ready
+= Phoenix Up готов
+
+Phone 1
+= Телефон 1
+
+Phone 2
+= Телефон 2
+
+Phyre
+= Phyre
+
+Pile {0}
+= Куча {0}
+
+Pit fame
+= Слава на арене
+
+Plant 1
+= Растение 1
+
+Plant 2
+= Растение 2
+
+Player experience
+= Опыт игрока
+
+Player skill points
+= Очки навыков игрока
+
+PlayerDataSlot<number>.sav in %LOCALAPPDATA%\\CashCleanerSimulator\\Saved\\SaveGames. Your crypto and reputation. The cash lying in the building is not changed. Close the game first.
+= PlayerDataSlot<number>.sav из %LOCALAPPDATA%\\CashCleanerSimulator\\Saved\\SaveGames. Ваша криптовалюта и репутация. Наличные, лежащие в здании, не изменяются. Сначала закройте игру.
+
+Punch Up
+= Punch Up
+
+Rank progress
+= Прогресс ранга
+
+Rare materials
+= Редкие материалы
+
+Red and Antea
+= Ред и Антея
+
+Rent owed
+= Долг за аренду
+
+Resonance
+= Резонанс
+
+Ryong
+= Ryong
+
+Sanguine
+= Сангвинический
+
+Save<number>.sav from the profile folder in %LOCALAPPDATA%\\ATS\\Saved\\SaveGames. Money, loan, reputation, levels, skill points, needs, the trucks and what you carry. Close the game first.
+= Save<number>.sav из папки профиля в %LOCALAPPDATA%\\ATS\\Saved\\SaveGames. Деньги, кредит, репутация, уровни, очки навыков, потребности, грузовики и ваши вещи. Сначала закройте игру.
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\ELEX2\\SaveGames. Elexit, experience, points to spend, Cold and the five attributes, without the bonuses of what Jax wears. Close the game first.
+= SaveData_<number>.save из %USERPROFILE%\\Saved Games\\ELEX2\\SaveGames. Элексит, опыт, нераспределённые очки, холодность и пять атрибутов без бонусов от снаряжения Джакса. Сначала закройте игру.
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\ELEX\\SaveGames. Elexit, experience, points to spend, Cold and the five attributes, without the bonuses of what Jax wears. Close the game first.
+= SaveData_<number>.save из %USERPROFILE%\\Saved Games\\ELEX\\SaveGames. Элексит, опыт, нераспределённые очки, холодность и пять атрибутов без бонусов от снаряжения Джакса. Сначала закройте игру.
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\Risen3\\SaveGames. Gold, glory, soul and the attributes, without the bonuses of what the hero wears. Close the game first.
+= SaveData_<number>.save из %USERPROFILE%\\Saved Games\\Risen3\\SaveGames. Золото, слава, душа и атрибуты без бонусов от снаряжения героя. Сначала закройте игру.
+
+SaveSlot<number>.sav from %LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames. The level, experience, skill points and stats of every hero, your dispatcher rank and hacking lives, as they are in the newest scene that has them. Close the game first.
+= SaveSlot<number>.sav из %LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames. Уровень, опыт, очки навыков и характеристики каждого героя, ваш ранг диспетчера и жизни при взломе, какими они записаны в самой новой сцене, где они есть. Сначала закройте игру.
+
+Scaramechs found
+= Найдено скарамехов
+
+Sea reputation
+= Репутация на море
+
+Sonar
+= Sonar
+
+Sorbett
+= Sorbett
+
+Spectre remains
+= Останки призраков
+
+StatTrackingGlobal.sav in %LOCALAPPDATA%\\Commandos\\Saved\\SaveGames. The best time and the feats of every mission you have finished. Close the game first.
+= StatTrackingGlobal.sav из %LOCALAPPDATA%\\Commandos\\Saved\\SaveGames. Лучшее время и достижения каждого пройденного задания. Сначала закройте игру.
+
+Telekinesis elixirs
+= Эликсиры телекинеза
+
+The long-named .sav files in the numbered folders of %LOCALAPPDATA%\\Bloodlines2\\Steam\\Saved\\SaveGames. Ability points, experience, resonance and elixirs. Every save slot has its own file, so open the one you will load. Close the game first.
+= Файлы .sav с длинными именами из пронумерованных папок в %LOCALAPPDATA%\\Bloodlines2\\Steam\\Saved\\SaveGames. Очки способностей, опыт, резонанс и эликсиры. У каждого слота свой файл, поэтому откройте тот, который будете загружать. Сначала закройте игру.
+
+Titanium
+= Титан
+
+Tolly
+= Tolly
+
+Tractor
+= Трактор
+
+Trucker experience
+= Опыт дальнобойщика
+
+Trucker level
+= Уровень дальнобойщика
+
+Trucker skill points
+= Очки навыков дальнобойщика
+
+Trucks
+= Грузовики
+
+Valour points
+= Очки доблести
+
+Ventrue elixirs
+= Эликсиры Вентру
+
+Void remains
+= Останки пустоты
+
+Wage
+= Жалованье
+
+Wardrobe
+= Гардероб
+
+Warmth
+= Тепло
+
+Waterboy
+= Waterboy
+
+Witch coins
+= Ведьмины монеты
+
+checkpoint.sav in RememberMeSave<number>, in Steam\\userdata\\<number>\\228300\\remote. PMP, the points that unlock Pressens, and Nilin's health. Close the game first.
+= checkpoint.sav из RememberMeSave<number> (Steam\\userdata\\<number>\\228300\\remote). PMP — очки, открывающие прессены, и здоровье Нилин. Сначала закройте игру.
+
+save*.dat from the save folder in the game's Steam folder. Krowns, influence, happiness, valour points, companions, professions, paths, gear and items. Close the game first.
+= save*.dat из папки save в папке игры в Steam. Кроны, влияние, довольство, очки доблести, спутники, профессии, пути, снаряжение и предметы. Сначала закройте игру.

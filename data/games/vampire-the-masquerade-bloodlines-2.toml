@@ -1,0 +1,45 @@
+name = "Vampire: The Masquerade - Bloodlines 2"
+tab = "Phyre"
+accent = [170, 30, 50]
+kind = "Unreal Engine save (WrestlerSaveGameV2)"
+markers = ["/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1PI_PlayerAbilityPoints.PI_PlayerAbilityPoints"]
+subtitle = '''The long-named .sav files in the numbered folders of %LOCALAPPDATA%\Bloodlines2\Steam\Saved\SaveGames. Ability points, experience, resonance and elixirs. Every save slot has its own file, so open the one you will load. Close the game first.'''
+tiles = [["Ability points", "/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1PI_PlayerAbilityPoints.PI_PlayerAbilityPoints"], ["Experience", "/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1PI_PlayerExperiencePoints.PI_PlayerExperiencePoints"]]
+
+[[sections]]
+title = "Phyre"
+rows = [
+    ["Ability points", "/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1PI_PlayerAbilityPoints.PI_PlayerAbilityPoints"],
+    ["Experience", "/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1PI_PlayerExperiencePoints.PI_PlayerExperiencePoints"],
+]
+
+[[sections]]
+title = "Resonance"
+rows = [
+    ["Sanguine", "/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1PI_PalyerSanguinePoints.PI_PalyerSanguinePoints"],
+    ["Melancholic", "/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1PI_PalyerMelancholicPoints.PI_PalyerMelancholicPoints"],
+    ["Choleric", "/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1PI_PalyerCholericPoints.PI_PalyerCholericPoints"],
+]
+
+[[sections]]
+title = "Elixirs"
+rows = [
+    ["Health elixirs", "/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1Elixirs~1PI_ElixirHealth.PI_ElixirHealth"],
+    ["Blood elixirs", "/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1Elixirs~1PI_ElixirBlood.PI_ElixirBlood"],
+    ["Brujah elixirs", "/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1Elixirs~1PI_ElixirBrujah.PI_ElixirBrujah"],
+    ["Ventrue elixirs", "/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1Elixirs~1PI_ElixirVentrue.PI_ElixirVentrue"],
+    ["Telekinesis elixirs", "/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1Elixirs~1PI_ElixirTK.PI_ElixirTK"],
+    ["Blood elixirs (Fabien)", "/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1Elixirs~1PI_ElixirBlood_Fabien.PI_ElixirBlood_Fabien"],
+]
+
+[[sections]]
+title = "Relationships"
+rows = [
+    ["Benny", "/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1NarrativeStructure~1Properties~1Conversations~1PI_CNV_Benny_Relationship.PI_CNV_Benny_Relationship"],
+    ["Fabien", "/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1NarrativeStructure~1Properties~1Conversations~1PI_CNV_Fabien_Relationship.PI_CNV_Fabien_Relationship"],
+    ["Katsumi", "/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1NarrativeStructure~1Properties~1Conversations~1PI_CNV_Katsumi_Relationship.PI_CNV_Katsumi_Relationship"],
+    ["Lou", "/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1NarrativeStructure~1Properties~1Conversations~1PI_CNV_Lou_Relationship.PI_CNV_Lou_Relationship"],
+    ["Maxx", "/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1NarrativeStructure~1Properties~1Conversations~1PI_CNV_Maxx_Relationship.PI_CNV_Maxx_Relationship"],
+    ["Ryong", "/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1NarrativeStructure~1Properties~1Conversations~1PI_CNV_Ryong_Relationship.PI_CNV_Ryong_Relationship"],
+    ["Tolly", "/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1NarrativeStructure~1Properties~1Conversations~1PI_CNV_Tolly_Relationship.PI_CNV_Tolly_Relationship"],
+]
