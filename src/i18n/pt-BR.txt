@@ -36780,9 +36780,6 @@ none found
 {0} {1} not changed, the save can't hold that: {2}
 = {0} {1} não alterados, o save não comporta isso: {2}
 
-Words in any order work ("witcher 3" or "3 witcher"), and so do short names made from the initials of the name with its numbers, such as bg3, gta5 or ff7.
-= Palavras em qualquer ordem funcionam ("witcher 3" ou "3 witcher"), assim como nomes curtos formados pelas iniciais do nome com seus números, como bg3, gta5 ou ff7.
-
 Show all {0}
 = Mostrar todos os {0}
 
@@ -41634,9 +41631,6 @@ Click a save to open it. Nothing is written until you save, and the file on disk
 
 The badge beside each game says how far editing goes: Screen (a screen of its own), Values (every value by name) or Hex (find a number you know, then change it).
 = O selo ao lado de cada jogo diz até onde vai a edição: Tela (uma tela própria), Valores (cada valor pelo nome) ou Hex (encontre um número que você conhece e mude-o).
-
-Type part of a name, or short names such as bg3 or ff7; the letters holding a match open by themselves.
-= Digite parte de um nome, ou nomes curtos como bg3 ou ff7; as letras com resultados se abrem sozinhas.
 
 Look through all the usual places on this computer again, for games added since.
 = Procurar de novo em todos os lugares de sempre deste computador, por jogos adicionados desde então.
@@ -62606,6 +62600,39 @@ Abilities (slot 3)
 
 Keys (slot 3)
 = Chaves (espaço 3)
+
+A to Z
+= De A a Z
+
+By series
+= Por série
+
+By genre
+= Por gênero
+
+Other games
+= Outros jogos
+
+How the list is grouped while no name is typed
+= Como a lista é agrupada enquanto nenhum nome é digitado
+
+Part of a name is enough, in any order and with small typos. Short names work too, such as bg3, gta 5 or re4 remake. Enter picks the first game.
+= Basta parte do nome, em qualquer ordem e mesmo com pequenos erros. Nomes curtos também funcionam, como bg3, gta 5 ou re4 remake. Enter escolhe o primeiro jogo.
+
+No name matches exactly. Did you mean:
+= Nenhum nome corresponde exatamente. Você quis dizer:
+
+Games found: {0}
+= Jogos encontrados: {0}
+
+Type part of a name, or a short name such as bg3 or ff7. The closest match comes first.
+= Digite parte de um nome ou um nome curto como bg3 ou ff7. O mais parecido aparece primeiro.
+
+This save fits more than one game:
+= Este save serve para mais de um jogo:
+
+These games keep their saves the same way. Pick the one you play.
+= Estes jogos salvam da mesma forma. Escolha o que você joga.
 
 *.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
 = *.sav de Documents\My Games\Amnesia Rebirth\Main\<user>. A quantidade de tudo o que Tasi carrega: cartelas de fósforos, óleo, láudano e o resto. Feche o jogo primeiro.

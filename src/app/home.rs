@@ -70,7 +70,8 @@ impl App {
             return None;
         }
         // The newest save of each game, from the search made at start (when it has finished).
-        let found = self.saves_found.as_ref().and_then(|s| s.lock().ok().map(|v| v.clone())).unwrap_or_default();
+        let store = self.saves_found.clone().unwrap_or_default();
+        let found = store.lock().unwrap_or_else(|e| e.into_inner());
         let mut open = None;
         let mut pick: Option<usize> = None;
         let mut toggle: Option<String> = None;
@@ -126,7 +127,7 @@ impl App {
     /// The "Your games" card. Returns a save to open.
     pub(super) fn your_games(&mut self, ui: &mut egui::Ui) -> Option<PathBuf> {
         let Some(search) = self.saves_found.clone() else { return None };
-        let found = search.lock().map(|v| v.clone()).unwrap_or_default();
+        let found = search.lock().unwrap_or_else(|e| e.into_inner());
         let done = found.iter().all(Option::is_some);
         if !done {
             ui.ctx().request_repaint_after(std::time::Duration::from_millis(300));
@@ -211,7 +212,7 @@ impl App {
         }
         if let Some(pick) = show_game {
             // Reuse what was just found rather than searching again.
-            let mut gp = GamePicker::with(search);
+            let mut gp = GamePicker::with(search.clone());
             gp.picked = pick;
             if pick.is_none() {
                 gp.only_found = Some(true);

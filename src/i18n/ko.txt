@@ -36771,9 +36771,6 @@ none found
 {0} {1} not changed, the save can't hold that: {2}
 = {0} {1}은(는) 세이브에 담을 수 없어 변경하지 않았습니다: {2}
 
-Words in any order work ("witcher 3" or "3 witcher"), and so do short names made from the initials of the name with its numbers, such as bg3, gta5 or ff7.
-= 단어는 순서에 상관없이 입력할 수 있고("witcher 3" 또는 "3 witcher"), 이름의 머리글자와 숫자로 만든 줄임말(bg3, gta5, ff7 등)도 사용할 수 있습니다.
-
 Show all {0}
 = {0} 모두 표시
 
@@ -41632,9 +41629,6 @@ The badge beside each game says how far editing goes: Screen (a screen of its ow
 
 The most this field takes. Click to set it to {0}.
 = 이 필드에 입력할 수 있는 최댓값입니다. 클릭하면 {0}(으)로 설정됩니다.
-
-Type part of a name, or short names such as bg3 or ff7; the letters holding a match open by themselves.
-= 이름의 일부나 bg3, ff7 같은 짧은 이름을 입력하세요. 일치하는 글자는 자동으로 열립니다.
 
 What can it open?
 = 무엇을 열 수 있나요?
@@ -63794,6 +63788,39 @@ Abilities (slot 3)
 
 Keys (slot 3)
 = 열쇠 (슬롯 3)
+
+A to Z
+= 이름순
+
+By series
+= 시리즈별
+
+By genre
+= 장르별
+
+Other games
+= 기타 게임
+
+How the list is grouped while no name is typed
+= 이름을 입력하지 않았을 때 목록을 묶는 방법
+
+Part of a name is enough, in any order and with small typos. Short names work too, such as bg3, gta 5 or re4 remake. Enter picks the first game.
+= 이름의 일부만 입력해도 됩니다. 순서는 상관없고 작은 오타도 괜찮습니다. bg3, gta 5, re4 remake 같은 줄임말도 됩니다. Enter를 누르면 첫 번째 게임을 고릅니다.
+
+No name matches exactly. Did you mean:
+= 정확히 일치하는 이름이 없습니다. 혹시 이 게임인가요:
+
+Games found: {0}
+= 찾은 게임: {0}
+
+Type part of a name, or a short name such as bg3 or ff7. The closest match comes first.
+= 이름의 일부나 bg3, ff7 같은 줄임말을 입력하세요. 가장 가까운 게임이 먼저 나옵니다.
+
+This save fits more than one game:
+= 이 세이브는 두 개 이상의 게임에 맞습니다:
+
+These games keep their saves the same way. Pick the one you play.
+= 이 게임들은 같은 방식으로 저장합니다. 플레이하는 게임을 고르세요.
 
 *.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
 = Documents\My Games\Amnesia Rebirth\Main\<user>의 *.sav. 타시가 가진 모든 물건의 수량(성냥첩, 기름, 아편 팅크 등). 먼저 게임을 종료하세요.

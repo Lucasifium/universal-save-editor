@@ -36771,9 +36771,6 @@ none found
 {0} {1} not changed, the save can't hold that: {2}
 = {0} {1} non modificati, il salvataggio non può contenerli: {2}
 
-Words in any order work ("witcher 3" or "3 witcher"), and so do short names made from the initials of the name with its numbers, such as bg3, gta5 or ff7.
-= Le parole funzionano in qualsiasi ordine ("witcher 3" o "3 witcher"), così come i nomi brevi formati dalle iniziali del nome con i suoi numeri, come bg3, gta5 o ff7.
-
 Show all {0}
 = Mostra tutti i {0}
 
@@ -41632,9 +41629,6 @@ The badge beside each game says how far editing goes: Screen (a screen of its ow
 
 The most this field takes. Click to set it to {0}.
 = Il massimo accettato da questo campo. Fai clic per impostarlo a {0}.
-
-Type part of a name, or short names such as bg3 or ff7; the letters holding a match open by themselves.
-= Digita una parte del nome, o nomi brevi come bg3 o ff7; le lettere che contengono una corrispondenza si aprono da sole.
 
 What can it open?
 = Cosa può aprire?
@@ -62609,6 +62603,39 @@ Abilities (slot 3)
 
 Keys (slot 3)
 = Chiavi (slot 3)
+
+A to Z
+= Dalla A alla Z
+
+By series
+= Per serie
+
+By genre
+= Per genere
+
+Other games
+= Altri giochi
+
+How the list is grouped while no name is typed
+= Come è raggruppato l'elenco finché non scrivi un nome
+
+Part of a name is enough, in any order and with small typos. Short names work too, such as bg3, gta 5 or re4 remake. Enter picks the first game.
+= Basta una parte del nome, in qualsiasi ordine e anche con piccoli errori. Vanno bene anche i nomi brevi, come bg3, gta 5 o re4 remake. Invio sceglie il primo gioco.
+
+No name matches exactly. Did you mean:
+= Nessun nome corrisponde del tutto. Forse cercavi:
+
+Games found: {0}
+= Giochi trovati: {0}
+
+Type part of a name, or a short name such as bg3 or ff7. The closest match comes first.
+= Scrivi parte di un nome o un nome breve come bg3 o ff7. Il più simile compare per primo.
+
+This save fits more than one game:
+= Questo salvataggio va bene per più di un gioco:
+
+These games keep their saves the same way. Pick the one you play.
+= Questi giochi salvano allo stesso modo. Scegli quello a cui giochi.
 
 *.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
 = *.sav da Documents\My Games\Amnesia Rebirth\Main\<user>. La quantità di tutto ciò che Tasi porta con sé: bustine di fiammiferi, olio, laudano e il resto. Chiudi prima il gioco.
