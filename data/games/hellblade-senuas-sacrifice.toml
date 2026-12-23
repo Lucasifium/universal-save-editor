@@ -1,0 +1,41 @@
+name = "Hellblade: Senua's Sacrifice"
+tab = "Senua"
+accent = [120, 130, 150]
+kind = "Unreal Engine save (HB_SaveGameData_C)"
+markers = ["/HasGramSword", "/DarkRotLevel", "/LoreStoneGroups"]
+subtitle = '''HellbladeSave_0.sav from %LOCALAPPDATA%\HellbladeGame\Saved\SaveGames. Sword, torch and focus, the trials you have finished and the stones found. Close the game first.'''
+
+[[sections]]
+title = "Senua"
+rows = [
+    ["Sword of Gramr", "/HasGramSword"],
+    ["Torch", "/HasTorch"],
+    ["Focus in combat", "/CanUseCombatFocus"],
+    ["Combat runes", "/CombatRunesOn"],
+]
+
+[[sections]]
+title = "Finished"
+rows = [
+    ["Bridge to Helheim", "/BridgeComplete"],
+    ["Labyrinth", "/TreeTrials/LabyrinthComplete_27_5D41AF3F472544E5D319E383DCEFC77B"],
+    ["Cave", "/TreeTrials/CaveComplete_28_0FB4346747511257958266992E0EECEB"],
+    ["Tower", "/TreeTrials/TowerComplete_29_A312368D4893BE6AE2895BB4BEE9E705"],
+    ["Swamp", "/TreeTrials/SwampComplete_33_982400184203B834122E6AAB2EF62A46"],
+]
+
+[[sections]]
+title = "Lorestones found"
+rows = [
+    ["Arrival", "/LoreStoneGroups/Arrival_2_E372E53D47C9DDFB4D01D5AEC55B035C"],
+    ["Gate", "/LoreStoneGroups/Gate_4_A26B95544B8F67A975BFAFB0F442951F"],
+    ["Valravn", "/LoreStoneGroups/Valravn_6_18881CD8480474158D6C7798D4B3B080"],
+    ["Surtr", "/LoreStoneGroups/Surtr_8_51FE8A75473C7B1D2D92338774A533B8"],
+    ["Bridge", "/LoreStoneGroups/Bridge_10_E5600B9A4D8E9774280F74929FD11F5C"],
+    ["Beach", "/LoreStoneGroups/Beach_12_8657CAC4424173A8282A8798BC828C6C"],
+    ["Labyrinth", "/LoreStoneGroups/Labyrinth_14_26160AA948EEFDAD8D3707B5A384FA46"],
+    ["Swamp", "/LoreStoneGroups/Swamp_16_2ED705614876978D844E28ADA678EE39"],
+    ["Tower", "/LoreStoneGroups/Tower_18_EEAEF67C4F2619E2D8BDA48E60DBFF04"],
+    ["Beast cave", "/LoreStoneGroups/BeastCave_20_7572CCB94A7CB651A156C6964176E92A"],
+    ["Volcano", "/LoreStoneGroups/Volcano_22_E499F96B4EF4AABC17CEDBBB851A28DE"],
+]

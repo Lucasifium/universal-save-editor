@@ -1,0 +1,36 @@
+name = "Escape the Backrooms"
+tab = "Levels"
+accent = [200, 180, 80]
+kind = "Unreal Engine save (BP_New_SaveGame_C)"
+markers = ["/HasUnlockedVendingMachine", "/IsMEGUnlocked", "/PlayerData"]
+subtitle = '''SINGLEPLAYER_*.sav from %LOCALAPPDATA%\EscapeTheBackrooms\Saved\SaveGames. Sanity, keys found, unlocks and the levels you have completed. Close the game first.'''
+tiles = [
+    ["Keys found", "/KeysFound"],
+    ["Hotel keys found", "/HotelKeysFound"],
+    ["Ladders found", "/LaddersFound"],
+]
+
+[[sections]]
+title = "Unlocks"
+rows = [
+    ["First key", "/FoundFirstKey"],
+    ["Vending machine", "/HasUnlockedVendingMachine"],
+    ["Hotel lobby", "/HasUnlockedHotelLobby"],
+    ["Garage power", "/HasPoweredGarage"],
+    ["All generators running", "/HasPoweredAllGenerators"],
+    ["Safe", "/UnlockedSafe"],
+]
+
+[[tables]]
+title = "Players"
+path = "/PlayerData"
+cols = [["Sanity", "/Sanity_6_A5AFAB454F51CC63745A669BD7E629F6"]]
+names = [
+    ["#", "Player {0}"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/LevelsCompleted"
+name = ["/DisplayName_24_E62A59304187EE5783D725B3DCDE520C"]
+cols = [["Completed", "/HasCompleted_4_EA1ED1B4409DB7F46F5846B1CB695EF3"], ["Open in the hub", "/HasUnlockedHub_21_7FD307464C90A6868642B3AEBCDA508D"]]

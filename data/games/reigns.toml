@@ -1,0 +1,18 @@
+name = "Reigns"
+tab = "Reign"
+accent = [190, 50, 50]
+kind = ".NET BinaryFormatter (Game)"
+markers = ["/cards", "/hiddencards", "/variables/0/var/value__"]
+subtitle = '''game_save.dat from %USERPROFILE%\AppData\LocalLow\devolver\Reigns. The four powers of your kingdom and the year. Close the game first.'''
+tiles = [
+    ["Year", "/variables/=?var~1value__=7/val"],
+]
+
+[[sections]]
+title = "Powers (0 or 100 ends the reign)"
+rows = [
+    ["Church", "/variables/=?var~1value__=1/val"],
+    ["The people", "/variables/=?var~1value__=4/val"],
+    ["Army", "/variables/=?var~1value__=2/val"],
+    ["Treasury", "/variables/=?var~1value__=3/val"],
+]

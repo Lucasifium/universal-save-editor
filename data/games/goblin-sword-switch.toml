@@ -1,0 +1,30 @@
+name = "Goblin Sword (Switch)"
+tab = "Hero"
+accent = [120, 180, 70]
+kind = "INI / config"
+markers = ["/gs_section/gem_bank"]
+subtitle = '''gs_data from the game's save data. Gems, crowns and the treasures found. Close the game first.'''
+tiles = [
+    ["Gems", "/gs_section/gem_bank"],
+    ["Potions drunk", "/gs_section/potions_drunk"],
+]
+
+[[sections]]
+title = "Crowns"
+rows = [
+    ["Chapter 1", "/gs_section/crowns_chap1"],
+    ["Chapter 2", "/gs_section/crowns_chap2"],
+    ["Chapter 3", "/gs_section/crowns_chap3"],
+    ["Chapter 4", "/gs_section/crowns_chap4"],
+    ["Chapter 5", "/gs_section/crowns_chap5"],
+]
+
+[[sections]]
+title = "Treasures found"
+rows = [
+    ["Chapter 1", "/gs_section/treasurenum_chap1"],
+    ["Chapter 2", "/gs_section/treasurenum_chap2"],
+    ["Chapter 3", "/gs_section/treasurenum_chap3"],
+    ["Chapter 4", "/gs_section/treasurenum_chap4"],
+    ["Chapter 5", "/gs_section/treasurenum_chap5"],
+]

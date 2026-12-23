@@ -1,0 +1,28 @@
+name = "Car Dealership Simulator 2"
+tab = "Dealership"
+accent = [70, 160, 120]
+markers = ["/worldState/runtimeSaveables", "/worldState/worldSaveables", "/playerData/localData"]
+subtitle = '''Data.bin from %USERPROFILE%\AppData\LocalLow\Quadfix_Games\Car Dealership Simulator 2\SavedGame\Save000. Money, popularity, staff and the condition and price of each car. Close the game first.'''
+tiles = [
+    ["Money", "/**/PlayerMoney"],
+    ["Popularity", "/**/DealerPopularity"],
+    ["Health", "/playerData/localData/health"],
+    ["Day", "/**/currentDay"],
+]
+
+[[sections]]
+title = "Staff"
+rows = [
+    ["Security guard", "/**/securityHired"],
+    ["Secretary", "/**/secretaryHired"],
+    ["Cleaner", "/**/cleanerHired"],
+]
+
+[[tables]]
+title = "Cars"
+path = "/worldState/runtimeSaveables"
+name = ["/CarSaveData.74e46a23aad84b018e8a25b4949e1f99/Listing"]
+cols = [["Bought", "/CarSaveData.74e46a23aad84b018e8a25b4949e1f99/Buyed"], ["Price", "/CarSaveData.74e46a23aad84b018e8a25b4949e1f99/Price"], ["Kilometres", "/CarSaveData.74e46a23aad84b018e8a25b4949e1f99/Km"], ["Fuel", "/CarSaveData.74e46a23aad84b018e8a25b4949e1f99/fuel"], ["Oil", "/CarSaveData.74e46a23aad84b018e8a25b4949e1f99/Oil"], ["Water", "/CarSaveData.74e46a23aad84b018e8a25b4949e1f99/Water"], ["Engine condition", "/CarSaveData.74e46a23aad84b018e8a25b4949e1f99/EngineCon"]]
+names = [
+    ["#", "Car {0}"],
+]

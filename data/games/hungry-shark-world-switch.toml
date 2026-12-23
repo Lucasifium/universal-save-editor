@@ -1,0 +1,43 @@
+name = "Hungry Shark World (Switch)"
+tab = "Sharks"
+accent = [60, 140, 200]
+markers = ["/SharkProgress", "/PlayerProgress/HighestUnlockedTier", "/Bank"]
+subtitle = '''HSWSaveData from the game's save data. Coins earned, open maps and the level of every shark. Close the game first.'''
+tiles = [
+    ["Coins earned", "/Bank/EarnedCoins"],
+    ["Highest shark tier", "/PlayerProgress/HighestUnlockedTier"],
+]
+
+[[sections]]
+title = "Open maps"
+rows = [
+    ["Pacific Islands", "/PlayerProgress/LevelsUnlocked/Hawaii"],
+    ["Arctic Ocean", "/PlayerProgress/LevelsUnlocked/Arctic"],
+    ["Arabian Sea", "/PlayerProgress/LevelsUnlocked/MiddleEast"],
+    ["South China Sea", "/PlayerProgress/LevelsUnlocked/Asia"],
+]
+
+[[tables]]
+title = "Sharks"
+path = "/SharkProgress"
+cols = [["Level", "/CurrentLevel"], ["Growth", "/GrowthValue"]]
+names = [
+    ["BlackTip", "Blacktip Reef Shark"],
+    ["WhiteTip", "Whitetip Shark"],
+    ["BlueShark", "Blue Shark"],
+    ["SandShark", "Sand Shark"],
+    ["CarpetShark", "Carpet Shark"],
+    ["BullShark", "Bull Shark"],
+    ["GoblinShark", "Goblin Shark"],
+    ["MegaMouth", "Megamouth Shark"],
+    ["GreatHammerhead", "Great Hammerhead"],
+    ["Tiger", "Tiger Shark"],
+    ["BaskingShark", "Basking Shark"],
+    ["WhaleShark", "Whale Shark"],
+    ["GreatWhite", "Great White"],
+    ["KillerWhaleShark", "Killer Whale"],
+    ["BigDaddy", "Big Daddy"],
+    ["AtomicShark", "Atomic Shark"],
+    ["ZombieShark", "Zombie Shark"],
+    ["MrSnappy", "Mr. Snappy"],
+]

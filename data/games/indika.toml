@@ -1,0 +1,42 @@
+name = "INDIKA"
+tab = "Points"
+accent = [200, 60, 60]
+kind = "Unreal Engine save (Save_Walkthrought_C)"
+markers = ["/CurrentProgress_v2", "/Upgrade_Register"]
+subtitle = '''Save_Walkthrought_C.sav from %LOCALAPPDATA%\Indika\Saved\SaveGames. Points and level at each chapter you can load. Close the game first.'''
+
+[[tables]]
+title = "Chapters"
+path = "/CurrentProgress_v2"
+cols = [["Points", "/Points_6_621731C74D2A15E66B46F3AF0999FB6D"], ["Level", "/Level_5_DA0371EA4F73C96345C59F99BBB23B36/Level_2_10AC063E442BCAA9AD6DBDA3C190DE53"]]
+names = [
+    ["Base_RiverCross", "River crossing"],
+    ["Base_Village", "Village"],
+    ["BASE_BikeRoad_1", "Bike road 1"],
+    ["Pixel_Bike_v2", "Pixel bike ride"],
+    ["BASE_BikeRoad_2", "Bike road 2"],
+    ["Base_Mill_Enter", "Mill entrance"],
+    ["Base_Ambar", "Barn"],
+    ["Base_Mill_Center", "Mill yard"],
+    ["Base_MillInt", "Inside the mill"],
+    ["Base_MillInt_Dog_Caruselle", "Mill: dog carousel"],
+    ["Base_Mill_Station", "Mill: station"],
+    ["Cutscene_22_Train", "Train"],
+    ["L_UD_PixelTown_02", "Pixel town"],
+    ["Base_Fish_Factory_BeforeVat", "Fish factory: before the vat"],
+    ["Base_FiFaInt", "Inside the fish factory"],
+    ["Base_FiFaInt:?SavePoint=3.0", "Inside the fish factory 2"],
+    ["Cutscene_35_FishFactory_v2", "Fish factory: exit"],
+    ["L_UnrealDima_LakePuzzle_V3", "Lake puzzle"],
+    ["Base_TownWall", "Town wall"],
+    ["Base_TownWall:?SavePoint=1.75", "Town wall 2"],
+    ["Base_TownWall_Part2", "Town wall 3"],
+    ["BASE_CityBell", "Bell tower"],
+    ["Base_Church_art", "Church"],
+    ["L_ShopMiniGame_v2", "Shop minigame"],
+    ["BASE_CityBell_Makar", "Bell tower: Makar"],
+    ["BASE_CityBell_Makar:?SavePoint=2.0", "Bell tower: Makar 2"],
+    ["CusScene_43_prison", "Prison"],
+    ["BASE_CityBell_Bottom", "Under the bell tower"],
+    ["Lavka", "Pawnshop"],
+]

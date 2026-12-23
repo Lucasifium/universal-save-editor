@@ -1,0 +1,13 @@
+name = "Good Job! (Switch)"
+tab = "Office"
+accent = [90, 160, 220]
+markers = ["/keyToData/Paladin.Worker.Progression.CheatSaveData"]
+subtitle = '''SaveFile from the game's save data. Switches that open every floor, level and costume. Close the game first.'''
+
+[[sections]]
+title = "Unlock everything"
+rows = [
+    ["Every floor", "/keyToData/Paladin.Worker.Progression.CheatSaveData/allFloorsUnlockedByCheat"],
+    ["Every level", "/keyToData/Paladin.Worker.Progression.CheatSaveData/allLevelsUnlockedByCheat"],
+    ["Every costume", "/keyToData/Paladin.Worker.Progression.CheatSaveData/allCostumesUnlockedByCheat"],
+]

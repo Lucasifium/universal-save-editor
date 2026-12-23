@@ -1,0 +1,99 @@
+name = "Razed (Switch)"
+tab = "Runner"
+accent = [230, 80, 60]
+kind = "BSON"
+markers = ["/foundJumpUnlock", "/worldStates"]
+subtitle = '''PlayerGameState_ from the game's save data. Abilities, totals and finished levels. Close the game first.'''
+
+[[sections]]
+title = "Abilities"
+rows = [
+    ["Jump", "/foundJumpUnlock"],
+    ["Stomp", "/foundShoutUnlock"],
+    ["Drift", "/foundDriftUnlock"],
+    ["Boost", "/foundBoostUnlock"],
+    ["Strafe", "/foundStrafeUnlock"],
+    ["Wall run", "/foundWallRunUnlock"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Deaths", "/totalDeaths"],
+    ["Jumps", "/numberOfJumps"],
+    ["Longest air time (s)", "/longestAirtime"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/worldStates/*/levelStates/*/"
+name = ["/levelId"]
+cols = [["Finished", "/isComplete"], ["Skipped", "/isSkipped"], ["Best time (s)", "/bestTime"]]
+names = [
+    ["Mine_1", "Mine 1"],
+    ["Mine_2", "Mine 2"],
+    ["Mine_3", "Mine 3"],
+    ["Mine_4", "Mine 4"],
+    ["Mine_5", "Mine 5"],
+    ["Mine_6", "Mine 6"],
+    ["Mine_7", "Mine 7"],
+    ["Mine_8", "Mine 8"],
+    ["Mine_9", "Mine 9"],
+    ["Mine_10", "Mine 10"],
+    ["Mine_Bonus", "Mine Bonus"],
+    ["Skyline_1", "Skyline 1"],
+    ["Skyline_2", "Skyline 2"],
+    ["Skyline_3", "Skyline 3"],
+    ["Skyline_4", "Skyline 4"],
+    ["Skyline_5", "Skyline 5"],
+    ["Skyline_6", "Skyline 6"],
+    ["Skyline_7", "Skyline 7"],
+    ["Skyline_8", "Skyline 8"],
+    ["Skyline_9", "Skyline 9"],
+    ["Skyline_10", "Skyline 10"],
+    ["Skyline_Bonus", "Skyline Bonus"],
+    ["Ruins_1", "Ruins 1"],
+    ["Ruins_2", "Ruins 2"],
+    ["Ruins_3", "Ruins 3"],
+    ["Ruins_4", "Ruins 4"],
+    ["Ruins_5", "Ruins 5"],
+    ["Ruins_6", "Ruins 6"],
+    ["Ruins_7", "Ruins 7"],
+    ["Ruins_8", "Ruins 8"],
+    ["Ruins_9", "Ruins 9"],
+    ["Ruins_10", "Ruins 10"],
+    ["Ruins_Bonus", "Ruins Bonus"],
+    ["Chemical_1", "Chemical 1"],
+    ["Chemical_2", "Chemical 2"],
+    ["Chemical_3", "Chemical 3"],
+    ["Chemical_4", "Chemical 4"],
+    ["Chemical_5", "Chemical 5"],
+    ["Chemical_6", "Chemical 6"],
+    ["Chemical_7", "Chemical 7"],
+    ["Chemical_8", "Chemical 8"],
+    ["Chemical_9", "Chemical 9"],
+    ["Chemical_10", "Chemical 10"],
+    ["Chemical_Bonus", "Chemical Bonus"],
+    ["City_1", "City 1"],
+    ["City_2", "City 2"],
+    ["City_3", "City 3"],
+    ["City_4", "City 4"],
+    ["City_5", "City 5"],
+    ["City_6", "City 6"],
+    ["City_7", "City 7"],
+    ["City_8", "City 8"],
+    ["City_9", "City 9"],
+    ["City_10", "City 10"],
+    ["City_Bonus", "City Bonus"],
+    ["Forest_1", "Forest 1"],
+    ["Forest_2", "Forest 2"],
+    ["Forest_3", "Forest 3"],
+    ["Forest_4", "Forest 4"],
+    ["Forest_5", "Forest 5"],
+    ["Forest_6", "Forest 6"],
+    ["Forest_7", "Forest 7"],
+    ["Forest_8", "Forest 8"],
+    ["Forest_9", "Forest 9"],
+    ["Forest_10", "Forest 10"],
+    ["Forest_Bonus", "Forest Bonus"],
+]

@@ -1,0 +1,44 @@
+name = "Cadence of Hyrule (Switch)"
+tab = "Hero"
+accent = [70, 160, 90]
+kind = "XML"
+markers = ["/COH/player0/@numHearts", "/COH/player0/inventory"]
+subtitle = '''savedata.xml from the game's save data. Rupees, diamonds, hearts, magic seeds, bombs and the items you carry. Close the game first.'''
+tiles = [
+    ["Rupees", "/COH/player0/@numCoins"],
+    ["Diamonds", "/COH/player0/@numDiamonds"],
+    ["Hearts", "/COH/player0/@numHearts"],
+    ["Heart pieces", "/COH/player0/@numHeartPieces"],
+]
+
+[[sections]]
+title = "Supplies"
+rows = [
+    ["Magic seeds", "/COH/player0/@numSeeds"],
+    ["Bombs", "/COH/player0/@numBombs"],
+    ["Bombchus", "/COH/player0/@numBombchus"],
+    ["Gears", "/COH/player0/@numGears"],
+]
+
+[[sections]]
+title = "Items"
+rows = [
+    ["Bow", "/COH/player0/inventory/@bow"],
+    ["Hookshot", "/COH/player0/inventory/@hookshot"],
+    ["Boomerang", "/COH/player0/inventory/@boomerang"],
+    ["Deku Leaf", "/COH/player0/inventory/@deku_leaf"],
+    ["Roc's Feather", "/COH/player0/inventory/@feather"],
+    ["Pegasus Boots", "/COH/player0/inventory/@pegasus_boots"],
+    ["Power Glove", "/COH/player0/inventory/@power_glove"],
+    ["Flippers", "/COH/player0/inventory/@flippers"],
+    ["Tingle Rod", "/COH/player0/inventory/@tingle_rod"],
+    ["Telescope", "/COH/player0/inventory/@telescope"],
+    ["Goron Locket", "/COH/player0/inventory/@goron_locket"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Deaths", "/COH/player0/@totalDeaths"],
+    ["Steps", "/COH/player0/@totalSteps"],
+]

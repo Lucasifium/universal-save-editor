@@ -1,0 +1,9 @@
+name = "Urban Trial Playground (Switch)"
+tab = "Garage"
+accent = [240, 130, 60]
+kind = "Unreal Engine save (PersistentPlayerDataSave)"
+markers = ["/PlayerProgress/PlayerCurrency"]
+subtitle = '''PlayerProgress from the game's save data. The money for bikes, parts and outfits. Close the game first.'''
+tiles = [
+    ["Money", "/PlayerProgress/PlayerCurrency"],
+]

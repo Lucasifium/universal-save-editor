@@ -1,0 +1,39 @@
+name = "Advance Wars 1+2: Re-Boot Camp (Switch)"
+tab = "Shop"
+accent = [210, 60, 50]
+kind = ".NET BinaryFormatter (State)"
+markers = ["/Global/ItemsPurchased", "/AW1_State"]
+subtitle = '''gameState from the game's save data. The officers and extras bought in Hachi's shop. Close the game first.'''
+
+[[sections]]
+title = "Commanding officers"
+rows = [
+    ["Andy", "/Global/ItemsPurchased/Andy"],
+    ["Max (Orange Star)", "/Global/ItemsPurchased/Max"],
+    ["Sami", "/Global/ItemsPurchased/Sami"],
+    ["Nell", "/Global/ItemsPurchased/Nell"],
+    ["Hachi", "/Global/ItemsPurchased/Hachi"],
+    ["Olaf", "/Global/ItemsPurchased/Olaf"],
+    ["Grit (Blue Moon)", "/Global/ItemsPurchased/Grit"],
+    ["Colin", "/Global/ItemsPurchased/Colin"],
+    ["Eagle", "/Global/ItemsPurchased/Eagle"],
+    ["Drake", "/Global/ItemsPurchased/Drake"],
+    ["Jess", "/Global/ItemsPurchased/Jess"],
+    ["Kanbei", "/Global/ItemsPurchased/Kanbei"],
+    ["Sonja", "/Global/ItemsPurchased/Sonja"],
+    ["Sensei", "/Global/ItemsPurchased/Sensei"],
+    ["Sturm", "/Global/ItemsPurchased/Sturm"],
+    ["Flak", "/Global/ItemsPurchased/Flak"],
+    ["Lash", "/Global/ItemsPurchased/Lash"],
+    ["Adder", "/Global/ItemsPurchased/Adder"],
+    ["Hawke", "/Global/ItemsPurchased/Hawke"],
+    ["Clone Andy", "/Global/ItemsPurchased/CloneAndy"],
+]
+
+[[sections]]
+title = "Shop extras"
+rows = [
+    ["Dossier", "/Global/ItemsPurchased/Dossier"],
+    ["Extra officer colors", "/Global/ItemsPurchased/Extra CO Colors"],
+    ["Advanced Campaign, Advance Wars 1", "/Global/ItemsPurchased/AdvancedCampaignAW1"],
+]

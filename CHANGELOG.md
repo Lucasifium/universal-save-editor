@@ -4,6 +4,8 @@
 
 - New screens for ELEX, ELEX II, Risen 3, Vampire: The Masquerade - Bloodlines 2, Banishers: Ghosts of New Eden, Asterigos: Curse of the Stars, Wartales and Dispatch.
 - New screens for Coral Island, Alaskan Road Truckers, My Winter Car, Gold Mining Simulator, Hydroneer, Cash Cleaner Simulator, ContractVille, Mindustry, Tempest Rising, Commandos: Origins and Remember Me.
+- New screens for 24 PC games, among them Untitled Goose Game, Hellblade: Senua's Sacrifice, Ratchet & Clank: Rift Apart, Escape the Backrooms, BONEWORKS, Reigns, Goat Simulator: Remastered and VVVVVV.
+- New screens for 32 Switch games, among them Cadence of Hyrule, No More Heroes 3, Tony Hawk's Pro Skater 1 + 2, Cat Quest and Advance Wars 1+2: Re-Boot Camp.
 - Batman: Arkham Knight: tick off Riddler Trophies, riddles, breakable objects and bomb rioters.
 - Crimson Desert: change your resources, inventory, storage and gear refinement, with a Max crafting materials button.
 - Devil May Cry 3 on PC: red orbs, health, items and styles, for the HD Collection and the 2006 release.

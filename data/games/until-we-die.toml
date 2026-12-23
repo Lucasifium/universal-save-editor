@@ -1,0 +1,28 @@
+name = "Until We Die"
+tab = "Metro"
+accent = [170, 60, 50]
+markers = ["/Globals_Meta/value/wagon_level", "/Globals_Notes/value/dataset"]
+subtitle = '''GameGlobals.Sav from %USERPROFILE%\AppData\LocalLow\Pixeye Games\Until We Die. Wagon level, victories and the notes found. Close the game first.'''
+tiles = [
+    ["Wagon level", "/Globals_Meta/value/wagon_level"],
+    ["Attempts", "/Globals_Meta/value/attempts"],
+    ["Notes", "/Globals_Notes/value/countNotes"],
+    ["Newspapers", "/Globals_Notes/value/countNewspaper"],
+]
+
+[[sections]]
+title = "Victories"
+rows = [
+    ["Normal", "/Globals_Meta/value/stats_victory_normal_total"],
+    ["Hard", "/Globals_Meta/value/stats_victory_hard_total"],
+    ["Nightmare", "/Globals_Meta/value/stats_victory_nightmare_total"],
+]
+
+[[tables]]
+title = "Notes"
+path = "/Globals_Notes/value/dataset"
+name = ["/id"]
+cols = [["Found", "/isOpened"], ["New", "/isNew"]]
+names = [
+    ["#", "Note {0}"],
+]

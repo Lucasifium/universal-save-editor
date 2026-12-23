@@ -1,0 +1,58 @@
+name = "Invincible VS"
+tab = "Fighters"
+accent = [240, 200, 40]
+kind = "Unreal Engine save (TFSaveGame)"
+markers = ["/GameplayStats/NamedStats/StatMap/PlayerXP", "/GameplayStats/NamedStats/StatMap/PlayerLevel"]
+subtitle = '''<id>_Slot0.sav from %LOCALAPPDATA%\TagFighter\Saved\SaveGames. Account level and the level and experience of each fighter. Close the game first.'''
+tiles = [
+    ["Account level", "/GameplayStats/NamedStats/StatMap/PlayerLevel"],
+    ["Account experience", "/GameplayStats/NamedStats/StatMap/PlayerXP"],
+    ["Matches", "/GameplayStats/NamedStats/StatMap/Matches"],
+    ["Wins", "/GameplayStats/NamedStats/StatMap/Wins"],
+]
+
+[[sections]]
+title = "Fighter levels"
+rows = [
+    ["Dupli-Kate", "/GameplayStats/NamedStats/StatMap/CharacterLevel.DupliKate"],
+    ["Atom Eve", "/GameplayStats/NamedStats/StatMap/CharacterLevel.AtomEve"],
+    ["Anissa", "/GameplayStats/NamedStats/StatMap/CharacterLevel.Anissa"],
+    ["Allen the Alien", "/GameplayStats/NamedStats/StatMap/CharacterLevel.Allen"],
+    ["Mark Grayson", "/GameplayStats/NamedStats/StatMap/CharacterLevel.Mark"],
+    ["Rex Splode", "/GameplayStats/NamedStats/StatMap/CharacterLevel.RexSplode"],
+    ["Monster Girl", "/GameplayStats/NamedStats/StatMap/CharacterLevel.MonsterGirl"],
+    ["Bulletproof", "/GameplayStats/NamedStats/StatMap/CharacterLevel.Bulletproof"],
+    ["Robot", "/GameplayStats/NamedStats/StatMap/CharacterLevel.Robot"],
+    ["Ella Mental", "/GameplayStats/NamedStats/StatMap/CharacterLevel.EllaMental"],
+    ["Omni-Man", "/GameplayStats/NamedStats/StatMap/CharacterLevel.OmniMan"],
+    ["Battle Beast", "/GameplayStats/NamedStats/StatMap/CharacterLevel.BattleBeast"],
+    ["Titan", "/GameplayStats/NamedStats/StatMap/CharacterLevel.Titan"],
+    ["Lucan", "/GameplayStats/NamedStats/StatMap/CharacterLevel.Lucan"],
+    ["Conquest", "/GameplayStats/NamedStats/StatMap/CharacterLevel.Conquest"],
+    ["Thula", "/GameplayStats/NamedStats/StatMap/CharacterLevel.Thula"],
+    ["Cecil", "/GameplayStats/NamedStats/StatMap/CharacterLevel.Cecil"],
+    ["Powerplex", "/GameplayStats/NamedStats/StatMap/CharacterLevel.Powerplex"],
+]
+
+[[sections]]
+title = "Fighter experience"
+rows = [
+    ["Dupli-Kate", "/GameplayStats/NamedStats/StatMap/CharacterXP.DupliKate"],
+    ["Atom Eve", "/GameplayStats/NamedStats/StatMap/CharacterXP.AtomEve"],
+    ["Anissa", "/GameplayStats/NamedStats/StatMap/CharacterXP.Anissa"],
+    ["Allen the Alien", "/GameplayStats/NamedStats/StatMap/CharacterXP.Allen"],
+    ["Mark Grayson", "/GameplayStats/NamedStats/StatMap/CharacterXP.Mark"],
+    ["Rex Splode", "/GameplayStats/NamedStats/StatMap/CharacterXP.RexSplode"],
+    ["Monster Girl", "/GameplayStats/NamedStats/StatMap/CharacterXP.MonsterGirl"],
+    ["Bulletproof", "/GameplayStats/NamedStats/StatMap/CharacterXP.Bulletproof"],
+    ["Robot", "/GameplayStats/NamedStats/StatMap/CharacterXP.Robot"],
+    ["Ella Mental", "/GameplayStats/NamedStats/StatMap/CharacterXP.EllaMental"],
+    ["Omni-Man", "/GameplayStats/NamedStats/StatMap/CharacterXP.OmniMan"],
+    ["Battle Beast", "/GameplayStats/NamedStats/StatMap/CharacterXP.BattleBeast"],
+    ["Titan", "/GameplayStats/NamedStats/StatMap/CharacterXP.Titan"],
+    ["Lucan", "/GameplayStats/NamedStats/StatMap/CharacterXP.Lucan"],
+    ["Conquest", "/GameplayStats/NamedStats/StatMap/CharacterXP.Conquest"],
+    ["Thula", "/GameplayStats/NamedStats/StatMap/CharacterXP.Thula"],
+    ["Cecil", "/GameplayStats/NamedStats/StatMap/CharacterXP.Cecil"],
+    ["Powerplex", "/GameplayStats/NamedStats/StatMap/CharacterXP.Powerplex"],
+]
