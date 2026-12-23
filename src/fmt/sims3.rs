@@ -27,7 +27,8 @@ use super::bytes::u32_at;
 use super::dbpf::qfs;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
-use crate::tree::TreeDoc;
+use crate::tree::{insert_unique, TreeDoc};
+use serde_json::{Map, Value};
 use std::collections::HashMap;
 
 pub const KIND: &str = "The Sims 3 save";
@@ -609,7 +610,9 @@ pub fn parse(f: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     // Households with Sims in them, the most-played first (by their Sims' lifetime happiness).
+    // Their names are settled in the save's order, so an edit that changes this one keeps them.
     let mut shown: Vec<(f64, String, usize, Vec<usize>)> = vec![];
+    let mut used = Map::new();
     for (i, name, money) in &houses {
         if name.contains("ServiceNpc") {
             continue;
@@ -619,18 +622,14 @@ pub fn parse(f: &[u8]) -> Result<TreeDoc, String> {
             continue;
         }
         let score: f64 = members.iter().map(|s| f64::from(sims[s].total)).sum();
-        shown.push((score, shown_name(name), *money, members));
+        let name = shown_name(name);
+        let name = if name.is_empty() { format!("Household {}", shown.len() + 1) } else { name };
+        shown.push((score, insert_unique(&mut used, &name, Value::Null), *money, members));
     }
     shown.sort_by(|a, b| b.0.partial_cmp(&a.0).unwrap_or(std::cmp::Ordering::Equal));
     let mut b = Builder::new(f);
-    let mut used = std::collections::HashSet::new();
-    for (k, (_, name, money, members)) in shown.iter().enumerate() {
-        let mut label = if name.is_empty() { format!("Household {}", k + 1) } else { name.clone() };
-        if !used.insert(label.clone()) {
-            label = format!("{label} ({})", k + 1);
-            used.insert(label.clone());
-        }
-        b.ranged(&["Households", &label, "Funds"], money + 4, Kind::I32, 0, 99_999_999);
+    for (_, label, money, members) in &shown {
+        b.ranged(&["Households", label, "Funds"], money + 4, Kind::I32, 0, 99_999_999);
         let mut names = std::collections::HashSet::new();
         for (j, s) in members.iter().enumerate() {
             let s = &sims[s];
@@ -639,7 +638,7 @@ pub fn parse(f: &[u8]) -> Result<TreeDoc, String> {
                 who = format!("{who} ({})", j + 1);
                 names.insert(who.clone());
             }
-            let base = ["Households", &label, "Sims", &who];
+            let base = ["Households", label, "Sims", &who];
             let path = |rest: &[&str]| -> Vec<String> { base.iter().chain(rest.iter()).map(|x| x.to_string()).collect() };
             let go = |b: &mut Builder, rest: &[&str], at: usize, kind: Kind, lo: i64, hi: i64| {
                 let p = path(rest);
@@ -706,8 +705,9 @@ pub(crate) mod tests {
         }
     }
 
-    /// A tiny OBJS resource: one household, one Sim with a skill, their names.
-    fn objs() -> Vec<u8> {
+    /// A tiny OBJS resource: one household, one Sim with a skill, their names. With `twin`, a
+    /// second household and Sim of the same names, with less lifetime happiness.
+    fn objs(twin: bool) -> Vec<u8> {
         let mut ct = vec![];
         class(&mut ct, "System.String", &[]);
         class(&mut ct, "Sims3.Gameplay.CAS.Household", &[("mHouseholdId", 15), ("mFamilyFunds", 9), ("mName", 1), ("mExportTime", 5)]);
@@ -772,6 +772,13 @@ pub(crate) mod tests {
         hu.extend([0x81, 0x04, 0x09]);
         hu.extend(0x010F_38D7u32.to_le_bytes());
         objs.push(obj(7, &hu));
+        if twin {
+            h[8..12].copy_from_slice(&500i32.to_le_bytes());
+            objs.push(obj(1, &h));
+            sd[..4].copy_from_slice(&100f32.to_le_bytes());
+            sd[19..23].copy_from_slice(&10u32.to_le_bytes());
+            objs.push(obj(3, &sd));
+        }
         let mut d = vec![0, 5, 0, 0];
         d.extend(b"OBJS");
         d.extend(0u32.to_le_bytes());
@@ -797,7 +804,10 @@ pub(crate) mod tests {
     }
 
     pub(crate) fn package() -> Vec<u8> {
-        let body = objs();
+        packed(objs(false))
+    }
+
+    fn packed(body: Vec<u8>) -> Vec<u8> {
         let other = b"other resource".to_vec();
         let mut d = b"DBPF".to_vec();
         d.extend([2, 0, 0, 0, 0, 0, 0, 0]);
@@ -854,6 +864,21 @@ pub(crate) mod tests {
         let fl = flatten(&out).unwrap();
         let hundred = 100f32.to_le_bytes();
         assert!(fl.windows(8).any(|w| w[..4] == hundred && w[4..] == hundred));
+    }
+
+    /// Households are listed by their Sims' happiness, and two with one name keep apart when an
+    /// edit changes which comes first.
+    #[test]
+    fn households_of_one_name_keep_their_names() {
+        let d = packed(objs(true));
+        let mut doc = parse(&flatten(&d).unwrap()).unwrap();
+        assert_eq!(doc.view["Households"]["Goth"]["Funds"], Value::from(20_000));
+        assert_eq!(doc.view["Households"]["Goth (2)"]["Funds"], Value::from(500));
+        doc.set("/Households/Goth (2)/Sims/Bella Goth/Lifetime happiness", Value::from(90_000)).unwrap();
+        let out = rebuild(&d, &doc.to_bytes().unwrap()).unwrap();
+        let again = parse(&flatten(&out).unwrap()).unwrap();
+        assert_eq!(again.view, doc.view);
+        assert_eq!(again.view["Households"].as_object().unwrap().keys().next().unwrap(), "Goth (2)");
     }
 
     /// Research aid: SAVE_EDITOR_SIMS3 = `.nhd` files separated by `|`.

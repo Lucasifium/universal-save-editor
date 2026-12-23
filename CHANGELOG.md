@@ -9,6 +9,7 @@
 - Rogue Legacy, Sekiro, Kingdom Hearts, GoldenEye 007, Sonic Mania, Stranger of Paradise, OpenTTD, Albion and Final Fantasy IV: The After Years: values the game never has, such as 0 health, are no longer accepted.
 - Heroes of Might and Magic III: a ninth skill is refused, and an army slot set to 0 becomes empty.
 - Resident Evil 2 and 3 (PlayStation), Fire Emblem: The Blazing Blade and Path of Radiance: an empty slot asks for an item before its count.
+- The Sims 3: in a town where two households share a name, changing a Sim's lifetime happiness could stop the save from being written. Fixed.
 - The Sims 4: a trait a Sim already has, or one that rules out another, is refused when you pick it.
 - Elden Ring: three bosses that were listed twice are listed once.
 - Batman: Arkham City: a save with much progress wrote back damaged after an edit. It is now written the way the game writes it.
