@@ -87,10 +87,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 #[cfg(test)]
 mod tests {
     use super::*;
-
-    fn words(s: &str) -> Vec<u8> {
-        [&(s.len() as u32 + 1).to_le_bytes()[..], s.as_bytes(), b"\0"].concat()
-    }
+    use crate::fmt::unreal_samples::words;
 
     fn prop(name: &str, ty: &str, value: &[u8]) -> Vec<u8> {
         [words(name), words(ty), (value.len() as u32).to_le_bytes().to_vec(), vec![0; 5], value.to_vec()].concat()

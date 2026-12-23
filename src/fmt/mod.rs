@@ -293,6 +293,9 @@ pub mod sekiro_inv;
 pub mod er_inv;
 pub mod ds3_inv;
 
+#[cfg(test)]
+mod unreal_samples;
+
 /// Names of every good a FromSoftware game's item lists know (for tests).
 #[cfg(test)]
 pub fn known_goods(game: &str) -> std::collections::HashSet<&'static str> {

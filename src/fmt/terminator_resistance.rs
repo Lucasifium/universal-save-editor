@@ -151,21 +151,10 @@ fn read(original: &[u8], d: &[u8]) -> Option<TreeDoc> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::fmt::unreal_samples::{number, prop, words};
     use serde_json::Value;
 
-    fn words(s: &str) -> Vec<u8> {
-        [&(s.len() as u32 + 1).to_le_bytes()[..], s.as_bytes(), b"\0"].concat()
-    }
-
     /// `of` is what the tag of a struct or an array adds after the size.
-    fn prop(name: &str, ty: &str, of: &[u8], value: &[u8]) -> Vec<u8> {
-        [words(name), words(ty), (value.len() as u32).to_le_bytes().to_vec(), vec![0; 4], of.to_vec(), vec![0], value.to_vec()].concat()
-    }
-
-    fn number(name: &str, n: i32) -> Vec<u8> {
-        prop(name, "IntProperty", &[], &n.to_le_bytes())
-    }
-
     fn bag(items: &[(&str, i32)]) -> Vec<u8> {
         let slot = |(id, n): &(&str, i32)| {
             let class = if id.is_empty() { 0u32.to_le_bytes().to_vec() } else { [1u32.to_le_bytes().to_vec(), words(&format!("/Game/Blueprints/{id}"))].concat() };
