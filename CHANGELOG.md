@@ -690,6 +690,8 @@
 - PlayStation memory cards from a DexDrive (`.gme`) that were cut after the last save, or whose header is damaged, open too.
 - 3D Dot Game Heroes: new screen for PlayStation 3 saves, with gold, life, magic, potions, tools, every sword and the bestiary.
 - Theatrhythm Final Fantasy: Curtain Call: new screen for 3DS saves, with Rhythmia, every character, items, scrolls and CollectaCards.
+- RollerCoaster Tycoon 2: guests, rides, park rules, the goal and research funding.
+- Tokyo Xtreme Racer (2025): saves of the current version open, with every car's model, engine and tuning.
 - Outer Wilds: fill the ship log by place, and learn the signals of the signalscope.
 - Kingdom Rush games: the stars on each level. Frontiers, Origins, Alliance and Vengeance also have hero skills, and Alliance and Vengeance a list of upgrades to tick.
 - Darksiders Genesis: creature cores, weapons and gadgets.

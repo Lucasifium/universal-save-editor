@@ -1,5 +1,170 @@
 # src/app.rs
 
+A saved park (.SV6) from the game's Saved Games folder. Close the game first.
+= Un parque guardado (.SV6) de la carpeta Saved Games del juego. Cierra primero el juego.
+
+Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths).
+= Cierra primero el juego. El dinero, el préstamo y las tarifas están en unidades enteras con un decimal (el juego guarda décimas).
+
+Interest rate
+= Tipo de interés
+
+Land price
+= Precio del terreno
+
+Construction rights price
+= Precio de los derechos de construcción
+
+Goal and research
+= Objetivo e investigación
+
+By the end of year
+= Antes de que acabe el año
+
+Guests needed
+= Visitantes necesarios
+
+Park value needed
+= Valor del parque necesario
+
+Research funding
+= Fondos para investigación
+
+Rating penalty for accidents
+= Penalización por accidentes
+
+Minimum funding
+= Fondos mínimos
+
+Normal funding
+= Fondos normales
+
+Maximum funding
+= Fondos máximos
+
+Guests by the end of a year
+= Visitantes antes de fin de año
+
+Park value by the end of a year
+= Valor del parque antes de fin de año
+
+Just have fun
+= Solo divertirse
+
+Park rules
+= Reglas del parque
+
+No landscape changes
+= Sin cambios en el terreno
+
+No tree removal
+= Sin talar árboles
+
+No building above the trees
+= Sin construir por encima de los árboles
+
+No marketing campaigns
+= Sin campañas de publicidad
+
+Play without money
+= Jugar sin dinero
+
+Free park entry
+= Entrada gratuita al parque
+
+Guests are harder to attract
+= Es más difícil atraer visitantes
+
+Park rating is harder to keep up
+= Es más difícil mantener la valoración
+
+Guests prefer gentle rides
+= Los visitantes prefieren atracciones suaves
+
+Guests prefer intense rides
+= Los visitantes prefieren atracciones intensas
+
+New guests
+= Visitantes nuevos
+
+Cash in pocket
+= Dinero en el bolsillo
+
+Fullness
+= Saciedad
+
+Thirst quenched
+= Sed saciada
+
+Nausea
+= Náuseas
+
+Need for a toilet
+= Necesidad de ir al baño
+
+Rides and stalls
+= Atracciones y puestos
+
+Reliability
+= Fiabilidad
+
+Customers so far
+= Clientes hasta ahora
+
+Guests in the park
+= Visitantes en el parque
+
+Make every guest happy
+= Contentar a todos los visitantes
+
+Everyone in the park is happy, fed, not thirsty, not sick and needs no toilet.
+= Todos en el parque están contentos, comidos, sin sed, sin náuseas y sin ganas de ir al baño.
+
+Make every ride reliable
+= Hacer fiables todas las atracciones
+
+Sets the reliability of every ride and stall to 100.
+= Pone la fiabilidad de cada atracción y puesto en 100.
+
+Game screen: a saved park's cash, loan, prices, rules, goal and research, how every guest feels, and the price and reliability of every ride
+= Pantalla del juego: dinero, préstamo, precios, reglas, objetivo e investigación de un parque guardado, cómo se siente cada visitante, y el precio y la fiabilidad de cada atracción
+
+Every car already has the best parts.
+= Todos los coches ya tienen las mejores piezas.
+
+Own engine
+= Motor propio
+
+Intake
+= Admisión
+
+Exhaust
+= Escape
+
+Car body
+= Carrocería
+
+Front tires
+= Neumáticos delanteros
+
+Rear tires
+= Neumáticos traseros
+
+Differential
+= Diferencial
+
+Car tuning
+= Tuning de los coches
+
+Max tuning
+= Tuning al máximo
+
+Raises every part of every car to the best level the shop sells.
+= Sube cada pieza de cada coche al mejor nivel que vende la tienda.
+
+Game screen: CP (money) and its limit, PP, garage size, every car's model, engine, distance and tuning, and the race records
+= Pantalla del juego: CP (dinero) y su límite, PP, tamaño del garaje, el modelo, el motor, la distancia y el tuning de cada coche, y los récords de carrera
+
 Game screen: Zeni, TP medals, items, capsules, Super Souls and clothes by name, the skills you have learned, and each custom character's level, experience and attributes. Edit offline only
 = Pantalla de juego: Zeni, medallas TP, objetos, cápsulas, superalmas y ropa por su nombre, las habilidades aprendidas y el nivel, la experiencia y los atributos de cada personaje propio. Edita solo sin conexión
 
@@ -14940,9 +15105,6 @@ A rocket's habitat: its name is the rocket's name.
 
 A save (.gz or the JSON inside it). Every faction's stockpile is listed, yours and the AI's. Saves from an ironman campaign aren't covered.
 = Una partida (.gz o el JSON que contiene). Se enumera el almacén de cada facción, el suyo y el de la IA. No se admiten las partidas de una campaña ironman.
-
-A saved park (.SV6) from the game's Saved Games folder. Cash, loan, maximum loan and the entrance fee; the park's chunk is unpacked and packed again, with the file sum written right.
-= Un parque guardado (.SV6) de la carpeta Saved Games del juego. Efectivo, préstamo, préstamo máximo y precio de entrada; el bloque del parque se desempaqueta y se empaqueta de nuevo, y la suma del archivo se escribe correctamente.
 
 A stack holds up to 500 in the base game.
 = Una pila admite hasta 500 en el juego base.
@@ -37688,9 +37850,6 @@ Game screen: Beli and the quantity of every coin you own. The encrypted save is 
 Game screen: Blackstone, the Ark's bonus points and slots, and each Techpriest's level, XP, skill points, slot points and augment capacity. Values are patched in place and the checksum in SaveState.sav is written again
 = Pantalla del juego: Blackstone, los puntos de bonificación y las ranuras del Ark, y el nivel, XP, puntos de habilidad, puntos de ranura y capacidad de aumento de cada Techpriest. Los valores se parchean en el sitio y se reescribe la suma de verificación de SaveState.sav
 
-Game screen: CP (money) and its limit, PP, garage size and the race records
-= Pantalla del juego: CP (dinero) y su límite, PP, tamaño del garaje y los récords de carreras
-
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json)
 = Pantalla del juego: Candles of Hope (perfil), Relics, antorcha e inventario (run.json), HP y estrés de los héroes (actors.json)
 
@@ -38332,9 +38491,6 @@ Game screen: the level you have reached, every gem, both keys and the volumes; t
 
 Game screen: the options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity; the checksums are written again
 = Pantalla del juego: las opciones y los finales desbloqueados, y por cada ranura de partida del archivo la dificultad, salud, cantidad de partidas guardadas y continuadas, estadísticas de disparo y todo el inventario con objeto y cantidad; se reescriben las sumas de verificación
-
-Game screen: the park's cash, bank loan, maximum loan and entrance fee from a saved park (.SV6); the park's chunk is unpacked and packed again with the file's sum written right, and the scrambled cash is handled for you
-= Pantalla del juego: el efectivo del parque, el préstamo bancario, el préstamo máximo y el precio de entrada de un parque guardado (.SV6); el fragmento del parque se desempaqueta y se vuelve a empaquetar con la suma del archivo correcta, y el efectivo codificado se gestiona por usted
 
 Game screen: the party's coppers; the Nameless One's and each companion's experience, level, hit points, abilities, alignment and item stacks (BALDUR.gam, same layout as the other Enhanced Editions); every global variable by name (quest stages, story choices)
 = Pantalla del juego: las monedas de cobre del grupo; la experiencia, nivel, puntos de golpe, habilidades, alineamiento y pilas de objetos del Nameless One y de cada compañero (BALDUR.gam, la misma estructura que las otras Enhanced Editions); cada variable global por nombre (etapas de misiones, decisiones de la historia)
@@ -39936,9 +40092,6 @@ Game screen: a saved park's cash, bank loan, maximum loan and entrance fee (Adde
 
 Park finances
 = Finanzas del parque
-
-Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). A scenario you play for a score may not record it after its cash was changed.
-= Cierra el juego antes. El efectivo, el préstamo y las tarifas están en unidades monetarias enteras con un decimal (el juego guarda décimas). Un escenario que juegues por puntuación puede no registrarla tras cambiar el efectivo.
 
 # src/fmt/hzd.rs, src/games.rs (Horizon Forbidden West)
 Game screen: metal shards, skill points and every named resource (with a Max crafting materials button), with level and experience shown
@@ -51538,9 +51691,6 @@ Close OpenXcom first. Saving rewrites the data part of the file, so its comments
 
 Close the game (and DOSBox) first. The game's money is a signed 32-bit number: keep it well under 2,000,000,000, because monthly income is added to it and a total past the limit wraps around.
 = Cierra primero el juego (y DOSBox). El dinero del juego es un número de 32 bits con signo: mantenlo muy por debajo de 2.000.000.000, porque los ingresos mensuales se le suman y un total por encima del límite da la vuelta.
-
-Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). The park's chunk is unpacked and packed again on save, with the file's sum written right.
-= Cierra primero el juego. El dinero, el préstamo y las tarifas van en unidades de moneda enteras con un decimal (el juego guarda décimas). El bloque del parque se descomprime y se vuelve a comprimir al guardar, con la suma del archivo bien escrita.
 
 Close the game first. The save's signature is written again when you save. Cards, decks and unlocks are not edited.
 = Cierra primero el juego. La firma de la partida se escribe de nuevo al guardar. Las cartas, los mazos y los desbloqueos no se editan.
@@ -63879,3 +64029,6 @@ This save fits more than one game:
 
 These games keep their saves the same way. Pick the one you play.
 = Estos juegos guardan las partidas de la misma forma. Elige el que juegas.
+
+Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). A scenario you play for a score may not record it after its cash was changed.
+= Cierra el juego antes. El efectivo, el préstamo y las tarifas están en unidades monetarias enteras con un decimal (el juego guarda décimas). Un escenario que juegues por puntuación puede no registrarla tras cambiar el efectivo.

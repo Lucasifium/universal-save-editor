@@ -1674,8 +1674,11 @@ fn document(mut p: P, props: Map<String, Value>, name: String, raw: Arc<Vec<u8>>
             p.editable.push((ptr, id));
         }
     } else {
-        // An added item gives its empty place a type.
-        p.editable.extend(p.names.into_iter().filter(|(ptr, _)| super::trials_of_mana::is_item_type(&name, ptr)));
+        // An added item gives its empty place a type, and a car can get another body, engine or part.
+        p.editable.extend(p.names.into_iter().filter(|(ptr, _)| super::trials_of_mana::is_item_type(&name, ptr) || super::txr_names::is_car_part(&name, ptr)));
+        if view.pointer(super::txr_names::CARS).is_some() {
+            enums.insert("EVehicleTuneLevel".into(), (0..=9).map(super::txr_names::level_text).collect());
+        }
     }
     let adder = rule.and_then(|r| {
         let list = p.spots.remove(r.list)??;

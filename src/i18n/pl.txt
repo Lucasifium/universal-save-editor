@@ -1,5 +1,170 @@
 # src/app.rs
 
+A saved park (.SV6) from the game's Saved Games folder. Close the game first.
+= Zapisany park (.SV6) z folderu Saved Games gry. Najpierw zamknij grę.
+
+Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths).
+= Najpierw zamknij grę. Gotówka, kredyt i opłaty są w pełnych jednostkach waluty z jednym miejscem po przecinku (gra zapisuje dziesiąte części).
+
+Interest rate
+= Oprocentowanie
+
+Land price
+= Cena ziemi
+
+Construction rights price
+= Cena praw do budowy
+
+Goal and research
+= Cel i badania
+
+By the end of year
+= Do końca roku
+
+Guests needed
+= Wymagana liczba gości
+
+Park value needed
+= Wymagana wartość parku
+
+Research funding
+= Finansowanie badań
+
+Rating penalty for accidents
+= Kara do oceny za wypadki
+
+Minimum funding
+= Minimalne środki
+
+Normal funding
+= Normalne środki
+
+Maximum funding
+= Maksymalne środki
+
+Guests by the end of a year
+= Goście do końca roku
+
+Park value by the end of a year
+= Wartość parku do końca roku
+
+Just have fun
+= Po prostu dobra zabawa
+
+Park rules
+= Zasady parku
+
+No landscape changes
+= Bez zmian terenu
+
+No tree removal
+= Bez wycinki drzew
+
+No building above the trees
+= Bez budowania ponad drzewami
+
+No marketing campaigns
+= Bez kampanii reklamowych
+
+Play without money
+= Gra bez pieniędzy
+
+Free park entry
+= Darmowy wstęp do parku
+
+Guests are harder to attract
+= Trudniej przyciągnąć gości
+
+Park rating is harder to keep up
+= Trudniej utrzymać ocenę parku
+
+Guests prefer gentle rides
+= Goście wolą łagodne atrakcje
+
+Guests prefer intense rides
+= Goście wolą intensywne atrakcje
+
+New guests
+= Nowi goście
+
+Cash in pocket
+= Gotówka w kieszeni
+
+Fullness
+= Sytość
+
+Thirst quenched
+= Ugaszone pragnienie
+
+Nausea
+= Nudności
+
+Need for a toilet
+= Potrzeba toalety
+
+Rides and stalls
+= Atrakcje i stoiska
+
+Reliability
+= Niezawodność
+
+Customers so far
+= Klienci do tej pory
+
+Guests in the park
+= Goście w parku
+
+Make every guest happy
+= Uszczęśliw wszystkich gości
+
+Everyone in the park is happy, fed, not thirsty, not sick and needs no toilet.
+= Wszyscy w parku są szczęśliwi, najedzeni, niespragnieni, bez nudności i nie potrzebują toalety.
+
+Make every ride reliable
+= Przywróć niezawodność wszystkich atrakcji
+
+Sets the reliability of every ride and stall to 100.
+= Ustawia niezawodność każdej atrakcji i stoiska na 100.
+
+Game screen: a saved park's cash, loan, prices, rules, goal and research, how every guest feels, and the price and reliability of every ride
+= Ekran gry: gotówka, kredyt, ceny, zasady, cel i badania zapisanego parku, samopoczucie każdego gościa oraz cena i niezawodność każdej atrakcji
+
+Every car already has the best parts.
+= Każdy samochód ma już najlepsze części.
+
+Own engine
+= Własny silnik
+
+Intake
+= Dolot
+
+Exhaust
+= Wydech
+
+Car body
+= Nadwozie
+
+Front tires
+= Opony przednie
+
+Rear tires
+= Opony tylne
+
+Differential
+= Dyferencjał
+
+Car tuning
+= Tuning samochodów
+
+Max tuning
+= Maksymalny tuning
+
+Raises every part of every car to the best level the shop sells.
+= Podnosi każdą część każdego auta do najlepszego poziomu sprzedawanego w sklepie.
+
+Game screen: CP (money) and its limit, PP, garage size, every car's model, engine, distance and tuning, and the race records
+= Ekran gry: CP (pieniądze) i ich limit, PP, wielkość garażu, model, silnik, przebieg i tuning każdego auta oraz rekordy wyścigów
+
 Game screen: Zeni, TP medals, items, capsules, Super Souls and clothes by name, the skills you have learned, and each custom character's level, experience and attributes. Edit offline only
 = Ekran gry: Zeni, medale TP, przedmioty, kapsułki, superdusze i ubrania z nazwami, poznane umiejętności oraz poziom, doświadczenie i atrybuty każdej własnej postaci. Edytuj tylko offline
 
@@ -14934,9 +15099,6 @@ A rocket's habitat: its name is the rocket's name.
 
 A save (.gz or the JSON inside it). Every faction's stockpile is listed, yours and the AI's. Saves from an ironman campaign aren't covered.
 = Zapis (.gz lub JSON wewnątrz niego). Wyświetlane są zasoby każdej frakcji, Twojej i SI. Zapisy z kampanii ironman nie są obsługiwane.
-
-A saved park (.SV6) from the game's Saved Games folder. Cash, loan, maximum loan and the entrance fee; the park's chunk is unpacked and packed again, with the file sum written right.
-= Zapisany park (.SV6) z folderu Saved Games gry. Gotówka, pożyczka, maksymalna pożyczka i opłata za wstęp; fragment parku jest rozpakowywany i pakowany ponownie, a suma pliku zapisywana poprawnie.
 
 A stack holds up to 500 in the base game.
 = Stos mieści do 500 w podstawowej wersji gry.
@@ -37673,9 +37835,6 @@ Game screen: Beli and the quantity of every coin you own. The encrypted save is 
 Game screen: Blackstone, the Ark's bonus points and slots, and each Techpriest's level, XP, skill points, slot points and augment capacity. Values are patched in place and the checksum in SaveState.sav is written again
 = Ekran gry: Blackstone, punkty bonusowe i sloty Arki oraz poziom, XP, punkty umiejętności, punkty slotów i pojemność augmentacji każdego Techpriesta. Wartości są poprawiane w miejscu, a suma kontrolna w SaveState.sav jest zapisywana ponownie
 
-Game screen: CP (money) and its limit, PP, garage size and the race records
-= Ekran gry: CP (pieniądze) i ich limit, PP, rozmiar garażu i rekordy wyścigów
-
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json)
 = Ekran gry: Candles of Hope (profil), Relikwie, pochodnia i ekwipunek (run.json), HP i stres bohaterów (actors.json)
 
@@ -38317,9 +38476,6 @@ Game screen: the level you have reached, every gem, both keys and the volumes; t
 
 Game screen: the options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity; the checksums are written again
 = Ekran gry: opcje i odblokowane zakończenia oraz dla każdego slotu zapisu w pliku poziom trudności, zdrowie, liczby zapisów i kontynuacji, statystyki strzelania i cały ekwipunek z przedmiotem i ilością; sumy kontrolne są zapisywane ponownie
-
-Game screen: the park's cash, bank loan, maximum loan and entrance fee from a saved park (.SV6); the park's chunk is unpacked and packed again with the file's sum written right, and the scrambled cash is handled for you
-= Ekran gry: gotówka parku, kredyt bankowy, maksymalny kredyt i opłata za wstęp z zapisanego parku (.SV6); fragment parku jest rozpakowywany i pakowany ponownie z poprawnie zapisaną sumą pliku, a zaciemniona gotówka jest obsługiwana za Ciebie
 
 Game screen: the party's coppers; the Nameless One's and each companion's experience, level, hit points, abilities, alignment and item stacks (BALDUR.gam, same layout as the other Enhanced Editions); every global variable by name (quest stages, story choices)
 = Ekran gry: miedziaki drużyny; doświadczenie, poziom, punkty wytrzymałości, zdolności, charakter i stosy przedmiotów Bezimiennego i każdego towarzysza (BALDUR.gam, ten sam układ co w innych Enhanced Edition); każda zmienna globalna według nazwy (etapy zadań, wybory fabularne)
@@ -39927,9 +40083,6 @@ Game screen: a saved park's cash, bank loan, maximum loan and entrance fee (Adde
 
 Park finances
 = Finanse parku
-
-Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). A scenario you play for a score may not record it after its cash was changed.
-= Najpierw zamknij grę. Gotówka, pożyczka i opłaty są w pełnych jednostkach waluty z jednym miejscem po przecinku (gra trzyma dziesiąte części). Scenariusz rozgrywany na wynik może go nie zapisać po zmianie gotówki.
 
 # src/fmt/hzd.rs, src/games.rs (Horizon Forbidden West)
 Game screen: metal shards, skill points and every named resource (with a Max crafting materials button), with level and experience shown
@@ -51536,9 +51689,6 @@ Close OpenXcom first. Saving rewrites the data part of the file, so its comments
 
 Close the game (and DOSBox) first. The game's money is a signed 32-bit number: keep it well under 2,000,000,000, because monthly income is added to it and a total past the limit wraps around.
 = Najpierw zamknij grę (i DOSBox). Pieniądze w grze to liczba 32-bitowa ze znakiem: trzymaj ją znacznie poniżej 2 000 000 000, bo dochodzi do niej miesięczny dochód, a suma ponad limit się przekręca.
-
-Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). The park's chunk is unpacked and packed again on save, with the file's sum written right.
-= Najpierw zamknij grę. Gotówka, pożyczka i opłaty są w całych jednostkach waluty z jednym miejscem po przecinku (gra przechowuje dziesiąte części). Fragment parku jest przy zapisie rozpakowywany i pakowany ponownie, a suma pliku zapisywana poprawnie.
 
 Close the game first. The save's signature is written again when you save. Cards, decks and unlocks are not edited.
 = Najpierw zamknij grę. Podpis zapisu jest przy zapisywaniu tworzony od nowa. Karty, talie i odblokowania nie są edytowane.
@@ -63952,3 +64102,6 @@ This save fits more than one game:
 
 These games keep their saves the same way. Pick the one you play.
 = Te gry zapisują stan w ten sam sposób. Wybierz tę, w którą grasz.
+
+Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). A scenario you play for a score may not record it after its cash was changed.
+= Najpierw zamknij grę. Gotówka, pożyczka i opłaty są w pełnych jednostkach waluty z jednym miejscem po przecinku (gra trzyma dziesiąte części). Scenariusz rozgrywany na wynik może go nie zapisać po zmianie gotówki.

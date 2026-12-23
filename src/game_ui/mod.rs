@@ -185,6 +185,8 @@ mod story;
 mod totalwar;
 mod trucks;
 mod x4;
+mod txr;
+mod rct2;
 mod mgsv;
 mod mhrise;
 mod tick_groups;

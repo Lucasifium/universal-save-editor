@@ -467,6 +467,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Archipelago-TCS (LEGO Star Wars: The Complete Saga chapter, character and extra numbers and names)](https://github.com/Mysteryem/Archipelago-TCS) | Thomas Barlow | MIT |
 | [XV2-Tools (Dragon Ball Xenoverse 2 inventory and skill layout)](https://github.com/LazyBone152/XV2-Tools) | LazyBone152 | MIT |
 | [XV2-Save-Editor (Dragon Ball Xenoverse 2 item and skill names, read for facts)](https://github.com/MuazShafiq/XV2-Save-Editor) | MuazShafiq | no licence, facts only |
+| [tokyo-xtreme-racer-save-editor (Tokyo Xtreme Racer car, engine and part tables and file layout)](https://github.com/JuliusNarvasa/tokyo-xtreme-racer-save-editor) | JuliusNarvasa | MIT |
 | [X4SaveEditor (X4: Foundations faction, crew and inventory elements and limits)](https://github.com/Tartarshia/X4SaveEditor) | X4SaveEditor contributors | MIT |
 | [Penumbra: Overture source (limits of health and battery, read for facts)](https://github.com/FrictionalGames/PenumbraOverture) | Frictional Games | GPL-3.0 |
 | [GenomeSDK-R (Risen skill order and stack kinds, read for facts)](https://github.com/AdanosGotoman/GenomeSDK-R) | AdanosGotoman | no licence, facts only |
@@ -574,6 +575,7 @@ Copyright notices of the projects above whose code or tables were used:
 - legosw-tsc-saves (LEGO Star Wars: The Complete Saga save layout): Copyright (c) 2024 Polly May. Licensed under MIT.
 - Archipelago-TCS (LEGO Star Wars: The Complete Saga chapter, character and extra numbers and names): Copyright (c) 2025 Thomas Barlow. Licensed under MIT.
 - XV2-Tools (Dragon Ball Xenoverse 2 inventory and skill layout): Copyright (c) 2024 LazyBone152. Licensed under MIT.
+- tokyo-xtreme-racer-save-editor (Tokyo Xtreme Racer car, engine and part tables and file layout): Copyright (c) 2026 JuliusNarvasa. Licensed under MIT.
 - X4SaveEditor (X4: Foundations faction, crew and inventory elements and limits): Copyright (c) 2026 X4SaveEditor contributors. Licensed under MIT.
 - game-tools-collection (Advance Wars save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (save layouts, names and sums of The Legend of Zelda: Link's Awakening, Donkey Kong Country 1 to 3, Wario Land 1 to 4, Sonic Advance 1 to 3, Kirby's Adventure, Skies of Arcadia Legends, Resident Evil Zero, Super Smash Bros. Brawl, Mario Party 1 and 2, Shining Force, Diddy Kong Racing and Pokémon Trading Card Game): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.

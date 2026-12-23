@@ -379,17 +379,63 @@ pub(super) const RCT2: Spec = Spec {
     accent: (214, 120, 50),
     kind: Some(crate::fmt::sv6::KIND),
     markers: &["/Park/Cash"],
-    subtitle: "A saved park (.SV6) from the game's Saved Games folder. Cash, loan, maximum loan and the entrance fee; the park's chunk is unpacked and packed again, with the file sum written right.",
+    subtitle: "A saved park (.SV6) from the game's Saved Games folder. Close the game first.",
     tiles: &[("Cash", "/Park/Cash"), ("Bank loan", "/Park/Bank loan")],
     sections: &[Section {
         title: "Finances",
         rows: &[
             ("Cash", "/Park/Cash"), ("Bank loan", "/Park/Bank loan"), ("Maximum loan", "/Park/Maximum loan"),
             ("Entrance fee (tenths of a unit)", "/Park/Entrance fee (tenths of a unit)"),
+            ("Interest rate", "/Park/Interest rate"), ("Land price", "/Park/Land price"), ("Construction rights price", "/Park/Construction rights price"),
+        ],
+    },
+    Section {
+        title: "Goal and research",
+        rows: &[
+            ("Goal", "/Objective/Goal"), ("By the end of year", "/Objective/By the end of year"), ("Guests needed", "/Objective/Guests needed"),
+            ("Park value needed", "/Objective/Park value needed"), ("Research funding", "/Park/Research funding"),
+            ("Rating penalty for accidents", "/Park/Rating penalty for accidents"),
+        ],
+    },
+    Section {
+        title: "Park rules",
+        rows: &[
+            ("No landscape changes", "/Rules/No landscape changes"), ("No tree removal", "/Rules/No tree removal"),
+            ("No building above the trees", "/Rules/No building above the trees"), ("No marketing campaigns", "/Rules/No marketing campaigns"),
+            ("Play without money", "/Rules/Play without money"), ("Free park entry", "/Rules/Free park entry"),
+            ("Guests are harder to attract", "/Rules/Guests are harder to attract"), ("Park rating is harder to keep up", "/Rules/Park rating is harder to keep up"),
+            ("Guests prefer gentle rides", "/Rules/Guests prefer gentle rides"), ("Guests prefer intense rides", "/Rules/Guests prefer intense rides"),
+        ],
+    },
+    Section {
+        title: "New guests",
+        rows: &[
+            ("Cash in pocket", "/New guests/Cash in pocket"), ("Happiness", "/New guests/Happiness"), ("Fullness", "/New guests/Fullness"),
+            ("Thirst quenched", "/New guests/Thirst quenched"),
         ],
     }],
     lists: &[],
-    tables: &[],
+    tables: &[
+        Table {
+            title: "Rides and stalls",
+            path: "/Rides",
+            name: &[],
+            only: &[],
+            cols: &[("Kind", "/Kind"), ("Price", "/Price"), ("Reliability", "/Reliability"), ("Customers so far", "/Customers so far")],
+            names: &[],
+        },
+        Table {
+            title: "Guests in the park",
+            path: "/Guests",
+            name: &[],
+            only: &[],
+            cols: &[
+                ("Happiness", "/Happiness"), ("Fullness", "/Fullness"), ("Thirst quenched", "/Thirst quenched"), ("Nausea", "/Nausea"),
+                ("Need for a toilet", "/Need for a toilet"), ("Cash in pocket", "/Cash in pocket"),
+            ],
+            names: &[],
+        },
+    ],
 };
 
 pub(super) const YSF: Spec = Spec {

@@ -1290,6 +1290,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     if t.path == "/Medallions" {
                         gold_medallions(ui, cx, t_path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
                     }
+                    if s.name == "RollerCoaster Tycoon 2" {
+                        super::rct2::buttons(ui, cx, t.path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
+                    }
                     if s.name == "X4: Foundations" {
                         super::x4::max_skills(ui, cx, t_path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
                     }
@@ -1559,6 +1562,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if s.name == into_the_breach_ids::PROFILE {
         super::into_the_breach::profile(ui, cx);
+    }
+    if s.name == "Tokyo Xtreme Racer (2025)" {
+        super::txr::show(ui, cx);
     }
     if s.name == "Hellpoint" {
         super::hellpoint::show(ui, cx);

@@ -1,5 +1,170 @@
 # src/app.rs
 
+A saved park (.SV6) from the game's Saved Games folder. Close the game first.
+= 來自遊戲 Saved Games 資料夾的已儲存公園（.SV6）。請先關閉遊戲。
+
+Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths).
+= 請先關閉遊戲。現金、貸款和費用以帶一位小數的貨幣單位顯示（遊戲以十分之一為單位儲存）。
+
+Interest rate
+= 利率
+
+Land price
+= 土地價格
+
+Construction rights price
+= 建造權價格
+
+Goal and research
+= 目標與研究
+
+By the end of year
+= 截止年份（年底）
+
+Guests needed
+= 所需遊客數
+
+Park value needed
+= 所需公園價值
+
+Research funding
+= 研究經費
+
+Rating penalty for accidents
+= 事故導致的評分扣減
+
+Minimum funding
+= 最低經費
+
+Normal funding
+= 正常經費
+
+Maximum funding
+= 最高經費
+
+Guests by the end of a year
+= 年底前的遊客數
+
+Park value by the end of a year
+= 年底前的公園價值
+
+Just have fun
+= 盡情玩樂
+
+Park rules
+= 公園規則
+
+No landscape changes
+= 禁止改變地形
+
+No tree removal
+= 禁止移除樹木
+
+No building above the trees
+= 禁止建得比樹高
+
+No marketing campaigns
+= 禁止營銷活動
+
+Play without money
+= 無金錢模式
+
+Free park entry
+= 免費入園
+
+Guests are harder to attract
+= 更難吸引遊客
+
+Park rating is harder to keep up
+= 更難維持公園評分
+
+Guests prefer gentle rides
+= 遊客偏好溫和設施
+
+Guests prefer intense rides
+= 遊客偏好刺激設施
+
+New guests
+= 新遊客
+
+Cash in pocket
+= 隨身現金
+
+Fullness
+= 飽腹度
+
+Thirst quenched
+= 解渴程度
+
+Nausea
+= 噁心程度
+
+Need for a toilet
+= 如廁需求
+
+Rides and stalls
+= 遊樂設施與攤位
+
+Reliability
+= 可靠度
+
+Customers so far
+= 累計顧客
+
+Guests in the park
+= 園內遊客
+
+Make every guest happy
+= 讓所有遊客開心
+
+Everyone in the park is happy, fed, not thirsty, not sick and needs no toilet.
+= 園內所有人都開心、吃飽、不渴、不噁心，也不需要上廁所。
+
+Make every ride reliable
+= 恢復所有設施的可靠度
+
+Sets the reliability of every ride and stall to 100.
+= 將每個設施和攤位的可靠度設為 100。
+
+Game screen: a saved park's cash, loan, prices, rules, goal and research, how every guest feels, and the price and reliability of every ride
+= 遊戲介面：已儲存公園的現金、貸款、價格、規則、目標和研究，每位遊客的狀態，以及每個設施的價格和可靠度
+
+Every car already has the best parts.
+= 所有車輛都已裝上最好的部件。
+
+Own engine
+= 原裝引擎
+
+Intake
+= 進氣
+
+Exhaust
+= 排氣
+
+Car body
+= 車身
+
+Front tires
+= 前輪胎
+
+Rear tires
+= 後輪胎
+
+Differential
+= 差速器
+
+Car tuning
+= 車輛改裝
+
+Max tuning
+= 改裝全滿
+
+Raises every part of every car to the best level the shop sells.
+= 將每輛車的每個部件提升到商店出售的最高等級。
+
+Game screen: CP (money) and its limit, PP, garage size, every car's model, engine, distance and tuning, and the race records
+= 遊戲介面：CP（金錢）及其上限、PP、車庫大小、每輛車的型號、引擎、行駛距離和改裝，以及比賽記錄
+
 Game screen: Zeni, TP medals, items, capsules, Super Souls and clothes by name, the skills you have learned, and each custom character's level, experience and attributes. Edit offline only
 = 遊戲介面：索尼、TP 獎牌、按名稱列出的物品、膠囊、超級魂和服裝，已學會的技能，以及每個自創角色的等級、經驗和屬性。僅限離線編輯
 
@@ -14932,9 +15097,6 @@ A rocket's habitat: its name is the rocket's name.
 
 A save (.gz or the JSON inside it). Every faction's stockpile is listed, yours and the AI's. Saves from an ironman campaign aren't covered.
 = 存檔（.gz 或其中的 JSON）。列出所有勢力的庫存，包括您和 AI 的。鐵人戰役的存檔不受支援。
-
-A saved park (.SV6) from the game's Saved Games folder. Cash, loan, maximum loan and the entrance fee; the park's chunk is unpacked and packed again, with the file sum written right.
-= 來自遊戲 Saved Games 資料夾的已儲存樂園（.SV6）。現金、貸款、最高貸款額和入場費；樂園資料塊會解包並重新打包，檔案總和檢查碼也會正確寫入。
 
 A stack holds up to 500 in the base game.
 = 在基礎遊戲中，一堆最多可容納 500 個。
@@ -37673,9 +37835,6 @@ Game screen: Beli and the quantity of every coin you own. The encrypted save is 
 Game screen: Blackstone, the Ark's bonus points and slots, and each Techpriest's level, XP, skill points, slot points and augment capacity. Values are patched in place and the checksum in SaveState.sav is written again
 = 遊戲畫面：Blackstone、Ark 的獎勵點數和槽位，以及每位 Techpriest 的等級、XP、技能點、槽位點數和增強容量。數值會就地修補，SaveState.sav 中的總和檢查碼會重新寫入
 
-Game screen: CP (money) and its limit, PP, garage size and the race records
-= 遊戲畫面：CP（金錢）及其上限、PP、車庫容量和比賽記錄
-
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json)
 = 遊戲畫面：Candles of Hope（個人資料）、Relics、火把和物品欄（run.json）、英雄的 HP 和壓力（actors.json）
 
@@ -38317,9 +38476,6 @@ Game screen: the level you have reached, every gem, both keys and the volumes; t
 
 Game screen: the options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity; the checksums are written again
 = 遊戲畫面：選項和已解鎖的結局，以及檔案中每個存檔位的難度、生命值、存檔和續關次數、射擊統計資料和整個物品欄的物品及數量；總和檢查碼會重新寫入
-
-Game screen: the park's cash, bank loan, maximum loan and entrance fee from a saved park (.SV6); the park's chunk is unpacked and packed again with the file's sum written right, and the scrambled cash is handled for you
-= 遊戲畫面：來自已儲存樂園（.SV6）的樂園現金、銀行貸款、最高貸款額度和入場費；樂園資料塊會被解包並重新打包，同時正確寫入檔案的總和檢查碼，被混淆的現金會為你處理
 
 Game screen: the party's coppers; the Nameless One's and each companion's experience, level, hit points, abilities, alignment and item stacks (BALDUR.gam, same layout as the other Enhanced Editions); every global variable by name (quest stages, story choices)
 = 遊戲畫面：隊伍的 coppers；Nameless One 和每位同伴的經驗、等級、生命值、能力值、陣營和物品堆疊（BALDUR.gam，佈局與其他 Enhanced Edition 相同）；按名稱列出的每個全域性變數（任務階段、劇情選擇）
@@ -39921,9 +40077,6 @@ Game screen: a saved park's cash, bank loan, maximum loan and entrance fee (Adde
 
 Park finances
 = 樂園財務
-
-Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). A scenario you play for a score may not record it after its cash was changed.
-= 請先關閉遊戲。現金、貸款和費用以帶一位小數的貨幣單位顯示（遊戲以十分之一為單位儲存）。為得分而玩的場景在修改現金後可能不會記錄成績。
 
 # src/fmt/hzd.rs, src/games.rs (Horizon Forbidden West)
 Game screen: metal shards, skill points and every named resource (with a Max crafting materials button), with level and experience shown
@@ -51530,9 +51683,6 @@ Close OpenXcom first. Saving rewrites the data part of the file, so its comments
 
 Close the game (and DOSBox) first. The game's money is a signed 32-bit number: keep it well under 2,000,000,000, because monthly income is added to it and a total past the limit wraps around.
 = 請先關閉遊戲（以及 DOSBox）。遊戲中的資金是有符號 32 位數字：請保持遠低於 2,000,000,000，因為每月收入會累加進去，超過上限後數值會迴繞。
-
-Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). The park's chunk is unpacked and packed again on save, with the file's sum written right.
-= 請先關閉遊戲。現金、貸款和費用以貨幣整數單位顯示，帶一位小數（遊戲按十分之一儲存）。儲存時會解包並重新打包公園資料塊，並正確寫入檔案的總和值。
 
 Close the game first. The save's signature is written again when you save. Cards, decks and unlocks are not edited.
 = 請先關閉遊戲。儲存時會重新寫入存檔簽名。不會編輯卡牌、卡組和解鎖內容。
@@ -63949,3 +64099,6 @@ This save fits more than one game:
 
 These games keep their saves the same way. Pick the one you play.
 = 這些遊戲的存檔方式相同。請選擇您玩的那個。
+
+Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). A scenario you play for a score may not record it after its cash was changed.
+= 請先關閉遊戲。現金、貸款和費用以帶一位小數的貨幣單位顯示（遊戲以十分之一為單位儲存）。為得分而玩的場景在修改現金後可能不會記錄成績。

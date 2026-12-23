@@ -442,6 +442,7 @@ pub mod civ3;
 pub mod moo2;
 pub mod openxcom;
 pub mod sv6;
+pub mod sv6_names;
 pub mod xcomdat;
 pub mod bsinfinite;
 pub mod ue3pkg;
@@ -951,6 +952,7 @@ pub mod yaml;
 pub mod bl4;
 pub mod bl4_serial;
 pub mod x4;
+pub mod txr_names;
 
 use crate::tree::TreeDoc;
 

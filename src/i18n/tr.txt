@@ -1,5 +1,170 @@
 # src/app.rs
 
+A saved park (.SV6) from the game's Saved Games folder. Close the game first.
+= Oyunun Saved Games klasöründen kayıtlı bir park (.SV6). Önce oyunu kapatın.
+
+Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths).
+= Önce oyunu kapatın. Nakit, kredi ve ücretler tek ondalıklı tam para birimindedir (oyun onda birleri saklar).
+
+Interest rate
+= Faiz oranı
+
+Land price
+= Arazi fiyatı
+
+Construction rights price
+= İnşaat hakkı fiyatı
+
+Goal and research
+= Hedef ve araştırma
+
+By the end of year
+= Şu yılın sonuna kadar
+
+Guests needed
+= Gereken ziyaretçi
+
+Park value needed
+= Gereken park değeri
+
+Research funding
+= Araştırma bütçesi
+
+Rating penalty for accidents
+= Kazalar için puan cezası
+
+Minimum funding
+= En az bütçe
+
+Normal funding
+= Normal bütçe
+
+Maximum funding
+= En yüksek bütçe
+
+Guests by the end of a year
+= Yıl sonuna kadar ziyaretçi
+
+Park value by the end of a year
+= Yıl sonuna kadar park değeri
+
+Just have fun
+= Sadece eğlen
+
+Park rules
+= Park kuralları
+
+No landscape changes
+= Arazi değişikliği yok
+
+No tree removal
+= Ağaç kesmek yok
+
+No building above the trees
+= Ağaçlardan yüksek yapı yok
+
+No marketing campaigns
+= Reklam kampanyası yok
+
+Play without money
+= Parasız oyna
+
+Free park entry
+= Ücretsiz park girişi
+
+Guests are harder to attract
+= Ziyaretçi çekmek daha zor
+
+Park rating is harder to keep up
+= Park puanını korumak daha zor
+
+Guests prefer gentle rides
+= Ziyaretçiler sakin araçları sever
+
+Guests prefer intense rides
+= Ziyaretçiler heyecanlı araçları sever
+
+New guests
+= Yeni ziyaretçiler
+
+Cash in pocket
+= Cebindeki para
+
+Fullness
+= Tokluk
+
+Thirst quenched
+= Susuzluk giderildi
+
+Nausea
+= Mide bulantısı
+
+Need for a toilet
+= Tuvalet ihtiyacı
+
+Rides and stalls
+= Araçlar ve stantlar
+
+Reliability
+= Güvenilirlik
+
+Customers so far
+= Şimdiye kadarki müşteriler
+
+Guests in the park
+= Parktaki ziyaretçiler
+
+Make every guest happy
+= Tüm ziyaretçileri mutlu et
+
+Everyone in the park is happy, fed, not thirsty, not sick and needs no toilet.
+= Parktaki herkes mutlu ve tok olur; susamaz, midesi bulanmaz, tuvalete ihtiyaç duymaz.
+
+Make every ride reliable
+= Tüm araçları güvenilir yap
+
+Sets the reliability of every ride and stall to 100.
+= Her aracın ve standın güvenilirliğini 100 yapar.
+
+Game screen: a saved park's cash, loan, prices, rules, goal and research, how every guest feels, and the price and reliability of every ride
+= Oyun ekranı: kayıtlı bir parkın nakdi, kredisi, fiyatları, kuralları, hedefi ve araştırması, her ziyaretçinin durumu ile her aracın fiyatı ve güvenilirliği
+
+Every car already has the best parts.
+= Her arabada zaten en iyi parçalar var.
+
+Own engine
+= Kendi motoru
+
+Intake
+= Emme
+
+Exhaust
+= Egzoz
+
+Car body
+= Gövde
+
+Front tires
+= Ön lastikler
+
+Rear tires
+= Arka lastikler
+
+Differential
+= Diferansiyel
+
+Car tuning
+= Araç modifiyesi
+
+Max tuning
+= Modifiyeyi en üste çıkar
+
+Raises every part of every car to the best level the shop sells.
+= Her arabanın her parçasını mağazada satılan en iyi seviyeye çıkarır.
+
+Game screen: CP (money) and its limit, PP, garage size, every car's model, engine, distance and tuning, and the race records
+= Oyun ekranı: CP (para) ve sınırı, PP, garaj boyutu, her arabanın modeli, motoru, mesafesi ve modifiyesi ile yarış rekorları
+
 Game screen: Zeni, TP medals, items, capsules, Super Souls and clothes by name, the skills you have learned, and each custom character's level, experience and attributes. Edit offline only
 = Oyun ekranı: Zeni, TP madalyaları, adlarıyla eşyalar, kapsüller, süper ruhlar ve giysiler, öğrenilen beceriler ve her özel karakterin seviyesi, deneyimi ve nitelikleri. Yalnızca çevrimdışıyken düzenle
 
@@ -14940,9 +15105,6 @@ A rocket's habitat: its name is the rocket's name.
 
 A save (.gz or the JSON inside it). Every faction's stockpile is listed, yours and the AI's. Saves from an ironman campaign aren't covered.
 = Bir kayıt (.gz veya içindeki JSON). Her hizbin stoğu listelenir; sizinki ve yapay zekânınki. Ironman kampanyalarının kayıtları kapsanmaz.
-
-A saved park (.SV6) from the game's Saved Games folder. Cash, loan, maximum loan and the entrance fee; the park's chunk is unpacked and packed again, with the file sum written right.
-= Oyunun Saved Games klasöründen kaydedilmiş bir park (.SV6). Nakit, kredi, azami kredi ve giriş ücreti; parkın bölümü açılır ve yeniden paketlenir, dosya toplamı doğru yazılır.
 
 A stack holds up to 500 in the base game.
 = Temel oyunda bir yığın en fazla 500 alır.
@@ -37679,9 +37841,6 @@ Game screen: Beli and the quantity of every coin you own. The encrypted save is 
 Game screen: Blackstone, the Ark's bonus points and slots, and each Techpriest's level, XP, skill points, slot points and augment capacity. Values are patched in place and the checksum in SaveState.sav is written again
 = Oyun ekranı: Blackstone, Ark'ın bonus puanları ve slotları ile her Techpriest'in seviyesi, XP'si, yetenek puanları, slot puanları ve geliştirme kapasitesi. Değerler yerinde yamalanır ve SaveState.sav içindeki sağlama toplamı yeniden yazılır
 
-Game screen: CP (money) and its limit, PP, garage size and the race records
-= Oyun ekranı: CP (para) ve sınırı, PP, garaj boyutu ve yarış rekorları
-
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json)
 = Oyun ekranı: Candles of Hope (profil), Kalıntılar, meşale ve envanter (run.json), kahramanların HP'si ve stresi (actors.json)
 
@@ -38323,9 +38482,6 @@ Game screen: the level you have reached, every gem, both keys and the volumes; t
 
 Game screen: the options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity; the checksums are written again
 = Oyun ekranı: seçenekler ve açılan sonlar ile dosyadaki her kayıt yuvası için zorluk, can, kaydetme ve devam sayıları, atış istatistikleri ve eşya ile miktar olarak tüm envanter; sağlama toplamları yeniden yazılır
-
-Game screen: the park's cash, bank loan, maximum loan and entrance fee from a saved park (.SV6); the park's chunk is unpacked and packed again with the file's sum written right, and the scrambled cash is handled for you
-= Oyun ekranı: kayıtlı bir parktan (.SV6) parkın nakdi, banka kredisi, azami kredi ve giriş ücreti; parkın parçası açılır ve dosyanın toplamı doğru yazılarak yeniden paketlenir, karıştırılmış nakit sizin için işlenir
 
 Game screen: the party's coppers; the Nameless One's and each companion's experience, level, hit points, abilities, alignment and item stacks (BALDUR.gam, same layout as the other Enhanced Editions); every global variable by name (quest stages, story choices)
 = Oyun ekranı: ekibin bakır paraları; İsimsiz'in ve her yoldaşın deneyimi, seviyesi, can puanları, yetenekleri, ahlak yönelimi ve eşya yığınları (BALDUR.gam, diğer Enhanced Edition'larla aynı düzen); her genel değişken adıyla (görev aşamaları, hikâye seçimleri)
@@ -39930,9 +40086,6 @@ Game screen: a saved park's cash, bank loan, maximum loan and entrance fee (Adde
 
 Park finances
 = Park finansmanı
-
-Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). A scenario you play for a score may not record it after its cash was changed.
-= Önce oyunu kapatın. Nakit, kredi ve ücretler bir ondalıklı tam para birimi cinsindendir (oyun onda birleri tutar). Puan için oynadığınız bir senaryo, nakit değiştirildikten sonra puanı kaydetmeyebilir.
 
 # src/fmt/hzd.rs, src/games.rs (Horizon Forbidden West)
 Game screen: metal shards, skill points and every named resource (with a Max crafting materials button), with level and experience shown
@@ -51539,9 +51692,6 @@ Close OpenXcom first. Saving rewrites the data part of the file, so its comments
 
 Close the game (and DOSBox) first. The game's money is a signed 32-bit number: keep it well under 2,000,000,000, because monthly income is added to it and a total past the limit wraps around.
 = Önce oyunu (ve DOSBox’ı) kapatın. Oyundaki para işaretli 32 bitlik bir sayıdır: aylık gelir üzerine eklendiği ve sınırı aşan toplam başa sardığı için 2.000.000.000’un epey altında tutun.
-
-Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). The park's chunk is unpacked and packed again on save, with the file's sum written right.
-= Önce oyunu kapatın. Nakit, borç ve ücretler tek ondalıklı tam para birimi olarak gösterilir (oyun onda birleri saklar). Parkın bölümü kaydederken açılıp yeniden paketlenir ve dosyanın toplamı doğru yazılır.
 
 Close the game first. The save's signature is written again when you save. Cards, decks and unlocks are not edited.
 = Önce oyunu kapatın. Kaydın imzası kaydederken yeniden yazılır. Kartlar, desteler ve kilit açmalar düzenlenmez.
@@ -63872,3 +64022,6 @@ This save fits more than one game:
 
 These games keep their saves the same way. Pick the one you play.
 = Bu oyunlar kayıtlarını aynı şekilde tutuyor. Oynadığınızı seçin.
+
+Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). A scenario you play for a score may not record it after its cash was changed.
+= Önce oyunu kapatın. Nakit, kredi ve ücretler bir ondalıklı tam para birimi cinsindendir (oyun onda birleri tutar). Puan için oynadığınız bir senaryo, nakit değiştirildikten sonra puanı kaydetmeyebilir.

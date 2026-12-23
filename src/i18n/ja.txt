@@ -1,5 +1,170 @@
 # src/app.rs
 
+A saved park (.SV6) from the game's Saved Games folder. Close the game first.
+= ゲームのSaved Gamesフォルダーにある保存済みの遊園地（.SV6）。先にゲームを閉じてください。
+
+Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths).
+= 先にゲームを閉じてください。現金、借入金、料金は小数点以下1桁の通貨単位です（ゲームは10分の1単位で保存します）。
+
+Interest rate
+= 金利
+
+Land price
+= 土地の価格
+
+Construction rights price
+= 建設権の価格
+
+Goal and research
+= 目標と研究
+
+By the end of year
+= 期限の年（年末まで）
+
+Guests needed
+= 必要な来園者数
+
+Park value needed
+= 必要な遊園地の価値
+
+Research funding
+= 研究費
+
+Rating penalty for accidents
+= 事故による評価の減点
+
+Minimum funding
+= 最小の研究費
+
+Normal funding
+= 通常の研究費
+
+Maximum funding
+= 最大の研究費
+
+Guests by the end of a year
+= 年末までの来園者数
+
+Park value by the end of a year
+= 年末までの遊園地の価値
+
+Just have fun
+= 自由に楽しむ
+
+Park rules
+= 遊園地のルール
+
+No landscape changes
+= 地形の変更禁止
+
+No tree removal
+= 樹木の撤去禁止
+
+No building above the trees
+= 樹木より高い建設の禁止
+
+No marketing campaigns
+= 宣伝活動の禁止
+
+Play without money
+= お金なしで遊ぶ
+
+Free park entry
+= 入園無料
+
+Guests are harder to attract
+= 来園者を集めにくい
+
+Park rating is harder to keep up
+= 評価を保ちにくい
+
+Guests prefer gentle rides
+= 来園者は穏やかな乗り物を好む
+
+Guests prefer intense rides
+= 来園者は激しい乗り物を好む
+
+New guests
+= 新しい来園者
+
+Cash in pocket
+= 所持金（来園者）
+
+Fullness
+= 満腹度
+
+Thirst quenched
+= のどの潤い
+
+Nausea
+= 吐き気
+
+Need for a toilet
+= トイレに行きたい度合い
+
+Rides and stalls
+= 乗り物と売店
+
+Reliability
+= 信頼性
+
+Customers so far
+= これまでの客数
+
+Guests in the park
+= 園内の来園者
+
+Make every guest happy
+= 来園者全員を幸せにする
+
+Everyone in the park is happy, fed, not thirsty, not sick and needs no toilet.
+= 園内の全員が幸せで、満腹で、のども渇かず、吐き気もなく、トイレも不要になります。
+
+Make every ride reliable
+= すべての乗り物の信頼性を回復
+
+Sets the reliability of every ride and stall to 100.
+= すべての乗り物と売店の信頼性を100にします。
+
+Game screen: a saved park's cash, loan, prices, rules, goal and research, how every guest feels, and the price and reliability of every ride
+= ゲーム画面：保存した遊園地の現金、借入金、価格、ルール、目標、研究、来園者それぞれの状態、各乗り物の料金と信頼性
+
+Every car already has the best parts.
+= すべての車がすでに最高のパーツを装着しています。
+
+Own engine
+= 純正エンジン
+
+Intake
+= 吸気系
+
+Exhaust
+= 排気系
+
+Car body
+= ボディ
+
+Front tires
+= 前輪タイヤ
+
+Rear tires
+= 後輪タイヤ
+
+Differential
+= デフ
+
+Car tuning
+= 車のチューニング
+
+Max tuning
+= チューニングを最大に
+
+Raises every part of every car to the best level the shop sells.
+= すべての車の全パーツを、ショップで買える最高レベルまで上げます。
+
+Game screen: CP (money) and its limit, PP, garage size, every car's model, engine, distance and tuning, and the race records
+= ゲーム画面：CP（所持金）とその上限、PP、ガレージの広さ、各車の車種、エンジン、走行距離、チューニング、レース記録
+
 Game screen: Zeni, TP medals, items, capsules, Super Souls and clothes by name, the skills you have learned, and each custom character's level, experience and attributes. Edit offline only
 = ゲーム画面：ゼニー、TPメダル、名前つきのアイテム・カプセル・スーパーソウル・衣装、習得したスキル、各アバターのレベル・経験値・能力値。オフラインでのみ編集してください
 
@@ -14938,9 +15103,6 @@ A rocket's habitat: its name is the rocket's name.
 
 A save (.gz or the JSON inside it). Every faction's stockpile is listed, yours and the AI's. Saves from an ironman campaign aren't covered.
 = セーブ（.gzまたはその中のJSON）。自分とAIを含む、すべての勢力の備蓄が一覧表示されます。アイアンマンキャンペーンのセーブは対象外です。
-
-A saved park (.SV6) from the game's Saved Games folder. Cash, loan, maximum loan and the entrance fee; the park's chunk is unpacked and packed again, with the file sum written right.
-= ゲームのSaved Gamesフォルダにある保存済みパーク（.SV6）。現金、ローン、最大ローン、入場料。パークのチャンクは展開して再度パックされ、ファイルのチェックサムも正しく書き込まれます。
 
 A stack holds up to 500 in the base game.
 = 基本ゲームでは、1スタックに最大500まで入ります。
@@ -37685,9 +37847,6 @@ Game screen: Beli and the quantity of every coin you own. The encrypted save is 
 Game screen: Blackstone, the Ark's bonus points and slots, and each Techpriest's level, XP, skill points, slot points and augment capacity. Values are patched in place and the checksum in SaveState.sav is written again
 = ゲーム画面: Blackstone、Ark のボーナスポイントとスロット、各 Techpriest のレベル、XP、スキルポイント、スロットポイント、オーグメント容量。値はその場でパッチされ、SaveState.sav 内のチェックサムは書き直されます
 
-Game screen: CP (money) and its limit, PP, garage size and the race records
-= ゲーム画面: CP (所持金) とその上限、PP、ガレージの大きさ、レース記録
-
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json)
 = ゲーム画面: Candles of Hope (プロフィール)、Relics、トーチとインベントリ (run.json)、ヒーローの HP とストレス (actors.json)。Kingdoms 専用のファイルは対象外です
 
@@ -38329,9 +38488,6 @@ Game screen: the level you have reached, every gem, both keys and the volumes; t
 
 Game screen: the options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity; the checksums are written again
 = ゲーム画面: オプションとアンロック済みのエンディング、およびファイル内のすべてのセーブスロットの難易度、体力、セーブ回数とコンティニュー回数、射撃の統計、アイテムと数量を含むインベントリ全体。チェックサムは書き直されます
-
-Game screen: the park's cash, bank loan, maximum loan and entrance fee from a saved park (.SV6); the park's chunk is unpacked and packed again with the file's sum written right, and the scrambled cash is handled for you
-= ゲーム画面: 保存されたパーク (.SV6) のパークの所持金、銀行ローン、最大ローン、入場料。パークのチャンクは展開し、ファイルの合計値を正しく書き込んで再び圧縮します。スクランブルされた所持金は自動で処理されます
 
 Game screen: the party's coppers; the Nameless One's and each companion's experience, level, hit points, abilities, alignment and item stacks (BALDUR.gam, same layout as the other Enhanced Editions); every global variable by name (quest stages, story choices)
 = ゲーム画面: パーティの銅貨、Nameless One と各仲間の経験値、レベル、ヒットポイント、能力、属性、アイテムのスタック (BALDUR.gam。他の Enhanced Edition と同じレイアウト)、すべてのグローバル変数 (クエストの段階、ストーリー上の選択) を名前付きで表示します
@@ -39933,9 +40089,6 @@ Game screen: a saved park's cash, bank loan, maximum loan and entrance fee (Adde
 
 Park finances
 = パークの財務
-
-Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). A scenario you play for a score may not record it after its cash was changed.
-= 先にゲームを終了してください。資金、ローン、料金は小数点以下1桁の通貨単位で表示されます（ゲームは10分の1単位で保存します）。スコア目的でプレイするシナリオは、資金を変更するとスコアが記録されない場合があります。
 
 # src/fmt/hzd.rs, src/games.rs (Horizon Forbidden West)
 Game screen: metal shards, skill points and every named resource (with a Max crafting materials button), with level and experience shown
@@ -51535,9 +51688,6 @@ Close OpenXcom first. Saving rewrites the data part of the file, so its comments
 
 Close the game (and DOSBox) first. The game's money is a signed 32-bit number: keep it well under 2,000,000,000, because monthly income is added to it and a total past the limit wraps around.
 = 先にゲーム（とDOSBox）を終了してください。ゲーム内の資金は符号付き32ビットの数値です。毎月の収入が加算され、上限を超えると値が反転するため、2,000,000,000を十分に下回る値にしてください。
-
-Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). The park's chunk is unpacked and packed again on save, with the file's sum written right.
-= 先にゲームを終了してください。現金、ローン、料金は通貨単位で小数第1位まで表示されます（ゲームは10分の1単位で保持します）。パークのチャンクは保存時に展開して再圧縮され、ファイルの合計値も正しく書き込まれます。
 
 Close the game first. The save's signature is written again when you save. Cards, decks and unlocks are not edited.
 = 先にゲームを終了してください。セーブの署名は保存時に書き直されます。カード、デッキ、アンロックは編集されません。
@@ -63876,3 +64026,6 @@ This save fits more than one game:
 
 These games keep their saves the same way. Pick the one you play.
 = これらのゲームはセーブの形式が同じです。遊んでいるゲームを選んでください。
+
+Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). A scenario you play for a score may not record it after its cash was changed.
+= 先にゲームを終了してください。資金、ローン、料金は小数点以下1桁の通貨単位で表示されます（ゲームは10分の1単位で保存します）。スコア目的でプレイするシナリオは、資金を変更するとスコアが記録されない場合があります。
