@@ -1443,7 +1443,7 @@ impl GameCtx<'_> {
             // A value that is only shown is as tall as one with a box, so the rows keep their pace.
             ui.set_min_height(ui.spacing().interact_size.y);
             let c = if self.modified(p) { theme::fg(ui, theme::MODIFIED) } else { ui.visuals().text_color() };
-            ui.allocate_ui_with_layout(egui::vec2(label_w, 22.0), egui::Layout::left_to_right(egui::Align::Center), |ui| {
+            ui.allocate_ui_with_layout(egui::vec2(label_w, ui.spacing().interact_size.y), egui::Layout::left_to_right(egui::Align::Center), |ui| {
                 ui.set_width(label_w);
                 let r = ui.add(egui::Label::new(RichText::new(label).color(c)).truncate());
                 find_mark(ui, r.rect, label);
@@ -1571,7 +1571,7 @@ impl GameCtx<'_> {
             let box_w = own.max(before);
             // A bar takes at least 38 px after the box, so the name leaves room for it too.
             let label_w = attribute_label_width(ui, group, name, box_w + if cap.is_some() { 38.0 } else { 0.0 });
-            ui.allocate_ui_with_layout(egui::vec2(label_w, 24.0), egui::Layout::left_to_right(egui::Align::Center), |ui| {
+            ui.allocate_ui_with_layout(egui::vec2(label_w, ui.spacing().interact_size.y), egui::Layout::left_to_right(egui::Align::Center), |ui| {
                 ui.set_width(label_w);
                 let r = ui.add(egui::Label::new(RichText::new(name).color(c)).truncate());
                 find_mark(ui, r.rect, name);
@@ -1845,7 +1845,7 @@ pub fn panel(ui: &mut Ui, title: &str, add: impl FnOnce(&mut Ui)) {
     tab_body(ui, title, |ui| {
         theme::card(ui, |ui| {
             let r = ui.add(egui::Label::new(theme::heading(ui, title)).truncate());
-            theme::diamond(ui, egui::pos2(r.rect.left() - 6.5, r.rect.center().y));
+            theme::diamond(ui, egui::pos2(r.rect.left() - 7.0, r.rect.center().y));
             find_mark(ui, r.rect, title);
             ui.add_space(4.0);
             add(ui);
