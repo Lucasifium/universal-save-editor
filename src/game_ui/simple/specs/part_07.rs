@@ -1856,7 +1856,7 @@ pub(super) const AOT2: Spec = Spec {
                 cap: 472_000,
                 caps: &[],
                 estimate: false,
-                label: "", about: "Sets every character's Another Mode EXP to 472,000, the most the game holds (every character is at that in a completed save). The game ranks them up to 15 by itself when you load the save.",
+                label: "Max all", about: "Sets every character's Another Mode EXP to 472,000, the most the game holds (every character is at that in a completed save). The game ranks them up to 15 by itself when you load the save.",
             }),
         },
         List { title: "Friendship points (characters you've met)", path: "/Friendship points", shape: Shape::Map, names: &[], max: None },
@@ -1917,7 +1917,7 @@ pub(super) const AOT2: Spec = Spec {
                 ("Gift 49", "Strange Fossil"),
                 ("Gift 50", "Titan Doll"),
             ],
-            max: Some(Max { ids: &["Gift 01", "Gift 02", "Gift 03", "Gift 04", "Gift 05", "Gift 06", "Gift 07", "Gift 08", "Gift 09", "Gift 10", "Gift 11", "Gift 12", "Gift 13", "Gift 14", "Gift 15", "Gift 16", "Gift 17", "Gift 18", "Gift 19", "Gift 20", "Gift 21", "Gift 22", "Gift 23", "Gift 24", "Gift 25", "Gift 26", "Gift 27", "Gift 28", "Gift 29", "Gift 30", "Gift 31", "Gift 32", "Gift 33", "Gift 34", "Gift 35", "Gift 36", "Gift 37", "Gift 38", "Gift 39", "Gift 40", "Gift 41", "Gift 42", "Gift 43", "Gift 44", "Gift 45", "Gift 46", "Gift 47", "Gift 48", "Gift 49", "Gift 50"], cap: 999, caps: &[], estimate: false, label: "", about: "Raises every gift to 999, the most the game holds, including ones you don't own yet." }),
+            max: Some(Max { ids: &["Gift 01", "Gift 02", "Gift 03", "Gift 04", "Gift 05", "Gift 06", "Gift 07", "Gift 08", "Gift 09", "Gift 10", "Gift 11", "Gift 12", "Gift 13", "Gift 14", "Gift 15", "Gift 16", "Gift 17", "Gift 18", "Gift 19", "Gift 20", "Gift 21", "Gift 22", "Gift 23", "Gift 24", "Gift 25", "Gift 26", "Gift 27", "Gift 28", "Gift 29", "Gift 30", "Gift 31", "Gift 32", "Gift 33", "Gift 34", "Gift 35", "Gift 36", "Gift 37", "Gift 38", "Gift 39", "Gift 40", "Gift 41", "Gift 42", "Gift 43", "Gift 44", "Gift 45", "Gift 46", "Gift 47", "Gift 48", "Gift 49", "Gift 50"], cap: 999, caps: &[], estimate: false, label: "Max all", about: "Raises every gift to 999, the most the game holds, including ones you don't own yet." }),
         },
     ],
     tables: &[

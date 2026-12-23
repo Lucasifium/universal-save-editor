@@ -32,8 +32,8 @@ const MAX_LOAN: i64 = 2_498_000;
 /// The best price turnips can reach.
 const MAX_TURNIP: i64 = 660;
 
-const FRUITS: [u16; 5] = [2213, 2214, 2285, 2286, 2287];
-const FLOWERS: [&str; 8] = ["Windflowers", "Hyacinths", "Tulips", "Roses", "Cosmos", "Lilies", "Mums", "Pansies"];
+const FRUITS: [(&str, u16); 5] = [(tx("Apples"), 2213), (tx("Oranges"), 2214), (tx("Pears"), 2285), (tx("Peaches"), 2286), (tx("Cherries"), 2287)];
+const FLOWERS: [&str; 8] = [tx("Windflowers"), tx("Hyacinths"), tx("Tulips"), tx("Roses"), tx("Cosmos"), tx("Lilies"), tx("Mums"), tx("Pansies")];
 /// Crafting materials, all of them 30 to a slot.
 pub const MATERIALS: [&str; 18] = [
     "tree branch", "softwood", "wood", "hardwood", "bamboo piece", "young spring bamboo", "vine", "stone", "clay", "iron nugget", "gold nugget", "acorn",
@@ -413,9 +413,9 @@ fn parse_resident(d: &[u8], l: &Layout) -> TreeDoc {
 fn parse_island(d: &[u8], l: &Layout) -> TreeDoc {
     let [villagers, villager_size, weather, houses, house_size, turnips, fruit, flower, airport] = l.main[..] else { unreachable!("checked by a test") };
     let mut b = Builder::new(d);
-    b.named(&["Island", "Hemisphere"], weather, Kind::U8, &["Northern", "Southern"]);
+    b.named(&["Island", "Hemisphere"], weather, Kind::U8, &[tx("Northern"), tx("Southern")]);
     b.named(&["Island", "Airport colour"], airport, Kind::U8, &["Blue", "Yellow", "Orange", "Green"]);
-    let fruits: Vec<(String, u64)> = FRUITS.iter().map(|&f| (item_name(f), u64::from(f))).collect();
+    let fruits = FRUITS.map(|(name, f)| (name.to_string(), u64::from(f)));
     b.pick(&["Island", "Native fruit"], fruit, Kind::U16, &fruits);
     b.named(&["Island", "Native flower"], flower, Kind::U8, &FLOWERS);
 

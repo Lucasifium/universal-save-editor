@@ -72,7 +72,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let have = keys(cx, &owned);
     if !have.is_empty() {
         panel(ui, tr("Unlocked shells, weapons and seals"), |ui| {
-            for (title, group) in [tr("Weapons"), tr("Sidearms"), tr("Shells"), tr("Seals")].into_iter().zip(EQUIPMENT) {
+            for (title, group) in [tr("Weapons"), tr("Sidearms"), tr("Playable shells"), tr("Seals")].into_iter().zip(EQUIPMENT) {
                 let here: Vec<&(&str, &str)> = group.iter().filter(|e| have.iter().any(|h| h == e.0)).collect();
                 if here.is_empty() {
                     continue;

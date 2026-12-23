@@ -26,7 +26,8 @@ fn tab(id: i32) -> usize {
 }
 
 pub fn blueprints(ui: &mut Ui, cx: &mut GameCtx) {
-    let things: Vec<Thing> = GADGETS.iter().map(|(id, name)| ((*name).into(), name.to_string(), tab(*id))).collect();
+    let offered = cx.tree.and_then(|t| t.choices("/Blueprints")).unwrap_or_default();
+    let things: Vec<Thing> = GADGETS.iter().filter(|(_, name)| offered.iter().any(|o| o == name)).map(|(id, name)| ((*name).into(), name.to_string(), tab(*id))).collect();
     let t = Ticks {
         title: "Blueprints",
         key: "Blueprints",

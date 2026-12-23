@@ -635,4 +635,11 @@ mod tests {
             }
         }
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("undertale()", undertale().as_bytes(), 30);
+        crate::edit_fuzz::edits_hold("deltarune(true)", deltarune(true).as_bytes(), 30);
+    }
 }

@@ -1,5 +1,5 @@
 name = "Starpoint Gemini 2"
-tab = "Captain"
+tab = "Ship's captain"
 accent = [70, 130, 190]
 kind = "Starpoint Gemini 2 save"
 markers = ["/Player/Credits", "/Player/SkillPoint", "/Player/PerkPoint"]
@@ -11,7 +11,7 @@ tiles = [
 ]
 
 [[sections]]
-title = "Captain"
+title = "Ship's captain"
 rows = [
     ["Credits", "/Player/Credits"],
     ["Experience", "/Player/Experience"],

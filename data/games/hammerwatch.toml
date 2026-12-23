@@ -1,0 +1,37 @@
+name = "Hammerwatch"
+tab = "Players"
+accent = [200, 90, 60]
+kind = "Hammerwatch save"
+markers = ["/Players", "/Game/Difficulty"]
+subtitle = '''<name>.hws from the saves folder in the game's folder. Each player's class, money, lives, health, mana and potion, the difficulty and the modifiers. Close the game first.'''
+
+[[tables]]
+title = "Players"
+path = "/Players"
+name = []
+cols = [
+    ["Class", "/Class"],
+    ["Money", "/Money"],
+    ["Lives", "/Lives"],
+    ["Health", "/Health"],
+    ["Mana", "/Mana"],
+    ["Potion", "/Potion"],
+    ["Deaths", "/Deaths"],
+]
+
+[[sections]]
+title = "Game"
+rows = [
+    ["Difficulty", "/Game/Difficulty"],
+    ["No extra lives", "/Modifiers/No extra lives"],
+    ["1 HP", "/Modifiers/1 HP"],
+    ["Shared HP", "/Modifiers/Shared HP"],
+    ["No HP pickups", "/Modifiers/No HP pickups"],
+    ["No mana regeneration", "/Modifiers/No mana regeneration"],
+    ["Reverse HP regeneration", "/Modifiers/Reverse HP regeneration"],
+    ["Infinite lives", "/Modifiers/Infinite lives"],
+    ["HP regeneration", "/Modifiers/HP regeneration"],
+    ["Double damage", "/Modifiers/Double damage"],
+    ["Double lives", "/Modifiers/Double lives"],
+    ["5x mana regeneration", "/Modifiers/5x mana regeneration"],
+]

@@ -127,7 +127,10 @@ pub(super) fn show(ui: &mut Ui, cx: &mut GameCtx, i: u16, li: usize, l: &List) {
                 }
             });
         });
-        ui.weak(tr("A ticked entry is owned. Ticking adds it as if just found; unticking takes it out of the save."));
+        // A list that is only shown says why instead.
+        let locked = rows.first().map_or("", |r| r.locked);
+        let shown_only = !locked.is_empty() && rows.iter().all(|r| r.locked == locked);
+        ui.weak(if shown_only { locked } else { tr("A ticked entry is owned. Ticking adds it as if just found; unticking takes it out of the save.") });
     });
 }
 
