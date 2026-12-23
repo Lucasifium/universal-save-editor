@@ -1,5 +1,5 @@
 //! How-to guides for the game engines whose saves look alike from game to game (Ren'Py, RPG Maker,
-//! Unity, Unreal Engine and Godot). A guide is a block of the game's page when the catalog has
+//! Unity, Unreal Engine, Godot and others). A guide is a block of the game's page when the catalog has
 //! an entry for the engine, and a page of its own (Unreal Engine, Godot) when it has not.
 
 pub(super) struct Guide {
@@ -127,6 +127,180 @@ pub(super) const GUIDES: &[Guide] = &[
         faq: &[],
     },
     Guide {
+        game: Some("RPG Maker 2000 / 2003 games"),
+        engine: "RPG Maker 2000 and 2003",
+        anchor: "rpg-maker-2000-guide",
+        slug: "",
+        title: "",
+        desc: "",
+        lead: "",
+        blurb: "RPG Maker 2000 and 2003: the Save01.lsd files, the party, variables and switches.",
+        where_rows: &[("Windows", r"<game folder>\Save01.lsd")],
+        body: r#"<p>Games made with RPG Maker 2000 or 2003 keep their saves in the game's folder, next to <code>RPG_RT.exe</code>. One guide covers them all, because they save the same way.</p>
+<h3>The files</h3>
+<ul>
+<li><code>Save01.lsd</code>, <code>Save02.lsd</code> and so on, one for each slot.</li>
+<li><code>RPG_RT.ldb</code> and <code>RPG_RT.lmt</code> are the game's database and map list. They are not saves, but the editor reads the names from them.</li>
+</ul>
+<h3>What can be changed</h3>
+<ul>
+<li><strong>The party.</strong> Gold, steps, battles, victories, defeats and escapes.</li>
+<li><strong>Characters.</strong> Name, level, experience, HP, MP, stat bonuses, equipment and skills.</li>
+<li><strong>Items.</strong> Change how many you carry, remove an entry or add one.</li>
+<li><strong>Variables and switches.</strong> The game's own story counters and flags.</li>
+</ul>
+<h3>Things to know</h3>
+<ul>
+<li>Keep the save in the game's folder while you edit, so the editor can show names instead of numbers. If it is somewhere else, use <em>Tools &rsaquo; Locate game data folder</em>.</li>
+<li>Switches and variables drive the story. Change one at a time and keep a backup.</li>
+<li>Close the game before you edit, then load the slot from the game's load screen.</li>
+</ul>"#,
+        faq: &[],
+    },
+    Guide {
+        game: Some("Twine games (SugarCube)"),
+        engine: "Twine (SugarCube)",
+        anchor: "twine-guide",
+        slug: "",
+        title: "",
+        desc: "",
+        lead: "",
+        blurb: "Twine games made with SugarCube: exported save files and story variables.",
+        where_rows: &[("Any system", "The file you export from the game\'s Saves menu, usually in Downloads")],
+        body: r#"<p>Many text games are made with Twine and its SugarCube format. They usually keep saves in the browser, where there is no file to open, so export one first from the game's <em>Saves</em> menu (<em>Save to disk</em>).</p>
+<h3>What can be changed</h3>
+<ul>
+<li>The story's variables as they were at the moment you saved: numbers such as money or stats, true/false flags, text and lists.</li>
+<li>Values that look like money and the like are listed first, and a filter finds the rest by name.</li>
+</ul>
+<h3>Loading the edited save</h3>
+<ol>
+<li>Edit the exported file and save it.</li>
+<li>In the game, open the <em>Saves</em> menu and choose <em>Load from disk</em>.</li>
+</ol>
+<p>Variable names come from the game's author, so they differ from game to game.</p>"#,
+        faq: &[],
+    },
+    Guide {
+        game: Some("TyranoScript and TyranoBuilder games"),
+        engine: "TyranoScript and TyranoBuilder",
+        anchor: "tyranoscript-guide",
+        slug: "",
+        title: "",
+        desc: "",
+        lead: "",
+        blurb: "TyranoScript visual novels: story variables, save slots, gallery and endings.",
+        where_rows: &[("Windows", r"<game folder>\<game>_tyrano_data.sav and <game>_sf.sav")],
+        body: r#"<p>TyranoScript and TyranoBuilder games keep their saves as <code>.sav</code> files, usually in the game's own folder.</p>
+<h3>The files</h3>
+<ul>
+<li><code>&lt;game&gt;_tyrano_data.sav</code> holds the save slots, and <code>&lt;game&gt;_tyrano_quick_save.sav</code> the quick save.</li>
+<li><code>&lt;game&gt;_sf.sav</code> holds what every slot shares, including the gallery and the endings you have seen.</li>
+</ul>
+<h3>What can be changed</h3>
+<ul>
+<li>The story variables of each slot: numbers, true/false flags, text and lists.</li>
+<li>In the shared file, the variables all slots use, with a button that turns on the flags named after endings or the gallery.</li>
+</ul>
+<h3>Things to know</h3>
+<ul>
+<li>Close the game before you edit, and keep the backup the editor makes.</li>
+<li>A true/false flag can skip or repeat a scene, so change one at a time.</li>
+</ul>"#,
+        faq: &[],
+    },
+    Guide {
+        game: Some("Naninovel games"),
+        engine: "Naninovel",
+        anchor: "naninovel-guide",
+        slug: "",
+        title: "",
+        desc: "",
+        lead: "",
+        blurb: "Naninovel visual novels: the Saves folder in LocalLow, variables and unlocks.",
+        where_rows: &[("Windows", r"%USERPROFILE%\AppData\LocalLow\<company>\<game>\Saves")],
+        body: r#"<p>Naninovel is a visual novel system for Unity. Its saves sit in a <code>Saves</code> folder under <code>LocalLow</code>.</p>
+<h3>The files</h3>
+<ul>
+<li><code>GameSave001.nson</code> (or <code>.json</code>), one for each slot, and quick saves named <code>GameQuickSave001</code>.</li>
+<li><code>GlobalSave.nson</code> holds what every slot shares, including unlocked gallery pictures and endings.</li>
+</ul>
+<h3>What can be changed</h3>
+<ul>
+<li>The story's variables: numbers, true/false flags and text.</li>
+<li>Values the game keeps in its own parts, such as an inventory, when the save holds them.</li>
+<li>In the shared file, unlocked items, with a button that unlocks everything listed.</li>
+</ul>
+<h3>Things to know</h3>
+<ul>
+<li>Close the game before you edit, and load the slot from the game's load screen.</li>
+<li>Variable names come from the game's author, so they differ from game to game.</li>
+</ul>"#,
+        faq: &[],
+    },
+    Guide {
+        game: None,
+        engine: "GameMaker",
+        anchor: "gamemaker-guide",
+        slug: "gamemaker-save-editor",
+        title: "GameMaker Save Editor | Universal Save Editor",
+        desc: "Free, offline save editor for GameMaker games: open INI, JSON and ds_map saves, change values by name and back up first.",
+        lead: "Games made with GameMaker often keep their progress in INI or JSON text, sometimes with whole lists and maps packed into long rows of letters and numbers. Universal Save Editor unpacks those and shows each value by name.",
+        blurb: "GameMaker: where saves live, INI and JSON files and packed ds_map text.",
+        where_rows: &[
+            ("Windows", r"%LOCALAPPDATA%\<game>"),
+            ("Linux", "~/.config/<game>"),
+            ("macOS", "~/Library/Application Support/<company and game>"),
+        ],
+        body: r#"<h2>Finding the folder</h2>
+<p>Most GameMaker games save to a folder named after the game under <code>%LOCALAPPDATA%</code>. Sort the files by date and pick the one that changed when you last saved.</p>
+<h2>What the editor opens</h2>
+<ul>
+<li><strong>INI and JSON files</strong>, shown as named values.</li>
+<li><strong>Packed lists and maps.</strong> Long strings of hexadecimal from <code>ds_map_write</code>, <code>ds_list_write</code> and <code>ds_grid_write</code> open as ordinary entries, whether they are a whole file, lines of a text file or values in an INI file.</li>
+<li><strong>Anything else.</strong> Other text files open as text, and binary files the editor doesn't know open in the hex view, where value search can find a number you know.</li>
+</ul>
+<h2>Things to know</h2>
+<ul>
+<li>Close the game before you edit, and keep the backup the editor makes.</li>
+<li>Some games add their own encryption or checksum. If the game refuses an edited save, restore the backup.</li>
+</ul>"#,
+        faq: &[
+            ("Which GameMaker games does it work with?", "Any whose save is INI, JSON or one of the packed formats above. Unknown binary formats open in the hex view with value search."),
+            ("My save is a long line of letters and numbers. Is that a problem?", "Usually not. That is how GameMaker stores a list or a map, and the editor opens it as named entries."),
+        ],
+    },
+    Guide {
+        game: None,
+        engine: "KiriKiri",
+        anchor: "kirikiri-guide",
+        slug: "kirikiri-save-editor",
+        title: "KiriKiri Save Editor | Universal Save Editor",
+        desc: "Free, offline save editor for KiriKiri and KAG visual novels: open .ksd and .kdt saves, change the values and back up first.",
+        lead: "KiriKiri and its KAG script system run many visual novels. Their <code>.ksd</code> and <code>.kdt</code> saves look like noise in a text editor. Universal Save Editor unpacks them and shows the values by name.",
+        blurb: "KiriKiri and KAG visual novels: the savedata folder and .ksd and .kdt files.",
+        where_rows: &[
+            ("Windows", r"<game folder>\savedata"),
+            ("Some games", r"Documents\<publisher>\<game>"),
+        ],
+        body: r#"<h2>The files</h2>
+<ul>
+<li><code>datasu.ksd</code> and <code>datasc.ksd</code> usually hold what every slot shares, such as settings and unlocks.</li>
+<li><code>data0.kdt</code> (or <code>.bmp</code>) and so on are the save slots. Some slot files start with a small picture for the load screen, which the editor keeps as it was.</li>
+</ul>
+<h2>What can be changed</h2>
+<p>The values the game's scripts saved: flags, counters, names and lists. The editor reads plain, scrambled and compressed files and writes each back the same way.</p>
+<h2>Things to know</h2>
+<ul>
+<li>Close the game before you edit, and keep the backup the editor makes.</li>
+<li>In one of the two scrambled styles a few characters can't be stored. The editor tells you instead of writing a broken file.</li>
+</ul>"#,
+        faq: &[
+            ("Why does my .ksd file look like nonsense?", "KiriKiri can scramble or compress its saves. The editor undoes that when it opens the file and redoes it when you save."),
+            ("Which value unlocks the gallery?", "It depends on the game. Look in the shared .ksd file for names with words like cg, gallery or ending, or compare a save from before and after an unlock."),
+        ],
+    },
+    Guide {
         game: Some("Unity games (PlayerPrefs)"),
         engine: "Unity",
         anchor: "unity-guide",
@@ -150,6 +324,7 @@ pub(super) const GUIDES: &[Guide] = &[
 <li><strong>JSON or XML text.</strong> Opens as a list of named values.</li>
 <li><strong>.NET BinaryFormatter</strong> (<code>.dat</code>, <code>.sav</code> and similar). Opens as a tree of the game's own objects, with numbers and text editable.</li>
 <li><strong>Easy Save 3</strong> (<code>.es3</code>), a very common save plugin. It is JSON, sometimes encrypted with AES and compressed with gzip. The editor tries the plugin's default password by itself; if the game uses its own, enter it in <em>Tools &rsaquo; Decrypt with password</em>.</li>
+<li><strong>Odin Serializer, Adventure Creator and Naninovel</strong> saves. Open with their values by name.</li>
 <li><strong>Anything else.</strong> A file the editor doesn't recognize opens as raw data, where value search can find a number you know.</li>
 </ul>
 <h3>Things to know</h3>

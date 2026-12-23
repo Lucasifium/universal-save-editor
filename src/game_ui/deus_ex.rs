@@ -104,6 +104,9 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             });
         } else {
             panel(ui, "Skills", |ui| {
+                if keys(cx, "/Skills").is_empty() {
+                    ui.label(tr("None trained."));
+                }
                 rows(ui, cx, "/Skills", "dx_skills");
                 if live {
                     ui.weak(tr("Untrained skills aren't written in the save, so they can't be raised here (spend skill points in the game)."));

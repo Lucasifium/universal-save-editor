@@ -1,0 +1,59 @@
+name = "SimCity 2000"
+tab = "City"
+accent = [70, 130, 90]
+kind = "SimCity 2000 city"
+markers = ["/City/Money", "/Ordinances/1% Sales Tax"]
+subtitle = '''A .SC2 file from the CITIES folder. Money, taxes, demand, department funding and ordinances. Close the game first.'''
+tiles = [
+    ["Money", "/City/Money"],
+    ["Population", "/City/Population"],
+    ["Year", "/City/Year"],
+]
+
+[[sections]]
+title = "City"
+rows = [
+    ["Name", "/City/Name"],
+    ["Money", "/City/Money"],
+    ["Difficulty", "/City/Difficulty"],
+    ["No disasters", "/City/No disasters"],
+]
+
+[[sections]]
+title = "Tax rates"
+rows = [
+    ["Residential", "/Taxes/Residential"],
+    ["Commercial", "/Taxes/Commercial"],
+    ["Industrial", "/Taxes/Industrial"],
+]
+
+[[sections]]
+title = "Demand"
+rows = [
+    ["Residential", "/Demand/Residential"],
+    ["Commercial", "/Demand/Commercial"],
+    ["Industrial", "/Demand/Industrial"],
+]
+
+[[sections]]
+title = "Funding (%)"
+rows = [
+    ["Police", "/Funding/Police"],
+    ["Fire", "/Funding/Fire"],
+    ["Health", "/Funding/Health"],
+    ["Schools", "/Funding/Schools"],
+    ["Colleges", "/Funding/Colleges"],
+    ["Roads", "/Funding/Roads"],
+    ["Highways", "/Funding/Highways"],
+    ["Bridges", "/Funding/Bridges"],
+    ["Rail", "/Funding/Rail"],
+    ["Subway", "/Funding/Subway"],
+    ["Tunnels", "/Funding/Tunnels"],
+]
+
+[[tables]]
+title = "Ordinances"
+path = "/Ordinances"
+cols = [
+    ["In force", "/In force"],
+]

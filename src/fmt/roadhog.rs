@@ -311,4 +311,10 @@ mod tests {
         assert_eq!(out, SAMPLE.replace("3157", "5").replace("1451541.0", "99.0").replace("On = true", "On = false"));
         assert!(parse(&out.into_bytes()).is_ok());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("SAMPLE", SAMPLE.as_bytes(), 30);
+    }
 }

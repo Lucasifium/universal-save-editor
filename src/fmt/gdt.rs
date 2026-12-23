@@ -244,4 +244,11 @@ mod tests {
         println!("{}", doc.view);
         assert_eq!(doc.to_bytes().unwrap(), d, "unchanged open writes the file back byte for byte");
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("SLOT", SLOT.as_bytes(), 30);
+        crate::edit_fuzz::edits_hold("SUMMARY", SUMMARY.as_bytes(), 30);
+    }
 }

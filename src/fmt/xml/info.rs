@@ -119,4 +119,11 @@ mod tests {
         std::fs::remove_dir_all(d.parent().unwrap()).unwrap();
         assert!(c.is_empty());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("MAIN", MAIN.as_bytes(), 30);
+        crate::edit_fuzz::edits_hold("INFO", INFO.as_bytes(), 30);
+    }
 }

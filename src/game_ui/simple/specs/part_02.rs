@@ -91,7 +91,7 @@ pub(super) const RE5: Spec = Spec {
     subtitle: "savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features. The costumes, screen filters, infinite ammo and library files bought can be ticked here (figures are not).",
     tiles: &[("Money", "/Save/Money"), ("Exchange points", "/Save/Exchange points")],
     sections: &[
-        Section { title: "This save", rows: &[("Money", "/Save/Money"), ("Exchange points", "/Save/Exchange points"), ("Saved", "/Save/Saved")] },
+        Section { title: "Saved game", rows: &[("Money", "/Save/Money"), ("Exchange points", "/Save/Exchange points"), ("Saved", "/Save/Saved")] },
         Section {
             title: "Costumes",
             rows: &[
@@ -457,7 +457,7 @@ pub(super) const ORI: Spec = Spec {
                 ("Rapid Flame", "/Ability tree/Rapid Flame"),
             ],
         },
-        Section { title: "This save", rows: &[("Area", "/Save/Area"), ("Completion (%)", "/Save/Completion (%)"), ("Play time", "/Save/Play time")] },
+        Section { title: "Saved game", rows: &[("Area", "/Save/Area"), ("Completion (%)", "/Save/Completion (%)"), ("Play time", "/Save/Play time")] },
     ],
     lists: &[],
     tables: &[],
@@ -1184,7 +1184,7 @@ pub(super) const DRAKENSANG: Spec = Spec {
     accent: (176, 120, 70),
     kind: Some("SQLite database"),
     markers: &["/_Instance_PC/0/Stufe", "/_Instance_PC/0/UpgradeXP"],
-    subtitle: "savegame.dsa in a savegame_N folder (a SQLite database; the screenshot and .nfo beside it are not needed). Heroes with a party slot of 0 or more are in your party; the other rows are the characters in cutscenes and other places. Adventure points to spend are in \"Spendable AP\". Items and money are in the Tree.",
+    subtitle: "savegame.dsa in a savegame_N folder (a SQLite database; the screenshot and .nfo beside it are not needed). Heroes with a party slot of 0 or more are in your party; the other rows are the characters in cutscenes and other places. Adventure points to spend are in \"Spendable AP\"; a talent at -500 hasn't been learned. Items and money are in the Tree.",
     tiles: &[],
     sections: &[],
     lists: &[],
@@ -1198,9 +1198,9 @@ pub(super) const DRAKENSANG: Spec = Spec {
             ("Life", "/LE"), ("Endurance", "/AU"), ("Astral energy", "/AE"),
             ("Courage", "/MU"), ("Cleverness", "/KL"), ("Intuition", "/IN"), ("Charisma", "/CH"),
             ("Dexterity", "/FF"), ("Agility", "/GE"), ("Constitution", "/KO"), ("Strength", "/KK"),
-            ("Armbrust", "/TaArmbrust"), ("Dolche", "/TaDolche"), ("Fechtwaffen", "/TaFechtwaffen"), ("Hiebwaffen", "/TaHiebwaffen"), ("Saebel", "/TaSaebel"), ("Schwerter", "/TaSchwerter"), ("Speere", "/TaSpeere"), ("Staebe", "/TaStaebe"), ("Zw Hiebwaffen", "/TaZwHiebwaffen"), ("Zw Schwerter", "/TaZwSchwerter"), ("Raufen", "/TaRaufen"), ("Bogen", "/TaBogen"), ("Wurfwaffen", "/TaWurfwaffen"), ("Schleichen", "/TaSchleichen"), ("Selbstbeherrschung", "/TaSelbstbeherrschung"), ("Sinnenschaerfe", "/TaSinnenschaerfe"), ("Taschendiebstahl", "/TaTaschendiebstahl"), ("Zwergennase", "/TaZwergennase"), ("Fallenstellen", "/TaFallenstellen"), ("Pflanzenkunde", "/TaPflanzenkunde"), ("Tierkunde", "/TaTierkunde"), ("Wildnisleben", "/TaWildnisleben"), ("Magiekunde", "/TaMagiekunde"), ("Heilkunde Wunden", "/TaHeilkundeWunden"), ("Heilkunde Gift", "/TaHeilkundeGift"), ("Gassenwissen", "/TaGassenwissen"), ("Alchimie", "/TaAlchimie"), ("Bogenbau", "/TaBogenbau"), ("Schmieden", "/TaSchmieden"), ("Fallen Entschaerfen", "/TaFallenEntschaerfen"), ("Schloesser", "/TaSchloesser"), ("Feilschen", "/TaFeilschen"), ("Etikette", "/TaEtikette"), ("Einschuechtern", "/TaEinschuechtern"), ("Betoeren", "/TaBetoeren"), ("Ueberreden", "/TaUeberreden"), ("Menschenkenntnis", "/TaMenschenkenntnis"), ("rget Size", "/TargetSize"), ("rget Entity Id", "/TargetEntityId"),
+            ("Crossbows", "/TaArmbrust"), ("Daggers", "/TaDolche"), ("Fencing weapons", "/TaFechtwaffen"), ("Blunt weapons", "/TaHiebwaffen"), ("Sabers", "/TaSaebel"), ("Swords", "/TaSchwerter"), ("Spears", "/TaSpeere"), ("Staves", "/TaStaebe"), ("Two-handed blunt weapons", "/TaZwHiebwaffen"), ("Two-handed swords", "/TaZwSchwerter"), ("Brawling", "/TaRaufen"), ("Bows", "/TaBogen"), ("Throwing weapons", "/TaWurfwaffen"), ("Sneak", "/TaSchleichen"), ("Self-control", "/TaSelbstbeherrschung"), ("Perception", "/TaSinnenschaerfe"), ("Pickpocket", "/TaTaschendiebstahl"), ("Dwarfnose", "/TaZwergennase"), ("Set traps", "/TaFallenstellen"), ("Plant lore", "/TaPflanzenkunde"), ("Animal lore", "/TaTierkunde"), ("Survival", "/TaWildnisleben"), ("Arcane lore", "/TaMagiekunde"), ("Treat wounds", "/TaHeilkundeWunden"), ("Treat poison", "/TaHeilkundeGift"), ("Streetwise", "/TaGassenwissen"), ("Alchemy", "/TaAlchimie"), ("Bowmaking", "/TaBogenbau"), ("Blacksmithing", "/TaSchmieden"), ("Disarm traps", "/TaFallenEntschaerfen"), ("Pick locks", "/TaSchloesser"), ("Haggle", "/TaFeilschen"), ("Etiquette", "/TaEtikette"), ("Intimidate", "/TaEinschuechtern"), ("Seduce", "/TaBetoeren"), ("Fast talk", "/TaUeberreden"), ("Human nature", "/TaMenschenkenntnis"),
         ],
-        names: &[],
+        names: &[("pc_buddy_halbelfe", "Half-elf"), ("pc_buddy_magier", "Mage"), ("pc_cuano", "Cuano"), ("pc_forgrimm", "Forgrimm"), ("pc_ardo", "Ardo"), ("pc_rhulana", "Rhulana"), ("pc_dranor", "Dranor"), ("pc_traldar", "Traldar"), ("pc_gladys", "Gladys")],
     }],
 };
 
@@ -1388,7 +1388,7 @@ pub(super) const WANDERING_SWORD: Spec = Spec {
     subtitle: "<n>.sav, one file per save. Your money and play time. Close the game first.",
     tiles: &[("Money", "/Money")],
     sections: &[Section {
-        title: "This save",
+        title: "Saved game",
         rows: &[
             ("Money", "/Money"),
             ("Play time (seconds)", "/SaveGameTime"), ("Difficulty", "/DifficultyMode"),

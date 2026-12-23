@@ -1,0 +1,15 @@
+name = "Shrek 2: The Game"
+tab = "Shrek"
+accent = [110, 160, 50]
+kind = "Shrek 2 save"
+markers = ["/Player/Coins"]
+subtitle = '''A .usa file from the Save folder. Coins. Close the game first.'''
+tiles = [
+    ["Coins", "/Player/Coins"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Coins", "/Player/Coins"],
+]

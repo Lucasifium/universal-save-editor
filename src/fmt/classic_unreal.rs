@@ -38,7 +38,24 @@ const AMMO: &str = "AmmoAmount";
 /// The items beyond the first.
 const COPIES: &str = "NumCopies";
 
-const GAMES: [Game; 8] = [
+const GAMES: [Game; 13] = [
+    Game {
+        kind: "Land of the Dead: Road to Fiddler's Green save",
+        versions: 126..=126,
+        player: &["JackSlade"],
+        values: &[],
+        carried: &[
+            ("Ammo", tx("Glock"), "GlockAmmunition", AMMO, Is(36)),
+            ("Ammo", "Revolver", "RevolverAmmunition", AMMO, Is(30)),
+            ("Ammo", "Shotgun", "ShotGunAmmunition", AMMO, Is(30)),
+            ("Ammo", "Hunting rifle", "RifleAmmunition", AMMO, Is(60)),
+            ("Ammo", "Sniper rifle", "SniperAmmunition", AMMO, Is(100)),
+            ("Ammo", "M16", "M16Ammunition", AMMO, Is(77)),
+            ("Ammo", "Grenades", "GrenadeAmmunition", AMMO, Is(4)),
+            ("Ammo", "Molotov cocktails", "MolotovAmmunition", AMMO, Is(10)),
+        ],
+        owned: true,
+    },
     Game {
         kind: "Unreal save",
         versions: 61..=69,
@@ -172,6 +189,25 @@ const GAMES: [Game; 8] = [
         carried: &[],
         owned: true,
     },
+    // The most of each is what a finished save holds.
+    Game {
+        kind: "Harry Potter and the Chamber of Secrets save",
+        versions: 70..=79,
+        player: &["harry"],
+        values: &[],
+        carried: &[
+            ("Player", "Health", "StatusItemHealth", "nCount", In("nCurrCountPotential", 200)),
+            ("Player", "Bertie Bott's Beans", "StatusItemJellybeans", "nCount", Is(1531)),
+            ("Player", "Wiggenweld potions", "StatusItemWiggenwell", "nCount", Is(14)),
+            ("Player", "Wiggentree bark", "StatusItemWiggenBark", "nCount", Is(9)),
+            ("Player", "Flobberworm mucus", "StatusItemFlobberMucus", "nCount", Is(2)),
+            ("House points", "Gryffindor", "StatusItemGryffindorPts", "nCount", Is(839)),
+            ("House points", "Slytherin", "StatusItemSlytherinPts", "nCount", Is(839)),
+            ("House points", "Hufflepuff", "StatusItemHufflePuffPts", "nCount", Is(839)),
+            ("House points", "Ravenclaw", "StatusItemRavenclawPts", "nCount", Is(839)),
+        ],
+        owned: false,
+    },
     Game {
         kind: "Harry Potter and the Prisoner of Azkaban save",
         versions: 120..=129,
@@ -182,6 +218,44 @@ const GAMES: [Game; 8] = [
             ("Player", "Pumpkin Pasties", "PumpkinPastyCollection", "iNumItems", Is(300)),
             ("Player", "Cauldron Cakes", "CauldronCakeCollection", "iNumItems", Is(100)),
         ],
+        owned: false,
+    },
+    Game {
+        kind: "Shrek 2 save",
+        versions: 120..=129,
+        player: &["Shrek"],
+        values: &[],
+        carried: &[("Player", "Coins", "CoinCollection", "iNumItems", Is(999))],
+        owned: false,
+    },
+    // The profile of the single-player tournament.
+    Game {
+        kind: "Unreal Tournament 2004 save",
+        versions: 126..=128,
+        player: &["UT2K4GameProfile"],
+        values: &[
+            ("Credits", "Balance", 0, Is(999_999)),
+            (tx("Kills"), "Kills", 0, Is(99_999)),
+            (tx("Deaths"), "Deaths", 0, Is(99_999)),
+            (tx("Goals"), "Goals", 0, Is(99_999)),
+            (tx("Wins"), "Wins", 0, Is(99_999)),
+            (tx("Matches"), "Matches", 0, Is(99_999)),
+        ],
+        carried: &[],
+        owned: false,
+    },
+    Game {
+        kind: "Unreal Tournament 2003 save",
+        versions: 118..=122,
+        player: &["UT2003GameProfile"],
+        values: &[
+            (tx("Kills"), "Kills", 0, Is(99_999)),
+            (tx("Deaths"), "Deaths", 0, Is(99_999)),
+            (tx("Goals"), "Goals", 0, Is(99_999)),
+            (tx("Wins"), "Wins", 0, Is(99_999)),
+            (tx("Matches"), "Matches", 0, Is(99_999)),
+        ],
+        carried: &[],
         owned: false,
     },
 ];
@@ -259,7 +333,7 @@ fn show(b: &mut Builder, d: &[u8], path: &[&str], props: &[Prop], name: &str, lo
         Is(most) => most,
         In(name, or) => number(props, name).and_then(|(p, kind)| super::fields::read(d, p.at, kind, false)?.as_f64()).map_or(or, |v| v as i64),
     };
-    if !(1..=99_999).contains(&most) {
+    if !(1..=999_999).contains(&most) {
         return;
     }
     if name == COPIES {
