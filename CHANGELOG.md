@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Faint text, chips and dialogs are easier to read in both themes, maps can be moved and zoomed from the keyboard, and screen readers now name the items in inventory grids.
 - Narita Boy: new screen for health, abilities and keys.
 - Tunche: new screen for shards, charges and every hero's coins and experience.
 - Frostpunk 2: new screen for the stockpiles of the city and the colonies.
