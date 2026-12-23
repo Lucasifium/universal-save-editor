@@ -7,7 +7,7 @@
 //!   16 bytes. Key = the 32 hex characters of md5(password). The stored MD5 lets us
 //!   confirm a password is right.
 
-use aes::cipher::{block_padding::Pkcs7, AsyncStreamCipher, BlockDecrypt, BlockDecryptMut, BlockEncrypt, BlockEncryptMut, KeyInit, KeyIvInit};
+use aes::cipher::{block_padding::Pkcs7, consts::U16, inout::InOutBuf, AsyncStreamCipher, BlockDecrypt, BlockDecryptMut, BlockEncrypt, BlockEncryptMut, BlockSizeUser, KeyInit, KeyIvInit};
 use md5::{Digest, Md5};
 
 pub const ES3_DEFAULT_PASSWORD: &str = "password";
@@ -20,6 +20,13 @@ fn es3_key(password: &str, iv: &[u8]) -> [u8; 16] {
     let mut key = [0u8; 16];
     pbkdf2::pbkdf2_hmac::<sha1::Sha1>(password.as_bytes(), iv, 100, &mut key);
     key
+}
+
+/// Decrypts whole 16-byte blocks, each on its own (ECB). Many at once is several times faster than one
+/// by one. A shorter end stays as it is.
+pub fn decrypt_blocks<C: BlockDecrypt + BlockSizeUser<BlockSize = U16>>(cipher: &C, d: &mut [u8]) {
+    let (blocks, _) = InOutBuf::from(d).into_chunks();
+    cipher.decrypt_blocks_inout(blocks);
 }
 
 pub fn es3_decrypt(data: &[u8], password: &str) -> Option<(Vec<u8>, Vec<u8>)> {
@@ -255,9 +262,7 @@ pub fn hollow_knight_decrypt(data: &[u8]) -> Option<Vec<u8>> {
         return None;
     }
     let cipher = aes::Aes256::new(HK_KEY.into());
-    for block in buf.chunks_exact_mut(16) {
-        cipher.decrypt_block(block.into());
-    }
+    decrypt_blocks(&cipher, &mut buf);
     let pad = *buf.last()? as usize;
     if !(1..=16).contains(&pad) || buf[buf.len() - pad..].iter().any(|&b| b as usize != pad) {
         return None;

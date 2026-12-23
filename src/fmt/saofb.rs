@@ -203,9 +203,7 @@ pub fn unpack(d: &[u8]) -> Option<(Vec<u8>, Vec<u8>)> {
     let n = d.len() / 16 * 16;
     let c = cipher();
     let mut plain = d[..n].to_vec();
-    for blk in plain.chunks_exact_mut(16) {
-        c.decrypt_block(GenericArray::from_mut_slice(blk));
-    }
+    super::crypto::decrypt_blocks(&c, &mut plain);
     looks(&plain).then(|| (d[n..].to_vec(), plain))
 }
 

@@ -3690,9 +3690,19 @@ fn peel_xor(data: &[u8], json: &JsonOnce) -> Option<(u8, Vec<u8>)> {
         if k == 0 {
             continue;
         }
-        // The start tells for most files, without going through all of a big one.
+        // The start tells for most files, without going through all of a big one: neither JSON nor
+        // XML has control characters, an object starts with a name and so does an XML tag.
         let start: Vec<u8> = data.iter().take(4096).map(|b| b ^ k).collect();
-        if std::str::from_utf8(&start).is_err_and(|e| e.error_len().is_some()) {
+        let fits = match target {
+            b'{' => start[1..].iter().find(|c| !c.is_ascii_whitespace()).is_none_or(|c| matches!(c, b'"' | b'}')),
+            // Deeper than the JSON reader goes.
+            b'[' => start.len() < 200 || start[..200].iter().any(|&c| c != b'['),
+            _ => start[1] > b' ' && !b"</>=".contains(&start[1]),
+        };
+        if start.iter().any(|&c| c < b' ' && !(b'\t'..=b'\r').contains(&c))
+            || !fits
+            || std::str::from_utf8(&start).is_err_and(|e| e.error_len().is_some())
+        {
             continue;
         }
         let plain: Vec<u8> = data.iter().map(|b| b ^ k).collect();
