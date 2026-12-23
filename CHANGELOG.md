@@ -337,7 +337,7 @@
 - Unreal Gold, Unreal II, Rune Classic, Postal 2, Clive Barker's Undying and Star Wars: Republic Commando: new screens for health, ammo and what you carry.
 - Harry Potter and the Philosopher's Stone and The Prisoner of Azkaban: new screens for beans, sweets and house points.
 - Jagged Alliance 2: new screen for money, also for Wildfire saves.
-- Theme Hospital: new screen for hospital's money.
+- Theme Hospital: new screen for the hospital's money.
 - True Crime: New York City: new screen for money.
 - Dark Messiah of Might and Magic: new screen for skill points, health, stamina and arrows.
 - Return to Castle Wolfenstein: new screen for health, armor, ammo and weapons.
