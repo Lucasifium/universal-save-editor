@@ -481,7 +481,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Gloomhaven | *Party*: each mercenary's gold, experience, level and perk points, the prosperity, reputation and party gold. |
 | God of War (2018) | *Kratos*: every save in `game.sav` (newest first, by title and date): XP, hacksilver, every resource and Yggdrasil's dew, and the equipment each save owns. Armour, pommels and talismans it doesn't have yet can be added at their base level. |
 | God of War Ragnarök | *Kratos*: XP for Kratos, Atreus and Freya, hacksilver and divine ashes, resources, Yggdrasil's dew, health and rage, and the level of every weapon, armour piece, attachment, shield and relic. New armour, shields and attachments can be added at any level, using a piece of the same type you own as the model. Campaign saves only. |
-| Gods Will Fall | *Warriors*: vigour, strength, speed and throwing damage of every warrior. |
+| Gods Will Fall | *Warriors*: vigour, speed and throwing damage of every warrior. |
 | Gotham Knights | *Heroes*: ability points and experience of all four heroes, and salvage. |
 | Gothic | *Hero*: experience, learning points, health, mana, strength, dexterity, critical hit chance with each kind of weapon, lockpicking and pickpocketing risk, magic circle and item counts, from the file of the world you are in (`WORLD.SAV` and others). `SAVEDAT.SAV` opens too, with chapter, quest, story and dialogue flags. |
 | Gothic 3 | *Hero*: gold, level, experience, learning points, life energy, endurance, mana, the six attributes and protection against weapons and elements, also for Forsaken Gods. |

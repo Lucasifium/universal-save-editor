@@ -65739,8 +65739,8 @@ Gorlek Ore
 Shard slots
 = 파편 칸
 
-DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.
-= %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>의 DATA. 모든 전사의 활력, 힘, 속도, 투척 피해. 먼저 게임을 종료하세요.
+DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, speed and throwing damage of every warrior. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>의 DATA. 모든 전사의 활력, 속도, 투척 피해. 먼저 게임을 종료하세요.
 
 Game screen: vigour, strength, speed and throwing damage of every warrior
 = 게임 화면: 모든 전사의 활력, 힘, 속도, 투척 피해

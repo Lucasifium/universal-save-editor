@@ -64592,8 +64592,8 @@ Gorlek Ore
 Shard slots
 = Ranuras de fragmentos
 
-DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.
-= DATA de %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigor, fuerza, velocidad y daño al lanzar de cada guerrero. Cierra primero el juego.
+DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, speed and throwing damage of every warrior. Close the game first.
+= DATA de %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigor, velocidad y daño al lanzar de cada guerrero. Cierra primero el juego.
 
 Game screen: vigour, strength, speed and throwing damage of every warrior
 = Pantalla del juego: vigor, fuerza, velocidad y daño al lanzar de cada guerrero

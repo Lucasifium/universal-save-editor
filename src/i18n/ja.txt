@@ -64589,8 +64589,8 @@ Gorlek Ore
 Shard slots
 = 欠片の枠
 
-DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.
-= %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id> の DATA。各戦士の活力、筋力、速さ、投げダメージ。先にゲームを終了してください。
+DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, speed and throwing damage of every warrior. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id> の DATA。各戦士の活力、速さ、投げダメージ。先にゲームを終了してください。
 
 Game screen: vigour, strength, speed and throwing damage of every warrior
 = ゲーム画面: 各戦士の活力、筋力、速さ、投げダメージ
