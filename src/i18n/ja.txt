@@ -36922,9 +36922,6 @@ none found
 {0} {1} not changed, the save can't hold that: {2}
 = {0} {1} 件は変更されませんでした（セーブデータに入らない値です）：{2}
 
-Words in any order work ("witcher 3" or "3 witcher"), and so do short names made from the initials of the name with its numbers, such as bg3, gta5 or ff7.
-= 単語は順序を問わず入力できます(「witcher 3」でも「3 witcher」でも可)。名前の頭文字と数字を並べた短い名前(bg3、gta5、ff7 など)も使えます。
-
 Show all {0}
 = {0} 件すべて表示
 
@@ -41764,9 +41761,6 @@ Click a save to open it. Nothing is written until you save, and the file on disk
 
 The badge beside each game says how far editing goes: Screen (a screen of its own), Values (every value by name) or Hex (find a number you know, then change it).
 = 各ゲームの横のバッジは編集できる範囲を示します：画面（専用の画面）、値（すべての値を名前で表示）、16進（知っている数値を探して変更）。
-
-Type part of a name, or short names such as bg3 or ff7; the letters holding a match open by themselves.
-= 名前の一部や bg3、ff7 のような略称を入力すると、該当する文字のグループが自動で開きます。
 
 Look through all the usual places on this computer again, for games added since.
 = このコンピューターのいつもの場所をもう一度すべて探し、その後に追加されたゲームを見つけます。
@@ -57015,6 +57009,61 @@ Watering Can
 5x mana regeneration
 = マナ自動回復5倍
 
+# More classic PC games
+
++2 Axe
+= 斧+2
+
++2 Bow
+= 弓+2
+
++2 Chain
+= チェイン+2
+
++2 Plate
+= プレート+2
+
++2 Sword
+= 剣+2
+
++4 Axe
+= 斧+4
+
++4 Bow
+= 弓+4
+
++4 Sword
+= 剣+4
+
+2-H Sword
+= 両手剣
+
+A .HDR file from the game's SaveGames folder (the .MM9 file of the same name holds the map). Gold, experience, attributes, skills, spells and items of your four characters. Close the game first.
+= ゲームのSaveGamesフォルダーにある.HDRファイル（同じ名前の.MM9ファイルにはマップが入っています）。4人のキャラクターのゴールド、経験値、能力値、スキル、呪文、アイテム。先にゲームを閉じてください。
+
+A DKSAVE0.SAV to DKSAVE99.SAV file from the game's SAVES folder. Money, bank notes, reputation, attributes and skills of your party. Close the game first.
+= ゲームのSAVESフォルダーにあるDKSAVE0.SAVからDKSAVE99.SAVのファイル。パーティーの所持金、銀行手形、評判、能力値、スキル。先にゲームを閉じてください。
+
+A PLAYER1.U1 to PLAYER4.U1 file from the game's folder. Hit points, coin, food, attributes, gems, weapons, armor and spells. Close the game first.
+= ゲームフォルダーにあるPLAYER1.U1からPLAYER4.U1のファイル。ヒットポイント、コイン、食料、能力値、宝石、武器、防具、呪文。先にゲームを閉じてください。
+
+A SAVE.001 file from the SAVES folder of the game. Gold, rations, attributes, skills, spells and backpacks of everyone who can join you. Close the game first.
+= ゲームのSAVESフォルダーにあるSAVE.001などのファイル。仲間になる全員のゴールド、携帯食、能力値、スキル、呪文、バックパック。先にゲームを閉じてください。
+
+A SAVEGAM0 to SAVEGAM9 file (.WL6, or .SOD from Spear of Destiny) from the game's folder. Lives, health, ammo, keys, weapon and score. Close the game first.
+= ゲームフォルダーにあるSAVEGAM0からSAVEGAM9のファイル（.WL6、Spear of Destinyでは.SOD）。残機、体力、弾薬、鍵、武器、スコア。先にゲームを閉じてください。
+
+A Savegame file, QuickSave or Sherwood from Savegame\\Profile_001 in the game's folder (not the ones ending in _t, those are pictures). Money for the ransom, clovers, and the health, skills and supplies of every man. Close the game first.
+= ゲームフォルダーのSavegame\\Profile_001にあるSavegame、QuickSave、Sherwoodのファイル（末尾が_tのものは画像です）。身代金の所持金、クローバー、仲間全員の体力、スキル、物資。先にゲームを閉じてください。
+
+A U8SAVE.000 file from the SAVEGAME folder of the game. Hit points, mana, strength, dexterity and intelligence of the Avatar. Close the game first.
+= ゲームのSAVEGAMEフォルダーにあるU8SAVE.000などのファイル。アバタールのヒットポイント、マナ、筋力、器用さ、知力。先にゲームを閉じてください。
+
+Added value
+= 追加値
+
+# SiN
+
 Playable shells
 = シェル
 
@@ -58595,6 +58644,348 @@ None trained.
 Apples
 = リンゴ
 
+Artifice
+= 細工
+
+Avatar
+= アバタール
+
+Backpack charges
+= バックパックのチャージ
+
+Bank notes
+= 銀行手形
+
+Bell of Courage
+= 勇気の鐘
+
+Best weapon
+= 最強の武器
+
+Blue gem
+= 青い宝石
+
+Book of Truth
+= 真実の書
+
+Candle of Love
+= 愛のキャンドル
+
+Coin
+= コイン
+
+Critical hit
+= クリティカルヒット
+
+Design 1
+= 設計1
+
+Design 2
+= 設計2
+
+Design 3
+= 設計3
+
+Design 4
+= 設計4
+
+Design 5
+= 設計5
+
+Design 6
+= 設計6
+
+Divine Favor
+= 神の恩寵
+
+EOBDATA.SAV from the game's folder. Hit points, food, level, experience and attributes of your party. Close the game first.
+= ゲームフォルダーにあるEOBDATA.SAV。パーティーのヒットポイント、食料、レベル、経験値、能力値。先にゲームを閉じてください。
+
+Edged Weapon
+= 刃物
+
+Emperor
+= 皇帝
+
+Enemies spared
+= 見逃した敵
+
+Equipped charges
+= 装備のチャージ
+
+Exotic
+= エキゾチック
+
+Factories
+= 工場
+
+Flail Weapon
+= フレイル
+
+Full name
+= フルネーム
+
+Galaxy
+= 銀河
+
+Game screen: gold, food, virtues, runes, stones, quest items, reagents, spells, weapons, armor and your companions, from the PC version and ScummVM
+= ゲーム画面: ゴールド、食料、徳、ルーン、石、クエストアイテム、試薬、呪文、武器、防具、仲間。PC版とScummVMに対応
+
+Game screen: gold, health, mana, the quality and material of weapons and armor, ammunition and spell levels
+= ゲーム画面: ゴールド、体力、マナ、武器と防具の品質と素材、弾薬、呪文レベル
+
+Game screen: gold, levels, experience, attributes, all 23 skills and 48 spells, and every item in the backpacks by name
+= ゲーム画面: ゴールド、レベル、経験値、能力値、23のスキルと48の呪文すべて、バックパックの全アイテム（名前付き）
+
+Game screen: gold, rations, experience, attributes, skills, spells and backpack items of every companion
+= ゲーム画面: 仲間全員のゴールド、携帯食、経験値、能力値、スキル、呪文、バックパックのアイテム
+
+Game screen: hit points, coin, experience, food, attributes, gems, weapons, armor and spells
+= ゲーム画面: ヒットポイント、コイン、経験値、食料、能力値、宝石、武器、防具、呪文
+
+Game screen: hit points, experience, attributes, gold, food, gems, keys, powders, weapons and armor of every character
+= ゲーム画面: 各キャラクターのヒットポイント、経験値、能力値、ゴールド、食料、宝石、鍵、パウダー、武器、防具
+
+Game screen: hit points, food, level, experience, attributes and alignment of every character
+= ゲーム画面: 各キャラクターのヒットポイント、食料、レベル、経験値、能力値、アライメント
+
+Game screen: hit points, gold, experience, food, attributes, torches, keys, tools, weapons, armor, spells and items
+= ゲーム画面: ヒットポイント、ゴールド、経験値、食料、能力値、たいまつ、鍵、道具、武器、防具、呪文、アイテム
+
+Game screen: hit points, mana, strength, dexterity and intelligence
+= ゲーム画面: ヒットポイント、マナ、筋力、器用さ、知力
+
+Game screen: level, experience, attributes, gold, gems, food and every item of your characters by name
+= ゲーム画面: レベル、経験値、能力値、ゴールド、宝石、食料、キャラクターの全アイテム（名前付き）
+
+Game screen: lives, health, ammo, keys, weapon, score and difficulty, in Spear of Destiny too
+= ゲーム画面: 残機、体力、弾薬、鍵、武器、スコア、難易度。Spear of Destinyにも対応
+
+Game screen: money, bank notes, reputation, the philosopher's stone, and the attributes and 19 skills of your party
+= ゲーム画面: 所持金、銀行手形、評判、賢者の石、パーティーの能力値と19のスキル
+
+Game screen: money, clovers, score, and the health, combat and archery skill and supplies of every merry man
+= ゲーム画面: 所持金、クローバー、スコア、仲間全員の体力、戦闘と弓のスキル、物資
+
+Game screen: treasury, race, difficulty, the people, factories and missile bases of your colonies, ships in orbit and the money of your rivals
+= ゲーム画面: 国庫、種族、難易度、植民地の人口・工場・ミサイル基地、軌道上の艦船、ライバルの資金
+
+Gold key
+= 金の鍵
+
+Green gem
+= 緑の宝石
+
+Healing herbs
+= 薬草
+
+Highest attributes
+= 能力値の上限
+
+Honesty
+= 誠実
+
+Humility
+= 謙譲
+
+Impact Weapon
+= 打撃武器
+
+Key of Courage
+= 勇気の鍵
+
+Key of Love
+= 愛の鍵
+
+Key of Truth
+= 真実の鍵
+
+Learned skills
+= 習得したスキル
+
+Life points
+= ライフポイント
+
+Magic resistance
+= 魔法耐性
+
+Magic talent
+= 魔法の才能
+
+Max spell points
+= 最大スペルポイント
+
+Men so far
+= これまでの仲間の数
+
+Merry men
+= 陽気な仲間たち
+
+Missile Weapon
+= 射撃武器
+
+Missile bases
+= ミサイル基地
+
+More weapons
+= その他の武器
+
+Most people
+= 最大人口
+
+Nets
+= 網
+
+PARTY.SAV from the game's folder, or a slot of ScummVM (ultima4.000 and up). Gold, food, virtues, runes, stones, quest items, reagents, spells and your companions. A virtue at 0 means you have become an Avatar in it. Close the game first.
+= ゲームフォルダーにあるPARTY.SAV、またはScummVMのスロット（ultima4.000以降）。ゴールド、食料、徳、ルーン、石、クエストアイテム、試薬、呪文、仲間。徳が0なら、その徳を極めてアバタールになったことを表します。先にゲームを閉じてください。
+
+PARTY.SAV, ultima4.000 and up
+= PARTY.SAV、ultima4.000以降
+
+Pfennigs
+= ペニヒ
+
+Philosopher's stone
+= 賢者の石
+
+Plate
+= プレート
+
+Player.plr from a folder inside the game's Save folder. Gold, health, mana, what your weapons and armor are made of, ammunition and spell levels. Close the game first.
+= ゲームのSaveフォルダー内の各フォルダーにあるPlayer.plr。ゴールド、体力、マナ、武器と防具の素材、弾薬、呪文レベル。先にゲームを閉じてください。
+
+Powders
+= パウダー
+
+Pure potions used
+= 使った純粋な薬
+
+Purses
+= 財布
+
+ROSTER.ULT or PARTY.ULT from the game's folder. While a party is on its journey its characters are in PARTY.ULT. Gold, food, attributes, weapons and armor. Close the game first.
+= ゲームフォルダーにあるROSTER.ULTまたはPARTY.ULT。旅の途中のパーティーのキャラクターはPARTY.ULTに入っています。ゴールド、食料、能力値、武器、防具。先にゲームを閉じてください。
+
+Ranged combat
+= 遠距離戦闘
+
+Rations
+= 携帯食
+
+Read/Write
+= 読み書き
+
+Red gem
+= 赤い宝石
+
+Religion
+= 宗教
+
+Rivals
+= ライバル
+
+Runes and stones
+= ルーンと石
+
+SAVE1.GAM to SAVE7.GAM from the game's folder (version 1.3). Number 7 is the game you left last. Treasury, colonies, ships in orbit and the money of your rivals. Close the game first.
+= ゲームフォルダーにあるSAVE1.GAMからSAVE7.GAM（バージョン1.3）。7番は最後に終了したゲームです。国庫、植民地、軌道上の艦船、ライバルの資金。先にゲームを閉じてください。
+
+Sacrifice
+= 献身
+
+Second class experience
+= 第2クラスの経験値
+
+Second class level
+= 第2クラスのレベル
+
+Sextants
+= 六分儀
+
+Ship designs
+= 艦船の設計
+
+Ships in orbit
+= 軌道上の艦船
+
+Silver Horn
+= 銀の角笛
+
+Silver key
+= 銀の鍵
+
+Skull of Mondain
+= モンデインの髑髏
+
+Sling
+= スリング
+
+Speak Common
+= 共通語
+
+Speak Latin
+= ラテン語
+
+Spell level
+= 呪文レベル
+
+Spirituality
+= 霊性
+
+Strength (%)
+= 筋力（%）
+
+The PLAYER file from the game's folder. Hit points, gold, food, attributes, supplies, weapons, armor, spells and items. Close the game first.
+= ゲームフォルダーにあるPLAYERファイル。ヒットポイント、ゴールド、食料、能力値、物資、武器、防具、呪文、アイテム。先にゲームを閉じてください。
+
+The ROSTER.DAT file from the game's folder. Level, attributes, gold, gems, food and items of every character who waits at an inn. Close the game first.
+= ゲームフォルダーにあるROSTER.DATファイル。宿屋で待つ全キャラクターのレベル、能力値、ゴールド、宝石、食料、アイテム。先にゲームを閉じてください。
+
+The ROSTER.DTA file from the game's folder. Level, attributes, gold, gems, food and items of every character who waits at an inn. Close the game first.
+= ゲームフォルダーにあるROSTER.DTAファイル。宿屋で待つ全キャラクターのレベル、能力値、ゴールド、宝石、食料、アイテム。先にゲームを閉じてください。
+
+Third class experience
+= 第3クラスの経験値
+
+Third class level
+= 第3クラスのレベル
+
+Thrown Weapon
+= 投擲武器
+
+Torches
+= たいまつ
+
+Valor
+= 武勇
+
+Virtues
+= 徳
+
+Wasp nests
+= 蜂の巣
+
+Waste
+= 廃棄物
+
+Wheel of H.M.S. Cape
+= ケープ号の舵輪
+
+White gem
+= 白い宝石
+
+Woodwise
+= 森の知識
+
+A SAVEENGN.00 to SAVEENGN.09 file from the game's ARENA folder. Gold, experience, health, attributes, potions, charges of magic items, and the condition of weapons and armor. Close the game first.
+= ゲームのARENAフォルダーにあるSAVEENGN.00からSAVEENGN.09のファイル。ゴールド、経験値、体力、能力値、ポーション、魔法の品の使用回数、武器と防具の状態。先にゲームを閉じてください。
+
+Game screen: gold, experience, health, spell points, attributes, potions, charges of magic items, and the condition of weapons and armor
+= ゲーム画面：ゴールド、経験値、体力、スペルポイント、能力値、ポーション、魔法の品の使用回数、武器と防具の状態
+
+Weapons and armor
+= 武器と防具
+
 Oranges
 = オレンジ
 
@@ -58681,6 +59072,105 @@ Wooden boards
 
 Twine cord
 = より糸
+
+Game screen: money, reputation points, the truck's odometer and fuel, garages and visited cities
+= ゲーム画面：お金、評判ポイント、トラックの走行距離と燃料、車庫、訪れた都市
+
+Maximum life
+= 最大ライフ
+
+Spell levels
+= 呪文レベル
+
+Hero skills
+= 英雄のスキル
+
+Castle garrisons
+= 城の守備隊
+
+Creatures for hire
+= 雇用できるクリーチャー
+
+Personal savings
+= 個人の蓄え
+
+Wages paid by the kingdom
+= 王国の賃金
+
+City sentiment
+= 市民感情
+
+Monument
+= 記念建造物
+
+Granaries
+= 穀物庫
+
+Lettuce
+= レタス
+
+Chickpeas
+= ひよこ豆
+
+Pomegranates
+= ザクロ
+
+Figs
+= イチジク
+
+Game meat
+= 狩猟肉
+
+Storage yards
+= 倉庫
+
+Maximum spell points
+= 最大マジックポイント
+
+Gold value
+= 金額
+
+%APPDATA%\\diasurgical\\devilution (DevilutionX) or the install folder
+= %APPDATA%\diasurgical\devilution（DevilutionX）またはインストールフォルダー
+
+A single_0.sv to single_9.sv file, from the original game or from DevilutionX (%APPDATA%\\diasurgical\\devilution). Gold, experience, attributes, spell levels, and the durability and charges of items. Close the game first.
+= オリジナル版またはDevilutionX（%APPDATA%\diasurgical\devilution）のsingle_0.sv～single_9.sv。ゴールド、経験値、能力値、呪文レベル、アイテムの耐久度とチャージ数。先にゲームを終了してください。
+
+Game screen: gold, experience, attributes, life and mana, spell levels, and the durability and charges of items. Works with DevilutionX saves too
+= ゲーム画面：ゴールド、経験値、能力値、ライフとマナ、呪文レベル、アイテムの耐久度とチャージ数。DevilutionXのセーブにも対応
+
+A .sav, .savc, .savh or .savm file made by fheroes2, in %APPDATA%\\fheroes2\\files\\save. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
+= %APPDATA%\fheroes2\files\saveにある、fheroes2の.sav、.savc、.savh、.savmファイル。各プレイヤーの資源、英雄のスキル・軍隊・アーティファクト、城の部隊。先にゲームを終了してください。
+
+Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves made with fheroes2
+= ゲーム画面：各プレイヤーのゴールドと資源、各英雄の経験値、能力値、スペルポイント、スキルレベル、軍隊、アーティファクト、城の守備隊と雇用できるクリーチャー。fheroes2のセーブ用
+
+A .sav file from the Save folder of Pharaoh or Pharaoh + Cleopatra. The treasury, your family's savings, taxes, wages, ratings, how the gods feel, and the goods in granaries and storage yards. Close the game first.
+= PharaohまたはPharaoh + CleopatraのSaveフォルダーにある.savファイル。国庫、一族の蓄え、税金、賃金、評価、神々の機嫌、穀物庫と倉庫の品物。先にゲームを終了してください。
+
+Game screen: the treasury, personal savings, tax rate, wages, prosperity and kingdom ratings, the mood of the gods, and the food and goods in every granary and storage yard. Cleopatra included
+= ゲーム画面：国庫、個人の蓄え、税率、賃金、繁栄と王国の評価、神々の機嫌、すべての穀物庫と倉庫の食料と品物。Cleopatraにも対応
+
+SAVETREE.DAT from a SAVE0 to SAVE5 folder of the original DOS game. Gold, level, health, attributes, skills, reputation, the bank in each region, and the condition of items. Close the game first.
+= オリジナルDOS版のSAVE0～SAVE5フォルダーにあるSAVETREE.DAT。ゴールド、レベル、体力、能力値、スキル、評判、各地方の銀行、アイテムの状態。先にゲームを終了してください。
+
+Game screen: gold, level, health, spell points, attributes, all 35 skills, reputation, the bank account and loan in every region, letters of credit, arrows, and the condition of items. For the original game
+= ゲーム画面：ゴールド、レベル、体力、マジックポイント、能力値、35種類すべてのスキル、評判、各地方の銀行口座とローン、信用状、矢、アイテムの状態。オリジナル版用
+
+Urchins
+= ウニ
+
+Onions
+= タマネギ
+
+Storehouses
+= 倉庫
+
+A .sav file from the Save folder of Zeus or Poseidon. The treasury, and the food and goods in granaries, storehouses, piers and trading posts. In a colony, the city you are playing is shown. Close the game first.
+= ZeusまたはPoseidonのSaveフォルダーにある.savファイル。国庫と、穀物庫、倉庫、桟橋、交易所の食料と品物。植民地では、いまプレイしている都市が表示されます。先にゲームを終了してください。
+
+Game screen: the treasury, and the food and goods in every granary, storehouse, pier and trading post. Poseidon included
+= ゲーム画面：国庫と、すべての穀物庫、倉庫、桟橋、交易所の食料と品物。Poseidonにも対応
 
 In the stash
 = 保管庫内
@@ -58780,6 +59270,209 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = ゲーム画面: クリスタル、Rot、体力の強化、アビリティ、帽子
+
+.sav, .savc (campaign), .savh (hot seat), .savm
+= .sav, .savc (キャンペーン), .savh (ホットシート), .savm
+
+A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
+= Emperor: Rise of the Middle KingdomのSaveフォルダーにある.savファイル。国庫の金額を変更できます。先にゲームを終了してください。
+
+Game screen: the city's treasury
+= ゲーム画面：都市の国庫
+
+Your units
+= あなたのユニット
+
+Research done
+= 研究の蓄積
+
+Units in the world
+= 世界のユニット数
+
+Cities in the world
+= 世界の都市数
+
+A .SAV file from the Saves folder of Civilization III: Conquests or Play the World. Every civilization's gold and research, and the experience and damage of your units. Close the game first.
+= Civilization III: ConquestsまたはPlay the WorldのSavesフォルダーにある.SAVファイル。すべての文明のゴールドと研究、あなたのユニットの経験とダメージ。先にゲームを終了してください。
+
+Game screen: every civilization's gold and research, and the experience and damage of your units. For Conquests and Play the World
+= ゲーム画面：すべての文明のゴールドと研究、あなたのユニットの経験とダメージ。ConquestsとPlay the Worldに対応
+
+Your cities
+= 自分の都市
+
+Food in store
+= 食料の蓄え
+
+Shields in store
+= シールドの蓄え
+
+City improvements
+= 都市改善
+
+Granary
+= 穀物庫
+
+Marketplace
+= 市場
+
+Courthouse
+= 裁判所
+
+City Walls
+= 城壁
+
+Aqueduct
+= 水道橋
+
+Cathedral
+= 大聖堂
+
+University
+= 大学
+
+Mass Transit
+= 公共交通機関
+
+Colosseum
+= コロッセウム
+
+Manufacturing Plant
+= 製造プラント
+
+SDI Defense
+= SDI防衛
+
+Recycling Center
+= リサイクルセンター
+
+Power Plant
+= 発電所
+
+Hydro Plant
+= 水力発電所
+
+Nuclear Plant
+= 原子力発電所
+
+Stock Exchange
+= 証券取引所
+
+Sewer System
+= 下水道
+
+Supermarket
+= スーパーマーケット
+
+Superhighways
+= 高速道路
+
+Research Lab
+= 研究所
+
+SAM Missile Battery
+= SAMミサイル砲台
+
+Coastal Fortress
+= 沿岸要塞
+
+Solar Plant
+= 太陽光発電所
+
+Harbor
+= 港
+
+Offshore Platform
+= 海上プラットフォーム
+
+Airport
+= 空港
+
+Police Station
+= 警察署
+
+Port Facility
+= 港湾施設
+
+Movement used
+= 使用済みの移動力
+
+A .sav file from the game folder of Civilization II, with or without its expansions, Multiplayer Gold Edition or Test of Time. Every civilization's gold and research, and your cities and units. Close the game first.
+= Civilization II のゲームフォルダーにある .sav ファイル（拡張版、Multiplayer Gold Edition、Test of Time を含む）。各文明の資金と研究、自分の都市とユニット。先にゲームを終了してください。
+
+Game screen: every civilization's gold and research, the food, shields and improvements of your cities, and your units' veteran status, damage and movement. From the first release to Test of Time
+= ゲーム画面：各文明の資金と研究、自分の都市の食料・シールド・改善、ユニットのベテラン状態・ダメージ・移動力。初版から Test of Time まで
+
+Taxes
+= 税金
+
+Stockpile
+= 貯蔵所
+
+Armoury
+= 武器庫
+
+Hops
+= ホップ
+
+Pitch
+= ピッチ
+
+Flour
+= 小麦粉
+
+Pikes
+= パイク
+
+Metal armor
+= 金属の鎧
+
+A .sav file from Documents\\Stronghold\\Saves. Gold, popularity, taxes and rations of every castle, and the goods it stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Documents\Stronghold\Saves にある .sav ファイル。各城の金、人気、税金、配給と、蓄えている物資。物資を入れるには、先に貯蔵所、穀物庫、武器庫が建っている必要があります。先にゲームを終了してください。
+
+Game screen: gold, popularity, taxes and rations of every castle, and the goods in its stockpile, granary and armoury
+= ゲーム画面：各城の金、人気、税金、配給と、貯蔵所・穀物庫・武器庫の物資
+
+A .sav file from Documents\\Stronghold Crusader\\Saves, or SavesExtreme for Crusader Extreme. Gold, popularity, taxes and rations of every lord, and the goods each one stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Documents\Stronghold Crusader\Saves にある .sav ファイル（Crusader Extreme は SavesExtreme）。各領主の金、人気、税金、配給と、蓄えている物資。物資を入れるには、先に貯蔵所、穀物庫、武器庫が建っている必要があります。先にゲームを終了してください。
+
+Game screen: gold, popularity, taxes and rations of every lord, and the goods in each stockpile, granary and armoury. Crusader Extreme too
+= ゲーム画面：各領主の金、人気、税金、配給と、貯蔵所・穀物庫・武器庫の物資。Crusader Extreme にも対応
+
+Agencies
+= 機関
+
+Notoriety
+= 悪名
+
+Heat level
+= 警戒度
+
+Super agent defeated
+= スーパーエージェント撃破
+
+Henchmen
+= 側近
+
+Attention
+= 注意力
+
+Evil genius
+= 悪の天才
+
+Special abilities
+= 特殊能力
+
+Alert
+= 警報
+
+A .lay file from DynamicResources\\Layouts in the game's folder. Money goes as high as the strongrooms can hold: another stack of gold makes room for 400,000. Health, loyalty and the rest go up to each minion type's own maximum. Close the game first.
+= ゲームフォルダーの DynamicResources\Layouts にある .lay ファイル。お金は金庫室に入る分まで増やせます。金の山がもう一つあれば 400,000 分の空きができます。体力や忠誠心などは、手下の種類ごとの最大値まで上げられます。先にゲームを終了してください。
+
+Game screen: money, every agency's heat and notoriety, henchmen with their lives and special abilities, and each minion's health, loyalty, smarts, attention and endurance
+= ゲーム画面：お金、各機関の警戒度と悪名、側近の残機と特殊能力、手下全員の体力・忠誠心・知力・注意力・スタミナ
+
+# Deadpool
 
 Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them; change one and check it in the game.
 = 本部が保有するアイテム(ゲーム内のアイテム番号別、所持しているもののみ表示)。エレリウム、合金、メルドも含まれます。変更したらゲームで確認してください。
@@ -59840,6 +60533,27 @@ Ellie
 
 Abby
 = アビー
+
+A .mps file from Documents\\Max Payne Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= ドキュメント\Max Payne Savegames の .mps ファイルです。武器にチェックを入れると所持し、弾薬数を設定できます。二通りの持ち方がある武器は弾薬を共有します。
+
+A .mp2s file from Documents\\Max Payne 2 Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= ドキュメント\Max Payne 2 Savegames の .mp2s ファイルです。武器にチェックを入れると所持し、弾薬数を設定できます。二通りの持ち方がある武器は弾薬を共有します。
+
+Game screen: weapons carried, ammo for every weapon, grenades, Molotov cocktails and painkillers
+= ゲーム画面：所持している武器、各武器の弾薬、グレネード、火炎瓶、鎮痛剤
+
+From %APPDATA%\\SPORE\\Games\\Game0. A planet's .spo file has the ship's tools and spice for the Space Stage, and stars.db has the Sporebucks of every empire you have played. A tool or spice has to be on board before its amount can be changed. Close the game first.
+= %APPDATA%\SPORE\Games\Game0 にあります。惑星の .spo ファイルには宇宙ステージの宇宙船のツールとスパイスが、stars.db にはプレイした各帝国の Sporebucks が入っています。ツールやスパイスは、船に積んでいる場合だけ数を変更できます。先にゲームを終了してください。
+
+Game screen: Sporebucks of every empire you have played, and in the Space Stage the uses left of each ship tool and the spice in the cargo hold
+= ゲーム画面：プレイした各帝国の Sporebucks、宇宙ステージでは宇宙船の各ツールの残り使用回数と貨物室のスパイス
+
+Tools on board
+= 搭載ツール
+
+Sporebucks
+= Sporebucks
 
 # Codename: Panzers, Phase One
 
@@ -62456,3 +63170,306 @@ Tower
 
 Defensive
 = 防御
+
+save.<n> from %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item. Close the game first.
+= %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete の save.<n>。ヘル、ジュースバーの在庫、各キャラクターのレベル・経験値・マナ・カルマ・基本ステータス、各アイテムのステータス。先にゲームを終了してください。
+
+Game screen: HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item
+= ゲーム画面: ヘル、ジュースバーの在庫、各キャラクターのレベル・経験値・マナ・カルマ・基本ステータス、各アイテムのステータス
+
+HL
+= ヘル
+
+Juice Bar
+= ジュースバー
+
+Throw
+= 投げ
+
+HP extract
+= HPエキス
+
+SP extract
+= SPエキス
+
+ATK extract
+= ATKエキス
+
+DEF extract
+= DEFエキス
+
+INT extract
+= INTエキス
+
+RES extract
+= RESエキス
+
+HIT extract
+= HITエキス
+
+SPD extract
+= SPDエキス
+
+ManualSave_<n>.sav, AutoSave_<n>.sav or QuickSave.sav from %LOCALAPPDATA%\Postal4\Saved\SaveGames. Health, armor, ammo, money and items. Close the game first.
+= %LOCALAPPDATA%\Postal4\Saved\SaveGames の ManualSave_<n>.sav, AutoSave_<n>.sav or QuickSave.sav。体力、アーマー、弾薬、お金、アイテム。先にゲームを終了してください。
+
+Game screen: health, armor, ammo, money and items
+= ゲーム画面: 体力、アーマー、弾薬、お金、アイテム
+
+intData.txt, stringData.txt or permData.txt from %USERPROFILE%\AppData\LocalLow\John Szymanski\My Friendly Neighborhood. Health, loaded ammo and maps (intData), the items you carry (stringData), cheat tapes and unlocks (permData). Close the game first.
+= %USERPROFILE%\AppData\LocalLow\John Szymanski\My Friendly Neighborhood の intData.txt, stringData.txt or permData.txt。体力・装填中の弾薬・マップ（intData）、持っているアイテム（stringData）、チートテープと解放要素（permData）。先にゲームを終了してください。
+
+Game screen: health, loaded ammo and maps (intData), the items you carry (stringData), cheat tapes and unlocks (permData)
+= ゲーム画面: 体力・装填中の弾薬・マップ（intData）、持っているアイテム（stringData）、チートテープと解放要素（permData）
+
+SaveFile_<n>.es3 from %USERPROFILE%\AppData\LocalLow\Double Dagger Studio\Little Kitty, Big City. Shinies, stamina, the map and the fast travel portals. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Double Dagger Studio\Little Kitty, Big City の SaveFile_<n>.es3。キラキラ、スタミナ、マップ、ファストトラベルのポータル。先にゲームを終了してください。
+
+Game screen: shinies, stamina, the map and the fast travel portals
+= ゲーム画面: キラキラ、スタミナ、マップ、ファストトラベルのポータル
+
+Kitty
+= 子ネコ
+
+Shinies
+= キラキラ
+
+Has the map
+= マップを所持
+
+Portal 1
+= ポータル1
+
+Portal 2
+= ポータル2
+
+Portal 3
+= ポータル3
+
+Portal 4
+= ポータル4
+
+Portal 5
+= ポータル5
+
+Portal 6
+= ポータル6
+
+Portal 7
+= ポータル7
+
+Portal 8
+= ポータル8
+
+Portal 9
+= ポータル9
+
+Loaded ammo
+= 装填中の弾薬
+
+Loaded shotgun ammo
+= 装填中の散弾
+
+Cheat tapes
+= チートテープ
+
+Studio map
+= スタジオのマップ
+
+Exterior map
+= 屋外のマップ
+
+Basement map
+= 地下のマップ
+
+Mega wrench
+= メガレンチ
+
+Chipmunk voices
+= シマリスボイス
+
+Recording mode
+= 録画モード
+
+Speedrun mode
+= スピードランモード
+
+The Dude
+= デュード
+
+Ammo and items
+= 弾薬とアイテム
+
+*.sav from %LOCALAPPDATA%\11bitstudios\Frostpunk2\Steam\Saved\SaveGames. Heatstamps, food, coal, oil, materials, prefabs, goods and steam cores in the city and in each colony, and the size of every community. Close the game first.
+= %LOCALAPPDATA%\11bitstudios\Frostpunk2\Steam\Saved\SaveGames の *.sav。都市と各コロニーのヒートスタンプ・食料・石炭・石油・資材・プレハブ・物資・蒸気コア、各コミュニティの人数。先にゲームを終了してください。
+
+Game screen: heatstamps, food, coal, oil, materials, prefabs, goods and steam cores in the city and in each colony, and the size of every community
+= ゲーム画面: 都市と各コロニーのヒートスタンプ・食料・石炭・石油・資材・プレハブ・物資・蒸気コア、各コミュニティの人数
+
+Heatstamps
+= ヒートスタンプ
+
+City stockpile
+= 都市の備蓄
+
+People in each community
+= 各コミュニティの人数
+
+Colony stockpiles
+= コロニーの備蓄
+
+Prefabs
+= プレハブ
+
+Steam cores
+= 蒸気コア
+
+Tunche_savefile.tnch from %USERPROFILE%\AppData\LocalLow\Leap Game Studios\Tunche\Tunche_SaveSlot_<n>. Shards, charges and food, and every hero's coins, experience, health, mana and potions, once for the camp and once for the run. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Leap Game Studios\Tunche\Tunche_SaveSlot_<n> の Tunche_savefile.tnch。シャード、チャージ、食料と、各ヒーローのコイン・経験値・体力・マナ・ポーション（キャンプ用と冒険中用がそれぞれあります）。先にゲームを終了してください。
+
+Game screen: shards, charges and food, and every hero's coins, experience, health, mana and potions, once for the camp and once for the run
+= ゲーム画面: シャード、チャージ、食料と、各ヒーローのコイン・経験値・体力・マナ・ポーション（キャンプ用と冒険中用がそれぞれあります）
+
+SaveGame.nb from %USERPROFILE%\AppData\LocalLow\StudioKoba\Narita Boy. Health, every ability and the keys you carry in all three slots. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\StudioKoba\Narita Boy の SaveGame.nb。3つのスロットそれぞれの体力、すべてのアビリティ、持っている鍵。先にゲームを終了してください。
+
+Game screen: health, every ability and the keys you carry in all three slots
+= ゲーム画面: 3つのスロットそれぞれの体力、すべてのアビリティ、持っている鍵
+
+Heroes at camp
+= キャンプのヒーロー
+
+Heroes in the run
+= 冒険中のヒーロー
+
+Shoulder bash
+= ショルダーバッシュ
+
+Down stab
+= 下突き
+
+Dash stab
+= ダッシュ突き
+
+Floppyboard
+= フロッピーボード
+
+Yellow aura
+= 黄色のオーラ
+
+Blue aura
+= 青のオーラ
+
+Red aura
+= 赤のオーラ
+
+Yellow wildfire
+= 黄色のワイルドファイア
+
+Blue wildfire
+= 青のワイルドファイア
+
+Red wildfire
+= 赤のワイルドファイア
+
+Quantic Meditator
+= 量子の瞑想者
+
+Baba
+= ババ
+
+Shape-shifting
+= 変身
+
+Capital
+= 首都
+
+King's palace
+= 王の宮殿
+
+Worm bar
+= ワームバー
+
+Servohorse
+= サーボホース
+
+Lighthouse man
+= 灯台の男
+
+Onsen guru
+= 温泉のグル
+
+Onsen ancients
+= 温泉の長老たち
+
+Onsen taiko
+= 温泉の太鼓
+
+Capital balcony
+= 首都のバルコニー
+
+Fishkoi
+= フィッシュコイ
+
+Train stop
+= 停車駅
+
+Main hall
+= 大広間
+
+Studio
+= スタジオ
+
+Bar
+= バー
+
+Abilities (slot 1)
+= アビリティ（スロット1）
+
+Keys (slot 1)
+= 鍵（スロット1）
+
+Abilities (slot 2)
+= アビリティ（スロット2）
+
+Keys (slot 2)
+= 鍵（スロット2）
+
+Abilities (slot 3)
+= アビリティ（スロット3）
+
+Keys (slot 3)
+= 鍵（スロット3）
+
+A to Z
+= 名前順
+
+By series
+= シリーズ別
+
+By genre
+= ジャンル別
+
+Other games
+= その他のゲーム
+
+How the list is grouped while no name is typed
+= 名前を入力していないときの一覧の並べ方
+
+Part of a name is enough, in any order and with small typos. Short names work too, such as bg3, gta 5 or re4 remake. Enter picks the first game.
+= 名前の一部だけで探せます。順番は自由で、少しの打ち間違いも大丈夫です。bg3、gta 5、re4 remake のような略称も使えます。Enter で先頭のゲームを選びます。
+
+No name matches exactly. Did you mean:
+= 完全に一致する名前はありません。もしかして:
+
+Games found: {0}
+= 見つかったゲーム: {0}
+
+Type part of a name, or a short name such as bg3 or ff7. The closest match comes first.
+= 名前の一部か、bg3 や ff7 のような略称を入力してください。近いものから順に並びます。
+
+This save fits more than one game:
+= このセーブは複数のゲームに当てはまります:
+
+These games keep their saves the same way. Pick the one you play.
+= これらのゲームはセーブの形式が同じです。遊んでいるゲームを選んでください。

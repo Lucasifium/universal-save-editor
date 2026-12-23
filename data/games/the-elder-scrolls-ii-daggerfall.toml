@@ -1,0 +1,72 @@
+name = "The Elder Scrolls II: Daggerfall"
+tab = "Character"
+accent = [150, 70, 40]
+kind = "The Elder Scrolls II: Daggerfall save"
+markers = ["/Character/Gold carried", "/Reputation/Underworld"]
+subtitle = '''SAVETREE.DAT from a SAVE0 to SAVE5 folder of the original DOS game. Gold, level, health, attributes, skills, reputation, the bank in each region, and the condition of items. Close the game first.'''
+tiles = [
+    ["Gold carried", "/Character/Gold carried"],
+    ["Level", "/Character/Level"],
+    ["Race", "/Character/Race"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Name", "/Character/Name"],
+    ["Race", "/Character/Race"],
+    ["Level", "/Character/Level"],
+    ["Gold carried", "/Character/Gold carried"],
+    ["Health", "/Character/Health"],
+    ["Maximum health", "/Character/Maximum health"],
+    ["Spell points", "/Character/Spell points"],
+    ["Maximum spell points", "/Character/Maximum spell points"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Strength", "/Attributes/Strength"],
+    ["Intelligence", "/Attributes/Intelligence"],
+    ["Willpower", "/Attributes/Willpower"],
+    ["Agility", "/Attributes/Agility"],
+    ["Endurance", "/Attributes/Endurance"],
+    ["Personality", "/Attributes/Personality"],
+    ["Speed", "/Attributes/Speed"],
+    ["Luck", "/Attributes/Luck"],
+]
+
+[[sections]]
+title = "Reputation"
+rows = [
+    ["Commoners", "/Reputation/Commoners"],
+    ["Merchants", "/Reputation/Merchants"],
+    ["Scholars", "/Reputation/Scholars"],
+    ["Nobility", "/Reputation/Nobility"],
+    ["Underworld", "/Reputation/Underworld"],
+]
+
+[[lists]]
+title = "Skills"
+path = "/Skills"
+shape = "map"
+names = []
+
+[[tables]]
+title = "Bank"
+path = "/Bank"
+cols = [
+    ["Account", "/Account"],
+    ["Loan", "/Loan"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [
+    ["Place", "/Place"],
+    ["Material", "/Material"],
+    ["Condition", "/Condition"],
+    ["Count", "/Count"],
+    ["Gold value", "/Gold value"],
+]

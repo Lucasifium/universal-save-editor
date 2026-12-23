@@ -1,0 +1,83 @@
+name = "Ultima III: Exodus"
+tab = "Characters"
+accent = [150, 70, 80]
+kind = "Ultima III characters"
+markers = ["/Characters", "/Supplies"]
+subtitle = '''ROSTER.ULT or PARTY.ULT from the game's folder. While a party is on its journey its characters are in PARTY.ULT. Gold, food, attributes, weapons and armor. Close the game first.'''
+tiles = [
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Class", "/Class"],
+    ["Race", "/Race"],
+    ["Sex", "/Sex"],
+    ["Status", "/Status"],
+    ["Hit points", "/Hit points"],
+    ["Max hit points", "/Max hit points"],
+    ["Experience", "/Experience"],
+]
+
+[[tables]]
+title = "Attributes"
+path = "/Attributes"
+cols = [
+    ["Strength", "/Strength"],
+    ["Dexterity", "/Dexterity"],
+    ["Intelligence", "/Intelligence"],
+    ["Wisdom", "/Wisdom"],
+]
+
+[[tables]]
+title = "Supplies"
+path = "/Supplies"
+cols = [
+    ["Gold", "/Gold"],
+    ["Food", "/Food"],
+    ["Torches", "/Torches"],
+    ["Gems", "/Gems"],
+    ["Keys", "/Keys"],
+    ["Powders", "/Powders"],
+]
+
+[[tables]]
+title = "Armor"
+path = "/Armor"
+cols = [
+    ["Cloth", "/Cloth"],
+    ["Leather", "/Leather"],
+    ["Chain", "/Chain"],
+    ["Plate", "/Plate"],
+    ["+2 Chain", "/+2 Chain"],
+    ["+2 Plate", "/+2 Plate"],
+    ["Exotic", "/Exotic"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [
+    ["Dagger", "/Dagger"],
+    ["Mace", "/Mace"],
+    ["Sling", "/Sling"],
+    ["Axe", "/Axe"],
+    ["Bow", "/Bow"],
+    ["Sword", "/Sword"],
+    ["2-H Sword", "/2-H Sword"],
+    ["+2 Axe", "/+2 Axe"],
+]
+
+[[tables]]
+title = "More weapons"
+path = "/Weapons"
+cols = [
+    ["+2 Bow", "/+2 Bow"],
+    ["+2 Sword", "/+2 Sword"],
+    ["Gloves", "/Gloves"],
+    ["+4 Axe", "/+4 Axe"],
+    ["+4 Bow", "/+4 Bow"],
+    ["+4 Sword", "/+4 Sword"],
+    ["Exotic", "/Exotic"],
+]

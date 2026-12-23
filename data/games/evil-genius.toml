@@ -1,0 +1,63 @@
+name = "Evil Genius"
+tab = "Base"
+accent = [190, 60, 60]
+kind = "Evil Genius save"
+markers = ["/Base/Money", "/Agencies"]
+subtitle = '''A .lay file from DynamicResources\Layouts in the game's folder. Money goes as high as the strongrooms can hold: another stack of gold makes room for 400,000. Health, loyalty and the rest go up to each minion type's own maximum. Close the game first.'''
+tiles = [
+    ["Money", "/Base/Money"],
+    ["Minions", "/Base/Minions"],
+    ["Alert", "/Base/Alert"],
+    ["Difficulty", "/Base/Difficulty"],
+]
+
+[[tables]]
+title = "Agencies"
+path = "/Agencies"
+cols = [
+    ["Notoriety", "/Notoriety"],
+    ["Heat level", "/Heat level"],
+    ["Super agent defeated", "/Super agent defeated"],
+]
+
+[[tables]]
+title = "Henchmen"
+path = "/Henchmen"
+cols = [
+    ["Health", "/Health"],
+    ["Loyalty", "/Loyalty"],
+    ["Smarts", "/Smarts"],
+    ["Attention", "/Attention"],
+    ["Endurance", "/Endurance"],
+    ["Lives", "/Lives"],
+]
+
+[[tables]]
+title = "Special abilities"
+path = "/Special abilities"
+cols = [
+    ["Learned", "/Learned"],
+]
+
+[[tables]]
+title = "Minions"
+path = "/Minions"
+cols = [
+    ["Type", "/Type"],
+    ["Health", "/Health"],
+    ["Loyalty", "/Loyalty"],
+    ["Smarts", "/Smarts"],
+    ["Attention", "/Attention"],
+    ["Endurance", "/Endurance"],
+]
+
+[[tables]]
+title = "Evil genius"
+path = "/Evil genius"
+cols = [
+    ["Health", "/Health"],
+    ["Loyalty", "/Loyalty"],
+    ["Smarts", "/Smarts"],
+    ["Attention", "/Attention"],
+    ["Endurance", "/Endurance"],
+]

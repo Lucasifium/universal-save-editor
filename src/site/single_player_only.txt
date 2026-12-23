@@ -12,6 +12,8 @@ Afterimage
 Against the Storm
 Age of Pirates 2: City of Abandoned Ships
 Age of Pirates: Caribbean Tales
+Albion
+Alien Shooter 2: Conscription and Vengeance
 Alien Market Simulator
 Agarest: Generations of War
 Alpha Prime
@@ -121,6 +123,9 @@ Chronicon
 Chrono Cross (PlayStation)
 Chrono Trigger (SNES, emulator saves)
 City of Brass
+Civilization II
+Civilization III
+Civilization IV: Beyond the Sword
 Clair Obscur: Expedition 33
 Clicker Heroes
 Clive Barker's Undying
@@ -148,6 +153,7 @@ Dark Cloud (PlayStation 2)
 Dark Envoy
 Darkest Dungeon
 Darkest Dungeon II
+Darklands
 Darksiders
 Darksiders II
 Darksiders III
@@ -178,6 +184,7 @@ Devil May Cry 3 (PlayStation 2)
 Devil May Cry 5
 Devil May Cry HD Collection (Devil May Cry 1)
 Devil's Hunt
+Diablo
 Diddy Kong Racing (N64, emulator saves)
 Dino Crisis 2
 Disciples III: Renaissance
@@ -214,6 +221,7 @@ Dungeon Rats
 Eastshade
 Effie
 Eiyuden Chronicle: Hundred Heroes
+Emperor: Rise of the Middle Kingdom
 Enclave
 ENDER LILIES: Quietus of the Knights
 Enderal: Forgotten Stories (Special Edition)
@@ -227,7 +235,9 @@ Etherlords
 Euro Truck Simulator
 EVERSPACE
 Everspace 2
+Evil Genius
 Evil West
+Eye of the Beholder
 Exit the Gungeon
 F-Zero X (N64, emulator saves)
 F.E.A.R.
@@ -285,6 +295,7 @@ Garfield Kart
 Gas Station Simulator
 Gears Tactics
 Geometry Dash
+German Truck Simulator
 Gestalt: Steam & Cinder
 Gex 64: Enter the Gecko (N64, emulator saves)
 Ghost Master
@@ -334,6 +345,11 @@ Headlander
 Heavy Metal: F.A.K.K. 2
 Hell is Other Demons
 Hellsplit: Arena
+Heretic II
+Heroes of Might and Magic II
+Heroes of Might and Magic III
+Hexen
+Hexen II
 High on Life
 Hitman: Blood Money
 Hogwarts Legacy
@@ -465,6 +481,12 @@ Mass Effect 2
 Mass Effect Legendary Edition (ME1)
 Mass Effect Legendary Edition (ME2)
 Master of Magic
+Master of Orion (1993)
+Master of Orion II
+Max Payne
+Max Payne 2: The Fall of Max Payne
+MechCommander 2
+MechWarrior 5: Mercenaries
 Medal of Honor: Allied Assault
 Megabonk
 Megadimension Neptunia VII
@@ -479,9 +501,12 @@ Miasma Chronicles
 Miasmata
 Middle-earth: Shadow of War
 Midnight Fight Express
+Might and Magic II: Gates to Another World
+Might and Magic IX: Writ of Fate
 Might and Magic VI: The Mandate of Heaven
 Might and Magic VII: For Blood and Honor
 Might and Magic VIII: Day of the Destroyer
+Might and Magic: Secret of the Inner Sanctum
 Might and Magic: World of Xeen
 Minoria
 Mist Survival
@@ -518,6 +543,7 @@ Ninja Gaiden Sigma
 No Straight Roads
 Noita
 Nova Lands
+Nox
 Nuclear Throne
 Octopath Traveler
 Octopath Traveler II
@@ -555,6 +581,7 @@ Persona 5 Royal
 Persona 5 Strikers
 Phantasy Star (Master System, emulator saves)
 Phantom Blade Zero
+Pharaoh
 Phoenix Point
 Phoenix Wright: Ace Attorney Trilogy
 PIGFACE
@@ -611,6 +638,7 @@ Risen
 Risen 2: Dark Waters
 River City Girls
 Road 96
+Robin Hood: The Legend of Sherwood
 Rogue Legacy
 Rogue Legacy 2
 RollerCoaster Tycoon
@@ -683,6 +711,7 @@ Spaceland
 Spaceforce: Rogue Universe
 Spiritfarer
 SpongeBob SquarePants: The Cosmic Shake
+Spore
 Spyro Reignited Trilogy
 Stacklands
 Star Trek: Deep Space Nine: The Fallen
@@ -746,10 +775,12 @@ The Bureau: XCOM Declassified
 The Dark Occult
 The Disappearing of Gensokyo
 The Elder Scrolls Adventures: Redguard
+The Elder Scrolls II: Daggerfall
 The Elder Scrolls II: Daggerfall (Daggerfall Unity)
 The Elder Scrolls III: Morrowind
 The Elder Scrolls IV: Oblivion
 The Elder Scrolls IV: Oblivion Remastered
+The Elder Scrolls: Arena
 The Evil Within
 The Hong Kong Massacre
 The Evil Within 2
@@ -833,6 +864,11 @@ Tyranny
 TyranoScript and TyranoBuilder games
 UFO: Aftermath
 UFO: Aftershock
+Ultima I: The First Age of Darkness
+Ultima II: The Revenge of the Enchantress
+Ultima III: Exodus
+Ultima IV: Quest of the Avatar
+Ultima VIII: Pagan
 Ultimate Custom Night
 UFO: Extraterrestrials
 ULTRAKILL
@@ -862,6 +898,7 @@ while True: learn()
 Windbound
 Wizard of Legend
 Wizardry 8
+Wolfenstein 3D
 Wizardry: Bane of the Cosmic Forge
 Workshop Simulator
 World of Goo
@@ -899,6 +936,7 @@ Yoshi's Story (N64, emulator saves)
 Youtubers Life
 Ys VIII: Lacrimosa of DANA
 Ys: The Oath in Felghana
+Zeus: Master of Olympus
 Yuppie Psycho
 Zombie Driver HD
 Zombie Shooter

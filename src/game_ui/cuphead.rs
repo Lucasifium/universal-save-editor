@@ -27,7 +27,7 @@ fn owned(cx: &GameCtx, p: &str) -> Option<Vec<i64>> {
 fn chip(ui: &mut Ui, label: &str, on: bool) -> bool {
     let color = accent_of(ui, ACCENT);
     let fill = if on { color.gamma_multiply(0.85) } else { ui.visuals().widgets.inactive.bg_fill };
-    let text_c = if on { theme::text_on(fill) } else { ui.visuals().weak_text_color() };
+    let text_c = if on { theme::text_on(fill) } else { theme::dim(ui) };
     ui.add(egui::Button::new(RichText::new(label).color(text_c).size(theme::size::CAPTION)).fill(fill)).clicked()
 }
 

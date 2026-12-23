@@ -8,6 +8,33 @@
 - Rain World: passages, echoes, reputation, and everything you can unlock.
 - Teardown: tools you own, mission scores, characters and valuables.
 - Potion Craft: talent points.
+- Max Payne and Max Payne 2: new screens for weapons, ammo and painkillers.
+- Spore: a new screen for each empire's Sporebucks, the uses left of ship tools and the spice in the hold.
+- Evil Genius: a new screen for money, agency heat and notoriety, henchmen and minions.
+- Stronghold, Stronghold Crusader and Crusader Extreme: new screens for every lord's gold, popularity, taxes and rations, and the goods in their stockpiles, granaries and armouries.
+- Civilization II (every release up to Test of Time): new screen for gold and research, your cities' food, shields and improvements, and your units.
+- Civilization III (Conquests and Play the World): new screen for every civilization's gold and research, and your units' experience and damage.
+- Emperor: Rise of the Middle Kingdom: new screen for the city's treasury.
+- Zeus and Poseidon: new screen for the treasury and the food and goods in granaries, storehouses, piers and trading posts.
+- The Elder Scrolls II: Daggerfall: new screen for the original game's SAVETREE.DAT, with gold, attributes, skills, reputation, bank accounts and items.
+- Pharaoh and Cleopatra: new screen for the treasury, savings, taxes, wages, ratings, the mood of the gods, and the goods in granaries and storage yards.
+- Heroes of Might and Magic II (fheroes2): new screen for every player's resources, heroes, armies, artifacts and castle garrisons.
+- Diablo: new screen for gold, experience, attributes, spell levels, and the durability and charges of items. It opens saves from the original game and from DevilutionX.
+- Euro Truck Simulator: the odometer and fuel are shown when you pull a trailer too.
+- German Truck Simulator: money, reputation points, the truck's odometer and fuel, garages and visited cities.
+- Ultima I, II, III, IV and VIII, Albion, Might and Magic I, II and IX, Eye of the Beholder, Wolfenstein 3D with Spear of Destiny, Master of Orion (1993), Darklands, Nox, Robin Hood: The Legend of Sherwood and The Elder Scrolls: Arena: new screens.
+- Game search takes short names and numbers either way (bg3, gta 5, dark souls iii), other names a game is known by, and small typos. The closest match comes first.
+- The game list can be grouped by series or genre.
+- When a save fits more than one game, you can switch between their screens.
+- Find my game's saves also looks where Unreal, Ren'Py and Flash games save on Linux and macOS, in games installed inside Wine and Proton prefixes, and in the folder Windows uses for old games installed under Program Files.
+- Faint text, chips and dialogs are easier to read in both themes, maps can be moved and zoomed from the keyboard, and screen readers now name the items in inventory grids.
+- Narita Boy: new screen for health, abilities and keys.
+- Tunche: new screen for shards, charges and every hero's coins and experience.
+- Frostpunk 2: new screen for the stockpiles of the city and the colonies.
+- Little Kitty, Big City: new screen for shinies, stamina, the map and fast travel portals.
+- My Friendly Neighborhood: new screen for health, ammo, maps, items and unlocks.
+- POSTAL 4: No Regerts: new screen for health, armor, ammo, money and items.
+- Disgaea 6 Complete: new screen for HL, the Juice Bar, characters and items.
 - Star Wars Jedi: Fallen Order and Survivor: tick skills, abilities and cosmetics, or unlock them all. Survivor saves open their game screen again, with perks too.
 - Death Stranding 2: saves without a version number inside open on their screen.
 - Dying Light: money, weapon condition, items in the backpack and the stash, ammo, and experience.
