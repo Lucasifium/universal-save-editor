@@ -31841,9 +31841,6 @@ Swim
 Stat levels
 = 능력치 레벨
 
-The Chao garden file SONIC2B__ALF (the PC release). The level and the points of every stat for each Chao in the garden; the garden's checksum is rewritten.
-= Chao 정원 파일 SONIC2B__ALF입니다(PC판). 정원에 있는 각 Chao의 모든 능력치 레벨과 포인트를 편집하며, 정원의 체크섬은 다시 기록됩니다.
-
 Add to
 = 추가 대상
 
@@ -35613,9 +35610,6 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set).
 = JC Denton용 게임 화면: 크레딧, 스킬 포인트, 생체전기 에너지, 신체 부위별 체력, 탄약, 의료 키트 및 기타 아이템 수, 스킬과 증강 레벨(게임이 생략한 값은 설정할 수 없음).
-
-Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet
-= Chao 가든 파일용 게임 화면: 각 Chao의 레벨과 모든 능력치(수영, 비행, 달리기, 파워, 스태미나, 운, 지능)의 포인트. 가든의 체크섬은 다시 기록됩니다. 메인 세이브(링, 엠블럼)는 아직 편집하지 않습니다
 
 Game screen for the level saves (.player); the auto save is unpacked for Value search. Metro Exodus has a Max crafting materials button that fills metal and chemicals to 300 (the Reader and Ranger Hardcore limit; Normal allows more)
 = 레벨 세이브(.player)용 게임 화면: 자동 세이브는 값 검색을 위해 압축 해제됩니다. Metro Exodus에는 금속과 화학물질을 300까지 채우는 제작 재료 최대로 버튼이 있습니다(Reader와 Ranger Hardcore의 한도이며 Normal은 더 많이 허용)
@@ -49189,8 +49183,6 @@ Bullets that hit
 = 명중한 총알
 Businesses
 = 사업체
-Carried items
-= 소지한 아이템
 Catalina's robberies
 = 카탈리나의 강도질
 Chi
@@ -50319,8 +50311,6 @@ Very large amounts can overflow the game's own limit and wrap around to a negati
 = SAVE.DAT의 {0} 캐릭터입니다. 생명점, 레벨, 경험치, 기술 포인트, S.P.E.C.I.A.L., 기술, 처치 수, 인벤토리 수량을 제자리에서 바꿉니다.
 
 # file notes, value warnings, read-only reasons
-A level above what the game expects can crash it or lock content. The allowed range shown is what the save file can hold, not what the game accepts.
-= 게임이 예상하는 것보다 높은 레벨은 게임이 멈추거나 콘텐츠가 잠길 수 있습니다. 표시된 범위는 파일이 담을 수 있는 값이지 게임이 받아들이는 값이 아닙니다.
 
 Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
 = Anno 1800 세이브: 코인을 읽기 위해 게임 데이터의 압축을 풀고 저장할 때 다시 압축합니다. 큰 세이브는 몇 초 걸립니다.
@@ -50530,8 +50520,6 @@ Game screen: level, experience, gold, difficulty, unspent points, the four stats
 = 게임 화면: 레벨, 경험치, 골드, 난이도, 남은 포인트, 네 가지 능력치, 체력, 마나, 소지한 물약과 두루마리.
 
 # Mass Effect 3
-Power upgrades
-= 파워 업그레이드
 
 Rank {0}
 = 랭크 {0}
@@ -53196,12 +53184,6 @@ Hats
 Turns taken
 = 진행한 턴
 
-Antidotes
-= 해독제
-
-Island unlocked
-= 섬 해제됨
-
 Game screen: the hero's gold, morality, renown level, age, and the general, strength, skill and will experience left to spend
 = 게임 화면: 영웅의 골드, 도덕성, 명성 레벨, 나이와 아직 쓰지 않은 일반, 힘, 기술, 의지 경험치
 
@@ -55468,9 +55450,6 @@ Game screen: money, and the level, experience, attributes and skills of your tea
 savegame<NNNN>.dat (one file per save) from C:\\Users\\Public\\Documents\\Jagged Alliance - Crossfire. Money, and the level, experience, attributes and skills of your team and of every other mercenary. Close the game first.
 = C:\Users\Public\Documents\Jagged Alliance - Crossfire의 savegame<NNNN>.dat(저장마다 파일 하나). 돈, 그리고 내 팀과 다른 모든 용병의 레벨, 경험치, 능력치, 기술. 먼저 게임을 종료하세요.
 
-Game screen: money, and the level, experience, attributes and skills of your team and of every other mercenary
-= 게임 화면: 돈, 그리고 내 팀과 다른 모든 용병의 레벨, 경험치, 능력치, 기술
-
 gamestate.xrg from the save's folder under Sbz1\\Save in the game's folder. Gold, the gold found in each mission, and what each character carries. Close the game first.
 = 게임 폴더의 Sbz1\Save 안 저장 폴더에 있는 gamestate.xrg. 골드, 임무마다 찾은 골드, 각 캐릭터가 지닌 물건. 먼저 게임을 종료하세요.
 
@@ -55581,8 +55560,6 @@ Game screen: money, and the health, attributes, skills, level and wage of every 
 
 In the sector
 = 구역 안
-Air jump
-= 공중 점프
 Bond
 = 결합
 Campus
@@ -56581,9 +56558,6 @@ A player001.sav file from the Savegame folder. Money. Close the game first.
 Game screen: each player's class, money, lives, health, mana and potion, the difficulty and the modifiers
 = 게임 화면: 각 플레이어의 직업, 돈, 목숨, 체력, 마나, 물약과 난이도, 변경 옵션
 
-Potion
-= 물약
-
 Infinite lives
 = 무한 목숨
 
@@ -56694,6 +56668,990 @@ WayneTech Chips
 = 웨인테크 칩
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = 게임 화면: 스터드, 웨인테크 칩, 플레이 시간. 암호화는 자동으로 처리되며 나머지는 모두 트리에 있습니다.
+
+100cc: Flower Cup
+= 100cc: 플라워컵
+
+100cc: Mushroom Cup
+= 100cc: 버섯컵
+
+100cc: Special Cup
+= 100cc: 스페셜컵
+
+100cc: Star Cup
+= 100cc: 스타컵
+
+150cc: Flower Cup
+= 150cc: 플라워컵
+
+150cc: Mushroom Cup
+= 150cc: 버섯컵
+
+150cc: Special Cup
+= 150cc: 스페셜컵
+
+150cc: Star Cup
+= 150cc: 스타컵
+
+50cc: Flower Cup
+= 50cc: 플라워컵
+
+50cc: Mushroom Cup
+= 50cc: 버섯컵
+
+50cc: Star Cup
+= 50cc: 스타컵
+
+<ROM name>.sav or .dsv
+= <ROM 이름>.sav 또는 .dsv
+
+Adamant
+= Adamant
+
+Air Orb lit
+= 바람의 오브 빛남
+
+Airship
+= 비공정
+
+Alis
+= Alis
+
+An emulator's save file. A Pokémon without a photo in the report has no score to change.
+= 에뮬레이터 세이브 파일입니다. 리포트에 사진이 없는 포켓몬은 바꿀 점수가 없습니다.
+
+An emulator's save file. A weapon or armor that is worn is only shown: take it off in the game to change it here.
+= 에뮬레이터 세이브 파일입니다. 장착 중인 무기와 방어구는 표시만 됩니다. 여기서 바꾸려면 게임에서 먼저 벗으세요.
+
+An emulator's save file. Every slot in use has its own panel, and its own column in the lists. The whole party shares one bag with room for 24 items.
+= 에뮬레이터 세이브 파일입니다. 사용 중인 슬롯마다 패널과 목록의 열이 따로 있습니다. 파티 전체가 24칸짜리 가방 하나를 함께 씁니다.
+
+An emulator's save file. Times are in hundredths of a second: 6000 is one minute.
+= 에뮬레이터 세이브 파일입니다. 시간은 100분의 1초 단위이며 6000이 1분입니다.
+
+Beach
+= 해변
+
+Best times
+= 최고 기록
+
+Black Yoshi
+= 검정 요시
+
+Bottle
+= Bottle
+
+Canoe
+= Canoe
+
+Challenge Score
+= Challenge Score
+
+Challenge scores
+= 챌린지 점수
+
+Chime
+= Chime
+
+Courses
+= 코스
+
+Crown
+= Crown
+
+Cube
+= Cube
+
+Cups
+= 컵
+
+Dash Engine
+= 대시 엔진
+
+Earth Orb lit
+= 땅의 오브 빛남
+
+Fire Orb lit
+= 불의 오브 빛남
+
+Floater
+= Floater
+
+Game screen: Black and White Yoshi, the trial courses, and the best scores of the story and every course
+= 게임 화면: 검정·하양 요시, 트라이얼 코스, 스토리와 각 코스의 최고 점수
+
+Game screen: Meseta, the party's levels, HP, MP, stats and spells, and every item for all five slots
+= 게임 화면: 메세타, 파티의 레벨, HP, MP, 능력치, 마법, 다섯 슬롯의 모든 아이템
+
+Game screen: gil, every hero's class, level, stats, weapons, armor and spells, the orbs, items and key items
+= 게임 화면: 길, 각 영웅의 직업, 레벨, 능력치, 무기, 방어구, 마법, 오브, 아이템과 중요 아이템
+
+Game screen: how far Sonic and Blaze have come, lives, Chaos Emeralds, Time Attack, the sound test and the score of every act
+= 게임 화면: 소닉과 블레이즈의 진행도, 목숨, 카오스 에메랄드, 타임어택, 사운드 테스트, 각 액트의 점수
+
+Game screen: open courses, food, Pester Balls, Poké Flute and Dash Engine, challenge scores and the score of every photo in the report
+= 게임 화면: 열린 코스, 먹이, 페스터볼, 포켓몬 피리와 대시 엔진, 챌린지 점수, 리포트의 각 사진 점수
+
+Game screen: the cups of all three classes and the best times and drivers of every track
+= 게임 화면: 세 클래스의 컵과 각 트랙의 최고 기록 및 드라이버
+
+Game screen: the last opponent beaten, wins, losses, circuit scores and best times for all eight slots
+= 게임 화면: 마지막으로 이긴 상대, 승패, 서킷 점수와 최고 기록 (여덟 슬롯 모두)
+
+Heal
+= Heal
+
+Herb
+= Herb
+
+Hero 1
+= 영웅 1
+
+Hero 2
+= 영웅 2
+
+Hero 3
+= 영웅 3
+
+Hero 4
+= 영웅 4
+
+Lives: Blaze
+= 목숨: 블레이즈
+
+Lives: Sonic
+= 목숨: 소닉
+
+Lute
+= Lute
+
+Myau
+= Myau
+
+Noah
+= Noah
+
+Odin
+= Odin
+
+Oxyale
+= Oxyale
+
+PKMN Report
+= PKMN Report
+
+Pester Balls
+= 페스터볼
+
+Place 1
+= 1위
+
+Place 2
+= 2위
+
+Place 3
+= 3위
+
+Place 4
+= 4위
+
+Place 5
+= 5위
+
+Poké Flute
+= 포켓몬 피리
+
+Pokémon Food
+= 포켓몬 푸드
+
+Progress: Blaze
+= 진행도: 블레이즈
+
+Progress: Sonic
+= 진행도: 소닉
+
+Pure
+= Pure
+
+Rainbow Cloud
+= 무지개 구름
+
+Report scores
+= 리포트 점수
+
+River
+= 강
+
+Rod
+= Rod
+
+Scores
+= 점수
+
+Slab
+= Slab
+
+Slot 5: party
+= 슬롯 5: 파티
+
+Soft
+= Soft
+
+Spell charges
+= 마법 횟수
+
+Story scores
+= 스토리 점수
+
+TNT
+= TNT
+
+Tail
+= Tail
+
+Tent
+= Tent
+
+The emulator's save folder: Kega Fusion keeps it next to the ROM or in its battery RAM folder, RetroArch in saves\\
+= 에뮬레이터의 세이브 폴더: Kega Fusion은 ROM 옆이나 배터리 RAM 폴더, RetroArch는 saves\\
+
+There is no room left in this bag.
+= 이 가방에는 남은 자리가 없습니다.
+
+Time Attack
+= 타임어택
+
+Trial courses
+= 트라이얼 코스
+
+Trial scores
+= 트라이얼 점수
+
+Tunnel
+= 터널
+
+Valley
+= 계곡
+
+Water Orb lit
+= 물의 오브 빛남
+
+White Yoshi
+= 하양 요시
+
+Library
+= 라이브러리
+
+Fuselages
+= 기체
+
+Theater
+= 극장
+
+P Crystals
+= P 크리스탈
+
+Quest Points
+= 퀘스트 포인트
+
+Tune Points
+= 튠 포인트
+
+Fishing Points
+= 낚시 포인트
+
+Customize menu
+= 커스터마이즈 메뉴
+
+Change Type menu
+= 타입 변경 메뉴
+
+Rings collected
+= 모은 링
+
+Ships harpooned
+= 작살로 잡은 배
+
+Talks with people
+= 사람들과 나눈 대화
+
+A decrypted save.dat. Kisuke and Momohime each have a column for every slot in use. Experience follows the level.
+= 복호화된 save.dat입니다. 사용 중인 슬롯마다 키스케와 모모히메의 열이 있습니다. 경험치는 레벨을 따라갑니다.
+
+Slot 1: Kisuke
+= 슬롯 1: 키스케
+
+Slot 1: Momohime
+= 슬롯 1: 모모히메
+
+Slot 2: Kisuke
+= 슬롯 2: 키스케
+
+Slot 2: Momohime
+= 슬롯 2: 모모히메
+
+Slot 3: Kisuke
+= 슬롯 3: 키스케
+
+Slot 3: Momohime
+= 슬롯 3: 모모히메
+
+Slot 4: Kisuke
+= 슬롯 4: 키스케
+
+Slot 4: Momohime
+= 슬롯 4: 모모히메
+
+Slot 5: Kisuke
+= 슬롯 5: 키스케
+
+Slot 5: Momohime
+= 슬롯 5: 모모히메
+
+Progress and the Chao garden are two files, and both open here. Times are in hundredths of a second: 6000 is one minute.
+= 진행 상황과 차오 가든은 파일이 따로 있으며 둘 다 여기서 열립니다. 시간은 100분의 1초 단위로, 6000이 1분입니다.
+
+Boss attack
+= 보스 어택
+
+Chao gardens
+= 차오 가든
+
+Chao races and karate
+= 차오 레이스와 가라테
+
+Kart racing
+= 카트 레이싱
+
+Menu themes
+= 메뉴 테마
+
+Most rings
+= 최다 링
+
+Stat grades
+= 능력치 등급
+
+Animal parts
+= 동물 파츠
+
+Race medals
+= 레이스 메달
+
+Drawings
+= 그림
+
+Instruments
+= 악기
+
+Dances
+= 춤
+
+Total rings
+= 총 링
+
+Emblems
+= 엠블럼
+
+Hero story
+= 히어로 스토리
+
+Dark story
+= 다크 스토리
+
+Last story
+= 라스트 스토리
+
+2P battles won: Player 1
+= 2P 배틀 승리: 플레이어 1
+
+2P battles won: Player 2
+= 2P 배틀 승리: 플레이어 2
+
+Green Hill Zone
+= Green Hill Zone
+
+Hero story bosses
+= 히어로 스토리 보스
+
+Dark story bosses
+= 다크 스토리 보스
+
+All bosses
+= 모든 보스
+
+Eggman
+= 에그맨
+
+Rouge
+= 루주
+
+Chao Race: visited
+= 차오 레이스: 방문함
+
+Chao Race: Beginner
+= 차오 레이스: 초급
+
+Chao Race: Jewel
+= 차오 레이스: 보석
+
+Chao Race: Challenge
+= 차오 레이스: 챌린지
+
+Chao Race: Hero
+= 차오 레이스: 히어로
+
+Chao Race: Dark
+= 차오 레이스: 다크
+
+Chao Karate: visited
+= 차오 가라테: 방문함
+
+Chao Karate: Beginner
+= 차오 가라테: 초급
+
+Chao Karate: Standard
+= 차오 가라테: 표준
+
+Chao Karate: Expert
+= 차오 가라테: 고급
+
+Chao Karate: Super
+= 차오 가라테: 슈퍼
+
+Omochao
+= 오모차오
+
+Eggrobo
+= 에그로보
+
+Beginner: cleared
+= 초급: 클리어
+
+Beginner: best time
+= 초급: 최고 기록
+
+Standard: cleared
+= 표준: 클리어
+
+Standard: best time
+= 표준: 최고 기록
+
+Expert: cleared
+= 고급: 클리어
+
+Expert: best time
+= 고급: 최고 기록
+
+Maria
+= 마리아
+
+Secretary
+= 비서
+
+Chao Kindergarten
+= 차오 유치원
+
+Hero Garden
+= 히어로 가든
+
+Dark Garden
+= 다크 가든
+
+Beginner Race
+= 초급 레이스
+
+Jewel Race
+= 보석 레이스
+
+Challenge Race
+= 챌린지 레이스
+
+Hero Race
+= 히어로 레이스
+
+Dark Race
+= 다크 레이스
+
+Party Race
+= 파티 레이스
+
+Beginner: Crab Pool
+= 초급: 크랩 풀
+
+Beginner: Stump Valley
+= 초급: 스텀프 밸리
+
+Beginner: Mushroom Forest
+= 초급: 머시룸 포레스트
+
+Beginner: Block Canyon
+= 초급: 블록 캐니언
+
+Jewel: Aquamarine
+= 보석: 아쿠아마린
+
+Jewel: Topaz
+= 보석: 토파즈
+
+Jewel: Peridot
+= 보석: 페리도트
+
+Jewel: Garnet
+= 보석: 가넷
+
+Jewel: Onyx
+= 보석: 오닉스
+
+Jewel: Diamond
+= 보석: 다이아몬드
+
+Challenge
+= 챌린지
+
+Garden
+= 가든
+
+Karate rank
+= 가라테 등급
+
+Jewel
+= 보석
+
+Eyes
+= 눈
+
+Mouth
+= 입
+
+Emote ball
+= 감정 구슬
+
+Hat
+= 모자
+
+Medal
+= 메달
+
+Ears
+= 귀
+
+Forehead
+= 이마
+
+Horns
+= 뿔
+
+Wings
+= 날개
+
+Beginner
+= 초급
+
+Aquamarine
+= 아쿠아마린
+
+Peridot
+= 페리도트
+
+Garnet
+= 가넷
+
+Onyx
+= 오닉스
+
+Drawing 1
+= 그림 1
+
+Drawing 2
+= 그림 2
+
+Drawing 3
+= 그림 3
+
+Drawing 4
+= 그림 4
+
+Drawing 5
+= 그림 5
+
+Song 1
+= 노래 1
+
+Song 2
+= 노래 2
+
+Song 3
+= 노래 3
+
+Song 4
+= 노래 4
+
+Song 5
+= 노래 5
+
+Bell
+= 종
+
+Castanets
+= 캐스터네츠
+
+Cymbals
+= 심벌즈
+
+Drum
+= 북
+
+Flute
+= 플루트
+
+Maracas
+= 마라카스
+
+Trumpet
+= 트럼펫
+
+Tambourine
+= 탬버린
+
+Shake dance
+= 흔들기 춤
+
+Spin dance
+= 회전 춤
+
+Step dance
+= 스텝 춤
+
+Go go dance
+= 고고 춤
+
+All three scenarios. New equipment goes in an empty place or in the headquarters, and is put on in the game.
+= 세 시나리오를 모두 지원합니다. 새 장비는 빈자리나 본부에 들어가며 게임에서 장착합니다.
+
+Headquarters: weapons
+= 본부: 무기
+
+Headquarters: accessories
+= 본부: 액세서리
+
+Headquarters: items
+= 본부: 아이템
+
+Battle difficulty
+= 전투 난이도
+
+Highest HP
+= 최대 HP
+
+Highest MP
+= 최대 MP
+
+Level 1
+= 레벨 1
+
+Level 2
+= 레벨 2
+
+Level 3
+= 레벨 3
+
+Level 4
+= 레벨 4
+
+Items someone wears can be changed once they are taken off in the game.
+= 착용 중인 아이템은 게임에서 벗으면 바꿀 수 있습니다.
+
+Pixies
+= 요정
+
+Melody
+= 멜로디
+
+Rodi
+= 로디
+
+Basso
+= 바소
+
+Akane
+= 아카네
+
+Doyle
+= 도일
+
+Lisa
+= 리사
+
+An emulator's save file. Experience follows the level.
+= 에뮬레이터의 세이브 파일입니다. 경험치는 레벨을 따라갑니다.
+
+Magic and items
+= 마법과 아이템
+
+Areas
+= 지역
+
+An emulator's save file. A full heart or magic pot is eight eighths.
+= 에뮬레이터의 세이브 파일입니다. 가득 찬 하트나 마법 항아리는 8분의 8입니다.
+
+The emulator's save folder: Mednafen keeps <ROM name>.bkr (the console's memory) and .bcr (the cartridge) in sav\\, RetroArch in saves\\
+= 에뮬레이터의 세이브 폴더: Mednafen은 <ROM name>.bkr(본체 메모리)와 .bcr(카트리지)를 sav\\에, RetroArch는 saves\\에 보관합니다
+
+<ROM name>.bkr or .bcr
+= <ROM name>.bkr or .bcr
+
+<game>.gci (progress and Chao garden are two files)
+= <game>.gci (진행 상황과 차오 가든은 서로 다른 파일입니다)
+
+A Controller Pak or an emulator's save file. A key counts as found once you hold it.
+= 컨트롤러 팩 또는 에뮬레이터의 세이브 파일입니다. 열쇠는 가지고 있으면 찾은 것으로 처리됩니다.
+
+A new level sets the experience, not the stats. Equipment is put on in the game.
+= 레벨을 바꾸면 경험치가 바뀌지만 능력치는 바뀌지 않습니다. 장비는 게임에서 착용하세요.
+
+Also sold as Crusader of Centy. The animals you add wait for you to pick them.
+= Crusader of Centy라는 이름으로도 발매되었습니다. 추가한 동물은 게임에서 고를 수 있습니다.
+
+Arche
+= 아체
+
+Chaos Blade
+= Chaos Blade
+
+Chester
+= 체스터
+
+Claus
+= 클라스
+
+Cress
+= 크레스
+
+Cress's mastery
+= 크레스의 숙련도
+
+Demon Fang
+= Demon Fang
+
+Distortion Blade
+= Distortion Blade
+
+Every save on the Controller Pak is a slot. The bag holds 150 things.
+= 컨트롤러 팩의 세이브 하나가 슬롯 하나입니다. 가방에는 150개까지 들어갑니다.
+
+Game screen for all three scenarios: gold, difficulty, everyone's level, stats, items and spells, and the headquarters' weapons and items
+= 세 시나리오 모두를 위한 게임 화면: 골드, 난이도, 모두의 레벨, 능력치, 아이템과 마법, 본진의 무기와 아이템
+
+Game screen: Gald, everyone's level, HP, TP and stats, sword arts mastery, and how many of each item, food, weapon and piece of armor you hold
+= 게임 화면: 갈드, 모두의 레벨, HP, TP, 능력치, 검술 숙련도, 아이템·음식·무기·방어구의 소지 수
+
+Game screen: HP, MP, agility, defense, the four elements and every healing item, wing and amulet in the bag
+= 게임 화면: HP, MP, 민첩, 방어, 네 가지 속성, 가방 속의 모든 회복 아이템, 날개, 부적
+
+Game screen: character, zone, lives and continues of every slot, and the Chaos Emeralds of Sonic 3 on its own
+= 게임 화면: 각 슬롯의 캐릭터, 존, 목숨, 컨티뉴, 소닉 3 단독판의 카오스 에메랄드
+
+Game screen: gold, everyone's level, experience, stats, items and spells, and the pixies found
+= 게임 화면: 골드, 모두의 레벨, 경험치, 능력치, 아이템과 마법, 찾은 요정
+
+Game screen: gold, red jewels, health, items, keys, subweapon, difficulty, endings and unlocks of every slot
+= 게임 화면: 각 슬롯의 골드, 붉은 보석, 체력, 아이템, 열쇠, 서브웨폰, 난이도, 엔딩과 해금 요소
+
+Game screen: health, Malins, abilities, animal friends and items of every slot
+= 게임 화면: 각 슬롯의 체력, 말린, 능력, 동물 친구, 아이템
+
+Game screen: horns, keys, life, magic, weapons, armor, items and crystals for all three slots
+= 게임 화면: 세 슬롯의 뿔, 열쇠, 체력, 마력, 무기, 방어구, 아이템, 크리스탈
+
+Game screen: level, Mon, spirit, souls and every item, accessory and book of Kisuke and Momohime, and the difficulty, for all five slots
+= 게임 화면: 다섯 슬롯의 난이도와 키스케, 모모히메의 레벨, 몬, 영력, 혼, 모든 아이템·장신구·책
+
+Game screen: level, lives, HP, SP, magic, items and the best scores
+= 게임 화면: 레벨, 목숨, HP, SP, 마법, 아이템, 최고 점수
+
+Game screen: level, rings, P Crystals, hunter rank, robot parts, fuselages, quests, songs and theater scenes
+= 게임 화면: 레벨, 링, P 크리스탈, 헌터 랭크, 로봇 부품, 기체, 퀘스트, 노래, 극장 장면
+
+Game screen: story progress, ranks, scores, times, upgrades, lives and rings, and the Chao garden with every Chao's type, stats, looks and lessons
+= 게임 화면: 스토리 진행, 랭크, 점수, 시간, 업그레이드, 목숨과 링, 차오 가든에 있는 모든 차오의 유형, 능력치, 외모, 수업
+
+Light Spear
+= Light Spear
+
+Lightning Tiger Blade
+= Lightning Tiger Blade
+
+Mint
+= 민트
+
+Most hits in a combo
+= 최다 콤보 수
+
+Rising Phoenix
+= Rising Phoenix
+
+Sonic 3
+= Sonic 3
+
+Sonic 3 & Knuckles
+= Sonic 3 & Knuckles
+
+Sonic 3 on its own and together with Sonic & Knuckles keep separate slots.
+= 소닉 3 단독과 소닉 & 너클즈를 합친 게임은 슬롯이 따로 있습니다.
+
+Suzu
+= 스즈
+
+Swallow Dance
+= Swallow Dance
+
+Sword Rain: Alpha
+= Sword Rain: Alpha
+
+Tiger Blade
+= Tiger Blade
+
+Void Shift
+= Void Shift
+
+Slot 10
+= 슬롯 10
+
+Slot 11
+= 슬롯 11
+
+Slot 12
+= 슬롯 12
+
+Slot 13
+= 슬롯 13
+
+Slot 14
+= 슬롯 14
+
+Slot 15
+= 슬롯 15
+
+Slot 16
+= 슬롯 16
+
+<ROM name>.sav, .dsv or .duc
+= <ROM 이름>.sav, .dsv 또는 .duc
+
+A sword you tick starts out as the smithy hands it over. All potions share four bottles.
+= 체크한 검은 강화하지 않은 상태로 시작합니다. 모든 물약은 병 네 개를 함께 씁니다.
+
+Ability Scrolls
+= 어빌리티 두루마리
+
+An emulator's save file. A new level doesn't change the stats. The items after the bag lie in the storage.
+= 에뮬레이터 세이브 파일입니다. 레벨을 바꿔도 능력치는 바뀌지 않습니다. 가방 다음의 도구는 창고에 있는 것입니다.
+
+Bestiary
+= 몬스터 도감
+
+Bonus Agility
+= 보너스 민첩
+
+Bonus CP
+= 보너스 CP
+
+Bonus Stamina
+= 보너스 스태미나
+
+Bonus stats are those a character keeps from resets.
+= 보너스 능력치는 레벨을 초기화한 캐릭터에게 남는 값입니다.
+
+Exclusive items
+= 전용 도구
+
+Game screen: Rhythmia, every character with level, resets and bonus stats, items, shards, ability scrolls and CollectaCards of both slots
+= 게임 화면: Rhythmia, 모든 캐릭터의 레벨, 초기화 횟수, 보너스 능력치, 아이템, 조각, 어빌리티 두루마리, 컬렉션 카드(두 슬롯)
+
+Game screen: gold, life, magic, shield, bombs, arrows, potions, tools, every sword and how far it is forged, inns and bestiary
+= 게임 화면: 골드, 생명, 마법, 방패, 폭탄, 화살, 물약, 도구, 모든 검과 강화 정도, 여관, 몬스터 도감
+
+Game screen: money, rank points, level, IQ, stats and moves of every Pokémon that joined, the bag and the storage
+= 게임 화면: 돈, 랭크 포인트, 동료가 된 모든 포켓몬의 레벨, IQ, 능력치, 기술, 가방, 창고
+
+Gummis
+= 젤리
+
+Highest magic
+= 최대 마법
+
+IQ
+= IQ
+
+Length
+= 길이
+
+Life (half hearts)
+= 생명(하트 반 개 단위)
+
+Model
+= 모델
+
+Pierce
+= 관통
+
+Poké
+= 포케
+
+Poké in the bank
+= 은행의 포케
+
+Potential
+= 잠재력
+
+Premium
+= 프리미엄
+
+Quest Medleys
+= 퀘스트 메들리
+
+RPCS3 keeps it in dev_hdd0\\home\\00000001\\savedata, in a folder for each save slot
+= RPCS3는 dev_hdd0\\home\\00000001\\savedata 안에 슬롯마다 폴더를 두어 저장합니다
+
+Resets
+= 초기화 횟수
+
+Slot 1 cards
+= 슬롯 1 카드
+
+Slot 1 characters
+= 슬롯 1 캐릭터
+
+Slot 2 cards
+= 슬롯 2 카드
+
+Slot 2 characters
+= 슬롯 2 캐릭터
+
+Spin
+= 회전 베기
+
+TMs and HMs
+= 기술머신과 비전머신
+
+Width
+= 폭
+
+There are only four bottles.
+= 병은 네 개뿐입니다.
+
+There is more life than the hearts hold.
+= 생명이 하트 수보다 많습니다.
+
+There is more magic than the highest magic allows.
+= 마법이 최대 마법보다 많습니다.
+
+There is more in the bag than it holds.
+= 가방 용량을 넘었습니다.
+
+There is no room left in the storage.
+= 창고에 빈자리가 없습니다.
 
 Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them; change one and check it in the game.
 = HQ가 보유한 아이템이며, 게임의 아이템 번호 기준입니다(보유 중인 것만 표시). 엘리륨, 합금, Meld도 포함됩니다. 하나를 변경한 뒤 게임에서 확인하세요.
