@@ -1,0 +1,2928 @@
+t	0	Goku's Turtle Hermit Gi
+t	1	Goku's Turtle Hermit Gi (King Kai)
+t	2	Goku's Turtle Hermit Gi (Go)
+t	3	Goku's Turtle Hermit Gi (No Character)
+t	4	Yamcha's Turtle Hermit Gi
+t	5	Goku's Yardrat Clothes
+t	6	GT Goku's Gi
+t	7	Tien Shinhan's Gi
+t	8	Piccolo's Clothes
+t	9	Demon Clothes (Piccolo)
+t	10	Demon Clothes (Piccolo, with Cape)
+t	11	Demon Clothes (Gohan, Kid)
+t	12	Battle Suit (Raditz)
+t	13	Battle Suit (Nappa)
+t	14	Battle Suit (Vegeta, on entry)
+t	15	Battle Suit (Frieza Saga Vegeta)
+t	16	Battle Suit (Gohan)
+t	17	Battle Suit (Krillin)
+t	18	Training Suit
+t	19	Battle Suit (Bardock)
+t	20	Battle Suit (Ginyu Force White)
+t	21	Battle Suit (Ginyu Force Black)
+t	22	Battle Suit (Cooler's Armored Squadron)
+t	23	Battle Suit (Turles)
+t	24	Android 17's Clothes
+t	25	Android 18's Clothes (RR)
+t	26	Beerus' Clothes
+t	27	Hercule's Clothes
+t	28	Majin Buu's Clothes
+t	29	Dr. Gero's Clothes
+t	30	Android 19's Clothes
+t	31	Android 16's Clothes
+t	32	Videl's Clothes
+t	33	Trunks' CC Clothes
+t	34	Broly's Clothes
+t	35	Vegito's Clothes
+t	36	Gogeta's Clothes
+t	37	Super 17's Clothes
+t	38	Pan's Clothes
+t	39	Great Saiyaman Suit
+t	40	Yamcha's Clothes
+t	41	Gohan's High School Clothes
+t	42	Supreme Kai's Clothes
+t	43	Dabura's Clothes
+t	44	Uub's Clothes
+t	45	Kid Chi-Chi's Clothes
+t	46	Ox King's Clothes
+t	47	Spike the Devil Man Suit
+t	48	Krillin's Orin Temple Gi
+t	49	Murasaki-style Ninja Suit
+t	50	Lord Slug's Clothes
+t	51	Mr. Popo's Clothes
+t	52	Karinga Tribe Costume
+t	53	Saiyuki Costume
+t	54	Wild Rider Suit
+t	55	Android 18's Clothes (Casual)
+t	56	GT Trunks' Clothes
+t	57	Launch Costume
+t	58	Commander Red Costume
+t	59	King Kai Costume
+t	60	Chi-Chi Costume
+t	61	General Blue Costume
+t	62	Bandages the Mummy Costume
+t	63	Fortuneteller Baba's Clothes
+t	64	Emperor Pilaf's Clothes
+t	65	XENOVERSE 10th Anniversary Festival Uniform (Gold)
+t	66	XENOVERSE 10th Anniversary Festival Uniform (Silver)
+t	67	XENOVERSE 10th Anniversary Festival Uniform (Bronze)
+t	68	XENOVERSE 10th Anniversary Commemorative T-shirt 1
+t	69	XENOVERSE 10th Anniversary Commemorative T-shirt 2
+t	70	XENOVERSE 10th Anniversary Commemorative T-shirt 3
+t	74	Gohan (Beast) T-Shirt
+t	77	Battle Suit (King Cold, Custom)
+t	78	Zamasu's Clothes (Custom)
+t	79	SSGSS Vegito T-Shirt
+t	80	Cooler (Final Form) T-Shirt
+t	81	Bardock T-Shirt
+t	82	Goku's Old Gi
+t	83	6th Festival Uniform (Universe 6, Bronze)
+t	84	6th Festival Uniform (Universe 7)
+t	85	6th Festival Uniform (Universe 7, Gold)
+t	86	6th Festival Uniform (Universe 7, Silver)
+t	87	6th Festival Uniform (Universe 7, Bronze)
+t	88	6th Festival Uniform (Universe 11)
+t	89	6th Festival Uniform (Universe 11, Gold)
+t	90	Fu (Ultra Supervillain)'s Clothes
+t	91	Videl T-Shirt (Custom)
+t	92	Goku's Yardrat Clothes (Custom)
+t	93	Yamcha's Clothes (Custom)
+t	94	Launch Costume (Custom)
+t	95	Battle Suit (Fasha, Custom)
+t	102	Goku (Ultra Supervillain Quelled)'s Clothes
+t	103	Uniform
+t	104	Ultimate Turtle Hermit Costume
+t	105	Training Temple Gi
+t	106	School Uniform (Male)
+t	107	Pilot Suit
+t	108	4-Star Dragon Ball Costume
+t	110	Ultimate Turtle Hermit Costume (2)
+t	111	Uniform (2)
+t	122	Bio Suit
+t	123	Hero Suit
+t	124	Elite Suit
+t	125	Berserker Suit
+t	126	Ultimate F Suit
+t	127	Cosmic Suit
+t	128	Z Fighting Suit
+t	129	Buu-gi
+t	130	Buu-gi Gravity
+t	131	Dyno Woo-gi
+t	132	Dynamic Strong Suit
+t	133	Fun Suit
+t	134	Light Heart Suit
+t	135	Buu-gi (2)
+t	136	Buu-gi Gravity (2)
+t	137	Dyno Woo-gi (2)
+t	138	Dynamic Strong Suit (2)
+t	139	Fun Suit (2)
+t	140	Light Heart Suit (2)
+t	141	Time Patroller Suit
+t	142	Time Patroller Suit (2)
+t	143	Time Patroller Suit (3)
+t	144	Time Patroller Suit (4)
+t	145	Time Patroller Suit (5)
+t	146	Time Patroller Suit (6)
+t	147	Gold Battle Suit
+t	148	Crystal Battle Suit
+t	149	Turtle Hermit's Aloha Outfit
+t	150	Mira's Clothes
+t	151	Towa's Clothes
+t	152	Whis Symbol Gi
+t	153	Gohan's Tracksuit
+t	154	Whis Symbol Battle Suit
+t	155	Battle Suit (Nappa) ★
+t	156	Commander Red Costume ★
+t	157	Battle Suit (Raditz) ★
+t	158	Emperor Pilaf's Clothes ★
+t	159	Battle Suit (Ginyu Force White) ★
+t	160	Lord Slug's Clothes ★
+t	161	Supreme Kai's Clothes ★
+t	162	General Blue Costume ★
+t	163	Yamcha's Turtle Hermit Gi ★
+t	164	Bandages the Mummy Costume ★
+t	165	Videl Outfit
+t	166	Orange Star High School Outfit
+t	167	Jaco Suit
+t	168	Gohan's Clothes (Kid)
+t	169	Battle Suit (King Vegeta)
+t	170	Mutaito's Gi
+t	171	Chiaotzu's Clothes (With Collar)
+t	172	Vegeta's Clothes
+t	173	Goku's Clothes (Casual)
+t	174	Majuub's Clothes
+t	175	Yamcha's Baseball Uniform
+t	176	Piccolo's School Clothes
+t	177	Super Baby 2's Clothes
+t	178	GT Vegeta's Clothes
+t	179	Pikkon's Clothes
+t	180	Goku's Work Clothes
+t	181	Goku's Tracksuit
+t	182	Vegeta's Normal Clothes
+t	183	Future Trunks's Clothes
+t	184	Gohan's Gi (Adult)
+t	185	Chiaotzu's Clothes
+t	186	Cell's Suit (Perfect)
+t	187	Goku's Damaged Turtle Hermit Gi
+t	188	Frieza's Suit (Final Form)
+t	189	Battle Suit (Fasha)
+t	190	Gi (Turtle)
+t	191	Gi (Crane)
+t	192	Gi (Demon)
+t	193	Gi (Ginyu Force)
+t	194	Gi (Red Ribbon Army)
+t	195	Gi (CC)
+t	196	Ninja Suit (Turtle)
+t	197	Ninja Suit (Crane)
+t	198	Ninja Suit (Demon)
+t	199	Ninja Suit (Ginyu Force)
+t	200	Ninja Suit (Red Ribbon Army)
+t	201	Ninja Suit (CC)
+t	202	Battle Suit (Turtle)
+t	203	Battle Suit (Crane)
+t	204	Battle Suit (Demon)
+t	205	Battle Suit (Ginyu Force)
+t	215	Baseball Uniform (Crane)
+t	225	Training Suit (CC)
+t	235	Elite Suit (Ginyu Force)
+t	236	Elite Suit (Red Ribbon Army)
+t	237	Elite Suit (CC)
+t	238	Tracksuit (Dodoria Colors)
+t	239	Tracksuit (Zarbon Colors)
+t	240	Tracksuit (Guldo Colors)
+t	241	Tracksuit (Jeice Colors)
+t	242	Tracksuit (Burter Colors)
+t	243	Tracksuit (Recoome Colors)
+t	244	Tracksuit (Captain Ginyu Colors)
+t	245	Tracksuit (Frieza Colors)
+t	246	Trendy Work Clothes
+t	250	Tracksuit (Metal Cooler Colors)
+t	257	Trendy Suit
+t	267	The Latest Fashion
+t	272	Tracksuit (Golden Frieza Colors)
+t	278	Time Patroller Outfit
+t	279	Time Patroller Outfit (2)
+t	281	Battle Suit (Time Patroller)
+t	282	Time Patroller Battle Gear
+t	283	Time Patroller Suit (7)
+t	284	Time Patrol Gi
+t	285	Time Patrol Gi (2)
+t	286	Time Patrol Logo Suit
+t	287	Open Beta Outfit
+t	288	Journey to the West Costume
+t	289	Magetta's Suit
+t	290	Battle Suit (Cabba)
+t	291	Battle Suit (King Cold)
+t	292	Battle Suit (Neiz)
+t	293	Battle Suit (Dore)
+t	294	Mecha Frieza Suit
+t	295	Champa's Clothes
+t	296	1-Star Dragon Ball Tournament Outfit
+t	297	2-Star Dragon Ball Tournament Outfit
+t	298	3-Star Dragon Ball Tournament Outfit
+t	299	4-Star Dragon Ball Tournament Outfit
+t	300	5-Star Dragon Ball Tournament Outfit
+t	301	6-Star Dragon Ball Tournament Outfit
+t	302	7-Star Dragon Ball Tournament Outfit
+t	303	Bojack's Clothes
+t	304	Bido's Clothes
+t	305	Zangya's Clothes
+t	306	Bujin's Clothes
+t	307	Kogu's Clothes
+t	308	Metal Cooler's Suit
+t	311	Android 13's Clothes
+t	312	Super Android 13's Clothes
+t	313	Paragus's Clothes
+t	314	Angol's Clothes
+t	315	Great Priest's Clothes
+t	316	Future Mai's Clothes
+t	317	Camo Bikini
+t	318	Zamasu's Clothes
+t	319	Future Trunks's Clothes (Super)
+t	320	Goku Black's Clothes
+t	321	Great Ape Suit
+t	322	Golden Great Ape Suit
+t	323	Trendy Swim Shorts
+t	324	Trendy Bikini
+t	325	Resistance Clothes
+t	326	Golden Turtle Hermit Gi
+t	327	Yajirobe's Clothes
+t	328	Super Saiyan 4 Suit (Goku)
+t	329	Amy's Battle Suit
+t	331	Ribrianne's Clothes
+t	332	Tuxedo
+t	333	Wedding Dress
+t	334	Pride Trooper Uniform
+t	335	Zen-Oh's Clothes
+t	336	Fused Zamasu's Clothes
+t	337	Android 21's Clothes
+t	338	Android 21's Clothes (2)
+t	339	Arabian Costume
+t	340	Tapion's Clothes
+t	342	Tapion's Clothes (Red)
+t	343	Tapion's Clothes (Blue)
+t	344	Tapion's Clothes (Yellow)
+t	345	Janemba Suit
+t	346	Santa Costume
+t	347	Goku's Snowsuit
+t	348	Vegeta's Snowsuit
+t	349	Broly (Full Power Super Saiyan)'s Clothes
+t	350	SSGSS Gogeta's Clothes
+t	351	Kakunsa's Clothes
+t	352	Rozie's Clothes
+t	353	Sumo Wrestler Costume
+t	354	Boxer Costume
+t	355	Android 21's Lab Uniform
+t	356	Universe 6 Baseball Uniform
+t	358	Majuub's Clothes (Gold)
+t	359	Android 21's Lab Uniform (Gold)
+t	360	Goku's Final DBZ Gi
+t	361	Cheelai's Clothes
+t	362	Broly's Battle Suit
+t	363	Broly's Battle Suit (w/ Restraint)
+t	364	Supreme Kai of Time's Clothes
+t	365	Bardock (DB Super)'s Clothes
+t	366	Gine (DB Super)'s Clothes
+t	367	Fu's Clothes
+t	368	Bulma (DB Super)'s Clothes
+t	369	Bergamo's Clothes
+t	370	Kale's Clothes
+t	371	Caulifla's Clothes
+t	372	Bulma (Kid)'s Clothes
+t	373	Trunks's Final DBZ Clothes
+t	374	Oolong's Clothes
+t	375	Android 17 (DB Super)'s Ranger Outfit
+t	376	King Vegeta (DBS)'s Battle Suit
+t	377	Yamcha's White Gi
+t	378	Pan's School Uniform
+t	379	Gamma 1's Clothes
+t	380	Gamma 2's Clothes
+t	381	Red Ribbon Soldier 94 Clothes
+t	382	Cell Max Suit
+t	383	Dr. Hedo Suit
+t	384	Great Saiyaman Suit (2)
+t	385	Goku's Turtle Hermit Gi (Custom)
+t	386	Android 17's Clothes (Custom)
+t	387	Android 18's Clothes (Skirt, Custom)
+t	388	Demon Clothes (Piccolo, with Cape, Custom)
+t	389	Battle Suit (Bardock, Custom)
+t	390	Super Baby 2's Clothes (Custom)
+t	391	Beerus's Clothes (Custom)
+t	392	Majin Buu's Clothes (Custom)
+t	393	Trunks's CC Clothes (Custom)
+t	394	Vegito's Clothes (Custom)
+t	395	Gogeta's Clothes (Custom)
+t	396	Pride Trooper Uniform (Custom)
+t	397	Super 17's Clothes (Custom)
+t	398	King Kai Costume (Custom)
+t	399	GT Vegeta's Jacket (Custom)
+t	400	Festival Uniform
+t	401	1st Festival Uniform (Universe 6)
+t	402	1st Festival Uniform (Universe 6, Gold)
+t	403	1st Festival Uniform (Universe 6, Silver)
+t	404	1st Festival Uniform (Universe 6, Bronze)
+t	405	2nd Festival Uniform (Universe 6)
+t	406	2nd Festival Uniform (Universe 6, Gold)
+t	407	2nd Festival Uniform (Universe 6, Silver)
+t	408	2nd Festival Uniform (Universe 6, Bronze)
+t	409	1st Festival Uniform (Universe 7)
+t	410	1st Festival Uniform (Universe 7, Gold)
+t	411	1st Festival Uniform (Universe 7, Silver)
+t	412	1st Festival Uniform (Universe 7, Bronze)
+t	413	2nd Festival Uniform (Universe 7)
+t	414	2nd Festival Uniform (Universe 7, Gold)
+t	415	2nd Festival Uniform (Universe 7, Silver)
+t	416	2nd Festival Uniform (Universe 7, Bronze)
+t	417	1st Festival Uniform (Universe 11)
+t	418	1st Festival Uniform (Universe 11, Gold)
+t	419	1st Festival Uniform (Universe 11, Silver)
+t	420	1st Festival Uniform (Universe 11, Bronze)
+t	421	2nd Festival Uniform (Universe 11)
+t	422	2nd Festival Uniform (Universe 11, Gold)
+t	423	2nd Festival Uniform (Universe 11, Silver)
+t	424	2nd Festival Uniform (Universe 11, Bronze)
+t	425	Goku T-Shirt
+t	426	Zamasu T-Shirt
+t	427	SSGSS Gogeta T-Shirt
+t	428	Pan T-Shirt
+t	429	Krillin T-Shirt
+t	430	Videl T-Shirt
+t	431	Android 18 T-Shirt
+t	432	Cell (Perfect) T-Shirt
+t	433	Nappa T-Shirt
+t	434	Hit T-Shirt
+t	435	Dabura T-Shirt
+t	436	Dyspo T-Shirt
+t	437	Jiren (Full Power) T-Shirt
+t	438	Kefla (Super Saiyan) T-Shirt
+t	439	Goku Black (Super Saiyan Rosé) T-Shirt
+t	440	Android 17 T-Shirt
+t	441	Majin Buu T-Shirt
+t	442	Captain Ginyu T-Shirt
+t	443	Raditz T-Shirt
+t	444	Broly T-Shirt
+t	445	Vegeta T-Shirt
+t	446	Gohan (Teen) T-Shirt
+t	447	Gotenks T-Shirt
+t	448	Mr. Satan T-Shirt
+t	449	Goten T-Shirt
+t	450	Frieza (1st Form) T-Shirt
+t	451	Android 16 T-Shirt
+t	452	Piccolo T-Shirt
+t	453	Cabba T-Shirt
+t	454	Goku (Ultra Instinct -Sign-) T-Shirt
+t	455	Battle Suit (Vegeta, on entry) (Custom)
+t	456	Videl's Clothes (Custom)
+t	457	Android 18's Clothes (Casual) (Custom)
+t	458	Gohan's Tracksuit (Custom)
+t	459	Orange Star High School T-Shirt (Custom)
+t	460	Gohan's Gi (Adult) (Custom)
+t	461	Journey to the West Costume (Custom)
+t	462	Zen-Oh's Clothes (Custom)
+t	464	Broly's Battle Suit (w/ Restraint) (Custom)
+t	465	Supreme Kai of Time's Clothes (Custom)
+t	466	Bandages the Mummy Costume (Custom)
+t	467	Gohan's Clothes (Kid) (Custom)
+t	468	Vegeta's Clothes (Custom)
+t	469	Piccolo's School Clothes (Custom)
+t	470	3rd Festival Uniform (Universe 6)
+t	471	3rd Festival Uniform (Universe 6, Gold)
+t	472	3rd Festival Uniform (Universe 6, Silver)
+t	473	3rd Festival Uniform (Universe 6, Bronze)
+t	474	4th Festival Uniform (Universe 6)
+t	475	4th Festival Uniform (Universe 6, Gold)
+t	478	3rd Festival Uniform (Universe 7)
+t	479	3rd Festival Uniform (Universe 7, Gold)
+t	480	3rd Festival Uniform (Universe 7, Silver)
+t	481	3rd Festival Uniform (Universe 7, Bronze)
+t	482	4th Festival Uniform (Universe 7)
+t	483	4th Festival Uniform (Universe 7, Gold)
+t	484	4th Festival Uniform (Universe 7, Silver)
+t	485	4th Festival Uniform (Universe 7, Bronze)
+t	486	3rd Festival Uniform (Universe 11)
+t	487	3rd Festival Uniform (Universe 11, Gold)
+t	488	3rd Festival Uniform (Universe 11, Silver)
+t	489	3rd Festival Uniform (Universe 11, Bronze)
+t	490	4th Festival Uniform (Universe 11)
+t	491	4th Festival Uniform (Universe 11, Gold)
+t	492	4th Festival Uniform (Universe 11, Silver)
+t	494	Orange Piccolo's Clothes
+t	495	Videl (DB Super)'s Clothes
+t	496	Beelzebub's Clothes
+t	497	Beelzebub T-Shirt
+t	498	Pan's Clothes (Custom)
+t	499	Wild Rider Suit (Custom)
+t	500	Bojack's Clothes (Custom)
+t	501	Android 15's Clothes (Custom)
+t	502	Bulma (DB Super)'s Clothes (Custom)
+t	503	Goku's Jacket (Custom)
+t	504	Belmod's Clothes
+t	505	Goku (Mini)'s Gi
+t	506	Master Korin's Suit
+t	507	5th Festival Uniform (Universe 6)
+t	508	5th Festival Uniform (Universe 6, Gold)
+t	509	5th Festival Uniform (Universe 6, Silver)
+t	510	5th Festival Uniform (Universe 6, Bronze)
+t	511	5th Festival Uniform (Universe 7)
+t	512	5th Festival Uniform (Universe 7, Gold)
+t	513	5th Festival Uniform (Universe 7, Silver)
+t	514	5th Festival Uniform (Universe 7, Bronze)
+t	515	5th Festival Uniform (Universe 11)
+t	516	5th Festival Uniform (Universe 11, Gold)
+t	517	5th Festival Uniform (Universe 11, Silver)
+t	518	5th Festival Uniform (Universe 11, Bronze)
+t	519	Spopovich Costume
+t	520	Colonel Silver's Costume
+t	521	Broken Battle Suit (Frieza Saga Vegeta)
+t	522	Glorio's Clothes
+t	523	Panzy's Clothes
+t	524	SS4 Goku (DAIMA) Suit
+t	525	SS3 Vegeta (DAIMA) Battle Suit
+t	526	Chi-Chi Costume (Custom)
+t	527	Angol's Clothes (Custom)
+t	528	Ribrianne's Clothes (Custom)
+t	529	Santa Costume (Custom)
+t	530	Kakunsa's Clothes (Custom)
+t	531	Rozie's Clothes (Custom)
+t	532	Bulma (Kid)'s Clothes (Custom)
+t	533	Goku (Super Saiyan God) T-Shirt
+t	534	Gamma 1 T-Shirt
+t	535	Gamma 2 T-Shirt
+t	537	Videl (DB Super) T-Shirt
+t	538	Golden Frieza Suit
+t	539	Cheelai's Coat
+t	540	Spopovich's Clothes
+t	541	Gohan's High School Clothes (Custom)
+t	542	Karinga Tribe Costume (Custom)
+t	543	GT Trunks's Clothes (Custom)
+t	544	General Blue Costume (Custom)
+t	545	Vegeta's Normal Clothes (Custom)
+t	546	Goku's Damaged Turtle Hermit Gi (Custom)
+t	547	Zangya's Clothes (Custom)
+t	548	6th Festival Uniform (Universe 6)
+t	549	6th Festival Uniform (Universe 6, Gold)
+t	550	6th Festival Uniform (Universe 6, Silver)
+b	0	Goku's Turtle Hermit Gi
+b	1	Goku's Turtle Hermit Gi (King Kai)
+b	2	Goku's Turtle Hermit Gi (Go)
+b	3	Goku's Turtle Hermit Gi (No Character)
+b	4	Yamcha's Turtle Hermit Gi
+b	5	Goku's Yardrat Clothes
+b	6	GT Goku's Gi
+b	7	Tien Shinhan's Gi
+b	8	Piccolo's Clothes
+b	9	Demon Clothes (Piccolo)
+b	10	Demon Clothes (Piccolo, with Cape)
+b	11	Demon Clothes (Gohan, Kid)
+b	12	Battle Suit (Raditz)
+b	13	Battle Suit (Nappa)
+b	14	Battle Suit (Vegeta, on entry)
+b	15	Battle Suit (Frieza Saga Vegeta)
+b	16	Battle Suit (Gohan)
+b	17	Battle Suit (Krillin)
+b	18	Training Suit
+b	19	Battle Suit (Bardock)
+b	20	Battle Suit (Ginyu Force White)
+b	21	Battle Suit (Ginyu Force Black)
+b	22	Battle Suit (Cooler's Armored Squadron)
+b	23	Battle Suit (Turles)
+b	24	Android 17's Clothes
+b	25	Android 18's Clothes (RR)
+b	26	Beerus' Clothes
+b	27	Hercule's Clothes
+b	28	Majin Buu's Clothes
+b	29	Dr. Gero's Clothes
+b	30	Android 19's Clothes
+b	31	Android 16's Clothes
+b	32	Videl's Clothes
+b	33	Trunks' CC Clothes
+b	34	Broly's Clothes
+b	35	Vegito's Clothes
+b	36	Gogeta's Clothes
+b	37	Super 17's Clothes
+b	38	Pan's Clothes
+b	39	Great Saiyaman Suit
+b	40	Yamcha's Clothes
+b	41	Gohan's High School Clothes
+b	42	Supreme Kai's Clothes
+b	43	Dabura's Clothes
+b	44	Uub's Clothes
+b	45	Kid Chi-Chi's Clothes
+b	46	Ox King's Clothes
+b	47	Spike the Devil Man Suit
+b	48	Krillin's Orin Temple Gi
+b	49	Murasaki-style Ninja Suit
+b	50	Lord Slug's Clothes
+b	51	Mr. Popo's Clothes
+b	52	Karinga Tribe Costume
+b	53	Saiyuki Costume
+b	54	Wild Rider Suit
+b	55	Android 18's Clothes (Casual)
+b	56	GT Trunks' Clothes
+b	57	Launch Costume
+b	58	Commander Red Costume
+b	59	King Kai Costume
+b	60	Chi-Chi Costume
+b	61	General Blue Costume
+b	62	Bandages the Mummy Costume
+b	63	Fortuneteller Baba's Clothes
+b	64	Emperor Pilaf's Clothes
+b	65	XENOVERSE 10th Anniversary Festival Uniform (Gold)
+b	66	XENOVERSE 10th Anniversary Festival Uniform (Silver)
+b	67	XENOVERSE 10th Anniversary Festival Uniform (Bronze)
+b	68	XENOVERSE 10th Anniversary Commemorative T-shirt 1
+b	69	XENOVERSE 10th Anniversary Commemorative T-shirt 2
+b	70	XENOVERSE 10th Anniversary Commemorative T-shirt 3
+b	74	Gohan (Beast) T-Shirt
+b	77	Battle Suit (King Cold, Custom)
+b	78	Zamasu's Clothes (Custom)
+b	79	SSGSS Vegito T-Shirt
+b	80	Cooler (Final Form) T-Shirt
+b	81	Bardock T-Shirt
+b	82	Goku's Old Gi
+b	83	6th Festival Uniform (Universe 6, Bronze)
+b	84	6th Festival Uniform (Universe 7)
+b	85	6th Festival Uniform (Universe 7, Gold)
+b	86	6th Festival Uniform (Universe 7, Silver)
+b	87	6th Festival Uniform (Universe 7, Bronze)
+b	88	6th Festival Uniform (Universe 11)
+b	89	6th Festival Uniform (Universe 11, Gold)
+b	90	Fu (Ultra Supervillain)'s Clothes
+b	91	Videl T-Shirt (Custom)
+b	92	Goku's Yardrat Clothes (Custom)
+b	93	Yamcha's Clothes (Custom)
+b	94	Launch Costume (Custom)
+b	95	Battle Suit (Fasha, Custom)
+b	102	Goku (Ultra Supervillain Quelled)'s Clothes
+b	103	Uniform
+b	104	Ultimate Turtle Hermit Costume
+b	105	Training Temple Gi
+b	106	School Uniform (Male)
+b	107	Pilot Suit
+b	108	4-Star Dragon Ball Costume
+b	110	Ultimate Turtle Hermit Costume (2)
+b	111	Uniform (2)
+b	122	Bio Suit
+b	123	Hero Suit
+b	124	Elite Suit
+b	125	Berserker Suit
+b	126	Ultimate F Suit
+b	127	Cosmic Suit
+b	128	Z Fighting Suit
+b	129	Buu-gi
+b	130	Buu-gi Gravity
+b	131	Dyno Woo-gi
+b	132	Dynamic Strong Suit
+b	133	Fun Suit
+b	134	Light Heart Suit
+b	135	Buu-gi (2)
+b	136	Buu-gi Gravity (2)
+b	137	Dyno Woo-gi (2)
+b	138	Dynamic Strong Suit (2)
+b	139	Fun Suit (2)
+b	140	Light Heart Suit (2)
+b	141	Time Patroller Suit
+b	142	Time Patroller Suit (2)
+b	143	Time Patroller Suit (3)
+b	144	Time Patroller Suit (4)
+b	145	Time Patroller Suit (5)
+b	146	Time Patroller Suit (6)
+b	147	Gold Battle Suit
+b	148	Crystal Battle Suit
+b	149	Turtle Hermit's Aloha Outfit
+b	150	Mira's Clothes
+b	151	Towa's Clothes
+b	152	Whis Symbol Gi
+b	153	Gohan's Tracksuit
+b	154	Whis Symbol Battle Suit
+b	155	Battle Suit (Nappa) ★
+b	156	Commander Red Costume ★
+b	157	Battle Suit (Raditz) ★
+b	158	Emperor Pilaf's Clothes ★
+b	159	Battle Suit (Ginyu Force White) ★
+b	160	Lord Slug's Clothes ★
+b	161	Supreme Kai's Clothes ★
+b	162	General Blue Costume ★
+b	163	Yamcha's Turtle Hermit Gi ★
+b	164	Bandages the Mummy Costume ★
+b	165	Videl Outfit
+b	166	Orange Star High School Outfit
+b	167	Jaco Suit
+b	168	Gohan's Clothes (Kid)
+b	169	Battle Suit (King Vegeta)
+b	170	Mutaito's Gi
+b	171	Chiaotzu's Clothes (With Collar)
+b	172	Vegeta's Clothes
+b	173	Goku's Clothes (Casual)
+b	174	Majuub's Clothes
+b	175	Yamcha's Baseball Uniform
+b	176	Piccolo's School Clothes
+b	177	Super Baby 2's Clothes
+b	178	GT Vegeta's Clothes
+b	179	Pikkon's Clothes
+b	180	Goku's Work Clothes
+b	181	Goku's Tracksuit
+b	182	Vegeta's Normal Clothes
+b	183	Future Trunks's Clothes
+b	184	Gohan's Gi (Adult)
+b	185	Chiaotzu's Clothes
+b	186	Cell's Suit (Perfect)
+b	187	Goku's Damaged Turtle Hermit Gi
+b	188	Frieza's Suit (Final Form)
+b	189	Battle Suit (Fasha)
+b	190	Gi (Turtle)
+b	191	Gi (Crane)
+b	192	Gi (Demon)
+b	193	Gi (Ginyu Force)
+b	194	Gi (Red Ribbon Army)
+b	195	Gi (CC)
+b	196	Ninja Suit (Turtle)
+b	197	Ninja Suit (Crane)
+b	198	Ninja Suit (Demon)
+b	199	Ninja Suit (Ginyu Force)
+b	200	Ninja Suit (Red Ribbon Army)
+b	201	Ninja Suit (CC)
+b	202	Battle Suit (Turtle)
+b	203	Battle Suit (Crane)
+b	204	Battle Suit (Demon)
+b	205	Battle Suit (Ginyu Force)
+b	215	Baseball Uniform (Crane)
+b	225	Training Suit (CC)
+b	235	Elite Suit (Ginyu Force)
+b	236	Elite Suit (Red Ribbon Army)
+b	237	Elite Suit (CC)
+b	238	Tracksuit (Dodoria Colors)
+b	239	Tracksuit (Zarbon Colors)
+b	240	Tracksuit (Guldo Colors)
+b	241	Tracksuit (Jeice Colors)
+b	242	Tracksuit (Burter Colors)
+b	243	Tracksuit (Recoome Colors)
+b	244	Tracksuit (Captain Ginyu Colors)
+b	245	Tracksuit (Frieza Colors)
+b	246	Trendy Work Clothes
+b	250	Tracksuit (Metal Cooler Colors)
+b	257	Trendy Suit
+b	267	The Latest Fashion
+b	272	Tracksuit (Golden Frieza Colors)
+b	278	Time Patroller Outfit
+b	279	Time Patroller Outfit (2)
+b	280	Battle Suit (Time Patroller)
+b	281	Battle Suit (Time Patroller) (2)
+b	282	Time Patroller Battle Gear
+b	283	Time Patroller Suit (7)
+b	284	Time Patrol Gi
+b	285	Time Patrol Gi (2)
+b	286	Time Patrol Logo Suit
+b	287	Open Beta Outfit
+b	288	Journey to the West Costume
+b	289	Magetta's Suit
+b	290	Battle Suit (Cabba)
+b	291	Battle Suit (King Cold)
+b	292	Battle Suit (Neiz)
+b	293	Battle Suit (Dore)
+b	294	Mecha Frieza Suit
+b	295	Champa's Clothes
+b	296	1-Star Dragon Ball Tournament Outfit
+b	297	2-Star Dragon Ball Tournament Outfit
+b	298	3-Star Dragon Ball Tournament Outfit
+b	299	4-Star Dragon Ball Tournament Outfit
+b	300	5-Star Dragon Ball Tournament Outfit
+b	301	6-Star Dragon Ball Tournament Outfit
+b	302	7-Star Dragon Ball Tournament Outfit
+b	305	Zangya's Clothes
+b	306	Bujin's Clothes
+b	307	Kogu's Clothes
+b	308	Metal Cooler's Suit
+b	309	Android 15's Clothes
+b	310	Android 14's Clothes
+b	312	Super Android 13's Clothes
+b	313	Paragus's Clothes
+b	314	Angol's Clothes
+b	315	Great Priest's Clothes
+b	316	Future Mai's Clothes
+b	317	Camo Bikini
+b	320	Goku Black's Clothes
+b	321	Great Ape Suit
+b	322	Golden Great Ape Suit
+b	323	Trendy Swim Shorts
+b	324	Trendy Bikini
+b	325	Resistance Clothes
+b	326	Golden Turtle Hermit Gi
+b	327	Yajirobe's Clothes
+b	329	Amy's Battle Suit
+b	331	Ribrianne's Clothes
+b	332	Tuxedo
+b	333	Wedding Dress
+b	334	Pride Trooper Uniform
+b	335	Zen-Oh's Clothes
+b	336	Fused Zamasu's Clothes
+b	337	Android 21's Clothes
+b	338	Android 21's Clothes (2)
+b	339	Arabian Costume
+b	340	Tapion's Clothes
+b	342	Tapion's Clothes (Red)
+b	343	Tapion's Clothes (Blue)
+b	344	Tapion's Clothes (Yellow)
+b	345	Janemba Suit
+b	348	Vegeta's Snowsuit
+b	349	Broly (Full Power Super Saiyan)'s Clothes
+b	350	SSGSS Gogeta's Clothes
+b	351	Kakunsa's Clothes
+b	352	Rozie's Clothes
+b	353	Sumo Wrestler Costume
+b	354	Boxer Costume
+b	355	Android 21's Lab Uniform
+b	356	Universe 6 Baseball Uniform
+b	357	Universe 7 Baseball Uniform
+b	414	2nd Festival Uniform (Universe 7, Gold)
+b	415	2nd Festival Uniform (Universe 7, Silver)
+b	417	1st Festival Uniform (Universe 11)
+b	418	1st Festival Uniform (Universe 11, Gold)
+b	420	1st Festival Uniform (Universe 11, Bronze)
+b	422	2nd Festival Uniform (Universe 11, Gold)
+b	423	2nd Festival Uniform (Universe 11, Silver)
+b	424	2nd Festival Uniform (Universe 11, Bronze)
+b	425	Goku T-Shirt
+b	426	Zamasu T-Shirt
+b	451	Android 16 T-Shirt
+b	452	Piccolo T-Shirt
+b	453	Cabba T-Shirt
+b	455	Battle Suit (Vegeta, on entry) (Custom)
+b	456	Videl's Clothes (Custom)
+b	457	Android 18's Clothes (Casual) (Custom)
+b	458	Gohan's Tracksuit (Custom)
+b	459	Orange Star High School T-Shirt (Custom)
+b	460	Gohan's Gi (Adult) (Custom)
+b	461	Journey to the West Costume (Custom)
+b	462	Zen-Oh's Clothes (Custom)
+b	478	3rd Festival Uniform (Universe 7)
+b	479	3rd Festival Uniform (Universe 7, Gold)
+b	480	3rd Festival Uniform (Universe 7, Silver)
+b	481	3rd Festival Uniform (Universe 7, Bronze)
+b	482	4th Festival Uniform (Universe 7)
+b	483	4th Festival Uniform (Universe 7, Gold)
+b	484	4th Festival Uniform (Universe 7, Silver)
+b	486	3rd Festival Uniform (Universe 11)
+b	495	Videl (DB Super)'s Clothes
+b	497	Beelzebub T-Shirt
+b	498	Pan's Clothes (Custom)
+b	499	Wild Rider Suit (Custom)
+b	500	Bojack's Clothes (Custom)
+b	501	Android 15's Clothes (Custom)
+b	502	Bulma (DB Super)'s Clothes (Custom)
+b	503	Goku's Jacket (Custom)
+b	504	Belmod's Clothes
+b	529	Santa Costume (Custom)
+b	530	Kakunsa's Clothes (Custom)
+b	531	Rozie's Clothes (Custom)
+b	532	Bulma (Kid)'s Clothes (Custom)
+b	533	Goku (Super Saiyan God) T-Shirt
+b	534	Gamma 1 T-Shirt
+b	535	Gamma 2 T-Shirt
+b	537	Videl (DB Super) T-Shirt
+b	538	Golden Frieza Suit
+b	539	Cheelai's Coat
+b	541	Gohan's High School Clothes (Custom)
+b	542	Karinga Tribe Costume (Custom)
+b	543	GT Trunks's Clothes (Custom)
+b	544	General Blue Costume (Custom)
+b	545	Vegeta's Normal Clothes (Custom)
+b	549	6th Festival Uniform (Universe 6, Gold)
+b	550	6th Festival Uniform (Universe 6, Silver)
+g	0	Goku's Turtle Hermit Gi
+g	1	Goku's Turtle Hermit Gi (King Kai)
+g	2	Goku's Turtle Hermit Gi (Go)
+g	3	Goku's Turtle Hermit Gi (No Character)
+g	4	Yamcha's Turtle Hermit Gi
+g	6	GT Goku's Gi
+g	7	Tien Shinhan's Gi
+g	11	Demon Clothes (Gohan, Kid)
+g	12	Battle Suit (Raditz)
+g	13	Battle Suit (Nappa)
+g	14	Battle Suit (Vegeta, on entry)
+g	15	Battle Suit (Frieza Saga Vegeta)
+g	16	Battle Suit (Gohan)
+g	17	Battle Suit (Krillin)
+g	18	Training Suit
+g	19	Battle Suit (Bardock)
+g	20	Battle Suit (Ginyu Force White)
+g	21	Battle Suit (Ginyu Force Black)
+g	22	Battle Suit (Cooler's Armored Squadron)
+g	23	Battle Suit (Turles)
+g	26	Beerus' Clothes
+g	28	Majin Buu's Clothes
+g	31	Android 16's Clothes
+g	32	Videl's Clothes
+g	34	Broly's Clothes
+g	35	Vegito's Clothes
+g	36	Gogeta's Clothes
+g	37	Super 17's Clothes
+g	38	Pan's Clothes
+g	39	Great Saiyaman Suit
+g	40	Yamcha's Clothes
+g	45	Kid Chi-Chi's Clothes
+g	46	Ox King's Clothes
+g	49	Murasaki-style Ninja Suit
+g	50	Lord Slug's Clothes
+g	52	Karinga Tribe Costume
+g	53	Saiyuki Costume
+g	54	Wild Rider Suit
+g	55	Android 18's Clothes (Casual)
+g	56	GT Trunks' Clothes
+g	57	Launch Costume
+g	60	Chi-Chi Costume
+g	62	Bandages the Mummy Costume
+g	65	XENOVERSE 10th Anniversary Festival Uniform (Gold)
+g	66	XENOVERSE 10th Anniversary Festival Uniform (Silver)
+g	67	XENOVERSE 10th Anniversary Festival Uniform (Bronze)
+g	69	XENOVERSE 10th Anniversary Commemorative T-shirt 2
+g	70	XENOVERSE 10th Anniversary Commemorative T-shirt 3
+g	74	Gohan (Beast) T-Shirt
+g	77	Battle Suit (King Cold, Custom)
+g	78	Zamasu's Clothes (Custom)
+g	79	SSGSS Vegito T-Shirt
+g	80	Cooler (Final Form) T-Shirt
+g	81	Bardock T-Shirt
+g	82	Goku's Old Gi
+g	83	6th Festival Uniform (Universe 6, Bronze)
+g	84	6th Festival Uniform (Universe 7)
+g	85	6th Festival Uniform (Universe 7, Gold)
+g	86	6th Festival Uniform (Universe 7, Silver)
+g	87	6th Festival Uniform (Universe 7, Bronze)
+g	88	6th Festival Uniform (Universe 11)
+g	89	6th Festival Uniform (Universe 11, Gold)
+g	90	Fu (Ultra Supervillain)'s Clothes
+g	91	Videl T-Shirt (Custom)
+g	92	Goku's Yardrat Clothes (Custom)
+g	93	Yamcha's Clothes (Custom)
+g	94	Launch Costume (Custom)
+g	95	Battle Suit (Fasha, Custom)
+g	103	Uniform
+g	104	Ultimate Turtle Hermit Costume
+g	106	School Uniform (Male)
+g	108	4-Star Dragon Ball Costume
+g	110	Ultimate Turtle Hermit Costume (2)
+g	123	Hero Suit
+g	124	Elite Suit
+g	126	Ultimate F Suit
+g	127	Cosmic Suit
+g	131	Dyno Woo-gi
+g	132	Dynamic Strong Suit
+g	134	Light Heart Suit
+g	135	Buu-gi
+g	141	Time Patroller Suit
+g	145	Time Patroller Suit (2)
+g	146	Time Patroller Suit (3)
+g	147	Gold Battle Suit
+g	148	Crystal Battle Suit
+g	149	Turtle Hermit's Aloha Outfit
+g	150	Mira's Clothes
+g	151	Towa's Clothes
+g	152	Whis Symbol Gi
+g	153	Gohan's Tracksuit
+g	154	Whis Symbol Battle Suit
+g	155	Battle Suit (Nappa) ★
+g	156	Commander Red Costume ★
+g	157	Battle Suit (Raditz) ★
+g	158	Emperor Pilaf's Clothes ★
+g	159	Battle Suit (Ginyu Force White) ★
+g	160	Lord Slug's Clothes ★
+g	161	Supreme Kai's Clothes ★
+g	162	General Blue Costume ★
+g	163	Yamcha's Turtle Hermit Gi ★
+g	164	Bandages the Mummy Costume ★
+g	171	Chiaotzu's Clothes (With Collar)
+g	172	Vegeta's Clothes
+g	173	Goku's Clothes (Casual)
+g	174	Majuub's Clothes
+g	175	Yamcha's Baseball Uniform
+g	176	Piccolo's School Clothes
+g	183	Future Trunks's Clothes
+g	184	Gohan's Gi (Adult)
+g	185	Chiaotzu's Clothes
+g	186	Cell's Suit (Perfect)
+g	187	Goku's Damaged Turtle Hermit Gi
+g	188	Frieza's Suit (Final Form)
+g	189	Battle Suit (Fasha)
+g	190	Gi (Turtle)
+g	191	Gi (Crane)
+g	192	Gi (Demon)
+g	193	Gi (Ginyu Force)
+g	194	Gi (Red Ribbon Army)
+g	235	Elite Suit (Ginyu Force)
+g	236	Elite Suit (Red Ribbon Army)
+g	237	Elite Suit (CC)
+g	238	Tracksuit (Dodoria Colors)
+g	239	Tracksuit (Zarbon Colors)
+g	240	Tracksuit (Guldo Colors)
+g	241	Tracksuit (Jeice Colors)
+g	242	Tracksuit (Burter Colors)
+g	245	Tracksuit (Frieza Colors)
+g	246	Trendy Work Clothes
+g	250	Tracksuit (Metal Cooler Colors)
+g	267	The Latest Fashion
+g	272	Tracksuit (Golden Frieza Colors)
+g	278	Time Patroller Outfit
+g	279	Time Patroller Outfit (2)
+g	282	Time Patroller Battle Gear
+g	283	Time Patroller Suit (4)
+g	284	Time Patrol Gi
+g	285	Time Patrol Gi (2)
+g	286	Time Patrol Logo Suit
+g	287	Open Beta Outfit
+g	288	Journey to the West Costume
+g	293	Battle Suit (Dore)
+g	294	Mecha Frieza Suit
+g	295	Champa's Clothes
+g	296	1-Star Dragon Ball Tournament Outfit
+g	297	2-Star Dragon Ball Tournament Outfit
+g	298	3-Star Dragon Ball Tournament Outfit
+g	299	4-Star Dragon Ball Tournament Outfit
+g	300	5-Star Dragon Ball Tournament Outfit
+g	301	6-Star Dragon Ball Tournament Outfit
+g	302	7-Star Dragon Ball Tournament Outfit
+g	305	Zangya's Clothes
+g	306	Bujin's Clothes
+g	307	Kogu's Clothes
+g	308	Metal Cooler's Suit
+g	310	Android 14's Clothes
+g	313	Paragus's Clothes
+g	314	Angol's Clothes
+g	315	Great Priest's Clothes
+g	316	Future Mai's Clothes
+g	317	Camo Bikini
+g	321	Great Ape Suit
+g	322	Golden Great Ape Suit
+g	323	Trendy Swim Shorts
+g	324	Trendy Bikini
+g	325	Resistance Clothes
+g	326	Golden Turtle Hermit Gi
+g	327	Yajirobe's Clothes
+g	328	Super Saiyan 4 Suit (Goku)
+g	331	Ribrianne's Clothes
+g	332	Tuxedo
+g	336	Fused Zamasu's Clothes
+g	337	Android 21's Clothes
+g	338	Android 21's Clothes (2)
+g	339	Arabian Costume
+g	340	Tapion's Clothes
+g	342	Tapion's Clothes (Red)
+g	346	Santa Costume
+g	347	Goku's Snowsuit
+g	349	Broly (Full Power Super Saiyan)'s Clothes
+g	351	Kakunsa's Clothes
+g	352	Rozie's Clothes
+g	353	Sumo Wrestler Costume
+g	354	Boxer Costume
+g	356	Universe 6 Baseball Uniform
+g	357	Universe 7 Baseball Uniform
+g	412	1st Festival Uniform (Universe 7, Bronze)
+g	413	2nd Festival Uniform (Universe 7)
+g	414	2nd Festival Uniform (Universe 7, Gold)
+g	416	2nd Festival Uniform (Universe 7, Bronze)
+g	417	1st Festival Uniform (Universe 11)
+g	418	1st Festival Uniform (Universe 11, Gold)
+g	423	2nd Festival Uniform (Universe 11, Silver)
+g	452	Piccolo T-Shirt
+g	453	Cabba T-Shirt
+g	455	Battle Suit (Vegeta, on entry) (Custom)
+g	456	Videl's Clothes (Custom)
+g	459	Orange Star High School T-Shirt (Custom)
+g	461	Journey to the West Costume (Custom)
+g	462	Zen-Oh's Clothes (Custom)
+g	463	Fused Zamasu's Clothes (Custom)
+g	478	3rd Festival Uniform (Universe 7)
+g	480	3rd Festival Uniform (Universe 7, Silver)
+g	481	3rd Festival Uniform (Universe 7, Bronze)
+g	482	4th Festival Uniform (Universe 7)
+g	483	4th Festival Uniform (Universe 7, Gold)
+g	484	4th Festival Uniform (Universe 7, Silver)
+g	485	4th Festival Uniform (Universe 7, Bronze)
+g	486	3rd Festival Uniform (Universe 11)
+g	487	3rd Festival Uniform (Universe 11, Gold)
+g	488	3rd Festival Uniform (Universe 11, Silver)
+g	489	3rd Festival Uniform (Universe 11, Bronze)
+g	495	Videl (DB Super)'s Clothes
+g	499	Wild Rider Suit (Custom)
+g	500	Bojack's Clothes (Custom)
+g	529	Santa Costume (Custom)
+g	530	Kakunsa's Clothes (Custom)
+g	533	Goku (Super Saiyan God) T-Shirt
+g	534	Gamma 1 T-Shirt
+g	535	Gamma 2 T-Shirt
+g	537	Videl (DB Super) T-Shirt
+g	538	Golden Frieza Suit
+g	539	Cheelai's Coat
+g	540	Spopovich's Clothes
+g	541	Gohan's High School Clothes (Custom)
+g	542	Karinga Tribe Costume (Custom)
+g	543	GT Trunks's Clothes (Custom)
+g	544	General Blue Costume (Custom)
+g	549	6th Festival Uniform (Universe 6, Gold)
+g	550	6th Festival Uniform (Universe 6, Silver)
+s	0	Goku's Turtle Hermit Gi
+s	1	Goku's Turtle Hermit Gi (King Kai)
+s	2	Goku's Turtle Hermit Gi (Go)
+s	3	Goku's Turtle Hermit Gi (No Character)
+s	4	Yamcha's Turtle Hermit Gi
+s	5	Goku's Yardrat Clothes
+s	6	GT Goku's Gi
+s	7	Tien Shinhan's Gi
+s	8	Piccolo's Clothes
+s	9	Demon Clothes (Piccolo)
+s	10	Demon Clothes (Piccolo, with Cape)
+s	11	Demon Clothes (Gohan, Kid)
+s	12	Battle Suit (Raditz)
+s	13	Battle Suit (Nappa)
+s	14	Battle Suit (Vegeta, on entry)
+s	15	Battle Suit (Frieza Saga Vegeta)
+s	16	Battle Suit (Gohan)
+s	17	Battle Suit (Krillin)
+s	18	Training Suit
+s	19	Battle Suit (Bardock)
+s	20	Battle Suit (Ginyu Force White)
+s	21	Battle Suit (Ginyu Force Black)
+s	22	Battle Suit (Cooler's Armored Squadron)
+s	23	Battle Suit (Turles)
+s	24	Android 17's Clothes
+s	25	Android 18's Clothes (RR)
+s	26	Beerus' Clothes
+s	27	Hercule's Clothes
+s	28	Majin Buu's Clothes
+s	29	Dr. Gero's Clothes
+s	30	Android 19's Clothes
+s	31	Android 16's Clothes
+s	32	Videl's Clothes
+s	33	Trunks' CC Clothes
+s	34	Broly's Clothes
+s	35	Vegito's Clothes
+s	36	Gogeta's Clothes
+s	37	Super 17's Clothes
+s	38	Pan's Clothes
+s	39	Great Saiyaman Suit
+s	40	Yamcha's Clothes
+s	41	Gohan's High School Clothes
+s	42	Supreme Kai's Clothes
+s	43	Dabura's Clothes
+s	45	Kid Chi-Chi's Clothes
+s	46	Ox King's Clothes
+s	47	Spike the Devil Man Suit
+s	48	Krillin's Orin Temple Gi
+s	49	Murasaki-style Ninja Suit
+s	50	Lord Slug's Clothes
+s	51	Mr. Popo's Clothes
+s	52	Karinga Tribe Costume
+s	53	Saiyuki Costume
+s	54	Wild Rider Suit
+s	55	Android 18's Clothes (Casual)
+s	56	GT Trunks' Clothes
+s	57	Launch Costume
+s	58	Commander Red Costume
+s	59	King Kai Costume
+s	60	Chi-Chi Costume
+s	61	General Blue Costume
+s	62	Bandages the Mummy Costume
+s	64	Emperor Pilaf's Clothes
+s	65	XENOVERSE 10th Anniversary Festival Uniform (Gold)
+s	66	XENOVERSE 10th Anniversary Festival Uniform (Silver)
+s	67	XENOVERSE 10th Anniversary Festival Uniform (Bronze)
+s	68	XENOVERSE 10th Anniversary Commemorative T-shirt 1
+s	69	XENOVERSE 10th Anniversary Commemorative T-shirt 2
+s	70	XENOVERSE 10th Anniversary Commemorative T-shirt 3
+s	74	Gohan (Beast) T-Shirt
+s	77	Battle Suit (King Cold, Custom)
+s	78	Zamasu's Clothes (Custom)
+s	79	SSGSS Vegito T-Shirt
+s	80	Cooler (Final Form) T-Shirt
+s	81	Bardock T-Shirt
+s	82	Goku's Old Gi
+s	83	6th Festival Uniform (Universe 6, Bronze)
+s	84	6th Festival Uniform (Universe 7)
+s	85	6th Festival Uniform (Universe 7, Gold)
+s	86	6th Festival Uniform (Universe 7, Silver)
+s	87	6th Festival Uniform (Universe 7, Bronze)
+s	88	6th Festival Uniform (Universe 11)
+s	89	6th Festival Uniform (Universe 11, Gold)
+s	90	Fu (Ultra Supervillain)'s Clothes
+s	91	Videl T-Shirt (Custom)
+s	92	Goku's Yardrat Clothes (Custom)
+s	93	Yamcha's Clothes (Custom)
+s	94	Launch Costume (Custom)
+s	95	Battle Suit (Fasha, Custom)
+s	102	Goku (Ultra Supervillain Quelled)'s Clothes
+s	103	Uniform
+s	104	Ultimate Turtle Hermit Costume
+s	106	School Uniform (Male)
+s	107	Pilot Suit
+s	108	4-Star Dragon Ball Costume
+s	110	Ultimate Turtle Hermit Costume (2)
+s	111	Uniform (2)
+s	122	Bio Suit
+s	123	Hero Suit
+s	124	Elite Suit
+s	125	Berserker Suit
+s	126	Ultimate F Suit
+s	127	Cosmic Suit
+s	128	Z Fighting Suit
+s	129	Buu-gi
+s	130	Buu-gi Gravity
+s	131	Dyno Woo-gi
+s	132	Dynamic Strong Suit
+s	133	Fun Suit
+s	134	Light Heart Suit
+s	135	Buu-gi (2)
+s	136	Buu-gi Gravity (2)
+s	137	Dyno Woo-gi (2)
+s	138	Dynamic Strong Suit (2)
+s	139	Fun Suit (2)
+s	140	Light Heart Suit (2)
+s	141	Time Patroller Suit
+s	142	Time Patroller Suit (2)
+s	143	Time Patroller Suit (3)
+s	145	Time Patroller Suit (4)
+s	146	Time Patroller Suit (5)
+s	147	Gold Battle Suit
+s	148	Crystal Battle Suit
+s	149	Turtle Hermit's Aloha Outfit
+s	150	Mira's Clothes
+s	151	Towa's Clothes
+s	152	Whis Symbol Gi
+s	153	Gohan's Tracksuit
+s	154	Whis Symbol Battle Suit
+s	155	Battle Suit (Nappa) ★
+s	156	Commander Red Costume ★
+s	157	Battle Suit (Raditz) ★
+s	158	Emperor Pilaf's Clothes ★
+s	159	Battle Suit (Ginyu Force White) ★
+s	160	Lord Slug's Clothes ★
+s	161	Supreme Kai's Clothes ★
+s	162	General Blue Costume ★
+s	163	Yamcha's Turtle Hermit Gi ★
+s	164	Bandages the Mummy Costume ★
+s	165	Videl Outfit
+s	166	Orange Star High School Outfit
+s	167	Jaco Suit
+s	168	Gohan's Clothes (Kid)
+s	169	Battle Suit (King Vegeta)
+s	170	Mutaito's Gi
+s	171	Chiaotzu's Clothes (With Collar)
+s	172	Vegeta's Clothes
+s	173	Goku's Clothes (Casual)
+s	174	Majuub's Clothes
+s	175	Yamcha's Baseball Uniform
+s	176	Piccolo's School Clothes
+s	177	Super Baby 2's Clothes
+s	178	GT Vegeta's Clothes
+s	179	Pikkon's Clothes
+s	180	Goku's Work Clothes
+s	181	Goku's Tracksuit
+s	182	Vegeta's Normal Clothes
+s	183	Future Trunks's Clothes
+s	184	Gohan's Gi (Adult)
+s	185	Chiaotzu's Clothes
+s	186	Cell's Suit (Perfect)
+s	187	Goku's Damaged Turtle Hermit Gi
+s	188	Frieza's Suit (Final Form)
+s	189	Battle Suit (Fasha)
+s	190	Gi (Turtle)
+s	191	Gi (Crane)
+s	192	Gi (Demon)
+s	193	Gi (Ginyu Force)
+s	194	Gi (Red Ribbon Army)
+s	195	Gi (CC)
+s	196	Ninja Suit (Turtle)
+s	197	Ninja Suit (Crane)
+s	198	Ninja Suit (Demon)
+s	199	Ninja Suit (Ginyu Force)
+s	200	Ninja Suit (Red Ribbon Army)
+s	201	Ninja Suit (CC)
+s	202	Battle Suit (Turtle)
+s	203	Battle Suit (Crane)
+s	204	Battle Suit (Demon)
+s	205	Battle Suit (Ginyu Force)
+s	215	Baseball Uniform (Crane)
+s	225	Training Suit (CC)
+s	235	Elite Suit (Ginyu Force)
+s	236	Elite Suit (Red Ribbon Army)
+s	237	Elite Suit (CC)
+s	238	Tracksuit (Dodoria Colors)
+s	239	Tracksuit (Zarbon Colors)
+s	240	Tracksuit (Guldo Colors)
+s	241	Tracksuit (Jeice Colors)
+s	242	Tracksuit (Burter Colors)
+s	243	Tracksuit (Recoome Colors)
+s	244	Tracksuit (Captain Ginyu Colors)
+s	245	Tracksuit (Frieza Colors)
+s	246	Trendy Work Clothes
+s	250	Tracksuit (Metal Cooler Colors)
+s	257	Trendy Suit
+s	267	The Latest Fashion
+s	272	Tracksuit (Golden Frieza Colors)
+s	278	Time Patroller Outfit
+s	279	Time Patroller Outfit (2)
+s	282	Time Patroller Battle Gear
+s	283	Time Patroller Suit (6)
+s	285	Time Patrol Gi
+s	286	Time Patrol Logo Suit
+s	287	Open Beta Outfit
+s	288	Journey to the West Costume
+s	289	Magetta's Suit
+s	290	Battle Suit (Cabba)
+s	291	Battle Suit (King Cold)
+s	292	Battle Suit (Neiz)
+s	293	Battle Suit (Dore)
+s	294	Mecha Frieza Suit
+s	296	1-Star Dragon Ball Tournament Outfit
+s	297	2-Star Dragon Ball Tournament Outfit
+s	298	3-Star Dragon Ball Tournament Outfit
+s	299	4-Star Dragon Ball Tournament Outfit
+s	300	5-Star Dragon Ball Tournament Outfit
+s	301	6-Star Dragon Ball Tournament Outfit
+s	302	7-Star Dragon Ball Tournament Outfit
+s	305	Zangya's Clothes
+s	306	Bujin's Clothes
+s	307	Kogu's Clothes
+s	308	Metal Cooler's Suit
+s	310	Android 14's Clothes
+s	312	Super Android 13's Clothes
+s	313	Paragus's Clothes
+s	314	Angol's Clothes
+s	315	Great Priest's Clothes
+s	316	Future Mai's Clothes
+s	317	Camo Bikini
+s	320	Goku Black's Clothes
+s	321	Great Ape Suit
+s	322	Golden Great Ape Suit
+s	323	Trendy Swim Shorts
+s	324	Trendy Bikini
+s	325	Resistance Clothes
+s	326	Golden Turtle Hermit Gi
+s	327	Yajirobe's Clothes
+s	328	Super Saiyan 4 Suit (Goku)
+s	329	Amy's Battle Suit
+s	331	Ribrianne's Clothes
+s	332	Tuxedo
+s	333	Wedding Dress
+s	334	Pride Trooper Uniform
+s	335	Zen-Oh's Clothes
+s	336	Fused Zamasu's Clothes
+s	337	Android 21's Clothes
+s	338	Android 21's Clothes (2)
+s	339	Arabian Costume
+s	340	Tapion's Clothes
+s	342	Tapion's Clothes (Red)
+s	343	Tapion's Clothes (Blue)
+s	344	Tapion's Clothes (Yellow)
+s	345	Janemba Suit
+s	346	Santa Costume
+s	347	Goku's Snowsuit
+s	348	Vegeta's Snowsuit
+s	349	Broly (Full Power Super Saiyan)'s Clothes
+s	350	SSGSS Gogeta's Clothes
+s	351	Kakunsa's Clothes
+s	352	Rozie's Clothes
+s	353	Sumo Wrestler Costume
+s	354	Boxer Costume
+s	355	Android 21's Lab Uniform
+s	356	Universe 6 Baseball Uniform
+s	357	Universe 7 Baseball Uniform
+s	412	1st Festival Uniform (Universe 7, Bronze)
+s	413	2nd Festival Uniform (Universe 7)
+s	414	2nd Festival Uniform (Universe 7, Gold)
+s	415	2nd Festival Uniform (Universe 7, Silver)
+s	416	2nd Festival Uniform (Universe 7, Bronze)
+s	417	1st Festival Uniform (Universe 11)
+s	418	1st Festival Uniform (Universe 11, Gold)
+s	419	1st Festival Uniform (Universe 11, Silver)
+s	420	1st Festival Uniform (Universe 11, Bronze)
+s	422	2nd Festival Uniform (Universe 11, Gold)
+s	423	2nd Festival Uniform (Universe 11, Silver)
+s	424	2nd Festival Uniform (Universe 11, Bronze)
+s	425	Goku T-Shirt
+s	426	Zamasu T-Shirt
+s	451	Android 16 T-Shirt
+s	452	Piccolo T-Shirt
+s	453	Cabba T-Shirt
+s	455	Battle Suit (Vegeta, on entry) (Custom)
+s	456	Videl's Clothes (Custom)
+s	457	Android 18's Clothes (Casual) (Custom)
+s	458	Gohan's Tracksuit (Custom)
+s	459	Orange Star High School T-Shirt (Custom)
+s	460	Gohan's Gi (Adult) (Custom)
+s	461	Journey to the West Costume (Custom)
+s	462	Zen-Oh's Clothes (Custom)
+s	463	Fused Zamasu's Clothes (Custom)
+s	478	3rd Festival Uniform (Universe 7)
+s	479	3rd Festival Uniform (Universe 7, Gold)
+s	480	3rd Festival Uniform (Universe 7, Silver)
+s	481	3rd Festival Uniform (Universe 7, Bronze)
+s	482	4th Festival Uniform (Universe 7)
+s	483	4th Festival Uniform (Universe 7, Gold)
+s	484	4th Festival Uniform (Universe 7, Silver)
+s	485	4th Festival Uniform (Universe 7, Bronze)
+s	486	3rd Festival Uniform (Universe 11)
+s	487	3rd Festival Uniform (Universe 11, Gold)
+s	488	3rd Festival Uniform (Universe 11, Silver)
+s	489	3rd Festival Uniform (Universe 11, Bronze)
+s	495	Videl (DB Super)'s Clothes
+s	497	Beelzebub T-Shirt
+s	498	Pan's Clothes (Custom)
+s	499	Wild Rider Suit (Custom)
+s	500	Bojack's Clothes (Custom)
+s	501	Android 15's Clothes (Custom)
+s	502	Bulma (DB Super)'s Clothes (Custom)
+s	504	Belmod's Clothes
+s	529	Santa Costume (Custom)
+s	530	Kakunsa's Clothes (Custom)
+s	531	Rozie's Clothes (Custom)
+s	532	Bulma (Kid)'s Clothes (Custom)
+s	533	Goku (Super Saiyan God) T-Shirt
+s	534	Gamma 1 T-Shirt
+s	535	Gamma 2 T-Shirt
+s	537	Videl (DB Super) T-Shirt
+s	539	Cheelai's Coat
+s	540	Spopovich's Clothes
+s	541	Gohan's High School Clothes (Custom)
+s	542	Karinga Tribe Costume (Custom)
+s	543	GT Trunks's Clothes (Custom)
+s	544	General Blue Costume (Custom)
+s	545	Vegeta's Normal Clothes (Custom)
+s	549	6th Festival Uniform (Universe 6, Gold)
+s	550	6th Festival Uniform (Universe 6, Silver)
+a	0	Piccolo's Turban
+a	1	Pan's Bandana
+a	2	Dr. Gero's Hat
+a	3	Android 19's Hat
+a	4	Great Saiyaman Helmet
+a	5	Chi-Chi's Helmet
+a	6	The Ox-King's Helmet
+a	7	Spike the Devil Man's Head
+a	8	Mr. Popo's Turban
+a	9	Saiyuki Hood
+a	10	Launch Wig
+a	11	King Kai's Hat
+a	12	General Blue's Army Cap
+a	13	Bandages the Mummy's Head
+a	14	Fortuneteller Baba's Hat
+a	15	Pilaf's Hat
+a	16	Angel Halo
+a	17	Goku Wig
+a	18	Goku Wig (Super Saiyan)
+a	19	Hercule Wig
+a	20	Master Shen's Hat
+a	21	Soft Hat
+a	22	Great Saiyaman Bandana 1
+a	23	Great Saiyaman Bandana 2
+a	24	Sedge Hat
+a	25	Krillin's Cap
+a	26	Ox-King's Cap
+a	27	Arale-chan's Cap
+a	28	Sunglasses (World Tournament Anncr.)
+a	29	Sunglasses (King Kai)
+a	30	Glasses (Cell Game Commentator)
+a	31	Glasses (Gohan)
+a	32	Sunglasses (Turtle Hermit 1)
+a	33	Sunglasses (Turtle Hermit 2)
+a	35	Mustache Glasses
+a	36	Turtle Hermit's Beard
+a	37	New Model Scouter (Red)
+a	38	New Model Scouter (Blue)
+a	39	New Model Scouter (Green)
+a	40	New Model Scouter (Purple)
+a	41	Scouter (Red)
+a	42	Scouter (Blue)
+a	43	Scouter (Green)
+a	44	Scouter (Purple)
+a	45	Old Model Scouter (Red)
+a	46	Old Model Scouter (Blue)
+a	47	Old Model Scouter (Green)
+a	48	Old Model Scouter (Purple)
+a	49	Gohan Mask
+a	50	Turtle Hermit's Shell
+a	51	Power Pole
+a	52	Tapion's Sword
+a	53	Turtle Hermit's Staff
+a	54	Ninja Katana
+a	55	Yamcha's Sword
+a	56	Z-Sword
+a	57	Master Korin's Staff
+a	58	Angel Wings
+a	59	King Kai's Wings
+a	60	Bansho Fan
+a	61	Arale-chan's Poop Stick
+a	62	Turtle Hermit Set
+a	63	Tagoma's Scouter
+a	64	SSGSS Goku Wig
+a	65	Four-Star Dragon Ball Hat
+a	66	Chiaotzu's Hat (With Collar)
+a	67	Yamcha's Baseball Hat
+a	68	Piccolo's School Hat
+a	69	Pikkon's Hat
+a	70	Chiaotzu's Hat
+a	71	Cell Head
+a	72	Krillin's Police Helmet
+a	73	Goku's Turban
+a	74	King Yemma's Hat
+a	75	Royal Army Hat
+a	76	Baby Trunks's Hat
+a	77	Mushroom Head
+a	78	Grand Kai's Hat
+a	79	Glasses (Gohan) #2
+a	80	Dore's Scouter
+a	81	Goku's Snow Gear
+a	82	Tao Pai Pai's Cyborg Head
+a	83	Suno's Hat
+a	84	Tights's Hat
+a	85	Yajirobe Wig
+a	86	Chiaotzu Wig
+a	87	Universe 6 S. Kai's Helper's Hat
+a	88	Lord Zuno's Topknot Wig
+a	89	SSGSS Vegeta Wig
+a	90	Android 13's Hat
+a	91	Jaco's State-of-the-Art Radio
+a	92	Zarbon's Circlet
+a	94	Energy Absorber
+a	95	Energy Meter
+a	96	Yajirobe's Katana
+a	97	The Ox-King's Axe
+a	98	Goku's Umbrella
+a	99	Janemba's Sword
+a	100	Dabura Cookie
+a	101	Perfect Cell's Wings
+a	102	Super Dragon Ball Radar
+a	103	Goodie Radish
+a	104	Whis's Staff
+a	105	Journey to the West Hood
+a	106	Bojack's Bandana
+a	107	Android 15's Shades & Hat
+a	108	Metal Cooler's Head
+a	109	Magetta's Head
+a	110	Bujin's Turban
+a	111	Kogu's Bandana
+a	112	Future Mai's Hat
+a	113	Angol's Helmet
+a	114	Frieza's Head (Final Form)
+a	115	Mecha Frieza's Head
+a	116	Great Priest's Ring
+a	117	Gas Mask
+a	118	Future Trunks's Sword
+a	119	Great Ape Hat & Tail
+a	120	Golden Great Ape Hat & Tail
+a	121	Saiyan Tail
+a	122	Resistance Helmet
+a	123	Turtle Hermit's Golden Shell
+a	124	Golden Scouter
+a	125	Majin Mark
+a	126	SS4 Wig & Tail (Goku)
+a	127	Toppo's Moustache
+a	128	Ribrianne's Hood
+a	129	Super Saiyan Rosé Wig
+a	130	Fused Zamasu Wig
+a	131	Android 21 Wig & Glasses
+a	132	Android 21 Wig & Glasses (2)
+a	133	Tapion Wig
+a	134	Janemba Head
+a	135	Hercule Wig 2
+a	136	Tiencha Wig
+a	137	Kefla Wig (Super Saiyan)
+a	138	Goku Wig (Ultra Instinct)
+a	139	Santa Hat
+a	140	Santa Hat (with Beard)
+a	141	Broly Wig (Legendary Super Saiyan)
+a	142	Blockbuster Glasses
+a	143	Kakunsa's Wig and Mask
+a	144	Kakunsa's Tail
+a	145	Kakunsa's Set
+a	146	Rozie's Hood and Goggles
+a	147	Sumo Wrestler Wig
+a	148	Universe 7 Baseball Cap
+a	149	Cheelai Wig (w/ Scouter)
+a	150	Cheelai Wig
+a	151	Broly Wig (Rage)
+a	152	Gine (DB Super) Set
+a	153	Fu Set
+a	154	Bulma (DB Super) Set
+a	155	Bergamo Wig
+a	156	Kale Wig
+a	157	Caulifla Wig
+a	158	Bulma (Kid) Wig
+a	165	Android 17 (DB Super) Wig
+a	166	King Vegeta (DB Super) Wig
+a	167	Oolong Set
+a	168	Cell's Exoskeleton
+a	169	Pan's School Cap
+a	170	Gamma 1's Helmet
+a	171	Gamma 2's Helmet
+a	172	Trunks Wig & Giru
+a	173	Frieza (1st Form) Accessory
+a	174	Mini Saiyan Pod
+a	175	Rocket Launcher
+a	176	Red Ribbon Army Helmet
+a	177	Cell Max Set
+a	178	Dr. Hedo Hood
+a	179	Gohan (Beast) Wig
+a	180	Chiaotzu Accessory
+a	181	Saibaman Accessory
+a	182	Majin Buu's House & Bee Accessory
+a	183	Monarch Set
+a	184	10-Million Celebration Balloon
+a	185	Bubbles Plushie
+a	186	Time Machine Accessory
+a	187	Vending Machine Accessory
+a	188	Videl (DB Super) Wig
+a	189	Beelzebub Wig & Tail
+a	190	Belmod Wig (with Nose)
+a	191	Korin Wig with Ears & Tail
+a	192	Power Key Accessory
+a	193	Capsule Case Accessory
+a	194	Spaceship & Tama Accessory
+a	195	King Kai's House & Gregory Accessory
+a	197	Glorio Wig
+a	198	Panzy Wig
+a	199	SS4 Goku (DAIMA) Wig & Tail
+a	200	SS3 Vegeta (DAIMA) Wig
+a	201	Golden Frieza Head
+a	202	Broly Wig (Black Hair, Normal)
+a	203	Dragon Ball Balloon
+a	204	XENOVERSE 10th Anniversary Celebratory Cake Hat
+a	205	Fu (Ultra Supervillain) Set
+a	206	Goku (Ultra Supervillain Quelled) Wig
+a	207	Fu Set 2
+a	208	Angel Set
+u	0	Hee Hee Sunglasses
+u	1	Flying Nimbus!!
+u	2	Haaaaaaaaaaaah!!
+u	3	Your death is imminent!
+u	4	Your power is 5? ...Scum.
+u	5	Get lost before I send you flying.
+u	6	Gyau!!!!
+u	7	Tien, please don't die
+u	8	You cocky little...!
+u	9	Body, don't let me down!
+u	10	I am the universe's strongest!
+u	11	Welcome to the end of the line!
+u	12	I actually felt that one...
+u	13	I got back my youth and vigor!
+u	14	I must tell Lord Frieza...
+u	15	Tch... Guess I have no choice.
+u	16	Unleash your power!!
+u	17	Stop trampling on Namek's peace!
+u	18	I'll kill all of you!!
+u	19	H-How could he?!
+u	20	Saiyans are a warrior race!!
+u	21	Kieeeee!!
+u	22	Your life is mine! Toh!
+u	23	I'm the fastest in the universe!
+u	24	We're the one and only Ginyu Force!
+u	25	Let me show you how it's done.
+u	26	I must protect Grand Elder Guru!
+u	27	Popporunga pupirittparo
+u	28	The ultimate power is mine!
+u	29	I'll never forgive you, scum!
+u	30	Drop dead!!!
+u	31	That offer's expired...
+u	32	Gotcha!
+u	33	Goku the legendary Super Saiyan!
+u	34	As if I'd lose!
+u	35	You must die by my hand!
+u	36	The real hell begins here!
+u	37	I'm nothing like my brother!
+u	38	I've come back from the dead...
+u	39	Gohan! Eat a Senzu Bean!
+u	40	A monster? No, I'm a devil!
+u	41	My Ki is building... Overflowing...
+u	42	I'm neither Kami nor Piccolo...
+u	43	I can easily regenerate this.
+u	44	I am...Super Vegeta!!
+u	45	A power-biased transformation...
+u	46	This fight...is truly pointless...
+u	47	Keeeeeeeee!!
+u	48	Set your rage free...
+u	49	What a handy miscalculation...
+u	50	I wanted to kill you with my own hands.
+u	51	Gimme 20 million Zeni.
+u	52	40 ton weights!
+u	53	The Great Saiyaman is here!
+u	54	Why would I ever do that?!
+u	55	That looks fun!
+u	56	Don't go all-out!
+u	57	Time to go Super Saiyan!
+u	58	Let's just enjoy the game right now.
+u	59	I refuse to give up...
+u	60	I won't use my full power yet!
+u	61	I'm still not used to this form!
+u	62	Buu will eat you...
+u	63	Take care... of your mother...
+u	64	I've had enough of you!
+u	65	Killed all Earthlings!
+u	66	Reaper of Justice, Super Gotenks!
+u	67	Hmm Hmm Hmmm! Hm Hmmm! Hmmm!
+u	68	It's okay! I'll fix you!
+u	69	Thanks, Dende!
+u	70	This is Super Vegito!!
+u	71	Hooohohohohohoho!
+u	72	What quick, powerful attacks!!
+u	73	You're Number 1!!
+u	74	Janemba! Janemba!
+u	75	I'll send you to Hell!!
+u	76	I will defeat you!
+u	77	Evil will never prosper here!
+u	78	Now it's all over...
+u	79	Time to dismantle you androids!
+u	80	Getting beat up makes me cranky...
+u	81	I'll use all my strength to kill you.
+u	82	I came to kill you...
+u	83	Vanish forever!
+u	84	Finally, some excitement.
+u	85	I...hate you!!!
+u	86	Now it's my turn.
+u	87	I've waited for this fight...
+u	88	Just win, okay?
+u	89	Strengthen me, Shadow Dragons!
+u	90	Full-Powered Super Saiyan 4!
+u	91	One finger is enough for you.
+u	92	Everyone, lend me your energy!
+u	93	I never knew this world existed!
+u	94	Before creation comes ruin...
+u	95	I delivered Chiaotzu and Yamcha.
+u	96	The gold represents the new me.
+u	97	It's a bit of a long story...
+u	98	And don't come back again!
+u	99	I'm over 1,000 years old.
+u	100	Someone, satisfy me...
+u	101	Revival of the Demon Realm is at hand
+u	102	Time to go all out!
+u	103	Unleash your power! Do it!
+u	104	This is a real Kamehameha!
+u	105	I hope you're reborn as someone good this time.
+u	106	You and the Earth shall be destroyed!
+u	107	Turn into candy!
+u	108	I'm an Earthling, and a proud Saiyan!
+u	109	I'll crush the Universe with my bare hands!
+u	110	This is amazing! YOU'RE amazing!
+u	111	It's the "Super Elite!"
+u	112	Very well, I shall return time.
+u	113	This pain will make me stronger!
+u	114	I will protect our world!
+u	115	I've been saving this! Kaioken!
+u	116	Now you understand. Surrender.
+u	117	I'll make you regret that!
+u	118	This is not a weapon.
+u	119	Don't quit! Get up!
+u	120	You're Just Pieces in a Game
+u	121	Watch Your Tongue
+u	122	How Dare You...! That's My Bulma!
+u	123	Buu Don't Wanna!
+u	124	Me...Protecting Some Pipsqueak
+u	125	I like you better when you're mad!
+u	126	I really do love being immortal.
+u	127	Now, give your father a message for me.
+u	128	You can't win...
+u	129	Eehee hee hee heee!
+u	130	Sorry. You were way open there.
+u	131	I shall show you my great godly might!
+u	132	I ain't losin'! Here's my full power!
+u	133	I'm never going to forgive him!
+u	134	I feel it... Everyone, lend me your power!
+u	135	This fight is only just beginning!
+u	136	I'm stronger than ever now!
+u	137	The real fight starts now!
+u	138	Looks like you're done!
+u	139	Earth is in your hands now!
+u	140	Get serious, would you?
+u	141	I'll make good use of you!
+u	142	I'm thinking of becoming a GodTuber.
+u	143	If I don't do it, who will?
+u	144	For beauty! For elegance! For love!
+u	145	I hate what I've become!
+u	146	This Super Saiyan 2 is crazy strong!
+u	147	Hmph! For justice!
+u	148	This heat...will be your downfall!
+u	149	Time to get serious, I guess.
+u	150	Now we're even.
+u	151	Ultra Instinct!
+u	152	Right, then... Let's begin the experiment!
+u	153	Alright! Let's go wreck some faces!
+u	154	Don't think I'm the same as before!
+u	155	Leave the rest to me!
+u	156	GAAAGH!
+u	157	You'd better survive, you got that?!
+u	158	Hey, you think you could fight a little quieter?!
+u	159	Hmph. I'm off to take a nap.
+u	160	I've waited an unbelievably long time for this...
+u	161	Th-Thanks...
+u	162	Hey, you! You ready for me?!
+u	163	Your father has been killed!
+u	164	Heh heh! Now THIS is real power!
+u	165	I can't have you dying on me!
+u	166	Whoa, it's freezing here!
+u	167	This is no time to mess around...
+u	168	Don't think I'm gonna show you any gratitude!
+u	169	Shall we pick up where we left off?
+u	196	---
+u	400	Time to show you how hard I've been training!
+u	401	Finally, a worthy opponent!
+u	402	Volleyball Fist! Here goes!
+u	403	Sorry for the wait. You ready?
+u	404	AAAAGH! MASENKO!
+u	405	You give our people a bad name!
+u	406	That's one down!
+u	407	You and this entire planet are as good as space dust!
+u	408	All together now! The Ginyu Force!
+u	409	Looks like I got a little carried away! Heh heh!
+u	410	Try dodging this! Cross Arm Dive!
+u	411	Dodon Ray!
+u	412	Now then, it's time to dole out some vengeance...
+u	413	HAAAAA!
+u	414	I said don't go easy on me!
+u	415	You irritating little pests!
+u	416	I-I'm sorry!
+u	417	Behind that one, that one, and that one!
+u	418	As quiet as the sky... and faster than lightning.
+u	419	Time for a little nap!
+u	420	I'm going to defeat you!
+u	421	Lend me your power!
+u	422	Ruler of the wind and sky, Oceanus Shenron!
+u	423	Don't tell me you think you can beat me!
+u	424	Time to show you my true power.
+u	425	You and this planet are history!
+u	426	Time to get rid of the last little bit of trash...
+u	427	I will consume all of your life energy!
+u	428	You honestly thought you could beat me?!
+u	429	Enjoy watching the bloodbath!
+u	430	Zudodoeyaahh!
+u	431	Power Pole, extend!
+u	432	Let's see you handle THIS kind of power!
+u	433	Power! A lotta power! It's great!
+u	434	Here it comes!
+u	435	I got my claws in you, and fangs too!
+u	436	Your time in this fight ends now!
+u	437	That heat... I'll have to match it.
+u	438	Kind of human-like, don't you think?
+u	439	Justice is nothing to me now.
+u	440	That won't work on me!
+u	441	This is everything I've got!
+u	442	This is everything I've got! (2)
+u	443	Pathetic
+u	444	I'm not gonna die until I defeat you!
+u	445	D-Don't talk bad about my family!
+u	446	I don't want them to get hurt!
+u	447	Now then, time for another delightful hunt!
+u	448	I just flew around the whole world!
+u	449	Kicking a Shadow Dragon in the head is not a wise thing to do!
+u	450	Come to me, electric slime!
+u	451	Don't you realize I lost on purpose?
+u	452	HERCULE! HERCULE!
+u	453	Let's make this the ultimate final battle.
+u	454	This oughta make things interesting.
+u	455	My underhanded techniques are my most effective ones.
+u	456	This thing carries hopes of everyone on Earth!
+u	457	Thank you, Dragon Balls!
+u	458	Let's make this interesting!
+u	459	Who the hell're you bastards?!
+u	460	Please, you gotta believe me!
+u	461	You fool! Why are you laughing?
+u	462	Buu's reached full power!
+u	463	Not on my watch!
+u	464	Over here, you idiot...
+u	465	Bye-bye, universe!
+u	466	Who is my next target?
+u	467	I-I was going to escape with you...
+u	468	Give me power to take this guy down!
+u	469	That belongs to the Red Ribbon Army!
+u	470	My hobbies are reading and sports!
+u	471	This is as far as you go.
+u	472	I've cast aside everything for this!
+u	473	Leave my daddy alone!
+u	474	You've awakened my true power...
+u	475	I am going to bathe in your blood!
+u	476	Let's get round two started!
+u	477	I can finally get my hands dirty again.
+u	478	Can I attack now?
+u	479	I won't forgive those who best my comrades!
+u	480	There's no way you can hit me!
+u	481	I will prevail, no matter the cost!
+u	482	Our two strengths aren't just added together.
+u	483	It's just me and you now!
+u	484	My back's getting tingly...!
+u	485	Any taller and it would be unnatural!
+u	486	I think I'm finally warmed up now!
+u	487	I'm gonna do what I wanna do.
+u	488	Your energy is now mine to wield.
+u	489	I've got something extra special for you!
+u	490	It must be some kind of trick...
+u	491	It all comes down to this!
+u	492	I'll keep adding a bit of power to my attacks!
+u	493	You're not much of a fun fight!
+u	494	Now I'm MAD!
+u	800	I think I'm getting the hang of this.
+u	801	I will put a stop to you, fiend!
+u	802	There's more where that came from!
+u	803	Emoc htorf! Peas and Carrots!
+u	804	Goku! Time for dinner!
+u	805	Looks like I mixed up the capsules...
+u	806	Guess you CAN fight...
+u	807	I'll be the one to fight you!
+u	808	This is your true power?
+u	809	You need to be more careful.
+u	810	Still haven't figured out you're gonna lose?
+u	811	Heh heh! I'm not as rusty as I look!
+u	812	See? It's a good thing I was here, right?
+u	813	I can tell you're an amateur by the way you pose!
+u	814	That's minus ten points!
+u	815	Is that all?
+u	816	I'm a whole new me.
+u	817	Shenron really went the extra mile.
+u	818	I'm a super hero!
+u	819	Just figured out who the real villain is!
+u	820	Help me, Daddy! I'm scared!
+u	821	Damn... Gonna have to go all out!
+u	822	Enter the hero!
+u	823	The Red Ribbon Army is back in business!
+u	824	Not a single word!
+u	825	Something deadly's about to happen...
+u	826	I never could've gotten here on my own!
+u	827	I have an unlimited energy supply...
+u	828	Die!
+u	829	I'd rather fight alone and die!
+u	830	Why are you dodging?!
+u	831	That's a dead ball now, right?
+u	832	Nothing beats flying!
+u	833	There was actually five of me!
+u	834	Hope you're ready for a trip!
+u	835	I'm not about to let Pan see me lose!
+u	836	This place will be your grave!
+u	837	I'll surpass you as I am, with my OWN power!
+u	838	You will know the power of the gods!
+u	839	I learned a lot from how you fight.
+u	840	You intend to defy me?!
+u	841	I will NOT give up! EVER!
+u	842	We're tougher than we look!
+u	843	You're not taking this away from us!
+u	844	It's about time...
+u	845	Strength is justice! Strength is absolute!
+u	846	I'll take all of you on at once!
+u	847	So, Hakai.
+u	848	Destroying this planet is our only option!
+u	849	Here I go!
+u	850	Damn it all!
+u	851	Poltarat Doddorsi Pupiritt Paro...
+u	852	Now you're upping the ante!
+u	853	What good is a new power if I don't try it out?
+u	854	AAAAAAAAAGH!
+u	855	Rejoice! A new ruler is born!
+u	856	Send me back to the planet I came from!
+u	857	So fast! Are they learning how to use their power?!
+u	858	Enough food for one person...
+u	859	This power... It's different from any I've ever had.
+u	860	Malice... Existence... Cruelty...
+u	861	The final battle begins now.
+u	862	I'll use this power to protect everyone!
+u	863	I'll grant you just one wish.
+m	0	Small Mix Capsule
+m	1	Med. Mix Capsule
+m	2	High Mix Capsule
+m	3	Ultimate Mix Capsule
+m	4	Energy Shard
+m	5	Energy Crystal
+m	6	All-Energy Shard
+m	7	All-Energy Crystal
+m	8	Regen Shard
+m	9	Regen Crystal
+m	10	All-Regen Shard
+m	11	All-Regen Crystal
+m	12	Aura Shard
+m	13	Aura Crystal
+m	14	All-Aura Shard
+m	15	All-Aura Crystal
+m	16	Guard Shard
+m	17	Guard Crystal
+m	18	All-Guard Shard
+m	19	All-Guard Crystal
+m	20	Antidote Drop
+m	21	Antidote Essence
+m	22	Shape Up Drop
+m	23	Shape Up Essence
+m	24	Senzu Beansprout
+m	26	Soul Echo Device
+m	27	Soul Diffusion Mix Dev.
+m	28	Hercule Badge (Common)
+m	29	Hercule Badge (Uncommon)
+m	30	Hercule Badge (Rare)
+m	31	Hercule Badge (Super Rare)
+m	32	Hercule Badge (Legendary)
+m	36	Pitalian Freshwater Fish
+m	37	Giant Apple
+m	38	Water
+m	39	Cat Mushroom
+m	40	Poisonous Mushroom
+m	41	Mushroom
+m	42	Lettuce
+m	43	Sweet Potato
+m	44	Carrot
+m	45	Roasted Fish
+m	46	Fish Bone
+m	47	Scale
+m	48	Pudding
+m	49	Chocolate
+m	50	Candy
+m	51	Giant Fish
+m	52	Giant Crab
+m	53	Giant Octopus
+m	54	Milk
+m	55	Gift (Goku)
+m	56	Gift (Gohan (Kid))
+m	57	Gift (Hercule)
+m	58	Gift (Whis)
+m	59	Gift (Android 18)
+m	60	Gift (Nappa)
+m	61	Gift (Videl)
+m	62	Gift (Towa)
+m	63	Gift 2 (Goku)
+m	64	Gift (Vegeta)
+m	65	Gift 2 (Android 18)
+m	66	Gift 2 (Videl)
+m	67	Demon Realm Crystal
+m	68	Gift (Mira)
+m	69	Gift (Fused Zamasu)
+m	70	Gift (Demigra)
+m	71	Gift (Pan)
+m	72	Gift 3 (Goku)
+m	73	Gift (Majuub)
+m	74	Super Mix Capsule
+m	75	Super Mix Capsule Z
+m	76	Parfait
+m	77	Tempura
+m	78	Sushi
+m	79	Octopus Balls
+c	0	Energy Capsule S
+c	1	Energy Capsule M
+c	2	Energy Capsule L
+c	3	Energy Capsule Z
+c	4	Regen Capsule S
+c	5	Regen Capsule M
+c	6	All-Energy Capsule S
+c	7	All-Energy Capsule M
+c	8	All-Energy Capsule L
+c	9	All-Energy Capsule Z
+c	10	All-Regen Capsule S
+c	11	All-Regen Capsule M
+c	12	Power Capsule S
+c	13	Power Capsule M
+c	14	All-Power Capsule S
+c	15	Aura Capsule S
+c	16	Aura Capsule M
+c	17	Aura Capsule L
+c	18	All-Aura Capsule S
+c	19	All-Aura Capsule M
+c	20	Mr. Antidote S
+c	21	Mr. Antidote M
+c	22	Mr. Antidote L
+c	23	Mr. Shape Up S
+c	24	Mr. Shape Up M
+c	25	Mr. Shape Up L
+c	26	Senzu Essence Capsule
+c	30	Regen Capsule L
+c	31	All-Regen Capsule L
+c	32	Power Capsule L
+c	33	Power Capsule Z
+c	34	All-Power Capsule M
+c	35	All-Power Capsule L
+c	36	Aura Capsule Z
+c	37	All-Aura Capsule L
+c	38	Mr. Antidote Z
+c	39	Mr. Shape Up Z
+c	101	Energy Capsule M (2)
+c	201	Energy Capsule M (3)
+c	300	Zen-Oh Button
+c	301	Fu's Healing Capsule
+0	0	Kamehameha
+0	1	Bending Kamehameha
+0	2	Super God Fist
+0	3	Super Dragon Fist
+0	4	Spirit Bomb
+0	5	Instant Transmission
+0	6	Spirit Bomb Tower (Time Patrol Specific)
+0	7	Kaioken Assault
+0	8	Kaioken Kamehameha
+0	10	Riot Javelin
+0	11	Rebellion Spear
+0	12	Tyrant Lancer
+0	13	Rebellion Spear (2)
+0	14	Super Guard
+0	15	Ki Explosion
+0	16	Charged Ki Wave
+0	17	Riot Javelin (2)
+0	20	Afterimage Strike
+0	21	x10 Kamehameha
+0	22	Super Afterimage
+0	30	Super God Fist (2)
+0	31	Shockwave
+0	32	Backflip
+0	33	Backflip (2)
+0	34	God Bind (Festival)
+0	40	Kamehameha Boost
+0	41	Scissors Paper Rock
+0	42	Power Pole
+0	43	Power Pole Combo
+0	44	Power Pole (2)
+0	50	Charge
+0	51	Stone Bullet
+0	52	Consecutive Energy Blast
+0	53	Kamekameha
+0	54	Charge (Festival)
+0	60	Evil Ray Strike
+0	61	Evil Rise Strike
+0	62	Masenko
+0	63	Menacing Flare
+0	70	Super Dragon Flight
+0	71	Evil Whirlwind
+0	80	Burst Rush
+0	81	Ki Blast Cannon
+0	82	Justice Pose
+0	90	Evil Explosion
+0	91	Wall of Defense
+0	92	Evil Flight Strike
+0	93	Light Grenade
+0	94	Evil Eyes
+0	95	Dust Attack
+0	96	Paralyze Beam
+0	97	Sonic Kick
+0	98	Hellzone Grenade (Festival)
+0	100	Orin Combo
+0	101	Destructo-Disc
+0	102	Kaioken
+0	103	X3 Kaioken
+0	104	X20 Kaioken
+0	105	Turtle Style Last Resort
+0	106	Lullaby Punch
+0	107	Cross Arm Dive
+0	108	Super Destructo-Disc
+0	109	Jumping Energy Wave
+0	110	Wolf Fang Fist
+0	111	Ki Blast Thrust
+0	112	Energy Through
+0	113	Super Through
+0	114	Ultra Through
+0	115	Afterimage
+0	116	Fake Death
+0	117	Neo Wolf Fang Fist
+0	120	Dodon Ray
+0	121	Tri-Beam
+0	122	Volleyball Fist
+0	123	Solar Flare
+0	124	Rise to Action
+0	125	Spirit Boost
+0	130	Double Sunday
+0	131	Saturday Crash
+0	132	Shining Friday
+0	133	Double Sunday (Festival)
+0	140	Acid
+0	141	Poison
+0	142	Saibabeam
+0	143	Acid (2)
+0	144	Saibabeam (2)
+0	150	Bomber DX
+0	151	Genocide Shell
+0	152	Arm Crash
+0	153	Murder Grenade
+0	154	Arm Crash (2)
+0	155	Arm Crash (Festival)
+0	160	Galick Gun
+0	161	Flash Strike
+0	162	Finish Breaker
+0	163	Shine Shot
+0	164	Sledgehammer
+0	165	Atomic Blast
+0	166	Mighty Explosive Wave
+0	167	Earth Splitting Galick Gun
+0	168	Galaxy Breaker (Festival)
+0	180	Time Control
+0	182	Guldo Fighting Pose
+0	183	Fighting Pose C
+0	184	Fighting Pose H
+0	190	Fighting Pose D
+0	191	Fighting Pose I
+0	192	Mach Punch
+0	193	Mach Kick
+0	200	Recoome Eraser Gun
+0	201	Recoome Kick
+0	202	Fighting Pose E
+0	203	Fighting Pose J
+0	204	Fighting Pose K
+0	210	Crusher Ball
+0	211	Sauzer Blade
+0	212	Fighting Pose B
+0	213	Fighting Pose G
+0	220	Fighting Pose A
+0	221	Holstein Shock
+0	222	Milky Cannon
+0	223	Fighting Pose F
+0	224	Ginyu Force Special Combo
+0	225	Holstein Shock (2)
+0	226	Milky Dance (Festival)
+0	230	Emperor's Sign
+0	231	Sonic Bomb
+0	232	Sonic Bomb (Festival)
+0	240	Death Beam
+0	241	Death Psycho Bomb
+0	242	Death Slash
+0	243	Death Crasher
+0	244	Death Slicer
+0	245	Death Psycho Bomb (2)
+0	246	Death Wave
+0	247	Crazy Finger Shot
+0	260	Burning Attack
+0	261	God Breaker
+0	262	Change The Future
+0	264	Shining Slash
+0	265	Burning Slash
+0	266	Shining Slash (2)
+0	267	Burning Slash (2)
+0	270	Finish Buster
+0	271	Double Buster
+0	272	Final Cannon
+0	280	Side Bridge
+0	281	Freedom Kick
+0	282	Smile Charge
+0	283	Smile Charge (2)
+0	284	Side Bridge (Festival)
+0	290	Flash Bomber
+0	291	Drain Field
+0	292	Thunder Eraser
+0	293	Drain Charge
+0	294	Super Drain
+0	295	Hyper Drain
+0	300	Power Blitz
+0	301	Endless Shoot
+0	302	Deadly Dance
+0	303	Deadly Dance (Festival)
+0	310	All Clear
+0	311	Gravity Impact
+0	312	Perfect Shot
+0	313	Perfect Attack (Festival)
+0	330	Taunt
+0	340	Justice Rush
+0	341	Eagle Kick
+0	342	Hawk Charge
+0	350	Innocence Bullet
+0	351	Innocence Cannon
+0	352	Angry Hit
+0	353	Zigzag Express
+0	354	Explosive Buu Buu Punch
+0	355	Go-Go Gum
+0	356	Innocence Bullet (Festival)
+0	360	Ill Flash
+0	361	Ill Bomber
+0	362	Ill Rain
+0	370	Majin Kamehameha
+0	371	Vanishing Ball
+0	372	Quick Sleep
+0	373	Pearl Flash
+0	380	DIE DIE Missile Barrage
+0	381	Galactic Donuts
+0	382	Super Ghost Kamikaze Attack
+0	383	Super Donut Volley
+0	384	Victory Cannon (Festival)
+0	390	Big Bang Attack
+0	391	Pressure Sign
+0	392	Split Finger Shot
+0	400	Blaster Shell
+0	401	Gigantic Omega
+0	402	Gigantic Slam
+0	403	Gigantic Slam (2)
+0	404	Gigantic Omega (Festival)
+0	410	God of Destruction's Anger
+0	411	God of Destruction's Rampage
+0	412	God of Destruction's Wrath
+0	420	Feint Shot
+0	421	Prepare to be Punished
+0	422	Dancing Parapara
+0	423	Feint Shot (Festival)
+0	440	Great Ape Beam
+0	441	Boulder Toss
+0	442	Boulder Break
+0	443	Brainwash Attack
+0	444	Peeler Storm
+0	480	Freezing Beam
+0	481	Freezing Beam (2)
+0	482	Ice Claw
+0	483	Ice Claw (2)
+0	484	Ice Field
+0	485	Ice Field (2)
+0	490	Burst Attack
+0	491	Burst Attack (2)
+0	492	Burst Reflection
+0	493	Burst Reflection (2)
+0	494	Fighting Sun
+0	495	Fighting Sun (2)
+0	500	Dragon Flash Bullet
+0	501	Whirlwind Blade
+0	502	Dragon Thunder
+0	510	Big Bang Kamehameha
+0	511	Bluff Kamehameha
+0	520	Dynamite Kick
+0	521	Rolling Hercule Punch
+0	522	Present For You
+0	523	Present For You (Festival)
+0	530	Time Shackles
+0	531	Seasoning Arrow
+0	532	Darkness Mixer
+0	533	Bloody Sauce
+0	534	Rage Saucer
+0	535	Time Shackles (2)
+0	536	Seasoning Arrow (2)
+0	537	Rage Saucer (2)
+0	538	Darkness Mixer (2)
+0	539	Bloody Sauce (2)
+0	540	Energy Cannon
+0	541	Boiling Ball
+0	542	Tricky Strike
+0	543	Marbling Drop
+0	544	Peeler Storm (2)
+0	545	Brainwash Attack (2)
+0	590	Energy Shot
+0	591	Energy Charge
+0	592	Full Power Charge
+0	593	Maximum Charge
+0	594	Meteor Blow
+0	595	Meteor Strike
+0	596	Meteor Crash
+0	597	Energy Wave Combo
+0	598	Ultimate Charge
+0	599	Burst Charge
+0	600	Beam Rifle
+0	620	Galick Beam Cannon
+0	621	Infinity Explosion
+0	622	Android Kick
+0	623	Phantom Fist
+0	630	Position Shift
+0	631	Time Bullet
+0	632	Energy Release
+0	633	Position Shift (2)
+0	634	Time Bullet (2)
+0	635	Position Shift (3)
+0	636	Time Bullet (3)
+0	637	Energy Release (2)
+0	650	Prelude to Destruction
+0	651	Strike of Revelation
+0	652	Kai Kai
+0	653	Finishing Blow
+0	670	Elite Beam
+0	671	Elite Shooting
+0	672	Hero's Pose
+0	673	Elite Beam (2)
+0	674	Elite Shooting (2)
+0	675	Hero's Pose (2)
+0	730	Dynamite Kick (2)
+0	731	Rolling Hercule Punch (2)
+0	750	Life Absorption
+0	751	Kamehameha (2)
+0	800	Super God Shock Flash
+0	801	Burst Kamehameha
+0	810	Final Blow
+0	811	Counter Burst
+0	812	Focus Flash
+0	813	Wild Hunt
+0	814	Tail Slicer
+0	820	Emperor's Edge
+0	821	Emperor's Blast
+0	830	Rocket Punch
+0	831	Rocket Tackle
+0	832	Eye Beam
+0	833	Android Rush
+0	834	Android Rush (2)
+0	835	Rocket Tackle (Festival)
+0	840	Feint Crash
+0	841	Destructive Ray
+0	850	Shadow Crusher
+0	851	Death Chaser (Festival)
+0	860	Sonic Rush
+0	861	Super Explosive Wave
+0	862	Senko Ki Blast
+0	870	Kill Driver
+0	871	Fruit of the Tree of Might
+0	872	Sudden Storm
+0	880	Rakshasa's Claw
+0	881	Dimensional Hole
+0	882	Rakshasa's Claw (2)
+0	1100	Flash Chaser
+0	1101	Dragon Blitz
+0	1102	Super Dragon Fist (2)
+0	1103	Super God Fist (3)
+0	1104	Angry Hit (2)
+0	1105	Energy Charge (2)
+0	1110	Total Detonation Ball
+0	1111	Savory Slicer
+0	1112	Photon Swipe
+0	1113	Majin Kamehameha (2)
+0	1120	Kairos Cannon
+0	1121	Temporal Holy Ray
+0	1122	Holy Inscription
+0	1123	Maximum Charge (2)
+0	1130	Burning Shot
+0	1131	Hyper Tornado
+0	1140	Destructive Flare
+0	1141	Destructive Fracture
+0	1142	Destructive Fracture (2)
+0	1151	Impact Flare
+0	1152	Full Power Energy Wave
+0	1153	Infinity Rush (Festival)
+0	1160	Comet Strike
+0	1161	Spinning Comet (Festival)
+0	1170	Crush Cannon
+0	1171	Double Crush
+0	1180	Blaster Cannon
+0	1181	Blaster Bomb
+0	1200	Punisher Drive
+0	1201	Super Mad Dance
+0	1202	Punisher Drive (2)
+0	1210	Darkness Twin Star
+0	1211	Darkness Eye Beam
+0	1212	Namek Finger
+0	1213	Mouth Cannon: short-range
+0	1214	Mouth Cannon: mid-range
+0	1215	Mouth Cannon: long-range
+0	1216	Evil Roar
+0	1220	Gorgeous Shot
+0	1221	Audacious Laugh
+0	1230	Dodoria Headbutt
+0	1231	Dodoria Beam
+0	1232	Critical Upper
+0	1233	Giga Boost
+0	1240	Do or Die
+0	1250	Peeler Storm (3)
+0	1251	Marbling Drop (2)
+0	1252	Instant Charge
+0	1253	Brainwash Attack (3)
+0	1254	Brainwash Attack (4)
+0	1255	Brainwash Attack (5)
+0	1256	Brainwash Attack (6)
+0	1257	Marbling Drop (3)
+0	1258	Marbling Drop (4)
+0	1259	Marbling Drop (5)
+0	1260	Flash Fist Crush
+0	1261	Flash Fist Crush (Festival)
+0	1310	Aura Slide
+0	1320	Dual Masenko
+0	1330	Chaos Shot
+0	1340	Galick Cannon
+0	1341	Galick Rush (Festival)
+0	1350	Time Skip/Flash Skewer
+0	1351	Time Skip/Back Breaker
+0	1352	Time Skip/Jump Spike
+0	1360	Destruction's Concerto: Comet
+0	1361	Destruction's Concerto: Starfall
+0	1362	Destruction's Concerto: Meteor
+0	1363	Destruction's Conductor
+0	1370	God of Destruction's Roar
+0	1380	God Splitter
+0	1381	Heavenly Arrow
+0	1391	Divine Retribution
+0	1392	Sudden Death Beam
+0	1393	Divine Retribution (Festival)
+0	1400	Reverse Launcher
+0	1401	Trap Shooter
+0	1402	Psycho Barrier
+0	1410	Spirit Stab
+0	1411	Savage Strike
+0	1420	Blades of Judgment
+0	1421	Holy Wrath
+0	1422	Lightning of Absolution
+0	1423	Divinity Unleashed
+0	1430	Celestial Hammer
+0	1431	Light of Justice
+0	1432	Flames of Retribution
+0	1433	Spiral of Condemnation
+0	1440	Super Ghost Buu Attack
+0	1441	Candy Beam
+0	1450	Petrifying Spit
+0	1451	Evil Flame
+0	1452	Hellblade Rush (Festival)
+0	1460	Data Input
+0	1461	Handy Canon
+0	1470	Hero's Flute
+0	1471	Brave Sword Slash
+0	1480	Rough Ranger
+0	1490	Power Impact
+0	1491	Meditation
+0	1492	Power Impact (2)
+0	1500	Confusion Blade
+0	1501	Sneaky Strike
+0	1502	Energy Minefield
+0	1503	Sneaky Strike (2)
+0	1510	Soaring Fist
+0	1511	Surging Spirit
+0	1512	Kamehameha (3)
+0	1513	Meteor Crash (2)
+0	1514	Divine Kamehameha
+0	1520	Blaster Ball
+0	1521	Gigantic Breaker
+0	1522	Ray Blast
+0	1523	Blaster Ball (Festival)
+0	1530	Reverse Shot
+0	1531	Variant Drive
+0	1532	Revenge Final Flash
+0	1540	Spirit Blaster
+0	1541	Punisher Shield
+0	1542	Assault Vanish
+0	1543	Super Mad Dance (2)
+0	1544	Big Bang Kamehameha (2)
+0	1550	Powered Shell
+0	1551	Gigantic Charge
+0	1552	Gigantic Rage
+0	1553	Gigantic Rage (2)
+0	1554	Gigantic Rage (3)
+0	1555	Gigantic Charge (2)
+0	1560	Pretty Cannon
+0	1562	Formation!
+0	1563	Lovely Cyclone
+0	1564	Pretty Charge
+0	1565	Attention, Please! (Festival)
+0	1570	Final Flash
+0	1571	Final Blow (2)
+0	1572	Atomic Blast (2)
+0	1573	Final Charge
+0	1580	Blazing Attack
+0	1581	Burst Stinger
+0	1582	Raid Blast
+0	1583	Blazing Attack (2)
+0	1584	Burst Stinger (2)
+0	1585	Raid Blast (2)
+0	2010	Ultrasonic Blitz
+0	2011	Spirit Pulse
+0	2012	Blinding Blitz (Festival)
+0	2020	Justice Kick
+0	2021	Justice Blade
+0	2022	Justice Crush (Festival)
+0	2030	Wild Buster
+0	2031	Counter Impact
+0	2032	Shield Barrier
+0	2060	Heroic Assault
+0	2061	Shooting Strike
+0	2062	Gamma Force: Code-R (Festival)
+0	2070	Heroic Counter
+0	2071	Gamma Blaster
+0	2072	Gamma Impact
+0	2074	Gamma Force: Code-B (Festival)
+0	2080	Masenko (2)
+0	2081	Hawk Charge (2)
+0	2082	Burst Rush (2)
+0	2083	Hawk Charge (3)
+0	2090	Demon Ray
+0	2091	Demon Flash Strike
+0	2092	Demon Flurry
+0	2093	Ultimate Charge (2)
+0	2094	Speed Drill (Festival)
+0	2100	Special Beam Cannon
+0	2101	Evil Eyes (2)
+0	2110	Fierce Fist
+0	2111	Demonic Destruction
+0	2120	Disaster Ray
+0	2121	Purge Cannon
+0	2130	Variable Snipe Shot
+0	2131	Steel Mirage
+0	2140	Seagull Combination
+0	2141	Burning Swan
+0	2142	Swallow Shot
+0	2143	Egret Waltz (Festival)
+0	2160	Gigantic Cluster
+0	2161	Eraser Bomb
+0	2162	Rising Rage
+0	2163	Gigantic Cluster (2)
+0	2164	Eraser Bomb (2)
+0	2165	Gigantic Cluster (3)
+0	2166	Eraser Bomb (3)
+0	2167	Rising Rage (2)
+0	2170	Big Bang Knuckle
+0	2171	Wild Stinger
+0	2172	Big Bang Knuckle (2)
+0	2173	Wild Stinger (2)
+0	2180	Crimson Edge
+0	2181	Divine Spear
+0	2182	Crimson Edge (2)
+0	2183	Divine Spear (2)
+0	2210	God of Destruction's Plaything
+0	2211	God of Destruction's Poise
+0	2230	Dragon Spark
+0	2231	Soaring Rush
+0	2240	Heat Wave
+0	2241	Supreme Fury
+0	2250	Force Edge
+0	2251	Burning Blast
+0	2260	Gigantic Cross
+0	2270	Dark Inscription
+0	2271	Emperor's Cannon
+0	2320	Dragon Spiral
+0	2321	Indomitable
+0	2330	Confusion Blade (2)
+0	2340	Kairos Cannon (2)
+0	2341	Holy Inscription (2)
+0	2342	Temporal Holy Ray (2)
+0	2343	Maximum Charge (3)
+0	2370	Confusion Blade (3)
+0	2380	Kairos Cannon (3)
+0	2381	Holy Inscription (3)
+0	2382	Temporal Holy Ray (3)
+1	0	Super Kamehameha
+1	1	Super Saiyan
+1	2	Super Saiyan 2
+1	3	Super Saiyan 3
+1	4	Dragon Fist
+1	5	x4 Kaioken Kamehameha
+1	6	x20 Kaioken Kamehameha
+1	7	Breaker Energy Wave
+1	8	DUAL Super Kamehameha
+1	9	Super Spirit Bomb (Festival)
+1	10	Saiyan Spirit
+1	11	Super Ki Explosion
+1	12	Brave Heat
+1	13	Full Power Energy Wave
+1	14	DUAL Brave Heat
+1	15	Full Power Energy Wave (2)
+1	16	Full Power Energy Wave (3)
+1	17	Revenge Assault (Festival)
+1	20	x4 Kaioken Kamehameha (2)
+1	21	x20 Kaioken Kamehameha (2)
+1	22	Breaker Energy Wave (2)
+1	23	DUAL Dragon Fist
+1	40	Super Spirit Bomb
+1	41	Super Spirit Bomb (2)
+1	42	Super Spirit Bomb (3)
+1	43	DUAL Super Spirit Bomb
+1	50	Full Power Energy Blast Volley
+1	60	Explosive Assault
+1	61	Unrelenting Barrage
+1	62	DUAL Explosive Assault
+1	70	Father-Son Kamehameha
+1	71	Violet Flash (Festival)
+1	80	Potential Unleashed
+1	81	Potential Awoken
+1	82	DUAL Super Kamehameha: Gohan (Adult)
+1	90	Special Beam Cannon
+1	91	Hellzone Grenade
+1	92	Reverse Mabakusenko
+1	93	DUAL Special Beam Cannon
+1	100	Chain Destructo-Disc Barrage
+1	101	Scatter Kamehameha
+1	102	DUAL Chain Destructo-Disc Barrage
+1	110	Spirit Ball
+1	112	DUAL Spirit Ball
+1	113	Spirit Ball (2)
+1	120	Neo Tri-Beam
+1	121	DUAL Neo Tri-Beam
+1	130	Weekend
+1	131	Vacation Delete
+1	132	DUAL Weekend
+1	140	Self-Destruct
+1	142	Self-Destruct (2)
+1	150	Break Cannon
+1	151	Giant Storm
+1	152	DUAL Giant Storm
+1	153	Giant Storm (2)
+1	160	Super Vegeta
+1	161	Final Flash
+1	162	Super Vegeta 2
+1	163	Final Explosion
+1	164	DUAL Final Flash
+1	170	Final Shine Attack
+1	171	DUAL Final Shine Attack
+1	180	Paralysis
+1	190	Blue Hurricane
+1	191	Blue Hurricane (2)
+1	200	Ultra Fighting Bomber
+1	210	Crusher Volcano
+1	220	Body Change
+1	221	DUAL Milky Cannon
+1	230	Supernova
+1	231	DUAL Supernova
+1	240	Death Ball
+1	241	Death Meteor
+1	242	Double Death Slicer
+1	243	Last Emperor
+1	260	Heat Dome Attack
+1	270	Victory Rush
+1	271	Victory Rush (2)
+1	280	Super Electric Strike
+1	281	Dead End Bullet
+1	282	DUAL Super Electric Strike
+1	290	Shocking Death Ball
+1	301	Dual Destructo-Disc
+1	302	Dead End Rain
+1	303	DUAL Dead End Rain
+1	310	Perfect Kamehameha
+1	311	DUAL Perfect Kamehameha
+1	340	Justice Combination
+1	341	DUAL Justice Combination
+1	350	Innocence Breath
+1	351	Cookie Beam
+1	352	Angry Explosion
+1	353	DUAL Angry Explosion
+1	360	Assault Rain
+1	361	DUAL Assault Rain
+1	370	Super Vanishing Ball
+1	371	Teleporting Vanishing Ball
+1	380	Super Ghost Kamikaze Attack
+1	381	DUAL Super Ghost Kamikaze Attack
+1	382	Super Ghost Kamikaze Attack (2)
+1	390	Spirit Sword
+1	391	Final Kamehameha
+1	392	DUAL Final Kamehameha
+1	400	Gigantic Meteor
+1	401	DUAL Gigantic Meteor
+1	402	Gigantic Meteor (2)
+1	410	Sphere of Destruction
+1	411	DUAL Sphere of Destruction
+1	420	Maiden Blast
+1	421	DUAL Maiden Blast
+1	440	Super Great Ape Beam
+1	441	Gigantic Ki Blast
+1	480	Ice Cannon
+1	481	Ice Cannon (2)
+1	490	Burning Spin
+1	491	Burning Spin (2)
+1	500	Minus Energy Power Ball
+1	501	DUAL Minus Energy Power Ball
+1	510	x100 Big Bang Kamehameha
+1	511	DUAL x100 Big Bang Kamehameha
+1	520	The Savior Has Come
+1	522	DUAL The Savior Has Come
+1	523	DUAL The Savior Has Come (2)
+1	530	Villainous Mode
+1	531	Baked Sphere
+1	532	Energy Jet
+1	533	Villainous Mode (Super Saiyan)
+1	534	Villainous Mode (Super Saiyan 2)
+1	535	Energy Jet (2)
+1	540	Boiling Burg
+1	620	Serious Bomb
+1	630	Energy Zone
+1	631	Energy Zone (2)
+1	632	Energy Zone (3)
+1	635	Energy Zone (4)
+1	650	Symphonic Destruction
+1	651	DUAL Symphonic Destruction
+1	670	Super Elite Combo
+1	671	Super Elite Combo (2)
+1	672	DUAL Super Elite Combo
+1	730	The Savior Has Come (2)
+1	750	Zetsumei Bullet
+1	800	Warp Kamehameha
+1	801	DUAL Warp Kamehameha
+1	810	Super Galick Gun
+1	811	Super Galick Gun (2)
+1	812	Super Galick Gun (3)
+1	820	Emperor's Death Beam
+1	821	Emperor's Death Beam (2)
+1	830	Hell Flash
+1	831	DUAL Hell Flash
+1	832	Hell Flash (2)
+1	850	Supernova Cooler
+1	851	DUAL Supernova (Cooler)
+1	860	One-Handed Kamehameha mk.II
+1	861	Future Super Saiyan
+1	862	One-Handed Kamehameha
+1	863	Father-Son Kamehameha (2)
+1	864	DUAL One-Handed Kamehameha
+1	870	Meteor Burst
+1	871	DUAL Meteor Burst
+1	872	Meteor Burst (2)
+1	880	Dimension Ray
+1	881	DUAL Dimension Ray
+1	1100	Lightning Impact
+1	1101	Innocence Breath (2)
+1	1102	Innocence Breath (3)
+1	1103	Lightning Impact (2)
+1	1110	Excellent Full Course
+1	1111	Appetizing Rush
+1	1120	Timespace Impact
+1	1121	Godly Chronos Cannon
+1	1130	Thunder Flash
+1	1131	Thunder Flash (2)
+1	1140	Destructive Fission
+1	1141	Destructive Fission (2)
+1	1150	Power Wall
+1	1151	Power Wall (2)
+1	1160	Meteor Explosion
+1	1161	DUAL Meteor Explosion
+1	1162	Meteor Explosion (2)
+1	1170	Crush Stream
+1	1171	Crush Stream (2)
+1	1180	Blaster Stream
+1	1181	Blaster Stream (2)
+1	1200	Soul Punisher
+1	1201	Soul Punisher (2)
+1	1210	Darkness Rush (Ranged)
+1	1211	Darkness Rush (Melee)
+1	1212	DUAL Darkness Rush
+1	1220	Elegant Blaster
+1	1221	DUAL Elegant Blaster
+1	1230	Dodoria Launcher
+1	1231	DUAL Dodoria Launcher
+1	1240	Mystic Flash
+1	1251	Gigantic Ki Blast (2)
+1	1252	Gigantic Ki Blast (3)
+1	1260	Time Skip/Molotov
+1	1261	DUAL Time Skip/Molotov
+1	1310	Super Black Kamehameha
+1	1311	Super Black Kamehameha (2)
+1	1312	DUAL Super Black Kamehameha
+1	1320	Burning Strike
+1	1321	Sword of Hope
+1	1322	Burning Strike (2)
+1	1323	Sword of Hope (2)
+1	1324	DUAL Burning Strike
+1	1325	Burning Strike (3)
+1	1330	Secret Poison
+1	1331	Secret Poison (2)
+1	1340	Impulse Slash
+1	1341	Impulse Slash (2)
+1	1360	Requiem of Destruction
+1	1370	God of Destruction's Menace
+1	1380	Instant Severance
+1	1381	DUAL Instant Severance
+1	1382	Instant Severance (2)
+1	1383	Instant Severance (Festival)
+1	1390	Divine Lasso
+1	1391	Super Black Kamehameha Rosé
+1	1392	Divine Lasso (2)
+1	1393	DUAL Divine Lasso
+1	1400	Grand Smasher
+1	1401	DUAL Grand Smasher
+1	1410	Final Kamehameha (Festival)
+1	1421	Divine Wrath: Purification
+1	1430	Flames of Retribution
+1	1440	Super Kamehameha (2)
+1	1450	Evil Blast
+1	1451	Evil Blast (2)
+1	1460	S.S. Deadly Bomber
+1	1461	S.S. Deadly Bomber (2)
+1	1470	Brave Sword Attack
+1	1471	DUAL Brave Sword Attack
+1	1490	Power Rush
+1	1491	Power Rush (2)
+1	1492	Power Rush (3)
+1	1493	Power Rush (4)
+1	1494	DUAL Power Rush
+1	1500	Remote Serious Bomb
+1	1501	DUAL Remote Serious Bomb
+1	1502	Remote Serious Bomb (2)
+1	1510	Godly Display
+1	1511	Super Kamehameha (3)
+1	1520	Gigantic Burst
+1	1521	DUAL Gigantic Burst
+1	1530	Revenge Death Ball
+1	1531	DUAL Revenge Death Ball
+1	1540	Super Kamehameha (4)
+1	1541	God Punisher
+1	1542	God Punisher (Festival)
+1	1550	Gigantic Roar
+1	1551	DUAL Gigantic Roar
+1	1560	Ribrianne's Eternal Love
+1	1561	Lovely Showtime
+1	1570	Final Explosion (2)
+1	1572	Final Galick Rush
+1	1580	Prominence Flash
+1	1581	Prominence Flash (2)
+1	1582	DUAL Prominence Flash
+1	2010	Sign of Awakening
+1	2020	Circle Flash
+1	2060	Super Gamma Blast
+1	2061	Super Gamma Blast (2)
+1	2070	Core Breaker
+1	2071	Core Breaker (2)
+1	2080	Super Kamehameha (5)
+1	2081	Super Dragon Flight
+1	2090	Special Beam Cannon (Beast)
+1	2100	Evil Explosion
+1	2101	Light Grenade
+1	2110	Apocalyptic Burst
+1	2120	Explosive Scream
+1	2130	Pendulum Bullet
+1	2140	Justice Drive
+1	2160	Gigantic Explosion
+1	2161	Gigantic Explosion (2)
+1	2162	Gigantic Explosion (3)
+1	2170	Final Rampage
+1	2171	Final Rampage (2)
+1	2180	Divine Ray Bomb
+1	2181	Divine Ray Bomb (2)
+1	2210	God of Destruction's Might
+1	2220	Full Power Destruction
+1	2221	Full Power Destruction (2)
+1	2230	Burst Blitz
+1	2240	Super Kamehameha (SS4 DAIMA)
+1	2250	Final Flash (SS3 DAIMA)
+1	2260	Gigantic Nova
+1	2270	Chaotic Time Impact
+1	2280	Last Emperor (2)
+1	2320	Venus Fist
+1	2340	Timespace Impact (2)
+1	2341	Godly Chronos Cannon (2)
+1	2380	Timespace Impact (3)
+1	2381	Godly Chronos Cannon (3)
+2	0	Spirit Explosion
+2	1	Turn Retreat
+2	50	High Tension Turn
+2	60	Spirit Slash
+2	90	Super Explosive Wave
+2	91	Special Beam Blast
+2	101	Spread Shot Retreat
+2	102	Solar Flare (Festival)
+2	130	Break Strike
+2	160	Explosive Wave
+2	180	Psycho Escape
+2	181	Miracle Kneel
+2	190	Mach Dash
+2	200	Final Pose
+2	210	Spinning Blade
+2	240	Psychic Move
+2	260	Armored Boost
+2	280	Energy Field
+2	300	Rolling Bullet
+2	310	Energy Barrier
+2	331	Instant Rise
+2	340	Super Back Jump
+2	341	Super Front Jump
+2	342	Super Back Jump (2)
+2	343	Eagle Kick (Festival)
+2	350	Candy Beam
+2	351	Buu Buu Ball
+2	360	Dimension Cannon
+2	370	Angry Shout
+2	380	Victory Cannon
+2	390	Force Shield
+2	400	Blaster Meteor
+2	410	Headshot
+2	420	Maiden Burst
+2	440	Howl
+2	480	Absolute Zero
+2	490	Dragon Burn
+2	510	Punisher Guard
+2	531	Peeler Storm
+2	540	Energy Boil
+2	620	Darkness Area
+2	630	Science Vanish
+2	635	Science Vanish (2)
+2	650	Warp
+2	670	Elite Barrage
+2	840	Hyper Movement
+2	850	Fake Blast
+2	860	Energy Dome
+2	1100	Brutal Buster
+2	1110	Total Evasion
+2	1120	Chaos Wall
+2	1150	Mighty Explosive Wave
+2	1220	Bloody Counter
+2	1350	Time Skip/Tremor Pulse
+2	1430	Flames of Retribution
+2	1510	Instant Rise (2)
+2	1520	Blaster Meteor (2)
+2	1550	Instant Rise (3)
+2	1560	Maiden Burst (2)
+2	1570	Flash Strike
+2	2010	Celestial Wave
+2	2080	Spirit Slash (2)
+2	2090	Evil Whirlwind
+2	2100	Evil Flight Strike
+2	2122	Max Barrier
+2	2260	Saiyan Blaster
+2	2330	Super Back Jump (3)
+2	2340	Chaos Wall (2)
+2	2380	Chaos Wall (3)
+5	0	Super Saiyan
+5	1	Power Pole Pro
+5	2	Become Giant
+5	3	Turn Golden
+5	4	Purification
+5	5	Kaioken
+5	6	Potential Unleashed
+5	7	Super Saiyan (2)
+5	8	Super Saiyan (3)
+5	9	Super Saiyan (4)
+5	30	Super Saiyan God (Male)
+5	31	Super Saiyan God (Female)
+5	40	Super Saiyan (5)
+5	70	Super Saiyan 2
+5	80	Potential Unleashed (2)
+5	160	Super Vegeta
+5	161	Super Vegeta (2)
+5	162	Super Vegeta (3)
+5	320	Supervillain: Giant
+5	321	Supervillain: Giant (2)
+5	322	Supervillain: Giant (3)
+5	800	Super Saiyan Blue Kaioken
+5	801	Super Saiyan God Super Saiyan
+5	860	Future Super Saiyan
+5	861	Future Super Saiyan (2)
+5	1160	Super Saiyan (6)
+5	1350	Pure Progress
+5	1510	Ultra Instinct
+5	1570	Super Saiyan God Super Saiyan (Evolved)
+5	2020	Supersonic Mode
+5	2080	Potential Unleashed (3)
+5	2081	Beast
+5	2160	Super Saiyan (7)
+5	2260	Super Saiyan (8)
+5	2320	The Power to Overcome
+5	2321	The Power to Overcome (2)

@@ -208,7 +208,8 @@ pub enum Layer {
     /// Dark Souls: Prepare to Die Edition character slot, shown in the Remastered layout.
     Ptde,
     /// Clicker Heroes (Steam): a fixed text key, then the JSON raw-deflated and written as base64.
-    ClickerHeroes,
+    /// The save's text is zlib when true (current versions), bare deflate when false.
+    ClickerHeroes(bool),
     /// Final Fantasy XVI: a PNG whose `faTh` chunk is an archive of XORed zlib streams that use
     /// a dictionary from the game; `entry` is the save being edited.
     Ff16 { png: Arc<Vec<u8>>, entry: usize, name: String },
@@ -555,7 +556,7 @@ impl Layer {
             Layer::Ddda => "Dragon's Dogma: Dark Arisen packing (header and checksum written again)".into(),
             Layer::Header { label, .. } => (*label).into(),
             Layer::Ptde => "Dark Souls: Prepare to Die Edition slot".into(),
-            Layer::ClickerHeroes => "Clicker Heroes save (base64, deflate)".into(),
+            Layer::ClickerHeroes(_) => "Clicker Heroes save (base64, deflate)".into(),
             Layer::SizedZlib => "zlib with a size header".into(),
             Layer::SaveZlib => "SAVE header with zlib".into(),
             Layer::Prey(_) => "Prey save (RC4, zlib chunks, MD5 written again)".into(),
@@ -1577,9 +1578,13 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         }
         Layer::Xor(k) => data.iter().map(|b| b ^ k).collect(),
         Layer::Ptde => fmt::fromsoft::ptde_unpad(&data)?,
-        Layer::ClickerHeroes => {
-            let zipped = compress(flate2::write::DeflateEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?;
-            let mut out = CLICKER_KEY.as_bytes().to_vec();
+        Layer::ClickerHeroes(zlib) => {
+            let zipped = if *zlib {
+                compress(ZlibEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?
+            } else {
+                compress(flate2::write::DeflateEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?
+            };
+            let mut out = CLICKER_KEYS[usize::from(*zlib)].as_bytes().to_vec();
             out.extend(STANDARD.encode(zipped).into_bytes());
             out
         }
@@ -2160,11 +2165,11 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if let Some(padded) = fmt::fromsoft::ptde_pad(data) {
         return Some((Layer::Ptde, padded));
     }
-    if let Some(body) = data.strip_prefix(CLICKER_KEY.as_bytes()) {
-        if let Ok(zipped) = STANDARD.decode(body.trim_ascii()) {
-            if let Ok(plain) = inflate_raw(&zipped) {
-                return Some((Layer::ClickerHeroes, plain));
-            }
+    for (zlib, key) in [(false, CLICKER_KEYS[0]), (true, CLICKER_KEYS[1])] {
+        let zipped = data.strip_prefix(key.as_bytes()).and_then(|body| STANDARD.decode(body.trim_ascii()).ok());
+        // A zlib stream is a 2-byte header, bare deflate, and a 4-byte checksum.
+        if let Some(plain) = zipped.and_then(|z| inflate_raw(if zlib { z.get(2..z.len().checked_sub(4)?)? } else { &z }).ok()) {
+            return Some((Layer::ClickerHeroes(zlib), plain));
         }
     }
     if let Some((head, key, label, plain)) = peel_header(data) {
@@ -3518,7 +3523,8 @@ const KNOWN_XOR_KEYS: &[(&str, &str)] = &[
     ("CloverPit", "H\x06\\\x11\x06C\x01`\x18UB\x18\x19\x1a\x00JZ\x1a\x00QVFNG\x0c\x1b\x01"),
 ];
 
-const CLICKER_KEY: &str = "7e8bb5a89f2842ac4af01b3b7e228592";
+/// What Clicker Heroes writes before the text: for bare deflate, and for zlib.
+const CLICKER_KEYS: [&str; 2] = ["7e8bb5a89f2842ac4af01b3b7e228592", "7a990d405d2c6fb93aa8fbb0ec1a3b23"];
 
 /// Enter the Gungeon: the text the game itself uses as the key (without its last line feed).
 const GUNGEON_KEY: &str = "Putting in a super basic encryption pass so our saves are a little harder to edit than just opening a text or hex editor.  Need a secret key or some such... so here's some nonsense.";
@@ -4545,5 +4551,17 @@ mod second_look_tests {
     fn a_picture_is_named_as_one() {
         let d = decode(&[b"\x89PNG\r\n\x1a\n", &data(50)[..]].concat());
         assert!(d.hint.is_some_and(|h| h.contains("PNG")));
+    }
+
+    #[test]
+    fn clicker_heroes_saves_keep_their_packing() {
+        let json = br#"{"heroSouls":"12","rubies":3}"#;
+        for zlib in [false, true] {
+            let raw = wrap(&Layer::ClickerHeroes(zlib), json.to_vec()).unwrap();
+            assert!(raw.starts_with(CLICKER_KEYS[usize::from(zlib)].as_bytes()));
+            let d = decode(&raw);
+            assert!(matches!((&d.layers[..], &d.content), ([Layer::ClickerHeroes(z)], Content::Json { .. }) if *z == zlib));
+            assert_eq!(encode(&d.layers, &d.content).unwrap(), raw);
+        }
     }
 }
