@@ -1944,8 +1944,8 @@ pub(crate) mod tests {
 
     /// The table-driven screens in every language: translated text must not be cut off at the
     /// side of its box where the English fits (checked at a desktop and a phone width).
-    #[test]
-    fn translated_screens_fit() {
+    /// In four parts, which run side by side.
+    fn translated_screens_fit(part: usize) {
         // "<text> spans A..B but is clipped to C..D": text that starts in the last 120 px of its area.
         let scrolled_out = |t: &str| -> bool {
             let nums: Vec<f32> = t.rsplit("spans ").next().unwrap_or("").split(|c: char| !(c.is_ascii_digit() || c == '-')).filter_map(|x| x.parse().ok()).collect();
@@ -1983,7 +1983,7 @@ pub(crate) mod tests {
             bad
         };
         let mut problems = vec![];
-        for (i, s) in all().iter().enumerate() {
+        for (i, s) in all().iter().enumerate().filter(|(i, _)| i % 4 == part) {
             let root = synthetic(s);
             for w in [1000.0, 380.0] {
                 crate::i18n::set(Some("en"));
@@ -2001,6 +2001,26 @@ pub(crate) mod tests {
         problems.sort();
         problems.dedup();
         assert!(problems.is_empty(), "{} translated texts are cut off:\n{}", problems.len(), problems.iter().take(40).cloned().collect::<Vec<_>>().join("\n"));
+    }
+
+    #[test]
+    fn translated_screens_fit_part_1() {
+        translated_screens_fit(0);
+    }
+
+    #[test]
+    fn translated_screens_fit_part_2() {
+        translated_screens_fit(1);
+    }
+
+    #[test]
+    fn translated_screens_fit_part_3() {
+        translated_screens_fit(2);
+    }
+
+    #[test]
+    fn translated_screens_fit_part_4() {
+        translated_screens_fit(3);
     }
 
     /// "Equip all skills" ticks only the skills that are off, and greys out once all are on.
