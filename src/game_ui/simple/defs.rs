@@ -103,7 +103,7 @@ pub struct TableDef {
     pub cols: Vec<[String; 2]>,
     #[serde(default)]
     pub only: Vec<String>,
-    /// `[text, name]` pairs.
+    /// `[text, name]` pairs. `["*", "words"]` writes every other id out in words.
     #[serde(default)]
     pub names: Vec<[String; 2]>,
 }

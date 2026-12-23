@@ -1,0 +1,16 @@
+name = "The First Berserker: Khazan"
+tab = "Khazan"
+accent = [180, 40, 50]
+kind = "The First Berserker: Khazan save"
+markers = ["/Khazan/Gold"]
+subtitle = '''SaveGame00_Player.sav from %LOCALAPPDATA%\The First Berserker Khazan\Saved\SaveGames. Gold, Lacrima, skill points and attributes. Close the game first.'''
+tiles = [["Gold", "/Khazan/Gold"], ["Lacrima", "/Khazan/Lacrima"], ["Level", "/Khazan/Level"]]
+
+[[sections]]
+title = "Khazan"
+rows = [["Gold", "/Khazan/Gold"], ["Lacrima", "/Khazan/Lacrima"], ["Skill points", "/Khazan/Skill points"], ["Level", "/Khazan/Level"], ["Weapon mastery", "/Khazan/Weapon mastery"]]
+
+[[lists]]
+title = "Attributes (names as in the save)"
+path = "/Attributes"
+shape = "map"

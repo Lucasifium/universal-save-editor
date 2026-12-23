@@ -176,7 +176,7 @@ fn h33_64(s: &[u8]) -> u64 {
     let r = smix(vf.wrapping_add(ws).wrapping_mul(K2).wrapping_add(wf.wrapping_add(vs).wrapping_mul(K0)));
     smix(r.wrapping_mul(K0).wrapping_add(vs)).wrapping_mul(K2)
 }
-fn city64(s: &[u8]) -> u64 {
+pub(crate) fn city64(s: &[u8]) -> u64 {
     let n = s.len();
     if n <= 32 {
         return if n <= 16 { h0_16(s) } else { h17_32(s) };
