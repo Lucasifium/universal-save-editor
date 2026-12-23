@@ -287,32 +287,34 @@ fn players(ui: &mut Ui, cx: &mut GameCtx) {
         let base = format!("/Multi_PlayersData/{who}");
         ui.strong(&names[who]); // i18n-ok: a player's name
         let at = |cx: &GameCtx, names: &[&str]| cx.get(&base).and_then(|v| field(v, &base, names)).map(|f| f.0).unwrap_or_default();
-        egui::Grid::new("md_needs").num_columns(4).spacing([14.0, 5.0]).show(ui, |ui| {
-            for (i, (k, h)) in [("Health", tr("Health")), ("Stamina", tr("Stamina")), ("Food", tr("Food")), ("Water", tr("Water"))].into_iter().enumerate() {
-                let p = at(cx, &["Stats", k]);
-                if p.is_empty() {
-                    continue;
-                }
-                cx.label(ui, h, &p);
-                number(ui, cx, &p, h, 0.0..=1.0);
-                if i % 2 == 1 {
+        super::columns(ui, 420.0, 2, |ui, side| {
+            if side == 0 {
+                egui::Grid::new("md_needs").num_columns(2).spacing([14.0, 5.0]).show(ui, |ui| {
+                    for (k, h) in [("Health", tr("Health")), ("Stamina", tr("Stamina")), ("Food", tr("Food")), ("Water", tr("Water"))] {
+                        let p = at(cx, &["Stats", k]);
+                        if p.is_empty() {
+                            continue;
+                        }
+                        cx.label(ui, h, &p);
+                        number(ui, cx, &p, h, 0.0..=1.0);
+                        ui.end_row();
+                    }
+                });
+            } else {
+                egui::Grid::new("md_skills").num_columns(3).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+                    for h in [tr("Skill"), tr("Level"), tr("Unspent points")] {
+                        grid_head(ui, h);
+                    }
                     ui.end_row();
-                }
-            }
-        });
-        ui.add_space(6.0);
-        egui::Grid::new("md_skills").num_columns(3).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
-            for h in [tr("Skill"), tr("Level"), tr("Unspent points")] {
-                grid_head(ui, h);
-            }
-            ui.end_row();
-            for (k, h) in &SKILLS {
-                ui.label(tr(h));
-                for (tail, what, most) in [("L", tr("Level"), LEVEL), ("Pt", tr("Unspent points"), 99.0)] {
-                    let p = at(cx, &["Skills", &format!("{k}_{tail}")]);
-                    number(ui, cx, &p, &format!("{}, {what}", tr(h)), 0.0..=most);
-                }
-                ui.end_row();
+                    for (k, h) in &SKILLS {
+                        ui.label(tr(h));
+                        for (tail, what, most) in [("L", tr("Level"), LEVEL), ("Pt", tr("Unspent points"), 99.0)] {
+                            let p = at(cx, &["Skills", &format!("{k}_{tail}")]);
+                            number(ui, cx, &p, &format!("{}, {what}", tr(h)), 0.0..=most);
+                        }
+                        ui.end_row();
+                    }
+                });
             }
         });
     });
