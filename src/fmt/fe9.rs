@@ -70,7 +70,7 @@ fn block(d: &[u8], at: usize) -> Option<(u32, usize)> {
 }
 
 fn sum(d: &[u8], at: usize, size: usize) -> u32 {
-    super::borderlands::crc32(&d[at + 0x30..at - 0x40 + size])
+    super::crc32(&d[at + 0x30..at - 0x40 + size])
 }
 
 /// Where the newest block of every slot in use starts.

@@ -27,13 +27,7 @@ const VALUES: [(&str, &str, u8, Kind, i64, i64); 5] = [
 
 /// The game's CRC-32: the usual one without the inverted start and end.
 fn crc(d: &[u8]) -> u32 {
-    d.iter().fold(0, |c, &b| {
-        let mut c = c ^ u32::from(b);
-        for _ in 0..8 {
-            c = if c & 1 == 1 { c >> 1 ^ 0xEDB8_8320 } else { c >> 1 };
-        }
-        c
-    })
+    super::crc32_raw(0, d)
 }
 
 /// The unpacked tree, where the blocks end, and whether the CRC-32 is one we can write.

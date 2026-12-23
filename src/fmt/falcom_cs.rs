@@ -99,24 +99,7 @@ const GAMES: [Game; 3] = [
 /// Falcom's checksum: CRC-32 over `d[16..]` with the body length as the starting value
 /// and no final complement.
 pub fn checksum(d: &[u8]) -> u32 {
-    let mut crc = d.len() as u32 - 16;
-    let table = crc32_table();
-    for b in &d[16..] {
-        crc = table[((crc ^ *b as u32) & 0xFF) as usize] ^ (crc >> 8);
-    }
-    crc
-}
-
-fn crc32_table() -> [u32; 256] {
-    let mut t = [0u32; 256];
-    for (i, e) in t.iter_mut().enumerate() {
-        let mut c = i as u32;
-        for _ in 0..8 {
-            c = if c & 1 != 0 { 0xEDB8_8320 ^ (c >> 1) } else { c >> 1 };
-        }
-        *e = c;
-    }
-    t
+    super::crc32_raw(d.len() as u32 - 16, &d[16..])
 }
 
 impl Game {

@@ -6,6 +6,7 @@
 
 
 use super::bytes::le32;
+use super::crc32;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -44,17 +45,6 @@ pub fn skc_looks(d: &[u8]) -> bool {
     // Other files can have this size, so the amounts must be ones the game allows.
     let shards = |at: usize| u16::from_le_bytes([d[at], d[at + 1]]) <= 9999;
     d.len() == SKC_SIZE && le32(d, 0x3ef0) <= 99_999 && [0x3f20, 0x3f24, 0x3f28, 0x3f2c].into_iter().all(shards)
-}
-
-fn crc32(d: &[u8]) -> u32 {
-    let mut crc = !0u32;
-    for &b in d {
-        crc ^= u32::from(b);
-        for _ in 0..8 {
-            crc = if crc & 1 != 0 { 0xedb8_8320 ^ (crc >> 1) } else { crc >> 1 };
-        }
-    }
-    !crc
 }
 
 pub fn parse_smash(d: &[u8]) -> Result<TreeDoc, String> {

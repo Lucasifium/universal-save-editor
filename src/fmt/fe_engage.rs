@@ -578,10 +578,10 @@ fn splice(d: &mut Vec<u8>, units: &[Unit], mut pieces: Vec<(Range<usize>, Vec<u8
 }
 
 fn reseal(d: &mut Vec<u8>) {
-    let crc = crate::fmt::borderlands::crc32(&d[..HEADER_CRC]);
+    let crc = crate::fmt::crc32(&d[..HEADER_CRC]);
     put32(d, HEADER_CRC, crc);
     let end = d.len() - 4;
-    let crc = crate::fmt::borderlands::crc32(&d[..end]);
+    let crc = crate::fmt::crc32(&d[..end]);
     put32(d, end, crc);
 }
 
@@ -817,8 +817,8 @@ pub fn looks(d: &[u8]) -> bool {
     d.len() > FIRST + 8
         && le32_or_0(d, 0) == 9
         && d[INDEX..INDEX + 4] == *b"EDNI"
-        && crate::fmt::borderlands::crc32(&d[..HEADER_CRC]) == le32_or_0(d, HEADER_CRC)
-        && crate::fmt::borderlands::crc32(&d[..d.len() - 4]) == le32_or_0(d, d.len() - 4)
+        && crate::fmt::crc32(&d[..HEADER_CRC]) == le32_or_0(d, HEADER_CRC)
+        && crate::fmt::crc32(&d[..d.len() - 4]) == le32_or_0(d, d.len() - 4)
 }
 
 /// The most a stat can be in a class, for a character that already has `own` of it.

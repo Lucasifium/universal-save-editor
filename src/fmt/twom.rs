@@ -38,7 +38,7 @@ const ITEMS: &[&str] = &[
 const STATES: &[(&str, &str)] = &[("Hunger", "Hungry"), ("Illness", "Sick"), ("Wounds", "Wounded"), ("Tiredness", "Tired")];
 
 fn crc(d: &[u8]) -> u32 {
-    d.iter().fold(0, |c, b| (0..8).fold(c ^ (u32::from(*b) << 24), |c, _| (c << 1) ^ (0x04C1_1DB7 & (c >> 31).wrapping_neg())))
+    super::crc32_msb(0, d)
 }
 
 /// The bytes in front of the unpacked size, and the unpacked data.

@@ -67,7 +67,7 @@ fn layout(d: &[u8]) -> Option<&'static Layout> {
 const BAGS: [(&str, &[&str], usize, u8, usize, usize); 2] =
     [("Items", &ITEMS, 0x7980, 0x20, 0x7B80, 256), ("Accessories", &ACCESSORIES, 0x7CC0, 0x90, 0x7DC0, 128)];
 
-fn crc16(d: &[u8]) -> u16 {
+pub(super) fn crc16(d: &[u8]) -> u16 {
     static TABLE: std::sync::OnceLock<[u16; 256]> = std::sync::OnceLock::new();
     let t = TABLE.get_or_init(|| {
         let mut t = [0u16; 256];

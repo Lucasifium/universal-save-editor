@@ -7,6 +7,7 @@
 //!
 //! The key recipe, the checksum range and the armor offsets follow the EDFSaveEditor by FevGrave (CC0-1.0).
 
+use super::crc32c;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use aes::cipher::{generic_array::GenericArray, BlockEncrypt, KeyInit};
@@ -39,17 +40,6 @@ fn ctr(d: &[u8]) -> Vec<u8> {
         counter = counter.wrapping_add(1);
     }
     out
-}
-
-fn crc32c(d: &[u8]) -> u32 {
-    let mut crc = 0xFFFF_FFFFu32;
-    for &b in d {
-        crc ^= u32::from(b);
-        for _ in 0..8 {
-            crc = if crc & 1 != 0 { (crc >> 1) ^ 0x82F6_3B78 } else { crc >> 1 };
-        }
-    }
-    !crc
 }
 
 fn sum_ok(p: &[u8]) -> bool {

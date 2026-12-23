@@ -4,6 +4,7 @@
 //! is a size and one list of Unreal properties, up to 100 MB because of the world. The player is
 //! in `PlayerStatsData`, `PlayerInventoryData` and `PlayerStorageData`.
 
+use super::crc32;
 use super::fields::{Builder, Checksum, Kind};
 use super::spans::u32_at;
 use super::ue_tags::{tag, tags, text, within, Tag};
@@ -27,12 +28,6 @@ const MOST_UNPACKED: usize = 1 << 28;
 pub struct Packed {
     file: Arc<Vec<u8>>,
     from: usize,
-}
-
-fn crc32(d: &[u8]) -> u32 {
-    let mut c = flate2::Crc::new();
-    c.update(d);
-    c.sum()
 }
 
 fn size_at(d: &[u8], at: usize) -> Option<usize> {

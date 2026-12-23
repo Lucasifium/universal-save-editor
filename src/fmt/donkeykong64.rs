@@ -7,6 +7,7 @@
 //! Layout after RyudoSynbios/game-tools-collection (MIT; see THIRD_PARTY_NOTICES.md).
 
 use super::bytes::be32;
+use super::crc32;
 use super::fields::{Builder, Checksum};
 use super::n64data::{add, dk, swap32};
 use crate::tree::TreeDoc;
@@ -17,17 +18,6 @@ const REC: usize = 0x1ac;
 const SUM: usize = 0x1a8;
 const GLOBAL: usize = 0x6b0;
 const GLOBAL_SUM: usize = 0x6ec;
-
-fn crc32(d: &[u8]) -> u32 {
-    let mut crc = !0u32;
-    for &b in d {
-        crc ^= b as u32;
-        for _ in 0..8 {
-            crc = (crc >> 1) ^ (0xedb8_8320 & (crc & 1).wrapping_neg());
-        }
-    }
-    !crc
-}
 
 pub fn looks(d: &[u8]) -> bool {
     matches!(d.len(), 2048 | 296_960) && be32(d, GLOBAL_SUM) == crc32(&d[GLOBAL..GLOBAL_SUM])

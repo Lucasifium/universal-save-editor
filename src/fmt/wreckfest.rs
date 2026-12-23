@@ -12,6 +12,7 @@
 //! The opened data is the header followed by the decompressed stream.
 
 use super::bytes::u32_at;
+use super::crc32c;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -25,17 +26,6 @@ const CAR: &[u8] = b"nart\x02\0\0\0\x01\0\0\0";
 const PAINT: &[u8] = b"sccv\x01\0\0\0\x01\0\0\0";
 /// The empty tournament-events chunk that ends the 'leot' block, right before the fame counter.
 const NEOT_EMPTY: &[u8] = b"neot\x06\x00\x00\x00\x00\x00\x00\x00";
-
-pub fn crc32c(d: &[u8]) -> u32 {
-    let mut crc = 0xFFFF_FFFFu32;
-    for &b in d {
-        crc ^= u32::from(b);
-        for _ in 0..8 {
-            crc = if crc & 1 != 0 { (crc >> 1) ^ 0x82F6_3B78 } else { crc >> 1 };
-        }
-    }
-    !crc
-}
 
 /// Appends the content of one LZ4 block to `out`; matches may reach back into earlier blocks.
 fn lz4_into(out: &mut Vec<u8>, src: &[u8]) -> Option<()> {

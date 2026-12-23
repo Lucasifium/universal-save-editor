@@ -11,6 +11,7 @@
 use aes::cipher::{BlockDecrypt, BlockEncrypt, KeyInit};
 use md5::{Digest, Md5};
 use super::bytes::le32;
+use super::crc32;
 
 pub const MAGIC: &[u8; 4] = b"S@vE";
 const TRAILER: usize = 17;
@@ -46,25 +47,14 @@ pub fn reseal(plain: &mut [u8]) -> Result<(), String> {
     if fs == 0 || fs + 0x10 > plain.len() {
         return Err("the save's size field no longer fits it".into());
     }
-    let crc = crc32fast_ieee(&plain[0x10..0x10 + fs]);
+    let crc = crc32(&plain[0x10..0x10 + fs]);
     plain[0x0C..0x10].copy_from_slice(&crc.to_le_bytes());
     Ok(())
 }
 
-fn crc32fast_ieee(d: &[u8]) -> u32 {
-    let mut crc = !0u32;
-    for &b in d {
-        crc ^= b as u32;
-        for _ in 0..8 {
-            crc = (crc >> 1) ^ (0xEDB8_8320 & (crc & 1).wrapping_neg());
-        }
-    }
-    !crc
-}
-
 fn crc_ok(plain: &[u8]) -> bool {
     let fs = size(plain);
-    fs != 0 && fs + 0x10 <= plain.len() && crc32fast_ieee(&plain[0x10..0x10 + fs]).to_le_bytes() == plain[0x0C..0x10]
+    fs != 0 && fs + 0x10 <= plain.len() && crc32(&plain[0x10..0x10 + fs]).to_le_bytes() == plain[0x0C..0x10]
 }
 
 /// Does `account` open this file? (One AES block.)

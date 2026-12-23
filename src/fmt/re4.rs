@@ -44,8 +44,7 @@ impl Places {
 }
 
 fn crc(d: &[u8]) -> u32 {
-    let table: [u32; 256] = std::array::from_fn(|i| (0..8).fold((i as u32) << 24, |c, _| if c >> 31 == 1 { c << 1 ^ 0x04C1_1DB7 } else { c << 1 }));
-    d.iter().fold(0, |c, b| c << 8 ^ table[usize::from((c >> 24) as u8 ^ b)])
+    super::crc32_msb(0, d)
 }
 
 fn places(d: &[u8]) -> Option<&'static Places> {

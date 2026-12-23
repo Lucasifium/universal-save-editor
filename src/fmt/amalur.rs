@@ -9,6 +9,7 @@
 //!
 //! Layout and item names from koar-item-editor (MIT, see THIRD_PARTY_NOTICES.md).
 
+use super::crc32;
 use super::fields::{Builder, Checksum, Kind};
 use super::find_bytes;
 use super::uprops::u32_at;
@@ -48,12 +49,6 @@ fn items() -> &'static HashMap<usize, (u8, &'static str)> {
         }
         out
     })
-}
-
-fn crc32(d: &[u8]) -> u32 {
-    let mut c = flate2::Crc::new();
-    c.update(d);
-    c.sum()
 }
 
 fn remaster(d: &[u8]) -> bool {

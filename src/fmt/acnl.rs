@@ -6,6 +6,7 @@
 //! THIRD_PARTY_NOTICES.md).
 
 use super::acnh::{text, u16_at, Scramble};
+use super::crc32c;
 use super::fields::{Builder, Checksum, Choices, Kind};
 use crate::i18n::{trf, tx};
 use crate::tree::{Rules, TreeDoc};
@@ -126,18 +127,7 @@ impl Layout {
 }
 
 fn crc(data: &[u8], reflected: bool) -> u32 {
-    if reflected {
-        return crc32c(data);
-    }
-    static T: OnceLock<[u32; 256]> = OnceLock::new();
-    let t = T.get_or_init(|| std::array::from_fn(|i| (0..8).fold((i as u32) << 24, |c, _| if c >> 31 == 1 { (c << 1) ^ 0x04C1_1DB7 } else { c << 1 })));
-    !data.iter().fold(0, |c, &b| (c << 8) ^ t[((c >> 24) as u8 ^ b) as usize])
-}
-
-fn crc32c(data: &[u8]) -> u32 {
-    static T: OnceLock<[u32; 256]> = OnceLock::new();
-    let t = T.get_or_init(|| std::array::from_fn(|i| (0..8).fold(i as u32, |c, _| if c & 1 == 1 { (c >> 1) ^ 0x82F6_3B78 } else { c >> 1 })));
-    !data.iter().fold(u32::MAX, |c, &b| (c >> 8) ^ t[(c as u8 ^ b) as usize])
+    if reflected { crc32c(data) } else { !super::crc32_msb(0, data) }
 }
 
 fn intact(d: &[u8]) -> bool {

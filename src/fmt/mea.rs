@@ -41,19 +41,7 @@ fn djb(s: &str) -> u32 {
 
 /// zlib's CRC-32 continued from `seed`.
 pub(super) fn crc32(d: &[u8], seed: u32) -> u32 {
-    let mut table = [0u32; 256];
-    for (i, t) in table.iter_mut().enumerate() {
-        let mut c = i as u32;
-        for _ in 0..8 {
-            c = if c & 1 != 0 { 0xEDB8_8320 ^ (c >> 1) } else { c >> 1 };
-        }
-        *t = c;
-    }
-    let mut c = !seed;
-    for &b in d {
-        c = table[((c ^ u32::from(b)) & 0xFF) as usize] ^ (c >> 8);
-    }
-    !c
+    !super::crc32_raw(!seed, d)
 }
 
 /// The two blocks: (start, length) of the meta block and of the data block.

@@ -130,7 +130,7 @@ fn put(file: &[u8], text: &[u8]) -> Vec<u8> {
         let packed = out.len() - e.data.start;
         let mut tail = file[e.data.end..].to_vec();
         let (row, close) = (listed(&tail, e.head)?, tail.len() - CLOSE);
-        for (at, v) in [(14, super::borderlands::crc32(&d)), (18, packed as u32), (22, d.len() as u32)] {
+        for (at, v) in [(14, super::crc32(&d)), (18, packed as u32), (22, d.len() as u32)] {
             out[e.head + at..e.head + at + 4].copy_from_slice(&v.to_le_bytes());
             tail[row + at + 2..row + at + 6].copy_from_slice(&v.to_le_bytes());
         }
@@ -239,7 +239,7 @@ mod tests {
         z.write_all(d).unwrap();
         let z = z.finish().unwrap();
         let mut out = b"PK\x03\x04\x14\0\0\x08\x08\0\0\0\0\0".to_vec();
-        for n in [super::super::borderlands::crc32(d), z.len() as u32, d.len() as u32, name.len() as u32] {
+        for n in [super::super::crc32(d), z.len() as u32, d.len() as u32, name.len() as u32] {
             out.extend(n.to_le_bytes());
         }
         [out, name.into(), z].concat()

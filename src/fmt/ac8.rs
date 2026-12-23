@@ -12,15 +12,9 @@ use super::bytes::u32_at;
 
 const SALT: &str = "XnMVqmFJnH!2";
 
-fn update(mut c: u32, bytes: impl IntoIterator<Item = u8>) -> u32 {
-    c = !c;
-    for b in bytes {
-        c ^= b as u32;
-        for _ in 0..8 {
-            c = (c >> 1) ^ (0xEDB8_8320 & (c & 1).wrapping_neg());
-        }
-    }
-    !c
+fn update(c: u32, bytes: impl IntoIterator<Item = u8>) -> u32 {
+    let bytes: Vec<u8> = bytes.into_iter().collect();
+    !super::crc32_raw(!c, &bytes)
 }
 
 fn checksum(packed: &[u8]) -> u32 {

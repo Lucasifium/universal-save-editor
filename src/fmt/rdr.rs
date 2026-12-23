@@ -27,6 +27,7 @@
 //! cross-checked against Dxian998's RDR Save Crypto (MIT) and real saves.
 
 use super::bytes::u32_at;
+use super::crc32;
 use super::fields::{Builder, Checksum, Kind};
 use super::rdr2_labels::item as item_name;
 use crate::apollo::hash::jenkins_oaat;
@@ -48,12 +49,6 @@ const HEAD_1: usize = 0x538;
 const BODY_1: usize = HEAD_1 + 8;
 
 pub(super) use super::bytes::u32_be_at as be32;
-
-fn crc32(d: &[u8]) -> u32 {
-    let mut c = flate2::Crc::new();
-    c.update(d);
-    c.sum()
-}
 
 /// The PC/PS4/Switch container (encrypted or not).
 pub fn looks_1(d: &[u8]) -> bool {

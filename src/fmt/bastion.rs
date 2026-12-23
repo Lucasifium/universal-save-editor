@@ -3,7 +3,7 @@
 
 use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
-use super::luabins::adler32;
+use super::adler32;
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Bastion save";

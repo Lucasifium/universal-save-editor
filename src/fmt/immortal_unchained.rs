@@ -37,7 +37,7 @@ const THINGS: [(&str, &str); 8] = [
 
 fn unpack(d: &[u8]) -> Option<Vec<u8>> {
     let size = size_at(d, 20)?;
-    let sound = d.starts_with(&MAGIC) && size_at(d, 12)? == crate::fmt::borderlands::crc32(&d[16..]) as usize && size_at(d, 16)? == d.len() - 24 && size_at(d, 24)? == size && size <= MOST;
+    let sound = d.starts_with(&MAGIC) && size_at(d, 12)? == crate::fmt::crc32(&d[16..]) as usize && size_at(d, 16)? == d.len() - 24 && size_at(d, 24)? == size && size <= MOST;
     if !sound {
         return None;
     }
@@ -65,7 +65,7 @@ fn put(outer: &[u8], data: &[u8]) -> Vec<u8> {
     }
     let len = (out.len() - 24) as u32;
     out[16..20].copy_from_slice(&len.to_le_bytes());
-    let crc = crate::fmt::borderlands::crc32(&out[16..]);
+    let crc = crate::fmt::crc32(&out[16..]);
     out[12..16].copy_from_slice(&crc.to_le_bytes());
     out
 }

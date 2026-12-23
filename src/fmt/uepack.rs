@@ -11,23 +11,11 @@
 //!   (etothepii4, MIT) and lib.remnant2.saves (AndrewSav, MIT).
 
 use std::io::{Read, Write};
+use super::adler32;
 use super::bytes::u32_at;
 
 const ASTRO_MAGIC: [u8; 8] = [0xBE, 0x40, 0x37, 0x4A, 0xEE, 0x0B, 0x74, 0xA3];
 const SAT_TAG: [u8; 4] = [0xC1, 0x83, 0x2A, 0x9E];
-
-fn adler32(d: &[u8]) -> u32 {
-    let (mut a, mut b) = (1u32, 0u32);
-    for chunk in d.chunks(5552) {
-        for x in chunk {
-            a += *x as u32;
-            b += a;
-        }
-        a %= 65521;
-        b %= 65521;
-    }
-    b << 16 | a
-}
 
 // ------------------------------------------------------------------ Astroneer
 

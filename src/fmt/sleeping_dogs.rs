@@ -35,14 +35,7 @@ const FIELDS: [(&str, &str, i64); 4] = [
 ];
 
 fn crc(d: &[u8]) -> u32 {
-    let mut c = 0xffff_ffffu32;
-    for &b in d {
-        c ^= (b as u32) << 24;
-        for _ in 0..8 {
-            c = if c & 0x8000_0000 != 0 { (c << 1) ^ 0x04c1_1db7 } else { c << 1 };
-        }
-    }
-    c
+    super::crc32_msb(!0, d)
 }
 
 fn bits(d: &[u8]) -> usize {

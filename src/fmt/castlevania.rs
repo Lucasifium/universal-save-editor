@@ -248,8 +248,7 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
 
 /// The CRC-16 of the DS firmware.
 fn crc(d: &[u8], start: u16) -> u16 {
-    const T: [u16; 16] = [0x0000, 0xCC01, 0xD801, 0x1400, 0xF001, 0x3C00, 0x2800, 0xE401, 0xA001, 0x6C00, 0x7800, 0xB401, 0x5000, 0x9C01, 0x8801, 0x4400];
-    d.iter().flat_map(|b| [b & 15, b >> 4]).fold(start, |c, n| c >> 4 ^ T[usize::from(c & 15)] ^ T[usize::from(n)])
+    super::crc16_arc(start, d)
 }
 
 fn sha1(d: &[u8]) -> [u8; 20] {

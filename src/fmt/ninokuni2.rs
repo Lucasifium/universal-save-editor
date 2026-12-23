@@ -23,9 +23,7 @@ pub const KIND: &str = "Ni no Kuni II save";
 const MOST: i64 = 999;
 
 fn crc(name: &str) -> u32 {
-    let mut c = flate2::Crc::new();
-    c.update(name.as_bytes());
-    c.sum()
+    super::crc32(name.as_bytes())
 }
 
 /// One field: a value at `at`, or the structures inside it.

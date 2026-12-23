@@ -418,9 +418,7 @@ fn net_texts(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
 }
 
 fn crc32(d: &[u8]) -> [u8; 4] {
-    let mut c = flate2::Crc::new();
-    c.update(d);
-    c.sum().to_le_bytes()
+    super::crc32(d).to_le_bytes()
 }
 
 fn xor(d: &[u8]) -> Vec<u8> {

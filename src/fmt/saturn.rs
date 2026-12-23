@@ -16,6 +16,7 @@
 
 use base64::Engine;
 use super::bytes::{size16_be_at, size_be_at};
+use super::crc32;
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Kind {
@@ -66,17 +67,6 @@ pub struct Save {
 fn name(d: &[u8]) -> String {
     let end = d.iter().position(|&b| b == 0).unwrap_or(d.len());
     d[..end].iter().map(|&b| if (0x20..0x7f).contains(&b) { b as char } else { '_' }).collect::<String>().trim_end().to_string()
-}
-
-fn crc32(d: &[u8]) -> u32 {
-    let mut crc = !0u32;
-    for &b in d {
-        crc ^= b as u32;
-        for _ in 0..8 {
-            crc = (crc >> 1) ^ (0xEDB8_8320 & (crc & 1).wrapping_neg());
-        }
-    }
-    !crc
 }
 
 const XML_HEAD: &[u8] = b"<?xml";

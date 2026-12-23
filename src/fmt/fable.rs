@@ -67,19 +67,7 @@ enum Ty {
 }
 
 fn crc(d: &[u8]) -> u32 {
-    let mut c = 0u32;
-    for &b in d {
-        let mut x = (c ^ b as u32) & 0xFF;
-        for _ in 0..8 {
-            x = if x & 1 != 0 {
-                (x >> 1) ^ 0xEDB8_8320
-            } else {
-                x >> 1
-            };
-        }
-        c = (c >> 8) ^ x;
-    }
-    c
+    super::crc32_raw(0, d)
 }
 
 /// Unpacks zlib data that has to come out `size` bytes long.

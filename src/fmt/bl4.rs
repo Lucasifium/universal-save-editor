@@ -11,6 +11,7 @@ use serde_json::{Map, Value};
 use std::collections::HashMap;
 use serde_json::json;
 use std::io::{Read, Write};
+use super::adler32;
 
 const PUBLIC_KEY: [u8; 32] = [
     0x35, 0xEC, 0x33, 0x77, 0xF3, 0x5D, 0xB0, 0xEA, 0xBE, 0x6B, 0x83, 0x11, 0x54, 0x03, 0xEB, 0xFB, 0x27, 0x25, 0x64, 0x2E, 0xD5, 0x49, 0x06, 0x29,
@@ -33,15 +34,6 @@ fn key_for(id: &[u8]) -> [u8; 32] {
         *x ^= b;
     }
     k
-}
-
-fn adler32(d: &[u8]) -> u32 {
-    let (mut a, mut b) = (1u32, 0u32);
-    for &c in d {
-        a = (a + c as u32) % 65521;
-        b = (b + a) % 65521;
-    }
-    (b << 16) | a
 }
 
 fn ecb(data: &[u8], id: &[u8], enc: bool) -> Vec<u8> {

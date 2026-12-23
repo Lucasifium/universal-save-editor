@@ -332,7 +332,7 @@ fn big(d: &[u8], at: usize) -> u32 {
 fn muramasa_sum(d: &[u8]) -> [u8; 4] {
     let mut zeroed = d.to_vec();
     put(&mut zeroed, 8, &[0; 4]);
-    crate::fmt::borderlands::crc32(&zeroed).to_be_bytes()
+    crate::fmt::crc32(&zeroed).to_be_bytes()
 }
 
 /// The experience each level of Muramasa starts at.

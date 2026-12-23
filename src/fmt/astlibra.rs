@@ -14,6 +14,7 @@
 //! such a version: their `SAVE_<n>.DAT` files hold none of these values. Those files are read
 //! by `looks_older` / `parse_older` only when every record is either empty or plausible.
 
+use super::crc32;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -39,10 +40,6 @@ const OLDER_LEN: usize = 3 * TAIL;
 const RECORD_USED: usize = 0x100;
 
 const FORCE: [(&str, usize); 6] = [("Fire", 0), ("Earth", 1), ("Water", 2), ("Darkness", 3), ("Wind", 4), ("Holy", 5)];
-
-fn crc32(d: &[u8]) -> u32 {
-    !super::crc32_raw(!0, d)
-}
 
 fn sums(d: &[u8]) -> Option<(u32, u32)> {
     let body = d.len().checked_sub(8)?;

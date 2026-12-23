@@ -2,6 +2,7 @@
 //! follow the MIT-licensed save editor in RyudoSynbios/game-tools-collection (see
 //! THIRD_PARTY_NOTICES.md). The save keeps a CRC-16 of 0x1d0..0x1520 at 0x180 and 0x1520.
 
+use super::ffx2::crc16;
 use super::fields::{Builder, Checksum, Kind};
 use super::ps1::{is_save, opts, title};
 use crate::tree::TreeDoc;
@@ -78,31 +79,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. Levels follow experience (1000 per level for the party, 500 for guardian forces). The save's CRC-16 is written again; the story progression is left to you, since a wrong value can break the story.")))
 }
 
-/// CRC-16 (polynomial 0x1021, start 0xffff, complemented) with the game's own table, whose last
-/// entry is 0.
-fn crc(d: &[u8]) -> u16 {
-    let mut t = [0u16; 256];
-    for (i, e) in t.iter_mut().enumerate().take(255) {
-        let mut c = (i as u16) << 8;
-        for _ in 0..8 {
-            c = if c & 0x8000 != 0 { (c << 1) ^ 0x1021 } else { c << 1 };
-        }
-        *e = c;
-    }
-    let mut c = 0xffffu16;
-    for &x in d {
-        c = t[(x ^ (c >> 8) as u8) as usize] ^ (c << 8);
-    }
-    !c
-}
-
 /// Does the stored CRC-16 match the data (both copies)?
 pub fn crc_ok(d: &[u8]) -> bool {
-    d.len() == 0x2000 && d[0x180..0x182] == crc(&d[0x1d0..0x1520]).to_le_bytes() && d[0x1520..0x1522] == d[0x180..0x182]
+    d.len() == 0x2000 && d[0x180..0x182] == crc16(&d[0x1d0..0x1520]).to_le_bytes() && d[0x1520..0x1522] == d[0x180..0x182]
 }
 
 fn fix(d: &mut Vec<u8>) {
-    let c = crc(&d[0x1d0..0x1520]).to_le_bytes();
+    let c = crc16(&d[0x1d0..0x1520]).to_le_bytes();
     d[0x180..0x182].copy_from_slice(&c);
     d[0x1520..0x1522].copy_from_slice(&c);
 }

@@ -56,14 +56,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 /// CRC-16 as the 3DS saves of Generation 7 use it (reflected 0xA001, start 0xFFFF, inverted).
 fn crc16_usb(d: &[u8]) -> u16 {
-    let mut crc: u16 = 0xFFFF;
-    for &b in d {
-        crc ^= b as u16;
-        for _ in 0..8 {
-            crc = if crc & 1 != 0 { (crc >> 1) ^ 0xA001 } else { crc >> 1 };
-        }
-    }
-    !crc
+    !super::crc16_arc(0xFFFF, d)
 }
 
 fn finish(out: &mut Vec<u8>, p: &[usize]) -> Result<Vec<u8>, String> {

@@ -19,14 +19,7 @@ fn xor(d: &[u8]) -> Vec<u8> {
 }
 
 fn crc(d: &[u8]) -> u32 {
-    let mut r = 0xBCEA_C598u32;
-    for &b in d {
-        r ^= b as u32;
-        for _ in 0..8 {
-            r = if r & 1 != 0 { (r >> 1) ^ 0xEDB8_8320 } else { r >> 1 };
-        }
-    }
-    r ^ 0x7B7A_D18A
+    super::crc32_raw(0xBCEA_C598, d) ^ 0x7B7A_D18A
 }
 
 /// Offsets of the scrap value: the record that follows `k, 4, k+1` / `k+1, 4, m` / `k+2, 4, scrap` / `k+3, 1, 1`.

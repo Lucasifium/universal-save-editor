@@ -44,7 +44,7 @@ pub fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
                 return vec![];
             }
             // Ten copies, written in turn: the one with the highest count is the newest.
-            let good = |i: &usize| has(d, i * 0x320 + 0xC, &crate::fmt::borderlands::crc32(&d[i * 0x320 + 0x10..(i + 1) * 0x320]).to_le_bytes());
+            let good = |i: &usize| has(d, i * 0x320 + 0xC, &crate::fmt::crc32(&d[i * 0x320 + 0x10..(i + 1) * 0x320]).to_le_bytes());
             let copy = (0..10).filter(good).max_by_key(|i| (le32_or_0(d, i * 0x320 + 0x10), 10 - i));
             copy.map_or(vec![], |i| one(true, i * 0x320))
         }
@@ -341,7 +341,7 @@ pub fn seal_of(key: &str) -> Option<Checksum> {
                 let all = d[copy + 0x16] & 0x18 == 0x18 && d[copy + 0x1B] & 0x7F == 0x7F;
                 flag(d, copy + 0x16, 5, all);
             }
-            let sum = crate::fmt::borderlands::crc32(&d[copy + 0x10..copy + 0x320]);
+            let sum = crate::fmt::crc32(&d[copy + 0x10..copy + 0x320]);
             put(d, copy + 0xC, &sum.to_le_bytes());
             // Every save is written twice.
             if copy + 0x640 <= 0x1F40 && le32_or_0(d, copy + 0x330) == le32_or_0(d, copy + 0x10) {

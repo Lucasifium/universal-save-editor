@@ -19,6 +19,7 @@
 use std::io::{Read, Write};
 use std::path::PathBuf;
 use std::sync::Mutex;
+use super::adler32;
 use super::bytes::{le32, u32_at, u64_at};
 
 pub const CHUNK: [u8; 4] = *b"faTh";
@@ -128,19 +129,6 @@ pub fn build(entries: &[Entry]) -> Vec<u8> {
         body[p + 24..p + 32].copy_from_slice(&(datas[i] as u64).to_le_bytes());
     }
     body
-}
-
-fn adler32(d: &[u8]) -> u32 {
-    let (mut a, mut b) = (1u32, 0u32);
-    for chunk in d.chunks(5552) {
-        for &x in chunk {
-            a += x as u32;
-            b += a;
-        }
-        a %= 65521;
-        b %= 65521;
-    }
-    (b << 16) | a
 }
 
 /// Finds the 32 KiB window of `exe` whose Adler-32 is `id`.

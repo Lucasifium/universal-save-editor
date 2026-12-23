@@ -18,6 +18,7 @@ use crate::tree::{Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
 use std::sync::Arc;
+use super::crc32;
 
 // ------------------------------------------------------------------ protobuf wire format
 
@@ -231,12 +232,6 @@ pub fn pack(inner: &[u8]) -> Result<Vec<u8>, String> {
 
 pub fn looks(d: &[u8]) -> bool {
     d.len() > 19 && &d[4..7] == b"WSG" && u32::from_be_bytes(d[0..4].try_into().unwrap()) as usize + 4 == d.len()
-}
-
-pub fn crc32(d: &[u8]) -> u32 {
-    let mut h = flate2::Crc::new();
-    h.update(d);
-    h.sum()
 }
 
 /// Version, then CRC and size in the version's byte order (little-endian on PC).

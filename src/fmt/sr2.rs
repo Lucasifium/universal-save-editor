@@ -14,8 +14,7 @@ const BUFFER: usize = 0x3AC00;
 const VERSION: u32 = 0x6C;
 
 fn crc(d: &[u8]) -> u32 {
-    let zeros = std::iter::repeat(&0u8).take(BUFFER - SIZE);
-    d[4..SIZE].iter().chain(zeros).fold(0, |c, &b| (0..8).fold(c ^ u32::from(b), |c, _| (c >> 1) ^ (0xEDB8_8320 & (c & 1).wrapping_neg())))
+    super::crc32_raw(super::crc32_raw(0, &d[4..SIZE]), &[0; BUFFER - SIZE])
 }
 
 fn fix(d: &mut Vec<u8>) {

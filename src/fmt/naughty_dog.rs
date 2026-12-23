@@ -7,7 +7,7 @@
 use super::bytes::u64_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::spans::u32_at;
-use super::wreckfest::crc32c;
+use super::crc32c;
 use super::cyberpunk::fnv1a64 as hash;
 use crate::tree::TreeDoc;
 

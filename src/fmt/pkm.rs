@@ -5,6 +5,7 @@
 //! (kwsch) and contributors (GPL-3.0). The per-save wrappers (`pkm_nds`, `pkm_3ds`, `pkm_switch`)
 //! find where things sit in each kind of save file and hand the rest to this module.
 
+pub(super) use super::crc16_ccitt;
 use super::bytes::{le16, le32};
 use super::pkm_dex::{Dex, STATES};
 use super::pkm_lgpe as lgpe;
@@ -1922,17 +1923,6 @@ impl Builder {
         let backend = PkBackend { gen, raw, fields: self.fields, mons: self.mons, rules: self.rules, pockets: self.pockets, dex: self.dex, finish };
         TreeDoc::new(Value::Object(root), self.editable, kind, Box::new(backend)).with_note(note)
     }
-}
-
-pub fn crc16_ccitt(d: &[u8]) -> u16 {
-    let mut crc: u16 = 0xFFFF;
-    for &b in d {
-        crc ^= (b as u16) << 8;
-        for _ in 0..8 {
-            crc = if crc & 0x8000 != 0 { (crc << 1) ^ 0x1021 } else { crc << 1 };
-        }
-    }
-    crc
 }
 
 #[cfg(test)]

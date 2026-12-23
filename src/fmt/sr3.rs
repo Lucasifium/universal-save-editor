@@ -13,16 +13,7 @@ const SIZE: usize = 0x1A8E8;
 const BUFFER: usize = 0x1AA00;
 
 fn crc(d: &[u8]) -> u32 {
-    let mut c = 0u32;
-    let mut feed = |b: u8| {
-        c ^= u32::from(b);
-        for _ in 0..8 {
-            c = (c >> 1) ^ (0xEDB8_8320 & (c & 1).wrapping_neg());
-        }
-    };
-    d[4..SIZE].iter().for_each(|&b| feed(b));
-    (0..BUFFER - SIZE).for_each(|_| feed(0));
-    c
+    super::crc32_raw(super::crc32_raw(0, &d[4..SIZE]), &[0; BUFFER - SIZE])
 }
 
 pub fn looks(d: &[u8]) -> bool {

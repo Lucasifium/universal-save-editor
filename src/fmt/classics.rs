@@ -263,7 +263,7 @@ fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
         "wl4" if d.len() >= 0x8000 && d.len() <= 0x20000 && (has(d, 0xC, b"AGBWarioLand") || has(d, 0xC, b"WARIOLANDNIPPON")) => (0..2).filter(|s| d[s * 0x400 + 0x100] != 0).map(|s| (name(s), s * 0x400)).collect(),
         "soa" => one((has(d, 0, b"GEA") && has(d, 4, b"8P") && d.len() == 0x6040).then_some(0)),
         "re0" => one([(b"GBZP08", 0), (b"GBZE08", 4), (b"GBZJ08", 0x204)].into_iter().find(|r| has(d, 0, r.0) && d.len() == 0x12040).map(|r| 0usize.wrapping_sub(r.1))),
-        "ssbb" => one((d.len() == 0xC680 && has(d, 4, &[0, 0, 0xC6, 0x60]) && has(d, 0xC67C, &super::borderlands::crc32(&d[..0xC67C]).to_be_bytes())).then_some(0)),
+        "ssbb" => one((d.len() == 0xC680 && has(d, 4, &[0, 0, 0xC6, 0x60]) && has(d, 0xC67C, &super::crc32(&d[..0xC67C]).to_be_bytes())).then_some(0)),
         "dkr" if [0x200, 0x800, 0x48800].contains(&d.len()) => {
             // What was never written is all FF, and everything else has a sum.
             let state = |from: usize, to: usize| {
@@ -674,7 +674,7 @@ fn seal(d: &mut [u8], key: &str, bases: &[usize]) {
                 put(d, 0x1203C, &sum.to_be_bytes());
             }
             "ssbb" => {
-                let sum = super::borderlands::crc32(&d[..0xC67C]);
+                let sum = super::crc32(&d[..0xC67C]);
                 put(d, 0xC67C, &sum.to_be_bytes());
             }
             "dkr" => {
@@ -779,7 +779,7 @@ mod tests {
             "ssbb" => {
                 d.resize(0xC680, 0);
                 put(&mut d, 4, &[0, 0, 0xC6, 0x60]);
-                let sum = crate::fmt::borderlands::crc32(&d[..0xC67C]);
+                let sum = crate::fmt::crc32(&d[..0xC67C]);
                 put(&mut d, 0xC67C, &sum.to_be_bytes());
             }
             "dkr" => {

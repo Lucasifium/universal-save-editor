@@ -9,6 +9,7 @@
 //! the game's lifetime counters are stored as `04 <CRC-32 of the CamelCase name> 04 <value>`; the
 //! names listed here were checked against the Steam statistics of two public saves.
 
+use super::crc32;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use aes::cipher::block_padding::NoPadding;
@@ -46,12 +47,6 @@ const STATS: &[&str] = &[
 
 /// Where in the plain data the counters are looked for (they sit in the first few kilobytes).
 const WINDOW: usize = 0x10000;
-
-fn crc32(d: &[u8]) -> u32 {
-    let mut c = flate2::Crc::new();
-    c.update(d);
-    c.sum()
-}
 
 /// The AES key for a header's four key bytes and a user id.
 fn key(key_data: [u8; 4], user: u32) -> [u8; 32] {

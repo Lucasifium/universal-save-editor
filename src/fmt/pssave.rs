@@ -7,6 +7,7 @@
 //! (PMStanley).
 
 use super::bytes::{put32, u32_at};
+use super::crc32;
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Kind {
@@ -441,17 +442,6 @@ fn psv2_rebuild(original: &[u8], files: &[Entry]) -> Vec<u8> {
         head.extend(&f.data);
     }
     head
-}
-
-fn crc32(d: &[u8]) -> u32 {
-    let mut c = !0u32;
-    for &b in d {
-        c ^= b as u32;
-        for _ in 0..8 {
-            c = (c >> 1) ^ (0xEDB8_8320 & (c & 1).wrapping_neg());
-        }
-    }
-    !c
 }
 
 // --- The PS3 .psv signature ---

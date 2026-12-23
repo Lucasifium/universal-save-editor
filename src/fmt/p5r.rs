@@ -13,19 +13,7 @@ const KEY: [u8; 32] = [
 ];
 
 pub fn crc(d: &[u8]) -> u32 {
-    static TABLE: std::sync::OnceLock<[u32; 256]> = std::sync::OnceLock::new();
-    let t = TABLE.get_or_init(|| {
-        let mut t = [0u32; 256];
-        for (i, e) in t.iter_mut().enumerate() {
-            let mut c = (i as u32) << 24;
-            for _ in 0..8 {
-                c = if c & 0x8000_0000 != 0 { (c << 1) ^ 0x04C1_1DB7 } else { c << 1 };
-            }
-            *e = c;
-        }
-        t
-    });
-    d.iter().fold(0xFFFF_FFFF, |c, &b| (c << 8) ^ t[((c >> 24) as u8 ^ b) as usize])
+    super::crc32_msb(!0, d)
 }
 
 fn u32_at(d: &[u8], o: usize) -> usize {
