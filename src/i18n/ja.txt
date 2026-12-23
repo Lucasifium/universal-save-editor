@@ -55172,3 +55172,45 @@ FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade poin
 = %LOCALAPPDATA%\Fobia\Saved\SaveGames の FobiaSave<n>.sav。体力、強化ポイント、装填済みの弾、持ち物と収納箱のアイテムの数。先にゲームを終了してください。
 Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
 = ゲーム画面: 体力、強化ポイント、装填済みの弾、持ち物と収納箱のアイテムの数
+
+<name>.hws from the saves folder in the game's folder. Each player's class, money, lives, health, mana and potion, the difficulty and the modifiers. Close the game first.
+= ゲームフォルダーのsavesにある<名前>.hws。各プレイヤーのクラス、所持金、ライフ、体力、マナ、ポーション、難易度とモディファイア。先にゲームを終了してください。
+
+Game screen: each player's class, money, lives, health, mana and potion, the difficulty and the modifiers
+= ゲーム画面：各プレイヤーのクラス、所持金、ライフ、体力、マナ、ポーション、難易度とモディファイア
+
+Potion
+= ポーション
+
+Infinite lives
+= 無限ライフ
+
+Double damage
+= ダメージ2倍
+
+No extra lives
+= 追加ライフなし
+
+1 HP
+= HP 1
+
+Shared HP
+= HP共有
+
+No HP pickups
+= HP回復アイテムなし
+
+No mana regeneration
+= マナ自動回復なし
+
+Reverse HP regeneration
+= HP自動減少
+
+HP regeneration
+= HP自動回復
+
+Double lives
+= ライフ2倍
+
+5x mana regeneration
+= マナ自動回復5倍

@@ -55030,3 +55030,45 @@ FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade poin
 = FobiaSave<n>.sav de %LOCALAPPDATA%\Fobia\Saved\SaveGames. Vida, pontos de melhoria, balas carregadas e a quantidade de cada item que você carrega ou guarda no baú. Feche o jogo primeiro.
 Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
 = Tela do jogo: vida, pontos de melhoria, balas carregadas e a quantidade de cada item que você carrega ou guarda no baú
+
+<name>.hws from the saves folder in the game's folder. Each player's class, money, lives, health, mana and potion, the difficulty and the modifiers. Close the game first.
+= <nome>.hws da pasta saves, na pasta do jogo. A classe, o dinheiro, as vidas, a saúde, a mana e a poção de cada jogador, a dificuldade e os modificadores. Feche o jogo primeiro.
+
+Game screen: each player's class, money, lives, health, mana and potion, the difficulty and the modifiers
+= Tela do jogo: a classe, o dinheiro, as vidas, a saúde, a mana e a poção de cada jogador, a dificuldade e os modificadores
+
+Potion
+= Poção
+
+Infinite lives
+= Vidas infinitas
+
+Double damage
+= Dano em dobro
+
+No extra lives
+= Sem vidas extras
+
+1 HP
+= 1 PV
+
+Shared HP
+= PV compartilhados
+
+No HP pickups
+= Sem PV para coletar
+
+No mana regeneration
+= Sem regeneração de mana
+
+Reverse HP regeneration
+= Regeneração de PV invertida
+
+HP regeneration
+= Regeneração de PV
+
+Double lives
+= Vidas em dobro
+
+5x mana regeneration
+= Regeneração de mana x5

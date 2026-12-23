@@ -55028,3 +55028,45 @@ FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade poin
 = %LOCALAPPDATA%\Fobia\Saved\SaveGames içindeki FobiaSave<n>.sav. Can, geliştirme puanı, doldurulmuş mermi ve taşıdığın ya da sandıkta tuttuğun her eşyanın sayısı. Önce oyunu kapat.
 Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
 = Oyun ekranı: can, geliştirme puanı, doldurulmuş mermi ve taşıdığın ya da sandıkta tuttuğun her eşyanın sayısı
+
+<name>.hws from the saves folder in the game's folder. Each player's class, money, lives, health, mana and potion, the difficulty and the modifiers. Close the game first.
+= oyun klasöründeki saves içinden <ad>.hws. Her oyuncunun sınıfı, parası, canları, sağlığı, manası ve iksiri, zorluk ve değiştiriciler. Önce oyunu kapat.
+
+Game screen: each player's class, money, lives, health, mana and potion, the difficulty and the modifiers
+= Oyun ekranı: her oyuncunun sınıfı, parası, canları, sağlığı, manası ve iksiri, zorluk ve değiştiriciler
+
+Potion
+= İksir
+
+Infinite lives
+= Sınırsız can
+
+Double damage
+= Çift hasar
+
+No extra lives
+= Ek can yok
+
+1 HP
+= 1 HP
+
+Shared HP
+= Ortak HP
+
+No HP pickups
+= Toplanacak HP yok
+
+No mana regeneration
+= Mana yenilenmesi yok
+
+Reverse HP regeneration
+= Ters HP yenilenmesi
+
+HP regeneration
+= HP yenilenmesi
+
+Double lives
+= Çift can
+
+5x mana regeneration
+= 5x mana yenilenmesi

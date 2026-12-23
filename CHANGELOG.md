@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Hammerwatch: new screen for each player's class, money, lives, health, mana and potion, the difficulty and the modifiers.
 - Jagged Alliance: new screen for money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in.
 - The Elder Scrolls Adventures: Redguard: new screen for gold, potions and other supplies, and which items Cyrus carries.
 - Jagged Alliance: Back in Action: new screen for money, and the level, experience, attributes and skills of your team and of every other mercenary.

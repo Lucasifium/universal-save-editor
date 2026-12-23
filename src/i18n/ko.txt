@@ -55187,3 +55187,45 @@ FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade poin
 = %LOCALAPPDATA%\Fobia\Saved\SaveGames의 FobiaSave<n>.sav. 체력, 강화 포인트, 장전된 탄약, 소지하거나 보관함에 둔 아이템의 개수. 먼저 게임을 종료하세요.
 Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
 = 게임 화면: 체력, 강화 포인트, 장전된 탄약, 소지하거나 보관함에 둔 아이템의 개수
+
+<name>.hws from the saves folder in the game's folder. Each player's class, money, lives, health, mana and potion, the difficulty and the modifiers. Close the game first.
+= 게임 폴더의 saves에 있는 <이름>.hws. 각 플레이어의 직업, 돈, 목숨, 체력, 마나, 물약과 난이도, 변경 옵션. 먼저 게임을 종료하세요.
+
+Game screen: each player's class, money, lives, health, mana and potion, the difficulty and the modifiers
+= 게임 화면: 각 플레이어의 직업, 돈, 목숨, 체력, 마나, 물약과 난이도, 변경 옵션
+
+Potion
+= 물약
+
+Infinite lives
+= 무한 목숨
+
+Double damage
+= 피해 2배
+
+No extra lives
+= 추가 목숨 없음
+
+1 HP
+= HP 1
+
+Shared HP
+= HP 공유
+
+No HP pickups
+= HP 회복 아이템 없음
+
+No mana regeneration
+= 마나 재생 없음
+
+Reverse HP regeneration
+= HP 역재생
+
+HP regeneration
+= HP 재생
+
+Double lives
+= 목숨 2배
+
+5x mana regeneration
+= 마나 재생 5배

@@ -310,6 +310,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Grand Theft Auto III", "action"),
     ("Grand Theft Auto III - The Definitive Edition", "action"),
     ("Grand Theft Auto IV", "action"),
+    ("Hammerwatch", "rpg"),
     ("Hard Truck Apocalypse", "action"),
     ("Headlander", "action"),
     ("Hellpoint", "soulslike"),

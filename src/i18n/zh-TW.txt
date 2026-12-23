@@ -55023,3 +55023,45 @@ FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade poin
 = %LOCALAPPDATA%\Fobia\Saved\SaveGames 中的 FobiaSave<n>.sav。生命值、升級點數、已裝填彈藥，以及攜帶和儲物箱中每種物品的數量。請先關閉遊戲。
 Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
 = 遊戲畫面：生命值、升級點數、已裝填彈藥，以及攜帶和儲物箱中每種物品的數量
+
+<name>.hws from the saves folder in the game's folder. Each player's class, money, lives, health, mana and potion, the difficulty and the modifiers. Close the game first.
+= 遊戲資料夾 saves 中的 <名稱>.hws。每名玩家的職業、金錢、生命數、生命值、法力值和藥水，以及難度和修改項。請先關閉遊戲。
+
+Game screen: each player's class, money, lives, health, mana and potion, the difficulty and the modifiers
+= 遊戲畫面：每名玩家的職業、金錢、生命數、生命值、法力值和藥水，以及難度和修改項
+
+Potion
+= 藥水
+
+Infinite lives
+= 無限生命
+
+Double damage
+= 雙倍傷害
+
+No extra lives
+= 無額外生命
+
+1 HP
+= 1 點生命值
+
+Shared HP
+= 共享生命值
+
+No HP pickups
+= 無生命值拾取物
+
+No mana regeneration
+= 無法力恢復
+
+Reverse HP regeneration
+= 反向生命恢復
+
+HP regeneration
+= 生命恢復
+
+Double lives
+= 雙倍生命數
+
+5x mana regeneration
+= 5 倍法力恢復

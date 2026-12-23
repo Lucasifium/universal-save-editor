@@ -55028,3 +55028,45 @@ FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade poin
 = FobiaSave<n>.sav из %LOCALAPPDATA%\Fobia\Saved\SaveGames. Здоровье, очки улучшений, патроны в оружии и количество каждого предмета с собой и в сундуке. Сначала закройте игру.
 Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
 = Экран игры: здоровье, очки улучшений, патроны в оружии и количество каждого предмета с собой и в сундуке
+
+<name>.hws from the saves folder in the game's folder. Each player's class, money, lives, health, mana and potion, the difficulty and the modifiers. Close the game first.
+= <имя>.hws из папки saves в папке игры. Класс, деньги, жизни, здоровье, мана и зелье каждого игрока, сложность и модификаторы. Сначала закройте игру.
+
+Game screen: each player's class, money, lives, health, mana and potion, the difficulty and the modifiers
+= Экран игры: класс, деньги, жизни, здоровье, мана и зелье каждого игрока, сложность и модификаторы
+
+Potion
+= Зелье
+
+Infinite lives
+= Бесконечные жизни
+
+Double damage
+= Двойной урон
+
+No extra lives
+= Без дополнительных жизней
+
+1 HP
+= 1 ОЗ
+
+Shared HP
+= Общие ОЗ
+
+No HP pickups
+= Без подбора ОЗ
+
+No mana regeneration
+= Без восстановления маны
+
+Reverse HP regeneration
+= Обратное восстановление ОЗ
+
+HP regeneration
+= Восстановление ОЗ
+
+Double lives
+= Двойные жизни
+
+5x mana regeneration
+= Восстановление маны x5
