@@ -894,9 +894,15 @@ impl TableGrid<'_> {
         // The width of the table in one piece, known once it has been drawn that way twice (a grid
         // finds its column widths in its first frame).
         // Another save of the same game can have longer names or more columns, so they count too.
-        let widths: Vec<i32> = self.widths.iter().map(|w| w.round() as i32).collect();
-        let id = self.id.with((crate::i18n::current().code, avail.round() as i32, self.used, widths, self.longest));
-        let (w, frames) = ui.data(|d| d.get_temp::<(f32, u8)>(id)).unwrap_or((avail, 0));
+        let id = self.id.with((crate::i18n::current().code, avail.round() as i32, self.used, self.longest));
+        let widths: f32 = self.used.iter().map(|&ci| self.widths[ci]).sum();
+        let (w, frames) = match ui.data(|d| d.get_temp::<(f32, u8, f32)>(id)) {
+            Some((w, frames, at)) if (at - widths).abs() < 0.5 => (w, frames),
+            // A value typed in has made its column wider or narrower. Measuring again would draw the
+            // table in one piece and take the box away from under the cursor, so that waits.
+            Some((w, frames, at)) if !all || ui.memory(|m| m.focused().is_some()) => (w + widths - at, frames),
+            _ => (avail, 0),
+        };
         let desktop = ui.ctx().screen_rect().width() >= 640.0;
         let shape = if frames < 2 || !desktop { TableShape::Blocks(1) } else { table_shape(w, avail, rows.len(), self.used.len()) };
         // Blocks side by side need less height than the one piece first drawn.
@@ -912,7 +918,7 @@ impl TableGrid<'_> {
             TableShape::Blocks(1) => {
                 let w = self.block(ui, cx, rows, 0, tight, &mut heads);
                 if all && !tight {
-                    ui.data_mut(|d| d.insert_temp(id, (w, frames.saturating_add(1))));
+                    ui.data_mut(|d| d.insert_temp(id, (w, frames.saturating_add(1), widths)));
                     if frames < 2 {
                         ui.ctx().request_repaint();
                     }
