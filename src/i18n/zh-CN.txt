@@ -64159,3 +64159,80 @@ Z
 = Z
 Kiki
 = 琪琪
+*.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
+= Documents\My Games\Amnesia Rebirth\Main\<user> 中的 *.sav。塔西携带的所有物品的数量：火柴、灯油、鸦片酊等。请先关闭游戏。
+
+Game screen: the amount of everything Tasi carries: matchbooks, oil, laudanum and the rest
+= 游戏界面：塔西携带的所有物品的数量：火柴、灯油、鸦片酊等
+
+*.sav from Documents\My Games\Amnesia The Bunker\Main\<user>. Health, generator fuel, and the amount of everything in your bag, ammunition included. Close the game first.
+= Documents\My Games\Amnesia The Bunker\Main\<user> 中的 *.sav。生命值、发电机燃料，以及背包中所有物品的数量，包括弹药。请先关闭游戏。
+
+Game screen: health, generator fuel, and the amount of everything in your bag, ammunition included
+= 游戏界面：生命值、发电机燃料，以及背包中所有物品的数量，包括弹药
+
+SaveGameData_*.sav from %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Energy, crafting resources, loaded ammo, and every stack in your inventory and storage. Close the game first.
+= %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number> 中的 SaveGameData_*.sav。能量、制作资源、已装填的弹药，以及物品栏和仓库中的每一堆物品。请先关闭游戏。
+
+Game screen: energy, crafting resources, loaded ammo, and every stack in your inventory and storage
+= 游戏界面：能量、制作资源、已装填的弹药，以及物品栏和仓库中的每一堆物品
+
+AutoSave*.ism from %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Health, the pills taken, and ammo for every weapon. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind 中的 AutoSave*.ism。生命值、服用的药片，以及每种武器的弹药。请先关闭游戏。
+
+Game screen: health, the pills taken, and ammo for every weapon
+= 游戏界面：生命值、服用的药片，以及每种武器的弹药
+
+SaveSlot*.sav from %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>. Faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings. Close the game first.
+= %LOCALAPPDATA%\SHf\Saved\SaveGames\<number> 中的 SaveSlot*.sav。信仰、生命值、体力和理智的强化，武器耐久度，治疗物品和供品。请先关闭游戏。
+
+Game screen: faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings
+= 游戏界面：信仰、生命值、体力和理智的强化，武器耐久度，治疗物品和供品
+
+Henri
+= 亨利
+
+Hinako
+= 雏子
+
+Generator fuel
+= 发电机燃料
+
+Chemicals or metal scraps (1)
+= 化学品或金属废料 (1)
+
+Chemicals or metal scraps (2)
+= 化学品或金属废料 (2)
+
+Health pills
+= 生命药片
+
+Stamina pills
+= 体力药片
+
+Speed pills
+= 速度药片
+
+Stealth pills
+= 潜行药片
+
+Loaded pistol rounds
+= 手枪已装子弹
+
+Loaded shotgun shells
+= 霰弹枪已装子弹
+
+Loaded flares
+= 已装信号弹
+
+Flashlight charge
+= 手电筒电量
+
+Stamina upgrades
+= 体力强化
+
+Sanity upgrades
+= 理智强化
+
+Dark Shrine weapons
+= 暗之神社武器

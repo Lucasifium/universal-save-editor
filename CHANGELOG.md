@@ -6,6 +6,11 @@
 - Ben 10: Power Trip: new screen for alien points and the upgrade level of each alien.
 - Kaze and the Wild Masks: new screen for completed levels, bonus rooms and letters.
 - DuckTales: Remastered: new screen for the money you can spend.
+- Cronos: The New Dawn: new screen for Energy, crafting resources and every stack of ammo and healing items.
+- Amnesia: Rebirth: new screen for matchbooks, oil, laudanum and everything else you carry.
+- Amnesia: The Bunker: new screen for health, generator fuel and everything in the bag.
+- In Sound Mind: new screen for health, pills and ammo.
+- SILENT HILL f: new screen for Faith, upgrades, weapon durability and items.
 - Rayman Redemption: new screen for Tings, lives and health.
 - Worms Forts: Under Siege: new screen to unlock weapons, missions, maps, hats, flags, gravestones, voices and Fortapedia pages.
 - Worms 3D: new screen to unlock weapons, maps, challenges, game styles, voices and Wormapedia pages.

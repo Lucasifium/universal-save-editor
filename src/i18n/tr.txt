@@ -64083,3 +64083,80 @@ Z
 = Z
 Kiki
 = Kiki
+*.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
+= Documents\My Games\Amnesia Rebirth\Main\<user> içindeki *.sav. Tasi'nin taşıdığı her şeyin miktarı: kibritler, yağ, afyon ruhu ve diğerleri. Önce oyunu kapat.
+
+Game screen: the amount of everything Tasi carries: matchbooks, oil, laudanum and the rest
+= Oyun ekranı: Tasi'nin taşıdığı her şeyin miktarı: kibritler, yağ, afyon ruhu ve diğerleri
+
+*.sav from Documents\My Games\Amnesia The Bunker\Main\<user>. Health, generator fuel, and the amount of everything in your bag, ammunition included. Close the game first.
+= Documents\My Games\Amnesia The Bunker\Main\<user> içindeki *.sav. Sağlık, jeneratör yakıtı ve mermiler dahil çantandaki her şeyin miktarı. Önce oyunu kapat.
+
+Game screen: health, generator fuel, and the amount of everything in your bag, ammunition included
+= Oyun ekranı: sağlık, jeneratör yakıtı ve mermiler dahil çantandaki her şeyin miktarı
+
+SaveGameData_*.sav from %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Energy, crafting resources, loaded ammo, and every stack in your inventory and storage. Close the game first.
+= %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number> içindeki SaveGameData_*.sav. Enerji, üretim kaynakları, dolu mermiler ve envanterindeki ve depondaki her yığın. Önce oyunu kapat.
+
+Game screen: energy, crafting resources, loaded ammo, and every stack in your inventory and storage
+= Oyun ekranı: enerji, üretim kaynakları, dolu mermiler ve envanterindeki ve depondaki her yığın
+
+AutoSave*.ism from %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Health, the pills taken, and ammo for every weapon. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind içindeki AutoSave*.ism. Sağlık, alınan haplar ve her silah için mermi. Önce oyunu kapat.
+
+Game screen: health, the pills taken, and ammo for every weapon
+= Oyun ekranı: sağlık, alınan haplar ve her silah için mermi
+
+SaveSlot*.sav from %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>. Faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings. Close the game first.
+= %LOCALAPPDATA%\SHf\Saved\SaveGames\<number> içindeki SaveSlot*.sav. İnanç, sağlık, dayanıklılık ve akıl sağlığı geliştirmeleri, silah dayanıklılığı, iyileştirici eşyalar ve adaklar. Önce oyunu kapat.
+
+Game screen: faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings
+= Oyun ekranı: inanç, sağlık, dayanıklılık ve akıl sağlığı geliştirmeleri, silah dayanıklılığı, iyileştirici eşyalar ve adaklar
+
+Henri
+= Henri
+
+Hinako
+= Hinako
+
+Generator fuel
+= Jeneratör yakıtı
+
+Chemicals or metal scraps (1)
+= Kimyasal veya hurda (1)
+
+Chemicals or metal scraps (2)
+= Kimyasal veya hurda (2)
+
+Health pills
+= Sağlık hapları
+
+Stamina pills
+= Dayanıklılık hapları
+
+Speed pills
+= Hız hapları
+
+Stealth pills
+= Gizlilik hapları
+
+Loaded pistol rounds
+= Tabancadaki mermiler
+
+Loaded shotgun shells
+= Tüfekteki fişekler
+
+Loaded flares
+= Yüklü işaret fişekleri
+
+Flashlight charge
+= El feneri şarjı
+
+Stamina upgrades
+= Dayanıklılık geliştirmeleri
+
+Sanity upgrades
+= Akıl sağlığı geliştirmeleri
+
+Dark Shrine weapons
+= Karanlık Tapınak silahları

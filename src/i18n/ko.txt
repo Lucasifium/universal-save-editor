@@ -65237,3 +65237,80 @@ Z
 = Z
 Kiki
 = 키키
+*.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
+= Documents\My Games\Amnesia Rebirth\Main\<user>의 *.sav. 타시가 가진 모든 물건의 수량(성냥첩, 기름, 아편 팅크 등). 먼저 게임을 종료하세요.
+
+Game screen: the amount of everything Tasi carries: matchbooks, oil, laudanum and the rest
+= 게임 화면: 타시가 가진 모든 물건의 수량(성냥첩, 기름, 아편 팅크 등)
+
+*.sav from Documents\My Games\Amnesia The Bunker\Main\<user>. Health, generator fuel, and the amount of everything in your bag, ammunition included. Close the game first.
+= Documents\My Games\Amnesia The Bunker\Main\<user>의 *.sav. 체력, 발전기 연료, 탄약을 포함한 가방 속 모든 물건의 수량. 먼저 게임을 종료하세요.
+
+Game screen: health, generator fuel, and the amount of everything in your bag, ammunition included
+= 게임 화면: 체력, 발전기 연료, 탄약을 포함한 가방 속 모든 물건의 수량
+
+SaveGameData_*.sav from %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Energy, crafting resources, loaded ammo, and every stack in your inventory and storage. Close the game first.
+= %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>의 SaveGameData_*.sav. 에너지, 제작 자원, 장전된 탄약, 소지품과 보관함의 모든 묶음. 먼저 게임을 종료하세요.
+
+Game screen: energy, crafting resources, loaded ammo, and every stack in your inventory and storage
+= 게임 화면: 에너지, 제작 자원, 장전된 탄약, 소지품과 보관함의 모든 묶음
+
+AutoSave*.ism from %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Health, the pills taken, and ammo for every weapon. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind의 AutoSave*.ism. 체력, 먹은 알약, 모든 무기의 탄약. 먼저 게임을 종료하세요.
+
+Game screen: health, the pills taken, and ammo for every weapon
+= 게임 화면: 체력, 먹은 알약, 모든 무기의 탄약
+
+SaveSlot*.sav from %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>. Faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings. Close the game first.
+= %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>의 SaveSlot*.sav. 신앙, 체력·스태미나·정신력 강화, 무기 내구도, 회복 아이템, 공물. 먼저 게임을 종료하세요.
+
+Game screen: faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings
+= 게임 화면: 신앙, 체력·스태미나·정신력 강화, 무기 내구도, 회복 아이템, 공물
+
+Henri
+= 앙리
+
+Hinako
+= 히나코
+
+Generator fuel
+= 발전기 연료
+
+Chemicals or metal scraps (1)
+= 화학 물질 또는 고철 (1)
+
+Chemicals or metal scraps (2)
+= 화학 물질 또는 고철 (2)
+
+Health pills
+= 체력 알약
+
+Stamina pills
+= 스태미나 알약
+
+Speed pills
+= 속도 알약
+
+Stealth pills
+= 은신 알약
+
+Loaded pistol rounds
+= 권총에 장전된 탄환
+
+Loaded shotgun shells
+= 산탄총에 장전된 탄환
+
+Loaded flares
+= 장전된 조명탄
+
+Flashlight charge
+= 손전등 충전량
+
+Stamina upgrades
+= 스태미나 강화
+
+Sanity upgrades
+= 정신력 강화
+
+Dark Shrine weapons
+= 어둠의 신사 무기
