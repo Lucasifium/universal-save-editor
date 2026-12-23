@@ -29,7 +29,8 @@ pub(super) struct Prepared {
     pub(super) baseline: Content,
     pub(super) names: Names,
     pub(super) note: String,
-    pub(super) game: Option<crate::game_ui::Game>,
+    /// The game screens the save fits, the likeliest first.
+    pub(super) screens: Vec<crate::game_ui::Game>,
     pub(super) model: Model,
     pub(super) running: Option<String>,
     /// Taken just before the file was read.
@@ -70,10 +71,10 @@ pub(super) fn prepare(path: &Path, decoded: formats::Decoded) -> Prepared {
     if let Some(h) = &decoded.hint {
         note = format!(" {h}");
     }
-    let game = match &decoded.content {
-        Content::Tree(t) => crate::game_ui::detect(&t.kind_name, &t.view),
-        Content::Json { value, .. } => crate::game_ui::detect("JSON", value),
-        _ => None,
+    let screens = match &decoded.content {
+        Content::Tree(t) => crate::game_ui::fitting(&t.kind_name, &t.view, path),
+        Content::Json { value, .. } => crate::game_ui::fitting("JSON", value, path),
+        _ => vec![],
     };
     let model = match &decoded.content {
         Content::Json { value, .. } => values_view::build(value, &names, None),
@@ -81,7 +82,7 @@ pub(super) fn prepare(path: &Path, decoded: formats::Decoded) -> Prepared {
         _ => Model::default(),
     };
     let cjk = safety::content_has_cjk(&decoded.content);
-    Prepared { baseline: decoded.content.clone(), decoded, names, note, game, model, running: crate::running::game_for(path), stamp: None, cjk }
+    Prepared { baseline: decoded.content.clone(), decoded, names, note, screens, model, running: crate::running::game_for(path), stamp: None, cjk }
 }
 
 impl App {
@@ -234,14 +235,20 @@ impl App {
 
     /// Shows a decoded file (from `load_with` or the worker thread).
     pub(super) fn finish_load(&mut self, path: &Path, opts: formats::Options, raw_len: usize, p: Prepared) {
-        let Prepared { decoded, baseline, names, note, game, model, running, stamp, cjk } = p;
+        let Prepared { decoded, baseline, names, note, mut screens, model, running, stamp, cjk } = p;
         if self.compare.as_ref().is_some_and(|c| c.by_place()) {
             self.compare = None;
         }
         // Saving, reloading and reverting read the file back from the entry shown now.
         let opts = opts.pinned(&decoded.layers);
         // Opened without the game screen (File \u{203A} Open as).
-        let game = game.filter(|_| opts.read_as != formats::ReadAs::NoScreen);
+        if opts.read_as == formats::ReadAs::NoScreen {
+            screens.clear();
+        }
+        let game = opts.screen.filter(|g| screens.contains(g)).or(screens.first().copied());
+        if screens.len() < 2 {
+            screens.clear();
+        }
         self.need_cjk |= cjk || theme::has_cjk(&path.to_string_lossy());
         let desc = friendly_kind(&decoded.layers, &decoded.content);
         if let Some(n) = game.and_then(|g| g.name()).filter(|n| crate::games::GAMES.iter().any(|g| g.name == *n)) {
@@ -256,6 +263,7 @@ impl App {
             opts,
             zip_entries: decoded.zip_entries,
             game,
+            screens,
             stamp,
             handle: None,
         });

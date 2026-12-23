@@ -176,6 +176,22 @@ pub fn detect(kind: &str, root: &Value) -> Option<u16> {
     find(false).or_else(|| find(true)).map(|i| i as u16)
 }
 
+/// The other games whose screen fits this save as well as `picked` does (one entry a game: some
+/// have a screen for each of their files).
+pub fn others(kind: &str, root: &Value, picked: u16) -> Vec<u16> {
+    let numbered = |s: &Spec| s.markers.iter().all(|m| m.bytes().all(|b| b == b'/' || b.is_ascii_digit()));
+    let specs = all();
+    let mut names = vec![specs[picked as usize].name];
+    let mut out = vec![];
+    for (i, s) in specs.iter().enumerate() {
+        if !names.contains(&s.name) && !numbered(s) && s.matches(kind, root) {
+            names.push(s.name);
+            out.push(i as u16);
+        }
+    }
+    out
+}
+
 pub fn game_name(i: u16) -> &'static str {
     all()[i as usize].name
 }

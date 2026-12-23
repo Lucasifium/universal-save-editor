@@ -394,6 +394,14 @@ pub fn fit_window_margin(ctx: &egui::Context) {
     }
 }
 
+/// Faint text for places where the plain faint colour drops under 4.5:1: a tile's tinted fill,
+/// a button's fill. A third of the way from faint towards the normal text colour.
+pub fn dim(ui: &egui::Ui) -> Color32 {
+    let (a, b) = (ui.visuals().weak_text_color(), ui.visuals().text_color());
+    let m = |a: u8, b: u8| (a as f32 + (b as f32 - a as f32) * 0.35).round() as u8;
+    Color32::from_rgb(m(a.r(), b.r()), m(a.g(), b.g()), m(a.b(), b.b()))
+}
+
 /// Links and the keyboard focus ring.
 pub fn focus_color(dark: bool) -> Color32 {
     if dark {
@@ -412,12 +420,14 @@ pub fn edge_color(dark: bool) -> Color32 {
     }
 }
 
-/// The text colour for a control filled with `fill`: white or `ON_ACCENT`, whichever reads better.
+/// The text colour for a control filled with `fill`: white or `ON_ACCENT`, whichever reads
+/// better, and black on the few mid-tones where neither reaches 4.5:1.
 pub fn text_on(fill: Color32) -> Color32 {
-    if contrast(Color32::WHITE, fill) >= contrast(ON_ACCENT, fill) {
-        Color32::WHITE
+    let best = if contrast(Color32::WHITE, fill) >= contrast(ON_ACCENT, fill) { Color32::WHITE } else { ON_ACCENT };
+    if contrast(best, fill) >= 4.5 {
+        best
     } else {
-        ON_ACCENT
+        Color32::BLACK
     }
 }
 
@@ -527,7 +537,7 @@ pub fn focus_ring(ctx: &egui::Context) {
 pub fn card<R>(ui: &mut egui::Ui, add: impl FnOnce(&mut egui::Ui) -> R) -> R {
     // The window colour, so striped rows (drawn in the faint colour) show inside a card.
     let fill = ui.visuals().window_fill;
-    let out = egui::Frame::none().fill(fill).inner_margin(egui::Margin::same(14.0)).show(ui, |ui| {
+    let out = egui::Frame::none().fill(fill).inner_margin(egui::Margin::same(16.0)).show(ui, |ui| {
         ui.set_width(ui.available_width());
         // Not justified, even inside `ui.columns` (whose columns are): a justified label
         // spreads its wrapped lines across the width.

@@ -36769,9 +36769,6 @@ none found
 {0} {1} not changed, the save can't hold that: {2}
 = {0} {1} değiştirilmedi, kayıt bunu tutamaz: {2}
 
-Words in any order work ("witcher 3" or "3 witcher"), and so do short names made from the initials of the name with its numbers, such as bg3, gta5 or ff7.
-= Sözcükler herhangi bir sırada çalışır ("witcher 3" veya "3 witcher"); adın baş harfleri ve numaralarından oluşan kısa adlar da çalışır, örneğin bg3, gta5 veya ff7.
-
 Show all {0}
 = Tüm {0} öğelerini göster
 
@@ -41627,9 +41624,6 @@ The badge beside each game says how far editing goes: Screen (a screen of its ow
 
 The most this field takes. Click to set it to {0}.
 = Bu alanın kabul ettiği en yüksek değer. {0} yapmak için tıklayın.
-
-Type part of a name, or short names such as bg3 or ff7; the letters holding a match open by themselves.
-= Adın bir kısmını veya bg3 ya da ff7 gibi kısa adları yazın; eşleşme içeren harfler kendiliğinden açılır.
 
 What can it open?
 = Neleri açabilir?
@@ -63316,3 +63310,36 @@ Abilities (slot 3)
 
 Keys (slot 3)
 = Anahtarlar (yuva 3)
+
+A to Z
+= A'dan Z'ye
+
+By series
+= Seriye göre
+
+By genre
+= Türe göre
+
+Other games
+= Diğer oyunlar
+
+How the list is grouped while no name is typed
+= Ad yazılmadığında listenin nasıl gruplandığı
+
+Part of a name is enough, in any order and with small typos. Short names work too, such as bg3, gta 5 or re4 remake. Enter picks the first game.
+= Adın bir kısmı yeterli; sırası önemli değil, küçük yazım hataları da olabilir. bg3, gta 5 veya re4 remake gibi kısa adlar da olur. Enter ilk oyunu seçer.
+
+No name matches exactly. Did you mean:
+= Tam eşleşen ad yok. Bunu mu demek istediniz:
+
+Games found: {0}
+= Bulunan oyunlar: {0}
+
+Type part of a name, or a short name such as bg3 or ff7. The closest match comes first.
+= Adın bir kısmını veya bg3, ff7 gibi kısa bir ad yazın. En yakın eşleşme başta yer alır.
+
+This save fits more than one game:
+= Bu kayıt birden fazla oyuna uyuyor:
+
+These games keep their saves the same way. Pick the one you play.
+= Bu oyunlar kayıtlarını aynı şekilde tutuyor. Oynadığınızı seçin.
