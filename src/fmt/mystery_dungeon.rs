@@ -568,6 +568,10 @@ mod tests {
 
     fn other(doc: &TreeDoc, p: &str, v: &Value) -> Option<Value> {
         if let Some((lo, hi)) = doc.range(p) {
+            // The most of an item is all the storage has room for, so one more has to do.
+            if hi == ROOM as i64 {
+                return Some((v.as_i64()? + 1).min(ROOM as i64).into());
+            }
             return Some(if v == &hi { lo } else { hi });
         }
         Some(doc.choices(p)?.iter().find(|o| Some(o.as_str()) != v.as_str())?.clone().into())

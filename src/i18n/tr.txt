@@ -31841,9 +31841,6 @@ Swim
 Stat levels
 = İstatistik seviyeleri
 
-The Chao garden file SONIC2B__ALF (the PC release). The level and the points of every stat for each Chao in the garden; the garden's checksum is rewritten.
-= Chao bahçesi dosyası SONIC2B__ALF (PC sürümü). Bahçedeki her Chao için her istatistiğin seviyesi ve puanları; bahçenin sağlama toplamı yeniden yazılır.
-
 Add to
 = Şuraya ekle
 
@@ -56951,9 +56948,6 @@ Water Orb lit
 White Yoshi
 = Beyaz Yoshi
 
-Solatorobo: Red the Hunter
-= Solatorobo: Red the Hunter
-
 Library
 = Kütüphane
 
@@ -56990,9 +56984,6 @@ Ships harpooned
 Talks with people
 = İnsanlarla konuşmalar
 
-Muramasa: The Demon Blade
-= Muramasa: The Demon Blade
-
 A decrypted save.dat. Kisuke and Momohime each have a column for every slot in use. Experience follows the level.
 = Şifresi çözülmüş bir save.dat. Kisuke ve Momohime’nin kullanılan her yuva için birer sütunu var. Deneyim, seviyeyi izler.
 
@@ -57025,9 +57016,6 @@ Slot 5: Kisuke
 
 Slot 5: Momohime
 = Yuva 5: Momohime
-
-Sonic Adventure 2
-= Sonic Adventure 2
 
 Progress and the Chao garden are two files, and both open here. Times are in hundredths of a second: 6000 is one minute.
 = İlerleme ve Chao bahçesi iki ayrı dosyadır ve ikisi de burada açılır. Süreler saniyenin yüzde biri cinsindendir: 6000 bir dakikadır.
@@ -57347,9 +57335,6 @@ Step dance
 Go go dance
 = Go go dansı
 
-Shining Force III
-= Shining Force III
-
 All three scenarios. New equipment goes in an empty place or in the headquarters, and is put on in the game.
 = Üç senaryonun tümü. Yeni ekipman boş bir yere ya da karargâha gider ve oyunda kuşanılır.
 
@@ -57383,9 +57368,6 @@ Level 3
 Level 4
 = Seviye 4
 
-Shining the Holy Ark
-= Shining the Holy Ark
-
 Items someone wears can be changed once they are taken off in the game.
 = Kuşanılan eşyalar oyunda çıkarıldıktan sonra değiştirilebilir.
 
@@ -57410,9 +57392,6 @@ Doyle
 Lisa
 = Lisa
 
-ActRaiser
-= ActRaiser
-
 An emulator's save file. Experience follows the level.
 = Bir emülatörün kayıt dosyası. Deneyim, seviyeyi izler.
 
@@ -57421,9 +57400,6 @@ Magic and items
 
 Areas
 = Bölgeler
-
-Golden Axe Warrior
-= Golden Axe Warrior
 
 An emulator's save file. A full heart or magic pot is eight eighths.
 = Bir emülatörün kayıt dosyası. Dolu bir kalp ya da büyü kabı sekiz sekizdir.

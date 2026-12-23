@@ -31841,9 +31841,6 @@ Swim
 Stat levels
 = Livelli delle statistiche
 
-The Chao garden file SONIC2B__ALF (the PC release). The level and the points of every stat for each Chao in the garden; the garden's checksum is rewritten.
-= Il file del giardino dei Chao SONIC2B__ALF (versione PC). Il livello e i punti di ogni statistica per ogni Chao nel giardino; il checksum del giardino viene riscritto.
-
 Add to
 = Aggiungi a
 
@@ -56956,9 +56953,6 @@ Water Orb lit
 White Yoshi
 = Yoshi bianco
 
-Solatorobo: Red the Hunter
-= Solatorobo: Red the Hunter
-
 Library
 = Biblioteca
 
@@ -56995,9 +56989,6 @@ Ships harpooned
 Talks with people
 = Conversazioni con la gente
 
-Muramasa: The Demon Blade
-= Muramasa: The Demon Blade
-
 A decrypted save.dat. Kisuke and Momohime each have a column for every slot in use. Experience follows the level.
 = Un save.dat decifrato. Kisuke e Momohime hanno una colonna per ogni slot in uso. L’esperienza segue il livello.
 
@@ -57030,9 +57021,6 @@ Slot 5: Kisuke
 
 Slot 5: Momohime
 = Slot 5: Momohime
-
-Sonic Adventure 2
-= Sonic Adventure 2
 
 Progress and the Chao garden are two files, and both open here. Times are in hundredths of a second: 6000 is one minute.
 = I progressi e il giardino Chao sono due file, ed entrambi si aprono qui. I tempi sono in centesimi di secondo: 6000 è un minuto.
@@ -57352,9 +57340,6 @@ Step dance
 Go go dance
 = Ballo go-go
 
-Shining Force III
-= Shining Force III
-
 All three scenarios. New equipment goes in an empty place or in the headquarters, and is put on in the game.
 = Tutti e tre gli scenari. Il nuovo equipaggiamento va in un posto libero o al quartier generale, e si indossa nel gioco.
 
@@ -57388,9 +57373,6 @@ Level 3
 Level 4
 = Livello 4
 
-Shining the Holy Ark
-= Shining the Holy Ark
-
 Items someone wears can be changed once they are taken off in the game.
 = Gli oggetti indossati si possono cambiare dopo averli tolti nel gioco.
 
@@ -57415,9 +57397,6 @@ Doyle
 Lisa
 = Lisa
 
-ActRaiser
-= ActRaiser
-
 An emulator's save file. Experience follows the level.
 = Il file di salvataggio di un emulatore. L’esperienza segue il livello.
 
@@ -57426,9 +57405,6 @@ Magic and items
 
 Areas
 = Aree
-
-Golden Axe Warrior
-= Golden Axe Warrior
 
 An emulator's save file. A full heart or magic pot is eight eighths.
 = Il file di salvataggio di un emulatore. Un cuore o un vaso di magia pieno vale otto ottavi.

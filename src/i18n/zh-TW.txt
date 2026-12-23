@@ -31838,9 +31838,6 @@ Swim
 Stat levels
 = 屬性等級
 
-The Chao garden file SONIC2B__ALF (the PC release). The level and the points of every stat for each Chao in the garden; the garden's checksum is rewritten.
-= 小黃(Chao)花園檔案 SONIC2B__ALF(PC 版)。花園中每隻小黃的各項屬性等級和點數；花園的總和檢查碼會被重寫。
-
 Add to
 = 新增給
 
@@ -56936,9 +56933,6 @@ Water Orb lit
 White Yoshi
 = 白色耀西
 
-Solatorobo: Red the Hunter
-= Solatorobo: Red the Hunter
-
 Library
 = 資料庫
 
@@ -56975,9 +56969,6 @@ Ships harpooned
 Talks with people
 = 與人交談次數
 
-Muramasa: The Demon Blade
-= Muramasa: The Demon Blade
-
 A decrypted save.dat. Kisuke and Momohime each have a column for every slot in use. Experience follows the level.
 = 已解密的 save.dat。每個使用中的存檔，鬼助和百姬各占一欄。經驗值隨等級變化。
 
@@ -57010,9 +57001,6 @@ Slot 5: Kisuke
 
 Slot 5: Momohime
 = 存檔 5: 百姬
-
-Sonic Adventure 2
-= Sonic Adventure 2
 
 Progress and the Chao garden are two files, and both open here. Times are in hundredths of a second: 6000 is one minute.
 = 進度和 Chao 花園是兩個檔案，都可以在這裡開啟。時間以百分之一秒為單位：6000 是一分鐘。
@@ -57332,9 +57320,6 @@ Step dance
 Go go dance
 = 阿哥哥舞
 
-Shining Force III
-= Shining Force III
-
 All three scenarios. New equipment goes in an empty place or in the headquarters, and is put on in the game.
 = 支援全部三個劇本。新裝備放入空位或本部，在遊戲中穿戴。
 
@@ -57368,9 +57353,6 @@ Level 3
 Level 4
 = 等級 4
 
-Shining the Holy Ark
-= Shining the Holy Ark
-
 Items someone wears can be changed once they are taken off in the game.
 = 穿戴中的物品在遊戲中卸下後才能更改。
 
@@ -57395,9 +57377,6 @@ Doyle
 Lisa
 = 莉薩
 
-ActRaiser
-= ActRaiser
-
 An emulator's save file. Experience follows the level.
 = 模擬器的存檔檔案。經驗值隨等級變化。
 
@@ -57406,9 +57385,6 @@ Magic and items
 
 Areas
 = 區域
-
-Golden Axe Warrior
-= Golden Axe Warrior
 
 An emulator's save file. A full heart or magic pot is eight eighths.
 = 模擬器的存檔檔案。一顆滿的心或一個滿的魔法壺為八個八分之一。

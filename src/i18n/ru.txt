@@ -31841,9 +31841,6 @@ Swim
 Stat levels
 = Уровни характеристик
 
-The Chao garden file SONIC2B__ALF (the PC release). The level and the points of every stat for each Chao in the garden; the garden's checksum is rewritten.
-= Файл сада Chao SONIC2B__ALF (релиз для ПК). Уровень и очки каждой характеристики для каждого Chao в саду; контрольная сумма сада перезаписывается.
-
 Add to
 = Добавить в
 
@@ -56939,9 +56936,6 @@ Water Orb lit
 White Yoshi
 = Белый Йоши
 
-Solatorobo: Red the Hunter
-= Solatorobo: Red the Hunter
-
 Library
 = Библиотека
 
@@ -56978,9 +56972,6 @@ Ships harpooned
 Talks with people
 = Разговоры с жителями
 
-Muramasa: The Demon Blade
-= Muramasa: The Demon Blade
-
 A decrypted save.dat. Kisuke and Momohime each have a column for every slot in use. Experience follows the level.
 = Расшифрованный save.dat. У Кисукэ и Момохимэ есть по столбцу на каждый занятый слот. Опыт следует за уровнем.
 
@@ -57013,9 +57004,6 @@ Slot 5: Kisuke
 
 Slot 5: Momohime
 = Слот 5: Момохимэ
-
-Sonic Adventure 2
-= Sonic Adventure 2
 
 Progress and the Chao garden are two files, and both open here. Times are in hundredths of a second: 6000 is one minute.
 = Прогресс и сад чао — это два файла, и оба открываются здесь. Время указано в сотых долях секунды: 6000 — это одна минута.
@@ -57335,9 +57323,6 @@ Step dance
 Go go dance
 = Гоу-гоу
 
-Shining Force III
-= Shining Force III
-
 All three scenarios. New equipment goes in an empty place or in the headquarters, and is put on in the game.
 = Все три сценария. Новое снаряжение попадает на свободное место или в штаб, а надевается уже в игре.
 
@@ -57371,9 +57356,6 @@ Level 3
 Level 4
 = Уровень 4
 
-Shining the Holy Ark
-= Shining the Holy Ark
-
 Items someone wears can be changed once they are taken off in the game.
 = Надетые предметы можно изменить, когда они сняты в игре.
 
@@ -57398,9 +57380,6 @@ Doyle
 Lisa
 = Лиза
 
-ActRaiser
-= ActRaiser
-
 An emulator's save file. Experience follows the level.
 = Файл сохранения эмулятора. Опыт следует за уровнем.
 
@@ -57409,9 +57388,6 @@ Magic and items
 
 Areas
 = Области
-
-Golden Axe Warrior
-= Golden Axe Warrior
 
 An emulator's save file. A full heart or magic pot is eight eighths.
 = Файл сохранения эмулятора. Полное сердце или сосуд магии — это восемь восьмых.

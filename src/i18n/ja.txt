@@ -31844,9 +31844,6 @@ Swim
 Stat levels
 = ステータスレベル
 
-The Chao garden file SONIC2B__ALF (the PC release). The level and the points of every stat for each Chao in the garden; the garden's checksum is rewritten.
-= チャオガーデンのファイル SONIC2B__ALF(PC版)。庭にいる各チャオの全ステータスのレベルとポイント。庭のチェックサムは書き直されます。
-
 Add to
 = 追加先
 
@@ -56949,9 +56946,6 @@ Water Orb lit
 White Yoshi
 = しろヨッシー
 
-Solatorobo: Red the Hunter
-= Solatorobo: Red the Hunter
-
 Library
 = ライブラリ
 
@@ -56988,9 +56982,6 @@ Ships harpooned
 Talks with people
 = 人と話した回数
 
-Muramasa: The Demon Blade
-= Muramasa: The Demon Blade
-
 A decrypted save.dat. Kisuke and Momohime each have a column for every slot in use. Experience follows the level.
 = 復号済みの save.dat です。使用中のスロットごとに鬼助と百姫の列があります。経験値はレベルに合わせて変わります。
 
@@ -57023,9 +57014,6 @@ Slot 5: Kisuke
 
 Slot 5: Momohime
 = スロット5: 百姫
-
-Sonic Adventure 2
-= Sonic Adventure 2
 
 Progress and the Chao garden are two files, and both open here. Times are in hundredths of a second: 6000 is one minute.
 = 進行状況とチャオガーデンは別々のファイルで、どちらもここで開けます。タイムは1/100秒単位で、6000が1分です。
@@ -57345,9 +57333,6 @@ Step dance
 Go go dance
 = ゴーゴーダンス
 
-Shining Force III
-= Shining Force III
-
 All three scenarios. New equipment goes in an empty place or in the headquarters, and is put on in the game.
 = 3つのシナリオすべてに対応しています。新しい装備は空いている場所か本陣に入り、ゲーム内で装備します。
 
@@ -57381,9 +57366,6 @@ Level 3
 Level 4
 = レベル 4
 
-Shining the Holy Ark
-= Shining the Holy Ark
-
 Items someone wears can be changed once they are taken off in the game.
 = 装備中のアイテムは、ゲーム内で外すと変更できます。
 
@@ -57408,9 +57390,6 @@ Doyle
 Lisa
 = リサ
 
-ActRaiser
-= ActRaiser
-
 An emulator's save file. Experience follows the level.
 = エミュレーターのセーブファイルです。経験値はレベルに合わせて変わります。
 
@@ -57419,9 +57398,6 @@ Magic and items
 
 Areas
 = エリア
-
-Golden Axe Warrior
-= Golden Axe Warrior
 
 An emulator's save file. A full heart or magic pot is eight eighths.
 = エミュレーターのセーブファイルです。ハートや魔法のつぼは、満タンで8/8です。
