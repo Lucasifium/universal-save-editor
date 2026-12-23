@@ -1,0 +1,18 @@
+name = "Max Payne 2: The Fall of Max Payne"
+tab = "Weapons"
+accent = [110, 60, 60]
+kind = "Max Payne 2 save"
+markers = ["/Weapons", "/Max/Painkillers"]
+subtitle = '''A .mp2s file from Documents\Max Payne 2 Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.'''
+tiles = [
+    ["Level", "/Save/Level"],
+    ["Painkillers", "/Max/Painkillers"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [
+    ["Carried", "/Carried"],
+    ["Ammo", "/Ammo"],
+]
