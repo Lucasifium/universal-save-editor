@@ -120,11 +120,13 @@ fn bag(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Nothing here."));
             return;
         }
+        // A weapon levels up with use; its experience is kept where other items have their count.
+        let counted = if at == 0 { tr("Experience") } else { tr("Count") };
         egui::ScrollArea::both().show_list(ui, ("hellpoint_list", at), 480.0, |ui| {
             row_columns(ui, 330.0, rows.len(), |ui, range, col| {
                 egui::Grid::new(("hellpoint_items", at, col)).num_columns(2).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
                     ui.strong(tr("Item"));
-                    ui.strong(tr("Count"));
+                    ui.strong(counted); // i18n-ok: translated above
                     ui.end_row();
                     for &(place, k) in &rows[range] {
                         let size = [70.0, ui.spacing().interact_size.y];
@@ -134,7 +136,7 @@ fn bag(ui: &mut Ui, cx: &mut GameCtx) {
                             let was = cx.int(&p).unwrap_or(0);
                             let mut now = was;
                             let r = ui.push_id(n, |ui| crate::widgets::drag_sized(ui, size, egui::DragValue::new(&mut now).range(1..=MOST).clamp_existing_to_range(false).speed(0.2))).inner;
-                            r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, format!("{}, {}", k.2, tr("Count"))));
+                            r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, format!("{}, {counted}", k.2)));
                             if now != was && !super::only_left(&r, was as f64, now as f64, MOST as f64, 0) {
                                 cx.set(&p, json!(now));
                             }

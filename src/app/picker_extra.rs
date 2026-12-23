@@ -45,14 +45,6 @@ pub fn genre_label(key: &str) -> &'static str {
     }
 }
 
-/// The genre key of a game (catalog name), when it has one.
-/// The table is built once, the first time it is asked: the list asks for every game on
-/// every frame while a genre is picked.
-pub fn genre_of(name: &str) -> Option<&'static str> {
-    static BY_NAME: std::sync::OnceLock<std::collections::HashMap<&'static str, &'static str>> = std::sync::OnceLock::new();
-    BY_NAME.get_or_init(|| crate::genres::GAME_GENRES.iter().copied().collect()).get(name).copied()
-}
-
 /// The catalog index of each popular game.
 pub fn popular_indices() -> Vec<usize> {
     POPULAR.iter().filter_map(|n| crate::games::GAMES.iter().position(|g| g.name == *n)).collect()
@@ -87,8 +79,9 @@ mod tests {
         let mut seen = std::collections::HashSet::new();
         for (n, k) in crate::genres::GAME_GENRES {
             assert!(seen.insert(*n), "{n} is listed twice");
-            assert_eq!(genre_of(n), Some(*k));
+            if let Some(i) = crate::games::GAMES.iter().position(|g| g.name == *n) {
+                assert_eq!(crate::game_search::facts(i).genre, Some(*k));
+            }
         }
-        assert_eq!(genre_of("Not a game at all"), None);
     }
 }

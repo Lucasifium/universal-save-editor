@@ -1,0 +1,33 @@
+name = "Sunless Sea"
+tab = "Captain"
+accent = [40, 110, 110]
+kind = "JSON"
+markers = ["/QualitiesPossessedList", "/PercentThroughFuelBarrel", "/CurrentTileName"]
+subtitle = '''<captain>.json from AppData\LocalLow\Failbetter Games\Sunless Sea\saves. Echoes, fuel, supplies, crew, hull, terror and the captain's five stats. Close the game first.'''
+tiles = [
+    ["Echoes", "/QualitiesPossessedList/=?AssociatedQualityId=102028/Level"],
+    ["Fuel", "/QualitiesPossessedList/=?AssociatedQualityId=102027/Level"],
+    ["Supplies", "/QualitiesPossessedList/=?AssociatedQualityId=102026/Level"],
+]
+
+[[sections]]
+title = "Ship"
+rows = [
+    ["Echoes", "/QualitiesPossessedList/=?AssociatedQualityId=102028/Level"],
+    ["Fuel", "/QualitiesPossessedList/=?AssociatedQualityId=102027/Level"],
+    ["Supplies", "/QualitiesPossessedList/=?AssociatedQualityId=102026/Level"],
+    ["Crew", "/QualitiesPossessedList/=?AssociatedQualityId=102030/Level"],
+    ["Hull", "/QualitiesPossessedList/=?AssociatedQualityId=102029/Level"],
+    ["Terror", "/QualitiesPossessedList/=?AssociatedQualityId=102025/Level"],
+    ["Fragments", "/QualitiesPossessedList/=?AssociatedQualityId=108545/Level"],
+]
+
+[[sections]]
+title = "Captain"
+rows = [
+    ["Iron", "/QualitiesPossessedList/=?AssociatedQualityId=102894/Level"],
+    ["Mirrors", "/QualitiesPossessedList/=?AssociatedQualityId=102895/Level"],
+    ["Veils", "/QualitiesPossessedList/=?AssociatedQualityId=102896/Level"],
+    ["Hearts", "/QualitiesPossessedList/=?AssociatedQualityId=102897/Level"],
+    ["Pages", "/QualitiesPossessedList/=?AssociatedQualityId=102898/Level"],
+]

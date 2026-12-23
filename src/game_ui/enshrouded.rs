@@ -98,7 +98,7 @@ fn piece(ui: &mut Ui, cx: &mut GameCtx, p: &str) {
         ui.horizontal_wrapped(|ui| {
             ui.label(RichText::new(tr_any(&cx.text(&at("Item")).unwrap_or_default())).strong());
             if let Some(level) = level {
-                ui.weak(trf("Level {0}", &[&level]));
+                ui.label(egui::RichText::new(trf("Level {0}", &[&level])).color(crate::theme::dim(ui)));
             }
         });
         for (name, most) in [(tx("Upgrades"), "Most upgrades"), (tx("Durability"), "Full durability"), (tx("Water"), "Full water")] {

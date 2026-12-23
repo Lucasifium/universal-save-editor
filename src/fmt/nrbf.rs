@@ -51,6 +51,8 @@ enum Obj {
     Class { name: String, members: Vec<(String, Val)> },
     Str(Value),
     Array(Vec<Val>),
+    /// A long list of plain bytes: only its length is kept.
+    Bytes(usize),
 }
 
 #[derive(Clone, Debug)]
@@ -98,6 +100,9 @@ struct Span {
     starts: Vec<usize>,
     end: usize,
 }
+
+/// Longer lists of plain bytes (the fog of a map, a picture) are shown as one entry and kept as they are.
+const BLOB: usize = 1 << 17;
 
 /// Records nested deeper than this are a damaged file (the formatter writes most objects flat).
 const MAX_DEPTH: usize = 200;
@@ -252,7 +257,7 @@ impl P<'_> {
         for (i, name) in meta.names.iter().enumerate() {
             let v = match &meta.types {
                 Some(t) if t[i].0 == 0 => self.prim(t[i].1)?,
-                _ => match self.record()? {
+                _ => match self.past_libraries()? {
                     Rec::Val(v) => v,
                     _ => return Err("unexpected record in member".into()),
                 },
@@ -293,6 +298,9 @@ impl P<'_> {
         while out.len() < n {
             let at = self.pos;
             let rec = self.record()?;
+            if let Rec::Skip = rec {
+                continue;
+            }
             if self.spans.is_some() {
                 let places = if let Rec::Nulls(k) = rec { k.min(n) } else { 1 };
                 self.starts.extend(std::iter::repeat_n(at, places));
@@ -313,6 +321,15 @@ impl P<'_> {
             return Err("array length mismatch".into());
         }
         Ok(out)
+    }
+    /// The next record that is not the name of a library, which may stand before a value.
+    fn past_libraries(&mut self) -> Result<Rec, String> {
+        loop {
+            match self.record()? {
+                Rec::Skip => {}
+                rec => return Ok(rec),
+            }
+        }
     }
     fn record(&mut self) -> Result<Rec, String> {
         if self.depth >= MAX_DEPTH {
@@ -405,6 +422,11 @@ impl P<'_> {
                 let len_at = self.pos;
                 let n = self.count()?;
                 let pt = self.u8()?;
+                if pt == 2 && n > BLOB {
+                    self.take(n)?;
+                    self.objects.insert(id, Obj::Bytes(n));
+                    return Ok(Rec::Val(Val::Ref(id)));
+                }
                 self.room(n)?;
                 let items = (0..n).map(|_| self.prim(pt)).collect::<Result<_, _>>()?;
                 self.arrays.insert(id, (len_at, self.pos));
@@ -491,6 +513,11 @@ impl V<'_> {
             Val::Prim(x, _) => x.as_str().map(String::from).unwrap_or_else(|| x.to_string()),
             Val::Ref(id) | Val::Back(id, _) => match self.objects.get(id) {
                 Some(Obj::Str(s)) => s.as_str().unwrap_or("").to_string(),
+                // A value of an enum stands in a record of its own.
+                Some(Obj::Class { members, .. }) => match &members[..] {
+                    [(name, number @ Val::Prim(..))] if name == "value__" => self.key_text(number),
+                    _ => format!("#{id}"),
+                },
                 _ => format!("#{id}"),
             },
             Val::Null => "null".into(),
@@ -503,6 +530,7 @@ impl V<'_> {
         }
         let out = match self.objects.get(&id).cloned() {
             None => Value::String("<missing object>".into()),
+            Some(Obj::Bytes(n)) => Value::String(format!("<{n} bytes>")),
             Some(Obj::Str(s)) => {
                 if let Some(&leaf) = self.own.get(&id) {
                     self.editable.insert(ptr.to_string(), leaf);
@@ -527,6 +555,10 @@ impl V<'_> {
         if name.starts_with("System.Collections.Generic.List`1") {
             if let (Some(Val::Ref(items) | Val::Back(items, _)), Some(Val::Prim(size, _))) = (Self::member(members, "_items"), Self::member(members, "_size")) {
                 let size = size.as_u64().unwrap_or(0) as usize;
+                if let Some(Obj::Bytes(_)) = self.objects.get(items) {
+                    // Without the bytes the count is no use, and a wrong one would break the save.
+                    return Value::String(format!("<{size} bytes>"));
+                }
                 if let Some(Obj::Array(elems)) = self.objects.get(items).cloned() {
                     return Value::Array(
                         elems.iter().take(size).enumerate().map(|(i, v)| self.val(v, &format!("{ptr}/{i}"), depth + 1)).collect(),
@@ -722,8 +754,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if rest.iter().all(|&b| b == 0) {
             break;
         }
-        if !looks(rest) || messages.len() > 100_000 {
-            return Err(format!("extra data after the message at {}", p.pos));
+        // A game that writes over its old file without shortening it leaves the end of a longer save behind.
+        if !looks(rest) {
+            break;
+        }
+        if messages.len() > 100_000 {
+            return Err("too many messages".into());
         }
     }
     let boxes = messages.first().filter(|_| messages.len() == 1).and_then(|(_, view)| raft::boxes(&p, view));
@@ -915,6 +951,35 @@ mod tests {
             assert_eq!(read(&doc)[..], want[..]);
             assert_eq!(read(&parse(&doc.to_bytes().unwrap()).unwrap())[..], want[..], "edits {changed:03b}");
         }
+    }
+
+    #[test]
+    fn long_lists_of_bytes_stay_as_they_are() {
+        let list = |id: i32, n: usize| [&[15][..], &id.to_le_bytes(), &(n as i32).to_le_bytes(), &[2], &vec![200; n]].concat();
+        let d = save(&["gold", "fog", "same", "few"], &[string_record(5, "12"), list(2, BLOB + 1), back(2), list(3, 4)].concat());
+        let mut doc = parse(&d).unwrap();
+        assert_eq!((&doc.view["fog"], &doc.view["same"]), (&"<131073 bytes>".into(), &"<131073 bytes>".into()));
+        assert!(!doc.editable.contains_key("/fog") && !doc.editable.contains_key("/same"));
+        doc.set("/few/3", 7.into()).unwrap();
+        doc.set("/gold", "9".into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), d.len() - 1);
+        assert_eq!(parse(&out).unwrap().view["few"], serde_json::json!([200, 200, 200, 7]));
+        assert!(parse(&d[..d.len() / 2]).is_err());
+    }
+
+    #[test]
+    fn a_growing_list_of_many_bytes_hides_its_count() {
+        let name = "System.Collections.Generic.List`1[[System.Byte]]";
+        let mut list = [&[4][..], &2i32.to_le_bytes(), &lps_bytes(name), &3i32.to_le_bytes()].concat();
+        ["_items", "_size", "_version"].iter().for_each(|m| list.extend(lps_bytes(m)));
+        list.extend([7, 0, 0, 2, 8, 8]);
+        list.extend(back(3));
+        list.extend([140_000i32.to_le_bytes(), 9i32.to_le_bytes()].concat());
+        let bytes = [&[15][..], &3i32.to_le_bytes(), &(2 * BLOB as i32).to_le_bytes(), &[2], &vec![1; 2 * BLOB]].concat();
+        let doc = parse(&save(&["fog"], &[list, bytes].concat())).unwrap();
+        assert_eq!(doc.view["fog"], "<140000 bytes>");
+        assert!(doc.editable.is_empty(), "{:?}", doc.editable.keys());
     }
 
     #[test]

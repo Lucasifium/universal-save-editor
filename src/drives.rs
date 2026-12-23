@@ -57,6 +57,8 @@ impl Lookup {
 pub static STEAM_ROOTS: Lookup = Lookup::new();
 pub static STEAM_LIBRARIES: Lookup = Lookup::new();
 pub static WINE_USERS: Lookup = Lookup::new();
+pub static WINE_INSTALLS: Lookup = Lookup::new();
+pub static INSTALLS: Lookup = Lookup::new();
 pub static UNITY_EXPORTS: Lookup = Lookup::new();
 
 static EXPORT_PREFS: AtomicBool = AtomicBool::new(true);
@@ -76,6 +78,8 @@ pub fn forget_lookups() {
     STEAM_ROOTS.forget();
     STEAM_LIBRARIES.forget();
     WINE_USERS.forget();
+    WINE_INSTALLS.forget();
+    INSTALLS.forget();
     UNITY_EXPORTS.forget();
 }
 

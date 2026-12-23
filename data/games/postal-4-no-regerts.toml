@@ -1,0 +1,55 @@
+name = "POSTAL 4: No Regerts"
+tab = "The Dude"
+accent = [170, 60, 50]
+kind = "Unreal Engine save (BP_P4SaveGame_C)"
+markers = ["/InventoryData", "/CurrentDay", "/HealthAmount"]
+subtitle = '''ManualSave_<n>.sav, AutoSave_<n>.sav or QuickSave.sav from %LOCALAPPDATA%\Postal4\Saved\SaveGames. Health, armor, ammo, money and items. Close the game first.'''
+tiles = [["Health", "/HealthAmount"], ["Armor", "/ArmorAmount"]]
+
+[[sections]]
+title = "The Dude"
+rows = [["Health", "/HealthAmount"], ["Armor", "/ArmorAmount"]]
+
+[[lists]]
+title = "Ammo and items"
+path = "/InventoryData"
+shape = "map"
+names = [
+    ["Weap_", ""],
+    ["AmmoInv_Hands", ""],
+    ["AmmoInv_Baton", ""],
+    ["AmmoInv_Shovel", ""],
+    ["AmmoInv_Mop", ""],
+    ["AmmoInv_Petition", ""],
+    ["AmmoInv_SignBeggar", "Beggar signs"],
+    ["AmmoInv_SprayPaint", "Spray paint"],
+    ["AmmoInv_Pistol", "Pistol ammo"],
+    ["AmmoInv_Revolver", "Revolver ammo"],
+    ["AmmoInv_M16", "M16 ammo"],
+    ["AmmoInv_P350", "P350 ammo"],
+    ["AmmoInv_Shotgun_Buckshot", "Shotgun shells"],
+    ["AmmoInv_Molotov", "Molotovs"],
+    ["AmmoInv_Grenade", "Grenades"],
+    ["AmmoInv_Gasoline", "Gasoline"],
+    ["AmmoInv_Matches", "Matches"],
+    ["AmmoInv_Taser", "Taser charges"],
+    ["AmmoInv_TicketingDevice", "Parking tickets"],
+    ["AmmoInv_Urethra", "Urine"],
+    ["AmmoInv_Tranquilizer", "Tranquilizer darts"],
+    ["BP_Inv_Money_Dollars", "Money"],
+    ["BP_Inv_ClothesBag", "Clothes bag"],
+    ["BP_Inv_CatNip", "Catnip"],
+    ["BP_Inv_FastFood", "Fast food"],
+    ["BP_Inv_FastFood_Donut", "Donuts"],
+    ["BP_Inv_JunkFood", "Junk food"],
+    ["BP_Inv_Water", "Water"],
+    ["BP_Inv_DogTreat", "Dog treats"],
+    ["BP_Inv_HeartyMeal", "Hearty meals"],
+    ["BP_Inv_VitaminX", "Vitamin X"],
+    ["BP_Inv_EnergyDrink", "Energy drinks"],
+    ["BP_Inv_KunnyToy", "Kunny toys"],
+    ["BP_Inv_Crack", "Health pipes"],
+    ["BP_Inv_NitroUpgrade", "Nitro upgrade"],
+    ["BP_Inv_Handcuff", "Handcuffs"],
+    ["*", "words"],
+]

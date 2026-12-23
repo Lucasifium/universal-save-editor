@@ -1,0 +1,32 @@
+name = "Halcyon 6: Starbase Commander"
+tab = "Starbase"
+accent = [70, 100, 170]
+kind = "Lua table"
+markers = ["/game_tree/factions/elements/terran/resources/crew", "/game_tree/factions/elements/terran/resources/dark_matter"]
+subtitle = '''<name>.lua (one file per save, named after it) from AppData\LocalLow\MASSDMG\Halcyon6LSE. Crew, materials, fuel, dark matter and drones, and the experience and skill points of officers and ships. Close the game first.'''
+tiles = [
+    ["Materials", "/game_tree/factions/elements/terran/resources/materials"],
+    ["Crew", "/game_tree/factions/elements/terran/resources/crew"],
+]
+
+[[sections]]
+title = "Resources"
+rows = [
+    ["Crew", "/game_tree/factions/elements/terran/resources/crew"],
+    ["Materials", "/game_tree/factions/elements/terran/resources/materials"],
+    ["Fuel", "/game_tree/factions/elements/terran/resources/fuel"],
+    ["Dark matter", "/game_tree/factions/elements/terran/resources/dark_matter"],
+    ["Drones", "/game_tree/factions/elements/terran/resources/drones"],
+]
+
+[[tables]]
+title = "Officers"
+path = "/game_tree/officers/elements/*?faction=terran"
+name = ["/name"]
+cols = [["Experience", "/xp"], ["Skill points", "/available_skill_points"], ["Health", "/current_health"]]
+
+[[tables]]
+title = "Ships"
+path = "/game_tree/ships/elements/*?faction=terran"
+name = ["/name"]
+cols = [["Experience", "/xp"], ["Skill points", "/available_skill_points"], ["Hull", "/current_health"]]

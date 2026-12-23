@@ -1,0 +1,26 @@
+name = "Of Ash and Steel"
+tab = "Hero"
+accent = [150, 90, 60]
+kind = "Easy Multi Save player"
+markers = ["/AC_Leveling/Current Level", "/Skills/LearnedRecipies"]
+subtitle = '''Player.sav from %LOCALAPPDATA%\ofAshAndSteel\Saved\SaveGames\Slot_<N>. Level, experience, and how fast you get hungry, thirsty and tired. Close the game first.'''
+tiles = [
+    ["Level", "/AC_Leveling/Current Level"],
+    ["Experience", "/AC_Leveling/Current Experience"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Level", "/AC_Leveling/Current Level"],
+    ["Experience", "/AC_Leveling/Current Experience"],
+    ["Experience multiplier", "/AC_Leveling/ExperienceMult"],
+]
+
+[[sections]]
+title = "Needs"
+rows = [
+    ["Hunger rate", "/AC_Stats/FoodConsume"],
+    ["Thirst rate", "/AC_Stats/WaterConsume"],
+    ["Tiredness rate", "/AC_Stats/SleepConsume"],
+]

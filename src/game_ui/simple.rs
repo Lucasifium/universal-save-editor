@@ -115,7 +115,8 @@ pub struct List {
     pub title: &'static str,
     pub path: &'static str,
     pub shape: Shape,
-    /// `(id, name)`; ids without a name are shown as "Item <id>".
+    /// `(id, name)`; ids without a name are shown as "Item <id>". In a map, ids that start
+    /// with an entry whose name is empty are left out.
     pub names: &'static [(&'static str, &'static str)],
     pub max: Option<Max>,
 }
@@ -173,6 +174,22 @@ pub fn detect(kind: &str, root: &Value) -> Option<u16> {
     let numbered = |s: &Spec| s.markers.iter().all(|m| m.bytes().all(|b| b == b'/' || b.is_ascii_digit()));
     let find = |last: bool| all().iter().position(|s| numbered(s) == last && s.matches(kind, root));
     find(false).or_else(|| find(true)).map(|i| i as u16)
+}
+
+/// The other games whose screen fits this save as well as `picked` does (one entry a game: some
+/// have a screen for each of their files).
+pub fn others(kind: &str, root: &Value, picked: u16) -> Vec<u16> {
+    let numbered = |s: &Spec| s.markers.iter().all(|m| m.bytes().all(|b| b == b'/' || b.is_ascii_digit()));
+    let specs = all();
+    let mut names = vec![specs[picked as usize].name];
+    let mut out = vec![];
+    for (i, s) in specs.iter().enumerate() {
+        if !names.contains(&s.name) && !numbered(s) && s.matches(kind, root) {
+            names.push(s.name);
+            out.push(i as u16);
+        }
+    }
+    out
 }
 
 pub fn game_name(i: u16) -> &'static str {
@@ -255,7 +272,7 @@ fn resolve_steps(root: &Value, p: &str) -> String {
             continue;
         }
         // `=?name=value` on a record rather than a list: go on only if the record holds that value.
-        if let (Some(rest), Some(v)) = (seg.strip_prefix("=?"), cur.filter(|c| c.is_object() && c.get(seg).is_none())) {
+        if let (Some(rest), Some(v)) = (seg.strip_prefix("=?"), cur.filter(|c| c.is_object() && c.get(seg.replace("~1", "/")).is_none())) {
             let (k, want) = rest.split_once('=').unwrap_or((rest, ""));
             if !holds(v, k, want) {
                 return "/\u{0}no such entry".to_string();
@@ -540,6 +557,8 @@ fn entries(cx: &GameCtx, l: &List) -> Vec<(String, String)> {
             // "@c" and "@r" are RPG Maker MV's object-reference markers, not items. The attributes
             // of an XML entry start with "@" too, so those show when the list names them.
             .filter(|(k, v)| v.is_number() && (!k.starts_with('@') || l.names.iter().any(|(id, _)| id == k)))
+            // A start of an id with no name at all leaves those rows out.
+            .filter(|(k, _)| !l.names.iter().any(|(id, name)| name.is_empty() && class_name(k).starts_with(id)))
             .map(|(k, _)| (k.clone(), format!("{}/{}", l_path, crate::json_view::pointer_escape(k))))
             .collect(),
         // A list with a fixed place for every item: the id is the place.
@@ -601,12 +620,23 @@ pub(super) fn capital(id: &str) -> String {
     c.next().map_or_else(String::new, |f| f.to_ascii_uppercase().to_string() + c.as_str())
 }
 
+/// The class an Unreal path ends with: `/Game/Ammo/Pistol.Pistol_C` is `Pistol`.
+fn class_name(id: &str) -> &str {
+    let Some(path) = id.strip_prefix("/Game/") else { return id };
+    let file = path.rsplit('/').next().unwrap_or(path);
+    file.split('.').next().unwrap_or(file)
+}
+
 /// Names that end with `["*", "words"]` have every other id written out in words
 /// (`HERB_GODSBEARD_01` is "Herb godsbeard 01"). In a row named by two fields the second
 /// can be such an id: "Ann ScoundrelID" is "Ann (Scoundrel)".
 fn named_in_words(names: &[(&str, &str)], id: &str) -> Option<String> {
     let known = |id: &str| names.iter().find(|(i, _)| *i == id).map(|(_, n)| n.to_string());
     known("*")?;
+    if let Some(name) = known(id) {
+        return Some(name);
+    }
+    let id = class_name(id);
     known(id).or_else(|| id.rsplit_once(' ').and_then(|(who, id)| Some(format!("{who} ({})", known(id)?)))).or_else(|| {
         let coded = !id.contains(' ') && id.chars().any(char::is_alphabetic);
         coded.then(|| super::words(id))
@@ -909,6 +939,13 @@ fn tr_text(s: &str) -> String {
     s.to_string()
 }
 
+/// Whether a section lists a game's own names (blessings, characters), of which only a few happen
+/// to be words the editor translates. Those stay as they are, so the list keeps to one language.
+fn mostly_own_names(sec: &Section) -> bool {
+    let changed = sec.rows.iter().filter(|(l, _)| tr_any(l) != *l).count();
+    sec.rows.len() >= 5 && changed * 3 <= sec.rows.len()
+}
+
 /// A label for a widget that translates what it is given: only one the catalogue doesn't know
 /// needs help first. Translated twice, the German for "Victories" became the German for "Siege".
 fn label_text(s: &str) -> String {
@@ -1147,6 +1184,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
         let (sec, rows) = &visible[k];
         panel(ui, &label_text(sec.title), |ui| {
             let shown: Vec<&(&str, String)> = rows.iter().filter(|(_, p)| single(cx, p)).collect();
+            let own_names = mostly_own_names(sec);
             // In columns where the window is wide, so a long panel doesn't leave most of it empty.
             super::row_columns(ui, 380.0, shown.len(), |ui, range, col| {
                 // A long label ("Max health (sixteenths of a heart)", longer still translated) pushed its
@@ -1156,6 +1194,12 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                 let grid = egui::Grid::new(("simple_grid", i, k, col)).num_columns(2).spacing([14.0, 5.0]).max_col_width((ui.available_width() - 110.0 - 14.0 - steppers).max(90.0));
                 grid.show(ui, |ui| {
                     for (label, p) in &shown[range] {
+                        if own_names && !label.contains(' ') {
+                            cx.label_as_is(ui, label, p);
+                            ui.horizontal(|ui| cx.editor_named(ui, p, 110.0, label));
+                            ui.end_row();
+                            continue;
+                        }
                         cx.grid_row(ui, &label_text(label), p, 110.0);
                     }
                 });
@@ -1189,6 +1233,12 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     // Records among plain values (Nuclear Throne's per-character stats beside its play time).
                     Some(Value::Object(o)) if !o.keys().any(|k| k.starts_with('@')) && o.values().any(Value::is_object) => {
                         o.iter().filter(|(_, v)| v.is_object()).map(|(k, _)| (k.replace('~', "~0").replace('/', "~1"), k.clone())).collect()
+                    }
+                    // Records that are plain lists, each with a number and a known name (Dark Deity).
+                    Some(Value::Object(o)) if !t.names.is_empty() && !o.is_empty() && o.values().all(Value::is_array) => {
+                        let mut keys: Vec<&String> = o.keys().collect();
+                        keys.sort_by_key(|k| k.parse::<u32>().unwrap_or(u32::MAX));
+                        keys.into_iter().map(|k| (k.replace('~', "~0").replace('/', "~1"), k.clone())).collect()
                     }
                     // A lone XML element (one hired crew member) is a single row.
                     Some(Value::Object(o)) if o.keys().any(|k| k.starts_with('@')) => vec![(String::new(), String::new())],
@@ -1418,6 +1468,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
         "Space Haven" => super::space::space_haven(ui, cx),
         "WorldBox - God Simulator" => super::worldbox::show(ui, cx),
         "World War Z (and Aftermath)" | "World War Z weapons" => super::wwz::show(ui, cx),
+        "Star Wars Jedi: Fallen Order / Survivor" => super::jedi::show(ui, cx),
         "Wreckfest garage" => super::wreckfest::show(ui, cx),
         "Medieval Dynasty" | "Medieval Dynasty (co-op versions)" => super::medieval_dynasty::show(ui, cx),
         "Single Player Tarkov (SPT)" => super::tarkov::show(ui, cx),
@@ -1712,6 +1763,7 @@ pub(crate) mod tests {
         assert_eq!(shown("XP").as_deref(), Some("Experience"));
         assert_eq!(shown("HERB_GODSBEARD_01").as_deref(), Some("Herb godsbeard 01"));
         assert_eq!(shown("Ann ScoundrelID").as_deref(), Some("Ann (Scoundrel)"));
+        assert_eq!(shown("/Game/Ammo/Buckshot_Shell.Buckshot_Shell_C").as_deref(), Some("Buckshot shell"));
         assert_eq!((shown("94"), named_in_words(&names[..2], "HERB")), (None, None));
     }
 
