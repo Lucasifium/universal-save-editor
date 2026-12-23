@@ -1,0 +1,20 @@
+name = "Sports Car GT"
+tab = "Career"
+accent = [60, 110, 170]
+kind = "INI / config"
+markers = ["/Career/Credits", "/Career/HighestLeague"]
+subtitle = '''<player>.PLR (one file per character, named after them) from <game folder>\SAVE\<player>. Credits and race results. Close the game first.'''
+tiles = [
+    ["Credits", "/Career/Credits"],
+]
+
+[[sections]]
+title = "Career"
+rows = [
+    ["Credits", "/Career/Credits"],
+    ["Highest points total", "/Career/HighestPointsTotal"],
+    ["Finishes", "/Career/TotalFinishes"],
+    ["First places", "/Career/TotalFirst"],
+    ["Second places", "/Career/TotalSecond"],
+    ["Third places", "/Career/TotalThird"],
+]

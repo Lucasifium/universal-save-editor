@@ -1,0 +1,24 @@
+name = "Cris Tales"
+tab = "Party"
+accent = [220, 110, 150]
+markers = ["/saveDataSlots/0/inventory/mGold", "/saveDataSlots/0/crisbell"]
+subtitle = '''CristalesSaveData.csd from AppData\LocalLow\Dreams Uncorpored LLC\Cristales. The gold of every save slot, and the level, experience, HP and MP of everyone in the party. Close the game first.'''
+tiles = [["Gold, first slot", "/saveDataSlots/0/inventory/mGold"]]
+
+[[tables]]
+title = "Save slots"
+path = "/saveDataSlots/*?isEmpty=false"
+name = ["/timeStamp"]
+cols = [["Gold", "/inventory/mGold"]]
+
+[[tables]]
+title = "In the party"
+path = "/saveDataSlots/*?isEmpty=false/battleSaveData/insidePartyUnits"
+name = ["/unitName"]
+cols = [["Level", "/unitLevel"], ["Experience", "/accExp"], ["Experience in this level", "/levelExp"], ["HP", "/hp"], ["MP", "/mp"]]
+
+[[tables]]
+title = "Waiting"
+path = "/saveDataSlots/*?isEmpty=false/battleSaveData/outsidePartyUnits"
+name = ["/unitName"]
+cols = [["Level", "/unitLevel"], ["Experience", "/accExp"], ["Experience in this level", "/levelExp"], ["HP", "/hp"], ["MP", "/mp"]]

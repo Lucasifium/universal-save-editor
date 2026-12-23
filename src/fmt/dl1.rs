@@ -135,7 +135,7 @@ fn bags(d: &[u8]) -> Vec<Bag> {
     while p + 40 < d.len() && found.len() < 2 {
         // Every list starts with its room, a small number.
         let mut r = Rd { d, p };
-        match (d[p] > 0 && d[p + 2] == 0 && d[p + 3] == 0).then(|| r.bag()).flatten() {
+        match (d[p + 2] == 0 && d[p + 3] == 0).then(|| r.bag()).flatten() {
             Some(bag) => {
                 p = r.p;
                 found.push(bag);

@@ -1,0 +1,23 @@
+name = "Command & Conquer: Red Alert"
+tab = "Sides"
+accent = [180, 50, 40]
+kind = "Red Alert save"
+markers = ["/Your side/Credits"]
+subtitle = '''savegame.<number> (one file per save, named after it) from <game folder>. Credits of every side. Close the game first.'''
+tiles = [
+    ["Mission", "/Mission"],
+    ["Side", "/Your side/Name"],
+    ["Credits", "/Your side/Credits"],
+]
+
+[[sections]]
+title = "Your side"
+rows = [
+    ["Credits", "/Your side/Credits"],
+    ["In storage", "/Your side/In storage"],
+]
+
+[[tables]]
+title = "Other sides"
+path = "/Other sides"
+cols = [["Credits", "/Credits"], ["In storage", "/In storage"]]

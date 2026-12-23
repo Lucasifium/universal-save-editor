@@ -1,0 +1,30 @@
+name = "Alwa's Awakening"
+tab = "Zoe"
+accent = [90, 160, 150]
+kind = ".NET BinaryFormatter (PlayerData)"
+markers = ["/blueOrbs", "/bubble", "/orbLevelCount"]
+subtitle = '''playerInfo<n>.dat (one file per slot) from %USERPROFILE%\AppData\LocalLow\EldenPixels\Alwa's Awakening. Health, keys, orbs and magic. Close the game first.'''
+tiles = [
+    ["Health", "/health"],
+    ["Keys", "/keys"],
+    ["Deaths", "/deathCount"],
+]
+
+[[sections]]
+title = "Zoe"
+rows = [
+    ["Health", "/health"],
+    ["Keys", "/keys"],
+    ["Blue orbs", "/blueOrbs"],
+    ["Red orbs", "/redOrbs"],
+    ["Deaths", "/deathCount"],
+]
+
+[[sections]]
+title = "Magic"
+rows = [
+    ["Staff", "/staff"],
+    ["Block", "/block"],
+    ["Bubble", "/bubble"],
+    ["Lightning", "/lightning"],
+]

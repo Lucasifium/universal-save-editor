@@ -1,0 +1,14 @@
+name = "Beyond Good & Evil"
+tab = "Player"
+accent = [96, 170, 120]
+kind = "Beyond Good & Evil save"
+markers = ["/Player/Units"]
+subtitle = '''slot0.sav to slot4.sav, in the game folder. Units. Close the game first.'''
+tiles = [
+    ["Units", "/Player/Units"],
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"

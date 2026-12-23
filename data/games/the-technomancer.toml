@@ -1,0 +1,30 @@
+name = "The Technomancer"
+tab = "Hero"
+accent = [80, 130, 190]
+kind = "The Technomancer save"
+markers = ["/Party/Serum", "/Player/Experience"]
+subtitle = '''save_<date>.fsav (one file per save, named after it) from Documents\The Technomancer. Serum, experience of the hero and the companions, potions and crafting parts. Close the game first.'''
+tiles = [
+    ["Serum", "/Party/Serum"],
+    ["Experience", "/Player/Experience"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Serum", "/Party/Serum"],
+    ["Experience", "/Player/Experience"],
+    ["Skill points spent", "/Player/Skill points spent"],
+    ["Area", "/Party/Area"],
+    ["Play time", "/Party/Play time"],
+]
+
+[[tables]]
+title = "Companions"
+path = "/Companions"
+cols = [["Experience", "/Experience"], ["Skill points spent", "/Skill points spent"]]
+
+[[lists]]
+title = "Supplies"
+path = "/Supplies"
+shape = "map"

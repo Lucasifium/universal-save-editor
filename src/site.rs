@@ -72,10 +72,11 @@ fn search_name(name: &str) -> String {
         "Terraria" => "Terraria character".into(),
         // Remakes, told apart from the older game.
         "Secret of Mana" if name.ends_with("(2018)") => "Secret of Mana 2018".into(),
+        "System Shock" if name.ends_with("(2023)") => "System Shock 2023".into(),
         "Final Fantasy III" => "Final Fantasy III 3D Remake".into(),
         "Final Fantasy VII" | "Final Fantasy IX" if name.contains("PlayStation") => format!("{n} PlayStation"),
         // A second entry for the same game's other save folder, or a game with the name of another, gets a page name of its own.
-        _ if [" (account)", " (skills)", " (2006)", " (1996)"].iter().any(|end| name.ends_with(end)) => format!("{n} {}", name.rsplit('(').next().unwrap_or("").trim_end_matches(')')),
+        _ if [" (account)", " (skills)", " (2006)", " (1996)", " (2007)"].iter().any(|end| name.ends_with(end)) => format!("{n} {}", name.rsplit('(').next().unwrap_or("").trim_end_matches(')')),
         _ => n.to_string(),
     }
 }
@@ -2361,7 +2362,7 @@ fn related_lists_are_stable() {
     let mut shifted = pages.clone();
     shifted.insert(0, ("Zzz Unrelated Test Game", "zzz-save-editor".to_string()));
     let after = related_html(g, &shifted);
-    let names = |s: &str| s.split("<li><a href").skip(1).map(|x| x.to_string()).collect::<std::collections::HashSet<_>>();
+    let names = |s: &str| s.split("<li><a href").skip(1).map(|x| x.split("</li>").next().unwrap_or(x).to_string()).collect::<std::collections::HashSet<_>>();
     let overlap = names(&first).intersection(&names(&after)).count();
     assert!(overlap >= 5, "adding one game reshuffled the list ({overlap}/6 kept)");
 }

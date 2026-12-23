@@ -2270,9 +2270,10 @@ pub fn dying_light(ui: &mut Ui, cx: &mut GameCtx) {
     }
     panel(ui, "Skill trees", |ui| {
         super::columns(ui, 420.0, trees.len(), |ui, i| {
-            ui.horizontal(|ui| {
+            let side = if ui.available_width() < 400.0 { egui::Layout::top_down(egui::Align::Min) } else { egui::Layout::left_to_right(egui::Align::Center) };
+            ui.allocate_ui_with_layout(egui::vec2(ui.available_width(), 0.0), side, |ui| {
                 cx.row_fixed(ui, &trees[i], &join("/Skill trees", &trees[i]), 100.0, 60.0);
-                cx.row_fixed(ui, "Experience", &join("/Experience", &trees[i]), 80.0, 100.0);
+                cx.row_fixed(ui, "Experience", &join("/Experience", &trees[i]), 100.0, 100.0);
             });
         });
         ui.weak(tr("Agility, Power and Survivor go up to 24\u{2013}25 (Legend higher). The game may work a level out again from the experience, so raise both."));

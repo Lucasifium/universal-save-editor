@@ -1,0 +1,25 @@
+name = "Mars: War Logs"
+tab = "Hero"
+accent = [170, 80, 50]
+kind = "Mars: War Logs save"
+markers = ["/Party/Serum", "/Player/Experience"]
+subtitle = '''save_<date>.fsav (one file per save, named after it) from Documents\Mars - War Logs. Serum, experience, ammunition, potions and crafting parts. Close the game first.'''
+tiles = [
+    ["Serum", "/Party/Serum"],
+    ["Experience", "/Player/Experience"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Serum", "/Party/Serum"],
+    ["Experience", "/Player/Experience"],
+    ["Skill points spent", "/Player/Skill points spent"],
+    ["Area", "/Party/Area"],
+    ["Play time", "/Party/Play time"],
+]
+
+[[lists]]
+title = "Supplies"
+path = "/Supplies"
+shape = "map"

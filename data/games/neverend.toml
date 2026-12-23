@@ -1,0 +1,41 @@
+name = "Neverend"
+tab = "Hero"
+accent = [90, 130, 80]
+kind = "Neverend save"
+markers = ["/character/HERO/inventory/HERO/money"]
+subtitle = '''<date>.sav (one file per save, named after it) from <game folder>. Money, experience, health, attributes and weapon skills. Close the game first.'''
+tiles = [
+    ["Money", "/character/HERO/inventory/HERO/money"],
+    ["Experience", "/character/HERO/experience"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Money", "/character/HERO/inventory/HERO/money"],
+    ["Experience", "/character/HERO/experience"],
+    ["Experience for the next level", "/character/HERO/next-level-experience"],
+    ["Health", "/character/HERO/hp"],
+    ["Maximum health", "/character/HERO/max-hp"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Strength", "/character/HERO/strenght"],
+    ["Agility", "/character/HERO/agility"],
+    ["Endurance", "/character/HERO/endurance"],
+    ["Intelligence", "/character/HERO/intelligence"],
+    ["Perception", "/character/HERO/perception"],
+]
+
+[[sections]]
+title = "Weapon skills"
+rows = [
+    ["Daggers", "/character/HERO/weapon-skill-dagger"],
+    ["Short swords", "/character/HERO/weapon-skill-shortsword"],
+    ["Long swords", "/character/HERO/weapon-skill-longsword"],
+    ["Axes", "/character/HERO/weapon-skill-axe"],
+    ["Hammers", "/character/HERO/weapon-skill-hammer"],
+    ["Staves", "/character/HERO/weapon-skill-staff"],
+]

@@ -27,6 +27,7 @@
 //! cross-checked against Dxian998's RDR Save Crypto (MIT) and real saves.
 
 use super::fields::{Builder, Checksum, Kind};
+use super::rdr2_labels::item as item_name;
 use crate::apollo::hash::jenkins_oaat;
 use crate::tree::TreeDoc;
 use aes::cipher::{generic_array::GenericArray, BlockDecrypt, BlockEncrypt, KeyInit};
@@ -641,32 +642,8 @@ fn names_2() -> &'static HashMap<u32, &'static str> {
     M.get_or_init(|| super::rdr2_names::NAMES.iter().map(|n| (name_hash(n), *n)).collect())
 }
 
-/// "CONSUMABLE_HERB_YARROW" -> "Herb Yarrow".
-fn pretty(n: &str) -> String {
-    let n = ["A_C_HORSE_", "CONSUMABLE_", "PROVISION_", "AMMO_"].iter().find_map(|p| n.strip_prefix(p)).unwrap_or(n);
-    let (n, used) = match n.strip_suffix("_USED") {
-        Some(n) => (n, " (part used)"),
-        None => (n, ""),
-    };
-    let s = n.split('_')
-        .filter(|w| !w.is_empty())
-        .map(|w| {
-            let mut c = w.chars();
-            let first = c.next().unwrap();
-            first.to_uppercase().chain(c.flat_map(char::to_lowercase)).collect::<String>()
-        })
-        .collect::<Vec<_>>()
-        .join(" ");
-    s + used
-}
-
 /// The satchel's gold bars (sold to fences).
 const GOLD_BAR: &str = "PROVISION_GOLDBAR_LARGE";
-
-/// The name an item is shown under.
-fn label_2(name: &str) -> String {
-    if name == GOLD_BAR { "Gold Bar".to_string() } else { pretty(name) }
-}
 
 // ------------------------------------------------------------------ RDR2: adding satchel items
 
@@ -1148,7 +1125,7 @@ pub fn parse_2(p: &[u8]) -> Option<TreeDoc> {
             if q.0 != 0 || i64::from(q.1) < 1 || i64::from(q.1) > max {
                 continue;
             }
-            let mut label = label_2(name);
+            let mut label = item_name(name);
             let k = seen.entry(format!("{group}/{label}")).or_insert(0);
             *k += 1;
             if *k > 1 {
@@ -1215,7 +1192,7 @@ pub fn parse_2(p: &[u8]) -> Option<TreeDoc> {
             if !ok {
                 continue;
             }
-            let mut label = pretty(name.strip_prefix("WEAPON_").unwrap_or(name));
+            let mut label = item_name(name);
             let k = seen.entry(label.clone()).or_insert(0);
             *k += 1;
             if *k > 1 {
@@ -1323,7 +1300,7 @@ pub fn parse_2(p: &[u8]) -> Option<TreeDoc> {
             if plan.owned.contains(&h) {
                 continue;
             }
-            let label = label_2(name);
+            let label = item_name(name);
             b.option(&["Add to satchel", &label, "Add"], add_choices(name), format!("{h:08X}"));
             b.info(&["Add to satchel", &label, "Group"], *group);
         }
@@ -1515,11 +1492,11 @@ mod tests {
         // A value kept in another part of the save than the satchel.
         doc.set("/Arthur/Health core", json!(37.5)).unwrap();
         let adds: Vec<String> = view.pointer("/Add to satchel").and_then(Value::as_object).map(|o| o.keys().cloned().collect()).unwrap_or_default();
-        let pick: Vec<&String> = adds.iter().filter(|k| ["Herb Yarrow", "Arrow Fire", "Medicine", "Coffee", "Gold Bar"].contains(&k.as_str())).collect();
+        let pick: Vec<&String> = adds.iter().filter(|k| ["Yarrow", "Fire Arrow", "Health Cure", "Coffee", "Gold Bar"].contains(&k.as_str())).collect();
         for k in &pick {
             let amount = match k.as_str() {
                 "Gold Bar" => "Add 30",
-                k if k.starts_with("Arrow") => "Add 100",
+                k if k.ends_with("Arrow") => "Add 100",
                 _ => "Add 10",
             };
             doc.set(&format!("/Add to satchel/{k}/Add"), json!(amount)).unwrap();
@@ -1538,7 +1515,7 @@ mod tests {
         for k in &pick {
             let (group, q) = match k.as_str() {
                 "Gold Bar" => ("Provisions", 30),
-                k if k.starts_with("Arrow") => ("Ammunition", 100),
+                k if k.ends_with("Arrow") => ("Ammunition", 100),
                 _ => ("Consumables", 10),
             };
             assert_eq!(again.view.pointer(&format!("/{group}/{k}")), Some(&json!(q)), "{name}: added {k}");

@@ -1,0 +1,34 @@
+name = "Mercenaries 2: World in Flames"
+tab = "PMC"
+accent = [180, 110, 40]
+kind = "Mercenaries 2 save"
+markers = ["/tPmcInteriorData/tStockpileQty/money"]
+subtitle = '''<save name>.profile (one file per save, named after it) from Mercenaries 2\SaveGames. Money, fuel and the stock of airstrikes. Close the game first.'''
+tiles = [
+    ["Money", "/tPmcInteriorData/tStockpileQty/money"],
+    ["Fuel", "/tPmcData/nFuel"],
+]
+
+[[sections]]
+title = "Supplies"
+rows = [
+    ["Money", "/tPmcInteriorData/tStockpileQty/money"],
+    ["Fuel", "/tPmcData/nFuel"],
+]
+
+[[sections]]
+title = "Airstrikes"
+rows = [
+    ["Artillery strikes", "/tPmcInteriorData/tStockpileQty/artillery"],
+    ["Rocket artillery", "/tPmcInteriorData/tStockpileQty/rocketartillery"],
+    ["Bombing runs", "/tPmcInteriorData/tStockpileQty/bombingrun"],
+    ["Cluster bombs", "/tPmcInteriorData/tStockpileQty/clusterbomb"],
+    ["Surgical strikes", "/tPmcInteriorData/tStockpileQty/surgicalstrike"],
+    ["Tank busters", "/tPmcInteriorData/tStockpileQty/tankbuster"],
+    ["Bunker busters", "/tPmcInteriorData/tStockpileQty/bunkerbuster"],
+    ["Laser-guided bombs", "/tPmcInteriorData/tStockpileQty/laserguidedbomb"],
+    ["Fuel-air bombs", "/tPmcInteriorData/tStockpileQty/fuelairbomb"],
+    ["Daisy cutters", "/tPmcInteriorData/tStockpileQty/daisycutter"],
+    ["MOAB", "/tPmcInteriorData/tStockpileQty/moab"],
+    ["Combat air patrols", "/tPmcInteriorData/tStockpileQty/combatairpatrol"],
+]

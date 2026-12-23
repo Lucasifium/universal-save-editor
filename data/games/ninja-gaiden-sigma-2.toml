@@ -1,0 +1,14 @@
+name = "Ninja Gaiden Sigma 2"
+tab = "Player"
+accent = [178, 51, 64]
+kind = "Ninja Gaiden Sigma 2 save"
+markers = ["/Player/Essence", "/Player/Karma"]
+subtitle = '''A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence. Close the game first.'''
+tiles = [
+    ["Essence", "/Player/Essence"],
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"

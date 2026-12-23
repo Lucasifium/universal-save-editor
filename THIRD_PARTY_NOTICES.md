@@ -75,6 +75,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Nickeno's Oblivion Converter (Oblivion Remastered `.sav` container layout and the stored-block packing; format notes only, no code copied)](https://github.com/nickeno/oblivion-converter) | nickeno | GPL-3.0 |
 | [ORSE (Oblivion Remastered `.sav` container layout; format notes only, no code copied)](https://github.com/Microb4ek/OblivionRemastered-save-editor-ORSE) | ORSE contributors | MIT |
 | [OpenRCT2 (RollerCoaster Tycoon 2 .SV6 chunk coding, the scrambled cash and the park field positions; the packing is reimplemented, not copied)](https://github.com/OpenRCT2/OpenRCT2) | OpenRCT2 developers | GPL-3.0 |
+| [bitser 1.2 (tags of the LÖVE serialiser's data; no code copied)](https://github.com/gvx/bitser) | Jasmijn Wellner | ISC |
+| [Command & Conquer source code (saved game layouts of Tiberian Dawn, Red Alert and Generals Zero Hour, and Red Alert's public key; no other code copied)](https://github.com/electronicarts) | Electronic Arts | GPL-3.0 |
+| [OpenLoco (Locomotion saved game layout: date, companies and text places; no code copied)](https://github.com/OpenLoco/OpenLoco) | OpenLoco developers | MIT |
 | [OpenXcom (save layout: funds, soldiers, base stores)](https://github.com/OpenXcom/OpenXcom) and [openxcom-save-editor (field names)](https://github.com/aaronjacobs-chelt/openxcom-save-editor) | OpenXcom developers; OpenXCom Save Editor contributors | GPL-3.0; MIT |
 | [xcom2edi (X-COM saved game file layouts, funds in LIGLOB.DAT)](https://github.com/bovine/xcom2edi) | Jeff Lawson | BSD-3-Clause |
 | [Dragon-Age-Inquisition-Save-Format (Dragon Age: Inquisition save layout: file blocks, section order and the inventory, party and plot records, ported)](https://github.com/Jappi88/Dragon-Age-Inquisition-Save-Format) | Jappi88 | GPL-3.0 |
@@ -240,6 +243,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [tqrespec (Titan Quest attribute order)](https://github.com/epinter/tqrespec) | epinter | facts only (file layouts, ids and names), credited |
 | [tl2-save-edit (Torchlight II save scrambling, checksum, hero and item layout)](https://github.com/Scepheo/tl2-save-edit) | Scepheo | facts only (file layouts, ids and names), credited |
 | [fallout-se (Fallout and Fallout 2 save layout; stat, skill, perk, trait, kill and item name tables)](https://github.com/ali-raheem/fallout-se) | Ali Raheem | MIT OR Apache-2.0 (used under MIT) |
+| [fallout2-save-editor (Fallout and Fallout 2 item numbers and names)](https://github.com/efossvold/fallout2-save-editor) | efossvold | GPL-3.0 |
+| [fallout-2-editor (Fallout 2 item numbers and names)](https://github.com/freesalu/fallout-2-editor) | freesalu | MIT |
 | [UELib (Unreal Engine 1 package layout for Deus Ex saves; facts only, no code)](https://github.com/EliotVU/Unreal-Library) | EliotVU | facts only (file layouts), credited |
 | [VolvoWrench (Half-Life / Source save container and map-state layout)](https://github.com/Traderain/VolvoWrench) | Traderain | WTFPL (layout only, no code copied) |
 | [Half-Life SDK and Source SDK 2013 (save field names, weapon ammo types)](https://github.com/ValveSoftware/source-sdk-2013) | Valve | facts only (file layouts, ids and names), credited |
@@ -447,6 +452,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [pirates_savegame_editor (Sid Meier's Pirates! save tables, read for facts)](https://github.com/jlangsdo/pirates_savegame_editor) | Langsdorf | no licence, facts only |
 | [Penumbra: Overture source (limits of health and battery, read for facts)](https://github.com/FrictionalGames/PenumbraOverture) | Frictional Games | GPL-3.0 |
 | [GenomeSDK-R (Risen skill order and stack kinds, read for facts)](https://github.com/AdanosGotoman/GenomeSDK-R) | AdanosGotoman | no licence, facts only |
+| [CnC_Renegade (Command & Conquer: Renegade save layout, read for facts)](https://github.com/electronicarts/CnC_Renegade) | Electronic Arts | GPL-3.0 |
+| [ScummVM Blade Runner engine (Blade Runner save layout)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
 | [Medieval-Dynasty-Save-Editor (Medieval Dynasty item names and save layout)](https://github.com/sopleb/Medieval-Dynasty-Save-Editor) | sopleb | MIT |
 | [SPT-AKI-Profile-Editor (Single Player Tarkov hideout stations and their levels)](https://github.com/SkiTles55/SPT-AKI-Profile-Editor) | Dmitry Khudyakov (SkiTles55) | MIT |
 | [TR-SaveMaster (save layout of the first five Tomb Raider games, read for facts)](https://github.com/JulianOzelRose/TR-SaveMaster) | JulianOzelRose | no licence, facts only |
@@ -506,6 +513,7 @@ Copyright notices of the projects above whose code or tables were used:
 - ttwl-cli-saveedit (Tiny Tina's Wonderlands profile layout, Myth Rank formula, profile SDU limits, hero stats, chaos level and cosmetics list): Copyright (c) 2020-2022 CJ Kucera (cj@apocalyptech.com), Abram Hindle (web@softwareprocess.es). Licensed under Zlib. Altered: rewritten in Rust; the list was trimmed to object paths.
 - Gibbed.Borderlands2 (Borderlands 2 item serial encryption, check and gear codes): Copyright (c) 2019 Rick (rick 'at' gibbed 'dot' us). Licensed under Zlib. Altered: rewritten in Rust.
 - fallout-se (Fallout and Fallout 2 save layout and name tables): Copyright (c) 2026 Ali Raheem. Licensed under MIT OR Apache-2.0.
+- fallout-2-editor (Fallout 2 item numbers and names): Copyright (c) 2020 freesalu. Licensed under MIT.
 - dragon-age-save-editor (Dragon Age: Origins stat ids, approval and campaign ids): Copyright (c) 2026 Aleksei Tovkachev. Licensed under MIT.
 - vampire-survivors-save-editor (Vampire Survivors checksum and number styles): Copyright (c) 2026 chrisdfennell. Licensed under MIT.
 - hxbit (the data format of Dead Cells saves, ported): Copyright (C) 2015-2016 Nicolas Cannasse. Licensed under MIT.
