@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Gods Will Fall: new screen for vigour, strength and speed of every warrior.
+- Ori and the Will of the Wisps: new screen for Spirit Light, ore, health, energy, difficulty, abilities and shards.
+- Muse Dash: new screen for experience and the pieces of every character and elfin.
+- We Happy Few: new screen for everything you carry and the skills you have learned.
+- Ferocious: new screen for cash, health, armor, materials and ammo.
+- Prince of Persia: The Lost Crown: new screen for Time Crystals, Xerxes Coins, potions, amulet slots and upgrades.
 - Cronos: The New Dawn: new screen for Energy, crafting resources and every stack of ammo and healing items.
 - Amnesia: Rebirth: new screen for matchbooks, oil, laudanum and everything else you carry.
 - Amnesia: The Bunker: new screen for health, generator fuel and everything in the bag.

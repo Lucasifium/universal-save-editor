@@ -64281,3 +64281,114 @@ Sanity upgrades
 
 Dark Shrine weapons
 = Оружие Тёмного святилища
+
+*.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons. Close the game first.
+= *.savegame из %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Деньги, здоровье, броня, материалы для создания, патроны в сумке и в оружии. Сначала закройте игру.
+
+Game screen: cash, health, armor, crafting materials, and the ammo in your bag and in your weapons
+= Экран игры: деньги, здоровье, броня, материалы для создания, патроны в сумке и в оружии
+
+PopSaveGame*.AlkSave from Documents\My Games\Prince Of Persia The Lost Crown\Saves. Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades. Close the game first.
+= PopSaveGame*.AlkSave из Documents\My Games\Prince Of Persia The Lost Crown\Saves. Кристаллы времени, монеты Ксеркса, стрелы, лечебные зелья, ячейки амулетов и улучшения. Сначала закройте игру.
+
+Game screen: Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades
+= Экран игры: кристаллы времени, монеты Ксеркса, стрелы, лечебные зелья, ячейки амулетов и улучшения
+
+AutoSave.sav from Documents\We Happy Few\SaveGames\<slot>. The amount and condition of everything you carry or keep in the stash, and the skills you have learned. Close the game first.
+= AutoSave.sav из Documents\We Happy Few\SaveGames\<slot>. Количество и состояние всего, что вы носите или держите в хранилище, и изученные навыки. Сначала закройте игру.
+
+Game screen: the amount and condition of everything you carry or keep in the stash, and the skills you have learned
+= Экран игры: количество и состояние всего, что вы носите или держите в хранилище, и изученные навыки
+
+Rounds loaded, primary weapon
+= Заряжено патронов, основное оружие
+
+Condition, primary weapon
+= Состояние, основное оружие
+
+Rounds loaded, sidearm
+= Заряжено патронов, пистолет
+
+Condition, sidearm
+= Состояние, пистолет
+
+Sargon
+= Саргон
+
+Time Crystals
+= Кристаллы времени
+
+Xerxes Coins
+= Монеты Ксеркса
+
+Azure Damascus Ingots
+= Лазурные дамасские слитки
+
+Soma Tree Petals
+= Лепестки дерева Сома
+
+Sword upgrades
+= Улучшения мечей
+
+Bow upgrades
+= Улучшения лука
+
+Quiver upgrades
+= Улучшения колчана
+
+Healing potion upgrades
+= Улучшения лечебных зелий
+
+Healing effect upgrades
+= Улучшения эффекта лечения
+
+Amulet slots
+= Ячейки амулетов
+
+Holster
+= Кобура
+
+Pneumatic Stash
+= Пневматическое хранилище
+
+*MuseDashSaves.sav from %LOCALAPPDATA%\Steam\MuseDash. Experience and the pieces won for every character and elfin. Close the game first.
+= *MuseDashSaves.sav из %LOCALAPPDATA%\Steam\MuseDash. Опыт и собранные части для каждого персонажа и эльфина. Сначала закройте игру.
+
+Game screen: experience and the pieces won for every character and elfin
+= Экран игры: опыт и собранные части для каждого персонажа и эльфина
+
+Elfins
+= Эльфины
+
+saveFile*.uberstate from %LOCALAPPDATA%\Ori and the Will of The Wisps. Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards. Close the game first.
+= saveFile*.uberstate из %LOCALAPPDATA%\Ori and the Will of The Wisps. Духовный свет, руда горлеков, ключевые камни, здоровье, энергия, сложность, способности и осколки духа. Сначала закройте игру.
+
+Game screen: Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards
+= Экран игры: духовный свет, руда горлеков, ключевые камни, здоровье, энергия, сложность, способности и осколки духа
+
+Spirit Light
+= Духовный свет
+
+Gorlek Ore
+= Руда горлеков
+
+Shard slots
+= Ячейки осколков
+
+DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.
+= DATA из %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Живучесть, сила, скорость и урон от броска у каждого воина. Сначала закройте игру.
+
+Game screen: vigour, strength, speed and throwing damage of every warrior
+= Экран игры: живучесть, сила, скорость и урон от броска у каждого воина
+
+Warriors
+= Воины
+
+Vigour
+= Живучесть
+
+Throw damage
+= Урон от броска
+
+%LOCALAPPDATA%\Ori and the Will of The Wisps
+= %LOCALAPPDATA%\Ori and the Will of The Wisps
