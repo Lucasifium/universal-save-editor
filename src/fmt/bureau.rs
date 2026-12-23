@@ -17,6 +17,8 @@ const DLC: &[u8] = b"D3_";
 /// The longest an agent's record can be between the name and the perks.
 const RECORD: usize = 400;
 const MOST_PERKS: u32 = 64;
+/// In both lists together: a squad has about a dozen.
+const MOST_AGENTS: usize = 200;
 const MOST_EXPERIENCE: i64 = 99_999;
 const MOST: i64 = 999_999;
 
@@ -134,6 +136,9 @@ fn agents(d: &[u8]) -> Option<Vec<Agent>> {
         let mut reads = (perks.saturating_sub(RECORD)..perks.saturating_sub(48)).filter_map(|p| agent(d, p, perks, class));
         let one = reads.next()?;
         if reads.next().is_some() {
+            return None;
+        }
+        if found.len() == MOST_AGENTS {
             return None;
         }
         found.push(one);
