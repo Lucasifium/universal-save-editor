@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Worms Forts: Under Siege: new screen to unlock weapons, missions, maps, hats, flags, gravestones, voices and Fortapedia pages.
+- Worms 3D: new screen to unlock weapons, maps, challenges, game styles, voices and Wormapedia pages.
+- Grand Theft Auto 2: new screen for cash, lives, health, the multiplier and ammo.
+- Agents of Mayhem: new screen for cash, intel, dark matter and tech.
 - Thief (2014): new screen for gold, focus points, arrows, food and poppies.
 - Carnivores 2: new screen for the points that pay for weapons, areas and dinosaurs.
 - Disney Epic Mickey: Rebrushed: new screen for e-tickets, health, paint, thinner, guardians and sketches.

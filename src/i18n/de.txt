@@ -61770,3 +61770,61 @@ Poppies
 
 Mickey
 = Micky
+
+# Agents of Mayhem
+
+aom_save.sf_pc, one file for the whole game. Cash, intel, dark matter and tech. Close the game first.
+= aom_save.sf_pc, eine Datei für das ganze Spiel. Geld, Informationen, Dunkle Materie und Technik. Spiel vorher schließen.
+Game screen: cash, intel, dark matter and tech
+= Spielansicht: Geld, Informationen, Dunkle Materie und Technik
+Agency
+= Agentur
+Dark matter cores
+= Dunkle-Materie-Kerne
+Dark matter shards
+= Dunkle-Materie-Splitter
+Common tech
+= Gewöhnliche Technik
+Rare tech A
+= Seltene Technik A
+Rare tech B
+= Seltene Technik B
+Rare tech C
+= Seltene Technik C
+
+# Grand Theft Auto 2
+
+plyslot0.svg to plyslot7.svg in the player folder, one file per player. Cash, lives, multiplier, health and ammo. Close the game first.
+= plyslot0.svg bis plyslot7.svg im Ordner player, eine Datei je Spieler. Geld, Leben, Multiplikator, Gesundheit und Munition. Spiel vorher schließen.
+Game screen: cash, lives, multiplier, health and ammo
+= Spielansicht: Geld, Leben, Multiplikator, Gesundheit und Munition
+Multiplier
+= Multiplikator
+Electro gun
+= Elektrogewehr
+Electro baton
+= Elektroschlagstock
+Silenced machine gun
+= Schallgedämpftes Maschinengewehr
+Dual pistols
+= Doppelpistolen
+
+# Worms 3D
+
+SaveGame.xom from the game's Data folder. Weapons, maps, challenges and voices. Close the game first.
+= SaveGame.xom aus dem Ordner Data des Spiels. Waffen, Karten, Herausforderungen und Stimmen. Spiel vorher schließen.
+Game screen: weapons, maps, challenges and voices
+= Spielansicht: Waffen, Karten, Herausforderungen und Stimmen
+Gravestones
+= Grabsteine
+Wormapedia
+= Wormapedia
+Fortapedia
+= Fortapedia
+
+# Worms Forts: Under Siege
+
+SaveGame.xom from the game's Data folder. Weapons, missions, maps, hats and flags. Close the game first.
+= SaveGame.xom aus dem Ordner Data des Spiels. Waffen, Missionen, Karten, Hüte und Flaggen. Spiel vorher schließen.
+Game screen: weapons, missions, maps, hats and flags
+= Spielansicht: Waffen, Missionen, Karten, Hüte und Flaggen

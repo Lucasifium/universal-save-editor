@@ -9,7 +9,7 @@ The games below open on a screen of their own (the first tab: *Character*, *Trai
 undo and checksums as everywhere else, and the *Values* and *Tree* tabs still show everything.
 
 <details>
-<summary><strong>#</strong> (6)</summary>
+<summary><strong>#</strong> (7)</summary>
 
 | Game | Screen |
 |---|---|
@@ -19,11 +19,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | 9 Kings | *Kings*: every king's experience and whether it is unlocked, which challenges are open, and the quest and multiplayer modes, from `9KingsSettings.json`. |
 | 9 Monkeys of Shaolin | *Upgrades*: the upgrade points of both players. |
 | 9 Years of Shadows | *Europa*: money, health and magic upgrades, notes, armor and moves. |
+| Worms Forts: Under Siege | *Weapons*, *Missions*, *Maps*, *Hats*, *Flags*, *Gravestones*, *Game styles*, *Voices* and *Fortapedia*: unlock or lock each one |
 
 </details>
 
 <details>
-<summary><strong>A</strong> (55)</summary>
+<summary><strong>A</strong> (56)</summary>
 
 | Game | Screen |
 |---|---|
@@ -34,6 +35,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Age of Empires III | *Home city*: each home city's name, explorer, level, experience and shipment points. |
 | Age of Pirates 2: City of Abandoned Ships | *Captain*: money, level, reputation, health, skills, attributes, the ship, its crew and cargo. |
 | Age of Pirates: Caribbean Tales | *Captain*: money, level, skill points, all eleven skills, the ship and its cargo. |
+| Agents of Mayhem | *Agency*: cash, intel, dark matter shards and cores. *Tech*: common and rare tech |
 | Alien Shooter 2: Conscription and Vengeance | *Soldier*: money, experience, skill points and every skill, saved at the start of each mission. |
 | Aliens: Dark Descent | *Base*: materials, xeno samples, engineers, physicians, tools, medikits, sentry guns, and each marine's experience and lost health, from the save of the Otago or a mission. |
 | Aliens: Fireteam Elite | *Marine*: account level and experience, rank, difficulty, and the level and experience of every class and weapon, from `char.sav`. |
@@ -415,7 +417,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>G</strong> (43)</summary>
+<summary><strong>G</strong> (44)</summary>
 
 | Game | Screen |
 |---|---|
@@ -445,6 +447,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Gothic 3 | *Hero*: gold, level, experience, learning points, life energy, endurance, mana, the six attributes and protection against weapons and elements, also for Forsaken Gods. |
 | Gothic II | *Hero*: experience, learning points, health, mana, strength, dexterity, weapon skills, magic circle and item counts, from the file of the world you are in (`NEWWORLD.SAV` and others). `SAVEDAT.SAV` opens too, with chapter, quest, story and dialogue flags. |
 | Grain Rot | *Stash*: scraps, gold and artifacts, the current day, the dungeon level, and dungeons won and lost, from the host's save. |
+| Grand Theft Auto 2 | *Player*: cash, lives, health and the score multiplier. *Ammo*: all eleven weapons |
 | Grand Theft Auto III | *Player*: money (both copies the game keeps), health, armor, the weapons held with their ammunition, hidden packages, and the statistics (progress, missions, stunt jumps, days, times arrested and died, kills). |
 | Grand Theft Auto III - The Definitive Edition | *Player*: money, hidden packages, infinite sprint, fast reload and free release once busted or wasted. *World*: the clock and weather. *Statistics*. *Unique stunt jumps*: tick each of the twenty. The import and export cars and the rampages are shown. The save keeps no health, armor or weapons. |
 | Grand Theft Auto IV | *Player*: money (both copies the game keeps), health and armor. *Statistics*: progress, missions passed, days, kills, times busted and stunt jumps (hours played is shown only). *Weapons*: the ammunition of each weapon held. |
@@ -1274,7 +1277,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>W</strong> (40)</summary>
+<summary><strong>W</strong> (41)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1312,6 +1315,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | World of Horror | *Unlocks*: unlock every achievement, mystery ending, enemy, event and pantheon entry the way the game itself records them (a plain "yes" unlocks nothing), with the unlock counts, the last run's character, items and mystery board, and the settings in `save.ito`. |
 | World War Z (and Aftermath) | *Survivor*: currency, coins, account level, classes with their skills and prestige, weapons, outfits and rewards, from `user_progression.dat`. *Weapons*: weapon levels, from `user_firearms.dat`. |
 | WorldBox - God Simulator | *World*: every unit's level, experience, health, hunger and ruler stats (diplomacy, intelligence, stewardship, warfare) and traits, the world laws and ages, and every village's stored resources, from `map.wbox`. |
+| Worms 3D | *Weapons*, *Maps*, *Challenges*, *Game styles*, *Voices* and *Wormapedia*: unlock or lock each one |
 | Worms 4 Mayhem | *Shop*: coins, and every weapon, map, hat, voice and other item of the shop |
 | Worms Ultimate Mayhem | *Shop*: coins, and every weapon, map, hat, voice and other item of the shop |
 | WRATH: Aeon of Ruin | *Player*: health, armor, dark armor and the ammunition of every weapon. |

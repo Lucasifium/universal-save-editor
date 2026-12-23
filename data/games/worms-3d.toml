@@ -1,0 +1,39 @@
+name = "Worms 3D"
+tab = "Unlocks"
+accent = [220, 150, 40]
+kind = "Worms 3D save"
+markers = ["/Wormapedia"]
+subtitle = '''SaveGame.xom from the game's Data folder. Weapons, maps, challenges and voices. Close the game first.'''
+tiles = [
+    ["Unlocked", "/Progress/Unlocked"],
+]
+
+[[lists]]
+title = "Weapons"
+path = "/Weapons"
+shape = "map"
+
+[[lists]]
+title = "Maps"
+path = "/Maps"
+shape = "map"
+
+[[lists]]
+title = "Challenges"
+path = "/Challenges"
+shape = "map"
+
+[[lists]]
+title = "Game styles"
+path = "/Game styles"
+shape = "map"
+
+[[lists]]
+title = "Voices"
+path = "/Voices"
+shape = "map"
+
+[[lists]]
+title = "Wormapedia"
+path = "/Wormapedia"
+shape = "map"

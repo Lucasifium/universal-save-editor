@@ -61769,3 +61769,61 @@ Poppies
 
 Mickey
 = Mickey
+
+# Agents of Mayhem
+
+aom_save.sf_pc, one file for the whole game. Cash, intel, dark matter and tech. Close the game first.
+= aom_save.sf_pc, um único arquivo para o jogo todo. Dinheiro, informações, matéria escura e tecnologia. Feche o jogo antes.
+Game screen: cash, intel, dark matter and tech
+= Tela do jogo: dinheiro, informações, matéria escura e tecnologia
+Agency
+= Agência
+Dark matter cores
+= Núcleos de matéria escura
+Dark matter shards
+= Fragmentos de matéria escura
+Common tech
+= Tecnologia comum
+Rare tech A
+= Tecnologia rara A
+Rare tech B
+= Tecnologia rara B
+Rare tech C
+= Tecnologia rara C
+
+# Grand Theft Auto 2
+
+plyslot0.svg to plyslot7.svg in the player folder, one file per player. Cash, lives, multiplier, health and ammo. Close the game first.
+= De plyslot0.svg a plyslot7.svg na pasta player, um arquivo por jogador. Dinheiro, vidas, multiplicador, vida e munição. Feche o jogo antes.
+Game screen: cash, lives, multiplier, health and ammo
+= Tela do jogo: dinheiro, vidas, multiplicador, vida e munição
+Multiplier
+= Multiplicador
+Electro gun
+= Arma elétrica
+Electro baton
+= Cassetete elétrico
+Silenced machine gun
+= Metralhadora silenciada
+Dual pistols
+= Pistolas duplas
+
+# Worms 3D
+
+SaveGame.xom from the game's Data folder. Weapons, maps, challenges and voices. Close the game first.
+= SaveGame.xom da pasta Data do jogo. Armas, mapas, desafios e vozes. Feche o jogo antes.
+Game screen: weapons, maps, challenges and voices
+= Tela do jogo: armas, mapas, desafios e vozes
+Gravestones
+= Lápides
+Wormapedia
+= Wormapedia
+Fortapedia
+= Fortapedia
+
+# Worms Forts: Under Siege
+
+SaveGame.xom from the game's Data folder. Weapons, missions, maps, hats and flags. Close the game first.
+= SaveGame.xom da pasta Data do jogo. Armas, missões, mapas, chapéus e bandeiras. Feche o jogo antes.
+Game screen: weapons, missions, maps, hats and flags
+= Tela do jogo: armas, missões, mapas, chapéus e bandeiras

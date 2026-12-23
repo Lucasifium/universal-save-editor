@@ -61769,3 +61769,61 @@ Poppies
 
 Mickey
 = Mickey
+
+# Agents of Mayhem
+
+aom_save.sf_pc, one file for the whole game. Cash, intel, dark matter and tech. Close the game first.
+= aom_save.sf_pc, un seul fichier pour toute la partie. Argent, renseignements, matière noire et technologie. Fermez d'abord le jeu.
+Game screen: cash, intel, dark matter and tech
+= Écran de jeu : argent, renseignements, matière noire et technologie
+Agency
+= Agence
+Dark matter cores
+= Noyaux de matière noire
+Dark matter shards
+= Éclats de matière noire
+Common tech
+= Technologie commune
+Rare tech A
+= Technologie rare A
+Rare tech B
+= Technologie rare B
+Rare tech C
+= Technologie rare C
+
+# Grand Theft Auto 2
+
+plyslot0.svg to plyslot7.svg in the player folder, one file per player. Cash, lives, multiplier, health and ammo. Close the game first.
+= plyslot0.svg à plyslot7.svg dans le dossier player, un fichier par joueur. Argent, vies, multiplicateur, santé et munitions. Fermez d'abord le jeu.
+Game screen: cash, lives, multiplier, health and ammo
+= Écran de jeu : argent, vies, multiplicateur, santé et munitions
+Multiplier
+= Multiplicateur
+Electro gun
+= Fusil électrique
+Electro baton
+= Matraque électrique
+Silenced machine gun
+= Mitrailleuse silencieuse
+Dual pistols
+= Doubles pistolets
+
+# Worms 3D
+
+SaveGame.xom from the game's Data folder. Weapons, maps, challenges and voices. Close the game first.
+= SaveGame.xom dans le dossier Data du jeu. Armes, cartes, défis et voix. Fermez d'abord le jeu.
+Game screen: weapons, maps, challenges and voices
+= Écran de jeu : armes, cartes, défis et voix
+Gravestones
+= Pierres tombales
+Wormapedia
+= Wormapedia
+Fortapedia
+= Fortapedia
+
+# Worms Forts: Under Siege
+
+SaveGame.xom from the game's Data folder. Weapons, missions, maps, hats and flags. Close the game first.
+= SaveGame.xom dans le dossier Data du jeu. Armes, missions, cartes, chapeaux et drapeaux. Fermez d'abord le jeu.
+Game screen: weapons, missions, maps, hats and flags
+= Écran de jeu : armes, missions, cartes, chapeaux et drapeaux

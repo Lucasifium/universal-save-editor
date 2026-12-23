@@ -1,0 +1,20 @@
+name = "Grand Theft Auto 2"
+tab = "Player"
+accent = [190, 60, 40]
+kind = "Grand Theft Auto 2 save"
+markers = ["/Ammo"]
+subtitle = '''plyslot0.svg to plyslot7.svg in the player folder, one file per player. Cash, lives, multiplier, health and ammo. Close the game first.'''
+tiles = [
+    ["Cash", "/Player/Cash"],
+    ["Lives", "/Player/Lives"],
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"

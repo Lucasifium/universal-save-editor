@@ -61765,3 +61765,61 @@ Poppies
 
 Mickey
 = ミッキー
+
+# Agents of Mayhem
+
+aom_save.sf_pc, one file for the whole game. Cash, intel, dark matter and tech. Close the game first.
+= aom_save.sf_pc。ゲーム全体で 1 ファイルです。現金、情報、ダークマター、テック。先にゲームを閉じてください。
+Game screen: cash, intel, dark matter and tech
+= ゲーム画面: 現金、情報、ダークマター、テック
+Agency
+= エージェンシー
+Dark matter cores
+= ダークマターコア
+Dark matter shards
+= ダークマターの欠片
+Common tech
+= 一般的なテック
+Rare tech A
+= レアテック A
+Rare tech B
+= レアテック B
+Rare tech C
+= レアテック C
+
+# Grand Theft Auto 2
+
+plyslot0.svg to plyslot7.svg in the player folder, one file per player. Cash, lives, multiplier, health and ammo. Close the game first.
+= player フォルダーの plyslot0.svg から plyslot7.svg。プレイヤーごとに 1 ファイルです。現金、残機、倍率、体力、弾薬。先にゲームを閉じてください。
+Game screen: cash, lives, multiplier, health and ammo
+= ゲーム画面: 現金、残機、倍率、体力、弾薬
+Multiplier
+= 倍率
+Electro gun
+= エレクトロガン
+Electro baton
+= スタンバトン
+Silenced machine gun
+= 消音マシンガン
+Dual pistols
+= 2丁拳銃
+
+# Worms 3D
+
+SaveGame.xom from the game's Data folder. Weapons, maps, challenges and voices. Close the game first.
+= ゲームの Data フォルダーにある SaveGame.xom。武器、マップ、チャレンジ、ボイス。先にゲームを閉じてください。
+Game screen: weapons, maps, challenges and voices
+= ゲーム画面: 武器、マップ、チャレンジ、ボイス
+Gravestones
+= 墓石
+Wormapedia
+= Wormapedia
+Fortapedia
+= Fortapedia
+
+# Worms Forts: Under Siege
+
+SaveGame.xom from the game's Data folder. Weapons, missions, maps, hats and flags. Close the game first.
+= ゲームの Data フォルダーにある SaveGame.xom。武器、ミッション、マップ、帽子、旗。先にゲームを閉じてください。
+Game screen: weapons, missions, maps, hats and flags
+= ゲーム画面: 武器、ミッション、マップ、帽子、旗

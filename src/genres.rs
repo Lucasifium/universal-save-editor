@@ -1209,4 +1209,8 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Disney Epic Mickey: Rebrushed", "action"),
     ("Carnivores 2", "shooter"),
     ("Thief (2014)", "action"),
+    ("Agents of Mayhem", "action"),
+    ("Grand Theft Auto 2", "action"),
+    ("Worms 3D", "strategy"),
+    ("Worms Forts: Under Siege", "strategy"),
 ];

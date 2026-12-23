@@ -61772,3 +61772,61 @@ Poppies
 
 Mickey
 = Topolino
+
+# Agents of Mayhem
+
+aom_save.sf_pc, one file for the whole game. Cash, intel, dark matter and tech. Close the game first.
+= aom_save.sf_pc, un solo file per tutta la partita. Contanti, informazioni, materia oscura e tecnologia. Chiudi prima il gioco.
+Game screen: cash, intel, dark matter and tech
+= Schermata di gioco: contanti, informazioni, materia oscura e tecnologia
+Agency
+= Agenzia
+Dark matter cores
+= Nuclei di materia oscura
+Dark matter shards
+= Frammenti di materia oscura
+Common tech
+= Tecnologia comune
+Rare tech A
+= Tecnologia rara A
+Rare tech B
+= Tecnologia rara B
+Rare tech C
+= Tecnologia rara C
+
+# Grand Theft Auto 2
+
+plyslot0.svg to plyslot7.svg in the player folder, one file per player. Cash, lives, multiplier, health and ammo. Close the game first.
+= Da plyslot0.svg a plyslot7.svg nella cartella player, un file per giocatore. Contanti, vite, moltiplicatore, salute e munizioni. Chiudi prima il gioco.
+Game screen: cash, lives, multiplier, health and ammo
+= Schermata di gioco: contanti, vite, moltiplicatore, salute e munizioni
+Multiplier
+= Moltiplicatore
+Electro gun
+= Fucile elettrico
+Electro baton
+= Manganello elettrico
+Silenced machine gun
+= Mitragliatrice silenziata
+Dual pistols
+= Doppie pistole
+
+# Worms 3D
+
+SaveGame.xom from the game's Data folder. Weapons, maps, challenges and voices. Close the game first.
+= SaveGame.xom dalla cartella Data del gioco. Armi, mappe, sfide e voci. Chiudi prima il gioco.
+Game screen: weapons, maps, challenges and voices
+= Schermata di gioco: armi, mappe, sfide e voci
+Gravestones
+= Lapidi
+Wormapedia
+= Wormapedia
+Fortapedia
+= Fortapedia
+
+# Worms Forts: Under Siege
+
+SaveGame.xom from the game's Data folder. Weapons, missions, maps, hats and flags. Close the game first.
+= SaveGame.xom dalla cartella Data del gioco. Armi, missioni, mappe, cappelli e bandiere. Chiudi prima il gioco.
+Game screen: weapons, missions, maps, hats and flags
+= Schermata di gioco: armi, missioni, mappe, cappelli e bandiere

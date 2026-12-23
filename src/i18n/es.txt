@@ -61768,3 +61768,61 @@ Poppies
 
 Mickey
 = Mickey
+
+# Agents of Mayhem
+
+aom_save.sf_pc, one file for the whole game. Cash, intel, dark matter and tech. Close the game first.
+= aom_save.sf_pc, un solo archivo para toda la partida. Efectivo, información, materia oscura y tecnología. Cierra el juego antes.
+Game screen: cash, intel, dark matter and tech
+= Pantalla del juego: efectivo, información, materia oscura y tecnología
+Agency
+= Agencia
+Dark matter cores
+= Núcleos de materia oscura
+Dark matter shards
+= Fragmentos de materia oscura
+Common tech
+= Tecnología común
+Rare tech A
+= Tecnología rara A
+Rare tech B
+= Tecnología rara B
+Rare tech C
+= Tecnología rara C
+
+# Grand Theft Auto 2
+
+plyslot0.svg to plyslot7.svg in the player folder, one file per player. Cash, lives, multiplier, health and ammo. Close the game first.
+= De plyslot0.svg a plyslot7.svg en la carpeta player, un archivo por jugador. Efectivo, vidas, multiplicador, salud y munición. Cierra el juego antes.
+Game screen: cash, lives, multiplier, health and ammo
+= Pantalla del juego: efectivo, vidas, multiplicador, salud y munición
+Multiplier
+= Multiplicador
+Electro gun
+= Arma eléctrica
+Electro baton
+= Porra eléctrica
+Silenced machine gun
+= Ametralladora con silenciador
+Dual pistols
+= Pistolas dobles
+
+# Worms 3D
+
+SaveGame.xom from the game's Data folder. Weapons, maps, challenges and voices. Close the game first.
+= El archivo SaveGame.xom de la carpeta Data del juego. Armas, mapas, desafíos y voces. Cierra el juego antes.
+Game screen: weapons, maps, challenges and voices
+= Pantalla del juego: armas, mapas, desafíos y voces
+Gravestones
+= Lápidas
+Wormapedia
+= Wormapedia
+Fortapedia
+= Fortapedia
+
+# Worms Forts: Under Siege
+
+SaveGame.xom from the game's Data folder. Weapons, missions, maps, hats and flags. Close the game first.
+= El archivo SaveGame.xom de la carpeta Data del juego. Armas, misiones, mapas, sombreros y banderas. Cierra el juego antes.
+Game screen: weapons, missions, maps, hats and flags
+= Pantalla del juego: armas, misiones, mapas, sombreros y banderas

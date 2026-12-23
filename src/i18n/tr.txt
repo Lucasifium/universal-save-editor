@@ -61765,3 +61765,61 @@ Poppies
 
 Mickey
 = Mickey
+
+# Agents of Mayhem
+
+aom_save.sf_pc, one file for the whole game. Cash, intel, dark matter and tech. Close the game first.
+= aom_save.sf_pc, tüm oyun için tek dosya. Nakit, istihbarat, karanlık madde ve teknoloji. Önce oyunu kapat.
+Game screen: cash, intel, dark matter and tech
+= Oyun ekranı: nakit, istihbarat, karanlık madde ve teknoloji
+Agency
+= Ajans
+Dark matter cores
+= Karanlık madde çekirdekleri
+Dark matter shards
+= Karanlık madde parçaları
+Common tech
+= Sıradan teknoloji
+Rare tech A
+= Nadir teknoloji A
+Rare tech B
+= Nadir teknoloji B
+Rare tech C
+= Nadir teknoloji C
+
+# Grand Theft Auto 2
+
+plyslot0.svg to plyslot7.svg in the player folder, one file per player. Cash, lives, multiplier, health and ammo. Close the game first.
+= player klasöründeki plyslot0.svg - plyslot7.svg, oyuncu başına bir dosya. Nakit, canlar, çarpan, sağlık ve mühimmat. Önce oyunu kapat.
+Game screen: cash, lives, multiplier, health and ammo
+= Oyun ekranı: nakit, canlar, çarpan, sağlık ve mühimmat
+Multiplier
+= Çarpan
+Electro gun
+= Elektrikli silah
+Electro baton
+= Elektrikli cop
+Silenced machine gun
+= Susturuculu makineli tüfek
+Dual pistols
+= Çift tabanca
+
+# Worms 3D
+
+SaveGame.xom from the game's Data folder. Weapons, maps, challenges and voices. Close the game first.
+= Oyunun Data klasöründeki SaveGame.xom. Silahlar, haritalar, meydan okumalar ve sesler. Önce oyunu kapat.
+Game screen: weapons, maps, challenges and voices
+= Oyun ekranı: silahlar, haritalar, meydan okumalar ve sesler
+Gravestones
+= Mezar taşları
+Wormapedia
+= Wormapedia
+Fortapedia
+= Fortapedia
+
+# Worms Forts: Under Siege
+
+SaveGame.xom from the game's Data folder. Weapons, missions, maps, hats and flags. Close the game first.
+= Oyunun Data klasöründeki SaveGame.xom. Silahlar, görevler, haritalar, şapkalar ve bayraklar. Önce oyunu kapat.
+Game screen: weapons, missions, maps, hats and flags
+= Oyun ekranı: silahlar, görevler, haritalar, şapkalar ve bayraklar

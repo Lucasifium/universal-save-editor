@@ -62957,3 +62957,61 @@ Poppies
 
 Mickey
 = 미키
+
+# Agents of Mayhem
+
+aom_save.sf_pc, one file for the whole game. Cash, intel, dark matter and tech. Close the game first.
+= aom_save.sf_pc. 게임 전체가 파일 하나입니다. 현금, 정보, 암흑 물질, 테크. 먼저 게임을 종료하세요.
+Game screen: cash, intel, dark matter and tech
+= 게임 화면: 현금, 정보, 암흑 물질, 테크
+Agency
+= 에이전시
+Dark matter cores
+= 암흑 물질 핵
+Dark matter shards
+= 암흑 물질 조각
+Common tech
+= 일반 테크
+Rare tech A
+= 희귀 테크 A
+Rare tech B
+= 희귀 테크 B
+Rare tech C
+= 희귀 테크 C
+
+# Grand Theft Auto 2
+
+plyslot0.svg to plyslot7.svg in the player folder, one file per player. Cash, lives, multiplier, health and ammo. Close the game first.
+= player 폴더의 plyslot0.svg부터 plyslot7.svg까지, 플레이어마다 파일 하나입니다. 현금, 목숨, 배율, 체력, 탄약. 먼저 게임을 종료하세요.
+Game screen: cash, lives, multiplier, health and ammo
+= 게임 화면: 현금, 목숨, 배율, 체력, 탄약
+Multiplier
+= 배율
+Electro gun
+= 전기총
+Electro baton
+= 전기봉
+Silenced machine gun
+= 소음 기관총
+Dual pistols
+= 쌍권총
+
+# Worms 3D
+
+SaveGame.xom from the game's Data folder. Weapons, maps, challenges and voices. Close the game first.
+= 게임의 Data 폴더에 있는 SaveGame.xom. 무기, 맵, 도전 과제, 음성. 먼저 게임을 종료하세요.
+Game screen: weapons, maps, challenges and voices
+= 게임 화면: 무기, 맵, 도전 과제, 음성
+Gravestones
+= 묘비
+Wormapedia
+= Wormapedia
+Fortapedia
+= Fortapedia
+
+# Worms Forts: Under Siege
+
+SaveGame.xom from the game's Data folder. Weapons, missions, maps, hats and flags. Close the game first.
+= 게임의 Data 폴더에 있는 SaveGame.xom. 무기, 임무, 맵, 모자, 깃발. 먼저 게임을 종료하세요.
+Game screen: weapons, missions, maps, hats and flags
+= 게임 화면: 무기, 임무, 맵, 모자, 깃발

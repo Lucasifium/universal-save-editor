@@ -61843,3 +61843,61 @@ Poppies
 
 Mickey
 = 米奇
+
+# Agents of Mayhem
+
+aom_save.sf_pc, one file for the whole game. Cash, intel, dark matter and tech. Close the game first.
+= aom_save.sf_pc，整個遊戲只有一個檔案。現金、情報、暗物質和科技。請先關閉遊戲。
+Game screen: cash, intel, dark matter and tech
+= 遊戲畫面：現金、情報、暗物質和科技
+Agency
+= 特工組織
+Dark matter cores
+= 暗物質核心
+Dark matter shards
+= 暗物質碎片
+Common tech
+= 普通科技
+Rare tech A
+= 稀有科技 A
+Rare tech B
+= 稀有科技 B
+Rare tech C
+= 稀有科技 C
+
+# Grand Theft Auto 2
+
+plyslot0.svg to plyslot7.svg in the player folder, one file per player. Cash, lives, multiplier, health and ammo. Close the game first.
+= player 資料夾中的 plyslot0.svg 至 plyslot7.svg，每名玩家一個檔案。現金、生命、倍數、生命值和彈藥。請先關閉遊戲。
+Game screen: cash, lives, multiplier, health and ammo
+= 遊戲畫面：現金、生命、倍數、生命值和彈藥
+Multiplier
+= 倍數
+Electro gun
+= 電擊槍
+Electro baton
+= 電擊棍
+Silenced machine gun
+= 消音機槍
+Dual pistols
+= 雙持手槍
+
+# Worms 3D
+
+SaveGame.xom from the game's Data folder. Weapons, maps, challenges and voices. Close the game first.
+= 遊戲 Data 資料夾中的 SaveGame.xom。武器、地圖、挑戰和語音。請先關閉遊戲。
+Game screen: weapons, maps, challenges and voices
+= 遊戲畫面：武器、地圖、挑戰和語音
+Gravestones
+= 墓碑
+Wormapedia
+= Wormapedia
+Fortapedia
+= Fortapedia
+
+# Worms Forts: Under Siege
+
+SaveGame.xom from the game's Data folder. Weapons, missions, maps, hats and flags. Close the game first.
+= 遊戲 Data 資料夾中的 SaveGame.xom。武器、任務、地圖、帽子和旗幟。請先關閉遊戲。
+Game screen: weapons, missions, maps, hats and flags
+= 遊戲畫面：武器、任務、地圖、帽子和旗幟
