@@ -2923,6 +2923,35 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Cochez un élément et enregistrez ; Lunais l'aura dès lors. Seul ce qui vous manque encore est listé, et un sort ou un anneau exige d'abord son orbe. Objets et équipement commencent à un exemplaire. Les cartes d'accès et les objets d'histoire ne sont pas proposés.
 
+# src/game_ui/survival.rs
+
+Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
+= Modifier l'argent, les niveaux ou l'XP ne change que la sauvegarde ; le résumé de la liste des sauvegardes se met à jour à la prochaine sauvegarde du jeu.
+
+Every perk is learned already.
+= Tous les avantages sont déjà appris.
+
+Every skill is at 10 already.
+= Toutes les compétences sont déjà à 10.
+
+Gives the ranger shown every perk listed here.
+= Donne au ranger affiché tous les avantages de cette liste.
+
+Learn every perk
+= Apprendre tous les avantages
+
+Perks the ranger already has stay ticked. A perk the game ties to a skill works best once that skill is high enough.
+= Les avantages que le ranger possède déjà restent cochés. Un avantage lié à une compétence est plus utile quand cette compétence est assez élevée.
+
+Ranger HQ
+= QG des rangers
+
+Sets every skill of the ranger shown to 10.
+= Met toutes les compétences du ranger affiché à 10.
+
+Things the party doesn't carry. Set how many to put in the inventory when you save.
+= Objets que le groupe ne porte pas. Indiquez combien en mettre dans l'inventaire à l'enregistrement.
+
 # src/game_ui/kotor.rs
 
 Game screen: the player and party members (attributes, skills, feats, Force powers, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
@@ -16895,9 +16924,6 @@ Items and currencies
 Item names come from the game's data; an item the editor doesn't know yet shows as Item and its number. 999 is the most the editor lets you set.
 = Les noms des objets viennent des données du jeu ; un objet encore inconnu de l'éditeur apparaît comme Item suivi de son numéro. 999 est le maximum que l'éditeur permet.
 
-Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
-= Les objets sont affichés par nom de modèle. Modifier l'argent, les niveaux ou l'XP ne met à jour que la sauvegarde ; le résumé de la liste se met à jour à la prochaine sauvegarde du jeu.
-
 Items by their game resource name. Stack sizes (arrows, potions) and charges (wands) can be changed; items without either show –. Items can't be added here.
 = Objets par nom de ressource du jeu. Les tailles de pile (flèches, potions) et les charges (baguettes) peuvent être modifiées ; les objets sans l'un ni l'autre affichent –. Les objets ne peuvent pas être ajoutés ici.
 
@@ -18093,9 +18119,6 @@ Only the entries this save has are shown. Opening a stag station only unlocks th
 
 Only the host's save counts in a multiplayer game.
 = Dans une partie multijoueur, seule la sauvegarde de l'hôte compte.
-
-Only the skills a ranger has put points in are saved. A skill the editor has no name for shows its number.
-= Seules les compétences où un rôdeur a investi des points sont sauvegardées. Une compétence sans nom dans l'éditeur affiche son numéro.
 
 Only useful if you own the DLC
 = Utile uniquement si vous possédez le DLC

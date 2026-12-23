@@ -766,6 +766,7 @@ pub mod undertale;
 pub mod vampire;
 pub mod valheim;
 pub mod wasteland3;
+pub mod wasteland3_add;
 pub mod xml;
 #[cfg(not(target_arch = "wasm32"))]
 pub mod zomboid;

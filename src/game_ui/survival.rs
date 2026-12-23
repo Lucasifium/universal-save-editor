@@ -4,7 +4,7 @@
 
 use crate::i18n::{tr, trf, tx};
 use super::{cell_grid, columns, fact, fmt_num, hero, panel, select, selection, tabs, Cell, GameCtx};
-use crate::fmt::valheim;
+use crate::fmt::{valheim, wasteland3_add};
 use crate::json_view::pointer_escape;
 use crate::widgets::ListBox;
 use eframe::egui::{self, Color32, RichText, Ui};
@@ -55,8 +55,8 @@ pub fn wasteland3(ui: &mut Ui, cx: &mut GameCtx) {
     let version = cx.text("/Save/Version").map(|v| trf("version {0}", &[&v])).unwrap_or_default();
     let sub: Vec<String> = [place, version].into_iter().filter(|s| !s.is_empty()).collect();
     // Rangers in the party first, then any on the bench.
-    let mut members: Vec<(String, String)> = keys(cx, "/Rangers").into_iter().map(|k| (k.clone(), join("/Rangers", &k))).collect();
-    members.extend(keys(cx, "/Bench").into_iter().map(|k| (trf("{0} (bench)", &[&k]), join("/Bench", &k))));
+    let mut members: Vec<(String, String)> = keys(cx, "/Rangers").into_iter().map(|k| (w3_name(cx, "/Rangers", &k), join("/Rangers", &k))).collect();
+    members.extend(keys(cx, "/Bench").into_iter().map(|k| (trf("{0} (bench)", &[&w3_name(cx, "/Bench", &k)]), join("/Bench", &k))));
     hero(ui, accent, "Wasteland 3", &sub.join("  \u{00B7}  "), |ui| {
         cx.tile(ui, "Money (scrap)", "/Party/Money", accent);
         fact(ui, "Rangers", &members.len().to_string(), accent);
@@ -90,26 +90,10 @@ pub fn wasteland3(ui: &mut Ui, cx: &mut GameCtx) {
                 });
             }
         });
-        let skills = keys(cx, &at("Skills"));
-        if !skills.is_empty() {
-            panel(ui, "Skills", |ui| {
-                columns(ui, 300.0, skills.len(), |ui, i| {
-                    // cap: Wasteland 3 skills stop at 10
-                    cx.capped_attribute(ui, &wasteland3_skill(&skills[i]), &join(&at("Skills"), &skills[i]), 10.0, accent);
-                });
-                ui.weak(tr("Only the skills a ranger has put points in are saved. A skill the editor has no name for shows its number."));
-            });
-        }
-        if let Some(Value::Array(perks)) = cx.get(&at("Perks")).cloned() {
-            let list: Vec<String> = perks.iter().filter_map(Value::as_str).map(str::to_string).collect();
-            if !list.is_empty() {
-                panel(ui, "Perks and quirks", |ui| {
-                    ui.label(RichText::new(list.join(", ")).color(ui.visuals().weak_text_color()));
-                });
-            }
-        }
+        w3_skills(ui, cx, &base, accent);
+        w3_perks(ui, cx, &base);
         if !keys(cx, &at("Equipment")).is_empty() {
-            panel(ui, "Equipped", |ui| amount_rows(ui, cx, &format!("w3_eq{t}"), &at("Equipment"), ""));
+            panel(ui, "Equipped", |ui| w3_items(ui, cx, &format!("w3_eq{t}"), &at("Equipment"), ""));
         }
     }
     if cx.get("/Party/Fame").is_some() || !keys(cx, "/Reputation").is_empty() {
@@ -145,10 +129,134 @@ pub fn wasteland3(ui: &mut Ui, cx: &mut GameCtx) {
         }
         panel(ui, title, |ui| {
             let q = filter(ui, base, tr("Type to filter…"));
-            amount_rows(ui, cx, base, base, &q);
+            w3_items(ui, cx, base, base, &q);
         });
     }
-    ui.weak(tr("Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves."));
+    let groups = keys(cx, "/Add items");
+    if !groups.is_empty() {
+        panel(ui, "Add items", |ui| {
+            let base = join("/Add items", &groups[tabs(ui, "w3_add", &groups).min(groups.len() - 1)]);
+            let q = filter(ui, "w3_add", tr("Type to filter…"));
+            w3_items(ui, cx, &base, &base, &q);
+            ui.weak(tr("Things the party doesn't carry. Set how many to put in the inventory when you save."));
+        });
+    }
+    ui.weak(tr("Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves."));
+}
+
+/// A ranger's name. The save leaves a companion's out, but their background perk has it.
+fn w3_name(cx: &GameCtx, list: &str, key: &str) -> String {
+    if key != "Ranger" && !key.starts_with("Ranger (") {
+        return key.to_string();
+    }
+    let perks = cx.get(&join(&join(list, key), "Perks")).and_then(Value::as_array);
+    let own = perks.into_iter().flatten().filter_map(Value::as_str).find_map(|p| p.strip_prefix("BCK_"));
+    own.map_or_else(|| key.to_string(), wasteland3_add::spaced)
+}
+
+/// Item rows under `base` by name, A to Z.
+fn w3_items(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, query: &str) {
+    let mut rows: Vec<(String, String)> = keys(cx, base)
+        .into_iter()
+        .map(|k| (wasteland3_add::item_name(&k), k))
+        .filter(|(name, k)| query.is_empty() || name.to_lowercase().contains(query) || k.to_lowercase().contains(query))
+        .map(|(name, k)| (name, join(base, &k)))
+        .collect();
+    if rows.is_empty() {
+        ui.weak(tr("Nothing here."));
+        return;
+    }
+    rows.sort_by(|a, b| super::simple::natural_cmp(&a.0, &b.0));
+    super::fit_rows(ui, cx, id, &rows, 80.0, 84.0);
+}
+
+fn w3_skills(ui: &mut Ui, cx: &mut GameCtx, base: &str, accent: Color32) {
+    let (known, new) = (join(base, "Skills"), format!("/Learn{base}/Skills"));
+    let mut rows: Vec<(String, String)> = keys(cx, &known).iter().map(|k| (wasteland3_skill(k), join(&known, k))).collect();
+    rows.extend(keys(cx, &new).iter().map(|k| (wasteland3_skill(k), join(&new, k))));
+    if rows.is_empty() {
+        return;
+    }
+    rows.sort();
+    panel(ui, "Skills", |ui| {
+        columns(ui, 300.0, rows.len(), |ui, i| {
+            // cap: Wasteland 3 skills stop at 10
+            cx.capped_attribute(ui, &rows[i].0, &rows[i].1, 10.0, accent);
+        });
+    });
+    let low: Vec<&String> = rows.iter().map(|r| &r.1).filter(|p| cx.int(p).is_some_and(|v| v < 10)).collect();
+    if super::quick_action(ui, tr("Max every skill"), tr("Sets every skill of the ranger shown to 10."), !low.is_empty(), tr("Every skill is at 10 already.")) {
+        low.into_iter().for_each(|p| cx.set(p, Value::from(10)));
+    }
+}
+
+fn w3_perks(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
+    let Some(Value::Array(list)) = cx.get(&join(base, "Perks")) else { return };
+    // Skill (or kind), perk, and where its tick is kept when it isn't learned yet.
+    let mut rows: Vec<(String, String, Option<String>)> = vec![];
+    let mut traits = vec![];
+    for id in list.iter().filter_map(Value::as_str) {
+        match wasteland3_add::perk_parts(id) {
+            Some((kind, name)) => rows.push((kind.into(), name.into(), None)),
+            None => traits.push(wasteland3_add::spaced(&id[4..])),
+        }
+    }
+    let new = format!("/Learn{base}/Perks");
+    for id in keys(cx, &new) {
+        if let Some((kind, name)) = wasteland3_add::perk_parts(&id) {
+            rows.push((kind.into(), name.into(), Some(join(&new, &id))));
+        }
+    }
+    if rows.is_empty() && traits.is_empty() {
+        return;
+    }
+    rows.sort();
+    let mut kinds: Vec<&str> = rows.iter().map(|r| r.0.as_str()).collect();
+    kinds.dedup();
+    let mut change = None;
+    panel(ui, "Perks and quirks", |ui| {
+        if !traits.is_empty() {
+            ui.label(RichText::new(traits.join(", ")).color(ui.visuals().weak_text_color()));
+            ui.add_space(4.0);
+        }
+        columns(ui, 260.0, kinds.len(), |ui, i| {
+            ui.strong(w3_perk_kind(kinds[i])); // i18n-ok: translated by w3_perk_kind
+            for (_, name, at) in rows.iter().filter(|r| r.0 == kinds[i]) {
+                let name = wasteland3_add::spaced(name);
+                let Some(p) = at else {
+                    ui.add_enabled(false, egui::Checkbox::new(&mut true, name));
+                    continue;
+                };
+                let mut on = cx.get(p) == Some(&Value::Bool(true));
+                let mut text = RichText::new(name);
+                if cx.modified(p) {
+                    super::note_edited(ui);
+                    text = text.color(crate::theme::fg(ui, crate::theme::MODIFIED));
+                }
+                if ui.push_id(p, |ui| ui.checkbox(&mut on, text)).inner.changed() {
+                    change = Some((p.clone(), on));
+                }
+            }
+            ui.add_space(6.0);
+        });
+        ui.weak(tr("Perks the ranger already has stay ticked. A perk the game ties to a skill works best once that skill is high enough."));
+    });
+    if let Some((p, on)) = change {
+        cx.set(&p, Value::Bool(on));
+    }
+    let off: Vec<&String> = rows.iter().filter_map(|r| r.2.as_ref()).filter(|p| cx.get(p) == Some(&Value::Bool(false))).collect();
+    if super::quick_action(ui, tr("Learn every perk"), tr("Gives the ranger shown every perk listed here."), !off.is_empty(), tr("Every perk is learned already.")) {
+        off.into_iter().for_each(|p| cx.set(p, Value::Bool(true)));
+    }
+}
+
+/// The skill a perk belongs to, as its heading.
+fn w3_perk_kind(kind: &str) -> String {
+    match kind {
+        "" => tr("General").into(),
+        k if k.eq_ignore_ascii_case("rangerhq") => tr("Ranger HQ").into(),
+        _ => super::tr_any(&wasteland3_add::spaced(kind)).to_string(),
+    }
 }
 
 // ------------------------------------------------------------------ Valheim
@@ -549,7 +657,6 @@ fn subnautica_blueprints(ui: &mut Ui, cx: &mut GameCtx) {
 }
 
 /// The save keys skills by number ("Skill 250"); this gives the name the game shows.
-/// Numbers from consolelogreece/wasteland-3-save-editor (MIT), `js/metaData.js`.
 fn wasteland3_skill(key: &str) -> String {
     let name = match key.strip_prefix("Skill ").and_then(|n| n.parse::<u32>().ok()) {
         Some(10) => "Automatic Weapons",
