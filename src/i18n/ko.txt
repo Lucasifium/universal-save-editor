@@ -35611,9 +35611,6 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set).
 = JC Denton용 게임 화면: 크레딧, 스킬 포인트, 생체전기 에너지, 신체 부위별 체력, 탄약, 의료 키트 및 기타 아이템 수, 스킬과 증강 레벨(게임이 생략한 값은 설정할 수 없음).
 
-Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet
-= Chao 가든 파일용 게임 화면: 각 Chao의 레벨과 모든 능력치(수영, 비행, 달리기, 파워, 스태미나, 운, 지능)의 포인트. 가든의 체크섬은 다시 기록됩니다. 메인 세이브(링, 엠블럼)는 아직 편집하지 않습니다
-
 Game screen for the level saves (.player); the auto save is unpacked for Value search. Metro Exodus has a Max crafting materials button that fills metal and chemicals to 300 (the Reader and Ranger Hardcore limit; Normal allows more)
 = 레벨 세이브(.player)용 게임 화면: 자동 세이브는 값 검색을 위해 압축 해제됩니다. Metro Exodus에는 금속과 화학물질을 300까지 채우는 제작 재료 최대로 버튼이 있습니다(Reader와 Ranger Hardcore의 한도이며 Normal은 더 많이 허용)
 
