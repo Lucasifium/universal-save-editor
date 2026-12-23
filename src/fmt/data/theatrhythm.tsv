@@ -1,0 +1,563 @@
+# Theatrhythm Final Fantasy: Curtain Call: what, number or place in the slot, name (from game-tools-collection, MIT)
+char	0	Warrior of Light
+char	1	Firion
+char	2	Onion Knight
+char	3	Cecil
+char	4	Kain
+char	5	Bartz
+char	6	Terra
+char	7	Cloud
+char	8	Sephiroth
+char	9	Squall
+char	10	Zidane
+char	11	Tidus
+char	12	Shantotto
+char	13	Vaan
+char	14	Lightning
+char	15	Princess Sarah
+char	16	Minwu
+char	17	Cid
+char	18	Rydia
+char	19	Faris
+char	20	Locke
+char	21	Aerith
+char	22	Seifer
+char	23	Vivi
+char	24	Yuna
+char	25	Prishe
+char	26	Ashe
+char	27	Snow
+char	28	Cosmos
+char	29	Edge
+char	30	Lenna
+char	31	Galuf
+char	32	Celes
+char	33	Edgar
+char	34	Tifa
+char	35	Barret
+char	36	Rinoa
+char	37	Laguna
+char	38	Garnet
+char	39	Eiko
+char	40	Auron
+char	41	Jecht
+char	42	Aphmau
+char	43	Lilisette
+char	44	Balthier
+char	45	Fran
+char	46	Hope
+char	47	Vanille
+char	48	Y'shtola
+char	49	Chaos
+char	50	Ace
+char	51	Machina
+char	52	Rem
+char	53	Ramza
+char	54	Agrias
+char	55	Benjamin
+char	56	Ciaran
+char	57	Yuna #2
+char	58	Rikku
+char	59	Paine
+char	60	Serah
+char	61	Noel
+char	62	Lightning #2
+char	63	Tifa #2
+char	64	Zack
+ability	0	Cure
+ability	1	Cura
+ability	2	Curaga
+ability	3	Full Cure
+ability	4	Chakra Lv1
+ability	5	Chakra Lv2
+ability	6	Chakra Lv3
+ability	7	Pray Lv1
+ability	8	Pray Lv2
+ability	9	Pray Lv3
+ability	10	Auto Potion
+ability	11	Paeon Lv1
+ability	12	Paeon Lv2
+ability	13	Paeon Lv3
+ability	14	Regen Lv1
+ability	15	Regen Lv2
+ability	16	Regen Lv3
+ability	17	Protect Lv1
+ability	18	Protect Lv2
+ability	19	Protect Lv3
+ability	20	Mighty Guard
+ability	21	Elegy Lv1
+ability	22	Elegy Lv2
+ability	23	Elegy Lv3
+ability	24	Mirage Lv1
+ability	25	Mirage Lv2
+ability	26	Mirage Lv3
+ability	27	Blink Lv1
+ability	28	Blink Lv2
+ability	29	Blink Lv3
+ability	30	Brace Lv1
+ability	31	Brace Lv2
+ability	32	Brace Lv3
+ability	33	Invisible Lv1
+ability	34	Invisible Lv2
+ability	35	Invisible Lv3
+ability	36	HP Up Lv1
+ability	37	HP Up Lv2
+ability	38	HP Up Lv3
+ability	39	Strength Up Lv1
+ability	40	Strength Up Lv2
+ability	41	Strength Up Lv3
+ability	42	Magic Up Lv1
+ability	43	Magic Up Lv2
+ability	44	Magic Up Lv3
+ability	45	Agility Up Lv1
+ability	46	Agility Up Lv2
+ability	47	Agility Up Lv3
+ability	48	Luck Up Lv1
+ability	49	Luck Up Lv2
+ability	50	Luck Up Lv3
+ability	51	Stamina Up Lv1
+ability	52	Stamina Up Lv2
+ability	53	Stamina Up Lv3
+ability	54	Spirit Up Lv1
+ability	55	Spirit Up Lv2
+ability	56	Spirit Up Lv3
+ability	57	Wind Rhapsody Lv1
+ability	58	Wind Rhapsody Lv2
+ability	59	Wind Rhapsody Lv3
+ability	60	Forest Nocturne Lv1
+ability	61	Forest Nocturne Lv2
+ability	62	Forest Nocturne Lv3
+ability	63	Earth Blues Lv1
+ability	64	Earth Blues Lv2
+ability	65	Earth Blues Lv3
+ability	66	Sinewy Etude Lv1
+ability	67	Sinewy Etude Lv2
+ability	68	Sinewy Etude Lv3
+ability	69	Mana's Paean Lv1
+ability	70	Mana's Paean Lv2
+ability	71	Mana's Paean Lv3
+ability	72	Hastemarch Lv1
+ability	73	Hastemarch Lv2
+ability	74	Hastemarch Lv3
+ability	75	Fortune's Refrain Lv1
+ability	76	Fortune's Refrain Lv2
+ability	77	Fortune's Refrain Lv3
+ability	78	Mighty March Lv1
+ability	79	Mighty March Lv2
+ability	80	Mighty March Lv3
+ability	81	Spirit's Hymn Lv1
+ability	82	Spirit's Hymn Lv2
+ability	83	Spirit's Hymn Lv3
+ability	84	Hero's Rime Lv1
+ability	85	Hero's Rime Lv2
+ability	86	Hero's Rime Lv3
+ability	87	Cheer Lv1
+ability	88	Cheer Lv2
+ability	89	Cheer Lv3
+ability	90	Dark Lv1
+ability	91	Dark Lv2
+ability	92	Dark Lv3
+ability	93	Sacrifice Lv1
+ability	94	Sacrifice Lv2
+ability	95	Sacrifice Lv3
+ability	96	Berserk Lv1
+ability	97	Berserk Lv2
+ability	98	Berserk Lv3
+ability	99	Fire
+ability	100	Fira
+ability	101	Firaga
+ability	102	Blizzard
+ability	103	Blizzara
+ability	104	Blizzaga
+ability	105	Thunder
+ability	106	Thundara
+ability	107	Thundaga
+ability	108	Aero
+ability	109	Aerora
+ability	110	Aeroga
+ability	111	Tornado
+ability	112	Holy
+ability	113	Meteor
+ability	114	Ultima
+ability	115	Level 5 Flare
+ability	116	Doomsday
+ability	117	Gravity
+ability	118	Focus Lv1
+ability	119	Focus Lv2
+ability	120	Focus Lv3
+ability	121	Brawler Lv1
+ability	122	Brawler Lv2
+ability	123	Brawler Lv3
+ability	124	Chi Blast Lv1
+ability	125	Chi Blast Lv2
+ability	126	Chi Blast Lv3
+ability	127	Counter Lv1
+ability	128	Counter Lv2
+ability	129	Counter Lv3
+ability	130	Spare Change
+ability	131	Added Cut
+ability	132	Lance Lv1
+ability	133	Lance Lv2
+ability	134	Lance Lv3
+ability	135	Weapon Break Lv1
+ability	136	Weapon Break Lv2
+ability	137	Weapon Break Lv3
+ability	138	Shell Lv1
+ability	139	Shell Lv2
+ability	140	Shell Lv3
+ability	141	Armor Break Lv1
+ability	142	Armor Break Lv2
+ability	143	Armor Break Lv3
+ability	144	Cry Lv1
+ability	145	Cry Lv2
+ability	146	Cry Lv3
+ability	147	Boost Lv1
+ability	148	Boost Lv2
+ability	149	Boost Lv3
+ability	150	Scare
+ability	151	Choco Cure
+ability	152	Move-HP Up
+ability	153	Haste Lv1
+ability	154	Haste Lv2
+ability	155	Haste Lv3
+ability	156	Escape Lv1
+ability	157	Escape Lv2
+ability	158	Escape Lv3
+ability	159	Thoroughbred
+ability	160	Vigilance
+ability	161	Dash Lv1
+ability	162	Dash Lv2
+ability	163	Dash Lv3
+ability	164	Calm
+ability	165	Sic Lv1
+ability	166	Sic Lv2
+ability	167	Sic Lv3
+ability	168	Sight Lv1
+ability	169	Sight Lv2
+ability	170	Sight Lv3
+ability	171	Mimic
+ability	172	Bluff
+ability	173	Dualcast
+ability	174	Faith
+ability	175	Item Lore
+ability	176	Soul Voice
+ability	177	Recall
+ability	178	EXP Up Lv1
+ability	179	EXP Up Lv2
+ability	180	EXP Up Lv3
+ability	181	EXP Hound
+ability	182	Treasure Hunter Lv1
+ability	183	Treasure Hunter Lv2
+ability	184	Treasure Hunter Lv3
+ability	185	Steal Lv1
+ability	186	Steal Lv2
+ability	187	Steal Lv3
+ability	188	Class Change
+ability	189	Blood Weapon
+ability	190	Ninjutsu
+ability	191	Soul Shift
+ability	192	Dragoon's Pride
+ability	193	Master Mime
+ability	194	Trance
+ability	195	Omnislash
+ability	197	Lion Heart
+ability	198	Grand Lethal
+ability	199	Blitz Ace
+ability	200	Ancient Magic
+ability	201	Pyroclasm
+ability	202	Omega Weapon
+ability	208	Mirage Dive
+ability	209	Great Gospel
+ability	212	The Sending
+ability	213	The Five Lights
+ability	215	Sovereign Fist
+ability	216	Harmonious Force
+ability	226	Satan Slam
+ability	227	Wishing Star
+ability	228	Desperado
+ability	232	Blitz King
+ability	237	Last Resort
+ability	239	Cleric Stance
+ability	240	Utter Chaos
+ability	241	Cannon Laser
+ability	244	Shout
+ability	245	Hallowed Bolt
+ability	247	Mega Grenade
+ability	248	Soulshot
+ability	249	Trigger Happy
+ability	250	Vajra
+ability	251	Sword Dance
+ability	253	Ultima Arrow
+ability	255	Army of One
+ability	256	Omnislash Ver. 5
+ability	257	Final Heaven
+ability	258	Meteor Shots
+ability	259	Libra Lv1
+ability	260	Libra Lv2
+ability	261	Libra Lv3
+Items	3232	Potion
+Items	3233	Hi-Potion
+Items	3234	X-Potion
+Items	3235	Elixir
+Items	3236	Phoenix Down
+Items	3237	Phoenix Pinion
+Items	3238	Light Curtain
+Items	3239	Hero Drink
+Items	3240	Mog's Amulet
+Items	3241	Ribbon
+Items	3242	Giant's Tonic
+Items	3243	Bacchus's Cider
+Items	3244	Sage's Wisdom
+Items	3245	Hermes Sandals
+Items	3246	Iron Draft
+Items	3247	Saint's Spirit
+Items	3248	Growth Egg
+Items	3249	Miratete's Memoirs
+Items	3250	Molulu's Charm
+Items	3251	Ramuh's Magicite
+Items	3252	Shiva's Magicite
+Items	3253	Ifrit's Magicite
+Items	3254	Odin's Magicite
+Items	3255	Bahamut's Magicite
+Items	3256	Knights' Magicite
+Items	3257	Shuriken
+Items	3258	Fuma Shuriken
+Items	3259	Antarctic Wind
+Items	3260	Bomb Fragment
+Items	3261	Zeus's Wrath
+Items	3262	Brigand's Gloves
+Items	3263	Tantal Greens
+Items	3264	Gysahl Greens
+Items	3265	Sylkis Greens
+Items	3266	Pendant
+Quest Medleys Items	3267	Gysahl Whistle
+Quest Medleys Items	3268	Siren
+Quest Medleys Items	3269	Gnomish Bread
+Quest Medleys Items	3270	Teleport Stone
+Quest Medleys Items	3271	Tent
+Quest Medleys Items	3272	Jeweled Ring
+Quest Medleys Items	3273	Fortune Sphere
+Quest Medleys Items	3274	Gambler's Spirit
+Quest Medleys Items	3275	LevelDown Nut
+Quest Medleys Items	3276	Scapegoat
+Quest Medleys Keys	3277	Crimson Crest Key
+Quest Medleys Keys	3278	Thunder Crest Key
+Quest Medleys Keys	3279	Crystal Crest Key
+Quest Medleys Keys	3280	Dark Crest Key
+Quest Medleys Tickets	3281	Economy Class Ticket
+Quest Medleys Tickets	3282	First Class Ticket
+Ability Scrolls	3283	Curaga Scroll
+Ability Scrolls	3284	Pray Scroll I
+Ability Scrolls	3285	Pray Scroll II
+Ability Scrolls	3286	Pray Scroll III
+Ability Scrolls	3287	Brace Scroll I
+Ability Scrolls	3288	Brace Scroll II
+Ability Scrolls	3289	Brace Scroll III
+Ability Scrolls	3290	Recall Scroll
+Ability Scrolls	3291	EXP Up Scroll I
+Ability Scrolls	3292	EXP Up Scroll II
+Ability Scrolls	3293	EXP Up Scroll III
+Ability Scrolls	3294	EXP Hound Scroll
+Ability Scrolls	3295	Pillager's Tome
+Ability Scrolls	3296	Millionaire's Tome
+Ability Scrolls	3297	Flare Scroll V
+Ability Scrolls	3298	Thief's Tome
+Ability Scrolls	3299	Kupot Nut Recipe
+Ability Scrolls	3300	Runner's Tome
+Ability Scrolls	3301	Cura Scroll
+Ability Scrolls	3302	Mighty Guard Scroll
+Ability Scrolls	3303	Elegy Scroll I
+Ability Scrolls	3304	Elegy Scroll II
+Ability Scrolls	3305	Elegy Scroll III
+Ability Scrolls	3306	Beserk Scroll I
+Ability Scrolls	3307	Beserk Scroll II
+Ability Scrolls	3308	Beserk Scroll III
+Ability Scrolls	3309	Meteor Scroll
+Ability Scrolls	3310	Ultima Scroll
+Ability Scrolls	3311	Doomsday Scroll
+Ability Scrolls	3312	Brawler Scroll I
+Ability Scrolls	3313	Brawler Scroll II
+Ability Scrolls	3314	Brawler Scroll III
+Ability Scrolls	3315	Cry Scroll I
+Ability Scrolls	3316	Cry Scroll II
+Ability Scrolls	3317	Cry Scroll III
+Ability Scrolls	3318	Scare Scroll
+Ability Scrolls	3319	Choco Cure Scroll
+Ability Scrolls	3320	Move-HP Up Scroll
+Ability Scrolls	3321	Libra Scroll I
+Ability Scrolls	3322	Libra Scroll II
+Ability Scrolls	3323	Libra Scroll III
+Shards	3336	Red Shards
+Shards	3337	Indigo Shards
+Shards	3338	Yellow Shards
+Shards	3339	Green Shards
+Shards	3340	Peach Shards
+Shards	3341	Purple Shards
+Shards	3342	Orange Shards
+Shards	3343	Turquoise Shards
+Shards	3344	White Shards
+Shards	3345	Golden Shards
+Shards	3346	Silver Shards
+Shards	3347	Black Shards
+card	13463	001 Warrior of Light
+card	13466	002 Princess Sarah
+card	13469	003 Firion
+card	13472	004 Minwu
+card	13475	005 Onion Knight
+card	13478	006 Cid
+card	13481	007 Cecil
+card	13484	008 Rydia
+card	13487	009 Kain
+card	13490	010 Edge
+card	13493	011 Bartz
+card	13496	012 Faris
+card	13499	013 Lenna
+card	13502	014 Galuf
+card	13505	015 Terra
+card	13508	016 Locke
+card	13511	017 Celes
+card	13514	018 Edgar
+card	13517	019 Cloud
+card	13520	020 Aerith
+card	13523	021 Tifa
+card	13526	022 Barret
+card	13529	023 Sephiroth
+card	13532	024 Squall
+card	13535	025 Seifer
+card	13538	026 Rinoa
+card	13541	027 Laguna
+card	13544	028 Zidane
+card	13547	029 Vivi
+card	13550	030 Garnet
+card	13553	031 Eiko
+card	13556	032 Tidus
+card	13559	033 Yuna
+card	13562	034 Auron
+card	13565	035 Jecht
+card	13568	036 Shantotto
+card	13571	037 Prishe
+card	13574	038 Aphmau
+card	13577	039 Lilisette
+card	13580	040 Vaan
+card	13583	041 Ashe
+card	13586	042 Balthier
+card	13589	043 Fran
+card	13592	044 Lightning
+card	13595	045 Snow
+card	13598	046 Hope
+card	13601	047 Vanille
+card	13604	048 Y'shtola
+card	13607	049 Benjamin
+card	13610	050 Ramza
+card	13613	051 Agrias
+card	13616	052 Yuna #2
+card	13619	053 Rikku
+card	13622	054 Paine
+card	13625	055 Ciaran
+card	13628	056 Tifa #2
+card	13631	057 Zack
+card	13634	058 Cosmos
+card	13637	059 Chaos
+card	13640	060 Ace
+card	13643	061 Machina
+card	13646	062 Rem
+card	13649	063 Serah
+card	13652	064 Noel
+card	13655	065 Lightning #2
+card	13658	066 Chocobo
+card	13661	067 Fat Chocobo
+card	13664	068 Moogle
+card	13667	069 Curtain Call Heroes
+card	13670	070 Chocobo
+card	13673	071 Shiva
+card	13676	072 Ramuh
+card	13679	073 Ifrit
+card	13682	074 Odin
+card	13685	075 Bahamut
+card	13688	076 Knights of the Round
+card	13691	077 Lich
+card	13694	078 Chaos
+card	13697	079 Captain
+card	13700	080 Black Knight
+card	13703	081 Emperor
+card	13706	082 Hein
+card	13709	083 Xande
+card	13712	084 Cloud of Darkness
+card	13715	085 Scarmiglione
+card	13718	086 Cagnazzo
+card	13721	087 Barbariccia
+card	13724	088 Rubicante
+card	13727	089 Golbez
+card	13730	090 Zeromus
+card	13733	091 Objet d'Art
+card	13736	092 Enkidu
+card	13739	093 Gilgamesh
+card	13742	094 Omega
+card	13745	095 Shinryu
+card	13748	096 Exdeath
+card	13751	097 Magitek Armor
+card	13754	098 Ultros
+card	13757	099 Typhon
+card	13760	100 Deathgaze
+card	13763	101 Kefka Palazzo
+card	13766	102 Kefka
+card	13769	103 Reno
+card	13772	104 Ultimate Weapon
+card	13775	105 Diamond Weapon
+card	13778	106 Jenova - SYNTHESIS
+card	13781	107 Safer - Sephiroth
+card	13784	108 Esthar Soldier
+card	13787	109 Gesper
+card	13790	110 PuPu
+card	13793	111 Tonberry King
+card	13796	112 Gigantuar
+card	13799	113 Edea
+card	13802	114 Ultimecia
+card	13805	115 Black Waltz No. 3
+card	13808	116 Ozma
+card	13811	117 Trance Kuja
+card	13814	118 Necron
+card	13817	119 Anima
+card	13820	120 Seymour Natus
+card	13823	121 Braska's Final Aeon
+card	13826	122 Gigas
+card	13829	123 Goobbue
+card	13832	124 The Shadow Lord
+card	13835	125 Eald'narche
+card	13838	126 Bangaa Thief
+card	13841	127 Mandragoras
+card	13844	128 Gabranth
+card	13847	129 The Undying
+card	13850	130 Yiazmat
+card	13853	131 PSICOM Enforcer
+card	13856	132 Manasvin Warmech
+card	13859	133 Orphan
+card	13862	134 Ultima, the High Sera
+card	13865	135 Bahamut SIN
+card	13868	136 Manikin
+card	13871	137 Feral Chaos
+card	13874	138 Colossus
+card	13877	139 Atlas
+card	13880	140 Goblin
+card	13883	141 Green Dragon
+card	13886	142 Iron Giant
+card	13889	143 Ahriman
+card	13892	144 Sand Worm
+card	13895	145 Zu
+card	13898	146 Magic Pot
+card	13901	147 Lamia
+card	13904	148 Tonberry
+card	13907	149 Mover
+card	13910	150 Cactuar
+card	13913	151 Hill Gigas
+card	13916	152 Coeurl
+card	13919	153 Sahagin
+card	13922	154 Adamantoise
+card	13925	155 Bomb
+card	13928	156 King Bomb
+card	13931	157 Malboro
+card	13934	158 Great Malboro
+card	13937	159 Flan
+card	13940	160 Jumbo Flan
+card	13943	161 Behemoth
+card	13946	162 King Behemoth

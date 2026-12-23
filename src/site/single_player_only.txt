@@ -1,7 +1,9 @@
 .hack (PlayStation 2)
 18 Wheels of Steel: Convoy
 18 Wheels of Steel: Haulin' and American Long Haul
+3D Dot Game Heroes (PS3, emulator saves)
 9 Years of Shadows
+ActRaiser (SNES, emulator saves)
 Adrenalin: Extreme Show
 Advance Wars (GBA, emulator saves)
 Against the Storm
@@ -91,6 +93,7 @@ Caravan
 Carmageddon
 Castle Flipper
 Castle on the Coast
+Castlevania (N64, emulator saves)
 Castlevania Advance Collection
 Castlevania Dominus Collection
 Castlevania: Aria of Sorrow (GBA, emulator saves)
@@ -235,6 +238,7 @@ Farming Simulator 2011
 Farming Simulator 2013
 Fast & Furious Spy Racers: Rise of SH1FT3R
 Filthy Lucre
+Final Fantasy (NES, emulator saves)
 Final Fantasy IX
 Final Fantasy IX (PlayStation)
 Final Fantasy Pixel Remaster (I-VI)
@@ -285,6 +289,7 @@ Gladiator Guild Manager
 God of War (2018)
 God of War Ragnarök
 Goemon's Great Adventure (N64, emulator saves)
+Golden Axe Warrior (Master System, emulator saves)
 Golden Sun (GBA, emulator saves)
 Golden Sun: The Lost Age (GBA, emulator saves)
 GoldenEye 007 (N64, emulator saves)
@@ -483,6 +488,7 @@ Mortal Shell
 Mortal Shell II
 Motor Rock
 Mr. Prepper
+Muramasa: The Demon Blade (Wii, decrypted save.dat)
 Mutant Year Zero: Road to Eden
 My Garage
 My Summer Car
@@ -543,6 +549,7 @@ Persona 3 Reload
 Persona 4 Golden
 Persona 5 Royal
 Persona 5 Strikers
+Phantasy Star (Master System, emulator saves)
 Phantom Blade Zero
 Phoenix Point
 Phoenix Wright: Ace Attorney Trilogy
@@ -556,6 +563,10 @@ Plants vs. Zombies (Game of the Year Edition)
 PlayStation 2 memory cards (PCSX2)
 PlayStation memory cards (emulators)
 Pokémon Infinite Fusion
+Pokémon Mystery Dungeon: Explorers of Sky (DS, emulator saves)
+Pokémon Mystery Dungeon: Explorers of Time and Darkness (DS, emulator saves)
+Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team (GBA and DS, emulator saves)
+Pokémon Snap (N64, emulator saves)
 Pokémon Trading Card Game (Game Boy Color, emulator saves)
 Police Force 2
 Postal 2
@@ -574,6 +585,7 @@ Quake
 Quake 4
 Quake II
 Quasimorph
+Quest 64 (N64, emulator saves)
 Rain World
 Ravenous Devils
 Rayman (PlayStation)
@@ -633,9 +645,11 @@ Shadowrun: Hong Kong
 Shape of Dreams
 Shin Megami Tensei: Lucifer's Call (PlayStation 2)
 Shining Force (Genesis, emulator saves)
+Shining Force III (Saturn, emulator saves)
 Shrek 2: The Game
 Sid Meier's Colonization
 Shining Resonance Refrain
+Shining the Holy Ark (Saturn, emulator saves)
 Sid Meier's Pirates!
 Silent Hill (PlayStation)
 Silent Hill 4: The Room
@@ -654,13 +668,18 @@ Sleeping Dogs: Definitive Edition
 Slime Rancher
 Slime Rancher 2
 Solasta: Crown of the Magister
+Solatorobo: Red the Hunter (Nintendo DS, emulator saves)
 Soldier of Fortune II: Double Helix
+Soleil (Genesis, emulator saves)
+Sonic 3 & Knuckles (Genesis, emulator saves)
 Sonic Advance (GBA, emulator saves)
 Sonic Advance 2 (GBA, emulator saves)
 Sonic Advance 3 (GBA, emulator saves)
 Sonic Adventure 2
+Sonic Adventure 2: Battle (GameCube saves)
 Sonic Adventure DX
 Sonic Mania
+Sonic Rush (Nintendo DS, emulator saves)
 South Park: The Stick of Truth
 Space Haven
 Spaceland
@@ -704,10 +723,12 @@ Super Mario 64 (N64, emulator saves)
 Super Mario Bros. Wonder (Switch)
 Super Mario Galaxy (Wii, decrypted GameData.bin)
 Super Mario Galaxy 2 (Wii, decrypted GameData.bin)
+Super Mario Kart (SNES, emulator saves)
 Super Mario Odyssey (Switch)
 Super Mario RPG: Legend of the Seven Stars (SNES, emulator saves)
 Super Mario Sunshine (GameCube saves)
 Super Metroid (SNES, emulator saves)
+Super Punch-Out!! (SNES, emulator saves)
 Super Stunt Spectacular
 Superdimension Neptune VS Sega Hard Girls
 Super Smash Bros. Brawl (Wii saves)
@@ -716,6 +737,7 @@ Supraland Six Inches Under
 Swashbucklers: Blue vs. Grey
 System Shock (1994)
 Tails of Iron
+Tales of Phantasia (PlayStation)
 Tales of Symphonia
 Tales of Vesperia: Definitive Edition
 Tavern Master
@@ -779,6 +801,7 @@ The Wheel of Time
 The Witcher 2: Assassins of Kings
 The Witcher 3
 The Witcher: Enhanced Edition
+Theatrhythm Final Fantasy: Curtain Call (3DS, decrypted saves)
 Theme Hospital
 Thief Gold
 Thief II: The Metal Age
@@ -886,6 +909,7 @@ Yakuza Kiwami 3 & Dark Ties
 Yakuza: Like a Dragon
 Yoku's Island Express
 Yooka-Laylee and the Impossible Lair
+Yoshi's Story (N64, emulator saves)
 Youtubers Life
 Ys VIII: Lacrimosa of DANA
 Ys: The Oath in Felghana
