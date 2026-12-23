@@ -1,0 +1,47 @@
+name = "Minit"
+tab = "Slots"
+accent = [235, 235, 235]
+kind = "JSON"
+markers = ["/vict_runs_mary", "/gamedataslots/0/slot0/hpups/0"]
+subtitle = '''minit_v1.sav from %LOCALAPPDATA%\minitGMS2\minitSaves. Coins, extra hearts, tentacles, runs and new game plus of all three slots, and Mary's mode. Close the game first.'''
+tiles = [
+    ["Coins", "/gamedataslots/0/slot0/coins/0"],
+    ["Extra hearts", "/gamedataslots/0/slot0/hpups/0"],
+    ["Runs", "/gamedataslots/0/slot0/runs/0"],
+]
+
+[[sections]]
+title = "Save slot 1"
+rows = [
+    ["Coins", "/gamedataslots/0/slot0/coins/0"],
+    ["Extra hearts", "/gamedataslots/0/slot0/hpups/0"],
+    ["Tentacles", "/gamedataslots/0/slot0/tents/0"],
+    ["Runs", "/gamedataslots/0/slot0/runs/0"],
+    ["New game plus", "/gamedataslots/0/slot0/plus/0"],
+]
+
+[[sections]]
+title = "Save slot 2"
+rows = [
+    ["Coins", "/gamedataslots/0/slot1/coins/0"],
+    ["Extra hearts", "/gamedataslots/0/slot1/hpups/0"],
+    ["Tentacles", "/gamedataslots/0/slot1/tents/0"],
+    ["Runs", "/gamedataslots/0/slot1/runs/0"],
+    ["New game plus", "/gamedataslots/0/slot1/plus/0"],
+]
+
+[[sections]]
+title = "Save slot 3"
+rows = [
+    ["Coins", "/gamedataslots/0/slot2/coins/0"],
+    ["Extra hearts", "/gamedataslots/0/slot2/hpups/0"],
+    ["Tentacles", "/gamedataslots/0/slot2/tents/0"],
+    ["Runs", "/gamedataslots/0/slot2/runs/0"],
+    ["New game plus", "/gamedataslots/0/slot2/plus/0"],
+]
+
+[[sections]]
+title = "Unlocked"
+rows = [
+    ["Mary's mode", "/vict_unlock_mary/0"],
+]

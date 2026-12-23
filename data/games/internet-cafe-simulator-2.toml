@@ -1,0 +1,50 @@
+name = "Internet Cafe Simulator 2"
+tab = "Café"
+accent = [90, 170, 230]
+kind = "JSON"
+markers = ["/FloatData/=?Key=money/Value", "/IntData/=?Key=totalabilitypoint/Value"]
+subtitle = '''save-data.save from %USERPROFILE%\AppData\LocalLow\<developer>\ICS2. Money, tip box, cash registers, café rating, ability points, abilities, needs and coins. Close the game first.'''
+tiles = [
+    ["Money", "/FloatData/=?Key=money/Value"],
+    ["Ability points", "/IntData/=?Key=totalabilitypoint/Value"],
+    ["Day", "/IntData/=?Key=globaldaycount/Value"],
+]
+
+[[sections]]
+title = "Café"
+rows = [
+    ["Money", "/FloatData/=?Key=money/Value"],
+    ["Tip box", "/FloatData/=?Key=tipboxmoney/Value"],
+    ["Cash register", "/FloatData/=?Key=cashregistertotalmoney/Value"],
+    ["Second cash register", "/FloatData/=?Key=cashregistersecondtotalmoney/Value"],
+    ["Café rating", "/FloatData/=?Key=globalcafepoint/Value"],
+]
+
+[[sections]]
+title = "Abilities"
+rows = [
+    ["Ability points", "/IntData/=?Key=totalabilitypoint/Value"],
+    ["Energy", "/IntData/=?Key=abilityenergy/Value"],
+    ["Strength", "/IntData/=?Key=abilitystrenght/Value"],
+    ["Hunger", "/IntData/=?Key=abilityhunger/Value"],
+    ["Sleep", "/IntData/=?Key=abilitysleepless/Value"],
+    ["Speed", "/IntData/=?Key=abilityspeed/Value"],
+]
+
+[[sections]]
+title = "Needs"
+rows = [
+    ["Energy", "/FloatData/=?Key=playerstatenergy/Value"],
+    ["Hunger", "/FloatData/=?Key=playerstathungery/Value"],
+    ["Sleep", "/FloatData/=?Key=playerstatsleep/Value"],
+]
+
+[[sections]]
+title = "Coins"
+rows = [
+    ["BTC", "/FloatData/=?Key=coinbtc/Value"],
+    ["XRP", "/FloatData/=?Key=coinxrp/Value"],
+    ["EOS", "/FloatData/=?Key=coineos/Value"],
+    ["ADA", "/FloatData/=?Key=coinada/Value"],
+    ["XLM", "/FloatData/=?Key=coinxlm/Value"],
+]

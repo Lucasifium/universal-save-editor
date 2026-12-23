@@ -11,8 +11,9 @@
 //! named leaf values. Every value edited here has a fixed size, so nothing moves.
 //! Layout and names found by reading public saves.
 //!
-//! Mars: War Logs, Bound by Flame and The Technomancer are older games on the same engine. The
-//! first two have a header of 160 bytes, and all three keep the experience in `CharacterState`.
+//! Of Orcs and Men, Mars: War Logs, Bound by Flame and The Technomancer are older games on the
+//! same engine. The first three have a header of 160 bytes, and all of them keep the experience
+//! in `CharacterState`. Of Orcs and Men has two heroes, `orp` and `gop`.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -23,8 +24,10 @@ use std::sync::Arc;
 
 pub const KIND: &str = "GreedFall save";
 
+const ORCS: &str = "Of Orcs and Men save";
+
 /// The older games, with the last `GameStateClassVersion` each one can have.
-const OLDER: [(u32, &str); 3] = [(17, "Mars: War Logs save"), (25, "Bound by Flame save"), (32, "The Technomancer save")];
+const OLDER: [(u32, &str); 4] = [(9, ORCS), (17, "Mars: War Logs save"), (25, "Bound by Flame save"), (32, "The Technomancer save")];
 
 const GZ: usize = 168;
 
@@ -239,6 +242,12 @@ fn pretty_item(id: &str) -> String {
 
 const ATTRIBUTES: [(&str, &str); 6] = [("UsedStrength", "Strength"), ("UsedEndurance", "Endurance"), ("UsedAgility", "Agility"), ("UsedMind", "Mind"), ("UsedIntellect", "Intellect"), ("UsedWillpower", "Willpower")];
 
+/// A number kept as a float, shown without decimals when it has none.
+fn float_kind(p: &Pssg, at: usize) -> Kind {
+    let whole = super::fields::read(p.d, at, Kind::F32, true).and_then(|v| v.as_f64()).is_some_and(|v| v.fract() == 0.0 && v.abs() < 16_777_216.0);
+    if whole { Kind::F32Int } else { Kind::F32 }
+}
+
 /// One character's experience, attribute levels and skill points.
 fn character(p: &Pssg, b: &mut Builder, base: &[&str], actor: Node) -> bool {
     for comp in p.kids(actor) {
@@ -255,9 +264,8 @@ fn character(p: &Pssg, b: &mut Builder, base: &[&str], actor: Node) -> bool {
             b.ranged(&pp, at, kind, lo, hi);
         };
         if let Some((at, _)) = find("Experience") {
-            let whole = super::fields::read(p.d, at, Kind::F32, true).and_then(|v| v.as_f64()).is_some_and(|v| v.fract() == 0.0 && v.abs() < 16_777_216.0);
             // A 32-bit float holds whole numbers exactly up to here.
-            put(b, "Experience", at, if whole { Kind::F32Int } else { Kind::F32 }, 0, 16_777_215);
+            put(b, "Experience", at, float_kind(p, at), 0, 16_777_215);
         }
         // The older games use the same fields for attributes with other names, or not at all.
         let unused = p.text(comp, "id").is_some_and(|i| i.starts_with("CharacterState"));
@@ -279,6 +287,23 @@ fn character(p: &Pssg, b: &mut Builder, base: &[&str], actor: Node) -> bool {
         return true;
     }
     false
+}
+
+/// The orc and the goblin of Of Orcs and Men. Both may have spent less than no skill points,
+/// which leaves them with more to spend.
+fn heroes(p: &Pssg, b: &mut Builder, actors: &[Node]) {
+    const VALUES: [(&str, &str, i64, i64); 6] = [("Experience", "Experience", 0, 16_777_215), ("UsedSkillPoints", "Skill points spent", -999, 999), ("ExtraStrength", "Extra strength", 0, 999), ("ExtraEndurance", "Extra endurance", 0, 999), ("ExtraAgility", "Extra agility", 0, 999), ("ExtraMind", "Extra mind", 0, 999)];
+    for (id, name) in [(b"orp", "Arkail"), (b"gop", "Styx")] {
+        let Some(hero) = actors.iter().find(|a| p.text(**a, "id").is_some_and(|t| t.as_bytes() == id)) else { continue };
+        let state = p.kids(*hero).into_iter().find(|c| p.text(*c, "id").is_some_and(|i| i.starts_with("CharacterState")));
+        let Some(dll) = state.and_then(|c| p.kids(c).into_iter().find(|k| p.name(*k) == "GAMECOMPONENTDLL")) else { continue };
+        let found = leaves(p, dll).0;
+        for (field, label, lo, hi) in VALUES {
+            if let Some((_, ty, at)) = found.iter().find(|l| l.0 == field) {
+                b.ranged(&[name, label], *at, if *ty == "f" { float_kind(p, *at) } else { Kind::I32 }, lo, hi);
+            }
+        }
+    }
 }
 
 /// The (item id, count position) pairs of an `Inventory` component.
@@ -387,10 +412,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let party = state.map(|s| inventory(&p, s)).unwrap_or_default();
     if let Some((_, at)) = party.iter().find(|(id, _)| id.split('#').next() == Some("item_gold")) {
         // Both games on Mars pay with serum, under the same id.
-        let name = if older.is_some_and(|o| o != OLDER[1].1) { "Serum" } else { "Gold" };
+        let name = if older.is_some_and(|o| o != OLDER[2].1) { "Serum" } else { "Gold" };
         b.ranged(&["Party", name], *at, Kind::I32, 0, i32::MAX as i64);
     }
 
+    if older == Some(ORCS) {
+        heroes(&p, &mut b, &actors);
+        return Ok(b.finish(ORCS, Checksum::None));
+    }
     if !character(&p, &mut b, &["Player"], player) {
         return Err("no experience record for the player".into());
     }
@@ -506,7 +535,8 @@ pub(crate) mod tests {
     }
 
     /// A synthetic world: the player, one companion and the shared state with gold and a resin stack.
-    pub fn sample() -> Vec<u8> {
+    /// A database that holds these actors.
+    fn database(actors: &[Vec<u8>]) -> Vec<u8> {
         let mut d = b"PSSG".to_vec();
         w(&mut d, 0);
         w(&mut d, 4);
@@ -531,6 +561,14 @@ pub(crate) mod tests {
                 text(&mut d, n);
             }
         }
+        let lib = node(LIB, &[(TYPE, s("ACTOR"))], &[], actors);
+        d.extend(node(DB, &[], &[], &[lib]));
+        // Padding so the file passes the size check of `looks`.
+        d.extend(vec![0u8; 4096]);
+        d
+    }
+
+    pub fn sample() -> Vec<u8> {
         let mut player = vec![node(GACTOR, &[], &[], &[])];
         player.push(component("ExperienceController_(pla_hero_m(PlayerGameState))", &experience(1000.5, 3)));
         let mut pinv = item("wea_1hs_14c", 1);
@@ -540,12 +578,8 @@ pub(crate) mod tests {
         let mut sinv = item("item_gold", 500);
         sinv.extend(item("ing_resin_red", 12));
         let state = vec![node(GACTOR, &[], &[], &[leaf(FLT, "PlayTimeInSeconds", 7260f32.to_be_bytes()), node(STR, &[(NAME, s("LevelName")), (VALUE, s("lvl_02_south_city.sle"))], &[], &[])]), component("Inventory_(GameState(GameState))", &sinv)];
-        let actors = vec![node(ACTOR, &[(ID, s("pla_hero_m"))], &[], &player), node(ACTOR, &[(ID, s("hum_comp_constantin"))], &[], &comp), node(ACTOR, &[(ID, s("GameState"))], &[], &state)];
-        let lib = node(LIB, &[(TYPE, s("ACTOR"))], &[], &actors);
-        d.extend(node(DB, &[], &[], &[lib]));
-        // Padding so the file passes the size check of `looks`.
-        d.extend(vec![0u8; 4096]);
-        d
+        let actors = [node(ACTOR, &[(ID, s("pla_hero_m"))], &[], &player), node(ACTOR, &[(ID, s("hum_comp_constantin"))], &[], &comp), node(ACTOR, &[(ID, s("GameState"))], &[], &state)];
+        database(&actors)
     }
 
     #[test]
@@ -575,6 +609,23 @@ pub(crate) mod tests {
         assert_eq!(again.view.pointer("/Player/Agility"), Some(&5.into()));
         assert_eq!(again.view.pointer("/Party inventory/02 Ing resin red"), Some(&99.into()));
         assert_eq!(again.view.pointer("/Player/Experience").and_then(|x| x.as_f64()), Some(1000.5));
+    }
+
+    #[test]
+    fn of_orcs_and_men_has_two_heroes() {
+        let hero = |id: &str, xp: f32, spent: i32| {
+            let values = [leaf(FLT, "Experience", xp.to_be_bytes()), leaf(UINT, "UsedSkillPoints", spent.to_be_bytes()), leaf(UINT, "ExtraMind", 4u32.to_be_bytes())];
+            node(ACTOR, &[(ID, s(id))], &[], &[component(&format!("CharacterState_({id}(PlayerGameState))"), &values)])
+        };
+        let state = node(ACTOR, &[(ID, s("GameState"))], &[], &[node(GACTOR, &[], &[], &[leaf(UINT, "GameStateClassVersion", 9u32.to_be_bytes())])]);
+        let mut doc = parse(&database(&[hero("gop", 1580.0, -99), hero("orp", 57240.5, 3), state])).unwrap();
+        assert_eq!(doc.kind_name, ORCS);
+        assert_eq!(doc.view["Styx"], serde_json::json!({"Experience": 1580, "Skill points spent": -99, "Extra mind": 4}));
+        assert_eq!(doc.view["Arkail"]["Experience"], 57240.5);
+        doc.set("/Arkail/Skill points spent", (-5).into()).unwrap();
+        doc.set("/Styx/Experience", 2000.into()).unwrap();
+        let again = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!((&again.view["Arkail"]["Skill points spent"], &again.view["Styx"]["Experience"]), (&(-5).into(), &2000.into()));
     }
 
     #[test]
