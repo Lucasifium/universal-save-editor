@@ -288,8 +288,8 @@ FAQ
 What can't the browser version do?
 = O que a versão para navegador não faz?
 
-<a href="{0}">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Database saves, Flash saves and some compressed saves (Palworld and Hogwarts Legacy among them) need the download.
-= <a href="{0}">A versão para navegador</a> não consegue procurar saves nas suas pastas nem fazer backup deles, então abra o save você mesmo e guarde uma cópia. Salvar baixa o arquivo editado. No Chrome e no Edge ela pode gravar no mesmo arquivo. Depois da primeira visita funciona sem conexão. Saves em banco de dados, saves do Flash e alguns saves compactados (entre eles os de Palworld e Hogwarts Legacy) precisam da versão baixada.
+<a href="{0}">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Database saves, Flash saves, some compressed saves (Palworld and Hogwarts Legacy among them) and files over 512 MB need the download.
+= <a href="{0}">A versão para navegador</a> não consegue procurar saves nas suas pastas nem fazer backup deles, então abra o save você mesmo e guarde uma cópia. Salvar baixa o arquivo editado. No Chrome e no Edge ela pode gravar no mesmo arquivo. Depois da primeira visita funciona sem conexão. Saves em banco de dados, saves do Flash, alguns saves compactados (entre eles os de Palworld e Hogwarts Legacy) e arquivos com mais de 512 MB precisam da versão baixada.
 
 Keep them to single-player. In online or multiplayer modes an edited save can break the game's rules or get your account flagged.
 = Use só no modo para um jogador. Em modos online ou multijogador, um save editado pode quebrar as regras do jogo ou fazer sua conta ser marcada.

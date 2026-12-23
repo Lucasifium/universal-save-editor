@@ -11,6 +11,8 @@ use crate::tree::TreeDoc;
 use std::collections::HashMap;
 use std::sync::{Arc, OnceLock};
 
+pub mod more;
+
 /// Every game here: its key in the table and the save's name.
 pub const GAMES: &[(&str, &str)] = &[
     ("ll", LINKS_AWAKENING),
@@ -32,6 +34,31 @@ pub const GAMES: &[(&str, &str)] = &[
     ("mp2", PARTY2),
     ("ptcg", PTCG),
     ("dkr", DKR),
+    ("ff1", more::FF1),
+    ("smk", more::KART),
+    ("ps", more::PHANTASY),
+    ("spo", more::PUNCH),
+    ("ys", more::YOSHI),
+    ("ysj", more::YOSHI),
+    ("snap", more::SNAP),
+    ("sr", more::RUSH),
+    ("sol", more::discs::SOLATOROBO),
+    ("mura", more::discs::MURAMASA),
+    ("sa2m", more::discs::SONIC),
+    ("sa2c", more::discs::SONIC),
+    ("sf1", more::quests::FORCE),
+    ("sf2", more::quests::FORCE),
+    ("sf3", more::quests::FORCE),
+    ("ark", more::quests::ARK),
+    ("act", more::quests::ACTRAISER),
+    ("gaw", more::quests::WARRIOR),
+    ("cve", more::voyages::CASTLEVANIA),
+    ("cvu", more::voyages::CASTLEVANIA),
+    ("cvj", more::voyages::CASTLEVANIA),
+    ("q64", more::voyages::QUEST),
+    ("s3k", more::voyages::SONIC),
+    ("soleil", more::voyages::SOLEIL),
+    ("top", more::voyages::PHANTASIA),
 ];
 pub const LINKS_AWAKENING: &str = "The Legend of Zelda: Link's Awakening save";
 pub const DKC: &str = "Donkey Kong Country save";
@@ -53,7 +80,7 @@ pub const PARTY2: &str = "Mario Party 2 save";
 pub const PTCG: &str = "Pokémon Trading Card Game save";
 pub const DKR: &str = "Diddy Kong Racing save";
 
-struct Row {
+pub struct Row {
     group: &'static str,
     name: &'static str,
     at: usize,
@@ -281,7 +308,7 @@ fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
             let good = |at: usize| has(d, at + 0x1903, &kirby_sum(d, at));
             [0, 0x12].map(used).into_iter().find(|u| !u.is_empty() && u.iter().all(|&(_, at)| good(at))).unwrap_or_default().into_iter().map(|(s, at)| (name(s), at)).collect()
         }
-        _ => vec![],
+        _ => more::slots(key, d),
     }
 }
 
@@ -289,7 +316,7 @@ fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
 const CREW: &[&str] = &["Vyse", "Aika", "Fina", "Drachma", "Enrique", "Gilder"];
 
 /// The columns of a group: the save slots, or the party where the values are a character's.
-fn columns(key: &str, group: &str, slots: &[(String, usize)]) -> Vec<(String, usize)> {
+fn columns(key: &str, group: &str, d: &[u8], slots: &[(String, usize)]) -> Vec<(String, usize)> {
     if key == "soa" && ["Characters", "Magic", "Equipment"].contains(&group) {
         return CREW.iter().enumerate().map(|(i, name)| (name.to_string(), slots[0].1 + i * 0x5C)).collect();
     }
@@ -299,7 +326,7 @@ fn columns(key: &str, group: &str, slots: &[(String, usize)]) -> Vec<(String, us
     if key == "mp2" && group == "Wins" {
         return ["Mario", "Luigi", "Peach", "Yoshi", "Wario", "DK"].iter().enumerate().map(|(i, name)| (name.to_string(), i)).collect();
     }
-    slots.to_vec()
+    more::columns(key, group, d, slots).unwrap_or_else(|| slots.to_vec())
 }
 
 /// Where an item lies in a bag of Skies of Arcadia Legends (id and count, then a spare byte; an
@@ -315,25 +342,45 @@ fn game(d: &[u8]) -> Option<(&'static str, &'static str, Vec<(String, usize)>)> 
 }
 
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
+    match more::inner(d) {
+        Some((inner, put)) => read_save(&inner, Some((d, put))),
+        None => read_save(d, None),
+    }
+}
+
+/// `outer` is the whole file and how the save goes back into it, where the save is a part of one.
+fn read_save(d: &[u8], outer: Option<(&[u8], super::fields::Wrap)>) -> Option<TreeDoc> {
     let (key, kind, slots) = game(d)?;
     let mut b = Builder::new(d);
+    if let Some((outer, put)) = outer {
+        b.inside(outer, put);
+    }
+    if key == "spo" {
+        b.agree_by(more::same_career);
+    }
     for r in tables().rows.get(key)? {
         if key == "dkr" && r.group == "Unlocks" && d[0x78] == 0xFF {
             // The options were never written.
             continue;
         }
-        for (column, base) in &columns(key, r.group, &slots) {
+        for (column, base) in &columns(key, r.group, d, &slots) {
             // Resident Evil Zero's items and their amounts share a list.
             let path = match (key, r.group) {
                 ("re0", "Items") => [r.group, r.name, "Item"],
                 ("re0", "Amounts") => ["Items", r.name, "Amount"],
-                _ => [r.group, r.name, column.as_str()],
+                // So do the times and the drivers of Super Mario Kart.
+                ("smk", "Records") => ["Records", r.name, "Time"],
+                ("smk", "Drivers") => ["Records", r.name, "Driver"],
+                _ => more::discs::place(key, r.group, r.name, column).unwrap_or([r.group, r.name, column.as_str()]),
             };
             // The base is behind the file's start where a region's save begins earlier.
             let at = base.wrapping_add(r.at);
             if r.kind == "inv" {
                 let n = in_bag(d, at, r.step, r.lo as u16).map_or(0, |p| i64::from(d[p + 2]));
                 b.count(&path, n, 0, r.hi.max(n), format!("bag:{at}:{}:{}", r.step, r.lo));
+                continue;
+            }
+            if more::value(&mut b, r, &path, at, *base, d) {
                 continue;
             }
             let kind = match r.kind.trim_start_matches(|c: char| c == 'x' || c.is_ascii_digit()) {
@@ -346,7 +393,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
                 "c8" => Kind::Bcd8,
                 _ => Kind::U8,
             };
-            b.big_endian = r.kind.contains(['U', 'I', 'C']);
+            b.big_endian = r.kind.contains(['U', 'I', 'C']) && !more::discs::little(key, d);
             let Some(raw) = super::fields::read(d, at, kind, b.big_endian).and_then(|v| v.as_i64()) else { continue };
             match r.kind {
                 // Ten of these make a coin.
@@ -482,7 +529,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             }
             seal(d, "mp2", &[0]);
         }),
-        _ => Checksum::Custom(seal_all),
+        _ => more::seal_of(key).unwrap_or(Checksum::Custom(seal_all)),
     };
     Some(b.finish_with(kind, sums, Some(post)).with_note(crate::i18n::tx("Close the emulator first.")))
 }
@@ -493,6 +540,10 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
         let kind = parts.next().unwrap_or_default();
         let mut number = || parts.next().and_then(|n| n.parse::<usize>().ok());
         let Some(at) = number() else { continue };
+        if let Some(done) = more::change(d, kind, at, tag.rsplit(':').next().and_then(|n| n.parse().ok()), value) {
+            done?;
+            continue;
+        }
         match kind {
             "bag" => {
                 let (Some(places), Some(id)) = (number(), number()) else { continue };
@@ -698,6 +749,9 @@ mod tests {
 
     /// A small save of a game with one slot in use, sealed.
     fn sample(key: &str) -> Vec<u8> {
+        if more::seal_of(key).is_some() {
+            return more::sample(key);
+        }
         let mut d = vec![0; if key == "wl4" { 0x8000 } else if key.starts_with("sa") { 0x10000 } else { 0x2000 }];
         match key {
             "ll" => {
@@ -803,12 +857,22 @@ mod tests {
             })
         };
         let mut all = parse(d).unwrap();
-        let mut want = vec![];
+        let (mut want, mut skipped) = (vec![], 0);
         let step = paths.len() / 60 + 1;
         for (i, (p, v)) in paths.iter().enumerate() {
+            // A career with nobody beaten has no wins to change.
+            skipped += usize::from(doc.kind_name == more::PUNCH && p.contains("/Wins/") && doc.range(p).is_none());
+            // Everything worn is only shown.
+            let shown = [more::quests::FORCE, more::quests::ARK, more::quests::ACTRAISER, more::voyages::SONIC, more::voyages::PHANTASIA].contains(&doc.kind_name.as_str()) && !doc.editable.contains_key(p);
+            skipped += usize::from(shown);
             let Some(new) = other(p, v) else { continue };
-            all.set(p, new.clone()).unwrap();
-            want.push((p, new.clone()));
+            // The items of Phantasy Star share the room of one bag, a career starts over with nobody beaten, and a Chao with a color is no jewel.
+            let shared = doc.kind_name == more::PHANTASY && p.contains("tems/") || doc.kind_name == more::voyages::QUEST && p.starts_with("/Items/") || doc.kind_name == more::PUNCH && p.contains("/Last opponent beaten/") || p.starts_with("/Looks/") && p.ends_with("/Jewel");
+            if !shared {
+                all.set(p, new.clone()).unwrap();
+                want.push((p, new.clone()));
+            }
+            skipped += usize::from(shared);
             if i % step > 0 {
                 continue;
             }
@@ -816,9 +880,11 @@ mod tests {
             one.set(p, new.clone()).unwrap();
             let back = parse(&one.to_bytes().unwrap()).unwrap_or_else(|| panic!("{what} {p}"));
             assert_eq!(back.view.pointer(p), Some(&new), "{what} {p}");
+            assert!(one.agrees_with(&back), "{what} {p}");
         }
-        assert!(want.len() * 10 > paths.len() * 9, "{what}: {} of {}", want.len(), paths.len());
+        assert!((want.len() + skipped) * 10 > paths.len() * 9, "{what}: {} of {}", want.len(), paths.len());
         let back = parse(&all.to_bytes().unwrap()).unwrap();
+        assert!(all.agrees_with(&back), "{what} all");
         for (p, new) in want {
             assert_eq!(back.view.pointer(p), Some(&new), "{what} all, {p}");
         }
@@ -830,6 +896,19 @@ mod tests {
             let d = sample(key);
             assert_eq!(game(&d).map(|g| g.1), Some(*kind), "{key}");
             edits(&d, key);
+        }
+    }
+
+    /// A row of a common kind is always there, whatever its value.
+    #[test]
+    fn no_row_goes_missing() {
+        for &(key, _) in GAMES {
+            let d = sample(key);
+            let doc = parse(&d).unwrap();
+            let shown: std::collections::HashSet<&str> = doc.view.as_object().unwrap().values().filter_map(|g| g.as_object()).flat_map(|g| g.iter().flat_map(|(row, cols)| std::iter::once(row.as_str()).chain(cols.as_object().into_iter().flatten().map(|c| c.0.as_str())))).collect();
+            let plain = |k: &str| ["u", "U", "i", "I", "b", "c", "C", "n", "shown"].iter().any(|p| k.strip_prefix(p).is_some_and(|n| !n.is_empty() && n.bytes().all(|b| b.is_ascii_digit() || b == b'.')));
+            let gone: Vec<&str> = tables().rows[key].iter().filter(|r| plain(r.kind) && !shown.contains(r.name)).map(|r| r.name).collect();
+            assert!(gone.is_empty(), "{key}: {gone:?}");
         }
     }
 
@@ -850,6 +929,30 @@ mod tests {
         assert_eq!((s[0xE], s[0xF], s[0x13] & 0x3F), (3 << 1, 2 << 2, 1 << 3 | 1));
         assert_eq!(u16::from_be_bytes([s[0x12], s[0x13]]) >> 6 & 15, 1);
         assert_eq!((s[0xC] & 7, s[0xD]), (1, 0));
+    }
+
+    #[test]
+    fn a_shorter_boxing_career_drops_what_came_after() {
+        let d = sample("spo");
+        let row = |doc: &TreeDoc, p: &str| doc.view.pointer(p).cloned();
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Best times/Bald Bull/Slot 1", 4321.into()).unwrap();
+        doc.set("/Career/Last opponent beaten/Slot 1", "Gabby Jay".into()).unwrap();
+        doc.set("/Career/Wins/Slot 1", 5.into()).unwrap();
+        let back = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert!(doc.agrees_with(&back));
+        assert_eq!((row(&back, "/Career/Wins/Slot 1"), row(&back, "/Best times/Bald Bull/Slot 1")), (Some(5.into()), None));
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Career/Last opponent beaten/Slot 1", "Nobody yet".into()).unwrap();
+        let new = doc.to_bytes().unwrap();
+        let back = parse(&new).unwrap();
+        assert!(doc.agrees_with(&back) && !back.editable.contains_key("/Career/Wins/Slot 1"));
+        assert_eq!(new[0x118], 0xFF);
+        let mut doc = parse(&new).unwrap();
+        doc.set("/Career/Last opponent beaten/Slot 1", "Bear Hugger".into()).unwrap();
+        let back = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert!(doc.agrees_with(&back));
+        assert_eq!(row(&back, "/Career/Wins/Slot 1"), Some(2.into()));
     }
 
     /// A file that ends right after the marks of a game's slots.
@@ -892,17 +995,17 @@ mod tests {
                     continue;
                 }
                 let d = std::fs::read(f.path()).unwrap();
-                let Some((_, kind, _)) = game(&d) else { continue };
+                let inner = more::inner(&d).map_or_else(|| d.clone(), |i| i.0);
+                let Some((key, kind, slots)) = game(&inner) else { continue };
                 let name = f.path().display().to_string();
                 let out = parse(&d).unwrap().to_bytes().unwrap();
                 if out != d {
                     println!("{name}: an unchanged save differs in {} bytes", out.iter().zip(&d).filter(|(a, b)| a != b).count());
                 }
-                let (key, _, slots) = game(&d).unwrap();
-                let mut sealed = d.clone();
+                let mut sealed = inner.clone();
                 let step = [("dkc2", 0x2A8), ("dkc3", 0x28A)].into_iter().find(|s| s.0 == key).map_or(1, |s| s.1);
                 seal(&mut sealed, key, &slots.iter().map(|s| s.1 / step * step).collect::<Vec<_>>());
-                let n = sealed.iter().zip(&d).filter(|(a, b)| a != b).count();
+                let n = sealed.iter().zip(&inner).filter(|(a, b)| a != b).count();
                 if n > 0 {
                     println!("{name}: {n} counts or sums differ");
                 }

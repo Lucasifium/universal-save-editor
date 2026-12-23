@@ -1,5 +1,6 @@
 //! Nintendo 64 Controller Pak images (`.mpk`: one 32 KiB pak, or four of them in 128 KiB; or an
-//! emulator's combined `.srm`, whose first pak starts at 0x800). A pak is 128 pages of 256
+//! emulator's combined `.srm`, whose first pak starts at 0x800; or a DexDrive's `.n64`, with 0x1040
+//! bytes in front). A pak is 128 pages of 256
 //! bytes: page 0 holds the ID block, pages 1-2 the page chain table, pages 3-4 the sixteen
 //! notes (game code, publisher, first page). Saves of games that keep their data on the pak
 //! are read from, and written back to, the pages of their notes.
@@ -13,6 +14,8 @@ pub fn base(d: &[u8]) -> Option<usize> {
     let b = match d.len() {
         0x8000 | 0x2_0000 => 0,
         296_960 => 0x800,
+        // A DexDrive puts a header of its own in front.
+        0x9040 | 0x2_1040 if d.starts_with(b"123-456-STD") => 0x1040,
         _ => return None,
     };
     let o = b + 0x20;
