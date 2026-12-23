@@ -141,7 +141,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             }
             let adr = format!("{driver}/adr");
             ui.horizontal(|ui| {
-                cx.label(ui, "ADR classes (bitmask 0\u{2013}63)", &adr);
+                cx.label(ui, "ADR classes (0\u{2013}63)", &adr);
                 cx.editor(ui, &adr, 60.0);
             });
             if super::quick_button(ui, tr("Max all skills"), "") {
