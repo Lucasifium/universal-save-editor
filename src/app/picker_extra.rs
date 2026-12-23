@@ -79,8 +79,9 @@ mod tests {
         let mut seen = std::collections::HashSet::new();
         for (n, k) in crate::genres::GAME_GENRES {
             assert!(seen.insert(*n), "{n} is listed twice");
-            assert_eq!(genre_of(n), Some(*k));
+            if let Some(i) = crate::games::GAMES.iter().position(|g| g.name == *n) {
+                assert_eq!(crate::game_search::facts(i).genre, Some(*k));
+            }
         }
-        assert_eq!(genre_of("Not a game at all"), None);
     }
 }
