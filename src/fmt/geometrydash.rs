@@ -3,6 +3,9 @@
 //! (`<k>key</k><i>1</i><s>text</s><r>0.5</r><t /><d>…</d>`). Layout as documented by the MIT
 //! GD-Save-Tools and gmdkit projects; the code here is written fresh.
 //!
+//! `valueKeeper` holds one entry for each icon unlocked (`i_5` = 1 is cube 5). They are shown as a
+//! list of numbers for each kind of icon, under the version whose icons can be added.
+//!
 //! The list is read into a tree whose values are patched in place in the text, so everything
 //! the screen doesn't touch is written back as it was.
 
@@ -10,12 +13,29 @@ use crate::tree::{child, num, plain_decimal, text_to_value, value_to_text, Backe
 use base64::engine::{general_purpose::GeneralPurposeConfig, DecodePaddingMode, GeneralPurpose};
 use base64::{alphabet, Engine};
 use serde_json::{Map, Value};
-use std::collections::HashMap;
+use std::collections::{BTreeSet, HashMap, HashSet};
 use std::io::{Read, Write};
 
 pub const KIND: &str = "Geometry Dash save";
 
 const B64: GeneralPurpose = GeneralPurpose::new(&alphabet::URL_SAFE, GeneralPurposeConfig::new().with_decode_padding_mode(DecodePaddingMode::Indifferent));
+
+/// The kinds of icons: the name shown, the start of its entries, and how many there are in 2.1 and
+/// in 2.2.
+const ICONS: [(&str, &str, i64, i64); 9] = [
+    ("Cubes", "i", 142, 485),
+    ("Ships", "ship", 51, 169),
+    ("Balls", "ball", 43, 118),
+    ("UFOs", "bird", 35, 149),
+    ("Waves", "dart", 35, 96),
+    ("Robots", "robot", 26, 68),
+    ("Spiders", "spider", 17, 69),
+    ("Swings", "swing", 0, 43),
+    ("Jetpacks", "jetpack", 0, 8),
+];
+/// 2.1 ended at `binaryVersion` 35; everything later is 2.2.
+const V22: i64 = 36;
+const KEEPER: &str = "/valueKeeper";
 
 fn is_b64(b: u8) -> bool {
     b.is_ascii_alphanumeric() || matches!(b, b'-' | b'_' | b'=')
@@ -35,7 +55,7 @@ pub fn open(data: &[u8]) -> Option<Vec<u8>> {
     }
     let packed = B64.decode(body).ok()?;
     let mut plain = Vec::new();
-    flate2::read::GzDecoder::new(packed.as_slice()).read_to_end(&mut plain).ok()?;
+    flate2::read::GzDecoder::new(packed.as_slice()).take(1 << 29).read_to_end(&mut plain).ok()?;
     let head = &plain[..plain.len().min(200)];
     (crate::fmt::find_bytes(head, b"<plist").is_some() && looks(std::str::from_utf8(&plain).ok()?)).then_some(plain)
 }
@@ -90,6 +110,38 @@ struct Span {
 struct GdBackend {
     raw: Vec<u8>,
     spans: Vec<Span>,
+    /// The lists of icons are the leaves after the spans.
+    icons: Vec<Icons>,
+    keeper: Keeper,
+    /// The tags are the short ones (`<k>` rather than `<key>`).
+    short: bool,
+}
+
+/// The unlocked icons of one kind.
+#[derive(Clone, Debug)]
+struct Icons {
+    prefix: &'static str,
+    /// How many the game has.
+    most: i64,
+    /// Those in the save: the number and where its entry is.
+    have: Vec<(i64, usize, usize)>,
+}
+
+impl Icons {
+    fn numbers(&self) -> Vec<i64> {
+        let mut n: Vec<i64> = self.have.iter().map(|h| h.0).collect();
+        n.sort_unstable();
+        n
+    }
+}
+
+/// `valueKeeper` in the text: its entries, and where one more goes.
+#[derive(Clone, Debug, Default)]
+struct Keeper {
+    entries: Vec<(String, usize, usize)>,
+    end: usize,
+    /// It is an empty tag, `<d />`, from here to `end`.
+    empty: Option<usize>,
 }
 
 fn escape(s: &str) -> String {
@@ -129,22 +181,62 @@ impl GdBackend {
     }
 }
 
+impl GdBackend {
+    fn icon_list(&self, leaf: usize) -> Option<&Icons> {
+        self.icons.get(leaf.checked_sub(self.spans.len())?)
+    }
+}
+
 impl Backend for GdBackend {
-    fn normalize(&self, _leaf: usize, v: Value) -> Value {
-        plain_decimal(v)
+    fn normalize(&self, leaf: usize, v: Value) -> Value {
+        match v {
+            Value::Array(mut a) if self.icon_list(leaf).is_some() => {
+                a.sort_by_key(|n| n.as_i64());
+                a.dedup();
+                Value::Array(a)
+            }
+            v => plain_decimal(v),
+        }
     }
 
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut p = Patches::default();
+        let mut new = String::new();
         for (leaf, v) in changes {
+            if let Some(icons) = self.icon_list(*leaf) {
+                let want: BTreeSet<i64> = v.as_array().into_iter().flatten().filter_map(Value::as_i64).collect();
+                for (_, from, to) in icons.have.iter().filter(|h| !want.contains(&h.0)) {
+                    p.add(*from, *to, vec![]);
+                }
+                let (key, text) = if self.short { ("k", "s") } else { ("key", "string") };
+                let have: BTreeSet<i64> = icons.have.iter().map(|h| h.0).collect();
+                for n in want.difference(&have) {
+                    new += &format!("<{key}>{}_{n}</{key}><{text}>1</{text}>", icons.prefix);
+                }
+                continue;
+            }
             let text = self.text_for(*leaf, v)?;
             let s = &self.spans[*leaf];
             p.add(s.start, s.end, format!("<{0}>{1}</{0}>", s.tag, escape(&text)).into_bytes());
+        }
+        if !new.is_empty() {
+            let Keeper { end, empty, .. } = self.keeper;
+            match empty {
+                Some(at) => {
+                    let tag = if self.short { "d" } else { "dict" };
+                    p.add(at, end, format!("<{tag}>{new}</{tag}>").into_bytes());
+                }
+                None => p.add(end, end, new.into_bytes()),
+            }
         }
         p.apply(&self.raw)
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
+        if let Some(icons) = self.icon_list(leaf) {
+            let known = |n: &Value| n.as_i64().is_some_and(|n| (1..=icons.most).contains(&n) || icons.have.iter().any(|h| h.0 == n));
+            return if v.as_array().is_some_and(|a| a.iter().all(known)) { Ok(()) } else { Err(crate::i18n::tr("The game has nothing with that name here.").into()) };
+        }
         self.text_for(leaf, v).map(|_| ())
     }
 
@@ -169,6 +261,7 @@ struct P<'a> {
     spans: Vec<Span>,
     editable: HashMap<String, usize>,
     depth: usize,
+    keeper: Keeper,
 }
 
 impl<'a> P<'a> {
@@ -209,6 +302,9 @@ impl<'a> P<'a> {
                 if !matches!(t.name, "d" | "dict") {
                     return Err("unexpected closing tag".into());
                 }
+                if ptr == KEEPER {
+                    self.keeper.end = t.start;
+                }
                 break;
             }
             if !matches!(t.name, "k" | "key") || t.empty {
@@ -217,6 +313,9 @@ impl<'a> P<'a> {
             let (key, _) = self.text(t.name)?;
             let key = unescape(key);
             let v = self.value(&child(ptr, &key))?;
+            if ptr == KEEPER {
+                self.keeper.entries.push((key.clone(), t.start, self.i));
+            }
             map.insert(key, v);
         }
         self.depth -= 1;
@@ -230,6 +329,9 @@ impl<'a> P<'a> {
         }
         let kind = match t.name {
             "d" | "dict" => {
+                if t.empty && ptr == KEEPER {
+                    self.keeper = Keeper { entries: vec![], end: t.end, empty: Some(t.start) };
+                }
                 return if t.empty { Ok(Value::Object(Map::new())) } else { self.dict(ptr) };
             }
             "t" | "true" => {
@@ -262,22 +364,66 @@ impl<'a> P<'a> {
     }
 }
 
+/// Takes the icons out of `valueKeeper` in the view and lists their numbers by kind.
+fn icons(root: &mut Value, p: &mut P) -> Vec<Icons> {
+    // An entry kept twice can't be told from one kept once in the view: leave them all as they are.
+    let mut seen = HashSet::new();
+    if p.keeper.end == 0 || !p.keeper.entries.iter().all(|e| seen.insert(&e.0)) {
+        return vec![];
+    }
+    let Some(version) = root.get("binaryVersion").and_then(Value::as_i64) else { return vec![] };
+    let group = if version < V22 { "Icons (2.1)" } else { "Icons" };
+    let mut lists = Map::new();
+    let mut out = vec![];
+    let mut taken = HashSet::new();
+    for (name, prefix, v21, v22) in ICONS {
+        let most = if version < V22 { v21 } else { v22 };
+        if most == 0 {
+            continue;
+        }
+        let mut have = vec![];
+        for (key, from, to) in &p.keeper.entries {
+            let Some(n) = key.strip_prefix(prefix).and_then(|k| k.strip_prefix('_')) else { continue };
+            let Some(n) = n.parse::<i64>().ok().filter(|v| v.to_string() == n) else { continue };
+            if root["valueKeeper"].get(key).and_then(Value::as_i64) == Some(1) {
+                p.editable.remove(&child(KEEPER, key));
+                taken.insert(key.clone());
+                have.push((n, *from, *to));
+            }
+        }
+        let list = Icons { prefix, most, have };
+        lists.insert(name.into(), list.numbers().into());
+        p.editable.insert(child(&child("", group), name), p.spans.len() + out.len());
+        out.push(list);
+    }
+    // Another version has other icons, so it stays as it is.
+    p.editable.remove("/binaryVersion");
+    if let Some(keeper) = root.get_mut("valueKeeper").and_then(Value::as_object_mut) {
+        keeper.retain(|k, _| !taken.contains(k));
+    }
+    if let Some(root) = root.as_object_mut() {
+        root.insert(group.into(), Value::Object(lists));
+    }
+    out
+}
+
 pub fn parse(text: &str) -> Result<TreeDoc, String> {
     if !looks(text) {
         return Err("not a Geometry Dash list".into());
     }
     let start = text.find("<plist").ok_or("not a Geometry Dash list")?;
-    let mut p = P { s: text, i: start, spans: vec![], editable: HashMap::new(), depth: 0 };
+    let mut p = P { s: text, i: start, spans: vec![], editable: HashMap::new(), depth: 0, keeper: Keeper::default() };
     let plist = p.tag()?;
     if plist.name != "plist" {
         return Err("not a Geometry Dash list".into());
     }
-    let root = p.value("")?;
+    let mut root = p.value("")?;
     let end = p.tag()?;
     if !(end.close && end.name == "plist") || !text[p.i..].trim().is_empty() {
         return Err("unexpected text after the list".into());
     }
-    let backend = GdBackend { raw: text.as_bytes().to_vec(), spans: p.spans };
+    let icons = icons(&mut root, &mut p);
+    let backend = GdBackend { raw: text.as_bytes().to_vec(), spans: p.spans, icons, keeper: p.keeper, short: text.contains("<k>") };
     Ok(TreeDoc::new(root, p.editable, KIND, Box::new(backend)))
 }
 
@@ -304,12 +450,37 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), LIST.as_bytes());
         doc.set("/GS_value/6", Value::from(9999)).unwrap();
         doc.set("/GS_value/14", Value::from("7")).unwrap();
-        doc.set("/binaryVersion", Value::from(46)).unwrap();
-        assert!(doc.set("/binaryVersion", Value::from("x")).is_err());
+        assert!(!doc.editable.contains_key("/binaryVersion"));
+        assert!(doc.set("/bgVolume", Value::from("x")).is_err());
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
         assert!(out.contains("<k>6</k><s>9999</s><k>13</k><s>0</s><k>14</k><s>7</s>"));
-        assert!(out.contains("<i>46</i>") && out.contains("Player &amp; Co"));
+        assert!(out.contains("Player &amp; Co"));
         assert_eq!(parse(&out).unwrap().view.pointer("/GS_value/6"), Some(&Value::from(9999)));
+    }
+
+    #[test]
+    fn icons_come_and_go() {
+        let list = |doc: &TreeDoc, p: &str| doc.view.pointer(p).cloned();
+        // None unlocked yet.
+        let mut doc = parse(LIST).unwrap();
+        assert_eq!(list(&doc, "/Icons/Cubes"), Some(serde_json::json!([])));
+        doc.set("/Icons/Cubes", serde_json::json!([7, 485, 5])).unwrap();
+        doc.set("/Icons/Jetpacks", serde_json::json!([8])).unwrap();
+        assert!(doc.set("/Icons/Cubes", serde_json::json!([486])).is_err());
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        assert!(out.contains("<k>valueKeeper</k><d><k>i_5</k><s>1</s><k>i_7</k><s>1</s><k>i_485</k><s>1</s><k>jetpack_8</k><s>1</s></d>"), "{out}");
+        // Some unlocked, in 2.1, whose icons end earlier.
+        let old = out.replace("<i>45</i>", "<i>35</i>").replace("<k>i_5</k>", "<k>gv_0001</k><s>1</s><k>i_5</k>");
+        let mut doc = parse(&old).unwrap();
+        assert_eq!(list(&doc, "/Icons (2.1)/Cubes"), Some(serde_json::json!([5, 7, 485])));
+        assert_eq!(list(&doc, "/valueKeeper"), Some(serde_json::json!({"gv_0001": 1, "jetpack_8": 1})));
+        assert_eq!(doc.to_bytes().unwrap(), old.as_bytes());
+        assert!(doc.set("/Icons (2.1)/Cubes", serde_json::json!([5, 143])).is_err());
+        doc.set("/Icons (2.1)/Cubes", serde_json::json!([7, 142])).unwrap();
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        assert!(out.contains("<k>valueKeeper</k><d><k>gv_0001</k><s>1</s><k>i_7</k><s>1</s><k>jetpack_8</k><s>1</s><k>i_142</k><s>1</s></d>"), "{out}");
+        assert_eq!(*parse(&out).unwrap().view, *doc.view);
+        crate::edit_fuzz::edits_hold("icons", old.as_bytes(), 30);
     }
 
     #[test]

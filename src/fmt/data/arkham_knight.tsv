@@ -1,0 +1,334 @@
+# I, the name in the save after PickedUp_, area, what it is; then P, puzzle id, area, its pieces (a number: that many breakables)
+I	CityZ_Pickup_1	Bleake Island	Riddler Trophy 1
+I	CityZ_Pickup_2	Bleake Island	Riddler Trophy 2
+I	CityZ_Pickup_3	Bleake Island	Riddler Trophy 3
+I	CityZ_Pickup_4	Bleake Island	Riddler Trophy 4
+I	CityZ_Pickup_5	Bleake Island	Riddler Trophy 5
+I	CityZ_Pickup_6	Bleake Island	Riddler Trophy 6
+I	CityZ_Pickup_7	Bleake Island	Riddler Trophy 7
+I	CityZ_Pickup_8	Bleake Island	Riddler Trophy 8
+I	CityZ_Pickup_9	Bleake Island	Riddler Trophy 9
+I	CityZ_Pickup_10	Bleake Island	Riddler Trophy 10
+I	CityZ_Pickup_11	Bleake Island	Riddler Trophy 11
+I	CityZ_Pickup_12	Bleake Island	Riddler Trophy 12
+I	CityZ_Pickup_13	Bleake Island	Riddler Trophy 13
+I	CityZ_Pickup_14	Bleake Island	Riddler Trophy 14
+I	CityZ_Pickup_15	Bleake Island	Riddler Trophy 15
+I	CityZ_Pickup_19	Bleake Island	Riddler Trophy 16
+I	CityZ_Pickup_20	Bleake Island	Riddler Trophy 17
+I	CityZ_Pickup_21	Bleake Island	Riddler Trophy 18
+I	CityZ_Pickup_22	Bleake Island	Riddler Trophy 19
+I	CityZ_Pickup_23	Bleake Island	Riddler Trophy 20
+I	CityZ_Pickup_24	Bleake Island	Riddler Trophy 21
+I	CityZ_Pickup_25	Bleake Island	Riddler Trophy 22
+I	CityZ_Pickup_26	Bleake Island	Riddler Trophy 23
+I	CityZ_Pickup_27	Bleake Island	Riddler Trophy 24
+I	CityZ_Pickup_28	Bleake Island	Riddler Trophy 25
+I	CityZ_Pickup_29	Bleake Island	Riddler Trophy 26
+I	CityZ_Pickup_30	Bleake Island	Riddler Trophy 27
+I	CityZ_Pickup_31	Bleake Island	Riddler Trophy 28
+I	CityZ_Pickup_32	Bleake Island	Riddler Trophy 29
+I	CityZ_Pickup_33	Bleake Island	Riddler Trophy 30
+I	CityZ_Pickup_34	Bleake Island	Riddler Trophy 31
+I	CityZ_Pickup_35	Bleake Island	Riddler Trophy 32
+I	CityZ_Pickup_36	Bleake Island	Riddler Trophy 33
+I	CityZ_Pickup_37	Bleake Island	Riddler Trophy 34
+I	CityZ_Pickup_38	Bleake Island	Riddler Trophy 35
+I	CityZ_Pickup_39	Bleake Island	Riddler Trophy 36
+I	CityZ_Pickup_40	Bleake Island	Riddler Trophy 37
+I	CityZ_Riddler_5	Bleake Island	Riddle 1
+I	CityZ_Riddler_7	Bleake Island	Riddle 2
+I	CityZ_Riddler_9	Bleake Island	Riddle 3
+I	CityZ_Riddler_10	Bleake Island	Riddle 4
+I	CityZ_Riddler_12	Bleake Island	Riddle 5
+I	CityZ_Riddler_15	Bleake Island	Riddle 6
+I	CityZ_Riddler_19	Bleake Island	Riddle 7
+I	CityZ_Riddler_21	Bleake Island	Riddle 8
+I	CityZ_Riddler_22	Bleake Island	Riddle 9
+I	CityZ_Riddler_25	Bleake Island	Riddle 10
+I	CityZ_Riddler_28	Bleake Island	Riddle 11
+I	CityZ_Bomb_16	Bleake Island	Bomb Rioter 1
+I	CityZ_Bomb_17	Bleake Island	Bomb Rioter 2
+I	CityZ_Bomb_18	Bleake Island	Bomb Rioter 3
+I	CityZ_MilitiaShield_1	Bleake Island	Breakable 1
+I	CityZ_MilitiaShield_2	Bleake Island	Breakable 2
+I	CityZ_MilitiaShield_3	Bleake Island	Breakable 3
+I	CityZ_MilitiaShield_4	Bleake Island	Breakable 4
+I	CityZ_MilitiaShield_5	Bleake Island	Breakable 5
+I	CityZ_MilitiaShield_6	Bleake Island	Breakable 6
+I	CityZ_MilitiaShield_7	Bleake Island	Breakable 7
+I	CityZ_MilitiaShield_8	Bleake Island	Breakable 8
+I	CityZ_MilitiaShield_9	Bleake Island	Breakable 9
+I	CityZ_MilitiaShield_10	Bleake Island	Breakable 10
+I	CityZ_MilitiaShield_11	Bleake Island	Breakable 11
+I	CityZ_MilitiaShield_12	Bleake Island	Breakable 12
+I	CityZ_MilitiaShield_13	Bleake Island	Breakable 13
+I	CityZ_MilitiaShield_14	Bleake Island	Breakable 14
+I	CityZ_MilitiaShield_15	Bleake Island	Breakable 15
+I	CityX_Pickup_1	Miagani Island	Riddler Trophy 1
+I	CityX_Pickup_2	Miagani Island	Riddler Trophy 2
+I	CityX_Pickup_3	Miagani Island	Riddler Trophy 3
+I	CityX_Pickup_4	Miagani Island	Riddler Trophy 4
+I	CityX_Pickup_5	Miagani Island	Riddler Trophy 5
+I	CityX_Pickup_6	Miagani Island	Riddler Trophy 6
+I	CityX_Pickup_7	Miagani Island	Riddler Trophy 7
+I	CityX_Pickup_8	Miagani Island	Riddler Trophy 8
+I	CityX_Pickup_9	Miagani Island	Riddler Trophy 9
+I	CityX_Pickup_10	Miagani Island	Riddler Trophy 10
+I	CityX_Pickup_11	Miagani Island	Riddler Trophy 11
+I	CityX_Pickup_12	Miagani Island	Riddler Trophy 12
+I	CityX_Pickup_13	Miagani Island	Riddler Trophy 13
+I	CityX_Pickup_17	Miagani Island	Riddler Trophy 14
+I	CityX_Pickup_18	Miagani Island	Riddler Trophy 15
+I	CityX_Pickup_19	Miagani Island	Riddler Trophy 16
+I	CityX_Pickup_20	Miagani Island	Riddler Trophy 17
+I	CityX_Pickup_21	Miagani Island	Riddler Trophy 18
+I	CityX_Pickup_22	Miagani Island	Riddler Trophy 19
+I	CityX_Pickup_23	Miagani Island	Riddler Trophy 20
+I	CityX_Pickup_24	Miagani Island	Riddler Trophy 21
+I	CityX_Pickup_25	Miagani Island	Riddler Trophy 22
+I	CityX_Pickup_26	Miagani Island	Riddler Trophy 23
+I	CityX_Pickup_27	Miagani Island	Riddler Trophy 24
+I	CityX_Pickup_28	Miagani Island	Riddler Trophy 25
+I	CityX_Pickup_29	Miagani Island	Riddler Trophy 26
+I	CityX_Pickup_30	Miagani Island	Riddler Trophy 27
+I	CityX_Pickup_31	Miagani Island	Riddler Trophy 28
+I	CityX_Pickup_32	Miagani Island	Riddler Trophy 29
+I	CityX_Pickup_33	Miagani Island	Riddler Trophy 30
+I	CityX_Pickup_34	Miagani Island	Riddler Trophy 31
+I	CityX_Pickup_35	Miagani Island	Riddler Trophy 32
+I	CityX_Pickup_36	Miagani Island	Riddler Trophy 33
+I	CityX_Pickup_37	Miagani Island	Riddler Trophy 34
+I	CityX_Pickup_38	Miagani Island	Riddler Trophy 35
+I	CityX_Pickup_39	Miagani Island	Riddler Trophy 36
+I	CityX_Pickup_40	Miagani Island	Riddler Trophy 37
+I	CityX_Pickup_41	Miagani Island	Riddler Trophy 38
+I	CityX_Riddler_2	Miagani Island	Riddle 1
+I	CityX_Riddler_8	Miagani Island	Riddle 2
+I	CityX_Riddler_17	Miagani Island	Riddle 3
+I	CityX_Riddler_18	Miagani Island	Riddle 4
+I	CityX_Riddler_26	Miagani Island	Riddle 5
+I	CityX_Riddler_31	Miagani Island	Riddle 6
+I	CityX_Riddler_32	Miagani Island	Riddle 7
+I	CityX_Riddler_33	Miagani Island	Riddle 8
+I	CityX_Riddler_38	Miagani Island	Riddle 9
+I	CityX_Riddler_39	Miagani Island	Riddle 10
+I	CityX_Bomb_14	Miagani Island	Bomb Rioter 1
+I	CityX_Bomb_15	Miagani Island	Bomb Rioter 2
+I	CityX_Bomb_16	Miagani Island	Bomb Rioter 3
+I	CityX_MilitiaShield_1	Miagani Island	Breakable 1
+I	CityX_MilitiaShield_2	Miagani Island	Breakable 2
+I	CityX_MilitiaShield_3	Miagani Island	Breakable 3
+I	CityX_MilitiaShield_4	Miagani Island	Breakable 4
+I	CityX_MilitiaShield_5	Miagani Island	Breakable 5
+I	CityX_MilitiaShield_6	Miagani Island	Breakable 6
+I	CityX_MilitiaShield_7	Miagani Island	Breakable 7
+I	CityX_MilitiaShield_8	Miagani Island	Breakable 8
+I	CityX_MilitiaShield_9	Miagani Island	Breakable 9
+I	CityX_MilitiaShield_10	Miagani Island	Breakable 10
+I	CityX_MilitiaShield_11	Miagani Island	Breakable 11
+I	CityX_MilitiaShield_12	Miagani Island	Breakable 12
+I	CityX_MilitiaShield_13	Miagani Island	Breakable 13
+I	CityX_MilitiaShield_14	Miagani Island	Breakable 14
+I	CityX_MilitiaShield_15	Miagani Island	Breakable 15
+I	CityY_Pickup_1	Founders' Island	Riddler Trophy 1
+I	CityY_Pickup_2	Founders' Island	Riddler Trophy 2
+I	CityY_Pickup_3	Founders' Island	Riddler Trophy 3
+I	CityY_Pickup_4	Founders' Island	Riddler Trophy 4
+I	CityY_Pickup_5	Founders' Island	Riddler Trophy 5
+I	CityY_Pickup_6	Founders' Island	Riddler Trophy 6
+I	CityY_Pickup_7	Founders' Island	Riddler Trophy 7
+I	CityY_Pickup_8	Founders' Island	Riddler Trophy 8
+I	CityY_Pickup_9	Founders' Island	Riddler Trophy 9
+I	CityY_Pickup_10	Founders' Island	Riddler Trophy 10
+I	CityY_Pickup_11	Founders' Island	Riddler Trophy 11
+I	CityY_Pickup_12	Founders' Island	Riddler Trophy 12
+I	CityY_Pickup_13	Founders' Island	Riddler Trophy 13
+I	CityY_Pickup_14	Founders' Island	Riddler Trophy 14
+I	CityY_Pickup_15	Founders' Island	Riddler Trophy 15
+I	CityY_Pickup_16	Founders' Island	Riddler Trophy 16
+I	CityY_Pickup_17	Founders' Island	Riddler Trophy 17
+I	CityY_Pickup_18	Founders' Island	Riddler Trophy 18
+I	CityY_Pickup_19	Founders' Island	Riddler Trophy 19
+I	CityY_Pickup_20	Founders' Island	Riddler Trophy 20
+I	CityY_Pickup_21	Founders' Island	Riddler Trophy 21
+I	CityY_Pickup_22	Founders' Island	Riddler Trophy 22
+I	CityY_Pickup_23	Founders' Island	Riddler Trophy 23
+I	CityY_Pickup_24	Founders' Island	Riddler Trophy 24
+I	CityY_Pickup_25	Founders' Island	Riddler Trophy 25
+I	CityY_Pickup_26	Founders' Island	Riddler Trophy 26
+I	CityY_Pickup_27	Founders' Island	Riddler Trophy 27
+I	CityY_Pickup_28	Founders' Island	Riddler Trophy 28
+I	CityY_Pickup_29	Founders' Island	Riddler Trophy 29
+I	CityY_Pickup_30	Founders' Island	Riddler Trophy 30
+I	CityY_Pickup_31	Founders' Island	Riddler Trophy 31
+I	CityY_Pickup_32	Founders' Island	Riddler Trophy 32
+I	CityY_Pickup_33	Founders' Island	Riddler Trophy 33
+I	CityY_Pickup_34	Founders' Island	Riddler Trophy 34
+I	CityY_Pickup_35	Founders' Island	Riddler Trophy 35
+I	CityY_Pickup_36	Founders' Island	Riddler Trophy 36
+I	CityY_Pickup_37	Founders' Island	Riddler Trophy 37
+I	CityY_Pickup_38	Founders' Island	Riddler Trophy 38
+I	CityY_Pickup_39	Founders' Island	Riddler Trophy 39
+I	CityY_Pickup_40	Founders' Island	Riddler Trophy 40
+I	CityY_Pickup_41	Founders' Island	Riddler Trophy 41
+I	CityY_Riddler_1	Founders' Island	Riddle 1
+I	CityY_Riddler_3	Founders' Island	Riddle 2
+I	CityY_Riddler_4	Founders' Island	Riddle 3
+I	CityY_Riddler_6	Founders' Island	Riddle 4
+I	CityY_Riddler_14	Founders' Island	Riddle 5
+I	CityY_Riddler_23	Founders' Island	Riddle 6
+I	CityY_Riddler_29	Founders' Island	Riddle 7
+I	CityY_Riddler_30	Founders' Island	Riddle 8
+I	CityY_Riddler_36	Founders' Island	Riddle 9
+I	CityY_Riddler_40	Founders' Island	Riddle 10
+I	CityY_MilitiaShield_1	Founders' Island	Breakable 1
+I	CityY_MilitiaShield_2	Founders' Island	Breakable 2
+I	CityY_MilitiaShield_3	Founders' Island	Breakable 3
+I	CityY_MilitiaShield_4	Founders' Island	Breakable 4
+I	CityY_MilitiaShield_5	Founders' Island	Breakable 5
+I	CityY_MilitiaShield_6	Founders' Island	Breakable 6
+I	CityY_MilitiaShield_7	Founders' Island	Breakable 7
+I	CityY_MilitiaShield_8	Founders' Island	Breakable 8
+I	CityY_MilitiaShield_9	Founders' Island	Breakable 9
+I	CityY_MilitiaShield_10	Founders' Island	Breakable 10
+I	CityY_MilitiaShield_11	Founders' Island	Breakable 11
+I	CityY_MilitiaShield_12	Founders' Island	Breakable 12
+I	CityY_MilitiaShield_13	Founders' Island	Breakable 13
+I	CityY_MilitiaShield_14	Founders' Island	Breakable 14
+I	CityY_MilitiaShield_15	Founders' Island	Breakable 15
+I	Stagg_Pickup_1	Stagg Airships	Riddler Trophy 1
+I	Stagg_Pickup_2	Stagg Airships	Riddler Trophy 2
+I	Stagg_Pickup_3	Stagg Airships	Riddler Trophy 3
+I	Stagg_Pickup_4	Stagg Airships	Riddler Trophy 4
+I	Stagg_Pickup_5	Stagg Airships	Riddler Trophy 5
+I	Stagg_Pickup_6	Stagg Airships	Riddler Trophy 6
+I	Stagg_Pickup_7	Stagg Airships	Riddler Trophy 7
+I	Stagg_Pickup_8	Stagg Airships	Riddler Trophy 8
+I	Stagg_Pickup_9	Stagg Airships	Riddler Trophy 9
+I	Stagg_Pickup_10	Stagg Airships	Riddler Trophy 10
+I	Stagg_Pickup_13	Stagg Airships	Riddler Trophy 11
+I	Stagg_Pickup_14	Stagg Airships	Riddler Trophy 12
+I	Stagg_Pickup_16	Stagg Airships	Riddler Trophy 13
+I	Stagg_Pickup_17	Stagg Airships	Riddler Trophy 14
+I	Stagg_Pickup_18	Stagg Airships	Riddler Trophy 15
+I	Stagg_Pickup_19	Stagg Airships	Riddler Trophy 16
+I	Stagg_Pickup_20	Stagg Airships	Riddler Trophy 17
+I	Stagg_Pickup_22	Stagg Airships	Riddler Trophy 18
+I	Stagg_Pickup_23	Stagg Airships	Riddler Trophy 19
+I	Stagg_Pickup_24	Stagg Airships	Riddler Trophy 20
+I	Stagg_Pickup_25	Stagg Airships	Riddler Trophy 21
+I	Stagg_Riddler_11	Stagg Airships	Riddle 1
+I	Stagg_Riddler_27	Stagg Airships	Riddle 2
+I	Stagg_Riddler_35	Stagg Airships	Riddle 3
+I	Stagg_InsectCrate_1	Stagg Airships	Breakable 1
+I	Stagg_InsectCrate_2	Stagg Airships	Breakable 2
+I	Stagg_InsectCrate_3	Stagg Airships	Breakable 3
+I	Stagg_InsectCrate_4	Stagg Airships	Breakable 4
+I	Stagg_InsectCrate_5	Stagg Airships	Breakable 5
+I	Stagg_InsectCrate_6	Stagg Airships	Breakable 6
+I	Stagg_InsectCrate_7	Stagg Airships	Breakable 7
+I	Stagg_InsectCrate_8	Stagg Airships	Breakable 8
+I	Stagg_InsectCrate_9	Stagg Airships	Breakable 9
+I	Stagg_InsectCrate_10	Stagg Airships	Breakable 10
+I	Stagg_InsectCrate_11	Stagg Airships	Breakable 11
+I	Stagg_InsectCrate_12	Stagg Airships	Breakable 12
+I	Stagg_InsectCrate_13	Stagg Airships	Breakable 13
+I	Stagg_InsectCrate_14	Stagg Airships	Breakable 14
+I	Stagg_InsectCrate_15	Stagg Airships	Breakable 15
+I	Film_Pickup_26	Panessa Studios	Riddler Trophy 1
+I	Film_Pickup_27	Panessa Studios	Riddler Trophy 2
+I	Film_Pickup_28	Panessa Studios	Riddler Trophy 3
+I	Film_Pickup_30	Panessa Studios	Riddler Trophy 4
+I	Film_Pickup_31	Panessa Studios	Riddler Trophy 5
+I	Film_Pickup_32	Panessa Studios	Riddler Trophy 6
+I	Film_Pickup_33	Panessa Studios	Riddler Trophy 7
+I	Film_Pickup_34	Panessa Studios	Riddler Trophy 8
+I	Film_Pickup_35	Panessa Studios	Riddler Trophy 9
+I	Film_Pickup_36	Panessa Studios	Riddler Trophy 10
+I	Film_Pickup_37	Panessa Studios	Riddler Trophy 11
+I	Film_Pickup_39	Panessa Studios	Riddler Trophy 12
+I	Film_Pickup_40	Panessa Studios	Riddler Trophy 13
+I	Film_Pickup_41	Panessa Studios	Riddler Trophy 14
+I	Film_Pickup_42	Panessa Studios	Riddler Trophy 15
+I	Film_Pickup_44	Panessa Studios	Riddler Trophy 16
+I	Film_Pickup_45	Panessa Studios	Riddler Trophy 17
+I	Film_Pickup_46	Panessa Studios	Riddler Trophy 18
+I	Film_Pickup_47	Panessa Studios	Riddler Trophy 19
+I	Film_Pickup_48	Panessa Studios	Riddler Trophy 20
+I	Film_Pickup_50	Panessa Studios	Riddler Trophy 21
+I	Film_Riddler_13	Panessa Studios	Riddle 1
+I	Film_Riddler_16	Panessa Studios	Riddle 2
+I	Film_Riddler_37	Panessa Studios	Riddle 3
+I	Film_JackInTheBox_1	Panessa Studios	Breakable 1
+I	Film_JackInTheBox_2	Panessa Studios	Breakable 2
+I	Film_JackInTheBox_3	Panessa Studios	Breakable 3
+I	Film_JackInTheBox_4	Panessa Studios	Breakable 4
+I	Film_JackInTheBox_5	Panessa Studios	Breakable 5
+I	Film_JackInTheBox_6	Panessa Studios	Breakable 6
+I	Film_JackInTheBox_7	Panessa Studios	Breakable 7
+I	Film_JackInTheBox_8	Panessa Studios	Breakable 8
+I	Film_JackInTheBox_9	Panessa Studios	Breakable 9
+I	Film_JackInTheBox_10	Panessa Studios	Breakable 10
+I	Film_JackInTheBox_11	Panessa Studios	Breakable 11
+I	Film_JackInTheBox_12	Panessa Studios	Breakable 12
+I	Film_JackInTheBox_13	Panessa Studios	Breakable 13
+I	Film_JackInTheBox_14	Panessa Studios	Breakable 14
+I	Film_JackInTheBox_15	Panessa Studios	Breakable 15
+I	HideOut_Pickup_1	Arkham Knight HQ	Riddler Trophy 1
+I	HideOut_Pickup_2	Arkham Knight HQ	Riddler Trophy 2
+I	HideOut_Pickup_3	Arkham Knight HQ	Riddler Trophy 3
+I	HideOut_Pickup_4	Arkham Knight HQ	Riddler Trophy 4
+I	HideOut_Pickup_5	Arkham Knight HQ	Riddler Trophy 5
+I	HideOut_Pickup_6	Arkham Knight HQ	Riddler Trophy 6
+I	HideOut_Pickup_7	Arkham Knight HQ	Riddler Trophy 7
+I	HideOut_Pickup_8	Arkham Knight HQ	Riddler Trophy 8
+I	HideOut_Pickup_9	Arkham Knight HQ	Riddler Trophy 9
+I	HideOut_Pickup_10	Arkham Knight HQ	Riddler Trophy 10
+I	HideOut_Pickup_11	Arkham Knight HQ	Riddler Trophy 11
+I	HideOut_Pickup_12	Arkham Knight HQ	Riddler Trophy 12
+I	HideOut_Pickup_13	Arkham Knight HQ	Riddler Trophy 13
+I	HideOut_Pickup_14	Arkham Knight HQ	Riddler Trophy 14
+I	HideOut_Pickup_15	Arkham Knight HQ	Riddler Trophy 15
+I	HideOut_Pickup_16	Arkham Knight HQ	Riddler Trophy 16
+I	HideOut_Pickup_17	Arkham Knight HQ	Riddler Trophy 17
+I	HideOut_Pickup_18	Arkham Knight HQ	Riddler Trophy 18
+I	HideOut_Pickup_19	Arkham Knight HQ	Riddler Trophy 19
+I	HideOut_Pickup_20	Arkham Knight HQ	Riddler Trophy 20
+I	HideOut_Pickup_21	Arkham Knight HQ	Riddler Trophy 21
+I	HideOut_Riddler_20	Arkham Knight HQ	Riddle 1
+I	HideOut_Riddler_24	Arkham Knight HQ	Riddle 2
+I	HideOut_Riddler_34	Arkham Knight HQ	Riddle 3
+I	HideOut_MiniDrone_1	Arkham Knight HQ	Breakable 1
+I	HideOut_MiniDrone_2	Arkham Knight HQ	Breakable 2
+I	HideOut_MiniDrone_3	Arkham Knight HQ	Breakable 3
+I	HideOut_MiniDrone_4	Arkham Knight HQ	Breakable 4
+I	HideOut_MiniDrone_5	Arkham Knight HQ	Breakable 5
+I	HideOut_MiniDrone_6	Arkham Knight HQ	Breakable 6
+I	HideOut_MiniDrone_7	Arkham Knight HQ	Breakable 7
+I	HideOut_MiniDrone_8	Arkham Knight HQ	Breakable 8
+I	HideOut_MiniDrone_9	Arkham Knight HQ	Breakable 9
+I	HideOut_MiniDrone_10	Arkham Knight HQ	Breakable 10
+I	HideOut_MiniDrone_11	Arkham Knight HQ	Breakable 11
+I	HideOut_MiniDrone_12	Arkham Knight HQ	Breakable 12
+I	HideOut_MiniDrone_13	Arkham Knight HQ	Breakable 13
+I	HideOut_MiniDrone_14	Arkham Knight HQ	Breakable 14
+I	HideOut_MiniDrone_15	Arkham Knight HQ	Breakable 15
+P	30	CityZ	CityZ_Riddler_5	CityZ_Bomb_16	CityZ_Pickup_19	CityZ_Pickup_28	5	CityZ_Riddler_9	CityZ_Pickup_23	CityZ_Pickup_13	CityZ_Riddler_12	CityZ_Pickup_37	CityZ_Riddler_7	CityZ_Pickup_2	CityZ_Pickup_11	CityZ_Pickup_9	CityZ_Pickup_24	CityZ_Pickup_3	CityZ_Pickup_30	CityZ_Pickup_38
+P	31	CityZ	CityZ_Pickup_12	CityZ_Pickup_10	CityZ_Riddler_15	CityZ_Pickup_39	CityZ_Riddler_19	CityZ_Pickup_25	CityZ_Pickup_21	CityZ_Riddler_21	CityZ_Pickup_29	CityZ_Bomb_17	CityZ_Pickup_33	CityZ_Pickup_1	CityZ_Riddler_10	CityZ_Pickup_8	CityZ_Pickup_35	CityZ_Pickup_40	CityZ_Pickup_5	10
+P	32	CityZ	CityZ_Pickup_4	CityZ_Pickup_26	CityZ_Bomb_18	CityZ_Pickup_36	CityZ_Pickup_7	CityZ_Riddler_28	CityZ_Pickup_27	CityZ_Pickup_22	CityZ_Pickup_15	15	CityZ_Pickup_14	CityZ_Pickup_34	CityZ_Pickup_32	CityZ_Pickup_6	CityZ_Riddler_22	CityZ_Riddler_25	CityZ_Pickup_31	CityZ_Pickup_20
+P	10	CityX	CityX_Riddler_8	CityX_Pickup_41	CityX_Pickup_30	CityX_Bomb_14	CityX_Riddler_17	CityX_Pickup_8	CityX_Pickup_9	CityX_Pickup_13	CityX_Pickup_25	CityX_Pickup_27	CityX_Pickup_2	CityX_Pickup_38	CityX_Pickup_40	CityX_Riddler_2	CityX_Pickup_4	10	CityX_Pickup_39	CityX_Pickup_22
+P	11	CityX	CityX_Pickup_17	CityX_Pickup_1	CityX_Pickup_3	CityX_Pickup_21	15	CityX_Riddler_18	CityX_Pickup_35	CityX_Riddler_26	CityX_Pickup_26	CityX_Pickup_36	CityX_Bomb_15	CityX_Pickup_23	CityX_Pickup_11	CityX_Pickup_31	CityX_Pickup_6	CityX_Pickup_20	CityX_Riddler_31	CityX_Pickup_33
+P	12	CityX	CityX_Pickup_18	CityX_Riddler_32	CityX_Pickup_5	CityX_Bomb_16	CityX_Pickup_12	CityX_Pickup_24	CityX_Pickup_28	CityX_Pickup_7	5	CityX_Pickup_19	CityX_Riddler_38	CityX_Pickup_34	CityX_Pickup_10	CityX_Pickup_37	CityX_Riddler_33	CityX_Riddler_39	CityX_Pickup_32	CityX_Pickup_29
+P	20	CityY	CityY_Riddler_4	CityY_Pickup_13	CityY_Riddler_1	CityY_Pickup_24	CityY_Riddler_3	CityY_Pickup_23	CityY_Pickup_17	CityY_Pickup_34	CityY_Pickup_2	CityY_Pickup_30	CityY_Pickup_16	CityY_Pickup_31	CityY_Pickup_37	15	CityY_Pickup_9	CityY_Pickup_7	CityY_Riddler_6	CityY_Pickup_22
+P	21	CityY	CityY_Pickup_18	CityY_Pickup_3	CityY_Pickup_8	CityY_Pickup_36	CityY_Pickup_32	CityY_Riddler_14	CityY_Pickup_33	CityY_Riddler_23	CityY_Pickup_10	CityY_Pickup_29	CityY_Pickup_5	CityY_Pickup_27	CityY_Pickup_11	CityY_Pickup_25	5	CityY_Riddler_29	CityY_Pickup_15	CityY_Pickup_20
+P	22	CityY	10	CityY_Pickup_21	CityY_Pickup_1	CityY_Pickup_35	CityY_Riddler_30	CityY_Pickup_26	CityY_Pickup_41	CityY_Pickup_12	CityY_Pickup_40	CityY_Riddler_36	CityY_Pickup_14	CityY_Pickup_28	CityY_Pickup_6	CityY_Pickup_4	CityY_Riddler_40	CityY_Pickup_38	CityY_Pickup_39	CityY_Pickup_19
+P	50	Stagg	Stagg_Pickup_14	Stagg_Pickup_24	Stagg_Pickup_3	5	Stagg_Pickup_6	Stagg_Pickup_9	Stagg_Pickup_16	Stagg_Pickup_19	Stagg_Riddler_27
+P	51	Stagg	Stagg_Pickup_10	Stagg_Pickup_5	Stagg_Pickup_20	10	Stagg_Riddler_11	Stagg_Pickup_8	Stagg_Pickup_17	Stagg_Pickup_2	Stagg_Pickup_23
+P	52	Stagg	Stagg_Pickup_7	15	Stagg_Pickup_13	Stagg_Pickup_4	Stagg_Pickup_1	Stagg_Pickup_22	Stagg_Pickup_18	Stagg_Riddler_35	Stagg_Pickup_25
+P	40	Film	Film_Pickup_44	15	Film_Pickup_36	Film_Pickup_41	Film_Pickup_40	Film_Pickup_37	Film_Riddler_13	Film_Pickup_46	Film_Pickup_26
+P	41	Film	Film_Pickup_35	Film_Pickup_50	Film_Pickup_34	5	Film_Pickup_27	Film_Pickup_42	Film_Pickup_30	Film_Pickup_39	Film_Riddler_37
+P	42	Film	Film_Pickup_31	Film_Pickup_47	Film_Pickup_32	10	Film_Riddler_16	Film_Pickup_45	Film_Pickup_33	Film_Pickup_28	Film_Pickup_48
+P	70	HideOut	HideOut_Pickup_1	HideOut_Riddler_20	HideOut_Pickup_8	HideOut_Pickup_9	HideOut_Pickup_13	HideOut_Pickup_2	HideOut_Pickup_10	10	HideOut_Pickup_14
+P	71	HideOut	HideOut_Pickup_12	HideOut_Pickup_11	15	HideOut_Pickup_19	HideOut_Riddler_24	HideOut_Pickup_3	HideOut_Pickup_20	HideOut_Pickup_7	HideOut_Pickup_15
+P	72	HideOut	HideOut_Pickup_4	HideOut_Pickup_5	HideOut_Pickup_21	HideOut_Pickup_18	HideOut_Pickup_17	HideOut_Riddler_34	5	HideOut_Pickup_6	HideOut_Pickup_16

@@ -39774,6 +39774,9 @@ slot1_save01.ff8 (the auto save) … slot2_save30.ff8
 system_data.bin (title id 01006A800016E000)
 = system_data.bin (タイトル ID 01006A800016E000)
 
+gruntRushSaveFile (title id 0100ACF013E9A000)
+= gruntRushSaveFile (タイトル ID 0100ACF013E9A000)
+
 the exported .txt save
 = エクスポートした .txt のセーブ
 
@@ -43602,11 +43605,11 @@ Badtides (days)
 = バッドタイド（日数）
 
 # Geometry Dash screen
-Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers
-= ゲーム画面: スター、ムーン、コイン、オーブ、ダイヤモンド、鍵、シャード、プレイ回数。XOR・base64・gzip の層は保存時に外して付け直します。編集はオフラインのみ有効です。オンラインアカウントは独自の数値を保持します
+Game screen: stars, moons, coins, orbs, diamonds, keys, shards, play counts and unlocked icons. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers
+= ゲーム画面: スター、ムーン、コイン、オーブ、ダイヤモンド、鍵、シャード、プレイ回数、解除したアイコン。XOR・base64・gzip の層は保存時に外して付け直します。編集はオフラインのみ有効です。オンラインアカウントは独自の数値を保持します
 
-CCGameManager.dat from %LOCALAPPDATA%\\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards and play counts. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
-= %LOCALAPPDATA%\GeometryDash の CCGameManager.dat(XOR・base64・gzip の層は自動で外して付け直します)。スター、ムーン、コイン、オーブ、ダイヤモンド、鍵、シャード、プレイ回数。編集はオフラインのみ有効です。オンラインアカウントは独自の数値を保持し、ゲーム設定でアカウントのセーブやロードをするとこれらの値が上書きされることがあります。スターやコインを変えたアカウントはランキングから削除される場合があります。先にゲームを閉じてください。
+CCGameManager.dat from %LOCALAPPDATA%\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards, play counts and the icons you have unlocked. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
+= %LOCALAPPDATA%\GeometryDash の CCGameManager.dat(XOR・base64・gzip の層は自動で外して付け直します)。スター、ムーン、コイン、オーブ、ダイヤモンド、鍵、シャード、プレイ回数、解除したアイコン。編集はオフラインのみ有効です。オンラインアカウントは独自の数値を保持し、ゲーム設定でアカウントのセーブやロードをするとこれらの値が上書きされることがあります。スターやコインを変えたアカウントはランキングから削除される場合があります。先にゲームを閉じてください。
 
 Moons
 = ムーン
@@ -59175,6 +59178,9 @@ The emulator's save folder: Kega Fusion keeps it next to the ROM or in its batte
 There is no room left in this bag.
 = この袋にはもう空きがありません。
 
+There is no room left in this save.
+= このセーブにはもう空きがありません。
+
 Time Attack
 = タイムアタック
 
@@ -66808,6 +66814,9 @@ checkpoint.sav in RememberMeSave<number>, in Steam\\userdata\\<number>\\228300\\
 save*.dat from the save folder in the game's Steam folder. Krowns, influence, happiness, valour points, companions, professions, paths, gear and items. Close the game first.
 = ゲームの Steam フォルダーにある save フォルダー の save*.dat。クラウン、影響力、幸福度、武勇ポイント、仲間、職業、道、装備、アイテムを編集できます。先にゲームを終了してください。
 
+Close the game and turn off Steam cloud saves first.
+= 先にゲームを終了し、Steamクラウドセーブをオフにしてください。
+
 0000.bin and the other numbered saves, from the PC version (the encryption is handled) or the Switch. Yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods you own, for both stories.
 = PC版（暗号化は自動で処理されます）またはSwitch版の0000.binなど番号付きのセーブ。両方のストーリーの円、パーティメモリ、パーティのデジモンのABI・CAM・性格、所持している消費アイテム、装備、ファーム用品を編集できます。
 
@@ -66831,6 +66840,147 @@ Close the game and turn off Steam cloud saves first. The save's encryption and c
 
 Close the game and turn off Steam cloud saves first. The save's encryption is handled.
 = 先にゲームを終了し、Steamクラウドセーブをオフにしてください。セーブの暗号化は自動で処理されます。
+
+Bleake Island
+= Bleake Island
+
+Miagani Island
+= Miagani Island
+
+Founders' Island
+= Founders' Island
+
+Stagg Airships
+= Stagg Airships
+
+Panessa Studios
+= Panessa Studios
+
+Arkham Knight HQ
+= Arkham Knight HQ
+
+BAK1Save<n>x<m>.sgd. Tick a Riddler Trophy, riddle, breakable object or bomb rioter to count it as done; what is already done stays done. An area shows up once you have been there. Leave one for yourself: the achievement comes with the last one found in the game. Close the game and turn off Steam cloud saves first.
+= BAK1Save<n>x<m>.sgd。リドラートロフィー、謎、壊せる物、爆弾暴徒にチェックを入れると完了扱いになります。すでに完了したものはそのままです。エリアは一度訪れると表示されます。1つは残しておいてください。実績はゲーム内で最後の1つを見つけたときに解除されます。先にゲームを終了し、Steamクラウドセーブをオフにしてください。
+
+The resources, the items in the inventory and the storage, and the refinement of the gear you have. Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= 資源、インベントリと倉庫のアイテム、所持している装備の精錬。先にゲームを終了し、Steamクラウドセーブをオフにしてください。セーブの暗号化は自動で処理されます。
+
+Sets every crafting and refinement material in the inventory to a full stack, up to 100 each.
+= インベントリのクラフト素材と精錬素材をすべて最大スタック(最大100個)にします。
+
+Refinement
+= 精錬
+
+dmc3.sav of the HD Collection or save0.sav of the 2006 release. Red orbs, health, items and the level and experience of every style, for each save slot. Close the game and turn off Steam cloud saves first.
+= HD Collectionのdmc3.sav、または2006年版のsave0.sav。スロットごとに、赤オーブ、体力、アイテム、各スタイルのレベルと経験値を編集できます。先にゲームを終了し、Steamクラウドセーブをオフにしてください。
+
+Money, Anomaly Points, items and the talent, bond and personality of every Digimon you own. Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= お金、アノマリーポイント、アイテム、所持している全デジモンの才能、絆、性格。先にゲームを終了し、Steamクラウドセーブをオフにしてください。セーブの暗号化は自動で処理されます。
+
+Anomaly Points
+= アノマリーポイント
+
+Agent rank
+= エージェントランク
+
+Digimon
+= デジモン
+
+Box
+= ボックス
+
+Campaign saves (.sav). The squad where the game was saved: health, experience, skill points, perks to take, S.P.E.C.I.A.L. and the things each one carries. Close the game first.
+= キャンペーンのセーブ(.sav)。セーブした場所にいる分隊の体力、経験値、スキルポイント、選べるパーク、S.P.E.C.I.A.L.、各自の持ち物。先にゲームを閉じてください。
+
+Perks to take
+= 選べるパーク
+
+gruntRushSaveFile. Dark Quartz, the people rescued and play counts. Close the game first.
+= gruntRushSaveFile。魔石、救出した仲間、プレイ記録。先にゲームを閉じてください。
+
+Dark Quartz
+= 魔石
+
+Druid
+= ドルイド
+
+Death Knight
+= デスナイト
+
+Elite kills
+= エリート撃破数
+
+Adventurers defeated
+= 冒険者撃破数
+
+Slot<n>.sav and Autosave.sav. The ammunition carried for each weapon you have found, up to what the game lets you carry. Close the game first.
+= Slot<n>.savとAutosave.sav。見つけた武器ごとの所持弾薬(ゲームの所持上限まで)。先にゲームを閉じてください。
+
+Republic
+= 共和国
+
+header.bin in a save's folder. The republic's rubles, dollars and date. Close the game first.
+= セーブフォルダー内のheader.bin。共和国のルーブル、ドル、日付。先にゲームを閉じてください。
+
+Dollars
+= ドル
+
+Balls
+= ボール
+
+UFOs
+= UFO
+
+Waves
+= ウェーブ
+
+Robots
+= ロボット
+
+Spiders
+= スパイダー
+
+Swings
+= スイング
+
+Jetpacks
+= ジェットパック
+
+A Neverwinter Nights 2 character, for new games and playing online. A saved game keeps its own copy of the player.
+= Neverwinter Nights 2のキャラクター。新しいゲームとオンラインプレイで使います。セーブデータはプレイヤーのコピーを別に持っています。
+
+Game screen: tick the Riddler Trophies, riddles, breakable objects and bomb rioters of every area you have been to as done
+= ゲーム画面：訪れた各エリアのリドラートロフィー、謎、壊せる物、爆弾暴徒を完了扱いにする
+
+Game screen: the resources, the items in the inventory and in storage, and the refinement of the gear you have, with a Max crafting materials button. The save is decrypted and packed again on save
+= ゲーム画面：資源、インベントリと倉庫のアイテム、所持装備の精錬、クラフト素材を最大にするボタン。セーブは復号され、保存時に再び圧縮されます
+
+Game screen: yen, Anomaly Points, items, and the talent, bond and personality of every Digimon you own. The save is decrypted and encrypted again on save
+= ゲーム画面：円、アノマリーポイント、アイテム、所持している全デジモンの才能、絆、性格。セーブは復号され、保存時に再び暗号化されます
+
+Game screen: health, experience, skill points, perks to take and SPECIAL of every squad member, and the ammo and other stacks they carry
+= ゲーム画面：分隊メンバー全員の体力、経験値、スキルポイント、選べるパーク、SPECIAL、所持している弾薬などのスタック
+
+Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of a character file, for new games and playing online. A saved game keeps its own copy of the character
+= ゲーム画面：キャラクターファイルのゴールド、経験値、能力値、ヒットポイント、属性、スキル、アイテムのスタック数。新しいゲームとオンラインプレイで使います。セーブデータはキャラクターのコピーを別に持っています
+
+Game screen: the ammunition carried for every weapon you have found
+= ゲーム画面：見つけた武器ごとの所持弾薬
+
+Game screen: the republic's rubles and dollars, and the date
+= ゲーム画面：共和国のルーブルとドル、日付
+
+Game screen: Dark Quartz, the people rescued and play counts
+= ゲーム画面：魔石、救出した仲間、プレイ記録
+
+The game has nothing with that name here.
+= ゲームのここには、その名前のものはありません。
+
+A ticked entry counts as found. What was ticked when the save was opened stays.
+= チェックされた項目は発見済みになります。セーブを開いたときにチェックされていたものはそのまま残ります。
+
+Already in the save: it stays.
+= すでにセーブにあるため、外せません。
 
 Closet Key
 = クローゼットの鍵

@@ -39768,6 +39768,9 @@ slot1_save01.ff8 (the auto save) … slot2_save30.ff8
 system_data.bin (title id 01006A800016E000)
 = system_data.bin（title id 01006A800016E000）
 
+gruntRushSaveFile (title id 0100ACF013E9A000)
+= gruntRushSaveFile（title id 0100ACF013E9A000）
+
 the exported .txt save
 = 匯出的 .txt 存檔
 
@@ -43603,11 +43606,11 @@ Badtides (days)
 = 惡潮（天）
 
 # Geometry Dash screen
-Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers
-= 遊戲畫面：星星、月亮、金幣、法球、鑽石、鑰匙、碎片和遊玩次數。儲存時會去掉並重新加上 XOR、base64 和 gzip 層。修改僅在離線時有效：線上帳號保留自己的數值
+Game screen: stars, moons, coins, orbs, diamonds, keys, shards, play counts and unlocked icons. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers
+= 遊戲畫面：星星、月亮、金幣、法球、鑽石、鑰匙、碎片、遊玩次數和已解鎖的圖示。儲存時會去掉並重新加上 XOR、base64 和 gzip 層。修改僅在離線時有效：線上帳號保留自己的數值
 
-CCGameManager.dat from %LOCALAPPDATA%\\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards and play counts. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
-= %LOCALAPPDATA%\GeometryDash 中的 CCGameManager.dat（會自動去掉並重新加上 XOR、base64 和 gzip 層）。星星、月亮、金幣、法球、鑽石、鑰匙、碎片和遊玩次數。修改僅在離線時有效：線上帳號保留自己的數值，在遊戲設定中儲存或載入帳號可能會覆蓋這些值，排行榜也可能移除星星或金幣被改過的帳號。請先關閉遊戲。
+CCGameManager.dat from %LOCALAPPDATA%\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards, play counts and the icons you have unlocked. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
+= %LOCALAPPDATA%\GeometryDash 中的 CCGameManager.dat（會自動去掉並重新加上 XOR、base64 和 gzip 層）。星星、月亮、金幣、法球、鑽石、鑰匙、碎片、遊玩次數和已解鎖的圖示。修改僅在離線時有效：線上帳號保留自己的數值，在遊戲設定中儲存或載入帳號可能會覆蓋這些值，排行榜也可能移除星星或金幣被改過的帳號。請先關閉遊戲。
 
 Moons
 = 月亮
@@ -59133,6 +59136,9 @@ The emulator's save folder: Kega Fusion keeps it next to the ROM or in its batte
 There is no room left in this bag.
 = 這個背包已經沒有空位了。
 
+There is no room left in this save.
+= 這個存檔已經沒有空位了。
+
 Time Attack
 = 計時挑戰
 
@@ -66804,6 +66810,153 @@ checkpoint.sav in RememberMeSave<number>, in Steam\\userdata\\<number>\\228300\\
 save*.dat from the save folder in the game's Steam folder. Krowns, influence, happiness, valour points, companions, professions, paths, gear and items. Close the game first.
 = 遊戲 Steam 資料夾下 save 資料夾 中的 save*.dat。可編輯克朗、影響力、幸福度、英勇點數、同伴、職業、道路、裝備和物品。請先關閉遊戲。
 
+Close the game and turn off Steam cloud saves first.
+= 請先關閉遊戲並關閉 Steam 雲存檔。
+
+Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= 請先關閉遊戲並關閉 Steam 雲存檔。存檔的加密由程式處理。
+
+Bleake Island
+= Bleake Island
+
+Miagani Island
+= Miagani Island
+
+Founders' Island
+= Founders' Island
+
+Stagg Airships
+= Stagg Airships
+
+Panessa Studios
+= Panessa Studios
+
+Arkham Knight HQ
+= Arkham Knight HQ
+
+BAK1Save<n>x<m>.sgd. Tick a Riddler Trophy, riddle, breakable object or bomb rioter to count it as done; what is already done stays done. An area shows up once you have been there. Leave one for yourself: the achievement comes with the last one found in the game. Close the game and turn off Steam cloud saves first.
+= BAK1Save<n>x<m>.sgd。勾選謎語人獎盃、謎題、可破壞物或炸彈暴徒即視為已完成；已完成的保持不變。去過的區域才會顯示。請給自己留一個：成就會在遊戲中找到最後一個時解鎖。請先關閉遊戲並關閉 Steam 雲存檔。
+
+The resources, the items in the inventory and the storage, and the refinement of the gear you have. Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= 資源、背包和倉庫中的物品，以及你所有裝備的精煉等級。請先關閉遊戲並關閉 Steam 雲存檔。存檔的加密由程式處理。
+
+Sets every crafting and refinement material in the inventory to a full stack, up to 100 each.
+= 將背包中每種製作和精煉材料設為滿堆疊，每種最多 100 個。
+
+Refinement
+= 精煉
+
+dmc3.sav of the HD Collection or save0.sav of the 2006 release. Red orbs, health, items and the level and experience of every style, for each save slot. Close the game and turn off Steam cloud saves first.
+= HD Collection 的 dmc3.sav 或 2006 年版的 save0.sav。每個存檔位的紅色寶珠、生命值、道具，以及各風格的等級和經驗值。請先關閉遊戲並關閉 Steam 雲存檔。
+
+Money, Anomaly Points, items and the talent, bond and personality of every Digimon you own. Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= 金錢、異常點數、物品，以及你擁有的每隻數碼寶貝的才能、羈絆和性格。請先關閉遊戲並關閉 Steam 雲存檔。存檔的加密由程式處理。
+
+Anomaly Points
+= 異常點數
+
+Agent rank
+= 特務等級
+
+Digimon
+= 數碼寶貝
+
+Box
+= 盒子
+
+Campaign saves (.sav). The squad where the game was saved: health, experience, skill points, perks to take, S.P.E.C.I.A.L. and the things each one carries. Close the game first.
+= 戰役存檔（.sav）。存檔地點的小隊：生命值、經驗、技能點、可選特長、S.P.E.C.I.A.L. 以及每人攜帶的物品。請先關閉遊戲。
+
+Perks to take
+= 可選特長
+
+gruntRushSaveFile. Dark Quartz, the people rescued and play counts. Close the game first.
+= gruntRushSaveFile。黑魔石、救出的人物和遊玩統計。請先關閉遊戲。
+
+Dark Quartz
+= 黑魔石
+
+Druid
+= 德魯伊
+
+Death Knight
+= 死亡騎士
+
+Elite kills
+= 精英擊殺數
+
+Adventurers defeated
+= 擊敗的冒險者
+
+Slot<n>.sav and Autosave.sav. The ammunition carried for each weapon you have found, up to what the game lets you carry. Close the game first.
+= Slot<n>.sav 和 Autosave.sav。每件已找到武器攜帶的彈藥，最多到遊戲的攜帶上限。請先關閉遊戲。
+
+Republic
+= 共和國
+
+header.bin in a save's folder. The republic's rubles, dollars and date. Close the game first.
+= 存檔資料夾中的 header.bin。共和國的盧布、美元和日期。請先關閉遊戲。
+
+Dollars
+= 美元
+
+Balls
+= 球
+
+UFOs
+= 飛碟
+
+Waves
+= 波浪
+
+Robots
+= 機器人
+
+Spiders
+= 蜘蛛
+
+Swings
+= 鞦韆
+
+Jetpacks
+= 噴射背包
+
+A Neverwinter Nights 2 character, for new games and playing online. A saved game keeps its own copy of the player.
+= 《Neverwinter Nights 2》角色，用於新遊戲和連線遊戲。已存的遊戲有自己的玩家副本。
+
+Game screen: tick the Riddler Trophies, riddles, breakable objects and bomb rioters of every area you have been to as done
+= 遊戲畫面：將去過的每個區域的謎語人獎盃、謎題、可破壞物和炸彈暴徒標記為已完成
+
+Game screen: the resources, the items in the inventory and in storage, and the refinement of the gear you have, with a Max crafting materials button. The save is decrypted and packed again on save
+= 遊戲畫面：資源、背包和倉庫中的物品，以及所有裝備的精煉等級，並有製作材料最大化按鈕。存檔會被解密，儲存時重新打包
+
+Game screen: yen, Anomaly Points, items, and the talent, bond and personality of every Digimon you own. The save is decrypted and encrypted again on save
+= 遊戲畫面：日元、異常點數、物品，以及你擁有的每隻數碼寶貝的才能、羈絆和性格。存檔會被解密，儲存時重新加密
+
+Game screen: health, experience, skill points, perks to take and SPECIAL of every squad member, and the ammo and other stacks they carry
+= 遊戲畫面：每名小隊成員的生命值、經驗、技能點、可選特長和 SPECIAL，以及攜帶的彈藥和其他堆疊物品
+
+Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of a character file, for new games and playing online. A saved game keeps its own copy of the character
+= 遊戲畫面：角色檔案的金幣、經驗、屬性值、生命值、陣營、技能和物品堆疊數量，用於新遊戲和連線遊戲。已存的遊戲有自己的角色副本
+
+Game screen: the ammunition carried for every weapon you have found
+= 遊戲畫面：每件已找到武器攜帶的彈藥
+
+Game screen: the republic's rubles and dollars, and the date
+= 遊戲畫面：共和國的盧布、美元和日期
+
+Game screen: Dark Quartz, the people rescued and play counts
+= 遊戲畫面：黑魔石、救出的人物和遊玩統計
+
+The game has nothing with that name here.
+= 遊戲的這裡沒有這個名稱的內容。
+
+A ticked entry counts as found. What was ticked when the save was opened stays.
+= 勾選的項目視為已找到。開啟存檔時已勾選的會保留。
+
+Already in the save: it stays.
+= 存檔中已有，會保留。
+
 0000.bin and the other numbered saves, from the PC version (the encryption is handled) or the Switch. Yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods you own, for both stories.
 = PC 版（加密會自動處理）或 Switch 版的 0000.bin 及其他編號存檔。兩個故事的日圓、隊伍記憶體、隊伍中數碼寶貝的 ABI、CAM 和性格，以及你擁有的消耗品、裝備和農場用品。
 
@@ -66824,9 +66977,6 @@ Close the game and turn off Steam cloud saves first. The game's two checksums ar
 
 Close the game and turn off Steam cloud saves first. The save's encryption and checksum are handled.
 = 請先關閉遊戲並關閉 Steam 雲存檔。存檔的加密和總和檢查碼會自動處理。
-
-Close the game and turn off Steam cloud saves first. The save's encryption is handled.
-= 請先關閉遊戲並關閉 Steam 雲存檔。存檔的加密會自動處理。
 
 Closet Key
 = 衣櫃鑰匙

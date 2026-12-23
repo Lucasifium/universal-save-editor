@@ -39768,6 +39768,9 @@ slot1_save01.ff8 (the auto save) … slot2_save30.ff8
 system_data.bin (title id 01006A800016E000)
 = system_data.bin (ID del titolo 01006A800016E000)
 
+gruntRushSaveFile (title id 0100ACF013E9A000)
+= gruntRushSaveFile (ID del titolo 0100ACF013E9A000)
+
 the exported .txt save
 = il salvataggio .txt esportato
 
@@ -43609,11 +43612,11 @@ Badtides (days)
 = Maree nocive (giorni)
 
 # Geometry Dash screen
-Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers
-= Schermata di gioco: stelle, lune, monete, orb, diamanti, chiavi, frammenti e contatori di gioco. Gli strati XOR, base64 e gzip vengono tolti e rimessi al salvataggio. Le modifiche valgono solo offline: l'account online conserva i propri valori
+Game screen: stars, moons, coins, orbs, diamonds, keys, shards, play counts and unlocked icons. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers
+= Schermata di gioco: stelle, lune, monete, orb, diamanti, chiavi, frammenti, contatori di gioco e icone sbloccate. Gli strati XOR, base64 e gzip vengono tolti e rimessi al salvataggio. Le modifiche valgono solo offline: l'account online conserva i propri valori
 
-CCGameManager.dat from %LOCALAPPDATA%\\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards and play counts. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
-= CCGameManager.dat da %LOCALAPPDATA%\GeometryDash (gli strati XOR, base64 e gzip vengono tolti e rimessi per te). Stelle, lune, monete, orb, diamanti, chiavi, frammenti e contatori di gioco. Le modifiche valgono solo offline: il tuo account online conserva i propri valori, salvare o caricare l'account nelle impostazioni del gioco può sovrascriverli, e le classifiche possono rimuovere account con stelle o monete modificate. Chiudi prima il gioco.
+CCGameManager.dat from %LOCALAPPDATA%\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards, play counts and the icons you have unlocked. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
+= CCGameManager.dat da %LOCALAPPDATA%\GeometryDash (gli strati XOR, base64 e gzip vengono tolti e rimessi per te). Stelle, lune, monete, orb, diamanti, chiavi, frammenti, contatori di gioco e icone sbloccate. Le modifiche valgono solo offline: il tuo account online conserva i propri valori, salvare o caricare l'account nelle impostazioni del gioco può sovrascriverli, e le classifiche possono rimuovere account con stelle o monete modificate. Chiudi prima il gioco.
 
 Moons
 = Lune
@@ -59179,6 +59182,9 @@ The emulator's save folder: Kega Fusion keeps it next to the ROM or in its batte
 There is no room left in this bag.
 = Non c'è più posto in questa borsa.
 
+There is no room left in this save.
+= Non c'è più posto in questo salvataggio.
+
 Time Attack
 = Corsa a tempo
 
@@ -66812,6 +66818,153 @@ checkpoint.sav in RememberMeSave<number>, in Steam\\userdata\\<number>\\228300\\
 save*.dat from the save folder in the game's Steam folder. Krowns, influence, happiness, valour points, companions, professions, paths, gear and items. Close the game first.
 = save*.dat dalla cartella save nella cartella Steam del gioco. Krowns, influenza, felicità, punti valore, compagni, professioni, vie, equipaggiamento e oggetti. Chiudi prima il gioco.
 
+Close the game and turn off Steam cloud saves first.
+= Chiudi prima il gioco e disattiva i salvataggi cloud di Steam.
+
+Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= Chiudi prima il gioco e disattiva i salvataggi cloud di Steam. Della cifratura del salvataggio si occupa il programma.
+
+Bleake Island
+= Bleake Island
+
+Miagani Island
+= Miagani Island
+
+Founders' Island
+= Founders' Island
+
+Stagg Airships
+= Stagg Airships
+
+Panessa Studios
+= Panessa Studios
+
+Arkham Knight HQ
+= Arkham Knight HQ
+
+BAK1Save<n>x<m>.sgd. Tick a Riddler Trophy, riddle, breakable object or bomb rioter to count it as done; what is already done stays done. An area shows up once you have been there. Leave one for yourself: the achievement comes with the last one found in the game. Close the game and turn off Steam cloud saves first.
+= BAK1Save<n>x<m>.sgd. Spunta un trofeo dell'Enigmista, un indovinello, un oggetto da rompere o un rivoltoso con bomba per segnarlo come fatto; ciò che è già fatto resta tale. Una zona appare dopo che ci sei stato. Lasciane uno: l'obiettivo arriva con l'ultimo trovato nel gioco. Chiudi prima il gioco e disattiva i salvataggi cloud di Steam.
+
+The resources, the items in the inventory and the storage, and the refinement of the gear you have. Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= Le risorse, gli oggetti nell'inventario e nel deposito e il potenziamento dell'equipaggiamento che hai. Chiudi prima il gioco e disattiva i salvataggi cloud di Steam. Della cifratura del salvataggio si occupa il programma.
+
+Sets every crafting and refinement material in the inventory to a full stack, up to 100 each.
+= Porta ogni materiale di creazione e potenziamento nell'inventario a una pila completa, fino a 100 ciascuno.
+
+Refinement
+= Potenziamento
+
+dmc3.sav of the HD Collection or save0.sav of the 2006 release. Red orbs, health, items and the level and experience of every style, for each save slot. Close the game and turn off Steam cloud saves first.
+= dmc3.sav della HD Collection o save0.sav dell'edizione del 2006. Sfere rosse, salute, oggetti, livello ed esperienza di ogni stile, per ogni slot. Chiudi prima il gioco e disattiva i salvataggi cloud di Steam.
+
+Money, Anomaly Points, items and the talent, bond and personality of every Digimon you own. Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= Denaro, punti anomalia, oggetti e il talento, il legame e la personalità di ogni Digimon che hai. Chiudi prima il gioco e disattiva i salvataggi cloud di Steam. Della cifratura del salvataggio si occupa il programma.
+
+Anomaly Points
+= Punti anomalia
+
+Agent rank
+= Grado agente
+
+Digimon
+= Digimon
+
+Box
+= Box
+
+Campaign saves (.sav). The squad where the game was saved: health, experience, skill points, perks to take, S.P.E.C.I.A.L. and the things each one carries. Close the game first.
+= Salvataggi della campagna (.sav). La squadra nel punto in cui hai salvato: salute, esperienza, punti abilità, vantaggi da scegliere, S.P.E.C.I.A.L. e ciò che ognuno porta. Chiudi prima il gioco.
+
+Perks to take
+= Vantaggi da scegliere
+
+gruntRushSaveFile. Dark Quartz, the people rescued and play counts. Close the game first.
+= gruntRushSaveFile. Quarzo oscuro, le persone salvate e i contatori di gioco. Chiudi prima il gioco.
+
+Dark Quartz
+= Quarzo oscuro
+
+Druid
+= Druido
+
+Death Knight
+= Cavaliere della morte
+
+Elite kills
+= Élite sconfitti
+
+Adventurers defeated
+= Avventurieri sconfitti
+
+Slot<n>.sav and Autosave.sav. The ammunition carried for each weapon you have found, up to what the game lets you carry. Close the game first.
+= Slot<n>.sav e Autosave.sav. Le munizioni trasportate per ogni arma trovata, fino al limite del gioco. Chiudi prima il gioco.
+
+Republic
+= Repubblica
+
+header.bin in a save's folder. The republic's rubles, dollars and date. Close the game first.
+= header.bin nella cartella di un salvataggio. I rubli, i dollari e la data della repubblica. Chiudi prima il gioco.
+
+Dollars
+= Dollari
+
+Balls
+= Palle
+
+UFOs
+= UFO
+
+Waves
+= Onde
+
+Robots
+= Robot
+
+Spiders
+= Ragni
+
+Swings
+= Swing
+
+Jetpacks
+= Jetpack
+
+A Neverwinter Nights 2 character, for new games and playing online. A saved game keeps its own copy of the player.
+= Un personaggio di Neverwinter Nights 2, per nuove partite e per giocare online. Una partita salvata ha la propria copia del giocatore.
+
+Game screen: tick the Riddler Trophies, riddles, breakable objects and bomb rioters of every area you have been to as done
+= Schermata di gioco: segna come fatti i trofei dell'Enigmista, gli indovinelli, gli oggetti da rompere e i rivoltosi con bomba di ogni zona visitata
+
+Game screen: the resources, the items in the inventory and in storage, and the refinement of the gear you have, with a Max crafting materials button. The save is decrypted and packed again on save
+= Schermata di gioco: le risorse, gli oggetti nell'inventario e nel deposito e il potenziamento dell'equipaggiamento che hai, con un pulsante per portare al massimo i materiali di creazione. Il salvataggio viene decifrato e ricompresso quando salvi
+
+Game screen: yen, Anomaly Points, items, and the talent, bond and personality of every Digimon you own. The save is decrypted and encrypted again on save
+= Schermata di gioco: yen, punti anomalia, oggetti e il talento, il legame e la personalità di ogni Digimon che hai. Il salvataggio viene decifrato e cifrato di nuovo quando salvi
+
+Game screen: health, experience, skill points, perks to take and SPECIAL of every squad member, and the ammo and other stacks they carry
+= Schermata di gioco: salute, esperienza, punti abilità, vantaggi da scegliere e SPECIAL di ogni membro della squadra, più le munizioni e le altre pile che portano
+
+Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of a character file, for new games and playing online. A saved game keeps its own copy of the character
+= Schermata di gioco: oro, esperienza, punteggi di caratteristica, punti ferita, allineamento, abilità e quantità degli oggetti di un file personaggio, per nuove partite e per giocare online. Una partita salvata ha la propria copia del personaggio
+
+Game screen: the ammunition carried for every weapon you have found
+= Schermata di gioco: le munizioni trasportate per ogni arma trovata
+
+Game screen: the republic's rubles and dollars, and the date
+= Schermata di gioco: i rubli e i dollari della repubblica e la data
+
+Game screen: Dark Quartz, the people rescued and play counts
+= Schermata di gioco: quarzo oscuro, le persone salvate e i contatori di gioco
+
+The game has nothing with that name here.
+= Qui il gioco non ha nulla con quel nome.
+
+A ticked entry counts as found. What was ticked when the save was opened stays.
+= Una voce spuntata conta come trovata. Ciò che era spuntato all'apertura del salvataggio resta.
+
+Already in the save: it stays.
+= Già nel salvataggio: resta.
+
 0000.bin and the other numbered saves, from the PC version (the encryption is handled) or the Switch. Yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods you own, for both stories.
 = 0000.bin e gli altri salvataggi numerati, dalla versione PC (la cifratura è gestita) o da Switch. Yen, memoria della squadra, ABI, CAM e personalità dei Digimon in squadra, oltre a provviste, equipaggiamento e articoli della fattoria che possiedi, per entrambe le storie.
 
@@ -66832,9 +66985,6 @@ Close the game and turn off Steam cloud saves first. The game's two checksums ar
 
 Close the game and turn off Steam cloud saves first. The save's encryption and checksum are handled.
 = Chiudi prima il gioco e disattiva i salvataggi cloud di Steam. La cifratura e il checksum del salvataggio sono gestiti.
-
-Close the game and turn off Steam cloud saves first. The save's encryption is handled.
-= Chiudi prima il gioco e disattiva i salvataggi cloud di Steam. La cifratura del salvataggio è gestita.
 
 Closet Key
 = Chiave dell'armadio

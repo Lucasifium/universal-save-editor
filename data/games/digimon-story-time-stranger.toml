@@ -1,0 +1,46 @@
+name = "Digimon Story: Time Stranger"
+tab = "Agent"
+accent = [60, 130, 190]
+kind = "Digimon Story: Time Stranger save"
+markers = ["/Agent/Yen", "/Agent/Anomaly Points"]
+subtitle = '''Money, Anomaly Points, items and the talent, bond and personality of every Digimon you own. Close the game and turn off Steam cloud saves first. The save's encryption is handled.'''
+tiles = [
+    ["Yen", "/Agent/Yen"],
+    ["Anomaly Points", "/Agent/Anomaly Points"],
+]
+
+[[sections]]
+title = "Agent"
+rows = [
+    ["Name", "/Agent/Name"],
+    ["Yen", "/Agent/Yen"],
+    ["Anomaly Points", "/Agent/Anomaly Points"],
+    ["Agent rank", "/Agent/Agent rank"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
+
+[[tables]]
+title = "Party"
+path = "/Party"
+cols = [
+    ["Digimon", "/Digimon"],
+    ["Level", "/Level"],
+    ["Talent", "/Talent"],
+    ["Bond (%)", "/Bond (%)"],
+    ["Personality", "/Personality"],
+]
+
+[[tables]]
+title = "Box"
+path = "/Box"
+cols = [
+    ["Digimon", "/Digimon"],
+    ["Level", "/Level"],
+    ["Talent", "/Talent"],
+    ["Bond (%)", "/Bond (%)"],
+    ["Personality", "/Personality"],
+]

@@ -39,7 +39,8 @@ qty_keys = ["Count"]                # array: the count's key, then keys of copie
 # map: nothing more (an object of name: count)
 # ids: an array of text ids, one per thing owned, shown as ticks by name (no max):
 #   free = ["RB01"]                 #   the ids the screen may add or take out (never story items)
-#   keep = ["/Worn"]                #   pointers of arrays or slots (what is worn) whose ids stay owned
+#   keep = ["/Worn"]                #   pointers of arrays or slots (what is worn) whose ids stay owned;
+#                                   #   "=opened" keeps what the save held when it was opened
 names = [                           # [id, name]; ids without a name show as "Item <id>"
     ["Base_Carbon", "Carbon"],
 ]

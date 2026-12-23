@@ -1,0 +1,35 @@
+name = "Skul: The Hero Slayer (Switch)"
+tab = "Skul"
+accent = [120, 90, 170]
+markers = ["/IntData/=?Key=Currency~1darkQuartz~1balance/Value", "/IntData/=?Key=Progress~1WitchMastery~1skull~10/Value"]
+subtitle = '''gruntRushSaveFile. Dark Quartz, the people rescued and play counts. Close the game first.'''
+tiles = [
+    ["Dark Quartz", "/IntData/=?Key=Currency~1darkQuartz~1balance/Value"],
+]
+
+[[sections]]
+title = "Currency"
+rows = [
+    ["Dark Quartz", "/IntData/=?Key=Currency~1darkQuartz~1balance/Value"],
+    ["Gold", "/IntData/=?Key=Currency~1gold~1balance/Value"],
+    ["Bones", "/IntData/=?Key=Currency~1bone~1balance/Value"],
+]
+
+[[sections]]
+title = "Rescued"
+rows = [
+    ["Fox", "/BoolData/=?Key=Progress~1foxRescued/Value"],
+    ["Ogre", "/BoolData/=?Key=Progress~1ogreRescued/Value"],
+    ["Druid", "/BoolData/=?Key=Progress~1druidRescued/Value"],
+    ["Death Knight", "/BoolData/=?Key=Progress~1deathknightRescued/Value"],
+]
+
+[[sections]]
+title = "Statistics"
+rows = [
+    ["Deaths", "/IntData/=?Key=Progress~1deaths/Value"],
+    ["Kills", "/IntData/=?Key=Progress~1kills/Value"],
+    ["Elite kills", "/IntData/=?Key=Progress~1eliteKills/Value"],
+    ["Adventurers defeated", "/IntData/=?Key=Progress~1totalAdventurerKills/Value"],
+    ["Play time", "/IntData/=?Key=Progress~1playTime/Value"],
+]
