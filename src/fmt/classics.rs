@@ -888,6 +888,23 @@ mod tests {
     }
 
     #[test]
+    fn a_chao_has_a_color_or_a_jewel() {
+        let d = sample("sa2c");
+        let mut doc = parse(&d).unwrap();
+        let groups = doc.view.as_object().unwrap().iter();
+        let chao = groups.flat_map(|(g, rows)| rows.as_object().unwrap().iter().map(move |(r, cols)| (g, r, cols)));
+        let color = chao.filter(|(_, _, cols)| cols.get("Color").is_some()).map(|(g, r, _)| format!("/{g}/{r}/Color")).next().unwrap();
+        let jewel = color.replace("/Color", "/Jewel");
+        let at = |b: &[u8]| [b[0x3BBC - 0x40], b[0x3BBD - 0x40], b[0x3BBE - 0x40]];
+        for (p, other, want) in [(&color, &jewel, [true, true, false]), (&jewel, &color, [false, false, true]), (&color, &jewel, [true, true, false])] {
+            let some = doc.choices(p).unwrap().iter().find(|c| *c != "Normal").unwrap().clone();
+            doc.set(p, some.into()).unwrap();
+            assert_eq!(doc.view.pointer(other), Some(&"Normal".into()));
+            assert_eq!(at(&doc.to_bytes().unwrap()).map(|b| b != 0), want, "{p}");
+        }
+    }
+
+    #[test]
     fn every_value_reads_back() {
         for (key, kind) in GAMES {
             let d = sample(key);

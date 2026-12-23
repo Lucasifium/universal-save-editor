@@ -213,6 +213,13 @@ mod tests {
     }
 
     #[test]
+    fn numbers_keep_six_decimals() {
+        let mut t = parse(TEXT).unwrap();
+        t.set("/list/2", json!(37.2686655)).unwrap();
+        assert_eq!(parse(&t.to_bytes().unwrap()).unwrap().view, t.view);
+    }
+
+    #[test]
     fn damaged_files_are_refused() {
         let d = save();
         for i in (0..d.len()).step_by(7) {

@@ -188,7 +188,9 @@ fn belongings(b: &mut Builder, bags: &[Bag]) {
                 } else if i.ammo >= 0 {
                     b.ranged(&[title, &name, "Rounds loaded"], i.at, Kind::I32, 0, 999);
                 } else if i.count >= 0 {
-                    b.ranged(&[title, &name, "Count"], i.at, Kind::I32, 0, 999_999);
+                    // One of a thing that wears out would be listed with its condition instead.
+                    let least = if i.condition >= 0.0 { 2 } else { 0 };
+                    b.ranged(&[title, &name, "Count"], i.at, Kind::I32, least, 999_999);
                 }
             }
         }
@@ -345,6 +347,18 @@ mod tests {
         assert_eq!(out.len(), d.len());
         assert_eq!(parse(&out).unwrap().view.pointer("/Stash/Nuts Bolts/Count"), Some(&50.into()));
         assert_eq!(parse(&out).unwrap().view.pointer("/Player/Money"), Some(&500_000.into()));
+    }
+
+    /// A stack of things that wear out stays one: a single one is listed with its condition.
+    #[test]
+    fn a_stack_of_what_wears_out_stays_one() {
+        let mut d = with_bags();
+        let count = crate::fmt::find_bytes(&d, &[10u32.to_le_bytes(), (-1f32).to_le_bytes()].concat()).unwrap();
+        d[count + 4..count + 8].copy_from_slice(&1f32.to_le_bytes());
+        let mut doc = parse(&d).unwrap();
+        assert!(doc.set("/Backpack/Metal Scrap/Count", 1.into()).is_err());
+        doc.set("/Backpack/Metal Scrap/Count", 2.into()).unwrap();
+        assert!(doc.agrees_with(&parse(&doc.to_bytes().unwrap()).unwrap()));
     }
 
     /// Runs of edits, those that add or remove something included, save and read back.
