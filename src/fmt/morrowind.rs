@@ -21,6 +21,7 @@
 //! The `GAME` record's `GMDT` repeats the health for the load screen, so it is kept equal. The
 //! record framing is as described by the long-standing community documentation of the format.
 
+use super::oblivion::ATTRIBUTES;
 use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use std::collections::{HashMap, HashSet};
@@ -29,7 +30,6 @@ use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Morrowind save";
 
-const ATTRIBUTES: [&str; 8] = ["Strength", "Intelligence", "Willpower", "Agility", "Speed", "Endurance", "Personality", "Luck"];
 const SKILLS: [&str; 27] = [
     "Block", "Armorer", "Medium armor", "Heavy armor", "Blunt weapon", "Long blade", "Axe", "Spear", "Athletics", "Enchant", "Destruction",
     "Alteration", "Illusion", "Conjuration", "Mysticism", "Restoration", "Alchemy", "Unarmored", "Security", "Sneak", "Acrobatics", "Light armor",

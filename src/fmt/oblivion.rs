@@ -28,7 +28,7 @@ pub const KIND: &str = "Oblivion save";
 /// The same `.ess` as Oblivion Remastered keeps it inside its `.sav` (format 0.127).
 pub const KIND_REMASTERED: &str = "Oblivion Remastered save";
 
-const ATTRIBUTES: [&str; 8] = ["Strength", "Intelligence", "Willpower", "Agility", "Speed", "Endurance", "Personality", "Luck"];
+pub(super) const ATTRIBUTES: [&str; 8] = ["Strength", "Intelligence", "Willpower", "Agility", "Speed", "Endurance", "Personality", "Luck"];
 const SKILLS: [&str; 21] = [
     "Armorer", "Athletics", "Blade", "Block", "Blunt", "Hand to Hand", "Heavy Armor", "Alchemy", "Alteration", "Conjuration", "Destruction",
     "Illusion", "Mysticism", "Restoration", "Acrobatics", "Light Armor", "Marksman", "Mercantile", "Security", "Sneak", "Speechcraft",

@@ -24,7 +24,7 @@ use serde_json::Value;
 const HEADER_LEN: usize = 30_051;
 const SKILLS: usize = 18;
 
-const SPECIAL: [&str; 7] = ["Strength", "Perception", "Endurance", "Charisma", "Intelligence", "Agility", "Luck"];
+pub(crate) const SPECIAL: [&str; 7] = ["Strength", "Perception", "Endurance", "Charisma", "Intelligence", "Agility", "Luck"];
 
 const SKILL_NAMES: [&str; SKILLS] = [
     "Small Guns", "Big Guns", "Energy Weapons", "Unarmed", "Melee Weapons", "Throwing", "First Aid", "Doctor", "Sneak", "Lockpick", "Steal", "Traps", "Science",

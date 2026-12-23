@@ -172,7 +172,8 @@ fn gear(b: &mut Builder, d: &[u8], map: &HashMap<u32, usize>, g: &Gear) {
 
 const ARMOUR_NAMES: u32 = 0x754e_8549;
 const ARMOUR_DYE: u32 = 0x183e_2a32;
-const DYES: [(&str, u32); 16] = [
+/// Dye colours in the order Breath of the Wild numbers them, with the hash this game keeps.
+pub(super) const DYES: [(&str, u32); 16] = [
     (tx("Default colour"), 0xb6ee_de09),
     (tx("Blue"), 0xe291_1aba),
     (tx("Red"), 0x6e1a_9181),

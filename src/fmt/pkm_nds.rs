@@ -2,6 +2,7 @@
 //! White 2 (Nintendo DS) saves: 512 KiB `.sav` files, also the DeSmuME `.dsv` flavour with its
 //! footer. Record and block layouts follow PKHeX (GPL-3.0).
 
+use super::pokemon3::KANTO_BADGES as KANTO;
 use super::bytes::le32;
 use super::pkm::{crc16_ccitt, Builder, Finish, Gen, Slot, Txt};
 use super::pkm_dex::Dex;
@@ -139,7 +140,6 @@ fn finish5(out: &mut Vec<u8>, p: &[usize]) -> Result<Vec<u8>, String> {
 
 const SINNOH: [&str; 8] = ["Coal", "Forest", "Cobble", "Fen", "Relic", "Mine", "Icicle", "Beacon"];
 const JOHTO: [&str; 8] = ["Zephyr", "Hive", "Plain", "Fog", "Storm", "Mineral", "Glacier", "Rising"];
-const KANTO: [&str; 8] = ["Boulder", "Cascade", "Thunder", "Rainbow", "Soul", "Marsh", "Volcano", "Earth"];
 const UNOVA1: [&str; 8] = ["Trio", "Basic", "Insect", "Bolt", "Quake", "Jet", "Freeze", "Legend"];
 const UNOVA2: [&str; 8] = ["Basic", "Toxic", "Insect", "Bolt", "Quake", "Jet", "Legend", "Wave"];
 

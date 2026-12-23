@@ -2,6 +2,7 @@
 //! (Nintendo 3DS, also Citra-family emulators) `main` saves, as exported by Checkpoint, JKSM or
 //! the emulator. Block tables, checksums and record layouts follow PKHeX (GPL-3.0).
 
+use super::pokemon3::HOENN_BADGES as HOENN;
 use super::pkm::{crc16_ccitt, Builder, EXPORTED, Field, Finish, Gen, Slot, Txt};
 use super::pkm_dex::Dex;
 use super::pkm_rules::Edition;
@@ -137,7 +138,6 @@ fn sign(checksums: &[u8]) -> Result<[u8; 0x80], String> {
 }
 
 const KALOS: [&str; 8] = ["Bug", "Cliff", "Rumble", "Plant", "Voltage", "Fairy", "Psychic", "Iceberg"];
-const HOENN: [&str; 8] = ["Stone", "Knuckle", "Dynamo", "Heat", "Balance", "Feather", "Mind", "Rain"];
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {

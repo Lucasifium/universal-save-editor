@@ -89,7 +89,7 @@ const SKILLS_VIII: [&str; 39] = [
 const RENAMED_VIII: [(usize, &str); 5] = [(55, "Telepathy"), (56, "Remove Fear"), (58, "Mind Blast"), (81, "Summon Wisp"), (95, "Dark Grasp")];
 
 /// Base values the game keeps next to their bonuses, so four bytes apart.
-const ATTRIBUTES: [&str; 7] = ["Might", "Intellect", "Personality", "Endurance", "Speed", "Accuracy", "Luck"];
+pub(super) const ATTRIBUTES: [&str; 7] = ["Might", "Intellect", "Personality", "Endurance", "Speed", "Accuracy", "Luck"];
 
 type Row = (&'static str, usize, Kind, i64, i64);
 

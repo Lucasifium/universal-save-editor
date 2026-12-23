@@ -2,6 +2,7 @@
 //! numbered files, two of which hold the characters and the party. Places and names as described
 //! by ScummVM's Xeen engine.
 
+use super::mm7::ATTRIBUTES as STATS;
 use super::fields::{Builder, Checksum, Choices, Kind};
 use crate::tree::TreeDoc;
 
@@ -20,7 +21,6 @@ const SEXES: [&str; 2] = ["Male", "Female"];
 const RACES: [&str; 5] = ["Human", "Elf", "Dwarf", "Gnome", "Half-orc"];
 const CLASSES: [&str; 10] = ["Knight", "Paladin", "Archer", "Cleric", "Sorcerer", "Robber", "Ninja", "Barbarian", "Druid", "Ranger"];
 /// Each is a value and then the part of it that wears off.
-const STATS: [&str; 7] = ["Might", "Intellect", "Personality", "Endurance", "Speed", "Accuracy", "Luck"];
 const CONDITIONS: [&str; 16] = [
     "Cursed", "Heart broken", "Weak", "Poisoned", "Diseased", "Insane", "In love", "Drunk", "Asleep", "Depressed", "Confused", "Paralyzed",
     "Unconscious", "Dead", "Stoned", "Eradicated",

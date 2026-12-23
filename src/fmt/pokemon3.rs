@@ -7,6 +7,7 @@
 //! money / bag quantities are XORed with a per-save security key. All of that is
 //! redone on save, so the game accepts the file.
 
+use super::pkm::STATS;
 use super::bytes::le32;
 use super::pkm_dex::STATES;
 use crate::tree::{int_in, Backend, TreeDoc};
@@ -83,7 +84,6 @@ const BALLS: [&str; 13] = [
     "", "Master Ball", "Ultra Ball", "Great Ball", "Poké Ball", "Safari Ball", "Net Ball", "Dive Ball", "Nest Ball", "Repeat Ball", "Timer Ball",
     "Luxury Ball", "Premier Ball",
 ];
-const STATS: [&str; 6] = ["HP", "Attack", "Defense", "Speed", "Sp. Atk", "Sp. Def"];
 
 /// Name for an index in a table, or `#n` when the table has no name for it.
 fn name_of(table: &[String], i: usize) -> String {
@@ -241,8 +241,8 @@ impl Game {
     }
 }
 
-const HOENN_BADGES: [&str; 8] = ["Stone", "Knuckle", "Dynamo", "Heat", "Balance", "Feather", "Mind", "Rain"];
-const KANTO_BADGES: [&str; 8] = ["Boulder", "Cascade", "Thunder", "Rainbow", "Soul", "Marsh", "Volcano", "Earth"];
+pub(super) const HOENN_BADGES: [&str; 8] = ["Stone", "Knuckle", "Dynamo", "Heat", "Balance", "Feather", "Mind", "Rain"];
+pub(super) const KANTO_BADGES: [&str; 8] = ["Boulder", "Cascade", "Thunder", "Rainbow", "Soul", "Marsh", "Volcano", "Earth"];
 
 #[derive(Clone, Debug)]
 struct Layout {
