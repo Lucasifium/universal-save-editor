@@ -2923,6 +2923,414 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Zaznacz coś i zapisz; od tej pory Lunais to ma. Na liście jest tylko to, czego jeszcze nie masz, a zaklęcie lub pierścień wymaga najpierw swojej kuli. Przedmioty i ekwipunek zaczynają od jednej sztuki. Karty dostępu i przedmioty fabularne pominięto.
 
+# src/game_ui/kotor.rs
+
+Game screen: the player and party members (attributes, skills, feats, Force powers, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
+= Ekran gry: gracz i członkowie drużyny (atrybuty, umiejętności, atuty, zdolności Mocy, HP i punkty Mocy, XP) oraz ile sztuk każdego przedmiotu niesie drużyna z SAVEGAME.sav; każda zmienna fabuły (flagi i liczby globalne: wybory i etapy zadań, według nazw z gry) z GLOBALVARS.res; kredyty, XP drużyny oraz (KOTOR II) wpływ, komponenty i chemikalia z PARTYTABLE.res.
+
+How many of each item is in the stack. The game may cut a stack back to what the item allows; items can't be added or removed here.
+= Ile każdego przedmiotu jest w stosie. Gra może zmniejszyć stos do tego, na co pozwala przedmiot; nie można tu dodawać ani usuwać przedmiotów.
+
+Feats meant for another class or for droids can be ticked too, but may do nothing.
+= Atuty przeznaczone dla innej klasy lub dla droidów też można zaznaczyć, ale mogą nic nie dawać.
+
+Learn every Force power
+= Naucz wszystkich zdolności Mocy
+
+Lightsaber forms and powers that belong to certain characters stay as they are.
+= Formy walki mieczem świetlnym i zdolności należące do konkretnych postaci pozostają bez zmian.
+
+# src/game_ui/wwz.rs
+
+Brings every class to level 30 with all of its skills.
+= Podnosi każdą klasę do poziomu 30 ze wszystkimi umiejętnościami.
+
+Brings every weapon to its highest level and buys all of its upgrades. Skins stay as they are.
+= Podnosi każdą broń do najwyższego poziomu i kupuje wszystkie ulepszenia. Skórki pozostają bez zmian.
+
+Class {0}
+= Klasa {0}
+
+Dronemaster
+= Mistrz dronów
+
+Exterminator
+= Eksterminator
+
+Hellraiser
+= Podżegacz
+
+Medic
+= Medyk
+
+Slasher
+= Rębacz
+
+Vanguard
+= Awangarda
+
+Game screen: currency, coins, account level, classes with their skills and prestige, weapons, outfits and rewards
+= Ekran gry: waluta, monety, poziom konta, klasy z umiejętnościami i prestiżem, broń, stroje i nagrody
+
+Icon frames
+= Ramki ikon
+
+Jerusalem
+= Jerozolima
+
+Marseille
+= Marsylia
+
+Moscow
+= Moskwa
+
+New York
+= Nowy Jork
+
+Tokyo
+= Tokio
+
+Max every class
+= Maksuj każdą klasę
+
+Max every weapon
+= Maksuj każdą broń
+
+Pump-action shotgun
+= Strzelba pump-action
+
+Sawed-off Benelli shotgun
+= Obrzyn Benelli
+
+Sawed-off double-barreled shotgun
+= Obrzyn dwulufowy
+
+M79 grenade launcher
+= Granatnik M79
+
+AR-10 sniper rifle
+= Karabin snajperski AR-10
+
+Tier (0 to 4)
+= Ranga (0–4)
+
+Unlock every outfit and reward
+= Odblokuj wszystkie stroje i nagrody
+
+Unlocks everything in the Unlocks list.
+= Odblokowuje wszystko z listy odblokowań.
+
+Upgrades bought
+= Kupione ulepszenia
+
+AK rifle
+= Karabin AK
+
+AR-15 rifle
+= Karabin AR-15
+
+ASh-12 rifle
+= Karabin ASh-12
+
+FAL rifle
+= Karabin FAL
+
+FAMAS rifle
+= Karabin FAMAS
+
+M16 rifle
+= Karabin M16
+
+Mini-14 rifle
+= Karabin Mini-14
+
+SCAR rifle
+= Karabin SCAR
+
+Tavor rifle
+= Karabin Tavor
+
+Glock pistol
+= Pistolet Glock
+
+M1911 pistol
+= Pistolet M1911
+
+Benelli shotgun
+= Strzelba Benelli
+
+Saiga shotgun
+= Strzelba Saiga
+
+CPW submachine gun
+= Pistolet maszynowy CPW
+
+UMP submachine gun
+= Pistolet maszynowy UMP
+
+Uzi submachine gun
+= Pistolet maszynowy Uzi
+
+Vector submachine gun
+= Pistolet maszynowy Vector
+
+user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots. Currency, classes, weapons, outfits and rewards. Keep the file's name, since the game reads it with that. In later versions the weapons are in user_firearms.dat beside it. Close the game first.
+= user_progression.dat z %LOCALAPPDATA%\Saber\WWZ\client\storage\slots. Waluta, klasy, broń, stroje i nagrody. Nie zmieniaj nazwy pliku, bo gra używa jej do odczytu. W nowszych wersjach broń znajduje się obok, w user_firearms.dat. Najpierw zamknij grę.
+
+user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots: the level and experience of every weapon. Keep the file's name, since the game reads it with that. Close the game first.
+= user_firearms.dat, obok user_progression.dat w %LOCALAPPDATA%\Saber\WWZ\client\storage\slots: poziom i doświadczenie każdej broni. Nie zmieniaj nazwy pliku, bo gra używa jej do odczytu. Najpierw zamknij grę.
+
+# src/game_ui/wreckfest.rs and more
+
+A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Close the game first.
+= Plik Quicksave lub Autosave: potrzeby, umiejętności, torba, magazyn wioski, mieszkańcy, przepisy i zasady świata. Pieniądze to przedmiot Coin w torbie. Najpierw zamknij grę.
+
+A save from %LOCALAPPDATA%\\Medieval_Dynasty\\Saved\\SaveGames, from version 2 of the game on. Every player's needs, skills and bag, the village storage, your villagers and the world rules. Coins are in the bag. Close the game first.
+= Zapis z %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames, od wersji 2 gry. Potrzeby, umiejętności i torba każdego gracza, magazyn wioski, mieszkańcy i zasady świata. Monety są w torbie. Najpierw zamknij grę.
+
+Add missions and grades
+= Dodaj misje i oceny
+
+Air filtering unit
+= Filtr powietrza
+
+An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health, hideout and the stacks of roubles, dollars and euros in your stash.
+= Profil SPT (user/profiles/<id>.json), zwykły plik JSON. Poziom i doświadczenie twojego PMC, umiejętności, reputacja u handlarzy, zdrowie, kryjówka oraz stosy rubli, dolarów i euro w skrytce.
+
+Animal damage (times)
+= Obrażenia od zwierząt (razy)
+
+Animal health (times)
+= Zdrowie zwierząt (razy)
+
+Armor wear (times)
+= Zużycie pancerza (razy)
+
+Bandit damage (times)
+= Obrażenia od bandytów (razy)
+
+Bitcoin farm
+= Kopalnia bitcoinów
+
+Booze generator
+= Bimbrownia
+
+Brings every skill of your PMC to the elite level.
+= Podnosi każdą umiejętność twojego PMC do poziomu elitarnego.
+
+Build the whole hideout
+= Rozbuduj całą kryjówkę
+
+Building limit (times)
+= Limit budynków (razy)
+
+Choose a color
+= Wybierz kolor
+
+Counts every mission as completed with the best grade, which opens the gear and clothing it gives.
+= Zalicza każdą misję z najlepszą oceną, co otwiera wyposażenie i ubrania za nią.
+
+Days per season
+= Dni w porze roku
+
+Dropped items don't spoil
+= Upuszczone przedmioty się nie psują
+
+Dynasty reputation
+= Reputacja dynastii
+
+Factory paint
+= Lakier fabryczny
+
+Fast building
+= Szybkie budowanie
+
+Fast crafting
+= Szybkie wytwarzanie
+
+Food storage
+= Magazyn żywności
+
+Food villagers need (times)
+= Zapotrzebowanie wieśniaków na żywność (razy)
+
+Fuel in the tank
+= Paliwo w zbiorniku
+
+Fuel tank size
+= Pojemność zbiornika paliwa
+
+Game screen: credits, experience and tournament fame from career.cres, and the paint of every car from cars5.ccrs
+= Ekran gry: kredyty, doświadczenie i sława turniejowa z career.cres oraz lakier każdego auta z cars5.ccrs
+
+Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels, the bag and the village storage by name (money is the Coin item), your villagers, recipes and the world rules
+= Ekran gry: zdrowie, wytrzymałość, jedzenie i woda, reputacja, podatek, punkty technologii, poziomy umiejętności, torba i magazyn wioski z nazwami (pieniądze to przedmiot Coin), mieszkańcy, przepisy i zasady świata
+
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). The roster opens for Tree editing
+= Ekran gry: najlepszy wynik, najlepszy czas i liczba ukończeń każdej misji (LevelStats.sav) oraz misje i oceny otwierające nagrody (MetaGameProfile.sav). Skład otwiera się do edycji w Drzewie
+
+Game screen: the player's and the station's money, popularity, fuel, the station's levels, stock and decorations
+= Ekran gry: pieniądze gracza i stacji, popularność, paliwo, poziomy stacji, zapasy i dekoracje
+
+Game screen: your PMC's level, experience, skills, trader standing, health, hideout and the roubles, dollars and euros stacks in the stash
+= Ekran gry: poziom, doświadczenie, umiejętności, reputacja u handlarzy, zdrowie i kryjówka twojego PMC oraz stosy rubli, dolarów i euro w skrytce
+
+GameSave_N.sav or AutoSaveN.sav from %LOCALAPPDATA%\\GSS2\\Saved\\SaveGames. Money, popularity, fuel, stock, decorations and the station's level. Close the game first.
+= GameSave_N.sav lub AutoSaveN.sav z %LOCALAPPDATA%\GSS2\Saved\SaveGames. Pieniądze, popularność, paliwo, zapasy, dekoracje i poziom stacji. Najpierw zamknij grę.
+
+Garage income
+= Przychód z warsztatu
+
+Garage level
+= Poziom warsztatu
+
+Generator
+= Agregat
+
+Grades
+= Oceny
+
+Hall of fame
+= Galeria sławy
+
+Heating
+= Ogrzewanie
+
+Hideout
+= Kryjówka
+
+Illumination
+= Oświetlenie
+
+Intelligence center
+= Centrum wywiadu
+
+Lavatory
+= Łazienka
+
+Library
+= Biblioteka
+
+Lime
+= Limonkowy
+
+Magenta
+= Karmazynowy róż
+
+Medstation
+= Stacja medyczna
+
+MetaGameProfile.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames: the missions you have completed and the grades you earned on them, which open the gear and clothing rewards. Close the game first.
+= MetaGameProfile.sav z %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames: ukończone misje i zdobyte oceny, które otwierają wyposażenie i ubrania. Najpierw zamknij grę.
+
+Nutrition unit
+= Stanowisko żywieniowe
+
+Opens every building and crafting recipe, whatever technology you have.
+= Otwiera każdy przepis budowlany i rzemieślniczy, niezależnie od technologii.
+
+Own color
+= Własny kolor
+
+Paint
+= Lakier
+
+Paint every car
+= Pomaluj wszystkie auta
+
+Please every villager
+= Uszczęśliw wszystkich mieszkańców
+
+Reputation gain (times)
+= Zyskiwana reputacja (razy)
+
+Rest space
+= Miejsce odpoczynku
+
+Scav case
+= Skrzynka scava
+
+Sets every station except the stash to its highest level.
+= Ustawia każde stanowisko poza skrytką na najwyższy poziom.
+
+Sets the affection and mood of everyone in your village to 100.
+= Ustawia sympatię i nastrój wszystkich w wiosce na 100.
+
+Shooting range
+= Strzelnica
+
+Skill experience (times)
+= Doświadczenie umiejętności (razy)
+
+Sky blue
+= Błękitny
+
+Solar power
+= Energia słoneczna
+
+Teal
+= Morski
+
+Technology gain (times)
+= Zyskiwana technologia (razy)
+
+Tick a mission or a grade and save. Only what you don't have yet is listed, and the missions of the add-ons are left out.
+= Zaznacz misję lub ocenę i zapisz. Na liście jest tylko to, czego jeszcze nie masz, bez misji z dodatków.
+
+Tutorial completed
+= Samouczek ukończony
+
+Unlimited carry weight
+= Nieograniczony udźwig
+
+Unlimited food
+= Nieograniczone jedzenie
+
+Unlimited health
+= Nieograniczone zdrowie
+
+Unlimited stamina
+= Nieograniczona wytrzymałość
+
+Unlimited water
+= Nieograniczona woda
+
+Unlock every recipe
+= Odblokuj wszystkie przepisy
+
+Unlock every reward
+= Odblokuj wszystkie nagrody
+
+Vents
+= Wentylacja
+
+Village
+= Wioska
+
+Warehouse level
+= Poziom magazynu
+
+Water collector
+= Kolektor wody
+
+Water villagers need (times)
+= Zapotrzebowanie wieśniaków na wodę (razy)
+
+Weapon wear (times)
+= Zużycie broni (razy)
+
+Wood villagers need (times)
+= Zapotrzebowanie wieśniaków na drewno (razy)
+
+Workbench
+= Warsztat
+
+career.cres from Steam\\userdata\\<account>\\228380\\local\\wreckfest, Documents\\My Games\\wreckfest or the GOG profile folder: credits, experience and tournament fame. Open cars5.ccrs beside it to paint your cars.
+= career.cres ze Steam\userdata\<account>\228380\local\wreckfest, Documents\My Games\wreckfest lub folderu profilu GOG: kredyty, doświadczenie i sława turniejowa. Otwórz leżący obok plik cars5.ccrs, aby pomalować auta.
+
+cars5.ccrs, beside career.cres in the game's profile folder. Give each car a color, or paint them all at once. Pick Factory paint to take a color off again. Close the game first.
+= cars5.ccrs, obok career.cres w folderze profilu gry. Nadaj kolor każdemu autu albo pomaluj wszystkie naraz. Wybierz Lakier fabryczny, aby usunąć kolor. Najpierw zamknij grę.
+
 # src/game_ui/src/game_ui/worldbox.rs, ftl.rs
 
 Age of Ash
@@ -12482,9 +12890,6 @@ Wrenches spent
 Yellow orbs
 = Żółte kule
 
-career.cres from Steam\\userdata\\<account>\\228380\\local\\wreckfest, Documents\\My Games\\wreckfest or the GOG profile folder: credits, experience and tournament fame. The cars file opens as hex.
-= career.cres z Steam\userdata\<account>\228380\local\wreckfest, Documents\My Games\wreckfest lub folderu profilu GOG: kredyty, doświadczenie i sława turniejowa. Plik samochodów otwiera się w trybie szesnastkowym.
-
 dmc1.sav from Steam\\userdata\\<account>\\631510\\remote: orbs and play time of each used slot.
 = dmc1.sav z Steam\userdata\<account>\631510\remote: kule i czas gry każdego używanego slotu.
 
@@ -12496,9 +12901,6 @@ savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>: sk
 
 steamcampaign01.sav from %APPDATA%\\Glaiel Games\\Mewgenics\\<Steam id>\\saves (a SQLite database). The cats' own data is kept as it is.
 = steamcampaign01.sav z %APPDATA%\Glaiel Games\Mewgenics\<Steam id>\saves (baza danych SQLite). Własne dane kotów pozostają bez zmian.
-
-user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots (unpacked with the key derived from the file name, and packed again).
-= user_progression.dat z %LOCALAPPDATA%\Saber\WWZ\client\storage\slots (rozpakowywany kluczem wyprowadzonym z nazwy pliku i pakowany z powrotem).
 
 Days
 = Dni
@@ -12718,9 +13120,6 @@ A .prison save. The bank balance, the top-level settings and the bureaucracy res
 
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = Profil z 2005 roku (PC lub PlayStation 2); MD5 pliku jest obliczane ponownie przy zapisie
-
-A Quicksave or Autosave file. Money is the Coin item in the bag; skill levels and the four technology point pools are below.
-= Plik Quicksave lub Autosave. Pieniądze to przedmiot Coin w torbie; poziomy umiejętności i cztery pule punktów technologii są poniżej.
 
 A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for you). Name, gold, experience, play time, party members, and the item, weapon and armor ids. Layout from BenjaminUrquhart's DeltatravelerSaveEditor.
 = SAVEn.sav (plik .NET BinaryFormatter; jest rozpakowywany i zapisywany z powrotem za ciebie). Nazwa, złoto, doświadczenie, czas gry, członkowie drużyny oraz identyfikatory przedmiotów, broni i zbroi. Układ z DeltatravelerSaveEditor autorstwa BenjaminUrquhart.
@@ -13102,9 +13501,6 @@ Expenses
 
 Station
 = Stacja
-
-GameSave_N.sav or AutoSaveN.sav from %LOCALAPPDATA%\\GSS2\\Saved\\SaveGames. Money, popularity and the station's level. Close the game first.
-= GameSave_N.sav lub AutoSaveN.sav z %LOCALAPPDATA%\GSS2\Saved\SaveGames. Pieniądze, popularność i poziom stacji. Najpierw zamknij grę.
 
 Player's money
 = Pieniądze gracza
@@ -25510,9 +25906,6 @@ Max consumables ({0} each)
 Objective: {0}
 = Cel: {0}
 
-Party inventory ({0} kinds)
-= Ekwipunek drużyny ({0} rodzajów)
-
 Rank 0 means not taken; most perks have one rank, a few two or three. A perk that gives a one-off gain when picked (Gain Strength, Lifegiver, the skill-point perks) doesn't give it when set here, so raise that number yourself.
 = Ranga 0 oznacza niewybrany; większość atutów ma jedną rangę, kilka dwie lub trzy. Atut dający jednorazowy zysk po wybraniu (Gain Strength, Lifegiver, atuty punktów umiejętności) nie daje go po ustawieniu tutaj, więc zwiększ ten numer samodzielnie.
 
@@ -31557,9 +31950,6 @@ Times cheated
 Times wasted
 = Liczba zgonów
 
-An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health and the stacks of roubles, dollars and euros in your stash.
-= Profil SPT (user/profiles/<id>.json), zwykły plik JSON. Poziom i doświadczenie Twojego PMC, umiejętności, reputacja u handlarzy, zdrowie oraz stosy rubli, dolarów i euro w schowku.
-
 Currency stacks
 = Stosy walut
 
@@ -31840,9 +32230,6 @@ Swim
 
 Stat levels
 = Poziomy statystyk
-
-The Chao garden file SONIC2B__ALF (the PC release). The level and the points of every stat for each Chao in the garden; the garden's checksum is rewritten.
-= Plik ogrodu Chao SONIC2B__ALF (wydanie na PC). Poziom i punkty każdej statystyki dla każdego Chao w ogrodzie; suma kontrolna ogrodu jest zapisywana ponownie.
 
 Add to
 = Dodaj do
@@ -35614,9 +36001,6 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set).
 = Ekran gry dla JC Dentona: kredyty, punkty umiejętności, energia bioelektryczna, zdrowie poszczególnych części ciała, amunicja, apteczki i ilości innych przedmiotów, poziomy umiejętności i augmentacji (wartości pominięte przez grę nie mogą być ustawione).
 
-Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet
-= Ekran gry dla pliku ogrodu Chao: poziom i punkty każdej statystyki (pływanie, latanie, bieg, siła, wytrzymałość, szczęście, inteligencja) każdego Chao; suma kontrolna ogrodu jest zapisywana ponownie. Główny zapis (pierścienie, emblematy) nie jest jeszcze edytowany
-
 Game screen for the level saves (.player); the auto save is unpacked for Value search. Metro Exodus has a Max crafting materials button that fills metal and chemicals to 300 (the Reader and Ranger Hardcore limit; Normal allows more)
 = Ekran gry dla zapisów poziomów (.player); zapis automatyczny jest rozpakowywany na potrzeby Wyszukiwania wartości. Metro Exodus ma przycisk Maksymalna liczba materiałów do wytwarzania, który uzupełnia metal i chemikalia do 300 (limit trybu Reader i Ranger Hardcore; Normal pozwala na więcej)
 
@@ -35803,9 +36187,6 @@ Game screen: credits, Praxis kits, crafting parts and ammo stacks; experience is
 Game screen: credits, days, every licence test medal and the result of every league, special event and spot race. Garage cars: colour and dirtiness can be changed. Tuning parts are not edited yet
 = Ekran gry: kredyty, dni, każdy medal testów licencyjnych oraz wynik każdej ligi, wydarzenia specjalnego i wyścigu spot. Samochody w garażu: można zmienić kolor i zabrudzenie. Części tuningowe nie są jeszcze edytowane
 
-Game screen: credits, experience and tournament fame from career.cres (the block-compressed file is unpacked, edited and packed again with fresh checksums). The garage and parts files open as hex
-= Ekran gry: kredyty, doświadczenie i sława turniejowa z career.cres (plik kompresowany blokowo jest rozpakowywany, edytowany i pakowany ponownie ze świeżymi sumami kontrolnymi). Pliki garażu i części otwierają się jako szesnastkowe
-
 Game screen: credits, level, experience and device upgrade tokens, and the crafting resources by name. The packed save is unpacked and packed again for you; ships and items are in the Tree
 = Ekran gry: kredyty, poziom, doświadczenie i żetony ulepszeń urządzeń oraz zasoby do wytwarzania według nazw. Spakowany zapis jest rozpakowywany i pakowany ponownie dla Ciebie; statki i przedmioty są w Drzewie
 
@@ -35817,9 +36198,6 @@ Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP 
 
 Game screen: credits, the profit quota and what is paid towards it, quotas passed, the deadline, the current moon, ship upgrades in storage and the run's statistics (LCSaveFile1 to 3); your experience and rank (LCGeneralSaveData). Decrypted and encrypted again on save
 = Ekran gry: kredyty, kwota zysku do osiągnięcia i to, co do niej wpłacono, zaliczone kwoty, termin, bieżący księżyc, ulepszenia statku w magazynie i statystyki rozgrywki (LCSaveFile1 do 3); Twoje doświadczenie i ranga (LCGeneralSaveData). Odszyfrowane i szyfrowane ponownie przy zapisie
-
-Game screen: currency, coins, account level and the class perk levels. The progression file is unpacked (its key comes from the file name) and packed again on save
-= Ekran gry: waluta, monety, poziom konta i poziomy perków klas. Plik postępu jest rozpakowywany (jego klucz pochodzi z nazwy pliku) i pakowany ponownie przy zapisie
 
 Game screen: difficulty, experience, player level and the upgrades bought for Batman and Catwoman; the LZO-packed save is unpacked and packed again. Saves of a brand-new game have no experience yet and are not opened
 = Ekran gry: poziom trudności, doświadczenie, poziom gracza i ulepszenia kupione dla Batmana i Catwoman; zapis spakowany LZO jest rozpakowywany i pakowany ponownie. Zapisy zupełnie nowej gry nie mają jeszcze doświadczenia i nie są otwierane
@@ -36051,9 +36429,6 @@ Game screen: health, oxygen, food and water with their maximums, the player inve
 
 Game screen: health, resin, and pistol, shotgun and rapidfire ammo in the backpack, changed in place; the weapons Alyx has are listed. The Load menu keeps showing the old numbers until the game saves again.
 = Ekran gry: zdrowie, żywica oraz amunicja do pistoletu, strzelby i broni szybkostrzelnej w plecaku, zmieniane w miejscu; wymieniane są bronie, które ma Alyx. Menu Wczytaj nadal pokazuje stare liczby, dopóki gra nie zapisze ponownie.
-
-Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels and every stack in the bag (money is the Coin item)
-= Ekran gry: zdrowie, wytrzymałość, jedzenie i woda, reputacja, podatek, punkty technologii, poziomy umiejętności i każdy stos w torbie (pieniądze to przedmiot Coin)
 
 Game screen: hearts, hearts offered to Palutena and Viridi, and the play statistics
 = Ekran gry: serca, serca ofiarowane Palutenie i Viridi oraz statystyki rozgrywki
@@ -36307,9 +36682,6 @@ Game screen: the account balance, total money earned and orders finished. Large 
 Game screen: the bank balance, play time, the main prison settings and every bureaucracy research item (with a Finish all research button), changed in place in the (often very large) text save
 = Ekran gry: saldo bankowe, czas gry, główne ustawienia więzienia i każde badanie biurokracji (z przyciskiem Ukończ wszystkie badania), zmieniane w miejscu w (często bardzo dużym) tekstowym zapisie
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav). Plain Unreal GVAS; the other files (roster, unlock tags) open for Tree editing
-= Ekran gry: najlepsza ocena, najlepszy czas i liczba ukończeń każdej misji (LevelStats.sav). Zwykły Unreal GVAS; pozostałe pliki (lista, znaczniki odblokowań) otwierają się do edycji w Drzewie
-
 Game screen: the budget, ingredient points, restaurant level, rating, seats and city map points
 = Ekran gry: budżet, punkty składników, poziom restauracji, ocena, liczba miejsc i punkty na mapie miasta
 
@@ -36351,12 +36723,6 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you
 = Ekran gry: poziom i doświadczenie drużyny, złoto i śmierci. JSON z prefiksem długości jest rozpakowywany i pakowany ponownie za Ciebie
-
-Game screen: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
-= Ekran gry: gracz i członkowie drużyny (atrybuty, umiejętności, HP i punkty Mocy, XP) oraz ile sztuk każdego przedmiotu niesie drużyna z SAVEGAME.sav; każda zmienna fabuły (flagi i liczby globalne: wybory i etapy zadań, według nazw z gry) z GLOBALVARS.res; kredyty, XP drużyny oraz (KOTOR II) wpływ, komponenty i chemikalia z PARTYTABLE.res.
-
-Game screen: the player's and the station's money, popularity and station level. Plain Unreal GVAS
-= Ekran gry: pieniądze gracza i stacji, popularność i poziom stacji. Zwykły Unreal GVAS
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
 = Ekran gry: kredyty gracza, zapisywane we wszystkich trzech miejscach, w których zapis je przechowuje (wiersz informacji, konto frakcji gracza, statystyki); wszystko inne w drzewie XML. Otwiera bezpośrednio .xml.gz i pakuje go ponownie.
@@ -36414,9 +36780,6 @@ Game screen: which campaign missions are marked complete
 
 Game screen: wrenches, wrenches spent, difficulty, class, player level and the run statistics. Plain Unreal GVAS
 = Ekran gry: klucze, wydane klucze, poziom trudności, klasa, poziom gracza i statystyki przejścia. Zwykły Unreal GVAS
-
-Game screen: your PMC's level, experience, skills, trader standing, health and the roubles, dollars and euros stacks in the stash. The profile is a plain JSON file
-= Ekran gry: poziom, doświadczenie, umiejętności, pozycja u handlarzy i zdrowie Twojej PMC oraz stosy rubli, dolarów i euro w skrytce. Profil to zwykły plik JSON
 
 Game screen: your company's coins (the load screen's total is kept equal) and the rest of its storage by GUID; the save archive and its game data are unpacked and packed again
 = Ekran gry: monety Twojej firmy (suma na ekranie wczytywania jest utrzymywana równa) i reszta jej magazynu według GUID; archiwum zapisu i jego dane gry są rozpakowywane i pakowane ponownie
@@ -49189,8 +49552,6 @@ Bullets that hit
 = Celne strzały
 Businesses
 = Firmy
-Carried items
-= Niesione przedmioty
 Catalina's robberies
 = Napady Cataliny
 Chi
@@ -50526,8 +50887,6 @@ Game screen: level, experience, gold, difficulty, unspent points, the four stats
 = Ekran gry: poziom, doświadczenie, złoto, poziom trudności, niewydane punkty, cztery atrybuty, zdrowie, mana oraz noszone mikstury i zwoje.
 
 # Mass Effect 3
-Power upgrades
-= Ulepszenia mocy
 
 Rank {0}
 = Ranga {0}
@@ -53201,12 +53560,6 @@ Hats
 Turns taken
 = Rozegrane tury
 
-Antidotes
-= Antidota
-
-Island unlocked
-= Wyspa odblokowana
-
 Game screen: the hero's gold, morality, renown level, age, and the general, strength, skill and will experience left to spend
 = Ekran gry: złoto, moralność, poziom sławy i wiek bohatera oraz niewydane doświadczenie ogólne, siły, zręczności i woli
 
@@ -55453,9 +55806,6 @@ Game screen: money, and the level, experience, attributes and skills of your tea
 savegame<NNNN>.dat (one file per save) from C:\\Users\\Public\\Documents\\Jagged Alliance - Crossfire. Money, and the level, experience, attributes and skills of your team and of every other mercenary. Close the game first.
 = savegame<NNNN>.dat (jeden plik na zapis) z C:\Users\Public\Documents\Jagged Alliance - Crossfire. Pieniądze oraz poziom, doświadczenie, cechy i umiejętności twojej drużyny i wszystkich pozostałych najemników. Najpierw zamknij grę.
 
-Game screen: money, and the level, experience, attributes and skills of your team and of every other mercenary
-= Ekran gry: pieniądze oraz poziom, doświadczenie, cechy i umiejętności twojej drużyny i wszystkich pozostałych najemników
-
 gamestate.xrg from the save's folder under Sbz1\\Save in the game's folder. Gold, the gold found in each mission, and what each character carries. Close the game first.
 = gamestate.xrg z folderu zapisu w Sbz1\Save, w folderze gry. Złoto, złoto znalezione w każdej misji i to, co niesie każda postać. Najpierw zamknij grę.
 
@@ -56574,9 +56924,6 @@ A player001.sav file from the Savegame folder. Money. Close the game first.
 Game screen: each player's class, money, lives, health, mana and potion, the difficulty and the modifiers
 = Ekran gry: klasa, pieniądze, życia, zdrowie, mana i mikstura każdego gracza, poziom trudności i modyfikatory
 
-Potion
-= Mikstura
-
 Infinite lives
 = Nieskończone życia
 
@@ -56687,6 +57034,990 @@ WayneTech Chips
 = Chipy WayneTech
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = Ekran gry: studsy, chipy WayneTech i czas gry; szyfrowanie jest obsługiwane za ciebie, a cała reszta jest w Drzewie.
+
+100cc: Flower Cup
+= 100cc: Puchar Kwiatu
+
+100cc: Mushroom Cup
+= 100cc: Puchar Grzyba
+
+100cc: Special Cup
+= 100cc: Puchar Specjalny
+
+100cc: Star Cup
+= 100cc: Puchar Gwiazdy
+
+150cc: Flower Cup
+= 150cc: Puchar Kwiatu
+
+150cc: Mushroom Cup
+= 150cc: Puchar Grzyba
+
+150cc: Special Cup
+= 150cc: Puchar Specjalny
+
+150cc: Star Cup
+= 150cc: Puchar Gwiazdy
+
+50cc: Flower Cup
+= 50cc: Puchar Kwiatu
+
+50cc: Mushroom Cup
+= 50cc: Puchar Grzyba
+
+50cc: Star Cup
+= 50cc: Puchar Gwiazdy
+
+<ROM name>.sav or .dsv
+= <nazwa ROM-u>.sav lub .dsv
+
+Adamant
+= Adamant
+
+Air Orb lit
+= Kula powietrza zapalona
+
+Airship
+= Statek powietrzny
+
+Alis
+= Alis
+
+An emulator's save file. A Pokémon without a photo in the report has no score to change.
+= Zapis z emulatora. Pokémon bez zdjęcia w raporcie nie ma wyniku do zmiany.
+
+An emulator's save file. A weapon or armor that is worn is only shown: take it off in the game to change it here.
+= Zapis z emulatora. Założona broń i pancerz są tylko wyświetlane: zdejmij je w grze, aby zmienić je tutaj.
+
+An emulator's save file. Every slot in use has its own panel, and its own column in the lists. The whole party shares one bag with room for 24 items.
+= Zapis z emulatora. Każdy używany slot ma własny panel i własną kolumnę na listach. Cała drużyna dzieli jedną torbę na 24 przedmioty.
+
+An emulator's save file. Times are in hundredths of a second: 6000 is one minute.
+= Zapis z emulatora. Czasy są w setnych sekundy: 6000 to jedna minuta.
+
+Beach
+= Plaża
+
+Best times
+= Najlepsze czasy
+
+Black Yoshi
+= Czarny Yoshi
+
+Bottle
+= Bottle
+
+Canoe
+= Canoe
+
+Challenge Score
+= Challenge Score
+
+Challenge scores
+= Wyniki wyzwań
+
+Chime
+= Chime
+
+Courses
+= Trasy
+
+Crown
+= Crown
+
+Cube
+= Cube
+
+Cups
+= Puchary
+
+Dash Engine
+= Silnik turbo
+
+Earth Orb lit
+= Kula ziemi zapalona
+
+Fire Orb lit
+= Kula ognia zapalona
+
+Floater
+= Floater
+
+Game screen: Black and White Yoshi, the trial courses, and the best scores of the story and every course
+= Ekran gry: czarny i biały Yoshi, trasy próbne oraz najlepsze wyniki fabuły i każdej trasy
+
+Game screen: Meseta, the party's levels, HP, MP, stats and spells, and every item for all five slots
+= Ekran gry: Meseta, poziomy, PŻ, PM, statystyki i czary drużyny oraz każdy przedmiot ze wszystkich pięciu slotów
+
+Game screen: gil, every hero's class, level, stats, weapons, armor and spells, the orbs, items and key items
+= Ekran gry: gil, klasa, poziom, statystyki, broń, pancerz i czary każdego bohatera, kule, przedmioty i przedmioty kluczowe
+
+Game screen: how far Sonic and Blaze have come, lives, Chaos Emeralds, Time Attack, the sound test and the score of every act
+= Ekran gry: postępy Sonica i Blaze, życia, Szmaragdy Chaosu, próba czasowa, test dźwięku i wynik każdego aktu
+
+Game screen: open courses, food, Pester Balls, Poké Flute and Dash Engine, challenge scores and the score of every photo in the report
+= Ekran gry: otwarte trasy, karma, Pester Balle, Poké Flet i silnik turbo, wyniki wyzwań i wynik każdego zdjęcia w raporcie
+
+Game screen: the cups of all three classes and the best times and drivers of every track
+= Ekran gry: puchary wszystkich trzech klas oraz najlepsze czasy i kierowcy każdej trasy
+
+Game screen: the last opponent beaten, wins, losses, circuit scores and best times for all eight slots
+= Ekran gry: ostatni pokonany przeciwnik, wygrane, przegrane, wyniki lig i najlepsze czasy wszystkich ośmiu slotów
+
+Heal
+= Heal
+
+Herb
+= Herb
+
+Hero 1
+= Bohater 1
+
+Hero 2
+= Bohater 2
+
+Hero 3
+= Bohater 3
+
+Hero 4
+= Bohater 4
+
+Lives: Blaze
+= Życia: Blaze
+
+Lives: Sonic
+= Życia: Sonic
+
+Lute
+= Lute
+
+Myau
+= Myau
+
+Noah
+= Noah
+
+Odin
+= Odin
+
+Oxyale
+= Oxyale
+
+PKMN Report
+= PKMN Report
+
+Pester Balls
+= Pester Balle
+
+Place 1
+= Miejsce 1
+
+Place 2
+= Miejsce 2
+
+Place 3
+= Miejsce 3
+
+Place 4
+= Miejsce 4
+
+Place 5
+= Miejsce 5
+
+Poké Flute
+= Poké Flet
+
+Pokémon Food
+= Karma dla Pokémonów
+
+Progress: Blaze
+= Postęp: Blaze
+
+Progress: Sonic
+= Postęp: Sonic
+
+Pure
+= Pure
+
+Rainbow Cloud
+= Tęczowa chmura
+
+Report scores
+= Wyniki w raporcie
+
+River
+= Rzeka
+
+Rod
+= Rod
+
+Scores
+= Wyniki
+
+Slab
+= Slab
+
+Slot 5: party
+= Slot 5: drużyna
+
+Soft
+= Soft
+
+Spell charges
+= Ładunki czarów
+
+Story scores
+= Wyniki fabuły
+
+TNT
+= TNT
+
+Tail
+= Tail
+
+Tent
+= Tent
+
+The emulator's save folder: Kega Fusion keeps it next to the ROM or in its battery RAM folder, RetroArch in saves\\
+= Folder zapisów emulatora: Kega Fusion trzyma go obok ROM-u lub w folderze pamięci bateryjnej, RetroArch w saves\\
+
+There is no room left in this bag.
+= W tej torbie nie ma już miejsca.
+
+Time Attack
+= Próba czasowa
+
+Trial courses
+= Trasy próbne
+
+Trial scores
+= Wyniki tras próbnych
+
+Tunnel
+= Tunel
+
+Valley
+= Dolina
+
+Water Orb lit
+= Kula wody zapalona
+
+White Yoshi
+= Biały Yoshi
+
+Library
+= Biblioteka
+
+Fuselages
+= Kadłuby
+
+Theater
+= Teatr
+
+P Crystals
+= Kryształy P
+
+Quest Points
+= Punkty zadań
+
+Tune Points
+= Punkty strojenia
+
+Fishing Points
+= Punkty wędkarskie
+
+Customize menu
+= Menu modyfikacji
+
+Change Type menu
+= Menu zmiany typu
+
+Rings collected
+= Zebrane pierścienie
+
+Ships harpooned
+= Zaharpunowane statki
+
+Talks with people
+= Rozmowy z ludźmi
+
+A decrypted save.dat. Kisuke and Momohime each have a column for every slot in use. Experience follows the level.
+= Odszyfrowany plik save.dat. Kisuke i Momohime mają po jednej kolumnie na każdy używany slot. Doświadczenie dostosowuje się do poziomu.
+
+Slot 1: Kisuke
+= Slot 1: Kisuke
+
+Slot 1: Momohime
+= Slot 1: Momohime
+
+Slot 2: Kisuke
+= Slot 2: Kisuke
+
+Slot 2: Momohime
+= Slot 2: Momohime
+
+Slot 3: Kisuke
+= Slot 3: Kisuke
+
+Slot 3: Momohime
+= Slot 3: Momohime
+
+Slot 4: Kisuke
+= Slot 4: Kisuke
+
+Slot 4: Momohime
+= Slot 4: Momohime
+
+Slot 5: Kisuke
+= Slot 5: Kisuke
+
+Slot 5: Momohime
+= Slot 5: Momohime
+
+Progress and the Chao garden are two files, and both open here. Times are in hundredths of a second: 6000 is one minute.
+= Postępy i ogród Chao to dwa pliki i oba otwierają się tutaj. Czasy są w setnych sekundy: 6000 to jedna minuta.
+
+Boss attack
+= Atak na bossów
+
+Chao gardens
+= Ogrody Chao
+
+Chao races and karate
+= Wyścigi i karate Chao
+
+Kart racing
+= Wyścigi kartów
+
+Menu themes
+= Motywy menu
+
+Most rings
+= Najwięcej pierścieni
+
+Stat grades
+= Klasy atrybutów
+
+Animal parts
+= Części zwierząt
+
+Race medals
+= Medale wyścigowe
+
+Drawings
+= Rysunki
+
+Instruments
+= Instrumenty
+
+Dances
+= Tańce
+
+Total rings
+= Łącznie pierścieni
+
+Emblems
+= Emblematy
+
+Hero story
+= Historia bohaterów
+
+Dark story
+= Mroczna historia
+
+Last story
+= Ostatnia historia
+
+2P battles won: Player 1
+= Wygrane bitwy 2P: Gracz 1
+
+2P battles won: Player 2
+= Wygrane bitwy 2P: Gracz 2
+
+Green Hill Zone
+= Green Hill Zone
+
+Hero story bosses
+= Bossowie historii bohaterów
+
+Dark story bosses
+= Bossowie mrocznej historii
+
+All bosses
+= Wszyscy bossowie
+
+Eggman
+= Eggman
+
+Rouge
+= Rouge
+
+Chao Race: visited
+= Wyścig Chao: odwiedzone
+
+Chao Race: Beginner
+= Wyścig Chao: Początkujący
+
+Chao Race: Jewel
+= Wyścig Chao: Klejnot
+
+Chao Race: Challenge
+= Wyścig Chao: Wyzwanie
+
+Chao Race: Hero
+= Wyścig Chao: Bohater
+
+Chao Race: Dark
+= Wyścig Chao: Mrok
+
+Chao Karate: visited
+= Karate Chao: odwiedzone
+
+Chao Karate: Beginner
+= Karate Chao: Początkujący
+
+Chao Karate: Standard
+= Karate Chao: Standard
+
+Chao Karate: Expert
+= Karate Chao: Ekspert
+
+Chao Karate: Super
+= Karate Chao: Super
+
+Omochao
+= Omochao
+
+Eggrobo
+= Eggrobo
+
+Beginner: cleared
+= Początkujący: ukończone
+
+Beginner: best time
+= Początkujący: najlepszy czas
+
+Standard: cleared
+= Standard: ukończone
+
+Standard: best time
+= Standard: najlepszy czas
+
+Expert: cleared
+= Ekspert: ukończone
+
+Expert: best time
+= Ekspert: najlepszy czas
+
+Maria
+= Maria
+
+Secretary
+= Sekretarka
+
+Chao Kindergarten
+= Przedszkole Chao
+
+Hero Garden
+= Ogród: Bohater
+
+Dark Garden
+= Ogród: Mrok
+
+Beginner Race
+= Wyścig: Początkujący
+
+Jewel Race
+= Wyścig: Klejnot
+
+Challenge Race
+= Wyścig: Wyzwanie
+
+Hero Race
+= Wyścig: Bohater
+
+Dark Race
+= Wyścig: Mrok
+
+Party Race
+= Wyścig: Impreza
+
+Beginner: Crab Pool
+= Początkujący: Krabi staw
+
+Beginner: Stump Valley
+= Początkujący: Dolina pniaków
+
+Beginner: Mushroom Forest
+= Początkujący: Grzybowy las
+
+Beginner: Block Canyon
+= Początkujący: Kanion bloków
+
+Jewel: Aquamarine
+= Klejnot: Akwamaryn
+
+Jewel: Topaz
+= Klejnot: Topaz
+
+Jewel: Peridot
+= Klejnot: Oliwin
+
+Jewel: Garnet
+= Klejnot: Granat
+
+Jewel: Onyx
+= Klejnot: Onyks
+
+Jewel: Diamond
+= Klejnot: Diament
+
+Challenge
+= Wyzwanie
+
+Garden
+= Ogród
+
+Karate rank
+= Stopień karate
+
+Jewel
+= Klejnot
+
+Eyes
+= Oczy
+
+Mouth
+= Usta
+
+Emote ball
+= Kulka emocji
+
+Hat
+= Kapelusz
+
+Medal
+= Medal
+
+Ears
+= Uszy
+
+Forehead
+= Czoło
+
+Horns
+= Rogi
+
+Wings
+= Skrzydła
+
+Beginner
+= Początkujący
+
+Aquamarine
+= Akwamaryn
+
+Peridot
+= Oliwin
+
+Garnet
+= Granat
+
+Onyx
+= Onyks
+
+Drawing 1
+= Rysunek 1
+
+Drawing 2
+= Rysunek 2
+
+Drawing 3
+= Rysunek 3
+
+Drawing 4
+= Rysunek 4
+
+Drawing 5
+= Rysunek 5
+
+Song 1
+= Piosenka 1
+
+Song 2
+= Piosenka 2
+
+Song 3
+= Piosenka 3
+
+Song 4
+= Piosenka 4
+
+Song 5
+= Piosenka 5
+
+Bell
+= Dzwonek
+
+Castanets
+= Kastaniety
+
+Cymbals
+= Talerze
+
+Drum
+= Bęben
+
+Flute
+= Flet
+
+Maracas
+= Marakasy
+
+Trumpet
+= Trąbka
+
+Tambourine
+= Tamburyn
+
+Shake dance
+= Taniec trzęsący
+
+Spin dance
+= Taniec wirujący
+
+Step dance
+= Taniec krokowy
+
+Go go dance
+= Taniec go-go
+
+All three scenarios. New equipment goes in an empty place or in the headquarters, and is put on in the game.
+= Wszystkie trzy scenariusze. Nowy ekwipunek trafia na wolne miejsce lub do kwatery głównej i zakłada się go w grze.
+
+Headquarters: weapons
+= Kwatera główna: broń
+
+Headquarters: accessories
+= Kwatera główna: akcesoria
+
+Headquarters: items
+= Kwatera główna: przedmioty
+
+Battle difficulty
+= Trudność bitew
+
+Highest HP
+= Maks. HP
+
+Highest MP
+= Maks. MP
+
+Level 1
+= Poziom 1
+
+Level 2
+= Poziom 2
+
+Level 3
+= Poziom 3
+
+Level 4
+= Poziom 4
+
+Items someone wears can be changed once they are taken off in the game.
+= Założone przedmioty można zmienić po zdjęciu ich w grze.
+
+Pixies
+= Chochliki
+
+Melody
+= Melody
+
+Rodi
+= Rodi
+
+Basso
+= Basso
+
+Akane
+= Akane
+
+Doyle
+= Doyle
+
+Lisa
+= Lisa
+
+An emulator's save file. Experience follows the level.
+= Plik zapisu z emulatora. Doświadczenie dostosowuje się do poziomu.
+
+Magic and items
+= Magia i przedmioty
+
+Areas
+= Obszary
+
+An emulator's save file. A full heart or magic pot is eight eighths.
+= Plik zapisu z emulatora. Pełne serce lub dzban magii to osiem ósmych.
+
+The emulator's save folder: Mednafen keeps <ROM name>.bkr (the console's memory) and .bcr (the cartridge) in sav\\, RetroArch in saves\\
+= Folder zapisów emulatora: Mednafen trzyma <ROM name>.bkr (pamięć konsoli) i .bcr (kartridż) w sav\\, RetroArch w saves\\
+
+<ROM name>.bkr or .bcr
+= <ROM name>.bkr or .bcr
+
+<game>.gci (progress and Chao garden are two files)
+= <game>.gci (postęp i ogród Chao to dwa pliki)
+
+A Controller Pak or an emulator's save file. A key counts as found once you hold it.
+= Controller Pak albo plik zapisu z emulatora. Klucz liczy się jako znaleziony, gdy go masz.
+
+A new level sets the experience, not the stats. Equipment is put on in the game.
+= Nowy poziom zmienia doświadczenie, a nie statystyki. Ekwipunek zakłada się w grze.
+
+Also sold as Crusader of Centy. The animals you add wait for you to pick them.
+= Gra wyszła też jako Crusader of Centy. Dodane zwierzęta czekają, aż je wybierzesz.
+
+Arche
+= Arche
+
+Chaos Blade
+= Chaos Blade
+
+Chester
+= Chester
+
+Claus
+= Claus
+
+Cress
+= Cress
+
+Cress's mastery
+= Biegłość Cressa
+
+Demon Fang
+= Demon Fang
+
+Distortion Blade
+= Distortion Blade
+
+Every save on the Controller Pak is a slot. The bag holds 150 things.
+= Każdy zapis na Controller Paku to osobny slot. Torba mieści 150 rzeczy.
+
+Game screen for all three scenarios: gold, difficulty, everyone's level, stats, items and spells, and the headquarters' weapons and items
+= Ekran gry dla wszystkich trzech scenariuszy: złoto, poziom trudności, poziom, statystyki, przedmioty i czary każdej postaci oraz broń i przedmioty w kwaterze
+
+Game screen: Gald, everyone's level, HP, TP and stats, sword arts mastery, and how many of each item, food, weapon and piece of armor you hold
+= Ekran gry: Gald, poziom, HP, TP i statystyki każdej postaci, biegłość w sztukach miecza oraz liczba każdego przedmiotu, jedzenia, broni i zbroi
+
+Game screen: HP, MP, agility, defense, the four elements and every healing item, wing and amulet in the bag
+= Ekran gry: HP, MP, zręczność, obrona, cztery żywioły oraz wszystkie leki, skrzydła i amulety w torbie
+
+Game screen: character, zone, lives and continues of every slot, and the Chaos Emeralds of Sonic 3 on its own
+= Ekran gry: postać, strefa, życia i kontynuacje w każdym slocie oraz Chaos Emeralds z samego Sonic 3
+
+Game screen: gold, everyone's level, experience, stats, items and spells, and the pixies found
+= Ekran gry: złoto, poziom, doświadczenie, statystyki, przedmioty i czary każdej postaci oraz znalezione chochliki
+
+Game screen: gold, red jewels, health, items, keys, subweapon, difficulty, endings and unlocks of every slot
+= Ekran gry: złoto, czerwone klejnoty, zdrowie, przedmioty, klucze, broń dodatkowa, poziom trudności, zakończenia i odblokowania w każdym slocie
+
+Game screen: health, Malins, abilities, animal friends and items of every slot
+= Ekran gry: zdrowie, Malins, zdolności, zwierzęcy przyjaciele i przedmioty w każdym slocie
+
+Game screen: horns, keys, life, magic, weapons, armor, items and crystals for all three slots
+= Ekran gry: rogi, klucze, życie, magia, broń, zbroje, przedmioty i kryształy we wszystkich trzech slotach
+
+Game screen: level, Mon, spirit, souls and every item, accessory and book of Kisuke and Momohime, and the difficulty, for all five slots
+= Ekran gry: poziom, mony, duch, dusze oraz wszystkie przedmioty, akcesoria i księgi Kisuke i Momohime, a także poziom trudności, we wszystkich pięciu slotach
+
+Game screen: level, lives, HP, SP, magic, items and the best scores
+= Ekran gry: poziom, życia, HP, SP, magia, przedmioty i najlepsze wyniki
+
+Game screen: level, rings, P Crystals, hunter rank, robot parts, fuselages, quests, songs and theater scenes
+= Ekran gry: poziom, pierścienie, kryształy P, ranga łowcy, części robota, kadłuby, zadania, piosenki i sceny z kina
+
+Game screen: story progress, ranks, scores, times, upgrades, lives and rings, and the Chao garden with every Chao's type, stats, looks and lessons
+= Ekran gry: postęp fabuły, rangi, wyniki, czasy, ulepszenia, życia i pierścienie oraz ogród Chao z typem, statystykami, wyglądem i lekcjami każdego Chao
+
+Light Spear
+= Light Spear
+
+Lightning Tiger Blade
+= Lightning Tiger Blade
+
+Mint
+= Mint
+
+Most hits in a combo
+= Najdłuższe kombo
+
+Rising Phoenix
+= Rising Phoenix
+
+Sonic 3
+= Sonic 3
+
+Sonic 3 & Knuckles
+= Sonic 3 & Knuckles
+
+Sonic 3 on its own and together with Sonic & Knuckles keep separate slots.
+= Sama gra Sonic 3 i ta połączona z Sonic & Knuckles mają osobne sloty.
+
+Suzu
+= Suzu
+
+Swallow Dance
+= Swallow Dance
+
+Sword Rain: Alpha
+= Sword Rain: Alpha
+
+Tiger Blade
+= Tiger Blade
+
+Void Shift
+= Void Shift
+
+Slot 10
+= Slot 10
+
+Slot 11
+= Slot 11
+
+Slot 12
+= Slot 12
+
+Slot 13
+= Slot 13
+
+Slot 14
+= Slot 14
+
+Slot 15
+= Slot 15
+
+Slot 16
+= Slot 16
+
+<ROM name>.sav, .dsv or .duc
+= <nazwa ROM-u>.sav, .dsv lub .duc
+
+A sword you tick starts out as the smithy hands it over. All potions share four bottles.
+= Zaznaczony miecz zaczyna bez ulepszeń. Wszystkie mikstury dzielą cztery butelki.
+
+Ability Scrolls
+= Zwoje umiejętności
+
+An emulator's save file. A new level doesn't change the stats. The items after the bag lie in the storage.
+= Plik zapisu z emulatora. Zmiana poziomu nie zmienia statystyk. Przedmioty za torbą leżą w magazynie.
+
+Bestiary
+= Bestiariusz
+
+Bonus Agility
+= Premia do zwinności
+
+Bonus CP
+= Premia do CP
+
+Bonus Stamina
+= Premia do wytrzymałości
+
+Bonus stats are those a character keeps from resets.
+= Premie to wartości, które postać zachowuje po resecie poziomu.
+
+Exclusive items
+= Przedmioty wyłączne
+
+Game screen: Rhythmia, every character with level, resets and bonus stats, items, shards, ability scrolls and CollectaCards of both slots
+= Ekran gry: Rhythmia, każda postać z poziomem, resetami i premiami, przedmioty, odłamki, zwoje umiejętności i CollectaCards z obu slotów
+
+Game screen: gold, life, magic, shield, bombs, arrows, potions, tools, every sword and how far it is forged, inns and bestiary
+= Ekran gry: złoto, życie, magia, tarcza, bomby, strzały, mikstury, narzędzia, każdy miecz i jego ulepszenia, gospody i bestiariusz
+
+Game screen: money, rank points, level, IQ, stats and moves of every Pokémon that joined, the bag and the storage
+= Ekran gry: pieniądze, punkty rangi, poziom, IQ, statystyki i ruchy każdego Pokémona w drużynie, torba i magazyn
+
+Gummis
+= Żelki
+
+Highest magic
+= Maksymalna magia
+
+IQ
+= IQ
+
+Length
+= Długość
+
+Life (half hearts)
+= Życie (połówki serc)
+
+Model
+= Model
+
+Pierce
+= Przebicie
+
+Poké
+= Poké
+
+Poké in the bank
+= Poké w banku
+
+Potential
+= Potencjał
+
+Premium
+= Premium
+
+Quest Medleys
+= Składanki zadań
+
+RPCS3 keeps it in dev_hdd0\\home\\00000001\\savedata, in a folder for each save slot
+= RPCS3 trzyma go w dev_hdd0\\home\\00000001\\savedata, w osobnym folderze dla każdego slotu
+
+Resets
+= Resety
+
+Slot 1 cards
+= Karty slotu 1
+
+Slot 1 characters
+= Postacie slotu 1
+
+Slot 2 cards
+= Karty slotu 2
+
+Slot 2 characters
+= Postacie slotu 2
+
+Spin
+= Obrót
+
+TMs and HMs
+= TM i HM
+
+Width
+= Szerokość
+
+There are only four bottles.
+= Są tylko cztery butelki.
+
+There is more life than the hearts hold.
+= Życia jest więcej, niż mieszczą serca.
+
+There is more magic than the highest magic allows.
+= Magii jest więcej niż maksymalnie.
+
+There is more in the bag than it holds.
+= W torbie jest więcej, niż się mieści.
+
+There is no room left in the storage.
+= W magazynie nie ma już miejsca.
 
 Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them; change one and check it in the game.
 = Przedmioty w HQ, według numeru przedmiotu w grze (wymienione są tylko te, które masz). Elerium, stopy i Meld są wśród nich; zmień jeden i sprawdź w grze.

@@ -636,7 +636,9 @@ fn set_count(cx: &mut GameCtx, l: &List, count_path: &str, v: Value) {
 /// for as "Item <id>": its name text is the id, once empty fields (`0`, `-1`) are left out, so
 /// Resident Evil 2's "15 -1" (an item) and "0 21" (a weapon) give "Item 15" and "Item 21".
 fn table_row_name(t: &Table, name: String) -> String {
-    if let Some((_, n)) = t.names.iter().find(|(id, _)| *id == name) {
+    // An Unreal class path is found by its last part too.
+    let short = short_item_name(&name);
+    if let Some((_, n)) = t.names.iter().find(|(id, _)| *id == name || *id == short) {
         return n.to_string();
     }
     if t.names.is_empty() {
@@ -1082,7 +1084,10 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         only_keeps(t.only, &[&raw, &shown])
                     }).map(|(r, (key, key_name))| (r, key, key_name)).collect();
                 let n = rows.len();
-                if n == 0 {
+                // A column no row has a value in (a Balatro stake no deck has won at) is left out
+                // rather than shown as an empty heading that widens the table.
+                let used: Vec<usize> = (0..t.cols.len()).filter(|&ci| rows.iter().any(|(_, key, _)| cx.get(&resolve(cx.root, &cell_path(t_path, key, t.cols[ci].1))).is_some())).collect();
+                if n == 0 || used.is_empty() && !t.cols.is_empty() {
                     continue;
                 }
                 panel(ui, &format!("{} ({n})", tr_text(t.title)), |ui| {
@@ -1103,9 +1108,6 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     ui.style_mut().spacing.scroll = egui::style::ScrollStyle::solid();
                     // The handle in the text colour: the button colour is too close to the track.
                     ui.style_mut().spacing.scroll.foreground_color = true;
-                    // A column no row has a value in (a Balatro stake no deck has won at) is left out
-                    // rather than shown as an empty heading that widens the table.
-                    let used: Vec<usize> = (0..t.cols.len()).filter(|&ci| rows.iter().any(|(_, key, _)| cx.get(&resolve(cx.root, &cell_path(t_path, key, t.cols[ci].1))).is_some())).collect();
                     let mixed: Vec<bool> = t
                         .cols
                         .iter()
@@ -1264,6 +1266,11 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
         "Thief Simulator" => super::workshop::thief_simulator(ui, cx),
         "Space Haven" => super::space::space_haven(ui, cx),
         "WorldBox - God Simulator" => super::worldbox::show(ui, cx),
+        "World War Z (and Aftermath)" | "World War Z weapons" => super::wwz::show(ui, cx),
+        "Wreckfest garage" => super::wreckfest::show(ui, cx),
+        "Medieval Dynasty" | "Medieval Dynasty (co-op versions)" => super::medieval_dynasty::show(ui, cx),
+        "Single Player Tarkov (SPT)" => super::tarkov::show(ui, cx),
+        "Ready or Not profile" => super::ready_or_not::show(ui, cx),
         "Kerbal Space Program" => super::space::kerbal(ui, cx),
         _ => {}
     }

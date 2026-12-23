@@ -1,8 +1,20 @@
 # screen	status	note
 # status: `sample` = a public save of the game was opened on this screen and checked; `none` = no public save found yet.
 .hack	sample	public fixture from the game-tools-collection repository
+3D Dot Game Heroes	sample	public fixtures from the game-tools-collection repository
+ActRaiser	sample	public fixtures from the game-tools-collection repository
+Castlevania (Nintendo 64)	sample	public fixtures from the game-tools-collection repository
 Diddy Kong Racing	sample	public fixtures from the game-tools-collection repository
+Final Fantasy (NES)	sample	public fixtures from the game-tools-collection repository
+Golden Axe Warrior	sample	public fixtures from the game-tools-collection repository
+Muramasa: The Demon Blade	sample	public fixtures from the game-tools-collection repository
+Mystery Dungeon: Explorers of Sky	sample	GameFAQs saves kept by the Internet Archive (item game-faqs-saves-2024-09-05)
+Mystery Dungeon: Explorers of Time and Darkness	sample	GameFAQs saves kept by the Internet Archive (item game-faqs-saves-2024-09-05)
+Mystery Dungeon: Rescue Team	sample	GameFAQs saves kept by the Internet Archive (item game-faqs-saves-2024-09-05)
+Phantasy Star	sample	public fixtures from the game-tools-collection repository
+Pokémon Snap	sample	public fixtures from the game-tools-collection repository
 Pokémon Trading Card Game	sample	public fixtures from the game-tools-collection repository
+Quest 64	sample	public fixtures from the game-tools-collection repository
 SevenDays	sample	public player files of game versions 1.0 to 2.x from server backup repositories (file versions 55 and 57)
 9 Kings	sample	public starter save from its author's site
 ASTLIBRA Revision	none	no public save of the current game version found (public saves of an older version open on the older-version screen)
@@ -273,6 +285,7 @@ Mario Party 2	sample	public fixtures from the game-tools-collection repository
 MassEffect	sample	public fixture from the trilogy-save-editor repository
 Master of Orion II	sample	public fixture from the masteroforion2 repository
 Medieval Dynasty	sample	public saves from savegameworld.com (pc-medieval-dynasty-savegame)
+Medieval Dynasty (co-op versions)	none	no public save of these versions found; synthetic only
 Metro	sample	public saves from savegameworld.com (Metro 2033 Redux, Last Light Redux and Exodus)
 Metroid Dread	sample	public saves of every stage of the game from a format research repository
 Mewgenics	none	no public save found
@@ -357,6 +370,7 @@ Rayman	sample	public fixture from the game-tools-collection repository
 Resident Evil Zero	sample	public fixtures from the game-tools-collection repository
 ReSlot	sample	public Resident Evil Requiem saves from a player repository
 Ready or Not	sample	public save from savegameworld.com (pc-ready-or-not-savegame)
+Ready or Not profile	sample	public save from savegameworld.com (pc-ready-or-not-savegame)
 Red Dead Redemption	sample	public 100% PC saves from save-sharing sites
 Red Dead Redemption 2	sample	public save from savegameworld.com (pc-red-dead-redemption-2-savegame-100)
 RenPy	sample	public saves from a public backup repository (Ren'Py visual novels)
@@ -405,6 +419,8 @@ Shape of Dreams	sample	public save with every traveler unlocked from a save-shar
 Shape of Dreams (statistics)	sample	public save with every traveler unlocked from a save-sharing site
 Shin Megami Tensei: Lucifer's Call	sample	public fixture from the game-tools-collection repository
 Shining Force	sample	public fixtures from the game-tools-collection repository
+Shining Force III	sample	public fixtures from the game-tools-collection repository
+Shining the Holy Ark	sample	public fixtures from the game-tools-collection repository
 Silent Hill	sample	public fixture from the game-tools-collection repository
 Silksong	sample	public fixture from the savefiles repository
 Sims1	sample	public neighbourhood save from the Internet Archive
@@ -420,11 +436,15 @@ Sleeping Dogs	sample	public fixture from the Game-Saves repository
 Slime Rancher	sample	public practice/speedrun save pack; public 1.3 save from a save-sharing site
 Slime Rancher 2	sample	public early access save from a save-parser repository; the 1.1 to 1.3 layouts are covered by made-up saves
 SnowRunner	sample	public CompleteSave.cfg files from three open-source repositories
+Solatorobo: Red the Hunter	sample	public fixtures from the game-tools-collection repository
+Soleil	sample	public fixtures from the game-tools-collection repository
+Sonic 3 & Knuckles	sample	public fixtures from the game-tools-collection repository
 Sonic Advance	sample	public fixtures from the game-tools-collection repository
 Sonic Advance 2	sample	public fixtures from the game-tools-collection repository
 Sonic Advance 3	sample	public fixtures from the game-tools-collection repository
 Sonic Adventure 2	sample	public save files from a save-sharing site
 Sonic Mania	sample	public fixture from the sonic-mania-save-editor repository
+Sonic Rush	sample	public fixtures from the game-tools-collection repository
 Sons of the Forest: companions	sample	public save folders from two GitHub repositories
 Sons of the Forest: game clock	sample	public fixture from the ZTest repository
 Sons of the Forest: inventory	sample	public fixture from the ZTest repository
@@ -449,14 +469,17 @@ SULFUR	sample	public save from a save-sharing site
 Super Kirby Clash	sample	public sample save from the savegame-editors repository (MIT)
 Super Mario 64	sample	public fixture from the game-tools-collection repository
 Super Mario Bros. Wonder	sample	public save from a Switch save repository
+Super Mario Kart	sample	public fixtures from the game-tools-collection repository
 Super Mario Odyssey	sample	public saves from a Switch save repository and a save editor's repository
 Super Mario Sunshine	sample	public fixture from the game-tools-collection repository
 Super Metroid	sample	public fixture from the game-tools-collection repository
+Super Punch-Out!!	sample	public fixtures from the game-tools-collection repository
 Super Smash Bros. (N64)	sample	public fixture from the game-tools-collection repository
 Super Smash Bros. Brawl	sample	public fixtures from the game-tools-collection repository
 Super Smash Bros. Ultimate	sample	public sample system save from the savegame-editors repository (MIT)
 Supermarket Simulator	sample	public saves from player repositories
 Supraland	sample	public fixture from the supraland_saves repository
+Tales of Phantasia	sample	public fixtures from the game-tools-collection repository
 Tales of Symphonia	sample	public fixture from the Game-Saves repository
 Tales of Vesperia: Definitive Edition	sample	public 100% save from a save-sharing site
 Tavern Master	sample	public saves from a save-sharing site (slots 1 to 100%)
@@ -497,6 +520,7 @@ Super Mario Galaxy	sample	public fixture from the game-tools-collection reposito
 Super Mario Galaxy 2	sample	public fixture from the game-tools-collection repository (one slot in use, fresh)
 The Long Drive	sample	public saves from a save-sharing site
 The Messenger	sample	public save from a save-sharing site (Windows file with CRLF line ending)
+Theatrhythm Final Fantasy: Curtain Call	sample	public fixtures from the game-tools-collection repository
 Thief Simulator	sample	public 100% save from a save-sharing site
 Thymesia	sample	public 100% save from a save-sharing site
 Timberborn	sample	public settlement files (world.json of two 2021-era settlements, re-zipped) from an open-source repository; no current-version save found
@@ -549,9 +573,11 @@ Wolcen: Lords of Mayhem	sample	public fixture from the WolcenSaveEditor reposito
 Wonderlands	sample	public practice/speedrun save pack
 Workshop Simulator	sample	public saves from a save-sharing site
 World War Z (and Aftermath)	sample	public 100% save (user_progression.dat) from a save-sharing site
+World War Z weapons	none	user_firearms.dat of later versions, laid out as in World-War-Z-Save-Editor; synthetic only
 WorldBox - God Simulator	sample	public 100% save from a save-sharing site
 WorldOfHorror	none	no public save found
 Wreckfest	sample	public career.cres of the older one-block form (header number 4) from savegame.pro
+Wreckfest garage	sample	public cars5.ccrs of both header numbers (4 from savegame.pro, 7 from the RSWreckGarage samples)
 X Rebirth	sample	public save from a save-sharing site (early build)
 X-COM: UFO Defense and Terror from the Deep (original saves)	sample	public original-game save from a save-sharing site
 X4	sample	public late-game saves (147 and 166 MB XML) from savegame.pro; opened with the credits-only reader
@@ -565,6 +591,7 @@ Yakuza 4 Remastered	sample	public fixture from the Game-Saves repository
 Yakuza 5 Remastered	sample	public fixture from the Game-Saves repository
 Yakuza0	sample	public fixture from the Game-Saves repository
 YakuzaDe	sample	public fixture from the Game-Saves repository
+Yoshi's Story	sample	public fixtures from the game-tools-collection repository
 Youtubers Life	sample	public save from a save-sharing site
 Ys: The Oath in Felghana	sample	public 100% save from a save-sharing site
 theHunter: Call of the Wild	sample	public save from a save-sharing site

@@ -66,7 +66,7 @@ fn with_law(law: &Value, on: bool) -> Value {
 
 /// Checkboxes in columns; the one that was clicked. Each is its name, whether it is ticked and
 /// whether that was changed.
-fn ticks(ui: &mut Ui, id: &str, rows: &[(String, bool, bool)]) -> Option<usize> {
+pub(super) fn ticks(ui: &mut Ui, id: &str, rows: &[(String, bool, bool)]) -> Option<usize> {
     let mut hit = None;
     super::columns(ui, 260.0, rows.len(), |ui, i| {
         let (name, mut on, changed) = (&rows[i].0, rows[i].1, rows[i].2);
