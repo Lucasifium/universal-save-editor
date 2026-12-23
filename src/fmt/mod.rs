@@ -6,6 +6,7 @@ pub mod alpha_prime;
 pub mod arcanum;
 pub mod arx;
 pub mod alien_shooter;
+pub mod amf3;
 pub mod bedrock_db;
 pub mod balatro_cards;
 pub mod bfme;
@@ -54,6 +55,8 @@ pub mod disney_infinity;
 pub mod hard_reset;
 pub mod mercenaries2;
 pub mod neverend;
+pub mod deep_sky;
+pub mod earthlock;
 pub mod silenthill4;
 pub mod sin;
 pub mod vampire_names;
@@ -206,6 +209,7 @@ pub mod madden;
 pub mod madmax;
 pub mod bugfables;
 pub mod cookieclicker;
+pub mod costume_quest;
 pub mod cotl;
 pub mod hotlinemiami;
 pub mod looseson;
@@ -2049,6 +2053,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if costume_quest::looks(d) {
+        if let Ok(t) = costume_quest::parse(d) {
+            return Some(t);
+        }
+    }
     if headlander::looks(d) {
         if let Ok(t) = headlander::parse(d) {
             return Some(t);
@@ -2087,7 +2096,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     if let Some(t) = re6::parse(d) {
         return Some(t);
     }
-    for read in [arrowhead::parse, disney_infinity::parse, hard_reset::parse, mercenaries2::parse, neverend::parse] {
+    for read in [arrowhead::parse, disney_infinity::parse, hard_reset::parse, mercenaries2::parse, neverend::parse, earthlock::parse, amf3::parse] {
         if let Some(t) = read(d) {
             return Some(t);
         }
@@ -3093,6 +3102,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         if let Ok(t) = gvas::parse_bare(d) {
             return Some(t);
         }
+    }
+    if let Ok(t) = gvas::parse_multi_save(d) {
+        return Some(t);
     }
     if autostrong::is_plain(d) {
         if let Ok(t) = ree::parse_at(d, 0x20) {

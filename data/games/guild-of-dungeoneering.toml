@@ -1,0 +1,21 @@
+name = "Guild of Dungeoneering"
+tab = "Guild"
+accent = [190, 130, 60]
+kind = "AMF3 object"
+markers = ["/glory", "/questLog", "/heroes"]
+subtitle = '''slot<N>.sav from %APPDATA%\dungeoneering\Local Store. Glory, and what each hero has done. Close the game first.'''
+tiles = [
+    ["Glory", "/glory"],
+]
+
+[[sections]]
+title = "Guild"
+rows = [
+    ["Glory", "/glory"],
+]
+
+[[tables]]
+title = "Heroes"
+path = "/heroes"
+name = ["/name"]
+cols = [["Class", "/heroClass"], ["Glory earned", "/gloryEarned"], ["Kills", "/kills"], ["Dungeon runs", "/dungeonRuns"]]

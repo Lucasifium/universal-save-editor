@@ -1,0 +1,16 @@
+name = "Runbow"
+tab = "Adventure"
+accent = [240, 80, 120]
+kind = ".NET BinaryFormatter (SaveManager+SaveFile)"
+markers = ["/challengeMedals", "/challengeSpaceMedals", "/saturaUnlocked"]
+subtitle = '''runb.bow from AppData\LocalLow\13AM Games\RUNBOW. The medals of the adventure and of the space adventure. Close the game first.'''
+tiles = [
+    ["Medals", "/challengeMedals"],
+]
+
+[[sections]]
+title = "Adventure"
+rows = [
+    ["Medals", "/challengeMedals"],
+    ["Space medals", "/challengeSpaceMedals"],
+]

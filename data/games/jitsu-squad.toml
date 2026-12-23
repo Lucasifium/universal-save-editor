@@ -1,0 +1,13 @@
+name = "Jitsu Squad"
+tab = "Characters"
+accent = [220, 110, 30]
+kind = "JSON"
+markers = ["/CHARACTERS", "/ARCADE_SAVE", "/UNLOCKED_ASSISTS/LOOT_ASSIST_ADAM"]
+subtitle = '''save.dat from %LOCALAPPDATA%\Jitsu_Squad. Level, health and SP level, scrolls, lives and score of every character. Close the game first.'''
+tiles = [
+]
+
+[[tables]]
+title = "Characters"
+path = "/CHARACTERS"
+cols = [["Level", "/CHARACTER_LEVEL"], ["Health level", "/CHARACTER_HP_LEVEL"], ["SP level", "/CHARACTER_SP_LEVEL"], ["Scrolls", "/CHARACTER_SCROLLS"], ["Lives", "/CHARACTER_LIVES"], ["Score", "/CHARACTER_SCORE"]]

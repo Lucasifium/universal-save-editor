@@ -1,7 +1,8 @@
-//! Command & Conquer saves: the first game, Red Alert, Yuri's Revenge and Generals Zero Hour. All
-//! four keep the game's own objects, so the money sits at a fixed place in each side's record.
-//! Layouts follow the source code that Electronic Arts published under the GPL-3.0 (Tiberian Dawn,
-//! Red Alert, Generals Zero Hour), checked against saves; Yuri's Revenge from saves.
+//! Command & Conquer saves: the first game, Red Alert, Red Alert 2, Yuri's Revenge and Generals
+//! Zero Hour. All keep the game's own objects, so the money sits at a fixed place in each side's
+//! record. Layouts follow the source code that Electronic Arts published under the GPL-3.0
+//! (Tiberian Dawn, Red Alert, Generals Zero Hour), checked against saves; Red Alert 2 and Yuri's
+//! Revenge from saves.
 
 use super::fields::{Builder, Checksum, Kind};
 use super::lzo1x::decompress;
@@ -202,6 +203,7 @@ fn alert(d: &[u8]) -> Option<TreeDoc> {
 }
 
 pub const YURI: &str = "Yuri's Revenge save";
+pub const RED_ALERT_2: &str = "Red Alert 2 save";
 /// The class id the game writes in front of every side.
 const YURI_SIDE: [u8; 16] = [0x10, 0xA9, 0xD4, 0xD9, 0xC6, 0x87, 0xD1, 0x11, 0xB7, 0x07, 0x00, 0xA0, 0x24, 0xDD, 0xAF, 0xD1];
 const YURI_BLOCK: usize = 0x1_0000;
@@ -372,24 +374,32 @@ impl Backend for Yuri {
     }
 }
 
-/// Yuri's Revenge 1.001: a compound file whose CONTENTS stream is packed with LZO.
+/// Where a side keeps its name, whether it is the player's, and its credits: Red Alert 2 1.006
+/// and Yuri's Revenge 1.001.
+const SIDE_LAYOUTS: [(&str, usize, usize, usize); 2] = [(RED_ALERT_2, 89_828, 0x138, 0x250), (YURI, 90_104, 0x1F0, 0x310)];
+
+/// Red Alert 2 and Yuri's Revenge: a compound file whose CONTENTS stream is packed with LZO.
 fn yuri(d: &[u8]) -> Option<TreeDoc> {
     let all = streams(d)?;
     let inner = yuri_unpack(&yuri_packed(d, all.get("CONTENTS")?))?;
+    SIDE_LAYOUTS.into_iter().find_map(|l| sides(d, &inner, l))
+}
+
+fn sides(d: &[u8], inner: &[u8], (kind, name_at, yours_at, credits_at): (&str, usize, usize, usize)) -> Option<TreeDoc> {
     let mut at = vec![];
     let mut editable = HashMap::new();
     let mut yours = None;
     let mut others = Map::new();
     let mut names = HashSet::new();
-    for (i, side) in memchr::memmem::find_iter(&inner, &YURI_SIDE).map(|n| n + 16).enumerate() {
-        let name = inner.get(side + 90_104..side + 90_125)?;
+    for (i, side) in memchr::memmem::find_iter(inner, &YURI_SIDE).map(|n| n + 16).enumerate() {
+        let name = inner.get(side + name_at..side + name_at + 21)?;
         let name = std::str::from_utf8(&name[..memchr::memchr(0, name)?]).ok().filter(|n| !n.is_empty() && n.chars().all(|c| !c.is_control()))?;
-        if u32_at(&inner, side + 0x34)? as usize != i || inner[side + 0x1F0] > 1 || i > 255 {
+        if u32_at(inner, side + 0x34)? as usize != i || inner[side + yours_at] > 1 || i > 255 {
             return None;
         }
-        let credits = i64::from(u32_at(&inner, side + 0x310)? as i32);
+        let credits = i64::from(u32_at(inner, side + credits_at)? as i32);
         let row = Map::from_iter([("Name".to_string(), name.into()), ("Credits".to_string(), credits.into())]);
-        let path = if inner[side + 0x1F0] == 1 {
+        let path = if inner[side + yours_at] == 1 {
             if yours.replace(row).is_some() {
                 return None;
             }
@@ -406,11 +416,11 @@ fn yuri(d: &[u8]) -> Option<TreeDoc> {
             continue;
         };
         editable.insert(path, at.len());
-        at.push(side + 0x310);
+        at.push(side + credits_at);
     }
     let view = Map::from_iter([("Your side".to_string(), Value::Object(yours?)), ("Other sides".to_string(), Value::Object(others))]);
     let backend = Yuri { file: Arc::new(d.to_vec()), at };
-    Some(TreeDoc::new(Value::Object(view), editable, YURI, Box::new(backend)).with_note(crate::i18n::tx(NOTE)))
+    Some(TreeDoc::new(Value::Object(view), editable, kind, Box::new(backend)).with_note(crate::i18n::tx(NOTE)))
 }
 
 pub const GENERALS: &str = "Generals Zero Hour save";
@@ -568,15 +578,15 @@ mod tests {
         assert!(parse(&bad).is_none());
     }
 
-    fn yuri_save() -> Vec<u8> {
+    fn yuri_save((_, name_at, yours_at, credits_at): (&str, usize, usize, usize)) -> Vec<u8> {
         let mut inner = vec![0u8; 4 * YURI_BLOCK];
         for (i, (name, you, credits)) in [("Americans", 1, 10_000), ("Alliance", 0, 0)].into_iter().enumerate() {
             let at = 1000 + i * 91_000;
             inner[at..at + 16].copy_from_slice(&YURI_SIDE);
             put(&mut inner, at + 16 + 0x34, i as i32);
-            inner[at + 16 + 0x1F0] = you;
-            put(&mut inner, at + 16 + 0x310, credits);
-            inner[at + 16 + 90_104..][..name.len()].copy_from_slice(name.as_bytes());
+            inner[at + 16 + yours_at] = you;
+            put(&mut inner, at + 16 + credits_at, credits);
+            inner[at + 16 + name_at..][..name.len()].copy_from_slice(name.as_bytes());
         }
         let mut stream = vec![];
         for part in inner.chunks(YURI_BLOCK) {
@@ -613,22 +623,25 @@ mod tests {
     }
 
     #[test]
-    fn yuris_revenge() {
-        let d = yuri_save();
-        let mut doc = parse(&d).unwrap();
-        assert_eq!(doc.view, json!({"Your side": {"Name": "Americans", "Credits": 10_000}, "Other sides": {}}));
-        assert_eq!(doc.to_bytes().unwrap(), d);
-        doc.set("/Your side/Credits", json!(77_777)).unwrap();
-        let new = doc.to_bytes().unwrap();
-        assert_eq!(new.len(), d.len().next_multiple_of(512));
-        assert_eq!(parse(&new).unwrap().view["Your side"]["Credits"], json!(77_777));
-        for n in 0..d.len().min(3000) {
-            let _ = parse(&d[..n]);
+    fn red_alert_2_and_yuris_revenge() {
+        for layout in SIDE_LAYOUTS {
+            let d = yuri_save(layout);
+            let mut doc = parse(&d).unwrap();
+            assert_eq!(doc.kind_name, layout.0);
+            assert_eq!(doc.view, json!({"Your side": {"Name": "Americans", "Credits": 10_000}, "Other sides": {}}));
+            assert_eq!(doc.to_bytes().unwrap(), d);
+            doc.set("/Your side/Credits", json!(77_777)).unwrap();
+            let new = doc.to_bytes().unwrap();
+            assert_eq!(new.len(), d.len().next_multiple_of(512));
+            assert_eq!(parse(&new).unwrap().view["Your side"]["Credits"], json!(77_777));
+            for n in 0..d.len().min(3000) {
+                let _ = parse(&d[..n]);
+            }
+            // A chain that goes round in a circle.
+            let mut bad = d.clone();
+            put(&mut bad, 512 + 8, 2);
+            assert!(parse(&bad).is_none());
         }
-        // A chain that goes round in a circle.
-        let mut bad = d.clone();
-        put(&mut bad, 512 + 8, 2);
-        assert!(parse(&bad).is_none());
     }
 
     fn generals_save() -> Vec<u8> {

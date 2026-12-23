@@ -1,0 +1,17 @@
+name = "20 Minutes Till Dawn"
+tab = "Progress"
+accent = [170, 40, 70]
+kind = "JSON"
+markers = ["/runeUnlocks/unlocks", "/gunUnlocks/unlocks"]
+subtitle = '''gamedata.json from AppData\LocalLow\Flanne\MinutesTillDawn. Souls and the darkness level unlocked. Close the game first.'''
+tiles = [
+    ["Souls", "/points"],
+    ["Darkness unlocked", "/difficultyUnlocked"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Souls", "/points"],
+    ["Darkness unlocked", "/difficultyUnlocked"],
+]

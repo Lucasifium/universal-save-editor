@@ -223,7 +223,7 @@ pub(super) const LEGO_CLASSIC: Spec = Spec {
     accent: (240, 200, 40),
     kind: Some(crate::fmt::lego_classic::KIND),
     markers: &["/Studs"],
-    subtitle: "Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.",
+    subtitle: "The studs in this save.",
     tiles: &[("Studs", "/Studs")],
     sections: &[Section { title: "Studs", rows: &[("Studs", "/Studs"), ("Game", "/Game")] }],
     lists: &[],

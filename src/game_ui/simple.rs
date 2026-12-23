@@ -255,7 +255,7 @@ fn resolve_steps(root: &Value, p: &str) -> String {
             continue;
         }
         // `=?name=value` on a record rather than a list: go on only if the record holds that value.
-        if let (Some(rest), Some(v)) = (seg.strip_prefix("=?"), cur.filter(|c| c.is_object() && c.get(seg).is_none())) {
+        if let (Some(rest), Some(v)) = (seg.strip_prefix("=?"), cur.filter(|c| c.is_object() && c.get(seg.replace("~1", "/")).is_none())) {
             let (k, want) = rest.split_once('=').unwrap_or((rest, ""));
             if !holds(v, k, want) {
                 return "/\u{0}no such entry".to_string();
@@ -1203,6 +1203,12 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     // Records among plain values (Nuclear Throne's per-character stats beside its play time).
                     Some(Value::Object(o)) if !o.keys().any(|k| k.starts_with('@')) && o.values().any(Value::is_object) => {
                         o.iter().filter(|(_, v)| v.is_object()).map(|(k, _)| (k.replace('~', "~0").replace('/', "~1"), k.clone())).collect()
+                    }
+                    // Records that are plain lists, each with a number and a known name (Dark Deity).
+                    Some(Value::Object(o)) if !t.names.is_empty() && !o.is_empty() && o.values().all(Value::is_array) => {
+                        let mut keys: Vec<&String> = o.keys().collect();
+                        keys.sort_by_key(|k| k.parse::<u32>().unwrap_or(u32::MAX));
+                        keys.into_iter().map(|k| (k.replace('~', "~0").replace('/', "~1"), k.clone())).collect()
                     }
                     // A lone XML element (one hired crew member) is a single row.
                     Some(Value::Object(o)) if o.keys().any(|k| k.starts_with('@')) => vec![(String::new(), String::new())],
