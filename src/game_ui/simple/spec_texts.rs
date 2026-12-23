@@ -42,7 +42,6 @@ pub fn all() -> Vec<&'static str> {
         tr("Keeper"),
         tr("A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing."),
         tr("A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger, ruler stats and traits, the world laws and ages, and what every village has stored."),
-        tr("A save_n.dat from %LOCALAPPDATA%\\HoloCure (base64 JSON, unpacked and packed again). HoloCoins and the level of each upgrade."),
         tr("ATK"),
         tr("Accuracy"),
         tr("Adventure coins"),
