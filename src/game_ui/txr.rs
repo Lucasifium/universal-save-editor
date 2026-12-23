@@ -112,7 +112,8 @@ fn tuning_table(ui: &mut Ui, cx: &mut GameCtx, garage: &[Car]) {
         egui::Grid::new("txr_tuning_grid").num_columns(PARTS.len() + 1).spacing([12.0, 6.0]).show(ui, |ui| {
             grid_head(ui, tr("Car"));
             for (_, title, best) in PARTS {
-                ui.add(egui::Label::new(egui::RichText::new(format!("{} / {best}", tr(title))).strong()).extend());
+                let head = format!("{} / {best}", tr(title));
+                ui.add(egui::Label::new(egui::RichText::new(head).strong()).extend());
             }
             ui.end_row();
             for car in garage {
