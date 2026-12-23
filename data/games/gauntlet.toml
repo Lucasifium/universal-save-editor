@@ -1,0 +1,14 @@
+name = "Gauntlet: Slayer Edition"
+tab = "Heroes"
+accent = [170, 60, 40]
+kind = "Arrowhead save"
+markers = ["/console_profile_data/hero"]
+subtitle = '''gauntlet_steam_<account>.sav from %APPDATA%\Arrowhead\Gauntlet\saves. The gold of all five heroes. Close the game first.'''
+tiles = [
+]
+
+[[tables]]
+title = "Heroes"
+path = "/console_profile_data/hero"
+cols = [["Gold", "/gold"]]
+names = [["warrior", "Warrior"], ["valkyrie", "Valkyrie"], ["wizard", "Wizard"], ["elf", "Elf"], ["necromagus", "Necromancer"]]

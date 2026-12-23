@@ -747,6 +747,502 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Relancer la recherche sur les lecteurs
 
+# data/games, indies 20
+
+<date>.sav (one file per save, named after it) from <game folder>. Money, experience, health, attributes and weapon skills. Close the game first.
+= <date>.sav (un fichier par sauvegarde, qui porte son nom) dans <dossier du jeu>. Argent, expérience, santé, attributs et compétences d'armes. Fermez d'abord le jeu.
+
+<map>.mpak (one file per map; use the one you are on) from Hard to Be a God\\QuickSave. Money, experience, skill points, health, energy and skills. Close the game first.
+= <map>.mpak (un fichier par carte ; prenez celle où vous êtes) dans Hard to Be a God\QuickSave. Argent, expérience, points de compétence, santé, énergie et compétences. Fermez d'abord le jeu.
+
+<player>.PLR (one file per character, named after them) from <game folder>\\SAVE\\<player>. Credits and race results. Close the game first.
+= <player>.PLR (un fichier par personnage, à son nom) dans <dossier du jeu>\SAVE\<player>. Crédits et résultats des courses. Fermez d'abord le jeu.
+
+<save name>.profile (one file per save, named after it) from Mercenaries 2\\SaveGames. Money, fuel and the stock of airstrikes. Close the game first.
+= <save name>.profile (un fichier par sauvegarde, qui porte son nom) dans Mercenaries 2\SaveGames. Argent, carburant et réserve de frappes aériennes. Fermez d'abord le jeu.
+
+Airstrikes
+= Frappes aériennes
+
+Artillery strikes
+= Frappes d'artillerie
+
+Bombing runs
+= Bombardements
+
+Bunker busters
+= Bombes antibunker
+
+CTW_<campaign>.sav (one file per save, named after it) from Documents\\My Games\\Rise of Legends\\<player>\\Saves. Wealth, and military, research, magic and hero points of the campaign. Close the game first.
+= CTW_<campaign>.sav (un fichier par sauvegarde, qui porte son nom) dans Documents\My Games\Rise of Legends\<player>\Saves. Richesse, et points militaires, de recherche, de magie et de héros de la campagne. Fermez d'abord le jeu.
+
+Cluster bombs
+= Bombes à sous-munitions
+
+Combat air patrols
+= Patrouilles aériennes de combat
+
+Crystals (Toy Story)
+= Cristaux (Toy Story)
+
+DMSaveGameData_0.sav from %LOCALAPPDATA%\\JDGame\\Saved\\SaveGames. The tickets you hold. Close the game first.
+= DMSaveGameData_0.sav dans %LOCALAPPDATA%\JDGame\Saved\SaveGames. Les tickets que vous possédez. Fermez d'abord le jeu.
+
+Daisy cutters
+= Bombes Daisy Cutter
+
+Finishes
+= Arrivées
+
+First places
+= Premières places
+
+Fuel-air bombs
+= Bombes thermobariques
+
+Game screen: credits and race results
+= Écran de jeu : crédits et résultats des courses
+
+Game screen: gold, experience, potions, ammunition and crafting parts
+= Écran de jeu : or, expérience, potions, munitions et pièces d'artisanat
+
+Game screen: level, experience, skill points, health and shield
+= Écran de jeu : niveau, expérience, points de compétence, santé et bouclier
+
+Game screen: money, experience, health, attributes and weapon skills
+= Écran de jeu : argent, expérience, santé, attributs et compétences d'armes
+
+Game screen: money, experience, skill points, health, energy and skills
+= Écran de jeu : argent, expérience, points de compétence, santé, énergie et compétences
+
+Game screen: money, fuel and the stock of airstrikes
+= Écran de jeu : argent, carburant et réserve de frappes aériennes
+
+Game screen: research samples and the service record
+= Écran de jeu : échantillons de recherche et états de service
+
+Game screen: serum, experience of the hero and the companions, potions and crafting parts
+= Écran de jeu : sérum, expérience du héros et des compagnons, potions et pièces d'artisanat
+
+Game screen: serum, experience, ammunition, potions and crafting parts
+= Écran de jeu : sérum, expérience, munitions, potions et pièces d'artisanat
+
+Game screen: sparks, and the money of each play set
+= Écran de jeu : les étincelles et l'argent de chaque coffret aventure
+
+Game screen: the gold of all five heroes
+= Écran de jeu : l'or des cinq héros
+
+Game screen: the tickets you hold
+= Écran de jeu : les tickets que vous possédez
+
+Game screen: wealth, and military, research, magic and hero points of the campaign
+= Écran de jeu : richesse, et points militaires, de recherche, de magie et de héros de la campagne
+
+Hero points
+= Points de héros
+
+Highest points total
+= Meilleur total de points
+
+Laser-guided bombs
+= Bombes à guidage laser
+
+Long swords
+= Épées longues
+
+MOAB
+= MOAB
+
+Magic points
+= Points de magie
+
+Military points
+= Points militaires
+
+Missions fought
+= Missions jouées
+
+Missions won
+= Missions gagnées
+
+Money (Cars)
+= Argent (Cars)
+
+Money (Monsters University)
+= Argent (Monstres Academy)
+
+Money (Pirates of the Caribbean)
+= Argent (Pirates des Caraïbes)
+
+Money (The Incredibles)
+= Argent (Les Indestructibles)
+
+Money (The Lone Ranger)
+= Argent (Lone Ranger)
+
+P0 from %APPDATA%\\Disney Interactive\\Disney Infinity <N>.0\\<account>\\SavedGame\\win32. Sparks, and the money of each play set. Close the game first.
+= P0 dans %APPDATA%\Disney Interactive\Disney Infinity <N>.0\<account>\SavedGame\win32. Les étincelles et l'argent de chaque coffret aventure. Fermez d'abord le jeu.
+
+Research samples
+= Échantillons de recherche
+
+Rocket artillery
+= Artillerie à roquettes
+
+Second places
+= Deuxièmes places
+
+Serum
+= Sérum
+
+Service record
+= États de service
+
+Short swords
+= Épées courtes
+
+Surgical strikes
+= Frappes chirurgicales
+
+Tank busters
+= Frappes antichars
+
+Third places
+= Troisièmes places
+
+gauntlet_steam_<account>.sav from %APPDATA%\\Arrowhead\\Gauntlet\\saves. The gold of all five heroes. Close the game first.
+= gauntlet_steam_<account>.sav dans %APPDATA%\Arrowhead\Gauntlet\saves. L'or des cinq héros. Fermez d'abord le jeu.
+
+helldivers_steam_<account>_user.sav from %APPDATA%\\Arrowhead\\Helldivers\\saves. Research samples and the service record. Close the game first.
+= helldivers_steam_<account>_user.sav dans %APPDATA%\Arrowhead\Helldivers\saves. Échantillons de recherche et états de service. Fermez d'abord le jeu.
+
+save_<date>.fsav (one file per save, named after it) from Documents\\Bound by Flame. Gold, experience, potions, ammunition and crafting parts. Close the game first.
+= save_<date>.fsav (un fichier par sauvegarde, qui porte son nom) dans Documents\Bound by Flame. Or, expérience, potions, munitions et pièces d'artisanat. Fermez d'abord le jeu.
+
+save_<date>.fsav (one file per save, named after it) from Documents\\Mars - War Logs. Serum, experience, ammunition, potions and crafting parts. Close the game first.
+= save_<date>.fsav (un fichier par sauvegarde, qui porte son nom) dans Documents\Mars - War Logs. Sérum, expérience, munitions, potions et pièces d'artisanat. Fermez d'abord le jeu.
+
+save_<date>.fsav (one file per save, named after it) from Documents\\The Technomancer. Serum, experience of the hero and the companions, potions and crafting parts. Close the game first.
+= save_<date>.fsav (un fichier par sauvegarde, qui porte son nom) dans Documents\The Technomancer. Sérum, expérience du héros et des compagnons, potions et pièces d'artisanat. Fermez d'abord le jeu.
+
+save_<id>.bin (one file per save, named after it) from Documents\\Hard Reset Redux\\profiles\\<profile>. Level, experience, skill points, health and shield. Close the game first.
+= save_<id>.bin (un fichier par sauvegarde, qui porte son nom) dans Documents\Hard Reset Redux\profiles\<profil>. Niveau, expérience, points de compétence, santé et bouclier. Fermez d'abord le jeu.
+
+# data/games, indies 16b
+
+%USERPROFILE%\\AppData\\LocalLow\\Joey Drew Studios\\Bendy and the Dark Revival\\data
+= %USERPROFILE%\AppData\LocalLow\Joey Drew Studios\Bendy and the Dark Revival\data
+
+*.sav (one file per save, named after it) from <game folder>\\saved. Food, wood and gold of every player on the map. Close the game first.
+= *.sav (un fichier par sauvegarde, qui porte son nom) dans <dossier du jeu>\saved. Nourriture, bois et or de chaque joueur de la carte. Fermez d'abord le jeu.
+
+<number>.sav (one file per save, named after it) from Documents\\Command and Conquer Generals Zero Hour Data\\Save. Money and general's points of every player. Close the game first.
+= <number>.sav (un fichier par sauvegarde, qui porte son nom) dans Documents\Command and Conquer Generals Zero Hour Data\Save. Argent et points de général de chaque joueur. Fermez d'abord le jeu.
+
+<save name>.SV5 (one file per save, named after it) from <game folder>\\Single Player Saved Games. Money and loan of every company. Close the game first.
+= <save name>.SV5 (un fichier par sauvegarde, qui porte son nom) dans <dossier du jeu>\Single Player Saved Games. Argent et prêt de chaque compagnie. Fermez d'abord le jeu.
+
+<save name>.lsb (one file per save, named after it) from Documents\\Larian Studios\\Dragon Commander\\Savegames. Gold and research points of every commander. Close the game first.
+= <save name>.lsb (un fichier par sauvegarde, qui porte son nom) dans Documents\Larian Studios\Dragon Commander\Savegames. Or et points de recherche de chaque commandant. Fermez d'abord le jeu.
+
+<save name>.sav (one file per save, named after it) from %APPDATA%\\Tropico 3\\Saves. The treasury, and the Swiss bank account once it holds money. Close the game first.
+= <save name>.sav (un fichier par sauvegarde, qui porte son nom) dans %APPDATA%\Tropico 3\Saves. Le trésor, et le compte en Suisse dès qu'il contient de l'argent. Fermez d'abord le jeu.
+
+<save name>.sav (one file per save, named after it) from <game folder>. Credits of every side. Close the game first.
+= <save name>.sav (un fichier par sauvegarde, qui porte son nom) dans <dossier du jeu>. Les crédits de chaque camp. Fermez d'abord le jeu.
+
+<save name>.sav (one file per save, named after it) from <game folder>\\Save. Gold, lumber and oil of every player. Close the game first.
+= <save name>.sav (un fichier par sauvegarde, qui porte son nom) dans <dossier du jeu>\Save. Or, bois et pétrole de chaque joueur. Fermez d'abord le jeu.
+
+<save name>.sng (one file per save, named after it) from <game folder>\\save\\<player>. Minerals and gas of every player, in StarCraft and Brood War. Close the game first.
+= <save name>.sng (un fichier par sauvegarde, qui porte son nom) dans <dossier du jeu>\save\<player>. Minerais et gaz de chaque joueur, dans StarCraft et Brood War. Fermez d'abord le jeu.
+
+<save>.save (one file per save, named after it) from %USERPROFILE%\\AppData\\LocalLow\\Joey Drew Studios\\Bendy and the Dark Revival\\data. Slugs, parts, batteries and other supplies, and upgrades. Close the game first.
+= <sauvegarde>.save (un fichier par sauvegarde, qui porte son nom) dans %USERPROFILE%\AppData\LocalLow\Joey Drew Studios\Bendy and the Dark Revival\data. Jetons Gent, pièces, batteries et autres fournitures, et améliorations. Fermez d'abord le jeu.
+
+Arcade high scores
+= Meilleurs scores d'arcade
+
+Audrey
+= Audrey
+
+Balloon World
+= Balloon World
+
+Battery casings
+= Boîtiers de batterie
+
+Belmonts
+= Les Belmont
+
+Best combo
+= Meilleur combo
+
+Brian
+= Brian
+
+Bubble
+= Bulle
+
+Burst boosters found
+= Améliorations de rafale trouvées
+
+Burst with every booster
+= Rafale avec toutes les améliorations
+
+Character follower
+= Personnage compagnon
+
+Chica's beak
+= Bec de Chica
+
+Cowboy hat
+= Chapeau de cow-boy
+
+Dodo eggs
+= Œufs de dodo
+
+Energy potions
+= Potions d'énergie
+
+Fazwatch power
+= Énergie de la Fazwatch
+
+Flash charges
+= Charges de flash
+
+Focus potions
+= Potions de concentration
+
+Game screen: coins, health, mana, attack, defence, potions, ingredients, food and trade goods
+= Écran de jeu : pièces, santé, mana, attaque, défense, potions, ingrédients, nourriture et marchandises
+
+Game screen: credits of every side
+= Écran de jeu : les crédits de chaque camp
+
+Game screen: credits, and how many of each item you carry
+= Écran de jeu : crédits, et combien de chaque objet vous portez
+
+Game screen: experience points, health, magic and ammo
+= Écran de jeu : points d'expérience, santé, magie et munitions
+
+Game screen: experience points, potions and dodo eggs of both saves
+= Écran de jeu : points d'expérience, potions et œufs de dodo des deux sauvegardes
+
+Game screen: food, wood and gold of every player on the map
+= Écran de jeu : nourriture, bois et or de chaque joueur de la carte
+
+Game screen: gold and research points of every commander
+= Écran de jeu : or et points de recherche de chaque commandant
+
+Game screen: gold, lumber and oil of every player
+= Écran de jeu : or, bois et pétrole de chaque joueur
+
+Game screen: health, keys, orbs and magic
+= Écran de jeu : santé, clés, orbes et magie
+
+Game screen: minerals and gas of every player, in StarCraft and Brood War
+= Écran de jeu : minerais et gaz de chaque joueur, dans StarCraft et Brood War
+
+Game screen: money and general's points of every player
+= Écran de jeu : argent et points de général de chaque joueur
+
+Game screen: money and loan of every company
+= Écran de jeu : argent et prêt de chaque compagnie
+
+Game screen: money and training experience
+= Écran de jeu : argent et expérience d'entraînement
+
+Game screen: money, level, points, followers, and what you own from the shop
+= Écran de jeu : argent, niveau, points, abonnés et ce que vous possédez de la boutique
+
+Game screen: money, rescue tokens, health and burst
+= Écran de jeu : argent, jetons de sauvetage, santé et rafale
+
+Game screen: points to spend, extra health, accessories, and the stages you have cleared
+= Écran de jeu : points à dépenser, santé supplémentaire, accessoires et niveaux terminés
+
+Game screen: security level, flash charges, Fazwatch and Freddy power, Freddy's upgrades and arcade high scores
+= Écran de jeu : niveau de sécurité, charges de flash, énergie de la Fazwatch et de Freddy, améliorations de Freddy et meilleurs scores d'arcade
+
+Game screen: slugs, parts, batteries and other supplies, and upgrades
+= Écran de jeu : jetons Gent, pièces, batteries et autres fournitures, et améliorations
+
+Game screen: the money Hope can spend
+= Écran de jeu : l'argent que Hope peut dépenser
+
+Game screen: the treasury, and the Swiss bank account once it holds money
+= Écran de jeu : le trésor, et le compte en Suisse dès qu'il contient de l'argent
+
+GameSave<n>.aisav (one file per slot) from %LOCALAPPDATA%\\Afterimage\\Saved\\SaveGames. Coins, health, mana, attack, defence, potions, ingredients, food and trade goods. Close the game first.
+= GameSave<n>.aisav (un fichier par emplacement) dans %LOCALAPPDATA%\Afterimage\Saved\SaveGames. Pièces, santé, mana, attaque, défense, potions, ingrédients, nourriture et marchandises. Fermez d'abord le jeu.
+
+General's points
+= Points de général
+
+Gent cards
+= Cartes Gent
+
+Gold mined
+= Or extrait
+
+Gregory
+= Gregory
+
+Hacker level
+= Niveau de piratage
+
+Health and burst
+= Santé et rafale
+
+Health boosters found
+= Améliorations de santé trouvées
+
+Health with every booster
+= Santé avec toutes les améliorations
+
+Horse stance
+= Posture du cavalier
+
+Kai
+= Kai
+
+Life potions
+= Potions de vie
+
+Lightning
+= Éclair
+
+Lumber cut
+= Bois coupé
+
+Matches
+= Matchs
+
+Maximum burst
+= Rafale maximale
+
+Maximum secondary weapon ammo
+= Munitions maximales de l'arme secondaire
+
+Monty Golf
+= Monty Golf
+
+Monty's claws
+= Griffes de Monty
+
+Most Fazwatch power
+= Énergie maximale de la Fazwatch
+
+Most power
+= Énergie maximale
+
+Oil pumped
+= Pétrole extrait
+
+One-inch punch
+= Coup de poing d'un pouce
+
+Other sides
+= Autres camps
+
+Party passes used
+= Pass de fête utilisés
+
+Performance
+= Performance (indice)
+
+Polar follower
+= Polar compagnon
+
+Potions in storage
+= Potions en réserve
+
+Power upgrade
+= Amélioration d'énergie
+
+Profile.LordsOfShadow2 from Documents\\MercurySteam\\Castlevania Lords of Shadow 2\\<account>. Experience points, potions and dodo eggs of both saves. Close the game first.
+= Profile.LordsOfShadow2 dans Documents\MercurySteam\Castlevania Lords of Shadow 2\<account>. Points d'expérience, potions et œufs de dodo des deux sauvegardes. Fermez d'abord le jeu.
+
+Referee
+= Arbitre
+
+Renee
+= Renee
+
+Rescue tokens
+= Jetons de sauvetage
+
+Rooster step
+= Pas du coq
+
+Roxy's eyes
+= Yeux de Roxy
+
+SaveGameSlot<n>.sav (one file per slot) from %LOCALAPPDATA%\\fnaf9\\Saved\\SaveGames. Security level, flash charges, Fazwatch and Freddy power, Freddy's upgrades and arcade high scores. Close the game first.
+= SaveGameSlot<n>.sav (un fichier par emplacement) dans %LOCALAPPDATA%\fnaf9\Saved\SaveGames. Niveau de sécurité, charges de flash, énergie de la Fazwatch et de Freddy, améliorations de Freddy et meilleurs scores d'arcade. Fermez d'abord le jeu.
+
+Secondary weapon ammo
+= Munitions de l'arme secondaire
+
+Security level
+= Niveau de sécurité
+
+Shutter shades
+= Lunettes à lamelles
+
+Slot<n>.sav (one file per slot) from %LOCALAPPDATA%\\Shenmue3\\Saved\\SaveGames. Money and training experience. Close the game first.
+= Slot<n>.sav (un fichier par emplacement) dans %LOCALAPPDATA%\Shenmue3\Saved\SaveGames. Argent et expérience d'entraînement. Fermez d'abord le jeu.
+
+Slugs
+= Jetons Gent
+
+Speed potions
+= Potions de vitesse
+
+Tokens spent
+= Jetons dépensés
+
+Toolkits
+= Boîtes à outils
+
+Training experience
+= Expérience d'entraînement
+
+UserSlot<n>_Player.save (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\Camouflaj\\R__publique\\<account>\\Save. The money Hope can spend. Close the game first.
+= UserSlot<n>_Player.save (un fichier par emplacement) dans %USERPROFILE%\AppData\LocalLow\Camouflaj\R__publique\<account>\Save. L'argent que Hope peut dépenser. Fermez d'abord le jeu.
+
+Your side
+= Votre camp
+
+Zoe
+= Zoe
+
+antonblast_save_slot<n>.sav (one file per slot) from %LOCALAPPDATA%\\ANTONBLAST. Points to spend, extra health, accessories, and the stages you have cleared. Close the game first.
+= antonblast_save_slot<n>.sav (un fichier par emplacement) dans %LOCALAPPDATA%\ANTONBLAST. Points à dépenser, santé supplémentaire, accessoires et niveaux terminés. Fermez d'abord le jeu.
+
+common.bmssv from Documents\\MercurySteam\\Castlevania Lords of Shadow Mirror of Fate HD\\<account>\\profile<n>. Experience points, health, magic and ammo. Close the game first.
+= common.bmssv dans Documents\MercurySteam\Castlevania Lords of Shadow Mirror of Fate HD\<account>\profile<n>. Points d'expérience, santé, magie et munitions. Fermez d'abord le jeu.
+
+playerInfo<n>.dat (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\EldenPixels\\Alwa's Awakening. Health, keys, orbs and magic. Close the game first.
+= playerInfo<n>.dat (un fichier par emplacement) dans %USERPROFILE%\AppData\LocalLow\EldenPixels\Alwa's Awakening. Santé, clés, orbes et magie. Fermez d'abord le jeu.
+
+save_<n>_0 (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\VladimirPlyashkun\\Football Referee Simulator. Money, level, points, followers, and what you own from the shop. Close the game first.
+= save_<n>_0 (un fichier par emplacement) dans %USERPROFILE%\AppData\LocalLow\VladimirPlyashkun\Football Referee Simulator. Argent, niveau, points, abonnés et ce que vous possédez de la boutique. Fermez d'abord le jeu.
+
+save_<time> (one file per save, named after it) from <game folder>\\saves. Credits, and how many of each item you carry. Close the game first.
+= save_<time> (un fichier par sauvegarde, qui porte son nom) dans <dossier du jeu>\saves. Crédits, et combien de chaque objet vous portez. Fermez d'abord le jeu.
+
+savedata.bin from Steam\\userdata\\<account>\\221040\\remote. Skill points. Close the game first.
+= savedata.bin dans Steam\userdata\<account>\221040\remote. Points de compétence. Fermez d'abord le jeu.
+
+savegame.<number> (one file per save, named after it) from <game folder>. Credits of every side. Close the game first.
+= savegame.<number> (un fichier par sauvegarde, qui porte son nom) dans <dossier du jeu>. Les crédits de chaque camp. Fermez d'abord le jeu.
+
+slot<n>.sav (one file per slot) from %APPDATA%\\Gravity Circuit\\profile. Money, rescue tokens, health and burst. Close the game first.
+= slot<n>.sav (un fichier par emplacement) dans %APPDATA%\Gravity Circuit\profile. Argent, jetons de sauvetage, santé et rafale. Fermez d'abord le jeu.
+
 # data/games, indies 15
 
 'Bullseye' Navior

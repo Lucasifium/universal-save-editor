@@ -1,0 +1,22 @@
+name = "Castlevania: Lords of Shadow - Mirror of Fate HD"
+tab = "Belmonts"
+accent = [150, 60, 60]
+kind = "Mirror of Fate save"
+markers = ["/PLAYER_INVENTORY/ITEM_PX", "/PLAYER_INVENTORY/ITEM_MAX_LIFE"]
+subtitle = '''common.bmssv from Documents\MercurySteam\Castlevania Lords of Shadow Mirror of Fate HD\<account>\profile<n>. Experience points, health, magic and ammo. Close the game first.'''
+tiles = [
+    ["Experience points", "/PLAYER_INVENTORY/ITEM_PX"],
+    ["Enemies defeated", "/GAME_PROGRESS/NumKills"],
+]
+
+[[sections]]
+title = "Belmonts"
+rows = [
+    ["Experience points", "/PLAYER_INVENTORY/ITEM_PX"],
+    ["Health", "/PLAYER_INVENTORY/ITEM_CURRENT_LIFE"],
+    ["Maximum health", "/PLAYER_INVENTORY/ITEM_MAX_LIFE"],
+    ["Magic", "/PLAYER_INVENTORY/ITEM_CURRENT_MAGIC"],
+    ["Maximum magic", "/PLAYER_INVENTORY/ITEM_MAX_MAGIC"],
+    ["Secondary weapon ammo", "/PLAYER_INVENTORY/ITEM_SECONDARY_WEAPON_AMMUNITION"],
+    ["Maximum secondary weapon ammo", "/PLAYER_INVENTORY/ITEM_MAX_SECONDARY_WEAPON_AMMUNITION"],
+]
