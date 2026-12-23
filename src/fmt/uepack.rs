@@ -88,7 +88,7 @@ pub struct SatInfo {
 }
 
 pub fn sat_open(d: &[u8]) -> Option<(SatInfo, Vec<u8>)> {
-    if super::the_alters::looks(d) {
+    if super::the_alters::looks(d) || super::frostpunk2::looks(d) {
         return None;
     }
     // Only a tag in the first 64 KiB counts: no need to look further. (A Satisfactory header

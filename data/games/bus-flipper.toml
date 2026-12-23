@@ -1,0 +1,18 @@
+name = "Bus Flipper: Renovator Simulator"
+tab = "Workshop"
+accent = [200, 130, 40]
+kind = "Unreal Engine save (BF_SaveGame)"
+markers = ["/PlayerMoney", "/OwnedBuses"]
+subtitle = '''SaveGame<N>.sav (one file per slot) from %LOCALAPPDATA%\BusFlipperGame\Saved\SaveGames. Money, level and experience. Close the game first.'''
+tiles = [
+    ["Money", "/PlayerMoney"],
+    ["Level", "/LevelSystemData/ExperienceData/CurrentLevel"],
+]
+
+[[sections]]
+title = "Workshop"
+rows = [
+    ["Money", "/PlayerMoney"],
+    ["Level", "/LevelSystemData/ExperienceData/CurrentLevel"],
+    ["Experience", "/LevelSystemData/ExperienceData/EarnedExperience"],
+]

@@ -1,0 +1,24 @@
+name = "Deep Sky Derelicts"
+tab = "Crew"
+accent = [80, 130, 150]
+kind = "Odin Serializer data"
+markers = ["/State/Credits", "/State/Starmap", "/Characters"]
+subtitle = '''SavedGame_<N>.sav (one file per slot) from AppData\LocalLow\Snowhound\Deep Sky Derelicts. Credits, energy, and the experience, health and ability points of the crew. Close the game first.'''
+tiles = [
+    ["Credits", "/State/Credits"],
+    ["Energy", "/State/Energy"],
+]
+
+[[sections]]
+title = "Mothership"
+rows = [
+    ["Credits", "/State/Credits"],
+    ["Energy", "/State/Energy"],
+    ["Maximum energy", "/State/MaxEnergy"],
+]
+
+[[tables]]
+title = "Crew"
+path = "/Characters"
+name = ["/Name"]
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["Health", "/Health"], ["Shields", "/Shields"], ["Ability points", "/BonusAbilityPoints"]]

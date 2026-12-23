@@ -223,7 +223,7 @@ pub(super) const LEGO_CLASSIC: Spec = Spec {
     accent: (240, 200, 40),
     kind: Some(crate::fmt::lego_classic::KIND),
     markers: &["/Studs"],
-    subtitle: "Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.",
+    subtitle: "The studs in this save.",
     tiles: &[("Studs", "/Studs")],
     sections: &[Section { title: "Studs", rows: &[("Studs", "/Studs"), ("Game", "/Game")] }],
     lists: &[],
@@ -1272,7 +1272,7 @@ pub(super) const JEDI_FO: Spec = Spec {
     accent: (60, 150, 220),
     kind: Some(crate::fmt::jedi::KIND),
     markers: &["/Skill points/Unspent skill points"],
-    subtitle: "SaveGame00.sav / SaveGameNN.sav. The zlib-packed actor records are opened and packed again on save.",
+    subtitle: "SaveGame00.sav and on, one file for each journey.",
     tiles: &[("Unspent skill points", "/Skill points/Unspent skill points"), ("Stims", "/Health and Force/Stims carried"), ("Deaths", "/Progress/Deaths")],
     sections: &[
         Section {
@@ -1288,6 +1288,7 @@ pub(super) const JEDI_FO: Spec = Spec {
                 ("Stims carried", "/Health and Force/Stims carried"), ("Stim capacity", "/Health and Force/Stim capacity"),
                 ("Health upgrades found", "/Health and Force/Health upgrades found"), ("Force upgrades found", "/Health and Force/Force upgrades found"),
                 ("Health upgrade fragments", "/Health and Force/Health upgrade fragments"), ("Force upgrade fragments", "/Health and Force/Force upgrade fragments"),
+                ("Stim canisters found", "/Health and Force/Stim canisters found"), ("Perk slots found", "/Health and Force/Perk slots found"),
             ],
         },
         Section {

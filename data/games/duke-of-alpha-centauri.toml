@@ -1,0 +1,30 @@
+name = "Duke of Alpha Centauri"
+tab = "Ship"
+accent = [70, 90, 180]
+kind = "Easy Save 2 file"
+markers = ["/PlayerExperience", "/WeaponsLevel", "/HullMaxValue"]
+subtitle = '''PlayerUpgrades.json from AppData\LocalLow\Duke of alpha centauri\Duke of alpha centauri. Experience, hull, shield and weapon damage. Close the game first.'''
+tiles = [
+    ["Experience", "/PlayerExperience"],
+    ["Level", "/PlayerLevel"],
+]
+
+[[sections]]
+title = "Ship"
+rows = [
+    ["Experience", "/PlayerExperience"],
+    ["Level", "/PlayerLevel"],
+    ["Maximum hull", "/HullMaxValue"],
+    ["Hull repair rate", "/HullRegenRate"],
+    ["Maximum shield", "/ShieldMaxValue"],
+    ["Shield recharge rate", "/ShieldRegenRate"],
+]
+
+[[sections]]
+title = "Weapons"
+rows = [
+    ["Rocket damage", "/RocketsDamage"],
+    ["Laser damage", "/LaserDamage"],
+    ["Plasma damage", "/PlasmaBulletDamage"],
+    ["Laser bolt damage", "/LaserBulletDamage"],
+]
