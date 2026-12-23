@@ -1,0 +1,23 @@
+name = "Bad North"
+tab = "Campaign"
+accent = [90, 120, 130]
+kind = ".NET BinaryFormatter (CampaignSave)"
+markers = ["/heroes", "/levelStates", "/turnCount"]
+subtitle = '''campaign - 0 (one file per slot) from AppData\LocalLow\Plausible Concept\Bad North\Saves. Coins, the turn, and the upgrades of each commander. Close the game first.'''
+tiles = [
+    ["Coins", "/coinBank"],
+    ["Turn", "/turnCount"],
+]
+
+[[sections]]
+title = "Campaign"
+rows = [
+    ["Coins", "/coinBank"],
+    ["Turn", "/turnCount"],
+    ["Coins collected", "/stats/coinsCollected"],
+]
+
+[[tables]]
+title = "Commanders"
+path = "/heroes"
+cols = [["Coins", "/_coins"], ["Class", "/classUpgrade/level"], ["Skill", "/skillUpgrade/level"], ["Item", "/itemUpgrade/level"], ["Trait", "/traitUpgrade/level"]]

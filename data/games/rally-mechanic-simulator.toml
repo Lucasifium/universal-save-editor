@@ -1,0 +1,19 @@
+name = "Rally Mechanic Simulator"
+tab = "Workshop"
+accent = [190, 80, 40]
+kind = "Odin Serializer data"
+markers = ["/**/?FamePoints/Money", "/**/?FamePoints/FamePoints"]
+subtitle = '''<name>.json (one file per save) from AppData\LocalLow\Play2ChillSA\RallyMechanicSimulator\Saves. Money, level, experience and fame. Close the game first.'''
+tiles = [
+    ["Money", "/**/?FamePoints/Money/**/_float"],
+    ["Level", "/**/?FamePoints/Level/**/_int"],
+]
+
+[[sections]]
+title = "Workshop"
+rows = [
+    ["Money", "/**/?FamePoints/Money/**/_float"],
+    ["Level", "/**/?FamePoints/Level/**/_int"],
+    ["Experience", "/**/?FamePoints/ExpieriencePoints/**/_int"],
+    ["Fame", "/**/?FamePoints/FamePoints/**/_int"],
+]
