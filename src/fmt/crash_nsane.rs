@@ -181,7 +181,9 @@ fn walk(d: &[u8]) -> Option<Save> {
             if value.checked_add(4)? > size {
                 return None;
             }
-            menu.insert(text(names.get(name..)?), values + value);
+            // The names are short; a cut keeps a damaged table from taking minutes.
+            let name = names.get(name..)?;
+            menu.insert(text(&name[..name.len().min(64)]), values + value);
         }
     }
 
