@@ -1,0 +1,18 @@
+name = "Steel Rats"
+tab = "Bikers"
+accent = [200, 80, 40]
+kind = "Unreal Engine save (SteelRatsSaveGame)"
+markers = ["/Junk", "/CharacterSaveGameData/bUnlocked"]
+subtitle = '''SteelRats.sav from the SaveGames folder. Junk and riders. Close the game first.'''
+tiles = [
+    ["Junk", "/Junk"],
+]
+
+[[sections]]
+title = "Riders unlocked"
+rows = [
+    ["Lisa", "/CharacterSaveGameData/bUnlocked"],
+    ["Jimmy", "/CharacterSaveGameData (2)/bUnlocked"],
+    ["Randy", "/CharacterSaveGameData (3)/bUnlocked"],
+    ["Toshi", "/CharacterSaveGameData (4)/bUnlocked"],
+]

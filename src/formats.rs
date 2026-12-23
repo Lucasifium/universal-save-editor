@@ -438,8 +438,10 @@ pub enum Layer {
     Dci { header: Arc<Vec<u8>> },
     /// A Dreamcast VMS file: its header CRC (at `off`) shows as zeros and is written on save.
     Vms { off: usize },
-    /// A GBA, GameCube or N64 save exported by a cheat cartridge or a card tool.
+    /// A GBA or GameCube save exported by a cheat cartridge or a card tool.
     Cart { kind: fmt::cartsave::Kind, original: Arc<Vec<u8>> },
+    /// One game on a Nintendo 64 Controller Pak that holds several.
+    Pak { image: Arc<Vec<u8>>, game: fmt::mpk::Game },
     /// A single PS1/PS2 save exported by a cheat device or PC tool; `name` is the file open.
     PsSave { kind: fmt::pssave::Kind, original: Arc<Vec<u8>>, name: String },
     /// A single Sega Saturn save exported by a PC or flash-cart tool.
@@ -693,6 +695,7 @@ impl Layer {
             Layer::Apollo { id, .. } => format!("Console save unpacked by its patch file ({id})"),
             Layer::Dci { .. } => "Dreamcast save (.dci, Nexus)".into(),
             Layer::Cart { kind, .. } => kind.label().into(),
+            Layer::Pak { game, .. } => format!("Nintendo 64 Controller Pak ({})", game.name),
             Layer::Vms { .. } => "Dreamcast VMU file (CRC kept right)".into(),
             Layer::Saturn { kind, name, .. } => format!("{} ({name})", kind.label()),
             Layer::SaturnImage { kind, save, .. } => format!("{} ({})", kind.label(), save.name),
@@ -1800,6 +1803,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::PsSave { kind, original, name } => fmt::pssave::save(*kind, original, name, &data)?,
         Layer::Dci { header } => fmt::dreamcast::dci_close(header, &data)?,
         Layer::Cart { kind, original } => fmt::cartsave::close(*kind, original, &data)?,
+        Layer::Pak { image, game } => fmt::mpk::put_game(image, game, &data)?,
         Layer::Vms { off } => fmt::dreamcast::vms_close(&data, *off)?,
         Layer::Apollo { id, file, var, original } => crate::apollo::console::close(id, file, var, original, &data)?,
         Layer::Ps1Card { image, offset, blocks } => {
@@ -2034,6 +2038,10 @@ fn first_known<T>(saves: &[T], read: impl Fn(&T) -> Vec<u8>) -> Option<&T> {
 }
 
 fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)> {
+    // The reader unpacks the file and packs it again on its own.
+    if fmt::dark_envoy::looks(data) {
+        return None;
+    }
     if let Some((s, p)) = fmt::cotl::unseal(data) {
         return Some((Layer::CotlSeal(s), p));
     }
@@ -2363,6 +2371,15 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         ctx.hint = Some(crate::i18n::trf("{0}: the save's own file is open. It is packed back the same way on save; each game checks its own data its own way, so test the edit in the emulator.", &[&kind.label()]));
         let inner = fmt::cartsave::sizes(kind, &inner).into_iter().find(|s| has_screen(s)).unwrap_or(inner);
         return Some((Layer::Cart { kind, original: Arc::new(data.to_vec()) }, inner));
+    }
+    let games = fmt::mpk::games(data);
+    if !games.is_empty() {
+        let named = ctx.opts.zip_entry.as_ref().and_then(|n| games.iter().find(|g| &g.name == n));
+        let g = named.or_else(|| first_known(&games, |g| fmt::mpk::game(data, g).unwrap_or_default())).unwrap_or(&games[0]).clone();
+        ctx.zip_entries = games.iter().map(|g| g.name.clone()).collect();
+        ctx.hint = Some(crate::i18n::trf("{0}: one save is open; Tools › Open another file in this archive lists the others. Its bytes are written back where they came from, so the save keeps its size. Each game checks its own data its own way, so use the value search and test the edit in the emulator.", &[&"Nintendo 64 Controller Pak"]));
+        let inner = fmt::mpk::game(data, &g)?;
+        return Some((Layer::Pak { image: Arc::new(data.to_vec()), game: g }, inner));
     }
     if let Some((kind, files)) = fmt::pssave::open(data, &ctx.opts.ext) {
         let pick = |f: &&fmt::pssave::Entry| {
@@ -2721,7 +2738,8 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if let Some((w, p)) = fmt::rgg::decrypt(data) {
         return Some((Layer::Rgg(w), p));
     }
-    if fmt::rgmh::looks(data) {
+    // The level the player is in has a reader of its own; anything else is unpacked in place.
+    if fmt::rgmh::looks(data) && !fmt::bioshock_player::opens(data) {
         if let Some((blocks, p)) = fmt::rgmh::unpack(data) {
             return Some((Layer::Rgmh { original: Arc::new(data.to_vec()), blocks: Arc::new(blocks) }, p));
         }

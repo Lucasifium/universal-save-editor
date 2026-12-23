@@ -6,7 +6,6 @@
 //! * GameShark SP (`.gsv`): 0x430 bytes of header with the data's CRC-16 at 0x20.
 //! * GameCube GameSaves (`.gcs`, 0x110 bytes in front) and Datel MaxDrive (`.sav`, 0x80 bytes),
 //!   both with the card's directory entry next, as in a `.gci`.
-//! * InterAct DexDrive for the Nintendo 64 (`.n64`): 0x1040 bytes before the Controller Pak.
 //!
 //! Layouts after the documentation of mGBA and Dolphin, checked on real files.
 
@@ -17,13 +16,11 @@ pub enum Kind {
     GameSharkSp,
     GameSaves,
     MaxDrive,
-    DexDrive,
 }
 
 const GSV_HEADER: usize = 0x430;
 const GCS_HEADER: usize = 0x110;
 const MAXDRIVE_HEADER: usize = 0x80;
-const DEX_HEADER: usize = 0x1040;
 /// A GameCube directory entry, and the size of a card block.
 const ENTRY: usize = 0x40;
 const GC_BLOCK: usize = 0x2000;
@@ -36,7 +33,6 @@ impl Kind {
             Kind::GameSharkSp => "Game Boy Advance save (.gsv, GameShark SP)",
             Kind::GameSaves => "GameCube save (.gcs, GameSaves)",
             Kind::MaxDrive => "GameCube save (.sav, MaxDrive)",
-            Kind::DexDrive => "Nintendo 64 Controller Pak (.n64, DexDrive)",
         }
     }
 
@@ -46,7 +42,6 @@ impl Kind {
             Kind::GameSharkSp => GSV_HEADER,
             Kind::GameSaves => GCS_HEADER,
             Kind::MaxDrive => MAXDRIVE_HEADER,
-            Kind::DexDrive => DEX_HEADER,
         }
     }
 }
@@ -104,10 +99,10 @@ fn kind(d: &[u8]) -> Option<Kind> {
     if d.starts_with(b"DATELGC_SAVE") && card(MAXDRIVE_HEADER) {
         return Some(Kind::MaxDrive);
     }
-    (d.starts_with(b"123-456-STD") && d.len() == DEX_HEADER + 0x8000).then_some(Kind::DexDrive)
+    None
 }
 
-/// The save inside, as an emulator keeps it: the battery file, the `.gci`, or the `.mpk`.
+/// The save inside, as an emulator keeps it: the battery file or the `.gci`.
 pub fn open(d: &[u8]) -> Option<(Kind, Vec<u8>)> {
     let k = kind(d)?;
     let mut inner = d[k.header()..].to_vec();
@@ -251,7 +246,7 @@ mod tests {
     }
 
     #[test]
-    fn gamecube_and_n64_exports() {
+    fn gamecube_exports() {
         let mut entry = [0u8; ENTRY];
         entry[..8].copy_from_slice(b"GMSE01\xFF\x02");
         entry[0x38] = 0;
@@ -273,9 +268,5 @@ mod tests {
         both_ways(&max, "MaxDrive");
         let gci = open(&max).unwrap().1;
         assert_eq!((&gci[..8], &gci[0x3A..0x3E]), (&b"GMSE01\xFF\x02"[..], &[2, 1, 4, 3][..]));
-
-        let mut dex = vec![0u8; DEX_HEADER + 0x8000];
-        dex[..11].copy_from_slice(b"123-456-STD");
-        both_ways(&dex, "DexDrive");
     }
 }

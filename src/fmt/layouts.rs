@@ -18,7 +18,6 @@ use std::borrow::Cow;
 use std::collections::HashMap;
 
 use super::fields::{Builder, Checksum, Kind, Wrap};
-use super::borderlands::crc32;
 use super::mpk;
 use crate::tree::TreeDoc;
 
@@ -186,11 +185,10 @@ fn always(_: &[u8]) -> bool {
 
 pub const LAYOUTS: &[Layout] = &[
     Layout { kind: KRAZY_RACERS, text: include_str!("layouts/krazy_racers.txt"), open: krazy_open, put: None, used: |s| u16_le(s, 0x45C) != 0, checksum: Checksum::Touched(krazy_fix), note: "" },
-    Layout { kind: SONIC_RUSH, text: include_str!("layouts/sonic_rush.txt"), open: rush_open, put: None, used: always, checksum: Checksum::Custom(rush_fix), note: "" },
     Layout { kind: MVC2, text: include_str!("layouts/mvc2.txt"), open: mvc2_open, put: None, used: always, checksum: Checksum::Custom(mvc2_fix), note: "" },
     Layout { kind: MVC2, text: include_str!("layouts/mvc2_ps2.txt"), open: mvc2_ps2_open, put: None, used: always, checksum: Checksum::Custom(mvc2_ps2_fix), note: "" },
     Layout { kind: TOMB_RAIDER_2, text: include_str!("layouts/tomb_raider_2.txt"), open: tr2_open, put: None, used: always, checksum: Checksum::Custom(tr2_fix), note: "" },
-    Layout { kind: RAYMAN_2, text: include_str!("layouts/rayman_2.txt"), open: rayman_open, put: Some(rayman_put), used: |s| u32_be(s, 0) == rayman_sum(s), checksum: Checksum::Touched(rayman_fix), note: "" },
+    Layout { kind: RAYMAN_2, text: include_str!("layouts/rayman_2.txt"), open: rayman_open, put: Some(rayman_put), used: rayman_used, checksum: Checksum::Touched(rayman_fix), note: "" },
     Layout { kind: SOULCALIBUR_2, text: include_str!("layouts/soulcalibur_2.txt"), open: sc2_open, put: Some(sc2_put), used: always, checksum: Checksum::None, note: "" },
     Layout { kind: AGENT_UNDER_FIRE, text: include_str!("layouts/agent_under_fire.txt"), open: bond_open, put: None, used: |s| s[0x10] != 0x5B && s[0x11] != 0x6D, checksum: Checksum::Custom(bond_fix), note: "" },
 ];
@@ -212,31 +210,6 @@ fn krazy_fix(d: &mut Vec<u8>, touched: &[usize]) {
             let sum = sum8(&d[at..at + KRAZY_SLOT]) as u16 ^ 0xFFFF;
             d[at + 0x10C..at + 0x10E].copy_from_slice(&sum.to_le_bytes());
         }
-    }
-}
-
-pub const SONIC_RUSH: &str = "Sonic Rush save";
-const RUSH_COPY: usize = 0x320;
-
-/// The game writes ten copies in turn; the one with the highest save count is the newest.
-fn rush_copy(d: &[u8]) -> Option<usize> {
-    let ok = |at: &usize| {
-        let c = &d[*at..*at + RUSH_COPY];
-        c.starts_with(b"sonic_rush_") && u32_le(c, 0xC) == crc32(&c[0x10..])
-    };
-    (0..10).map(|i| i * RUSH_COPY).take_while(|at| at + RUSH_COPY <= d.len()).filter(ok).max_by_key(|at| u32_le(d, at + 0x10))
-}
-
-fn rush_open(d: &[u8]) -> Option<Open<'_>> {
-    plain(d, rush_copy(d)? as isize, false)
-}
-
-fn rush_fix(d: &mut Vec<u8>) {
-    // The edited copy no longer has a right checksum, the save count still tells which it is.
-    let copies = (0..10).map(|i| i * RUSH_COPY).take_while(|at| at + RUSH_COPY <= d.len());
-    if let Some(at) = copies.filter(|&at| d[at..].starts_with(b"sonic_rush_")).max_by_key(|at| u32_le(d, at + 0x10)) {
-        let sum = crc32(&d[at + 0x10..at + RUSH_COPY]);
-        d[at + 0xC..at + 0x10].copy_from_slice(&sum.to_le_bytes());
     }
 }
 
@@ -297,9 +270,13 @@ fn rayman_sum(d: &[u8]) -> u32 {
     (head as u32).wrapping_add(sum8(&d[0x20..0xE0]))
 }
 
+fn rayman_used(s: &[u8]) -> bool {
+    s[..0xE0].iter().any(|&b| b != 0) && u32_be(s, 0) == rayman_sum(s)
+}
+
 fn rayman_open(d: &[u8]) -> Option<Open<'_>> {
     let (_, data) = mpk::take(d, is_rayman, true)?;
-    let ok = data.chunks(RAYMAN_NOTE).any(|s| s.len() == RAYMAN_NOTE && u32_be(s, 0) == rayman_sum(s));
+    let ok = data.chunks(RAYMAN_NOTE).any(|s| s.len() == RAYMAN_NOTE && rayman_used(s));
     ok.then_some(Open { data: Cow::Owned(data), base: 0, big_endian: true, without: &[] })
 }
 
@@ -437,16 +414,6 @@ mod tests {
                 d[0x45C] = 1;
                 krazy_fix(&mut d, &[0x3DC]);
             }
-            SONIC_RUSH => {
-                d = vec![0; 0x2000];
-                for i in 0..2 {
-                    let at = i * RUSH_COPY;
-                    d[at..at + 11].copy_from_slice(b"sonic_rush_");
-                    d[at + 0x10] = i as u8 + 1;
-                    let sum = crc32(&d[at + 0x10..at + RUSH_COPY]);
-                    d[at + 0xC..at + 0x10].copy_from_slice(&sum.to_le_bytes());
-                }
-            }
             MVC2 if l.text.contains("Net Rank") => {
                 d = vec![0; 2560];
                 d[..7].copy_from_slice(b"MVS.C2_");
@@ -506,7 +473,6 @@ mod tests {
             }
             let (path, value) = match l.kind {
                 KRAZY_RACERS => ("/Slot 1/General/Coins", 77),
-                SONIC_RUSH => ("/Sonic the Hedgehog/General/Lives", 9),
                 MVC2 => ("/General/Points/D-pts.", 9999),
                 TOMB_RAIDER_2 => ("/Supplies/Venice/Flare", 20),
                 SOULCALIBUR_2 => ("/Weapon Master/General/Gold", 1_000_000),

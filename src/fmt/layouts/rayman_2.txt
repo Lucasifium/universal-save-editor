@@ -1,8 +1,4 @@
 @levels|3=The Woods of Light|10=The Fairy Glade|12=The Iron Mountains|15=The Bayou|20=The Walk of Life|25=The Marshes of Awakening|40=The Top of the World|45=Whale Bay|55=The Menhir Hills|80=The Precipice|95=The Sanctuary of Rock and Lava|105=Beneath the Sanctuary of Rock and Lava|115=The Walk of Power|118=Tomb of the Ancients|130=The Echoing Caves|135=The Cave of Bad Dreams|140=The Prison Ship|145=The Crow's Nest|160=The Sanctuary of Water and Ice|195=The Sanctuary of Stone and Fire|210=The Canopy
-@resolutions|0=Low|1=High
-@sharpnesses|0=Maximum|1=Standard
-@sounds|0=Mono|255=Stereo
-@languages|0=English|1=French|2=Spanish|3=Italian|4=German
 #Slot|100|3
 General>Current Level|e|u8|@levels
 General>Power Fists|62|u8:1:2|0..3
@@ -138,9 +134,3 @@ Cages>The Iron Mountains - In the river area|68|b5
 Cages>The Iron Mountains - Near a Gorilla Pirate|68|b6
 Events>The Iron Mountains - Access unlocked|5c|b3
 Events>The Iron Mountains - Mask of Polokus obtained|4f|b2
-Options>Resolution|8|u8|@resolutions
-Options>Sharpness|9|u8|@sharpnesses
-Options>Sound|5|u8|@sounds
-Options>Music|6|u8|0..127
-Options>Sound Effects|7|u8|0..127
-Options>Language|4|u8|@languages

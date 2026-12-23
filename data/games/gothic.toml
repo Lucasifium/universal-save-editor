@@ -1,0 +1,36 @@
+name = "Gothic"
+tab = "Hero"
+accent = [120, 80, 50]
+kind = "Gothic hero save"
+markers = ["/Hero/Learning points"]
+subtitle = '''The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.'''
+tiles = [
+    ["Level", "/Hero/Level"],
+    ["Learning points", "/Hero/Learning points"],
+    ["Ore", "/Items/Ore"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Level", "/Hero/Level"],
+    ["Experience", "/Hero/Experience"],
+    ["Next level at", "/Hero/Next level at"],
+    ["Learning points", "/Hero/Learning points"],
+    ["Health", "/Hero/Health"],
+    ["Maximum health", "/Hero/Maximum health"],
+    ["Mana", "/Hero/Mana"],
+    ["Maximum mana", "/Hero/Maximum mana"],
+    ["Strength", "/Hero/Strength"],
+    ["Dexterity", "/Hero/Dexterity"],
+]
+
+[[lists]]
+title = "Skills"
+path = "/Skills"
+shape = "map"
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

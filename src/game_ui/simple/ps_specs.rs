@@ -276,6 +276,48 @@ pub const RE1: Spec = Spec {
     ],
 };
 
+pub const RESIDENT_EVIL_2_PS1: Spec = Spec {
+    name: "Resident Evil 2 (PlayStation)",
+    tab: "Survivor",
+    accent: (150, 40, 40),
+    kind: Some(crate::fmt::re23::RE2),
+    markers: &["/General/Health"],
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv) of either disc. Health, the inventory and all 64 item box slots with item and quantity."),
+    tiles: &[(tx("Health"), "/General/Health")],
+    sections: &[
+        Section { title: tx("General"), rows: &[
+            (tx("Health"), "/General/Health"),
+        ] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Inventory"), path: "/Inventory", name: &[], cols: &[(tx("Item"), "/Item"), (tx("Quantity"), "/Quantity")], only: &[], names: &[] },
+        Table { title: tx("Item box"), path: "/Item box", name: &[], cols: &[(tx("Item"), "/Item"), (tx("Quantity"), "/Quantity")], only: &[], names: &[] },
+    ],
+};
+
+pub const RESIDENT_EVIL_3_PS1: Spec = Spec {
+    name: "Resident Evil 3: Nemesis (PlayStation)",
+    tab: "Survivors",
+    accent: (150, 40, 40),
+    kind: Some(crate::fmt::re23::RE3),
+    markers: &["/General/Health"],
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity."),
+    tiles: &[(tx("Health"), "/General/Health")],
+    sections: &[
+        Section { title: tx("General"), rows: &[
+            (tx("Health"), "/General/Health"),
+        ] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Jill: inventory"), path: "/Jill/Inventory", name: &[], cols: &[(tx("Item"), "/Item"), (tx("Quantity"), "/Quantity")], only: &[], names: &[] },
+        Table { title: tx("Jill: item box"), path: "/Jill/Item box", name: &[], cols: &[(tx("Item"), "/Item"), (tx("Quantity"), "/Quantity")], only: &[], names: &[] },
+        Table { title: tx("Carlos: inventory"), path: "/Carlos/Inventory", name: &[], cols: &[(tx("Item"), "/Item"), (tx("Quantity"), "/Quantity")], only: &[], names: &[] },
+        Table { title: tx("Carlos: item box"), path: "/Carlos/Item box", name: &[], cols: &[(tx("Item"), "/Item"), (tx("Quantity"), "/Quantity")], only: &[], names: &[] },
+    ],
+};
+
 pub const KH2: Spec = Spec {
     name: "Kingdom Hearts II",
     tab: "Sora",
@@ -2528,5 +2570,47 @@ pub const DOT_HACK_GU: Spec = Spec {
             only: &[],
             names: &[],
         },
+    ],
+};
+
+pub const XENOGEARS: Spec = Spec {
+    name: "Xenogears",
+    tab: "Party",
+    accent: (90, 120, 190),
+    kind: Some(crate::fmt::xenogears::KIND),
+    markers: &["/General/Gold"],
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Gold, and the level, HP, EP and stats of all eleven party members."),
+    tiles: &[(tx("Gold"), "/General/Gold")],
+    sections: &[
+        Section { title: tx("General"), rows: &[
+            (tx("Gold"), "/General/Gold"),
+        ] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Party"), path: "/Party", name: &[], cols: &[(tx("Level"), "/Level"), (tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("EP"), "/EP"), (tx("Max EP"), "/Max EP"), (tx("Experience to next level"), "/Experience to next level")], only: &[], names: &[] },
+        Table { title: tx("Stats"), path: "/Stats", name: &[], cols: &[(tx("Attack"), "/Attack"), (tx("Defense"), "/Defense"), (tx("Agility"), "/Agility"), (tx("Ether"), "/Ether"), (tx("Ether defense"), "/Ether defense"), (tx("Accuracy"), "/Accuracy"), (tx("Evasion"), "/Evasion")], only: &[], names: &[] },
+    ],
+};
+
+pub const METAL_GEAR_SOLID: Spec = Spec {
+    name: "Metal Gear Solid (PlayStation)",
+    tab: "Snake",
+    accent: (70, 110, 120),
+    kind: Some(crate::fmt::mgs1::KIND),
+    markers: &["/General/Health"],
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Health, ammo and the most you can carry for every weapon, rations, medicine and the gear Snake owns."),
+    tiles: &[(tx("Health"), "/General/Health")],
+    sections: &[
+        Section { title: tx("General"), rows: &[
+            (tx("Health"), "/General/Health"),
+            (tx("Maximum health"), "/General/Maximum health"),
+        ] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Weapons"), path: "/Weapons", name: &[], cols: &[(tx("Quantity"), "/Quantity"), (tx("Maximum"), "/Maximum")], only: &[], names: &[] },
+        Table { title: tx("Supplies"), path: "/Supplies", name: &[], cols: &[(tx("Quantity"), "/Quantity"), (tx("Maximum"), "/Maximum")], only: &[], names: &[] },
+        Table { title: tx("Equipment"), path: "/Gear", name: &[], cols: &[(tx("Owned"), "")], only: &[], names: &[] },
     ],
 };

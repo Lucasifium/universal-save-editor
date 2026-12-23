@@ -797,3 +797,144 @@ pub const GTA_VCS: Spec = Spec {
     lists: &[],
     tables: &[],
 };
+
+pub const RESIDENT_EVIL_4_2005: Spec = Spec {
+    name: "Resident Evil 4 (2005)",
+    tab: "Leon",
+    accent: (150, 60, 40),
+    kind: Some(crate::fmt::re4::KIND),
+    markers: &["/General/Pesetas"],
+    subtitle: tx("A GameCube .gci or PlayStation 2 save. Pesetas, the health of Leon and Ashley, how far each weapon is tuned, and the ammo and treasures you carry."),
+    tiles: &[(tx("Pesetas"), "/General/Pesetas"), (tx("Leon: health"), "/General/Leon: health")],
+    sections: &[
+        Section { title: tx("General"), rows: &[
+            (tx("Pesetas"), "/General/Pesetas"),
+            (tx("Leon: health"), "/General/Leon: health"),
+            (tx("Leon: maximum health"), "/General/Leon: maximum health"),
+            (tx("Ashley: health"), "/General/Ashley: health"),
+            (tx("Ashley: maximum health"), "/General/Ashley: maximum health"),
+        ] },
+    ],
+    lists: &[],
+    tables: &[
+        Table {
+            title: tx("Weapons"),
+            path: "/Weapons",
+            name: &[],
+            cols: &[(tx("Firepower"), "/Firepower"), (tx("Firing speed"), "/Firing speed"), (tx("Reload speed"), "/Reload speed"), (tx("Capacity"), "/Capacity")],
+            only: &[],
+            names: &[],
+        },
+        Table { title: tx("Attaché case"), path: "/Attaché case", name: &[], cols: &[(tx("Quantity"), "/Quantity")], only: &[], names: &[] },
+        Table { title: tx("Treasures"), path: "/Treasures", name: &[], cols: &[(tx("Quantity"), "/Quantity")], only: &[], names: &[] },
+    ],
+};
+
+pub const DEVIL_MAY_CRY_3: Spec = Spec {
+    name: "Devil May Cry 3 (PlayStation 2)",
+    tab: "Orbs",
+    accent: (170, 40, 50),
+    kind: Some(crate::fmt::dmc3::KIND),
+    markers: &["/Slots"],
+    subtitle: tx("A PlayStation 2 save of the first release or the Special Edition. Red orbs, health, items and the level and experience of every style, for each save slot."),
+    tiles: &[],
+    sections: &[],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Save slots"), path: "/Slots", name: &[], cols: &[(tx("Character"), "/Character"), (tx("Red orbs"), "/Red orbs"), (tx("Health"), "/Health")], only: &[], names: &[] },
+        Table {
+            title: tx("Items"),
+            path: "/Slots",
+            name: &[],
+            cols: &[(tx("Gold orbs"), "/Items/Gold orbs"), (tx("Yellow orbs"), "/Items/Yellow orbs"), (tx("Blue orbs"), "/Items/Blue orbs"), (tx("Purple orbs"), "/Items/Purple orbs"), (tx("Blue orb fragments"), "/Items/Blue orb fragments"), (tx("Large vital stars"), "/Items/Large vital stars"), (tx("Small vital stars"), "/Items/Small vital stars"), (tx("Devil stars"), "/Items/Devil stars"), (tx("Holy water"), "/Items/Holy water")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: tx("Style levels"),
+            path: "/Slots",
+            name: &[],
+            cols: &[("Swordmaster", "/Style levels/Swordmaster"), ("Gunslinger", "/Style levels/Gunslinger"), ("Trickster", "/Style levels/Trickster"), ("Royalguard", "/Style levels/Royalguard"), ("Quicksilver", "/Style levels/Quicksilver"), ("Doppelganger", "/Style levels/Doppelganger")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: tx("Style experience"),
+            path: "/Slots",
+            name: &[],
+            cols: &[("Swordmaster", "/Style experience/Swordmaster"), ("Gunslinger", "/Style experience/Gunslinger"), ("Trickster", "/Style experience/Trickster"), ("Royalguard", "/Style experience/Royalguard"), ("Quicksilver", "/Style experience/Quicksilver"), ("Doppelganger", "/Style experience/Doppelganger")],
+            only: &[],
+            names: &[],
+        },
+    ],
+};
+
+pub const GOD_OF_WAR_PS2: Spec = Spec {
+    name: "God of War (PlayStation 2)",
+    tab: "Kratos",
+    accent: (170, 50, 40),
+    kind: Some(crate::fmt::gow_ps2::GOW1),
+    markers: &["/General/Gorgon Eyes"],
+    subtitle: tx("A PlayStation 2 save: each data file of the save folder is one save. Red orbs, health, magic and rage, the length of the health and magic bars, Gorgon Eyes and Phoenix Feathers."),
+    tiles: &[(tx("Red orbs"), "/General/Red orbs"), (tx("Health"), "/General/Health"), (tx("Magic"), "/General/Magic")],
+    sections: &[
+        Section { title: tx("General"), rows: &[
+            (tx("Red orbs"), "/General/Red orbs"),
+            (tx("Health"), "/General/Health"),
+            (tx("Maximum health"), "/General/Maximum health"),
+            (tx("Magic"), "/General/Magic"),
+            (tx("Maximum magic"), "/General/Maximum magic"),
+            (tx("Rage"), "/General/Rage"),
+            (tx("Gorgon Eyes"), "/General/Gorgon Eyes"),
+            (tx("Phoenix Feathers"), "/General/Phoenix Feathers"),
+        ] },
+    ],
+    lists: &[],
+    tables: &[],
+};
+
+pub const GOD_OF_WAR_2: Spec = Spec {
+    name: "God of War II (PlayStation 2)",
+    tab: "Kratos",
+    accent: (170, 50, 40),
+    kind: Some(crate::fmt::gow_ps2::GOW2),
+    markers: &["/General/Gorgon Eyes"],
+    subtitle: tx("A PlayStation 2 save: each data file of the save folder is one save. Red orbs, health and magic, the length of the health and magic bars, Gorgon Eyes and Phoenix Feathers."),
+    tiles: &[(tx("Red orbs"), "/General/Red orbs"), (tx("Health"), "/General/Health"), (tx("Magic"), "/General/Magic")],
+    sections: &[
+        Section { title: tx("General"), rows: &[
+            (tx("Red orbs"), "/General/Red orbs"),
+            (tx("Health"), "/General/Health"),
+            (tx("Maximum health"), "/General/Maximum health"),
+            (tx("Magic"), "/General/Magic"),
+            (tx("Maximum magic"), "/General/Maximum magic"),
+            (tx("Gorgon Eyes"), "/General/Gorgon Eyes"),
+            (tx("Phoenix Feathers"), "/General/Phoenix Feathers"),
+        ] },
+    ],
+    lists: &[],
+    tables: &[],
+};
+
+pub const DARK_CLOUD: Spec = Spec {
+    name: "Dark Cloud (PlayStation 2)",
+    tab: "Adventure",
+    accent: (60, 130, 180),
+    kind: Some(crate::fmt::dark_cloud::KIND),
+    markers: &["/General/Gilda"],
+    subtitle: tx("A PlayStation 2 save: each darkcloud file of the save folder is one save. Gilda, HP and defense of the six characters, the bag, the storage and the stats of every weapon."),
+    tiles: &[(tx("Gilda"), "/General/Gilda"), (tx("Day"), "/General/Day"), (tx("Bag size"), "/General/Bag size")],
+    sections: &[
+        Section { title: tx("General"), rows: &[
+            (tx("Gilda"), "/General/Gilda"),
+        ] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Characters"), path: "/Characters", name: &[], cols: &[(tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("Defense"), "/Defense")], only: &[], names: &[] },
+        Table { title: tx("Weapons"), path: "/Weapons", name: &[], cols: &[(tx("Weapon"), "/Weapon"), (tx("Level"), "/Level"), (tx("Attack"), "/Attack"), (tx("Endurance"), "/Endurance"), (tx("Speed"), "/Speed"), (tx("Magic"), "/Magic"), (tx("WHP"), "/WHP"), (tx("Max WHP"), "/Max WHP")], only: &[], names: &[] },
+        Table { title: tx("Quick slots"), path: "/Quick slots", name: &[], cols: &[(tx("Item"), "/Item"), (tx("Quantity"), "/Quantity")], only: &[], names: &[] },
+        Table { title: tx("Bag"), path: "/Bag", name: &[], cols: &[(tx("Item"), "")], only: &[], names: &[] },
+        Table { title: tx("Storage"), path: "/Storage", name: &[], cols: &[(tx("Item"), "")], only: &[], names: &[] },
+    ],
+};

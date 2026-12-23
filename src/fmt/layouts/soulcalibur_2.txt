@@ -1,12 +1,3 @@
-@difficulties|0=Easy|1=Normal|2=Hard|3=Very Hard|4=Ultra Hard|5=Extremely Hard
-@fight1pRounds|0=1|1=2|2=3|3=4|4=5
-@fightVsRounds|0=1|1=2|2=3|3=4|4=5|5=∞
-@lifeGauges|0=90%|1=100%|2=110%|3=120%|4=130%
-@roundTimes|0=30|1=35|2=40|3=45|4=50|5=55|6=60|7=∞
-@optionBoolean|0=Off|1=On
-@screenRatios|0=Normal (4:3)|1=Wide (16:9)
-@speakers|0=Mono|1=Stereo|2=Surround
-@languages|0=English|1=Japanese
 General>General>Extra Modes>Extra Arcade|2c|b5
 General>General>Extra Modes>Extra VS Battle|2c|b7
 General>General>Extra Modes>Extra Time Attack (Standard)|2d|b1
@@ -274,26 +265,3 @@ General>Weapons>Cervantes>Imitation Sword|62|b3
 Weapon Master>General>Clear Count|287|u32|0..99999999
 Weapon Master>General>Experience|9f|u32|0..99999900
 Weapon Master>General>Gold|283|u32|0..99999900
-Options>Game Settings>Difficulty Level|=4|u8|@difficulties
-Options>Game Settings>Fight Count <1P Game›|=5|u8|@fight1pRounds
-Options>Game Settings>Fight Count <VS Game›|=6|u8|@fightVsRounds
-Options>Game Settings>Life Gauge <1P Game›|=7|u8|@lifeGauges
-Options>Game Settings>Round Time <1P Game›|=8|u8|@roundTimes
-Options>Game Settings>Round Time <VS Game›|=9|u8|@roundTimes
-Options>Game Settings>Character Change at Continue|=a|u8|@optionBoolean
-Options>Game Settings>Stage Selection|=b|u8|@optionBoolean
-Options>Game Settings>Neutral Guard|=c|u8|@optionBoolean
-Options>Game Settings>Help Messages|=d|u8|@optionBoolean
-Options>Game Settings>Subtitle|=1b|u8|@optionBoolean
-Options>Game Settings>Auto Save Data|=1a|u8|@optionBoolean
-Options>Display Settings>Upper Display Position X|=e|u8|0..64
-Options>Display Settings>Upper Display Position Y|=f|u8|0..48
-Options>Display Settings>Lower Display Position X|=10|u8|0..64
-Options>Display Settings>Lower Display Position Y|=11|u8|0..48
-Options>Display Settings>Brightness|=12|u8|0..7
-Options>Display Settings>Screen Ratio|=13|u8|@screenRatios
-Options>Sound Settings>Speaker Type|=15|u8|@speakers
-Options>Sound Settings>BGM Volume|=16|u8|0..15
-Options>Sound Settings>SE Volume|=17|u8|0..15
-Options>Sound Settings>Voice Volume|=18|u8|0..15
-Options>Sound Settings>Language Settings|=19|u8|@languages

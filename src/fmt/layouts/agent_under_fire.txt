@@ -1,7 +1,5 @@
 @missions|0=Trouble in Paradise|1=Precious Cargo|2=Dangerous Pursuit|3=Bad Diplomacy|4=Cold Reception|5=Night of the Jackal|6=Streets of Bucharest|7=Fire & Water|8=Forbidden Depths|9=Poseidon|10=Mediterranean Crisis|11=Evil Summit
 @medals|0=-|1=Bronze|2=Silver|3=Gold|4=Platinum
-@difficulties|0=Operative|1=Agent|2=00 Agent
-@controllerSetups|0=Setup 1|1=Setup 2|2=Setup 3|3=Setup 4
 #Slot|f8|8
 General>Current Mission|24|u32|@missions
 Gold Rewards>Golden Gun|b8|w0
@@ -52,13 +50,3 @@ Missions>Mediterranean Crisis>High Score|50|u32|0..999999999
 Missions>Mediterranean Crisis>Medal|82|u8|@medals
 Missions>Evil Summit>High Score|54|u32|0..999999999
 Missions>Evil Summit>Medal|83|u8|@medals
-#
-Options>Difficulty|15f4|u32|@difficulties
-Options>Controller Setup|15e4|u32|@controllerSetups
-Options>Invert Pitch|15ec|w0
-Options>Vibration|15ec|w3
-Options>HUD Always Visible|15ec|w2
-Options>Cross Hair|15ec|w1
-Options>Gold Rewards|15ec|w4
-Options>Music|15d8|u32|0..4294967295
-Options>Sound Effects|15dc|u32|0..128

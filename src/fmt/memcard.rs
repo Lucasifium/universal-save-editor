@@ -17,7 +17,13 @@ const VMP_HEADER: usize = 128;
 /// Where the raw card starts in the image (after a DexDrive, VGS or PSP header), if this is one.
 pub fn ps1_offset(d: &[u8]) -> Option<usize> {
     let headers: [(usize, &[u8]); 4] = [(0, b""), (64, b"VgsM"), (VMP_HEADER, VMP), (3904, b"123-456-STD")];
-    headers.into_iter().find(|&(o, magic)| d.len() == o + PS1_CARD && d.starts_with(magic) && d[o..].starts_with(b"MC\0")).map(|(o, _)| o)
+    headers.into_iter().find(|&(o, magic)| d.len() == o + PS1_CARD && d.starts_with(magic) && d[o..].starts_with(b"MC\0")).map(|(o, _)| o).or_else(|| dex_cut(d))
+}
+
+/// A DexDrive image that ends after the last block in use.
+fn dex_cut(d: &[u8]) -> Option<usize> {
+    let card = d.strip_prefix(b"123-456-STD").and_then(|_| d.get(3904..))?;
+    (card.len() % BLOCK == 0 && (2 * BLOCK..PS1_CARD).contains(&card.len()) && card.starts_with(b"MC\0")).then_some(3904)
 }
 
 /// One save on a PlayStation card: its entry name and its blocks in order.
@@ -88,6 +94,9 @@ pub fn ps1_saves(card: &[u8]) -> Vec<Ps1Save> {
             blocks.push(b);
             let e = &card[b * FRAME..];
             next = u16::from_le_bytes([e[8], e[9]]);
+        }
+        if blocks.iter().any(|b| (b + 1) * BLOCK > card.len()) {
+            continue;
         }
         let file: String = f[10..31].iter().take_while(|&&c| c != 0).map(|&c| c as char).collect();
         let t = if card[first * BLOCK..].starts_with(b"SC") { title(&card[first * BLOCK + 4..first * BLOCK + 68]) } else { String::new() };

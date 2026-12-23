@@ -1083,7 +1083,10 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         only_keeps(t.only, &[&raw, &shown])
                     }).map(|(r, (key, key_name))| (r, key, key_name)).collect();
                 let n = rows.len();
-                if n == 0 {
+                // A column no row has a value in (a Balatro stake no deck has won at) is left out
+                // rather than shown as an empty heading that widens the table.
+                let used: Vec<usize> = (0..t.cols.len()).filter(|&ci| rows.iter().any(|(_, key, _)| cx.get(&resolve(cx.root, &cell_path(t_path, key, t.cols[ci].1))).is_some())).collect();
+                if n == 0 || used.is_empty() && !t.cols.is_empty() {
                     continue;
                 }
                 panel(ui, &format!("{} ({n})", tr_text(t.title)), |ui| {
@@ -1104,9 +1107,6 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     ui.style_mut().spacing.scroll = egui::style::ScrollStyle::solid();
                     // The handle in the text colour: the button colour is too close to the track.
                     ui.style_mut().spacing.scroll.foreground_color = true;
-                    // A column no row has a value in (a Balatro stake no deck has won at) is left out
-                    // rather than shown as an empty heading that widens the table.
-                    let used: Vec<usize> = (0..t.cols.len()).filter(|&ci| rows.iter().any(|(_, key, _)| cx.get(&resolve(cx.root, &cell_path(t_path, key, t.cols[ci].1))).is_some())).collect();
                     let mixed: Vec<bool> = t
                         .cols
                         .iter()
@@ -2154,6 +2154,10 @@ pub fn texts() -> Vec<&'static str> {
         if s.name.starts_with("Castlevania") && s.name != "Castlevania: Symphony of the Night" {
             let whole = out.split_off(from);
             out.extend(whole.iter().flat_map(|t| t.split(": ")).filter(|t| !t.contains(" of ") || t.contains('.')));
+        }
+        if s.kind.is_some_and(|k| crate::fmt::layouts::LAYOUTS.iter().any(|l| l.kind == k)) {
+            let whole = out.split_off(from);
+            out.extend(whole.iter().map(|t| if t.starts_with("Slot ") { t.split_once(": ").map_or(*t, |(_, rest)| rest) } else { t }));
         }
     }
     out.extend(TABLE_MAX.iter().filter_map(|(_, _, l)| l.max.as_ref()).map(|m| m.about));

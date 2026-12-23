@@ -1,0 +1,2589 @@
+mon	1	Bulbasaur
+mon	2	Ivysaur
+mon	3	Venusaur
+mon	4	Charmander
+mon	5	Charmeleon
+mon	6	Charizard
+mon	7	Squirtle
+mon	8	Wartortle
+mon	9	Blastoise
+mon	10	Caterpie
+mon	11	Metapod
+mon	12	Butterfree
+mon	13	Weedle
+mon	14	Kakuna
+mon	15	Beedrill
+mon	16	Pidgey
+mon	17	Pidgeotto
+mon	18	Pidgeot
+mon	19	Rattata
+mon	20	Raticate
+mon	21	Spearow
+mon	22	Fearow
+mon	23	Ekans
+mon	24	Arbok
+mon	25	Pikachu
+mon	26	Raichu
+mon	27	Sandshrew
+mon	28	Sandslash
+mon	29	Nidoran♀
+mon	30	Nidorina
+mon	31	Nidoqueen
+mon	32	Nidoran♂
+mon	33	Nidorino
+mon	34	Nidoking
+mon	35	Clefairy
+mon	36	Clefable
+mon	37	Vulpix
+mon	38	Ninetales
+mon	39	Jigglypuff
+mon	40	Wigglytuff
+mon	41	Zubat
+mon	42	Golbat
+mon	43	Oddish
+mon	44	Gloom
+mon	45	Vileplume
+mon	46	Paras
+mon	47	Parasect
+mon	48	Venonat
+mon	49	Venomoth
+mon	50	Diglett
+mon	51	Dugtrio
+mon	52	Meowth
+mon	53	Persian
+mon	54	Psyduck
+mon	55	Golduck
+mon	56	Mankey
+mon	57	Primeape
+mon	58	Growlithe
+mon	59	Arcanine
+mon	60	Poliwag
+mon	61	Poliwhirl
+mon	62	Poliwrath
+mon	63	Abra
+mon	64	Kadabra
+mon	65	Alakazam
+mon	66	Machop
+mon	67	Machoke
+mon	68	Machamp
+mon	69	Bellsprout
+mon	70	Weepinbell
+mon	71	Victreebel
+mon	72	Tentacool
+mon	73	Tentacruel
+mon	74	Geodude
+mon	75	Graveler
+mon	76	Golem
+mon	77	Ponyta
+mon	78	Rapidash
+mon	79	Slowpoke
+mon	80	Slowbro
+mon	81	Magnemite
+mon	82	Magneton
+mon	83	Farfetch'd
+mon	84	Doduo
+mon	85	Dodrio
+mon	86	Seel
+mon	87	Dewgong
+mon	88	Grimer
+mon	89	Muk
+mon	90	Shellder
+mon	91	Cloyster
+mon	92	Gastly
+mon	93	Haunter
+mon	94	Gengar
+mon	95	Onix
+mon	96	Drowzee
+mon	97	Hypno
+mon	98	Krabby
+mon	99	Kingler
+mon	100	Voltorb
+mon	101	Electrode
+mon	102	Exeggcute
+mon	103	Exeggutor
+mon	104	Cubone
+mon	105	Marowak
+mon	106	Hitmonlee
+mon	107	Hitmonchan
+mon	108	Lickitung
+mon	109	Koffing
+mon	110	Weezing
+mon	111	Rhyhorn
+mon	112	Rhydon
+mon	113	Chansey
+mon	114	Tangela
+mon	115	Kangaskhan
+mon	116	Horsea
+mon	117	Seadra
+mon	118	Goldeen
+mon	119	Seaking
+mon	120	Staryu
+mon	121	Starmie
+mon	122	Mr. Mime
+mon	123	Scyther
+mon	124	Jynx
+mon	125	Electabuzz
+mon	126	Magmar
+mon	127	Pinsir
+mon	128	Tauros
+mon	129	Magikarp
+mon	130	Gyarados
+mon	131	Lapras
+mon	132	Ditto
+mon	133	Eevee
+mon	134	Vaporeon
+mon	135	Jolteon
+mon	136	Flareon
+mon	137	Porygon
+mon	138	Omanyte
+mon	139	Omastar
+mon	140	Kabuto
+mon	141	Kabutops
+mon	142	Aerodactyl
+mon	143	Snorlax
+mon	144	Articuno
+mon	145	Zapdos
+mon	146	Moltres
+mon	147	Dratini
+mon	148	Dragonair
+mon	149	Dragonite
+mon	150	Mewtwo
+mon	151	Mew
+mon	152	Chikorita
+mon	153	Bayleef
+mon	154	Meganium
+mon	155	Cyndaquil
+mon	156	Quilava
+mon	157	Typhlosion
+mon	158	Totodile
+mon	159	Croconaw
+mon	160	Feraligatr
+mon	161	Sentret
+mon	162	Furret
+mon	163	Hoothoot
+mon	164	Noctowl
+mon	165	Ledyba
+mon	166	Ledian
+mon	167	Spinarak
+mon	168	Ariados
+mon	169	Crobat
+mon	170	Chinchou
+mon	171	Lanturn
+mon	172	Pichu
+mon	173	Cleffa
+mon	174	Igglybuff
+mon	175	Togepi
+mon	176	Togetic
+mon	177	Natu
+mon	178	Xatu
+mon	179	Mareep
+mon	180	Flaaffy
+mon	181	Ampharos
+mon	182	Bellossom
+mon	183	Marill
+mon	184	Azumarill
+mon	185	Sudowoodo
+mon	186	Politoed
+mon	187	Hoppip
+mon	188	Skiploom
+mon	189	Jumpluff
+mon	190	Aipom
+mon	191	Sunkern
+mon	192	Sunflora
+mon	193	Yanma
+mon	194	Wooper
+mon	195	Quagsire
+mon	196	Espeon
+mon	197	Umbreon
+mon	198	Murkrow
+mon	199	Slowking
+mon	200	Misdreavus
+mon	201	Unown A
+mon	202	Unown B
+mon	203	Unown C
+mon	204	Unown D
+mon	205	Unown E
+mon	206	Unown F
+mon	207	Unown G
+mon	208	Unown H
+mon	209	Unown I
+mon	210	Unown J
+mon	211	Unown K
+mon	212	Unown L
+mon	213	Unown M
+mon	214	Unown N
+mon	215	Unown O
+mon	216	Unown P
+mon	217	Unown Q
+mon	218	Unown R
+mon	219	Unown S
+mon	220	Unown T
+mon	221	Unown U
+mon	222	Unown V
+mon	223	Unown W
+mon	224	Unown X
+mon	225	Unown Y
+mon	226	Unown Z
+mon	227	Unown !
+mon	228	Unown ?
+mon	229	Wobbuffet
+mon	230	Girafarig
+mon	231	Pineco
+mon	232	Forretress
+mon	233	Dunsparce
+mon	234	Gligar
+mon	235	Steelix
+mon	236	Snubbull
+mon	237	Granbull
+mon	238	Qwilfish
+mon	239	Scizor
+mon	240	Shuckle
+mon	241	Heracross
+mon	242	Sneasel
+mon	243	Teddiursa
+mon	244	Ursaring
+mon	245	Slugma
+mon	246	Magcargo
+mon	247	Swinub
+mon	248	Piloswine
+mon	249	Corsola
+mon	250	Remoraid
+mon	251	Octillery
+mon	252	Delibird
+mon	253	Mantine
+mon	254	Skarmory
+mon	255	Houndour
+mon	256	Houndoom
+mon	257	Kingdra
+mon	258	Phanpy
+mon	259	Donphan
+mon	260	Porygon2
+mon	261	Stantler
+mon	262	Smeargle
+mon	263	Tyrogue
+mon	264	Hitmontop
+mon	265	Smoochum
+mon	266	Elekid
+mon	267	Magby
+mon	268	Miltank
+mon	269	Blissey
+mon	270	Raikou
+mon	271	Entei
+mon	272	Suicune
+mon	273	Larvitar
+mon	274	Pupitar
+mon	275	Tyranitar
+mon	276	Lugia
+mon	277	Ho-Oh
+mon	278	Celebi
+mon	279	Celebi
+mon	280	Treecko
+mon	281	Grovyle
+mon	282	Sceptile
+mon	283	Torchic
+mon	284	Combusken
+mon	285	Blaziken
+mon	286	Mudkip
+mon	287	Marshtomp
+mon	288	Swampert
+mon	289	Poochyena
+mon	290	Mightyena
+mon	291	Zigzagoon
+mon	292	Linoone
+mon	293	Wurmple
+mon	294	Silcoon
+mon	295	Beautifly
+mon	296	Cascoon
+mon	297	Dustox
+mon	298	Lotad
+mon	299	Lombre
+mon	300	Ludicolo
+mon	301	Seedot
+mon	302	Nuzleaf
+mon	303	Shiftry
+mon	304	Taillow
+mon	305	Swellow
+mon	306	Wingull
+mon	307	Pelipper
+mon	308	Ralts
+mon	309	Kirlia
+mon	310	Gardevoir
+mon	311	Surskit
+mon	312	Masquerain
+mon	313	Shroomish
+mon	314	Breloom
+mon	315	Slakoth
+mon	316	Vigoroth
+mon	317	Slaking
+mon	318	Nincada
+mon	319	Ninjask
+mon	320	Shedinja
+mon	321	Whismur
+mon	322	Loudred
+mon	323	Exploud
+mon	324	Makuhita
+mon	325	Hariyama
+mon	326	Azurill
+mon	327	Nosepass
+mon	328	Skitty
+mon	329	Delcatty
+mon	330	Sableye
+mon	331	Mawile
+mon	332	Aron
+mon	333	Lairon
+mon	334	Aggron
+mon	335	Meditite
+mon	336	Medicham
+mon	337	Electrike
+mon	338	Manectric
+mon	339	Plusle
+mon	340	Minun
+mon	341	Volbeat
+mon	342	Illumise
+mon	343	Roselia
+mon	344	Gulpin
+mon	345	Swalot
+mon	346	Carvanha
+mon	347	Sharpedo
+mon	348	Wailmer
+mon	349	Wailord
+mon	350	Numel
+mon	351	Camerupt
+mon	352	Torkoal
+mon	353	Spoink
+mon	354	Grumpig
+mon	355	Spinda
+mon	356	Trapinch
+mon	357	Vibrava
+mon	358	Flygon
+mon	359	Cacnea
+mon	360	Cacturne
+mon	361	Swablu
+mon	362	Altaria
+mon	363	Zangoose
+mon	364	Seviper
+mon	365	Lunatone
+mon	366	Solrock
+mon	367	Barboach
+mon	368	Whiscash
+mon	369	Corphish
+mon	370	Crawdaunt
+mon	371	Baltoy
+mon	372	Claydol
+mon	373	Lileep
+mon	374	Cradily
+mon	375	Anorith
+mon	376	Armaldo
+mon	377	Feebas
+mon	378	Milotic
+mon	379	Castform
+mon	380	Castform
+mon	381	Castform
+mon	382	Castform
+mon	383	Kecleon
+mon	384	Kecleon
+mon	385	Shuppet
+mon	386	Banette
+mon	387	Duskull
+mon	388	Dusclops
+mon	389	Tropius
+mon	390	Chimecho
+mon	391	Absol
+mon	392	Wynaut
+mon	393	Snorunt
+mon	394	Glalie
+mon	395	Spheal
+mon	396	Sealeo
+mon	397	Walrein
+mon	398	Clamperl
+mon	399	Huntail
+mon	400	Gorebyss
+mon	401	Relicanth
+mon	402	Luvdisc
+mon	403	Bagon
+mon	404	Shelgon
+mon	405	Salamence
+mon	406	Beldum
+mon	407	Metang
+mon	408	Metagross
+mon	409	Regirock
+mon	410	Regice
+mon	411	Registeel
+mon	412	Latias
+mon	413	Latios
+mon	414	Kyogre
+mon	415	Groudon
+mon	416	Rayquaza
+mon	417	Jirachi
+mon	418	Deoxys
+mon	419	Deoxys
+mon	420	Deoxys
+mon	421	Deoxys
+mon	422	Turtwig
+mon	423	Grotle
+mon	424	Torterra
+mon	425	Chimchar
+mon	426	Monferno
+mon	427	Infernape
+mon	428	Piplup
+mon	429	Prinplup
+mon	430	Empoleon
+mon	431	Starly
+mon	432	Staravia
+mon	433	Staraptor
+mon	434	Bidoof
+mon	435	Bibarel
+mon	436	Kricketot
+mon	437	Kricketune
+mon	438	Shinx
+mon	439	Luxio
+mon	440	Luxray
+mon	441	Budew
+mon	442	Roserade
+mon	443	Cranidos
+mon	444	Rampardos
+mon	445	Shieldon
+mon	446	Bastiodon
+mon	447	Burmy
+mon	448	Burmy
+mon	449	Burmy
+mon	450	Wormadam
+mon	451	Wormadam
+mon	452	Wormadam
+mon	453	Mothim
+mon	454	Combee
+mon	455	Vespiquen
+mon	456	Pachirisu
+mon	457	Buizel
+mon	458	Floatzel
+mon	459	Cherubi
+mon	460	Cherrim
+mon	461	Cherrim
+mon	462	Shellos
+mon	463	Shellos
+mon	464	Gastrodon
+mon	465	Gastrodon
+mon	466	Ambipom
+mon	467	Drifloon
+mon	468	Drifblim
+mon	469	Buneary
+mon	470	Lopunny
+mon	471	Mismagius
+mon	472	Honchkrow
+mon	473	Glameow
+mon	474	Purugly
+mon	475	Chingling
+mon	476	Stunky
+mon	477	Skuntank
+mon	478	Bronzor
+mon	479	Bronzong
+mon	480	Bonsly
+mon	481	Mime Jr.
+mon	482	Happiny
+mon	483	Chatot
+mon	484	Spiritomb
+mon	485	Gible
+mon	486	Gabite
+mon	487	Garchomp
+mon	488	Munchlax
+mon	489	Riolu
+mon	490	Lucario
+mon	491	Hippopotas
+mon	492	Hippowdon
+mon	493	Skorupi
+mon	494	Drapion
+mon	495	Croagunk
+mon	496	Toxicroak
+mon	497	Carnivine
+mon	498	Finneon
+mon	499	Lumineon
+mon	500	Mantyke
+mon	501	Snover
+mon	502	Abomasnow
+mon	503	Weavile
+mon	504	Magnezone
+mon	505	Lickilicky
+mon	506	Rhyperior
+mon	507	Tangrowth
+mon	508	Electivire
+mon	509	Magmortar
+mon	510	Togekiss
+mon	511	Yanmega
+mon	512	Leafeon
+mon	513	Glaceon
+mon	514	Gliscor
+mon	515	Mamoswine
+mon	516	Porygon-Z
+mon	517	Gallade
+mon	518	Probopass
+mon	519	Dusknoir
+mon	520	Froslass
+mon	521	Rotom
+mon	522	Uxie
+mon	523	Mesprit
+mon	524	Azelf
+mon	525	Dialga
+mon	526	Palkia
+mon	527	Heatran
+mon	528	Regigigas
+mon	529	Giratina
+mon	530	Cresselia
+mon	531	Phione
+mon	532	Manaphy
+mon	533	Darkrai
+mon	534	Shaymin
+mon	535	Shaymin
+mon	536	Giratina
+mon	552	Dialga
+mon	553	Decoy
+mon	554	Statue
+mon	555	Wigglytuff
+mon	556	Regigigas
+mon	557	Bronzong
+mon	558	Hitmonlee
+mon	559	Chimecho
+mon	560	Wigglytuff
+mon	561	Uxie
+mon	562	Azelf
+mon	563	Mesprit
+mon	564	Sunflora
+mon	565	Diglett
+mon	566	Dugtrio
+mon	567	Corphish
+mon	568	Loudred
+mon	569	Bidoof
+mon	570	Chatot
+mon	571	Grovyle
+mon	572	Dusknoir
+mon	573	Sableye
+mon	574	Darkrai
+mon	575	Mama
+mon	576	Grovyle
+mon	577	Dusknoir
+mon	578	Dusknoir
+mon	579	Sentret
+mon	580	Bellossom
+effect	0	Nothing
+move	1	Iron Tail
+move	2	Ice Ball
+move	3	Yawn
+move	4	Lovely Kiss
+move	5	Nightmare
+move	6	Morning Sun
+move	7	Vital Throw
+move	8	Dig
+move	9	Thrash
+move	10	Sweet Scent
+move	11	Charm
+move	12	Rain Dance
+move	13	Confuse Ray
+move	14	Hail
+move	15	Aromatherapy
+move	16	Bubble
+move	17	Encore
+move	18	Cut
+move	19	Rage
+move	20	Super Fang
+move	21	Pain Split
+move	22	Torment
+move	23	String Shot
+move	24	Swagger
+move	25	Snore
+move	26	Heal Bell
+move	27	Screech
+move	28	Rock Throw
+move	29	Rock Smash
+move	30	Rock Slide
+move	31	Weather Ball
+move	32	Whirlpool
+move	33	Fake Tears
+move	34	Sing
+move	35	Spite
+move	36	Air Cutter
+move	37	SmokeScreen
+move	38	Pursuit
+move	39	DoubleSlap
+move	40	Mirror Move
+move	41	Overheat
+move	42	Aurora Beam
+move	43	Memento
+move	44	Octazooka
+move	45	Flatter
+move	46	Astonish
+move	47	Will-O-Wisp
+move	48	Return
+move	49	Grudge
+move	50	Strength
+move	51	Counter
+move	52	Flame Wheel
+move	53	Flamethrower
+move	54	Odor Sleuth
+move	55	Sharpen
+move	56	Double Team
+move	57	Gust
+move	58	Harden
+move	59	Disable
+move	60	Razor Wind
+move	61	Bide
+move	62	Crunch
+move	63	Bite
+move	64	Thunder
+move	65	ThunderPunch
+move	66	Endeavor
+move	67	Facade
+move	68	GrassWhistle
+move	69	Clamp
+move	70	Withdraw
+move	71	Constrict
+move	72	Brick Break
+move	73	Rock Tomb
+move	74	Focus Energy
+move	75	Focus Punch
+move	76	Giga Drain
+move	77	Reversal
+move	78	SmellingSalt
+move	79	Spore
+move	80	Leech Life
+move	81	Slash
+move	82	Silver Wind
+move	83	Metal Sound
+move	85	Tickle
+move	86	Spider Web
+move	87	Crabhammer
+move	88	Haze
+move	89	Mean Look
+move	90	Cross Chop
+move	91	Outrage
+move	92	Low Kick
+move	93	AncientPower
+move	94	Synthesis
+move	95	Agility
+move	96	Rapid Spin
+move	97	Icy Wind
+move	98	Mind Reader
+move	99	Cosmic Power
+move	100	Sky Attack
+move	101	Powder Snow
+move	102	Follow Me
+move	103	Meteor Mash
+move	104	Endure
+move	105	Rollout
+move	106	Scary Face
+move	107	Psybeam
+move	108	Psywave
+move	109	Psychic
+move	110	Psycho Boost
+move	111	Hypnosis
+move	112	Uproar
+move	113	Water Spout
+move	114	Signal Beam
+move	115	Psych Up
+move	116	Submission
+move	117	Recover
+move	118	Earthquake
+move	119	Nature Power
+move	120	Lick
+move	121	Flail
+move	122	Tail Whip
+move	123	Selfdestruct
+move	124	Stun Spore
+move	125	Bind
+move	126	Shadow Punch
+move	127	Shadow Ball
+move	128	Charge
+move	129	Thunderbolt
+move	130	Mist
+move	131	Fissure
+move	132	ExtremeSpeed
+move	133	Extrasensory
+move	134	Safeguard
+move	135	Absorb
+move	136	Sky Uppercut
+move	137	Skill Swap
+move	138	Sketch
+move	139	Headbutt
+move	140	Double-Edge
+move	141	Sandstorm
+move	142	Sand-Attack
+move	143	Sand Tomb
+move	144	Spark
+move	145	Swift
+move	146	Kinesis
+move	147	Smog
+move	148	Growth
+move	149	Sacred Fire
+move	150	Sheer Cold
+move	151	SolarBeam
+move	152	SonicBoom
+move	153	Fly
+move	154	Tackle
+move	155	Explosion
+move	156	Dive
+move	157	Fire Blast
+move	158	Waterfall
+move	159	Muddy Water
+move	160	Stockpile
+move	161	Slam
+move	162	Twister
+move	163	Bullet Seed
+move	164	Twineedle
+move	165	Softboiled
+move	166	Egg Bomb
+move	167	Faint Attack
+move	168	Barrage
+move	169	Minimize
+move	170	Seismic Toss
+move	171	Supersonic
+move	172	Taunt
+move	173	Moonlight
+move	174	Peck
+move	175	Arm Thrust
+move	176	Horn Attack
+move	177	Horn Drill
+move	178	Wing Attack
+move	179	Aerial Ace
+move	180	Icicle Spear
+move	181	Swords Dance
+move	182	Vine Whip
+move	183	Conversion
+move	184	Conversion 2
+move	185	Helping Hand
+move	186	Iron Defense
+move	187	Teleport
+move	188	ThunderShock
+move	189	Shock Wave
+move	190	Quick Attack
+move	191	Sweet Kiss
+move	192	Thunder Wave
+move	193	Zap Cannon
+move	194	Block
+move	195	Howl
+move	196	Poison Gas
+move	197	Toxic
+move	198	Poison Fang
+move	199	PoisonPowder
+move	200	Poison Sting
+move	201	Spike Cannon
+move	202	Acid Armor
+move	203	Take Down
+move	204	Jump Kick
+move	205	Bounce
+move	206	Hi Jump Kick
+move	207	Tri Attack
+move	208	Dragon Claw
+move	209	Trick
+move	210	Triple Kick
+move	211	Drill Peck
+move	212	Mud Sport
+move	213	Mud-Slap
+move	214	Thief
+move	215	Amnesia
+move	216	Night Shade
+move	217	Growl
+move	218	Slack Off
+move	219	Surf
+move	220	Role Play
+move	221	Needle Arm
+move	222	Double Kick
+move	223	Sunny Day
+move	224	Leer
+move	225	Wish
+move	226	Fake Out
+move	227	Sleep Talk
+move	228	Pay Day
+move	229	Assist
+move	230	Heat Wave
+move	231	Sleep Powder
+move	232	Rest
+move	233	Ingrain
+move	234	Confusion
+move	235	Body Slam
+move	236	Swallow
+move	237	Curse
+move	238	Frenzy Plant
+move	239	Hydro Cannon
+move	240	Hydro Pump
+move	241	Hyper Voice
+move	242	Hyper Beam
+move	243	Superpower
+move	244	Steel Wing
+move	245	Spit Up
+move	246	DynamicPunch
+move	247	Guillotine
+move	248	ViceGrip
+move	249	Knock Off
+move	250	Pound
+move	251	Razor Leaf
+move	252	Baton Pass
+move	253	Petal Dance
+move	254	Splash
+move	255	BubbleBeam
+move	256	Doom Desire
+move	257	Belly Drum
+move	258	Barrier
+move	259	Light Screen
+move	260	Scratch
+move	261	Hyper Fang
+move	262	Ember
+move	263	Secret Power
+move	264	Dizzy Punch
+move	265	Bulk Up
+move	266	Imprison
+move	267	FeatherDance
+move	268	Whirlwind
+move	269	Beat Up
+move	270	Blizzard
+move	271	Stomp
+move	272	Blast Burn
+move	273	Flash
+move	274	Teeter Dance
+move	275	Crush Claw
+move	276	Blaze Kick
+move	277	Present
+move	278	Eruption
+move	279	Sludge
+move	280	Sludge Bomb
+move	281	Glare
+move	282	Transform
+move	283	Poison Tail
+move	284	Roar
+move	285	Bone Rush
+move	286	Camouflage
+move	287	Covet
+move	288	Tail Glow
+move	289	Bone Club
+move	290	Bonemerang
+move	291	Fire Spin
+move	292	Fire Punch
+move	293	Perish Song
+move	294	Wrap
+move	295	Spikes
+move	296	Magnitude
+move	297	Magical Leaf
+move	298	Magic Coat
+move	299	Mud Shot
+move	300	Mach Punch
+move	301	Protect
+move	302	Defense Curl
+move	303	Rolling Kick
+move	304	Substitute
+move	305	Detect
+move	306	Pin Missile
+move	307	Water Sport
+move	308	Water Gun
+move	309	Mist Ball
+move	310	Water Pulse
+move	311	Fury Attack
+move	312	Fury Swipes
+move	313	Destiny Bond
+move	314	False Swipe
+move	315	Foresight
+move	316	Mirror Coat
+move	317	Future Sight
+move	318	Milk Drink
+move	319	Calm Mind
+move	320	Mega Drain
+move	321	Mega Kick
+move	322	Mega Punch
+move	323	Megahorn
+move	324	Hidden Power
+move	325	Metal Claw
+move	326	Attract
+move	327	Mimic
+move	328	Frustration
+move	329	Leech Seed
+move	330	Metronome
+move	331	Dream Eater
+move	332	Acid
+move	333	Meditate
+move	334	Snatch
+move	335	Luster Purge
+move	336	Leaf Blade
+move	337	Recycle
+move	338	Reflect
+move	339	Refresh
+move	340	Revenge
+move	341	Dragon Rage
+move	342	DragonBreath
+move	343	Dragon Dance
+move	344	Ice Punch
+move	345	Ice Beam
+move	346	Fury Cutter
+move	347	Comet Punch
+move	348	Skull Bash
+move	349	Lock-On
+move	350	Rock Blast
+move	351	Cotton Spore
+move	352	Struggle
+move	353	Aeroblast
+move	354	Volt Tackle
+move	360	Wide Slash
+move	361	Excavate
+move	362	Spin Slash
+move	394	Vacuum-Cut
+move	430	Hammer Arm
+move	431	Iron Head
+move	432	Aqua Jet
+move	433	Aqua Tail
+move	434	Aqua Ring
+move	435	Spacial Rend
+move	436	Dark Pulse
+move	437	Ominous Wind
+move	438	Gastro Acid
+move	439	Healing Wish
+move	440	Close Combat
+move	441	Wood Hammer
+move	442	Air Slash
+move	443	Energy Ball
+move	444	Tailwind
+move	445	Punishment
+move	446	Chatter
+move	447	Lucky Chant
+move	448	Guard Swap
+move	449	Heal Order
+move	450	Heal Block
+move	451	Shadow Sneak
+move	452	Thunder Fang
+move	453	Rock Wrecker
+move	454	Focus Blast
+move	455	Giga Impact
+move	456	Defog
+move	457	Trump Card
+move	458	Grass Knot
+move	459	Cross Poison
+move	460	Attack Order
+move	461	Ice Fang
+move	462	Ice Shard
+move	463	Psycho Cut
+move	464	Psycho Shift
+move	465	Me First
+move	466	Embargo
+move	467	Judgment
+move	468	Seed Flare
+move	469	Brine
+move	470	X-Scissor
+move	471	Natural Gift
+move	472	Payback
+move	473	Zen Headbutt
+move	474	Wring Out
+move	475	Gyro Ball
+move	476	Shadow Claw
+move	477	Shadow Force
+move	478	Gravity
+move	479	Vacuum Wave
+move	480	Stealth Rock
+move	481	Stone Edge
+move	482	Switcheroo
+move	483	Dark Void
+move	484	Earth Power
+move	485	Gunk Shot
+move	486	Seed Bomb
+move	487	Double Hit
+move	488	Assurance
+move	489	Charge Beam
+move	490	Pluck
+move	491	Night Slash
+move	492	Acupressure
+move	493	Magnet Rise
+move	494	Roar of Time
+move	495	Poison Jab
+move	496	Toxic Spikes
+move	497	Last Resort
+move	498	Dragon Rush
+move	499	Trick Room
+move	500	Drain Punch
+move	501	Mud Bomb
+move	502	U-turn
+move	503	Fling
+move	504	Worry Seed
+move	505	Crush Grip
+move	506	Heart Swap
+move	507	Force Palm
+move	508	Aura Sphere
+move	509	Roost
+move	510	Bullet Punch
+move	511	Power Whip
+move	512	Power Gem
+move	513	Power Swap
+move	514	Power Trick
+move	515	Sucker Punch
+move	516	Feint
+move	517	Flare Blitz
+move	518	Brave Bird
+move	519	Lava Plume
+move	520	Defend Order
+move	521	Discharge
+move	522	Fire Fang
+move	523	Magnet Bomb
+move	524	Magma Storm
+move	525	Copycat
+move	526	Lunar Dance
+move	527	Mirror Shot
+move	528	Miracle Eye
+move	529	Bug Bite
+move	530	Bug Buzz
+move	531	Wake-Up Slap
+move	532	Metal Burst
+move	533	Head Smash
+move	534	Captivate
+move	535	Avalanche
+move	536	Flash Cannon
+move	537	Leaf Storm
+move	538	Draco Meteor
+move	539	Dragon Pulse
+move	540	Rock Polish
+move	541	Rock Climb
+move	542	Nasty Plot
+rescue	1	Stick	Items	any
+rescue	2	Iron Thorn	Items	any
+rescue	3	Silver Spike	Items	any
+rescue	4	Gold Fang	Items	any
+rescue	5	Cacnea Spike	Items	any
+rescue	6	Corsola Twig	Items	any
+rescue	7	Gravelerock	Items	any
+rescue	8	Geo Pebble	Items	any
+rescue	9	Mobile Scarf	Items	any
+rescue	10	Heal Ribbon	Items	any
+rescue	11	Twist Band	Items	any
+rescue	12	Scope Lens	Items	any
+rescue	13	Patsy Band	Items	any
+rescue	14	No-Stick Cap	Items	any
+rescue	15	Pierce Band	Items	any
+rescue	16	Joy Ribbon	Items	any
+rescue	17	X-Ray Specs	Items	any
+rescue	18	Persim Band	Items	any
+rescue	19	Power Band	Items	any
+rescue	20	Pecha Scarf	Items	any
+rescue	21	Insomniscope	Items	any
+rescue	22	Warp Scarf	Items	any
+rescue	23	Tight Belt	Items	any
+rescue	24	Sneak Scarf	Items	any
+rescue	25	Gold Ribbon	Items	any
+rescue	26	Goggle Specs	Items	any
+rescue	27	Diet Ribbon	Items	any
+rescue	28	Trap Scarf	Items	any
+rescue	29	Racket Band	Items	any
+rescue	30	Def. Scarf	Items	any
+rescue	31	Stamina Band	Items	any
+rescue	32	Plain Ribbon	Items	any
+rescue	33	Special Band	Items	any
+rescue	34	Zinc Band	Items	any
+rescue	35	Detect Band	Items	any
+rescue	36	Alert Specs	Items	any
+rescue	37	Dodge Scarf	Items	any
+rescue	38	Bounce Band	Items	any
+rescue	39	Curve Band	Items	any
+rescue	40	Whiff Specs	Items	any
+rescue	41	No-Aim Scope	Items	any
+rescue	42	Lockon Specs	Items	any
+rescue	43	Munch Belt	Items	any
+rescue	44	Pass Scarf	Items	any
+rescue	45	Weather Band	Items	any
+rescue	46	Friend Bow	Items	any
+rescue	47	Beauty Scarf	Items	any
+rescue	48	Sun Ribbon	Items	any
+rescue	49	Lunar Ribbon	Items	any
+rescue	50	Ring D	Items	shown
+rescue	51	Ring E	Items	shown
+rescue	52	Ring F	Items	shown
+rescue	53	Heal Seed	Items	any
+rescue	54	Wish Stone	Items	shown
+rescue	55	Oran Berry	Items	any
+rescue	56	Sitrus Berry	Items	any
+rescue	57	Eyedrop Seed	Items	any
+rescue	58	Reviver Seed	Items	any
+rescue	59	Blinker Seed	Items	any
+rescue	60	Doom Seed	Items	any
+rescue	61	Allure Seed	Items	any
+rescue	62	Life Seed	Items	any
+rescue	63	Rawst Berry	Items	any
+rescue	64	Hunger Seed	Items	any
+rescue	65	Quick Seed	Items	any
+rescue	66	Pecha Berry	Items	any
+rescue	67	Cheri Berry	Items	any
+rescue	68	Totter Seed	Items	any
+rescue	69	Sleep Seed	Items	any
+rescue	70	Plain Seed	Items	any
+rescue	71	Warp Seed	Items	any
+rescue	72	Blast Seed	Items	any
+rescue	73	Ginseng	Items	any
+rescue	74	Joy Seed	Items	any
+rescue	75	Chesto Berry	Items	any
+rescue	76	Stun Seed	Items	any
+rescue	77	Max Elixir	Items	any
+rescue	78	Protein	Items	any
+rescue	79	Calcium	Items	any
+rescue	80	Iron	Items	any
+rescue	81	Zinc	Items	any
+rescue	82	Apple	Items	any
+rescue	83	Big Apple	Items	any
+rescue	84	Grimy Food	Items	any
+rescue	85	Huge Apple	Items	any
+rescue	86	White Gummi	Gummis	any
+rescue	87	Red Gummi	Gummis	any
+rescue	88	Blue Gummi	Gummis	any
+rescue	89	Grass Gummi	Gummis	any
+rescue	90	Yellow Gummi	Gummis	any
+rescue	91	Clear Gummi	Gummis	any
+rescue	92	Orange Gummi	Gummis	any
+rescue	93	Pink Gummi	Gummis	any
+rescue	94	Brown Gummi	Gummis	any
+rescue	95	Sky Gummi	Gummis	any
+rescue	96	Gold Gummi	Gummis	any
+rescue	97	Green Gummi	Gummis	any
+rescue	98	Gray Gummi	Gummis	any
+rescue	99	Purple Gummi	Gummis	any
+rescue	100	Royal Gummi	Gummis	any
+rescue	101	Black Gummi	Gummis	any
+rescue	102	Silver Gummi	Gummis	any
+rescue	103	Banana	Items	any
+rescue	104	Chestnut	Items	any
+rescue	105	Poké	Items	shown
+rescue	106	Upgrade	Items	any
+rescue	107	King's Rock	Items	any
+rescue	108	Thunderstone	Items	any
+rescue	109	Deepseascale	Items	any
+rescue	110	Deepseatooth	Items	any
+rescue	111	Sun Stone	Items	any
+rescue	112	Moon Stone	Items	any
+rescue	113	Fire Stone	Items	any
+rescue	114	Water Stone	Items	any
+rescue	115	Metal Coat	Items	any
+rescue	116	Leaf Stone	Items	any
+rescue	117	Dragon Scale	Items	any
+rescue	118	Link Cable	Items	any
+rescue	119	Ice Part	Items	shown
+rescue	120	Steel Part	Items	shown
+rescue	121	Rock Part	Items	shown
+rescue	122	Music Box	Items	shown
+rescue	123	Key	Items	any
+rescue	124	Used TM	Items	shown
+rescue	125	Focus Punch	TMs and HMs	any
+rescue	126	Dragon Claw	TMs and HMs	any
+rescue	127	Water Pulse	TMs and HMs	any
+rescue	128	Calm Mind	TMs and HMs	any
+rescue	129	Roar	TMs and HMs	any
+rescue	130	Toxic	TMs and HMs	any
+rescue	131	Hail Orb	Orbs	any
+rescue	132	Bulk Up	TMs and HMs	any
+rescue	133	Bullet Seed	TMs and HMs	any
+rescue	134	Hidden Power	TMs and HMs	any
+rescue	135	Sunny Orb	Orbs	any
+rescue	136	Taunt	TMs and HMs	any
+rescue	137	Ice Beam	TMs and HMs	any
+rescue	138	Blizzard	TMs and HMs	any
+rescue	139	Hyper Beam	TMs and HMs	any
+rescue	140	Light Screen	TMs and HMs	any
+rescue	141	Protect	TMs and HMs	any
+rescue	142	Rainy Orb	Orbs	any
+rescue	143	Giga Drain	TMs and HMs	any
+rescue	144	Safeguard	TMs and HMs	any
+rescue	145	Frustration	TMs and HMs	any
+rescue	146	Solarbeam	TMs and HMs	any
+rescue	147	Iron Tail	TMs and HMs	any
+rescue	148	Thunderbolt	TMs and HMs	any
+rescue	149	Thunder	TMs and HMs	any
+rescue	150	Earthquake	TMs and HMs	any
+rescue	151	Return	TMs and HMs	any
+rescue	152	Dig	TMs and HMs	any
+rescue	153	Psychic	TMs and HMs	any
+rescue	154	Shadow Ball	TMs and HMs	any
+rescue	155	Brick Break	TMs and HMs	any
+rescue	156	Evasion Orb	Orbs	any
+rescue	157	Reflect	TMs and HMs	any
+rescue	158	Shock Wave	TMs and HMs	any
+rescue	159	Flamethrower	TMs and HMs	any
+rescue	160	Sludge Bomb	TMs and HMs	any
+rescue	161	Sandy Orb	Orbs	any
+rescue	162	Fire Blast	TMs and HMs	any
+rescue	163	Rocky Orb	Orbs	any
+rescue	164	Aerial Ace	TMs and HMs	any
+rescue	165	Torment	TMs and HMs	any
+rescue	166	Facade	TMs and HMs	any
+rescue	167	Secret Power	TMs and HMs	any
+rescue	168	Rest	TMs and HMs	any
+rescue	169	Attract	TMs and HMs	any
+rescue	170	Thief	TMs and HMs	any
+rescue	171	Steel Wing	TMs and HMs	any
+rescue	172	Skill Swap	TMs and HMs	any
+rescue	173	Snatch Orb	Orbs	any
+rescue	174	Overheat	TMs and HMs	any
+rescue	175	Wide Slash	TMs and HMs	any
+rescue	176	Excavate	TMs and HMs	any
+rescue	177	Spin Slash	TMs and HMs	any
+rescue	178	See-Trap Orb	Orbs	any
+rescue	179	Mug Orb	Orbs	any
+rescue	180	Rebound Orb	Orbs	any
+rescue	181	Lob Orb	Orbs	any
+rescue	182	Switcher Orb	Orbs	any
+rescue	183	Blowback Orb	Orbs	any
+rescue	184	Warp Orb	Orbs	any
+rescue	185	Transfer Orb	Orbs	any
+rescue	186	Slow Orb	Orbs	any
+rescue	187	Quick Orb	Orbs	any
+rescue	188	Luminous Orb	Orbs	any
+rescue	189	Petrify Orb	Orbs	any
+rescue	190	Stayaway Orb	Orbs	any
+rescue	191	Pounce Orb	Orbs	any
+rescue	192	Trawl Orb	Orbs	any
+rescue	193	Cleanse Orb	Orbs	any
+rescue	194	Observer Orb	Orbs	any
+rescue	195	Decoy Orb	Orbs	any
+rescue	196	Slumber Orb	Orbs	any
+rescue	197	Totter Orb	Orbs	any
+rescue	198	Two-Edge Orb	Orbs	any
+rescue	199	Silence Orb	Orbs	any
+rescue	200	Escape Orb	Orbs	any
+rescue	201	Scanner Orb	Orbs	any
+rescue	202	Radar Orb	Orbs	any
+rescue	203	Drought Orb	Orbs	any
+rescue	204	Trapbust Orb	Orbs	any
+rescue	205	Rollcall Orb	Orbs	any
+rescue	206	Invisify Orb	Orbs	any
+rescue	207	One-Shot Orb	Orbs	any
+rescue	208	Identify Orb	Orbs	any
+rescue	209	Vacuum-Cut	TMs and HMs	any
+rescue	210	Reviver Orb	Orbs	any
+rescue	211	Shocker Orb	Orbs	any
+rescue	212	Sizebust Orb	Orbs	any
+rescue	213	One-Room Orb	Orbs	any
+rescue	214	Fill-In Orb	Orbs	any
+rescue	215	Trapper Orb	Orbs	any
+rescue	216	Possess Orb	Orbs	any
+rescue	217	Itemizer Orb	Orbs	any
+rescue	218	Hurl Orb	Orbs	any
+rescue	219	Mobile Orb	Orbs	any
+rescue	220	Toss Orb	Orbs	any
+rescue	221	Stairs Orb	Orbs	any
+rescue	222	Longtoss Orb	Orbs	any
+rescue	223	Pierce Orb	Orbs	any
+rescue	224	Cut	TMs and HMs	any
+rescue	225	Fly	TMs and HMs	any
+rescue	226	Surf	TMs and HMs	any
+rescue	227	Strength	TMs and HMs	any
+rescue	228	Flash	TMs and HMs	any
+rescue	229	Rock Smash	TMs and HMs	any
+rescue	230	Waterfall	TMs and HMs	any
+rescue	231	Dive	TMs and HMs	any
+rescue	232	Link Box	Items	any
+rescue	233	Switch Box	Items	shown
+rescue	234	Weavile Fig	Items	shown
+rescue	235	Mime Jr. Fig	Items	shown
+rescue	236	Beatup Orb	Orbs	shown
+rescue	237	G Machine 6	Items	shown
+rescue	238	G Machine 7	Items	shown
+rescue	239	G Machine 8	Items	shown
+explorers	1	Stick	Items	any
+explorers	2	Iron Thorn	Items	any
+explorers	3	Silver Spike	Items	any
+explorers	4	Gold Fang	Items	any
+explorers	5	Cacnea Spike	Items	any
+explorers	6	Corsola Twig	Items	any
+explorers	7	Gravelerock	Items	any
+explorers	8	Geo Pebble	Items	any
+explorers	9	Gold Thorn	Items	any
+explorers	10	Rare Fossil	Items	any
+explorers	13	No-Slip Cap	Items	sky
+explorers	14	Y-Ray Specs	Items	sky
+explorers	15	Gaggle Specs	Items	sky
+explorers	16	Mobile Scarf	Items	any
+explorers	17	Heal Ribbon	Items	any
+explorers	18	Twist Band	Items	any
+explorers	19	Scope Lens	Items	any
+explorers	20	Patsy Band	Items	any
+explorers	21	No-Stick Cap	Items	any
+explorers	22	Pierce Band	Items	any
+explorers	23	Joy Ribbon	Items	any
+explorers	24	X-Ray Specs	Items	any
+explorers	25	Persim Band	Items	any
+explorers	26	Power Band	Items	any
+explorers	27	Pecha Scarf	Items	any
+explorers	28	Insomniscope	Items	any
+explorers	29	Warp Scarf	Items	any
+explorers	30	Tight Belt	Items	any
+explorers	31	Sneak Scarf	Items	any
+explorers	32	Gold Ribbon	Items	any
+explorers	33	Goggle Specs	Items	any
+explorers	34	Diet Ribbon	Items	any
+explorers	35	Trap Scarf	Items	any
+explorers	36	Racket Band	Items	any
+explorers	37	Def. Scarf	Items	any
+explorers	38	Stamina Band	Items	any
+explorers	39	Plain Ribbon	Items	any
+explorers	40	Special Band	Items	any
+explorers	41	Zinc Band	Items	any
+explorers	42	Detect Band	Items	any
+explorers	43	Space Globe	Items	sky
+explorers	44	Dodge Scarf	Items	any
+explorers	45	Bounce Band	Items	any
+explorers	46	Curve Band	Items	any
+explorers	47	Whiff Specs	Items	any
+explorers	48	No-Aim Scope	Items	any
+explorers	49	Lockon Specs	Items	any
+explorers	50	Munch Belt	Items	any
+explorers	51	Pass Scarf	Items	any
+explorers	52	Weather Band	Items	any
+explorers	53	Friend Bow	Items	any
+explorers	54	Beauty Scarf	Items	any
+explorers	55	Sun Ribbon	Items	any
+explorers	56	Lunar Ribbon	Items	any
+explorers	57	Golden Mask	Items	shown
+explorers	58	Amber Tear	Items	shown
+explorers	59	Icy Flute	Items	shown
+explorers	60	Fiery Drum	Items	shown
+explorers	61	Terra Cymbal	Items	shown
+explorers	62	Aqua-Monica	Items	shown
+explorers	63	Rock Horn	Items	shown
+explorers	64	Grass Cornet	Items	shown
+explorers	65	Sky Melodica	Items	shown
+explorers	66	Miracle Chest	Items	any
+explorers	67	Wonder Chest	Items	any
+explorers	68	IQ Booster	Items	sky
+explorers	69	Heal Seed	Items	any
+explorers	70	Oran Berry	Items	any
+explorers	71	Sitrus Berry	Items	any
+explorers	72	Eyedrop Seed	Items	any
+explorers	73	Reviver Seed	Items	any
+explorers	74	Blinker Seed	Items	any
+explorers	75	Doom Seed	Items	any
+explorers	76	X-Eye Seed	Items	any
+explorers	77	Life Seed	Items	any
+explorers	78	Rawst Berry	Items	any
+explorers	79	Hunger Seed	Items	any
+explorers	80	Quick Seed	Items	any
+explorers	81	Pecha Berry	Items	any
+explorers	82	Cheri Berry	Items	any
+explorers	83	Totter Seed	Items	any
+explorers	84	Sleep Seed	Items	any
+explorers	85	Plain Seed	Items	any
+explorers	86	Warp Seed	Items	any
+explorers	87	Blast Seed	Items	any
+explorers	88	Ginseng	Items	any
+explorers	89	Joy Seed	Items	any
+explorers	90	Chesto Berry	Items	any
+explorers	91	Stun Seed	Items	any
+explorers	92	Gabite Scale	Items	any
+explorers	93	Golden Seed	Items	any
+explorers	94	Vile Seed	Items	any
+explorers	95	Pure Seed	Items	any
+explorers	96	Violent Seed	Items	any
+explorers	97	Vanish Seed	Items	any
+explorers	99	Max Elixir	Items	any
+explorers	100	Protein	Items	any
+explorers	101	Calcium	Items	any
+explorers	102	Iron	Items	any
+explorers	103	Nectar	Items	any
+explorers	104	Dropeye Seed	Items	sky
+explorers	105	Reviser Seed	Items	sky
+explorers	106	Slip Seed	Items	sky
+explorers	107	Via Seed	Items	sky
+explorers	108	Zinc	Items	any
+explorers	109	Apple	Items	any
+explorers	110	Big Apple	Items	any
+explorers	111	Grimy Food	Items	any
+explorers	112	Huge Apple	Items	any
+explorers	115	Golden Apple	Items	any
+explorers	116	Mix Elixir	Items	sky
+explorers	117	Oren Berry	Items	sky
+explorers	118	Dough Seed	Items	sky
+explorers	119	White Gummi	Gummis	any
+explorers	120	Red Gummi	Gummis	any
+explorers	121	Blue Gummi	Gummis	any
+explorers	122	Grass Gummi	Gummis	any
+explorers	123	Yellow Gummi	Gummis	any
+explorers	124	Clear Gummi	Gummis	any
+explorers	125	Orange Gummi	Gummis	any
+explorers	126	Pink Gummi	Gummis	any
+explorers	127	Brown Gummi	Gummis	any
+explorers	128	Sky Gummi	Gummis	any
+explorers	129	Gold Gummi	Gummis	any
+explorers	130	Green Gummi	Gummis	any
+explorers	131	Gray Gummi	Gummis	any
+explorers	132	Purple Gummi	Gummis	any
+explorers	133	Royal Gummi	Gummis	any
+explorers	134	Black Gummi	Gummis	any
+explorers	135	Silver Gummi	Gummis	any
+explorers	136	Wonder Gummi	Gummis	any
+explorers	137	Gravelyrock	Items	sky
+explorers	139	Upgrade	Items	any
+explorers	140	King's Rock	Items	any
+explorers	141	Thunderstone	Items	any
+explorers	142	Deepseascale	Items	any
+explorers	143	Deepseatooth	Items	any
+explorers	144	Sun Stone	Items	any
+explorers	145	Moon Stone	Items	any
+explorers	146	Fire Stone	Items	any
+explorers	147	Water Stone	Items	any
+explorers	148	Metal Coat	Items	any
+explorers	149	Leaf Stone	Items	any
+explorers	150	Dragon Scale	Items	any
+explorers	151	Link Cable	Items	any
+explorers	152	Dubious Disc	Items	any
+explorers	153	Protector	Items	any
+explorers	154	Reaper Cloth	Items	any
+explorers	155	Razor Fang	Items	any
+explorers	156	Razor Claw	Items	any
+explorers	157	Electirizer	Items	any
+explorers	158	Magmarizer	Items	any
+explorers	159	Oval Stone	Items	any
+explorers	160	Dawn Stone	Items	any
+explorers	161	Shiny Stone	Items	any
+explorers	162	Dusk Stone	Items	any
+explorers	163	Coronet Rock	Items	any
+explorers	164	Mossy Rock	Items	any
+explorers	165	Frozen Rock	Items	any
+explorers	167	Gone Pebble	Items	sky
+explorers	168	Wander Gummi	Gummis	sky
+explorers	169	Prize Ticket	Items	sky
+explorers	170	Silver Ticket	Items	sky
+explorers	171	Gold Ticket	Items	sky
+explorers	172	Prism Ticket	Items	sky
+explorers	173	Mystery Part	Items	shown
+explorers	174	Secret Slab	Items	shown
+explorers	178	Wonder Egg	Items	shown
+explorers	179	Gracidea	Items	sky
+explorers	180	Sky Gift	Items	sky
+explorers	182	Key	Items	any
+explorers	183	Poké	Items	shown
+explorers	186	Lost Loot	Items	shown
+explorers	187	Used TM	Items	shown
+explorers	188	Focus Punch	TMs and HMs	any
+explorers	189	Dragon Claw	TMs and HMs	any
+explorers	190	Water Pulse	TMs and HMs	any
+explorers	191	Calm Mind	TMs and HMs	any
+explorers	192	Roar	TMs and HMs	any
+explorers	193	Toxic	TMs and HMs	any
+explorers	194	Hail	TMs and HMs	any
+explorers	195	Bulk Up	TMs and HMs	any
+explorers	196	Bullet Seed	TMs and HMs	any
+explorers	197	Hidden Power	TMs and HMs	any
+explorers	199	Taunt	TMs and HMs	any
+explorers	200	Ice Beam	TMs and HMs	any
+explorers	201	Blizzard	TMs and HMs	any
+explorers	202	Hyper Beam	TMs and HMs	any
+explorers	203	Light Screen	TMs and HMs	any
+explorers	204	Protect	TMs and HMs	any
+explorers	206	Giga Drain	TMs and HMs	any
+explorers	207	Safeguard	TMs and HMs	any
+explorers	208	Frustration	TMs and HMs	any
+explorers	209	SolarBeam	TMs and HMs	any
+explorers	210	Iron Tail	TMs and HMs	any
+explorers	211	Thunderbolt	TMs and HMs	any
+explorers	212	Thunder	TMs and HMs	any
+explorers	213	Earthquake	TMs and HMs	any
+explorers	214	Return	TMs and HMs	any
+explorers	215	Dig	TMs and HMs	any
+explorers	216	Psychic	TMs and HMs	any
+explorers	217	Shadow Ball	TMs and HMs	any
+explorers	218	Brick Break	TMs and HMs	any
+explorers	220	Reflect	TMs and HMs	any
+explorers	221	Shock Wave	TMs and HMs	any
+explorers	222	Flamethrower	TMs and HMs	any
+explorers	223	Sludge Bomb	TMs and HMs	any
+explorers	225	Fire Blast	TMs and HMs	any
+explorers	227	Aerial Ace	TMs and HMs	any
+explorers	228	Torment	TMs and HMs	any
+explorers	229	Facade	TMs and HMs	any
+explorers	230	Secret Power	TMs and HMs	any
+explorers	231	Rest	TMs and HMs	any
+explorers	232	Attract	TMs and HMs	any
+explorers	233	Thief	TMs and HMs	any
+explorers	234	Steel Wing	TMs and HMs	any
+explorers	235	Skill Swap	TMs and HMs	any
+explorers	237	Overheat	TMs and HMs	any
+explorers	238	Roost	TMs and HMs	any
+explorers	239	Focus Blast	TMs and HMs	any
+explorers	240	Energy Ball	TMs and HMs	any
+explorers	241	False Swipe	TMs and HMs	any
+explorers	242	Brine	TMs and HMs	any
+explorers	243	Fling	TMs and HMs	any
+explorers	244	Charge Beam	TMs and HMs	any
+explorers	245	Endure	TMs and HMs	any
+explorers	246	Dragon Pulse	TMs and HMs	any
+explorers	247	Drain Punch	TMs and HMs	any
+explorers	248	Will-O-Wisp	TMs and HMs	any
+explorers	249	Silver Wind	TMs and HMs	any
+explorers	250	Embargo	TMs and HMs	any
+explorers	251	Explosion	TMs and HMs	any
+explorers	252	Shadow Claw	TMs and HMs	any
+explorers	253	Payback	TMs and HMs	any
+explorers	254	Recycle	TMs and HMs	any
+explorers	255	Giga Impact	TMs and HMs	any
+explorers	256	Rock Polish	TMs and HMs	any
+explorers	257	Wide Slash	TMs and HMs	any
+explorers	260	Vacuum-Cut	TMs and HMs	any
+explorers	261	Dive	TMs and HMs	any
+explorers	262	Flash	TMs and HMs	any
+explorers	263	Stone Edge	TMs and HMs	any
+explorers	264	Avalanche	TMs and HMs	any
+explorers	265	Thunder Wave	TMs and HMs	any
+explorers	266	Gyro Ball	TMs and HMs	any
+explorers	267	Swords Dance	TMs and HMs	any
+explorers	268	Stealth Rock	TMs and HMs	any
+explorers	269	Psych Up	TMs and HMs	any
+explorers	270	Captivate	TMs and HMs	any
+explorers	271	Dark Pulse	TMs and HMs	any
+explorers	272	Rock Slide	TMs and HMs	any
+explorers	273	X-Scissor	TMs and HMs	any
+explorers	274	Sleep Talk	TMs and HMs	any
+explorers	275	Natural Gift	TMs and HMs	any
+explorers	276	Poison Jab	TMs and HMs	any
+explorers	277	Dream Eater	TMs and HMs	any
+explorers	278	Grass Knot	TMs and HMs	any
+explorers	279	Swagger	TMs and HMs	any
+explorers	280	Pluck	TMs and HMs	any
+explorers	281	U-turn	TMs and HMs	any
+explorers	282	Substitute	TMs and HMs	any
+explorers	283	Flash Cannon	TMs and HMs	any
+explorers	284	Trick Room	TMs and HMs	any
+explorers	285	Cut	TMs and HMs	any
+explorers	286	Fly	TMs and HMs	any
+explorers	287	Surf	TMs and HMs	any
+explorers	288	Strength	TMs and HMs	any
+explorers	289	Defog	TMs and HMs	any
+explorers	290	Rock Smash	TMs and HMs	any
+explorers	291	Waterfall	TMs and HMs	any
+explorers	292	Rock Climb	TMs and HMs	any
+explorers	301	Hail Orb	Orbs	any
+explorers	302	Sunny Orb	Orbs	any
+explorers	303	Rainy Orb	Orbs	any
+explorers	304	Evasion Orb	Orbs	any
+explorers	305	Sandy Orb	Orbs	any
+explorers	306	Rocky Orb	Orbs	any
+explorers	307	Snatch Orb	Orbs	any
+explorers	308	See-Trap Orb	Orbs	any
+explorers	309	Mug Orb	Orbs	any
+explorers	310	Rebound Orb	Orbs	any
+explorers	311	Lob Orb	Orbs	any
+explorers	312	Switcher Orb	Orbs	any
+explorers	313	Blowback Orb	Orbs	any
+explorers	314	Warp Orb	Orbs	any
+explorers	315	Transfer Orb	Orbs	any
+explorers	316	Slow Orb	Orbs	any
+explorers	317	Quick Orb	Orbs	any
+explorers	318	Luminous Orb	Orbs	any
+explorers	319	Petrify Orb	Orbs	any
+explorers	320	Stayaway Orb	Orbs	any
+explorers	321	Pounce Orb	Orbs	any
+explorers	322	Trawl Orb	Orbs	any
+explorers	323	Cleanse Orb	Orbs	any
+explorers	325	Decoy Orb	Orbs	any
+explorers	326	Slumber Orb	Orbs	any
+explorers	327	Totter Orb	Orbs	any
+explorers	328	Two-Edge Orb	Orbs	any
+explorers	329	Silence Orb	Orbs	any
+explorers	330	Escape Orb	Orbs	any
+explorers	331	Scanner Orb	Orbs	any
+explorers	332	Radar Orb	Orbs	any
+explorers	333	Drought Orb	Orbs	any
+explorers	334	Trapbust Orb	Orbs	any
+explorers	335	Rollcall Orb	Orbs	any
+explorers	336	Invisify Orb	Orbs	any
+explorers	337	One-Shot Orb	Orbs	any
+explorers	338	Identify Orb	Orbs	any
+explorers	340	Shocker Orb	Orbs	any
+explorers	341	Sizebust Orb	Orbs	any
+explorers	342	One-Room Orb	Orbs	any
+explorers	343	Fill-In Orb	Orbs	any
+explorers	344	Trapper Orb	Orbs	any
+explorers	346	Itemizer Orb	Orbs	any
+explorers	347	Hurl Orb	Orbs	any
+explorers	348	Mobile Orb	Orbs	any
+explorers	350	Stairs Orb	Orbs	any
+explorers	351	Longtoss Orb	Orbs	any
+explorers	352	Pierce Orb	Orbs	any
+explorers	354	Spurn Orb	Orbs	any
+explorers	355	Foe-Hold Orb	Orbs	any
+explorers	356	All-Mach Orb	Orbs	any
+explorers	357	Foe-Fear Orb	Orbs	any
+explorers	358	All-Hit Orb	Orbs	any
+explorers	359	Foe-Seal Orb	Orbs	any
+explorers	362	Link Box	Items	any
+explorers	364	Gorgeous Box	Items	shown
+explorers	365	Gorgeous Box	Items	shown
+explorers	366	Gorgeous Box	Items	shown
+explorers	367	Heavy Box	Items	shown
+explorers	368	Heavy Box	Items	shown
+explorers	369	Heavy Box	Items	shown
+explorers	370	Shiny Box	Items	shown
+explorers	371	Shiny Box	Items	shown
+explorers	372	Shiny Box	Items	shown
+explorers	373	Nifty Box	Items	shown
+explorers	374	Nifty Box	Items	shown
+explorers	375	Nifty Box	Items	shown
+explorers	376	Dainty Box	Items	shown
+explorers	377	Dainty Box	Items	shown
+explorers	378	Dainty Box	Items	shown
+explorers	379	Glittery Box	Items	shown
+explorers	380	Glittery Box	Items	shown
+explorers	381	Glittery Box	Items	shown
+explorers	382	Pretty Box	Items	shown
+explorers	383	Pretty Box	Items	shown
+explorers	384	Pretty Box	Items	shown
+explorers	385	Deluxe Box	Items	shown
+explorers	386	Deluxe Box	Items	shown
+explorers	387	Deluxe Box	Items	shown
+explorers	388	Light Box	Items	shown
+explorers	389	Light Box	Items	shown
+explorers	390	Light Box	Items	shown
+explorers	391	Cute Box	Items	shown
+explorers	392	Cute Box	Items	shown
+explorers	393	Cute Box	Items	shown
+explorers	394	Hard Box	Items	shown
+explorers	395	Hard Box	Items	shown
+explorers	396	Hard Box	Items	shown
+explorers	397	Sinister Box	Items	shown
+explorers	398	Sinister Box	Items	shown
+explorers	399	Sinister Box	Items	shown
+explorers	400	A-Stone	Exclusive items	any
+explorers	401	B-Stone	Exclusive items	any
+explorers	402	C-Stone	Exclusive items	any
+explorers	403	D-Stone	Exclusive items	any
+explorers	404	E-Stone	Exclusive items	any
+explorers	405	F-Stone	Exclusive items	any
+explorers	406	G-Stone	Exclusive items	any
+explorers	407	H-Stone	Exclusive items	any
+explorers	408	I-Stone	Exclusive items	any
+explorers	409	J-Stone	Exclusive items	any
+explorers	410	K-Stone	Exclusive items	any
+explorers	411	L-Stone	Exclusive items	any
+explorers	412	M-Stone	Exclusive items	any
+explorers	413	N-Stone	Exclusive items	any
+explorers	414	O-Stone	Exclusive items	any
+explorers	415	P-Stone	Exclusive items	any
+explorers	416	Q-Stone	Exclusive items	any
+explorers	417	R-Stone	Exclusive items	any
+explorers	418	S-Stone	Exclusive items	any
+explorers	419	T-Stone	Exclusive items	any
+explorers	420	U-Stone	Exclusive items	any
+explorers	421	V-Stone	Exclusive items	any
+explorers	422	W-Stone	Exclusive items	any
+explorers	423	X-Stone	Exclusive items	any
+explorers	424	Y-Stone	Exclusive items	any
+explorers	425	Z-Stone	Exclusive items	any
+explorers	426	!-Stone	Exclusive items	any
+explorers	427	?-Stone	Exclusive items	any
+explorers	428	Silver Bow	Exclusive items	any
+explorers	429	Brown Bow	Exclusive items	any
+explorers	430	Red Bow	Exclusive items	any
+explorers	431	Pink Bow	Exclusive items	any
+explorers	432	Orange Bow	Exclusive items	any
+explorers	433	Yellow Bow	Exclusive items	any
+explorers	434	Lime Bow	Exclusive items	any
+explorers	435	Green Bow	Exclusive items	any
+explorers	436	Viridian Bow	Exclusive items	any
+explorers	437	Minty Bow	Exclusive items	any
+explorers	438	Sky Blue Bow	Exclusive items	any
+explorers	439	Blue Bow	Exclusive items	any
+explorers	440	Cobalt Bow	Exclusive items	any
+explorers	441	Purple Bow	Exclusive items	any
+explorers	442	Violet Bow	Exclusive items	any
+explorers	443	Fuchsia Bow	Exclusive items	any
+explorers	444	Prism Ruff	Exclusive items	any
+explorers	445	Aqua Collar	Exclusive items	any
+explorers	446	Volt Collar	Exclusive items	any
+explorers	447	Fire Collar	Exclusive items	any
+explorers	448	Light Collar	Exclusive items	any
+explorers	449	Dusk Collar	Exclusive items	any
+explorers	450	Virid Collar	Exclusive items	any
+explorers	451	Icy Collar	Exclusive items	any
+explorers	452	Pep Sash	Exclusive items	any
+explorers	453	Counter Ruff	Exclusive items	any
+explorers	454	Victory Belt	Exclusive items	any
+explorers	455	Power Bangle	Exclusive items	any
+explorers	456	Thundershard	Exclusive items	any
+explorers	457	Fallen Star	Exclusive items	any
+explorers	458	Fluff Dust	Exclusive items	any
+explorers	459	Egg Shard	Exclusive items	any
+explorers	460	Heroic Medal	Exclusive items	any
+explorers	461	Chic Shard	Exclusive items	any
+explorers	462	Yellow Jewel	Exclusive items	any
+explorers	463	Red Jewel	Exclusive items	any
+explorers	464	Blue Jewel	Exclusive items	any
+explorers	465	Laugh Dust	Exclusive items	any
+explorers	466	Guard Sand	Exclusive items	any
+explorers	467	Purple Jewel	Exclusive items	any
+explorers	468	White Jewel	Exclusive items	any
+explorers	469	Brave Dust	Exclusive items	any
+explorers	470	Heal Dew	Exclusive items	any
+explorers	471	Marine Cache	Exclusive items	any
+explorers	472	Freeze Veil	Exclusive items	any
+explorers	473	Thunder Veil	Exclusive items	any
+explorers	474	Fire Veil	Exclusive items	any
+explorers	475	Havoc Robe	Exclusive items	any
+explorers	476	Life Ring	Exclusive items	any
+explorers	477	Bolt Fang	Exclusive items	any
+explorers	478	Flare Fang	Exclusive items	any
+explorers	479	Aqua Mantle	Exclusive items	any
+explorers	480	Silver Veil	Exclusive items	any
+explorers	481	Rainbow Veil	Exclusive items	any
+explorers	482	Chrono Veil	Exclusive items	any
+explorers	483	Rock Sash	Exclusive items	any
+explorers	484	Ice Sash	Exclusive items	any
+explorers	485	Steel Sash	Exclusive items	any
+explorers	486	Heart Brooch	Exclusive items	any
+explorers	487	Eon Veil	Exclusive items	any
+explorers	488	Seabed Veil	Exclusive items	any
+explorers	489	Terra Ring	Exclusive items	any
+explorers	490	SkyHigh Veil	Exclusive items	any
+explorers	491	Wish Mantle	Exclusive items	any
+explorers	492	Revive Robe	Exclusive items	any
+explorers	493	Shadow Veil	Exclusive items	any
+explorers	494	Plasma Veil	Exclusive items	any
+explorers	495	Edify Robe	Exclusive items	any
+explorers	496	Charity Robe	Exclusive items	any
+explorers	497	Hope Robe	Exclusive items	any
+explorers	498	Time Shield	Exclusive items	any
+explorers	499	Air Blade	Exclusive items	any
+explorers	500	Searing Ring	Exclusive items	any
+explorers	501	Ancient Ring	Exclusive items	any
+explorers	502	Nether Veil	Exclusive items	any
+explorers	503	Lunar Veil	Exclusive items	any
+explorers	504	Tidal Cape	Exclusive items	any
+explorers	505	Eclipse Robe	Exclusive items	any
+explorers	506	White Silk	Exclusive items	any
+explorers	507	Normal Dust	Exclusive items	any
+explorers	508	White Gem	Exclusive items	any
+explorers	509	Joy Globe	Exclusive items	any
+explorers	510	Red Silk	Exclusive items	any
+explorers	511	Fire Dust	Exclusive items	any
+explorers	512	Fiery Gem	Exclusive items	any
+explorers	513	Fiery Globe	Exclusive items	any
+explorers	514	Blue Silk	Exclusive items	any
+explorers	515	Water Dust	Exclusive items	any
+explorers	516	Aqua Gem	Exclusive items	any
+explorers	517	Aqua Globe	Exclusive items	any
+explorers	518	Grass Silk	Exclusive items	any
+explorers	519	Grass Dust	Exclusive items	any
+explorers	520	Grass Gem	Exclusive items	any
+explorers	521	Soothe Globe	Exclusive items	any
+explorers	522	Yellow Silk	Exclusive items	any
+explorers	523	Thunder Dust	Exclusive items	any
+explorers	524	Thunder Gem	Exclusive items	any
+explorers	525	Volt Globe	Exclusive items	any
+explorers	526	Clear Silk	Exclusive items	any
+explorers	527	Icy Dust	Exclusive items	any
+explorers	528	Icy Gem	Exclusive items	any
+explorers	529	Icy Globe	Exclusive items	any
+explorers	530	Orange Silk	Exclusive items	any
+explorers	531	Courage Dust	Exclusive items	any
+explorers	532	Fight Gem	Exclusive items	any
+explorers	533	Power Globe	Exclusive items	any
+explorers	534	Pink Silk	Exclusive items	any
+explorers	535	Poison Dust	Exclusive items	any
+explorers	536	Poison Gem	Exclusive items	any
+explorers	537	Poison Globe	Exclusive items	any
+explorers	538	Brown Silk	Exclusive items	any
+explorers	539	Ground Dust	Exclusive items	any
+explorers	540	Earth Gem	Exclusive items	any
+explorers	541	Terra Globe	Exclusive items	any
+explorers	542	Sky Silk	Exclusive items	any
+explorers	543	Sky Dust	Exclusive items	any
+explorers	544	Sky Gem	Exclusive items	any
+explorers	545	Sky Globe	Exclusive items	any
+explorers	546	Gold Silk	Exclusive items	any
+explorers	547	Psyche Dust	Exclusive items	any
+explorers	548	Psyche Gem	Exclusive items	any
+explorers	549	Psyche Globe	Exclusive items	any
+explorers	550	Green Silk	Exclusive items	any
+explorers	551	Wonder Dust	Exclusive items	any
+explorers	552	Guard Gem	Exclusive items	any
+explorers	553	Defend Globe	Exclusive items	any
+explorers	554	Gray Silk	Exclusive items	any
+explorers	555	Rock Dust	Exclusive items	any
+explorers	556	Stone Gem	Exclusive items	any
+explorers	557	Rock Globe	Exclusive items	any
+explorers	558	Purple Silk	Exclusive items	any
+explorers	559	Shady Dust	Exclusive items	any
+explorers	560	Shadow Gem	Exclusive items	any
+explorers	561	Nether Globe	Exclusive items	any
+explorers	562	Royal Silk	Exclusive items	any
+explorers	563	Dragon Dust	Exclusive items	any
+explorers	564	Dragon Gem	Exclusive items	any
+explorers	565	Dragon Globe	Exclusive items	any
+explorers	566	Black Silk	Exclusive items	any
+explorers	567	Dark Dust	Exclusive items	any
+explorers	568	Dark Gem	Exclusive items	any
+explorers	569	Dusk Globe	Exclusive items	any
+explorers	570	Iron Silk	Exclusive items	any
+explorers	571	Steel Dust	Exclusive items	any
+explorers	572	Metal Gem	Exclusive items	any
+explorers	573	Steel Globe	Exclusive items	any
+explorers	574	Bulba-Claw	Exclusive items	any
+explorers	575	Bulba-Fang	Exclusive items	any
+explorers	576	Grass-Guard	Exclusive items	any
+explorers	577	Leafy Tie	Exclusive items	any
+explorers	578	Ivy-Claw	Exclusive items	any
+explorers	579	Ivy-Fang	Exclusive items	any
+explorers	580	Ivy-Crest	Exclusive items	any
+explorers	581	Plant Torc	Exclusive items	any
+explorers	582	Venus-Claw	Exclusive items	any
+explorers	583	Venus-Fang	Exclusive items	any
+explorers	584	Venus-Seal	Exclusive items	any
+explorers	585	Solar Sash	Exclusive items	any
+explorers	586	Char-Claw	Exclusive items	any
+explorers	587	Char-Fang	Exclusive items	any
+explorers	588	Fiery Heart	Exclusive items	any
+explorers	589	Heat Armlet	Exclusive items	any
+explorers	590	Charme-Claw	Exclusive items	any
+explorers	591	Charme-Fang	Exclusive items	any
+explorers	592	Charme-Crest	Exclusive items	any
+explorers	593	Kindle Scarf	Exclusive items	any
+explorers	594	Chariz-Claw	Exclusive items	any
+explorers	595	Chariz-Fang	Exclusive items	any
+explorers	596	Chariz-Seal	Exclusive items	any
+explorers	597	Flame Bangle	Exclusive items	any
+explorers	598	Squirt-Foam	Exclusive items	any
+explorers	599	Squirt-Card	Exclusive items	any
+explorers	600	Water-Guard	Exclusive items	any
+explorers	601	Aqua Tie	Exclusive items	any
+explorers	602	Wartor-Claw	Exclusive items	any
+explorers	603	Wartor-Fang	Exclusive items	any
+explorers	604	Wartor-Crest	Exclusive items	any
+explorers	605	BubbleBangle	Exclusive items	any
+explorers	606	Blasto-Claw	Exclusive items	any
+explorers	607	Blasto-Card	Exclusive items	any
+explorers	608	Blasto-Seal	Exclusive items	any
+explorers	609	Hydro Band	Exclusive items	any
+explorers	610	Pichu Hair	Exclusive items	any
+explorers	611	Pichu Card	Exclusive items	any
+explorers	612	Express Tag	Exclusive items	any
+explorers	613	Shocker Cape	Exclusive items	any
+explorers	614	Pikachu Hair	Exclusive items	any
+explorers	615	Pikachu Card	Exclusive items	any
+explorers	616	Volt Charm	Exclusive items	any
+explorers	617	Volt Torc	Exclusive items	any
+explorers	618	Raichu Hair	Exclusive items	any
+explorers	619	Raichu Card	Exclusive items	any
+explorers	620	Raichu Crest	Exclusive items	any
+explorers	621	Zapper Scarf	Exclusive items	any
+explorers	622	Meowth Claw	Exclusive items	any
+explorers	623	Meowth Fang	Exclusive items	any
+explorers	624	Coin Charm	Exclusive items	any
+explorers	625	Bling Ruff	Exclusive items	any
+explorers	626	Persian Claw	Exclusive items	any
+explorers	627	Persian Fang	Exclusive items	any
+explorers	628	Insight Rock	Exclusive items	any
+explorers	629	Noble Scarf	Exclusive items	any
+explorers	630	Chiko-Claw	Exclusive items	any
+explorers	631	Chiko-Card	Exclusive items	any
+explorers	632	Dawn Jewel	Exclusive items	any
+explorers	633	Fresh Bow	Exclusive items	any
+explorers	634	Bayleef Claw	Exclusive items	any
+explorers	635	Bayleef Card	Exclusive items	any
+explorers	636	Bayleef Seal	Exclusive items	any
+explorers	637	Spice Bow	Exclusive items	any
+explorers	638	Megani-Claw	Exclusive items	any
+explorers	639	Megani-Card	Exclusive items	any
+explorers	640	Shiny Charm	Exclusive items	any
+explorers	641	Bright Veil	Exclusive items	any
+explorers	642	Cynda-Hair	Exclusive items	any
+explorers	643	Cynda-Claw	Exclusive items	any
+explorers	644	Blazing Rock	Exclusive items	any
+explorers	645	Storm Sash	Exclusive items	any
+explorers	646	Quila-Hair	Exclusive items	any
+explorers	647	Quila-Card	Exclusive items	any
+explorers	648	Quila-Crest	Exclusive items	any
+explorers	649	Volcano Torc	Exclusive items	any
+explorers	650	Typhlo-Gasp	Exclusive items	any
+explorers	651	Typhlo-Fang	Exclusive items	any
+explorers	652	Typhlo-Seal	Exclusive items	any
+explorers	653	Blast Bangle	Exclusive items	any
+explorers	654	Totodi-Dew	Exclusive items	any
+explorers	655	Totodi-Fang	Exclusive items	any
+explorers	656	Water Heart	Exclusive items	any
+explorers	657	Wash Bow	Exclusive items	any
+explorers	658	Croco-Fang	Exclusive items	any
+explorers	659	Croco-Card	Exclusive items	any
+explorers	660	Swirl Rock	Exclusive items	any
+explorers	661	Anger Scarf	Exclusive items	any
+explorers	662	Feral-Claw	Exclusive items	any
+explorers	663	Feral-Fang	Exclusive items	any
+explorers	664	Feral-Crest	Exclusive items	any
+explorers	665	Hydro Jaw	Exclusive items	any
+explorers	666	Treeck-Thorn	Exclusive items	any
+explorers	667	Treeck-Card	Exclusive items	any
+explorers	668	Forest Ore	Exclusive items	any
+explorers	669	Guard Ring	Exclusive items	any
+explorers	670	Grovy-Shoot	Exclusive items	any
+explorers	671	Grovy-Card	Exclusive items	any
+explorers	672	Jungle-Tag	Exclusive items	any
+explorers	673	Grass Blade	Exclusive items	any
+explorers	674	Scept-Claw	Exclusive items	any
+explorers	675	Scept-Card	Exclusive items	any
+explorers	676	Scept-Seal	Exclusive items	any
+explorers	677	Drain Bangle	Exclusive items	any
+explorers	678	Torchic Hair	Exclusive items	any
+explorers	679	Torchic Card	Exclusive items	any
+explorers	680	Hot Pebble	Exclusive items	any
+explorers	681	Fire Cape	Exclusive items	any
+explorers	682	Combus-Sweat	Exclusive items	any
+explorers	683	Combus-Claw	Exclusive items	any
+explorers	684	Charge Tag	Exclusive items	any
+explorers	685	Gutsy Band	Exclusive items	any
+explorers	686	Blazi-Claw	Exclusive items	any
+explorers	687	Blazi-Card	Exclusive items	any
+explorers	688	Blazi-Seal	Exclusive items	any
+explorers	689	Blaze Torc	Exclusive items	any
+explorers	690	Mudkip Mud	Exclusive items	any
+explorers	691	Mudkip Card	Exclusive items	any
+explorers	692	Mud Jewel	Exclusive items	any
+explorers	693	Speed Scarf	Exclusive items	any
+explorers	694	Marsh-Mud	Exclusive items	any
+explorers	695	Marsh-Card	Exclusive items	any
+explorers	696	Marsh-Crest	Exclusive items	any
+explorers	697	Marsh Torc	Exclusive items	any
+explorers	698	Swamp-Mud	Exclusive items	any
+explorers	699	Swamp-Card	Exclusive items	any
+explorers	700	Swamp-Seal	Exclusive items	any
+explorers	701	Swamp Bangle	Exclusive items	any
+explorers	702	Skitty Fang	Exclusive items	any
+explorers	703	Skitty Card	Exclusive items	any
+explorers	704	Smile Pebble	Exclusive items	any
+explorers	705	Heal Pendant	Exclusive items	any
+explorers	706	Delcat-Hair	Exclusive items	any
+explorers	707	Delcat-Fang	Exclusive items	any
+explorers	708	Prim Pebble	Exclusive items	any
+explorers	709	Guard Collar	Exclusive items	any
+explorers	710	Lucky Leaf	Exclusive items	any
+explorers	711	Turtwig Card	Exclusive items	any
+explorers	712	Sprout Rock	Exclusive items	any
+explorers	713	Leafy Hat	Exclusive items	any
+explorers	714	Grotle Twig	Exclusive items	any
+explorers	715	Grotle Claw	Exclusive items	any
+explorers	716	Grotle Crest	Exclusive items	any
+explorers	717	Woody Scarf	Exclusive items	any
+explorers	718	Tort-Claw	Exclusive items	any
+explorers	719	Tort-Horn	Exclusive items	any
+explorers	720	Tort-Seal	Exclusive items	any
+explorers	721	Forest Torc	Exclusive items	any
+explorers	722	Chim-Hair	Exclusive items	any
+explorers	723	Chim-Fang	Exclusive items	any
+explorers	724	Nimble Charm	Exclusive items	any
+explorers	725	Ember Cap	Exclusive items	any
+explorers	726	Monfer-Hair	Exclusive items	any
+explorers	727	Monfer-Fang	Exclusive items	any
+explorers	728	Monfer-Crest	Exclusive items	any
+explorers	729	Burst Sash	Exclusive items	any
+explorers	730	Infern-Hair	Exclusive items	any
+explorers	731	Infern-Fang	Exclusive items	any
+explorers	732	Infern-Seal	Exclusive items	any
+explorers	733	Blazing Ruff	Exclusive items	any
+explorers	734	Piplup Foam	Exclusive items	any
+explorers	735	Piplup Card	Exclusive items	any
+explorers	736	Sea Ore	Exclusive items	any
+explorers	737	Water Cape	Exclusive items	any
+explorers	738	Prin-Foam	Exclusive items	any
+explorers	739	Prin-Card	Exclusive items	any
+explorers	740	Prin-Crest	Exclusive items	any
+explorers	741	Aqua Blade	Exclusive items	any
+explorers	742	Empol-Claw	Exclusive items	any
+explorers	743	Empol-Horn	Exclusive items	any
+explorers	744	Empol-Seal	Exclusive items	any
+explorers	745	Marine Crown	Exclusive items	any
+explorers	746	Munch-Drool	Exclusive items	any
+explorers	747	Munch-Claw	Exclusive items	any
+explorers	748	Tummy Charm	Exclusive items	any
+explorers	749	Glutton Cape	Exclusive items	any
+explorers	750	Snorlax Gasp	Exclusive items	any
+explorers	751	Snorlax Fang	Exclusive items	any
+explorers	752	Valor Charm	Exclusive items	any
+explorers	753	Glee Scarf	Exclusive items	any
+explorers	754	Scyther Fang	Exclusive items	any
+explorers	755	Scyther Card	Exclusive items	any
+explorers	756	Ambush Rock	Exclusive items	any
+explorers	757	Strike Ruff	Exclusive items	any
+explorers	758	Scizor Wing	Exclusive items	any
+explorers	759	Scizor Card	Exclusive items	any
+explorers	760	Steel Charm	Exclusive items	any
+explorers	761	Red Armlet	Exclusive items	any
+explorers	762	Lapras Song	Exclusive items	any
+explorers	763	Lapras Card	Exclusive items	any
+explorers	764	Wavy Charm	Exclusive items	any
+explorers	765	Mystic Scarf	Exclusive items	any
+explorers	766	Eevee Tail	Exclusive items	any
+explorers	767	Eevee Card	Exclusive items	any
+explorers	768	Evolve Charm	Exclusive items	any
+explorers	769	Eevee	Exclusive items	sky
+explorers	770	Cleffa Dew	Exclusive items	any
+explorers	771	Cleffa Card	Exclusive items	any
+explorers	772	Starry Ore	Exclusive items	any
+explorers	773	Comet Ring	Exclusive items	any
+explorers	774	Clef-Claw	Exclusive items	any
+explorers	775	Clef-Fang	Exclusive items	any
+explorers	776	Moon Jewel	Exclusive items	any
+explorers	777	Moon Scarf	Exclusive items	any
+explorers	778	Clefa-Claw	Exclusive items	any
+explorers	779	Clefa-Card	Exclusive items	any
+explorers	780	Moon Rock	Exclusive items	any
+explorers	781	Fairy Bow	Exclusive items	any
+explorers	782	Iggly-Dew	Exclusive items	any
+explorers	783	Iggly-Card	Exclusive items	any
+explorers	784	Bouncy Charm	Exclusive items	any
+explorers	785	Pretty Bow	Exclusive items	any
+explorers	786	Jiggly-Song	Exclusive items	any
+explorers	787	Jiggly-Card	Exclusive items	any
+explorers	788	Slumber Rock	Exclusive items	any
+explorers	789	Snooze Ring	Exclusive items	any
+explorers	790	Wiggly-Hair	Exclusive items	any
+explorers	791	Wiggly-Card	Exclusive items	any
+explorers	792	Buddy Rock	Exclusive items	any
+explorers	793	Friend Torc	Exclusive items	any
+explorers	794	Togepi Dew	Exclusive items	any
+explorers	795	Togepi Card	Exclusive items	any
+explorers	796	Pure Heart	Exclusive items	any
+explorers	797	Angel Scarf	Exclusive items	any
+explorers	798	Togetic Wing	Exclusive items	any
+explorers	799	Togetic Card	Exclusive items	any
+explorers	800	Happy Rock	Exclusive items	any
+explorers	801	Luck Brooch	Exclusive items	any
+explorers	802	Togek-Wing	Exclusive items	any
+explorers	803	Togek-Card	Exclusive items	any
+explorers	804	Ovation Rock	Exclusive items	any
+explorers	805	Glitter Robe	Exclusive items	any
+explorers	806	Sneasel Claw	Exclusive items	any
+explorers	807	Sneasel Card	Exclusive items	any
+explorers	808	Dusk Jewel	Exclusive items	any
+explorers	809	Cruel Ring	Exclusive items	any
+explorers	810	Weavile Claw	Exclusive items	any
+explorers	811	Weavile Fang	Exclusive items	any
+explorers	812	Vile Tag	Exclusive items	any
+explorers	813	Ruin Armlet	Exclusive items	any
+explorers	814	Teddi-Claw	Exclusive items	any
+explorers	815	Teddi-Card	Exclusive items	any
+explorers	816	Honey Rock	Exclusive items	any
+explorers	817	Heal Scarf	Exclusive items	any
+explorers	818	Ursa-Claw	Exclusive items	any
+explorers	819	Ursa-Fang	Exclusive items	any
+explorers	820	Calming Rock	Exclusive items	any
+explorers	821	Hiber Scarf	Exclusive items	any
+explorers	822	Tyro-Sweat	Exclusive items	any
+explorers	823	Tyro-Card	Exclusive items	any
+explorers	824	Muscle Charm	Exclusive items	any
+explorers	825	Tyrogue	Exclusive items	sky
+explorers	826	Smooch-Song	Exclusive items	any
+explorers	827	Smooch-Card	Exclusive items	any
+explorers	828	Kiss Charm	Exclusive items	any
+explorers	829	Heart Tiara	Exclusive items	any
+explorers	830	Jynx Song	Exclusive items	any
+explorers	831	Jynx Card	Exclusive items	any
+explorers	832	Frozen Ore	Exclusive items	any
+explorers	833	Ruin Scarf	Exclusive items	any
+explorers	834	Elekid Claw	Exclusive items	any
+explorers	835	Elekid Card	Exclusive items	any
+explorers	836	Jolt Charm	Exclusive items	any
+explorers	837	Current Ring	Exclusive items	any
+explorers	838	Electa-Claw	Exclusive items	any
+explorers	839	Electa-Fang	Exclusive items	any
+explorers	840	Charge Seal	Exclusive items	any
+explorers	841	Volt Bangle	Exclusive items	any
+explorers	842	Electi-Claw	Exclusive items	any
+explorers	843	Electi-Card	Exclusive items	any
+explorers	844	Voltaic Rock	Exclusive items	any
+explorers	845	Voltaic Band	Exclusive items	any
+explorers	846	Magby Claw	Exclusive items	any
+explorers	847	Magby Card	Exclusive items	any
+explorers	848	Ember Jewel	Exclusive items	any
+explorers	849	Coal Ring	Exclusive items	any
+explorers	850	Magmar Claw	Exclusive items	any
+explorers	851	Magmar Card	Exclusive items	any
+explorers	852	Erupt Ore	Exclusive items	any
+explorers	853	Magma Scarf	Exclusive items	any
+explorers	854	Magmor-Claw	Exclusive items	any
+explorers	855	Magmor-Card	Exclusive items	any
+explorers	856	Vulcan Rock	Exclusive items	any
+explorers	857	Burning Torc	Exclusive items	any
+explorers	858	Azuri-Dew	Exclusive items	any
+explorers	859	Azuri-Card	Exclusive items	any
+explorers	860	Fount Charm	Exclusive items	any
+explorers	861	Water Float	Exclusive items	any
+explorers	862	Marill Dew	Exclusive items	any
+explorers	863	Marill Card	Exclusive items	any
+explorers	864	Surfer Rock	Exclusive items	any
+explorers	865	Brine Scarf	Exclusive items	any
+explorers	866	Azuma-Dew	Exclusive items	any
+explorers	867	Azuma-Card	Exclusive items	any
+explorers	868	Stream Charm	Exclusive items	any
+explorers	869	Dotted Scarf	Exclusive items	any
+explorers	870	Plusle Tail	Exclusive items	any
+explorers	871	Plusle Card	Exclusive items	any
+explorers	872	Cheer Rock	Exclusive items	any
+explorers	873	Pulse Bow	Exclusive items	any
+explorers	874	Minun Tail	Exclusive items	any
+explorers	875	Minun Card	Exclusive items	any
+explorers	876	Volt Heart	Exclusive items	any
+explorers	877	Spark Tie	Exclusive items	any
+explorers	878	Cast-Dew	Exclusive items	any
+explorers	879	Cast-Card	Exclusive items	any
+explorers	880	Cloud Rock	Exclusive items	any
+explorers	881	Weather Cape	Exclusive items	any
+explorers	882	Wynaut Tail	Exclusive items	any
+explorers	883	Wynaut Card	Exclusive items	any
+explorers	884	Grin Charm	Exclusive items	any
+explorers	885	Cheery Scarf	Exclusive items	any
+explorers	886	Wobbu-Sweat	Exclusive items	any
+explorers	887	Wobbu-Card	Exclusive items	any
+explorers	888	Endure Rock	Exclusive items	any
+explorers	889	Suffer Scarf	Exclusive items	any
+explorers	890	Bidoof Tooth	Exclusive items	any
+explorers	891	Bidoof Card	Exclusive items	any
+explorers	892	Fall Charm	Exclusive items	any
+explorers	893	Stolid Scarf	Exclusive items	any
+explorers	894	Biba-Tooth	Exclusive items	any
+explorers	895	Biba-Card	Exclusive items	any
+explorers	896	River Charm	Exclusive items	any
+explorers	897	Dam Scarf	Exclusive items	any
+explorers	898	Shinx Claw	Exclusive items	any
+explorers	899	Shinx Fang	Exclusive items	any
+explorers	900	Flash Tag	Exclusive items	any
+explorers	901	Energy Scarf	Exclusive items	any
+explorers	902	Luxio Claw	Exclusive items	any
+explorers	903	Luxio Fang	Exclusive items	any
+explorers	904	Spark Tag	Exclusive items	any
+explorers	905	Spark Scarf	Exclusive items	any
+explorers	906	Luxray Claw	Exclusive items	any
+explorers	907	Luxray Fang	Exclusive items	any
+explorers	908	Glare Tag	Exclusive items	any
+explorers	909	Glare Sash	Exclusive items	any
+explorers	910	Pachi-Tooth	Exclusive items	any
+explorers	911	Pachi-Card	Exclusive items	any
+explorers	912	Rouse Charm	Exclusive items	any
+explorers	913	Miracle Bow	Exclusive items	any
+explorers	914	Buizel Fang	Exclusive items	any
+explorers	915	Buizel Card	Exclusive items	any
+explorers	916	Swimmer Rock	Exclusive items	any
+explorers	917	Screw Torc	Exclusive items	any
+explorers	918	Float-Fang	Exclusive items	any
+explorers	919	Float-Card	Exclusive items	any
+explorers	920	Rescue Rock	Exclusive items	any
+explorers	921	Float Aid	Exclusive items	any
+explorers	922	Drifloo-Gasp	Exclusive items	any
+explorers	923	Drifloo-Card	Exclusive items	any
+explorers	924	Wind Heart	Exclusive items	any
+explorers	925	Draft Ring	Exclusive items	any
+explorers	926	Drifbli-Gasp	Exclusive items	any
+explorers	927	Drifbli-Card	Exclusive items	any
+explorers	928	Easy Charm	Exclusive items	any
+explorers	929	Breeze Scarf	Exclusive items	any
+explorers	930	Cherubi Seed	Exclusive items	any
+explorers	931	Cherubi Card	Exclusive items	any
+explorers	932	Cute Ore	Exclusive items	any
+explorers	933	Charm Bow	Exclusive items	any
+explorers	934	Cherrim Dew	Exclusive items	any
+explorers	935	Cherrim Card	Exclusive items	any
+explorers	936	Sweet Aroma	Exclusive items	any
+explorers	937	Petal Dress	Exclusive items	any
+explorers	938	Bonsly Dew	Exclusive items	any
+explorers	939	Bonsly Card	Exclusive items	any
+explorers	940	Arid Tag	Exclusive items	any
+explorers	941	Teary Cape	Exclusive items	any
+explorers	942	Sudo-Sweat	Exclusive items	any
+explorers	943	Sudo-Card	Exclusive items	any
+explorers	944	Drain Rock	Exclusive items	any
+explorers	945	Fake Torc	Exclusive items	any
+explorers	946	Junior Beam	Exclusive items	any
+explorers	947	Junior Card	Exclusive items	any
+explorers	948	Mimic Pebble	Exclusive items	any
+explorers	949	Copy Mask	Exclusive items	any
+explorers	950	Mime Key	Exclusive items	any
+explorers	951	Mime Card	Exclusive items	any
+explorers	952	Bulwark Rock	Exclusive items	any
+explorers	953	Barrier Bow	Exclusive items	any
+explorers	954	Happiny Dew	Exclusive items	any
+explorers	955	Happiny Card	Exclusive items	any
+explorers	956	Play Tag	Exclusive items	any
+explorers	957	Nurture Cape	Exclusive items	any
+explorers	958	Chansey Song	Exclusive items	any
+explorers	959	Chansey Card	Exclusive items	any
+explorers	960	Lucky Charm	Exclusive items	any
+explorers	961	Lucky Scarf	Exclusive items	any
+explorers	962	Blissey Song	Exclusive items	any
+explorers	963	Blissey Card	Exclusive items	any
+explorers	964	Amity Rock	Exclusive items	any
+explorers	965	Faith Ring	Exclusive items	any
+explorers	966	Gible Fang	Exclusive items	any
+explorers	967	Gible Card	Exclusive items	any
+explorers	968	Dragon Jewel	Exclusive items	any
+explorers	969	Dragon Tie	Exclusive items	any
+explorers	970	Gabite Claw	Exclusive items	any
+explorers	971	Gabite Fang	Exclusive items	any
+explorers	972	Star Rock	Exclusive items	any
+explorers	973	Meteor Torc	Exclusive items	any
+explorers	974	Gar-Claw	Exclusive items	any
+explorers	975	Gar-Fang	Exclusive items	any
+explorers	976	Speed Tag	Exclusive items	any
+explorers	977	Mach Scarf	Exclusive items	any
+explorers	978	Riolu Tail	Exclusive items	any
+explorers	979	Riolu Card	Exclusive items	any
+explorers	980	Valiant Rock	Exclusive items	any
+explorers	981	Emit Ring	Exclusive items	any
+explorers	982	Lucario Fang	Exclusive items	any
+explorers	983	Lucario Card	Exclusive items	any
+explorers	984	Pledge Rock	Exclusive items	any
+explorers	985	Ravage Ring	Exclusive items	any
+explorers	986	Mantyke Beam	Exclusive items	any
+explorers	987	Mantyke Card	Exclusive items	any
+explorers	988	Waft Rock	Exclusive items	any
+explorers	989	Ocean Bow	Exclusive items	any
+explorers	990	Mantine Foam	Exclusive items	any
+explorers	991	Mantine Card	Exclusive items	any
+explorers	992	Sunset Rock	Exclusive items	any
+explorers	993	Horizon Bow	Exclusive items	any
+explorers	994	Phione Song	Exclusive items	any
+explorers	995	Phione Card	Exclusive items	any
+explorers	996	Wave Jewel	Exclusive items	any
+explorers	997	Ripple Cape	Exclusive items	any
+explorers	998	Vulpix Tail	Exclusive items	sky
+explorers	999	Vulpix Card	Exclusive items	sky
+explorers	1000	Vulpix Tag	Exclusive items	sky
+explorers	1001	Glowing Bow	Exclusive items	sky
+explorers	1002	Nine-Hair	Exclusive items	sky
+explorers	1003	Nine-Card	Exclusive items	sky
+explorers	1004	Nine-Seal	Exclusive items	sky
+explorers	1005	Afire Collar	Exclusive items	sky
+explorers	1006	Phanpy Claw	Exclusive items	sky
+explorers	1007	Phanpy Card	Exclusive items	sky
+explorers	1008	Phanpy Tag	Exclusive items	sky
+explorers	1009	Value Ruff	Exclusive items	sky
+explorers	1010	Donphan Fang	Exclusive items	sky
+explorers	1011	Donphan Card	Exclusive items	sky
+explorers	1012	Don-Crest	Exclusive items	sky
+explorers	1013	Armor Scarf	Exclusive items	sky
+explorers	1014	Cater-Belt	Exclusive items	sky
+explorers	1015	Defense Bow	Exclusive items	sky
+explorers	1016	Glittery Bow	Exclusive items	sky
+explorers	1017	Weedle Bow	Exclusive items	sky
+explorers	1018	Kakuna Scarf	Exclusive items	sky
+explorers	1019	Charge Scarf	Exclusive items	sky
+explorers	1020	Pidgey Bow	Exclusive items	sky
+explorers	1021	Pidgeo-Scarf	Exclusive items	sky
+explorers	1022	Pidgeot Torc	Exclusive items	sky
+explorers	1023	Ratta-Scarf	Exclusive items	sky
+explorers	1024	Overcome Bow	Exclusive items	sky
+explorers	1025	Quirky Bow	Exclusive items	sky
+explorers	1026	Wing Scarf	Exclusive items	sky
+explorers	1027	Leash Bow	Exclusive items	sky
+explorers	1028	Shock Ruff	Exclusive items	sky
+explorers	1029	Sand-Scarf	Exclusive items	sky
+explorers	1030	Sandy Torc	Exclusive items	sky
+explorers	1031	Pointy Scarf	Exclusive items	sky
+explorers	1032	Return Scarf	Exclusive items	sky
+explorers	1033	Impact Torc	Exclusive items	sky
+explorers	1034	Halve Scarf	Exclusive items	sky
+explorers	1035	Thorny Scarf	Exclusive items	sky
+explorers	1036	King Sash	Exclusive items	sky
+explorers	1037	Dodge Bow	Exclusive items	sky
+explorers	1038	Absorb Scarf	Exclusive items	sky
+explorers	1039	Odd Bow	Exclusive items	sky
+explorers	1040	Guard Hat	Exclusive items	sky
+explorers	1041	Aroma Scarf	Exclusive items	sky
+explorers	1042	Moving Scarf	Exclusive items	sky
+explorers	1043	Firm Hat	Exclusive items	sky
+explorers	1044	Gaze Goggles	Exclusive items	sky
+explorers	1045	Venomoth Bow	Exclusive items	sky
+explorers	1046	Diglett Hat	Exclusive items	sky
+explorers	1047	Dugtrio Bow	Exclusive items	sky
+explorers	1048	Psyduck Hat	Exclusive items	sky
+explorers	1049	Paddle Scarf	Exclusive items	sky
+explorers	1050	Mankey Torc	Exclusive items	sky
+explorers	1051	Nullify Belt	Exclusive items	sky
+explorers	1052	Growl-Scarf	Exclusive items	sky
+explorers	1053	Legend Bow	Exclusive items	sky
+explorers	1054	Damp Bow	Exclusive items	sky
+explorers	1055	Poli-Bow	Exclusive items	sky
+explorers	1056	Bold Belt	Exclusive items	sky
+explorers	1057	Predict Torc	Exclusive items	sky
+explorers	1058	Psychic Torc	Exclusive items	sky
+explorers	1059	Sparkle Ruff	Exclusive items	sky
+explorers	1060	Impish Band	Exclusive items	sky
+explorers	1061	Strong Belt	Exclusive items	sky
+explorers	1062	Machamp Belt	Exclusive items	sky
+explorers	1063	Bell-Bow	Exclusive items	sky
+explorers	1064	Digest Scarf	Exclusive items	sky
+explorers	1065	Victree-Torc	Exclusive items	sky
+explorers	1066	Tangle Bow	Exclusive items	sky
+explorers	1067	Tenta-Cape	Exclusive items	sky
+explorers	1068	Geodude Torc	Exclusive items	sky
+explorers	1069	Rocky Torc	Exclusive items	sky
+explorers	1070	Rugged Sash	Exclusive items	sky
+explorers	1071	Heated Bow	Exclusive items	sky
+explorers	1072	Sunlight Bow	Exclusive items	sky
+explorers	1073	Slowpoke Hat	Exclusive items	sky
+explorers	1074	Slow-Scarf	Exclusive items	sky
+explorers	1075	Magne-Torc	Exclusive items	sky
+explorers	1076	Magneton Bow	Exclusive items	sky
+explorers	1077	Bullseye Bow	Exclusive items	sky
+explorers	1078	Buddy Torc	Exclusive items	sky
+explorers	1079	Fight Torc	Exclusive items	sky
+explorers	1080	Gentle Bow	Exclusive items	sky
+explorers	1081	North Torc	Exclusive items	sky
+explorers	1082	Grimy Scarf	Exclusive items	sky
+explorers	1083	Slimy Bow	Exclusive items	sky
+explorers	1084	Shell-Torc	Exclusive items	sky
+explorers	1085	Cover Armor	Exclusive items	sky
+explorers	1086	Gastly Veil	Exclusive items	sky
+explorers	1087	Slip Scarf	Exclusive items	sky
+explorers	1088	Sunglasses	Exclusive items	sky
+explorers	1089	Trust Brooch	Exclusive items	sky
+explorers	1090	Drowzee Tie	Exclusive items	sky
+explorers	1091	Dream Coin	Exclusive items	sky
+explorers	1092	Krabby Bow	Exclusive items	sky
+explorers	1093	Super Sash	Exclusive items	sky
+explorers	1094	Ball Scarf	Exclusive items	sky
+explorers	1095	Electro-Bow	Exclusive items	sky
+explorers	1096	Repel Scarf	Exclusive items	sky
+explorers	1097	Exeggu-Sash	Exclusive items	sky
+explorers	1098	Cubone Scarf	Exclusive items	sky
+explorers	1099	Marowak Torc	Exclusive items	sky
+explorers	1100	Licky Scarf	Exclusive items	sky
+explorers	1101	Koffing Bow	Exclusive items	sky
+explorers	1102	Weez-Scarf	Exclusive items	sky
+explorers	1103	Solid Shield	Exclusive items	sky
+explorers	1104	Pierce Drill	Exclusive items	sky
+explorers	1105	Sticky Bow	Exclusive items	sky
+explorers	1106	Kang-Apron	Exclusive items	sky
+explorers	1107	Horsea Bow	Exclusive items	sky
+explorers	1108	Swirl Scarf	Exclusive items	sky
+explorers	1109	Goldeen Bow	Exclusive items	sky
+explorers	1110	Seaking Bow	Exclusive items	sky
+explorers	1111	Recover Torc	Exclusive items	sky
+explorers	1112	Starmie Belt	Exclusive items	sky
+explorers	1113	Pinsir Sash	Exclusive items	sky
+explorers	1114	Rushing Bow	Exclusive items	sky
+explorers	1115	Magikarp Bow	Exclusive items	sky
+explorers	1116	Tempest Sash	Exclusive items	sky
+explorers	1117	Ditto Torc	Exclusive items	sky
+explorers	1118	AI Brooch	Exclusive items	sky
+explorers	1119	Spike Brooch	Exclusive items	sky
+explorers	1120	Aged Scarf	Exclusive items	sky
+explorers	1121	Kabuto Hat	Exclusive items	sky
+explorers	1122	Kabu-Torc	Exclusive items	sky
+explorers	1123	Old Brooch	Exclusive items	sky
+explorers	1124	Dragon Sash	Exclusive items	sky
+explorers	1125	Aloft Mantle	Exclusive items	sky
+explorers	1126	Mirage Cape	Exclusive items	sky
+explorers	1127	Sentret Ruff	Exclusive items	sky
+explorers	1128	Body Collar	Exclusive items	sky
+explorers	1129	Expose Specs	Exclusive items	sky
+explorers	1130	Noctowl Torc	Exclusive items	sky
+explorers	1131	Morning Bow	Exclusive items	sky
+explorers	1132	Ledian Bow	Exclusive items	sky
+explorers	1133	Spina-Scarf	Exclusive items	sky
+explorers	1134	Ariados Bow	Exclusive items	sky
+explorers	1135	Slash Bow	Exclusive items	sky
+explorers	1136	Shine Torc	Exclusive items	sky
+explorers	1137	Lanturn Bow	Exclusive items	sky
+explorers	1138	Lively Scarf	Exclusive items	sky
+explorers	1139	Xatu Bow	Exclusive items	sky
+explorers	1140	Wool Bow	Exclusive items	sky
+explorers	1141	Fluffy Scarf	Exclusive items	sky
+explorers	1142	Sacred Scarf	Exclusive items	sky
+explorers	1143	Bright Tiara	Exclusive items	sky
+explorers	1144	Rain Crown	Exclusive items	sky
+explorers	1145	Zephyr Bow	Exclusive items	sky
+explorers	1146	Skip-Scarf	Exclusive items	sky
+explorers	1147	Cotton Torc	Exclusive items	sky
+explorers	1148	Revenge Ruff	Exclusive items	sky
+explorers	1149	Hasty Bow	Exclusive items	sky
+explorers	1150	Sun Scarf	Exclusive items	sky
+explorers	1151	Chitin Bow	Exclusive items	sky
+explorers	1152	Wooper Bow	Exclusive items	sky
+explorers	1153	Quag-Torc	Exclusive items	sky
+explorers	1154	Murkrow Hat	Exclusive items	sky
+explorers	1155	King Cap	Exclusive items	sky
+explorers	1156	Misdrea-Cape	Exclusive items	sky
+explorers	1157	Cryptic Sash	Exclusive items	sky
+explorers	1158	Reverse Bow	Exclusive items	sky
+explorers	1159	Robust Bow	Exclusive items	sky
+explorers	1160	Dense Poncho	Exclusive items	sky
+explorers	1161	Escape Scarf	Exclusive items	sky
+explorers	1162	Takeoff Ruff	Exclusive items	sky
+explorers	1163	Quartz Torc	Exclusive items	sky
+explorers	1164	Snub-Cape	Exclusive items	sky
+explorers	1165	Stern Sash	Exclusive items	sky
+explorers	1166	Qwilfish Bow	Exclusive items	sky
+explorers	1167	Shuckle Bow	Exclusive items	sky
+explorers	1168	Horn Torc	Exclusive items	sky
+explorers	1169	Lava Bow	Exclusive items	sky
+explorers	1170	Torrid Scarf	Exclusive items	sky
+explorers	1171	Frigid Bow	Exclusive items	sky
+explorers	1172	Frost Torc	Exclusive items	sky
+explorers	1173	Eager Brooch	Exclusive items	sky
+explorers	1174	Reach Bow	Exclusive items	sky
+explorers	1175	Psy Bow	Exclusive items	sky
+explorers	1176	Snow Brooch	Exclusive items	sky
+explorers	1177	Skar-Cape	Exclusive items	sky
+explorers	1178	Dark Choker	Exclusive items	sky
+explorers	1179	Pit Fang	Exclusive items	sky
+explorers	1180	Tornado Bow	Exclusive items	sky
+explorers	1181	Virtual Bow	Exclusive items	sky
+explorers	1182	Delusion Bow	Exclusive items	sky
+explorers	1183	Paint Scarf	Exclusive items	sky
+explorers	1184	Milky Scarf	Exclusive items	sky
+explorers	1185	Larvitar Bow	Exclusive items	sky
+explorers	1186	Pupita-Scarf	Exclusive items	sky
+explorers	1187	Crash Claw	Exclusive items	sky
+explorers	1188	Pooch-Collar	Exclusive items	sky
+explorers	1189	Dark Fang	Exclusive items	sky
+explorers	1190	Merry Scarf	Exclusive items	sky
+explorers	1191	Linoone Ruff	Exclusive items	sky
+explorers	1192	Wurmple Bow	Exclusive items	sky
+explorers	1193	Tough Scarf	Exclusive items	sky
+explorers	1194	Vivid Silk	Exclusive items	sky
+explorers	1195	Guard Bow	Exclusive items	sky
+explorers	1196	Dustox Bow	Exclusive items	sky
+explorers	1197	Kelp Hat	Exclusive items	sky
+explorers	1198	Jolly Scarf	Exclusive items	sky
+explorers	1199	Ludicolo Hat	Exclusive items	sky
+explorers	1200	Seedot Hat	Exclusive items	sky
+explorers	1201	Nuzleaf Bow	Exclusive items	sky
+explorers	1202	Shiftry Belt	Exclusive items	sky
+explorers	1203	Taillow Bow	Exclusive items	sky
+explorers	1204	Midair Scarf	Exclusive items	sky
+explorers	1205	Wingull Bow	Exclusive items	sky
+explorers	1206	Stock Scarf	Exclusive items	sky
+explorers	1207	Sensing Hat	Exclusive items	sky
+explorers	1208	Magical Bow	Exclusive items	sky
+explorers	1209	Caring Scarf	Exclusive items	sky
+explorers	1210	Bliss Scarf	Exclusive items	sky
+explorers	1211	Blocking Bow	Exclusive items	sky
+explorers	1212	Mobile Bow	Exclusive items	sky
+explorers	1213	Thwart Bow	Exclusive items	sky
+explorers	1214	Slak-Scarf	Exclusive items	sky
+explorers	1215	Vigor Sash	Exclusive items	sky
+explorers	1216	Lazy Ruff	Exclusive items	sky
+explorers	1217	Novice Scarf	Exclusive items	sky
+explorers	1218	Ninja Ruff	Exclusive items	sky
+explorers	1219	Awe Mantle	Exclusive items	sky
+explorers	1220	Good Earring	Exclusive items	sky
+explorers	1221	Nice Bangle	Exclusive items	sky
+explorers	1222	Great Torc	Exclusive items	sky
+explorers	1223	Makuhit-Belt	Exclusive items	sky
+explorers	1224	Thrust Belt	Exclusive items	sky
+explorers	1225	Nose-Torc	Exclusive items	sky
+explorers	1226	Sable-Scope	Exclusive items	sky
+explorers	1227	Deceit Mask	Exclusive items	sky
+explorers	1228	Iron Torc	Exclusive items	sky
+explorers	1229	Metal Bangle	Exclusive items	sky
+explorers	1230	Iron Helmet	Exclusive items	sky
+explorers	1231	Intuit Bow	Exclusive items	sky
+explorers	1232	Ponder Sash	Exclusive items	sky
+explorers	1233	Punish Torc	Exclusive items	sky
+explorers	1234	Protect Mask	Exclusive items	sky
+explorers	1235	Neon Scarf	Exclusive items	sky
+explorers	1236	Evening Bow	Exclusive items	sky
+explorers	1237	Thorned Torc	Exclusive items	sky
+explorers	1238	Gulpin Bow	Exclusive items	sky
+explorers	1239	Swalot Belt	Exclusive items	sky
+explorers	1240	Carva-Sash	Exclusive items	sky
+explorers	1241	Vicious Bow	Exclusive items	sky
+explorers	1242	Spout Scarf	Exclusive items	sky
+explorers	1243	Huge Bow	Exclusive items	sky
+explorers	1244	Numel Bow	Exclusive items	sky
+explorers	1245	Erupt Scarf	Exclusive items	sky
+explorers	1246	Sooty Sash	Exclusive items	sky
+explorers	1247	Spring Bow	Exclusive items	sky
+explorers	1248	Scheme Scarf	Exclusive items	sky
+explorers	1249	Hula Bow	Exclusive items	sky
+explorers	1250	Desert Bow	Exclusive items	sky
+explorers	1251	Vibra Scarf	Exclusive items	sky
+explorers	1252	Red Glasses	Exclusive items	sky
+explorers	1253	Desert Sash	Exclusive items	sky
+explorers	1254	Cacturne Hat	Exclusive items	sky
+explorers	1255	Tuft Bow	Exclusive items	sky
+explorers	1256	Cloud Ruff	Exclusive items	sky
+explorers	1257	Strong Sash	Exclusive items	sky
+explorers	1258	Seviper Bow	Exclusive items	sky
+explorers	1259	Lunaton-Torc	Exclusive items	sky
+explorers	1260	Solrock Bow	Exclusive items	sky
+explorers	1261	Soak Scarf	Exclusive items	sky
+explorers	1262	Whiscash Bow	Exclusive items	sky
+explorers	1263	Bossy Scarf	Exclusive items	sky
+explorers	1264	Cower Sash	Exclusive items	sky
+explorers	1265	Bal-Brooch	Exclusive items	sky
+explorers	1266	Claydol Torc	Exclusive items	sky
+explorers	1267	Bind Scarf	Exclusive items	sky
+explorers	1268	Cradily Bow	Exclusive items	sky
+explorers	1269	Guard Claw	Exclusive items	sky
+explorers	1270	Rigid Cape	Exclusive items	sky
+explorers	1271	Admire Scarf	Exclusive items	sky
+explorers	1272	Grace Scarf	Exclusive items	sky
+explorers	1273	Kecleon Torc	Exclusive items	sky
+explorers	1274	Shuppet Cape	Exclusive items	sky
+explorers	1275	Ominous Torc	Exclusive items	sky
+explorers	1276	Duskull Ruff	Exclusive items	sky
+explorers	1277	Illusion Bow	Exclusive items	sky
+explorers	1278	Tropius Bow	Exclusive items	sky
+explorers	1279	Chime-Scarf	Exclusive items	sky
+explorers	1280	Perish Torc	Exclusive items	sky
+explorers	1281	Chilly Hat	Exclusive items	sky
+explorers	1282	Hail Scarf	Exclusive items	sky
+explorers	1283	Sleet Bow	Exclusive items	sky
+explorers	1284	Safe Scarf	Exclusive items	sky
+explorers	1285	Walrein Torc	Exclusive items	sky
+explorers	1286	Clam-Brooch	Exclusive items	sky
+explorers	1287	Deep Torc	Exclusive items	sky
+explorers	1288	Gore-Scarf	Exclusive items	sky
+explorers	1289	Reli-Torc	Exclusive items	sky
+explorers	1290	Luvdisc Torc	Exclusive items	sky
+explorers	1291	Crag Helmet	Exclusive items	sky
+explorers	1292	Outlast Bow	Exclusive items	sky
+explorers	1293	Sala-Cape	Exclusive items	sky
+explorers	1294	Beldum Torc	Exclusive items	sky
+explorers	1295	Metang Scarf	Exclusive items	sky
+explorers	1296	Meta-Torc	Exclusive items	sky
+explorers	1297	Starly Bow	Exclusive items	sky
+explorers	1298	Regret Torc	Exclusive items	sky
+explorers	1299	Guts Sash	Exclusive items	sky
+explorers	1300	Still Bow	Exclusive items	sky
+explorers	1301	Kricke-Torc	Exclusive items	sky
+explorers	1302	Budew Scarf	Exclusive items	sky
+explorers	1303	Bouquet Cape	Exclusive items	sky
+explorers	1304	Hard Helmet	Exclusive items	sky
+explorers	1305	Skull Helmet	Exclusive items	sky
+explorers	1306	Rebound Bow	Exclusive items	sky
+explorers	1307	Block Brooch	Exclusive items	sky
+explorers	1308	Straw Cape	Exclusive items	sky
+explorers	1309	Worma-Bow	Exclusive items	sky
+explorers	1310	Mothim Bow	Exclusive items	sky
+explorers	1311	Nectar Bow	Exclusive items	sky
+explorers	1312	Vespi-Torc	Exclusive items	sky
+explorers	1313	Awake Bow	Exclusive items	sky
+explorers	1314	Gastro-Torc	Exclusive items	sky
+explorers	1315	Ambipom Bow	Exclusive items	sky
+explorers	1316	Defrost Ruff	Exclusive items	sky
+explorers	1317	Allure Coat	Exclusive items	sky
+explorers	1318	Magic Hat	Exclusive items	sky
+explorers	1319	Honch-Cape	Exclusive items	sky
+explorers	1320	Glameow Bow	Exclusive items	sky
+explorers	1321	Scary Belt	Exclusive items	sky
+explorers	1322	Ching-Torc	Exclusive items	sky
+explorers	1323	Stinky Scarf	Exclusive items	sky
+explorers	1324	Stench Sash	Exclusive items	sky
+explorers	1325	Image Brooch	Exclusive items	sky
+explorers	1326	Mirror Torc	Exclusive items	sky
+explorers	1327	Chatot Scarf	Exclusive items	sky
+explorers	1328	Thick Scarf	Exclusive items	sky
+explorers	1329	Grit Veil	Exclusive items	sky
+explorers	1330	Skorupi Bow	Exclusive items	sky
+explorers	1331	Dust Scarf	Exclusive items	sky
+explorers	1332	Croa-Torc	Exclusive items	sky
+explorers	1333	Toxi-Belt	Exclusive items	sky
+explorers	1334	Carni-Bow	Exclusive items	sky
+explorers	1335	Swim Bow	Exclusive items	sky
+explorers	1336	Lumi-Torc	Exclusive items	sky
+explorers	1337	Snowy Torc	Exclusive items	sky
+explorers	1338	Frozen Cape	Exclusive items	sky
+explorers	1339	Builder Sash	Exclusive items	sky
+explorers	1340	Flabby Belt	Exclusive items	sky
+explorers	1341	Rhyperi-Torc	Exclusive items	sky
+explorers	1342	Clinging Bow	Exclusive items	sky
+explorers	1343	Yanmega Bow	Exclusive items	sky
+explorers	1344	Gliscor Cape	Exclusive items	sky
+explorers	1345	Glacier Cape	Exclusive items	sky
+explorers	1346	Best Scarf	Exclusive items	sky
+explorers	1347	Gallant Torc	Exclusive items	sky
+explorers	1348	Probo-Hat	Exclusive items	sky
+explorers	1349	Unlucky Sash	Exclusive items	sky
+explorers	1350	Froslass Bow	Exclusive items	sky
+explorers	1351	Purify Veil	Exclusive items	sky

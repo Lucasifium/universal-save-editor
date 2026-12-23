@@ -452,8 +452,3 @@ Ammo>Home Sweet Home>Harpoons|550|u16|0..65535
 Supplies>Home Sweet Home>Small Medi Pack|552|u8|0..255
 Supplies>Home Sweet Home>Large Medi Pack|553|u8|0..255
 Supplies>Home Sweet Home>Flare|555|u8|0..255
-Option>Sound>BGM|63a|u16|0..255
-Option>Sound>SE|638|u16|0..255
-Option>Screen Adjust>Screen Position X|63c|i16|-10..32
-Option>Screen Adjust>Screen Position Y|63e|i16|-6..40
-Option>Controls>Control Method|636|u16+1|1..5
