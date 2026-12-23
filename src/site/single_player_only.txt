@@ -5,6 +5,7 @@
 Adrenalin: Extreme Show
 Advance Wars (GBA, emulator saves)
 Against the Storm
+Agarest: Generations of War
 Age of Empires III
 Age of Pirates 2: City of Abandoned Ships
 Age of Pirates: Caribbean Tales
@@ -73,6 +74,7 @@ Bombshell
 Booster Pack Heroes
 Bounty of One
 Bravely Default II
+Breath of Fire IV
 Bright Memory: Infinite
 Brotato
 Brütal Legend
@@ -164,6 +166,7 @@ Devil May Cry HD Collection (Devil May Cry 1)
 Devil's Hunt
 Diddy Kong Racing (N64, emulator saves)
 Dino Crisis 2
+Disciples III: Renaissance
 Disciples: Liberation
 Disco Elysium
 Disgaea PC
@@ -191,6 +194,8 @@ Drakensang: The Dark Eye
 DreamWorks Dragons Dawn of New Riders
 DREDGE
 Dune II: The Building of a Dynasty
+Dungeon Lords
+Dungeon Rats
 Dynasty Warriors 3: Complete Edition Remastered
 Dynasty Warriors 4 Hyper
 Dynasty Warriors 7: Xtreme Legends Definitive Edition
@@ -199,6 +204,7 @@ Earth Defense Force 5
 Eastshade
 Effie
 Eiyuden Chronicle: Hundred Heroes
+Enclave
 ENDER LILIES: Quietus of the Knights
 Enderal: Forgotten Stories (Special Edition)
 Enslaved: Odyssey to the West
@@ -206,6 +212,7 @@ Enter the Gungeon
 Epic Battle Fantasy 5
 Epistory - Typing Chronicles
 Escape from Duckov
+Escape Velocity Nova
 Etherlords
 Euro Truck Simulator
 EVERSPACE
@@ -282,6 +289,7 @@ Golden Sun (GBA, emulator saves)
 Golden Sun: The Lost Age (GBA, emulator saves)
 GoldenEye 007 (N64, emulator saves)
 Gothic
+Gothic 3
 Gothic II
 Gran Turismo (PlayStation)
 Grand Theft Auto III
@@ -332,6 +340,8 @@ Hyperdimension Neptunia Re;Birth1
 Hyperdimension Neptunia Re;Birth2
 Hyperdimension Neptunia Re;Birth3
 Idle Slayer
+Imperialism II
+Immortal: Unchained
 Inscryption
 Into the Breach
 Invisible, Inc.
@@ -339,6 +349,8 @@ Iron Marines
 Ittle Dew 2
 Jade Empire: Special Edition
 Jagged Alliance 2
+Jagged Alliance: Back in Action
+Jagged Alliance: Crossfire
 Jet Kave Adventure
 John Deere: American Farmer
 John Deere: Drive Green
@@ -373,6 +385,7 @@ Kirby and the Forgotten Land (Switch)
 Kirby Star Allies (Switch)
 Kirby's Adventure (NES, emulator saves)
 Knights of Braveland
+Knights of the Temple: Infernal Crusade
 Kunitsu-Gami: Path of the Goddess
 Land of the Dead: Road to Fiddler's Green
 Legend of Grimrock
@@ -436,7 +449,9 @@ Mass Effect (2008)
 Mass Effect 2
 Mass Effect Legendary Edition (ME1)
 Mass Effect Legendary Edition (ME2)
+Master of Magic
 Master of Orion II
+MechCommander 2
 MechWarrior 5: Mercenaries
 Medal of Honor: Allied Assault
 Megabonk
@@ -455,6 +470,7 @@ Midnight Fight Express
 Might and Magic VI: The Mandate of Heaven
 Might and Magic VII: For Blood and Honor
 Might and Magic VIII: Day of the Destroyer
+Might and Magic: World of Xeen
 Minoria
 Mist Survival
 Momodora: Reverie Under the Moonlight
@@ -495,6 +511,7 @@ Oddworld: Abe's Exoddus
 Oddworld: Abe's Oddysee
 Okami HD
 Omikron: The Nomad Soul
+Omega Quintet
 OMORI
 One Piece: Pirate Warriors 3
 One Piece: Pirate Warriors 4
@@ -571,7 +588,9 @@ Resident Evil Requiem
 Resident Evil Village
 Resident Evil Zero (GameCube saves)
 Return to Castle Wolfenstein
+Return to Krondor
 RimWorld
+Rise of the Argonauts
 Rise of the Tomb Raider
 Risen
 Risen 2: Dark Waters
@@ -615,6 +634,8 @@ Shape of Dreams
 Shin Megami Tensei: Lucifer's Call (PlayStation 2)
 Shining Force (Genesis, emulator saves)
 Shrek 2: The Game
+Sid Meier's Colonization
+Shining Resonance Refrain
 Sid Meier's Pirates!
 Silent Hill (PlayStation)
 Silent Hill 4: The Room
@@ -622,6 +643,7 @@ Silent Hill: Homecoming
 Silent Hill: Townfall
 Silverfall
 Silent Hunter 4: Wolves of the Pacific
+SimCity 2000
 SimCity 4
 Single Player Tarkov (SPT)
 Ski-E-O! Ski Resort Tycoon
@@ -644,6 +666,7 @@ Space Haven
 Spaceland
 Space Siege
 Spaceforce: Rogue Universe
+SpellForce: The Order of Dawn
 Spiritfarer
 SpongeBob SquarePants: The Cosmic Shake
 Spyro Reignited Trilogy
@@ -660,6 +683,7 @@ Star Wars Jedi: Survivor
 Star Wars: Knights of the Old Republic
 Star Wars: Knights of the Old Republic II – The Sith Lords
 Star Wars: Republic Commando
+Star Wars: TIE Fighter
 Starpoint Gemini 2
 Startup Company
 Startup Panic
@@ -687,7 +711,6 @@ Super Metroid (SNES, emulator saves)
 Super Stunt Spectacular
 Superdimension Neptune VS Sega Hard Girls
 Super Smash Bros. Brawl (Wii saves)
-Superdimension Neptune VS Sega Hard Girls
 Supermarket Simulator
 Supraland Six Inches Under
 Swashbucklers: Blue vs. Grey
@@ -711,12 +734,16 @@ The Bard's Tale
 The Binding of Isaac: Rebirth
 The Bouncer (PlayStation 2)
 The Dark Occult
+The Disappearing of Gensokyo
+The Elder Scrolls Adventures: Redguard
 The Elder Scrolls II: Daggerfall (Daggerfall Unity)
 The Elder Scrolls III: Morrowind
 The Elder Scrolls IV: Oblivion
 The Elder Scrolls IV: Oblivion Remastered
 The Evil Within
 The Godfather: The Game
+The Fall: Last Days of Gaia
+The Last Hero of Nostalgaia
 The Last Remnant
 The Legend of Heroes: Trails in the Sky
 The Legend of Heroes: Trails in the Sky SC
@@ -817,6 +844,7 @@ Warriors Orochi 3 Ultimate Definitive Edition
 Warriors Orochi 4
 Wasteland 2
 Wasteland 3
+Way of the Samurai 4
 Weird West
 West of Loathing
 while True: learn()

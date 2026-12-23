@@ -85,13 +85,13 @@ fn party(d: &[u8]) -> Option<Vec<(usize, usize)>> {
     }
     let next = short.iter().map(|at| at + PORTRAIT + TO_NEXT);
     let all: Vec<_> = std::iter::once(first).chain(next).zip(short.iter().copied()).collect();
-    all.iter().skip(1).all(|(at, _)| u32_at(d, *at) == Some(RECORD)).then_some(all)
+    all.iter().skip(1).all(|&(at, short)| at < short && u32_at(d, at) == Some(RECORD)).then_some(all)
 }
 
 /// Where a member's health is. What comes before it isn't equally long for everyone.
 fn health(d: &[u8], record: usize, short: usize) -> Option<usize> {
     let same = SAME.map(f32::to_le_bytes).concat();
-    let mut found = memchr::memmem::find_iter(&d[record..short], &same).map(|at| record + at);
+    let mut found = memchr::memmem::find_iter(d.get(record..short)?, &same).map(|at| record + at);
     let at = found.next()?.checked_sub(8)?;
     let within = |now: usize, most: f32| f32_at(d, now).is_some_and(|v| (0.0..=most).contains(&v));
     let whole = within(at, f32_at(d, at + 4)?) && within(at + BLOOD, f32_at(d, at + MOST_BLOOD)?) && (0..6).all(|n| within(at + ATTRIBUTES + n * 4, 100.0)) && within(at + HUMANITY, 100.0);
@@ -110,7 +110,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let Some(name) = text(d, short + NAME, 32) else { continue };
         let (unspent, earned) = (u32_at(d, short + UNSPENT).unwrap_or(0), u32_at(d, short + EARNED).unwrap_or(0));
         if earned <= 9_999_999 {
-            b.ranged(&["Members", name, "Experience to spend"], short + UNSPENT, Kind::I32, 0, 999_999);
+            let most = (9_999_999 - i64::from(earned - unspent)).min(999_999);
+            b.ranged(&["Members", name, "Experience to spend"], short + UNSPENT, Kind::I32, 0, most);
             // What has been spent stays the same, so the total goes up and down with it.
             b.mirror_less(&["Members", name, "Experience to spend"], short + EARNED, i64::from(unspent) - i64::from(earned));
         }
@@ -195,6 +196,19 @@ mod tests {
     fn a_file_that_does_not_end_with_the_party_is_left_alone() {
         let d = sample();
         assert!(!looks(&d[..d.len() - 1]) && !looks(&d[..0x300]) && !looks(&[]));
+    }
+
+    #[test]
+    fn members_that_overlap_are_left_alone() {
+        let mut d = sample();
+        let (first, second) = (party(&d).unwrap()[0].1, party(&d).unwrap()[1].1);
+        // The second summary starts before the first one is over, so its record would start inside it.
+        let mut summary = d[second..].to_vec();
+        summary[NAME..NAME + 2].copy_from_slice(b"A\0");
+        summary[18..22].copy_from_slice(&RECORD.to_le_bytes());
+        d.truncate(first + PORTRAIT + TO_NEXT - 18);
+        d.extend(summary);
+        assert!(is_summary(&d, first) && is_summary(&d, first + 100) && !looks(&d));
     }
 
     #[test]

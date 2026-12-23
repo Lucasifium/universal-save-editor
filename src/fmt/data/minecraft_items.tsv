@@ -836,7 +836,7 @@ lime_terracotta	1519		64			j
 lime_wool	1519		64			j
 lime_wool_slab	5023		64			j
 lime_wool_stairs	5023		64			j
-lingering_potion	1519		1			
+lingering_potion	1519		1			jb
 llama_spawn_egg	1519		64			jb
 lodestone	2566		64			j
 loom	1952		64			j
@@ -1177,7 +1177,7 @@ poppy	1519		64			j
 porkchop	1519		64			jb
 potato	1519		64			jb
 potent_sulfur	4903		64			j
-potion	1519		1			
+potion	1519		1			jb
 powder_snow_bucket	2724		1			jb
 powered_rail	1519		64			j
 prismarine	1519		64			j
@@ -1381,7 +1381,7 @@ spectral_arrow	1519		64			j
 spider_eye	1519		64			jb
 spider_spawn_egg	1519		64			jb
 spire_armor_trim_smithing_template	3463		64			jb
-splash_potion	1519		1			
+splash_potion	1519		1			jb
 sponge	1519		64			j
 spore_blossom	2724		64			j
 spruce_boat	1519		1			jb
@@ -1483,7 +1483,7 @@ test_block	4325		64			j
 test_instance_block	4325		64			j
 tide_armor_trim_smithing_template	3463		64			jb
 tinted_glass	2724		64			j
-tipped_arrow	1519		64			
+tipped_arrow	1519		64			j
 tnt	1519		64			j
 tnt_minecart	1519		1			jb
 torch	1519		64			j

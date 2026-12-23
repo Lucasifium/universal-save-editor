@@ -425,7 +425,7 @@ pub(super) const ACNH_ISLAND: Spec = Spec {
     ],
     lists: &[],
     tables: &[
-        Table { title: "Turnip prices", path: "/Turnip prices", name: &[], only: &[], cols: &[("Morning", "/Morning"), ("Afternoon", "/Afternoon")], names: &[] },
+        Table { title: "Turnip prices", path: "/Turnip prices", name: &[], only: &[], cols: &[("Morning", "/Morning"), ("Afternoon", "/Afternoon")], names: &[("Monday", tx("Monday")), ("Tuesday", tx("Tuesday")), ("Wednesday", tx("Wednesday")), ("Thursday", tx("Thursday")), ("Friday", tx("Friday")), ("Saturday", tx("Saturday"))] },
         Table {
             title: "Villagers",
             path: "/Villagers",

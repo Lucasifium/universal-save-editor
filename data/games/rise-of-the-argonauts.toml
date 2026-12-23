@@ -1,0 +1,46 @@
+name = "Rise of the Argonauts"
+tab = "Powers"
+accent = [190, 140, 60]
+kind = "Rise of the Argonauts save"
+markers = ["/Ares", "/Athena"]
+subtitle = '''ArgoSave_<N>.sav and ArgoSave_Auto.sav from Documents\My Games\Rise of the Argonauts. Every power of Ares, Hermes, Apollo and Athena, and the weapons, shields and armour you own. Close the game first.'''
+
+[[tables]]
+title = "Ares"
+path = "/Ares"
+name = []
+cols = [
+    ["Unlocked", "/Unlocked"],
+]
+
+[[tables]]
+title = "Hermes"
+path = "/Hermes"
+name = []
+cols = [
+    ["Unlocked", "/Unlocked"],
+]
+
+[[tables]]
+title = "Apollo"
+path = "/Apollo"
+name = []
+cols = [
+    ["Unlocked", "/Unlocked"],
+]
+
+[[tables]]
+title = "Athena"
+path = "/Athena"
+name = []
+cols = [
+    ["Unlocked", "/Unlocked"],
+]
+
+[[tables]]
+title = "Equipment"
+path = "/Equipment"
+name = []
+cols = [
+    ["Owned", "/Owned"],
+]

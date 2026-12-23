@@ -3,7 +3,7 @@ tab = "Run"
 accent = [60, 150, 200]
 kind = "FTL saved game"
 markers = ["/Ship/Scrap", "/Run/Sector"]
-subtitle = '''continue.sav from Documents\My Games\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, and each crew member's health and records. Close the game first.'''
+subtitle = '''continue.sav from Documents\My Games\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, the reactor and systems, and each crew member's health, skills and records. A system can't go below the bars it has switched on. Close the game first.'''
 tiles = [
     ["Scrap", "/Ship/Scrap"],
     ["Fuel", "/Ship/Fuel"],
@@ -31,4 +31,44 @@ rows = [
     ["Beacons explored", "/Run/Beacons explored"],
     ["Scrap collected", "/Run/Scrap collected"],
     ["Crew hired", "/Run/Crew hired"],
+]
+
+[[sections]]
+title = "Reactor and systems"
+rows = [
+    ["Reactor", "/Systems/Reactor"],
+    ["Shields", "/Systems/Shields"],
+    ["Engines", "/Systems/Engines"],
+    ["Oxygen", "/Systems/Oxygen"],
+    ["Weapon control", "/Systems/Weapon control"],
+    ["Drone control", "/Systems/Drone control"],
+    ["Medbay", "/Systems/Medbay"],
+    ["Clone bay", "/Systems/Clone bay"],
+    ["Crew teleporter", "/Systems/Crew teleporter"],
+    ["Cloaking", "/Systems/Cloaking"],
+    ["Artillery", "/Systems/Artillery"],
+    ["Mind control", "/Systems/Mind control"],
+    ["Hacking", "/Systems/Hacking"],
+    ["Piloting", "/Systems/Piloting"],
+    ["Sensors", "/Systems/Sensors"],
+    ["Door system", "/Systems/Door system"],
+    ["Backup battery", "/Systems/Backup battery"],
+]
+
+[[tables]]
+title = "Crew"
+path = "/Crew"
+name = []
+cols = [
+    ["Health", "/Health"],
+    ["Piloting", "/Piloting"],
+    ["Engines", "/Engines"],
+    ["Shields", "/Shields"],
+    ["Weapons", "/Weapons"],
+    ["Repair skill", "/Repair skill"],
+    ["Combat", "/Combat"],
+    ["Repairs", "/Repairs"],
+    ["Combat kills", "/Combat kills"],
+    ["Piloted evasions", "/Piloted evasions"],
+    ["Jumps survived", "/Jumps survived"],
 ]

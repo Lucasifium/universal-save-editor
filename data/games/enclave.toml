@@ -1,0 +1,33 @@
+name = "Enclave"
+tab = "Campaign"
+accent = [170, 120, 60]
+kind = "Enclave save"
+markers = ["/Gold", "/Missions"]
+subtitle = '''gamestate.xrg from the save's folder under Sbz1\Save in the game's folder. Gold, the gold found in each mission, and what each character carries. Close the game first.'''
+tiles = [
+    ["Gold", "/Gold"],
+]
+
+[[sections]]
+title = "Campaign"
+rows = [
+    ["Campaign", "/Campaign"],
+    ["Gold", "/Gold"],
+]
+
+[[tables]]
+title = "Missions"
+path = "/Missions"
+name = ["/Mission"]
+cols = [
+    ["Gold found", "/Found"],
+    ["Gold to find", "/Most"],
+]
+
+[[tables]]
+title = "Equipment"
+path = "/Characters"
+name = ["/Character"]
+cols = [
+    ["Items", "/Items"],
+]

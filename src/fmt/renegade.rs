@@ -183,6 +183,8 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         let mut both = all(&out, &(0..out.len()), DEFENSE).into_iter().map(|c| u32_at(&out, four(&out, &c, HEALTH).unwrap()).map(f32::from_bits));
         assert_eq!((both.next(), both.next()), (Some(Some(63.9)), Some(Some(120.0))));
+        let spare: Vec<_> = all(&out, &(0..out.len()), WEAPON).iter().map(|c| u32_at(&out, four(&out, c, SPARE).unwrap()).unwrap()).collect();
+        assert_eq!(spare, [u32::MAX, 283, 0, u32::MAX, 400, 0]);
     }
 
     #[test]

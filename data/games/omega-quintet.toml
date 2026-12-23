@@ -1,0 +1,64 @@
+name = "Omega Quintet"
+tab = "Party"
+accent = [225, 90, 150]
+kind = "Omega Quintet save"
+markers = ["/Party/Money", "/Equipment"]
+subtitle = '''OmegaQuintet<NN>.SAV (one file per slot) from Documents\My Games\Ghostlight Ltd\Omega Quintet. Money, each character's level, experience, HP and SP, and the count of the items, materials, weapons and equipment you carry. Close the game first.'''
+tiles = [
+    ["Money", "/Party/Money"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["SP", "/SP"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
+
+[[lists]]
+title = "Materials"
+path = "/Materials"
+shape = "map"
+
+[lists.max]
+ids = [
+    "Red Rubble", "Blue Rubble", "Green Rubble", "Brown Rubble", "Black Rubble", "White Rubble",
+    "Rainbow Rubble", "Red Rock", "Blue Rock", "Green Rock", "Brown Rock", "Black Rock", "White Rock",
+    "Rainbow Rock", "Red Crystal", "Blue Crystal", "Green Crystal", "Brown Crystal", "Black Crystal",
+    "Rainbow Crystal", "Contaminated Seed", "Red Seed", "Red Berry", "Blue Crust", "Red Crust", "Blue Berry",
+    "Eagle Feather", "Giant Eagle Wing", "Silver Ornament", "Chipped Tooth", "Sharp Tooth", "Moonbow Tooth",
+    "Inferior Mineral", "Blood Stone", "White Egg", "Large Egg", "Giant Pollen", "Suspicious Slime",
+    "Fragrant Fluid", "Beautiful Petal", "Withered Red Flower", "Fertile Mud", "Chalk Thread",
+    "Poisonous Insect Fang", "Heavy Spider Thread", "Brown Doll", "Torn Wing", "Magical Beast's Blood",
+    "Glass Wing", "Deep Valley Tea", "Bizarre Insect Scales", "Poisonous Powder", "Hardened Fragment",
+    "Blue Liquid", "Mage Spice", "Potato", "Acidic Liquid", "Withered Leaf", "Snow White Corolla",
+    "Oddly Fragrant Nectar", "Torn Snakeskin", "Quality Snakeskin", "Giant Tail", "Old Sheepskin",
+    "Faintly Contaminated Husk", "Split Husk", "Wild Fur", "Heroic Beard", "Heroic Horns",
+    "Pale Green Fruit Juice", "Bronze Hoof", "Monkey Hair", "Scarlet Fruit", "Beast Fang", "Red Hall",
+    "Pedipalp Fragment", "Maple Syrup", "Cursed Egg", "Light Green Seawater", "Deep Ocean Water",
+    "Bitter Fruit", "Oak Bark", "Anise", "Pomade", "Doll Fragment", "Iron Gear", "Stink Oil", "Obsidian",
+    "Green Moss", "Large Kelp", "Sutra", "Dragon Emblem", "Blood-Rusted Handle", "Broken Blade", "Dusty Halo",
+    "Dragon Wing Membrane", "Colorless Shell", "Chromatin",
+]
+cap = 99
+estimate = false
+about = "Sets every material you carry to 99, the most the game lets you have."
+
+[[lists]]
+title = "Weapons"
+path = "/Weapons"
+shape = "map"
+
+[[lists]]
+title = "Equipment"
+path = "/Equipment"
+shape = "map"

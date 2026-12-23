@@ -1,4 +1,4 @@
-//! Blood saves (`GAME0000.SAV`), from the first release to the last patch: the game's own tables
+//! Blood saves (`GAME0000.SAV`) of the patched game: the game's own tables
 //! as they were in memory, one after another. The player is found by the order of the weapon
 //! keys, which never changes. Health isn't with the player but in the extra record of the
 //! player's sprite: there is one for every sprite that needs it, in the order of the sprites.
@@ -8,13 +8,13 @@ use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 const KIND: &str = "Blood save";
-const MAPS: usize = 20;
-/// The order of the weapon keys, on land and again under water: patched and first release.
-const ORDERS: [[i32; 14]; 2] = [[3, 4, 2, 8, 9, 10, 7, 1, 1, 1, 1, 1, 1, 1], [3, 5, 4, 8, 5, 2, 9, 10, 7, 12, 11, 6, 1, 0]];
+const MAP: usize = 20;
+/// The order of the weapon keys, on land and again under water. The first release has another
+/// order and keeps the health elsewhere, so its saves aren't taken for this.
+const KEYS: [i32; 14] = [3, 4, 2, 8, 9, 10, 7, 1, 1, 1, 1, 1, 1, 1];
 /// From the start of a player to that order.
 const ORDER: usize = 0x111;
-/// How long a player is, for each order.
-const LENGTHS: [usize; 2] = [899, 883];
+const PLAYER: usize = 899;
 
 const SPRITE_NUMBER: usize = 0x5b;
 const WEAPONS: usize = 0xcb;
@@ -61,22 +61,19 @@ fn i32_at(d: &[u8], at: usize) -> Option<i32> {
 }
 
 fn map(d: &[u8]) -> Option<String> {
-    let from = if d.starts_with(b"BLUD") { MAPS } else { MAPS - 10 };
-    let name = d.get(from..from + 16)?.split(|&b| b == 0).next()?;
+    let name = d.get(MAP..MAP + 16)?.split(|&b| b == 0).next()?;
     (name.len() >= 3 && name.iter().all(|b| b.is_ascii_alphanumeric() || *b == b'_')).then(|| String::from_utf8_lossy(name).to_uppercase())
 }
 
 /// Where the first player starts. There is room for eight, so the order comes again in the next.
 fn player(d: &[u8]) -> Option<usize> {
-    ORDERS.iter().zip(LENGTHS).find_map(|(order, length)| {
-        let want: Vec<u8> = order.iter().chain(order).flat_map(|n| n.to_le_bytes()).collect();
-        let at = memchr::memmem::find(d, &want)?;
-        (d.get(at + length..)?.starts_with(&want)).then(|| at.checked_sub(ORDER))?
-    })
+    let want: Vec<u8> = KEYS.iter().chain(&KEYS).flat_map(|n| n.to_le_bytes()).collect();
+    let at = memchr::memmem::find(d, &want)?;
+    (d.get(at + PLAYER..)?.starts_with(&want)).then(|| at.checked_sub(ORDER))?
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() > 200_000 && (d.starts_with(b"BLUD") || d.starts_with(b"\0\x01")) && map(d).is_some() && player(d).is_some()
+    d.len() > 200_000 && d.starts_with(b"BLUD") && map(d).is_some() && player(d).is_some()
 }
 
 /// Where the player's health is, kept in sixteenths in the low bits of two bytes.
@@ -103,7 +100,7 @@ fn health(d: &[u8], me: usize) -> Option<usize> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let me = player(d).filter(|me| me + LENGTHS[1] <= d.len()).ok_or("The player isn't in this Blood save.")?;
+    let me = player(d).filter(|me| me + PLAYER <= d.len()).ok_or("The player isn't in this Blood save.")?;
     let mut b = Builder::new(d);
     b.info(&["Player", "Map"], map(d).unwrap_or_default());
     if let Some(at) = health(d, me) {
@@ -131,19 +128,14 @@ mod tests {
     const SPRITES_AT: usize = 4000;
     const ME: usize = 260_000;
 
-    fn sample(patched: bool) -> Vec<u8> {
-        let mut d = vec![0; ME + LENGTHS[0] * 8 + 300];
+    fn sample() -> Vec<u8> {
+        let mut d = vec![0; ME + PLAYER * 8 + 300];
         let mut put = |at: usize, v: &[u8]| d[at..at + v.len()].copy_from_slice(v);
-        if patched {
-            put(0, b"BLUD\x14\x01\x03");
-            put(MAPS, b"e3m7");
-        } else {
-            put(1, b"\x01");
-            put(MAPS - 10, b"e1m2");
-        }
+        put(0, b"BLUD\x14\x01\x03");
+        put(MAP, b"e3m7");
         for n in 0..8 {
-            let order: Vec<u8> = ORDERS[usize::from(!patched)].iter().flat_map(|n| n.to_le_bytes()).collect();
-            put(ME + n * LENGTHS[usize::from(!patched)] + ORDER, &[&order[..], &order].concat());
+            let keys: Vec<u8> = KEYS.iter().chain(&KEYS).flat_map(|n| n.to_le_bytes()).collect();
+            put(ME + n * PLAYER + ORDER, &keys);
         }
         for (n, kind, extra) in [(5usize, 10i16, 900i16), (70, CALEB, 1200), (71, 200, 3)] {
             let at = SPRITES_AT + n * SPRITE;
@@ -166,7 +158,7 @@ mod tests {
 
     #[test]
     fn health_armor_ammo_and_weapons_round_trip() {
-        let d = sample(true);
+        let d = sample();
         let mut doc = crate::fmt::parse_binary(&d).unwrap();
         assert_eq!(doc.kind_name, KIND);
         assert!(doc.to_bytes().unwrap() == d);
@@ -183,19 +175,13 @@ mod tests {
     }
 
     #[test]
-    fn the_first_release_opens() {
-        let doc = crate::fmt::parse_binary(&sample(false)).unwrap();
-        assert_eq!((&doc.view["Player"]["Map"], &doc.view["Ammo"]["Bullets"]), (&"E1M2".into(), &343.into()));
-    }
-
-    #[test]
     fn a_save_cut_short_is_refused() {
-        assert!(!looks(&sample(true)[..ME]));
-        assert!(parse(&sample(true)[..ME + LENGTHS[0] + 20]).is_err());
+        assert!(!looks(&sample()[..ME]));
+        assert!(parse(&sample()[..ME + PLAYER + 20]).is_err());
     }
 
     #[test]
     fn runs_of_edits_hold() {
-        crate::edit_fuzz::edits_hold("GAME0007.SAV", &sample(true), 10);
+        crate::edit_fuzz::edits_hold("GAME0007.SAV", &sample(), 10);
     }
 }

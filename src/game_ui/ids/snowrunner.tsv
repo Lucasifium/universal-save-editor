@@ -1,0 +1,60 @@
+# regions, then maps: id, name (from the game's English texts; maps without one are numbered)
+us_01	Michigan
+us_02	Alaska
+ru_02	Taymyr
+ru_03	Kola Peninsula
+us_04	Yukon
+us_03	Wisconsin
+ru_04	Amur
+ru_05	Don
+us_06	Maine
+us_07	Tennessee
+ru_08	Glades
+us_09	Ontario
+us_10	British Columbia
+us_11	Scandinavia
+us_12	North Carolina
+ru_13	Almaty
+us_14	Austria
+us_15	Quebec
+us_16	Washington
+ru_17	Zurdania
+us_18	Chiapas
+us_01_01	Black River
+us_01_02	Smithville Dam
+us_01_03	Island Lake
+us_01_04_new	Drummond Island
+us_02_01	North Port
+us_02_02_new	Mountain River
+us_02_03_new	White Valley
+us_02_04_new	Pedro Bay
+ru_02_01_crop	Quarry
+ru_02_02	Drowned Lands
+ru_02_03	Zimnegorsk
+ru_02_04	Rift
+ru_03_01	Lake Kovd
+ru_03_02	Imandra
+us_04_01	Flooded Foothills
+us_04_02	Big Salmon Peak
+us_03_01	Black Badger Lake
+us_03_02	Grainwoods River
+ru_04_01	Urska River
+ru_04_02	Cosmodrome
+ru_04_03	Northern Aegis Installation
+ru_04_04	Chernokamensk
+ru_05_01	Factory Grounds
+ru_05_02	Antonovskiy Nature Reserve
+us_06_01	The Lowland
+us_06_02	Yellowrock National Forest
+us_07_01	Burning Mill
+ru_08_01	Crossroads
+ru_08_02	The Institute
+ru_08_03	Heartlands
+us_09_01	The Albany River
+us_09_02	Burned Forest
+us_10_01	Duncan Bay
+us_10_02	North Peak National Park
+us_01_04	Drummond Island
+us_02_02	Mountain River
+us_02_03	White Valley
+us_02_04	Pedro Bay

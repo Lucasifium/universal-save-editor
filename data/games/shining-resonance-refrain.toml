@@ -1,0 +1,77 @@
+name = "Shining Resonance Refrain"
+tab = "Party"
+accent = [70, 130, 210]
+kind = "Shining Resonance Refrain save"
+markers = ["/Party/Money", "/Materials"]
+subtitle = '''PLAYDATA<N>.DAT (one file per slot) from Steam\userdata\<account>\809890\remote. Money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button. Turn Steam Cloud off for the game first.'''
+tiles = [
+    ["Money", "/Party/Money"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["MP", "/MP"],
+    ["Affection", "/Affection"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
+
+[[lists]]
+title = "Materials"
+path = "/Materials"
+shape = "map"
+
+[lists.max]
+ids = [
+    "Insect Wing", "Facet Eyes", "Insect Fluid", "Scale Powder", "Vampire Serum", "Buzzing Wing",
+    "Goblin Charm", "Goblin Kukri", "Goblin Loincloth", "Goblin Shoe", "Brave Heart", "Goblin Mask",
+    "Thief Mask", "Hunter Mask", "Brave Mask", "Goblin Pill", "Topaz", "Emerald", "Onyx", "Sapphire", "Opal",
+    "Ruby", "Paste Core", "Green Jiggly", "Yellow Bouncy", "Purple Wiggly", "Blue Squishy", "Red Wobbly",
+    "Silver Stiffy", "Rainbow Jiggly", "Enduring Fire", "Imp Wing", "Luring Kandelaar", "Devilish Candle",
+    "Cursed Lamp", "Hell Ember", "Empty Husk", "Lantern Ring", "Light Rock", "Frigid Rock", "Wind Rock",
+    "Invisible Skin", "Fish Lens", "Fish Oil", "Flying Fish Fin", "Sand Fish Fin", "Gold Fin",
+    "Hihiiro Scale", "Vocal Sac", "Frog Tongue", "Frog Oil", "Poison Liver", "Fire Skin", "Thyroxine",
+    "Sticky Fluid", "Hard Exo", "Insulated Exo", "Poison Tusk", "Antibacterial Exo", "Hound Tail",
+    "Hound Collar", "Hell Chain", "Flame Fang", "Twin-Colored Horn", "Twin-Colored Fur", "Hound Leg",
+    "Sharp Beak", "Bird Legs", "Red Bird Feather", "White Bird Feather", "Thunderbird Combs",
+    "Thunderbird Feather", "Chicken Heart", "Big Petal", "Shell Pollen", "Large Shell", "Sand Shell",
+    "Immobile Shell", "Steel Shell", "Lizard Tail", "Lizard Liver", "Lizard Skin", "Lizard Scales",
+    "Lizard Headdress", "Lizard Edge", "Fungus Spores", "Cordyceps", "Fungus Hypha", "Poison Spores",
+    "Cactus Leaf", "Thousand Spines", "Cactus Flower", "Mistletoe Seed", "Spirit Mistletoe", "Tree Seedling",
+    "Soothing Bark", "Mandragora", "Miracle Herb", "Statue Fragment", "Statue Moss", "Ash of Life",
+    "Warding Talisman", "Protecting Talisman", "Demon Talisman", "Forbidden Talisman", "Cracked Skull",
+    "Skullcium", "Broken Bone", "Rusty Sword", "Broken Arrow", "Rotting Cross", "Muting Cloth",
+    "Ghost Choker", "Cursed Words", "Unseen Malice", "Dark Matter", "Ghost Medicine", "Octopus Legs",
+    "Octopus Pot", "Electric Suckers", "Octopus Gas", "Vitalizing Fluid", "Lion-Ape Bicep", "Smash Gloves",
+    "Deadly Gloves", "Spider Joint", "Spider Sickle", "Executioner Scythe", "Executioner Feet",
+    "Predator Stomach", "Giant Weapon", "Gigantic Liquor", "Giant Fist", "Ander Needle", "Giant Axe",
+    "Berserker Cast", "Enormous Bone", "Gigantic Fist", "Old Magic Sand", "Sedimentary Rock",
+    "Magnetized Metal", "Black Iron Wall", "Chronotized Sand", "Emeth Core", "Demon Blood", "Demon Wing",
+    "Demon Fruit", "Fallen Tear", "Demon Heart", "Demon Scripture", "Crest of Darkness", "Chipped Darkblade",
+    "Shield of Darkness", "Night Helmet", "Fluffy Mane", "Hybrid Fluid", "Ferocious Fur", "Bloody Claw",
+    "Man-Eater Hair", "Blue Beast Fang", "Twisted Horn", "Crushing Fang", "Eagle Eye", "Avian Talon",
+    "Avian Wing", "Ice Talon", "Ice Wing", "Phantom Fur", "Phantom Tail", "Crescent Talon", "Twisted Armor",
+    "Magic Spring", "Broken Cannon", "Dragon Scale", "Dragon Horn", "Ice Essence", "Wind Essence",
+    "Dragon Maw Scale", "Drake Clad", "Drake Fin", "Glacial Breath", "Emperor Fang", "Drake Maw Scale",
+    "Wyrm Scale", "Wyrm Wing", "Wyrm Spike", "Thunder Marrow", "Black Horn", "Wyrm Maw Scale", "Medical Kit",
+    "Imperial Sword", "Night Vision Goggles", "Imperial String", "Magic Sight", "Guardtech", "Egg Fragment",
+    "Egg Tail", "Egg Pouch", "Egg Shell", "Heal Mint", "Cure Basil", "Soothe Sage", "Mana Fragment",
+    "Mana Crystal", "Moon Dust", "Elmore Water", "Sharion Water", "Ulde Water", "Melted Snow", "Tree Drop",
+    "Afterworld Dew", "Cheer Carrot", "Rosso Tomato", "Muscle Pumpkin", "Bull Balm", "Fishwort Mushroom",
+    "Happyberry", "Spirit Seed", "Kaiser Shroom", "Dynamo Mushroom", "Elmore Aloe", "Emperor Cactus",
+    "Bomb Cone", "Shiny Moss", "Purivine", "Hollow Grass", "Snowsplit Lilith", "Dragon Fruit", "Dragon Apple",
+    "Burning Peppermint", "Malta Fruit", "Frozemary", "Hammer Banana", "Windia Swallowtail", "Ulde Scorpion",
+    "Angelite", "Lavar Stone", "Hihiirokane", "Twilight Amber", "Star Sand", "Coral Reef", "Sea Remnant",
+    "Mountain Stone", "Logos Ice",
+]
+cap = 99
+estimate = false
+about = "Sets every plain material to 99, the most the game lets you carry. Scores and notes are left alone."

@@ -86,7 +86,9 @@ fn check(bytes: &[u8], opts: &Options, _exact: bool) -> Option<String> {
             let Some(stored) = get(&c, p).cloned() else { continue };
             let Ok(edited) = encode(&d.layers, &c) else { continue };
             let back = decode_with(&edited, opts);
-            if back.content.kind() != c.kind() || !same_layers(&back.layers, &d.layers) {
+            // Relaxed JSON becomes plain JSON once what made it relaxed is written cleanly.
+            let same_kind = back.content.kind() == c.kind() || matches!(&back.content, Content::Json { .. }) && c.kind().starts_with("JSON");
+            if !same_kind || !same_layers(&back.layers, &d.layers) {
                 return Some(format!("EDITED SAVE OPENS AS SOMETHING ELSE ({p}: {} -> {})", c.kind(), back.content.kind()));
             }
             match get(&back.content, p) {

@@ -166,7 +166,9 @@ fn dealer(d: &[u8], save: &Save) -> Option<TreeDoc> {
     for (class, key, group, name, kind, lo, hi) in DEALER_FIELDS {
         let mut owners = save.actors.iter().filter(|a| class.is_empty() || a.class == class);
         if let Some(at) = owners.find_map(|a| four(&a.values, key)) {
-            b.ranged(&[group, name], at, kind, lo, hi);
+            // Mods and other editors go past the game's own limits: what the save has can stay.
+            let now = if kind == Kind::F32 { u32_at(d, at).map_or(0, |v| f32::from_bits(v as u32) as i64) } else { 0 };
+            b.ranged(&[group, name], at, kind, lo, hi.max(now));
         }
     }
     if let Some(day) = save.actors.iter().find_map(|a| four(&a.values, "curDayNum")).and_then(|at| u32_at(d, at)) {

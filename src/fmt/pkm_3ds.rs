@@ -256,7 +256,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     root.insert("PC boxes".into(), Value::Object(bm));
     let (dex, language) = if g == Gen::G6 { (at(20), d[status + 0x2D]) } else { (at(6), d[status + 0x35]) };
-    b.pokedex(&mut root, d, Dex { off: dex, edition, language });
+    b.pokedex(&mut root, d, Dex { off: dex, edition, language, later: [None; 2] });
 
     let mut params = vec![if g == Gen::G6 { 6 } else { 7 }];
     for (o, l) in &bl {

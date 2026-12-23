@@ -15,6 +15,6 @@ rows = [
     ["Money", "/Company/Money"],
     ["Reputation level", "/Company/Reputation level"],
     ["Buses", "/Company/Buses"],
-    ["Drivers", "/Company/Drivers"],
+    ["Bus drivers", "/Company/Drivers"],
     ["Districts", "/Company/Districts"],
 ]

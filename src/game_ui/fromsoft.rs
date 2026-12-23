@@ -109,6 +109,14 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
     };
     sub.push(game_name.to_string());
 
+    // Dark Souls II keeps a character's bonfires in an entry of their own.
+    if cx.get("/Character").is_none() {
+        hero(ui, lk.accent, tr("Bonfires"), game_name, |_| {});
+        super::souls::other_entry(ui, cx, tr("Back to the character"), -10);
+        ui.add_space(8.0);
+        super::souls::progress(g, ui, cx);
+        return;
+    }
     hero(ui, lk.accent, &name, &sub.join("  \u{00B7}  "), |ui| {
         cx.tile(ui, lk.currency, &format!("/Character/{}", lk.currency), lk.accent);
         if g == Game::Sekiro {
@@ -216,13 +224,14 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if g == Game::EldenRing {
         progress(ui, cx);
+        equipment(ui, cx);
         spells(ui, cx);
         flasks(ui, cx);
     } else {
         super::souls::show(g, ui, cx);
     }
     item_lists(g, ui, cx, lk.accent);
-    if g != Game::Sekiro {
+    if g != Game::Sekiro && super::panel_on_view(ui, "Attributes") {
         ui.label(RichText::new(trf("Raise attributes here and your {0} follows; change your {1} in the tile above.", &[&in_sentence(lk.level), &in_sentence(lk.currency)])).weak());
     }
 }
@@ -474,7 +483,7 @@ fn item_lists(g: Game, ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
                 cx.grid_row(ui, "Infusion", &format!("{p}/Infusion"), 160.0);
             });
             ui.weak(match g {
-                Game::EldenRing => tr("Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have."),
+                Game::EldenRing => tr("Pick (empty) to remove an item. What's in a quick slot stays put, equipped gear can go once its equipment slot holds something else, key items can't be removed, and a weapon's level stays within what it can have."),
                 Game::Sekiro => tr("Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped here."),
                 _ => {
                     tr("Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.")
@@ -510,6 +519,7 @@ fn progress(ui: &mut Ui, cx: &mut GameCtx) {
             };
             let dlc_extra: std::collections::HashSet<&str> = crate::fmt::er_inv::dlc_extras().collect();
             let dlc_pools: std::collections::HashSet<&str> = crate::fmt::er_inv::dlc_pools().collect();
+            let dlc_bells: std::collections::HashSet<&str> = crate::fmt::er_inv::dlc_bells().collect();
             let dlc_gestures: std::collections::HashSet<&str> = crate::fmt::er_inv::dlc_gestures().collect();
             match lists[t] {
                 "Sites of Grace" => {
@@ -547,8 +557,11 @@ fn progress(ui: &mut Ui, cx: &mut GameCtx) {
                     }
                 }
                 "Bell bearings" => {
-                    if super::quick_button(ui, tr("Hand in every bell bearing"), "") {
-                        tick(cx, &|_| true);
+                    if super::quick_button(ui, tr("Hand in base game bell bearings"), "") {
+                        tick(cx, &|k| !dlc_bells.contains(k));
+                    }
+                    if super::quick_button(ui, tr("Hand in Shadow of the Erdtree bell bearings"), tr("Only useful if you own the DLC")) {
+                        tick(cx, &|k| dlc_bells.contains(k));
                     }
                 }
                 "Colosseums" => {
@@ -575,14 +588,17 @@ fn progress(ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
         egui::ScrollArea::vertical().show_list(ui, ("er_progress", t), 320.0, |ui| {
-            for (k, v) in &m {
-                let p = format!("{base}/{}", pointer_escape(k));
-                let mut b = v.as_bool().unwrap_or(false);
-                let text = if cx.modified(&p) { RichText::new(k).color(crate::theme::fg(ui, crate::theme::MODIFIED)) } else { RichText::new(k) };
-                if crate::widgets::checkbox(ui, &mut b, text).changed() {
-                    cx.set(&p, serde_json::Value::Bool(b));
+            let rows: Vec<(&String, &serde_json::Value)> = m.iter().collect();
+            super::row_columns(ui, 300.0, rows.len(), |ui, range, _| {
+                for (k, v) in &rows[range] {
+                    let p = format!("{base}/{}", pointer_escape(k));
+                    let mut b = v.as_bool().unwrap_or(false);
+                    let text = if cx.modified(&p) { RichText::new(k.to_string()).color(crate::theme::fg(ui, crate::theme::MODIFIED)) } else { RichText::new(k.to_string()) };
+                    if crate::widgets::checkbox(ui, &mut b, text).changed() {
+                        cx.set(&p, serde_json::Value::Bool(b));
+                    }
                 }
-            }
+            });
         });
         ui.weak(match lists[t] {
             "Sites of Grace" => tr("Graces you unlock show up on the map for fast travel. Shadow of the Erdtree graces need the DLC."),
@@ -595,6 +611,24 @@ fn progress(ui: &mut Ui, cx: &mut GameCtx) {
             "Gestures" => tr("A ticked gesture is unlocked, so you can put it on your gesture wheel in the game. Gestures on your wheel stay ticked; pre-order and unused gestures aren't listed."),
             _ => tr("Ticked map pieces are shown on your map."),
         });
+    });
+}
+
+/// Elden Ring: what the character holds and wears.
+fn equipment(ui: &mut Ui, cx: &mut GameCtx) {
+    let Some(serde_json::Value::Object(m)) = cx.get("/Equipment").cloned() else { return };
+    panel(ui, "Equipment", |ui| {
+        let rows: Vec<(String, String)> = m.keys().map(|k| (k.clone(), format!("/Equipment/{k}"))).collect();
+        let (hands, body) = rows.split_at(rows.iter().position(|r| r.0 == "Head").unwrap_or(rows.len()));
+        super::columns(ui, 360.0, 2, |ui, k| {
+            let part = if k == 0 { hands } else { body };
+            egui::Grid::new(("er_equipment", k)).num_columns(2).spacing([12.0, 6.0]).show(ui, |ui| {
+                for (l, p) in part {
+                    cx.grid_row(ui, crate::i18n::tr_any(l), p, 260.0);
+                }
+            });
+        });
+        ui.weak(tr("Pick from what the character carries. Something you just added can be equipped after you save, and gear in storage has to be taken out in the game first."));
     });
 }
 
