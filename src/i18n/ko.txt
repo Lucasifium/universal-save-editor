@@ -747,6 +747,188 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# data/games, indies 20
+
+<date>.sav (one file per save, named after it) from <game folder>. Money, experience, health, attributes and weapon skills. Close the game first.
+= <게임 설치 폴더>의 <date>.sav(저장마다 파일 하나, 이름은 저장 이름과 같음). 돈, 경험치, 체력, 능력치, 무기 스킬. 먼저 게임을 종료하세요.
+
+<map>.mpak (one file per map; use the one you are on) from Hard to Be a God\\QuickSave. Money, experience, skill points, health, energy and skills. Close the game first.
+= Hard to Be a God\QuickSave의 <map>.mpak(맵마다 파일 하나. 지금 있는 맵의 파일을 사용). 돈, 경험치, 스킬 포인트, 체력, 에너지, 스킬. 먼저 게임을 종료하세요.
+
+<player>.PLR (one file per character, named after them) from <game folder>\\SAVE\\<player>. Credits and race results. Close the game first.
+= <게임 설치 폴더>\SAVE\<player>의 <player>.PLR(캐릭터마다 파일 하나, 캐릭터 이름). 크레딧과 레이스 결과. 먼저 게임을 종료하세요.
+
+<save name>.profile (one file per save, named after it) from Mercenaries 2\\SaveGames. Money, fuel and the stock of airstrikes. Close the game first.
+= Mercenaries 2\SaveGames의 <save name>.profile(저장마다 파일 하나, 이름은 저장 이름과 같음). 돈, 연료, 공습 재고. 먼저 게임을 종료하세요.
+
+Airstrikes
+= 공습
+
+Artillery strikes
+= 포격
+
+Bombing runs
+= 폭격
+
+Bunker busters
+= 벙커버스터
+
+CTW_<campaign>.sav (one file per save, named after it) from Documents\\My Games\\Rise of Legends\\<player>\\Saves. Wealth, and military, research, magic and hero points of the campaign. Close the game first.
+= Documents\My Games\Rise of Legends\<player>\Saves의 CTW_<campaign>.sav(저장마다 파일 하나, 이름은 저장 이름과 같음). 캠페인의 부와 군사, 연구, 마법, 영웅 점수. 먼저 게임을 종료하세요.
+
+Cluster bombs
+= 집속탄
+
+Combat air patrols
+= 전투 공중 초계
+
+Crystals (Toy Story)
+= 크리스털(토이 스토리)
+
+DMSaveGameData_0.sav from %LOCALAPPDATA%\\JDGame\\Saved\\SaveGames. The tickets you hold. Close the game first.
+= %LOCALAPPDATA%\JDGame\Saved\SaveGames의 DMSaveGameData_0.sav. 가지고 있는 티켓. 먼저 게임을 종료하세요.
+
+Daisy cutters
+= 데이지 커터
+
+Finishes
+= 완주 횟수
+
+First places
+= 1위 횟수
+
+Fuel-air bombs
+= 기화 폭탄
+
+Game screen: credits and race results
+= 게임 화면: 크레딧과 레이스 결과
+
+Game screen: gold, experience, potions, ammunition and crafting parts
+= 게임 화면: 골드, 경험치, 물약, 탄약, 제작 재료
+
+Game screen: level, experience, skill points, health and shield
+= 게임 화면: 레벨, 경험치, 스킬 포인트, 체력, 보호막
+
+Game screen: money, experience, health, attributes and weapon skills
+= 게임 화면: 돈, 경험치, 체력, 능력치, 무기 스킬
+
+Game screen: money, experience, skill points, health, energy and skills
+= 게임 화면: 돈, 경험치, 스킬 포인트, 체력, 에너지, 스킬
+
+Game screen: money, fuel and the stock of airstrikes
+= 게임 화면: 돈, 연료, 공습 재고
+
+Game screen: research samples and the service record
+= 게임 화면: 연구 샘플과 복무 기록
+
+Game screen: serum, experience of the hero and the companions, potions and crafting parts
+= 게임 화면: 혈청, 주인공과 동료의 경험치, 물약, 제작 재료
+
+Game screen: serum, experience, ammunition, potions and crafting parts
+= 게임 화면: 혈청, 경험치, 탄약, 물약, 제작 재료
+
+Game screen: sparks, and the money of each play set
+= 게임 화면: 스파크와 각 플레이 세트의 돈
+
+Game screen: the gold of all five heroes
+= 게임 화면: 영웅 다섯 명의 골드
+
+Game screen: the tickets you hold
+= 게임 화면: 가지고 있는 티켓
+
+Game screen: wealth, and military, research, magic and hero points of the campaign
+= 게임 화면: 캠페인의 부와 군사, 연구, 마법, 영웅 점수
+
+Hero points
+= 영웅 포인트
+
+Highest points total
+= 최고 총점
+
+Laser-guided bombs
+= 레이저 유도 폭탄
+
+Long swords
+= 장검
+
+MOAB
+= MOAB
+
+Magic points
+= 마법 포인트
+
+Military points
+= 군사 포인트
+
+Missions fought
+= 참가한 임무
+
+Missions won
+= 승리한 임무
+
+Money (Cars)
+= 돈(카)
+
+Money (Monsters University)
+= 돈(몬스터 대학교)
+
+Money (Pirates of the Caribbean)
+= 돈(캐리비안의 해적)
+
+Money (The Incredibles)
+= 돈(인크레더블)
+
+Money (The Lone Ranger)
+= 돈(론 레인저)
+
+P0 from %APPDATA%\\Disney Interactive\\Disney Infinity <N>.0\\<account>\\SavedGame\\win32. Sparks, and the money of each play set. Close the game first.
+= %APPDATA%\Disney Interactive\Disney Infinity <N>.0\<account>\SavedGame\win32의 P0. 스파크와 각 플레이 세트의 돈. 먼저 게임을 종료하세요.
+
+Research samples
+= 연구 샘플
+
+Rocket artillery
+= 로켓 포격
+
+Second places
+= 2위 횟수
+
+Serum
+= 세럼
+
+Service record
+= 복무 기록
+
+Short swords
+= 단검
+
+Surgical strikes
+= 정밀 폭격
+
+Tank busters
+= 탱크 버스터
+
+Third places
+= 3위 횟수
+
+gauntlet_steam_<account>.sav from %APPDATA%\\Arrowhead\\Gauntlet\\saves. The gold of all five heroes. Close the game first.
+= %APPDATA%\Arrowhead\Gauntlet\saves의 gauntlet_steam_<account>.sav. 영웅 다섯 명의 골드. 먼저 게임을 종료하세요.
+
+helldivers_steam_<account>_user.sav from %APPDATA%\\Arrowhead\\Helldivers\\saves. Research samples and the service record. Close the game first.
+= %APPDATA%\Arrowhead\Helldivers\saves의 helldivers_steam_<account>_user.sav. 연구 샘플과 복무 기록. 먼저 게임을 종료하세요.
+
+save_<date>.fsav (one file per save, named after it) from Documents\\Bound by Flame. Gold, experience, potions, ammunition and crafting parts. Close the game first.
+= Documents\Bound by Flame의 save_<date>.fsav(저장마다 파일 하나, 이름은 저장 이름과 같음). 골드, 경험치, 물약, 탄약, 제작 재료. 먼저 게임을 종료하세요.
+
+save_<date>.fsav (one file per save, named after it) from Documents\\Mars - War Logs. Serum, experience, ammunition, potions and crafting parts. Close the game first.
+= Documents\Mars - War Logs의 save_<date>.fsav(저장마다 파일 하나, 이름은 저장 이름과 같음). 혈청, 경험치, 탄약, 물약, 제작 재료. 먼저 게임을 종료하세요.
+
+save_<date>.fsav (one file per save, named after it) from Documents\\The Technomancer. Serum, experience of the hero and the companions, potions and crafting parts. Close the game first.
+= Documents\The Technomancer의 save_<date>.fsav(저장마다 파일 하나, 이름은 저장 이름과 같음). 혈청, 주인공과 동료의 경험치, 물약, 제작 재료. 먼저 게임을 종료하세요.
+
+save_<id>.bin (one file per save, named after it) from Documents\\Hard Reset Redux\\profiles\\<profile>. Level, experience, skill points, health and shield. Close the game first.
+= Documents\Hard Reset Redux\profiles\<프로필>의 save_<id>.bin(저장마다 파일 하나, 이름은 저장 이름과 같음). 레벨, 경험치, 스킬 포인트, 체력, 보호막. 먼저 게임을 종료하세요.
+
 # data/games, indies 16b
 
 %USERPROFILE%\\AppData\\LocalLow\\Joey Drew Studios\\Bendy and the Dark Revival\\data

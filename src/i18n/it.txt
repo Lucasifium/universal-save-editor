@@ -747,6 +747,188 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Cerca di nuovo nei dischi
 
+# data/games, indies 20
+
+<date>.sav (one file per save, named after it) from <game folder>. Money, experience, health, attributes and weapon skills. Close the game first.
+= <date>.sav (un file per salvataggio, con lo stesso nome) da <cartella del gioco>. Denaro, esperienza, salute, attributi e abilità con le armi. Chiudi prima il gioco.
+
+<map>.mpak (one file per map; use the one you are on) from Hard to Be a God\\QuickSave. Money, experience, skill points, health, energy and skills. Close the game first.
+= <map>.mpak (un file per mappa; usa quello della mappa in cui sei) da Hard to Be a God\QuickSave. Denaro, esperienza, punti abilità, salute, energia e abilità. Chiudi prima il gioco.
+
+<player>.PLR (one file per character, named after them) from <game folder>\\SAVE\\<player>. Credits and race results. Close the game first.
+= <player>.PLR (un file per personaggio, con il suo nome) da <cartella del gioco>\SAVE\<player>. Crediti e risultati delle gare. Chiudi prima il gioco.
+
+<save name>.profile (one file per save, named after it) from Mercenaries 2\\SaveGames. Money, fuel and the stock of airstrikes. Close the game first.
+= <save name>.profile (un file per salvataggio, con lo stesso nome) da Mercenaries 2\SaveGames. Denaro, carburante e la scorta di attacchi aerei. Chiudi prima il gioco.
+
+Airstrikes
+= Attacchi aerei
+
+Artillery strikes
+= Colpi d'artiglieria
+
+Bombing runs
+= Bombardamenti
+
+Bunker busters
+= Bombe antibunker
+
+CTW_<campaign>.sav (one file per save, named after it) from Documents\\My Games\\Rise of Legends\\<player>\\Saves. Wealth, and military, research, magic and hero points of the campaign. Close the game first.
+= CTW_<campaign>.sav (un file per salvataggio, con lo stesso nome) da Documents\My Games\Rise of Legends\<player>\Saves. Ricchezza e i punti militari, ricerca, magia ed eroe della campagna. Chiudi prima il gioco.
+
+Cluster bombs
+= Bombe a grappolo
+
+Combat air patrols
+= Pattuglie aeree da combattimento
+
+Crystals (Toy Story)
+= Cristalli (Toy Story)
+
+DMSaveGameData_0.sav from %LOCALAPPDATA%\\JDGame\\Saved\\SaveGames. The tickets you hold. Close the game first.
+= DMSaveGameData_0.sav da %LOCALAPPDATA%\JDGame\Saved\SaveGames. I biglietti che possiedi. Chiudi prima il gioco.
+
+Daisy cutters
+= Bombe Daisy Cutter
+
+Finishes
+= Arrivi
+
+First places
+= Primi posti
+
+Fuel-air bombs
+= Bombe termobariche
+
+Game screen: credits and race results
+= Schermata di gioco: crediti e risultati delle gare
+
+Game screen: gold, experience, potions, ammunition and crafting parts
+= Schermata di gioco: oro, esperienza, pozioni, munizioni e parti per la fabbricazione
+
+Game screen: level, experience, skill points, health and shield
+= Schermata di gioco: livello, esperienza, punti abilità, salute e scudo
+
+Game screen: money, experience, health, attributes and weapon skills
+= Schermata di gioco: denaro, esperienza, salute, attributi e abilità con le armi
+
+Game screen: money, experience, skill points, health, energy and skills
+= Schermata di gioco: denaro, esperienza, punti abilità, salute, energia e abilità
+
+Game screen: money, fuel and the stock of airstrikes
+= Schermata di gioco: denaro, carburante e la scorta di attacchi aerei
+
+Game screen: research samples and the service record
+= Schermata di gioco: campioni di ricerca e stato di servizio
+
+Game screen: serum, experience of the hero and the companions, potions and crafting parts
+= Schermata di gioco: siero, esperienza dell'eroe e dei compagni, pozioni e parti per la fabbricazione
+
+Game screen: serum, experience, ammunition, potions and crafting parts
+= Schermata di gioco: siero, esperienza, munizioni, pozioni e parti per la fabbricazione
+
+Game screen: sparks, and the money of each play set
+= Schermata di gioco: scintille e il denaro di ogni Play Set
+
+Game screen: the gold of all five heroes
+= Schermata di gioco: l'oro di tutti e cinque gli eroi
+
+Game screen: the tickets you hold
+= Schermata di gioco: i biglietti che possiedi
+
+Game screen: wealth, and military, research, magic and hero points of the campaign
+= Schermata di gioco: ricchezza e i punti militari, ricerca, magia ed eroe della campagna
+
+Hero points
+= Punti eroe
+
+Highest points total
+= Totale punti più alto
+
+Laser-guided bombs
+= Bombe a guida laser
+
+Long swords
+= Spade lunghe
+
+MOAB
+= MOAB
+
+Magic points
+= Punti magia
+
+Military points
+= Punti militari
+
+Missions fought
+= Missioni affrontate
+
+Missions won
+= Missioni vinte
+
+Money (Cars)
+= Denaro (Cars)
+
+Money (Monsters University)
+= Denaro (Monsters University)
+
+Money (Pirates of the Caribbean)
+= Denaro (Pirati dei Caraibi)
+
+Money (The Incredibles)
+= Denaro (Gli Incredibili)
+
+Money (The Lone Ranger)
+= Denaro (The Lone Ranger)
+
+P0 from %APPDATA%\\Disney Interactive\\Disney Infinity <N>.0\\<account>\\SavedGame\\win32. Sparks, and the money of each play set. Close the game first.
+= P0 da %APPDATA%\Disney Interactive\Disney Infinity <N>.0\<account>\SavedGame\win32. Scintille e il denaro di ogni Play Set. Chiudi prima il gioco.
+
+Research samples
+= Campioni di ricerca
+
+Rocket artillery
+= Artiglieria lanciarazzi
+
+Second places
+= Secondi posti
+
+Serum
+= Siero
+
+Service record
+= Stato di servizio
+
+Short swords
+= Spade corte
+
+Surgical strikes
+= Attacchi chirurgici
+
+Tank busters
+= Attacchi anticarro
+
+Third places
+= Terzi posti
+
+gauntlet_steam_<account>.sav from %APPDATA%\\Arrowhead\\Gauntlet\\saves. The gold of all five heroes. Close the game first.
+= gauntlet_steam_<account>.sav da %APPDATA%\Arrowhead\Gauntlet\saves. L'oro di tutti e cinque gli eroi. Chiudi prima il gioco.
+
+helldivers_steam_<account>_user.sav from %APPDATA%\\Arrowhead\\Helldivers\\saves. Research samples and the service record. Close the game first.
+= helldivers_steam_<account>_user.sav da %APPDATA%\Arrowhead\Helldivers\saves. Campioni di ricerca e stato di servizio. Chiudi prima il gioco.
+
+save_<date>.fsav (one file per save, named after it) from Documents\\Bound by Flame. Gold, experience, potions, ammunition and crafting parts. Close the game first.
+= save_<date>.fsav (un file per salvataggio, con lo stesso nome) da Documents\Bound by Flame. Oro, esperienza, pozioni, munizioni e parti per la fabbricazione. Chiudi prima il gioco.
+
+save_<date>.fsav (one file per save, named after it) from Documents\\Mars - War Logs. Serum, experience, ammunition, potions and crafting parts. Close the game first.
+= save_<date>.fsav (un file per salvataggio, con lo stesso nome) da Documents\Mars - War Logs. Siero, esperienza, munizioni, pozioni e parti per la fabbricazione. Chiudi prima il gioco.
+
+save_<date>.fsav (one file per save, named after it) from Documents\\The Technomancer. Serum, experience of the hero and the companions, potions and crafting parts. Close the game first.
+= save_<date>.fsav (un file per salvataggio, con lo stesso nome) da Documents\The Technomancer. Siero, esperienza dell'eroe e dei compagni, pozioni e parti per la fabbricazione. Chiudi prima il gioco.
+
+save_<id>.bin (one file per save, named after it) from Documents\\Hard Reset Redux\\profiles\\<profile>. Level, experience, skill points, health and shield. Close the game first.
+= save_<id>.bin (un file per salvataggio, con lo stesso nome) da Documents\Hard Reset Redux\profiles\<profilo>. Livello, esperienza, punti abilità, salute e scudo. Chiudi prima il gioco.
+
 # data/games, indies 16b
 
 %USERPROFILE%\\AppData\\LocalLow\\Joey Drew Studios\\Bendy and the Dark Revival\\data

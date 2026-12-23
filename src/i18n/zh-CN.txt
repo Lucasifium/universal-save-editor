@@ -747,6 +747,188 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# data/games, indies 20
+
+<date>.sav (one file per save, named after it) from <game folder>. Money, experience, health, attributes and weapon skills. Close the game first.
+= <游戏安装文件夹> 中的 <date>.sav（每个存档一个文件，以存档名命名）。金钱、经验、生命、属性和武器技能。请先关闭游戏。
+
+<map>.mpak (one file per map; use the one you are on) from Hard to Be a God\\QuickSave. Money, experience, skill points, health, energy and skills. Close the game first.
+= Hard to Be a God\QuickSave 中的 <map>.mpak（每张地图一个文件；请用你所在地图的文件）。金钱、经验、技能点、生命、能量和技能。请先关闭游戏。
+
+<player>.PLR (one file per character, named after them) from <game folder>\\SAVE\\<player>. Credits and race results. Close the game first.
+= <游戏安装文件夹>\SAVE\<player> 中的 <player>.PLR（每个角色一个文件，以角色命名）。点数和比赛成绩。请先关闭游戏。
+
+<save name>.profile (one file per save, named after it) from Mercenaries 2\\SaveGames. Money, fuel and the stock of airstrikes. Close the game first.
+= Mercenaries 2\SaveGames 中的 <save name>.profile（每个存档一个文件，以存档名命名）。金钱、燃料和空袭库存。请先关闭游戏。
+
+Airstrikes
+= 空袭
+
+Artillery strikes
+= 炮击
+
+Bombing runs
+= 轰炸
+
+Bunker busters
+= 掩体破坏弹
+
+CTW_<campaign>.sav (one file per save, named after it) from Documents\\My Games\\Rise of Legends\\<player>\\Saves. Wealth, and military, research, magic and hero points of the campaign. Close the game first.
+= Documents\My Games\Rise of Legends\<player>\Saves 中的 CTW_<campaign>.sav（每个存档一个文件，以存档名命名）。战役的财富，以及军事、研究、魔法和英雄点数。请先关闭游戏。
+
+Cluster bombs
+= 集束炸弹
+
+Combat air patrols
+= 战斗空中巡逻
+
+Crystals (Toy Story)
+= 水晶（玩具总动员）
+
+DMSaveGameData_0.sav from %LOCALAPPDATA%\\JDGame\\Saved\\SaveGames. The tickets you hold. Close the game first.
+= %LOCALAPPDATA%\JDGame\Saved\SaveGames 中的 DMSaveGameData_0.sav。你持有的票券。请先关闭游戏。
+
+Daisy cutters
+= 滚地球炸弹
+
+Finishes
+= 完赛次数
+
+First places
+= 第一名次数
+
+Fuel-air bombs
+= 燃料空气弹
+
+Game screen: credits and race results
+= 游戏界面：点数和比赛成绩
+
+Game screen: gold, experience, potions, ammunition and crafting parts
+= 游戏界面：金币、经验、药水、弹药和制作材料
+
+Game screen: level, experience, skill points, health and shield
+= 游戏界面：等级、经验、技能点、生命和护盾
+
+Game screen: money, experience, health, attributes and weapon skills
+= 游戏界面：金钱、经验、生命、属性和武器技能
+
+Game screen: money, experience, skill points, health, energy and skills
+= 游戏界面：金钱、经验、技能点、生命、能量和技能
+
+Game screen: money, fuel and the stock of airstrikes
+= 游戏界面：金钱、燃料和空袭库存
+
+Game screen: research samples and the service record
+= 游戏界面：研究样本和服役记录
+
+Game screen: serum, experience of the hero and the companions, potions and crafting parts
+= 游戏界面：血清、主角和同伴的经验、药水和制作材料
+
+Game screen: serum, experience, ammunition, potions and crafting parts
+= 游戏界面：血清、经验、弹药、药水和制作材料
+
+Game screen: sparks, and the money of each play set
+= 游戏界面：火花和每个游戏套装的金钱
+
+Game screen: the gold of all five heroes
+= 游戏界面：五位英雄的金币
+
+Game screen: the tickets you hold
+= 游戏界面：你持有的票券
+
+Game screen: wealth, and military, research, magic and hero points of the campaign
+= 游戏界面：战役的财富，以及军事、研究、魔法和英雄点数
+
+Hero points
+= 英雄点数
+
+Highest points total
+= 最高总积分
+
+Laser-guided bombs
+= 激光制导炸弹
+
+Long swords
+= 长剑
+
+MOAB
+= MOAB
+
+Magic points
+= 魔法点数
+
+Military points
+= 军事点数
+
+Missions fought
+= 参与的任务
+
+Missions won
+= 获胜的任务
+
+Money (Cars)
+= 金钱（赛车总动员）
+
+Money (Monsters University)
+= 金钱（怪兽大学）
+
+Money (Pirates of the Caribbean)
+= 金钱（加勒比海盗）
+
+Money (The Incredibles)
+= 金钱（超人总动员）
+
+Money (The Lone Ranger)
+= 金钱（独行侠）
+
+P0 from %APPDATA%\\Disney Interactive\\Disney Infinity <N>.0\\<account>\\SavedGame\\win32. Sparks, and the money of each play set. Close the game first.
+= %APPDATA%\Disney Interactive\Disney Infinity <N>.0\<account>\SavedGame\win32 中的 P0。火花和每个游戏套装的金钱。请先关闭游戏。
+
+Research samples
+= 研究样本
+
+Rocket artillery
+= 火箭炮
+
+Second places
+= 第二名次数
+
+Serum
+= 血清
+
+Service record
+= 服役记录
+
+Short swords
+= 短剑
+
+Surgical strikes
+= 精确打击
+
+Tank busters
+= 反坦克打击
+
+Third places
+= 第三名次数
+
+gauntlet_steam_<account>.sav from %APPDATA%\\Arrowhead\\Gauntlet\\saves. The gold of all five heroes. Close the game first.
+= %APPDATA%\Arrowhead\Gauntlet\saves 中的 gauntlet_steam_<account>.sav。五位英雄的金币。请先关闭游戏。
+
+helldivers_steam_<account>_user.sav from %APPDATA%\\Arrowhead\\Helldivers\\saves. Research samples and the service record. Close the game first.
+= %APPDATA%\Arrowhead\Helldivers\saves 中的 helldivers_steam_<account>_user.sav。研究样本和服役记录。请先关闭游戏。
+
+save_<date>.fsav (one file per save, named after it) from Documents\\Bound by Flame. Gold, experience, potions, ammunition and crafting parts. Close the game first.
+= Documents\Bound by Flame 中的 save_<date>.fsav（每个存档一个文件，以存档名命名）。金币、经验、药水、弹药和制作材料。请先关闭游戏。
+
+save_<date>.fsav (one file per save, named after it) from Documents\\Mars - War Logs. Serum, experience, ammunition, potions and crafting parts. Close the game first.
+= Documents\Mars - War Logs 中的 save_<date>.fsav（每个存档一个文件，以存档名命名）。血清、经验、弹药、药水和制作材料。请先关闭游戏。
+
+save_<date>.fsav (one file per save, named after it) from Documents\\The Technomancer. Serum, experience of the hero and the companions, potions and crafting parts. Close the game first.
+= Documents\The Technomancer 中的 save_<date>.fsav（每个存档一个文件，以存档名命名）。血清、主角和同伴的经验、药水和制作材料。请先关闭游戏。
+
+save_<id>.bin (one file per save, named after it) from Documents\\Hard Reset Redux\\profiles\\<profile>. Level, experience, skill points, health and shield. Close the game first.
+= Documents\Hard Reset Redux\profiles\<配置> 中的 save_<id>.bin（每个存档一个文件，以存档名命名）。等级、经验、技能点、生命和护盾。请先关闭游戏。
+
 # data/games, indies 16b
 
 %USERPROFILE%\\AppData\\LocalLow\\Joey Drew Studios\\Bendy and the Dark Revival\\data
