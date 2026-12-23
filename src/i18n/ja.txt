@@ -1,5 +1,164 @@
 # src/app.rs
 
+Ballista
+= バリスタ
+
+Game screen: every player's gold and resources, and every hero's level, experience, attributes, spell points, movement, army, war machines, skills, spells and backpack, and the garrisons of the towns. Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8 or newer
+= ゲーム画面：各プレイヤーの金貨と資源、各英雄のレベル、経験値、能力値、呪文ポイント、移動力、軍隊、戦争機械、スキル、呪文、バックパック、町の守備隊。Shadow of Death、Armageddon's Blade、Horn of the Abyss 1.8以降に対応
+
+Game screen: gold, runs, wins, streaks, play time and the bonuses on worn, carried and stashed gear
+= ゲーム画面：ゴールド、ラン数、勝利数、連勝、プレイ時間、装備中・所持中・保管中の装備のボーナス
+
+Game screen: money, bounty and offenses (PC and PlayStation 2). On PC also every car's bounty, heat level, upgrades and Junkman parts, and the reward markers
+= ゲーム画面：所持金、賞金額、違反（PCとPlayStation 2）。PC版では各車の賞金額、手配レベル、アップグレード、Junkmanパーツ、報酬マーカーも編集できます
+
+Close the game first. Level and experience are separate numbers in the save: change them together. Heroes 'not hired' are the unused pool.
+= 先にゲームを閉じてください。レベルと経験値はセーブ内で別々の数値なので、一緒に変更してください。「not hired」の英雄は未使用のプールです。
+
+A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+).
+= ゲームのGamesフォルダーにある.GM1、.CGM、.GM2のセーブ（Shadow of Death、Armageddon's Blade、Horn of the Abyss 1.8以降）。
+
+Basic skill
+= 初級
+
+Advanced skill
+= 中級
+
+Expert skill
+= 上級
+
+A 2005 profile. The PC version also shows the cars, their upgrades and the reward markers.
+= 2005年版のプロフィール。PC版では車、アップグレード、報酬マーカーも表示されます。
+
+Total bounty
+= 合計懸賞金
+
+Bounty of past cars
+= 手放した車の懸賞金
+
+Blacklist rival
+= ブラックリストのライバル
+
+Reward markers
+= 報酬マーカー
+
+Offenses of past cars
+= 手放した車の違反
+
+Heat level
+= 手配レベル
+
+Police escapes
+= 逃走成功
+
+Car upgrades
+= 車のアップグレード
+
+Junkman parts
+= ジャンクマンパーツ
+
+Offenses
+= 違反
+
+Speeding
+= スピード違反
+
+Excessive speeding
+= 大幅なスピード違反
+
+Reckless driving
+= 危険運転
+
+Ramming a police vehicle
+= 警察車両への体当たり
+
+Hit and run
+= 当て逃げ
+
+Damage to property
+= 器物損壊
+
+Resisting arrest
+= 逮捕への抵抗
+
+Driving off roadway
+= 道路外走行
+
+My Cars upgrades
+= マイカーのアップグレード
+
+My Cars Junkman parts
+= マイカーのジャンクマンパーツ
+
+Nitrous
+= ナイトロ
+
+Town garrisons
+= 町の守備隊
+
+War machines and spell books
+= 戦争機械と呪文書
+
+Spell book
+= 呪文書
+
+Ammo cart
+= 弾薬車
+
+First aid tent
+= 救護テント
+
+Epic
+= エピック
+
+Mythic
+= ミシック
+
+Immortal
+= イモータル
+
+Hands
+= 手
+
+Waist
+= 腰
+
+Ring
+= 指輪
+
+Gear bonuses
+= 装備のボーナス
+
+Unique items aren't listed: the game always gives them the same bonuses.
+= ユニークアイテムは表示されません。ゲームが常に同じボーナスを付けるためです。
+
+Raises every part to the best level the car can have and fits the Junkman's version of it.
+= すべてのパーツをその車の最高レベルにし、ジャンクマン版を取り付けます。
+
+Max upgrades
+= アップグレード最大
+
+Every car already has the best parts.
+= すべての車がすでに最高のパーツを装着しています。
+
+Spells in the book
+= 呪文書の呪文
+
+Learn every spell
+= すべての呪文を覚える
+
+Writes every spell into this hero's spell book.
+= この英雄の呪文書にすべての呪文を書き込みます。
+
+Secondary skills
+= 二次スキル
+
+A hero can have eight secondary skills.
+= 英雄が持てる二次スキルは8つまでです。
+
+Artifacts go into the backpack. Put them on in the game, which then adds their bonuses.
+= アーティファクトはバックパックに入ります。ゲーム内で装備するとボーナスが加わります。
+
 Game screen: Zeni, TP medals, items, capsules, Super Souls and clothes by name, the skills you have learned, and each custom character's level, experience and attributes. Edit offline only
 = ゲーム画面：ゼニー、TPメダル、名前つきのアイテム・カプセル・スーパーソウル・衣装、習得したスキル、各アバターのレベル・経験値・能力値。オフラインでのみ編集してください
 
@@ -14753,14 +14912,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 A
 = A
 
-A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+). Each player's resources, and each hero's level, experience, attributes, spell points, movement, army and the skills they already have.
-= ゲームのGamesフォルダーにある.GM1、.CGM、.GM2のセーブ（Shadow of Death、Armageddon's Blade、Horn of the Abyss 1.8以降）。各プレイヤーの資源と、各英雄のレベル、経験値、能力値、呪文ポイント、移動力、軍隊、すでに習得しているスキル。
-
 A .prison save. The bank balance, the top-level settings and the bureaucracy research (each item's progress, 0 not started to 1 done) are shown; the rest of the file is left byte for byte as it was. Finishing research here doesn't spend money or staff time.
 = .prison セーブです。銀行残高、主要な設定、官僚制の研究（各項目の進捗、0 は未着手、1 は完了）を表示します。ファイルの他の部分は 1 バイトも変わりません。ここで研究を完了してもお金や職員の時間は使いません。
-
-A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
-= 2005のプロファイル（PCまたはPlayStation 2）。保存時にファイルのMD5が作り直されます
 
 A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for you). Name, gold, experience, play time, party members, and the item, weapon and armor ids. Layout from BenjaminUrquhart's DeltatravelerSaveEditor.
 = SAVEn.sav（.NET BinaryFormatterファイル。自動で展開され、書き戻されます）。名前、ゴールド、経験値、プレイ時間、パーティメンバー、アイテム・武器・防具のID。構造はBenjaminUrquhartのDeltatravelerSaveEditorによります。
@@ -20054,9 +20207,6 @@ Purple key (94)
 
 Purse
 = 財布
-
-Pursuit bounty
-= 追跡賞金
 
 Puzzle mode unlocked (1 = yes)
 = パズルモード解放済み (1 = はい)
@@ -37802,9 +37952,6 @@ Game screen: every file in the flash with its coins, each party member's level, 
 Game screen: every party member's level, experience, attributes, skills and free points, and each inventory (rubles are the Money item). The save's gzip packing is opened and closed for you
 = ゲーム画面: すべてのパーティメンバーのレベル、経験値、能力値、スキル、未使用のポイント、および各インベントリ (ルーブルは Money アイテム)。セーブの gzip 圧縮は自動で展開され、再び圧縮されます
 
-Game screen: every player's gold and resources, and every hero's level, experience, attributes, spell points, movement, army (creature and count) and the skills they already have. Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8 or newer; the save's gzip packing is opened and closed for you
-= ゲーム画面: すべてのプレイヤーのゴールドと資源、すべてのヒーローのレベル、経験値、能力値、呪文ポイント、移動力、軍隊 (クリーチャーと数)、習得済みのスキル。Shadow of Death、Armageddon's Blade、Horn of the Abyss 1.8 以降が対象です。セーブの gzip 圧縮は自動で展開され、再び圧縮されます
-
 Game screen: every save slot's difficulty (Normal, Easy, Hard), health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo; equipment, items and the stage are shown. The freeware Cave Story's Profile.dat opens too
 = ゲーム画面: すべてのセーブスロットの難易度 (Normal、Easy、Hard)、体力、最大体力、Whimsical Stars、各武器の種類、レベル、エネルギー、弾薬。装備、アイテム、ステージも表示されます。フリーウェア版 Cave Story の Profile.dat も開けます
 
@@ -37930,9 +38077,6 @@ Game screen: gold, popularity, karma, experience and the whole inventory (ingred
 
 Game screen: gold, relic dust, soul, spire shards and every hero's level, experience and skill points. The save container is opened and packed again
 = ゲーム画面: ゴールド、レリックダスト、ソウル、スパイアシャード、すべてのヒーローのレベル、経験値、スキルポイント。セーブコンテナーを開き、再び圧縮します
-
-Game screen: gold, runs, wins, streaks and play time. The JSON held inside the save's strings is opened and written back as strings
-= ゲーム画面: ゴールド、ラン回数、勝利数、連勝数、プレイ時間。セーブの文字列に含まれる JSON は開き、文字列として書き戻します
 
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = ゲーム画面: ゴールド、道場のストック EXP、共有スキルポイント、ストックされた武器熟練度、城の木材、鉱物、布。Steam アカウント番号で復号して開き、保存時に再び暗号化します
@@ -39386,9 +39530,6 @@ Close the game first. Edit one checkpoint at a time; the game reads Checkpoints\
 Close the game first. Item counts go up to 20; key items are single items. Techs, titles, recipes and the Collector's Book are not shown.
 = 先にゲームを閉じてください。アイテム数は20まで、キーアイテムは1個のみです。技、称号、レシピ、コレクターズブックは表示されません。
 
-Close the game first. Level and experience are separate numbers in the save: change them together. Skills that a hero already has can change level; heroes 'not hired' are the unused pool.
-= 先にゲームを閉じてください。レベルと経験値はセーブ内で別々の数値なので、一緒に変更してください。英雄がすでに持つスキルはレベルを変更できます。「未雇用」の英雄は未使用のプールです。
-
 Close the game first. Life counts quarters: 4 is one cell (the game's most is 15 cells, 60). The load menu's copy of life and energy is written again for you.
 = 先にゲームを閉じてください。ライフは4分の1単位です（4 = 1セル、ゲームの最大は15セル = 60）。ロードメニュー側のライフとエネルギーのコピーも書き直されます。
 
@@ -39844,9 +39985,6 @@ autosave1.dat, manualsave0.dat, quicksave0.dat ... (the profile file next to the
 
 Raises common and uncommon resources to 200, rare ones to 35 and very rare ones to 15, the largest Resource Pouch capacities the Horizon wiki lists. Legendary resources, food, ammunition, outfits and key items are left alone.
 = 一般リソースと準レアリソースを 200、レア（希少）を 35、超レアを 15 にします。Horizon Wiki に載っているリソースポーチの最大容量です。伝説級のリソース、食料、弾薬、衣装、キーアイテムは変更しません。
-
-Game screen: money and pursuit bounty of a profile file (PC and PlayStation 2 layouts); the file's MD5 is made again on save
-= ゲーム画面：プロフィールファイルの所持金と手配報奨金（PC版とPlayStation 2版の形式）。保存時にファイルのMD5を再計算します。
 
 # src/app.rs and src/formats.rs (opening progress)
 Reading the file
@@ -56530,12 +56668,6 @@ Tower {0}
 
 Championship {0}
 = 選手権 {0}
-
-Your faction's account
-= 自分の勢力の口座
-
-Ships, stations and wares are in the Advanced tab.
-= 船、ステーション、商品は「詳細」タブにあります。
 
 What the Avenger has in storage.
 = アベンジャーの倉庫にある物。

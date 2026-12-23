@@ -5,8 +5,10 @@
 //! records and their armies are found by their shape, as the MIT-licensed h3sed does, and
 //! values are edited in place: nothing moves and the length never changes.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Choices, Kind};
+use crate::i18n::tx;
 use crate::tree::TreeDoc;
+use serde_json::Value;
 
 pub const KIND: &str = "Heroes of Might and Magic III save";
 
@@ -47,14 +49,34 @@ struct Layout {
     /// Bytes from the start of a hero record to its end.
     len: usize,
     skills: usize,
+    /// Where a hero record keeps the order the skills are shown in.
+    skill_order: usize,
     faction_len: usize,
+    /// Bytes from the start of a town record to the next, without the name.
+    town_len: usize,
 }
+
+const HOTA: Layout = Layout { len: 1122, skills: 30, skill_order: 1092, faction_len: 149, town_len: 567 };
+const SOD: Layout = Layout { len: 1056, skills: 28, skill_order: 210, faction_len: 145, town_len: 382 };
+const NONE: [u8; 4] = [255; 4];
+/// Places in a hero record: number of skills, skill levels, spells in the book, spells that can be
+/// cast, what is worn, and the backpack.
+const SKILL_COUNT: usize = 43;
+const SKILL_LEVEL: usize = 182;
+const BOOK: usize = 242;
+const CASTABLE: usize = 312;
+const WORN: std::ops::Range<usize> = 382..534;
+const BACKPACK: usize = 534;
+const BACKPACK_SLOTS: usize = 64;
+/// Worn artifacts that let a hero cast spells that aren't in the book: the four tomes and the
+/// Spellbinder's Hat.
+const SPELL_ARTIFACTS: [u32; 5] = [86, 87, 88, 89, 124];
 
 fn layout(d: &[u8]) -> Option<Layout> {
     if is_hota(d) {
-        (d[12] >= 10).then_some(Layout { len: 1122, skills: 30, faction_len: 149 })
+        (d[12] >= 10).then_some(HOTA)
     } else {
-        (42..=43).contains(&d[8]).then_some(Layout { len: 1056, skills: 28, faction_len: 145 })
+        (42..=43).contains(&d[8]).then_some(SOD)
     }
 }
 
@@ -145,20 +167,56 @@ fn faction_ok(d: &[u8], b: usize, len: usize, heroes: usize) -> bool {
 
 fn creature_options(d: &[u8]) -> Vec<(String, u64)> {
     let extra: &[(u32, &str)] = if is_hota(d) { HOTA_CREATURES } else { &[] };
-    CREATURES.iter().chain(extra).map(|(i, n)| (n.to_string(), u64::from(*i))).collect()
+    options(CREATURES.iter().chain(extra))
 }
 
-pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    if !looks(d) {
-        return Err("not a Heroes III save".into());
+/// "Nothing" and the given things.
+fn options<'a>(things: impl Iterator<Item = &'a (u32, &'a str)>) -> Vec<(String, u64)> {
+    std::iter::once(&(u32::MAX, "Nothing")).chain(things).map(|(i, n)| (n.to_string(), u64::from(*i))).collect()
+}
+
+fn artifact_options(d: &[u8]) -> Vec<(String, u64)> {
+    let extra: &[(u32, &str)] = if is_hota(d) { HOTA_ARTIFACTS } else { &[] };
+    // Armageddon's Blade doesn't have the combined artifacts yet.
+    let early = d[8] == 42 && d[12] == 1;
+    let mut list = options(ARTIFACTS.iter().chain(extra).filter(|a| !early || a.0 <= 128));
+    list[1..].sort();
+    list
+}
+
+/// Where a hero record keeps the ballista, ammo cart, first aid tent and spell book.
+const MACHINES: [usize; 4] = [486, 494, 502, 518];
+
+/// What stands in the places for war machines and the spell book: label, place, choices.
+fn machines(hota: bool) -> [(&'static str, usize, Vec<(String, u64)>); 4] {
+    let cannon: &[(u32, &str)] = if hota { &[(146, "Cannon")] } else { &[] };
+    [
+        ("Spell book", MACHINES[3], options([(0, "Spell book")].iter())),
+        ("Ballista", MACHINES[0], options([(4, "Ballista")].iter().chain(cannon))),
+        ("Ammo cart", MACHINES[1], options([(5, "Ammo cart")].iter())),
+        ("First aid tent", MACHINES[2], options([(6, "First aid tent")].iter())),
+    ]
+}
+
+fn put_army(bl: &mut Builder, group: &str, owner: &str, ids: usize, counts: usize, creatures: &Choices) {
+    for slot in 0..7 {
+        // `army` keeps these two in step, so a slot where they already disagree is left alone.
+        if (bl.d[ids + 4 * slot..][..4] == NONE) != (bl.d[counts + 4 * slot..][..4] == [0; 4]) {
+            continue;
+        }
+        let row = format!("{owner} / slot {}", slot + 1);
+        if bl.pick_from(&[group, &row, "Creature"], ids + 4 * slot, Kind::U32, creatures).is_some() {
+            bl.ranged(&[group, &row, "Count"], counts + 4 * slot, Kind::U32, 0, 1_000_000);
+        }
     }
-    let lay = layout(d).ok_or("this Heroes III version isn't supported (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8 or newer are)")?;
-    let hota = is_hota(d);
-    // The hero records, one after another (a biography may sit in front of each).
+}
+
+/// The hero records, one after another (a biography may sit in front of each).
+fn find_heroes(d: &[u8], lay: &Layout) -> Vec<usize> {
     let mut heroes: Vec<usize> = Vec::new();
     let mut pos = 30_000usize;
     while pos + lay.len <= d.len() {
-        if hero_at(d, pos, &lay, hota) {
+        if hero_at(d, pos, lay, is_hota(d)) {
             heroes.push(pos);
             pos += lay.len;
         } else {
@@ -169,23 +227,110 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
+    heroes
+}
+
+/// The player records, which sit right in front of the first town.
+fn find_players(d: &[u8], lay: &Layout, first_hero: usize) -> Option<usize> {
+    let b = lay.faction_len;
+    let from = first_hero.saturating_sub(48 * 600 + 5000).max(30_000);
+    (from..first_hero).filter(|&p| is_town(d, p, lay)).filter_map(|p| p.checked_sub(8 * b)).find(|q| (0..8).all(|k| faction_ok(d, q + k * b, b, 250)))
+}
+
+/// Every town, starting with the one behind the player records.
+fn find_towns(d: &[u8], lay: &Layout, first_hero: usize) -> Vec<usize> {
+    let next = |p: &usize| Some(p + lay.town_len + d[p + 69] as usize).filter(|&n| n < first_hero && is_town(d, n, lay));
+    std::iter::successors(find_players(d, lay, first_hero).map(|q| q + 8 * lay.faction_len), next).collect()
+}
+
+fn id_at(d: &[u8], at: usize) -> u32 {
+    u32::from_le_bytes(d[at..at + 4].try_into().unwrap())
+}
+
+/// Brings what goes with the changed values in line.
+fn follow(out: &mut Vec<u8>, before: &[u8]) {
+    let Some(lay) = layout(before) else { return };
+    let heroes = find_heroes(before, &lay);
+    let Some(&first) = heroes.first() else { return };
+    for &s in &heroes {
+        if out[s..s + lay.len] == before[s..s + lay.len] {
+            continue;
+        }
+        army(out, before, s + 113, s + 141);
+        for i in 0..lay.skills {
+            let (had, has) = (before[s + SKILL_LEVEL + i] > 0, out[s + SKILL_LEVEL + i] > 0);
+            let order = s + lay.skill_order;
+            if has && !had {
+                out[s + SKILL_COUNT] += 1;
+                out[order + i] = out[s + SKILL_COUNT];
+            } else if had && !has {
+                let gone = std::mem::take(&mut out[order + i]);
+                out[s + SKILL_COUNT] = out[s + SKILL_COUNT].saturating_sub(1);
+                out[order..order + lay.skills].iter_mut().filter(|o| **o > gone).for_each(|o| *o -= 1);
+            }
+        }
+        let helped = WORN.step_by(8).any(|w| SPELL_ARTIFACTS.contains(&id_at(before, s + w)));
+        for i in 0..SPELLS.len() {
+            let has = out[s + BOOK + i];
+            if has != before[s + BOOK + i] && (has == 1 || !helped) {
+                out[s + CASTABLE + i] = has;
+            }
+        }
+        for at in (0..BACKPACK_SLOTS).map(|i| BACKPACK + i * 8).chain(MACHINES).map(|at| s + at) {
+            if out[at..at + 4] != before[at..at + 4] {
+                let rest = if out[at..at + 4] == NONE { [0; 4] } else { NONE };
+                out[at + 4..at + 8].copy_from_slice(&rest);
+            }
+        }
+    }
+    for p in find_towns(before, &lay, first) {
+        army(out, before, p + 9, p + 37);
+    }
+}
+
+/// A place with a creature holds at least one of them, and one without holds none.
+fn army(out: &mut [u8], before: &[u8], ids: usize, counts: usize) {
+    for (id, count) in (0..7).map(|i| (ids + i * 4, counts + i * 4)) {
+        if out[id..id + 4] == before[id..id + 4] && out[count..count + 4] == before[count..count + 4] {
+            continue;
+        }
+        if out[id..id + 4] == NONE {
+            out[count..count + 4].fill(0);
+        } else if out[count..count + 4] == [0; 4] {
+            out[count] = 1;
+        }
+    }
+}
+
+/// The view with `army` applied to it.
+fn whole_armies(view: &Value) -> Value {
+    let mut view = view.clone();
+    for group in ["Army", "Garrison"] {
+        for row in view.get_mut(group).and_then(Value::as_object_mut).into_iter().flat_map(|m| m.values_mut()) {
+            let empty = row["Creature"] == "Nothing";
+            if let Some(count) = row.get_mut("Count") {
+                if empty || *count == 0 {
+                    *count = i32::from(!empty).into();
+                }
+            }
+        }
+    }
+    view
+}
+
+pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+    if !looks(d) {
+        return Err("not a Heroes III save".into());
+    }
+    let lay = layout(d).ok_or("this Heroes III version isn't supported (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8 or newer are)")?;
+    let hota = is_hota(d);
+    let heroes = find_heroes(d, &lay);
     if heroes.is_empty() {
         return Err("no heroes found in this save".into());
     }
     let first_hero = heroes[0];
-    // The eight player records sit right in front of the first town.
     let b = lay.faction_len;
-    let mut factions_at = None;
-    let from = first_hero.saturating_sub(48 * 600 + 5000).max(30_000);
-    for p in from..first_hero {
-        if is_town(d, p, &lay) {
-            let q = p.wrapping_sub(8 * b);
-            if q < p && (0..8).all(|k| faction_ok(d, q + k * b, b, 250)) {
-                factions_at = Some(q);
-                break;
-            }
-        }
-    }
+    let factions_at = find_players(d, &lay, first_hero);
     let mut bl = Builder::new(d);
     // The record length differs between versions: the resources are at the same place.
     if let Some(q) = factions_at {
@@ -209,7 +354,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    let options = creature_options(d);
+    let creatures = Choices::new(&creature_options(d));
+    let artifacts = Choices::new(&artifact_options(d));
+    let levels = ["None", tx("Basic skill"), tx("Advanced skill"), tx("Expert skill")].iter().zip(0..).map(|(n, v)| (n.to_string(), v)).collect::<Vec<_>>();
+    let machines = machines(hota);
     let mut seen: std::collections::HashMap<String, usize> = std::collections::HashMap::new();
     for &s in &heroes {
         let raw = &d[s + 169..s + 181];
@@ -232,30 +380,39 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         bl.ranged(&["Heroes", key, "Spell points"], s + 47, Kind::U16, 0, 65_535);
         bl.ranged(&["Heroes", key, "Movement left"], s + 35, Kind::U32, 0, 1_000_000);
         bl.ranged(&["Heroes", key, "Movement (full)"], s + 31, Kind::U32, 0, 1_000_000);
-        // Only the heroes in play have an army worth listing: the unhired ones are the pool.
-        for slot in 0..if d[s] <= 7 { 7 } else { 0 } {
-            let id_at = s + 113 + 4 * slot;
-            if d[id_at..id_at + 4] == [255; 4] {
-                continue;
-            }
-            let row = format!("{key} / slot {}", slot + 1);
-            let row = row.as_str();
-            bl.pick(&["Army", row, "Creature"], id_at, Kind::U32, &options);
-            bl.ranged(&["Army", row, "Count"], s + 141 + 4 * slot, Kind::U32, 1, 1_000_000);
+        // Only the heroes in play are worth listing in full: the unhired ones are the pool.
+        if d[s] > 7 {
+            continue;
+        }
+        put_army(&mut bl, "Army", key, s + 113, s + 141, &creatures);
+        for (label, at, options) in &machines {
+            bl.pick(&["Heroes", key, label], s + at, Kind::U32, options);
         }
         for (i, skill) in SKILLS.iter().enumerate().take(lay.skills) {
-            if d[s + 182 + i] > 0 && d[s] <= 7 {
-                let row = format!("{key} / {skill}");
-                bl.pick(
-                    &["Skills", row.as_str(), "Level"],
-                    s + 182 + i,
-                    Kind::U8,
-                    &[("Basic".to_string(), 1), ("Advanced".to_string(), 2), ("Expert".to_string(), 3)],
-                );
+            bl.pick(&["Skills", key, skill], s + SKILL_LEVEL + i, Kind::U8, &levels);
+        }
+        for (i, spell) in SPELLS {
+            bl.tick(&["Spells", key, spell], s + BOOK + i, Kind::U8, 0);
+        }
+        for i in 0..BACKPACK_SLOTS {
+            let at = s + BACKPACK + i * 8;
+            let slot = (i + 1).to_string();
+            if bl.pick_from(&["Backpack", key, &slot], at, Kind::U32, &artifacts).is_none() {
+                let name = [(1, "Spell Scroll"), (2, "The Grail")].iter().find(|a| a.0 == id_at(d, at)).map_or_else(|| format!("Artifact {}", id_at(d, at)), |a| a.1.to_string());
+                bl.info(&["Backpack", key, &slot], name);
             }
         }
     }
-    Ok(bl.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. Level and experience are separate numbers in the save: change them together. Skills that a hero already has can change level; heroes 'not hired' are the unused pool.")))
+    for p in find_towns(d, &lay, first_hero).into_iter().filter(|&p| d[p] <= 7) {
+        let name = String::from_utf8_lossy(&d[p + 71..p + 71 + d[p + 69] as usize]);
+        let key = format!("{name} [{}]", COLOURS[d[p] as usize]);
+        let count = seen.entry(format!("town {key}")).or_insert(0);
+        *count += 1;
+        let key = if *count > 1 { format!("{key} #{count}") } else { key };
+        put_army(&mut bl, "Garrison", &key, p + 9, p + 37, &creatures);
+    }
+    bl.becomes(whole_armies);
+    Ok(bl.finish(KIND, Checksum::Against(follow)).with_note(tx("Close the game first. Level and experience are separate numbers in the save: change them together. Heroes 'not hired' are the unused pool.")))
 }
 
 #[cfg(test)]
@@ -265,7 +422,7 @@ mod tests {
     /// A save shaped like the game's: header, eight player records in front of a town, then hero
     /// records (the shapes are all the reader goes by).
     fn fake(hota: bool) -> Vec<u8> {
-        let lay = if hota { Layout { len: 1122, skills: 30, faction_len: 149 } } else { Layout { len: 1056, skills: 28, faction_len: 145 } };
+        let lay = if hota { HOTA } else { SOD };
         let mut d = vec![0u8; 40_000];
         d[..5].copy_from_slice(b"H3SVG");
         d[8] = if hota { 44 } else { 42 };
@@ -345,7 +502,7 @@ mod tests {
             assert_eq!(t.view.pointer("/Heroes/Orrin [Red]/Experience").unwrap(), 5000);
             assert_eq!(t.view.pointer("/Army/Orrin [Red] ~1 slot 1/Count").unwrap(), 20);
             assert_eq!(t.view.pointer("/Army/Orrin [Red] ~1 slot 1/Creature").unwrap(), "Pikeman");
-            assert_eq!(t.view.pointer("/Skills/Orrin [Red] ~1 Wisdom/Level").unwrap(), "Advanced");
+            assert_eq!(t.view.pointer("/Skills/Orrin [Red]/Wisdom").unwrap(), "Advanced skill");
             t.set("/Players/Red/Gold", 777_777.into()).unwrap();
             t.set("/Heroes/Orrin [Red]/Attack", 50.into()).unwrap();
             t.set("/Army/Orrin [Red] ~1 slot 1/Count", 500.into()).unwrap();
