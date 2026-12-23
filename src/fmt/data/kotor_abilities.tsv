@@ -1,0 +1,310 @@
+# feats and Force powers: kind, the game that has it first, id, name
+feat	1	1	Advanced Jedi Defense
+feat	1	3	Two-Weapon Fighting
+feat	1	4	Armor Proficiency: Heavy
+feat	1	5	Armor Proficiency: Light
+feat	1	6	Armor Proficiency: Medium
+feat	1	7	Caution
+feat	1	8	Critical Strike
+feat	1	9	Improved Two-Weapon Fighting
+feat	1	10	Empathy
+feat	1	11	Flurry
+feat	1	12	Gear Head
+feat	1	13	Conditioning
+feat	1	14	Implant Level 1
+feat	1	15	Implant Level 2
+feat	1	16	Implant Level 3
+feat	1	17	Improved Power Attack
+feat	1	18	Improved Power Blast
+feat	1	19	Improved Critical Strike
+feat	1	20	Improved Sniper Shot
+feat	1	21	Improved Conditioning
+feat	1	22	Master Conditioning
+feat	1	24	Master Jedi Defense
+feat	1	26	Master Rapid Shot
+feat	1	28	Power Attack
+feat	1	29	Power Blast
+feat	1	30	Rapid Shot
+feat	1	31	Sniper Shot
+feat	1	32	Weapon Focus: Blaster Pistol
+feat	1	33	Weapon Focus: Blaster Rifle
+feat	1	35	Weapon Focus: Heavy Weapons
+feat	1	36	Weapon Focus: Lightsaber
+feat	1	37	Weapon Focus: Melee Weapons
+feat	1	39	Weapon Proficiency: Blaster Pistol
+feat	1	40	Weapon Proficiency: Blaster Rifle
+feat	1	42	Weapon Proficiency: Heavy Weapons
+feat	1	43	Weapon Proficiency: Lightsaber
+feat	1	44	Weapon Proficiency: Melee Weapons
+feat	1	46	Weapon Specialization: Blaster Pistol
+feat	1	47	Weapon Specialization: Blaster Rifle
+feat	1	49	Weapon Specialization: Heavy Weapons
+feat	1	50	Weapon Specialization: Lightsaber
+feat	1	51	Weapon Specialization: Melee Weapons
+feat	1	53	Master Flurry
+feat	1	55	Jedi Defense
+feat	1	56	Uncanny Dodge 1
+feat	1	57	Uncanny Dodge 2
+feat	1	60	Sneak Attack I
+feat	1	61	Sneak Attack II
+feat	1	62	Sneak Attack III
+feat	1	63	Sneak Attack IV
+feat	1	64	Sneak Attack V
+feat	1	65	Sneak Attack VI
+feat	1	66	Sneak Attack VII
+feat	1	67	Sneak Attack VIII
+feat	1	68	Sneak Attack IX
+feat	1	69	Sneak Attack X
+feat	1	77	Master Sniper Shot
+feat	1	78	Droid Upgrade Class 1
+feat	1	79	Droid Upgrade Class 2
+feat	1	80	Droid Upgrade Class 3
+feat	1	81	Master Critical Strike
+feat	1	82	Master Power Blast
+feat	1	83	Master Power Attack
+feat	1	84	Toughness
+feat	1	85	Master Two-Weapon Fighting
+feat	1	88	Force Focus
+feat	1	89	Advanced Force Focus
+feat	1	90	Master Force Focus
+feat	1	91	Improved Flurry
+feat	1	92	Improved Rapid Shot
+feat	1	94	Battle Meditation
+feat	1	95	Wookiee Toughness
+feat	1	96	Blaster Integration
+feat	1	97	Force Camouflage
+feat	1	98	Force Immunity: Fear
+feat	1	99	Force Immunity: Stun
+feat	1	100	Force Immunity: Paralysis
+feat	1	101	Force Jump
+feat	1	102	Improved Force Jump
+feat	1	103	Master Force Jump
+feat	1	104	Scoundrel's Luck
+feat	1	105	Improved Scoundrel's Luck
+feat	1	106	Master Scoundrel's Luck
+feat	1	107	Jedi Sense
+feat	1	108	Knight Sense
+feat	1	109	Master Sense
+feat	1	110	Combat Logic Upgrade
+feat	1	111	Tactician Logic Upgrade
+feat	1	112	Battle Droid Logic Upgrade
+feat	1	113	Dueling
+feat	1	114	Improved Dueling
+feat	1	115	Master Dueling
+feat	1	116	Force Sensitive
+feat	1	117	Improved Caution
+feat	1	118	Master Caution
+feat	1	119	Improved Gear Head
+feat	1	120	Master Gear Head
+feat	1	121	Improved Empathy
+feat	1	122	Master Empathy
+feat	1	123	Improved Toughness
+feat	1	124	Master Toughness
+feat	2	125	Evasion
+feat	2	126	Targeting I
+feat	2	127	Targeting II
+feat	2	128	Targeting III
+feat	2	129	Targeting IV
+feat	2	130	Targeting V
+feat	2	131	Targeting VI
+feat	2	132	Targeting VII
+feat	2	133	Targeting VIII
+feat	2	139	Close Combat
+feat	2	140	Improved Close Combat
+feat	2	143	Regenerate Force Points
+feat	2	149	Dark Side Corruption
+feat	2	150	Ignore Pain I
+feat	2	151	Ignore Pain II
+feat	2	152	Ignore Pain III
+feat	2	153	Increase Combat Damage I
+feat	2	154	Increase Combat Damage II
+feat	2	155	Increase Combat Damage III
+feat	2	156	Superior Weapon Focus: Lightsaber I
+feat	2	157	Superior Weapon Focus: Lightsaber II
+feat	2	158	Superior Weapon Focus: Lightsaber III
+feat	2	159	Superior Weapon Focus: Two-Weapon Fighting I
+feat	2	160	Superior Weapon Focus: Two-Weapon Fighting II
+feat	2	161	Superior Weapon Focus: Two-Weapon Fighting III
+feat	2	167	Light Side Enlightenment
+feat	2	168	Deflect
+feat	2	169	Inner Strength I
+feat	2	170	Inner Strength II
+feat	2	171	Inner Strength III
+feat	2	172	Increase Melee Damage I
+feat	2	173	Increase Melee Damage II
+feat	2	174	Increase Melee Damage III
+feat	2	175	Craft
+feat	2	176	Mastercraft Weapons I
+feat	2	177	Mastercraft Weapons II
+feat	2	178	Mastercraft Weapons III
+feat	2	179	Mastercraft Armor I
+feat	2	180	Mastercraft Armor II
+feat	2	181	Mastercraft Armor III
+feat	2	182	Droid Interface
+feat	2	183	Class Skill: Awareness
+feat	2	184	Class Skill: Computer Use
+feat	2	185	Class Skill: Demolitions
+feat	2	186	Class Skill: Repair
+feat	2	187	Class Skill: Security
+feat	2	188	Class Skill: Stealth
+feat	2	189	Class Skill: Treat Injury
+feat	2	190	Dual Strike
+feat	2	191	Improved Dual Strike
+feat	2	192	Master Dual Strike
+feat	2	193	Finesse: Lightsabers
+feat	2	194	Finesse: Melee Weapons
+feat	2	195	Mobility
+feat	2	196	Regenerate Vitality Points
+feat	2	197	Stealth Run
+feat	2	198	Kinetic Combat
+feat	2	199	Survival
+feat	2	200	Mandalorian Courage
+feat	2	201	Personal Cloaking Shield
+feat	2	202	Mentor
+feat	2	203	Implant Switching
+feat	2	204	Spirit
+feat	2	205	Force Chain
+feat	2	206	War Veteran
+feat	2	208	Weapon Proficiency: Wrist-Mounted
+feat	2	209	Echani Strike I
+feat	2	210	Echani Strike II
+feat	2	211	Echani Strike III
+feat	2	212	Unarmed Specialist I
+feat	2	213	Unarmed Specialist II
+feat	2	214	Unarmed Specialist III
+feat	2	215	Unarmed Specialist IV
+feat	2	216	Unarmed Specialist V
+feat	2	217	Unarmed Specialist VI
+feat	2	218	Unarmed Specialist VII
+feat	2	219	Unarmed Specialist VIII
+feat	2	220	Shield Breaker
+feat	2	221	Repulsor Strike
+feat	2	222	Electrical Strike
+feat	2	223	Gravitonic Strike
+feat	2	224	Wookiee Toughness II
+feat	2	225	Wookiee Toughness III
+feat	2	228	Assassin Protocol I
+feat	2	229	Assassin Protocol II
+feat	2	230	Assassin Protocol III
+feat	2	231	Wookiee Rage I
+feat	2	232	Wookiee Rage II
+feat	2	233	Wookiee Rage III
+feat	2	234	Droid Trick
+feat	2	235	Droid Confusion
+feat	2	236	Fighting Spirit
+feat	2	237	Heroic Resolve
+feat	2	238	Mine Immunity
+feat	2	239	Point Guard
+feat	2	240	Precise Shot I
+feat	2	241	Precise Shot II
+feat	2	242	Precise Shot III
+feat	2	243	Precise Shot IV
+feat	2	244	Precise Shot V
+power	1	4	Advanced Throw Lightsaber
+power	1	6	Affect Mind
+power	1	7	Affliction
+power	1	8	Burst of Speed
+power	1	9	Choke
+power	1	10	Cure
+power	1	11	Death Field
+power	1	12	Disable Droid
+power	1	13	Destroy Droid
+power	1	14	Dominate Mind
+power	1	15	Drain Life
+power	1	16	Fear
+power	1	17	Force Armor
+power	1	18	Force Aura
+power	1	19	Force Breach
+power	1	20	Force Immunity
+power	1	22	Force Valor
+power	1	23	Force Push
+power	1	24	Force Shield
+power	1	25	Force Storm
+power	1	26	Force Wave
+power	1	27	Force Whirlwind
+power	1	28	Heal
+power	1	29	Stasis
+power	1	30	Horror
+power	1	31	Insanity
+power	1	32	Kill
+power	1	33	Knight Valor
+power	1	34	Knight Speed
+power	1	35	Force Lightning
+power	1	36	Master Valor
+power	1	37	Master Speed
+power	1	38	Plague
+power	1	40	Improved Energy Resistance
+power	1	41	Force Resistance
+power	1	42	Energy Resistance
+power	1	43	Shock
+power	1	44	Stasis Field
+power	1	45	Slow
+power	1	46	Stun
+power	1	47	Stun Droid
+power	1	48	Suppress Force
+power	1	49	Throw Lightsaber
+power	1	50	Wound
+power	2	133	Master Energy Resistance
+power	2	134	Master Heal
+power	2	135	Force Barrier
+power	2	136	Improved Force Barrier
+power	2	137	Master Force Barrier
+power	2	138	Battle Meditation
+power	2	139	Improved Battle Meditation
+power	2	140	Master Battle Meditation
+power	2	144	Crush Opposition I
+power	2	145	Crush Opposition II
+power	2	146	Crush Opposition III
+power	2	147	Crush Opposition IV
+power	2	148	Crush Opposition V
+power	2	149	Crush Opposition VI
+power	2	150	Force Body
+power	2	151	Improved Force Body
+power	2	152	Master Force Body
+power	2	153	Drain Force
+power	2	154	Improved Drain Force
+power	2	155	Master Drain Force
+power	2	156	Force Camouflage
+power	2	157	Improved Force Camouflage
+power	2	158	Master Force Camouflage
+power	2	159	Force Scream
+power	2	160	Improved Force Scream
+power	2	161	Master Force Scream
+power	2	164	Fury
+power	2	165	Improved Fury
+power	2	166	Master Fury
+power	2	167	Inspire Followers I
+power	2	168	Inspire Followers II
+power	2	169	Inspire Followers III
+power	2	170	Inspire Followers IV
+power	2	171	Inspire Followers V
+power	2	172	Inspire Followers VI
+power	2	173	Revitalize
+power	2	174	Improved Revitalize
+power	2	175	Master Revitalize
+power	2	176	Force Sight
+power	2	177	Force Crush
+power	2	178	Precognition
+power	2	179	Battle Precognition
+power	2	180	Force Enlightenment
+power	2	181	Mind Trick
+power	2	182	Beast Trick
+power	2	184	Beast Confusion
+power	2	200	Confusion
+power	2	201	Droid Trick
+power	2	258	Form I: Shii-Cho
+power	2	259	Form II: Makashi
+power	2	260	Form III: Soresu
+power	2	261	Form IV: Ataru
+power	2	262	Form V: Shien
+power	2	263	Form VI: Niman
+power	2	264	Form VII: Juyo
+power	2	265	Force Form: Focus
+power	2	266	Force Form: Potency
+power	2	267	Force Form: Affinity
+power	2	268	Force Form: Mastery
+power	2	269	Droid Confusion
+power	2	270	Breath Control
+power	2	271	Wookiee Rage I
+power	2	272	Wookiee Rage II
+power	2	273	Wookiee Rage III

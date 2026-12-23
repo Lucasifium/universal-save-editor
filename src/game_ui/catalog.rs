@@ -74,7 +74,7 @@ pub fn show(ui: &mut Ui, c: &Catalog) -> Option<(usize, i64)> {
                     ui.add(egui::Label::new(text).wrap());
                     if r.count > 0 {
                         let mut now = r.count;
-                        let resp = ui.push_id(("n", i), |ui| ui.add_sized(size, egui::DragValue::new(&mut now).range(0..=r.most.max(r.count)).clamp_existing_to_range(false).speed(0.2))).inner;
+                        let resp = ui.push_id(("n", i), |ui| crate::widgets::drag_sized(ui, size, egui::DragValue::new(&mut now).range(0..=r.most.max(r.count)).clamp_existing_to_range(false).speed(0.2))).inner;
                         resp.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, format!("{}, {}", r.name, tr("Count"))));
                         if now != r.count {
                             out = Some((i, now));
