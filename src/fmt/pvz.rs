@@ -23,6 +23,7 @@ fn u32_at(d: &[u8], at: usize) -> Option<u32> {
 pub fn looks(d: &[u8]) -> bool {
     let (Some(v), Some(n)) = (u32_at(d, 0), u32_at(d, PLANTS)) else { return false };
     (10..=12).contains(&v) && n <= 200 && d.len() >= RECORDS + n as usize * RECORD && d.len() < RECORDS + n as usize * RECORD + 4096 && u32_at(d, 4).is_some_and(|l| l < 1000)
+        && SURVIVAL.iter().all(|&(_, at, most)| u32_at(d, at).is_some_and(|n| i64::from(n) <= most))
 }
 
 const SURVIVAL: [(&str, usize, i64); 10] = [
