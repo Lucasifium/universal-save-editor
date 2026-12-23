@@ -2923,6 +2923,23 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Zaznacz coś i zapisz; od tej pory Lunais to ma. Na liście jest tylko to, czego jeszcze nie masz, a zaklęcie lub pierścień wymaga najpierw swojej kuli. Przedmioty i ekwipunek zaczynają od jednej sztuki. Karty dostępu i przedmioty fabularne pominięto.
 
+# src/game_ui/kotor.rs
+
+Game screen: the player and party members (attributes, skills, feats, Force powers, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
+= Ekran gry: gracz i członkowie drużyny (atrybuty, umiejętności, atuty, zdolności Mocy, HP i punkty Mocy, XP) oraz ile sztuk każdego przedmiotu niesie drużyna z SAVEGAME.sav; każda zmienna fabuły (flagi i liczby globalne: wybory i etapy zadań, według nazw z gry) z GLOBALVARS.res; kredyty, XP drużyny oraz (KOTOR II) wpływ, komponenty i chemikalia z PARTYTABLE.res.
+
+How many of each item is in the stack. The game may cut a stack back to what the item allows; items can't be added or removed here.
+= Ile każdego przedmiotu jest w stosie. Gra może zmniejszyć stos do tego, na co pozwala przedmiot; nie można tu dodawać ani usuwać przedmiotów.
+
+Feats meant for another class or for droids can be ticked too, but may do nothing.
+= Atuty przeznaczone dla innej klasy lub dla droidów też można zaznaczyć, ale mogą nic nie dawać.
+
+Learn every Force power
+= Naucz wszystkich zdolności Mocy
+
+Lightsaber forms and powers that belong to certain characters stay as they are.
+= Formy walki mieczem świetlnym i zdolności należące do konkretnych postaci pozostają bez zmian.
+
 # src/game_ui/wwz.rs
 
 Brings every class to level 30 with all of its skills.
@@ -26086,9 +26103,6 @@ Max consumables ({0} each)
 Objective: {0}
 = Cel: {0}
 
-Party inventory ({0} kinds)
-= Ekwipunek drużyny ({0} rodzajów)
-
 Rank 0 means not taken; most perks have one rank, a few two or three. A perk that gives a one-off gain when picked (Gain Strength, Lifegiver, the skill-point perks) doesn't give it when set here, so raise that number yourself.
 = Ranga 0 oznacza niewybrany; większość atutów ma jedną rangę, kilka dwie lub trzy. Atut dający jednorazowy zysk po wybraniu (Gain Strength, Lifegiver, atuty punktów umiejętności) nie daje go po ustawieniu tutaj, więc zwiększ ten numer samodzielnie.
 
@@ -36921,9 +36935,6 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you
 = Ekran gry: poziom i doświadczenie drużyny, złoto i śmierci. JSON z prefiksem długości jest rozpakowywany i pakowany ponownie za Ciebie
-
-Game screen: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
-= Ekran gry: gracz i członkowie drużyny (atrybuty, umiejętności, HP i punkty Mocy, XP) oraz ile sztuk każdego przedmiotu niesie drużyna z SAVEGAME.sav; każda zmienna fabuły (flagi i liczby globalne: wybory i etapy zadań, według nazw z gry) z GLOBALVARS.res; kredyty, XP drużyny oraz (KOTOR II) wpływ, komponenty i chemikalia z PARTYTABLE.res.
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
 = Ekran gry: kredyty gracza, zapisywane we wszystkich trzech miejscach, w których zapis je przechowuje (wiersz informacji, konto frakcji gracza, statystyki); wszystko inne w drzewie XML. Otwiera bezpośrednio .xml.gz i pakuje go ponownie.

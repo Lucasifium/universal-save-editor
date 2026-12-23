@@ -219,6 +219,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Trilogy Save Editor (Mass Effect save layouts, item and talent names; the Mass Effect 2 and 3 story flag tables in `src/fmt/data/me2_plot.tsv` and `me3_plot.tsv` are converted from its plot databases)](https://github.com/KarlitosVII/trilogy-save-editor) | Karlitos | CeCILL-2.1 (compatible with the GNU GPL, article 5.3.4) |
 | [xoreos (KOTOR and Neverwinter Nights save layout)](https://github.com/xoreos/xoreos) | the xoreos team | facts only (file layouts, ids and names), credited |
 | [KotOR Savegame Editor (KOTOR save fields, party table, NPC numbers)](https://github.com/Fair-Strides/KotOR-Save-Editor) | tk102, Fair-Strides and contributors | facts only (file layouts, ids and names), credited |
+| [KotOR.js (KOTOR feat numbers, read for facts)](https://github.com/KobaltBlu/KotOR.js) | KobaltBlu | GPL-3.0 |
+| [PyKotor (KOTOR script constants, read for facts)](https://github.com/OpenKotOR/PyKotor) | the PyKotor contributors | LGPL-3.0-or-later |
 | [sotor (KOTOR save layout)](https://github.com/StarfishXeno/sotor) | StarfishXeno | facts only (file layouts, ids and names), credited |
 | [rakata-save docs (KOTOR save layout)](https://github.com/ivy/nwscript) | Ivy Evans | facts only (no code used), credited |
 | [neverwinter.nim (GFF and ERF formats)](https://github.com/niv/neverwinter.nim) | Bernhard Stöckner (niv) and contributors | facts only (no code used), credited |

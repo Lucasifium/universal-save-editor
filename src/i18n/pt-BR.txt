@@ -2923,6 +2923,23 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Marque algo e salve; Lunais passa a ter. Só aparece o que você ainda não tem, e um feitiço ou anel precisa antes do seu orbe. Itens e equipamentos começam com um. Cartões de acesso e itens da história ficam de fora.
 
+# src/game_ui/kotor.rs
+
+Game screen: the player and party members (attributes, skills, feats, Force powers, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
+= Tela do jogo: o jogador e os membros do grupo (atributos, habilidades, talentos, poderes da Força, HP e pontos de Força, XP) e quantos de cada item o grupo carrega, de SAVEGAME.sav; cada variável da história (as flags e números globais: escolhas e etapas de missões, pelos nomes do próprio jogo) de GLOBALVARS.res; créditos, XP do grupo e (KOTOR II) influência, componentes e produtos químicos de PARTYTABLE.res.
+
+How many of each item is in the stack. The game may cut a stack back to what the item allows; items can't be added or removed here.
+= Quantos de cada item há na pilha. O jogo pode reduzir uma pilha ao que o item permite; itens não podem ser adicionados nem removidos aqui.
+
+Feats meant for another class or for droids can be ticked too, but may do nothing.
+= Talentos feitos para outra classe ou para droides também podem ser marcados, mas talvez não tenham efeito.
+
+Learn every Force power
+= Aprender todos os poderes da Força
+
+Lightsaber forms and powers that belong to certain characters stay as they are.
+= As formas de sabre de luz e os poderes próprios de certos personagens não mudam.
+
 # src/game_ui/wwz.rs
 
 Brings every class to level 30 with all of its skills.
@@ -26092,9 +26109,6 @@ Max consumables ({0} each)
 Objective: {0}
 = Objetivo: {0}
 
-Party inventory ({0} kinds)
-= Inventário do grupo ({0} tipos)
-
 Rank 0 means not taken; most perks have one rank, a few two or three. A perk that gives a one-off gain when picked (Gain Strength, Lifegiver, the skill-point perks) doesn't give it when set here, so raise that number yourself.
 = Nível 0 significa não escolhida; a maioria das vantagens tem um nível, algumas dois ou três. Uma vantagem que dá um ganho único ao ser escolhida (Gain Strength, Lifegiver, as de pontos de perícia) não o dá quando definida aqui, então aumente esse número você mesmo.
 
@@ -36930,9 +36944,6 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you
 = Tela do jogo: o nível e a experiência, o ouro e as mortes do grupo. O JSON com prefixo de tamanho é descompactado e compactado de novo para você
-
-Game screen: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
-= Tela do jogo: o jogador e os membros do grupo (atributos, habilidades, HP e pontos de Força, XP) e quantos de cada item o grupo carrega, de SAVEGAME.sav; cada variável da história (as flags e números globais: escolhas e etapas de missões, pelos nomes do próprio jogo) de GLOBALVARS.res; créditos, XP do grupo e (KOTOR II) influência, componentes e produtos químicos de PARTYTABLE.res.
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
 = Tela do jogo: os créditos do jogador, gravados nos três lugares em que o save os guarda (linha de informações, conta da facção do jogador, estatísticas); todo o resto na árvore XML. Abre o .xml.gz diretamente e o compacta de novo.

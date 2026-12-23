@@ -2923,6 +2923,23 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 체크하고 저장하면 루나이스가 그것을 갖게 됩니다. 아직 없는 것만 표시되며, 주문과 반지는 해당 오브가 먼저 있어야 합니다. 아이템과 장비는 1개로 시작합니다. 키카드와 스토리 아이템은 제외됩니다.
 
+# src/game_ui/kotor.rs
+
+Game screen: the player and party members (attributes, skills, feats, Force powers, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
+= 게임 화면: SAVEGAME.sav의 플레이어와 파티원(능력치, 스킬, 재주, 포스 능력, HP, 포스 포인트, XP) 및 파티가 가진 아이템별 개수, GLOBALVARS.res의 모든 스토리 변수(전역 플래그와 숫자: 선택과 퀘스트 단계, 게임 고유의 이름 기준), PARTYTABLE.res의 크레딧, 파티 XP, (KOTOR II) 영향력, 부품, 화학약품.
+
+How many of each item is in the stack. The game may cut a stack back to what the item allows; items can't be added or removed here.
+= 스택에 들어 있는 각 아이템의 수량입니다. 게임이 스택을 아이템이 허용하는 수량으로 줄일 수 있으며, 여기서는 아이템을 추가하거나 제거할 수 없습니다.
+
+Feats meant for another class or for droids can be ticked too, but may do nothing.
+= 다른 클래스나 드로이드용 재주도 선택할 수 있지만 효과가 없을 수 있습니다.
+
+Learn every Force power
+= 모든 포스 능력 배우기
+
+Lightsaber forms and powers that belong to certain characters stay as they are.
+= 라이트세이버 자세와 특정 캐릭터 전용 능력은 그대로 둡니다.
+
 # src/game_ui/wwz.rs
 
 Brings every class to level 30 with all of its skills.
@@ -26086,9 +26103,6 @@ Max consumables ({0} each)
 Objective: {0}
 = 목표: {0}
 
-Party inventory ({0} kinds)
-= 파티 인벤토리({0}종)
-
 Rank 0 means not taken; most perks have one rank, a few two or three. A perk that gives a one-off gain when picked (Gain Strength, Lifegiver, the skill-point perks) doesn't give it when set here, so raise that number yourself.
 = 랭크 0은 선택하지 않았다는 뜻이며, 대부분의 퍽은 랭크가 하나이고 일부는 둘 또는 셋입니다. 선택 시 일회성 이득을 주는 퍽(Gain Strength, Lifegiver, 스킬 포인트 퍽)은 여기서 설정해도 이득을 주지 않으므로 해당 수치를 직접 올리십시오.
 
@@ -36921,9 +36935,6 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you
 = 게임 화면: 파티의 레벨과 경험치, 골드, 사망 횟수. 길이 접두 JSON은 자동으로 압축을 풀었다가 다시 압축합니다
-
-Game screen: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
-= 게임 화면: SAVEGAME.sav의 플레이어와 파티원(능력치, 스킬, HP, 포스 포인트, XP) 및 파티가 가진 아이템별 개수, GLOBALVARS.res의 모든 스토리 변수(전역 플래그와 숫자: 선택과 퀘스트 단계, 게임 고유의 이름 기준), PARTYTABLE.res의 크레딧, 파티 XP, (KOTOR II) 영향력, 부품, 화학약품.
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
 = 게임 화면: 플레이어의 크레딧. 세이브가 크레딧을 보관하는 세 곳(정보 줄, 플레이어 진영 계정, 통계) 모두에 기록됩니다. 그 외 모든 것은 XML 트리에 있습니다. .xml.gz를 직접 열고 다시 압축합니다.

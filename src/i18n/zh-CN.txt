@@ -2923,6 +2923,23 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 勾选后保存，露娜伊斯便会拥有它。只列出你还没有的东西，法术和戒指需要先有对应的法球。物品和装备从一件开始。门禁卡和剧情物品不在此列。
 
+# src/game_ui/kotor.rs
+
+Game screen: the player and party members (attributes, skills, feats, Force powers, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
+= 游戏界面：来自 SAVEGAME.sav 的玩家和队伍成员（属性、技能、专长、原力技能、HP 和原力点数、XP）以及队伍携带的每种物品的数量；来自 GLOBALVARS.res 的每个剧情变量（全局标志和数字：选择和任务步骤，使用游戏自身的名称）；来自 PARTYTABLE.res 的 credits、队伍 XP 以及（KOTOR II）影响力、组件和化学品。
+
+How many of each item is in the stack. The game may cut a stack back to what the item allows; items can't be added or removed here.
+= 堆叠中每种物品的数量。游戏可能会将堆叠削减到物品允许的数量；此处无法添加或移除物品。
+
+Feats meant for another class or for droids can be ticked too, but may do nothing.
+= 也可以勾选其他职业或机器人专用的专长，但可能没有效果。
+
+Learn every Force power
+= 学会全部原力技能
+
+Lightsaber forms and powers that belong to certain characters stay as they are.
+= 光剑剑式和特定角色专属的技能保持不变。
+
 # src/game_ui/wwz.rs
 
 Brings every class to level 30 with all of its skills.
@@ -26090,9 +26107,6 @@ Max consumables ({0} each)
 Objective: {0}
 = 目标：{0}
 
-Party inventory ({0} kinds)
-= 队伍物品栏（{0} 种）
-
 Rank 0 means not taken; most perks have one rank, a few two or three. A perk that gives a one-off gain when picked (Gain Strength, Lifegiver, the skill-point perks) doesn't give it when set here, so raise that number yourself.
 = 等级 0 表示未选取；大多数特技只有一级，少数有二或三级。选取时给予一次性加成的特技（Gain Strength、Lifegiver、技能点类特技）在此处设置时不会给予加成，因此请自行提高相应数值。
 
@@ -36925,9 +36939,6 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you
 = 游戏界面：队伍的等级和经验、金币和死亡次数。带长度前缀的 JSON 会为你解包并重新打包
-
-Game screen: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
-= 游戏界面：来自 SAVEGAME.sav 的玩家和队伍成员（属性、技能、HP 和原力点数、XP）以及队伍携带的每种物品的数量；来自 GLOBALVARS.res 的每个剧情变量（全局标志和数字：选择和任务步骤，使用游戏自身的名称）；来自 PARTYTABLE.res 的 credits、队伍 XP 以及（KOTOR II）影响力、组件和化学品。
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
 = 游戏界面：玩家的 credits，会写入存档保存它的全部三处位置（信息行、玩家派系账户、统计数据）；其他所有内容都在 XML 树中。可直接打开 .xml.gz 并重新打包。

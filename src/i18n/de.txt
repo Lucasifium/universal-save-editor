@@ -2923,6 +2923,23 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Hak etwas an und speichere; Lunais hat es ab dann. Aufgeführt ist nur, was dir noch fehlt, und ein Zauber oder Ring braucht zuerst seinen Orb. Gegenstände und Ausrüstung beginnen mit einem Stück. Schlüsselkarten und Storygegenstände fehlen hier.
 
+# src/game_ui/kotor.rs
+
+Game screen: the player and party members (attributes, skills, feats, Force powers, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
+= Spielansicht: der Spieler und die Gruppenmitglieder (Attribute, Fertigkeiten, Talente, Machtkräfte, HP und Machtpunkte, XP) und wie viele von jedem Gegenstand die Gruppe trägt, aus SAVEGAME.sav; jede Story-Variable (die globalen Flags und Zahlen: Entscheidungen und Queststufen, mit den eigenen Namen des Spiels) aus GLOBALVARS.res; Credits, Gruppen-XP und (KOTOR II) Einfluss, Komponenten und Chemikalien aus PARTYTABLE.res.
+
+How many of each item is in the stack. The game may cut a stack back to what the item allows; items can't be added or removed here.
+= Wie viele von jedem Gegenstand im Stapel sind. Das Spiel kürzt einen Stapel ggf. auf das Erlaubte; Gegenstände können hier nicht hinzugefügt oder entfernt werden.
+
+Feats meant for another class or for droids can be ticked too, but may do nothing.
+= Talente, die für eine andere Klasse oder für Droiden gedacht sind, lassen sich ebenfalls ankreuzen, bewirken aber vielleicht nichts.
+
+Learn every Force power
+= Alle Machtkräfte lernen
+
+Lightsaber forms and powers that belong to certain characters stay as they are.
+= Lichtschwertformen und Kräfte, die bestimmten Figuren gehören, bleiben unverändert.
+
 # src/game_ui/wwz.rs
 
 Brings every class to level 30 with all of its skills.
@@ -26092,9 +26109,6 @@ Max consumables ({0} each)
 Objective: {0}
 = Ziel: {0}
 
-Party inventory ({0} kinds)
-= Gruppeninventar ({0} Arten)
-
 Rank 0 means not taken; most perks have one rank, a few two or three. A perk that gives a one-off gain when picked (Gain Strength, Lifegiver, the skill-point perks) doesn't give it when set here, so raise that number yourself.
 = Rang 0 bedeutet nicht gewählt; die meisten Perks haben einen Rang, einige zwei oder drei. Ein Perk, der beim Wählen einen einmaligen Bonus gibt (Gain Strength, Lifegiver, die Fertigkeitspunkt-Perks), gibt ihn nicht, wenn er hier gesetzt wird – erhöhe diesen Wert also selbst.
 
@@ -36927,9 +36941,6 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you
 = Spielansicht: Level und Erfahrung der Gruppe, Gold und Tode. Das längenpräfigierte JSON wird für Sie entpackt und wieder gepackt
-
-Game screen: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
-= Spielansicht: der Spieler und die Gruppenmitglieder (Attribute, Fertigkeiten, HP und Machtpunkte, XP) und wie viele von jedem Gegenstand die Gruppe trägt, aus SAVEGAME.sav; jede Story-Variable (die globalen Flags und Zahlen: Entscheidungen und Queststufen, mit den eigenen Namen des Spiels) aus GLOBALVARS.res; Credits, Gruppen-XP und (KOTOR II) Einfluss, Komponenten und Chemikalien aus PARTYTABLE.res.
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
 = Spielansicht: die Credits des Spielers, an alle drei Stellen geschrieben, an denen der Spielstand sie führt (Infozeile, Fraktionskonto des Spielers, Statistiken); alles andere im XML-Baum. Öffnet die .xml.gz direkt und packt sie wieder.

@@ -2923,6 +2923,23 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Bir şeyi işaretleyip kaydet; artık Lunais'te olur. Yalnızca henüz sende olmayanlar listelenir; büyü veya yüzük için önce küresi gerekir. Eşyalar ve ekipman bir adetle başlar. Anahtar kartları ve hikâye eşyaları listede yoktur.
 
+# src/game_ui/kotor.rs
+
+Game screen: the player and party members (attributes, skills, feats, Force powers, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
+= Oyun ekranı: SAVEGAME.sav dosyasından oyuncu ve ekip üyeleri (nitelikler, yetenekler, hünerler, Güç yetenekleri, HP ve Force puanları, XP) ile ekibin taşıdığı her eşyadan kaç tane olduğu; GLOBALVARS.res dosyasından her hikâye değişkeni (genel bayraklar ve sayılar: seçimler ve görev adımları, oyunun kendi adlarıyla); PARTYTABLE.res dosyasından krediler, ekip XP'si ve (KOTOR II) etki, bileşenler ve kimyasallar.
+
+How many of each item is in the stack. The game may cut a stack back to what the item allows; items can't be added or removed here.
+= Yığında her eşyadan kaç tane olduğu. Oyun bir yığını eşyanın izin verdiği değere düşürebilir; burada eşya eklenemez veya kaldırılamaz.
+
+Feats meant for another class or for droids can be ticked too, but may do nothing.
+= Başka bir sınıfa veya droidlere ait hünerler de işaretlenebilir, ancak bir etkisi olmayabilir.
+
+Learn every Force power
+= Tüm Güç yeteneklerini öğren
+
+Lightsaber forms and powers that belong to certain characters stay as they are.
+= Işın kılıcı formları ve belirli karakterlere özgü yetenekler değişmez.
+
 # src/game_ui/wwz.rs
 
 Brings every class to level 30 with all of its skills.
@@ -26086,9 +26103,6 @@ Max consumables ({0} each)
 Objective: {0}
 = Hedef: {0}
 
-Party inventory ({0} kinds)
-= Takım envanteri ({0} tür)
-
 Rank 0 means not taken; most perks have one rank, a few two or three. A perk that gives a one-off gain when picked (Gain Strength, Lifegiver, the skill-point perks) doesn't give it when set here, so raise that number yourself.
 = Kademe 0 alınmamış demektir; çoğu avantajın bir kademesi vardır, birkaçının iki veya üç. Seçildiğinde tek seferlik kazanç sağlayan bir avantaj (Gain Strength, Lifegiver, beceri puanı avantajları) burada ayarlandığında bunu vermez, bu nedenle o sayıyı kendiniz artırın.
 
@@ -36921,9 +36935,6 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you
 = Oyun ekranı: ekibin seviyesi ve deneyimi, altın ve ölümler. Uzunluk önekli JSON sizin için açılır ve yeniden paketlenir
-
-Game screen: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
-= Oyun ekranı: SAVEGAME.sav dosyasından oyuncu ve ekip üyeleri (nitelikler, yetenekler, HP ve Force puanları, XP) ile ekibin taşıdığı her eşyadan kaç tane olduğu; GLOBALVARS.res dosyasından her hikâye değişkeni (genel bayraklar ve sayılar: seçimler ve görev adımları, oyunun kendi adlarıyla); PARTYTABLE.res dosyasından krediler, ekip XP'si ve (KOTOR II) etki, bileşenler ve kimyasallar.
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
 = Oyun ekranı: oyuncunun kredileri, kaydın bunları tuttuğu üç yerin hepsine yazılır (bilgi satırı, oyuncu hizbi hesabı, istatistikler); geri kalan her şey XML ağacında. .xml.gz dosyasını doğrudan açar ve yeniden paketler.

@@ -2923,6 +2923,23 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 選んで保存すると、ルナイスが持った状態になります。まだ持っていないものだけが並び、スペルと指輪は先にそのオーブが必要です。アイテムと装備は1個から始まります。キーカードと物語のアイテムは含まれません。
 
+# src/game_ui/kotor.rs
+
+Game screen: the player and party members (attributes, skills, feats, Force powers, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
+= ゲーム画面: SAVEGAME.sav のプレイヤーとパーティメンバー (能力値、スキル、特技、フォースパワー、HP とフォースポイント、XP) およびパーティが所持している各アイテムの数、GLOBALVARS.res のすべてのストーリー変数 (グローバルのフラグと数値: 選択とクエストの段階。ゲーム自身の名前で表示)、PARTYTABLE.res のクレジット、パーティ XP、(KOTOR II では) 影響力、コンポーネント、化学物質。
+
+How many of each item is in the stack. The game may cut a stack back to what the item allows; items can't be added or removed here.
+= スタック内の各アイテムの数。ゲームがアイテムの許容数までスタックを減らす場合があります。ここではアイテムの追加・削除はできません。
+
+Feats meant for another class or for droids can be ticked too, but may do nothing.
+= ほかのクラスやドロイド向けの特技にもチェックを付けられますが、効果がないことがあります。
+
+Learn every Force power
+= フォースパワーをすべて習得
+
+Lightsaber forms and powers that belong to certain characters stay as they are.
+= ライトセーバーの型と、特定のキャラクターだけのパワーは変わりません。
+
 # src/game_ui/wwz.rs
 
 Brings every class to level 30 with all of its skills.
@@ -26084,9 +26101,6 @@ Max consumables ({0} each)
 Objective: {0}
 = 目的：{0}
 
-Party inventory ({0} kinds)
-= パーティーのインベントリ（{0} 種類）
-
 Rank 0 means not taken; most perks have one rank, a few two or three. A perk that gives a one-off gain when picked (Gain Strength, Lifegiver, the skill-point perks) doesn't give it when set here, so raise that number yourself.
 = ランク 0 は未取得です。ほとんどの特典はランク 1、一部は 2 か 3 まであります。取得時に一度だけ効果が出る特典（Gain Strength、Lifegiver、スキルポイント系）は、ここで設定しても効果が出ないため、その数値は自分で上げてください。
 
@@ -36919,9 +36933,6 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you
 = ゲーム画面: パーティのレベルと経験値、ゴールド、死亡回数。長さ前置の JSON は自動で展開し、再び圧縮します
-
-Game screen: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
-= ゲーム画面: SAVEGAME.sav のプレイヤーとパーティメンバー (能力値、スキル、HP とフォースポイント、XP) およびパーティが所持している各アイテムの数、GLOBALVARS.res のすべてのストーリー変数 (グローバルのフラグと数値: 選択とクエストの段階。ゲーム自身の名前で表示)、PARTYTABLE.res のクレジット、パーティ XP、(KOTOR II では) 影響力、コンポーネント、化学物質。
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
 = ゲーム画面: プレイヤーのクレジット。セーブが保持する 3 か所 (情報行、プレイヤー勢力の口座、統計) すべてに書き込みます。その他はすべて XML ツリーにあります。.xml.gz を直接開き、再び圧縮します。
