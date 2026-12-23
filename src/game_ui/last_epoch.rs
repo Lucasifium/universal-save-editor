@@ -167,7 +167,7 @@ fn items_panel(ui: &mut Ui, cx: &mut GameCtx, items: &[Item]) {
                 super::note_edited(ui);
             }
             let rarity = it.rarity_name();
-            let head = if rarity.is_empty() { format!("{}: {}", tr_any(le::container_name(it.container)), it.name()) } else { format!("{}: {}  ({})", tr_any(le::container_name(it.container)), it.name(), tr_any(rarity)) };
+            let head = if rarity.is_empty() { crate::i18n::labelled(tr_any(le::container_name(it.container)), &it.name()) } else { crate::i18n::labelled(tr_any(le::container_name(it.container)), &format!("{}  ({})", it.name(), tr_any(rarity))) };
             let head = if edited { RichText::new(head).color(crate::theme::fg(ui, crate::theme::MODIFIED)) } else { RichText::new(head) };
             egui::CollapsingHeader::new(head).id_salt(("le_item", it.index)).show(ui, |ui| item_body(ui, cx, it)); // i18n-ok: an item name from the game
         }

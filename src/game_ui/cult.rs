@@ -488,7 +488,7 @@ fn unlocks(ui: &mut Ui, cx: &mut GameCtx) {
         }
         rows.sort_by(|a, b| natural_cmp(&a.1, &b.1));
         let missing: Vec<&str> = rows.iter().filter(|r| !r.2).map(|r| r.0.as_str()).collect();
-        if !missing.is_empty() && quick_button(ui, format!("{}: {title}", tr("Add all missing")), tr("Adds the ones you don't have yet. What comes from the story, a boss, an event or an expansion you don't have is left out.")) {
+        if !missing.is_empty() && quick_button(ui, crate::i18n::labelled(tr("Add all missing"), title), tr("Adds the ones you don't have yet. What comes from the story, a boss, an event or an expansion you don't have is left out.")) {
             let new = changed(cx, path, &[], &missing);
             set_ids(cx, path, new);
         }

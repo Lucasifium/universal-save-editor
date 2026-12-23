@@ -15,6 +15,7 @@
 //! - River City Girls 2: a .NET table with one key whose text is JSON.
 //! - Gotham Knights: `gKsG`, a CRC-32, then several Unreal property lists behind one header. The
 //!   heroes' list is opened as an Unreal save of its own.
+//! - Tokyo Xtreme Racer (2025): `CMTA`, an Unreal save and its CRC-32.
 //! - NBA 2K Playgrounds 2: the SHA-1 and the size of the Unreal save that follows.
 //! - Two Point Hospital and Campus: see `two_point`.
 //! - Fight'N Rage: gzip with old bytes left after its end.
@@ -51,6 +52,8 @@ pub enum Frame {
     NetTexts(Arc<Vec<u8>>),
     /// The whole file.
     GothamKnights(Arc<Vec<u8>>),
+    /// `CMTA` in front, the CRC-32 of the rest at the end.
+    Cmta,
     /// The SHA-1 and the size in front.
     Sha1Size,
     /// The bytes after the end of the gzip stream.
@@ -93,6 +96,7 @@ impl Frame {
             Frame::NetText(_) => "Text in a .NET message",
             Frame::NetTexts(_) => ".NET dictionary of JSON texts",
             Frame::GothamKnights(_) => "Gotham Knights save (CRC-32, written again)",
+            Frame::Cmta => "CRC-32 at the end (written again)",
             Frame::Sha1Size => "SHA-1 and size in front (written again)",
             Frame::GzipLeftover(_) => "gzip with old bytes after it",
             Frame::TwoPoint(_) => "Two Point save container (LZ4)",
@@ -124,6 +128,10 @@ pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
             (crc32(body) == *crc).then(|| (Frame::CrcAtEnd, body.to_vec()))
         }
         [0, 1, 0, 0, 0, 0xFF, 0xFF, 0xFF, 0xFF, ..] => net_text(d).or_else(|| net_table(d)).or_else(|| net_texts(d)),
+        [b'C', b'M', b'T', b'A', b'G', b'V', b'A', b'S', ..] => {
+            let (body, crc) = d[4..].split_last_chunk::<4>()?;
+            (crc32(body) == *crc).then(|| (Frame::Cmta, body.to_vec()))
+        }
         [b'g', b'K', b's', b'G', ..] => gotham(d),
         [b't', b'p', b'c' | b'h', b'l' | b'm' | b'p', ..] => super::two_point::open(d).map(|x| (Frame::TwoPoint(Arc::new(d.to_vec())), x)),
         [0x1F, 0x8B, 8, ..] => gzip_leftover(d),
@@ -195,6 +203,7 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
             Ok(out)
         }
         Frame::GothamKnights(old) => pack_gotham(old, d),
+        Frame::Cmta => Ok([b"CMTA", d, &crc32(d)].concat()),
         Frame::Sha1Size => pack_sha1_size(d),
         Frame::TwoPoint(old) => super::two_point::pack(old, d),
         Frame::DisneyInfinity(old) => super::disney_infinity::pack(old, d),
@@ -871,6 +880,13 @@ mod tests {
         let d = pack(&Frame::Sha1Size, b"GVAS and the rest").unwrap();
         assert_eq!(round(&d).1, b"GVAS and the rest");
         assert!(super::open(&d[..d.len() - 1]).is_none());
+    }
+
+    #[test]
+    fn tokyo_xtreme_racer_gets_its_sum_again() {
+        let d = pack(&Frame::Cmta, b"GVAS and the rest").unwrap();
+        assert_eq!(super::open(&d), Some((Frame::Cmta, b"GVAS and the rest".to_vec())));
+        assert!(super::open(&d[..d.len() - 1]).is_none() && super::open(b"CMTAGVAS").is_none());
     }
 
     #[test]

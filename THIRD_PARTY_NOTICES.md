@@ -470,6 +470,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Archipelago-TCS (LEGO Star Wars: The Complete Saga chapter, character and extra numbers and names)](https://github.com/Mysteryem/Archipelago-TCS) | Thomas Barlow | MIT |
 | [XV2-Tools (Dragon Ball Xenoverse 2 inventory and skill layout)](https://github.com/LazyBone152/XV2-Tools) | LazyBone152 | MIT |
 | [XV2-Save-Editor (Dragon Ball Xenoverse 2 item and skill names, read for facts)](https://github.com/MuazShafiq/XV2-Save-Editor) | MuazShafiq | no licence, facts only |
+| [tokyo-xtreme-racer-save-editor (Tokyo Xtreme Racer car, engine and part tables and file layout)](https://github.com/JuliusNarvasa/tokyo-xtreme-racer-save-editor) | JuliusNarvasa | MIT |
 | [H3SaveEditor (Heroes of Might and Magic III town records, artifact and spell ids)](https://github.com/supercloud76/H3SaveEditor) | supercloud | MIT |
 | [nfsmw-studio (Need for Speed: Most Wanted car list, upgrade limits, reward markers and header checksums)](https://github.com/xDomoKun/nfsmw-studio) | xDomoKun | GPL-3.0 |
 | [X4SaveEditor (X4: Foundations faction, crew and inventory elements and limits)](https://github.com/Tartarshia/X4SaveEditor) | X4SaveEditor contributors | MIT |
@@ -582,6 +583,7 @@ Copyright notices of the projects above whose code or tables were used:
 - legosw-tsc-saves (LEGO Star Wars: The Complete Saga save layout): Copyright (c) 2024 Polly May. Licensed under MIT.
 - Archipelago-TCS (LEGO Star Wars: The Complete Saga chapter, character and extra numbers and names): Copyright (c) 2025 Thomas Barlow. Licensed under MIT.
 - XV2-Tools (Dragon Ball Xenoverse 2 inventory and skill layout): Copyright (c) 2024 LazyBone152. Licensed under MIT.
+- tokyo-xtreme-racer-save-editor (Tokyo Xtreme Racer car, engine and part tables and file layout): Copyright (c) 2026 JuliusNarvasa. Licensed under MIT.
 - H3SaveEditor (Heroes of Might and Magic III town records, artifact and spell ids): Copyright (c) 2026 supercloud. Licensed under MIT.
 - nfsmw-studio (Need for Speed: Most Wanted car list, upgrade limits, reward markers and header checksums): Copyright (c) 2026 xDomoKun. Licensed under GPL-3.0.
 - X4SaveEditor (X4: Foundations faction, crew and inventory elements and limits): Copyright (c) 2026 X4SaveEditor contributors. Licensed under MIT.

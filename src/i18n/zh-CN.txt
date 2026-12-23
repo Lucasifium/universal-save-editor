@@ -1,5 +1,164 @@
 # src/app.rs
 
+A saved park (.SV6) from the game's Saved Games folder. Close the game first.
+= 来自游戏 Saved Games 文件夹的已保存公园（.SV6）。请先关闭游戏。
+
+Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths).
+= 请先关闭游戏。现金、贷款和费用以带一位小数的货币单位显示（游戏以十分之一为单位保存）。
+
+Interest rate
+= 利率
+
+Land price
+= 土地价格
+
+Construction rights price
+= 建造权价格
+
+Goal and research
+= 目标与研究
+
+By the end of year
+= 截止年份（年底）
+
+Guests needed
+= 所需游客数
+
+Park value needed
+= 所需公园价值
+
+Research funding
+= 研究经费
+
+Rating penalty for accidents
+= 事故导致的评分扣减
+
+Minimum funding
+= 最低经费
+
+Normal funding
+= 正常经费
+
+Maximum funding
+= 最高经费
+
+Guests by the end of a year
+= 年底前的游客数
+
+Park value by the end of a year
+= 年底前的公园价值
+
+Just have fun
+= 尽情玩乐
+
+Park rules
+= 公园规则
+
+No landscape changes
+= 禁止改变地形
+
+No tree removal
+= 禁止移除树木
+
+No building above the trees
+= 禁止建得比树高
+
+No marketing campaigns
+= 禁止营销活动
+
+Play without money
+= 无金钱模式
+
+Free park entry
+= 免费入园
+
+Guests are harder to attract
+= 更难吸引游客
+
+Park rating is harder to keep up
+= 更难维持公园评分
+
+Guests prefer gentle rides
+= 游客偏好温和设施
+
+Guests prefer intense rides
+= 游客偏好刺激设施
+
+New guests
+= 新游客
+
+Cash in pocket
+= 随身现金
+
+Thirst quenched
+= 解渴程度
+
+Nausea
+= 恶心程度
+
+Need for a toilet
+= 如厕需求
+
+Rides and stalls
+= 游乐设施与摊位
+
+Reliability
+= 可靠度
+
+Customers so far
+= 累计顾客
+
+Guests in the park
+= 园内游客
+
+Make every guest happy
+= 让所有游客开心
+
+Everyone in the park is happy, fed, not thirsty, not sick and needs no toilet.
+= 园内所有人都开心、吃饱、不渴、不恶心，也不需要上厕所。
+
+Make every ride reliable
+= 恢复所有设施的可靠度
+
+Sets the reliability of every ride and stall to 100.
+= 将每个设施和摊位的可靠度设为 100。
+
+Game screen: a saved park's cash, loan, prices, rules, goal and research, how every guest feels, and the price and reliability of every ride
+= 游戏界面：已保存公园的现金、贷款、价格、规则、目标和研究，每位游客的状态，以及每个设施的价格和可靠度
+
+Own engine
+= 原装引擎
+
+Intake
+= 进气
+
+Exhaust
+= 排气
+
+Car body
+= 车身
+
+Front tires
+= 前轮胎
+
+Rear tires
+= 后轮胎
+
+Differential
+= 差速器
+
+Car tuning
+= 车辆改装
+
+Max tuning
+= 改装全满
+
+Raises every part of every car to the best level the shop sells.
+= 将每辆车的每个部件提升到商店出售的最高等级。
+
+Game screen: CP (money) and its limit, PP, garage size, every car's model, engine, distance and tuning, and the race records
+= 游戏界面：CP（金钱）及其上限、PP、车库大小、每辆车的型号、引擎、行驶距离和改装，以及比赛记录
+
 Ballista
 = 弩车
 
@@ -1781,7 +1940,6 @@ Crates collected
 DODO_SAVE.sav from %LOCALAPPDATA%\\DodoPeak\\Saved\\SaveGames. Coins, the highest level unlocked, and the stars and best time of every level. Close the game first.
 = %LOCALAPPDATA%\DodoPeak\Saved\SaveGames 中的 DODO_SAVE.sav。金币、已解锁的最高关卡，以及每关的星星和最佳时间。请先关闭游戏。
 
-
 Deduction
 = 推理
 
@@ -1793,7 +1951,6 @@ Enemies drowned
 
 Fullness
 = 饱腹度
-
 
 Game screen: coins, the highest level unlocked, and the stars and best time of every level
 = 游戏界面：金币、已解锁的最高关卡，以及每关的星星和最佳时间
@@ -1873,7 +2030,6 @@ Level 6 unlocked
 Level 7 unlocked
 = 已解锁关卡 7
 
-
 Minigun rounds
 = 转管机枪弹药
 
@@ -1895,7 +2051,6 @@ SaveData<number>.save from %USERPROFILE%\\AppData\\LocalLow\\Outright Games Ltd\
 Scanning
 = 扫描
 
-
 Visitors
 = 访客
 
@@ -1912,7 +2067,6 @@ save<number>.txt from %USERPROFILE%\\AppData\\LocalLow\\Mediatonic\\Murder by Nu
 = %USERPROFILE%\AppData\LocalLow\Mediatonic\Murder by Numbers 中的 save<number>.txt。案件得分。请先关闭游戏。
 
 # data/games, indies 23
-
 
 *.sav from Saved Games\\Avowed. The six attributes, health, essence, the count of every stack in the bag and the quality of weapons and armor. Close the game first.
 = Saved Games\Avowed 中的 *.sav。六项属性、生命值、精华、背包中每组物品的数量，以及武器和护甲的品质。请先关闭游戏。
@@ -1940,7 +2094,6 @@ Anti-cubes
 
 April
 = 艾普莉
-
 
 Asphalt paved
 = 铺设的沥青
@@ -2164,7 +2317,6 @@ Game screen: company name, money, company experience, recovery coins of every ma
 Game screen: crystals, spirit and statistics
 = 游戏界面：水晶、灵力和统计数据
 
-
 Game screen: glimmer, lightstones, erasers and health
 = 游戏界面：微光、光石、橡皮擦和生命值
 
@@ -2212,7 +2364,6 @@ Game screen: wisdom, tokens, combat shards, the day and the level of every ally
 
 GameSaveNew.mountain from %USERPROFILE%\\AppData\\LocalLow\\adamgryu\\A Short Hike. Coins, golden feathers, sticks and shells. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\adamgryu\A Short Hike 中的 GameSaveNew.mountain。硬币、金羽毛、木棍和贝壳。请先关闭游戏。
-
 
 Glimmer
 = 微光
@@ -2436,7 +2587,6 @@ Stack overflow
 Starting credits
 = 初始点数
 
-
 Supply crate module
 = 补给箱模块
 
@@ -2488,10 +2638,8 @@ XRP
 glSoloSave<number>.spook from %USERPROFILE%\\AppData\\LocalLow\\MrPink\\GoldenLight. Gold, golden keys, heart containers, golden amber, royal meat, lobotomizers, Halloween tickets, new game plus, kills and deaths. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\MrPink\GoldenLight 中的 glSoloSave<number>.spook。金币、金钥匙、心之容器、金琥珀、皇家肉、脑叶切除器、万圣节票券、新游戏+、击杀数和死亡数。请先关闭游戏。
 
-
 minit_v1.sav from %LOCALAPPDATA%\\minitGMS2\\minitSaves. Coins, extra hearts, tentacles, runs and new game plus of all three slots, and Mary's mode. Close the game first.
 = %LOCALAPPDATA%\minitGMS2\minitSaves 中的 minit_v1.sav。三个存档位的硬币、额外红心、触手、轮次和新游戏+，以及玛丽模式。请先关闭游戏。
-
 
 save-data.save from %USERPROFILE%\\AppData\\LocalLow\\<developer>\\ICS2. Money, tip box, cash registers, café rating, ability points, abilities, needs and coins. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\<developer>\ICS2 中的 save-data.save。金钱、小费箱、收银机、网吧评分、能力点、能力、需求和加密货币。请先关闭游戏。
@@ -16011,9 +16159,6 @@ A rocket's habitat: its name is the rocket's name.
 A save (.gz or the JSON inside it). Every faction's stockpile is listed, yours and the AI's. Saves from an ironman campaign aren't covered.
 = 存档（.gz 或其中的 JSON）。列出所有势力的库存，包括您和 AI 的。铁人战役的存档不受支持。
 
-A saved park (.SV6) from the game's Saved Games folder. Cash, loan, maximum loan and the entrance fee; the park's chunk is unpacked and packed again, with the file sum written right.
-= 来自游戏 Saved Games 文件夹的已保存乐园（.SV6）。现金、贷款、最高贷款额和入场费；乐园数据块会解包并重新打包，文件校验和也会正确写入。
-
 A stack holds up to 500 in the base game.
 = 在基础游戏中，一堆最多可容纳 500 个。
 
@@ -17169,7 +17314,7 @@ Cannon open
 = 大炮已开
 
 Caps
-= 帽子
+= 瓶盖
 
 Captain Blubber's treasures
 = Blubber 船长的宝藏
@@ -38676,9 +38821,6 @@ Game screen: Beli and the quantity of every coin you own. The encrypted save is 
 Game screen: Blackstone, the Ark's bonus points and slots, and each Techpriest's level, XP, skill points, slot points and augment capacity. Values are patched in place and the checksum in SaveState.sav is written again
 = 游戏界面：Blackstone、Ark 的奖励点数和槽位，以及每位 Techpriest 的等级、XP、技能点、槽位点数和增强容量。数值会就地修补，SaveState.sav 中的校验和会重新写入
 
-Game screen: CP (money) and its limit, PP, garage size and the race records
-= 游戏界面：CP（金钱）及其上限、PP、车库容量和比赛记录
-
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json)
 = 游戏界面：Candles of Hope（个人资料）、Relics、火把和物品栏（run.json）、英雄的 HP 和压力（actors.json）
 
@@ -39269,9 +39411,6 @@ Game screen: the level you have reached, every gem, both keys and the volumes; t
 
 Game screen: the options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity; the checksums are written again
 = 游戏界面：选项和已解锁的结局，以及文件中每个存档位的难度、生命值、存档和续关次数、射击统计数据和整个物品栏的物品及数量；校验和会重新写入
-
-Game screen: the park's cash, bank loan, maximum loan and entrance fee from a saved park (.SV6); the park's chunk is unpacked and packed again with the file's sum written right, and the scrambled cash is handled for you
-= 游戏界面：来自已保存乐园（.SV6）的乐园现金、银行贷款、最高贷款额度和入场费；乐园数据块会被解包并重新打包，同时正确写入文件的校验和，被混淆的现金会为你处理
 
 Game screen: the party's coppers; the Nameless One's and each companion's experience, level, hit points, abilities, alignment and item stacks (BALDUR.gam, same layout as the other Enhanced Editions); every global variable by name (quest stages, story choices)
 = 游戏界面：队伍的 coppers；Nameless One 和每位同伴的经验、等级、生命值、能力值、阵营和物品堆叠（BALDUR.gam，布局与其他 Enhanced Edition 相同）；按名称列出的每个全局变量（任务阶段、剧情选择）
@@ -52437,9 +52576,6 @@ Close OpenXcom first. Saving rewrites the data part of the file, so its comments
 Close the game (and DOSBox) first. The game's money is a signed 32-bit number: keep it well under 2,000,000,000, because monthly income is added to it and a total past the limit wraps around.
 = 请先关闭游戏（以及 DOSBox）。游戏中的资金是有符号 32 位数字：请保持远低于 2,000,000,000，因为每月收入会累加进去，超过上限后数值会回绕。
 
-Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). The park's chunk is unpacked and packed again on save, with the file's sum written right.
-= 请先关闭游戏。现金、贷款和费用以货币整数单位显示，带一位小数（游戏按十分之一保存）。保存时会解包并重新打包公园数据块，并正确写入文件的总和值。
-
 Close the game first. Level only changes the number the game shows; the stat points a level gives are not added.
 = 请先关闭游戏。等级只改变游戏显示的数字，升级应得的属性点不会添加。
 
@@ -53951,7 +54087,7 @@ Game screen: the dynasty's Swiss bank account, with the treasury, population and
 Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
 = 请先关闭游戏或模拟器。勾选的力量之月仍需放入奥德赛号。推进王国剧情的月亮只能在游戏中获得。名称以英文显示。
 
-File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.
+File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, hats, souvenirs and stickers.
 = Switch 版的 File1.bin 至 File5.bin：金币、各王国的力量之月、服装、帽子、纪念品和贴纸。
 
 Moons collected
@@ -53981,7 +54117,7 @@ Souvenirs
 there is no free slot left
 = 没有空位了
 
-Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, caps, souvenirs and stickers Mario owns
+Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, hats, souvenirs and stickers Mario owns
 = 游戏界面：金币、生命上限心心、辅助模式、两项小游戏纪录、各王国的全部力量之月，以及马力欧拥有的服装、帽子、纪念品和贴纸
 
 File1.bin to File5.bin (title id 0100000000010000)
@@ -65092,7 +65228,7 @@ Omnitrix
 save0.ini to save2.ini from %LOCALAPPDATA%\\GatoRoboto_patch_1_1\\default. Maximum health and palettes. Close the game first.
 = %LOCALAPPDATA%\GatoRoboto_patch_1_1\default 中的 save0.ini 到 save2.ini。最大生命值和调色板。请先关闭游戏。
 Game screen: maximum health and palettes
-= A最大生命值和调色板
+= 游戏界面：最大生命值和调色板
 Palette 2
 = 调色板 2
 Palette 3
@@ -65212,7 +65348,7 @@ Dark Shrine weapons
 Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
 = %APPDATA%\Disney Interactive Studios\Disney Bolt\storage 中的 Saved Game 文件。生命升级、能量升级和小游戏。请先关闭游戏。
 Game screen: health upgrades, power upgrades and mini-games
-= D生命升级、能量升级和小游戏
+= 游戏界面：生命升级、能量升级和小游戏
 Power upgrades (Bolt)
 = 能量升级（波特）
 Power upgrades (Penny)
@@ -65223,7 +65359,7 @@ Power upgrades (Penny)
 SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
 = Documents\Activision\Spider-Man FoF\Saved Games 中的 SavedGame 文件。科技代币和伙伴升级。请先关闭游戏。
 Game screen: tech tokens and sidekick upgrades
-= A科技代币和伙伴升级
+= 游戏界面：科技代币和伙伴升级
 Tech tokens
 = 科技代币
 Sidekicks
