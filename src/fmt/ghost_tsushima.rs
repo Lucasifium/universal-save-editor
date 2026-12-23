@@ -8,13 +8,14 @@
 //! ```
 //!
 //! The header and checksum follow the MIT-licensed notes of KOVRlN's
-//! ghostoftsushima-save-converter. The rest was worked out from public saves.
+//! ghostoftsushima-save-converter.
 //!
 //! The game keeps its items as a list behind a u32 count: each entry is a name (u32 length and
 //! ASCII text) and five u32 values. For resources the first value is 1 when the player has
 //! some and the second is the amount. The currencies (`Xp`, `Talent`, …) are a second list:
 //! a name and three u32 values (available, spent, total).
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -43,10 +44,6 @@ pub const RESOURCES: &[(&str, &str, i64)] = &[
     ("IngredUpgradeSilk", "Silk", MATERIAL_LIMIT),
     ("Hide", "Predator Hides", MATERIAL_LIMIT),
 ];
-
-fn u32_at(d: &[u8], o: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(o..o + 4)?.try_into().ok()?))
-}
 
 fn checksum(d: &[u8], size: usize) -> u32 {
     let version = u32_at(d, 12).unwrap_or(0);

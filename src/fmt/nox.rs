@@ -2,6 +2,7 @@
 //! each starting on a multiple of eight bytes. The game packs the file with Blowfish; plain copies
 //! are read too. Sections and the key as described by the OpenNox project.
 
+use super::bytes::u32_at;
 use blowfish::cipher::{BlockDecrypt, BlockEncrypt, KeyInit};
 use blowfish::Blowfish;
 
@@ -28,10 +29,6 @@ const VERSIONS: std::ops::RangeInclusive<u8> = 0x3C..=0x40;
 /// From the end of an item's name to what makes it better.
 const HEAD: usize = 21;
 
-fn long(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
-
 fn short(d: &[u8], at: usize) -> i64 {
     u16::from_le_bytes([d[at], d[at + 1]]).into()
 }
@@ -39,10 +36,10 @@ fn short(d: &[u8], at: usize) -> i64 {
 /// Every section's number and place, to the end of the file.
 fn sections(d: &[u8]) -> Option<Vec<(u32, std::ops::Range<usize>)>> {
     let (mut out, mut at) = (Vec::new(), 0);
-    while let Some(id @ 1..=LAST_SECTION) = long(d, at) {
+    while let Some(id @ 1..=LAST_SECTION) = u32_at(d, at) {
         let head = (at + 4).next_multiple_of(8);
         let start = head + 8;
-        let end = start.checked_add(long(d, head)? as usize)?;
+        let end = start.checked_add(u32_at(d, head)? as usize)?;
         if end > d.len() || out.iter().any(|(other, _)| *other == id) {
             return None;
         }
@@ -54,7 +51,7 @@ fn sections(d: &[u8]) -> Option<Vec<(u32, std::ops::Range<usize>)>> {
 }
 
 fn packed(d: &[u8]) -> bool {
-    long(d, 0) != Some(ATTRIBUTES)
+    u32_at(d, 0) != Some(ATTRIBUTES)
 }
 
 fn unpack(d: &[u8]) -> Vec<u8> {
@@ -90,7 +87,7 @@ pub fn looks(d: &[u8]) -> bool {
     }
     // The first section is always the attributes, a little over 40 bytes.
     let head = unpack(&d[..16]);
-    long(&head, 0) == Some(ATTRIBUTES) && long(&head, 8).is_some_and(|n| (30..128).contains(&n)) && layout(&unpack(d)).is_some()
+    u32_at(&head, 0) == Some(ATTRIBUTES) && u32_at(&head, 8).is_some_and(|n| (30..128).contains(&n)) && layout(&unpack(d)).is_some()
 }
 
 /// `FanChakram` as `Fan Chakram`.
@@ -162,7 +159,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
     }
     let bag = place(INVENTORY).ok_or(WRONG)?;
     if d[bag.start + 2] != 0 {
-        let gold = i64::from(long(d, bag.start + 3).unwrap_or_default());
+        let gold = i64::from(u32_at(d, bag.start + 3).unwrap_or_default());
         b.ranged(&["Character", "Gold"], bag.start + 3, Kind::U32, 0, GOLD_MOST.max(gold));
         let start = bag.start + 11;
         let digits = |n: u64| -> Vec<(String, u64)> { (1..=n).map(|i| (i.to_string(), u64::from(b'0') + i)).collect() };
@@ -197,7 +194,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
         for _ in 0..d[book.start + 3] {
             let Some((id, end)) = text(&d[..book.end], at).filter(|(_, end)| end + 4 <= book.end) else { break };
             if id.starts_with("SPELL_") {
-                let level = i64::from(long(d, end).unwrap_or_default());
+                let level = i64::from(u32_at(d, end).unwrap_or_default());
                 b.ranged(&["Spells", &spell_name(id)], end, Kind::U32, 1.min(level), SPELL_MOST.max(level));
             }
             at = end + 4;

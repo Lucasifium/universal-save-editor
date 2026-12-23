@@ -16,6 +16,7 @@
 //! listed in civ4save by danofsteel32 (GPL-3.0, `vanilla/enums.py`); a save made with other game
 //! data does not line up and is refused.
 
+use super::bytes::ReadBytes;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use md5::Digest;
@@ -57,24 +58,13 @@ struct Rd<'a> {
     p: usize,
 }
 
+impl<'a> ReadBytes<'a> for Rd<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize) {
+        (self.d, &mut self.p)
+    }
+}
+
 impl<'a> Rd<'a> {
-    fn take(&mut self, n: usize) -> Option<&'a [u8]> {
-        let s = self.d.get(self.p..self.p.checked_add(n)?)?;
-        self.p += n;
-        Some(s)
-    }
-    fn skip(&mut self, n: usize) -> Option<()> {
-        self.take(n).map(|_| ())
-    }
-    fn u32(&mut self) -> Option<u32> {
-        self.take(4).map(|b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]))
-    }
-    fn i32(&mut self) -> Option<i32> {
-        self.u32().map(|v| v as i32)
-    }
-    fn i16(&mut self) -> Option<i16> {
-        self.take(2).map(|b| i16::from_le_bytes([b[0], b[1]]))
-    }
     /// A count stored as a signed 32-bit number, refused when negative or absurd.
     fn count(&mut self) -> Option<usize> {
         let n = self.i32()?;

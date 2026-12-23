@@ -27,11 +27,13 @@
 //! - Inscryption on Switch: JSON that holds the game's files as lists of bytes; the save is opened.
 //! - Minecraft Dungeons on Switch: JSON with the end of a longer, older save left after it.
 
+use super::bytes::size_at;
 use super::wasteland3::{lzf_compress, lzf_inflate};
-use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};
+use flate2::read::ZlibDecoder;
 use md5::{Digest, Md5};
-use std::io::{Read, Write};
+use std::io::Read;
 use std::sync::Arc;
+use super::zlib::{gzip, zlib};
 
 const MAX_SIZE: usize = 1 << 28;
 const PC2_KEY: &[u8] = b"pc2_xor_encrypt_key";
@@ -215,9 +217,7 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
             c.extend(n.to_le_bytes());
             c.extend_from_slice(d);
             c.extend_from_slice(after);
-            let mut z = ZlibEncoder::new(Vec::new(), Compression::best());
-            z.write_all(&c).map_err(|e| e.to_string())?;
-            let z = z.finish().map_err(|e| e.to_string())?;
+            let z = zlib(&c, 9);
             let mut out = b"10tc".to_vec();
             out.extend((c.len() as u32).to_le_bytes());
             out.extend((z.len() as u32).to_le_bytes());
@@ -264,9 +264,7 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
         Frame::Plague(old) => Ok(if super::plague::open(old).is_some_and(|x| x == d) { old.to_vec() } else { super::plague::pack(d) }),
         Frame::SizeLz4(old) => Ok(if size_lz4(old).is_some_and(|(_, x)| x == d) { old.to_vec() } else { lz4_flex::block::compress_prepend_size(d) }),
         Frame::GzipLeftover(left) => {
-            let mut z = flate2::write::GzEncoder::new(Vec::new(), Compression::default());
-            z.write_all(d).map_err(|e| e.to_string())?;
-            let mut out = z.finish().map_err(|e| e.to_string())?;
+            let mut out = gzip(d, 6);
             out.extend_from_slice(left);
             Ok(out)
         }
@@ -305,7 +303,7 @@ struct Parts {
 /// The Pathless: 41 bytes for the menu, the SHA-1 of the rest of the file, the plain size, four
 /// bytes that say what is inside, a zlib stream.
 fn pathless(d: &[u8]) -> Option<Vec<u8>> {
-    let size = u32_at(d, 61)?;
+    let size = size_at(d, 61)?;
     if size > 256 << 20 || d[41..61] != sha1::Sha1::digest(&d[61..])[..] {
         return None;
     }
@@ -318,15 +316,13 @@ fn pack_pathless(old: &[u8], d: &[u8]) -> Result<Vec<u8>, String> {
     if pathless(old).is_some_and(|x| x == d) {
         return Ok(old.to_vec());
     }
-    let mut z = ZlibEncoder::new([&(d.len() as u32).to_le_bytes()[..], &old[65..69]].concat(), Compression::default());
-    z.write_all(d).map_err(|e| e.to_string())?;
-    let rest = z.finish().map_err(|e| e.to_string())?;
+    let rest = [&(d.len() as u32).to_le_bytes()[..], &old[65..69], &zlib(d, 6)].concat();
     Ok([&old[..41], &sha1::Sha1::digest(&rest)[..], &rest].concat())
 }
 
 /// The plain size and one LZ4 block of bitser data (Intravenous).
 fn size_lz4(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
-    let size = u32_at(d, 0)?;
+    let size = size_at(d, 0)?;
     // The first byte of the text comes after the one or two bytes that say how much is not packed.
     if size > 64 << 20 || size / 255 > d.len() || !d.get(5..7)?.contains(&240) {
         return None;
@@ -335,20 +331,16 @@ fn size_lz4(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
     (text.len() == size && super::bitser::parse(&text).is_some()).then(|| (Frame::SizeLz4(Arc::new(d.to_vec())), text))
 }
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    super::spans::u32_at(d, at).map(|n| n as usize)
-}
-
 fn gotham_parts(d: &[u8]) -> Option<Parts> {
     let first = memchr::memmem::find(d.get(..1 << 16).unwrap_or(d), HEROES)?;
     let table = first.checked_sub(4).filter(|t| *t > 8)?;
     let (mut at, mut heroes, mut sizes) = (first, None, vec![]);
-    for _ in 0..u32_at(d, table).filter(|n| (1..100).contains(n))? {
-        let end = at.checked_add(4 + u32_at(d, at)?)?;
+    for _ in 0..size_at(d, table).filter(|n| (1..100).contains(n))? {
+        let end = at.checked_add(4 + size_at(d, at)?)?;
         if d.get(at..end)? == HEROES {
             heroes = Some((sizes.len(), end));
         }
-        sizes.push(u32_at(d, end).filter(|n| *n <= d.len())?);
+        sizes.push(size_at(d, end).filter(|n| *n <= d.len())?);
         at = end + 4;
     }
     let (nth, size_at) = heroes?;
@@ -436,14 +428,13 @@ fn blob_entry(d: &[u8]) -> Option<(usize, usize)> {
     if d.get(4..13)? != *b"\0\0\0\0BLOB\x01" {
         return None;
     }
-    let u32_at = |at: usize| Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize);
-    let count = u32_at(13)?;
+    let count = size_at(d, 13)?;
     let mut at = 17;
     let (mut found, mut autosave) = (None, None);
     for _ in 0..count {
         let n = usize::from(*d.get(at)?);
         let name = d.get(at + 1..at + 1 + n)?;
-        let len = u32_at(at + 1 + n + 8)?;
+        let len = size_at(d, at + 1 + n + 8)?;
         let start = at + 1 + n + 12;
         at = start.checked_add(len).filter(|e| *e <= d.len())?;
         let salt = name.starts_with(b"dat") && name.ends_with(b".slv");
@@ -612,9 +603,7 @@ fn net_texts(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
 }
 
 fn crc32(d: &[u8]) -> [u8; 4] {
-    let mut c = flate2::Crc::new();
-    c.update(d);
-    c.sum().to_le_bytes()
+    super::crc32(d).to_le_bytes()
 }
 
 fn xor(d: &[u8]) -> Vec<u8> {
@@ -903,9 +892,7 @@ nt":1}"#;
         c.extend((xml.len() as u32).to_le_bytes());
         c.extend_from_slice(xml);
         c.extend_from_slice(b"SEGMENT_END\0CONTAINER_END\0");
-        let mut z = ZlibEncoder::new(Vec::new(), Compression::best());
-        z.write_all(&c).unwrap();
-        let z = z.finish().unwrap();
+        let z = zlib(&c, 9);
         let mut file = b"10tc".to_vec();
         file.extend((c.len() as u32).to_le_bytes());
         file.extend((z.len() as u32).to_le_bytes());

@@ -3,6 +3,7 @@
 //! a whole number takes only as many bytes as it needs, so every number is widened for editing and
 //! packed again on save. The rest of the file, which never changes its size, is filled with "i".
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -22,10 +23,6 @@ fn crc(parts: &[&[u8]]) -> u32 {
 
 fn id(name: &str) -> u32 {
     crc(&[name.as_bytes()])
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
 }
 
 /// The size of everything before the filling.
@@ -239,7 +236,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
 /// The hero of Gun. What he carries is kept twice: as it was at the last checkpoint and at the start of the mission.
 fn cole(b: &mut Builder, wide: &[u8], found: &Found, at: impl Fn(&[&str]) -> Option<usize>) {
-    // The group of the hero's own values has a name nobody has worked out.
+    // The group of the hero's own values has an unknown name.
     let own = |rest: &[&str]| {
         let rest: Vec<u32> = rest.iter().map(|x| id(x)).collect();
         found.iter().find(|f| f.0.first() == Some(&id("globalinfo")) && f.0.get(1) == Some(&0x8819_FF92) && f.0.ends_with(&rest)).map(|f| f.1)

@@ -308,7 +308,7 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
 }
 
 fn reseal(d: &mut Vec<u8>) {
-    let crc = crate::fmt::borderlands::crc32(&d[4..]);
+    let crc = crate::fmt::crc32(&d[4..]);
     put(d, 0, crc as usize);
 }
 

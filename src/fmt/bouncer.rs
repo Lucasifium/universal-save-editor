@@ -14,28 +14,8 @@ pub const KIND: &str = "The Bouncer (PlayStation 2) save";
 const SLOT: usize = 0x400;
 const SLOTS: usize = 16;
 
-fn table() -> [u32; 256] {
-    let mut t = [0u32; 256];
-    for (i, e) in t.iter_mut().enumerate() {
-        let mut c = (i as u32) << 24;
-        for _ in 0..8 {
-            c = if c & 0x8000_0000 != 0 { (c << 1) ^ 0x04c1_1db7 } else { c << 1 };
-        }
-        *e = c;
-    }
-    t
-}
-
 fn crc(slot: &[u8]) -> u32 {
-    let t = table();
-    let mut c = 0xffff_ffffu32;
-    for (i, b) in slot[..0x1e0].iter().enumerate() {
-        if (0x2c..0x30).contains(&i) {
-            continue;
-        }
-        c = (c << 8) ^ t[((*b as u32 ^ (c >> 24)) & 0xff) as usize];
-    }
-    !c
+    !super::crc32_msb(super::crc32_msb(!0, &slot[..0x2c]), &slot[0x30..0x1e0])
 }
 
 fn active(s: &[u8]) -> bool {

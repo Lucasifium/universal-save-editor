@@ -10,13 +10,15 @@
 //!
 //! Offsets follow DQB2 (turtle-insect, GPL-3.0).
 
+use super::bytes::le16;
 use super::dqb2_items::{ARMOUR, HAMMERS, ITEMS, SHIELDS, WEAPONS};
 use super::fields::{Builder, Checksum, Choices, Kind};
 use crate::tree::TreeDoc;
-use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};
+use flate2::read::ZlibDecoder;
 use std::collections::{HashMap, HashSet};
-use std::io::{Read, Write};
+use std::io::Read;
 use std::sync::Arc;
+use super::zlib::zlib;
 
 pub const KIND: &str = "Dragon Quest Builders 2 common data";
 const HEADER: usize = 0x2A444;
@@ -57,9 +59,7 @@ pub fn pack(plain: &[u8], file: &[u8]) -> Result<Vec<u8>, String> {
     if inflate(file).is_some_and(|p| p == plain) {
         return Ok(file.to_vec());
     }
-    let mut z = ZlibEncoder::new(Vec::new(), Compression::fast());
-    z.write_all(plain).map_err(|e| e.to_string())?;
-    let body = z.finish().map_err(|e| e.to_string())?;
+    let body = zlib(plain, 1);
     let used = HEADER + body.len();
     let mut out = file.to_vec();
     out.resize(out.len().max(used).max(HEADER + plain.len()), 0);
@@ -72,10 +72,6 @@ pub fn looks(d: &[u8]) -> bool {
     // Text (XML, JSON) of the same size is not a save: the real data is binary.
     let texty = d.iter().take(256).all(|b| matches!(b, 9 | 10 | 13 | 0x20..=0x7E)) || d.starts_with(&[0xEF, 0xBB, 0xBF]);
     d.len() > 0x55B9A0 && d.len() < 32 << 20 && !texty && (1..=99).contains(&d[0x6A9CF])
-}
-
-fn u16_at(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
 }
 
 /// How much earlier than usual the item flags and the mini medals are in this save.
@@ -94,7 +90,7 @@ fn add_items(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), Strin
         if n == 0 {
             continue;
         }
-        let at = (0..BAG_LEN).map(|i| BAG + i * 4).find(|&at| u16_at(d, at) == 0).ok_or("The bag is full")?;
+        let at = (0..BAG_LEN).map(|i| BAG + i * 4).find(|&at| le16(d, at) == 0).ok_or("The bag is full")?;
         d[at..at + 2].copy_from_slice(&id.to_le_bytes());
         d[at + 2..at + 4].copy_from_slice(&n.to_le_bytes());
     }
@@ -120,7 +116,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Mini medals", "Deposited"], MEDALS - s + 4, Kind::U8, 0, 90);
     }
     for (place, at, list) in [("Weapon", 0x55B959, WEAPONS), ("Hammer", 0x55B95D, HAMMERS), ("Shield", 0x55B985, SHIELDS), ("Armour", 0x55B989, ARMOUR)] {
-        let now = u16_at(d, at);
+        let now = le16(d, at);
         if now == 0 {
             continue;
         }
@@ -144,7 +140,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut in_bag = HashSet::new();
     for i in 0..POCKET_LEN + BAG_LEN {
         let at = POCKETS + i * 4;
-        let id = u16_at(d, at);
+        let id = le16(d, at);
         if id == 0 {
             continue;
         }
@@ -290,7 +286,7 @@ mod tests {
             let out = doc.to_bytes().unwrap();
             assert_eq!(out[BAG + 4..BAG + 8], [0xAB, 1, 60, 0]);
             assert_eq!((out[BAG + 10], out[FLAGS - shift + 410], out[MEDALS - shift]), (5, 0x11, 9));
-            assert_eq!(u16_at(&out, 0x55B959), 2058);
+            assert_eq!(le16(&out, 0x55B959), 2058);
             assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 8);
             assert_eq!(*parse(&out).unwrap().view, *doc.view);
         }

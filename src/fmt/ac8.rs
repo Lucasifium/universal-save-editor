@@ -8,23 +8,13 @@
 //! list as "Section n"; on save they go back into the array with its sizes and checksum.
 
 use std::sync::Arc;
+use super::bytes::u32_at;
 
 const SALT: &str = "XnMVqmFJnH!2";
 
-fn update(mut c: u32, bytes: impl IntoIterator<Item = u8>) -> u32 {
-    c = !c;
-    for b in bytes {
-        c ^= b as u32;
-        for _ in 0..8 {
-            c = (c >> 1) ^ (0xEDB8_8320 & (c & 1).wrapping_neg());
-        }
-    }
-    !c
-}
-
 fn checksum(packed: &[u8]) -> u32 {
-    let seed = update(0, SALT.chars().flat_map(|c| (c as u32).to_le_bytes()));
-    update(seed, packed.iter().copied())
+    let salt: Vec<u8> = SALT.chars().flat_map(|c| (c as u32).to_le_bytes()).collect();
+    !super::crc32_raw(super::crc32_raw(!0, &salt), packed)
 }
 
 /// Where the parts sit in the original file.
@@ -50,10 +40,6 @@ fn fstring(name: &str) -> Vec<u8> {
 
 fn find(d: &[u8], what: &[u8], from: usize) -> Option<usize> {
     d.get(from..)?.windows(what.len()).position(|w| w == what).map(|i| i + from)
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 /// The packed bytes behind the GVAS header, when the stored checksum matches.
@@ -154,16 +140,16 @@ mod tests {
     }
 
     #[test]
-    fn salt_seed_is_the_wide_string_crc() {
+    fn the_checksum_starts_with_the_wide_salt() {
         // Four bytes per character, as FCrc::StrCrc32 feeds them.
         let mut wide = Vec::new();
         for c in SALT.chars() {
             wide.extend((c as u32).to_le_bytes());
         }
-        assert_eq!(update(0, wide.iter().copied()), update(0, SALT.chars().flat_map(|c| (c as u32).to_le_bytes())));
         let mut h = flate2::Crc::new();
         h.update(&wide);
-        assert_eq!(h.sum(), update(0, wide));
+        h.update(b"packed");
+        assert_eq!(checksum(b"packed"), h.sum());
     }
 
     #[test]

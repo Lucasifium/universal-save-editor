@@ -19,9 +19,9 @@
 //!
 //! Format facts from cquaid/valheim-fch-editor (MIT) and Kakoen/valheim-save-tools and
 //! bkaznowski/valheim-character-editor (facts only), and from jensbrak/Norn (GPL-3.0: the
-//! version gates, the packed item record and its item-name list), checked against sample
-//! characters of profile versions 36 to 46.
+//! version gates, the packed item record and its item-name list).
 
+use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use serde_json::{Map, Value};
@@ -60,8 +60,7 @@ pub fn skill_name(id: i32) -> String {
     SKILLS.iter().find(|s| s.0 == id).map_or_else(|| format!("Skill {id}"), |s| s.1.to_string())
 }
 
-/// Profile versions whose layout is read (33 to 37 and 38 to 46 checked on sample characters;
-/// 47 follows the published format notes).
+/// Profile versions whose layout is read (33 to 47).
 const PROFILE_OK: std::ops::RangeInclusive<i32> = 33..=47;
 const PLAYER_OK: std::ops::RangeInclusive<i32> = 24..=34;
 const INVENTORY_OK: std::ops::RangeInclusive<i32> = 101..=110;
@@ -199,10 +198,6 @@ fn item_for_hash(h: i32) -> Option<&'static str> {
     })
     .get(&h)
     .copied()
-}
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 pub fn looks(d: &[u8]) -> bool {

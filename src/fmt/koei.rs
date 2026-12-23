@@ -10,6 +10,7 @@
 //!
 //! Offsets and checks follow Sanrenan's Universal Koei Tecmo Save Editor (MIT).
 
+use super::bytes::le32_or_0;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use serde_json::Value;
@@ -124,10 +125,6 @@ fn p5s_state(raw: &[u8]) -> Option<u32> {
     found
 }
 
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    d.get(at..at + 4).map_or(0, |b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]))
-}
-
 // ---- Pirate Warriors 4 object blocks
 const PW4_PROFILE: (usize, usize) = (0x6B3C, 0x106DC);
 const PW4_COINS: (usize, usize) = (0xB8908, 0x19480);
@@ -135,7 +132,7 @@ const PW4_COIN_STRIDE: usize = 0x30;
 const PW4_COIN_COUNT: usize = 400;
 
 fn pw4_block_ok(d: &[u8], (head, size): (usize, usize)) -> bool {
-    d.len() >= head + size && u32_at(d, head + 4) as usize == size && u32_at(d, head) == pw4_sum(d, (head, size))
+    d.len() >= head + size && le32_or_0(d, head + 4) as usize == size && le32_or_0(d, head) == pw4_sum(d, (head, size))
 }
 
 fn pw4_sum(d: &[u8], (head, size): (usize, usize)) -> u32 {
@@ -285,7 +282,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Ok(b.finish(KIND_DW8, Checksum::None).with_note(crate::i18n::tr("Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars.")));
     }
     if d.len() == PW3_SIZE - 4 {
-        b.info(&["Beli (read only)"], Value::from(u32_at(d, 0xc5d4)));
+        b.info(&["Beli (read only)"], Value::from(le32_or_0(d, 0xc5d4)));
         for i in 0..47usize {
             let name = PW3_NAMES.iter().find(|(k, _)| *k == i).map_or(format!("Character {:02}", i + 1), |(_, n)| n.to_string());
             let at = i * 0x1f0;
@@ -302,7 +299,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let body = PW4_COINS.0 + 0x80;
         for id in 0..PW4_COIN_COUNT {
             let at = body + id * PW4_COIN_STRIDE;
-            if u32_at(d, at) != 0 && d[at + 12] & 1 != 0 {
+            if le32_or_0(d, at) != 0 && d[at + 12] & 1 != 0 {
                 b.ranged(&["Coins (quantity by coin id)", &format!("Coin {id:03}")], at + 8, Kind::U32, 0, 999);
             }
         }

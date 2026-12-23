@@ -1,6 +1,6 @@
 //! Hades and Hades II: what the save has unlocked and can still be given (`/Unlocks`).
 
-use super::dashboards::{join, keys};
+use super::{join, keys};
 use super::{panel, row_columns, GameCtx};
 use crate::i18n::{tr, tr_any};
 use crate::widgets::ListBox;

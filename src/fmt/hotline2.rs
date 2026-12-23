@@ -1,7 +1,7 @@
 //! Hotline Miami 2 saves (`savedata.vfs`): small files one after the other, each as a name with
 //! its length and the data with its length, then the bytes `EF BE AD DE`. Most of them are text
 //! with one value per line: 27 lines for the scenes, a 1 for each one that is open, and one
-//! high score each. The layout was worked out from public saves.
+//! high score each.
 
 use super::spans::{finish, read, u32_at, Kind, Span};
 use crate::tree::TreeDoc;

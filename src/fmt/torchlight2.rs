@@ -11,6 +11,7 @@
 //! stats, gold, then the items). Layout facts from Scepheo's tl2-save-edit (facts only).
 //! Older saves (version 0x40) are laid out differently and aren't read.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
@@ -28,10 +29,6 @@ fn invert(b: u8) -> u8 {
 
 fn checksum(d: &[u8]) -> u32 {
     d.iter().fold(0x14D3u32, |c, &b| c.wrapping_mul(33).wrapping_add(u32::from(b)))
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 /// The plain body of a current (0x44) save whose size and checksum are right.

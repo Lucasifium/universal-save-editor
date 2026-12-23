@@ -6,6 +6,7 @@
 //! sizes of the objects around the hero change too. Such an object isn't always the world alone:
 //! the game writes a character where it is first met, as the target of another one for example.
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -65,10 +66,6 @@ const ITEMS: [(&str, &str); 10] = [
 /// Food, plants, potions, trophies, goods and scrolls: what lies in the bag in any number.
 const STACKS: [&str; 7] = ["ITFO", "ITPL", "ITPO", "ITAT", "ITMI", "ITSC", "ITARSCROLL"];
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
-}
-
 fn text(d: &[u8], at: usize) -> Option<&[u8]> {
     let rest = d.get(at..)?;
     rest.get(..memchr::memchr(0, rest)?)
@@ -101,17 +98,17 @@ struct Hero {
 
 fn hero(d: &[u8]) -> Option<Hero> {
     let mut at = memmem::find(d, HERO)? + HERO.len() + 16;
-    let looks = u32_at(d, at).filter(|n| *n < 64)?;
+    let looks = size_at(d, at).filter(|n| *n < 64)?;
     at += 4;
     for _ in 0..looks {
         at += text(d, at)?.len() + 1;
     }
     let level = at + 12;
-    let kind = TALENTS.iter().position(|n| u32_at(d, at + 28) == Some(*n))?;
+    let kind = TALENTS.iter().position(|n| size_at(d, at + 28) == Some(*n))?;
     at += 32;
     let mut talents = vec![];
     for _ in 0..TALENTS[kind] {
-        let size = u32_at(d, at).filter(|n| (14..=64).contains(n))?;
+        let size = size_at(d, at).filter(|n| (14..=64).contains(n))?;
         talents.push((size == 36).then_some((at + 28, at + 32)));
         at += size;
     }
@@ -119,7 +116,7 @@ fn hero(d: &[u8]) -> Option<Hero> {
     let mut at = memmem::find(d.get(values..)?, b"\0enemy\0").map(|i| values + i + 1)?;
     // The target is nothing, a character met before, or one written here in full.
     let target = at.checked_sub(10)?;
-    at = target + u32_at(d, target).filter(|n| *n >= 18)? + 1;
+    at = target + size_at(d, target).filter(|n| *n >= 18)? + 1;
     let mut pages = vec![];
     for _ in 0..if kind == 0 { PAGES } else { 1 } {
         let line = text(d, at)?;
@@ -129,7 +126,7 @@ fn hero(d: &[u8]) -> Option<Hero> {
         pages.push(at..at + line.len());
         at += line.len() + 1;
     }
-    (u32_at(d, at)? < 1_000).then_some(Hero { kind, level, talents, values, pages })
+    (size_at(d, at)? < 1_000).then_some(Hero { kind, level, talents, values, pages })
 }
 
 /// The name of every item in a line, and where its number is.
@@ -168,7 +165,7 @@ fn around(d: &[u8]) -> Option<Vec<usize>> {
         let name = d[..i].iter().rposition(|c| !(0x20..0x7f).contains(c))? + 1;
         let found = (name..i).find_map(|n| {
             let at = n.checked_sub(10)?;
-            let (size, number) = (u32_at(d, at)?, u32_at(d, at + 6)?);
+            let (size, number) = (size_at(d, at)?, size_at(d, at + 6)?);
             let stop = at + size;
             (at >= all.last().map_or(start, |a| a + 1) && number < objects && last.is_none_or(|l| number > l) && stop > lines && stop <= end).then_some((at, stop, number))
         });
@@ -181,14 +178,14 @@ fn around(d: &[u8]) -> Option<Vec<usize>> {
             hero_class = d[from..].starts_with(b"oCNpc:");
         }
     }
-    let tree_end = tree + u32_at(d, tree)?;
+    let tree_end = tree + size_at(d, tree)?;
     let inside = *all.get(1)?;
-    (hero_class && tree < inside && tree_end >= inside + u32_at(d, inside)? && tree_end <= d.len()).then(|| all.insert(1, tree))?;
+    (hero_class && tree < inside && tree_end >= inside + size_at(d, inside)? && tree_end <= d.len()).then(|| all.insert(1, tree))?;
     Some(all)
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    head(d).is_some_and(|(at, _)| u32_at(d, at).is_some_and(|size| at + size == d.len()) && text(d, at + 10) == Some(b"%") && text(d, at + 12) == Some(b"oCWorld:zCWorld"))
+    head(d).is_some_and(|(at, _)| size_at(d, at).is_some_and(|size| at + size == d.len()) && text(d, at + 10) == Some(b"%") && text(d, at + 12) == Some(b"oCWorld:zCWorld"))
 }
 
 fn shown(name: &str) -> String {
@@ -220,7 +217,7 @@ fn shown(name: &str) -> String {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let h = looks(d).then(|| hero(d)).flatten().ok_or("The hero isn't in this world. Open the file of the world you saved in.")?;
     let mut b = Builder::new(d);
-    let now = |at: usize| u32_at(d, at).unwrap_or(0) as i64;
+    let now = |at: usize| size_at(d, at).unwrap_or(0) as i64;
     // A limit never leaves out what the save already holds.
     let set = |b: &mut Builder, path: &[&str], at: usize, from: i64, to: i64| {
         let now = i32::from_le_bytes(d.get(at..at + 4).map_or([0; 4], |v| v.try_into().unwrap())).into();
@@ -309,7 +306,7 @@ fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
         d.splice(at..at + len, count.bytes());
     }
     for at in sizes {
-        let size = u32_at(d, at).ok_or(LOST)? + d.len() - before;
+        let size = size_at(d, at).ok_or(LOST)? + d.len() - before;
         d[at..at + 4].copy_from_slice(&u32::try_from(size).map_err(|_| LOST)?.to_le_bytes());
     }
     Ok(())

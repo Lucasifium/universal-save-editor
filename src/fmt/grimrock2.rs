@@ -1,11 +1,10 @@
 //! Legend of Grimrock II saves (`savegameNN.sav`): the bytes `GRIM`, a version and one zlib
 //! stream. The unpacked data is a list of chunks as in the first game (a four-letter tag, a
-//! 32-bit length, the data), but values carry a one-byte type and are kept as small as they
-//! can be, and every text is a number into the string table in the first chunk (`STAB`). Each
+//! 32-bit length, the data), but values carry a one-byte type and are kept as small as they can
+//! be, and every text is a number into the string table in the first chunk (`STAB`). Each
 //! `CHAR` chunk holds one champion (`CHAM`): the name, race and class, the food left, then a
-//! `STAT` chunk for each stat and a `SKIL` chunk for each skill. A changed number may need
-//! more room, so the lengths of the chunks around it are written again. The layout was worked
-//! out from a public save.
+//! `STAT` chunk for each stat and a `SKIL` chunk for each skill. A changed number may need more
+//! room, so the lengths of the chunks around it are written again.
 
 use crate::tree::{Backend, TreeDoc};
 use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};
@@ -13,6 +12,7 @@ use serde_json::{Map, Value};
 use std::collections::HashMap;
 use std::io::{Read, Write};
 use std::sync::Arc;
+use super::bytes::u32_at;
 
 pub const KIND: &str = "Legend of Grimrock II save";
 const MAX_INNER: u64 = 400 << 20;
@@ -22,10 +22,6 @@ pub struct Packed {
     version: u32,
     original: Arc<Vec<u8>>,
     file: Arc<Vec<u8>>,
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
 }
 
 pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {

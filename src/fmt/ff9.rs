@@ -2,9 +2,6 @@
 //! autosave and 150 save slots, each encrypted on its own (AES-256-CBC; key and IV from
 //! PBKDF2-SHA1 of a fixed password and salt) and stored in a fixed-size space.
 //!
-//! The encryption facts and the slot layout were checked against the game's own files;
-//! field positions inside a slot were matched value by value against a decoded slot.
-//!
 //! The PlayStation save is one memory card block with a CRC-16; its layout is after
 //! RyudoSynbios/game-tools-collection (MIT; see THIRD_PARTY_NOTICES.md).
 

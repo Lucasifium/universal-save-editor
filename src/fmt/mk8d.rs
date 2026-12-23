@@ -19,7 +19,7 @@ const COUNTS: [(&str, usize); 6] = [
 ];
 
 fn crc(d: &[u8]) -> [u8; 4] {
-    super::borderlands::crc32(&d[BODY..]).to_le_bytes()
+    super::crc32(&d[BODY..]).to_le_bytes()
 }
 
 pub fn looks(d: &[u8]) -> bool {

@@ -1,11 +1,9 @@
 //! Item and materia names for the Final Fantasy VII Remake and Rebirth inventory tables.
 //!
-//! Remake: names from Kingdom Save Editor (resources/ff7r-meta-items.yml),
-//! Copyright (C) 2020 Luciano Ciccariello and contributors, GPL-3.0-or-later;
-//! the inventory category of each comes from the ID ranges in the same project, checked
-//! against real saves.
-//! Rebirth: item and materia IDs, names, inventory types and AP per level (facts listed by
-//! the FF7 Rebirth Save Editor web app), checked against real saves.
+//! Remake: names from Kingdom Save Editor (resources/ff7r-meta-items.yml), Copyright (C) 2020
+//! Luciano Ciccariello and contributors, GPL-3.0-or-later; the inventory category of each comes
+//! from the ID ranges in the same project. Rebirth: item and materia IDs, names, inventory
+//! types and AP per level (facts listed by the FF7 Rebirth Save Editor web app).
 
 /// (id, name, category) for Remake: 0 consumable, 1 currency, 2 key item, 8 armor, 9 accessory, 10 music.
 pub const REMAKE: &[(u32, &str, u8)] = &[
@@ -1365,8 +1363,9 @@ pub const REBIRTH_MATERIA: &[(u32, &str, u8, &[u32])] = &[
     (14020, "Moogle Trio", 4, &[0]),
 ];
 
-/// AP that takes a Remake materia from each level to the next, by number; the top level is one more than there are.
-/// From FF7R Save Editor (materia-levels.json), (c) its contributors, Apache-2.0, checked against real saves.
+/// AP that takes a Remake materia from each level to the next, by number; the top level is one
+/// more than there are. From FF7R Save Editor (materia-levels.json), (c) its contributors,
+/// Apache-2.0.
 pub const REMAKE_LEVELS: &[(u32, &[u32])] = &[
     (10001, &[300, 750, 1200]),
     (10002, &[300, 1200]),

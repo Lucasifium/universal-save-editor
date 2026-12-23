@@ -1,13 +1,14 @@
 //! Need for Speed: Underground 2 career profiles: a 54,966-byte `20CM` file (EA's save container)
 //! with a 28-byte header, two blocks and three CRC-32 words over them.
 //!
-//! The container, the CRC and where the money, the career stage and the driver name are kept come
-//! from NFSU2-Savegame-Editor (hackch, MIT); the CRC and header were also checked against a public
-//! profile. Only the money and the name are written; the stage is shown but not changed.
+//! The container, the CRC and where the money, the career stage and the driver name are kept
+//! come from NFSU2-Savegame-Editor (hackch, MIT). Only the money and the name are written; the
+//! stage is shown but not changed.
 
 use crate::tree::{Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
+use super::bytes::le32_or_0;
 
 pub const KIND: &str = "Need for Speed: Underground 2 save";
 const LEN: usize = 0xD6B6;
@@ -46,14 +47,10 @@ const TABLE: [u32; 256] = {
     t
 };
 
-fn u32at(d: &[u8], at: usize) -> u32 {
-    d.get(at..at + 4).map_or(0, |b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]))
-}
-
 /// Writes the three checksum words (block A, block B, then the header, which holds the first two).
 /// `None` when the header is not the two-block layout.
 fn fix_checksums(d: &mut [u8]) -> Option<()> {
-    let (a, b) = (u32at(d, 8) as usize, u32at(d, 12) as usize);
+    let (a, b) = (le32_or_0(d, 8) as usize, le32_or_0(d, 12) as usize);
     if HEADER.checked_add(a)?.checked_add(b)? != d.len() {
         return None;
     }
@@ -68,7 +65,7 @@ fn fix_checksums(d: &mut [u8]) -> Option<()> {
 pub fn looks(d: &[u8]) -> bool {
     d.len() == LEN
         && d.starts_with(b"20CM")
-        && u32at(d, 4) as usize == LEN
+        && le32_or_0(d, 4) as usize == LEN
         && {
             let mut fixed = d.to_vec();
             fix_checksums(&mut fixed).is_some() && fixed[0x10..0x1C] == d[0x10..0x1C]
@@ -136,8 +133,8 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     }
     let mut m = Map::new();
     m.insert("Driver name".into(), Value::String(name_of(d)));
-    m.insert("Money".into(), Value::from(u32at(d, MONEY) as i32));
-    m.insert("Career stage".into(), Value::from(u32at(d, STAGE)));
+    m.insert("Money".into(), Value::from(le32_or_0(d, MONEY) as i32));
+    m.insert("Career stage".into(), Value::from(le32_or_0(d, STAGE)));
     let mut root = Map::new();
     root.insert("Profile".into(), Value::Object(m));
     let edit = HashMap::from([("/Profile/Money".to_string(), 0usize), ("/Profile/Driver name".to_string(), 1)]);

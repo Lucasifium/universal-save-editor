@@ -4,7 +4,7 @@
 
 use crate::i18n::{tr, trf};
 use crate::widgets::ListBox;
-use super::{bar, blend, fmt_num, panel, tabs, GameCtx};
+use super::{bar, blend, fmt_num, join, keys, panel, tabs, GameCtx};
 use crate::fmt::borderlands::{ammo_capacity, import_codes, BL2, KEEP, MAX_AMMO_SDU, TPS};
 use crate::json_view::pointer_escape;
 use crate::theme;
@@ -17,17 +17,6 @@ const ERIDIUM: Color32 = Color32::from_rgb(170, 90, 230);
 const MOONSTONE: Color32 = Color32::from_rgb(110, 190, 235);
 const SERAPH: Color32 = Color32::from_rgb(235, 100, 170);
 const TORGUE: Color32 = Color32::from_rgb(240, 130, 40);
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
-
-fn keys(cx: &GameCtx, p: &str) -> Vec<String> {
-    match cx.get(p) {
-        Some(Value::Object(m)) => m.keys().cloned().collect(),
-        _ => vec![],
-    }
-}
 
 /// The vault hunter banner: dark plate, yellow edge, hazard stripes, name in yellow.
 fn banner(ui: &mut Ui, title: &str, subtitle: &str, add: impl FnOnce(&mut Ui)) {

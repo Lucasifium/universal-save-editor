@@ -8,6 +8,7 @@
 //!
 //! The layout follows the notes of Triangle Strategy save editor by ShaneQi (facts only).
 
+use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::triangle_items::{ACCESSORIES, BATTLE, MATERIALS, MEDALS, UNITS};
 use crate::tree::TreeDoc;
@@ -26,10 +27,6 @@ const LEVEL: i64 = 50;
 pub const STACK: i64 = 99;
 /// Real saves are around a megabyte.
 const LARGEST: usize = 64 << 20;
-
-fn word(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 fn table(key: &[u8]) -> [u8; 256] {
     let mut t = [0u8; 256];
@@ -55,7 +52,7 @@ fn block(d: &[u8]) -> Option<(usize, usize)> {
     }
     // The property comes right after the file's list of engine versions.
     let at = d[..d.len().min(0x4000)].windows(4).position(|w| w == MAGIC)?;
-    let size = usize::try_from(word(d, at.checked_sub(4)?)?).ok()?;
+    let size = usize::try_from(i32_at(d, at.checked_sub(4)?)?).ok()?;
     (d.get(at.checked_sub(TYPE_BACK)?..)?.starts_with(TYPE) && d.get(at + 8) == Some(&1) && size > HEAD + SUM && at + size <= d.len()).then_some((at, size))
 }
 
@@ -118,7 +115,7 @@ impl<'a> Reader<'a> {
     }
 
     fn int(&mut self) -> Option<i32> {
-        let v = word(self.d, self.at)?;
+        let v = i32_at(self.d, self.at)?;
         self.at += 4;
         Some(v)
     }
@@ -245,11 +242,11 @@ fn end_of_unit(r: &mut Reader, last: bool) -> Option<()> {
 }
 
 fn places(p: &[u8], version: u16) -> Option<Places> {
-    let first = usize::try_from(word(p, 0)?).ok()?;
+    let first = usize::try_from(i32_at(p, 0)?).ok()?;
     let length = first.checked_add(4)?;
     let from = length.checked_add(4)?;
-    let to = from.checked_add(usize::try_from(word(p, length)?).ok()?)?;
-    let last = usize::try_from(word(p, to)?).ok()?;
+    let to = from.checked_add(usize::try_from(i32_at(p, length)?).ok()?)?;
+    let last = usize::try_from(i32_at(p, to)?).ok()?;
     if to.checked_add(4)?.checked_add(last)? != p.len() {
         return None;
     }
@@ -320,7 +317,7 @@ fn places(p: &[u8], version: u16) -> Option<Places> {
         end_of_unit(&mut r, i + 1 == n)?;
     }
     r.text()?;
-    word(r.d, r.at)?;
+    i32_at(r.d, r.at)?;
     Some(Places { length, convictions, bags: [battle, materials, medals, accessories], units, money: r.at })
 }
 
@@ -346,7 +343,7 @@ fn put(p: &mut Vec<u8>, chosen: &[(Arc<str>, String)], version: u16) -> Result<(
     for b in at.bags.iter().rev() {
         p.splice(b.from..b.to, b.write());
     }
-    let size = word(p, at.length).ok_or("This save could not be read back")? as i64 + p.len() as i64 - before as i64;
+    let size = i32_at(p, at.length).ok_or("This save could not be read back")? as i64 + p.len() as i64 - before as i64;
     p[at.length..at.length + 4].copy_from_slice(&(size as i32).to_le_bytes());
     Ok(())
 }
@@ -373,7 +370,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     for &(name, stats) in &at.units {
         // Who hasn't joined yet is at level 1 with no experience, and joins at a level the story sets.
-        let new = word(&p, stats) == Some(1) && word(&p, stats + 4) == Some(0);
+        let new = i32_at(&p, stats) == Some(1) && i32_at(&p, stats + 4) == Some(0);
         if !new || name == UNITS[0].1 {
             b.ranged(&["Characters", name, "Level"], stats, Kind::I32, 1, LEVEL);
             b.ranged(&["Characters", name, "Experience"], stats + 4, Kind::I32, 0, 99);

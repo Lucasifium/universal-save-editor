@@ -8,11 +8,13 @@
 //! patched in place. Skills, abilities and cosmetics are lists of names, so ticking one
 //! changes the size of every block around it (see `splice`).
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::wasteland3_add::spaced;
 use crate::tree::TreeDoc;
-use std::io::{Read, Write};
+use std::io::Read;
 use std::sync::Arc;
+use super::zlib::zlib;
 
 pub const KIND: &str = "Star Wars Jedi: Fallen Order / Survivor save";
 
@@ -36,10 +38,6 @@ fn fstring(name: &str) -> Vec<u8> {
 
 fn find(d: &[u8], what: &[u8], from: usize) -> Option<usize> {
     d.get(from..)?.windows(what.len()).position(|w| w == what).map(|i| i + from)
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 /// The inflated actor records behind the GVAS header.
@@ -77,9 +75,7 @@ pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
 const LARGEST: u64 = 0x2000_0000;
 
 pub fn close(p: &Packed, inner: &[u8]) -> Result<Vec<u8>, String> {
-    let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::new(6));
-    e.write_all(inner).map_err(|e| e.to_string())?;
-    let z = e.finish().map_err(|e| e.to_string())?;
+    let z = zlib(inner, 6);
     let o = &p.original;
     let mut out = o[..p.start].to_vec();
     out.extend_from_slice(&z);
@@ -560,9 +556,7 @@ mod tests {
     }
 
     fn packed(body: &[u8]) -> Vec<u8> {
-        let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::new(6));
-        e.write_all(body).unwrap();
-        let z = e.finish().unwrap();
+        let z = zlib(body, 6);
         let mut d = b"GVAS".to_vec();
         d.extend(vec![0; 60]);
         d.extend(bytes_array("CompressedActorRecords", &z));

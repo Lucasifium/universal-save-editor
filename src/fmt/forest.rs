@@ -5,6 +5,7 @@
 //! and every length and count that covers it is raised with it.
 //! Item ids and names come from the community wiki's console-command table.
 
+use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::forest_items::NAMES;
 use crate::tree::TreeDoc;
@@ -91,10 +92,6 @@ fn join(l: &Layout) -> Vec<u8> {
     out
 }
 
-fn i32at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
 /// (id, amount offset, amount, max) of each inventory record.
 fn records(inner: &[u8]) -> Vec<(i32, usize, i32, i32)> {
     let key = b"_possessedItems";
@@ -104,7 +101,7 @@ fn records(inner: &[u8]) -> Vec<(i32, usize, i32, i32)> {
     let mut p = first;
     // Each record: HEAD id | 02 00 ff ff amount | 03 00 ff ff max | 04 00 ff ff bonus | one byte
     while inner.get(p..p + HEAD.len()) == Some(HEAD) {
-        let id = i32at(inner, p + 8);
+        let id = i32_at(inner, p + 8);
         let tag2 = inner.get(p + 12..p + 16);
         let tag3 = inner.get(p + 20..p + 24);
         let tag4 = inner.get(p + 28..p + 32);
@@ -112,7 +109,7 @@ fn records(inner: &[u8]) -> Vec<(i32, usize, i32, i32)> {
         if t2 != [2, 0, 0xFF, 0xFF] || t3 != [3, 0, 0xFF, 0xFF] || t4 != [4, 0, 0xFF, 0xFF] {
             break;
         }
-        let (Some(amount), Some(max)) = (i32at(inner, p + 16), i32at(inner, p + 24)) else { break };
+        let (Some(amount), Some(max)) = (i32_at(inner, p + 16), i32_at(inner, p + 24)) else { break };
         out.push((id, p + 16, amount, max));
         p += 8 + 4 + 4 + 4 + 4 + 4 + 4 + 4 + 1;
     }
@@ -193,7 +190,7 @@ const ADDABLE: &[(i32, i32)] = &[
 ];
 
 fn u32at(d: &[u8], at: usize) -> Option<usize> {
-    Some(i32at(d, at)? as u32 as usize)
+    Some(i32_at(d, at)? as u32 as usize)
 }
 
 /// The start of a stream: the version, the type names, the field names, then the length of what

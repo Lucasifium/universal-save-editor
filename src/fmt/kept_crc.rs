@@ -2,6 +2,7 @@
 //! saves next to it. Neither can change while the file is open, so the text keeps the CRC it had:
 //! blanks after the JSON, spaces or tabs, bring the sum back to the old one.
 
+use super::crc32;
 use super::crc32_raw;
 use std::sync::Arc;
 
@@ -25,14 +26,10 @@ pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
     Some((Packed { file: Arc::new(d.to_vec()), shown: Arc::new(shown.clone()) }, shown))
 }
 
-fn crc(d: &[u8]) -> u32 {
-    !crc32_raw(!0, d)
-}
-
 /// The blanks after `text` that give both together the CRC-32 `want`.
 fn blanks(text: &[u8], want: u32) -> Option<[u8; BLANKS]> {
     let mut out = [b' '; BLANKS];
-    let mut miss = crc(&[text, &out].concat()) ^ want;
+    let mut miss = crc32(&[text, &out].concat()) ^ want;
     // What one tab changes, reduced to rows that each have a leading bit of their own.
     let mut rows = [(0u32, 0u64); 32];
     for i in 0..BLANKS {
@@ -71,7 +68,7 @@ pub fn close(p: &Packed, shown: &[u8]) -> Vec<u8> {
         return (*p.file).clone();
     }
     let text = [b"{", shown.trim_ascii().strip_prefix(b"{").unwrap_or(shown).trim_ascii_start()].concat();
-    let end = blanks(&text, crc(&p.file)).unwrap_or([b' '; BLANKS]);
+    let end = blanks(&text, crc32(&p.file)).unwrap_or([b' '; BLANKS]);
     [&text[..], &end].concat()
 }
 
@@ -87,10 +84,10 @@ mod tests {
         assert_eq!(close(&p, &shown), d);
         for exp in ["1", "250", "99999"] {
             let new = close(&p, String::from_utf8(shown.clone()).unwrap().replace(":0}", &format!(":{exp}}}")).as_bytes());
-            assert_eq!(crc(&new), crc(d));
+            assert_eq!(crc32(&new), crc32(d));
             assert_eq!(serde_json::from_slice::<serde_json::Value>(&new).unwrap()["DBUser"]["UserInformation"]["_reputeExp"].to_string(), exp);
             let (p, shown) = open(&new).unwrap();
-            assert_eq!(crc(&close(&p, String::from_utf8(shown).unwrap().replace("1.5", "1.6").as_bytes())), crc(d));
+            assert_eq!(crc32(&close(&p, String::from_utf8(shown).unwrap().replace("1.5", "1.6").as_bytes())), crc32(d));
         }
     }
 }

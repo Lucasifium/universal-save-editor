@@ -11,6 +11,7 @@
 //!
 //! Values are edited in place; the pieces are packed again and the container written anew.
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -19,10 +20,6 @@ pub const KIND: &str = "The Witcher 2 save";
 const PIECE: usize = 0x1_0000;
 /// Unpacked saves are a few MB; anything far larger is refused.
 const MAX_SIZE: usize = 256 << 20;
-
-fn u32le(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
-}
 
 fn u64le(d: &[u8], at: usize) -> Option<usize> {
     usize::try_from(u64::from_le_bytes(d.get(at..at + 8)?.try_into().ok()?)).ok()
@@ -39,7 +36,7 @@ struct Entry {
 }
 
 fn entry(d: &[u8]) -> Option<Entry> {
-    if !d.starts_with(b"DZIP") || u32le(d, 4)? != 2 || u32le(d, 8)? != 1 {
+    if !d.starts_with(b"DZIP") || size_at(d, 4)? != 2 || size_at(d, 8)? != 1 {
         return None;
     }
     let index = u64le(d, 0x10)?;
@@ -147,8 +144,8 @@ fn unpack(d: &[u8]) -> Option<Vec<u8>> {
     let pieces = e.size.div_ceil(PIECE);
     let mut out = Vec::with_capacity(e.size.min(d.len().saturating_mul(16)));
     for k in 0..pieces {
-        let a = 0x20 + u32le(d, 0x20 + k * 4)?;
-        let b = if k + 1 < pieces { 0x20 + u32le(d, 0x20 + (k + 1) * 4)? } else { e.index };
+        let a = 0x20 + size_at(d, 0x20 + k * 4)?;
+        let b = if k + 1 < pieces { 0x20 + size_at(d, 0x20 + (k + 1) * 4)? } else { e.index };
         let want = PIECE.min(e.size - out.len());
         let p = unlzf(d.get(a..b)?, want)?;
         if p.len() != want {
@@ -288,7 +285,7 @@ fn inventory(d: &[u8], xp: usize) -> Vec<Item> {
         return out;
     }
     q += want.len();
-    let Some(count) = u32le(d, q) else { return out };
+    let Some(count) = size_at(d, q) else { return out };
     q += 4;
     if count > 100_000 {
         return out;
@@ -310,7 +307,7 @@ fn inventory(d: &[u8], xp: usize) -> Vec<Item> {
         if d.get(q..q + item_head.len()) != Some(&item_head[..]) {
             return Vec::new();
         }
-        let Some(size) = u32le(d, q + item_head.len()) else { return Vec::new() };
+        let Some(size) = size_at(d, q + item_head.len()) else { return Vec::new() };
         let start = q + item_head.len() + 4;
         let Some(end) = start.checked_add(size).filter(|&e| e <= d.len()) else { return Vec::new() };
         let b = &d[start..end];
@@ -323,7 +320,7 @@ fn inventory(d: &[u8], xp: usize) -> Vec<Item> {
             let f = crate::fmt::find_bytes(b, &flags_head[..])? + flags_head.len();
             let flags = u16::from_le_bytes(b.get(f..f + 2)?.try_into().ok()?);
             let qa = crate::fmt::find_bytes(b, &qty_head[..])? + qty_head.len();
-            let qty = u32le(b, qa)? as u32;
+            let qty = size_at(b, qa)? as u32;
             Some(Item { name: n, qty_at: start + qa, qty, flags })
         })();
         let Some(item) = item else { return Vec::new() };
@@ -352,7 +349,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     // save (with nearly the same amount) is changed together with it.
     let all = orens(&inner);
     if let Some(i) = all.iter().position(|&o| o > xp && o - xp < 0x10_0000) {
-        let read = |o: usize| u32le(&inner, o).unwrap_or(0) as u64;
+        let read = |o: usize| size_at(&inner, o).unwrap_or(0) as u64;
         let own = read(all[i]);
         if b.ranged(&["Geralt", "Orens"], all[i], Kind::U32, 0, 99_999_999).is_some() {
             if let Some(&copy) = all.get(i + 1) {
@@ -495,8 +492,8 @@ mod tests {
         let again = unpack(&out).unwrap();
         let q = orens(&again);
         assert_eq!(q.len(), 2);
-        assert_eq!(u32le(&again, q[0]), Some(5_000));
-        assert_eq!(u32le(&again, q[1]), Some(5_000), "the copy changes together");
+        assert_eq!(size_at(&again, q[0]), Some(5_000));
+        assert_eq!(size_at(&again, q[1]), Some(5_000), "the copy changes together");
         assert_eq!(parse(&out).unwrap().view.pointer("/Geralt/Talent points"), Some(&Value::from(7)));
     }
 

@@ -2,12 +2,13 @@
 //! eleven of the same in one file with a CRC-32. A save starts with what the load menu shows, then
 //! holds the player as a zlib stream of named properties, then the worlds.
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::{unique_key, TreeDoc};
-use flate2::{write::ZlibEncoder, Compression, Decompress, FlushDecompress, Status};
+use flate2::{Decompress, FlushDecompress, Status};
 use serde_json::{Map, Value};
-use std::io::Write;
 use std::rc::Rc;
+use super::zlib::zlib;
 
 pub const KIND: &str = "Darksiders save";
 const MAGIC: &[u8] = b"DSAV\0\x05\0\0\0";
@@ -190,22 +191,18 @@ struct Slot {
     player: Vec<u8>,
 }
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
-}
-
 fn f32_at(d: &[u8], at: usize) -> f32 {
-    u32_at(d, at).map_or(0.0, |n| f32::from_bits(n as u32))
+    size_at(d, at).map_or(0.0, |n| f32::from_bits(n as u32))
 }
 
 fn read(d: &[u8], start: usize, room: Option<usize>, name: String) -> Option<Slot> {
     let d = d.get(start..room.map_or(d.len(), |r| start + r))?;
     let (menu, bod) = (d.get(..MENU)?, d.get(MENU..HEAD)?);
-    let worlds = u32_at(d, MAGIC.len())?;
+    let worlds = size_at(d, MAGIC.len())?;
     if !d.starts_with(MAGIC) || bod[..8] != *b"BOD\xFD\x03\x01\x01\x00" {
         return None;
     }
-    let (packed, size) = (d.get(HEAD..worlds)?, u32_at(bod, 16)?);
+    let (packed, size) = (d.get(HEAD..worlds)?, size_at(bod, 16)?);
     if size > MOST_BYTES || size > packed.len().saturating_mul(1100) {
         return None;
     }
@@ -258,9 +255,7 @@ fn write(d: &[u8], new: &[u8]) -> Option<Vec<u8>> {
         // The load menu has its own copy of how full both bars are, in stones.
         menu[15] = (f32_or_int(player, &root, "Health")? / PER_HEALTH_STONE as f32) as u8;
         menu[20] = (f32_or_int(player, &root, "Wrath")? / PER_WRATH_STONE as f32).ceil() as u8;
-        let mut z = ZlibEncoder::new(vec![], Compression::best());
-        z.write_all(player).ok()?;
-        let packed = z.finish().ok()?;
+        let packed = zlib(player, 9);
         menu[9..13].copy_from_slice(&u32::try_from(HEAD + packed.len()).ok()?.to_le_bytes());
         let old = &d[s.start..s.room.map_or(d.len(), |r| s.start + r)];
         let mut save = [&menu, &old[MENU..HEAD], &packed, &old[s.worlds..]].concat();
@@ -286,7 +281,7 @@ fn write(d: &[u8], new: &[u8]) -> Option<Vec<u8>> {
 
 fn f32_or_int(d: &[u8], root: &Prop, name: &str) -> Option<f32> {
     match root.get(name)? {
-        Prop::Int(at) => u32_at(d, *at).map(|n| n as f32),
+        Prop::Int(at) => size_at(d, *at).map(|n| n as f32),
         Prop::Float(at) => Some(f32_at(d, *at)),
         _ => None,
     }
@@ -332,14 +327,14 @@ fn show(s: &Slot, root: &Prop, menu: usize, b: &mut Builder) -> Option<()> {
     let bags = root.get("Inventory")?.get("Containers")?.list();
     let (health, stones) = (root.at("Health")?, usize::from(s.menu[14]));
     float(b, "Souls", MOST_SOULS)?;
-    if u32_at(&s.player, health)? <= stones * PER_HEALTH_STONE && u32_at(&s.player, health)? > 0 {
+    if size_at(&s.player, health)? <= stones * PER_HEALTH_STONE && size_at(&s.player, health)? > 0 {
         b.ranged(&["Saves", &s.name, "Health"], player + health, Kind::I32, 1, (stones * PER_HEALTH_STONE) as i64);
     } else {
-        b.info(&["Saves", &s.name, "Health"], u32_at(&s.player, health)?);
+        b.info(&["Saves", &s.name, "Health"], size_at(&s.player, health)?);
     }
-    float(b, "Wrath", (u32_at(&s.menu, 16)?.min(1000) * PER_WRATH_STONE) as i64)?;
+    float(b, "Wrath", (size_at(&s.menu, 16)?.min(1000) * PER_WRATH_STONE) as i64)?;
     b.named(&["Saves", &s.name, "Difficulty"], menu + 13, Kind::U8, &DIFFICULTIES);
-    b.info(&["Saves", &s.name, "Hours played"], u32_at(&s.menu, 21)? / 3600);
+    b.info(&["Saves", &s.name, "Hours played"], size_at(&s.menu, 21)? / 3600);
     let mut used = Map::new();
     for item in bags.iter().flat_map(|c| c.get("Items").map_or(&[][..], Prop::list)) {
         let known = |all: &[(&str, &'static str)]| all.iter().find(|n| n.0 == item.class()).map(|n| n.1);
@@ -351,7 +346,7 @@ fn show(s: &Slot, root: &Prop, menu: usize, b: &mut Builder) -> Option<()> {
         let Some(at) = item.at("Level") else { continue };
         let row = unique_key(&used, &format!("{}: {name}", s.name));
         used.insert(row.clone(), Value::Null);
-        let level = u32_at(&s.player, at)? as i64;
+        let level = size_at(&s.player, at)? as i64;
         if (1..=most).contains(&level) {
             b.ranged(&[group, &row, "Level"], player + at, Kind::I32, 1, most);
         } else {
@@ -430,9 +425,7 @@ mod tests {
             m.object(class, 1);
             m.number("Level", 2, 3i32.to_le_bytes());
         }
-        let mut z = ZlibEncoder::new(vec![], Compression::fast());
-        z.write_all(&m.out).unwrap();
-        let packed = z.finish().unwrap();
+        let packed = zlib(&m.out, 1);
         let mut d = MAGIC.to_vec();
         d.extend(((HEAD + packed.len()) as u32).to_le_bytes());
         d.extend([1, 6, (health / 100) as u8, 6, 0, 0, 0, 3]);
@@ -461,7 +454,7 @@ mod tests {
         assert_eq!(parse(&new).unwrap().view, doc.view);
         assert_eq!((new[15], new[20]), (6, 5));
         assert!(new.ends_with(b"\x07\0\0\0worlds!"));
-        assert!(new[u32_at(&new, 9).unwrap()..].starts_with(b"\x07"));
+        assert!(new[size_at(&new, 9).unwrap()..].starts_with(b"\x07"));
     }
 
     #[test]

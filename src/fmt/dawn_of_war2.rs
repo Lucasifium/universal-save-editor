@@ -3,6 +3,7 @@
 //! name: the experience, whether the squad has joined, its four traits, in Chaos Rising its
 //! corruption, and the number of wargear slots.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -23,14 +24,10 @@ const NAMES: [(&str, &str); 9] = [
 ];
 const TRAITS: [&str; 4] = ["Stamina", "Strength", "Ranged", "Will"];
 
-fn number(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
-
 /// Which of the two games wrote the save. Each leaves a tail of its own size out of the count.
 fn version(d: &[u8]) -> Option<u32> {
-    let rest = d.len().checked_sub(number(d, 0)? as usize)?;
-    let version = number(d, 4)?;
+    let rest = d.len().checked_sub(u32_at(d, 0)? as usize)?;
+    let version = u32_at(d, 4)?;
     matches!((version, rest), (FIRST, 368) | (CHAOS_RISING, 12)).then_some(version)
 }
 
@@ -64,7 +61,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 fn squads(d: &[u8]) -> Vec<(&'static str, usize)> {
     let mut out: Vec<(&str, usize)> = vec![];
     for start in memchr::memmem::find_iter(d, SQUAD) {
-        let Some(len) = start.checked_sub(4).and_then(|at| number(d, at)) else { continue };
+        let Some(len) = start.checked_sub(4).and_then(|at| u32_at(d, at)) else { continue };
         if len > 200 {
             continue;
         }
@@ -80,10 +77,10 @@ fn squads(d: &[u8]) -> Vec<(&'static str, usize)> {
 }
 
 fn squad(d: &[u8], at: usize) -> Option<()> {
-    let experience = f32::from_bits(number(d, at)?);
+    let experience = f32::from_bits(u32_at(d, at)?);
     let slots = at + if version(d)? == FIRST { 21 } else { 25 };
-    let small = (0..4).all(|i| number(d, at + 5 + i * 4).is_some_and(|n| n <= 100));
-    let ok = (0.0..1e6).contains(&experience) && *d.get(at + 4)? == 1 && small && number(d, slots)? == SLOTS;
+    let small = (0..4).all(|i| u32_at(d, at + 5 + i * 4).is_some_and(|n| n <= 100));
+    let ok = (0.0..1e6).contains(&experience) && *d.get(at + 4)? == 1 && small && u32_at(d, slots)? == SLOTS;
     ok.then_some(())
 }
 

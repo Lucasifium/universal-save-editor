@@ -7,14 +7,16 @@
 //! holds the carried items. The item list has the counts and extra data, and the forms they
 //! belong to are in the record's list of references, in the same order.
 //!
-//! There is no checksum. Layout facts from sf-save-reader's format notes (MIT), checked on
-//! saves of versions 104, 143 and 153. Item names and form ids from starfield-item-ids (MIT).
+//! There is no checksum. Layout facts from sf-save-reader's format notes (MIT). Item names and
+//! form ids from starfield-item-ids (MIT).
 
+use super::bytes::{size16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::{HashMap, HashSet};
-use std::io::{Read, Write};
+use std::io::Read;
 use std::sync::{Arc, OnceLock};
+use super::zlib::zlib;
 
 pub const KIND: &str = "Starfield save";
 const MAGIC: &[u8] = b"BCPS";
@@ -39,14 +41,6 @@ const MONEY_MAX: i64 = 999_999_999;
 
 pub fn looks(d: &[u8]) -> bool {
     d.starts_with(MAGIC) && d.get(0x44..0x48) == Some(b"ZIP ")
-}
-
-fn u16_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u16::from_le_bytes(d.get(at..at.checked_add(2)?)?.try_into().ok()?) as usize)
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
 }
 
 fn u64_at(d: &[u8], at: usize) -> Option<usize> {
@@ -100,9 +94,7 @@ fn pack(outer: &[u8], body: &[u8]) -> Option<Vec<u8>> {
         packed.push(match kept {
             Some((z, _)) => z.to_vec(),
             None => {
-                let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::default());
-                z.write_all(plain).ok()?;
-                let z = z.finish().ok()?;
+                let z = zlib(plain, 6);
                 if z.len() < plain.len() { z } else { plain.to_vec() }
             }
         });
@@ -136,7 +128,7 @@ impl Cur<'_> {
     }
     fn u16(&mut self) -> Option<usize> {
         self.o += 2;
-        u16_at(self.d, self.o - 2)
+        size16_at(self.d, self.o - 2)
     }
     fn u32(&mut self) -> Option<u32> {
         self.o += 4;

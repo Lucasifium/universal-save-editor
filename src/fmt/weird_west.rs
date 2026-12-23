@@ -7,6 +7,7 @@ use super::uprops::{get, int, int_at, props4, spaced, structs4, text_of, u32_at}
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::io::{Read, Write};
+use super::zlib::unzlib;
 
 pub const KIND: &str = "Weird West save";
 const HEAD: usize = 12;
@@ -30,9 +31,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 fn unpack(d: &[u8]) -> Option<Vec<u8>> {
     let size = u32_at(d, 0).filter(|n| *n <= BIGGEST)?;
-    let mut out = Vec::new();
-    flate2::read::ZlibDecoder::new(d.get(HEAD..)?).take(size as u64 + 1).read_to_end(&mut out).ok()?;
-    (out.len() == size).then_some(out)
+    unzlib(d.get(HEAD..)?, size)
 }
 
 fn pack(_: &[u8], inner: &[u8]) -> Vec<u8> {
@@ -103,18 +102,7 @@ fn read(file: &[u8], d: &[u8]) -> Option<TreeDoc> {
 #[cfg(test)]
 mod tests {
     use super::*;
-
-    fn words(s: &str) -> Vec<u8> {
-        [&(s.len() as u32 + 1).to_le_bytes()[..], s.as_bytes(), b"\0"].concat()
-    }
-
-    fn prop(name: &str, ty: &str, of: &[u8], value: &[u8]) -> Vec<u8> {
-        [words(name), words(ty), (value.len() as u32).to_le_bytes().to_vec(), vec![0; 4], of.to_vec(), vec![0], value.to_vec()].concat()
-    }
-
-    fn list(parts: &[Vec<u8>]) -> Vec<u8> {
-        [parts.concat(), words("None")].concat()
-    }
+    use crate::fmt::unreal_samples::{list, number, prop, words};
 
     fn group(name: &str, inner: &[u8]) -> Vec<u8> {
         prop(name, "StructProperty", &[words("Any"), vec![0; 16]].concat(), inner)
@@ -123,10 +111,6 @@ mod tests {
     fn many(name: &str, of: &[Vec<u8>]) -> Vec<u8> {
         let tag = prop(name, "StructProperty", &[words("Any"), vec![0; 16]].concat(), &of.concat());
         prop(name, "ArrayProperty", &words("StructProperty"), &[(of.len() as u32).to_le_bytes().to_vec(), tag].concat())
-    }
-
-    fn number(name: &str, n: i32) -> Vec<u8> {
-        prop(name, "IntProperty", &[], &n.to_le_bytes())
     }
 
     fn save() -> Vec<u8> {

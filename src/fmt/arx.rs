@@ -3,11 +3,12 @@
 //! implode and inverts every other byte; Arx Libertatis uses deflate.
 //! The layout and the rules for levels are from Arx Libertatis (GPL-3.0-or-later).
 
+use super::bytes::{f32_at, i32_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use super::implode::{explode, implode};
 use crate::tree::{unique_key, TreeDoc};
 use serde_json::{Map, Value};
-use std::io::{Read, Write};
+use super::zlib::{unzlib_up_to, zlib};
 
 pub const KIND: &str = "Arx Fatalis save";
 const VERSIONS: [u32; 3] = [0x1_0001, 0x2_0000, 0x2_0001];
@@ -80,9 +81,7 @@ impl<'a> Save<'a> {
                 explode(&packed, LIMIT)
             }
             2 => {
-                let mut out = vec![];
-                flate2::read::ZlibDecoder::new(&packed[..]).take(LIMIT as u64 + 1).read_to_end(&mut out).ok()?;
-                (out.len() <= LIMIT).then_some(out)
+                unzlib_up_to(&packed[..], LIMIT)
             }
             _ => None,
         }
@@ -102,9 +101,7 @@ impl<'a> Save<'a> {
                     p
                 }
                 2 => {
-                    let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::default());
-                    z.write_all(new).ok()?;
-                    z.finish().ok()?
+                    zlib(new, 6)
                 }
                 _ => return None,
             };
@@ -137,18 +134,6 @@ impl<'a> Save<'a> {
         body.extend(table);
         Some(body)
     }
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    u32_at(d, at).map(|v| v as i32)
-}
-
-fn f32_at(d: &[u8], at: usize) -> Option<f32> {
-    u32_at(d, at).map(f32::from_bits)
 }
 
 fn word(d: &[u8], at: usize, len: usize) -> Option<String> {
@@ -451,9 +436,7 @@ mod tests {
                 p.iter_mut().step_by(2).for_each(|b| *b = !*b);
                 p
             } else {
-                let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::fast());
-                z.write_all(&data).unwrap();
-                z.finish().unwrap()
+                zlib(&data, 1)
             };
             table.extend(name.as_bytes());
             table.extend(if old { &b".sav\0"[..] } else { b"\0" });

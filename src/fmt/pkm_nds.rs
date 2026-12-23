@@ -2,6 +2,8 @@
 //! White 2 (Nintendo DS) saves: 512 KiB `.sav` files, also the DeSmuME `.dsv` flavour with its
 //! footer. Record and block layouts follow PKHeX (GPL-3.0).
 
+use super::pokemon3::KANTO_BADGES as KANTO;
+use super::bytes::le32;
 use super::pkm::{crc16_ccitt, Builder, Finish, Gen, Slot, Txt};
 use super::pkm_dex::Dex;
 use super::pkm_rules::Edition;
@@ -10,10 +12,6 @@ use serde_json::{Map, Value};
 
 const SIZE: usize = 0x80000;
 const PART: usize = 0x40000;
-
-fn rd32(d: &[u8], o: usize) -> u32 {
-    u32::from_le_bytes(d[o..o + 4].try_into().unwrap())
-}
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 enum Game {
@@ -71,12 +69,12 @@ fn active(d: &[u8], begin: usize, len: usize) -> usize {
             _ => None,
         }
     };
-    cmp(rd32(d, o), rd32(d, o + PART)).unwrap_or_else(|| usize::from(cmp(rd32(d, o + 4), rd32(d, o + 4 + PART)) == Some(1)))
+    cmp(le32(d, o), le32(d, o + PART)).unwrap_or_else(|| usize::from(cmp(le32(d, o + 4), le32(d, o + 4 + PART)) == Some(1)))
 }
 
 fn valid_general(d: &[u8], len: usize) -> bool {
     let g = &d[PART..PART + len];
-    rd32(g, len - 0xC) as usize == len && matches!(rd32(g, len - 8), 0x2006_0623 | 0x2007_0903)
+    le32(g, len - 0xC) as usize == len && matches!(le32(g, len - 8), 0x2006_0623 | 0x2007_0903)
 }
 
 fn detect4(d: &[u8]) -> Option<Game> {
@@ -142,7 +140,6 @@ fn finish5(out: &mut Vec<u8>, p: &[usize]) -> Result<Vec<u8>, String> {
 
 const SINNOH: [&str; 8] = ["Coal", "Forest", "Cobble", "Fen", "Relic", "Mine", "Icicle", "Beacon"];
 const JOHTO: [&str; 8] = ["Zephyr", "Hive", "Plain", "Fog", "Storm", "Mineral", "Glacier", "Rising"];
-const KANTO: [&str; 8] = ["Boulder", "Cascade", "Thunder", "Rainbow", "Soul", "Marsh", "Volcano", "Earth"];
 const UNOVA1: [&str; 8] = ["Trio", "Basic", "Insect", "Bolt", "Quake", "Jet", "Freeze", "Legend"];
 const UNOVA2: [&str; 8] = ["Basic", "Toxic", "Insect", "Bolt", "Quake", "Jet", "Legend", "Wave"];
 
@@ -260,7 +257,7 @@ fn parse4(file: &[u8], game: Game) -> Result<TreeDoc, String> {
         _ => 0x12B8,
     };
     b.pokedex(&mut root, d, Dex { off: go + dex, edition: game.edition(), language: d[t + 0x19], later: [None; 2] });
-    let fin = Finish::Custom(finish4, vec![go, c.general, so, c.storage, c.footer, usize::from(hgss)]);
+    let fin = Finish(finish4, vec![go, c.general, so, c.storage, c.footer, usize::from(hgss)]);
     Ok(b.finish(g, raw, root, kind, fin, NOTE))
 }
 
@@ -339,7 +336,7 @@ fn parse5(file: &[u8], game: Game) -> Result<TreeDoc, String> {
     let dex = blocks[if b2 { 54 } else { 55 }][0];
     b.pokedex(&mut root, d, Dex { off: dex, edition: game.edition(), language: d[trainer + 0x1E], later: [None; 2] });
     let flat: Vec<usize> = blocks.iter().flat_map(|x| x.iter().copied()).collect();
-    Ok(b.finish(g, file.to_vec(), root, kind, Finish::Custom(finish5, flat), NOTE))
+    Ok(b.finish(g, file.to_vec(), root, kind, Finish(finish5, flat), NOTE))
 }
 
 #[cfg(test)]

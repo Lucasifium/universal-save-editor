@@ -6,6 +6,7 @@
 //! Layouts per game version, item, recipe and villager names after NHSE (GPL-3.0, see
 //! THIRD_PARTY_NOTICES.md).
 
+use super::bytes::le32_or_0;
 use super::fields::{Builder, Checksum, Choices, Kind};
 use super::ree::murmur3;
 use crate::i18n::tx;
@@ -312,13 +313,7 @@ fn set_money(d: &mut [u8], at: usize, amount: u32) {
 
 // ---------------------------------------------------------------- reading
 
-pub(super) fn u16_at(d: &[u8], at: usize) -> u16 {
-    d.get(at..at + 2).map_or(0, |b| u16::from_le_bytes([b[0], b[1]]))
-}
-
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    d.get(at..at + 4).map_or(0, |b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]))
-}
+pub(super) use super::bytes::le16_or_0 as u16_at;
 
 pub(super) fn text(d: &[u8], at: usize, chars: usize) -> String {
     let units: Vec<u16> = (0..chars).map(|i| u16_at(d, at + i * 2)).take_while(|&u| u != 0).collect();
@@ -381,7 +376,7 @@ fn parse_resident(d: &[u8], l: &Layout) -> TreeDoc {
     let choices = item_choices(l.version);
     let mut materials = HashSet::new();
     // The first twenty slots are kept after the ones the guides add.
-    let open = |at: usize, max: usize| (u32_at(d, at + max * 8) as usize).min(max);
+    let open = |at: usize, max: usize| (le32_or_0(d, at + max * 8) as usize).min(max);
     slots(&mut b, d, "Pockets", pockets1, open(pockets1, 20), 20, &choices, &mut materials);
     slots(&mut b, d, "Extra pockets", pockets2, open(pockets2, 20), 20, &choices, &mut materials);
     slots(&mut b, d, "Storage", storage, open(storage, storage_size), SPARE_SLOTS, &choices, &mut materials);
@@ -420,12 +415,12 @@ fn parse_island(d: &[u8], l: &Layout) -> TreeDoc {
     b.named(&["Island", "Native flower"], flower, Kind::U8, &FLOWERS);
 
     const DAYS: [&str; 7] = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
-    let buy = u32_at(d, turnips);
+    let buy = le32_or_0(d, turnips);
     b.ranged(&["Turnips", "Daisy Mae's price"], turnips, Kind::U32, 90, i64::from(buy.max(110)));
     for (i, day) in DAYS.iter().enumerate().skip(1) {
         for (j, half) in ["Morning", "Afternoon"].into_iter().enumerate() {
             let at = turnips + 4 + i * 8 + j * 4;
-            b.ranged(&["Turnip prices", day, half], at, Kind::U32, 0, i64::from(u32_at(d, at)).max(MAX_TURNIP));
+            b.ranged(&["Turnip prices", day, half], at, Kind::U32, 0, i64::from(le32_or_0(d, at)).max(MAX_TURNIP));
         }
     }
 
@@ -455,7 +450,7 @@ fn parse_island(d: &[u8], l: &Layout) -> TreeDoc {
     }
     for h in 0..8 {
         let at = houses + h * house_size;
-        let level = u32_at(d, at);
+        let level = le32_or_0(d, at);
         // Empty plots read as an unpaid-for tent too: after the first, only show what someone lives in.
         if level == 0 || level > 16 || (h > 0 && level == 1 && money(d, at + 0x10).is_none_or(|n| n == 0)) {
             continue;

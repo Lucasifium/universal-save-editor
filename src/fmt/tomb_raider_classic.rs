@@ -3,6 +3,7 @@
 //! loaded in the guns she carries. The second copy moves with the level, so it is found by its shape
 //! and has to agree with the first. Offsets read from TR-SaveMaster.
 
+use super::bytes::{le16, le32};
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -176,14 +177,6 @@ const LATE: [Late; 2] = [
 /// the clock add up to zero.
 const SUMMED: std::ops::Range<usize> = 0x57..0x3e51;
 
-fn word(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
-fn long(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
-
 fn level_name(d: &[u8]) -> Option<&[u8]> {
     let end = d.get(..NAME)?.iter().position(|c| *c == 0)?;
     (end > 0 && d[..end].iter().all(|c| *c >= 0x20)).then(|| &d[..end])
@@ -242,7 +235,7 @@ impl Early {
         // The first game follows the guns with a pointer, the others with a spare value and -1.
         let end = if self.stride == 4 { 4 * guns + 8 } else { 12 * (guns + 1) };
         let mut found = (start..d.len().saturating_sub(end + 4)).filter(|at| {
-            PISTOL_AMMO.contains(&long(d, *at)) && (1..=guns).all(|i| long(d, at + i * self.stride) <= 0xffff) && if self.stride == 4 { long(d, at + end) == u32::MAX } else { long(d, at + end) >= 0x10_0000 }
+            PISTOL_AMMO.contains(&le32(d, *at)) && (1..=guns).all(|i| le32(d, at + i * self.stride) <= 0xffff) && if self.stride == 4 { le32(d, at + end) == u32::MAX } else { le32(d, at + end) >= 0x10_0000 }
         });
         let at = found.next()?;
         found.next().is_none().then_some(at + self.stride)
@@ -250,7 +243,7 @@ impl Early {
 
     fn live_ammo(&self, d: &[u8], i: usize) -> u16 {
         if self.owned(d, &self.guns[i]) {
-            word(d, self.ammo + self.shift(d) + 2 * i)
+            le16(d, self.ammo + self.shift(d) + 2 * i)
         } else {
             0
         }
@@ -259,7 +252,7 @@ impl Early {
     /// The live copy, only when it holds exactly what the level block says.
     fn agreeing(&self, d: &[u8]) -> Option<usize> {
         let live = self.live(d)?;
-        self.guns.iter().enumerate().all(|(i, g)| long(d, live + g.live * self.stride) == u32::from(self.live_ammo(d, i))).then_some(live)
+        self.guns.iter().enumerate().all(|(i, g)| le32(d, live + g.live * self.stride) == u32::from(self.live_ammo(d, i))).then_some(live)
     }
 
     /// After an edit: carried guns get their ammo in the live copy too, dropped ones lose it.
@@ -294,7 +287,7 @@ impl Early {
             } else {
                 b.info(&["Weapons", g.name], self.owned(d, g));
                 if self.owned(d, g) {
-                    b.info(&["Ammo", g.ammo], word(d, ammo));
+                    b.info(&["Ammo", g.ammo], le16(d, ammo));
                 } else {
                     b.ranged(&["Ammo", g.ammo], ammo, Kind::U16, 0, MOST);
                 }
@@ -339,7 +332,7 @@ impl Late {
 
 /// The later games write -1 for something that never runs out.
 fn count(b: &mut Builder, d: &[u8], path: &[&str], at: usize) {
-    if word(d, at) == u16::MAX {
+    if le16(d, at) == u16::MAX {
         b.info(path, tx("Unlimited"));
     } else {
         b.ranged(path, at, Kind::U16, 0, MOST);
@@ -350,7 +343,7 @@ fn begin(d: &[u8], level: usize) -> Builder<'_> {
     let mut b = Builder::new(d);
     b.info(&["Lara", tx("Level name")], accents(level_name(d).unwrap_or_default()));
     b.info(&["Lara", tx("Level")], d[level]);
-    b.info(&["Lara", tx("Save number")], long(d, NAME));
+    b.info(&["Lara", tx("Save number")], le32(d, NAME));
     b
 }
 
@@ -416,7 +409,7 @@ mod tests {
             doc.set("/Lara/Small medipacks", 9.into()).unwrap();
             let out = doc.to_bytes().unwrap();
             let shift = g.shift(&out);
-            assert_eq!((long(&out, live + g.stride), long(&out, live + 2 * g.stride)), (90, 1000));
+            assert_eq!((le32(&out, live + g.stride), le32(&out, live + 2 * g.stride)), (90, 1000));
             assert_eq!((out[g.small + shift], out[g.weapons + shift]), (9, 1 | 2 | 8 | 16));
             assert_eq!(g.agreeing(&out), Some(live), "{}", g.kind);
         }
@@ -453,7 +446,7 @@ mod tests {
             doc.set("/Weapons/Uzis", true.into()).unwrap();
             doc.set("/Ammo/Uzi ammo", 300.into()).unwrap();
             let out = doc.to_bytes().unwrap();
-            assert_eq!((out[g.guns[0].1], out[g.guns[1].1], word(&out, g.ammo[0].1)), (9, 0x11, 300));
+            assert_eq!((out[g.guns[0].1], out[g.guns[1].1], le16(&out, g.ammo[0].1)), (9, 0x11, 300));
             assert!(looks(&out));
             doc.set("/Weapons/Shotgun", false.into()).unwrap();
             assert_eq!(doc.to_bytes().unwrap()[g.guns[1].1], 0);

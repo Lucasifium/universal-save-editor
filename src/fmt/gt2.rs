@@ -19,7 +19,7 @@ const CRC: usize = 0x7E9C;
 const CLASSES: [&str; 6] = ["B", "A", "IC", "IB", "IA", "S"];
 
 fn sum(d: &[u8]) -> [u8; 4] {
-    super::borderlands::crc32(&d[..CRC]).to_le_bytes()
+    super::crc32(&d[..CRC]).to_le_bytes()
 }
 
 pub fn looks_like(d: &[u8]) -> bool {

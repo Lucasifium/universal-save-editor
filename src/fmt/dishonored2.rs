@@ -13,9 +13,8 @@
 //! current 128 KiB of output, where the game's dictionary starts again). What comes
 //! out is the game state: a u32 length of what follows, then "ARKS6" and the rest.
 //!
-//! The bonecharm crafting state is one record: its learned traits as (u32 id, i32 level)
-//! pairs behind a u16 count, a second such list, then the Raw Whalebone count as a 32-bit
-//! float. Worked out from real saves; an edited save loads in the game.
+//! The bonecharm crafting state is one record: its learned traits as (u32 id, i32 level) pairs
+//! behind a u16 count, a second such list, then the Raw Whalebone count as a 32-bit float.
 
 use crate::tree::{Backend, TreeDoc};
 use md5::Digest;

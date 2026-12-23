@@ -12,7 +12,7 @@ mod samples {
         let mut n = 0;
         for e in std::fs::read_dir(dir).unwrap().flatten() {
             let d = std::fs::read(e.path()).unwrap();
-            let Some(mut doc) = crate::fmt::parse_binary(&d) else { continue };
+            let Some(doc) = crate::fmt::parse_binary(&d) else { continue };
             if !kinds.contains(&doc.kind_name.as_str()) {
                 continue;
             }

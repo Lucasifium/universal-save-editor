@@ -4,6 +4,7 @@
 //! Field order and names follow the MIT-licensed editor listed in THIRD_PARTY_NOTICES.md
 //! (facts only, no code); everything after the documented front is kept as it is.
 
+use super::bytes::{f32_at, i32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -176,14 +177,6 @@ fn varint(d: &[u8], at: usize) -> Option<(usize, usize)> {
         }
     }
     None
-}
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
-fn f32_at(d: &[u8], at: usize) -> Option<f32> {
-    Some(f32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 /// Bytes after the name: three equipment pieces, the diary entry, nine counters (bonus stats and

@@ -2,10 +2,12 @@
 //! folders and one of the files. The header holds a CRC-32 of both lists and one of every file's
 //! plain bytes in the order they are stored; each file has its own as well.
 
+use super::bytes::size16_at;
 use super::uprops::u32_at;
-use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};
+use flate2::read::ZlibDecoder;
 use std::collections::HashMap;
-use std::io::{Read, Write};
+use std::io::Read;
+use super::zlib::zlib;
 
 /// Every chunk but a file's last keeps this many bytes at its end as they are.
 const TAIL: usize = 16;
@@ -47,10 +49,6 @@ pub fn after(d: &[u8], what: &[u8]) -> Vec<usize> {
         at += 1;
     }
     out
-}
-
-fn u16_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(usize::from(u16::from_le_bytes(d.get(at..at.checked_add(2)?)?.try_into().ok()?)))
 }
 
 fn crc(parts: &[Vec<u8>]) -> usize {
@@ -152,9 +150,7 @@ impl<'a> Tank<'a> {
                     let count = if f.chunk == 0 { 0 } else { bytes.len().div_ceil(f.chunk) };
                     for (c, part) in bytes.chunks(f.chunk.max(1)).take(count).enumerate() {
                         let tail = if c + 1 < count { TAIL } else { 0 };
-                        let mut z = ZlibEncoder::new(vec![], Compression::default());
-                        z.write_all(&part[..part.len() - tail]).ok()?;
-                        let z = z.finish().ok()?;
+                        let z = zlib(&part[..part.len() - tail], 6);
                         let from = out.len() - start;
                         let row = if z.len() + tail < part.len() {
                             out.extend(&z);
@@ -198,7 +194,7 @@ impl<'a> Tank<'a> {
         // The folders point at their files, counted from the start of both lists.
         for i in 0..u32_at(d, dirs)? {
             let folder = u32_at(d, dirs + 4 + i * 4)?;
-            let children = folder.checked_add(16 + ((u16_at(d, dirs.checked_add(folder)? + 16)? + 6) & !3))?;
+            let children = folder.checked_add(16 + ((size16_at(d, dirs.checked_add(folder)? + 16)? + 6) & !3))?;
             for c in 0..u32_at(d, dirs + folder + 4)? {
                 let child = children + c * 4;
                 let to = u32_at(d, dirs + child)?;

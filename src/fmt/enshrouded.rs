@@ -5,6 +5,7 @@
 //! and a zstd-packed body; the table holds the low half of each block's XXH3 hash. Only the
 //! `player_character` block is changed, the others are copied as they are.
 
+use super::bytes::{u16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use serde_json::Value;
@@ -68,14 +69,6 @@ fn skill(id: u32) -> Option<&'static str> {
         let (n, name) = l.split_once('\t')?;
         (n.parse() == Ok(id)).then_some(name)
     })
-}
-
-fn u16_at(d: &[u8], at: usize) -> Option<u16> {
-    Some(u16::from_le_bytes(d.get(at..at.checked_add(2)?)?.try_into().ok()?))
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
 }
 
 fn put(d: &mut [u8], at: usize, n: usize) {

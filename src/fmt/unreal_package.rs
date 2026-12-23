@@ -11,9 +11,7 @@ const HAS_STACK: u32 = 0x0200_0000;
 /// Star Wars Republic Commando has a layout of its own.
 pub const COMMANDO: u16 = 159;
 
-pub fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
+pub use super::bytes::u32_at;
 
 /// UE1 compact index: sign bit, "more" bit and 6 bits, then 7 bits per byte.
 pub fn cidx(d: &[u8], at: usize) -> Option<(i32, usize)> {

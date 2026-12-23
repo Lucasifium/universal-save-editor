@@ -3,21 +3,8 @@
 
 use crate::i18n::{tr, trf};
 use crate::widgets::ListBox;
-use super::{columns, fact, hero, panel, tabs, GameCtx};
-use crate::json_view::pointer_escape;
+use super::{columns, fact, hero, join, keys, panel, tabs, GameCtx};
 use eframe::egui::{self, Color32, Ui};
-use serde_json::Value;
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
-
-fn keys(cx: &GameCtx, p: &str) -> Vec<String> {
-    match cx.get(p) {
-        Some(Value::Object(m)) => m.keys().cloned().collect(),
-        _ => vec![],
-    }
-}
 
 /// Copper → "11g 53s 93c" (100 copper to a silver, 100 silver to a gold).
 pub fn money_text(copper: i64) -> String {

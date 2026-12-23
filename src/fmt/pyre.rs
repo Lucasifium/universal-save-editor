@@ -3,7 +3,7 @@
 //! Numbers there are always eight bytes, so everything here changes in place.
 
 use super::fields::{Builder, Checksum, Kind};
-use super::luabins::adler32;
+use super::adler32;
 use super::uprops::u32_at;
 use crate::tree::TreeDoc;
 

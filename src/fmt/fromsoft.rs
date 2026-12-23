@@ -6,10 +6,11 @@
 //! consistency (level = attributes − a class constant, a valid name nearby), and only
 //! those values are rewritten, in place.
 //!
-//! Layouts were checked against sample saves and published editors: souls_givifier
-//! (Dark Souls III / Elden Ring souls next to the name), alfizari's Dark Souls II and
-//! Sekiro editors (stat offsets). Items are in `sekiro_inv` and `er_inv`.
+//! Layouts follow published editors: souls_givifier (Dark Souls III / Elden Ring souls next to
+//! the name), alfizari's Dark Souls II and Sekiro editors (stat offsets). Items are in
+//! `sekiro_inv` and `er_inv`.
 
+use super::bytes::{le16_or_0, le32_or_0};
 use super::{ds1_inv, ds1_more, ds2_inv, ds3_inv, er_inv, sekiro_inv};
 
 /// A game's item lists (their leaves come after the numeric fields).
@@ -146,14 +147,6 @@ const DS2_ATTRS: [(&str, usize); 9] = [
     ("Faith", 0x32),
 ];
 
-fn u32_at(d: &[u8], o: usize) -> u32 {
-    d.get(o..o + 4).map_or(0, |b| u32::from_le_bytes(b.try_into().unwrap()))
-}
-
-fn u16_at(d: &[u8], o: usize) -> u16 {
-    d.get(o..o + 2).map_or(0, |b| u16::from_le_bytes(b.try_into().unwrap()))
-}
-
 fn name_at(d: &[u8], o: usize) -> Option<String> {
     let units: Vec<u16> = d.get(o..o + 32)?.chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).take_while(|&u| u != 0).collect();
     let s = String::from_utf16(&units).ok()?;
@@ -162,7 +155,7 @@ fn name_at(d: &[u8], o: usize) -> Option<String> {
 
 /// Candidate offsets for a block of `n` u32 attributes: every byte where they're all 1..=99.
 fn attr_blocks(d: &[u8], n: usize, extra: usize) -> impl Iterator<Item = usize> + '_ {
-    (0..d.len().saturating_sub(n * 4 + extra)).filter(move |&o| (0..n).all(|i| (1..=99).contains(&u32_at(d, o + i * 4))))
+    (0..d.len().saturating_sub(n * 4 + extra)).filter(move |&o| (0..n).all(|i| (1..=99).contains(&le32_or_0(d, o + i * 4))))
 }
 
 /// Elden Ring: offset of Vigor (the block isn't always 4-byte aligned).
@@ -171,13 +164,13 @@ fn find_er(d: &[u8]) -> Option<usize> {
         return None;
     }
     attr_blocks(d, 8, 0x100).find(|&o| {
-        let sum: u32 = (0..8).map(|i| u32_at(d, o + i * 4)).sum();
-        o >= 0x40 && u32_at(d, o + 0x2C) + 79 == sum && name_at(d, o + 0x60).is_some()
+        let sum: u32 = (0..8).map(|i| le32_or_0(d, o + i * 4)).sum();
+        o >= 0x40 && le32_or_0(d, o + 0x2C) + 79 == sum && name_at(d, o + 0x60).is_some()
     })
     // An edited character's level can be off; the item table still ends right before it.
     .or_else(|| {
         let o = er_inv::after_table(d)?;
-        let fits = (0..8).all(|i| (1..=99).contains(&u32_at(d, o + i * 4))) && (1..=713).contains(&u32_at(d, o + 0x2C));
+        let fits = (0..8).all(|i| (1..=99).contains(&le32_or_0(d, o + i * 4))) && (1..=713).contains(&le32_or_0(d, o + 0x2C));
         (fits && name_at(d, o + 0x60).is_some()).then_some(o)
     })
 }
@@ -188,19 +181,19 @@ fn find_ds3(d: &[u8]) -> Option<usize> {
         return None;
     }
     attr_blocks(d, 8, 0x100).find(|&o| {
-        let vit = u32_at(d, o + 0x28);
-        let sum: u32 = (0..8).map(|i| u32_at(d, o + i * 4)).sum::<u32>() + vit;
+        let vit = le32_or_0(d, o + 0x28);
+        let sum: u32 = (0..8).map(|i| le32_or_0(d, o + i * 4)).sum::<u32>() + vit;
         o >= 0x40
-            && (1..=99).contains(&vit) && u32_at(d, o + 0x2C) + 89 == sum && name_at(d, o + 0x44).is_some()
+            && (1..=99).contains(&vit) && le32_or_0(d, o + 0x2C) + 89 == sum && name_at(d, o + 0x44).is_some()
     })
 }
 
 fn is_ds2(d: &[u8]) -> bool {
-    if d.len() < 0x1000 || u32_at(d, 0) as usize != d.len() - 4 {
+    if d.len() < 0x1000 || le32_or_0(d, 0) as usize != d.len() - 4 {
         return false;
     }
-    let attrs: Vec<u16> = DS2_ATTRS.iter().map(|(_, o)| u16_at(d, *o)).collect();
-    attrs.iter().all(|a| (1..=99).contains(a)) && u32_at(d, 0x3C) + 53 == attrs.iter().map(|&a| a as u32).sum::<u32>()
+    let attrs: Vec<u16> = DS2_ATTRS.iter().map(|(_, o)| le16_or_0(d, *o)).collect();
+    attrs.iter().all(|a| (1..=99).contains(a)) && le32_or_0(d, 0x3C) + 53 == attrs.iter().map(|&a| a as u32).sum::<u32>()
 }
 
 /// Dark Souls: the character's class, if the slot holds one (level = attributes − class constant).
@@ -212,7 +205,7 @@ fn ds1_class(d: &[u8]) -> Option<usize> {
     let attrs: Vec<u32> = DS1_ATTRS.iter().map(|(_, o)| d[*o] as u32).collect();
     (class < 10
         && attrs.iter().all(|a| (1..=99).contains(a))
-        && u16_at(d, 0xE0) as u32 + DS1_LEVEL_MINUS[class] == attrs.iter().sum::<u32>()
+        && le16_or_0(d, 0xE0) as u32 + DS1_LEVEL_MINUS[class] == attrs.iter().sum::<u32>()
         && name_at(d, 0xF8).is_some())
     .then_some(class)
 }
@@ -240,18 +233,18 @@ fn find_sekiro(d: &[u8]) -> Option<usize> {
         return None;
     }
     (0..d.len() - 0x200).step_by(4).find(|&o| {
-        let hp = [u32_at(d, o), u32_at(d, o + 4), u32_at(d, o + 8)];
-        let posture = [u32_at(d, o + 0x1C), u32_at(d, o + 0x20), u32_at(d, o + 0x24)];
+        let hp = [le32_or_0(d, o), le32_or_0(d, o + 4), le32_or_0(d, o + 8)];
+        let posture = [le32_or_0(d, o + 0x1C), le32_or_0(d, o + 0x20), le32_or_0(d, o + 0x24)];
         (100..=20_000).contains(&hp[1])
             && (1..=hp[1]).contains(&hp[0])
             && (100..=hp[1]).contains(&hp[2])
             && (50..=5_000).contains(&posture[1])
             && posture[0] <= posture[1]
             && (50..=posture[1]).contains(&posture[2])
-            && (1..=99).contains(&u32_at(d, o + 0x30))
+            && (1..=99).contains(&le32_or_0(d, o + 0x30))
             // Sen within the game's limit: other 1 MB blocks (map chunks of other games) can match the bars by chance
-            && i128::from(u32_at(d, o + 0x64)) <= CURRENCY.1
-            && u32_at(d, o + 0x13C) <= 9_999
+            && i128::from(le32_or_0(d, o + 0x64)) <= CURRENCY.1
+            && le32_or_0(d, o + 0x13C) <= 9_999
     })
 }
 
@@ -270,12 +263,12 @@ pub fn detect(d: &[u8]) -> Option<Game> {
 /// `Some((None, None))`: a Sekiro save, which keeps no name or level. `None`: no character.
 pub fn summary(d: &[u8]) -> Option<(Option<String>, Option<u32>)> {
     match d.len() {
-        ER_SLOT => find_er(d).map(|b| (name_at(d, b + 0x60), Some(u32_at(d, b + 0x2C)))),
-        DS3_SLOT => find_ds3(d).map(|b| (name_at(d, b + 0x44), Some(u32_at(d, b + 0x2C)))),
+        ER_SLOT => find_er(d).map(|b| (name_at(d, b + 0x60), Some(le32_or_0(d, b + 0x2C)))),
+        DS3_SLOT => find_ds3(d).map(|b| (name_at(d, b + 0x44), Some(le32_or_0(d, b + 0x2C)))),
         SEKIRO_SLOT => find_sekiro(d).map(|_| (None, None)),
-        DS1_SLOT => ds1_class(d).map(|_| (name_at(d, 0xF8), Some(u16_at(d, 0xE0) as u32))),
-        n if n == DS1_SLOT - 12 => ptde_pad(d).map(|p| (name_at(&p, 0xF8), Some(u16_at(&p, 0xE0) as u32))),
-        _ => is_ds2(d).then(|| (name_at(d, 0x3C4), Some(u32_at(d, 0x3C)))),
+        DS1_SLOT => ds1_class(d).map(|_| (name_at(d, 0xF8), Some(le16_or_0(d, 0xE0) as u32))),
+        n if n == DS1_SLOT - 12 => ptde_pad(d).map(|p| (name_at(&p, 0xF8), Some(le16_or_0(&p, 0xE0) as u32))),
+        _ => is_ds2(d).then(|| (name_at(d, 0x3C4), Some(le32_or_0(d, 0x3C)))),
     }
 }
 
@@ -492,8 +485,8 @@ impl<'a> Builder<'a> {
     fn read(&self, off: usize, width: usize) -> u64 {
         match width {
             1 => self.d.get(off).copied().unwrap_or(0) as u64,
-            2 => u16_at(self.d, off) as u64,
-            _ => u32_at(self.d, off) as u64,
+            2 => le16_or_0(self.d, off) as u64,
+            _ => le32_or_0(self.d, off) as u64,
         }
     }
 
@@ -786,7 +779,7 @@ mod tests {
         doc.set("/Character/Runes", Value::from(1_000_000)).unwrap();
         assert!(doc.set("/Attributes/Mind", Value::from(100)).is_err());
         let out = doc.to_bytes().unwrap();
-        assert_eq!(u32_at(&out, base + 0x2C), 31);
+        assert_eq!(le32_or_0(&out, base + 0x2C), 31);
         assert_eq!(parse(&out).unwrap().view, doc.view);
     }
 
@@ -854,14 +847,14 @@ mod tests {
         assert_eq!(v(&back, "/Items/Slot 3/Item"), "Smithing Stone [2]", "new items follow the last one");
         assert_eq!(v(&back, "/Items/Slot 40/Item"), "Great Ghost Glovewort");
         let inv = base + 0x370;
-        assert_eq!(u32_at(&out, inv), 2 + 38, "carried count");
+        assert_eq!(le32_or_0(&out, inv), 2 + 38, "carried count");
         let e = inv + 4 + 2 * 12;
-        assert_eq!([u32_at(&out, e), u32_at(&out, e + 4), u32_at(&out, e + 8)], [0xB000_0000 | 10101, 999, 100]);
+        assert_eq!([le32_or_0(&out, e), le32_or_0(&out, e + 4), le32_or_0(&out, e + 8)], [0xB000_0000 | 10101, 999, 100]);
         let next = inv + 4 + 0xA80 * 12 + 4 + 0x180 * 12;
-        assert_eq!([u32_at(&out, next), u32_at(&out, next + 4)], [0x180 + 39, 100 + 38], "the last slot used, and the order after the last item's");
+        assert_eq!([le32_or_0(&out, next), le32_or_0(&out, next + 4)], [0x180 + 39, 100 + 38], "the last slot used, and the order after the last item's");
         let st = storage_at(&out, base).unwrap();
-        assert_eq!(u32_at(&out, st), 1);
-        assert_eq!(u32_at(&out, st + 8), 999);
+        assert_eq!(le32_or_0(&out, st), 1);
+        assert_eq!(le32_or_0(&out, st + 8), 999);
     }
 
     #[test]
@@ -936,9 +929,9 @@ mod tests {
         assert!(doc.set("/Items/Slot 3/Item", Value::from("Smithing Stone [1]")).is_err());
         let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view, doc.view, "saving reads back exactly what's on screen");
-        assert_eq!([u32_at(&out, gestures), u32_at(&out, gestures + 4), u32_at(&out, gestures + 8)], [0, 3, 15]);
-        assert_eq!([u32_at(&out, spells), u32_at(&out, spells + 4)], [u32::MAX, 0]);
-        assert_eq!([u32_at(&out, spells + 8), u32_at(&out, spells + 12)], [6000, u32::MAX]);
+        assert_eq!([le32_or_0(&out, gestures), le32_or_0(&out, gestures + 4), le32_or_0(&out, gestures + 8)], [0, 3, 15]);
+        assert_eq!([le32_or_0(&out, spells), le32_or_0(&out, spells + 4)], [u32::MAX, 0]);
+        assert_eq!([le32_or_0(&out, spells + 8), le32_or_0(&out, spells + 12)], [6000, u32::MAX]);
         let changed = (0..d.len()).filter(|&i| d[i] != out[i]).count();
         assert_eq!(changed, 2 + 16, "only the gesture and spell bytes change");
     }
@@ -1000,13 +993,13 @@ mod tests {
         // The character data moved by the two new weapons and the armor (13 + 13 + 8 bytes).
         let moved = super::find_er(&out).unwrap();
         assert_eq!(moved, base + 34);
-        assert_eq!(u32_at(&out, moved + 0x370), 2 + 4, "carried count");
+        assert_eq!(le32_or_0(&out, moved + 0x370), 2 + 4, "carried count");
         // New entries take the first free indexes, and each index has its place.
-        assert_eq!([u32_at(&out, 0x20), u32_at(&out, 0x20 + 4)], [0x9080_0000, 0x1000_0000 | ARMOR[0].0]);
-        assert_eq!([u32_at(&out, 0x20 + 16), u32_at(&out, 0x20 + 20)], [0x8080_0001, WEAPONS.iter().find(|w| w.1 == sword).unwrap().0 + 25]);
-        assert_eq!(u32_at(&out, 0x20 + 37), 0x8080_0002);
+        assert_eq!([le32_or_0(&out, 0x20), le32_or_0(&out, 0x20 + 4)], [0x9080_0000, 0x1000_0000 | ARMOR[0].0]);
+        assert_eq!([le32_or_0(&out, 0x20 + 16), le32_or_0(&out, 0x20 + 20)], [0x8080_0001, WEAPONS.iter().find(|w| w.1 == sword).unwrap().0 + 25]);
+        assert_eq!(le32_or_0(&out, 0x20 + 37), 0x8080_0002);
         let dagger = 0x20 + 16 + 42 + 13 * 8;
-        assert_eq!([u32_at(&out, dagger), u32_at(&out, dagger + 4)], [0x8080_0010, 1_000_000 + 200 + 25], "Keen Dagger +25");
+        assert_eq!([le32_or_0(&out, dagger), le32_or_0(&out, dagger + 4)], [0x8080_0010, 1_000_000 + 200 + 25], "Keen Dagger +25");
         // Everything new was put on the list of items ever acquired, in order.
         let have = super::er_inv::tests::acquired(&out, moved);
         assert_eq!(have.len(), 5, "the dagger's new level and affinity too");
@@ -1021,7 +1014,7 @@ mod tests {
         assert!(doc2.agrees_with(&parse(&out2).unwrap()));
         assert_eq!(super::find_er(&out2), Some(base));
         assert_eq!(out2[0x20..0x20 + 16 * 8], d[0x20..0x20 + 16 * 8], "the free table entries are back");
-        assert_eq!(u32_at(&out2, base + 0x370), 2);
+        assert_eq!(le32_or_0(&out2, base + 0x370), 2);
     }
 
     /// Entries from the current patch: orders are doubled and the list of items ever acquired
@@ -1054,10 +1047,10 @@ mod tests {
         let moved = super::find_er(&out).unwrap();
         assert_eq!(moved, base + 2 * 13);
         // The Ash of War comes first, though its index isn't.
-        assert_eq!(u32_at(&out, 0x20) >> 28, 0xC);
-        assert_eq!(u32_at(&out, 0x20 + 8), 0x8080_0000);
+        assert_eq!(le32_or_0(&out, 0x20) >> 28, 0xC);
+        assert_eq!(le32_or_0(&out, 0x20 + 8), 0x8080_0000);
         let e = moved + 0x374;
-        assert_eq!([0, 1, 2, 3, 4].map(|i| u32_at(&out, e + i * 12 + 8)), [50, 200, 202, 204, 206], "twice the order");
+        assert_eq!([0, 1, 2, 3, 4].map(|i| le32_or_0(&out, e + i * 12 + 8)), [50, 200, 202, 204, 206], "twice the order");
         assert_eq!(acquired(&out, moved).len(), 4);
         assert_eq!(refills(&out, moved), [(0, 0), (50_000_000, 1), (0x4000_0000 | 1700, 1)]);
     }
@@ -1346,16 +1339,16 @@ mod tests {
         assert_eq!(super::find_ds3(&out), Some(base + 104), "the item table grew by two weapons");
         let moved = base + 104;
         for (pair, off, len) in [(0x10, 0, 104), (0x18, 0, 104), (0x28, 104, 0), (0x30, 104, 0), (0x38, 104, 0), (0x58, 104, 0)] {
-            assert_eq!([u32_at(&out, pair), u32_at(&out, pair + 4)], [u32_at(&d, pair) + off, u32_at(&d, pair + 4) + len], "section {pair:#x}");
+            assert_eq!([le32_or_0(&out, pair), le32_or_0(&out, pair + 4)], [le32_or_0(&d, pair) + off, le32_or_0(&d, pair + 4) + len], "section {pair:#x}");
         }
-        let entry = |i: usize| (0..4).map(|k| u32_at(&out, moved + 0x2E8 + i * 16 + k * 4)).collect::<Vec<u32>>();
+        let entry = |i: usize| (0..4).map(|k| le32_or_0(&out, moved + 0x2E8 + i * 16 + k * 4)).collect::<Vec<u32>>();
         assert_eq!(entry(1824)[..3], [0x8080_0001, 1_000_210, 1], "its handle is its place in the item table");
         assert_eq!(entry(1824)[3] & 0xFFF, 0x80 + 1824);
-        assert_eq!([u32_at(&out, 0x70 + 60 + 8), u32_at(&out, 0x70 + 60 + 16)], [50, 1], "a Dagger's durability");
-        assert_eq!(u32_at(&out, moved + 0x2E8 + 0x8808), 0x80 + 1825, "the highest index in use");
-        assert_eq!(u32_at(&out, moved + 0x2E4), 6 + 2);
+        assert_eq!([le32_or_0(&out, 0x70 + 60 + 8), le32_or_0(&out, 0x70 + 60 + 16)], [50, 1], "a Dagger's durability");
+        assert_eq!(le32_or_0(&out, moved + 0x2E8 + 0x8808), 0x80 + 1825, "the highest index in use");
+        assert_eq!(le32_or_0(&out, moved + 0x2E4), 6 + 2);
         for at in worn_ids(&out, moved) {
-            assert_eq!(u32_at(&out, at), 2_010_010, "both copies of the worn weapon's id");
+            assert_eq!(le32_or_0(&out, at), 2_010_010, "both copies of the worn weapon's id");
         }
         assert_eq!(out[moved + 0x6F], 10);
         assert_eq!([entry(4)[1], entry(5)[1]], [0x4000_00AB, 0x4000_00D2], "a filled and an empty flask");
@@ -1437,13 +1430,13 @@ mod tests {
         doc.set("/Rings/Slot 1905/Item", Value::from("Life Ring")).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view, doc.view);
-        let at = |slot: usize| (0..4).map(|k| u32_at(&out, 0x1E30 + slot * 16 + k * 4)).collect::<Vec<u32>>();
+        let at = |slot: usize| (0..4).map(|k| le32_or_0(&out, 0x1E30 + slot * 16 + k * 4)).collect::<Vec<u32>>();
         assert_eq!(at(0), [1_230_000, 0, 60f32.to_bits(), 0x709]);
         assert_eq!(at(4)[0], 1_000_000);
         assert_eq!(at(1920), [21_050_100, 0, 80f32.to_bits(), 10], "with the game's own durability");
         assert_eq!(at(2048)[1..3], [0x100, 1]);
-        assert_eq!(u16_at(&out, 0x260), 999, "both copies of the equipped arrows");
-        assert_eq!(u32_at(&out, 0x408), 8);
+        assert_eq!(le16_or_0(&out, 0x260), 999, "both copies of the equipped arrows");
+        assert_eq!(le32_or_0(&out, 0x408), 8);
         // Emptied again, the box entry is still offered.
         let mut doc = parse(&out).unwrap();
         doc.set("/Item box/Slot 2049/Item", Value::from("(empty)")).unwrap();
@@ -1490,8 +1483,8 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view, doc.view);
         assert_eq!(out[0xA8], 20);
-        assert_eq!(u32_at(&out, 0x360 + 64 * 28 + 4), 201_005);
-        assert_eq!(u32_at(&out, 0x304 + 4), 201_005, "the equipped copy follows");
+        assert_eq!(le32_or_0(&out, 0x360 + 64 * 28 + 4), 201_005);
+        assert_eq!(le32_or_0(&out, 0x304 + 4), 201_005, "the equipped copy follows");
         assert_eq!(out[0x169], 5, "the best weapon level reached");
         assert!(doc.set("/Weapons/Slot 65/Item", Value::from("Dagger")).is_err(), "equipped");
         assert!(doc.set("/Items/Slot 66/Item", Value::from("(empty)")).is_err(), "not one of the slots for new items");
@@ -1513,7 +1506,7 @@ mod tests {
         let added = doc.to_bytes().unwrap();
         assert_eq!(parse(&added).unwrap().view, doc.view, "saving reads back what's on screen");
         assert_eq!(counts(&added), (6, 0, 1984));
-        let e = |d: &[u8], slot: usize| (0..7).map(|k| u32_at(d, 0x360 + slot * 28 + k * 4)).collect::<Vec<u32>>();
+        let e = |d: &[u8], slot: usize| (0..7).map(|k| le32_or_0(d, 0x360 + slot * 28 + k * 4)).collect::<Vec<u32>>();
         assert_eq!(e(&added, 1952), vec![0, 201_004, 1, (11100 << 12) | 1952, 1, 200, 0]);
         assert_eq!([e(&added, 1984)[..3].to_vec(), vec![e(&added, 1984)[3] & 0xFFF, e(&added, 1984)[4]]].concat(), [4 << 28, 1020, 12, 1984, 1]);
         assert_eq!(e(&added, 1904)[..2], [2 << 28, 100]);
@@ -1593,13 +1586,13 @@ mod tests {
         let back = parse(&out).unwrap();
         assert_eq!(back.view, doc.view);
         assert_eq!(out[0xF8..0x114], out[0x17C..0x198], "both copies of the name");
-        assert_eq!(u32_at(&out, flags - 0xC13), 6);
-        assert_eq!([u32_at(&out, 0x360 + 64 * 28 + 4), u32_at(&out, 0x304 + 4)], [207, 207]);
+        assert_eq!(le32_or_0(&out, flags - 0xC13), 6);
+        assert_eq!([le32_or_0(&out, 0x360 + 64 * 28 + 4), le32_or_0(&out, 0x304 + 4)], [207, 207]);
         assert_eq!([out[fire + 8], out[fire + 14]], [40, 4]);
         assert_eq!(out[quelaag], 0x01, "only the boss's own bit is cleared");
         assert_eq!(out[taurus], 0x04);
         assert_eq!([out[0x163], out[0x13D]], [3, 10]);
-        assert_eq!([0x64, 0x68, 0x6C].map(|o| u32_at(&out, o)), [souls_stats::ds1_hp(30); 3]);
+        assert_eq!([0x64, 0x68, 0x6C].map(|o| le32_or_0(&out, o)), [souls_stats::ds1_hp(30); 3]);
         // Two such records, or none: nothing that depends on the flags is offered.
         let mut twice = d.clone();
         twice[0x1E100..0x1E10A].copy_from_slice(&[0xFF, 0xFF, 0xFF, 0xFF, 1, 2, 3, 0, 0, 8]);
@@ -1634,7 +1627,7 @@ mod tests {
         let doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         let v = |doc: &TreeDoc, p: &str| doc.view.pointer(p).cloned().unwrap_or(Value::Null);
-        let slots = |d: &[u8]| (0..4).map(|i| u32_at(d, spells + i * 4)).collect::<Vec<u32>>();
+        let slots = |d: &[u8]| (0..4).map(|i| le32_or_0(d, spells + i * 4)).collect::<Vec<u32>>();
         assert_eq!(v(&doc, "/Attuned spells/Slot 2"), "Miracle: Replenishment");
         assert_eq!([v(&doc, "/Bonfire warps/Firelink Shrine"), v(&doc, "/Bonfire warps/Undead Burg: Sunlight Altar")], [true, false]);
 
@@ -1655,12 +1648,12 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view, doc.view);
         assert_eq!(slots(&out), [5040, 6, 5500, 0]);
-        assert_eq!([u32_at(&out, spells + 16), u32_at(&out, spells + 96)], [u32::MAX, 1]);
+        assert_eq!([le32_or_0(&out, spells + 16), le32_or_0(&out, spells + 96)], [u32::MAX, 1]);
         assert_eq!(out[flags + 26], 0x84);
         for _ in 0..2 {
             pick(&mut doc, 1, "(empty)").unwrap();
         }
-        assert_eq!(u32_at(&doc.to_bytes().unwrap(), spells + 96), u32::MAX, "none selected");
+        assert_eq!(le32_or_0(&doc.to_bytes().unwrap(), spells + 96), u32::MAX, "none selected");
 
         // An attuned spell has to stay among the items, and one that fills two slots locks the list.
         put32(&mut d, spells + 8, 4510);
@@ -1687,8 +1680,8 @@ mod tests {
         doc.set("/Rings/Slot 1905/Item", Value::from("Havel's Ring")).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view, doc.view);
-        assert_eq!(u32_at(&out, 0x360 - 0x88 + 64 * 28 + 4), 201_015);
-        assert_eq!([u32_at(&out, 0x354 - 0x88), u32_at(&out, 0xE360 - 0x88)], [2, 1904]);
+        assert_eq!(le32_or_0(&out, 0x360 - 0x88 + 64 * 28 + 4), 201_015);
+        assert_eq!([le32_or_0(&out, 0x354 - 0x88), le32_or_0(&out, 0xE360 - 0x88)], [2, 1904]);
         assert_eq!(out[0x169], d[0x169], "Remastered only");
     }
 
@@ -1711,9 +1704,9 @@ mod tests {
         assert_eq!(doc.view.pointer("/Character/Soul level").unwrap(), 19);
         doc.set("/Character/Souls", Value::from(123_456)).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!(u32_at(&out, base + 0x1C), 17);
-        assert_eq!(u32_at(&out, base + 0x2C), 19);
-        assert_eq!(u32_at(&out, base + 0x30), 123_456);
+        assert_eq!(le32_or_0(&out, base + 0x1C), 17);
+        assert_eq!(le32_or_0(&out, base + 0x2C), 19);
+        assert_eq!(le32_or_0(&out, base + 0x30), 123_456);
         assert_eq!(parse(&out).unwrap().view, doc.view);
     }
 
@@ -1800,8 +1793,8 @@ mod tests {
         doc.set("/Attributes/Adaptability", Value::from(25)).unwrap();
         assert_eq!(doc.view.pointer("/Character/Soul level").unwrap(), 32);
         let out = doc.to_bytes().unwrap();
-        assert_eq!(u16_at(&out, 0x34), 25, "Adaptability is stored after Faith");
-        assert_eq!(u32_at(&out, 0x3C), 32);
+        assert_eq!(le16_or_0(&out, 0x34), 25, "Adaptability is stored after Faith");
+        assert_eq!(le32_or_0(&out, 0x3C), 32);
     }
 
     #[test]
@@ -1846,11 +1839,11 @@ mod tests {
         doc.set("/Status/Vitality", Value::from(1200)).unwrap();
         doc.set("/Character/Sen", Value::from(9999)).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!([u32_at(&out, o), u32_at(&out, o + 4), u32_at(&out, o + 8)], [1200; 3]);
-        assert_eq!(u32_at(&out, o + 0x64), 9999);
+        assert_eq!([le32_or_0(&out, o), le32_or_0(&out, o + 4), le32_or_0(&out, o + 8)], [1200; 3]);
+        assert_eq!(le32_or_0(&out, o + 0x64), 9999);
         assert_eq!(out[o + 0x12E], 19);
-        assert_eq!(u32_at(&out, o + 0x148), 90_000);
-        assert_eq!(u32_at(&out, o + 0x13C), 115);
+        assert_eq!(le32_or_0(&out, o + 0x148), 90_000);
+        assert_eq!(le32_or_0(&out, o + 0x13C), 115);
     }
 
     fn sekiro_slot(t: usize) -> Vec<u8> {
@@ -1901,15 +1894,15 @@ mod tests {
         assert!(doc.set("/Storage/Slot 1/Quantity", Value::from(10_000)).is_err());
 
         let out = doc.to_bytes().unwrap();
-        let entry = |o: usize| [u32_at(&out, o), u32_at(&out, o + 4), u32_at(&out, o + 8), u32_at(&out, o + 12)];
+        let entry = |o: usize| [le32_or_0(&out, o), le32_or_0(&out, o + 4), le32_or_0(&out, o + 8), le32_or_0(&out, o + 12)];
         assert_eq!(entry(t), [0, u32::MAX, 0, 0]);
         assert_eq!(entry(t + 16)[2], 9);
         let oil = entry(t + 32);
         assert_eq!(oil[..3], [0xB000_0000 | 3520, 0x4000_0000 | 3520, 12]);
         assert_eq!(oil[3], 0x102, "the next index, after the two already given out");
-        assert_eq!(u32_at(&out, t - 0x10), 0x102, "last index");
-        assert_eq!(u32_at(&out, t - 0xC), 2, "carried count: one added, one removed");
-        assert_eq!(u32_at(&out, t - 8), 1, "key items unchanged");
+        assert_eq!(le32_or_0(&out, t - 0x10), 0x102, "last index");
+        assert_eq!(le32_or_0(&out, t - 0xC), 2, "carried count: one added, one removed");
+        assert_eq!(le32_or_0(&out, t - 8), 1, "key items unchanged");
         // Saving re-reads the file and needs exactly what's on screen.
         assert_eq!(parse(&out).unwrap().view, doc.view);
         // Nothing outside the edited entries and headers moved.

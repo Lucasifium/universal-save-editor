@@ -14,9 +14,8 @@
 //! learning one makes its list longer. Player edits are written to every copy of the player in
 //! `SAVEGAME.sav`, so the game finds them whichever it reads.
 //!
-//! Field labels and the party layout were checked on sample KOTOR 1 and 2 saves; the save
-//! layout matches the public BioWare GFF/ERF descriptions, xoreos, KotOR Savegame Editor and
-//! sotor (all GPL; facts only).
+//! The save layout matches the public BioWare GFF/ERF descriptions, xoreos, KotOR Savegame
+//! Editor and sotor (all GPL; facts only).
 
 use super::fields::{Builder, Checksum, Kind};
 use super::gff::{entry_gff, erf_entries, is_erf, replace_entry, At, Gff, Rebuild, T_IFO, T_SAV, T_UTC};
@@ -28,17 +27,16 @@ use std::sync::{Arc, OnceLock};
 /// skills.2da order (the same in both games).
 pub const SKILLS: [&str; 8] = ["Computer Use", "Demolitions", "Stealth", "Awareness", "Persuade", "Repair", "Security", "Treat Injury"];
 
-/// classes.2da rows (KOTOR 2 adds the prestige classes from 9 on). Checked on sample saves:
-/// Bastila 5, Carth 0, HK-47 6, Jolee 4, Juhani 3, Mission 2, T3-M4 7, Zaalbar 1;
-/// Atton 2 + 5, Bao-Dur 9, Kreia 4, Visas 5, the player 13 (Jedi Watchman).
+/// classes.2da rows (KOTOR 2 adds the prestige classes from 9 on). Bastila 5, Carth 0, HK-47 6,
+/// Jolee 4, Juhani 3, Mission 2, T3-M4 7, Zaalbar 1; Atton 2 + 5, Bao-Dur 9, Kreia 4, Visas 5,
+/// the player 13 (Jedi Watchman).
 const CLASSES: [&str; 17] = [
     "Soldier", "Scout", "Scoundrel", "Jedi Guardian", "Jedi Consular", "Jedi Sentinel", "Combat Droid", "Expert Droid", "Minion",
     "Tech Specialist", "Bounty Hunter", "Jedi Weapon Master", "Jedi Master", "Jedi Watchman", "Sith Marauder", "Sith Lord", "Sith Assassin",
 ];
 
-/// The party NPC numbers (`AVAILNPC<n>`, the party table's lists). Checked against the
-/// creatures' tags in sample saves; KOTOR 2's 10 and 11 (not in the saves we have) follow the
-/// game's NPC_HANHARR and NPC_DISCIPLE script constants.
+/// The party NPC numbers (`AVAILNPC<n>`, the party table's lists). KOTOR 2's 10 and 11 follow
+/// the game's NPC_HANHARR and NPC_DISCIPLE script constants.
 const NPCS1: [&str; 9] = ["Bastila", "Canderous", "Carth", "HK-47", "Jolee", "Juhani", "Mission", "T3-M4", "Zaalbar"];
 const NPCS2: [&str; 12] = ["Atton", "Bao-Dur", "Mandalore", "G0-T0", "Handmaiden", "HK-47", "Kreia", "Mira", "T3-M4", "Visas", "Hanharr", "Disciple"];
 

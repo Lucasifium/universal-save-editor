@@ -7,12 +7,11 @@
 //! without gaps. Values start and end on a multiple of four; text is stored with its
 //! length and two hashes, so it is shown and left alone. Numbers are written in place,
 //! and the file carries no checksum over them.
-//!
-//! Worked out from public saves.
 
 use crate::tree::{child, f32_value, insert_unique, int_in, num, round_f32, unique_key, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
+use super::bytes::u32_at;
 
 const OBJECT: u32 = 0x0315_0044;
 const INVENTORY: u32 = 0x00d0_a9df;
@@ -37,10 +36,6 @@ const NAMES: [(u32, &str); 11] = [
 
 pub fn looks(d: &[u8]) -> bool {
     d.starts_with(b"1TAD") && u32_at(d, 8).is_some_and(|n| n as usize == d.len())
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
 }
 
 #[derive(Clone, Copy, Debug, PartialEq)]

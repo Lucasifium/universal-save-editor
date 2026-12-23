@@ -238,6 +238,3 @@ pub const KR_VENGEANCE: Spec = Spec {
     }],
 };
 
-/// Difficulty names of the Kingdom Rush games (see `choices.rs`).
-#[allow(dead_code)]
-const KR_DIFFICULTY_TEXTS: &[&str] = &["Casual", "Veteran", "Impossible"];

@@ -44,8 +44,6 @@ pub struct Fact {
 
 #[derive(Clone, Debug)]
 pub struct Database {
-    #[allow(dead_code)]
-    pub index: u32,
     pub name: String,
     /// Where the fact count (u32) is.
     pub count_at: usize,
@@ -53,8 +51,6 @@ pub struct Database {
 }
 
 pub struct Story {
-    #[allow(dead_code)]
-    pub version: u32,
     pub databases: Vec<Database>,
 }
 
@@ -416,9 +412,9 @@ pub fn read(d: &[u8]) -> Option<Story> {
             facts.push(Fact { start, end: r.p, values });
         }
         let name = names.get(&index).cloned().unwrap_or_default();
-        databases.push(Database { index, name, count_at, facts });
+        databases.push(Database { name, count_at, facts });
     }
-    Some(Story { version: r.ver, databases })
+    Some(Story { databases })
 }
 
 /// A character reference's display part: "S_Player_ShadowHeart_3ed74f06-…" → "S_Player_ShadowHeart".
@@ -448,7 +444,7 @@ mod real {
             let d = pkg.file(&raw, e).unwrap();
             let t = std::time::Instant::now();
             let s = super::read(&d).expect("story reads");
-            println!("== {path}: v{:x}, {} databases, {} bytes, {:?}", s.version, s.databases.len(), d.len(), t.elapsed());
+            println!("== {path}: {} databases, {} bytes, {:?}", s.databases.len(), d.len(), t.elapsed());
             let want: Vec<String> = std::env::var("DBS").unwrap_or_default().split(',').map(String::from).collect();
             for db in &s.databases {
                 if want.iter().any(|w| !w.is_empty() && db.name.starts_with(w.as_str())) {

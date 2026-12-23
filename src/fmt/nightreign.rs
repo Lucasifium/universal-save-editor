@@ -27,6 +27,7 @@ use aes::cipher::{block_padding::NoPadding, BlockDecryptMut, BlockEncryptMut, Ke
 use md5::{Digest, Md5};
 use serde_json::{json, Map, Value};
 use std::collections::{HashMap, HashSet};
+use super::bytes::u32_at;
 
 const KEY: [u8; 16] = [0x18, 0xF6, 0x32, 0x66, 0x05, 0xBD, 0x17, 0x8A, 0x55, 0x24, 0x52, 0x3A, 0xC0, 0xA0, 0xC6, 0x09];
 const STATES: usize = 5120;
@@ -59,16 +60,12 @@ struct Entry {
     size: usize,
 }
 
-fn le32(d: &[u8], o: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(o..o + 4)?.try_into().ok()?))
-}
-
 fn entries(d: &[u8]) -> Option<Vec<Entry>> {
     if !d.starts_with(b"BND4") || d.len() < 0x40 {
         return None;
     }
-    let count = le32(d, 0x0C)? as usize;
-    if le32(d, 0x20)? != 0x20 || !(10..=64).contains(&count) {
+    let count = u32_at(d, 0x0C)? as usize;
+    if u32_at(d, 0x20)? != 0x20 || !(10..=64).contains(&count) {
         return None;
     }
     let mut out = Vec::with_capacity(count);
@@ -77,9 +74,9 @@ fn entries(d: &[u8]) -> Option<Vec<Entry>> {
         if d.get(h..h + 8)? != b"\x40\x00\x00\x00\xff\xff\xff\xff" {
             return None;
         }
-        let size = le32(d, h + 8)? as usize;
-        let offset = le32(d, h + 0x10)? as usize;
-        let name_off = le32(d, h + 0x14)? as usize;
+        let size = u32_at(d, h + 8)? as usize;
+        let offset = u32_at(d, h + 0x10)? as usize;
+        let name_off = u32_at(d, h + 0x14)? as usize;
         if offset.checked_add(size)? > d.len() || size < 64 || (size - 16) % 16 != 0 {
             return None;
         }
@@ -126,7 +123,7 @@ fn slot(p: &[u8]) -> Option<Slot> {
     let mut o = 0x14usize;
     let mut relics = vec![];
     for _ in 0..STATES {
-        let ga = le32(p, o)?;
+        let ga = u32_at(p, o)?;
         o += match ga & 0xF000_0000 {
             _ if ga == 0 => 8,
             0x8000_0000 => 88,
@@ -147,7 +144,7 @@ fn slot(p: &[u8]) -> Option<Slot> {
         return None;
     }
     let name = String::from_utf16(&units).ok()?;
-    let items = le32(p, name_at + 0x5B8)?;
+    let items = u32_at(p, name_at + 0x5B8)?;
     if items as usize > ENTRIES || p.len() < name_at + 0x5BC + ENTRIES * 14 + 28 {
         return None;
     }
@@ -651,10 +648,10 @@ impl Backend for NrBackend {
 /// A relic's entry in the view, and the slots that can be edited on it.
 fn relic_view(p: &[u8], rec: usize) -> Option<(u32, [u32; 6], Map<String, Value>, Vec<usize>)> {
     let t = tables();
-    let relic = le32(p, rec + 4)? & 0x00FF_FFFF;
+    let relic = u32_at(p, rec + 4)? & 0x00FF_FFFF;
     let mut fx = [NONE_ID; 6];
     for (k, at) in FX_AT.iter().enumerate() {
-        fx[k] = le32(p, rec + at)?;
+        fx[k] = u32_at(p, rec + at)?;
     }
     let def = t.relics.get(&relic);
     let mut m = Map::new();
@@ -706,21 +703,21 @@ fn loadout(p: &[u8], inv_end: usize) -> Vec<VesselAt> {
     let mut current: HashMap<u8, (u32, usize)> = HashMap::new();
     let mut seen = HashSet::new();
     for _ in 0..10 {
-        let (Some(&hero), Some(cur)) = (p.get(c), le32(p, c + 4)) else { return vec![] };
+        let (Some(&hero), Some(cur)) = (p.get(c), u32_at(p, c + 4)) else { return vec![] };
         if !(1..=10).contains(&hero) || !seen.insert(hero) {
             return vec![];
         }
         current.insert(hero, (cur, c + 1));
         c += 8;
         for _ in 0..4 {
-            let Some(id) = le32(p, c) else { return vec![] };
+            let Some(id) = u32_at(p, c) else { return vec![] };
             out.push(VesselAt { hero, id, at: c + 4, preset_at: None, shown: true });
             c += 28;
         }
     }
     // Then each hero's own vessels, up to a zero id.
     for _ in 0..512 {
-        let Some(id) = le32(p, c) else { return vec![] };
+        let Some(id) = u32_at(p, c) else { return vec![] };
         if id == 0 {
             break;
         }
@@ -755,8 +752,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         let Some(s) = slot(&p) else { continue };
         let i = chars.len();
-        let murks = le32(&p, s.name_at + 52).ok_or("the save ends early")?;
-        let sigs = le32(&p, s.name_at - 64).ok_or("the save ends early")?;
+        let murks = u32_at(&p, s.name_at + 52).ok_or("the save ends early")?;
+        let sigs = u32_at(&p, s.name_at - 64).ok_or("the save ends early")?;
         editable.insert(format!("/Characters/{i}/Murks"), leaves.len());
         leaves.push(Leaf::Amount { off: e.offset, size: e.size, at: s.name_at + 52 });
         editable.insert(format!("/Characters/{i}/Sigs"), leaves.len());
@@ -769,7 +766,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             list_at.insert(n, list.len());
             let base = format!("/Characters/{i}/Relic list/{}", list.len());
             // Colour: random relics whose id is kept the same in both places, effects all known.
-            let ids = (le32(&p, rec), le32(&p, rec + 4), le32(&p, rec + 8));
+            let ids = (u32_at(&p, rec), u32_at(&p, rec + 4), u32_at(&p, rec + 8));
             if let (false, Some(h), Some(a), Some(b)) = (slots.is_empty(), ids.0, ids.1, ids.2) {
                 if a == b && a >> 24 == 0x80 && (0..4).filter(|&c| sibling(relic, c).is_some()).count() > 1 {
                     editable.insert(format!("{base}/Colour"), leaves.len());
@@ -784,13 +781,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         // What the inventory holds: vessels (goods) and relics.
         let inv = s.name_at + 0x5BC;
-        let held: Vec<u32> = (0..ENTRIES).filter_map(|k| le32(&p, inv + k * 14)).filter(|&h| h != 0).collect();
+        let held: Vec<u32> = (0..ENTRIES).filter_map(|k| u32_at(&p, inv + k * 14)).filter(|&h| h != 0).collect();
         let held_set: HashSet<u32> = held.iter().copied().collect();
         let goods: HashSet<u32> = held.iter().filter(|h| *h & 0xF000_0000 == 0xB000_0000).map(|h| h & 0x00FF_FFFF).chain(STARTING_VESSELS).collect();
         let t = tables();
         let mut owned = OwnedRelics::default();
         for (n, &rec) in s.relics.iter().enumerate() {
-            let (Some(h), Some(id)) = (le32(&p, rec), le32(&p, rec + 4)) else { continue };
+            let (Some(h), Some(id)) = (u32_at(&p, rec), u32_at(&p, rec + 4)) else { continue };
             let Some(def) = t.relics.get(&(id & 0x00FF_FFFF)) else { continue };
             if !held_set.contains(&h) {
                 continue;
@@ -805,12 +802,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let all = loadout(&p, inv + ENTRIES * 14);
         owned.loadout_known = !all.is_empty();
         for v in all {
-            let held_here = (0..6).filter_map(|k| le32(&p, v.at + k * 4)).filter(|&h| h != 0);
+            let held_here = (0..6).filter_map(|k| u32_at(&p, v.at + k * 4)).filter(|&h| h != 0);
             let Some(def) = t.vessels.get(&v.id).filter(|d| v.shown && goods.contains(&d.goods)) else {
                 owned.locked.extend(held_here);
                 continue;
             };
-            let hs: Vec<u32> = (0..6).filter_map(|k| le32(&p, v.at + k * 4)).collect();
+            let hs: Vec<u32> = (0..6).filter_map(|k| u32_at(&p, v.at + k * 4)).collect();
             let label_of = |h: u32| if h == 0 { Some(EMPTY_SLOT.to_string()) } else { owned.list.iter().find(|(_, x, ..)| *x == h).map(|(l, ..)| l.clone()) };
             let labels: Vec<String> = hs.iter().filter_map(|&h| label_of(h)).collect();
             let base = format!("/Characters/{i}/Relic vessels/{}", vessels.len());
@@ -1168,8 +1165,8 @@ mod tests {
         let es = entries(&out).unwrap();
         let p = decrypt(&out, &es[0]).unwrap();
         let rec = slot(&p).unwrap().relics[0];
-        assert_eq!(le32(&p, rec + 4), Some(0x8000_0000 | 2_003_111));
-        assert_eq!(le32(&p, rec + 8), Some(0x8000_0000 | 2_003_111));
+        assert_eq!(u32_at(&p, rec + 4), Some(0x8000_0000 | 2_003_111));
+        assert_eq!(u32_at(&p, rec + 8), Some(0x8000_0000 | 2_003_111));
         assert!(legal(2_003_111, NrBackend::effects_in(&back.view, relic).unwrap()));
         // A relic outside the random families keeps its colour.
         assert!(sibling(103, 1).is_none());

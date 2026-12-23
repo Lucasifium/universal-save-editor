@@ -280,22 +280,7 @@ fn survivor(d: &[u8], b: &mut Builder, p: &[Prop], used: &mut Map<String, Value>
 #[cfg(test)]
 mod tests {
     use super::*;
-
-    fn words(s: &str) -> Vec<u8> {
-        [&(s.len() as u32 + 1).to_le_bytes()[..], s.as_bytes(), b"\0"].concat()
-    }
-
-    fn prop(name: &str, ty: &str, of: &[u8], value: &[u8]) -> Vec<u8> {
-        [words(name), words(ty), (value.len() as u32).to_le_bytes().to_vec(), vec![0; 4], of.to_vec(), vec![0], value.to_vec()].concat()
-    }
-
-    fn list(parts: &[Vec<u8>]) -> Vec<u8> {
-        [parts.concat(), words("None")].concat()
-    }
-
-    fn number(name: &str, n: i32) -> Vec<u8> {
-        prop(name, "IntProperty", &[], &n.to_le_bytes())
-    }
+    use crate::fmt::unreal_samples::{list, number, prop, words};
 
     fn real(name: &str, n: f32) -> Vec<u8> {
         prop(name, "FloatProperty", &[], &n.to_le_bytes())

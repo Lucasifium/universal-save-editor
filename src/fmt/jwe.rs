@@ -13,18 +13,13 @@
 use crate::tree::{int_in, Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
-use std::io::{Read, Write};
+use std::io::Read;
+use super::bytes::{size16_at, size_at};
+use super::zlib::deflate;
 
 pub const KIND: &str = "Jurassic World Evolution career";
 /// The most any island held in the public career checked (the file's 28 bits would hold more).
 const MAX_MONEY: i128 = 100_000_000;
-
-fn u16le(d: &[u8], i: usize) -> Option<usize> {
-    Some(u16::from_le_bytes(d.get(i..i + 2)?.try_into().ok()?) as usize)
-}
-fn u32le(d: &[u8], i: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(i..i + 4)?.try_into().ok()?) as usize)
-}
 
 #[derive(Clone, Debug)]
 struct Entry {
@@ -44,9 +39,9 @@ fn entries(d: &[u8]) -> Option<(Vec<Entry>, usize)> {
     let mut out = Vec::new();
     let mut p = 0;
     while d.get(p..p + 4)? == b"PK\x03\x04" {
-        let flag = u16le(d, p + 6)?;
-        let method = u16le(d, p + 8)?;
-        let (cs, nl, el) = (u32le(d, p + 18)?, u16le(d, p + 26)?, u16le(d, p + 28)?);
+        let flag = size16_at(d, p + 6)?;
+        let method = size16_at(d, p + 8)?;
+        let (cs, nl, el) = (size_at(d, p + 18)?, size16_at(d, p + 26)?, size16_at(d, p + 28)?);
         if flag & 8 != 0 || !(method == 0 || method == 8) {
             return None;
         }
@@ -62,15 +57,15 @@ fn entries(d: &[u8]) -> Option<(Vec<Entry>, usize)> {
     // End of central directory: the last 22 bytes (no comment); the directory starts where the
     // local records end.
     let e = d.len().checked_sub(22)?;
-    if d.get(e..e + 4)? != b"PK\x05\x06" || u32le(d, e + 16)? != p || u16le(d, e + 10)? != out.len() {
+    if d.get(e..e + 4)? != b"PK\x05\x06" || size_at(d, e + 16)? != p || size16_at(d, e + 10)? != out.len() {
         return None;
     }
     let mut c = p;
     for en in &mut out {
-        if d.get(c..c + 4)? != b"PK\x01\x02" || u32le(d, c + 42)? != en.start {
+        if d.get(c..c + 4)? != b"PK\x01\x02" || size_at(d, c + 42)? != en.start {
             return None;
         }
-        let len = 46 + u16le(d, c + 28)? + u16le(d, c + 30)? + u16le(d, c + 32)?;
+        let len = 46 + size16_at(d, c + 28)? + size16_at(d, c + 30)? + size16_at(d, c + 32)?;
         if d.get(c + 46..c + 46 + en.name.len())? != en.name.as_bytes() {
             return None;
         }
@@ -184,9 +179,7 @@ impl Backend for Jwe {
         }
         let crc = cobra_crc(&body[16..]);
         body[4..8].copy_from_slice(&crc.to_be_bytes());
-        let mut z = flate2::write::DeflateEncoder::new(Vec::new(), flate2::Compression::default());
-        z.write_all(&body).map_err(|e| e.to_string())?;
-        let packed = z.finish().map_err(|e| e.to_string())?;
+        let packed = deflate(&body, 6);
         let zip_crc = !super::crc32_raw(!0, &body);
 
         let mut out = Vec::with_capacity(d.len() + 64);
@@ -288,9 +281,7 @@ mod tests {
         let mut out = Vec::new();
         let mut central = Vec::new();
         for (n, data) in files {
-            let mut z = flate2::write::DeflateEncoder::new(Vec::new(), flate2::Compression::default());
-            z.write_all(data).unwrap();
-            let packed = z.finish().unwrap();
+            let packed = deflate(data, 6);
             let crc = !super::super::crc32_raw(!0, data);
             let off = out.len() as u32;
             let mut h = b"PK\x03\x04\x14\0\0\0\x08\0\0\0\0\0".to_vec();

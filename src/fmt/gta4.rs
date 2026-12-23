@@ -2,13 +2,14 @@
 //! `SAVE` at 0x0C, the last mission's name in UTF-16), then 32 sections that each start with `BLOCK` and the
 //! section's size (counted from the `B`), then a u32 sum of every byte before it, then a short end block.
 //!
-//! Where the values sit follows the public documentation of the layout (facts); the offsets were checked
-//! against a public save. Offsets below are counted from a section's size word (5 bytes into the section),
-//! as the documentation counts them.
+//! Where the values sit follows the public documentation of the layout (facts). Offsets below
+//! are counted from a section's size word (5 bytes into the section), as the documentation
+//! counts them.
 //!
 //! The sum is kept right by adding the change in the bytes before it to the stored value, so whatever the
 //! game puts in the size word while it adds up the bytes stays accounted for.
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -30,10 +31,6 @@ const STATS: [(&str, usize, i64); 6] = [
     ("Progress", 0, 100), ("Missions passed", 253, 999), ("Days passed", 260, 99_999), ("People killed", 257, 999_999), ("Times busted", 419, 99_999), ("Unique stunt jumps found", 269, 50),
 ];
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
-}
-
 /// Start of each section, and where the sum is kept (right after the last section).
 fn blocks(d: &[u8]) -> Option<(Vec<usize>, usize)> {
     if d.len() < HEADER + BLOCKS * 9 + 4 || d.get(12..16) != Some(b"SAVE") {
@@ -45,7 +42,7 @@ fn blocks(d: &[u8]) -> Option<(Vec<usize>, usize)> {
         if d.get(at..at + 5) != Some(MARK) {
             return None;
         }
-        let n = u32_at(d, at + 5)?;
+        let n = size_at(d, at + 5)?;
         if n < 9 {
             return None;
         }
@@ -58,7 +55,7 @@ fn blocks(d: &[u8]) -> Option<(Vec<usize>, usize)> {
 /// The player section: 0xD9 bytes long, with the player info's own size (192) at 0x10.
 fn player(d: &[u8], bl: &[usize]) -> Option<usize> {
     let p = bl[1];
-    (u32_at(d, p + 5)? == 0xD9 && u32_at(d, p + 5 + 0x10)? == 192).then_some(p + 5)
+    (size_at(d, p + 5)? == 0xD9 && size_at(d, p + 5 + 0x10)? == 192).then_some(p + 5)
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -75,7 +72,7 @@ fn put(orig: &[u8], edited: &[u8]) -> Vec<u8> {
     if edited.len() != orig.len() || blocks(edited).map(|(_, a)| a) != Some(at) {
         return vec![];
     }
-    let Some(old) = u32_at(orig, at) else { return vec![] };
+    let Some(old) = size_at(orig, at) else { return vec![] };
     let new = (old as u32).wrapping_sub(sum(&orig[..at])).wrapping_add(sum(&edited[..at]));
     let mut out = edited.to_vec();
     out[at..at + 4].copy_from_slice(&new.to_le_bytes());
@@ -103,7 +100,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&[g, "Armor"], info + 0x54, Kind::F32Int, 0, i64::from(max_armour.max(100)));
     b.info(&[g, "Maximum health"], max_health);
     for slot in 0..10 {
-        let Some(id) = u32_at(d, info + 0x5c + 4 * slot) else { continue };
+        let Some(id) = size_at(d, info + 0x5c + 4 * slot) else { continue };
         if id == 0 {
             continue;
         }
@@ -114,7 +111,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     // Statistics: the episodes reuse the ids for other things, so they are shown for Niko's saves only.
     let episode = name.starts_with("TLAD - ") || name.starts_with("TBoGT - ");
     let st = bl[13] + 5;
-    let start = match u32_at(d, st) {
+    let start = match size_at(d, st) {
         // The section sizes of the two documented layouts (before and from 1.2.0.43), `BLOCK` and the size word included.
         Some(0x1729) => Some(st + 0x54),
         Some(0x1741) => Some(st + 0x6C),
@@ -212,13 +209,13 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         let (bl, at) = blocks(&out).unwrap();
         let info = bl[1] + 5 + 0x14;
-        assert_eq!(u32_at(&out, info + 8), Some(5_000_000));
-        assert_eq!(u32_at(&out, info + 0x10), Some(5_000_000), "the on-screen money follows");
+        assert_eq!(size_at(&out, info + 8), Some(5_000_000));
+        assert_eq!(size_at(&out, info + 0x10), Some(5_000_000), "the on-screen money follows");
         assert_eq!(u16::from_le_bytes([out[info + 0x88], out[info + 0x89]]), 999);
         let stats = bl[13] + 5 + 0x54;
         assert_eq!(f32::from_le_bytes(out[stats..stats + 4].try_into().unwrap()), 100.0);
-        assert_eq!(u32_at(&out, stats + 4 * 253), Some(120));
-        assert_eq!(u32_at(&out, at).unwrap() as u32, sum(&out[..at]).wrapping_add(17), "the sum keeps the game's own offset");
+        assert_eq!(size_at(&out, stats + 4 * 253), Some(120));
+        assert_eq!(size_at(&out, at).unwrap() as u32, sum(&out[..at]).wrapping_add(17), "the sum keeps the game's own offset");
         assert_eq!(out[at + 4..], d[at + 4..]);
     }
 
@@ -249,7 +246,7 @@ mod tests {
         let (_, at) = blocks(&out).unwrap();
         let mut check = out[..at].to_vec();
         check[4..8].copy_from_slice(&((at + 8) as u32).to_le_bytes());
-        assert_eq!(sum(&check), u32_at(&out, at).unwrap() as u32, "the documented sum holds after the edit");
+        assert_eq!(sum(&check), size_at(&out, at).unwrap() as u32, "the documented sum holds after the edit");
         if let Ok(to) = std::env::var("GTA4_OUT") {
             std::fs::write(to, &out).unwrap();
         }

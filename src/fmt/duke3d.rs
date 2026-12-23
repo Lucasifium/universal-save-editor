@@ -27,6 +27,7 @@ struct Game {
     /// The first block: the version of the save, stored as it is.
     start: &'static [u8],
     /// The size of one player.
+    #[cfg_attr(not(test), allow(dead_code))]
     player: usize,
     /// How the sixteen of them are cut into blocks.
     cut: &'static [usize],
@@ -113,9 +114,7 @@ const GAMES: [Game; 2] = [
     },
 ];
 
-pub(super) fn u16_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u16::from_le_bytes(d.get(at..at + 2)?.try_into().ok()?).into())
-}
+pub(super) use super::bytes::size16_at as u16_at;
 
 /// Unpacks one block: LZW codes that grow from eight bits, after the size and the last code.
 pub(super) fn unpack(b: &[u8]) -> Option<Vec<u8>> {

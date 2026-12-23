@@ -9,6 +9,7 @@
 //! LiveSplit.OriDE's save manager (credited in THIRD_PARTY_NOTICES.md). Nothing is
 //! checksummed; the header's health and energy are written again from the edited values.
 
+use super::bytes::ReadBytes;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -49,15 +50,13 @@ struct Cur<'a> {
     p: usize,
 }
 
+impl<'a> ReadBytes<'a> for Cur<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize) {
+        (self.d, &mut self.p)
+    }
+}
+
 impl Cur<'_> {
-    fn take(&mut self, n: usize) -> Option<&[u8]> {
-        let s = self.d.get(self.p..self.p.checked_add(n)?)?;
-        self.p += n;
-        Some(s)
-    }
-    fn i32(&mut self) -> Option<i32> {
-        Some(i32::from_le_bytes(self.take(4)?.try_into().ok()?))
-    }
     fn str(&mut self) -> Option<&[u8]> {
         let (mut n, mut sh) = (0usize, 0);
         loop {

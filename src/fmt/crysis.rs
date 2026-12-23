@@ -3,10 +3,12 @@
 //! packed with zlib behind its unpacked size. Attributes that are zero are left out of the XML.
 
 use crate::i18n::tx;
+use super::bytes::size_at;
 use super::text_values::{quoted, TextValues};
 use crate::tree::TreeDoc;
-use std::io::{Read, Write};
+use std::io::Read;
 use std::ops::Range;
+use super::zlib::zlib;
 
 pub const KIND: &str = "Crysis save";
 
@@ -46,19 +48,15 @@ const AMMO: [(&str, &str); 26] = [
     ("fgl40empgrenade", tx("FGL40 EMP grenades")),
 ];
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
-
 /// The packed level: its size field, the unpacked size and the zlib data.
 fn packed(d: &[u8]) -> Option<Range<usize>> {
     if !looks(d) {
         return None;
     }
-    let mut at = u32_at(d, 8)?.checked_add(u32_at(d, PICTURE_SIZE)?)?;
+    let mut at = size_at(d, 8)?.checked_add(size_at(d, PICTURE_SIZE)?)?;
     loop {
         let start = at.checked_add(8)?;
-        let end = start.checked_add(u32_at(d, at + 4)?).filter(|end| *end <= d.len())?;
+        let end = start.checked_add(size_at(d, at + 4)?).filter(|end| *end <= d.len())?;
         if &d[at..at + 4] == b"DATC" {
             return (end >= start + 4).then_some(start..end);
         }
@@ -68,7 +66,7 @@ fn packed(d: &[u8]) -> Option<Range<usize>> {
 
 fn unpack(d: &[u8]) -> Option<Vec<u8>> {
     let part = packed(d)?;
-    let size = u32_at(d, part.start).filter(|size| *size <= MOST as usize)?;
+    let size = size_at(d, part.start).filter(|size| *size <= MOST as usize)?;
     let mut text = Vec::with_capacity(size);
     flate2::read::ZlibDecoder::new(&d[part.start + 4..part.end]).take(MOST.into()).read_to_end(&mut text).ok()?;
     (text.len() == size).then_some(text)
@@ -76,9 +74,7 @@ fn unpack(d: &[u8]) -> Option<Vec<u8>> {
 
 fn put(file: &[u8], text: &[u8]) -> Vec<u8> {
     let part = packed(file).expect("it was read from here");
-    let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::new(5));
-    z.write_all(text).expect("a Vec takes everything");
-    let z = z.finish().expect("a Vec takes everything");
+    let z = zlib(text, 5);
     let mut out = file[..part.start - 4].to_vec();
     out.extend((z.len() as u32 + 4).to_le_bytes());
     out.extend((text.len() as u32).to_le_bytes());
@@ -88,7 +84,7 @@ fn put(file: &[u8], text: &[u8]) -> Vec<u8> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.starts_with(b"RGMH") && d.len() > HEADER && u32_at(d, 8).is_some_and(|h| d.get(h..h + 2) == Some(b"BM"))
+    d.starts_with(b"RGMH") && d.len() > HEADER && size_at(d, 8).is_some_and(|h| d.get(h..h + 2) == Some(b"BM"))
 }
 
 fn find(d: &[u8], part: &Range<usize>, what: &str) -> Option<usize> {

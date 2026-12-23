@@ -7,8 +7,8 @@
 //! finds the values worth editing and changes their text in place, so everything else in
 //! the document is written back byte for byte.
 //!
-//! Format facts from nharrer/wasteland-3-savegame-decoder and xeus2001/wl3 (both MIT),
-//! checked against a sample save. The LZF code is written from the LibLZF format.
+//! Format facts from nharrer/wasteland-3-savegame-decoder and xeus2001/wl3 (both MIT). The LZF
+//! code is written from the LibLZF format.
 
 use crate::tree::{esc, int_in, unique_key, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};

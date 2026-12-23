@@ -1,6 +1,6 @@
 //! Mortal Shell II: unlocked equipment, weapon levels and tarstone levels by the game's names.
 
-use super::dashboards::{join, keys};
+use super::{join, keys};
 use super::simple::mortal_shell_2_ids::{EQUIPMENT, TARSTONES};
 use super::{panel, quick_action, row_columns, GameCtx};
 use crate::i18n::{tr, trf};

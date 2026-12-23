@@ -4,6 +4,7 @@
 //! properties point into with two bytes. The player's own part is a smaller archive inside a
 //! property of the outer one. Every value here keeps its size, so nothing moves.
 
+use super::bytes::size16_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::uprops::{spaced, text, u32_at};
 use crate::tree::{unique_key, TreeDoc};
@@ -41,10 +42,6 @@ struct Archive<'a> {
     classes: Vec<Rc<str>>,
 }
 
-fn u16_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(usize::from(u16::from_le_bytes(d.get(at..at.checked_add(2)?)?.try_into().ok()?)))
-}
-
 /// An offset of eight bytes, counted from `base`.
 fn offset(d: &[u8], at: usize, base: usize) -> Option<usize> {
     (u32_at(d, at + 4)? == 0).then_some(())?;
@@ -79,7 +76,7 @@ impl<'a> Archive<'a> {
             if loaded == 0 {
                 let (_, at) = out.name(next)?;
                 if path.is_empty() {
-                    path = out.names[u16_at(d, next)? & 0x7FFF].clone();
+                    path = out.names[size16_at(d, next)? & 0x7FFF].clone();
                 }
                 next = at + 4;
             }
@@ -92,7 +89,7 @@ impl<'a> Archive<'a> {
 
     /// A name: its place in the table, and a number after it when the top bit is set.
     fn name(&self, at: usize) -> Option<(&str, usize)> {
-        let i = u16_at(self.d, at)?;
+        let i = size16_at(self.d, at)?;
         Some((self.names.get(i & 0x7FFF)?, at + if i & 0x8000 == 0 { 2 } else { 6 }))
     }
 

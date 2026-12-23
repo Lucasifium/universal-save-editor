@@ -1,9 +1,8 @@
 //! Metal Gear Solid for the PlayStation: one 8 KiB block per save, which holds the same 0xA40 bytes
 //! three times from 0x100 on. Each copy starts with its length and the CRC-32 of the rest.
 //!
-//! The places follow from the memory addresses in the cheat lists on almarsguides.com, checked
-//! against public saves of the American, European and Integral releases. The first Japanese release
-//! and the VR training data are laid out differently and are left alone.
+//! The places follow from the memory addresses in the cheat lists on almarsguides.com. The
+//! first Japanese release and the VR training data are laid out differently and are left alone.
 
 use super::fields::{Builder, Checksum, Kind};
 use super::ps1::{is_save, title};

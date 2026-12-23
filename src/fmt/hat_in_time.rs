@@ -107,12 +107,12 @@ fn start(d: &[u8]) -> Option<usize> {
 
 /// The Switch file ends with the CRC-32 of everything before it.
 fn crc_holds(d: &[u8]) -> bool {
-    d.split_last_chunk::<4>().is_some_and(|(body, crc)| super::borderlands::crc32(body).to_le_bytes() == *crc)
+    d.split_last_chunk::<4>().is_some_and(|(body, crc)| super::crc32(body).to_le_bytes() == *crc)
 }
 
 fn fix_crc(d: &mut Vec<u8>) {
     let Some(at) = d.len().checked_sub(4) else { return };
-    let crc = super::borderlands::crc32(&d[..at]).to_le_bytes();
+    let crc = super::crc32(&d[..at]).to_le_bytes();
     d[at..].copy_from_slice(&crc);
 }
 

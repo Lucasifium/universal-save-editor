@@ -13,9 +13,10 @@
 //! more than one fits, the inventory is shown but not editable.
 //!
 //! Layout and name tables after fallout-se (Ali Raheem, MIT OR Apache-2.0), with two
-//! corrections checked against the game's character sheets: Fallout 2's critter data is one
-//! int longer (376 bytes), and its trait 13 is Sex Appeal. Every value is changed in place.
+//! corrections: Fallout 2's critter data is one int longer (376 bytes), and its trait 13 is Sex
+//! Appeal. Every value is changed in place.
 
+use super::bytes::{i16_be_at, i32_be_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use serde_json::Value;
@@ -23,7 +24,7 @@ use serde_json::Value;
 const HEADER_LEN: usize = 30_051;
 const SKILLS: usize = 18;
 
-const SPECIAL: [&str; 7] = ["Strength", "Perception", "Endurance", "Charisma", "Intelligence", "Agility", "Luck"];
+pub(crate) const SPECIAL: [&str; 7] = ["Strength", "Perception", "Endurance", "Charisma", "Intelligence", "Agility", "Luck"];
 
 const SKILL_NAMES: [&str; SKILLS] = [
     "Small Guns", "Big Guns", "Energy Weapons", "Unarmed", "Melee Weapons", "Throwing", "First Aid", "Doctor", "Sneak", "Lockpick", "Steal", "Traps", "Science",
@@ -35,7 +36,7 @@ const TRAITS_F1: [&str; 16] = [
     "Chem Reliant", "Chem Resistant", "Night Person", "Skilled", "Gifted",
 ];
 
-/// Fallout 2 replaced Night Person with Sex Appeal (checked on a character sheet).
+/// Fallout 2 replaced Night Person with Sex Appeal.
 const TRAITS_F2: [&str; 16] = [
     "Fast Metabolism", "Bruiser", "Small Frame", "One Hander", "Finesse", "Kamikaze", "Heavy Handed", "Fast Shot", "Bloody Mess", "Jinxed", "Good Natured",
     "Chem Reliant", "Chem Resistant", "Sex Appeal", "Skilled", "Gifted",
@@ -490,14 +491,6 @@ pub fn item_name(f2: bool, pid: i32) -> Option<&'static str> {
     ITEMS.iter().chain(if f2 { ITEMS_F2 } else { &[] }).find(|(p, _)| *p == idx).map(|x| x.1)
 }
 
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_be_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
-fn i16_at(d: &[u8], at: usize) -> Option<i16> {
-    Some(i16::from_be_bytes(d.get(at..at + 2)?.try_into().ok()?))
-}
-
 fn text(d: &[u8], at: usize, len: usize) -> String {
     let raw = d.get(at..at + len).unwrap_or_default();
     super::bethesda_legacy_text(&raw[..raw.iter().position(|&c| c == 0).unwrap_or(raw.len())])
@@ -506,10 +499,10 @@ fn text(d: &[u8], at: usize, len: usize) -> String {
 /// The minor version in the header: 1 is always Fallout; 2 is Fallout 2, or Fallout with its
 /// 1.2 patch.
 fn version(d: &[u8]) -> Option<i16> {
-    if d.len() < HEADER_LEN + 64 || !d.starts_with(b"FALLOUT SAVE FILE") || i16_at(d, 24)? != 1 || d[28] != b'R' {
+    if d.len() < HEADER_LEN + 64 || !d.starts_with(b"FALLOUT SAVE FILE") || i16_be_at(d, 24)? != 1 || d[28] != b'R' {
         return None;
     }
-    i16_at(d, 26).filter(|v| (1..=2).contains(v))
+    i16_be_at(d, 26).filter(|v| (1..=2).contains(v))
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -529,7 +522,7 @@ struct Item {
 
 /// Visited-map list (handler 3) at `at`: (count, end) when it reads as one.
 fn map_list(d: &[u8], at: usize) -> Option<(Vec<String>, usize)> {
-    let n = i32_at(d, at)?;
+    let n = i32_be_at(d, at)?;
     if !(1..=512).contains(&n) {
         return None;
     }
@@ -545,7 +538,7 @@ fn map_list(d: &[u8], at: usize) -> Option<(Vec<String>, usize)> {
         names.push(String::from_utf8_lossy(name).into_owned());
         q += nul + 1;
     }
-    let automap = i32_at(d, q)?;
+    let automap = i32_be_at(d, q)?;
     if !(0..=200_000_000).contains(&automap) {
         return None;
     }
@@ -566,7 +559,7 @@ impl Walk<'_> {
     /// Does an item object start at `at` (its 18-int header and inventory header)?
     fn item_header(&self, at: usize) -> Option<(i32, i32)> {
         let d = self.d;
-        let (tile, pid, cid, inv) = (i32_at(d, at + 4)?, i32_at(d, at + 44)?, i32_at(d, at + 48)?, i32_at(d, at + 72)?);
+        let (tile, pid, cid, inv) = (i32_be_at(d, at + 4)?, i32_be_at(d, at + 44)?, i32_be_at(d, at + 48)?, i32_be_at(d, at + 72)?);
         let ok = (tile == -1 || cid == -1) && (pid >> 24) == 0 && (1..0x10000).contains(&(pid & 0xFF_FFFF)) && (-1..1000).contains(&inv);
         ok.then_some((pid, inv.max(0)))
     }
@@ -580,7 +573,7 @@ impl Walk<'_> {
         if self.steps > MAX_STEPS || depth > 4 {
             return self.steps > MAX_STEPS;
         }
-        let Some(qty) = i32_at(self.d, at) else { return false };
+        let Some(qty) = i32_be_at(self.d, at) else { return false };
         if qty < 1 {
             return false;
         }
@@ -600,15 +593,15 @@ impl Walk<'_> {
     /// The critter data (handler 6), kill counts and tagged skills read right at `at`.
     fn proto_ok(&self, at: usize, kills: usize) -> bool {
         let d = self.d;
-        let Some(sneak) = i32_at(d, at) else { return false };
-        let stat = |i: usize| i32_at(d, at + 8 + 4 * i);
+        let Some(sneak) = i32_be_at(d, at) else { return false };
+        let stat = |i: usize| i32_be_at(d, at + 8 + 4 * i);
         let special = (0..7).all(|i| stat(i).is_some_and(|v| (1..=10).contains(&v)));
         let age = stat(33).is_some_and(|v| (1..=150).contains(&v));
         let gender = stat(34).is_some_and(|v| v == 0 || v == 1);
-        let skills = (0..SKILLS).all(|i| i32_at(d, at + 288 + 4 * i).is_some_and(|v| (0..=1000).contains(&v)));
+        let skills = (0..SKILLS).all(|i| i32_be_at(d, at + 288 + 4 * i).is_some_and(|v| (0..=1000).contains(&v)));
         let k = at + self.proto_len;
-        let kills_ok = (0..kills).all(|i| i32_at(d, k + 4 * i).is_some_and(|v| v >= 0));
-        let tags_ok = (0..4).all(|i| i32_at(d, k + 4 * kills + 4 * i).is_some_and(|v| (-1..SKILLS as i32).contains(&v)));
+        let kills_ok = (0..kills).all(|i| i32_be_at(d, k + 4 * i).is_some_and(|v| v >= 0));
+        let tags_ok = (0..4).all(|i| i32_be_at(d, k + 4 * kills + 4 * i).is_some_and(|v| (-1..SKILLS as i32).contains(&v)));
         (sneak == 0 || sneak == 1) && special && age && gender && skills && kills_ok && tags_ok
     }
 }
@@ -632,13 +625,13 @@ struct Layout {
 /// Fallout 1's event queue (handler 15): count, then (time, type, object) and a payload
 /// whose size depends on the type. Returns its end.
 fn event_queue(d: &[u8], at: usize) -> Option<usize> {
-    let n = i32_at(d, at)?;
+    let n = i32_be_at(d, at)?;
     if !(0..=10_000).contains(&n) {
         return None;
     }
     let mut q = at + 4;
     for _ in 0..n {
-        let ty = i32_at(d, q + 4)?;
+        let ty = i32_be_at(d, q + 4)?;
         q += 12
             + match ty {
                 0 => 24,
@@ -654,11 +647,11 @@ fn event_queue(d: &[u8], at: usize) -> Option<usize> {
 /// The combat block (handler 11) at `at`: flags, and when in combat the turn data, the
 /// combatants and (`ai`) four ints of AI state per combatant. Returns its end.
 fn combat(d: &[u8], at: usize, ai: bool) -> Option<usize> {
-    let flags = i32_at(d, at)?;
+    let flags = i32_be_at(d, at)?;
     if flags & 1 == 0 {
         return Some(at + 4);
     }
-    let (com, noncom, total) = (i32_at(d, at + 16)?, i32_at(d, at + 20)?, i32_at(d, at + 24)?);
+    let (com, noncom, total) = (i32_be_at(d, at + 16)?, i32_be_at(d, at + 20)?, i32_be_at(d, at + 24)?);
     if com < 0 || noncom < 0 || com + noncom != total || total > 500 {
         return None;
     }
@@ -688,14 +681,14 @@ impl crate::tree::Rules for Traits {
 }
 
 fn traits_ok(d: &[u8], at: usize) -> bool {
-    let (Some(a), Some(b)) = (i32_at(d, at), i32_at(d, at + 4)) else { return false };
+    let (Some(a), Some(b)) = (i32_be_at(d, at), i32_be_at(d, at + 4)) else { return false };
     let ok = |t: i32| (-1..16).contains(&t);
     ok(a) && ok(b) && (a == -1 || a != b)
 }
 
 /// Level, experience and unspent skill points (handler 13) look right at `at`.
 fn pc_ok(d: &[u8], at: usize) -> bool {
-    let (Some(points), Some(level), Some(exp)) = (i32_at(d, at), i32_at(d, at + 4), i32_at(d, at + 8)) else { return false };
+    let (Some(points), Some(level), Some(exp)) = (i32_be_at(d, at), i32_be_at(d, at + 4), i32_be_at(d, at + 8)) else { return false };
     (0..=1_000_000).contains(&points) && (1..=9999).contains(&level) && exp >= 0
 }
 
@@ -704,7 +697,7 @@ fn layout(d: &[u8]) -> Result<Layout, String> {
         return layout_of(d, false);
     }
     // Fallout begins in 2161 and Fallout 2 in 2241.
-    let f2 = i16_at(d, 105).is_none_or(|year| year >= 2241);
+    let f2 = i16_be_at(d, 105).is_none_or(|year| year >= 2241);
     layout_of(d, f2).or_else(|why| layout_of(d, !f2).map_err(|_| why))
 }
 
@@ -721,7 +714,7 @@ fn layout_of(d: &[u8], f2: bool) -> Result<Layout, String> {
         .ok_or("couldn't find the global variables")?;
     let player = after_maps;
     let d_ = d;
-    let (pid, inv_len) = (i32_at(d, player + 44).ok_or("short file")?, i32_at(d, player + 72).ok_or("short file")?);
+    let (pid, inv_len) = (i32_be_at(d, player + 44).ok_or("short file")?, i32_be_at(d, player + 72).ok_or("short file")?);
     if pid != 0x0100_0000 || !(0..1000).contains(&inv_len) {
         return Err("the player object isn't where it should be".into());
     }
@@ -748,13 +741,13 @@ fn layout_of(d: &[u8], f2: bool) -> Result<Layout, String> {
         // for party members; then the player's level etc., traits, automap flags and the
         // preferences, whose first values have small ranges.
         let prefs_ok = |t: usize| {
-            let r = |i: usize, hi: i32| i32_at(d, t + 12 + 4 * i).is_some_and(|v| (0..=hi).contains(&v));
+            let r = |i: usize, hi: i32| i32_be_at(d, t + 12 + 4 * i).is_some_and(|v| (0..=hi).contains(&v));
             r(0, 2) && r(1, 2) && r(2, 3) && r(3, 2) && r(4, 1)
         };
         let mut hits = vec![];
         for party in 1..=64usize {
             let combat_at = perks + 476 * party;
-            if !(perks..combat_at).step_by(4).all(|q| i32_at(d, q).is_some_and(|v| (0..=20).contains(&v))) {
+            if !(perks..combat_at).step_by(4).all(|q| i32_be_at(d, q).is_some_and(|v| (0..=20).contains(&v))) {
                 break;
             }
             let Some(after) = combat(d, combat_at, true) else { continue };
@@ -800,9 +793,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.info(&["Save", "Character name"], text(d, 29, 32));
     b.info(&["Save", "Description"], text(d, 61, 30));
     b.info(&["Save", "Map"], text(d, 115, 16));
-    let (day, month, year) = (i16_at(d, 91).unwrap_or(0), i16_at(d, 93).unwrap_or(0), i16_at(d, 95).unwrap_or(0));
+    let (day, month, year) = (i16_be_at(d, 91).unwrap_or(0), i16_be_at(d, 93).unwrap_or(0), i16_be_at(d, 95).unwrap_or(0));
     b.info(&["Save", "Saved on"], format!("{year:04}-{month:02}-{day:02}"));
-    let (gm, gd, gy) = (i16_at(d, 101).unwrap_or(0), i16_at(d, 103).unwrap_or(0), i16_at(d, 105).unwrap_or(0));
+    let (gm, gd, gy) = (i16_be_at(d, 101).unwrap_or(0), i16_be_at(d, 103).unwrap_or(0), i16_be_at(d, 105).unwrap_or(0));
     b.info(&["Save", "Game date"], format!("{gy:04}-{gm:02}-{gd:02}"));
     b.info(&["Save", "Maps visited"], l.maps.len() as u64);
     b.info(&["Save", "Global variables"], l.globals as u64);
@@ -810,24 +803,24 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     // Player object: hit points in its critter data.
     let crit = l.player + 84;
     // Saves changed by other tools can be past the last level.
-    let level = i32_at(d, l.pc + 4).unwrap_or(1);
+    let level = i32_be_at(d, l.pc + 4).unwrap_or(1);
     b.ranged(&["Character", "Level"], l.pc + 4, Kind::I32, 1, level.max(99).into());
     b.ranged(&["Character", "Experience"], l.pc + 8, Kind::I32, 0, i32::MAX as i64);
     b.ranged(&["Character", "Skill points"], l.pc, Kind::I32, 0, 9999);
     b.ranged(&["Character", "Hit points"], crit + 32, Kind::I32, 1, 999);
     let stat = |i: usize| l.proto + 8 + 4 * i;
-    let bonus = |i: usize| i32_at(d, l.proto + 148 + 4 * i).unwrap_or(0);
+    let bonus = |i: usize| i32_be_at(d, l.proto + 148 + 4 * i).unwrap_or(0);
     // From 11: up to 10 it could be one of the attributes when the file is read again.
     b.ranged(&["Character", "Max hit points (base)"], stat(7), Kind::I32, 11, 999);
-    b.info(&["Character", "Max hit points"], i64::from(i32_at(d, stat(7)).unwrap_or(0) + bonus(7)));
+    b.info(&["Character", "Max hit points"], i64::from(i32_be_at(d, stat(7)).unwrap_or(0) + bonus(7)));
     b.ranged(&["Character", "Radiation"], crit + 36, Kind::I32, 0, 2000);
     b.ranged(&["Character", "Poison"], crit + 40, Kind::I32, 0, 2000);
-    if i32_at(d, stat(33)).is_some_and(|a| (1..=200).contains(&a)) {
+    if i32_be_at(d, stat(33)).is_some_and(|a| (1..=200).contains(&a)) {
         b.ranged(&["Character", "Age"], stat(33), Kind::I32, 16, 120);
     } else {
-        b.info(&["Character", "Age"], i64::from(i32_at(d, stat(33)).unwrap_or(0)));
+        b.info(&["Character", "Age"], i64::from(i32_be_at(d, stat(33)).unwrap_or(0)));
     }
-    b.info(&["Character", "Gender"], if i32_at(d, stat(34)) == Some(1) { "Female" } else { "Male" });
+    b.info(&["Character", "Gender"], if i32_be_at(d, stat(34)) == Some(1) { "Female" } else { "Male" });
 
     for (i, name) in SPECIAL.iter().enumerate() {
         b.ranged(&["S.P.E.C.I.A.L.", name], stat(i), Kind::I32, 1, 10);
@@ -849,7 +842,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let perk_names: &[&str] = if f2 { &PERKS_F2 } else { &PERKS_F1 };
     for (i, name) in perk_names.iter().enumerate() {
-        if i32_at(d, l.perks + 4 * i).is_some_and(|r| (0..=3).contains(&r)) {
+        if i32_be_at(d, l.perks + 4 * i).is_some_and(|r| (0..=3).contains(&r)) {
             b.ranged(&["Perk ranks", name], l.perks + 4 * i, Kind::I32, 0, 3);
         }
     }
@@ -865,7 +858,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let idx = it.pid & 0xFF_FFFF;
         let name = item_name(f2, it.pid).map(str::to_string).unwrap_or_else(|| format!("Item #{idx}"));
         let label = format!("{:0width$} {}{name}", n + 1, if it.depth > 0 { "\u{203A} " } else { "" });
-        let qty = i32_at(d, it.qty_at).unwrap_or(0);
+        let qty = i32_be_at(d, it.qty_at).unwrap_or(0);
         if l.ambiguous {
             b.info(&["Inventory", &label, "Count"], i64::from(qty));
         } else {
@@ -876,9 +869,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         b.info(&["Inventory", &label, "Item number"], i64::from(idx));
         if it.extra == 8 {
-            let ammo = i32_at(d, it.extra_at + 4).unwrap_or(-1);
+            let ammo = i32_be_at(d, it.extra_at + 4).unwrap_or(-1);
             if l.ambiguous {
-                b.info(&["Inventory", &label, "Loaded rounds"], i64::from(i32_at(d, it.extra_at).unwrap_or(0)));
+                b.info(&["Inventory", &label, "Loaded rounds"], i64::from(i32_be_at(d, it.extra_at).unwrap_or(0)));
             } else {
                 b.ranged(&["Inventory", &label, "Loaded rounds"], it.extra_at, Kind::I32, 0, 999);
             }

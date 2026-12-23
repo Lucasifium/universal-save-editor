@@ -5,16 +5,13 @@
 //! is new).
 
 use serde_json::{json, Value};
+use super::bytes::u32_at;
 
 struct Spots {
     level: usize,
     max_health: usize,
     health: usize,
     money: usize,
-}
-
-fn u32_at(d: &[u8], p: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(p..p + 4)?.try_into().ok()?))
 }
 
 fn wstr(d: &[u8], p: &mut usize) -> Option<()> {

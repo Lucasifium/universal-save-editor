@@ -2,6 +2,7 @@
 //! as a big-endian number. `SVIT` holds what Cyrus carries, 22 bytes for every item in the order
 //! of the game's `ITEM.INI`: a hidden flag, two limits, the count and how often it was used.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -25,10 +26,6 @@ const ITEMS: [(usize, &str); 76] = [
 
 /// What Cyrus uses up; the rest is owned or not.
 const SUPPLIES: [usize; 12] = [2, 3, 4, 44, 45, 54, 64, 65, 66, 67, 68, 69];
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 /// Where the list of items starts, and how many there are.
 fn items(d: &[u8]) -> Option<(usize, usize)> {
