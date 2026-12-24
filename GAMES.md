@@ -207,6 +207,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Cat Quest II | *Heroes*: level, experience, gold, and the levels of the equipment and spells the cat and the dog have on, from `save_file1.dat`. |
 | Cave Story+ | *Quote*: every save slot's difficulty (Normal, Easy or Hard), health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo. Equipment, items and the stage are listed. The freeware Cave Story's `Profile.dat` opens too. |
 | Celeste | *Save*: strawberries, deaths, jumps and the other totals, chapters unlocked, the assist options, and for every chapter the cassette and the A, B and C sides' completion, full clear and heart. Open `0.celeste`. |
+| Chasm: The Rift | *Player*: health, from `save_NN.chsav` of the remastered release. |
 | Chef: A Restaurant Tycoon Game | *Restaurant*: the budget, ingredient points, restaurant level, rating, seats and city map points. |
 | Chernobylite | *Backpack*: skill points, and the crafting materials, ammo and medicine in your backpack and base storage. |
 | Chicken Assassin: Reloaded | *Mean McCluckin*: souls, level, experience, combat stats and the level of every upgrade. |

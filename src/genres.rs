@@ -6,6 +6,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("18 Wheels of Steel: Haulin' and American Long Haul", "simulation"),
     ("Amnesia: A Machine for Pigs", "action"),
     ("Batman: Arkham Knight", "action"),
+    ("Chasm: The Rift", "shooter"),
     ("Crimson Desert", "rpg"),
     ("Devil May Cry 3", "action"),
     ("Digimon Story: Time Stranger", "rpg"),

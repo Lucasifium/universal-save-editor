@@ -68720,3 +68720,9 @@ Game screen: the whiskey and ammunition you are carrying
 
 save_N.sav from %LOCALAPPDATA%\AloneInTheDark\Saved\SaveGames. Whiskey and ammunition you are carrying. Close the game first.
 = save_N.sav de %LOCALAPPDATA%\AloneInTheDark\Saved\SaveGames. El whisky y la munición que llevas. Cierra primero el juego.
+
+Game screen: health
+= Pantalla del juego: salud
+
+save_NN.chsav from Documents\Chasm\saves. The health you carry on with. Close the game first.
+= save_NN.chsav de Documents\Chasm\saves. La salud con la que continúas. Cierra primero el juego.

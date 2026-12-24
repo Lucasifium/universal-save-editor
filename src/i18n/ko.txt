@@ -68688,3 +68688,9 @@ Game screen: the whiskey and ammunition you are carrying
 
 save_N.sav from %LOCALAPPDATA%\AloneInTheDark\Saved\SaveGames. Whiskey and ammunition you are carrying. Close the game first.
 = %LOCALAPPDATA%\AloneInTheDark\Saved\SaveGames의 save_N.sav. 가지고 있는 위스키와 탄약. 먼저 게임을 종료하세요.
+
+Game screen: health
+= 게임 화면: 체력
+
+save_NN.chsav from Documents\Chasm\saves. The health you carry on with. Close the game first.
+= Documents\Chasm\saves의 save_NN.chsav. 이어서 할 때의 체력. 먼저 게임을 종료하세요.

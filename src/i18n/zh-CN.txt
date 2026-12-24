@@ -68715,3 +68715,9 @@ Game screen: the whiskey and ammunition you are carrying
 
 save_N.sav from %LOCALAPPDATA%\AloneInTheDark\Saved\SaveGames. Whiskey and ammunition you are carrying. Close the game first.
 = %LOCALAPPDATA%\AloneInTheDark\Saved\SaveGames 中的 save_N.sav。随身携带的威士忌和弹药。请先关闭游戏。
+
+Game screen: health
+= 游戏画面：生命值
+
+save_NN.chsav from Documents\Chasm\saves. The health you carry on with. Close the game first.
+= Documents\Chasm\saves 中的 save_NN.chsav。继续游戏时的生命值。请先关闭游戏。

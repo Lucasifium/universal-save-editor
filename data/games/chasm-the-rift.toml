@@ -1,0 +1,11 @@
+name = "Chasm: The Rift"
+tab = "Player"
+accent = [140, 70, 50]
+kind = "Chasm save"
+markers = ["/Player/Health"]
+subtitle = '''save_NN.chsav from Documents\Chasm\saves. The health you carry on with. Close the game first.'''
+tiles = [["Health", "/Player/Health"]]
+
+[[sections]]
+title = "Player"
+rows = [["Health", "/Player/Health"]]
