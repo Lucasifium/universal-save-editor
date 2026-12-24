@@ -869,11 +869,12 @@ fn milestone_saves_hold_whole_objects() {
     let profile = object([credits, prop("Rider", "ObjectProperty", &[], &rider, false)].concat());
     let head = |class: &str| {
         let mut v = MILESTONE.to_vec();
-        v.extend(2i32.to_le_bytes());
+        v.extend(0i32.to_le_bytes());
         v.extend(522i32.to_le_bytes());
         v.extend([4, 0, 18, 0, 0, 0, 1, 2, 3, 4]);
         v.extend(fs("++UE4+Release-4.18"));
-        v.extend([3i32.to_le_bytes(), 0i32.to_le_bytes()].concat());
+        v.extend([3i32.to_le_bytes(), 1i32.to_le_bytes()].concat());
+        v.extend([7; 20]);
         v.extend(fs(class));
         v
     };

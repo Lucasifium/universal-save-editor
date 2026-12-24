@@ -1918,8 +1918,9 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
     }
     p.lwc = major >= 5;
     p.fstring()?; // branch
-    // Save version 1 (UE 4.9 to 4.11) has no list of custom versions.
-    if save_version >= 2 {
+    // Save version 1 (UE 4.9 to 4.11) has no list of custom versions. Milestone's games write
+    // version 0 and do have one.
+    if save_version != 1 {
         p.i32()?; // custom version format
         let n = p.i32()?;
         if !(0..10_000).contains(&n) {
