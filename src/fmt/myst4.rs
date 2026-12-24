@@ -1,6 +1,7 @@
 //! Myst IV: Revelation, saved as `<date>.m4s`: a name, a picture, the place the player stands in
 //! and then every variable of the game by name, in groups; the photo album follows. The letters
-//! of the names have the two bits of each pair swapped.
+//! of the names have the two bits of each pair swapped. The last four bytes are the sum of all
+//! the bytes before them.
 
 use super::bytes::{size_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
@@ -53,6 +54,13 @@ struct Variable {
 
 pub fn looks(d: &[u8]) -> bool {
     d.starts_with(MAGIC)
+}
+
+/// Writes the sum of the file to its end.
+fn seal(d: &mut Vec<u8>) {
+    if let Some((body, end)) = d.split_last_chunk_mut::<4>() {
+        *end = body.iter().fold(0u32, |sum, &b| sum.wrapping_add(u32::from(b))).to_le_bytes();
+    }
 }
 
 fn swap(c: u8) -> u8 {
@@ -145,7 +153,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         };
         b.field(&path, v.at, kind);
     }
-    Ok(b.finish(KIND, Checksum::None))
+    Ok(b.finish(KIND, Checksum::Custom(seal)))
 }
 
 #[cfg(test)]
@@ -178,6 +186,8 @@ pub(crate) mod tests {
         d.extend([count(1).to_vec(), text("inner"), count(0).to_vec(), count(0).to_vec()].concat());
         d.extend(JPEG);
         d.extend([9; 60]);
+        d.extend([0; 4]);
+        seal(&mut d);
         d
     }
 
@@ -194,7 +204,11 @@ pub(crate) mod tests {
         doc.set("/Story/Amulet found/Done", true.into()).unwrap();
         let again = parse(&doc.to_bytes().unwrap()).unwrap();
         assert_eq!(again.view["Story"]["Amulet found"]["Done"], true);
-        assert_eq!(doc.to_bytes().unwrap().iter().zip(&d).filter(|(a, b)| a != b).count(), 1);
+        // One more bit set in the file is one more in the sum at its end.
+        let sum = |d: &[u8]| u32_at(d, d.len() - 4).unwrap();
+        let edited = doc.to_bytes().unwrap();
+        assert_eq!(edited[..edited.len() - 4].iter().zip(&d).filter(|(a, b)| a != b).count(), 1);
+        assert_eq!(sum(&edited), sum(&d) + 1);
     }
 
     #[test]
