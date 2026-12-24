@@ -1,0 +1,11 @@
+name = "World in Conflict"
+tab = "Battle"
+accent = [100, 120, 80]
+kind = "World in Conflict save"
+markers = ["/Player/Reinforcement points"]
+subtitle = '''<save name>.WiCSaveGame from Documents\World in Conflict\Savegames. Your reinforcement points and tactical aid points, in World in Conflict and Soviet Assault. Saves made at the very start of a mission have none yet. Close the game first.'''
+tiles = [["Reinforcement points", "/Player/Reinforcement points"], ["Tactical aid points", "/Player/Tactical aid points"]]
+
+[[sections]]
+title = "Player"
+rows = [["Reinforcement points", "/Player/Reinforcement points"], ["Most reinforcement points", "/Player/Most reinforcement points"], ["Tactical aid points", "/Player/Tactical aid points"], ["Most tactical aid points", "/Player/Most tactical aid points"]]

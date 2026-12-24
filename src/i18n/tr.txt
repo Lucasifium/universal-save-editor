@@ -3315,8 +3315,8 @@ Game screen: gold, lumber and oil of every player
 Game screen: health, keys, orbs and magic
 = Oyun ekranı: sağlık, anahtarlar, küreler ve büyü
 
-Game screen: minerals and gas of every player, in StarCraft and Brood War
-= Oyun ekranı: her oyuncunun mineralleri ve gazı, StarCraft ve Brood War'da
+Game screens: minerals and gas of every player, and how far you are in each campaign, in StarCraft and Brood War
+= Oyun ekranı: StarCraft ve Brood War'da her oyuncunun minerali ve gazı ile her seferdeki ilerlemen
 
 Game screen: money and general's points of every player
 = Oyun ekranı: her oyuncunun parası ve general puanları
@@ -68800,3 +68800,129 @@ Game screen: the level reached and the difficulty of each save
 
 XIII_Save.bin from %USERPROFILE%\AppData\LocalLow\Microids\XIII. The level you have reached and the difficulty of each save. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\Microids\XIII içindeki XIII_Save.bin. Ulaşılan bölüm ve her kaydın zorluğu. Önce oyunu kapatın.
+
+Game screen: your money
+= Oyun ekranı: paran
+
+<save name>.sav from <install folder>\AOW\Save. Your money in the mission. Close the game first.
+= <oyun klasörü>\AOW\Save içindeki <save name>.sav. Görevdeki paran. Önce oyunu kapat.
+
+Game screen: food, wood, stone and gold of every player, in The Age of Kings and The Conquerors
+= Oyun ekranı: The Age of Kings ve The Conquerors'ta her oyuncunun yiyeceği, odunu, taşı ve altını
+
+<save name>.gam, .gax from <install folder>\SaveGame. Food, wood, stone and gold of every player, in The Age of Kings and The Conquerors. Close the game first.
+= <oyun klasörü>\SaveGame içindeki <save name>.gam, .gax. The Age of Kings ve The Conquerors'ta her oyuncunun yiyeceği, odunu, taşı ve altını. Önce oyunu kapat.
+
+Game screen: food, wood, stone and gold of every player
+= Oyun ekranı: her oyuncunun yiyeceği, odunu, taşı ve altını
+
+<save name>.aoe2spgame from %USERPROFILE%\Games\Age of Empires 2 DE\<id>\savegame. Food, wood, stone and gold of every player. Close the game first.
+= %USERPROFILE%\Games\Age of Empires 2 DE\<id>\savegame içindeki <save name>.aoe2spgame. Her oyuncunun yiyeceği, odunu, taşı ve altını. Önce oyunu kapat.
+
+<save name>.RA3Campaign from %USERPROFILE%\Saved Games\Red Alert 3. Your credits and those of the other sides in a campaign mission. Close the game first.
+= %USERPROFILE%\Saved Games\Red Alert 3 içindeki <save name>.RA3Campaign. Sefer görevinde senin ve diğer tarafların kredisi. Önce oyunu kapat.
+
+Game screens: wood, gold, stone, food, iron and coal of every nation, and which campaign missions are open
+= Oyun ekranı: her ulusun odunu, altını, taşı, yiyeceği, demiri ve kömürü ve hangi sefer görevlerinin açık olduğu
+
+<save name>.sav from <install folder>\Saves. Wood, gold, stone, food, iron and coal of every nation. Close the game first.
+= <oyun klasörü>\Saves içindeki <save name>.sav. Her ulusun odunu, altını, taşı, yiyeceği, demiri ve kömürü. Önce oyunu kapat.
+
+Game screen: the experience of every squad
+= Oyun ekranı: her manganın deneyimi
+
+<mission>.sav from <install folder>\data\games\game<number>\<campaign>. The experience each squad got in its last mission. Every file is the campaign as it was before that mission. Close the game first.
+= <oyun klasörü>\data\games\game<number>\<campaign> içindeki <mission>.sav. Her manganın son görevinde kazandığı deneyim. Her dosya, seferin o görevden önceki halidir. Önce oyunu kapat.
+
+<mission>.sav from <install folder>\data\games\Dark Conspiracy\game<number>\<campaign>. The experience each squad got in its last mission. Every file is the campaign as it was before that mission. Close the game first.
+= <oyun klasörü>\data\games\Dark Conspiracy\game<number>\<campaign> içindeki <mission>.sav. Her manganın son görevinde kazandığı deneyim. Her dosya, seferin o görevden önceki halidir. Önce oyunu kapat.
+
+Game screen: the hero's gold, level, experience, health, mana and speed for each campaign mission
+= Oyun ekranı: her sefer görevi için kahramanın altını, seviyesi, deneyimi, sağlığı, manası ve hızı
+
+SinglePlayerData.xml from <install folder>\Data\Dialogs. The hero's gold, level, experience, health, mana and speed at the start of each campaign mission. Close the game first.
+= <oyun klasörü>\Data\Dialogs içindeki SinglePlayerData.xml. Her sefer görevinin başında kahramanın altını, seviyesi, deneyimi, sağlığı, manası ve hızı. Önce oyunu kapat.
+
+Game screen: difficulty, the high score and best rank of every mission, and running totals
+= Oyun ekranı: zorluk, her görevin en yüksek puanı ve en iyi derecesi ile toplamlar
+
+_profile from Documents\Syndicate\SaveGames\default. The difficulty, the high score and best rank of every mission, and your totals. Close the game first.
+= Documents\Syndicate\SaveGames\default içindeki _profile. Zorluk, her görevin en yüksek puanı ve en iyi derecesi ile toplamların. Önce oyunu kapat.
+
+Autosave from Documents\My Games\Viking\Saved Games. The gold you carry. Close the game first.
+= Documents\My Games\Viking\Saved Games içindeki Autosave. Taşıdığın altın. Önce oyunu kapat.
+
+Game screen: your reinforcement points and tactical aid points, in World in Conflict and Soviet Assault
+= Oyun ekranı: World in Conflict ve Soviet Assault'ta takviye ve taktik destek puanların
+
+<save name>.WiCSaveGame from Documents\World in Conflict\Savegames. Your reinforcement points and tactical aid points, in World in Conflict and Soviet Assault. Saves made at the very start of a mission have none yet. Close the game first.
+= Documents\World in Conflict\Savegames içindeki <save name>.WiCSaveGame. World in Conflict ve Soviet Assault'ta takviye ve taktik destek puanların. Görevin en başında yapılan kayıtlarda bunlar henüz yoktur. Önce oyunu kapat.
+
+Sides
+= Taraflar
+
+Rampage kills
+= Öfke öldürmeleri
+
+Grenades breached
+= Hacklenen el bombaları
+
+Penetration kills
+= Delici atış öldürmeleri
+
+Best rank
+= En iyi derece
+
+Reinforcement points
+= Takviye puanı
+
+Tactical aid points
+= Taktik destek puanı
+
+Most reinforcement points
+= En fazla takviye puanı
+
+Most tactical aid points
+= En fazla taktik destek puanı
+
+Game screen: which campaign missions are open
+= Oyun ekranı: hangi sefer görevlerinin açık olduğu
+
+<player>.txt from <install folder>\Players. Which campaign missions are open. Close the game first.
+= <oyun klasörü>\Players içindeki <player>.txt. Hangi sefer görevlerinin açık olduğu. Önce oyunu kapat.
+
+Game screen: how far you are in the campaigns of StarCraft and Brood War, up to every mission open
+= Oyun ekranı: StarCraft ve Brood War seferlerinde ne kadar ilerlediğin, tüm görevler açılana kadar
+
+<player>.spc from Documents\StarCraft\Characters. How far you are in the campaigns of StarCraft and Brood War. Pick Every mission to open a whole campaign. Close the game first.
+= Documents\StarCraft\Characters içindeki <player>.spc. StarCraft ve Brood War seferlerinde ne kadar ilerlediğin. Bir seferin tamamını açmak için “Tüm görevler”i seç. Önce oyunu kapat.
+
+<player>.spc from <install folder>\Characters. How far you are in the campaigns of StarCraft and Brood War. Pick Every mission to open a whole campaign. Close the game first.
+= <oyun klasörü>\Characters içindeki <player>.spc. StarCraft ve Brood War seferlerinde ne kadar ilerlediğin. Bir seferin tamamını açmak için “Tüm görevler”i seç. Önce oyunu kapat.
+
+Not started
+= Başlanmadı
+
+Partway
+= Yarı yolda
+
+Every mission
+= Tüm görevler
+
+Terran (StarCraft)
+= Terran (StarCraft)
+
+Zerg (StarCraft)
+= Zerg (StarCraft)
+
+Protoss (StarCraft)
+= Protoss (StarCraft)
+
+Terran (Brood War)
+= Terran (Brood War)
+
+Zerg (Brood War)
+= Zerg (Brood War)
+
+Protoss (Brood War)
+= Protoss (Brood War)

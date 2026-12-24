@@ -13,6 +13,8 @@ pub enum What {
     Number(i64, i64),
     /// 0 or 1, shown as a switch.
     Switch,
+    /// Shown as a switch: the texts for off and on.
+    Flag(String, String),
     /// The texts the file can hold and the names shown for them.
     Choice(Vec<(String, &'static str)>),
 }
@@ -49,6 +51,7 @@ impl Backend for Spots {
             let l = &self.spots[*leaf];
             let text = match (&l.what, v) {
                 (What::Switch, Value::Bool(b)) => u8::from(*b).to_string(),
+                (What::Flag(off, on), Value::Bool(b)) => if *b { on } else { off }.clone(),
                 (What::Number(lo, hi), v) => int_in(v, (*lo).into(), (*hi).into(), "This number")?.to_string(),
                 (What::Choice(all), Value::String(s)) => all.iter().find(|(_, shown)| shown == s).ok_or("This isn't one of the choices")?.0.clone(),
                 _ => return Err("This value doesn't fit here".into()),
@@ -72,7 +75,7 @@ impl Backend for Spots {
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match &self.spots[leaf].what {
             What::Number(lo, hi) => int_in(v, (*lo).into(), (*hi).into(), "This number").map(|_| ()),
-            What::Switch if v.is_boolean() => Ok(()),
+            What::Switch | What::Flag(..) if v.is_boolean() => Ok(()),
             What::Choice(all) if all.iter().any(|(_, shown)| v == shown) => Ok(()),
             _ => Err("This isn't one of the choices".into()),
         }

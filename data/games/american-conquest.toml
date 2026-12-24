@@ -1,0 +1,12 @@
+name = "American Conquest"
+tab = "Campaigns"
+accent = [150, 90, 60]
+kind = "American Conquest profile"
+markers = ["/Campaigns"]
+subtitle = '''<player>.txt from <install folder>\Players. Which campaign missions are open. Close the game first.'''
+tiles = []
+
+[[tables]]
+title = "Campaigns"
+path = "/Campaigns"
+cols = [["1", "/1"], ["2", "/2"], ["3", "/3"], ["4", "/4"], ["5", "/5"], ["6", "/6"], ["7", "/7"]]

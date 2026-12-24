@@ -24,7 +24,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>A</strong> (75)</summary>
+<summary><strong>A</strong> (80)</summary>
 
 | Game | Screen |
 |---|---|
@@ -34,9 +34,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | A Short Hike | *Claire*: coins, golden feathers, sticks and shells. |
 | A Tale of Paper: Refolded | *Levels*: finished and open levels and the collectibles. |
 | A Total War Saga: Thrones of Britannia | Every faction's treasury, yours first, with a button to fill it. The file grows when saved, since the whole campaign inside it is rewritten. |
+| Act of War: Direct Action | *Campaign*: your money, from `<save name>.sav`. |
 | Adrenalin: Extreme Show | *Driver*: money. |
 | Afterimage | *Renee*: coins, health, mana, attack, defense, potions, ingredients, food and trade goods. |
 | Agarest: Generations of War | *Party*: gold, TP, EP, and each character's level, experience, HP and stats. |
+| Age of Empires II: Definitive Edition | *Players*: food, wood, stone and gold of every player, from `<save name>.aoe2spgame`. |
+| Age of Empires II: The Age of Kings | *Players*: food, wood, stone and gold of every player, in The Age of Kings and The Conquerors, from `<save name>.gam`, `.gax`. |
 | Age of Empires III | *Home city*: each home city's name, explorer, level, experience and shipment points. |
 | Age of Pirates 2: City of Abandoned Ships | *Captain*: money, level, reputation, health, skills, attributes, the ship, its crew and cargo. |
 | Age of Pirates: Caribbean Tales | *Captain*: money, level, skill points, all eleven skills, the ship and its cargo. |
@@ -51,6 +54,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Alpha Prime | *Player*: health, oxygen, bullet time and spare ammo, from the save at the start of a level |
 | Alpha Protocol | *Agent*: money, level, experience, skill points, skill ranks, ammunition and gadget counts from a checkpoint `.sav`. |
 | Alwa's Awakening | *Zoe*: health, keys, orbs and magic. |
+| American Conquest | *Campaigns*: which campaign missions are open, from `<player>.txt`. |
+| American Conquest: Fight Back | *Campaigns*: which campaign missions are open, from `<player>.txt`. |
 | American Fugitive | *Fugitive*: cash, upgrade points, health, ammunition for every kind of gun, and the level of each upgrade. |
 | American McGee's Alice | *Player*: health and willpower |
 | American Truck Simulator | The same screen as Euro Truck Simulator 2: money, loan limit, experience, skills, the fuel, odometer and wear of the trucks you own, garages and visited cities. |
@@ -181,7 +186,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (78)</summary>
+<summary><strong>C</strong> (81)</summary>
 
 | Game | Screen |
 |---|---|
@@ -231,6 +236,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Coffin Dodgers | *Garage*: coins, experience, and the level of each kart upgrade. |
 | Command & Conquer: Generals Zero Hour | *Players*: money and general's points of every player. |
 | Command & Conquer: Red Alert 2 | *Sides*: credits of every side. |
+| Command & Conquer: Red Alert 3 | *Sides*: credits of every side, from `<save name>.RA3Campaign`. |
 | Command & Conquer: Renegade | *Player*: health, armor and the spare ammo of every weapon |
 | Command & Conquer: Yuri's Revenge | *Sides*: credits of every side. |
 | Commandos: Origins | *Missions*: the best time and the feats of every mission you have finished, from `StatTrackingGlobal.sav`. |
@@ -242,6 +248,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Coral Island | *Farm*: coins, merits, stamina, health, masteries, friendships and the items in the backpack. |
 | Core Keeper | *Character*: click a slot to add, swap or remove an item by name, in the backpack and in all three equipment sets. Skill levels, talents, Ancient Coins and the character type. Repair everything and Max crafting materials buttons. |
 | Corpse of Discovery | *Explorer*: suit, boosts and the world you are on, from `CorpseOfDiscovery_DataSaveData.dbz`. |
+| Cossacks: European Wars | *Nations*: wood, gold, stone, food, iron and coal of every nation, from `<save name>.sav`. *Campaigns*: which campaign missions are open, from `Players\<player>.txt`. |
+| Cossacks: The Art of War | *Campaigns*: which campaign missions are open, from `<player>.txt`. |
 | Costume Quest | *Party*: candy, experience, battle stamps, costume patterns and costume pieces. |
 | Costume Quest 2 | *Party*: candy, experience, costume patterns, pieces and upgrades. |
 | Crash Bandicoot N. Sane Trilogy | *Player*: lives in all three games. For Crash 3 also *Super powers* and *Levels*: every gem, and a better relic where you have one. The totals and the completion follow |
@@ -510,7 +518,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>G</strong> (55)</summary>
+<summary><strong>G</strong> (57)</summary>
 
 | Game | Screen |
 |---|---|
@@ -565,6 +573,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Green Hell | *Survivor*: health, energy, hydration, the three nutrients, dirtiness, sanity, every skill and the statistics. |
 | Grim Dawn | *Character*: difficulty and highest difficulty unlocked, money, level, experience, unspent attribute, skill and devotion points, attributes, skill ranks and item stack sizes. *Factions*: each faction's reputation (-20,000 to 25,000) and whether it is unlocked. |
 | GRIME | *Vessel*: Mass, Ardor, hunt points and Breath. |
+| Ground Control | *Squads*: the experience of every squad, from `<mission>.sav`. |
+| Ground Control: Dark Conspiracy | *Squads*: the experience of every squad, from `<mission>.sav`. |
 | Guild of Dungeoneering | *Guild*: glory, and what each hero has done. |
 | Gun | *Colton*: cash, the five skills up to 100, and ammunition for every weapon |
 | Gunfire Reborn | *Heroes*: Soul Essence and the level of each hero you have unlocked, from `user_1.dat`. |
@@ -573,7 +583,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>H</strong> (58)</summary>
+<summary><strong>H</strong> (59)</summary>
 
 | Game | Screen |
 |---|---|
@@ -603,6 +613,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Hellpoint | *Spawn*: axions, health, energy, the healing charge and the eight stats, from the character's `.hp` file. *Equipment*: weapons, armor, modules and healing method. *Items*: everything you carry by name, with weapons, armor, modules, conductors and materials you can add. |
 | Hellsplit: Arena | *Fighter*: money, and the money earned and spent. |
 | Heretic II | *Player*: mana, ammo, weapons and spells |
+| Heroes of Annihilated Empires | *Hero*: the hero's gold, level, experience, health, mana and speed for each campaign mission, from `SinglePlayerData.xml`. |
 | Heroes of Might and Magic II | *Kingdoms* (fheroes2 saves): every player's resources, every hero's experience, attributes, spell points, skill levels, army and artifacts, castle garrisons and creatures for hire |
 | Heroes of Might and Magic III | *Heroes*: every player's gold and resources, and every hero's level, experience, attack, defense, spell power, knowledge, spell points, movement, army, war machines, skills, spells and backpack, and the garrisons of the towns, from a `.GM1`, `.CGM` or `.GM2` save. Works with Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+. |
 | Heroes of Might and Magic: Olden Era | *Kingdom*: every side's gold, wood, ore, gemstones, crystals, mercury and alchemical dust, and the movement, mana, experience and army of side 1's heroes, from a `.saveskirmish` file. |
@@ -1117,7 +1128,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (150)</summary>
+<summary><strong>S</strong> (152)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1230,7 +1241,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Star Wars: TIE Fighter | *Pilot*: rank, secret order, status, score and difficulty, progress in all 13 battles, combat simulator missions, and kills by craft |
 | Star Wars: Zero Company | *Campaign*: credits, Intel, the roster and field task limits, the influence in every zone, each operator's unspent focus points, the bonds between operators, and spare utility items and weapon modifications. |
 | Starbound | Add any item by name to every bag, change stack sizes, and set pixels and ancient essence. Learn techs and choose which ones to use, and learn recipes one by one or a whole list at once. A **Max crafting materials** button fills ores, bars, cloth and parts to the game's own stack size. Health, energy and food, ship level, crew and fuel, deaths and play time. |
-| StarCraft | *Players*: minerals and gas of every player, in StarCraft and Brood War. |
+| StarCraft | *Players*: minerals and gas of every player, in StarCraft and Brood War. *Campaigns*: how far you are in each campaign, from `Characters\<player>.spc`. |
+| StarCraft: Remastered | *Campaigns*: how far you are in the campaigns of StarCraft and Brood War, up to every mission open, from `<player>.spc`. |
 | Stardew Valley | Gold, Qi Gems, casino coins, Golden Walnuts, health and energy. Every villager's friendship points (shown as hearts, with a raise-everyone-to-8-hearts button). The whole backpack with stack sizes, item quality and tool levels, and on version 1.6 you can click a slot to add, swap or remove items by name: crops, materials, food, machines, weapons, rings and more. The six skills (level and XP, with the XP the next level needs) and farm details. A **Max crafting materials** button fills the crafting materials in the backpack (wood, stone, fiber, clay, ores, bars, monster loot…) to 999 and leaves quest items, minerals and artifacts alone. The professions, known cooking and crafting recipes, fish caught, minerals found and artifacts found can be added or removed by name, with a button that completes all three. Community Center bundles (shown only on a farm that took the Joja route) and mail flags. The load menu's summary file (`SaveGameInfo`) beside the save follows your edits to money, name, farm, play time and skill levels. |
 | Starfield | *Character*: credits and digipicks, with the name, level, experience, place and play time shown. *Inventory*: every carried item by name, and the count of each resource, ammo, aid, food and junk item. *Add items*: resources, ammo, medicine and food the character doesn't carry yet. |
 | Starpoint Gemini 2 | *Captain*: credits, experience, skill and perk points, reputation, and the ship's hull, troops and missiles. |
@@ -1269,6 +1281,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Supraland Six Inches Under | *Plumber*: coins, health, sword damage, critical chance and range, jumps in a row, abilities and totals. |
 | Swashbucklers: Blue vs. Grey | *Captain*: money, skill points, level-ups and totals. |
 | Sword Art Online: Fatal Bullet | *Inventory*: the quantity of every weapon, costume, accessory, bullet and material, with item names, from `SaveData.sav`. |
+| Syndicate (2012) | *Missions*: difficulty, the high score and best rank of every mission, and running totals, from `_profile`. |
 | System Shock (1994) | *Hacker*: health, energy, cyberspace integrity and difficulty. Counts of every ammo type, patch and explosive, and the version of each piece of hardware. Works for the original game and the Enhanced Edition |
 | System Shock (2023) | *Hacker*: health, energy, and how many of each item, patch and kind of ammunition you carry. |
 
@@ -1465,7 +1478,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>V</strong> (16)</summary>
+<summary><strong>V</strong> (17)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1477,6 +1490,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Vampyr | *Character*: shillings, XP to spend, health, blood, deaths and skill resets. *Consumables*, *Ammunition*, *Crafting materials* and *Scrap*: the count of every item you have carried, up to 999. From `GameSave_Slot<n>.sav`. |
 | Vengeful Guardian: Moonrider | *Moonrider*: best scores and armor colors of the first save slot. |
 | Victoria 3 | *Economy* and *Research*: the treasury, investment pool, infamy and the innovation put into each technology. Ironman saves can be edited and stay ironman. |
+| Viking: Battle for Asgard | *Player*: gold, from `Autosave`. |
 | Vikings: Wolves of Midgard | *Clan*: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, level, skill points, difficulty, village buildings and trophies, from `game_….sav`. |
 | Vintage Story | *Player*: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags, in the world's `.vcdbs` database. A **Max crafting materials** button fills the stacks of materials in either. |
 | Voices of the Void | *Base*: points, food, sleep, suit battery, the moon phase and the level of each base upgrade you have bought, from `s_<name>.sav`. *Statistics*: the lifetime totals in `data.sav` (points earned and spent, signals found and processed, servers repaired, distance, play time…). |
@@ -1489,7 +1503,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>W</strong> (51)</summary>
+<summary><strong>W</strong> (52)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1531,6 +1545,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Wolfenstein 3D | *Player*: lives, health, ammo, keys, weapon, score and difficulty. Opens Spear of Destiny saves too |
 | Workers & Resources: Soviet Republic | *Republic*: rubles, dollars and the date, from `header.bin` in the save's folder. |
 | Workshop Simulator | *Workshop*: the account balance, total money earned and orders finished. Large saves take a moment to open. |
+| World in Conflict | *Player*: your reinforcement points and tactical aid points, in World in Conflict and Soviet Assault, from `<save name>.WiCSaveGame`. |
 | World of Goo | *Levels*: the most goo balls, fewest moves and best time of every finished level. |
 | World of Horror | *Unlocks*: unlock every achievement, mystery ending, enemy, event and pantheon entry the way the game itself records them (a plain "yes" unlocks nothing), with the unlock counts, the last run's character, items and mystery board, and the settings in `save.ito`. |
 | World War Z (and Aftermath) | *Survivor*: currency, coins, account level, classes with their skills and prestige, weapons, outfits and rewards, from `user_progression.dat`. *Weapons*: weapon levels, from `user_firearms.dat`. |

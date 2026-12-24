@@ -1,0 +1,13 @@
+name = "Heroes of Annihilated Empires"
+tab = "Hero"
+accent = [120, 150, 90]
+kind = "XML"
+markers = ["/cvi_PlayerData/Aka/cvi_SinglePlayerData/Heri/SinglePlayerData_CampaignHeroInfo"]
+subtitle = '''SinglePlayerData.xml from <install folder>\Data\Dialogs. The hero's gold, level, experience, health, mana and speed at the start of each campaign mission. Close the game first.'''
+tiles = []
+
+[[tables]]
+title = "Hero"
+path = "/cvi_PlayerData/Aka/cvi_SinglePlayerData/Heri/SinglePlayerData_CampaignHeroInfo/CampaignMissions/SinglePlayerData_HeroesInfoList/*/MissionHeroes/SinglePlayerData_HeroInfo"
+names = [["#", "Mission {0}"]]
+cols = [["Gold", "/Money"], ["Level", "/Abilities/HeroVariableStorage/Level"], ["Experience", "/Abilities/HeroVariableStorage/Experience"], ["Health", "/MoreCharacter/Life"], ["Maximum mana", "/MoreCharacter/MaxMana"], ["Speed", "/MoreCharacter/Speed"]]

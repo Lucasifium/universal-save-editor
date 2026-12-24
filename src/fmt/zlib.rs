@@ -29,6 +29,11 @@ pub fn ungzip_up_to(z: &[u8], limit: usize) -> Option<Vec<u8>> {
     up_to(read::GzDecoder::new(z), z.len(), limit)
 }
 
+/// Unpacks raw deflate data, unless it holds more than `limit` bytes.
+pub fn inflate_up_to(z: &[u8], limit: usize) -> Option<Vec<u8>> {
+    up_to(read::DeflateDecoder::new(z), z.len(), limit)
+}
+
 /// Packs at `level` 0 to 9. Zlib's own default is 6.
 pub fn zlib(d: &[u8], level: u32) -> Vec<u8> {
     let mut z = write::ZlibEncoder::new(Vec::new(), Compression::new(level));
@@ -57,6 +62,8 @@ mod tests {
             assert_eq!((unzlib(&z, d.len()).as_ref(), ungzip(&g, d.len()).as_ref()), (Some(&d), Some(&d)));
             assert_eq!((unzlib(&z, d.len() - 1), unzlib(&z, d.len() + 1), ungzip(&g, d.len() + 1)), (None, None, None));
             assert_eq!((unzlib_up_to(&z, d.len() + 1).as_ref(), unzlib_up_to(&z, d.len() - 1)), (Some(&d), None));
+            let r = deflate(&d, level);
+            assert_eq!((inflate_up_to(&r, d.len()).as_ref(), inflate_up_to(&r, d.len() - 1)), (Some(&d), None));
             assert_eq!((ungzip_up_to(&g, usize::MAX).as_ref(), ungzip_up_to(&g, 3)), (Some(&d), None));
             let mut plain = Vec::new();
             read::DeflateDecoder::new(&deflate(&d, level)[..]).read_to_end(&mut plain).unwrap();

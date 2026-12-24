@@ -3315,8 +3315,8 @@ Game screen: gold, lumber and oil of every player
 Game screen: health, keys, orbs and magic
 = ゲーム画面：体力、鍵、オーブ、魔法
 
-Game screen: minerals and gas of every player, in StarCraft and Brood War
-= ゲーム画面：全プレイヤーのミネラルとガス（StarCraftとBrood War）
+Game screens: minerals and gas of every player, and how far you are in each campaign, in StarCraft and Brood War
+= ゲーム画面：全プレイヤーのミネラルとガス、各キャンペーンの進み具合（StarCraft と Brood War）
 
 Game screen: money and general's points of every player
 = ゲーム画面：全プレイヤーの資金と将軍ポイント
@@ -68801,3 +68801,129 @@ Game screen: the level reached and the difficulty of each save
 
 XIII_Save.bin from %USERPROFILE%\AppData\LocalLow\Microids\XIII. The level you have reached and the difficulty of each save. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\Microids\XIII の XIII_Save.bin。到達したレベルと各セーブの難易度。先にゲームを終了してください。
+
+Game screen: your money
+= ゲーム画面：自分の資金
+
+<save name>.sav from <install folder>\AOW\Save. Your money in the mission. Close the game first.
+= <ゲームのインストールフォルダー>\AOW\Save の <save name>.sav。ミッション中の自分の資金。先にゲームを終了してください。
+
+Game screen: food, wood, stone and gold of every player, in The Age of Kings and The Conquerors
+= ゲーム画面：全プレイヤーの食料・木・石・金（The Age of Kings と The Conquerors）
+
+<save name>.gam, .gax from <install folder>\SaveGame. Food, wood, stone and gold of every player, in The Age of Kings and The Conquerors. Close the game first.
+= <ゲームのインストールフォルダー>\SaveGame の <save name>.gam, .gax。全プレイヤーの食料・木・石・金（The Age of Kings と The Conquerors）。先にゲームを終了してください。
+
+Game screen: food, wood, stone and gold of every player
+= ゲーム画面：全プレイヤーの食料・木・石・金
+
+<save name>.aoe2spgame from %USERPROFILE%\Games\Age of Empires 2 DE\<id>\savegame. Food, wood, stone and gold of every player. Close the game first.
+= %USERPROFILE%\Games\Age of Empires 2 DE\<id>\savegame の <save name>.aoe2spgame。全プレイヤーの食料・木・石・金。先にゲームを終了してください。
+
+<save name>.RA3Campaign from %USERPROFILE%\Saved Games\Red Alert 3. Your credits and those of the other sides in a campaign mission. Close the game first.
+= %USERPROFILE%\Saved Games\Red Alert 3 の <save name>.RA3Campaign。キャンペーンミッションでの自分と他の陣営のクレジット。先にゲームを終了してください。
+
+Game screens: wood, gold, stone, food, iron and coal of every nation, and which campaign missions are open
+= ゲーム画面：全国家の木・金・石・食料・鉄・石炭、および開放されているキャンペーンミッション
+
+<save name>.sav from <install folder>\Saves. Wood, gold, stone, food, iron and coal of every nation. Close the game first.
+= <ゲームのインストールフォルダー>\Saves の <save name>.sav。全国家の木・金・石・食料・鉄・石炭。先にゲームを終了してください。
+
+Game screen: the experience of every squad
+= ゲーム画面：各部隊の経験値
+
+<mission>.sav from <install folder>\data\games\game<number>\<campaign>. The experience each squad got in its last mission. Every file is the campaign as it was before that mission. Close the game first.
+= <ゲームのインストールフォルダー>\data\games\game<number>\<campaign> の <mission>.sav。各部隊が最後のミッションで得た経験値。各ファイルはそのミッション前のキャンペーンの状態です。先にゲームを終了してください。
+
+<mission>.sav from <install folder>\data\games\Dark Conspiracy\game<number>\<campaign>. The experience each squad got in its last mission. Every file is the campaign as it was before that mission. Close the game first.
+= <ゲームのインストールフォルダー>\data\games\Dark Conspiracy\game<number>\<campaign> の <mission>.sav。各部隊が最後のミッションで得た経験値。各ファイルはそのミッション前のキャンペーンの状態です。先にゲームを終了してください。
+
+Game screen: the hero's gold, level, experience, health, mana and speed for each campaign mission
+= ゲーム画面：キャンペーン各ミッションの主人公の所持金・レベル・経験値・体力・マナ・速度
+
+SinglePlayerData.xml from <install folder>\Data\Dialogs. The hero's gold, level, experience, health, mana and speed at the start of each campaign mission. Close the game first.
+= <ゲームのインストールフォルダー>\Data\Dialogs の SinglePlayerData.xml。キャンペーン各ミッション開始時の主人公の所持金・レベル・経験値・体力・マナ・速度。先にゲームを終了してください。
+
+Game screen: difficulty, the high score and best rank of every mission, and running totals
+= ゲーム画面：難易度、各ミッションのハイスコアと最高ランク、累計
+
+_profile from Documents\Syndicate\SaveGames\default. The difficulty, the high score and best rank of every mission, and your totals. Close the game first.
+= Documents\Syndicate\SaveGames\default の _profile。難易度、各ミッションのハイスコアと最高ランク、累計。先にゲームを終了してください。
+
+Autosave from Documents\My Games\Viking\Saved Games. The gold you carry. Close the game first.
+= Documents\My Games\Viking\Saved Games の Autosave。持っている金貨。先にゲームを終了してください。
+
+Game screen: your reinforcement points and tactical aid points, in World in Conflict and Soviet Assault
+= ゲーム画面：自分の増援ポイントと戦術支援ポイント（World in Conflict と Soviet Assault）
+
+<save name>.WiCSaveGame from Documents\World in Conflict\Savegames. Your reinforcement points and tactical aid points, in World in Conflict and Soviet Assault. Saves made at the very start of a mission have none yet. Close the game first.
+= Documents\World in Conflict\Savegames の <save name>.WiCSaveGame。自分の増援ポイントと戦術支援ポイント（World in Conflict と Soviet Assault）。ミッション開始直後のセーブにはまだありません。先にゲームを終了してください。
+
+Sides
+= 陣営
+
+Rampage kills
+= ランペイジキル
+
+Grenades breached
+= ハッキングしたグレネード
+
+Penetration kills
+= 貫通キル
+
+Best rank
+= 最高ランク
+
+Reinforcement points
+= 増援ポイント
+
+Tactical aid points
+= 戦術支援ポイント
+
+Most reinforcement points
+= 増援ポイントの上限
+
+Most tactical aid points
+= 戦術支援ポイントの上限
+
+Game screen: which campaign missions are open
+= ゲーム画面：開放されているキャンペーンミッション
+
+<player>.txt from <install folder>\Players. Which campaign missions are open. Close the game first.
+= <ゲームのインストールフォルダー>\Players の <player>.txt。開放されているキャンペーンミッション。先にゲームを終了してください。
+
+Game screen: how far you are in the campaigns of StarCraft and Brood War, up to every mission open
+= ゲーム画面：StarCraft と Brood War のキャンペーンの進み具合（全ミッション開放まで）
+
+<player>.spc from Documents\StarCraft\Characters. How far you are in the campaigns of StarCraft and Brood War. Pick Every mission to open a whole campaign. Close the game first.
+= Documents\StarCraft\Characters の <player>.spc。StarCraft と Brood War のキャンペーンの進み具合。「全ミッション」を選ぶとキャンペーン全体が開放されます。先にゲームを終了してください。
+
+<player>.spc from <install folder>\Characters. How far you are in the campaigns of StarCraft and Brood War. Pick Every mission to open a whole campaign. Close the game first.
+= <ゲームのインストールフォルダー>\Characters の <player>.spc。StarCraft と Brood War のキャンペーンの進み具合。「全ミッション」を選ぶとキャンペーン全体が開放されます。先にゲームを終了してください。
+
+Not started
+= 未開始
+
+Partway
+= 途中
+
+Every mission
+= 全ミッション
+
+Terran (StarCraft)
+= テラン (StarCraft)
+
+Zerg (StarCraft)
+= ザーグ (StarCraft)
+
+Protoss (StarCraft)
+= プロトス (StarCraft)
+
+Terran (Brood War)
+= テラン (Brood War)
+
+Zerg (Brood War)
+= ザーグ (Brood War)
+
+Protoss (Brood War)
+= プロトス (Brood War)

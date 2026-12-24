@@ -1,0 +1,12 @@
+name = "Age of Empires II: The Age of Kings"
+tab = "Players"
+accent = [170, 120, 60]
+kind = "Age of Empires II save"
+markers = ["/Players"]
+subtitle = '''<save name>.gam, .gax from <install folder>\SaveGame. Food, wood, stone and gold of every player, in The Age of Kings and The Conquerors. Close the game first.'''
+tiles = []
+
+[[tables]]
+title = "Players"
+path = "/Players"
+cols = [["Food", "/Food"], ["Wood", "/Wood"], ["Stone", "/Stone"], ["Gold", "/Gold"]]

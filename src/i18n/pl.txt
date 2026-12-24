@@ -3315,8 +3315,8 @@ Game screen: gold, lumber and oil of every player
 Game screen: health, keys, orbs and magic
 = Ekran gry: zdrowie, klucze, kule i magia
 
-Game screen: minerals and gas of every player, in StarCraft and Brood War
-= Ekran gry: minerały i gaz każdego gracza, w StarCraft i Brood War
+Game screens: minerals and gas of every player, and how far you are in each campaign, in StarCraft and Brood War
+= Ekran gry: minerały i gaz każdego gracza oraz twój postęp w każdej kampanii, w StarCraft i Brood War
 
 Game screen: money and general's points of every player
 = Ekran gry: pieniądze i punkty generała każdego gracza
@@ -68803,3 +68803,129 @@ Game screen: the level reached and the difficulty of each save
 
 XIII_Save.bin from %USERPROFILE%\AppData\LocalLow\Microids\XIII. The level you have reached and the difficulty of each save. Close the game first.
 = XIII_Save.bin z %USERPROFILE%\AppData\LocalLow\Microids\XIII. Osiągnięty poziom i trudność każdego zapisu. Najpierw zamknij grę.
+
+Game screen: your money
+= Ekran gry: twoje pieniądze
+
+<save name>.sav from <install folder>\AOW\Save. Your money in the mission. Close the game first.
+= <save name>.sav z <folder gry>\AOW\Save. Twoje pieniądze w misji. Najpierw zamknij grę.
+
+Game screen: food, wood, stone and gold of every player, in The Age of Kings and The Conquerors
+= Ekran gry: żywność, drewno, kamień i złoto każdego gracza, w The Age of Kings i The Conquerors
+
+<save name>.gam, .gax from <install folder>\SaveGame. Food, wood, stone and gold of every player, in The Age of Kings and The Conquerors. Close the game first.
+= <save name>.gam, .gax z <folder gry>\SaveGame. Żywność, drewno, kamień i złoto każdego gracza, w The Age of Kings i The Conquerors. Najpierw zamknij grę.
+
+Game screen: food, wood, stone and gold of every player
+= Ekran gry: żywność, drewno, kamień i złoto każdego gracza
+
+<save name>.aoe2spgame from %USERPROFILE%\Games\Age of Empires 2 DE\<id>\savegame. Food, wood, stone and gold of every player. Close the game first.
+= <save name>.aoe2spgame z %USERPROFILE%\Games\Age of Empires 2 DE\<id>\savegame. Żywność, drewno, kamień i złoto każdego gracza. Najpierw zamknij grę.
+
+<save name>.RA3Campaign from %USERPROFILE%\Saved Games\Red Alert 3. Your credits and those of the other sides in a campaign mission. Close the game first.
+= <save name>.RA3Campaign z %USERPROFILE%\Saved Games\Red Alert 3. Twoje kredyty i kredyty pozostałych stron w misji kampanii. Najpierw zamknij grę.
+
+Game screens: wood, gold, stone, food, iron and coal of every nation, and which campaign missions are open
+= Ekran gry: drewno, złoto, kamień, żywność, żelazo i węgiel każdego narodu oraz które misje kampanii są otwarte
+
+<save name>.sav from <install folder>\Saves. Wood, gold, stone, food, iron and coal of every nation. Close the game first.
+= <save name>.sav z <folder gry>\Saves. Drewno, złoto, kamień, żywność, żelazo i węgiel każdego narodu. Najpierw zamknij grę.
+
+Game screen: the experience of every squad
+= Ekran gry: doświadczenie każdego oddziału
+
+<mission>.sav from <install folder>\data\games\game<number>\<campaign>. The experience each squad got in its last mission. Every file is the campaign as it was before that mission. Close the game first.
+= <mission>.sav z <folder gry>\data\games\game<number>\<campaign>. Doświadczenie zdobyte przez każdy oddział w jego ostatniej misji. Każdy plik to kampania w stanie sprzed danej misji. Najpierw zamknij grę.
+
+<mission>.sav from <install folder>\data\games\Dark Conspiracy\game<number>\<campaign>. The experience each squad got in its last mission. Every file is the campaign as it was before that mission. Close the game first.
+= <mission>.sav z <folder gry>\data\games\Dark Conspiracy\game<number>\<campaign>. Doświadczenie zdobyte przez każdy oddział w jego ostatniej misji. Każdy plik to kampania w stanie sprzed danej misji. Najpierw zamknij grę.
+
+Game screen: the hero's gold, level, experience, health, mana and speed for each campaign mission
+= Ekran gry: złoto, poziom, doświadczenie, zdrowie, mana i szybkość bohatera w każdej misji kampanii
+
+SinglePlayerData.xml from <install folder>\Data\Dialogs. The hero's gold, level, experience, health, mana and speed at the start of each campaign mission. Close the game first.
+= SinglePlayerData.xml z <folder gry>\Data\Dialogs. Złoto, poziom, doświadczenie, zdrowie, mana i szybkość bohatera na początku każdej misji kampanii. Najpierw zamknij grę.
+
+Game screen: difficulty, the high score and best rank of every mission, and running totals
+= Ekran gry: poziom trudności, rekord i najlepsza ranga w każdej misji oraz sumy
+
+_profile from Documents\Syndicate\SaveGames\default. The difficulty, the high score and best rank of every mission, and your totals. Close the game first.
+= _profile z Documents\Syndicate\SaveGames\default. Poziom trudności, rekord i najlepsza ranga w każdej misji oraz twoje sumy. Najpierw zamknij grę.
+
+Autosave from Documents\My Games\Viking\Saved Games. The gold you carry. Close the game first.
+= Autosave z Documents\My Games\Viking\Saved Games. Złoto, które masz przy sobie. Najpierw zamknij grę.
+
+Game screen: your reinforcement points and tactical aid points, in World in Conflict and Soviet Assault
+= Ekran gry: twoje punkty posiłków i wsparcia taktycznego, w World in Conflict i Soviet Assault
+
+<save name>.WiCSaveGame from Documents\World in Conflict\Savegames. Your reinforcement points and tactical aid points, in World in Conflict and Soviet Assault. Saves made at the very start of a mission have none yet. Close the game first.
+= <save name>.WiCSaveGame z Documents\World in Conflict\Savegames. Twoje punkty posiłków i wsparcia taktycznego, w World in Conflict i Soviet Assault. Zapisy z samego początku misji jeszcze ich nie mają. Najpierw zamknij grę.
+
+Sides
+= Strony
+
+Rampage kills
+= Zabójstwa w szale
+
+Grenades breached
+= Zhakowane granaty
+
+Penetration kills
+= Zabójstwa przez osłonę
+
+Best rank
+= Najlepsza ranga
+
+Reinforcement points
+= Punkty posiłków
+
+Tactical aid points
+= Punkty wsparcia taktycznego
+
+Most reinforcement points
+= Najwięcej punktów posiłków
+
+Most tactical aid points
+= Najwięcej punktów wsparcia taktycznego
+
+Game screen: which campaign missions are open
+= Ekran gry: które misje kampanii są otwarte
+
+<player>.txt from <install folder>\Players. Which campaign missions are open. Close the game first.
+= <player>.txt z <folder gry>\Players. Które misje kampanii są otwarte. Najpierw zamknij grę.
+
+Game screen: how far you are in the campaigns of StarCraft and Brood War, up to every mission open
+= Ekran gry: twój postęp w kampaniach StarCraft i Brood War, aż po otwarcie wszystkich misji
+
+<player>.spc from Documents\StarCraft\Characters. How far you are in the campaigns of StarCraft and Brood War. Pick Every mission to open a whole campaign. Close the game first.
+= <player>.spc z Documents\StarCraft\Characters. Twój postęp w kampaniach StarCraft i Brood War. Wybierz „Wszystkie misje”, aby otworzyć całą kampanię. Najpierw zamknij grę.
+
+<player>.spc from <install folder>\Characters. How far you are in the campaigns of StarCraft and Brood War. Pick Every mission to open a whole campaign. Close the game first.
+= <player>.spc z <folder gry>\Characters. Twój postęp w kampaniach StarCraft i Brood War. Wybierz „Wszystkie misje”, aby otworzyć całą kampanię. Najpierw zamknij grę.
+
+Not started
+= Nierozpoczęta
+
+Partway
+= W trakcie
+
+Every mission
+= Wszystkie misje
+
+Terran (StarCraft)
+= Terranie (StarCraft)
+
+Zerg (StarCraft)
+= Zergi (StarCraft)
+
+Protoss (StarCraft)
+= Protosi (StarCraft)
+
+Terran (Brood War)
+= Terranie (Brood War)
+
+Zerg (Brood War)
+= Zergi (Brood War)
+
+Protoss (Brood War)
+= Protosi (Brood War)

@@ -1,0 +1,12 @@
+name = "Cossacks: European Wars"
+tab = "Nations"
+accent = [150, 100, 60]
+kind = "Cossacks save"
+markers = ["/Nations"]
+subtitle = '''<save name>.sav from <install folder>\Saves. Wood, gold, stone, food, iron and coal of every nation. Close the game first.'''
+tiles = []
+
+[[tables]]
+title = "Nations"
+path = "/Nations"
+cols = [["Wood", "/Wood"], ["Gold", "/Gold"], ["Stone", "/Stone"], ["Food", "/Food"], ["Iron", "/Iron"], ["Coal", "/Coal"]]

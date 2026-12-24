@@ -1,0 +1,20 @@
+name = "Syndicate (2012)"
+tab = "Missions"
+accent = [70, 150, 180]
+kind = "Syndicate profile"
+markers = ["/Missions"]
+subtitle = '''_profile from Documents\Syndicate\SaveGames\default. The difficulty, the high score and best rank of every mission, and your totals. Close the game first.'''
+tiles = []
+
+[[sections]]
+title = "Difficulty"
+rows = [["Campaign", "/Difficulty/Campaign"], ["Co-op", "/Difficulty/Co-op"]]
+
+[[tables]]
+title = "Missions"
+path = "/Missions"
+cols = [["High score", "/High score"], ["Best rank", "/Best rank"]]
+
+[[sections]]
+title = "Totals"
+rows = [["Rampage kills", "/Totals/Rampage kills"], ["Executions", "/Totals/Executions"], ["Grenades breached", "/Totals/Grenades breached"], ["Penetration kills", "/Totals/Penetration kills"]]

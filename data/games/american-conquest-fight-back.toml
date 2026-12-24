@@ -1,0 +1,12 @@
+name = "American Conquest: Fight Back"
+tab = "Campaigns"
+accent = [120, 110, 60]
+kind = "American Conquest: Fight Back profile"
+markers = ["/Campaigns"]
+subtitle = '''<player>.txt from <install folder>\Players. Which campaign missions are open. Close the game first.'''
+tiles = []
+
+[[tables]]
+title = "Campaigns"
+path = "/Campaigns"
+cols = [["1", "/1"], ["2", "/2"], ["3", "/3"], ["4", "/4"]]

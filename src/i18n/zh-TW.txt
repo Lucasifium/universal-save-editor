@@ -3315,8 +3315,8 @@ Game screen: gold, lumber and oil of every player
 Game screen: health, keys, orbs and magic
 = 遊戲畫面：生命、鑰匙、寶珠和魔法
 
-Game screen: minerals and gas of every player, in StarCraft and Brood War
-= 遊戲畫面：每位玩家的晶體礦和瓦斯，適用於《星海爭霸》和《怒火燎原》
+Game screens: minerals and gas of every player, and how far you are in each campaign, in StarCraft and Brood War
+= 遊戲畫面：StarCraft 和 Brood War 中每個玩家的礦物和氣體，以及你在每個戰役中的進度
 
 Game screen: money and general's points of every player
 = 遊戲畫面：每位玩家的資金和將軍點數
@@ -68797,3 +68797,129 @@ Game screen: the level reached and the difficulty of each save
 
 XIII_Save.bin from %USERPROFILE%\AppData\LocalLow\Microids\XIII. The level you have reached and the difficulty of each save. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\Microids\XIII 中的 XIII_Save.bin。已到達的關卡和各存檔的難度。請先關閉遊戲。
+
+Game screen: your money
+= 遊戲畫面：你的資金
+
+<save name>.sav from <install folder>\AOW\Save. Your money in the mission. Close the game first.
+= <遊戲安裝資料夾>\AOW\Save 中的 <save name>.sav。任務中你的資金。請先關閉遊戲。
+
+Game screen: food, wood, stone and gold of every player, in The Age of Kings and The Conquerors
+= 遊戲畫面：The Age of Kings 和 The Conquerors 中每個玩家的食物、木材、石頭和黃金
+
+<save name>.gam, .gax from <install folder>\SaveGame. Food, wood, stone and gold of every player, in The Age of Kings and The Conquerors. Close the game first.
+= <遊戲安裝資料夾>\SaveGame 中的 <save name>.gam, .gax。The Age of Kings 和 The Conquerors 中每個玩家的食物、木材、石頭和黃金。請先關閉遊戲。
+
+Game screen: food, wood, stone and gold of every player
+= 遊戲畫面：每個玩家的食物、木材、石頭和黃金
+
+<save name>.aoe2spgame from %USERPROFILE%\Games\Age of Empires 2 DE\<id>\savegame. Food, wood, stone and gold of every player. Close the game first.
+= %USERPROFILE%\Games\Age of Empires 2 DE\<id>\savegame 中的 <save name>.aoe2spgame。每個玩家的食物、木材、石頭和黃金。請先關閉遊戲。
+
+<save name>.RA3Campaign from %USERPROFILE%\Saved Games\Red Alert 3. Your credits and those of the other sides in a campaign mission. Close the game first.
+= %USERPROFILE%\Saved Games\Red Alert 3 中的 <save name>.RA3Campaign。戰役任務中你和其他陣營的資金。請先關閉遊戲。
+
+Game screens: wood, gold, stone, food, iron and coal of every nation, and which campaign missions are open
+= 遊戲畫面：每個國家的木材、黃金、石頭、食物、鐵和煤，以及哪些戰役任務已開放
+
+<save name>.sav from <install folder>\Saves. Wood, gold, stone, food, iron and coal of every nation. Close the game first.
+= <遊戲安裝資料夾>\Saves 中的 <save name>.sav。每個國家的木材、黃金、石頭、食物、鐵和煤。請先關閉遊戲。
+
+Game screen: the experience of every squad
+= 遊戲畫面：每個小隊的經驗
+
+<mission>.sav from <install folder>\data\games\game<number>\<campaign>. The experience each squad got in its last mission. Every file is the campaign as it was before that mission. Close the game first.
+= <遊戲安裝資料夾>\data\games\game<number>\<campaign> 中的 <mission>.sav。每個小隊在上一次任務中獲得的經驗。每個檔案是該任務開始前的戰役狀態。請先關閉遊戲。
+
+<mission>.sav from <install folder>\data\games\Dark Conspiracy\game<number>\<campaign>. The experience each squad got in its last mission. Every file is the campaign as it was before that mission. Close the game first.
+= <遊戲安裝資料夾>\data\games\Dark Conspiracy\game<number>\<campaign> 中的 <mission>.sav。每個小隊在上一次任務中獲得的經驗。每個檔案是該任務開始前的戰役狀態。請先關閉遊戲。
+
+Game screen: the hero's gold, level, experience, health, mana and speed for each campaign mission
+= 遊戲畫面：每個戰役任務中英雄的金幣、等級、經驗、生命值、法力和速度
+
+SinglePlayerData.xml from <install folder>\Data\Dialogs. The hero's gold, level, experience, health, mana and speed at the start of each campaign mission. Close the game first.
+= <遊戲安裝資料夾>\Data\Dialogs 中的 SinglePlayerData.xml。每個戰役任務開始時英雄的金幣、等級、經驗、生命值、法力和速度。請先關閉遊戲。
+
+Game screen: difficulty, the high score and best rank of every mission, and running totals
+= 遊戲畫面：難度、每個任務的最高分和最佳評級，以及累計數據
+
+_profile from Documents\Syndicate\SaveGames\default. The difficulty, the high score and best rank of every mission, and your totals. Close the game first.
+= Documents\Syndicate\SaveGames\default 中的 _profile。難度、每個任務的最高分和最佳評級，以及你的累計數據。請先關閉遊戲。
+
+Autosave from Documents\My Games\Viking\Saved Games. The gold you carry. Close the game first.
+= Documents\My Games\Viking\Saved Games 中的 Autosave。你攜帶的金幣。請先關閉遊戲。
+
+Game screen: your reinforcement points and tactical aid points, in World in Conflict and Soviet Assault
+= 遊戲畫面：你在 World in Conflict 和 Soviet Assault 中的增援點數和戰術支援點數
+
+<save name>.WiCSaveGame from Documents\World in Conflict\Savegames. Your reinforcement points and tactical aid points, in World in Conflict and Soviet Assault. Saves made at the very start of a mission have none yet. Close the game first.
+= Documents\World in Conflict\Savegames 中的 <save name>.WiCSaveGame。你在 World in Conflict 和 Soviet Assault 中的增援點數和戰術支援點數。任務剛開始時的存檔還沒有這些點數。請先關閉遊戲。
+
+Sides
+= 陣營
+
+Rampage kills
+= 狂暴擊殺
+
+Grenades breached
+= 入侵的手榴彈
+
+Penetration kills
+= 穿透擊殺
+
+Best rank
+= 最佳評級
+
+Reinforcement points
+= 增援點數
+
+Tactical aid points
+= 戰術支援點數
+
+Most reinforcement points
+= 增援點數上限
+
+Most tactical aid points
+= 戰術支援點數上限
+
+Game screen: which campaign missions are open
+= 遊戲畫面：哪些戰役任務已開放
+
+<player>.txt from <install folder>\Players. Which campaign missions are open. Close the game first.
+= <遊戲安裝資料夾>\Players 中的 <player>.txt。哪些戰役任務已開放。請先關閉遊戲。
+
+Game screen: how far you are in the campaigns of StarCraft and Brood War, up to every mission open
+= 遊戲畫面：你在 StarCraft 和 Brood War 戰役中的進度，可開放全部任務
+
+<player>.spc from Documents\StarCraft\Characters. How far you are in the campaigns of StarCraft and Brood War. Pick Every mission to open a whole campaign. Close the game first.
+= Documents\StarCraft\Characters 中的 <player>.spc。你在 StarCraft 和 Brood War 戰役中的進度。選擇「全部任務」即可開放整個戰役。請先關閉遊戲。
+
+<player>.spc from <install folder>\Characters. How far you are in the campaigns of StarCraft and Brood War. Pick Every mission to open a whole campaign. Close the game first.
+= <遊戲安裝資料夾>\Characters 中的 <player>.spc。你在 StarCraft 和 Brood War 戰役中的進度。選擇「全部任務」即可開放整個戰役。請先關閉遊戲。
+
+Not started
+= 未開始
+
+Partway
+= 進行中
+
+Every mission
+= 全部任務
+
+Terran (StarCraft)
+= 人類 (StarCraft)
+
+Zerg (StarCraft)
+= 蟲族 (StarCraft)
+
+Protoss (StarCraft)
+= 神族 (StarCraft)
+
+Terran (Brood War)
+= 人類 (Brood War)
+
+Zerg (Brood War)
+= 蟲族 (Brood War)
+
+Protoss (Brood War)
+= 神族 (Brood War)

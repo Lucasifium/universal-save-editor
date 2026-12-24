@@ -3,6 +3,8 @@
 ## Unreleased
 
 - The icons on buttons now line up with their text.
+- New screens for strategy and war games: Age of Empires II (the original and the Definitive Edition), Command & Conquer: Red Alert 3, Cossacks: European Wars, World in Conflict, Ground Control and Dark Conspiracy, Act of War: Direct Action, Heroes of Annihilated Empires, Viking: Battle for Asgard and Syndicate (2012).
+- Open the campaign missions you want in American Conquest, American Conquest: Fight Back, Cossacks: European Wars, Cossacks: The Art of War, StarCraft and StarCraft: Remastered.
 - New screens for XIII (2020), Shift 87, Draugen, Corpse of Discovery, Bad Cheese, Among the Sleep, You Are Empty, Chasm: The Rift, Alone in the Dark (2024), Amnesia: A Machine for Pigs, Hell Is Us, INDUSTRIA, Kona II: Brume, N.E.R.O.: Nothing Ever Remains Obscure, South of Midnight and Wednesdays.
 - Saves from The Outer Worlds: Spacer's Choice Edition now open on The Outer Worlds screen.
 - Saves from older Unreal Engine games, such as Gears of War 4, Gears 5 and What Remains of Edith Finch, now open as values.

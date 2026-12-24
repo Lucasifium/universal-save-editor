@@ -3315,8 +3315,8 @@ Game screen: gold, lumber and oil of every player
 Game screen: health, keys, orbs and magic
 = 게임 화면: 체력, 열쇠, 오브, 마법
 
-Game screen: minerals and gas of every player, in StarCraft and Brood War
-= 게임 화면: 모든 플레이어의 광물과 가스 (스타크래프트와 브루드 워)
+Game screens: minerals and gas of every player, and how far you are in each campaign, in StarCraft and Brood War
+= 게임 화면: 모든 플레이어의 광물과 가스, 각 캠페인의 진행도 (StarCraft와 Brood War)
 
 Game screen: money and general's points of every player
 = 게임 화면: 모든 플레이어의 돈과 장군 점수
@@ -68769,3 +68769,129 @@ Game screen: the level reached and the difficulty of each save
 
 XIII_Save.bin from %USERPROFILE%\AppData\LocalLow\Microids\XIII. The level you have reached and the difficulty of each save. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\Microids\XIII의 XIII_Save.bin. 도달한 레벨과 저장별 난이도. 먼저 게임을 종료하세요.
+
+Game screen: your money
+= 게임 화면: 내 자금
+
+<save name>.sav from <install folder>\AOW\Save. Your money in the mission. Close the game first.
+= <게임 설치 폴더>\AOW\Save의 <save name>.sav. 임무 중 내 자금. 먼저 게임을 종료하세요.
+
+Game screen: food, wood, stone and gold of every player, in The Age of Kings and The Conquerors
+= 게임 화면: 모든 플레이어의 식량, 나무, 돌, 금 (The Age of Kings와 The Conquerors)
+
+<save name>.gam, .gax from <install folder>\SaveGame. Food, wood, stone and gold of every player, in The Age of Kings and The Conquerors. Close the game first.
+= <게임 설치 폴더>\SaveGame의 <save name>.gam, .gax. 모든 플레이어의 식량, 나무, 돌, 금 (The Age of Kings와 The Conquerors). 먼저 게임을 종료하세요.
+
+Game screen: food, wood, stone and gold of every player
+= 게임 화면: 모든 플레이어의 식량, 나무, 돌, 금
+
+<save name>.aoe2spgame from %USERPROFILE%\Games\Age of Empires 2 DE\<id>\savegame. Food, wood, stone and gold of every player. Close the game first.
+= %USERPROFILE%\Games\Age of Empires 2 DE\<id>\savegame의 <save name>.aoe2spgame. 모든 플레이어의 식량, 나무, 돌, 금. 먼저 게임을 종료하세요.
+
+<save name>.RA3Campaign from %USERPROFILE%\Saved Games\Red Alert 3. Your credits and those of the other sides in a campaign mission. Close the game first.
+= %USERPROFILE%\Saved Games\Red Alert 3의 <save name>.RA3Campaign. 캠페인 임무에서 나와 다른 진영의 크레디트. 먼저 게임을 종료하세요.
+
+Game screens: wood, gold, stone, food, iron and coal of every nation, and which campaign missions are open
+= 게임 화면: 모든 국가의 나무, 금, 돌, 식량, 철, 석탄, 그리고 열려 있는 캠페인 임무
+
+<save name>.sav from <install folder>\Saves. Wood, gold, stone, food, iron and coal of every nation. Close the game first.
+= <게임 설치 폴더>\Saves의 <save name>.sav. 모든 국가의 나무, 금, 돌, 식량, 철, 석탄. 먼저 게임을 종료하세요.
+
+Game screen: the experience of every squad
+= 게임 화면: 각 분대의 경험치
+
+<mission>.sav from <install folder>\data\games\game<number>\<campaign>. The experience each squad got in its last mission. Every file is the campaign as it was before that mission. Close the game first.
+= <게임 설치 폴더>\data\games\game<number>\<campaign>의 <mission>.sav. 각 분대가 마지막 임무에서 얻은 경험치. 각 파일은 그 임무 직전의 캠페인 상태입니다. 먼저 게임을 종료하세요.
+
+<mission>.sav from <install folder>\data\games\Dark Conspiracy\game<number>\<campaign>. The experience each squad got in its last mission. Every file is the campaign as it was before that mission. Close the game first.
+= <게임 설치 폴더>\data\games\Dark Conspiracy\game<number>\<campaign>의 <mission>.sav. 각 분대가 마지막 임무에서 얻은 경험치. 각 파일은 그 임무 직전의 캠페인 상태입니다. 먼저 게임을 종료하세요.
+
+Game screen: the hero's gold, level, experience, health, mana and speed for each campaign mission
+= 게임 화면: 캠페인 임무별 영웅의 금, 레벨, 경험치, 체력, 마나, 속도
+
+SinglePlayerData.xml from <install folder>\Data\Dialogs. The hero's gold, level, experience, health, mana and speed at the start of each campaign mission. Close the game first.
+= <게임 설치 폴더>\Data\Dialogs의 SinglePlayerData.xml. 캠페인 임무를 시작할 때 영웅의 금, 레벨, 경험치, 체력, 마나, 속도. 먼저 게임을 종료하세요.
+
+Game screen: difficulty, the high score and best rank of every mission, and running totals
+= 게임 화면: 난이도, 임무별 최고 점수와 최고 등급, 누적 기록
+
+_profile from Documents\Syndicate\SaveGames\default. The difficulty, the high score and best rank of every mission, and your totals. Close the game first.
+= Documents\Syndicate\SaveGames\default의 _profile. 난이도, 임무별 최고 점수와 최고 등급, 누적 기록. 먼저 게임을 종료하세요.
+
+Autosave from Documents\My Games\Viking\Saved Games. The gold you carry. Close the game first.
+= Documents\My Games\Viking\Saved Games의 Autosave. 지니고 있는 금. 먼저 게임을 종료하세요.
+
+Game screen: your reinforcement points and tactical aid points, in World in Conflict and Soviet Assault
+= 게임 화면: 내 증원 점수와 전술 지원 점수 (World in Conflict와 Soviet Assault)
+
+<save name>.WiCSaveGame from Documents\World in Conflict\Savegames. Your reinforcement points and tactical aid points, in World in Conflict and Soviet Assault. Saves made at the very start of a mission have none yet. Close the game first.
+= Documents\World in Conflict\Savegames의 <save name>.WiCSaveGame. 내 증원 점수와 전술 지원 점수 (World in Conflict와 Soviet Assault). 임무 시작 직후의 저장에는 아직 없습니다. 먼저 게임을 종료하세요.
+
+Sides
+= 진영
+
+Rampage kills
+= 광란 처치
+
+Grenades breached
+= 해킹한 수류탄
+
+Penetration kills
+= 관통 처치
+
+Best rank
+= 최고 등급
+
+Reinforcement points
+= 증원 점수
+
+Tactical aid points
+= 전술 지원 점수
+
+Most reinforcement points
+= 최대 증원 점수
+
+Most tactical aid points
+= 최대 전술 지원 점수
+
+Game screen: which campaign missions are open
+= 게임 화면: 열려 있는 캠페인 임무
+
+<player>.txt from <install folder>\Players. Which campaign missions are open. Close the game first.
+= <게임 설치 폴더>\Players의 <player>.txt. 열려 있는 캠페인 임무. 먼저 게임을 종료하세요.
+
+Game screen: how far you are in the campaigns of StarCraft and Brood War, up to every mission open
+= 게임 화면: StarCraft와 Brood War 캠페인 진행도 (모든 임무 개방까지)
+
+<player>.spc from Documents\StarCraft\Characters. How far you are in the campaigns of StarCraft and Brood War. Pick Every mission to open a whole campaign. Close the game first.
+= Documents\StarCraft\Characters의 <player>.spc. StarCraft와 Brood War 캠페인 진행도. '모든 임무'를 고르면 캠페인 전체가 열립니다. 먼저 게임을 종료하세요.
+
+<player>.spc from <install folder>\Characters. How far you are in the campaigns of StarCraft and Brood War. Pick Every mission to open a whole campaign. Close the game first.
+= <게임 설치 폴더>\Characters의 <player>.spc. StarCraft와 Brood War 캠페인 진행도. '모든 임무'를 고르면 캠페인 전체가 열립니다. 먼저 게임을 종료하세요.
+
+Not started
+= 시작 안 함
+
+Partway
+= 진행 중
+
+Every mission
+= 모든 임무
+
+Terran (StarCraft)
+= 테란 (StarCraft)
+
+Zerg (StarCraft)
+= 저그 (StarCraft)
+
+Protoss (StarCraft)
+= 프로토스 (StarCraft)
+
+Terran (Brood War)
+= 테란 (Brood War)
+
+Zerg (Brood War)
+= 저그 (Brood War)
+
+Protoss (Brood War)
+= 프로토스 (Brood War)

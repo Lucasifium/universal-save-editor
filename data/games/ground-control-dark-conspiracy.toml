@@ -1,0 +1,12 @@
+name = "Ground Control: Dark Conspiracy"
+tab = "Squads"
+accent = [120, 90, 150]
+kind = "Ground Control: Dark Conspiracy save"
+markers = ["/Squads"]
+subtitle = '''<mission>.sav from <install folder>\data\games\Dark Conspiracy\game<number>\<campaign>. The experience each squad got in its last mission. Every file is the campaign as it was before that mission. Close the game first.'''
+tiles = []
+
+[[tables]]
+title = "Squads"
+path = "/Squads"
+cols = [["Unit", "/Unit"], ["Missions", "/Missions"], ["Experience", "/Experience"]]

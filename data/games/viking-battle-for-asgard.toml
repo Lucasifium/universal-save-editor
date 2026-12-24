@@ -1,0 +1,11 @@
+name = "Viking: Battle for Asgard"
+tab = "Player"
+accent = [130, 60, 50]
+kind = "Viking: Battle for Asgard save"
+markers = ["/Gold"]
+subtitle = '''Autosave from Documents\My Games\Viking\Saved Games. The gold you carry. Close the game first.'''
+tiles = [["Gold", "/Gold"]]
+
+[[sections]]
+title = "Player"
+rows = [["Gold", "/Gold"]]

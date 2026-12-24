@@ -1,0 +1,11 @@
+name = "StarCraft: Remastered"
+tab = "Campaigns"
+accent = [70, 120, 190]
+kind = "StarCraft: Remastered profile"
+markers = ["/Campaigns"]
+subtitle = '''<player>.spc from Documents\StarCraft\Characters. How far you are in the campaigns of StarCraft and Brood War. Pick Every mission to open a whole campaign. Close the game first.'''
+tiles = []
+
+[[sections]]
+title = "Campaigns"
+rows = [["Terran (StarCraft)", "/Campaigns/Terran (StarCraft)"], ["Zerg (StarCraft)", "/Campaigns/Zerg (StarCraft)"], ["Protoss (StarCraft)", "/Campaigns/Protoss (StarCraft)"], ["Terran (Brood War)", "/Campaigns/Terran (Brood War)"], ["Zerg (Brood War)", "/Campaigns/Zerg (Brood War)"], ["Protoss (Brood War)", "/Campaigns/Protoss (Brood War)"]]

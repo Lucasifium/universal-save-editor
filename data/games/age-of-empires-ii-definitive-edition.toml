@@ -1,0 +1,12 @@
+name = "Age of Empires II: Definitive Edition"
+tab = "Players"
+accent = [190, 140, 70]
+kind = "Age of Empires II: Definitive Edition save"
+markers = ["/Players"]
+subtitle = '''<save name>.aoe2spgame from %USERPROFILE%\Games\Age of Empires 2 DE\<id>\savegame. Food, wood, stone and gold of every player. Close the game first.'''
+tiles = []
+
+[[tables]]
+title = "Players"
+path = "/Players"
+cols = [["Food", "/Food"], ["Wood", "/Wood"], ["Stone", "/Stone"], ["Gold", "/Gold"]]

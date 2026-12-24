@@ -677,6 +677,12 @@ impl Backend for XmlBackend {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
+        if let Leaf::Text { start, end, .. } = self.leaves[leaf] {
+            let kept = &self.raw[start as usize..end as usize];
+            if std::str::from_utf8(kept).is_err() || kept.iter().any(|c| c.is_ascii_control() && !c.is_ascii_whitespace()) {
+                return Err("this text holds characters the editor can't write".into());
+            }
+        }
         if matches!(self.leaves[leaf], Leaf::Member(_)) && !v.is_boolean() {
             return Err("this is on or off".into());
         }

@@ -1,0 +1,11 @@
+name = "Act of War: Direct Action"
+tab = "Campaign"
+accent = [150, 130, 80]
+kind = "Act of War save"
+markers = ["/Money"]
+subtitle = '''<save name>.sav from <install folder>\AOW\Save. Your money in the mission. Close the game first.'''
+tiles = [["Money", "/Money"]]
+
+[[sections]]
+title = "Your side"
+rows = [["Money", "/Money"]]
