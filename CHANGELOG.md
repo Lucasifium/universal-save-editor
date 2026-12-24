@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The icons on buttons now line up with their text.
+
 ## 0.9.18
 
 > Saving fixes, about 90 more games, Crimson Desert

@@ -199,9 +199,12 @@ pub fn icon_text_colored(ui: &Ui, has_icons: bool, icon: &str, text: &str, color
     }
     let font = egui::TextStyle::Button.resolve(ui.style());
     let mut job = egui::text::LayoutJob::default();
-    job.append(icon, 0.0, egui::TextFormat::simple(egui::FontId::new(font.size - 1.0, theme::icons_family()), color));
+    // The two fonts have different line heights: centre each in the line, or the icon sits
+    // at the bottom of it, below the words.
+    let part = |font| egui::TextFormat { valign: egui::Align::Center, ..egui::TextFormat::simple(font, color) };
+    job.append(icon, 0.0, part(egui::FontId::new(font.size - 1.0, theme::icons_family())));
     if !text.is_empty() {
-        job.append(text, 6.0, egui::TextFormat::simple(font, color));
+        job.append(text, 6.0, part(font));
     }
     job.into()
 }
