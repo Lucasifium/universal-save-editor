@@ -69,4 +69,9 @@ pub(crate) mod tests {
         assert!(memchr::memmem::find(&out, b"health 150").is_some());
         assert_eq!(parse(&out).unwrap().view.pointer("/Player/Health"), Some(&150.into()));
     }
+
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

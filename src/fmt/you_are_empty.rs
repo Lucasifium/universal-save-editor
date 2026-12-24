@@ -102,4 +102,9 @@ pub(crate) mod tests {
         assert_eq!(out.view.pointer("/Ammunition/Mauser"), Some(&45.into()));
         assert_eq!(out.view.pointer("/Player/Health").and_then(Value::as_f64), Some(100.0));
     }
+
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }
