@@ -68736,3 +68736,78 @@ Game screen: health, armor and spare rounds
 
 Save<N>.ds2gsf from Documents\My Games\YaE\savegames. Health, armor and the spare rounds for each weapon. Close the game first.
 = Save<N>.ds2gsf da Documents\My Games\YaE\savegames. Salute, armatura e le munizioni di riserva di ogni arma. Chiudi prima il gioco.
+
+Game screen: the level, the checkpoint and the checkpoints reached
+= Schermata di gioco: livello, checkpoint e checkpoint raggiunti
+
+profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from, and the checkpoints reached. Close the game first.
+= profile.json da %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. Il livello e il checkpoint da cui continui e i checkpoint raggiunti. Chiudi prima il gioco.
+
+Continue from
+= Continua da
+
+Checkpoints reached
+= Checkpoint raggiunti
+
+Game screen: the level you are on and the phones found
+= Schermata di gioco: livello attuale e telefoni trovati
+
+slot1.sav from %LOCALAPPDATA%\BadCheese\Saved\SaveGames. The level you are on and the phones found. Close the game first.
+= slot1.sav da %LOCALAPPDATA%\BadCheese\Saved\SaveGames. Il livello in cui sei e i telefoni trovati. Chiudi prima il gioco.
+
+Phones found
+= Telefoni trovati
+
+Phone A
+= Telefono A
+
+Phone B
+= Telefono B
+
+Phone C
+= Telefono C
+
+Phone D
+= Telefono D
+
+Game screen: suit, boosts and the world
+= Schermata di gioco: tuta, spinte e mondo
+
+CorpseOfDiscovery_DataSaveData.dbz from the game folder. Suit, boosts and the world you are on. Close the game first.
+= CorpseOfDiscovery_DataSaveData.dbz da the game folder. La tuta, le spinte e il mondo in cui sei. Chiudi prima il gioco.
+
+Boosts
+= Spinte
+
+Game screen: journal pages and map drawings
+= Schermata di gioco: pagine del diario e disegni della mappa
+
+SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings. Close the game first.
+= SaveGame.sav da %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Le pagine del diario e i disegni della mappa. Chiudi prima il gioco.
+
+Journal
+= Diario
+
+Journal pages
+= Pagine del diario
+
+Mine map
+= Mappa della miniera
+
+Game screen: anomalies seen and whether the game is finished
+= Schermata di gioco: anomalie viste e gioco finito
+
+Slot <n>.save from %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves. The anomalies you have seen and whether the game is finished. Close the game first.
+= Slot <n>.save da %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves. Le anomalie che hai visto e se il gioco è finito. Chiudi prima il gioco.
+
+Anomalies
+= Anomalie
+
+Anomalies seen
+= Anomalie viste
+
+Game screen: the level reached and the difficulty of each save
+= Schermata di gioco: livello raggiunto e difficoltà di ogni salvataggio
+
+XIII_Save.bin from %USERPROFILE%\AppData\LocalLow\Microids\XIII. The level you have reached and the difficulty of each save. Close the game first.
+= XIII_Save.bin da %USERPROFILE%\AppData\LocalLow\Microids\XIII. Il livello raggiunto e la difficoltà di ogni salvataggio. Chiudi prima il gioco.

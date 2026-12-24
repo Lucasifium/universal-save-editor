@@ -1,0 +1,82 @@
+name = "Among the Sleep"
+tab = "Progress"
+accent = [120, 90, 160]
+kind = "JSON (relaxed)"
+markers = ["/gameProgress/currentCheckpoint", "/gameProgress/reachedCheckpoints"]
+subtitle = '''profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from, and the checkpoints reached. Close the game first.'''
+
+[[sections]]
+title = "Continue from"
+rows = [
+    ["Level", "/gameProgress/currentLevel"],
+    ["Checkpoint", "/gameProgress/currentCheckpoint"],
+]
+
+[[lists]]
+title = "Checkpoints reached"
+path = "/gameProgress/reachedCheckpoints"
+shape = "ids"
+free = ["Level00KidRoom", "Level01FirstFloorStairs", "Level01Hallway", "Level01MotherBedroom", "Level02NearSeesaw", "Level02Shed", "Level02NearSmallSlide", "Level03LeftWingStart", "Level03LeftWingMid", "Level03LeftWingEnd", "Level03RightWingStart", "Level03Well", "Level03HydaIsland", "Level03RightWingEnd", "Level03LibraryStart", "Level03LibraryEnd", "Level04AfterFirstEndlessDrawer", "Level04PostIntroRoom1", "Level04MoonKeyRoom", "Level04AfterEndlessDrawer", "Level04AfterKitchen", "Level06Hub"]
+names = [
+    ["Level00KidRoom", "Level 00 Kid Room"],
+    ["Level01FirstFloorStairs", "Level 01 First Floor Stairs"],
+    ["Level01Hallway", "Level 01 Hallway"],
+    ["Level01MotherBedroom", "Level 01 Mother Bedroom"],
+    ["Level02NearSeesaw", "Level 02 Near Seesaw"],
+    ["Level02Shed", "Level 02 Shed"],
+    ["Level02NearSmallSlide", "Level 02 Near Small Slide"],
+    ["Level03LeftWingStart", "Level 03 Left Wing Start"],
+    ["Level03LeftWingMid", "Level 03 Left Wing Mid"],
+    ["Level03LeftWingEnd", "Level 03 Left Wing End"],
+    ["Level03RightWingStart", "Level 03 Right Wing Start"],
+    ["Level03Well", "Level 03 Well"],
+    ["Level03HydaIsland", "Level 03 Hyda Island"],
+    ["Level03RightWingEnd", "Level 03 Right Wing End"],
+    ["Level03LibraryStart", "Level 03 Library Start"],
+    ["Level03LibraryEnd", "Level 03 Library End"],
+    ["Level04AfterFirstEndlessDrawer", "Level 04 After First Endless Drawer"],
+    ["Level04PostIntroRoom1", "Level 04 Post Intro Room 1"],
+    ["Level04MoonKeyRoom", "Level 04 Moon Key Room"],
+    ["Level04AfterEndlessDrawer", "Level 04 After Endless Drawer"],
+    ["Level04AfterKitchen", "Level 04 After Kitchen"],
+    ["Level06Hub", "Level 06 Hub"],
+]
+
+[[picks]]
+at = ["/gameProgress/currentCheckpoint"]
+names = [
+    ["Level00KidRoom", "Level 00 Kid Room"],
+    ["Level01FirstFloorStairs", "Level 01 First Floor Stairs"],
+    ["Level01Hallway", "Level 01 Hallway"],
+    ["Level01MotherBedroom", "Level 01 Mother Bedroom"],
+    ["Level02NearSeesaw", "Level 02 Near Seesaw"],
+    ["Level02Shed", "Level 02 Shed"],
+    ["Level02NearSmallSlide", "Level 02 Near Small Slide"],
+    ["Level03LeftWingStart", "Level 03 Left Wing Start"],
+    ["Level03LeftWingMid", "Level 03 Left Wing Mid"],
+    ["Level03LeftWingEnd", "Level 03 Left Wing End"],
+    ["Level03RightWingStart", "Level 03 Right Wing Start"],
+    ["Level03Well", "Level 03 Well"],
+    ["Level03HydaIsland", "Level 03 Hyda Island"],
+    ["Level03RightWingEnd", "Level 03 Right Wing End"],
+    ["Level03LibraryStart", "Level 03 Library Start"],
+    ["Level03LibraryEnd", "Level 03 Library End"],
+    ["Level04AfterFirstEndlessDrawer", "Level 04 After First Endless Drawer"],
+    ["Level04PostIntroRoom1", "Level 04 Post Intro Room 1"],
+    ["Level04MoonKeyRoom", "Level 04 Moon Key Room"],
+    ["Level04AfterEndlessDrawer", "Level 04 After Endless Drawer"],
+    ["Level04AfterKitchen", "Level 04 After Kitchen"],
+    ["Level06Hub", "Level 06 Hub"],
+]
+
+[[picks]]
+at = ["/gameProgress/currentLevel"]
+names = [
+    ["Level00", "Level 00"],
+    ["Level01", "Level 01"],
+    ["LevelHub", "Level Hub"],
+    ["Level02", "Level 02"],
+    ["Level03", "Level 03"],
+    ["Level04", "Level 04"],
+    ["Level06Pre", "Level 06 Pre"],
+]

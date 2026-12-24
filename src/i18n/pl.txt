@@ -68734,3 +68734,78 @@ Game screen: health, armor and spare rounds
 
 Save<N>.ds2gsf from Documents\My Games\YaE\savegames. Health, armor and the spare rounds for each weapon. Close the game first.
 = Save<N>.ds2gsf z Documents\My Games\YaE\savegames. Zdrowie, pancerz i zapas amunicji do każdej broni. Najpierw zamknij grę.
+
+Game screen: the level, the checkpoint and the checkpoints reached
+= Ekran gry: poziom, punkt kontrolny i osiągnięte punkty
+
+profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from, and the checkpoints reached. Close the game first.
+= profile.json z %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. Poziom i punkt kontrolny, od którego grasz dalej, oraz osiągnięte punkty. Najpierw zamknij grę.
+
+Continue from
+= Kontynuuj od
+
+Checkpoints reached
+= Osiągnięte punkty kontrolne
+
+Game screen: the level you are on and the phones found
+= Ekran gry: bieżący poziom i znalezione telefony
+
+slot1.sav from %LOCALAPPDATA%\BadCheese\Saved\SaveGames. The level you are on and the phones found. Close the game first.
+= slot1.sav z %LOCALAPPDATA%\BadCheese\Saved\SaveGames. Poziom, na którym jesteś, i znalezione telefony. Najpierw zamknij grę.
+
+Phones found
+= Znalezione telefony
+
+Phone A
+= Telefon A
+
+Phone B
+= Telefon B
+
+Phone C
+= Telefon C
+
+Phone D
+= Telefon D
+
+Game screen: suit, boosts and the world
+= Ekran gry: skafander, dopalacze i świat
+
+CorpseOfDiscovery_DataSaveData.dbz from the game folder. Suit, boosts and the world you are on. Close the game first.
+= CorpseOfDiscovery_DataSaveData.dbz z the game folder. Skafander, dopalacze i świat, w którym jesteś. Najpierw zamknij grę.
+
+Boosts
+= Dopalacze
+
+Game screen: journal pages and map drawings
+= Ekran gry: strony dziennika i rysunki na mapie
+
+SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings. Close the game first.
+= SaveGame.sav z %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Strony dziennika i rysunki na mapie. Najpierw zamknij grę.
+
+Journal
+= Dziennik
+
+Journal pages
+= Strony dziennika
+
+Mine map
+= Mapa kopalni
+
+Game screen: anomalies seen and whether the game is finished
+= Ekran gry: zauważone anomalie i ukończenie gry
+
+Slot <n>.save from %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves. The anomalies you have seen and whether the game is finished. Close the game first.
+= Slot <n>.save z %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves. Zauważone anomalie i to, czy gra jest ukończona. Najpierw zamknij grę.
+
+Anomalies
+= Anomalie
+
+Anomalies seen
+= Zauważone anomalie
+
+Game screen: the level reached and the difficulty of each save
+= Ekran gry: osiągnięty poziom i trudność każdego zapisu
+
+XIII_Save.bin from %USERPROFILE%\AppData\LocalLow\Microids\XIII. The level you have reached and the difficulty of each save. Close the game first.
+= XIII_Save.bin z %USERPROFILE%\AppData\LocalLow\Microids\XIII. Osiągnięty poziom i trudność każdego zapisu. Najpierw zamknij grę.

@@ -59,6 +59,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Amnesia: Rebirth | *Items*: the amount of everything Tasi carries, such as matchbooks, oil and laudanum. |
 | Amnesia: The Bunker | *Henri*: health, generator fuel, and the amount of everything in your bag, ammunition included. |
 | Amnesia: The Dark Descent | *Daniel*: health, sanity, lamp oil and tinderboxes. |
+| Among the Sleep | *Progress*: the level and checkpoint you continue from, and the checkpoints reached, from `profile.json`. |
 | Anachronox | *Party*: money and how many HealGreases, Glodents and throwing supplies you carry, with the other items shown |
 | Ancestors: The Humankind Odyssey | *Clan*: neuronal energy, and the health, energy and stamina of every clan member. |
 | Anno 1404 | *Company*: gold, honour and the goods on each of your islands, with or without Venice. |
@@ -110,6 +111,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
+| Bad Cheese | *Progress*: the level you are on and the phones found, from `slot1.sav`. |
 | Bad North | *Campaign*: coins, the turn, and the upgrades of each commander. |
 | Balatro | Money, ante, hands and discards, the current round, and poker hand levels. Every playing card's rank, suit, enhancement, edition and seal, one card at a time or for a whole suit at once, and each joker's edition, stickers and price. Runs played with Steamodded or a big-number mod open too. `profile.jkr` holds career totals, best runs and each deck's runs and wins per stake. `meta.jkr` lets you tick or untick what is unlocked, discovered and seen, or unlock and discover everything in one go. |
 | Baldur's Gate (1998) | Party gold and reputation, and each party member's experience, hit points, levels, abilities, alignment and item stacks or charges (`BALDUR.gam`). Tales of the Sword Coast saves open too |
@@ -239,6 +241,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Cookie Clicker | *Bakery*: cookies in the bank and baked, counters, ascensions and the number of every building. Paste in the text from Options > Export save. |
 | Coral Island | *Farm*: coins, merits, stamina, health, masteries, friendships and the items in the backpack. |
 | Core Keeper | *Character*: click a slot to add, swap or remove an item by name, in the backpack and in all three equipment sets. Skill levels, talents, Ancient Coins and the character type. Repair everything and Max crafting materials buttons. |
+| Corpse of Discovery | *Explorer*: suit, boosts and the world you are on, from `CorpseOfDiscovery_DataSaveData.dbz`. |
 | Costume Quest | *Party*: candy, experience, battle stamps, costume patterns and costume pieces. |
 | Costume Quest 2 | *Party*: candy, experience, costume patterns, pieces and upgrades. |
 | Crash Bandicoot N. Sane Trilogy | *Player*: lives in all three games. For Crash 3 also *Super powers* and *Levels*: every gem, and a better relic where you have one. The totals and the completion follow |
@@ -367,6 +370,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dragon's Dogma: Dark Arisen | *Arisen*: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience. The main pawn's level, experience, health, stamina, base stats and vocations. Item counts by name in the Arisen's and the main pawn's inventories and in storage. An item count changes only where the save holds that item. |
 | Drakensang: River of Time | *Heroes*: each hero's level, adventure points (earned and to spend), life, endurance, astral energy, the eight attributes and every talent, with the party slot to tell your party from the cutscene copies, in `savegame.dsa`. |
 | Drakensang: The Dark Eye | *Heroes*: each hero's level, adventure points (earned and to spend), life, endurance, astral energy, the eight attributes and every talent, with the party slot to tell your party from the cutscene copies, in `savegame.dsa`. |
+| Draugen | *Journal*: journal pages and map drawings, from `SaveGame.sav`. |
 | DreamWorks Dragons Dawn of New Riders | *Scribbler*: extra hearts, resources, and the axe, hammer and sword levels. |
 | DREDGE | *Angler*: funds, hull tier, sanity and the catch counts (rod, nets, crabs, aberrations, relics), from `dredge-save0.bin`. |
 | Drive Beyond Horizons | *Rules*: the rules of the run: loot, zombies, rust, wear and damage. |
@@ -1152,6 +1156,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Shadowrun: Hong Kong | *Latest point*: the scene, your runner and their nuyen. *Attribute points*: the points put into Body, Quickness, Strength, Charisma, Intelligence and Willpower, from 0 to 8. *Earlier points*: the same for every point the game can go back to. From `<save id>.sav`. |
 | Shape of Dreams | *Traveler*: stardust, spent stardust, completed reveries, preferred traveler and difficulty, from `r_profile<id>.json`. Mastery level, mastery points and the record of every traveler, from `r_stats<id>.json`. |
 | Shenmue III | *Ryo*: money and training experience. |
+| Shift 87 | *Anomalies*: the anomalies you have seen and whether the game is finished, from `Slot <n>.save`. |
 | Shining Resonance Refrain | *Party*: money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button. |
 | Shovel Knight: Treasure Trove | *Slots*: the name, gold, health upgrades, magic upgrades and deaths of the first ten save slots, and the gems of Shovel Knight Showdown. |
 | Shred a Billion | *Progress*: money, gold bars, level, experience and skill points. |
@@ -1569,6 +1574,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
+| XIII (2020) | *Progress*: the level you have reached and the difficulty of each save, from `XIII_Save.bin`. |
 | Yaga | *Ivan*: kopeks, body parts, bad luck, experience, body, mind and fate bonus, reputation, and the count of every ore, enhancement and magic item. |
 | Yakuza 0 | *Kiryu & Majima*: both characters' money (up to ¥10 trillion) and CP, the uncollected real estate and cabaret takings, and the difficulty. Add items, weapons, gear, fishing rods, darts and pocket circuit parts for either of them, fill up the workshop's crafting materials, and raise your hostesses' experience. |
 | Yakuza 3 Remastered | *Kiryu*: money, the hostess club's money and his experience. |

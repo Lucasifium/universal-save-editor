@@ -68731,3 +68731,78 @@ Game screen: health, armor and spare rounds
 
 Save<N>.ds2gsf from Documents\My Games\YaE\savegames. Health, armor and the spare rounds for each weapon. Close the game first.
 = Save<N>.ds2gsf dans Documents\My Games\YaE\savegames. Santé, armure et les munitions de réserve de chaque arme. Fermez d'abord le jeu.
+
+Game screen: the level, the checkpoint and the checkpoints reached
+= Écran de jeu : niveau, point de contrôle et points atteints
+
+profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from, and the checkpoints reached. Close the game first.
+= profile.json dans %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. Le niveau et le point de contrôle de reprise, et les points atteints. Fermez d'abord le jeu.
+
+Continue from
+= Reprendre à
+
+Checkpoints reached
+= Points de contrôle atteints
+
+Game screen: the level you are on and the phones found
+= Écran de jeu : niveau en cours et téléphones trouvés
+
+slot1.sav from %LOCALAPPDATA%\BadCheese\Saved\SaveGames. The level you are on and the phones found. Close the game first.
+= slot1.sav dans %LOCALAPPDATA%\BadCheese\Saved\SaveGames. Le niveau en cours et les téléphones trouvés. Fermez d'abord le jeu.
+
+Phones found
+= Téléphones trouvés
+
+Phone A
+= Téléphone A
+
+Phone B
+= Téléphone B
+
+Phone C
+= Téléphone C
+
+Phone D
+= Téléphone D
+
+Game screen: suit, boosts and the world
+= Écran de jeu : combinaison, propulsions et monde
+
+CorpseOfDiscovery_DataSaveData.dbz from the game folder. Suit, boosts and the world you are on. Close the game first.
+= CorpseOfDiscovery_DataSaveData.dbz dans the game folder. La combinaison, les propulsions et le monde en cours. Fermez d'abord le jeu.
+
+Boosts
+= Propulsions
+
+Game screen: journal pages and map drawings
+= Écran de jeu : pages du journal et dessins de la carte
+
+SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings. Close the game first.
+= SaveGame.sav dans %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Les pages du journal et les dessins de la carte. Fermez d'abord le jeu.
+
+Journal
+= Journal
+
+Journal pages
+= Pages du journal
+
+Mine map
+= Carte de la mine
+
+Game screen: anomalies seen and whether the game is finished
+= Écran de jeu : anomalies vues et jeu terminé
+
+Slot <n>.save from %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves. The anomalies you have seen and whether the game is finished. Close the game first.
+= Slot <n>.save dans %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves. Les anomalies vues et la fin du jeu. Fermez d'abord le jeu.
+
+Anomalies
+= Anomalies
+
+Anomalies seen
+= Anomalies vues
+
+Game screen: the level reached and the difficulty of each save
+= Écran de jeu : niveau atteint et difficulté de chaque sauvegarde
+
+XIII_Save.bin from %USERPROFILE%\AppData\LocalLow\Microids\XIII. The level you have reached and the difficulty of each save. Close the game first.
+= XIII_Save.bin dans %USERPROFILE%\AppData\LocalLow\Microids\XIII. Le niveau atteint et la difficulté de chaque sauvegarde. Fermez d'abord le jeu.

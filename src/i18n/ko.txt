@@ -68700,3 +68700,78 @@ Game screen: health, armor and spare rounds
 
 Save<N>.ds2gsf from Documents\My Games\YaE\savegames. Health, armor and the spare rounds for each weapon. Close the game first.
 = Documents\My Games\YaE\savegames의 Save<N>.ds2gsf. 체력, 방어구, 무기별 예비 탄약. 먼저 게임을 종료하세요.
+
+Game screen: the level, the checkpoint and the checkpoints reached
+= 게임 화면: 레벨, 체크포인트, 도달한 체크포인트
+
+profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from, and the checkpoints reached. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep의 profile.json. 이어할 레벨과 체크포인트, 도달한 체크포인트. 먼저 게임을 종료하세요.
+
+Continue from
+= 이어하기 위치
+
+Checkpoints reached
+= 도달한 체크포인트
+
+Game screen: the level you are on and the phones found
+= 게임 화면: 현재 레벨과 찾은 전화기
+
+slot1.sav from %LOCALAPPDATA%\BadCheese\Saved\SaveGames. The level you are on and the phones found. Close the game first.
+= %LOCALAPPDATA%\BadCheese\Saved\SaveGames의 slot1.sav. 현재 레벨과 찾은 전화기. 먼저 게임을 종료하세요.
+
+Phones found
+= 찾은 전화기
+
+Phone A
+= 전화기 A
+
+Phone B
+= 전화기 B
+
+Phone C
+= 전화기 C
+
+Phone D
+= 전화기 D
+
+Game screen: suit, boosts and the world
+= 게임 화면: 슈트, 부스트, 월드
+
+CorpseOfDiscovery_DataSaveData.dbz from the game folder. Suit, boosts and the world you are on. Close the game first.
+= the game folder의 CorpseOfDiscovery_DataSaveData.dbz. 슈트, 부스트, 현재 월드. 먼저 게임을 종료하세요.
+
+Boosts
+= 부스트
+
+Game screen: journal pages and map drawings
+= 게임 화면: 일지 페이지와 지도 그림
+
+SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings. Close the game first.
+= %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>의 SaveGame.sav. 일지 페이지와 지도 그림. 먼저 게임을 종료하세요.
+
+Journal
+= 일지
+
+Journal pages
+= 일지 페이지
+
+Mine map
+= 광산 지도
+
+Game screen: anomalies seen and whether the game is finished
+= 게임 화면: 목격한 이상 현상과 클리어 여부
+
+Slot <n>.save from %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves. The anomalies you have seen and whether the game is finished. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves의 Slot <n>.save. 목격한 이상 현상과 클리어 여부. 먼저 게임을 종료하세요.
+
+Anomalies
+= 이상 현상
+
+Anomalies seen
+= 목격한 이상 현상
+
+Game screen: the level reached and the difficulty of each save
+= 게임 화면: 도달한 레벨과 저장별 난이도
+
+XIII_Save.bin from %USERPROFILE%\AppData\LocalLow\Microids\XIII. The level you have reached and the difficulty of each save. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Microids\XIII의 XIII_Save.bin. 도달한 레벨과 저장별 난이도. 먼저 게임을 종료하세요.

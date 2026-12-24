@@ -68728,3 +68728,78 @@ Game screen: health, armor and spare rounds
 
 Save<N>.ds2gsf from Documents\My Games\YaE\savegames. Health, armor and the spare rounds for each weapon. Close the game first.
 = Documents\My Games\YaE\savegames 中的 Save<N>.ds2gsf。生命值、護甲和每件武器的備用彈藥。請先關閉遊戲。
+
+Game screen: the level, the checkpoint and the checkpoints reached
+= 遊戲畫面：關卡、檢查點和已到達的檢查點
+
+profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from, and the checkpoints reached. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep 中的 profile.json。繼續遊戲的關卡和檢查點，以及已到達的檢查點。請先關閉遊戲。
+
+Continue from
+= 繼續位置
+
+Checkpoints reached
+= 已到達的檢查點
+
+Game screen: the level you are on and the phones found
+= 遊戲畫面：目前關卡和已找到的電話
+
+slot1.sav from %LOCALAPPDATA%\BadCheese\Saved\SaveGames. The level you are on and the phones found. Close the game first.
+= %LOCALAPPDATA%\BadCheese\Saved\SaveGames 中的 slot1.sav。所在關卡和已找到的電話。請先關閉遊戲。
+
+Phones found
+= 已找到的電話
+
+Phone A
+= 電話 A
+
+Phone B
+= 電話 B
+
+Phone C
+= 電話 C
+
+Phone D
+= 電話 D
+
+Game screen: suit, boosts and the world
+= 遊戲畫面：太空衣、推進和世界
+
+CorpseOfDiscovery_DataSaveData.dbz from the game folder. Suit, boosts and the world you are on. Close the game first.
+= the game folder 中的 CorpseOfDiscovery_DataSaveData.dbz。太空衣、推進和目前世界。請先關閉遊戲。
+
+Boosts
+= 推進
+
+Game screen: journal pages and map drawings
+= 遊戲畫面：日記頁和地圖繪圖
+
+SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings. Close the game first.
+= %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n> 中的 SaveGame.sav。日記頁和地圖繪圖。請先關閉遊戲。
+
+Journal
+= 日記
+
+Journal pages
+= 日記頁
+
+Mine map
+= 礦坑地圖
+
+Game screen: anomalies seen and whether the game is finished
+= 遊戲畫面：已見過的異常和是否通關
+
+Slot <n>.save from %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves. The anomalies you have seen and whether the game is finished. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves 中的 Slot <n>.save。已見過的異常以及是否通關。請先關閉遊戲。
+
+Anomalies
+= 異常
+
+Anomalies seen
+= 已見過的異常
+
+Game screen: the level reached and the difficulty of each save
+= 遊戲畫面：已到達的關卡和各存檔難度
+
+XIII_Save.bin from %USERPROFILE%\AppData\LocalLow\Microids\XIII. The level you have reached and the difficulty of each save. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Microids\XIII 中的 XIII_Save.bin。已到達的關卡和各存檔的難度。請先關閉遊戲。

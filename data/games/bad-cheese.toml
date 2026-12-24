@@ -1,0 +1,22 @@
+name = "Bad Cheese"
+tab = "Progress"
+accent = [210, 170, 40]
+kind = "Unreal Engine save (BP_SaveGame_C)"
+markers = ["/CurrentLevelIndex", "/SteamboatInformation", "/KitchenInformation"]
+subtitle = '''slot1.sav from %LOCALAPPDATA%\BadCheese\Saved\SaveGames. The level you are on and the phones found. Close the game first.'''
+tiles = [["Level", "/CurrentLevelIndex"]]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Level", "/CurrentLevelIndex"],
+]
+
+[[sections]]
+title = "Phones found"
+rows = [
+    ["Phone A", "/ScaryTimeInformation1/PhoneAFound_4_4E21A3B54969F69ACCF4188B231BA9BA"],
+    ["Phone B", "/ScaryTimeInformation1/PhoneBFound_5_85A9BDA04BECD3A71FB86F9A4C66AE89"],
+    ["Phone C", "/ScaryTimeInformation1/PhoneCFound_6_DD69354F409A6BA367CC709BF520BC5D"],
+    ["Phone D", "/ScaryTimeInformation1/PhoneDFound_7_5415B4A24DC297F8ACAFFA92C73A182A"],
+]

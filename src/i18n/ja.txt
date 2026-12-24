@@ -68732,3 +68732,78 @@ Game screen: health, armor and spare rounds
 
 Save<N>.ds2gsf from Documents\My Games\YaE\savegames. Health, armor and the spare rounds for each weapon. Close the game first.
 = Documents\My Games\YaE\savegames の Save<N>.ds2gsf。体力、アーマー、各武器の予備弾薬。先にゲームを終了してください。
+
+Game screen: the level, the checkpoint and the checkpoints reached
+= ゲーム画面: レベル、チェックポイント、到達したチェックポイント
+
+profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from, and the checkpoints reached. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep の profile.json。再開するレベルとチェックポイント、到達したチェックポイント。先にゲームを終了してください。
+
+Continue from
+= 再開地点
+
+Checkpoints reached
+= 到達したチェックポイント
+
+Game screen: the level you are on and the phones found
+= ゲーム画面: 現在のレベルと見つけた電話
+
+slot1.sav from %LOCALAPPDATA%\BadCheese\Saved\SaveGames. The level you are on and the phones found. Close the game first.
+= %LOCALAPPDATA%\BadCheese\Saved\SaveGames の slot1.sav。現在のレベルと見つけた電話。先にゲームを終了してください。
+
+Phones found
+= 見つけた電話
+
+Phone A
+= 電話 A
+
+Phone B
+= 電話 B
+
+Phone C
+= 電話 C
+
+Phone D
+= 電話 D
+
+Game screen: suit, boosts and the world
+= ゲーム画面: スーツ、ブースト、ワールド
+
+CorpseOfDiscovery_DataSaveData.dbz from the game folder. Suit, boosts and the world you are on. Close the game first.
+= the game folder の CorpseOfDiscovery_DataSaveData.dbz。スーツ、ブースト、現在のワールド。先にゲームを終了してください。
+
+Boosts
+= ブースト
+
+Game screen: journal pages and map drawings
+= ゲーム画面: 日記のページと地図の書き込み
+
+SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings. Close the game first.
+= %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n> の SaveGame.sav。日記のページと地図の書き込み。先にゲームを終了してください。
+
+Journal
+= 日記
+
+Journal pages
+= 日記のページ
+
+Mine map
+= 鉱山の地図
+
+Game screen: anomalies seen and whether the game is finished
+= ゲーム画面: 見た異変とクリア状況
+
+Slot <n>.save from %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves. The anomalies you have seen and whether the game is finished. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves の Slot <n>.save。見た異変とクリア状況。先にゲームを終了してください。
+
+Anomalies
+= 異変
+
+Anomalies seen
+= 見た異変
+
+Game screen: the level reached and the difficulty of each save
+= ゲーム画面: 到達したレベルと各セーブの難易度
+
+XIII_Save.bin from %USERPROFILE%\AppData\LocalLow\Microids\XIII. The level you have reached and the difficulty of each save. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Microids\XIII の XIII_Save.bin。到達したレベルと各セーブの難易度。先にゲームを終了してください。

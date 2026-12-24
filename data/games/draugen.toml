@@ -1,0 +1,103 @@
+name = "Draugen"
+tab = "Journal"
+accent = [60, 110, 120]
+kind = "Unreal Engine save (DraugenSaveGame)"
+markers = ["/UnlockedJournalPages", "/UnlockedMapElements"]
+subtitle = '''SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings. Close the game first.'''
+
+[[lists]]
+title = "Journal pages"
+path = "/UnlockedJournalPages"
+shape = "ids"
+free = ["anna_letter", "drawing_bench", "drawing_church", "drawing_dining", "drawing_farm", "drawing_fjord", "drawing_goat", "drawing_pier", "drawing_wall", "drawing_waterfall"]
+names = [
+    ["anna_letter", "Anna letter"],
+    ["drawing_bench", "Drawing: bench"],
+    ["drawing_church", "Drawing: church"],
+    ["drawing_dining", "Drawing: dining"],
+    ["drawing_farm", "Drawing: farm"],
+    ["drawing_fjord", "Drawing: fjord"],
+    ["drawing_goat", "Drawing: goat"],
+    ["drawing_pier", "Drawing: pier"],
+    ["drawing_wall", "Drawing: wall"],
+    ["drawing_waterfall", "Drawing: waterfall"],
+]
+
+[[lists]]
+title = "Map"
+path = "/UnlockedMapElements"
+shape = "ids"
+free = ["BettyCoat", "BettyQuestionmark", "BettysGlove", "BettysHat", "Boat_Cross", "Bridges", "ChurchGate", "ChurchYard", "Churchbell", "ClimbEnviro01", "ClimbEnviro02", "Enviro_01", "Enviro_02", "Forraeder", "GreenElements", "Hangman", "HangmansGrave", "HeadlessDoll", "HouseCluster", "IngenAdgang", "JohansGate", "Lighter", "LissieInTree", "Mannequin_01", "Mannequin_02", "Mannequin_03", "Mannequin_04", "Memorial", "River01", "River02", "RoadChurch01", "RoadChurch02", "RoadClimb01", "RoadClimb02", "RoadClimb03", "RoadHouses", "RoadTop01", "RoadTop02", "Scarf", "Shortcut", "StaveChurch", "StoreHouse", "Trees_Farm"]
+names = [
+    ["BettyCoat", "Betty Coat"],
+    ["BettyQuestionmark", "Betty Questionmark"],
+    ["BettysGlove", "Bettys Glove"],
+    ["BettysHat", "Bettys Hat"],
+    ["Boat_Cross", "Boat Cross"],
+    ["Bridges", "Bridges"],
+    ["ChurchGate", "Church Gate"],
+    ["ChurchYard", "Church Yard"],
+    ["Churchbell", "Churchbell"],
+    ["ClimbEnviro01", "Climb Enviro 01"],
+    ["ClimbEnviro02", "Climb Enviro 02"],
+    ["Enviro_01", "Enviro 01"],
+    ["Enviro_02", "Enviro 02"],
+    ["Forraeder", "Forraeder"],
+    ["GreenElements", "Green Elements"],
+    ["Hangman", "Hangman"],
+    ["HangmansGrave", "Hangmans Grave"],
+    ["HeadlessDoll", "Headless Doll"],
+    ["HouseCluster", "House Cluster"],
+    ["IngenAdgang", "Ingen Adgang"],
+    ["JohansGate", "Johans Gate"],
+    ["Lighter", "Lighter"],
+    ["LissieInTree", "Lissie In Tree"],
+    ["Mannequin_01", "Mannequin 01"],
+    ["Mannequin_02", "Mannequin 02"],
+    ["Mannequin_03", "Mannequin 03"],
+    ["Mannequin_04", "Mannequin 04"],
+    ["Memorial", "Memorial"],
+    ["River01", "River 01"],
+    ["River02", "River 02"],
+    ["RoadChurch01", "Road Church 01"],
+    ["RoadChurch02", "Road Church 02"],
+    ["RoadClimb01", "Road Climb 01"],
+    ["RoadClimb02", "Road Climb 02"],
+    ["RoadClimb03", "Road Climb 03"],
+    ["RoadHouses", "Road Houses"],
+    ["RoadTop01", "Road Top 01"],
+    ["RoadTop02", "Road Top 02"],
+    ["Scarf", "Scarf"],
+    ["Shortcut", "Shortcut"],
+    ["StaveChurch", "Stave Church"],
+    ["StoreHouse", "Store House"],
+    ["Trees_Farm", "Trees Farm"],
+]
+
+[[lists]]
+title = "Mine map"
+path = "/UnlockedMineMapElements"
+shape = "ids"
+free = ["AnnasBirth", "Betty01", "Betty02", "Betty03", "Betty04", "BettyBrooch", "BurntFarm", "CaveEntrance", "CaveEnviro", "DraugenBrooch", "FarmEnviro", "GateEnviro", "Graves", "JohanGate", "RoadBack", "Safe", "Shack", "ShackEnviro", "SimonsBirth", "Tracks01"]
+names = [
+    ["AnnasBirth", "Annas Birth"],
+    ["Betty01", "Betty 01"],
+    ["Betty02", "Betty 02"],
+    ["Betty03", "Betty 03"],
+    ["Betty04", "Betty 04"],
+    ["BettyBrooch", "Betty Brooch"],
+    ["BurntFarm", "Burnt Farm"],
+    ["CaveEntrance", "Cave Entrance"],
+    ["CaveEnviro", "Cave Enviro"],
+    ["DraugenBrooch", "Draugen Brooch"],
+    ["FarmEnviro", "Farm Enviro"],
+    ["GateEnviro", "Gate Enviro"],
+    ["Graves", "Graves"],
+    ["JohanGate", "Johan Gate"],
+    ["RoadBack", "Road Back"],
+    ["Safe", "Safe"],
+    ["Shack", "Shack"],
+    ["ShackEnviro", "Shack Enviro"],
+    ["SimonsBirth", "Simons Birth"],
+    ["Tracks01", "Tracks 01"],
+]

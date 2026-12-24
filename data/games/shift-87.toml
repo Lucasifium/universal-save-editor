@@ -1,0 +1,85 @@
+name = "Shift 87"
+tab = "Anomalies"
+accent = [90, 160, 110]
+markers = ["/data/value/seenAnomalieNames", "/data/value/hasCompletedGame"]
+subtitle = '''Slot <n>.save from %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves. The anomalies you have seen and whether the game is finished. Close the game first.'''
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Game finished", "/data/value/hasCompletedGame"],
+]
+
+[[lists]]
+title = "Anomalies seen"
+path = "/data/value/seenAnomalieNames"
+shape = "ids"
+free = ["Factory_Variant_01", "Factory_Variant_02", "Factory_Variant_03", "Factory_Variant_04", "Factory_Variant_05", "Factory_Variant_06", "Factory_Variant_07", "Factory_Variant_08", "Factory_Variant_09", "Factory_Variant_10", "Factory_Variant_11", "Factory_Variant_12", "Factory_Variant_13", "Factory_Variant_14", "Factory_Variant_15", "Factory_Variant_16", "Factory_Variant_17", "Factory_Variant_18", "Factory_Variant_19", "Factory_Variant_20", "Factory_Variant_21", "Factory_Variant_22", "Gasstation_Variant_01", "Gasstation_Variant_02", "Gasstation_Variant_03", "Gasstation_Variant_04", "Gasstation_Variant_05", "Gasstation_Variant_06", "Gasstation_Variant_07", "Gasstation_Variant_08", "Gasstation_Variant_09", "Gasstation_Variant_10", "Gasstation_Variant_11", "Gasstation_Variant_12", "Gasstation_Variant_13", "Gasstation_Variant_14", "Gasstation_Variant_15", "Gasstation_Variant_16", "Gasstation_Variant_17", "Gasstation_Variant_18", "Gasstation_Variant_19", "Gasstation_Variant_20", "Gasstation_Variant_21", "Gasstation_Variant_22", "Office_Variant_01", "Office_Variant_02", "Office_Variant_03", "Office_Variant_04", "Office_Variant_05", "Office_Variant_06", "Office_Variant_07", "Office_Variant_08", "Office_Variant_09", "Office_Variant_10", "Office_Variant_11", "Office_Variant_12", "Office_Variant_13", "Office_Variant_14", "Office_Variant_15", "Office_Variant_16", "Office_Variant_17", "Office_Variant_18", "Office_Variant_19", "Office_Variant_20", "Office_Variant_21", "Office_Variant_22"]
+names = [
+    ["Factory_Variant_01", "Factory 01"],
+    ["Factory_Variant_02", "Factory 02"],
+    ["Factory_Variant_03", "Factory 03"],
+    ["Factory_Variant_04", "Factory 04"],
+    ["Factory_Variant_05", "Factory 05"],
+    ["Factory_Variant_06", "Factory 06"],
+    ["Factory_Variant_07", "Factory 07"],
+    ["Factory_Variant_08", "Factory 08"],
+    ["Factory_Variant_09", "Factory 09"],
+    ["Factory_Variant_10", "Factory 10"],
+    ["Factory_Variant_11", "Factory 11"],
+    ["Factory_Variant_12", "Factory 12"],
+    ["Factory_Variant_13", "Factory 13"],
+    ["Factory_Variant_14", "Factory 14"],
+    ["Factory_Variant_15", "Factory 15"],
+    ["Factory_Variant_16", "Factory 16"],
+    ["Factory_Variant_17", "Factory 17"],
+    ["Factory_Variant_18", "Factory 18"],
+    ["Factory_Variant_19", "Factory 19"],
+    ["Factory_Variant_20", "Factory 20"],
+    ["Factory_Variant_21", "Factory 21"],
+    ["Factory_Variant_22", "Factory 22"],
+    ["Gasstation_Variant_01", "Gas station 01"],
+    ["Gasstation_Variant_02", "Gas station 02"],
+    ["Gasstation_Variant_03", "Gas station 03"],
+    ["Gasstation_Variant_04", "Gas station 04"],
+    ["Gasstation_Variant_05", "Gas station 05"],
+    ["Gasstation_Variant_06", "Gas station 06"],
+    ["Gasstation_Variant_07", "Gas station 07"],
+    ["Gasstation_Variant_08", "Gas station 08"],
+    ["Gasstation_Variant_09", "Gas station 09"],
+    ["Gasstation_Variant_10", "Gas station 10"],
+    ["Gasstation_Variant_11", "Gas station 11"],
+    ["Gasstation_Variant_12", "Gas station 12"],
+    ["Gasstation_Variant_13", "Gas station 13"],
+    ["Gasstation_Variant_14", "Gas station 14"],
+    ["Gasstation_Variant_15", "Gas station 15"],
+    ["Gasstation_Variant_16", "Gas station 16"],
+    ["Gasstation_Variant_17", "Gas station 17"],
+    ["Gasstation_Variant_18", "Gas station 18"],
+    ["Gasstation_Variant_19", "Gas station 19"],
+    ["Gasstation_Variant_20", "Gas station 20"],
+    ["Gasstation_Variant_21", "Gas station 21"],
+    ["Gasstation_Variant_22", "Gas station 22"],
+    ["Office_Variant_01", "Office 01"],
+    ["Office_Variant_02", "Office 02"],
+    ["Office_Variant_03", "Office 03"],
+    ["Office_Variant_04", "Office 04"],
+    ["Office_Variant_05", "Office 05"],
+    ["Office_Variant_06", "Office 06"],
+    ["Office_Variant_07", "Office 07"],
+    ["Office_Variant_08", "Office 08"],
+    ["Office_Variant_09", "Office 09"],
+    ["Office_Variant_10", "Office 10"],
+    ["Office_Variant_11", "Office 11"],
+    ["Office_Variant_12", "Office 12"],
+    ["Office_Variant_13", "Office 13"],
+    ["Office_Variant_14", "Office 14"],
+    ["Office_Variant_15", "Office 15"],
+    ["Office_Variant_16", "Office 16"],
+    ["Office_Variant_17", "Office 17"],
+    ["Office_Variant_18", "Office 18"],
+    ["Office_Variant_19", "Office 19"],
+    ["Office_Variant_20", "Office 20"],
+    ["Office_Variant_21", "Office 21"],
+    ["Office_Variant_22", "Office 22"],
+]

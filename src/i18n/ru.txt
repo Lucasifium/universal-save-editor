@@ -68730,3 +68730,78 @@ Game screen: health, armor and spare rounds
 
 Save<N>.ds2gsf from Documents\My Games\YaE\savegames. Health, armor and the spare rounds for each weapon. Close the game first.
 = Save<N>.ds2gsf из Documents\My Games\YaE\savegames. Здоровье, броня и запас патронов для каждого оружия. Сначала закройте игру.
+
+Game screen: the level, the checkpoint and the checkpoints reached
+= Экран игры: уровень, контрольная точка и достигнутые точки
+
+profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from, and the checkpoints reached. Close the game first.
+= profile.json из %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. Уровень и контрольная точка для продолжения, а также достигнутые точки. Сначала закройте игру.
+
+Continue from
+= Продолжить с
+
+Checkpoints reached
+= Достигнутые контрольные точки
+
+Game screen: the level you are on and the phones found
+= Экран игры: текущий уровень и найденные телефоны
+
+slot1.sav from %LOCALAPPDATA%\BadCheese\Saved\SaveGames. The level you are on and the phones found. Close the game first.
+= slot1.sav из %LOCALAPPDATA%\BadCheese\Saved\SaveGames. Уровень, на котором вы находитесь, и найденные телефоны. Сначала закройте игру.
+
+Phones found
+= Найденные телефоны
+
+Phone A
+= Телефон A
+
+Phone B
+= Телефон B
+
+Phone C
+= Телефон C
+
+Phone D
+= Телефон D
+
+Game screen: suit, boosts and the world
+= Экран игры: скафандр, ускорения и мир
+
+CorpseOfDiscovery_DataSaveData.dbz from the game folder. Suit, boosts and the world you are on. Close the game first.
+= CorpseOfDiscovery_DataSaveData.dbz из the game folder. Скафандр, ускорения и мир, в котором вы находитесь. Сначала закройте игру.
+
+Boosts
+= Ускорения
+
+Game screen: journal pages and map drawings
+= Экран игры: страницы дневника и рисунки на карте
+
+SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings. Close the game first.
+= SaveGame.sav из %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Страницы дневника и рисунки на карте. Сначала закройте игру.
+
+Journal
+= Дневник
+
+Journal pages
+= Страницы дневника
+
+Mine map
+= Карта шахты
+
+Game screen: anomalies seen and whether the game is finished
+= Экран игры: увиденные аномалии и прохождение игры
+
+Slot <n>.save from %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves. The anomalies you have seen and whether the game is finished. Close the game first.
+= Slot <n>.save из %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves. Увиденные аномалии и пройдена ли игра. Сначала закройте игру.
+
+Anomalies
+= Аномалии
+
+Anomalies seen
+= Увиденные аномалии
+
+Game screen: the level reached and the difficulty of each save
+= Экран игры: достигнутый уровень и сложность каждого сохранения
+
+XIII_Save.bin from %USERPROFILE%\AppData\LocalLow\Microids\XIII. The level you have reached and the difficulty of each save. Close the game first.
+= XIII_Save.bin из %USERPROFILE%\AppData\LocalLow\Microids\XIII. Достигнутый уровень и сложность каждого сохранения. Сначала закройте игру.

@@ -68731,3 +68731,78 @@ Game screen: health, armor and spare rounds
 
 Save<N>.ds2gsf from Documents\My Games\YaE\savegames. Health, armor and the spare rounds for each weapon. Close the game first.
 = Documents\My Games\YaE\savegames klasöründeki Save<N>.ds2gsf. Can, zırh ve her silahın yedek cephanesi. Önce oyunu kapatın.
+
+Game screen: the level, the checkpoint and the checkpoints reached
+= Oyun ekranı: bölüm, kontrol noktası ve ulaşılan noktalar
+
+profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from, and the checkpoints reached. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep içindeki profile.json. Devam ettiğin bölüm ve kontrol noktası ile ulaşılan noktalar. Önce oyunu kapatın.
+
+Continue from
+= Devam noktası
+
+Checkpoints reached
+= Ulaşılan kontrol noktaları
+
+Game screen: the level you are on and the phones found
+= Oyun ekranı: bulunduğun bölüm ve bulunan telefonlar
+
+slot1.sav from %LOCALAPPDATA%\BadCheese\Saved\SaveGames. The level you are on and the phones found. Close the game first.
+= %LOCALAPPDATA%\BadCheese\Saved\SaveGames içindeki slot1.sav. Bulunduğun bölüm ve bulunan telefonlar. Önce oyunu kapatın.
+
+Phones found
+= Bulunan telefonlar
+
+Phone A
+= Telefon A
+
+Phone B
+= Telefon B
+
+Phone C
+= Telefon C
+
+Phone D
+= Telefon D
+
+Game screen: suit, boosts and the world
+= Oyun ekranı: kıyafet, takviyeler ve dünya
+
+CorpseOfDiscovery_DataSaveData.dbz from the game folder. Suit, boosts and the world you are on. Close the game first.
+= the game folder içindeki CorpseOfDiscovery_DataSaveData.dbz. Kıyafet, takviyeler ve bulunduğun dünya. Önce oyunu kapatın.
+
+Boosts
+= Takviyeler
+
+Game screen: journal pages and map drawings
+= Oyun ekranı: günlük sayfaları ve harita çizimleri
+
+SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings. Close the game first.
+= %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n> içindeki SaveGame.sav. Günlük sayfaları ve harita çizimleri. Önce oyunu kapatın.
+
+Journal
+= Günlük
+
+Journal pages
+= Günlük sayfaları
+
+Mine map
+= Maden haritası
+
+Game screen: anomalies seen and whether the game is finished
+= Oyun ekranı: görülen anomaliler ve oyunun bitip bitmediği
+
+Slot <n>.save from %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves. The anomalies you have seen and whether the game is finished. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves içindeki Slot <n>.save. Gördüğün anomaliler ve oyunun bitip bitmediği. Önce oyunu kapatın.
+
+Anomalies
+= Anomaliler
+
+Anomalies seen
+= Görülen anomaliler
+
+Game screen: the level reached and the difficulty of each save
+= Oyun ekranı: ulaşılan bölüm ve her kaydın zorluğu
+
+XIII_Save.bin from %USERPROFILE%\AppData\LocalLow\Microids\XIII. The level you have reached and the difficulty of each save. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Microids\XIII içindeki XIII_Save.bin. Ulaşılan bölüm ve her kaydın zorluğu. Önce oyunu kapatın.

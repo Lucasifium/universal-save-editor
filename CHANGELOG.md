@@ -3,7 +3,7 @@
 ## Unreleased
 
 - The icons on buttons now line up with their text.
-- New screens for You Are Empty, Chasm: The Rift, Alone in the Dark (2024), Amnesia: A Machine for Pigs, Hell Is Us, INDUSTRIA, Kona II: Brume, N.E.R.O.: Nothing Ever Remains Obscure, South of Midnight and Wednesdays.
+- New screens for XIII (2020), Shift 87, Draugen, Corpse of Discovery, Bad Cheese, Among the Sleep, You Are Empty, Chasm: The Rift, Alone in the Dark (2024), Amnesia: A Machine for Pigs, Hell Is Us, INDUSTRIA, Kona II: Brume, N.E.R.O.: Nothing Ever Remains Obscure, South of Midnight and Wednesdays.
 - Saves from The Outer Worlds: Spacer's Choice Edition now open on The Outer Worlds screen.
 - Saves from older Unreal Engine games, such as Gears of War 4, Gears 5 and What Remains of Edith Finch, now open as values.
 - Some saves of other games no longer open on the Hitman: Blood Money screen.
