@@ -104,7 +104,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>B</strong> (64)</summary>
+<summary><strong>B</strong> (65)</summary>
 
 | Game | Screen |
 |---|---|
@@ -155,6 +155,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Bloons TD 5 | *Profile*: monkey money, tokens, rank, tower experience, special agents, specialty buildings, the monkey lab, and the medals and highest round of each map. |
 | Blue Fire | *Umbra*: ore, health, stamina, spirit slots and carried items. *Add items*: weapons, tunics, spirits and emotes. |
 | Bombshell | *Shelly*: money, upgrade points, pipe bombs, health packs and the other items she carries |
+| BONELAB | *Unlocks*: avatars, guns, melee weapons, gadgets, characters and props to unlock by name, the ammunition from each level, the weapons in your holsters, levels completed, the level you continue from, and your avatar and height. |
 | BONEWORKS | *Ammunition*: the light, medium and heavy ammunition you carry into each level. |
 | Booster Pack Heroes | *Hoard*: coins, mastery, zenith, skulls, ink, cosmic coins, fruits, foilium, shards, rift keys and the day. |
 | Borderlands (2009) and Borderlands Game of the Year Enhanced | *Vault Hunter*: level, experience, skill points, money, skill levels and ammunition, and the item level of every weapon, shield, grenade mod and class mod, from the character saves `Save0001.sav` and the others. |

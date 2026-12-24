@@ -876,6 +876,7 @@ pub mod sonic_adventure_dx;
 pub mod worms_revolution;
 pub mod worms_xom;
 pub mod bombshell;
+pub mod bonelab;
 pub mod tomb_raider_classic;
 pub mod diesel;
 pub mod sinking_city;

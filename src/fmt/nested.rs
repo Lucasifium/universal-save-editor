@@ -97,7 +97,7 @@ fn indented(text: &str) -> bool {
 }
 
 /// `v` as text laid out like `was`, the text it was read from.
-fn text_like(was: Option<&str>, v: &Value) -> Result<String, String> {
+pub(super) fn text_like(was: Option<&str>, v: &Value) -> Result<String, String> {
     if let Some(s) = was.and_then(|t| crate::json_text::rewrite(t, v)) {
         return Ok(s);
     }

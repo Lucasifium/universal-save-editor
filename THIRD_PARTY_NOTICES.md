@@ -167,6 +167,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [tpp-mod (Metal Gear Solid V staff, resource and variable bit layouts, and skill and section names; ported)](https://github.com/alicealys/tpp-mod) | alicealys and contributors | GPL-3.0 |
 | [mgsv-deminified-lua (Metal Gear Solid V equipment development table order and chains; facts only)](https://github.com/TinManTex/mgsv-deminified-lua) | TinManTex | facts only (table order, ids and chains), credited |
 | [Megabonk-Save-Decryptor (Megabonk save key and IV; facts only)](https://github.com/GuardianN06/Megabonk-Save-Decryptor) | GuardianN06 | facts only (key and layout), credited |
+| [bonelab-save-editor (BONELAB save key, IV and which parts are encrypted; facts only)](https://github.com/Animakura/bonelab-save-editor) | Animakura | facts only (key and layout), credited |
+| [BoneLib (BONELAB avatar, weapon and level ids)](https://github.com/yowchap/BoneLib) | yowchap and contributors | GPL-3.0; facts only, no code copied, credited |
+| [SlzMods (BONELAB item titles and level names; facts only)](https://github.com/jakzo/SlzMods) | jakzo | MIT; facts only, no code copied, credited |
 | [Eiyuden-Chronicle-Save-Editor (Eiyuden Chronicle save key and IV; facts only)](https://github.com/TheSparda/Eiyuden-Chronicle-Save-Editor) | TheSparda | facts only (key and layout), credited |
 | [SuikodenSaveDecrypter (Suikoden I & II HD save encryption, ported)](https://github.com/d3xMachina/SuikodenSaveDecrypter) | d3xMachina | MIT |
 | [Types-of-Mania (Trials of Mana item order, limits and effects; facts only)](https://github.com/seiyria/Types-of-Mania) and the item list of the [Mana Wiki](https://mana.fandom.com/wiki/Items_in_Trials_of_Mana) (item names) | seiyria; Mana Wiki contributors | facts only, no code copied, credited |

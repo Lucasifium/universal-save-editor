@@ -67116,6 +67116,43 @@ Game screen: which challenges are beaten
 %USERPROFILE%\\AppData\\LocalLow\\Doborog\\Clone Drone in the Danger Zone
 = %USERPROFILE%\\AppData\\LocalLow\\Doborog\\Clone Drone in the Danger Zone
 
+# BONELAB
+slot_0.save.json from %USERPROFILE%\\AppData\\LocalLow\\Stress Level Zero\\BONELAB\\Saves. Unlocked avatars and items, ammunition by level, and the weapons in your holsters. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Stress Level Zero\\BONELAB\\Saves 中的 slot_0.save.json。已解鎖的化身和物品、各關卡的彈藥，以及槍套中的武器。請先關閉遊戲。
+
+Game screen: unlocked avatars, guns and items, ammunition by level, and the weapons in your holsters
+= 遊戲介面：已解鎖的化身、槍械和物品、各關卡的彈藥，以及槍套中的武器
+
+Avatars
+= 化身
+
+Gadgets
+= 工具
+
+Props
+= 道具
+
+Height (cm)
+= 身高（公分）
+
+Current avatar
+= 目前化身
+
+Body Log found
+= 已找到 Body Log
+
+Left holster
+= 左側槍套
+
+Right holster
+= 右側槍套
+
+Left shoulder
+= 左肩
+
+Right shoulder
+= 右肩
+
 # BONEWORKS
 additional_resources<slot>.dat from %USERPROFILE%\\AppData\\LocalLow\\Stress Level Zero\\BONEWORKS. The light, medium and heavy ammunition you carry into each level. Close the game first.
 = %USERPROFILE%\\AppData\\LocalLow\\Stress Level Zero\\BONEWORKS 中的 additional_resources<slot>.dat。帶入每個關卡的輕型、中型和重型彈藥。請先關閉遊戲。

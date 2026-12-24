@@ -377,6 +377,8 @@ pub enum Layer {
     Antimatter { kind: u8, version: String },
     /// JSON held in JSON strings: the pointers of the strings opened, and the file as it was read.
     NestedJson { paths: Vec<String>, original: Arc<Vec<u8>> },
+    /// BONELAB: the unlocks and progress inside the JSON, AES-256 and base64. The file as it was read.
+    Bonelab(Arc<Vec<u8>>),
     /// Capcom RE Engine "Mandarin" encryption (index into `mandarin::GAMES`, user id); the
     /// original file supplies the header and footer bytes when writing it back.
     Mandarin { original: Arc<Vec<u8>>, game: usize, user: u64 },
@@ -678,6 +680,7 @@ impl Layer {
             Layer::DeadIsland { .. } => "Dead Island save values".into(),
             Layer::P3rSteam => "Persona 3 Reload save encryption".into(),
             Layer::Antimatter { .. } => "Antimatter Dimensions export text".into(),
+            Layer::Bonelab(_) => "BONELAB save encryption (AES)".into(),
             Layer::NestedJson { paths, .. } => format!("JSON inside JSON strings ({})", paths.len()),
             Layer::Mandarin { game, .. } => format!("{} save encryption", fmt::mandarin::GAMES[*game].title),
             Layer::Lime { .. } => "Resident Evil 4 save encryption".into(),
@@ -1784,6 +1787,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::DeadIsland { original } => fmt::deadisland::pack(original, &data)?,
         Layer::P3rSteam => fmt::p3r::steam_encrypt(&data),
         Layer::Antimatter { kind, version } => fmt::antimatter::close(*kind, version, &data)?,
+        Layer::Bonelab(original) => fmt::bonelab::close(&data, original)?,
         Layer::NestedJson { paths, original } => fmt::nested::close(&data, paths, original)?,
         Layer::Mandarin { original, game, user } => fmt::mandarin::encrypt(&data, original, &fmt::mandarin::GAMES[*game], *user)?,
         Layer::Lime { original, user } => fmt::lime::encrypt(&data, original, *user)?,
@@ -2544,6 +2548,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     // (A game with a reader of its own keeps the JSON it holds in text as text.)
     if std::str::from_utf8(data).is_ok_and(fmt::is_json_game) {
         return None;
+    }
+    if let Some(json) = fmt::bonelab::open(data) {
+        return Some((Layer::Bonelab(Arc::new(data.to_vec())), json));
     }
     if let Some(o) = fmt::nested::open(data) {
         return Some((Layer::NestedJson { paths: o.paths, original: Arc::new(data.to_vec()) }, o.bytes));

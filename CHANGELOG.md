@@ -3,6 +3,7 @@
 ## Unreleased
 
 - The icons on buttons now line up with their text.
+- BONELAB: a new screen for unlocked avatars, weapons and items, ammunition by level and the weapons in your holsters.
 
 ## 0.9.18
 

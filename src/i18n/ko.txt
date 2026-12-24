@@ -67088,6 +67088,43 @@ Game screen: which challenges are beaten
 %USERPROFILE%\\AppData\\LocalLow\\Doborog\\Clone Drone in the Danger Zone
 = %USERPROFILE%\\AppData\\LocalLow\\Doborog\\Clone Drone in the Danger Zone
 
+# BONELAB
+slot_0.save.json from %USERPROFILE%\\AppData\\LocalLow\\Stress Level Zero\\BONELAB\\Saves. Unlocked avatars and items, ammunition by level, and the weapons in your holsters. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Stress Level Zero\\BONELAB\\Saves의 slot_0.save.json. 잠금 해제한 아바타와 아이템, 레벨별 탄약, 홀스터에 든 무기. 먼저 게임을 종료하세요.
+
+Game screen: unlocked avatars, guns and items, ammunition by level, and the weapons in your holsters
+= 게임 화면: 잠금 해제한 아바타, 총기, 아이템, 레벨별 탄약, 홀스터에 든 무기
+
+Avatars
+= 아바타
+
+Gadgets
+= 도구
+
+Props
+= 소품
+
+Height (cm)
+= 키 (cm)
+
+Current avatar
+= 현재 아바타
+
+Body Log found
+= Body Log 획득
+
+Left holster
+= 왼쪽 홀스터
+
+Right holster
+= 오른쪽 홀스터
+
+Left shoulder
+= 왼쪽 어깨
+
+Right shoulder
+= 오른쪽 어깨
+
 # BONEWORKS
 additional_resources<slot>.dat from %USERPROFILE%\\AppData\\LocalLow\\Stress Level Zero\\BONEWORKS. The light, medium and heavy ammunition you carry into each level. Close the game first.
 = %USERPROFILE%\\AppData\\LocalLow\\Stress Level Zero\\BONEWORKS의 additional_resources<slot>.dat. 각 레벨에 가져가는 라이트, 미디엄, 헤비 탄약. 먼저 게임을 종료하세요.

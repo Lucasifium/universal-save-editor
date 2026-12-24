@@ -1402,6 +1402,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("How to Fish", "simulation"),
     ("Drive Beyond Horizons", "survival"),
     ("Clone Drone in the Danger Zone", "action"),
+    ("BONELAB", "shooter"),
     ("BONEWORKS", "shooter"),
     ("Car Dealership Simulator 2", "simulation"),
     ("Hellblade: Senua's Sacrifice", "action"),

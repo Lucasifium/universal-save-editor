@@ -31,6 +31,7 @@ pub const SERIES: &[Series] = &[
     s("Banjo-Kazooie", &["Banjo-Kazooie", "Banjo-Tooie"], &["bk"]),
     s("Batman", &["Batman", "LEGO Batman", "LEGO Batman 2", "LEGO Batman 3", "Gotham Knights"], &[]),
     s("BioShock", &["BioShock"], &["bs"]),
+    s("BONEWORKS", &["BONELAB", "BONEWORKS"], &[]),
     s("Borderlands", &["Borderlands", "Tiny Tina's Wonderlands"], &["bl"]),
     s("Bus Simulator", &["Bus Simulator"], &[]),
     s("Car Mechanic Simulator", &["Car Mechanic Simulator"], &["cms"]),

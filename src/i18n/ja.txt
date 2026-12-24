@@ -67120,6 +67120,43 @@ Game screen: which challenges are beaten
 %USERPROFILE%\\AppData\\LocalLow\\Doborog\\Clone Drone in the Danger Zone
 = %USERPROFILE%\\AppData\\LocalLow\\Doborog\\Clone Drone in the Danger Zone
 
+# BONELAB
+slot_0.save.json from %USERPROFILE%\\AppData\\LocalLow\\Stress Level Zero\\BONELAB\\Saves. Unlocked avatars and items, ammunition by level, and the weapons in your holsters. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Stress Level Zero\\BONELAB\\Saves の slot_0.save.json。解放したアバターとアイテム、ステージごとの弾薬、ホルスターの武器。先にゲームを終了してください。
+
+Game screen: unlocked avatars, guns and items, ammunition by level, and the weapons in your holsters
+= ゲーム画面：解放したアバター、銃、アイテム、ステージごとの弾薬、ホルスターの武器
+
+Avatars
+= アバター
+
+Gadgets
+= ガジェット
+
+Props
+= 小道具
+
+Height (cm)
+= 身長 (cm)
+
+Current avatar
+= 現在のアバター
+
+Body Log found
+= Body Log 入手済み
+
+Left holster
+= 左ホルスター
+
+Right holster
+= 右ホルスター
+
+Left shoulder
+= 左肩
+
+Right shoulder
+= 右肩
+
 # BONEWORKS
 additional_resources<slot>.dat from %USERPROFILE%\\AppData\\LocalLow\\Stress Level Zero\\BONEWORKS. The light, medium and heavy ammunition you carry into each level. Close the game first.
 = %USERPROFILE%\\AppData\\LocalLow\\Stress Level Zero\\BONEWORKS の additional_resources<slot>.dat。各レベルに持ち込むライト、ミディアム、ヘビーの弾薬。先にゲームを閉じてください。

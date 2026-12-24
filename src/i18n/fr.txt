@@ -67119,6 +67119,43 @@ Game screen: which challenges are beaten
 %USERPROFILE%\\AppData\\LocalLow\\Doborog\\Clone Drone in the Danger Zone
 = %USERPROFILE%\\AppData\\LocalLow\\Doborog\\Clone Drone in the Danger Zone
 
+# BONELAB
+slot_0.save.json from %USERPROFILE%\\AppData\\LocalLow\\Stress Level Zero\\BONELAB\\Saves. Unlocked avatars and items, ammunition by level, and the weapons in your holsters. Close the game first.
+= slot_0.save.json dans %USERPROFILE%\\AppData\\LocalLow\\Stress Level Zero\\BONELAB\\Saves. Avatars et objets débloqués, munitions par niveau et armes dans vos étuis. Fermez d'abord le jeu.
+
+Game screen: unlocked avatars, guns and items, ammunition by level, and the weapons in your holsters
+= Écran de jeu : avatars, armes à feu et objets débloqués, munitions par niveau et armes dans vos étuis
+
+Avatars
+= Avatars
+
+Gadgets
+= Gadgets
+
+Props
+= Accessoires
+
+Height (cm)
+= Taille (cm)
+
+Current avatar
+= Avatar actuel
+
+Body Log found
+= Body Log trouvé
+
+Left holster
+= Étui gauche
+
+Right holster
+= Étui droit
+
+Left shoulder
+= Épaule gauche
+
+Right shoulder
+= Épaule droite
+
 # BONEWORKS
 additional_resources<slot>.dat from %USERPROFILE%\\AppData\\LocalLow\\Stress Level Zero\\BONEWORKS. The light, medium and heavy ammunition you carry into each level. Close the game first.
 = additional_resources<slot>.dat dans %USERPROFILE%\\AppData\\LocalLow\\Stress Level Zero\\BONEWORKS. Munitions légères, moyennes et lourdes emportées dans chaque niveau. Fermez d'abord le jeu.

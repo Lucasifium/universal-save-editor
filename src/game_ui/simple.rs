@@ -1226,11 +1226,14 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                 // box off the right edge on a phone, and on a desktop made the panel drop to one half-empty
                 // column; the label column is held to the room left of the box (and its −/+) and wraps.
                 let steppers = if ui.ctx().screen_rect().width() < 640.0 { 24.0 } else { 84.0 };
-                let grid = egui::Grid::new(("simple_grid", i, k, col)).num_columns(2).spacing([14.0, 5.0]).max_col_width((ui.available_width() - 110.0 - 14.0 - steppers).max(90.0));
+                // A drop-down of names needs more room than a number, but has no −/+.
+                let is_pick = |cx: &GameCtx, p: &str| cx.get(p).is_some_and(|v| picks::at(p, v).is_some());
+                let any_pick = shown[range.clone()].iter().any(|(_, p)| is_pick(cx, p));
+                let boxes = if any_pick { f32::max(170.0, 110.0 + steppers) } else { 110.0 + steppers };
+                let grid = egui::Grid::new(("simple_grid", i, k, col)).num_columns(2).spacing([14.0, 5.0]).max_col_width((ui.available_width() - boxes - 14.0).max(90.0));
                 grid.show(ui, |ui| {
                     for (label, p) in &shown[range] {
-                        // A drop-down of names needs more room than a number.
-                        let width = if cx.get(p).is_some_and(|v| picks::at(p, v).is_some()) { 170.0 } else { 110.0 };
+                        let width = if is_pick(cx, p) { 170.0 } else { 110.0 };
                         if own_names && !label.contains(' ') {
                             cx.label_as_is(ui, label, p);
                             ui.horizontal(|ui| cx.editor_named(ui, p, width, label));

@@ -1,6 +1,8 @@
 //! Lists of owned things kept as an array of ids (`["RB01", "RB04"]`): one tick per thing, by
 //! name, A to Z. Ticking adds the id to the end of the array and unticking takes it out, as one
-//! edit of the whole array, so Undo and Revert put the list back in one step.
+//! edit of the whole array, so Undo and Revert put the list back in one step. An object whose keys
+//! are the ids (`{"Hatchet": 3}`, how often each was found) works the same way; it often holds
+//! more than one list's things, so a list shows only those it names.
 //!
 //! A plain JSON save can grow or shrink any array, another save only those its format says it
 //! can; elsewhere the list is shown without ticks to change. Ids the spec does not name as free to change (story and quest items,
@@ -28,6 +30,14 @@ pub(super) fn ids_of(v: Option<&Value>) -> Option<Vec<String>> {
     v?.as_array()?.iter().map(id_text).collect()
 }
 
+/// The ids owned: the entries of an array, or the keys of an object of counts that `l` names.
+fn owned_ids(v: Option<&Value>, l: &List) -> Option<Vec<String>> {
+    match v? {
+        Value::Object(m) if m.values().all(Value::is_number) => Some(m.keys().filter(|k| l.names.iter().any(|(id, _)| id == k)).cloned().collect()),
+        v => ids_of(Some(v)),
+    }
+}
+
 /// The ids worn: an array of them, or an object of slots each holding one id or an array.
 fn worn_ids(v: Option<&Value>) -> Vec<String> {
     match v {
@@ -46,6 +56,33 @@ pub(super) fn toggled(arr: &[Value], id: &str, on: bool) -> Vec<Value> {
         out.push(number.map_or_else(|| Value::from(id), Value::from));
     }
     out
+}
+
+/// `now` with `id` added or taken out. Back to what the save held in `base`, it reads unchanged:
+/// the save's own order and counts too.
+fn changed(now: &Value, base: Option<&Value>, id: &str, on: bool) -> Option<Value> {
+    match now {
+        Value::Array(a) => {
+            let next = toggled(a, id, on);
+            let held = |v: &[Value]| v.iter().filter_map(id_text).collect::<HashSet<String>>();
+            Some(Value::Array(match base {
+                Some(Value::Array(base)) if held(base) == held(&next) && base.len() == next.len() => base.clone(),
+                _ => next,
+            }))
+        }
+        Value::Object(m) => {
+            let mut next = m.clone();
+            if !on {
+                next.shift_remove(id);
+            } else if !next.contains_key(id) {
+                next.insert(id.to_string(), base.and_then(|b| b.get(id)).cloned().unwrap_or_else(|| Value::from(1)));
+            }
+            let next = Value::Object(next);
+            // (Objects are equal whatever the order of their keys.)
+            Some(base.filter(|b| **b == next).cloned().unwrap_or(next))
+        }
+        _ => None,
+    }
 }
 
 /// One row: the id, the name it is shown with, owned now, and why it can't be changed (empty: it can),
@@ -70,9 +107,9 @@ fn adding(cx: &GameCtx, l: &List) -> Option<String> {
 pub(super) fn rows(cx: &GameCtx, l: &List) -> Option<Vec<Row>> {
     let Shape::Ids { free, keep } = &l.shape else { return None };
     let path = resolve(cx.root, l.path);
-    let owned = ids_of(cx.get(&path))?;
+    let owned = owned_ids(cx.get(&path), l)?;
     let worn: HashSet<String> = keep.iter().flat_map(|k| worn_ids(cx.get(&resolve(cx.root, k)))).collect();
-    let stays: HashSet<String> = if keep.contains(&OPENED) { ids_of(cx.baseline.pointer(&path)).unwrap_or_default().into_iter().collect() } else { HashSet::new() };
+    let stays: HashSet<String> = if keep.contains(&OPENED) { owned_ids(cx.baseline.pointer(&path), l).unwrap_or_default().into_iter().collect() } else { HashSet::new() };
     let growable = cx.tree.is_none() || cx.can_edit(&path);
     let adding = adding(cx, l);
     // The saves that only take entries (Unreal) mix capitals in their ids.
@@ -124,7 +161,7 @@ pub(super) fn rows(cx: &GameCtx, l: &List) -> Option<Vec<Row>> {
 pub(super) fn show(ui: &mut Ui, cx: &mut GameCtx, i: u16, li: usize, l: &List) {
     let Some(rows) = rows(cx, l).filter(|r| !r.is_empty()) else { return };
     let path = resolve(cx.root, l.path);
-    let before: HashSet<String> = ids_of(cx.baseline.pointer(&path)).unwrap_or_default().into_iter().collect();
+    let before: HashSet<String> = owned_ids(cx.baseline.pointer(&path), l).unwrap_or_default().into_iter().collect();
     let have = rows.iter().filter(|r| r.owned).count();
     let title = tr_text(l.title);
     let missing: Vec<&Row> = rows.iter().filter(|r| !r.owned && r.locked.is_empty()).collect();
@@ -134,12 +171,16 @@ pub(super) fn show(ui: &mut Ui, cx: &mut GameCtx, i: u16, li: usize, l: &List) {
             for at in &switches {
                 cx.set(at, Value::Bool(true));
             }
-            if let Some(Value::Array(a)) = cx.get(&path).filter(|_| switches.is_empty()).cloned() {
-                let all = missing.iter().fold(a, |acc, r| toggled(&acc, &r.id, true));
-                cx.set(&path, Value::Array(all));
+            if let Some(now) = cx.get(&path).filter(|_| switches.is_empty()).cloned() {
+                let base = cx.baseline.pointer(&path);
+                let all = missing.iter().try_fold(now, |now, r| changed(&now, base, &r.id, true));
+                if let Some(all) = all {
+                    cx.set(&path, all);
+                }
             }
         }
-        if cx.modified(&path) || rows.iter().any(|r| r.add.is_some() && r.owned) {
+        let whole = !cx.get(&path).is_some_and(Value::is_object);
+        if whole && cx.modified(&path) || !whole && rows.iter().any(|r| r.owned != before.contains(&r.id)) || rows.iter().any(|r| r.add.is_some() && r.owned) {
             note_edited(ui);
         }
         let q = super::filter(ui, &format!("{i}/{li}"), rows.len());
@@ -155,15 +196,8 @@ pub(super) fn show(ui: &mut Ui, cx: &mut GameCtx, i: u16, li: usize, l: &List) {
                     if resp.changed() {
                         if let Some(at) = &r.add {
                             cx.set(at, Value::Bool(on));
-                        } else if let Some(Value::Array(a)) = cx.get(&path) {
-                            let next = toggled(a, &r.id, on);
-                            // Back to what the save held: the save's own order too, so it reads unchanged.
-                            let held = |v: &[Value]| v.iter().filter_map(id_text).collect::<HashSet<String>>();
-                            let next = match cx.baseline.pointer(&path) {
-                                Some(Value::Array(base)) if held(base) == held(&next) && base.len() == next.len() => base.clone(),
-                                _ => next,
-                            };
-                            cx.set(&path, Value::Array(next));
+                        } else if let Some(next) = cx.get(&path).and_then(|now| changed(now, cx.baseline.pointer(&path), &r.id, on)) {
+                            cx.set(&path, next);
                         }
                     }
                 }
@@ -262,9 +296,25 @@ mod tests {
 
     #[test]
     fn a_save_that_is_not_an_array_of_ids_shows_nothing() {
-        for v in [json!({"inv": {"own": [1.5, 2]}}), json!({"inv": {"own": {"A1": 1}}}), json!({"inv": {}})] {
+        for v in [json!({"inv": {"own": [1.5, 2]}}), json!({"inv": {"own": {"A1": "x"}}}), json!({"inv": {}})] {
             assert!(rows(&cx(&v), &LIST).is_none());
         }
+    }
+
+    #[test]
+    fn an_object_of_counts_is_owned_by_key() {
+        let root = json!({"inv": {"own": {"A3": 4, "Mod": 1, "A1": 2}}});
+        let r = rows(&cx(&root), &LIST).unwrap();
+        // "Mod" belongs to no list, so it isn't shown, and it stays in the save.
+        assert_eq!(r.iter().map(|r| (r.id.as_str(), r.owned)).collect::<Vec<_>>(), [("A2", false), ("A3", true), ("A1", true)]);
+        let base = root.pointer("/inv/own").unwrap();
+        let more = changed(base, Some(base), "A2", true).unwrap();
+        assert_eq!(more.to_string(), r#"{"A3":4,"Mod":1,"A1":2,"A2":1}"#);
+        assert_eq!(changed(&more, Some(base), "A2", false).unwrap().to_string(), base.to_string());
+        // Taken out and put back: the count it had, in its old place.
+        let less = changed(base, Some(base), "A3", false).unwrap();
+        assert_eq!(less.to_string(), r#"{"Mod":1,"A1":2}"#);
+        assert_eq!(changed(&less, Some(base), "A3", true).unwrap().to_string(), base.to_string());
     }
 
     /// Research: real Blasphemous saves from SAVE_EDITOR_BLASPHEMOUS (files separated by `|`)
