@@ -1176,7 +1176,9 @@ pub fn sticky_headers(ui: &mut Ui, key: &str, area: egui::Rect) {
         return;
     }
     let tall = seen.iter().map(|(r, _)| r.height()).fold(first.0.height(), f32::max);
-    let band = egui::Rect::from_min_max(area.left_top(), egui::pos2(area.right(), area.top() + tall + 6.0));
+    // A scroll area lets its content show a little way past its edges, so the band covers that too.
+    let edge = ui.visuals().clip_rect_margin;
+    let band = egui::Rect::from_min_max(area.left_top() - egui::vec2(edge, edge), egui::pos2(area.right() + edge, area.top() + tall + 6.0));
     let painter = ui.painter_at(band);
     painter.rect_filled(band, 0.0, ui.visuals().faint_bg_color);
     painter.line_segment([band.left_bottom(), band.right_bottom()], egui::Stroke::new(1.0_f32, ui.visuals().widgets.noninteractive.bg_stroke.color));
@@ -1184,7 +1186,7 @@ pub fn sticky_headers(ui: &mut Ui, key: &str, area: egui::Rect) {
     for (r, text) in &seen {
         // Wrapped where the heading itself was.
         let text = painter.layout(text.clone(), egui::TextStyle::Body.resolve(ui.style()), color, if r.height() > 1.5 * ui.text_style_height(&egui::TextStyle::Body) { r.width() + 1.0 } else { f32::INFINITY });
-        painter.galley(egui::pos2(r.left(), band.top() + 3.0), text, color);
+        painter.galley(egui::pos2(r.left(), area.top() + 3.0), text, color);
     }
 }
 
@@ -1247,6 +1249,44 @@ fn list_box<R>(this: egui::ScrollArea, ui: &mut Ui, key: impl std::hash::Hash, b
             ui.ctx().request_repaint();
         }
         out
+    }
+}
+
+#[cfg(test)]
+mod sticky_header_tests {
+    use super::*;
+
+    /// Rows scrolled under the repeated headings stay hidden, including in the strip just outside
+    /// the scroll area where it still draws its content.
+    #[test]
+    fn repeated_headings_cover_everything_above_them() {
+        let ctx = egui::Context::default();
+        let (mut area, mut content) = (egui::Rect::NOTHING, egui::Rect::NOTHING);
+        let mut frame = |scroll: f32| {
+            let input = egui::RawInput { screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(600.0, 400.0))), ..Default::default() };
+            ctx.run(input, |ctx| {
+                egui::CentralPanel::default().show(ctx, |ui| {
+                    ui.label("Filter");
+                    let out = egui::ScrollArea::both().max_height(100.0).vertical_scroll_offset(scroll).show(ui, |ui| {
+                        content = ui.clip_rect();
+                        egui::Grid::new("g").show(ui, |ui| {
+                            header_row(ui, "t", ["Name", "Rank"]);
+                            for i in 0..40 {
+                                ui.label(format!("Row {i}"));
+                                ui.label("1");
+                                ui.end_row();
+                            }
+                        });
+                    });
+                    area = out.inner_rect;
+                    sticky_headers(ui, "t", out.inner_rect);
+                });
+            })
+        };
+        frame(0.0);
+        let out = frame(50.0);
+        let covered = out.shapes.iter().any(|s| matches!(&s.shape, egui::Shape::Rect(r) if r.fill == ctx.style().visuals.faint_bg_color && r.rect.top() > 0.0 && s.clip_rect.contains_rect(r.rect) && r.rect.top() <= content.top() && r.rect.left() <= content.left() && r.rect.bottom() > area.top()));
+        assert!(covered, "rows can show above the headings: content {content:?}, area {area:?}");
     }
 }
 
