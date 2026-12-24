@@ -68575,3 +68575,110 @@ This hero already has eight skills
 
 Choose a creature for this slot first
 = 먼저 이 칸의 크리처를 선택하세요
+
+# Screens: more PC games
+
+AutoSave_*.sav from Documents\Amnesia\Pig\<profile>. Mandus's health. Close the game first.
+= Documents\Amnesia\Pig\<profile>의 AutoSave_*.sav. 맨더스의 체력. 먼저 게임을 종료하세요.
+
+HellIsUsSlot1Save1.sav and the other slot files from %LOCALAPPDATA%\HellIsUs\Saved\SaveGames. Lymbic energy, consumables and shards. Close the game first.
+= %LOCALAPPDATA%\HellIsUs\Saved\SaveGames의 HellIsUsSlot1Save1.sav와 다른 슬롯 파일. 림빅 에너지, 소모품, 파편. 먼저 게임을 종료하세요.
+
+Lymbic energy
+= 림빅 에너지
+
+Save_Slot01.sav from %LOCALAPPDATA%\Industria\Saved\SaveGames. Health, stamina, health vials and ammunition. Close the game first.
+= %LOCALAPPDATA%\Industria\Saved\SaveGames의 Save_Slot01.sav. 체력, 기력, 회복약, 탄약. 먼저 게임을 종료하세요.
+
+Health (1 is full)
+= 체력(1이면 가득)
+
+Energy (1 is full)
+= 에너지(1이면 가득)
+
+In the magazine
+= 탄창 안
+
+save1.dat or saveauto.dat from %USERPROFILE%\AppData\LocalLow\Parabole\Kona 2\<user>\0. Health, flashlight charge and what you carry. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Parabole\Kona 2\<user>\0의 save1.dat 또는 saveauto.dat. 체력, 손전등 충전량, 소지품. 먼저 게임을 종료하세요.
+
+Flashlight charge (1 is full)
+= 손전등 충전량(1이면 가득)
+
+25 cent coins
+= 25센트 동전
+
+Revolver ammunition
+= 리볼버 탄약
+
+Rifle ammunition
+= 소총 탄약
+
+Herbs and materials
+= 약초와 재료
+
+Stamina herbs
+= 기력 약초
+
+Frost herbs
+= 서리 약초
+
+Labrador tea
+= 래브라도 차
+
+Crowberries
+= 시로미
+
+Building material
+= 건축 자재
+
+Mistanite
+= 미스타나이트
+
+Red mistanite
+= 붉은 미스타나이트
+
+NERO_GameSaveFile.dat. The chapter you are on and how far the chapter list is open. Close the game first.
+= NERO_GameSaveFile.dat. 현재 챕터와 챕터 목록이 열린 범위. 먼저 게임을 종료하세요.
+
+Chapters open
+= 열린 챕터
+
+slot0000__Dat.dat from %LOCALAPPDATA%\SouthOfMidnight\Saved\SaveSystem\<user>\SaveSlots (the Game Pass version keeps it under Packages\Microsoft.XGSMidnight_8wekyb3d8bbwe). Floofs and health filament to spend. Close the game first.
+= %LOCALAPPDATA%\SouthOfMidnight\Saved\SaveSystem\<user>\SaveSlots의 slot0000__Dat.dat(Game Pass 버전은 Packages\Microsoft.XGSMidnight_8wekyb3d8bbwe 안에 둡니다). 사용할 수 있는 플루프와 체력 실. 먼저 게임을 종료하세요.
+
+Floofs
+= 플루프
+
+To spend
+= 사용할 것
+
+Health filament
+= 체력 실
+
+Park
+= 공원
+
+gamedata.json from %USERPROFILE%\AppData\LocalLow\The Pixel Hunt\Wednesdays. The money for the park. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\The Pixel Hunt\Wednesdays의 gamedata.json. 공원 자금. 먼저 게임을 종료하세요.
+
+Game screen: Mandus's health
+= 게임 화면: 맨더스의 체력
+
+Game screen: Lymbic energy, consumables and shards
+= 게임 화면: 림빅 에너지, 소모품, 파편
+
+Game screen: health, stamina, health vials and ammunition
+= 게임 화면: 체력, 기력, 회복약, 탄약
+
+Game screen: health, flashlight charge, medkits, ammunition, herbs and materials
+= 게임 화면: 체력, 손전등 충전량, 구급상자, 탄약, 약초와 재료
+
+Game screen: the current chapter and how many chapters are open
+= 게임 화면: 현재 챕터와 열린 챕터 수
+
+Game screen: floofs and health filament to spend
+= 게임 화면: 사용할 수 있는 플루프와 체력 실
+
+Game screen: the money for the park
+= 게임 화면: 공원 자금

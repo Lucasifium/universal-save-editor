@@ -68607,3 +68607,110 @@ This hero already has eight skills
 
 Choose a creature for this slot first
 = Elige primero una criatura para este hueco
+
+# Screens: more PC games
+
+AutoSave_*.sav from Documents\Amnesia\Pig\<profile>. Mandus's health. Close the game first.
+= AutoSave_*.sav de Documents\Amnesia\Pig\<profile>. La salud de Mandus. Cierra primero el juego.
+
+HellIsUsSlot1Save1.sav and the other slot files from %LOCALAPPDATA%\HellIsUs\Saved\SaveGames. Lymbic energy, consumables and shards. Close the game first.
+= HellIsUsSlot1Save1.sav y los demás archivos de ranura de %LOCALAPPDATA%\HellIsUs\Saved\SaveGames. Energía límbica, consumibles y fragmentos. Cierra primero el juego.
+
+Lymbic energy
+= Energía límbica
+
+Save_Slot01.sav from %LOCALAPPDATA%\Industria\Saved\SaveGames. Health, stamina, health vials and ammunition. Close the game first.
+= Save_Slot01.sav de %LOCALAPPDATA%\Industria\Saved\SaveGames. Salud, energía, viales de salud y munición. Cierra primero el juego.
+
+Health (1 is full)
+= Salud (1 es el máximo)
+
+Energy (1 is full)
+= Energía (1 es el máximo)
+
+In the magazine
+= En el cargador
+
+save1.dat or saveauto.dat from %USERPROFILE%\AppData\LocalLow\Parabole\Kona 2\<user>\0. Health, flashlight charge and what you carry. Close the game first.
+= save1.dat o saveauto.dat de %USERPROFILE%\AppData\LocalLow\Parabole\Kona 2\<user>\0. Salud, carga de la linterna y lo que llevas. Cierra primero el juego.
+
+Flashlight charge (1 is full)
+= Carga de la linterna (1 es el máximo)
+
+25 cent coins
+= Monedas de 25 centavos
+
+Revolver ammunition
+= Munición de revólver
+
+Rifle ammunition
+= Munición de fusil
+
+Herbs and materials
+= Hierbas y materiales
+
+Stamina herbs
+= Hierbas de resistencia
+
+Frost herbs
+= Hierbas de escarcha
+
+Labrador tea
+= Té del Labrador
+
+Crowberries
+= Camarinas
+
+Building material
+= Material de construcción
+
+Mistanite
+= Mistanita
+
+Red mistanite
+= Mistanita roja
+
+NERO_GameSaveFile.dat. The chapter you are on and how far the chapter list is open. Close the game first.
+= NERO_GameSaveFile.dat. El capítulo en el que estás y hasta dónde está abierta la lista de capítulos. Cierra primero el juego.
+
+Chapters open
+= Capítulos abiertos
+
+slot0000__Dat.dat from %LOCALAPPDATA%\SouthOfMidnight\Saved\SaveSystem\<user>\SaveSlots (the Game Pass version keeps it under Packages\Microsoft.XGSMidnight_8wekyb3d8bbwe). Floofs and health filament to spend. Close the game first.
+= slot0000__Dat.dat de %LOCALAPPDATA%\SouthOfMidnight\Saved\SaveSystem\<user>\SaveSlots (la versión de Game Pass lo guarda en Packages\Microsoft.XGSMidnight_8wekyb3d8bbwe). Floofs y filamento de salud para gastar. Cierra primero el juego.
+
+Floofs
+= Floofs
+
+To spend
+= Para gastar
+
+Health filament
+= Filamento de salud
+
+Park
+= Parque
+
+gamedata.json from %USERPROFILE%\AppData\LocalLow\The Pixel Hunt\Wednesdays. The money for the park. Close the game first.
+= gamedata.json de %USERPROFILE%\AppData\LocalLow\The Pixel Hunt\Wednesdays. El dinero del parque. Cierra primero el juego.
+
+Game screen: Mandus's health
+= Pantalla del juego: la salud de Mandus
+
+Game screen: Lymbic energy, consumables and shards
+= Pantalla del juego: energía límbica, consumibles y fragmentos
+
+Game screen: health, stamina, health vials and ammunition
+= Pantalla del juego: salud, energía, viales de salud y munición
+
+Game screen: health, flashlight charge, medkits, ammunition, herbs and materials
+= Pantalla del juego: salud, carga de la linterna, botiquines, munición, hierbas y materiales
+
+Game screen: the current chapter and how many chapters are open
+= Pantalla del juego: el capítulo actual y cuántos capítulos están abiertos
+
+Game screen: floofs and health filament to spend
+= Pantalla del juego: floofs y filamento de salud para gastar
+
+Game screen: the money for the park
+= Pantalla del juego: el dinero del parque

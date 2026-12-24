@@ -68607,3 +68607,110 @@ This hero already has eight skills
 
 Choose a creature for this slot first
 = 先にこの枠のクリーチャーを選んでください
+
+# Screens: more PC games
+
+AutoSave_*.sav from Documents\Amnesia\Pig\<profile>. Mandus's health. Close the game first.
+= Documents\Amnesia\Pig\<profile> の AutoSave_*.sav。マンダスの体力。先にゲームを終了してください。
+
+HellIsUsSlot1Save1.sav and the other slot files from %LOCALAPPDATA%\HellIsUs\Saved\SaveGames. Lymbic energy, consumables and shards. Close the game first.
+= %LOCALAPPDATA%\HellIsUs\Saved\SaveGames の HellIsUsSlot1Save1.sav とほかのスロットファイル。リンビックエネルギー、消耗品、破片。先にゲームを終了してください。
+
+Lymbic energy
+= リンビックエネルギー
+
+Save_Slot01.sav from %LOCALAPPDATA%\Industria\Saved\SaveGames. Health, stamina, health vials and ammunition. Close the game first.
+= %LOCALAPPDATA%\Industria\Saved\SaveGames の Save_Slot01.sav。体力、スタミナ、回復薬、弾薬。先にゲームを終了してください。
+
+Health (1 is full)
+= 体力（1 で満タン）
+
+Energy (1 is full)
+= エネルギー（1 で満タン）
+
+In the magazine
+= 装填数
+
+save1.dat or saveauto.dat from %USERPROFILE%\AppData\LocalLow\Parabole\Kona 2\<user>\0. Health, flashlight charge and what you carry. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Parabole\Kona 2\<user>\0 の save1.dat または saveauto.dat。体力、懐中電灯の残量、持ち物。先にゲームを終了してください。
+
+Flashlight charge (1 is full)
+= 懐中電灯の残量（1 で満タン）
+
+25 cent coins
+= 25セント硬貨
+
+Revolver ammunition
+= リボルバーの弾
+
+Rifle ammunition
+= ライフルの弾
+
+Herbs and materials
+= 薬草と素材
+
+Stamina herbs
+= スタミナの薬草
+
+Frost herbs
+= 霜の薬草
+
+Labrador tea
+= ラブラドルティー
+
+Crowberries
+= ガンコウラン
+
+Building material
+= 建築資材
+
+Mistanite
+= ミスタナイト
+
+Red mistanite
+= 赤いミスタナイト
+
+NERO_GameSaveFile.dat. The chapter you are on and how far the chapter list is open. Close the game first.
+= NERO_GameSaveFile.dat。現在のチャプターと、チャプター一覧がどこまで開放されているか。先にゲームを終了してください。
+
+Chapters open
+= 開放済みチャプター
+
+slot0000__Dat.dat from %LOCALAPPDATA%\SouthOfMidnight\Saved\SaveSystem\<user>\SaveSlots (the Game Pass version keeps it under Packages\Microsoft.XGSMidnight_8wekyb3d8bbwe). Floofs and health filament to spend. Close the game first.
+= %LOCALAPPDATA%\SouthOfMidnight\Saved\SaveSystem\<user>\SaveSlots の slot0000__Dat.dat（Game Pass版は Packages\Microsoft.XGSMidnight_8wekyb3d8bbwe の中にあります）。使えるフルーフと体力の糸。先にゲームを終了してください。
+
+Floofs
+= フルーフ
+
+To spend
+= 使えるもの
+
+Health filament
+= 体力の糸
+
+Park
+= 公園
+
+gamedata.json from %USERPROFILE%\AppData\LocalLow\The Pixel Hunt\Wednesdays. The money for the park. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\The Pixel Hunt\Wednesdays の gamedata.json。公園の資金。先にゲームを終了してください。
+
+Game screen: Mandus's health
+= ゲーム画面: マンダスの体力
+
+Game screen: Lymbic energy, consumables and shards
+= ゲーム画面: リンビックエネルギー、消耗品、破片
+
+Game screen: health, stamina, health vials and ammunition
+= ゲーム画面: 体力、スタミナ、回復薬、弾薬
+
+Game screen: health, flashlight charge, medkits, ammunition, herbs and materials
+= ゲーム画面: 体力、懐中電灯の残量、救急キット、弾薬、薬草と素材
+
+Game screen: the current chapter and how many chapters are open
+= ゲーム画面: 現在のチャプターと開放済みのチャプター数
+
+Game screen: floofs and health filament to spend
+= ゲーム画面: 使えるフルーフと体力の糸
+
+Game screen: the money for the park
+= ゲーム画面: 公園の資金

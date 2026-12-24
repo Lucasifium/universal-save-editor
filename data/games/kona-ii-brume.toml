@@ -1,0 +1,43 @@
+name = "Kona II: Brume"
+tab = "Inventory"
+accent = [130, 170, 200]
+kind = ".NET BinaryFormatter (SavedGameModel)"
+markers = ["/FloatElements/0/Id", "/IntElements/0/Id", "/CreationTimeTicksUTC"]
+subtitle = '''save1.dat or saveauto.dat from %USERPROFILE%\AppData\LocalLow\Parabole\Kona 2\<user>\0. Health, flashlight charge and what you carry. Close the game first.'''
+tiles = [["Health", "/FloatElements/=?Id=PlayerHealth/Value"]]
+
+[[sections]]
+title = "Condition"
+rows = [
+    ["Health", "/FloatElements/=?Id=PlayerHealth/Value"],
+    ["Flashlight charge (1 is full)", "/FloatElements/=?Id=FlashlightBatteryLevel/Value"],
+]
+
+[[sections]]
+title = "Supplies"
+rows = [
+    ["Medkits", "/IntElements/=?Id=StackMedkitUsable_Quantity/Value"],
+    ["Batteries", "/IntElements/=?Id=StackBattery_Quantity/Value"],
+    ["Matches", "/IntElements/=?Id=StackMatches_Quantity/Value"],
+    ["25 cent coins", "/IntElements/=?Id=Stack25Cents_Quantity/Value"],
+]
+
+[[sections]]
+title = "Ammunition"
+rows = [
+    ["Revolver ammunition", "/IntElements/=?Id=StackRevolverAmmo_Quantity/Value"],
+    ["Shotgun shells", "/IntElements/=?Id=StackShotgunAmmo_Quantity/Value"],
+    ["Rifle ammunition", "/IntElements/=?Id=StackLeeEnfieldAmmo_Quantity/Value"],
+]
+
+[[sections]]
+title = "Herbs and materials"
+rows = [
+    ["Stamina herbs", "/IntElements/=?Id=StackStamHerb_Quantity/Value"],
+    ["Frost herbs", "/IntElements/=?Id=StackFrostHerb_Quantity/Value"],
+    ["Labrador tea", "/IntElements/=?Id=StackLabradorTeaHerb_Quantity/Value"],
+    ["Crowberries", "/IntElements/=?Id=StackCrowberryHerb_Quantity/Value"],
+    ["Building material", "/IntElements/=?Id=StackBuildingMaterial_Quantity/Value"],
+    ["Mistanite", "/IntElements/=?Id=StackMistanite_Quantity/Value"],
+    ["Red mistanite", "/IntElements/=?Id=StackMistaniteRed_Quantity/Value"],
+]

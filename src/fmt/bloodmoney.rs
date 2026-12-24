@@ -28,7 +28,7 @@ fn money_at(d: &[u8], slot: usize) -> Option<i32> {
 
 pub fn looks(d: &[u8]) -> bool {
     // 32 KB exactly is a cartridge's memory: Castlevania's on the Game Boy Advance starts with a name too.
-    if d.len() < MIN_LEN || d.len() > 40_000 || d.len() == 0x8000 || name(d).is_none() {
+    if d.len() < MIN_LEN || d.len() > 28_000 || d.len() == 0x8000 || name(d).is_none() {
         return false;
     }
     // The counters in every header are small (the second one can be -1 for none), and the

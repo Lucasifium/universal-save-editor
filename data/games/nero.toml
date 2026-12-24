@@ -1,0 +1,12 @@
+name = "N.E.R.O.: Nothing Ever Remains Obscure"
+tab = "Chapters"
+accent = [70, 120, 200]
+markers = ["/UnlockedLevel", "/LevelCheckpoints", "/CollectibleStatuses"]
+subtitle = '''NERO_GameSaveFile.dat. The chapter you are on and how far the chapter list is open. Close the game first.'''
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Current chapter", "/CurrentLevel"],
+    ["Chapters open", "/UnlockedLevel"],
+]

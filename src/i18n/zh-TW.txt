@@ -68603,3 +68603,110 @@ This hero already has eight skills
 
 Choose a creature for this slot first
 = 請先為此欄位選擇生物
+
+# Screens: more PC games
+
+AutoSave_*.sav from Documents\Amnesia\Pig\<profile>. Mandus's health. Close the game first.
+= Documents\Amnesia\Pig\<profile> 中的 AutoSave_*.sav。曼德斯的生命值。請先關閉遊戲。
+
+HellIsUsSlot1Save1.sav and the other slot files from %LOCALAPPDATA%\HellIsUs\Saved\SaveGames. Lymbic energy, consumables and shards. Close the game first.
+= %LOCALAPPDATA%\HellIsUs\Saved\SaveGames 中的 HellIsUsSlot1Save1.sav 與其他存檔欄位檔案。靈波能量、消耗品和碎片。請先關閉遊戲。
+
+Lymbic energy
+= 靈波能量
+
+Save_Slot01.sav from %LOCALAPPDATA%\Industria\Saved\SaveGames. Health, stamina, health vials and ammunition. Close the game first.
+= %LOCALAPPDATA%\Industria\Saved\SaveGames 中的 Save_Slot01.sav。生命值、體力、治療藥瓶和彈藥。請先關閉遊戲。
+
+Health (1 is full)
+= 生命值（1 為滿）
+
+Energy (1 is full)
+= 能量（1 為滿）
+
+In the magazine
+= 彈匣內
+
+save1.dat or saveauto.dat from %USERPROFILE%\AppData\LocalLow\Parabole\Kona 2\<user>\0. Health, flashlight charge and what you carry. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Parabole\Kona 2\<user>\0 中的 save1.dat 或 saveauto.dat。生命值、手電筒電量和攜帶的物品。請先關閉遊戲。
+
+Flashlight charge (1 is full)
+= 手電筒電量（1 為滿）
+
+25 cent coins
+= 25 美分硬幣
+
+Revolver ammunition
+= 左輪手槍彈藥
+
+Rifle ammunition
+= 步槍彈藥
+
+Herbs and materials
+= 藥草和材料
+
+Stamina herbs
+= 體力藥草
+
+Frost herbs
+= 寒霜藥草
+
+Labrador tea
+= 拉布拉多茶
+
+Crowberries
+= 岩高蘭果
+
+Building material
+= 建築材料
+
+Mistanite
+= 米斯坦礦
+
+Red mistanite
+= 紅色米斯坦礦
+
+NERO_GameSaveFile.dat. The chapter you are on and how far the chapter list is open. Close the game first.
+= NERO_GameSaveFile.dat。目前章節以及章節清單解鎖到哪裡。請先關閉遊戲。
+
+Chapters open
+= 已解鎖章節
+
+slot0000__Dat.dat from %LOCALAPPDATA%\SouthOfMidnight\Saved\SaveSystem\<user>\SaveSlots (the Game Pass version keeps it under Packages\Microsoft.XGSMidnight_8wekyb3d8bbwe). Floofs and health filament to spend. Close the game first.
+= %LOCALAPPDATA%\SouthOfMidnight\Saved\SaveSystem\<user>\SaveSlots 中的 slot0000__Dat.dat（Game Pass 版存放在 Packages\Microsoft.XGSMidnight_8wekyb3d8bbwe 下）。可花費的絨絮和生命絲線。請先關閉遊戲。
+
+Floofs
+= 絨絮
+
+To spend
+= 可花費
+
+Health filament
+= 生命絲線
+
+Park
+= 公園
+
+gamedata.json from %USERPROFILE%\AppData\LocalLow\The Pixel Hunt\Wednesdays. The money for the park. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\The Pixel Hunt\Wednesdays 中的 gamedata.json。公園的資金。請先關閉遊戲。
+
+Game screen: Mandus's health
+= 遊戲畫面：曼德斯的生命值
+
+Game screen: Lymbic energy, consumables and shards
+= 遊戲畫面：靈波能量、消耗品和碎片
+
+Game screen: health, stamina, health vials and ammunition
+= 遊戲畫面：生命值、體力、治療藥瓶和彈藥
+
+Game screen: health, flashlight charge, medkits, ammunition, herbs and materials
+= 遊戲畫面：生命值、手電筒電量、急救包、彈藥、藥草和材料
+
+Game screen: the current chapter and how many chapters are open
+= 遊戲畫面：目前章節和已解鎖的章節數
+
+Game screen: floofs and health filament to spend
+= 遊戲畫面：可花費的絨絮和生命絲線
+
+Game screen: the money for the park
+= 遊戲畫面：公園的資金

@@ -68606,3 +68606,110 @@ This hero already has eight skills
 
 Choose a creature for this slot first
 = Önce bu yuva için bir yaratık seç
+
+# Screens: more PC games
+
+AutoSave_*.sav from Documents\Amnesia\Pig\<profile>. Mandus's health. Close the game first.
+= Documents\Amnesia\Pig\<profile> içindeki AutoSave_*.sav. Mandus'un sağlığı. Önce oyunu kapatın.
+
+HellIsUsSlot1Save1.sav and the other slot files from %LOCALAPPDATA%\HellIsUs\Saved\SaveGames. Lymbic energy, consumables and shards. Close the game first.
+= %LOCALAPPDATA%\HellIsUs\Saved\SaveGames içindeki HellIsUsSlot1Save1.sav ve diğer yuva dosyaları. Limbik enerji, sarf malzemeleri ve kırıklar. Önce oyunu kapatın.
+
+Lymbic energy
+= Limbik enerji
+
+Save_Slot01.sav from %LOCALAPPDATA%\Industria\Saved\SaveGames. Health, stamina, health vials and ammunition. Close the game first.
+= %LOCALAPPDATA%\Industria\Saved\SaveGames içindeki Save_Slot01.sav. Sağlık, dayanıklılık, can şişeleri ve cephane. Önce oyunu kapatın.
+
+Health (1 is full)
+= Sağlık (1 doludur)
+
+Energy (1 is full)
+= Enerji (1 doludur)
+
+In the magazine
+= Şarjörde
+
+save1.dat or saveauto.dat from %USERPROFILE%\AppData\LocalLow\Parabole\Kona 2\<user>\0. Health, flashlight charge and what you carry. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Parabole\Kona 2\<user>\0 içindeki save1.dat veya saveauto.dat. Sağlık, el feneri şarjı ve taşıdıklarınız. Önce oyunu kapatın.
+
+Flashlight charge (1 is full)
+= El feneri şarjı (1 doludur)
+
+25 cent coins
+= 25 sentlik madeni paralar
+
+Revolver ammunition
+= Tabanca cephanesi
+
+Rifle ammunition
+= Tüfek cephanesi
+
+Herbs and materials
+= Otlar ve malzemeler
+
+Stamina herbs
+= Dayanıklılık otları
+
+Frost herbs
+= Ayaz otları
+
+Labrador tea
+= Labrador çayı
+
+Crowberries
+= Karga üzümleri
+
+Building material
+= Yapı malzemesi
+
+Mistanite
+= Mistanit
+
+Red mistanite
+= Kırmızı mistanit
+
+NERO_GameSaveFile.dat. The chapter you are on and how far the chapter list is open. Close the game first.
+= NERO_GameSaveFile.dat. Bulunduğunuz bölüm ve bölüm listesinin nereye kadar açık olduğu. Önce oyunu kapatın.
+
+Chapters open
+= Açık bölümler
+
+slot0000__Dat.dat from %LOCALAPPDATA%\SouthOfMidnight\Saved\SaveSystem\<user>\SaveSlots (the Game Pass version keeps it under Packages\Microsoft.XGSMidnight_8wekyb3d8bbwe). Floofs and health filament to spend. Close the game first.
+= %LOCALAPPDATA%\SouthOfMidnight\Saved\SaveSystem\<user>\SaveSlots içindeki slot0000__Dat.dat (Game Pass sürümü onu Packages\Microsoft.XGSMidnight_8wekyb3d8bbwe altında tutar). Harcanabilir floof ve sağlık ipliği. Önce oyunu kapatın.
+
+Floofs
+= Floof
+
+To spend
+= Harcanacaklar
+
+Health filament
+= Sağlık ipliği
+
+Park
+= Park
+
+gamedata.json from %USERPROFILE%\AppData\LocalLow\The Pixel Hunt\Wednesdays. The money for the park. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\The Pixel Hunt\Wednesdays içindeki gamedata.json. Park için para. Önce oyunu kapatın.
+
+Game screen: Mandus's health
+= Oyun ekranı: Mandus'un sağlığı
+
+Game screen: Lymbic energy, consumables and shards
+= Oyun ekranı: limbik enerji, sarf malzemeleri ve kırıklar
+
+Game screen: health, stamina, health vials and ammunition
+= Oyun ekranı: sağlık, dayanıklılık, can şişeleri ve cephane
+
+Game screen: health, flashlight charge, medkits, ammunition, herbs and materials
+= Oyun ekranı: sağlık, el feneri şarjı, ilk yardım çantaları, cephane, otlar ve malzemeler
+
+Game screen: the current chapter and how many chapters are open
+= Oyun ekranı: şu anki bölüm ve kaç bölümün açık olduğu
+
+Game screen: floofs and health filament to spend
+= Oyun ekranı: harcanabilir floof ve sağlık ipliği
+
+Game screen: the money for the park
+= Oyun ekranı: park için para

@@ -1,0 +1,36 @@
+name = "INDUSTRIA"
+tab = "Character"
+accent = [150, 110, 80]
+kind = "Unreal Engine save (INDUSTRIA_SaveGame_C)"
+markers = ["/PlayerData/HealthVials_80_C7BEE60F4C1C965AEACAE3AFDD390466", "/PlayerInventoryData/PistolAmmo_8_D987BD0345A671F42387E0B484A0277A"]
+subtitle = '''Save_Slot01.sav from %LOCALAPPDATA%\Industria\Saved\SaveGames. Health, stamina, health vials and ammunition. Close the game first.'''
+
+[[sections]]
+title = "Condition"
+rows = [
+    ["Health (1 is full)", "/PlayerData/Health_6_400A1929479B066B08BC3ABD814B0D62"],
+    ["Energy (1 is full)", "/PlayerData/Energy_8_8C017DEC40A7EF7C380987B9B7A5AF97"],
+    ["Health vials", "/PlayerData/HealthVials_80_C7BEE60F4C1C965AEACAE3AFDD390466"],
+]
+
+[[sections]]
+title = "Ammunition"
+rows = [
+    ["Pistol", "/PlayerInventoryData/PistolAmmo_8_D987BD0345A671F42387E0B484A0277A"],
+    ["Submachine gun", "/PlayerInventoryData/SMGAmmo_10_F3DA322D4ECFEB386DD361B93345E958"],
+    ["Rifle", "/PlayerInventoryData/RifleAmmo_12_B330219C4BBDF7E73B600D90C1047691"],
+    ["Shotgun", "/PlayerInventoryData/ShotgunAmmo_24_275F647B4373EF34AD3F27B3F125B8BD"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/WeaponList"
+name = ["/WeaponClass_5_4E4C3E1A47E8A7830BB9E997962B15D2"]
+cols = [["In the magazine", "/AmmoInMag_4_B5CC763E443F0A2493C0B3B1FB5655B0"]]
+names = [
+    ["/Game/Industria/Blueprints/Weapons/InventoryWeapon_SMG.InventoryWeapon_SMG_C", "Submachine gun"],
+    ["/Game/Industria/Blueprints/Weapons/InventoryWeapon_Rifle.InventoryWeapon_Rifle_C", "Rifle"],
+    ["/Game/Industria/Blueprints/Weapons/InventoryWeapon_Pistol.InventoryWeapon_Pistol_C", "Pistol"],
+    ["/Game/Industria/Blueprints/Weapons/InventoryWeapon_Pickaxe.InventoryWeapon_Pickaxe_C", "Pickaxe"],
+    ["/Game/Industria/Blueprints/Weapons/InventoryWeapon_Shotgun.InventoryWeapon_Shotgun_C", "Shotgun"],
+]

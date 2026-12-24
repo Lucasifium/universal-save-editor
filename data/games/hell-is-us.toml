@@ -1,0 +1,80 @@
+name = "Hell Is Us"
+tab = "Inventory"
+accent = [190, 90, 70]
+kind = "Unreal Engine save (CharlieSaveGame)"
+markers = ["/Player/AttributeState/LymbicEnergy", "/Player/Inventory/Items"]
+subtitle = '''HellIsUsSlot1Save1.sav and the other slot files from %LOCALAPPDATA%\HellIsUs\Saved\SaveGames. Lymbic energy, consumables and shards. Close the game first.'''
+tiles = [["Lymbic energy", "/Player/AttributeState/LymbicEnergy"]]
+
+[[sections]]
+title = "Character"
+rows = [["Lymbic energy", "/Player/AttributeState/LymbicEnergy"]]
+
+[[tables]]
+title = "Consumables"
+path = "/Player/Inventory/Items"
+name = ["/ItemData"]
+cols = [["Amount", "/Quantity"]]
+only = ["Civilian medicine, tier 1", "Civilian medicine, tier 2", "Civilian medicine, tier 3", "Military medicine, tier 1", "Military medicine, tier 2", "Military medicine, tier 3", "Food, tier 1", "Food, tier 2", "Food, tier 3", "Drone booster, tier 1", "Drone booster, tier 2", "Drone booster, tier 3", "Lymbic booster, tier 1", "Lymbic booster, tier 2", "Lymbic booster, tier 3", "Lymbic charger, tier 1", "Lymbic charger, tier 2", "Lymbic charger, tier 3", "Tuning stone, tier 1", "Tuning stone, tier 2", "Tuning stone, tier 3", "Amin prism, tier 1", "Amin prism, tier 2", "Amin prism, tier 3", "Rage deflector, tier 1", "Rage deflector, tier 2", "Rage deflector, tier 3", "Ecstasy deflector, tier 1", "Ecstasy deflector, tier 2", "Ecstasy deflector, tier 3", "Grief deflector, tier 1", "Grief deflector, tier 2", "Grief deflector, tier 3", "Terror deflector, tier 1", "Terror deflector, tier 2", "Terror deflector, tier 3"]
+names = [
+    ["/Game/Items/Consumables/MedicineCivilian/Cons_MedicineCivilianT01_DA:Cons_MedicineCivilianT01_DA", "Civilian medicine, tier 1"],
+    ["/Game/Items/Consumables/MedicineCivilian/Cons_MedicineCivilianT02_DA:Cons_MedicineCivilianT02_DA", "Civilian medicine, tier 2"],
+    ["/Game/Items/Consumables/MedicineCivilian/Cons_MedicineCivilianT03_DA:Cons_MedicineCivilianT03_DA", "Civilian medicine, tier 3"],
+    ["/Game/Items/Consumables/MedicineMilitary/Cons_MedicineMilitaryT01_DA:Cons_MedicineMilitaryT01_DA", "Military medicine, tier 1"],
+    ["/Game/Items/Consumables/MedicineMilitary/Cons_MedicineMilitaryT02_DA:Cons_MedicineMilitaryT02_DA", "Military medicine, tier 2"],
+    ["/Game/Items/Consumables/MedicineMilitary/Cons_MedicineMilitaryT03_DA:Cons_MedicineMilitaryT03_DA", "Military medicine, tier 3"],
+    ["/Game/Items/Consumables/FoodCivilian/Cons_FoodCivilianT01_DA:Cons_FoodCivilianT01_DA", "Food, tier 1"],
+    ["/Game/Items/Consumables/FoodCivilian/Cons_FoodCivilianT02_DA:Cons_FoodCivilianT02_DA", "Food, tier 2"],
+    ["/Game/Items/Consumables/FoodCivilian/Cons_FoodCivilianT03_DA:Cons_FoodCivilianT03_DA", "Food, tier 3"],
+    ["/Game/Items/Consumables/DroneBooster/Cons_DroneBoosterT01_DA:Cons_DroneBoosterT01_DA", "Drone booster, tier 1"],
+    ["/Game/Items/Consumables/DroneBooster/Cons_DroneBoosterT02_DA:Cons_DroneBoosterT02_DA", "Drone booster, tier 2"],
+    ["/Game/Items/Consumables/DroneBooster/Cons_DroneBoosterT03_DA:Cons_DroneBoosterT03_DA", "Drone booster, tier 3"],
+    ["/Game/Items/Consumables/LymbicBooster/Cons_LymbicBoosterT01_DA:Cons_LymbicBoosterT01_DA", "Lymbic booster, tier 1"],
+    ["/Game/Items/Consumables/LymbicBooster/Cons_LymbicBoosterT02_DA:Cons_LymbicBoosterT02_DA", "Lymbic booster, tier 2"],
+    ["/Game/Items/Consumables/LymbicBooster/Cons_LymbicBoosterT03_DA:Cons_LymbicBoosterT03_DA", "Lymbic booster, tier 3"],
+    ["/Game/Items/Consumables/LymbicCharger/Cons_LymbicChargerT01_DA:Cons_LymbicChargerT01_DA", "Lymbic charger, tier 1"],
+    ["/Game/Items/Consumables/LymbicCharger/Cons_LymbicChargerT02_DA:Cons_LymbicChargerT02_DA", "Lymbic charger, tier 2"],
+    ["/Game/Items/Consumables/LymbicCharger/Cons_LymbicChargerT03_DA:Cons_LymbicChargerT03_DA", "Lymbic charger, tier 3"],
+    ["/Game/Items/Consumables/TuningStone/Cons_TuningStoneT01_DA:Cons_TuningStoneT01_DA", "Tuning stone, tier 1"],
+    ["/Game/Items/Consumables/TuningStone/Cons_TuningStoneT02_DA:Cons_TuningStoneT02_DA", "Tuning stone, tier 2"],
+    ["/Game/Items/Consumables/TuningStone/Cons_TuningStoneT03_DA:Cons_TuningStoneT03_DA", "Tuning stone, tier 3"],
+    ["/Game/Items/Consumables/AminPrism/Cons_AminPrismT01_DA:Cons_AminPrismT01_DA", "Amin prism, tier 1"],
+    ["/Game/Items/Consumables/AminPrism/Cons_AminPrismT02_DA:Cons_AminPrismT02_DA", "Amin prism, tier 2"],
+    ["/Game/Items/Consumables/AminPrism/Cons_AminPrismT03_DA:Cons_AminPrismT03_DA", "Amin prism, tier 3"],
+    ["/Game/Items/Consumables/Deflectors/Cons_DeflectorRageT01_DA:Cons_DeflectorRageT01_DA", "Rage deflector, tier 1"],
+    ["/Game/Items/Consumables/Deflectors/Cons_DeflectorRageT02_DA:Cons_DeflectorRageT02_DA", "Rage deflector, tier 2"],
+    ["/Game/Items/Consumables/Deflectors/Cons_DeflectorRageT03_DA:Cons_DeflectorRageT03_DA", "Rage deflector, tier 3"],
+    ["/Game/Items/Consumables/Deflectors/Cons_DeflectorEcstasyT01_DA:Cons_DeflectorEcstasyT01_DA", "Ecstasy deflector, tier 1"],
+    ["/Game/Items/Consumables/Deflectors/Cons_DeflectorEcstasyT02_DA:Cons_DeflectorEcstasyT02_DA", "Ecstasy deflector, tier 2"],
+    ["/Game/Items/Consumables/Deflectors/Cons_DeflectorEcstasyT03_DA:Cons_DeflectorEcstasyT03_DA", "Ecstasy deflector, tier 3"],
+    ["/Game/Items/Consumables/Deflectors/Cons_DeflectorGriefT01_DA:Cons_DeflectorGriefT01_DA", "Grief deflector, tier 1"],
+    ["/Game/Items/Consumables/Deflectors/Cons_DeflectorGriefT02_DA:Cons_DeflectorGriefT02_DA", "Grief deflector, tier 2"],
+    ["/Game/Items/Consumables/Deflectors/Cons_DeflectorGriefT03_DA:Cons_DeflectorGriefT03_DA", "Grief deflector, tier 3"],
+    ["/Game/Items/Consumables/Deflectors/Cons_DeflectorTerrorT01_DA:Cons_DeflectorTerrorT01_DA", "Terror deflector, tier 1"],
+    ["/Game/Items/Consumables/Deflectors/Cons_DeflectorTerrorT02_DA:Cons_DeflectorTerrorT02_DA", "Terror deflector, tier 2"],
+    ["/Game/Items/Consumables/Deflectors/Cons_DeflectorTerrorT03_DA:Cons_DeflectorTerrorT03_DA", "Terror deflector, tier 3"],
+]
+
+[[tables]]
+title = "Shards"
+path = "/Player/Inventory/Items"
+name = ["/ItemData"]
+cols = [["Amount", "/Quantity"]]
+only = ["Neutral shards, grade 1", "Neutral shards, grade 2", "Neutral shards, grade 3", "Rage shards, grade 1", "Rage shards, grade 2", "Rage shards, grade 3", "Ecstasy shards, grade 1", "Ecstasy shards, grade 2", "Ecstasy shards, grade 3", "Grief shards, grade 1", "Grief shards, grade 2", "Grief shards, grade 3", "Terror shards, grade 1", "Terror shards, grade 2", "Terror shards, grade 3"]
+names = [
+    ["/Game/Items/CraftingMaterials/ShardsNeutral/Craft_Shards_Neutral_G01_DA:Craft_Shards_Neutral_G01_DA", "Neutral shards, grade 1"],
+    ["/Game/Items/CraftingMaterials/ShardsNeutral/Craft_Shards_Neutral_G02_DA:Craft_Shards_Neutral_G02_DA", "Neutral shards, grade 2"],
+    ["/Game/Items/CraftingMaterials/ShardsNeutral/Craft_Shards_Neutral_G03_DA:Craft_Shards_Neutral_G03_DA", "Neutral shards, grade 3"],
+    ["/Game/Items/CraftingMaterials/ShardsRage/Craft_Shards_Rage_G01_DA:Craft_Shards_Rage_G01_DA", "Rage shards, grade 1"],
+    ["/Game/Items/CraftingMaterials/ShardsRage/Craft_Shards_Rage_G02_DA:Craft_Shards_Rage_G02_DA", "Rage shards, grade 2"],
+    ["/Game/Items/CraftingMaterials/ShardsRage/Craft_Shards_Rage_G03_DA:Craft_Shards_Rage_G03_DA", "Rage shards, grade 3"],
+    ["/Game/Items/CraftingMaterials/ShardsEcstasy/Craft_Shards_Ecstasy_G01_DA:Craft_Shards_Ecstasy_G01_DA", "Ecstasy shards, grade 1"],
+    ["/Game/Items/CraftingMaterials/ShardsEcstasy/Craft_Shards_Ecstasy_G02_DA:Craft_Shards_Ecstasy_G02_DA", "Ecstasy shards, grade 2"],
+    ["/Game/Items/CraftingMaterials/ShardsEcstasy/Craft_Shards_Ecstasy_G03_DA:Craft_Shards_Ecstasy_G03_DA", "Ecstasy shards, grade 3"],
+    ["/Game/Items/CraftingMaterials/ShardsGrief/Craft_Shards_Grief_G01_DA:Craft_Shards_Grief_G01_DA", "Grief shards, grade 1"],
+    ["/Game/Items/CraftingMaterials/ShardsGrief/Craft_Shards_Grief_G02_DA:Craft_Shards_Grief_G02_DA", "Grief shards, grade 2"],
+    ["/Game/Items/CraftingMaterials/ShardsGrief/Craft_Shards_Grief_G03_DA:Craft_Shards_Grief_G03_DA", "Grief shards, grade 3"],
+    ["/Game/Items/CraftingMaterials/ShardsTerror/Craft_Shards_Terror_G01_DA:Craft_Shards_Terror_G01_DA", "Terror shards, grade 1"],
+    ["/Game/Items/CraftingMaterials/ShardsTerror/Craft_Shards_Terror_G02_DA:Craft_Shards_Terror_G02_DA", "Terror shards, grade 2"],
+    ["/Game/Items/CraftingMaterials/ShardsTerror/Craft_Shards_Terror_G03_DA:Craft_Shards_Terror_G03_DA", "Terror shards, grade 3"],
+]
