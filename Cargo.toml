@@ -2,7 +2,7 @@
 name = "universal_save_editor"
 version = "0.9.18"
 edition = "2021"
-description = "Universal Save Editor: a free, offline save editor and manager (with backups and restore) for 1760+ PC and console games"
+description = "Universal Save Editor: a free, offline save editor and manager (with backups and restore) for 1770+ PC and console games"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/Lucasifium/universal-save-editor"
 
