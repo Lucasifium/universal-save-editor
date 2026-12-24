@@ -8,7 +8,9 @@ use super::uprops::spaced;
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "The Outer Worlds save";
-const HEAD: &[u8] = b"\x05\0\0\0SGDF\0\x01\0\0\0\x09\0";
+const HEAD: &[u8] = b"\x05\0\0\0SGDF\0\x01\0\0\0";
+/// The layout of the first release, and of Spacer's Choice Edition.
+const LAYOUTS: [[u8; 2]; 2] = [[9, 0], [10, 0]];
 /// How a component starts: its tag, version, instance, class and size.
 const COMPONENT: &[u8] = b"\x05\0\0\0CSHF\0";
 const COMPONENT_HEAD: usize = 25;
@@ -38,7 +40,7 @@ fn text(d: &[u8], at: usize) -> Option<(&str, usize)> {
 
 /// The save once the zlib layer around it is off.
 pub fn looks(d: &[u8]) -> bool {
-    d.starts_with(HEAD)
+    d.starts_with(HEAD) && LAYOUTS.iter().any(|v| d[HEAD.len()..].starts_with(v))
 }
 
 /// Where the file `name` stands in the save, if there is exactly one that starts with `tag`.
@@ -322,5 +324,13 @@ mod tests {
     #[test]
     fn runs_of_edits_hold() {
         crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
+
+    #[test]
+    fn both_layouts_are_known() {
+        for v in LAYOUTS {
+            assert!(looks(&[HEAD, &v[..]].concat()));
+        }
+        assert!(!looks(&[HEAD, &[11, 0][..]].concat()));
     }
 }
