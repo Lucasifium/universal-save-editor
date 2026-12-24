@@ -4284,6 +4284,7 @@ checksum = "ebc1c04c71510c7f702b52b7c350734c9ff1295c464a03335b00bb84fc54f853"
 name = "universal_save_editor"
 version = "0.9.18"
 dependencies = [
+ "ab_glyph",
  "aes",
  "base64 0.22.1",
  "blowfish",

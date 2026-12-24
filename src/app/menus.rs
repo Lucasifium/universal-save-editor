@@ -26,7 +26,7 @@ impl App {
         {
             let has = self.doc.is_some();
             ui.menu_button(tr("File"), |ui| {
-                if ui.add(egui::Button::new(tr("Open\u{2026}")).shortcut_text("Ctrl+O")).clicked() {
+                if ui.add(egui::Button::new(tr("Open\u{2026}")).shortcut_text(crate::platform::keys("Ctrl+O"))).clicked() {
                     ui.close_menu();
                     self.ask(Ask::Open, None, None);
                 }
@@ -57,7 +57,7 @@ impl App {
                     self.open_as(w);
                 }
                 ui.separator();
-                if ui.add_enabled(has, egui::Button::new(tr("Save")).shortcut_text("Ctrl+S")).clicked() {
+                if ui.add_enabled(has, egui::Button::new(tr("Save")).shortcut_text(crate::platform::keys("Ctrl+S"))).clicked() {
                     ui.close_menu();
                     self.save_clicked();
                 }
@@ -76,7 +76,7 @@ impl App {
                         self.request_open(p);
                     }
                 }
-                if ui.add_enabled(has, egui::Button::new(tr("Close save")).shortcut_text("Ctrl+W")).clicked() {
+                if ui.add_enabled(has, egui::Button::new(tr("Close save")).shortcut_text(crate::platform::keys("Ctrl+W"))).clicked() {
                     ui.close_menu();
                     self.close_clicked();
                 }
@@ -189,21 +189,21 @@ impl App {
             });
             self.point_at(ui, backups_menu.response.rect, 3);
             ui.menu_button(tr("Edit"), |ui| {
-                if ui.add_enabled(!self.undo.is_empty(), egui::Button::new(tr("Undo")).shortcut_text("Ctrl+Z")).clicked() {
+                if ui.add_enabled(!self.undo.is_empty(), egui::Button::new(tr("Undo")).shortcut_text(crate::platform::keys("Ctrl+Z"))).clicked() {
                     ui.close_menu();
                     self.undo_redo(true);
                 }
-                if ui.add_enabled(!self.redo.is_empty(), egui::Button::new(tr("Redo")).shortcut_text("Ctrl+Y")).clicked() {
+                if ui.add_enabled(!self.redo.is_empty(), egui::Button::new(tr("Redo")).shortcut_text(crate::platform::keys("Ctrl+Y"))).clicked() {
                     ui.close_menu();
                     self.undo_redo(false);
                 }
                 ui.separator();
-                if ui.add_enabled(has, egui::Button::new(tr("Find\u{2026}")).shortcut_text("Ctrl+F")).clicked() {
+                if ui.add_enabled(has, egui::Button::new(tr("Find\u{2026}")).shortcut_text(crate::platform::keys("Ctrl+F"))).clicked() {
                     ui.close_menu();
                     self.focus_search = true;
                     self.focus_game_find = self.tab == Tab::Game;
                 }
-                if ui.add(egui::Button::new(tr("Search everything\u{2026}")).shortcut_text("Ctrl+K")).on_hover_text(tr("Search everything: commands, games, recent files and values")).clicked() {
+                if ui.add(egui::Button::new(tr("Search everything\u{2026}")).shortcut_text(crate::platform::keys("Ctrl+K"))).on_hover_text(tr("Search everything: commands, games, recent files and values")).clicked() {
                     ui.close_menu();
                     self.open_palette();
                 }
@@ -236,7 +236,7 @@ impl App {
                 ui.label(tr("Theme:"));
                 changed |= self.theme_choice(ui);
                 ui.separator();
-                ui.weak(tr("Zoom: Ctrl + / Ctrl \u{2212} / Ctrl 0"));
+                ui.weak(crate::platform::keys(tr("Zoom: Ctrl + / Ctrl \u{2212} / Ctrl 0")));
                 ui.separator();
                 let structured = self.doc.as_ref().is_some_and(|d| !matches!(d.content, Content::Binary(_)));
                 if ui.add_enabled(structured, egui::Button::new(tr("Show decoded data as hex"))).clicked() {

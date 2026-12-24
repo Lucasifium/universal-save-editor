@@ -721,7 +721,7 @@ impl App {
                     tr("Name it"),
                     trf("{0} left. Click one to select it, then type a name under Named values and press Add; the name is remembered for this file. To narrow them further, change the number in the game again and Refine.", &[&left]),
                 ),
-                (tr("Change it"), tr("Type the new number next to its name and press Set, then save with Ctrl+S. Load the save in the game to check.").into()),
+                (tr("Change it"), crate::platform::keys(tr("Type the new number next to its name and press Set, then save with Ctrl+S. Load the save in the game to check.")).into()),
             ];
             for (i, (title, text)) in steps.iter().enumerate() {
                 let n = i + 1;

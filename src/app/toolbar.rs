@@ -39,7 +39,7 @@ impl App {
         let pad = 2.0 * ui.spacing().button_padding.x + ui.spacing().item_spacing.x;
         let dismiss_w = width(ui, tr("Dismiss")) + pad;
         let more_w = width(ui, tr("More")).max(width(ui, tr("Less"))) + pad;
-        let note = crate::i18n::tr_any(&self.doc_note).to_string();
+        let note = crate::platform::keys(crate::i18n::tr_any(&self.doc_note));
         // The strip stays one line: a note that doesn't fit on it is cut short, with More.
         let fits = width(ui, &note) <= ui.available_width() - dismiss_w - 8.0;
         let (mut dismiss, mut toggle) = (false, false);
@@ -99,7 +99,7 @@ impl App {
         };
         // As wide as "Save (999)", so the buttons after it don't move as the count changes.
         let b = ui.add_enabled(self.dirty, save_btn.min_size(egui::vec2(count_width(ui, hi, tr("Save")), 0.0)));
-        if widgets::named(b, egui::WidgetType::Button, &label).on_hover_text(tr("Save changes to the file (Ctrl+S)")).clicked() {
+        if widgets::named(b, egui::WidgetType::Button, &label).on_hover_text(crate::platform::keys(tr("Save changes to the file (Ctrl+S)"))).clicked() {
             self.save_clicked();
         }
     }
@@ -153,7 +153,7 @@ impl App {
         row(ui, &mut |ui| {
             // These buttons start with an icon glyph: `named` keeps it out of what a screen reader says.
             let b = ui.button(widgets::icon_text(ui, hi, icon::OPEN, tr("Open")));
-            if widgets::named(b, egui::WidgetType::Button, tr("Open")).on_hover_text(tr("Open a save file (Ctrl+O)")).clicked() {
+            if widgets::named(b, egui::WidgetType::Button, tr("Open")).on_hover_text(crate::platform::keys(tr("Open a save file (Ctrl+O)"))).clicked() {
                 self.ask(Ask::Open, None, None);
             }
             if !cfg!(target_os = "android")
@@ -171,11 +171,11 @@ impl App {
                 ui.separator();
             }
             let b = ui.add_enabled(!self.undo.is_empty(), egui::Button::new(widgets::icon_text(ui, hi, icon::UNDO, tr("Undo"))));
-            if widgets::named(b, egui::WidgetType::Button, tr("Undo")).on_hover_text(tr("Ctrl+Z")).clicked() {
+            if widgets::named(b, egui::WidgetType::Button, tr("Undo")).on_hover_text(crate::platform::keys(tr("Ctrl+Z"))).clicked() {
                 self.undo_redo(true);
             }
             let b = ui.add_enabled(!self.redo.is_empty(), egui::Button::new(widgets::icon_text(ui, hi, icon::REDO, tr("Redo"))));
-            if widgets::named(b, egui::WidgetType::Button, tr("Redo")).on_hover_text(tr("Ctrl+Y")).clicked() {
+            if widgets::named(b, egui::WidgetType::Button, tr("Redo")).on_hover_text(crate::platform::keys(tr("Ctrl+Y"))).clicked() {
                 self.undo_redo(false);
             }
             if self.doc.is_some() {
@@ -183,7 +183,7 @@ impl App {
                     ui.separator();
                 }
                 let b = ui.button(tr("Close save"));
-                if b.on_hover_text(tr("Close this save and go back to the start page (Ctrl+W)")).clicked() {
+                if b.on_hover_text(crate::platform::keys(tr("Close this save and go back to the start page (Ctrl+W)"))).clicked() {
                     self.close_clicked();
                 }
                 if !WEB && ui.button(tr("Save manager")).on_hover_text(tr("All backups of this save in one window: restore, compare, delete, name. Restoring backs up the current save first.")).clicked() {
@@ -229,7 +229,7 @@ impl App {
             widgets::named(m, egui::WidgetType::Button, tr("Menu")).on_hover_text(tr("Menu"));
             ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                 self.save_button(ui);
-                if self.doc.is_some() && widgets::symbol_button(ui, "\u{00D7}", tr("Close save"), tr("Close this save and go back to the start page (Ctrl+W)")).clicked() {
+                if self.doc.is_some() && widgets::symbol_button(ui, "\u{00D7}", tr("Close save"), &crate::platform::keys(tr("Close this save and go back to the start page (Ctrl+W)"))).clicked() {
                     self.close_clicked();
                 }
                 let b = ui.add_enabled(!self.undo.is_empty(), egui::Button::new(widgets::icon(hi, icon::UNDO, "\u{21A9}").size(17.0)));

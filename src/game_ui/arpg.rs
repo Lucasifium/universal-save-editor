@@ -167,13 +167,16 @@ pub fn titan_quest(ui: &mut Ui, cx: &mut GameCtx) {
                 ]);
                 ui.weak(tr("The game allows two masteries, the second from level 8. Each skill point bought back makes the next one cost more, so 0 brings the price back to the start."));
             });
-            panel(ui, "Record", |ui| {
-                cx.open_attributes(ui, &[("Kills", "/Statistics/Kills"), ("Deaths", "/Statistics/Deaths")]);
-                if let Some(n) = cx.int("/Statistics/Play time (seconds)") {
-                    ui.add_space(4.0);
-                    fact(ui, "Played", &crate::i18n::trf("{0} hours", &[&format!("{:.1}", n as f64 / 3600.0)]), accent);
-                }
-            });
+            // Not every character file carries these.
+            if ["Kills", "Deaths", "Play time (seconds)"].iter().any(|k| cx.get(&join("/Statistics", k)).is_some()) {
+                panel(ui, "Record", |ui| {
+                    cx.open_attributes(ui, &[("Kills", "/Statistics/Kills"), ("Deaths", "/Statistics/Deaths")]);
+                    if let Some(n) = cx.int("/Statistics/Play time (seconds)") {
+                        ui.add_space(4.0);
+                        fact(ui, "Played", &crate::i18n::trf("{0} hours", &[&format!("{:.1}", n as f64 / 3600.0)]), accent);
+                    }
+                });
+            }
         }
     });
     if !keys(cx, "/Skills").is_empty() {

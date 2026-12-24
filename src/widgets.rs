@@ -817,11 +817,11 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
                     // centred row the second one ("+") sat lower than the first.
                     let pad = ui.spacing().button_padding.y;
                     ui.spacing_mut().button_padding.y = 0.0;
-                    let tip = tr("Decrease by 1 (Shift: 10, Ctrl: 100)");
+                    let tip = &crate::platform::keys(tr("Decrease by 1 (Shift: 10, Ctrl: 100)"));
                     if named(ui.add_sized([side, side], egui::Button::new(egui::RichText::new("\u{2212}").color(theme::fg(ui, theme::ACCENT)))), egui::WidgetType::Button, tip).on_hover_text(tip).clicked() {
                         out = Some(clamp_to(range.clone(), Value::from(i.saturating_sub(step))));
                     }
-                    let tip = tr("Increase by 1 (Shift: 10, Ctrl: 100)");
+                    let tip = &crate::platform::keys(tr("Increase by 1 (Shift: 10, Ctrl: 100)"));
                     if named(ui.add_sized([side, side], egui::Button::new(egui::RichText::new("+").color(theme::fg(ui, theme::ACCENT)))), egui::WidgetType::Button, tip).on_hover_text(tip).clicked() {
                         out = Some(clamp_to(range.clone(), Value::from(i.saturating_add(step))));
                     }

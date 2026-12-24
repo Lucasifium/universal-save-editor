@@ -6,6 +6,10 @@
 - New screens for You Are Empty, Chasm: The Rift, Alone in the Dark (2024), Amnesia: A Machine for Pigs, Hell Is Us, INDUSTRIA, Kona II: Brume, N.E.R.O.: Nothing Ever Remains Obscure, South of Midnight and Wednesdays.
 - Saves from older Unreal Engine games, such as Gears of War 4, Gears 5 and What Remains of Edith Finch, now open as values.
 - Some saves of other games no longer open on the Hitman: Blood Money screen.
+- Japanese and Chinese text now sits on the same line as the numbers and English words beside it, and on a Mac Japanese is drawn with a Japanese font.
+- On a Mac, menus and tips name the Cmd key, and Ctrl+Tab switches between open saves.
+- The Preferences window is as tall as its settings need and scrolls only in a short program window, instead of stopping partway.
+- Titan Quest: no empty Record tab for a character file without kill and death counts.
 - BONELAB: a new screen for unlocked avatars, weapons and items, ammunition by level and the weapons in your holsters.
 
 ## 0.9.18

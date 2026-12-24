@@ -597,7 +597,7 @@ impl App {
                 let s = score(&w, &c.search_text())?;
                 let right = match c.ticked(self) {
                     Some(on) => (if on { tr("On") } else { tr("Off") }).to_string(),
-                    None => c.shortcut().unwrap_or_default().to_string(),
+                    None => crate::platform::keys(c.shortcut().unwrap_or_default()),
                 };
                 Some((s, i, Hit { group: Group::Commands, act: Act::Cmd(c), label: c.label(), sub: String::new(), right, enabled, tip: None }))
             })

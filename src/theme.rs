@@ -72,6 +72,38 @@ fn load(path: &str) -> Option<FontData> {
     std::fs::read(path).ok().map(FontData::from_owned)
 }
 
+/// `load`, reading each file once and keeping it: a font used by two families, or installed
+/// again after a change of language, is not held twice.
+fn load_shared(path: &str) -> Option<FontData> {
+    static READ: std::sync::Mutex<Vec<(String, &[u8])>> = std::sync::Mutex::new(Vec::new());
+    let mut read = READ.lock().unwrap_or_else(|e| e.into_inner());
+    if let Some((_, bytes)) = read.iter().find(|(p, _)| p == path) {
+        return Some(FontData::from_static(bytes));
+    }
+    let bytes: &[u8] = std::fs::read(path).ok()?.leak();
+    read.push((path.to_string(), bytes));
+    Some(FontData::from_static(bytes))
+}
+
+/// A font's ascender, descender (negative) and line gap, as fractions of its em.
+fn vertical_metrics(data: &FontData) -> Option<[f32; 3]> {
+    use ab_glyph::Font as _;
+    let font = ab_glyph::FontRef::try_from_slice_and_index(&data.font, data.index).ok()?;
+    let em = font.units_per_em()?;
+    Some([font.ascent_unscaled() / em, font.descent_unscaled() / em, font.line_gap_unscaled() / em])
+}
+
+/// The `y_offset_factor` that puts a fallback font's text on the main font's baseline.
+///
+/// egui places a fallback glyph at its own ascent, moved by half the difference of the two
+/// line heights, so a font with other proportions (most Japanese and Chinese ones) sits above
+/// or below the digits and Latin words in the same line.
+fn baseline_tweak([ascent, descent, gap]: [f32; 3], [f_ascent, f_descent, f_gap]: [f32; 3]) -> f32 {
+    let below = 0.5 * (f_ascent + f_descent - f_gap) - 0.5 * (ascent + descent - gap);
+    // egui scales the factor by the fallback font's own height.
+    -below / (f_ascent - f_descent)
+}
+
 /// Install fonts. Returns true if an icon font is available.
 pub fn install_fonts(ctx: &egui::Context) -> bool {
     let (fonts, has_icons) = definitions(false);
@@ -159,8 +191,11 @@ fn cjk_fonts() -> Vec<String> {
         ]
     } else if cfg!(target_os = "macos") {
         vec![
-            ("ja", vec!["/System/Library/Fonts/Hiragino Sans GB.ttc".into(), "/System/Library/Fonts/STHeiti Light.ttc".into(), "/System/Library/Fonts/Supplemental/Arial Unicode.ttf".into(), "/Library/Fonts/Arial Unicode.ttf".into()]),
-            ("tc", vec!["/System/Library/Fonts/STHeiti Medium.ttc".into(), "/System/Library/Fonts/PingFang.ttc".into()]),
+            ("ja", vec!["/System/Library/Fonts/ヒラギノ角ゴシック W3.ttc".into(), "/System/Library/Fonts/Hiragino Sans GB.ttc".into(), "/System/Library/Fonts/STHeiti Light.ttc".into(), "/System/Library/Fonts/Supplemental/Arial Unicode.ttf".into(), "/Library/Fonts/Arial Unicode.ttf".into()]),
+            ("sc", vec!["/System/Library/Fonts/Hiragino Sans GB.ttc".into()]),
+            // Hiragino Sans GB holds the Traditional characters in a regular weight; STHeiti Medium
+            // made every line of a Traditional Chinese interface look bold.
+            ("tc", vec!["/System/Library/Fonts/Hiragino Sans GB.ttc".into(), "/System/Library/Fonts/PingFang.ttc".into(), "/System/Library/Fonts/STHeiti Medium.ttc".into()]),
             ("ko", vec!["/System/Library/Fonts/AppleSDGothicNeo.ttc".into()]),
         ]
     } else if cfg!(target_os = "android") {
@@ -196,7 +231,10 @@ fn cjk_fonts() -> Vec<String> {
     };
     // Stable: the language's own script first, the others as listed.
     groups.sort_by_key(|(script, _)| *script != first);
-    let found: Vec<String> = groups.into_iter().filter_map(|(_, g)| g.into_iter().find(|p| std::path::Path::new(p).is_file())).collect();
+    let mut found: Vec<String> = groups.into_iter().filter_map(|(_, g)| g.into_iter().find(|p| std::path::Path::new(p).is_file())).collect();
+    // One file can serve two scripts; it is loaded once.
+    let mut seen = std::collections::HashSet::new();
+    found.retain(|p| seen.insert(p.clone()));
     // The Linux per-script files and the all-in-one collection overlap: the first two suffice.
     if cfg!(all(unix, not(target_os = "macos"), not(target_os = "android"))) {
         return found.into_iter().take(2).collect();
@@ -236,15 +274,26 @@ fn definitions(cjk: bool) -> (FontDefinitions, bool) {
     // before the symbol fonts: those carry heavy picture forms of the full-width "?", "!" and
     // brackets that Japanese and Chinese sentences are full of.
     if cjk {
+        // The baseline to meet differs between the two families, so each gets its own copy
+        // of the settings (the file itself is shared).
+        let families = [(FontFamily::Proportional, ""), (FontFamily::Monospace, "_mono")].map(|(fam, suffix)| {
+            let first = fonts.families.get(&fam).and_then(|l| l.first());
+            let main = first.and_then(|n| fonts.font_data.get(n)).and_then(vertical_metrics);
+            (fam, suffix, main)
+        });
         for (i, path) in cjk_fonts().iter().enumerate() {
-            if let Some(d) = load(path) {
-                let name = format!("cjk{i}");
-                fonts.font_data.insert(name.clone(), d);
-                for fam in [FontFamily::Proportional, FontFamily::Monospace] {
-                    let list = fonts.families.entry(fam).or_default();
-                    let at = list.iter().position(|n| n == "NotoEmoji-Regular" || n == "emoji-icon-font" || n == "segoe_sym").unwrap_or(list.len());
-                    list.insert(at, name.clone());
+            let Some(d) = load_shared(path) else { continue };
+            let own = vertical_metrics(&d);
+            for (fam, suffix, main) in &families {
+                let mut d = d.clone();
+                if let (Some(main), Some(own)) = (*main, own) {
+                    d.tweak.y_offset_factor = baseline_tweak(main, own);
                 }
+                let name = format!("cjk{i}{suffix}");
+                fonts.font_data.insert(name.clone(), d);
+                let list = fonts.families.entry(fam.clone()).or_default();
+                let at = list.iter().position(|n| n == "NotoEmoji-Regular" || n == "emoji-icon-font" || n == "segoe_sym").unwrap_or(list.len());
+                list.insert(at, name);
             }
         }
     }
@@ -576,6 +625,16 @@ pub const HEX_FOUND: Color32 = Color32::from_rgb(120, 90, 20);
 
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn a_fallback_font_is_moved_onto_the_main_baseline() {
+        let (main, tall) = ([1.0, -0.35, 0.0], [0.88, -0.12, 0.5]);
+        // Where egui puts each baseline in a line set by the main font, in ems.
+        let height = |[a, d, g]: [f32; 3]| a - d + g;
+        let placed = tall[0] + 0.5 * (height(main) - height(tall)) + super::baseline_tweak(main, tall) * (tall[0] - tall[1]);
+        assert!((placed - main[0]).abs() < 1e-5, "{placed} and {}", main[0]);
+        assert_eq!(super::baseline_tweak(main, main), 0.0);
+    }
+
     use super::*;
 
     const TEXT: f32 = 4.5;

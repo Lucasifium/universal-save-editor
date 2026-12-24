@@ -174,13 +174,15 @@ impl App {
                 Window::Shortcuts => {
                     egui::Grid::new("shortcuts").num_columns(2).spacing([24.0, 6.0]).striped(true).show(ui, |ui| {
                         for (keys, what) in SHORTCUTS {
-                            ui.label(RichText::new(*keys).strong());
+                            ui.label(RichText::new(crate::platform::keys(keys)).strong());
                             ui.label(tr_any(what));
                             ui.end_row();
                         }
                     });
-                    ui.add_space(4.0);
-                    ui.weak(tr("On a Mac, use Cmd instead of Ctrl."));
+                    if !cfg!(target_os = "macos") {
+                        ui.add_space(4.0);
+                        ui.weak(tr("On a Mac, use Cmd instead of Ctrl."));
+                    }
                 }
                 Window::Licences => {
                     ui.label(trf("{0} is free software under the GNU General Public License, version 3.", &[&platform::DISPLAY_NAME]));
@@ -230,148 +232,150 @@ impl App {
             .collapsible(false)
             .resizable(false)
             .max_width(fit(ctx, 480.0))
-            // In a short window the settings scroll, so the title bar and its close button
-            // stay on screen.
-            .max_height((ctx.screen_rect().height() - 60.0).max(200.0))
-            .vscroll(true)
             .anchor(egui::Align2::CENTER_CENTER, [0.0, 0.0])
             .show(ctx, |ui| {
-                ui.label(RichText::new(tr("Look")).strong());
-                ui.horizontal(|ui| {
-                    ui.label(tr("Language:"));
-                    let auto = tr("Same as the system");
-                    let shown = match &self.settings.language {
-                        None => auto.to_string(),
-                        Some(c) => crate::i18n::LANGS.iter().find(|l| &l.code == c).map_or(c.clone(), |l| l.name.to_string()),
-                    };
-                    let combo = egui::ComboBox::from_id_salt("language").selected_text(shown).show_named(ui, tr("Language"), |ui| {
-                        let mut pick: Option<Option<String>> = None;
-                        if ui.selectable_label(self.settings.language.is_none(), auto).clicked() {
-                            pick = Some(None);
-                        }
-                        let cjk = theme::cjk_available();
-                        for l in crate::i18n::LANGS.iter().filter(|l| cjk || !l.cjk) {
-                            if ui.selectable_label(self.settings.language.as_deref() == Some(l.code), l.name).clicked() {
-                                pick = Some(Some(l.code.to_string()));
-                            }
-                        }
-                        if let Some(p) = pick {
-                            self.settings.language = p;
-                            crate::i18n::set(self.settings.language.as_deref());
-                            self.need_cjk |= crate::i18n::current().cjk;
-                            changed = true;
-                        }
-                    });
-                    if opened {
-                        combo.response.request_focus();
-                    }
-                })
-                .response
-                .on_hover_text(tr("Menus, buttons and messages. Game screens and value names stay as the game has them."));
-                ui.horizontal_wrapped(|ui| {
-                    ui.label(tr("Theme:"));
-                    changed |= self.theme_choice(ui);
-                });
-                ui.horizontal(|ui| {
-                    ui.label(tr("Zoom:"));
-                    let mut z = ui.ctx().zoom_factor();
-                    let slider = ui.add(egui::Slider::new(&mut z, 0.5..=3.0).step_by(0.05).custom_formatter(|v, _| format!("{:.0}%", v * 100.0)));
-                    if crate::widgets::named(slider, egui::WidgetType::Slider, tr("Zoom:").trim_end_matches([':', '：'])).changed() {
-                        ui.ctx().set_zoom_factor(z);
-                    }
-                    if crate::widgets::small_button(ui, tr("Reset")).clicked() {
-                        ui.ctx().set_zoom_factor(1.0);
-                    }
-                });
-                changed |= crate::widgets::checkbox(ui, &mut self.settings.show_advanced, tr("Show rarely needed values")).changed();
-                changed |= crate::widgets::checkbox(ui, &mut self.settings.show_raw_keys, tr("Show raw key names")).changed();
-                changed |= crate::widgets::checkbox(ui, &mut self.settings.hex_guide, tr("Show the find-a-value guide in the hex view")).changed();
-                ui.separator();
-                ui.label(RichText::new(tr("Saving")).strong());
-                changed |= crate::widgets::checkbox(ui, &mut self.settings.confirm_save, tr("Review changes before saving"))
-                    .on_hover_text(tr("Show the list of changes, and warn when the game is running, before writing the save"))
-                    .changed();
-                if crate::update::AVAILABLE {
-                    ui.separator();
-                    ui.label(RichText::new(tr("Updates")).strong());
-                    changed |= crate::widgets::checkbox(ui, &mut self.settings.check_updates, tr("Tell me when a new version is out"))
-                        .on_hover_text(tr("When the program starts, asks GitHub for the newest release. Nothing else is sent. Turn it off and the program stays fully offline."))
-                        .changed();
-                }
-                if !WEB && !cfg!(target_os = "android") {
-                    ui.separator();
-                    ui.label(RichText::new(tr("Finding saves")).strong());
-                    if crate::widgets::checkbox(ui, &mut self.settings.search_removable, tr("Also search removable and network drives"))
-                        .on_hover_text(tr("Saves are always looked for on every fixed drive. USB sticks and network drives are skipped unless this is on, because they can be slow. Use Search again after changing it."))
-                        .changed()
-                    {
-                        crate::drives::set_include_removable(self.settings.search_removable);
-                        changed = true;
-                    }
-                }
-                if cfg!(windows) && !WEB {
-                    ui.separator();
-                    ui.label(RichText::new(tr("Opening saves")).strong());
-                    let r = crate::widgets::checkbox(ui, &mut self.settings.open_with, tr("List this program under \u{201C}Open with\u{201D} for some save file types"))
-                        .on_hover_text(tr("Adds the program to Explorer's Open with list for file types that belong to one game family (.sl2, .rpgsave, .rmmzsave, .rxdata, .lsv, .ess, .fos, .d2s, .es3, .sii), for your account only. It never becomes the default program, and turning this off removes it again."));
-                    if r.changed() {
-                        let result = if self.settings.open_with { crate::openwith::register() } else { crate::openwith::unregister() };
-                        match result {
-                            Ok(()) => changed = true,
-                            Err(e) => {
-                                self.settings.open_with = !self.settings.open_with;
-                                self.fail(trf("Couldn't change the Open with list: {0}", &[&e]));
-                            }
-                        }
-                    }
-                }
-                if !WEB {
-                    ui.separator();
-                    ui.label(RichText::new(tr("Backups")).strong());
+                // The window takes the height of its settings. In a short program window they
+                // scroll, so the title bar and close button stay on screen. A scroll area of
+                // the window's own would stretch to the full height even when empty.
+                let room = (ui.ctx().screen_rect().height() - 110.0).max(200.0);
+                egui::ScrollArea::vertical().auto_shrink([true, true]).max_height(room).min_scrolled_height(room).show(ui, |ui| {
+                    ui.label(RichText::new(tr("Look")).strong());
                     ui.horizontal(|ui| {
-                        ui.label(tr("Automatic backups to keep per save:"));
-                        let mut n = self.settings.backup_keep;
-                        let keep = crate::widgets::drag(ui, egui::DragValue::new(&mut n).range(crate::backups::KEEP_MIN..=crate::backups::KEEP_MAX));
-                        if crate::widgets::named(keep, egui::WidgetType::DragValue, tr("Automatic backups to keep per save:").trim_end_matches([':', '：'])).changed() {
-                            self.settings.backup_keep = n;
-                            crate::backups::set_keep(n);
-                            changed = true;
-                        }
-                    });
-                    ui.weak(tr("A backup is taken every time this app writes a save. Named backups are always kept."));
-                    ui.add_space(4.0);
-                    let folder = match &self.settings.backup_dir {
-                        Some(d) => d.display().to_string(),
-                        None => trf("Next to each save, in a \u{201C}{0}\u{201D} folder", &[&crate::backups::BESIDE]),
-                    };
-                    widgets::label_text(ui, tr("Backups go:"), &folder, true);
-                    ui.horizontal(|ui| {
-                        if ui.button(tr("Choose a folder\u{2026}")).clicked() {
-                            pick_dir = true;
-                        }
-                        if self.settings.backup_dir.is_some() && ui.button(tr("Back to the default")).clicked() {
-                            self.settings.set_backup_dir(None);
-                        }
-                    });
-                    ui.add_space(4.0);
-                    ui.horizontal_wrapped(|ui| {
-                        ui.label(tr("Limit all backups to"));
-                        let shown = |gb: u64| if gb == 0 { tr("No limit").to_string() } else { trf("{0} GB", &[&gb]) };
-                        egui::ComboBox::from_id_salt("prefs_backup_cap").selected_text(shown(self.settings.backup_cap_gb)).show_named(ui, tr("Limit all backups to"), |ui| {
-                            for gb in crate::backups::space::CAP_CHOICES_GB {
-                                if ui.selectable_label(self.settings.backup_cap_gb == gb, shown(gb)).clicked() {
-                                    self.settings.backup_cap_gb = gb;
-                                    crate::backups::space::set_cap(gb.saturating_mul(crate::backups::space::GB));
-                                    changed = true;
+                        ui.label(tr("Language:"));
+                        let auto = tr("Same as the system");
+                        let shown = match &self.settings.language {
+                            None => auto.to_string(),
+                            Some(c) => crate::i18n::LANGS.iter().find(|l| &l.code == c).map_or(c.clone(), |l| l.name.to_string()),
+                        };
+                        let combo = egui::ComboBox::from_id_salt("language").selected_text(shown).show_named(ui, tr("Language"), |ui| {
+                            let mut pick: Option<Option<String>> = None;
+                            if ui.selectable_label(self.settings.language.is_none(), auto).clicked() {
+                                pick = Some(None);
+                            }
+                            let cjk = theme::cjk_available();
+                            for l in crate::i18n::LANGS.iter().filter(|l| cjk || !l.cjk) {
+                                if ui.selectable_label(self.settings.language.as_deref() == Some(l.code), l.name).clicked() {
+                                    pick = Some(Some(l.code.to_string()));
                                 }
                             }
+                            if let Some(p) = pick {
+                                self.settings.language = p;
+                                crate::i18n::set(self.settings.language.as_deref());
+                                self.need_cjk |= crate::i18n::current().cjk;
+                                changed = true;
+                            }
                         });
+                        if opened {
+                            combo.response.request_focus();
+                        }
+                    })
+                    .response
+                    .on_hover_text(tr("Menus, buttons and messages. Game screens and value names stay as the game has them."));
+                    ui.horizontal_wrapped(|ui| {
+                        ui.label(tr("Theme:"));
+                        changed |= self.theme_choice(ui);
                     });
-                    ui.weak(tr("When a new backup passes the limit, the oldest automatic backups of any save are deleted first."));
-                    if ui.button(tr("Backup space\u{2026}")).on_hover_text(tr("How much room all backups take, and ways to free some")).clicked() {
-                        open_space = true;
+                    ui.horizontal(|ui| {
+                        ui.label(tr("Zoom:"));
+                        let mut z = ui.ctx().zoom_factor();
+                        let slider = ui.add(egui::Slider::new(&mut z, 0.5..=3.0).step_by(0.05).custom_formatter(|v, _| format!("{:.0}%", v * 100.0)));
+                        if crate::widgets::named(slider, egui::WidgetType::Slider, tr("Zoom:").trim_end_matches([':', '：'])).changed() {
+                            ui.ctx().set_zoom_factor(z);
+                        }
+                        if crate::widgets::small_button(ui, tr("Reset")).clicked() {
+                            ui.ctx().set_zoom_factor(1.0);
+                        }
+                    });
+                    changed |= crate::widgets::checkbox(ui, &mut self.settings.show_advanced, tr("Show rarely needed values")).changed();
+                    changed |= crate::widgets::checkbox(ui, &mut self.settings.show_raw_keys, tr("Show raw key names")).changed();
+                    changed |= crate::widgets::checkbox(ui, &mut self.settings.hex_guide, tr("Show the find-a-value guide in the hex view")).changed();
+                    ui.separator();
+                    ui.label(RichText::new(tr("Saving")).strong());
+                    changed |= crate::widgets::checkbox(ui, &mut self.settings.confirm_save, tr("Review changes before saving"))
+                        .on_hover_text(tr("Show the list of changes, and warn when the game is running, before writing the save"))
+                        .changed();
+                    if crate::update::AVAILABLE {
+                        ui.separator();
+                        ui.label(RichText::new(tr("Updates")).strong());
+                        changed |= crate::widgets::checkbox(ui, &mut self.settings.check_updates, tr("Tell me when a new version is out"))
+                            .on_hover_text(tr("When the program starts, asks GitHub for the newest release. Nothing else is sent. Turn it off and the program stays fully offline."))
+                            .changed();
                     }
-                }
+                    if !WEB && !cfg!(target_os = "android") {
+                        ui.separator();
+                        ui.label(RichText::new(tr("Finding saves")).strong());
+                        if crate::widgets::checkbox(ui, &mut self.settings.search_removable, tr("Also search removable and network drives"))
+                            .on_hover_text(tr("Saves are always looked for on every fixed drive. USB sticks and network drives are skipped unless this is on, because they can be slow. Use Search again after changing it."))
+                            .changed()
+                        {
+                            crate::drives::set_include_removable(self.settings.search_removable);
+                            changed = true;
+                        }
+                    }
+                    if cfg!(windows) && !WEB {
+                        ui.separator();
+                        ui.label(RichText::new(tr("Opening saves")).strong());
+                        let r = crate::widgets::checkbox(ui, &mut self.settings.open_with, tr("List this program under \u{201C}Open with\u{201D} for some save file types"))
+                            .on_hover_text(tr("Adds the program to Explorer's Open with list for file types that belong to one game family (.sl2, .rpgsave, .rmmzsave, .rxdata, .lsv, .ess, .fos, .d2s, .es3, .sii), for your account only. It never becomes the default program, and turning this off removes it again."));
+                        if r.changed() {
+                            let result = if self.settings.open_with { crate::openwith::register() } else { crate::openwith::unregister() };
+                            match result {
+                                Ok(()) => changed = true,
+                                Err(e) => {
+                                    self.settings.open_with = !self.settings.open_with;
+                                    self.fail(trf("Couldn't change the Open with list: {0}", &[&e]));
+                                }
+                            }
+                        }
+                    }
+                    if !WEB {
+                        ui.separator();
+                        ui.label(RichText::new(tr("Backups")).strong());
+                        ui.horizontal(|ui| {
+                            ui.label(tr("Automatic backups to keep per save:"));
+                            let mut n = self.settings.backup_keep;
+                            let keep = crate::widgets::drag(ui, egui::DragValue::new(&mut n).range(crate::backups::KEEP_MIN..=crate::backups::KEEP_MAX));
+                            if crate::widgets::named(keep, egui::WidgetType::DragValue, tr("Automatic backups to keep per save:").trim_end_matches([':', '：'])).changed() {
+                                self.settings.backup_keep = n;
+                                crate::backups::set_keep(n);
+                                changed = true;
+                            }
+                        });
+                        ui.weak(tr("A backup is taken every time this app writes a save. Named backups are always kept."));
+                        ui.add_space(4.0);
+                        let folder = match &self.settings.backup_dir {
+                            Some(d) => d.display().to_string(),
+                            None => trf("Next to each save, in a \u{201C}{0}\u{201D} folder", &[&crate::backups::BESIDE]),
+                        };
+                        widgets::label_text(ui, tr("Backups go:"), &folder, true);
+                        ui.horizontal(|ui| {
+                            if ui.button(tr("Choose a folder\u{2026}")).clicked() {
+                                pick_dir = true;
+                            }
+                            if self.settings.backup_dir.is_some() && ui.button(tr("Back to the default")).clicked() {
+                                self.settings.set_backup_dir(None);
+                            }
+                        });
+                        ui.add_space(4.0);
+                        ui.horizontal_wrapped(|ui| {
+                            ui.label(tr("Limit all backups to"));
+                            let shown = |gb: u64| if gb == 0 { tr("No limit").to_string() } else { trf("{0} GB", &[&gb]) };
+                            egui::ComboBox::from_id_salt("prefs_backup_cap").selected_text(shown(self.settings.backup_cap_gb)).show_named(ui, tr("Limit all backups to"), |ui| {
+                                for gb in crate::backups::space::CAP_CHOICES_GB {
+                                    if ui.selectable_label(self.settings.backup_cap_gb == gb, shown(gb)).clicked() {
+                                        self.settings.backup_cap_gb = gb;
+                                        crate::backups::space::set_cap(gb.saturating_mul(crate::backups::space::GB));
+                                        changed = true;
+                                    }
+                                }
+                            });
+                        });
+                        ui.weak(tr("When a new backup passes the limit, the oldest automatic backups of any save are deleted first."));
+                        if ui.button(tr("Backup space\u{2026}")).on_hover_text(tr("How much room all backups take, and ways to free some")).clicked() {
+                            open_space = true;
+                        }
+                    }
+                });
             });
         if changed {
             self.settings.save();

@@ -33,6 +33,30 @@ pub fn config_dir() -> Option<PathBuf> {
     ANDROID_DATA.get().cloned()
 }
 
+/// Text that names keyboard shortcuts, with the key this computer uses for them: Cmd on a Mac.
+pub fn keys(text: &str) -> String {
+    if cfg!(all(target_os = "macos", not(test))) {
+        mac_keys(text)
+    } else {
+        text.to_string()
+    }
+}
+
+/// Ctrl read as Cmd, except for switching tabs, which stays on Ctrl (Cmd+Tab is the system's).
+fn mac_keys(text: &str) -> String {
+    text.replace("Ctrl", "Cmd").replace("Cmd+Tab", "Ctrl+Tab").replace("Cmd+Shift+Tab", "Ctrl+Shift+Tab")
+}
+
+#[cfg(test)]
+mod key_tests {
+    #[test]
+    fn mac_shortcuts_are_named_with_cmd() {
+        assert_eq!(super::mac_keys("Save changes to the file (Ctrl+S)"), "Save changes to the file (Cmd+S)");
+        assert_eq!(super::mac_keys("Ctrl+Tab / Ctrl+Shift+Tab"), "Ctrl+Tab / Ctrl+Shift+Tab");
+        assert_eq!(super::mac_keys("Zoom: Ctrl + / Ctrl − / Ctrl 0"), "Zoom: Cmd + / Cmd − / Cmd 0");
+    }
+}
+
 /// Name of the file that, placed next to the program, turns on portable mode.
 pub const PORTABLE_MARKER: &str = "portable";
 /// Folder beside the program that holds settings, templates and presets in portable mode.

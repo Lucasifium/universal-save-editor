@@ -261,12 +261,12 @@ impl App {
                             if r.middle_clicked() {
                                 close = Some(i);
                             }
-                            if widgets::symbol_button(ui, "\u{00D7}", &close_name, tr("Close this tab (Ctrl+W)")).clicked() {
+                            if widgets::symbol_button(ui, "\u{00D7}", &close_name, &crate::platform::keys(tr("Close this tab (Ctrl+W)"))).clicked() {
                                 close = Some(i);
                             }
                         });
                     }
-                    let tip = tr("Open another save in a new tab (Ctrl+T)");
+                    let tip = &crate::platform::keys(tr("Open another save in a new tab (Ctrl+T)"));
                     if widgets::named(ui.button("+"), egui::WidgetType::Button, tip).on_hover_text(tip).clicked() {
                         pick = Some(usize::MAX);
                     }
@@ -292,6 +292,8 @@ impl App {
         if modal_shown(ctx) || self.quick_restore.is_some() {
             return;
         }
+        // Cmd+Tab belongs to the system on a Mac, where tabs are switched with Ctrl.
+        let switch = if cfg!(target_os = "macos") { Modifiers::CTRL } else { Modifiers::COMMAND };
         if ctx.input_mut(|i| i.consume_key(Modifiers::COMMAND, Key::T)) {
             self.ask(Ask::Open, None, None);
         }
@@ -300,9 +302,9 @@ impl App {
         }
         let n = self.tab_count();
         if n > 1 {
-            if ctx.input_mut(|i| i.consume_key(Modifiers::COMMAND | Modifiers::SHIFT, Key::Tab)) {
+            if ctx.input_mut(|i| i.consume_key(switch | Modifiers::SHIFT, Key::Tab)) {
                 self.switch_tab((self.tabs.active + n - 1) % n);
-            } else if ctx.input_mut(|i| i.consume_key(Modifiers::COMMAND, Key::Tab)) {
+            } else if ctx.input_mut(|i| i.consume_key(switch, Key::Tab)) {
                 self.switch_tab((self.tabs.active + 1) % n);
             }
         }

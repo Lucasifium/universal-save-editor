@@ -87,9 +87,9 @@ impl App {
                     ui.end_row();
                 }
                 let w = if narrow(ui) { (ui.available_size_before_wrap().x - 150.0).max(80.0) } else { (ui.available_width() - 400.0).clamp(120.0, 320.0) };
-                let hint = if self.tab == Tab::Tree { tr("Filter the tree by name or value  (Ctrl+F)") } else { tr("Search names or values  (Ctrl+F)") };
-                let r = ui.add(TextEdit::singleline(&mut self.search).id(id).hint_text(hint).desired_width(w));
-                let r = widgets::named(r, egui::WidgetType::TextEdit, hint);
+                let hint = if self.tab == Tab::Tree { crate::platform::keys(tr("Filter the tree by name or value  (Ctrl+F)")) } else { crate::platform::keys(tr("Search names or values  (Ctrl+F)")) };
+                let r = ui.add(TextEdit::singleline(&mut self.search).id(id).hint_text(&hint).desired_width(w));
+                let r = widgets::named(r, egui::WidgetType::TextEdit, &hint);
                 let r = if self.tab == Tab::Values { r.on_hover_text(tr("Part of a name or a value. For numbers: =250 finds exactly 250, >100 and <5 more or less, 10..20 a range. Put a name in front to look only there: gold >100")) } else { r };
                 if r.changed() {
                     self.search_typed_at = ui.input(|i| i.time);
@@ -279,7 +279,7 @@ impl App {
         let id = egui::Id::new("game_find_box");
         let before = self.game_find.clone();
         // A phone has no Ctrl+F, and no room for the long hint.
-        let hint = if narrow(ui) { tr("Find\u{2026}") } else { tr("Find on this screen  (Ctrl+F)") };
+        let hint = if narrow(ui) { tr("Find\u{2026}").to_string() } else { crate::platform::keys(tr("Find on this screen  (Ctrl+F)")) };
         // As wide as its hint (French and German cut it off at 200 px), within reason.
         let hint_w = ui.fonts(|f| f.layout_no_wrap(hint.to_string(), egui::TextStyle::Body.resolve(ui.style()), Color32::WHITE).size().x);
         let want = (hint_w + 12.0).clamp(200.0, 320.0);
@@ -292,8 +292,8 @@ impl App {
         }
         let room = ui.available_size_before_wrap().x;
         let w = want.min(room - pad);
-        let r = ui.add(TextEdit::singleline(&mut self.game_find).id(id).hint_text(hint).desired_width(w));
-        let r = widgets::named(r, egui::WidgetType::TextEdit, hint);
+        let r = ui.add(TextEdit::singleline(&mut self.game_find).id(id).hint_text(&hint).desired_width(w));
+        let r = widgets::named(r, egui::WidgetType::TextEdit, &hint);
         if self.focus_game_find {
             r.request_focus();
             self.focus_game_find = false;
