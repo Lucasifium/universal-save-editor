@@ -113,7 +113,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>B</strong> (68)</summary>
+<summary><strong>B</strong> (74)</summary>
 
 | Game | Screen |
 |---|---|
@@ -298,7 +298,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (122)</summary>
+<summary><strong>D</strong> (129)</summary>
 
 | Game | Screen |
 |---|---|
@@ -349,13 +349,13 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Deep Rock Galactic | *Dwarves*: credits, perk points, vanity mastery and forge XP, each dwarf's XP and retirements, and the minerals and brewing ingredients. |
 | Deep Rock Galactic: Survivor | *Profile*: credits, the minerals and Power Cores, player rank, each class's XP and rank, and the stat upgrade levels. Open the newest `drg_save_slot<n>_<m>.dat` (`drgs.dat` in older versions). |
 | Deep Sky Derelicts | *Crew*: credits, energy, and the experience, health and ability points of the crew. |
-| Deltarune | Party stats, gear and spells, and the Dark World items, key items, weapons, armor and storage by name, in Chapters 1 to 5. Dark dollars, the Light World stats, items and phone numbers too. Every line of the file can be edited. |
 | Delta Force | *Missions*: the missions each player has finished, from `player<NN>.ply`. |
 | Delta Force: Black Hawk Down | *Missions*: the missions each player has finished, from `dfvplr.sav`. |
 | Delta Force: Land Warrior | *Missions*: the missions each player has finished, from `dflwplyr.sav`. |
 | Delta Force: Task Force Dagger | *Missions*: the missions each player has finished, from `plyr.sav`. |
 | Delta Force: Xtreme | *Missions*: the missions each player has finished, from `player.sav`. |
 | Delta Force: Xtreme 2 | *Missions*: the missions each player has finished, from `player.sav`. |
+| Deltarune | Party stats, gear and spells, and the Dark World items, key items, weapons, armor and storage by name, in Chapters 1 to 5. Dark dollars, the Light World stats, items and phone numbers too. Every line of the file can be edited. |
 | Deltatraveler | *Party*: name, gold, experience, play time and party members, and the items, weapons and armor by name. |
 | Depth Hunter 2: Deep Dive | *Diver*: coins, gold coins and experience. |
 | Descent 3 | *Ship*: shields, energy, score, weapons and ammo, with the level shown |
@@ -480,7 +480,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>F</strong> (66)</summary>
+<summary><strong>F</strong> (67)</summary>
 
 | Game | Screen |
 |---|---|
@@ -555,7 +555,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>G</strong> (58)</summary>
+<summary><strong>G</strong> (59)</summary>
 
 | Game | Screen |
 |---|---|
@@ -622,7 +622,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>H</strong> (59)</summary>
+<summary><strong>H</strong> (60)</summary>
 
 | Game | Screen |
 |---|---|
@@ -690,7 +690,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>I</strong> (22)</summary>
+<summary><strong>I</strong> (23)</summary>
 
 | Game | Screen |
 |---|---|
@@ -838,7 +838,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>M</strong> (88)</summary>
+<summary><strong>M</strong> (92)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1015,7 +1015,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>P</strong> (60)</summary>
+<summary><strong>P</strong> (62)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1097,7 +1097,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>R</strong> (72)</summary>
+<summary><strong>R</strong> (74)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1179,7 +1179,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (152)</summary>
+<summary><strong>S</strong> (153)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1556,7 +1556,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>W</strong> (52)</summary>
+<summary><strong>W</strong> (55)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1619,7 +1619,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>X</strong> (15)</summary>
+<summary><strong>X</strong> (16)</summary>
 
 | Game | Screen |
 |---|---|
