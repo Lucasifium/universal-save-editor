@@ -69899,9 +69899,6 @@ Game screen: journal finds and murals by chapter
 SlotsSaveGame.sav from %LOCALAPPDATA%\COTS\Saved\SaveGames. The journal finds and murals of each chapter. You can add missing ones, not take any away. Close the game first.
 = SlotsSaveGame.sav z %LOCALAPPDATA%\COTS\Saved\SaveGames. Znaleziska i malowidła z każdego rozdziału. Brakujące można dodać, ale nie da się żadnych usunąć. Najpierw zamknij grę.
 
-White Beach: murals
-= White Beach: malowidła
-
 White Beach: journal finds
 = White Beach: znaleziska do dziennika
 

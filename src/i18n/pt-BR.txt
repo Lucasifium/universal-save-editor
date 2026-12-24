@@ -69898,9 +69898,6 @@ Game screen: journal finds and murals by chapter
 SlotsSaveGame.sav from %LOCALAPPDATA%\COTS\Saved\SaveGames. The journal finds and murals of each chapter. You can add missing ones, not take any away. Close the game first.
 = SlotsSaveGame.sav de %LOCALAPPDATA%\COTS\Saved\SaveGames. Os achados e murais de cada capítulo. Dá para adicionar os que faltam, mas não remover. Feche o jogo primeiro.
 
-White Beach: murals
-= White Beach: murais
-
 White Beach: journal finds
 = White Beach: achados do diário
 

@@ -69893,9 +69893,6 @@ Game screen: journal finds and murals by chapter
 SlotsSaveGame.sav from %LOCALAPPDATA%\COTS\Saved\SaveGames. The journal finds and murals of each chapter. You can add missing ones, not take any away. Close the game first.
 = %LOCALAPPDATA%\COTS\Saved\SaveGames 中的 SlotsSaveGame.sav。各章節的日記發現和壁畫。可以新增缺少的，但不能移除。請先關閉遊戲。
 
-White Beach: murals
-= White Beach: 壁畫
-
 White Beach: journal finds
 = White Beach: 日記發現
 

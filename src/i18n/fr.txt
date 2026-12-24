@@ -68775,7 +68775,7 @@ Game screen: journal pages and map drawings
 = Écran de jeu : pages du journal et dessins de la carte
 
 SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings; missing ones can be added. Close the game first.
-= SaveGame.sav dans %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Les pages du journal et les dessins de la carte ; les manquants peuvent être ajoutés. Fermez d'abord le jeu.
+= SaveGame.sav dans %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Les pages du journal et les dessins de la carte. Les manquants peuvent être ajoutés. Fermez d'abord le jeu.
 
 Journal pages
 = Pages du journal
@@ -69895,9 +69895,6 @@ Game screen: journal finds and murals by chapter
 
 SlotsSaveGame.sav from %LOCALAPPDATA%\COTS\Saved\SaveGames. The journal finds and murals of each chapter. You can add missing ones, not take any away. Close the game first.
 = SlotsSaveGame.sav dans %LOCALAPPDATA%\COTS\Saved\SaveGames. Les trouvailles et fresques de chaque chapitre. Vous pouvez ajouter les manquantes, pas en retirer. Fermez d'abord le jeu.
-
-White Beach: murals
-= White Beach: fresques
 
 White Beach: journal finds
 = White Beach: trouvailles du journal

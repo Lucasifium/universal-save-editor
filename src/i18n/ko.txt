@@ -69865,9 +69865,6 @@ Game screen: journal finds and murals by chapter
 SlotsSaveGame.sav from %LOCALAPPDATA%\COTS\Saved\SaveGames. The journal finds and murals of each chapter. You can add missing ones, not take any away. Close the game first.
 = %LOCALAPPDATA%\COTS\Saved\SaveGames의 SlotsSaveGame.sav. 각 챕터의 일지 발견물과 벽화. 빠진 것은 추가할 수 있지만 뺄 수는 없습니다. 먼저 게임을 종료하세요.
 
-White Beach: murals
-= White Beach: 벽화
-
 White Beach: journal finds
 = White Beach: 일지 발견물
 
