@@ -69957,3 +69957,68 @@ Viewed
 
 Collectibles not found yet. Tick one and save to add it to the extras menu.
 = Ещё не найденные предметы. Отметьте и сохраните, чтобы добавить в меню дополнений.
+
+# Screens: modern action and story games
+
+ABZU.sav from %LOCALAPPDATA%\AbzuGame\Saved\SaveGames. The 19 shells, 12 meditation statues and 20 hidden pools (none or all), and whether the game is finished. Close the game first.
+= ABZU.sav из %LOCALAPPDATA%\AbzuGame\Saved\SaveGames. 19 ракушек, 12 статуй для медитации и 20 скрытых водоёмов (ни одного или все), а также пройдена ли игра. Сначала закройте игру.
+
+Shells found
+= Найденные ракушки
+
+Meditation statues found
+= Найденные статуи для медитации
+
+Hidden pools found
+= Найденные скрытые водоёмы
+
+Inconceivable campaign
+= Кампания на «Немыслимом»
+
+Inconceivable Horde
+= Орда на «Немыслимом»
+
+Campaign finished
+= Кампания пройдена
+
+geargamesavegame, the game's settings save (the Xbox app keeps it under a long code instead). The Inconceivable difficulty for the campaign and for Horde, and whether the campaign is finished. Close the game first.
+= geargamesavegame, сохранение настроек игры (приложение Xbox хранит его под длинным кодом). Сложность «Немыслимо» для кампании и для «Орды», а также пройдена ли кампания. Сначала закройте игру.
+
+The settings save in the Xbox app's container. The Inconceivable difficulty for the campaign and for Horde. Close the game first.
+= Сохранение настроек в контейнере приложения Xbox. Сложность «Немыслимо» для кампании и для «Орды». Сначала закройте игру.
+
+Slot0.sav or one of its backups from %USERPROFILE%\AppData\LocalLow\Ion Lands\Cloudpunk. Your credits. Close the game first.
+= Slot0.sav или одна из его резервных копий из %USERPROFILE%\AppData\LocalLow\Ion Lands\Cloudpunk. Ваши кредиты. Сначала закройте игру.
+
+Data.Save in SLOT_00 under %USERPROFILE%\AppData\LocalLow\Square Enix\Life is Strange_ Before the Storm\Saves\<Steam id>. The state of each episode; every choice and checkpoint is under Advanced. The file's scrambling and check are redone for you. Close the game first.
+= Data.Save в SLOT_00 в %USERPROFILE%\AppData\LocalLow\Square Enix\Life is Strange_ Before the Storm\Saves\<Steam id>. Состояние каждого эпизода; все решения и контрольные точки — в разделе «Дополнительно». Шифрование и проверка файла выполняются заново за вас. Сначала закройте игру.
+
+Game screen: the shells, meditation statues and hidden pools found (none or all of each) and whether the game is finished
+= Экран игры: найденные ракушки, статуи для медитации и скрытые водоёмы (ни одного или все каждого вида) и пройдена ли игра
+
+Game screen: your credits
+= Экран игры: ваши кредиты
+
+Game screen: the Inconceivable difficulty for the campaign and Horde, and whether the campaign is finished
+= Экран игры: сложность «Немыслимо» для кампании и «Орды» и пройдена ли кампания
+
+Game screen: the Inconceivable difficulty for the campaign and Horde
+= Экран игры: сложность «Немыслимо» для кампании и «Орды»
+
+Game screen: the state of each episode, with every choice and checkpoint as plain values. The save's scrambling and MD5 check are redone for you
+= Экран игры: состояние каждого эпизода, а также все решения и контрольные точки в виде простых значений. Шифрование и проверка MD5 сохранения выполняются заново за вас
+
+the settings save
+= сохранение настроек
+
+GearsGlobalCampaign.sav from %LOCALAPPDATA%\Microsoft\Gears of War E-Day\Saves (the Xbox app keeps the same file under a long code). Which chapters are unlocked in chapter select, with the hardest difficulty finished in each, alone and in co-op. Close the game first.
+= GearsGlobalCampaign.sav из %LOCALAPPDATA%\Microsoft\Gears of War E-Day\Saves (приложение Xbox хранит тот же файл под длинным кодом). Какие главы открыты в выборе глав и самая высокая пройденная сложность в каждой, в одиночку и в кооперативе. Сначала закройте игру.
+
+Hardest finished
+= Самая трудная пройденная
+
+Hardest finished in co-op
+= Самая трудная в кооперативе
+
+Game screen: which chapters are unlocked in chapter select, with the hardest difficulty finished in each
+= Экран игры: какие главы открыты в выборе глав и самая высокая пройденная сложность в каждой

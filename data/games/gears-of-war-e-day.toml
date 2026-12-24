@@ -1,0 +1,16 @@
+name = "Gears of War: E-Day"
+tab = "Chapters"
+accent = [190, 40, 40]
+kind = "Gears of War: E-Day save"
+markers = ["/GlobalCampaignProgression/GlobalCampaignProgressionDetails/ChapterDetails", "/GlobalCampaignProgression/GlobalCampaignProgressionDetails/LastPlayedCampaignSlot"]
+subtitle = '''GearsGlobalCampaign.sav from %LOCALAPPDATA%\Microsoft\Gears of War E-Day\Saves (the Xbox app keeps the same file under a long code). Which chapters are unlocked in chapter select, with the hardest difficulty finished in each, alone and in co-op. Close the game first.'''
+
+[[tables]]
+title = "Chapters"
+path = "/GlobalCampaignProgression/GlobalCampaignProgressionDetails/ChapterDetails"
+name = []
+cols = [
+    ["Unlocked", "/bUnlocked"],
+    ["Hardest finished", "/HighestDifficultyCompleted"],
+    ["Hardest finished in co-op", "/HighestDifficultyCompleted_Coop"],
+]

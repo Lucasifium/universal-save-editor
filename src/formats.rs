@@ -156,6 +156,7 @@ pub enum Layer {
     Wuchang(fmt::wuchang::Packed),
     /// Lost Eidolons: JSON whose CRC-32 is in the file's name, so it stays the same.
     KeptCrc(fmt::kept_crc::Packed),
+    LisBts(fmt::lis_bts::Packed),
     /// Ace Combat 8: the packed property lists inside the save, with their checksum.
     Ac8(fmt::ac8::Packed),
     /// RollerCoaster Tycoon 2 saved game: the park chunk, scrambled cash, file sum.
@@ -572,6 +573,7 @@ impl Layer {
             Layer::CashCleaner(_) => "Unreal Engine save packed twice".into(),
             Layer::Wuchang(_) => "packed Unreal archive with JSON".into(),
             Layer::KeptCrc(_) => "text that keeps its CRC-32".into(),
+            Layer::LisBts(_) => "Life is Strange: Before the Storm save (XOR, MD5)".into(),
             Layer::Lotf(_) => "Lords of the Fallen save (zlib chunks, CRC-32 written again)".into(),
             Layer::Ac8(_) => "Ace Combat 8 packed data (checksum written again)".into(),
             Layer::Sv6(_) => "RollerCoaster Tycoon 2 chunks (run-length packed, file sum written again)".into(),
@@ -1538,6 +1540,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::CashCleaner(p) => fmt::cash_cleaner::close(p, &data)?,
         Layer::Wuchang(p) => fmt::wuchang::close(p, &data)?,
         Layer::KeptCrc(p) => fmt::kept_crc::close(p, &data),
+        Layer::LisBts(p) => fmt::lis_bts::close(p, &data),
         Layer::SizedZlib => {
             let packed = compress(ZlibEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?;
             let mut out = 12u32.to_le_bytes().to_vec();
@@ -2181,6 +2184,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some((p, inner)) = fmt::kept_crc::open(data) {
         return Some((Layer::KeptCrc(p), inner));
+    }
+    if let Some((p, inner)) = fmt::lis_bts::open(data) {
+        return Some((Layer::LisBts(p), inner));
     }
     if let Some((p, inner)) = fmt::wuchang::open(data) {
         return Some((Layer::Wuchang(p), inner));

@@ -493,6 +493,7 @@ pub mod remember_me;
 pub mod coral_island;
 pub mod wuchang;
 pub mod kept_crc;
+pub mod lis_bts;
 pub mod lz4net;
 pub mod majesty2;
 pub mod nrbf;
@@ -745,6 +746,8 @@ pub mod overlord;
 pub mod freedom_force;
 pub mod transistor;
 pub mod double_dragon_neon;
+pub mod cloudpunk;
+pub mod tc_savepoint;
 pub mod chernobylite;
 pub mod depth_hunter2;
 pub mod super_luckys_tale;
@@ -2414,6 +2417,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if cloudpunk::looks(d) {
+        if let Ok(t) = cloudpunk::parse(d) {
+            return Some(t);
+        }
+    }
     if double_dragon_neon::looks(d) {
         if let Ok(t) = double_dragon_neon::parse(d) {
             return Some(t);
@@ -3535,6 +3543,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if triangle::looks(d) {
         if let Ok(t) = triangle::parse(d) {
+            return Some(t);
+        }
+    }
+    if tc_savepoint::looks(d) {
+        if let Ok(t) = tc_savepoint::parse(d) {
             return Some(t);
         }
     }

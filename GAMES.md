@@ -24,7 +24,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>A</strong> (81)</summary>
+<summary><strong>A</strong> (82)</summary>
 
 | Game | Screen |
 |---|---|
@@ -34,6 +34,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | A Short Hike | *Claire*: coins, golden feathers, sticks and shells. |
 | A Tale of Paper: Refolded | *Levels*: finished and open levels and the collectibles. |
 | A Total War Saga: Thrones of Britannia | Every faction's treasury, yours first, with a button to fill it. The file grows when saved, since the whole campaign inside it is rewritten. |
+| ABZÛ | *Collectibles*: the 19 shells, 12 meditation statues and 20 hidden pools, none or all of each, and whether the game is finished, from `ABZU.sav`. |
 | Act of War: Direct Action | *Campaign*: your money, from `<save name>.sav`. |
 | Adrenalin: Extreme Show | *Driver*: money. |
 | Afterimage | *Renee*: coins, health, mana, attack, defense, potions, ingredients, food and trade goods. |
@@ -195,7 +196,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (96)</summary>
+<summary><strong>C</strong> (97)</summary>
 
 | Game | Screen |
 |---|---|
@@ -254,6 +255,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Clicker Heroes | *Clicker*: gold, rubies, hero souls, ancient souls, primal souls, the highest zones, multipliers, and the levels of every hero, ancient, outsider, relic and mercenary by name, from the Steam version's save or the exported save text. |
 | Clive Barker's Undying | *Patrick*: health, mana, ammo, health vials, amplifiers, dynamite and ether traps |
 | Clone Drone in the Danger Zone | *Challenges*: which challenges are beaten. |
+| Cloudpunk | *Credits*: your credits, from `Slot0.sav` or one of its backups. |
 | Clue Chronicles: Fatal Illusion | *Inventory*: which items you carry, from `savegame.<number>`. |
 | Codename: Panzers, Phase One | *Player*: prestige. *Units*: the experience of every unit you take from mission to mission |
 | Codename: Panzers, Phase Two | *Player*: prestige. *Units*: the experience of every unit you take from mission to mission |
@@ -557,7 +559,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>G</strong> (59)</summary>
+<summary><strong>G</strong> (62)</summary>
 
 | Game | Screen |
 |---|---|
@@ -572,6 +574,9 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Gato Roboto | *Kiki*: maximum health and the colour palettes you have found |
 | Gauntlet: Slayer Edition | *Heroes*: the gold of all five heroes. |
 | Gear.Club Unlimited 2 | *Wallet*: money, gold, tickets and rewinds. |
+| Gears 5 | *Unlocks*: the Inconceivable difficulty for the campaign and Horde, and whether the campaign is finished, from the settings save. |
+| Gears of War 4 | *Unlocks*: the Inconceivable difficulty for the campaign and Horde, from the settings save in the Xbox app's folder. |
+| Gears of War: E-Day | *Chapters*: which chapters are unlocked in chapter select, with the hardest difficulty finished in each, alone and in co-op, from `GearsGlobalCampaign.sav`. |
 | Gears Tactics | *Squad*: each soldier's health, accuracy, strength, movement and ability points, and the roster size, from `geargamesavegame_slot_<n>`. |
 | Generation Zero | *Characters*: skill points, experience, level, inventory amounts, the crafting resource store and safehouse storage, from `savegame`. |
 | Geometry Dash | *Profile*: stars, moons, secret and user coins, levels completed, orbs, diamonds, demon and gold keys, the eleven kinds of shards, play counts (jumps, attempts) and the icons you have unlocked, from `CCGameManager.dat`. Edit offline only: the online account keeps its own numbers and can overwrite yours on a sync. |
@@ -785,7 +790,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>L</strong> (53)</summary>
+<summary><strong>L</strong> (54)</summary>
 
 | Game | Screen |
 |---|---|
@@ -821,6 +826,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | LEGO The Lord of the Rings | *Studs*: the stud wallet. |
 | Lethal Company | Credits, the profit quota and what is paid towards it, quotas passed, the deadline, the current moon (by name), ship items and suits owned (add or remove), every piece of scrap's sell value, ship upgrades in storage and statistics (`LCSaveFile1` to `3`), plus experience and rank (`LCGeneralSaveData`). |
 | Lies of P | *Pinocchio*: Ergo, level, humanity, the six stats, every item by name with its count, and the blade level of each weapon. Add amulets, defense parts, clothing, consumables and upgrade materials you don't have yet. |
+| Life is Strange: Before the Storm | *Episodes*: the state of each episode. Every choice and checkpoint is in the Tree, and the save's scrambling and check are redone for you. |
 | Like a Dragon Gaiden | Money on the Yakuza screen. Every other value is in the Tree. |
 | Like a Dragon: Ishin! | Food, seafood and crafting materials (to 999, with a Max crafting materials button), virtue, tokens and tickets, ammunition, style experience and training orbs. Ryo isn't editable yet. |
 | Lionheart: Legacy of the Crusader | *Character*: experience, skill points, the seven attributes and the skills of all five branches, within the limits the character file states |

@@ -128,6 +128,8 @@ struct P<'a> {
     lwc: bool,
     /// UE 4.11 and older: property tags have no GUID flag.
     no_guid: bool,
+    /// Package versions before 509: set and map tags don't name their key and value types.
+    untyped_maps: bool,
     /// The values read so far would cost more memory than the tree may use, or the player
     /// cancelled: every read from here on fails, so the whole parse unwinds at once.
     stopped: &'a std::cell::Cell<Option<Stop>>,
@@ -182,7 +184,7 @@ const NATIVE: &[(&str, &str, usize)] = &[
 
 impl<'a> P<'a> {
     fn new(d: &'a [u8], pos: usize, stopped: &'a std::cell::Cell<Option<Stop>>) -> Self {
-        P { d, pos, leaves: vec![], editable: Vec::new(), names: Vec::new(), full_types: false, lwc: false, no_guid: false, stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]), dialect: Dialect::Plain, depth: 0, nested: false, spots: HashMap::new() }
+        P { d, pos, leaves: vec![], editable: Vec::new(), names: Vec::new(), full_types: false, lwc: false, no_guid: false, untyped_maps: false, stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]), dialect: Dialect::Plain, depth: 0, nested: false, spots: HashMap::new() }
     }
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
         if self.stopped.get().is_some() {
@@ -604,8 +606,14 @@ impl<'a> P<'a> {
                 Ok(self.value_or_skip(start, size, |p| p.text(ptr, &chain)))
             }
             "SetProperty" | "MapProperty" => {
-                let kt = self.fstring()?;
-                let vt = if ty == "MapProperty" { self.fstring()? } else { String::new() };
+                // Older tags don't name the types: try text keys with property-list (or small
+                // fixed-size) values, and leave the bytes alone if that doesn't fit.
+                let (kt, vt) = if self.untyped_maps {
+                    ("NameProperty".to_string(), if ty == "MapProperty" { "StructProperty".to_string() } else { String::new() })
+                } else {
+                    let kt = self.fstring()?;
+                    (kt, if ty == "MapProperty" { self.fstring()? } else { String::new() })
+                };
                 self.guid()?;
                 let start = self.pos;
                 if self.pos.saturating_add(size) > self.d.len() {
@@ -1896,6 +1904,7 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
     let save_version = p.i32()?;
     let package = p.i32()?; // UE4 package version
     p.no_guid = (1..503).contains(&package);
+    p.untyped_maps = (1..509).contains(&package);
     // UE5 package version (some UE4.25 games write save version 3 without it: the engine
     // major version, 4, follows directly instead).
     if save_version >= 3 && !matches!(p.d.get(p.pos..p.pos + 2), Some(&[4, 0])) {
@@ -2077,5 +2086,46 @@ mod old_engine_tests {
         let t = super::parse(&d).unwrap();
         assert_eq!(t.view["Gold"], 250);
         assert_eq!(t.to_bytes().unwrap(), d);
+    }
+
+    /// Before package 509 (UE 4.14) a map's tag doesn't name its key and value types.
+    #[test]
+    fn a_map_without_type_names_is_read() {
+        for package in [504, 508] {
+            map_without_type_names(package);
+        }
+    }
+
+    fn map_without_type_names(package: i32) {
+        let mut body = Vec::new();
+        body.extend([0u8; 4]);
+        body.extend(1i32.to_le_bytes());
+        text(&mut body, "ACH_COLLECTOR");
+        text(&mut body, "Cur");
+        text(&mut body, "UInt32Property");
+        body.extend(4i32.to_le_bytes());
+        body.extend(0i32.to_le_bytes());
+        body.push(0);
+        body.extend(33u32.to_le_bytes());
+        text(&mut body, "None");
+        let mut d = b"GVAS".to_vec();
+        d.extend(1i32.to_le_bytes());
+        d.extend(package.to_le_bytes());
+        d.extend([4, 0, 12, 0, 0, 0, 0, 0, 0, 0]);
+        text(&mut d, "++UE4+Release-4.12");
+        text(&mut d, "ExampleSaveGame");
+        text(&mut d, "Achievements");
+        text(&mut d, "MapProperty");
+        d.extend((body.len() as i32).to_le_bytes());
+        d.extend(0i32.to_le_bytes());
+        d.push(0);
+        d.extend(&body);
+        text(&mut d, "None");
+        d.extend(0i32.to_le_bytes());
+        let mut t = super::parse(&d).unwrap();
+        assert_eq!(t.view["Achievements"]["ACH_COLLECTOR"]["Cur"], 33);
+        assert_eq!(t.to_bytes().unwrap(), d);
+        t.set("/Achievements/ACH_COLLECTOR/Cur", 40.into()).unwrap();
+        assert_eq!(super::parse(&t.to_bytes().unwrap()).unwrap().view["Achievements"]["ACH_COLLECTOR"]["Cur"], 40);
     }
 }

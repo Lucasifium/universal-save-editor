@@ -69955,3 +69955,68 @@ Viewed
 
 Collectibles not found yet. Tick one and save to add it to the extras menu.
 = 尚未找到的收藏品。勾選並儲存即可加入附加內容選單。
+
+# Screens: modern action and story games
+
+ABZU.sav from %LOCALAPPDATA%\AbzuGame\Saved\SaveGames. The 19 shells, 12 meditation statues and 20 hidden pools (none or all), and whether the game is finished. Close the game first.
+= %LOCALAPPDATA%\AbzuGame\Saved\SaveGames 中的 ABZU.sav。19 個貝殼、12 座冥想雕像和 20 個隱藏水池（全無或全部），以及遊戲是否已破關。請先關閉遊戲。
+
+Shells found
+= 已找到的貝殼
+
+Meditation statues found
+= 已找到的冥想雕像
+
+Hidden pools found
+= 已找到的隱藏水池
+
+Inconceivable campaign
+= 戰役「不可思議」難度
+
+Inconceivable Horde
+= 部落模式「不可思議」難度
+
+Campaign finished
+= 戰役已破關
+
+geargamesavegame, the game's settings save (the Xbox app keeps it under a long code instead). The Inconceivable difficulty for the campaign and for Horde, and whether the campaign is finished. Close the game first.
+= geargamesavegame，遊戲的設定存檔（Xbox 應用程式以一長串代碼命名保存）。戰役和部落模式的「不可思議」難度，以及戰役是否已破關。請先關閉遊戲。
+
+The settings save in the Xbox app's container. The Inconceivable difficulty for the campaign and for Horde. Close the game first.
+= Xbox 應用程式容器中的設定存檔。戰役和部落模式的「不可思議」難度。請先關閉遊戲。
+
+Slot0.sav or one of its backups from %USERPROFILE%\AppData\LocalLow\Ion Lands\Cloudpunk. Your credits. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Ion Lands\Cloudpunk 中的 Slot0.sav 或其備份之一。你的信用點。請先關閉遊戲。
+
+Data.Save in SLOT_00 under %USERPROFILE%\AppData\LocalLow\Square Enix\Life is Strange_ Before the Storm\Saves\<Steam id>. The state of each episode; every choice and checkpoint is under Advanced. The file's scrambling and check are redone for you. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Square Enix\Life is Strange_ Before the Storm\Saves\<Steam id> 下 SLOT_00中的 Data.Save。每一章的狀態；所有選擇和檢查點都在「高階」中。檔案的加密和校驗會自動重做。請先關閉遊戲。
+
+Game screen: the shells, meditation statues and hidden pools found (none or all of each) and whether the game is finished
+= 遊戲畫面：已找到的貝殼、冥想雕像和隱藏水池（每種全無或全部），以及遊戲是否已破關
+
+Game screen: your credits
+= 遊戲畫面：你的信用點
+
+Game screen: the Inconceivable difficulty for the campaign and Horde, and whether the campaign is finished
+= 遊戲畫面：戰役和部落模式的「不可思議」難度，以及戰役是否已破關
+
+Game screen: the Inconceivable difficulty for the campaign and Horde
+= 遊戲畫面：戰役和部落模式的「不可思議」難度
+
+Game screen: the state of each episode, with every choice and checkpoint as plain values. The save's scrambling and MD5 check are redone for you
+= 遊戲畫面：每一章的狀態，以及所有選擇和檢查點的普通值。存檔的加密和 MD5 校驗會自動重做
+
+the settings save
+= 設定存檔
+
+GearsGlobalCampaign.sav from %LOCALAPPDATA%\Microsoft\Gears of War E-Day\Saves (the Xbox app keeps the same file under a long code). Which chapters are unlocked in chapter select, with the hardest difficulty finished in each, alone and in co-op. Close the game first.
+= %LOCALAPPDATA%\Microsoft\Gears of War E-Day\Saves 中的 GearsGlobalCampaign.sav（Xbox 應用程式以一串長代碼保存同一個檔案）。章節選擇中已解鎖的章節，以及每章單人和合作破關的最高難度。請先關閉遊戲。
+
+Hardest finished
+= 破關最高難度
+
+Hardest finished in co-op
+= 合作破關最高難度
+
+Game screen: which chapters are unlocked in chapter select, with the hardest difficulty finished in each
+= 遊戲畫面：章節選擇中已解鎖的章節，以及每章破關的最高難度

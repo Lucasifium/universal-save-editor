@@ -1,8 +1,8 @@
 //! Adobe AIR saves that are one bare AMF3 object (Guild of Dungeoneering's `slot1.sav`).
 //!
 //! A value is a type byte and its bytes: nothing, false, true, a whole number of 29 bits in one
-//! to four bytes, a big-endian double, a text, a date, a list (its named values first) or an
-//! object. Texts, object layouts and objects can point back at an earlier one by its number.
+//! to four bytes, a big-endian double, a text, a date, a list (its named values first), an
+//! object or a vector (Botanicula's `slotN.bin` keeps its levels in one). Texts, object layouts and objects can point back at an earlier one by its number.
 //! Nothing holds a length around another value, so an edited number is written over the old one
 //! in as many bytes as it needs. Flash's own `.sol` files are read in `sol.rs`.
 
@@ -151,6 +151,27 @@ impl Reader<'_> {
                 }
                 return Some(o.into());
             }
+            t @ 13..=15 => {
+                // Vectors of whole numbers or doubles, shown but left as they are.
+                let Some(n) = self.inline()? else { return Some(Value::Null) };
+                self.u8()?;
+                let size = if t == 15 { 8 } else { 4 };
+                let bytes = self.d.get(self.at..self.at.checked_add((n >> 1).checked_mul(size)?)?)?;
+                self.at += bytes.len();
+                let list = bytes.chunks(size).map(|c| match t {
+                    13 => i32::from_be_bytes(c.try_into().unwrap()).into(),
+                    14 => u32::from_be_bytes(c.try_into().unwrap()).into(),
+                    _ => f64::from_be_bytes(c.try_into().unwrap()).into(),
+                });
+                return Some(Value::Array(list.collect()));
+            }
+            16 => {
+                let Some(n) = self.inline()? else { return Some(Value::Null) };
+                self.u8()?;
+                self.text()?;
+                let list = (0..n >> 1).map(|i| self.value(&format!("{path}/{i}"))).collect::<Option<Vec<_>>>()?;
+                return Some(list.into());
+            }
             _ => return None,
         };
         self.spans.push((path.to_owned(), from..self.at));
@@ -258,6 +279,22 @@ mod tests {
         t.set("/done", json!(false)).unwrap();
         assert!(t.set("/done", json!(3)).is_err() && t.set("/runs", json!(true)).is_err() && t.set("/runs", json!(1e11)).is_err());
         assert_eq!(parse(&t.to_bytes().unwrap()).unwrap().view["done"], json!(false));
+    }
+
+    #[test]
+    fn vectors_are_read() {
+        let d = [
+            &[10, 11, 1][..], &text("levels"), &[16, 5, 0, 1, 10, 0x13, 1], &text("cards"), &[4, 7], &[10, 5, 4, 9],
+            &text("marks"), &[13, 5, 0, 0xFF, 0xFF, 0xFF, 0xFE, 0, 0, 0, 3], &text("seen"), &[2], &[1],
+        ]
+        .concat();
+        let mut t = parse(&d).unwrap();
+        assert_eq!((&t.view["levels"], &t.view["marks"]), (&json!([{"cards": 7}, {"cards": 9}]), &json!([-2, 3])));
+        assert_eq!(t.to_bytes().unwrap(), d);
+        t.set("/levels/1/cards", json!(300)).unwrap();
+        let _ = t.set("/marks/0", json!(1));
+        let back = parse(&t.to_bytes().unwrap()).unwrap();
+        assert_eq!((&back.view["levels"][1]["cards"], &back.view["marks"]), (&json!(300), &json!([-2, 3])));
     }
 
     #[test]

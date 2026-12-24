@@ -69958,3 +69958,68 @@ Viewed
 
 Collectibles not found yet. Tick one and save to add it to the extras menu.
 = Henüz bulunmamış koleksiyon öğeleri. İşaretleyip kaydedince ekstralar menüsüne eklenir.
+
+# Screens: modern action and story games
+
+ABZU.sav from %LOCALAPPDATA%\AbzuGame\Saved\SaveGames. The 19 shells, 12 meditation statues and 20 hidden pools (none or all), and whether the game is finished. Close the game first.
+= %LOCALAPPDATA%\AbzuGame\Saved\SaveGames klasöründeki ABZU.sav. 19 deniz kabuğu, 12 meditasyon heykeli ve 20 gizli havuz (hiçbiri ya da hepsi) ve oyunun bitirilip bitirilmediği. Önce oyunu kapatın.
+
+Shells found
+= Bulunan kabuklar
+
+Meditation statues found
+= Bulunan meditasyon heykelleri
+
+Hidden pools found
+= Bulunan gizli havuzlar
+
+Inconceivable campaign
+= Inconceivable kampanya
+
+Inconceivable Horde
+= Inconceivable Horde
+
+Campaign finished
+= Kampanya bitti
+
+geargamesavegame, the game's settings save (the Xbox app keeps it under a long code instead). The Inconceivable difficulty for the campaign and for Horde, and whether the campaign is finished. Close the game first.
+= geargamesavegame, oyunun ayar kaydı (Xbox uygulaması onu uzun bir kodla saklar). Kampanya ve Horde için Inconceivable zorluğu ve kampanyanın bitirilip bitirilmediği. Önce oyunu kapatın.
+
+The settings save in the Xbox app's container. The Inconceivable difficulty for the campaign and for Horde. Close the game first.
+= Xbox uygulamasının kapsayıcısındaki ayar kaydı. Kampanya ve Horde için Inconceivable zorluğu. Önce oyunu kapatın.
+
+Slot0.sav or one of its backups from %USERPROFILE%\AppData\LocalLow\Ion Lands\Cloudpunk. Your credits. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Ion Lands\Cloudpunk klasöründeki Slot0.sav ya da yedeklerinden biri. Kredileriniz. Önce oyunu kapatın.
+
+Data.Save in SLOT_00 under %USERPROFILE%\AppData\LocalLow\Square Enix\Life is Strange_ Before the Storm\Saves\<Steam id>. The state of each episode; every choice and checkpoint is under Advanced. The file's scrambling and check are redone for you. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Square Enix\Life is Strange_ Before the Storm\Saves\<Steam id> altındaki SLOT_00 klasöründe Data.Save. Her bölümün durumu; her seçim ve kontrol noktası Gelişmiş altındadır. Dosyanın şifrelemesi ve denetimi sizin için yeniden yapılır. Önce oyunu kapatın.
+
+Game screen: the shells, meditation statues and hidden pools found (none or all of each) and whether the game is finished
+= Oyun ekranı: bulunan deniz kabukları, meditasyon heykelleri ve gizli havuzlar (her birinden hiçbiri ya da hepsi) ve oyunun bitirilip bitirilmediği
+
+Game screen: your credits
+= Oyun ekranı: kredileriniz
+
+Game screen: the Inconceivable difficulty for the campaign and Horde, and whether the campaign is finished
+= Oyun ekranı: kampanya ve Horde için Inconceivable zorluğu ve kampanyanın bitirilip bitirilmediği
+
+Game screen: the Inconceivable difficulty for the campaign and Horde
+= Oyun ekranı: kampanya ve Horde için Inconceivable zorluğu
+
+Game screen: the state of each episode, with every choice and checkpoint as plain values. The save's scrambling and MD5 check are redone for you
+= Oyun ekranı: her bölümün durumu, her seçim ve kontrol noktası düz değerler olarak. Kaydın şifrelemesi ve MD5 denetimi sizin için yeniden yapılır
+
+the settings save
+= ayar kaydı
+
+GearsGlobalCampaign.sav from %LOCALAPPDATA%\Microsoft\Gears of War E-Day\Saves (the Xbox app keeps the same file under a long code). Which chapters are unlocked in chapter select, with the hardest difficulty finished in each, alone and in co-op. Close the game first.
+= %LOCALAPPDATA%\Microsoft\Gears of War E-Day\Saves klasöründeki GearsGlobalCampaign.sav (Xbox uygulaması aynı dosyayı uzun bir kodla saklar). Bölüm seçiminde hangi bölümlerin açık olduğu ve her birinde tek başına ve ortak oyunda bitirilen en yüksek zorluk. Önce oyunu kapatın.
+
+Hardest finished
+= Bitirilen en zor
+
+Hardest finished in co-op
+= Ortak oyunda bitirilen en zor
+
+Game screen: which chapters are unlocked in chapter select, with the hardest difficulty finished in each
+= Oyun ekranı: bölüm seçiminde hangi bölümlerin açık olduğu ve her birinde bitirilen en yüksek zorluk

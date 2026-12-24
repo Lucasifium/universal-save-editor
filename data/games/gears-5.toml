@@ -1,0 +1,14 @@
+name = "Gears 5"
+tab = "Unlocks"
+accent = [190, 40, 40]
+kind = "Unreal Engine save (GearGameSaveGame)"
+markers = ["/bInconceivableCampaignUnlocked", "/bOriginalCampaignCompleted"]
+subtitle = '''geargamesavegame, the game's settings save (the Xbox app keeps it under a long code instead). The Inconceivable difficulty for the campaign and for Horde, and whether the campaign is finished. Close the game first.'''
+
+[[sections]]
+title = "Unlocks"
+rows = [
+    ["Inconceivable campaign", "/bInconceivableCampaignUnlocked"],
+    ["Inconceivable Horde", "/bInconceivableHordeUnlocked"],
+    ["Campaign finished", "/bOriginalCampaignCompleted"],
+]

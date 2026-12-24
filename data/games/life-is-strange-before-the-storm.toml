@@ -1,0 +1,16 @@
+name = "Life is Strange: Before the Storm"
+tab = "Episodes"
+accent = [70, 110, 160]
+kind = "JSON"
+markers = ["/episodes/0/episodeState", "/currentCheckpoint/currentEpisode", "/majorChoiceVariables"]
+subtitle = '''Data.Save in SLOT_00 under %USERPROFILE%\AppData\LocalLow\Square Enix\Life is Strange_ Before the Storm\Saves\<Steam id>. The state of each episode; every choice and checkpoint is under Advanced. The file's scrambling and check are redone for you. Close the game first.'''
+
+[[tables]]
+title = "Episodes"
+path = "/episodes"
+name = ["/name"]
+cols = [["State", "/episodeState"]]
+
+[[picks]]
+at = ["/episodes/*/episodeState"]
+names = [["kNotPlayed", "kNotPlayed"], ["kInProgress", "kInProgress"], ["kFinished", "kFinished"], ["kUnavailable", "kUnavailable"]]

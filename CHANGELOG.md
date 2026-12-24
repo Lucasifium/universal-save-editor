@@ -17,6 +17,8 @@
 - On a Mac, menus and tips name the Cmd key, and Ctrl+Tab switches between open saves.
 - The Preferences window is as tall as its settings need and scrolls only in a short program window, instead of stopping partway.
 - Titan Quest: no empty Record tab for a character file without kill and death counts.
+- New screens for ABZÛ, Cloudpunk, Gears 5, Gears of War 4, Gears of War: E-Day and Life is Strange: Before the Storm, whose saves did not open before.
+- Botanicula saves now open as values.
 - BONELAB: a new screen for unlocked avatars, weapons and items, ammunition by level and the weapons in your holsters.
 - Counts of one read correctly, such as "1 badge" and "1 free slot".
 - Find saves shows long game names in full, and Close no longer ends up on a row of its own.

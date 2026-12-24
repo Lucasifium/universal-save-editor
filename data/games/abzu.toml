@@ -1,0 +1,27 @@
+name = "ABZÛ"
+tab = "Collectibles"
+accent = [40, 150, 200]
+kind = "Unreal Engine save (AbzuSaveGame)"
+markers = ["/DataPermanent/Seashells", "/DataPermanent/MeditationPoints", "/DataPermanent/Craters"]
+subtitle = '''ABZU.sav from %LOCALAPPDATA%\AbzuGame\Saved\SaveGames. The 19 shells, 12 meditation statues and 20 hidden pools (none or all), and whether the game is finished. Close the game first.'''
+
+[[sections]]
+title = "Collectibles"
+rows = [
+    ["Shells found", "/DataPermanent/Seashells"],
+    ["Meditation statues found", "/DataPermanent/MeditationPoints"],
+    ["Hidden pools found", "/DataPermanent/Craters"],
+    ["Game finished", "/DataPermanent/GameComplete"],
+]
+
+[[picks]]
+at = ["/DataPermanent/Seashells"]
+names = [["0", "0 / 19"], ["524287", "19 / 19"]]
+
+[[picks]]
+at = ["/DataPermanent/MeditationPoints"]
+names = [["0", "0 / 12"], ["8190", "12 / 12"]]
+
+[[picks]]
+at = ["/DataPermanent/Craters"]
+names = [["0", "0 / 20"], ["1048575", "20 / 20"]]

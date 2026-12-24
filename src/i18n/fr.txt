@@ -69958,3 +69958,68 @@ Viewed
 
 Collectibles not found yet. Tick one and save to add it to the extras menu.
 = Objets pas encore trouvés. Cochez-en un et enregistrez pour l'ajouter au menu des bonus.
+
+# Screens: modern action and story games
+
+ABZU.sav from %LOCALAPPDATA%\AbzuGame\Saved\SaveGames. The 19 shells, 12 meditation statues and 20 hidden pools (none or all), and whether the game is finished. Close the game first.
+= ABZU.sav dans %LOCALAPPDATA%\AbzuGame\Saved\SaveGames. Les 19 coquillages, les 12 statues de méditation et les 20 bassins cachés (aucun ou tous), et si le jeu est terminé. Fermez d'abord le jeu.
+
+Shells found
+= Coquillages trouvés
+
+Meditation statues found
+= Statues de méditation trouvées
+
+Hidden pools found
+= Bassins cachés trouvés
+
+Inconceivable campaign
+= Campagne en Inconcevable
+
+Inconceivable Horde
+= Horde en Inconcevable
+
+Campaign finished
+= Campagne terminée
+
+geargamesavegame, the game's settings save (the Xbox app keeps it under a long code instead). The Inconceivable difficulty for the campaign and for Horde, and whether the campaign is finished. Close the game first.
+= geargamesavegame, la sauvegarde des réglages du jeu (l'application Xbox la garde sous un long code). La difficulté Inconcevable pour la campagne et pour Horde, et si la campagne est terminée. Fermez d'abord le jeu.
+
+The settings save in the Xbox app's container. The Inconceivable difficulty for the campaign and for Horde. Close the game first.
+= La sauvegarde des réglages dans le conteneur de l'application Xbox. La difficulté Inconcevable pour la campagne et pour Horde. Fermez d'abord le jeu.
+
+Slot0.sav or one of its backups from %USERPROFILE%\AppData\LocalLow\Ion Lands\Cloudpunk. Your credits. Close the game first.
+= Slot0.sav ou l'une de ses copies de secours dans %USERPROFILE%\AppData\LocalLow\Ion Lands\Cloudpunk. Vos crédits. Fermez d'abord le jeu.
+
+Data.Save in SLOT_00 under %USERPROFILE%\AppData\LocalLow\Square Enix\Life is Strange_ Before the Storm\Saves\<Steam id>. The state of each episode; every choice and checkpoint is under Advanced. The file's scrambling and check are redone for you. Close the game first.
+= Data.Save dans SLOT_00 sous %USERPROFILE%\AppData\LocalLow\Square Enix\Life is Strange_ Before the Storm\Saves\<Steam id>. L'état de chaque épisode ; chaque choix et point de contrôle se trouve dans Avancé. Le brouillage et le contrôle du fichier sont refaits pour vous. Fermez d'abord le jeu.
+
+Game screen: the shells, meditation statues and hidden pools found (none or all of each) and whether the game is finished
+= Écran de jeu : coquillages, statues de méditation et bassins cachés trouvés (aucun ou tous de chaque) et si le jeu est terminé
+
+Game screen: your credits
+= Écran de jeu : vos crédits
+
+Game screen: the Inconceivable difficulty for the campaign and Horde, and whether the campaign is finished
+= Écran de jeu : la difficulté Inconcevable pour la campagne et Horde, et si la campagne est terminée
+
+Game screen: the Inconceivable difficulty for the campaign and Horde
+= Écran de jeu : la difficulté Inconcevable pour la campagne et Horde
+
+Game screen: the state of each episode, with every choice and checkpoint as plain values. The save's scrambling and MD5 check are redone for you
+= Écran de jeu : l'état de chaque épisode, avec chaque choix et point de contrôle comme valeurs simples. Le brouillage et le contrôle MD5 de la sauvegarde sont refaits pour vous
+
+the settings save
+= la sauvegarde des réglages
+
+GearsGlobalCampaign.sav from %LOCALAPPDATA%\Microsoft\Gears of War E-Day\Saves (the Xbox app keeps the same file under a long code). Which chapters are unlocked in chapter select, with the hardest difficulty finished in each, alone and in co-op. Close the game first.
+= GearsGlobalCampaign.sav dans %LOCALAPPDATA%\Microsoft\Gears of War E-Day\Saves (l'application Xbox garde le même fichier sous un long code). Les chapitres débloqués dans la sélection des chapitres, avec la difficulté la plus haute terminée dans chacun, en solo et en coopération. Fermez d'abord le jeu.
+
+Hardest finished
+= Plus difficile terminée
+
+Hardest finished in co-op
+= Plus difficile en coopération
+
+Game screen: which chapters are unlocked in chapter select, with the hardest difficulty finished in each
+= Écran de jeu : les chapitres débloqués dans la sélection des chapitres, avec la difficulté la plus haute terminée dans chacun
