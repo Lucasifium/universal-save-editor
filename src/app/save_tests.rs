@@ -1285,8 +1285,10 @@ fn close_save_is_reachable_at_phone_width() {
     let mut raw = egui::RawInput { screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(380.0, 700.0))), ..Default::default() };
     app.raw_input_hook(&ctx, &mut raw);
     let out = ctx.run(raw, |ctx| app.frame(ctx));
-    let at = texts(&out).into_iter().find(|(t, _)| t == "\u{00D7}").expect("a close button on the phone toolbar").1;
-    assert!(at.x > 0.0 && at.x < 380.0, "inside the screen: {at:?}");
+    // The toolbar's button and the one on the save's tab.
+    let close: Vec<_> = texts(&out).into_iter().filter(|(t, _)| t == "\u{00D7}").map(|(_, at)| at).collect();
+    assert_eq!(close.len(), 2, "{close:?}");
+    assert!(close.iter().all(|at| at.x > 0.0 && at.x < 380.0), "inside the screen: {close:?}");
 }
 
 #[test]
@@ -1661,4 +1663,19 @@ fn a_value_kept_twice_changes_undoes_and_reverts_as_one() {
         assert_eq!(value(&app, to), Some(was_copy), "{name}: put back by hand");
         assert!(!app.dirty);
     }
+}
+
+#[test]
+fn a_single_open_save_has_its_tab() {
+    let _locks = locks();
+    let dir = Scratch::new("one-tab");
+    let a = dir.0.join("a.json");
+    std::fs::write(&a, br#"{"gold": 1}"#).unwrap();
+    let ctx = window();
+    let mut app = opened(&ctx, &a);
+    let has_tab_row = |app: &mut App| (0..2).any(|_| texts(&run(app, &ctx, vec![])).iter().any(|(t, _)| t == "+"));
+    assert!(has_tab_row(&mut app));
+    app.close_tab(0);
+    assert!(app.doc.is_none());
+    assert!(!has_tab_row(&mut app), "the welcome page has no tabs");
 }
