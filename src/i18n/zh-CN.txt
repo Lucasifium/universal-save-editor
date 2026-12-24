@@ -68721,3 +68721,9 @@ Game screen: health
 
 save_NN.chsav from Documents\Chasm\saves. The health you carry on with. Close the game first.
 = Documents\Chasm\saves 中的 save_NN.chsav。继续游戏时的生命值。请先关闭游戏。
+
+Game screen: health, armor and spare rounds
+= 游戏画面：生命值、护甲和备用弹药
+
+Save<N>.ds2gsf from Documents\My Games\YaE\savegames. Health, armor and the spare rounds for each weapon. Close the game first.
+= Documents\My Games\YaE\savegames 中的 Save<N>.ds2gsf。生命值、护甲和每件武器的备用弹药。请先关闭游戏。

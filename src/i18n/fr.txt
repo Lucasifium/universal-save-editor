@@ -68725,3 +68725,9 @@ Game screen: health
 
 save_NN.chsav from Documents\Chasm\saves. The health you carry on with. Close the game first.
 = save_NN.chsav dans Documents\Chasm\saves. La santé avec laquelle vous repartez. Fermez d'abord le jeu.
+
+Game screen: health, armor and spare rounds
+= Écran de jeu : santé, armure et munitions de réserve
+
+Save<N>.ds2gsf from Documents\My Games\YaE\savegames. Health, armor and the spare rounds for each weapon. Close the game first.
+= Save<N>.ds2gsf dans Documents\My Games\YaE\savegames. Santé, armure et les munitions de réserve de chaque arme. Fermez d'abord le jeu.

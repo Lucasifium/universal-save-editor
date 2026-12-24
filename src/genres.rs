@@ -1070,6 +1070,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Yoku's Island Express", "action"),
     ("Yooka-Laylee", "action"),
     ("Yooka-Laylee and the Impossible Lair", "action"),
+    ("You Are Empty", "shooter"),
     ("Youtubers Life", "simulation"),
     ("Ys Origin", "rpg"),
     ("Ys VI: The Ark of Napishtim", "rpg"),

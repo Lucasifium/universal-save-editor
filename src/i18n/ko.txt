@@ -68694,3 +68694,9 @@ Game screen: health
 
 save_NN.chsav from Documents\Chasm\saves. The health you carry on with. Close the game first.
 = Documents\Chasm\saves의 save_NN.chsav. 이어서 할 때의 체력. 먼저 게임을 종료하세요.
+
+Game screen: health, armor and spare rounds
+= 게임 화면: 체력, 방어구, 예비 탄약
+
+Save<N>.ds2gsf from Documents\My Games\YaE\savegames. Health, armor and the spare rounds for each weapon. Close the game first.
+= Documents\My Games\YaE\savegames의 Save<N>.ds2gsf. 체력, 방어구, 무기별 예비 탄약. 먼저 게임을 종료하세요.

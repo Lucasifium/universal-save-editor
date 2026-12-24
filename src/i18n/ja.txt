@@ -68726,3 +68726,9 @@ Game screen: health
 
 save_NN.chsav from Documents\Chasm\saves. The health you carry on with. Close the game first.
 = Documents\Chasm\saves の save_NN.chsav。再開時の体力。先にゲームを終了してください。
+
+Game screen: health, armor and spare rounds
+= ゲーム画面: 体力、アーマー、予備弾薬
+
+Save<N>.ds2gsf from Documents\My Games\YaE\savegames. Health, armor and the spare rounds for each weapon. Close the game first.
+= Documents\My Games\YaE\savegames の Save<N>.ds2gsf。体力、アーマー、各武器の予備弾薬。先にゲームを終了してください。
