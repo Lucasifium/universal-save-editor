@@ -64,9 +64,9 @@ pub(crate) mod tests {
         let d = sample();
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
-        doc.set("/Player/Health", "150").unwrap();
+        doc.set("/Player/Health", 150.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(memchr::memmem::find(&out, b"health 150").is_some());
-        assert_eq!(parse(&out).unwrap().value.pointer("/Player/Health"), Some(&150.into()));
+        assert_eq!(parse(&out).unwrap().view.pointer("/Player/Health"), Some(&150.into()));
     }
 }
