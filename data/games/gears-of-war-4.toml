@@ -2,7 +2,7 @@ name = "Gears of War 4"
 tab = "Unlocks"
 accent = [170, 50, 40]
 kind = "Unreal Engine save (GearGameSaveGame)"
-markers = ["/bInconceivableCampaignUnlocked", "/DifficultySettings"]
+markers = ["/bInconceivableCampaignUnlocked", "/bPreferFrameRate"]
 subtitle = '''The settings save in the Xbox app's container. The Inconceivable difficulty for the campaign and for Horde. Close the game first.'''
 
 [[sections]]

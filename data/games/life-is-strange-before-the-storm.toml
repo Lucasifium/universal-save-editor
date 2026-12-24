@@ -13,4 +13,4 @@ cols = [["State", "/episodeState"]]
 
 [[picks]]
 at = ["/episodes/*/episodeState"]
-names = [["kNotPlayed", "kNotPlayed"], ["kInProgress", "kInProgress"], ["kFinished", "kFinished"], ["kUnavailable", "kUnavailable"]]
+names = [["kNotPlayed", "Not played"], ["kInProgress", "In progress"], ["kFinished", "Finished"], ["kUnavailable", "Unavailable"]]
