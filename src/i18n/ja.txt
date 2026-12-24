@@ -69074,3 +69074,57 @@ Game screen: items Rif carries in all seven saves
 
 Game screen: score and who carries each item
 = ゲーム画面：スコアと各アイテムを持っている人物
+
+The .svg file named after the mission, from Main\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= ゲームフォルダー内の Main\save、またはその中の autosave にある、ミッション名の .svg ファイル。体力、弾薬、グレネード。先にゲームを閉じてください。
+
+The .svg file named after the mission, from uo\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= ゲームフォルダー内の uo\save、またはその中の autosave にある、ミッション名の .svg ファイル。体力、弾薬、グレネード。先にゲームを閉じてください。
+
+The .svg file named after the mission, from main\players\<your name>\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= ゲームフォルダー内の main\players\<自分の名前>\save、またはその中の autosave にある、ミッション名の .svg ファイル。体力、弾薬、グレネード。先にゲームを閉じてください。
+
+The .svg file named after the mission, from players\profiles\<your name>\save in the game's folder, or autosave inside it. Health, difficulty, ammo and grenades. Close the game first.
+= ゲームフォルダー内の players\profiles\<自分の名前>\save、またはその中の autosave にある、ミッション名の .svg ファイル。体力、難易度、弾薬、グレネード。先にゲームを閉じてください。
+
+The .svg file named after the mission, from %LOCALAPPDATA%\Activision\CoDWaW\players\profiles\<your name>\save. Health, difficulty, ammo and grenades. Close the game first.
+= %LOCALAPPDATA%\Activision\CoDWaW\players\profiles\<自分の名前>\save にある、ミッション名の .svg ファイル。体力、難易度、弾薬、グレネード。先にゲームを閉じてください。
+
+The .svg file named after the mission, from players\save in the game's folder, or autosave inside it. This is the 2009 game. Health, difficulty, ammo and grenades. Close the game first.
+= ゲームフォルダー内の players\save、またはその中の autosave にある、ミッション名の .svg ファイル。2009年のゲームです。体力、難易度、弾薬、グレネード。先にゲームを閉じてください。
+
+The .svg file named after the mission, from players\save in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= ゲームフォルダー内の players\save にある、ミッション名の .svg ファイル。体力、難易度、弾薬、グレネード。先にゲームを閉じてください。
+
+The .svg file named after the mission, from players2\save in the game's folder, or autosave inside it. This is the 2011 game. Health, difficulty, ammo and grenades. Close the game first.
+= ゲームフォルダー内の players2\save、またはその中の autosave にある、ミッション名の .svg ファイル。2011年のゲームです。体力、難易度、弾薬、グレネード。先にゲームを閉じてください。
+
+savegame.svg, from players in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= ゲームフォルダー内の players にある savegame.svg。体力、難易度、弾薬、グレネード。先にゲームを閉じてください。
+
+savegame.svg, from players2 in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= ゲームフォルダー内の players2 にある savegame.svg。体力、難易度、弾薬、グレネード。先にゲームを閉じてください。
+
+savegame.svg, from players2 in the game's folder. Health and difficulty. Close the game first.
+= ゲームフォルダー内の players2 にある savegame.svg。体力、難易度。先にゲームを閉じてください。
+
+savegame.svg, from players2 in the game's folder. Health. Close the game first.
+= ゲームフォルダー内の players2 にある savegame.svg。体力。先にゲームを閉じてください。
+
+Game screen: health, ammo and grenades
+= ゲーム画面: 体力、弾薬、グレネード
+
+Game screen: health, difficulty, ammo and grenades
+= ゲーム画面: 体力、難易度、弾薬、グレネード
+
+Game screen: health and difficulty
+= ゲーム画面: 体力、難易度
+
+Recruit
+= 新兵
+
+Regular
+= 正規兵
+
+Hardened
+= 熟練兵

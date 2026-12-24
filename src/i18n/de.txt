@@ -69076,3 +69076,57 @@ Game screen: items Rif carries in all seven saves
 
 Game screen: score and who carries each item
 = Spielansicht: Punktzahl und wer welchen Gegenstand trägt
+
+The .svg file named after the mission, from Main\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= Die .svg-Datei mit dem Namen der Mission aus Main\save im Ordner des Spiels oder aus autosave darin. Gesundheit, Munition und Granaten. Schließe zuerst das Spiel.
+
+The .svg file named after the mission, from uo\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= Die .svg-Datei mit dem Namen der Mission aus uo\save im Ordner des Spiels oder aus autosave darin. Gesundheit, Munition und Granaten. Schließe zuerst das Spiel.
+
+The .svg file named after the mission, from main\players\<your name>\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= Die .svg-Datei mit dem Namen der Mission aus main\players\<dein Name>\save im Ordner des Spiels oder aus autosave darin. Gesundheit, Munition und Granaten. Schließe zuerst das Spiel.
+
+The .svg file named after the mission, from players\profiles\<your name>\save in the game's folder, or autosave inside it. Health, difficulty, ammo and grenades. Close the game first.
+= Die .svg-Datei mit dem Namen der Mission aus players\profiles\<dein Name>\save im Ordner des Spiels oder aus autosave darin. Gesundheit, Schwierigkeit, Munition und Granaten. Schließe zuerst das Spiel.
+
+The .svg file named after the mission, from %LOCALAPPDATA%\Activision\CoDWaW\players\profiles\<your name>\save. Health, difficulty, ammo and grenades. Close the game first.
+= Die .svg-Datei mit dem Namen der Mission aus %LOCALAPPDATA%\Activision\CoDWaW\players\profiles\<dein Name>\save. Gesundheit, Schwierigkeit, Munition und Granaten. Schließe zuerst das Spiel.
+
+The .svg file named after the mission, from players\save in the game's folder, or autosave inside it. This is the 2009 game. Health, difficulty, ammo and grenades. Close the game first.
+= Die .svg-Datei mit dem Namen der Mission aus players\save im Ordner des Spiels oder aus autosave darin. Gemeint ist das Spiel von 2009. Gesundheit, Schwierigkeit, Munition und Granaten. Schließe zuerst das Spiel.
+
+The .svg file named after the mission, from players\save in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= Die .svg-Datei mit dem Namen der Mission aus players\save im Ordner des Spiels. Gesundheit, Schwierigkeit, Munition und Granaten. Schließe zuerst das Spiel.
+
+The .svg file named after the mission, from players2\save in the game's folder, or autosave inside it. This is the 2011 game. Health, difficulty, ammo and grenades. Close the game first.
+= Die .svg-Datei mit dem Namen der Mission aus players2\save im Ordner des Spiels oder aus autosave darin. Gemeint ist das Spiel von 2011. Gesundheit, Schwierigkeit, Munition und Granaten. Schließe zuerst das Spiel.
+
+savegame.svg, from players in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= savegame.svg aus players im Ordner des Spiels. Gesundheit, Schwierigkeit, Munition und Granaten. Schließe zuerst das Spiel.
+
+savegame.svg, from players2 in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= savegame.svg aus players2 im Ordner des Spiels. Gesundheit, Schwierigkeit, Munition und Granaten. Schließe zuerst das Spiel.
+
+savegame.svg, from players2 in the game's folder. Health and difficulty. Close the game first.
+= savegame.svg aus players2 im Ordner des Spiels. Gesundheit und Schwierigkeit. Schließe zuerst das Spiel.
+
+savegame.svg, from players2 in the game's folder. Health. Close the game first.
+= savegame.svg aus players2 im Ordner des Spiels. Gesundheit. Schließe zuerst das Spiel.
+
+Game screen: health, ammo and grenades
+= Spielansicht: Gesundheit, Munition und Granaten
+
+Game screen: health, difficulty, ammo and grenades
+= Spielansicht: Gesundheit, Schwierigkeit, Munition und Granaten
+
+Game screen: health and difficulty
+= Spielansicht: Gesundheit und Schwierigkeit
+
+Recruit
+= Rekrut
+
+Regular
+= Regulär
+
+Hardened
+= Gehärtet

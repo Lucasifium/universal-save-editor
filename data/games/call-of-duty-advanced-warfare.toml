@@ -1,0 +1,18 @@
+name = "Call of Duty: Advanced Warfare"
+tab = "Player"
+accent = [176, 120, 56]
+kind = "Call of Duty: Advanced Warfare save"
+markers = ["/Player/Health"]
+subtitle = '''savegame.svg, from players2 in the game's folder. Health and difficulty. Close the game first.'''
+tiles = [
+    ["Health", "/Player/Health"],
+    ["Max health", "/Player/Max health"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Max health", "/Player/Max health"],
+    ["Difficulty", "/Player/Difficulty"],
+]

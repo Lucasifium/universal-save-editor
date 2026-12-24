@@ -69076,3 +69076,57 @@ Game screen: items Rif carries in all seven saves
 
 Game screen: score and who carries each item
 = Ekran gry: wynik oraz kto ma każdy przedmiot
+
+The .svg file named after the mission, from Main\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= Plik .svg z nazwą misji z folderu Main\save w katalogu gry albo z autosave w tym folderze. Zdrowie, amunicja i granaty. Najpierw zamknij grę.
+
+The .svg file named after the mission, from uo\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= Plik .svg z nazwą misji z folderu uo\save w katalogu gry albo z autosave w tym folderze. Zdrowie, amunicja i granaty. Najpierw zamknij grę.
+
+The .svg file named after the mission, from main\players\<your name>\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= Plik .svg z nazwą misji z folderu main\players\<twoja nazwa>\save w katalogu gry albo z autosave w tym folderze. Zdrowie, amunicja i granaty. Najpierw zamknij grę.
+
+The .svg file named after the mission, from players\profiles\<your name>\save in the game's folder, or autosave inside it. Health, difficulty, ammo and grenades. Close the game first.
+= Plik .svg z nazwą misji z folderu players\profiles\<twoja nazwa>\save w katalogu gry albo z autosave w tym folderze. Zdrowie, poziom trudności, amunicja i granaty. Najpierw zamknij grę.
+
+The .svg file named after the mission, from %LOCALAPPDATA%\Activision\CoDWaW\players\profiles\<your name>\save. Health, difficulty, ammo and grenades. Close the game first.
+= Plik .svg z nazwą misji z folderu %LOCALAPPDATA%\Activision\CoDWaW\players\profiles\<twoja nazwa>\save. Zdrowie, poziom trudności, amunicja i granaty. Najpierw zamknij grę.
+
+The .svg file named after the mission, from players\save in the game's folder, or autosave inside it. This is the 2009 game. Health, difficulty, ammo and grenades. Close the game first.
+= Plik .svg z nazwą misji z folderu players\save w katalogu gry albo z autosave w tym folderze. Chodzi o grę z 2009 roku. Zdrowie, poziom trudności, amunicja i granaty. Najpierw zamknij grę.
+
+The .svg file named after the mission, from players\save in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= Plik .svg z nazwą misji z folderu players\save w katalogu gry. Zdrowie, poziom trudności, amunicja i granaty. Najpierw zamknij grę.
+
+The .svg file named after the mission, from players2\save in the game's folder, or autosave inside it. This is the 2011 game. Health, difficulty, ammo and grenades. Close the game first.
+= Plik .svg z nazwą misji z folderu players2\save w katalogu gry albo z autosave w tym folderze. Chodzi o grę z 2011 roku. Zdrowie, poziom trudności, amunicja i granaty. Najpierw zamknij grę.
+
+savegame.svg, from players in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= savegame.svg z folderu players w katalogu gry. Zdrowie, poziom trudności, amunicja i granaty. Najpierw zamknij grę.
+
+savegame.svg, from players2 in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= savegame.svg z folderu players2 w katalogu gry. Zdrowie, poziom trudności, amunicja i granaty. Najpierw zamknij grę.
+
+savegame.svg, from players2 in the game's folder. Health and difficulty. Close the game first.
+= savegame.svg z folderu players2 w katalogu gry. Zdrowie i poziom trudności. Najpierw zamknij grę.
+
+savegame.svg, from players2 in the game's folder. Health. Close the game first.
+= savegame.svg z folderu players2 w katalogu gry. Zdrowie. Najpierw zamknij grę.
+
+Game screen: health, ammo and grenades
+= Ekran gry: zdrowie, amunicja i granaty
+
+Game screen: health, difficulty, ammo and grenades
+= Ekran gry: zdrowie, poziom trudności, amunicja i granaty
+
+Game screen: health and difficulty
+= Ekran gry: zdrowie i poziom trudności
+
+Recruit
+= Rekrut
+
+Regular
+= Żołnierz
+
+Hardened
+= Zahartowany

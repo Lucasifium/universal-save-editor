@@ -69072,3 +69072,57 @@ Game screen: items Rif carries in all seven saves
 
 Game screen: score and who carries each item
 = Экран игры: счёт и то, у кого находится каждый предмет
+
+The .svg file named after the mission, from Main\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= Файл .svg с названием миссии из Main\save в папке игры или из вложенной папки autosave. Здоровье, боеприпасы и гранаты. Сначала закройте игру.
+
+The .svg file named after the mission, from uo\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= Файл .svg с названием миссии из uo\save в папке игры или из вложенной папки autosave. Здоровье, боеприпасы и гранаты. Сначала закройте игру.
+
+The .svg file named after the mission, from main\players\<your name>\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= Файл .svg с названием миссии из main\players\<ваше имя>\save в папке игры или из вложенной папки autosave. Здоровье, боеприпасы и гранаты. Сначала закройте игру.
+
+The .svg file named after the mission, from players\profiles\<your name>\save in the game's folder, or autosave inside it. Health, difficulty, ammo and grenades. Close the game first.
+= Файл .svg с названием миссии из players\profiles\<ваше имя>\save в папке игры или из вложенной папки autosave. Здоровье, сложность, боеприпасы и гранаты. Сначала закройте игру.
+
+The .svg file named after the mission, from %LOCALAPPDATA%\Activision\CoDWaW\players\profiles\<your name>\save. Health, difficulty, ammo and grenades. Close the game first.
+= Файл .svg с названием миссии из %LOCALAPPDATA%\Activision\CoDWaW\players\profiles\<ваше имя>\save. Здоровье, сложность, боеприпасы и гранаты. Сначала закройте игру.
+
+The .svg file named after the mission, from players\save in the game's folder, or autosave inside it. This is the 2009 game. Health, difficulty, ammo and grenades. Close the game first.
+= Файл .svg с названием миссии из players\save в папке игры или из вложенной папки autosave. Это игра 2009 года. Здоровье, сложность, боеприпасы и гранаты. Сначала закройте игру.
+
+The .svg file named after the mission, from players\save in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= Файл .svg с названием миссии из players\save в папке игры. Здоровье, сложность, боеприпасы и гранаты. Сначала закройте игру.
+
+The .svg file named after the mission, from players2\save in the game's folder, or autosave inside it. This is the 2011 game. Health, difficulty, ammo and grenades. Close the game first.
+= Файл .svg с названием миссии из players2\save в папке игры или из вложенной папки autosave. Это игра 2011 года. Здоровье, сложность, боеприпасы и гранаты. Сначала закройте игру.
+
+savegame.svg, from players in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= savegame.svg из players в папке игры. Здоровье, сложность, боеприпасы и гранаты. Сначала закройте игру.
+
+savegame.svg, from players2 in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= savegame.svg из players2 в папке игры. Здоровье, сложность, боеприпасы и гранаты. Сначала закройте игру.
+
+savegame.svg, from players2 in the game's folder. Health and difficulty. Close the game first.
+= savegame.svg из players2 в папке игры. Здоровье и сложность. Сначала закройте игру.
+
+savegame.svg, from players2 in the game's folder. Health. Close the game first.
+= savegame.svg из players2 в папке игры. Здоровье. Сначала закройте игру.
+
+Game screen: health, ammo and grenades
+= Экран игры: здоровье, боеприпасы и гранаты
+
+Game screen: health, difficulty, ammo and grenades
+= Экран игры: здоровье, сложность, боеприпасы и гранаты
+
+Game screen: health and difficulty
+= Экран игры: здоровье и сложность
+
+Recruit
+= Новобранец
+
+Regular
+= Боец
+
+Hardened
+= Закалённый

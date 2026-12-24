@@ -69042,3 +69042,57 @@ Game screen: items Rif carries in all seven saves
 
 Game screen: score and who carries each item
 = 게임 화면: 점수와 각 아이템을 가진 사람
+
+The .svg file named after the mission, from Main\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= 게임 폴더의 Main\save 또는 그 안의 autosave에 있는 임무 이름의 .svg 파일. 체력, 탄약, 수류탄. 먼저 게임을 종료하세요.
+
+The .svg file named after the mission, from uo\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= 게임 폴더의 uo\save 또는 그 안의 autosave에 있는 임무 이름의 .svg 파일. 체력, 탄약, 수류탄. 먼저 게임을 종료하세요.
+
+The .svg file named after the mission, from main\players\<your name>\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= 게임 폴더의 main\players\<내 이름>\save 또는 그 안의 autosave에 있는 임무 이름의 .svg 파일. 체력, 탄약, 수류탄. 먼저 게임을 종료하세요.
+
+The .svg file named after the mission, from players\profiles\<your name>\save in the game's folder, or autosave inside it. Health, difficulty, ammo and grenades. Close the game first.
+= 게임 폴더의 players\profiles\<내 이름>\save 또는 그 안의 autosave에 있는 임무 이름의 .svg 파일. 체력, 난이도, 탄약, 수류탄. 먼저 게임을 종료하세요.
+
+The .svg file named after the mission, from %LOCALAPPDATA%\Activision\CoDWaW\players\profiles\<your name>\save. Health, difficulty, ammo and grenades. Close the game first.
+= %LOCALAPPDATA%\Activision\CoDWaW\players\profiles\<내 이름>\save에 있는 임무 이름의 .svg 파일. 체력, 난이도, 탄약, 수류탄. 먼저 게임을 종료하세요.
+
+The .svg file named after the mission, from players\save in the game's folder, or autosave inside it. This is the 2009 game. Health, difficulty, ammo and grenades. Close the game first.
+= 게임 폴더의 players\save 또는 그 안의 autosave에 있는 임무 이름의 .svg 파일. 2009년 게임입니다. 체력, 난이도, 탄약, 수류탄. 먼저 게임을 종료하세요.
+
+The .svg file named after the mission, from players\save in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= 게임 폴더의 players\save에 있는 임무 이름의 .svg 파일. 체력, 난이도, 탄약, 수류탄. 먼저 게임을 종료하세요.
+
+The .svg file named after the mission, from players2\save in the game's folder, or autosave inside it. This is the 2011 game. Health, difficulty, ammo and grenades. Close the game first.
+= 게임 폴더의 players2\save 또는 그 안의 autosave에 있는 임무 이름의 .svg 파일. 2011년 게임입니다. 체력, 난이도, 탄약, 수류탄. 먼저 게임을 종료하세요.
+
+savegame.svg, from players in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= 게임 폴더의 players에 있는 savegame.svg. 체력, 난이도, 탄약, 수류탄. 먼저 게임을 종료하세요.
+
+savegame.svg, from players2 in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= 게임 폴더의 players2에 있는 savegame.svg. 체력, 난이도, 탄약, 수류탄. 먼저 게임을 종료하세요.
+
+savegame.svg, from players2 in the game's folder. Health and difficulty. Close the game first.
+= 게임 폴더의 players2에 있는 savegame.svg. 체력, 난이도. 먼저 게임을 종료하세요.
+
+savegame.svg, from players2 in the game's folder. Health. Close the game first.
+= 게임 폴더의 players2에 있는 savegame.svg. 체력. 먼저 게임을 종료하세요.
+
+Game screen: health, ammo and grenades
+= 게임 화면: 체력, 탄약, 수류탄
+
+Game screen: health, difficulty, ammo and grenades
+= 게임 화면: 체력, 난이도, 탄약, 수류탄
+
+Game screen: health and difficulty
+= 게임 화면: 체력, 난이도
+
+Recruit
+= 신병
+
+Regular
+= 일반병
+
+Hardened
+= 숙련병

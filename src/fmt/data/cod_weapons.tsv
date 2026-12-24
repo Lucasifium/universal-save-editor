@@ -1,0 +1,941 @@
+#cod1
+30cal	bar	bar	300	20
+30cal_prone			0	0
+30cal_stand			0	0
+bar	bar	bar	300	20
+bar_slow	bar	bar	300	20
+bren	bren	bren	300	30
+colt	colt	colt	56	7
+enfield	enfield	enfield	160	10
+fg42	fg42	fg42	120	20
+fg42_auto	fg42	fg42	120	20
+flak88_turret			0	0
+flakvierling_turret			0	0
+fraggrenade	usgrenade	usgrenade	10	10
+kar98k	kar98k	kar98k	125	5
+kar98k_pavlovsniper	kar98k	kar98k	125	5
+kar98k_sniper	kar98ksniper	kar98ksniper	150	5
+luger	luger	luger	64	8
+m1carbine	m1carbine	m1carbine	400	15
+m1carbine_medic	m1carbine	m1carbine	400	15
+m1garand	m1garand	m1garand	240	8
+mg42_bipod_duck			0	0
+mg42_bipod_prone			0	0
+mg42_bipod_stand			0	0
+mg42_bipod_unmanned			0	0
+mg42_panzeriv_tank			0	0
+mg42_tiger_tank			0	0
+mk1britishfrag	britgrenade	britgrenade	10	10
+mosin_nagant	nagant	nagant	150	5
+mosin_nagant_sniper	russiansniper	russiansniper	150	5
+mp40	mp40	mp40	320	32
+mp44	mp44	mp44	240	30
+mp44_semi	mp44	mp44	240	30
+panzerfaust	panzerfaust	panzerfaust	1	1
+panzeriv_turret			0	0
+ppsh	ppsh	ppsh	355	71
+ppsh_semi	ppsh	ppsh	355	71
+ptrs41_antitank_rifle			0	0
+rgd-33russianfrag	russiangrenade	russiangrenade	10	10
+springfield	springfield	springfield	200	5
+stalingrad_ammo	ammo	ammo	5	5
+sten	sten	sten	320	32
+sten_engineer	sten	sten	320	32
+stielhandgranate	germangrenade	germangrenade	10	10
+stuka_guns			0	0
+t34_turret			0	0
+thompson	thompson	thompson	360	30
+thompson_semi	thompson	thompson	360	30
+tiger_turret			0	0
+#uo
+30cal	bar	bar	300	20
+30cal_prone			0	0
+30cal_stand			0	0
+b17_dorsal_ai			0	0
+bar	bar	bar	300	20
+bar_slow	bar	bar	300	20
+bazooka	bazooka	bazooka	3	1
+binoculars	binocular	binocular	0	10
+bren	bren	bren	300	30
+colt	colt	colt	56	7
+dp28	dp28	dp28	500	47
+dp28_bipod_prone			0	0
+dp28_bipod_stand			0	0
+dp28_bipod_trenches			0	0
+elefant_turret			0	0
+enfield	enfield	enfield	160	10
+fg42	fg42	fg42	120	20
+fg42_auto	fg42	fg42	120	20
+flak88_turret			0	0
+flakvierling_turret			0	0
+flamethrower	gasammo	flamethrower	500	500
+fraggrenade	usgrenade	usgrenade	10	10
+gewehr43	gewehr43	gewehr43	250	10
+kar98k	kar98k	kar98k	125	5
+kar98k_pavlovsniper	kar98k	kar98k	125	5
+kar98k_sniper	kar98ksniper	kar98ksniper	150	5
+luger	luger	luger	64	8
+m1carbine	m1carbine	m1carbine	400	15
+m1carbine_medic	m1carbine	m1carbine	400	15
+m1garand	m1garand	m1garand	240	8
+mg30cal	mg30cal	mg30cal	500	150
+mg30cal_bipod_prone			0	0
+mg30cal_bipod_stand			0	0
+mg30cal_sherman_tank			0	0
+mg34	mg34	mg34	375	75
+mg34_bipod_prone			0	0
+mg34_bipod_stand			0	0
+mg34_german_tank			0	0
+mg42_bipod_duck			0	0
+mg42_bipod_prone			0	0
+mg42_bipod_stand			0	0
+mg42_bipod_unmanned			0	0
+mg42_panzeriv_tank			0	0
+mg42_tiger_tank			0	0
+mg50cal_tank			0	0
+mg50cal_tripod_stand			0	0
+mg_b17_dorsal			0	0
+mg_b17_rear			0	0
+mg_b17_side			0	0
+mg_elefant_short_range			0	0
+mg_sg43_prone			0	0
+mg_sg43_stand			0	0
+mg_sg43_stand_trenches			0	0
+mk1britishfrag	britgrenade	britgrenade	10	10
+mosin_nagant	nagant	nagant	150	5
+mosin_nagant_sniper	russiansniper	russiansniper	150	5
+mp40	mp40	mp40	320	32
+mp44	mp44	mp44	240	30
+mp44_semi	mp44	mp44	240	30
+pak43_turret			0	0
+panzerfaust	panzerfaust	panzerfaust	1	1
+panzeriv_turret			0	0
+panzeriv_turret_nodam			0	0
+panzerschreck	panzerschreck	panzerschreck	3	1
+ppsh	ppsh	ppsh	355	71
+ppsh_semi	ppsh	ppsh	355	71
+ptboat_turret			0	0
+ptrs41_antitank_rifle			0	0
+rgd-33russianfrag	russiangrenade	russiangrenade	10	10
+satchelcharge	satchel	satchel	1	1
+sg43_t34_tank			0	0
+sherman_turret			0	0
+smokegrenade	smokegrenade	smokegrenade	3	3
+springfield	springfield	springfield	200	5
+stalingrad_ammo	ammo	ammo	5	5
+sten	sten	sten	320	32
+sten_engineer	sten	sten	320	32
+sten_silenced	silencedsten	silencedsten	320	32
+stielhandgranate	germangrenade	germangrenade	10	10
+stuka_guns			0	0
+su152_turret			0	0
+svt40	svt40	svt40	250	10
+t34_turret			0	0
+thompson	thompson	thompson	360	30
+thompson_semi	thompson	thompson	360	30
+tiger_turret			0	0
+tiger_turret_nodam			0	0
+tt33	tt33	tt33	56	7
+webley	webley	webley	56	6
+#cod4
+50cal_turret_technical			0	0
+ac130_105mm	ac130	ac130	1	1
+ac130_105mm_alt	ac130	ac130	1	1
+ac130_25mm	ac130	ac130	1	1
+ac130_25mm_alt	ac130	ac130	1	1
+ac130_40mm	ac130	ac130	1	1
+ac130_40mm_alt	ac130	ac130	1	1
+agm_114			0	0
+airstrike_support	airstrike_support	airstrike_support	10	1
+ak47	7.62 × 39 mm	ak47	300	30
+ak47_grenadier	7.62 × 39 mm	ak47_grenadier	308	30
+ak74u	5.45 × 39 mm	ak74u	300	30
+at4	at4	at4	4	1
+aw50	12.7 x 99 mm nato	aw50	50	10
+barrett	.50 bmg	barrett	100	10
+barrett_fake			100	10
+beretta	9 × 19 mm luger	beretta	90	15
+binoculars			0	0
+bm21_missile			0	0
+bmp_turret			0	0
+bmp_turret2			0	0
+bog_mortar_turret			0	0
+bradley_turret			0	0
+brick_blaster	brick_blaster	brick_blaster	900	150
+brick_bomb	brick_bomb	brick_bomb	4	4
+c4	c4	c4	10	10
+camera_10fov			300	30
+camera_20fov			300	30
+camera_30fov			300	30
+camera_45fov			300	30
+camera_5fov			300	30
+claymore	claymore	claymore	10	10
+cobra_20mm			0	0
+cobra_20mm_copilot			0	0
+cobra_air_support	cobra_air_support	cobra_air_support	1	1
+cobra_ffar			0	0
+cobra_ffar_airlift			0	0
+cobra_ffar_airlift_nofx			0	0
+cobra_ffar_bog_a_lite			0	0
+cobra_hellfire			0	0
+cobra_seeker			0	0
+cobra_sidewinder			0	0
+cod3mg42_turret			0	0
+colt45	.45 acp	colt45	90	7
+colt45_alasad_killer	.45 acp	colt45	7	7
+colt45_zak_killer	.45 acp	colt45	7	7
+default_vehicle_weapon			0	0
+defaultweapon	defaultweapon	defaultweapon	100	10
+deserteagle	.357 magnum	deserteagle	21	7
+deserteagle_cgoship	.357 magnum	deserteagle	21	7
+dog_bite			100	10
+dragunov	7.62 x 54 mm r	dragunov	100	10
+facemask			0	0
+flash_grenade	flashgrenade	flashgrenade	4	4
+fraggrenade	usgrenade	usgrenade	4	4
+g3	7.62 × 51 mm nato	g3	300	20
+g36c	5.56 × 45 mm nato	g36c	420	30
+g36c_grenadier	5.56 × 45 mm nato	g36c_grenadier	300	30
+g3_grenadier	7.62 × 51 mm nato	g3_grenadier	300	20
+gp25	vog-25	gp25	3	1
+heli_minigun_noai			0	0
+heli_small_arms_fire			0	0
+heli_spotlight			0	0
+hind_ffar			0	0
+hind_ffar_jeepride			0	0
+hind_ffar_nodamage			0	0
+hind_tmp_rocket			0	0
+hind_turret			0	0
+hind_turret_old			0	0
+hind_turret_penetration			0	0
+humvee_50cal			0	0
+hunted_crash_missile			0	0
+javelin	javelin	javelin	50	1
+javelin_objective	javelin	javelin	50	1
+m1014	12 gauge	m1014	70	7
+m14_bipod_stand			0	0
+m14_scoped	7.62 × 51 mm nato	m14_scoped	100	10
+m14_scoped_ghil	7.62 × 51 mm nato	m14_scoped_silencer	100	10
+m14_scoped_silencer	7.62 × 51 mm nato	m14_scoped_silencer	100	10
+m14_scoped_silencer_woodland	7.62 × 51 mm nato	m14_scoped_silencer	100	10
+m14_scoped_woodland	7.62 × 51 mm nato	m14_scoped	100	10
+m16_basic	5.56 × 45 mm nato	m16_basic	300	30
+m16_grenadier	5.56 × 45 mm nato	m16_grenadier	300	30
+m1a1_coaxial_mg			0	0
+m1a1_turret			0	0
+m1a1_turret_blank			0	0
+m203	m203	m203	3	1
+m203_m4	m203	m203_m4	10	1
+m203_m4_acog	m203	m203_m4	10	1
+m203_m4_silencer	m203	m203_m4_silencer	10	1
+m203_m4_silencer_reflex	m203	m203_m4_silencer	10	1
+m40a3	7.62 × 51 mm nato	m40a3	50	5
+m4_grenadier	5.56 × 45 mm nato	m4_grenadier	420	30
+m4_grunt	5.56 × 45 mm nato	m4_grunt	420	30
+m4_silencer	5.56 × 45 mm nato	m4_silencer	420	30
+m4_silencer_acog	5.56 × 45 mm nato	m4_silencer	420	30
+m4m203_acog	5.56 × 45 mm nato	m4_grenadier	420	30
+m4m203_silencer	5.56 × 45 mm nato	m4m203_silencer	420	30
+m4m203_silencer_reflex	5.56 × 45 mm nato	m4_grenadier	420	30
+m60e4	7.62 × 51 mm nato (belt)	m60e4	200	100
+mark19_temp	m203	mark19_temp	5000	500
+mg42_bipod_prone			0	0
+mg42_bipod_stand			0	0
+mi28_ffar_village_assault	rpg	mi28_ffar_village_assault	1	1
+minigun_player_turret			0	0
+mp44	7.92 x 33 mm	mp44	300	30
+mp5	9 × 19 mm luger	mp5	360	30
+mp5_cgoshp	9 × 19 mm luger	mp5_cgoshp	360	30
+mp5_silencer	9 × 19 mm luger	mp5_silencer	360	30
+mp5_silencer_cgoshp	9 × 19 mm luger	mp5_silencer_cgoshp	360	30
+mp5_silencer_reflex	9 × 19 mm luger	mp5_silencer	360	30
+nosound_magicbullet			900	150
+p90	5.7 × 28 mm	p90	300	50
+p90_silencer	5.7 × 28 mm	p90_silencer	300	50
+parabolic			0	0
+remington700	7.62 × 51 mm nato	remington700	32	4
+rpd	7.62 × 39 mm (belt)	rpd	400	100
+rpd_bipod_crouch			0	0
+rpd_bipod_prone			0	0
+rpd_bipod_stand			0	0
+rpg	rpg	rpg	4	1
+rpg_jeepride	rpg	rpg_jeepride	8	1
+rpg_player	rpg	rpg	4	1
+rpg_straight	rpg	rpg	4	1
+sa6_missile			0	0
+saw	5.56 x 45 mm nato (belt)	saw	400	100
+saw_bipod_crouch			0	0
+saw_bipod_prone			0	0
+saw_bipod_stand			0	0
+seaknight_mark19			0	0
+skorpion	.32 acp	skorpion	240	20
+slamraam_missile			0	0
+smoke_grenade_american	smokegrenade_american	smokegrenade_american	4	4
+stinger	stinger	stinger	1	1
+stinger_notimeout	stinger	stinger_notimeout	1	1
+stinger_speedy	stinger	stinger	5	1
+t72_turret			0	0
+t72_turret2			0	0
+usp	.45 acp	usp	72	12
+usp_silencer	.45 acp	usp_silencer	72	12
+uzi	9 × 19 mm luger	uzi	320	32
+uzi_sd	9 × 19 mm luger	uzi_sd	320	32
+winchester1200	12 gauge	winchester1200	70	7
+zpu_turret			0	0
+#waw
+30cal	30cal	30cal	500	125
+30cal_bipod	30cal	30cal_bipod	500	125
+30cal_bipod_crouch			100	10
+30cal_bipod_prone			100	10
+30cal_bipod_stand			100	10
+30cal_bipod_wet	30cal	30cal_bipod	500	125
+30cal_wet	30cal	30cal	500	125
+50cal_turret_technical			100	10
+air_support	air_support	air_support	1	1
+aircraft_rocket			0	0
+allied_coaxial_mg			100	10
+allied_hull_flamethrower			100	10
+amtank_turret			0	0
+at47_turret			0	0
+bar	bar	bar	140	20
+bar_bipod	bar	bar_bipod	140	20
+bar_bipod_crouch			100	10
+bar_bipod_prone			100	10
+bar_bipod_stand	bar	bar	180	20
+bazooka	bazooka	bazooka	4	1
+bazooka_zombie	bazooka	bazooka	30	1
+bmp_turret2			100	10
+bofors_turret			0	0
+bren_bipod_crouch			100	10
+bren_bipod_prone			100	10
+bren_bipod_stand			100	10
+buffalo_turret			0	0
+cod2mg42_turret			100	10
+colt	colt	colt	80	8
+colt_dirty_harry	colt	colt	0	8
+colt_wet	colt	colt	80	8
+corsair_mg			100	10
+default_aircraft_turret			100	10
+default_vehicle_weapon			0	0
+defaultweapon	defaultweapon	defaultweapon	100	10
+doublebarrel	shotgun	doublebarrel	60	2
+doublebarrel_sawed_grip	shotgun	doublebarrel_sawed_grip	60	2
+dp28	dp28	dp28	192	47
+dp28_bipod	dp28	dp28_bipod	192	47
+dp28_bipod_crouch			100	10
+dp28_bipod_prone			100	10
+dp28_bipod_stand			100	10
+fg42	fg42	fg42	192	32
+fg42_bipod	fg42	fg42_bipod	192	32
+fg42_bipod_crouch			100	10
+fg42_bipod_prone			100	10
+fg42_bipod_stand			100	10
+fg42_scoped	fg42	fg42_scoped	192	32
+flak88_turret			0	0
+flakvierling_turret			0	0
+flakvierling_turret_player			0	0
+fletcher_bofor			100	10
+fraggrenade	usgrenade	usgrenade	4	4
+gewehr43	gewehr43	gewehr43	120	10
+hind_turret			100	10
+hind_turret_old			100	10
+jagdtiger_turret			0	0
+jap_gunboat_light			100	10
+jap_gunboat_main			0	0
+jap_gunboat_smallgun			100	10
+jap_merchant_trip25			100	10
+jap_ptboat_turret			100	10
+jap_zero_turret			100	10
+jsu152_turret			0	0
+kar98k	kar98k	kar98k	50	5
+kar98k_bayonet	kar98k	kar98k	50	5
+kar98k_scoped	kar98k	kar98k_scoped	50	5
+kar98k_scoped_bayonet	kar98k	kar98k_scoped	50	5
+kar98k_scoped_bayonet_zombie	kar98k	kar98k_scoped	50	5
+kar98k_scoped_zombie	kar98k	kar98k_scoped	50	5
+kar98k_scoped_zombie_upgraded	kar98k	kar98k_scoped_upgraded	50	8
+lvt4_gunner			100	10
+m1carbine	m1carbine	m1carbine	120	15
+m1carbine_bayonet	m1carbine	m1carbine	120	15
+m1carbine_wet	m1carbine	m1carbine	120	15
+m1garand	m1garand	m1garand	128	8
+m1garand_bayonet	m1garand	m1garand	128	8
+m1garand_gl	m1garand	m1garand	128	8
+m1garand_gl_zombie	m1garand	m1garand	128	8
+m1garand_gl_zombie_upgraded	m1garand	m1garand_upgraded	150	12
+m1garand_sailor	m1garand	m1garand	128	8
+m1garand_wet	m1garand	m1garand	128	8
+m2_flamethrower	fuel		300	100
+m2_flamethrower_wet	fuel		300	100
+m2_flamethrower_zombie	fuel	fuel	300	100
+m2_flamethrower_zombie_upgraded	fuel	fuel	300	100
+m30_turret			0	0
+m7_launcher	m7_launcher	m7_launcher	4	1
+m7_launcher_zombie	m7_launcher	m7_launcher	20	1
+m7_launcher_zombie_upgraded	m7_launcher	m7_launcher_upgraded	40	3
+m8_white_smoke	m8_white_smoke	m8_white_smoke	4	4
+m8_white_smoke_light	m8_white_smoke	m8_white_smoke	4	4
+mg42	mg42	mg42	500	125
+mg42_bipod	mg42	mg42_bipod	500	125
+mg42_bipod_crouch			100	10
+mg42_bipod_prone			100	10
+mg42_bipod_stand			100	10
+mine_bouncing_betty	betty	betty	2	2
+mk2_frag	mk2_frag	mk2_frag	4	4
+model3_pel1_turret			0	0
+model3_turret			0	0
+molotov	molotov	molotov	4	4
+molotov_zombie	molotov	molotov	4	4
+mortar_round	mortar	mortar	1	1
+mosin_launcher	mosin_launcher	mosin_launcher	4	1
+mosin_launcher_zombie	mosin_launcher	mosin_launcher	15	1
+mosin_rifle	mosin_rifle	mosin_rifle	50	5
+mosin_rifle_bayonet	mosin_rifle	mosin_rifle	50	5
+mosin_rifle_scoped	mosin_rifle	mosin_rifle_scoped	50	5
+mosin_rifle_scoped_bayonet	mosin_rifle	mosin_rifle_scoped	50	5
+mosin_rifle_scoped_bayonet_zombie	mosin_rifle	mosin_rifle_scoped	50	5
+mosin_rifle_scoped_noflash	mosin_rifle	mosin_rifle_scoped	50	5
+mosin_rifle_scoped_zombie	mosin_rifle	mosin_rifle_scoped	50	5
+mosin_rifle_scoped_zombie_upgraded	mosin_rifle	mosin_rifle_scoped_upgraded	50	5
+mp40	mp40	mp40	192	32
+nambu	nambu	nambu	80	8
+nambu_wet	nambu	nambu	80	8
+napalmblob	molotov	molotov	4	4
+napalmbloblight	molotov	molotov	4	4
+nashorn_turret			0	0
+oerlikon_turret			0	0
+ot34_turret			0	0
+pak40_turret			0	0
+pak43_turret			0	0
+panther_coaxial_mg			100	10
+panther_turret			0	0
+panzeriv_coaxial_mg			100	10
+panzeriv_turret			0	0
+panzerschrek	panzerschrek	panzerschrek	4	1
+panzerschrek_zombie	panzerschrek	panzerschrek	20	1
+panzerschrek_zombie_upgraded	panzerschrek	panzerschrek_upgraded	30	3
+panzershark	panzershark	panzershark	4	1
+pby_20mm	panzerschrek	panzerschrek	4	1
+pby_50cal_left_blister			100	10
+pby_50cal_right_blister			100	10
+pby_backgun			100	10
+pby_dual_30cal			100	10
+pby_frontgun			100	10
+pby_leftgun			100	10
+pby_rightgun			100	10
+pby_ventral_30cal			100	10
+pel1b_flame_turret			0	0
+plane_rocket			100	10
+player_corsair_bomb			0	0
+player_corsair_mg			0	0
+player_corsair_rocket			0	0
+ppsh	ppsh	ppsh	355	71
+ptrs41	ptrs41	ptrs41	60	5
+ptrs41_zombie	ptrs41	ptrs41	60	5
+ptrs41_zombie_upgraded	ptrs41	ptrs41_upgraded	60	8
+ptrs_bipod_prone			100	10
+ray_gun	ray_gun	ray_gun	160	20
+ray_gun_upgraded	ray_gun	ray_gun_upgraded	200	40
+rocket_barrage	rocket_strike	rocket_strike	1	1
+rpd_bipod_crouch			100	10
+rpd_bipod_prone			100	10
+rpd_bipod_stand			100	10
+rufe_aircraft_turret			100	10
+russian_flag	defaultweapon	defaultweapon	1	1
+satchel_charge	satchel	satchel	4	4
+satchel_charge_new	satchel_charge	satchel_charge	3	3
+saw_bipod_crouch			100	10
+saw_bipod_prone			100	10
+saw_bipod_stand			100	10
+sdk_turret			0	0
+see2_flak88_turret			0	0
+see2_ot34_turret			0	0
+see2_panther_turret			0	0
+see2_panzeriv_turret			0	0
+see2_t34_turret			0	0
+see2_tiger_turret			0	0
+sherman_flame_turret			0	0
+sherman_tank_mg			100	10
+sherman_turret			0	0
+shotgun	shotgun	shotgun	60	6
+spotlight_turret			0	0
+springfield	springfield	springfield	50	5
+springfield_bayonet	springfield	springfield	50	5
+springfield_scoped	springfield	springfield_scoped	50	5
+springfield_scoped_bayonet	springfield	springfield_scoped	50	5
+springfield_scoped_bayonet_zombie	springfield	springfield_scoped	50	5
+springfield_scoped_zombie	springfield	springfield_scoped	50	5
+springfield_scoped_zombie_upgraded	springfield	springfield_scoped_upgraded	50	8
+stg44	stg44	stg44	180	30
+stick_grenade	stick_grenade	stick_grenade	4	4
+sticky_grenade	usgrenade	usgrenade	4	4
+stielhandgranate	germangrenade	germangrenade	4	4
+stuka_mg			100	10
+svt40	svt40	svt40	120	10
+sw_357	357_magnum	357_magnum	80	6
+syrette	satchel	satchel	1	1
+t34_gunner_ber1			100	10
+t34_turret			0	0
+t72_turret2			100	10
+tesla_gun	tesla_gun	tesla_gun	15	3
+tesla_gun_upgraded	tesla_gun	tesla_gun_upgraded	30	6
+thompson	thompson	thompson	200	20
+thompson_wet	thompson	thompson	200	20
+tiger_coaxial_mg			100	10
+tiger_turret			0	0
+tokarev	tokarev	tokarev	80	8
+triple25_turret			0	0
+triple25_turret_merchant			0	0
+type100_smg	type100	type100	160	30
+type100_smg_nosound	type100	type100	160	30
+type100_smg_wet	type100	type100	160	30
+type92_bipod_crouch			100	10
+type92_bipod_prone			100	10
+type92_bipod_stand			100	10
+type97_frag	jap_frag	jap_frag	4	4
+type97_tank_mg			100	10
+type97_turret			0	0
+type99_lmg	type99_lmg	type99_lmg	192	32
+type99_lmg_bipod	type99_lmg	type99_lmg_bipod	192	32
+type99_lmg_bipod_crouch			100	10
+type99_lmg_bipod_prone			100	10
+type99_lmg_bipod_stand			100	10
+type99_lmg_bipod_wet	type99_lmg	type99_lmg_bipod	192	32
+type99_lmg_wet	type99_lmg	type99_lmg	192	32
+type99_rifle	type99_rifle	type99_rifle	50	5
+type99_rifle_bayonet	type99_rifle	type99_rifle	50	5
+type99_rifle_bayonet_wet	type99_rifle	type99_rifle	50	5
+type99_rifle_scoped	type99_rifle	type99_rifle_scoped	50	5
+type99_rifle_scoped_bayonet	type99_rifle	type99_rifle_scoped	50	5
+type99_rifle_scoped_bayonet_zombie	type99_rifle	type99_rifle_scoped	50	5
+type99_rifle_scoped_wet	type99_rifle	type99_rifle_scoped	50	5
+type99_rifle_scoped_wet_zombie	type99_rifle	type99_rifle_scoped	50	5
+type99_rifle_scoped_zombie	type99_rifle	type99_rifle_scoped	50	5
+type99_rifle_scoped_zombie_upgraded	type99_rifle	type99_rifle_scoped_upgraded	50	8
+type99_rifle_wet	type99_rifle	type99_rifle	50	5
+walther	walther	walther	80	8
+wasp_turret			0	0
+zombie_30cal	30cal	30cal	500	125
+zombie_30cal_upgraded	30cal	30cal_upgraded	750	125
+zombie_bar	bar	bar	140	20
+zombie_bar_upgraded	bar	bar_upgraded	180	30
+zombie_bowie_flourish	zombie_perk	zombie_perk	999	999
+zombie_bullet_crouch			100	10
+zombie_bullet_prone			100	10
+zombie_bullet_stand			100	10
+zombie_colt	colt	colt	80	8
+zombie_colt_upgraded	colt_upgraded	colt_upgraded	40	6
+zombie_cymbal_monkey	satchel_charge	satchel_charge	3	3
+zombie_doublebarrel	doublebarrel	doublebarrel	60	2
+zombie_doublebarrel_sawed	doublebarrel_sawed_grip	doublebarrel_sawed_grip	60	2
+zombie_doublebarrel_sawed_upgraded	doublebarrel_sawed_grip	doublebarrel_sawed_grip_upgraded	60	2
+zombie_doublebarrel_upgraded	doublebarrel	doublebarrel_upgraded	60	2
+zombie_fg42	fg42	fg42	192	32
+zombie_fg42_upgraded	fg42	fg42_upgraded	400	64
+zombie_gewehr43	gewehr43	gewehr43	120	10
+zombie_gewehr43_upgraded	gewehr43	gewehr43_upgraded	170	12
+zombie_kar98k	kar98k	kar98k	50	5
+zombie_kar98k_upgraded	kar98k	kar98k_upgraded	60	8
+zombie_knuckle_crack	zombie_perk	zombie_perk	1	0
+zombie_m1carbine	m1carbine	m1carbine	120	15
+zombie_m1carbine_upgraded	m1carbine	m1carbine_upgraded	150	15
+zombie_m1garand	m1garand	m1garand	128	8
+zombie_m1garand_upgraded	m1garand	m1garand_upgraded	150	12
+zombie_melee	zombie_melee	zombie_melee	0	0
+zombie_mg42	mg42	mg42	500	125
+zombie_mg42_upgraded	mg42	mg42_upgraded	750	125
+zombie_mp40	mp40	mp40	192	32
+zombie_mp40_upgraded	mp40	mp40_upgraded	192	64
+zombie_perk_bottle_doubletap	zombie_perk	zombie_perk	1	0
+zombie_perk_bottle_jugg	zombie_perk	zombie_perk	1	0
+zombie_perk_bottle_revive	zombie_perk	zombie_perk	1	0
+zombie_perk_bottle_sleight	zombie_perk	zombie_perk	1	0
+zombie_ppsh	ppsh	ppsh	355	71
+zombie_ppsh_upgraded	ppsh	ppsh_upgraded	700	115
+zombie_shotgun	shotgun	shotgun	60	6
+zombie_shotgun_upgraded	shotgun	shotgun_upgraded	60	10
+zombie_stg44	stg44	stg44	180	30
+zombie_stg44_upgraded	stg44	stg44_upgraded	300	60
+zombie_sw_357	357_magnum	357_magnum	80	6
+zombie_sw_357_upgraded	357_magnum	357_magnum_upgraded	80	6
+zombie_thompson	thompson	thompson	200	20
+zombie_thompson_upgraded	thompson	thompson_upgraded	250	40
+zombie_type100_smg	type100	type100	160	30
+zombie_type100_smg_upgraded	type100	type100_upgraded	220	60
+zombie_type99_rifle	type99_rifle	type99_rifle	50	5
+zombie_type99_rifle_upgraded	type99_rifle	type99_rifle_upgraded	60	8
+#mw2
+50cal_technical_megadamage			0	0
+50cal_turret_technical			0	0
+aa12	aa12	aa12	70	8
+aa12_eotech	aa12	aa12_eotech	70	8
+aa12_hb	aa12	aa12_hb	70	8
+aa12_hb_silencer	aa12	aa12_silencer	70	8
+aa12_reflex	aa12	aa12_reflex	70	8
+agm_114			0	0
+ak47	ak47	ak47	300	30
+ak47_acog	ak47	ak47_acog	300	30
+ak47_arctic	ak47	ak47_arctic	300	30
+ak47_arctic_acog	ak47	ak47_arctic_acog	300	30
+ak47_arctic_grenadier	ak47	ak47_arctic_gl	300	30
+ak47_arctic_reflex	ak47	ak47_arctic_reflex	300	30
+ak47_desert	ak47	ak47_desert	300	30
+ak47_desert_grenadier	ak47	ak47_arctic_gl	300	30
+ak47_desert_reflex	ak47	ak47_desert_reflex	300	30
+ak47_digital_acog	ak47	ak47_digital_acog	300	30
+ak47_digital_eotech	ak47	ak47_digital_eotech	300	30
+ak47_digital_grenadier	ak47	ak47_digital_gl	300	30
+ak47_digital_reflex	ak47	ak47_digital_reflex	300	30
+ak47_drone_sound	ak47	ak47	300	30
+ak47_eotech	ak47	ak47_eotech	300	30
+ak47_grenadier	ak47	ak47_gl	300	30
+ak47_reflex	ak47	ak47_reflex	300	30
+ak47_shotgun	ak47	ak47_shotgun	300	30
+ak47_shotgun_attach	ak47_shotgun	ak47_shotgun_attach	70	7
+ak47_silencer	ak47	ak47_silencer	300	30
+ak47_woodland	ak47	ak47_woodland	300	30
+ak47_woodland_eotech	ak47	ak47_woodland_eotech	300	30
+ak47_woodland_grenadier	ak47	ak47_woodland_gl	300	30
+ak47_woodland_reflex	ak47	ak47_woodland_reflex	300	30
+ak74u	defaultweapon	defaultweapon	100	10
+armory_grenade	usgrenade	usgrenade	4	4
+at4	at4	at4	1	1
+at4_straight	at4	at4	4	1
+aug_reflex	aug	aug_reflex	420	30
+aug_scope	aug	aug_scope	420	30
+barrett	barrett	barrett	100	10
+beretta	beretta	beretta	90	15
+beretta393	beretta	beretta393	90	15
+bmp_turret			0	0
+bmp_turret2			0	0
+bradley_turret			0	0
+briefcase_bomb_defuse_sp			2	2
+btr80_turret			0	0
+btr80_turret2			0	0
+c4	c4	c4	10	10
+cheytac	cheytac	cheytac	100	5
+cheytac_silencer	cheytac	cheytac_silencer	100	5
+cheytac_thermal	cheytac	cheytac_thermal	100	5
+claymore	claymore	claymore	9	1
+cobra_20mm			0	0
+cobra_seeker			0	0
+cobra_sidewinder			0	0
+colt45	colt45	colt45	90	7
+coltanaconda	coltanaconda	coltanaconda	18	6
+coltanaconda_shepherd	coltanaconda	coltanaconda	18	6
+defaultweapon	defaultweapon	defaultweapon	100	10
+deserteagle	deserteagle	deserteagle	21	7
+deserteagle_akimbo	deserteagle	deserteagle	42	7
+dog_bite			100	10
+dragunov	dragunov	dragunov	100	10
+dragunov_arctic	dragunov	dragunov_arctic	100	10
+dragunov_silencer	defaultweapon	defaultweapon	100	10
+dragunov_woodland	dragunov	dragunov_woodland	100	10
+ending_knife		knife	0	0
+f15_sam	stinger	stinger	1	1
+facemask			0	0
+fal	fal	fal	300	30
+fal_acog	fal	fal_acog	300	30
+fal_drone_sound	fal	fal	300	30
+fal_reflex	fal	fal_reflex	300	30
+fal_shotgun	fal	fal_shotgun	300	30
+fal_shotgun_attach	fal_shotgun	fal_shotgun_attach	70	7
+famas_arctic	famas	famas_arctic	420	30
+famas_arctic_reflex	famas	famas_arctic_reflex	420	30
+famas_woodland	famas	famas_woodland	420	30
+famas_woodland_eotech	famas	famas_woodland_eotech	420	30
+famas_woodland_reflex	famas	famas_woodland_reflex	420	30
+flare	flare	flare	1	1
+flash_grenade	flashgrenade	flashgrenade	4	4
+fn2000	fn2000	fn2000	420	30
+fn2000_acog	fn2000	fn2000_acog	420	30
+fn2000_eotech	fn2000	fn2000_eotech	420	30
+fn2000_reflex	fn2000	fn2000_reflex	420	30
+fn2000_scope	fn2000	fn2000_scope	420	30
+fn2000_thermal	fn2000	fn2000_thermal	420	30
+fraggrenade	usgrenade	usgrenade	4	4
+freerunner		free_runner	0	0
+g36c	defaultweapon	defaultweapon	100	10
+g36c_reflex	g36c	g36c_reflex	420	30
+gl_ak47	gl_ak47	gl_ak47	10	1
+gl_ak47_arctic	gl_ak47	gl_ak47_arctic	10	1
+gl_ak47_desert	gl_ak47	gl_ak47_desert	10	1
+gl_ak47_digital	gl_ak47	gl_ak47_digital	10	1
+gl_ak47_woodland	gl_ak47	gl_ak47_woodland	10	1
+gl_masada_acog	m203	m203_masada	10	1
+gl_masada_digital_eotech	m203	m203_masada	10	1
+glock	glock	glock	320	32
+glock_akimbo	glock	glock_akimbo	320	32
+glock_drone_sound	glock	glock	320	32
+gulag_spotlight			0	0
+harrier_ffar			0	0
+havoc_turret			0	0
+heli_spotlight			0	0
+hellfire_missile_af_caves	hellfire	hellfire_missile_af_caves	1	1
+hellfire_missile_af_caves_end	hellfire	hellfire_missile_af_caves	1	1
+hind_ffar			0	0
+hind_turret			0	0
+hind_turret_penetration			0	0
+humvee_50cal_mg			0	0
+ice_picker		ice_picker	90	15
+ice_picker_bigjump		ice_picker	90	15
+javelin	javelin	javelin	50	1
+javelin_dcburn	javelin	javelin	50	1
+javelin_noimpact	javelin	javelin	50	1
+kriss	kriss	kriss	360	30
+kriss_acog_silencer	kriss_acog_silencer	kriss_acog_silencer	360	30
+kriss_eotech	kriss	kriss_eotech	360	30
+kriss_reflex	kriss	kriss_reflex	360	30
+littlebird_ffar			0	0
+m1014	m1014	m1014	70	7
+m1014_eotech	m1014	m1014_eotech	70	7
+m1014_reflex	m1014	m1014_reflex	70	7
+m1014_silencer	m1014	m1014_silencer	70	7
+m14_scoped	m14	m14_scoped	100	10
+m14_scoped_arctic	m14	m14_scoped	100	10
+m14_scoped_silencer	m14	m14_scoped_silencer	100	10
+m14ebr	m14	m14ebr	100	10
+m14ebr_thermal	m14	m14ebr_thermal	100	10
+m16_acog	m16	m16_acog	300	30
+m16_basic	m16	m16	300	30
+m16_grenadier	m16	m16_gl	300	30
+m16_reflex	m16	m16_reflex	300	30
+m1911	defaultweapon	defaultweapon	100	10
+m1a1_coaxial_mg			0	0
+m1a1_turret			0	0
+m203	m203	gl_m16	3	1
+m203_m4	m203	m203_m4	10	1
+m203_m4_acog	m203	m203_m4_acog	10	1
+m203_m4_eotech	m203	m203_m4_eotech	10	1
+m203_m4_reflex	m203	m203_m4_reflex	10	1
+m203_m4_reflex_arctic	m203	m203_m4_reflex	10	1
+m203_m4_silencer_reflex	m203	m203_m4_silencer_reflex	10	1
+m21_scoped_arctic_silenced	m21	m21_arctic_scoped_silenced	100	10
+m21_scoped_cloth	m21	m21_cloth_scoped	100	10
+m240	m240	m240	900	100
+m240_acog	m240	m240_acog	900	100
+m240_eotech	m240	m240_eotech	900	100
+m240_heartbeat_reflex	m240	m240_heartbeat_reflex	900	100
+m240_heartbeat_reflex_arctic	m240	m240_heartbeat_reflex_arctic	900	100
+m240_reflex	m240	m240_reflex	900	100
+m40a3	m40a3	m40a3	50	5
+m4_grenadier	m4	m4_grenadier	630	30
+m4_grunt	m4	m4_grunt	630	30
+m4_grunt_airport	m4	m4_grunt_airport	630	30
+m4_sd_cloth	m4	m4_sd_cloth	630	30
+m4_silencer	m4	m4_silencer	630	30
+m4m203_acog	m4	m4m203_acog	630	30
+m4m203_eotech	m4	m4m203_eotech	630	30
+m4m203_reflex	m4	m4m203_reflex	630	30
+m4m203_reflex_arctic	m4	m4m203_reflex	630	30
+m4m203_silencer_reflex	m4	m4m203_silencer_reflex	630	30
+m60e4	m60e4	m60e4	200	100
+m79	m79	m79	20	1
+m82_bipod_stand_thermal			0	0
+masada	masada	masada	630	30
+masada_acog	masada	masada_acog	630	30
+masada_digital	masada	masada_digital	630	30
+masada_digital_acog	masada	masada_digital_acog	630	30
+masada_digital_eotech	masada	masada_digital_eotech	630	30
+masada_digital_grenadier_eotech	masada	masada_digital_grenadier_eotech	630	30
+masada_digital_reflex	masada	masada_digital_reflex	630	30
+masada_eotech	masada	masada_eotech	630	30
+masada_grenadier_acog	masada	masada_grenadier_acog	630	30
+masada_reflex	masada	masada_reflex	630	30
+masada_silencer_mt_black_off	masada	masada_silencer	630	30
+masada_silencer_mt_black_on	masada	masada_silencer	630	30
+masada_silencer_mt_camo_off	masada	masada_silencer	420	30
+masada_silencer_mt_camo_on	masada	masada_silencer	420	30
+mg4	mg4	mg4	200	100
+mg4_arctic	mg4	mg4_arctic	200	100
+minigun_hummer			0	0
+minigun_hummer_player			0	0
+minigun_littlebird			0	0
+minigun_littlebird_spinnup			0	0
+missile_attackheli			0	0
+missile_attackheli_dcburn			0	0
+missile_mi28			0	0
+model1887	model1887	model1887	70	5
+mp5	mp5	mp5	360	30
+mp5_arctic_reflex	mp5	mp5_arctic_reflex	360	30
+mp5_eotech	mp5	mp5_eotech	360	30
+mp5_reflex	mp5	mp5_reflex	360	30
+mp5_sd	defaultweapon	defaultweapon	100	10
+mp5_silencer	mp5	mp5_silencer	360	30
+mp5_silencer_reflex	mp5	mp5_silencer_reflex	360	30
+p90	p90	p90	300	50
+p90_acog	p90	p90_acog	300	50
+p90_arctic	p90	p90_arctic	300	50
+p90_arctic_eotech	p90	p90_arctic_eotech	300	50
+p90_eotech	p90	p90_eotech	300	50
+p90_reflex	p90	p90_reflex	300	50
+p90_silencer	p90	p90_silencer	300	50
+player_view_controller			0	0
+pp2000	pp2000	pp2000	320	20
+pp2000_reflex	pp2000	pp2000_reflex	320	20
+pp2000_silencer	pp2000	pp2000_silencer	320	20
+pp2000_thermal	pp2000	pp2000_thermal	320	20
+ranger	ranger	ranger	70	2
+rappel_knife		rappel_knife	90	15
+remington700	remington700	remington700	32	4
+remote_missile	remote_missile	remote_missile	10	10
+remote_missile_detonator	remote_missile_detonator	remote_missile_detonator	10	10
+remote_missile_invasion	remote_missile	remote_missile	10	10
+remote_missile_not_player	remote_missile	remote_missile_not_player	1	1
+remote_missile_not_player_invasion	remote_missile	remote_missile_not_player	1	1
+remote_missile_snow	remote_missile	remote_missile	10	10
+riotshield	riotshield	riotshield	0	0
+rpd	rpd	rpd	400	100
+rpd_acog	rpd	rpd_acog	400	100
+rpd_bipod_crouch			0	0
+rpd_bipod_prone			0	0
+rpd_bipod_stand			0	0
+rpd_digital	rpd	rpd_digital	400	100
+rpd_digital_acog	rpd	rpd_digital_acog	400	100
+rpd_digital_reflex	rpd	rpd_digital_reflex	400	100
+rpd_reflex	rpd	rpd_reflex	400	100
+rpg	rpg	rpg	4	1
+rpg_af_chase	rpg	rpg_jeepride	8	1
+rpg_distant	rpg	rpg	4	1
+rpg_nodamage	rpg	rpg	4	1
+rpg_player	rpg	rpg	4	1
+rpg_straight	rpg	rpg	4	1
+rpg_straight_af_chase	rpg	rpg	4	1
+rpg_straight_short_life	rpg	rpg	4	1
+sa80	sa80	sa80	420	100
+sa80lmg_scope	sa80lmg	sa80lmg_scope	420	100
+sam	sam	sam	1	1
+saw	saw	saw	900	100
+saw_acog	saw	saw_acog	900	100
+saw_airport	saw	saw_airport	900	100
+saw_bipod_crouch			0	0
+saw_bipod_stand			0	0
+saw_reflex	saw	saw_reflex	900	100
+scar_h	scar_h	scar_h	300	30
+scar_h_acog	scar_h	scar_h_acog	300	30
+scar_h_fgrip	scar_h	scar_h_fgrip	300	30
+scar_h_grenadier	scar_h	scar_h_gl	300	30
+scar_h_m203	m203_scar_h	m203_scar_h	10	1
+scar_h_reflex	scar_h	scar_h_reflex	300	30
+scar_h_reflex_shotgun	scar_h	scar_h_reflex_shotgun	300	30
+scar_h_reflex_shotgun_attach	scar_h_shotgun	scar_h_reflex_shotgun_attach	70	7
+scar_h_shotgun	scar_h	scar_h_shotgun	300	30
+scar_h_shotgun_attach	scar_h_shotgun	scar_h_shotgun_attach	70	7
+scar_h_thermal	scar_h	scar_h_thermal	300	30
+scar_h_thermal_silencer	scar_h	scar_h_thermal_silencer	300	30
+scripted_silent	dragunov	dragunov	100	10
+semtex_grenade	semtex_grenade	semtex_grenade	4	4
+sentry_gun			0	0
+sentry_minigun			0	0
+sentry_minigun_enemy			0	0
+skorpion	skorpion	skorpion	240	20
+slamraam_missile			0	0
+slamraam_missile_dcburning	slamraam	slamraam_missile_dcburning	1	1
+slamraam_missile_guided	slamraam	slamraam_missile_guided	1	1
+smoke_grenade_american	smokegrenade_american	smokegrenade_american	4	4
+snowmobile_glock	glock	glock	320	32
+spas12	spas12	spas12	56	7
+spas12_arctic	spas12	spas12_arctic	56	7
+spas12_arctic_reflex	spas12	spas12_arctic_reflex	56	7
+spas12_eotech	spas12	spas12_eotech	56	7
+spas12_reflex	spas12	spas12_reflex	56	7
+stinger	stinger	stinger	1	1
+stinger_speedy	stinger	stinger_speedy	5	1
+striker	striker	striker	60	12
+striker_reflex	striker	striker_reflex	60	12
+striker_woodland	striker	striker_woodland	60	12
+striker_woodland_reflex	striker	striker_woodland_reflex	60	12
+striker_woodland_silencer	striker	striker_woodland_silencer	60	12
+stryker50cal_turret			0	0
+stryker_turret			0	0
+suburban_minigun			0	0
+tavor_acog	tavor	tavor_acog	420	30
+tavor_digital_acog	tavor	tavor_digital_acog	420	30
+tavor_digital_eotech	tavor	tavor_digital_eotech	420	30
+tavor_eotech	tavor	tavor_eotech	420	30
+tavor_mars	tavor	tavor_mars	420	30
+tavor_reflex	tavor	tavor_reflex	420	30
+tavor_woodland_acog	tavor	tavor_woodland_acog	420	30
+tavor_woodland_eotech	tavor	tavor_woodland_eotech	420	30
+tmp	tmp	tmp	320	32
+tmp_reflex	tmp	tmp_reflex	320	32
+turret_attackheli			0	0
+ucav_sidewinder			0	0
+ump45	ump45	ump45	525	25
+ump45_acog	ump45	ump45_acog	525	25
+ump45_arctic	ump45	ump45_arctic	525	25
+ump45_digital_acog	ump45	ump45_digital_acog	525	25
+ump45_digital_eotech	ump45	ump45_digital_eotech	525	25
+ump45_eotech	ump45	ump45_eotech	525	25
+ump45_reflex	ump45	ump45_reflex	525	25
+usp	usp	usp	72	12
+usp_airport	usp	usp_airport	72	12
+usp_scripted	usp	usp_scripted	72	12
+usp_silencer	usp	usp_silencer	72	12
+uzi	uzi	uzi	320	32
+uzi_akimbo	uzi	uzi	320	32
+uzi_drone_sound	uzi	uzi	320	32
+uzi_silencer	uzi	uzi_silencer	320	32
+wa2000	wa2000	wa2000	100	10
+wa2000_thermal	wa2000	wa2000_thermal	100	10
+weapon_blackhawk_minigun			0	0
+weapon_blackhawk_minigun_so			0	0
+winchester1200	winchester1200	winchester1200	70	7
+zippy_rockets	zippy_rockets	zippy_rockets	1	1
+zippy_rockets_inverted	zippy_rockets	zippy_rockets_inverted	1	1
+#cod2
+30cal_stand			0	0
+armoredcar_turret			0	0
+bar	bar	bar	0	20
+binoculars			0	0
+bren	bren	bren	0	30
+buffalo_turret			0	0
+colt	colt	colt	0	7
+crusader_turret			0	0
+defaultweapon			0	0
+enfield	enfield	enfield	0	10
+enfield_scope	enfield_scope	enfield_scope	0	10
+flak88_turret			0	0
+flakveirling_turret			0	0
+flakveirling_turret_player			0	0
+fraggrenade	fraggrenade	fraggrenade	0	4
+g43	g43	g43	0	10
+g43_sniper	g43_sniper	g43_sniper	0	10
+kar98k	kar98k	kar98k	0	5
+kar98k_sniper	kar98k_sniper	kar98k_sniper	0	5
+luger	luger	luger	0	0
+m1carbine	m1carbine	m1carbine	0	0
+m1garand	m1garand	m1garand	0	8
+mg42_bipod_duck			0	0
+mg42_bipod_prone			0	0
+mg42_bipod_stand			0	0
+mg42_bipod_stand_distant			0	0
+mg42_tank_crusader			0	0
+mg42_tank_panzer2			0	0
+mg42_tank_tiger			0	0
+mk1britishfrag	mk1britishfrag	mk1britishfrag	0	4
+mosin_nagant	mosin_nagant	mosin_nagant	0	5
+mosin_nagant_sniper	mosin_nagant_sniper	mosin_nagant_sniper	0	5
+mp40	mp40	mp40	0	32
+mp44	mp44	mp44	0	30
+panzer2_turret			0	0
+panzerfaust	panzerfaust	panzerfaust	0	0
+panzerschreck	panzerschreck	panzerschreck	0	1
+potato	potato	potato	0	0
+pps42	pps42	pps42	0	35
+ppsh	ppsh	ppsh	0	71
+rgd-33russianfrag	rgd-33russianfrag	rgd-33russianfrag	0	4
+sherman_turret			0	0
+smoke_grenade_american	smoke_grenade_american	smoke_grenade_american	0	4
+smoke_grenade_american_night	smoke_grenade_american_night	smoke_grenade_american_night	0	4
+smoke_grenade_british	smoke_grenade_british	smoke_grenade_british	0	4
+smoke_grenade_german	smoke_grenade_german	smoke_grenade_german	0	4
+springfield	springfield	springfield	0	5
+sten	sten	sten	0	32
+stielhandgranate	stielhandgranate	stielhandgranate	0	4
+stuka_guns			0	0
+svt40	svt40	svt40	0	10
+thompson	thompson	thompson	0	20
+tiger_turret			0	0
+tt30	tt30	tt30	0	8
+webley	webley	webley	0	0

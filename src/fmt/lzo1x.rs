@@ -9,6 +9,11 @@
 /// Unpacks `src` into exactly `size` bytes, or `None` when the stream is damaged, too short, too
 /// long, or does not end with the end marker right after the last byte.
 pub fn decompress(src: &[u8], size: usize) -> Option<Vec<u8>> {
+    decompress_up_to(src, size).filter(|out| out.len() == size)
+}
+
+/// The same for a stream that doesn't say how much it holds: at most `size` bytes.
+pub fn decompress_up_to(src: &[u8], size: usize) -> Option<Vec<u8>> {
     let mut out: Vec<u8> = Vec::with_capacity(size.min(super::plain_limit(src.len())));
     let mut ip = 0usize;
     // How many literals the previous instruction copied: 0, 1-3, or 4 for "four or more".
@@ -96,8 +101,8 @@ pub fn decompress(src: &[u8], size: usize) -> Option<Vec<u8>> {
             let v = byte(&mut ip)? | (byte(&mut ip)? << 8);
             let dist = 16384 + ((t & 8) << 11) + (v >> 2);
             if dist == 16384 {
-                // The end marker: the output must be complete and the input used up.
-                return (out.len() == size && ip == src.len()).then_some(out);
+                // The end marker: the input must be used up.
+                return (ip == src.len()).then_some(out);
             }
             copy(&mut out, dist, n + 2)?;
             trailing = v & 3;

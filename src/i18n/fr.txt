@@ -69073,3 +69073,57 @@ Game screen: items Rif carries in all seven saves
 
 Game screen: score and who carries each item
 = Écran de jeu : score et qui porte chaque objet
+
+The .svg file named after the mission, from Main\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= Le fichier .svg au nom de la mission, dans Main\save, dans le dossier du jeu, ou dans son sous-dossier autosave. Santé, munitions et grenades. Fermez d'abord le jeu.
+
+The .svg file named after the mission, from uo\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= Le fichier .svg au nom de la mission, dans uo\save, dans le dossier du jeu, ou dans son sous-dossier autosave. Santé, munitions et grenades. Fermez d'abord le jeu.
+
+The .svg file named after the mission, from main\players\<your name>\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= Le fichier .svg au nom de la mission, dans main\players\<votre nom>\save, dans le dossier du jeu, ou dans son sous-dossier autosave. Santé, munitions et grenades. Fermez d'abord le jeu.
+
+The .svg file named after the mission, from players\profiles\<your name>\save in the game's folder, or autosave inside it. Health, difficulty, ammo and grenades. Close the game first.
+= Le fichier .svg au nom de la mission, dans players\profiles\<votre nom>\save, dans le dossier du jeu, ou dans son sous-dossier autosave. Santé, difficulté, munitions et grenades. Fermez d'abord le jeu.
+
+The .svg file named after the mission, from %LOCALAPPDATA%\Activision\CoDWaW\players\profiles\<your name>\save. Health, difficulty, ammo and grenades. Close the game first.
+= Le fichier .svg au nom de la mission, dans %LOCALAPPDATA%\Activision\CoDWaW\players\profiles\<votre nom>\save. Santé, difficulté, munitions et grenades. Fermez d'abord le jeu.
+
+The .svg file named after the mission, from players\save in the game's folder, or autosave inside it. This is the 2009 game. Health, difficulty, ammo and grenades. Close the game first.
+= Le fichier .svg au nom de la mission, dans players\save, dans le dossier du jeu, ou dans son sous-dossier autosave. Il s'agit du jeu de 2009. Santé, difficulté, munitions et grenades. Fermez d'abord le jeu.
+
+The .svg file named after the mission, from players\save in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= Le fichier .svg au nom de la mission, dans players\save, dans le dossier du jeu. Santé, difficulté, munitions et grenades. Fermez d'abord le jeu.
+
+The .svg file named after the mission, from players2\save in the game's folder, or autosave inside it. This is the 2011 game. Health, difficulty, ammo and grenades. Close the game first.
+= Le fichier .svg au nom de la mission, dans players2\save, dans le dossier du jeu, ou dans son sous-dossier autosave. Il s'agit du jeu de 2011. Santé, difficulté, munitions et grenades. Fermez d'abord le jeu.
+
+savegame.svg, from players in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= savegame.svg, dans players, dans le dossier du jeu. Santé, difficulté, munitions et grenades. Fermez d'abord le jeu.
+
+savegame.svg, from players2 in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= savegame.svg, dans players2, dans le dossier du jeu. Santé, difficulté, munitions et grenades. Fermez d'abord le jeu.
+
+savegame.svg, from players2 in the game's folder. Health and difficulty. Close the game first.
+= savegame.svg, dans players2, dans le dossier du jeu. Santé et difficulté. Fermez d'abord le jeu.
+
+savegame.svg, from players2 in the game's folder. Health. Close the game first.
+= savegame.svg, dans players2, dans le dossier du jeu. Santé. Fermez d'abord le jeu.
+
+Game screen: health, ammo and grenades
+= Écran de jeu : santé, munitions et grenades
+
+Game screen: health, difficulty, ammo and grenades
+= Écran de jeu : santé, difficulté, munitions et grenades
+
+Game screen: health and difficulty
+= Écran de jeu : santé et difficulté
+
+Recruit
+= Recrue
+
+Regular
+= Normal
+
+Hardened
+= Aguerri

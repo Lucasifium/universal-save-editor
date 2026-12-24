@@ -69075,3 +69075,57 @@ Game screen: items Rif carries in all seven saves
 
 Game screen: score and who carries each item
 = Tela do jogo: pontuação e quem carrega cada item
+
+The .svg file named after the mission, from Main\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= O arquivo .svg com o nome da missão, em Main\save, na pasta do jogo, ou em autosave, dentro dela. Vida, munição e granadas. Feche o jogo primeiro.
+
+The .svg file named after the mission, from uo\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= O arquivo .svg com o nome da missão, em uo\save, na pasta do jogo, ou em autosave, dentro dela. Vida, munição e granadas. Feche o jogo primeiro.
+
+The .svg file named after the mission, from main\players\<your name>\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= O arquivo .svg com o nome da missão, em main\players\<seu nome>\save, na pasta do jogo, ou em autosave, dentro dela. Vida, munição e granadas. Feche o jogo primeiro.
+
+The .svg file named after the mission, from players\profiles\<your name>\save in the game's folder, or autosave inside it. Health, difficulty, ammo and grenades. Close the game first.
+= O arquivo .svg com o nome da missão, em players\profiles\<seu nome>\save, na pasta do jogo, ou em autosave, dentro dela. Vida, dificuldade, munição e granadas. Feche o jogo primeiro.
+
+The .svg file named after the mission, from %LOCALAPPDATA%\Activision\CoDWaW\players\profiles\<your name>\save. Health, difficulty, ammo and grenades. Close the game first.
+= O arquivo .svg com o nome da missão, em %LOCALAPPDATA%\Activision\CoDWaW\players\profiles\<seu nome>\save. Vida, dificuldade, munição e granadas. Feche o jogo primeiro.
+
+The .svg file named after the mission, from players\save in the game's folder, or autosave inside it. This is the 2009 game. Health, difficulty, ammo and grenades. Close the game first.
+= O arquivo .svg com o nome da missão, em players\save, na pasta do jogo, ou em autosave, dentro dela. É o jogo de 2009. Vida, dificuldade, munição e granadas. Feche o jogo primeiro.
+
+The .svg file named after the mission, from players\save in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= O arquivo .svg com o nome da missão, em players\save, na pasta do jogo. Vida, dificuldade, munição e granadas. Feche o jogo primeiro.
+
+The .svg file named after the mission, from players2\save in the game's folder, or autosave inside it. This is the 2011 game. Health, difficulty, ammo and grenades. Close the game first.
+= O arquivo .svg com o nome da missão, em players2\save, na pasta do jogo, ou em autosave, dentro dela. É o jogo de 2011. Vida, dificuldade, munição e granadas. Feche o jogo primeiro.
+
+savegame.svg, from players in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= savegame.svg, em players, na pasta do jogo. Vida, dificuldade, munição e granadas. Feche o jogo primeiro.
+
+savegame.svg, from players2 in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= savegame.svg, em players2, na pasta do jogo. Vida, dificuldade, munição e granadas. Feche o jogo primeiro.
+
+savegame.svg, from players2 in the game's folder. Health and difficulty. Close the game first.
+= savegame.svg, em players2, na pasta do jogo. Vida e dificuldade. Feche o jogo primeiro.
+
+savegame.svg, from players2 in the game's folder. Health. Close the game first.
+= savegame.svg, em players2, na pasta do jogo. Vida. Feche o jogo primeiro.
+
+Game screen: health, ammo and grenades
+= Tela do jogo: vida, munição e granadas
+
+Game screen: health, difficulty, ammo and grenades
+= Tela do jogo: vida, dificuldade, munição e granadas
+
+Game screen: health and difficulty
+= Tela do jogo: vida e dificuldade
+
+Recruit
+= Recruta
+
+Regular
+= Regular
+
+Hardened
+= Calejado

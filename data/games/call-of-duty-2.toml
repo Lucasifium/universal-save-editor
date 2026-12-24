@@ -1,0 +1,30 @@
+name = "Call of Duty 2"
+tab = "Player"
+accent = [140, 112, 64]
+kind = "Call of Duty 2 save"
+markers = ["/Player/Health"]
+subtitle = '''The .svg file named after the mission, from main\players\<your name>\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.'''
+tiles = [
+    ["Health", "/Player/Health"],
+    ["Max health", "/Player/Max health"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Max health", "/Player/Max health"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [
+    ["Loaded", "/Loaded"],
+    ["Spare ammo", "/Spare ammo"],
+]
+
+[[lists]]
+title = "Grenades"
+path = "/Grenades"
+shape = "map"

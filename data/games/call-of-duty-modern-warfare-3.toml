@@ -1,0 +1,31 @@
+name = "Call of Duty: Modern Warfare 3"
+tab = "Player"
+accent = [76, 136, 92]
+kind = "Call of Duty: Modern Warfare 3 save"
+markers = ["/Player/Health"]
+subtitle = '''The .svg file named after the mission, from players2\save in the game's folder, or autosave inside it. This is the 2011 game. Health, difficulty, ammo and grenades. Close the game first.'''
+tiles = [
+    ["Health", "/Player/Health"],
+    ["Max health", "/Player/Max health"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Max health", "/Player/Max health"],
+    ["Difficulty", "/Player/Difficulty"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [
+    ["Loaded", "/Loaded"],
+    ["Spare ammo", "/Spare ammo"],
+]
+
+[[lists]]
+title = "Grenades"
+path = "/Grenades"
+shape = "map"

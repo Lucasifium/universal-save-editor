@@ -69070,3 +69070,57 @@ Game screen: items Rif carries in all seven saves
 
 Game screen: score and who carries each item
 = 遊戲畫面：分數和每件物品由誰攜帶
+
+The .svg file named after the mission, from Main\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= 遊戲資料夾裡 Main\save 或其中 autosave 中以任務命名的 .svg 檔案。生命值、彈藥和手榴彈。請先關閉遊戲。
+
+The .svg file named after the mission, from uo\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= 遊戲資料夾裡 uo\save 或其中 autosave 中以任務命名的 .svg 檔案。生命值、彈藥和手榴彈。請先關閉遊戲。
+
+The .svg file named after the mission, from main\players\<your name>\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= 遊戲資料夾裡 main\players\<你的名字>\save 或其中 autosave 中以任務命名的 .svg 檔案。生命值、彈藥和手榴彈。請先關閉遊戲。
+
+The .svg file named after the mission, from players\profiles\<your name>\save in the game's folder, or autosave inside it. Health, difficulty, ammo and grenades. Close the game first.
+= 遊戲資料夾裡 players\profiles\<你的名字>\save 或其中 autosave 中以任務命名的 .svg 檔案。生命值、難度、彈藥和手榴彈。請先關閉遊戲。
+
+The .svg file named after the mission, from %LOCALAPPDATA%\Activision\CoDWaW\players\profiles\<your name>\save. Health, difficulty, ammo and grenades. Close the game first.
+= %LOCALAPPDATA%\Activision\CoDWaW\players\profiles\<你的名字>\save 中以任務命名的 .svg 檔案。生命值、難度、彈藥和手榴彈。請先關閉遊戲。
+
+The .svg file named after the mission, from players\save in the game's folder, or autosave inside it. This is the 2009 game. Health, difficulty, ammo and grenades. Close the game first.
+= 遊戲資料夾裡 players\save 或其中 autosave 中以任務命名的 .svg 檔案。這是 2009 年的遊戲。生命值、難度、彈藥和手榴彈。請先關閉遊戲。
+
+The .svg file named after the mission, from players\save in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= 遊戲資料夾裡 players\save 中以任務命名的 .svg 檔案。生命值、難度、彈藥和手榴彈。請先關閉遊戲。
+
+The .svg file named after the mission, from players2\save in the game's folder, or autosave inside it. This is the 2011 game. Health, difficulty, ammo and grenades. Close the game first.
+= 遊戲資料夾裡 players2\save 或其中 autosave 中以任務命名的 .svg 檔案。這是 2011 年的遊戲。生命值、難度、彈藥和手榴彈。請先關閉遊戲。
+
+savegame.svg, from players in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= 遊戲資料夾裡 players 中的 savegame.svg。生命值、難度、彈藥和手榴彈。請先關閉遊戲。
+
+savegame.svg, from players2 in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= 遊戲資料夾裡 players2 中的 savegame.svg。生命值、難度、彈藥和手榴彈。請先關閉遊戲。
+
+savegame.svg, from players2 in the game's folder. Health and difficulty. Close the game first.
+= 遊戲資料夾裡 players2 中的 savegame.svg。生命值和難度。請先關閉遊戲。
+
+savegame.svg, from players2 in the game's folder. Health. Close the game first.
+= 遊戲資料夾裡 players2 中的 savegame.svg。生命值。請先關閉遊戲。
+
+Game screen: health, ammo and grenades
+= 遊戲畫面：生命值、彈藥和手榴彈
+
+Game screen: health, difficulty, ammo and grenades
+= 遊戲畫面：生命值、難度、彈藥和手榴彈
+
+Game screen: health and difficulty
+= 遊戲畫面：生命值和難度
+
+Recruit
+= 新兵
+
+Regular
+= 正規兵
+
+Hardened
+= 精兵

@@ -189,12 +189,24 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (83)</summary>
+<summary><strong>C</strong> (95)</summary>
 
 | Game | Screen |
 |---|---|
 | Caesar III | *City*: the treasury, taxes, wages, city mood and health, the four ratings, the mood of the gods and the governor's savings. |
 | Cairn (Story and On the Trail) | *Climber*: who climbs (Aava or Marco), play time, falls and deaths. The running buffs (Focus, Grip, Temperature, Grit, Burst and the rest) can be started, stretched or ended, with seconds left, source and strength. The backpack, piton belt and chalk pouch are item grids with the game's own names, where you can add, remove or swap items and set uses and sips left. The slot's saves are listed, and you can mark the one the game continues from. |
+| Call of Duty | *Player*: health, max health, the rounds of every weapon carried, loaded and spare, and the grenades. |
+| Call of Duty 2 | *Player*: health, max health, the rounds of every weapon carried, loaded and spare, and the grenades. |
+| Call of Duty 4: Modern Warfare | *Player*: health, max health, the difficulty, the rounds of every weapon carried, loaded and spare, and the grenades. |
+| Call of Duty: Advanced Warfare | *Player*: health, max health and the difficulty. |
+| Call of Duty: Black Ops | *Player*: health, max health, the difficulty, the spare rounds of every weapon carried and the grenades. |
+| Call of Duty: Black Ops II | *Player*: health, max health, the difficulty, the spare rounds of every weapon carried and the grenades. |
+| Call of Duty: Ghosts | *Player*: health, max health, the difficulty, the spare rounds of every weapon carried and the grenades. |
+| Call of Duty: Infinite Warfare | *Player*: health and max health. |
+| Call of Duty: Modern Warfare 2 | *Player*: health, max health, the difficulty, the rounds of every weapon carried, loaded and spare, and the grenades. This is the 2009 game. |
+| Call of Duty: Modern Warfare 3 | *Player*: health, max health, the difficulty, the spare rounds of every weapon carried and the grenades. This is the 2011 game. |
+| Call of Duty: United Offensive | *Player*: health, max health, the rounds of every weapon carried, loaded and spare, and the grenades. |
+| Call of Duty: World at War | *Player*: health, max health, the difficulty, the rounds of every weapon carried, loaded and spare, and the grenades. |
 | Call of Juarez: Gunslinger | *Silas*: experience up to the next level, and spare ammo and dynamite |
 | Car Dealer Simulator | *Dealership*: money, reputation, bills, and the mileage and condition of every car. |
 | Car Dealership Simulator 2 | *Dealership*: money, popularity, staff and the condition and price of each car. |

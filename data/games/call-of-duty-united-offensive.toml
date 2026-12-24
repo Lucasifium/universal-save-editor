@@ -1,0 +1,30 @@
+name = "Call of Duty: United Offensive"
+tab = "Player"
+accent = [120, 88, 56]
+kind = "Call of Duty: United Offensive save"
+markers = ["/Player/Health"]
+subtitle = '''The .svg file named after the mission, from uo\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.'''
+tiles = [
+    ["Health", "/Player/Health"],
+    ["Max health", "/Player/Max health"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Max health", "/Player/Max health"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [
+    ["Loaded", "/Loaded"],
+    ["Spare ammo", "/Spare ammo"],
+]
+
+[[lists]]
+title = "Grenades"
+path = "/Grenades"
+shape = "map"

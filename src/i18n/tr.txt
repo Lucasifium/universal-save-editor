@@ -69073,3 +69073,57 @@ Game screen: items Rif carries in all seven saves
 
 Game screen: score and who carries each item
 = Oyun ekranı: puan ve her eşyayı kimin taşıdığı
+
+The .svg file named after the mission, from Main\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= Oyun klasöründeki Main\save veya onun içindeki autosave klasöründeki, görev adını taşıyan .svg dosyası. Sağlık, mühimmat ve el bombaları. Önce oyunu kapat.
+
+The .svg file named after the mission, from uo\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= Oyun klasöründeki uo\save veya onun içindeki autosave klasöründeki, görev adını taşıyan .svg dosyası. Sağlık, mühimmat ve el bombaları. Önce oyunu kapat.
+
+The .svg file named after the mission, from main\players\<your name>\save in the game's folder, or autosave inside it. Health, ammo and grenades. Close the game first.
+= Oyun klasöründeki main\players\<adın>\save veya onun içindeki autosave klasöründeki, görev adını taşıyan .svg dosyası. Sağlık, mühimmat ve el bombaları. Önce oyunu kapat.
+
+The .svg file named after the mission, from players\profiles\<your name>\save in the game's folder, or autosave inside it. Health, difficulty, ammo and grenades. Close the game first.
+= Oyun klasöründeki players\profiles\<adın>\save veya onun içindeki autosave klasöründeki, görev adını taşıyan .svg dosyası. Sağlık, zorluk, mühimmat ve el bombaları. Önce oyunu kapat.
+
+The .svg file named after the mission, from %LOCALAPPDATA%\Activision\CoDWaW\players\profiles\<your name>\save. Health, difficulty, ammo and grenades. Close the game first.
+= %LOCALAPPDATA%\Activision\CoDWaW\players\profiles\<adın>\save klasöründeki, görev adını taşıyan .svg dosyası. Sağlık, zorluk, mühimmat ve el bombaları. Önce oyunu kapat.
+
+The .svg file named after the mission, from players\save in the game's folder, or autosave inside it. This is the 2009 game. Health, difficulty, ammo and grenades. Close the game first.
+= Oyun klasöründeki players\save veya onun içindeki autosave klasöründeki, görev adını taşıyan .svg dosyası. 2009 tarihli oyun içindir. Sağlık, zorluk, mühimmat ve el bombaları. Önce oyunu kapat.
+
+The .svg file named after the mission, from players\save in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= Oyun klasöründeki players\save klasöründeki, görev adını taşıyan .svg dosyası. Sağlık, zorluk, mühimmat ve el bombaları. Önce oyunu kapat.
+
+The .svg file named after the mission, from players2\save in the game's folder, or autosave inside it. This is the 2011 game. Health, difficulty, ammo and grenades. Close the game first.
+= Oyun klasöründeki players2\save veya onun içindeki autosave klasöründeki, görev adını taşıyan .svg dosyası. 2011 tarihli oyun içindir. Sağlık, zorluk, mühimmat ve el bombaları. Önce oyunu kapat.
+
+savegame.svg, from players in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= Oyun klasöründeki players klasöründeki savegame.svg. Sağlık, zorluk, mühimmat ve el bombaları. Önce oyunu kapat.
+
+savegame.svg, from players2 in the game's folder. Health, difficulty, ammo and grenades. Close the game first.
+= Oyun klasöründeki players2 klasöründeki savegame.svg. Sağlık, zorluk, mühimmat ve el bombaları. Önce oyunu kapat.
+
+savegame.svg, from players2 in the game's folder. Health and difficulty. Close the game first.
+= Oyun klasöründeki players2 klasöründeki savegame.svg. Sağlık ve zorluk. Önce oyunu kapat.
+
+savegame.svg, from players2 in the game's folder. Health. Close the game first.
+= Oyun klasöründeki players2 klasöründeki savegame.svg. Sağlık. Önce oyunu kapat.
+
+Game screen: health, ammo and grenades
+= Oyun ekranı: sağlık, mühimmat ve el bombaları
+
+Game screen: health, difficulty, ammo and grenades
+= Oyun ekranı: sağlık, zorluk, mühimmat ve el bombaları
+
+Game screen: health and difficulty
+= Oyun ekranı: sağlık ve zorluk
+
+Recruit
+= Acemi
+
+Regular
+= Normal
+
+Hardened
+= Tecrübeli

@@ -34,6 +34,7 @@ pub const SERIES: &[Series] = &[
     s("BONEWORKS", &["BONELAB", "BONEWORKS"], &[]),
     s("Borderlands", &["Borderlands", "Tiny Tina's Wonderlands"], &["bl"]),
     s("Bus Simulator", &["Bus Simulator"], &[]),
+    s("Call of Duty", &["Call of Duty"], &["cod"]),
     s("Car Mechanic Simulator", &["Car Mechanic Simulator"], &["cms"]),
     s("Castlevania", &["Castlevania", "Bloodstained"], &["cv"]),
     s("Chrono", &["Chrono Trigger", "Chrono Cross"], &["ct"]),

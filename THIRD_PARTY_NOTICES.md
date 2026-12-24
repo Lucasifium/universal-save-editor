@@ -23,6 +23,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [ACNL Editor (Animal Crossing: New Leaf save layout, item and villager names)](https://github.com/marcrobledo/acnl-editor) | Marc Robledo | MIT |
 | [NLTK (Animal Crossing: New Leaf Welcome amiibo offsets and checksums)](https://github.com/Slattz/NLTK) | Slattz, Cuyler | MIT |
 | [NHSE (Animal Crossing: New Horizons save encryption, hashes, offsets, item stack sizes and English names, ported)](https://github.com/kwsch/NHSE) | Kurt (kwsch) and contributors | GPL-3.0 |
+| [KisakCOD (how Call of Duty 4 packs its saves and what the player's record holds)](https://github.com/SwagSoftware/KisakCOD) | SwagSoftware and contributors | GPL-3.0 |
 | [IdolRecomp-Saints-Row-The-Third save format notes (Saints Row: The Third save offsets and checksum)](https://github.com/PurrsianMilkman/IdolRecomp-Saints-Row-The-Third) | Purrsian | MIT |
 | [Elden Ring, Dark Souls III, Dark Souls II save editors (item, weapon and flag tables)](https://github.com/alfizari/Elden-Ring-Save-Editor) | alfizari | MIT |
 | [Elden Ring Nightreign save editor (save layout; relic, effect and effect pool tables)](https://github.com/alfizari/Elden-Ring-Nightreign-Save-Editor) | alfizari | MIT |
