@@ -262,7 +262,7 @@ mod tests {
             f.push(3);
             f.extend(list(&[75, 5, met, 1, 0, 0]));
         }
-        [HEAD.to_vec(), file("Player.dat", &p), file("Factions.dat", &f)].concat()
+        [HEAD.to_vec(), LAYOUTS[0].to_vec(), file("Player.dat", &p), file("Factions.dat", &f)].concat()
     }
 
     #[test]
