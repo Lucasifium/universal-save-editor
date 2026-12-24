@@ -7,6 +7,8 @@ repo="https://github.com/Lucasifium/universal-save-editor"
 section=$(awk -v v="$v" '/^## /{f=($2==v);next} f' CHANGELOG.md)
 headline=$(printf '%s\n' "$section" | sed -n 's/^> //p' | head -1)
 changes=$(printf '%s\n' "$section" | grep -v '^> ' | sed '/./,$!d')
+# On the release page the games list is a link.
+changes=${changes//GAMES.md lists/[GAMES.md]($repo/blob/main/GAMES.md) lists}
 dl="$repo/releases/download/v$v/UniversalSaveEditor-$v"
 if [ -n "$headline" ]; then printf '%s\n\n' "$headline"; fi
 printf "## What's new\n\n%s\n\n" "$changes"

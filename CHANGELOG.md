@@ -1,29 +1,34 @@
 # Changelog
 
-## Unreleased
+## 1.0.0
 
-- The icons on buttons now line up with their text.
-- New screens for strategy and war games: Age of Empires II (the original and the Definitive Edition), Command & Conquer: Red Alert 3, Cossacks: European Wars, World in Conflict, Ground Control and Dark Conspiracy, Act of War: Direct Action, Heroes of Annihilated Empires, Viking: Battle for Asgard and Syndicate (2012).
-- New screens for shooters: Battlefield 1, 3, 4, V, Hardline and Bad Company 2, Medal of Honor: Airborne, Pacific Assault and Warfighter, six Delta Force games from the first to Xtreme 2, Wolfenstein (2009), The New Order and The Old Blood, Red Faction, Soldier of Fortune, XIII, F.E.A.R. 3, Project I.G.I. and I.G.I.-2, MDK, Daikatana, Requiem: Avenging Angel, Pariah, Gun Metal and Harvester.
-- Open the campaign missions you want in American Conquest, American Conquest: Fight Back, Cossacks: European Wars, Cossacks: The Art of War, StarCraft and StarCraft: Remastered.
-- New screens for Call of the Sea, Fort Solis, XIII (2020), Shift 87, Draugen, Corpse of Discovery, Bad Cheese, Among the Sleep, You Are Empty, Chasm: The Rift, Alone in the Dark (2024), Amnesia: A Machine for Pigs, Hell Is Us, INDUSTRIA, Kona II: Brume, N.E.R.O.: Nothing Ever Remains Obscure, South of Midnight and Wednesdays.
-- New screens for twelve Call of Duty campaigns, from the first game to Infinite Warfare: health, difficulty, ammo and grenades.
-- Classic adventures: new screens for King's Quest I, II and IV, The Legend of Kyrandia and Hand of Fate, Myst, Myst III: Exile, Myst IV: Revelation, Journey to the Center of the Earth, Buried in Time, Lure of the Temptress, Lost Eden, Phantasmagoria and A Puzzle of Flesh, Paris 1313, Nostradamus: The Last Prophecy, three Nancy Drew games and Maize.
-- Saves from The Outer Worlds: Spacer's Choice Edition now open on The Outer Worlds screen.
-- New screens for adventure games: Agatha Christie - Hercule Poirot: The First Cases, Barrow Hill: The Dark Path, Beneath a Steel Sky, The Beast Within: A Gabriel Knight Mystery, Cleopatra: Riddle of the Tomb, Clue Chronicles: Fatal Illusion, Dracula 3: The Path of the Dragon, Dracula: Origin, ECHO: Secrets of the Lost Cavern, Egypt II: The Heliopolis Prophecy, Fenimore Fillmore: 3 Skulls of the Toltecs, Fenimore Fillmore: The Westerner, Gabriel Knight: Sins of the Fathers, I Have No Mouth, and I Must Scream and Inherit the Earth: Quest for the Orb.
-- Saves from older Unreal Engine games, such as Gears of War 4, Gears 5 and What Remains of Edith Finch, now open as values.
-- Some saves of other games no longer open on the Hitman: Blood Money screen.
-- Japanese and Chinese text now sits on the same line as the numbers and English words beside it, and on a Mac Japanese is drawn with a Japanese font.
+> 1770+ games, with new Call of Duty, Battlefield and classic adventure screens
+
+This is Universal Save Editor 1.0.
+
+### Since 0.9.0
+
+- There are now 1770+ supported PC and console games, up from about 590.
+- A new look, with tables that fit the window and keep their headings in view.
+- Search takes short names like bg3 and forgives small typos, and the game list can be grouped by series or genre.
+- Six more interface languages, 13 in all.
+- Much more to edit in games such as Elden Ring, Dark Souls, Persona, Pokémon, Minecraft, Skyrim and Stellaris.
+- The save manager can back up whole folders, check backups, and export and import them.
+- Big saves open in about half the time and use far less memory.
+- Many saves that were refused or broken after an edit are now written correctly.
+
+### New since 0.9.18
+
+- Shooters: Battlefield 1, 3, 4, V, Hardline and Bad Company 2, twelve Call of Duty campaigns, three Wolfenstein games, six Delta Force games and more.
+- Strategy: Age of Empires II and its Definitive Edition, Command & Conquer: Red Alert 3, World in Conflict and more. Campaign missions can be opened in the American Conquest, Cossacks and StarCraft games.
+- Adventures: King's Quest, Myst, The Legend of Kyrandia, Gabriel Knight, Phantasmagoria, Beneath a Steel Sky and many other classics.
+- Also new: Gears of War 4, Gears 5, Cloudpunk, ABZÛ, Alone in the Dark, South of Midnight and BONELAB.
+- Saves from older Unreal Engine games, and from Botanicula, now open as values.
+- Japanese and Chinese text lines up with the numbers beside it.
 - On a Mac, menus and tips name the Cmd key, and Ctrl+Tab switches between open saves.
-- The Preferences window is as tall as its settings need and scrolls only in a short program window, instead of stopping partway.
-- Titan Quest: no empty Record tab for a character file without kill and death counts.
-- New screens for ABZÛ, Cloudpunk, Gears 5, Gears of War 4, Gears of War: E-Day and Life is Strange: Before the Storm, whose saves did not open before.
-- Botanicula saves now open as values.
-- BONELAB: a new screen for unlocked avatars, weapons and items, ammunition by level and the weapons in your holsters.
-- Counts of one read correctly, such as "1 badge" and "1 free slot".
-- Find saves shows long game names in full, and Close no longer ends up on a row of its own.
-- On screens with many tabs the find box shrinks before it moves to a second row.
-- Drop-down arrows point down wherever they are on the screen.
+- Tidier buttons, windows and tab rows, and fuller game names in Find saves.
+
+GAMES.md lists what each screen can change.
 
 ## 0.9.18
 
