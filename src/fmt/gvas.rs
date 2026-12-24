@@ -126,6 +126,8 @@ struct P<'a> {
     full_types: bool,
     /// UE5 large world coordinates (vectors of doubles).
     lwc: bool,
+    /// UE 4.11 and older: property tags have no GUID flag.
+    no_guid: bool,
     /// The values read so far would cost more memory than the tree may use, or the player
     /// cancelled: every read from here on fails, so the whole parse unwinds at once.
     stopped: &'a std::cell::Cell<Option<Stop>>,
@@ -180,7 +182,7 @@ const NATIVE: &[(&str, &str, usize)] = &[
 
 impl<'a> P<'a> {
     fn new(d: &'a [u8], pos: usize, stopped: &'a std::cell::Cell<Option<Stop>>) -> Self {
-        P { d, pos, leaves: vec![], editable: Vec::new(), names: Vec::new(), full_types: false, lwc: false, stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]), dialect: Dialect::Plain, depth: 0, nested: false, spots: HashMap::new() }
+        P { d, pos, leaves: vec![], editable: Vec::new(), names: Vec::new(), full_types: false, lwc: false, no_guid: false, stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]), dialect: Dialect::Plain, depth: 0, nested: false, spots: HashMap::new() }
     }
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
         if self.stopped.get().is_some() {
@@ -233,7 +235,7 @@ impl<'a> P<'a> {
         self.last_chain.clone()
     }
     fn guid(&mut self) -> Result<(), String> {
-        if self.dialect == Dialect::Unreal3 {
+        if self.dialect == Dialect::Unreal3 || self.no_guid {
             return Ok(());
         }
         if self.u8()? != 0 {
@@ -1892,7 +1894,8 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
         return Err("not GVAS".into());
     }
     let save_version = p.i32()?;
-    p.i32()?; // UE4 package version
+    let package = p.i32()?; // UE4 package version
+    p.no_guid = (1..503).contains(&package);
     // UE5 package version (some UE4.25 games write save version 3 without it: the engine
     // major version, 4, follows directly instead).
     if save_version >= 3 && !matches!(p.d.get(p.pos..p.pos + 2), Some(&[4, 0])) {
@@ -1906,12 +1909,15 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
     }
     p.lwc = major >= 5;
     p.fstring()?; // branch
-    p.i32()?; // custom version format
-    let n = p.i32()?;
-    if !(0..10_000).contains(&n) {
-        return Err("bad custom version count".into());
+    // Save version 1 (UE 4.9 to 4.11) has no list of custom versions.
+    if save_version >= 2 {
+        p.i32()?; // custom version format
+        let n = p.i32()?;
+        if !(0..10_000).contains(&n) {
+            return Err("bad custom version count".into());
+        }
+        p.take((n as usize).saturating_mul(20))?;
     }
-    p.take((n as usize).saturating_mul(20))?;
     let class = p.fstring()?;
     p.pal = class.starts_with("/Script/Pal.") && PAL_CHARACTERS.with(|c| c.get());
     p.pal_world = class == "/Script/Pal.PalWorldSaveGame";
@@ -2041,5 +2047,35 @@ mod research_slot {
             Ok(t) => println!("OK {}", t.kind_name),
             Err(e) => println!("ERR {e}"),
         }
+    }
+}
+
+#[cfg(test)]
+mod old_engine_tests {
+    fn text(d: &mut Vec<u8>, s: &str) {
+        d.extend((s.len() as i32 + 1).to_le_bytes());
+        d.extend(s.as_bytes());
+        d.push(0);
+    }
+
+    /// UE 4.9 to 4.11: save version 1 has no custom versions, and tags have no GUID flag.
+    #[test]
+    fn a_save_of_the_first_version_is_read() {
+        let mut d = b"GVAS".to_vec();
+        d.extend(1i32.to_le_bytes());
+        d.extend(482i32.to_le_bytes());
+        d.extend([4, 0, 10, 0, 0, 0, 0, 0, 0, 0]);
+        text(&mut d, "++UE4+Release-4.10");
+        text(&mut d, "ExampleSaveGame");
+        text(&mut d, "Gold");
+        text(&mut d, "IntProperty");
+        d.extend(4i32.to_le_bytes());
+        d.extend(0i32.to_le_bytes());
+        d.extend(250i32.to_le_bytes());
+        text(&mut d, "None");
+        d.extend(0i32.to_le_bytes());
+        let t = super::parse(&d).unwrap();
+        assert_eq!(t.view["Gold"], 250);
+        assert_eq!(t.to_bytes().unwrap(), d);
     }
 }

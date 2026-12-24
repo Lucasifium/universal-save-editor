@@ -4,6 +4,7 @@
 
 - The icons on buttons now line up with their text.
 - New screens for Amnesia: A Machine for Pigs, Hell Is Us, INDUSTRIA, Kona II: Brume, N.E.R.O.: Nothing Ever Remains Obscure, South of Midnight and Wednesdays.
+- Saves from older Unreal Engine games, such as Gears of War 4, Gears 5 and What Remains of Edith Finch, now open as values.
 - Some saves of other games no longer open on the Hitman: Blood Money screen.
 - BONELAB: a new screen for unlocked avatars, weapons and items, ammunition by level and the weapons in your holsters.
 
