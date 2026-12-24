@@ -68682,3 +68682,9 @@ Game screen: floofs and health filament to spend
 
 Game screen: the money for the park
 = 게임 화면: 공원 자금
+
+Game screen: the whiskey and ammunition you are carrying
+= 게임 화면: 가지고 있는 위스키와 탄약
+
+save_N.sav from %LOCALAPPDATA%\AloneInTheDark\Saved\SaveGames. Whiskey and ammunition you are carrying. Close the game first.
+= %LOCALAPPDATA%\AloneInTheDark\Saved\SaveGames의 save_N.sav. 가지고 있는 위스키와 탄약. 먼저 게임을 종료하세요.

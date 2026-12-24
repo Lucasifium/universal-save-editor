@@ -41,6 +41,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Alien Shooter 2: Conscription and Vengeance", "action"),
     ("Aliens: Dark Descent", "strategy"),
     ("Aliens: Fireteam Elite", "shooter"),
+    ("Alone in the Dark (2024)", "action"),
     ("Alpha Protocol", "rpg"),
     ("Alwa's Awakening", "action"),
     ("American Fugitive", "action"),

@@ -68713,3 +68713,9 @@ Game screen: floofs and health filament to spend
 
 Game screen: the money for the park
 = Oyun ekranı: park için para
+
+Game screen: the whiskey and ammunition you are carrying
+= Oyun ekranı: üzerinizdeki viski ve cephane
+
+save_N.sav from %LOCALAPPDATA%\AloneInTheDark\Saved\SaveGames. Whiskey and ammunition you are carrying. Close the game first.
+= %LOCALAPPDATA%\AloneInTheDark\Saved\SaveGames klasöründeki save_N.sav. Üzerinizdeki viski ve cephane. Önce oyunu kapatın.

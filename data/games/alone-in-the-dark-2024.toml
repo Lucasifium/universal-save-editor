@@ -1,0 +1,12 @@
+name = "Alone in the Dark (2024)"
+tab = "Supplies"
+accent = [150, 120, 70]
+kind = "Alone in the Dark save"
+markers = ["/Overview/Play time"]
+subtitle = '''save_N.sav from %LOCALAPPDATA%\AloneInTheDark\Saved\SaveGames. Whiskey and ammunition you are carrying. Close the game first.'''
+tiles = [["Play time", "/Overview/Play time"]]
+
+[[lists]]
+title = "Supplies"
+path = "/Supplies"
+shape = "map"

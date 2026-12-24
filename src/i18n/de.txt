@@ -68716,3 +68716,9 @@ Game screen: floofs and health filament to spend
 
 Game screen: the money for the park
 = Spielansicht: das Geld für den Park
+
+Game screen: the whiskey and ammunition you are carrying
+= Spielansicht: Whiskey und Munition, die man bei sich trägt
+
+save_N.sav from %LOCALAPPDATA%\AloneInTheDark\Saved\SaveGames. Whiskey and ammunition you are carrying. Close the game first.
+= save_N.sav aus %LOCALAPPDATA%\AloneInTheDark\Saved\SaveGames. Whiskey und Munition, die man bei sich trägt. Schließe zuerst das Spiel.

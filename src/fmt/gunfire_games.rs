@@ -1,5 +1,5 @@
 //! Saves of Gunfire Games' Unreal games: Darksiders III (`save_N.sav`) and Remnant: From the Ashes
-//! (`profile.sav`). A file is one archive behind a CRC-32 of everything after it: a list of objects,
+//! (`profile.sav`), and Alone in the Dark (2024, `save_N.sav`). A file is one archive behind a CRC-32 of everything after it: a list of objects,
 //! then the table with their names and classes, then the table with every property name, which
 //! properties point into with two bytes. The player's own part is a smaller archive inside a
 //! property of the outer one. Every value here keeps its size, so nothing moves.
@@ -13,9 +13,11 @@ use std::rc::Rc;
 
 pub const DARKSIDERS: &str = "Darksiders III save";
 pub const REMNANT: &str = "Remnant: From the Ashes save";
+pub const ALONE: &str = "Alone in the Dark save";
 
 const DARKSIDERS_CLASS: &str = "/Game/_Core/Blueprints/Base/BP_DS3SaveSlot.BP_DS3SaveSlot_C";
 const REMNANT_CLASS: &str = "/Game/_Core/Blueprints/Base/BP_RemnantSaveGameProfile.BP_RemnantSaveGameProfile_C";
+const ALONE_CLASS: &str = "/Script/ObsidianFox.OFSaveGameWorld";
 
 struct Prop<'a> {
     name: &'a str,
@@ -176,7 +178,7 @@ fn class(d: &[u8]) -> Option<(String, usize)> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    class(d).is_some_and(|(c, _)| c == DARKSIDERS_CLASS || c == REMNANT_CLASS)
+    class(d).is_some_and(|(c, _)| c == DARKSIDERS_CLASS || c == REMNANT_CLASS || c == ALONE_CLASS)
 }
 
 fn seal(d: &mut [u8]) {
@@ -189,11 +191,15 @@ fn crc(d: &[u8]) -> u32 {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (class, at) = class(d).filter(|_| looks(d)).ok_or("not a Darksiders III or Remnant save")?;
+    let (class, at) = class(d).filter(|_| looks(d)).ok_or("not a Darksiders III, Remnant or Alone in the Dark save")?;
     if u32_at(d, 0) != Some(crc(d) as usize) {
         return Err("the checksum of this save is wrong; it may be damaged".into());
     }
-    let made = if class == REMNANT_CLASS { remnant(d, at) } else { darksiders(d, at) };
+    let made = match class.as_str() {
+        REMNANT_CLASS => remnant(d, at),
+        ALONE_CLASS => alone(d, at),
+        _ => darksiders(d, at),
+    };
     made.ok_or_else(|| "this save could not be read".into())
 }
 
@@ -710,4 +716,53 @@ mod tests {
     fn runs_of_edits_hold() {
         crate::edit_fuzz::edits_hold("fury_save", &fury_save(), 30);
     }
+}
+
+// ---- Alone in the Dark ----
+
+const MOST_SUPPLY: i64 = 999;
+/// The health and ammunition a character carries, by the last part of the item's path.
+const SUPPLIES: [(&str, &str); 5] = [
+    ("ID_Player_HealthPickupWhiskey", "Whiskey"),
+    ("ID_Player_RevolverBullet", "Revolver bullets"),
+    ("ID_Player_ShotgunShell", "Shotgun shells"),
+    ("ID_Player_TommygunBullet", "Tommy gun bullets"),
+    ("ID_Player_Flare", "Flares"),
+];
+
+/// Where the player controller's archive starts.
+fn controller(a: &Archive, objects: &[Object]) -> Option<usize> {
+    let mine = objects.iter().find(|o| get(&o.props, "Key", "NameProperty").and_then(|p| a.name(p.at)).is_some_and(|(n, _)| n == "PlayerController"))?;
+    Some(get(&mine.props, "Blob", "StructProperty").filter(|p| p.of == "PersistenceBlob")?.at + 20)
+}
+
+fn alone(d: &[u8], at: usize) -> Option<TreeDoc> {
+    let mut b = Builder::new(d);
+    let base = whole(d, at, |a, objects| {
+        let root = &objects.first()?.props;
+        if let Some(p) = get(root, "TotalPlayTime", "StructProperty").filter(|p| p.end - p.at == 8) {
+            // Ten million ticks to the second.
+            let s = u64::from_le_bytes(d[p.at..p.end].try_into().ok()?) / 10_000_000;
+            b.info(&["Overview", "Play time"], format!("{}:{:02}", s / 3600, s / 60 % 60));
+        }
+        controller(a, objects)
+    })?;
+    nested(d, base, |a, objects| {
+        let bag = part(objects.first()?, "Inventory")?;
+        let map = get(bag, "InventoryItems", "MapProperty")?;
+        let mut used = Map::new();
+        let mut next = map.at + 8;
+        for _ in 0..u32_at(d, map.at + 4)? {
+            let (path, values) = text(d, next)?;
+            let (values, end) = a.props(values)?;
+            (end <= map.end).then_some(())?;
+            next = end;
+            let id = short(&path);
+            if let (Some((_, name)), Some((at, _))) = (SUPPLIES.iter().find(|s| s.0 == id), a.int(&values, "Amount")) {
+                b.ranged(&["Supplies", &add(&mut used, name)], at, Kind::I32, 1, MOST_SUPPLY);
+            }
+        }
+        Some(())
+    })?;
+    Some(b.finish(ALONE, Checksum::Touched(|d, _| seal(d))))
 }

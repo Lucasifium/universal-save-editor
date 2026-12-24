@@ -68709,3 +68709,9 @@ Game screen: floofs and health filament to spend
 
 Game screen: the money for the park
 = 游戏界面：公园的资金
+
+Game screen: the whiskey and ammunition you are carrying
+= 游戏画面：随身携带的威士忌和弹药
+
+save_N.sav from %LOCALAPPDATA%\AloneInTheDark\Saved\SaveGames. Whiskey and ammunition you are carrying. Close the game first.
+= %LOCALAPPDATA%\AloneInTheDark\Saved\SaveGames 中的 save_N.sav。随身携带的威士忌和弹药。请先关闭游戏。
