@@ -69811,14 +69811,14 @@ myst-001.mys and up from ScummVM's folder for saved games. Red and blue pages, t
 Game screen: red and blue pages, the page in hand and the marker switches
 = Spielansicht: rote und blaue Seiten, die Seite in der Hand und die Markierungsschalter
 
-<name>.M3S from SAVEGAME. The books and pages you carry, play time and zip mode. Close the game first.
-= <name>.M3S aus SAVEGAME. Die Bücher und Seiten, die du bei dir trägst, Spielzeit und Schnellreise. Schließe zuerst das Spiel.
+SAVEGAME\<name>.M3S in the game's folder. The books and pages you carry, play time and zip mode. Close the game first.
+= SAVEGAME\<name>.M3S im Spielordner. Die Bücher und Seiten, die du bei dir trägst, Spielzeit und Schnellreise. Schließe zuerst das Spiel.
 
 Game screen: the books and pages you carry, play time and zip mode
 = Spielansicht: die Bücher und Seiten, die du bei dir trägst, Spielzeit und Schnellreise
 
-<name>.sav from data2. Inventory, oxygen, and the deeds that count for the score. Close the game first.
-= <name>.sav aus data2. Inventar, Sauerstoff und die Taten, die für die Punktzahl zählen. Schließe zuerst das Spiel.
+data2\<name>.sav in the game's folder. Inventory, oxygen, and the deeds that count for the score. Close the game first.
+= data2\<name>.sav im Spielordner. Inventar, Sauerstoff und die Taten, die für die Punktzahl zählen. Schließe zuerst das Spiel.
 
 Game screen: inventory, oxygen, and the deeds that count for the score
 = Spielansicht: Inventar, Sauerstoff und die Taten, die für die Punktzahl zählen
@@ -69829,8 +69829,8 @@ lure.001 and up from ScummVM's folder for saved games. Groats and everything Die
 Game screen: groats and everything Diermot carries
 = Spielansicht: Groschen und alles, was Diermot bei sich trägt
 
-NANSTD0.SAV and up from save. Which puzzles are solved, with the play time shown. Close the game first.
-= NANSTD0.SAV und höher aus save. Gelöste Rätsel, dazu die Spielzeit. Schließe zuerst das Spiel.
+save\NANSTD0.SAV and up in the game's folder. Which puzzles are solved, with the play time shown. Close the game first.
+= save\NANSTD0.SAV und höher im Spielordner. Gelöste Rätsel, dazu die Spielzeit. Schließe zuerst das Spiel.
 
 Game screen: which puzzles are solved, with the play time shown
 = Spielansicht: gelöste Rätsel, dazu die Spielzeit
@@ -69841,8 +69841,8 @@ EDMUS.<N> and EDV2_<N>.SAV in the game's folder. Everything Adam carries, with t
 Game screen: everything Adam carries, with the day shown
 = Spielansicht: alles, was Adam bei sich trägt, dazu der Tag
 
-svg from rsrc. The chapter each saved game starts from. Close the game first.
-= svg aus rsrc. Das Kapitel, bei dem jeder Spielstand beginnt. Schließe zuerst das Spiel.
+rsrc\svg in the game's folder. The chapter each saved game starts from. Close the game first.
+= rsrc\svg im Spielordner. Das Kapitel, bei dem jeder Spielstand beginnt. Schließe zuerst das Spiel.
 
 Game screen: the chapter each saved game starts from
 = Spielansicht: das Kapitel, bei dem jeder Spielstand beginnt
@@ -69868,14 +69868,14 @@ PHANTSG.0 to PHANTSG.9 in the game's folder. Everything Adrienne carries. Close 
 Game screen: everything Adrienne carries
 = Spielansicht: alles, was Adrienne bei sich trägt
 
-<date>.m4s from save. Solved puzzles, open doors and how far the story is. Close the game first.
-= <date>.m4s aus save. Gelöste Rätsel, offene Türen und der Stand der Geschichte. Schließe zuerst das Spiel.
+save\<date>.m4s in the game's folder. Solved puzzles, open doors and how far the story is. Close the game first.
+= save\<date>.m4s im Spielordner. Gelöste Rätsel, offene Türen und der Stand der Geschichte. Schließe zuerst das Spiel.
 
 Game screen: solved puzzles, open doors and how far the story is
 = Spielansicht: gelöste Rätsel, offene Türen und der Stand der Geschichte
 
-0000.jpeg from save. Everything Ariane has found and carries, and solved puzzles. Close the game first.
-= 0000.jpeg aus save. Alles, was Ariane gefunden hat und bei sich trägt, und gelöste Rätsel. Schließe zuerst das Spiel.
+save\0000.jpeg in the game's folder. Everything Ariane has found and carries, and solved puzzles. Close the game first.
+= save\0000.jpeg im Spielordner. Alles, was Ariane gefunden hat und bei sich trägt, und gelöste Rätsel. Schließe zuerst das Spiel.
 
 Game screen: everything Ariane has found and carries, and solved puzzles
 = Spielansicht: alles, was Ariane gefunden hat und bei sich trägt, und gelöste Rätsel

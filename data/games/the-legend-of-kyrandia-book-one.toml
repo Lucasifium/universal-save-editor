@@ -13,7 +13,7 @@ rows = [["Item in hand", "/Brandon/Item in hand"], ["Poisoned", "/Brandon/Poison
 title = "Inventory"
 path = "/Inventory"
 cols = [["Item", "/Item"]]
-names = [["#", "Slot {0}"]]
+names = [["#", "Inventory slot {0}"]]
 
 [[tables]]
 title = "Amulet powers"

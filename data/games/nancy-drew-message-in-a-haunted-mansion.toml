@@ -3,7 +3,7 @@ tab = "Puzzles"
 accent = [130, 80, 60]
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=Haunted Mansion"]
-subtitle = '''NANSTD0.SAV and up from save. Which puzzles are solved, with the play time shown. Close the game first.'''
+subtitle = '''save\NANSTD0.SAV and up in the game's folder. Which puzzles are solved, with the play time shown. Close the game first.'''
 tiles = [["Play time (seconds)", "/Game/Play time (seconds)"]]
 
 [[tables]]

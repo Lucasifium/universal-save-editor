@@ -69811,14 +69811,14 @@ myst-001.mys and up from ScummVM's folder for saved games. Red and blue pages, t
 Game screen: red and blue pages, the page in hand and the marker switches
 = Ekran gry: czerwone i niebieskie strony, strona w ręce i przełączniki znaczników
 
-<name>.M3S from SAVEGAME. The books and pages you carry, play time and zip mode. Close the game first.
-= <name>.M3S z SAVEGAME. Księgi i strony, które niesiesz, czas gry i tryb szybki. Najpierw zamknij grę.
+SAVEGAME\<name>.M3S in the game's folder. The books and pages you carry, play time and zip mode. Close the game first.
+= SAVEGAME\<name>.M3S w folderze gry. Księgi i strony, które niesiesz, czas gry i tryb szybki. Najpierw zamknij grę.
 
 Game screen: the books and pages you carry, play time and zip mode
 = Ekran gry: księgi i strony, które niesiesz, czas gry i tryb szybki
 
-<name>.sav from data2. Inventory, oxygen, and the deeds that count for the score. Close the game first.
-= <name>.sav z data2. Ekwipunek, tlen i czyny liczone do wyniku. Najpierw zamknij grę.
+data2\<name>.sav in the game's folder. Inventory, oxygen, and the deeds that count for the score. Close the game first.
+= data2\<name>.sav w folderze gry. Ekwipunek, tlen i czyny liczone do wyniku. Najpierw zamknij grę.
 
 Game screen: inventory, oxygen, and the deeds that count for the score
 = Ekran gry: ekwipunek, tlen i czyny liczone do wyniku
@@ -69829,8 +69829,8 @@ lure.001 and up from ScummVM's folder for saved games. Groats and everything Die
 Game screen: groats and everything Diermot carries
 = Ekran gry: grosze i wszystko, co niesie Diermot
 
-NANSTD0.SAV and up from save. Which puzzles are solved, with the play time shown. Close the game first.
-= NANSTD0.SAV i kolejne z save. Rozwiązane zagadki, z podglądem czasu gry. Najpierw zamknij grę.
+save\NANSTD0.SAV and up in the game's folder. Which puzzles are solved, with the play time shown. Close the game first.
+= save\NANSTD0.SAV i kolejne w folderze gry. Rozwiązane zagadki, z podglądem czasu gry. Najpierw zamknij grę.
 
 Game screen: which puzzles are solved, with the play time shown
 = Ekran gry: rozwiązane zagadki, z podglądem czasu gry
@@ -69841,8 +69841,8 @@ EDMUS.<N> and EDV2_<N>.SAV in the game's folder. Everything Adam carries, with t
 Game screen: everything Adam carries, with the day shown
 = Ekran gry: wszystko, co niesie Adam, z podglądem dnia
 
-svg from rsrc. The chapter each saved game starts from. Close the game first.
-= svg z rsrc. Rozdział, od którego zaczyna się każdy zapis. Najpierw zamknij grę.
+rsrc\svg in the game's folder. The chapter each saved game starts from. Close the game first.
+= rsrc\svg w folderze gry. Rozdział, od którego zaczyna się każdy zapis. Najpierw zamknij grę.
 
 Game screen: the chapter each saved game starts from
 = Ekran gry: rozdział, od którego zaczyna się każdy zapis
@@ -69868,14 +69868,14 @@ PHANTSG.0 to PHANTSG.9 in the game's folder. Everything Adrienne carries. Close 
 Game screen: everything Adrienne carries
 = Ekran gry: wszystko, co niesie Adrienne
 
-<date>.m4s from save. Solved puzzles, open doors and how far the story is. Close the game first.
-= <date>.m4s z save. Rozwiązane zagadki, otwarte drzwi i postęp historii. Najpierw zamknij grę.
+save\<date>.m4s in the game's folder. Solved puzzles, open doors and how far the story is. Close the game first.
+= save\<date>.m4s w folderze gry. Rozwiązane zagadki, otwarte drzwi i postęp historii. Najpierw zamknij grę.
 
 Game screen: solved puzzles, open doors and how far the story is
 = Ekran gry: rozwiązane zagadki, otwarte drzwi i postęp historii
 
-0000.jpeg from save. Everything Ariane has found and carries, and solved puzzles. Close the game first.
-= 0000.jpeg z save. Wszystko, co Ariane znalazła i niesie, oraz rozwiązane zagadki. Najpierw zamknij grę.
+save\0000.jpeg in the game's folder. Everything Ariane has found and carries, and solved puzzles. Close the game first.
+= save\0000.jpeg w folderze gry. Wszystko, co Ariane znalazła i niesie, oraz rozwiązane zagadki. Najpierw zamknij grę.
 
 Game screen: everything Ariane has found and carries, and solved puzzles
 = Ekran gry: wszystko, co Ariane znalazła i niesie, oraz rozwiązane zagadki

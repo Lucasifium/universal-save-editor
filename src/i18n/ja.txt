@@ -69809,14 +69809,14 @@ myst-001.mys and up from ScummVM's folder for saved games. Red and blue pages, t
 Game screen: red and blue pages, the page in hand and the marker switches
 = ゲーム画面: 赤と青のページ、手に持っているページ、マーカースイッチ
 
-<name>.M3S from SAVEGAME. The books and pages you carry, play time and zip mode. Close the game first.
-= SAVEGAME の <name>.M3S。持っている本とページ、プレイ時間、高速移動。先にゲームを終了してください。
+SAVEGAME\<name>.M3S in the game's folder. The books and pages you carry, play time and zip mode. Close the game first.
+= ゲーム本体のフォルダーにある SAVEGAME\<name>.M3S。持っている本とページ、プレイ時間、高速移動。先にゲームを終了してください。
 
 Game screen: the books and pages you carry, play time and zip mode
 = ゲーム画面: 持っている本とページ、プレイ時間、高速移動
 
-<name>.sav from data2. Inventory, oxygen, and the deeds that count for the score. Close the game first.
-= data2 の <name>.sav。持ち物、酸素、スコアになる行動。先にゲームを終了してください。
+data2\<name>.sav in the game's folder. Inventory, oxygen, and the deeds that count for the score. Close the game first.
+= ゲーム本体のフォルダーにある data2\<name>.sav。持ち物、酸素、スコアになる行動。先にゲームを終了してください。
 
 Game screen: inventory, oxygen, and the deeds that count for the score
 = ゲーム画面: 持ち物、酸素、スコアになる行動
@@ -69827,8 +69827,8 @@ lure.001 and up from ScummVM's folder for saved games. Groats and everything Die
 Game screen: groats and everything Diermot carries
 = ゲーム画面: 所持金とディアモットの持ち物すべて
 
-NANSTD0.SAV and up from save. Which puzzles are solved, with the play time shown. Close the game first.
-= save の NANSTD0.SAV 以降。解いたパズル（プレイ時間も表示）。先にゲームを終了してください。
+save\NANSTD0.SAV and up in the game's folder. Which puzzles are solved, with the play time shown. Close the game first.
+= ゲーム本体のフォルダーにある save\NANSTD0.SAV 以降。解いたパズル（プレイ時間も表示）。先にゲームを終了してください。
 
 Game screen: which puzzles are solved, with the play time shown
 = ゲーム画面: 解いたパズル（プレイ時間も表示）
@@ -69839,8 +69839,8 @@ EDMUS.<N> and EDV2_<N>.SAV in the game's folder. Everything Adam carries, with t
 Game screen: everything Adam carries, with the day shown
 = ゲーム画面: アダムの持ち物すべて（日数も表示）
 
-svg from rsrc. The chapter each saved game starts from. Close the game first.
-= rsrc の svg。各セーブの開始チャプター。先にゲームを終了してください。
+rsrc\svg in the game's folder. The chapter each saved game starts from. Close the game first.
+= ゲーム本体のフォルダーにある rsrc\svg。各セーブの開始チャプター。先にゲームを終了してください。
 
 Game screen: the chapter each saved game starts from
 = ゲーム画面: 各セーブの開始チャプター
@@ -69866,14 +69866,14 @@ PHANTSG.0 to PHANTSG.9 in the game's folder. Everything Adrienne carries. Close 
 Game screen: everything Adrienne carries
 = ゲーム画面: エイドリアンの持ち物すべて
 
-<date>.m4s from save. Solved puzzles, open doors and how far the story is. Close the game first.
-= save の <date>.m4s。解いたパズル、開いた扉、物語の進み具合。先にゲームを終了してください。
+save\<date>.m4s in the game's folder. Solved puzzles, open doors and how far the story is. Close the game first.
+= ゲーム本体のフォルダーにある save\<date>.m4s。解いたパズル、開いた扉、物語の進み具合。先にゲームを終了してください。
 
 Game screen: solved puzzles, open doors and how far the story is
 = ゲーム画面: 解いたパズル、開いた扉、物語の進み具合
 
-0000.jpeg from save. Everything Ariane has found and carries, and solved puzzles. Close the game first.
-= save の 0000.jpeg。アリアーヌが見つけたものと持ち物、解いたパズル。先にゲームを終了してください。
+save\0000.jpeg in the game's folder. Everything Ariane has found and carries, and solved puzzles. Close the game first.
+= ゲーム本体のフォルダーにある save\0000.jpeg。アリアーヌが見つけたものと持ち物、解いたパズル。先にゲームを終了してください。
 
 Game screen: everything Ariane has found and carries, and solved puzzles
 = ゲーム画面: アリアーヌが見つけたものと持ち物、解いたパズル

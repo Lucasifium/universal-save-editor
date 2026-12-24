@@ -69807,14 +69807,14 @@ myst-001.mys and up from ScummVM's folder for saved games. Red and blue pages, t
 Game screen: red and blue pages, the page in hand and the marker switches
 = Экран игры: красные и синие страницы, страница в руке и переключатели-метки
 
-<name>.M3S from SAVEGAME. The books and pages you carry, play time and zip mode. Close the game first.
-= <name>.M3S из SAVEGAME. Книги и страницы, которые вы несёте, время игры и быстрое перемещение. Сначала закройте игру.
+SAVEGAME\<name>.M3S in the game's folder. The books and pages you carry, play time and zip mode. Close the game first.
+= SAVEGAME\<name>.M3S в папке самой игры. Книги и страницы, которые вы несёте, время игры и быстрое перемещение. Сначала закройте игру.
 
 Game screen: the books and pages you carry, play time and zip mode
 = Экран игры: книги и страницы, которые вы несёте, время игры и быстрое перемещение
 
-<name>.sav from data2. Inventory, oxygen, and the deeds that count for the score. Close the game first.
-= <name>.sav из data2. Инвентарь, кислород и поступки, идущие в счёт. Сначала закройте игру.
+data2\<name>.sav in the game's folder. Inventory, oxygen, and the deeds that count for the score. Close the game first.
+= data2\<name>.sav в папке самой игры. Инвентарь, кислород и поступки, идущие в счёт. Сначала закройте игру.
 
 Game screen: inventory, oxygen, and the deeds that count for the score
 = Экран игры: инвентарь, кислород и поступки, идущие в счёт
@@ -69825,8 +69825,8 @@ lure.001 and up from ScummVM's folder for saved games. Groats and everything Die
 Game screen: groats and everything Diermot carries
 = Экран игры: гроты и всё, что несёт Дирмот
 
-NANSTD0.SAV and up from save. Which puzzles are solved, with the play time shown. Close the game first.
-= NANSTD0.SAV и далее из save. Решённые головоломки и время игры для справки. Сначала закройте игру.
+save\NANSTD0.SAV and up in the game's folder. Which puzzles are solved, with the play time shown. Close the game first.
+= save\NANSTD0.SAV и далее в папке самой игры. Решённые головоломки и время игры для справки. Сначала закройте игру.
 
 Game screen: which puzzles are solved, with the play time shown
 = Экран игры: решённые головоломки и время игры для справки
@@ -69837,8 +69837,8 @@ EDMUS.<N> and EDV2_<N>.SAV in the game's folder. Everything Adam carries, with t
 Game screen: everything Adam carries, with the day shown
 = Экран игры: всё, что несёт Адам, а также день для справки
 
-svg from rsrc. The chapter each saved game starts from. Close the game first.
-= svg из rsrc. Глава, с которой начинается каждое сохранение. Сначала закройте игру.
+rsrc\svg in the game's folder. The chapter each saved game starts from. Close the game first.
+= rsrc\svg в папке самой игры. Глава, с которой начинается каждое сохранение. Сначала закройте игру.
 
 Game screen: the chapter each saved game starts from
 = Экран игры: глава, с которой начинается каждое сохранение
@@ -69864,14 +69864,14 @@ PHANTSG.0 to PHANTSG.9 in the game's folder. Everything Adrienne carries. Close 
 Game screen: everything Adrienne carries
 = Экран игры: всё, что несёт Эдриенн
 
-<date>.m4s from save. Solved puzzles, open doors and how far the story is. Close the game first.
-= <date>.m4s из save. Решённые головоломки, открытые двери и ход истории. Сначала закройте игру.
+save\<date>.m4s in the game's folder. Solved puzzles, open doors and how far the story is. Close the game first.
+= save\<date>.m4s в папке самой игры. Решённые головоломки, открытые двери и ход истории. Сначала закройте игру.
 
 Game screen: solved puzzles, open doors and how far the story is
 = Экран игры: решённые головоломки, открытые двери и ход истории
 
-0000.jpeg from save. Everything Ariane has found and carries, and solved puzzles. Close the game first.
-= 0000.jpeg из save. Всё, что Ариана нашла и несёт, и решённые головоломки. Сначала закройте игру.
+save\0000.jpeg in the game's folder. Everything Ariane has found and carries, and solved puzzles. Close the game first.
+= save\0000.jpeg в папке самой игры. Всё, что Ариана нашла и несёт, и решённые головоломки. Сначала закройте игру.
 
 Game screen: everything Ariane has found and carries, and solved puzzles
 = Экран игры: всё, что Ариана нашла и несёт, и решённые головоломки

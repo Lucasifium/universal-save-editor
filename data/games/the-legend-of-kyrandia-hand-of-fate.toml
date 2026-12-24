@@ -13,4 +13,4 @@ rows = [["Chapter", "/Zanthia/Chapter"], ["Spellbook pages", "/Zanthia/Spellbook
 title = "Inventory"
 path = "/Inventory"
 cols = [["Item", "/Item"]]
-names = [["#", "Slot {0}"]]
+names = [["#", "Inventory slot {0}"]]

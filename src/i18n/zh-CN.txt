@@ -69804,14 +69804,14 @@ myst-001.mys and up from ScummVM's folder for saved games. Red and blue pages, t
 Game screen: red and blue pages, the page in hand and the marker switches
 = 游戏画面：红页和蓝页、手中的书页和标记开关
 
-<name>.M3S from SAVEGAME. The books and pages you carry, play time and zip mode. Close the game first.
-= SAVEGAME 中的 <name>.M3S。携带的书和书页、游戏时间和快速移动。请先关闭游戏。
+SAVEGAME\<name>.M3S in the game's folder. The books and pages you carry, play time and zip mode. Close the game first.
+= 游戏自身文件夹中的 SAVEGAME\<name>.M3S。携带的书和书页、游戏时间和快速移动。请先关闭游戏。
 
 Game screen: the books and pages you carry, play time and zip mode
 = 游戏画面：携带的书和书页、游戏时间和快速移动
 
-<name>.sav from data2. Inventory, oxygen, and the deeds that count for the score. Close the game first.
-= data2 中的 <name>.sav。物品栏、氧气和计入分数的行动。请先关闭游戏。
+data2\<name>.sav in the game's folder. Inventory, oxygen, and the deeds that count for the score. Close the game first.
+= 游戏自身文件夹中的 data2\<name>.sav。物品栏、氧气和计入分数的行动。请先关闭游戏。
 
 Game screen: inventory, oxygen, and the deeds that count for the score
 = 游戏画面：物品栏、氧气和计入分数的行动
@@ -69822,8 +69822,8 @@ lure.001 and up from ScummVM's folder for saved games. Groats and everything Die
 Game screen: groats and everything Diermot carries
 = 游戏画面：钱币和迪尔莫特携带的所有物品
 
-NANSTD0.SAV and up from save. Which puzzles are solved, with the play time shown. Close the game first.
-= save 中的 NANSTD0.SAV 及以后。已解开的谜题，并显示游戏时间。请先关闭游戏。
+save\NANSTD0.SAV and up in the game's folder. Which puzzles are solved, with the play time shown. Close the game first.
+= 游戏自身文件夹中的 save\NANSTD0.SAV 及以后。已解开的谜题，并显示游戏时间。请先关闭游戏。
 
 Game screen: which puzzles are solved, with the play time shown
 = 游戏画面：已解开的谜题，并显示游戏时间
@@ -69834,8 +69834,8 @@ EDMUS.<N> and EDV2_<N>.SAV in the game's folder. Everything Adam carries, with t
 Game screen: everything Adam carries, with the day shown
 = 游戏画面：亚当携带的所有物品，并显示天数
 
-svg from rsrc. The chapter each saved game starts from. Close the game first.
-= rsrc 中的 svg。每个存档开始的章节。请先关闭游戏。
+rsrc\svg in the game's folder. The chapter each saved game starts from. Close the game first.
+= 游戏自身文件夹中的 rsrc\svg。每个存档开始的章节。请先关闭游戏。
 
 Game screen: the chapter each saved game starts from
 = 游戏画面：每个存档开始的章节
@@ -69861,14 +69861,14 @@ PHANTSG.0 to PHANTSG.9 in the game's folder. Everything Adrienne carries. Close 
 Game screen: everything Adrienne carries
 = 游戏画面：艾德丽安携带的所有物品
 
-<date>.m4s from save. Solved puzzles, open doors and how far the story is. Close the game first.
-= save 中的 <date>.m4s。已解开的谜题、打开的门和剧情进度。请先关闭游戏。
+save\<date>.m4s in the game's folder. Solved puzzles, open doors and how far the story is. Close the game first.
+= 游戏自身文件夹中的 save\<date>.m4s。已解开的谜题、打开的门和剧情进度。请先关闭游戏。
 
 Game screen: solved puzzles, open doors and how far the story is
 = 游戏画面：已解开的谜题、打开的门和剧情进度
 
-0000.jpeg from save. Everything Ariane has found and carries, and solved puzzles. Close the game first.
-= save 中的 0000.jpeg。阿丽亚娜找到并携带的所有物品和已解开的谜题。请先关闭游戏。
+save\0000.jpeg in the game's folder. Everything Ariane has found and carries, and solved puzzles. Close the game first.
+= 游戏自身文件夹中的 save\0000.jpeg。阿丽亚娜找到并携带的所有物品和已解开的谜题。请先关闭游戏。
 
 Game screen: everything Ariane has found and carries, and solved puzzles
 = 游戏画面：阿丽亚娜找到并携带的所有物品和已解开的谜题

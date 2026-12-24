@@ -3,7 +3,7 @@ tab = "Saves"
 accent = [120, 100, 140]
 kind = "Paris 1313 saves"
 markers = ["/Saves"]
-subtitle = '''svg from rsrc. The chapter each saved game starts from. Close the game first.'''
+subtitle = '''rsrc\svg in the game's folder. The chapter each saved game starts from. Close the game first.'''
 
 [[tables]]
 title = "Saves"

@@ -3,7 +3,7 @@ tab = "Agent 5"
 accent = [80, 130, 190]
 kind = "Buried in Time save"
 markers = ["/Agent 5"]
-subtitle = '''<name>.sav from data2. Inventory, oxygen, and the deeds that count for the score. Close the game first.'''
+subtitle = '''data2\<name>.sav in the game's folder. Inventory, oxygen, and the deeds that count for the score. Close the game first.'''
 tiles = [["Oxygen", "/Agent 5/Oxygen"]]
 
 [[sections]]

@@ -69808,14 +69808,14 @@ myst-001.mys and up from ScummVM's folder for saved games. Red and blue pages, t
 Game screen: red and blue pages, the page in hand and the marker switches
 = Oyun ekranı: kırmızı ve mavi sayfalar, eldeki sayfa ve işaret şalterleri
 
-<name>.M3S from SAVEGAME. The books and pages you carry, play time and zip mode. Close the game first.
-= SAVEGAME klasöründeki <name>.M3S. Taşıdığın kitaplar ve sayfalar, oynama süresi ve hızlı geçiş. Önce oyunu kapatın.
+SAVEGAME\<name>.M3S in the game's folder. The books and pages you carry, play time and zip mode. Close the game first.
+= Oyunun kendi klasöründeki SAVEGAME\<name>.M3S. Taşıdığın kitaplar ve sayfalar, oynama süresi ve hızlı geçiş. Önce oyunu kapatın.
 
 Game screen: the books and pages you carry, play time and zip mode
 = Oyun ekranı: taşıdığın kitaplar ve sayfalar, oynama süresi ve hızlı geçiş
 
-<name>.sav from data2. Inventory, oxygen, and the deeds that count for the score. Close the game first.
-= data2 klasöründeki <name>.sav. Envanter, oksijen ve puana sayılan işler. Önce oyunu kapatın.
+data2\<name>.sav in the game's folder. Inventory, oxygen, and the deeds that count for the score. Close the game first.
+= Oyunun kendi klasöründeki data2\<name>.sav. Envanter, oksijen ve puana sayılan işler. Önce oyunu kapatın.
 
 Game screen: inventory, oxygen, and the deeds that count for the score
 = Oyun ekranı: envanter, oksijen ve puana sayılan işler
@@ -69826,8 +69826,8 @@ lure.001 and up from ScummVM's folder for saved games. Groats and everything Die
 Game screen: groats and everything Diermot carries
 = Oyun ekranı: paralar ve Diermot'un taşıdığı her şey
 
-NANSTD0.SAV and up from save. Which puzzles are solved, with the play time shown. Close the game first.
-= save klasöründeki NANSTD0.SAV ve sonrası. Çözülen bulmacalar; oynama süresi de görünür. Önce oyunu kapatın.
+save\NANSTD0.SAV and up in the game's folder. Which puzzles are solved, with the play time shown. Close the game first.
+= Oyunun kendi klasöründeki save\NANSTD0.SAV ve sonrası. Çözülen bulmacalar; oynama süresi de görünür. Önce oyunu kapatın.
 
 Game screen: which puzzles are solved, with the play time shown
 = Oyun ekranı: çözülen bulmacalar; oynama süresi de görünür
@@ -69838,8 +69838,8 @@ EDMUS.<N> and EDV2_<N>.SAV in the game's folder. Everything Adam carries, with t
 Game screen: everything Adam carries, with the day shown
 = Oyun ekranı: Adam'ın taşıdığı her şey; gün de görünür
 
-svg from rsrc. The chapter each saved game starts from. Close the game first.
-= rsrc klasöründeki svg. Her kayıtlı oyunun başladığı bölüm. Önce oyunu kapatın.
+rsrc\svg in the game's folder. The chapter each saved game starts from. Close the game first.
+= Oyunun kendi klasöründeki rsrc\svg. Her kayıtlı oyunun başladığı bölüm. Önce oyunu kapatın.
 
 Game screen: the chapter each saved game starts from
 = Oyun ekranı: her kayıtlı oyunun başladığı bölüm
@@ -69865,14 +69865,14 @@ PHANTSG.0 to PHANTSG.9 in the game's folder. Everything Adrienne carries. Close 
 Game screen: everything Adrienne carries
 = Oyun ekranı: Adrienne'in taşıdığı her şey
 
-<date>.m4s from save. Solved puzzles, open doors and how far the story is. Close the game first.
-= save klasöründeki <date>.m4s. Çözülen bulmacalar, açık kapılar ve hikâyenin ilerleyişi. Önce oyunu kapatın.
+save\<date>.m4s in the game's folder. Solved puzzles, open doors and how far the story is. Close the game first.
+= Oyunun kendi klasöründeki save\<date>.m4s. Çözülen bulmacalar, açık kapılar ve hikâyenin ilerleyişi. Önce oyunu kapatın.
 
 Game screen: solved puzzles, open doors and how far the story is
 = Oyun ekranı: çözülen bulmacalar, açık kapılar ve hikâyenin ilerleyişi
 
-0000.jpeg from save. Everything Ariane has found and carries, and solved puzzles. Close the game first.
-= save klasöründeki 0000.jpeg. Ariane'ın bulduğu ve taşıdığı her şey, çözülen bulmacalar. Önce oyunu kapatın.
+save\0000.jpeg in the game's folder. Everything Ariane has found and carries, and solved puzzles. Close the game first.
+= Oyunun kendi klasöründeki save\0000.jpeg. Ariane'ın bulduğu ve taşıdığı her şey, çözülen bulmacalar. Önce oyunu kapatın.
 
 Game screen: everything Ariane has found and carries, and solved puzzles
 = Oyun ekranı: Ariane'ın bulduğu ve taşıdığı her şey, çözülen bulmacalar
