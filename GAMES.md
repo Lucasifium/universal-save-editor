@@ -622,7 +622,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Ground Control: Dark Conspiracy | *Squads*: the experience of every squad, from `<mission>.sav`. |
 | Guild of Dungeoneering | *Guild*: glory, and what each hero has done. |
 | Gun | *Colton*: cash, the five skills up to 100, and ammunition for every weapon |
-| Gun Metal | *Campaign*: missions unlocked and the best time of each mission, from `0`. |
+| Gun Metal | *Campaign*: missions unlocked and the best time of each mission, from the numbered files in `data\SavedGames`. |
 | Gunfire Reborn | *Heroes*: Soul Essence and the level of each hero you have unlocked, from `user_1.dat`. |
 | Gungrave G.O.R.E | *Grave*: DNA points, the upgrades, skills and outfits you bought, and your records. |
 
@@ -1045,7 +1045,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Painkiller | *Daniel*: gold, health, armor and ammo, with the weapons and tarot cards he has. Also reads saves of the Black Edition |
 | Painkiller: Overdose | *Belial*: gold for the tarot cards, with weapons and cards shown |
 | Palworld | *World*: each player's level, experience and stat points, and each Pal's level, experience, rank, talents (IVs), souls and up to four passive skills picked by name from a list you can filter (`Level.sav`). Gold, materials, food, ammo and other stacks in every inventory and storage of the world, by name and up to the game's stack size, with a Max crafting materials button. A value the save leaves out because it is at its default, such as a Pal at level 1 or a stat at 0, is added when you change it, and a new level moves the experience to match. A character's moves, equipment and health are kept as they are and left out of the full list of values. A world too big for the free memory on your computer says so and changes nothing. *Player* (`Players\*.sav`): technology points, ancient technology points, Lifmunk effigies and the record counters. |
-| Pariah | *Player*: health, weapon energy cores, ammo and the last unlocked chapter, from `SP_LEVEL, SP_GAME_PROFILE`. |
+| Pariah | *Player*: health, weapon energy cores, ammo and the last unlocked chapter, from `SP_LEVEL` and `SP_GAME_PROFILE`. |
 | Paris 1313: The Mystery of Notre-Dame Cathedral | *Saves*: the chapter each saved game starts from, from `svg`. |
 | Parisian Brasserie Simulator | *Brasserie*: money, customer satisfaction, dish prices and the stored ingredients. |
 | Party Hard | *Progress*: the current level, the score, time and completion of every level, and which characters are open. |
@@ -1623,10 +1623,10 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Wizardry: Bane of the Cosmic Forge | *Party*: experience, gold, hit points, stamina, attributes and spell points of all six |
 | Wobbly Life | *Player*: money, from `SystemPlayer.sav` or the file of a split-screen player. |
 | Wolcen: Lords of Mayhem | *Character*: gold, level, experience, primordial affinity, the four attributes, attribute and passive skill points to spend, the level and experience of each skill, difficulty mode and league, from a character `.json`. Items are in the Tree. |
-| Wolfenstein (2009) | *Player*: gold and ammunition, from `FULL<NN>.SAV, PART<NN>.SAV`. |
+| Wolfenstein (2009) | *Player*: gold and ammunition, from `FULL<NN>.SAV` and `PART<NN>.SAV`. |
 | Wolfenstein 3D | *Player*: lives, health, ammo, keys, weapon, score and difficulty. Opens Spear of Destiny saves too |
-| Wolfenstein: The New Order | *Player*: ammunition and armor, from `checkpoint<N>.dat, mapstart<N>.dat`. |
-| Wolfenstein: The Old Blood | *Player*: ammunition and armor, from `checkpoint<N>.dat, mapstart<N>.dat`. |
+| Wolfenstein: The New Order | *Player*: ammunition and armor, from `checkpoint<N>.dat` and `mapstart<N>.dat`. |
+| Wolfenstein: The Old Blood | *Player*: ammunition and armor, from `checkpoint<N>.dat` and `mapstart<N>.dat`. |
 | Workers & Resources: Soviet Republic | *Republic*: rubles, dollars and the date, from `header.bin` in the save's folder. |
 | Workshop Simulator | *Workshop*: the account balance, total money earned and orders finished. Large saves take a moment to open. |
 | World in Conflict | *Player*: your reinforcement points and tactical aid points, in World in Conflict and Soviet Assault, from `<save name>.WiCSaveGame`. |
