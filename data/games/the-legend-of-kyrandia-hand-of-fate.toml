@@ -1,0 +1,16 @@
+name = "The Legend of Kyrandia: Hand of Fate"
+tab = "Zanthia"
+accent = [190, 100, 60]
+kind = "Hand of Fate save"
+markers = ["/Zanthia"]
+subtitle = '''kyra2-cd.000 and up from ScummVM's folder for saved games. Inventory, spellbook pages and the item in hand. Close the game first.'''
+
+[[sections]]
+title = "Zanthia"
+rows = [["Chapter", "/Zanthia/Chapter"], ["Spellbook pages", "/Zanthia/Spellbook pages"], ["Item in hand", "/Zanthia/Item in hand"]]
+
+[[tables]]
+title = "Inventory"
+path = "/Inventory"
+cols = [["Item", "/Item"]]
+names = [["#", "Slot {0}"]]

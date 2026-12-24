@@ -69732,3 +69732,162 @@ Japanese machine gun ammo
 
 Japanese grenades
 = Japon el bombaları
+
+Item in hand
+= Eldeki eşya
+
+Amulet powers
+= Tılsımın güçleri
+
+Birthstones
+= Doğum taşları
+
+Spellbook pages
+= Büyü kitabının sayfaları
+
+Page in hand
+= Eldeki sayfa
+
+Ship raised
+= Gemi yüzeye çıktı
+
+Clock tower gears open
+= Saat kulesinin dişlileri açık
+
+Marker switches
+= İşaret şalterleri
+
+Zip mode
+= Hızlı geçiş
+
+Oxygen refills
+= Oksijen yedekleri
+
+Walkthrough mode
+= Çözüm modu
+
+Groats
+= Paralar
+
+Solved
+= Çözüldü
+
+Agent 5
+= Ajan 5
+
+KQ1SG.1 to KQ1SG.12 in the game's folder. Score and everything King Graham carries. Close the game first.
+= Oyunun kendi klasöründeki KQ1SG.1–KQ1SG.12. Puan ve Kral Graham'ın taşıdığı her şey. Önce oyunu kapatın.
+
+Game screen: score and everything King Graham carries
+= Oyun ekranı: puan ve Kral Graham'ın taşıdığı her şey
+
+KQ2SG.1 to KQ2SG.12 in the game's folder. Score and everything King Graham carries. Close the game first.
+= Oyunun kendi klasöründeki KQ2SG.1–KQ2SG.12. Puan ve Kral Graham'ın taşıdığı her şey. Önce oyunu kapatın.
+
+KQ4SG.000 and up in the game's folder. Score and everything Rosella carries. Close the game first.
+= Oyunun kendi klasöründeki KQ4SG.000 ve sonrası. Puan ve Rosella'nın taşıdığı her şey. Önce oyunu kapatın.
+
+Game screen: score and everything Rosella carries
+= Oyun ekranı: puan ve Rosella'nın taşıdığı her şey
+
+kyra1-cd.000 and up from ScummVM's folder for saved games. Inventory, birthstones, the item in hand and the amulet's powers. Close the game first.
+= ScummVM'in kayıt klasöründeki kyra1-cd.000 ve sonrası. Envanter, doğum taşları, eldeki eşya ve tılsımın güçleri. Önce oyunu kapatın.
+
+Game screen: inventory, birthstones, the item in hand and the amulet's powers
+= Oyun ekranı: envanter, doğum taşları, eldeki eşya ve tılsımın güçleri
+
+kyra2-cd.000 and up from ScummVM's folder for saved games. Inventory, spellbook pages and the item in hand. Close the game first.
+= ScummVM'in kayıt klasöründeki kyra2-cd.000 ve sonrası. Envanter, büyü kitabının sayfaları ve eldeki eşya. Önce oyunu kapatın.
+
+Game screen: inventory, spellbook pages and the item in hand
+= Oyun ekranı: envanter, büyü kitabının sayfaları ve eldeki eşya
+
+myst-001.mys and up from ScummVM's folder for saved games. Red and blue pages, the page in hand and the marker switches. Close the game first.
+= ScummVM'in kayıt klasöründeki myst-001.mys ve sonrası. Kırmızı ve mavi sayfalar, eldeki sayfa ve işaret şalterleri. Önce oyunu kapatın.
+
+Game screen: red and blue pages, the page in hand and the marker switches
+= Oyun ekranı: kırmızı ve mavi sayfalar, eldeki sayfa ve işaret şalterleri
+
+<name>.M3S from SAVEGAME. The books and pages you carry, play time and zip mode. Close the game first.
+= SAVEGAME klasöründeki <name>.M3S. Taşıdığın kitaplar ve sayfalar, oynama süresi ve hızlı geçiş. Önce oyunu kapatın.
+
+Game screen: the books and pages you carry, play time and zip mode
+= Oyun ekranı: taşıdığın kitaplar ve sayfalar, oynama süresi ve hızlı geçiş
+
+<name>.sav from data2. Inventory, oxygen, and the deeds that count for the score. Close the game first.
+= data2 klasöründeki <name>.sav. Envanter, oksijen ve puana sayılan işler. Önce oyunu kapatın.
+
+Game screen: inventory, oxygen, and the deeds that count for the score
+= Oyun ekranı: envanter, oksijen ve puana sayılan işler
+
+lure.001 and up from ScummVM's folder for saved games. Groats and everything Diermot carries. Close the game first.
+= ScummVM'in kayıt klasöründeki lure.001 ve sonrası. Paralar ve Diermot'un taşıdığı her şey. Önce oyunu kapatın.
+
+Game screen: groats and everything Diermot carries
+= Oyun ekranı: paralar ve Diermot'un taşıdığı her şey
+
+NANSTD0.SAV and up from save. Which puzzles are solved, with the play time shown. Close the game first.
+= save klasöründeki NANSTD0.SAV ve sonrası. Çözülen bulmacalar; oynama süresi de görünür. Önce oyunu kapatın.
+
+Game screen: which puzzles are solved, with the play time shown
+= Oyun ekranı: çözülen bulmacalar; oynama süresi de görünür
+
+EDMUS.<N> and EDV2_<N>.SAV in the game's folder. Everything Adam carries, with the day shown. Close the game first.
+= Oyunun kendi klasöründeki EDMUS.<N> ve EDV2_<N>.SAV. Adam'ın taşıdığı her şey; gün de görünür. Önce oyunu kapatın.
+
+Game screen: everything Adam carries, with the day shown
+= Oyun ekranı: Adam'ın taşıdığı her şey; gün de görünür
+
+svg from rsrc. The chapter each saved game starts from. Close the game first.
+= rsrc klasöründeki svg. Her kayıtlı oyunun başladığı bölüm. Önce oyunu kapatın.
+
+Game screen: the chapter each saved game starts from
+= Oyun ekranı: her kayıtlı oyunun başladığı bölüm
+
+phantasmagoria2.000 and up from ScummVM's folder for saved games. Everything Curtis carries. Close the game first.
+= ScummVM'in kayıt klasöründeki phantasmagoria2.000 ve sonrası. Curtis'in taşıdığı her şey. Önce oyunu kapatın.
+
+Game screen: everything Curtis carries
+= Oyun ekranı: Curtis'in taşıdığı her şey
+
+Autosave.sav and Chapter<N>.sav from %LOCALAPPDATA%\Maize\Saved\SaveGames. The chapter and the items you carry. Close the game first.
+= %LOCALAPPDATA%\Maize\Saved\SaveGames klasöründeki Autosave.sav ve Chapter<N>.sav. Bölüm ve taşıdığın eşyalar. Önce oyunu kapatın.
+
+Game screen: the chapter and the items you carry
+= Oyun ekranı: bölüm ve taşıdığın eşyalar
+
+Only {0} things can be carried at once
+= Aynı anda yalnızca {0} eşya taşınabilir
+
+PHANTSG.0 to PHANTSG.9 in the game's folder. Everything Adrienne carries. Close the game first.
+= Oyunun kendi klasöründeki PHANTSG.0–PHANTSG.9. Adrienne'in taşıdığı her şey. Önce oyunu kapatın.
+
+Game screen: everything Adrienne carries
+= Oyun ekranı: Adrienne'in taşıdığı her şey
+
+<date>.m4s from save. Solved puzzles, open doors and how far the story is. Close the game first.
+= save klasöründeki <date>.m4s. Çözülen bulmacalar, açık kapılar ve hikâyenin ilerleyişi. Önce oyunu kapatın.
+
+Game screen: solved puzzles, open doors and how far the story is
+= Oyun ekranı: çözülen bulmacalar, açık kapılar ve hikâyenin ilerleyişi
+
+0000.jpeg from save. Everything Ariane has found and carries, and solved puzzles. Close the game first.
+= save klasöründeki 0000.jpeg. Ariane'ın bulduğu ve taşıdığı her şey, çözülen bulmacalar. Önce oyunu kapatın.
+
+Game screen: everything Ariane has found and carries, and solved puzzles
+= Oyun ekranı: Ariane'ın bulduğu ve taşıdığı her şey, çözülen bulmacalar
+
+Brandon
+= Brandon
+
+Diermot
+= Diermot
+
+Zanthia
+= Zanthia
+
+{0}
+= {0}
+
+Game screen: bonus points, state of puzzles and items
+= Oyun ekranı: bonus puanları, bulmacaların ve eşyaların durumu

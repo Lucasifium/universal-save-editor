@@ -1,0 +1,16 @@
+name = "Journey to the Center of the Earth"
+tab = "Ariane"
+accent = [150, 100, 60]
+kind = "Journey to the Center of the Earth save"
+markers = ["/Items"]
+subtitle = '''0000.jpeg from save. Everything Ariane has found and carries, and solved puzzles. Close the game first.'''
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [["Carried", "/Carried"]]
+
+[[tables]]
+title = "Puzzles"
+path = "/Puzzles"
+cols = [["Solved", "/Solved"]]

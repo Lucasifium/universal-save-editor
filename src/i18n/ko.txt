@@ -69701,3 +69701,162 @@ Japanese machine gun ammo
 
 Japanese grenades
 = 일본군 수류탄
+
+Item in hand
+= 손에 든 물건
+
+Amulet powers
+= 부적의 힘
+
+Birthstones
+= 탄생석
+
+Spellbook pages
+= 마법책의 쪽
+
+Page in hand
+= 손에 든 페이지
+
+Ship raised
+= 배를 띄움
+
+Clock tower gears open
+= 시계탑 톱니바퀴 열림
+
+Marker switches
+= 표지 스위치
+
+Zip mode
+= 빠른 이동
+
+Oxygen refills
+= 산소 보충
+
+Walkthrough mode
+= 공략 모드
+
+Groats
+= 돈
+
+Solved
+= 해결함
+
+Agent 5
+= 에이전트 5
+
+KQ1SG.1 to KQ1SG.12 in the game's folder. Score and everything King Graham carries. Close the game first.
+= 게임 폴더에 있는 KQ1SG.1~KQ1SG.12. 점수와 그레이엄 왕의 모든 소지품. 먼저 게임을 종료하세요.
+
+Game screen: score and everything King Graham carries
+= 게임 화면: 점수와 그레이엄 왕의 모든 소지품
+
+KQ2SG.1 to KQ2SG.12 in the game's folder. Score and everything King Graham carries. Close the game first.
+= 게임 폴더에 있는 KQ2SG.1~KQ2SG.12. 점수와 그레이엄 왕의 모든 소지품. 먼저 게임을 종료하세요.
+
+KQ4SG.000 and up in the game's folder. Score and everything Rosella carries. Close the game first.
+= 게임 폴더에 있는 KQ4SG.000 이후. 점수와 로젤라의 모든 소지품. 먼저 게임을 종료하세요.
+
+Game screen: score and everything Rosella carries
+= 게임 화면: 점수와 로젤라의 모든 소지품
+
+kyra1-cd.000 and up from ScummVM's folder for saved games. Inventory, birthstones, the item in hand and the amulet's powers. Close the game first.
+= ScummVM 저장 폴더에 있는 kyra1-cd.000 이후. 소지품, 탄생석, 손에 든 물건, 부적의 힘. 먼저 게임을 종료하세요.
+
+Game screen: inventory, birthstones, the item in hand and the amulet's powers
+= 게임 화면: 소지품, 탄생석, 손에 든 물건, 부적의 힘
+
+kyra2-cd.000 and up from ScummVM's folder for saved games. Inventory, spellbook pages and the item in hand. Close the game first.
+= ScummVM 저장 폴더에 있는 kyra2-cd.000 이후. 소지품, 마법책의 쪽, 손에 든 물건. 먼저 게임을 종료하세요.
+
+Game screen: inventory, spellbook pages and the item in hand
+= 게임 화면: 소지품, 마법책의 쪽, 손에 든 물건
+
+myst-001.mys and up from ScummVM's folder for saved games. Red and blue pages, the page in hand and the marker switches. Close the game first.
+= ScummVM 저장 폴더에 있는 myst-001.mys 이후. 빨간 페이지와 파란 페이지, 손에 든 페이지, 표지 스위치. 먼저 게임을 종료하세요.
+
+Game screen: red and blue pages, the page in hand and the marker switches
+= 게임 화면: 빨간 페이지와 파란 페이지, 손에 든 페이지, 표지 스위치
+
+<name>.M3S from SAVEGAME. The books and pages you carry, play time and zip mode. Close the game first.
+= SAVEGAME의 <name>.M3S. 가지고 있는 책과 페이지, 플레이 시간, 빠른 이동. 먼저 게임을 종료하세요.
+
+Game screen: the books and pages you carry, play time and zip mode
+= 게임 화면: 가지고 있는 책과 페이지, 플레이 시간, 빠른 이동
+
+<name>.sav from data2. Inventory, oxygen, and the deeds that count for the score. Close the game first.
+= data2의 <name>.sav. 소지품, 산소, 점수에 들어가는 행동. 먼저 게임을 종료하세요.
+
+Game screen: inventory, oxygen, and the deeds that count for the score
+= 게임 화면: 소지품, 산소, 점수에 들어가는 행동
+
+lure.001 and up from ScummVM's folder for saved games. Groats and everything Diermot carries. Close the game first.
+= ScummVM 저장 폴더에 있는 lure.001 이후. 돈과 디어못의 모든 소지품. 먼저 게임을 종료하세요.
+
+Game screen: groats and everything Diermot carries
+= 게임 화면: 돈과 디어못의 모든 소지품
+
+NANSTD0.SAV and up from save. Which puzzles are solved, with the play time shown. Close the game first.
+= save의 NANSTD0.SAV 이후. 해결한 퍼즐(플레이 시간도 표시). 먼저 게임을 종료하세요.
+
+Game screen: which puzzles are solved, with the play time shown
+= 게임 화면: 해결한 퍼즐(플레이 시간도 표시)
+
+EDMUS.<N> and EDV2_<N>.SAV in the game's folder. Everything Adam carries, with the day shown. Close the game first.
+= 게임 폴더에 있는 EDMUS.<N> 및 EDV2_<N>.SAV. 아담의 모든 소지품(날짜도 표시). 먼저 게임을 종료하세요.
+
+Game screen: everything Adam carries, with the day shown
+= 게임 화면: 아담의 모든 소지품(날짜도 표시)
+
+svg from rsrc. The chapter each saved game starts from. Close the game first.
+= rsrc의 svg. 저장된 게임마다 시작하는 챕터. 먼저 게임을 종료하세요.
+
+Game screen: the chapter each saved game starts from
+= 게임 화면: 저장된 게임마다 시작하는 챕터
+
+phantasmagoria2.000 and up from ScummVM's folder for saved games. Everything Curtis carries. Close the game first.
+= ScummVM 저장 폴더에 있는 phantasmagoria2.000 이후. 커티스의 모든 소지품. 먼저 게임을 종료하세요.
+
+Game screen: everything Curtis carries
+= 게임 화면: 커티스의 모든 소지품
+
+Autosave.sav and Chapter<N>.sav from %LOCALAPPDATA%\Maize\Saved\SaveGames. The chapter and the items you carry. Close the game first.
+= %LOCALAPPDATA%\Maize\Saved\SaveGames의 Autosave.sav 및 Chapter<N>.sav. 챕터와 가지고 있는 물건. 먼저 게임을 종료하세요.
+
+Game screen: the chapter and the items you carry
+= 게임 화면: 챕터와 가지고 있는 물건
+
+Only {0} things can be carried at once
+= 한 번에 {0}개까지만 가지고 다닐 수 있습니다
+
+PHANTSG.0 to PHANTSG.9 in the game's folder. Everything Adrienne carries. Close the game first.
+= 게임 폴더에 있는 PHANTSG.0~PHANTSG.9. 에이드리언의 모든 소지품. 먼저 게임을 종료하세요.
+
+Game screen: everything Adrienne carries
+= 게임 화면: 에이드리언의 모든 소지품
+
+<date>.m4s from save. Solved puzzles, open doors and how far the story is. Close the game first.
+= save의 <date>.m4s. 해결한 퍼즐, 열린 문, 이야기 진행 상황. 먼저 게임을 종료하세요.
+
+Game screen: solved puzzles, open doors and how far the story is
+= 게임 화면: 해결한 퍼즐, 열린 문, 이야기 진행 상황
+
+0000.jpeg from save. Everything Ariane has found and carries, and solved puzzles. Close the game first.
+= save의 0000.jpeg. 아리안이 찾은 물건과 소지품, 해결한 퍼즐. 먼저 게임을 종료하세요.
+
+Game screen: everything Ariane has found and carries, and solved puzzles
+= 게임 화면: 아리안이 찾은 물건과 소지품, 해결한 퍼즐
+
+Brandon
+= Brandon
+
+Diermot
+= Diermot
+
+Zanthia
+= Zanthia
+
+{0}
+= {0}
+
+Game screen: bonus points, state of puzzles and items
+= 게임 화면: 보너스 포인트, 퍼즐과 아이템 상태

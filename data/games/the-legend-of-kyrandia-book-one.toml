@@ -1,0 +1,27 @@
+name = "The Legend of Kyrandia: Book One"
+tab = "Brandon"
+accent = [80, 140, 80]
+kind = "Kyrandia save"
+markers = ["/Brandon"]
+subtitle = '''kyra1-cd.000 and up from ScummVM's folder for saved games. Inventory, birthstones, the item in hand and the amulet's powers. Close the game first.'''
+
+[[sections]]
+title = "Brandon"
+rows = [["Item in hand", "/Brandon/Item in hand"], ["Poisoned", "/Brandon/Poisoned"], ["Amulet", "/Brandon/Amulet"]]
+
+[[tables]]
+title = "Inventory"
+path = "/Inventory"
+cols = [["Item", "/Item"]]
+names = [["#", "Slot {0}"]]
+
+[[tables]]
+title = "Amulet powers"
+path = "/Amulet powers"
+cols = [["Owned", "/Owned"]]
+
+[[tables]]
+title = "Birthstones"
+path = "/Birthstones"
+cols = [["Item", "/Item"]]
+names = [["#", "{0}"]]

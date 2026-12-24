@@ -491,6 +491,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [CnC_Renegade (Command & Conquer: Renegade save layout, read for facts)](https://github.com/electronicarts/CnC_Renegade) | Electronic Arts | GPL-3.0 |
 | [ScummVM Blade Runner engine (Blade Runner save layout)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
 | [ScummVM Wintermute, SAGA, Sky and SCI engines (order of the saved values, script variables and objects of Barrow Hill: The Dark Path, I Have No Mouth, and I Must Scream, Inherit the Earth, Beneath a Steel Sky and Gabriel Knight 1 and 2)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
+| [ScummVM adventure engines (save layouts and item names of King's Quest, The Legend of Kyrandia, Myst, Myst III, Buried in Time, Lure of the Temptress, Nancy Drew, Lost Eden and Phantasmagoria: A Puzzle of Flesh)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
+| [sci-scripts (Phantasmagoria save layout and order of the items, read for facts)](https://github.com/sluicebox/sci-scripts) | sluicebox | no licence, facts only |
 | [Medieval-Dynasty-Save-Editor (Medieval Dynasty item names and save layout)](https://github.com/sopleb/Medieval-Dynasty-Save-Editor) | sopleb | MIT |
 | [SPT-AKI-Profile-Editor (Single Player Tarkov hideout stations and their levels)](https://github.com/SkiTles55/SPT-AKI-Profile-Editor) | Dmitry Khudyakov (SkiTles55) | MIT |
 | [TR-SaveMaster (save layout of the first five Tomb Raider games, read for facts)](https://github.com/JulianOzelRose/TR-SaveMaster) | JulianOzelRose | no licence, facts only |

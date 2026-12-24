@@ -1,0 +1,12 @@
+name = "Lost Eden"
+tab = "Adam"
+accent = [90, 140, 60]
+kind = "Lost Eden save"
+markers = ["/Game/Day"]
+subtitle = '''EDMUS.<N> and EDV2_<N>.SAV in the game's folder. Everything Adam carries, with the day shown. Close the game first.'''
+tiles = [["Day", "/Game/Day"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [["Carried", "/Carried"]]

@@ -1,0 +1,12 @@
+name = "Nancy Drew: Stay Tuned for Danger"
+tab = "Puzzles"
+accent = [60, 110, 160]
+kind = "Nancy Drew save"
+markers = ["/Game/=?Title=Stay Tuned For Danger"]
+subtitle = '''NANSTD0.SAV and up from save. Which puzzles are solved, with the play time shown. Close the game first.'''
+tiles = [["Play time (seconds)", "/Game/Play time (seconds)"]]
+
+[[tables]]
+title = "Puzzles"
+path = "/Puzzles"
+cols = [["Solved", "/Solved"]]

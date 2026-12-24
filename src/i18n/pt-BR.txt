@@ -69734,3 +69734,162 @@ Japanese machine gun ammo
 
 Japanese grenades
 = Granadas japonesas
+
+Item in hand
+= Item na mão
+
+Amulet powers
+= Poderes do amuleto
+
+Birthstones
+= Pedras de nascimento
+
+Spellbook pages
+= Páginas do livro de feitiços
+
+Page in hand
+= Página na mão
+
+Ship raised
+= Navio erguido
+
+Clock tower gears open
+= Engrenagens da torre do relógio abertas
+
+Marker switches
+= Interruptores marcadores
+
+Zip mode
+= Modo rápido
+
+Oxygen refills
+= Recargas de oxigênio
+
+Walkthrough mode
+= Modo guiado
+
+Groats
+= Moedas
+
+Solved
+= Resolvido
+
+Agent 5
+= Agente 5
+
+KQ1SG.1 to KQ1SG.12 in the game's folder. Score and everything King Graham carries. Close the game first.
+= KQ1SG.1 a KQ1SG.12 na pasta do jogo. Pontuação e tudo o que o rei Graham carrega. Feche o jogo primeiro.
+
+Game screen: score and everything King Graham carries
+= Tela do jogo: pontuação e tudo o que o rei Graham carrega
+
+KQ2SG.1 to KQ2SG.12 in the game's folder. Score and everything King Graham carries. Close the game first.
+= KQ2SG.1 a KQ2SG.12 na pasta do jogo. Pontuação e tudo o que o rei Graham carrega. Feche o jogo primeiro.
+
+KQ4SG.000 and up in the game's folder. Score and everything Rosella carries. Close the game first.
+= KQ4SG.000 em diante na pasta do jogo. Pontuação e tudo o que Rosella carrega. Feche o jogo primeiro.
+
+Game screen: score and everything Rosella carries
+= Tela do jogo: pontuação e tudo o que Rosella carrega
+
+kyra1-cd.000 and up from ScummVM's folder for saved games. Inventory, birthstones, the item in hand and the amulet's powers. Close the game first.
+= kyra1-cd.000 em diante da pasta de jogos salvos do ScummVM. Inventário, pedras de nascimento, o item na mão e os poderes do amuleto. Feche o jogo primeiro.
+
+Game screen: inventory, birthstones, the item in hand and the amulet's powers
+= Tela do jogo: inventário, pedras de nascimento, o item na mão e os poderes do amuleto
+
+kyra2-cd.000 and up from ScummVM's folder for saved games. Inventory, spellbook pages and the item in hand. Close the game first.
+= kyra2-cd.000 em diante da pasta de jogos salvos do ScummVM. Inventário, páginas do livro de feitiços e o item na mão. Feche o jogo primeiro.
+
+Game screen: inventory, spellbook pages and the item in hand
+= Tela do jogo: inventário, páginas do livro de feitiços e o item na mão
+
+myst-001.mys and up from ScummVM's folder for saved games. Red and blue pages, the page in hand and the marker switches. Close the game first.
+= myst-001.mys em diante da pasta de jogos salvos do ScummVM. Páginas vermelhas e azuis, a página na mão e os interruptores marcadores. Feche o jogo primeiro.
+
+Game screen: red and blue pages, the page in hand and the marker switches
+= Tela do jogo: páginas vermelhas e azuis, a página na mão e os interruptores marcadores
+
+<name>.M3S from SAVEGAME. The books and pages you carry, play time and zip mode. Close the game first.
+= <name>.M3S de SAVEGAME. Os livros e páginas que você carrega, tempo de jogo e modo rápido. Feche o jogo primeiro.
+
+Game screen: the books and pages you carry, play time and zip mode
+= Tela do jogo: os livros e páginas que você carrega, tempo de jogo e modo rápido
+
+<name>.sav from data2. Inventory, oxygen, and the deeds that count for the score. Close the game first.
+= <name>.sav de data2. Inventário, oxigênio e as ações que contam para a pontuação. Feche o jogo primeiro.
+
+Game screen: inventory, oxygen, and the deeds that count for the score
+= Tela do jogo: inventário, oxigênio e as ações que contam para a pontuação
+
+lure.001 and up from ScummVM's folder for saved games. Groats and everything Diermot carries. Close the game first.
+= lure.001 em diante da pasta de jogos salvos do ScummVM. Moedas e tudo o que Diermot carrega. Feche o jogo primeiro.
+
+Game screen: groats and everything Diermot carries
+= Tela do jogo: moedas e tudo o que Diermot carrega
+
+NANSTD0.SAV and up from save. Which puzzles are solved, with the play time shown. Close the game first.
+= NANSTD0.SAV em diante de save. Quais enigmas estão resolvidos, com o tempo de jogo à vista. Feche o jogo primeiro.
+
+Game screen: which puzzles are solved, with the play time shown
+= Tela do jogo: quais enigmas estão resolvidos, com o tempo de jogo à vista
+
+EDMUS.<N> and EDV2_<N>.SAV in the game's folder. Everything Adam carries, with the day shown. Close the game first.
+= EDMUS.<N> e EDV2_<N>.SAV na pasta do jogo. Tudo o que Adam carrega, com o dia à vista. Feche o jogo primeiro.
+
+Game screen: everything Adam carries, with the day shown
+= Tela do jogo: tudo o que Adam carrega, com o dia à vista
+
+svg from rsrc. The chapter each saved game starts from. Close the game first.
+= svg de rsrc. O capítulo em que cada jogo salvo começa. Feche o jogo primeiro.
+
+Game screen: the chapter each saved game starts from
+= Tela do jogo: o capítulo em que cada jogo salvo começa
+
+phantasmagoria2.000 and up from ScummVM's folder for saved games. Everything Curtis carries. Close the game first.
+= phantasmagoria2.000 em diante da pasta de jogos salvos do ScummVM. Tudo o que Curtis carrega. Feche o jogo primeiro.
+
+Game screen: everything Curtis carries
+= Tela do jogo: tudo o que Curtis carrega
+
+Autosave.sav and Chapter<N>.sav from %LOCALAPPDATA%\Maize\Saved\SaveGames. The chapter and the items you carry. Close the game first.
+= Autosave.sav e Chapter<N>.sav de %LOCALAPPDATA%\Maize\Saved\SaveGames. O capítulo e os itens que você carrega. Feche o jogo primeiro.
+
+Game screen: the chapter and the items you carry
+= Tela do jogo: o capítulo e os itens que você carrega
+
+Only {0} things can be carried at once
+= Só dá para carregar {0} coisas de uma vez
+
+PHANTSG.0 to PHANTSG.9 in the game's folder. Everything Adrienne carries. Close the game first.
+= PHANTSG.0 a PHANTSG.9 na pasta do jogo. Tudo o que Adrienne carrega. Feche o jogo primeiro.
+
+Game screen: everything Adrienne carries
+= Tela do jogo: tudo o que Adrienne carrega
+
+<date>.m4s from save. Solved puzzles, open doors and how far the story is. Close the game first.
+= <date>.m4s de save. Enigmas resolvidos, portas abertas e o andamento da história. Feche o jogo primeiro.
+
+Game screen: solved puzzles, open doors and how far the story is
+= Tela do jogo: enigmas resolvidos, portas abertas e o andamento da história
+
+0000.jpeg from save. Everything Ariane has found and carries, and solved puzzles. Close the game first.
+= 0000.jpeg de save. Tudo o que Ariane encontrou e carrega, e enigmas resolvidos. Feche o jogo primeiro.
+
+Game screen: everything Ariane has found and carries, and solved puzzles
+= Tela do jogo: tudo o que Ariane encontrou e carrega, e enigmas resolvidos
+
+Brandon
+= Brandon
+
+Diermot
+= Diermot
+
+Zanthia
+= Zanthia
+
+{0}
+= {0}
+
+Game screen: bonus points, state of puzzles and items
+= Tela do jogo: pontos de bônus, estado dos quebra-cabeças e itens

@@ -791,6 +791,22 @@ pub mod fear3;
 pub mod wolfenstein_2009;
 pub mod wolfenstein_order;
 pub mod requiem;
+pub mod buried_in_time;
+pub mod journey_earth;
+pub mod kyrandia;
+pub mod kyrandia_items;
+pub mod lost_eden;
+pub mod lure;
+pub mod maize;
+pub mod myst;
+pub mod myst3;
+pub mod myst4;
+pub mod nancy_drew;
+pub mod paris_1313;
+pub mod phantasmagoria;
+pub mod phantasmagoria2;
+pub mod sierra_agi;
+pub mod sierra_sci0;
 pub mod yuppie;
 pub mod re6;
 pub mod mirror_of_fate;
@@ -1089,8 +1105,8 @@ fn car_dealer_texts(t: TreeDoc) -> TreeDoc {
 /// Tells whether a file is of one format, and reads it.
 type Format = (fn(&[u8]) -> bool, fn(&[u8]) -> Result<TreeDoc, String>);
 
-/// Point-and-click adventures.
-const ADVENTURES: [Format; 11] = [
+/// Point-and-click and text adventures.
+const ADVENTURES: &[Format] = &[
     (sci_save::looks, sci_save::parse),
     (wintermute::looks, wintermute::parse),
     (kheops::looks, kheops::parse),
@@ -1102,6 +1118,21 @@ const ADVENTURES: [Format; 11] = [
     (inherit_earth::looks, inherit_earth::parse),
     (dracula_origin::looks, dracula_origin::parse),
     (scummvm_adventures::looks, scummvm_adventures::parse),
+    (buried_in_time::looks, buried_in_time::parse),
+    (journey_earth::looks, journey_earth::parse),
+    (kyrandia::looks, kyrandia::parse),
+    (lost_eden::looks, lost_eden::parse),
+    (lure::looks, lure::parse),
+    (maize::looks, maize::parse),
+    (myst::looks, myst::parse),
+    (myst3::looks, myst3::parse),
+    (myst4::looks, myst4::parse),
+    (nancy_drew::looks, nancy_drew::parse),
+    (paris_1313::looks, paris_1313::parse),
+    (phantasmagoria::looks, phantasmagoria::parse),
+    (phantasmagoria2::looks, phantasmagoria2::parse),
+    (sierra_agi::looks, sierra_agi::parse),
+    (sierra_sci0::looks, sierra_sci0::parse),
 ];
 
 /// Strategy games, space sims and role-playing games of the nineties and after.
@@ -2231,7 +2262,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             }
         }
     }
-    for (looks, parse) in CLASSICS.into_iter().chain(ADVENTURES) {
+    for (looks, parse) in CLASSICS.into_iter().chain(ADVENTURES.iter().copied()) {
         if looks(d) {
             if let Ok(t) = parse(d) {
                 return Some(t);

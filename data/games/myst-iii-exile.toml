@@ -1,0 +1,15 @@
+name = "Myst III: Exile"
+tab = "Items"
+accent = [160, 110, 70]
+kind = "Myst III save"
+markers = ["/Game/Zip mode"]
+subtitle = '''<name>.M3S from SAVEGAME. The books and pages you carry, play time and zip mode. Close the game first.'''
+
+[[sections]]
+title = "Game"
+rows = [["Play time (seconds)", "/Game/Play time (seconds)"], ["Zip mode", "/Game/Zip mode"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [["Carried", "/Carried"]]

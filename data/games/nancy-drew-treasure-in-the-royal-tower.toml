@@ -1,0 +1,12 @@
+name = "Nancy Drew: Treasure in the Royal Tower"
+tab = "Puzzles"
+accent = [110, 90, 160]
+kind = "Nancy Drew save"
+markers = ["/Game/=?Title=Royal Tower"]
+subtitle = '''NANSTD0.SAV and up from save. Which puzzles are solved, with the play time shown. Close the game first.'''
+tiles = [["Play time (seconds)", "/Game/Play time (seconds)"]]
+
+[[tables]]
+title = "Puzzles"
+path = "/Puzzles"
+cols = [["Solved", "/Solved"]]

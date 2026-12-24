@@ -1,0 +1,21 @@
+name = "The Journeyman Project 2: Buried in Time"
+tab = "Agent 5"
+accent = [80, 130, 190]
+kind = "Buried in Time save"
+markers = ["/Agent 5"]
+subtitle = '''<name>.sav from data2. Inventory, oxygen, and the deeds that count for the score. Close the game first.'''
+tiles = [["Oxygen", "/Agent 5/Oxygen"]]
+
+[[sections]]
+title = "Agent 5"
+rows = [["Place", "/Agent 5/Place"], ["Oxygen", "/Agent 5/Oxygen"], ["Oxygen refills", "/Agent 5/Oxygen refills"], ["Walkthrough mode", "/Agent 5/Walkthrough mode"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [["Carried", "/Carried"]]
+
+[[tables]]
+title = "Score"
+path = "/Score"
+cols = [["Done", "/Done"]]

@@ -1,0 +1,25 @@
+name = "Myst IV: Revelation"
+tab = "Puzzles"
+accent = [80, 120, 110]
+kind = "Myst IV save"
+markers = ["/Puzzles"]
+subtitle = '''<date>.m4s from save. Solved puzzles, open doors and how far the story is. Close the game first.'''
+
+[[sections]]
+title = "Game"
+rows = [["Name", "/Game/Name"], ["Age", "/Game/Age"]]
+
+[[tables]]
+title = "Story"
+path = "/Story"
+cols = [["Done", "/Done"]]
+
+[[tables]]
+title = "Puzzles"
+path = "/Puzzles"
+cols = [["Solved", "/Solved"]]
+
+[[tables]]
+title = "Doors"
+path = "/Doors"
+cols = [["Open", "/Open"]]

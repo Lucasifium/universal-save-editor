@@ -1,5 +1,5 @@
 //! Saves of Kheops Studio's adventure games (ECHO: Secrets of the Lost Cavern, Cleopatra: Riddle
-//! of the Tomb, Dracula 3: The Path of the Dragon). A picture of the scene is followed by the
+//! of the Tomb, Nostradamus: The Last Prophecy, Dracula 3: The Path of the Dragon). A picture of the scene is followed by the
 //! variables of the game's scripts, each with its name: numbers, texts and tables. The names are
 //! the game's own, in French.
 
@@ -19,9 +19,11 @@ struct Game {
     top: &'static [(&'static str, &'static str, i64)],
 }
 
-const GAMES: [Game; 3] = [
+const GAMES: [Game; 4] = [
     Game { kind: "ECHO save", sign: "nNiveauTorcheM", top: &[("Moves", "nDeplacements", 99_999)] },
     Game { kind: "Cleopatra save", sign: "aPapyrusCount", top: &[("Papyri", "aPapyrusCount", 0)] },
+    // The game's list of 80 bonuses adds up to 370 points.
+    Game { kind: "Nostradamus save", sign: "nTiroirBureauNostradamus", top: &[("Bonus points", "nBonus", 370)] },
     Game { kind: "Dracula 3 save", sign: "DocumentCounter", top: &[("Documents", "DocumentCounter", 0), ("DiceGamesWon", "JeuxBohemienne_nJeuDeDesPartiesGagnees", 99)] },
 ];
 

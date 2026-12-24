@@ -1,0 +1,20 @@
+name = "Myst"
+tab = "Pages"
+accent = [70, 110, 150]
+kind = "Myst save"
+markers = ["/Island"]
+subtitle = '''myst-001.mys and up from ScummVM's folder for saved games. Red and blue pages, the page in hand and the marker switches. Close the game first.'''
+
+[[sections]]
+title = "Island"
+rows = [["Age", "/Island/Age"], ["Page in hand", "/Island/Page in hand"], ["Ship raised", "/Island/Ship raised"], ["Clock tower gears open", "/Island/Clock tower gears open"]]
+
+[[tables]]
+title = "Pages"
+path = "/Pages"
+cols = [["Red", "/Red"], ["Blue", "/Blue"]]
+
+[[tables]]
+title = "Marker switches"
+path = "/Marker switches"
+cols = [["On", "/On"]]

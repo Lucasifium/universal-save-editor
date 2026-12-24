@@ -1,0 +1,16 @@
+name = "King's Quest"
+tab = "Graham"
+accent = [70, 150, 90]
+kind = "Sierra AGI save"
+markers = ["/Game/=?Id=KQ1"]
+subtitle = '''KQ1SG.1 to KQ1SG.12 in the game's folder. Score and everything King Graham carries. Close the game first.'''
+tiles = [["Score", "/Game/Score"]]
+
+[[sections]]
+title = "Game"
+rows = [["Score", "/Game/Score"], ["Highest score", "/Game/Highest score"], ["Room", "/Game/Room"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [["Carried", "/Carried"]]

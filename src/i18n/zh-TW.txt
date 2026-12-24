@@ -69729,3 +69729,162 @@ Japanese machine gun ammo
 
 Japanese grenades
 = 日軍手榴彈
+
+Item in hand
+= 手中的物品
+
+Amulet powers
+= 護身符的力量
+
+Birthstones
+= 誕生石
+
+Spellbook pages
+= 魔法書頁數
+
+Page in hand
+= 手中的書頁
+
+Ship raised
+= 船已升起
+
+Clock tower gears open
+= 鐘樓齒輪已打開
+
+Marker switches
+= 標記開關
+
+Zip mode
+= 快速移動
+
+Oxygen refills
+= 氧氣補充
+
+Walkthrough mode
+= 攻略模式
+
+Groats
+= 錢幣
+
+Solved
+= 已解開
+
+Agent 5
+= 5 號特工
+
+KQ1SG.1 to KQ1SG.12 in the game's folder. Score and everything King Graham carries. Close the game first.
+= 遊戲自身資料夾中的 KQ1SG.1 至 KQ1SG.12。分數和葛拉漢國王攜帶的所有物品。請先關閉遊戲。
+
+Game screen: score and everything King Graham carries
+= 遊戲畫面：分數和葛拉漢國王攜帶的所有物品
+
+KQ2SG.1 to KQ2SG.12 in the game's folder. Score and everything King Graham carries. Close the game first.
+= 遊戲自身資料夾中的 KQ2SG.1 至 KQ2SG.12。分數和葛拉漢國王攜帶的所有物品。請先關閉遊戲。
+
+KQ4SG.000 and up in the game's folder. Score and everything Rosella carries. Close the game first.
+= 遊戲自身資料夾中的 KQ4SG.000 及之後。分數和羅塞拉攜帶的所有物品。請先關閉遊戲。
+
+Game screen: score and everything Rosella carries
+= 遊戲畫面：分數和羅塞拉攜帶的所有物品
+
+kyra1-cd.000 and up from ScummVM's folder for saved games. Inventory, birthstones, the item in hand and the amulet's powers. Close the game first.
+= ScummVM 存檔資料夾中的 kyra1-cd.000 及之後。物品欄、誕生石、手中的物品和護身符的力量。請先關閉遊戲。
+
+Game screen: inventory, birthstones, the item in hand and the amulet's powers
+= 遊戲畫面：物品欄、誕生石、手中的物品和護身符的力量
+
+kyra2-cd.000 and up from ScummVM's folder for saved games. Inventory, spellbook pages and the item in hand. Close the game first.
+= ScummVM 存檔資料夾中的 kyra2-cd.000 及之後。物品欄、魔法書頁數和手中的物品。請先關閉遊戲。
+
+Game screen: inventory, spellbook pages and the item in hand
+= 遊戲畫面：物品欄、魔法書頁數和手中的物品
+
+myst-001.mys and up from ScummVM's folder for saved games. Red and blue pages, the page in hand and the marker switches. Close the game first.
+= ScummVM 存檔資料夾中的 myst-001.mys 及之後。紅頁和藍頁、手中的書頁和標記開關。請先關閉遊戲。
+
+Game screen: red and blue pages, the page in hand and the marker switches
+= 遊戲畫面：紅頁和藍頁、手中的書頁和標記開關
+
+<name>.M3S from SAVEGAME. The books and pages you carry, play time and zip mode. Close the game first.
+= SAVEGAME 中的 <name>.M3S。攜帶的書和書頁、遊戲時間和快速移動。請先關閉遊戲。
+
+Game screen: the books and pages you carry, play time and zip mode
+= 遊戲畫面：攜帶的書和書頁、遊戲時間和快速移動
+
+<name>.sav from data2. Inventory, oxygen, and the deeds that count for the score. Close the game first.
+= data2 中的 <name>.sav。物品欄、氧氣和計入分數的行動。請先關閉遊戲。
+
+Game screen: inventory, oxygen, and the deeds that count for the score
+= 遊戲畫面：物品欄、氧氣和計入分數的行動
+
+lure.001 and up from ScummVM's folder for saved games. Groats and everything Diermot carries. Close the game first.
+= ScummVM 存檔資料夾中的 lure.001 及之後。錢幣和迪爾莫特攜帶的所有物品。請先關閉遊戲。
+
+Game screen: groats and everything Diermot carries
+= 遊戲畫面：錢幣和迪爾莫特攜帶的所有物品
+
+NANSTD0.SAV and up from save. Which puzzles are solved, with the play time shown. Close the game first.
+= save 中的 NANSTD0.SAV 及之後。已解開的謎題，並顯示遊戲時間。請先關閉遊戲。
+
+Game screen: which puzzles are solved, with the play time shown
+= 遊戲畫面：已解開的謎題，並顯示遊戲時間
+
+EDMUS.<N> and EDV2_<N>.SAV in the game's folder. Everything Adam carries, with the day shown. Close the game first.
+= 遊戲自身資料夾中的 EDMUS.<N> 和 EDV2_<N>.SAV。亞當攜帶的所有物品，並顯示天數。請先關閉遊戲。
+
+Game screen: everything Adam carries, with the day shown
+= 遊戲畫面：亞當攜帶的所有物品，並顯示天數
+
+svg from rsrc. The chapter each saved game starts from. Close the game first.
+= rsrc 中的 svg。每個存檔開始的章節。請先關閉遊戲。
+
+Game screen: the chapter each saved game starts from
+= 遊戲畫面：每個存檔開始的章節
+
+phantasmagoria2.000 and up from ScummVM's folder for saved games. Everything Curtis carries. Close the game first.
+= ScummVM 存檔資料夾中的 phantasmagoria2.000 及之後。柯蒂斯攜帶的所有物品。請先關閉遊戲。
+
+Game screen: everything Curtis carries
+= 遊戲畫面：柯蒂斯攜帶的所有物品
+
+Autosave.sav and Chapter<N>.sav from %LOCALAPPDATA%\Maize\Saved\SaveGames. The chapter and the items you carry. Close the game first.
+= %LOCALAPPDATA%\Maize\Saved\SaveGames 中的 Autosave.sav 和 Chapter<N>.sav。章節和攜帶的物品。請先關閉遊戲。
+
+Game screen: the chapter and the items you carry
+= 遊戲畫面：章節和攜帶的物品
+
+Only {0} things can be carried at once
+= 一次只能攜帶 {0} 件物品
+
+PHANTSG.0 to PHANTSG.9 in the game's folder. Everything Adrienne carries. Close the game first.
+= 遊戲自身資料夾中的 PHANTSG.0 至 PHANTSG.9。艾德麗安攜帶的所有物品。請先關閉遊戲。
+
+Game screen: everything Adrienne carries
+= 遊戲畫面：艾德麗安攜帶的所有物品
+
+<date>.m4s from save. Solved puzzles, open doors and how far the story is. Close the game first.
+= save 中的 <date>.m4s。已解開的謎題、打開的門和劇情進度。請先關閉遊戲。
+
+Game screen: solved puzzles, open doors and how far the story is
+= 遊戲畫面：已解開的謎題、打開的門和劇情進度
+
+0000.jpeg from save. Everything Ariane has found and carries, and solved puzzles. Close the game first.
+= save 中的 0000.jpeg。阿麗亞娜找到並攜帶的所有物品和已解開的謎題。請先關閉遊戲。
+
+Game screen: everything Ariane has found and carries, and solved puzzles
+= 遊戲畫面：阿麗亞娜找到並攜帶的所有物品和已解開的謎題
+
+Brandon
+= Brandon
+
+Diermot
+= Diermot
+
+Zanthia
+= Zanthia
+
+{0}
+= {0}
+
+Game screen: bonus points, state of puzzles and items
+= 遊戲畫面：獎勵點數、謎題和物品的狀態

@@ -1,0 +1,16 @@
+name = "Lure of the Temptress"
+tab = "Diermot"
+accent = [140, 90, 50]
+kind = "Lure of the Temptress save"
+markers = ["/Diermot"]
+subtitle = '''lure.001 and up from ScummVM's folder for saved games. Groats and everything Diermot carries. Close the game first.'''
+tiles = [["Groats", "/Diermot/Groats"]]
+
+[[sections]]
+title = "Diermot"
+rows = [["Groats", "/Diermot/Groats"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [["Carried", "/Carried"]]

@@ -1,0 +1,16 @@
+name = "King's Quest IV: The Perils of Rosella"
+tab = "Rosella"
+accent = [170, 90, 140]
+kind = "Sierra SCI save"
+markers = ["/Game/Score"]
+subtitle = '''KQ4SG.000 and up in the game's folder. Score and everything Rosella carries. Close the game first.'''
+tiles = [["Score", "/Game/Score"]]
+
+[[sections]]
+title = "Game"
+rows = [["Score", "/Game/Score"], ["Highest score", "/Game/Highest score"], ["Room", "/Game/Room"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [["Carried", "/Carried"]]

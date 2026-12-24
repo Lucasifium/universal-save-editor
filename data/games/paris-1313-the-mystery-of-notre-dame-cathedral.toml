@@ -1,0 +1,12 @@
+name = "Paris 1313: The Mystery of Notre-Dame Cathedral"
+tab = "Saves"
+accent = [120, 100, 140]
+kind = "Paris 1313 saves"
+markers = ["/Saves"]
+subtitle = '''svg from rsrc. The chapter each saved game starts from. Close the game first.'''
+
+[[tables]]
+title = "Saves"
+path = "/Saves"
+cols = [["Name", "/Name"], ["Chapter", "/Chapter"]]
+names = [["#", "Slot {0}"]]
