@@ -1,0 +1,16 @@
+name = "Dracula 3: The Path of the Dragon"
+tab = "Story"
+accent = [150, 50, 50]
+kind = "Dracula 3 save"
+markers = ["/Documents"]
+subtitle = 'Save.<NNN> from Users\<profile> in the game folder. The state of puzzles and items under the names the game uses, in French. Close the game first.'
+tiles = [["Documents", "/Documents"], ["Dice games won", "/DiceGamesWon"]]
+
+[[sections]]
+title = "Progress"
+rows = [["Dice games won", "/DiceGamesWon"]]
+
+[[tables]]
+title = "Story"
+path = "/Story"
+cols = [["Value", "/Value"]]

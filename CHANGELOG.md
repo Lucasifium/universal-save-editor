@@ -7,6 +7,7 @@
 - Open the campaign missions you want in American Conquest, American Conquest: Fight Back, Cossacks: European Wars, Cossacks: The Art of War, StarCraft and StarCraft: Remastered.
 - New screens for XIII (2020), Shift 87, Draugen, Corpse of Discovery, Bad Cheese, Among the Sleep, You Are Empty, Chasm: The Rift, Alone in the Dark (2024), Amnesia: A Machine for Pigs, Hell Is Us, INDUSTRIA, Kona II: Brume, N.E.R.O.: Nothing Ever Remains Obscure, South of Midnight and Wednesdays.
 - Saves from The Outer Worlds: Spacer's Choice Edition now open on The Outer Worlds screen.
+- New screens for adventure games: Agatha Christie - Hercule Poirot: The First Cases, Barrow Hill: The Dark Path, Beneath a Steel Sky, The Beast Within: A Gabriel Knight Mystery, Cleopatra: Riddle of the Tomb, Clue Chronicles: Fatal Illusion, Dracula 3: The Path of the Dragon, Dracula: Origin, ECHO: Secrets of the Lost Cavern, Egypt II: The Heliopolis Prophecy, Fenimore Fillmore: 3 Skulls of the Toltecs, Fenimore Fillmore: The Westerner, Gabriel Knight: Sins of the Fathers, I Have No Mouth, and I Must Scream and Inherit the Earth: Quest for the Orb.
 - Saves from older Unreal Engine games, such as Gears of War 4, Gears 5 and What Remains of Edith Finch, now open as values.
 - Some saves of other games no longer open on the Hitman: Blood Money screen.
 - Japanese and Chinese text now sits on the same line as the numbers and English words beside it, and on a Mac Japanese is drawn with a Japanese font.

@@ -68927,3 +68927,150 @@ Zerg (Brood War)
 
 Protoss (Brood War)
 = プロトス (Brood War)
+
+GameData_v3.bin. Clues, mind maps, deductions, conversations and achievements, under the names the game uses. Close the game first.
+= GameData_v3.bin。手がかり、マインドマップ、推理、会話、実績。ゲーム内部の名前で表示します。先にゲームを終了してください。
+
+Mind maps
+= マインドマップ
+
+Deductions
+= 推理
+
+Made
+= 成立
+
+Inspected
+= 調査済み
+
+Conversations
+= 会話
+
+Earned
+= 獲得済み
+
+save<NNN>.tdps from Saved Games\The Dark Path. Items, and the state of the story under the names the game uses. Close the game first.
+= Saved Games\The Dark Path の save<NNN>.tdps。アイテムと物語の状態。ゲーム内部の名前で表示します。先にゲームを終了してください。
+
+Where it is
+= ある場所
+
+SKY-VM.<NNN> from the ScummVM saves folder. The items Foster carries. Close the game first.
+= ScummVM のセーブフォルダーの SKY-VM.<NNN>。フォスターが所持しているアイテム。先にゲームを終了してください。
+
+Save.<NNN> from Users\<profile> in the game folder. The state of puzzles and items under the names the game uses, in French. Close the game first.
+= ゲームフォルダー内 Users\<profile> の Save.<NNN>。謎解きとアイテムの状態。ゲーム内部のフランス語の名前で表示します。先にゲームを終了してください。
+
+Papyri
+= パピルス
+
+savegame.<number> from the game folder. The items you carry. Close the game first.
+= ゲームフォルダーの savegame.<number>。所持しているアイテム。先にゲームを終了してください。
+
+Dice games won
+= 勝ったダイスゲーム
+
+save_<number>.jpg. The items Van Helsing carries. The picture holds the save, so keep the file as it is when you copy it. Close the game first.
+= save_<number>.jpg。ヴァン・ヘルシングが所持しているアイテム。セーブは画像の中に入っているため、コピーするときはファイルを変更しないでください。先にゲームを終了してください。
+
+<number>.sav from Data\SaveGame in the game folder. The items Tifet carries. Close the game first.
+= ゲームフォルダー内 Data\SaveGame の <number>.sav。ティフェトが所持しているアイテム。先にゲームを終了してください。
+
+Save<NNNN>Auto.sg1. Every item Fenimore can carry. Close the game first.
+= Save<NNNN>Auto.sg1。フェニモアが持てるすべてのアイテム。先にゲームを終了してください。
+
+Save<NNNN>Auto.v12. Money, and the state of the story under the names the game uses, in Spanish. Close the game first.
+= Save<NNNN>Auto.v12。お金と物語の状態。ゲーム内部のスペイン語の名前で表示します。先にゲームを終了してください。
+
+GK2SG.<number> from the game folder. The score, and who is carrying each item. Close the game first.
+= ゲームフォルダーの GK2SG.<number>。スコアと、各アイテムを持っている人物。先にゲームを終了してください。
+
+GKSG.<number> from the game folder. The score, and for every item whether Gabriel is carrying it. Close the game first.
+= ゲームフォルダーの GKSG.<number>。スコアと、ガブリエルが各アイテムを所持しているかどうか。先にゲームを終了してください。
+
+ihnm.s<NN> from the ScummVM saves folder. The spiritual barometer of each survivor. Close the game first.
+= ScummVM のセーブフォルダーの ihnm.s<NN>。生存者それぞれの精神バロメーター。先にゲームを終了してください。
+
+Spiritual barometer
+= 精神バロメーター
+
+Gorrister
+= Gorrister
+
+Ellen
+= Ellen
+
+Nimdok
+= Nimdok
+
+Ted
+= Ted
+
+Gorrister won
+= ゴリスターが勝利
+
+Gorrister failed but lives
+= ゴリスターは失敗したが生存
+
+ITE.SAV. The items Rif carries, for all seven saves in the file. Close the game first.
+= ITE.SAV。ファイル内の7つのセーブすべてで、リフが所持しているアイテム。先にゲームを終了してください。
+
+Save 1
+= セーブ 1
+
+Save 2
+= セーブ 2
+
+Save 3
+= セーブ 3
+
+Save 4
+= セーブ 4
+
+Save 5
+= セーブ 5
+
+Save 6
+= セーブ 6
+
+Save 7
+= セーブ 7
+
+Game screen: clues, mind maps, deductions, conversations and achievements
+= ゲーム画面：手がかり、マインドマップ、推理、会話、実績
+
+Game screen: items and the state of the story
+= ゲーム画面：アイテムと物語の状態
+
+Game screen: items Foster carries, from ScummVM saves
+= ゲーム画面：フォスターの所持アイテム（ScummVM のセーブ）
+
+Game screen: state of puzzles and items
+= ゲーム画面：謎解きとアイテムの状態
+
+Game screen: items carried
+= ゲーム画面：所持アイテム
+
+Game screen: dice games won, state of puzzles and items
+= ゲーム画面：勝ったダイスゲーム、謎解きとアイテムの状態
+
+Game screen: items Van Helsing carries
+= ゲーム画面：ヴァン・ヘルシングの所持アイテム
+
+Game screen: moves, state of puzzles and items
+= ゲーム画面：移動回数、謎解きとアイテムの状態
+
+Game screen: money and the state of the story
+= ゲーム画面：お金と物語の状態
+
+Game screen: score and items carried
+= ゲーム画面：スコアと所持アイテム
+
+Game screen: spiritual barometer of each survivor, from ScummVM saves
+= ゲーム画面：生存者それぞれの精神バロメーター（ScummVM のセーブ）
+
+Game screen: items Rif carries in all seven saves
+= ゲーム画面：7つのセーブすべてのリフの所持アイテム
+
+Game screen: score and who carries each item
+= ゲーム画面：スコアと各アイテムを持っている人物

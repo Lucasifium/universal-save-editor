@@ -40,6 +40,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Agarest: Generations of War | *Party*: gold, TP, EP, and each character's level, experience, HP and stats. |
 | Age of Empires II: Definitive Edition | *Players*: food, wood, stone and gold of every player, from `<save name>.aoe2spgame`. |
 | Age of Empires II: The Age of Kings | *Players*: food, wood, stone and gold of every player, in The Age of Kings and The Conquerors, from `<save name>.gam`, `.gax`. |
+| Agatha Christie - Hercule Poirot: The First Cases | *Clues*: clues found and used, mind maps, deductions, places inspected, conversations and achievements, under the names the game uses, from `GameData_v3.bin`. |
 | Age of Empires III | *Home city*: each home city's name, explorer, level, experience and shipment points. |
 | Age of Pirates 2: City of Abandoned Ships | *Captain*: money, level, reputation, health, skills, attributes, the ship, its crew and cargo. |
 | Age of Pirates: Caribbean Tales | *Captain*: money, level, skill points, all eleven skills, the ship and its cargo. |
@@ -128,6 +129,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Banishers: Ghosts of New Eden | *Red and Antea*: gold, witch coins, experience, skill points and materials. |
 | Barn Finders | *Workshop*: money, metal, wood and scraps. |
 | Barotrauma | *Campaign*: money, levels passed and reputation with each faction. *Crew*: each hired crew member's experience, talent points, salary and skills. Works on the campaign's `.save`, multiplayer or single player. |
+| Barrow Hill: The Dark Path | *Inventory*: which items you carry, and every variable of the story under its name in the game, from `save<NNN>.tdps`. |
 | Bastion | *The Kid*: fragments, and the upgrade items you hold for each weapon next to the upgrades it has, and the level of each building |
 | Batman: Arkham Asylum | *Batman*: health and experience, with the level and the experience for the next one |
 | Batman: Arkham City | *Progress*: difficulty, experience, player level and the upgrades bought for Batman and Catwoman. A brand-new game has no experience to edit yet. |
@@ -139,6 +141,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Beholder 2 | *Evan*: money and authority. |
 | Ben 10: Power Trip | *Omnitrix*: alien points and the upgrade level of each alien |
 | Bendy and the Dark Revival | *Audrey*: slugs, parts, batteries and other supplies, and upgrades. |
+| Beneath a Steel Sky | *Inventory*: thirteen of Foster's items, carried or not, from ScummVM's `SKY-VM.<NNN>`. |
 | Berkley Bass Tournament Tycoon | *Character*: skill points. |
 | Beyond Good & Evil | *Player*: units |
 | Big Ambitions | *Player*: money, energy, hunger, happiness and the day, from a `.hsg` save. |
@@ -228,9 +231,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Civilization V | *Civilizations*: every civilization's gold, the last turn, which victories count, and the game options, including ones the game was started without. Gold shows from the fourth turn on. |
 | Civilization VI | *Civilizations*: the game's turn, speed, map and mods. Each civilisation can be handed to a human player or the AI, whose turn it is can be changed, and each civilisation's gold can be set in whole numbers. Scenario saves without a full game state show no gold. |
 | Clair Obscur: Expedition 33 | Gold, each party member's level, experience, action points, health, attribute points and Lumina from Colours of Lumina, pictos and weapons with their levels, learned pictos, outfits, hairstyles and items by name. |
+| Cleopatra: Riddle of the Tomb | *Story*: the state of puzzles and items under the names the game uses, from `Save.<NNN>`. |
 | Clicker Heroes | *Clicker*: gold, rubies, hero souls, ancient souls, primal souls, the highest zones, multipliers, and the levels of every hero, ancient, outsider, relic and mercenary by name, from the Steam version's save or the exported save text. |
 | Clive Barker's Undying | *Patrick*: health, mana, ammo, health vials, amplifiers, dynamite and ether traps |
 | Clone Drone in the Danger Zone | *Challenges*: which challenges are beaten. |
+| Clue Chronicles: Fatal Illusion | *Inventory*: which items you carry, from `savegame.<number>`. |
 | Codename: Panzers, Phase One | *Player*: prestige. *Units*: the experience of every unit you take from mission to mission |
 | Codename: Panzers, Phase Two | *Player*: prestige. *Units*: the experience of every unit you take from mission to mission |
 | Coffin Dodgers | *Garage*: coins, experience, and the level of each kart upgrade. |
@@ -368,6 +373,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Double Dragon Gaiden: Rise of the Dragons | *Runs*: tokens, and the cash and continues of each saved run. |
 | Double Dragon Neon | *Progress*: the money you spend in the shops. |
 | Dragon Age II | Money, Hawke's and the companions' level, experience, attributes and unspent attribute and ability points, friendship and rivalry, and backpack stack sizes. |
+| Dracula 3: The Path of the Dragon | *Story*: dice games won, and the state of puzzles and items under the names the game uses, from `Save.<NNN>`. |
+| Dracula: Origin | *Inventory*: which items Van Helsing carries, from `save_<number>.jpg`, a picture with the save behind it. |
 | Dragon Age: Inquisition | *Inquisitor*: gold, power, influence, perk points and shards. *Party*: each member's experience and unspent ability points. *Inventory*: stack sizes of crafting materials, masterwork materials, research items and valuables, with a Max crafting materials button (99), and materials you don't have can be added. Gear and schematics stay as they are. |
 | Dragon Age: Origins, Awakening | Party money, the Warden's and followers' level, experience, attributes and unspent points, approval, and backpack stack sizes. |
 | Dragon Age: The Veilguard | *Rook*: level (up to 50), experience and skill points, and the level shown in the save list. *Companions*: experience, bond and skill points of Bellara, Davrin, Emmrich, Harding, Lucanis, Neve and Taash. *Factions*: reputation and strength of all six. Currencies and crafting materials by name. From `<save>.csav`; values the save doesn't hold yet aren't shown. |
@@ -410,8 +417,10 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Earth Defense Force 5 | *Armor*: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of `MAIN.GST`. |
 | Earthlock | *Party*: money and the level of everyone in the party. |
 | Eastshade | *Painter*: glowstones, inspiration, materials and teas. |
+| ECHO: Secrets of the Lost Cavern | *Story*: number of moves, and the state of puzzles and items under the names the game uses, from `Save.<NNN>`. |
 | Effie | *Galand*: level, experience and the shield, dash and charged attacks. |
 | Elden Ring | Name, class and level, currency, attribute bars (level follows), HP / FP / Stamina meters, and runes to the next level. Inventory grids, with a search box across every list, for items, key items, storage, weapons (level and affinity), armor and talismans. You can add, swap and remove goods, weapons, armor, talismans and Ashes of War, and each quantity stops at the most the game lets you carry or store. A *Max upgrade materials* button sets every Smithing Stone, Somber Smithing Stone and Glovewort to 999, and a **Max crafting materials** button fills the cookbook materials you carry or store (meat, bones, flowers, mushrooms, butterflies, stones…) to 999 and leaves key items alone. You can also change the character name, New Game+ cycle and the Scadutree and Revered Spirit Ash blessing levels. You can tick Sites of Grace, bosses, cookbooks, whetblades, map fragments, summoning pools and colosseums (base game and Shadow of the Erdtree), tick gestures as unlocked, and pick the memorised spell for each memory slot from the spells the character carries. Tick the bell bearings handed to the Twin Maiden Husks, DLC included. An *Equipment* panel changes what is worn: the six hand slots, arrows and bolts, armor and talismans, from what the character carries. Fit an Ash of War you own on any weapon that takes it. A *Flasks and Great Rune* panel sets how the flask charges are shared, the flask level, the two Crystal Tears in the Wondrous Physick, the equipped Great Rune and the number of Talisman Pouches. Summoning pools are named by area because the game gives them no names. Pre-order and unused gestures are left alone. |
+| Egypt II: The Heliopolis Prophecy | *Inventory*: which items you carry, from `<number>.sav`. |
 | Elden Ring Nightreign | *Characters*: Murks and Sigs of every character in `NR0000.sl2`. A *Relics* panel lists each character's relics with their effects and curses, and changes them only to combinations the game itself makes: every effect rolls in its slot's pool, deep effects keep their curse, and clashing effects are refused. A random relic can also take another colour of the same relic. A *Relic vessels* panel puts relics in and takes them out of each hero's vessels, only into slots they fit. Edited saves can get an account banned online (Easy Anti-Cheat), so edit only for offline play. |
 | ELEX | *Jax*: Elexit, experience, attribute and learning points, Cold and the five attributes. |
 | ELEX II | *Jax*: Elexit, experience, attribute and learning points, Cold and the five attributes. |
@@ -471,6 +480,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Farming Simulator 2013 | *Farm*: money, loan, difficulty and the farm's totals. |
 | Fashion Police Squad | *Levels*: which levels are open and completed, and the best time of each. |
 | Fast & Furious Spy Racers: Rise of SH1FT3R | *Racer*: coins, races driven and won, championships won and gadgets used. |
+| Fenimore Fillmore: 3 Skulls of the Toltecs | *Inventory*: which items Fenimore carries, from `Save<NNNN>Auto.sg1`. |
+| Fenimore Fillmore: The Westerner | *Story*: money, and the state of the story under the names the game uses, from `Save<NNNN>Auto.v12`. |
 | Ferocious | *Player*: Cash, health, armor, loaded weapons, and every material and stack of ammo in your bag. |
 | FEZ | *Gomez*: keys, cubes, anti-cubes, cube bits, owls, heart cubes, first-person view and 3D glasses. |
 | Fight'N Rage | *Coins*: the coins you spend on characters, costumes and modes. |
@@ -522,6 +533,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
+| Gabriel Knight: Sins of the Fathers | *Inventory*: score, and which items Gabriel carries, from `GKSG.<number>`. |
 | Galaxy on Fire 2 | *Pilot*: credits, with your level, kills, missions and time played shown |
 | Game Dev Tycoon | *Saved companies*: every saved company's cash, fans, research points, staff limit and level, from the game's Local Storage database. A single slot kept as a file of its own, such as the Steam Cloud copy, opens on a company screen too. |
 | Garbage Truck Simulator 2011 | *Company*: money of every profile, and the fuel and damage of your trucks. |
@@ -654,6 +666,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
+| I Have No Mouth, and I Must Scream | *Survivors*: the spiritual barometer of each of the five, and how Gorrister's story ended, from ScummVM's `ihnm.s<NN>`. |
 | ICARUS | *Characters*: each character's experience, experience debt and dead or abandoned flags, from `Characters.json`. *Account* (listed apart as ICARUS (account)): credits, exotics, refund tokens and licences, from `Profile.json`. The game is online first, so edit only offline or solo saves. |
 | Icewind Dale (2000) | Party gold and reputation, and each party member's experience, hit points, levels, abilities, alignment and item stacks or charges (`ICEWIND.gam`). Heart of Winter saves open too |
 | Icewind Dale: Enhanced Edition | Party gold and reputation, and each party member's experience, hit points, levels, abilities, alignment and item stacks or charges (`BALDUR.gam`). Every global variable by name (quest stages, who has joined). Saves of the original Icewind Dale (`ICEWIND.gam`) open on the same screen. |
@@ -664,6 +677,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | INDIKA | *Points*: points and level at each chapter you can load. |
 | INDUSTRIA | *Character*: health, stamina, health vials, ammunition and the rounds in each weapon. |
 | Infernax | *Slots*: money, experience, power, life and magic levels, lives, keys, morality, days passed and casual mode for each save slot. |
+| Inherit the Earth: Quest for the Orb | *Inventory*: which items Rif carries, for all seven saves in `ITE.SAV`. |
 | Inscryption | *Cards*: the decks of acts 1, 2 and 3 and of Kaycee's Mod. Pick cards by name, add and remove them, and change the power, health and sigils a card has gained. Also items, currency, lives, and the act 2 collection with a button to get every card. In `SaveFile.gwsave`. |
 | Internet Cafe Simulator 2 | *Café*: money, tip box, cash registers, café rating, ability points, abilities, needs and coins. |
 | Into the Breach | *Profile*: the squads and pilots you have, and the totals the game keeps, from `profile.lua`. *Run*: Power Grid, Reputation, Reactor Cores, difficulty, your pilots' levels, XP and skills, and the weapons in storage, from `saveData.lua`. |
@@ -1317,6 +1331,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Banner Saga 2 | *Caravan*: renown, supplies, morale and people of each caravan, and every hero's rank, kills, stat bonuses and injuries. |
 | The Banner Saga 3 | *Caravan*: renown, supplies, morale and people of each caravan, and every hero's rank, kills, stat bonuses and injuries. |
 | The Bard's Tale | *Bard*: silver, experience, health and mana. |
+| The Beast Within: A Gabriel Knight Mystery | *Inventory*: score, and who carries each item, Gabriel or Grace, from `GK2SG.<number>`. |
 | The Binding of Isaac: Rebirth | *Basement*: Eden tokens, win streaks, deaths, donation machine coins and the other counters. Achievements, collectibles seen and challenges are ticked by name, and each character's completion marks can be set to normal or hard. One button each fills in everything. Works with Rebirth, Afterbirth, Afterbirth+ and Repentance. |
 | The Bureau: XCOM Declassified | *Agents*: experience and kills of the field commander and every agent, with class and level shown. Hangar 6 R&D saves open too |
 | The Dark Occult | *House*: talismans, voodoo dolls, crow eyes and the flashlight battery. |

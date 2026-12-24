@@ -1,0 +1,16 @@
+name = "Fenimore Fillmore: The Westerner"
+tab = "Story"
+accent = [160, 100, 60]
+kind = "The Westerner save"
+markers = ["/Money"]
+subtitle = 'Save<NNNN>Auto.v12. Money, and the state of the story under the names the game uses, in Spanish. Close the game first.'
+tiles = [["Money", "/Money"]]
+
+[[sections]]
+title = "Progress"
+rows = [["Money", "/Money"]]
+
+[[tables]]
+title = "Story"
+path = "/Story"
+cols = [["Value", "/Value"]]

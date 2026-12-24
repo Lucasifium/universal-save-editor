@@ -1,0 +1,11 @@
+name = "Inherit the Earth: Quest for the Orb"
+tab = "Inventory"
+accent = [90, 130, 80]
+kind = "Inherit the Earth save"
+markers = ["/Inventory/Berries"]
+subtitle = 'ITE.SAV. The items Rif carries, for all seven saves in the file. Close the game first.'
+
+[[tables]]
+title = "Items"
+path = "/Inventory"
+cols = [["Save 1", "/Save 1"], ["Save 2", "/Save 2"], ["Save 3", "/Save 3"], ["Save 4", "/Save 4"], ["Save 5", "/Save 5"], ["Save 6", "/Save 6"], ["Save 7", "/Save 7"]]

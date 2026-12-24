@@ -912,6 +912,18 @@ pub mod quake2;
 pub mod raven;
 pub mod rtcw;
 pub mod sof2;
+pub mod sci_save;
+pub mod carried;
+pub mod wintermute;
+pub mod kheops;
+pub mod poirot_cases;
+pub mod toltecs;
+pub mod egypt2;
+pub mod clue_chronicles;
+pub mod revistronic;
+pub mod inherit_earth;
+pub mod scummvm_adventures;
+pub mod dracula_origin;
 pub mod scrapland;
 pub mod shadowgrounds;
 pub mod spaceforce;
@@ -1059,6 +1071,21 @@ fn car_dealer_texts(t: TreeDoc) -> TreeDoc {
 
 /// Tells whether a file is of one format, and reads it.
 type Format = (fn(&[u8]) -> bool, fn(&[u8]) -> Result<TreeDoc, String>);
+
+/// Point-and-click adventures.
+const ADVENTURES: [Format; 11] = [
+    (sci_save::looks, sci_save::parse),
+    (wintermute::looks, wintermute::parse),
+    (kheops::looks, kheops::parse),
+    (poirot_cases::looks, poirot_cases::parse),
+    (toltecs::looks, toltecs::parse),
+    (egypt2::looks, egypt2::parse),
+    (clue_chronicles::looks, clue_chronicles::parse),
+    (revistronic::looks, revistronic::parse),
+    (inherit_earth::looks, inherit_earth::parse),
+    (dracula_origin::looks, dracula_origin::parse),
+    (scummvm_adventures::looks, scummvm_adventures::parse),
+];
 
 /// Strategy games, space sims and role-playing games of the nineties and after.
 const CLASSICS: [Format; 34] = [
@@ -2187,7 +2214,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             }
         }
     }
-    for (looks, parse) in CLASSICS {
+    for (looks, parse) in CLASSICS.into_iter().chain(ADVENTURES) {
         if looks(d) {
             if let Ok(t) = parse(d) {
                 return Some(t);

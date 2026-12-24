@@ -68926,3 +68926,150 @@ Zerg (Brood War)
 
 Protoss (Brood War)
 = Protoss (Brood War)
+
+GameData_v3.bin. Clues, mind maps, deductions, conversations and achievements, under the names the game uses. Close the game first.
+= GameData_v3.bin. Les indices, cartes mentales, déductions, conversations et succès, sous les noms utilisés par le jeu. Fermez d'abord le jeu.
+
+Mind maps
+= Cartes mentales
+
+Deductions
+= Déductions
+
+Made
+= Faite
+
+Inspected
+= Inspecté
+
+Conversations
+= Conversations
+
+Earned
+= Obtenu
+
+save<NNN>.tdps from Saved Games\The Dark Path. Items, and the state of the story under the names the game uses. Close the game first.
+= save<NNN>.tdps dans Saved Games\The Dark Path. Les objets et l'état de l'histoire, sous les noms utilisés par le jeu. Fermez d'abord le jeu.
+
+Where it is
+= Où il se trouve
+
+SKY-VM.<NNN> from the ScummVM saves folder. The items Foster carries. Close the game first.
+= SKY-VM.<NNN> dans le dossier des sauvegardes de ScummVM. Les objets que porte Foster. Fermez d'abord le jeu.
+
+Save.<NNN> from Users\<profile> in the game folder. The state of puzzles and items under the names the game uses, in French. Close the game first.
+= Save.<NNN> dans Users\<profile>, dans le dossier du jeu. L'état des énigmes et des objets, sous les noms français utilisés par le jeu. Fermez d'abord le jeu.
+
+Papyri
+= Papyrus
+
+savegame.<number> from the game folder. The items you carry. Close the game first.
+= savegame.<number> dans le dossier du jeu. Les objets que vous portez. Fermez d'abord le jeu.
+
+Dice games won
+= Parties de dés gagnées
+
+save_<number>.jpg. The items Van Helsing carries. The picture holds the save, so keep the file as it is when you copy it. Close the game first.
+= save_<number>.jpg. Les objets que porte Van Helsing. L'image contient la sauvegarde : copiez le fichier sans le modifier. Fermez d'abord le jeu.
+
+<number>.sav from Data\SaveGame in the game folder. The items Tifet carries. Close the game first.
+= <number>.sav dans Data\SaveGame, dans le dossier du jeu. Les objets que porte Tifet. Fermez d'abord le jeu.
+
+Save<NNNN>Auto.sg1. Every item Fenimore can carry. Close the game first.
+= Save<NNNN>Auto.sg1. Tous les objets que Fenimore peut porter. Fermez d'abord le jeu.
+
+Save<NNNN>Auto.v12. Money, and the state of the story under the names the game uses, in Spanish. Close the game first.
+= Save<NNNN>Auto.v12. L'argent et l'état de l'histoire, sous les noms espagnols utilisés par le jeu. Fermez d'abord le jeu.
+
+GK2SG.<number> from the game folder. The score, and who is carrying each item. Close the game first.
+= GK2SG.<number> dans le dossier du jeu. Le score, et qui porte chaque objet. Fermez d'abord le jeu.
+
+GKSG.<number> from the game folder. The score, and for every item whether Gabriel is carrying it. Close the game first.
+= GKSG.<number> dans le dossier du jeu. Le score et, pour chaque objet, si Gabriel le porte. Fermez d'abord le jeu.
+
+ihnm.s<NN> from the ScummVM saves folder. The spiritual barometer of each survivor. Close the game first.
+= ihnm.s<NN> dans le dossier des sauvegardes de ScummVM. Le baromètre spirituel de chaque survivant. Fermez d'abord le jeu.
+
+Spiritual barometer
+= Baromètre spirituel
+
+Gorrister
+= Gorrister
+
+Ellen
+= Ellen
+
+Nimdok
+= Nimdok
+
+Ted
+= Ted
+
+Gorrister won
+= Gorrister a gagné
+
+Gorrister failed but lives
+= Gorrister a échoué mais vit
+
+ITE.SAV. The items Rif carries, for all seven saves in the file. Close the game first.
+= ITE.SAV. Les objets que porte Rif, pour les sept sauvegardes du fichier. Fermez d'abord le jeu.
+
+Save 1
+= Sauvegarde 1
+
+Save 2
+= Sauvegarde 2
+
+Save 3
+= Sauvegarde 3
+
+Save 4
+= Sauvegarde 4
+
+Save 5
+= Sauvegarde 5
+
+Save 6
+= Sauvegarde 6
+
+Save 7
+= Sauvegarde 7
+
+Game screen: clues, mind maps, deductions, conversations and achievements
+= Écran de jeu : indices, cartes mentales, déductions, conversations et succès
+
+Game screen: items and the state of the story
+= Écran de jeu : objets et état de l'histoire
+
+Game screen: items Foster carries, from ScummVM saves
+= Écran de jeu : objets que porte Foster, dans les sauvegardes de ScummVM
+
+Game screen: state of puzzles and items
+= Écran de jeu : état des énigmes et des objets
+
+Game screen: items carried
+= Écran de jeu : objets portés
+
+Game screen: dice games won, state of puzzles and items
+= Écran de jeu : parties de dés gagnées, état des énigmes et des objets
+
+Game screen: items Van Helsing carries
+= Écran de jeu : objets que porte Van Helsing
+
+Game screen: moves, state of puzzles and items
+= Écran de jeu : déplacements, état des énigmes et des objets
+
+Game screen: money and the state of the story
+= Écran de jeu : argent et état de l'histoire
+
+Game screen: score and items carried
+= Écran de jeu : score et objets portés
+
+Game screen: spiritual barometer of each survivor, from ScummVM saves
+= Écran de jeu : baromètre spirituel de chaque survivant, dans les sauvegardes de ScummVM
+
+Game screen: items Rif carries in all seven saves
+= Écran de jeu : objets que porte Rif dans les sept sauvegardes
+
+Game screen: score and who carries each item
+= Écran de jeu : score et qui porte chaque objet

@@ -68895,3 +68895,150 @@ Zerg (Brood War)
 
 Protoss (Brood War)
 = 프로토스 (Brood War)
+
+GameData_v3.bin. Clues, mind maps, deductions, conversations and achievements, under the names the game uses. Close the game first.
+= GameData_v3.bin. 게임이 쓰는 이름 그대로 표시한 단서, 마인드맵, 추리, 대화, 업적. 먼저 게임을 종료하세요.
+
+Mind maps
+= 마인드맵
+
+Deductions
+= 추리
+
+Made
+= 완성
+
+Inspected
+= 조사함
+
+Conversations
+= 대화
+
+Earned
+= 획득함
+
+save<NNN>.tdps from Saved Games\The Dark Path. Items, and the state of the story under the names the game uses. Close the game first.
+= Saved Games\The Dark Path의 save<NNN>.tdps. 게임이 쓰는 이름 그대로 표시한 아이템과 이야기 상태. 먼저 게임을 종료하세요.
+
+Where it is
+= 있는 곳
+
+SKY-VM.<NNN> from the ScummVM saves folder. The items Foster carries. Close the game first.
+= ScummVM 저장 폴더의 SKY-VM.<NNN>. 포스터가 소지한 아이템. 먼저 게임을 종료하세요.
+
+Save.<NNN> from Users\<profile> in the game folder. The state of puzzles and items under the names the game uses, in French. Close the game first.
+= 게임 폴더 Users\<profile>의 Save.<NNN>. 게임이 쓰는 프랑스어 이름 그대로 표시한 퍼즐과 아이템 상태. 먼저 게임을 종료하세요.
+
+Papyri
+= 파피루스
+
+savegame.<number> from the game folder. The items you carry. Close the game first.
+= 게임 폴더의 savegame.<number>. 소지한 아이템. 먼저 게임을 종료하세요.
+
+Dice games won
+= 이긴 주사위 게임
+
+save_<number>.jpg. The items Van Helsing carries. The picture holds the save, so keep the file as it is when you copy it. Close the game first.
+= save_<number>.jpg. 반 헬싱이 소지한 아이템. 저장 데이터가 그림 안에 있으니 복사할 때 파일을 바꾸지 마세요. 먼저 게임을 종료하세요.
+
+<number>.sav from Data\SaveGame in the game folder. The items Tifet carries. Close the game first.
+= 게임 폴더 Data\SaveGame의 <number>.sav. 티페트가 소지한 아이템. 먼저 게임을 종료하세요.
+
+Save<NNNN>Auto.sg1. Every item Fenimore can carry. Close the game first.
+= Save<NNNN>Auto.sg1. 페니모어가 가질 수 있는 모든 아이템. 먼저 게임을 종료하세요.
+
+Save<NNNN>Auto.v12. Money, and the state of the story under the names the game uses, in Spanish. Close the game first.
+= Save<NNNN>Auto.v12. 돈, 그리고 게임이 쓰는 스페인어 이름 그대로 표시한 이야기 상태. 먼저 게임을 종료하세요.
+
+GK2SG.<number> from the game folder. The score, and who is carrying each item. Close the game first.
+= 게임 폴더의 GK2SG.<number>. 점수와 각 아이템을 가진 사람. 먼저 게임을 종료하세요.
+
+GKSG.<number> from the game folder. The score, and for every item whether Gabriel is carrying it. Close the game first.
+= 게임 폴더의 GKSG.<number>. 점수와 가브리엘이 각 아이템을 가지고 있는지 여부. 먼저 게임을 종료하세요.
+
+ihnm.s<NN> from the ScummVM saves folder. The spiritual barometer of each survivor. Close the game first.
+= ScummVM 저장 폴더의 ihnm.s<NN>. 생존자마다의 영혼 기압계. 먼저 게임을 종료하세요.
+
+Spiritual barometer
+= 영혼 기압계
+
+Gorrister
+= Gorrister
+
+Ellen
+= Ellen
+
+Nimdok
+= Nimdok
+
+Ted
+= Ted
+
+Gorrister won
+= 고리스터 승리
+
+Gorrister failed but lives
+= 고리스터는 실패했지만 생존
+
+ITE.SAV. The items Rif carries, for all seven saves in the file. Close the game first.
+= ITE.SAV. 파일에 든 저장 일곱 개 모두에서 리프가 소지한 아이템. 먼저 게임을 종료하세요.
+
+Save 1
+= 저장 1
+
+Save 2
+= 저장 2
+
+Save 3
+= 저장 3
+
+Save 4
+= 저장 4
+
+Save 5
+= 저장 5
+
+Save 6
+= 저장 6
+
+Save 7
+= 저장 7
+
+Game screen: clues, mind maps, deductions, conversations and achievements
+= 게임 화면: 단서, 마인드맵, 추리, 대화, 업적
+
+Game screen: items and the state of the story
+= 게임 화면: 아이템과 이야기 상태
+
+Game screen: items Foster carries, from ScummVM saves
+= 게임 화면: 포스터가 소지한 아이템, ScummVM 저장
+
+Game screen: state of puzzles and items
+= 게임 화면: 퍼즐과 아이템 상태
+
+Game screen: items carried
+= 게임 화면: 소지한 아이템
+
+Game screen: dice games won, state of puzzles and items
+= 게임 화면: 이긴 주사위 게임, 퍼즐과 아이템 상태
+
+Game screen: items Van Helsing carries
+= 게임 화면: 반 헬싱이 소지한 아이템
+
+Game screen: moves, state of puzzles and items
+= 게임 화면: 이동 횟수, 퍼즐과 아이템 상태
+
+Game screen: money and the state of the story
+= 게임 화면: 돈과 이야기 상태
+
+Game screen: score and items carried
+= 게임 화면: 점수와 소지한 아이템
+
+Game screen: spiritual barometer of each survivor, from ScummVM saves
+= 게임 화면: 생존자마다의 영혼 기압계, ScummVM 저장
+
+Game screen: items Rif carries in all seven saves
+= 게임 화면: 저장 일곱 개 모두에서 리프가 소지한 아이템
+
+Game screen: score and who carries each item
+= 게임 화면: 점수와 각 아이템을 가진 사람

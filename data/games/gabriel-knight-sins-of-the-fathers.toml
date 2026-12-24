@@ -1,0 +1,16 @@
+name = "Gabriel Knight: Sins of the Fathers"
+tab = "Inventory"
+accent = [150, 110, 70]
+kind = "Gabriel Knight save"
+markers = ["/Inventory/Tweezers"]
+subtitle = 'GKSG.<number> from the game folder. The score, and for every item whether Gabriel is carrying it. Close the game first.'
+tiles = [["Score", "/Score"], ["Day", "/Day"]]
+
+[[sections]]
+title = "Progress"
+rows = [["Score", "/Score"]]
+
+[[tables]]
+title = "Items"
+path = "/Inventory"
+cols = [["Where it is", "/Where"]]

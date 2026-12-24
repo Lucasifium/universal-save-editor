@@ -68925,3 +68925,150 @@ Zerg (Brood War)
 
 Protoss (Brood War)
 = Протоссы (Brood War)
+
+GameData_v3.bin. Clues, mind maps, deductions, conversations and achievements, under the names the game uses. Close the game first.
+= GameData_v3.bin. Улики, карты мыслей, умозаключения, разговоры и достижения под именами из игры. Сначала закройте игру.
+
+Mind maps
+= Карты мыслей
+
+Deductions
+= Умозаключения
+
+Made
+= Сделано
+
+Inspected
+= Осмотрено
+
+Conversations
+= Разговоры
+
+Earned
+= Получено
+
+save<NNN>.tdps from Saved Games\The Dark Path. Items, and the state of the story under the names the game uses. Close the game first.
+= save<NNN>.tdps из Saved Games\The Dark Path. Предметы и состояние сюжета под именами из игры. Сначала закройте игру.
+
+Where it is
+= Где находится
+
+SKY-VM.<NNN> from the ScummVM saves folder. The items Foster carries. Close the game first.
+= SKY-VM.<NNN> из папки сохранений ScummVM. Предметы, которые носит с собой Фостер. Сначала закройте игру.
+
+Save.<NNN> from Users\<profile> in the game folder. The state of puzzles and items under the names the game uses, in French. Close the game first.
+= Save.<NNN> из Users\<profile> в папке игры. Состояние головоломок и предметов под французскими именами из игры. Сначала закройте игру.
+
+Papyri
+= Папирусы
+
+savegame.<number> from the game folder. The items you carry. Close the game first.
+= savegame.<number> из папки игры. Предметы, которые вы носите с собой. Сначала закройте игру.
+
+Dice games won
+= Выиграно партий в кости
+
+save_<number>.jpg. The items Van Helsing carries. The picture holds the save, so keep the file as it is when you copy it. Close the game first.
+= save_<number>.jpg. Предметы, которые носит с собой Ван Хельсинг. Сохранение находится внутри картинки, поэтому копируйте файл без изменений. Сначала закройте игру.
+
+<number>.sav from Data\SaveGame in the game folder. The items Tifet carries. Close the game first.
+= <number>.sav из Data\SaveGame в папке игры. Предметы, которые носит с собой Тифет. Сначала закройте игру.
+
+Save<NNNN>Auto.sg1. Every item Fenimore can carry. Close the game first.
+= Save<NNNN>Auto.sg1. Все предметы, которые может носить Фенимор. Сначала закройте игру.
+
+Save<NNNN>Auto.v12. Money, and the state of the story under the names the game uses, in Spanish. Close the game first.
+= Save<NNNN>Auto.v12. Деньги и состояние сюжета под испанскими именами из игры. Сначала закройте игру.
+
+GK2SG.<number> from the game folder. The score, and who is carrying each item. Close the game first.
+= GK2SG.<number> из папки игры. Счёт и то, у кого находится каждый предмет. Сначала закройте игру.
+
+GKSG.<number> from the game folder. The score, and for every item whether Gabriel is carrying it. Close the game first.
+= GKSG.<number> из папки игры. Счёт и то, какие предметы Гэбриэл носит с собой. Сначала закройте игру.
+
+ihnm.s<NN> from the ScummVM saves folder. The spiritual barometer of each survivor. Close the game first.
+= ihnm.s<NN> из папки сохранений ScummVM. Духовный барометр каждого из выживших. Сначала закройте игру.
+
+Spiritual barometer
+= Духовный барометр
+
+Gorrister
+= Gorrister
+
+Ellen
+= Ellen
+
+Nimdok
+= Nimdok
+
+Ted
+= Ted
+
+Gorrister won
+= Горристер победил
+
+Gorrister failed but lives
+= Горристер проиграл, но жив
+
+ITE.SAV. The items Rif carries, for all seven saves in the file. Close the game first.
+= ITE.SAV. Предметы, которые носит с собой Риф, для всех семи сохранений в файле. Сначала закройте игру.
+
+Save 1
+= Сохранение 1
+
+Save 2
+= Сохранение 2
+
+Save 3
+= Сохранение 3
+
+Save 4
+= Сохранение 4
+
+Save 5
+= Сохранение 5
+
+Save 6
+= Сохранение 6
+
+Save 7
+= Сохранение 7
+
+Game screen: clues, mind maps, deductions, conversations and achievements
+= Экран игры: улики, карты мыслей, умозаключения, разговоры и достижения
+
+Game screen: items and the state of the story
+= Экран игры: предметы и состояние сюжета
+
+Game screen: items Foster carries, from ScummVM saves
+= Экран игры: предметы Фостера, из сохранений ScummVM
+
+Game screen: state of puzzles and items
+= Экран игры: состояние головоломок и предметов
+
+Game screen: items carried
+= Экран игры: предметы при себе
+
+Game screen: dice games won, state of puzzles and items
+= Экран игры: выигранные партии в кости, состояние головоломок и предметов
+
+Game screen: items Van Helsing carries
+= Экран игры: предметы Ван Хельсинга
+
+Game screen: moves, state of puzzles and items
+= Экран игры: ходы, состояние головоломок и предметов
+
+Game screen: money and the state of the story
+= Экран игры: деньги и состояние сюжета
+
+Game screen: score and items carried
+= Экран игры: счёт и предметы при себе
+
+Game screen: spiritual barometer of each survivor, from ScummVM saves
+= Экран игры: духовный барометр каждого из выживших, из сохранений ScummVM
+
+Game screen: items Rif carries in all seven saves
+= Экран игры: предметы Рифа во всех семи сохранениях
+
+Game screen: score and who carries each item
+= Экран игры: счёт и то, у кого находится каждый предмет

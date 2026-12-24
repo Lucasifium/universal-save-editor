@@ -1,0 +1,11 @@
+name = "Egypt II: The Heliopolis Prophecy"
+tab = "Inventory"
+accent = [190, 150, 80]
+kind = "Egypt II save"
+markers = ["/Inventory/Medicine book"]
+subtitle = '<number>.sav from Data\SaveGame in the game folder. The items Tifet carries. Close the game first.'
+
+[[tables]]
+title = "Items"
+path = "/Inventory"
+cols = [["Where it is", "/Where"]]

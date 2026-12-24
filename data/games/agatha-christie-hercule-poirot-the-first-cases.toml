@@ -1,0 +1,37 @@
+name = "Agatha Christie - Hercule Poirot: The First Cases"
+tab = "Clues"
+accent = [90, 110, 150]
+kind = "Hercule Poirot: The First Cases save"
+markers = ["/Clues"]
+subtitle = 'GameData_v3.bin. Clues, mind maps, deductions, conversations and achievements, under the names the game uses. Close the game first.'
+tiles = [["Act", "/Act"], ["Chapter", "/Chapter"]]
+
+[[tables]]
+title = "Clues"
+path = "/Clues"
+cols = [["Found", "/Found"], ["Used", "/Used"]]
+
+[[tables]]
+title = "Mind maps"
+path = "/MindMaps"
+cols = [["Unlocked", "/Unlocked"], ["Complete", "/Complete"]]
+
+[[tables]]
+title = "Deductions"
+path = "/Deductions"
+cols = [["Made", "/Made"]]
+
+[[tables]]
+title = "Places"
+path = "/Places"
+cols = [["Inspected", "/Inspected"], ["Locked", "/Locked"]]
+
+[[tables]]
+title = "Conversations"
+path = "/Talks"
+cols = [["Done", "/Done"]]
+
+[[tables]]
+title = "Achievements"
+path = "/Achievements"
+cols = [["Earned", "/Earned"]]

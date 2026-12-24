@@ -68926,3 +68926,150 @@ Zerg (Brood War)
 
 Protoss (Brood War)
 = Protoss (Brood War)
+
+GameData_v3.bin. Clues, mind maps, deductions, conversations and achievements, under the names the game uses. Close the game first.
+= GameData_v3.bin. Oyunun kullandığı adlarla ipuçları, zihin haritaları, çıkarımlar, konuşmalar ve başarımlar. Önce oyunu kapat.
+
+Mind maps
+= Zihin haritaları
+
+Deductions
+= Çıkarımlar
+
+Made
+= Yapıldı
+
+Inspected
+= İncelendi
+
+Conversations
+= Konuşmalar
+
+Earned
+= Kazanıldı
+
+save<NNN>.tdps from Saved Games\The Dark Path. Items, and the state of the story under the names the game uses. Close the game first.
+= Saved Games\The Dark Path içindeki save<NNN>.tdps. Oyunun kullandığı adlarla eşyalar ve hikâyenin durumu. Önce oyunu kapat.
+
+Where it is
+= Nerede
+
+SKY-VM.<NNN> from the ScummVM saves folder. The items Foster carries. Close the game first.
+= ScummVM kayıt klasöründeki SKY-VM.<NNN>. Foster'ın taşıdığı eşyalar. Önce oyunu kapat.
+
+Save.<NNN> from Users\<profile> in the game folder. The state of puzzles and items under the names the game uses, in French. Close the game first.
+= Oyun klasöründeki Users\<profile> içindeki Save.<NNN>. Oyunun kullandığı Fransızca adlarla bulmacaların ve eşyaların durumu. Önce oyunu kapat.
+
+Papyri
+= Papirüsler
+
+savegame.<number> from the game folder. The items you carry. Close the game first.
+= Oyun klasöründeki savegame.<number>. Taşıdığın eşyalar. Önce oyunu kapat.
+
+Dice games won
+= Kazanılan zar oyunları
+
+save_<number>.jpg. The items Van Helsing carries. The picture holds the save, so keep the file as it is when you copy it. Close the game first.
+= save_<number>.jpg. Van Helsing'in taşıdığı eşyalar. Kayıt resmin içinde durur, bu yüzden dosyayı değiştirmeden kopyala. Önce oyunu kapat.
+
+<number>.sav from Data\SaveGame in the game folder. The items Tifet carries. Close the game first.
+= Oyun klasöründeki Data\SaveGame içindeki <number>.sav. Tifet'in taşıdığı eşyalar. Önce oyunu kapat.
+
+Save<NNNN>Auto.sg1. Every item Fenimore can carry. Close the game first.
+= Save<NNNN>Auto.sg1. Fenimore'un taşıyabileceği bütün eşyalar. Önce oyunu kapat.
+
+Save<NNNN>Auto.v12. Money, and the state of the story under the names the game uses, in Spanish. Close the game first.
+= Save<NNNN>Auto.v12. Para ve oyunun kullandığı İspanyolca adlarla hikâyenin durumu. Önce oyunu kapat.
+
+GK2SG.<number> from the game folder. The score, and who is carrying each item. Close the game first.
+= Oyun klasöründeki GK2SG.<number>. Puan ve her eşyayı kimin taşıdığı. Önce oyunu kapat.
+
+GKSG.<number> from the game folder. The score, and for every item whether Gabriel is carrying it. Close the game first.
+= Oyun klasöründeki GKSG.<number>. Puan ve Gabriel'in hangi eşyaları taşıdığı. Önce oyunu kapat.
+
+ihnm.s<NN> from the ScummVM saves folder. The spiritual barometer of each survivor. Close the game first.
+= ScummVM kayıt klasöründeki ihnm.s<NN>. Hayatta kalan herkesin ruhsal barometresi. Önce oyunu kapat.
+
+Spiritual barometer
+= Ruhsal barometre
+
+Gorrister
+= Gorrister
+
+Ellen
+= Ellen
+
+Nimdok
+= Nimdok
+
+Ted
+= Ted
+
+Gorrister won
+= Gorrister kazandı
+
+Gorrister failed but lives
+= Gorrister başaramadı ama yaşıyor
+
+ITE.SAV. The items Rif carries, for all seven saves in the file. Close the game first.
+= ITE.SAV. Dosyadaki yedi kaydın hepsi için Rif'in taşıdığı eşyalar. Önce oyunu kapat.
+
+Save 1
+= Kayıt 1
+
+Save 2
+= Kayıt 2
+
+Save 3
+= Kayıt 3
+
+Save 4
+= Kayıt 4
+
+Save 5
+= Kayıt 5
+
+Save 6
+= Kayıt 6
+
+Save 7
+= Kayıt 7
+
+Game screen: clues, mind maps, deductions, conversations and achievements
+= Oyun ekranı: ipuçları, zihin haritaları, çıkarımlar, konuşmalar ve başarımlar
+
+Game screen: items and the state of the story
+= Oyun ekranı: eşyalar ve hikâyenin durumu
+
+Game screen: items Foster carries, from ScummVM saves
+= Oyun ekranı: ScummVM kayıtlarından Foster'ın taşıdığı eşyalar
+
+Game screen: state of puzzles and items
+= Oyun ekranı: bulmacaların ve eşyaların durumu
+
+Game screen: items carried
+= Oyun ekranı: taşınan eşyalar
+
+Game screen: dice games won, state of puzzles and items
+= Oyun ekranı: kazanılan zar oyunları, bulmacaların ve eşyaların durumu
+
+Game screen: items Van Helsing carries
+= Oyun ekranı: Van Helsing'in taşıdığı eşyalar
+
+Game screen: moves, state of puzzles and items
+= Oyun ekranı: hamleler, bulmacaların ve eşyaların durumu
+
+Game screen: money and the state of the story
+= Oyun ekranı: para ve hikâyenin durumu
+
+Game screen: score and items carried
+= Oyun ekranı: puan ve taşınan eşyalar
+
+Game screen: spiritual barometer of each survivor, from ScummVM saves
+= Oyun ekranı: ScummVM kayıtlarından hayatta kalan herkesin ruhsal barometresi
+
+Game screen: items Rif carries in all seven saves
+= Oyun ekranı: yedi kaydın hepsinde Rif'in taşıdığı eşyalar
+
+Game screen: score and who carries each item
+= Oyun ekranı: puan ve her eşyayı kimin taşıdığı

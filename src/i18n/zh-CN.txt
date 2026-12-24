@@ -68922,3 +68922,150 @@ Zerg (Brood War)
 
 Protoss (Brood War)
 = 神族 (Brood War)
+
+GameData_v3.bin. Clues, mind maps, deductions, conversations and achievements, under the names the game uses. Close the game first.
+= GameData_v3.bin。线索、思维导图、推理、对话和成就，使用游戏内部的名称。请先关闭游戏。
+
+Mind maps
+= 思维导图
+
+Deductions
+= 推理
+
+Made
+= 已得出
+
+Inspected
+= 已检查
+
+Conversations
+= 对话
+
+Earned
+= 已获得
+
+save<NNN>.tdps from Saved Games\The Dark Path. Items, and the state of the story under the names the game uses. Close the game first.
+= Saved Games\The Dark Path 中的 save<NNN>.tdps。物品和剧情状态，使用游戏内部的名称。请先关闭游戏。
+
+Where it is
+= 所在位置
+
+SKY-VM.<NNN> from the ScummVM saves folder. The items Foster carries. Close the game first.
+= ScummVM 存档文件夹中的 SKY-VM.<NNN>。福斯特携带的物品。请先关闭游戏。
+
+Save.<NNN> from Users\<profile> in the game folder. The state of puzzles and items under the names the game uses, in French. Close the game first.
+= 游戏文件夹 Users\<profile> 中的 Save.<NNN>。谜题和物品的状态，使用游戏内部的法语名称。请先关闭游戏。
+
+Papyri
+= 莎草纸
+
+savegame.<number> from the game folder. The items you carry. Close the game first.
+= 游戏文件夹中的 savegame.<number>。你携带的物品。请先关闭游戏。
+
+Dice games won
+= 赢下的骰子局
+
+save_<number>.jpg. The items Van Helsing carries. The picture holds the save, so keep the file as it is when you copy it. Close the game first.
+= save_<number>.jpg。范海辛携带的物品。存档藏在图片里，复制时请保持文件原样。请先关闭游戏。
+
+<number>.sav from Data\SaveGame in the game folder. The items Tifet carries. Close the game first.
+= 游戏文件夹 Data\SaveGame 中的 <number>.sav。蒂菲特携带的物品。请先关闭游戏。
+
+Save<NNNN>Auto.sg1. Every item Fenimore can carry. Close the game first.
+= Save<NNNN>Auto.sg1。费尼莫尔可以携带的所有物品。请先关闭游戏。
+
+Save<NNNN>Auto.v12. Money, and the state of the story under the names the game uses, in Spanish. Close the game first.
+= Save<NNNN>Auto.v12。金钱和剧情状态，使用游戏内部的西班牙语名称。请先关闭游戏。
+
+GK2SG.<number> from the game folder. The score, and who is carrying each item. Close the game first.
+= 游戏文件夹中的 GK2SG.<number>。分数，以及每件物品由谁携带。请先关闭游戏。
+
+GKSG.<number> from the game folder. The score, and for every item whether Gabriel is carrying it. Close the game first.
+= 游戏文件夹中的 GKSG.<number>。分数，以及加布里埃尔是否携带每件物品。请先关闭游戏。
+
+ihnm.s<NN> from the ScummVM saves folder. The spiritual barometer of each survivor. Close the game first.
+= ScummVM 存档文件夹中的 ihnm.s<NN>。每位幸存者的精神气压计。请先关闭游戏。
+
+Spiritual barometer
+= 精神气压计
+
+Gorrister
+= Gorrister
+
+Ellen
+= Ellen
+
+Nimdok
+= Nimdok
+
+Ted
+= Ted
+
+Gorrister won
+= 戈里斯特获胜
+
+Gorrister failed but lives
+= 戈里斯特失败但幸存
+
+ITE.SAV. The items Rif carries, for all seven saves in the file. Close the game first.
+= ITE.SAV。文件中全部七个存档里里夫携带的物品。请先关闭游戏。
+
+Save 1
+= 存档 1
+
+Save 2
+= 存档 2
+
+Save 3
+= 存档 3
+
+Save 4
+= 存档 4
+
+Save 5
+= 存档 5
+
+Save 6
+= 存档 6
+
+Save 7
+= 存档 7
+
+Game screen: clues, mind maps, deductions, conversations and achievements
+= 游戏界面：线索、思维导图、推理、对话和成就
+
+Game screen: items and the state of the story
+= 游戏界面：物品和剧情状态
+
+Game screen: items Foster carries, from ScummVM saves
+= 游戏界面：福斯特携带的物品，来自 ScummVM 存档
+
+Game screen: state of puzzles and items
+= 游戏界面：谜题和物品的状态
+
+Game screen: items carried
+= 游戏界面：携带的物品
+
+Game screen: dice games won, state of puzzles and items
+= 游戏界面：赢下的骰子局、谜题和物品的状态
+
+Game screen: items Van Helsing carries
+= 游戏界面：范海辛携带的物品
+
+Game screen: moves, state of puzzles and items
+= 游戏界面：移动次数、谜题和物品的状态
+
+Game screen: money and the state of the story
+= 游戏界面：金钱和剧情状态
+
+Game screen: score and items carried
+= 游戏界面：分数和携带的物品
+
+Game screen: spiritual barometer of each survivor, from ScummVM saves
+= 游戏界面：每位幸存者的精神气压计，来自 ScummVM 存档
+
+Game screen: items Rif carries in all seven saves
+= 游戏界面：全部七个存档里里夫携带的物品
+
+Game screen: score and who carries each item
+= 游戏界面：分数和每件物品由谁携带

@@ -1,0 +1,15 @@
+name = "I Have No Mouth, and I Must Scream"
+tab = "Survivors"
+accent = [150, 70, 50]
+kind = "I Have No Mouth, and I Must Scream save"
+markers = ["/Barometer/Gorrister"]
+subtitle = 'ihnm.s<NN> from the ScummVM saves folder. The spiritual barometer of each survivor. Close the game first.'
+tiles = [["Chapter", "/Chapter"]]
+
+[[sections]]
+title = "Spiritual barometer"
+rows = [["Gorrister", "/Barometer/Gorrister"], ["Ellen", "/Barometer/Ellen"], ["Benny", "/Barometer/Benny"], ["Nimdok", "/Barometer/Nimdok"], ["Ted", "/Barometer/Ted"]]
+
+[[sections]]
+title = "Story"
+rows = [["Gorrister won", "/Story/Gorrister won"], ["Gorrister failed but lives", "/Story/Gorrister failed but lives"]]
