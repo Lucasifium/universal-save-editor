@@ -170,7 +170,7 @@ fn wear(ui: &mut Ui, cx: &mut GameCtx, label: &str, p: &str, kind: u8) {
     ui.label(label); // i18n-ok: translated by the caller
     let mut pick = all.iter().position(|b| b.0 == now).unwrap_or(0);
     let was = pick;
-    let r = egui::ComboBox::from_id_salt(p).width(220.0).selected_text(all[pick].1).show_ui(ui, |ui| {
+    let r = egui::ComboBox::from_id_salt(p).width(220.0).selected_text(all[pick].1).icon(crate::widgets::down_arrow).show_ui(ui, |ui| {
         for (i, b) in all.iter().enumerate() {
             ui.selectable_value(&mut pick, i, b.1); // i18n-ok: the game's own name
         }

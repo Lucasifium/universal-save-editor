@@ -69132,3 +69132,137 @@ Regular
 
 Hardened
 = Esperto
+{0} badge
+= {0} distintivo
+
+{0} party member in this slot
+= {0} membro del gruppo in questo slot
+
+Backpack ({0} kind)
+= Zaino ({0} tipo)
+
+{0} free slot
+= {0} spazio libero
+
+The inventory only has {0} free slot.
+= L'inventario ha solo {0} spazio libero.
+
+{0} item carried
+= {0} oggetto trasportato
+
+{0} kind of item to add
+= {0} tipo di oggetto da aggiungere
+
+{0} item matches; type to narrow the list.
+= {0} oggetto corrispondente; digita per restringere l'elenco.
+
+{0} relic. Edit only saves you play offline.
+= {0} reliquia. Modifica solo salvataggi che giochi offline.
+
+{0} animal
+= {0} animale
+
+Goes off in {0} day
+= Va a male tra {0} giorno
+
+{0} card
+= {0} carta
+
+{0} unsaved change
+= {0} modifica non salvata
+
+{0} game with saves ({1} save) — pick one:
+= {0} gioco con salvataggi ({1} salvataggio) — scegline uno:
+
+{0} blueprint known
+= {0} progetto noto
+
+{0} codex entry
+= {0} voce del codex
+
+{0} mission done
+= {0} missione completata
+
+Cycle {0}  ·  {1} duplicant  ·  Oxygen Not Included
+= Ciclo {0}  ·  {1} duplicante  ·  Oxygen Not Included
+
+Inventory ({0} stack)
+= Inventario ({0} pila)
+
+Max crafting materials ({0} stack)
+= Materiali di creazione al massimo ({0} pila)
+
+{0} cinematic seen
+= {0} filmato visto
+
+{0} heart
+= {0} cuore
+
+{0} hour played
+= {0} ora giocata
+
+{0} hour in game
+= {0} ora di gioco
+
+{0} night
+= {0} notte
+
+{0} object scanned
+= {0} oggetto scansionato
+
+{0} radio message heard
+= {0} messaggio radio ascoltato
+
+{0} step
+= {0} passo
+
+{0} ghost identified
+= {0} fantasma identificato
+
+saved {0} time
+= salvato {0} volta
+
+{0} Sim
+= {0} Sim
+
+{0} soldier record
+= {0} record di soldato
+
+{0} flag changed
+= {0} flag modificata
+
+Copied {0} change as text.
+= Copiata {0} modifica come testo.
+
+Imported {0} name.
+= Importato {0} nome.
+
+Show the other {0} game
+= Mostra l'altro gioco ({0})
+
+{0} difference
+= {0} differenza
+
+{0} day ago
+= {0} giorno fa
+
+{0}: {1} byte changed
+= {0}: {1} byte modificato
+
+Checked {0} backup: it reads fine.
+= Controllato {0} backup: si legge correttamente.
+
+Deleted {0} automatic backup and freed {1}.
+= Eliminato {0} backup automatico e liberati {1}.
+
+Whole save folder ({0} backup)
+= Intera cartella dei salvataggi ({0} backup)
+
+{0} file, readable
+= {0} file, leggibile
+
+{0} possible location
+= {0} posizione possibile
+
+{0} room
+= {0} stanza

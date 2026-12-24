@@ -364,7 +364,7 @@ fn pick(ui: &mut Ui, id: &str, names: &[String], default: usize) -> usize {
     let key = ui.make_persistent_id(id);
     let mut k = ui.data(|d| d.get_temp::<usize>(key)).unwrap_or(default).min(names.len().saturating_sub(1));
     if names.len() > 1 {
-        egui::ComboBox::from_id_salt(id).selected_text(names[k].as_str()).show_ui(ui, |ui| {
+        egui::ComboBox::from_id_salt(id).selected_text(names[k].as_str()).icon(crate::widgets::down_arrow).show_ui(ui, |ui| {
             for (i, n) in names.iter().enumerate() {
                 ui.selectable_value(&mut k, i, n.as_str());
             }

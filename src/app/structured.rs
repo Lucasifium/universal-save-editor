@@ -284,13 +284,15 @@ impl App {
         let hint_w = ui.fonts(|f| f.layout_no_wrap(hint.to_string(), egui::TextStyle::Body.resolve(ui.style()), Color32::WHITE).size().x);
         let want = (hint_w + 12.0).clamp(200.0, 320.0);
         let pad = 2.0 * ui.spacing().item_spacing.x + 12.0;
-        // Too little room left after the tabs (a phone, or a small window): the box goes on a
-        // line of its own instead of being squeezed until its hint is cut off.
-        let need = if narrow(ui) { 110.0 } else { want + pad };
-        if ui.available_size_before_wrap().x < need && ui.available_size_before_wrap().x < ui.max_rect().width() - 1.0 {
+        // With many tabs the box shrinks and takes the short hint; it only goes on a line of its
+        // own when not even that fits.
+        const SHORT: f32 = 110.0;
+        let left = ui.available_size_before_wrap().x;
+        if left < SHORT + pad && left < ui.max_rect().width() - 1.0 {
             ui.end_row();
         }
         let room = ui.available_size_before_wrap().x;
+        let hint = if room < want + pad { tr("Find\u{2026}").to_string() } else { hint };
         let w = want.min(room - pad);
         let r = ui.add(TextEdit::singleline(&mut self.game_find).id(id).hint_text(&hint).desired_width(w));
         let r = widgets::named(r, egui::WidgetType::TextEdit, &hint);

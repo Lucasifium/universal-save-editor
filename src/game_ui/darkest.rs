@@ -294,7 +294,7 @@ fn roster(ui: &mut Ui, cx: &mut GameCtx) {
         let titles: Vec<String> = heroes.iter().map(|h| format!("{} ({})", h.name, h.class)).collect();
         ui.horizontal(|ui| {
             ui.label(tr("Hero"));
-            let r = egui::ComboBox::from_id_salt("dd_hero_combo").width(240.0).selected_text(&titles[sel]).show_ui(ui, |ui| {
+            let r = egui::ComboBox::from_id_salt("dd_hero_combo").width(240.0).selected_text(&titles[sel]).icon(crate::widgets::down_arrow).show_ui(ui, |ui| {
                 for (i, t) in titles.iter().enumerate() {
                     ui.selectable_value(&mut sel, i, t);
                 }
@@ -321,7 +321,7 @@ fn level_pick(ui: &mut Ui, cx: &mut GameCtx, h: &Hero) {
     let now = level(cx.int(&p).unwrap_or(0));
     let mut pick = now;
     ui.add_enabled_ui(cx.can_edit(&p), |ui| {
-        let r = egui::ComboBox::from_id_salt(&p).width(50.0).selected_text(now.to_string()).show_ui(ui, |ui| {
+        let r = egui::ComboBox::from_id_salt(&p).width(50.0).selected_text(now.to_string()).icon(crate::widgets::down_arrow).show_ui(ui, |ui| {
             for i in 0..LEVELS.len() {
                 ui.selectable_value(&mut pick, i, i.to_string());
             }

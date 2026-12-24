@@ -204,7 +204,7 @@ impl App {
                             for (k, ch) in p.codes[i].choices.clone().iter().enumerate() {
                                 let cur = p.picks[i][k];
                                 let shown = ch.values.get(cur).map(|v| v.1.clone()).unwrap_or_default();
-                                egui::ComboBox::from_id_salt(("patch_pick", i, k)).selected_text(shown).show_ui(ui, |ui| {
+                                egui::ComboBox::from_id_salt(("patch_pick", i, k)).selected_text(shown).icon(crate::widgets::down_arrow).show_ui(ui, |ui| {
                                     for (j, (_, n)) in ch.values.iter().enumerate() {
                                         ui.selectable_value(&mut p.picks[i][k], j, n);
                                     }

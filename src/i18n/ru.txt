@@ -69126,3 +69126,137 @@ Regular
 
 Hardened
 = Закалённый
+{0} badge
+= Значков: {0}
+
+{0} party member in this slot
+= Участников отряда в этом слоте: {0}
+
+Backpack ({0} kind)
+= Рюкзак (видов: {0})
+
+{0} free slot
+= Свободных ячеек: {0}
+
+The inventory only has {0} free slot.
+= В инвентаре свободна только {0} ячейка.
+
+{0} item carried
+= Предметов при себе: {0}
+
+{0} kind of item to add
+= Видов предметов для добавления: {0}
+
+{0} item matches; type to narrow the list.
+= Подходящих предметов: {0}; введите текст, чтобы сузить список.
+
+{0} relic. Edit only saves you play offline.
+= Реликвий: {0}. Правьте только сохранения, в которые играете офлайн.
+
+{0} animal
+= Животных: {0}
+
+Goes off in {0} day
+= Испортится через {0} дн.
+
+{0} card
+= Карт: {0}
+
+{0} unsaved change
+= Несохранённых изменений: {0}
+
+{0} game with saves ({1} save) — pick one:
+= Игр с сохранениями: {0} (сохранений: {1}) — выберите одну:
+
+{0} blueprint known
+= Известно чертежей: {0}
+
+{0} codex entry
+= Записей кодекса: {0}
+
+{0} mission done
+= Выполнено миссий: {0}
+
+Cycle {0}  ·  {1} duplicant  ·  Oxygen Not Included
+= Цикл {0}  ·  дубликантов: {1}  ·  Oxygen Not Included
+
+Inventory ({0} stack)
+= Инвентарь (стопок: {0})
+
+Max crafting materials ({0} stack)
+= Максимум материалов для крафта (стопок: {0})
+
+{0} cinematic seen
+= Просмотрено роликов: {0}
+
+{0} heart
+= Сердец: {0}
+
+{0} hour played
+= Часов игры: {0}
+
+{0} hour in game
+= Часов в игре: {0}
+
+{0} night
+= Ночей: {0}
+
+{0} object scanned
+= Просканировано объектов: {0}
+
+{0} radio message heard
+= Прослушано радиосообщений: {0}
+
+{0} step
+= Шагов: {0}
+
+{0} ghost identified
+= Опознано призраков: {0}
+
+saved {0} time
+= сохранено раз: {0}
+
+{0} Sim
+= Симов: {0}
+
+{0} soldier record
+= Записей солдат: {0}
+
+{0} flag changed
+= Изменено флагов: {0}
+
+Copied {0} change as text.
+= Скопировано изменений в виде текста: {0}.
+
+Imported {0} name.
+= Импортировано имён: {0}.
+
+Show the other {0} game
+= Показать остальную игру ({0})
+
+{0} difference
+= Различий: {0}
+
+{0} day ago
+= {0} дн. назад
+
+{0}: {1} byte changed
+= {0}: изменено байт: {1}
+
+Checked {0} backup: it reads fine.
+= Проверено резервных копий: {0}. Копия читается без ошибок.
+
+Deleted {0} automatic backup and freed {1}.
+= Удалено автоматических резервных копий: {0}, освобождено {1}.
+
+Whole save folder ({0} backup)
+= Вся папка сохранения (резервных копий: {0})
+
+{0} file, readable
+= Файлов: {0}, все читаются
+
+{0} possible location
+= Возможных мест: {0}
+
+{0} room
+= Комнат: {0}

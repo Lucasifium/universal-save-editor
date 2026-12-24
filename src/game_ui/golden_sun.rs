@@ -213,7 +213,7 @@ fn djinn_grid(ui: &mut Ui, cx: &mut GameCtx, party_p: &str, party: &[String], pe
                         None => "\u{2014}".to_string(),
                     };
                     let shown = if changed { RichText::new(shown).size(crate::theme::size::CAPTION).color(crate::theme::fg(ui, crate::theme::MODIFIED)) } else { RichText::new(shown).size(crate::theme::size::CAPTION) };
-                    egui::ComboBox::from_id_salt(("gs_djinn", e, bit)).selected_text(shown).width(120.0).show_ui(ui, |ui| {
+                    egui::ComboBox::from_id_salt(("gs_djinn", e, bit)).selected_text(shown).width(120.0).icon(crate::widgets::down_arrow).show_ui(ui, |ui| {
                         ui.selectable_value(&mut pick, None, format!("\u{2014} {}", tr("nobody")));
                         for (i, n) in names.iter().enumerate() {
                             ui.selectable_value(&mut pick, Some((i, true)), format!("{n} \u{00B7} {}", tr("set")));

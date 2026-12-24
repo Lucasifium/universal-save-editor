@@ -261,6 +261,13 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                         })
                         .response
                         .on_hover_text(tr("How the list is grouped while no name is typed"));
+                    // The two buttons move to a new row together, so Close is never left on its own.
+                    let font = egui::TextStyle::Button.resolve(ui.style());
+                    let width = |t: &str| ui.fonts(|f| f.layout_no_wrap(t.to_string(), font.clone(), Color32::WHITE).size().x) + 2.0 * ui.spacing().button_padding.x;
+                    let need = width(tr("Search again")) + ui.spacing().item_spacing.x + width(tr("Close"));
+                    if ui.available_size_before_wrap().x < need {
+                        ui.end_row();
+                    }
                     if ui
                         .add_enabled(!searching, egui::Button::new(tr("Search again")))
                         .on_hover_text(tr("The saves found before are remembered and checked first. Search again looks through all the usual places on this computer for games added since."))
@@ -329,7 +336,10 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                     ScrollArea::vertical().id_salt("gp_list").auto_shrink([false, false]).show_locked(ui, |ui| {
                         let row = |ui: &mut egui::Ui, i: usize, picked: &mut Option<usize>| {
                             // Rows out of sight only take up their room: the list can hold every game.
-                            let at = egui::Rect::from_min_size(ui.cursor().min, egui::vec2(ui.available_width(), row_h.get()));
+                            // A long name takes two lines, so each row's height is remembered.
+                            let seen = ui.id().with(("row_height", i, ui.available_width() as u32));
+                            let height = ui.data(|d| d.get_temp::<f32>(seen)).unwrap_or(row_h.get());
+                            let at = egui::Rect::from_min_size(ui.cursor().min, egui::vec2(ui.available_width(), height));
                             if row_h.get() > 0.0 && !ui.is_rect_visible(at) {
                                 ui.allocate_space(at.size());
                                 return;
@@ -340,14 +350,14 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                                 Some(f) => trf("{0} found", &[&f.len()]),
                                 None => tr("looking\u{2026}").to_string(),
                             };
-                            let drawn = ui.horizontal(|ui| {
+                            let drawn = ui.horizontal_top(|ui| {
                                 let l = crate::game_search::facts(i).level;
                                 let color = match l {
                                     crate::games::Level::Screen => theme::OK,
                                     crate::games::Level::Values => theme::ACCENT,
                                     crate::games::Level::Hex => theme::WARN,
                                 };
-                                // The name gives way (with the whole text on hover) so the badge always stays beside it.
+                                // A long name wraps, and the badge stays beside it.
                                 let chip_w = ui.fonts(|f| f.layout_no_wrap(l.label().to_string(), crate::theme::font(crate::theme::size::CAPTION), color).size().x) + 16.0;
                                 // The star: starred games are listed first, and on the start page.
                                 let fav = is_fav(i);
@@ -360,18 +370,22 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                                 let name_w = (ui.available_width() - chip_w - ui.spacing().item_spacing.x).max(60.0);
                                 let text = format!("{}  \u{00B7}  {n}", g.name);
                                 let r = ui
-                                    .allocate_ui_with_layout(egui::vec2(name_w, ui.spacing().interact_size.y), egui::Layout::left_to_right(egui::Align::Center), |ui| {
-                                        ui.style_mut().wrap_mode = Some(egui::TextWrapMode::Truncate);
-                                        ui.selectable_label(*picked == Some(i), text.clone())
+                                    .allocate_ui_with_layout(egui::vec2(name_w, ui.spacing().interact_size.y), egui::Layout::top_down(egui::Align::Min), |ui| {
+                                        ui.style_mut().wrap_mode = Some(egui::TextWrapMode::Wrap);
+                                        ui.selectable_label(*picked == Some(i), text)
                                     })
                                     .inner;
                                 if r.clicked() {
                                     *picked = Some(i);
                                 }
-                                r.on_hover_text(text);
                                 App::chip(ui, l.label(), color).on_hover_text(l.hint());
                             });
-                            row_h.set(drawn.response.rect.height());
+                            let height = drawn.response.rect.height();
+                            ui.data_mut(|d| d.insert_temp(seen, height));
+                            // Rows not seen yet are taken to be one line high.
+                            if row_h.get() == 0.0 || height < row_h.get() {
+                                row_h.set(height);
+                            }
                         };
                         if !typed.is_empty() {
                             ui.label(RichText::new(if guessed { tr("No name matches exactly. Did you mean:").to_string() } else { trf("Games found: {0}", &[&typed.len()]) }).strong());

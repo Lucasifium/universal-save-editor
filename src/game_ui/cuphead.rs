@@ -70,7 +70,7 @@ fn equip(ui: &mut Ui, cx: &mut GameCtx, caption: &str, p: &str, own: &[i64], all
     let mut pick = cur;
     ui.label(caption); // i18n-ok: the caller passes a translated text
     let text = if cur == NONE { tr("None").to_string() } else { name_of(all, cur) };
-    egui::ComboBox::from_id_salt(("cuphead_equip", p)).width(160.0).selected_text(text).show_ui(ui, |ui| {
+    egui::ComboBox::from_id_salt(("cuphead_equip", p)).width(160.0).selected_text(text).icon(crate::widgets::down_arrow).show_ui(ui, |ui| {
         if may_be_empty {
             ui.selectable_value(&mut pick, NONE, tr("None"));
         }

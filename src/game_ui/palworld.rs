@@ -349,7 +349,7 @@ fn passives(ui: &mut Ui, cx: &mut GameCtx, p: &str) {
         }
         let mut pick: Option<String> = None;
         ui.add_enabled_ui(editable, |ui| {
-            egui::ComboBox::from_id_salt(("pal_passive", &sp)).width(240.0).selected_text(RichText::new(shown).color(c)).show_ui(ui, |ui| {
+            egui::ComboBox::from_id_salt(("pal_passive", &sp)).width(240.0).selected_text(RichText::new(shown).color(c)).icon(crate::widgets::down_arrow).show_ui(ui, |ui| {
                 if !cur.is_empty() && ui.selectable_label(false, tr("(none)")).clicked() {
                     pick = Some(String::new());
                 }

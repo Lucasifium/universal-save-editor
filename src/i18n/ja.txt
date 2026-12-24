@@ -69128,3 +69128,137 @@ Regular
 
 Hardened
 = 熟練兵
+{0} badge
+= バッジ{0}個
+
+{0} party member in this slot
+= このスロットのパーティメンバー: {0} 人
+
+Backpack ({0} kind)
+= バックパック（{0} 種類）
+
+{0} free slot
+= 空きスロット：{0}
+
+The inventory only has {0} free slot.
+= 持ち物の空き枠は{0}個だけです。
+
+{0} item carried
+= 所持品 {0}個
+
+{0} kind of item to add
+= 追加するアイテム {0} 種類
+
+{0} item matches; type to narrow the list.
+= {0} 個のアイテムが該当します。入力して絞り込んでください。
+
+{0} relic. Edit only saves you play offline.
+= 遺物 {0} 個。オフラインで遊ぶセーブだけを編集してください。
+
+{0} animal
+= 動物 {0} 頭
+
+Goes off in {0} day
+= あと{0}日で腐ります
+
+{0} card
+= {0}枚
+
+{0} unsaved change
+= 未保存の変更 {0} 件
+
+{0} game with saves ({1} save) — pick one:
+= セーブのあるゲーム {0} 本（セーブ {1} 件）— 選んでください:
+
+{0} blueprint known
+= 既知の設計図 {0} 件
+
+{0} codex entry
+= コデックス {0} 件
+
+{0} mission done
+= 完了ミッション {0} 件
+
+Cycle {0}  ·  {1} duplicant  ·  Oxygen Not Included
+= サイクル {0}  ·  デュプリカント {1} 人  ·  Oxygen Not Included
+
+Inventory ({0} stack)
+= インベントリ（{0} スタック）
+
+Max crafting materials ({0} stack)
+= クラフト素材を最大に ({0} スタック)
+
+{0} cinematic seen
+= 視聴済みシネマティック {0} 件
+
+{0} heart
+= ハート {0}
+
+{0} hour played
+= プレイ時間 {0} 時間
+
+{0} hour in game
+= ゲーム内 {0} 時間
+
+{0} night
+= {0} 夜
+
+{0} object scanned
+= スキャン済みオブジェクト {0} 個
+
+{0} radio message heard
+= 聞いた無線メッセージ {0} 件
+
+{0} step
+= {0} 歩
+
+{0} ghost identified
+= 識別したゴースト{0}体
+
+saved {0} time
+= {0}回セーブ
+
+{0} Sim
+= シム{0}人
+
+{0} soldier record
+= 兵士記録 {0} 件
+
+{0} flag changed
+= {0} 個のフラグを変更
+
+Copied {0} change as text.
+= {0} 件の変更をテキストとしてコピーしました。
+
+Imported {0} name.
+= {0} 件の名前をインポートしました。
+
+Show the other {0} game
+= ほかの {0} 本のゲームを表示
+
+{0} difference
+= {0} 件の違い
+
+{0} day ago
+= {0} 日前
+
+{0}: {1} byte changed
+= {0}：{1} バイト変更
+
+Checked {0} backup: it reads fine.
+= {0} 件のバックアップを確認しました。すべて正常に読み込めます。
+
+Deleted {0} automatic backup and freed {1}.
+= 自動バックアップを {0} 件削除し、{1} を空けました。
+
+Whole save folder ({0} backup)
+= セーブフォルダー全体（バックアップ {0} 件）
+
+{0} file, readable
+= {0} ファイル、すべて読み込み可能
+
+{0} possible location
+= 候補 {0} か所
+
+{0} room
+= {0} 部屋

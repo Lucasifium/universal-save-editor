@@ -69127,3 +69127,137 @@ Regular
 
 Hardened
 = Tecrübeli
+{0} badge
+= {0} rozet
+
+{0} party member in this slot
+= Bu slottaki {0} grup üyesi
+
+Backpack ({0} kind)
+= Sırt çantası ({0} tür)
+
+{0} free slot
+= {0} boş yuva
+
+The inventory only has {0} free slot.
+= Envanterde yalnızca {0} boş yuva var.
+
+{0} item carried
+= Taşınan eşya: {0}
+
+{0} kind of item to add
+= Eklenecek {0} eşya türü
+
+{0} item matches; type to narrow the list.
+= {0} eşya eşleşiyor; listeyi daraltmak için yazın.
+
+{0} relic. Edit only saves you play offline.
+= {0} kalıntı. Yalnızca çevrim dışı oynadığınız kayıtları düzenleyin.
+
+{0} animal
+= {0} hayvan
+
+Goes off in {0} day
+= {0} gün içinde bozulur
+
+{0} card
+= {0} kart
+
+{0} unsaved change
+= {0} kaydedilmemiş değişiklik
+
+{0} game with saves ({1} save) — pick one:
+= Kayıtlı {0} oyun ({1} kayıt) — birini seçin:
+
+{0} blueprint known
+= {0} bilinen şema
+
+{0} codex entry
+= {0} kodeks girdisi
+
+{0} mission done
+= {0} görev tamamlandı
+
+Cycle {0}  ·  {1} duplicant  ·  Oxygen Not Included
+= Döngü {0}  ·  {1} duplicant  ·  Oxygen Not Included
+
+Inventory ({0} stack)
+= Envanter ({0} yığın)
+
+Max crafting materials ({0} stack)
+= Üretim malzemelerini en üste çıkar ({0} yığın)
+
+{0} cinematic seen
+= {0} ara sahne izlendi
+
+{0} heart
+= {0} kalp
+
+{0} hour played
+= {0} saat oynandı
+
+{0} hour in game
+= oyunda {0} saat
+
+{0} night
+= {0} gece
+
+{0} object scanned
+= {0} nesne tarandı
+
+{0} radio message heard
+= {0} telsiz mesajı dinlendi
+
+{0} step
+= {0} adım
+
+{0} ghost identified
+= {0} hayalet tanımlandı
+
+saved {0} time
+= {0} kez kaydedildi
+
+{0} Sim
+= {0} Sim
+
+{0} soldier record
+= {0} asker kaydı
+
+{0} flag changed
+= {0} bayrak değişti
+
+Copied {0} change as text.
+= {0} değişiklik metin olarak kopyalandı.
+
+Imported {0} name.
+= {0} ad içe aktarıldı.
+
+Show the other {0} game
+= Diğer {0} oyunu göster
+
+{0} difference
+= {0} fark
+
+{0} day ago
+= {0} gün önce
+
+{0}: {1} byte changed
+= {0}: {1} bayt değişti
+
+Checked {0} backup: it reads fine.
+= {0} yedek denetlendi: hepsi sorunsuz okunuyor.
+
+Deleted {0} automatic backup and freed {1}.
+= {0} otomatik yedek silindi ve {1} yer açıldı.
+
+Whole save folder ({0} backup)
+= Tüm kayıt klasörü ({0} yedek)
+
+{0} file, readable
+= {0} dosya, hepsi okunabilir
+
+{0} possible location
+= {0} olası yer
+
+{0} room
+= {0} oda

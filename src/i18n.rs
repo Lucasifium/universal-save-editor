@@ -18,6 +18,9 @@ use std::sync::OnceLock;
 #[cfg_attr(not(test), allow(dead_code))]
 pub mod pack;
 
+mod counts;
+use counts::ONE;
+
 /// The id (`pack::text_id`) of every English text, eight bytes each.
 static TEXT_IDS: &[u8] = include_bytes!(concat!(env!("OUT_DIR"), "/i18n_ids.bin"));
 
@@ -205,7 +208,8 @@ pub fn tr(s: &'static str) -> &'static str {
 
 /// `tr`, then `{0}`, `{1}`… replaced by `args`.
 pub fn trf(s: &'static str, args: &[&dyn std::fmt::Display]) -> String {
-    let mut out = tr(s).to_string();
+    let single = ONE.iter().find(|(many, count, _)| *many == s && args.get(*count).is_some_and(|a| a.to_string() == "1"));
+    let mut out = tr(single.map_or(s, |(_, _, one)| one)).to_string();
     for (i, a) in args.iter().enumerate() {
         out = out.replace(&format!("{{{i}}}"), &a.to_string());
     }

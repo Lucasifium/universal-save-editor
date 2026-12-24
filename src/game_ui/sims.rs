@@ -173,7 +173,7 @@ fn teach(ui: &mut Ui, cx: &mut GameCtx, id: &str, mut skills: Vec<(String, Strin
     let r = egui::ComboBox::from_id_salt(id)
         .width(180.0)
         .selected_text(tr("Choose\u{2026}"))
-        .show_ui(ui, |ui| {
+        .icon(crate::widgets::down_arrow).show_ui(ui, |ui| {
             for (k, p) in &skills {
                 if ui.selectable_label(false, crate::i18n::tr_any(k)).clicked() {
                     cx.set(p, Value::from(1));

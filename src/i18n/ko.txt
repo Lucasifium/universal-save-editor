@@ -69096,3 +69096,137 @@ Regular
 
 Hardened
 = 숙련병
+{0} badge
+= 배지 {0}개
+
+{0} party member in this slot
+= 이 슬롯의 파티 멤버 {0}명
+
+Backpack ({0} kind)
+= 배낭({0}종)
+
+{0} free slot
+= 빈 칸 {0}개
+
+The inventory only has {0} free slot.
+= 인벤토리의 빈 칸이 {0}개뿐입니다.
+
+{0} item carried
+= 소지품 {0}개
+
+{0} kind of item to add
+= 추가할 아이템 종류 {0}개
+
+{0} item matches; type to narrow the list.
+= 아이템 {0}개 일치. 입력하여 목록을 좁히세요.
+
+{0} relic. Edit only saves you play offline.
+= 유물 {0}개. 오프라인으로 플레이하는 세이브만 편집하세요.
+
+{0} animal
+= 동물 {0}마리
+
+Goes off in {0} day
+= {0}일 후 상함
+
+{0} card
+= 카드 {0}장
+
+{0} unsaved change
+= 저장하지 않은 변경 {0}건
+
+{0} game with saves ({1} save) — pick one:
+= 세이브가 있는 게임 {0}개 (세이브 {1}개) — 하나를 선택하세요:
+
+{0} blueprint known
+= 알고 있는 설계도 {0}개
+
+{0} codex entry
+= 코덱스 항목 {0}개
+
+{0} mission done
+= 완료한 미션 {0}개
+
+Cycle {0}  ·  {1} duplicant  ·  Oxygen Not Included
+= {0}주기  ·  듀플리컨트 {1}명  ·  Oxygen Not Included
+
+Inventory ({0} stack)
+= 인벤토리({0}스택)
+
+Max crafting materials ({0} stack)
+= 제작 재료 최대로 ({0}스택)
+
+{0} cinematic seen
+= 시청한 시네마틱 {0}개
+
+{0} heart
+= 하트 {0}개
+
+{0} hour played
+= {0}시간 플레이
+
+{0} hour in game
+= 게임 내 {0}시간
+
+{0} night
+= {0}일 밤
+
+{0} object scanned
+= 스캔한 오브젝트 {0}개
+
+{0} radio message heard
+= 들은 무전 메시지 {0}개
+
+{0} step
+= {0}걸음
+
+{0} ghost identified
+= 식별한 유령 {0}개
+
+saved {0} time
+= {0}회 저장됨
+
+{0} Sim
+= 심 {0}명
+
+{0} soldier record
+= 병사 기록 {0}개
+
+{0} flag changed
+= {0}개 플래그 변경됨
+
+Copied {0} change as text.
+= 변경 사항 {0}개를 텍스트로 복사했습니다.
+
+Imported {0} name.
+= 이름 {0}개를 가져왔습니다.
+
+Show the other {0} game
+= 다른 게임 {0}개 표시
+
+{0} difference
+= 차이 {0}개
+
+{0} day ago
+= {0}일 전
+
+{0}: {1} byte changed
+= {0}: {1}바이트 변경됨
+
+Checked {0} backup: it reads fine.
+= 백업 {0}개를 확인했습니다. 모두 정상적으로 읽힙니다.
+
+Deleted {0} automatic backup and freed {1}.
+= 자동 백업 {0}개를 삭제하여 {1}을(를) 확보했습니다.
+
+Whole save folder ({0} backup)
+= 세이브 폴더 전체(백업 {0}개)
+
+{0} file, readable
+= 파일 {0}개, 모두 읽을 수 있음
+
+{0} possible location
+= 가능한 위치 {0}곳
+
+{0} room
+= {0}개 방

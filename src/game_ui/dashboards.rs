@@ -147,7 +147,7 @@ impl HeaderTexts {
         ui.horizontal(|ui| {
             ui.label(tr("Text encoding"));
             let names = crate::fmt::bethesda::TEXT_ENCODINGS;
-            egui::ComboBox::from_id_salt("beth_text_encoding").selected_text(tr_any(names[self.enc.min(names.len() - 1)])).show_ui(ui, |ui| {
+            egui::ComboBox::from_id_salt("beth_text_encoding").selected_text(tr_any(names[self.enc.min(names.len() - 1)])).icon(crate::widgets::down_arrow).show_ui(ui, |ui| {
                 for (i, n) in names.iter().enumerate() {
                     ui.selectable_value(&mut pick, i, tr_any(n));
                 }
@@ -1026,7 +1026,7 @@ fn onimusha_add_material(ui: &mut Ui, cx: &mut GameCtx, items: &str, slot: usize
     ui.horizontal_wrapped(|ui| {
         ui.label(tr("Add material:"));
         let current = missing.iter().find(|(m, _)| *m == pick).map_or("", |(_, n)| n);
-        egui::ComboBox::from_id_salt(("oni_add_pick", slot)).selected_text(current).show_ui(ui, |ui| {
+        egui::ComboBox::from_id_salt(("oni_add_pick", slot)).selected_text(current).icon(crate::widgets::down_arrow).show_ui(ui, |ui| {
             for (m, n) in &missing {
                 ui.selectable_value(&mut pick, *m, *n);
             }

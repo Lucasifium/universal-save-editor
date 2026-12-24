@@ -69130,3 +69130,137 @@ Regular
 
 Hardened
 = Zahartowany
+{0} badge
+= Odznaki: {0}
+
+{0} party member in this slot
+= Członkowie drużyny w tym slocie: {0}
+
+Backpack ({0} kind)
+= Plecak ({0} rodzaj)
+
+{0} free slot
+= Wolne miejsca: {0}
+
+The inventory only has {0} free slot.
+= W ekwipunku jest tylko {0} wolne miejsce.
+
+{0} item carried
+= Niesione przedmioty: {0}
+
+{0} kind of item to add
+= Rodzajów przedmiotów do dodania: {0}
+
+{0} item matches; type to narrow the list.
+= Pasujących przedmiotów: {0}; wpisz tekst, aby zawęzić listę.
+
+{0} relic. Edit only saves you play offline.
+= Reliktów: {0}. Edytuj tylko zapisy, w które grasz offline.
+
+{0} animal
+= Zwierzęta: {0}
+
+Goes off in {0} day
+= Zepsuje się za {0} dzień
+
+{0} card
+= Karty: {0}
+
+{0} unsaved change
+= Niezapisane zmiany: {0}
+
+{0} game with saves ({1} save) — pick one:
+= Gry z zapisami: {0} (zapisy: {1}) — wybierz jedną:
+
+{0} blueprint known
+= Znane schematy: {0}
+
+{0} codex entry
+= Wpisy kodeksu: {0}
+
+{0} mission done
+= Wykonane misje: {0}
+
+Cycle {0}  ·  {1} duplicant  ·  Oxygen Not Included
+= Cykl {0}  ·  {1} duplikant  ·  Oxygen Not Included
+
+Inventory ({0} stack)
+= Ekwipunek ({0} stos)
+
+Max crafting materials ({0} stack)
+= Maksymalna liczba materiałów do wytwarzania ({0} stos)
+
+{0} cinematic seen
+= {0} obejrzany przerywnik
+
+{0} heart
+= {0} serce
+
+{0} hour played
+= {0} godz. gry
+
+{0} hour in game
+= {0} godz. w grze
+
+{0} night
+= {0} noc
+
+{0} object scanned
+= {0} zeskanowany obiekt
+
+{0} radio message heard
+= {0} usłyszany komunikat radiowy
+
+{0} step
+= {0} krok
+
+{0} ghost identified
+= Zidentyfikowane duchy: {0}
+
+saved {0} time
+= zapisano {0} raz
+
+{0} Sim
+= Simów: {0}
+
+{0} soldier record
+= Rekordy żołnierzy: {0}
+
+{0} flag changed
+= Zmienione flagi: {0}
+
+Copied {0} change as text.
+= Skopiowano zmiany jako tekst: {0}.
+
+Imported {0} name.
+= Zaimportowano nazwy: {0}.
+
+Show the other {0} game
+= Pokaż pozostałą grę ({0})
+
+{0} difference
+= Różnice: {0}
+
+{0} day ago
+= {0} dzień temu
+
+{0}: {1} byte changed
+= {0}: zmieniono bajtów: {1}
+
+Checked {0} backup: it reads fine.
+= Sprawdzono kopię zapasową ({0}): odczytuje się poprawnie.
+
+Deleted {0} automatic backup and freed {1}.
+= Usunięto automatyczne kopie zapasowe ({0}) i zwolniono {1}.
+
+Whole save folder ({0} backup)
+= Cały folder zapisów (kopii zapasowych: {0})
+
+{0} file, readable
+= plików: {0}, wszystkie możliwe do odczytania
+
+{0} possible location
+= Możliwe miejsca: {0}
+
+{0} room
+= {0} pomieszczenie

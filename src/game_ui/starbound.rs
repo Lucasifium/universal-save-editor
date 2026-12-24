@@ -3,7 +3,7 @@
 //! the record. Items are shown by name (generated weapons carry theirs in the save).
 //! Values are found by name and left out when a save doesn't have them.
 
-use crate::i18n::{tr, trf, tr_any};
+use crate::i18n::{tr, trf, tr_any, tx};
 use super::{columns, fact, fmt_num, hero, join, keys, panel, tabs, words, GameCtx};
 use crate::fmt::starbound::extras::{self, NEW_ITEMS, RECIPES, RECIPE_GROUPS, TECHS, TECH_LIST, WEARING};
 use crate::json_view::pointer_escape;
@@ -307,9 +307,9 @@ fn character(ui: &mut Ui, cx: &mut GameCtx) {
             cx.grid_row(ui, "Play time (seconds)", "/log/playTime", 140.0);
             cx.grid_row(ui, "Intro done", "/log/introComplete", 100.0);
         });
-        for (p, what) in [("/log/scannedObjects", tr("{0} objects scanned")), ("/log/cinematics", tr("{0} cinematics seen")), ("/log/radioMessages", tr("{0} radio messages heard"))] {
+        for (p, what) in [("/log/scannedObjects", tx("{0} objects scanned")), ("/log/cinematics", tx("{0} cinematics seen")), ("/log/radioMessages", tx("{0} radio messages heard"))] {
             if let Some(Value::Array(a)) = cx.get(p) {
-                ui.label(what.replace("{0}", &fmt_num(a.len() as f64)));
+                ui.label(trf(what, &[&fmt_num(a.len() as f64)]));
             }
         }
     });

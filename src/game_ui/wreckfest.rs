@@ -56,7 +56,7 @@ fn pick(ui: &mut Ui, id: impl std::hash::Hash, shown: &str, now: Option<Paint>, 
     };
     ui.horizontal(|ui| {
         patch(ui, now);
-        egui::ComboBox::from_id_salt(id).width(170.0).selected_text(shown).show_ui(ui, |ui| {
+        egui::ComboBox::from_id_salt(id).width(170.0).selected_text(shown).icon(crate::widgets::down_arrow).show_ui(ui, |ui| {
             if factory && ui.selectable_label(false, tr("Factory paint")).clicked() {
                 hit = Some(None);
             }

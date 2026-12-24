@@ -2635,7 +2635,7 @@ fn pick_row(cx: &mut GameCtx, ui: &mut Ui, c: &choices::Pick) {
     let mut to = None;
     let editable = cx.can_edit(c.ptr);
     ui.add_enabled_ui(editable, |ui| {
-        let r = egui::ComboBox::from_id_salt(("simple_pick", c.ptr)).width(200.0).selected_text(shown).show_ui(ui, |ui| {
+        let r = egui::ComboBox::from_id_salt(("simple_pick", c.ptr)).width(200.0).selected_text(shown).icon(crate::widgets::down_arrow).show_ui(ui, |ui| {
             for (v, n) in none.iter().chain(c.names) {
                 if ui.selectable_label(*v == cur, *n).clicked() && *v != cur {
                     to = Some(*v);

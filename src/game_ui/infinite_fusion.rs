@@ -592,7 +592,7 @@ fn nature_row(ui: &mut Ui, cx: &mut GameCtx, m: &str, id: &str) {
     ui.label(RichText::new(tr("Nature")).color(c));
     let mut pick = None;
     ui.add_enabled_ui(cx.can_edit(&p), |ui| {
-        let combo = egui::ComboBox::from_id_salt((id, "nature")).selected_text(nice(&cur)).width(row_width(ui, 0.0)).show_ui(ui, |ui| {
+        let combo = egui::ComboBox::from_id_salt((id, "nature")).selected_text(nice(&cur)).width(row_width(ui, 0.0)).icon(crate::widgets::down_arrow).show_ui(ui, |ui| {
             for n in NATURES {
                 let v = format!(":{n}");
                 if ui.selectable_label(v == cur, nature_label(n)).clicked() && v != cur {

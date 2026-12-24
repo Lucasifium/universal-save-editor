@@ -16,6 +16,10 @@
 - The Preferences window is as tall as its settings need and scrolls only in a short program window, instead of stopping partway.
 - Titan Quest: no empty Record tab for a character file without kill and death counts.
 - BONELAB: a new screen for unlocked avatars, weapons and items, ammunition by level and the weapons in your holsters.
+- Counts of one read correctly, such as "1 badge" and "1 free slot".
+- Find saves shows long game names in full, and Close no longer ends up on a row of its own.
+- On screens with many tabs the find box shrinks before it moves to a second row.
+- Drop-down arrows point down wherever they are on the screen.
 
 ## 0.9.18
 

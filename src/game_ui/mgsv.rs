@@ -194,7 +194,7 @@ fn research(ui: &mut Ui, cx: &mut GameCtx) {
         ui.horizontal(|ui| {
             ui.label(tr("Show"));
             let current = if filter.is_empty() { tr("All types") } else { kind_label(&filter) };
-            let combo = eframe::egui::ComboBox::from_id_salt("mgsv_research_filter").selected_text(current).show_ui(ui, |ui| {
+            let combo = eframe::egui::ComboBox::from_id_salt("mgsv_research_filter").selected_text(current).icon(crate::widgets::down_arrow).show_ui(ui, |ui| {
                 ui.selectable_value(&mut filter, String::new(), tr("All types"));
                 for k in &kinds {
                     ui.selectable_value(&mut filter, k.to_string(), kind_label(k));
@@ -323,7 +323,7 @@ fn staff(ui: &mut Ui, cx: &mut GameCtx) {
         let mut filter: String = ui.memory_mut(|m| m.data.get_temp::<String>(filter_id)).unwrap_or_else(|| "All sections".into());
         ui.horizontal(|ui| {
             ui.label(tr("Show"));
-            let combo = eframe::egui::ComboBox::from_id_salt("mgsv_sec_filter").selected_text(crate::i18n::tr_any(&filter)).show_ui(ui, |ui| {
+            let combo = eframe::egui::ComboBox::from_id_salt("mgsv_sec_filter").selected_text(crate::i18n::tr_any(&filter)).icon(crate::widgets::down_arrow).show_ui(ui, |ui| {
                 for s in ["All sections", "Combat", "R&D", "Base Development", "Support", "Intel", "Medical", "Security", "Sickbay", "Brig", "Unassigned"] {
                     ui.selectable_value(&mut filter, s.to_string(), crate::i18n::tr_any(s));
                 }

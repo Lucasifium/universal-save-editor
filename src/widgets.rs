@@ -105,10 +105,17 @@ pub trait ComboNamed {
 
 impl ComboNamed for egui::ComboBox {
     fn show_named<R>(self, ui: &mut Ui, name: impl AsRef<str>, add: impl FnOnce(&mut Ui) -> R) -> egui::InnerResponse<Option<R>> {
-        let r = self.show_ui(ui, add);
+        let r = self.icon(crate::widgets::down_arrow).show_ui(ui, add);
         named(r.response.clone(), egui::WidgetType::ComboBox, name.as_ref());
         r
     }
+}
+
+/// The drop-down arrow. egui turns it upwards when the list would open above the box, which made
+/// the arrows in one column differ with their place on the screen.
+pub fn down_arrow(ui: &Ui, rect: egui::Rect, visuals: &egui::style::WidgetVisuals, _open: bool, _side: egui::AboveOrBelow) {
+    let r = egui::Rect::from_center_size(rect.center(), egui::vec2(rect.width() * 0.7, rect.height() * 0.45));
+    ui.painter().add(egui::Shape::convex_polygon(vec![r.left_top(), r.right_top(), r.center_bottom()], visuals.fg_stroke.color, egui::Stroke::NONE));
 }
 
 /// A small frameless button that shows only an icon (or `fallback` text without the icon font):
@@ -311,7 +318,7 @@ pub fn choice_editor_named(ui: &mut Ui, id_src: &str, current: &str, list: &[Str
     let id = ui.make_persistent_id(("choice", id_src));
     let fid = id.with("filter");
     let in_words = choices_in_words(list);
-    let combo = egui::ComboBox::from_id_salt(id).selected_text(choice_text(current, in_words)).width(width.min(260.0)).height(CHOICE_POPUP_HEIGHT).show_ui(ui, |ui| {
+    let combo = egui::ComboBox::from_id_salt(id).selected_text(choice_text(current, in_words)).width(width.min(260.0)).height(CHOICE_POPUP_HEIGHT).icon(crate::widgets::down_arrow).show_ui(ui, |ui| {
         let before = ui.data(|d| d.get_temp::<String>(fid)).unwrap_or_default();
         let mut filter = before.clone();
         let r = ui.add(TextEdit::singleline(&mut filter).hint_text(tr("Type to filter…")).desired_width(f32::INFINITY));

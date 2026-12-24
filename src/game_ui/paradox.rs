@@ -277,7 +277,7 @@ fn traits(ui: &mut Ui, cx: &mut GameCtx, ch: &str) {
                     });
                     let shown = cur.map_or(tr("(none)").to_string(), |x| x.0.clone());
                     let width = 240.0f32.min(ui.available_width() - 8.0);
-                    egui::ComboBox::from_id_salt(("ck3_ladder", ch, set)).width(width).selected_text(RichText::new(shown).color(c)).show_ui(ui, |ui| {
+                    egui::ComboBox::from_id_salt(("ck3_ladder", ch, set)).width(width).selected_text(RichText::new(shown).color(c)).icon(crate::widgets::down_arrow).show_ui(ui, |ui| {
                         if ui.selectable_label(cur.is_none(), tr("(none)")).clicked() {
                             change = cur.map(|c| next(&held, None, Some(c.1)));
                         }

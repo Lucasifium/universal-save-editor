@@ -69123,3 +69123,137 @@ Regular
 
 Hardened
 = 精兵
+{0} badge
+= {0} 枚徽章
+
+{0} party member in this slot
+= 此存档位中有 {0} 名队伍成员
+
+Backpack ({0} kind)
+= 背包（{0} 种）
+
+{0} free slot
+= {0} 个空位
+
+The inventory only has {0} free slot.
+= 物品栏只有 {0} 个空位。
+
+{0} item carried
+= 携带 {0} 件物品
+
+{0} kind of item to add
+= 要添加的物品种类：{0}
+
+{0} item matches; type to narrow the list.
+= 有 {0} 个物品匹配；输入以缩小列表。
+
+{0} relic. Edit only saves you play offline.
+= 共 {0} 个遗物。只修改离线游玩的存档。
+
+{0} animal
+= {0} 只动物
+
+Goes off in {0} day
+= {0} 天后腐坏
+
+{0} card
+= {0} 张卡牌
+
+{0} unsaved change
+= {0} 项未保存的更改
+
+{0} game with saves ({1} save) — pick one:
+= {0} 个有存档的游戏（共 {1} 个存档）— 请选择一个：
+
+{0} blueprint known
+= 已知蓝图 {0} 个
+
+{0} codex entry
+= {0} 条典籍条目
+
+{0} mission done
+= 已完成任务 {0} 个
+
+Cycle {0}  ·  {1} duplicant  ·  Oxygen Not Included
+= 第 {0} 周期  ·  {1} 名复制人  ·  Oxygen Not Included
+
+Inventory ({0} stack)
+= 物品栏（{0} 组）
+
+Max crafting materials ({0} stack)
+= 制作材料拉满（{0} 组）
+
+{0} cinematic seen
+= 已观看过场动画 {0} 个
+
+{0} heart
+= {0} 颗心
+
+{0} hour played
+= 已游玩 {0} 小时
+
+{0} hour in game
+= 游戏内 {0} 小时
+
+{0} night
+= {0} 夜
+
+{0} object scanned
+= 已扫描物体 {0} 个
+
+{0} radio message heard
+= 已收听无线电消息 {0} 条
+
+{0} step
+= {0} 步
+
+{0} ghost identified
+= 已识别 {0} 只鬼魂
+
+saved {0} time
+= 已保存 {0} 次
+
+{0} Sim
+= {0} 个 Sim
+
+{0} soldier record
+= {0} 条士兵记录
+
+{0} flag changed
+= 已更改 {0} 个标记
+
+Copied {0} change as text.
+= 已将 {0} 项更改复制为文本。
+
+Imported {0} name.
+= 已导入 {0} 个名称。
+
+Show the other {0} game
+= 显示其余 {0} 款游戏
+
+{0} difference
+= {0} 处差异
+
+{0} day ago
+= {0} 天前
+
+{0}: {1} byte changed
+= {0}：已更改 {1} 字节
+
+Checked {0} backup: it reads fine.
+= 已检查 {0} 份备份：全部可以正常读取。
+
+Deleted {0} automatic backup and freed {1}.
+= 已删除 {0} 份自动备份，释放了 {1}。
+
+Whole save folder ({0} backup)
+= 整个存档文件夹（{0} 份备份）
+
+{0} file, readable
+= {0} 个文件，全部可读
+
+{0} possible location
+= {0} 个可能的位置
+
+{0} room
+= {0} 个房间

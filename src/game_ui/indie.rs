@@ -148,7 +148,7 @@ pub fn silksong(ui: &mut Ui, cx: &mut GameCtx) {
                         ui.horizontal(|ui| {
                             cx.label(ui, "Equipped crest", &cur_p);
                             let mut pick = None;
-                            egui::ComboBox::from_id_salt("ss_crest").selected_text(crest_name(&cur)).width(160.0).show_ui(ui, |ui| {
+                            egui::ComboBox::from_id_salt("ss_crest").selected_text(crest_name(&cur)).width(160.0).icon(crate::widgets::down_arrow).show_ui(ui, |ui| {
                                 for (_, id) in &crests {
                                     if ui.selectable_label(*id == cur, crest_name(id)).clicked() {
                                         pick = Some(id.clone());
