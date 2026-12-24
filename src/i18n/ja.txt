@@ -69262,3 +69262,474 @@ Whole save folder ({0} backup)
 
 {0} room
 = {0} 部屋
+
+Game screen: the missions each player has finished
+= ゲーム画面: 各プレイヤーがクリアしたミッション
+
+The missions each player has finished. Close the game first.
+= 各プレイヤーがクリアしたミッション。先にゲームを終了してください。
+
+Game screen: how often each mission was finished on each difficulty, kills, deaths and score
+= ゲーム画面: 難易度ごとの各ミッションのクリア回数、撃破数、死亡数、スコア
+
+GameSettings.bin from Documents\BFBC2. How often each mission was finished on each difficulty, kills, deaths and score. Close the game first.
+= Documents\BFBC2 の GameSettings.bin。難易度ごとの各ミッションのクリア回数、撃破数、死亡数、スコア。先にゲームを終了してください。
+
+Finished, easy
+= クリア回数、イージー
+
+Finished, normal
+= クリア回数、ノーマル
+
+Finished, hard
+= クリア回数、ハード
+
+Game screen: campaign difficulty, how often each mission was finished on each difficulty, kills and score
+= ゲーム画面: キャンペーンの難易度、難易度ごとの各ミッションのクリア回数、撃破数、スコア
+
+PROF_SAVE_body from Documents\Battlefield 3\settings. Campaign difficulty, how often each mission was finished on each difficulty, kills and score. Close the game first.
+= Documents\Battlefield 3\settings の PROF_SAVE_body。キャンペーンの難易度、難易度ごとの各ミッションのクリア回数、撃破数、スコア。先にゲームを終了してください。
+
+Game screen: campaign difficulty, how often each mission was finished on each difficulty, and score
+= ゲーム画面: キャンペーンの難易度、難易度ごとの各ミッションのクリア回数、スコア
+
+PROFSAVE from Documents\Battlefield 4\settings. Campaign difficulty, how often each mission was finished on each difficulty, and score. Close the game first.
+= Documents\Battlefield 4\settings の PROFSAVE。キャンペーンの難易度、難易度ごとの各ミッションのクリア回数、スコア。先にゲームを終了してください。
+
+Game screen: how often each mission was finished on each difficulty
+= ゲーム画面: 難易度ごとの各ミッションのクリア回数
+
+PROFSAVE_CPY from Documents\BFH\settings. How often each mission was finished on each difficulty. Close the game first.
+= Documents\BFH\settings の PROFSAVE_CPY。難易度ごとの各ミッションのクリア回数。先にゲームを終了してください。
+
+Finished, hardcore
+= クリア回数、ハードコア
+
+Game screen: the finished chapters of each war story and the field manuals found
+= ゲーム画面: 各ウォーストーリーのクリアしたチャプターと見つけたフィールドマニュアル
+
+PROFSAVE from Documents\Battlefield 1\settings. The finished chapters of each war story and the field manuals found. Close the game first.
+= Documents\Battlefield 1\settings の PROFSAVE。各ウォーストーリーのクリアしたチャプターと見つけたフィールドマニュアル。先にゲームを終了してください。
+
+War stories
+= ウォーストーリー
+
+Field manuals
+= フィールドマニュアル
+
+Game screen: the finished chapters of each war story
+= ゲーム画面: 各ウォーストーリーのクリアしたチャプター
+
+PROFSAVE from Documents\Battlefield V\settings. The finished chapters of each war story. Close the game first.
+= Documents\Battlefield V\settings の PROFSAVE。各ウォーストーリーのクリアしたチャプター。先にゲームを終了してください。
+
+Game screen: kills, headshots and the door breaching tools
+= ゲーム画面: 撃破数、ヘッドショット、ドア突入用ツール
+
+PROF_SAVE_body from Documents\MOHW\settings. Kills, headshots and the door breaching tools. Close the game first.
+= Documents\MOHW\settings の PROF_SAVE_body。撃破数、ヘッドショット、ドア突入用ツール。先にゲームを終了してください。
+
+Market stalls smashed
+= 壊した市場の屋台
+
+All door breaching tools
+= すべてのドア突入用ツール
+
+Game screen: American and Japanese ammo
+= ゲーム画面: アメリカ軍と日本軍の弾薬
+
+<level>.sav from save\<profile>. American and Japanese ammo. Close the game first.
+= save\<profile> の <level>.sav。アメリカ軍と日本軍の弾薬。先にゲームを終了してください。
+
+Game screen: ammunition and grenades
+= ゲーム画面: 弾薬、グレネード
+
+MOHASAVEDGAME from Documents\EA Games\Medal of Honor Airborne(tm)\Saved. Ammunition and grenades. Close the game first.
+= Documents\EA Games\Medal of Honor Airborne(tm)\Saved の MOHASAVEDGAME。弾薬、グレネード。先にゲームを終了してください。
+
+Game screen: rank and points
+= ゲーム画面: ランク、ポイント
+
+User.profile from Steam\userdata\<account>\21100\local. Rank and points. Close the game first.
+= Steam\userdata\<account>\21100\local の User.profile。ランク、ポイント。先にゲームを終了してください。
+
+Game screen: missions unlocked and the best time of each mission
+= ゲーム画面: 解放済みのミッション、各ミッションのベストタイム
+
+Missions unlocked and the best time of each mission. Close the game first.
+= 解放済みのミッション、各ミッションのベストタイム。先にゲームを終了してください。
+
+Missions unlocked
+= 解放済みのミッション
+
+Game screen: gold and ammunition
+= ゲーム画面: ゴールド、弾薬
+
+FULL<NN>.SAV from savegames. Gold and ammunition. Close the game first.
+= savegames の FULL<NN>.SAV。ゴールド、弾薬。先にゲームを終了してください。
+
+Game screen: ammunition and armor
+= ゲーム画面: 弾薬、アーマー
+
+checkpoint<N>.dat from base\savegame. Ammunition and armor. Close the game first.
+= base\savegame の checkpoint<N>.dat。弾薬、アーマー。先にゲームを終了してください。
+
+Game screen: health, armor and ammunition
+= ゲーム画面: 体力、アーマー、弾薬
+
+*.svl from savegame. Health, armor and ammunition. Close the game first.
+= savegame の *.svl。体力、アーマー、弾薬。先にゲームを終了してください。
+
+Game screen: health, essence and ammunition
+= ゲーム画面: 体力、エッセンス、弾薬
+
+RWOTF<NNN>.sav from Gamers. Health, essence and ammunition. Close the game first.
+= Gamers の RWOTF<NNN>.sav。体力、エッセンス、弾薬。先にゲームを終了してください。
+
+Angel
+= 天使
+
+Game screen: health, armor, ammunition and items
+= ゲーム画面: 体力、アーマー、弾薬、アイテム
+
+save<NN>.sof from user\save. Health, armor, ammunition and items. Close the game first.
+= user\save の save<NN>.sof。体力、アーマー、弾薬、アイテム。先にゲームを終了してください。
+
+Game screen: health, armor, medkits and ammunition in each of the profile's saves
+= ゲーム画面: プロフィールの各セーブの体力、アーマー、回復キット、弾薬
+
+<profile>.pro from Save. Health, armor, medkits and ammunition in each of the profile's saves. Close the game first.
+= Save の <profile>.pro。プロフィールの各セーブの体力、アーマー、回復キット、弾薬。先にゲームを終了してください。
+
+Other weapons
+= その他の武器
+
+Full medkits
+= フル回復キット
+
+9 mm rounds
+= 9 mm弾
+
+.44 rounds
+= .44弾
+
+Uzi rounds
+= Uzi弾
+
+Kalash rounds
+= カラシニコフ弾
+
+M16 rounds
+= M16弾
+
+M16 grenades
+= M16のグレネード
+
+M60 rounds
+= M60弾
+
+Sniper rounds
+= スナイパー弾
+
+Game screen: the things Steve carries
+= ゲーム画面: スティーブの持ち物
+
+The things Steve carries. Close the game first.
+= スティーブの持ち物。先にゲームを終了してください。
+
+Game screen: the mission reached
+= ゲーム画面: 到達したミッション
+
+config.qvm from pc. The mission reached. Close the game first.
+= pc の config.qvm。到達したミッション。先にゲームを終了してください。
+
+Active mission
+= 現在のミッション
+
+Game screen: the mission reached on each difficulty
+= ゲーム画面: 難易度ごとの到達したミッション
+
+config.qvm from pc. The mission reached on each difficulty. Close the game first.
+= pc の config.qvm。難易度ごとの到達したミッション。先にゲームを終了してください。
+
+Active mission, easy
+= 現在のミッション、イージー
+
+Active mission, medium
+= 現在のミッション、ミディアム
+
+Active mission, hard
+= 現在のミッション、ハード
+
+Game screen: health and the next level
+= ゲーム画面: 体力、次のレベル
+
+*.SAV from Saves. Health and the next level. Close the game first.
+= Saves の *.SAV。体力、次のレベル。先にゲームを終了してください。
+
+Next level
+= 次のレベル
+
+Game screen: health, armor, experience and skills
+= ゲーム画面: 体力、アーマー、経験値、スキル
+
+<level>.sav from data\save. Health, armor, experience and skills. Close the game first.
+= data\save の <level>.sav。体力、アーマー、経験値、スキル。先にゲームを終了してください。
+
+Daikatana experience
+= 大刀の経験値
+
+Acro
+= アクロ
+
+Game screen: health, weapon energy cores, ammo and the last unlocked chapter
+= ゲーム画面: 体力、武器のエネルギーコア、弾薬、最後に解放したチャプター
+
+SP_LEVEL from SavedGame. Health, weapon energy cores, ammo and the last unlocked chapter. Close the game first.
+= SavedGame の SP_LEVEL。体力、武器のエネルギーコア、弾薬、最後に解放したチャプター。先にゲームを終了してください。
+
+Weapon energy cores
+= 武器のエネルギーコア
+
+Last unlocked chapter
+= 最後に解放したチャプター
+
+Bar cash, $200
+= バーの現金、200ドル
+
+Bar cash, $5
+= バーの現金、5ドル
+
+Bar key
+= バーの鍵
+
+Bolt of cloth
+= 反物
+
+Boyle's button
+= ボイルのボタン
+
+Broom closet key
+= 掃除用具入れの鍵
+
+Burnt flyer
+= 焦げたチラシ
+
+Cake
+= ケーキ
+
+Casket photo
+= 棺の写真
+
+Checkbook photocopy
+= 小切手帳のコピー
+
+Chess key
+= チェスの鍵
+
+Chunk of meat
+= 肉の塊
+
+Completed lodge application
+= 記入済みのロッジ入会申込書
+
+Fire axe
+= 消防斧
+
+Flathead screwdriver
+= マイナスドライバー
+
+Gas can
+= ガソリン缶
+
+Get out of jail free card
+= 刑務所釈放カード
+
+Magazine to read
+= 雑誌
+
+Tape
+= テープ
+
+Karin's purse
+= カリンのハンドバッグ
+
+Ledger
+= 帳簿
+
+Lighter fluid
+= ライターオイル
+
+Lodge application
+= ロッジ入会申込書
+
+Manhole key
+= マンホールの鍵
+
+Meat permission slip
+= 肉の許可証
+
+Phillips screwdriver
+= プラスドライバー
+
+Note photocopy
+= メモのコピー
+
+Pen
+= ペン
+
+Photo of Whaley Herrill
+= Whaley Herrillの写真
+
+Pool cue
+= ビリヤードのキュー
+
+Reward money
+= 報奨金
+
+Stage plank
+= 舞台の板
+
+Aspirin
+= アスピリン
+
+Cough medicine
+= 咳止め薬
+
+Tampons
+= タンポン
+
+Vitamins
+= ビタミン剤
+
+Empty water glass
+= 空のコップ
+
+Wedding matches
+= 結婚式のマッチ
+
+Weed killer
+= 除草剤
+
+Automatic rifle
+= 自動小銃
+
+Gammon grenades
+= ガモン手榴弾
+
+Healing tool
+= ヒーリングツール
+
+Frag rifle
+= フラグライフル
+
+Plasma gun
+= プラズマガン
+
+Control baton
+= コントロールバトン
+
+Precision rifle
+= プレシジョンライフル
+
+Remote charges
+= リモート爆薬
+
+Rail driver
+= レールドライバー
+
+Fusion rockets
+= フュージョンロケット
+
+Ammo, type 1
+= 弾薬、タイプ1
+
+Ammo, type 2
+= 弾薬、タイプ2
+
+Ammo, type 3
+= 弾薬、タイプ3
+
+Ammo, type 4
+= 弾薬、タイプ4
+
+Ammo, type 5
+= 弾薬、タイプ5
+
+5.56 mm rounds
+= 5.56 mm弾
+
+Slugger rounds
+= スラッガー弾
+
+Flash packs
+= フラッシュパック
+
+Night vision battery
+= 暗視ゴーグルのバッテリー
+
+MP43 rounds
+= MP43弾
+
+Panzerschreck rockets
+= パンツァーシュレックのロケット弾
+
+Kar98 rounds
+= Kar98弾
+
+Tesla gun charge
+= テスラガンのチャージ
+
+Leichenfaust 44 charge
+= Leichenfaust 44のチャージ
+
+Assault rifle 1960 rounds
+= アサルトライフル1960の弾
+
+Assault rifle 1946 rounds
+= アサルトライフル1946の弾
+
+Shotgun 46 shells
+= ショットガン46の弾
+
+Sawn-off shotgun shells
+= ソードオフショットガンの弾
+
+Shrapnel shells
+= 榴散弾
+
+Marksman rifle rounds
+= マークスマンライフルの弾
+
+Marksman rifle charge
+= マークスマンライフルのチャージ
+
+Bolt-action rifle rounds
+= ボルトアクションライフルの弾
+
+Kampfpistole grenades
+= カンプピストルの榴弾
+
+MG 46 rounds
+= MG 46弾
+
+Training grenades
+= 訓練用手榴弾
+
+Satchel charges
+= 梱包爆薬
+
+Japanese pistol ammo
+= 日本軍のピストル弾
+
+Japanese rifle ammo
+= 日本軍のライフル弾
+
+Japanese submachine gun ammo
+= 日本軍のサブマシンガン弾
+
+Japanese machine gun ammo
+= 日本軍の機関銃弾
+
+Japanese grenades
+= 日本軍の手榴弾

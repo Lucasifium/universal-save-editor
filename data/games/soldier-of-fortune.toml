@@ -1,0 +1,28 @@
+name = "Soldier of Fortune"
+tab = "Player"
+accent = [130, 110, 70]
+kind = "Soldier of Fortune save"
+markers = ["/Player/Health"]
+subtitle = '''save<NN>.sof from user\save. Health, armor, ammunition and items. Close the game first.'''
+tiles = [
+    ["Health", "/Player/Health"],
+    ["Armor", "/Player/Armor"],
+    ["Map", "/Map"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Armor", "/Player/Armor"],
+]
+
+[[lists]]
+title = "Ammunition"
+path = "/Ammunition"
+shape = "map"
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

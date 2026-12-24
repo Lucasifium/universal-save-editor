@@ -1,0 +1,18 @@
+name = "Wolfenstein: The New Order"
+tab = "Player"
+accent = [170, 60, 50]
+kind = "Wolfenstein: The New Order save"
+markers = []
+subtitle = '''checkpoint<N>.dat from base\savegame. Ammunition and armor. Close the game first.'''
+tiles = [
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"
+
+[[lists]]
+title = "Ammunition"
+path = "/Ammunition"
+shape = "map"

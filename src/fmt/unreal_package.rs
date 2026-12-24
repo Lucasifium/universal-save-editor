@@ -10,6 +10,10 @@ pub const MAGIC: u32 = 0x9E2A_83C1;
 const HAS_STACK: u32 = 0x0200_0000;
 /// Star Wars Republic Commando has a layout of its own.
 pub const COMMANDO: u16 = 159;
+/// Pariah's own number next to the engine's version: other name and object tables, and another
+/// flag for the state frame.
+const PARIAH: u16 = 0x9127;
+const PARIAH_HAS_STACK: u32 = 0x100;
 
 pub use super::bytes::u32_at;
 
@@ -45,6 +49,7 @@ pub struct Export {
 pub struct Pkg<'a> {
     pub d: &'a [u8],
     pub version: u16,
+    pub pariah: bool,
     names: Vec<String>,
     /// Object name of each import.
     imports: Vec<String>,
@@ -71,6 +76,7 @@ impl<'a> Pkg<'a> {
         if !(61..=129).contains(&ver) && ver != COMMANDO {
             return None;
         }
+        let pariah = d.get(6..8) == Some(&PARIAH.to_le_bytes());
         let f = |i: usize| u32_at(d, 12 + 4 * i).map(|v| v as usize);
         let (nn, no, ne, eo, ni, io) = (f(0)?, f(1)?, f(2)?, f(3)?, f(4)?, f(5)?);
         if nn > 200_000 || ne > 200_000 || ni > 200_000 {
@@ -79,7 +85,7 @@ impl<'a> Pkg<'a> {
         let mut names = Vec::with_capacity(nn);
         let mut p = no;
         for _ in 0..nn {
-            let (len, q) = cidx(d, p)?;
+            let (len, q) = if pariah { (i32::from(u16::from_le_bytes(d.get(p..p + 2)?.try_into().ok()?)) + 1, p + 2) } else { cidx(d, p)? };
             // Newer engines count a UTF-16 name with a minus.
             let wide = len < 0;
             let len = usize::try_from(len.unsigned_abs()).ok()?.checked_mul(if wide { 2 } else { 1 })?;
@@ -99,9 +105,14 @@ impl<'a> Pkg<'a> {
         let mut imports = Vec::with_capacity(ni);
         let mut p = io;
         for _ in 0..ni {
-            let (_, q) = cidx(d, p)?;
-            let (_, q) = cidx(d, q)?;
-            let (on, q) = cidx(d, q + 4)?;
+            let (on, q) = if pariah {
+                let (on, q) = cidx(d, p + 4)?;
+                (on, cidx(d, cidx(d, q)?.1)?.1)
+            } else {
+                let (_, q) = cidx(d, p)?;
+                let (_, q) = cidx(d, q)?;
+                cidx(d, q + 4)?
+            };
             imports.push(name(on)?);
             p = q;
         }
@@ -110,18 +121,26 @@ impl<'a> Pkg<'a> {
         let mut room = d.len();
         let mut p = eo;
         for _ in 0..ne {
-            let (class, q) = cidx(d, p)?;
-            let (_, q) = cidx(d, q)?;
-            let mut q = q + 4;
-            if ver == COMMANDO {
-                q = cidx(d, q)?.1;
-            }
-            let (on, q) = cidx(d, q)?;
-            let flags = u32_at(d, q)?;
-            let (size, off, q) = if ver == COMMANDO {
-                (u32_at(d, q + 4)? as usize, u32_at(d, q + 8)? as usize, q + 12)
+            let (class, on, flags, q) = if pariah {
+                let (on, q) = cidx(d, p)?;
+                let flags = u32_at(d, q)?;
+                let (_, q) = cidx(d, q + 4)?;
+                let (class, q) = cidx(d, q + 4)?;
+                (class, on, flags, q)
             } else {
-                let (size, q) = cidx(d, q + 4)?;
+                let (class, q) = cidx(d, p)?;
+                let (_, q) = cidx(d, q)?;
+                let mut q = q + 4;
+                if ver == COMMANDO {
+                    q = cidx(d, q)?.1;
+                }
+                let (on, q) = cidx(d, q)?;
+                (class, on, u32_at(d, q)?, q + 4)
+            };
+            let (size, off, q) = if ver == COMMANDO {
+                (u32_at(d, q)? as usize, u32_at(d, q + 4)? as usize, q + 8)
+            } else {
+                let (size, q) = cidx(d, q)?;
                 let size = usize::try_from(size).ok()?;
                 if size > 0 {
                     let (off, q) = cidx(d, q)?;
@@ -137,7 +156,7 @@ impl<'a> Pkg<'a> {
             exports.push(Export { class, name: name(on)?, flags, off, size });
             p = q;
         }
-        Some(Pkg { d, version: ver, names, imports, exports })
+        Some(Pkg { d, version: ver, pariah, names, imports, exports })
     }
 
     pub fn class(&self, e: &Export) -> &str {
@@ -158,7 +177,7 @@ impl<'a> Pkg<'a> {
         let d = self.d;
         let end = e.off + e.size;
         let mut p = e.off;
-        if e.flags & HAS_STACK != 0 {
+        if e.flags & if self.pariah { PARIAH_HAS_STACK } else { HAS_STACK } != 0 {
             let (node, q) = cidx(d, p)?;
             let (_, q) = cidx(d, q)?;
             p = q + if self.version == COMMANDO { 10 } else { 12 };
@@ -166,12 +185,18 @@ impl<'a> Pkg<'a> {
                 p = cidx(d, p)?.1;
             }
         }
+        self.list(p, end).map(|(props, _)| props)
+    }
+
+    /// The properties from `p` on, up to and including `None`, and where they end.
+    pub fn list(&self, mut p: usize, end: usize) -> Option<(Vec<Prop>, usize)> {
+        let d = self.d;
         let mut out = vec![];
         while p < end {
             let (ni, q) = cidx(d, p)?;
             let name = self.names.get(usize::try_from(ni).ok()?)?.clone();
             if name == "None" {
-                return Some(out);
+                return Some((out, q));
             }
             let info_at = q;
             let info = *d.get(q)?;

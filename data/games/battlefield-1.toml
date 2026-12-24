@@ -1,0 +1,22 @@
+name = "Battlefield 1"
+tab = "Campaign"
+accent = [170, 120, 60]
+kind = "Battlefield 1 profile"
+markers = ["/War stories"]
+subtitle = '''PROFSAVE from Documents\Battlefield 1\settings. The finished chapters of each war story and the field manuals found. Close the game first.'''
+tiles = [
+]
+
+[[tables]]
+title = "War stories"
+path = "/War stories"
+cols = [
+    ["Finished", "/Finished"],
+]
+
+[[tables]]
+title = "Field manuals"
+path = "/Field manuals"
+cols = [
+    ["Found", "/Found"],
+]

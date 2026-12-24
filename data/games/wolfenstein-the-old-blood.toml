@@ -1,0 +1,18 @@
+name = "Wolfenstein: The Old Blood"
+tab = "Player"
+accent = [150, 75, 50]
+kind = "Wolfenstein: The Old Blood save"
+markers = []
+subtitle = '''checkpoint<N>.dat from base\savegame. Ammunition and armor. Close the game first.'''
+tiles = [
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"
+
+[[lists]]
+title = "Ammunition"
+path = "/Ammunition"
+shape = "map"

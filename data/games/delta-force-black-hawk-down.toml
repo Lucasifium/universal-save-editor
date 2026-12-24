@@ -1,0 +1,22 @@
+name = "Delta Force: Black Hawk Down"
+tab = "Missions"
+accent = [160, 120, 60]
+kind = "Delta Force: Black Hawk Down save"
+markers = ["/Missions"]
+subtitle = '''The missions each player has finished. Close the game first.'''
+tiles = [
+]
+
+[[tables]]
+title = "Players"
+path = "/Players"
+cols = [
+    ["Name", "/Name"],
+]
+
+[[tables]]
+title = "Missions"
+path = "/Missions"
+cols = [
+    ["Finished", "/Finished"],
+]

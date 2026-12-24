@@ -1,0 +1,15 @@
+name = "Battlefield V"
+tab = "Campaign"
+accent = [80, 130, 120]
+kind = "Battlefield V profile"
+markers = ["/War stories"]
+subtitle = '''PROFSAVE from Documents\Battlefield V\settings. The finished chapters of each war story. Close the game first.'''
+tiles = [
+]
+
+[[tables]]
+title = "War stories"
+path = "/War stories"
+cols = [
+    ["Finished", "/Finished"],
+]

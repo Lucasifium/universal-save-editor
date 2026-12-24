@@ -1,0 +1,47 @@
+name = "XIII"
+tab = "Saves"
+accent = [180, 50, 50]
+kind = "XIII profile"
+markers = ["/Saves"]
+subtitle = '''<profile>.pro from Save. Health, armor, medkits and ammunition in each of the profile's saves. Close the game first.'''
+tiles = [
+]
+
+[[tables]]
+title = "Saves"
+path = "/Saves"
+name = ["/Title"]
+cols = [
+    ["Health", "/Health"],
+    ["Armor", "/Armor"],
+    ["Helmet", "/Helmet"],
+    ["Medkits", "/Medkits"],
+    ["Full medkits", "/Full medkits"],
+]
+
+[[tables]]
+title = "Ammunition"
+path = "/Saves"
+name = ["/Title"]
+cols = [
+    ["9 mm rounds", "/9 mm rounds"],
+    [".44 rounds", "/.44 rounds"],
+    ["Shotgun shells", "/Shotgun shells"],
+    ["Uzi rounds", "/Uzi rounds"],
+    ["Kalash rounds", "/Kalash rounds"],
+    ["M16 rounds", "/M16 rounds"],
+    ["M16 grenades", "/M16 grenades"],
+    ["M60 rounds", "/M60 rounds"],
+    ["Sniper rounds", "/Sniper rounds"],
+]
+
+[[tables]]
+title = "Other weapons"
+path = "/Saves"
+name = ["/Title"]
+cols = [
+    ["Crossbow bolts", "/Crossbow bolts"],
+    ["Rockets", "/Rockets"],
+    ["Grenades", "/Grenades"],
+    ["Throwing knives", "/Throwing knives"],
+]

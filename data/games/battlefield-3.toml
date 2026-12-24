@@ -1,0 +1,32 @@
+name = "Battlefield 3"
+tab = "Campaign"
+accent = [70, 110, 140]
+kind = "Battlefield 3 profile"
+markers = ["/Missions"]
+subtitle = '''PROF_SAVE_body from Documents\Battlefield 3\settings. Campaign difficulty, how often each mission was finished on each difficulty, kills and score. Close the game first.'''
+tiles = [
+    ["Kills", "/Statistics/Kills"],
+]
+
+[[sections]]
+title = "Campaign"
+rows = [
+    ["Difficulty", "/Campaign/Difficulty"],
+]
+
+[[sections]]
+title = "Statistics"
+rows = [
+    ["Kills", "/Statistics/Kills"],
+    ["Score", "/Statistics/Score"],
+]
+
+[[tables]]
+title = "Missions"
+path = "/Missions"
+name = ["/Title"]
+cols = [
+    ["Finished, easy", "/Finished, easy"],
+    ["Finished, normal", "/Finished, normal"],
+    ["Finished, hard", "/Finished, hard"],
+]

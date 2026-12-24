@@ -1,0 +1,27 @@
+name = "Battlefield: Bad Company 2"
+tab = "Campaign"
+accent = [110, 130, 70]
+kind = "Battlefield: Bad Company 2 profile"
+markers = ["/Missions"]
+subtitle = '''GameSettings.bin from Documents\BFBC2. How often each mission was finished on each difficulty, kills, deaths and score. Close the game first.'''
+tiles = [
+    ["Kills", "/Statistics/Kills"],
+]
+
+[[sections]]
+title = "Statistics"
+rows = [
+    ["Kills", "/Statistics/Kills"],
+    ["Deaths", "/Statistics/Deaths"],
+    ["Score", "/Statistics/Score"],
+]
+
+[[tables]]
+title = "Missions"
+path = "/Missions"
+name = ["/Title"]
+cols = [
+    ["Finished, easy", "/Finished, easy"],
+    ["Finished, normal", "/Finished, normal"],
+    ["Finished, hard", "/Finished, hard"],
+]

@@ -4,6 +4,7 @@
 
 - The icons on buttons now line up with their text.
 - New screens for strategy and war games: Age of Empires II (the original and the Definitive Edition), Command & Conquer: Red Alert 3, Cossacks: European Wars, World in Conflict, Ground Control and Dark Conspiracy, Act of War: Direct Action, Heroes of Annihilated Empires, Viking: Battle for Asgard and Syndicate (2012).
+- New screens for shooters: Battlefield 1, 3, 4, V, Hardline and Bad Company 2, Medal of Honor: Airborne, Pacific Assault and Warfighter, six Delta Force games from the first to Xtreme 2, Wolfenstein (2009), The New Order and The Old Blood, Red Faction, Soldier of Fortune, XIII, F.E.A.R. 3, Project I.G.I. and I.G.I.-2, MDK, Daikatana, Requiem: Avenging Angel, Pariah, Gun Metal and Harvester.
 - Open the campaign missions you want in American Conquest, American Conquest: Fight Back, Cossacks: European Wars, Cossacks: The Art of War, StarCraft and StarCraft: Remastered.
 - New screens for XIII (2020), Shift 87, Draugen, Corpse of Discovery, Bad Cheese, Among the Sleep, You Are Empty, Chasm: The Rift, Alone in the Dark (2024), Amnesia: A Machine for Pigs, Hell Is Us, INDUSTRIA, Kona II: Brume, N.E.R.O.: Nothing Ever Remains Obscure, South of Midnight and Wednesdays.
 - New screens for twelve Call of Duty campaigns, from the first game to Infinite Warfare: health, difficulty, ammo and grenades.

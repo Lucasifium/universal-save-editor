@@ -5,7 +5,8 @@
 //! health with the most of it, and one small object for each sort of ammo.
 //!
 //! Medal of Honor puts a kind in front of every value too, and packs the file with LZO behind
-//! the letters `CSVG` and the unpacked size.
+//! the letters `CSVG` and the unpacked size. Pacific Assault is the same with other kinds, and
+//! its health isn't known.
 
 use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
@@ -17,6 +18,7 @@ pub const FAKK: &str = "Heavy Metal: F.A.K.K. 2 save";
 pub const ALICE: &str = "American McGee's Alice save";
 pub const ELITE_FORCE: &str = "Star Trek: Elite Force II save";
 pub const MEDAL: &str = "Medal of Honor: Allied Assault save";
+pub const PACIFIC: &str = "Medal of Honor: Pacific Assault save";
 
 const PACKED: &[u8] = b"CSVG";
 /// The first bytes of the unpacked Medal of Honor save, and what every value has in front.
@@ -24,6 +26,7 @@ const MEDAL_HEAD: &[u8] = b"\x06\0\0\0MHAA";
 const INTEGER: u32 = 5;
 const FLOAT: u32 = 11;
 const TEXT: u32 = 14;
+const PACIFIC_TEXT: u32 = 13;
 
 struct Game {
     head: &'static [u8],
@@ -76,6 +79,22 @@ const MEDAL_AMMO: [(&str, &str); 11] = [
     ("smokegrenade", "Smoke grenades"),
     ("asmokegrenade", tx("German smoke grenades")),
     ("riflegrenade", tx("Rifle grenades")),
+];
+
+const PACIFIC_AMMO: [(&str, &str); 13] = [
+    ("pistol", "Pistol ammo"),
+    ("rifle", "Rifle ammo"),
+    ("smg", "Submachine gun ammo"),
+    ("mg", "Machine gun ammo"),
+    ("shotgun", "Shotgun shells"),
+    ("agrenade", "Grenades"),
+    ("trn_grenade", tx("Training grenades")),
+    ("satchel", tx("Satchel charges")),
+    ("jpn_pistol", tx("Japanese pistol ammo")),
+    ("jpn_rifle", tx("Japanese rifle ammo")),
+    ("jpn_smg", tx("Japanese submachine gun ammo")),
+    ("jpn_mg", tx("Japanese machine gun ammo")),
+    ("jpn_grenade", tx("Japanese grenades")),
 ];
 
 fn float(d: &[u8], at: usize) -> Option<f32> {
@@ -176,6 +195,13 @@ fn medal(d: &[u8]) -> Result<TreeDoc, String> {
     let size = u32_at(d, 4).filter(|n| *n <= LARGEST).ok_or(bad)? as usize;
     let open = super::lzo1x::decompress(&d[8..], size).filter(|o| o.starts_with(MEDAL_HEAD)).ok_or(bad)?;
     let named = TEXT.to_le_bytes();
+    let pacific = PACIFIC_TEXT.to_le_bytes();
+    if let [me] = &objects(&open, 0..open.len(), "Player", &pacific)[..] {
+        let mut b = Builder::new(&open);
+        b.inside(d, put);
+        medal_ammo(&mut b, &open, &PACIFIC_AMMO, me, &pacific);
+        return Ok(b.finish(PACIFIC, Checksum::None));
+    }
     let [me] = &objects(&open, 0..open.len(), "Player", &named)[..] else { return Err(NO_PLAYER.into()) };
     // An empty text, then two decimals.
     let mark = [TEXT, 0, FLOAT].map(u32::to_le_bytes).concat();
@@ -183,10 +209,14 @@ fn medal(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(&open);
     b.inside(d, put);
     ranged(&mut b, &open, &["Player", "Health"], at, 8, 1);
-    let mut kept = objects(&open, me.clone(), "Ammo", &named);
-    kept.retain(|r| [0, 8, 16].iter().all(|n| u32_at(&open, r.start + n) == Some(INTEGER)));
-    ammo(&mut b, &open, &MEDAL_AMMO, &kept, 12, 20, 28);
+    medal_ammo(&mut b, &open, &MEDAL_AMMO, me, &named);
     Ok(b.finish(MEDAL, Checksum::None))
+}
+
+fn medal_ammo(b: &mut Builder, open: &[u8], names: &[(&str, &str)], me: &Range<usize>, named: &[u8]) {
+    let mut kept = objects(open, me.clone(), "Ammo", named);
+    kept.retain(|r| [0, 8, 16].iter().all(|n| u32_at(open, r.start + n) == Some(INTEGER)));
+    ammo(b, open, names, &kept, 12, 20, 28);
 }
 
 fn ammo(b: &mut Builder, d: &[u8], names: &[(&str, &str)], kept: &[Range<usize>], now: usize, most: usize, name_at: usize) {

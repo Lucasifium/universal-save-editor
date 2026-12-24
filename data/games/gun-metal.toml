@@ -1,0 +1,20 @@
+name = "Gun Metal"
+tab = "Campaign"
+accent = [90, 120, 150]
+kind = "Gun Metal save"
+markers = ["/Campaign/Missions unlocked"]
+subtitle = '''Missions unlocked and the best time of each mission. Close the game first.'''
+tiles = [
+    ["Missions unlocked", "/Campaign/Missions unlocked"],
+]
+
+[[sections]]
+title = "Campaign"
+rows = [
+    ["Missions unlocked", "/Campaign/Missions unlocked"],
+]
+
+[[lists]]
+title = "Best times"
+path = "/Best times"
+shape = "map"

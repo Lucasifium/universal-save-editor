@@ -1,0 +1,16 @@
+name = "I.G.I.-2: Covert Strike"
+tab = "Campaign"
+accent = [80, 105, 120]
+kind = "I.G.I.-2 progress"
+markers = ["/Campaign"]
+subtitle = '''config.qvm from pc. The mission reached on each difficulty. Close the game first.'''
+tiles = [
+]
+
+[[sections]]
+title = "Campaign"
+rows = [
+    ["Active mission, easy", "/Campaign/Active mission, easy"],
+    ["Active mission, medium", "/Campaign/Active mission, medium"],
+    ["Active mission, hard", "/Campaign/Active mission, hard"],
+]

@@ -1,0 +1,17 @@
+name = "MDK"
+tab = "Player"
+accent = [90, 140, 110]
+kind = "MDK save"
+markers = ["/Player"]
+subtitle = '''*.SAV from Saves. Health and the next level. Close the game first.'''
+tiles = [
+    ["Health", "/Player/Health"],
+    ["Next level", "/Player/Next level"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Next level", "/Player/Next level"],
+]

@@ -1,0 +1,22 @@
+name = "Delta Force: Land Warrior"
+tab = "Missions"
+accent = [140, 125, 70]
+kind = "Delta Force: Land Warrior save"
+markers = ["/Missions"]
+subtitle = '''The missions each player has finished. Close the game first.'''
+tiles = [
+]
+
+[[tables]]
+title = "Players"
+path = "/Players"
+cols = [
+    ["Name", "/Name"],
+]
+
+[[tables]]
+title = "Missions"
+path = "/Missions"
+cols = [
+    ["Finished", "/Finished"],
+]

@@ -69257,3 +69257,474 @@ Whole save folder ({0} backup)
 
 {0} room
 = {0} 个房间
+
+Game screen: the missions each player has finished
+= 游戏界面：每名玩家完成的任务
+
+The missions each player has finished. Close the game first.
+= 每名玩家完成的任务。请先关闭游戏。
+
+Game screen: how often each mission was finished on each difficulty, kills, deaths and score
+= 游戏界面：各难度下每个任务的完成次数、击杀数、死亡次数和得分
+
+GameSettings.bin from Documents\BFBC2. How often each mission was finished on each difficulty, kills, deaths and score. Close the game first.
+= Documents\BFBC2 中的 GameSettings.bin。各难度下每个任务的完成次数、击杀数、死亡次数和得分。请先关闭游戏。
+
+Finished, easy
+= 完成次数，简单
+
+Finished, normal
+= 完成次数，普通
+
+Finished, hard
+= 完成次数，困难
+
+Game screen: campaign difficulty, how often each mission was finished on each difficulty, kills and score
+= 游戏界面：战役难度、各难度下每个任务的完成次数、击杀数和得分
+
+PROF_SAVE_body from Documents\Battlefield 3\settings. Campaign difficulty, how often each mission was finished on each difficulty, kills and score. Close the game first.
+= Documents\Battlefield 3\settings 中的 PROF_SAVE_body。战役难度、各难度下每个任务的完成次数、击杀数和得分。请先关闭游戏。
+
+Game screen: campaign difficulty, how often each mission was finished on each difficulty, and score
+= 游戏界面：战役难度、各难度下每个任务的完成次数和得分
+
+PROFSAVE from Documents\Battlefield 4\settings. Campaign difficulty, how often each mission was finished on each difficulty, and score. Close the game first.
+= Documents\Battlefield 4\settings 中的 PROFSAVE。战役难度、各难度下每个任务的完成次数和得分。请先关闭游戏。
+
+Game screen: how often each mission was finished on each difficulty
+= 游戏界面：各难度下每个任务的完成次数
+
+PROFSAVE_CPY from Documents\BFH\settings. How often each mission was finished on each difficulty. Close the game first.
+= Documents\BFH\settings 中的 PROFSAVE_CPY。各难度下每个任务的完成次数。请先关闭游戏。
+
+Finished, hardcore
+= 完成次数，硬核
+
+Game screen: the finished chapters of each war story and the field manuals found
+= 游戏界面：每个战争故事已完成的章节和找到的战地手册
+
+PROFSAVE from Documents\Battlefield 1\settings. The finished chapters of each war story and the field manuals found. Close the game first.
+= Documents\Battlefield 1\settings 中的 PROFSAVE。每个战争故事已完成的章节和找到的战地手册。请先关闭游戏。
+
+War stories
+= 战争故事
+
+Field manuals
+= 战地手册
+
+Game screen: the finished chapters of each war story
+= 游戏界面：每个战争故事已完成的章节
+
+PROFSAVE from Documents\Battlefield V\settings. The finished chapters of each war story. Close the game first.
+= Documents\Battlefield V\settings 中的 PROFSAVE。每个战争故事已完成的章节。请先关闭游戏。
+
+Game screen: kills, headshots and the door breaching tools
+= 游戏界面：击杀数、爆头数和破门工具
+
+PROF_SAVE_body from Documents\MOHW\settings. Kills, headshots and the door breaching tools. Close the game first.
+= Documents\MOHW\settings 中的 PROF_SAVE_body。击杀数、爆头数和破门工具。请先关闭游戏。
+
+Market stalls smashed
+= 撞毁的市场摊位
+
+All door breaching tools
+= 所有破门工具
+
+Game screen: American and Japanese ammo
+= 游戏界面：美军和日军弹药
+
+<level>.sav from save\<profile>. American and Japanese ammo. Close the game first.
+= save\<profile> 中的 <level>.sav。美军和日军弹药。请先关闭游戏。
+
+Game screen: ammunition and grenades
+= 游戏界面：弹药和手榴弹
+
+MOHASAVEDGAME from Documents\EA Games\Medal of Honor Airborne(tm)\Saved. Ammunition and grenades. Close the game first.
+= Documents\EA Games\Medal of Honor Airborne(tm)\Saved 中的 MOHASAVEDGAME。弹药和手榴弹。请先关闭游戏。
+
+Game screen: rank and points
+= 游戏界面：等级和点数
+
+User.profile from Steam\userdata\<account>\21100\local. Rank and points. Close the game first.
+= Steam\userdata\<account>\21100\local 中的 User.profile。等级和点数。请先关闭游戏。
+
+Game screen: missions unlocked and the best time of each mission
+= 游戏界面：已解锁的任务和每个任务的最佳时间
+
+Missions unlocked and the best time of each mission. Close the game first.
+= 已解锁的任务和每个任务的最佳时间。请先关闭游戏。
+
+Missions unlocked
+= 已解锁任务
+
+Game screen: gold and ammunition
+= 游戏界面：金币和弹药
+
+FULL<NN>.SAV from savegames. Gold and ammunition. Close the game first.
+= savegames 中的 FULL<NN>.SAV。金币和弹药。请先关闭游戏。
+
+Game screen: ammunition and armor
+= 游戏界面：弹药和护甲
+
+checkpoint<N>.dat from base\savegame. Ammunition and armor. Close the game first.
+= base\savegame 中的 checkpoint<N>.dat。弹药和护甲。请先关闭游戏。
+
+Game screen: health, armor and ammunition
+= 游戏界面：生命值、护甲和弹药
+
+*.svl from savegame. Health, armor and ammunition. Close the game first.
+= savegame 中的 *.svl。生命值、护甲和弹药。请先关闭游戏。
+
+Game screen: health, essence and ammunition
+= 游戏界面：生命值、精华和弹药
+
+RWOTF<NNN>.sav from Gamers. Health, essence and ammunition. Close the game first.
+= Gamers 中的 RWOTF<NNN>.sav。生命值、精华和弹药。请先关闭游戏。
+
+Angel
+= 天使
+
+Game screen: health, armor, ammunition and items
+= 游戏界面：生命值、护甲、弹药和物品
+
+save<NN>.sof from user\save. Health, armor, ammunition and items. Close the game first.
+= user\save 中的 save<NN>.sof。生命值、护甲、弹药和物品。请先关闭游戏。
+
+Game screen: health, armor, medkits and ammunition in each of the profile's saves
+= 游戏界面：档案中每个存档的生命值、护甲、医疗包和弹药
+
+<profile>.pro from Save. Health, armor, medkits and ammunition in each of the profile's saves. Close the game first.
+= Save 中的 <profile>.pro。档案中每个存档的生命值、护甲、医疗包和弹药。请先关闭游戏。
+
+Other weapons
+= 其他武器
+
+Full medkits
+= 全效医疗包
+
+9 mm rounds
+= 9 mm 子弹
+
+.44 rounds
+= .44 子弹
+
+Uzi rounds
+= Uzi 子弹
+
+Kalash rounds
+= 卡拉什尼科夫子弹
+
+M16 rounds
+= M16 子弹
+
+M16 grenades
+= M16 榴弹
+
+M60 rounds
+= M60 子弹
+
+Sniper rounds
+= 狙击子弹
+
+Game screen: the things Steve carries
+= 游戏界面：史蒂夫携带的物品
+
+The things Steve carries. Close the game first.
+= 史蒂夫携带的物品。请先关闭游戏。
+
+Game screen: the mission reached
+= 游戏界面：已到达的任务
+
+config.qvm from pc. The mission reached. Close the game first.
+= pc 中的 config.qvm。已到达的任务。请先关闭游戏。
+
+Active mission
+= 当前任务
+
+Game screen: the mission reached on each difficulty
+= 游戏界面：各难度下已到达的任务
+
+config.qvm from pc. The mission reached on each difficulty. Close the game first.
+= pc 中的 config.qvm。各难度下已到达的任务。请先关闭游戏。
+
+Active mission, easy
+= 当前任务，简单
+
+Active mission, medium
+= 当前任务，中等
+
+Active mission, hard
+= 当前任务，困难
+
+Game screen: health and the next level
+= 游戏界面：生命值和下一关
+
+*.SAV from Saves. Health and the next level. Close the game first.
+= Saves 中的 *.SAV。生命值和下一关。请先关闭游戏。
+
+Next level
+= 下一关
+
+Game screen: health, armor, experience and skills
+= 游戏界面：生命值、护甲、经验值和技能
+
+<level>.sav from data\save. Health, armor, experience and skills. Close the game first.
+= data\save 中的 <level>.sav。生命值、护甲、经验值和技能。请先关闭游戏。
+
+Daikatana experience
+= 大刀经验值
+
+Acro
+= 杂技
+
+Game screen: health, weapon energy cores, ammo and the last unlocked chapter
+= 游戏界面：生命值、武器能量核心、弹药和最后解锁的章节
+
+SP_LEVEL from SavedGame. Health, weapon energy cores, ammo and the last unlocked chapter. Close the game first.
+= SavedGame 中的 SP_LEVEL。生命值、武器能量核心、弹药和最后解锁的章节。请先关闭游戏。
+
+Weapon energy cores
+= 武器能量核心
+
+Last unlocked chapter
+= 最后解锁的章节
+
+Bar cash, $200
+= 酒吧现金，200 美元
+
+Bar cash, $5
+= 酒吧现金，5 美元
+
+Bar key
+= 酒吧钥匙
+
+Bolt of cloth
+= 一匹布
+
+Boyle's button
+= 博伊尔的纽扣
+
+Broom closet key
+= 杂物间钥匙
+
+Burnt flyer
+= 烧焦的传单
+
+Cake
+= 蛋糕
+
+Casket photo
+= 棺材照片
+
+Checkbook photocopy
+= 支票簿复印件
+
+Chess key
+= 国际象棋钥匙
+
+Chunk of meat
+= 肉块
+
+Completed lodge application
+= 填好的会所申请表
+
+Fire axe
+= 消防斧
+
+Flathead screwdriver
+= 一字螺丝刀
+
+Gas can
+= 汽油桶
+
+Get out of jail free card
+= 出狱卡
+
+Magazine to read
+= 杂志
+
+Tape
+= 胶带
+
+Karin's purse
+= 卡琳的手提包
+
+Ledger
+= 账本
+
+Lighter fluid
+= 打火机油
+
+Lodge application
+= 会所申请表
+
+Manhole key
+= 井盖钥匙
+
+Meat permission slip
+= 取肉许可单
+
+Phillips screwdriver
+= 十字螺丝刀
+
+Note photocopy
+= 便条复印件
+
+Pen
+= 钢笔
+
+Photo of Whaley Herrill
+= Whaley Herrill 的照片
+
+Pool cue
+= 台球杆
+
+Reward money
+= 赏金
+
+Stage plank
+= 舞台木板
+
+Aspirin
+= 阿司匹林
+
+Cough medicine
+= 止咳药
+
+Tampons
+= 卫生棉条
+
+Vitamins
+= 维生素
+
+Empty water glass
+= 空水杯
+
+Wedding matches
+= 婚礼火柴
+
+Weed killer
+= 除草剂
+
+Automatic rifle
+= 自动步枪
+
+Gammon grenades
+= 甘蒙手榴弹
+
+Healing tool
+= 治疗工具
+
+Frag rifle
+= 破片步枪
+
+Plasma gun
+= 等离子枪
+
+Control baton
+= 控制警棍
+
+Precision rifle
+= 精确步枪
+
+Remote charges
+= 遥控炸药
+
+Rail driver
+= 轨道炮
+
+Fusion rockets
+= 聚变火箭
+
+Ammo, type 1
+= 弹药，类型 1
+
+Ammo, type 2
+= 弹药，类型 2
+
+Ammo, type 3
+= 弹药，类型 3
+
+Ammo, type 4
+= 弹药，类型 4
+
+Ammo, type 5
+= 弹药，类型 5
+
+5.56 mm rounds
+= 5.56 mm 子弹
+
+Slugger rounds
+= Slugger 子弹
+
+Flash packs
+= 闪光弹包
+
+Night vision battery
+= 夜视仪电池
+
+MP43 rounds
+= MP43 子弹
+
+Panzerschreck rockets
+= 坦克杀手火箭弹
+
+Kar98 rounds
+= Kar98 子弹
+
+Tesla gun charge
+= 特斯拉枪充能
+
+Leichenfaust 44 charge
+= Leichenfaust 44 充能
+
+Assault rifle 1960 rounds
+= 1960 突击步枪子弹
+
+Assault rifle 1946 rounds
+= 1946 突击步枪子弹
+
+Shotgun 46 shells
+= 46 霰弹枪子弹
+
+Sawn-off shotgun shells
+= 短管霰弹枪子弹
+
+Shrapnel shells
+= 碎片霰弹
+
+Marksman rifle rounds
+= 神射手步枪子弹
+
+Marksman rifle charge
+= 神射手步枪充能
+
+Bolt-action rifle rounds
+= 栓动步枪子弹
+
+Kampfpistole grenades
+= 战斗信号枪榴弹
+
+MG 46 rounds
+= MG 46 子弹
+
+Training grenades
+= 训练手榴弹
+
+Satchel charges
+= 炸药包
+
+Japanese pistol ammo
+= 日军手枪弹药
+
+Japanese rifle ammo
+= 日军步枪弹药
+
+Japanese submachine gun ammo
+= 日军冲锋枪弹药
+
+Japanese machine gun ammo
+= 日军机枪弹药
+
+Japanese grenades
+= 日军手榴弹

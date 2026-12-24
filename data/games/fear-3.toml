@@ -1,0 +1,17 @@
+name = "F.E.A.R. 3"
+tab = "Player"
+accent = [170, 50, 45]
+kind = "F.E.A.R. 3 profile"
+markers = ["/Player/Rank"]
+subtitle = '''User.profile from Steam\userdata\<account>\21100\local. Rank and points. Close the game first.'''
+tiles = [
+    ["Rank", "/Player/Rank"],
+    ["Points", "/Player/Points"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Rank", "/Player/Rank"],
+    ["Points", "/Player/Points"],
+]

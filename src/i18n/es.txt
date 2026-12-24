@@ -69262,3 +69262,474 @@ Whole save folder ({0} backup)
 
 {0} room
 = {0} sala
+
+Game screen: the missions each player has finished
+= Pantalla del juego: las misiones completadas de cada jugador
+
+The missions each player has finished. Close the game first.
+= Las misiones completadas de cada jugador. Cierra primero el juego.
+
+Game screen: how often each mission was finished on each difficulty, kills, deaths and score
+= Pantalla del juego: cuántas veces se completó cada misión en cada dificultad, bajas, muertes y puntuación
+
+GameSettings.bin from Documents\BFBC2. How often each mission was finished on each difficulty, kills, deaths and score. Close the game first.
+= GameSettings.bin de Documents\BFBC2. Cuántas veces se completó cada misión en cada dificultad, bajas, muertes y puntuación. Cierra primero el juego.
+
+Finished, easy
+= Completada, fácil
+
+Finished, normal
+= Completada, normal
+
+Finished, hard
+= Completada, difícil
+
+Game screen: campaign difficulty, how often each mission was finished on each difficulty, kills and score
+= Pantalla del juego: dificultad de la campaña, cuántas veces se completó cada misión en cada dificultad, bajas y puntuación
+
+PROF_SAVE_body from Documents\Battlefield 3\settings. Campaign difficulty, how often each mission was finished on each difficulty, kills and score. Close the game first.
+= PROF_SAVE_body de Documents\Battlefield 3\settings. Dificultad de la campaña, cuántas veces se completó cada misión en cada dificultad, bajas y puntuación. Cierra primero el juego.
+
+Game screen: campaign difficulty, how often each mission was finished on each difficulty, and score
+= Pantalla del juego: dificultad de la campaña, cuántas veces se completó cada misión en cada dificultad y puntuación
+
+PROFSAVE from Documents\Battlefield 4\settings. Campaign difficulty, how often each mission was finished on each difficulty, and score. Close the game first.
+= PROFSAVE de Documents\Battlefield 4\settings. Dificultad de la campaña, cuántas veces se completó cada misión en cada dificultad y puntuación. Cierra primero el juego.
+
+Game screen: how often each mission was finished on each difficulty
+= Pantalla del juego: cuántas veces se completó cada misión en cada dificultad
+
+PROFSAVE_CPY from Documents\BFH\settings. How often each mission was finished on each difficulty. Close the game first.
+= PROFSAVE_CPY de Documents\BFH\settings. Cuántas veces se completó cada misión en cada dificultad. Cierra primero el juego.
+
+Finished, hardcore
+= Completada, hardcore
+
+Game screen: the finished chapters of each war story and the field manuals found
+= Pantalla del juego: los capítulos completados de cada historia de guerra y los manuales de campo encontrados
+
+PROFSAVE from Documents\Battlefield 1\settings. The finished chapters of each war story and the field manuals found. Close the game first.
+= PROFSAVE de Documents\Battlefield 1\settings. Los capítulos completados de cada historia de guerra y los manuales de campo encontrados. Cierra primero el juego.
+
+War stories
+= Historias de guerra
+
+Field manuals
+= Manuales de campo
+
+Game screen: the finished chapters of each war story
+= Pantalla del juego: los capítulos completados de cada historia de guerra
+
+PROFSAVE from Documents\Battlefield V\settings. The finished chapters of each war story. Close the game first.
+= PROFSAVE de Documents\Battlefield V\settings. Los capítulos completados de cada historia de guerra. Cierra primero el juego.
+
+Game screen: kills, headshots and the door breaching tools
+= Pantalla del juego: bajas, tiros a la cabeza y las herramientas para derribar puertas
+
+PROF_SAVE_body from Documents\MOHW\settings. Kills, headshots and the door breaching tools. Close the game first.
+= PROF_SAVE_body de Documents\MOHW\settings. Bajas, tiros a la cabeza y las herramientas para derribar puertas. Cierra primero el juego.
+
+Market stalls smashed
+= Puestos de mercado destrozados
+
+All door breaching tools
+= Todas las herramientas para derribar puertas
+
+Game screen: American and Japanese ammo
+= Pantalla del juego: munición estadounidense y japonesa
+
+<level>.sav from save\<profile>. American and Japanese ammo. Close the game first.
+= <level>.sav de save\<profile>. Munición estadounidense y japonesa. Cierra primero el juego.
+
+Game screen: ammunition and grenades
+= Pantalla del juego: munición y granadas
+
+MOHASAVEDGAME from Documents\EA Games\Medal of Honor Airborne(tm)\Saved. Ammunition and grenades. Close the game first.
+= MOHASAVEDGAME de Documents\EA Games\Medal of Honor Airborne(tm)\Saved. Munición y granadas. Cierra primero el juego.
+
+Game screen: rank and points
+= Pantalla del juego: rango y puntos
+
+User.profile from Steam\userdata\<account>\21100\local. Rank and points. Close the game first.
+= User.profile de Steam\userdata\<account>\21100\local. Rango y puntos. Cierra primero el juego.
+
+Game screen: missions unlocked and the best time of each mission
+= Pantalla del juego: misiones desbloqueadas y el mejor tiempo de cada misión
+
+Missions unlocked and the best time of each mission. Close the game first.
+= Misiones desbloqueadas y el mejor tiempo de cada misión. Cierra primero el juego.
+
+Missions unlocked
+= Misiones desbloqueadas
+
+Game screen: gold and ammunition
+= Pantalla del juego: oro y munición
+
+FULL<NN>.SAV from savegames. Gold and ammunition. Close the game first.
+= FULL<NN>.SAV de savegames. Oro y munición. Cierra primero el juego.
+
+Game screen: ammunition and armor
+= Pantalla del juego: munición y armadura
+
+checkpoint<N>.dat from base\savegame. Ammunition and armor. Close the game first.
+= checkpoint<N>.dat de base\savegame. Munición y armadura. Cierra primero el juego.
+
+Game screen: health, armor and ammunition
+= Pantalla del juego: salud, armadura y munición
+
+*.svl from savegame. Health, armor and ammunition. Close the game first.
+= *.svl de savegame. Salud, armadura y munición. Cierra primero el juego.
+
+Game screen: health, essence and ammunition
+= Pantalla del juego: salud, esencia y munición
+
+RWOTF<NNN>.sav from Gamers. Health, essence and ammunition. Close the game first.
+= RWOTF<NNN>.sav de Gamers. Salud, esencia y munición. Cierra primero el juego.
+
+Angel
+= Ángel
+
+Game screen: health, armor, ammunition and items
+= Pantalla del juego: salud, armadura, munición y objetos
+
+save<NN>.sof from user\save. Health, armor, ammunition and items. Close the game first.
+= save<NN>.sof de user\save. Salud, armadura, munición y objetos. Cierra primero el juego.
+
+Game screen: health, armor, medkits and ammunition in each of the profile's saves
+= Pantalla del juego: salud, armadura, botiquines y munición en cada partida del perfil
+
+<profile>.pro from Save. Health, armor, medkits and ammunition in each of the profile's saves. Close the game first.
+= <profile>.pro de Save. Salud, armadura, botiquines y munición en cada partida del perfil. Cierra primero el juego.
+
+Other weapons
+= Otras armas
+
+Full medkits
+= Botiquines completos
+
+9 mm rounds
+= Balas de 9 mm
+
+.44 rounds
+= Balas de .44
+
+Uzi rounds
+= Balas de Uzi
+
+Kalash rounds
+= Balas de Kalash
+
+M16 rounds
+= Balas de M16
+
+M16 grenades
+= Granadas de M16
+
+M60 rounds
+= Balas de M60
+
+Sniper rounds
+= Balas de francotirador
+
+Game screen: the things Steve carries
+= Pantalla del juego: lo que lleva Steve
+
+The things Steve carries. Close the game first.
+= Lo que lleva Steve. Cierra primero el juego.
+
+Game screen: the mission reached
+= Pantalla del juego: la misión alcanzada
+
+config.qvm from pc. The mission reached. Close the game first.
+= config.qvm de pc. La misión alcanzada. Cierra primero el juego.
+
+Active mission
+= Misión activa
+
+Game screen: the mission reached on each difficulty
+= Pantalla del juego: la misión alcanzada en cada dificultad
+
+config.qvm from pc. The mission reached on each difficulty. Close the game first.
+= config.qvm de pc. La misión alcanzada en cada dificultad. Cierra primero el juego.
+
+Active mission, easy
+= Misión activa, fácil
+
+Active mission, medium
+= Misión activa, media
+
+Active mission, hard
+= Misión activa, difícil
+
+Game screen: health and the next level
+= Pantalla del juego: salud y el siguiente nivel
+
+*.SAV from Saves. Health and the next level. Close the game first.
+= *.SAV de Saves. Salud y el siguiente nivel. Cierra primero el juego.
+
+Next level
+= Siguiente nivel
+
+Game screen: health, armor, experience and skills
+= Pantalla del juego: salud, armadura, experiencia y habilidades
+
+<level>.sav from data\save. Health, armor, experience and skills. Close the game first.
+= <level>.sav de data\save. Salud, armadura, experiencia y habilidades. Cierra primero el juego.
+
+Daikatana experience
+= Experiencia de la Daikatana
+
+Acro
+= Acrobacia
+
+Game screen: health, weapon energy cores, ammo and the last unlocked chapter
+= Pantalla del juego: salud, núcleos de energía de armas, munición y el último capítulo desbloqueado
+
+SP_LEVEL from SavedGame. Health, weapon energy cores, ammo and the last unlocked chapter. Close the game first.
+= SP_LEVEL de SavedGame. Salud, núcleos de energía de armas, munición y el último capítulo desbloqueado. Cierra primero el juego.
+
+Weapon energy cores
+= Núcleos de energía de armas
+
+Last unlocked chapter
+= Último capítulo desbloqueado
+
+Bar cash, $200
+= Dinero del bar, 200 $
+
+Bar cash, $5
+= Dinero del bar, 5 $
+
+Bar key
+= Llave del bar
+
+Bolt of cloth
+= Rollo de tela
+
+Boyle's button
+= Botón de Boyle
+
+Broom closet key
+= Llave del armario de las escobas
+
+Burnt flyer
+= Folleto quemado
+
+Cake
+= Pastel
+
+Casket photo
+= Foto del ataúd
+
+Checkbook photocopy
+= Fotocopia del talonario
+
+Chess key
+= Llave del ajedrez
+
+Chunk of meat
+= Trozo de carne
+
+Completed lodge application
+= Solicitud de la logia rellenada
+
+Fire axe
+= Hacha de bombero
+
+Flathead screwdriver
+= Destornillador plano
+
+Gas can
+= Bidón de gasolina
+
+Get out of jail free card
+= Carta para salir de la cárcel
+
+Magazine to read
+= Revista
+
+Tape
+= Cinta adhesiva
+
+Karin's purse
+= Bolso de Karin
+
+Ledger
+= Libro de cuentas
+
+Lighter fluid
+= Líquido para mecheros
+
+Lodge application
+= Solicitud de la logia
+
+Manhole key
+= Llave de la alcantarilla
+
+Meat permission slip
+= Permiso para la carne
+
+Phillips screwdriver
+= Destornillador de estrella
+
+Note photocopy
+= Fotocopia de la nota
+
+Pen
+= Bolígrafo
+
+Photo of Whaley Herrill
+= Foto de Whaley Herrill
+
+Pool cue
+= Taco de billar
+
+Reward money
+= Dinero de la recompensa
+
+Stage plank
+= Tabla del escenario
+
+Aspirin
+= Aspirina
+
+Cough medicine
+= Jarabe para la tos
+
+Tampons
+= Tampones
+
+Vitamins
+= Vitaminas
+
+Empty water glass
+= Vaso de agua vacío
+
+Wedding matches
+= Cerillas de la boda
+
+Weed killer
+= Herbicida
+
+Automatic rifle
+= Fusil automático
+
+Gammon grenades
+= Granadas Gammon
+
+Healing tool
+= Herramienta de curación
+
+Frag rifle
+= Fusil de fragmentación
+
+Plasma gun
+= Arma de plasma
+
+Control baton
+= Porra eléctrica
+
+Precision rifle
+= Rifle de precisión
+
+Remote charges
+= Cargas remotas
+
+Rail driver
+= Rail Driver
+
+Fusion rockets
+= Cohetes de fusión
+
+Ammo, type 1
+= Munición, tipo 1
+
+Ammo, type 2
+= Munición, tipo 2
+
+Ammo, type 3
+= Munición, tipo 3
+
+Ammo, type 4
+= Munición, tipo 4
+
+Ammo, type 5
+= Munición, tipo 5
+
+5.56 mm rounds
+= Balas de 5,56 mm
+
+Slugger rounds
+= Balas de Slugger
+
+Flash packs
+= Cargas cegadoras
+
+Night vision battery
+= Batería de visión nocturna
+
+MP43 rounds
+= Balas de MP43
+
+Panzerschreck rockets
+= Cohetes de Panzerschreck
+
+Kar98 rounds
+= Balas de Kar98
+
+Tesla gun charge
+= Carga del arma Tesla
+
+Leichenfaust 44 charge
+= Carga de la Leichenfaust 44
+
+Assault rifle 1960 rounds
+= Balas del fusil de asalto 1960
+
+Assault rifle 1946 rounds
+= Balas del fusil de asalto 1946
+
+Shotgun 46 shells
+= Cartuchos de la escopeta 46
+
+Sawn-off shotgun shells
+= Cartuchos de escopeta recortada
+
+Shrapnel shells
+= Cartuchos de metralla
+
+Marksman rifle rounds
+= Balas del fusil de tirador
+
+Marksman rifle charge
+= Carga del fusil de tirador
+
+Bolt-action rifle rounds
+= Balas del fusil de cerrojo
+
+Kampfpistole grenades
+= Granadas de Kampfpistole
+
+MG 46 rounds
+= Balas de MG 46
+
+Training grenades
+= Granadas de entrenamiento
+
+Satchel charges
+= Cargas en mochila
+
+Japanese pistol ammo
+= Munición de pistola japonesa
+
+Japanese rifle ammo
+= Munición de fusil japonés
+
+Japanese submachine gun ammo
+= Munición de subfusil japonés
+
+Japanese machine gun ammo
+= Munición de ametralladora japonesa
+
+Japanese grenades
+= Granadas japonesas

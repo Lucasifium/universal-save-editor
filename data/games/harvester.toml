@@ -1,0 +1,15 @@
+name = "Harvester"
+tab = "Items"
+accent = [150, 60, 50]
+kind = "Harvester save"
+markers = ["/Items"]
+subtitle = '''The things Steve carries. Close the game first.'''
+tiles = [
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [
+    ["Carried", "/Carried"],
+]

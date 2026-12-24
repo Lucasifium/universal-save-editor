@@ -1,0 +1,19 @@
+name = "Battlefield Hardline"
+tab = "Campaign"
+accent = [60, 120, 170]
+kind = "Battlefield Hardline profile"
+markers = ["/Missions"]
+subtitle = '''PROFSAVE_CPY from Documents\BFH\settings. How often each mission was finished on each difficulty. Close the game first.'''
+tiles = [
+]
+
+[[tables]]
+title = "Missions"
+path = "/Missions"
+name = ["/Title"]
+cols = [
+    ["Finished, easy", "/Finished, easy"],
+    ["Finished, normal", "/Finished, normal"],
+    ["Finished, hard", "/Finished, hard"],
+    ["Finished, hardcore", "/Finished, hardcore"],
+]

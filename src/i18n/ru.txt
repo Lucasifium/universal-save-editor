@@ -69260,3 +69260,474 @@ Whole save folder ({0} backup)
 
 {0} room
 = Комнат: {0}
+
+Game screen: the missions each player has finished
+= Экран игры: пройденные задания каждого игрока
+
+The missions each player has finished. Close the game first.
+= Пройденные задания каждого игрока. Сначала закройте игру.
+
+Game screen: how often each mission was finished on each difficulty, kills, deaths and score
+= Экран игры: сколько раз пройдено каждое задание на каждой сложности, убийства, смерти и счёт
+
+GameSettings.bin from Documents\BFBC2. How often each mission was finished on each difficulty, kills, deaths and score. Close the game first.
+= GameSettings.bin из Documents\BFBC2. Сколько раз пройдено каждое задание на каждой сложности, убийства, смерти и счёт. Сначала закройте игру.
+
+Finished, easy
+= Пройдено, легко
+
+Finished, normal
+= Пройдено, нормально
+
+Finished, hard
+= Пройдено, трудно
+
+Game screen: campaign difficulty, how often each mission was finished on each difficulty, kills and score
+= Экран игры: сложность кампании, сколько раз пройдено каждое задание на каждой сложности, убийства и счёт
+
+PROF_SAVE_body from Documents\Battlefield 3\settings. Campaign difficulty, how often each mission was finished on each difficulty, kills and score. Close the game first.
+= PROF_SAVE_body из Documents\Battlefield 3\settings. Сложность кампании, сколько раз пройдено каждое задание на каждой сложности, убийства и счёт. Сначала закройте игру.
+
+Game screen: campaign difficulty, how often each mission was finished on each difficulty, and score
+= Экран игры: сложность кампании, сколько раз пройдено каждое задание на каждой сложности, и счёт
+
+PROFSAVE from Documents\Battlefield 4\settings. Campaign difficulty, how often each mission was finished on each difficulty, and score. Close the game first.
+= PROFSAVE из Documents\Battlefield 4\settings. Сложность кампании, сколько раз пройдено каждое задание на каждой сложности, и счёт. Сначала закройте игру.
+
+Game screen: how often each mission was finished on each difficulty
+= Экран игры: сколько раз пройдено каждое задание на каждой сложности
+
+PROFSAVE_CPY from Documents\BFH\settings. How often each mission was finished on each difficulty. Close the game first.
+= PROFSAVE_CPY из Documents\BFH\settings. Сколько раз пройдено каждое задание на каждой сложности. Сначала закройте игру.
+
+Finished, hardcore
+= Пройдено, хардкор
+
+Game screen: the finished chapters of each war story and the field manuals found
+= Экран игры: пройденные главы каждой военной истории и найденные полевые уставы
+
+PROFSAVE from Documents\Battlefield 1\settings. The finished chapters of each war story and the field manuals found. Close the game first.
+= PROFSAVE из Documents\Battlefield 1\settings. Пройденные главы каждой военной истории и найденные полевые уставы. Сначала закройте игру.
+
+War stories
+= Военные истории
+
+Field manuals
+= Полевые уставы
+
+Game screen: the finished chapters of each war story
+= Экран игры: пройденные главы каждой военной истории
+
+PROFSAVE from Documents\Battlefield V\settings. The finished chapters of each war story. Close the game first.
+= PROFSAVE из Documents\Battlefield V\settings. Пройденные главы каждой военной истории. Сначала закройте игру.
+
+Game screen: kills, headshots and the door breaching tools
+= Экран игры: убийства, выстрелы в голову и инструменты для вскрытия дверей
+
+PROF_SAVE_body from Documents\MOHW\settings. Kills, headshots and the door breaching tools. Close the game first.
+= PROF_SAVE_body из Documents\MOHW\settings. Убийства, выстрелы в голову и инструменты для вскрытия дверей. Сначала закройте игру.
+
+Market stalls smashed
+= Разбитые рыночные прилавки
+
+All door breaching tools
+= Все инструменты для вскрытия дверей
+
+Game screen: American and Japanese ammo
+= Экран игры: американские и японские боеприпасы
+
+<level>.sav from save\<profile>. American and Japanese ammo. Close the game first.
+= <level>.sav из save\<profile>. Американские и японские боеприпасы. Сначала закройте игру.
+
+Game screen: ammunition and grenades
+= Экран игры: боеприпасы и гранаты
+
+MOHASAVEDGAME from Documents\EA Games\Medal of Honor Airborne(tm)\Saved. Ammunition and grenades. Close the game first.
+= MOHASAVEDGAME из Documents\EA Games\Medal of Honor Airborne(tm)\Saved. Боеприпасы и гранаты. Сначала закройте игру.
+
+Game screen: rank and points
+= Экран игры: ранг и очки
+
+User.profile from Steam\userdata\<account>\21100\local. Rank and points. Close the game first.
+= User.profile из Steam\userdata\<account>\21100\local. Ранг и очки. Сначала закройте игру.
+
+Game screen: missions unlocked and the best time of each mission
+= Экран игры: открытые задания и лучшее время каждого задания
+
+Missions unlocked and the best time of each mission. Close the game first.
+= Открытые задания и лучшее время каждого задания. Сначала закройте игру.
+
+Missions unlocked
+= Открытые задания
+
+Game screen: gold and ammunition
+= Экран игры: золото и боеприпасы
+
+FULL<NN>.SAV from savegames. Gold and ammunition. Close the game first.
+= FULL<NN>.SAV из savegames. Золото и боеприпасы. Сначала закройте игру.
+
+Game screen: ammunition and armor
+= Экран игры: боеприпасы и броня
+
+checkpoint<N>.dat from base\savegame. Ammunition and armor. Close the game first.
+= checkpoint<N>.dat из base\savegame. Боеприпасы и броня. Сначала закройте игру.
+
+Game screen: health, armor and ammunition
+= Экран игры: здоровье, броня и боеприпасы
+
+*.svl from savegame. Health, armor and ammunition. Close the game first.
+= *.svl из savegame. Здоровье, броня и боеприпасы. Сначала закройте игру.
+
+Game screen: health, essence and ammunition
+= Экран игры: здоровье, эссенция и боеприпасы
+
+RWOTF<NNN>.sav from Gamers. Health, essence and ammunition. Close the game first.
+= RWOTF<NNN>.sav из Gamers. Здоровье, эссенция и боеприпасы. Сначала закройте игру.
+
+Angel
+= Ангел
+
+Game screen: health, armor, ammunition and items
+= Экран игры: здоровье, броня, боеприпасы и предметы
+
+save<NN>.sof from user\save. Health, armor, ammunition and items. Close the game first.
+= save<NN>.sof из user\save. Здоровье, броня, боеприпасы и предметы. Сначала закройте игру.
+
+Game screen: health, armor, medkits and ammunition in each of the profile's saves
+= Экран игры: здоровье, броня, аптечки и боеприпасы в каждом сохранении профиля
+
+<profile>.pro from Save. Health, armor, medkits and ammunition in each of the profile's saves. Close the game first.
+= <profile>.pro из Save. Здоровье, броня, аптечки и боеприпасы в каждом сохранении профиля. Сначала закройте игру.
+
+Other weapons
+= Другое оружие
+
+Full medkits
+= Полные аптечки
+
+9 mm rounds
+= Патроны 9 мм
+
+.44 rounds
+= Патроны .44
+
+Uzi rounds
+= Патроны Uzi
+
+Kalash rounds
+= Патроны для «Калашникова»
+
+M16 rounds
+= Патроны M16
+
+M16 grenades
+= Гранаты для M16
+
+M60 rounds
+= Патроны M60
+
+Sniper rounds
+= Снайперские патроны
+
+Game screen: the things Steve carries
+= Экран игры: вещи, которые несёт Стив
+
+The things Steve carries. Close the game first.
+= Вещи, которые несёт Стив. Сначала закройте игру.
+
+Game screen: the mission reached
+= Экран игры: достигнутое задание
+
+config.qvm from pc. The mission reached. Close the game first.
+= config.qvm из pc. Достигнутое задание. Сначала закройте игру.
+
+Active mission
+= Текущее задание
+
+Game screen: the mission reached on each difficulty
+= Экран игры: достигнутое задание на каждой сложности
+
+config.qvm from pc. The mission reached on each difficulty. Close the game first.
+= config.qvm из pc. Достигнутое задание на каждой сложности. Сначала закройте игру.
+
+Active mission, easy
+= Текущее задание, легко
+
+Active mission, medium
+= Текущее задание, средне
+
+Active mission, hard
+= Текущее задание, трудно
+
+Game screen: health and the next level
+= Экран игры: здоровье и следующий уровень
+
+*.SAV from Saves. Health and the next level. Close the game first.
+= *.SAV из Saves. Здоровье и следующий уровень. Сначала закройте игру.
+
+Next level
+= Следующий уровень
+
+Game screen: health, armor, experience and skills
+= Экран игры: здоровье, броня, опыт и навыки
+
+<level>.sav from data\save. Health, armor, experience and skills. Close the game first.
+= <level>.sav из data\save. Здоровье, броня, опыт и навыки. Сначала закройте игру.
+
+Daikatana experience
+= Опыт Дайкатаны
+
+Acro
+= Акробатика
+
+Game screen: health, weapon energy cores, ammo and the last unlocked chapter
+= Экран игры: здоровье, энергоядра оружия, боеприпасы и последняя открытая глава
+
+SP_LEVEL from SavedGame. Health, weapon energy cores, ammo and the last unlocked chapter. Close the game first.
+= SP_LEVEL из SavedGame. Здоровье, энергоядра оружия, боеприпасы и последняя открытая глава. Сначала закройте игру.
+
+Weapon energy cores
+= Энергоядра оружия
+
+Last unlocked chapter
+= Последняя открытая глава
+
+Bar cash, $200
+= Деньги из бара, 200 $
+
+Bar cash, $5
+= Деньги из бара, 5 $
+
+Bar key
+= Ключ от бара
+
+Bolt of cloth
+= Рулон ткани
+
+Boyle's button
+= Пуговица Бойла
+
+Broom closet key
+= Ключ от чулана
+
+Burnt flyer
+= Обгоревшая листовка
+
+Cake
+= Торт
+
+Casket photo
+= Фотография гроба
+
+Checkbook photocopy
+= Ксерокопия чековой книжки
+
+Chess key
+= Шахматный ключ
+
+Chunk of meat
+= Кусок мяса
+
+Completed lodge application
+= Заполненное заявление в ложу
+
+Fire axe
+= Пожарный топор
+
+Flathead screwdriver
+= Плоская отвёртка
+
+Gas can
+= Канистра бензина
+
+Get out of jail free card
+= Карта освобождения из тюрьмы
+
+Magazine to read
+= Журнал
+
+Tape
+= Скотч
+
+Karin's purse
+= Сумочка Карин
+
+Ledger
+= Бухгалтерская книга
+
+Lighter fluid
+= Бензин для зажигалок
+
+Lodge application
+= Заявление в ложу
+
+Manhole key
+= Ключ от люка
+
+Meat permission slip
+= Разрешение на мясо
+
+Phillips screwdriver
+= Крестовая отвёртка
+
+Note photocopy
+= Ксерокопия записки
+
+Pen
+= Ручка
+
+Photo of Whaley Herrill
+= Фотография Whaley Herrill
+
+Pool cue
+= Бильярдный кий
+
+Reward money
+= Деньги за награду
+
+Stage plank
+= Доска со сцены
+
+Aspirin
+= Аспирин
+
+Cough medicine
+= Сироп от кашля
+
+Tampons
+= Тампоны
+
+Vitamins
+= Витамины
+
+Empty water glass
+= Пустой стакан
+
+Wedding matches
+= Свадебные спички
+
+Weed killer
+= Средство от сорняков
+
+Automatic rifle
+= Автоматическая винтовка
+
+Gammon grenades
+= Гранаты Гаммона
+
+Healing tool
+= Лечащий инструмент
+
+Frag rifle
+= Осколочная винтовка
+
+Plasma gun
+= Плазменная пушка
+
+Control baton
+= Электродубинка
+
+Precision rifle
+= Высокоточная винтовка
+
+Remote charges
+= Дистанционные заряды
+
+Rail driver
+= Рельсотрон
+
+Fusion rockets
+= Термоядерные ракеты
+
+Ammo, type 1
+= Боеприпасы, тип 1
+
+Ammo, type 2
+= Боеприпасы, тип 2
+
+Ammo, type 3
+= Боеприпасы, тип 3
+
+Ammo, type 4
+= Боеприпасы, тип 4
+
+Ammo, type 5
+= Боеприпасы, тип 5
+
+5.56 mm rounds
+= Патроны 5,56 мм
+
+Slugger rounds
+= Патроны для Slugger
+
+Flash packs
+= Световые заряды
+
+Night vision battery
+= Заряд прибора ночного видения
+
+MP43 rounds
+= Патроны MP43
+
+Panzerschreck rockets
+= Ракеты для «Панцершрека»
+
+Kar98 rounds
+= Патроны Kar98
+
+Tesla gun charge
+= Заряд пушки Теслы
+
+Leichenfaust 44 charge
+= Заряд Leichenfaust 44
+
+Assault rifle 1960 rounds
+= Патроны для штурмовой винтовки 1960
+
+Assault rifle 1946 rounds
+= Патроны для штурмовой винтовки 1946
+
+Shotgun 46 shells
+= Патроны для дробовика 46
+
+Sawn-off shotgun shells
+= Патроны для обреза
+
+Shrapnel shells
+= Шрапнельные патроны
+
+Marksman rifle rounds
+= Патроны для марксманской винтовки
+
+Marksman rifle charge
+= Заряд марксманской винтовки
+
+Bolt-action rifle rounds
+= Патроны для винтовки с продольным затвором
+
+Kampfpistole grenades
+= Гранаты для Kampfpistole
+
+MG 46 rounds
+= Патроны MG 46
+
+Training grenades
+= Учебные гранаты
+
+Satchel charges
+= Ранцевые заряды
+
+Japanese pistol ammo
+= Патроны для японского пистолета
+
+Japanese rifle ammo
+= Патроны для японской винтовки
+
+Japanese submachine gun ammo
+= Патроны для японского пистолета-пулемёта
+
+Japanese machine gun ammo
+= Патроны для японского пулемёта
+
+Japanese grenades
+= Японские гранаты

@@ -1,0 +1,13 @@
+name = "Medal of Honor: Airborne"
+tab = "Player"
+accent = [120, 105, 75]
+kind = "Medal of Honor: Airborne save"
+markers = ["/Ammunition"]
+subtitle = '''MOHASAVEDGAME from Documents\EA Games\Medal of Honor Airborne(tm)\Saved. Ammunition and grenades. Close the game first.'''
+tiles = [
+]
+
+[[lists]]
+title = "Ammunition"
+path = "/Ammunition"
+shape = "map"

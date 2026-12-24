@@ -1,0 +1,28 @@
+name = "Pariah"
+tab = "Player"
+accent = [130, 140, 90]
+kind = "Pariah save"
+markers = []
+subtitle = '''SP_LEVEL from SavedGame. Health, weapon energy cores, ammo and the last unlocked chapter. Close the game first.'''
+tiles = [
+    ["Health", "/Player/Health"],
+    ["Weapon energy cores", "/Player/Weapon energy cores"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Weapon energy cores", "/Player/Weapon energy cores"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Last unlocked chapter", "/Progress/Last unlocked chapter"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"

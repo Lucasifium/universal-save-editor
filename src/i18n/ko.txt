@@ -69230,3 +69230,474 @@ Whole save folder ({0} backup)
 
 {0} room
 = {0}개 방
+
+Game screen: the missions each player has finished
+= 게임 화면: 플레이어별로 완료한 미션
+
+The missions each player has finished. Close the game first.
+= 플레이어별로 완료한 미션. 먼저 게임을 종료하세요.
+
+Game screen: how often each mission was finished on each difficulty, kills, deaths and score
+= 게임 화면: 난이도별 미션 완료 횟수, 처치 수, 사망, 점수
+
+GameSettings.bin from Documents\BFBC2. How often each mission was finished on each difficulty, kills, deaths and score. Close the game first.
+= Documents\BFBC2의 GameSettings.bin. 난이도별 미션 완료 횟수, 처치 수, 사망, 점수. 먼저 게임을 종료하세요.
+
+Finished, easy
+= 완료, 쉬움
+
+Finished, normal
+= 완료, 보통
+
+Finished, hard
+= 완료, 어려움
+
+Game screen: campaign difficulty, how often each mission was finished on each difficulty, kills and score
+= 게임 화면: 캠페인 난이도, 난이도별 미션 완료 횟수, 처치 수, 점수
+
+PROF_SAVE_body from Documents\Battlefield 3\settings. Campaign difficulty, how often each mission was finished on each difficulty, kills and score. Close the game first.
+= Documents\Battlefield 3\settings의 PROF_SAVE_body. 캠페인 난이도, 난이도별 미션 완료 횟수, 처치 수, 점수. 먼저 게임을 종료하세요.
+
+Game screen: campaign difficulty, how often each mission was finished on each difficulty, and score
+= 게임 화면: 캠페인 난이도, 난이도별 미션 완료 횟수, 점수
+
+PROFSAVE from Documents\Battlefield 4\settings. Campaign difficulty, how often each mission was finished on each difficulty, and score. Close the game first.
+= Documents\Battlefield 4\settings의 PROFSAVE. 캠페인 난이도, 난이도별 미션 완료 횟수, 점수. 먼저 게임을 종료하세요.
+
+Game screen: how often each mission was finished on each difficulty
+= 게임 화면: 난이도별 미션 완료 횟수
+
+PROFSAVE_CPY from Documents\BFH\settings. How often each mission was finished on each difficulty. Close the game first.
+= Documents\BFH\settings의 PROFSAVE_CPY. 난이도별 미션 완료 횟수. 먼저 게임을 종료하세요.
+
+Finished, hardcore
+= 완료, 하드코어
+
+Game screen: the finished chapters of each war story and the field manuals found
+= 게임 화면: 전쟁 이야기별로 완료한 챕터와 찾은 야전 교범
+
+PROFSAVE from Documents\Battlefield 1\settings. The finished chapters of each war story and the field manuals found. Close the game first.
+= Documents\Battlefield 1\settings의 PROFSAVE. 전쟁 이야기별로 완료한 챕터와 찾은 야전 교범. 먼저 게임을 종료하세요.
+
+War stories
+= 전쟁 이야기
+
+Field manuals
+= 야전 교범
+
+Game screen: the finished chapters of each war story
+= 게임 화면: 전쟁 이야기별로 완료한 챕터
+
+PROFSAVE from Documents\Battlefield V\settings. The finished chapters of each war story. Close the game first.
+= Documents\Battlefield V\settings의 PROFSAVE. 전쟁 이야기별로 완료한 챕터. 먼저 게임을 종료하세요.
+
+Game screen: kills, headshots and the door breaching tools
+= 게임 화면: 처치 수, 헤드샷, 문 돌파 도구
+
+PROF_SAVE_body from Documents\MOHW\settings. Kills, headshots and the door breaching tools. Close the game first.
+= Documents\MOHW\settings의 PROF_SAVE_body. 처치 수, 헤드샷, 문 돌파 도구. 먼저 게임을 종료하세요.
+
+Market stalls smashed
+= 부순 시장 노점
+
+All door breaching tools
+= 모든 문 돌파 도구
+
+Game screen: American and Japanese ammo
+= 게임 화면: 미군과 일본군 탄약
+
+<level>.sav from save\<profile>. American and Japanese ammo. Close the game first.
+= save\<profile>의 <level>.sav. 미군과 일본군 탄약. 먼저 게임을 종료하세요.
+
+Game screen: ammunition and grenades
+= 게임 화면: 탄약, 수류탄
+
+MOHASAVEDGAME from Documents\EA Games\Medal of Honor Airborne(tm)\Saved. Ammunition and grenades. Close the game first.
+= Documents\EA Games\Medal of Honor Airborne(tm)\Saved의 MOHASAVEDGAME. 탄약, 수류탄. 먼저 게임을 종료하세요.
+
+Game screen: rank and points
+= 게임 화면: 랭크, 포인트
+
+User.profile from Steam\userdata\<account>\21100\local. Rank and points. Close the game first.
+= Steam\userdata\<account>\21100\local의 User.profile. 랭크, 포인트. 먼저 게임을 종료하세요.
+
+Game screen: missions unlocked and the best time of each mission
+= 게임 화면: 해금된 미션, 미션별 최고 기록
+
+Missions unlocked and the best time of each mission. Close the game first.
+= 해금된 미션, 미션별 최고 기록. 먼저 게임을 종료하세요.
+
+Missions unlocked
+= 해금된 미션
+
+Game screen: gold and ammunition
+= 게임 화면: 골드, 탄약
+
+FULL<NN>.SAV from savegames. Gold and ammunition. Close the game first.
+= savegames의 FULL<NN>.SAV. 골드, 탄약. 먼저 게임을 종료하세요.
+
+Game screen: ammunition and armor
+= 게임 화면: 탄약, 방어구
+
+checkpoint<N>.dat from base\savegame. Ammunition and armor. Close the game first.
+= base\savegame의 checkpoint<N>.dat. 탄약, 방어구. 먼저 게임을 종료하세요.
+
+Game screen: health, armor and ammunition
+= 게임 화면: 체력, 방어구, 탄약
+
+*.svl from savegame. Health, armor and ammunition. Close the game first.
+= savegame의 *.svl. 체력, 방어구, 탄약. 먼저 게임을 종료하세요.
+
+Game screen: health, essence and ammunition
+= 게임 화면: 체력, 에센스, 탄약
+
+RWOTF<NNN>.sav from Gamers. Health, essence and ammunition. Close the game first.
+= Gamers의 RWOTF<NNN>.sav. 체력, 에센스, 탄약. 먼저 게임을 종료하세요.
+
+Angel
+= 천사
+
+Game screen: health, armor, ammunition and items
+= 게임 화면: 체력, 방어구, 탄약, 아이템
+
+save<NN>.sof from user\save. Health, armor, ammunition and items. Close the game first.
+= user\save의 save<NN>.sof. 체력, 방어구, 탄약, 아이템. 먼저 게임을 종료하세요.
+
+Game screen: health, armor, medkits and ammunition in each of the profile's saves
+= 게임 화면: 프로필의 저장별 체력, 방어구, 구급상자, 탄약
+
+<profile>.pro from Save. Health, armor, medkits and ammunition in each of the profile's saves. Close the game first.
+= Save의 <profile>.pro. 프로필의 저장별 체력, 방어구, 구급상자, 탄약. 먼저 게임을 종료하세요.
+
+Other weapons
+= 기타 무기
+
+Full medkits
+= 완전 구급상자
+
+9 mm rounds
+= 9 mm 탄약
+
+.44 rounds
+= .44 탄약
+
+Uzi rounds
+= Uzi 탄약
+
+Kalash rounds
+= 칼라시니코프 탄약
+
+M16 rounds
+= M16 탄약
+
+M16 grenades
+= M16 유탄
+
+M60 rounds
+= M60 탄약
+
+Sniper rounds
+= 저격탄
+
+Game screen: the things Steve carries
+= 게임 화면: 스티브의 소지품
+
+The things Steve carries. Close the game first.
+= 스티브의 소지품. 먼저 게임을 종료하세요.
+
+Game screen: the mission reached
+= 게임 화면: 도달한 미션
+
+config.qvm from pc. The mission reached. Close the game first.
+= pc의 config.qvm. 도달한 미션. 먼저 게임을 종료하세요.
+
+Active mission
+= 현재 미션
+
+Game screen: the mission reached on each difficulty
+= 게임 화면: 난이도별로 도달한 미션
+
+config.qvm from pc. The mission reached on each difficulty. Close the game first.
+= pc의 config.qvm. 난이도별로 도달한 미션. 먼저 게임을 종료하세요.
+
+Active mission, easy
+= 현재 미션, 쉬움
+
+Active mission, medium
+= 현재 미션, 중간
+
+Active mission, hard
+= 현재 미션, 어려움
+
+Game screen: health and the next level
+= 게임 화면: 체력, 다음 레벨
+
+*.SAV from Saves. Health and the next level. Close the game first.
+= Saves의 *.SAV. 체력, 다음 레벨. 먼저 게임을 종료하세요.
+
+Next level
+= 다음 레벨
+
+Game screen: health, armor, experience and skills
+= 게임 화면: 체력, 방어구, 경험치, 스킬
+
+<level>.sav from data\save. Health, armor, experience and skills. Close the game first.
+= data\save의 <level>.sav. 체력, 방어구, 경험치, 스킬. 먼저 게임을 종료하세요.
+
+Daikatana experience
+= 다이카타나 경험치
+
+Acro
+= 곡예
+
+Game screen: health, weapon energy cores, ammo and the last unlocked chapter
+= 게임 화면: 체력, 무기 에너지 코어, 탄약, 마지막으로 해금한 챕터
+
+SP_LEVEL from SavedGame. Health, weapon energy cores, ammo and the last unlocked chapter. Close the game first.
+= SavedGame의 SP_LEVEL. 체력, 무기 에너지 코어, 탄약, 마지막으로 해금한 챕터. 먼저 게임을 종료하세요.
+
+Weapon energy cores
+= 무기 에너지 코어
+
+Last unlocked chapter
+= 마지막으로 해금한 챕터
+
+Bar cash, $200
+= 술집 현금, 200달러
+
+Bar cash, $5
+= 술집 현금, 5달러
+
+Bar key
+= 술집 열쇠
+
+Bolt of cloth
+= 옷감 한 필
+
+Boyle's button
+= 보일의 단추
+
+Broom closet key
+= 청소 도구함 열쇠
+
+Burnt flyer
+= 불탄 전단
+
+Cake
+= 케이크
+
+Casket photo
+= 관 사진
+
+Checkbook photocopy
+= 수표책 사본
+
+Chess key
+= 체스 열쇠
+
+Chunk of meat
+= 고깃덩어리
+
+Completed lodge application
+= 작성한 로지 가입 신청서
+
+Fire axe
+= 소방 도끼
+
+Flathead screwdriver
+= 일자 드라이버
+
+Gas can
+= 휘발유 통
+
+Get out of jail free card
+= 감옥 탈출 카드
+
+Magazine to read
+= 잡지
+
+Tape
+= 테이프
+
+Karin's purse
+= 카린의 핸드백
+
+Ledger
+= 장부
+
+Lighter fluid
+= 라이터 기름
+
+Lodge application
+= 로지 가입 신청서
+
+Manhole key
+= 맨홀 열쇠
+
+Meat permission slip
+= 고기 허가증
+
+Phillips screwdriver
+= 십자 드라이버
+
+Note photocopy
+= 쪽지 사본
+
+Pen
+= 펜
+
+Photo of Whaley Herrill
+= Whaley Herrill의 사진
+
+Pool cue
+= 당구 큐대
+
+Reward money
+= 보상금
+
+Stage plank
+= 무대 널빤지
+
+Aspirin
+= 아스피린
+
+Cough medicine
+= 기침약
+
+Tampons
+= 탐폰
+
+Vitamins
+= 비타민
+
+Empty water glass
+= 빈 물컵
+
+Wedding matches
+= 결혼식 성냥
+
+Weed killer
+= 제초제
+
+Automatic rifle
+= 자동소총
+
+Gammon grenades
+= 개먼 수류탄
+
+Healing tool
+= 치료 도구
+
+Frag rifle
+= 파편 소총
+
+Plasma gun
+= 플라스마 총
+
+Control baton
+= 제압봉
+
+Precision rifle
+= 정밀 소총
+
+Remote charges
+= 원격 폭탄
+
+Rail driver
+= 레일 드라이버
+
+Fusion rockets
+= 퓨전 로켓
+
+Ammo, type 1
+= 탄약, 종류 1
+
+Ammo, type 2
+= 탄약, 종류 2
+
+Ammo, type 3
+= 탄약, 종류 3
+
+Ammo, type 4
+= 탄약, 종류 4
+
+Ammo, type 5
+= 탄약, 종류 5
+
+5.56 mm rounds
+= 5.56 mm 탄약
+
+Slugger rounds
+= 슬러거 탄약
+
+Flash packs
+= 섬광 폭약
+
+Night vision battery
+= 야간 투시경 배터리
+
+MP43 rounds
+= MP43 탄약
+
+Panzerschreck rockets
+= 판처슈렉 로켓
+
+Kar98 rounds
+= Kar98 탄약
+
+Tesla gun charge
+= 테슬라 총 충전량
+
+Leichenfaust 44 charge
+= Leichenfaust 44 충전량
+
+Assault rifle 1960 rounds
+= 돌격소총 1960 탄약
+
+Assault rifle 1946 rounds
+= 돌격소총 1946 탄약
+
+Shotgun 46 shells
+= 산탄총 46 탄약
+
+Sawn-off shotgun shells
+= 총열 자른 산탄총 탄약
+
+Shrapnel shells
+= 파편탄
+
+Marksman rifle rounds
+= 지정사수 소총 탄약
+
+Marksman rifle charge
+= 지정사수 소총 충전량
+
+Bolt-action rifle rounds
+= 볼트액션 소총 탄약
+
+Kampfpistole grenades
+= 캄프피스톨 유탄
+
+MG 46 rounds
+= MG 46 탄약
+
+Training grenades
+= 훈련용 수류탄
+
+Satchel charges
+= 휴대 폭약
+
+Japanese pistol ammo
+= 일본군 권총 탄약
+
+Japanese rifle ammo
+= 일본군 소총 탄약
+
+Japanese submachine gun ammo
+= 일본군 기관단총 탄약
+
+Japanese machine gun ammo
+= 일본군 기관총 탄약
+
+Japanese grenades
+= 일본군 수류탄

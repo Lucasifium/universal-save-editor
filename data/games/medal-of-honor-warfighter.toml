@@ -1,0 +1,23 @@
+name = "Medal of Honor: Warfighter"
+tab = "Campaign"
+accent = [130, 115, 85]
+kind = "Medal of Honor: Warfighter profile"
+markers = ["/Campaign"]
+subtitle = '''PROF_SAVE_body from Documents\MOHW\settings. Kills, headshots and the door breaching tools. Close the game first.'''
+tiles = [
+    ["Kills", "/Statistics/Kills"],
+]
+
+[[sections]]
+title = "Statistics"
+rows = [
+    ["Kills", "/Statistics/Kills"],
+    ["Headshots", "/Statistics/Headshots"],
+    ["Market stalls smashed", "/Statistics/Market stalls smashed"],
+]
+
+[[sections]]
+title = "Campaign"
+rows = [
+    ["All door breaching tools", "/Campaign/All door breaching tools"],
+]

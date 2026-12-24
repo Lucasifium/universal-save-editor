@@ -1,0 +1,30 @@
+name = "Daikatana"
+tab = "Player"
+accent = [170, 110, 60]
+kind = "Daikatana save"
+markers = ["/Player"]
+subtitle = '''<level>.sav from data\save. Health, armor, experience and skills. Close the game first.'''
+tiles = [
+    ["Health", "/Player/Health"],
+    ["Level", "/Level"],
+    ["Map", "/Map"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Armor", "/Player/Armor"],
+    ["Experience", "/Player/Experience"],
+    ["Daikatana experience", "/Player/Daikatana experience"],
+]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Power", "/Skills/Power"],
+    ["Attack", "/Skills/Attack"],
+    ["Speed", "/Skills/Speed"],
+    ["Acro", "/Skills/Acro"],
+    ["Vitality", "/Skills/Vitality"],
+]

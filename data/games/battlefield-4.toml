@@ -1,0 +1,31 @@
+name = "Battlefield 4"
+tab = "Campaign"
+accent = [200, 110, 50]
+kind = "Battlefield 4 profile"
+markers = ["/Missions"]
+subtitle = '''PROFSAVE from Documents\Battlefield 4\settings. Campaign difficulty, how often each mission was finished on each difficulty, and score. Close the game first.'''
+tiles = [
+    ["Score", "/Statistics/Score"],
+]
+
+[[sections]]
+title = "Campaign"
+rows = [
+    ["Difficulty", "/Campaign/Difficulty"],
+]
+
+[[sections]]
+title = "Statistics"
+rows = [
+    ["Score", "/Statistics/Score"],
+]
+
+[[tables]]
+title = "Missions"
+path = "/Missions"
+name = ["/Title"]
+cols = [
+    ["Finished, easy", "/Finished, easy"],
+    ["Finished, normal", "/Finished, normal"],
+    ["Finished, hard", "/Finished, hard"],
+]
