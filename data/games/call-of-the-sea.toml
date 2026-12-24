@@ -1,0 +1,129 @@
+name = "Call of the Sea"
+tab = "Journal"
+accent = [40, 130, 150]
+kind = "Unreal Engine save (COTSSlotsSaveGame)"
+markers = ["/LevelStats", "/SaveSlotsInfo"]
+subtitle = '''SlotsSaveGame.sav from %LOCALAPPDATA%\COTS\Saved\SaveGames. The journal finds and murals of each chapter. You can add missing ones, not take any away. Close the game first.'''
+
+[[lists]]
+title = "White Beach: journal finds"
+path = "/LevelStats/ELevelName::L01_WhiteBeach/ObjectsFound"
+shape = "ids"
+free = ["BP_L01_ARC_SumatraQueen"]
+names = [
+    ["BP_L01_ARC_SumatraQueen", "Sumatra Queen"],
+]
+
+[[lists]]
+title = "Base Camp: murals"
+path = "/LevelStats/ELevelName::L02A_BaseCamp/MuralsDiscovered"
+shape = "ids"
+free = ["BP_L02_WEL_NaacalMural01", "BP_L02_WEL_NaacalMural02"]
+names = [
+    ["BP_L02_WEL_NaacalMural01", "Naacal mural 1"],
+    ["BP_L02_WEL_NaacalMural02", "Naacal mural 2"],
+]
+
+[[lists]]
+title = "Base Camp: journal finds"
+path = "/LevelStats/ELevelName::L02A_BaseCamp/ObjectsFound"
+shape = "ids"
+free = ["BP_L02_WLK_ShrinePhoto"]
+names = [
+    ["BP_L02_WLK_ShrinePhoto", "Shrine photo"],
+]
+
+[[lists]]
+title = "Black Beach: murals"
+path = "/LevelStats/ELevelName::L03_BlackBeach/MuralsDiscovered"
+shape = "ids"
+free = ["BP_L03_CMP_MuralSecret"]
+names = [
+    ["BP_L03_CMP_MuralSecret", "Secret mural"],
+]
+
+[[lists]]
+title = "Black Beach: journal finds"
+path = "/LevelStats/ELevelName::L03_BlackBeach/ObjectsFound"
+shape = "ids"
+free = ["BP_L03_WKS_InnsmouthObject"]
+names = [
+    ["BP_L03_WKS_InnsmouthObject", "Innsmouth object"],
+]
+
+[[lists]]
+title = "Peak: murals"
+path = "/LevelStats/ELevelName::L04A_Peak/MuralsDiscovered"
+shape = "ids"
+free = ["BP_L04A_DOR_Mural", "BP_L04A_HTP_P3_MuralA", "BP_L04A_HTP_P3_MuralB", "BP_L04A_HTP_P3_MuralC", "BP_L04A_HTP_P3_MuralD", "BP_L04A_LTP_MuralA", "BP_L04A_LTP_MuralB", "BP_L04A_LTP_MuralC", "BP_L04A_LTP_MuralD", "BP_L04A_LTP_MuralE", "BP_L04A_LTP_P2_MuralA", "BP_L04A_LTP_P2_MuralB", "BP_L04A_LTP_P2_MuralC", "BP_L04A_LTP_P2_MuralD"]
+names = [
+    ["BP_L04A_DOR_Mural", "Door mural"],
+    ["BP_L04A_HTP_P3_MuralA", "Mural 1"],
+    ["BP_L04A_HTP_P3_MuralB", "Mural 2"],
+    ["BP_L04A_HTP_P3_MuralC", "Mural 3"],
+    ["BP_L04A_HTP_P3_MuralD", "Mural 4"],
+    ["BP_L04A_LTP_MuralA", "Mural 5"],
+    ["BP_L04A_LTP_MuralB", "Mural 6"],
+    ["BP_L04A_LTP_MuralC", "Mural 7"],
+    ["BP_L04A_LTP_MuralD", "Mural 8"],
+    ["BP_L04A_LTP_MuralE", "Mural 9"],
+    ["BP_L04A_LTP_P2_MuralA", "Mural 10"],
+    ["BP_L04A_LTP_P2_MuralB", "Mural 11"],
+    ["BP_L04A_LTP_P2_MuralC", "Mural 12"],
+    ["BP_L04A_LTP_P2_MuralD", "Mural 13"],
+]
+
+[[lists]]
+title = "Peak: journal finds"
+path = "/LevelStats/ELevelName::L04A_Peak/ObjectsFound"
+shape = "ids"
+free = ["BP_L04B_HOU_InnsmouthObjectDesert"]
+names = [
+    ["BP_L04B_HOU_InnsmouthObjectDesert", "Innsmouth object (desert)"],
+]
+
+[[lists]]
+title = "Town: murals"
+path = "/LevelStats/ELevelName::L05A_Town/MuralsDiscovered"
+shape = "ids"
+free = ["BP_L05_NBT_MuralTemple", "BP_L05_TWN_MastersSlavesMural", "BP_L05_TWN_MuralVandalized", "MI_L05_NBT_MuralNaacalBoat", "MI_L05_TWN_MuralElderGod", "MI_L05_TWN_MuralHybrid"]
+names = [
+    ["BP_L05_NBT_MuralTemple", "Temple mural"],
+    ["BP_L05_TWN_MastersSlavesMural", "Masters and slaves"],
+    ["BP_L05_TWN_MuralVandalized", "Vandalized mural"],
+    ["MI_L05_NBT_MuralNaacalBoat", "Naacal boat"],
+    ["MI_L05_TWN_MuralElderGod", "Elder god"],
+    ["MI_L05_TWN_MuralHybrid", "Hybrid"],
+]
+
+[[lists]]
+title = "Town: journal finds"
+path = "/LevelStats/ELevelName::L05A_Town/ObjectsFound"
+shape = "ids"
+free = ["BP_L05_TWN_InnsmouthObjectNaacal"]
+names = [
+    ["BP_L05_TWN_InnsmouthObjectNaacal", "Innsmouth object (Naacal)"],
+]
+
+[[lists]]
+title = "Temple: murals"
+path = "/LevelStats/ELevelName::L06_Temple/MuralsDiscovered"
+shape = "ids"
+free = ["BP_L06_TEN_MuralDagger", "BP_L07_TEN_MuralInsideAA", "BP_L07_TEN_MuralInsideABB", "BP_L07_TEN_MuralInsideACC", "BP_L07_TEN_MuralInsideBB", "BP_L07_TEN_MuralInsideHall"]
+names = [
+    ["BP_L06_TEN_MuralDagger", "Dagger"],
+    ["BP_L07_TEN_MuralInsideAA", "Mural 1"],
+    ["BP_L07_TEN_MuralInsideABB", "Mural 2"],
+    ["BP_L07_TEN_MuralInsideACC", "Mural 3"],
+    ["BP_L07_TEN_MuralInsideBB", "Mural 4"],
+    ["BP_L07_TEN_MuralInsideHall", "Mural 5"],
+]
+
+[[lists]]
+title = "Temple: journal finds"
+path = "/LevelStats/ELevelName::L06_Temple/ObjectsFound"
+shape = "ids"
+free = ["BP_L06_TEN_DagonPhoto"]
+names = [
+    ["BP_L06_TEN_DagonPhoto", "Dagon photo"],
+]

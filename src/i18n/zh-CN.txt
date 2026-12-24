@@ -68728,17 +68728,14 @@ Game screen: health, armor and spare rounds
 Save<N>.ds2gsf from Documents\My Games\YaE\savegames. Health, armor and the spare rounds for each weapon. Close the game first.
 = Documents\My Games\YaE\savegames 中的 Save<N>.ds2gsf。生命值、护甲和每件武器的备用弹药。请先关闭游戏。
 
-Game screen: the level, the checkpoint and the checkpoints reached
-= 游戏画面：关卡、检查点和已到达的检查点
+Game screen: the level and checkpoint you continue from
+= 游戏画面：继续游戏的关卡和检查点
 
-profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from, and the checkpoints reached. Close the game first.
-= %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep 中的 profile.json。继续游戏的关卡和检查点，以及已到达的检查点。请先关闭游戏。
+profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep 中的 profile.json。继续游戏的关卡和检查点。请先关闭游戏。
 
 Continue from
 = 继续位置
-
-Checkpoints reached
-= 已到达的检查点
 
 Game screen: the level you are on and the phones found
 = 游戏画面：当前关卡和已找到的电话
@@ -68773,8 +68770,8 @@ Boosts
 Game screen: journal pages and map drawings
 = 游戏画面：日记页和地图绘图
 
-SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings. Close the game first.
-= %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n> 中的 SaveGame.sav。日记页和地图绘图。请先关闭游戏。
+SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings; missing ones can be added. Close the game first.
+= %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n> 中的 SaveGame.sav。日记页和地图绘图，可以添加缺少的。请先关闭游戏。
 
 Journal pages
 = 日记页
@@ -69887,3 +69884,76 @@ Zanthia
 
 Game screen: bonus points, state of puzzles and items
 = 游戏界面：奖励点数、谜题和物品的状态
+
+
+Game screen: journal finds and murals by chapter
+= 游戏画面：各章节的日记发现和壁画
+
+SlotsSaveGame.sav from %LOCALAPPDATA%\COTS\Saved\SaveGames. The journal finds and murals of each chapter. You can add missing ones, not take any away. Close the game first.
+= %LOCALAPPDATA%\COTS\Saved\SaveGames 中的 SlotsSaveGame.sav。各章节的日记发现和壁画。可以添加缺少的，但不能移除。请先关闭游戏。
+
+White Beach: murals
+= White Beach: 壁画
+
+White Beach: journal finds
+= White Beach: 日记发现
+
+Base Camp: murals
+= Base Camp: 壁画
+
+Base Camp: journal finds
+= Base Camp: 日记发现
+
+Black Beach: murals
+= Black Beach: 壁画
+
+Black Beach: journal finds
+= Black Beach: 日记发现
+
+Peak: murals
+= Peak: 壁画
+
+Peak: journal finds
+= Peak: 日记发现
+
+Town: murals
+= Town: 壁画
+
+Town: journal finds
+= Town: 日记发现
+
+Temple: murals
+= Temple: 壁画
+
+Temple: journal finds
+= Temple: 日记发现
+
+Game screen: the collectibles in the extras menu
+= 游戏画面：附加内容菜单中的收藏品
+
+PlayerProfile.sav from %LOCALAPPDATA%\Sycamore\Saved\SaveGames. The emails, logs, posters and other collectibles in the extras menu, and the ones still missing. Close the game first.
+= %LOCALAPPDATA%\Sycamore\Saved\SaveGames 中的 PlayerProfile.sav。附加内容菜单中的电子邮件、日志、海报等收藏品，包括尚缺的。请先关闭游戏。
+
+Emails
+= 电子邮件
+
+Video logs
+= 视频日志
+
+CCTV
+= 监控录像
+
+Posters
+= 海报
+
+Reports
+= 报告
+
+Banners
+= 横幅
+
+Viewed
+= 已查看
+
+Collectibles not found yet. Tick one and save to add it to the extras menu.
+= 尚未找到的收藏品。勾选并保存即可加入附加内容菜单。

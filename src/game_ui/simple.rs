@@ -1429,6 +1429,9 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                 super::nightreign::relics(ui, cx);
                 super::nightreign::vessels(ui, cx);
             }
+            if s.name == "Fort Solis" {
+                super::dashboards::grouped(ui, cx, crate::i18n::tr("Add items"), "/Add items", crate::i18n::tr("Collectibles not found yet. Tick one and save to add it to the extras menu."));
+            }
             for (li, l) in s.lists.iter().enumerate() {
                 if matches!(l.shape, Shape::Ids { .. }) {
                     owned::show(ui, cx, i, li, l);

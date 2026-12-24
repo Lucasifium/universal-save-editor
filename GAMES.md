@@ -65,7 +65,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Amnesia: Rebirth | *Items*: the amount of everything Tasi carries, such as matchbooks, oil and laudanum. |
 | Amnesia: The Bunker | *Henri*: health, generator fuel, and the amount of everything in your bag, ammunition included. |
 | Amnesia: The Dark Descent | *Daniel*: health, sanity, lamp oil and tinderboxes. |
-| Among the Sleep | *Progress*: the level and checkpoint you continue from, and the checkpoints reached, from `profile.json`. |
+| Among the Sleep | *Progress*: the level and checkpoint you continue from, from `profile.json`. |
 | Anachronox | *Party*: money and how many HealGreases, Glodents and throwing supplies you carry, with the other items shown |
 | Ancestors: The Humankind Odyssey | *Clan*: neuronal energy, and the health, energy and stamina of every clan member. |
 | Anno 1404 | *Company*: gold, honour and the goods on each of your islands, with or without Venice. |
@@ -214,6 +214,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Call of Duty: United Offensive | *Player*: health, max health, the rounds of every weapon carried, loaded and spare, and the grenades. |
 | Call of Duty: World at War | *Player*: health, max health, the difficulty, the rounds of every weapon carried, loaded and spare, and the grenades. |
 | Call of Juarez: Gunslinger | *Silas*: experience up to the next level, and spare ammo and dynamite |
+| Call of the Sea | *Journal*: the journal finds and murals of each chapter, from `SlotsSaveGame.sav`. |
 | Car Dealer Simulator | *Dealership*: money, reputation, bills, and the mileage and condition of every car. |
 | Car Dealership Simulator 2 | *Dealership*: money, popularity, staff and the condition and price of each car. |
 | Car For Sale Simulator 2023 | *Dealership*: cash, level, experience, skill points, tools, taxes and the bank loan. |
@@ -544,6 +545,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Forager | *Forager*: coins, the bank, health, energy, skill points and how many of each item you carry, from `Data.cin`. |
 | Foreclosed | *Evan*: upgrade points, level and progress to the next level. |
 | Forgive Me Father | *Player*: skill points and resets, health, armor and six kinds of ammunition up to what you can carry |
+| Fort Solis | *Collectibles*: the emails, logs, posters and other collectibles in the extras menu, from `PlayerProfile.sav`. |
 | Fort Zombie | *Fort*: the stats and health of every survivor, the food, fuel, medicine and ammo in the base, and its generators. |
 | Freedom Force | *Heroes*: each hero's experience, character points and power levels. |
 | Freelancer | *Pilot*: credits, level, ships destroyed and missions. *Standing*: how each of 47 factions sees you, from -0.91 to 0.91, grouped into navies and police, companies, guilds and outlaws. From `<save name>.fl`, encoded or plain text. |

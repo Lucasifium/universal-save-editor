@@ -68731,17 +68731,14 @@ Game screen: health, armor and spare rounds
 Save<N>.ds2gsf from Documents\My Games\YaE\savegames. Health, armor and the spare rounds for each weapon. Close the game first.
 = Save<N>.ds2gsf из Documents\My Games\YaE\savegames. Здоровье, броня и запас патронов для каждого оружия. Сначала закройте игру.
 
-Game screen: the level, the checkpoint and the checkpoints reached
-= Экран игры: уровень, контрольная точка и достигнутые точки
+Game screen: the level and checkpoint you continue from
+= Экран игры: уровень и контрольная точка для продолжения
 
-profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from, and the checkpoints reached. Close the game first.
-= profile.json из %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. Уровень и контрольная точка для продолжения, а также достигнутые точки. Сначала закройте игру.
+profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from. Close the game first.
+= profile.json из %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. Уровень и контрольная точка для продолжения. Сначала закройте игру.
 
 Continue from
 = Продолжить с
-
-Checkpoints reached
-= Достигнутые контрольные точки
 
 Game screen: the level you are on and the phones found
 = Экран игры: текущий уровень и найденные телефоны
@@ -68776,8 +68773,8 @@ Boosts
 Game screen: journal pages and map drawings
 = Экран игры: страницы дневника и рисунки на карте
 
-SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings. Close the game first.
-= SaveGame.sav из %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Страницы дневника и рисунки на карте. Сначала закройте игру.
+SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings; missing ones can be added. Close the game first.
+= SaveGame.sav из %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Страницы дневника и рисунки на карте; недостающие можно добавить. Сначала закройте игру.
 
 Journal pages
 = Страницы дневника
@@ -69890,3 +69887,76 @@ Zanthia
 
 Game screen: bonus points, state of puzzles and items
 = Экран игры: бонусные очки, состояние головоломок и предметов
+
+
+Game screen: journal finds and murals by chapter
+= Экран игры: находки и фрески по главам
+
+SlotsSaveGame.sav from %LOCALAPPDATA%\COTS\Saved\SaveGames. The journal finds and murals of each chapter. You can add missing ones, not take any away. Close the game first.
+= SlotsSaveGame.sav из %LOCALAPPDATA%\COTS\Saved\SaveGames. Находки и фрески каждой главы. Недостающие можно добавить, но убрать нельзя. Сначала закройте игру.
+
+White Beach: murals
+= White Beach: фрески
+
+White Beach: journal finds
+= White Beach: находки для дневника
+
+Base Camp: murals
+= Base Camp: фрески
+
+Base Camp: journal finds
+= Base Camp: находки для дневника
+
+Black Beach: murals
+= Black Beach: фрески
+
+Black Beach: journal finds
+= Black Beach: находки для дневника
+
+Peak: murals
+= Peak: фрески
+
+Peak: journal finds
+= Peak: находки для дневника
+
+Town: murals
+= Town: фрески
+
+Town: journal finds
+= Town: находки для дневника
+
+Temple: murals
+= Temple: фрески
+
+Temple: journal finds
+= Temple: находки для дневника
+
+Game screen: the collectibles in the extras menu
+= Экран игры: предметы из меню дополнений
+
+PlayerProfile.sav from %LOCALAPPDATA%\Sycamore\Saved\SaveGames. The emails, logs, posters and other collectibles in the extras menu, and the ones still missing. Close the game first.
+= PlayerProfile.sav из %LOCALAPPDATA%\Sycamore\Saved\SaveGames. Письма, записи, постеры и другие предметы из меню дополнений, включая недостающие. Сначала закройте игру.
+
+Emails
+= Письма
+
+Video logs
+= Видеозаписи
+
+CCTV
+= Камеры наблюдения
+
+Posters
+= Постеры
+
+Reports
+= Отчёты
+
+Banners
+= Баннеры
+
+Viewed
+= Просмотрено
+
+Collectibles not found yet. Tick one and save to add it to the extras menu.
+= Ещё не найденные предметы. Отметьте и сохраните, чтобы добавить в меню дополнений.

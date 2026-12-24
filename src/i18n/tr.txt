@@ -68732,17 +68732,14 @@ Game screen: health, armor and spare rounds
 Save<N>.ds2gsf from Documents\My Games\YaE\savegames. Health, armor and the spare rounds for each weapon. Close the game first.
 = Documents\My Games\YaE\savegames klasöründeki Save<N>.ds2gsf. Can, zırh ve her silahın yedek cephanesi. Önce oyunu kapatın.
 
-Game screen: the level, the checkpoint and the checkpoints reached
-= Oyun ekranı: bölüm, kontrol noktası ve ulaşılan noktalar
+Game screen: the level and checkpoint you continue from
+= Oyun ekranı: devam ettiğin bölüm ve kontrol noktası
 
-profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from, and the checkpoints reached. Close the game first.
-= %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep içindeki profile.json. Devam ettiğin bölüm ve kontrol noktası ile ulaşılan noktalar. Önce oyunu kapatın.
+profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep içindeki profile.json. Devam ettiğin bölüm ve kontrol noktası. Önce oyunu kapatın.
 
 Continue from
 = Devam noktası
-
-Checkpoints reached
-= Ulaşılan kontrol noktaları
 
 Game screen: the level you are on and the phones found
 = Oyun ekranı: bulunduğun bölüm ve bulunan telefonlar
@@ -68777,8 +68774,8 @@ Boosts
 Game screen: journal pages and map drawings
 = Oyun ekranı: günlük sayfaları ve harita çizimleri
 
-SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings. Close the game first.
-= %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n> içindeki SaveGame.sav. Günlük sayfaları ve harita çizimleri. Önce oyunu kapatın.
+SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings; missing ones can be added. Close the game first.
+= %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n> içindeki SaveGame.sav. Günlük sayfaları ve harita çizimleri; eksikler eklenebilir. Önce oyunu kapatın.
 
 Journal pages
 = Günlük sayfaları
@@ -69891,3 +69888,76 @@ Zanthia
 
 Game screen: bonus points, state of puzzles and items
 = Oyun ekranı: bonus puanları, bulmacaların ve eşyaların durumu
+
+
+Game screen: journal finds and murals by chapter
+= Oyun ekranı: bölümlere göre günlük bulguları ve duvar resimleri
+
+SlotsSaveGame.sav from %LOCALAPPDATA%\COTS\Saved\SaveGames. The journal finds and murals of each chapter. You can add missing ones, not take any away. Close the game first.
+= %LOCALAPPDATA%\COTS\Saved\SaveGames içindeki SlotsSaveGame.sav. Her bölümün günlük bulguları ve duvar resimleri. Eksikleri ekleyebilirsin, çıkaramazsın. Önce oyunu kapatın.
+
+White Beach: murals
+= White Beach: duvar resimleri
+
+White Beach: journal finds
+= White Beach: günlük bulguları
+
+Base Camp: murals
+= Base Camp: duvar resimleri
+
+Base Camp: journal finds
+= Base Camp: günlük bulguları
+
+Black Beach: murals
+= Black Beach: duvar resimleri
+
+Black Beach: journal finds
+= Black Beach: günlük bulguları
+
+Peak: murals
+= Peak: duvar resimleri
+
+Peak: journal finds
+= Peak: günlük bulguları
+
+Town: murals
+= Town: duvar resimleri
+
+Town: journal finds
+= Town: günlük bulguları
+
+Temple: murals
+= Temple: duvar resimleri
+
+Temple: journal finds
+= Temple: günlük bulguları
+
+Game screen: the collectibles in the extras menu
+= Oyun ekranı: ekstralar menüsündeki koleksiyon öğeleri
+
+PlayerProfile.sav from %LOCALAPPDATA%\Sycamore\Saved\SaveGames. The emails, logs, posters and other collectibles in the extras menu, and the ones still missing. Close the game first.
+= %LOCALAPPDATA%\Sycamore\Saved\SaveGames içindeki PlayerProfile.sav. Ekstralar menüsündeki e-postalar, kayıtlar, posterler ve diğerleri, eksikler dahil. Önce oyunu kapatın.
+
+Emails
+= E-postalar
+
+Video logs
+= Video kayıtları
+
+CCTV
+= Güvenlik kameraları
+
+Posters
+= Posterler
+
+Reports
+= Raporlar
+
+Banners
+= Pankartlar
+
+Viewed
+= Görüldü
+
+Collectibles not found yet. Tick one and save to add it to the extras menu.
+= Henüz bulunmamış koleksiyon öğeleri. İşaretleyip kaydedince ekstralar menüsüne eklenir.

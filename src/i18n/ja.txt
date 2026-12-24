@@ -68733,17 +68733,14 @@ Game screen: health, armor and spare rounds
 Save<N>.ds2gsf from Documents\My Games\YaE\savegames. Health, armor and the spare rounds for each weapon. Close the game first.
 = Documents\My Games\YaE\savegames の Save<N>.ds2gsf。体力、アーマー、各武器の予備弾薬。先にゲームを終了してください。
 
-Game screen: the level, the checkpoint and the checkpoints reached
-= ゲーム画面: レベル、チェックポイント、到達したチェックポイント
+Game screen: the level and checkpoint you continue from
+= ゲーム画面: 再開するレベルとチェックポイント
 
-profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from, and the checkpoints reached. Close the game first.
-= %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep の profile.json。再開するレベルとチェックポイント、到達したチェックポイント。先にゲームを終了してください。
+profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep の profile.json。再開するレベルとチェックポイント。先にゲームを終了してください。
 
 Continue from
 = 再開地点
-
-Checkpoints reached
-= 到達したチェックポイント
 
 Game screen: the level you are on and the phones found
 = ゲーム画面: 現在のレベルと見つけた電話
@@ -68778,8 +68775,8 @@ Boosts
 Game screen: journal pages and map drawings
 = ゲーム画面: 日記のページと地図の書き込み
 
-SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings. Close the game first.
-= %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n> の SaveGame.sav。日記のページと地図の書き込み。先にゲームを終了してください。
+SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings; missing ones can be added. Close the game first.
+= %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n> の SaveGame.sav。日記のページと地図の書き込み。不足分は追加できます。先にゲームを終了してください。
 
 Journal pages
 = 日記のページ
@@ -69892,3 +69889,76 @@ Zanthia
 
 Game screen: bonus points, state of puzzles and items
 = ゲーム画面：ボーナスポイント、謎解きとアイテムの状態
+
+
+Game screen: journal finds and murals by chapter
+= ゲーム画面: 章ごとの日誌の発見物と壁画
+
+SlotsSaveGame.sav from %LOCALAPPDATA%\COTS\Saved\SaveGames. The journal finds and murals of each chapter. You can add missing ones, not take any away. Close the game first.
+= %LOCALAPPDATA%\COTS\Saved\SaveGames の SlotsSaveGame.sav。各章の日誌の発見物と壁画。不足分は追加できますが、削除はできません。先にゲームを終了してください。
+
+White Beach: murals
+= White Beach: 壁画
+
+White Beach: journal finds
+= White Beach: 日誌の発見物
+
+Base Camp: murals
+= Base Camp: 壁画
+
+Base Camp: journal finds
+= Base Camp: 日誌の発見物
+
+Black Beach: murals
+= Black Beach: 壁画
+
+Black Beach: journal finds
+= Black Beach: 日誌の発見物
+
+Peak: murals
+= Peak: 壁画
+
+Peak: journal finds
+= Peak: 日誌の発見物
+
+Town: murals
+= Town: 壁画
+
+Town: journal finds
+= Town: 日誌の発見物
+
+Temple: murals
+= Temple: 壁画
+
+Temple: journal finds
+= Temple: 日誌の発見物
+
+Game screen: the collectibles in the extras menu
+= ゲーム画面: エクストラメニューの収集アイテム
+
+PlayerProfile.sav from %LOCALAPPDATA%\Sycamore\Saved\SaveGames. The emails, logs, posters and other collectibles in the extras menu, and the ones still missing. Close the game first.
+= %LOCALAPPDATA%\Sycamore\Saved\SaveGames の PlayerProfile.sav。エクストラメニューのメール、ログ、ポスターなどの収集アイテム。未発見のものも含みます。先にゲームを終了してください。
+
+Emails
+= メール
+
+Video logs
+= ビデオログ
+
+CCTV
+= 監視カメラ
+
+Posters
+= ポスター
+
+Reports
+= 報告書
+
+Banners
+= 垂れ幕
+
+Viewed
+= 閲覧済み
+
+Collectibles not found yet. Tick one and save to add it to the extras menu.
+= まだ見つけていない収集アイテム。チェックして保存するとエクストラメニューに追加されます。

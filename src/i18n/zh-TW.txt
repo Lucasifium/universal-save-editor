@@ -68729,17 +68729,14 @@ Game screen: health, armor and spare rounds
 Save<N>.ds2gsf from Documents\My Games\YaE\savegames. Health, armor and the spare rounds for each weapon. Close the game first.
 = Documents\My Games\YaE\savegames 中的 Save<N>.ds2gsf。生命值、護甲和每件武器的備用彈藥。請先關閉遊戲。
 
-Game screen: the level, the checkpoint and the checkpoints reached
-= 遊戲畫面：關卡、檢查點和已到達的檢查點
+Game screen: the level and checkpoint you continue from
+= 遊戲畫面：繼續遊戲的關卡和檢查點
 
-profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from, and the checkpoints reached. Close the game first.
-= %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep 中的 profile.json。繼續遊戲的關卡和檢查點，以及已到達的檢查點。請先關閉遊戲。
+profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep 中的 profile.json。繼續遊戲的關卡和檢查點。請先關閉遊戲。
 
 Continue from
 = 繼續位置
-
-Checkpoints reached
-= 已到達的檢查點
 
 Game screen: the level you are on and the phones found
 = 遊戲畫面：目前關卡和已找到的電話
@@ -68774,8 +68771,8 @@ Boosts
 Game screen: journal pages and map drawings
 = 遊戲畫面：日記頁和地圖繪圖
 
-SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings. Close the game first.
-= %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n> 中的 SaveGame.sav。日記頁和地圖繪圖。請先關閉遊戲。
+SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings; missing ones can be added. Close the game first.
+= %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n> 中的 SaveGame.sav。日記頁和地圖繪圖，可以新增缺少的。請先關閉遊戲。
 
 Journal pages
 = 日記頁
@@ -69888,3 +69885,76 @@ Zanthia
 
 Game screen: bonus points, state of puzzles and items
 = 遊戲畫面：獎勵點數、謎題和物品的狀態
+
+
+Game screen: journal finds and murals by chapter
+= 遊戲畫面：各章節的日記發現和壁畫
+
+SlotsSaveGame.sav from %LOCALAPPDATA%\COTS\Saved\SaveGames. The journal finds and murals of each chapter. You can add missing ones, not take any away. Close the game first.
+= %LOCALAPPDATA%\COTS\Saved\SaveGames 中的 SlotsSaveGame.sav。各章節的日記發現和壁畫。可以新增缺少的，但不能移除。請先關閉遊戲。
+
+White Beach: murals
+= White Beach: 壁畫
+
+White Beach: journal finds
+= White Beach: 日記發現
+
+Base Camp: murals
+= Base Camp: 壁畫
+
+Base Camp: journal finds
+= Base Camp: 日記發現
+
+Black Beach: murals
+= Black Beach: 壁畫
+
+Black Beach: journal finds
+= Black Beach: 日記發現
+
+Peak: murals
+= Peak: 壁畫
+
+Peak: journal finds
+= Peak: 日記發現
+
+Town: murals
+= Town: 壁畫
+
+Town: journal finds
+= Town: 日記發現
+
+Temple: murals
+= Temple: 壁畫
+
+Temple: journal finds
+= Temple: 日記發現
+
+Game screen: the collectibles in the extras menu
+= 遊戲畫面：附加內容選單中的收藏品
+
+PlayerProfile.sav from %LOCALAPPDATA%\Sycamore\Saved\SaveGames. The emails, logs, posters and other collectibles in the extras menu, and the ones still missing. Close the game first.
+= %LOCALAPPDATA%\Sycamore\Saved\SaveGames 中的 PlayerProfile.sav。附加內容選單中的電子郵件、日誌、海報等收藏品，包括尚缺的。請先關閉遊戲。
+
+Emails
+= 電子郵件
+
+Video logs
+= 影片日誌
+
+CCTV
+= 監視錄影
+
+Posters
+= 海報
+
+Reports
+= 報告
+
+Banners
+= 橫幅
+
+Viewed
+= 已查看
+
+Collectibles not found yet. Tick one and save to add it to the extras menu.
+= 尚未找到的收藏品。勾選並儲存即可加入附加內容選單。

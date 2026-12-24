@@ -1,7 +1,7 @@
 //! Items added to an Unreal save's inventory: a new entry is a copy of one the game wrote, with
 //! its id, counts and identifiers replaced.
 
-use super::gvas_items::{Group, LIES_OF_P, LIES_OF_P_ADD, STELLAR_BLADE, STELLAR_BLADE_ADD};
+use super::gvas_items::{Group, FORT_SOLIS, FORT_SOLIS_ADD, LIES_OF_P, LIES_OF_P_ADD, STELLAR_BLADE, STELLAR_BLADE_ADD};
 use crate::i18n::tx;
 use serde_json::{Map, Value};
 use std::collections::HashSet;
@@ -22,6 +22,8 @@ enum To {
     Int(i32),
     Bool(bool),
     Text(&'static str),
+    /// The kind of a Fort Solis collectible, which its id starts with.
+    SolisKind,
 }
 
 pub struct Rule {
@@ -92,6 +94,17 @@ const RULES: &[Rule] = &[
             ("/PulseRechargedCount", To::Int(0)),
         ],
     },
+    Rule {
+        class: "SycamorePlayerProfile",
+        list: "/PlayerCollectibleInventory/Items",
+        id: "/ID",
+        also: &[],
+        seen: None,
+        groups: FORT_SOLIS_ADD,
+        names: FORT_SOLIS,
+        numbers: &[],
+        set: &[("/ID", To::Id), ("/Type", To::SolisKind), ("/AlreadyViewedInExtrasMenu", To::Bool(false))],
+    },
 ];
 
 pub fn rule(class: &str) -> Option<&'static Rule> {
@@ -106,6 +119,23 @@ pub struct Spot {
     /// Where each element starts, and where the last one ends.
     pub starts: Vec<usize>,
     pub end: usize,
+}
+
+fn solis_kind(id: &str) -> Option<String> {
+    let name = id.split_once("::")?.1;
+    let kind = match name.split_once('_')?.0 {
+        "M" => "Mail",
+        "VL" => "VideoLog",
+        "AL" => "AudioLog",
+        "CCTV" | "FakeCCTV" => "CCTV",
+        "C" => "Character",
+        "P" => "Poster",
+        "R" => "Report",
+        "F" => "Flag",
+        "B" => "Banner",
+        _ => return None,
+    };
+    Some(format!("ESycamoreCollectibleType::{kind}"))
 }
 
 #[derive(Clone)]
@@ -224,7 +254,7 @@ impl Adder {
         };
         seen.iter().map(Value::as_str).eq(new.iter().map(|s| Some(*s)))
             && entries.iter().zip(added).all(|(e, &(i, n))| {
-                e.pointer(self.rule.id).and_then(Value::as_str) == Some(self.items[i].0) && e.pointer(count).and_then(Value::as_i64) == Some(n)
+                e.pointer(self.rule.id).and_then(Value::as_str) == Some(self.items[i].0) && (count.is_empty() || e.pointer(count).and_then(Value::as_i64) == Some(n))
             })
             && want == got
     }
@@ -241,6 +271,7 @@ impl Adder {
             Some(match *to {
                 To::Id => super::gvas::Put::Text(id.to_string()),
                 To::Text(t) => super::gvas::Put::Text(t.to_string()),
+                To::SolisKind => super::gvas::Put::Text(solis_kind(id)?),
                 To::Count => super::gvas::Put::Int(n),
                 To::Int(n) => super::gvas::Put::Int(n as i64),
                 To::Next => super::gvas::Put::Int(self.next + nth as i64),
@@ -298,6 +329,30 @@ const NAME_RULES: &[NameRule] = &[
             ("/PlayerEquipment/Tunics_19_8878CF744AF2806994F2E48778F1CC2D", tx("Tunics"), super::gvas_items::BLUE_FIRE_TUNICS),
             ("/PlayerEquipment/SpecialEffects_6_F506303E4AEAD142AFC632B92A252F0A", tx("Spirits"), super::gvas_items::BLUE_FIRE_SPIRITS),
             ("/Emotes", tx("Emotes"), super::gvas_items::BLUE_FIRE_EMOTES),
+        ],
+    },
+    NameRule {
+        class: "DraugenSaveGame",
+        lists: &[
+            ("/UnlockedJournalPages", tx("Journal pages"), super::gvas_items::DRAUGEN_PAGES),
+            ("/UnlockedMapElements", tx("Map"), super::gvas_items::DRAUGEN_MAP),
+            ("/UnlockedMineMapElements", tx("Mine map"), super::gvas_items::DRAUGEN_MINE_MAP),
+        ],
+    },
+    NameRule {
+        class: "COTSSlotsSaveGame",
+        lists: &[
+            ("/LevelStats/ELevelName::L01_WhiteBeach/ObjectsFound", tx("White Beach: journal finds"), super::gvas_items::CALL_OF_THE_SEA_WHITEBEACH_OBJECTS),
+            ("/LevelStats/ELevelName::L02A_BaseCamp/MuralsDiscovered", tx("Base Camp: murals"), super::gvas_items::CALL_OF_THE_SEA_BASECAMP_MURALS),
+            ("/LevelStats/ELevelName::L02A_BaseCamp/ObjectsFound", tx("Base Camp: journal finds"), super::gvas_items::CALL_OF_THE_SEA_BASECAMP_OBJECTS),
+            ("/LevelStats/ELevelName::L03_BlackBeach/MuralsDiscovered", tx("Black Beach: murals"), super::gvas_items::CALL_OF_THE_SEA_BLACKBEACH_MURALS),
+            ("/LevelStats/ELevelName::L03_BlackBeach/ObjectsFound", tx("Black Beach: journal finds"), super::gvas_items::CALL_OF_THE_SEA_BLACKBEACH_OBJECTS),
+            ("/LevelStats/ELevelName::L04A_Peak/MuralsDiscovered", tx("Peak: murals"), super::gvas_items::CALL_OF_THE_SEA_PEAK_MURALS),
+            ("/LevelStats/ELevelName::L04A_Peak/ObjectsFound", tx("Peak: journal finds"), super::gvas_items::CALL_OF_THE_SEA_PEAK_OBJECTS),
+            ("/LevelStats/ELevelName::L05A_Town/MuralsDiscovered", tx("Town: murals"), super::gvas_items::CALL_OF_THE_SEA_TOWN_MURALS),
+            ("/LevelStats/ELevelName::L05A_Town/ObjectsFound", tx("Town: journal finds"), super::gvas_items::CALL_OF_THE_SEA_TOWN_OBJECTS),
+            ("/LevelStats/ELevelName::L06_Temple/MuralsDiscovered", tx("Temple: murals"), super::gvas_items::CALL_OF_THE_SEA_TEMPLE_MURALS),
+            ("/LevelStats/ELevelName::L06_Temple/ObjectsFound", tx("Temple: journal finds"), super::gvas_items::CALL_OF_THE_SEA_TEMPLE_OBJECTS),
         ],
     },
 ];

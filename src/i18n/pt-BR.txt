@@ -68734,17 +68734,14 @@ Game screen: health, armor and spare rounds
 Save<N>.ds2gsf from Documents\My Games\YaE\savegames. Health, armor and the spare rounds for each weapon. Close the game first.
 = Save<N>.ds2gsf de Documents\My Games\YaE\savegames. Vida, armadura e a munição reserva de cada arma. Feche o jogo primeiro.
 
-Game screen: the level, the checkpoint and the checkpoints reached
-= Tela do jogo: nível, ponto de controle e pontos alcançados
+Game screen: the level and checkpoint you continue from
+= Tela do jogo: nível e ponto de controle para continuar
 
-profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from, and the checkpoints reached. Close the game first.
-= profile.json de %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. O nível e o ponto de controle de onde você continua e os pontos alcançados. Feche o jogo primeiro.
+profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from. Close the game first.
+= profile.json de %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. O nível e o ponto de controle de onde você continua. Feche o jogo primeiro.
 
 Continue from
 = Continuar de
-
-Checkpoints reached
-= Pontos de controle alcançados
 
 Game screen: the level you are on and the phones found
 = Tela do jogo: nível atual e telefones encontrados
@@ -68779,8 +68776,8 @@ Boosts
 Game screen: journal pages and map drawings
 = Tela do jogo: páginas do diário e desenhos do mapa
 
-SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings. Close the game first.
-= SaveGame.sav de %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. As páginas do diário e os desenhos do mapa. Feche o jogo primeiro.
+SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings; missing ones can be added. Close the game first.
+= SaveGame.sav de %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. As páginas do diário e os desenhos do mapa; dá para adicionar os que faltam. Feche o jogo primeiro.
 
 Journal pages
 = Páginas do diário
@@ -69893,3 +69890,76 @@ Zanthia
 
 Game screen: bonus points, state of puzzles and items
 = Tela do jogo: pontos de bônus, estado dos quebra-cabeças e itens
+
+
+Game screen: journal finds and murals by chapter
+= Tela do jogo: achados do diário e murais por capítulo
+
+SlotsSaveGame.sav from %LOCALAPPDATA%\COTS\Saved\SaveGames. The journal finds and murals of each chapter. You can add missing ones, not take any away. Close the game first.
+= SlotsSaveGame.sav de %LOCALAPPDATA%\COTS\Saved\SaveGames. Os achados e murais de cada capítulo. Dá para adicionar os que faltam, mas não remover. Feche o jogo primeiro.
+
+White Beach: murals
+= White Beach: murais
+
+White Beach: journal finds
+= White Beach: achados do diário
+
+Base Camp: murals
+= Base Camp: murais
+
+Base Camp: journal finds
+= Base Camp: achados do diário
+
+Black Beach: murals
+= Black Beach: murais
+
+Black Beach: journal finds
+= Black Beach: achados do diário
+
+Peak: murals
+= Peak: murais
+
+Peak: journal finds
+= Peak: achados do diário
+
+Town: murals
+= Town: murais
+
+Town: journal finds
+= Town: achados do diário
+
+Temple: murals
+= Temple: murais
+
+Temple: journal finds
+= Temple: achados do diário
+
+Game screen: the collectibles in the extras menu
+= Tela do jogo: os colecionáveis do menu de extras
+
+PlayerProfile.sav from %LOCALAPPDATA%\Sycamore\Saved\SaveGames. The emails, logs, posters and other collectibles in the extras menu, and the ones still missing. Close the game first.
+= PlayerProfile.sav de %LOCALAPPDATA%\Sycamore\Saved\SaveGames. E-mails, registros, pôsteres e outros colecionáveis do menu de extras, inclusive os que faltam. Feche o jogo primeiro.
+
+Emails
+= E-mails
+
+Video logs
+= Registros em vídeo
+
+CCTV
+= Câmeras de segurança
+
+Posters
+= Pôsteres
+
+Reports
+= Relatórios
+
+Banners
+= Faixas
+
+Viewed
+= Visto
+
+Collectibles not found yet. Tick one and save to add it to the extras menu.
+= Colecionáveis ainda não encontrados. Marque um e salve para adicioná-lo ao menu de extras.

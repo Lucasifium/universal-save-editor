@@ -68733,17 +68733,14 @@ Game screen: health, armor and spare rounds
 Save<N>.ds2gsf from Documents\My Games\YaE\savegames. Health, armor and the spare rounds for each weapon. Close the game first.
 = Save<N>.ds2gsf de Documents\My Games\YaE\savegames. Salud, armadura y la munición de reserva de cada arma. Cierra primero el juego.
 
-Game screen: the level, the checkpoint and the checkpoints reached
-= Pantalla del juego: nivel, punto de control y puntos de control alcanzados
+Game screen: the level and checkpoint you continue from
+= Pantalla del juego: nivel y punto de control para continuar
 
-profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from, and the checkpoints reached. Close the game first.
-= profile.json de %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. El nivel y el punto de control desde los que continúas y los puntos alcanzados. Cierra primero el juego.
+profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from. Close the game first.
+= profile.json de %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. El nivel y el punto de control desde los que continúas. Cierra primero el juego.
 
 Continue from
 = Continuar desde
-
-Checkpoints reached
-= Puntos de control alcanzados
 
 Game screen: the level you are on and the phones found
 = Pantalla del juego: nivel actual y teléfonos encontrados
@@ -68778,8 +68775,8 @@ Boosts
 Game screen: journal pages and map drawings
 = Pantalla del juego: páginas del diario y dibujos del mapa
 
-SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings. Close the game first.
-= SaveGame.sav de %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Las páginas del diario y los dibujos del mapa. Cierra primero el juego.
+SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings; missing ones can be added. Close the game first.
+= SaveGame.sav de %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Las páginas del diario y los dibujos del mapa; puedes añadir los que faltan. Cierra primero el juego.
 
 Journal pages
 = Páginas del diario
@@ -69892,3 +69889,76 @@ Zanthia
 
 Game screen: bonus points, state of puzzles and items
 = Pantalla del juego: puntos de bonificación, estado de los puzles y los objetos
+
+
+Game screen: journal finds and murals by chapter
+= Pantalla del juego: hallazgos del diario y murales por capítulo
+
+SlotsSaveGame.sav from %LOCALAPPDATA%\COTS\Saved\SaveGames. The journal finds and murals of each chapter. You can add missing ones, not take any away. Close the game first.
+= SlotsSaveGame.sav de %LOCALAPPDATA%\COTS\Saved\SaveGames. Los hallazgos del diario y los murales de cada capítulo. Puedes añadir los que faltan, no quitar. Cierra primero el juego.
+
+White Beach: murals
+= White Beach: murales
+
+White Beach: journal finds
+= White Beach: hallazgos del diario
+
+Base Camp: murals
+= Base Camp: murales
+
+Base Camp: journal finds
+= Base Camp: hallazgos del diario
+
+Black Beach: murals
+= Black Beach: murales
+
+Black Beach: journal finds
+= Black Beach: hallazgos del diario
+
+Peak: murals
+= Peak: murales
+
+Peak: journal finds
+= Peak: hallazgos del diario
+
+Town: murals
+= Town: murales
+
+Town: journal finds
+= Town: hallazgos del diario
+
+Temple: murals
+= Temple: murales
+
+Temple: journal finds
+= Temple: hallazgos del diario
+
+Game screen: the collectibles in the extras menu
+= Pantalla del juego: los coleccionables del menú de extras
+
+PlayerProfile.sav from %LOCALAPPDATA%\Sycamore\Saved\SaveGames. The emails, logs, posters and other collectibles in the extras menu, and the ones still missing. Close the game first.
+= PlayerProfile.sav de %LOCALAPPDATA%\Sycamore\Saved\SaveGames. Correos, registros, pósteres y otros coleccionables del menú de extras, incluidos los que faltan. Cierra primero el juego.
+
+Emails
+= Correos
+
+Video logs
+= Registros de vídeo
+
+CCTV
+= Cámaras de seguridad
+
+Posters
+= Pósteres
+
+Reports
+= Informes
+
+Banners
+= Estandartes
+
+Viewed
+= Visto
+
+Collectibles not found yet. Tick one and save to add it to the extras menu.
+= Coleccionables aún sin encontrar. Marca uno y guarda para añadirlo al menú de extras.

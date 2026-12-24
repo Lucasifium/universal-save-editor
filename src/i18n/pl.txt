@@ -68735,17 +68735,14 @@ Game screen: health, armor and spare rounds
 Save<N>.ds2gsf from Documents\My Games\YaE\savegames. Health, armor and the spare rounds for each weapon. Close the game first.
 = Save<N>.ds2gsf z Documents\My Games\YaE\savegames. Zdrowie, pancerz i zapas amunicji do każdej broni. Najpierw zamknij grę.
 
-Game screen: the level, the checkpoint and the checkpoints reached
-= Ekran gry: poziom, punkt kontrolny i osiągnięte punkty
+Game screen: the level and checkpoint you continue from
+= Ekran gry: poziom i punkt kontrolny do dalszej gry
 
-profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from, and the checkpoints reached. Close the game first.
-= profile.json z %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. Poziom i punkt kontrolny, od którego grasz dalej, oraz osiągnięte punkty. Najpierw zamknij grę.
+profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from. Close the game first.
+= profile.json z %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. Poziom i punkt kontrolny, od którego grasz dalej. Najpierw zamknij grę.
 
 Continue from
 = Kontynuuj od
-
-Checkpoints reached
-= Osiągnięte punkty kontrolne
 
 Game screen: the level you are on and the phones found
 = Ekran gry: bieżący poziom i znalezione telefony
@@ -68780,8 +68777,8 @@ Boosts
 Game screen: journal pages and map drawings
 = Ekran gry: strony dziennika i rysunki na mapie
 
-SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings. Close the game first.
-= SaveGame.sav z %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Strony dziennika i rysunki na mapie. Najpierw zamknij grę.
+SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings; missing ones can be added. Close the game first.
+= SaveGame.sav z %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Strony dziennika i rysunki na mapie; brakujące można dodać. Najpierw zamknij grę.
 
 Journal pages
 = Strony dziennika
@@ -69894,3 +69891,76 @@ Zanthia
 
 Game screen: bonus points, state of puzzles and items
 = Ekran gry: punkty bonusowe, stan zagadek i przedmiotów
+
+
+Game screen: journal finds and murals by chapter
+= Ekran gry: znaleziska i malowidła według rozdziałów
+
+SlotsSaveGame.sav from %LOCALAPPDATA%\COTS\Saved\SaveGames. The journal finds and murals of each chapter. You can add missing ones, not take any away. Close the game first.
+= SlotsSaveGame.sav z %LOCALAPPDATA%\COTS\Saved\SaveGames. Znaleziska i malowidła z każdego rozdziału. Brakujące można dodać, ale nie da się żadnych usunąć. Najpierw zamknij grę.
+
+White Beach: murals
+= White Beach: malowidła
+
+White Beach: journal finds
+= White Beach: znaleziska do dziennika
+
+Base Camp: murals
+= Base Camp: malowidła
+
+Base Camp: journal finds
+= Base Camp: znaleziska do dziennika
+
+Black Beach: murals
+= Black Beach: malowidła
+
+Black Beach: journal finds
+= Black Beach: znaleziska do dziennika
+
+Peak: murals
+= Peak: malowidła
+
+Peak: journal finds
+= Peak: znaleziska do dziennika
+
+Town: murals
+= Town: malowidła
+
+Town: journal finds
+= Town: znaleziska do dziennika
+
+Temple: murals
+= Temple: malowidła
+
+Temple: journal finds
+= Temple: znaleziska do dziennika
+
+Game screen: the collectibles in the extras menu
+= Ekran gry: znajdźki w menu dodatków
+
+PlayerProfile.sav from %LOCALAPPDATA%\Sycamore\Saved\SaveGames. The emails, logs, posters and other collectibles in the extras menu, and the ones still missing. Close the game first.
+= PlayerProfile.sav z %LOCALAPPDATA%\Sycamore\Saved\SaveGames. E-maile, nagrania, plakaty i inne znajdźki z menu dodatków, także brakujące. Najpierw zamknij grę.
+
+Emails
+= E-maile
+
+Video logs
+= Nagrania wideo
+
+CCTV
+= Monitoring
+
+Posters
+= Plakaty
+
+Reports
+= Raporty
+
+Banners
+= Banery
+
+Viewed
+= Obejrzane
+
+Collectibles not found yet. Tick one and save to add it to the extras menu.
+= Jeszcze nieodnalezione znajdźki. Zaznacz i zapisz, aby dodać do menu dodatków.

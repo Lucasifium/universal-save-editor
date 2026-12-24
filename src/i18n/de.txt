@@ -68735,17 +68735,14 @@ Game screen: health, armor and spare rounds
 Save<N>.ds2gsf from Documents\My Games\YaE\savegames. Health, armor and the spare rounds for each weapon. Close the game first.
 = Save<N>.ds2gsf aus Documents\My Games\YaE\savegames. Gesundheit, Rüstung und die Reservemunition jeder Waffe. Schließe zuerst das Spiel.
 
-Game screen: the level, the checkpoint and the checkpoints reached
-= Spielansicht: Level, Kontrollpunkt und erreichte Kontrollpunkte
+Game screen: the level and checkpoint you continue from
+= Spielansicht: Level und Kontrollpunkt zum Weiterspielen
 
-profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from, and the checkpoints reached. Close the game first.
-= profile.json aus %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. Level und Kontrollpunkt, an denen du weiterspielst, und die erreichten Kontrollpunkte. Schließe zuerst das Spiel.
+profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from. Close the game first.
+= profile.json aus %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. Level und Kontrollpunkt, an denen du weiterspielst. Schließe zuerst das Spiel.
 
 Continue from
 = Weiter ab
-
-Checkpoints reached
-= Erreichte Kontrollpunkte
 
 Game screen: the level you are on and the phones found
 = Spielansicht: aktuelles Level und gefundene Telefone
@@ -68780,8 +68777,8 @@ Boosts
 Game screen: journal pages and map drawings
 = Spielansicht: Tagebuchseiten und Kartenzeichnungen
 
-SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings. Close the game first.
-= SaveGame.sav aus %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Tagebuchseiten und Kartenzeichnungen. Schließe zuerst das Spiel.
+SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings; missing ones can be added. Close the game first.
+= SaveGame.sav aus %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Tagebuchseiten und Kartenzeichnungen; fehlende lassen sich hinzufügen. Schließe zuerst das Spiel.
 
 Journal pages
 = Tagebuchseiten
@@ -69894,3 +69891,76 @@ Zanthia
 
 Game screen: bonus points, state of puzzles and items
 = Spielansicht: Bonuspunkte, Stand von Rätseln und Gegenständen
+
+
+Game screen: journal finds and murals by chapter
+= Spielansicht: Tagebuchfunde und Wandbilder je Kapitel
+
+SlotsSaveGame.sav from %LOCALAPPDATA%\COTS\Saved\SaveGames. The journal finds and murals of each chapter. You can add missing ones, not take any away. Close the game first.
+= SlotsSaveGame.sav aus %LOCALAPPDATA%\COTS\Saved\SaveGames. Die Tagebuchfunde und Wandbilder jedes Kapitels. Fehlende kannst du hinzufügen, aber keine entfernen. Schließe zuerst das Spiel.
+
+White Beach: murals
+= White Beach: Wandbilder
+
+White Beach: journal finds
+= White Beach: Tagebuchfunde
+
+Base Camp: murals
+= Base Camp: Wandbilder
+
+Base Camp: journal finds
+= Base Camp: Tagebuchfunde
+
+Black Beach: murals
+= Black Beach: Wandbilder
+
+Black Beach: journal finds
+= Black Beach: Tagebuchfunde
+
+Peak: murals
+= Peak: Wandbilder
+
+Peak: journal finds
+= Peak: Tagebuchfunde
+
+Town: murals
+= Town: Wandbilder
+
+Town: journal finds
+= Town: Tagebuchfunde
+
+Temple: murals
+= Temple: Wandbilder
+
+Temple: journal finds
+= Temple: Tagebuchfunde
+
+Game screen: the collectibles in the extras menu
+= Spielansicht: die Sammelobjekte im Extras-Menü
+
+PlayerProfile.sav from %LOCALAPPDATA%\Sycamore\Saved\SaveGames. The emails, logs, posters and other collectibles in the extras menu, and the ones still missing. Close the game first.
+= PlayerProfile.sav aus %LOCALAPPDATA%\Sycamore\Saved\SaveGames. E-Mails, Logs, Poster und andere Sammelobjekte im Extras-Menü, auch die noch fehlenden. Schließe zuerst das Spiel.
+
+Emails
+= E-Mails
+
+Video logs
+= Videologs
+
+CCTV
+= Überwachungskameras
+
+Posters
+= Poster
+
+Reports
+= Berichte
+
+Banners
+= Banner
+
+Viewed
+= Angesehen
+
+Collectibles not found yet. Tick one and save to add it to the extras menu.
+= Noch nicht gefundene Sammelobjekte. Hake eines an und speichere, um es ins Extras-Menü zu holen.
