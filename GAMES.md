@@ -443,7 +443,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Earthlock | *Party*: money and the level of everyone in the party. |
 | Eastshade | *Painter*: glowstones, inspiration, materials and teas. |
 | ECHO: Secrets of the Lost Cavern | *Story*: number of moves, and the state of puzzles and items under the names the game uses, from `Save.<NNN>`. |
-| Nostradamus: The Last Prophecy | *Story*: bonus points, and the state of puzzles and items under the names the game uses, from `Save.<NNN>`. |
 | Effie | *Galand*: level, experience and the shield, dash and charged attacks. |
 | Egypt II: The Heliopolis Prophecy | *Inventory*: which items you carry, from `<number>.sav`. |
 | Elden Ring | Name, class and level, currency, attribute bars (level follows), HP / FP / Stamina meters, and runes to the next level. Inventory grids, with a search box across every list, for items, key items, storage, weapons (level and affinity), armor and talismans. You can add, swap and remove goods, weapons, armor, talismans and Ashes of War, and each quantity stops at the most the game lets you carry or store. A *Max upgrade materials* button sets every Smithing Stone, Somber Smithing Stone and Glovewort to 999, and a **Max crafting materials** button fills the cookbook materials you carry or store (meat, bones, flowers, mushrooms, butterflies, stones…) to 999 and leaves key items alone. You can also change the character name, New Game+ cycle and the Scadutree and Revered Spirit Ash blessing levels. You can tick Sites of Grace, bosses, cookbooks, whetblades, map fragments, summoning pools and colosseums (base game and Shadow of the Erdtree), tick gestures as unlocked, and pick the memorised spell for each memory slot from the spells the character carries. Tick the bell bearings handed to the Twin Maiden Husks, DLC included. An *Equipment* panel changes what is worn: the six hand slots, arrows and bolts, armor and talismans, from what the character carries. Fit an Ash of War you own on any weapon that takes it. A *Flasks and Great Rune* panel sets how the flask charges are shared, the flask level, the two Crystal Tears in the Wondrous Physick, the equipped Great Rune and the number of Talisman Pouches. Summoning pools are named by area because the game gives them no names. Pre-order and unused gestures are left alone. |
@@ -722,7 +721,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>J</strong> (16)</summary>
+<summary><strong>J</strong> (17)</summary>
 
 | Game | Screen |
 |---|---|
@@ -736,6 +735,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Jitsu Squad | *Characters*: level, health and SP level, scrolls, lives and score of every character. |
 | John Deere: American Farmer | *Farm*: money and loan. |
 | John Deere: Drive Green | *Driver*: coins and unlocked vehicles. |
+| Journey to the Center of the Earth | *Ariane*: everything Ariane has found and carries, and solved puzzles, from `0000.jpeg` and up. |
 | Journey to the Savage Planet | *Stash*: the stash resources (carbon, silicon, aluminium, alien alloy), the bag's items and the completion percentage, from `PlayerSave_N.sav`. |
 | Judgment | *Yagami*: money and HP. Every other value is in the Tree. |
 | Jurassic World Evolution | *Islands*: the money a career keeps for each island. Career, island and play time are shown. |
@@ -746,7 +746,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>K</strong> (26)</summary>
+<summary><strong>K</strong> (29)</summary>
 
 | Game | Screen |
 |---|---|
@@ -758,6 +758,9 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | King Arthur: Knight's Tale | *Camelot*: gold, relic dust, soul, spire shards, morality and faith, Camelot's buildings, and every hero's level, experience, skill points and loyalty. |
 | King of Seas | *Ship*: gold, supplies, hull, crew and sails, level, experience, talent points, the bank and the save slots. |
 | King's Bounty II | *Hero*: gold, mana and unspent talent points, with level and experience shown. *Reserve*: how many of each unit wait outside the army. *Scrolls* and *Gear*: the count of each. The *Army* in the field is shown only. From `SaveSlot_N.sav`, `AutosaveSlot_N.sav` and `QuicksaveSlot.sav`. |
+| King's Quest | *Graham*: score and everything King Graham carries, from `KQ1SG.1` and up. |
+| King's Quest II: Romancing the Throne | *Graham*: score and everything King Graham carries, from `KQ2SG.1` and up. |
+| King's Quest IV: The Perils of Rosella | *Rosella*: score and everything Rosella carries, from `KQ4SG.000` and up. |
 | Kingdom Come: Deliverance | *Henry*: the skills as experience, with the level each gives, editable up to the top (level 20 is 6,700 experience). The stats are shown as experience only. From the `.whs` save. |
 | Kingdom Come: Deliverance II | *Henry*: groschen and everything he carries, by name in groups (weapons, clothing and armour, herbs, food and potions, documents and more). Counts of ammunition, herbs, food, potions and crafting materials can be changed. The place and the number of items carried are shown too. From a `.whs` save. |
 | Kingdom Hearts Birth by Sleep Final Mix (1.5+2.5 ReMIX, PC) | *Character*: munny, level and experience of Ventus, Aqua or Terra, with difficulty, stats and arena medals shown. *Commands*: every attack, magic, movement, defense and shotlock command by name. You can add the ones that character can have and raise them to their top level. *Items*: up to 99 of each. *Abilities*: tick one to learn it as often as the game allows. For each save slot in `KHBbSFM_WW.png`. |
@@ -780,7 +783,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>L</strong> (51)</summary>
+<summary><strong>L</strong> (53)</summary>
 
 | Game | Screen |
 |---|---|
@@ -826,6 +829,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Loopmancer | *Xiang Zixu*: cash, cores, element bottles, and the upgrade levels of weapons, guns, skill chips and gadgets. |
 | Lords of the Fallen (2023) | *Player*: vigor, the six attributes (the level follows), items, Deralium and other upgrade materials, weapon levels, and what is in storage, from `Save<nn>.sav`. |
 | Lost Castle | *Save slots*: souls, level and runs of every save slot. |
+| Lost Eden | *Adam*: everything Adam carries, with the day shown, from `EDV2_021.SAV` and up. |
 | Lost Eidolons | *Company*: money, the level and experience of everyone in the company, weapon and magic masteries, and friendships. |
 | Lost in Random | *Coins*: the coins you carry. |
 | Lost Judgment, Infinite Wealth, Pirate Yakuza (Dragon Engine) | Values in the Tree, and the Yakuza screen where the save has the same layout. |
@@ -835,11 +839,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Lucius II | *Lucius*: skill points, lifelines, experience, health and mana. |
 | Luck be a Landlord | *Run*: coins, removal and reroll tokens, spins, the floor, the rent due and the run's progress, from `LBAL.save`. |
 | Lucky Tower Ultimate | *Village*: coins in the bank and with the mayor, Hubert's gold, and the level of the house, statue, attic and cellar. |
+| Lure of the Temptress | *Diermot*: groats and everything Diermot carries, from `lure.001` and up (ScummVM). |
 
 </details>
 
 <details>
-<summary><strong>M</strong> (92)</summary>
+<summary><strong>M</strong> (96)</summary>
 
 | Game | Screen |
 |---|---|
@@ -851,6 +856,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mafia: The Old Country | *Money*: dinari. *Gear*: bandages, whetstones, grenades and ammo carried in the story, Explore mode and Man of Honor. |
 | Magicraft | *Wizard*: magic crystals, ancient blood, chaos cores, the permanent upgrade levels, deaths and play time, from `WorldData0.Json`. |
 | Mail Mole | *Molty*: carrots, radishes, power cells, unlocked worlds, race times and the outfits you own. |
+| Maize | *Items*: the chapter and the items you carry, from `Autosave.sav`. |
 | Majesty 2 | *Kingdom*: the gold of a mission, and the level, experience, health and gold of the campaign's lords. |
 | Maneater | *Shark*: shark level, play time and story progress, from `_<Steam id>_maneater_save_0.sav` to `_2.sav`. |
 | Manhunt (2003) | *Player*: health. *Weapons*: the guns carried into every scene you have reached and their ammo |
@@ -935,15 +941,21 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | My Summer Car | *Finland*: money, needs, fines, bills and the lottery jackpot. *Fluids*, *Wear* and *Tuning*: the Satsuma's tanks, engine parts, tires and settings, each with a button that puts them right. A button tightens every bolt. Fuel of the other vehicles, and the keys. From `defaultES2File.txt`. |
 | My Time at Sandrock | *Builder*: gols, knowledge points to spend, friendships, and the counts of materials, food and ammo in the bag |
 | My Winter Car | *Finland*: money, bank account, needs, bills and fuel. |
+| Myst | *Pages*: red and blue pages, the page in hand and the marker switches, from `myst-001.mys` and up (ScummVM). |
+| Myst III: Exile | *Items*: the books and pages you carry, play time and zip mode, from `<name>.M3S`. |
+| Myst IV: Revelation | *Puzzles*: solved puzzles, open doors and how far the story is, from `<date>.m4s`. |
 
 </details>
 
 <details>
-<summary><strong>N</strong> (34)</summary>
+<summary><strong>N</strong> (38)</summary>
 
 | Game | Screen |
 |---|---|
 | N.E.R.O.: Nothing Ever Remains Obscure | *Chapters*: the current chapter and how many chapters are open. |
+| Nancy Drew: Message in a Haunted Mansion | *Puzzles*: which puzzles are solved, with the play time shown, from `NANSTD0.SAV` and up. |
+| Nancy Drew: Stay Tuned for Danger | *Puzzles*: which puzzles are solved, with the play time shown, from `NANSTD0.SAV` and up. |
+| Nancy Drew: Treasure in the Royal Tower | *Puzzles*: which puzzles are solved, with the play time shown, from `NANSTD0.SAV` and up. |
 | Naninovel games | *Story*: the story's numbers, flags and text variables with a filter, and what the game's own parts keep. *Shared file (`GlobalSave`)*: unlocked pictures and endings one by one or all at once. |
 | Napoleon: Total War | *Nation*: every nation's treasury, the men and experience of your units, and your research points. |
 | Narita Boy | *Abilities*: health, every ability and the keys you carry in all three slots. |
@@ -974,6 +986,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | No Man's Sky | *Currencies*: units, nanites and quicksilver. *Exosuit* (general, cargo and technology), *Starships* (each owned ship), *Multi-tools*, *Freighter* and *Storage* (every storage container and ingredient storage): every item and technology by name and the amount in every stack. **Add item** puts a new stack of a raw material, crafted product or trade good in the first empty slot, and **Unlock every slot** opens the rest of the grid. Every ship, multi-tool and freighter can be set to class C, B, A or S. A **Max crafting materials** button per inventory raises the raw materials you hold (elements, refined metals, plants) to the limit stored with each stack, and leaves story items, salvage and junk alone. **Repair and recharge technology** clears damage, finishes unfinished installs and fills charge. |
 | No Straight Roads | *Bunk Bed Junction*: fans to spend, fans spent, Mini-Qwasas, stickers and the high score of every boss. |
 | Noita | *Health and gold*: gold, health and maximum health (the game shows 25 times the stored value), from `player.xml`. *Wands*: mana, charge speed, capacity, spells per cast, recharge time, cast delay, spread and shuffle of each wand, and its spells by name: swap a spell for another, set its uses, or make it always cast. *Spells in the bag* work the same way. *Flasks and pouches*: what each holds and how much. Spells can't be added to an empty slot, and perks are in the Tree. |
+| Nostradamus: The Last Prophecy | *Story*: bonus points, and the state of puzzles and items under the names the game uses, from `Save.<NNN>`. |
 | Nova Lands | *Player*: credits, level, experience, skill points, health and oxygen. |
 | Nox | *Character*: gold, health and mana, the quality and material of every weapon and armor, chakrams and arrows, and spell levels |
 | Nuclear Throne | *Mutants*: unlock mutants, B-skins, crowns and hard mode; each mutant's runs, wins, deaths and kills, from `nuclearthrone.sav`. |
@@ -1016,7 +1029,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>P</strong> (62)</summary>
+<summary><strong>P</strong> (65)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1025,6 +1038,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Painkiller: Overdose | *Belial*: gold for the tarot cards, with weapons and cards shown |
 | Palworld | *World*: each player's level, experience and stat points, and each Pal's level, experience, rank, talents (IVs), souls and up to four passive skills picked by name from a list you can filter (`Level.sav`). Gold, materials, food, ammo and other stacks in every inventory and storage of the world, by name and up to the game's stack size, with a Max crafting materials button. A value the save leaves out because it is at its default, such as a Pal at level 1 or a stat at 0, is added when you change it, and a new level moves the experience to match. A character's moves, equipment and health are kept as they are and left out of the full list of values. A world too big for the free memory on your computer says so and changes nothing. *Player* (`Players\*.sav`): technology points, ancient technology points, Lifmunk effigies and the record counters. |
 | Pariah | *Player*: health, weapon energy cores, ammo and the last unlocked chapter, from `SP_LEVEL, SP_GAME_PROFILE`. |
+| Paris 1313: The Mystery of Notre-Dame Cathedral | *Saves*: the chapter each saved game starts from, from `svg`. |
 | Parisian Brasserie Simulator | *Brasserie*: money, customer satisfaction, dish prices and the stored ingredients. |
 | Party Hard | *Progress*: the current level, the score, time and completion of every level, and which characters are open. |
 | Party Hard 2 | *Progress*: upgrade points, and which levels are completed. |
@@ -1042,6 +1056,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Persona 4 Golden (PC) | *Protagonist*: yen, level, experience, HP, SP and the five social stats. *Personas*: the twelve slots, with level, experience, stats and skills by name. Pick a new Persona for any slot and it arrives as it starts out. *Party*: the same for every friend's own Persona, and their HP and SP. *Compendium*: register any Persona. *Social Links*: the rank of each link you have started, except the ones the story raises. *Items*: the count of everything you can carry, by name and category. Key items are left out. |
 | Persona 5 Royal (PC, PS4) | *Phantom Thieves*: money, social stats, Confidant ranks (the story-raised ones shown only), the count of every item by name (key items shown only) with a **Max crafting materials** button for infiltration tool materials (99 each), HP / SP, levels, experience and Persona stats for the party and Joker's Personas, with traits and skills chosen by name. Joker's empty slots can take a new Persona. *Compendium*: register any Persona. PS4 saves have to be decrypted first. |
 | Persona 5 Strikers | Money, Persona points, BOND points and the count of every item by name, for each save slot. *Party*: levels and skills. *Personas*: add or swap the ones you carry and set their level and skills. *Compendium*: register any Persona. |
+| Phantasmagoria | *Adrienne*: everything Adrienne carries, from `PHANTSG.0` and up. |
+| Phantasmagoria: A Puzzle of Flesh | *Items*: everything Curtis carries, from `phantasmagoria2.000` and up (ScummVM). |
 | Phantom Blade Zero | *Saves*: Dust, remaining days and Spirit Shadow of every save in `PBZSaveGame.sav` (autosaves and manual saves). Some slots need the compression library the game installs on your computer. |
 | Pharaoh | *City* (Cleopatra too): the treasury, personal savings, tax rate, wages, prosperity and kingdom ratings, the mood of the gods, and the food and goods in every granary and storage yard |
 | Phasmophobia | Money, level, prestige and experience, how many of each item you own, item tiers and their unlocks, and the journal's statistics (`SaveFile.txt`). |
@@ -1341,7 +1357,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (154)</summary>
+<summary><strong>T</strong> (157)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1390,6 +1406,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Forest | *Survivor*: health, stamina, energy, fullness, thirst, sanity, strength, flashlight battery and chainsaw fuel, and every item the player carries with its amount and the limit the game stores for it. **Add items** puts in more than 80 tools, weapons, foods and materials by name; story items are left out. A **Max crafting materials** button raises rocks, sticks, skulls, rope, bones, skins, rabbit fur and circuit boards to those limits. Works on single-player and multiplayer saves. |
 | The Godfather: The Game | *Your mobster*: money, with the year and what was earned and spent shown |
 | The Hong Kong Massacre | *Progress*: points, unlocked levels and the upgrades of all four weapons. |
+| The Journeyman Project 2: Buried in Time | *Agent 5*: inventory, oxygen, and the deeds that count for the score, from `<name>.sav`. |
 | The Last Hero of Nostalgaia | *Hero*: Memory, stats, and the count of each item you carry. |
 | The Last of Us Part I | *Characters*: health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds loaded in each weapon for Joel and Ellie, from `USR-DATA`. |
 | The Last of Us Part II | *Characters*: health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds loaded in each weapon for Ellie and Abby, from `USR-DATA`. |
@@ -1405,6 +1422,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Legend of Heroes: Trails of Cold Steel IV | *Party*: mira, sepith, and each character's level, HP, EP and CP. *Items*: items, weapons, clothing, accessories and quartz by name, including ones you don't have yet, and a *Max crafting materials* button. From `saveNNN.dat` and `autosaveNN.dat`. |
 | The Legend of Heroes: Trails through Daybreak | *Party*: mira, sepith, difficulty, L.G.C. alignment, and each character's experience, HP, EP and CP. *Items*: every item by name, including ones you don't have yet, with a *Max crafting materials* button. From `user.dat`. |
 | The Legend of Heroes: Trails through Daybreak II | *Party*: mira, S-Tokens, sepith, difficulty, and each character's experience, HP, EP and CP. *Items*: every item by name, including ones you don't have yet, with a *Max crafting materials* button. From `user.dat`. |
+| The Legend of Kyrandia: Book One | *Brandon*: inventory, birthstones, the item in hand and the amulet's powers, from `kyra1-cd.000` and up (ScummVM). |
+| The Legend of Kyrandia: Hand of Fate | *Zanthia*: inventory, spellbook pages and the item in hand, from `kyra2-cd.000` and up (ScummVM). |
 | The Legend of Zelda: Breath of the Wild | *Player*: rupees, monster parts, max hearts and stamina, Korok seeds, boss counts and play time. *Weapons*, *Bows* and *Shields*: durability and bonuses. *Armour*: upgrade stars and dye colours. *Horses*: how bonded each one is. *Relics*: the ones handed in for each region. *Materials* and *Arrows*: amounts by name, food included, with a Max crafting materials button at 999. Wii U or Switch `game_data.sav`, any game version. |
 | The Legend of Zelda: Tears of the Kingdom | *Player*: rupees, max hearts, max stamina, battery size, pony points, and the amounts of materials and arrows by name, with a Max crafting materials button at the game's limits (999, or 999999 for Zonaite). For each weapon, bow and shield, its durability and bonus (kind and value, with what is fused shown), and each armour piece's dye colour and upgrade (0 to 4). Switch `progress.sav`, any game version. |
 | The LEGO NINJAGO Movie Video Game | *Studs*: the stud wallet. The game keeps it in several places, and all of them are written. |
@@ -1647,25 +1666,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <summary><strong>Y</strong> (21)</summary>
 
 | Game | Screen |
-| Journey to the Center of the Earth | *Ariane*: everything Ariane has found and carries, and solved puzzles, from `0000.jpeg` and up. |
-| King's Quest | *Graham*: score and everything King Graham carries, from `KQ1SG.1` and up. |
-| King's Quest II: Romancing the Throne | *Graham*: score and everything King Graham carries, from `KQ2SG.1` and up. |
-| King's Quest IV: The Perils of Rosella | *Rosella*: score and everything Rosella carries, from `KQ4SG.000` and up. |
-| Lost Eden | *Adam*: everything Adam carries, with the day shown, from `EDV2_021.SAV` and up. |
-| Lure of the Temptress | *Diermot*: groats and everything Diermot carries, from `lure.001` and up (ScummVM). |
-| Maize | *Items*: the chapter and the items you carry, from `Autosave.sav`. |
-| Myst | *Pages*: red and blue pages, the page in hand and the marker switches, from `myst-001.mys` and up (ScummVM). |
-| Myst III: Exile | *Items*: the books and pages you carry, play time and zip mode, from `<name>.M3S`. |
-| Myst IV: Revelation | *Puzzles*: solved puzzles, open doors and how far the story is, from `<date>.m4s`. |
-| Nancy Drew: Message in a Haunted Mansion | *Puzzles*: which puzzles are solved, with the play time shown, from `NANSTD0.SAV` and up. |
-| Nancy Drew: Stay Tuned for Danger | *Puzzles*: which puzzles are solved, with the play time shown, from `NANSTD0.SAV` and up. |
-| Nancy Drew: Treasure in the Royal Tower | *Puzzles*: which puzzles are solved, with the play time shown, from `NANSTD0.SAV` and up. |
-| Paris 1313: The Mystery of Notre-Dame Cathedral | *Saves*: the chapter each saved game starts from, from `svg`. |
-| Phantasmagoria | *Adrienne*: everything Adrienne carries, from `PHANTSG.0` and up. |
-| Phantasmagoria: A Puzzle of Flesh | *Items*: everything Curtis carries, from `phantasmagoria2.000` and up (ScummVM). |
-| The Journeyman Project 2: Buried in Time | *Agent 5*: inventory, oxygen, and the deeds that count for the score, from `<name>.sav`. |
-| The Legend of Kyrandia: Book One | *Brandon*: inventory, birthstones, the item in hand and the amulet's powers, from `kyra1-cd.000` and up (ScummVM). |
-| The Legend of Kyrandia: Hand of Fate | *Zanthia*: inventory, spellbook pages and the item in hand, from `kyra2-cd.000` and up (ScummVM). |
 |---|---|
 | Yaga | *Ivan*: kopeks, body parts, bad luck, experience, body, mind and fate bonus, reputation, and the count of every ore, enhancement and magic item. |
 | Yakuza 0 | *Kiryu & Majima*: both characters' money (up to ¥10 trillion) and CP, the uncollected real estate and cabaret takings, and the difficulty. Add items, weapons, gear, fishing rods, darts and pocket circuit parts for either of them, fill up the workshop's crafting materials, and raise your hostesses' experience. |
