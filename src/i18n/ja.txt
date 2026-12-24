@@ -68781,9 +68781,6 @@ Game screen: journal pages and map drawings
 SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings. Close the game first.
 = %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n> の SaveGame.sav。日記のページと地図の書き込み。先にゲームを終了してください。
 
-Journal
-= 日記
-
 Journal pages
 = 日記のページ
 
@@ -68795,9 +68792,6 @@ Game screen: anomalies seen and whether the game is finished
 
 Slot <n>.save from %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves. The anomalies you have seen and whether the game is finished. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves の Slot <n>.save。見た異変とクリア状況。先にゲームを終了してください。
-
-Anomalies
-= 異変
 
 Anomalies seen
 = 見た異変

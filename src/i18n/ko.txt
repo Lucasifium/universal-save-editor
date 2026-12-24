@@ -68749,9 +68749,6 @@ Game screen: journal pages and map drawings
 SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings. Close the game first.
 = %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>의 SaveGame.sav. 일지 페이지와 지도 그림. 먼저 게임을 종료하세요.
 
-Journal
-= 일지
-
 Journal pages
 = 일지 페이지
 
@@ -68763,9 +68760,6 @@ Game screen: anomalies seen and whether the game is finished
 
 Slot <n>.save from %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves. The anomalies you have seen and whether the game is finished. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves의 Slot <n>.save. 목격한 이상 현상과 클리어 여부. 먼저 게임을 종료하세요.
-
-Anomalies
-= 이상 현상
 
 Anomalies seen
 = 목격한 이상 현상

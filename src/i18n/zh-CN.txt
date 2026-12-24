@@ -68776,9 +68776,6 @@ Game screen: journal pages and map drawings
 SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings. Close the game first.
 = %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n> 中的 SaveGame.sav。日记页和地图绘图。请先关闭游戏。
 
-Journal
-= 日记
-
 Journal pages
 = 日记页
 
@@ -68790,9 +68787,6 @@ Game screen: anomalies seen and whether the game is finished
 
 Slot <n>.save from %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves. The anomalies you have seen and whether the game is finished. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves 中的 Slot <n>.save。已见过的异常以及是否通关。请先关闭游戏。
-
-Anomalies
-= 异常
 
 Anomalies seen
 = 已见过的异常

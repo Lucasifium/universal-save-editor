@@ -68782,9 +68782,6 @@ Game screen: journal pages and map drawings
 SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings. Close the game first.
 = SaveGame.sav de %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. As páginas do diário e os desenhos do mapa. Feche o jogo primeiro.
 
-Journal
-= Diário
-
 Journal pages
 = Páginas do diário
 
@@ -68796,9 +68793,6 @@ Game screen: anomalies seen and whether the game is finished
 
 Slot <n>.save from %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves. The anomalies you have seen and whether the game is finished. Close the game first.
 = Slot <n>.save de %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves. As anomalias que você viu e se o jogo foi concluído. Feche o jogo primeiro.
-
-Anomalies
-= Anomalias
 
 Anomalies seen
 = Anomalias vistas
