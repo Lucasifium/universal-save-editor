@@ -574,7 +574,8 @@ pub fn parse(f: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    let by_actor: HashMap<usize, usize> = sims.iter().filter(|(_, s)| s.actor != 0).map(|(k, s)| (s.actor, *k)).collect();
+    // Should two Sims point at one actor, the first in the save gets the needs, every time.
+    let by_actor: HashMap<usize, usize> = order.iter().rev().filter(|k| sims[k].actor != 0).map(|k| (sims[k].actor, *k)).collect();
     for (actor, list) in needs_of {
         if let Some(s) = by_actor.get(&actor).and_then(|k| sims.get_mut(k)) {
             s.needs = list;
@@ -874,6 +875,9 @@ pub(crate) mod tests {
         let mut doc = parse(&flatten(&d).unwrap()).unwrap();
         assert_eq!(doc.view["Households"]["Goth"]["Funds"], Value::from(20_000));
         assert_eq!(doc.view["Households"]["Goth (2)"]["Funds"], Value::from(500));
+        // The two Sims share an actor here, so only the first in the save has needs.
+        assert!(doc.view["Households"]["Goth"]["Sims"]["Bella Goth"]["Needs"].is_object());
+        assert!(doc.view["Households"]["Goth (2)"]["Sims"]["Bella Goth"]["Needs"].is_null());
         doc.set("/Households/Goth (2)/Sims/Bella Goth/Lifetime happiness", Value::from(90_000)).unwrap();
         let out = rebuild(&d, &doc.to_bytes().unwrap()).unwrap();
         let again = parse(&flatten(&out).unwrap()).unwrap();
