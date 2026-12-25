@@ -80,6 +80,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&[name, "Magic"], o + 88, Kind::F32, 0, 999);
         b.ranged(&[name, "Level (shown level minus one)"], o + 100, Kind::I32, 0, 98);
         b.ranged(&[name, "Experience"], o + 112, Kind::I32, 0, 99_999_999);
+        // Like health, these come in threes: NieR's (above), Kaine's and Emil's.
+        b.ranged(&[name, "Level (Kaine, shown level minus one)"], o + 104, Kind::I32, 0, 98);
+        b.ranged(&[name, "Experience (Kaine)"], o + 116, Kind::I32, 0, 99_999_999);
+        b.ranged(&[name, "Level (Emil, shown level minus one)"], o + 108, Kind::I32, 0, 98);
+        b.ranged(&[name, "Experience (Emil)"], o + 120, Kind::I32, 0, 99_999_999);
         b.ranged(&[name, "Money"], o + 188, Kind::I32, 0, 999_999_999);
         for (item, at) in RECOVERY {
             b.ranged(&[name, "Recovery items", item], o + at, Kind::U8, 0, RECOVERY_MOST);
@@ -145,6 +150,17 @@ mod tests {
         assert!(looks(&out));
         assert_eq!((out[HEAD + 1216], out[HEAD + 1196]), (3, 0));
     }
+    #[test]
+    fn kaine_has_a_level_of_her_own() {
+        let mut t = parse(&synthetic()).unwrap();
+        t.set("/Kaine 1/Level (Kaine, shown level minus one)", 29.into()).unwrap();
+        t.set("/Kaine 1/Experience (Kaine)", 5000.into()).unwrap();
+        let out = t.to_bytes().unwrap();
+        let slot = HEAD + 3 * SLOT;
+        assert!(looks(&out));
+        assert_eq!((le32(&out, slot + 100), le32(&out, slot + 104), le32(&out, slot + 116)), (0, 29, 5000));
+    }
+
     /// `REPLICANT_SAVES`: a folder of real saves; every weapon level and count is changed alone.
     #[test]
     #[ignore]

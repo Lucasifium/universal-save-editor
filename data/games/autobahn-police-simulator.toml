@@ -4,14 +4,14 @@ accent = [50, 110, 180]
 kind = "XML"
 markers = ["/ProfileDatabaseV2/Profiles"]
 subtitle = '''profiles.bin from Steam\userdata\<account>\348510\remote. Experience, level and kilometres driven. Close the game first.'''
-tiles = [
-    ["Experience", "/ProfileDatabaseV2/Profiles/Elements/value0/GameState/XP"],
-]
+tiles = []
 
-[[sections]]
+[[tables]]
 title = "Career"
-rows = [
-    ["Experience", "/ProfileDatabaseV2/Profiles/Elements/value0/GameState/XP"],
-    ["Level", "/ProfileDatabaseV2/Profiles/Elements/value0/GameState/Level"],
-    ["Kilometres driven", "/ProfileDatabaseV2/Profiles/Elements/value0/GameState/LifetimeDrivenKilometers"],
+path = "/ProfileDatabaseV2/Profiles/Elements"
+name = ["/Name"]
+cols = [
+    ["Experience", "/GameState/XP"],
+    ["Level", "/GameState/Level"],
+    ["Kilometres driven", "/GameState/LifetimeDrivenKilometers"],
 ]

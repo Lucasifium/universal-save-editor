@@ -597,7 +597,7 @@ pub(super) const SOTF_STATE: Spec = Spec {
     accent: (90, 150, 70),
     kind: None,
     markers: &["/Data/PlayerState/_entries"],
-    subtitle: "PlayerStateSaveData.json. Health, stamina, hydration and rest are 0 to their maximum; strength level is shown with its progress.",
+    subtitle: "PlayerStateSaveData.json. Health, stamina, hydration and rest are 0 to their maximum; strength level is shown with its progress. Strength is that progress in percent, CurrentStrength out of RequiredCurrentStrengthPerLevel: change CurrentStrength along with it.",
     tiles: &[],
     sections: &[],
     lists: &[],
@@ -620,7 +620,7 @@ pub(super) const SOTF_GAME: Spec = Spec {
     accent: (90, 150, 70),
     kind: None,
     markers: &["/Data/GameState/GameDays"],
-    subtitle: "GameStateSaveData.json. The in-game clock the save shows in its slot.",
+    subtitle: "GameStateSaveData.json. The in-game clock the save shows in its slot. A companion's death is also kept in SaveData.json, in the same folder: bring them back on its Companions screen too. The game reads both files.",
     tiles: &[],
     sections: &[Section {
         title: "Game clock",
@@ -1012,7 +1012,7 @@ pub(super) const CELESTE: Spec = Spec {
         Section {
             title: "Assists",
             rows: &[
-                ("Game speed", "/SaveData/Assists/GameSpeed"),
+                ("Game speed (10 = 100%)", "/SaveData/Assists/GameSpeed"),
                 ("Invincible", "/SaveData/Assists/Invincible"),
                 ("Dash mode", "/SaveData/Assists/DashMode"),
                 ("Dash assist", "/SaveData/Assists/DashAssist"),
@@ -1341,7 +1341,7 @@ pub(super) const MCD: Spec = Spec {
     kind: None,
     markers: &["/currency", "/playerId", "/xp"],
     subtitle: "A hero's save (Players\\Active\\*.dat). Level, emeralds, and everything you wear and carry by name with its rarity, power and enchantments, plus items to add. Close the game first.",
-    tiles: &[("Experience", "/xp"), ("Total gear power", "/totalGearPower")],
+    tiles: &[("Experience", "/xp")],
     sections: &[],
     lists: &[List { title: "Currency", path: "/currency", shape: Shape::Array { id_key: "type", qty_keys: &["count"], empty: &[] }, names: &[("Emerald", "Emeralds"), ("Gold", "Gold"), ("EyeOfEnder", "Eyes of Ender")], max: None }],
     tables: &[],
@@ -1380,7 +1380,9 @@ pub(super) const ROGUE_TRADER: Spec = Spec {
     subtitle: "",
     tiles: &[("Scrap", "/player/Scrap/m_Value"), ("Base Profit Factor", "/player/ProfitFactor/InitialValue"), ("Navigator's insight", "/player/WarpTravelState/NavigatorResource")],
     sections: &[Section {
-        title: "Difficulty",
+        // The lowest setting the campaign has been played on; the settings in force are in the
+        // save's settings.json, which is not opened.
+        title: "Lowest difficulty played",
         rows: &[
             ("Preset", "/player/MinDifficultyController/MinDifficulty/GameDifficulty"),
             ("Only one save", "/player/MinDifficultyController/MinDifficulty/OnlyOneSave"),
@@ -1767,8 +1769,8 @@ pub(super) const BITBURNER: Spec = Spec {
     accent: (60, 200, 90),
     kind: None,
     markers: &["/data/PlayerSave/data/money", "/data/PlayerSave/data/skills/hacking"],
-    subtitle: "An exported save (bitburnerSave_*.json). Skill levels are worked out from experience when the game loads, so raise the experience too if a skill doesn't stick.",
-    tiles: &[("Money", "/data/PlayerSave/data/money"), ("Hacking", "/data/PlayerSave/data/skills/hacking"), ("BitNode", "/data/PlayerSave/data/bitNodeN")],
+    subtitle: "An exported save (bitburnerSave_*.json). The game works skill levels out from experience and max HP from Defense, so change the experience to change them.",
+    tiles: &[("Money", "/data/PlayerSave/data/money"), ("BitNode", "/data/PlayerSave/data/bitNodeN")],
     sections: &[
         Section {
             title: "Player",
@@ -1776,16 +1778,7 @@ pub(super) const BITBURNER: Spec = Spec {
                 ("Money", "/data/PlayerSave/data/money"), ("Current BitNode", "/data/PlayerSave/data/bitNodeN"),
                 ("City", "/data/PlayerSave/data/city"), ("Karma", "/data/PlayerSave/data/karma"),
                 ("People killed", "/data/PlayerSave/data/numPeopleKilled"), ("Entropy", "/data/PlayerSave/data/entropy"),
-                ("HP", "/data/PlayerSave/data/hp/current"), ("Max HP", "/data/PlayerSave/data/hp/max"),
-            ],
-        },
-        Section {
-            title: "Skill levels",
-            rows: &[
-                ("Hacking", "/data/PlayerSave/data/skills/hacking"), ("Strength", "/data/PlayerSave/data/skills/strength"),
-                ("Defense", "/data/PlayerSave/data/skills/defense"), ("Dexterity", "/data/PlayerSave/data/skills/dexterity"),
-                ("Agility", "/data/PlayerSave/data/skills/agility"), ("Charisma", "/data/PlayerSave/data/skills/charisma"),
-                ("Intelligence", "/data/PlayerSave/data/skills/intelligence"),
+                ("HP", "/data/PlayerSave/data/hp/current"),
             ],
         },
         Section {
@@ -2160,7 +2153,7 @@ pub(super) const TXR: Spec = Spec {
                 ("Battles", "/user_info/BattleNum"), ("Wins", "/user_info/WinNum"), ("Draws", "/user_info/DrawNum"),
                 ("Longest winning streak", "/user_info/MaxWiningStreak"), ("Rivals beaten", "/user_info/NumOfRivalDefeated"),
                 ("Teams beaten", "/user_info/NumOfTeamDefeated"), ("Wanderers beaten", "/user_info/NumOfWandererDefeated"),
-                ("Top speed", "/user_info/MaxSpeed"), ("Distance driven", "/user_info/TotalMileages"),
+                ("Top speed", "/user_info/MaxSpeed"), ("Distance driven (m)", "/user_info/TotalMileages"),
             ],
         },
     ],

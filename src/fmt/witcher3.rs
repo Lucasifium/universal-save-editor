@@ -171,7 +171,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if let Some(o) = find(block, &[&level[..], &8u32.to_le_bytes()].concat()) {
         b.ranged(&["Geralt", "Level"], lm + o + 8, Kind::I32, 1, 100);
     }
-    // points: an array of {free, used} — skill points, then experience. Fields at their
+    // points: an array of {free, used} — skill points, then experience. For experience "used" is what the levels
+    // reached so far took (9000 at level 10, 22500 at level 19) and "free" is what has been earned since. Fields at their
     // default (0) aren't stored, so each element is read on its own.
     let (free, used) = (ix("free")?, ix("used")?);
     let arr = pair(ix("points")?, ix("array:2,0,SSpendablePoints")?);
@@ -180,7 +181,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let end = (start + 4).saturating_add(u32_at(d, start + 4).unwrap_or(0)).min(lm_end);
         let count = u32_at(d, start + 8).unwrap_or(0);
         let mut q = start + 12;
-        for (n, (label, a, c)) in [("Skill points", "Unspent", "Spent"), ("Experience", "Toward next level", "Total")].into_iter().enumerate() {
+        for (n, (label, a, c)) in [("Skill points", "Unspent", "Spent"), ("Experience", "Toward next level", "Earlier levels")].into_iter().enumerate() {
             if n >= count || q >= end {
                 break;
             }
@@ -227,11 +228,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let note = if story > 0 {
         crate::i18n::tx("Geralt's crowns, level, and unspent skill points and experience, and the story's facts by quest (the choices made, who lived, \
-         who was helped). The game works out the level from the experience, so raise both together. Turning a fact off sets it to 0: \
+         who was helped). The experience of earlier levels is what the level Geralt has now took in all, so change it together with the level. Turning a fact off sets it to 0: \
          scenes that only check whether a fact was ever recorded still see it.")
     } else {
-        crate::i18n::tx("Geralt's crowns, level, and unspent skill points and experience. The game works out the level from the \
-         experience, so raise both together.")
+        crate::i18n::tx("Geralt's crowns, level, and unspent skill points and experience. The experience of earlier levels is what the \
+         level Geralt has now took in all, so change it together with the level.")
     };
     Ok(b.finish_with("The Witcher 3 game data", Checksum::None, Some(grow)).with_note(note))
 }

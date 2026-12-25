@@ -1869,6 +1869,7 @@ wl1	Treasures	Treasure L: Idol	f	40	b1	0	0
 wl1	Treasures	Treasure M: Golden Glove	f	40	b0	0	0	
 wl1	Treasures	Treasure N: Whale	e	40	b6	0	0	
 wl1	Treasures	Treasure O: Diamond Ring	e	40	b4	0	0	
+wl1	Status	Checkpoint	15	40	b0	0	0	
 wl1	Status	Checkpoint course	16	40	u8	0	255	wl1.courses
 wl1	Levels	Rice Beach: Course 01	b	40	b0	0	0	
 wl1	Levels	Rice Beach: Course 02	b	40	b1	0	0	
@@ -5959,12 +5960,11 @@ sf1	Party	HP	249A	0	U16	0	999
 sf1	Party	Highest HP	2428	0	U16	1	999	
 sf1	Party	MP	249C	0	u8	0	255	
 sf1	Party	Highest MP	242A	0	u8	0	255	
-sf1	Party	Attack	242C	0	u8	0	255	
-sf1	Party	Defense	242D	0	u8	0	255	
-sf1	Party	Agility	242E	0	u8	0	255	
-sf1	Party	Speed	242F	0	u8	0	255	
+sf1	Party	Attack	242C	0	sfstat	0	255	
+sf1	Party	Defense	242D	0	sfstat	0	255	
+sf1	Party	Agility	242E	0	sfstat	0	255	
 sf1	Party	Luck	2430	0	u8	0	255	
-sf1	Party	Move	24A0	0	u8	0	15	
+sf1	Party	Move	24A0	0	sfmove	0	15	
 sf1	Careers	Class	2490	0	shown8	0	0	sf1.classes
 sf1	Careers	Kills	2492	0	U16	0	1000	
 sf1	Careers	Losses	2491	0	u8	0	255	
@@ -6238,12 +6238,11 @@ sf2	Party	HP	249A	0	U16	0	999
 sf2	Party	Highest HP	2428	0	U16	1	999	
 sf2	Party	MP	249C	0	u8	0	255	
 sf2	Party	Highest MP	242A	0	u8	0	255	
-sf2	Party	Attack	242C	0	u8	0	255	
-sf2	Party	Defense	242D	0	u8	0	255	
-sf2	Party	Agility	242E	0	u8	0	255	
-sf2	Party	Speed	242F	0	u8	0	255	
+sf2	Party	Attack	242C	0	sfstat	0	255	
+sf2	Party	Defense	242D	0	sfstat	0	255	
+sf2	Party	Agility	242E	0	sfstat	0	255	
 sf2	Party	Luck	2430	0	u8	0	255	
-sf2	Party	Move	24A0	0	u8	0	15	
+sf2	Party	Move	24A0	0	sfmove	0	15	
 sf2	Careers	Class	2490	0	shown8	0	0	sf2.classes
 sf2	Careers	Kills	2492	0	U16	0	1000	
 sf2	Careers	Losses	2491	0	u8	0	255	
@@ -6531,12 +6530,11 @@ sf3	Party	HP	249A	0	U16	0	999
 sf3	Party	Highest HP	2428	0	U16	1	999	
 sf3	Party	MP	249C	0	u8	0	255	
 sf3	Party	Highest MP	242A	0	u8	0	255	
-sf3	Party	Attack	242C	0	u8	0	255	
-sf3	Party	Defense	242D	0	u8	0	255	
-sf3	Party	Agility	242E	0	u8	0	255	
-sf3	Party	Speed	242F	0	u8	0	255	
+sf3	Party	Attack	242C	0	sfstat	0	255	
+sf3	Party	Defense	242D	0	sfstat	0	255	
+sf3	Party	Agility	242E	0	sfstat	0	255	
 sf3	Party	Luck	2430	0	u8	0	255	
-sf3	Party	Move	24A0	0	u8	0	15	
+sf3	Party	Move	24A0	0	sfmove	0	15	
 sf3	Careers	Class	2490	0	shown8	0	0	sf3.classes
 sf3	Careers	Kills	2492	0	U16	0	1000	
 sf3	Careers	Losses	2491	0	u8	0	255	
@@ -6866,14 +6864,14 @@ ark	Party	HP	A0	0	U16	0	999
 ark	Party	Highest HP	2C	0	U16	1	999	
 ark	Party	MP	A2	0	U16	0	999	
 ark	Party	Highest MP	2E	0	U16	0	999	
-ark	Party	Attack	30	0	U16	0	999	
-ark	Party	Defense	32	0	U16	0	999	
-ark	Party	Agility	34	0	U16	0	999	
-ark	Party	Critical	36	0	U16	0	999	
-ark	Party	Technique	38	0	U16	0	999	
-ark	Party	Luck	3A	0	U16	0	999	
-ark	Party	Magic Defense	3C	0	U16	0	999	
-ark	Party	Breath Defense	3E	0	U16	0	999	
+ark	Party	Attack	30	0	arkstat	0	999	
+ark	Party	Defense	32	0	arkstat	0	999	
+ark	Party	Agility	34	0	arkstat	0	999	
+ark	Party	Critical	36	0	arkstat	0	999	
+ark	Party	Technique	38	0	arkstat	0	999	
+ark	Party	Luck	3A	0	arkstat	0	999	
+ark	Party	Magic Defense	3C	0	arkstat	0	999	
+ark	Party	Breath Defense	3E	0	arkstat	0	999	
 ark	Party	Class	BC	0	shown16	0	0	ark.classes
 ark	Bags	Item 1	70	0	item12	0	0	ark.items
 ark	Bags	Item 1	70	0	free12	0	0	ark.bag

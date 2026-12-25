@@ -192,7 +192,7 @@ const MANY: Kind = whole(0, 2_000_000_000);
 const POINTS: Kind = whole(0, 9999);
 const SHARE: Kind = real(0, 100);
 
-const CAPTAIN: [(&str, &str, Kind); 14] = [
+const CAPTAIN: [(&str, &str, Kind); 15] = [
     ("Money", "money", MANY),
     ("Doubloons", "dublon", MANY),
     ("Level", "rank", whole(1, 9999)),
@@ -202,6 +202,8 @@ const CAPTAIN: [(&str, &str, Kind); 14] = [
     ("Nobility", "reputation/nobility", SHARE),
     ("Authority", "reputation/authority", SHARE),
     ("Health", "chr_ai/hp", real(1, 1_000_000)),
+    // Health stays at or below this.
+    ("Max health", "chr_ai/hp_max", real(1, 1_000_000)),
     ("Skill points", "skill/freeskill", POINTS),
     ("Attribute points", "skill/freespecial", POINTS),
     ("Ability points", "perks/freepoints", POINTS),
@@ -428,7 +430,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let late = kind == ABANDONED || kind == EACH || kind == LEGEND;
     let mut shown = Shown::default();
     for (label, path, kind) in CAPTAIN {
+        // The later games count the way to the next level in `rank_exp` and leave `experience` at 0.
+        let path = if path == "experience" && find(&you, "rank_exp").is_some() { "rank_exp" } else { path };
         let Some(node) = find(&you, path) else { continue };
+        // The later games keep this number at 0 and never read it: a level there comes from skills gained.
+        if late && path == "experience" {
+            continue;
+        }
         // Doubloons are counted once more with the items.
         let also = (path == "dublon").then(|| find(&you, "items/gold_dublon")).flatten();
         let split = path == "perks/freepoints" && find(&you, "perks/freepoints_self").is_some();

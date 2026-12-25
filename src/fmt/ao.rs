@@ -270,7 +270,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (name, at) in CHARACTERS {
         character(&mut b, name, at, MAX_LEVEL, 99_999_999);
     }
-    for (i, n) in ["Lloyd", "Elie", "Tio", "Randy", "Noel", "Wazy", "Rixia", "Dudley", "Ilia", "Cecile", "Fran", "Sully"].iter().enumerate() {
+    for (i, n) in ["KeA", "Elie", "Tio", "Randy", "Noel", "Wazy", "Rixia", "Dudley", "Ilia", "Cecile", "Fran", "Sully"].iter().enumerate() {
         b.ranged(&["Bonding", n], 0x1B334 + i, Kind::U8, 0, 255);
     }
     let held = bag(d);

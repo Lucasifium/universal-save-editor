@@ -35,6 +35,8 @@ struct Unit<'a> {
     experience: usize,
     level: usize,
     kills: usize,
+    /// The whole record, from the byte that starts it.
+    record: &'a [u8],
 }
 
 struct Army<'a> {
@@ -65,7 +67,7 @@ fn unit(d: &[u8], at: usize) -> Option<(Unit<'_>, usize)> {
     }
     // The region it joined in, then a number and a flag.
     let end = text(d, p + 20)?.1 + 5;
-    (end <= d.len()).then_some((Unit { template, experience, level, kills }, end))
+    (end <= d.len()).then(|| (Unit { template, experience, level, kills, record: &d[at..end] }, end))
 }
 
 /// The army whose script name starts at `at` (its length byte).
@@ -139,7 +141,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let armies = armies(d).ok_or("Not a The Battle for Middle-earth campaign save.")?;
     let mut b = Builder::new(d);
     let mut row = 0;
-    for army in &armies {
+    // The rows so far: their army, the unit and the places of its three numbers.
+    let mut listed: Vec<(usize, &[u8], String, [usize; 3])> = Vec::new();
+    for (side, army) in armies.iter().enumerate() {
         // Units that never fought for the player have neither level nor experience.
         for unit in army.units.iter().filter(|u| f32::from_bits(u32_at(d, u.experience).unwrap_or(0)) > 0.0) {
             row += 1;
@@ -149,6 +153,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Units", &key, "Level"], unit.level, Kind::U32, 1, MOST_LEVEL);
             b.ranged(&["Units", &key, "Experience"], unit.experience, Kind::F32, 1, MOST);
             b.ranged(&["Units", &key, "Kills"], unit.kills, Kind::U32, i64::from(u32_at(d, unit.kills - 4).unwrap_or(0)), MOST);
+            listed.push((side, unit.record, key, [unit.level, unit.experience, unit.kills]));
+        }
+    }
+    // A unit that has fought can stand in two armies (a side army shares heroes and hordes with
+    // the main one), with the same record in both. An edit of either goes to both.
+    let fought = |record: &[u8], kills: usize| u32_at(d, kills).is_some_and(|k| k > 0) && !record.is_empty();
+    for (side, record, key, at) in &listed {
+        for (_, _, _, other) in listed.iter().filter(|o| o.0 != *side && o.1 == *record && fought(record, at[2])) {
+            for (field, to) in ["Level", "Experience", "Kills"].into_iter().zip(other) {
+                b.mirror(&["Units", key, field], *to);
+            }
         }
     }
     if row == 0 {
@@ -234,6 +249,32 @@ mod tests {
         assert_eq!(out.len(), d.len());
         assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 1);
         assert_eq!(crate::fmt::parse_binary(&out).unwrap().view["Units"]["2"]["Level"], 10);
+    }
+
+    #[test]
+    fn a_unit_in_two_armies_is_written_in_both() {
+        let mut d = sample();
+        // Give Eomer's army a copy of Saruman, record and all.
+        let start = HEADER + state(205.5).len();
+        let (hero, from, len) = {
+            let found = armies(&d).unwrap();
+            let other = found[0].units[0].record;
+            (found[1].units[0].record.to_vec(), other.as_ptr() as usize - d.as_ptr() as usize, other.len())
+        };
+        assert!(from > start);
+        d.splice(from..from + len, hero.iter().copied());
+        let end = d.len() - b"\x0bCHUNK_Audio".len();
+        d[MAGIC.len()..MAGIC.len() + 4].copy_from_slice(&(end as u32).to_le_bytes());
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view["Units"]["1"], {
+            let mut twin = doc.view["Units"]["2"].clone();
+            twin["Army"] = "Eomer".into();
+            twin
+        });
+        doc.set("/Units/2/Level", json!(10)).unwrap();
+        assert_eq!(doc.view["Units"]["1"]["Level"], 10);
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(parse(&out).unwrap().view["Units"]["1"]["Level"], 10);
     }
 
     #[test]

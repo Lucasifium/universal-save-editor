@@ -75,6 +75,11 @@ pub(crate) fn slot_fields(b: &mut Builder, d: &[u8], s: usize, at: &[&str]) {
         let p = |col| [at, &["Party", &key, col]].concat();
         b.bits(&p("Experience"), r + 0x13, Kind::U32, 0, 24, 0, 0, 9_999_999);
         b.bits(&p("Tech points"), r + 0x16, Kind::U32, 0, 24, 0, 0, 9_999_999);
+        // The game counts these two down and gives the level or the tech when one runs out; the totals above are only shown.
+        for (col, off) in [("Experience to next level", 0x2b), ("Tech points to next tech", 0x2d)] {
+            let now = i64::from(u16::from_le_bytes([d[r + off], d[r + off + 1]]));
+            b.ranged(&p(col), r + off, Kind::U16, now.min(1), 0xffff);
+        }
         b.ranged(&p("HP"), r + 0x3, Kind::U16, 0, 999);
         // The figure at 0x3f is the base at 0x05 plus what the accessory adds, so both move together.
         let bonus = i64::from(u16::from_le_bytes([d[r + 0x3f], d[r + 0x40]])) - i64::from(u16::from_le_bytes([d[r + 0x5], d[r + 0x6]]));
@@ -82,8 +87,19 @@ pub(crate) fn slot_fields(b: &mut Builder, d: &[u8], s: usize, at: &[&str]) {
         b.mirror_less(&p("Max HP"), r + 0x5, bonus);
         b.ranged(&p("MP"), r + 0x7, Kind::U16, 0, 99);
         b.ranged(&p("Max MP"), r + 0x9, Kind::U16, 0, 99);
-        for (col, off) in [("Power", 0xb), ("Stamina", 0xc), ("Speed", 0xd), ("Magic", 0xe), ("Hit", 0xf), ("Evade", 0x10), ("Magic defense", 0x11)] {
-            b.ranged(&p(col), r + off, Kind::U8, 0, 99);
+        // Each figure is kept three times: the part that tabs added (0x2f on), the figure itself, and the
+        // figure with what the equipment adds (0x36 on). All three move by the same amount.
+        for (n, (col, off, tabs)) in [("Power", 0xb, 0x2f), ("Stamina", 0xc, 0x30), ("Speed", 0xd, 0x31), ("Magic", 0xe, 0x34), ("Hit", 0xf, 0x32), ("Evade", 0x10, 0x33), ("Magic defense", 0x11, 0x35)].into_iter().enumerate() {
+            let now = i64::from(d[r + off]);
+            let (grown, worn) = (now - i64::from(d[r + tabs]), now - i64::from(d[r + 0x36 + n]));
+            let (lo, hi) = (grown.max(worn).max(0), (99 + grown.min(worn)).min(99));
+            if (lo..=hi).contains(&now) {
+                b.ranged(&p(col), r + off, Kind::U8, lo, hi);
+                b.mirror_less(&p(col), r + tabs, grown);
+                b.mirror_less(&p(col), r + 0x36 + n, worn);
+            } else {
+                b.ranged(&p(col), r + off, Kind::U8, 0, 99);
+            }
         }
         for (col, off, names) in [("Weapon", 0x29, &weapons), ("Helmet", 0x27, &helmets), ("Armor", 0x28, &armors), ("Accessory", 0x2a, &accessories)] {
             b.pick(&[at, &["Equipment", &key, col]].concat(), r + off, Kind::U8, names);
@@ -104,7 +120,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     b.info(&["Info", "Slots in use"], found);
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. Level follows experience when the game next levels the character; each slot's sum is rewritten on save.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. A level comes when Experience to next level runs out, not from the experience total; each slot's sum is rewritten on save.")))
 }
 
 fn fix(d: &mut Vec<u8>) {
@@ -149,6 +165,9 @@ mod tests {
         for c in 0..7 {
             d[0x200 + c * 0x50] = c as u8;
         }
+        let robo = 0x200 + 3 * 0x50;
+        (d[robo + 0xb], d[robo + 0x2f], d[robo + 0x36]) = (20, 3, 22);
+        d[0x2a0 + 0x2b] = 200;
         d[0x1ff0] = 1;
         fix(&mut d);
         assert!(valid(&d, 0));
@@ -157,7 +176,14 @@ mod tests {
         doc.set("/Slot 1/Game/Gold", 99_999.into()).unwrap();
         doc.set("/Slot 1/Party/Crono/Tech points", 1234.into()).unwrap();
         doc.set("/Slot 1/Party/Marle/Max HP", 500.into()).unwrap();
+        doc.set("/Slot 1/Party/Lucca/Experience to next level", 1.into()).unwrap();
+        // Power 20, of which tabs gave 3, and 22 with the glove on: below 17 the tabs would go under nothing.
+        doc.set("/Slot 1/Party/Robo/Power", 16.into()).unwrap_err();
+        doc.set("/Slot 1/Party/Robo/Power", 50.into()).unwrap();
         let out = doc.to_bytes().unwrap();
+        let robo = 0x200 + 3 * 0x50;
+        assert_eq!((out[robo + 0xb], out[robo + 0x2f], out[robo + 0x36]), (50, 33, 52));
+        assert_eq!(&out[0x2a0 + 0x2b..0x2a0 + 0x2d], &[1, 0]);
         assert_eq!(&out[0x5e0..0x5e3], &[0x9f, 0x86, 0x01]);
         assert_eq!(&out[0x216..0x219], &[0xd2, 0x04, 0x00]);
         // Max HP and the base under it.

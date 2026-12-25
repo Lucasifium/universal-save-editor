@@ -149,7 +149,11 @@ const ALLOW: &[(&str, &str, &str)] = &[
     ("WorldOfHorror", "panel \"Last run\"", "short read-only lines"),
     // Column headings of tables that scroll sideways on a phone, cut by that table's own edge.
     ("HalfLife2", "\"SMG rounds, SMG grenades\"", "heading of a table that scrolls sideways"),
-    ("NieR Replicant ver.1.22474487139...", "\"Level (shown minus one)\"", "heading of a table that scrolls sideways"),
+    ("NieR Replicant ver.1.22474487139...", "\"Level (NieR, shown minus one)\"", "heading of a table that scrolls sideways"),
+    ("NieR Replicant ver.1.22474487139...", "\"Experience (NieR)\"", "heading of a table that scrolls sideways"),
+    ("NieR Replicant ver.1.22474487139...", "\"Health (Kaine)\"", "heading of a table that scrolls sideways"),
+    ("NieR Replicant ver.1.22474487139...", "\"Level (Kaine, shown minus one)\"", "heading of a table that scrolls sideways"),
+    ("NieR Replicant ver.1.22474487139...", "\"Experience (Kaine)\"", "heading of a table that scrolls sideways"),
     ("Slay the Spire 2", "\"Preferred Ascension\"", "heading of a table that scrolls sideways"),
 ];
 

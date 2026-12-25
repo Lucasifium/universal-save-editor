@@ -76,6 +76,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for i in 0..party_len(d) {
         let who = format!("{:02} {}", i + 1, CHARS.get(i).unwrap_or(&"Member"));
         for (n, at, k, lo, hi) in cols {
+            // Affection is how a member feels about Kite, so the player has none of their own.
+            if i == 0 && n == "Affection" {
+                continue;
+            }
             b.ranged(&["Party", &who, n], at + member(i), k, lo, hi);
         }
     }
@@ -139,6 +143,18 @@ const ITEMS: &[(u32, &str)] = &[(0x0, "Amateur Blades"), (0x1, "Steel Blades"), 
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn kite_has_no_affection_row() {
+        let mut slot = vec![0u8; 0x8530];
+        slot[0] = b'K';
+        for c in 0..3 {
+            slot[PARTY + c * STRIDE] = 1;
+        }
+        let doc = parse(&slot).unwrap();
+        assert!(doc.view.pointer("/Party/01 Kite/Affection").is_none());
+        assert!(doc.view.pointer("/Party/02 Mia/Affection").is_some());
+    }
 
     #[test]
     fn play_time_is_in_seconds() {

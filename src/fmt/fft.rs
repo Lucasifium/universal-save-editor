@@ -30,6 +30,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut jobs: Vec<(String, u64)> = JOBS.iter().map(|(i, n)| (n.to_string(), *i as u64)).collect();
     jobs.extend(MONSTERS.iter().map(|(i, n)| (n.to_string(), *i as u64)));
     let hands = list(&WEAPONS.iter().filter(|(_, n)| !n.is_empty()).copied().collect::<Vec<_>>(), &[("Empty", 0), ("-", 255)], 1);
+    // A hand is two bytes, the weapon and then the shield, and the one not held is 0xFF.
+    let held: Vec<(String, u64)> = hands.iter().map(|(n, v)| (n.clone(), if (0x80..=0x8f).contains(v) { v << 8 | 0xff } else { v | 0xff00 })).collect();
     let heads = list(HEADS, &[("Empty", 0), ("-", 255)], 1);
     let bodies = list(ARMOR, &[("Empty", 0), ("-", 255)], 1);
     let accs = list(ACCESSORIES, &[("Empty", 0), ("-", 255)], 1);
@@ -41,8 +43,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Party", &n, "Experience"], s + 0x499, Kind::U8, 0, 99);
         b.ranged(&["Party", &n, "Brave"], s + 0x49b, Kind::U8, 0, 100);
         b.ranged(&["Party", &n, "Faith"], s + 0x49c, Kind::U8, 0, 100);
-        b.pick(&["Party", &n, "Right hand"], s + 0x495, Kind::U8, &hands);
-        b.pick(&["Party", &n, "Left hand"], s + 0x497, Kind::U8, &hands);
+        for (hand, at) in [("Right hand", s + 0x495), ("Left hand", s + 0x497)] {
+            // An unused unit is all zeros: its hands are shown from the weapon byte alone.
+            if b.pick(&["Party", &n, hand], at, Kind::U16, &held).is_none() {
+                b.pick(&["Party", &n, hand], at, Kind::U8, &hands);
+            }
+        }
         b.pick(&["Party", &n, "Head"], s + 0x492, Kind::U8, &heads);
         b.pick(&["Party", &n, "Body"], s + 0x493, Kind::U8, &bodies);
         b.pick(&["Party", &n, "Accessory"], s + 0x494, Kind::U8, &accs);

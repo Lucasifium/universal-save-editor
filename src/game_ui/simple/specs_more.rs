@@ -83,7 +83,7 @@ const TRIMPS: Spec = Spec {
     accent: (120, 190, 90),
     kind: None,
     markers: &["/global/stringVersion", "/resources/food/owned", "/jobs"],
-    subtitle: tx("The text from Export in the game's Settings (Export to file or copy). The stockpiles, helium, radon, bones and nullifium, how many trimps work each job and each perk's level."),
+    subtitle: tx("The text from Export in the game's Settings (Export to file or copy). The stockpiles, helium, radon, bones and nullifium, how many trimps work each job and each perk's level in the Helium universe and in the Radon universe."),
     tiles: &[(tx("Helium"), "/resources/helium/owned"), (tx("Radon"), "/resources/radon/owned"), (tx("Bones"), "/global/b")],
     sections: &[
         Section {
@@ -101,7 +101,7 @@ const TRIMPS: Spec = Spec {
     lists: &[],
     tables: &[
         Table { title: tx("Jobs"), path: "/jobs", name: &[], only: &[], cols: &[(tx("Owned"), "/owned")], names: &[] },
-        Table { title: tx("Perks"), path: "/portal", name: &[], only: &[], cols: &[(tx("Level"), "/level")], names: &[] },
+        Table { title: tx("Perks"), path: "/portal", name: &[], only: &[], cols: &[(tx("Level"), "/level"), (tx("Level in the Radon universe"), "/radLevel")], names: &[] },
     ],
 };
 
@@ -293,14 +293,24 @@ const ETHERLORDS: Spec = Spec {
     accent: (130, 90, 210),
     kind: Some("XML"),
     markers: &["/game/players/player/0/resources/resource", "/game/campaign"],
-    subtitle: tx("A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. The map and spell decks are in the Tree."),
+    subtitle: tx("A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Your own lord can be any of the four players: it comes first, and again under its number. The map and spell decks are in the Tree."),
     tiles: &[(tx("Campaign points"), "/game/campaign/@points"), (tx("Day"), "/game/@day")],
     sections: &[
         Section { title: tx("Campaign"), rows: &[(tx("Campaign points"), "/game/campaign/@points"), (tx("Day"), "/game/@day")] },
-        Section { title: tx("Mana left"), rows: &[(tx("Player 1"), "/game/players/player/0/mana/@rest"), (tx("Player 2"), "/game/players/player/1/mana/@rest")] },
+        Section { title: tx("Mana left"), rows: &[(tx("Yours"), "/game/players/player/=?@type=local/mana/@rest"), (tx("Player 1"), "/game/players/player/0/mana/@rest"), (tx("Player 2"), "/game/players/player/1/mana/@rest"), (tx("Player 3"), "/game/players/player/2/mana/@rest"), (tx("Player 4"), "/game/players/player/3/mana/@rest")] },
     ],
     lists: &[],
     tables: &[
+        // The player at the keyboard is the one marked as local, and can be any of the four.
+        Table { title: tx("Your resources"), path: "/game/players/player/=?@type=local/resources/resource", name: &["/@type"], only: &[], cols: &[(tx("Amount"), "/@amount")], names: &[] },
+        Table {
+            title: tx("Your heroes"),
+            path: "/game/players/player/=?@type=local/heroes/hero",
+            name: &["/name"],
+            only: &[],
+            cols: &[(tx("Level"), "/level"), (tx("Experience"), "/experience"), (tx("Skill upgrades"), "/skills_upgrade/number")],
+            names: &[],
+        },
         Table { title: tx("Resources of player 1"), path: "/game/players/player/0/resources/resource", name: &["/@type"], only: &[], cols: &[(tx("Amount"), "/@amount")], names: &[] },
         Table { title: tx("Resources of player 2"), path: "/game/players/player/1/resources/resource", name: &["/@type"], only: &[], cols: &[(tx("Amount"), "/@amount")], names: &[] },
         Table { title: tx("Resources of player 3"), path: "/game/players/player/2/resources/resource", name: &["/@type"], only: &[], cols: &[(tx("Amount"), "/@amount")], names: &[] },
@@ -387,13 +397,13 @@ const GLADIATOR_GUILD: Spec = Spec {
     accent: (190, 90, 60),
     kind: Some(".NET BinaryFormatter (PLayerData)"),
     markers: &["/gold", "/manaCristals"],
-    subtitle: tx("Save_v<version>.ggm from AppData\\LocalLow\\Entertainment Forge\\Gladiator Manager (not the _Quests or Options files). The guild's gold, building materials, mana crystals, loan and the day. Gladiators and buildings are in the Tree, packed in text. Close the game before editing."),
+    subtitle: tx("Save_v<version>.ggm from AppData\\LocalLow\\Entertainment Forge\\Gladiator Manager (not the _Quests or Options files). The guild's gold, building materials, mana crystals and loan. Gladiators and buildings are in the Tree, packed in text. Close the game before editing."),
     tiles: &[(tx("Gold"), "/gold")],
     sections: &[Section {
         title: tx("Guild"),
         rows: &[
             (tx("Gold"), "/gold"), (tx("Wood"), "/wood"), (tx("Iron"), "/iron"), (tx("Stone"), "/stone"), (tx("Mana crystals"), "/manaCristals"),
-            (tx("Loan debt"), "/loanDebt"), (tx("Loans available"), "/loansAvaialble"), (tx("Current day"), "/currentDay"), (tx("Difficulty"), "/difficulty"),
+            (tx("Loan debt"), "/loanDebt"), (tx("Loans available"), "/loansAvaialble"), (tx("Difficulty"), "/difficulty"),
         ],
     }],
     lists: &[],
@@ -547,7 +557,7 @@ const SPACE_ENGINEERS: Spec = Spec {
         "/MyObjectBuilder_Checkpoint/Settings/InventorySizeMultiplier",
         "/MyObjectBuilder_Checkpoint/SessionComponents/MyObjectBuilder_SessionComponent/=MyObjectBuilder_BankingSystem/Accounts/MyObjectBuilder_AccountEntry",
     ],
-    subtitle: tx("Sandbox.sbc from a world folder of %APPDATA%\\SpaceEngineers\\Saves\\<id>. The world's rules (inventory, assembler, refinery, welder and grinder multipliers) and the credits of each identity; ships, blocks and inventories are in the Tree and in SANDBOX_0_0_0_.sbs. Close the game first."),
+    subtitle: tx("Sandbox.sbc from a world folder of %APPDATA%\\SpaceEngineers\\Saves\\<id>. The world's rules (inventory, assembler, refinery, welder and grinder multipliers) and the credits of each identity; ships, blocks and inventories are in the Tree and in SANDBOX_0_0_0_.sbs. The world keeps its rules a second time in Sandbox_config.sbc, in the same folder: change them there too, or the game keeps the old ones. Close the game first."),
     tiles: &[
         (tx("Inventory size multiplier"), "/MyObjectBuilder_Checkpoint/Settings/InventorySizeMultiplier"),
         (tx("Assembler speed multiplier"), "/MyObjectBuilder_Checkpoint/Settings/AssemblerSpeedMultiplier"),

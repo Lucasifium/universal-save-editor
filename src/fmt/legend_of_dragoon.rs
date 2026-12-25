@@ -8,7 +8,9 @@
 
 use super::fields::{Builder, Checksum, Choices, Kind};
 use super::ps1::{is_save, title};
-use crate::tree::TreeDoc;
+use crate::tree::{Rules, TreeDoc};
+use serde_json::Value;
+use std::sync::Arc;
 
 pub const KIND: &str = "The Legend of Dragoon save";
 
@@ -43,6 +45,30 @@ const ADDITIONS: [&[&str]; 9] = [
     &["Pursuit", "Inferno", "Bone Crush"],
     &[],
 ];
+
+/// An addition gains a level with every 20 uses, up to 5, so the two numbers move together.
+/// Level 0 is an addition not learned yet.
+#[derive(Debug)]
+struct AdditionUses;
+
+impl Rules for AdditionUses {
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)> {
+        let Some((row, what)) = ptr.strip_prefix("/Additions/").and_then(|p| p.rsplit_once('/')) else { return vec![] };
+        let at = |what: &str| format!("/Additions/{row}/{what}");
+        let n = |what: &str| view.pointer(&at(what)).and_then(Value::as_u64);
+        let (Some(level), Some(uses)) = (n("Level"), n("Uses")) else { return vec![] };
+        let reached = (uses / 20 + 1).min(5);
+        match what {
+            "Level" if level == 0 => vec![(at("Uses"), 0.into())],
+            "Level" if level != reached => vec![(at("Uses"), ((level - 1) * 20).into())],
+            "Uses" if level != 0 && level != reached => vec![(at("Level"), reached.into())],
+            _ => vec![],
+        }
+    }
+    fn check(&self, _ptr: &str, _v: &Value, _view: &Value) -> Result<(), String> {
+        Ok(())
+    }
+}
 
 fn u32_at(d: &[u8], at: usize) -> u32 {
     u32::from_le_bytes(d[at..at + 4].try_into().unwrap())
@@ -105,7 +131,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.pick_from(&[table, &format!("Item slot {}", i + 1), "Item"], at + i, Kind::U8, options);
         }
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")))
+    let mut doc = b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first."));
+    doc.rule(Arc::new(AdditionUses));
+    Ok(doc)
 }
 
 #[cfg(test)]
@@ -136,6 +164,10 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!((out[GOLD], out[0x19C], out[0x53E], out[0x194], out[ITEMS]), (0x88, 0x88, 60, 60, 0xE9));
         assert_eq!((out[0x5B0 + 0x17], out[0x660 + 0x1C]), (0x64, 5));
+        // Kongol's third addition went to level 5, so it has the uses for it.
+        assert_eq!(out[0x660 + 0x24], 80);
+        doc.set("/Additions/Kongol: Bone Crush/Uses", 25.into()).unwrap();
+        assert_eq!(doc.view.pointer("/Additions/Kongol: Bone Crush/Level").unwrap(), 2);
         d[CHARACTERS + LEVEL] = 61;
         assert!(!looks_like(&d));
     }

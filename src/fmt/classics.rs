@@ -238,6 +238,17 @@ fn wario3_copy(d: &mut Vec<u8>, was: &[u8]) {
     }
 }
 
+/// Wario Land 4 keeps a backup of each slot's block 0x200 bytes on; one that matched the block
+/// keeps matching it.
+fn wario4_copy(d: &mut Vec<u8>, was: &[u8]) {
+    seal_all(d);
+    for at in [0x100, 0x500] {
+        if was.len() >= at + 0x3E0 && was[at..at + 0x1E0] == was[at + 0x200..at + 0x3E0] {
+            d.copy_within(at..at + 0x1E0, at + 0x200);
+        }
+    }
+}
+
 /// The newest of the copies (one every 4096 bytes) a Sonic Advance game writes in turn.
 fn newest(d: &[u8], magic: &[u8], copies: usize) -> Option<usize> {
     if !(0x10000..=0x20000).contains(&d.len()) {
@@ -484,6 +495,7 @@ fn read_save(d: &[u8], outer: Option<(&[u8], super::fields::Wrap)>) -> Option<Tr
         "wl1" => Checksum::Touched(|d, at| seal_slots(d, "wl1", at, 0, 0x40)),
         "wl2" => Checksum::Against(wario2_copies),
         "wl3" => Checksum::Against(wario3_copy),
+        "wl4" => Checksum::Against(wario4_copy),
         "re0" => Checksum::Touched(|d, at| {
             // Someone whose item in hand was swapped holds nothing.
             let first = self::slots("re0", d).first().map_or(0, |s| s.1.wrapping_add(0x114B8));
@@ -942,6 +954,12 @@ mod tests {
         let out = changed(&d, "/Status/Coins/Value");
         assert_ne!(&out[0x380..0x400], &d[0x380..0x400]);
         assert_eq!(&out[0xB80..0xC00], &out[0x380..0x400]);
+
+        let mut d = sample("wl4");
+        d.copy_within(0x100..0x2E0, 0x300);
+        let out = changed(&d, "/Status/Money/Slot 1");
+        assert_ne!(&out[0x100..0x2E0], &d[0x100..0x2E0]);
+        assert_eq!(&out[0x300..0x4E0], &out[0x100..0x2E0]);
     }
 
     /// The save with one amount raised.

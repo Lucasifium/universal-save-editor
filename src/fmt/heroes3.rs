@@ -406,7 +406,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         bl.ranged(&["Heroes", key, "Knowledge"], s + 241, Kind::U8, 1, 99);
         bl.ranged(&["Heroes", key, "Spell points"], s + 47, Kind::U16, 0, 65_535);
         bl.ranged(&["Heroes", key, "Movement left"], s + 35, Kind::U32, 0, 1_000_000);
-        bl.ranged(&["Heroes", key, "Movement (full)"], s + 31, Kind::U32, 0, 1_000_000);
+        // The game works the full movement out again at the start of every day (slowest creature,
+        // Logistics, artifacts), so it is shown and only today's points can be changed.
+        if s + 35 <= d.len() {
+            bl.info(&["Heroes", key, "Movement (full)"], id_at(d, s + 31));
+        }
         // Only the heroes in play are worth listing in full: the unhired ones are the pool.
         if d[s] > 7 {
             continue;

@@ -9,6 +9,10 @@
 - Elden Ring's New Game+ cycle is shown but no longer edited.
 - OpenTTD saves from recent versions open with their screen again.
 - More edits now reach every copy the save keeps, so load screens and slot lists agree with the game: Kingdom Hearts, Chain of Memories, Mario Kart 64, Wario Land II and 3, Jagged Alliance 2, S.T.A.L.K.E.R., No Man's Sky, Pathway, Stardew Valley, Wartales, The Plucky Squire and about 30 more.
+- Stats that a game keeps twice now move together, so an edit is not undone by the copy the game reads: Chrono Trigger, Final Fantasy V and IX, Breath of Fire III, Disgaea, Shining Force III, Ys VI, Paper Mario: The Thousand-Year Door, Rogue Galaxy and others.
+- Edits the game throws away on load are no longer offered, or are shown without a box to type in: PAYDAY 2 skill points, Bitburner skill levels, Bug Fables stats with medals, Caesar III culture, Heroes III full movement, MechCommander 2 rank and a few more.
+- Wrong names and places are corrected: Hollow Knight's Dash Slash and Great Slash, ULTRAKILL's Marksman and Sharpshooter, Untitled Goose Game tasks, KOTOR story flags, Bayonetta halos and items on PC, Darksiders II Boatman coins, and Deaths in the Zelda Oracle games.
+- New rows: Disgaea 6 worn equipment, Kingdom Hearts learned magic, NieR Replicant levels for Kaine and Emil, Tavern Master's winter and beach taverns, Fable renown, and No Man's Sky expedition saves edit the expedition.
 
 ## 1.0.0
 

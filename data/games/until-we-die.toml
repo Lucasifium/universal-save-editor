@@ -2,7 +2,7 @@ name = "Until We Die"
 tab = "Metro"
 accent = [170, 60, 50]
 markers = ["/Globals_Meta/value/wagon_level", "/Globals_Notes/value/dataset"]
-subtitle = '''GameGlobals.Sav from %USERPROFILE%\AppData\LocalLow\Pixeye Games\Until We Die. Wagon level, victories and the notes found. Close the game first.'''
+subtitle = '''GameGlobals.Sav from %USERPROFILE%\AppData\LocalLow\Pixeye Games\Until We Die. Wagon level, victories and the notes found. Notes and Newspapers count the entries of the list below (newspapers are numbers 1 to 6); changing a count adds no entry. Close the game first.'''
 tiles = [
     ["Wagon level", "/Globals_Meta/value/wagon_level"],
     ["Attempts", "/Globals_Meta/value/attempts"],

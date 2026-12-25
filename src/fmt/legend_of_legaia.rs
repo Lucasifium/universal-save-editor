@@ -82,6 +82,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Stats", who, "Base maximum MP"], at + 0x11E, Kind::U16, 0, 999);
         for (k, name) in ["Agility", "Attack", "Upper defense", "Lower defense", "Speed", "Intelligence"].iter().enumerate() {
             b.ranged(&["Stats", who, name], at + 0x122 + k * 2, Kind::U16, 0, 999);
+            // The shown stats from +0x110 are saved too. One that no accessory raises is a plain copy.
+            let (base, shown) = (at + 0x122 + k * 2, at + 0x110 + k * 2);
+            if d[base..base + 2] == d[shown..shown + 2] {
+                b.mirror(&["Stats", who, name], shown);
+            }
         }
         // The Ra-Seru sits on the left arm of Vahn and Gala and on the right arm of Noa.
         b.pick_from(&["Equipment", who, "Weapon"], at + if *who == "Noa" { 0x199 } else { 0x198 }, Kind::U8, &weapons);
@@ -122,11 +127,14 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view.pointer("/Items/Item slot 1/Item").unwrap(), "Healing Leaf");
         doc.set("/General/Gold", 5000.into()).unwrap();
+        doc.set("/Stats/Gala/Attack", 300.into()).unwrap();
         doc.set("/Characters/Noa/Level", 99.into()).unwrap();
         doc.set("/Equipment/Vahn/Weapon", "Hero Boots".into()).unwrap_err();
         doc.set("/Equipment/Vahn/Weapon", "Chaos Breaker".into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(looks_like(&out));
+        // Gala's record starts at 0xDF0: the attack without equipment and the shown one.
+        assert_eq!((&out[0xF14..0xF16], &out[0xF02..0xF04]), (&[0x2C, 1][..], &[0x2C, 1][..]));
         assert_eq!((out[GOLD], out[0xB0C], out[0x760]), (0x88, 99, 0x27));
         d[SUM] ^= 1;
         assert!(!looks_like(&d));

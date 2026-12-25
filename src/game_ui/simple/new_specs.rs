@@ -231,7 +231,9 @@ pub const KR_VENGEANCE: Spec = Spec {
     tables: &[Table {
         title: "Campaign levels",
         path: "/campaign/levels",
-        name: &["/level_index"],
+        // The game's own level_index counts from 0 and is the place in the list, so the rows are
+        // numbered from 1 as the stages are.
+        name: &[],
         cols: &[("Stars", "/stars"), (tx("Heroic challenge"), "/heroic"), (tx("Iron challenge"), "/iron")],
         only: &[],
         names: &[],

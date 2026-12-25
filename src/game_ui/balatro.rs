@@ -297,6 +297,39 @@ pub fn deck(ui: &mut Ui, cx: &mut GameCtx) {
     });
 }
 
+/// What goes along with the value at `ptr` (just changed from `before`), as (pointer, value).
+/// A hand's chips and mult are its starting figures plus what each level adds, and scoring reads
+/// them, not the level. A card sells for half its cost and the extra value kept with it, and the
+/// game works the price out again from those. Only a save that holds to the rule is touched.
+pub fn follows(root: &Value, ptr: &str, before: &Value, v: &Value) -> Vec<(String, Value)> {
+    let n = |p: &str| root.pointer(p).and_then(Value::as_f64);
+    let (Some(was), Some(now)) = (before.as_f64(), v.as_f64()) else { return vec![] };
+    if let Some(hand) = ptr.strip_prefix("/GAME/hands/").and_then(|h| h.strip_suffix("/level")) {
+        let at = |k: &str| format!("/GAME/hands/{hand}/{k}");
+        // A level under 1 counts as the first, so nothing goes below the starting figures.
+        let worked = |k: &str, level: f64| Some(n(&at(&format!("s_{k}")))? + n(&at(&format!("l_{k}")))? * (level.max(1.0) - 1.0));
+        let mut out = vec![];
+        for k in ["chips", "mult"] {
+            if let (Some(has), Some(to)) = (n(&at(k)), worked(k, now)) {
+                if Some(has) == worked(k, was) {
+                    out.push((at(k), num(to)));
+                }
+            }
+        }
+        return out;
+    }
+    if let Some(card) = ptr.strip_suffix("/sell_cost").filter(|c| c.starts_with("/cardAreas/")) {
+        let extra = format!("{card}/ability/extra_value");
+        if let (Some(cost), Some(more)) = (n(&format!("{card}/cost")), n(&extra)) {
+            let half = (cost / 2.0).floor().max(1.0);
+            if was == half + more {
+                return vec![(extra, num(now - half))];
+            }
+        }
+    }
+    vec![]
+}
+
 const JOKERS: &str = "/cardAreas/jokers/cards";
 const JOKER_SLOTS: &str = "/cardAreas/jokers/config/card_limit";
 
@@ -370,6 +403,22 @@ mod tests {
     }
 
     const CARD: &str = "/cardAreas/deck/cards/2";
+
+    #[test]
+    fn a_hand_level_and_a_sell_value_take_what_the_game_works_out_from_them() {
+        let root = json!({
+            "GAME": {"hands": {"Pair": {"level": 3, "chips": 25, "mult": 3, "s_chips": 10, "l_chips": 15, "s_mult": 2, "l_mult": 1},
+                               "Flush": {"level": 3, "chips": 500, "mult": 4, "s_chips": 35, "l_chips": 15, "s_mult": 4, "l_mult": 2}}},
+            "cardAreas": {"jokers": {"cards": {"1": {"sell_cost": 9, "cost": 5, "ability": {"extra_value": 0}}, "2": {"sell_cost": 9, "cost": 5, "ability": {"extra_value": 3}}}}},
+        });
+        let got = |p: &str, before: i64, v: i64| follows(&root, p, &json!(before), &json!(v));
+        assert_eq!(got("/GAME/hands/Pair/level", 2, 3), [("/GAME/hands/Pair/chips".to_string(), json!(40)), ("/GAME/hands/Pair/mult".to_string(), json!(4))]);
+        // Chips that were not on the rule stay; the mult that was follows.
+        assert_eq!(got("/GAME/hands/Flush/level", 1, 3), [("/GAME/hands/Flush/mult".to_string(), json!(8))]);
+        assert_eq!(got("/cardAreas/jokers/cards/1/sell_cost", 2, 9), [("/cardAreas/jokers/cards/1/ability/extra_value".to_string(), json!(7))]);
+        assert!(got("/cardAreas/jokers/cards/2/sell_cost", 4, 9).is_empty());
+        assert!(got("/GAME/dollars", 4, 9).is_empty());
+    }
 
     #[test]
     fn a_card_becomes_a_glass_ace_of_hearts_with_a_red_seal_and_back() {

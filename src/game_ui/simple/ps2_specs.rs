@@ -841,7 +841,7 @@ pub const DEVIL_MAY_CRY_3: Spec = Spec {
     sections: &[],
     lists: &[],
     tables: &[
-        Table { title: tx("Save slots"), path: "/Slots", name: &[], cols: &[(tx("Character"), "/Character"), (tx("Red orbs"), "/Red orbs"), (tx("Health"), "/Health")], only: &[], names: &[] },
+        Table { title: tx("Save slots"), path: "/Slots", name: &[], cols: &[(tx("Character"), "/Character"), (tx("Red orbs"), "/Red orbs"), (tx("Health"), "/Health"), (tx("Magic"), "/Magic")], only: &[], names: &[] },
         Table {
             title: tx("Items"),
             path: "/Slots",
@@ -945,7 +945,7 @@ pub const SUIKODEN_4: Spec = Spec {
     accent: (50, 120, 170),
     kind: Some(crate::fmt::suikoden4::KIND),
     markers: &["/General/Potch"],
-    subtitle: tx("A PlayStation 2 save, each in a folder of its own. Potch, experience, weapon level and stats of every character, their rune levels, and the items in the bag."),
+    subtitle: tx("A PlayStation 2 save, each in a folder of its own. Potch, experience, weapon level and stats of every character, how many spells of each level they can cast, and the items in the bag."),
     tiles: &[(tx("Potch"), "/General/Potch")],
     sections: &[
         Section { title: tx("General"), rows: &[
@@ -956,7 +956,7 @@ pub const SUIKODEN_4: Spec = Spec {
     tables: &[
         Table { title: tx("Characters"), path: "/Characters", name: &[], cols: &[(tx("Experience"), "/Experience"), (tx("Weapon level"), "/Weapon level"), (tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("Attack"), "/Attack"), (tx("Defense"), "/Defense")], only: &[], names: &[] },
         Table { title: tx("Stats"), path: "/Stats", name: &[], cols: &[(tx("STR"), "/STR"), (tx("SKL"), "/SKL"), (tx("MAG"), "/MAG"), (tx("EVA"), "/EVA"), (tx("PDF"), "/PDF"), (tx("MDF"), "/MDF"), (tx("SPD"), "/SPD"), (tx("LUC"), "/LUC")], only: &[], names: &[] },
-        Table { title: tx("Runes"), path: "/Runes", name: &[], cols: &[(tx("Level 1"), "/Level 1"), (tx("Max level 1"), "/Max level 1"), (tx("Level 2"), "/Level 2"), (tx("Max level 2"), "/Max level 2"), (tx("Level 3"), "/Level 3"), (tx("Max level 3"), "/Max level 3"), (tx("Level 4"), "/Level 4"), (tx("Max level 4"), "/Max level 4")], only: &[], names: &[] },
+        Table { title: tx("Spell uses"), path: "/Runes", name: &[], cols: &[(tx("Level 1"), "/Level 1"), (tx("Max level 1"), "/Max level 1"), (tx("Level 2"), "/Level 2"), (tx("Max level 2"), "/Max level 2"), (tx("Level 3"), "/Level 3"), (tx("Max level 3"), "/Max level 3"), (tx("Level 4"), "/Level 4"), (tx("Max level 4"), "/Max level 4")], only: &[], names: &[] },
         Table { title: tx("Items"), path: "/Items", name: &[], cols: &[(tx("Quantity"), "")], only: &[], names: &[] },
     ],
 };

@@ -207,6 +207,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let name = String::from_utf8_lossy(&d[i..i + len]).into_owned();
         let rest = name.strip_prefix("ammo_").unwrap_or(&name);
         let (kind, _) = rest.rsplit_once('_').unwrap_or((rest, ""));
+        // Exodus has no money: its files still carry the item, with nothing to spend it on.
+        if x == 1 && kind == "money" {
+            continue;
+        }
         let from = i + len;
         // Only up to the next item's name: an item without counts mustn't take the next one's.
         let mut stop = (from + 400).min(d.len());
@@ -236,10 +240,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         _ => "Metro Exodus",
     };
     b.info(&["Game"], game);
-    Ok(b.finish("Metro player save", Checksum::None).with_note(
+    let note = if x == 1 {
+        crate::i18n::tx("The ammunition and crafting materials Artyom carries at the start of this level. \
+         The level's own save (the auto save) keeps the current state.")
+    } else {
         crate::i18n::tx("Military-grade rounds (the metro's money) and the ammunition Artyom carries at the start of this level. \
-         The level's own save (the auto save) keeps the current state."),
-    ))
+         The level's own save (the auto save) keeps the current state.")
+    };
+    Ok(b.finish("Metro player save", Checksum::None).with_note(note))
 }
 
 #[cfg(test)]
@@ -262,6 +270,20 @@ mod tests {
         doc.set("/Inventory/Military-grade rounds (money)", serde_json::Value::from(500)).unwrap();
         let at = data.windows(AMMO.len()).position(|w| w == AMMO).unwrap() + 17;
         assert_eq!(doc.to_bytes().unwrap()[at..at + 2], [0xF4, 1]);
+    }
+
+    #[test]
+    fn exodus_lists_no_money() {
+        let mut data = vec![1, 2, 3, 4];
+        data.extend(b"m3\\01\0ammo_money_0001\0");
+        data.extend(AMMO);
+        data.extend([0, 5, 0, 5, 0, 1, 0]);
+        data.extend(b"ammo_044_fmj_0001\0");
+        data.extend(AMMO);
+        data.extend([0, 6, 0, 6, 0, 60, 0]);
+        data.resize(2000, 0);
+        let doc = parse(&data).unwrap();
+        assert_eq!(doc.view["Inventory"], serde_json::json!({ ".44 rounds": 60 }));
     }
 
     #[test]

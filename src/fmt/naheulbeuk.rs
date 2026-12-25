@@ -211,6 +211,32 @@ fn pack(outer: &[u8], inner: &[u8]) -> Vec<u8> {
     again().unwrap_or_default()
 }
 
+/// Health and astral energy also keep the share of the maximum that is left, right behind the
+/// number. The maximum is not stored: it is what the number and the share gave before the edit.
+fn percents(d: &mut Vec<u8>, before: &[u8]) {
+    // A name is stored with one or two bytes a letter, behind its code and its length.
+    let entry = |code: u8, name: &str, wide: bool| {
+        let letters: Vec<u8> = name.bytes().flat_map(|c| if wide { vec![c, 0] } else { vec![c] }).collect();
+        [&[code, u8::from(wide)][..], &(name.len() as u32).to_le_bytes(), &letters].concat()
+    };
+    for wide in [false, true] {
+        let (value, share) = (entry(23, "m_value", wide), entry(31, "m_currentPercent", wide));
+        let found: Vec<usize> = memchr::memmem::find_iter(before, &share).collect();
+        for at in found {
+            let Some(n) = at.checked_sub(4).filter(|n| before[..*n].ends_with(&value)) else { continue };
+            let p = at + share.len();
+            let (Some(old), Some(new), Some(had)) = (before.get(n..at), d.get(n..at), before.get(p..p + 4)) else { continue };
+            let number = |b: &[u8]| i32::from_le_bytes(b.try_into().unwrap());
+            let (old, new, had) = (number(old), number(new), f32::from_le_bytes(had.try_into().unwrap()));
+            if new != old && old > 0 && had > 0.0 && had <= 1.0 {
+                let most = (f64::from(old) / f64::from(had)).round();
+                let left = (f64::from(new.max(0)) / most).min(1.0) as f32;
+                d[p..p + 4].copy_from_slice(&left.to_le_bytes());
+            }
+        }
+    }
+}
+
 /// Every object with a number, under it.
 fn objects<'v, 'a>(node: &'v Node<'a>, out: &mut HashMap<i32, &'v Node<'a>>) {
     if let Some(id) = node.id {
@@ -303,7 +329,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
         return Err(bad.into());
     }
     b.inside(file, pack);
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish(KIND, Checksum::Against(percents)).with_note(crate::i18n::tx("Close the game first.")))
 }
 
 #[cfg(test)]
@@ -367,6 +393,18 @@ mod tests {
         t.set("/Heroes/1/Stat points", json!(9)).unwrap();
         let back = parse(&t.to_bytes().unwrap()).unwrap();
         assert_eq!((&back.view["Party"]["Gold"], &back.view["Heroes"]["1"]["Stat points"]), (&json!(5000), &json!(9)));
+    }
+
+    #[test]
+    fn the_share_of_health_left_follows() {
+        let name = |code: u8, s: &str| [vec![code], text(s)].concat();
+        let health = |n: i32, share: f32| [name(23, "m_value"), n.to_le_bytes().to_vec(), name(31, "m_currentPercent"), share.to_le_bytes().to_vec()].concat();
+        let before = health(60, 0.75);
+        for (new, share) in [(20, 0.25), (80, 1.0), (500, 1.0), (60, 0.75)] {
+            let mut d = health(new, 0.75);
+            percents(&mut d, &before);
+            assert_eq!(d, health(new, share));
+        }
     }
 
     #[test]

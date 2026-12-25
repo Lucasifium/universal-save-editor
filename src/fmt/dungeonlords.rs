@@ -74,8 +74,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, name) in ATTRIBUTES.iter().enumerate() {
         pair("Attributes", name, at + 59 + 4 * i, 255);
     }
+    // A protection is kept twice as well. The second number is the first with what the gear
+    // adds, so it moves by as much.
     for (i, name) in PROTECTIONS.iter().enumerate() {
-        b.ranged(&["Protection", name], at + 137 + shift + 4 * i, Kind::U16, 0, 255);
+        let own = at + 137 + shift + 4 * i;
+        b.ranged(&["Protection", name], own, Kind::U16, 0, 255);
+        let (is, now) = (le16_or_0(d, own), le16_or_0(d, own + 2));
+        if now >= is {
+            b.mirror_less(&["Protection", name], own + 2, i64::from(is) - i64::from(now));
+        }
     }
     for (name, off) in SKILLS {
         b.ranged(&["Skills", name], at + off + shift, Kind::U16, 0, 100);
@@ -114,6 +121,15 @@ mod tests {
             doc.set("/Attributes/Strength", 200.into()).unwrap();
             let out = doc.to_bytes().unwrap();
             assert_eq!((out[at + 59], out[at + 61], out[at - 20_000 + 59]), (200, 200, 15));
+            // Fire protection of 10, and 25 with the gear: the gear's 15 stay on top.
+            let fire = at + 137 + shift + 4;
+            let mut d = d.clone();
+            (d[fire], d[fire + 2]) = (10, 25);
+            let mut doc = parse(&d).unwrap();
+            doc.set("/Protection/Fire", 40.into()).unwrap();
+            doc.set("/Protection/Magic", 30.into()).unwrap();
+            let out = doc.to_bytes().unwrap();
+            assert_eq!((out[fire], out[fire + 2], out[fire - 4], out[fire - 2]), (40, 55, 30, 30));
         }
         assert!(!looks(&made(7).0));
         assert!(!looks(&made(150).0[..50_000]));

@@ -26,7 +26,7 @@ rows = [
     ["Total earned", "/Crew/Total earned"],
     ["Earned towards the next level", "/Crew/Earned towards the next level"],
     ["Needed for the next level", "/Crew/Needed for the next level"],
-    ["Times downed", "/Crew/Times downed"],
+    ["Times bled out", "/Crew/Times bled out"],
     ["Times in custody", "/Crew/Times in custody"],
 ]
 

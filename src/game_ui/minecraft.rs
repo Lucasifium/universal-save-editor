@@ -635,6 +635,9 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             cx.tile(ui, "Food", &join(p, "foodLevel"), accent);
         }
     });
+    if player == Some("") {
+        ui.weak(tr("In a single-player world the game takes the player from level.dat where that file holds one, not from this file."));
+    }
     if let Some(p) = player {
         player_panel(ui, cx, p);
         slot_panels(ui, cx, accent);

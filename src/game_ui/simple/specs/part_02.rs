@@ -96,7 +96,7 @@ pub(super) const ULTRAKILL: Spec = Spec {
         Section {
             title: "Revolver and shotgun",
             rows: &[
-                ("Piercer", "/rev0"), ("Marksman", "/rev1"), ("Sharpshooter", "/rev2"), ("Slab revolvers", "/revalt"),
+                ("Piercer", "/rev0"), ("Marksman", "/rev2"), ("Sharpshooter", "/rev1"), ("Slab revolvers", "/revalt"),
                 ("Core Eject", "/sho0"), ("Pump Charge", "/sho1"), ("Sawed-On", "/sho2"),
             ],
         },
@@ -387,7 +387,7 @@ pub(super) const MEDIEVAL_DYNASTY: Spec = Spec {
     accent: (170, 130, 70),
     kind: Some("Unreal Engine save (SAVE_Game_C)"),
     markers: &["/DynastyReputation", "/PlayerData"],
-    subtitle: "A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Close the game first.",
+    subtitle: "A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Health, stamina, food and water are kept as fractions, where 1 is 100%. Close the game first.",
     tiles: &[("Reputation", "/DynastyReputation"), ("Tax", "/CurrentTax")],
     sections: &[
         Section {
@@ -525,9 +525,22 @@ pub(super) const OMORI: Spec = Spec {
     accent: (150, 110, 200),
     kind: None,
     markers: &["/party/_stressEnergyCount", "/party/_blackLetters", "/actors/_data/@a"],
-    subtitle: "file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Headspace and Faraway Town, and every snack, toy, weapon and charm you carry. The other world's bag is stored until you go back there.",
+    subtitle: "file<n>.rpgsave in www\\save: Clams, each friend's level, experience, heart and juice in Headspace and Faraway Town, and every snack, toy, weapon and charm you carry. The game works the level out from the experience the next time experience is gained, so raise both. The other world's bag is stored until you go back there.",
     tiles: &[("Clams", "/party/_gold"), ("Steps", "/party/_steps")],
-    sections: &[],
+    // Kept under the number of the friend's class.
+    sections: &[Section {
+        title: "Experience",
+        rows: &[
+            ("OMORI", "/actors/_data/@a/1/_exp/1"),
+            ("AUBREY", "/actors/_data/@a/2/_exp/2"),
+            ("KEL", "/actors/_data/@a/3/_exp/3"),
+            ("HERO", "/actors/_data/@a/4/_exp/4"),
+            ("SUNNY (Faraway Town)", "/actors/_data/@a/8/_exp/6"),
+            ("AUBREY (Faraway Town)", "/actors/_data/@a/9/_exp/7"),
+            ("KEL (Faraway Town)", "/actors/_data/@a/10/_exp/8"),
+            ("HERO (Faraway Town)", "/actors/_data/@a/11/_exp/9"),
+        ],
+    }],
     lists: &[
         List { title: "Snacks, toys and key items", path: "/party/_items", shape: Shape::Map, names: OMORI_ITEMS, max: None },
         List { title: "Weapons", path: "/party/_weapons", shape: Shape::Map, names: OMORI_WEAPONS, max: None },
@@ -634,7 +647,7 @@ pub(super) const MOONLIGHTER: Spec = Spec {
         title: "Will and the shop",
         rows: &[
             ("Gold", "/gameSlot/willGold"), ("Days passed", "/gameSlot/daysPassed"), ("Money invested with the banker", "/gameSlot/bankerSaveInfo/moneyInvested"),
-            ("Cultures defeated", "/gameSlot/culturesDefeated"), ("Equipped weapon set", "/gameSlot/equippedWeaponSet"),
+            ("Cultures defeated (a sum of flags)", "/gameSlot/culturesDefeated"), ("Equipped weapon set", "/gameSlot/equippedWeaponSet"),
         ],
     }],
     lists: &[],
@@ -700,9 +713,10 @@ pub(super) const WASTELAND2: Spec = Spec {
         cols: &[
             ("Level", "/level"), ("XP", "/xp"), ("Health", "/curHp"), ("Attribute points", "/availableAttributePoints"),
             ("Skill points", "/availableSkillPoints"), ("Trait points", "/availableTraitPoints"), ("Kills", "/noOfKills"),
-            ("Coordination", "/attributes/pair/0/value"), ("Luck", "/attributes/pair/1/value"), ("Awareness", "/attributes/pair/2/value"),
-            ("Strength", "/attributes/pair/3/value"), ("Speed", "/attributes/pair/4/value"), ("Intelligence", "/attributes/pair/5/value"),
-            ("Charisma", "/attributes/pair/6/value"),
+            ("Coordination", "/attributes/pair/=?key=coordination/value"), ("Luck", "/attributes/pair/=?key=luck/value"),
+            ("Awareness", "/attributes/pair/=?key=awareness/value"), ("Strength", "/attributes/pair/=?key=strength/value"),
+            ("Speed", "/attributes/pair/=?key=speed/value"), ("Intelligence", "/attributes/pair/=?key=intelligence/value"),
+            ("Charisma", "/attributes/pair/=?key=charisma/value"),
         ],
         names: &[],
     }],
@@ -1241,7 +1255,8 @@ pub(super) const DRAKENSANG: Spec = Spec {
         only: &[],
         cols: &[
             ("Party slot", "/PartySlotId"), ("Level", "/Stufe"), ("AP earned", "/XP"), ("Spendable AP", "/UpgradeXP"),
-            ("Life", "/LE"), ("Endurance", "/AU"), ("Astral energy", "/AE"),
+            // What the hero has left; the most of each (LEmax, AUmax, AEmax) is another column of the row.
+            ("Life now", "/LE"), ("Endurance now", "/AU"), ("Astral energy now", "/AE"),
             ("Courage", "/MU"), ("Cleverness", "/KL"), ("Intuition", "/IN"), ("Charisma", "/CH"),
             ("Dexterity", "/FF"), ("Agility", "/GE"), ("Constitution", "/KO"), ("Strength", "/KK"),
             ("Crossbows", "/TaArmbrust"), ("Daggers", "/TaDolche"), ("Fencing weapons", "/TaFechtwaffen"), ("Blunt weapons", "/TaHiebwaffen"), ("Sabers", "/TaSaebel"), ("Swords", "/TaSchwerter"), ("Spears", "/TaSpeere"), ("Staves", "/TaStaebe"), ("Two-handed blunt weapons", "/TaZwHiebwaffen"), ("Two-handed swords", "/TaZwSchwerter"), ("Brawling", "/TaRaufen"), ("Bows", "/TaBogen"), ("Throwing weapons", "/TaWurfwaffen"), ("Sneak", "/TaSchleichen"), ("Self-control", "/TaSelbstbeherrschung"), ("Perception", "/TaSinnenschaerfe"), ("Pickpocket", "/TaTaschendiebstahl"), ("Dwarfnose", "/TaZwergennase"), ("Set traps", "/TaFallenstellen"), ("Plant lore", "/TaPflanzenkunde"), ("Animal lore", "/TaTierkunde"), ("Survival", "/TaWildnisleben"), ("Arcane lore", "/TaMagiekunde"), ("Treat wounds", "/TaHeilkundeWunden"), ("Treat poison", "/TaHeilkundeGift"), ("Streetwise", "/TaGassenwissen"), ("Alchemy", "/TaAlchimie"), ("Bowmaking", "/TaBogenbau"), ("Blacksmithing", "/TaSchmieden"), ("Disarm traps", "/TaFallenEntschaerfen"), ("Pick locks", "/TaSchloesser"), ("Haggle", "/TaFeilschen"), ("Etiquette", "/TaEtikette"), ("Intimidate", "/TaEinschuechtern"), ("Seduce", "/TaBetoeren"), ("Fast talk", "/TaUeberreden"), ("Human nature", "/TaMenschenkenntnis"),
@@ -1417,9 +1432,9 @@ pub(super) const FABLE: Spec = Spec {
     accent: (170, 130, 60),
     kind: Some(crate::fmt::fable::KIND),
     markers: &["/Hero/Gold"],
-    subtitle: "AutoSave or a Manual - Save file in Documents\\My Games\\Fable\\Saves\\<hero name>. Morality runs from evil (negative) to good (positive); the game keeps it within its own limits. Age changes how old the hero looks.",
+    subtitle: "AutoSave or a Manual - Save file in Documents\\My Games\\Fable\\Saves\\<hero name>. Morality runs from evil (negative) to good (positive); the game keeps it within its own limits. Age changes how old the hero looks. Renown is the renown earned, which the renown level follows: change both together.",
     tiles: &[("Gold", "/Hero/Gold"), ("Morality", "/Hero/Morality"), ("Renown level", "/Hero/Renown level")],
-    sections: &[Section { title: "Hero", rows: &[("Gold", "/Hero/Gold"), ("Morality", "/Hero/Morality"), ("Renown level", "/Hero/Renown level"), ("Age", "/Hero/Age")] }, Section { title: "Experience", rows: &[("General experience", "/Hero/General experience"), ("Strength experience", "/Hero/Strength experience"), ("Skill experience", "/Hero/Skill experience"), ("Will experience", "/Hero/Will experience")] }],
+    sections: &[Section { title: "Hero", rows: &[("Gold", "/Hero/Gold"), ("Morality", "/Hero/Morality"), ("Renown level", "/Hero/Renown level"), ("Renown", "/Hero/Renown"), ("Age", "/Hero/Age")] }, Section { title: "Experience", rows: &[("General experience", "/Hero/General experience"), ("Strength experience", "/Hero/Strength experience"), ("Skill experience", "/Hero/Skill experience"), ("Will experience", "/Hero/Will experience")] }],
     lists: &[],
     tables: &[],
 };

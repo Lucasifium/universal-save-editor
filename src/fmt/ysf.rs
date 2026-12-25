@@ -130,6 +130,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.mirror(&["Adol", "Level"], 0x298);
     b.ranged(&["Adol", "Max HP"], 0x38, Kind::U32, 1, 99_999);
     b.mirror(&["Adol", "Max HP"], 0x40);
+    // The header's whole numbers are for the load menu; the game plays on with the decimals in the second block
+    // (HP, then the most), just before its own gold and level.
+    b.mirror_as(&["Adol", "Max HP"], 0x264, Kind::F32Int);
+    b.mirror_as(&["Adol", "Max HP"], 0x268, Kind::F32Int);
     b.ranged(&["Adol", "Experience"], 0x48, Kind::U32, 0, 99_999_999);
     b.ranged(&["Adol", "Gold"], 0x4C, Kind::U32, 0, 99_999_999);
     b.mirror(&["Adol", "Gold"], 0x294);
@@ -177,12 +181,15 @@ mod tests {
         assert_eq!(doc.view.pointer("/Adol/Gold").unwrap(), 7817);
         doc.set("/Adol/Gold", 5_000_000.into()).unwrap();
         doc.set("/Adol/Level", 40.into()).unwrap();
+        doc.set("/Adol/Max HP", 500.into()).unwrap();
         doc.set("/Difficulty/Change to", "Inferno".into()).unwrap();
         let out = doc.to_bytes().unwrap();
         let p = unpack(&out).unwrap();
         assert_eq!(le32(&p, 0x4C), 5_000_000);
         assert_eq!(le32(&p, 0x294), 5_000_000);
         assert_eq!(le32(&p, 0x298), 40);
+        assert_eq!((le32(&p, 0x38), le32(&p, 0x40)), (500, 500));
+        assert_eq!((f32::from_bits(le32(&p, 0x264)), f32::from_bits(le32(&p, 0x268))), (500.0, 500.0));
         assert_eq!(current_level(&p), Some(5));
         assert_eq!(parse(&out).unwrap().view.pointer("/Difficulty/Now").unwrap(), "Inferno");
     }

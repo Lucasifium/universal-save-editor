@@ -55,7 +55,7 @@ mod tests {
         assert!(looks(&file));
         let mut doc = parse(&file).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), file);
-        doc.set("/2P Records/Mario/TKOs", 42.into()).unwrap();
+        doc.set("/2P Records/Mario/Self-destructs", 42.into()).unwrap();
         let out = swap32(&doc.to_bytes().unwrap());
         assert_eq!(u16::from_be_bytes([out[0x26], out[0x27]]), 42);
         assert!(valid(&out));

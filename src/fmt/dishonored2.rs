@@ -335,6 +335,9 @@ fn map_name(p: &[u8]) -> Option<String> {
 /// 5-byte link to the next entry).
 const INV: &[u8] = b"SCHK\x1d\x01\x00\x0b\x00";
 const ENTRY: usize = 27;
+/// Where, from an entry's count, the flag is that is set on every item the player has had. No item
+/// with a count is without it, so an item given for the first time gets it too.
+const HAD: usize = 16;
 
 /// An item's id is a hash of the path of its `.inventoryitem` file (`h * 31 + byte`, mod 2^32),
 /// such as `components/equipment/ammo/bolt_regular.inventoryitem` for the crossbow bolts.
@@ -371,7 +374,7 @@ fn inventory(p: &[u8]) -> Vec<(&'static str, usize, u32)> {
             let e = st + ENTRY * i;
             let (Some(id), Some(count), Some(max)) = (u32_at(e), u32_at(e + 4), u32_at(e + 8)) else { continue };
             if let Some(&(_, name)) = ITEMS.iter().find(|(x, _)| *x == id) {
-                if count <= max && max <= 100_000 && !out.iter().any(|(n, ..)| *n == name) {
+                if e + ENTRY - 5 <= p.len() && count <= max && max <= 100_000 && !out.iter().any(|(n, ..)| *n == name) {
                     out.push((name, e + 4, max));
                 }
             }
@@ -420,6 +423,9 @@ impl Backend for B {
                 l => {
                     let at = self.0.items.get(l - 1).ok_or("Not editable")?.0;
                     p[at..at + 4].copy_from_slice(&(n as u32).to_le_bytes());
+                    if n > 0 && p[at + HAD] == 0 {
+                        p[at + HAD] = 1;
+                    }
                 }
             }
         }
@@ -609,6 +615,19 @@ mod tests {
         let back = parse(&doc.to_bytes().unwrap()).unwrap();
         assert_eq!(back.view.pointer("/Inventory/Runes").unwrap(), 50);
         assert_eq!(back.view.pointer("/Crafting/Raw Whalebone").unwrap(), 999);
+    }
+
+    #[test]
+    fn an_item_never_had_is_marked_as_had() {
+        let mut p = plain();
+        let bolts = crate::fmt::find_bytes(&p, &0x2702_011au32.to_le_bytes()).unwrap();
+        // None, and never had.
+        p[bolts + 4..bolts + 8].fill(0);
+        p[bolts + 20..bolts + 22].fill(0);
+        let mut doc = parse(&encode(&p)).unwrap();
+        doc.set("/Inventory/Crossbow bolts", Value::from(3)).unwrap();
+        let out = decode(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!((out[bolts + 4], out[bolts + 20], out[bolts + 21]), (3, 1, 0));
     }
 
     #[test]

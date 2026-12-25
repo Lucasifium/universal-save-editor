@@ -10,7 +10,7 @@ mod borderlands;
 mod cult;
 mod catalog;
 mod cuphead;
-mod balatro;
+pub(crate) mod balatro;
 mod brotato;
 mod inscryption;
 mod noita;

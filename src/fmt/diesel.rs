@@ -216,7 +216,7 @@ fn payday(d: &[u8], root: &Node) -> Option<TreeDoc> {
         }
     }
     let stats = root.get(&["StatisticsManager"]);
-    for (key, name) in [("bleed_out", tx("Times downed")), ("death", tx("Times in custody"))] {
+    for (key, name) in [("bleed_out", tx("Times bled out")), ("death", tx("Times in custody"))] {
         count(&mut b, &["Crew", name], stats.and_then(|s| s.get(&["downed", key])), MOST_COUNT);
     }
     for (key, row) in stats.and_then(|s| s.get(&["killed_by_weapon"])).map_or(&[][..], Node::rows) {

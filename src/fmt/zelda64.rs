@@ -181,6 +181,18 @@ fn fix(d: &mut Vec<u8>, touched: &[usize]) {
                 _ => 0x3d,
             };
         }
+        // Beside the item on each C button the game keeps the inventory slot it came from, and
+        // writes there when the item changes (a bottle that is emptied).
+        for c in 0..3 {
+            if has(0x89 + c) {
+                let item = d[b + 0x89 + c];
+                if item == 0xff {
+                    d[b + 0x8c + c] = 0xff;
+                } else if let Some(slot) = (0..24).find(|&i| d[b + 0x94 + i] == item) {
+                    d[b + 0x8c + c] = slot as u8;
+                }
+            }
+        }
         let sum = sum_of(d, b).to_be_bytes();
         d[b + 0x1372..b + 0x1374].copy_from_slice(&sum);
         let (from, to) = (b + 0x20, b + 0x1374);
@@ -227,6 +239,24 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(from_gci(&out, 0x6044).unwrap()[0x54..0x56], 99u16.to_be_bytes());
         assert_eq!(out.len(), g.len());
+    }
+
+    /// An item put on a C button comes with the inventory slot it lies in.
+    #[test]
+    fn a_c_button_names_its_slot() {
+        let mut d = sample();
+        d[0x94..0xac].fill(0xff);
+        d[0x94 + 18] = 21;
+        fix(&mut d, &[0x50]);
+        let mut doc = parse(&d).unwrap();
+        doc.set("/File 1/Inventory/Equipment/C-Left", "Red Potion".into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((out[0x89], out[0x8c]), (21, 18));
+        assert!(file_ok(&out, 0));
+        let mut doc = parse(&out).unwrap();
+        doc.set("/File 1/Inventory/Equipment/C-Left", "-".into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((out[0x89], out[0x8c]), (0xff, 0xff));
     }
 
     /// `SAVE_SAMPLES=<dir>`: fixing up a real save leaves it exactly as the game wrote it.

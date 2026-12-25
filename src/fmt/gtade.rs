@@ -760,6 +760,10 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             ] {
                 b.ranged(&["Body", name], s.stat(id), if id < 120 { Kind::F32Int } else { Kind::I32 }, 0, hi);
             }
+            // "Respect" (statistic 68) is one part of the total, statistic 64, which the game works
+            // out from it (four tenths of it) and from the clothes, girlfriend and other parts.
+            let total = f32::from_bits(u32_at(d, s.stat(64))?);
+            b.info(&["Body", "Total respect"], format!("{total:.0}"));
             for (name, id) in [
                 ("Driving skill", 160),
                 ("Flying skill", 223),

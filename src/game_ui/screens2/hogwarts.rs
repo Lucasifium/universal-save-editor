@@ -38,6 +38,6 @@ pub fn hogwarts(ui: &mut Ui, cx: &mut GameCtx) {
             ("Pronouns".into(), format!("{c}/CharacterPronoun")),
             ("Intro finished".into(), "/bCompletedIntro".into()),
         ]);
-        ui.weak(tr("Level and difficulty here are what the load screen shows. Gold, experience, talent points and the inventory are kept in the game's compressed database inside this save, which can't be edited yet."));
+        ui.weak(tr("Name, house, voice, pronouns, level and difficulty here are what the load screen shows. The game keeps its own copies of them, and gold, experience, talent points and the inventory, in the compressed database inside this save, which can't be edited yet."));
     });
 }

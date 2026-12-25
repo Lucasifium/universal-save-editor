@@ -101,9 +101,9 @@ pub const WARIO1: Spec = Spec {
     subtitle: "An emulator's save file. Every slot in use has its own panel, and its own column in the lists.",
     tiles: &[],
     sections: &[
-        Section { title: "Slot 1", rows: &[("Progression", "/Status/Progression/Slot 1"), ("Current course", "/Status/Current course/Slot 1"), ("Lives", "/Status/Lives/Slot 1"), ("Hearts", "/Status/Hearts/Slot 1"), ("Power-up", "/Status/Power-up/Slot 1"), ("Checkpoint course", "/Status/Checkpoint course/Slot 1")] },
-        Section { title: "Slot 2", rows: &[("Progression", "/Status/Progression/Slot 2"), ("Current course", "/Status/Current course/Slot 2"), ("Lives", "/Status/Lives/Slot 2"), ("Hearts", "/Status/Hearts/Slot 2"), ("Power-up", "/Status/Power-up/Slot 2"), ("Checkpoint course", "/Status/Checkpoint course/Slot 2")] },
-        Section { title: "Slot 3", rows: &[("Progression", "/Status/Progression/Slot 3"), ("Current course", "/Status/Current course/Slot 3"), ("Lives", "/Status/Lives/Slot 3"), ("Hearts", "/Status/Hearts/Slot 3"), ("Power-up", "/Status/Power-up/Slot 3"), ("Checkpoint course", "/Status/Checkpoint course/Slot 3")] },
+        Section { title: "Slot 1", rows: &[("Progression", "/Status/Progression/Slot 1"), ("Current course", "/Status/Current course/Slot 1"), ("Lives", "/Status/Lives/Slot 1"), ("Hearts", "/Status/Hearts/Slot 1"), ("Power-up", "/Status/Power-up/Slot 1"), ("Checkpoint", "/Status/Checkpoint/Slot 1"), ("Checkpoint course", "/Status/Checkpoint course/Slot 1")] },
+        Section { title: "Slot 2", rows: &[("Progression", "/Status/Progression/Slot 2"), ("Current course", "/Status/Current course/Slot 2"), ("Lives", "/Status/Lives/Slot 2"), ("Hearts", "/Status/Hearts/Slot 2"), ("Power-up", "/Status/Power-up/Slot 2"), ("Checkpoint", "/Status/Checkpoint/Slot 2"), ("Checkpoint course", "/Status/Checkpoint course/Slot 2")] },
+        Section { title: "Slot 3", rows: &[("Progression", "/Status/Progression/Slot 3"), ("Current course", "/Status/Current course/Slot 3"), ("Lives", "/Status/Lives/Slot 3"), ("Hearts", "/Status/Hearts/Slot 3"), ("Power-up", "/Status/Power-up/Slot 3"), ("Checkpoint", "/Status/Checkpoint/Slot 3"), ("Checkpoint course", "/Status/Checkpoint course/Slot 3")] },
     ],
     lists: &[],
     tables: &[
@@ -635,7 +635,7 @@ pub const SHINING_FORCE3: Spec = Spec {
     ],
     lists: &[],
     tables: &[
-        Table { title: "Party", path: "/Party", name: &[], only: &[], names: &[], cols: &[("Level", "/Level"), ("Experience", "/Experience"), ("HP", "/HP"), ("Highest HP", "/Highest HP"), ("MP", "/MP"), ("Highest MP", "/Highest MP"), ("Attack", "/Attack"), ("Defense", "/Defense"), ("Agility", "/Agility"), ("Speed", "/Speed"), ("Luck", "/Luck"), ("Move", "/Move")] },
+        Table { title: "Party", path: "/Party", name: &[], only: &[], names: &[], cols: &[("Level", "/Level"), ("Experience", "/Experience"), ("HP", "/HP"), ("Highest HP", "/Highest HP"), ("MP", "/MP"), ("Highest MP", "/Highest MP"), ("Attack", "/Attack"), ("Defense", "/Defense"), ("Agility", "/Agility"), ("Luck", "/Luck"), ("Move", "/Move")] },
         Table { title: "Careers", path: "/Careers", name: &[], only: &[], names: &[], cols: &[("Class", "/Class"), ("Kills", "/Kills"), ("Losses", "/Losses")] },
         Table { title: "Gear", path: "/Gear", name: &[], only: &[], names: &[], cols: &[("Weapon", "/Weapon"), ("Accessory", "/Accessory"), ("Item 1", "/Item 1"), ("Item 2", "/Item 2"), ("Item 3", "/Item 3"), ("Item 4", "/Item 4")] },
         Table { title: "Spells", path: "/Spells", name: &[], only: &[], names: &[], cols: &[("Spell 1", "/Spell 1"), ("Level 1", "/Level 1"), ("Spell 2", "/Spell 2"), ("Level 2", "/Level 2"), ("Spell 3", "/Spell 3"), ("Level 3", "/Level 3"), ("Spell 4", "/Spell 4"), ("Level 4", "/Level 4")] },

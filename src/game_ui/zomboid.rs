@@ -46,7 +46,13 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let job = cx.text(&join(&base, "Job")).unwrap_or_default();
     hero(ui, ACCENT, who, &super::words(&job), |ui| {
         for name in [tx("Hours survived"), tx("Zombie kills"), tx("Survivor kills")] {
-            cx.tile(ui, name, &join(&base, name), ACCENT);
+            let (at, before) = (join(&base, name), cx.edits.len());
+            let was = cx.num(&at);
+            cx.tile(ui, name, &at, ACCENT);
+            let now = cx.edits.get(before).filter(|(p, _)| *p == at).and_then(|(_, v)| v.as_f64());
+            if let (true, Some(was), Some(now)) = (name == "Hours survived", was, now) {
+                move_infection(cx, who, was, now);
+            }
         }
     });
     let heal = healing(cx, who);
@@ -65,6 +71,21 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, "Traits", |ui| trait_ticks(ui, cx, who));
 }
 
+/// The infection starts at a time on the same clock as the hours survived, so it moves along with them and stays as
+/// far gone as it was. Counted from the file's two times, as a number is typed digit by digit: on the way from 87 to
+/// 187 the hours are 1, which would leave the start at 0. A start changed by hand stays as it is.
+fn move_infection(cx: &mut GameCtx, who: &str, was: f64, now: f64) {
+    const MOST: f64 = 999_999.0; // cap: what the file's reader takes for both times
+    let began = join(&join("/Infection", who), "Began at (hours, -1 for never)");
+    let file = |p: &str| cx.baseline.pointer(p).and_then(Value::as_f64);
+    let (Some(hours), Some(start), Some(t)) = (file(&join(&join("/Characters", who), "Hours survived")), file(&began), cx.num(&began)) else { return };
+    let at = |h: f64| if h == hours { start } else { (start + h - hours).clamp(0.0, MOST) };
+    // The start is a 32-bit float, so it comes back a little rounded.
+    if start >= 0.0 && (0.0..=MOST).contains(&now) && (t - at(was)).abs() < 0.1 {
+        cx.set(&began, at(now).into());
+    }
+}
+
 fn needs(ui: &mut Ui, cx: &mut GameCtx, who: &str) {
     panel(ui, "Needs", |ui| {
         let base = join("/Needs", who);
@@ -76,10 +97,23 @@ fn needs(ui: &mut Ui, cx: &mut GameCtx, who: &str) {
         ui.add_space(6.0);
         ui.label(RichText::new(tr("Condition")).strong());
         let base = join("/Condition", who);
-        columns(ui, 330.0, CONDITION.len(), |ui, i| {
+        // While the zombie infection runs, the game works its level out again from the hours survived: those since it
+        // began over how long it lasts. So the two times are offered then, in place of a level that wouldn't hold.
+        let times = join("/Infection", who);
+        let began = join(&times, "Began at (hours, -1 for never)");
+        let running = cx.num(&began).is_some_and(|t| t >= 0.0);
+        let shown: Vec<&(&str, f64)> = CONDITION.iter().filter(|c| !(running && c.0 == "Zombie infection")).collect();
+        columns(ui, 330.0, shown.len(), |ui, i| {
             // cap: 1 or 100, the top of the game's own range for each condition.
-            cx.capped_attribute(ui, CONDITION[i].0, &join(&base, CONDITION[i].0), CONDITION[i].1, ACCENT);
+            cx.capped_attribute(ui, shown[i].0, &join(&base, shown[i].0), shown[i].1, ACCENT);
         });
+        if running {
+            ui.add_space(6.0);
+            let level = cx.num(&join(&base, "Zombie infection")).unwrap_or_default();
+            ui.label(trf("Zombie infection: {0}%", &[&format!("{level:.0}")]));
+            cx.value_grid(ui, ("zomboid_infection", who), &[(tx("Began at (hours, -1 for never)"), began, 80.0), (tx("Lasts (hours, -1 for never)"), join(&times, "Lasts (hours, -1 for never)"), 80.0)]);
+            ui.weak(tr("The game works the infection's level out from these two: the hours survived since it began, out of how long it lasts. A later start or a longer time slows it down, and Heal fully ends it. Changing the hours survived above moves the start along with them."));
+        }
         ui.add_space(6.0);
         cx.value_grid(ui, ("zomboid_state", who), &[(tx("Dead"), join(&join("/Characters", who), "Dead"), 60.0), (tx("Body temperature"), join(&base, "Temperature"), 80.0), (tx("Weight (kg)"), join(&join("/Characters", who), "Weight (kg)"), 80.0)]);
         ui.weak(tr("To bring a dead character back, turn Dead off and use Heal fully."));
@@ -283,4 +317,55 @@ fn time_of(mark: &str) -> Option<&'static str> {
         "Stitched" => "Stitch time",
         _ => return None,
     })
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use serde_json::json;
+
+    const HOURS: &str = "/Characters/Olin/Hours survived";
+    const BEGAN: &str = "/Infection/Olin/Began at (hours, -1 for never)";
+
+    /// Types these numbers over the hours, one after the other, and gives the start after each.
+    fn typed(file: &Value, root: &mut Value, hours: &[f64]) -> Vec<f64> {
+        let one = |now: &f64| {
+            let was = root.pointer(HOURS).and_then(Value::as_f64).unwrap();
+            *root.pointer_mut(HOURS).unwrap() = json!(now);
+            let mut cx = GameCtx { root, baseline: file, tree: None, edits: vec![], archive: None, open_entry: None };
+            move_infection(&mut cx, "Olin", was, *now);
+            for (p, v) in cx.edits {
+                // The save holds it as a 32-bit float.
+                *root.pointer_mut(&p).unwrap() = json!(v.as_f64().unwrap() as f32);
+            }
+            root.pointer(BEGAN).and_then(Value::as_f64).unwrap()
+        };
+        hours.iter().map(one).collect()
+    }
+
+    fn file(began: f64) -> Value {
+        json!({"Characters": {"Olin": {"Hours survived": 87.0}}, "Infection": {"Olin": {"Began at (hours, -1 for never)": began}}})
+    }
+
+    #[test]
+    fn the_infection_moves_along_with_typed_hours() {
+        let file = file(61.95);
+        let mut root = file.clone();
+        let near = |got: Vec<f64>, want: &[f64]| assert!(got.len() == want.len() && got.iter().zip(want).all(|(a, b)| (a - b).abs() < 0.01), "{got:?}");
+        near(typed(&file, &mut root, &[1.0, 18.0, 187.0]), &[0.0, 0.0, 161.95]);
+        near(typed(&file, &mut root, &[9.0, 90.0]), &[0.0, 64.95]);
+        near(typed(&file, &mut root, &[0.0, 87.0, 88.0]), &[0.0, 61.95, 62.95]);
+        // Hours the save can't hold change nothing.
+        near(typed(&file, &mut root, &[1_000_000.0]), &[62.95]);
+    }
+
+    #[test]
+    fn a_start_set_by_hand_stays() {
+        let sick = file(61.95);
+        let mut root = sick.clone();
+        *root.pointer_mut(BEGAN).unwrap() = json!(-1);
+        assert_eq!(typed(&sick, &mut root, &[1.0, 187.0]), [-1.0, -1.0], "healed");
+        let well = file(-1.0);
+        assert_eq!(typed(&well, &mut well.clone(), &[1.0, 187.0]), [-1.0, -1.0], "never infected");
+    }
 }

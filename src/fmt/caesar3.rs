@@ -98,12 +98,16 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     b.info(&["City", "Year"], year);
     b.info(&["City", "Population"], int(36));
     b.field(&["City", "Treasury"], HALF + 12, Kind::I32);
-    for (name, o, lo, hi) in [("Tax rate", 8, 0, 25), ("Wages", 10_948, 0, 99), ("City mood", 16, 0, 100), ("City health", 24, 0, 100)] {
+    // The mood is the average of the houses' own, taken again twice a month.
+    b.info(&["City", "City mood"], int(16));
+    for (name, o, lo, hi) in [("Tax rate", 8, 0, 25), ("Wages", 10_948, 0, 99), ("City health", 24, 0, 100)] {
         b.ranged(&["City", name], HALF + o, Kind::I32, lo, hi);
     }
     b.mirror(&["City", "City health"], HALF + 20);
     b.info(&["City", "Wages paid by Rome"], int(10_952));
-    for (name, o) in [("Culture", 16_776), ("Prosperity", 16_780), ("Peace", 16_784), ("Favor", 16_788)] {
+    // Culture is counted afresh every month from what the city's buildings cover; the other three move from where they stand.
+    b.info(&["Ratings", "Culture"], int(16_776));
+    for (name, o) in [("Prosperity", 16_780), ("Peace", 16_784), ("Favor", 16_788)] {
         b.ranged(&["Ratings", name], HALF + o, Kind::I32, 0, 100);
     }
     for (i, god) in GODS.iter().enumerate() {
@@ -115,7 +119,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     if let Some(rank) = usize::try_from(int(17_100)).ok().and_then(|r| RANKS.get(r)) {
         b.info(&["Governor", "Rank"], *rank);
     }
-    Some(b.finish(KIND, Checksum::None))
+    Some(b.finish(KIND, Checksum::None).with_note(crate::i18n::tr("At every New Year the game limits prosperity to what the city's houses allow.")))
 }
 
 // ---------------------------------------------------------------- PKWARE DCL
@@ -240,6 +244,8 @@ mod tests {
         t.set("/City/Treasury", Value::from(50_000)).unwrap();
         t.set("/Gods/Mars", Value::from(100)).unwrap();
         assert!(t.set("/Ratings/Peace", Value::from(101)).is_err());
+        assert_eq!(t.view.pointer("/City/City mood"), Some(&Value::from(60)));
+        assert!(t.editable.get("/City/City mood").is_none() && t.editable.get("/Ratings/Culture").is_none());
         let back = parse(&t.to_bytes().unwrap()).unwrap();
         assert_eq!(back.view.pointer("/City/Treasury"), Some(&Value::from(50_000)));
         assert_eq!(back.view.pointer("/Gods/Mars"), Some(&Value::from(100)));

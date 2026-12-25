@@ -139,6 +139,16 @@ fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
     // An empty result is reported as a save that could not be written.
     let Some(save) = open(outer) else { return vec![] };
     let mut out = outer.to_vec();
+    // Grenades are a weapon held only while there is at least one: the first one added needs
+    // its weapon bit, or the game will not let it be chosen.
+    let mut inner = inner.to_vec();
+    for (i, ..) in &IN_HAND[..2] {
+        let at = LOADED + 4 * i;
+        if inner[at..at + 4] != save.client.1[at..at + 4] && inner[at..at + 4] != [0; 4] {
+            inner[OWNED + i / 8] |= 1 << (i % 8);
+        }
+    }
+    let inner = &inner[..];
     let mut body = save.entity.1.clone();
     body[ENTITY_HEALTH..ENTITY_HEALTH + 4].copy_from_slice(&inner[HEALTH..HEALTH + 4]);
     // The player's record is the later one, so the place of the entity still holds after it.
@@ -219,7 +229,10 @@ mod tests {
         doc.set("/Player/Health", 100.into()).unwrap();
         doc.set("/Ammo/9 mm rounds", 300.into()).unwrap();
         doc.set("/Weapons/Tesla gun/Owned", true.into()).unwrap();
+        doc.set("/Ammo/Pineapple grenades", 5.into()).unwrap();
         let out = doc.to_bytes().unwrap();
+        // The first pineapple grenade brings its weapon bit; the stick grenades were not touched.
+        assert_eq!(size_at(&open(&out).unwrap().client.1, OWNED), Some(0x1e | 1 << 10 | 1 << 14));
         assert!(out.ends_with(b"the rest"));
         assert_eq!(parse(&out).unwrap().view, doc.view);
         assert_eq!(size_at(&open(&out).unwrap().entity.1, ENTITY_HEALTH), Some(100));

@@ -165,7 +165,7 @@ fn wands(ui: &mut Ui, cx: &mut GameCtx, quick: &str) {
         } else {
             spells(ui, cx, "noita_wand_spells", &cards, true);
         }
-        ui.weak(tr("Keep the capacity at least as high as the last slot in use. A spell set to always cast goes off with every shot."));
+        ui.weak(tr("Keep the capacity at least as high as the last slot in use. A spell set to always cast goes off with every shot and uses up one of these slots: the game shows the capacity without them."));
     });
 }
 
@@ -195,6 +195,7 @@ fn flasks(ui: &mut Ui, cx: &mut GameCtx, quick: &str) {
     if list.is_empty() {
         return;
     }
+    let before = cx.edits.len();
     panel(ui, "Flasks and pouches", |ui| {
         egui::Grid::new("noita_flasks").num_columns(3).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
             widgets::header_row(ui, "noita_flasks", [tr("Container"), tr("Material"), tr("Amount")]);
@@ -220,6 +221,26 @@ fn flasks(ui: &mut Ui, cx: &mut GameCtx, quick: &str) {
         });
         ui.weak(tr("A full flask or pouch holds 1000."));
     });
+    keep_tally(cx, before);
+}
+
+/// A container also keeps how much it holds in all: it moves with the amounts changed from
+/// `from` on in the edits.
+fn keep_tally(cx: &mut GameCtx, from: usize) {
+    let mut tallies: Vec<(String, i64)> = vec![];
+    for (ptr, v) in &cx.edits[from..] {
+        let Some((entity, _)) = ptr.split_once("/MaterialInventoryComponent/").filter(|_| ptr.ends_with("/@count")) else { continue };
+        let at = format!("{entity}/MaterialSuckerComponent/@mAmountUsed");
+        let (Some(had), Some(was), Some(now)) = (cx.int(&at), cx.int(ptr), v.as_i64().or_else(|| v.as_str().and_then(|s| s.parse().ok()))) else { continue };
+        match tallies.iter_mut().find(|t| t.0 == at) {
+            Some(t) => t.1 = t.1.saturating_add(now.saturating_sub(was)),
+            None => tallies.push((at, had.saturating_add(now.saturating_sub(was)))),
+        }
+    }
+    for (at, total) in tallies {
+        let text = cx.get(&at).is_some_and(Value::is_string);
+        cx.set(&at, if text { Value::from(total.to_string()) } else { Value::from(total) });
+    }
 }
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
@@ -305,6 +326,15 @@ mod tests {
             }
         }
         assert!(SPELLS.iter().all(|s| (s.kind as usize) < KINDS.len()));
+    }
+
+    #[test]
+    fn a_containers_tally_follows_its_amount() {
+        let root = json!({"Entity": {"MaterialInventoryComponent": {"count_per_material_type": {"Material": {"@count": 780}}}, "MaterialSuckerComponent": {"@mAmountUsed": 780}}});
+        let mut cx = GameCtx { root: &root, baseline: &root, tree: None, edits: vec![], archive: None, open_entry: None };
+        cx.set("/Entity/MaterialInventoryComponent/count_per_material_type/Material/@count", json!(100));
+        keep_tally(&mut cx, 0);
+        assert_eq!(cx.edits[1], ("/Entity/MaterialSuckerComponent/@mAmountUsed".to_string(), json!(100)));
     }
 
     #[test]

@@ -60,6 +60,23 @@ impl Places {
     }
 }
 
+/// Ys VI keeps the most HP twice in the second block: a base at 0x284, and at 0x254 the one in use, which is the
+/// base times what the equipment gives (0x1B8: 1.0, 1.1 or 1.6). After a change the base is set to match, so the
+/// game arrives at the same number when it works the product out again.
+fn settle_base(p: &mut [u8]) {
+    let at = |p: &[u8], at: usize| f32::from_bits(le32(p, at));
+    let (times, most, base) = (at(p, 0x1B8), at(p, 0x254), at(p, 0x284));
+    if !(times.is_finite() && times > 0.0 && base > 0.0 && most > 0.0) || (base * times - most).abs() < 0.05 {
+        return;
+    }
+    // The smallest base that doesn't fall short once multiplied.
+    let mut base = most / times;
+    while base * times < most {
+        base = f32::from_bits(base.to_bits() + 1);
+    }
+    put32(p, 0x284, base.to_bits());
+}
+
 fn note() -> String {
     tx("Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten.").to_string()
 }
@@ -79,7 +96,12 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         b.info(&["Save", "Date"], text(&p, 0x60, 11));
         b.info(&["Save", "Time"], text(&p, 0x6B, 9));
         b.info(&["Save", "Place"], text(&p, 0x74, 0x30));
-        return Some(b.finish(KIND_VI, Checksum::Repack(|p| VI.pack(p))).with_note(note()));
+        return Some(b.finish(KIND_VI, Checksum::Repack(|p| {
+            if p.len() >= VI.size {
+                settle_base(p);
+            }
+            VI.pack(p)
+        })).with_note(note()));
     }
     let p = ORIGIN.unpack(d)?;
     let mut b = Builder::new(&p);
@@ -126,6 +148,25 @@ mod tests {
         assert_eq!(f32::from_bits(le32(&q, 0x250)), 554.0);
         assert_eq!(f32::from_bits(le32(&q, 0x254)), 553.6, "an unchanged value keeps its decimals");
         crate::edit_fuzz::edits_hold("sample", &p, 30);
+    }
+
+    #[test]
+    fn ys_6_most_hp_takes_its_base_along() {
+        let mut p = blank(&VI);
+        for (at, v) in [(0x34, 49), (0x38, 554), (0x3C, 554)] {
+            put32(&mut p, at, v);
+        }
+        for (at, v) in [(0x1B8, 1.6f32), (0x250, 553.6), (0x254, 553.6), (0x284, 346.0)] {
+            p[at..at + 4].copy_from_slice(&v.to_le_bytes());
+        }
+        VI.pack(&mut p);
+        let mut doc = parse(&p).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), p, "an unchanged save keeps its base");
+        doc.set("/Adol/Max HP", 900.into()).unwrap();
+        let q = VI.unpack(&doc.to_bytes().unwrap()).unwrap();
+        let base = f32::from_bits(le32(&q, 0x284));
+        assert_eq!((le32(&q, 0x3C), f32::from_bits(le32(&q, 0x254))), (900, 900.0));
+        assert!((562.5..562.51).contains(&base) && base * 1.6 >= 900.0, "{base}");
     }
 
     #[test]

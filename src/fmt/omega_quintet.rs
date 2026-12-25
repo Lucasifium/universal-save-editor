@@ -9,6 +9,8 @@ use std::collections::HashSet;
 
 const LEN: usize = 4_809_444;
 const MONEY: usize = 0x16504;
+/// The same number again, among the totals the game keeps.
+const MONEY_COPY: usize = 0x142CC;
 
 /// A handle, the count, a one and the item's id. A handle of nothing ends the row.
 const BAG: usize = 0x17288;
@@ -38,6 +40,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     b.ranged(&["Party", "Money"], MONEY, Kind::U32, 0, 999_999_999);
+    if le32_or_0(d, MONEY_COPY) == le32_or_0(d, MONEY) {
+        b.mirror(&["Party", "Money"], MONEY_COPY);
+    }
     for (i, who) in NAMES.iter().enumerate() {
         let at = PEOPLE + i * PERSON;
         let named = d[at + NAME..].starts_with(who.as_bytes()) && d[at + NAME + who.len()] == 0;
@@ -78,6 +83,7 @@ mod tests {
         put(&mut d, 4, 1);
         put(&mut d, 8, LEN as u32 - 4);
         put(&mut d, MONEY, 5_000);
+        put(&mut d, MONEY_COPY, 5_000);
         for (i, who) in NAMES.iter().enumerate() {
             let at = PEOPLE + i * PERSON;
             d[at + NAME..at + NAME + who.len()].copy_from_slice(who.as_bytes());
@@ -110,6 +116,7 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert!(looks(&out));
         assert_eq!(le32_or_0(&out, BAG + 4), 99);
+        assert_eq!(le32_or_0(&out, MONEY_COPY), 99_999);
         assert_eq!(parse(&out).unwrap().view.pointer("/Party/Money").unwrap(), 99_999);
     }
 

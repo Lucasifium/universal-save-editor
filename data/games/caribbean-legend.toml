@@ -22,6 +22,7 @@ rows = [
     ["Nobility", "/Captain/Nobility"],
     ["Authority", "/Captain/Authority"],
     ["Health", "/Captain/Health"],
+    ["Max health", "/Captain/Max health"],
     ["Skill points", "/Captain/Skill points"],
     ["Attribute points", "/Captain/Attribute points"],
     ["Personal ability points", "/Captain/Personal ability points"],

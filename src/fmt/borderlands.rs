@@ -434,6 +434,19 @@ pub fn ammo_capacity(name: &str, level: i64) -> Option<u32> {
     Some(t.1[level.clamp(0, 7) as usize])
 }
 
+/// Experience at which a level starts, the same in Borderlands, Borderlands 2 and The
+/// Pre-Sequel: 60 × level^2.8 − 60, rounded up.
+pub fn level_xp(level: i64) -> i64 {
+    if level <= 1 { 0 } else { (60.0 * (level as f64).powf(2.8) - 60.0).ceil() as i64 }
+}
+
+/// The level this much experience gives. The games work in single precision and start some
+/// levels a point or two early (level 70 at 8,798,786), so the exponent here is the float one.
+pub fn xp_level(xp: i64, max: i64) -> i64 {
+    let starts = |l: i64| (60.0 * (l as f64).powf(f64::from(2.8f32)) - 60.0).ceil() as i64;
+    (2..=max).rev().find(|&l| xp >= starts(l)).unwrap_or(1)
+}
+
 /// Highest black-market level of an ammo SDU.
 pub const MAX_AMMO_SDU: i64 = 7;
 
@@ -804,8 +817,17 @@ impl Backend for Bl2Backend {
         Ok(())
     }
 
-    /// An item's code follows its level.
+    /// Level and experience follow each other, and an item's code follows its level.
     fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
+        if let Target::Int(num @ (2 | 3)) = self.targets[leaf] {
+            let n = |p: &str| view.pointer(p).and_then(Value::as_i64);
+            let (Some(lv), Some(xp)) = (n("/Character/Level"), n("/Character/Experience")) else { return vec![] };
+            return match (num, xp_level(xp, self.max_level)) {
+                (_, has) if has == lv => vec![],
+                (2, _) => vec![("/Character/Experience".into(), level_xp(lv).into())],
+                (_, has) => vec![("/Character/Level".into(), has.into())],
+            };
+        }
         let (list, idx, serial) = match &self.targets[leaf] {
             Target::GearLevel { list, idx, serial } => (list, idx, serial),
             // The writer changes the room with the upgrade, so the screen shows it too.
@@ -1069,6 +1091,18 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn level_and_experience_follow_each_other() {
+        // Saves at the top level hold 8,798,786 (The Pre-Sequel) and 8,451,341 (Borderlands).
+        assert_eq!((xp_level(8_798_786, 80), xp_level(8_451_341, 69), xp_level(357, 80), xp_level(358, 80)), (70, 69, 1, 2));
+        assert!((2..=80).all(|l| xp_level(level_xp(l), 80) == l));
+        let mut doc = parse(&sample_blob(false)).unwrap();
+        doc.set("/Character/Experience", level_xp(50).into()).unwrap();
+        assert_eq!(doc.view["Character"]["Level"], 50);
+        doc.set("/Character/Level", 10.into()).unwrap();
+        assert_eq!(doc.view["Character"]["Experience"], level_xp(10));
+    }
+
+    #[test]
     fn container_round_trip() {
         let blob = sample_blob(false);
         assert!(looks(&blob));
@@ -1102,6 +1136,7 @@ pub(crate) mod tests {
         doc.set("/Ammo/Grenades", 9.into()).unwrap();
         doc.set("/SDU upgrades/Pistol", 7.into()).unwrap();
         doc.set("/Character/Level", 31.into()).unwrap();
+        assert_eq!(doc.view.pointer("/Character/Experience"), Some(&899_364.into()));
         assert!(doc.set("/SDU upgrades/Shotgun", 9.into()).is_err());
         let out = doc.to_bytes().unwrap();
         let again = parse(&out).unwrap();

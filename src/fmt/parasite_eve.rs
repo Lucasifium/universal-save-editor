@@ -60,7 +60,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Aya", "Max HP"], HP + 2, Kind::U16, 1, 999);
     b.ranged(&["Aya", "Bonus points"], BP, Kind::U32, 0, 9_999_999);
     for (k, name) in ["Offense", "Defense", "Parasite energy", "Recovery", "Active time", "Item capacity"].iter().enumerate() {
-        b.ranged(&["Bonus points spent", name], BONUSES + k * 2, Kind::U16, 0, 9999);
+        // Ten for every level gained, and the bonus points put in on top.
+        b.ranged(&["Stat points", name], BONUSES + k * 2, Kind::U16, 0, 9999);
     }
     for (k, name) in ENERGY_NAMES.iter().enumerate() {
         b.tick(&["Parasite energies", name, "Learned"], ENERGIES, Kind::U16, k as u32);

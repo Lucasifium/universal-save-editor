@@ -31,7 +31,7 @@ path = "/Gamesession/MultiPlayerCampaign/bots/Character"
 name = ["/@name"]
 cols = [
     ["Experience points", "/@experiencepoints"],
-    ["Talent points", "/@additionaltalentpoints"],
+    ["Extra talent points", "/@additionaltalentpoints"],
     ["Salary", "/@salary"],
     ["Electrical", "/job/skill/=electrical/@level"],
     ["Mechanical", "/job/skill/=mechanical/@level"],

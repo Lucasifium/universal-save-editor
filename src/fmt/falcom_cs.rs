@@ -129,7 +129,7 @@ fn fix_cs4(d: &mut Vec<u8>) {
 }
 
 /// The experience a level starts at. Some characters need 2% more or less than the others.
-fn experience(kind: &str, who: usize, level: u32) -> u32 {
+pub(super) fn experience(kind: &str, who: usize, level: u32) -> u32 {
     let percent = match (kind, who) {
         (KIND_CS2, 1 | 2 | 7 | 9 | 13 | 14 | 18) | (KIND_CS3, 9) => 102,
         (KIND_CS2, 3 | 4 | 6 | 10 | 11 | 15 | 16 | 21) => 98,

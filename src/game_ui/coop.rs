@@ -230,7 +230,8 @@ pub fn repo(ui: &mut Ui, cx: &mut GameCtx) {
         sub.push(crate::i18n::trf("{0} hours", &[&format!("{:.1}", t / 3600.0)]));
     }
     hero(ui, accent, &team, &sub.join("  \u{00B7}  "), |ui| {
-        cx.tile(ui, "Level", &format!("{REPO}/runStats/level"), accent);
+        // The game shows one more: the level the team is on.
+        cx.tile(ui, "Levels completed", &format!("{REPO}/runStats/level"), accent);
         cx.tile(ui, "Money ($K)", &format!("{REPO}/runStats/currency"), accent);
         cx.tile(ui, "Lives", &format!("{REPO}/runStats/lives"), accent);
         cx.tile(ui, "Charging station", &format!("{REPO}/runStats/chargingStationCharge"), accent);

@@ -3,7 +3,7 @@
 use super::{Section, Spec, Table};
 use crate::i18n::tx;
 
-pub static NP3: &[Spec] = &[ONINAKI, CASTLE_FLIPPER, GESTALT, NMS, NMS_CONTEXTS];
+pub static NP3: &[Spec] = &[ONINAKI, CASTLE_FLIPPER, GESTALT, NMS, NMS_EXPEDITION, NMS_CONTEXTS];
 
 // ------------------------------------------------------------------ ONINAKI
 
@@ -129,4 +129,6 @@ macro_rules! nms_spec {
 }
 
 nms_spec!(NMS, "No Man's Sky", "", tx("saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged. Close the game first."));
+// While an expedition is being played, the character on screen is the expedition's.
+nms_spec!(NMS_EXPEDITION, "No Man's Sky", "/=?ActiveContext=Season/ExpeditionContext", tx("saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged. Close the game first."));
 nms_spec!(NMS_CONTEXTS, "No Man's Sky", "/BaseContext", tx("saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged. Close the game first."));

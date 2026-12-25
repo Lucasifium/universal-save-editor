@@ -3,7 +3,7 @@ tab = "Records"
 accent = [150, 30, 30]
 kind = "RE Engine save"
 markers = ["/#7c416083/GameSaveDataList/@3746915109/SaveTimes", "/#7c416083/GameSaveDataList/@3066583330/StartTimeOfRecord054"]
-subtitle = '''data000.bin (the autosave) and dataNNNslot.bin in Steam\userdata\<account>\883710\remote\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items and weapons are listed by name; one without a known name shows as "Item <id>". Close the game and turn Steam Cloud off for it first.'''
+subtitle = '''data000.bin (the autosave) and dataNNNslot.bin in Steam\userdata\<account>\883710\remote\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. The rank is the whole thousands of the rank points, so change the two together. Items and weapons are listed by name; one without a known name shows as "Item <id>". Close the game and turn Steam Cloud off for it first.'''
 tiles = [
     ["Times saved", "/#7c416083/GameSaveDataList/@3746915109/SaveTimes"],
     ["Enemies killed", "/#7c416083/GameSaveDataList/@1201561610/TotalEnemyKillCount"],

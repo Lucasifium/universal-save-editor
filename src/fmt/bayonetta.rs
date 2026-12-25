@@ -1,8 +1,9 @@
 //! Bayonetta (the PC release, `data00` ... in Steam's remote folder, 70,992 bytes, and the Switch
 //! release). The save is plain little-endian data. The header word at 0x14 is the XOR of every 32-bit word from 0x18
-//! to the end (the `system_data` file follows the same rule). Halos sit at 0xEF64 and the item
-//! counts in a table of 4-byte entries at 0xEF78, as the open-source Bayonetta save editor by
-//! type0dev (GPL-3.0) documents.
+//! to the end (the `system_data` file follows the same rule). In the Switch release halos sit at
+//! 0xEF64 and the item counts in a table of 4-byte entries at 0xEF78, as the open-source Bayonetta
+//! save editor by type0dev (GPL-3.0) documents. The PC release keeps both 16 bytes earlier: its
+//! saves hold the halos (99,999,999 at the most) at 0xEF54 and the three compounds from 0xEF68.
 
 use super::bytes::le32;
 use super::fields::{Builder, Checksum, Kind};
@@ -14,7 +15,10 @@ const LEN: usize = 70_992;
 /// The Switch release keeps the same layout with 176 more bytes at the end, which the check word
 /// leaves out.
 const SWITCH_LEN: usize = 71_168;
+/// Where the halos are in the Switch release; the item table below is the Switch's as well.
 const HALOS: usize = 0xEF64;
+/// How much earlier the PC release keeps the halos and the items.
+const PC_EARLIER: usize = 0x10;
 const ITEMS: [(&str, usize); 16] = [
     ("Yellow compound", 0xEF78),
     ("Green compound", 0xEF7C),
@@ -38,8 +42,13 @@ fn xor_sum(d: &[u8]) -> u32 {
     d[0x18..LEN].chunks_exact(4).fold(0, |a, c| a ^ u32::from_le_bytes([c[0], c[1], c[2], c[3]]))
 }
 
+/// How far before the Switch's places this file keeps its halos and items.
+fn earlier(d: &[u8]) -> usize {
+    if d.len() == LEN { PC_EARLIER } else { 0 }
+}
+
 pub fn looks(d: &[u8]) -> bool {
-    (d.len() == LEN || d.len() == SWITCH_LEN) && le32(d, 0) == 0x2009_0217 && le32(d, 0x14) == xor_sum(d) && le32(d, HALOS) <= 99_999_999
+    (d.len() == LEN || d.len() == SWITCH_LEN) && le32(d, 0) == 0x2009_0217 && le32(d, 0x14) == xor_sum(d) && le32(d, HALOS - earlier(d)) <= 99_999_999
 }
 
 fn fix(d: &mut Vec<u8>) {
@@ -54,9 +63,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Bayonetta save".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["Bayonetta", "Halos"], HALOS, Kind::U32, 0, 99_999_999);
+    let earlier = earlier(d);
+    b.ranged(&["Bayonetta", "Halos"], HALOS - earlier, Kind::U32, 0, 99_999_999);
     for (n, a) in ITEMS {
-        b.ranged(&["Items", n], a, Kind::U16, 0, 99);
+        b.ranged(&["Items", n], a - earlier, Kind::U16, 0, 99);
     }
     Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first. The save's check word is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.")))
 }
@@ -65,13 +75,30 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 mod tests {
     use super::*;
 
-    fn made() -> Vec<u8> {
-        let mut d = vec![0u8; LEN];
+    /// A PC save, or a Switch one with `more` bytes after it and everything 16 bytes later.
+    fn sized(more: usize) -> Vec<u8> {
+        let later = if more == 0 { 0 } else { PC_EARLIER };
+        let mut d = vec![0u8; LEN + more];
         d[..4].copy_from_slice(&0x2009_0217u32.to_le_bytes());
-        d[HALOS..HALOS + 4].copy_from_slice(&1234u32.to_le_bytes());
-        d[0xEF84..0xEF86].copy_from_slice(&3u16.to_le_bytes());
+        d[0xEF54 + later..0xEF58 + later].copy_from_slice(&1234u32.to_le_bytes());
+        d[0xEF74 + later..0xEF76 + later].copy_from_slice(&3u16.to_le_bytes());
         fix(&mut d);
         d
+    }
+
+    fn made() -> Vec<u8> {
+        sized(0)
+    }
+
+    #[test]
+    fn the_switch_release_keeps_halos_and_items_16_bytes_later() {
+        let d = sized(SWITCH_LEN - LEN);
+        assert!(looks(&d));
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Bayonetta/Halos").unwrap(), 1234);
+        assert_eq!(doc.view.pointer("/Items/Green Herb").unwrap(), 3);
+        doc.set("/Items/Yellow compound", serde_json::Value::from(7)).unwrap();
+        assert_eq!(doc.to_bytes().unwrap()[0xEF78], 7);
     }
 
     #[test]
@@ -86,7 +113,8 @@ mod tests {
         doc.set("/Items/Magic Flute", serde_json::Value::from(99)).unwrap();
         assert!(doc.set("/Items/Magic Flute", serde_json::Value::from(100)).is_err());
         let out = doc.to_bytes().unwrap();
-        assert_eq!(le32(&out, HALOS), 99_999_999);
+        assert_eq!(le32(&out, 0xEF54), 99_999_999);
+        assert_eq!(out[0xEFA4], 99);
         assert_eq!(le32(&out, 0x14), xor_sum(&out));
         assert_ne!(le32(&out, 0x14), le32(&d, 0x14));
         assert!(looks(&out));

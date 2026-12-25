@@ -146,6 +146,31 @@ pub fn value(b: &mut Builder, r: &Row, path: &[&str], at: usize, d: &[u8]) -> bo
                 b.bits(path, at, Kind::U8, 0, 8, 1, r.lo, r.hi.max(i64::from(raw) + 1));
             }
         }
+        // The Shining games keep these stats bare, and once more with what the gear adds: the
+        // second follows the first, with the gear's share kept.
+        "sfstat" | "arkstat" => {
+            let ark = r.kind == "arkstat";
+            let (now, to) = if ark { (i64::from(word), at + 0x74) } else { (i64::from(raw), at + 0x71) };
+            let with = match d.get(to..to + 2) {
+                Some(w) if ark => i64::from(u16::from_be_bytes([w[0], w[1]])),
+                Some(w) => i64::from(w[0]),
+                None => now,
+            };
+            let more = with - now;
+            let was = std::mem::replace(&mut b.big_endian, ark);
+            b.ranged(path, at, if ark { Kind::U16 } else { Kind::U8 }, r.lo.max(-more).min(now), (r.hi - more.max(0)).max(now));
+            b.mirror_less(path, to, -more);
+            b.big_endian = was;
+        }
+        // The range of a move is the one in use; the bare one is 0x71 before it.
+        "sfmove" => {
+            let now = i64::from(raw);
+            let more = at.checked_sub(0x71).and_then(|p| d.get(p)).map_or(0, |bare| now - i64::from(*bare));
+            b.ranged(path, at, Kind::U8, r.lo.max(more).min(now), r.hi.max(now));
+            if at >= 0x71 {
+                b.mirror_less(path, at - 0x71, more);
+            }
+        }
         "arklevel" => b.count(path, i64::from(word), r.lo, r.hi.max(i64::from(word)), format!("arklevel:{at}")),
         "arkexp" => {
             let (exp, next) = (big(d, at), big(d, at - 8));

@@ -10,7 +10,7 @@ pub const SAVE: &[F] = &[
     F { path: &["General", "Star Points"], at: 0x50, kind: Kind::U8, shift: 0, width: 8, be: false, max: 99, opts: &[] },
     F { path: &["General", "Level"], at: 0x49, kind: Kind::U8, shift: 0, width: 8, be: false, max: 27, opts: &[] },
     F { path: &["General", "Partner"], at: 0x52, kind: Kind::U8, shift: 0, width: 8, be: false, max: -1, opts: &[("-", 0), ("Goombario", 1), ("Kooper", 2), ("Bombette", 3), ("Parakarry", 4), ("Watt", 6), ("Sushie", 7), ("Lakilester", 8), ("Bow", 9)] },
-    F { path: &["General", "Star Spirits saved"], at: 0x2ce, kind: Kind::U8, shift: 0, width: 8, be: false, max: 7, opts: &[] },
+    F { path: &["General", "Max Star Energy"], at: 0x2ce, kind: Kind::U8, shift: 0, width: 8, be: false, max: 7, opts: &[] },
     F { path: &["General", "Star Energy"], at: 0x2d0, kind: Kind::U8, shift: 0, width: 8, be: false, max: 7, opts: &[] },
     F { path: &["General", "Playtime (1/60 s)"], at: 0x2fc, kind: Kind::U32, shift: 0, width: 32, be: true, max: -1, opts: &[] },
     F { path: &["Stats", "HP"], at: 0x42, kind: Kind::U8, shift: 0, width: 8, be: false, max: 75, opts: &[] },

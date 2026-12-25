@@ -265,6 +265,7 @@ const GTASA_DE: Spec = Spec {
             rows: &[
                 (tx("Maximum health"), "/Body/Maximum health"),
                 (tx("Respect"), "/Body/Respect"),
+                (tx("Total respect"), "/Body/Total respect"),
                 (tx("Fat"), "/Body/Fat"),
                 (tx("Stamina"), "/Body/Stamina"),
                 (tx("Muscle"), "/Body/Muscle"),

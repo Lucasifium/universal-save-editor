@@ -57,7 +57,7 @@ fn cars_table(ui: &mut Ui, cx: &mut GameCtx, garage: &[Car]) {
     let names: Vec<String> = sold.iter().map(|c| c[1].to_string()).collect();
     egui::ScrollArea::both().show_list(ui, "txr_cars", 520.0, |ui| {
         egui::Grid::new("txr_cars_grid").num_columns(3).spacing([14.0, 6.0]).show(ui, |ui| {
-            for head in [tr("Car"), tr("Engine"), tr("Distance driven")] {
+            for head in [tr("Car"), tr("Engine"), tr("Distance driven (km)")] {
                 grid_head(ui, head);
             }
             ui.end_row();
@@ -83,7 +83,7 @@ fn cars_table(ui: &mut Ui, cx: &mut GameCtx, garage: &[Car]) {
                 if let Some(to) = choice_editor_named(ui, &format!("{at}/engine"), now, &engines, 200.0, tr("Engine")) {
                     put_engine(cx, at, ENGINES.iter().find(|e| Some(e.1) == to.as_str()).map(|e| e.0));
                 }
-                cx.editor_named(ui, &format!("{at}/Mileages"), 100.0, tr("Distance driven"));
+                cx.editor_named(ui, &format!("{at}/Mileages"), 100.0, tr("Distance driven (km)"));
                 ui.end_row();
             }
         });

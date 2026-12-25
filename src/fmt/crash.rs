@@ -65,9 +65,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let name = format!("{n} gem");
         flag(&mut b, &["Gems", &name], s + o, bit);
     }
-    flag(&mut b, &["Gems", "Whole Dog gem"], s + 0x122, 2);
+    flag(&mut b, &["Gems", "Whole Hog gem"], s + 0x122, 2);
     flag(&mut b, &["Gems", "Fumbling in the Dark gem"], s + 0x121, 0);
-    flag(&mut b, &["Keys", "Whole Dog key"], s + 0x122, 4);
+    flag(&mut b, &["Keys", "Whole Hog key"], s + 0x122, 4);
     flag(&mut b, &["Keys", "Fumbling in the Dark key"], s + 0x121, 2);
     b.ranged(&["Options", "Effects volume"], s + 0x114, Kind::U32, 0, 255);
     b.ranged(&["Options", "Music volume"], s + 0x118, Kind::U32, 0, 255);

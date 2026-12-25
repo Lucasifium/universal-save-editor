@@ -49,7 +49,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for p in 0..8 {
         let s = 0x98 * p;
         let slot = format!("Slot {}", p + 1);
-        b.pick(&["Party", &slot, "Character"], s + 0x618, Kind::U8, &chars);
+        b.pick(&["Party", &slot, "Model"], s + 0x618, Kind::U8, &chars);
         b.ranged(&["Party", &slot, "Experience"], s + 0x614, Kind::U32, 0, 99_000);
         b.ranged(&["Party", &slot, "HP"], s + 0x610, Kind::U16, 0, 9999);
         b.ranged(&["Party", &slot, "Bonus HP"], s + 0x612, Kind::U16, 0, 9999);
@@ -86,9 +86,30 @@ pub fn crc_ok(d: &[u8]) -> bool {
 }
 
 fn fix(d: &mut Vec<u8>) {
+    // Bit 7 of a card's byte says the card was obtained; the count below it needs that bit.
+    for card in &mut d[0x1460..0x1460 + COMMON_CARDS.len()] {
+        if *card & 0x7f != 0 {
+            *card |= 0x80;
+        }
+    }
     let c = crc16(&d[0x1d0..0x1520]).to_le_bytes();
     d[0x180..0x182].copy_from_slice(&c);
     d[0x1520..0x1522].copy_from_slice(&c);
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn a_card_with_a_count_is_marked_obtained() {
+        let mut d = vec![0u8; 0x2000];
+        d[0x1460] = 5;
+        d[0x1462] = 0x80;
+        fix(&mut d);
+        assert_eq!(d[0x1460..0x1463], [0x85, 0, 0x80]);
+        assert!(crc_ok(&d));
+    }
 }
 
 const ITEMS: &[(u8, &str)] = &[

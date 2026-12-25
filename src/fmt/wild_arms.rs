@@ -69,14 +69,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     b.info(&["Info", "Save title"], title(d));
-    let kind = if is_first(d) {
+    let (kind, sum) = if is_first(d) {
         first(&mut b);
-        KIND
+        (KIND, Checksum::Against(follow_stats))
     } else {
         second(&mut b);
-        KIND_2
+        (KIND_2, Checksum::None)
     };
-    Ok(b.finish(kind, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(kind, sum).with_note(crate::i18n::tx("Close the emulator first.")))
 }
 
 fn first(b: &mut Builder) {
@@ -91,6 +91,19 @@ fn first(b: &mut Builder) {
         b.ranged(&["Characters", who, "Experience"], at + 0x1E, Kind::U32, 0, EXP_MAX);
         for (k, (name, hi)) in [("HP", 9999), ("Max HP", 9999), ("MP", 999), ("Max MP", 999), ("Strength", 999), ("Vitality", 999), ("Sorcery", 999), ("Response", 999)].iter().enumerate() {
             b.ranged(&["Characters", who, name], at + 2 + k * 2, Kind::U16, i64::from(k == 1), *hi);
+        }
+    }
+}
+
+/// After the four statistics the first game keeps three figures made from them: Strength, half of
+/// Vitality and half of Sorcery. One that matched its statistic is written again with it.
+fn follow_stats(d: &mut Vec<u8>, was: &[u8]) {
+    for at in (0..NAMES.len()).map(|i| CHARACTERS + i * STRIDE) {
+        for (from, to, part) in [(0xA, 0x12, 1), (0xC, 0x14, 2), (0xE, 0x16, 2)] {
+            if u16_at(was, at + to) == u16_at(was, at + from) / part {
+                let now = u16_at(d, at + from) / part;
+                d[at + to..at + to + 2].copy_from_slice(&now.to_le_bytes());
+            }
         }
     }
 }
@@ -172,6 +185,8 @@ mod tests {
         doc.set("/General/Gella", 5000.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!((u16_at(&out, CHARACTERS + 0x1E), u16_at(&out, GELLA)), (4464, 5000));
+        doc.set("/Characters/Rudy/Sorcery", 75.into()).unwrap();
+        assert_eq!(u16_at(&doc.to_bytes().unwrap(), CHARACTERS + 0x16), 37);
     }
 
     #[test]

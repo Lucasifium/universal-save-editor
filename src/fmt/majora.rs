@@ -215,6 +215,14 @@ fn fix(d: &mut Vec<u8>, touched: &[usize], at: usize) {
         if has(0x34) || has(0x42) {
             d[base + 0xd3] = if d[base + 0x42] != 0 { (u16_at(d, 0x34) / 16) as u8 } else { 0 };
         }
+        // The sword in Link's hand is the item on the B button, kept beside the sword he owns.
+        // The Japanese game keeps another byte there, which is left alone.
+        if has(0x6d) && at == SUM_WEST && matches!(d[base + 0x4c], 0x4d..=0x4f | 0xff) {
+            d[base + 0x4c] = match d[base + 0x6d] & 0x0f {
+                n @ 1..=3 => 0x4c + n,
+                _ => 0xff,
+            };
+        }
         let sum = sum_of(d, base, len, at).to_be_bytes();
         d[base + at..base + at + 2].copy_from_slice(&sum);
         let backup = if at == SUM_JAPAN { base + 0x10000 } else { base + len };
@@ -269,6 +277,24 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(from_gci(&out).unwrap()[0x8d], 0x32);
         assert_eq!(out.len(), g.len());
+    }
+
+    /// A new sword is also put on the B button.
+    #[test]
+    fn the_b_button_follows_the_sword() {
+        let mut s = sample();
+        for b in [0usize, 0x2000] {
+            s[b + 0x4c] = 0x4d;
+            s[b + 0x6d] = 0x11;
+        }
+        let v = sum_of(&s, 0, 0x2000, SUM_WEST).to_be_bytes();
+        s[SUM_WEST..SUM_WEST + 2].copy_from_slice(&v);
+        s[0x2000 + SUM_WEST..0x2000 + SUM_WEST + 2].copy_from_slice(&v);
+        let mut doc = parse(&s).unwrap();
+        doc.set("/Slot 1/Inventory/Equipment/Sword", "Gilded Sword".into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((out[0x6d], out[0x4c]), (0x13, 0x4f));
+        assert!(save_ok(&out, 0, SUM_WEST));
     }
 
     /// `SAVE_SAMPLES=<dir>`: every real save opens, writes back unchanged, and a no-op fix keeps it.

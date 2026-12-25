@@ -54,17 +54,21 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             ("Level", 0x134aa, 99),
             ("Star Points", 0x134b6, 99),
             ("HP", 0x13490, 200),
-            ("Max HP", 0x13492, 200),
             ("FP", 0x13494, 200),
-            ("Max FP", 0x13496, 200),
             ("BP", 0x134b2, 99),
             ("Max BP", 0x134b4, 99),
-            ("Base HP", 0x134ae, 200),
-            ("Base FP", 0x134b0, 200),
             ("Star Power", 0x1349a, 800),
             ("Star Power (max)", 0x1349c, 800),
         ] {
             b.ranged(&[slot, "Mario", key], s + at, Kind::U16, 0, hi);
+        }
+        // The game adds the badges' bonus to a base figure kept further on, so the base moves
+        // with the maximum and the bonus stays as it is.
+        let word = |at: usize| i64::from(u16::from_be_bytes([d[s + at], d[s + at + 1]]));
+        for (key, at, base, least) in [("Max HP", 0x13492, 0x134ae, 1), ("Max FP", 0x13496, 0x134b0, 0)] {
+            let bonus = word(at) - word(base);
+            b.ranged(&[slot, "Mario", key], s + at, Kind::U16, bonus.max(least), 200.max(word(at)));
+            b.mirror_less(&[slot, "Mario", key], s + base, bonus);
         }
     }
     b.info(&["Info", "Slots in use"], found);
@@ -96,6 +100,9 @@ mod tests {
             let s = n * SLOT;
             d[0x13204 + s..0x13204 + s + 4].copy_from_slice(b"PASS");
             d[0x13498 + s..0x1349a + s].copy_from_slice(&100u16.to_be_bytes());
+            // Max HP 15 with an HP Plus on: base 10.
+            d[0x13493 + s] = 15;
+            d[0x134af + s] = 10;
         }
         let f = |d: &mut Vec<u8>| {
             let all: Vec<usize> = (0..4).map(|n| FROM + n * SLOT).collect();
@@ -118,6 +125,10 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(u16::from_be_bytes([out[0x13498 + 2 * SLOT], out[0x13499 + 2 * SLOT]]), 999);
         assert!(used(&out, 2));
+        assert!(doc.set("/Slot 3/Mario/Max HP", 4.into()).is_err());
+        doc.set("/Slot 3/Mario/Max HP", 50.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((out[0x13493 + 2 * SLOT], out[0x134af + 2 * SLOT]), (50, 45));
         assert_eq!(&out[..2 * SLOT], &d[..2 * SLOT]);
     }
 

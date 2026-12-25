@@ -130,8 +130,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Characters", &label, "Experience"], at, Kind::U64, 0, 2_147_483_647);
         b.ranged(&["Characters", &label, "HP now"], at + 0x5C4, Kind::U32, 0, 9_999_999);
         b.ranged(&["Characters", &label, "SP now"], at + 0x5C8, Kind::U32, 0, 9_999_999);
+        // The character's own eight stats come after the eight with the equipment added, and the
+        // game adds the equipment to those again. So the own stat moves with the one shown, and
+        // what the equipment gives stays.
+        let stat = |o: usize| i64::from(u32::from_le_bytes([u[o], u[o + 1], u[o + 2], u[o + 3]]));
         for (k, s) in ["HP", "SP", "ATK", "DEF", "INT", "SPD", "HIT", "RES"].iter().enumerate() {
-            b.ranged(&["Characters", &label, s], at + 0x5CC + 4 * k, Kind::U32, 0, 9_999_999);
+            let (shown, own) = (at + 0x5CC + 4 * k, at + 0x5EC + 4 * k);
+            let worn = stat(shown) - stat(own);
+            b.ranged(&["Characters", &label, s], shown, Kind::U32, worn.max(0), 9_999_999);
+            if worn >= 0 {
+                b.mirror_less(&["Characters", &label, s], own, worn);
+            }
         }
         b.ranged(&["Characters", &label, "Mana"], at + 0x62C, Kind::U32, 0, 999_999_999);
     }
@@ -153,6 +162,7 @@ mod tests {
             u[at..at + 8].copy_from_slice(&320u64.to_le_bytes());
             for k in 0..8u32 {
                 u[at + 0x5CC + 4 * k as usize..][..4].copy_from_slice(&(10 + k).to_le_bytes());
+                u[at + 0x5EC + 4 * k as usize..][..4].copy_from_slice(&4u32.to_le_bytes());
             }
         }
         let mut body = pack(&u);
@@ -219,6 +229,10 @@ mod tests {
         assert_eq!(back.view.pointer("/Characters/001 - La/Level").unwrap(), 9_999);
         assert_eq!(back.view.pointer("/Characters/002 - Et/ATK").unwrap(), 5_000_000);
         assert_eq!(back.view.pointer("/Characters/002 - Et/Level").unwrap(), 5);
+        // The character's own ATK went up by as much: 4 of the 12 were its own.
+        let own = CHARS + CHAR_SIZE + 0x5EC + 4 * 2;
+        assert_eq!(open(&out).unwrap().unpacked[own..own + 4], 4_999_992u32.to_le_bytes());
+        assert!(doc.set("/Characters/002 - Et/ATK", serde_json::Value::from(7)).is_err());
         assert_eq!(&out[..0x20], &f[..0x20]);
     }
 

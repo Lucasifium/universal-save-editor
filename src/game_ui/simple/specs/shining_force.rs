@@ -2,7 +2,7 @@
 
 use super::super::{Section, Spec, Table};
 
-const CHARACTERS: &[(&str, &str)] = &[("Place", "/Place"), ("Class", "/Class"), ("Level", "/Level"), ("Experience", "/Experience"), ("HP", "/HP"), ("Max HP", "/Max HP"), ("MP", "/MP"), ("Max MP", "/Max MP"), ("Attack", "/Attack"), ("Defense", "/Defense"), ("Agility", "/Agility"), ("Move", "/Move"), ("Critical", "/Critical")];
+const CHARACTERS: &[(&str, &str)] = &[("Place", "/Place"), ("Class", "/Class"), ("Level", "/Level"), ("Experience", "/Experience"), ("HP", "/HP"), ("Max HP", "/Max HP"), ("MP", "/MP"), ("Max MP", "/Max MP"), ("Base attack", "/Attack"), ("Base defense", "/Defense"), ("Base agility", "/Agility"), ("Base move", "/Move"), ("Critical", "/Critical")];
 const EQUIPMENT: &[(&str, &str)] = &[("Item 1", "/Item 1"), ("Item 2", "/Item 2"), ("Item 3", "/Item 3"), ("Item 4", "/Item 4"), ("Spell 1", "/Spell 1"), ("Spell 2", "/Spell 2"), ("Spell 3", "/Spell 3"), ("Spell 4", "/Spell 4")];
 
 pub const SHINING_FORCE: Spec = Spec {

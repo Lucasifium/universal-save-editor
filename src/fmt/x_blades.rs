@@ -76,19 +76,26 @@ fn put(text: &mut String, name: &str, now: &str) -> Result<(), String> {
         text.replace_range(at, now);
         return Ok(());
     }
-    let now = if now == "true" { "yes" } else { "no" };
     let bought = block(text, BOUGHT).ok_or("The skills aren't in the save any more")?;
-    match value(text, bought.clone(), name, 'b') {
-        Some(at) => text.replace_range(at, now),
+    let line = value(text, bought.clone(), name, 'b');
+    // A skill that was never bought has no line, so unlearning one takes its line out.
+    if now != "true" {
+        if let Some(at) = line {
+            let start = text[..at.start].rfind('\n').map_or(0, |i| i + 1);
+            let end = text[at.end..].find('\n').map_or(text.len(), |i| at.end + i + 1);
+            text.replace_range(start..end, "");
+        }
+        return Ok(());
+    }
+    match line {
+        Some(at) => text.replace_range(at, "yes"),
         None => {
             let end = if text[..bought.start].ends_with("\r\n") { "\r\n" } else { "\n" };
-            text.insert_str(bought.end, &format!("  {name}:b={now}{end}"));
+            text.insert_str(bought.end, &format!("  {name}:b=yes{end}"));
         }
     }
-    if now == "yes" {
-        if let Some(at) = block(text, LOCKED).and_then(|part| value(text, part, name, 'b')) {
-            text.replace_range(at, "no");
-        }
+    if let Some(at) = block(text, LOCKED).and_then(|part| value(text, part, name, 'b')) {
+        text.replace_range(at, "no");
     }
     Ok(())
 }
@@ -144,7 +151,7 @@ mod tests {
         doc.set("/Skills/Shoot/Learned", false.into()).unwrap();
         assert!(doc.set("/Ayumi/Souls", (-1).into()).is_err());
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
-        let want = SAVE.replace("money:i=1200", "money:i=90000").replace("  Shoot:b=yes\r\n", "  Shoot:b=no\r\n  Fireball:b=yes\r\n").replacen("  Fireball:b=yes\r\n}\r\n\r\nstats", "  Fireball:b=no\r\n}\r\n\r\nstats", 1);
+        let want = SAVE.replace("money:i=1200", "money:i=90000").replace("  Shoot:b=yes\r\n", "  Fireball:b=yes\r\n").replacen("  Fireball:b=yes\r\n}\r\n\r\nstats", "  Fireball:b=no\r\n}\r\n\r\nstats", 1);
         assert_eq!(out, want);
     }
 

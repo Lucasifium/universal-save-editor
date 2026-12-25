@@ -31,7 +31,7 @@ const ATTRIBUTES: [(&str, &str); 6] = [
     ("ALC", "Alchemy"),
     ("THF", "Thieving"),
 ];
-/// What the hero has without armour and rings, which the game adds as a modifier.
+/// `Value` is what the hero has without armour and rings; the game adds those as `Modifier`.
 const PROTECTIONS: [(&str, &str); 6] = [
     ("PROT_BLADE", "Against blades"),
     ("PROT_IMPACT", "Against blunt weapons"),
@@ -40,10 +40,11 @@ const PROTECTIONS: [(&str, &str); 6] = [
     ("PROT_ICE", "Against ice"),
     ("PROT_LIGHTNING", "Against lightning"),
 ];
-const STATS: [(&str, &str, &str); 3] = [
-    ("HP", "Life energy", "Max life energy"),
-    ("SP", "Endurance", "Max endurance"),
-    ("MP", "Mana", "Max mana"),
+/// `BaseMaximum` is the hero's own maximum; the game keeps what it adds on top as `MaximumModifier`.
+const STATS: [(&str, &str, &str, &str); 3] = [
+    ("HP", "Life energy", "Max life energy (base)", "Max life energy"),
+    ("SP", "Endurance", "Max endurance (base)", "Max endurance"),
+    ("MP", "Mana", "Max mana (base)", "Max mana"),
 ];
 
 fn unpack(d: &[u8]) -> Option<Vec<u8>> {
@@ -160,13 +161,17 @@ fn fill(b: &mut Builder, raw: &[u8]) -> Option<()> {
         }
     }
     let find = |list: &[(&[u8], Range<usize>)], tag: &str| list.iter().find(|(t, _)| *t == tag.as_bytes()).map(|(_, at)| at.clone());
-    for (tag, now, most) in STATS {
+    let shown = |i: usize| u32_at(raw, i).map(|v| (v as i32).to_string());
+    for (tag, now, most, bonus) in STATS {
         let Some(at) = find(&stats, tag) else { continue };
         if let Some(i) = g.whole(&at, "Value", "int") {
             b.ranged(&["Stats", now], i, Kind::I32, 0, 99_999);
         }
         if let Some(i) = g.whole(&at, "BaseMaximum", "int") {
             b.ranged(&["Stats", most], i, Kind::I32, 0, 99_999);
+        }
+        if let Some(v) = g.whole(&at, "MaximumModifier", "int").and_then(shown) {
+            b.info(&["Stats (bonus)", bonus], v);
         }
     }
     for (tag, name) in ATTRIBUTES {
@@ -178,7 +183,10 @@ fn fill(b: &mut Builder, raw: &[u8]) -> Option<()> {
     for (tag, name) in PROTECTIONS {
         let Some(at) = find(&attributes, tag) else { continue };
         if let Some(i) = g.whole(&at, "Value", "int") {
-            b.ranged(&["Protection", name], i, Kind::I32, 0, 999);
+            b.ranged(&["Protection (base)", name], i, Kind::I32, 0, 999);
+        }
+        if let Some(v) = g.whole(&at, "Modifier", "int").and_then(shown) {
+            b.info(&["Protection (bonus)", name], v);
         }
     }
     Some(())
@@ -255,7 +263,7 @@ mod tests {
             ("/Hero/Learning points", 77),
             ("/Hero/Gold", 1442),
             ("/Stats/Life energy", 660),
-            ("/Stats/Max life energy", 661),
+            ("/Stats/Max life energy (base)", 661),
             ("/Attributes/Strength", 667),
             ("/Attributes/Hunting skill", 302),
         ] {

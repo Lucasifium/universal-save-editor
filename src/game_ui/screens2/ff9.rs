@@ -41,6 +41,7 @@ pub fn ff9(ui: &mut Ui, cx: &mut GameCtx) {
             });
         });
         ui.weak(tr("Strength, Magic, Spirit and Speed are the base values before equipment and abilities. Level 99, HP 9999 and MP 999 are the game's limits."));
+        ui.weak(tr("The game works max HP, max MP, Strength, Magic, Spirit and Speed out again when a character gains a level, so a number typed for them lasts until then."));
     });
     let learners = keys(cx, &join(&base, "Abilities"));
     if !learners.is_empty() {

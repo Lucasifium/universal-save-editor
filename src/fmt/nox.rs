@@ -154,6 +154,10 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
             // A warrior has no mana.
             if short(d, at) > 0 {
                 b.ranged(&["Character", name], at, Kind::U16, 1, POINTS_MOST.max(short(d, at)));
+                // The pair comes twice, the most and what is left; a full bar is raised whole.
+                if status.len() >= 11 && short(d, at + 4) == short(d, at) {
+                    b.mirror(&["Character", name], at + 4);
+                }
             }
         }
     }
@@ -260,6 +264,7 @@ mod tests {
             assert_eq!(out.len(), d.len());
             let back = unpack(&out);
             assert!(back.windows(13).any(|w| w == b"ArmorQuality6") && back.windows(13).any(|w| w == b"ArmorQuality3"));
+            assert!(back.windows(8).any(|w| w == [44, 1, 60, 0, 44, 1, 60, 0]));
             assert_eq!(parse(&out).unwrap().view, doc.view);
         }
     }

@@ -33,7 +33,7 @@ pub const GTASA: Spec = Spec {
         (tx("Horseshoes collected"), "/Collectibles/Horseshoes collected"), (tx("Horseshoes in the world"), "/Collectibles/Horseshoes in the world"),
         (tx("Oysters collected"), "/Collectibles/Oysters collected"), (tx("Oysters in the world"), "/Collectibles/Oysters in the world"),
         (tx("Snapshots taken"), "/Collectibles/Snapshots taken"), (tx("Snapshots in the world"), "/Collectibles/Snapshots in the world"),
-        (tx("Unique jumps found"), "/Collectibles/Unique jumps found"), (tx("Unique jumps in the world"), "/Collectibles/Unique jumps in the world"),
+        (tx("Unique jumps found"), "/Collectibles/Unique jumps found"), (tx("Unique jumps done"), "/Collectibles/Unique jumps done"),
     ] },
     Section { title: tx("Options"), rows: &[
         (tx("Infinite sprint"), "/Options/Infinite sprint"), (tx("Fast reload"), "/Options/Fast reload"), (tx("Fireproof"), "/Options/Fireproof"),
@@ -426,11 +426,12 @@ pub const SPT: Spec = Spec {
     accent: (200, 170, 70),
     kind: None,
     markers: &["/characters/pmc/Info/Level", "/characters/pmc/Inventory/items"],
-    subtitle: tx("An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health, hideout and the stacks of roubles, dollars and euros in your stash."),
+    subtitle: tx("An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health, hideout and the stacks of roubles, dollars and euros in your stash. The server works a trader's loyalty level out again from your level, the standing and the sales sum, so raise those along with it. Your flea market rating is its own value; the Flea market row of the traders is not it. The server works your level out again from the experience too, so change the experience to change the level."),
     tiles: &[(tx("Level"), "/characters/pmc/Info/Level"), (tx("Experience"), "/characters/pmc/Info/Experience")],
     sections: &[
     Section { title: tx("Character"), rows: &[
         (tx("Nickname"), "/characters/pmc/Info/Nickname"), (tx("Level"), "/characters/pmc/Info/Level"), (tx("Experience"), "/characters/pmc/Info/Experience"),
+        (tx("Flea market rating"), "/characters/pmc/RagfairInfo/rating"),
     ] },
     ],
     lists: &[],

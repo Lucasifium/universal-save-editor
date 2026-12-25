@@ -228,6 +228,7 @@ fn soldier(b: &mut Builder, w: &[u8], all: &HashMap<usize, Props>, p: &Props, se
     b.ranged(&["Squad", row, "Experience"], base + 4 * EXPERIENCE, Kind::I32, 0, i32::MAX.into());
     b.ranged(&["Squad", row, "Skill points"], base + 4 * SKILL_POINTS, Kind::I32, 0, 9_999);
     b.ranged(&["Squad", row, "Perks to take"], base + 4 * PERKS_TO_TAKE, Kind::I32, 0, 99);
+    // The soldier's own numbers; what armor and effects add is kept apart, in `Modifiers`.
     for (i, name) in SPECIAL.iter().enumerate() {
         b.ranged(&["Squad", row, name], base + 4 * i, Kind::I32, 1, 10);
     }

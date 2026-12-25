@@ -286,8 +286,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&p("Experience"), cre + 0x18, Kind::U32, 0, 99_999_999);
         b.ranged(&p("Hit points"), cre + 0x24, Kind::U16, 0, 32767);
         b.ranged(&p("Max hit points"), cre + 0x26, Kind::U16, 1, 32767);
-        // One level per class of a multi-class (first class first); a single class has one.
-        let parts: Vec<&str> = cname.map(|c| c.split('/').collect()).unwrap_or_else(|| vec!["Class"]);
+        // One level per class of a multi-class (first class first); a single class has one. The
+        // Nameless One changes class and keeps a level for each of the three he can take.
+        let parts: Vec<&str> = if pst && text(d, cre + 0x280 + sh, 32).eq_ignore_ascii_case("nameless") {
+            vec!["Fighter", "Mage", "Thief"]
+        } else {
+            cname.map(|c| c.split('/').collect()).unwrap_or_else(|| vec!["Class"])
+        };
         for (i, part) in parts.iter().enumerate().take(3) {
             let label = if parts.len() == 1 { "Level".to_string() } else { format!("{part} level") };
             b.ranged(&[m[0], m[1], &label], cre + 0x234 + i, Kind::U8, if i == 0 { 1 } else { 0 }, 100);
@@ -560,6 +565,7 @@ pub(crate) mod tests {
         let v = &doc.view;
         assert!(v.pointer("/Party members/The Nameless One").is_some());
         assert!(v.pointer("/Party members/The Nameless One/Race").is_none(), "race 0 isn't a PST race");
+        assert_eq!(v.pointer("/Party members/The Nameless One/Mage level"), Some(&2.into()));
         assert_eq!(v.pointer("/Party members/Skie/Race"), Some(&"Morte".into()));
         doc.set("/Party members/The Nameless One/Experience", 7000.into()).unwrap();
         let again = parse(&doc.to_bytes().unwrap()).unwrap();

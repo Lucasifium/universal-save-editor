@@ -2,7 +2,7 @@ name = "BONELAB"
 tab = "Unlocks"
 accent = [230, 90, 60]
 markers = ["/player_settings/player_height", "/progression/level_state"]
-subtitle = '''slot_0.save.json from %USERPROFILE%\AppData\LocalLow\Stress Level Zero\BONELAB\Saves. Unlocked avatars and items, ammunition by level, and the weapons in your holsters. Close the game first.'''
+subtitle = '''slot_0.save.json from %USERPROFILE%\AppData\LocalLow\Stress Level Zero\BONELAB\Saves. Unlocked avatars and items, the ammunition each level added or took, and the weapons in your holsters. Close the game first.'''
 
 [[sections]]
 title = "Progress"
@@ -416,9 +416,9 @@ names = [
 ]
 
 [[tables]]
-title = "Ammunition by level"
+title = "Ammunition gained or lost by level"
 path = "/progression/level_state"
-cols = [["Completed", "/SLZ.Bonelab.completed"], ["Light rounds", "/SLZ.Bonelab.final_ammo_delta/light"], ["Medium rounds", "/SLZ.Bonelab.final_ammo_delta/medium"], ["Heavy rounds", "/SLZ.Bonelab.final_ammo_delta/heavy"]]
+cols = [["Completed", "/SLZ.Bonelab.completed"], ["Light rounds, change", "/SLZ.Bonelab.final_ammo_delta/light"], ["Medium rounds, change", "/SLZ.Bonelab.final_ammo_delta/medium"], ["Heavy rounds, change", "/SLZ.Bonelab.final_ammo_delta/heavy"]]
 names = [
     ["Descent", "Descent"],
     ["Hub", "Hub"],

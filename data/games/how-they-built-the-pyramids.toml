@@ -10,6 +10,7 @@ tiles = [["Team coins", "/teamCoins"]]
 title = "World"
 rows = [
     ["Team coins", "/teamCoins"],
+    ["Team wallet (players share Team coins)", "/hasTeamWallet"],
 ]
 
 [[tables]]

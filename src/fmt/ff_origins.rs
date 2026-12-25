@@ -28,9 +28,12 @@ const CLASSES: [&str; 12] =
 
 /// The bytes each of the second game's sums covers, with its place. The last covers the first two.
 const SUMS_2: [(std::ops::Range<usize>, usize); 3] = [(0..0x180, 0x1EC), (0x1F8..0xA48, 0x1F0), (0x180..0x1F4, 0x1F4)];
-/// What the load screen shows of the gil and steps.
+/// What the load screen shows: one character's name, their HP and most HP, their most MP and MP,
+/// the gil and the steps.
+const SHOWN_NAME_2: usize = 0x184;
+const SHOWN_HP_2: usize = 0x190;
+const SHOWN_MP_2: usize = 0x194;
 const SHOWN_GIL_2: usize = 0x198;
-const SHOWN_NAME_2: usize = 0x186;
 const SHOWN_STEPS_2: usize = 0x19C;
 const PARTY_2: usize = 0x1F8;
 const STRIDE_2: usize = 0x76;
@@ -189,6 +192,13 @@ pub fn parse_1(d: &[u8]) -> Result<TreeDoc, String> {
     Ok(b.finish(KIND_1, Checksum::Custom(fix)).with_note(tx("Close the emulator first.")))
 }
 
+/// The record of the character the load screen shows: the first with that name and those MP.
+fn shown_2(d: &[u8]) -> Option<usize> {
+    (0..9).map(|i| PARTY_2 + i * STRIDE_2).find(|r| {
+        d[r + 2..r + 10] == d[SHOWN_NAME_2..SHOWN_NAME_2 + 8] && d[r + 0x0E..r + 0x10] == d[SHOWN_MP_2 + 2..SHOWN_MP_2 + 4] && d[r + 0x10..r + 0x12] == d[SHOWN_MP_2..SHOWN_MP_2 + 2]
+    })
+}
+
 pub fn parse_2(d: &[u8]) -> Result<TreeDoc, String> {
     if !is_2(d) {
         return Err("not a Final Fantasy II (PlayStation) save".into());
@@ -205,14 +215,23 @@ pub fn parse_2(d: &[u8]) -> Result<TreeDoc, String> {
     let gear = [("Right hand", &hand), ("Left hand", &hand), ("Head", &head), ("Body", &body), ("Hands", &hands), ("Item 1", &items), ("Item 2", &items)];
     let spells = choices(&SPELLS_2, 0, 1..SPELLS_2.len());
     let at = |i| PARTY_2 + i * STRIDE_2;
+    let shown = shown_2(d);
     for (i, who) in rows((0..9).map(|i| name(&d[at(i) + 2..at(i) + 10], 0x0A))).iter().enumerate() {
         let r = at(i);
-        // The load screen names one character and shows their HP and MP again (Max MP first).
-        let shown = d[r + 2..r + 10] == d[SHOWN_NAME_2..SHOWN_NAME_2 + 8];
-        for (k, (col, copy)) in [("HP", 0x190), ("Max HP", 0x192), ("MP", 0x196), ("Max MP", 0x194)].into_iter().enumerate() {
+        for (k, col) in ["HP", "Max HP", "MP", "Max MP"].into_iter().enumerate() {
             b.ranged(&["Characters", who, col], r + 0x0A + k * 2, Kind::U16, 0, if k < 2 { 9999 } else { 999 });
-            if shown {
-                b.mirror(&["Characters", who, col], copy);
+        }
+        if shown == Some(r) {
+            b.mirror(&["Characters", who, "MP"], SHOWN_MP_2 + 2);
+            b.mirror(&["Characters", who, "Max MP"], SHOWN_MP_2);
+            // Which of the two HP comes first can only be told where they differ; `fix_2` sees to
+            // two that are the same.
+            let (hp, most) = (&d[r + 0x0A..r + 0x0C], &d[r + 0x0C..r + 0x0E]);
+            let copy = [&d[SHOWN_HP_2..SHOWN_HP_2 + 2], &d[SHOWN_HP_2 + 2..SHOWN_HP_2 + 4]];
+            if hp != most && (copy == [hp, most] || copy == [most, hp]) {
+                let first = usize::from(copy[0] != hp) * 2;
+                b.mirror(&["Characters", who, "HP"], SHOWN_HP_2 + first);
+                b.mirror(&["Characters", who, "Max HP"], SHOWN_HP_2 + 2 - first);
             }
         }
         for (k, stat) in ["Strength", "Agility", "Endurance", "Intelligence", "Spirit", "Magic"].iter().enumerate() {
@@ -240,6 +259,9 @@ pub fn parse_2(d: &[u8]) -> Result<TreeDoc, String> {
 fn fix_2(d: &mut Vec<u8>) {
     d.copy_within(GIL_2..GIL_2 + 4, SHOWN_GIL_2);
     d.copy_within(STEPS_2..STEPS_2 + 4, SHOWN_STEPS_2);
+    if let Some(r) = shown_2(d).filter(|r| d[r + 0x0A..r + 0x0C] == d[r + 0x0C..r + 0x0E]) {
+        d.copy_within(r + 0x0A..r + 0x0E, SHOWN_HP_2);
+    }
     for (part, at) in SUMS_2 {
         let v = sum_2(d, &part);
         d[at..at + 4].copy_from_slice(&v);
@@ -314,5 +336,45 @@ mod tests {
         assert_eq!(out[GIL_2..GIL_2 + 4], out[SHOWN_GIL_2..SHOWN_GIL_2 + 4]);
         d[0x700] ^= 1;
         assert!(!is_2(&d));
+    }
+
+    /// The load screen's part and Firion's record as the game writes them, with these HP, most
+    /// HP, MP and most MP, and the shown HP pair.
+    fn firion(now: [u16; 4], shown: [u16; 2]) -> Vec<u8> {
+        let name = [0x0F, 0x2C, 0x35, 0x2C, 0x32, 0x31, 0xFF, 0xFF];
+        let mut d = block(2);
+        d[0x180] = 1;
+        d[0x184..0x18C].copy_from_slice(&name);
+        d[0x1FA..0x202].copy_from_slice(&name);
+        for (i, v) in now.iter().enumerate() {
+            d[0x202 + i * 2..0x204 + i * 2].copy_from_slice(&v.to_le_bytes());
+        }
+        for (i, v) in [shown[0], shown[1], now[3], now[2]].iter().enumerate() {
+            d[0x190 + i * 2..0x192 + i * 2].copy_from_slice(&v.to_le_bytes());
+        }
+        fix_2(&mut d);
+        d
+    }
+
+    fn after(d: &[u8], edits: &[(&str, u16)]) -> [u16; 4] {
+        let mut doc = parse_2(d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        for (col, v) in edits {
+            doc.set(&format!("/Characters/Firion/{col}"), (*v).into()).unwrap();
+        }
+        let out = doc.to_bytes().unwrap();
+        assert!(is_2(&out));
+        [0x190, 0x192, 0x194, 0x196].map(|at| u16::from_le_bytes([out[at], out[at + 1]]))
+    }
+
+    #[test]
+    fn the_load_screen_shows_the_new_hp_and_mp() {
+        let full = firion([2890, 2890, 430, 577], [2890, 2890]);
+        assert_eq!(after(&full, &[("MP", 400), ("Max MP", 600)]), [2890, 2890, 600, 400]);
+        assert_eq!(after(&full, &[("HP", 9999), ("Max HP", 9999)]), [9999, 9999, 577, 430]);
+        // The two HP were the same, so it can't be told which copy this one is.
+        assert_eq!(after(&full, &[("HP", 1234)]), [2890, 2890, 577, 430]);
+        assert_eq!(after(&firion([100, 2890, 430, 577], [100, 2890]), &[("HP", 1234)]), [1234, 2890, 577, 430]);
+        assert_eq!(after(&firion([100, 2890, 430, 577], [2890, 100]), &[("HP", 1234)]), [2890, 1234, 577, 430]);
     }
 }

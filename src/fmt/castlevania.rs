@@ -192,7 +192,11 @@ fn fill(b: &mut Builder, g: &Game, base: usize, top: Option<&str>, region: Optio
                         None => {
                             b.ranged(p, at, kind, r.lo.min(raw), r.hi.max(raw));
                             for (copy, step) in &r.copies {
-                                b.mirror(p, base + copy + slot * step);
+                                // The level on the file screen is FF while the slot plays Maxim.
+                                let none = g.key == "hod" && r.name == "Level" && d.get(base + copy + slot * step) == Some(&0xFF);
+                                if !none {
+                                    b.mirror(p, base + copy + slot * step);
+                                }
                             }
                         }
                     },
@@ -454,6 +458,19 @@ mod tests {
         assert_eq!(out[0x3FA9..0x3FAD], (50 * 51 * 155u32).to_le_bytes());
         assert_eq!(word(&out, 0x3CB1), 0xC000 | 300);
         assert_eq!(out[0xE000..0xE014], sha1(&out[..732]));
+    }
+
+    #[test]
+    fn a_harmony_of_dissonance_level_reaches_the_file_screen_unless_maxim_is_played() {
+        for (before, after) in [(1u8, 50u8), (0xFF, 0xFF)] {
+            let mut d = image("hod");
+            d[0x1C] = 1;
+            d[0x12D] = before;
+            let mut doc = parse(&d).unwrap();
+            doc.set("/Status/Level/Slot 1", 50.into()).unwrap();
+            let out = doc.to_bytes().unwrap();
+            assert_eq!((out[0x1C], out[0x12D]), (50, after));
+        }
     }
 
     #[test]

@@ -197,10 +197,14 @@ pub fn repair_edits(root: &Value, p: &str) -> Vec<(String, Value)> {
     out
 }
 
-/// Where the player's state is: the save's root, or `/BaseContext` in saves made since the
-/// game keeps expedition and normal play apart.
+/// Where the player's state is: the save's root, or in saves made since the game keeps
+/// expedition and normal play apart, `/BaseContext` or, while `ActiveContext` says an
+/// expedition is being played, `/ExpeditionContext`.
 pub fn player(root: &Value) -> String {
-    if root.pointer("/BaseContext/PlayerStateData").is_some() {
+    let expedition = root.get("ActiveContext").and_then(Value::as_str) == Some("Season");
+    if expedition && root.pointer("/ExpeditionContext/PlayerStateData").is_some() {
+        "/ExpeditionContext/PlayerStateData".into()
+    } else if root.pointer("/BaseContext/PlayerStateData").is_some() {
         "/BaseContext/PlayerStateData".into()
     } else {
         "/PlayerStateData".into()
@@ -572,6 +576,16 @@ mod tests {
             "ValidSlotIndices": [{"X": 0, "Y": 0}, {"X": 1, "Y": 0}, {"X": 2, "Y": 0}, {"X": 1, "Y": 1}, {"X": 0, "Y": 1}, {"X": 0, "Y": 2}],
             "Width": 3, "Height": 3
         })
+    }
+
+    #[test]
+    fn an_expedition_in_progress_is_the_one_edited() {
+        let mut root = json!({"ActiveContext": "Season", "BaseContext": {"PlayerStateData": {"Units": 1}}, "ExpeditionContext": {"PlayerStateData": {"Units": 2}}});
+        assert_eq!(player(&root), "/ExpeditionContext/PlayerStateData");
+        let i = crate::game_ui::simple::detect("JSON", &root).expect("a screen");
+        assert_eq!(crate::game_ui::simple::game_name(i), "No Man's Sky");
+        root["ActiveContext"] = json!("Main");
+        assert_eq!(player(&root), "/BaseContext/PlayerStateData");
     }
 
     #[test]

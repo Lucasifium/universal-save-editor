@@ -79,7 +79,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, name) in ITEM_NAMES.iter().enumerate().skip(1).filter(|(_, n)| !n.is_empty()) {
         b.ranged(&["Items", name, "Count"], ITEMS + i, Kind::U8, 0, 99);
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. Experience and experience to next level add up to what the next level needs: take from one what you add to the other, and change the level only with both.")))
 }
 
 fn fix(d: &mut Vec<u8>) {

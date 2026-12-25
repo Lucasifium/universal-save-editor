@@ -63,7 +63,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&[slot, "Game", "Max health (quarter hearts)"], s + hp + 1, Kind::U8, 4, 64);
         b.ranged(&[slot, "Game", "Heart pieces"], s + pieces, Kind::U8, 0, 3);
         b.ranged(&[slot, "Game", "Rupees"], s + rupees, Kind::Bcd16, 0, 999);
-        b.ranged(&[slot, "Game", "Deaths"], s + 0x7e, Kind::U16, 0, 999);
+        b.ranged(&[slot, "Game", "Deaths"], s + 0x7e, Kind::Bcd16, 0, 999);
         b.ranged(&[slot, "Items", "Sword level"], s + sword, Kind::U8, 0, 3);
         b.ranged(&[slot, "Items", "Shield level"], s + shield, Kind::U8, 0, 3);
         b.ranged(&[slot, "Items", "Bombs"], s + bombs, Kind::Bcd8, 0, 99);
@@ -117,6 +117,9 @@ mod tests {
             doc.set("/Slot 1/Game/Rupees", 999.into()).unwrap();
             let out = doc.to_bytes().unwrap();
             assert_eq!(&out[rupees..rupees + 2], &[0x99, 0x09]);
+            doc.set("/Slot 1/Game/Deaths", 12.into()).unwrap();
+            let out = doc.to_bytes().unwrap();
+            assert_eq!(&out[0x7e..0x80], &[0x12, 0x00]);
             assert!(valid(&out, 0, magic));
         }
     }

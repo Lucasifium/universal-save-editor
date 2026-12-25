@@ -387,7 +387,7 @@ pub fn parse(data: &[u8], head: usize, tail: &[u8], version: Option<u32>) -> Opt
         return None;
     }
     #[rustfmt::skip]
-    let note = crate::i18n::tx("V's level, street cred, attributes, skill levels and unspent points, perk levels bought (shown only), eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.");
+    let note = crate::i18n::tx("V's level, street cred, attributes, skill levels and unspent points, perk levels bought (shown only), eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. From patch 2.0 on healing items and grenades recharge by themselves, so their counts no longer limit anything. Other values: use Value search with a number you know.");
     Some(b.finish("Cyberpunk 2077 game data", Checksum::None).with_note(note))
 }
 

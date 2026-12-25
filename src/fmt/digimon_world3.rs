@@ -6,7 +6,8 @@
 //! 0x228 and of the three party partners' levels at 0x244.
 //!
 //! The places come from the published cheat list (almarsguides.com) and were worked out from
-//! public saves.
+//! public saves. The game has no Stone element and no Magic stat: the third element is Ice and
+//! the sixth stat Charisma.
 
 use super::fields::{Builder, Checksum, Kind};
 use super::ps1::{is_save, title};
@@ -59,10 +60,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         for (k, name) in ["HP", "Max HP", "MP", "Max MP"].iter().enumerate() {
             b.ranged(&["Partners", who, name], at + 0x28 + k * 2, Kind::U16, 0, 9999);
         }
-        for (k, name) in ["Attack", "Defense", "Agility", "Wisdom", "Spirit", "Magic"].iter().enumerate() {
+        for (k, name) in ["Attack", "Defense", "Agility", "Wisdom", "Spirit", "Charisma"].iter().enumerate() {
             b.ranged(&["Stats", who, name], at + 0x30 + k * 2, Kind::U16, 0, 999);
         }
-        for (k, name) in ["Fire", "Water", "Stone", "Wind", "Lightning", "Machine", "Dark"].iter().enumerate() {
+        for (k, name) in ["Fire", "Water", "Ice", "Wind", "Lightning", "Machine", "Dark"].iter().enumerate() {
             b.ranged(&["Resistances", who, name], at + 0x3C + k * 2, Kind::U16, 0, 999);
         }
     }

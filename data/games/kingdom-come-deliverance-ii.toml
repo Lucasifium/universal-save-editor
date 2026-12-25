@@ -17,6 +17,11 @@ rows = [
 ]
 
 [[lists]]
+title = "Other groschen stacks"
+path = "/Henry/Other groschen stacks"
+shape = "map"
+
+[[lists]]
 title = "Ammunition"
 path = "/Inventory/Ammunition"
 shape = "map"

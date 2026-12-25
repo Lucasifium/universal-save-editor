@@ -148,7 +148,7 @@ fn person(b: &mut Builder, path: &[&str], f: &dbpf::Flat) {
         }
     }
     p.push("Job performance");
-    b.field(&p, at(0x8A), Kind::U16);
+    b.ranged(&p, at(0x8A), Kind::I16, -100, 100);
     p.pop();
     p.push(crate::i18n::tx("Aspiration score"));
     b.ranged(&p, at(0x14C), Kind::I16, -100, 100);

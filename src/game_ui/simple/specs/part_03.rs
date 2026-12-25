@@ -87,7 +87,7 @@ pub(super) const DEATHLOOP: Spec = Spec {
                 ("Day", "/save/commonState/Progression/m_day"),
                 ("Current location", "/save/commonState/Progression/m_currentLocation"),
                 ("Targets killed this loop", "/save/commonState/Progression/m_killedTargetsCountInLoop"),
-                ("Invasions so far", "/save/commonState/Progression/m_curInvasionCount"),
+                ("Current invasion count", "/save/commonState/Progression/m_curInvasionCount"),
                 ("First loop done", "/save/commonState/Progression/m_firstLoopDone"),
                 ("Golden Loop done", "/save/commonState/Progression/m_goldenLoopDone"),
                 ("Hunter (Julianna) unlocked", "/save/commonState/Progression/m_hunterUnlocked"),
@@ -398,7 +398,8 @@ pub(super) const WORLDBOX: Spec = Spec {
     kind: None,
     markers: &["/mapStats/id_unit", "/actors_data"],
     subtitle: "A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger, ruler stats and traits, the world laws and ages, and what every village has stored.",
-    tiles: &[("Population", "/mapStats/population"), ("Deaths", "/mapStats/deaths")],
+    // mapStats/population is the number of entries in actors_data, counted when the game saves, so it isn't offered.
+    tiles: &[("Deaths", "/mapStats/deaths")],
     sections: &[],
     lists: &[],
     tables: &[Table {
@@ -408,7 +409,9 @@ pub(super) const WORLDBOX: Spec = Spec {
         only: &[],
         cols: &[
             ("Level", "/level"), ("Experience", "/experience"), ("Health", "/health"), ("Hunger", "/hunger"), ("Diplomacy", "/diplomacy"),
-            ("Intelligence", "/intelligence"), ("Stewardship", "/stewardship"), ("Warfare", "/warfare"), ("Age", "/age_overgrowth"), ("Children", "/children"),
+            ("Intelligence", "/intelligence"), ("Stewardship", "/stewardship"), ("Warfare", "/warfare"),
+            // A unit's age is the years since created_time (60 of worldTime each) plus this: a villager grows up at 18.
+            ("Years added to age", "/age_overgrowth"), ("Children", "/children"),
         ],
         names: &[],
     }],
@@ -540,9 +543,9 @@ pub(super) const LONGDRIVE: Spec = Spec {
     accent: (230, 170, 60),
     kind: Some(".NET BinaryFormatter (savedata)"),
     markers: &["/player/hp", "/player/food", "/time"],
-    subtitle: "TLDsaveData.tlds from a save folder of the game. The driver's vitals and the world time; the distance driven is in TLDsaveProp.tldsp (the same folder).",
+    subtitle: "TLDsaveData.tlds from a save folder of the game. The driver's vitals, the world time, and the distance driven and the world seed. TLDsaveProp.tldsp (the same folder) holds those two again: change them in both files.",
     tiles: &[("Health", "/player/hp"), ("Food", "/player/food"), ("Water", "/player/water"), ("Sleep", "/player/sleep")],
-    sections: &[Section { title: "Driver", rows: &[("Health", "/player/hp"), ("Food", "/player/food"), ("Water", "/player/water"), ("Sleep", "/player/sleep"), ("World time", "/time")] }],
+    sections: &[Section { title: "Driver", rows: &[("Health", "/player/hp"), ("Food", "/player/food"), ("Water", "/player/water"), ("Sleep", "/player/sleep"), ("World time", "/time"), ("Distance driven", "/properties/driven"), ("World seed", "/properties/seed")] }],
     lists: &[],
     tables: &[],
 };
@@ -555,7 +558,7 @@ pub(super) const LONGDRIVE_PROP: Spec = Spec {
     accent: (230, 170, 60),
     kind: Some(".NET BinaryFormatter (saveproperties)"),
     markers: &["/driven", "/seed"],
-    subtitle: "TLDsaveProp.tldsp from a save folder of the game: the distance driven and the world seed.",
+    subtitle: "TLDsaveProp.tldsp from a save folder of the game: the distance driven and the world seed. TLDsaveData.tlds (the same folder) holds both again: change them in both files.",
     tiles: &[("Driven", "/driven"), ("Seed", "/seed")],
     sections: &[Section { title: "Trip", rows: &[("Distance driven", "/driven"), ("World seed", "/seed")] }],
     lists: &[],
@@ -697,8 +700,8 @@ pub(super) const DQ11: Spec = Spec {
             ("Max HP", "/Max HP"),
             ("MP", "/MP"),
             ("Max MP", "/Max MP"),
-            ("Attack", "/Attack"),
-            ("Defence", "/Defence"),
+            ("Strength", "/Strength"),
+            ("Resilience", "/Resilience"),
             ("Agility", "/Agility"),
             ("Deftness", "/Deftness"),
             ("Charm", "/Charm"),
@@ -896,7 +899,7 @@ pub(super) const MK7: Spec = Spec {
     accent: (230, 120, 30),
     kind: Some(crate::fmt::nintendo::MK7_KIND),
     markers: &["/Player/Coins"],
-    subtitle: "A decrypted 3DS system0.dat. Coins, StreetPass count, online wins and losses, and VR points.",
+    subtitle: "A decrypted 3DS system file, such as system0.dat. Coins, StreetPass count, online wins and losses, and VR points.",
     tiles: &[("Coins", "/Player/Coins"), ("VR points", "/Player/VR points")],
     sections: &[
         Section {
@@ -948,7 +951,7 @@ pub(super) const DAGGERFALL_UNITY: Spec = Spec {
     accent: (170, 60, 50),
     kind: None,
     markers: &["/playerData/playerEntity/goldPieces", "/playerData/playerEntity/stats/Luck", "/playerData/playerEntity/skills/Archery"],
-    subtitle: "SaveData.txt from a Daggerfall Unity save folder (LocalLow\\Daggerfall Workshop\\Daggerfall Unity\\Saves\\<name>-<n>). Gold carried, level, health, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank. Attributes and skills run 0 to 100.",
+    subtitle: "SaveData.txt from a Daggerfall Unity save folder (LocalLow\\Daggerfall Workshop\\Daggerfall Unity\\Saves\\<name>-<n>). Gold carried, level, health, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank. Attributes and skills run 0 to 100. Fatigue is kept times 64: full is Strength plus Endurance, times 64.",
     tiles: &[("Gold carried", "/playerData/playerEntity/goldPieces"), ("Level", "/playerData/playerEntity/level")],
     sections: &[
         Section {
@@ -959,7 +962,7 @@ pub(super) const DAGGERFALL_UNITY: Spec = Spec {
                 ("Current health", "/playerData/playerEntity/currentHealth"),
                 ("Maximum health", "/playerData/playerEntity/maxHealth"),
                 ("Current magicka", "/playerData/playerEntity/currentMagicka"),
-                ("Current fatigue", "/playerData/playerEntity/currentFatigue"),
+                ("Current fatigue (x64)", "/playerData/playerEntity/currentFatigue"),
             ],
         },
         Section {
@@ -1100,7 +1103,7 @@ pub(super) const MORROWIND: Spec = Spec {
     accent: (170, 140, 90),
     kind: Some(crate::fmt::morrowind::KIND),
     markers: &["/Attributes/Strength"],
-    subtitle: "A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.",
+    subtitle: "A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added. The game works full fatigue out from Strength, Willpower, Agility and Endurance added up, and full magicka from Intelligence, so raise those attributes to raise them.",
     tiles: &[("Level", "/Character/Level"), ("Gold", "/Character/Gold")],
     sections: &[
         Section { title: "Character", rows: &[("Level", "/Character/Level"), ("Progress to next level", "/Character/Progress to next level"), ("Gold", "/Character/Gold")] },
@@ -1174,7 +1177,7 @@ pub(super) const OBLIVION: Spec = Spec {
     subtitle: "An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.",
     tiles: &[("Level", "/Character/Level"), ("Gold", "/Character/Gold")],
     sections: &[
-        Section { title: "Character", rows: &[("Level", "/Character/Level"), ("Gold", "/Character/Gold"), ("Base health", "/Character/Base health")] },
+        Section { title: "Character", rows: &[("Level", "/Character/Level"), ("Gold", "/Character/Gold"), ("Base health", "/Character/Base health"), ("Health gained by levelling", "/Character/Health gained by levelling")] },
         Section {
             title: "Attributes",
             rows: &[
@@ -1250,7 +1253,7 @@ pub(super) const OBLIVION_REMASTERED: Spec = Spec {
     accent: (150, 130, 70),
     kind: Some(crate::fmt::oblivion::KIND_REMASTERED),
     markers: &["/Attributes/Strength"],
-    subtitle: tx("An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it."),
+    subtitle: tx("An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, the health gained by levelling and the carried items of the classic save inside it."),
     tiles: OBLIVION.tiles,
     sections: OBLIVION.sections,
     lists: &[],
@@ -1266,14 +1269,15 @@ pub(super) const WOL: Spec = Spec {
     kind: None,
     markers: &["/PLAYER/flags/meat", "/PLAYER/skills", "/WAA_ID"],
     subtitle: tx("save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and every skill and perk are in the skills list below (skills are levels, perks are 1 or 0). The game stores most numbers as text, so type digits only."),
-    tiles: &[(tx("Meat"), "/PLAYER/flags/meat"), (tx("Level"), "/PLAYER/flags/level"), (tx("XP"), "/PLAYER/flags/xp")],
+    tiles: &[(tx("Meat"), "/PLAYER/flags/meat"), (tx("XP"), "/PLAYER/flags/xp")],
     sections: &[
         Section {
             title: tx("The cowpoke"),
             rows: &[
                 (tx("First name"), "/PLAYER/flags/firstname"), (tx("Last name"), "/PLAYER/flags/lastname"), (tx("Meat"), "/PLAYER/flags/meat"),
-                (tx("Level"), "/PLAYER/flags/level"), (tx("XP"), "/PLAYER/flags/xp"), (tx("Total XP"), "/PLAYER/flags/totalxp"),
-                ("Muscle XP", "/PLAYER/flags/musxp"), ("Mysticality XP", "/PLAYER/flags/mysxp"), ("Moxie XP", "/PLAYER/flags/moxxp"),
+                // The game has no character level: XP is spent on the stats and skills below. The level, totalxp,
+                // musxp, mysxp and moxxp flags stay at 1 and 0 for a whole playthrough, so they are not offered.
+                (tx("XP"), "/PLAYER/flags/xp"),
                 ("Class (1 cow puncher, 2 beanslinger, 3 snake oiler)", "/PLAYER/flags/class"), (tx("Day"), "/PLAYER/flags/day"),
                 (tx("Seconds played"), "/PLAYER/flags/secondsplayed"),
             ],
@@ -1334,7 +1338,7 @@ pub(super) const SOD_STATS: Spec = Spec {
     sections: &[Section {
         title: tx("All travelers"),
         rows: &[
-            (tx("Mastery level"), "/root/total/masteryLevel"), (tx("Mastery points to spend"), "/root/total/currentMasteryPoints"),
+            (tx("Mastery level"), "/root/total/masteryLevel"), (tx("Mastery points"), "/root/total/currentMasteryPoints"),
             (tx("Total mastery points"), "/root/total/totalMasteryPoints"), (tx("Wins"), "/root/total/wins"), (tx("Losses"), "/root/total/loses"),
             (tx("Runs played"), "/root/total/playCount"), (tx("Level ups"), "/root/total/levelUps"), (tx("Kills"), "/root/total/kills"),
             (tx("Deaths"), "/root/total/deaths"), (tx("Gold earned"), "/root/total/earnedGold"), ("Dream dust earned", "/root/total/earnedDreamDust"),
@@ -1395,7 +1399,7 @@ pub(super) const YOUTUBERS_LIFE: Spec = Spec {
     accent: (230, 60, 60),
     kind: Some("SQLite database"),
     markers: &["/savegame/0/money", "/youtuber/0/gaming_exp", "/channel/0/subscribers"],
-    subtitle: tx("<name>_<date>.yls in the Saves folder (a SQLite database, written back as one). You are the first youtuber row, and your channel is the one that youtuber owns; the other youtubers and channels are the game's rivals and friends."),
+    subtitle: tx("<name>_<date>.yls in the Saves folder (a SQLite database, written back as one). You are the first youtuber row, and your channel is the one that youtuber owns; the other youtubers and channels are the game's rivals and friends. Each level is stored beside its EXP, and a higher level goes with more EXP, so change the two together."),
     tiles: &[(tx("Money"), "/savegame/0/money"), (tx("Subscribers"), "/channel/=?id_youtuber=1/subscribers"), (tx("Views"), "/channel/=?id_youtuber=1/views")],
     sections: &[
         Section {
@@ -1424,8 +1428,9 @@ pub(super) const YOUTUBERS_LIFE: Spec = Spec {
         cols: &[
             (tx("Energy"), "/energy"), (tx("Hunger"), "/hunger"), (tx("Social life"), "/social_life"), (tx("Motivation"), "/motivation"),
             (tx("Scripting"), "/scripting"), ("Acting", "/acting"), (tx("Sound"), "/sound"), (tx("Editing"), "/editing"), (tx("Effects"), "/effects"),
-            (tx("Gaming level"), "/gaming"), (tx("Cooking level"), "/cooking"), (tx("Life level"), "/life"), (tx("Music level"), "/music"), (tx("Fashion level"), "/fashion"),
-            (tx("Gaming EXP"), "/gaming_exp"), (tx("Main level"), "/main_level"), (tx("Main EXP"), "/main_exp"), (tx("Perk points"), "/perk"),
+            (tx("Gaming level"), "/gaming"), (tx("Gaming EXP"), "/gaming_exp"), (tx("Cooking level"), "/cooking"), (tx("Cooking EXP"), "/cooking_exp"),
+            (tx("Life level"), "/life"), (tx("Life EXP"), "/life_exp"), (tx("Music level"), "/music"), (tx("Music EXP"), "/music_exp"),
+            (tx("Fashion level"), "/fashion"), (tx("Fashion EXP"), "/fashion_exp"), (tx("Main level"), "/main_level"), (tx("Main EXP"), "/main_exp"), (tx("Perk points"), "/perk"),
         ],
         only: &[],
         names: &[],

@@ -13,7 +13,7 @@ tiles = [
 title = "Resources"
 rows = [
     ["Money", "/NumResources/0"],
-    ["Rice", "/NumResources/1"],
+    ["Wheat", "/NumResources/1"],
     ["Wood", "/NumResources/2"],
     ["Stone", "/NumResources/3"],
 ]

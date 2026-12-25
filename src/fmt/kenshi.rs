@@ -312,7 +312,8 @@ pub fn parse_platoon(d: &[u8]) -> Result<TreeDoc, String> {
                     b.ranged(&["Members", m, "Health", part], at, Kind::F32, -1000, 1000);
                 }
             }
-            for (k, label, lo, hi) in [("blood", "Blood", 0, 1000), ("bleeding", "Bleeding", 0, 1000), ("hung", "Hunger", 0, 1000), ("KO", "Knocked out (time)", 0, 1000)] {
+            // "hung" is how fed the character is, a hundredth of the game's number: 3 for its 300.
+            for (k, label, lo, hi) in [("blood", "Blood", 0, 1000), ("bleeding", "Bleeding", 0, 1000), ("hung", "Hunger (3 is fed, 0 is starving)", 0, 1000), ("KO", "Knocked out (time)", 0, 1000)] {
                 if let Some(at) = med.float(k) {
                     b.ranged(&["Members", m, "Condition", label], at, Kind::F32, lo, hi);
                 }

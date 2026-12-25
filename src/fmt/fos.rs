@@ -583,8 +583,8 @@ fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
     if player.len >= 28 + 3 * n_av * 5 && d[slot(0, 0) + 4] == 0x7C && d[slot(2, n_av - 1) + 4] == 0x7C {
         b.ranged(&["Character", "Experience"], slot(1, AV_XP), Kind::F32Int, 0, 10_000_000);
         b.ranged(&["Character", "Karma"], slot(1, AV_KARMA), Kind::F32Int, -1000, 1000);
-        // The same array holds each skill's permanent bonus: the points spent at level-up
-        // plus skill books, bobbleheads and perks. The game adds it to the skill's base.
+        // The same array holds each skill's permanent bonus, such as what skill books gave. The
+        // points spent at level-up are not in it: a character of level 9 can have 0 everywhere.
         for &(code, name) in if fnv { SKILLS_FNV } else { SKILLS_FO3 } {
             b.ranged(&["Skills", name], slot(1, code), Kind::F32Int, -100, 100);
         }

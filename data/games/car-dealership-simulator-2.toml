@@ -7,7 +7,7 @@ tiles = [
     ["Money", "/**/PlayerMoney"],
     ["Popularity", "/**/DealerPopularity"],
     ["Health", "/playerData/localData/health"],
-    ["Day", "/**/currentDay"],
+    ["Day", "/worldState/worldSaveables/WorldDetails.ab090ed3d3dad094faccacc9c71f6eac/day"],
 ]
 
 [[sections]]

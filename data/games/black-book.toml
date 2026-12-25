@@ -20,3 +20,10 @@ path = "/autosave/value/Items"
 name = ["/Type"]
 cols = [["Count", "/Quantity"]]
 names = [["*", "words"]]
+
+[[tables]]
+title = "Home autosave items"
+path = "/autosaveizba/value/Items"
+name = ["/Type"]
+cols = [["Count", "/Quantity"]]
+names = [["*", "words"]]

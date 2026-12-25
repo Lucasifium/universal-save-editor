@@ -14,12 +14,12 @@ pub fn witcher3(ui: &mut Ui, cx: &mut GameCtx) {
         value_rows(ui, cx, "w3_prog", &[
             ("Skill points spent".into(), "/Geralt/Skill points/Spent".into()),
             ("Experience toward next level".into(), "/Geralt/Experience/Toward next level".into()),
-            ("Total experience".into(), "/Geralt/Experience/Total".into()),
+            ("Experience of earlier levels".into(), "/Geralt/Experience/Earlier levels".into()),
         ]);
         if cx.get("/Geralt/Skill points/Unspent").is_none() {
             ui.weak(tr("This save has no unspent skill points: the game doesn't store a 0, so there's nothing here to raise; earn one in the game first."));
         }
-        ui.weak(tr("The game decides the level from the total experience when it loads, so change both together."));
+        ui.weak(tr("The experience of earlier levels is what the level Geralt has now took in all, so change it together with the level."));
     });
     witcher3_gear(ui, cx);
     witcher3_items(ui, cx);

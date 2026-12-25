@@ -165,6 +165,21 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
             s.put(&mut b, &["Items", &row, stat], Some(node));
         }
     }
+    // What a character wears is not in that list: every character keeps its own items.
+    let mut row = 0;
+    for who in s.inside(&characters).filter_map(|n| of(&n)) {
+        let Some(owner) = s.get(&who, &["name_"]).and_then(|n| s.text(&n)) else { continue };
+        for one in s.get(&who, &["equipItemList_"]).iter().flat_map(|all| s.inside(all)).filter_map(|n| of(&n)) {
+            let Some(name) = s.get(&one, &["name_"]).and_then(|n| s.text(&n)).filter(|n| !n.is_empty()) else { continue };
+            row += 1;
+            let row = row.to_string();
+            b.info(&["Equipment", &row, "Character"], owner.as_str());
+            b.info(&["Equipment", &row, "Name"], name);
+            for (stat, node) in s.get(&one, &["paramBase_"]).iter().flat_map(|all| STATS.iter().zip(s.inside(all))) {
+                s.put(&mut b, &["Equipment", &row, stat], Some(node));
+            }
+        }
+    }
     if b.is_empty() {
         return Err(bad.into());
     }
@@ -219,12 +234,14 @@ mod tests {
     fn save() -> Vec<u8> {
         let mut w = Writer::default();
         let money = w.number("money_", &wide(5_000, 32), None);
+        let worn = [w.text("name_", "Testament"), w.stats("paramBase_", 40)].concat();
         let hero = [
             w.text("name_", "<font 1>Player</font>"),
             w.text("className_", "Thief"),
             w.number("lv_", &120i32.to_le_bytes(), Some(&99_999_999i32.to_le_bytes())),
             w.number("mana_", &[0xFF; 16], None),
             w.stats("paramBase_", 100),
+            w.list("equipItemList_", &worn),
         ]
         .concat();
         let heroes = w.list("charaList_", &hero);
@@ -248,6 +265,8 @@ mod tests {
         assert_eq!(t.view["Characters"]["1"]["SPD"], json!(107));
         assert_eq!(t.view["Characters"]["1"].get("Mana"), None);
         assert_eq!(t.view["Items"]["1"]["HP"], json!(10));
+        assert_eq!(t.view["Equipment"]["1"], json!({"Character": "Player", "Name": "Testament", "HP": 40, "SP": 41, "ATK": 42, "DEF": 43, "INT": 44, "RES": 45, "HIT": 46, "SPD": 47}));
+        t.set("/Equipment/1/ATK", json!(900)).unwrap();
         t.set("/Party/HL", json!(9_000_000_000_000i64)).unwrap();
         t.set("/Characters/1/Level", json!(9_999)).unwrap();
         assert!(t.set("/Characters/1/Level", json!(100_000_000)).is_err());

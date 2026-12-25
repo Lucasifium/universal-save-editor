@@ -64,8 +64,9 @@ fn name(s: &str) -> Option<String> {
     }
 }
 
-/// The number of each airstrike is in two tables. Where both agree they are shown once and
-/// changed together.
+/// The number of each airstrike is in two tables, and the money is the stockpile's and, as
+/// `nCash`, the company's beside the fuel. Where both agree they are shown once and changed
+/// together.
 fn join(all: &mut Map<String, Value>, found: &mut Vec<(String, Span)>) {
     let places: HashMap<&str, usize> = found.iter().enumerate().map(|(i, (p, _))| (p.as_str(), i)).collect();
     let mut pairs = vec![];
@@ -80,7 +81,17 @@ fn join(all: &mut Map<String, Value>, found: &mut Vec<(String, Span)>) {
             }
         }
     }
+    let cash = places.get("/tPmcData/nCash").copied().filter(|_| strikes.get("money").is_some_and(|m| all["tPmcData"]["nCash"] == *m));
+    let money = places.get("/tPmcInteriorData/tStockpileQty/money").copied();
     let mut gone = HashSet::new();
+    if let (Some(first), Some(second)) = (money, cash) {
+        if let Some(pmc) = all["tPmcData"].as_object_mut() {
+            pmc.shift_remove("nCash");
+        }
+        let copy = found[second].1.at.clone();
+        found[first].1.at.extend(copy);
+        gone.insert(second);
+    }
     for (first, second, name) in pairs {
         // Left in the view, the copy would still show the old number after an edit.
         if let Some(stock) = all["tPmcData"]["tStockpile"][&name].as_object_mut() {
@@ -210,6 +221,20 @@ mod tests {
         let text = String::from_utf8(t.to_bytes().unwrap()).unwrap();
         assert_eq!(text.matches("7.000000").count(), 2);
         assert!(t.set("/tPmcInteriorData/tStockpileQty/moab", json!(-1)).is_err());
+    }
+
+    #[test]
+    fn money_is_changed_in_the_cash_too() {
+        let text = String::from_utf8(TEXT.to_vec()).unwrap().replace("[\"nFuel\"]", "[\"nCash\"] = 979196800.000000,\n[\"nFuel\"]");
+        let mut t = parse(text.as_bytes()).unwrap();
+        assert!(t.view_and_editable().1.get("/tPmcData/nCash").is_none());
+        t.set(MENU[0].1, json!(5000)).unwrap();
+        let out = String::from_utf8(t.to_bytes().unwrap()).unwrap();
+        assert!(out.contains("[\"money\"] = 5000.000000,") && out.contains("[\"nCash\"] = 5000.000000,"));
+        assert_eq!(parse(out.as_bytes()).unwrap().view, t.view);
+        // A cash of its own stays apart.
+        let apart = parse(text.replace("[\"nCash\"] = 979196800", "[\"nCash\"] = 12").as_bytes()).unwrap();
+        assert_eq!(apart.view["tPmcData"]["nCash"], json!(12));
     }
 
     #[test]

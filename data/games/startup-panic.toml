@@ -3,7 +3,7 @@ tab = "Company"
 accent = [90, 120, 230]
 kind = ".NET BinaryFormatter (List)"
 markers = ["/0/_companyProperties/_cash", "/0/_companyProperties/contractpoint", "/0/_companyProperties/traitpoint"]
-subtitle = '<name>.gd (one file per slot) from AppData\LocalLow\Algorock\Startup Panic. Cash, trait points, contract points and the skills of every employee. Close the game first.'
+subtitle = '<name>.gd from AppData\LocalLow\Algorock\Startup Panic. The file holds a list of games; this screen shows the first one, and the others are in the Tree. Cash, trait points, contract points and the skills of every employee. Close the game first.'
 tiles = [
     ["Cash", "/0/_companyProperties/_cash"],
     ["Trait points", "/0/_companyProperties/traitpoint"],

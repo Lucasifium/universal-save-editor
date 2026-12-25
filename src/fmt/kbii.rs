@@ -134,10 +134,13 @@ fn item(id: &str) -> Option<(&'static str, String)> {
     Some(("Gear", format!("{} ({what})", spaced(rest))))
 }
 
-/// "Nos_Healer_03" as "Healer, rank 3".
+/// "Nos_Healer_03" as "Healer (Nos), rank 3". The first part is the unit's side in the game's
+/// own letters; it stays in the name because two sides can have a unit of one name ("Nos_Knight"
+/// and "Und_Knight" are different units).
 fn unit(id: &str) -> Option<String> {
-    let (name, rank) = id.split_once('_')?.1.rsplit_once("_0")?;
-    Some(format!("{}, rank {rank}", spaced(name)))
+    let (side, rest) = id.split_once('_')?;
+    let (name, rank) = rest.rsplit_once("_0")?;
+    Some(format!("{} ({side}), rank {rank}", spaced(name)))
 }
 
 struct Reader {
@@ -276,13 +279,13 @@ mod tests {
             assert_eq!(t.view["Hero"]["Gold"], 2979);
             assert_eq!(t.view["Scrolls"], serde_json::json!({ "Golem Summon 1": 2 }));
             assert_eq!(t.view["Gear"], serde_json::json!({ "Amber (ring)": 1 }));
-            assert_eq!(t.view["Army"], serde_json::json!({ "Healer, rank 1": 5 }));
-            assert_eq!(t.view["Reserve"], serde_json::json!({ "Archer, rank 1": 3 }));
+            assert_eq!(t.view["Army"], serde_json::json!({ "Healer (Nos), rank 1": 5 }));
+            assert_eq!(t.view["Reserve"], serde_json::json!({ "Archer (Und), rank 1": 3 }));
             assert!(!t.editable.contains_key("/Hero/Level"));
             assert!(t.set("/Hero/Talent points", Value::from(129)).is_err());
             t.set("/Hero/Gold", Value::from(1_000_000)).unwrap();
             t.set("/Hero/Talent points", Value::from(12)).unwrap();
-            t.set("/Reserve/Archer, rank 1", Value::from(25)).unwrap();
+            t.set("/Reserve/Archer (Und), rank 1", Value::from(25)).unwrap();
             let out = t.to_bytes().unwrap();
             assert_eq!(out.len(), d.len() + 5 * if wide { 2 } else { 1 });
             assert_eq!(parse(&out).unwrap().view, t.view);

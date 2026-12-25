@@ -20,7 +20,8 @@ const TO_WORLD: usize = 42;
 const PLACES: std::ops::Range<usize> = 0x40..0x400;
 
 const MOST_GILT: i64 = 9_999_999;
-const MOST_COINS: i64 = 999;
+/// The coins Death holds are the entries of this part of the inventory, one each; their number follows.
+const COINS: &[u8] = b"\x12\0BoatmanCoinSpecial\xE8\x03\0\0";
 /// Death carries five of each kind of potion.
 const MOST_POTIONS: i64 = 5;
 const TO_COUNT: usize = 0x1D;
@@ -72,7 +73,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     // Cheat tools go past the game's limit: what the save has can stay.
     b.ranged(&["Hero", "Gilt"], purse, Kind::I32, 0, MOST_GILT.max(u32_at(d, purse).map_or(0, i64::from)));
-    b.ranged(&["Hero", "Boatman coins"], purse + 4, Kind::I32, 0, MOST_COINS);
+    if let Some(coins) = only(d, COINS).and_then(|at| u32_at(d, at + COINS.len())) {
+        b.info(&["Hero", "Boatman coins"], coins);
+    }
     for (shown, id) in POTIONS {
         if let Some(at) = only(d, id).map(|at| at + id.len() + TO_COUNT).filter(|at| u32_at(d, *at).is_some_and(|n| i64::from(n) <= MOST_POTIONS)) {
             b.ranged(&["Hero", shown], at, Kind::I32, 0, MOST_POTIONS);
@@ -115,7 +118,7 @@ mod tests {
         d[LEVEL..LEVEL + 4].copy_from_slice(&12u32.to_le_bytes());
         text(&mut d, "Z1_MD1_Rm00");
         d.extend(MARK);
-        for n in [1500i32, 7, 900] {
+        for n in [1500i32, 94_074, 900] {
             d.extend(n.to_le_bytes());
         }
         d.extend(400f32.to_le_bytes());
@@ -128,6 +131,8 @@ mod tests {
             d.extend([0; TO_COUNT]);
             d.extend(3u32.to_le_bytes());
         }
+        d.extend(COINS);
+        d.extend(7u32.to_le_bytes());
         d.extend(SKILLS);
         d.extend(3u32.to_le_bytes());
         for (name, points) in [("death/skill_teleport_slash", 2), ("death/skill_reaperform", 0), ("death/skill_ice_crows", 1)] {
@@ -153,6 +158,8 @@ mod tests {
         assert_eq!(again.view["Skills"]["Ice Crows"], 3);
         assert!(doc.set("/Skills/Ice Crows", json!(4)).is_err());
         assert!(!doc.editable.contains_key("/Hero/Level"));
+        // The coins are counted from the inventory, not taken from the number beside the gilt.
+        assert!(!doc.editable.contains_key("/Hero/Boatman coins"));
     }
 
     #[test]

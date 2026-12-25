@@ -360,7 +360,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         at += i.data.len();
     }
     b.inside(d, put);
-    Ok(b.finish(KIND, Checksum::None))
+    // The character sheet shows more: the game adds a share of the attributes to every skill.
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Skills are the points put into them. The game adds a share of the attributes on top, so its character sheet shows more.")))
 }
 
 #[cfg(test)]

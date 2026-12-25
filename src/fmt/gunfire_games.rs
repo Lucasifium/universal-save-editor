@@ -415,6 +415,7 @@ fn remnant(d: &[u8], at: usize) -> Option<TreeDoc> {
         let fragments = fragments.iter().find(|r| outer.class(r, "CurrencyType").is_some_and(|(_, c)| short(c) == "Resource_Special_GlowingFragment")).and_then(|r| outer.int(r, "Quantity"));
         let all = characters(objects);
         let mut used = Map::new();
+        let mut tied = false;
         for (i, (own, base)) in all.iter().enumerate() {
             let kind = get(&own.props, "Archetype", "SoftObjectProperty").and_then(|p| text(d, p.at)).map(|(t, _)| spaced(short(&t).trim_start_matches("Archetype_").trim_end_matches("_UI"))).unwrap_or_default();
             let who = format!("{} {kind}", i + 1).trim().to_string();
@@ -443,9 +444,11 @@ fn remnant(d: &[u8], at: usize) -> Option<TreeDoc> {
                         if let Some((at, n)) = a.int(values, "Quantity") {
                             let path = ["Materials", &add(&mut used, &mine(name))];
                             b.ranged(&path, at, Kind::I32, 1, *most);
-                            // The account keeps the fragments as well.
-                            if let Some((copy, _)) = fragments.filter(|f| f.1 == n && *name == "Glowing Fragment" && all.len() == 1) {
+                            // The account keeps the fragments as well: the count of the first
+                            // character that has the same number goes there too.
+                            if let Some((copy, _)) = fragments.filter(|f| f.1 == n && *name == "Glowing Fragment" && !tied) {
                                 b.mirror(&path, copy);
+                                tied = true;
                             }
                         }
                     } else if let Some(rest) = id.strip_prefix("Consumable_") {

@@ -453,7 +453,7 @@ fn generals(d: &[u8]) -> Option<TreeDoc> {
         return None;
     }
     let (base, p) = chunk(d, "CHUNK_Players")?;
-    let players = u32_at(p, 1).filter(|n| p[0] == 1 && (1..=16).contains(n))? as usize;
+    let players = u32_at(p, 1).filter(|n| p[0] == 1 && (2..=16).contains(n))? as usize;
     // Version 8 of a player, version 1 of the money, the amount, the upgrades, not bought early.
     let start = |at: usize| {
         let lists_empty = p.get(at + 9..at + 15) == Some(&[1, 0, 0, 1, 0, 0]);
@@ -464,7 +464,8 @@ fn generals(d: &[u8]) -> Option<TreeDoc> {
         return None;
     }
     let mut b = Builder::new(d);
-    for (i, at) in starts.iter().enumerate() {
+    // The first player is always the neutral one, which nobody plays.
+    for (i, at) in starts.iter().enumerate().skip(1) {
         let to = starts.get(i + 1).copied().unwrap_or(p.len());
         let name = format!("Player {}", i + 1);
         let row = |label: &'static str| ["Players".to_string(), name.clone(), label.to_string()];
@@ -638,8 +639,8 @@ mod tests {
     }
 
     fn generals_save() -> Vec<u8> {
-        let mut p = vec![1, 2, 0, 0, 0];
-        for (money, points) in [(10_000u32, 1u32), (500, 3)] {
+        let mut p = vec![1, 3, 0, 0, 0];
+        for (money, points) in [(0u32, 1u32), (500, 3), (10_000, 1)] {
             p.extend([8, 1]);
             p.extend(money.to_le_bytes());
             p.extend([0, 0, 0, 1, 0, 0, 1, 0, 0, 9, 9, 9]);
@@ -658,9 +659,11 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.view["Players"]["Player 2"], json!({"Money": 500, "Rank": 1, "General's points": 3}));
         doc.set("/Players/Player 2/Money", json!(50_000)).unwrap();
-        doc.set("/Players/Player 1/General's points", json!(9)).unwrap();
+        assert!(doc.view["Players"].get("Player 1").is_none());
+        assert!(crate::game_ui::detect(&doc.kind_name, &doc.view).is_some());
+        doc.set("/Players/Player 3/General's points", json!(9)).unwrap();
         let back = parse(&doc.to_bytes().unwrap()).unwrap();
-        assert_eq!((&back.view["Players"]["Player 2"]["Money"], &back.view["Players"]["Player 1"]["General's points"]), (&json!(50_000), &json!(9)));
+        assert_eq!((&back.view["Players"]["Player 2"]["Money"], &back.view["Players"]["Player 3"]["General's points"]), (&json!(50_000), &json!(9)));
         for n in 0..d.len() {
             assert!(parse(&d[..n]).is_none());
         }

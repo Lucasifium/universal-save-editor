@@ -3,7 +3,7 @@ tab = "Company"
 accent = [90, 130, 110]
 kind = "MechCommander 2 save"
 markers = ["/Company/C-Bills", "/Pilots"]
-subtitle = '''.fit saves from data\savegame in the game's folder. Packed .sav files don't open here. C-Bills, and each pilot's rank, gunnery, piloting and kills. Close the game first.'''
+subtitle = '''.fit saves from data\savegame in the game's folder. Packed .sav files don't open here. C-Bills, and each pilot's rank, gunnery, piloting and kills. The game sets the rank from gunnery and piloting, so it is only shown. Close the game first.'''
 tiles = [
     ["C-Bills", "/Company/C-Bills"],
 ]
@@ -16,5 +16,5 @@ cols = [
     ["Rank", "/Rank"],
     ["Gunnery", "/Gunnery"],
     ["Piloting", "/Piloting"],
-    ["Kills", "/Kills"],
+    ["Mech kills", "/Kills"],
 ]

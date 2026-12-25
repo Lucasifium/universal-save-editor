@@ -73,6 +73,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         t.show(&["Hero", "Name"], String::from_utf8_lossy(&d[at]).trim_matches('"'));
     }
     t.whole(&["Hero", "Memory"], number(d, &hero, "memory", 1), 0, 99_999_999);
+    // The healing item (the "HealthPotion" of the bag) is filled up to this at every rest.
+    t.whole(&["Hero", "Heroic Icon charges"], number(d, &hero, "maxIconUses", 1), 1, 99);
     for (label, name) in STATS {
         t.whole(&["Stats", label], number(d, &hero, name, 1), 1, 99);
     }

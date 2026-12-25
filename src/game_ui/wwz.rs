@@ -13,6 +13,9 @@ const CLASSES: &str = "/UserProgression/PVE/perksProgressionJson/data";
 /// in a file of their own with levels in place of tiers.
 static ARSENALS: [&str; 2] = ["/UserProgression/PVE/firearmsProgressionJson/firearms", "/UserFirearms/firearmsProgressionRevampJson/firearms"];
 const TOP_WEAPON_LEVEL: i64 = 15;
+/// Set in the older list once the game has carried its weapons over to the file of their own; the list stays
+/// behind in the save as it was.
+const MOVED: &str = "/UserProgression/PVE/firearmsProgressionJson/revampTransitionDone";
 
 /// The classes in the order the save lists them.
 static CLASS_NAMES: [&str; 8] =
@@ -221,6 +224,12 @@ fn prestige(ui: &mut Ui, cx: &mut GameCtx, p: &str) {
 
 fn weapons(ui: &mut Ui, cx: &mut GameCtx) {
     let Some((base, list)) = ARSENALS.iter().find_map(|b| Some((*b, cx.get(b)?.as_object()?))) else { return };
+    if base == ARSENALS[0] && cx.get(MOVED).and_then(Value::as_bool) == Some(true) {
+        panel(ui, tr("Weapons"), |ui| {
+            ui.weak(tr("The game has moved this save's weapons to user_firearms.dat beside it. Open that file to change them."));
+        });
+        return;
+    }
     let mut rows: Vec<(String, String, bool, usize, usize)> = list
         .iter()
         .map(|(k, w)| {

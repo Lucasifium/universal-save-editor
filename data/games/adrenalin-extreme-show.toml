@@ -3,13 +3,13 @@ tab = "Driver"
 accent = [200, 170, 50]
 kind = "INI / config"
 markers = ["/game/money", "/car/model"]
-subtitle = '''local_player.cfg from <game folder>\Game. Money. Close the game first.'''
+subtitle = '''local_player.cfg from <game folder>\Game. The money a new game starts with. Close the game first.'''
 tiles = [
-    ["Money", "/game/money"],
+    ["Starting money", "/game/money"],
 ]
 
 [[sections]]
 title = "Driver"
 rows = [
-    ["Money", "/game/money"],
+    ["Starting money", "/game/money"],
 ]

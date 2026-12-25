@@ -3,7 +3,7 @@ tab = "Mario"
 accent = [200, 60, 60]
 kind = "Paper Mario: The Thousand-Year Door save"
 markers = ["/Info/Slots in use"]
-subtitle = '''A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power.'''
+subtitle = '''A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power. A new Max HP or Max FP also moves the base figure the game adds its badges to.'''
 tiles = [
     ["Slots in use", "/Info/Slots in use"],
 ]
@@ -23,8 +23,6 @@ rows = [
     ["Max FP", "/Slot 1/Mario/Max FP"],
     ["BP", "/Slot 1/Mario/BP"],
     ["Max BP", "/Slot 1/Mario/Max BP"],
-    ["Base HP", "/Slot 1/Mario/Base HP"],
-    ["Base FP", "/Slot 1/Mario/Base FP"],
     ["Star Power", "/Slot 1/Mario/Star Power"],
     ["Star Power (max)", "/Slot 1/Mario/Star Power (max)"],
 ]
@@ -44,8 +42,6 @@ rows = [
     ["Max FP", "/Slot 2/Mario/Max FP"],
     ["BP", "/Slot 2/Mario/BP"],
     ["Max BP", "/Slot 2/Mario/Max BP"],
-    ["Base HP", "/Slot 2/Mario/Base HP"],
-    ["Base FP", "/Slot 2/Mario/Base FP"],
     ["Star Power", "/Slot 2/Mario/Star Power"],
     ["Star Power (max)", "/Slot 2/Mario/Star Power (max)"],
 ]
@@ -65,8 +61,6 @@ rows = [
     ["Max FP", "/Slot 3/Mario/Max FP"],
     ["BP", "/Slot 3/Mario/BP"],
     ["Max BP", "/Slot 3/Mario/Max BP"],
-    ["Base HP", "/Slot 3/Mario/Base HP"],
-    ["Base FP", "/Slot 3/Mario/Base FP"],
     ["Star Power", "/Slot 3/Mario/Star Power"],
     ["Star Power (max)", "/Slot 3/Mario/Star Power (max)"],
 ]
@@ -86,8 +80,6 @@ rows = [
     ["Max FP", "/Slot 4/Mario/Max FP"],
     ["BP", "/Slot 4/Mario/BP"],
     ["Max BP", "/Slot 4/Mario/Max BP"],
-    ["Base HP", "/Slot 4/Mario/Base HP"],
-    ["Base FP", "/Slot 4/Mario/Base FP"],
     ["Star Power", "/Slot 4/Mario/Star Power"],
     ["Star Power (max)", "/Slot 4/Mario/Star Power (max)"],
 ]

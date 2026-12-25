@@ -72,6 +72,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.tick(&["Player", "Gold key"], NAME + 22, Kind::U16, 0);
     b.tick(&["Player", "Silver key"], NAME + 22, Kind::U16, 1);
     b.named(&["Player", "Best weapon"], NAME + 24, Kind::U16, &WEAPONS);
+    // The weapon in hand and the one chosen follow, as when the game hands a better weapon over: the game only
+    // lets a weapon up to the best one be chosen.
+    b.mirror(&["Player", "Best weapon"], NAME + 26);
+    b.mirror(&["Player", "Best weapon"], NAME + 28);
     Ok(b.finish(KIND, Checksum::Custom(add_up)))
 }
 
@@ -114,6 +118,16 @@ mod tests {
             d[end..].copy_from_slice(&(was + 2 * (99 - 26)).to_le_bytes());
             assert_eq!(out, d);
         }
+    }
+
+    #[test]
+    fn the_best_weapon_is_put_in_hand() {
+        let d = sample(80);
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Player/Best weapon", "Chain gun".into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[NAME + 24..NAME + 30], [3, 0, 3, 0, 3, 0]);
+        assert!(looks(&out));
     }
 
     #[test]

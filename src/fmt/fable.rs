@@ -50,7 +50,7 @@ const fn field(label: &'static str, component: &'static [u8], name: &'static str
 }
 
 /// `StatExperiencePoints` is a list: a count of 3, then strength, skill and will.
-const FIELDS: [FieldSpec; 8] = [
+const FIELDS: [FieldSpec; 9] = [
     field("Gold", STATS, "Money", 0, Ty::I32, 0, 999_999_999),
     field("Morality", STATS, "Morality", 0, Ty::I32, -2000, 2000),
     field("Renown level", STATS, "RenownLevel", 0, Ty::I32, 0, 7),
@@ -59,6 +59,8 @@ const FIELDS: [FieldSpec; 8] = [
     field("Strength experience", EXPERIENCE, "StatExperiencePoints", 4, Ty::I32, 0, 999_999),
     field("Skill experience", EXPERIENCE, "StatExperiencePoints", 8, Ty::I32, 0, 999_999),
     field("Will experience", EXPERIENCE, "StatExperiencePoints", 12, Ty::I32, 0, 999_999),
+    // The renown earned: the level goes up with it (about 20,000 is level 6, 36,000 and more level 7).
+    field("Renown", STATS, "RenownTotal", 0, Ty::I32, 0, 999_999),
 ];
 
 #[derive(Clone, Copy, Debug, PartialEq)]
@@ -325,7 +327,7 @@ mod tests {
 
     fn cell(gold: i32) -> Vec<u8> {
         let mut c = b"PlayerCreature\0junk\0CTCHeroStats\0\0\0\0\0\x40\0\0\0".to_vec();
-        for (name, v) in [("Morality", 300i32.to_le_bytes()), ("Age", 18.5f32.to_le_bytes()), ("Money", gold.to_le_bytes()), ("RenownLevel", 2i32.to_le_bytes())] {
+        for (name, v) in [("Morality", 300i32.to_le_bytes()), ("Age", 18.5f32.to_le_bytes()), ("Money", gold.to_le_bytes()), ("RenownLevel", 2i32.to_le_bytes()), ("RenownTotal", 1500i32.to_le_bytes())] {
             c.extend(crc(name.as_bytes()).to_le_bytes());
             c.extend(v);
         }
@@ -406,6 +408,8 @@ mod tests {
             doc.set("/Hero/Gold", Value::from(999_999)).unwrap();
             doc.set("/Hero/Morality", Value::from(-1000)).unwrap();
             doc.set("/Hero/Skill experience", Value::from(777)).unwrap();
+            assert_eq!(doc.view.pointer("/Hero/Renown"), Some(&Value::from(1500)));
+            doc.set("/Hero/Renown", Value::from(40_000)).unwrap();
             assert!(doc.set("/Hero/Morality", Value::from(2001)).is_err());
             assert!(doc.set("/Hero/Age", Value::from(66)).is_err());
             let out = doc.to_bytes().unwrap();
@@ -416,6 +420,7 @@ mod tests {
             let back = parse(&out).unwrap();
             assert_eq!(*back.view, *doc.view);
             assert_eq!(back.view.pointer("/Hero/Renown level").unwrap(), 2);
+            assert_eq!(back.view.pointer("/Hero/Renown").unwrap(), 40_000);
             let old = open(&out).unwrap();
             assert!(find(&old.chunk1, &deflate(&cell(5))).is_some(), "the copy from the other region stays");
         }

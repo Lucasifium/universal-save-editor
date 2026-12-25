@@ -178,7 +178,7 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
                         "xp" => "XP",
                         "augmentCapacity" => "Augment capacity",
                         "slotPoints" => "Slot points",
-                        "skillTreePoints" => "Skill points",
+                        "skillTreePoints" => "Skill points earned",
                         _ => "Health",
                     };
                     if !m.contains_key(label) {
@@ -245,7 +245,7 @@ mod tests {
         assert_eq!(doc.view["Techpriests"].as_array().unwrap().len(), 1);
         assert!(doc.view["Techpriests"][0].get("Health").is_none());
         doc.set("/Ark/Blackstone", Value::from(5000)).unwrap();
-        doc.set("/Techpriests/0/Skill points", Value::from(99)).unwrap();
+        doc.set("/Techpriests/0/Skill points earned", Value::from(99)).unwrap();
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
         assert_eq!(out, S.replace("\"data\": 96", "\"data\": 5000").replace("\"skillTreePoints\": 7", "\"skillTreePoints\": 99"));
     }

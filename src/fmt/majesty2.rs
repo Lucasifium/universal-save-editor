@@ -136,7 +136,7 @@ impl Reader<'_> {
             let id = self.text("{unit_type \"", here)?;
             let name = CLASSES.iter().find(|(c, _)| *c == id).map_or(id, |(_, n)| n.to_string());
             let mut lord = Map::from_iter([("Hero".to_string(), Value::from(name))]);
-            for (label, key, whole) in [("Level", "{unit_level ", true), ("Experience", "{exp ", false), ("Health", "{max_health ", false), ("Gold", "{gold ", false)] {
+            for (label, key, whole) in [("Level", "{unit_level ", true), ("Experience", "{exp ", false), ("Max health", "{max_health ", false), ("Gold", "{gold ", false)] {
                 if let Some(v) = self.number(key, here, format!("/Lords/{}/{label}", lords.len()), whole) {
                     lord.insert(label.into(), v);
                 }

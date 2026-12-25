@@ -68,8 +68,9 @@ pub(super) const DISCO: Spec = Spec {
                 ("Level", "/playerCharacter/Level"),
                 ("Experience", "/playerCharacter/XpAmount"),
                 ("Skill points to spend", "/playerCharacter/SkillPoints"),
-                ("Health (Endurance pool)", "/playerCharacter/healingPools/ENDURANCE"),
-                ("Morale (Volition pool)", "/playerCharacter/healingPools/VOLITION"),
+                // The healing items in hand, as counts; the health and morale lost are with the skills.
+                ("Healing charges: health", "/playerCharacter/healingPools/ENDURANCE"),
+                ("Healing charges: morale", "/playerCharacter/healingPools/VOLITION"),
             ],
         },
         Section {
@@ -339,8 +340,8 @@ pub(super) const OPENXCOM: Spec = Spec {
         rows: &[
             ("Funds", "/funds/Current"), ("Months passed", "/monthsPassed"), ("Days passed", "/daysPassed"),
             ("Difficulty (0 beginner, 1 experienced, 2 veteran, 3 genius, 4 superhuman)", "/difficulty"),
-            ("Scientists in the first base", "/bases/0/scientists"), ("Engineers in the first base", "/bases/0/engineers"),
-            ("Scientists in the second base", "/bases/1/scientists"), ("Engineers in the second base", "/bases/1/engineers"),
+            ("Unassigned scientists in the first base", "/bases/0/scientists"), ("Unassigned engineers in the first base", "/bases/0/engineers"),
+            ("Unassigned scientists in the second base", "/bases/1/scientists"), ("Unassigned engineers in the second base", "/bases/1/engineers"),
         ],
     }],
     lists: &[
@@ -889,7 +890,7 @@ pub(super) const NIER_REPLICANT: Spec = Spec {
         path: "",
         name: &[],
         only: &["NieR 1", "NieR 2", "NieR 3", "Kaine 1", "Kaine 2", "Kaine 3", "NieR (after ending D)"],
-        cols: &[("Health", "/Health"), ("Level (shown minus one)", "/Level (shown level minus one)"), ("Experience", "/Experience"), ("Money", "/Money")],
+        cols: &[("Health (NieR)", "/Health"), ("Level (NieR, shown minus one)", "/Level (shown level minus one)"), ("Experience (NieR)", "/Experience"), ("Health (Kaine)", "/Health (Kaine)"), ("Level (Kaine, shown minus one)", "/Level (Kaine, shown level minus one)"), ("Experience (Kaine)", "/Experience (Kaine)"), ("Money", "/Money")],
         names: &[],
     }],
 };

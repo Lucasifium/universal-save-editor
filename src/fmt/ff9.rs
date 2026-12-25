@@ -162,6 +162,13 @@ pub fn parse(plain: &[u8]) -> Result<TreeDoc, String> {
             f("Strength", -51, Kind::U8, 1, 99);
             f("Magic", -52, Kind::U8, 1, 99);
             f("Spirit", -50, Kind::U8, 1, 50);
+            // The maximum before abilities such as HP+10% stands 52 bytes earlier, and the game
+            // builds the maximum from it. Without such an ability the two are equal and stay so.
+            for (k, at) in [("Max HP", r - 4), ("Max MP", r - 2)] {
+                if plain[at..at + 2] == plain[at - 52..at - 50] {
+                    b.mirror(&[sl, "Party", who, k], at - 52);
+                }
+            }
             let list = ABILITIES.get(plain[(r as isize + ABILITY_LIST) as usize] as usize).copied().unwrap_or(&[]);
             for (i, (cost, name)) in list.iter().enumerate() {
                 let at = r + AP + i;
@@ -314,9 +321,12 @@ mod tests {
         doc.set("/Slot 1 file 2/Items/Ore", serde_json::Value::from(3)).unwrap();
         assert!(doc.set("/Slot 1 file 2/Abilities/Zidane/Flee", serde_json::Value::from(41)).is_err());
         doc.set("/Slot 1 file 2/Abilities/Zidane/Bandit", serde_json::Value::from(40)).unwrap();
+        doc.set("/Slot 1 file 2/Party/Zidane/Max MP", serde_json::Value::from(300)).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(out[s + INVENTORY + 4..s + INVENTORY + 8], [2, 221, 3, 254]);
         assert_eq!(out[s + FIRST_NAME + AP + 47], 40);
+        // Max MP and the copy before abilities, which was equal.
+        assert_eq!((&out[s + FIRST_NAME - 2..s + FIRST_NAME], &out[s + FIRST_NAME - 54..s + FIRST_NAME - 52]), (&[44u8, 1][..], &[44u8, 1][..]));
         assert_eq!(*parse(&out).unwrap().view, *doc.view);
         assert_eq!(u32::from_le_bytes(out[s + GIL..s + GIL + 4].try_into().unwrap()), 99999);
         assert_eq!(out[s + INVENTORY..s + INVENTORY + 4], [50, 237, 3, 255]);

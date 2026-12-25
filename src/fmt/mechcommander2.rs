@@ -44,7 +44,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let Some(file) = line(d, &part, "st FileName") else { continue };
         let who = call_sign(String::from_utf8_lossy(&d[file]).trim_matches('"'));
         let who = who.as_str();
-        t.whole(&["Pilots", who, "Rank"], line(d, &part, "l Rank"), 0, 4);
+        // Shown only: on loading, the game sets the rank from the average of gunnery and piloting.
+        if let Some(at) = line(d, &part, "l Rank") {
+            t.show(&["Pilots", who, "Rank"], String::from_utf8_lossy(&d[at]).trim().parse::<i64>().unwrap_or(0));
+        }
         t.decimal(&["Pilots", who, "Gunnery"], line(d, &part, "f Gunnery"), 0.0, 100.0, 6);
         t.decimal(&["Pilots", who, "Piloting"], line(d, &part, "f Piloting"), 0.0, 100.0, 6);
         t.whole(&["Pilots", who, "Kills"], line(d, &part, "l Kills"), 0, 9999);
@@ -66,8 +69,11 @@ mod tests {
         assert!(doc.view.pointer("/Pilots/Bubba (second set)/Kills").is_none());
         doc.set("/Company/C-Bills", 750_000.into()).unwrap();
         doc.set("/Pilots/Bubba/Gunnery", crate::tree::num(98.5)).unwrap();
-        doc.set("/Pilots/Bubba (second set)/Rank", 4.into()).unwrap();
-        let want = s.replace("CBills = 500", "CBills = 750000").replace("61.000000", "98.500000").replace("Rank = 0", "Rank = 4");
+        // The rank is shown only, in both sets.
+        assert_eq!(doc.view.pointer("/Pilots/Bubba (second set)/Rank").unwrap(), 0);
+        assert!(!doc.editable.contains_key("/Pilots/Bubba/Rank"));
+        assert!(!doc.editable.contains_key("/Pilots/Bubba (second set)/Rank"));
+        let want = s.replace("CBills = 500", "CBills = 750000").replace("61.000000", "98.500000");
         assert_eq!(doc.to_bytes().unwrap(), want.as_bytes());
     }
 }

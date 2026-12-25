@@ -84,6 +84,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Slots", &slot, "Character"], if vergil { "Vergil" } else { "Dante" });
         b.ranged(&["Slots", &slot, "Red orbs"], at + 4, Kind::U32, 0, 999_999_999);
         b.ranged(&["Slots", &slot, "Health"], at + health, Kind::F32Int, 1, 20_000);
+        // The Devil Trigger gauge is the next number: 3,000 with the power, and 1,000 more for each
+        // purple orb. The orbs among the items are only the count of them.
+        b.ranged(&["Slots", &slot, "Magic"], at + health + 4, Kind::F32Int, 0, 10_000);
         for (item, o, most) in ITEMS {
             b.ranged(&["Slots", &slot, "Items", item], at + o, Kind::U8, 0, most);
         }
@@ -152,11 +155,14 @@ mod tests {
             assert_eq!(doc.view.pointer("/Slots/Slot 3/Character").and_then(|v| v.as_str()), Some("Vergil"));
             assert!(doc.view.pointer("/Slots/Slot 2").is_none() && doc.view.pointer("/Slots/Slot 3/Style levels").is_none());
             doc.set("/Slots/Slot 1/Red orbs", 50_000.into()).unwrap();
+            doc.set("/Slots/Slot 1/Magic", 10_000.into()).unwrap();
             doc.set("/Slots/Slot 1/Style levels/Royalguard", 3.into()).unwrap();
             doc.set("/Slots/Slot 1/Style experience/Royalguard", 99_999.into()).unwrap();
             assert!(doc.set("/Slots/Slot 1/Items/Gold orbs", 4.into()).is_err());
             let out = doc.to_bytes().unwrap();
             assert_eq!(slots(&out).len(), 2);
+            let health = shape(&d).unwrap().health;
+            assert_eq!(out[first + health + 4..][..4], 10_000f32.to_le_bytes());
             assert_eq!((out[first + levels + if record.is_some() { 12 } else { 3 }], out[first + 2 * slot..] == d[first + 2 * slot..]), (2, true));
         }
     }

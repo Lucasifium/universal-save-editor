@@ -48,6 +48,7 @@ pub fn eu4(ui: &mut Ui, cx: &mut GameCtx) {
         // Codes without a known name (compressed ironman saves) stay in Advanced.
         let rows = scalar_rows(cx, &c, |k, v| v.is_number() && !k.starts_with("0x") && (q.is_empty() || k.contains(&q)));
         egui::ScrollArea::vertical().show_list(ui, "eu4_c", 360.0, |ui| value_rows(ui, cx, "eu4_rows", &rows));
+        ui.weak(tr("Development and the number of cities are totals of the country's provinces (base tax, production and manpower): changing a total here does not change the provinces."));
     });
     ui.weak(tr("Stability runs \u{2212}3 to 3; prestige and legitimacy up to 100. Ironman saves are edited in place and stay ironman; the game may stop awarding achievements for an edited campaign."));
 }

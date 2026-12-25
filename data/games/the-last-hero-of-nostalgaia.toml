@@ -3,9 +3,10 @@ tab = "Hero"
 accent = [150, 90, 160]
 kind = "The Last Hero of Nostalgaia save"
 markers = ["/Hero/Memory", "/Stats/Vitality"]
-subtitle = '''SaveData.txt from AppData\LocalLow\OverTheMoon\TLHON. Memory, stats, and the count of each item you carry. Close the game first.'''
+subtitle = '''SaveData.txt from AppData\LocalLow\OverTheMoon\TLHON. Memory, stats, and the count of each item you carry. The Health Potion is the Heroic Icon: every rest fills it up to its charges. Close the game first.'''
 tiles = [
     ["Memory", "/Hero/Memory"],
+    ["Heroic Icon charges", "/Hero/Heroic Icon charges"],
 ]
 
 [[sections]]

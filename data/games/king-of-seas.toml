@@ -109,4 +109,4 @@ names = [
 title = "Save slots"
 path = "/AllSaveGame"
 name = ["/PirateName"]
-cols = [["Gold", "/AllResources/Golds/Quantity"], ["Level", "/PlayerLevel"], ["Experience", "/PlayerCurrentXp"]]
+cols = [["Gold", "/AllResources/Golds/Quantity"], ["Level", "/PlayerLevel"], ["Experience", "/PlayerCurrentXp"], ["Talent points", "/TalentPoints"], ["Bounty", "/Bounty/Gold"], ["Hull", "/HullHp"], ["Crew", "/CrewHp"], ["Sails", "/SailsHp"]]

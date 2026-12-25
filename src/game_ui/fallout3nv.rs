@@ -59,7 +59,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                         }
                     });
                 });
-                ui.weak(tr("Points spent at level-up plus books, bobbleheads and perks. The game adds them to each skill's base (from S.P.E.C.I.A.L., +15 when tagged) and stops counting at 100."));
+                ui.weak(tr("Lasting bonuses to each skill, such as those of skill books. The points spent at level-up are kept elsewhere in the save. The game adds a bonus to the skill and stops counting at 100."));
             });
         }
     });

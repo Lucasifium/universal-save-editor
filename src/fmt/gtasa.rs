@@ -257,12 +257,13 @@ fn vehicle_options() -> Vec<(String, u64)> {
         .collect()
 }
 
-/// Collectible counters: (label, stat id of the count, stat id of the total, total).
+/// Collectible counters: (label, stat id of the count, label and stat id of the total, total). For
+/// the unique jumps the second statistic is how many were done, out of the same 70.
 const COLLECTIBLES: [(&str, usize, &str, usize, i64); 4] = [
     ("Horseshoes collected", 241, "Horseshoes in the world", 242, 50),
     ("Oysters collected", 243, "Oysters in the world", 244, 50),
     ("Snapshots taken", 231, "Snapshots in the world", 232, 50),
-    ("Unique jumps found", 144, "Unique jumps in the world", 145, 70),
+    ("Unique jumps found", 144, "Unique jumps done", 145, 70),
 ];
 
 fn blocks(d: &[u8]) -> Option<Vec<usize>> {
@@ -296,7 +297,7 @@ fn fix_sum(d: &mut Vec<u8>) {
 #[allow(dead_code)]
 fn texts() -> [&'static str; 12] {
     use crate::i18n::tr;
-    [tr("Garage cars"), tr("Vehicle"), tr("Primary colour"), tr("Secondary colour"), tr("Horseshoes collected"), tr("Horseshoes in the world"), tr("Oysters collected"), tr("Oysters in the world"), tr("Snapshots taken"), tr("Snapshots in the world"), tr("Unique jumps found"), tr("Unique jumps in the world")]
+    [tr("Garage cars"), tr("Vehicle"), tr("Primary colour"), tr("Secondary colour"), tr("Horseshoes collected"), tr("Horseshoes in the world"), tr("Oysters collected"), tr("Oysters in the world"), tr("Snapshots taken"), tr("Snapshots in the world"), tr("Unique jumps found"), tr("Unique jumps done")]
 }
 
 fn options(list: &[(&str, u64)]) -> Vec<(String, u64)> {

@@ -1093,10 +1093,112 @@ fn xrebirth_accounts(root: &Value) -> Vec<String> {
     out
 }
 
+/// Values the game on screen `i` keeps that follow from others: what to set after the value at
+/// `ptr` went from `before` to what `root` holds now.
+pub fn worked_out(i: u16, root: &Value, ptr: &str, before: &Value) -> Vec<(String, Value)> {
+    match all()[i as usize].name {
+        "Rad Rodgers" => rad_gems(root, ptr, before),
+        "Schedule I: rank" => schedule1_rank(root, ptr, before),
+        _ => vec![],
+    }
+}
+
+/// Rad Rodgers keeps the gems of all levels added up too.
+fn rad_gems(root: &Value, ptr: &str, before: &Value) -> Vec<(String, Value)> {
+    let level = ptr.strip_prefix("/Progress/LevelProgress/").is_some_and(|p| p.ends_with("/PickedUpGems"));
+    let total = "/Progress/TotalGems";
+    let int = |p: &str| root.pointer(p).and_then(Value::as_i64);
+    match (level, int(ptr), before.as_i64(), int(total)) {
+        (true, Some(now), Some(before), Some(sum)) => vec![(total.to_string(), sum.saturating_add(now.saturating_sub(before)).max(0).into())],
+        _ => vec![],
+    }
+}
+
+/// The experience one tier of each rank takes in Schedule I, from Street Rat to Underlord. Every
+/// rank has five tiers.
+const SCHEDULE1_TIERS: [i64; 9] = [200, 400, 625, 825, 1025, 1250, 1450, 1675, 1875];
+
+/// What all the tiers before this one took.
+fn schedule1_before(rank: i64, tier: i64) -> Option<i64> {
+    let rank = usize::try_from(rank).ok().filter(|r| *r < SCHEDULE1_TIERS.len())?;
+    (1..=5).contains(&tier).then(|| 5 * SCHEDULE1_TIERS[..rank].iter().sum::<i64>() + (tier - 1) * SCHEDULE1_TIERS[rank])
+}
+
+/// `TotalXP` is what the earlier tiers took plus the XP in this one, so a change of either side
+/// is carried to the other. A save where the two don't agree is left alone.
+fn schedule1_rank(root: &Value, ptr: &str, before: &Value) -> Vec<(String, Value)> {
+    const KEYS: [&str; 4] = ["/Rank", "/Tier", "/XP", "/TotalXP"];
+    if !KEYS.contains(&ptr) {
+        return vec![];
+    }
+    let now = KEYS.map(|k| root.pointer(k).and_then(Value::as_i64));
+    let mut was = now;
+    for (k, v) in KEYS.iter().zip(&mut was) {
+        if *k == ptr {
+            *v = before.as_i64();
+        }
+    }
+    let total = |v: [Option<i64>; 4]| schedule1_before(v[0]?, v[1]?)?.checked_add(v[2]?);
+    if total(was).is_none() || total(was) != was[3] {
+        return vec![];
+    }
+    if ptr != "/TotalXP" {
+        return total(now).filter(|t| now[3] != Some(*t)).map(|t| ("/TotalXP".to_string(), t.into())).into_iter().collect();
+    }
+    let Some(mut xp) = now[3].filter(|x| *x >= 0) else { return vec![] };
+    for (rank, size) in SCHEDULE1_TIERS.iter().enumerate() {
+        for tier in 1..=5 {
+            if xp < *size {
+                let new = [rank as i64, tier, xp];
+                return KEYS.iter().zip(new).zip(now).filter(|((_, new), now)| *now != Some(*new)).map(|((k, new), _)| (k.to_string(), new.into())).collect();
+            }
+            xp -= size;
+        }
+    }
+    vec![]
+}
+
+/// Silksong keeps the masks twice, as earned (`maxHealthBase`) and as worn (`maxHealth`): a change
+/// of one moves the other by as much, so anything on top of the base stays. Counted from `file`, the
+/// save as it was opened, since the number is typed digit by digit.
+pub fn silksong_masks(file: &Value, root: &Value, ptr: &str) -> Vec<(String, Value)> {
+    const BOTH: [&str; 2] = ["/playerData/maxHealth", "/playerData/maxHealthBase"];
+    let Some(other) = BOTH.iter().position(|p| *p == ptr).map(|i| BOTH[1 - i]) else { return vec![] };
+    let int = |v: &Value, p: &str| v.pointer(p).and_then(Value::as_i64);
+    match (int(root, ptr), int(file, ptr), int(file, other)) {
+        (Some(now), Some(was), Some(rest)) if now == was => vec![(other.to_string(), rest.into())],
+        (Some(now), Some(was), Some(rest)) => vec![(other.to_string(), rest.saturating_add(now.saturating_sub(was)).max(1).into())],
+        _ => vec![],
+    }
+}
+
 /// The total that moves along with the value at `ptr` on screen `i`.
 pub fn total(i: u16, ptr: &str) -> Option<&'static str> {
     let name = &all()[i as usize].name;
     choices::TOTALS.iter().find(|(spec, from, _)| spec == name && *from == ptr).map(|(_, _, to)| *to)
+}
+
+/// For a value on screen `i` that the save keeps as the sum of two parts: the part that takes the
+/// rest when the value at `ptr` goes from `before` to `v`, and what it becomes. A record whose
+/// three numbers don't add up is left alone.
+pub fn rest(i: u16, root: &Value, ptr: &str, before: &Value, v: &Value) -> Option<(String, Value)> {
+    let name = &all()[i as usize].name;
+    if *name == "Of Ash and Steel" && ptr == "/AC_Leveling/Current Level" {
+        return level_threshold(root, before, v);
+    }
+    let (_, sum, stays, rest) = choices::SUMS.iter().find(|(spec, sum, _, _)| spec == name && ptr.ends_with(sum))?;
+    let record = &ptr[..ptr.len() - sum.len()];
+    let n = |p: &str| root.pointer(&format!("{record}{p}")).and_then(Value::as_f64);
+    let (stays, had, was, now) = (n(stays)?, n(rest)?, before.as_f64()?, v.as_f64()?);
+    ((was - stays - had).abs() <= 1e-3 * was.abs().max(1.0)).then(|| (format!("{record}{rest}"), Value::from(now - stays)))
+}
+
+/// Of Ash and Steel keeps the experience the current level takes beside the level, out of the
+/// table the same record holds. A figure that isn't the table's is left alone.
+fn level_threshold(root: &Value, before: &Value, v: &Value) -> Option<(String, Value)> {
+    const NEEDS: &str = "/AC_Leveling/Level Max Experience";
+    let of = |level: &Value| root.pointer(&format!("/AC_Leveling/Leveling Data/{}", level.as_i64()?));
+    (root.pointer(NEEDS)?.as_f64() == of(before)?.as_f64()).then(|| Some((NEEDS.to_string(), of(v)?.clone())))?
 }
 
 /// A row of a table as it is drawn: its place in the save, the label shown and its full name.
@@ -2063,6 +2165,14 @@ pub(crate) mod tests {
             }
             cur = o.entry(k.to_string()).or_insert(json!({}));
         }
+    }
+
+    #[test]
+    fn the_experience_a_level_takes_follows_the_level() {
+        let root = json!({"AC_Leveling": {"Current Level": 1, "Level Max Experience": 1000.0, "Leveling Data": {"1": 500.0, "2": 1000.0}}});
+        let got = level_threshold(&json!({"AC_Leveling": {"Level Max Experience": 1000.0, "Leveling Data": {"1": 500.0, "2": 1000.0}}}), &json!(2), &json!(1));
+        assert_eq!(got, Some(("/AC_Leveling/Level Max Experience".to_string(), json!(500.0))));
+        assert_eq!(level_threshold(&root, &json!(1), &json!(2)), None);
     }
 
     #[test]

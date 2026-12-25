@@ -37,6 +37,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let at = PARTY + i * STRIDE;
         b.ranged(&["Party", who, "Level"], at + LEVEL, Kind::U8, 1, 99);
         b.ranged(&["Party", who, "Experience to next level"], at + 8, Kind::U32, 1, 99_999_999);
+        // The record holds this twice (as it does the experience earned, at 0 and 4). The second is the one that
+        // adds up with the experience earned to the next level's threshold, so both are written.
+        b.mirror(&["Party", who, "Experience to next level"], at + 12);
         for (name, off, max) in [("HP", 0x10, 999), ("Max HP", 0x12, 999), ("EP", 0x14, 99), ("Max EP", 0x16, 99)] {
             b.ranged(&["Party", who, name], at + off, Kind::U16, 0, max);
         }
@@ -69,10 +72,12 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/General/Gold", 5000.into()).unwrap();
         doc.set("/Party/Elly/Level", 99.into()).unwrap();
+        doc.set("/Party/Bart/Experience to next level", 7.into()).unwrap();
         doc.set("/Stats/Emeralda (adult)/Evasion", 200.into()).unwrap();
         assert!(doc.set("/Party/Fei/Max HP", 1000.into()).is_err());
         let out = doc.to_bytes().unwrap();
         assert!(looks_like(&out));
+        assert_eq!(out[PARTY + 3 * STRIDE + 8..PARTY + 3 * STRIDE + 16], [7, 0, 0, 0, 7, 0, 0, 0]);
         assert_eq!((out[GOLD], out[PARTY + STRIDE + LEVEL], out[0xA34 + 0x23]), (0x88, 99, 200));
         d[SUM] ^= 1;
         assert!(!looks_like(&d));

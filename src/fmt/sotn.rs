@@ -2,6 +2,9 @@
 //! item ids and names follow the MIT-licensed save editor in RyudoSynbios/game-tools-collection
 //! (see THIRD_PARTY_NOTICES.md). Every region but Europe has two more icon frames in the header,
 //! which moves the data down by 0x100.
+//!
+//! The layout of the preview (name, level, gold, play time) and of the stats (base, from what is
+//! worn, and their total, which the game adds up again) also appears in the sotn-decomp project.
 
 use super::fields::{Builder, Checksum, Kind};
 use super::ps1::{extra_frames, is_save, opts, title};
@@ -45,6 +48,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.pick(&["General", "Progression"], s + 0x124, Kind::U8, &opts(&[("-", 0), ("Clear", 1), ("Replay", 2), ("Replay Clear", 3)]));
     b.pick(&["General", "Character"], s + 0x130, Kind::U32, &opts(&[("Alucard", 0), ("Richter", 1)]));
     b.ranged(&["Status", "Level"], s + 0x3bc, Kind::U32, 1, 99);
+    // The memory-card preview has its own copy, beside the gold.
+    b.mirror(&["Status", "Level"], s + 0x10c);
     u32n(&mut b, &["Status", "Experience"], 0x3c0, 999_999);
     for (n, at) in [("HP", 0x374), ("MP", 0x384), ("Hearts", 0x37c)] {
         let cur = format!("{n} (now)");

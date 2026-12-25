@@ -120,12 +120,22 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     let global: Vec<i64> = lines[GLOBAL].split(',').filter_map(int).collect();
     for (panel, name, i, most) in GLOBALS {
+        // The game sets the highest TP again from the stat bonuses and the worn medals when it loads.
+        if name == "Max TP" {
+            b.info(&[panel, name], global[i]);
+            continue;
+        }
         b.count(&[panel, name], global[i], 0, most.max(global[i]), format!("{GLOBAL} 0 {i}"));
     }
     for (m, line) in lines[PARTY].split('@').enumerate() {
         let f: Vec<i64> = line.split(',').filter_map(int).collect();
         let who = usize::try_from(f[0]).ok().and_then(|i| NAMES.get(i)).map_or_else(|| format!("Member {}", f[0]), |n| n.to_string());
         for (i, name) in MEMBER.iter().enumerate() {
+            // The game works these three out again from the base value and the worn medals when it loads.
+            if matches!(*name, "Max HP" | "Attack" | "Defense") {
+                b.info(&["Party", &who, name], f[i + 1]);
+                continue;
+            }
             b.count(&["Party", &who, name], f[i + 1], f[i + 1].min(0), 999.max(f[i + 1]), format!("{PARTY} {m} {}", i + 1));
         }
     }
@@ -248,13 +258,19 @@ mod tests {
         assert_eq!(t.view["Bug Fables"]["Berries"], 367);
         t.set("/Bug Fables/Berries", json!(999)).unwrap();
         assert!(t.set("/Bug Fables/Berries", json!(1000)).is_err());
-        t.set("/Party/Kabbu/Max HP", json!(60)).unwrap();
+        // What the game works out when it loads is shown, not offered.
+        for worked_out in ["/Party/Kabbu/Max HP", "/Party/Vi/Attack", "/Party/Leif/Defense", "/Bug Fables/Max TP"] {
+            assert!(t.editable.get(worked_out).is_none(), "{worked_out}");
+        }
+        assert_eq!(t.view["Party"]["Vi"]["Attack"], 9);
+        assert_eq!(t.view["Bug Fables"]["Max TP"], 39);
+        t.set("/Party/Kabbu/Base HP", json!(60)).unwrap();
         t.set("/Recipes/Leaf Salad/Learned", json!(true)).unwrap();
         t.set("/Discoveries/Snakemouth Den/Found", json!(false)).unwrap();
         let out = t.to_bytes().unwrap();
         let back = parse(&out).unwrap();
         assert_eq!(*back.view, *t.view);
-        assert_eq!(line(&out, PARTY), "0,17,17,17,9,4,0,2@1,22,60,22,2,2,0,0@2,22,22,22,2,2,0,0");
+        assert_eq!(line(&out, PARTY), "0,17,17,17,9,4,0,2@1,22,22,60,2,2,0,0@2,22,22,22,2,2,0,0");
         assert_eq!(line(&out, LIBRARY), "False,False,False@True,False,False@True,True,False@True,False,False@True,False,False");
         assert!(!looks(b"{\"a\": 1}"));
     }

@@ -263,6 +263,8 @@ pub fn parse_player(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Character", "Child age"], p.child_age, Kind::U8, 0, 255);
     b.info(&["Character", "Name"], p.name.clone());
     b.named(&["Character", "Class"], p.class, Kind::U8, CLASSES);
+    let opts = spell_options();
+    b.pick(&["Character", "Spell"], p.spell, Kind::U8, &opts);
     b.pick(&["Character", "Special item"], p.item, Kind::U8, &ITEMS.iter().map(|(v, n)| (n.to_string(), *v)).collect::<Vec<_>>());
     let traits: Vec<(String, u64)> = TRAITS.iter().map(|(v, n)| (n.to_string(), *v)).collect();
     b.pick(&["Character", "Trait 1"], p.trait_a, Kind::U8, &traits);
@@ -309,13 +311,11 @@ pub fn parse_player(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let hours = dead + 8;
     b.field(&["Progress", "Hours played"], hours, Kind::F32);
-    // The first wizard spell is also kept in the older single-spell field.
+    // The three spells an Archmage switches between; the heir's own spell is with the character.
     let spells = hours + 4;
-    let opts = spell_options();
-    b.pick(&["Spells", "Spell 1"], spells, Kind::U8, &opts);
-    b.mirror(&["Spells", "Spell 1"], p.spell);
-    b.pick(&["Spells", "Spell 2"], spells + 1, Kind::U8, &opts);
-    b.pick(&["Spells", "Spell 3"], spells + 2, Kind::U8, &opts);
+    for (i, name) in ["Spell 1", "Spell 2", "Spell 3"].iter().enumerate() {
+        b.pick(&["Archmage spells", name], spells + i, Kind::U8, &opts);
+    }
     debug_assert_eq!(spells + 3, p.len_front);
     let note = crate::i18n::tx("Close the game first. If the profile folder holds AutoSave_ copies of these files the game loads those: edit them too, or remove them. Gold shows in the castle (the toll takes it when a run begins).");
     Ok(b.finish(PLAYER_KIND, Checksum::None).with_note(note))
@@ -383,16 +383,18 @@ mod tests {
         assert_eq!(doc.view.pointer("/Character/Class").unwrap(), "Knight");
         assert_eq!(doc.view.pointer("/Progress/Times died").unwrap(), 4);
         assert_eq!(doc.view.pointer("/Progress/Hours played").unwrap(), 12.5);
-        assert_eq!(doc.view.pointer("/Spells/Spell 1").unwrap(), "Dagger");
+        assert_eq!(doc.view.pointer("/Character/Spell").unwrap(), "Dagger");
+        assert_eq!(doc.view.pointer("/Archmage spells/Spell 2").unwrap(), "Axe");
         assert_eq!(doc.to_bytes().unwrap(), d);
         for (value, wrong) in [("Gold", i64::from(i32::MAX)), ("Gold", -1), ("Age", 0)] {
             assert!(doc.set(&format!("/Character/{value}"), wrong.into()).is_err());
         }
         doc.set("/Character/Gold", serde_json::json!(5_000_000)).unwrap();
-        doc.set("/Spells/Spell 1", serde_json::json!("Axe")).unwrap();
+        doc.set("/Character/Spell", serde_json::json!("Axe")).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(i32_at(&out, 0), Some(5_000_000));
-        assert_eq!(out[14], 2, "the old spell field follows the first wizard spell");
+        assert_eq!(out[14], 2, "the heir's spell");
+        assert_eq!(&out[out.len() - 9..out.len() - 6], &[1, 2, 3], "the Archmage's list is its own");
         assert_eq!(&out[out.len() - 6..], &[9; 6]);
         assert_eq!(out.len(), d.len());
     }

@@ -36,6 +36,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["General", "Munny"], 0x1641c, Kind::U32, 0, 99_999);
     for (i, n) in ["Fire", "Blizzard", "Thunder", "Cure", "Gravity", "Stop", "Aero"].iter().enumerate() {
         b.ranged(&["Magic", n], 0x492 + i, Kind::U8, 0, 3);
+        // The level alone doesn't teach a spell: Sora's learned spells are bits of the byte that
+        // follows his block.
+        b.tick(&["Magic learned", n], 0x74, Kind::U8, i as u32);
     }
     let weapons: Vec<(String, u64)> = std::iter::once(("-".to_string(), 0)).chain(ITEMS.iter().filter(|x| x.1 >> 4 == 5).map(|x| (x.3.to_string(), x.0 as u64))).collect();
     for (i, n) in CHARACTERS.iter().enumerate() {
@@ -43,8 +46,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         // Sora always has some of these (see `looks`); a character who hasn't joined has none.
         let sora = i64::from(i == 0);
         b.ranged(&["Party", n, "Level"], s + 4, Kind::U8, 1, 100);
-        // The level stands in the character's block a second time, as a 32-bit number.
-        if d[s + 0x38..s + 0x3c] == [d[s + 4], 0, 0, 0] {
+        // The level stands in the character's block a second time, as a 16-bit number. The two
+        // bytes after it are something else (1 for Sora in some saves, or 0).
+        if d[s + 0x38..s + 0x3a] == [d[s + 4], 0] {
             b.mirror(&["Party", n, "Level"], s + 0x38);
         }
         b.ranged(&["Party", n, "Experience"], s + 0x40, Kind::U32, 0, 999_999);
@@ -401,14 +405,41 @@ mod tests {
     }
 
     #[test]
+    fn a_learned_spell_is_its_own_bit() {
+        let mut d = vec![0u8; SIZE];
+        d[0] = 4;
+        d[4..10].copy_from_slice(&[1, 30, 30, 5, 5, 3]);
+        d[0x74] = 0b100_0001;
+        d[0x492..0x499].copy_from_slice(&[1; 7]);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Magic learned/Fire").unwrap(), true);
+        assert_eq!(doc.view.pointer("/Magic learned/Cure").unwrap(), false);
+        doc.set("/Magic learned/Cure", true.into()).unwrap();
+        doc.set("/Magic/Cure", 3.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((out[0x74], out[0x495]), (0b100_1001, 3));
+    }
+
+    #[test]
     fn a_level_goes_to_both_places() {
         let mut d = vec![0u8; SIZE];
         d[0] = 4;
         d[4..10].copy_from_slice(&[1, 30, 30, 5, 5, 3]);
-        d[0x38] = 1;
+        d[0x38..0x3c].copy_from_slice(&[1, 0, 1, 0]);
         let mut doc = parse(&d).unwrap();
         doc.set("/Party/Sora/Level", 50.into()).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!((out[4], out[0x38]), (50, 50));
+        assert_eq!((out[4], &out[0x38..0x3c]), (50, &[50, 0, 1, 0][..]));
+    }
+
+    #[test]
+    fn a_number_that_is_not_the_level_stays() {
+        let mut d = vec![0u8; SIZE];
+        d[0] = 4;
+        d[4..10].copy_from_slice(&[1, 30, 30, 5, 5, 3]);
+        d[0x38..0x3c].copy_from_slice(&[1, 1, 0, 0]);
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Party/Sora/Level", 50.into()).unwrap();
+        assert_eq!(doc.to_bytes().unwrap()[0x38..0x3c], [1, 1, 0, 0]);
     }
 }

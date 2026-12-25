@@ -17,10 +17,11 @@
 //! `$` lines hold bytes as hex digits and `[` … `]` lists of numbers. Both are left as they are.
 
 use super::spans::{self, u32_at, Kind, Span};
-use crate::tree::TreeDoc;
+use crate::tree::{Rules, TreeDoc};
 use flate2::bufread::ZlibDecoder;
 use serde_json::{Map, Value};
 use std::io::Read;
+use std::sync::Arc;
 use super::zlib::zlib;
 
 pub const KIND: &str = "Disney Infinity save";
@@ -100,6 +101,51 @@ fn kind_of(v: &str) -> Option<Kind> {
     v.parse::<i32>().ok().map(|_| Kind::Number(i32::MIN.into(), i32::MAX.into()))
 }
 
+const SPARKS: &str = "/HannahStats/INV_SPARKS";
+const ADDED: &str = "/HannahStats/INV_SPARKSTotalAdded";
+const REMOVED: &str = "/HannahStats/INV_SPARKSTotalRemoved";
+const HIGHEST: &str = "/HannahStats/INV_SPARKSHighWatermark";
+
+/// 3.0 keeps the Sparks ever added and ever taken (a negative number) beside the balance, which is
+/// their sum, and the highest the balance has been.
+#[derive(Debug)]
+struct Sparks {
+    /// The highest balance in the file, which a number typed on the way to another doesn't raise.
+    highest: Option<Value>,
+}
+
+impl Rules for Sparks {
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)> {
+        let n = |p: &str| view.pointer(p).and_then(Value::as_f64);
+        let (SPARKS, Some(now), Some(added), Some(removed)) = (ptr, n(SPARKS), n(ADDED), n(REMOVED)) else { return vec![] };
+        let mut out = vec![];
+        if added + removed != now {
+            out.push((ADDED.to_string(), Value::from((now - removed) as i64)));
+        }
+        if let Some(was) = &self.highest {
+            let most = if was.as_f64() < Some(now) { Value::from(now as i64) } else { was.clone() };
+            if view.pointer(HIGHEST) != Some(&most) {
+                out.push((HIGHEST.to_string(), most));
+            }
+        }
+        out
+    }
+
+    fn check(&self, ptr: &str, v: &Value, view: &Value) -> Result<(), String> {
+        let Some(removed) = view.pointer(REMOVED).and_then(Value::as_f64).filter(|_| ptr == SPARKS && view.pointer(ADDED).is_some()) else { return Ok(()) };
+        let most = most_sparks(removed);
+        if v.as_f64().is_some_and(|n| n < 0.0 || n > most) {
+            return Err(format!("must be between 0 and {most}"));
+        }
+        Ok(())
+    }
+}
+
+/// The most Sparks the file can hold: those ever added are the balance and those ever taken together.
+fn most_sparks(removed: f64) -> f64 {
+    MOST + removed.min(0.0)
+}
+
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let body = d.strip_suffix(b"}\r\n\0")?;
     let first = body.split(|b| *b == b'\n').next()?;
@@ -170,7 +216,16 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         }
     }
     let (_, top) = open.pop().filter(|_| open.is_empty())?;
-    Some(spans::finish(d, top.into(), found, KIND))
+    let top = Value::from(top);
+    if let (Some(_), Some(removed)) = (top.pointer(ADDED), top.pointer(REMOVED).and_then(Value::as_f64)) {
+        if let Some((_, s)) = found.iter_mut().find(|(p, s)| p == SPARKS && matches!(s.kind, Kind::Point(..))) {
+            s.kind = Kind::Point(0.0, most_sparks(removed));
+        }
+    }
+    let highest = top.pointer(HIGHEST).filter(|v| v.is_number()).cloned();
+    let mut doc = spans::finish(d, top, found, KIND);
+    doc.rule(Arc::new(Sparks { highest }));
+    Some(doc)
 }
 
 #[cfg(test)]
@@ -206,6 +261,21 @@ mod tests {
         assert!(t.view_and_editable().1.get("/HannahStats/ODD").is_none());
         let text = String::from_utf8(TEXT.to_vec()).unwrap().replace("437.0\r", "5000.0\r");
         assert_eq!(t.to_bytes().unwrap(), text.as_bytes());
+    }
+
+    #[test]
+    fn sparks_keep_their_totals() {
+        let text = b"HannahStats =\r\n{\r\n\tINV_SPARKS = 700.0\r\n\tINV_SPARKSHighWatermark = 800.0\r\n\tINV_SPARKSTotalAdded = 1000.0\r\n\tINV_SPARKSTotalRemoved = -300.0\r\n}\r\n\0";
+        let mut t = parse(text).unwrap();
+        // What is offered is what the file holds, to the last one.
+        assert_eq!(t.range(SPARKS), Some((json!(0), json!(16_776_916))));
+        t.set(SPARKS, json!(16_776_916)).unwrap();
+        t.set(SPARKS, json!(0)).unwrap();
+        t.set("/HannahStats/INV_SPARKS", json!(5000)).unwrap();
+        assert!(t.set("/HannahStats/INV_SPARKS", json!(16_777_216)).is_err());
+        let out = parse(&t.to_bytes().unwrap()).unwrap();
+        let n = |k: &str| out.view["HannahStats"][k].as_i64();
+        assert_eq!((n("INV_SPARKS"), n("INV_SPARKSTotalAdded"), n("INV_SPARKSHighWatermark")), (Some(5000), Some(5300), Some(5000)));
     }
 
     #[test]

@@ -3,7 +3,7 @@ tab = "Party"
 accent = [200, 70, 90]
 kind = "Disgaea 6 save"
 markers = ["/Characters/1/Level"]
-subtitle = '''save.<n> from %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item. Close the game first.'''
+subtitle = '''save.<n> from %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the base stats of every item, worn or not. Close the game first.'''
 tiles = [["HL", "/Party/HL"], ["Mana", "/Juice Bar/Mana"]]
 
 [[sections]]
@@ -41,4 +41,10 @@ cols = [["HP", "/HP"], ["SP", "/SP"], ["ATK", "/ATK"], ["DEF", "/DEF"], ["INT", 
 title = "Items"
 path = "/Items"
 name = ["/Name"]
+cols = [["HP", "/HP"], ["SP", "/SP"], ["ATK", "/ATK"], ["DEF", "/DEF"], ["INT", "/INT"], ["RES", "/RES"], ["HIT", "/HIT"], ["SPD", "/SPD"]]
+
+[[tables]]
+title = "Equipment"
+path = "/Equipment"
+name = ["/Character", "/Name"]
 cols = [["HP", "/HP"], ["SP", "/SP"], ["ATK", "/ATK"], ["DEF", "/DEF"], ["INT", "/INT"], ["RES", "/RES"], ["HIT", "/HIT"], ["SPD", "/SPD"]]

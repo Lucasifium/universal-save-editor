@@ -29,7 +29,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     let items: Vec<(String, u64)> = ITEMS.iter().map(|(i, n)| (n.to_string(), *i as u64)).collect();
     b.info(&["Info", "Save title"], title(d));
-    b.pick_bits(&["General", "Character"], 0x22b, Kind::U8, 0, 1, &opts(&[("Chris Redfield", 0), ("Jill Valentine", 1)]));
+    // Shown only: the room, the inventory and the rest of the card belong to the character.
+    b.info(&["General", "Character"], if d[0x22b] & 1 == 0 { "Chris Redfield" } else { "Jill Valentine" });
     b.ranged(&["General", "Health"], 0x21e, Kind::U16, 1, 140);
     b.ranged(&["General", "Ink ribbons used"], 0x228, Kind::U8, 0, 99);
     b.pick_bits(&["General", "Condition"], 0x232, Kind::U8, 1, 1, &opts(&[("Healthy", 0), ("Poisoned", 1)]));
@@ -47,7 +48,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.pick(&["Item box", &n, "Item"], 0x2c4 + i * 2, Kind::U8, &items);
         b.ranged(&["Item box", &n, "Quantity"], 0x2c5 + i * 2, Kind::U8, 0, 250);
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first. Health is capped at 140, the game's own maximum; the quantity is the ammunition or the number of uses.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first. Health is capped at 140, the game's own maximum; the quantity is the ammunition or the number of uses. Only the first inventory slots count, as many as Items carried says: raise that number after filling a further slot.")))
 }
 
 const ITEMS: &[(u8, &str)] = &[

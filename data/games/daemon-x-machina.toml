@@ -14,7 +14,7 @@ rows = [["Name", "/PlayerBasicInfo/PlayerName"], ["Money", "/PlayerBasicInfo/Cas
 title = "Attachments"
 path = "/OwnedAttachmentList"
 name = ["/AttachmentID"]
-cols = [["Owned", "/OwnedNum"], ["Equipped", "/EquippedNum"]]
+cols = [["Owned", "/OwnedNum"]]
 only = ["!dlc_*", "!v130_*", "!wep_ori_bullet_revstg_1", "!wep_ori_bullet_revstg_2", "!wep_ori_bullet_revstg_3", "!wep_ori_laser_revstg_1", "!wep_ori_laser_revstg_2", "!wep_ori_laser_revstg_3", "!wep_ori_combat_revstg_1", "!wep_ori_combat_revstg_2", "!wep_ori_combat_revstg_3", "!wep_ori_missile_revstg_1", "!wep_ori_missile_revstg_2", "!wep_ori_missile_revstg_3", "!wep_ori_bullet_revstg_4", "!wep_ori_bullet_revstg_5", "!wep_ori_laser_revstg_4", "!wep_ori_laser_revstg_5", "!wep_ori_combat_revstg_4", "!wep_ori_combat_revstg_5", "!wep_ori_missile_revstg_4", "!wep_ori_missile_revstg_5"]
 names = [
     ["part_ori_gunarm_renge_1", "Gun arm range I"],

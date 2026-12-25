@@ -13,6 +13,9 @@ pub const KIND: &str = "Dynasty Warriors 7: Xtreme Legends save";
 const SIZE: usize = 0x72D23;
 const P: usize = 4; // payload start in the file
 const MAGIC: [u8; 4] = [0x00, 0x02, 0x08, 0x11];
+/// How far behind the gold and behind an officer the second copy of each is.
+const ARMY_COPY: usize = 0xDD7B;
+const OFFICERS_COPY: usize = 0xDCBE;
 
 fn stream(payload: &mut [u8], seed: u32) {
     let end = payload.len() - payload.len() % 4;
@@ -61,19 +64,28 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let p = unpack(d).ok_or("not a Dynasty Warriors 7 Definitive Edition save")?;
     let mut b = Builder::new(&p);
-    b.ranged(&["Army", "Gold"], P + 0xC7C, Kind::U32, 0, 999_999);
+    // The file holds the army and the officers a second time further on. Where that copy has
+    // the same number, it is written too, so the two stay in step.
+    let mut twin = |path: &[&str], at: usize, kind: Kind, lo: i64, hi: i64, copy: usize| {
+        b.ranged(path, at, kind, lo, hi);
+        let n = kind.size();
+        if p.get(at + copy..at + copy + n) == Some(&p[at..at + n]) {
+            b.mirror(path, at + copy);
+        }
+    };
+    twin(&["Army", "Gold"], P + 0xC7C, Kind::U32, 0, 999_999, ARMY_COPY);
     for i in 0..65usize {
         let at = P + 0x2039 + i * 0x80;
         if le16(&p, at + 6) == 0 {
             continue;
         }
         let n = format!("Officer {:02}", i + 1);
-        b.ranged(&["Officers", &n, "Health"], at + 6, Kind::U16, 1, 1000);
-        b.ranged(&["Officers", &n, "Attack"], at + 8, Kind::U16, 1, 1400);
-        b.ranged(&["Officers", &n, "Defense"], at + 10, Kind::U16, 1, 1400);
-        b.ranged(&["Officers", &n, "Power"], at + 12, Kind::U16, 0, 100);
-        b.ranged(&["Officers", &n, "Speed"], at + 14, Kind::U16, 0, 100);
-        b.ranged(&["Officers", &n, "Skill points"], at + 26, Kind::U16, 0, 9999);
+        twin(&["Officers", &n, "Health"], at + 6, Kind::U16, 1, 1000, OFFICERS_COPY);
+        twin(&["Officers", &n, "Attack"], at + 8, Kind::U16, 1, 1400, OFFICERS_COPY);
+        twin(&["Officers", &n, "Defense"], at + 10, Kind::U16, 1, 1400, OFFICERS_COPY);
+        twin(&["Officers", &n, "Power"], at + 12, Kind::U16, 0, 100, OFFICERS_COPY);
+        twin(&["Officers", &n, "Speed"], at + 14, Kind::U16, 0, 100, OFFICERS_COPY);
+        twin(&["Officers", &n, "Skill points"], at + 26, Kind::U16, 0, 9999, OFFICERS_COPY);
     }
     Ok(b.finish(KIND, Checksum::Repack(pack)).with_note(crate::i18n::tx("Close the game first. The stream cipher and the word checksum are written again. Officers are shown by their number in the save, not by name.")))
 }
@@ -90,6 +102,9 @@ mod tests {
         p[P + 0xC7C..P + 0xC80].copy_from_slice(&1234u32.to_le_bytes());
         let o = P + 0x2039;
         p[o + 6..o + 8].copy_from_slice(&300u16.to_le_bytes());
+        // The second copy holds the same health, and an older amount of gold.
+        p[o + OFFICERS_COPY + 6..][..2].copy_from_slice(&300u16.to_le_bytes());
+        p[P + 0xC7C + ARMY_COPY..][..4].copy_from_slice(&900u32.to_le_bytes());
         pack(&mut p);
         let d = p;
         assert!(looks(&d));
@@ -102,6 +117,11 @@ mod tests {
         assert!(doc.set("/Officers/Officer 01/Health", 0.into()).is_err());
         let out = doc.to_bytes().unwrap();
         assert!(unpack(&out).is_some());
+        doc.set("/Officers/Officer 01/Health", 750.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view.pointer("/Army/Gold").unwrap(), 999_999);
+        let plain = unpack(&out).unwrap();
+        assert_eq!(le16(&plain, o + OFFICERS_COPY + 6), 750);
+        assert_eq!(plain[P + 0xC7C + ARMY_COPY..][..4], 900u32.to_le_bytes());
     }
 }

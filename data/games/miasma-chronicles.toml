@@ -6,6 +6,7 @@ markers = ["/PlayerUnits", "/Inventory/Scrap", "/ExpeditionLocation", "/MarketDa
 subtitle = 'Slot1.sav (one file per slot) from AppData\Local\Miasma\Saved\SaveGames\Session1. Plastic, what each trader can pay, and the level, stat points and hit points of the squad. Close the game first.'
 tiles = [
     ["Plastic", "/Inventory/Scrap"],
+    ["Squad level", "/SquadXPData/SquadLevel"],
 ]
 
 [[tables]]
@@ -14,7 +15,6 @@ path = "/PlayerUnits"
 name = ["/Name"]
 only = ["Elvis", "Diggs", "Jade", "BhaMahdi"]
 cols = [
-    ["Level", "/SquadLevel"],
     ["Stat points", "/StatPoints"],
     ["Hit points", "/Hitpoints"],
 ]

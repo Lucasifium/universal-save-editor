@@ -9,6 +9,7 @@
 //!
 //! Layout follows Gibbed.Borderlands (Rick, zlib licence).
 
+use super::borderlands::{level_xp, xp_level};
 use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -142,6 +143,9 @@ fn add_gear(b: &mut Builder, gear: &[Gear]) {
     }
 }
 
+/// The highest level the game gives.
+const TOP_LEVEL: i64 = 69;
+
 pub fn looks(d: &[u8]) -> bool {
     d.len() > 64 && &d[..3] == b"WSG" && u32_at(d, 3) == Some(2) && &d[7..11] == b"PLYR" && u32_at(d, 11) == Some(35)
 }
@@ -154,7 +158,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (class, mut p) = string(d, 15).ok_or_else(bad)?;
     let mut b = Builder::new(d);
     b.info(&["Character", "Class"], class);
-    b.ranged(&["Character", "Level"], p, Kind::U32, 1, 69).ok_or_else(bad)?;
+    b.ranged(&["Character", "Level"], p, Kind::U32, 1, TOP_LEVEL).ok_or_else(bad)?;
     b.ranged(&["Character", "Experience"], p + 4, Kind::U32, 0, 2_000_000_000).ok_or_else(bad)?;
     b.ranged(&["Character", "Skill points"], p + 8, Kind::U32, 0, 999).ok_or_else(bad)?;
     b.ranged(&["Character", "Money"], p + 16, Kind::U32, 0, 2_000_000_000).ok_or_else(bad)?;
@@ -201,7 +205,30 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             add_gear(&mut b, &gear);
         }
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tr("Close the game first.")))
+    let mut doc = b.finish(KIND, Checksum::None).with_note(crate::i18n::tr("Close the game first."));
+    doc.rule(std::sync::Arc::new(Levels));
+    Ok(doc)
+}
+
+/// Level and experience follow each other, on the curve Borderlands 2 uses too.
+#[derive(Debug)]
+struct Levels;
+
+impl crate::tree::Rules for Levels {
+    fn derived(&self, ptr: &str, view: &serde_json::Value) -> Vec<(String, serde_json::Value)> {
+        let n = |p: &str| view.pointer(p).and_then(serde_json::Value::as_i64);
+        let (Some(lv), Some(xp)) = (n("/Character/Level"), n("/Character/Experience")) else { return vec![] };
+        let has = xp_level(xp, TOP_LEVEL);
+        match ptr {
+            "/Character/Level" if has != lv => vec![("/Character/Experience".into(), level_xp(lv).into())],
+            "/Character/Experience" if has != lv => vec![("/Character/Level".into(), has.into())],
+            _ => vec![],
+        }
+    }
+
+    fn check(&self, _ptr: &str, _v: &serde_json::Value, _view: &serde_json::Value) -> Result<(), String> {
+        Ok(())
+    }
 }
 
 #[cfg(test)]
@@ -282,6 +309,8 @@ mod tests {
         assert_eq!(t.view.pointer("/Skills/Phasewalk/Level"), Some(&serde_json::Value::from(2)));
         assert_eq!(t.view.pointer("/Ammunition/Pistol/Quantity"), Some(&serde_json::Value::from(80)));
         t.set("/Character/Money", serde_json::Value::from(999_999)).unwrap();
+        t.set("/Character/Level", 30.into()).unwrap();
+        assert_eq!(t.view["Character"]["Experience"], level_xp(30));
         assert_eq!(t.view["Gear"]["Hardened Shield"], serde_json::json!({"Type": "Shield", "Maker": "Tediore", "Item level": 20}));
         assert_eq!(t.view["Gear"]["Stinger"], serde_json::json!({"Type": "SMG", "Maker": "S&S Munitions", "Item level": 33}));
         assert!(t.set("/Gear/Stinger/Item level", 72.into()).is_err());

@@ -25,8 +25,12 @@ pub fn re_slot(ui: &mut Ui, cx: &mut GameCtx) {
             cx.tile(ui, "Save count", &format!("{i}/_SaveCount"), accent);
         }
     });
-    // Characters with health: the first is normally the player.
-    let hp: Vec<String> = objects_with(cx.root, "_CurrentMaxHP", 12);
+    // Characters with health. The playable ones have a table of health levels with more than
+    // one step; they come first, then the enemies kept in the save.
+    let all: Vec<String> = objects_with(cx.root, "_CurrentMaxHP", 4096);
+    let levels = |cx: &GameCtx, p: &str| cx.get(&format!("{p}/_MaximumHPTable")).and_then(Value::as_array).map_or(0, Vec::len);
+    let (players, others): (Vec<String>, Vec<String>) = all.into_iter().partition(|p| levels(cx, p) > 1);
+    let hp: Vec<String> = players.iter().chain(&others).take(12.max(players.len())).cloned().collect();
     if !hp.is_empty() {
         panel(ui, "Health", |ui| {
             // In columns where the window is wide, each with its own heading.
@@ -38,14 +42,35 @@ pub fn re_slot(ui: &mut Ui, cx: &mut GameCtx) {
                     ui.end_row();
                     for n in range {
                         let p = &hp[n];
-                        ui.label(if n == 0 { tr("Player").to_string() } else { trf("Character {0}", &[&(n + 1)]) });
+                        ui.label(if players.len() > 1 && n < players.len() {
+                            trf("Player {0}", &[&(n + 1)])
+                        } else if n == 0 {
+                            tr("Player").to_string()
+                        } else {
+                            trf("Character {0}", &[&(n + 1)])
+                        });
                         cx.cell(ui, &format!("{p}/_CurrentHP"), 100.0);
+                        let queued = cx.edits.len();
                         cx.cell(ui, &format!("{p}/_CurrentMaxHP"), 100.0);
+                        // The most health is the table's entry for the current health level:
+                        // the two are kept equal.
+                        if let Some((_, v)) = cx.edits[queued..].last().cloned() {
+                            if let Some(level) = cx.int(&format!("{p}/_CurrentHPLevel")) {
+                                let entry = format!("{p}/_MaximumHPTable/{level}");
+                                if cx.can_edit(&entry) {
+                                    cx.set(&entry, v);
+                                }
+                            }
+                        }
                         ui.end_row();
                     }
                 });
             });
-            ui.weak(tr("Enemies kept in the save show here too; the player is usually first."));
+            ui.weak(if players.is_empty() {
+                tr("Enemies kept in the save show here too; the player is usually first.")
+            } else {
+                tr("Playable characters, the ones with several health levels, come first; enemies kept in the save follow.")
+            });
         });
     }
     for inv_base in objects_with(cx.root, "_InventoryData", 4) {

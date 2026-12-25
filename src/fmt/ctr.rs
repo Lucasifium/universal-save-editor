@@ -44,6 +44,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     for slot in 0..4 {
         let s = 0x50 * slot;
+        // A slot nobody has started holds 0xff here, and the game offers it as a new adventure.
+        if d[s + 0x12f] == 0xff {
+            continue;
+        }
         let sn = format!("Slot {}", slot + 1);
         for (label, at, bit) in [("Gem Stone Valley", 0x110, 4), ("Gem Races", 0x110, 5), ("Glacier Park (from N.Sanity Beach)", 0x110, 6), ("Glacier Park (from The Lost Ruins)", 0x110, 7), ("Citadel City", 0x111, 0)] {
             flag(&mut b, &[&sn, "World doors", label], s + at, bit);

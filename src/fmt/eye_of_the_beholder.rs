@@ -76,16 +76,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Experience", who, level], at + 36 + i, Kind::U8, 1, 20);
             b.ranged(&["Experience", who, experience], at + 39 + 4 * i, Kind::U32, 0, EXPERIENCE_MOST);
         }
+        // The number shown is the one an attribute returns to. The one in play stands before it
+        // and is written too, or a drained or raised character would keep the old score.
         for (n, o) in STATS {
             b.ranged(&["Attributes", who, n], at + o + 1, Kind::U8, 1, 25);
-            if d[at + o] == d[at + o + 1] {
-                b.mirror(&["Attributes", who, n], at + o);
-            }
+            b.mirror(&["Attributes", who, n], at + o);
         }
         b.ranged(&["Attributes", who, "Strength (%)"], at + 16, Kind::U8, 0, 100);
-        if d[at + 15] == d[at + 16] {
-            b.mirror(&["Attributes", who, "Strength (%)"], at + 15);
-        }
+        b.mirror(&["Attributes", who, "Strength (%)"], at + 15);
     }
     Ok(b.finish(KIND, Checksum::None))
 }
@@ -125,6 +123,13 @@ mod tests {
         doc.set("/Experience/BRAN/Second class experience", 256.into()).unwrap();
         let r = 2 * RECORD;
         (d[r + 28], d[r + 19], d[r + 20], d[r + 44]) = (90, 18, 18, 1);
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        // A drained score is set as well.
+        d[r + 13] = 15;
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Attributes/BRAN/Strength").unwrap(), 18);
+        doc.set("/Attributes/BRAN/Strength", 17.into()).unwrap();
+        (d[r + 13], d[r + 14]) = (17, 17);
         assert_eq!(doc.to_bytes().unwrap(), d);
     }
 

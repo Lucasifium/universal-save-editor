@@ -130,7 +130,6 @@ pub fn silksong(ui: &mut Ui, cx: &mut GameCtx) {
                     ],
                     110.0,
                 );
-                ui.weak(tr("Masks: change Max health and Base masks together."));
             });
         } else {
             panel(ui, "Abilities", |ui| {
@@ -180,7 +179,8 @@ pub fn silksong(ui: &mut Ui, cx: &mut GameCtx) {
                 rows(ui, cx, "ss_liquids", &list, 90.0);
             });
             panel(ui, "Where you are", |ui| {
-                rows(ui, cx, "ss_where", &[("Bench scene", k("respawnScene"))], 140.0);
+                // The game looks for the marker of this name in the scene: benches are "RestBench".
+                rows(ui, cx, "ss_where", &[("Bench scene", k("respawnScene")), ("Bench marker", k("respawnMarkerName"))], 140.0);
             });
         }
         if i == 1 && cx.get(&format!("{}/savedData", k("Collectables"))).is_some() {
@@ -262,7 +262,7 @@ pub fn undertale(ui: &mut Ui, cx: &mut GameCtx) {
                         cx.set(&k("AT"), Value::from(at));
                     }
                 }
-                ui.weak(tr("AT and DF here are your own; Weapon AT and Armor DF come from what you have equipped."));
+                ui.weak(tr("AT and DF here are your own. Weapon AT and Armor DF are saved apart from the weapon and armor: set them too when you change either one."));
             });
         } else {
             panel(ui, "Equipment", |ui| {
@@ -300,6 +300,7 @@ pub fn undertale(ui: &mut Ui, cx: &mut GameCtx) {
                 let list: Vec<(&str, String)> = list.iter().map(|(a, b)| (a.as_str(), b.clone())).collect();
                 rows(ui, cx, "ut_route", &list, 220.0);
                 ui.weak(crate::i18n::tr("The game's own record of how you played: kills per area decide the Genocide and Neutral endings, and the flags below them mark the fights you won. Flags that disagree with each other (a Pacifist ending with kills counted) give odd dialogue. Most flags are 0 or 1."));
+                ui.weak(tr("The fun value is also kept in undertale.ini, under [General]. Some of its events happen only when both hold the same number."));
             });
         });
     }

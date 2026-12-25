@@ -106,7 +106,7 @@ cotm	Unlocks	Roc Wing	3dd	3d0	b0	0	0
 cotm	Unlocks	Last Key	3de	3d0	b0	0	0		
 hod	Status	Difficulty	3c3	3f8	u8	0	0	hod.difficulties	
 hod	Status	Gold	3c	3f8	u32	0	9999999		130:3f8
-hod	Status	Level	1c	3f8	u8	1	99		
+hod	Status	Level	1c	3f8	u8	1	99		12d:3f8
 hod	Status	Experience	38	3f8	u32	0	9999999		
 hod	Status	Max HP	26	3f8	u16	0	999		
 hod	Status	Max MP	28	3f8	u16	0	999		

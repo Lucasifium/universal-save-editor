@@ -146,6 +146,19 @@ impl Adds {
             }
             there
         });
+        // The weapons and shiny things are counted a second time under these names.
+        let again: Vec<(&'static str, i64)> = counts
+            .iter()
+            .filter_map(|&(count, n)| {
+                let stat = match count {
+                    "weapon_count" => "stat_weapons",
+                    "trinket_collect_count" => "stat_trinkets",
+                    _ => return None,
+                };
+                number(view, stat).map(|_| (stat, n))
+            })
+            .collect();
+        counts.extend(again);
         (set, numbers, counts)
     }
 }
@@ -293,6 +306,16 @@ mod tests {
             assert!(verified(&tree(&back), &tree(&t)));
             assert!(!verified(&tree(&offer(nrbf::parse(&d).unwrap())), &tree(&t)));
         }
+    }
+
+    #[test]
+    fn the_second_count_goes_up_too() {
+        let view = json!({"boolKeys": [], "intKeys": [
+            {"id": "weapon_count", "value": 2}, {"id": "stat_weapons", "value": 2},
+        ]});
+        let adds = Adds(vec![("weapon_count", "hammer")]);
+        let counts = adds.plan(&[(0, json!(true))], &view).2;
+        assert_eq!(counts, [("weapon_count", 1), ("stat_weapons", 1)]);
     }
 
     #[test]

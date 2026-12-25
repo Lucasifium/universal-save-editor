@@ -302,6 +302,14 @@ fn build(d: &[u8]) -> Option<TreeDoc> {
                 let title = if n == 0 { title.to_string() } else { format!("{title} {}", n + 1) };
                 for (key, label, lo, hi) in rows {
                     if let Some((_, at)) = found.iter().find(|(k, _)| k == key) {
+                        // The game adds the most health up again from the base and what food and
+                        // gear give, whenever health changes, so it is shown and not edited.
+                        if *key == "maxhealth" {
+                            if let Some(v) = super::fields::read(&buf, *at, Kind::F32, false) {
+                                b.info(&[&title, label], v);
+                            }
+                            continue;
+                        }
                         b.ranged(&[&title, label], *at, Kind::F32, *lo, *hi)?;
                         any = true;
                     }

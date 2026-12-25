@@ -298,7 +298,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if let Some(h) = health {
-        b.ranged(&["Character", "Base health"], h, Kind::U16, 1, 9999);
+        // The Remastered game keeps only what the level-ups added here (4 at level 2 with an
+        // Endurance of 42) and adds the share of Endurance itself.
+        let label = if remastered { "Health gained by levelling" } else { "Base health" };
+        b.ranged(&["Character", label], h, Kind::U16, 1, 9999);
     }
     let base_game = plugins.first().is_some_and(|p| p.eq_ignore_ascii_case("Oblivion.esm"));
     // Adding makes the save longer. The Unreal file around a Remastered save has to keep its
@@ -317,7 +320,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("nothing to edit in this save".into());
     }
     if remastered {
-        let note = crate::i18n::tx("Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Back up the save first.");
+        let note = crate::i18n::tx("Level, gold, attributes, skills, the health gained by levelling and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Back up the save first.");
         return Ok(b.finish(KIND_REMASTERED, Checksum::None).with_note(note));
     }
     Ok(b.finish_with(KIND, Checksum::None, Some(add_chosen)).with_note(

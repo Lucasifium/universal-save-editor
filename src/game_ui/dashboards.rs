@@ -785,7 +785,8 @@ pub fn hollow_knight(ui: &mut Ui, cx: &mut GameCtx) {
         }
     }
     panel(ui, "Nail & soul", |ui| {
-        grid(ui, cx, "hk_nail", &[("Nail upgrades", join(p, "nailSmithUpgrades")), ("Nail damage", join(p, "nailDamage")), ("Max soul", join(p, "maxMP")), ("Soul vessels", join(p, "MPReserveMax")), ("Health", join(p, "health")), ("Max health", join(p, "maxHealth")), ("Mask shards", join(p, "heartPieces")), ("Vessel fragments", join(p, "vesselFragments")), ("Geo in the bank", join(p, "bankerBalance"))]);
+        grid(ui, cx, "hk_nail", &[("Nail upgrades", join(p, "nailSmithUpgrades")), ("Nail damage", join(p, "nailDamage")), ("Max soul", join(p, "maxMP")), ("Reserve soul (33 per vessel)", join(p, "MPReserveMax")), ("Health", join(p, "health")), ("Max health", join(p, "maxHealth")), ("Mask shards", join(p, "heartPieces")), ("Vessel fragments", join(p, "vesselFragments")), ("Geo in the bank", join(p, "bankerBalance"))]);
+        ui.weak(tr("A nail does 5 damage plus 4 for each upgrade, 21 with all four. Nail upgrades and Nail damage are separate values in the save, so change them together."));
     });
     panel(ui, "Abilities", |ui| {
         ui.horizontal_wrapped(|ui| {
@@ -813,6 +814,15 @@ pub fn hollow_knight(ui: &mut Ui, cx: &mut GameCtx) {
                 cx.chip(ui, label, &join(p, k), accent);
             }
         });
+        // Three of these moves have a second switch under "can", which is turned with them.
+        for (has, can) in [("hasDash", "canDash"), ("hasWalljump", "canWallJump"), ("hasShadowDash", "canShadowDash")] {
+            let (has, can) = (join(p, has), join(p, can));
+            if let Some(v) = cx.edits.iter().rev().find(|e| e.0 == has).map(|e| e.1.clone()) {
+                if cx.get(&can).is_some() {
+                    cx.set(&can, v);
+                }
+            }
+        }
     });
     panel(ui, "Charms", |ui| {
         ui.weak(tr("Charms you own."));
@@ -847,8 +857,9 @@ pub fn hollow_knight(ui: &mut Ui, cx: &mut GameCtx) {
                 ("Spells", "hasSpell"),
                 ("Nail arts", "hasNailArt"),
                 ("Cyclone Slash", "hasCyclone"),
-                ("Dash Slash", "hasDashSlash"),
-                ("Great Slash", "hasUpwardSlash"),
+                // The game's key names are crossed: hasUpwardSlash is Dash Slash, hasDashSlash is Great Slash.
+                ("Dash Slash", "hasUpwardSlash"),
+                ("Great Slash", "hasDashSlash"),
                 ("All nail arts", "hasAllNailArts"),
                 ("Awoken Dream Nail", "dreamNailUpgraded"),
                 ("Dream Gate", "hasDreamGate"),
@@ -857,8 +868,8 @@ pub fn hollow_knight(ui: &mut Ui, cx: &mut GameCtx) {
                 ("Stag: Crossroads", "openedCrossroads"),
                 ("Stag: Greenpath", "openedGreenpath"),
                 ("Stag: Queen's Station", "openedFungalWastes"),
-                ("Stag: City of Tears", "openedRuins1"),
-                ("Stag: Kingdom's Edge", "openedRuins2"),
+                ("Stag: City Storerooms", "openedRuins1"),
+                ("Stag: King's Station", "openedRuins2"),
                 ("Stag: Royal Gardens", "openedRoyalGardens"),
                 ("Stag: Resting Grounds", "openedRestingGrounds"),
                 ("Stag: Deepnest", "openedDeepnest"),

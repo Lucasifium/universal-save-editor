@@ -109,11 +109,6 @@ pub fn parse1(d: &[u8]) -> Result<TreeDoc, String> {
         b.pick(&[sl, "General", "Food"], s + 0x180, Kind::U32, &opts(&["-", "Plain Rice Balls", "Plum Rice Balls", "Fish Rice Balls"]));
         b.pick(&[sl, "General", "Headwear"], s + 0x184, Kind::U32, &opts(&["-", "Sombrero", "Metal Helmet", "Gold Helmet"]));
         b.pick(&[sl, "General", "Bodywear"], s + 0x18c, Kind::U32, &opts(&["-", "Straw Raincoat", "Metal Armour", "Gold Armour"]));
-        let keys = opts(&["-", "Silver Key", "Gold Key", "Diamond Key"]);
-        for k in 0..5 {
-            let name = format!("Key {}", k + 1);
-            b.pick(&[sl, "General", name.as_str()], s + 0x3f4 + k * 4, Kind::U32, &keys);
-        }
         for (who, at, items) in CHARACTERS {
             b.pick_bits(&[sl, "Characters", who, "Unlocked"], s + at, Kind::U8, 0, 1, &yes_no());
             let levels = opts(&["Level 1", "Level 2", "Level 3"]);
@@ -126,7 +121,10 @@ pub fn parse1(d: &[u8]) -> Result<TreeDoc, String> {
         for (item, at) in KEY_ITEMS {
             b.pick_bits(&[sl, "Key items", item, "Owned"], s + at, Kind::U8, 0, 1, &yes_no());
         }
-        for (castle, map, boss) in CASTLES {
+        let keys = opts(&["-", "Silver Key", "Gold Key", "Diamond Key"]);
+        for (k, (castle, map, boss)) in CASTLES.into_iter().enumerate() {
+            // One key word for each castle, in the same order.
+            b.pick(&[sl, "Castles", castle, "Key"], s + 0x3f4 + k * 4, Kind::U32, &keys);
             b.pick_bits(&[sl, "Castles", castle, "Map"], s + map, Kind::U8, 0, 1, &yes_no());
             b.pick_bits(&[sl, "Castles", castle, "Boss revealed"], s + boss, Kind::U8, 0, 1, &yes_no());
         }
@@ -267,6 +265,9 @@ mod tests {
         assert_eq!(u32::from_be_bytes(n[0x500 + 0x178..0x500 + 0x17c].try_into().unwrap()), 9999);
         assert_eq!(n[0x500 + 0x1a7], 1);
         assert!(doc.view.pointer("/Slot 1/General/Ryo").is_none());
+        doc.set("/Slot 2/Castles/Ghost Toys Castle/Key", "Gold Key".into()).unwrap();
+        let (_, n) = mpk::take(&doc.to_bytes().unwrap(), is_goemon1, false).unwrap();
+        assert_eq!(u32::from_be_bytes(n[0x500 + 0x3f8..0x500 + 0x3fc].try_into().unwrap()), 2);
     }
 
     #[test]

@@ -8,6 +8,7 @@
 //! The tree holds two worlds that each have a player. The one that also holds the menu record
 //! (`CMenuSaveable`, with the completion shown in the save list) is the game in progress; a child of its
 //! player's `Inventory` node carries `Money`. That value is changed in place; the file has no checksum over the tree.
+//! Real saves have a further world whose player holds the same amount, and that one is written with it.
 //! The node layout follows the description in far-cry-primal-map by programgames (MIT).
 
 use super::fields::{Builder, Checksum, Kind};
@@ -126,14 +127,18 @@ fn branches(d: &[u8]) -> Option<Vec<Branch>> {
 }
 
 /// The money of the game in progress: the branch with the menu record, which must have exactly one.
-fn money(d: &[u8]) -> Option<(usize, usize, f32)> {
+/// Then where another branch keeps the same amount again, in as many bytes.
+fn money(d: &[u8]) -> Option<(usize, usize, f32, Vec<usize>)> {
     let all = branches(d)?;
     let mut live = all.iter().filter(|b| b.progress.is_some());
     let b = live.next()?;
     if live.next().is_some() || b.money.len() != 1 {
         return None;
     }
-    Some((b.money[0].0, b.money[0].1, b.progress?))
+    let (at, size) = b.money[0];
+    let same = |o: &&(usize, usize)| o.1 == size && d[o.0..o.0 + size] == d[at..at + size];
+    let copies = all.iter().filter(|o| o.progress.is_none()).flat_map(|o| &o.money).filter(same).map(|o| o.0).collect();
+    Some((at, size, b.progress?, copies))
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -141,7 +146,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (at, size, progress) = money(d).ok_or("not a Far Cry 4 save")?;
+    let (at, size, progress, copies) = money(d).ok_or("not a Far Cry 4 save")?;
     let mut b = Builder::new(d);
     // The game stores each number in as few bytes as it needs, so a value can only grow up to
     // what its current width holds.
@@ -151,6 +156,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         1 => b.ranged(&["Ajay", "Money"], at, Kind::U8, 0, 255),
         _ => None,
     };
+    // A third world of the save holds the player's wallet with the same amount: it is kept in step.
+    for copy in copies {
+        b.mirror(&["Ajay", "Money"], copy);
+    }
     if progress.is_finite() {
         b.info(&["Ajay", "Completion (%)"], (progress as f64 * 100.0).round() / 100.0);
     }
@@ -249,6 +258,25 @@ mod tests {
             assert_eq!(&out[..n - 4], &d[..n - 4]);
             assert_eq!(parse(&out).unwrap().view.pointer("/Ajay/Money"), Some(&Value::from(999_999)));
         }
+    }
+
+    #[test]
+    fn a_wallet_with_the_same_amount_in_another_world_is_written_too() {
+        let mut d = made(false);
+        let root = d.windows(4).position(|w| w == b"nbCF").unwrap() + 16;
+        d[root] = 3;
+        let live = d.len() - 4;
+        open(&mut d, 0xE012_609E, 1);
+        open(&mut d, PLAYER, 1);
+        open(&mut d, INVENTORY, 1);
+        leaf(&mut d, WALLET, &[(MONEY, &258_205u32.to_le_bytes())]);
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Ajay/Money", Value::from(4_321)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        let n = out.len();
+        assert_eq!((&out[live..live + 4], &out[n - 4..]), (&4_321u32.to_le_bytes()[..], &4_321u32.to_le_bytes()[..]));
+        // The old world's 0 is another amount, and stays.
+        assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 6);
     }
 
     #[test]

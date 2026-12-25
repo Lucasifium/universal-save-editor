@@ -20,6 +20,8 @@ rows = [
 [[sections]]
 title = "Unlocked weapons"
 rows = [
+    ["Two-handed weapons", "/m_TwoHandedUnlocked"],
+    ["Ranged weapons", "/m_RangeUnlocked"],
     ["Two-handed swords", "/m_TwoHandedSwordsUnlocked"],
     ["Two-handed spears", "/m_TwoHandedSpearUnlocked"],
     ["Two-handed hammers", "/m_TwoHandedHammerUnlocked"],
@@ -27,4 +29,12 @@ rows = [
     ["Crossbows", "/m_RangeCrossbowsUnlocked"],
     ["Guns", "/m_RangeGunsUnlocked"],
     ["Poison", "/m_PoisonUnlocked"],
+]
+
+[[sections]]
+title = "Unlocked ammunition"
+rows = [
+    ["Arrows", "/m_ArrowsUnlocked"],
+    ["Bolts", "/m_BoltsUnlocked"],
+    ["Bullets", "/m_BulletsUnlocked"],
 ]

@@ -122,6 +122,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         for (k, col) in ["Strength", "Agility", "Vitality", "Magic power"].iter().enumerate() {
             b.ranged(&["Party", &name, col], at + 0x24 + k, Kind::U8, 1, 99);
+            // The same four again with what the equipment adds, kept that much higher.
+            b.mirror_less(&["Party", &name, col], at + 0x28 + k, i64::from(d[at + 0x24 + k]) - i64::from(d[at + 0x28 + k]));
         }
         for (part, off, names) in
             [("Right hand", 0x13, &weapons), ("Left hand", 0x14, &weapons), ("Right shield", 0x11, &shields), ("Left shield", 0x12, &shields), ("Head", 0x0E, &helmets), ("Body", 0x0F, &armor), ("Relic", 0x10, &relics)]
@@ -152,6 +154,7 @@ mod tests {
         let krile = PARTY + STRIDE;
         d[krile..krile + 3].copy_from_slice(&[0x8C, 0x14, 43]);
         d[krile + 0x13] = 0x15;
+        (d[krile + 0x24], d[krile + 0x28]) = (20, 25);
         d[SHOWN_PARTY + SHOWN_STRIDE] = d[krile];
         d[ITEMS + 2] = 0xE0;
         d[COUNTS + 2] = 5;
@@ -163,12 +166,15 @@ mod tests {
         doc.set("/General/Gil", 70_000.into()).unwrap();
         doc.set("/Party/Krile/Job", "Knight".into()).unwrap();
         doc.set("/Party/Krile/Level", 50.into()).unwrap();
+        doc.set("/Party/Krile/Strength", 30.into()).unwrap();
         doc.set("/Inventory/003/Quantity", 99.into()).unwrap();
         doc.set("/Inventory/004/Item", "Ether".into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(looks_like(&out));
         assert!(doc.agrees_with(&parse(&out).unwrap()));
         assert_eq!((out[krile + 1], out[COUNTS + 2], &out[GIL..GIL + 3]), (0, 99, &[0x70, 0x11, 0x01][..]));
+        // Strength with equipment stays five above the base.
+        assert_eq!((out[krile + 0x24], out[krile + 0x28]), (30, 35));
         // Krile's level is written to the load screen too, and its bytes are summed.
         assert_eq!(out[SHOWN_PARTY + SHOWN_STRIDE + 2], 50);
         let sum = out[SHOWN].iter().fold(0u16, |a, &b| a.wrapping_add(u16::from(b)));

@@ -14,5 +14,5 @@ title = "Rayman"
 rows = [
     ["Tings", "/tings"],
     ["Lives", "/lives"],
-    ["Health", "/healthmax"],
+    ["Max health", "/healthmax"],
 ]

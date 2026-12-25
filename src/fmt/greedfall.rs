@@ -239,7 +239,9 @@ fn pretty_item(id: &str) -> String {
     }
 }
 
-const ATTRIBUTES: [(&str, &str); 6] = [("UsedStrength", "Strength"), ("UsedEndurance", "Endurance"), ("UsedAgility", "Agility"), ("UsedMind", "Mind"), ("UsedIntellect", "Intellect"), ("UsedWillpower", "Willpower")];
+/// The six attributes under the names the game shows. `UsedMind` is the one for magic and
+/// `UsedIntellect` the one for firearms: the gunners among the companions have only the second.
+const ATTRIBUTES: [(&str, &str); 6] = [("UsedStrength", "Strength"), ("UsedEndurance", "Endurance"), ("UsedAgility", "Agility"), ("UsedMind", "Mental power"), ("UsedIntellect", "Accuracy"), ("UsedWillpower", "Willpower")];
 
 /// One character's experience, attribute levels and skill points.
 fn character(p: &Pssg, b: &mut Builder, base: &[&str], actor: Node) -> bool {
@@ -273,7 +275,8 @@ fn character(p: &Pssg, b: &mut Builder, base: &[&str], actor: Node) -> bool {
             }
         }
         if let Some((at, kind)) = find("ExtraSkillPoints") {
-            put(b, "Skill points", at, kind, 0, 999);
+            // `ExtraSkillPoints`: points on top of those the levels give, not the number left to spend.
+            put(b, "Extra skill points", at, kind, 0, 999);
         }
         if let Some((at, kind)) = find("UsedSkillPoints") {
             if let Some(v) = super::fields::read(p.d, at, kind, true) {
@@ -595,7 +598,7 @@ pub(crate) mod tests {
         assert_eq!(v.pointer("/Player/Experience").and_then(|x| x.as_f64()), Some(1000.5));
         assert_eq!(v.pointer("/Player/Strength"), Some(&3.into()));
         assert_eq!(v.pointer("/Companions/Constantin/Willpower"), Some(&2.into()));
-        assert_eq!(v.pointer("/Player/Skill points"), Some(&2.into()));
+        assert_eq!(v.pointer("/Player/Extra skill points"), Some(&2.into()));
         assert_eq!(v.pointer("/Player/Skill points spent"), Some(&9.into()));
         assert_eq!(v.pointer("/Party inventory/02 Ing resin red"), Some(&12.into()));
         assert_eq!(v.pointer("/Inventory/02 Jun mob scale"), Some(&4.into()));

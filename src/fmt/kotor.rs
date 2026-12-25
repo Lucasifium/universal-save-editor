@@ -238,7 +238,7 @@ fn which(d: &[u8]) -> Option<File> {
     let g = Gff::open(d, 0, d.len())?;
     match &g.file_type {
         b"PT  " if g.get(0, "PT_GOLD").is_some() => Some(File::Party),
-        b"GLOB" if g.get(0, "ValBoolean").is_some() || g.get(0, "ValNumber").is_some() => Some(File::Globals),
+        b"GVT " if g.get(0, "ValBoolean").is_some() || g.get(0, "ValNumber").is_some() => Some(File::Globals),
         b"IFO " if player_of(g).is_some() => Some(File::Player),
         _ => None,
     }
@@ -453,7 +453,7 @@ fn parse_party(d: &[u8]) -> Result<TreeDoc, String> {
 
 /// `GLOBALVARS.res`: the story's global booleans and numbers. The names are in the lists
 /// `CatBoolean` / `CatNumber` (one `Name` each, in order); the values are in the byte blobs
-/// `ValBoolean` (one bit per flag, lowest bit first) and `ValNumber` (one byte per number).
+/// `ValBoolean` (one bit per flag, highest bit first) and `ValNumber` (one byte per number).
 fn parse_globals(d: &[u8]) -> Result<TreeDoc, String> {
     let g = Gff::open(d, 0, d.len()).ok_or("broken globals file")?;
     let r = At::root(g);
@@ -468,7 +468,7 @@ fn parse_globals(d: &[u8]) -> Result<TreeDoc, String> {
         if i / 8 >= len {
             break;
         }
-        count += b.bits(&["Story flags", "Global flags", &label(name, i)], at + i / 8, Kind::U8, (i % 8) as u32, 1, 0, 0, 1).is_some() as usize;
+        count += b.bits(&["Story flags", "Global flags", &label(name, i)], at + i / 8, Kind::U8, 7 - (i % 8) as u32, 1, 0, 0, 1).is_some() as usize;
     }
     let nums = g.get(0, "ValNumber").and_then(|f| g.void_of(&f));
     let mut seen2 = std::collections::HashSet::new();
@@ -669,11 +669,11 @@ mod tests {
     #[test]
     fn global_variables_edit_in_place() {
         let g = gff(
-            "GLOB",
+            "GVT ",
             vec![
                 ("CatBoolean", V::List(vec![(0, vec![("Name", V::Str("K_SWG_FIRST"))]), (0, vec![("Name", V::Str("K_CAPTURED_LEV"))]), (0, vec![("Name", V::Str("K_SWG_THIRD"))])])),
                 ("CatNumber", V::List(vec![(0, vec![("Name", V::Str("K_CURRENT_PLANET"))]), (0, vec![("Name", V::Str("K_STAR_MAP"))])])),
-                ("ValBoolean", V::Void(vec![0b0000_0101])),
+                ("ValBoolean", V::Void(vec![0b1010_0000])),
                 ("ValNumber", V::Void(vec![3, 40])),
             ],
         );
@@ -694,6 +694,36 @@ mod tests {
         assert_eq!(back.view.pointer("/Story flags/Global flags/K_SWG_THIRD"), Some(&Value::from(1)));
         assert_eq!(back.view.pointer("/Story numbers/Global numbers/K_STAR_MAP"), Some(&Value::from(255)));
         assert_eq!(out.len(), g.len());
+    }
+
+    /// The start of a real file: its size, the twelve offsets and counts, the fields of the first
+    /// struct in the game's order and nine flags, so the last one is alone in the second byte.
+    #[test]
+    fn global_variables_as_the_game_writes_them() {
+        const NAMES: [&str; 9] = ["Tar_GortonAl", "Dan_Blaster", "UNK_GUARD_DOWN", "tat_SharinaPaidFull", "Lev_Rescue", "k_vis_manaan2", "k_vis_Dantooine", "DAN_VANDARJ_DONE", "KOR_KEL_DEAD"];
+        let g = gff(
+            "GVT ",
+            vec![
+                ("CatBoolean", V::List(NAMES.iter().map(|n| (0, vec![("Name", V::Str(n))])).collect())),
+                ("CatNumber", V::List(vec![(0, vec![("Name", V::Str("K_STAR_MAP"))])])),
+                ("CatLocation", V::List(vec![])),
+                ("CatString", V::List(vec![])),
+                ("ValBoolean", V::Void(vec![0b0100_0001, 0b1000_0000])),
+                ("ValNumber", V::Void(vec![50])),
+                ("ValLocation", V::Void(vec![0; 24])),
+                ("ValString", V::List(vec![])),
+            ],
+        );
+        assert!(g.starts_with(b"GVT V3.28\0\0\0"));
+        let mut doc = super::super::parse_aurora(&g, None).unwrap();
+        let on = |doc: &TreeDoc| NAMES.iter().filter(|n| doc.view["Story flags"]["Global flags"][**n] == 1).copied().collect::<Vec<_>>();
+        assert_eq!(on(&doc), ["Dan_Blaster", "DAN_VANDARJ_DONE", "KOR_KEL_DEAD"]);
+        assert_eq!(doc.view["Story numbers"]["Global numbers"]["K_STAR_MAP"], 50);
+        doc.set("/Story flags/Global flags/Tar_GortonAl", Value::from(1)).unwrap();
+        doc.set("/Story flags/Global flags/KOR_KEL_DEAD", Value::from(0)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(g.iter().zip(&out).filter(|(a, b)| a != b).map(|(a, b)| (*a, *b)).collect::<Vec<_>>(), [(0b0100_0001, 0b1100_0001), (0b1000_0000, 0)]);
+        assert_eq!(on(&parse(&out, None).unwrap()), ["Tar_GortonAl", "Dan_Blaster", "DAN_VANDARJ_DONE"]);
     }
 
     #[test]

@@ -96,6 +96,15 @@ fn fix(d: &mut Vec<u8>) {
     for n in 0..3 {
         let s = n * SLOT;
         if s + SLOT <= d.len() && valid_before(d, n) {
+            // The game runs and swims by two bits of the ability byte, which it sets when it
+            // hands over the boots and the flippers; they follow the two items here.
+            for (item, bit) in [(0x355, 0x04u8), (0x356, 0x02)] {
+                if d[s + item] != 0 {
+                    d[s + 0x379] |= bit;
+                } else {
+                    d[s + 0x379] &= !bit;
+                }
+            }
             let sum = 0x5a5au16.wrapping_sub(word_sum(d, s));
             d[s + 0x4fe..s + 0x500].copy_from_slice(&sum.to_le_bytes());
         }
@@ -127,5 +136,15 @@ mod tests {
         assert_eq!(u16::from_le_bytes([out[0x362], out[0x363]]), 500);
         assert_eq!(out[0x359], 4);
         assert!(valid(&out, 0));
+        // The boots and the flippers come with their ability bits, and lose them again.
+        let mut doc = parse(&out).unwrap();
+        doc.set("/Slot 1/Items/Pegasus boots", "Yes".into()).unwrap();
+        doc.set("/Slot 1/Items/Zora's flippers", "Yes".into()).unwrap();
+        let with = doc.to_bytes().unwrap();
+        assert_eq!((with[0x355], with[0x356], with[0x379]), (1, 1, 0x06));
+        assert!(valid(&with, 0));
+        let mut doc = parse(&with).unwrap();
+        doc.set("/Slot 1/Items/Pegasus boots", "No".into()).unwrap();
+        assert_eq!(doc.to_bytes().unwrap()[0x379], 0x02);
     }
 }

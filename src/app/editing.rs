@@ -125,16 +125,29 @@ impl App {
     fn set_copies(&mut self, ptr: &str, before: &Value, v: &Value) -> Vec<(String, Value, Value)> {
         use crate::game_ui::{simple, Game};
         let Some(Doc { game: Some(game), content, .. }) = &self.doc else { return vec![] };
-        let (mut copies, total) = match *game {
+        let game = *game;
+        let (mut copies, total) = match game {
             Game::Simple(i) => (root(content).map_or_else(Vec::new, |r| simple::copies(i, r, ptr)), simple::total(i, ptr)),
             // The HUD reads the ante from a text of its own.
             Game::Balatro if ptr == "/GAME/round_resets/ante" => (vec!["/GAME/round_resets/ante_disp".to_string()], None),
-            Game::Stardew => (vec![], None),
+            Game::Balatro => {
+                let follows = root(content).map_or_else(Vec::new, |r| crate::game_ui::balatro::follows(r, ptr, before, v));
+                let set = |(to, new): (String, Value)| match self.set_value(&to, new.clone()) {
+                    Ok(Some((old, _))) if old != new => Some((to, old, new)),
+                    _ => None,
+                };
+                return follows.into_iter().filter_map(set).collect();
+            }
+            Game::Stardew | Game::Silksong => (vec![], None),
             _ => return vec![],
+        };
+        let rest = match game {
+            Game::Simple(i) => root(content).and_then(|r| simple::rest(i, r, ptr, before, v)),
+            _ => None,
         };
         // Copies that go along only while the file holds the same number in both: a farmhand can
         // have been deeper in the mine than the host, and a new salary can be waiting.
-        let paired = match *game {
+        let paired = match game {
             Game::Stardew if ptr == "/SaveGame/player/deepestMineLevel" => Some("/SaveGame/mine_lowestLevelReached".to_string()),
             Game::Simple(i) => simple::paired(i, ptr),
             _ => None,
@@ -162,11 +175,33 @@ impl App {
             let saved = root(&d.baseline).filter(|b| b.pointer(ptr) == Some(v)).and_then(|b| b.pointer(&to));
             let new = match saved {
                 Some(s) => s.clone(),
-                None if old.is_boolean() => Value::Bool(v.as_f64().is_some_and(|n| n > 0.0)),
+                None if old.is_boolean() => Value::Bool(v.as_bool().unwrap_or_else(|| v.as_f64().is_some_and(|n| n > 0.0))),
                 None => crate::game_ui::simple::choices::same_kind(v, old),
             };
             if *old != new {
                 if let Ok(Some((before, _))) = self.set_value(&to, new.clone()) {
+                    out.push((to, before, new));
+                }
+            }
+        }
+        if let Some((to, new)) = rest {
+            // Back at the file's value, the rest is the file's again to the last digit.
+            let saved = self.doc.as_ref().and_then(|d| root(&d.baseline)).filter(|b| b.pointer(ptr) == Some(v)).and_then(|b| b.pointer(&to)).cloned();
+            let new = saved.unwrap_or(new);
+            if let Ok(Some((before, _))) = self.set_value(&to, new.clone()) {
+                if before != new {
+                    out.push((to, before, new));
+                }
+            }
+        }
+        let follow = self.doc.as_ref().and_then(|d| root(&d.content)).map_or_else(Vec::new, |r| match game {
+            Game::Simple(i) => simple::worked_out(i, r, ptr, before),
+            Game::Silksong => self.doc.as_ref().and_then(|d| root(&d.baseline)).map_or_else(Vec::new, |b| simple::silksong_masks(b, r, ptr)),
+            _ => vec![],
+        });
+        for (to, new) in follow {
+            if let Ok(Some((before, _))) = self.set_value(&to, new.clone()) {
+                if before != new {
                     out.push((to, before, new));
                 }
             }

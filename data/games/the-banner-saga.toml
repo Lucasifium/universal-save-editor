@@ -2,7 +2,7 @@ name = "The Banner Saga"
 tab = "Caravan"
 accent = [200, 160, 80]
 markers = ["/=?saga_id=saga1/caravans/0/legend/renown", "/cast_info"]
-subtitle = '''resume.save.json or a sav_*.save.json from %APPDATA%\TheBannerSaga\Local Store\save\saga1. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.'''
+subtitle = '''resume.save.json or a sav_*.save.json from %APPDATA%\TheBannerSaga\Local Store\save\saga1. Each caravan's renown, supplies, morale and people, and every hero's ranks gained, kills and stat bonuses. Close the game first.'''
 tiles = [
     ["Renown", "/caravans/=?name=rookcaravan/legend/renown"],
     ["Supplies", "/caravans/=?name=rookcaravan/vars/supplies"],
@@ -34,7 +34,7 @@ rows = [
 title = "Heroes"
 path = "/cast_info"
 cols = [
-    ["Rank", "/stat_ups/RANK"],
+    ["Ranks gained", "/stat_ups/RANK"],
     ["Kills", "/stat_ups/KILLS"],
     ["Strength", "/stat_ups/STRENGTH"],
     ["Armor", "/stat_ups/ARMOR"],

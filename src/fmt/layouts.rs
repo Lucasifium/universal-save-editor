@@ -218,8 +218,14 @@ fn mvc2_sum(d: &[u8]) -> u32 {
     words & 0xFFFF | sum8(d) << 16
 }
 
+/// The Japanese game alone has the N and V points and the net rank. Its file calls itself a system
+/// file in kana, the American and European one in English.
+const MVC2_JAPAN_ONLY: &[&str] = &["General>Points>N-pts.", "General>Points>V-pts.", "General>Net Rank>Win", "General>Net Rank>Lose", "General>Net Rank>Draw", "General>Net Rank>Rank"];
+
 fn mvc2_open(d: &[u8]) -> Option<Open<'_>> {
-    (d.len() == 2560 && d.starts_with(b"MVS.C2_") && le32(d, MVC2_DC.end) == mvc2_sum(&d[MVC2_DC])).then(|| plain(d, 0, false))?
+    let ok = d.len() == 2560 && d.starts_with(b"MVS.C2_") && le32(d, MVC2_DC.end) == mvc2_sum(&d[MVC2_DC]);
+    let without: &[&str] = if d.get(7..13) == Some(&b"SYSTEM"[..]) { MVC2_JAPAN_ONLY } else { &[] };
+    ok.then_some(Open { data: Cow::Borrowed(d), base: 0, big_endian: false, without })
 }
 
 fn mvc2_ps2_open(d: &[u8]) -> Option<Open<'_>> {
@@ -477,6 +483,17 @@ mod tests {
             assert!(out != d && out.len() == d.len() && l.looks(&out), "{}", l.kind);
             assert_eq!(l.parse(&out).unwrap().view.pointer(path).and_then(|v| v.as_u64()), Some(value), "{}", l.kind);
         }
+    }
+
+    #[test]
+    fn marvel_vs_capcom_2_outside_japan_has_one_kind_of_points() {
+        let l = LAYOUTS.iter().find(|l| l.kind == MVC2).unwrap();
+        let mut d = blank(l);
+        assert!(l.parse(&d).unwrap().view.pointer("/General/Net Rank/Win").is_some());
+        d[7..13].copy_from_slice(b"SYSTEM");
+        let doc = l.parse(&d).unwrap();
+        assert!(doc.view.pointer("/General/Points/D-pts.").is_some());
+        assert!(doc.view.pointer("/General/Points/N-pts.").is_none() && doc.view.pointer("/General/Net Rank").is_none());
     }
 
     #[test]

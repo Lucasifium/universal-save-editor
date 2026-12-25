@@ -97,8 +97,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, name) in RETORTS.iter().enumerate() {
         b.tick(&["Retorts", name, "Picked"], RETORTS_AT + i, Kind::U8, 0);
     }
+    // What is offered for research is also a list of its own in the wizard's record, so no spell
+    // can be moved into that state.
     for (i, name) in SPELLS.iter().enumerate() {
-        b.named(&["Spells", REALMS[i / 40], name, "State"], SPELLS_AT + i, Kind::U8, &SPELL_STATES);
+        let states = if d[SPELLS_AT + i] == 3 { &SPELL_STATES[..] } else { &SPELL_STATES[..3] };
+        b.named(&["Spells", REALMS[i / 40], name, "State"], SPELLS_AT + i, Kind::U8, states);
     }
     let mut names: Vec<String> = Vec::new();
     for c in 0..word(d, HEADER + 8) as usize {
@@ -150,6 +153,7 @@ mod tests {
         assert_eq!(doc.view.pointer("/Spells/Nature/Earth to Mud/State").unwrap(), "Known");
         assert!(doc.set("/Wizard/Gold", 30_001.into()).is_err());
         doc.set("/Wizard/Gold", 30_000.into()).unwrap();
+        assert!(doc.set("/Spells/Arcane/Summon Hero/State", "Offered for research".into()).is_err());
         doc.set("/Spells/Arcane/Summon Hero/State", "Known".into()).unwrap();
         doc.set("/Retorts/Archmage/Picked", true.into()).unwrap();
         d[WIZARD + 0x356..WIZARD + 0x358].copy_from_slice(&30_000u16.to_le_bytes());

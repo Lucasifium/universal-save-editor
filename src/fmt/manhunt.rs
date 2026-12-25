@@ -1,6 +1,7 @@
 //! Manhunt (2003) saves (`MANHUNT0.SAV`): the scene reached, what was carried into every scene so
 //! far, then every changed object of the running scene, each closed by the same made-up word. The
-//! player is one of them. There is no checksum.
+//! player is one of them. Behind the objects stand the four places once more, with what is
+//! carried at the save point: other amounts than at the scene's start. There is no checksum.
 
 use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
@@ -18,6 +19,8 @@ const SCENES: usize = 20;
 /// What is carried into the first scene, and from one scene to the next. Each has four places.
 const CARRIED: usize = 0x120;
 const PER_SCENE: usize = 0xb0;
+/// The four places as they are at the save point.
+const NOW: usize = 0xe998;
 const PLACE: usize = 28;
 const AMMO: usize = 24;
 
@@ -56,10 +59,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     b.info(&["Player", tx("Scene")], reached as u64 + 1);
     b.ranged(&["Player", "Health"], me + TO_HEALTH, Kind::I32, 1, 100);
-    for scene in 0..=reached {
-        let row = format!("{} {}", crate::i18n::tr("Scene"), scene + 1);
+    let rows = (0..=reached).map(|scene| (format!("{} {}", crate::i18n::tr("Scene"), scene + 1), CARRIED + scene * PER_SCENE));
+    for (row, table) in rows.chain([(crate::i18n::tr("Now").to_string(), NOW)]) {
         for (place, label, ammo) in [(0, tx("Large gun"), tx("Large gun ammo")), (1, tx("Small gun"), tx("Small gun ammo"))] {
-            let at = CARRIED + scene * PER_SCENE + place * PLACE;
+            let at = table + place * PLACE;
             let name = d[at..at + AMMO].split(|&c| c == 0).next().unwrap_or_default();
             let Some((_, gun)) = GUNS.iter().find(|(known, _)| known.as_bytes() == name) else { continue };
             if i32_at(d, at + AMMO).is_some_and(|n| (0..=999).contains(&n)) {
@@ -106,6 +109,19 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         let changed: Vec<_> = (0..SIZE).filter(|&at| out[at] != d[at]).collect();
         assert_eq!(changed, [CARRIED + 2 * PER_SCENE + PLACE + AMMO, 0x1808 + TO_HEALTH]);
+    }
+
+    #[test]
+    fn the_guns_at_the_save_point_are_listed_too() {
+        let mut d = sample();
+        d[NOW + PLACE..NOW + PLACE + 13].copy_from_slice(b"6Shooter_(CT)");
+        d[NOW + PLACE + AMMO] = 20;
+        let mut doc = crate::fmt::parse_binary(&d).unwrap();
+        assert_eq!(doc.view["Weapons"]["Now"], serde_json::json!({ "Small gun": "Revolver", "Small gun ammo": 20 }));
+        doc.set("/Weapons/Now/Small gun ammo", 36.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[NOW + PLACE + AMMO], 36);
+        assert_eq!(out[CARRIED + 2 * PER_SCENE + PLACE + AMMO], 31);
     }
 
     #[test]

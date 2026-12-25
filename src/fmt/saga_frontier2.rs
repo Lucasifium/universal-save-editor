@@ -72,6 +72,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         for (k, slot) in GEAR.iter().enumerate() {
             b.pick_from(&["Equipment", who, slot], at + 0x3C + k * 2, Kind::U8, &items);
+            // As in the item places: the uses left follow the item, 255 for one that never wears out.
+            b.ranged(&["Equipment", who, &format!("{slot} uses")], at + 0x3D + k * 2, Kind::U8, 0, 255);
         }
         for k in 0..8 {
             b.pick_from(&["Arts", who, &format!("Art {}", k + 1)], at + 0x4C + k * 2, Kind::U16, &arts);
@@ -114,12 +116,16 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view.pointer("/Equipment/Wil Knights/Weapon 1").unwrap(), "CinderforgeSword");
+        assert_eq!(doc.view.pointer("/Equipment/Wil Knights/Weapon 1 uses").unwrap(), 255);
+        doc.set("/Equipment/Wil Knights/Weapon 2", "Steel Sword".into()).unwrap();
+        doc.set("/Equipment/Wil Knights/Weapon 2 uses", 255.into()).unwrap();
         doc.set("/Skills/Wil Knights/Sword", 30.into()).unwrap();
         doc.set("/Characters/Wil Knights/Crowns", 5000.into()).unwrap();
         doc.set("/Items/Item slot 1/Item", "Pocket Dragon".into()).unwrap();
         doc.set("/Arts/Wil Knights/Art 8", "Slash".into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(looks_like(&out));
+        assert_eq!(&out[wil + 0x3E..wil + 0x40], &[0x4A, 0xFF]);
         assert_eq!((out[wil + 0x1E], out[wil + 9], out[ITEMS], out[wil + 0x5A]), (0x80 | 30, 0x13, 0xF0, 0x10));
         d[SUM] ^= 1;
         assert!(!looks_like(&d));

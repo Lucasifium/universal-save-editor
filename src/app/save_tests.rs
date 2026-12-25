@@ -307,6 +307,34 @@ fn what_the_save_has_no_room_for_is_taken_back() {
     assert_eq!(value(&app, "/Player/Gold"), Some(json!(778)));
 }
 
+/// Silksong's two mask counts keep their distance while one of them is typed digit by digit.
+#[test]
+fn silksong_masks_move_together_as_they_are_typed() {
+    let _l = locks();
+    let s = Scratch::new("masks");
+    let ctx = window();
+    let path = s.0.join("user1.json");
+    std::fs::write(&path, r#"{"playerData": {"geo": 5, "silkMax": 9, "health": 9, "maxHealth": 10, "maxHealthBase": 9}}"#).unwrap();
+    let mut app = opened(&ctx, &path);
+    let mut now = 0.0;
+    let mut typed = |app: &mut App, name: &str, digits: &[i64]| {
+        for n in digits {
+            now += 0.2;
+            app.apply_edits(vec![(format!("/playerData/{name}"), json!(n))], now);
+        }
+        now += 10.0;
+        ["maxHealth", "maxHealthBase"].map(|p| value(app, &format!("/playerData/{p}")).and_then(|v| v.as_i64()).unwrap())
+    };
+    assert_eq!(typed(&mut app, "maxHealth", &[1, 11]), [11, 10]);
+    assert_eq!(typed(&mut app, "maxHealth", &[1, 18, 187]), [187, 186]);
+    assert_eq!(typed(&mut app, "maxHealthBase", &[1, 12]), [13, 12]);
+    assert_eq!(app.undo.len(), 3, "each number typed is one step");
+    app.undo_redo(true);
+    assert_eq!([value(&app, "/playerData/maxHealth"), value(&app, "/playerData/maxHealthBase")], [Some(json!(187)), Some(json!(186))]);
+    assert_eq!(typed(&mut app, "maxHealth", &[1, 10]), [10, 9]);
+    assert!(!app.dirty, "both are the file's again");
+}
+
 #[test]
 fn a_mass_edit_is_one_undo_step_and_one_change_group() {
     let _l = locks();

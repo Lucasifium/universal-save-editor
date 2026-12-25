@@ -67,6 +67,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     ];
     let mut masters = vec![("(none)".to_string(), 0xFF)];
     masters.extend(MASTERS.iter().enumerate().map(|(i, n)| (n.to_string(), i as u64)));
+    let mut worn_adds = vec![];
     for (i, who) in NAMES.iter().enumerate() {
         let at = CHARACTERS + i * STRIDE;
         b.ranged(&["Characters", who, "Level"], at + LEVEL, Kind::U8, 0, 99);
@@ -79,9 +80,19 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         b.pick(&["Characters", who, "Master"], at + 0x1B, Kind::U8, &masters);
         for (k, name) in ["Power", "Defense", "Agility", "Intelligence"].iter().enumerate() {
-            // The game adds the equipment to these again whenever it changes.
-            b.ranged(&["Stats", who, name], at + 0x20 + k * 2, Kind::U16, 0, 999);
-            b.ranged(&["Stats", who, &format!("Base {}", name.to_lowercase())], at + 0x20 + BASE + k * 2, Kind::U16, 0, 999);
+            // The game adds the equipment to the base again whenever it changes, so the two are
+            // kept as far apart as the file has them, and neither is offered where the other would
+            // have to leave 0 to 999.
+            let base = format!("Base {}", name.to_lowercase());
+            let word = |at: usize| d.get(at..at + 2).map_or(0, |v| i64::from(u16::from_le_bytes([v[0], v[1]])));
+            let adds = word(at + 0x20 + k * 2) - word(at + 0x20 + BASE + k * 2);
+            let linked = (-999..=999).contains(&adds);
+            let gear = if linked { adds } else { 0 };
+            b.ranged(&["Stats", who, name], at + 0x20 + k * 2, Kind::U16, gear.max(0), 999 + gear.min(0));
+            b.ranged(&["Stats", who, &base], at + 0x20 + BASE + k * 2, Kind::U16, (-gear).max(0), 999 - gear.max(0));
+            if linked {
+                worn_adds.push((format!("/Stats/{who}/{name}"), format!("/Stats/{who}/{base}"), adds));
+            }
         }
         for (part, off, options) in &worn {
             b.pick_from(&["Equipment", who, part], at + off, Kind::U8, options);
@@ -95,7 +106,31 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&[page, &slot, "Quantity"], at + COUNTS + i, Kind::U8, 0, 99);
         }
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    let mut doc = b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first."));
+    doc.rule(std::sync::Arc::new(Worn(worn_adds)));
+    Ok(doc)
+}
+
+/// A value with equipment and the same one without move together: (with, without, what the
+/// equipment adds). Changed alone, the first lasts only until the equipment changes and the
+/// second shows only after it.
+#[derive(Debug)]
+struct Worn(Vec<(String, String, i64)>);
+
+impl crate::tree::Rules for Worn {
+    fn derived(&self, ptr: &str, view: &serde_json::Value) -> Vec<(String, serde_json::Value)> {
+        let n = |p: &str| view.pointer(p).and_then(serde_json::Value::as_i64);
+        let other = |to: &str, v: Option<i64>| -> Vec<(String, serde_json::Value)> { v.map(|v| (to.to_string(), v.into())).into_iter().collect() };
+        match self.0.iter().find(|(with, without, _)| with == ptr || without == ptr) {
+            Some((with, without, adds)) if with == ptr => other(without, n(with).map(|v| v - adds)),
+            Some((with, without, adds)) => other(with, n(without).map(|v| v + adds)),
+            None => vec![],
+        }
+    }
+
+    fn check(&self, _ptr: &str, _v: &serde_json::Value, _view: &serde_json::Value) -> Result<(), String> {
+        Ok(())
+    }
 }
 
 fn fix(d: &mut Vec<u8>) {
@@ -116,12 +151,18 @@ mod tests {
         }
         d[0x974] = 1;
         d[0xB74] = 5;
+        // Garr's power: 84 with his weapon, 58 without.
+        (d[CHARACTERS + 2 * STRIDE + 0x20], d[CHARACTERS + 2 * STRIDE + 0x20 + BASE]) = (84, 58);
         fix(&mut d);
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view.pointer("/Items/Item slot 1/Item").unwrap(), "Green Apple");
         doc.set("/General/Zenny", 5000.into()).unwrap();
         doc.set("/Characters/Garr/Max HP", 999.into()).unwrap();
+        doc.set("/Stats/Garr/Power", 500.into()).unwrap();
+        assert_eq!(doc.view.pointer("/Stats/Garr/Base power").unwrap(), 474);
+        doc.set("/Stats/Garr/Base power", 100.into()).unwrap();
+        assert_eq!(doc.view.pointer("/Stats/Garr/Power").unwrap(), 126);
         doc.set("/Weapons/Item slot 1/Item", "Dragon Blade".into()).unwrap();
         doc.set("/Weapons/Item slot 1/Quantity", 2.into()).unwrap();
         doc.set("/Equipment/Garr/Armor", "Manly Clothes".into()).unwrap();
@@ -132,5 +173,33 @@ mod tests {
         assert_eq!((&out[0x3F4..0x3F6], &out[0x414..0x416]), (&[0xE7, 3][..], &[0xE7, 3][..]));
         d[SUM] ^= 1;
         assert!(!looks_like(&d));
+    }
+
+    /// Every number offered for a value or its base leaves the two as far apart as they were.
+    #[test]
+    fn gear_keeps_its_share_at_the_edges() {
+        let mut d = vec![0u8; 0x2000];
+        d[..4].copy_from_slice(b"SC\x11\x01");
+        for (i, n) in NAMES.iter().enumerate() {
+            d[CHARACTERS + i * STRIDE..][..n.len()].copy_from_slice(n.as_bytes());
+        }
+        // Garr's gear adds 26 to his power and takes 5 off his agility.
+        let garr = CHARACTERS + 2 * STRIDE + 0x20;
+        (d[garr], d[garr + BASE], d[garr + 4], d[garr + 4 + BASE]) = (84, 58, 30, 35);
+        fix(&mut d);
+        let mut doc = parse(&d).unwrap();
+        for (name, base, adds, with, without) in [("Power", "Base power", 26, (26, 999), (0, 973)), ("Agility", "Base agility", -5, (0, 994), (5, 999)), ("Defense", "Base defense", 0, (0, 999), (0, 999))] {
+            let (name, base) = (format!("/Stats/Garr/{name}"), format!("/Stats/Garr/{base}"));
+            for (p, (lo, hi)) in [(&name, with), (&base, without)] {
+                assert_eq!(doc.range(p), Some((lo.into(), hi.into())), "{p}");
+                for n in [lo, hi] {
+                    doc.set(p, n.into()).unwrap();
+                    let back = parse(&doc.to_bytes().unwrap()).unwrap();
+                    let at = |p: &str| back.view.pointer(p).and_then(serde_json::Value::as_i64).unwrap();
+                    assert_eq!((at(p), at(&name) - at(&base)), (n, adds), "{p}");
+                }
+                assert!(doc.set(p, (lo - 1).into()).is_err() && doc.set(p, (hi + 1).into()).is_err());
+            }
+        }
     }
 }

@@ -60,7 +60,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         b.ranged(&["Characters", who, "Level"], at(0x1C), Kind::U32, 1, 99);
         b.ranged(&["Characters", who, "Experience"], at(0x20), Kind::U32, 0, MOST);
-        // Three values of ten bits share each word.
+        // Three values of ten bits share each word. The maximums and the stats are kept without
+        // what the class adds, so the HP of a character at full health can be above the maximum here.
         for (table, name, word, n) in [
             ("Characters", "HP", 0, 2),
             ("Characters", "Max HP", 0, 0),

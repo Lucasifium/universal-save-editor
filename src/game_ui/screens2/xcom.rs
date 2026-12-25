@@ -6,8 +6,11 @@ pub fn xcom(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(60, 120, 200);
     let hq = objects_with(cx.root, "m_iCash", 1).pop();
     let mut soldiers: Vec<(String, &'static str, &'static str)> = vec![];
-    // A soldier can be stored twice (the barracks and the last squad): list each one once.
+    // A soldier can be stored twice: the record the game is using (the barracks, or the squad on the map) and the
+    // dropship's list from when the last mission began, whose experience and rank lag behind. List each one once,
+    // and never the dropship's copy of a soldier who has a record in use.
     let mut seen = std::collections::HashSet::new();
+    let mut in_use = std::collections::HashSet::new();
     for (s, c) in [("m_kSoldier", "m_kChar"), ("kSoldier", "kChar")] {
         for p in objects_with(cx.root, s, 400) {
             let sp = format!("{p}/{s}");
@@ -15,6 +18,14 @@ pub fn xcom(ui: &mut Ui, cx: &mut GameCtx) {
                 .iter()
                 .map(|f| cx.get(&format!("{sp}/{f}")).map(|v| v.to_string()).unwrap_or_default())
                 .collect();
+            // Without the nickname, which a soldier is given along the way.
+            let name = who[..2].to_vec();
+            if s == "kSoldier" && in_use.contains(&name) {
+                continue;
+            }
+            if s == "m_kSoldier" && !name.iter().all(String::is_empty) {
+                in_use.insert(name);
+            }
             if who.iter().all(String::is_empty) || seen.insert(who) {
                 soldiers.push((p, s, c));
             }

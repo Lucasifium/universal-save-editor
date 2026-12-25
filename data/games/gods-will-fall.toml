@@ -3,14 +3,14 @@ tab = "Warriors"
 accent = [150, 190, 120]
 kind = ".NET BinaryFormatter (GameState)"
 markers = ["/HagsVisited", "/m_characters"]
-subtitle = '''DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, speed and throwing damage of every warrior. Close the game first.'''
+subtitle = '''DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Base vigour, speed and throwing damage of every warrior; the vigour a warrior gained or lost since is added by the game. Close the game first.'''
 
 [[tables]]
 title = "Warriors"
 path = "/m_characters"
 name = ["/m_indexInParty"]
 cols = [
-    ["Vigour", "/m_traits/0/BasicStats/maxHealth"],
+    ["Vigour (base)", "/m_traits/0/BasicStats/maxHealth"],
     ["Speed", "/m_traits/0/BasicStats/speed"],
     ["Throw damage", "/m_traits/0/BasicStats/throwDamage"],
 ]

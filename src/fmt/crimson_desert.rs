@@ -316,14 +316,19 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let mut b = Builder::new(&body);
 
     let equipment = r.block("EquipmentSaveData")?;
-    // A thing set for quick use has a second record under the same item number.
-    let reserve: Vec<(u64, u32, usize)> = list(&equipment, "_useItemSaveList")
+    let record = |rec: &Record| Some((u64_at(place(rec, "_itemNo", 8)?), u32_of(rec, "_itemKey"), place(rec, "_enchantLevel", 2)?));
+    // A thing set for quick use has a second record under the same item number, and so can one
+    // in the mercenary data.
+    let mut copies: Vec<(u64, u32, usize)> = list(&equipment, "_useItemSaveList")
         .iter()
         .filter_map(|slot| match slot.get("_reserveItem") {
-            Some(Node::One(rec)) => Some((u64_at(place(rec, "_itemNo", 8)?), u32_of(rec, "_itemKey"), place(rec, "_enchantLevel", 2)?)),
+            Some(Node::One(rec)) => record(rec),
             _ => None,
         })
         .collect();
+    if let Some(clan) = r.block("MercenaryClanSaveData") {
+        copies.extend(list(&clan, "_mercenaryDataList").iter().flat_map(|m| list(m, "_inventoryItemList")).filter_map(record));
+    }
 
     let mut gear = Map::new();
     let mut refine = |b: &mut Builder, rec: &Record| {
@@ -332,7 +337,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         let row = insert_unique(&mut gear, it.name, Value::Null);
         b.ranged(&["Gear", &row, "Refinement"], at, Kind::U16, 0, it.refine);
         let Some(no) = place(rec, "_itemNo", 8).map(u64_at) else { return };
-        for &(n, key, copy) in &reserve {
+        for &(n, key, copy) in &copies {
             if (n, key) == (no, u32_of(rec, "_itemKey")) && size16_at(&body, copy) == size16_at(&body, at) {
                 b.mirror(&["Gear", &row, "Refinement"], copy);
             }
@@ -399,7 +404,7 @@ mod tests {
         List(Vec<(usize, Vec<V>)>),
     }
 
-    const TYPES: [(&str, &[(&str, u16, u16)]); 7] = [
+    const TYPES: [(&str, &[(&str, u16, u16)]); 9] = [
         ("EquipmentSaveData", &[("_list", 6, 0), ("_useItemSaveList", 6, 0)]),
         ("EquipSlotElementSaveData", &[("_item", 4, 0)]),
         ("ItemSaveData", &[("_itemKey", 0, 4), ("_stackCount", 0, 8), ("_usedTagList", 3, 4), ("_enchantLevel", 0, 2), ("_itemNo", 0, 8)]),
@@ -407,6 +412,8 @@ mod tests {
         ("InventoryElementSaveData", &[("_inventoryKey", 0, 2), ("_varyExpandSlotCount", 0, 2), ("_itemList", 6, 0)]),
         ("GameEventSaveData", &[]),
         ("UseItemSaveData", &[("_reserveItem", 4, 0)]),
+        ("MercenaryClanSaveData", &[("_mercenaryDataList", 6, 0)]),
+        ("MercenaryDataSaveData", &[("_inventoryItemList", 6, 0)]),
     ];
 
     impl Writer {
@@ -463,6 +470,8 @@ mod tests {
             bag(2, vec![thing(1, 64_818, None), thing(720_001, 9, None), thing(200_901, 1, Some(3)), thing(50_001, 16, None)]),
             bag(5, vec![thing(720_001, 1, None)]),
         ]);
+        let held = V::List(vec![thing(200_917, 1, Some(7))]);
+        let clan = V::List(vec![(8, vec![held])]);
         let mut w = Writer(vec![0xFF, 0xFF, 4, 0]);
         w.0.resize(18, 0);
         w.0.extend((TYPES.len() as u16).to_le_bytes());
@@ -478,8 +487,8 @@ mod tests {
             }
         }
         let table = w.0.len();
-        w.0.resize(table + 12 + 40, 0);
-        for (i, (t, v)) in [(0u8, vec![worn, reserve]), (3, vec![bags])].into_iter().enumerate() {
+        w.0.resize(table + 12 + 60, 0);
+        for (i, (t, v)) in [(0u8, vec![worn, reserve]), (3, vec![bags]), (7, vec![clan])].into_iter().enumerate() {
             let at = w.0.len() as u32;
             w.mask(&v);
             w.0.extend([0; 4]);
@@ -489,7 +498,7 @@ mod tests {
             w.0[row + 12..row + 16].copy_from_slice(&at.to_le_bytes());
         }
         let len = w.0.len() as u32;
-        w.0[table + 4] = 2;
+        w.0[table + 4] = 3;
         w.0[table + 8..table + 12].copy_from_slice(&len.to_le_bytes());
         let mut head = vec![0u8; HEADER];
         head[..8].copy_from_slice(b"SAVE\x02\0\x80\0");
@@ -518,8 +527,8 @@ mod tests {
         assert_eq!(parse(&out).unwrap().view, doc.view);
         let (a, b) = (open(&d).unwrap(), open(&out).unwrap());
         assert_eq!(a.len(), b.len());
-        // The worn weapon's refinement is written to its quick-use record too.
-        assert_eq!(a.iter().zip(&b).filter(|(a, b)| a != b).count(), 2 + 4 + 2 + 1);
+        // The worn weapon's refinement is written to its quick-use and mercenary records too.
+        assert_eq!(a.iter().zip(&b).filter(|(a, b)| a != b).count(), 3 + 4 + 2 + 1);
     }
 
     #[test]

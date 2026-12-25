@@ -25,7 +25,7 @@ name = ["/Name"]
 cols = [
     ["Level", "/Level"],
     ["XP", "/XP"],
-    ["Skill points", "/Skill points"],
+    ["Skill points earned", "/Skill points earned"],
     ["Slot points", "/Slot points"],
     ["Augment capacity", "/Augment capacity"],
     ["Health", "/Health"],

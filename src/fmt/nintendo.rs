@@ -85,7 +85,7 @@ pub fn parse_mk7(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Player", "Online wins"], 0x4e34, Kind::U16, 0, 99_999);
     b.ranged(&["Player", "Online losses"], 0x4e38, Kind::U16, 0, 99_999);
     b.ranged(&["Player", "VR points"], 0x4e3c, Kind::U16, 0, 99_999);
-    Ok(b.finish(MK7_KIND, Checksum::Custom(fix_mk7)).with_note(crate::i18n::tx("Close the emulator first. The save is the decrypted system0.dat.")))
+    Ok(b.finish(MK7_KIND, Checksum::Custom(fix_mk7)).with_note(crate::i18n::tx("Close the emulator first. The save is a decrypted system file (system0.dat or another number). Where the folder holds several, make the same change in each.")))
 }
 
 fn fix_mk7(d: &mut Vec<u8>) {

@@ -29,13 +29,15 @@ struct Layout {
     top_hp: i64,
     /// Re;Birth1 has shown both copies of HP and SP as one value from the start.
     one_hp: bool,
+    /// The SP without equipment is shown beside the HP without it (0x10 after the SP, as the HP).
+    base_sp: bool,
 }
 
 const LAYOUTS: [Layout; 4] = [
-    Layout { kind: KIND, len: 794_136, chars: 0xF38, stride: 0x508, count: 12, credits: Some((0xF92C, 99_999_999)), experience: 0x20, level: 0x26, hp: 0x38, sp: 0x40, top_level: 999, top_hp: 999_999, one_hp: true },
-    Layout { kind: "Hyperdimension Neptunia Re;Birth2 save", len: 831_696, chars: 0xF38, stride: 0x508, count: 32, credits: Some((0xF930, 9_999_999)), experience: 0x20, level: 0x26, hp: 0x38, sp: 0x40, top_level: 999, top_hp: 99_999, one_hp: false },
-    Layout { kind: "Hyperdimension Neptunia Re;Birth3 save", len: 1_012_776, chars: 0xF3C, stride: 0x51C, count: 32, credits: Some((0xF6B0, 99_999_999)), experience: 0x20, level: 0x26, hp: 0x38, sp: 0x40, top_level: 999, top_hp: 99_999, one_hp: false },
-    Layout { kind: "Superdimension Neptune VS Sega Hard Girls save", len: 878_576, chars: 0xFBE, stride: 0x5F8, count: 16, credits: None, experience: 0x22, level: 0x28, hp: 0x3E, sp: 0x46, top_level: 99, top_hp: 99_999, one_hp: false },
+    Layout { kind: KIND, len: 794_136, chars: 0xF38, stride: 0x508, count: 12, credits: Some((0xF92C, 99_999_999)), experience: 0x20, level: 0x26, hp: 0x38, sp: 0x40, top_level: 999, top_hp: 999_999, one_hp: true, base_sp: false },
+    Layout { kind: "Hyperdimension Neptunia Re;Birth2 save", len: 831_696, chars: 0xF38, stride: 0x508, count: 32, credits: Some((0xF930, 9_999_999)), experience: 0x20, level: 0x26, hp: 0x38, sp: 0x40, top_level: 999, top_hp: 99_999, one_hp: false, base_sp: true },
+    Layout { kind: "Hyperdimension Neptunia Re;Birth3 save", len: 1_012_776, chars: 0xF3C, stride: 0x51C, count: 32, credits: Some((0xF6B0, 99_999_999)), experience: 0x20, level: 0x26, hp: 0x38, sp: 0x40, top_level: 999, top_hp: 99_999, one_hp: false, base_sp: true },
+    Layout { kind: "Superdimension Neptune VS Sega Hard Girls save", len: 878_576, chars: 0xFBE, stride: 0x5F8, count: 16, credits: None, experience: 0x22, level: 0x28, hp: 0x3E, sp: 0x46, top_level: 99, top_hp: 99_999, one_hp: false, base_sp: false },
 ];
 
 fn name_at(d: &[u8], l: &Layout, i: usize) -> Option<String> {
@@ -86,6 +88,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.mirror(&["Characters", &slot, "SP"], at + l.sp + 0x10);
         } else {
             b.ranged(&["Characters", &slot, "HP without equipment"], at + l.hp + 0x10, Kind::U32, 1, l.top_hp);
+            if l.base_sp {
+                b.ranged(&["Characters", &slot, "SP without equipment"], at + l.sp + 0x10, Kind::U32, 0, 99_999);
+            }
         }
     }
     Ok(b.finish(l.kind, Checksum::None).with_note(crate::i18n::tx("Close the game first. The MD5 kept in the .savslot file beside the save is written again for you.")))
@@ -203,6 +208,14 @@ mod tests {
             let out = doc.to_bytes().unwrap();
             let at = l.chars + 2 * l.stride + l.hp;
             assert_eq!((u32_at(&out, at), u32_at(&out, at + 0x10)), (Some(1500), Some(800)));
+            // Re;Birth2 and 3 show the SP without equipment as a value of its own.
+            assert_eq!(doc.view.pointer("/Characters/Slot 3 - Mega Drive/SP without equipment").is_some(), l.base_sp, "{}", l.kind);
+            if l.base_sp {
+                doc.set("/Characters/Slot 3 - Mega Drive/SP without equipment", 640.into()).unwrap();
+                let out = doc.to_bytes().unwrap();
+                let sp = l.chars + 2 * l.stride + l.sp;
+                assert_eq!((u32_at(&out, sp), u32_at(&out, sp + 0x10)), (Some(0), Some(640)));
+            }
             assert!(doc.set("/Characters/Slot 1 - Player/Level", (l.top_level + 1).into()).is_err());
         }
     }

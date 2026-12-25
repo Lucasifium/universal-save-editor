@@ -316,8 +316,7 @@ impl Late {
             b.tick(&["Weapons", name], *at, Kind::U8, 0);
         }
         for (name, at) in self.ammo {
-            // Chronicles keeps the plain number.
-            let shells = self.kind == TR4 && name.starts_with("Shotgun");
+            let shells = name.starts_with("Shotgun");
             let (kind, most) = if shells { (SHELLS, MOST / i64::from(PELLETS)) } else { (Kind::U16, MOST) };
             count(&mut b, d, &["Ammo", name], *at, kind, most);
         }
@@ -471,6 +470,18 @@ mod tests {
         assert_eq!(doc.view["Ammo"]["Shotgun normal ammo"], 132);
         doc.set("/Ammo/Shotgun normal ammo", 10.into()).unwrap();
         assert_eq!(le16(&doc.to_bytes().unwrap(), 0x19c), 60);
+    }
+
+    #[test]
+    fn chronicles_counts_shells_too() {
+        let g = &LATE[1];
+        let mut d = named(g.size);
+        d[g.level] = 2;
+        d[0x1a2..0x1a4].copy_from_slice(&36u16.to_le_bytes());
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view["Ammo"]["Shotgun wideshot ammo"], 6);
+        doc.set("/Ammo/Shotgun normal ammo", 10.into()).unwrap();
+        assert_eq!(le16(&doc.to_bytes().unwrap(), 0x1a0), 60);
     }
 
     #[test]

@@ -16,6 +16,9 @@ pub const KIND: &str = "Super Mario Galaxy save";
 pub const KIND2: &str = "Super Mario Galaxy 2 save";
 const SIZE: usize = 0xbe00;
 const SIZE2: usize = 0x30a0;
+/// Galaxy 2: "Grandmaster Galaxy unlocked" in FLG1 (bit 7), and the galaxy's own bit in GALA (bit 1).
+const GRANDMASTER_FLAG: usize = 0x72;
+const GRANDMASTER_OPEN: usize = 0x19a;
 
 type Blocks = Vec<(String, Vec<([u8; 4], usize)>)>;
 
@@ -139,6 +142,11 @@ fn fix(d: &mut Vec<u8>, touched: &[usize]) {
                 if touched.iter().any(|&x| x >= gala && x < gala + 0x739) && !touched.contains(&(flg + 0x2c)) && flg + 0x2c < d.len() {
                     d[flg + 0x2c] |= 0x80;
                 }
+                // The Grandmaster Galaxy keeps its own "unlocked" bit, which goes with the flag.
+                if touched.contains(&(flg + GRANDMASTER_FLAG)) && gala + GRANDMASTER_OPEN < d.len() {
+                    let open = d[flg + GRANDMASTER_FLAG] >> 7;
+                    d[gala + GRANDMASTER_OPEN] = (d[gala + GRANDMASTER_OPEN] & !2) | (open << 1);
+                }
             }
         }
     }
@@ -196,6 +204,20 @@ mod tests {
         assert_eq!(out[0x123a + 0x267 + 0xc] & 1, 1);
         assert_eq!(out[0x1090 + 0x2c] & 0x80, 0x80);
         assert_eq!(out[..4], sum(&out).to_be_bytes());
+        assert!(looks(&out));
+    }
+
+    #[test]
+    fn grandmaster_galaxy_opens_in_both_places() {
+        let mut doc = parse(&blank2()).unwrap();
+        doc.set("/Slot 2/General/Grandmaster Galaxy unlocked", "Yes".into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[0x1090 + GRANDMASTER_FLAG] & 0x80, 0x80);
+        assert_eq!(out[0x123a + GRANDMASTER_OPEN], 2);
+        let mut doc = parse(&out).unwrap();
+        doc.set("/Slot 2/General/Grandmaster Galaxy unlocked", "No".into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[0x123a + GRANDMASTER_OPEN], 0);
         assert!(looks(&out));
     }
 

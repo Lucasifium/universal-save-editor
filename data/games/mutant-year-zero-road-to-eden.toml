@@ -3,7 +3,7 @@ tab = "Squad"
 accent = [150, 170, 70]
 kind = "Unreal Engine save (ZoneSavegame)"
 markers = ["/Inventory/Scrap", "/PlayerUnits", "/Ark/Population"]
-subtitle = "A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points. The map lists the places you know and can travel to."
+subtitle = "A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; the squad shares one level, and each member has their own health, sanity and mutation points. The map lists the places you know and can travel to."
 tiles = [
     ["Scrap", "/Inventory/Scrap"],
     ["Weapon parts", "/Inventory/WeaponParts"],
@@ -46,7 +46,6 @@ title = "Squad members"
 path = "/PlayerUnits"
 name = ["/UniqueCharacterName"]
 cols = [
-    ["Level", "/Level"],
     ["Max health", "/MaxHitpoints"],
     ["Health", "/Hitpoints"],
     ["Max sanity", "/MaxSanity"],

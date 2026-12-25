@@ -1,6 +1,7 @@
 //! The Fall: Last Days of Gaia: a zip archive of XML files. `act_mission` is the area the party is
-//! in, with everybody in it; a member of the party is somebody who has skill points to spend. Each
-//! value stands behind its name. What a person carries follows, an entry for every item.
+//! in, with everybody in it; a member of the party is somebody who has skill points to spend and
+//! belongs to the player at the controls (`m_pPlayer`), not to the computer's. Each value stands
+//! behind its name. What a person carries follows, an entry for every item.
 
 use super::text_values::TextValues;
 use crate::tree::TreeDoc;
@@ -43,13 +44,35 @@ fn whole(d: &[u8], at: &Option<Range<usize>>) -> Option<i64> {
     std::str::from_utf8(&d[at.clone()?]).ok()?.trim().parse().ok()
 }
 
+/// What stands in the first `<name type="STRING">` tag of `part`.
+fn tag<'a>(part: &'a [u8], name: &str) -> Option<&'a [u8]> {
+    let open = format!("<{name} type=\"STRING\">");
+    let from = memmem::find(part, open.as_bytes())? + open.len();
+    Some(&part[from..from + memchr::memchr(b'<', &part[from..])?])
+}
+
+/// The name of the player at the controls: the one of the user-interface kind.
+fn at_the_controls(d: &[u8]) -> Option<&[u8]> {
+    let kind = memmem::find(d, b"<m_ePlayerType type=\"STRING\">PT_USERINTERFACE<")?;
+    let from = memmem::rfind(&d[..kind], b"<m_sIdentifier type=\"STRING\">")?;
+    tag(&d[from..kind], "m_sIdentifier")
+}
+
 /// The party: for each member, where their own values and what they carry stand.
 fn party(d: &[u8]) -> Vec<(Range<usize>, Vec<Range<usize>>)> {
     let mut all = vec![];
+    let ours = at_the_controls(d);
     let mut from = 0;
     while let Some(at) = memmem::find(&d[from..], b"<Key type=\"STRING\">skill_points_left</Key>").map(|i| from + i) {
         let start = from + memmem::rfind(&d[from..at], b"<Object>").unwrap_or(0);
         let end = memmem::find(&d[at..], b"</Object>").map_or(d.len(), |i| at + i);
+        // A mercenary who has not joined stands in the area too, under the computer's player.
+        if let (Some(ours), Some(theirs)) = (ours, tag(&d[start..end], "m_pPlayer")) {
+            if theirs != ours {
+                from = end;
+                continue;
+            }
+        }
         let bag = memmem::find(&d[at..end], b"<CInventory>").map_or(end, |i| at + i);
         let items: Vec<usize> = memmem::find_iter(&d[bag..end], b"<equ_id type=\"STRING\">").map(|i| bag + i).collect();
         let items = items.iter().enumerate().map(|(i, &s)| s..items.get(i + 1).copied().unwrap_or(end)).collect();
@@ -150,6 +173,17 @@ mod tests {
         let want = s.replace("\">2</value>", "\">50</value>").replace("\">20.0", "\">64.0").replace("\">5</value>", "\">30</value>").replace("\">80</value>", "\">100</value>");
         assert_eq!(out, want);
         assert!(!looks(s.replace("skill_points_left", "x").as_bytes()));
+    }
+
+    /// Somebody who stands in the area under the computer's player is not in the party.
+    #[test]
+    fn only_the_players_own_people_are_listed() {
+        let players = "<m_sIdentifier type=\"STRING\">UISPIELER</m_sIdentifier>\n<m_ePlayerType type=\"STRING\">PT_USERINTERFACE</m_ePlayerType>\n<m_sIdentifier type=\"STRING\">NPCS</m_sIdentifier>\n<m_ePlayerType type=\"STRING\">PT_COMPUTER</m_ePlayerType>\n";
+        let person = |name: &str, owner: &str| format!("<Object>\n{}{}<m_pPlayer type=\"STRING\">{owner}</m_pPlayer>\n</Object>\n", key("name", name), key("skill_points_left", "1"));
+        let s = format!("<?xml version=\"1.0\"?>\n<root>\n<CY2KMission>\n{players}{}{}</CY2KMission>\n</root>\n", person("Ours", "UISPIELER"), person("Theirs", "NPCS"));
+        let doc = parse(s.as_bytes()).unwrap();
+        assert!(doc.view.pointer("/Party/Ours/Skill points").is_some());
+        assert!(doc.view.pointer("/Party/Theirs").is_none());
     }
 
     /// Runs of edits, those that add or remove something included, save and read back.

@@ -10,7 +10,7 @@
 //!   (severity, or cut out whole) and needs (current level);
 //! - research: points put into each project (`researchManager/progress`, a `keys` list and a
 //!   `values` list in the same order; a project is finished once it has its full cost);
-//! - silver: every thing with `<def>Silver</def>` and its `<stackCount>`.
+//! - silver: every thing lying on a map with `<def>Silver</def>`, and its `<stackCount>`.
 
 use crate::tree::{esc, unique_key, Backend, TreeDoc};
 use serde_json::{Map, Value};
@@ -112,6 +112,37 @@ fn top_items(d: &[u8], list: usize, tag: &str) -> Vec<(usize, usize)> {
         let Some(e) = li_end(d, s).filter(|&e| e <= end) else { break };
         out.push((s, e));
         i = e;
+    }
+    out
+}
+
+/// The elements directly inside the `<tag>` element starting at `start`: name and span.
+fn inner(d: &[u8], start: usize, tag: &str) -> Vec<(String, usize, usize)> {
+    let mut out = vec![];
+    let (Some(end), Some(open)) = (elem_end(d, start, tag), find(d, b">", start)) else { return out };
+    let end = end.saturating_sub(tag.len() + 3);
+    let mut i = open + 1;
+    while let Some(s) = d.get(..end).and_then(|d| find(d, b"<", i)) {
+        let name: Vec<u8> = d[s + 1..].iter().copied().take_while(|c| !matches!(c, b'>' | b' ' | b'/' | b'\t' | b'\r' | b'\n')).collect();
+        let name = String::from_utf8_lossy(&name).into_owned();
+        let Some(e) = elem_end(d, s, &name).filter(|&e| !name.is_empty() && e <= end) else { break };
+        out.push((name, s, e));
+        i = e;
+    }
+    out
+}
+
+/// Where each thing lying on a map is: the entries of every map's own `<things>`. What a pawn, a
+/// trader or a container holds is inside another entry, and isn't among them.
+fn map_things(d: &[u8]) -> Vec<(usize, usize)> {
+    let Some(maps) = find(d, b"<maps>", 0) else { return vec![] };
+    let mut out = vec![];
+    for (_, m, _) in inner(d, maps, "maps") {
+        for (name, list, _) in inner(d, m, "li") {
+            if name == "things" {
+                out.extend(inner(d, list, "things").into_iter().map(|t| (t.1, t.2)));
+            }
+        }
     }
     out
 }
@@ -526,43 +557,34 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         root.insert("Research".into(), Value::Object(r));
     }
 
-    // Silver stacks.
+    // Silver stacks, and every stack of the other stockpiled resources, by map position. Only
+    // what lies on a map counts.
+    const RESOURCES: [&str; 22] = ["Steel", "Plasteel", "ComponentIndustrial", "ComponentSpacer", "Gold", "Uranium", "Jade", "Chemfuel", "WoodLog", "Cloth", "Hyperweave", "Synthread", "DevilstrandCloth", "MedicineHerbal", "MedicineIndustrial", "MedicineUltratech", "Neutroamine", "Penoxycyline", "Luciferium", "Beer", "SmokeleafLeaves", "PsychoidLeaves"];
     let mut silver = Map::new();
     let mut total: i64 = 0;
-    let mut at = 0;
-    while let Some(s) = find(d, b"<def>Silver</def>", at) {
-        at = s + 1;
-        let end = (s + 1500).min(d.len());
-        let stop = find(&d[..end], b"</li>", s).or_else(|| find(&d[..end], b"</thing>", s)).unwrap_or(end);
-        let Some((n, cs, ce)) = child(d, "stackCount", s, stop) else { continue };
+    let mut stacks: Vec<Map<String, Value>> = RESOURCES.iter().map(|_| Map::new()).collect();
+    for (a, b) in map_things(d) {
+        // A thing's own def comes first.
+        let Some((def, _, after)) = child(d, "def", a, b) else { continue };
+        let other = RESOURCES.iter().position(|r| *r == def);
+        if def != "Silver" && other.is_none() {
+            continue;
+        }
+        let Some((n, cs, ce)) = child(d, "stackCount", after, b) else { continue };
         let Ok(n) = n.trim().parse::<i64>() else { continue };
-        let pos = child(d, "pos", s, stop).map(|p| p.0).unwrap_or_default();
-        let key = unique_key(&silver, &if pos.is_empty() { format!("Stack {}", silver.len() + 1) } else { format!("Stack at {pos}") });
-        leaf(format!("/Silver/{}", esc(&key)), Leaf::Number { start: cs, end: ce }, &mut leaves);
-        silver.insert(key, Value::from(n));
-        total += n;
-    }
-    // The other stockpiled resources: every stack of each, by map position.
-    let mut resources = Map::new();
-    for def in ["Steel", "Plasteel", "ComponentIndustrial", "ComponentSpacer", "Gold", "Uranium", "Jade", "Chemfuel", "WoodLog", "Cloth", "Hyperweave", "Synthread", "DevilstrandCloth", "MedicineHerbal", "MedicineIndustrial", "MedicineUltratech", "Neutroamine", "Penoxycyline", "Luciferium", "Beer", "SmokeleafLeaves", "PsychoidLeaves"] {
-        let pat = format!("<def>{def}</def>");
-        let mut stacks = Map::new();
-        let mut at = 0;
-        while let Some(s) = find(d, pat.as_bytes(), at) {
-            at = s + 1;
-            let end = (s + 1500).min(d.len());
-            let stop = find(&d[..end], b"</li>", s).or_else(|| find(&d[..end], b"</thing>", s)).unwrap_or(end);
-            let Some((n, cs, ce)) = child(d, "stackCount", s, stop) else { continue };
-            let Ok(n) = n.trim().parse::<i64>() else { continue };
-            let pos = child(d, "pos", s, stop).map(|p| p.0).unwrap_or_default();
-            let key = unique_key(&stacks, &if pos.is_empty() { format!("Stack {}", stacks.len() + 1) } else { format!("Stack at {pos}") });
-            leaf(format!("/Resources/{}/{}", esc(def), esc(&key)), Leaf::Number { start: cs, end: ce }, &mut leaves);
-            stacks.insert(key, Value::from(n));
-        }
-        if !stacks.is_empty() {
-            resources.insert(def.to_string(), Value::Object(stacks));
+        let pos = child(d, "pos", after, b).map(|p| p.0).unwrap_or_default();
+        let (map, at) = match other {
+            Some(i) => (&mut stacks[i], format!("/Resources/{}", esc(RESOURCES[i]))),
+            None => (&mut silver, "/Silver".to_string()),
+        };
+        let key = unique_key(map, &if pos.is_empty() { format!("Stack {}", map.len() + 1) } else { format!("Stack at {pos}") });
+        leaf(format!("{at}/{}", esc(&key)), Leaf::Number { start: cs, end: ce }, &mut leaves);
+        map.insert(key, Value::from(n));
+        if other.is_none() {
+            total += n;
         }
     }
+    let resources: Map<String, Value> = RESOURCES.iter().zip(stacks).filter(|(_, s)| !s.is_empty()).map(|(def, s)| (def.to_string(), Value::Object(s))).collect();
     if !resources.is_empty() {
         root.insert("Resources".into(), Value::Object(resources));
     }
@@ -580,7 +602,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     trait_labels.push(REMOVE_TRAIT.to_string());
     let backend = RwBackend { data: Arc::new(d.to_vec()), leaves, passions: Arc::new(passions), traits: Arc::new(trait_labels) };
     Ok(TreeDoc::new(Value::Object(root), editable, "RimWorld save", Box::new(backend)).with_note(
-        crate::i18n::tx("Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is."),
+        crate::i18n::tx("Colonists' skills and passions, research and every silver stack on a map can be changed. The rest of this (very large) save is kept as it is."),
     ))
 }
 
@@ -593,7 +615,7 @@ mod tests {
         <maps><li><things>\
         <li Class=\"Pawn\"><def>Human</def><id>Human1</id><faction>Faction_7</faction><name Class=\"NameTriple\"><first>Ann</first><nick>Annie</nick><last>Lee</last></name>\
         <skills><skills><li><def>Shooting</def><level>8</level><passion>Major</passion></li><li><def>Cooking</def></li></skills></skills><inventory><li><def>Gun</def></li></inventory></li>\
-        <li Class=\"Pawn\"><def>Muffalo</def><id>Muffalo2</id><faction>Faction_7</faction></li>\
+        <li Class=\"Pawn\"><def>Muffalo</def><id>Muffalo2</id><faction>Faction_7</faction><inventory><innerList><li><def>Silver</def><stackCount>7</stackCount></li></innerList></inventory></li>\
         <li Class=\"Pawn\"><def>Human</def><id>Human3</id><faction>Faction_3</faction><skills><skills><li><def>Shooting</def><level>3</level></li></skills></skills></li>\
         <li Class=\"Thing\"><def>Silver</def><pos>(10, 0, 4)</pos><stackCount>120</stackCount></li><li Class=\"Thing\"><def>Steel</def><pos>(3, 0, 3)</pos><stackCount>40</stackCount></li>\
         </things></li></maps></game></savegame>";
@@ -609,6 +631,7 @@ mod tests {
         assert_eq!(doc.view["Colonists"]["Annie"]["Skills"]["Cooking"]["Passion"], "None");
         assert_eq!(doc.view["Colonists"].as_object().unwrap().len(), 1);
         assert_eq!(doc.view["Silver"]["Stack at (10, 0, 4)"], 120);
+        assert_eq!(doc.view["Silver"].as_object().unwrap().len(), 1, "carried silver isn't on the map");
         assert_eq!(doc.view["Resources"]["Steel"]["Stack at (3, 0, 3)"], 40);
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/Colonists/Annie/Skills/Cooking/Level", Value::from(15)).unwrap();

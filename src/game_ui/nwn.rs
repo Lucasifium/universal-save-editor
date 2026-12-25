@@ -47,7 +47,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                         cx.grid_row(ui, k, &join("/Character/Health", k), 80.0);
                     }
                 });
-                ui.weak(tr("Max HP includes bonuses; base HP is before them."));
+                ui.weak(tr("Max HP includes bonuses; base HP is before them. Current HP is counted without the bonuses too: at full health it equals base HP, not max HP."));
                 ui.add_space(6.0);
                 // cap: alignment runs 0 to 100
                 cx.capped_attribute(ui, "Good\u{2013}evil", "/Character/Alignment/Good\u{2013}evil", 100.0, GOLD);

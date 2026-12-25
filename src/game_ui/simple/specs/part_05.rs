@@ -50,7 +50,7 @@ pub(super) const SMASH64: Spec = Spec {
             title: "2P records",
             path: "/2P Records",
             name: &[],
-            cols: &[("TKOs", "/TKOs"), ("Time (seconds)", "/Time (seconds)"), ("Attack Total", "/Attack Total"), ("Damage Total", "/Damage Total")],
+            cols: &[("Self-destructs", "/Self-destructs"), ("Time (seconds)", "/Time (seconds)"), ("Attack Total", "/Attack Total"), ("Damage Total", "/Damage Total")],
             only: &[],
             names: &[],
         },
@@ -74,8 +74,8 @@ pub(super) const TORCHLIGHT3: Spec = Spec {
         rows: &[
             (tx("Level"), "/traits/=?traitName=Level/value"),
             (tx("Progress to the next level"), "/traits/=?traitName=ExperiencePercent/value"),
-            (tx("Health"), "/traits/=?traitName=Hitpoints/value"),
-            (tx("Skill points"), "/traits/=?traitName=TotalLevelSkillPoints/value"),
+            (tx("Max health"), "/traits/=?traitName=Hitpoints/value"),
+            (tx("Skill points from levels"), "/traits/=?traitName=TotalLevelSkillPoints/value"),
             (tx("Skill points that can be taken back"), "/traits/=?traitName=SkillRegretPoints/value"),
             (tx("Difficulty"), "/traits/=?traitName=Difficulty/value"),
             (tx("Lowest difficulty played"), "/traits/=?traitName=LowestDifficulty/value"),
@@ -759,7 +759,7 @@ pub(super) const PAYDAY2: Spec = Spec {
     accent: (200, 40, 40),
     kind: None,
     markers: &["/MoneyManager/offshore", "/ExperienceManager/level"],
-    subtitle: "saveNNN.sav from %LOCALAPPDATA%\\PAYDAY 2\\saves\\<Steam id> (unpacked and packed again with fresh checksums). Cash, offshore account, level, infamy, skill points and unspent perk points (the perk point total moves with them, as the game checks it). Close the game first.",
+    subtitle: "saveNNN.sav from %LOCALAPPDATA%\\PAYDAY 2\\saves\\<Steam id> (unpacked and packed again with fresh checksums). Cash, offshore account, level, infamy and unspent perk points (the perk point total moves with them, as the game checks it). Skill points are not here: the game counts them again from the level and the skills bought. Close the game first.",
     tiles: &[("Spending cash", "/MoneyManager/total"), ("Offshore account", "/MoneyManager/offshore"), ("Level", "/ExperienceManager/level")],
     sections: &[
         Section {
@@ -775,7 +775,7 @@ pub(super) const PAYDAY2: Spec = Spec {
             title: "Progress",
             rows: &[
                 ("Level", "/ExperienceManager/level"), ("Infamy rank", "/ExperienceManager/rank"), ("Infamy points", "/InfamyManager/points"),
-                ("Skill points", "/SkillTreeManager/points"), ("Perk points", "/SkillTreeManager/specializations/points"), ("Continental coins", "/CustomSafehouseManager/total"), ("Times skills were reset", "/SkillTreeManager/times_respeced"),
+                ("Perk points", "/SkillTreeManager/specializations/points"), ("Continental coins", "/CustomSafehouseManager/total"), ("Times skills were reset", "/SkillTreeManager/times_respeced"),
             ],
         },
     ],
@@ -1006,15 +1006,20 @@ pub(super) const TAVERN_MASTER: Spec = Spec {
     accent: (210, 140, 60),
     kind: None,
     markers: &["/TavernModelBase/money", "/StaffModelBase"],
-    subtitle: "A save .json from AppData\\LocalLow\\Untitled Studio\\Tavern Master. Gold, quest points, the tavern's name, your staff and guards, and the barrels and crates. Close the game first.",
+    subtitle: "A save .json from AppData\\LocalLow\\Untitled Studio\\Tavern Master. Gold, quest points, the tavern's name, your staff and guards, and the barrels and crates. The winter and beach taverns keep their own name, gold, staff and guards. Close the game first.",
     tiles: &[("Money", "/TavernModelBase/money"), ("Quest points", "/QuestsModelBase/QuestPoints"), ("Customers served", "/TavernModelBase/customersServed")],
-    sections: &[Section { title: "Tavern", rows: &[("Name", "/TavernModelBase/TavernName"), ("Money", "/TavernModelBase/money"), ("Quest points", "/QuestsModelBase/QuestPoints"), ("Customers served", "/TavernModelBase/customersServed"), ("Staff hired so far", "/StaffModelBase/PeopleHiredEver")] }],
+    sections: &[Section { title: "Tavern", rows: &[("Name", "/TavernModelBase/TavernName"), ("Money", "/TavernModelBase/money"), ("Quest points", "/QuestsModelBase/QuestPoints"), ("Customers served", "/TavernModelBase/customersServed"), ("Staff hired so far", "/StaffModelBase/PeopleHiredEver")] },
+        Section { title: "Winter tavern", rows: &[("Name", "/TavernModelWinter/TavernName"), ("Money", "/TavernModelWinter/money"), ("Customers served", "/TavernModelWinter/customersServed"), ("Staff hired so far", "/StaffModelWinter/PeopleHiredEver")] },
+        Section { title: "Beach tavern", rows: &[("Name", "/TavernModelBeach/TavernName"), ("Money", "/TavernModelBeach/money"), ("Customers served", "/TavernModelBeach/customersServed"), ("Staff hired so far", "/StaffModelBeach/PeopleHiredEver")] },
+    ],
     lists: &[],
     tables: &[
         Table { title: "Staff", path: "/StaffModelBase/StaffInfos", name: &["/Name"], only: &[], cols: &[("Level", "/Level"), ("Salary", "/Salary"), ("Experience", "/Xp"), ("Mood", "/Mood"), ("Free points", "/FreePoints")], names: &[] },
         Table { title: "Guards", path: "/StaffModelBase/GuardInfos", name: &["/Name"], only: &[], cols: &[("Level", "/Level"), ("Salary", "/Salary"), ("Experience", "/Xp"), ("Mood", "/Mood"), ("Free points", "/FreePoints")], names: &[] },
         Table { title: "Staff (winter tavern)", path: "/StaffModelWinter/StaffInfos", name: &["/Name"], only: &[], cols: &[("Level", "/Level"), ("Salary", "/Salary"), ("Experience", "/Xp"), ("Mood", "/Mood"), ("Free points", "/FreePoints")], names: &[] },
         Table { title: "Staff (beach tavern)", path: "/StaffModelBeach/StaffInfos", name: &["/Name"], only: &[], cols: &[("Level", "/Level"), ("Salary", "/Salary"), ("Experience", "/Xp"), ("Mood", "/Mood"), ("Free points", "/FreePoints")], names: &[] },
+        Table { title: "Guards (winter tavern)", path: "/StaffModelWinter/GuardInfos", name: &["/Name"], only: &[], cols: &[("Level", "/Level"), ("Salary", "/Salary"), ("Experience", "/Xp"), ("Mood", "/Mood"), ("Free points", "/FreePoints")], names: &[] },
+        Table { title: "Guards (beach tavern)", path: "/StaffModelBeach/GuardInfos", name: &["/Name"], only: &[], cols: &[("Level", "/Level"), ("Salary", "/Salary"), ("Experience", "/Xp"), ("Mood", "/Mood"), ("Free points", "/FreePoints")], names: &[] },
     ],
 };
 

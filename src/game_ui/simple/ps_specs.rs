@@ -150,7 +150,7 @@ pub const FF8: Spec = Spec {
     accent: (70, 110, 170),
     kind: Some(crate::fmt::ff8::KIND),
     markers: &["/General/Gil (Squall)"],
-    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Gil, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the 198 bag slots and the Triple Triad cards."),
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Gil, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the 198 bag slots and the Triple Triad cards. Party slots 1 to 8 are Squall, Zell, Irvine, Quistis, Rinoa, Selphie, Seifer and Edea; Model is only how that member looks."),
     tiles: &[("Gil", "/General/Gil (Squall)"), (tx("Triple Triad wins"), "/General/Triple Triad wins")],
     sections: &[
         Section { title: tx("General"), rows: &[
@@ -176,7 +176,7 @@ pub const FF8: Spec = Spec {
             path: "/Party",
             name: &[],
             cols: &[
-                (tx("Character"), "/Character"),
+                (tx("Model"), "/Model"),
                 (tx("Experience"), "/Experience"),
                 ("HP", "/HP"),
                 (tx("Bonus HP"), "/Bonus HP"),
@@ -415,11 +415,11 @@ pub const CRASH: Spec = Spec {
             ("Jaws of Darkness gem", "/Gems/Jaws of Darkness gem"),
             ("Castle Machinery gem", "/Gems/Castle Machinery gem"),
             ("The Lab gem", "/Gems/The Lab gem"),
-            ("Whole Dog gem", "/Gems/Whole Dog gem"),
+            ("Whole Hog gem", "/Gems/Whole Hog gem"),
             ("Fumbling in the Dark gem", "/Gems/Fumbling in the Dark gem"),
         ] },
         Section { title: tx("Keys"), rows: &[
-            ("Whole Dog key", "/Keys/Whole Dog key"),
+            ("Whole Hog key", "/Keys/Whole Hog key"),
             ("Fumbling in the Dark key", "/Keys/Fumbling in the Dark key"),
         ] },
         Section { title: tx("Options"), rows: &[
@@ -439,7 +439,7 @@ pub const KH1: Spec = Spec {
     accent: (200, 150, 40),
     kind: Some(crate::fmt::kh1::KIND),
     markers: &["/General/Munny"],
-    subtitle: tx("A PlayStation 2 save (memory card, .psu or .psv) of the original game or Final Mix. Munny, difficulty, magic levels, the ten party members' level, experience, HP, MP, AP, strength, defense and weapon, and the stock of every item, weapon, accessory, key item and synthesis material."),
+    subtitle: tx("A PlayStation 2 save (memory card, .psu or .psv) of the original game or Final Mix. Munny, difficulty, magic levels and the spells Sora has learned, the ten party members' level, experience, HP, MP, AP, strength, defense and weapon, and the stock of every item, weapon, accessory, key item and synthesis material."),
     tiles: &[("Munny", "/General/Munny")],
     sections: &[
         Section { title: tx("General"), rows: &[
@@ -455,6 +455,15 @@ pub const KH1: Spec = Spec {
             ("Gravity", "/Magic/Gravity"),
             ("Stop", "/Magic/Stop"),
             ("Aero", "/Magic/Aero"),
+        ] },
+        Section { title: tx("Magic learned"), rows: &[
+            ("Fire", "/Magic learned/Fire"),
+            ("Blizzard", "/Magic learned/Blizzard"),
+            ("Thunder", "/Magic learned/Thunder"),
+            ("Cure", "/Magic learned/Cure"),
+            ("Gravity", "/Magic learned/Gravity"),
+            ("Stop", "/Magic learned/Stop"),
+            ("Aero", "/Magic learned/Aero"),
         ] },
     ],
     lists: &[
@@ -481,12 +490,12 @@ pub const KH1: Spec = Spec {
                 (tx("Level"), "/Level"),
                 (tx("Experience"), "/Experience"),
                 ("HP", "/HP"),
-                (tx("Max HP"), "/Max HP"),
+                (tx("Max HP without equipment"), "/Max HP"),
                 ("MP", "/MP"),
-                (tx("Max MP"), "/Max MP"),
+                (tx("Max MP without equipment"), "/Max MP"),
                 (tx("Max AP"), "/Max AP"),
-                (tx("Strength"), "/Strength"),
-                (tx("Defense"), "/Defense"),
+                (tx("Strength without equipment"), "/Strength"),
+                (tx("Defense without equipment"), "/Defense"),
                 (tx("Weapon"), "/Weapon"),
             ],
             only: &[],
@@ -783,7 +792,7 @@ pub const CTR: Spec = Spec {
     accent: (240, 130, 30),
     kind: Some(crate::fmt::ctr::KIND),
     markers: &["/Unlocked/Unlocked Menus/Scrapbook"],
-    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). The unlocked characters, tracks and menus, and for each of the four adventure slots the world doors and every trophy, relic, CTR token, boss key, gem and N. Oxide challenge."),
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). The unlocked characters, tracks and menus, and for each adventure slot in use the world doors and every trophy, relic, CTR token, boss key, gem and N. Oxide challenge."),
     tiles: &[],
     sections: &[
         Section { title: tx("Unlocked Characters"), rows: &[
@@ -2765,7 +2774,7 @@ pub const PARASITE_EVE: Spec = Spec {
     tiles: &[(tx("Level"), "/Aya/Level"), (tx("HP"), "/Aya/HP"), (tx("Bonus points"), "/Aya/Bonus points")],
     sections: &[
         Section { title: tx("Aya"), rows: &[(tx("Level"), "/Aya/Level"), (tx("Experience"), "/Aya/Experience"), (tx("HP"), "/Aya/HP"), (tx("Max HP"), "/Aya/Max HP"), (tx("Bonus points"), "/Aya/Bonus points")] },
-        Section { title: tx("Bonus points spent"), rows: &[(tx("Offense"), "/Bonus points spent/Offense"), (tx("Defense"), "/Bonus points spent/Defense"), (tx("Parasite energy"), "/Bonus points spent/Parasite energy"), (tx("Recovery"), "/Bonus points spent/Recovery"), (tx("Active time"), "/Bonus points spent/Active time"), (tx("Item capacity"), "/Bonus points spent/Item capacity")] },
+        Section { title: tx("Stat points"), rows: &[(tx("Offense"), "/Stat points/Offense"), (tx("Defense"), "/Stat points/Defense"), (tx("Parasite energy"), "/Stat points/Parasite energy"), (tx("Recovery"), "/Stat points/Recovery"), (tx("Active time"), "/Stat points/Active time"), (tx("Item capacity"), "/Stat points/Item capacity")] },
     ],
     lists: &[],
     tables: &[
@@ -2810,7 +2819,7 @@ pub const SAGA_FRONTIER_2: Spec = Spec {
     tables: &[
         Table { title: tx("Characters"), path: "/Characters", name: &[], cols: &[(tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("LP"), "/LP"), (tx("Max LP"), "/Max LP"), (tx("WP"), "/WP"), (tx("Max WP"), "/Max WP"), (tx("SP"), "/SP"), (tx("Max SP"), "/Max SP"), (tx("Crowns"), "/Crowns")], only: &[], names: &[] },
         Table { title: tx("Skills"), path: "/Skills", name: &[], cols: &[(tx("Martial arts"), "/Martial arts"), (tx("Sword"), "/Sword"), (tx("Axe"), "/Axe"), (tx("Staves"), "/Staves"), (tx("Spear"), "/Spear"), (tx("Bow"), "/Bow"), (tx("Tree"), "/Tree"), (tx("Stone"), "/Stone"), (tx("Flame"), "/Flame"), (tx("Water"), "/Water"), (tx("Tone"), "/Tone"), (tx("Beast"), "/Beast")], only: &[], names: &[] },
-        Table { title: tx("Equipment"), path: "/Equipment", name: &[], cols: &[(tx("Weapon 1"), "/Weapon 1"), (tx("Weapon 2"), "/Weapon 2"), (tx("Armor 1"), "/Armor 1"), (tx("Armor 2"), "/Armor 2"), (tx("Armor 3"), "/Armor 3"), (tx("Armor 4"), "/Armor 4")], only: &[], names: &[] },
+        Table { title: tx("Equipment"), path: "/Equipment", name: &[], cols: &[(tx("Weapon 1"), "/Weapon 1"), (tx("Weapon 1 uses"), "/Weapon 1 uses"), (tx("Weapon 2"), "/Weapon 2"), (tx("Weapon 2 uses"), "/Weapon 2 uses"), (tx("Armor 1"), "/Armor 1"), (tx("Armor 1 uses"), "/Armor 1 uses"), (tx("Armor 2"), "/Armor 2"), (tx("Armor 2 uses"), "/Armor 2 uses"), (tx("Armor 3"), "/Armor 3"), (tx("Armor 3 uses"), "/Armor 3 uses"), (tx("Armor 4"), "/Armor 4"), (tx("Armor 4 uses"), "/Armor 4 uses")], only: &[], names: &[] },
         Table { title: tx("Arts"), path: "/Arts", name: &[], cols: &[(tx("Art 1"), "/Art 1"), (tx("Art 2"), "/Art 2"), (tx("Art 3"), "/Art 3"), (tx("Art 4"), "/Art 4"), (tx("Art 5"), "/Art 5"), (tx("Art 6"), "/Art 6"), (tx("Art 7"), "/Art 7"), (tx("Art 8"), "/Art 8")], only: &[], names: &[] },
         Table { title: tx("Items"), path: "/Items", name: &[], cols: &[(tx("Item"), "/Item"), (tx("Uses"), "/Uses")], only: &[], names: &[] },
     ],
@@ -2913,7 +2922,7 @@ pub const CHRONO_TRIGGER_PS1: Spec = Spec {
     ],
     lists: &[],
     tables: &[
-        Table { title: tx("Party"), path: "/Party", name: &[], cols: &[(tx("Experience"), "/Experience"), (tx("Tech points"), "/Tech points"), (tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("MP"), "/MP"), (tx("Max MP"), "/Max MP"), (tx("Power"), "/Power"), (tx("Stamina"), "/Stamina"), (tx("Speed"), "/Speed"), (tx("Magic"), "/Magic"), (tx("Hit"), "/Hit"), (tx("Evade"), "/Evade"), (tx("Magic defense"), "/Magic defense")], only: &[], names: &[] },
+        Table { title: tx("Party"), path: "/Party", name: &[], cols: &[(tx("Experience"), "/Experience"), (tx("Tech points"), "/Tech points"), (tx("Experience to next level"), "/Experience to next level"), (tx("Tech points to next tech"), "/Tech points to next tech"), (tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("MP"), "/MP"), (tx("Max MP"), "/Max MP"), (tx("Power"), "/Power"), (tx("Stamina"), "/Stamina"), (tx("Speed"), "/Speed"), (tx("Magic"), "/Magic"), (tx("Hit"), "/Hit"), (tx("Evade"), "/Evade"), (tx("Magic defense"), "/Magic defense")], only: &[], names: &[] },
         Table { title: tx("Equipment"), path: "/Equipment", name: &[], cols: &[(tx("Weapon"), "/Weapon"), (tx("Helmet"), "/Helmet"), (tx("Armor"), "/Armor"), (tx("Accessory"), "/Accessory")], only: &[], names: &[] },
         Table { title: tx("Inventory"), path: "/Inventory", name: &[], cols: &[(tx("Item"), "/Item"), (tx("Quantity"), "/Quantity")], only: &[], names: &[] },
     ],
@@ -2985,7 +2994,7 @@ pub const DRAGON_WARRIOR_7: Spec = Spec {
     accent: (70, 110, 190),
     kind: Some(crate::fmt::dragon_warrior7::KIND),
     markers: &["/General/Gold"],
-    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Gold, the bank and casino coins, and the level, experience, HP, MP and stats of the hero and five companions."),
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Gold, the bank and casino coins, and the level, experience, HP, MP and stats of the hero and five companions. The maximum HP and MP and the stats are the character's own: the game adds what the class gives or takes, so its status screen can show other numbers."),
     tiles: &[(tx("Gold"), "/General/Gold"), (tx("Casino coins"), "/General/Casino coins")],
     sections: &[
         Section { title: tx("General"), rows: &[(tx("Gold"), "/General/Gold"), (tx("Gold in the bank"), "/General/Gold in the bank"), (tx("Casino coins"), "/General/Casino coins")] },

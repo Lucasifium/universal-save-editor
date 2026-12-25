@@ -51,14 +51,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Party", &who, "Max HP"], o + 12, Kind::U32, 1, 999);
         b.ranged(&["Party", &who, "AP"], o + 8, Kind::U32, 0, 999);
         // Every value is kept twice, as learned and with what the member wears; they are the same
-        // when nothing adds to it.
+        // when nothing adds to it. Where the second is higher it keeps its lead over the first.
         if u32_at(d, o + 12) == u32_at(d, o + 16) {
             b.mirror(&["Party", &who, "Max HP"], o + 16);
         }
         for (label, off) in [("Max AP", 0x14), ("Defense", 0x1C), ("Strength", 0x20), ("Vitality", 0x24), ("Aim", 0x28)] {
             b.ranged(&["Party", &who, label], o + off, Kind::U16, 0, 999);
-            if u16_at(d, o + off) == u16_at(d, o + off + 2) {
-                b.mirror(&["Party", &who, label], o + off + 2);
+            let (first, second) = (u16_at(d, o + off), u16_at(d, o + off + 2));
+            if second >= first {
+                b.mirror_less(&["Party", &who, label], o + off + 2, i64::from(first) - i64::from(second));
             }
         }
     }
@@ -79,6 +80,8 @@ mod tests {
             d[o] = 10 + k as u8;
             d[o + 12] = 90;
             d[o + 16] = 95;
+            d[o + 0x1C] = 39;
+            d[o + 0x1E] = 49;
         }
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
@@ -86,8 +89,10 @@ mod tests {
         doc.set("/General/Zehn", 500.into()).unwrap();
         doc.set("/Party/#2/Strength", 77.into()).unwrap();
         doc.set("/Party/#2/Max HP", 100.into()).unwrap();
+        doc.set("/Party/#2/Defense", 60.into()).unwrap();
         let (out, o) = (doc.to_bytes().unwrap(), member(1));
         assert_eq!((u32_at(&out, ZEHN), out[o + 0x20], out[o + 0x22], out[o + 12], out[o + 16]), (500, 77, 77, 100, 95));
+        assert_eq!((out[o + 0x1C], out[o + 0x1E]), (60, 70));
         d[member(3) - 4] = 9;
         assert!(!looks_like(&d));
     }

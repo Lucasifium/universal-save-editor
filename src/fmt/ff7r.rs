@@ -364,6 +364,40 @@ impl Rules for MateriaLevels {
     }
 }
 
+/// Keeps the level and the AP of a Rebirth materia in step: the level is the number of AP
+/// thresholds reached, which is what the game works out from the AP.
+#[derive(Debug)]
+struct RebirthMateria;
+
+/// The level a Rebirth materia with this much AP has.
+fn level_of(thresholds: &[u32], ap: i64) -> i64 {
+    thresholds.iter().filter(|t| i64::from(**t) <= ap).count() as i64
+}
+
+impl Rules for RebirthMateria {
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)> {
+        let Some((at, key)) = ptr.strip_prefix("/Materia/").and_then(|_| ptr.rsplit_once('/')) else { return vec![] };
+        let Some(name) = at["/Materia/".len()..].rsplit_once(" #").map(|n| n.0) else { return vec![] };
+        // Summons list the same threshold for every level, so their level says nothing about AP.
+        let Some(thresholds) = items::REBIRTH_MATERIA.iter().find(|m| m.1 == name).map(|m| m.3).filter(|t| t.windows(2).all(|w| w[0] < w[1])) else { return vec![] };
+        let of = |k: &str| view.pointer(&format!("{at}/{k}")).and_then(Value::as_i64);
+        let (Some(level), Some(ap)) = (of("Level"), of("AP")) else { return vec![] };
+        let reached = level_of(thresholds, ap);
+        if reached == level {
+            return vec![];
+        }
+        match key {
+            "Level" => usize::try_from(level - 1).ok().and_then(|i| thresholds.get(i)).map(|t| vec![(format!("{at}/AP"), Value::from(*t))]).unwrap_or_default(),
+            "AP" if reached >= 1 => vec![(format!("{at}/Level"), reached.into())],
+            _ => vec![],
+        }
+    }
+
+    fn check(&self, _ptr: &str, _v: &Value, _view: &Value) -> Result<(), String> {
+        Ok(())
+    }
+}
+
 // ------------------------------------------------------------------ Remake weapons
 
 /// 128 records of 0x10: id (0 = free), equipment number, 0, 0. A new one goes after the last.
@@ -633,7 +667,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
          game may recalculate max HP and MP from level and equipment when it loads.")
     };
     let mut t = b.finish_with(&format!("{game} save"), Checksum::None, Some(post)).with_note(note);
-    if !rebirth {
+    if rebirth {
+        t.rule(Arc::new(RebirthMateria));
+    } else {
         t.rule(Arc::new(MateriaLevels));
     }
     Ok(t)
@@ -844,6 +880,16 @@ pub(crate) mod tests {
         assert_eq!(doc.view.pointer("/Inventory/Items/Potion").unwrap(), 10);
         assert_eq!(doc.view.pointer("/Inventory/Armor/Leather Bangle").unwrap(), 2);
         assert!(doc.view.pointer("/Inventory/Materials").is_none());
+    }
+
+    #[test]
+    fn a_rebirth_materia_keeps_level_and_ap_in_step() {
+        let view = |level: i64, ap: i64| serde_json::json!({ "Materia": { "HP Up #3": { "Level": level, "AP": ap }, "Titan #4": { "Level": 2, "AP": 0 } } });
+        let r = RebirthMateria;
+        assert_eq!(r.derived("/Materia/HP Up #3/Level", &view(3, 0)), vec![("/Materia/HP Up #3/AP".to_string(), Value::from(1500))]);
+        assert_eq!(r.derived("/Materia/HP Up #3/AP", &view(1, 7321)), vec![("/Materia/HP Up #3/Level".to_string(), Value::from(4))]);
+        assert!(r.derived("/Materia/HP Up #3/Level", &view(4, 7321)).is_empty());
+        assert!(r.derived("/Materia/Titan #4/Level", &view(1, 0)).is_empty());
     }
 
     #[test]

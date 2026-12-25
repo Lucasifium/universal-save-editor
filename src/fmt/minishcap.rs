@@ -77,6 +77,17 @@ fn fix(d: &mut Vec<u8>, touched: &[usize]) {
     for k in 0..3 {
         let (lo, hi) = (0x80 + k * SLOT, 0x80 + (k + 1) * SLOT);
         if touched.iter().any(|&t| t >= lo && t < hi) {
+            // Owning a bottle is an item of its own, beside what the bottle holds.
+            for i in 0..4 {
+                if touched.contains(&(k * SLOT + 0x136 + i)) {
+                    let bit = 1u8 << (i * 2);
+                    if d[k * SLOT + 0x136 + i] != 0 {
+                        d[k * SLOT + 0x179] |= bit;
+                    } else {
+                        d[k * SLOT + 0x179] &= !bit;
+                    }
+                }
+            }
             let s = sum(d, k);
             d[0x30 + k * 0x10..0x34 + k * 0x10].copy_from_slice(&s.to_le_bytes());
         }
@@ -119,6 +130,15 @@ mod tests {
         assert_eq!(u16::from_le_bytes([out[2 * SLOT + 0x140], out[2 * SLOT + 0x141]]), 500);
         assert_eq!(out[..0x1000], out[0x1000..]);
         assert_eq!(u32::from_le_bytes(out[0x50..0x54].try_into().unwrap()), sum(&out, 2));
+        // A bottle that is filled is also owned, and one that is taken away is not.
+        let mut doc = parse(&out).unwrap();
+        doc.set("/Slot 3/Items/Bottle 2", "Empty Bottle".into()).unwrap();
+        let with = doc.to_bytes().unwrap();
+        assert_eq!((with[2 * SLOT + 0x137], with[2 * SLOT + 0x179]), (0x20, 0x04));
+        assert_eq!(u32::from_le_bytes(with[0x50..0x54].try_into().unwrap()), sum(&with, 2));
+        let mut doc = parse(&with).unwrap();
+        doc.set("/Slot 3/Items/Bottle 2", "-".into()).unwrap();
+        assert_eq!(doc.to_bytes().unwrap()[2 * SLOT + 0x179], 0);
     }
 
     #[test]
