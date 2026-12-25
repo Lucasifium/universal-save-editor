@@ -1,6 +1,8 @@
 //! Psychonauts (2005) saves (`SavedGame0` and up): eight zero bytes, then plain text, one value on
 //! each line. The first lines name the place and the level; the rest are the game's own variables,
 //! `saved.Global.arrowheads|701`. Only the text after the bar of a changed value is rewritten.
+//! The player object's table keeps the same numbers again (`player.stats.arrowheads|701`); that
+//! line is written with the variable.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -33,7 +35,12 @@ enum Cap {
 
 /// Where the text of a global variable's value stands. Names are on one line each.
 fn value(d: &[u8], name: &str) -> Option<std::ops::Range<usize>> {
-    let key = format!("\nsaved.Global.{name}|");
+    line(d, &format!("saved.Global.{name}"))
+}
+
+/// Where the text after the bar of the line named `name` stands.
+fn line(d: &[u8], name: &str) -> Option<std::ops::Range<usize>> {
+    let key = format!("\n{name}|");
     let start = memchr::memmem::find(d, key.as_bytes())? + key.len();
     let end = start + memchr::memchr(b'\n', &d[start..])?;
     Some(start..end)
@@ -57,8 +64,14 @@ fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
     for ((field, a), b) in FIELDS.iter().zip(old.chunks(4)).zip(inner.chunks(4)) {
         if a != b {
             if let Some(range) = value(&out, field.1) {
-                let new = i32::from_le_bytes(b.try_into().unwrap()).to_string();
-                out.splice(range, new.into_bytes());
+                let new = i32::from_le_bytes(b.try_into().unwrap()).to_string().into_bytes();
+                let stats = line(&out, &format!("player.stats.{}", field.1)).filter(|r| out[r.clone()] == out[range.clone()]);
+                out.splice(range, new.clone());
+                if let Some(stats) = stats {
+                    // Found again: the variable's new text may have moved it.
+                    let stats = line(&out, &format!("player.stats.{}", field.1)).unwrap_or(stats);
+                    out.splice(stats, new);
+                }
             }
         }
     }
@@ -114,6 +127,15 @@ mod tests {
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
         assert_eq!(out, SAVE.replace("arrowheads|70", "arrowheads|999").replace("cardsInInv|29", "cardsInInv|9"));
         assert!(!looks(&SAVE.as_bytes()[8..]) && !looks(&[0; 20]));
+    }
+
+    #[test]
+    fn the_player_table_is_written_too() {
+        let save = SAVE.replace("Table|saved.Global\n", "Table|player.stats\nplayer.stats.arrowheads|70\nTable|saved.Global\n");
+        let mut doc = parse(save.as_bytes()).unwrap();
+        doc.set("/Raz/Arrowheads", 999.into()).unwrap();
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(out, save.replace("arrowheads|70\n", "arrowheads|999\n"));
     }
 
     /// Checks real saves: `PSYCHONAUTS_SAVES` is a folder of them.

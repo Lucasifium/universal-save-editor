@@ -27478,23 +27478,14 @@ Chain reactor
 Flamethrower fuel
 = 火炎放射器の燃料
 
-The 1000_userprofile!<number>!.sav file of the profile folder. Campaign tokens and race counts; the token count is stored in three places, so change all three to the same value. Close the game before editing.
-= プロフィールフォルダーの 1000_userprofile!<数字>!.sav ファイル。キャンペーンのトークン数とレース数。トークン数は3か所に保存されているため、3つとも同じ値にしてください。編集前にゲームを終了してください。
+The 1000_userprofile!<number>!.sav file of the profile folder. Campaign tokens, race count and race time; the copies kept for the profile and the campaign slot are written along with them. Close the game before editing.
+= プロフィールフォルダーの 1000_userprofile!<数字>!.sav ファイル。キャンペーンのトークン数、レース数、総レース時間。プロフィール側とキャンペーンスロット側の写しも一緒に書き込まれます。編集前にゲームを終了してください。
 
 Tokens
 = トークン
 
 Races
 = レース数
-
-Tokens (profile copy, keep equal)
-= トークン(プロフィール側の写し、同じ値に保つ)
-
-Tokens (campaign slot copy, keep equal)
-= トークン(キャンペーンスロット側の写し、同じ値に保つ)
-
-Races (profile copy, keep equal)
-= レース数(プロフィール側の写し、同じ値に保つ)
 
 Total race time (seconds)
 = 総レース時間(秒)
@@ -27917,14 +27908,8 @@ Mr Stone's Peaks
 N. Oxide's Challenge
 = N. Oxide's Challenge
 
-N. Oxide's Challenge (percent)
-= N. Oxide's Challenge （％）
-
 N. Oxide's Final Challenge
 = N. Oxide's Final Challenge
-
-N. Oxide's Final Challenge (percent)
-= N. Oxide's Final Challenge （％）
 
 Nitro Court
 = Nitro Court
@@ -38862,8 +38847,8 @@ Game screen: apple gems, the four kinds of shards and the profile's counters
 Game screen: both heroes' levels, experience, health, energy and core stats, plus playtime, deaths and kills
 = ゲーム画面: 両ヒーローのレベル、経験値、体力、エネルギー、基本ステータス、さらにプレイ時間、死亡回数、撃破数
 
-Game screen: campaign tokens and race counts (each is stored in three places, all shown)
-= ゲーム画面: キャンペーントークンとレース回数 (それぞれ 3 か所に保存されており、すべて表示されます)
+Game screen: campaign tokens and race counts
+= ゲーム画面: キャンペーントークンとレース回数
 
 Game screen: cash (in cents), data clusters, respect level and respect; the save's checksum (CRC-32) is rewritten
 = ゲーム画面: 所持金 (セント単位)、データクラスター、リスペクトレベルとリスペクト。セーブのチェックサム (CRC-32) は書き直されます

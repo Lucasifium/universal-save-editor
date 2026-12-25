@@ -27478,23 +27478,14 @@ Chain reactor
 Flamethrower fuel
 = 火焰喷射器燃料
 
-The 1000_userprofile!<number>!.sav file of the profile folder. Campaign tokens and race counts; the token count is stored in three places, so change all three to the same value. Close the game before editing.
-= 档案文件夹中的 1000_userprofile!<数字>!.sav 文件。战役代币和比赛场次；代币数量保存在三处，请把三处改为相同的值。编辑前请先关闭游戏。
+The 1000_userprofile!<number>!.sav file of the profile folder. Campaign tokens, race count and race time; the copies kept for the profile and the campaign slot are written along with them. Close the game before editing.
+= 档案文件夹中的 1000_userprofile!<数字>!.sav 文件。战役代币、比赛场次和比赛时间；为档案和战役存档位保存的副本会一并写入。编辑前请先关闭游戏。
 
 Tokens
 = 代币
 
 Races
 = 比赛场次
-
-Tokens (profile copy, keep equal)
-= 代币(档案副本，保持一致)
-
-Tokens (campaign slot copy, keep equal)
-= 代币(战役存档位副本，保持一致)
-
-Races (profile copy, keep equal)
-= 比赛场次(档案副本，保持一致)
 
 Total race time (seconds)
 = 总比赛时间(秒)
@@ -27917,14 +27908,8 @@ Mr Stone's Peaks
 N. Oxide's Challenge
 = N. Oxide's Challenge
 
-N. Oxide's Challenge (percent)
-= N. Oxide's Challenge （百分比）
-
 N. Oxide's Final Challenge
 = N. Oxide's Final Challenge
-
-N. Oxide's Final Challenge (percent)
-= N. Oxide's Final Challenge （百分比）
 
 Nitro Court
 = Nitro Court
@@ -38862,8 +38847,8 @@ Game screen: apple gems, the four kinds of shards and the profile's counters
 Game screen: both heroes' levels, experience, health, energy and core stats, plus playtime, deaths and kills
 = 游戏界面：两位英雄的等级、经验、生命值、能量和核心属性，以及游戏时间、死亡次数和击杀数
 
-Game screen: campaign tokens and race counts (each is stored in three places, all shown)
-= 游戏界面：战役代币和比赛次数（每项存储在三个位置，全部显示）
+Game screen: campaign tokens and race counts
+= 游戏界面：战役代币和比赛次数
 
 Game screen: cash (in cents), data clusters, respect level and respect; the save's checksum (CRC-32) is rewritten
 = 游戏界面：现金（以分为单位）、数据集群、尊重等级和尊重值；存档的校验和（CRC-32）会重新写入

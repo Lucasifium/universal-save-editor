@@ -27469,23 +27469,14 @@ Chain reactor
 Flamethrower fuel
 = 화염방사기 연료
 
-The 1000_userprofile!<number>!.sav file of the profile folder. Campaign tokens and race counts; the token count is stored in three places, so change all three to the same value. Close the game before editing.
-= 프로필 폴더의 1000_userprofile!<number>!.sav 파일입니다. 캠페인 토큰과 레이스 횟수를 편집합니다. 토큰 수는 세 곳에 저장되므로 세 곳 모두 같은 값으로 바꾸세요. 편집하기 전에 게임을 종료하세요.
+The 1000_userprofile!<number>!.sav file of the profile folder. Campaign tokens, race count and race time; the copies kept for the profile and the campaign slot are written along with them. Close the game before editing.
+= 프로필 폴더의 1000_userprofile!<number>!.sav 파일입니다. 캠페인 토큰, 레이스 횟수, 레이스 시간을 편집합니다. 프로필과 캠페인 슬롯에 보관된 사본도 함께 기록됩니다. 편집하기 전에 게임을 종료하세요.
 
 Tokens
 = 토큰
 
 Races
 = 레이스
-
-Tokens (profile copy, keep equal)
-= 토큰 (프로필 사본, 같은 값 유지)
-
-Tokens (campaign slot copy, keep equal)
-= 토큰 (캠페인 슬롯 사본, 같은 값 유지)
-
-Races (profile copy, keep equal)
-= 레이스 (프로필 사본, 같은 값 유지)
 
 Total race time (seconds)
 = 총 레이스 시간 (초)
@@ -27911,14 +27902,8 @@ Mr Stone's Peaks
 N. Oxide's Challenge
 = N. Oxide's Challenge
 
-N. Oxide's Challenge (percent)
-= N. Oxide's Challenge (percent)
-
 N. Oxide's Final Challenge
 = N. Oxide's Final Challenge
-
-N. Oxide's Final Challenge (percent)
-= N. Oxide's Final Challenge (percent)
 
 Nitro Court
 = Nitro Court
@@ -38856,8 +38841,8 @@ Game screen: apple gems, the four kinds of shards and the profile's counters
 Game screen: both heroes' levels, experience, health, energy and core stats, plus playtime, deaths and kills
 = 게임 화면: 두 영웅의 레벨, 경험치, 체력, 에너지, 핵심 능력치, 그리고 플레이 시간, 사망 횟수, 처치 수
 
-Game screen: campaign tokens and race counts (each is stored in three places, all shown)
-= 게임 화면: 캠페인 토큰과 레이스 횟수(각각 세 곳에 저장되며 모두 표시)
+Game screen: campaign tokens and race counts
+= 게임 화면: 캠페인 토큰과 레이스 횟수
 
 Game screen: cash (in cents), data clusters, respect level and respect; the save's checksum (CRC-32) is rewritten
 = 게임 화면: 현금(센트 단위), 데이터 클러스터, 존경 레벨과 존경. 세이브의 체크섬(CRC-32)은 다시 기록됩니다

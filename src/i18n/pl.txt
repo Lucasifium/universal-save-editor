@@ -27469,23 +27469,14 @@ Chain reactor
 Flamethrower fuel
 = Paliwo miotacza ognia
 
-The 1000_userprofile!<number>!.sav file of the profile folder. Campaign tokens and race counts; the token count is stored in three places, so change all three to the same value. Close the game before editing.
-= Plik 1000_userprofile!<number>!.sav w folderze profilu. Żetony kampanii i liczba wyścigów; liczba żetonów jest zapisana w trzech miejscach, więc zmień wszystkie trzy na tę samą wartość. Zamknij grę przed edycją.
+The 1000_userprofile!<number>!.sav file of the profile folder. Campaign tokens, race count and race time; the copies kept for the profile and the campaign slot are written along with them. Close the game before editing.
+= Plik 1000_userprofile!<number>!.sav w folderze profilu. Żetony kampanii, liczba wyścigów i czas wyścigów; kopie dla profilu i slotu kampanii są zapisywane razem z nimi. Zamknij grę przed edycją.
 
 Tokens
 = Żetony
 
 Races
 = Wyścigi
-
-Tokens (profile copy, keep equal)
-= Żetony (kopia profilu, zachowaj równe)
-
-Tokens (campaign slot copy, keep equal)
-= Żetony (kopia slotu kampanii, zachowaj równe)
-
-Races (profile copy, keep equal)
-= Wyścigi (kopia profilu, zachowaj równe)
 
 Total race time (seconds)
 = Łączny czas wyścigów (sekundy)
@@ -27911,14 +27902,8 @@ Mr Stone's Peaks
 N. Oxide's Challenge
 = N. Oxide's Challenge
 
-N. Oxide's Challenge (percent)
-= N. Oxide's Challenge (procent)
-
 N. Oxide's Final Challenge
 = N. Oxide's Final Challenge
-
-N. Oxide's Final Challenge (percent)
-= N. Oxide's Final Challenge (procent)
 
 Nitro Court
 = Nitro Court
@@ -38856,8 +38841,8 @@ Game screen: apple gems, the four kinds of shards and the profile's counters
 Game screen: both heroes' levels, experience, health, energy and core stats, plus playtime, deaths and kills
 = Ekran gry: poziomy, doświadczenie, zdrowie, energia i podstawowe statystyki obu bohaterów oraz czas gry, zgony i zabójstwa
 
-Game screen: campaign tokens and race counts (each is stored in three places, all shown)
-= Ekran gry: żetony kampanii i liczby wyścigów (każda jest przechowywana w trzech miejscach, wszystkie pokazane)
+Game screen: campaign tokens and race counts
+= Ekran gry: żetony kampanii i liczby wyścigów
 
 Game screen: cash (in cents), data clusters, respect level and respect; the save's checksum (CRC-32) is rewritten
 = Ekran gry: gotówka (w centach), klastry danych, poziom szacunku i szacunek; suma kontrolna zapisu (CRC-32) jest zapisywana ponownie

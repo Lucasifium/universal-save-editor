@@ -11,7 +11,7 @@
 //! lists `ItemContainer`s, those list `Item`s, and an item refers to its `ItemId` for its name.
 //! A count or condition is only offered from there, so that it has a name.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{read, Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 
@@ -205,6 +205,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut owned: HashMap<u64, Fields> = HashMap::new();
     let mut containers: HashMap<u64, Vec<u64>> = HashMap::new();
     let mut groups: Vec<(String, Vec<u64>)> = vec![];
+    // Where each skill's level is, and each skill's buff, which holds the level a second time.
+    let mut levels: HashMap<String, (usize, Kind)> = HashMap::new();
+    let mut buffs: Vec<(String, usize, Kind)> = vec![];
     let mut p = 0;
     while let Some(i) = crate::fmt::find_bytes(&d[p..], b"SGD").map(|i| i + p) {
         p = i + 4;
@@ -291,7 +294,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                     match v {
                         // Ids (slot ids, seeds) are kept as they are: changing them breaks links.
                         Val::Num(_) if name.ends_with("Id") || name == "Seed" => {}
+                        Val::Num(k) if short == "BuffInstance" && name == "StackCount" && key.ends_with("_skill") => {
+                            buffs.push((key.clone(), at, k));
+                        }
                         Val::Num(k) => {
+                            if short == "SkillInstance" && name == "SkillLevel" {
+                                levels.insert(key.clone(), (at, k));
+                            }
                             b.field(&[&short, &key, &name], at, k);
                             any = true;
                         }
@@ -304,6 +313,18 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 }
             }
             _ => {}
+        }
+    }
+    for (key, at, kind) in buffs {
+        let skill = key.trim_end_matches("_skill");
+        match levels.get(skill) {
+            Some(&(level_at, level_kind)) if read(d, level_at, level_kind, false) == read(d, at, kind, false) => {
+                b.mirror_as(&["SkillInstance", skill, "SkillLevel"], at, kind);
+            }
+            _ => {
+                b.field(&["BuffInstance", &key, "StackCount"], at, kind);
+                objects += 1;
+            }
         }
     }
     for (group, list) in &groups {
@@ -338,6 +359,7 @@ mod tests {
             ("Savegame::Inventory::Item", &[("m_SlotId", 3), ("m_Id", 0x55), ("m_Count", 5), ("m_Condition", 9), ("m_RepairsDone", 5)]),
             ("Savegame::Inventory::ItemId", &[("m_Id", 5), ("m_NameId", 0x0c)]),
             ("Skills::SkillInstance", &[("m_NameId", 0x0c), ("m_SkillLevel", 3), ("m_SkillSlot", 2)]),
+            ("Buffs::BuffInstance", &[("m_NameId", 0x0c), ("m_StackCount", 5)]),
         ];
         for (i, (name, fields)) in classes.iter().enumerate() {
             let mut b = (i as u32).to_le_bytes().to_vec();
@@ -387,6 +409,10 @@ mod tests {
         text(&mut skill, "dash");
         skill.extend([1, 0, 0, 0]);
         object(300, 4, &skill);
+        let mut buff = vec![];
+        text(&mut buff, "dash_skill");
+        buff.extend(1i32.to_le_bytes());
+        object(301, 5, &buff);
         d
     }
 
@@ -411,6 +437,17 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 2);
         assert_eq!(parse(&out).unwrap().view.pointer("/Crafting parts/Scrap"), Some(&json!(999)));
+    }
+
+    #[test]
+    fn a_skill_level_is_written_to_its_buff_too() {
+        let d = sample();
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/BuffInstance/dash_skill/StackCount"), None);
+        doc.set("/SkillInstance/dash/SkillLevel", json!(3)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 2);
+        assert_eq!(out[out.len() - 4..], 3i32.to_le_bytes());
     }
 
     #[test]

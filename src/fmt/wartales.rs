@@ -555,6 +555,8 @@ fn write(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> 
         match tag[..] {
             [at, n] => puts.push((at, n, v)),
             [at, n, check, m] => puts.extend([(at, n, v), (check, m, SALT ^ v.wrapping_mul(31))]),
+            // A number the save has twice.
+            [at, n, copy, m, _] => puts.extend([(at, n, v), (copy, m, v)]),
             _ => return Err("the save could not be written".into()),
         }
     }
@@ -585,6 +587,18 @@ fn whole(b: &mut Builder, path: &[&str], v: &Val, lo: i64, hi: i64) {
         // What the game itself wrote stays a value that can be put back.
         let now = i64::from(v);
         b.count(path, now, lo.min(now), hi.max(now), format!("{at} {n}"));
+    }
+}
+
+/// A number that is kept a second time, written to both places. A copy that says something else
+/// is left alone.
+fn twice(b: &mut Builder, path: &[&str], v: &Val, copy: Option<&Val>, lo: i64, hi: i64) {
+    match (v, copy) {
+        (&Val::Int(v, at, n), Some(&Val::Int(other, to, m))) if v == other => {
+            let now = i64::from(v);
+            b.count(path, now, lo.min(now), hi.max(now), format!("{at} {n} {to} {m} 0"));
+        }
+        _ => whole(b, path, v, lo, hi),
     }
 }
 
@@ -656,10 +670,11 @@ fn view(original: &[u8], d: &[u8]) -> Option<TreeDoc> {
         for t in unit.get("traits").list().iter().filter_map(at).map(|o| &o.fields) {
             // A trait with experience is a profession; so is the one at work now.
             let id = t.get("kind").text().unwrap_or_default();
-            let known = unit.get("jobsLevel").map().iter().any(|(k, _)| k.text() == Some(id));
-            if known || t.get("xp").number().is_some_and(|x| x > 0) {
+            // The unit keeps the level of each of its jobs once more.
+            let job = unit.get("jobsLevel").map().iter().find(|(k, _)| k.text() == Some(id)).map(|(_, v)| v);
+            if job.is_some() || t.get("xp").number().is_some_and(|x| x > 0) {
                 let label = unique(&mut trades, &format!("{who}: {}", name_of("t", id)));
-                whole(&mut b, &["Professions", &label, "Level"], t.get("level"), 0, MAX_JOB);
+                twice(&mut b, &["Professions", &label, "Level"], t.get("level"), job, 0, MAX_JOB);
                 whole(&mut b, &["Professions", &label, "Experience"], t.get("xp"), 0, MOST);
             }
         }
@@ -754,6 +769,7 @@ mod tests {
                     ("traits", list(of("st.UnitTrait"))),
                     ("upgrades", list(parts_of(&[("a", words.clone()), ("base", vec![3]), ("v", whole.clone())]))),
                     ("weapon", of("st.Item")),
+                    ("jobsLevel", vec![8, 4, 1]),
                 ],
             ),
             ("st.UnitTrait", false, vec![("kind", words.clone()), ("level", whole.clone()), ("xp", whole.clone())]),
@@ -780,7 +796,8 @@ mod tests {
         let weapon = thing(20, "st.item.Weapon", &[text("DaggerStart"), int(1), int(3)]);
         let miner = thing(21, "st.UnitTrait", &[text("Miner"), int(2), int(500)]);
         let bonus = [int(2), text("Strength"), vec![0], int(4)].concat();
-        let unit = thing(10, "st.Unit", &[text("Ann"), text("Swordman"), int(5), int(200), int(1), int(14), many(&[miner]), many(&[bonus]), weapon]);
+        let jobs = many(&[[text("Miner"), int(2)].concat()]);
+        let unit = thing(10, "st.Unit", &[text("Ann"), text("Swordman"), int(5), int(200), int(1), int(14), many(&[miner]), many(&[bonus]), weapon, jobs]);
         let bag = thing(11, "", &[many(&[stacked(12, item(30, "IronOre")), vec![0], stacked(1, int(20))])]);
         let player = thing(2, "ent.Player", &[many(&[unit]), bag]);
         let purse = thing(3, "st.player.GlobalInventory", &[thing(12, "", &[many(&[stacked(317, item(31, "Gold")), stacked(58, item(32, "Influence"))])])]);
@@ -815,6 +832,7 @@ mod tests {
             assert_eq!(again.view, t.view);
             let (new, _) = open(&out).unwrap();
             assert!(super::super::find_bytes(&new, &int(SALT ^ (31 * 100_000))).is_some());
+            assert!(super::super::find_bytes(&new, &many(&[[text("Miner"), int(5)].concat()])).is_some());
         }
     }
 

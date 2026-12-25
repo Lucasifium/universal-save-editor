@@ -1,6 +1,7 @@
 //! Jagged Alliance 2 saves, also from Wildfire (`SaveGame01.sav` and on): the parts of the game's
 //! state one after the other. The balance is in the header, which the load screen shows, and in the
-//! laptop's own part, which the game goes by. The mercenaries are encrypted and stay as they are.
+//! laptop's own part, which the game goes by. The finances file packed further on starts with the
+//! balance too, and is changed with them. The mercenaries are encrypted and stay as they are.
 
 use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
@@ -34,6 +35,23 @@ fn balance(d: &[u8]) -> Option<usize> {
     (size_at(d, at)? == size_at(d, HEADER_BALANCE)?).then_some(at)
 }
 
+/// The balance at the head of the finances file packed into the save, searched for from `from`:
+/// the file's size, the balance, then one 14-byte record a payment (code, person, time, amount,
+/// balance after it). The first record is the starting cash and the times never go back. None
+/// unless just one place reads like that.
+fn finances(d: &[u8], from: usize, now: &[u8]) -> Option<usize> {
+    let fits = |at: &usize| {
+        let Some(size) = at.checked_sub(4).and_then(|a| size_at(d, a)).filter(|n| *n >= 18 && (n - 4) % 14 == 0) else { return false };
+        let Some(records) = at.checked_add(size).and_then(|end| d.get(at + 4..end)) else { return false };
+        let time = |r: &[u8]| u32::from_le_bytes([r[2], r[3], r[4], r[5]]);
+        records[6..10] == records[10..14]
+            && records[6..10] != [0; 4]
+            && records.chunks_exact(14).map(time).is_sorted()
+    };
+    let mut found = memchr::memmem::find_iter(d.get(from..)?, now).map(|at| from + at).filter(fits);
+    found.next().filter(|_| found.next().is_none())
+}
+
 pub fn looks(d: &[u8]) -> bool {
     d.len() > 100_000 && balance(d).is_some()
 }
@@ -50,6 +68,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.info(&["Team", "Mercenaries"], d[MERCS]);
     b.ranged(&["Team", "Money"], at, Kind::I32, 0, MONEY_MOST);
     b.mirror(&["Team", "Money"], HEADER_BALANCE);
+    if let Some(third) = finances(d, at + 4, &d[at..at + 4]) {
+        b.mirror(&["Team", "Money"], third);
+    }
     Ok(b.finish(KIND, Checksum::None))
 }
 
@@ -82,5 +103,28 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         d[at] += 1;
         assert!(!looks(&d));
+    }
+
+    #[test]
+    fn money_reaches_the_finances_file() {
+        let mut d = vec![0; 100_001];
+        d[0] = 95;
+        d[4..18].copy_from_slice(b"Build 99.06.09");
+        let at = EVENTS + 4 + BALANCE;
+        // Size, balance, and the record of the starting cash.
+        let third = 50_004;
+        d[third - 4..third].copy_from_slice(&18u32.to_le_bytes());
+        for i in [HEADER_BALANCE, at, third, third + 4 + 6, third + 4 + 10] {
+            d[i..i + 4].copy_from_slice(&45_000u32.to_le_bytes());
+        }
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Team/Money", 70_000.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        for i in [HEADER_BALANCE, at, third] {
+            assert_eq!(size_at(&out, i), Some(70_000));
+        }
+        // The record of the payment stays as it was, and the file is still found.
+        assert_eq!(size_at(&out, third + 4 + 10), Some(45_000));
+        assert_eq!(finances(&out, at + 4, &70_000u32.to_le_bytes()), Some(third));
     }
 }

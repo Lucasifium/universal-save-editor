@@ -30,6 +30,7 @@ const CLASSES: [&str; 12] =
 const SUMS_2: [(std::ops::Range<usize>, usize); 3] = [(0..0x180, 0x1EC), (0x1F8..0xA48, 0x1F0), (0x180..0x1F4, 0x1F4)];
 /// What the load screen shows of the gil and steps.
 const SHOWN_GIL_2: usize = 0x198;
+const SHOWN_NAME_2: usize = 0x186;
 const SHOWN_STEPS_2: usize = 0x19C;
 const PARTY_2: usize = 0x1F8;
 const STRIDE_2: usize = 0x76;
@@ -206,8 +207,13 @@ pub fn parse_2(d: &[u8]) -> Result<TreeDoc, String> {
     let at = |i| PARTY_2 + i * STRIDE_2;
     for (i, who) in rows((0..9).map(|i| name(&d[at(i) + 2..at(i) + 10], 0x0A))).iter().enumerate() {
         let r = at(i);
-        for (k, col) in ["HP", "Max HP", "MP", "Max MP"].iter().enumerate() {
+        // The load screen names one character and shows their HP and MP again (Max MP first).
+        let shown = d[r + 2..r + 10] == d[SHOWN_NAME_2..SHOWN_NAME_2 + 8];
+        for (k, (col, copy)) in [("HP", 0x190), ("Max HP", 0x192), ("MP", 0x196), ("Max MP", 0x194)].into_iter().enumerate() {
             b.ranged(&["Characters", who, col], r + 0x0A + k * 2, Kind::U16, 0, if k < 2 { 9999 } else { 999 });
+            if shown {
+                b.mirror(&["Characters", who, col], copy);
+            }
         }
         for (k, stat) in ["Strength", "Agility", "Endurance", "Intelligence", "Spirit", "Magic"].iter().enumerate() {
             b.ranged(&["Characters", who, stat], r + 0x12 + k, Kind::U8, 0, 99);
@@ -290,6 +296,8 @@ mod tests {
             d[r + 0x1B..r + 0x1D].fill(0x30);
             d[r + 0x42..r + 0x72].iter_mut().skip(1).step_by(2).for_each(|x| *x = 1);
         }
+        // The load screen shows the first character.
+        d.copy_within(PARTY_2 + 2..PARTY_2 + 10, SHOWN_NAME_2);
         fix_2(&mut d);
         let mut doc = parse_2(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
@@ -298,8 +306,10 @@ mod tests {
         doc.set("/Weapon skills/Aa/Swords", 16.into()).unwrap();
         doc.set("/Spells/Ba 2/Spell", "Ultima".into()).unwrap();
         doc.set("/General/Gil", 70_000.into()).unwrap();
+        doc.set("/Characters/Aa/Max MP", 321.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(is_2(&out));
+        assert_eq!(out[0x194..0x196], 321u16.to_le_bytes());
         assert_eq!((out[PARTY_2 + 0x1B], out[PARTY_2 + 0x47], out[PARTY_2 + STRIDE_2 + 0x33]), (0x5F, 16, 0x28));
         assert_eq!(out[GIL_2..GIL_2 + 4], out[SHOWN_GIL_2..SHOWN_GIL_2 + 4]);
         d[0x700] ^= 1;

@@ -258,13 +258,19 @@ impl Layout {
     /// The place in the party that holds another copy of the Pokémon `i`, which starts at `at`.
     fn copy_of(&self, d: &[u8], from: usize, i: usize, at: usize) -> Option<usize> {
         let (first, size, count) = self.party;
-        (0..count).map(|p| from * 8 + first + p * size).find(|&p| {
-            bits(d, p, 1) == 1
-                && if self.explorers() {
-                    bits(d, p + 38, 10) == i as u64 && bits(d, p + 70, 11) == bits(d, at + self.species.0, 11)
-                } else {
-                    (0..323).step_by(32).all(|b| bits(d, p + 1 + b, 32.min(323 - b)) == bits(d, at + b, 32.min(323 - b)))
-                }
+        let places = || (0..count).map(move |p| from * 8 + first + p * size).filter(|&p| bits(d, p, 1) == 1);
+        if self.explorers() {
+            return places().find(|&p| bits(d, p + 38, 10) == i as u64 && bits(d, p + 70, 11) == bits(d, at + self.species.0, 11));
+        }
+        let same = |p: usize, at: usize, from: usize, to: usize| (from..to).step_by(32).all(|b| bits(d, p + 1 + b, 32.min(to - b)) == bits(d, at + b, 32.min(to - b)));
+        let whole = |p, at| same(p, at, 0, 323);
+        // Level to Experience, then the moves and the name: the party's record can differ in
+        // what lies between.
+        let shown = |p, at| same(p, at, 0, 120) && same(p, at, self.moves.0, 323);
+        places().find(|&p| whole(p, at)).or_else(|| {
+            let (first, size, count) = self.joined;
+            let others = || (0..count).map(|o| from * 8 + first + o * size).filter(|&o| o != at);
+            places().find(|&p| shown(p, at) && !others().any(|o| shown(p, o)))
         })
     }
 }
@@ -617,6 +623,21 @@ mod tests {
             assert_eq!((bits(&out, p + hp, 10), bits(&out, p + id, 9)), (321, 11), "{}", l.kind);
             assert_eq!(out[..l.end], out[l.second..l.second + l.end]);
         }
+    }
+
+    #[test]
+    fn a_party_record_that_differs_between_experience_and_moves_is_still_the_copy() {
+        let l = &RESCUE_TEAM;
+        let mut d = sample(l);
+        let p = l.party.0 + l.party.1;
+        set_bits(&mut d, p + 1 + 148, 1, 1);
+        let s = sum(&d, 0, l.end);
+        d[..4].copy_from_slice(&s);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view["Pokémon"]["004 Pikachu"]["Party"], true);
+        doc.set("/Pokémon/004 Pikachu/HP", 321.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((bits(&out, p + 55, 10), bits(&out, p + 1 + 148, 1)), (321, 1));
     }
 
     #[test]

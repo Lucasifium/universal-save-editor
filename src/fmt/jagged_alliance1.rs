@@ -1,6 +1,7 @@
 //! Jagged Alliance (1995): what `DAY.SAV`, `QUICK.SAV` and the named saves share. Sixty hired
 //! guns in 90-byte entries, then the island's state and the day's accounts. A save made in a
-//! sector also has the people in play in front, 512 bytes each.
+//! sector also has the people in play in front, 512 bytes each, with the attributes and the level
+//! of the hired ones written again. Those are changed in both places from the sector's list.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -80,6 +81,12 @@ fn row_name(seen: &mut Vec<String>, e: &[u8]) -> String {
     row
 }
 
+/// Where the entry of the one hired under this nickname starts, if there is just one.
+fn hired(d: &[u8], start: usize, nickname: &str) -> Option<usize> {
+    let mut found = (0..PEOPLE).map(|i| start + i * PERSON).filter(|at| name(&d[*at..*at + FULL_NAME]) == Some(nickname));
+    found.next().filter(|_| found.next().is_none())
+}
+
 /// Someone alive in this place of the sector's list.
 fn in_play(e: &[u8], place: usize) -> bool {
     name(&e[..FULL_NAME]).is_some()
@@ -100,6 +107,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Island", "Day"], day);
         b.ranged(&["Island", "Money"], start + MONEY, Kind::I32, 0, 9_999_999);
     }
+    // (where the entry starts, skill) of the roster values that a person in play carries along.
+    let mut carried = std::collections::HashSet::new();
     // The guards have a name whether they are there or not.
     if let Some(first) = memchr::memmem::find(&d[..start], b"GUARD 8\0").and_then(|n| n.checked_sub(TEAM * IN_PLAY)) {
         let friends = d[first..start].chunks_exact(IN_PLAY).take(FRIENDS).enumerate().filter(|(i, e)| in_play(e, *i));
@@ -108,7 +117,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let who = &row_name(&mut seen, &e[..FULL_NAME]);
             for (skill, at) in NOW {
                 let lo = i64::from(skill == "Max health" || skill == "Level");
-                b.ranged(&["In the sector", who, skill], first + i * IN_PLAY + at, Kind::U8, lo, if skill == "Level" { 10 } else { 100 });
+                let at = first + i * IN_PLAY + at;
+                b.ranged(&["In the sector", who, skill], at, Kind::U8, lo, if skill == "Level" { 10 } else { 100 });
+                // Health stays apart: the person in play has a present and a full value of it.
+                let roster = hired(d, start, who).zip(SKILLS.iter().find(|s| s.0 == skill && skill != "Health"));
+                if let Some((entry, (_, n))) = roster.filter(|(entry, (_, n))| d[entry + n] == d[at]) {
+                    b.mirror(&["In the sector", who, skill], entry + n);
+                    carried.insert((entry, skill));
+                }
             }
         }
     }
@@ -117,7 +133,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let at = start + i * PERSON;
         let who = &row_name(&mut seen, &d[at + FULL_NAME..at + NAMES]);
         b.ranged(&["Mercenaries", who, "Daily wage"], at + 40, Kind::U16, 0, 65_535);
-        for (skill, n) in SKILLS {
+        for (skill, n) in SKILLS.into_iter().filter(|s| !carried.contains(&(at, s.0))) {
             b.ranged(&["Mercenaries", who, skill], at + n, Kind::U8, i64::from(skill == "Level"), if skill == "Level" { 10 } else { 100 });
         }
     }
@@ -180,6 +196,24 @@ mod tests {
             assert_eq!(out.len(), d.len());
             assert_eq!(parse(&out).unwrap().view, doc.view);
         }
+    }
+
+    #[test]
+    fn a_hired_person_in_play_is_one_row_for_both_places() {
+        let mut d = save(true);
+        let start = d.len() - 35_000;
+        let entry = start + 5 * PERSON;
+        d[entry..entry + 4].copy_from_slice(b"Bob\0");
+        // Bob in play: Mechanical 92 in both, Agility 100 against the roster's own number.
+        let agility = d[entry + 44];
+        d[entry + 65] = 92;
+        let mut doc = parse(&d).unwrap();
+        let bob = &doc.view["Mercenaries"]["Merc 5"];
+        assert_eq!((bob.get("Mechanical"), bob["Agility"].as_u64()), (None, Some(agility.into())));
+        assert!(bob.get("Health").is_some());
+        doc.set("/In the sector/Bob/Mechanical", 50.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((out[entry + 65], out[0x170 + 3 * IN_PLAY + 34]), (50, 50));
     }
 
     #[test]

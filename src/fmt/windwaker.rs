@@ -1,5 +1,7 @@
 //! The Legend of Zelda: The Wind Waker (GameCube) `.gci` saves: three slots of 0x770 bytes from
 //! 0x2040, each ending in a 64-bit sum (the sum of the bytes and the sum of their complements).
+//! The three sit in a card block of 0x2000 bytes that ends in a sum of its own and is followed
+//! by a second copy of itself.
 //!
 //! Layout after RyudoSynbios/game-tools-collection (MIT; see THIRD_PARTY_NOTICES.md).
 
@@ -10,6 +12,33 @@ use crate::tree::TreeDoc;
 pub const KIND: &str = "The Wind Waker save";
 const SLOT: usize = 0x770;
 const SIZE: usize = 98_368;
+const BLOCK: usize = 0x2040;
+const BLOCK_LEN: usize = 0x2000;
+
+/// A card block's sum, kept in its last four bytes: its halfwords added up, then their complements.
+fn block_sum(block: &[u8]) -> [u8; 4] {
+    let words = block[..block.len() - 4].chunks_exact(2).map(|w| u16::from_be_bytes([w[0], w[1]]));
+    let (a, b) = words.fold((0u16, 0u16), |(a, b), w| (a.wrapping_add(w), b.wrapping_add(!w)));
+    let [a0, a1] = a.to_be_bytes();
+    let [b0, b1] = b.to_be_bytes();
+    [a0, a1, b0, b1]
+}
+
+/// After slots of the block at `at` changed: its sum is made again, and the same slots (the byte
+/// ranges `slots`) are written into the copy that follows it, when that copy's own sum holds.
+pub(super) fn seal_block(d: &mut [u8], at: usize, slots: &[std::ops::Range<usize>]) {
+    let end = at + BLOCK_LEN;
+    let copy = d[end - 4 + BLOCK_LEN..end + BLOCK_LEN] == block_sum(&d[end..end + BLOCK_LEN]);
+    let v = block_sum(&d[at..end]);
+    d[end - 4..end].copy_from_slice(&v);
+    if copy {
+        for r in slots {
+            d.copy_within(r.clone(), r.start + BLOCK_LEN);
+        }
+        let v = block_sum(&d[end..end + BLOCK_LEN]);
+        d[end + BLOCK_LEN - 4..end + BLOCK_LEN].copy_from_slice(&v);
+    }
+}
 
 fn sum(d: &[u8], k: usize) -> [u8; 8] {
     let seg = &d[0x2048 + k * SLOT..0x27b0 + k * SLOT];
@@ -45,6 +74,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 }
 
 fn fix(d: &mut Vec<u8>, touched: &[usize]) {
+    let mut changed = Vec::new();
     for k in 0..3 {
         let (lo, hi) = (0x2048 + k * SLOT, 0x27b0 + k * SLOT);
         if !touched.iter().any(|&t| t >= lo && t < hi) {
@@ -72,6 +102,10 @@ fn fix(d: &mut Vec<u8>, touched: &[usize]) {
         }
         let v = sum(d, k);
         d[hi..hi + 8].copy_from_slice(&v);
+        changed.push(lo..hi + 8);
+    }
+    if !changed.is_empty() {
+        seal_block(d, BLOCK, &changed);
     }
 }
 
@@ -87,6 +121,9 @@ mod tests {
         d[0x2056 + SLOT] = 0xff;
         let v = sum(&d, 1);
         d[0x27b0 + SLOT..0x27b8 + SLOT].copy_from_slice(&v);
+        let v = block_sum(&d[BLOCK..BLOCK + BLOCK_LEN]);
+        d[BLOCK + BLOCK_LEN - 4..BLOCK + BLOCK_LEN].copy_from_slice(&v);
+        d.copy_within(BLOCK..BLOCK + BLOCK_LEN, BLOCK + BLOCK_LEN);
         assert!(looks(&d));
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
@@ -95,5 +132,8 @@ mod tests {
         assert_eq!(out[0x2056 + SLOT], 0x39);
         assert_eq!(out[0x20fa + SLOT], 3);
         assert!(good(&out, 1));
+        let (block, copy) = out[BLOCK..BLOCK + 2 * BLOCK_LEN].split_at(BLOCK_LEN);
+        assert_eq!(block, copy);
+        assert_eq!(block[BLOCK_LEN - 4..], block_sum(block));
     }
 }

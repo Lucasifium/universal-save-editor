@@ -984,7 +984,76 @@ pub fn copies(i: u16, root: &Value, ptr: &str) -> Vec<String> {
     if *name == "X Rebirth" && ptr == "/savegame/info/player/@money" {
         out.extend(xrebirth_accounts(root));
     }
+    if *name == "Ferocious" {
+        out.extend(ferocious_weapon(root, ptr));
+    }
+    if *name == "Fishing Sim World" {
+        out.extend(fishing_statistic(root, ptr));
+    }
+    // Each car keeps the figure on its odometer beside the kilometres.
+    if *name == "Car Dealership Simulator 2" && ptr.ends_with("/CarSaveData.74e46a23aad84b018e8a25b4949e1f99/Km") {
+        out.push(format!("{ptr}_Odo"));
+    }
+    if *name == "Pathway" {
+        out.extend(pathway_members(root, ptr));
+    }
     out
+}
+
+/// Pathway keeps every party member again under the same `entityId`: in the characters of
+/// `/progress` and in `/explorationSnapshot`. Level, experience, maximum health and bravery are
+/// the same in all three. Health and armor differ in `/progress` while an expedition is under
+/// way, so only the snapshot gets those.
+fn pathway_members(root: &Value, ptr: &str) -> Vec<String> {
+    let Some((member, field)) = ptr.strip_prefix("/exploration/party/").and_then(|p| p.split_once('/')) else { return vec![] };
+    let progress = matches!(field, "level" | "xp" | "max-hp" | "bravery");
+    if !progress && !matches!(field, "hp" | "armor/currentArmor") {
+        return vec![];
+    }
+    let Some(id) = root.pointer(&format!("/exploration/party/{member}/entityId")) else { return vec![] };
+    let list = |at: &str| root.pointer(at).and_then(Value::as_array).into_iter().flatten().enumerate();
+    let mut out: Vec<String> = list("/explorationSnapshot/party").filter(|(_, m)| m.get("entityId") == Some(id)).map(|(i, _)| format!("/explorationSnapshot/party/{i}/{field}")).collect();
+    if progress {
+        out.extend(list("/progress/characterProgress").filter(|(_, c)| c.get("key") == Some(id)).map(|(i, _)| format!("/progress/characterProgress/{i}/value/{field}")));
+    }
+    out
+}
+
+/// A second place for the value at `ptr` on screen `i` that is written only while the file holds
+/// the same number in both.
+pub fn paired(i: u16, ptr: &str) -> Option<String> {
+    // Startup Panic keeps each employee's salary again as the next one.
+    let employee = ptr.strip_suffix("/_salary")?;
+    (all()[i as usize].name == "Startup Panic" && employee.starts_with("/0/_companyProperties/_employees/")).then(|| format!("{employee}/_nextsalary"))
+}
+
+/// Ferocious keeps each weapon in hand twice: in its inventory slot, and as the player's own
+/// firearm object, told by the weapon's name at the end of its id.
+fn ferocious_weapon(root: &Value, ptr: &str) -> Option<String> {
+    let slots = resolve(root, "/objects/=?typeID=InventorySystem.Inventory/equipmentSlots");
+    let (slot, value) = ptr.strip_prefix(&slots)?.strip_prefix('/')?.split_once("/equipment/0/data/")?;
+    if !matches!(value, "rounds" | "integrity") {
+        return None;
+    }
+    let weapon = root.pointer(&format!("{slots}/{slot}/equipment/0/name"))?.as_str()?;
+    let end = format!("__{weapon} Socket__{weapon}");
+    let at = root.pointer("/objects")?.as_array()?.iter().position(|o| {
+        o.get("typeID").and_then(Value::as_str) == Some("Firearm") && o.get("persitentID").and_then(Value::as_str).is_some_and(|id| id.starts_with("Player") && id.ends_with(&end))
+    })?;
+    Some(format!("/objects/{at}/{value}"))
+}
+
+/// Fishing Sim World counts the fish of each kind and lake again among its statistics, where a
+/// trophy fish goes by `_BOSS_`.
+fn fishing_statistic(root: &Value, ptr: &str) -> Option<String> {
+    let row = ptr.strip_suffix("/Quantity").filter(|r| r.starts_with("/PlayerData/fish/"))?;
+    let text = |k: &str| root.pointer(&format!("{row}/{k}")).and_then(Value::as_str);
+    let lake = text("lakeId")?.strip_prefix("dtg_fishing_lake_")?;
+    let fish = text("Name")?;
+    let fish = fish.strip_suffix("_Trophy").map_or_else(|| fish.to_string(), |f| format!("_BOSS_{f}"));
+    let wanted = format!("fish_fishCaught_{lake}_species_{fish}");
+    let at = root.pointer("/PlayerData/StatData")?.as_array()?.iter().position(|s| s.get("StatName").and_then(Value::as_str) == Some(&wanted))?;
+    Some(format!("/PlayerData/StatData/{at}/StatValue"))
 }
 
 /// X Rebirth writes the player's account out again under each of the player's ships' computers and

@@ -4,7 +4,8 @@
 //! then one LZO1X stream. Unpacked, it is a run of chunks (`u32 type, u32 size, data`): chunk 0 holds
 //! the ALife version, chunk 5 the game time and chunk 2 the server objects, each a spawn packet and an
 //! update packet. The actor is the object named `actor`; its spawn STATE holds the money after the
-//! creature block. The layout follows the GPL-3.0 S.T.A.L.K.E.R. Save Editor by Dmitriy-DE
+//! creature block, and the data the running game keeps with the actor repeats it after the
+//! character's name (both are written). The layout follows the GPL-3.0 S.T.A.L.K.E.R. Save Editor by Dmitriy-DE
 //! (`XRayContainer`, `XRayTrilogyReader`), ported here.
 
 use super::bytes::{ReadBytes, put16, u16_at};
@@ -176,6 +177,8 @@ struct Actor {
     rank: Option<(usize, i32)>,
     reputation: Option<(usize, i32)>,
     name: Option<String>,
+    /// The money in the client data, when it stands there behind the name.
+    money_copy: Option<usize>,
 }
 
 fn visual(r: &mut Rd, v: u16) -> Option<()> {
@@ -210,8 +213,19 @@ fn actor(raw: &[u8], o: &Object) -> Option<Actor> {
     r.skip(4)?; // community
     let rank = Some((o.state + r.p, r.u32()? as i32));
     let reputation = Some((o.state + r.p, r.u32()? as i32));
-    let name = r.sz().map(super::bethesda::legacy_text).filter(|s| !s.is_empty());
-    Some(Actor { health, money_at, rank, reputation, name })
+    let name = r.sz().filter(|s| !s.is_empty());
+    let money_copy = name.and_then(|n| client_money(raw, o, n, money_at));
+    let name = name.map(super::bethesda::legacy_text);
+    Some(Actor { health, money_at, rank, reputation, name, money_copy })
+}
+
+/// Where the client data keeps the money: the character's name, its zero byte, then the same
+/// number as in the state. `None` unless that stands there exactly once.
+fn client_money(raw: &[u8], o: &Object, name: &[u8], money_at: usize) -> Option<usize> {
+    let key: Vec<u8> = name.iter().copied().chain([0]).chain(raw.get(money_at..money_at + 4)?.iter().copied()).collect();
+    let mut found = memchr::memmem::find_iter(raw.get(o.client.clone())?, &key);
+    let at = found.next()?;
+    found.next().is_none().then_some(o.client.start + at + name.len() + 1)
 }
 
 fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
@@ -436,6 +450,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Actor", "Name"], n.clone());
     }
     b.ranged(&["Actor", "Money"], st.money_at, Kind::U32, 0, i32::MAX as i64);
+    if let Some(at) = st.money_copy {
+        b.mirror(&["Actor", "Money"], at);
+    }
     if let Some(h) = st.health {
         b.info(&["Actor", "Health (%)"], (h as f64 * 100.0).round());
     }
@@ -689,6 +706,33 @@ mod tests {
         let (a, b) = (unpack(&d).unwrap(), unpack(&out).unwrap());
         assert_eq!(a.len(), b.len());
         assert!((1..=12).contains(&a.iter().zip(&b).filter(|(x, y)| x != y).count()));
+    }
+
+    #[test]
+    fn the_money_behind_the_name_is_written_too() {
+        // The actor with client data that names it and holds its money.
+        let client = [&[1u8, 2][..], b"Player\0", &900u32.to_le_bytes(), &[3]].concat();
+        let mut actor = object("actor", 0, 0xFFFF, 128, &actor_state(900));
+        // The client data's length stands after the name strings, ids and versions.
+        let at = actor.windows(8).position(|w| w == [0x80, 0, 0, 0, 0, 0, 0, 0]).unwrap() + 6;
+        actor[at..at + 2].copy_from_slice(&(client.len() as u16).to_le_bytes());
+        actor.splice(at + 2..at + 2, client.iter().copied());
+        let spawn_len = u16_at(&actor, 0).unwrap() + client.len() as u16;
+        put16(&mut actor, 0, spawn_len);
+        let mut objs = 1u32.to_le_bytes().to_vec();
+        objs.extend(actor);
+        let mut raw = chunk(0, &6u32.to_le_bytes());
+        raw.extend(chunk(5, &[0u8; 16]));
+        raw.extend(chunk(2, &objs));
+        let mut d = vec![0xFF; 4];
+        d.extend(6u32.to_le_bytes());
+        d.extend((raw.len() as u32).to_le_bytes());
+        d.extend(lzokay_native::compress(&raw).unwrap());
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Actor/Money", serde_json::Value::from(5000)).unwrap();
+        let out = unpack(&doc.to_bytes().unwrap()).unwrap();
+        let key = [&b"Player\0"[..], &5000u32.to_le_bytes(), &[3]].concat();
+        assert!(memchr::memmem::find(&out, &key).is_some());
     }
 
     #[test]

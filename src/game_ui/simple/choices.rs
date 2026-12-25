@@ -59,6 +59,22 @@ pub const TOTALS: &[(&str, &str, &str)] = &[("PAYDAY 2", "/SkillTreeManager/spec
 /// is set to the same number, so the two never disagree. A copy that is a yes or no ("owned" beside
 /// a count) is set to whether the number is above 0, and a copy kept as text stays text.
 pub const MIRRORS: &[(&str, &str, &str)] = &[
+    // The expedition's resources stand in the campaign's progress and the snapshot as well. The
+    // progress inside the snapshot is older and keeps its own numbers.
+    ("Pathway", "/exploration/player/resources/cash", "/progress/resources/cash"),
+    ("Pathway", "/exploration/player/resources/cash", "/explorationSnapshot/player/resources/cash"),
+    ("Pathway", "/exploration/player/resources/fuel", "/progress/resources/fuel"),
+    ("Pathway", "/exploration/player/resources/fuel", "/explorationSnapshot/player/resources/fuel"),
+    ("Pathway", "/exploration/player/resources/maxFuel", "/progress/resources/maxFuel"),
+    ("Pathway", "/exploration/player/resources/maxFuel", "/explorationSnapshot/player/resources/maxFuel"),
+    ("Pathway", "/exploration/player/resources/ammo", "/progress/resources/ammo"),
+    ("Pathway", "/exploration/player/resources/ammo", "/explorationSnapshot/player/resources/ammo"),
+    ("Pathway", "/exploration/player/resources/maxAmmo", "/progress/resources/maxAmmo"),
+    ("Pathway", "/exploration/player/resources/maxAmmo", "/explorationSnapshot/player/resources/maxAmmo"),
+    ("Pathway", "/exploration/player/resources/supplies", "/progress/resources/supplies"),
+    ("Pathway", "/exploration/player/resources/supplies", "/explorationSnapshot/player/resources/supplies"),
+    ("Pathway", "/exploration/player/resources/maxSupplies", "/progress/resources/maxSupplies"),
+    ("Pathway", "/exploration/player/resources/maxSupplies", "/explorationSnapshot/player/resources/maxSupplies"),
     // The persistent manager keeps the Tears in hand again.
     ("Blasphemous", "/commonElements/ID_STATS/currentValues/Purge", "/commonElements/ID_PERSISTENT_MANAGER/Purge"),
     // The line under <info> is the load menu's; the faction's account and the statistic hold the
@@ -76,6 +92,8 @@ pub const MIRRORS: &[(&str, &str, &str)] = &[
     ("ABZÛ", "/DataPermanent/Seashells", "/DataPermanent/Achievements/ACH_COLLECTOR/Cur"),
     ("ABZÛ", "/DataPermanent/MeditationPoints", "/DataPermanent/Achievements/ACH_ZENMASTER/Cur"),
     ("ABZÛ", "/DataPermanent/Craters", "/DataPermanent/Achievements/ACH_ECOSYSTEM/Cur"),
+    // The header the load list reads keeps the day.
+    ("Potion Craft: Alchemist Simulator", "/1/day", "/0/day"),
     ("PC Building Simulator", "/2/m_cash", "/0/m_cash"),
     ("PC Building Simulator", "/2/m_kudos", "/0/m_kudos"),
     // The slot list of the load menu keeps the level again, under the file's own name.
@@ -89,6 +107,11 @@ pub const MIRRORS: &[(&str, &str, &str)] = &[
     ("Horizon Chase Turbo", "/TotalRaceCount", "/=?CurrentCampaignSlot=0/CampaignSlots/0/TotalRaceCount"),
     ("Horizon Chase Turbo", "/CurrentCampaignData/TotalRaceTime", "/TotalRaceTime"),
     ("Horizon Chase Turbo", "/CurrentCampaignData/TotalRaceTime", "/=?CurrentCampaignSlot=0/CampaignSlots/0/TotalRaceTime"),
+    // The token count stands in the same three places.
+    ("Horizon Chase Turbo", "/CurrentCampaignData/NumberOfTokens", "/NumberOfTokens"),
+    ("Horizon Chase Turbo", "/CurrentCampaignData/NumberOfTokens", "/=?CurrentCampaignSlot=0/CampaignSlots/0/NumberOfTokens"),
+    // The truck's running state keeps the fuel again.
+    ("Hard Truck Apocalypse", "/General/DynamicScene/Object/=?@Prototype=player/Object/Parts/CHASSIS/@Fuel", "/General/DynamicScene/Object/=?@Prototype=player/Object/Parts/CHASSIS/Runtime/@Fuel"),
     ("The Dark Occult", "/Talisman_Count", "/PlayerAttributes/TalismansCounter_10_5B787EE648A7B5756FFEFD93C26DEDCF"),
     ("Ultimate Fishing Simulator", "/BAIT_MAGGOT_01_amount", "/BAIT_MAGGOT_01_isBought"),
     ("Ultimate Fishing Simulator", "/BAIT_RED_WORM_01_amount", "/BAIT_RED_WORM_01_isBought"),
@@ -215,12 +238,61 @@ mod lookup_tests {
     }
 
     #[test]
+    fn a_cars_kilometres_reach_its_odometer() {
+        let i = super::super::all().iter().position(|s| s.name == "Car Dealership Simulator 2").unwrap() as u16;
+        let km = "/worldState/runtimeSaveables/a.id[1]/CarSaveData.74e46a23aad84b018e8a25b4949e1f99/Km";
+        assert_eq!(super::super::copies(i, &serde_json::json!({}), km), [format!("{km}_Odo")]);
+    }
+
+    #[test]
+    fn ferocious_rounds_reach_the_players_own_weapon() {
+        let gun = |owner: &str| serde_json::json!({"typeID": "Firearm", "rounds": 3, "persitentID": format!("{owner}__Gadgets__R870 Socket__R870")});
+        let root = serde_json::json!({"objects": [
+            {"typeID": "InventorySystem.Inventory", "equipmentSlots": [{"equipment": [{"name": "R870", "data": {"rounds": 3}}]}]},
+            gun("Soldier"), gun("Player_Full")]});
+        let i = super::super::all().iter().position(|s| s.name == "Ferocious").unwrap() as u16;
+        assert_eq!(super::super::copies(i, &root, "/objects/0/equipmentSlots/0/equipment/0/data/rounds"), ["/objects/2/rounds"]);
+    }
+
+    #[test]
+    fn fishing_sim_world_counts_reach_the_statistics() {
+        let stat = |n: &str| serde_json::json!({"StatName": n, "StatValue": 2});
+        let root = serde_json::json!({"PlayerData": {
+            "fish": [{"Name": "Pike_Trophy", "lakeId": "dtg_fishing_lake_alabama", "Quantity": 2}],
+            "StatData": [stat("fish_fishCaught_alabama_species_Pike"), stat("fish_fishCaught_alabama_species__BOSS_Pike")]}});
+        let i = super::super::all().iter().position(|s| s.name == "Fishing Sim World").unwrap() as u16;
+        assert_eq!(super::super::copies(i, &root, "/PlayerData/fish/0/Quantity"), ["/PlayerData/StatData/1/StatValue"]);
+    }
+
+    #[test]
     fn horizon_chase_slot_copy_is_written_only_while_its_slot_is_in_play() {
         let slot = MIRRORS.iter().find(|m| m.0 == "Horizon Chase Turbo" && m.2.contains("CampaignSlots")).unwrap().2;
         let mut root = serde_json::json!({"CurrentCampaignSlot": 0, "CampaignSlots": [{"TotalRaceCount": 1}]});
         assert_eq!(super::super::resolve(&root, slot), "/CampaignSlots/0/TotalRaceCount");
         root["CurrentCampaignSlot"] = 1.into();
         assert_eq!(root.pointer(&super::super::resolve(&root, slot)), None);
+    }
+
+    #[test]
+    fn pathway_resources_reach_their_other_places() {
+        let root = serde_json::json!({"exploration": {"player": {"resources": {"cash": 5}}}});
+        let i = super::super::all().iter().position(|s| s.name == "Pathway").unwrap() as u16;
+        let got = super::super::copies(i, &root, "/exploration/player/resources/cash");
+        assert_eq!(got, ["/progress/resources/cash", "/explorationSnapshot/player/resources/cash"]);
+    }
+
+    #[test]
+    fn a_pathway_member_is_kept_in_all_three_places() {
+        let i = super::super::all().iter().position(|s| s.name == "Pathway").unwrap() as u16;
+        let root = serde_json::json!({
+            "exploration": {"party": [{"entityId": "baron"}]},
+            "explorationSnapshot": {"party": [{"entityId": "natalya"}, {"entityId": "baron"}]},
+            "progress": {"characterProgress": [{"key": "omar", "value": {}}, {"key": "baron", "value": {}}]},
+        });
+        let copies = |field: &str| super::super::copies(i, &root, &format!("/exploration/party/0/{field}"));
+        assert_eq!(copies("xp"), ["/explorationSnapshot/party/1/xp", "/progress/characterProgress/1/value/xp"]);
+        assert_eq!(copies("hp"), ["/explorationSnapshot/party/1/hp"]);
+        assert!(copies("entityId").is_empty());
     }
 
     #[test]

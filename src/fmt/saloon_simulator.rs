@@ -1,7 +1,8 @@
 //! Saloon Simulator, an Unreal Engine 5.4 save. The game keeps each of its parts as one row of
 //! bytes, and the row holds properties again: the wallet in `PlayerData`, the bar's bottles in
 //! `BarmanAssistData`, the kitchen's spices in `CookingAssistData`, and in `StorageData` how much
-//! the storage room takes and what was bought for the saloon.
+//! the storage room takes and what was bought for the saloon. The last two lists stand again in the
+//! data of the `BPC_Storage` component, and both places are written.
 
 use super::fields::{Builder, Checksum, Kind};
 use super::ue5_tags::{find, map, one, part, row, tags};
@@ -13,6 +14,9 @@ pub const KIND: &str = "Saloon Simulator save";
 
 const CLASS: &[u8] = b"SaloonSimulator.SaloonSaveGame\0";
 const FIRST: &[u8] = b"\x0b\0\0\0PlayerData\0\x0f\0\0\0StructProperty\0";
+
+/// The name the storage component's data is kept under.
+const STORE: &[u8] = b"BPC_Storage.BPC_Storage_C\0";
 
 const MONEY: &[u8] = b"\x06\0\0\0Money\0\x0e\0\0\0Int64Property\0";
 
@@ -60,11 +64,16 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let places = [("CookingAssistData", "SpicesSubcount", "Spices"), ("StorageData", "ItemStorageCapacity", "Storage room"), ("StorageData", "BoughtItems", "Bought for the saloon")];
     let mut seen = HashSet::new();
+    let again = memchr::memmem::find(d, STORE).and_then(|at| part(d, at + STORE.len(), "Data")).unwrap_or_default();
     for (name, list, group) in places {
+        let copies = if name == "StorageData" { map(d, &again, list) } else { vec![] };
         for (id, at) in part(d, root, name).map(|p| map(d, &p, list)).unwrap_or_default() {
             let shown = spoken(&id);
             if seen.insert((group, shown.clone())) {
                 b.field(&[group, &shown], at, Kind::I32);
+                if let Some((_, copy)) = copies.iter().find(|c| c.0 == id && d.get(c.1..c.1 + 4) == d.get(at..at + 4)) {
+                    b.mirror(&[group, &shown], *copy);
+                }
             }
         }
     }
@@ -109,5 +118,13 @@ mod tests {
         let new = t.to_bytes().unwrap();
         assert_eq!(*parse(&new).unwrap().view, *t.view);
         assert!(parse(&d[..d.len() / 4]).is_err());
+        // The storage component's own list gets the same number.
+        let again = [s("/Game/Blueprints/Components/BPC_Storage.BPC_Storage_C"), row("Data", &[list("BoughtItems", "IntProperty", &[("BP_Vase", 2i32.to_le_bytes())])])].concat();
+        let d = [d, again].concat();
+        let mut t = parse(&d).unwrap();
+        t.set("/Bought for the saloon/Vase", json!(7)).unwrap();
+        let out = t.to_bytes().unwrap();
+        let key = [s("BP_Vase"), 7i32.to_le_bytes().to_vec()].concat();
+        assert_eq!(memchr::memmem::find_iter(&out, &key).count(), 2);
     }
 }

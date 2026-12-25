@@ -71,6 +71,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         ] {
             b.ranged(&["Characters", who, label], at + off, Kind::U32, 0, hi);
         }
+        // The record holds the two maximums a second time, after the experience.
+        b.mirror(&["Characters", who, "Max HP"], at + 0x64);
+        b.mirror(&["Characters", who, "Max TP"], at + 0x68);
         // The save list's copy of the four in the party: number, level, HP, max HP, TP, max TP.
         if let Some(head) = (0..4).map(|i| 0x144 + i * 0x38).find(|&h| le32(d, h) as usize == n) {
             for (label, off) in [("Level", 4), ("HP", 8), ("Max HP", 12), ("TP", 16), ("Max TP", 20)] {
@@ -107,6 +110,10 @@ mod tests {
                 assert_eq!((le32(&out, head + 4), le32(&out, head + 8)), (99, 1234));
             }
             let party = sections(&out).unwrap().into_iter().find(|s| s.0 == "PARTY_DATA").unwrap().1;
+            doc.set("/Characters/Yuri/Max HP", 4321.into()).unwrap();
+            let twice = doc.to_bytes().unwrap();
+            let yuri = sections(&twice).unwrap().into_iter().find(|s| s.0 == "PC_STATUS1").unwrap().1;
+            assert_eq!((le32(&twice, yuri + 0x54), le32(&twice, yuri + 0x64)), (4321, 4321));
             assert_eq!(u32::from_le_bytes(out[party + 0x38 + 4..party + 0x3c + 4].try_into().unwrap()), 12);
             assert_eq!(again.view.pointer("/Items/Apple Gel"), Some(&serde_json::Value::from(12)));
             assert_eq!(again.view.pointer("/Synthesis materials/Aphid"), Some(&serde_json::Value::from(0)));

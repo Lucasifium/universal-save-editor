@@ -1,6 +1,7 @@
 //! Samson: A Tyndalston Story `SaveGame.sav`: an Unreal save whose stash is a packed list of owners
 //! (Samson first) and whose world state is a packed run of named values. The load menu shows its
-//! own copies of the money and the debt, kept beside them.
+//! own copies of the money and the debt, kept beside them. The world state also has a table of
+//! names and numbers that repeats how much money, skill points and painkillers Samson has.
 
 use super::fields::{Builder, Checksum, Kind};
 use super::uprops::{get, props, text, u32_at, Prop};
@@ -60,6 +61,40 @@ fn world(d: &[u8], places: &Prop, name: &str, next: &str) -> Option<usize> {
     (body.get(at + 4..at + 4 + after.len())? == after).then_some(places.at + at)
 }
 
+/// The entry of the world state's table that ends at `end`: where it starts.
+fn entry_before(d: &[u8], end: usize) -> Option<usize> {
+    (2..=200usize).find_map(|n| {
+        let at = end.checked_sub(8 + n)?;
+        if u32_at(d, at)? != n {
+            return None;
+        }
+        let (name, value) = text(d, at)?;
+        (value + 4 == end && !name.contains(char::is_control)).then_some(at)
+    })
+}
+
+/// The world state's table of what Samson has (a count, then that many names, each with a
+/// number): where each number is. Found from its `Money` entry, and taken only when the count
+/// in front agrees.
+fn table(d: &[u8], places: &Prop) -> Option<Vec<(String, usize)>> {
+    let key = b"\x06\0\0\0Money\0";
+    let body = d.get(places.at..places.end)?;
+    memchr::memmem::find_iter(body, key).find_map(|hit| {
+        let mut at = places.at + hit;
+        while let Some(before) = entry_before(d, at).filter(|a| *a >= places.at + 4) {
+            at = before;
+        }
+        let n = u32_at(d, at.checked_sub(4)?)?;
+        let mut out = vec![];
+        for _ in 0..n {
+            let (name, value) = text(d, at).filter(|x| x.1 + 4 <= places.end)?;
+            out.push((name, value));
+            at = value + 4;
+        }
+        out.iter().any(|e| e.0 == "Money" && e.1 == places.at + hit + key.len()).then_some(out)
+    })
+}
+
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
         return Err("not a Samson save".into());
@@ -101,6 +136,13 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
         }
     }
     if let Some(places) = get(&top, "Places") {
+        let also = table(d, places).unwrap_or_default();
+        for (label, id) in [("Money", "Money"), ("Skill points", "SP"), ("Painkillers", "Painkillers")] {
+            let now = count(id).and_then(|at| u32_at(d, at));
+            if let Some(&(_, copy)) = also.iter().find(|e| e.0 == id && now.is_some() && u32_at(d, e.1) == now) {
+                b.mirror(&["Samson", label], copy);
+            }
+        }
         // Paying the last of the debt is part of the story, so it can't be brought to nothing.
         let debt = world(d, places, "CurrentDebt", "Interest");
         let owed = debt.and_then(|at| super::fields::read(d, at, Kind::F32, false)?.as_f64());
@@ -180,6 +222,11 @@ mod tests {
         }
         let stash = [(stash.len() as u32).to_le_bytes().to_vec(), stash].concat();
         let mut world = vec![9; 12];
+        world.extend(2u32.to_le_bytes());
+        for (name, n) in [("SP", 2i32), ("Money", 700)] {
+            words(&mut world, name);
+            world.extend(n.to_le_bytes());
+        }
         for (name, n) in [("StartingDebt", 1000f32), ("CurrentDebt", 400.5), ("Interest", 0.1)] {
             words(&mut world, name);
             world.extend(n.to_le_bytes());
@@ -218,6 +265,20 @@ mod tests {
         for (name, want) in [("Cash", 5000f32), ("CurrentDebt", 10.0)] {
             let at = get(&menu, name).unwrap().at;
             assert_eq!(out[at..at + 4], want.to_le_bytes(), "{name}");
+        }
+    }
+
+    #[test]
+    fn the_world_states_table_follows() {
+        let mut t = parse(&synthetic()).unwrap();
+        t.set("/Samson/Money", Value::from(5000)).unwrap();
+        t.set("/Samson/Skill points", Value::from(9)).unwrap();
+        let out = t.to_bytes().unwrap();
+        for (name, want) in [("Money", 5000i32), ("SP", 9)] {
+            let mut key = vec![];
+            words(&mut key, name);
+            key.extend(want.to_le_bytes());
+            assert!(super::super::find_bytes(&out, &key).is_some(), "{name}");
         }
     }
 

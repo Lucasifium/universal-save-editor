@@ -211,6 +211,33 @@ fn wario2_check(d: &[u8], copy: usize) -> [u8; 2] {
     byte_sum(d, at, at + wario2_sum(copy).1).to_be_bytes()
 }
 
+/// Writes the edited one of Wario Land II's copies, and every copy that was the same as it: the
+/// game keeps the newest state more than once.
+fn wario2_copies(d: &mut Vec<u8>, was: &[u8]) {
+    let Some(&(_, at)) = slots("wl2", was).first() else { return };
+    let (from, to) = (0x400 + at, 0x600 + at);
+    if d[from..to] == was[from..to] {
+        return;
+    }
+    seal(d, "wl2", &[at]);
+    let layout = |copy: usize| wario2_sum(copy).1;
+    for copy in (0..6).filter(|&c| c * 0x200 != at && layout(c) == layout(at / 0x200)) {
+        let other = 0x400 + copy * 0x200;
+        if was.get(other..other + 0x200) == Some(&was[from..to]) {
+            d.copy_within(from..to, other);
+            seal(d, "wl2", &[copy * 0x200]);
+        }
+    }
+}
+
+/// Wario Land 3 keeps its block of values a second time 0x800 bytes on.
+fn wario3_copy(d: &mut Vec<u8>, was: &[u8]) {
+    seal_all(d);
+    if was.get(0xB80..0xC00) == Some(&was[0x380..0x400]) {
+        d.copy_within(0x380..0x400, 0xB80);
+    }
+}
+
 /// The newest of the copies (one every 4096 bytes) a Sonic Advance game writes in turn.
 fn newest(d: &[u8], magic: &[u8], copies: usize) -> Option<usize> {
     if !(0x10000..=0x20000).contains(&d.len()) {
@@ -455,7 +482,8 @@ fn read_save(d: &[u8], outer: Option<(&[u8], super::fields::Wrap)>) -> Option<Tr
         "kirby" if slots[0].1 % 0x4C == 0 => Checksum::Touched(|d, at| seal_slots(d, "kirby", at, 0, 0x4C)),
         "kirby" => Checksum::Touched(|d, at| seal_slots(d, "kirby", at, 0x12, 0x4C)),
         "wl1" => Checksum::Touched(|d, at| seal_slots(d, "wl1", at, 0, 0x40)),
-        "wl2" => Checksum::Touched(|d, at| seal_slots(d, "wl2", at, 0, 0x200)),
+        "wl2" => Checksum::Against(wario2_copies),
+        "wl3" => Checksum::Against(wario3_copy),
         "re0" => Checksum::Touched(|d, at| {
             // Someone whose item in hand was swapped holds nothing.
             let first = self::slots("re0", d).first().map_or(0, |s| s.1.wrapping_add(0x114B8));
@@ -893,6 +921,35 @@ mod tests {
         for (p, new) in want {
             assert_eq!(back.view.pointer(p), Some(&new), "{what} all, {p}");
         }
+    }
+
+    #[test]
+    fn wario_land_2_and_3_write_their_other_copies_too() {
+        let mut d = sample("wl2");
+        d.copy_within(0x600..0x800, 0x800);
+        let at = wario2_sum(2).0;
+        let sum = wario2_check(&d, 2);
+        put(&mut d, at, &sum);
+        let out = changed(&d, "/Status/Stage coins/Value");
+        assert_ne!(&out[0x600..0x800], &d[0x600..0x800]);
+        assert_eq!(&out[0x800..0xA00], &out[0x600..0x800]);
+        // A copy that was different stays as it was.
+        assert_eq!(&out[0xC00..0xE00], &d[0xC00..0xE00]);
+        assert!(has(&out, at, &wario2_check(&out, 2)));
+
+        let mut d = sample("wl3");
+        d.copy_within(0x380..0x400, 0xB80);
+        let out = changed(&d, "/Status/Coins/Value");
+        assert_ne!(&out[0x380..0x400], &d[0x380..0x400]);
+        assert_eq!(&out[0xB80..0xC00], &out[0x380..0x400]);
+    }
+
+    /// The save with one amount raised.
+    fn changed(d: &[u8], path: &str) -> Vec<u8> {
+        let mut doc = parse(d).unwrap();
+        let now = doc.view.pointer(path).and_then(serde_json::Value::as_i64).unwrap();
+        doc.set(path, (now + 10).into()).unwrap();
+        doc.to_bytes().unwrap()
     }
 
     #[test]

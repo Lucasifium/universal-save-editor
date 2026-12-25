@@ -1,6 +1,7 @@
 //! The Legend of Zelda: Twilight Princess (GameCube) `.gci` saves: three slots of 0xa94 bytes from
 //! 0x4048, each ending in a 64-bit sum (the sum of the bytes and the sum of their complements).
-//! A slot is in use when the first byte of its name is not zero.
+//! A slot is in use when the first byte of its name is not zero. The three sit in a card block
+//! of 0x2000 bytes that ends in a sum of its own and is followed by a second copy of itself.
 //!
 //! Layout after RyudoSynbios/game-tools-collection (MIT; see THIRD_PARTY_NOTICES.md).
 
@@ -67,6 +68,7 @@ fn fix(d: &mut Vec<u8>, touched: &[usize]) {
     if d.len() != SIZE {
         return;
     }
+    let mut changed = Vec::new();
     for k in 0..3 {
         let (lo, hi) = (FROM + k * SLOT, TO + k * SLOT);
         if !touched.iter().any(|&t| t >= lo && t < hi) {
@@ -79,6 +81,10 @@ fn fix(d: &mut Vec<u8>, touched: &[usize]) {
         }
         let v = sum(d, k);
         d[hi..hi + 8].copy_from_slice(&v);
+        changed.push(lo..hi + 8);
+    }
+    if !changed.is_empty() {
+        super::windwaker::seal_block(d, FROM - 8, &changed);
     }
 }
 
@@ -93,6 +99,9 @@ mod tests {
         d[0x405c + SLOT] = 0xff;
         let v = sum(&d, 1);
         d[TO + SLOT..TO + SLOT + 8].copy_from_slice(&v);
+        // An empty block with its copy: seal both.
+        super::super::windwaker::seal_block(&mut d, FROM - 8, &[]);
+        d.copy_within(FROM - 8..FROM - 8 + 0x2000, FROM - 8 + 0x2000);
         d
     }
 
@@ -110,6 +119,8 @@ mod tests {
         assert_eq!(out[0x405c + SLOT], 0x29);
         assert_eq!(out[0x411a + SLOT] & 2, 2);
         assert!(good(&out, 1));
+        assert_eq!(out[0x4040..0x6040], out[0x6040..0x8040]);
+        assert_ne!(out[0x603c..0x6040], d[0x603c..0x6040]);
     }
 
     #[test]

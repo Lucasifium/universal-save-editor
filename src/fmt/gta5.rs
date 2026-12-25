@@ -639,8 +639,14 @@ pub fn parse(p: &[u8]) -> Option<TreeDoc> {
             ("Special ability (%)", ph("SPEC_AB_UNLOCK"), 5, Kind::I32, 100),
             ("Wanted level", ph("LAST_KNOWN_WANTED"), 5, Kind::I32, 5),
         ] {
-            for (who, at) in WHO.iter().zip(s.trio(ped, name, value).into_iter().flatten()) {
+            for (c, (who, at)) in WHO.iter().zip(s.trio(ped, name, value).into_iter().flatten()).enumerate() {
                 b.ranged(&["Characters", who, label], at, kind, 0, top);
+                // The statistics keep the special ability again.
+                if label == "Special ability (%)" {
+                    if let Some(copy) = stat(c, "SPECIAL_ABILITY_UNLOCKED") {
+                        b.mirror(&["Characters", who, label], copy);
+                    }
+                }
             }
         }
         if let Some(at) = s.value(ped, ph("PP_CURRENT_PED"), 5) {
@@ -672,6 +678,12 @@ pub fn parse(p: &[u8]) -> Option<TreeDoc> {
         b.ranged(&["Collectibles", "Stunt jumps", "Found"], at, Kind::I32, 0, STUNTS);
         // The completion shown below is worked out from it.
         b.moves(&["Collectibles", "Stunt jumps", "Found"]);
+        // Two statistics hold the same count. One that differs counts something else, and stays.
+        for name in ["USJS_COMPLETED", "USJS_FOUND"] {
+            if let Some(&copy) = s.ints.get(&name_hash(name)).filter(|copy| s.int(**copy) == s.int(at)) {
+                b.mirror(&["Collectibles", "Stunt jumps", "Found"], copy);
+            }
+        }
         b.info(&["Collectibles", "Stunt jumps", "Total"], STUNTS);
     }
     if let Some(goals) = checklist(&s) {

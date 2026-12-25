@@ -1538,7 +1538,9 @@ impl Backend for GvasBackend {
             let new = i32::try_from(old + delta).map_err(|_| "property too large")?;
             p.add(off, off + 4, new.to_le_bytes().to_vec());
         }
-        p.apply(&self.raw)
+        let out = p.apply(&self.raw)?;
+        // The Plucky Squire keeps what its header shows in the packed game state too.
+        if is_plucky(&self.raw) { super::plucky::follow(&self.raw, out) } else { Ok(out) }
     }
 
     fn normalize(&self, leaf: usize, v: Value) -> Value {
@@ -1622,6 +1624,11 @@ impl Backend for GvasBackend {
     fn clone_box(&self) -> Box<dyn Backend> {
         Box::new(self.clone())
     }
+}
+
+/// Is this a save of `plucky::KIND`? Its class name stands in the file's header.
+fn is_plucky(d: &[u8]) -> bool {
+    crate::fmt::find_bytes(&d[..d.len().min(8192)], b"GameSlotSave\0").is_some()
 }
 
 /// Values between checks of the budget and the Cancel button.
@@ -1710,6 +1717,12 @@ pub fn parse_slot(d: &[u8]) -> Result<TreeDoc, String> {
 /// The document of a file that was read to its end.
 fn document(mut p: P, props: Map<String, Value>, name: String, raw: Arc<Vec<u8>>, rule: Option<&'static add::Rule>, names: Option<&'static add::NameRule>) -> TreeDoc {
     let mut view = Value::Object(props);
+    // The packed state changes its length with the values in it, so no length is shown.
+    if name == super::plucky::KIND {
+        if let Some(data) = view.pointer_mut("/ActiveState/Data") {
+            *data = Value::String("<compressed Unreal data>".into());
+        }
+    }
     let mut enums: HashMap<String, Vec<String>> = HashMap::new();
     // A screen shows names as what they are; without one, the player may change them.
     if !p.names.is_empty() && crate::game_ui::detect(&name, &view).is_none() {

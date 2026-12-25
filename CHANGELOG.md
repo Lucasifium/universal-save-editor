@@ -8,6 +8,7 @@
 - Dead Rising 2 shows all three save slots.
 - Elden Ring's New Game+ cycle is shown but no longer edited.
 - OpenTTD saves from recent versions open with their screen again.
+- More edits now reach every copy the save keeps, so load screens and slot lists agree with the game: Kingdom Hearts, Chain of Memories, Mario Kart 64, Wario Land II and 3, Jagged Alliance 2, S.T.A.L.K.E.R., No Man's Sky, Pathway, Stardew Valley, Wartales, The Plucky Squire and about 30 more.
 
 ## 1.0.0
 

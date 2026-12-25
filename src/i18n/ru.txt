@@ -27469,23 +27469,14 @@ Chain reactor
 Flamethrower fuel
 = Топливо огнемёта
 
-The 1000_userprofile!<number>!.sav file of the profile folder. Campaign tokens and race counts; the token count is stored in three places, so change all three to the same value. Close the game before editing.
-= Файл 1000_userprofile!<number>!.sav в папке профиля. Жетоны кампании и количество гонок; количество жетонов хранится в трёх местах, поэтому измените все три на одно и то же значение. Перед редактированием закройте игру.
+The 1000_userprofile!<number>!.sav file of the profile folder. Campaign tokens, race count and race time; the copies kept for the profile and the campaign slot are written along with them. Close the game before editing.
+= Файл 1000_userprofile!<number>!.sav в папке профиля. Жетоны кампании, количество гонок и время гонок; копии в профиле и в слоте кампании записываются вместе с ними. Перед редактированием закройте игру.
 
 Tokens
 = Жетоны
 
 Races
 = Гонки
-
-Tokens (profile copy, keep equal)
-= Жетоны (копия в профиле, держите равными)
-
-Tokens (campaign slot copy, keep equal)
-= Жетоны (копия в слоте кампании, держите равными)
-
-Races (profile copy, keep equal)
-= Гонки (копия в профиле, держите равными)
 
 Total race time (seconds)
 = Общее время гонок (секунды)
@@ -27911,14 +27902,8 @@ Mr Stone's Peaks
 N. Oxide's Challenge
 = N. Oxide's Challenge
 
-N. Oxide's Challenge (percent)
-= N. Oxide's Challenge (percent)
-
 N. Oxide's Final Challenge
 = N. Oxide's Final Challenge
-
-N. Oxide's Final Challenge (percent)
-= N. Oxide's Final Challenge (percent)
 
 Nitro Court
 = Nitro Court
@@ -38856,8 +38841,8 @@ Game screen: apple gems, the four kinds of shards and the profile's counters
 Game screen: both heroes' levels, experience, health, energy and core stats, plus playtime, deaths and kills
 = Экран игры: уровни, опыт, здоровье, энергия и основные характеристики обоих героев, а также время игры, смерти и убийства
 
-Game screen: campaign tokens and race counts (each is stored in three places, all shown)
-= Экран игры: жетоны кампании и количество гонок (каждое хранится в трёх местах, все показываются)
+Game screen: campaign tokens and race counts
+= Экран игры: жетоны кампании и количество гонок
 
 Game screen: cash (in cents), data clusters, respect level and respect; the save's checksum (CRC-32) is rewritten
 = Экран игры: наличные (в центах), кластеры данных, уровень уважения и уважение; контрольная сумма сохранения (CRC-32) переписывается

@@ -43,6 +43,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         // Sora always has some of these (see `looks`); a character who hasn't joined has none.
         let sora = i64::from(i == 0);
         b.ranged(&["Party", n, "Level"], s + 4, Kind::U8, 1, 100);
+        // The level stands in the character's block a second time, as a 32-bit number.
+        if d[s + 0x38..s + 0x3c] == [d[s + 4], 0, 0, 0] {
+            b.mirror(&["Party", n, "Level"], s + 0x38);
+        }
         b.ranged(&["Party", n, "Experience"], s + 0x40, Kind::U32, 0, 999_999);
         b.ranged(&["Party", n, "HP"], s + 5, Kind::U8, sora, 255);
         b.ranged(&["Party", n, "Max HP"], s + 6, Kind::U8, 1, 255);
@@ -394,5 +398,17 @@ mod tests {
             doc.set(&format!("/Party/Sora/{value}"), 1.into()).unwrap();
         }
         assert!(looks(&doc.to_bytes().unwrap()));
+    }
+
+    #[test]
+    fn a_level_goes_to_both_places() {
+        let mut d = vec![0u8; SIZE];
+        d[0] = 4;
+        d[4..10].copy_from_slice(&[1, 30, 30, 5, 5, 3]);
+        d[0x38] = 1;
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Party/Sora/Level", 50.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((out[4], out[0x38]), (50, 50));
     }
 }

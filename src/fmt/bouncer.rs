@@ -1,6 +1,7 @@
 //! The Bouncer (PlayStation 2) saves: the game's save file holds 16 slots of 0x400 bytes. A used
 //! slot starts with the text "DRF/SQUARE" and ends its first 0x1e0 bytes with a CRC-32 kept at
-//! offset 0x2c (the four bytes of the CRC itself are left out of the sum). Offsets and names
+//! offset 0x2c (the four bytes of the CRC itself are left out of the sum). The same 0x1e0 bytes
+//! follow a second time in the slot, with a CRC of their own. Offsets and names
 //! follow the MIT-licensed save editor in RyudoSynbios/game-tools-collection (see
 //! THIRD_PARTY_NOTICES.md).
 
@@ -13,6 +14,8 @@ pub const KIND: &str = "The Bouncer (PlayStation 2) save";
 
 const SLOT: usize = 0x400;
 const SLOTS: usize = 16;
+/// Where the slot's second copy starts, which is also the length of each copy.
+const COPY: usize = 0x1e0;
 
 fn crc(slot: &[u8]) -> u32 {
     !super::crc32_msb(super::crc32_msb(!0, &slot[..0x2c]), &slot[0x30..0x1e0])
@@ -120,14 +123,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Survival mode", &label, "KOs"], at + 2, Kind::U8, 0, 50);
         }
     }
-    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tx("Close the emulator first. The save file holds 16 slots; only the used ones are listed. The game ranks each fighter from the Bouncer Points spent on stats and skills, so the rank and the points spent are written again when you change a stat or a skill; each changed slot's checksum is written again too.")))
+    Ok(b.finish(KIND, Checksum::Against(fix)).with_note(crate::i18n::tx("Close the emulator first. The save file holds 16 slots; only the used ones are listed. The game ranks each fighter from the Bouncer Points spent on stats and skills, so the rank and the points spent are written again when you change a stat or a skill; each changed slot's checksum is written again too.")))
 }
 
 const STAT_COST: [[u32; 7]; 3] = [[200, 300, 400, 500, 700, 1000, 1500], [160, 240, 320, 400, 560, 800, 1200], [220, 330, 440, 550, 770, 1100, 1650]];
 const SKILL_COST: [[u32; 8]; 3] = [[400, 600, 1000, 1200, 1600, 2000, 2800, 0], [960, 1000, 1200, 1500, 1800, 2400, 3500, 0], [320, 400, 550, 750, 1000, 1200, 1500, 2500]];
 const RANK_FROM: [u32; 8] = [0, 1000, 2500, 4700, 7400, 11100, 16100, 23400];
 
-fn fix(d: &mut Vec<u8>, touched: &[usize]) {
+fn fix(d: &mut Vec<u8>, before: &[u8]) {
+    // Every byte the edits changed, so that a value wider than one byte is followed whole.
+    let touched: Vec<usize> = (0..d.len().min(before.len())).filter(|i| d[*i] != before[*i]).collect();
+    let touched = &touched[..];
     let mut slots: Vec<usize> = touched.iter().map(|t| t / SLOT).filter(|s| *s < SLOTS).collect();
     slots.sort_unstable();
     slots.dedup();
@@ -136,6 +142,7 @@ fn fix(d: &mut Vec<u8>, touched: &[usize]) {
         if !active(&d[o..o + SLOT]) {
             continue;
         }
+        let mut changed: Vec<usize> = touched.iter().filter(|t| **t >= o && **t < o + COPY).map(|t| t - o).collect();
         for c in 0..3 {
             let hit = touched.iter().any(|t| *t >= o && *t < o + SLOT && matches!(*t - o, x if x == 0x120 + c * 2 || x == 0x121 + c * 2 || x == 0x126 + c * 2));
             if !hit {
@@ -155,9 +162,19 @@ fn fix(d: &mut Vec<u8>, touched: &[usize]) {
             let rank = RANK_FROM.iter().rposition(|m| points >= *m).unwrap_or(0) as u8;
             d[o + 0x121 + c * 2] = (e & 15) | rank << 4;
             d[o + 0x14c + c * 8..o + 0x150 + c * 8].copy_from_slice(&points.to_le_bytes());
+            changed.push(0x121 + c * 2);
+            changed.extend(0x14c + c * 8..0x150 + c * 8);
         }
         let c = crc(&d[o..o + SLOT]);
         d[o + 0x2c..o + 0x30].copy_from_slice(&c.to_le_bytes());
+        // The second copy gets the same bytes, when the slot has one.
+        if valid(&d[o + COPY..o + SLOT]) {
+            for at in changed {
+                d[o + COPY + at] = d[o + at];
+            }
+            let c = crc(&d[o + COPY..o + SLOT]);
+            d[o + COPY + 0x2c..o + COPY + 0x30].copy_from_slice(&c.to_le_bytes());
+        }
     }
 }
 
@@ -172,6 +189,18 @@ mod tests {
         let c = crc(&d[..SLOT]);
         d[0x2c..0x30].copy_from_slice(&c.to_le_bytes());
         d
+    }
+
+    #[test]
+    fn writes_the_second_copy() {
+        let mut d = sample();
+        d.copy_within(..COPY, COPY);
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Progress/Slot 1/Clear count", serde_json::json!(5)).unwrap();
+        doc.set("/Sion Barzahd/Slot 1/Life Up", serde_json::json!(3)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[..COPY], out[COPY..2 * COPY]);
+        assert!(valid(&out[COPY..SLOT]));
     }
 
     #[test]

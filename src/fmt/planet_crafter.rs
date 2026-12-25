@@ -91,6 +91,8 @@ struct Line {
 struct PcBackend {
     raw: Vec<u8>,
     leaves: Vec<Leaf>,
+    /// A second place that keeps the number of the leaf, written with it.
+    copies: HashMap<usize, (usize, usize)>,
     /// Where new object records go (the start of the objects section).
     objects_at: usize,
     /// The backpack's `woIds` value (between the quotes).
@@ -150,7 +152,13 @@ impl Backend for PcBackend {
         let mut plans: Vec<(&str, bool)> = vec![];
         for (id, v) in changes {
             match &self.leaves[*id] {
-                Leaf::Scalar { start, end, orig } => p.add(*start, *end, value_to_text(orig, v).into_bytes()),
+                Leaf::Scalar { start, end, orig } => {
+                    let text = value_to_text(orig, v).into_bytes();
+                    if let Some(&(s, e)) = self.copies.get(id) {
+                        p.add(s, e, text.clone());
+                    }
+                    p.add(*start, *end, text);
+                }
                 Leaf::Material { gid } => mats.push((gid, v.as_u64().ok_or("not a whole number")? as usize)),
                 Leaf::Blueprint { gid } => plans.push((gid, v.as_bool().ok_or("true or false")?)),
             }
@@ -473,8 +481,16 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     root.insert("Backpack".into(), Value::Object(bp));
 
     // Stats.
+    let mut copies = HashMap::new();
     if let Some((start, _, rec)) = records(text, secs[5]).first().copied() {
         num_key(&mut root, &["Stats", "Objects crafted"], &mut leaves, &mut editable, start, rec, "craftedObjects");
+        // Some versions keep the count in the player record as well.
+        let player = records(text, secs[2]).first().and_then(|&(at, _, rec)| value_span(at, rec, "totalCraftedObjects"));
+        if let (Some(&leaf), Some((s, e))) = (editable.get("/Stats/Objects crafted"), player) {
+            if matches!(&leaves[leaf], Leaf::Scalar { orig, .. } if *orig == text[s..e]) {
+                copies.insert(leaf, (s, e));
+            }
+        }
     }
 
     // Game settings.
@@ -504,7 +520,7 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
         }
     }
 
-    let backend = PcBackend { raw: text.as_bytes().to_vec(), leaves, objects_at, woids, unknown: pack.len().saturating_sub(known), pack, gid_of, lines, records: objs.iter().map(|(s, e, rec)| (*s, s + rec.len(), *e)).collect(), used_ids, unlocked };
+    let backend = PcBackend { raw: text.as_bytes().to_vec(), leaves, copies, objects_at, woids, unknown: pack.len().saturating_sub(known), pack, gid_of, lines, records: objs.iter().map(|(s, e, rec)| (*s, s + rec.len(), *e)).collect(), used_ids, unlocked };
     let doc = TreeDoc::new(Value::Object(root), editable, KIND, Box::new(backend));
     Ok(doc.with_note(
         tx("Terra tokens, terraformation levels, your gauges, the game settings, your blueprints and the items in your backpack. \
@@ -620,6 +636,15 @@ mod tests {
         doc.set(&child("/Blueprints", name("Fence")), Value::Bool(true)).unwrap();
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
         assert_eq!(out, t.replace("A,Pod4x,Jetpack2,C", "A,Jetpack2,C,Fence"));
+    }
+
+    #[test]
+    fn crafted_objects_are_written_to_the_player_record_too() {
+        let t = S.replace("\"inventoryId\":1,", "\"inventoryId\":1,\"totalCraftedObjects\":12,");
+        let mut doc = parse(&t).unwrap();
+        doc.set("/Stats/Objects crafted", Value::from(300)).unwrap();
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        assert!(out.contains("\"craftedObjects\":300,") && out.contains("\"totalCraftedObjects\":300,"));
     }
 
     #[test]

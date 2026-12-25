@@ -324,6 +324,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(&buf);
     b.info(&["Info", "Save title"], title(d));
     b.ranged(&["General", "Gold"], 0x58c, Kind::U32, 0, 999_999_999);
+    // The save-select screen shows the gold from a copy in the header.
+    b.mirror(&["General", "Gold"], 0x3b);
     let items: Vec<(String, u64)> = std::iter::once(("-".to_string(), 0u64)).chain(ITEMS.iter().map(|(i, n)| (n.to_string(), *i as u64))).collect();
     let els: Vec<(String, u64)> = std::iter::once(("-".to_string(), 0u64)).chain(ELEMENTS.iter().map(|(i, n)| (n.to_string(), *i as u64))).collect();
     for c in 0..44 {
@@ -415,5 +417,6 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert!(looks(&out));
         assert_eq!(parse(&out).unwrap().view["General"]["Gold"], 101);
+        assert_eq!(out[0x3b..0x3f], 101u32.to_le_bytes());
     }
 }

@@ -57,7 +57,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    let mut doc = b.finish(KIND, Checksum::Custom(fix));
+    let mut doc = b.finish(KIND, Checksum::Against(fix));
     doc.rule(std::sync::Arc::new(Relics));
     Ok(doc.with_note(crate::i18n::tx("Close the emulator first. Giving a Gold or Platinum relic also gives the lower relics, as the game expects.")))
 }
@@ -80,12 +80,22 @@ impl Rules for Relics {
     }
 }
 
-fn fix(d: &mut Vec<u8>) {
-    if d.len() < 0x1780 {
+/// Each N. Oxide challenge has a second bit for the completion percentage: (challenge, its copy),
+/// each as (place in the slot, bit).
+const PERCENT: [[(usize, u32); 2]; 2] = [[(0x110, 2), (0x112, 3)], [(0x110, 3), (0x112, 4)]];
+
+fn fix(d: &mut Vec<u8>, was: &[u8]) {
+    if d.len() < 0x1780 || was.len() != d.len() {
         return;
     }
     for slot in 0..4 {
         let s = 0x50 * slot;
+        for [(at, bit), (copy, copy_bit)] in PERCENT {
+            let on = d[s + at] >> bit & 1;
+            if on != was[s + at] >> bit & 1 {
+                d[s + copy] = d[s + copy] & !(1 << copy_bit) | on << copy_bit;
+            }
+        }
         for (_, _, list) in EVENTS {
             let get = |d: &Vec<u8>, i: usize| d[s + list[i].0] >> list[i].1 & 1 == 1;
             if list.len() == 5 && list[1].2 == "Sapphire Relic" {
@@ -136,12 +146,27 @@ const EVENTS: &[(&str, &str, &[(usize, u32, &str)])] = &[
     ("Gem Stone Valley", "Slide Coliseum", &[(0x108, 6, "Sapphire Relic"), (0x10b, 0, "Gold Relic"), (0x10d, 2, "Platinum Relic")]),
     ("Gem Stone Valley", "Turbo Track", &[(0x108, 7, "Sapphire Relic"), (0x10b, 1, "Gold Relic"), (0x10d, 3, "Platinum Relic")]),
     ("Gem Stone Valley", "Gems", &[(0x111, 2, "Red Gem"), (0x111, 3, "Green Gem"), (0x111, 4, "Cyan Gem"), (0x111, 5, "Yellow Gem"), (0x111, 6, "Magenta Gem")]),
-    ("Gem Stone Valley", "Boss Challenges", &[(0x110, 2, "N. Oxide's Challenge"), (0x112, 3, "N. Oxide's Challenge (percent)"), (0x110, 3, "N. Oxide's Final Challenge"), (0x112, 4, "N. Oxide's Final Challenge (percent)")]),
+    ("Gem Stone Valley", "Boss Challenges", &[(0x110, 2, "N. Oxide's Challenge"), (0x110, 3, "N. Oxide's Final Challenge")]),
 ];
 
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn an_oxide_challenge_takes_its_percent_bit_along() {
+        let mut was = vec![0u8; 0x2000];
+        // The second slot has its percent bit set on its own: an untouched challenge leaves it.
+        was[0x50 + 0x112] = 1 << 3;
+        let mut d = was.clone();
+        d[0x110] |= 1 << 2;
+        fix(&mut d, &was);
+        assert_eq!((d[0x112], d[0x50 + 0x112]), (1 << 3, 1 << 3));
+        let ticked = d.clone();
+        d[0x110] = 0;
+        fix(&mut d, &ticked);
+        assert_eq!(d[0x112], 0);
+    }
 
     #[test]
     fn relics_go_together() {

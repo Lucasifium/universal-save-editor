@@ -237,6 +237,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             f!("Max HP", 0x38, Kind::U16, 1, 9999);
             f!("Max MP", 0x3A, Kind::U16, 0, 999);
             f!("Experience", 0x3C, Kind::U32, 0, 99_999_999);
+            // The load menu shows the party leader's level, HP and MP from a copy of its own.
+            if d[r] == d[s + 0x4F8] && d[r] == d[s + 0x05] {
+                for (k, at) in [("Level", 0x04), ("HP", 0x18), ("Max HP", 0x1A), ("MP", 0x1C), ("Max MP", 0x1E)] {
+                    b.mirror(&p(k).iter().map(String::as_str).collect::<Vec<_>>(), s + at);
+                }
+            }
             let limits = LIMITS.get(id).into_iter().flatten().enumerate();
             for (n, limit) in limits.flat_map(|(level, l)| l.iter().enumerate().map(move |(i, n)| (3 * level + i, n))) {
                 b.tick(&[sl, "Party", who.as_str(), "Limit breaks", limit], r + 0x22, Kind::U16, n as u32);
@@ -332,6 +338,25 @@ mod tests {
         assert_eq!(out[s + MATERIA_AT..s + MATERIA_AT + 4], [0x31, 0xB8, 0x88, 0]);
         assert_eq!(out[s + INVENTORY..s + INVENTORY + 4], d[s + INVENTORY..s + INVENTORY + 4]);
         assert!(out[HEADER + SLOT..].iter().all(|&b| b == 0), "empty slots stay untouched");
+    }
+
+    #[test]
+    fn the_leaders_numbers_reach_the_load_menu() {
+        let mut d = vec![0u8; 0x2000];
+        d[..2].copy_from_slice(b"SC");
+        d[4..10].copy_from_slice(&[0x82, 0x65, 0x82, 0x65, 0x82, 0x56]);
+        let s = PS_SLOT;
+        d[s + INVENTORY..s + INVENTORY + 640].fill(0xFF);
+        (0..9).for_each(|c| d[s + 0x54 + c * RECORD] = c as u8);
+        // Barret leads.
+        (d[s + 0x05], d[s + 0x4F8]) = (1, 1);
+        fix_checksums(&mut d);
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Slot 1/Party/Barret/Level", 42.into()).unwrap();
+        doc.set("/Slot 1/Party/Barret/Max HP", 5000.into()).unwrap();
+        doc.set("/Slot 1/Party/Cloud/Level", 7.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((out[s + 0x04], &out[s + 0x1A..s + 0x1C]), (42, &5000u16.to_le_bytes()[..]));
     }
 
     #[test]

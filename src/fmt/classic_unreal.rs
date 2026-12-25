@@ -8,7 +8,7 @@
 
 use crate::i18n::tx;
 use super::fields::{Builder, Checksum, Kind};
-use super::unreal_package::{get, u32_at, Pkg, Prop, COMMANDO, MAGIC};
+use super::unreal_package::{cidx, get, u32_at, Pkg, Prop, COMMANDO, MAGIC};
 use crate::tree::TreeDoc;
 use std::io::Read;
 use std::ops::RangeInclusive;
@@ -377,6 +377,17 @@ fn number<'p>(props: &'p [Prop], name: &str) -> Option<(&'p Prop, Kind)> {
     }
 }
 
+/// The Chamber of Secrets player keeps each status item's count a second time, in the
+/// `StatusSave` list: the classes of the group and the item, then the limit, the count and the
+/// most, 16 bytes in all.
+fn status_save(pkg: &Pkg, player: &[Prop], item: &str) -> Option<usize> {
+    player.iter().filter(|p| p.name == "StatusSave" && p.ty == 10 && p.size == 16).find_map(|p| {
+        let (_, q) = cidx(pkg.d, p.at)?;
+        let (class, q) = cidx(pkg.d, q)?;
+        (q + 12 == p.at + p.size && pkg.object_name(class) == item).then_some(q + 4)
+    })
+}
+
 fn show(b: &mut Builder, d: &[u8], path: &[&str], props: &[Prop], name: &str, low: i64, most: Most) {
     let Some((p, kind)) = number(props, name) else { return };
     let most = match most {
@@ -423,9 +434,12 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
             found[at] = Some(props);
         }
     }
-    for ((group, label, _, name, most), props) in game.carried.iter().zip(&found) {
+    for ((group, label, class, name, most), props) in game.carried.iter().zip(&found) {
         if let Some(props) = props {
             show(&mut b, d, &[group, label], props, name, 0, *most);
+            if let Some(at) = status_save(&pkg, &own, class) {
+                b.mirror(&[group, label], at);
+            }
         }
     }
     if unpacked.is_some() {
@@ -480,6 +494,43 @@ mod tests {
         assert_eq!((new.view.pointer("/Ammo/Eightball Gun").unwrap(), new.view.pointer("/Player/Health").unwrap()), (&48.into(), &200.into()));
         assert!(parse(&save(68, "Nali", "RocketCan", AMMO)).is_err());
         assert!(parse(&d[..d.len() - 5]).is_err());
+    }
+
+    #[test]
+    fn the_status_list_takes_the_count_too() {
+        // The player holds one entry of its own list: the two classes, then limit, count, most.
+        let names = ["None", "harry", "StatusSave", "StatusItemJellybeans", "nCount", "StatusSaveData"];
+        let mut d = MAGIC.to_le_bytes().to_vec();
+        d.extend(79u16.to_le_bytes());
+        d.resize(HEADER, 0);
+        for n in names {
+            d.push(n.len() as u8 + 1);
+            d.extend(n.bytes().chain([0, 0, 0, 0, 0]));
+        }
+        let imports = d.len();
+        for n in [1, 3] {
+            d.extend([0, 0, 0, 0, 0, 0, n]);
+        }
+        let objects = d.len();
+        d.extend([2, 0x5A, 5, 16, 0xC2, 0, 0xC2, 0]);
+        let copy = d.len() + 4;
+        for v in [0i32, 7, 0] {
+            d.extend(v.to_le_bytes());
+        }
+        d.push(0);
+        let items = d.len();
+        d.extend([4, 0x22, 7, 0, 0, 0, 0]);
+        let exports = d.len();
+        for (class, name, size, at) in [(0x81u8, 1, items - objects, objects), (0x82, 3, 7, items)] {
+            d.extend([class, 0, 0, 0, 0, 0, name, 0, 0, 0, 0, size as u8]);
+            d.extend([0x40 | (at & 0x3f) as u8, (at >> 6) as u8]);
+        }
+        for (i, v) in [names.len(), HEADER, 2, exports, 2, imports].into_iter().enumerate() {
+            d[12 + 4 * i..16 + 4 * i].copy_from_slice(&(v as u32).to_le_bytes());
+        }
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Player/Bertie Bott's Beans", 99.into()).unwrap();
+        assert_eq!(doc.to_bytes().unwrap()[copy..copy + 4], 99i32.to_le_bytes());
     }
 
     #[test]

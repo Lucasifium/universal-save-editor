@@ -161,9 +161,17 @@ impl<'a> Pkg<'a> {
 
     pub fn class(&self, e: &Export) -> &str {
         match e.class {
-            c if c < 0 => self.imports.get(c.unsigned_abs() as usize - 1).map_or("", String::as_str),
-            c if c > 0 => self.exports.get((c - 1) as usize).map_or("", |x| x.name.as_str()),
-            _ => "Class",
+            0 => "Class",
+            c => self.object_name(c),
+        }
+    }
+
+    /// The name of the object a reference stands for: an import below 0, an export above.
+    pub fn object_name(&self, r: i32) -> &str {
+        match r {
+            r if r < 0 => self.imports.get(r.unsigned_abs() as usize - 1).map_or("", String::as_str),
+            r if r > 0 => self.exports.get((r - 1) as usize).map_or("", |x| x.name.as_str()),
+            _ => "",
         }
     }
 

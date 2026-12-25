@@ -159,6 +159,7 @@ pub mod mechanicus;
 pub mod jsondoc;
 pub mod plague;
 pub mod planet_crafter;
+pub mod plucky;
 pub mod suikoden;
 pub mod suikoden_items;
 pub mod prison;

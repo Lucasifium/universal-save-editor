@@ -1343,6 +1343,13 @@ fn zip_entry_close(archive: &[u8], name: &str, data: &[u8]) -> Result<Vec<u8>, S
             return rezip_after(Vec::new(), archive, &[(name, data), ("saveinfo.xml", &info)], false);
         }
     }
+    // Shadow Warrior 2: the load menu's `meta` keeps the character's level beside the save.
+    if name == "bin" && fmt::roadhog::looks(data) {
+        let meta = read("meta").zip(read(name)).and_then(|(meta, old)| fmt::roadhog::meta_with_level(&meta, &old, data));
+        if let Some(meta) = meta {
+            return rezip_after(Vec::new(), archive, &[(name, data), ("meta", &meta)], false);
+        }
+    }
     // Stellaris: the load menu reads the save's name from `meta`, which follows the game
     // state's own `name` line.
     if name == "gamestate" {

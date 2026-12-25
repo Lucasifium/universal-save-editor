@@ -24971,8 +24971,8 @@ Chain reactor
 Flamethrower fuel
 = Combustível do lança-chamas
 
-The 1000_userprofile!<number>!.sav file of the profile folder. Campaign tokens and race counts; the token count is stored in three places, so change all three to the same value. Close the game before editing.
-= O arquivo 1000_userprofile!<número>!.sav da pasta do perfil. Fichas da campanha e número de corridas; as fichas ficam guardadas em três lugares, então coloque o mesmo valor nos três. Feche o jogo antes de editar.
+The 1000_userprofile!<number>!.sav file of the profile folder. Campaign tokens, race count and race time; the copies kept for the profile and the campaign slot are written along with them. Close the game before editing.
+= O arquivo 1000_userprofile!<número>!.sav da pasta do perfil. Fichas da campanha, número de corridas e tempo de corrida; as cópias do perfil e do slot da campanha são gravadas junto. Feche o jogo antes de editar.
 
 Tokens
 = Fichas
@@ -27487,15 +27487,6 @@ Raises every material you already have (fruit, mushrooms, plants, fish, insects,
 Talus defeated
 = Talus derrotados
 
-Tokens (profile copy, keep equal)
-= Fichas (cópia do perfil, manter igual)
-
-Tokens (campaign slot copy, keep equal)
-= Fichas (cópia do slot da campanha, manter igual)
-
-Races (profile copy, keep equal)
-= Corridas (cópia do perfil, manter igual)
-
 Total race time (seconds)
 = Tempo total de corrida (segundos)
 
@@ -27917,14 +27908,8 @@ Mr Stone's Peaks
 N. Oxide's Challenge
 = N. Oxide's Challenge
 
-N. Oxide's Challenge (percent)
-= N. Oxide's Challenge (porcentagem)
-
 N. Oxide's Final Challenge
 = N. Oxide's Final Challenge
-
-N. Oxide's Final Challenge (percent)
-= N. Oxide's Final Challenge (porcentagem)
 
 Nitro Court
 = Nitro Court
@@ -38865,8 +38850,8 @@ Game screen: apple gems, the four kinds of shards and the profile's counters
 Game screen: both heroes' levels, experience, health, energy and core stats, plus playtime, deaths and kills
 = Tela do jogo: níveis, experiência, vida, energia e atributos básicos dos dois heróis, além de tempo de jogo, mortes e abates
 
-Game screen: campaign tokens and race counts (each is stored in three places, all shown)
-= Tela do jogo: campaign tokens e contagens de corridas (cada um é guardado em três lugares, todos mostrados)
+Game screen: campaign tokens and race counts
+= Tela do jogo: fichas da campanha e contagens de corridas
 
 Game screen: cash (in cents), data clusters, respect level and respect; the save's checksum (CRC-32) is rewritten
 = Tela do jogo: dinheiro (em centavos), data clusters, nível de respeito e respeito; o checksum (CRC-32) do save é regravado

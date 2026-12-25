@@ -4,7 +4,8 @@
 //!
 //! Layout after RyudoSynbios/game-tools-collection (MIT; see THIRD_PARTY_NOTICES.md).
 //! Each record is three little-endian bytes: the time in hundredths of a second in the low 20
-//! bits and the character in the next three; 0x927c0 means "no record".
+//! bits and the character in the next three; 0x927c0 means "no record". The eight bytes of the
+//! cups, sound mode and their check (0x180) stand again at 0x1f8, and both are written.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -47,12 +48,20 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let chars: Vec<(String, u64)> = CHARS.iter().enumerate().map(|(i, n)| (n.to_string(), i as u64)).collect();
     let mut b = Builder::new(d);
+    // Only a second block that matches the first is written along with it.
+    let twice = d[0x1f8..0x200] == d[0x180..0x188];
     let modes = [("Stereo".to_string(), 0), ("Headphones".to_string(), 1), ("Mono".to_string(), 3)];
     b.pick(&["Options", "Sound mode"], 0x184, Kind::U8, &modes);
+    if twice {
+        b.mirror(&["Options", "Sound mode"], 0x1fc);
+    }
     let medals = [("None".to_string(), 0), ("Bronze".to_string(), 1), ("Silver".to_string(), 2), ("Gold".to_string(), 3)];
     for (c, class) in CLASSES.iter().enumerate() {
         for (n, cup) in CUPS.iter().enumerate() {
             b.pick_bits(&["Grand Prix", class, cup], 0x180 + c, Kind::U8, n as u32 * 2, 2, &medals);
+            if twice {
+                b.mirror(&["Grand Prix", class, cup], 0x1f8 + c);
+            }
         }
     }
     let record = |b: &mut Builder, course: &str, place: &str, at: usize, mirror: Option<usize>| {
@@ -89,6 +98,10 @@ fn fix(d: &mut Vec<u8>) {
     }
     let g = gp_sum(d).to_be_bytes();
     d[0x186..0x188].copy_from_slice(&g);
+    // The second block's check, when its values are the ones just summed.
+    if d[0x1f8..0x1fe] == d[0x180..0x186] {
+        d[0x1fe..0x200].copy_from_slice(&g);
+    }
     for (from, at) in [(0x188, 0x1be), (0x1c0, 0x1f6)] {
         let v = best_sum(d, from).to_be_bytes();
         d[at..at + 2].copy_from_slice(&v);
@@ -110,6 +123,7 @@ mod tests {
         }
         fix(&mut d);
         assert!(looks(&d));
+        d.copy_within(0x180..0x188, 0x1f8);
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/Time Trials/Mario Raceway/1st place time", 5432.into()).unwrap();
@@ -122,6 +136,7 @@ mod tests {
         assert_eq!(out[s + 0x17], course_sum(&out, s));
         assert_eq!(&out[0x188 + 21..0x188 + 24], &out[s..s + 3]);
         assert_eq!(out[0x182] >> 4 & 3, 3);
+        assert_eq!(out[0x1f8..0x200], out[0x180..0x188]);
         assert!(looks(&out));
         assert_eq!(out[0x1be..0x1c0], best_sum(&out, 0x188).to_be_bytes());
         assert!(parse(&out).is_ok());

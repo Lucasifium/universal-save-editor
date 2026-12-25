@@ -2,7 +2,8 @@
 //! tree, `return ( { Key = value, … } );`, with `[ … ]` lists, `@"names"`, and constructors such as
 //! `::Vector( x, y, z )`. In the game's save folder each `.bin` is a zip holding the `meta` entry and
 //! this text as `bin`. Numbers, true/false and names are edited in place; the rest of the text is
-//! written back exactly as it was.
+//! written back exactly as it was. The `meta` entry repeats the character's level for the load
+//! menu, and follows it.
 
 use crate::tree::{child, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
@@ -276,6 +277,17 @@ impl P<'_> {
     }
 }
 
+/// `meta` with the level of the edited text `new` in its `character_level`, when the level was
+/// changed and `meta` held the old one (`old` is the text as it was).
+pub fn meta_with_level(meta: &[u8], old: &[u8], new: &[u8]) -> Option<Vec<u8>> {
+    let level = |d: &[u8]| parse(d).ok()?.view.pointer("/PlayerTemplate/Stats/Level")?.as_i64();
+    let (was, now) = (level(old)?, level(new)?);
+    let key = b"character_level=\"";
+    let from = crate::fmt::find_bytes(meta, key)? + key.len();
+    let to = from + meta[from..].iter().position(|&c| c == b'"')?;
+    (was != now && meta[from..to] == *was.to_string().as_bytes()).then(|| [&meta[..from], now.to_string().as_bytes(), &meta[to..]].concat())
+}
+
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
         return Err("not a RoadHog save".into());
@@ -310,6 +322,15 @@ mod tests {
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
         assert_eq!(out, SAMPLE.replace("3157", "5").replace("1451541.0", "99.0").replace("On = true", "On = false"));
         assert!(parse(&out.into_bytes()).is_ok());
+    }
+
+    #[test]
+    fn the_meta_entry_follows_the_level() {
+        let new = SAMPLE.replace("Level = 3157", "Level = 5");
+        let meta = b"<meta character_level=\"3157\" save_version=\"2\"/>";
+        let out = meta_with_level(meta, SAMPLE.as_bytes(), new.as_bytes()).unwrap();
+        assert_eq!(out, b"<meta character_level=\"5\" save_version=\"2\"/>");
+        assert!(meta_with_level(meta, SAMPLE.as_bytes(), SAMPLE.as_bytes()).is_none());
     }
 
     /// Runs of edits, those that add or remove something included, save and read back.

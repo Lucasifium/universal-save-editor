@@ -147,13 +147,12 @@ const HORIZON_CHASE: Spec = Spec {
     accent: (240, 90, 160),
     kind: None,
     markers: &["/CurrentCampaignData/NumberOfTokens", "/CampaignSlots/0/NumberOfTokens"],
-    subtitle: tx("The 1000_userprofile!<number>!.sav file of the profile folder. Campaign tokens and race counts; the token count is stored in three places, so change all three to the same value. Close the game before editing."),
+    subtitle: tx("The 1000_userprofile!<number>!.sav file of the profile folder. Campaign tokens, race count and race time; the copies kept for the profile and the campaign slot are written along with them. Close the game before editing."),
     tiles: &[(tx("Tokens"), "/CurrentCampaignData/NumberOfTokens"), (tx("Races"), "/CurrentCampaignData/TotalRaceCount")],
     sections: &[Section {
         title: tx("Campaign"),
         rows: &[
-            (tx("Tokens"), "/CurrentCampaignData/NumberOfTokens"), (tx("Tokens (profile copy, keep equal)"), "/NumberOfTokens"), (tx("Tokens (campaign slot copy, keep equal)"), "/CampaignSlots/0/NumberOfTokens"),
-            (tx("Races"), "/CurrentCampaignData/TotalRaceCount"), (tx("Races (profile copy, keep equal)"), "/TotalRaceCount"), (tx("Total race time (seconds)"), "/CurrentCampaignData/TotalRaceTime"),
+            (tx("Tokens"), "/CurrentCampaignData/NumberOfTokens"), (tx("Races"), "/CurrentCampaignData/TotalRaceCount"), (tx("Total race time (seconds)"), "/CurrentCampaignData/TotalRaceTime"),
         ],
     }],
     lists: &[],

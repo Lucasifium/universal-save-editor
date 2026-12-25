@@ -91,6 +91,7 @@ fn pilots(ui: &mut Ui, cx: &mut GameCtx) {
                     let who = cx.text(&format!("{p}/name")).unwrap_or_default();
                     ui.label(mech); // i18n-ok: a name of the game
                     cx.label_as_is(ui, &who, &format!("{p}/name"));
+                    let before = cx.edits.len();
                     level(ui, cx, p, &who);
                     for (key, title) in [("skill1", tr("First skill")), ("skill2", tr("Second skill"))] {
                         let at = format!("{p}/{key}");
@@ -105,12 +106,29 @@ fn pilots(ui: &mut Ui, cx: &mut GameCtx) {
                             }
                         }
                     }
+                    to_run_record(cx, p, before);
                     ui.end_row();
                 }
             });
         });
         ui.weak(tr("The first skill works from level 1 and the second from level 2. A skill shown as a number is one of the advanced ones and can only be replaced."));
     });
+}
+
+/// The run's own record (`GameData.current`) holds the squad's pilots again. What was changed for
+/// the pilot at `p`, from edit `from` on, goes to the record of the same pilot, where the two
+/// agreed before.
+fn to_run_record(cx: &mut GameCtx, p: &str, from: usize) {
+    let who = |cx: &GameCtx, at: &str| (cx.text(&format!("{at}/id")), cx.text(&format!("{at}/name")));
+    let pilot = who(cx, p);
+    let Some(record) = (0..3).map(|n| format!("/GameData/current/pilot{n}")).find(|r| who(cx, r) == pilot) else { return };
+    for (at, v) in cx.edits[from..].to_vec() {
+        let Some(key) = at.strip_prefix(p) else { continue };
+        let copy = format!("{record}{key}");
+        if cx.get(&copy).is_some() && cx.get(&copy) == cx.get(&at) {
+            cx.set(&copy, v);
+        }
+    }
 }
 
 /// The level and the experience toward the next one, kept in step.
@@ -264,6 +282,7 @@ pub fn profile(ui: &mut Ui, cx: &mut GameCtx) {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use super::pilot as pilot_at;
 
     #[test]
     fn weapons_go_into_storage_and_out() {
@@ -284,6 +303,18 @@ mod tests {
             names.sort_unstable();
             assert!(ids.windows(2).all(|w| w[0] < w[1]) && names.windows(2).all(|w| w[0] < w[1]));
         }
+    }
+
+    #[test]
+    fn a_pilots_change_reaches_the_runs_record() {
+        let pilot = |id: &str, exp: i64| json!({ "id": id, "name": "A", "exp": exp });
+        let root = json!({ "SquadData": { "pawn0": { "pilot": pilot("Pilot_Rust", 17) } },
+            "GameData": { "current": { "pilot0": pilot("Pilot_Miner", 17), "pilot1": pilot("Pilot_Rust", 17) } } });
+        let mut cx = GameCtx { root: &root, baseline: &root, tree: None, edits: vec![], archive: None, open_entry: None };
+        cx.set("/SquadData/pawn0/pilot/exp", json!(20));
+        to_run_record(&mut cx, &pilot_at(0), 0);
+        assert_eq!(cx.edits.last(), Some(&("/GameData/current/pilot1/exp".to_string(), json!(20))));
+        assert_eq!(cx.edits.len(), 2);
     }
 
     #[test]

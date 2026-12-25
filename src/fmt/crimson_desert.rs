@@ -315,14 +315,29 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let u32_of = |rec: &Record, n: &str| place(rec, n, 4).and_then(|at| size_at(&body, at)).unwrap_or(0) as u32;
     let mut b = Builder::new(&body);
 
+    let equipment = r.block("EquipmentSaveData")?;
+    // A thing set for quick use has a second record under the same item number.
+    let reserve: Vec<(u64, u32, usize)> = list(&equipment, "_useItemSaveList")
+        .iter()
+        .filter_map(|slot| match slot.get("_reserveItem") {
+            Some(Node::One(rec)) => Some((u64_at(place(rec, "_itemNo", 8)?), u32_of(rec, "_itemKey"), place(rec, "_enchantLevel", 2)?)),
+            _ => None,
+        })
+        .collect();
+
     let mut gear = Map::new();
     let mut refine = |b: &mut Builder, rec: &Record| {
         let Some(it) = item(u32_of(rec, "_itemKey")).filter(|i| i.refine > 0) else { return };
         let Some(at) = place(rec, "_enchantLevel", 2).filter(|at| size16_at(&body, *at).is_some_and(|n| n as i64 <= it.refine)) else { return };
         let row = insert_unique(&mut gear, it.name, Value::Null);
         b.ranged(&["Gear", &row, "Refinement"], at, Kind::U16, 0, it.refine);
+        let Some(no) = place(rec, "_itemNo", 8).map(u64_at) else { return };
+        for &(n, key, copy) in &reserve {
+            if (n, key) == (no, u32_of(rec, "_itemKey")) && size16_at(&body, copy) == size16_at(&body, at) {
+                b.mirror(&["Gear", &row, "Refinement"], copy);
+            }
+        }
     };
-    let equipment = r.block("EquipmentSaveData")?;
     for slot in list(&equipment, "_list") {
         if let Some(Node::One(rec)) = slot.get("_item") {
             refine(&mut b, rec);
@@ -384,13 +399,14 @@ mod tests {
         List(Vec<(usize, Vec<V>)>),
     }
 
-    const TYPES: [(&str, &[(&str, u16, u16)]); 6] = [
-        ("EquipmentSaveData", &[("_list", 6, 0)]),
+    const TYPES: [(&str, &[(&str, u16, u16)]); 7] = [
+        ("EquipmentSaveData", &[("_list", 6, 0), ("_useItemSaveList", 6, 0)]),
         ("EquipSlotElementSaveData", &[("_item", 4, 0)]),
-        ("ItemSaveData", &[("_itemKey", 0, 4), ("_stackCount", 0, 8), ("_usedTagList", 3, 4), ("_enchantLevel", 0, 2)]),
+        ("ItemSaveData", &[("_itemKey", 0, 4), ("_stackCount", 0, 8), ("_usedTagList", 3, 4), ("_enchantLevel", 0, 2), ("_itemNo", 0, 8)]),
         ("InventorySaveData", &[("_inventorylist", 6, 0)]),
         ("InventoryElementSaveData", &[("_inventoryKey", 0, 2), ("_varyExpandSlotCount", 0, 2), ("_itemList", 6, 0)]),
         ("GameEventSaveData", &[]),
+        ("UseItemSaveData", &[("_reserveItem", 4, 0)]),
     ];
 
     impl Writer {
@@ -432,8 +448,12 @@ mod tests {
     }
 
     fn sample() -> Vec<u8> {
-        let thing = |id: u64, n: u64, level: Option<u64>| (2, vec![V::N(id), V::N(n), V::No, level.map_or(V::No, V::N)]);
+        let thing = |id: u64, n: u64, level: Option<u64>| (2, vec![V::N(id), V::N(n), V::No, level.map_or(V::No, V::N), V::N(id)]);
         let worn = V::List(vec![(1, vec![{
+            let (t, f) = thing(200_917, 1, Some(7));
+            V::One(t, f)
+        }])]);
+        let reserve = V::List(vec![(6, vec![{
             let (t, f) = thing(200_917, 1, Some(7));
             V::One(t, f)
         }])]);
@@ -459,9 +479,8 @@ mod tests {
         }
         let table = w.0.len();
         w.0.resize(table + 12 + 40, 0);
-        for (i, (t, v)) in [(0u8, worn), (3, bags)].into_iter().enumerate() {
+        for (i, (t, v)) in [(0u8, vec![worn, reserve]), (3, vec![bags])].into_iter().enumerate() {
             let at = w.0.len() as u32;
-            let v = [v];
             w.mask(&v);
             w.0.extend([0; 4]);
             w.fields(t.into(), &v);
@@ -499,7 +518,8 @@ mod tests {
         assert_eq!(parse(&out).unwrap().view, doc.view);
         let (a, b) = (open(&d).unwrap(), open(&out).unwrap());
         assert_eq!(a.len(), b.len());
-        assert_eq!(a.iter().zip(&b).filter(|(a, b)| a != b).count(), 1 + 4 + 2 + 1);
+        // The worn weapon's refinement is written to its quick-use record too.
+        assert_eq!(a.iter().zip(&b).filter(|(a, b)| a != b).count(), 2 + 4 + 2 + 1);
     }
 
     #[test]

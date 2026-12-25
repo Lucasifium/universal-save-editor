@@ -27475,23 +27475,14 @@ Chain reactor
 Flamethrower fuel
 = Flammenwerfer-Treibstoff
 
-The 1000_userprofile!<number>!.sav file of the profile folder. Campaign tokens and race counts; the token count is stored in three places, so change all three to the same value. Close the game before editing.
-= Die Datei 1000_userprofile!<Zahl>!.sav im Profilordner. Kampagnen-Token und Rennzahlen; die Token-Zahl steht an drei Stellen, deshalb alle drei auf denselben Wert setzen. Spiel vor dem Bearbeiten schließen.
+The 1000_userprofile!<number>!.sav file of the profile folder. Campaign tokens, race count and race time; the copies kept for the profile and the campaign slot are written along with them. Close the game before editing.
+= Die Datei 1000_userprofile!<Zahl>!.sav im Profilordner. Kampagnen-Token, Rennanzahl und Rennzeit; die Kopien für das Profil und den Kampagnenslot werden mitgeschrieben. Spiel vor dem Bearbeiten schließen.
 
 Tokens
 = Token
 
 Races
 = Rennen
-
-Tokens (profile copy, keep equal)
-= Token (Profilkopie, gleich halten)
-
-Tokens (campaign slot copy, keep equal)
-= Token (Kopie im Kampagnenslot, gleich halten)
-
-Races (profile copy, keep equal)
-= Rennen (Profilkopie, gleich halten)
 
 Total race time (seconds)
 = Gesamte Rennzeit (Sekunden)
@@ -27917,14 +27908,8 @@ Mr Stone's Peaks
 N. Oxide's Challenge
 = N. Oxide's Challenge
 
-N. Oxide's Challenge (percent)
-= N. Oxide's Challenge (Prozent)
-
 N. Oxide's Final Challenge
 = N. Oxide's Final Challenge
-
-N. Oxide's Final Challenge (percent)
-= N. Oxide's Final Challenge (Prozent)
 
 Nitro Court
 = Nitro Court
@@ -38862,8 +38847,8 @@ Game screen: apple gems, the four kinds of shards and the profile's counters
 Game screen: both heroes' levels, experience, health, energy and core stats, plus playtime, deaths and kills
 = Spielansicht: Level, Erfahrung, Gesundheit, Energie und Kernwerte beider Helden sowie Spielzeit, Tode und Kills
 
-Game screen: campaign tokens and race counts (each is stored in three places, all shown)
-= Spielansicht: Kampagnen-Token und Rennanzahlen (jeder Wert wird an drei Stellen gespeichert, alle werden angezeigt)
+Game screen: campaign tokens and race counts
+= Spielansicht: Kampagnen-Token und Rennanzahlen
 
 Game screen: cash (in cents), data clusters, respect level and respect; the save's checksum (CRC-32) is rewritten
 = Spielansicht: Bargeld (in Cent), Datencluster, Respektlevel und Respekt; die Prüfsumme des Spielstands (CRC-32) wird neu geschrieben

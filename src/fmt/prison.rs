@@ -2,6 +2,9 @@
 //! `BEGIN` block, and the money in either a top-level `Balance` line or in
 //! `BEGIN Finance    Balance 38488.0  LastDay 15  END`.
 //!
+//! Where a save has both the line and a `Finance` block over several lines, the block's
+//! `Balance` is the same money and is written with the line.
+//!
 //! The top-level settings, the finance line and the bureaucracy research
 //! (`BEGIN Research` holding one `BEGIN <Name> Desired false  Progress 1.000000  END` line per
 //! item, 0 not started to 1 done) are shown; a value is rewritten on its own, so the rest of the
@@ -26,6 +29,9 @@ struct Leaf {
 struct PaBackend {
     raw: Vec<u8>,
     leaves: Vec<Leaf>,
+    /// The `Balance` of a `Finance` block over several lines: the leaf it repeats, where it
+    /// stands and how it is written.
+    copy: Option<(usize, usize, String)>,
 }
 
 impl Backend for PaBackend {
@@ -46,6 +52,9 @@ impl Backend for PaBackend {
                 _ => value_to_text(&l.orig, v),
             };
             p.add(l.start, l.end, text.into_bytes());
+            if let Some((_, at, orig)) = self.copy.as_ref().filter(|c| c.0 == *id) {
+                p.add(*at, at + orig.len(), value_to_text(orig, v).into_bytes());
+            }
         }
         p.apply(&self.raw)
     }
@@ -82,6 +91,8 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     let mut research = Map::new();
     // 0: before the research block, 1: inside it, 2: after it (only the first one is read).
     let mut in_research = 0;
+    let mut in_finance = false;
+    let mut block_balance: Option<(usize, &str)> = None;
     for line in text.split_inclusive('\n') {
         let start = off;
         off += line.len();
@@ -114,6 +125,15 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
                 }
             }
             continue;
+        }
+        if body.trim_end() == "BEGIN Finance" {
+            in_finance = true;
+        } else if in_finance && body.starts_with("END") {
+            in_finance = false;
+        } else if in_finance && block_balance.is_none() {
+            if let Some(val) = body.trim().strip_prefix("Balance ").map(str::trim) {
+                block_balance = body.rfind(val).map(|at| (start + at, val));
+            }
         }
         if first.is_some_and(|c| c.is_ascii_alphabetic()) && !body.starts_with("BEGIN") && !body.starts_with("END") {
             let key_end = body.find(char::is_whitespace).unwrap_or(body.len());
@@ -167,7 +187,8 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     if !research.is_empty() {
         root.insert("Research".into(), Value::Object(research));
     }
-    let backend = PaBackend { raw: text.as_bytes().to_vec(), leaves };
+    let copy = editable.get("/Finance/Balance").zip(block_balance).filter(|&(&id, (_, val))| leaves[id].orig == val).map(|(&id, (at, val))| (id, at, val.to_string()));
+    let backend = PaBackend { raw: text.as_bytes().to_vec(), leaves, copy };
     Ok(TreeDoc::new(Value::Object(root), editable, KIND, Box::new(backend)))
 }
 
@@ -207,6 +228,14 @@ mod tests {
             doc.set("/Finance/Balance", Value::from(9999999)).unwrap();
             assert_eq!(String::from_utf8(doc.to_bytes().unwrap()).unwrap(), s.replace(from, to));
         }
+    }
+
+    #[test]
+    fn the_finance_block_gets_the_same_money() {
+        let s = format!("{A}BEGIN Finance    \r\n    Balance              1445112.  \r\n    LastDay              19  \r\nEND\r\n");
+        let mut doc = parse(&s).unwrap();
+        doc.set("/Finance/Balance", Value::from(9999999)).unwrap();
+        assert_eq!(String::from_utf8(doc.to_bytes().unwrap()).unwrap(), s.replace("1445112.", "9999999"));
     }
 
     #[test]

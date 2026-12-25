@@ -299,8 +299,24 @@ pub fn all_inventories(root: &Value) -> Vec<String> {
     out
 }
 
+/// The multi-tool in hand is kept a second time as `WeaponInventory`: the same edits for it,
+/// from `from` on in the edits, where the two hold the same.
+fn keep_tool_in_hand(cx: &mut GameCtx, p: &str, from: usize) {
+    let Some(active) = cx.int(&format!("{p}/ActiveMultioolIndex")) else { return };
+    let tool = format!("{p}/Multitools/{active}/Store/");
+    let more: Vec<(String, Value)> = cx.edits[from..]
+        .iter()
+        .filter_map(|(ptr, v)| {
+            let there = format!("{p}/WeaponInventory/{}", ptr.strip_prefix(&tool)?);
+            (cx.root.pointer(&there)? == cx.root.pointer(ptr)?).then(|| (there, v.clone()))
+        })
+        .collect();
+    cx.edits.extend(more);
+}
+
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let p = player(cx.root);
+    let before = cx.edits.len();
     // The quick actions act on the whole save; each inventory also has its own buttons.
     let invs = all_inventories(cx.root);
     let max: Vec<(String, Value)> = invs.iter().flat_map(|i| max_edits(cx.root, i)).collect();
@@ -357,6 +373,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             inventory(ui, cx, &format!("nms_chest_{k}"), &st[k].1, true);
         });
     }
+    keep_tool_in_hand(cx, &p, before);
 }
 
 /// A drop-down to choose one of several ships, tools or containers; returns the one chosen.
@@ -555,6 +572,16 @@ mod tests {
             "ValidSlotIndices": [{"X": 0, "Y": 0}, {"X": 1, "Y": 0}, {"X": 2, "Y": 0}, {"X": 1, "Y": 1}, {"X": 0, "Y": 1}, {"X": 0, "Y": 2}],
             "Width": 3, "Height": 3
         })
+    }
+
+    #[test]
+    fn edits_of_the_multi_tool_in_hand_reach_its_second_copy() {
+        let root = json!({"ActiveMultioolIndex": 1, "Multitools": [{"Store": inv()}, {"Store": inv()}], "WeaponInventory": inv()});
+        let mut cx = GameCtx { root: &root, baseline: &root, tree: None, edits: vec![], archive: None, open_entry: None };
+        cx.set("/Multitools/0/Store/Slots/0/Amount", json!(1));
+        cx.set("/Multitools/1/Store/Slots/0/Amount", json!(2));
+        keep_tool_in_hand(&mut cx, "", 0);
+        assert_eq!(cx.edits[2..], [("/WeaponInventory/Slots/0/Amount".to_string(), json!(2))]);
     }
 
     #[test]

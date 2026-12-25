@@ -18,6 +18,10 @@ const COUNTS: usize = 0x540;
 const GIL: usize = 0x747;
 /// What the load screen shows of the gil, and the sum of the bytes of what it shows.
 const SHOWN_GIL: usize = 0x2BC;
+/// The load screen's block for each of the four: the same first byte as the record, then job and
+/// level, and HP and MP from 8 on.
+const SHOWN_PARTY: usize = 0x21E;
+const SHOWN_STRIDE: usize = 0x2E;
 const SHOWN: std::ops::Range<usize> = 0x200..0x2C4;
 const LAST: usize = 0x1FFF;
 const NAMES: [&str; 5] = ["Bartz", "Reina", "Galuf", "Faris", "Krile"];
@@ -110,6 +114,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         for (k, col) in ["HP", "Max HP", "MP", "Max MP"].iter().enumerate() {
             b.ranged(&["Party", &name, col], at + 6 + k * 2, Kind::U16, 0, if k < 2 { 9999 } else { 999 });
         }
+        let shown = SHOWN_PARTY + i * SHOWN_STRIDE;
+        if d[shown] == d[at] {
+            for (col, copy) in [("Job", 1), ("Level", 2), ("HP", 8), ("Max HP", 10), ("MP", 12), ("Max MP", 14)] {
+                b.mirror(&["Party", &name, col], shown + copy);
+            }
+        }
         for (k, col) in ["Strength", "Agility", "Vitality", "Magic power"].iter().enumerate() {
             b.ranged(&["Party", &name, col], at + 0x24 + k, Kind::U8, 1, 99);
         }
@@ -142,6 +152,7 @@ mod tests {
         let krile = PARTY + STRIDE;
         d[krile..krile + 3].copy_from_slice(&[0x8C, 0x14, 43]);
         d[krile + 0x13] = 0x15;
+        d[SHOWN_PARTY + SHOWN_STRIDE] = d[krile];
         d[ITEMS + 2] = 0xE0;
         d[COUNTS + 2] = 5;
         d[LAST] = check(&d);
@@ -151,13 +162,17 @@ mod tests {
         assert_eq!(doc.view.pointer("/Equipment/Krile/Right hand").unwrap(), "Excalibur");
         doc.set("/General/Gil", 70_000.into()).unwrap();
         doc.set("/Party/Krile/Job", "Knight".into()).unwrap();
+        doc.set("/Party/Krile/Level", 50.into()).unwrap();
         doc.set("/Inventory/003/Quantity", 99.into()).unwrap();
         doc.set("/Inventory/004/Item", "Ether".into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(looks_like(&out));
         assert!(doc.agrees_with(&parse(&out).unwrap()));
         assert_eq!((out[krile + 1], out[COUNTS + 2], &out[GIL..GIL + 3]), (0, 99, &[0x70, 0x11, 0x01][..]));
-        assert_eq!((&out[SHOWN_GIL..SHOWN_GIL + 3], &out[SHOWN.end..SHOWN.end + 2]), (&[0x70, 0x11, 0x01][..], &[0x82, 0][..]));
+        // Krile's level is written to the load screen too, and its bytes are summed.
+        assert_eq!(out[SHOWN_PARTY + SHOWN_STRIDE + 2], 50);
+        let sum = out[SHOWN].iter().fold(0u16, |a, &b| a.wrapping_add(u16::from(b)));
+        assert_eq!((&out[SHOWN_GIL..SHOWN_GIL + 3], &out[SHOWN.end..SHOWN.end + 2]), (&[0x70, 0x11, 0x01][..], &sum.to_le_bytes()[..]));
         d[LAST] ^= 1;
         assert!(!looks_like(&d));
     }

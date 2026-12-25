@@ -123,10 +123,26 @@ impl App {
     /// Some games keep a value in two places. Sets the other places of the one at `ptr`, and
     /// returns what changed as (path, before, after). Back at the file's value, they go back too.
     fn set_copies(&mut self, ptr: &str, before: &Value, v: &Value) -> Vec<(String, Value, Value)> {
-        let Some(Doc { game: Some(crate::game_ui::Game::Simple(i)), .. }) = &self.doc else { return vec![] };
-        let copies = self.doc.as_ref().and_then(|d| root(&d.content)).map_or_else(Vec::new, |r| crate::game_ui::simple::copies(*i, r, ptr));
+        use crate::game_ui::{simple, Game};
+        let Some(Doc { game: Some(game), content, .. }) = &self.doc else { return vec![] };
+        let (mut copies, total) = match *game {
+            Game::Simple(i) => (root(content).map_or_else(Vec::new, |r| simple::copies(i, r, ptr)), simple::total(i, ptr)),
+            // The HUD reads the ante from a text of its own.
+            Game::Balatro if ptr == "/GAME/round_resets/ante" => (vec!["/GAME/round_resets/ante_disp".to_string()], None),
+            Game::Stardew => (vec![], None),
+            _ => return vec![],
+        };
+        // Copies that go along only while the file holds the same number in both: a farmhand can
+        // have been deeper in the mine than the host, and a new salary can be waiting.
+        let paired = match *game {
+            Game::Stardew if ptr == "/SaveGame/player/deepestMineLevel" => Some("/SaveGame/mine_lowestLevelReached".to_string()),
+            Game::Simple(i) => simple::paired(i, ptr),
+            _ => None,
+        };
+        let was = self.doc.as_ref().and_then(|d| root(&d.baseline));
+        copies.extend(paired.filter(|to| was.is_some_and(|b| b.pointer(to).is_some() && b.pointer(to) == b.pointer(ptr))));
         let mut out = vec![];
-        if let (Some(to), Some(d)) = (crate::game_ui::simple::total(*i, ptr), &self.doc) {
+        if let (Some(to), Some(d)) = (total, &self.doc) {
             let was = |p: &str| root(&d.baseline).and_then(|b| b.pointer(p)).and_then(Value::as_i64);
             if let (Some(n), Some(points), Some(total)) = (v.as_i64(), was(ptr), was(to)) {
                 let now = root(&d.content).and_then(|r| r.pointer(to)).and_then(Value::as_i64);

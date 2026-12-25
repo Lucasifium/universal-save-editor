@@ -27469,23 +27469,14 @@ Chain reactor
 Flamethrower fuel
 = Alev silahı yakıtı
 
-The 1000_userprofile!<number>!.sav file of the profile folder. Campaign tokens and race counts; the token count is stored in three places, so change all three to the same value. Close the game before editing.
-= Profil klasöründeki 1000_userprofile!<number>!.sav dosyası. Kampanya jetonları ve yarış sayıları; jeton sayısı üç yerde saklanır, bu yüzden üçünü de aynı değere ayarlayın. Düzenlemeden önce oyunu kapatın.
+The 1000_userprofile!<number>!.sav file of the profile folder. Campaign tokens, race count and race time; the copies kept for the profile and the campaign slot are written along with them. Close the game before editing.
+= Profil klasöründeki 1000_userprofile!<number>!.sav dosyası. Kampanya jetonları, yarış sayısı ve yarış süresi; profil ve kampanya slotu için tutulan kopyalar da birlikte yazılır. Düzenlemeden önce oyunu kapatın.
 
 Tokens
 = Jetonlar
 
 Races
 = Yarışlar
-
-Tokens (profile copy, keep equal)
-= Jetonlar (profil kopyası, eşit tutun)
-
-Tokens (campaign slot copy, keep equal)
-= Jetonlar (kampanya slotu kopyası, eşit tutun)
-
-Races (profile copy, keep equal)
-= Yarışlar (profil kopyası, eşit tutun)
 
 Total race time (seconds)
 = Toplam yarış süresi (saniye)
@@ -27911,14 +27902,8 @@ Mr Stone's Peaks
 N. Oxide's Challenge
 = N. Oxide's Challenge
 
-N. Oxide's Challenge (percent)
-= N. Oxide's Challenge (yüzde)
-
 N. Oxide's Final Challenge
 = N. Oxide's Final Challenge
-
-N. Oxide's Final Challenge (percent)
-= N. Oxide's Final Challenge (yüzde)
 
 Nitro Court
 = Nitro Court
@@ -38856,8 +38841,8 @@ Game screen: apple gems, the four kinds of shards and the profile's counters
 Game screen: both heroes' levels, experience, health, energy and core stats, plus playtime, deaths and kills
 = Oyun ekranı: her iki kahramanın seviyeleri, deneyimi, sağlığı, enerjisi ve temel istatistikleri, ayrıca oynama süresi, ölümler ve öldürmeler
 
-Game screen: campaign tokens and race counts (each is stored in three places, all shown)
-= Oyun ekranı: kampanya jetonları ve yarış sayıları (her biri üç yerde saklanır, hepsi gösterilir)
+Game screen: campaign tokens and race counts
+= Oyun ekranı: kampanya jetonları ve yarış sayıları
 
 Game screen: cash (in cents), data clusters, respect level and respect; the save's checksum (CRC-32) is rewritten
 = Oyun ekranı: nakit (cent olarak), veri kümeleri, saygı seviyesi ve saygı; kaydın sağlama toplamı (CRC-32) yeniden yazılır
