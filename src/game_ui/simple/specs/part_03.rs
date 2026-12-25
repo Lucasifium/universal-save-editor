@@ -1064,7 +1064,7 @@ pub(super) const DMC1: Spec = Spec {
         path: "",
         name: &[],
         only: &["Slot 1", "Slot 2", "Slot 3", "Slot 4", "Slot 5", "Slot 6", "Slot 7", "Slot 8", "Slot 9", "Slot 10"],
-        cols: &[("Red orbs", "/Red orbs"), ("Yellow orbs", "/Yellow orbs"), ("Blue orbs", "/Blue orbs"), ("Play time (frames)", "/Play time (frames, 60 per second)")],
+        cols: &[("Red orbs", "/Red orbs"), ("Yellow orbs", "/Yellow orbs"), ("Blue orbs", "/Blue orbs"), ("Blue orb fragments", "/Blue orb fragments"), ("Play time (frames)", "/Play time (frames, 60 per second)")],
         names: &[],
     }],
 };
@@ -1395,8 +1395,8 @@ pub(super) const YOUTUBERS_LIFE: Spec = Spec {
     accent: (230, 60, 60),
     kind: Some("SQLite database"),
     markers: &["/savegame/0/money", "/youtuber/0/gaming_exp", "/channel/0/subscribers"],
-    subtitle: tx("<name>_<date>.yls in the Saves folder (a SQLite database, written back as one). The first row of each table is yours; the other youtuber and channel rows are the game's rivals and friends."),
-    tiles: &[(tx("Money"), "/savegame/0/money"), (tx("Subscribers"), "/channel/0/subscribers"), (tx("Views"), "/channel/0/views")],
+    subtitle: tx("<name>_<date>.yls in the Saves folder (a SQLite database, written back as one). You are the first youtuber row, and your channel is the one that youtuber owns; the other youtubers and channels are the game's rivals and friends."),
+    tiles: &[(tx("Money"), "/savegame/0/money"), (tx("Subscribers"), "/channel/=?id_youtuber=1/subscribers"), (tx("Views"), "/channel/=?id_youtuber=1/views")],
     sections: &[
         Section {
             title: tx("Savegame"),
@@ -1408,11 +1408,11 @@ pub(super) const YOUTUBERS_LIFE: Spec = Spec {
         Section {
             title: tx("Your channel"),
             rows: &[
-                (tx("Name"), "/channel/0/name"),
-                (tx("Subscribers"), "/channel/0/subscribers"),
-                (tx("Views"), "/channel/0/views"),
-                (tx("Status"), "/channel/0/status"),
-                (tx("Videos"), "/channel/0/num_videos"),
+                (tx("Name"), "/channel/=?id_youtuber=1/name"),
+                (tx("Subscribers"), "/channel/=?id_youtuber=1/subscribers"),
+                (tx("Views"), "/channel/=?id_youtuber=1/views"),
+                (tx("Status"), "/channel/=?id_youtuber=1/status"),
+                (tx("Videos"), "/channel/=?id_youtuber=1/num_videos"),
             ],
         },
     ],
@@ -1882,7 +1882,6 @@ pub(super) const BLASPHEMOUS: Spec = Spec {
         Section {
             title: "Progress",
             rows: &[
-                ("Tears collected (total)", "/commonElements/ID_PERSISTENT_MANAGER/Purge"),
                 ("Play time (seconds)", "/commonElements/ID_PERSISTENT_MANAGER/Time"),
                 ("Completion %", "/commonElements/ID_PERSISTENT_MANAGER/Percent"),
                 ("New Game+ upgrades", "/commonElements/ID_PERSISTENT_MANAGER/NewGamePlusUpgrades"),

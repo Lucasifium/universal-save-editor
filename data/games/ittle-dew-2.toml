@@ -13,8 +13,8 @@ tiles = [
 [[sections]]
 title = "Player"
 rows = [
-    ["Health", "/Ittle/Health"],
-    ["Maximum health", "/Ittle/Maximum health"],
+    ["Health (quarter hearts)", "/Ittle/Health"],
+    ["Maximum health (quarter hearts)", "/Ittle/Maximum health"],
 ]
 
 [[lists]]

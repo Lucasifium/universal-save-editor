@@ -437,15 +437,6 @@ impl Backend for SlotBackend {
     }
 }
 
-/// Elden Ring: the New Game+ cycle is one byte 280 bytes before the first run of this marker
-/// (found by alfizari's Elden-Ring-Save-Editor); only trusted when it reads as a real cycle.
-fn er_ng_at(d: &[u8]) -> Option<usize> {
-    const MARK: [u8; 14] = [0xFF, 0xFF, 0xFF, 0xFF, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1];
-    let hit = crate::fmt::find_bytes(d, &MARK)?;
-    let o = hit.checked_sub(280)?;
-    (d[o] <= 7).then_some(o)
-}
-
 /// A character name as UTF-16 units: one to `max` characters, no control characters.
 fn text_units(v: &Value, max: usize) -> Result<Vec<u16>, String> {
     let s = v.as_str().ok_or("type a name")?;
@@ -565,10 +556,10 @@ fn parse_er(d: &[u8]) -> Result<TreeDoc, String> {
     let class = d.get(base + 0x60 + 0x23).copied().unwrap_or(255) as usize;
     b.show("Character", "Starting class", ER_CLASSES.get(class).copied().unwrap_or("Unknown"));
     b.num("Character", "Level", &[base + 0x2C], 4, (1, 713), "Level");
-    // Only for a slot whose item and flag data was found: the marker alone could match elsewhere.
-    let scanned = er_inv::build(d, base, 0, &mut Map::new(), &mut HashMap::new()).is_some();
-    if let Some(o) = er_ng_at(d).filter(|_| scanned) {
-        b.num("Character", "New Game+ cycle", &[o], 1, (0, 7), "New Game+ cycle");
+    // Only shown: the slot also counts the finished playthroughs outside the flags, and the two
+    // have to agree.
+    if let Some(cycle) = er_inv::cycle(d, base) {
+        b.show("Character", "New Game+ cycle", cycle);
     }
     b.num("Character", "Runes", &[base + 0x30], 4, CURRENCY, "Runes");
     b.show("Character", "Rune memory", b.read(base + 0x34, 4));
@@ -727,7 +718,7 @@ mod tests {
     }
 
     #[test]
-    fn elden_ring_name_and_cycle_edits() {
+    fn elden_ring_name_edits() {
         let mut d = vec![0u8; ER_SLOT];
         let base = 0xAFC5;
         for i in 0..8 {
@@ -736,25 +727,16 @@ mod tests {
         put32(&mut d, base + 0x2C, 1);
         put_name(&mut d, base + 0x60, "Tarnished");
         d[base + 0x60 + 0x23] = 9;
-        let mark = [0xFFu8, 0xFF, 0xFF, 0xFF, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1];
-        d[0x9000..0x9000 + 14].copy_from_slice(&mark);
-        d[0x9000 - 280] = 2;
         let mut doc = parse(&d).unwrap();
-        assert_eq!(doc.view.pointer("/Character/New Game+ cycle").unwrap(), 2);
-        doc.set("/Character/New Game+ cycle", Value::from(5)).unwrap();
-        assert!(doc.set("/Character/New Game+ cycle", Value::from(8)).is_err());
+        assert!(doc.view.pointer("/Character/New Game+ cycle").is_none(), "no event flags in this slot");
         doc.set("/Character/Name", Value::from("Maiden \u{00C9}lise")).unwrap();
         assert!(doc.set("/Character/Name", Value::from("")).is_err());
         assert!(doc.set("/Character/Name", Value::from("A name that is far too long")).is_err());
         let out = doc.to_bytes().unwrap();
-        assert_eq!(out[0x9000 - 280], 5);
         assert_eq!(out[base + 0x60 + 0x23], 9, "the class byte after the name is untouched");
         let back = parse(&out).unwrap();
         assert_eq!(back.view.pointer("/Character/Name").unwrap(), "Maiden \u{00C9}lise");
         assert_eq!(back.view, doc.view);
-        // A marker whose byte isn't a cycle is not trusted.
-        d[0x9000 - 280] = 200;
-        assert!(parse(&d).unwrap().view.pointer("/Character/New Game+ cycle").is_none());
     }
 
     #[test]
@@ -881,6 +863,28 @@ mod tests {
         let off = with(&d);
         assert!(off.get("Storage").is_none(), "an unchecked storage list isn't shown");
         assert_eq!(off.get("Sites of Grace"), ok.get("Sites of Grace"), "the flags are still read");
+    }
+
+    #[test]
+    fn elden_ring_cycle_from_the_flags() {
+        use crate::fmt::er_inv::tests::{blank, flags_at, mark_end, with_table};
+        let mut d = vec![0u8; ER_SLOT];
+        let base = with_table(&mut d, &[(0x8080_0010, 1_000_000)]);
+        for i in 0..8 {
+            put32(&mut d, base + i * 4, 10);
+        }
+        put32(&mut d, base + 0x2C, 1);
+        put_name(&mut d, base + 0x60, "Tarnished");
+        blank(&mut d, base, 0);
+        mark_end(&mut d, base);
+        let at = flags_at(&d, base).unwrap();
+        // Flags 50 to 57: the last six bits of byte 6, then the first two of byte 7.
+        for (bytes, cycle) in [([0x20, 0], Some(0)), ([0x10, 0], Some(1)), ([0x08, 0], Some(2)), ([0x01, 0], Some(5)), ([0, 0x80], Some(6)), ([0, 0x40], Some(7)), ([0, 0], None), ([0x30, 0], None)] {
+            d[at + 6..at + 8].copy_from_slice(&bytes);
+            let doc = parse(&d).unwrap();
+            assert_eq!(doc.view.pointer("/Character/New Game+ cycle").and_then(Value::as_u64), cycle);
+            assert!(!doc.editable.contains_key("/Character/New Game+ cycle"), "only shown");
+        }
     }
 
     #[test]

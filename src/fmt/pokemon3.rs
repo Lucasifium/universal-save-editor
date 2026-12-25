@@ -7,6 +7,7 @@
 //! money / bag quantities are XORed with a per-save security key. All of that is
 //! redone on save, so the game accepts the file.
 
+use super::pkm::english_species;
 use super::pkm::index_of;
 use super::pkm::name_of;
 use super::pkm::STATS;
@@ -402,6 +403,9 @@ const A: usize = 1;
 const E: usize = 2;
 const M: usize = 3;
 
+/// Where a record says the language of the game the Pokémon was caught in.
+const LANGUAGE: usize = 18;
+
 /// A Pokémon record with its 48 data bytes decrypted.
 #[derive(Clone)]
 struct MonData {
@@ -508,6 +512,11 @@ fn abilities_of(species: usize) -> [String; 2] {
     [a1, a2]
 }
 
+/// A species' name as the games write it, in capitals and with their apostrophe.
+fn default_name(species: &str) -> String {
+    species.to_uppercase().replace('\'', "’")
+}
+
 fn as_str(v: &Value) -> Result<&str, String> {
     v.as_str().ok_or_else(|| "expected text".into())
 }
@@ -519,6 +528,19 @@ fn num_at(view: &Value, ptr: &str) -> u32 {
 impl Gen3Backend {
     fn mon_ptr(&self, mon: usize, key: &str) -> String {
         format!("{}/{}", self.mons[mon].ptr, key)
+    }
+
+    /// The new species' name for a Pokémon that has no nickname of its own: the game keeps the
+    /// species' name there. One from a game in a language whose names aren't here keeps the name it has.
+    fn nickname_after(&self, mon: usize, species: usize, view: &Value) -> Option<String> {
+        let now = view.pointer(&self.mon_ptr(mon, "Nickname"))?.as_str()?;
+        let named = tables().species.iter().any(|s| !s.is_empty() && default_name(s) == now);
+        let m = &self.mons[mon];
+        let language = MonData::read(&self.layout, &self.raw, m.addr, m.party).head[LANGUAGE];
+        if !named || view.pointer(&self.mon_ptr(mon, "Egg")).is_some() || !english_species(language) {
+            return None;
+        }
+        tables().species.get(species).map(|s| default_name(s))
     }
 
     fn species_in_view(&self, mon: usize, view: &Value) -> usize {
@@ -703,6 +725,7 @@ impl Backend for Gen3Backend {
             let cur = view.pointer(&p("Ability")).and_then(Value::as_str).unwrap_or("");
             let opts = abilities_of(species);
             out.push((p("Ability"), Value::from(if opts.iter().any(|a| a == cur) { cur.to_string() } else { opts[0].clone() })));
+            out.extend(self.nickname_after(mon, species, view).map(|n| (p("Nickname"), Value::from(n))));
         }
         if self.mons[mon].party {
             let ivs = std::array::from_fn(|i| num_at(view, &p(&format!("IVs/{}", STATS[i]))));
@@ -1085,6 +1108,31 @@ pub(crate) mod tests {
         assert!(block(&out, BLOCK).is_some());
         // The other (older) copy is untouched.
         assert_eq!(&out[..BLOCK], &d[..BLOCK]);
+    }
+
+    #[test]
+    fn a_species_name_follows_the_species() {
+        let renamed = |name: &str, language: u8| {
+            let mut d = synthetic();
+            let l = layout(&d).unwrap();
+            let at = SECTION + 0x238;
+            l.write(&mut d, at + 8, &encode_text(name, 10, &[0xFF; 10]).unwrap());
+            l.write(&mut d, at + LANGUAGE, &[language]);
+            let sum = checksum(&d[l.sec[1]..], SIZES[1]);
+            d[l.sec[1] + 0xFF6..l.sec[1] + 0xFF8].copy_from_slice(&sum.to_le_bytes());
+            let mut doc = parse(&d).unwrap();
+            doc.set("/Party/Pokémon 1/Species", Value::from("Farfetch'd")).unwrap();
+            let again = parse(&doc.to_bytes().unwrap()).unwrap();
+            assert_eq!(again.view, doc.view);
+            assert_eq!(again.view.pointer("/Party/Pokémon 1/Species").unwrap(), "Farfetch'd");
+            again.view.pointer("/Party/Pokémon 1/Nickname").unwrap().as_str().unwrap().to_string()
+        };
+        assert_eq!(renamed("MUDKIP", 2), "FARFETCH’D");
+        assert_eq!(renamed("MUDKIP", 7), "FARFETCH’D");
+        assert_eq!(renamed("Muddy", 2), "Muddy");
+        // German: Hydropi, and a name that is the same in both languages.
+        assert_eq!(renamed("HYDROPI", 5), "HYDROPI");
+        assert_eq!(renamed("PIKACHU", 5), "PIKACHU");
     }
 
     /// Party stats calculated from base stats match what the game stored (sample saves).

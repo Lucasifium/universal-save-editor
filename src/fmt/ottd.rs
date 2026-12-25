@@ -280,21 +280,18 @@ fn read_int(d: &[u8], at: usize, size: u8, signed: bool) -> Option<i128> {
 fn read_record(d: &[u8], i: &mut usize, end: usize, fields: &[Field], path: &str, out: &mut Map<String, Value>, ints: &mut Vec<(String, Int)>) -> Option<()> {
     for f in fields {
         let p = format!("{path}/{}", f.key);
-        let count = if f.array { gamma(d, i)? as usize } else { 1 };
+        let count = if f.array && f.ty != 10 { gamma(d, i)? as usize } else { 1 };
         if count > 1_000_000 {
             return None;
         }
         match f.ty {
             10 => {
-                // A string: a length and the bytes (text of one-element fields is shown).
-                for _ in 0..count {
-                    let n = gamma(d, i)? as usize;
-                    let s = String::from_utf8_lossy(d.get(*i..*i + n)?).into_owned();
-                    *i += n;
-                    if !f.array {
-                        out.insert(f.key.clone(), Value::String(s));
-                    }
-                }
+                // A string: a length and the bytes. The header marks it as an array too, but
+                // that length is the string's own.
+                let n = gamma(d, i)? as usize;
+                let s = String::from_utf8_lossy(d.get(*i..*i + n)?).into_owned();
+                *i += n;
+                out.insert(f.key.clone(), Value::String(s));
             }
             11 => {
                 let sub = f.sub.as_ref()?;
@@ -441,6 +438,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 }
                 // Only the figures worth editing, kept at the top of the record.
                 let keep = ["money", "current_loan", "max_loan"];
+                // This value stands for "the game's own maximum loan", not for an amount.
+                if m.get("max_loan").and_then(Value::as_i64) == Some(i64::MIN) {
+                    m.remove("max_loan");
+                    found.retain(|(p, _)| !p.ends_with("/max_loan"));
+                }
                 for (p, int) in found {
                     if keep.iter().any(|k| p.ends_with(&format!("/{k}"))) && p.matches('/').count() == 3 {
                         ints.push((p, int));
@@ -550,7 +552,7 @@ mod tests {
     #[test]
     fn a_table_save_is_read_by_field_names() {
         let mut head = Vec::new();
-        for (t, k) in [(10u8, "name"), (7, "money"), (7, "current_loan"), (7, "max_loan"), (4, "face")] {
+        for (t, k) in [(0x1au8, "name"), (7, "money"), (7, "current_loan"), (7, "max_loan"), (4, "face")] {
             head.push(t);
             text(&mut head, k);
         }
@@ -574,6 +576,24 @@ mod tests {
         assert_eq!(again.view.pointer("/Companies/0/max_loan").unwrap(), 500_000);
         assert!(doc.set("/Companies/0/money", serde_json::json!(1_000_000_000_000_000i64)).is_err());
         assert!(doc.set("/Companies/0/current_loan", serde_json::json!(-1)).is_err());
+    }
+
+    #[test]
+    fn the_default_maximum_loan_is_not_shown() {
+        let mut head = Vec::new();
+        for (t, k) in [(0x1au8, "name"), (7, "money"), (7, "max_loan")] {
+            head.push(t);
+            text(&mut head, k);
+        }
+        head.push(0);
+        let mut rec = Vec::new();
+        text(&mut rec, "Rail Co");
+        rec.extend_from_slice(&5i64.to_be_bytes());
+        rec.extend_from_slice(&i64::MIN.to_be_bytes());
+        let doc = parse(&stream(362, &[(b"PLYR", 3, vec![head, rec])])).unwrap();
+        assert_eq!(doc.view.pointer("/Companies/0/name").unwrap(), "Rail Co");
+        assert_eq!(doc.view.pointer("/Companies/0/money").unwrap(), 5);
+        assert!(doc.view.pointer("/Companies/0/max_loan").is_none());
     }
 
     #[test]

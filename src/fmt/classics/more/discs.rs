@@ -50,6 +50,21 @@ pub fn little(key: &str, d: &[u8]) -> bool {
     key.starts_with("sa2") && matches!(d.len(), 0x6000 | 0x10000)
 }
 
+/// Where a row of the table is in this file: a few places of the PC version of Sonic
+/// Adventure 2 are not where the GameCube one has them.
+pub fn offset(key: &str, at: usize, d: &[u8]) -> usize {
+    match (key, at) {
+        _ if !little(key, d) => at,
+        // The three stories and the emblems are a byte later.
+        ("sa2m", 0x288A..=0x288D) => at + 1,
+        // The open gardens are one word and the race medals another, both low byte first.
+        ("sa2c", 0x308F) => 0x308C,
+        ("sa2c", 0x3BEC) => 0x3BED,
+        ("sa2c", 0x3BED) => 0x3BEC,
+        _ => at,
+    }
+}
+
 pub fn columns(key: &str, group: &str, d: &[u8], slots: &[(String, usize)]) -> Option<Vec<(String, usize)>> {
     let base = slots.first()?.1;
     let missions = |step: usize| (0..5).map(|m| (format!("Mission {}", m + 1), base.wrapping_add(m * step))).collect();
@@ -237,9 +252,10 @@ pub fn seal_of(key: &str) -> Option<Checksum> {
             let pc = d.len() == 0x6000;
             let base = if pc { 0usize.wrapping_sub(PC) } else { 0 };
             let at = |o: usize| base.wrapping_add(o);
-            for (i, last) in [0x2D, 0x2B, 7].into_iter().enumerate().filter(|(i, _)| touched.contains(&at(0x288A + i))) {
+            let story = offset("sa2m", 0x288A, d);
+            for (i, last) in [0x2D, 0x2B, 7].into_iter().enumerate().filter(|(i, _)| touched.contains(&at(story + i))) {
                 // Each finished story has an ending of its own.
-                d[at(0x5D13 + i)] = u8::from(d[at(0x288A + i)] == last);
+                d[at(0x5D13 + i)] = u8::from(d[at(story + i)] == last);
             }
             for i in (0..3).filter(|i| touched.contains(&at(0x5858 + i * 0xC4))) {
                 d[at(0x5D16 + i)] = d[at(0x5858 + i * 0xC4)];
@@ -268,11 +284,12 @@ fn emblems(d: &mut [u8], base: usize) {
     for (i, stages) in STAGES.iter().enumerate() {
         let all: Vec<u8> = stages.iter().flat_map(|s| ranks(d, *s)).collect();
         n += all.iter().filter(|r| **r > 0).count();
-        d[at(0x5D0D + i)] = u8::from(all.iter().all(|r| *r == 5));
+        // The last story's flag comes after those of the endings and the boss runs.
+        d[at(if i == 6 { 0x5D19 } else { 0x5D0D + i })] = u8::from(all.iter().all(|r| *r == 5));
     }
-    let flags = (0x5D0D..0x5D19).chain(0x5AA4..0x5AA9).chain(0x5AB1..0x5AB5).chain([0x583C, 0x5849, 0x5856]);
+    let flags = (0x5D0D..0x5D1A).chain(0x5AA4..0x5AA9).chain(0x5AB1..0x5AB5).chain([0x583C, 0x5849, 0x5856]);
     n += flags.filter(|o| d[at(*o)] != 0).count();
-    d[at(0x288D)] = n as u8;
+    d[at(offset("sa2m", 0x288D, d))] = n as u8;
 }
 
 /// The stages of Sonic, Tails, Shadow, Eggman, Knuckles, Rouge and the last story.

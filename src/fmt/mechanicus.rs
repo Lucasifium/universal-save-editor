@@ -95,6 +95,9 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     // The Techpriest being read: (name, fields so far).
     let mut cur: Option<(String, Map<String, Value>, usize)> = None;
     let mut name_hint = (String::new(), String::new());
+    // The indent of the team's list of priests, while inside it. Mission records further on
+    // keep copies of the priests, which are not read.
+    let mut team: Option<usize> = None;
     let mut off = 0usize;
     let add = |leaves: &mut Vec<Leaf>, start: usize, end: usize, text: &str| -> (usize, Value) {
         let id = leaves.len();
@@ -119,6 +122,17 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
         if line.contains("SaveDataArkMechanicusResources") {
             in_resources = true;
             continue;
+        }
+        let body = line.trim_start();
+        let indent = line.len() - body.len();
+        if body.starts_with("\"techpriestsData\":") {
+            team = Some(indent);
+            name_hint = (String::new(), String::new());
+            continue;
+        }
+        if body.starts_with('}') && team.is_some_and(|t| indent <= t) {
+            team = None;
+            finish(&mut cur, &mut priests);
         }
         if let Some(n) = string_line(line, "firstname") {
             name_hint.0 = n;
@@ -147,7 +161,7 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
                 ark.insert(label.into(), v);
                 editable.insert(child("/Ark", label), id);
             }
-            "level" => {
+            "level" if team.is_some() => {
                 finish(&mut cur, &mut priests);
                 let (id, v) = add(&mut leaves, s, e, text);
                 let mut m = Map::new();
@@ -219,7 +233,7 @@ pub fn companions(path: &Path, bytes: &[u8]) -> Vec<(PathBuf, Vec<u8>)> {
 mod tests {
     use super::*;
 
-    const S: &str = "{\n    \"$id\": 0,\n    \"$type\": \"0|Mechanicus.Saves.SaveDataArkMechanicus, Assembly-CSharp\",\n    \"resources\": {\n        \"$id\": 5,\n        \"$type\": \"8|Mechanicus.Saves.SaveDataArkMechanicusResources, Assembly-CSharp\",\n        \"data\": 96\n    },\n    \"list\": [\n        $eref:3\n    ],\n    \"firstname\": \"\",\n    \"lastname\": \"Arturo\",\n    \"level\": 20,\n    \"xp\": 5,\n    \"skillTreePoints\": 7,\n    \"cognitionBonusPoint\": 6\n}\n";
+    const S: &str = "{\n    \"$id\": 0,\n    \"$type\": \"0|Mechanicus.Saves.SaveDataArkMechanicus, Assembly-CSharp\",\n    \"resources\": {\n        \"$id\": 5,\n        \"$type\": \"8|Mechanicus.Saves.SaveDataArkMechanicusResources, Assembly-CSharp\",\n        \"data\": 96\n    },\n    \"list\": [\n        $eref:3\n    ],\n    \"team\": {\n        \"techpriestsData\": {\n            \"firstname\": \"\",\n            \"lastname\": \"Arturo\",\n            \"level\": 20,\n            \"xp\": 5,\n            \"skillTreePoints\": 7\n        }\n    },\n    \"deployments\": {\n        \"lastname\": \"Arturo\",\n        \"level\": 3,\n        \"currentLife\": 8\n    },\n    \"cognitionBonusPoint\": 6\n}\n";
 
     #[test]
     fn blackstone_and_priest_edit_in_place() {
@@ -227,6 +241,9 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), S.as_bytes());
         assert_eq!(doc.view["Ark"]["Blackstone"], 96);
         assert_eq!(doc.view["Techpriests"][0]["Name"], "Arturo");
+        // The copy of a priest in a mission record is not a second priest, nor its health his.
+        assert_eq!(doc.view["Techpriests"].as_array().unwrap().len(), 1);
+        assert!(doc.view["Techpriests"][0].get("Health").is_none());
         doc.set("/Ark/Blackstone", Value::from(5000)).unwrap();
         doc.set("/Techpriests/0/Skill points", Value::from(99)).unwrap();
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();

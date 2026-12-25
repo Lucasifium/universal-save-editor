@@ -106,7 +106,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, name) in CHARACTERS.iter().enumerate() {
         let s = r.party() * i;
         b.ranged(&["Party", name, "Level"], s + r.sh(0x166f), Kind::U8, 1, 99);
-        b.ranged(&["Party", name, "Experience"], s + r.sh(0x25e8), Kind::U32, 0, 9_999_999);
+        // There is one experience count, Sora's; it doesn't repeat for the others.
+        if i == 0 {
+            b.ranged(&["Party", name, "Experience"], r.sh(0x25e8), Kind::U32, 0, 9_999_999);
+        }
         b.ranged(&["Party", name, "HP"], s + r.sh(0x1664), Kind::U8, 1, 255);
         b.ranged(&["Party", name, "Max HP"], s + r.sh(0x1665), Kind::U8, 1, 255);
         b.ranged(&["Party", name, "MP"], s + r.sh(0x1666), Kind::U8, 0, 255);

@@ -816,8 +816,8 @@ Close the game before you save here. The other items and the story flags are in 
 Warp Crystals
 = Işınlanma kristalleri
 
-Game screen: money, level, health, and the weapons, crafting parts and supplies you carry or keep in storage
-= Oyun ekranı: para, seviye, sağlık ve üzerinizdeki ya da depodaki silahlar, üretim parçaları ve malzemeler
+Game screen: money, and the weapons, crafting parts and supplies you carry or keep in storage
+= Oyun ekranı: para ve üzerinizdeki ya da depodaki silahlar, üretim parçaları ve malzemeler
 
 Game screen: pesos and Warp Crystals. The other items and the story flags are in the Tree
 = Oyun ekranı: peso ve ışınlanma kristalleri. Diğer eşyalar ve hikâye işaretleri ağaçtadır
@@ -7511,6 +7511,15 @@ Stone Tablet Fragments
 Game screen: Lily's level, blight (experience) and prayer heals, Stagnant Blight, Furious Blight and Ancient Souls, every spirit's level, and any spirit, relic or ability to add
 = Oyun ekranı: Lily'nin seviyesi, blight'ı (deneyim) ve dua iyileştirmeleri, Stagnant Blight, Furious Blight ve Ancient Souls, ile her ruhun seviyesi. Ayrıca eklenebilecek ruhlar, kalıntılar ve yetenekler
 
+Oxygen (base)
+= Oksijen (temel)
+
+Food (base)
+= Yiyecek (temel)
+
+Water (base)
+= Su (temel)
+
 # src/game_ui/monster_train.rs
 
 Pyre health
@@ -9900,6 +9909,9 @@ AllManagers.dat.bson from AppData\\LocalLow\\Fallen Tree Games Ltd\\American Fug
 Ammo carried
 = Yedek cephane
 
+Ammo in the item box
+= Eşya sandığındaki cephane
+
 Aragami2.lin from AppData\\LocalLow\\Lince Works\\Aragami 2. Money and experience of every save slot. Close the game first.
 = AppData\LocalLow\Lince Works\Aragami 2 içindeki Aragami2.lin. Her kaydın parası ve deneyimi. Önce oyunu kapat.
 
@@ -10112,6 +10124,12 @@ Star keys found
 
 Star keys in the bag
 = Çantadaki yıldız anahtarlar
+
+Supplies carried
+= Taşınan erzak
+
+Supplies in the item box
+= Eşya sandığındaki erzak
 
 Tech
 = Teknik
@@ -15680,8 +15698,8 @@ Your channel
 Youtubers
 = YouTuber'lar
 
-<name>_<date>.yls in the Saves folder (a SQLite database, written back as one). The first row of each table is yours; the other youtuber and channel rows are the game's rivals and friends.
-= Saves klasöründeki <name>_<date>.yls (bir SQLite veritabanı, tek parça olarak geri yazılır). Her tablonun ilk satırı sizindir; diğer youtuber ve kanal satırları oyunun rakipleri ve arkadaşlarıdır.
+<name>_<date>.yls in the Saves folder (a SQLite database, written back as one). You are the first youtuber row, and your channel is the one that youtuber owns; the other youtubers and channels are the game's rivals and friends.
+= Saves klasöründeki <name>_<date>.yls (bir SQLite veritabanı, tek parça olarak geri yazılır). Youtuber'ların ilk satırı sizsiniz ve kanalınız o youtuber'ın sahip olduğu kanaldır; diğer youtuber'lar ve kanallar oyunun rakipleri ve arkadaşlarıdır.
 
 CurrentPlayerSave.sav: the pilot's permanent progress. DNA fragments buy perks in the Lab; every perk shows its level and whether it is still locked. Credits, resources and the ship of a run are in the run's own save files.
 = CurrentPlayerSave.sav: pilotun kalıcı ilerlemesi. DNA parçaları Laboratuvar'da avantaj satın alır; her avantaj seviyesini ve hâlâ kilitli olup olmadığını gösterir. Bir oyun turunun kredileri, kaynakları ve gemisi o turun kendi kayıt dosyalarındadır.
@@ -17528,12 +17546,6 @@ Cognition bonus points
 Coin record
 = Para rekoru
 
-Coins (Cuphead)
-= Paralar (Cuphead)
-
-Coins (Mugman)
-= Paralar (Mugman)
-
 Coins and ammo
 = Paralar ve mühimmat
 
@@ -18843,9 +18855,6 @@ Followers
 
 Followers gained in total
 = Toplamda kazanılan takipçiler
-
-Food (maximum)
-= Yiyecek (en fazla)
 
 Food level
 = Yiyecek seviyesi
@@ -20974,9 +20983,6 @@ Owned
 Oxygen
 = Oksijen
 
-Oxygen (maximum)
-= Oksijen (azami)
-
 P
 = P
 
@@ -21444,9 +21450,6 @@ Rangers
 
 Rank
 = Rütbe
-
-Rank 0 is Squaddie… 7 is Colonel. Stats are the soldier's own, before armour and items.
-= Rütbe 0 Squaddie… 7 Colonel'dir. İstatistikler zırh ve eşyalardan önce askerin kendisine aittir.
 
 Rank goes from 0 (Intern) up; the game works it out again from experience after a round. Credits, the quota and the ship are in LCSaveFile1 to LCSaveFile3.
 = Rütbe 0'dan (Intern) başlar; oyun bir turdan sonra rütbeyi deneyimden yeniden hesaplar. Krediler, kota ve gemi LCSaveFile1 ile LCSaveFile3 arasındadır.
@@ -23035,9 +23038,6 @@ Tax
 Teams beaten
 = Yenilen takımlar
 
-Tears collected (total)
-= Toplanan gözyaşları (toplam)
-
 Tears of Atonement
 = Tears of Atonement
 
@@ -23769,9 +23769,6 @@ Warehouses unlocked
 
 Wasteland 3
 = Wasteland 3
-
-Water (maximum)
-= Su (azami)
 
 Water Breath
 = Water Breath
@@ -29421,6 +29418,9 @@ Click a flag to turn it on or off. These are the game's own story records: chang
 Rank 0 is Rookie … 7 is Colonel (8 Brigadier with some classes). A stat sets the soldier's current, maximum and base value together, so a wounded soldier is healed to it. A blank cell is a value the game left at its default.
 = Rütbe 0 Acemi … 7 Albay'dır (bazı sınıflarla 8 Tuğgeneral). Bir istatistik askerin mevcut, azami ve temel değerini birlikte ayarlar, bu yüzden yaralı bir asker o değere kadar iyileştirilir. Boş bir hücre, oyunun varsayılan bıraktığı bir değerdir.
 
+Rank 0 is Rookie, 1 is Squaddie… 7 is Colonel. Stats are the soldier's own, before armour and items.
+= Rütbe 0 Acemi, 1 Er … 7 Albay'dır. İstatistikler zırh ve eşyalar hesaba katılmadan askerin kendi değerleridir.
+
 Characters are numbered in the order the save keeps them (Cloud is usually first). The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
 = Karakterler kaydın tuttuğu sırayla numaralandırılır (Cloud genellikle ilktir). Oyun maks. HP ve MP'yi seviye ve teçhizattan yeniden hesaplayabilir, bu yüzden kalıcı değişiklikler için seviyeyi ve deneyimi birlikte artırın.
 
@@ -30646,6 +30646,9 @@ Gyorg
 
 Health (quarter hearts)
 = Sağlık (çeyrek kalp)
+
+Maximum health (quarter hearts)
+= Azami sağlık (çeyrek kalp)
 
 Heart Container
 = Kalp Kabı
@@ -37985,9 +37988,6 @@ Slot 3: Tiny Kong
 Sniper
 = Sniper
 
-Super Slam
-= Super Slam
-
 The Main Event
 = The Main Event
 
@@ -41237,9 +41237,6 @@ Magick Archer
 
 Sorcerer
 = Sorcerer
-
-Mystic Spearhand
-= Mystic Spearhand
 
 Vocation experience
 = Meslek deneyimi
@@ -47503,6 +47500,12 @@ A ticked boss is marked defeated: the fight is gone and its rewards and story st
 
 The New Game+ cycle sets how strong enemies are the next time you load the game; 0 is the first playthrough. Your story progress isn't changed.
 = New Game+ döngüsü, oyunu bir sonraki yüklediğinizde düşmanların ne kadar güçlü olacağını belirler; 0 ilk oynayıştır. Hikâye ilerlemeniz değişmez.
+
+The load screen shows the new name too. Up to 16 characters.
+= Yükleme ekranı da yeni ismi gösterir. En fazla 16 karakter.
+
+The New Game+ cycle is only shown here; 0 is the first playthrough.
+= New Game+ döngüsü burada yalnızca gösterilir; 0 ilk oynayıştır.
 
 A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
 = Şifresi çözülmüş bir PS4 kaydı veya shadPS4\user\savedata\1\<CUSA kimliği>\SPRJ0005
@@ -57259,6 +57262,9 @@ Game screen: health, souls and mana
 
 A .sacred2save file from the Sacred 2 folder. Gold, attributes and skills. Close the game first.
 = Sacred 2 klasöründeki bir .sacred2save dosyası. Altın, nitelikler ve yetenekler. Önce oyunu kapat.
+
+Assigned attribute points
+= Dağıtılan özellik puanları
 
 Game screen: gold, attributes and skills
 = Oyun ekranı: altın, nitelikler ve yetenekler

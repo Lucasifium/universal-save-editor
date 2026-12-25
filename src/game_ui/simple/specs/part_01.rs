@@ -740,7 +740,7 @@ pub(super) const CUPHEAD: Spec = Spec {
     kind: None,
     markers: &["/inventories/playerOne/money", "/coinManager", "/statictics/playerOne"],
     subtitle: "A cuphead_player_data_v1_slot_<n>.sav (plain JSON). Coins, deaths, wishes and unlocks, the weapons, supers and charms each player owns and has equipped, and each level's grade (0 is D-, 11 is A+, 12 is S, 13 is P) and hardest difficulty beaten (0 Simple, 1 Normal, 2 Expert).",
-    tiles: &[("Coins (Cuphead)", "/inventories/playerOne/money"), ("Coins (Mugman)", "/inventories/playerTwo/money"), ("Wishes left", "/djimmiWishes")],
+    tiles: &[("Coins, player 1", "/inventories/playerOne/money"), ("Coins, player 2", "/inventories/playerTwo/money"), ("Wishes left", "/djimmiWishes")],
     sections: &[
         Section {
             title: "Coins and deaths",

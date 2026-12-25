@@ -82,7 +82,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Characters", &who, "Hit points"], at, Kind::U16, 0, HIT_POINTS_MOST);
         b.ranged(&["Characters", &who, "Max hit points"], at + 2, Kind::U16, 1, HIT_POINTS_MOST);
         b.ranged(&["Characters", &who, "Experience"], at + 4, Kind::U16, 0, MOST);
-        for (n, o) in [("Strength", 6), ("Dexterity", 8), ("Intelligence", 10), ("Magic", 12)] {
+        for (n, o) in [("Strength", 6), ("Dexterity", 8), ("Intelligence", 10), ("Magic points", 12)] {
             b.ranged(&["Attributes", &who, n], at + o, Kind::U16, 0, FEW);
         }
         b.named(&["Equipment", &who, "Weapon"], at + 16, Kind::U16, &WEAPONS);

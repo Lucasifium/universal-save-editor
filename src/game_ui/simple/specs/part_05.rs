@@ -1709,7 +1709,6 @@ pub(super) const SUNSHINE: Spec = Spec {
         ("Around the last platform (9)", "/Mario 1/Corona Mountain/Blue Coins/Around the last platform (9)"),
     ] },
     Section { title: "Mario 1: Corona Mountain: events", rows: &[
-        ("Location unlocked", "/Mario 1/Corona Mountain/Events/Location unlocked"),
         ("Location visited", "/Mario 1/Corona Mountain/Events/Location visited"),
     ] },
     Section { title: "Mario 2: General", rows: &[
@@ -2173,7 +2172,6 @@ pub(super) const SUNSHINE: Spec = Spec {
         ("Around the last platform (9)", "/Mario 2/Corona Mountain/Blue Coins/Around the last platform (9)"),
     ] },
     Section { title: "Mario 2: Corona Mountain: events", rows: &[
-        ("Location unlocked", "/Mario 2/Corona Mountain/Events/Location unlocked"),
         ("Location visited", "/Mario 2/Corona Mountain/Events/Location visited"),
     ] },
     Section { title: "Mario 3: General", rows: &[
@@ -2637,7 +2635,6 @@ pub(super) const SUNSHINE: Spec = Spec {
         ("Around the last platform (9)", "/Mario 3/Corona Mountain/Blue Coins/Around the last platform (9)"),
     ] },
     Section { title: "Mario 3: Corona Mountain: events", rows: &[
-        ("Location unlocked", "/Mario 3/Corona Mountain/Events/Location unlocked"),
         ("Location visited", "/Mario 3/Corona Mountain/Events/Location visited"),
     ] },
     ],

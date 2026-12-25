@@ -4,7 +4,7 @@
 //! The section table and the field positions follow AdmiralCurtiss/HyoutaTools (MIT; see THIRD_PARTY_NOTICES.md),
 //! including the 3072 item counts (u32 each) at 0x38 in `PARTY_DATA`, indexed by item id.
 
-use super::bytes::size_at;
+use super::bytes::{le32, size_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -71,6 +71,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         ] {
             b.ranged(&["Characters", who, label], at + off, Kind::U32, 0, hi);
         }
+        // The save list's copy of the four in the party: number, level, HP, max HP, TP, max TP.
+        if let Some(head) = (0..4).map(|i| 0x144 + i * 0x38).find(|&h| le32(d, h) as usize == n) {
+            for (label, off) in [("Level", 4), ("HP", 8), ("Max HP", 12), ("TP", 16), ("Max TP", 20)] {
+                b.mirror(&["Characters", who, label], head + off);
+            }
+        }
     }
     Ok(b.finish(KIND, Checksum::None))
 }
@@ -89,6 +95,7 @@ mod tests {
             assert_eq!(doc.to_bytes().unwrap(), d);
             doc.set("/Party/Gald", 5_000_000.into()).unwrap();
             doc.set("/Characters/Yuri/Level", 99.into()).unwrap();
+            doc.set("/Characters/Yuri/HP", 1234.into()).unwrap();
             doc.set("/Items/Apple Gel", 12.into()).unwrap();
             doc.set("/Synthesis materials/Aphid", 0.into()).unwrap();
             let out = doc.to_bytes().unwrap();
@@ -96,6 +103,9 @@ mod tests {
             assert_eq!(again.view.pointer("/Party/Gald"), Some(&serde_json::Value::from(5_000_000)));
             assert_eq!(u32::from_le_bytes(out[0x20..0x24].try_into().unwrap()), 5_000_000);
             assert_eq!(again.view.pointer("/Characters/Yuri/Level"), Some(&serde_json::Value::from(99)));
+            for head in (0..4).map(|i| 0x144 + i * 0x38).filter(|&h| le32(&out, h) == 1) {
+                assert_eq!((le32(&out, head + 4), le32(&out, head + 8)), (99, 1234));
+            }
             let party = sections(&out).unwrap().into_iter().find(|s| s.0 == "PARTY_DATA").unwrap().1;
             assert_eq!(u32::from_le_bytes(out[party + 0x38 + 4..party + 0x3c + 4].try_into().unwrap()), 12);
             assert_eq!(again.view.pointer("/Items/Apple Gel"), Some(&serde_json::Value::from(12)));

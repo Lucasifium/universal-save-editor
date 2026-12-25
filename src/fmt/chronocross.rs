@@ -260,16 +260,9 @@ pub fn pack(o: &[u8]) -> Vec<u8> {
     w.d
 }
 
-/// Copies of a base stat that the game keeps next to it (offset of the base, of its copies).
-const MIRRORS: &[(usize, &[(usize, usize)])] = &[
-    (0x3a, &[(0xe0, 2)]),
-    (0x3c, &[(0xe4, 1), (0xe5, 1)]),
-    (0x3d, &[(0xe8, 1), (0xe9, 1)]),
-    (0x3e, &[(0xe6, 1), (0xe7, 1)]),
-    (0x3f, &[(0xea, 1), (0xeb, 1)]),
-    (0x40, &[(0xec, 1), (0xed, 1)]),
-    (0x41, &[(0xee, 1), (0xef, 1)]),
-];
+/// Copies of a base stat that the game keeps next to it (offset of the base, of its copy). The byte
+/// after each one-byte copy holds something else and is left as it is.
+const MIRRORS: &[(usize, usize)] = &[(0x3a, 0xe0), (0x3c, 0xe4), (0x3d, 0xe8), (0x3e, 0xe6), (0x3f, 0xea), (0x40, 0xec), (0x41, 0xee)];
 
 const PARTY: usize = 0xaa00;
 const CHAR: usize = 0xcc;
@@ -286,14 +279,12 @@ fn repack(a: &mut Vec<u8>) {
             continue;
         }
         let (c, rel) = ((t - U - PARTY) / CHAR, (t - U - PARTY) % CHAR);
-        for (base, copies) in MIRRORS {
-            let wid = if *base == 0x3a { 2 } else { 1 };
-            if rel >= *base && rel < base + wid {
+        for &(base, copy) in MIRRORS {
+            let wid = if base == 0x3a { 2 } else { 1 };
+            if rel >= base && rel < base + wid {
                 let at = U + PARTY + c * CHAR;
                 let v = get(a, at + base, wid);
-                for (off, n) in *copies {
-                    set(a, at + off, *n, v);
-                }
+                set(a, at + copy, wid, v);
             }
         }
     }
@@ -391,6 +382,24 @@ mod tests {
         let q = pack(&u);
         // Fields cover the whole packed run, so unpacking what was packed gives the same data.
         assert_eq!(unpack(&q), u);
+    }
+
+    #[test]
+    fn a_stat_and_its_copy_change() {
+        let at = PARTY;
+        let mut o = vec![0u8; UNPACKED];
+        o[at + 0xe5] = 1;
+        let mut d = vec![0u8; 0x2000];
+        d[..4].copy_from_slice(b"SC\x11\x01");
+        d[4..12].copy_from_slice(&[0x82, 0x62, 0x82, 0x67, 0x82, 0x71, 0x82, 0x6e]);
+        d[PACK_FROM..PACK_FROM + PACK_LEN].copy_from_slice(&pack(&o));
+        let sum: u32 = d[..0x1ff8].iter().map(|b| u32::from(*b)).sum();
+        d[0x1ffc..].copy_from_slice(&sum.to_le_bytes());
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Party/01 Character/Strength", 50.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        let u = unpack(&out[PACK_FROM..PACK_FROM + PACK_LEN]);
+        assert_eq!((u[at + 0x3c], u[at + 0xe4], u[at + 0xe5]), (50, 50, 1));
     }
 
     #[test]

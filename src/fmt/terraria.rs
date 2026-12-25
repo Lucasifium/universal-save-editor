@@ -606,6 +606,14 @@ mod tests {
     }
 
     #[test]
+    fn every_modifier_has_its_own_name() {
+        for id in 0..=u8::MAX {
+            assert_eq!(prefix_id(&prefix_name(id)), Some(id), "{id}");
+        }
+        assert_eq!(prefix_id("Quick (accessory)"), Some(76));
+    }
+
+    #[test]
     fn version_319_laid_out_like_1_4_4_still_reads() {
         // Some files that say 1.4.5 (version 319) have no extra bytes: the 1.4.4 layout must still open.
         let mut d = synthetic(279, &[(0, 4, 1)], &[]);

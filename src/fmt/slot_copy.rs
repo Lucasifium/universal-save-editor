@@ -16,7 +16,7 @@
 
 use super::bytes::{be16_or_0, le16_or_0};
 use super::containers::{bnd4_entries, bnd4_open, bnd4_replace, Bnd4Entry};
-use super::{chronotrigger as ct, ff6snes as ff6, ff7, sm64, supermetroid as smetroid, zelda64 as oot, zelda_lttp as lttp};
+use super::{chronotrigger as ct, ff6snes as ff6, ff7, fromsoft, sm64, supermetroid as smetroid, zelda64 as oot, zelda_lttp as lttp};
 use crate::i18n::{tr, trf};
 
 /// What a slot holds, as the game's own file menu would show it.
@@ -121,6 +121,8 @@ const ER_SLOTS: usize = 10;
 const ACTIVE: usize = 0x1954;
 const SUMMARY: usize = 0x195E;
 const SUMMARY_LEN: usize = 0x24C;
+/// The name's bytes at the start of a summary; the level follows.
+const SUMMARY_NAME: usize = 0x22;
 const PROFILE_LEN: usize = 0x6_0000;
 
 /// What the Elden Ring title screen shows for a slot.
@@ -198,6 +200,36 @@ fn er_copy(d: &[u8], from: usize, to: usize) -> Result<Vec<u8>, String> {
     let (a, b) = (SUMMARY + from * SUMMARY_LEN, SUMMARY + to * SUMMARY_LEN);
     p.copy_within(a..a + SUMMARY_LEN, b);
     bnd4_replace(&out, "USER_DATA010", &p, None, &[])
+}
+
+/// The title screen shows the name in USER_DATA010, so a character's new name goes there too.
+/// `before` is the archive as it was opened and `out` the one with `entry` already replaced by
+/// `data`; it comes back as it is unless an Elden Ring character's name changed.
+pub fn er_sync_name(before: &[u8], entry: &str, data: &[u8], out: Vec<u8>) -> Result<Vec<u8>, String> {
+    if data.len() != fromsoft::ER_SLOT {
+        return Ok(out);
+    }
+    let Some(slot) = (0..ER_SLOTS).find(|&i| slot_name(i) == entry) else { return Ok(out) };
+    let name = |d: &[u8]| fromsoft::summary(d).and_then(|s| s.0);
+    match (er_block(before, slot).and_then(|b| name(&b)), name(data)) {
+        (Some(old), Some(new)) if old != new => er_rename(out, slot, &new),
+        _ => Ok(out),
+    }
+}
+
+/// Writes `name` into the slot's summary; a slot without one (no name in it) is left alone.
+fn er_rename(d: Vec<u8>, slot: usize, name: &str) -> Result<Vec<u8>, String> {
+    let Some((_, mut p)) = profile(&d) else { return Ok(d) };
+    let field = &mut p[SUMMARY + slot * SUMMARY_LEN..][..SUMMARY_NAME];
+    if field[..2] == [0, 0] {
+        return Ok(d);
+    }
+    field.fill(0);
+    // The last of the 17 characters stays zero.
+    for (to, u) in field[..SUMMARY_NAME - 2].chunks_exact_mut(2).zip(name.encode_utf16()) {
+        to.copy_from_slice(&u.to_le_bytes());
+    }
+    bnd4_replace(&d, "USER_DATA010", &p, None, &[])
 }
 
 // ---------------------------------------------------------------- Final Fantasy VII (PC)
@@ -628,6 +660,24 @@ pub(crate) mod tests {
         let out = check_copy(&d, 3, 0);
         assert_eq!(er_slots(&out).unwrap()[0], ErSlot { active: true, name: "Other".into(), level: 40 });
         assert!(copy(&d, 5, 6).is_err(), "an empty slot can't be copied");
+    }
+
+    #[test]
+    fn elden_ring_new_name_in_the_summary() {
+        let d = elden_ring(&[(0, "Tarnished", 125), (3, "Other", 40)]);
+        let out = er_rename(d.clone(), 3, "Maid").unwrap();
+        // `er_slots` opens USER_DATA010 only when its MD5 is right.
+        let s = er_slots(&out).unwrap();
+        assert_eq!(s[3], ErSlot { active: true, name: "Maid".into(), level: 40 });
+        assert_eq!(s[0], er_slots(&d).unwrap()[0]);
+        let at = SUMMARY + 3 * SUMMARY_LEN;
+        let (p, was) = (profile(&out).unwrap().1, profile(&d).unwrap().1);
+        assert!(p[at + 8..at + SUMMARY_NAME].iter().all(|&b| b == 0), "nothing of the longer name is left");
+        assert_eq!((&p[..at], &p[at + SUMMARY_NAME..]), (&was[..at], &was[at + SUMMARY_NAME..]));
+        assert!((0..ER_SLOTS).all(|i| er_block(&out, i) == er_block(&d, i)));
+        let out = er_rename(d.clone(), 0, "SixteenCharsName").unwrap();
+        assert_eq!(er_slots(&out).unwrap()[0], ErSlot { active: true, name: "SixteenCharsName".into(), level: 125 });
+        assert_eq!(er_rename(d.clone(), 5, "Nobody").unwrap(), d, "an empty slot has no summary");
     }
 
     #[test]

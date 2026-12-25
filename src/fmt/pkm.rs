@@ -700,6 +700,16 @@ impl Pk {
         self.seal();
         encrypt(self.g, &self.d)
     }
+    /// The language of the game it was caught in.
+    fn language(&self) -> u8 {
+        self.d[match self.g {
+            Gen::G4 | Gen::G5 => 0x17,
+            Gen::G6 | Gen::G7 | Gen::G7b => 0xE3,
+            Gen::G8 | Gen::G8b => 0xE2,
+            Gen::G8a => 0xF2,
+            Gen::G9 => 0xD5,
+        }]
+    }
     pub fn text(&self, o: usize, len: usize) -> Option<String> {
         decode_text(txt_kind(self.g), &self.d[o..o + len])
     }
@@ -740,6 +750,12 @@ pub fn txt_kind(g: Gen) -> Txt {
         Gen::G5 => Txt::U16F,
         _ => Txt::U16Z,
     }
+}
+
+/// Are the species called what they are in English in this language (as the games number them)?
+/// They are in Italian and Spanish, but not in Japanese, French, German, Korean and Chinese.
+pub fn english_species(language: u8) -> bool {
+    !matches!(language, 1 | 3 | 5 | 8 | 9 | 10)
 }
 
 /// Bytes of a Pokémon nickname / trainer name field.
@@ -972,10 +988,14 @@ impl PkBackend {
         let same = b.abil[slot];
         Some(name(if same == 0 || slot == 2 && self.gen == Gen::G4 { b.abil[0] } else { same }))
     }
-    /// A Pokémon without a nickname of its own is called what its species is.
+    /// A Pokémon without a nickname of its own is called what its species is. One from a game in a
+    /// language whose names aren't here keeps the name it has.
     fn nickname_after(&self, mon: usize, species: usize, view: &Value) -> Option<String> {
         let now = view.pointer(&self.p(mon, "Nickname"))?.as_str()?;
         if view.pointer(&self.p(mon, "Egg")).is_some() || !names().species[1..].iter().any(|s| s.eq_ignore_ascii_case(now)) {
+            return None;
+        }
+        if !self.stored(mon).is_some_and(|pk| english_species(pk.language())) {
             return None;
         }
         let name = &names().species[species];

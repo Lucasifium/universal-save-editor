@@ -150,7 +150,7 @@ cols = [
     ["Strength", "/Strength"],
     ["Dexterity", "/Dexterity"],
     ["Intelligence", "/Intelligence"],
-    ["Magic", "/Magic"],
+    ["Magic points", "/Magic points"],
 ]
 
 [[tables]]

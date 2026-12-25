@@ -535,6 +535,16 @@ fn locate(d: &[u8], vigor: usize) -> Option<Located> {
     Some(Located { lists, equipped, used_end, flags_at, refill_at: ammo, acquired_at, spells_at: end, wheel_at: equip_items + EQUIP_ITEMS_LEN, gestures_at })
 }
 
+/// The New Game+ cycle (0 is the first playthrough), from event flags 50 to 57: the game keeps
+/// the one for the current cycle set. `None` unless exactly one of them is.
+pub fn cycle(d: &[u8], vigor: usize) -> Option<u32> {
+    let at = locate(d, vigor)?.flags_at?;
+    // A byte holds eight flags, the lowest number in its highest bit.
+    let mut on = (0..8).filter(|n| d[at + (50 + n) / 8] & (0x80 >> ((50 + n) % 8)) != 0);
+    let n = on.next()?;
+    on.next().is_none().then_some(n as u32)
+}
+
 fn is_spell(id: u32) -> bool {
     (4000..8000).contains(&id) || (2_004_000..2_008_000).contains(&id)
 }
@@ -2216,6 +2226,11 @@ pub mod tests {
         let start = ga_start(d);
         d[start..start + t.len()].copy_from_slice(&t);
         start + t.len() + 0x34
+    }
+
+    /// Where the event flags start (after `mark_end`).
+    pub fn flags_at(d: &[u8], vigor: usize) -> Option<usize> {
+        locate(d, vigor)?.flags_at
     }
 
     /// Writes the "2" that `walk_to_end` checks (after the lists are laid out).

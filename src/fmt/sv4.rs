@@ -4,8 +4,10 @@
 //! data is a fixed 2,065,676-byte park record. Field positions follow OpenRCT2's `S4` structure
 //! (GPL-3.0; see THIRD_PARTY_NOTICES.md). Money is kept in tenths of a currency unit.
 //!
-//! The four bytes after the packed data are not the byte sum OpenRCT2 writes (none of 85 public
-//! saves matches it), so they are kept as they were.
+//! The four bytes after the packed data are a checksum of it: every byte is added into the low
+//! byte of a 32-bit sum, which is then rotated left by 3, and a number that depends on the game
+//! version is added (OpenRCT2 tells the versions apart by it). After an edit the sum is taken
+//! again and the same number added.
 
 use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
@@ -22,9 +24,14 @@ const MAX_LOAN: usize = 0x19_9548;
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Packed {
-    tail: [u8; 4],
+    /// The stored checksum less the sum of the packed data.
+    version: u32,
     original: Arc<Vec<u8>>,
     file: Arc<Vec<u8>>,
+}
+
+fn sum(packed: &[u8]) -> u32 {
+    packed.iter().fold(0, |s: u32, &b| (s & !0xFF | u32::from((s as u8).wrapping_add(b))).rotate_left(3))
 }
 
 /// Cheap test before any unpacking.
@@ -52,7 +59,8 @@ pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
     if !plausible(&inner) {
         return None;
     }
-    Some((Packed { tail: d[body..].try_into().ok()?, original: Arc::new(inner.clone()), file: Arc::new(d.to_vec()) }, inner))
+    let version = u32::from_le_bytes(d[body..].try_into().ok()?).wrapping_sub(sum(&d[..body]));
+    Some((Packed { version, original: Arc::new(inner.clone()), file: Arc::new(d.to_vec()) }, inner))
 }
 
 pub fn close(p: &Packed, data: &[u8]) -> Result<Vec<u8>, String> {
@@ -63,7 +71,8 @@ pub fn close(p: &Packed, data: &[u8]) -> Result<Vec<u8>, String> {
         return Ok((*p.file).clone());
     }
     let mut out = rle_encode(data);
-    out.extend_from_slice(&p.tail);
+    let check = sum(&out).wrapping_add(p.version);
+    out.extend_from_slice(&check.to_le_bytes());
     Ok(out)
 }
 
@@ -101,12 +110,12 @@ mod tests {
 
     fn file(inner: &[u8]) -> Vec<u8> {
         let mut f = rle_encode(inner);
-        f.extend_from_slice(&[0x6a, 0xbe, 0xc9, 0x04]);
+        f.extend_from_slice(&sum(&f).wrapping_add(120_001).to_le_bytes());
         f
     }
 
     #[test]
-    fn reads_edits_and_keeps_the_tail() {
+    fn reads_edits_and_sums_again() {
         let f = file(&park());
         let (p, inner) = open(&f).unwrap();
         let mut doc = parse(&inner).unwrap();
@@ -115,7 +124,8 @@ mod tests {
         assert_eq!(close(&p, &doc.to_bytes().unwrap()).unwrap(), f);
         doc.set("/Park/Cash", serde_json::json!(99999.5)).unwrap();
         let out = close(&p, &doc.to_bytes().unwrap()).unwrap();
-        assert_eq!(&out[out.len() - 4..], &[0x6a, 0xbe, 0xc9, 0x04]);
+        let (packed, check) = out.split_at(out.len() - 4);
+        assert_eq!(check, sum(packed).wrapping_add(120_001).to_le_bytes());
         let (_, again) = open(&out).unwrap();
         assert_eq!(i32_at(&again, CASH), Some(999_995));
         assert_eq!(i32_at(&again, LOAN), Some(150_000));

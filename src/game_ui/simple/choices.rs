@@ -59,6 +59,12 @@ pub const TOTALS: &[(&str, &str, &str)] = &[("PAYDAY 2", "/SkillTreeManager/spec
 /// is set to the same number, so the two never disagree. A copy that is a yes or no ("owned" beside
 /// a count) is set to whether the number is above 0, and a copy kept as text stays text.
 pub const MIRRORS: &[(&str, &str, &str)] = &[
+    // The persistent manager keeps the Tears in hand again.
+    ("Blasphemous", "/commonElements/ID_STATS/currentValues/Purge", "/commonElements/ID_PERSISTENT_MANAGER/Purge"),
+    // The line under <info> is the load menu's; the faction's account and the statistic hold the
+    // same credits (the account's other places are added in `copies`).
+    ("X Rebirth", "/savegame/info/player/@money", "/savegame/universe/factions/faction/=?@id=player/account/@amount"),
+    ("X Rebirth", "/savegame/info/player/@money", "/savegame/stats/stat/=?@id=money_player/@value"),
     ("The Banner Saga", "/caravans/=?name=rookcaravan/legend/renown", "/caravans/=?name=rookcaravan/vars/renown"),
     ("The Banner Saga", "/caravans/=?name=hakoncaravan/legend/renown", "/caravans/=?name=hakoncaravan/vars/renown"),
     ("The Banner Saga 2", "/caravans/=?name=hero_caravan/legend/renown", "/caravans/=?name=hero_caravan/vars/renown"),
@@ -72,6 +78,17 @@ pub const MIRRORS: &[(&str, &str, &str)] = &[
     ("ABZÛ", "/DataPermanent/Craters", "/DataPermanent/Achievements/ACH_ECOSYSTEM/Cur"),
     ("PC Building Simulator", "/2/m_cash", "/0/m_cash"),
     ("PC Building Simulator", "/2/m_kudos", "/0/m_kudos"),
+    // The slot list of the load menu keeps the level again, under the file's own name.
+    ("Asterigos: Curse of the Stars", "/SaveGameDataBase/=?GroupName=Internal_PlayerData/Data/=?Key=PlayerLevel/Value", "/SaveGameDataBase/=?GroupName=SaveGameIndex_Level/Data/0/Value"),
+    ("Voidtrain", "/WorldSaveData/SaveInfo/MapsCompleted", "/WorldSaveData/MapsCompleted"),
+    // The race totals stand in the campaign in play, in the profile and in the campaign's slot.
+    // Only the first slot's copy is written, and only while that slot is the one in play.
+    ("Horizon Chase Turbo", "/CurrentCampaignData/TotalRaceCount", "/TotalRaceCount"),
+    ("Horizon Chase Turbo", "/CurrentCampaignData/TotalRaceCount", "/=?CurrentCampaignSlot=0/CampaignSlots/0/TotalRaceCount"),
+    ("Horizon Chase Turbo", "/TotalRaceCount", "/CurrentCampaignData/TotalRaceCount"),
+    ("Horizon Chase Turbo", "/TotalRaceCount", "/=?CurrentCampaignSlot=0/CampaignSlots/0/TotalRaceCount"),
+    ("Horizon Chase Turbo", "/CurrentCampaignData/TotalRaceTime", "/TotalRaceTime"),
+    ("Horizon Chase Turbo", "/CurrentCampaignData/TotalRaceTime", "/=?CurrentCampaignSlot=0/CampaignSlots/0/TotalRaceTime"),
     ("The Dark Occult", "/Talisman_Count", "/PlayerAttributes/TalismansCounter_10_5B787EE648A7B5756FFEFD93C26DEDCF"),
     ("Ultimate Fishing Simulator", "/BAIT_MAGGOT_01_amount", "/BAIT_MAGGOT_01_isBought"),
     ("Ultimate Fishing Simulator", "/BAIT_RED_WORM_01_amount", "/BAIT_RED_WORM_01_isBought"),
@@ -178,6 +195,33 @@ pub fn lookup_name(root: &serde_json::Value, spec: &str, table: &str, id: &str) 
 #[cfg(test)]
 mod lookup_tests {
     use super::*;
+
+    #[test]
+    fn x_rebirth_credits_reach_the_account_and_the_statistic() {
+        let root = serde_json::json!({"savegame": {
+            "info": {"player": {"@money": 5}},
+            "universe": {
+                "factions": {"faction": [{"@id": "argon", "account": {"@id": "[0x1]", "@amount": 1}}, {"@id": "player", "account": {"@id": "[0x3d]", "@amount": 5}}]},
+                "component": [{"account": {"@id": "[0x3d]", "@amount": 5}}, {"account": {"@id": "[0x4]", "@amount": 2}}]},
+            "stats": {"stat": [{"@id": "money_player", "@value": 5}]}}});
+        let i = super::super::all().iter().position(|s| s.name == "X Rebirth").unwrap() as u16;
+        let mut got = super::super::copies(i, &root, "/savegame/info/player/@money");
+        got.sort();
+        assert_eq!(got, [
+            "/savegame/stats/stat/0/@value",
+            "/savegame/universe/component/0/account/@amount",
+            "/savegame/universe/factions/faction/1/account/@amount",
+        ]);
+    }
+
+    #[test]
+    fn horizon_chase_slot_copy_is_written_only_while_its_slot_is_in_play() {
+        let slot = MIRRORS.iter().find(|m| m.0 == "Horizon Chase Turbo" && m.2.contains("CampaignSlots")).unwrap().2;
+        let mut root = serde_json::json!({"CurrentCampaignSlot": 0, "CampaignSlots": [{"TotalRaceCount": 1}]});
+        assert_eq!(super::super::resolve(&root, slot), "/CampaignSlots/0/TotalRaceCount");
+        root["CurrentCampaignSlot"] = 1.into();
+        assert_eq!(root.pointer(&super::super::resolve(&root, slot)), None);
+    }
 
     #[test]
     fn space_engineers_credits_are_named_from_identities_and_factions() {

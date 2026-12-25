@@ -14,8 +14,8 @@ cols = [
 ]
 
 [[tables]]
-title = "Ammo"
-path = "/Ammo"
+title = "Ammo carried"
+path = "/Ammo carried"
 cols = [
     ["Pistol bullets", "/Pistol bullets"],
     ["Revolver bullets", "/Revolver bullets"],
@@ -23,8 +23,27 @@ cols = [
 ]
 
 [[tables]]
-title = "Supplies"
-path = "/Supplies"
+title = "Ammo in the item box"
+path = "/Ammo in the item box"
+cols = [
+    ["Pistol bullets", "/Pistol bullets"],
+    ["Revolver bullets", "/Revolver bullets"],
+    ["Silver bullets", "/Silver bullets"],
+]
+
+[[tables]]
+title = "Supplies carried"
+path = "/Supplies carried"
+cols = [
+    ["Holy candles", "/Holy candles"],
+    ["Nutrition drinks", "/Nutrition drinks"],
+    ["Ampoules", "/Ampoules"],
+    ["Portable medical kits", "/Portable medical kits"],
+]
+
+[[tables]]
+title = "Supplies in the item box"
+path = "/Supplies in the item box"
 cols = [
     ["Holy candles", "/Holy candles"],
     ["Nutrition drinks", "/Nutrition drinks"],

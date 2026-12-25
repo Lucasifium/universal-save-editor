@@ -336,17 +336,22 @@ fn map_name(p: &[u8]) -> Option<String> {
 const INV: &[u8] = b"SCHK\x1d\x01\x00\x0b\x00";
 const ENTRY: usize = 27;
 
-/// Item ids matched to the in-game inventory of a known save.
-const ITEMS: [(u32, &str); 9] = [
+/// An item's id is a hash of the path of its `.inventoryitem` file (`h * 31 + byte`, mod 2^32),
+/// such as `components/equipment/ammo/bolt_regular.inventoryitem` for the crossbow bolts.
+const ITEMS: [(u32, &str); 13] = [
     (0xb2e8_21bb, "Runes"),
     (0x2702_011a, "Crossbow bolts"),
     (0x56f6_376a, "Pistol bullets"),
+    (0x7e91_0c10, "Explosive bullets"),
     (0x1f03_fc80, "Incendiary bolts"),
+    (0xbf8c_9a34, "Sleep darts"),
+    (0xf7cc_212f, "Stinging bolts"),
     (0xdc2d_4e4a, "Grenades"),
     (0x5f49_6480, "Spring razors"),
     (0x4871_3317, "Stun mines"),
-    (0xf7cc_212f, "Sleep darts or special bolts (A)"),
-    (0xbf8c_9a34, "Sleep darts or special bolts (B)"),
+    (0x4041_483a, "Rewire tools"),
+    (0x7c70_07b1, "Health elixirs"),
+    (0x2f50_8326, "Mana elixirs"),
 ];
 
 /// Where each known item's count is, with the most the game lets the player carry.
@@ -513,6 +518,29 @@ mod tests {
         let len = (p.len() - 4) as u32;
         p[..4].copy_from_slice(&len.to_le_bytes());
         p
+    }
+
+    #[test]
+    fn item_ids_are_the_hashes_of_their_paths() {
+        let paths = [
+            "interactive/rune_pickable",
+            "equipment/ammo/bolt_regular",
+            "equipment/ammo/bullet",
+            "equipment/ammo/bullet_explosive",
+            "equipment/ammo/bolt_incendiary",
+            "equipment/ammo/bolt_tranquilizer",
+            "equipment/ammo/bolt_burning_venom",
+            "equipment/gadgets/regular_grenade",
+            "equipment/gadgets/springrazor",
+            "equipment/gadgets/stun_mine",
+            "interactive/rewire_tool_item",
+            "interactive/health_potion",
+            "interactive/mana_potion",
+        ];
+        for (path, (id, name)) in paths.iter().zip(ITEMS) {
+            let h = format!("components/{path}.inventoryitem").bytes().fold(0u32, |h, c| h.wrapping_mul(31).wrapping_add(c.into()));
+            assert_eq!(h, id, "{name}");
+        }
     }
 
     #[test]

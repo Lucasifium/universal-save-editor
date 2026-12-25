@@ -370,7 +370,7 @@ pub enum Layer {
     Base64Text { head: String, tail: String },
     /// JSON with bare values in objects (Inscryption): they get made-up keys while editing.
     LooseJson,
-    /// Dead Island: level, health and money patched into the flat binary (the original bytes are kept).
+    /// Dead Island: money and items patched into the flat binary (the original bytes are kept).
     DeadIsland { original: Arc<Vec<u8>> },
     /// Persona 3 Reload Steam save (XOR key and bit permutation over a GVAS file).
     P3rSteam,
@@ -1762,7 +1762,10 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::GodotEnc(info) => fmt::crypto::godot_encrypt(&data, info)?,
         Layer::Terraria => fmt::crypto::terraria_encrypt(&data),
         Layer::Supergiant { header } => fmt::luabins::close(header, &data),
-        Layer::Bnd4 { archive, name, key, iv } => fmt::containers::bnd4_replace(archive, name, &data, *key, iv)?,
+        Layer::Bnd4 { archive, name, key, iv } => {
+            let out = fmt::containers::bnd4_replace(archive, name, &data, *key, iv)?;
+            fmt::slot_copy::er_sync_name(archive, name, &data, out)?
+        }
         Layer::Region { archive, index, kind } => fmt::containers::region_replace(archive, *index, &data, *kind)?,
         Layer::HollowKnight => fmt::crypto::hollow_knight_encrypt(&data),
         Layer::FalloutShelter => fmt::crypto::fallout_shelter_encrypt(&data),

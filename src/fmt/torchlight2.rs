@@ -257,7 +257,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let play = f32::from_le_bytes(r.take(4)?.try_into().unwrap());
     b.info(&["Hero", "Play time (seconds)"], play.round() as i64);
     r.take(4)?;
-    for k in ["Skill points", "Attribute points"] {
+    for k in ["Attribute points", "Skill points"] {
         b.ranged(&["Points", k], r.pos, Kind::I32, 0, 10_000);
         r.take(4)?;
     }
@@ -420,7 +420,8 @@ pub(crate) mod tests {
         assert_eq!(v.pointer("/Progress/Gold"), Some(&777.into()));
         assert_eq!(v.pointer("/Stats/Focus"), Some(&40.into()));
         assert_eq!(v.pointer("/Health and mana/Mana"), Some(&120.0.into()));
-        assert_eq!(v.pointer("/Points/Attribute points"), Some(&5.into()));
+        assert_eq!(v.pointer("/Points/Attribute points"), Some(&4.into()));
+        assert_eq!(v.pointer("/Points/Skill points"), Some(&5.into()));
         assert_eq!(v.pointer("/Items/Health Potion"), Some(&5.into()));
         assert_eq!(v.pointer("/Items/Health Potion (2)"), Some(&1.into()));
         doc.set("/Progress/Gold", 778.into()).unwrap();

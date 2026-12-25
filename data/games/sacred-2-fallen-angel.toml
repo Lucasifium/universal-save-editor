@@ -13,7 +13,7 @@ tiles = [
 ]
 
 [[sections]]
-title = "Attributes"
+title = "Assigned attribute points"
 rows = [
     ["Strength", "/Attributes/Strength"],
     ["Dexterity", "/Attributes/Dexterity"],

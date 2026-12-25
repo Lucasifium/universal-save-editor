@@ -64,7 +64,7 @@ pub fn xcom(ui: &mut Ui, cx: &mut GameCtx) {
                 });
             });
             crate::widgets::sticky_headers(ui, "xcom_s", area.inner_rect);
-            ui.weak(tr("Rank 0 is Squaddie\u{2026} 7 is Colonel. Stats are the soldier's own, before armour and items."));
+            ui.weak(tr("Rank 0 is Rookie, 1 is Squaddie\u{2026} 7 is Colonel. Stats are the soldier's own, before armour and items."));
         });
     }
     xcom_base(ui, cx);

@@ -202,13 +202,17 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
                         tr("A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 13 characters.")
                     } else if g == Game::DarkSouls2 {
                         tr("A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 14 characters.")
+                    } else if g == Game::EldenRing {
+                        tr("The load screen shows the new name too. Up to 16 characters.")
                     } else {
                         tr("A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters.")
                     });
                     if cx.get("/Character/Scadutree Blessing").is_some() {
                         ui.weak(tr("Blessing levels from Shadow of the Erdtree: Scadutree Blessing up to 20 and Revered Spirit Ash Blessing up to 10. They only matter if you own the DLC."));
                     }
-                    if cx.get("/Character/New Game+ cycle").is_some() {
+                    if g == Game::EldenRing && cx.get("/Character/New Game+ cycle").is_some() {
+                        ui.weak(tr("The New Game+ cycle is only shown here; 0 is the first playthrough."));
+                    } else if cx.get("/Character/New Game+ cycle").is_some() {
                         ui.weak(tr("The New Game+ cycle sets how strong enemies are the next time you load the game; 0 is the first playthrough. Your story progress isn't changed."));
                     }
                 }

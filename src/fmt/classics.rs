@@ -241,6 +241,12 @@ fn rare_slots(d: &[u8], step: usize, sums: usize, range: std::ops::Range<usize>,
     out
 }
 
+/// How far apart the slots of a Link's Awakening save are: the Game Boy Color version keeps 40
+/// more bytes in each.
+fn awakening_step(d: &[u8]) -> Option<usize> {
+    [0x385, 0x3AD].into_iter().find(|s| d.len() > 0x460 + 2 * s && [&[1u8, 3, 5, 7, 9][..], &[1, 2, 3, 4, 5]].iter().any(|m| (0..3).all(|i| has(d, 0x100 + s * i, m))))
+}
+
 /// The slots in use of a save of this game: the column's name and what to add to the table's offsets.
 fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
     let name = |s: usize| format!("Slot {}", s + 1);
@@ -250,10 +256,7 @@ fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
     let small = (0x800..=0x8000).contains(&d.len());
     match key {
         "ll" => {
-            // The Game Boy Color version keeps 40 more bytes in each slot.
-            let step = [0x385, 0x3AD].into_iter().find(|s| {
-                small && d.len() > 0x460 + 2 * s && [&[1u8, 3, 5, 7, 9][..], &[1, 2, 3, 4, 5]].iter().any(|m| (0..3).all(|i| has(d, 0x100 + s * i, m)))
-            });
+            let step = awakening_step(d).filter(|_| small);
             step.map_or(vec![], |step| (0..3).filter(|s| d[0x45F + s * step] != 0 && d[0x460 + s * step] <= 20).map(|s| (name(s), s * step)).collect())
         }
         "dkc" if small => (0..6).filter(|s| has(d, s * 0x154 + 0xC, b"ARER")).map(|s| (pair(s / 2, s % 2), s * 0x154)).collect(),
@@ -351,7 +354,12 @@ fn read_save(d: &[u8], outer: Option<(&[u8], super::fields::Wrap)>) -> Option<Tr
     if key == "spo" {
         b.agree_by(more::same_career);
     }
+    // The original Game Boy game has no tunic and no photos.
+    let original = key == "ll" && awakening_step(d) == Some(0x385);
     for r in tables().rows.get(key)? {
+        if original && (r.group == "Photos" || r.name == "Tunic") {
+            continue;
+        }
         if key == "dkr" && r.group == "Unlocks" && d[0x78] == 0xFF {
             // The options were never written.
             continue;
@@ -367,7 +375,7 @@ fn read_save(d: &[u8], outer: Option<(&[u8], super::fields::Wrap)>) -> Option<Tr
                 _ => more::discs::place(key, r.group, r.name, column).unwrap_or([r.group, r.name, column.as_str()]),
             };
             // The base is behind the file's start where a region's save begins earlier.
-            let at = base.wrapping_add(r.at);
+            let at = base.wrapping_add(more::discs::offset(key, r.at, d));
             if r.kind == "inv" {
                 let n = in_bag(d, at, r.step, r.lo as u16).map_or(0, |p| i64::from(d[p + 2]));
                 b.count(&path, n, 0, r.hi.max(n), format!("bag:{at}:{}:{}", r.step, r.lo));
@@ -905,6 +913,26 @@ mod tests {
     }
 
     #[test]
+    fn sonic_adventure_2_on_pc_keeps_some_values_elsewhere() {
+        // A main save: everything is 0x40 earlier than on the GameCube.
+        let mut d = vec![0; 0x6000];
+        d[0x289C - 0x40] = 91;
+        if let Some(Checksum::Touched(f)) = more::seal_of("sa2m") {
+            f(&mut d, &[]);
+        }
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Status/Lives/Value"), Some(&91.into()));
+        doc.set("/Status/Hero story/Value", "Finished".into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        // The story, its ending's flag and the one emblem that gives.
+        assert_eq!((out[0x288B - 0x40], out[0x5D13 - 0x40], out[0x288E - 0x40], out[0x288D - 0x40]), (45, 1, 1, 0));
+
+        let mut doc = parse(&sample("sa2c")).unwrap();
+        doc.set("/Places/Hero Garden/Value", true.into()).unwrap();
+        assert_eq!(doc.to_bytes().unwrap()[0x308C - 0x40], 1 << 4);
+    }
+
+    #[test]
     fn every_value_reads_back() {
         for (key, kind) in GAMES {
             let d = sample(key);
@@ -916,12 +944,17 @@ mod tests {
     /// A row of a common kind is always there, whatever its value.
     #[test]
     fn no_row_goes_missing() {
-        for &(key, _) in GAMES {
-            let d = sample(key);
+        // The DX version of Link's Awakening keeps its slots further apart.
+        let mut dx = vec![0; 0x2000];
+        for s in 0..3 {
+            put(&mut dx, 0x100 + s * 0x3AD, &[1, 3, 5, 7, 9]);
+        }
+        put(&mut dx, 0x45F, &[24, 3]);
+        for (key, d, original) in GAMES.iter().map(|&(key, _)| (key, sample(key), key == "ll")).chain([("ll", dx, false)]) {
             let doc = parse(&d).unwrap();
             let shown: std::collections::HashSet<&str> = doc.view.as_object().unwrap().values().filter_map(|g| g.as_object()).flat_map(|g| g.iter().flat_map(|(row, cols)| std::iter::once(row.as_str()).chain(cols.as_object().into_iter().flatten().map(|c| c.0.as_str())))).collect();
             let plain = |k: &str| ["u", "U", "i", "I", "b", "c", "C", "n", "shown"].iter().any(|p| k.strip_prefix(p).is_some_and(|n| !n.is_empty() && n.bytes().all(|b| b.is_ascii_digit() || b == b'.')));
-            let gone: Vec<&str> = tables().rows[key].iter().filter(|r| plain(r.kind) && !shown.contains(r.name)).map(|r| r.name).collect();
+            let gone: Vec<&str> = tables().rows[key].iter().filter(|r| plain(r.kind) && !(original && (r.group == "Photos" || r.name == "Tunic")) && !shown.contains(r.name)).map(|r| r.name).collect();
             assert!(gone.is_empty(), "{key}: {gone:?}");
         }
     }
@@ -967,6 +1000,14 @@ mod tests {
         let back = parse(&doc.to_bytes().unwrap()).unwrap();
         assert!(doc.agrees_with(&back));
         assert_eq!(row(&back, "/Career/Wins/Slot 1"), Some(2.into()));
+    }
+
+    #[test]
+    fn the_original_awakening_has_no_tunic_or_photos() {
+        let doc = parse(&sample("ll")).unwrap();
+        assert!(doc.editable.contains_key("/Items/Button A/Slot 1"));
+        assert!(!doc.editable.contains_key("/Items/Tunic/Slot 1"));
+        assert!(!doc.editable.contains_key("/Photos/Photo 1/Slot 1"));
     }
 
     /// A file that ends right after the marks of a game's slots.

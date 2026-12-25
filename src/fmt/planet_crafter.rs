@@ -4,9 +4,10 @@
 //!
 //! Sections in order: the progress record (Terra tokens, `unlockedGroups`), one record per
 //! planet (the six terraformation units), the players, every world object (`id` and `gId`,
-//! plus position or container for placed ones), the item groups (`id` 1 is the backpack,
-//! `id` 2 the worn equipment; `woIds` lists the item ids in it and `size` is its slot count),
-//! the stats, messages, story events, the game settings and more.
+//! plus position or container for placed ones), the item groups (`woIds` lists the item ids in
+//! one and `size` is its slot count; the player record names its backpack in `inventoryId` and
+//! its worn equipment in `equipmentId`), the stats, messages, story events, the game settings
+//! and more.
 //!
 //! The record layout is described by the community (savegame notes by Diego Martín and the game
 //! wiki). Every item takes one slot, so a material "count" is how many objects with that `gId`
@@ -442,12 +443,13 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
         }
     }
 
-    // Item groups: id 1 is the backpack.
+    // Item groups: the player record says which one is the backpack (older saves don't: id 1).
+    let pack_id = records(text, secs[2]).first().and_then(|(_, _, rec)| int_after(rec, "inventoryId")).unwrap_or(1);
     let mut woids = None;
     let mut pack: Vec<u64> = vec![];
     let mut size = 0usize;
     for (start, _, rec) in records(text, secs[4]) {
-        if int_after(rec, "id") == Some(1) {
+        if int_after(rec, "id") == Some(pack_id) {
             woids = text_span(start, rec, "woIds");
             pack = str_after(rec, "woIds").unwrap_or("").split(',').filter_map(|x| x.parse().ok()).collect();
             size = int_after(rec, "size").unwrap_or(0) as usize;
@@ -567,6 +569,17 @@ mod tests {
         assert_eq!(again.view.pointer("/Backpack/Items carried"), Some(&Value::from(6)));
         assert!(!out.contains("\"id\":103,"));
         assert!(out.contains("\"id\":104,\"gId\":\"Seed\"}\n@"));
+    }
+
+    #[test]
+    fn the_player_record_names_the_backpack() {
+        let t = S.replace("\"inventoryId\":1,", "\"inventoryId\":2,");
+        let mut doc = parse(&t).unwrap();
+        assert_eq!(doc.view.pointer("/Backpack/Slots"), Some(&Value::from(10)));
+        doc.set("/Backpack/Iron", Value::from(1)).unwrap();
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        assert!(out.contains("\"woIds\":\"101,102,103,104\""));
+        assert_eq!(parse(&out).unwrap().view.pointer("/Backpack/Iron"), Some(&Value::from(1)));
     }
 
     #[test]

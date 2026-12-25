@@ -57,7 +57,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let slot = format!("Slot {}", i + 1);
         let g = |n: &'static str| -> [String; 3] { [slot.clone(), "General".to_string(), n.to_string()] };
         let nums: [(&str, usize, Kind, i64, i64); 9] = [
-            ("Health", 0x242, Kind::U8, 0, 6),
+            ("Health", 0x240, Kind::PartsI32(4096), 0, 100),
             ("Saves", 0xa6, Kind::U16, 0, 999),
             ("Continues", 0x27b, Kind::U8, 0, 99),
             ("Game clear", 0x24a, Kind::U8, 0, 99),

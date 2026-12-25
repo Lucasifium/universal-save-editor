@@ -25,16 +25,21 @@ const HENRY: usize = 0x46C0;
 const EILEEN: usize = 0x4700;
 /// From the health to the most of it.
 const FULL: usize = 12;
-/// The chest: a condition, a count and the number of the item. Things that stack stand here once.
+/// What Henry carries: ten places, each a condition, a count and the number of the item.
+const CARRIED: Range<usize> = 0x1C0..0x210;
+/// The item box, laid out the same way. Things that stack stand here once.
 const CHEST: Range<usize> = 0x210..0x650;
-const ITEMS: [(&str, &str, u16); 7] = [
-    ("Ammo", tx("Pistol bullets"), 1),
-    ("Ammo", tx("Revolver bullets"), 2),
-    ("Ammo", "Silver bullets", 3),
-    ("Supplies", tx("Holy candles"), 4),
-    ("Supplies", tx("Nutrition drinks"), 9),
-    ("Supplies", tx("Ampoules"), 10),
-    ("Supplies", tx("Portable medical kits"), 11),
+const AMMO: [&str; 2] = [tx("Ammo carried"), tx("Ammo in the item box")];
+const SUPPLIES: [&str; 2] = [tx("Supplies carried"), tx("Supplies in the item box")];
+/// The group when carried and when in the box, the name and the number of an item.
+const ITEMS: [([&str; 2], &str, u16); 7] = [
+    (AMMO, tx("Pistol bullets"), 1),
+    (AMMO, tx("Revolver bullets"), 2),
+    (AMMO, "Silver bullets", 3),
+    (SUPPLIES, tx("Holy candles"), 4),
+    (SUPPLIES, tx("Nutrition drinks"), 9),
+    (SUPPLIES, tx("Ampoules"), 10),
+    (SUPPLIES, tx("Portable medical kits"), 11),
 ];
 const MOST: i64 = 999;
 
@@ -108,12 +113,23 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let full = f32::from_bits(le32(&clear, place + FULL)).clamp(1.0, 1000.0);
             b.ranged(&["Health", &row, name], place, Kind::F32, 1, full as i64);
         }
-        for entry in CHEST.step_by(8).map(|e| at + e) {
-            let item = le16(&clear, entry + 6);
-            if let Some((group, name, _)) = ITEMS.iter().find(|n| n.2 == item) {
-                let now = i64::from(le16(&clear, entry + 4));
-                b.ranged(&[group, &row, name], entry + 4, Kind::U16, 1, MOST.max(now));
+        // How many carried places hold each item so far.
+        let mut held = [0; ITEMS.len()];
+        for entry in (CARRIED.start..CHEST.end).step_by(8) {
+            let item = le16(&clear, at + entry + 6);
+            let Some(n) = ITEMS.iter().position(|n| n.2 == item) else { continue };
+            let (groups, name, _) = ITEMS[n];
+            let carried = CARRIED.contains(&entry);
+            let mut row = row.clone();
+            if carried {
+                held[n] += 1;
+                // Another place with the same item gets a row of its own.
+                if held[n] > 1 {
+                    row = format!("{row} ({})", held[n]);
+                }
             }
+            let now = i64::from(le16(&clear, at + entry + 4));
+            b.ranged(&[groups[usize::from(!carried)], &row, name], at + entry + 4, Kind::U16, 1, MOST.max(now));
         }
     }
     if b.is_empty() {
@@ -140,8 +156,10 @@ mod tests {
             for (place, health) in [(HENRY, 62.5f32), (HENRY + FULL, 100.0), (EILEEN, 100.0), (EILEEN + FULL, 100.0)] {
                 d[at + place..][..4].copy_from_slice(&health.to_le_bytes());
             }
-            for (i, (count, item)) in [(1u16, 0x12u16), (110, 1), (4, 9)].into_iter().enumerate() {
-                let entry = at + CHEST.start + 8 * i;
+            let chest = [(1u16, 0x12u16), (110, 1), (4, 9)].into_iter().enumerate().map(|(i, e)| (CHEST.start + 8 * i, e));
+            let carried = [(10u16, 1u16), (1, 9), (1, 9)].into_iter().enumerate().map(|(i, e)| (CARRIED.start + 8 * i, e));
+            for (place, (count, item)) in chest.chain(carried) {
+                let entry = at + place;
                 d[entry..entry + 4].copy_from_slice(&1f32.to_le_bytes());
                 d[entry + 4..entry + 6].copy_from_slice(&count.to_le_bytes());
                 d[entry + 6..entry + 8].copy_from_slice(&item.to_le_bytes());
@@ -165,14 +183,14 @@ mod tests {
         let mut doc = crate::fmt::parse_binary(&d).unwrap();
         assert_eq!(doc.kind_name, KIND);
         assert_eq!(doc.to_bytes().unwrap(), d);
-        assert_eq!((&doc.view["Ammo"]["Slot 1"]["Pistol bullets"], &doc.view["Health"]["Slot 2"]["Henry"]), (&110.into(), &62.5.into()));
+        assert_eq!((&doc.view["Ammo in the item box"]["Slot 1"]["Pistol bullets"], &doc.view["Health"]["Slot 2"]["Henry"]), (&110.into(), &62.5.into()));
         assert!(doc.view["Health"].get("Slot 3").is_none());
-        doc.set("/Ammo/Slot 1/Pistol bullets", 999.into()).unwrap();
+        doc.set("/Ammo in the item box/Slot 1/Pistol bullets", 999.into()).unwrap();
         doc.set("/Health/Slot 2/Henry", 100.0.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(out.iter().zip(&d).filter(|(a, b)| a != b).count() <= 6);
         let again = crate::fmt::parse_binary(&out).unwrap();
-        assert_eq!((&again.view["Ammo"]["Slot 1"]["Pistol bullets"], &again.view["Health"]["Slot 2"]["Henry"]), (&999.into(), &100.0.into()));
+        assert_eq!((&again.view["Ammo in the item box"]["Slot 1"]["Pistol bullets"], &again.view["Health"]["Slot 2"]["Henry"]), (&999.into(), &100.0.into()));
     }
 
     #[test]
@@ -182,10 +200,21 @@ mod tests {
         d[SUM..].copy_from_slice(&sum);
         let mut doc = crate::fmt::parse_binary(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
-        doc.set("/Ammo/Slot 1/Pistol bullets", 999.into()).unwrap();
+        doc.set("/Ammo in the item box/Slot 1/Pistol bullets", 999.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(sum_ok(&out) && out != d);
-        assert_eq!(parse(&out).unwrap().view["Ammo"]["Slot 1"]["Pistol bullets"], 999);
+        assert_eq!(parse(&out).unwrap().view["Ammo in the item box"]["Slot 1"]["Pistol bullets"], 999);
+    }
+
+    #[test]
+    fn what_is_carried_is_apart_from_the_item_box() {
+        let d = sample();
+        let mut doc = crate::fmt::parse_binary(&d).unwrap();
+        assert_eq!(doc.view["Ammo carried"]["Slot 1"]["Pistol bullets"], 10);
+        assert_eq!(doc.view["Supplies carried"]["Slot 1 (2)"]["Nutrition drinks"], 1);
+        doc.set("/Ammo carried/Slot 1/Pistol bullets", 500.into()).unwrap();
+        let again = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!((&again.view["Ammo carried"]["Slot 1"]["Pistol bullets"], &again.view["Ammo in the item box"]["Slot 1"]["Pistol bullets"]), (&500.into(), &110.into()));
     }
 
     #[test]

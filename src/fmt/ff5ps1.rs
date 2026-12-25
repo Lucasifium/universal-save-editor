@@ -16,6 +16,9 @@ const STRIDE: usize = 0x50;
 const ITEMS: usize = 0x440;
 const COUNTS: usize = 0x540;
 const GIL: usize = 0x747;
+/// What the load screen shows of the gil, and the sum of the bytes of what it shows.
+const SHOWN_GIL: usize = 0x2BC;
+const SHOWN: std::ops::Range<usize> = 0x200..0x2C4;
 const LAST: usize = 0x1FFF;
 const NAMES: [&str; 5] = ["Bartz", "Reina", "Galuf", "Faris", "Krile"];
 const JOBS: [&str; 22] = [
@@ -65,6 +68,12 @@ fn check(d: &[u8]) -> u8 {
     d[..LAST].iter().fold(0, |a, b| a ^ b)
 }
 
+fn fix(d: &mut Vec<u8>) {
+    let sum = d[SHOWN].iter().fold(0u16, |a, &b| a.wrapping_add(u16::from(b)));
+    d[SHOWN.end..SHOWN.end + 2].copy_from_slice(&sum.to_le_bytes());
+    d[LAST] = check(d);
+}
+
 pub fn looks_like(d: &[u8]) -> bool {
     is_save(d, 1) && title(d).starts_with("FF5 FILE") && d[LAST] == check(d)
 }
@@ -83,6 +92,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     b.info(&["Info", "Save title"], title(d));
     b.bits(&["General", "Gil"], GIL, Kind::U32, 0, 24, 0, 0, 9_999_999);
+    b.mirror(&["General", "Gil"], SHOWN_GIL);
     let jobs = Choices::new(&JOBS.iter().enumerate().map(|(i, n)| ((*n).to_string(), i as u64)).collect::<Vec<_>>());
     let weapons = choices(0, WEAPONS);
     let shields = choices(0, (0x81..0x89).chain(SHIELDS));
@@ -115,7 +125,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.pick_from(&["Inventory", &key, "Item"], ITEMS + i, Kind::U8, &items);
         b.ranged(&["Inventory", &key, "Quantity"], COUNTS + i, Kind::U8, 0, 99);
     }
-    Ok(b.finish(KIND, Checksum::Custom(|d| d[LAST] = check(d))).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
 }
 
 #[cfg(test)]
@@ -147,6 +157,7 @@ mod tests {
         assert!(looks_like(&out));
         assert!(doc.agrees_with(&parse(&out).unwrap()));
         assert_eq!((out[krile + 1], out[COUNTS + 2], &out[GIL..GIL + 3]), (0, 99, &[0x70, 0x11, 0x01][..]));
+        assert_eq!((&out[SHOWN_GIL..SHOWN_GIL + 3], &out[SHOWN.end..SHOWN.end + 2]), (&[0x70, 0x11, 0x01][..], &[0x82, 0][..]));
         d[LAST] ^= 1;
         assert!(!looks_like(&d));
     }

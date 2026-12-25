@@ -390,6 +390,5 @@ pub const SLOT: &[F] = &[
     F { path: &["Corona Mountain", "Blue Coins", "Around the last platform (7)"], at: 0xa4, kind: Kind::U8, shift: 3, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
     F { path: &["Corona Mountain", "Blue Coins", "Around the last platform (8)"], at: 0xa4, kind: Kind::U8, shift: 4, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
     F { path: &["Corona Mountain", "Blue Coins", "Around the last platform (9)"], at: 0xa4, kind: Kind::U8, shift: 5, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
-    F { path: &["Corona Mountain", "Events", "Location unlocked"], at: 0xd5, kind: Kind::U8, shift: 6, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
     F { path: &["Corona Mountain", "Events", "Location visited"], at: 0xd5, kind: Kind::U8, shift: 6, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
 ];

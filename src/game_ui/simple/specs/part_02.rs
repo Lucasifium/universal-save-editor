@@ -1155,7 +1155,7 @@ pub(super) const ISHIN: Spec = Spec {
             title: "Style experience",
             rows: &[("Swordsman", "/Style experience/Swordsman"), ("Gunman", "/Style experience/Gunman"), ("Wild Dancer", "/Style experience/Wild Dancer"), ("Brawler", "/Style experience/Brawler")],
         },
-        Section { title: "Orbs", rows: &[("Gunman", "/Orbs/Gunman"), ("Wild Dancer", "/Orbs/Wild Dancer"), ("Brawler", "/Orbs/Brawler"), ("Training", "/Orbs/Training")] },
+        Section { title: "Orbs", rows: &[("Swordsman", "/Orbs/Swordsman"), ("Gunman", "/Orbs/Gunman"), ("Wild Dancer", "/Orbs/Wild Dancer"), ("Brawler", "/Orbs/Brawler"), ("Training", "/Orbs/Training")] },
     ],
     lists: &[
         List {
@@ -1768,10 +1768,10 @@ pub(super) const SUBNAUTICA2: Spec = Spec {
     sections: &[Section {
         title: "Survival",
         rows: &[
-            ("Health", "/Survival/Health"), ("Health (maximum)", "/Survival/Health (maximum)"),
-            ("Oxygen", "/Survival/Oxygen"), ("Oxygen (maximum)", "/Survival/Oxygen (maximum)"),
-            ("Food", "/Survival/Food"), ("Food (maximum)", "/Survival/Food (maximum)"),
-            ("Water", "/Survival/Water"), ("Water (maximum)", "/Survival/Water (maximum)"),
+            ("Health", "/Survival/Health"), ("Health (base)", "/Survival/Health (base)"),
+            ("Oxygen", "/Survival/Oxygen"), ("Oxygen (base)", "/Survival/Oxygen (base)"),
+            ("Food", "/Survival/Food"), ("Food (base)", "/Survival/Food (base)"),
+            ("Water", "/Survival/Water"), ("Water (base)", "/Survival/Water (base)"),
         ],
     }],
     lists: &[
@@ -1899,13 +1899,10 @@ pub(super) const ATOMIC_HEART: Spec = Spec {
     markers: &["/Save/Stacks found"],
     subtitle: "<n>.sav in %LOCALAPPDATA%\\AtomicHeart\\Saved\\SaveGames. The save's compressed data is unpacked and packed again with the compression library of any game on this PC, and its SHA-1 is made again. Only stacks the save already holds are listed: pick up one of an item in the game first to add it.",
     tiles: &[("Neuropolymer", "/Special/Neuropolymer")],
-    sections: &[Section { title: "Special", rows: &[("Neuropolymer", "/Special/Neuropolymer")] }],
-    lists: &[List {
-        title: "Resources",
-        path: "/Resources",
-        shape: Shape::Map,
-        names: &[],
-        max: None,
-    }],
+    sections: &[],
+    lists: &[
+        List { title: "Special", path: "/Special", shape: Shape::Map, names: &[], max: None },
+        List { title: "Resources", path: "/Resources", shape: Shape::Map, names: &[], max: None },
+    ],
     tables: &[],
 };

@@ -335,6 +335,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let secs = le32(d, base + 0x244) / 60;
         b.info(&[f, "Play time"], format!("{}:{:02}:{:02}", secs / 3600, secs / 60 % 60, secs % 60));
         b.ranged(&[f, "Coins"], base + 0x250, Kind::U32, 0, 99_999_999);
+        // The file-select screen shows copies from the start of the block.
+        b.mirror(&[f, "Coins"], base + 0x14);
         if g == Game::GoldenSun {
             // The story events the transfer password carries into The Lost Age (event flag n is
             // bit n % 8 of byte 0x40 + n / 8).
@@ -353,6 +355,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if seen.len() != n || order.iter().any(|&p| p >= g.members() || mask >> p & 1 == 0) {
             order = (0..g.members()).filter(|&p| mask >> p & 1 != 0).collect();
         }
+        let leader = order.first().copied();
         for p in order {
             let r = base + 0x500 + g.shift() + PC * p;
             let m = MEMBERS[p];
@@ -360,6 +363,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.info(&path("Name"), text(&d[r..r + 15], japanese));
             b.info(&path("Class"), class_name(g, d[r + 0x129]));
             b.ranged(&path("Level"), r + 0xF, Kind::U8, 1, 99);
+            if leader == Some(p) {
+                b.mirror(&path("Level"), base + 0x0C);
+            }
             b.field(&path("Experience"), r + 0x124, Kind::U32);
             let (max_hp, max_pp) = (le16(d, r + 0x34), le16(d, r + 0x36));
             b.ranged(&path("HP"), r + 0x38, Kind::U16, 0, i64::from(max_hp));
@@ -545,6 +551,7 @@ mod tests {
         let at = 3 * 0x1000;
         assert_eq!(le16(&out, at + 8), block_sum(&out, at, 0x1000));
         assert_eq!(le32(&out, at + 0x10 + 0x250), 1235);
+        assert_eq!(le32(&out, at + 0x10 + 0x14), 1235);
         let r = at + 0x10 + 0x500;
         assert_eq!(le16(&out, r + 0x18), 60);
         assert_eq!(le16(&out, r + 0xDA), 181 | 29 << 11);
@@ -585,6 +592,7 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         let at = 4 * 0x3000;
         assert_eq!(out[at + 0x10 + 0x520 + PC * 4 + 0xF], 13);
+        assert_eq!(out[at + 0x10 + 0x0C], 13);
         assert_eq!(le16(&out, at + 8), block_sum(&out, at, 0x3000));
         // A broken checksum hides that copy; other data isn't a Golden Sun save.
         d[at + 0x100] ^= 1;

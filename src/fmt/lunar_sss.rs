@@ -15,6 +15,13 @@ const NAMES: [&str; 11] = ["Alex", "Nash", "Jessica", "Mia", "Kyle", "Luna", "Ra
 const CHARACTERS: usize = 0x358;
 const STRIDE: usize = 0x40;
 const LEVEL: usize = 0x1C;
+/// Attack, defense, agility, wisdom and magic endurance: the bare values are bytes from `BASE` on,
+/// and the values with the equipment added are 16-bit numbers from `TOTAL` on.
+const BASE: usize = 0x14;
+const TOTAL: usize = 0x08;
+/// Luck without and with the equipment.
+const LUCK: usize = 0x1B;
+const LUCK_TOTAL: usize = 0x1D;
 const SILVER: usize = 0x714;
 const SILVER_MAX: i64 = 9_999_999;
 const BAG: usize = 0x698;
@@ -66,11 +73,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         for (k, name) in ["HP", "Max HP", "MP", "Max MP"].iter().enumerate() {
             b.ranged(&["Characters", who, name], at + k * 2, Kind::U16, 0, 999);
         }
-        // The game adds the equipment to these whenever it changes.
+        // The game adds the equipment to these whenever it changes; `fix` keeps the totals in step.
         for (k, name) in ["Attack", "Defense", "Agility", "Wisdom", "Magic endurance"].iter().enumerate() {
-            b.ranged(&["Stats", who, name], at + 0x14 + k, Kind::U8, 0, 255);
+            b.ranged(&["Stats", who, name], at + BASE + k, Kind::U8, 0, 255);
         }
-        b.ranged(&["Stats", who, "Luck"], at + 0x1B, Kind::U8, 0, 255);
+        b.ranged(&["Stats", who, "Luck"], at + LUCK, Kind::U8, 0, 255);
         for (k, (part, options)) in worn.iter().enumerate() {
             b.pick_from(&["Equipment", who, part], at + 0x1E + k, Kind::U8, options);
         }
@@ -81,10 +88,26 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for i in 0..BAG_SLOTS {
         b.pick_from(&["Bag", &format!("Item slot {}", i + 1), "Item"], BAG + i, Kind::U8, &all);
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Against(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
 }
 
-fn fix(d: &mut Vec<u8>) {
+/// Moves each total by as much as its bare value moved from `before`, then writes the sum.
+fn fix(d: &mut Vec<u8>, before: &[u8]) {
+    for i in 0..NAMES.len() {
+        let at = CHARACTERS + i * STRIDE;
+        for k in 0..5 {
+            let (base, total) = (at + BASE + k, at + TOTAL + k * 2);
+            if d[base] != before[base] {
+                let bonus = i32::from(u16::from_le_bytes([before[total], before[total + 1]])) - i32::from(before[base]);
+                let v = (i32::from(d[base]) + bonus).clamp(0, 0xFFFF) as u16;
+                d[total..total + 2].copy_from_slice(&v.to_le_bytes());
+            }
+        }
+        if d[at + LUCK] != before[at + LUCK] {
+            let bonus = i32::from(before[at + LUCK_TOTAL]) - i32::from(before[at + LUCK]);
+            d[at + LUCK_TOTAL] = (i32::from(d[at + LUCK]) + bonus).clamp(0, 0xFF) as u8;
+        }
+    }
     let v = sum(d);
     d[SUM..].copy_from_slice(&v.to_le_bytes());
 }
@@ -102,7 +125,14 @@ mod tests {
             d[CHARACTERS + i * STRIDE + LEVEL] = 5;
         }
         d[BAG] = 0x9C;
-        fix(&mut d);
+        // Mia wears something that adds 55 to attack and 10 to luck.
+        let mia = CHARACTERS + 3 * STRIDE;
+        d[mia + BASE] = 30;
+        d[mia + TOTAL] = 85;
+        d[mia + LUCK] = 14;
+        d[mia + LUCK_TOTAL] = 24;
+        let v = sum(&d);
+        d[SUM..].copy_from_slice(&v.to_le_bytes());
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view.pointer("/Bag/Item slot 1/Item").unwrap(), "Herb");
@@ -111,8 +141,11 @@ mod tests {
         doc.set("/Equipment/Nash/Shield", "Dragon Armlet".into()).unwrap();
         doc.set("/Equipment/Nash/Shield", "Dagger".into()).unwrap_err();
         doc.set("/Bag/Item slot 2/Item", "Star Light".into()).unwrap();
+        doc.set("/Stats/Mia/Attack", 250.into()).unwrap();
+        doc.set("/Stats/Mia/Luck", 50.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(looks_like(&out));
+        assert_eq!((&out[mia + TOTAL..mia + TOTAL + 2], out[mia + LUCK_TOTAL]), (&[0x31, 0x01][..], 60));
         assert_eq!((out[SILVER], out[0x3B4], out[0x3B8], out[BAG + 1]), (0x88, 99, 0x5F, 0x9E));
         d[SUM] ^= 1;
         assert!(!looks_like(&d));

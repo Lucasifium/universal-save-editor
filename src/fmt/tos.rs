@@ -29,10 +29,15 @@ struct Layout {
     chars: usize,
     items: usize,
     grade: usize,
+    /// Where a character record keeps its affection: the low half of a 4-byte number.
+    affection: usize,
 }
 
-const PC: Layout = Layout { big_endian: false, base: 0, gald_copy: 0x1D0, chars: 0x548, items: 0x112E, grade: 0x1D84 };
-const GAMECUBE: Layout = Layout { big_endian: true, base: 0x2080, gald_copy: 0x1C0, chars: 0x488, items: 0x106E, grade: 0x2100 };
+const PC: Layout = Layout { big_endian: false, base: 0, gald_copy: 0x1D0, chars: 0x548, items: 0x112E, grade: 0x1D84, affection: 72 };
+const GAMECUBE: Layout = Layout { big_endian: true, base: 0x2080, gald_copy: 0x1C0, chars: 0x488, items: 0x106E, grade: 0x2100, affection: 74 };
+/// The copies of each character the load screen reads, after the name: level, HP, max HP, TP, max TP.
+const HEADS: usize = 0x98;
+const HEAD: usize = 0x1C;
 const GCI_SIZE: usize = 0x6040;
 /// The ends of what the GameCube save's two sums cover, from the save's start.
 const SUM_ENDS: [usize; 2] = [0x29D4, 0x198];
@@ -96,15 +101,19 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let c = "Characters";
         b.ranged(&[c, name, "Level"], o, Kind::U8, 1, 250);
         b.ranged(&[c, name, "Experience"], o + 8, Kind::U32, 0, 99_999_999);
-        b.ranged(&[c, name, "HP"], o + 22, Kind::U16, 0, 9999);
-        b.ranged(&[c, name, "TP"], o + 24, Kind::U16, 0, 999);
+        b.ranged(&[c, name, "HP"], o + 2, Kind::U16, 0, 9999);
+        b.ranged(&[c, name, "TP"], o + 4, Kind::U16, 0, 999);
         b.ranged(&[c, name, "Max HP"], o + 38, Kind::U16, 1, 9999);
         b.ranged(&[c, name, "Max TP"], o + 40, Kind::U16, 0, 999);
+        let head = l.base + HEADS + i * HEAD;
+        for (label, off) in [("Level", 13), ("HP", 14), ("Max HP", 16), ("TP", 18), ("Max TP", 20)] {
+            b.mirror(&[c, name, label], head + off);
+        }
         for (label, off) in [("Strength", 42), ("Attack", 44), ("Attack 2", 46), ("Defense", 48), ("Luck", 50), ("Accuracy", 52), ("Evasion", 54), ("Intelligence", 56)] {
             b.ranged(&[c, name, label], o + off, Kind::U16, 0, 1999);
         }
         b.ranged(&[c, name, "Overlimit (%)"], o + 70, Kind::U8, 0, 100);
-        b.ranged(&[c, name, "Affection"], o + 72, Kind::U16, 0, 9999);
+        b.ranged(&[c, name, "Affection"], o + l.affection, Kind::U16, 0, 9999);
     }
     for (i, name) in ITEM_NAMES.iter().enumerate() {
         b.ranged(&["Items", name], l.base + l.items + i, Kind::U8, 0, 20);
@@ -678,6 +687,26 @@ mod tests {
         assert_eq!(le32_or_0(&out, 0x1D0), 123_456, "the copy follows");
         assert_eq!(out[PC.chars], 200);
         assert_eq!(out.len(), SIZE);
+    }
+
+    #[test]
+    fn hp_tp_and_the_load_screen_copies() {
+        for (d, l) in [(sample(), &PC), (gamecube(), &GAMECUBE)] {
+            let u16_at = |d: &[u8], at: usize| {
+                let b = [d[l.base + at], d[l.base + at + 1]];
+                if l.big_endian { u16::from_be_bytes(b) } else { u16::from_le_bytes(b) }
+            };
+            let mut doc = parse(&d).unwrap();
+            doc.set("/Characters/Colette/HP", 1234.into()).unwrap();
+            doc.set("/Characters/Colette/Max TP", 567.into()).unwrap();
+            doc.set("/Characters/Colette/Affection", 890.into()).unwrap();
+            let out = doc.to_bytes().unwrap();
+            let (o, head) = (l.chars + STRIDE, HEADS + HEAD);
+            assert_eq!((u16_at(&out, o + 2), u16_at(&out, head + 14)), (1234, 1234));
+            assert_eq!((u16_at(&out, o + 40), u16_at(&out, head + 20)), (567, 567));
+            assert_eq!(u16_at(&out, o + l.affection), 890);
+            assert!(looks(&out));
+        }
     }
 
     fn gamecube() -> Vec<u8> {

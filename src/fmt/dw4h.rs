@@ -47,7 +47,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         for (k, stat) in ["Life", "Musou", "Attack", "Defense"].iter().enumerate() {
             b.ranged(&["Officers", name, stat], at + 1 + k, Kind::U8, 0, 255);
         }
-        b.ranged(&["Officers", name, "Character EXP"], at + 16, Kind::U16, 0, 65_535);
+        b.ranged(&["Officers", name, "Character EXP"], at + 16, Kind::U32, 0, 99_999);
         b.ranged(&["Officers", name, "Weapon EXP"], 0x798 + 2 * i, Kind::U16, 0, 36_001);
     }
     for (i, item) in ITEMS.iter().enumerate() {
@@ -75,9 +75,12 @@ mod tests {
         d[0xB8] = 1;
         d[0xB8 + 1] = 100;
         d[0x7F6] = 3;
+        d[0xB8 + 16..0xB8 + 20].copy_from_slice(&99_999u32.to_le_bytes());
         fix(&mut d);
         assert!(looks(&d));
         let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view["Officers"]["Zhao Yun"]["Character EXP"], 99_999);
+        doc.set("/Officers/Zhao Yun/Character EXP", 1000.into()).unwrap();
         doc.set("/Officers/Zhao Yun/Life", 255.into()).unwrap();
         doc.set("/Items/Peacock Urn", "Level 20".into()).unwrap();
         doc.set("/Difficulty", "Hard".into()).unwrap();
@@ -86,5 +89,6 @@ mod tests {
         assert_eq!(out[0xB8 + 1], 255);
         assert_eq!(out[0x7F6], 19);
         assert_eq!(out[0x9A], 2);
+        assert_eq!(out[0xB8 + 16..0xB8 + 20], 1000u32.to_le_bytes());
     }
 }

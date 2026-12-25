@@ -45,31 +45,29 @@ rows = [
 [[sections]]
 title = "Vocation rank"
 rows = [
-    ["Fighter", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobLevel/0"],
-    ["Strider", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobLevel/1"],
-    ["Mage", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobLevel/2"],
-    ["Mystic Knight", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobLevel/3"],
-    ["Assassin", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobLevel/4"],
-    ["Magick Archer", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobLevel/5"],
-    ["Warrior", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobLevel/6"],
-    ["Ranger", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobLevel/7"],
-    ["Sorcerer", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobLevel/8"],
-    ["Mystic Spearhand", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobLevel/9"],
+    ["Fighter", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobLevel/1"],
+    ["Strider", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobLevel/2"],
+    ["Mage", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobLevel/3"],
+    ["Mystic Knight", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobLevel/4"],
+    ["Assassin", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobLevel/5"],
+    ["Magick Archer", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobLevel/6"],
+    ["Warrior", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobLevel/7"],
+    ["Ranger", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobLevel/8"],
+    ["Sorcerer", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobLevel/9"],
 ]
 
 [[sections]]
 title = "Vocation experience"
 rows = [
-    ["Fighter", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobExp/0"],
-    ["Strider", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobExp/1"],
-    ["Mage", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobExp/2"],
-    ["Mystic Knight", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobExp/3"],
-    ["Assassin", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobExp/4"],
-    ["Magick Archer", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobExp/5"],
-    ["Warrior", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobExp/6"],
-    ["Ranger", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobExp/7"],
-    ["Sorcerer", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobExp/8"],
-    ["Mystic Spearhand", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobExp/9"],
+    ["Fighter", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobExp/1"],
+    ["Strider", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobExp/2"],
+    ["Mage", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobExp/3"],
+    ["Mystic Knight", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobExp/4"],
+    ["Assassin", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobExp/5"],
+    ["Magick Archer", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobExp/6"],
+    ["Warrior", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobExp/7"],
+    ["Ranger", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobExp/8"],
+    ["Sorcerer", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobExp/9"],
 ]
 
 [[sections]]
@@ -94,23 +92,23 @@ rows = [
 [[sections]]
 title = "Main pawn vocation rank"
 rows = [
-    ["Fighter", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobLevel/0"],
-    ["Strider", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobLevel/1"],
-    ["Mage", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobLevel/2"],
-    ["Warrior", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobLevel/6"],
-    ["Ranger", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobLevel/7"],
-    ["Sorcerer", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobLevel/8"],
+    ["Fighter", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobLevel/1"],
+    ["Strider", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobLevel/2"],
+    ["Mage", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobLevel/3"],
+    ["Warrior", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobLevel/7"],
+    ["Ranger", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobLevel/8"],
+    ["Sorcerer", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobLevel/9"],
 ]
 
 [[sections]]
 title = "Main pawn vocation experience"
 rows = [
-    ["Fighter", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobExp/0"],
-    ["Strider", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobExp/1"],
-    ["Mage", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobExp/2"],
-    ["Warrior", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobExp/6"],
-    ["Ranger", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobExp/7"],
-    ["Sorcerer", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobExp/8"],
+    ["Fighter", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobExp/1"],
+    ["Strider", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobExp/2"],
+    ["Mage", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobExp/3"],
+    ["Warrior", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobExp/7"],
+    ["Ranger", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobExp/8"],
+    ["Sorcerer", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mJobExp/9"],
 ]
 
 [[lists]]

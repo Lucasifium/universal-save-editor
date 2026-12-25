@@ -5,7 +5,7 @@ kind = ".NET BinaryFormatter (SaveGame)"
 markers = ["/_data/=?type=funds/funds", "/_data/=?type=character/fitnesslevel"]
 subtitle = 'rescue2013savegame01.save (one file per slot) from AppData\LocalLow\rondomedia GmbH\Rescue2013\Save. Funds, and the fitness, skill, missions and morale of every crew member. Close the game first.'
 tiles = [
-    ["Funds", "/_data/=?type=funds/funds"],
+    ["Funds", "/_data/$?funds/funds"],
 ]
 
 [[tables]]

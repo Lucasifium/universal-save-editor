@@ -94,8 +94,8 @@ const GEAR: [Gear; 3] = [
     },
 ];
 
-/// The most uses a weapon can have left: 65,535, kept in hundredths.
-const MAX_DURABILITY: i64 = 6_553_500;
+/// The most uses a weapon can have left. They are kept in hundredths.
+const MAX_DURABILITY: i64 = 65_535;
 
 fn label(id: &str) -> Option<&'static str> {
     ITEMS_DATA.lines().filter_map(|l| l.split_once('\t')).filter_map(|(_, l)| l.split_once('\t')).find(|(i, _)| *i == id).map(|(_, n)| n)
@@ -104,7 +104,7 @@ fn label(id: &str) -> Option<&'static str> {
 fn gear(b: &mut Builder, d: &[u8], be: bool, g: &Gear, nth: usize, id: &str, durability: usize) {
     let row = format!("{:02}", nth + 1);
     b.info(&[g.group, &row, "Item"], label(id).unwrap_or(id));
-    b.ranged(&[g.group, &row, "Durability"], durability, Kind::U32, 1, MAX_DURABILITY);
+    b.ranged(&[g.group, &row, "Durability"], durability, Kind::PartsI32(100), 1, MAX_DURABILITY);
     let (Some(kind), Some(value)) = (find(d, be, g.kind, 0x0c), find(d, be, g.value, 0x0c)) else { return };
     // Past the end of the list the next value's hash follows.
     if at_hash(d, be, kind, nth) != Some(g.kind) || at_hash(d, be, value, nth) != Some(g.value) {

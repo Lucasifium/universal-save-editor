@@ -57,9 +57,14 @@ mod tests {
         assert!(looks(&d));
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
+        // A clear bit is an open door.
+        let door = "/Slot 1/Mansion/1F Foyer/Events/Heart door to 1F Hallway unlocked";
+        assert_eq!(doc.view.pointer(door).unwrap(), "Yes");
+        doc.set(door, "No".into()).unwrap();
         doc.set("/Slot 1/General/Treasures/Gold Bars", 7.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(out[0x4040 + 0x300], 7);
+        assert_eq!(out[0x4040 + 0x20] & 0x10, 0x10);
         assert_eq!(out[0x2040..0x4040], d[0x2040..0x4040]);
         assert!(looks(&out));
         assert_eq!(gcsave::sum(&out[0x4040..0x6040]).to_be_bytes(), out[0x6040 - 4..0x6040]);

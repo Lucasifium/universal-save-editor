@@ -33,7 +33,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["General", "Health"], 0x21e, Kind::U16, 1, 140);
     b.ranged(&["General", "Ink ribbons used"], 0x228, Kind::U8, 0, 99);
     b.pick_bits(&["General", "Condition"], 0x232, Kind::U8, 1, 1, &opts(&[("Healthy", 0), ("Poisoned", 1)]));
-    b.ranged(&["General", "Inventory slots"], 0x207, Kind::U8, 1, 8);
+    b.ranged(&["General", "Items carried"], 0x207, Kind::U8, 1, 8);
     flag(&mut b, &["General", "Communication radio"], 0x2ac, 0);
     flag(&mut b, &["General", "Alternative outfit"], 0x2a6, 5);
     flag(&mut b, &["General", "Unlimited rocket launcher"], 0x2ac, 1);

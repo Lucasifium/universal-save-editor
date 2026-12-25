@@ -816,8 +816,8 @@ Close the game before you save here. The other items and the story flags are in 
 Warp Crystals
 = 워프 크리스털
 
-Game screen: money, level, health, and the weapons, crafting parts and supplies you carry or keep in storage
-= 게임 화면: 돈, 레벨, 체력, 들고 있거나 보관 중인 무기, 제작 부품, 보급품
+Game screen: money, and the weapons, crafting parts and supplies you carry or keep in storage
+= 게임 화면: 돈, 들고 있거나 보관 중인 무기, 제작 부품, 보급품
 
 Game screen: pesos and Warp Crystals. The other items and the story flags are in the Tree
 = 게임 화면: 페소와 워프 크리스털. 나머지 아이템과 스토리 플래그는 트리에 있습니다
@@ -7511,6 +7511,15 @@ Stone Tablet Fragments
 Game screen: Lily's level, blight (experience) and prayer heals, Stagnant Blight, Furious Blight and Ancient Souls, every spirit's level, and any spirit, relic or ability to add
 = 게임 화면: Lily의 레벨, 역병(경험치), 기도 치유, Stagnant Blight, Furious Blight, Ancient Souls, 그리고 모든 영혼의 레벨. 정령, 유물, 능력도 추가할 수 있습니다
 
+Oxygen (base)
+= 산소 (기본)
+
+Food (base)
+= 식량 (기본)
+
+Water (base)
+= 물 (기본)
+
 # src/game_ui/monster_train.rs
 
 Pyre health
@@ -9900,6 +9909,9 @@ AllManagers.dat.bson from AppData\\LocalLow\\Fallen Tree Games Ltd\\American Fug
 Ammo carried
 = 예비 탄약
 
+Ammo in the item box
+= 아이템 상자의 탄약
+
 Aragami2.lin from AppData\\LocalLow\\Lince Works\\Aragami 2. Money and experience of every save slot. Close the game first.
 = AppData\LocalLow\Lince Works\Aragami 2의 Aragami2.lin. 모든 저장 슬롯의 돈과 경험치. 먼저 게임을 종료하세요.
 
@@ -10112,6 +10124,12 @@ Star keys found
 
 Star keys in the bag
 = 가진 별 열쇠
+
+Supplies carried
+= 소지 보급품
+
+Supplies in the item box
+= 아이템 상자의 보급품
 
 Tech
 = 기술
@@ -15680,8 +15698,8 @@ Your channel
 Youtubers
 = 유튜버
 
-<name>_<date>.yls in the Saves folder (a SQLite database, written back as one). The first row of each table is yours; the other youtuber and channel rows are the game's rivals and friends.
-= Saves 폴더의 <name>_<date>.yls(SQLite 데이터베이스이며 그대로 데이터베이스로 다시 기록됩니다). 각 테이블의 첫 번째 행이 내 정보이고, 나머지 유튜버와 채널 행은 게임의 라이벌과 친구입니다.
+<name>_<date>.yls in the Saves folder (a SQLite database, written back as one). You are the first youtuber row, and your channel is the one that youtuber owns; the other youtubers and channels are the game's rivals and friends.
+= Saves 폴더의 <name>_<date>.yls(SQLite 데이터베이스이며 그대로 데이터베이스로 다시 기록됩니다). 유튜버의 첫 번째 행이 나이며, 그 유튜버가 소유한 채널이 내 채널입니다. 나머지 유튜버와 채널은 게임의 라이벌과 친구입니다.
 
 CurrentPlayerSave.sav: the pilot's permanent progress. DNA fragments buy perks in the Lab; every perk shows its level and whether it is still locked. Credits, resources and the ship of a run are in the run's own save files.
 = CurrentPlayerSave.sav: 파일럿의 영구 진행도입니다. DNA 조각으로 연구실에서 퍽을 구매하며, 각 퍽의 레벨과 아직 잠겨 있는지 여부가 표시됩니다. 크레딧, 자원, 런의 함선은 해당 런의 세이브 파일에 있습니다.
@@ -17528,12 +17546,6 @@ Cognition bonus points
 Coin record
 = 코인 기록
 
-Coins (Cuphead)
-= 코인 (Cuphead)
-
-Coins (Mugman)
-= 코인 (Mugman)
-
 Coins and ammo
 = 코인 및 탄약
 
@@ -18843,9 +18855,6 @@ Followers
 
 Followers gained in total
 = 총 획득 팔로워
-
-Food (maximum)
-= 식량 (최대)
 
 Food level
 = 식량 레벨
@@ -20974,9 +20983,6 @@ Owned
 Oxygen
 = 산소
 
-Oxygen (maximum)
-= 산소 (최대)
-
 P
 = P
 
@@ -21444,9 +21450,6 @@ Rangers
 
 Rank
 = 랭크
-
-Rank 0 is Squaddie… 7 is Colonel. Stats are the soldier's own, before armour and items.
-= 랭크 0은 Squaddie… 7은 Colonel입니다. 능력치는 방어구와 아이템을 적용하기 전의 병사 자체 수치입니다.
 
 Rank goes from 0 (Intern) up; the game works it out again from experience after a round. Credits, the quota and the ship are in LCSaveFile1 to LCSaveFile3.
 = 랭크는 0(Intern)부터 시작하며, 게임은 라운드 후 경험치로 다시 계산합니다. 크레딧, 할당량, 함선은 LCSaveFile1~LCSaveFile3에 있습니다
@@ -23035,9 +23038,6 @@ Tax
 Teams beaten
 = 이긴 팀
 
-Tears collected (total)
-= 수집한 눈물 (총합)
-
 Tears of Atonement
 = Tears of Atonement
 
@@ -23769,9 +23769,6 @@ Warehouses unlocked
 
 Wasteland 3
 = Wasteland 3
-
-Water (maximum)
-= 물 (최대)
 
 Water Breath
 = Water Breath
@@ -29421,6 +29418,9 @@ Click a flag to turn it on or off. These are the game's own story records: chang
 Rank 0 is Rookie … 7 is Colonel (8 Brigadier with some classes). A stat sets the soldier's current, maximum and base value together, so a wounded soldier is healed to it. A blank cell is a value the game left at its default.
 = 계급 0은 Rookie … 7은 Colonel(일부 클래스는 8 Brigadier)입니다. 능력치 하나가 병사의 현재값, 최댓값, 기본값을 함께 설정하므로 부상한 병사는 그 값까지 치유됩니다. 빈 셀은 게임이 기본값으로 둔 값입니다.
 
+Rank 0 is Rookie, 1 is Squaddie… 7 is Colonel. Stats are the soldier's own, before armour and items.
+= 계급 0은 Rookie, 1은 Squaddie… 7은 Colonel입니다. 능력치는 방어구와 아이템을 제외한 병사 본인의 값입니다.
+
 Characters are numbered in the order the save keeps them (Cloud is usually first). The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
 = 캐릭터는 세이브에 저장된 순서대로 번호가 매겨집니다(Cloud가 보통 첫 번째). 게임은 레벨과 장비로 최대 HP와 MP를 다시 계산할 수 있으므로, 변경을 유지하려면 레벨과 경험치를 함께 올리세요.
 
@@ -30646,6 +30646,9 @@ Gyorg
 
 Health (quarter hearts)
 = 체력 (하트 4분의 1 단위)
+
+Maximum health (quarter hearts)
+= 최대 체력 (하트 4분의 1 단위)
 
 Heart Container
 = Heart Container
@@ -37985,9 +37988,6 @@ Slot 3: Tiny Kong
 Sniper
 = Sniper
 
-Super Slam
-= Super Slam
-
 The Main Event
 = The Main Event
 
@@ -41240,9 +41240,6 @@ Magick Archer
 
 Sorcerer
 = 소서러
-
-Mystic Spearhand
-= 미스틱 스피어핸드
 
 Vocation experience
 = 직업 경험치
@@ -47506,6 +47503,12 @@ A ticked boss is marked defeated: the fight is gone and its rewards and story st
 
 The New Game+ cycle sets how strong enemies are the next time you load the game; 0 is the first playthrough. Your story progress isn't changed.
 = 뉴 게임+ 회차는 다음에 게임을 불러올 때 적이 얼마나 강한지를 정합니다. 0은 첫 번째 플레이입니다. 스토리 진행 상황은 바뀌지 않습니다.
+
+The load screen shows the new name too. Up to 16 characters.
+= 불러오기 화면에도 새 이름이 표시됩니다. 최대 16자.
+
+The New Game+ cycle is only shown here; 0 is the first playthrough.
+= 뉴 게임+ 회차는 여기서는 표시만 됩니다. 0은 첫 번째 플레이입니다.
 
 A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
 = 복호화된 PS4 세이브 또는 shadPS4\user\savedata\1\<CUSA ID>\SPRJ0005
@@ -57226,6 +57229,9 @@ Game screen: health, souls and mana
 
 A .sacred2save file from the Sacred 2 folder. Gold, attributes and skills. Close the game first.
 = Sacred 2 폴더의 .sacred2save 파일. 골드, 능력치, 기술. 먼저 게임을 종료하세요.
+
+Assigned attribute points
+= 배분한 능력치 포인트
 
 Game screen: gold, attributes and skills
 = 게임 화면: 골드, 능력치, 기술

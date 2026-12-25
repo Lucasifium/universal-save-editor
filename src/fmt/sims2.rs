@@ -10,7 +10,7 @@
 //! 0x16 (Playful), 0x18 (Outgoing), 0x1A (Neat); skills at 0x1E (Cleaning), 0x20 (Cooking),
 //! 0x22 (Charisma), 0x24 (Mechanical), 0x2A (Creativity), 0x2E (Body), 0x30 (Logic); age at
 //! 0x80, family number at 0x86 (the `FAMI` instance), job performance at 0x8A, gender at 0x8E,
-//! aspiration score at 0x14C. Offsets from the ModTheSims wiki and SimPE (GPL-2.0-or-later).
+//! aspiration score (signed, -100 to 100) at 0x14C. Offsets from the ModTheSims wiki and SimPE (GPL-2.0-or-later).
 //! Sim names are in other files, so Sims are listed by id.
 
 use super::bytes::{i32_at, u16_at};
@@ -151,7 +151,7 @@ fn person(b: &mut Builder, path: &[&str], f: &dbpf::Flat) {
     b.field(&p, at(0x8A), Kind::U16);
     p.pop();
     p.push(crate::i18n::tx("Aspiration score"));
-    b.field(&p, at(0x14C), Kind::U16);
+    b.ranged(&p, at(0x14C), Kind::I16, -100, 100);
 }
 
 #[cfg(test)]
@@ -184,6 +184,7 @@ pub(crate) mod tests {
         sdsc[0x80..0x82].copy_from_slice(&0x13u16.to_le_bytes());
         sdsc[0x86..0x88].copy_from_slice(&1u16.to_le_bytes());
         sdsc[0x8E..0x90].copy_from_slice(&1u16.to_le_bytes());
+        sdsc[0x14C..0x14E].copy_from_slice(&(-39i16).to_le_bytes());
         let mut st = vec![0u8; 64];
         st.extend([0xFD, 0xFF, 1, 0, 1]);
         st.extend(b"Goth\0");
@@ -199,6 +200,7 @@ pub(crate) mod tests {
         assert_eq!(v(&doc, "/Families/Goth/Funds"), Some(Value::from(20_000)));
         assert_eq!(v(&doc, "/Families/Goth/Sims/Sim 5/Skills/Cooking"), Some(Value::from(450)));
         assert_eq!(v(&doc, "/Families/Goth/Sims/Sim 5/About"), Some(Value::from("Adult, male")));
+        assert_eq!(v(&doc, "/Families/Goth/Sims/Sim 5/Aspiration score"), Some(Value::from(-39)));
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/Families/Goth/Funds", Value::from(99_999_999)).unwrap();
         doc.set("/Families/Goth/Sims/Sim 5/Skills/Logic", Value::from(1000)).unwrap();

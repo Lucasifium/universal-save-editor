@@ -6185,9 +6185,9 @@ P14	Heavy
 P15	Light
 P16	Sighted
 P17	Rapid
-P18	Hasty
+P18	Hasty (ranged)
 P19	Intimidating
-P20	Deadly
+P20	Deadly (ranged)
 P21	Staunch
 P22	Awful
 P23	Lethargic
@@ -6209,8 +6209,8 @@ P38	Forceful
 P39	Broken
 P40	Damaged
 P41	Shoddy
-P42	Quick
-P43	Deadly
+P42	Quick (any weapon)
+P43	Deadly (any weapon)
 P44	Agile
 P45	Nimble
 P46	Murderous
@@ -6242,8 +6242,8 @@ P71	Angry
 P72	Menacing
 P73	Brisk
 P74	Fleeting
-P75	Hasty
-P76	Quick
+P75	Hasty (accessory)
+P76	Quick (accessory)
 P77	Wild
 P78	Rash
 P79	Intrepid
@@ -6251,7 +6251,7 @@ P80	Violent
 P81	Legendary
 P82	Unreal
 P83	Mythical
-P84	Legendary
+P84	Legendary (Terrarian)
 P85	Fabled
 P86	Loyal
 P87	Worthy

@@ -796,8 +796,7 @@ fn read_player(r: &mut R) -> Result<Option<String>, String> {
     r.b.info(&["Vitals", "Max health"], crate::tree::f32_value(max));
     let at = r.take(4)?;
     r.b.ranged(&["Vitals", "Health"], at, Kind::F32, 0, 100_000);
-    let at = r.take(4)?;
-    r.b.ranged(&["Vitals", "Stamina"], at, Kind::F32, 0, 100_000);
+    r.f32()?; // max stamina, worked out from the food again on load
     if pv < 28 {
         r.u8()?; // first spawn (player data versions 8 to 27)
     }
@@ -884,7 +883,9 @@ fn read_player(r: &mut R) -> Result<Option<String>, String> {
     r.at.skills = (sv, skills_at, r.pos, ids);
     if pv >= 26 {
         r.pairs()?; // custom data
-        r.take(12)?; // stamina, max eitr, eitr
+        let at = r.take(4)?;
+        r.b.ranged(&["Vitals", "Stamina"], at, Kind::F32, 0, 100_000);
+        r.take(8)?; // max eitr, eitr
     }
     if pv >= 33 || pv == 31 {
         let n = r.count()?;
@@ -1125,6 +1126,8 @@ pub mod tests {
         assert_eq!(v.pointer("/Character/Name"), Some(&Value::from("Tester")));
         assert_eq!(v.pointer("/Stats/Deaths"), Some(&Value::from(2)));
         assert_eq!(v.pointer("/Vitals/Health"), Some(&Value::from(75.5)));
+        // The current stamina behind the skills, not the maximum in front of the inventory.
+        assert_eq!(v.pointer("/Vitals/Stamina"), Some(&Value::from(50.0)));
         assert_eq!(v.pointer("/Inventory/Coins/Stack"), Some(&Value::from(120)));
         assert_eq!(v.pointer("/Inventory/SwordTest/Quality"), Some(&Value::from(3)));
         assert_eq!(v.pointer("/Skills/Run"), Some(&Value::from(30.0)));
@@ -1133,6 +1136,7 @@ pub mod tests {
         doc.set("/Inventory/Coins/Stack", Value::from(999)).unwrap();
         doc.set("/Skills/Swords", Value::from(100.0)).unwrap();
         doc.set("/Vitals/Health", Value::from(100.0)).unwrap();
+        doc.set("/Vitals/Stamina", Value::from(20.0)).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
         assert!(hash_ok(&out));

@@ -3,7 +3,8 @@
 //! whose checksum is wrong, which the container layer reads anyway and writes back correctly.
 //! Inside, the save is a long dump with no index, so the player records (resources), the hero
 //! records and their armies are found by their shape, as the MIT-licensed h3sed does, and
-//! values are edited in place: nothing moves and the length never changes.
+//! values are edited in place and the length never changes. Only the backpack is moved around:
+//! the game keeps it without gaps, with the number of artifacts in it at byte 4 of the hero record.
 
 use super::fields::{Builder, Checksum, Choices, Kind};
 use crate::i18n::tx;
@@ -59,8 +60,9 @@ struct Layout {
 const HOTA: Layout = Layout { len: 1122, skills: 30, skill_order: 1092, faction_len: 149, town_len: 567 };
 const SOD: Layout = Layout { len: 1056, skills: 28, skill_order: 210, faction_len: 145, town_len: 382 };
 const NONE: [u8; 4] = [255; 4];
-/// Places in a hero record: number of skills, skill levels, spells in the book, spells that can be
+/// Places in a hero record: number of artifacts in the backpack, number of skills, skill levels, spells in the book, spells that can be
 /// cast, what is worn, and the backpack.
+const BACKPACK_COUNT: usize = 4;
 const SKILL_COUNT: usize = 43;
 const SKILL_LEVEL: usize = 182;
 const BOOK: usize = 242;
@@ -283,9 +285,26 @@ fn follow(out: &mut Vec<u8>, before: &[u8]) {
             }
         }
     }
+    // Every hero, as the screen is compared with all backpacks closed up (see `whole`).
+    if out.as_slice() != before {
+        heroes.iter().for_each(|&s| backpack(out, s));
+    }
     for p in find_towns(before, &lay, first) {
         army(out, before, p + 9, p + 37);
     }
+}
+
+/// Moves what a backpack holds to its first slots and counts it.
+fn backpack(out: &mut [u8], hero: usize) {
+    let all = hero + BACKPACK..hero + BACKPACK + BACKPACK_SLOTS * 8;
+    let filled: Vec<u8> = out[all.clone()].chunks(8).filter(|slot| slot[..4] != NONE).flatten().copied().collect();
+    let (front, rest) = out[all].split_at_mut(filled.len());
+    front.copy_from_slice(&filled);
+    for slot in rest.chunks_mut(8).filter(|slot| slot[..4] != NONE) {
+        slot[..4].copy_from_slice(&NONE);
+        slot[4..].fill(0);
+    }
+    out[hero + BACKPACK_COUNT] = (filled.len() / 8) as u8;
 }
 
 /// A place with a creature holds at least one of them, and one without holds none.
@@ -302,9 +321,17 @@ fn army(out: &mut [u8], before: &[u8], ids: usize, counts: usize) {
     }
 }
 
-/// The view with `army` applied to it.
-fn whole_armies(view: &Value) -> Value {
+/// The view with `army` and `backpack` applied to it.
+fn whole(view: &Value) -> Value {
     let mut view = view.clone();
+    for slots in view.get_mut("Backpack").and_then(Value::as_object_mut).into_iter().flat_map(|m| m.values_mut()).filter_map(Value::as_object_mut) {
+        // Slots are named by number, which is not the order the names sort in.
+        let names: Vec<String> = (1..=BACKPACK_SLOTS).map(|i| i.to_string()).filter(|n| slots.contains_key(n)).collect();
+        let mut filled = names.iter().filter_map(|n| slots.get(n)).filter(|v| **v != "Nothing").cloned().collect::<Vec<_>>().into_iter();
+        for n in &names {
+            slots.insert(n.clone(), filled.next().unwrap_or_else(|| "Nothing".into()));
+        }
+    }
     for group in ["Army", "Garrison"] {
         for row in view.get_mut(group).and_then(Value::as_object_mut).into_iter().flat_map(|m| m.values_mut()) {
             let empty = row["Creature"] == "Nothing";
@@ -411,7 +438,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let key = if *count > 1 { format!("{key} #{count}") } else { key };
         put_army(&mut bl, "Garrison", &key, p + 9, p + 37, &creatures);
     }
-    bl.becomes(whole_armies);
+    bl.becomes(whole);
     let mut doc = bl.finish(KIND, Checksum::Against(follow));
     doc.rule(std::sync::Arc::new(Whole));
     Ok(doc.with_note(tx("Close the game first. Level and experience are separate numbers in the save: change them together. Heroes 'not hired' are the unused pool.")))
@@ -602,6 +629,32 @@ mod tests {
     #[test]
     fn runs_of_edits_hold() {
         crate::edit_fuzz::edits_hold("fake", &fake(false), 30);
+    }
+
+    #[test]
+    fn the_backpack_is_counted_and_keeps_no_gaps() {
+        for hota in [false, true] {
+            let d = fake(hota);
+            let lay = if hota { HOTA } else { SOD };
+            let s = find_heroes(&d, &lay)[0];
+            let slot = |n: u32| format!("/Backpack/Orrin [Red]/{n}");
+            let mut t = parse(&d).unwrap();
+            let names = t.choices(&slot(1)).unwrap();
+            let (first, second) = (names[1].clone(), names[2].clone());
+            t.set(&slot(3), first.clone().into()).unwrap();
+            t.set(&slot(9), second.clone().into()).unwrap();
+            let out = t.to_bytes().unwrap();
+            assert_eq!(out[s + BACKPACK_COUNT], 2, "hota {hota}");
+            let mut again = parse(&out).unwrap();
+            assert!(t.agrees_with(&again));
+            assert_eq!(again.view.pointer(&slot(1)).unwrap(), first.as_str());
+            assert_eq!(again.view.pointer(&slot(2)).unwrap(), second.as_str());
+            assert_eq!(again.view.pointer(&slot(3)).unwrap(), "Nothing");
+            again.set(&slot(1), "Nothing".into()).unwrap();
+            let out = again.to_bytes().unwrap();
+            assert_eq!(out[s + BACKPACK_COUNT], 1);
+            assert_eq!(parse(&out).unwrap().view.pointer(&slot(1)).unwrap(), second.as_str());
+        }
     }
 
     #[test]

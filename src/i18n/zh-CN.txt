@@ -816,8 +816,8 @@ Close the game before you save here. The other items and the story flags are in 
 Warp Crystals
 = 跃迁水晶
 
-Game screen: money, level, health, and the weapons, crafting parts and supplies you carry or keep in storage
-= 游戏界面：金钱、等级、生命值，以及随身携带或存放的武器、制作零件和补给
+Game screen: money, and the weapons, crafting parts and supplies you carry or keep in storage
+= 游戏界面：金钱，以及随身携带或存放的武器、制作零件和补给
 
 Game screen: pesos and Warp Crystals. The other items and the story flags are in the Tree
 = 游戏界面：比索和跃迁水晶。其他物品和剧情标记在树形视图中
@@ -7511,6 +7511,15 @@ Stone Tablet Fragments
 Game screen: Lily's level, blight (experience) and prayer heals, Stagnant Blight, Furious Blight and Ancient Souls, every spirit's level, and any spirit, relic or ability to add
 = 游戏界面：Lily 的等级、blight（经验）和祈祷治疗次数，Stagnant Blight、Furious Blight 和 Ancient Souls，以及每个 spirit 的等级。还可以添加灵魂、遗物和能力
 
+Oxygen (base)
+= 氧气（基础）
+
+Food (base)
+= 食物（基础）
+
+Water (base)
+= 水（基础）
+
 # src/game_ui/monster_train.rs
 
 Pyre health
@@ -9900,6 +9909,9 @@ AllManagers.dat.bson from AppData\\LocalLow\\Fallen Tree Games Ltd\\American Fug
 Ammo carried
 = 备用弹药
 
+Ammo in the item box
+= 物品箱中的弹药
+
 Aragami2.lin from AppData\\LocalLow\\Lince Works\\Aragami 2. Money and experience of every save slot. Close the game first.
 = AppData\LocalLow\Lince Works\Aragami 2 中的 Aragami2.lin。每个存档位的金钱和经验。请先关闭游戏。
 
@@ -10112,6 +10124,12 @@ Star keys found
 
 Star keys in the bag
 = 包中的星星钥匙
+
+Supplies carried
+= 携带的补给
+
+Supplies in the item box
+= 物品箱中的补给
 
 Tech
 = 技术
@@ -15680,8 +15698,8 @@ Your channel
 Youtubers
 = YouTuber
 
-<name>_<date>.yls in the Saves folder (a SQLite database, written back as one). The first row of each table is yours; the other youtuber and channel rows are the game's rivals and friends.
-= <name>_<date>.yls，位于 Saves 文件夹（SQLite 数据库，会按数据库写回）。每个表的第一行是你自己的，其余 YouTuber 和频道行是游戏中的对手和朋友。
+<name>_<date>.yls in the Saves folder (a SQLite database, written back as one). You are the first youtuber row, and your channel is the one that youtuber owns; the other youtubers and channels are the game's rivals and friends.
+= <name>_<date>.yls，位于 Saves 文件夹（SQLite 数据库，会按数据库写回）。YouTuber 的第一行是你，该 YouTuber 拥有的频道就是你的频道；其他 YouTuber 和频道是游戏中的对手和朋友。
 
 CurrentPlayerSave.sav: the pilot's permanent progress. DNA fragments buy perks in the Lab; every perk shows its level and whether it is still locked. Credits, resources and the ship of a run are in the run's own save files.
 = CurrentPlayerSave.sav：飞行员的永久进度。DNA 碎片可在实验室购买特长，每个特长显示其等级和是否仍被锁定。一局游戏的信用点、资源和飞船在该局自己的存档文件中。
@@ -17528,12 +17546,6 @@ Cognition bonus points
 Coin record
 = 硬币纪录
 
-Coins (Cuphead)
-= 硬币（Cuphead）
-
-Coins (Mugman)
-= 硬币（Mugman）
-
 Coins and ammo
 = 硬币与弹药
 
@@ -18811,9 +18823,6 @@ Followers
 
 Followers gained in total
 = 累计获得追随者
-
-Food (maximum)
-= 食物(上限)
 
 Food level
 = 食物等级
@@ -20962,9 +20971,6 @@ Owned
 Oxygen
 = 氧气
 
-Oxygen (maximum)
-= 氧气（最大值）
-
 P
 = P
 
@@ -21432,9 +21438,6 @@ Rangers
 
 Rank
 = 等级
-
-Rank 0 is Squaddie… 7 is Colonel. Stats are the soldier's own, before armour and items.
-= 等级 0 为 Squaddie……7 为 Colonel。属性为士兵自身数值，不含护甲和物品加成。
 
 Rank goes from 0 (Intern) up; the game works it out again from experience after a round. Credits, the quota and the ship are in LCSaveFile1 to LCSaveFile3.
 = 等级从 0（Intern）起；每轮结束后游戏会根据经验重新计算。积分、配额和飞船位于 LCSaveFile1 至 LCSaveFile3。
@@ -23038,9 +23041,6 @@ Tax
 Teams beaten
 = 击败的队伍
 
-Tears collected (total)
-= 已收集的眼泪(总计)
-
 Tears of Atonement
 = 赎罪之泪
 
@@ -23772,9 +23772,6 @@ Warehouses unlocked
 
 Wasteland 3
 = Wasteland 3
-
-Water (maximum)
-= 水（最大值）
 
 Water Breath
 = 水之呼吸
@@ -29424,6 +29421,9 @@ Click a flag to turn it on or off. These are the game's own story records: chang
 Rank 0 is Rookie … 7 is Colonel (8 Brigadier with some classes). A stat sets the soldier's current, maximum and base value together, so a wounded soldier is healed to it. A blank cell is a value the game left at its default.
 = 军衔 0 为新兵……7 为上校（部分职业 8 为准将）。设置一项属性会同时设定士兵的当前值、最大值和基础值，因此受伤的士兵会被治愈到该值。空白单元格表示游戏保留默认值。
 
+Rank 0 is Rookie, 1 is Squaddie… 7 is Colonel. Stats are the soldier's own, before armour and items.
+= 军衔 0 为新兵，1 为列兵……7 为上校。属性是士兵自身的数值，不计护甲和物品。
+
 Characters are numbered in the order the save keeps them (Cloud is usually first). The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
 = 角色按存档保存的顺序编号（通常克劳德排第一）。游戏可能根据等级和装备重新计算最大 HP 和 MP，因此请同时提升等级和经验，才能让修改保持。
 
@@ -30649,6 +30649,9 @@ Gyorg
 
 Health (quarter hearts)
 = 生命值（四分之一心）
+
+Maximum health (quarter hearts)
+= 最大生命值（四分之一心）
 
 Heart Container
 = Heart Container
@@ -37991,9 +37994,6 @@ Slot 3: Tiny Kong
 Sniper
 = 狙击镜
 
-Super Slam
-= 超级重击
-
 The Main Event
 = 主赛事
 
@@ -41240,9 +41240,6 @@ Magick Archer
 
 Sorcerer
 = 魔术师
-
-Mystic Spearhand
-= 魔枪手
 
 Vocation experience
 = 职业经验
@@ -47499,6 +47496,12 @@ A ticked boss is marked defeated: the fight is gone and its rewards and story st
 
 The New Game+ cycle sets how strong enemies are the next time you load the game; 0 is the first playthrough. Your story progress isn't changed.
 = New Game+ 周目决定下次载入游戏时敌人的强度；0 表示第一周目。你的剧情进度不会改变。
+
+The load screen shows the new name too. Up to 16 characters.
+= 载入画面也会显示新名字。最多 16 个字符。
+
+The New Game+ cycle is only shown here; 0 is the first playthrough.
+= New Game+ 周目在此仅供显示；0 表示第一周目。
 
 A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
 = 已解密的PS4存档，或 shadPS4\user\savedata\1\<CUSA ID>\SPRJ0005
@@ -57217,6 +57220,9 @@ Game screen: health, souls and mana
 
 A .sacred2save file from the Sacred 2 folder. Gold, attributes and skills. Close the game first.
 = Sacred 2 文件夹中的 .sacred2save 文件。金币、属性和技能。请先关闭游戏。
+
+Assigned attribute points
+= 已分配属性点
 
 Game screen: gold, attributes and skills
 = 游戏界面：金币、属性和技能

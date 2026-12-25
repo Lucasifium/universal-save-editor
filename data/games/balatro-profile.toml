@@ -62,7 +62,7 @@ cols = [
 title = "Jokers used"
 path = "/joker_usage"
 cols = [
-    ["Runs", "/count"],
+    ["Rounds played", "/count"],
 ]
 
 [[tables]]

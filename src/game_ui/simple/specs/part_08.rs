@@ -132,10 +132,10 @@ pub(super) const DEAD_ISLAND: Spec = Spec {
     tab: "Survivor",
     accent: (200, 60, 50),
     kind: None,
-    markers: &["/Money", "/Level", "/Maximum health"],
+    markers: &["/Money", "/Melee weapons", "/Crafting parts"],
     subtitle: tx("Close the game before you save here. What you carry and what is in storage are in the same lists."),
-    tiles: &[("Money", "/Money"), ("Level", "/Level"), ("Health", "/Health")],
-    sections: &[Section { title: "Survivor", rows: &[("Money", "/Money"), ("Level", "/Level"), ("Maximum health", "/Maximum health"), ("Health", "/Health")] }],
+    tiles: &[("Money", "/Money")],
+    sections: &[Section { title: "Survivor", rows: &[("Money", "/Money")] }],
     lists: &[],
     tables: &[
         Table { title: tx("Melee weapons"), path: "/Melee weapons", name: &["/Name"], cols: &[(tx("Condition"), "/Condition"), ("Upgrades", "/Upgrades")], only: &[], names: &[] },

@@ -37,7 +37,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (n, at, bit) in WARPS {
         flag(&mut b, &["Warp places", n], *at, *bit);
     }
-    let stats: [(&str, usize, Kind, i64, i64); 4] = [("HP", 0xa74, Kind::U16, 1, 999), ("MP", 0xa7c, Kind::U16, 0, 999), ("Experience", 0xa88, Kind::U32, 0, 16_777_215), ("Strength", 0xaa0, Kind::U16, 0, 999)];
+    // HP and MP are what's left now; the maximums sit just before them.
+    let stats: [(&str, usize, Kind, i64, i64); 6] = [("HP", 0xa74, Kind::U16, 1, 999), ("Max HP", 0xa70, Kind::U16, 1, 999), ("MP", 0xa7c, Kind::U16, 0, 999), ("Max MP", 0xa78, Kind::U16, 0, 999), ("Experience", 0xa88, Kind::U32, 0, 16_777_215), ("Strength", 0xaa0, Kind::U16, 0, 999)];
     let more: [(&str, usize); 3] = [("Agility", 0xaa2), ("Resilience", 0xaa4), ("Wisdom", 0xaa6)];
     for (c, who) in ["Hero", "Yangus", "Jessica", "Angelo"].iter().enumerate() {
         let o = c * 0x68;
@@ -70,6 +71,17 @@ const ITEMS: &[(u16, &str)] = &[(0x1, "Cypress stick"), (0x2, "Soldier's sword")
 
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn maximum_hp_and_mp() {
+        let mut d = vec![0u8; 0x5ce0];
+        d[0] = 0x10;
+        let mut doc = super::parse(&d).unwrap();
+        doc.set("/Party/Yangus/Max HP", 300.into()).unwrap();
+        doc.set("/Party/Yangus/Max MP", 40.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((&out[0xad8..0xada], &out[0xae0..0xae2]), (&[0x2c, 0x01][..], &[40, 0][..]));
+    }
+
     #[test]
     #[ignore]
     fn real_saves() {

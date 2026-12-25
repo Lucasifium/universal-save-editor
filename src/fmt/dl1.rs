@@ -7,6 +7,7 @@
 //!
 //! ```text
 //! lists   weapons, one that is always empty, everything else: u32 room, u32 count, items
+//!         (the room counts slots: with stacks there can be more items than that)
 //! item    u32 number, text name, text blueprint ("None"), 8 zeros, u32 seed, i32 count,
 //!         f32 condition (-1: doesn't wear), 8 bytes, i32 ammo kind, u32 count + upgrade texts,
 //!         u16, i32
@@ -97,7 +98,7 @@ impl Rd<'_> {
 
     fn list(&mut self) -> Option<Vec<Item>> {
         let (room, n) = (self.u32()?, self.u32()?);
-        if !(1..=2000).contains(&room) || n > room {
+        if !(1..=2000).contains(&room) || n > 2000 {
             return None;
         }
         (0..n).map(|_| self.item()).collect()
@@ -318,7 +319,8 @@ mod tests {
             nums(&mut d, &[71, 2]);
             item(&mut d, "Melee_MacheteALegendary1", 1, 49.0, -1, &["Craft_Upgrade_DamL2"]);
             item(&mut d, "Firearm_PistolBGenSpecial", 15, -1.0, 43, &[]);
-            nums(&mut d, &[71, 0, 71, 2]);
+            // Stacks don't take a slot each: more items here than the list has room for.
+            nums(&mut d, &[71, 0, 1, 2]);
             item(&mut d, "Craft_MetalScrap", 10, -1.0, -1, &[]);
             item(&mut d, "ZZZZ3_Component_NutsBolts", 3, -1.0, -1, &[]);
             nums(&mut d, &[2, 1, 43, 73, 9, 2, 377, 402, 33, money, 0, 40, 0]);

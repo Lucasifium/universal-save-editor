@@ -94,8 +94,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let g = "Player";
     b.ranged(&[g, "Gold"], 0x1D978, Kind::I32, 0, 2_147_483_647);
     b.ranged(&[g, "Gold earned in total"], 0x25A5A, Kind::I32, 0, 2_147_483_647);
-    b.ranged(&[g, "Battle Rank"], 0x259DD, Kind::I16, 0, 32_767);
-    b.mirror(&[g, "Battle Rank"], 0x28);
+    // The load screen's copy is one byte, with another value after it.
+    b.ranged(&[g, "Battle Rank"], 0x259DD, Kind::I16, 0, 255);
+    b.mirror_as(&[g, "Battle Rank"], 0x28, Kind::U8);
     b.ranged(&[g, "Battle Rank experience"], 0x259DF, Kind::I16, 0, 499);
     b.ranged(&[g, "Play time (seconds)"], 0x4F4C, Kind::I32, 0, 2_147_483_647);
     b.ranged(&[g, "Monsters defeated"], 0x1D2DA, Kind::U16, 0, 65_535);
@@ -126,7 +127,7 @@ mod tests {
         d[0x1D978..0x1D97C].copy_from_slice(&97_461_417i32.to_le_bytes());
         d[0x25A5A..0x25A5E].copy_from_slice(&309_256i32.to_le_bytes());
         d[0x259DD..0x259DF].copy_from_slice(&57i16.to_le_bytes());
-        d[0x28..0x2A].copy_from_slice(&57i16.to_le_bytes());
+        d[0x28..0x2A].copy_from_slice(&[57, 1]);
         d[0x259DF..0x259E1].copy_from_slice(&333i16.to_le_bytes());
         d[0x4F4C..0x4F50].copy_from_slice(&76_037i32.to_le_bytes());
         d[0x1D2DA..0x1D2DC].copy_from_slice(&2716u16.to_le_bytes());
@@ -150,7 +151,7 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert!(looks(&out), "the check value is right after an edit");
         assert_eq!(i32::from_le_bytes(out[0x1D978..0x1D97C].try_into().unwrap()), 1_000);
-        assert_eq!(i16::from_le_bytes(out[0x28..0x2A].try_into().unwrap()), 99, "the load screen's copy follows");
+        assert_eq!(out[0x28..0x2A], [99, 1], "the load screen's copy follows, the byte after it stays");
     }
 
     fn with_table() -> Vec<u8> {

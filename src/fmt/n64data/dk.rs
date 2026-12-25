@@ -69,7 +69,6 @@ pub const SLOT: &[F] = &[
     F { path: &["General", "Moves", "Vine leaping"], at: 0x33, kind: Kind::U8, shift: 3, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
     F { path: &["General", "Moves", "Grenades throwing"], at: 0x33, kind: Kind::U8, shift: 4, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
     F { path: &["General", "Moves", "Barrels pickup"], at: 0x33, kind: Kind::U8, shift: 5, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
-    F { path: &["General", "Moves", "Super Slam"], at: 0x2c, kind: Kind::U8, shift: 1, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
     F { path: &["General", "Items", "Nintendo Coin"], at: 0x13, kind: Kind::U8, shift: 4, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
     F { path: &["General", "Items", "Rareware Coin"], at: 0x2c, kind: Kind::U8, shift: 3, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
     F { path: &["General", "Items", "Banana Camera"], at: 0x2c, kind: Kind::U8, shift: 1, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },

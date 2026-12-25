@@ -11,8 +11,8 @@
 //!   After `=` it counts from the start of the save, wherever the values start.
 //!   Types are u8 to u32, i16 and i32, `b3` (one bit), `n3` (one bit, 0 = yes), `w17` and `v17` (the same
 //!   in a 32-bit number) and `u8:4:2` (two
-//!   bits from bit 4). A `+1` after the type is added to the stored number. Limits are `0..99`, or
-//!   `@name` for a list.
+//!   bits from bit 4). A `+1` after the type is added to the stored number. `u16/6` is a count
+//!   kept as so many parts to one and shown in whole ones (six pellets to a shell). Limits are `0..99`, or `@name` for a list.
 
 use std::borrow::Cow;
 use std::collections::HashMap;
@@ -134,6 +134,11 @@ fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, ty: &str, l
     if let Some(bit) = ty.strip_prefix(['w', 'v']) {
         let on = u64::from(ty.starts_with('w'));
         b.pick_bits(&p, at, Kind::U32, bit.parse().map_err(|_| bad())?, 1, &[("No".to_string(), 1 - on), ("Yes".to_string(), on)]);
+        return Ok(());
+    }
+    if let Some(one) = ty.strip_prefix("u16/") {
+        let (lo, hi) = limits.split_once("..").and_then(|(a, z)| Some((a.parse().ok()?, z.parse().ok()?))).ok_or_else(bad)?;
+        b.ranged(&p, at, Kind::WholesU16(one.parse().map_err(|_| bad())?), lo, hi);
         return Ok(());
     }
     let (ty, add) = ty.split_once('+').map_or((ty, 0), |(t, a)| (t, a.parse().unwrap_or(0)));
@@ -472,6 +477,20 @@ mod tests {
             assert!(out != d && out.len() == d.len() && l.looks(&out), "{}", l.kind);
             assert_eq!(l.parse(&out).unwrap().view.pointer(path).and_then(|v| v.as_u64()), Some(value), "{}", l.kind);
         }
+    }
+
+    #[test]
+    fn tomb_raider_2_levels_and_shells() {
+        let l = LAYOUTS.iter().find(|l| l.kind == TOMB_RAIDER_2).unwrap();
+        let mut d = blank(l);
+        d[0x232] = 12; // The Great Wall starts with two shells.
+        tr2_fix(&mut d);
+        let mut doc = l.parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Ammo/The Great Wall/Shotgun"), Some(&2.into()));
+        doc.set("/Ammo/The Great Wall/Shotgun", 10.into()).unwrap();
+        doc.set("/Supplies/The Great Wall/Flare", 9.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((out[0x232], out[0x23D]), (60, 9));
     }
 
     #[test]

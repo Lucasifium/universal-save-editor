@@ -165,7 +165,7 @@ pub fn parse_1(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Characters", who, "Experience"], r + 0x0C, Kind::U32, 0, 999_999);
         b.ranged(&["Characters", who, "HP"], r + 0x10, Kind::U16, 0, 999);
         b.ranged(&["Characters", who, "Max HP"], r + 0x12, Kind::U16, 1, 999);
-        for (k, stat) in ["Agility", "Strength", "Intelligence", "Vitality", "Luck"].iter().enumerate() {
+        for (k, stat) in ["Strength", "Agility", "Intelligence", "Vitality", "Luck"].iter().enumerate() {
             b.ranged(&["Characters", who, stat], r + 0x24 + k, Kind::U8, 0, 99);
         }
         for (k, col) in ["Level 1", "Level 2", "Level 3", "Level 4", "Level 5", "Level 6", "Level 7", "Level 8"].iter().enumerate() {
@@ -269,10 +269,13 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view.pointer("/Equipment/Cid/Weapon").unwrap(), "Sunblade");
         doc.set("/Characters/Cid #4/Level", 50.into()).unwrap();
+        doc.set("/Characters/Cid/Strength", 20.into()).unwrap();
+        doc.set("/Characters/Cid/Agility", 5.into()).unwrap();
         doc.set("/Items/Item slot 1/Count", 99.into()).unwrap();
         doc.set("/General/Gil", 70_000.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(is_1(&out));
+        assert_eq!(out[PARTY_1 + 0x24..PARTY_1 + 0x26], [20, 5]);
         assert_eq!((out[0x1FE], out[BAG_1 + 1], out[GIL_1 + 2]), (50, 99, 1));
         d[CHECK_1.end] ^= 1;
         assert!(!is_1(&d));

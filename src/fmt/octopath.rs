@@ -40,7 +40,40 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     // The empty places too, for what gets added there.
     counts.extend(bag(&doc.view).into_iter().filter(|(_, id, _, n)| *id == 0 && *n == 0).map(|(_, _, count, _)| count));
     doc.limit(&counts, 1, STACK);
+    if let Some((level, copy)) = first.then(|| leader_level(&doc.view)).flatten() {
+        doc.rule(std::sync::Arc::new(LeaderLevel { level, copy }));
+    }
     Ok(doc)
+}
+
+/// The load menu's copy of the leader's level.
+#[derive(Debug)]
+struct LeaderLevel {
+    level: String,
+    copy: String,
+}
+
+impl crate::tree::Rules for LeaderLevel {
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)> {
+        view.pointer(&self.level).filter(|_| ptr == self.level).map(|n| (self.copy.clone(), n.clone())).into_iter().collect()
+    }
+    fn check(&self, _ptr: &str, _v: &Value, _view: &Value) -> Result<(), String> {
+        Ok(())
+    }
+}
+
+/// Pointers of the leader's level and of `slotData/LeaderCharaLevel` (the first game). The leader
+/// is taken to be the traveller the story started with, and only while that one also stands
+/// first in the load menu's party and the two levels agree.
+fn leader_level(view: &Value) -> Option<(String, String)> {
+    let slot = ptr(view, "", "slotData")?;
+    let lead = *ints(view, &slot, "MainMemberCharacterID").first()?;
+    if view.pointer(&ptr(view, "", "FirstSelectCharacterID")?)?.as_i64() != Some(lead) {
+        return None;
+    }
+    let (member, _) = members(view).into_iter().find(|m| m.1 == lead)?;
+    let (level, copy) = (ptr(view, &member, "Level")?, ptr(view, &slot, "LeaderCharaLevel")?);
+    (view.pointer(&level)? == view.pointer(&copy)?).then_some((level, copy))
 }
 
 /// The most of one item the bag holds.
@@ -475,9 +508,29 @@ mod tests {
         party.extend(row);
         v.extend(strukt("PlayerParty", "KSPlayerParty", party));
         v.extend(int("GamePlaySecond", 3600));
+        // The load menu's data: the story started with the second traveller, who leads.
+        v.extend(int("FirstSelectCharacterID", 2));
+        let mut slot = int("LeaderCharaLevel", 11);
+        slot.extend(plain_array("MainMemberCharacterID", "IntProperty", 4, [2i32, 1, 0, 0].iter().flat_map(|v| v.to_le_bytes()).collect()));
+        v.extend(strukt("slotData", "KSSaveSlotData", slot));
         v.extend(fs("None"));
         v.extend(0i32.to_le_bytes());
         v
+    }
+
+    #[test]
+    fn the_leaders_level_reaches_the_load_menus_copy_in_the_first_game() {
+        for first in [false, true] {
+            let mut doc = parse(&sample(first)).unwrap();
+            let ms = members(&doc.view);
+            let level = |i: usize| ptr(&doc.view, &ms[i].0, "Level").unwrap();
+            let (other, lead) = (level(0), level(1));
+            doc.set(&other, Value::from(30)).unwrap();
+            assert_eq!(doc.view.pointer("/slotData/LeaderCharaLevel"), Some(&Value::from(11)));
+            doc.set(&lead, Value::from(50)).unwrap();
+            let again = parse(&doc.to_bytes().unwrap()).unwrap();
+            assert_eq!(again.view.pointer("/slotData/LeaderCharaLevel"), Some(&Value::from(if first { 50 } else { 11 })));
+        }
     }
 
     #[test]

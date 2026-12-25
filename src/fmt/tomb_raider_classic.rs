@@ -4,7 +4,7 @@
 //! and has to agree with the first. Offsets read from TR-SaveMaster.
 
 use super::bytes::{le16, le32};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{read, Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -16,6 +16,9 @@ pub const TR5: &str = "Tomb Raider: Chronicles save";
 
 const NAME: usize = 75;
 const MOST: i64 = 9999;
+/// The shotgun's ammunition is kept as pellets, six to a shell, and shown in shells.
+const PELLETS: u16 = 6;
+const SHELLS: Kind = Kind::WholesU16(PELLETS);
 /// In the live copy the pistols come first, with ammo that never runs out.
 const PISTOL_AMMO: [u32; 2] = [1000, 999];
 
@@ -281,15 +284,16 @@ impl Early {
                 Next => (at + 1, 0),
             };
             let ammo = self.ammo + shift + 2 * i;
+            let (kind, most) = if g.name == "Shotgun" { (SHELLS, MOST / i64::from(PELLETS)) } else { (Kind::U16, MOST) };
             if live {
                 b.tick(&["Weapons", g.name], at, Kind::U8, bit);
-                b.ranged(&["Ammo", g.ammo], ammo, Kind::U16, 0, MOST);
+                b.ranged(&["Ammo", g.ammo], ammo, kind, 0, most);
             } else {
                 b.info(&["Weapons", g.name], self.owned(d, g));
                 if self.owned(d, g) {
-                    b.info(&["Ammo", g.ammo], le16(d, ammo));
+                    b.info(&["Ammo", g.ammo], read(d, ammo, kind, false).unwrap_or_default());
                 } else {
-                    b.ranged(&["Ammo", g.ammo], ammo, Kind::U16, 0, MOST);
+                    b.ranged(&["Ammo", g.ammo], ammo, kind, 0, most);
                 }
             }
         }
@@ -305,14 +309,17 @@ impl Late {
     fn read(&self, d: &[u8]) -> TreeDoc {
         let mut b = begin(d, self.level);
         for (i, name) in [tx("Small medipacks"), tx("Large medipacks"), tx("Flares")].into_iter().enumerate() {
-            count(&mut b, d, &["Lara", name], self.small + 2 * i);
+            count(&mut b, d, &["Lara", name], self.small + 2 * i, Kind::U16, MOST);
         }
         b.ranged(&["Lara", tx("Secrets found")], self.secrets.0, Kind::U8, 0, self.secrets.1);
         for (name, at) in self.guns.iter().chain(self.tools) {
             b.tick(&["Weapons", name], *at, Kind::U8, 0);
         }
         for (name, at) in self.ammo {
-            count(&mut b, d, &["Ammo", name], *at);
+            // Chronicles keeps the plain number.
+            let shells = self.kind == TR4 && name.starts_with("Shotgun");
+            let (kind, most) = if shells { (SHELLS, MOST / i64::from(PELLETS)) } else { (Kind::U16, MOST) };
+            count(&mut b, d, &["Ammo", name], *at, kind, most);
         }
         b.finish(self.kind, Checksum::Custom(settle))
     }
@@ -331,11 +338,11 @@ impl Late {
 }
 
 /// The later games write -1 for something that never runs out.
-fn count(b: &mut Builder, d: &[u8], path: &[&str], at: usize) {
+fn count(b: &mut Builder, d: &[u8], path: &[&str], at: usize, kind: Kind, most: i64) {
     if le16(d, at) == u16::MAX {
         b.info(path, tx("Unlimited"));
     } else {
-        b.ranged(path, at, Kind::U16, 0, MOST);
+        b.ranged(path, at, kind, 0, most);
     }
 }
 
@@ -378,7 +385,7 @@ mod tests {
         d
     }
 
-    /// A save on level 3 with a shotgun and 60 rounds, plus 90 rounds for the Uzis Lara lost.
+    /// A save on level 3 with a shotgun and 10 shells, plus 90 rounds for the Uzis Lara lost.
     fn early(g: &Early) -> (Vec<u8>, usize) {
         let mut d = named(g.size);
         d[g.level] = 3;
@@ -403,13 +410,13 @@ mod tests {
             let mut doc = parse(&d).unwrap();
             assert_eq!(doc.kind_name, g.kind);
             assert_eq!(doc.to_bytes().unwrap(), d);
-            assert_eq!((doc.view["Ammo"]["Shotgun ammo"].clone(), doc.view["Weapons"]["Uzis"].clone()), (60.into(), false.into()));
+            assert_eq!((doc.view["Ammo"]["Shotgun ammo"].clone(), doc.view["Weapons"]["Uzis"].clone()), (10.into(), false.into()));
             doc.set("/Ammo/Shotgun ammo", 1000.into()).unwrap();
             doc.set("/Weapons/Uzis", true.into()).unwrap();
             doc.set("/Lara/Small medipacks", 9.into()).unwrap();
             let out = doc.to_bytes().unwrap();
             let shift = g.shift(&out);
-            assert_eq!((le32(&out, live + g.stride), le32(&out, live + 2 * g.stride)), (90, 1000));
+            assert_eq!((le32(&out, live + g.stride), le32(&out, live + 2 * g.stride)), (90, 6000));
             assert_eq!((out[g.small + shift], out[g.weapons + shift]), (9, 1 | 2 | 8 | 16));
             assert_eq!(g.agreeing(&out), Some(live), "{}", g.kind);
         }
@@ -451,6 +458,19 @@ mod tests {
             doc.set("/Weapons/Shotgun", false.into()).unwrap();
             assert_eq!(doc.to_bytes().unwrap()[g.guns[1].1], 0);
         }
+    }
+
+    #[test]
+    fn the_last_revelation_counts_shells() {
+        let g = &LATE[0];
+        let mut d = named(g.size);
+        d[g.level] = 2;
+        d[0x19c..0x19e].copy_from_slice(&792u16.to_le_bytes());
+        d[SUMMED.end] = sum(&d);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view["Ammo"]["Shotgun normal ammo"], 132);
+        doc.set("/Ammo/Shotgun normal ammo", 10.into()).unwrap();
+        assert_eq!(le16(&doc.to_bytes().unwrap(), 0x19c), 60);
     }
 
     #[test]

@@ -50,7 +50,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a .hack slot".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["General", "Playtime (seconds)"], 0x8400, Kind::U32, 0, 359_999_999);
+    // Kept in sixtieths of a second.
+    b.ranged(&["General", "Playtime (seconds)"], 0x8400, Kind::PartsI32(60), 0, 5_999_999);
     b.ranged(&["General", "Progression"], 0x842a, Kind::U8, 0, 255);
     for (i, n) in ["Δ Server", "Θ Server", "Λ Server", "Σ Server", "Ω Server"].iter().enumerate() {
         flag(&mut b, &["Unlocked servers", n], 0x2234, i as u32);
@@ -138,6 +139,21 @@ const ITEMS: &[(u32, &str)] = &[(0x0, "Amateur Blades"), (0x1, "Steel Blades"), 
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn play_time_is_in_seconds() {
+        let mut slot = vec![0u8; 0x8530];
+        slot[0] = b'K';
+        for c in 0..3 {
+            slot[PARTY + c * STRIDE] = 1;
+        }
+        slot[0x8400..0x8404].copy_from_slice(&7200u32.to_le_bytes());
+        let mut doc = parse(&slot).unwrap();
+        assert_eq!(doc.view["General"]["Playtime (seconds)"].as_f64(), Some(120.0));
+        assert_eq!(doc.to_bytes().unwrap(), slot);
+        doc.set("/General/Playtime (seconds)", 100.into()).unwrap();
+        assert_eq!(doc.to_bytes().unwrap()[0x8400..0x8404], 6000u32.to_le_bytes());
+    }
 
     #[test]
     fn system_entry_is_updated() {

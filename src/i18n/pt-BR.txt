@@ -816,8 +816,8 @@ Close the game before you save here. The other items and the story flags are in 
 Warp Crystals
 = Cristais de dobra
 
-Game screen: money, level, health, and the weapons, crafting parts and supplies you carry or keep in storage
-= Tela do jogo: dinheiro, nível, vida e as armas, peças de criação e suprimentos que você carrega ou guarda
+Game screen: money, and the weapons, crafting parts and supplies you carry or keep in storage
+= Tela do jogo: dinheiro e as armas, peças de criação e suprimentos que você carrega ou guarda
 
 Game screen: pesos and Warp Crystals. The other items and the story flags are in the Tree
 = Tela do jogo: pesos e cristais de dobra. Os outros itens e os marcadores da história estão na árvore
@@ -7511,6 +7511,15 @@ Stone Tablet Fragments
 Game screen: Lily's level, blight (experience) and prayer heals, Stagnant Blight, Furious Blight and Ancient Souls, every spirit's level, and any spirit, relic or ability to add
 = Tela do jogo: nível, blight (experiência) e curas de oração de Lily, Stagnant Blight, Furious Blight e Ancient Souls, e o nível de cada espírito. E espíritos, relíquias e habilidades para adicionar
 
+Oxygen (base)
+= Oxigênio (base)
+
+Food (base)
+= Comida (base)
+
+Water (base)
+= Água (base)
+
 # src/game_ui/monster_train.rs
 
 Pyre health
@@ -9900,6 +9909,9 @@ AllManagers.dat.bson from AppData\\LocalLow\\Fallen Tree Games Ltd\\American Fug
 Ammo carried
 = Munição de reserva
 
+Ammo in the item box
+= Munição no baú de itens
+
 Aragami2.lin from AppData\\LocalLow\\Lince Works\\Aragami 2. Money and experience of every save slot. Close the game first.
 = Aragami2.lin de AppData\LocalLow\Lince Works\Aragami 2. Dinheiro e experiência de cada save. Feche o jogo primeiro.
 
@@ -10112,6 +10124,12 @@ Star keys found
 
 Star keys in the bag
 = Chaves estelares na bolsa
+
+Supplies carried
+= Suprimentos carregados
+
+Supplies in the item box
+= Suprimentos no baú de itens
 
 Tech
 = Técnica
@@ -15680,8 +15698,8 @@ Your channel
 Youtubers
 = Youtubers
 
-<name>_<date>.yls in the Saves folder (a SQLite database, written back as one). The first row of each table is yours; the other youtuber and channel rows are the game's rivals and friends.
-= <name>_<date>.yls na pasta Saves (um banco SQLite, gravado de volta como tal). A primeira linha de cada tabela é sua; as outras linhas de youtubers e canais são rivais e amigos do jogo.
+<name>_<date>.yls in the Saves folder (a SQLite database, written back as one). You are the first youtuber row, and your channel is the one that youtuber owns; the other youtubers and channels are the game's rivals and friends.
+= <name>_<date>.yls na pasta Saves (um banco SQLite, gravado de volta como tal). Você é a primeira linha de youtubers, e o seu canal é o que pertence a esse youtuber; os outros youtubers e canais são os rivais e amigos do jogo.
 
 CurrentPlayerSave.sav: the pilot's permanent progress. DNA fragments buy perks in the Lab; every perk shows its level and whether it is still locked. Credits, resources and the ship of a run are in the run's own save files.
 = CurrentPlayerSave.sav: o progresso permanente do piloto. Os fragmentos de DNA compram vantagens no laboratório; cada vantagem mostra seu nível e se ainda está bloqueada. Os créditos, recursos e a nave de uma partida ficam nos arquivos da própria partida.
@@ -17528,12 +17546,6 @@ Cognition bonus points
 Coin record
 = Recorde de moedas
 
-Coins (Cuphead)
-= Moedas (Cuphead)
-
-Coins (Mugman)
-= Moedas (Mugman)
-
 Coins and ammo
 = Moedas e munição
 
@@ -18811,9 +18823,6 @@ Followers
 
 Followers gained in total
 = Total de seguidores ganhos
-
-Food (maximum)
-= Comida (máximo)
 
 Food level
 = Nível de comida
@@ -20992,9 +21001,6 @@ Owned
 Oxygen
 = Oxigênio
 
-Oxygen (maximum)
-= Oxigênio (máximo)
-
 P
 = P
 
@@ -21462,9 +21468,6 @@ Rangers
 
 Rank
 = Rank
-
-Rank 0 is Squaddie… 7 is Colonel. Stats are the soldier's own, before armour and items.
-= O rank 0 é Squaddie… 7 é Colonel. Os atributos são do próprio soldado, antes de armadura e itens.
 
 Rank goes from 0 (Intern) up; the game works it out again from experience after a round. Credits, the quota and the ship are in LCSaveFile1 to LCSaveFile3.
 = O rank começa em 0 (Intern) e sobe; o jogo o recalcula a partir da experiência após uma rodada. Créditos, meta e nave estão em LCSaveFile1 a LCSaveFile3.
@@ -23080,9 +23083,6 @@ Tax
 Teams beaten
 = Equipes derrotadas
 
-Tears collected (total)
-= Lágrimas coletadas (total)
-
 Tears of Atonement
 = Lágrimas de Expiação
 
@@ -23823,9 +23823,6 @@ Warehouses unlocked
 
 Wasteland 3
 = Wasteland 3
-
-Water (maximum)
-= Água (máximo)
 
 Water Breath
 = Respiração da Água
@@ -29427,6 +29424,9 @@ Click a flag to turn it on or off. These are the game's own story records: chang
 Rank 0 is Rookie … 7 is Colonel (8 Brigadier with some classes). A stat sets the soldier's current, maximum and base value together, so a wounded soldier is healed to it. A blank cell is a value the game left at its default.
 = O posto 0 é Recruta … 7 é Coronel (8 Brigadeiro em algumas classes). Um atributo define ao mesmo tempo o valor atual, máximo e base do soldado, então um soldado ferido é curado até ele. Uma célula vazia é um valor que o jogo deixou no padrão.
 
+Rank 0 is Rookie, 1 is Squaddie… 7 is Colonel. Stats are the soldier's own, before armour and items.
+= O posto 0 é Recruta, 1 é Soldado … 7 é Coronel. Os atributos são os do próprio soldado, sem contar armadura e itens.
+
 Characters are numbered in the order the save keeps them (Cloud is usually first). The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
 = Os personagens são numerados na ordem em que o save os guarda (Cloud costuma ser o primeiro). O jogo pode recalcular o HP e o MP máximos a partir do nível e do equipamento, então aumente o nível e a experiência juntos para que a mudança permaneça.
 
@@ -30652,6 +30652,9 @@ Gyorg
 
 Health (quarter hearts)
 = Vida (quartos de coração)
+
+Maximum health (quarter hearts)
+= Vida máxima (quartos de coração)
 
 Heart Container
 = Heart Container
@@ -37994,9 +37997,6 @@ Slot 3: Tiny Kong
 Sniper
 = Mira telescópica
 
-Super Slam
-= Superpancada
-
 The Main Event
 = O evento principal
 
@@ -41246,9 +41246,6 @@ Magick Archer
 
 Sorcerer
 = Feiticeiro
-
-Mystic Spearhand
-= Lanceiro Místico
 
 Vocation experience
 = Experiência da vocação
@@ -47505,6 +47502,12 @@ A ticked boss is marked defeated: the fight is gone and its rewards and story st
 
 The New Game+ cycle sets how strong enemies are the next time you load the game; 0 is the first playthrough. Your story progress isn't changed.
 = O ciclo de New Game+ define a força dos inimigos na próxima vez que você carregar o jogo; 0 é a primeira jogada. Seu progresso na história não muda.
+
+The load screen shows the new name too. Up to 16 characters.
+= A tela de carregamento também mostra o novo nome. Até 16 caracteres.
+
+The New Game+ cycle is only shown here; 0 is the first playthrough.
+= O ciclo de New Game+ é apenas exibido aqui; 0 é a primeira jogada.
 
 A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
 = Um save de PS4 descriptografado, ou shadPS4\user\savedata\1\<id CUSA>\SPRJ0005
@@ -57261,6 +57264,9 @@ Game screen: health, souls and mana
 
 A .sacred2save file from the Sacred 2 folder. Gold, attributes and skills. Close the game first.
 = Um arquivo .sacred2save da pasta Sacred 2. Ouro, atributos e habilidades. Feche o jogo primeiro.
+
+Assigned attribute points
+= Pontos de atributo atribuídos
 
 Game screen: gold, attributes and skills
 = Tela do jogo: ouro, atributos e habilidades

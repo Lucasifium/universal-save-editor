@@ -1,18 +1,12 @@
 //! Dead Island (Definitive Edition and Riptide) saves, once the gzip is off: a flat binary that
-//! starts `FF FF FF FF 00 00 00 00 05 00 00 00`. The level, the health, the money, and the weapons,
-//! parts and supplies carried or stored; every other byte is kept as it was. Offsets follow the
+//! starts `FF FF FF FF 00 00 00 00 05 00 00 00`. The money, and the weapons, parts and supplies
+//! carried or stored; every other byte is kept as it was. The words at 0x14, 0x18 and 0x1C are a
+//! format number and two places in the file, not the character's level or health. Offsets follow the
 //! layout notes of the public dead-island-definitive-save-editor project (facts only; the code here
 //! is new).
 
 use serde_json::{json, Value};
 use super::bytes::u32_at;
-
-struct Spots {
-    level: usize,
-    max_health: usize,
-    health: usize,
-    money: usize,
-}
 
 fn wstr(d: &[u8], p: &mut usize) -> Option<()> {
     let n = u16::from_le_bytes(d.get(*p..*p + 2)?.try_into().ok()?) as usize;
@@ -21,7 +15,8 @@ fn wstr(d: &[u8], p: &mut usize) -> Option<()> {
     Some(())
 }
 
-fn spots(d: &[u8]) -> Option<Spots> {
+/// Where the money is; the items follow it.
+fn money_at(d: &[u8]) -> Option<usize> {
     if d.len() < 0x40 || u32_at(d, 0)? != u32::MAX || u32_at(d, 4)? != 0 || u32_at(d, 8)? != 5 {
         return None;
     }
@@ -35,11 +30,7 @@ fn spots(d: &[u8]) -> Option<Spots> {
     wstr(d, &mut p)?; // second checkpoint
     p += 8; // two unknown values
     u32_at(d, p)?;
-    let level = u32_at(d, 0x14)?;
-    if !(1..=200).contains(&level) {
-        return None;
-    }
-    Some(Spots { level: 0x14, max_health: 0x18, health: 0x1C, money: p })
+    (1..=200).contains(&u32_at(d, 0x14)?).then_some(p)
 }
 
 /// cap: the most of one thing a public save with everything collected holds.
@@ -158,17 +149,12 @@ const NAMES: &[(&str, &str)] = &[
 ];
 
 pub fn open(data: &[u8]) -> Option<Vec<u8>> {
-    let s = spots(data)?;
-    let mut v = json!({
-        "Level": u32_at(data, s.level)?,
-        "Maximum health": u32_at(data, s.max_health)?,
-        "Health": u32_at(data, s.health)?,
-        "Money": u32_at(data, s.money)?,
-    });
+    let money = money_at(data)?;
+    let mut v = json!({ "Money": u32_at(data, money)? });
     for list in [WEAPONS, GUNS, PARTS, SUPPLIES] {
         v[list] = json!([]);
     }
-    for item in items(data, s.money) {
+    for item in items(data, money) {
         let Some(list) = item.list() else { continue };
         let mut one = json!({ "Name": name(&item.id) });
         if list == WEAPONS {
@@ -188,20 +174,15 @@ pub fn open(data: &[u8]) -> Option<Vec<u8>> {
 }
 
 pub fn pack(original: &[u8], json: &[u8]) -> Result<Vec<u8>, String> {
-    let s = spots(original).ok_or("The Dead Island save this was opened from is not valid")?;
+    let money = money_at(original).ok_or("The Dead Island save this was opened from is not valid")?;
     let read = |b: &[u8]| serde_json::from_slice::<Value>(b).map_err(|e| e.to_string());
     let v = read(json)?;
     let was = read(&open(original).ok_or("The Dead Island save this was opened from is not valid")?)?;
     let mut out = original.to_vec();
-    for (key, at) in [("Level", s.level), ("Maximum health", s.max_health), ("Health", s.health), ("Money", s.money)] {
-        let n = v.get(key).and_then(Value::as_u64).filter(|n| *n <= u32::MAX as u64).ok_or(format!("{key} must be a whole number"))?;
-        if key == "Level" && !(1..=200).contains(&n) {
-            return Err("Level must be between 1 and 200".into());
-        }
-        out[at..at + 4].copy_from_slice(&(n as u32).to_le_bytes());
-    }
+    let n = v.get("Money").and_then(Value::as_u64).filter(|n| *n <= u32::MAX as u64).ok_or("Money must be a whole number")?;
+    out[money..money + 4].copy_from_slice(&(n as u32).to_le_bytes());
     for list in [WEAPONS, GUNS, PARTS, SUPPLIES] {
-        let held: Vec<Item> = items(original, s.money).into_iter().filter(|i| i.list() == Some(list)).collect();
+        let held: Vec<Item> = items(original, money).into_iter().filter(|i| i.list() == Some(list)).collect();
         let now = v.get(list).and_then(Value::as_array).filter(|a| a.len() == held.len()).ok_or("Items can't be added or removed here")?;
         for (i, (item, one)) in held.iter().zip(now).enumerate() {
             let old = &was[list][i];
@@ -289,7 +270,9 @@ mod tests {
         assert_eq!(out.len(), d.len());
         let v2: Value = serde_json::from_slice(&open(&out).unwrap()).unwrap();
         assert_eq!(v2["Money"], 99);
-        assert_eq!(v2["Level"], 101);
+        // The header words are left alone.
+        assert_eq!(out[..0x30], d[..0x30]);
+        assert!(v2.get("Level").is_none() && v2.get("Health").is_none());
     }
 
     /// Runs of edits, those that add or remove something included, save and read back.

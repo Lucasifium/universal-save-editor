@@ -227,12 +227,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     b.info(&["Save", "Stacks found"], stacks.len());
-    let mut seen = std::collections::HashSet::new();
+    // An item can take more than one stack: the later ones are numbered.
+    let mut seen = std::collections::HashMap::new();
     for s in &stacks {
-        // The first stack of each item is the one the screen edits.
-        if seen.insert(s.name) {
-            b.ranged(&[s.group, s.name], s.at, Kind::I32, 0, 99_999);
-        }
+        let n = seen.entry(s.name).or_insert(0);
+        *n += 1;
+        let name = if *n > 1 { format!("{} ({n})", s.name) } else { s.name.to_string() };
+        b.ranged(&[s.group, &name], s.at, Kind::I32, 0, 99_999);
     }
     Ok(b.finish(KIND, Checksum::None))
 }
@@ -293,6 +294,18 @@ mod tests {
         let again = parse(&out).unwrap();
         assert_eq!(again.view.pointer("/Resources/Metal parts"), Some(&serde_json::Value::from(999)));
         assert_eq!(again.view.pointer("/Resources/Synthetic material"), Some(&serde_json::Value::from(51)));
+    }
+
+    #[test]
+    fn every_stack_of_an_item_has_its_own_row() {
+        let s = stream(&[("DA_Item_Resources_Metal_Parts", 999), ("DA_Item_Resources_Metal_Parts", 44), ("DA_Item_Jelly_Resource", 6), ("DA_Item_Jelly_Resource", 17)]);
+        let mut doc = parse(&s).unwrap();
+        assert_eq!(doc.view.pointer("/Resources/Metal parts (2)"), Some(&serde_json::Value::from(44)));
+        assert_eq!(doc.view.pointer("/Special/Neuropolymer (2)"), Some(&serde_json::Value::from(17)));
+        doc.set("/Resources/Metal parts (2)", serde_json::Value::from(5)).unwrap();
+        let again = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(again.view.pointer("/Resources/Metal parts"), Some(&serde_json::Value::from(999)));
+        assert_eq!(again.view.pointer("/Resources/Metal parts (2)"), Some(&serde_json::Value::from(5)));
     }
 
     #[test]

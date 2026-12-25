@@ -76,7 +76,10 @@ pub(crate) fn slot_fields(b: &mut Builder, d: &[u8], s: usize, at: &[&str]) {
         b.bits(&p("Experience"), r + 0x13, Kind::U32, 0, 24, 0, 0, 9_999_999);
         b.bits(&p("Tech points"), r + 0x16, Kind::U32, 0, 24, 0, 0, 9_999_999);
         b.ranged(&p("HP"), r + 0x3, Kind::U16, 0, 999);
-        b.ranged(&p("Max HP"), r + 0x3f, Kind::U16, 1, 999);
+        // The figure at 0x3f is the base at 0x05 plus what the accessory adds, so both move together.
+        let bonus = i64::from(u16::from_le_bytes([d[r + 0x3f], d[r + 0x40]])) - i64::from(u16::from_le_bytes([d[r + 0x5], d[r + 0x6]]));
+        b.ranged(&p("Max HP"), r + 0x3f, Kind::U16, (bonus + 1).max(1), (bonus + 999).min(999));
+        b.mirror_less(&p("Max HP"), r + 0x5, bonus);
         b.ranged(&p("MP"), r + 0x7, Kind::U16, 0, 99);
         b.ranged(&p("Max MP"), r + 0x9, Kind::U16, 0, 99);
         for (col, off) in [("Power", 0xb), ("Stamina", 0xc), ("Speed", 0xd), ("Magic", 0xe), ("Hit", 0xf), ("Evade", 0x10), ("Magic defense", 0x11)] {
@@ -118,6 +121,26 @@ mod tests {
     use super::*;
 
     #[test]
+    fn max_hp_keeps_the_accessory_bonus() {
+        let mut d = vec![0u8; 0x2000];
+        d[0x1ffa] = 0x1b;
+        d[0x1ffb] = 0xe4;
+        for c in 0..7 {
+            d[0x200 + c * 0x50] = c as u8;
+        }
+        d[0x205..0x207].copy_from_slice(&646u16.to_le_bytes());
+        d[0x23f..0x241].copy_from_slice(&969u16.to_le_bytes());
+        d[0x1ff0] = 1;
+        fix(&mut d);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        doc.set("/Slot 1/Party/Crono/Max HP", 323.into()).unwrap_err();
+        doc.set("/Slot 1/Party/Crono/Max HP", 500.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((&out[0x23f..0x241], &out[0x205..0x207]), (&500u16.to_le_bytes()[..], &177u16.to_le_bytes()[..]));
+    }
+
+    #[test]
     fn edits_gold_and_character() {
         let mut d = vec![0u8; 0x2000];
         d[0x1ffa] = 0x1b;
@@ -133,9 +156,12 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/Slot 1/Game/Gold", 99_999.into()).unwrap();
         doc.set("/Slot 1/Party/Crono/Tech points", 1234.into()).unwrap();
+        doc.set("/Slot 1/Party/Marle/Max HP", 500.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(&out[0x5e0..0x5e3], &[0x9f, 0x86, 0x01]);
         assert_eq!(&out[0x216..0x219], &[0xd2, 0x04, 0x00]);
+        // Max HP and the base under it.
+        assert_eq!((&out[0x28f..0x291], &out[0x255..0x257]), (&[0xf4, 0x01][..], &[0xf4, 0x01][..]));
         assert!(valid(&out, 0));
     }
 }

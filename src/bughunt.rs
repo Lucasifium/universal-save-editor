@@ -1413,7 +1413,7 @@ fn decode_digest() {
     }
 }
 
-/// Research aid: Elden Ring event-flag packs, name and New Game+ edits, saved through the
+/// Research aid: Elden Ring event-flag packs and name edits, saved through the
 /// archive and read back (checksum checked by `bnd4_open`).
 #[test]
 #[ignore]
@@ -1437,10 +1437,6 @@ fn er_flag_pack_save() {
         }
         doc.set("/Character/Name", Value::from("Test Name")).unwrap();
         assert!(doc.set("/Character/Name", Value::from("12345678901234567")).is_err());
-        if doc.view["Character"].get("New Game+ cycle").is_some() {
-            doc.set("/Character/New Game+ cycle", Value::from(3)).unwrap();
-            assert!(doc.set("/Character/New Game+ cycle", Value::from(8)).is_err());
-        }
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), plain.len());
         let changed = (0..out.len()).filter(|&i| out[i] != plain[i]).count();

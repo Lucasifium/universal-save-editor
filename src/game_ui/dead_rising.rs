@@ -40,7 +40,15 @@ pub fn dead_rising(ui: &mut Ui, cx: &mut GameCtx) {
 
 pub fn dead_rising2(ui: &mut Ui, cx: &mut GameCtx) {
     let otr = cx.tree.is_some_and(|t| t.kind_name == KIND_OTR);
-    let (title, who) = if otr { ("Dead Rising 2: Off the Record", "/Frank") } else { ("Dead Rising 2", "/Chuck") };
+    let (title, who) = if otr {
+        ("Dead Rising 2: Off the Record", "/Frank".to_string())
+    } else {
+        // Dead Rising 2 keeps three save slots in one file.
+        let slots: Vec<usize> = (1..=3).filter(|n| cx.get(&format!("/Slot {n}")).is_some()).collect();
+        let names: Vec<String> = slots.iter().map(|n| trf("Slot {0}", &[n])).collect();
+        let Some(&n) = slots.get(super::tabs(ui, "dr2_slot", &names)) else { return };
+        ("Dead Rising 2", format!("/Slot {n}"))
+    };
     let p = |k: &str| format!("{who}/{k}");
     hero(ui, ACCENT, title, "", |ui| {
         for k in ["Level", "PP", "Money"] {

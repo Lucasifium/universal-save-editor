@@ -1,7 +1,9 @@
 //! Digimon World 3 for the PlayStation (Digimon World 2003 in Europe): four 8 KiB blocks. Two
 //! parts of the save start with a check byte, the exclusive or of the part from its fourth byte
 //! on: the summary for the load screen at 0x200 and the game itself at 0x300. The money is at
-//! 0x36C, and eight records of 0x3DC bytes, one per partner, start at 0xA60.
+//! 0x36C, the three partners in the party (by number, from 0) at 0x370, and eight records of
+//! 0x3DC bytes, one per partner, start at 0xA60. The summary keeps its own copy of the money at
+//! 0x228 and of the three party partners' levels at 0x244.
 //!
 //! The places come from the published cheat list (almarsguides.com) and were worked out from
 //! public saves.
@@ -16,6 +18,9 @@ const BLOCKS: usize = 4;
 const SUMMARY: usize = 0x200;
 const GAME: usize = 0x300;
 const BITS: usize = 0x36C;
+const PARTY: usize = 0x370;
+const SUMMARY_BITS: usize = 0x228;
+const SUMMARY_LEVELS: usize = 0x244;
 const PARTNERS: usize = 0xA60;
 const STRIDE: usize = 0x3DC;
 const NAMES: [&str; 8] = ["Kotemon", "Kumamon", "Monmon", "Agumon", "Veemon", "Guilmon", "Renamon", "Patamon"];
@@ -66,6 +71,16 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
 fn fix(d: &mut Vec<u8>) {
     if let Some(end) = end(d) {
+        // The load screen's copies of the money and of the party's levels.
+        d.copy_within(BITS..BITS + 4, SUMMARY_BITS);
+        for k in 0..3 {
+            let who = super::bytes::le32(d, PARTY + 4 * k) as usize;
+            if who < NAMES.len() {
+                let at = PARTNERS + who * STRIDE + 0x24;
+                d.copy_within(at..at + 2, SUMMARY_LEVELS + 2 * k);
+            }
+        }
+        d[SUMMARY] = check(&d[SUMMARY..GAME]);
         d[GAME] = check(&d[GAME..end]);
     }
 }
@@ -85,7 +100,9 @@ mod tests {
         for i in 0..NAMES.len() {
             d[PARTNERS + i * STRIDE + 0x24] = 5;
         }
-        d[SUMMARY] = check(&d[SUMMARY..GAME]);
+        // The party: Patamon, then Kotemon, and one place left empty.
+        d[PARTY] = 7;
+        d[PARTY + 8..PARTY + 12].fill(0xFF);
         // What lies behind the part does not count.
         d[0x29C0] = 7;
         fix(&mut d);
@@ -97,6 +114,9 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert!(doc.agrees_with(&parse(&out).unwrap()));
         assert_eq!(out[PARTNERS + 7 * STRIDE + 0x24], 60);
+        assert_eq!(super::super::bytes::le32(&out, SUMMARY_BITS), 70_000);
+        assert_eq!(out[SUMMARY_LEVELS..SUMMARY_LEVELS + 6], [60, 0, 5, 0, 0, 0]);
+        assert_eq!(out[SUMMARY], check(&out[SUMMARY..GAME]));
         let mut bad = out;
         bad[0x1000] ^= 1;
         assert!(!looks_like(&bad));

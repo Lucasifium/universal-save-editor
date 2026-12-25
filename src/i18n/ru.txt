@@ -816,8 +816,8 @@ Close the game before you save here. The other items and the story flags are in 
 Warp Crystals
 = Варп-кристаллы
 
-Game screen: money, level, health, and the weapons, crafting parts and supplies you carry or keep in storage
-= Экран игры: деньги, уровень, здоровье, а также оружие, детали и припасы с собой или на складе
+Game screen: money, and the weapons, crafting parts and supplies you carry or keep in storage
+= Экран игры: деньги, а также оружие, детали и припасы с собой или на складе
 
 Game screen: pesos and Warp Crystals. The other items and the story flags are in the Tree
 = Экран игры: песо и варп-кристаллы. Остальные предметы и сюжетные флаги находятся в дереве
@@ -7511,6 +7511,15 @@ Stone Tablet Fragments
 Game screen: Lily's level, blight (experience) and prayer heals, Stagnant Blight, Furious Blight and Ancient Souls, every spirit's level, and any spirit, relic or ability to add
 = Экран игры: уровень Лили, скверна (опыт) и молитвенные исцеления, Stagnant Blight, Furious Blight и Ancient Souls, а также уровень каждого духа. А также духи, реликвии и способности, которые можно добавить
 
+Oxygen (base)
+= Кислород (базовое)
+
+Food (base)
+= Еда (базовое)
+
+Water (base)
+= Вода (базовое)
+
 # src/game_ui/monster_train.rs
 
 Pyre health
@@ -9900,6 +9909,9 @@ AllManagers.dat.bson from AppData\\LocalLow\\Fallen Tree Games Ltd\\American Fug
 Ammo carried
 = Запас патронов
 
+Ammo in the item box
+= Боеприпасы в ящике для предметов
+
 Aragami2.lin from AppData\\LocalLow\\Lince Works\\Aragami 2. Money and experience of every save slot. Close the game first.
 = Aragami2.lin из AppData\LocalLow\Lince Works\Aragami 2. Деньги и опыт в каждом сохранении. Сначала закройте игру.
 
@@ -10112,6 +10124,12 @@ Star keys found
 
 Star keys in the bag
 = Звёздные ключи в сумке
+
+Supplies carried
+= Припасы при себе
+
+Supplies in the item box
+= Припасы в ящике для предметов
 
 Tech
 = Техника
@@ -15680,8 +15698,8 @@ Your channel
 Youtubers
 = Ютуберы
 
-<name>_<date>.yls in the Saves folder (a SQLite database, written back as one). The first row of each table is yours; the other youtuber and channel rows are the game's rivals and friends.
-= <name>_<date>.yls в папке Saves (база данных SQLite, записывается обратно как база). Первая строка каждой таблицы — ваша; остальные строки ютуберов и каналов — соперники и друзья из игры.
+<name>_<date>.yls in the Saves folder (a SQLite database, written back as one). You are the first youtuber row, and your channel is the one that youtuber owns; the other youtubers and channels are the game's rivals and friends.
+= <name>_<date>.yls в папке Saves (база данных SQLite, записывается обратно как база). Вы — первая строка ютуберов, а ваш канал — тот, которым владеет этот ютубер; остальные ютуберы и каналы — соперники и друзья из игры.
 
 CurrentPlayerSave.sav: the pilot's permanent progress. DNA fragments buy perks in the Lab; every perk shows its level and whether it is still locked. Credits, resources and the ship of a run are in the run's own save files.
 = CurrentPlayerSave.sav: постоянный прогресс пилота. Фрагменты ДНК покупают перки в лаборатории; для каждого перка показан его уровень и то, закрыт ли он ещё. Кредиты, ресурсы и корабль забега находятся в отдельных файлах сохранения забега.
@@ -17528,12 +17546,6 @@ Cognition bonus points
 Coin record
 = Рекорд монет
 
-Coins (Cuphead)
-= Монеты (Cuphead)
-
-Coins (Mugman)
-= Монеты (Mugman)
-
 Coins and ammo
 = Монеты и боеприпасы
 
@@ -18843,9 +18855,6 @@ Followers
 
 Followers gained in total
 = Всего получено последователей
-
-Food (maximum)
-= Еда (максимум)
 
 Food level
 = Уровень еды
@@ -20974,9 +20983,6 @@ Owned
 Oxygen
 = Кислород
 
-Oxygen (maximum)
-= Кислород (максимум)
-
 P
 = P
 
@@ -21444,9 +21450,6 @@ Rangers
 
 Rank
 = Ранг
-
-Rank 0 is Squaddie… 7 is Colonel. Stats are the soldier's own, before armour and items.
-= Ранг 0 — Squaddie… 7 — Colonel. Характеристики принадлежат самому солдату, без учёта брони и предметов.
 
 Rank goes from 0 (Intern) up; the game works it out again from experience after a round. Credits, the quota and the ship are in LCSaveFile1 to LCSaveFile3.
 = Ранг начинается с 0 (Intern) и растёт; игра заново вычисляет его по опыту после раунда. Кредиты, квота и корабль находятся в LCSaveFile1–LCSaveFile3.
@@ -23035,9 +23038,6 @@ Tax
 Teams beaten
 = Побеждено команд
 
-Tears collected (total)
-= Собрано слёз (всего)
-
 Tears of Atonement
 = Tears of Atonement
 
@@ -23769,9 +23769,6 @@ Warehouses unlocked
 
 Wasteland 3
 = Wasteland 3
-
-Water (maximum)
-= Вода (максимум)
 
 Water Breath
 = Water Breath
@@ -29421,6 +29418,9 @@ Click a flag to turn it on or off. These are the game's own story records: chang
 Rank 0 is Rookie … 7 is Colonel (8 Brigadier with some classes). A stat sets the soldier's current, maximum and base value together, so a wounded soldier is healed to it. A blank cell is a value the game left at its default.
 = Звание 0 — Rookie … 7 — Colonel (8 — Brigadier у некоторых классов). Характеристика задаёт текущее, максимальное и базовое значение солдата вместе, поэтому раненый солдат исцеляется до неё. Пустая ячейка — значение, оставленное игрой по умолчанию.
 
+Rank 0 is Rookie, 1 is Squaddie… 7 is Colonel. Stats are the soldier's own, before armour and items.
+= Звание 0 — Rookie, 1 — Squaddie… 7 — Colonel. Характеристики — собственные характеристики солдата, без учёта брони и предметов.
+
 Characters are numbered in the order the save keeps them (Cloud is usually first). The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
 = Персонажи пронумерованы в порядке, в котором их хранит сохранение (Cloud обычно первый). Игра может пересчитать макс. HP и MP по уровню и снаряжению, поэтому для устойчивых изменений повышайте уровень и опыт вместе.
 
@@ -30646,6 +30646,9 @@ Gyorg
 
 Health (quarter hearts)
 = Здоровье (четверти сердца)
+
+Maximum health (quarter hearts)
+= Максимальное здоровье (четверти сердца)
 
 Heart Container
 = Heart Container
@@ -37985,9 +37988,6 @@ Slot 3: Tiny Kong
 Sniper
 = Sniper
 
-Super Slam
-= Super Slam
-
 The Main Event
 = The Main Event
 
@@ -41237,9 +41237,6 @@ Magick Archer
 
 Sorcerer
 = Волшебник
-
-Mystic Spearhand
-= Мистический копейщик
 
 Vocation experience
 = Опыт призвания
@@ -47503,6 +47500,12 @@ A ticked boss is marked defeated: the fight is gone and its rewards and story st
 
 The New Game+ cycle sets how strong enemies are the next time you load the game; 0 is the first playthrough. Your story progress isn't changed.
 = Цикл New Game+ задаёт силу врагов при следующей загрузке игры; 0 — первое прохождение. Прогресс по сюжету не меняется.
+
+The load screen shows the new name too. Up to 16 characters.
+= На экране загрузки тоже отображается новое имя. До 16 символов.
+
+The New Game+ cycle is only shown here; 0 is the first playthrough.
+= Цикл New Game+ здесь только показывается; 0 — первое прохождение.
 
 A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
 = Расшифрованное сохранение PS4 или shadPS4\user\savedata\1\<ID CUSA>\SPRJ0005
@@ -57221,6 +57224,9 @@ Game screen: health, souls and mana
 
 A .sacred2save file from the Sacred 2 folder. Gold, attributes and skills. Close the game first.
 = Файл .sacred2save из папки Sacred 2. Золото, характеристики и навыки. Сначала закройте игру.
+
+Assigned attribute points
+= Распределённые очки атрибутов
 
 Game screen: gold, attributes and skills
 = Экран игры: золото, характеристики и навыки

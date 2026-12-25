@@ -58,6 +58,9 @@ pub enum Kind {
     PartsI32(u32),
     /// The same in an unsigned 16-bit integer.
     PartsU16(u16),
+    /// A count kept as so many parts to one in an unsigned 16-bit integer, shown and edited in
+    /// whole ones.
+    WholesU16(u16),
 }
 
 fn from_bcd(mut n: u64) -> u64 {
@@ -84,7 +87,7 @@ impl Kind {
     pub fn size(self) -> usize {
         match self {
             Kind::U8 | Kind::I8 | Kind::B8 | Kind::Bcd8 | Kind::PercentU8 | Kind::PercentOf256 => 1,
-            Kind::I16 | Kind::U16 | Kind::Bcd16 | Kind::TenthsU16 | Kind::PartsU16(_) => 2,
+            Kind::I16 | Kind::U16 | Kind::Bcd16 | Kind::TenthsU16 | Kind::PartsU16(_) | Kind::WholesU16(_) => 2,
             Kind::U24 => 3,
             Kind::U64 | Kind::I64 | Kind::F64Int => 8,
             _ => 4,
@@ -199,6 +202,7 @@ pub fn read(d: &[u8], at: usize, kind: Kind, be: bool) -> Option<Value> {
         Kind::PercentU8 => crate::tree::num((f64::from(b[0]) / 0.255).round() / 10.0),
         Kind::PartsI32(one) => crate::tree::num((f64::from(u(4) as u32 as i32) / f64::from(one) * 100.0).round() / 100.0),
         Kind::PartsU16(one) => crate::tree::num((f64::from(u(2) as u16) / f64::from(one) * 100.0).round() / 100.0),
+        Kind::WholesU16(one) => Value::from(u(2) as u16 / one),
     })
 }
 
@@ -309,6 +313,11 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
                 return Err("at most two decimal places".into());
             }
             u64::from((f * f64::from(one)).round() as u32)
+        }
+        Kind::WholesU16(one) => {
+            let most = i64::from(u16::MAX / one);
+            let (lo, hi) = l.range.map_or((0, most), |(a, b)| (a.max(0), b.min(most)));
+            int_in(v, lo.into(), hi.into(), "This value")? as u64 * u64::from(one)
         }
         Kind::Bcd8 | Kind::Bcd16 => {
             let top = if l.kind == Kind::Bcd8 { 99 } else { 9999 };

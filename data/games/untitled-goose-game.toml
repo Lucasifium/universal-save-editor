@@ -8,22 +8,32 @@ subtitle = '''savegame0.save from %USERPROFILE%\AppData\LocalLow\House House\Unt
 [[sections]]
 title = "Gates"
 rows = [
-    ["Garden to the hub", "/entries/=hubGate/boolValue"],
-    ["Pub to the hub", "/entries/=pubToHubGate/boolValue"],
-    ["Back gardens to the hub", "/entries/=hallToHubGate/boolValue"],
-    ["Pub to the model village", "/entries/=pubToFinaleGate/boolValue"],
-    ["Model village to the park", "/entries/=finaleToParkGate/boolValue"],
-    ["Sluice gate", "/entries/=sluiceGate/boolValue"],
+    ["Garden to the hub", "/entries/=hubGate/intValue"],
+    ["Pub to the hub", "/entries/=pubToHubGate/intValue"],
+    ["Back gardens to the hub", "/entries/=hallToHubGate/intValue"],
+    ["Pub to the model village", "/entries/=pubToFinaleGate/intValue"],
+    ["Model village to the park", "/entries/=finaleToParkGate/intValue"],
+    ["Sluice gate", "/entries/=sluiceGate/intValue"],
 ]
+
+[[sections]]
+title = "Tutorial"
+rows = [
+    ["Tutorial finished", "/entries/=tutorialComplete/intValue"],
+]
+
+# The gates and the tutorial are kept as 0 or 1 in `intValue`; the tasks use `boolValue`.
+[[picks]]
+at = ["/entries/*/intValue"]
+names = [["0", "No"], ["1", "Yes"]]
 
 [[tables]]
 title = "To do"
 path = "/entries"
 name = ["/key"]
 cols = [["Finished", "/boolValue"]]
-only = ["tutorialComplete", "goalGarage", "goalWet", "goalKeys", "goalHat", "goalRake", "goalPicnic", "goalHammering", "goalBroom", "goalPhonebooth", "goalWrongGlasses", "goalBuyBack", "goalGetInShop", "goalShopping", "goalBreakVase", "goalDressStatue", "goalBell", "goalRibbon", "goalBarefoot", "goalWashing", "goalPrune", "goalIntoPub", "goalOldMan1", "goalBoat", "goalOldMan2", "goalFlower", "goalPintGlass", "goalSetTable", "goalBucket", "goalModelVillage", "goalStealBell", "goalFinale"]
+only = ["goalGarage", "goalWet", "goalKeys", "goalHat", "goalRake", "goalPicnic", "goalHammering", "goalBroom", "goalPhonebooth", "goalWrongGlasses", "goalBuyBack", "goalGetInShop", "goalShopping", "goalBreakVase", "goalDressStatue", "goalBell", "goalRibbon", "goalBarefoot", "goalWashing", "goalPrune", "goalIntoPub", "goalOldMan1", "goalBoat", "goalOldMan2", "goalFlower", "goalPintGlass", "goalSetTable", "goalBucket", "goalModelVillage", "goalStealBell", "goalFinale"]
 names = [
-    ["tutorialComplete", "Tutorial finished"],
     ["goalGarage", "Get into the garden"],
     ["goalWet", "Get the groundskeeper wet"],
     ["goalKeys", "Steal the groundskeeper's keys"],

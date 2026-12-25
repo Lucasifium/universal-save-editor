@@ -187,6 +187,9 @@ pub const DR2_STAT_NAMES: [(&str, i64, i64); 8] = [
     ("Throwing", 0, 5),
 ];
 
+/// How far apart the three save slots of Dead Rising 2 are.
+const DR2_SLOT: usize = 100_000;
+
 fn stats(b: &mut Builder, who: &str, at: usize) {
     for (i, (k, lo, hi)) in DR2_STAT_NAMES.into_iter().enumerate() {
         b.ranged(&[who, k], at + 4 * i, Kind::I32, lo, hi);
@@ -198,7 +201,14 @@ pub fn parse_dr2(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Dead Rising 2 save".into());
     };
     let mut b = Builder::new(d);
-    stats(&mut b, "Chuck", l.stats);
+    // A slot nothing was saved in has no level.
+    let used: Vec<usize> = (0..3).filter(|s| d[l.stats + s * DR2_SLOT..][..4] != [0; 4]).collect();
+    if used.is_empty() {
+        return Err("no saved game in this Dead Rising 2 save".into());
+    }
+    for s in used {
+        stats(&mut b, &format!("Slot {}", s + 1), l.stats + s * DR2_SLOT);
+    }
     Ok(b.finish(KIND_DR2, Checksum::Custom(fix_dr2)).with_note(
         crate::i18n::tx("Chuck's level, PP, money and the five level-up stats."),
     ))
@@ -285,12 +295,21 @@ mod tests {
             fix_sections(&mut d, l.sections);
             assert!(!looks_otr(&d));
             let mut doc = parse_dr2(&d).unwrap();
-            assert_eq!(doc.view.pointer("/Chuck/Money"), Some(&Value::from(1234)), "{}", l.len);
-            assert!(doc.set("/Chuck/Attack", Value::from(8)).is_err());
-            doc.set("/Chuck/Attack", Value::from(7)).unwrap();
+            assert_eq!(doc.view.pointer("/Slot 1/Money"), Some(&Value::from(1234)), "{}", l.len);
+            assert!(doc.view.get("Slot 2").is_none());
+            assert!(doc.set("/Slot 1/Attack", Value::from(8)).is_err());
+            doc.set("/Slot 1/Attack", Value::from(7)).unwrap();
             let out = doc.to_bytes().unwrap();
             assert!(looks_dr2(&out));
             assert_eq!(out[l.stats + 12], 7);
+            // The third slot is read from its own block.
+            d[l.stats + 2 * DR2_SLOT] = 3;
+            fix_sections(&mut d, l.sections);
+            let mut doc = parse_dr2(&d).unwrap();
+            doc.set("/Slot 3/Money", Value::from(99)).unwrap();
+            let out = doc.to_bytes().unwrap();
+            assert_eq!(out[l.stats + 2 * DR2_SLOT + 8], 99);
+            assert_eq!(out[l.stats + 8..l.stats + 12], 1234i32.to_le_bytes());
         }
     }
 
@@ -343,7 +362,7 @@ mod tests {
             assert_eq!(doc.to_bytes().unwrap(), d, "{p}");
             // An edit of the money is written, the CRCs follow, and the file opens again.
             let mut doc = doc;
-            let who = if doc.view.get("Chuck").is_some() { "/Chuck" } else { "/Frank" };
+            let who = if doc.view.get("Frank").is_some() { "/Frank" } else { "/Slot 1" };
             if doc.set(&format!("{who}/Money"), Value::from(4321)).is_ok() {
                 let out = doc.to_bytes().unwrap();
                 assert!(looks_dr2(&out) || looks_otr(&out), "{p}");

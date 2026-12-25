@@ -980,7 +980,48 @@ fn label_text(s: &str) -> String {
 /// The second places where the game of screen `i` keeps the value at `ptr`.
 pub fn copies(i: u16, root: &Value, ptr: &str) -> Vec<String> {
     let name = &all()[i as usize].name;
-    choices::MIRRORS.iter().filter(|(spec, from, _)| spec == name && resolve(root, from) == ptr).map(|(_, _, to)| resolve(root, to)).collect()
+    let mut out: Vec<String> = choices::MIRRORS.iter().filter(|(spec, from, _)| spec == name && resolve(root, from) == ptr).map(|(_, _, to)| resolve(root, to)).collect();
+    if *name == "X Rebirth" && ptr == "/savegame/info/player/@money" {
+        out.extend(xrebirth_accounts(root));
+    }
+    out
+}
+
+/// X Rebirth writes the player's account out again under each of the player's ships' computers and
+/// crew, with the same id as in the faction: the amounts of those other places.
+fn xrebirth_accounts(root: &Value) -> Vec<String> {
+    let faction = resolve(root, "/savegame/universe/factions/faction/=?@id=player/account");
+    let Some(id) = root.pointer(&faction).and_then(|a| a.get("@id")) else { return vec![] };
+    // `at` is the pointer of `v`. Tags and attribute names hold no `/` or `~` to escape.
+    fn walk(v: &Value, at: &mut String, id: &Value, out: &mut Vec<String>) {
+        let len = at.len();
+        match v {
+            Value::Object(o) => {
+                if o.get("@id") == Some(id) && o.contains_key("@amount") && at.ends_with("/account") {
+                    out.push(format!("{at}/@amount"));
+                }
+                for (k, c) in o {
+                    at.push('/');
+                    at.push_str(k);
+                    walk(c, at, id, out);
+                    at.truncate(len);
+                }
+            }
+            Value::Array(a) => {
+                for (i, c) in a.iter().enumerate() {
+                    at.push_str(&format!("/{i}"));
+                    walk(c, at, id, out);
+                    at.truncate(len);
+                }
+            }
+            _ => {}
+        }
+    }
+    let mut out = vec![];
+    walk(root, &mut String::new(), id, &mut out);
+    let faction = format!("{faction}/@amount");
+    out.retain(|p| *p != faction);
+    out
 }
 
 /// The total that moves along with the value at `ptr` on screen `i`.

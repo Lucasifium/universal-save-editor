@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- Some values saved without error but changed the wrong thing. They now change what their label says in about 60 games, among them Dishonored 2 (sleep darts and stinging bolts are named, and more items are listed), Morrowind (gold and carried items), Like a Dragon: Ishin!, Sonic Adventure 2 on PC, Tales of Symphonia, Torchlight II, Dying Light, Planet Crafter, Terraria modifiers and Dragon's Dogma vocations.
+- The load screen now shows the new money, level or name after an edit in Elden Ring, Final Fantasy V and VI, Golden Sun, Digimon World 3, Tales of Vesperia and others.
+- Shotgun ammo in the classic Tomb Raider games is counted in shells, and Breath of the Wild durability in whole points.
+- Dead Rising 2 shows all three save slots.
+- Elden Ring's New Game+ cycle is shown but no longer edited.
+- OpenTTD saves from recent versions open with their screen again.
+
 ## 1.0.0
 
 > 1770+ games, with new Call of Duty, Battlefield and classic adventure screens

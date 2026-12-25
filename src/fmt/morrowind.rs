@@ -2,12 +2,15 @@
 //!
 //! A save is a list of records, each `tag(4) size(4) unused(4) flags(4) body`, whose bodies are
 //! lists of sub-records `tag(4) size(4) data`. Nothing in the file is checksummed or compressed,
-//! so every value is patched in place. The player is two records:
+//! so every value is patched in place. The player is three records:
 //!
-//! * the `NPC_` record named `player`: level (`NPDT`, u16), the inventory (`NPCO`: a 4-byte count
-//!   and a 32-byte item id; the gold is the item `Gold_001`) and the spell list (`NPCS`, a
-//!   32-byte spell id). New items and spells are added as further entries; nothing else in the
-//!   file refers to a place in it, so only the record's own size grows;
+//! * the `NPC_` record named `player`: level (`NPDT`, u16) and the spell list (`NPCS`, a 32-byte
+//!   spell id). It has an inventory too, but not what was picked up since the game was started:
+//!   a new character's has three pieces of clothing and no gold;
+//! * the `NPCC` record named `PlayerSaveGame`: the inventory as it is (`NPCO`: a 4-byte count and
+//!   a 32-byte item id; the gold is the item `Gold_001`). After an item come the details of single
+//!   ones of it (`XIDX`, a number below the count, then their condition, charge and script), and
+//!   after all items the places in the list of what is worn (`WIDX`). New items go between the two;
 //! * the `REFR` record named `PlayerSaveGame`: `ACDT` holds the live health, fatigue, magicka
 //!   and the eight attributes, each as a current and a base float; `CHRD` holds the 27 skills as
 //!   current and base integers.
@@ -167,12 +170,40 @@ fn sub_text(d: &[u8], s: &[([u8; 4], usize, usize)], tag: &[u8; 4]) -> Option<St
     s.iter().find(|x| &x.0 == tag).map(|&(_, at, len)| text(d, at, len))
 }
 
-/// The player's `NPC_` record: its body's start and its sub-records.
-fn player(d: &[u8]) -> Option<(usize, Vec<([u8; 4], usize, usize)>)> {
-    records(d).filter(|(t, _, _)| t == b"NPC_").find_map(|(_, start, len)| {
+/// A record of this kind and name: its body's start and its sub-records.
+fn named(d: &[u8], tag: &[u8; 4], name: &str) -> Option<(usize, Vec<([u8; 4], usize, usize)>)> {
+    records(d).filter(|(t, _, _)| t == tag).find_map(|(_, start, len)| {
         let s = subs(d, start, len);
-        sub_text(d, &s, b"NAME").is_some_and(|n| n.eq_ignore_ascii_case("player")).then_some((start, s))
+        sub_text(d, &s, b"NAME").is_some_and(|n| n.eq_ignore_ascii_case(name)).then_some((start, s))
     })
+}
+
+/// The player's `NPC_` record.
+fn player(d: &[u8]) -> Option<(usize, Vec<([u8; 4], usize, usize)>)> {
+    named(d, b"NPC_", "player")
+}
+
+/// The player's `NPCC` record, which has the inventory the game goes by.
+fn carrier(d: &[u8]) -> Option<(usize, Vec<([u8; 4], usize, usize)>)> {
+    named(d, b"NPCC", "PlayerSaveGame")
+}
+
+/// The items in a record, in lower case: `(id, place of the count)`.
+fn item_ids(d: &[u8], s: &[([u8; 4], usize, usize)]) -> Vec<(String, usize)> {
+    s.iter().filter(|x| &x.0 == b"NPCO" && x.2 == 36).map(|&(_, at, _)| (text(d, at + 4, 32).to_lowercase(), at)).collect()
+}
+
+/// Puts `parts` (where, what) into the record whose body starts at `start`.
+fn insert(out: &mut Vec<u8>, start: usize, mut parts: Vec<(usize, Vec<u8>)>) -> Result<(), String> {
+    let more: usize = parts.iter().map(|p| p.1.len()).sum();
+    let size = size_at(out, start - 12).and_then(|n| u32::try_from(n + more).ok()).ok_or("the save is too big")?;
+    out[start - 12..start - 8].copy_from_slice(&size.to_le_bytes());
+    // The later place first, so the earlier one stays where it was found.
+    parts.sort_by_key(|p| std::cmp::Reverse(p.0));
+    for (at, bytes) in parts {
+        out.splice(at..at, bytes);
+    }
+    Ok(())
 }
 
 /// Puts the chosen items ("I" and the id, the count) and spells ("S" and the id) at the end of
@@ -199,15 +230,21 @@ fn add(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     let after = |tags: &[&[u8; 4]]| s.iter().rev().find(|x| tags.contains(&&x.0)).map(|x| x.1 + x.2);
     let items_at = after(&[b"NPCO"]).or_else(|| after(&[b"FLAG"])).ok_or("the inventory wasn't found")?;
     let spells_at = after(&[b"NPCS"]).unwrap_or(items_at);
-    let size = size_at(out, start - 12).and_then(|n| u32::try_from(n + items.len() + spells.len()).ok()).ok_or("the save is too big")?;
-    out[start - 12..start - 8].copy_from_slice(&size.to_le_bytes());
-    // The later place first, so the earlier one stays where it was found.
-    let mut parts = [(items_at, items), (spells_at, spells)];
-    if items_at <= spells_at {
-        parts.reverse();
+    let carried = carrier(out);
+    // The other list gets the new items as well where the two hold the same ones.
+    let ids = |s: &[_]| item_ids(out, s).into_iter().map(|i| i.0).collect::<Vec<_>>();
+    let both = carried.as_ref().is_none_or(|c| ids(&c.1) == ids(&s));
+    // Items before the spells when both go to the same place.
+    let mut parts = vec![(spells_at, spells)];
+    if both {
+        parts.push((items_at, items.clone()));
     }
-    for (at, bytes) in parts {
-        out.splice(at..at, bytes);
+    insert(out, start, parts)?;
+    if carried.is_some() {
+        let (start, s) = carrier(out).ok_or("the save no longer reads")?;
+        let worn = s.iter().find(|x| &x.0 == b"WIDX").map(|x| x.1 - 8);
+        let at = worn.or_else(|| s.last().map(|x| x.1 + x.2)).ok_or("the inventory wasn't found")?;
+        insert(out, start, vec![(at, items)])?;
     }
     Ok(())
 }
@@ -283,21 +320,29 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if let Some(&(_, at, _)) = pcdt.iter().find(|x| &x.0 == b"PNAM" && x.2 >= 8) {
         b.ranged(&["Character", "Progress to next level"], at + 4, Kind::I32, 0, 100);
     }
-    // The inventory: 36 bytes each, a signed count then a 32-byte id.
+    // The inventory: 36 bytes each, a signed count then a 32-byte id. The count of an item the
+    // player's other record has too is kept the same there.
+    let carried_in = carrier(d).map(|c| c.1);
+    let list = carried_in.as_ref().unwrap_or(&npc);
+    let mut copies = if carried_in.is_some() { item_ids(d, &npc) } else { vec![] };
     let mut carried: HashSet<String> = HashSet::new();
     let mut names: HashSet<String> = HashSet::new();
     let mut gold = false;
-    for &(_, at, len) in npc.iter().filter(|x| &x.0 == b"NPCO") {
-        if len != 36 {
+    for (i, &(tag, at, len)) in list.iter().enumerate() {
+        if &tag != b"NPCO" || len != 36 {
             continue;
         }
         let id = text(d, at + 4, 32);
         if id.is_empty() {
             continue;
         }
+        let copy = copies.iter().position(|c| c.0 == id.to_lowercase()).map(|n| copies.remove(n).1);
         if id.eq_ignore_ascii_case("Gold_001") && !gold {
             gold = true;
             b.ranged(&["Character", "Gold"], at, Kind::I32, 0, i32::MAX as i64);
+            if let Some(copy) = copy {
+                b.mirror(&["Character", "Gold"], copy);
+            }
             continue;
         }
         let (name, section) = match (items().get(&id.to_lowercase()), made.get(&id)) {
@@ -312,7 +357,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             n += 1;
             key = format!("{name} ({n})");
         }
-        b.field(&["Inventory", section, &key], at, Kind::I32);
+        // The ones with details of their own have to stay.
+        let own = list[i + 1..].iter().take_while(|x| &x.0 != b"NPCO").filter(|x| &x.0 == b"XIDX").count();
+        b.ranged(&["Inventory", section, &key], at, Kind::I32, own as i64, i32::MAX as i64);
+        if let Some(copy) = copy {
+            b.mirror(&["Inventory", section, &key], copy);
+        }
     }
     // One of each name: a dozen ids are all a "Common Shirt".
     let mut add_list: Vec<&Item> = items().values().filter(|i| i.add && (i.from.is_empty() || expansions.contains(i.from)) && !carried.contains(&i.id.to_lowercase())).collect();
@@ -514,6 +564,63 @@ mod tests {
         assert_eq!(records(&out).count(), records(&d).count());
     }
 
+    /// `synthetic` with the player's `NPCC` record, where the inventory is `items`.
+    fn with_carrier(items: Vec<Vec<u8>>) -> Vec<u8> {
+        let mut v = synthetic();
+        let mut s = vec![sub(b"NAME", b"PlayerSaveGame\0"), sub(b"NPDT", &[0u8; 8])];
+        s.extend(items);
+        s.push(sub(b"WIDX", &[1, 0, 0, 0, 0, 0, 0, 0]));
+        v.extend(rec(b"NPCC", s));
+        v
+    }
+
+    /// The counts of an item in the player's two lists.
+    fn counts(d: &[u8], id: &str) -> [Option<i32>; 2] {
+        [player(d), carrier(d)].map(|r| {
+            let at = item_ids(d, &r?.1).into_iter().find(|i| i.0 == id)?.1;
+            Some(i32::from_le_bytes(d[at..at + 4].try_into().unwrap()))
+        })
+    }
+
+    #[test]
+    fn the_inventory_is_the_one_the_game_goes_by() {
+        // A new character: only some of it is in the other record.
+        let d = with_carrier(vec![
+            sub(b"NPCO", &item("Gold_001", 87)),
+            sub(b"NPCO", &item("pick_apprentice_01", 2)),
+            sub(b"XIDX", &[0u8; 4]),
+            sub(b"XHLT", &[15, 0, 0, 0]),
+        ]);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Character/Gold"), Some(&serde_json::json!(87)));
+        assert!(doc.view.pointer("/Inventory/Tools/Petty Soul Gem").is_none());
+        let pick = doc.editable.keys().find(|k| k.starts_with("/Inventory/")).unwrap().clone();
+        assert!(doc.set(&pick, serde_json::json!(0)).is_err(), "one of them has its own condition");
+        doc.set(&pick, serde_json::json!(5)).unwrap();
+        doc.set("/Character/Gold", serde_json::json!(1000)).unwrap();
+        doc.set("/Add items/Ingredients/Ash Yam", serde_json::json!(12)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert!(doc.agrees_with(&parse(&out).unwrap()));
+        assert_eq!(out.len(), d.len() + 44);
+        assert_eq!(counts(&out, "gold_001"), [Some(1000); 2]);
+        assert_eq!(counts(&out, "pick_apprentice_01"), [None, Some(5)]);
+        // The new item comes after the details of the last one and before what is worn.
+        let tags: Vec<_> = carrier(&out).unwrap().1.iter().map(|x| x.0).collect();
+        assert_eq!(tags[2..], [*b"NPCO", *b"NPCO", *b"XIDX", *b"XHLT", *b"NPCO", *b"WIDX"]);
+        assert_eq!(player(&out).unwrap().1.len(), player(&d).unwrap().1.len());
+        // Later on both have the same items.
+        let d = with_carrier(vec![sub(b"NPCO", &item("Gold_001", 504)), sub(b"NPCO", &item("misc_soulgem_petty", 3))]);
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Inventory/Tools/Petty Soul Gem", serde_json::json!(8)).unwrap();
+        doc.set("/Add items/Ingredients/Ash Yam", serde_json::json!(12)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), d.len() + 2 * 44);
+        assert_eq!(counts(&out, "misc_soulgem_petty"), [Some(8); 2]);
+        let ids = |s: &[_]| item_ids(&out, s).into_iter().map(|i| i.0).collect::<Vec<_>>();
+        assert_eq!(ids(&player(&out).unwrap().1), ids(&carrier(&out).unwrap().1));
+        crate::edit_fuzz::edits_hold("with a carrier", &d, 30);
+    }
+
     #[test]
     fn ids_without_a_name_read_as_words() {
         assert_eq!(plain_name("bk_guide_to_vivec"), ("Guide To Vivec".into(), "Books and scrolls"));
@@ -561,7 +668,9 @@ mod tests {
             doc.set(k, serde_json::json!(true)).unwrap();
         }
         let out = doc.to_bytes().unwrap();
-        assert_eq!(out.len(), d.len() + adds.len() * 44 + learn.len() * 40);
+        let ids = |s: &[_]| item_ids(&d, s).into_iter().map(|i| i.0).collect::<Vec<_>>();
+        let lists = if ids(&player(&d).unwrap().1) == ids(&carrier(&d).unwrap().1) { 2 } else { 1 };
+        assert_eq!(out.len(), d.len() + adds.len() * 44 * lists + learn.len() * 40);
         let back = parse(&out).unwrap();
         assert!(doc.agrees_with(&back));
         println!("{} items and {} spells added", adds.len(), learn.len());

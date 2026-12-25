@@ -5623,7 +5623,7 @@ mura	Books	Map of Suruga	B00	0	b0	0	1
 mura	Books	Map of Izu	B01	0	b0	0	1	
 mura	Books	Map of Sagami	B02	0	b0	0	1	
 mura	Books	Map of Musashi	B03	0	b0	0	1	
-sa2m	Status	Lives	289D	0	u8	0	99	
+sa2m	Status	Lives	289C	0	U16	0	99	
 sa2m	Status	Total rings	28B0	0	U32	0	9999999	
 sa2m	Status	Emblems	288D	0	info8	0	0	
 sa2m	Status	Hero story	288A	0	u8	0	0	sa2.heroProgressions

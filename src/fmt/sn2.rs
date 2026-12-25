@@ -335,7 +335,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for name in ["Health", "Oxygen", "Food", "Water"] {
         if let Some(a) = f.attrs.iter().find(|a| a.name == name) {
             b.ranged(&["Survival", name], a.cur, Kind::F32, 0, 100_000);
-            b.ranged(&["Survival", &format!("{name} (maximum)")], a.base, Kind::F32, 0, 100_000);
+            b.ranged(&["Survival", &format!("{name} (base)")], a.base, Kind::F32, 0, 100_000);
         }
     }
     let mut used: HashMap<String, u32> = HashMap::new();
