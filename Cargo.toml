@@ -1,6 +1,6 @@
 [package]
 name = "universal_save_editor"
-version = "1.0.0"
+version = "1.0.1"
 edition = "2021"
 description = "Universal Save Editor: a free, offline save editor and manager (with backups and restore) for 1770+ PC and console games"
 license = "GPL-3.0-or-later"
